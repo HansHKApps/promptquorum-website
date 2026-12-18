@@ -81,3 +81,86 @@
 - **الخصوصية والترخيص:** تقول سياسة الخصوصية إنه لا توجد خدمة خلفية يشغّلها المطوّر للمحادثات أو التحليلات أو تقارير الأعطال؛ وتستخدم المشتريات الاختيارية RevenueCat. الشيفرة المصدرية على GitHub بترخيص AGPL-3.0.
 - **طريقة التثبيت:** App Store. يعرض App Store الإصدار 1.8.0 الصادر في 18 ديسمبر 2026.
 - تستند المعلومات أعلاه إلى صفحة App Store وموقع المطوّر وسياسة الخصوصية ومستودع GitHub؛ ولم نقِس أداء OpenClient على هواتف الاختبار لدينا. التفاصيل: [مراجعة OpenClient](/ar/power-local-llm/openclient-review).
+
+## 2026-12-18 (vs 783f99aab)
+- OpenClient: Open-Source Chat App for Your Server or On-Device MLX (Not Benchmarked)
+- OpenClient: Open-Source Chat App for Your Server or On-Device MLX (Not Benchmarked)
+- **OpenClient is a free, open-source chat app for iPhone, iPad and Mac that connects to your own Ollama, LM Studio, LiteLLM or OpenAI-compatible server and, since version 1.8.0, can also run models on the device.** It was added after the main comparison, so it is not in the comparison table and was n
+- **On-device:** Apple Intelligence or a downloaded MLX model, on hardware that supports them; model downloads come from Hugging Face.
+- **Features:** Streaming chat, image and PDF attachments, voice input and read-aloud, web search and MCP tools through your server.
+- **Requirements and price:** iOS or iPadOS 26.6+ (macOS 26.6+ on the Mac). Free; tips and support subscriptions are optional and unlock no features.
+- **Privacy and licence:** The privacy policy says there is no developer-operated backend for conversations, analytics or crash reports; optional purchases use RevenueCat. AGPL-3.0 source code on GitHub.
+- **Install path:** App Store. The App Store lists version 1.8.0, released on 18 December 2026.
+- The details above come from the App Store listing, the developer\'s website, privacy policy and GitHub repository; we have not timed OpenClient on our test phones. Full notes: [OpenClient review](/power-local-llm/openclient-review).
+- OpenClient: Open-Source-Chat-App für Ihren Server oder MLX auf dem Gerät (nicht gemessen)
+- OpenClient: Open-Source-Chat-App für Ihren Server oder MLX auf dem Gerät (nicht gemessen)
+- **OpenClient ist eine kostenlose Open-Source-Chat-App für iPhone, iPad und Mac, die sich mit Ihrem eigenen Ollama-, LM-Studio-, LiteLLM- oder OpenAI-kompatiblen Server verbindet und seit Version 1.8.0 Modelle auch auf dem Gerät ausführen kann.** Sie wurde nach dem Hauptvergleich ergänzt, steht daher
+- **Auf dem Gerät:** Apple Intelligence oder ein heruntergeladenes MLX-Modell auf Hardware, die das unterstützt; die Modell-Downloads kommen von Hugging Face.
+- **Funktionen:** Chat mit Streaming, Bild- und PDF-Anhänge, Spracheingabe und Vorlesen, Websuche und MCP-Werkzeuge über Ihren Server.
+- **Anforderungen und Preis:** iOS oder iPadOS 26.6 oder neuer (auf dem Mac macOS 26.6 oder neuer). Kostenlos; Trinkgelder und Unterstützer-Abos sind freiwillig und schalten keine Funktionen frei.
+- **Datenschutz und Lizenz:** Laut Datenschutzerklärung betreibt der Entwickler kein eigenes Backend für Gespräche, Analyse oder Absturzberichte; freiwillige Käufe laufen über RevenueCat. Quellcode unter AGPL-3.0 auf GitHub.
+- **Installationsweg:** App Store. Der App Store führt Version 1.8.0, veröffentlicht am 18. Dezember 2026.
+- Die Angaben stammen aus dem App-Store-Eintrag, der Website, der Datenschutzerklärung und dem GitHub-Repository des Entwicklers; wir haben OpenClient nicht auf unseren Testtelefonen gemessen. Ausführlich: [OpenClient-Rezension](/de/power-local-llm/openclient-review).
+- OpenClient：自分のサーバーにも端末上のMLXにも対応するオープンソースチャット（未計測）
+- OpenClient：自分のサーバーにも端末上のMLXにも対応するオープンソースチャット（未計測）
+- **OpenClientはiPhone・iPad・Mac向けの無料オープンソースチャットアプリで、自分で運用するOllama、LM Studio、LiteLLM、OpenAI互換サーバーに接続でき、バージョン1.8.0からは端末上でもモデルを実行できます。**メインの比較のあとに追加したため、比較表には含まれず、当方のテスト対象でもありません。
+- **端末上：**対応ハードウェアではApple Intelligence、またはダウンロードしたMLXモデルを使います。モデルはHugging Faceから取得します。
+- **機能：**ストリーミング応答、画像とPDFの添付、音声入力と読み上げ、サーバー経由のWeb検索とMCPツール。
+- **要件と価格：**iOS・iPadOS 26.6以降（MacはmacOS 26.6以降）。無料です。チップと支援サブスクリプションは任意で、機能の解放はありません。
+- **プライバシーとライセンス：**プライバシーポリシーによると、会話・解析・クラッシュ報告のための開発者側バックエンドはありません。任意の購入にはRevenueCatを使います。ソースコードはAGPL-3.0でGitHubに公開されています。
+- **入手方法：**App Store。App Storeの掲載バージョンは1.8.0（2026年12月18日公開）です。
+- 上記はApp Storeの掲載情報、開発者の公式サイト、プライバシーポリシー、GitHubリポジトリに基づく内容で、当方のテスト用端末でOpenClientを計測してはいません。詳細は[OpenClientレビュー](/ja/power-local-llm/openclient-review)をご覧ください。
+- OpenClient : chat open source pour votre serveur ou MLX sur l’appareil (non mesuré)
+- OpenClient : chat open source pour votre serveur ou MLX sur l’appareil (non mesuré)
+- **OpenClient est une appli de chat gratuite et open source pour iPhone, iPad et Mac qui se connecte à votre propre serveur Ollama, LM Studio, LiteLLM ou compatible OpenAI et qui, depuis la version 1.8.0, peut aussi exécuter des modèles sur l’appareil.** Elle a été ajoutée après le comparatif princip
+- **Sur l’appareil :** Apple Intelligence ou un modèle MLX téléchargé, sur du matériel compatible ; les modèles se téléchargent depuis Hugging Face.
+- **Fonctions :** chat en streaming, pièces jointes image et PDF, dictée et lecture à voix haute, recherche web et outils MCP via votre serveur.
+- **Configuration et prix :** iOS ou iPadOS 26.6 ou ultérieur (macOS 26.6 ou ultérieur sur Mac). Gratuite ; les pourboires et abonnements de soutien sont facultatifs et ne débloquent aucune fonction.
+- **Confidentialité et licence :** d’après la politique de confidentialité, le développeur n’exploite aucun backend pour les conversations, l’analyse ou les rapports de plantage ; les achats facultatifs passent par RevenueCat. Code source AGPL-3.0 sur GitHub.
+- **Installation :** App Store. L’App Store indique la version 1.8.0, publiée le 18 décembre 2026.
+- Ces informations viennent de la fiche de l’App Store, du site, de la politique de confidentialité et du dépôt GitHub du développeur ; nous n’avons pas chronométré OpenClient sur nos téléphones de test. Détails : [avis OpenClient](/fr/power-local-llm/openclient-review).
+- OpenClient：可连接自建服务器或在设备上运行 MLX 的开源聊天应用（未实测）
+- OpenClient：可连接自建服务器或在设备上运行 MLX 的开源聊天应用（未实测）
+- **OpenClient 是一款适用于 iPhone、iPad 和 Mac 的免费开源聊天应用，可连接您自建的 Ollama、LM Studio、LiteLLM 或兼容 OpenAI 的服务器，从 1.8.0 版起还能在设备上运行模型。** 它是在主要对比之后添加的，因此未列入对比表，也不在我们的测试范围内。
+- **设备端：**在支持的硬件上使用 Apple Intelligence 或下载的 MLX 模型；模型从 Hugging Face 下载。
+- **功能：**流式回复、图片和 PDF 附件、语音输入与朗读，以及通过您的服务器使用网页搜索和 MCP 工具。
+- **系统要求与价格：**iOS 或 iPadOS 26.6 及以上（Mac 需 macOS 26.6 及以上）。免费；打赏和支持订阅为可选项，不解锁任何功能。
+- **隐私与许可：**隐私政策称，开发者不运营用于对话、分析或崩溃报告的后端；可选购买使用 RevenueCat。源代码以 AGPL-3.0 许可公开在 GitHub。
+- **安装方式：**App Store（2026年12月18日查询时，中国大陆区商店未上架）。App Store 列出的版本为 1.8.0，发布于 2026 年 12 月 18 日。
+- 以上信息来自 App Store 页面、开发者网站、隐私政策和 GitHub 仓库；我们没有在测试手机上对 OpenClient 计时。详情见 [OpenClient 评测](/zh/power-local-llm/openclient-review)。
+- OpenClient: chat open source para tu servidor o MLX en el dispositivo (sin medir)
+- OpenClient: chat open source para tu servidor o MLX en el dispositivo (sin medir)
+- **OpenClient es una app de chat gratuita y de código abierto para iPhone, iPad y Mac que se conecta a tu propio servidor Ollama, LM Studio, LiteLLM o compatible con OpenAI y, desde la versión 1.8.0, también puede ejecutar modelos en el dispositivo.** Se añadió después de la comparativa principal, po
+- **En el dispositivo:** Apple Intelligence o un modelo MLX descargado, en hardware compatible; los modelos se descargan de Hugging Face.
+- **Funciones:** chat con respuestas en streaming, adjuntos de imágenes y PDF, dictado y lectura en voz alta, búsqueda web y herramientas MCP a través de tu servidor.
+- **Requisitos y precio:** iOS o iPadOS 26.6 o posterior (macOS 26.6 o posterior en el Mac). Gratis; las propinas y suscripciones de apoyo son opcionales y no desbloquean ninguna función.
+- **Privacidad y licencia:** según la política de privacidad, no hay ningún backend del desarrollador para conversaciones, analítica ni informes de fallos; las compras opcionales usan RevenueCat. Código fuente AGPL-3.0 en GitHub.
+- **Instalación:** App Store. La App Store muestra la versión 1.8.0, publicada el 18 de diciembre de 2026.
+- Los datos anteriores proceden de la ficha de la App Store, la web, la política de privacidad y el repositorio de GitHub del desarrollador; no hemos cronometrado OpenClient en nuestros teléfonos de prueba. Más detalles: [análisis de OpenClient](/es/power-local-llm/openclient-review).
+- OpenClient: 내 서버 또는 기기 내 MLX를 쓰는 오픈소스 채팅 앱(미측정)
+- OpenClient: 내 서버 또는 기기 내 MLX를 쓰는 오픈소스 채팅 앱(미측정)
+- **OpenClient는 iPhone, iPad, Mac용 무료 오픈소스 채팅 앱으로, 직접 운영하는 Ollama, LM Studio, LiteLLM 또는 OpenAI 호환 서버에 연결하며 버전 1.8.0부터는 기기에서도 모델을 실행할 수 있습니다.** 주요 비교 이후에 추가했으므로 비교표에 포함되지 않았고 당사 테스트 대상도 아니었습니다.
+- **기기 내 실행:** 지원하는 하드웨어에서 Apple Intelligence 또는 내려받은 MLX 모델을 사용합니다. 모델은 Hugging Face에서 내려받습니다.
+- **기능:** 스트리밍 응답, 이미지 및 PDF 첨부, 음성 입력과 읽어 주기, 서버를 통한 웹 검색과 MCP 도구를 제공합니다.
+- **요구 사항과 가격:** iOS 또는 iPadOS 26.6 이상(Mac은 macOS 26.6 이상)이 필요합니다. 무료이며, 팁과 후원 구독은 선택 사항이고 어떤 기능도 잠금 해제하지 않습니다.
+- **개인정보와 라이선스:** 개인정보 처리방침에 따르면 대화, 분석, 오류 보고를 위한 개발자 운영 백엔드가 없습니다. 선택 구매에는 RevenueCat을 사용합니다. 소스 코드는 AGPL-3.0으로 GitHub에 공개되어 있습니다.
+- **설치 방법:** App Store. App Store에는 2026년 12월 18일에 출시된 버전 1.8.0이 표시됩니다.
+- 위 내용은 App Store 정보, 개발자 웹사이트, 개인정보 처리방침, GitHub 저장소를 바탕으로 하며, 당사 테스트 휴대폰에서 OpenClient를 측정하지는 않았습니다. 자세한 내용: [OpenClient 리뷰](/ko/power-local-llm/openclient-review).
+- OpenClient: chat open source para o seu servidor ou MLX no aparelho (sem medição)
+- OpenClient: chat open source para o seu servidor ou MLX no aparelho (sem medição)
+- **O OpenClient é um app de chat gratuito e de código aberto para iPhone, iPad e Mac que se conecta ao seu próprio servidor Ollama, LM Studio, LiteLLM ou compatível com OpenAI e, desde a versão 1.8.0, também roda modelos no aparelho.** Foi incluído depois da comparação principal, por isso não está na
+- **No aparelho:** Apple Intelligence ou um modelo MLX baixado, em hardware compatível; os modelos são baixados do Hugging Face.
+- **Recursos:** chat com respostas em streaming, anexos de imagem e PDF, ditado e leitura em voz alta, busca na web e ferramentas MCP pelo seu servidor.
+- **Requisitos e preço:** iOS ou iPadOS 26.6 ou superior (macOS 26.6 ou superior no Mac). Gratuito; gorjetas e assinaturas de apoio são opcionais e não liberam nenhum recurso.
+- **Privacidade e licença:** segundo a política de privacidade, não há backend do desenvolvedor para conversas, análises ou relatórios de falhas; compras opcionais usam a RevenueCat. Código-fonte AGPL-3.0 no GitHub.
+- **Instalação:** App Store. A App Store lista a versão 1.8.0, lançada em 18 de dezembro de 2026.
+- As informações acima vêm da página da App Store, do site, da política de privacidade e do repositório GitHub do desenvolvedor; não cronometramos o OpenClient nos nossos celulares de teste. Detalhes: [análise do OpenClient](/pt/power-local-llm/openclient-review).
+- OpenClient: دردشة مفتوحة المصدر لخادمك أو لنماذج MLX على الجهاز (دون قياس)
+- OpenClient: دردشة مفتوحة المصدر لخادمك أو لنماذج MLX على الجهاز (دون قياس)
+- **OpenClient تطبيق دردشة مجاني ومفتوح المصدر لأجهزة iPhone وiPad وMac، يتصل بخادمك الخاص من Ollama أو LM Studio أو LiteLLM أو أي خادم متوافق مع OpenAI، ويمكنه منذ الإصدار 1.8.0 تشغيل النماذج على الجهاز أيضاً.** أُضيف بعد المقارنة الرئيسية، لذا لا يظهر في جدول المقارنة ولم يكن ضمن اختباراتنا.
+- **على الجهاز:** Apple Intelligence أو نموذج MLX مُنزَّل على العتاد الذي يدعمهما؛ تُنزَّل النماذج من Hugging Face.
+- **الميزات:** دردشة ببث الردود، ومرفقات الصور وملفات PDF، والإدخال الصوتي والقراءة بصوت عالٍ، والبحث في الويب وأدوات MCP عبر خادمك.
+- **المتطلبات والسعر:** iOS أو iPadOS 26.6 أو أحدث (وmacOS 26.6 أو أحدث على Mac). مجاني؛ والإكراميات واشتراكات الدعم اختيارية ولا تفتح أي ميزة.
+- **الخصوصية والترخيص:** تقول سياسة الخصوصية إنه لا توجد خدمة خلفية يشغّلها المطوّر للمحادثات أو التحليلات أو تقارير الأعطال؛ وتستخدم المشتريات الاختيارية RevenueCat. الشيفرة المصدرية على GitHub بترخيص AGPL-3.0.
+- **طريقة التثبيت:** App Store. يعرض App Store الإصدار 1.8.0 الصادر في 18 ديسمبر 2026.
+- تستند المعلومات أعلاه إلى صفحة App Store وموقع المطوّر وسياسة الخصوصية ومستودع GitHub؛ ولم نقِس أداء OpenClient على هواتف الاختبار لدينا. التفاصيل: [مراجعة OpenClient](/ar/power-local-llm/openclient-review).

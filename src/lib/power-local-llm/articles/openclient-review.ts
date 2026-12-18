@@ -1,10 +1,10 @@
 // OpenClient Review: Free Apple Chat App for Ollama and LiteLLM
 // Slug: openclient-review
 // Companion to: enchanted-review, msty-review, librechat-review-2026, best-local-llm-apps-iphone-2026
-// Sources: the maker's page and privacy policy (arturocarreterocalvo.com/openclient-llm, policy dated 2026-07-15), the GitHub repo
+// Sources: the maker's page and privacy policy (arturocarreterocalvo.com/openclient-llm, policy and terms dated 2026-12-14), the GitHub repo
 // artcc/openclient-llm (README, AGPL-3.0 licence field, Releases, contributors) and the App Store listing id6761379499 via the iTunes
-// lookup API (free in US/DE/FR/JP/ES/BR/KR storefronts), all read 2026-10-24. No hands-on use; the request came from the site owner and
-// no maker comment exists. Last upstream update 2026-10-23 (App Store v1.7.30) => no stale warning. 9 locales.
+// lookup API (free in US/DE/FR/JP/ES/BR/KR storefronts), first read 2026-10-24, re-read 2026-12-18. No hands-on use; the request came from the site owner and
+// no maker comment exists. Last upstream update 2026-12-18 (App Store v1.8.0) => no stale warning. 9 locales.
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
@@ -182,7 +182,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Privacy and Network Use',
         content: [
           '**According to the privacy policy, OpenClient has no developer-operated backend for conversations, analytics, telemetry or crash reports.** On-device chats generate replies on the device; remote chats go to the server you configure. API keys and the server URL are kept in the device Keychain, and iCloud sync, if you switch it on, uses your own account.',
-          'The policy, dated 14 December 2026, names the outside services: Hugging Face for model downloads (it sees your IP address and the files), whatever your server forwards to, Apple\'s speech recognition if you choose it, iCloud, the Votice feedback board, and RevenueCat for optional purchases. When configured, RevenueCat is contacted at launch even if you never buy anything, with a pseudonymous ID and technical data. If you enable server tools in an on-device chat, conversation details, queries or images may be sent to your server.',
+          'The policy, dated 14 December 2026, names the outside services: Hugging Face for model downloads (it sees your IP address and the files), whatever your server forwards to, Apple\'s speech recognition if you choose it, iCloud, the Votice feedback board, and RevenueCat for optional purchases. When configured, RevenueCat is contacted at launch even if you never buy anything, with a pseudonymous ID and technical data. If you enable server tools in an on-device chat, conversation details, queries or images may be sent to your server. Apple does not guarantee that its speech recognition runs on the device, and the Votice board may send a random persistent device identifier with technical data.',
         ],
         callouts: [
           {
@@ -423,7 +423,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Entwickler: Arturo Carretero Calvo, ein unabhängiger Entwickler; das Repository stammt vom 29. März 2026, die Veröffentlichung im App Store vom 8. April 2026.',
           'Lizenz: GNU AGPL v3.0, der vollständige Quellcode ist auf GitHub öffentlich.',
-          'Tempo: Der App Store zeigt Version 1.8.0 vom 18. Dezember 2026, GitHub führt einen Mac-Build 1.8.5 vom 15. Dezember 2026; das Projekt wird also aktiv gepflegt.',
+          'Update-Rhythmus: Der App Store zeigt Version 1.8.0 vom 18. Dezember 2026, GitHub führt einen Mac-Build 1.8.5 vom 15. Dezember 2026; das Projekt wird also aktiv gepflegt.',
           'Sprachen: zehn Oberflächensprachen, darunter Englisch, Deutsch, Französisch, Spanisch, Italienisch, Portugiesisch (Portugal) und Japanisch; Chinesisch, Arabisch und Koreanisch sind nicht aufgeführt.',
         ],
       },
@@ -506,7 +506,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Datenschutz und Netzwerknutzung',
         content: [
           '**Laut Datenschutzerklärung hat OpenClient kein vom Entwickler betriebenes Backend für Unterhaltungen, Analysen, Telemetrie oder Absturzberichte.** Geräte-Chats erzeugen Antworten auf dem Gerät; Remote-Chats gehen an den konfigurierten Server. API-Schlüssel und Server-URL liegen im Schlüsselbund des Geräts, und die iCloud-Synchronisierung nutzt, falls aktiviert, Ihr eigenes Konto.',
-          'Die Erklärung vom 14. Dezember 2026 nennt die externen Dienste: Hugging Face für Modell-Downloads (dort sind Ihre IP-Adresse und die Dateien sichtbar), alles, wohin Ihr Server weiterleitet, Apples Spracherkennung, falls Sie sie wählen, iCloud, das Feedback-Board von Votice und RevenueCat für freiwillige Käufe. Ist RevenueCat konfiguriert, wird es beim Start auch ohne Kauf kontaktiert, mit pseudonymer ID und technischen Daten. Aktivieren Sie in einem Geräte-Chat Server-Werkzeuge, können Gesprächsdetails, Suchanfragen oder Bilder an Ihren Server gesendet werden.',
+          'Die Erklärung vom 14. Dezember 2026 nennt die externen Dienste: Hugging Face für Modell-Downloads (dort sind Ihre IP-Adresse und die Dateien sichtbar), alles, wohin Ihr Server weiterleitet, Apples Spracherkennung, falls Sie sie wählen, iCloud, das Feedback-Board von Votice und RevenueCat für freiwillige Käufe. Ist RevenueCat konfiguriert, wird es beim Start auch ohne Kauf kontaktiert, mit pseudonymer ID und technischen Daten. Aktivieren Sie in einem Geräte-Chat Server-Werkzeuge, können Gesprächsdetails, Suchanfragen oder Bilder an Ihren Server gesendet werden. Apple garantiert nicht, dass seine Spracherkennung auf dem Gerät läuft, und das Votice-Board kann eine zufällige dauerhafte Gerätekennung mit technischen Daten senden.',
         ],
         callouts: [
           {
@@ -798,7 +798,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Privacidad y uso de la red',
         content: [
           '**Según la política de privacidad, OpenClient no tiene un backend operado por el desarrollador para conversaciones, analítica, telemetría ni informes de fallos.** Los chats en el dispositivo generan allí las respuestas; los remotos van al servidor que configures. Las claves de API y la URL del servidor se guardan en el llavero del dispositivo, y la sincronización con iCloud, si la activas, usa tu propia cuenta.',
-          'La política, con fecha 14 de diciembre de 2026, nombra los servicios externos: Hugging Face para descargar modelos (ve tu dirección IP y los archivos), lo que reenvíe tu servidor, el reconocimiento de voz de Apple si lo eliges, iCloud, el tablón de sugerencias Votice y RevenueCat para compras opcionales. Cuando está configurado, RevenueCat se contacta al abrir la app aunque nunca compres, con un identificador seudónimo y datos técnicos. Si activas herramientas de servidor en un chat local, pueden enviarse a tu servidor datos de la conversación, búsquedas o imágenes.',
+          'La política, con fecha 14 de diciembre de 2026, nombra los servicios externos: Hugging Face para descargar modelos (ve tu dirección IP y los archivos), lo que reenvíe tu servidor, el reconocimiento de voz de Apple si lo eliges, iCloud, el tablón de sugerencias Votice y RevenueCat para compras opcionales. Cuando está configurado, RevenueCat se contacta al abrir la app aunque nunca compres, con un identificador seudónimo y datos técnicos. Si activas herramientas de servidor en un chat local, pueden enviarse a tu servidor datos de la conversación, búsquedas o imágenes. Apple no garantiza que su reconocimiento de voz se ejecute en el dispositivo, y el tablón Votice puede enviar un identificador aleatorio persistente del dispositivo con datos técnicos.',
         ],
         callouts: [
           {
@@ -1090,7 +1090,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Confidentialité et usage du réseau',
         content: [
           '**Selon la politique de confidentialité, OpenClient n’a aucun backend exploité par le développeur pour les conversations, l’analyse, la télémétrie ou les rapports de plantage.** Les discussions locales génèrent les réponses sur l’appareil ; les discussions distantes vont au serveur configuré. Les clés d’API et l’URL du serveur sont conservées dans le trousseau, et la synchronisation iCloud, si vous l’activez, utilise votre compte.',
-          'La politique, datée du 14 décembre 2026, nomme les services externes : Hugging Face pour télécharger les modèles (qui voit votre adresse IP et les fichiers), tout ce vers quoi votre serveur transfère, la reconnaissance vocale d’Apple si vous la choisissez, iCloud, le tableau de retours Votice et RevenueCat pour les achats facultatifs. Lorsqu’il est configuré, RevenueCat est contacté au lancement même sans aucun achat, avec un identifiant pseudonyme et des données techniques. Si vous activez des outils serveur dans une discussion locale, des détails de la conversation, des requêtes ou des images peuvent être envoyés à votre serveur.',
+          'La politique, datée du 14 décembre 2026, nomme les services externes : Hugging Face pour télécharger les modèles (qui voit votre adresse IP et les fichiers), tout ce vers quoi votre serveur transfère, la reconnaissance vocale d’Apple si vous la choisissez, iCloud, le tableau de retours Votice et RevenueCat pour les achats facultatifs. Lorsqu’il est configuré, RevenueCat est contacté au lancement même sans aucun achat, avec un identifiant pseudonyme et des données techniques. Si vous activez des outils serveur dans une discussion locale, des détails de la conversation, des requêtes ou des images peuvent être envoyés à votre serveur. Apple ne garantit pas que sa reconnaissance vocale s’exécute sur l’appareil, et le tableau Votice peut envoyer un identifiant d’appareil aléatoire et persistant avec des données techniques.',
         ],
         callouts: [
           {
@@ -1381,7 +1381,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'プライバシーとネットワーク利用',
         content: [
           '**プライバシーポリシーによると、OpenClientには会話・分析・テレメトリ・クラッシュ報告のための開発者運営のバックエンドはありません。** 端末チャットは端末上で回答を生成し、リモートチャットは設定したサーバーに送られます。APIキーとサーバーURLは端末のキーチェーンに保存され、iCloud同期を有効にした場合はご自身のアカウントが使われます。',
-          '2026年12月14日付のポリシーは外部サービスとして、モデル取得用のHugging Face（IPアドレスとファイルが分かります）、サーバーの転送先、選択した場合のApple音声認識、iCloud、フィードバック掲示板のVotice、任意購入のRevenueCatを挙げています。RevenueCatは設定されている場合、購入しなくても起動時に接続され、仮名IDと技術情報が送られます。端末チャットでサーバーツールを有効にすると、会話の内容や検索語、画像がサーバーに送られる場合があります。',
+          '2026年12月14日付のポリシーは外部サービスとして、モデル取得用のHugging Face（IPアドレスとファイルが分かります）、サーバーの転送先、選択した場合のApple音声認識、iCloud、フィードバック掲示板のVotice、任意購入のRevenueCatを挙げています。RevenueCatは設定されている場合、購入しなくても起動時に接続され、仮名IDと技術情報が送られます。端末チャットでサーバーツールを有効にすると、会話の内容や検索語、画像がサーバーに送られる場合があります。Appleは音声認識が端末上で実行されることを保証していません。また、Voticeの掲示板はランダムな永続的端末識別子と技術情報を送る場合があります。',
         ],
         callouts: [
           {
@@ -1673,7 +1673,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Privacidade e uso da rede',
         content: [
           '**Segundo a política de privacidade, o OpenClient não tem backend operado pelo desenvolvedor para conversas, análises, telemetria ou relatórios de falhas.** Conversas no aparelho geram as respostas ali; as remotas vão ao servidor configurado. Chaves de API e URL do servidor ficam no Keychain do aparelho, e a sincronização com o iCloud, se ativada, usa a sua conta.',
-          'A política, datada de 14 de dezembro de 2026, nomeia os serviços externos: Hugging Face para baixar modelos (vê seu endereço IP e os arquivos), o que seu servidor repassar, o reconhecimento de fala da Apple se você escolher, o iCloud, o mural de feedback Votice e o RevenueCat para compras opcionais. Quando configurado, o RevenueCat é contatado na abertura mesmo sem compra, com um ID pseudônimo e dados técnicos. Se você ativar ferramentas de servidor em uma conversa local, detalhes da conversa, buscas ou imagens podem ser enviados ao seu servidor.',
+          'A política, datada de 14 de dezembro de 2026, nomeia os serviços externos: Hugging Face para baixar modelos (vê seu endereço IP e os arquivos), o que seu servidor repassar, o reconhecimento de fala da Apple se você escolher, o iCloud, o mural de feedback Votice e o RevenueCat para compras opcionais. Quando configurado, o RevenueCat é contatado na abertura mesmo sem compra, com um ID pseudônimo e dados técnicos. Se você ativar ferramentas de servidor em uma conversa local, detalhes da conversa, buscas ou imagens podem ser enviados ao seu servidor. A Apple não garante que o reconhecimento de fala seja executado no aparelho, e o mural Votice pode enviar um identificador aleatório persistente do aparelho com dados técnicos.',
         ],
         callouts: [
           {
@@ -1926,7 +1926,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'مكان الحصول عليه': '[GitHub](https://github.com/artcc/openclient-llm) (AGPL v3.0)',
           },
         ],
-        note: 'الإصدار المُراجَع: 1.8.0، ويظهر في App Store محدَّثًا بتاريخ 18 ديسمبر 2026 (ويدرج GitHub إصدار Mac رقم 1.8.5 بتاريخ 15 ديسمبر). التطبيق مجاني ولا تتطلب أي ميزة شراءً. الدعم الاختياري في متجر الولايات المتحدة (رُوجع في 18 ديسمبر 2026): إكراميات بقيمة 2.99 أو 3.99 أو 8.99 دولار، أو اشتراك بقيمة 2.99 دولار شهريًا أو 8.99 دولار سنويًا.',
+        note: 'الإصدار المُراجَع: 1.8.0، ويظهر في App Store محدَّثًا بتاريخ 18 ديسمبر 2026 (ويدرج GitHub إصدار Mac رقم 1.8.5 بتاريخ 15 ديسمبر). التطبيق مجاني ولا تتطلب أي ميزة شراءً. الدعم الاختياري في المتجر السعودي (رُوجع في 18 ديسمبر 2026): إكراميات بقيمة 12.99 أو 17.99 أو 39.99 ريالًا، أو اشتراك بقيمة 12.99 ريالًا شهريًا أو 39.99 ريالًا سنويًا.',
       },
       onDevice: {
         id: 'on-device-models',
@@ -1964,7 +1964,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'الخصوصية واستخدام الشبكة',
         content: [
           '**وفق سياسة الخصوصية، لا يشغّل المطوّر خادمًا خلفيًا للمحادثات أو التحليلات أو القياس عن بُعد أو تقارير الأعطال.** المحادثات المحلية تُولَّد إجاباتها على الجهاز، والبعيدة تُرسل إلى الخادم الذي تضبطه. تُحفظ مفاتيح API وعنوان الخادم في سلسلة المفاتيح، وتستخدم مزامنة iCloud، إن فعّلتها، حسابك أنت.',
-          'تذكر السياسة المؤرخة 14 ديسمبر 2026 الخدمات الخارجية: Hugging Face لتنزيل النماذج (ويرى عنوان IP والملفات)، وما يحوّل إليه خادمك، والتعرف على الكلام من Apple إن اخترته، وiCloud، ولوحة الملاحظات Votice، وRevenueCat للمشتريات الاختيارية. عند ضبطه يتصل التطبيق بـ RevenueCat عند التشغيل حتى دون أي شراء، بمعرّف مستعار وبيانات تقنية. وإذا فعّلت أدوات الخادم في محادثة محلية فقد تُرسل تفاصيل المحادثة أو الاستعلامات أو الصور إلى خادمك.',
+          'تذكر السياسة المؤرخة 14 ديسمبر 2026 الخدمات الخارجية: Hugging Face لتنزيل النماذج (ويرى عنوان IP والملفات)، وما يحوّل إليه خادمك، والتعرف على الكلام من Apple إن اخترته، وiCloud، ولوحة الملاحظات Votice، وRevenueCat للمشتريات الاختيارية. عند ضبطه يتصل التطبيق بـ RevenueCat عند التشغيل حتى دون أي شراء، بمعرّف مستعار وبيانات تقنية. وإذا فعّلت أدوات الخادم في محادثة محلية فقد تُرسل تفاصيل المحادثة أو الاستعلامات أو الصور إلى خادمك. لا تضمن Apple أن يعمل التعرف على الكلام على الجهاز، وقد ترسل لوحة Votice معرّفًا عشوائيًا دائمًا للجهاز مع بيانات تقنية.',
         ],
         callouts: [
           {
@@ -2129,7 +2129,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         answer:
           '需要系统版本 26.6 或更高的苹果设备，外加二者之一：支持 Apple Intelligence 或 MLX 模型的硬件，或你自己运行的服务器。应用免费。本文未测试速度和回答质量。',
         bullets: [
-          '在 [App Store](https://apps.apple.com/us/app/id6761379499) 免费提供，支持 iPhone、iPad 和 Mac。',
+          '在 [App Store](https://apps.apple.com/us/app/id6761379499) 免费提供，支持 iPhone、iPad 和 Mac（2026年12月18日查询时，中国大陆区商店未上架）。',
           '兼容设备可使用 Apple Intelligence 或下载的 MLX 模型离线聊天。',
           '也可连接 Ollama、LiteLLM、LM Studio 或其他兼容 OpenAI 的服务器。',
         ],
@@ -2255,7 +2255,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '隐私与网络使用',
         content: [
           '**根据隐私政策，OpenClient 没有由开发者运营的、用于对话、分析、遥测或崩溃报告的后端。** 设备端聊天在设备上生成回答；远程聊天发往你配置的服务器。API 密钥和服务器网址保存在设备钥匙串中；如开启 iCloud 同步，则使用你自己的账户。',
-          '2026年12月14日版政策列出的外部服务包括：下载模型的 Hugging Face（可看到你的 IP 地址和所取文件）、你的服务器转发到的服务、你选择时的苹果语音识别、iCloud、Votice 反馈板，以及处理可选购买的 RevenueCat。配置后，即使从未购买，应用启动时也会连接 RevenueCat，发送假名 ID 和技术信息。如果在设备端聊天中启用服务器工具，对话内容、查询或图片可能发送到你的服务器。',
+          '2026年12月14日版政策列出的外部服务包括：下载模型的 Hugging Face（可看到你的 IP 地址和所取文件）、你的服务器转发到的服务、你选择时的苹果语音识别、iCloud、Votice 反馈板，以及处理可选购买的 RevenueCat。配置后，即使从未购买，应用启动时也会连接 RevenueCat，发送假名 ID 和技术信息。如果在设备端聊天中启用服务器工具，对话内容、查询或图片可能发送到你的服务器。苹果不保证其语音识别在设备上运行；Votice 反馈板可能发送随机的持久设备标识符和技术信息。',
         ],
         callouts: [
           {
@@ -2546,7 +2546,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '개인정보와 네트워크 사용',
         content: [
           '**개인정보 처리방침에 따르면 OpenClient에는 대화, 분석, 텔레메트리, 충돌 보고를 위한 개발자 운영 백엔드가 없습니다.** 기기 채팅은 기기에서 답변을 생성하고, 원격 채팅은 설정한 서버로 전송됩니다. API 키와 서버 URL은 기기 키체인에 저장되며, iCloud 동기화를 켜면 본인 계정을 사용합니다.',
-          '2026년 12월 14일자 처리방침은 외부 서비스를 명시합니다. 모델 다운로드용 Hugging Face(IP 주소와 파일을 알 수 있음), 서버가 전달하는 곳, 선택 시 Apple 음성 인식, iCloud, 피드백 게시판 Votice, 선택형 구매용 RevenueCat입니다. RevenueCat이 설정되어 있으면 구매하지 않아도 앱 실행 시 가명 ID와 기술 정보를 보내며 연결합니다. 기기 채팅에서 서버 도구를 켜면 대화 내용, 검색어, 이미지가 서버로 전송될 수 있습니다.',
+          '2026년 12월 14일자 처리방침은 외부 서비스를 명시합니다. 모델 다운로드용 Hugging Face(IP 주소와 파일을 알 수 있음), 서버가 전달하는 곳, 선택 시 Apple 음성 인식, iCloud, 피드백 게시판 Votice, 선택형 구매용 RevenueCat입니다. RevenueCat이 설정되어 있으면 구매하지 않아도 앱 실행 시 가명 ID와 기술 정보를 보내며 연결합니다. 기기 채팅에서 서버 도구를 켜면 대화 내용, 검색어, 이미지가 서버로 전송될 수 있습니다. Apple은 음성 인식이 기기에서 실행된다고 보장하지 않으며, Votice 게시판은 무작위 영구 기기 식별자와 기술 정보를 보낼 수 있습니다.',
         ],
         callouts: [
           {

@@ -976,7 +976,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             App: '[OpenClient](/power-local-llm/openclient-review)',
-            'Connects to': 'Ollama, LM Studio, LiteLLM',
+            'Connects to': 'Ollama, LM Studio, LiteLLM, OpenAI-compatible',
             'Also runs models on phone': 'Yes, MLX and Apple Intelligence',
           },
           {
@@ -2358,7 +2358,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'App': '[OpenClient](/de/power-local-llm/openclient-review)',
-            'Verbindet mit': 'Ollama, LM Studio, LiteLLM',
+            'Verbindet mit': 'Ollama, LM Studio, LiteLLM, OpenAI-kompatibel',
             'Lokale Modelle am Telefon': 'Ja, MLX und Apple Intelligence',
           },
           {
@@ -3740,7 +3740,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'Application': '[OpenClient](/fr/power-local-llm/openclient-review)',
-            'Se connecte à': 'Ollama, LM Studio, LiteLLM',
+            'Se connecte à': 'Ollama, LM Studio, LiteLLM, compatible OpenAI',
             'Modèles aussi sur le téléphone': 'Oui, MLX et Apple Intelligence',
           },
           {
@@ -5122,7 +5122,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'アプリ': '[OpenClient](/ja/power-local-llm/openclient-review)',
-            '接続先': 'Ollama、LiteLLM、OpenAI互換',
+            '接続先': 'Ollama、LM Studio、LiteLLM、OpenAI互換',
             'スマホ上でもモデルを動かせるか': 'はい、MLXとApple Intelligence',
           },
           {
@@ -6211,7 +6211,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '是否也能在手机上运行模型': '是，GGUF和MLX',
           },
           { '应用': '[Enchanted](/zh/power-local-llm/enchanted-review)', '连接到': '仅Ollama', '是否也能在手机上运行模型': '不能' },
-          { '应用': '[OpenClient](/zh/power-local-llm/openclient-review)', '连接到': 'Ollama、LM Studio、LiteLLM', '是否也能在手机上运行模型': '能，MLX和Apple Intelligence' },
+          { '应用': '[OpenClient](/zh/power-local-llm/openclient-review)', '连接到': 'Ollama、LM Studio、LiteLLM、OpenAI兼容接口', '是否也能在手机上运行模型': '能，MLX和Apple Intelligence' },
           { '应用': '[Chapper](/zh/power-local-llm/chapper-review)', '连接到': 'LM Studio、Ollama、llama.cpp服务器', '是否也能在手机上运行模型': '能，$4.99附加包' },
           { '应用': '[Tina](/zh/power-local-llm/tina-review)', '连接到': 'Ollama、llama.cpp、ComfyUI', '是否也能在手机上运行模型': '能' },
           { '应用': '[LM Mini](/zh/power-local-llm/lm-mini-review)', '连接到': 'LM Studio、Ollama、Jan AI、oMLX', '是否也能在手机上运行模型': '能' },
@@ -7444,7 +7444,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'App': '[OpenClient](/es/power-local-llm/openclient-review)',
-            'Se conecta a': 'Ollama, LM Studio, LiteLLM',
+            'Se conecta a': 'Ollama, LM Studio, LiteLLM, compatible con OpenAI',
             'También ejecuta modelos en el teléfono': 'Sí, MLX y Apple Intelligence',
           },
           {
@@ -8826,7 +8826,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             App: '[OpenClient](/pt/power-local-llm/openclient-review)',
-            'Conecta-se a': 'Ollama, LM Studio, LiteLLM',
+            'Conecta-se a': 'Ollama, LM Studio, LiteLLM, compatível com OpenAI',
             'Também roda modelos no celular': 'Sim, MLX e Apple Intelligence',
           },
           {
@@ -10208,7 +10208,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'التطبيق': '[OpenClient](/ar/power-local-llm/openclient-review)',
-            'يتصل بـ': 'Ollama وLM Studio وLiteLLM',
+            'يتصل بـ': 'Ollama وLM Studio وLiteLLM وواجهات متوافقة مع OpenAI',
             'يشغّل نماذج على الهاتف أيضاً': 'نعم، MLX وApple Intelligence',
           },
           {
@@ -11590,7 +11590,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '앱': '[OpenClient](/ko/power-local-llm/openclient-review)',
-            '연결 대상': 'Ollama, LM Studio, LiteLLM',
+            '연결 대상': 'Ollama, LM Studio, LiteLLM, OpenAI 호환',
             '휴대폰에서도 모델 실행': '예, MLX 및 Apple Intelligence',
           },
           {
