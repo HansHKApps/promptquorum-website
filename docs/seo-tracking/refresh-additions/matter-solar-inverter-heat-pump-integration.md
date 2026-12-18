@@ -1,0 +1,1641 @@
+
+## 2026-12-18 (vs 725ad30af)
+- Matter Solar and Heat Pump Support: Still Early (2026)
+- Matter Solar + Heat Pumps: Still Early Days (2026)
+- Matter\'s specification has had device types for solar power, home batteries and heat pumps since version 1.4, and EV chargers came one release earlier, in 1.3. Buying hardware that uses them is another matter: for solar and batteries certification records show only first entries, and app support is
+- Matter solar and heat pump device types exist since 1.4, yet certified hardware is scarce and app support uneven. See what to check before you buy.
+- Matter solar and heat pump device types exist, but certified hardware is scarce and app support is uneven. What to check before you buy.
+- **Still early. Matter has had solar, battery and heat pump device types since 1.4, yet this page could name no inverter, home battery or heating heat pump to buy with them.** For solar and batteries, records show only first entries; for heating heat pumps, we found none.
+- In most homes, not yet. The specification has had solar power, battery and heat pump device types since Matter 1.4, and EV chargers since 1.3. A third-party tally of the Connectivity Standards Alliance\'s certification ledger shows two certified solar or battery models without naming them, and this 
+- Solar, battery and heat pump device types arrived with Matter 1.4; EV chargers with Matter 1.3
+- For solar and batteries, records show first entries only, and a certificate does not mean a product is on sale near you
+- Your controller app must support the device type too; support differs between platforms
+- Monitoring through a CT clamp or a manufacturer local API works today without Matter energy support
+- How the Spec Has Moved Since Matter 1.3
+- Inverters and Batteries: Where Things Stand
+- Heat Pumps: Where Things Stand
+- What to Check Before You Buy
+- Matter has had solar, battery and heat pump device types since version 1.4, but certified hardware is scarce and controller support is uneven, so check both before you buy.
+- Matter is a shared language that smart devices use to talk to a hub or app. It now has words for solar inverters, home batteries, heat pumps and EV chargers. A word in the language does not mean a manufacturer sells a device that speaks it, or that your app understands it.
+- EV chargers joined Matter in version 1.3; version 1.4 then brought solar power, batteries, heat pumps and water heaters
+- For solar and batteries, certification records show first entries, but this page could not name a buyable inverter, home battery or heating heat pump with these device types
+- Heat pump thermostats and room air conditioners with Matter are not the same thing as a Matter heat pump device
+- Controller support is uneven: Homey states support for solar panels, heat pumps and EV chargers, while the Home Assistant Matter documentation names no solar, battery or heat pump handling. Its source code does include test devices for Matter solar and battery readings, so check your release
+- If you want something that works now, use monitoring through a CT clamp or a manufacturer local API
+- **Matter\'s energy device types describe what a product reports, such as power, energy and operating state, and which commands it may accept. A device type in the specification is a template for manufacturers, not proof that a product exists.**
+- The specification covers solar power (inverters, panel arrays and hybrid solar and battery systems), battery storage, heat pumps, water heaters, EV chargers (called EVSE) and a Device Energy Management function that lets a controller adjust when a device draws power.
+- A controller only offers what it has implemented. A certified device can be added to your network while an app shows few or none of its energy readings, so check the platform before you buy.
+- Expect partial implementations at first: a product may report readings without accepting every command the device type allows.
+- How the Spec Has Moved Since Matter 1.3
+- **Matter 1.3 brought EV charging and energy reporting, 1.4 added solar, battery, heat pump and water heater device types, 1.5 added tariff and grid-limit data, and 1.6 added Thermostat Suggestions. The specification has moved faster than the products.**
+- Matter 1.3 (2024): added EV charger support and energy reporting. The CSA said solar, battery, heat pump and water heater device types would follow.
+- Matter 1.4 (2024): added solar power, battery, heat pump and water heater device types, plus Device Energy Management.
+- Matter 1.5 (2025): added an electrical energy tariff device type so utilities can send pricing and carbon-intensity data, plus better smart metering, grid connection and power-limit sharing, and EV charging enhancements.
+- Matter 1.6 (2026): focused on NFC commissioning, Joint Fabric and Thermostat Suggestions. It adds no new inverter, battery or heat pump device type.
+- Inverters and Batteries: Where Things Stand
+- **A tally of the certification ledger by MatterCatalog counts two certified solar and battery models on Matter 1.4 and names neither, so this page cannot tell you that any particular inverter or battery supports it.**
+- The same site lists no solar inverter or home battery in its own product catalog. A certificate records that a model passed testing, not that it is on sale in your country.
+- A vendor of a Matter energy hub told the Matter Smart Home blog in 2025 that it had not yet found any real energy products with this integration in the wild.
+- The CSA product database also shows Matter energy gateways, for example from Panasonic. A gateway is not an inverter or a battery.
+- Once a suitable product exists and your app supports it, automations could react to generation and battery state, as in the local energy management overview.
+- Do not change grid export, charge limits or battery settings in a way the manufacturer or your grid operator does not allow. Wiring and grid-connection work belongs to a qualified electrician. This article is general information, not electrical or legal advice.
+- Heat Pumps: Where Things Stand
+- **Certification records contain many air conditioners and some heat pump thermostats, but this page found no heating heat pump it could name that is certified as a Matter heat pump device.**
+- MatterCatalog groups air conditioners and heat pumps in one category with more than 200 certified models, which does not separate room air conditioners from heating heat pumps.
+- Example: the certification ledger records the Bosch Climate 2200i as a room air conditioner device type, not as a heat pump device type.
+- The CSA database lists entries named Smart Heat Pump from Tuya, described as smart thermostats for heat pump systems. A thermostat controls a heating system; it is not the heat pump reporting as a Matter heat pump.
+- If your heat pump connects only through its maker app or a local API, that stays the practical route for now.
+- Heating, refrigerant and mains work on a heat pump must be done by a qualified installer. Automations must not override the manufacturer\'s protective functions such as defrost, minimum run times or frost protection. Check your warranty terms before adding third-party control.
+- **Monitoring reads usage or generation data through a CT clamp or a manufacturer local API and works today. Matter control of an inverter, battery or heat pump depends on a certified product and on a controller that supports its device type.**
+- Our balcony solar Home Assistant guide covers monitoring: it reads inverter output into Home Assistant. That works now and remains the practical option.
+- With a suitable certified product and a controller that supports its device type, Matter could add local control without a manufacturer-specific integration. How much you get depends on both.
+- Until then, the monitoring approach in the balcony solar guides is the dependable starting point. Treat Matter energy support as a possible later addition.
+- What to Check Before You Buy
+- **Buy on what a product does today, and treat Matter energy support as a bonus you have verified rather than a promise.**
+- Find the exact model number in the CSA product database and note its certificate ID and listed product type. A Matter logo alone does not tell you the device type.
+- Confirm your controller app supports that device type: read its current documentation, not only the Matter version number.
+- Ask the manufacturer which readings and commands work over Matter and whether they need a firmware update.
+- Ask whether the product still works through a local API if Matter support falls short.
+- Have a qualified electrician plan inverter and battery installation, and register the system where your grid operator or authorities require it.
+- Work on mains wiring, inverters, batteries and heat pumps can cause electric shock, fire or damage. Use a qualified electrician or installer and follow the manufacturer instructions and local regulations. This page is not electrical or legal advice.
+- The specification does: solar power has been a device type since Matter 1.4. Buyable hardware is another question. A third-party ledger tally counts two certified solar or battery models without naming them, and this page found no inverter it could name. Check the certificate of the exact model.
+- Can I control my heat pump temperature through Home Assistant via Matter?
+- A Matter thermostat that drives your heating can be controlled like any other thermostat. Control of the heat pump itself as a Matter heat pump device is a different thing: this page found no certified product to name, and the Home Assistant Matter documentation describes no heat pump handling.
+- No. Those guides cover reading inverter data into Home Assistant for monitoring, which works today. This article covers Matter-native energy device types, where certified hardware is scarce.
+- What happens if my inverter is not Matter certified?
+- Then it will not appear as a Matter energy device. Monitoring through a manufacturer local API or a CT clamp is the usual route for usage tracking and basic automation; see the balcony solar integration guides.
+- Not necessarily, but do not count on an update. Whether existing hardware gains Matter support depends on your manufacturer, so ask for a written statement or wait for a certificate before buying something for this feature.
+- Does Matter energy support work with a battery without solar panels?
+- In the specification, yes: battery storage is its own device type. In practice it needs a certified battery and a controller that supports the type, and this page found no battery it could name.
+- If your hub exposes inverter, battery or heat pump readings as ordinary entities, a local LLM automation can use them like any other data. Keep safety-relevant switching in fixed rules rather than in model output.
+- Where do I check Matter certification for a specific product?
+- Search the Connectivity Standards Alliance product database or the certification ledger for the exact model, and read the listed device type. Marketing text such as Matter compatible does not say which energy features are included.
+- Matter 1.4, released by the Connectivity Standards Alliance in 2024. EV chargers came with Matter 1.3. Matter 1.5 (2025) and 1.6 (2026) added tariff, grid-limit and thermostat features but no new inverter or heat pump device type.
+- Not directly. Matter 1.6 adds Thermostat Suggestions, which lets a thermostat weigh suggestions from a smart home ecosystem against your preferences before acting, and a product has to implement it.
+- Which smart home platforms support Matter energy devices?
+- Support differs. Homey announced Matter 1.5 certification with support for EV chargers, heat pumps and solar panels. Home Assistant documents a water heater boost action among energy devices. The Alexa list of supported Matter categories names no solar, battery or EV charger category. Check the curr
+- Which inverters integrate with smart meters, heat pumps and energy management systems today?
+- Outside Matter, this depends on the maker ecosystem and its interfaces. SMA, for example, states that its home energy solution integrates compatible heat pumps. Ask each maker which meters and heat pumps are supported and whether there is a local API.
+- [CSA: Matter 1.3 announcement](https://csa-iot.org/newsroom/matter-enabling-universal-grid-friendly-integration-for-energy-smart-appliances-and-more/) and [Matter 1.4](https://csa-iot.org/newsroom/matter-1-4-enables-more-capable-smart-homes/)
+- [CSA: Matter 1.5](https://csa-iot.org/newsroom/matter-1-5-introduces-cameras-closures-and-enhanced-energy-management-capabilities/) and [Matter 1.6](https://csa-iot.org/newsroom/matter-1-6-enables-more-intuitive-setup-multi-ecosystem-experiences-and-context-driven-control/)
+- [CSA product database](https://csa-iot.org/csa-iot_products/) and [Distributed Compliance Ledger record for the Bosch Climate 2200i](https://on.dcl.csa-iot.org/dcl/model/models/4617/32864)
+- [MatterCatalog: certified models by Matter version](https://mattercatalog.com/blog/matter-versions-explained), [energy devices](https://mattercatalog.com/blog/matter-energy-management-devices) and [air conditioners and heat pumps](https://mattercatalog.com/matter-certified/air-conditioners-and-heat-
+- [Matter Smart Home: energy management with Matter](https://matter-smarthome.de/en/products/energy-management-with-matter-out-of-the-box/)
+- [Home Assistant Matter documentation](https://www.home-assistant.io/integrations/matter/), [Alexa Matter categories](https://developer.amazon.com/en-US/docs/alexa/smarthome/matter-support.html) and [Matter Alpha on Homey](https://www.matteralpha.com/news/homey-matter-1-5-upgrade-ev-chargers-heat-pum
+- [Home Assistant Matter test devices (source code)](https://github.com/home-assistant/core/tree/dev/tests/components/matter/fixtures/nodes)
+- [SMA Home Energy Solution](https://www.sma.de/en/sma-home-energy-solution)
+- [Best Balcony Solar Microinverters](/balcony-solar/best-balcony-solar-microinverters) — current inverter hardware picks that work today
+- [Home Assistant + Balcony Solar, No Cloud](/balcony-solar/home-assistant-balcony-solar-no-cloud) — the monitoring-only integration path that works today
+- Matter Solar und Wärmepumpe: noch am Anfang (2026)
+- Matter für Solar und Wärmepumpen: Noch früh (2026)
+- Die Matter-Spezifikation kennt seit Version 1.4 Gerätetypen für Solarstrom, Heimbatterien und Wärmepumpen; E-Auto-Ladegeräte kamen eine Version früher, mit 1.3. Passende Hardware zu kaufen ist etwas anderes: Für Solar und Batterien zeigen die Zertifizierungsdaten erst erste Einträge, und die App-Unt
+- Matter-Gerätetypen für Solar und Wärmepumpen gibt es seit 1.4, doch zertifizierte Hardware ist selten, der App-Support lückenhaft. Was zu prüfen ist.
+- Matter kennt Solar- und Wärmepumpen-Gerätetypen, doch zertifizierte Hardware ist selten und die App-Unterstützung lückenhaft. Das vor dem Kauf prüfen.
+- **Noch am Anfang. Matter kennt seit 1.4 Gerätetypen für Solar, Batterien und Wärmepumpen, doch wir konnten weder Wechselrichter noch Speicher noch Heizungs-Wärmepumpe damit zum Kauf benennen.** Für Solar und Batterien gibt es erst erste Einträge, für eine Heizungs-Wärmepumpe keinen.
+- In den meisten Haushalten noch nicht. Die Spezifikation kennt seit Matter 1.4 Gerätetypen für Solarstrom, Batterien und Wärmepumpen und seit 1.3 E-Auto-Ladegeräte. Eine Drittanbieter-Auswertung des Zertifizierungsregisters der Connectivity Standards Alliance zählt zwei zertifizierte Solar- oder Batt
+- Solar, Batterie und Wärmepumpe kamen als Gerätetypen mit Matter 1.4, E-Auto-Ladegeräte mit Matter 1.3
+- Für Solar und Batterien gibt es erst erste Einträge; ein Zertifikat heißt nicht, dass ein Produkt bei Ihnen erhältlich ist
+- Auch Ihre Steuerungs-App muss den Gerätetyp unterstützen; die Plattformen unterscheiden sich
+- Monitoring per Stromwandlerzange oder lokaler Hersteller-API funktioniert heute schon ohne Matter-Energieunterstützung
+- Wie sich die Spezifikation seit Matter 1.3 entwickelt hat
+- Wechselrichter und Batterien: der Stand
+- Was Sie vor dem Kauf prüfen sollten
+- Matter kennt seit Version 1.4 Gerätetypen für Solar, Batterien und Wärmepumpen, doch zertifizierte Hardware ist selten und die Unterstützung der Steuerungen uneinheitlich; prüfen Sie beides vor dem Kauf.
+- Matter ist eine gemeinsame Sprache, mit der Smart-Home-Geräte mit einem Hub oder einer App sprechen. Sie hat inzwischen Wörter für Solarwechselrichter, Heimbatterien, Wärmepumpen und E-Auto-Ladegeräte. Ein Wort in der Sprache heißt noch nicht, dass ein Hersteller ein Gerät verkauft, das es spricht, 
+- Matter ergänzte E-Auto-Ladegeräte mit Version 1.3 sowie Solarstrom, Batterien, Wärmepumpen und Warmwasserbereiter mit 1.4
+- Für Solar und Batterien zeigen die Zertifizierungsdaten erste Einträge, doch diese Seite konnte weder Wechselrichter noch Heimspeicher noch Heizungs-Wärmepumpe mit diesen Gerätetypen zum Kauf benennen
+- Wärmepumpen-Thermostate und Klimageräte mit Matter sind nicht dasselbe wie ein Matter-Wärmepumpengerät
+- Die Unterstützung der Steuerungen ist uneinheitlich: Homey nennt Unterstützung für Solarmodule, Wärmepumpen und E-Auto-Ladegeräte, die Matter-Dokumentation von Home Assistant nennt nichts zu Solar, Batterie oder Wärmepumpe. Im Quellcode gibt es allerdings Testgeräte für Matter-Solar- und Batteriewer
+- Wer jetzt etwas Funktionierendes will, nutzt Monitoring per Stromwandlerzange oder lokaler Hersteller-API
+- **Die Energie-Gerätetypen von Matter beschreiben, was ein Produkt meldet, etwa Leistung, Energie und Betriebszustand, und welche Befehle es annehmen darf. Ein Gerätetyp in der Spezifikation ist eine Vorlage für Hersteller, kein Beleg, dass es ein Produkt gibt.**
+- Die Spezifikation umfasst Solarstrom (Wechselrichter, Modulfelder und hybride Solar-Batterie-Systeme), Batteriespeicher, Wärmepumpen, Warmwasserbereiter, E-Auto-Ladegeräte (EVSE genannt) und eine Funktion namens Device Energy Management, mit der eine Steuerung beeinflussen kann, wann ein Gerät Strom
+- Eine Steuerung bietet nur, was sie umgesetzt hat. Ein zertifiziertes Gerät kann sich ins Netz einbinden lassen, während eine App wenige oder keine Energiewerte zeigt; prüfen Sie daher die Plattform vor dem Kauf.
+- Rechnen Sie anfangs mit Teilumsetzungen: Ein Produkt kann Werte melden, ohne jeden Befehl anzunehmen, den der Gerätetyp erlaubt.
+- Wie sich die Spezifikation seit Matter 1.3 entwickelt hat
+- **Matter 1.3 brachte E-Auto-Laden und Energiemeldungen, 1.4 die Gerätetypen Solar, Batterie, Wärmepumpe und Warmwasserbereiter, 1.5 Tarif- und Netzlimit-Daten und 1.6 Thermostat Suggestions. Die Spezifikation ist schneller als die Produkte.**
+- Matter 1.3 (2024): ergänzte die Unterstützung für E-Auto-Ladegeräte und Energiemeldungen. Die CSA kündigte Gerätetypen für Solar, Batterie, Wärmepumpe und Warmwasserbereiter an.
+- Matter 1.4 (2024): ergänzte die Gerätetypen Solarstrom, Batterie, Wärmepumpe und Warmwasserbereiter sowie Device Energy Management.
+- Matter 1.5 (2025): ergänzte einen Gerätetyp für elektrische Energietarife, damit Versorger Preis- und CO₂-Intensitätsdaten senden können, außerdem besseres Smart Metering, die Übermittlung von Netzanschluss- und Leistungsgrenzen sowie Verbesserungen beim E-Auto-Laden.
+- Matter 1.6 (2026): Schwerpunkt auf NFC-Inbetriebnahme, Joint Fabric und Thermostat Suggestions. Einen neuen Gerätetyp für Wechselrichter, Batterien oder Wärmepumpen bringt es nicht.
+- Wechselrichter und Batterien: der Stand
+- **Eine Auswertung des Zertifizierungsregisters durch MatterCatalog zählt zwei zertifizierte Solar- und Batteriemodelle mit Matter 1.4 und nennt keines davon; diese Seite kann daher für keinen bestimmten Wechselrichter oder Speicher sagen, dass er es unterstützt.**
+- Dieselbe Website führt in ihrem eigenen Produktkatalog keinen Solarwechselrichter und keinen Heimspeicher. Ein Zertifikat hält fest, dass ein Modell die Prüfung bestanden hat, nicht dass es in Ihrem Land verkauft wird.
+- Ein Anbieter eines Matter-Energie-Hubs sagte 2025 dem Blog Matter Smart Home, er habe bisher keine echten Energieprodukte mit dieser Integration im Markt gefunden.
+- Die Produktdatenbank der CSA zeigt auch Matter-Energie-Gateways, etwa von Panasonic. Ein Gateway ist weder Wechselrichter noch Batterie.
+- Gibt es ein passendes Produkt und unterstützt Ihre App es, könnten Automatisierungen auf Erzeugung und Batteriestand reagieren, wie im Überblick zum lokalen Energiemanagement.
+- Ändern Sie Netzeinspeisung, Ladegrenzen oder Batterieeinstellungen nicht in einer Weise, die Hersteller oder Netzbetreiber nicht erlauben. Verdrahtung und Netzanschluss gehören in die Hände einer Elektrofachkraft. Dieser Artikel ist eine allgemeine Information, keine Elektro- oder Rechtsberatung.
+- **Die Zertifizierungsdaten enthalten viele Klimageräte und einige Wärmepumpen-Thermostate, doch diese Seite fand keine Heizungs-Wärmepumpe, die sich als Matter-Wärmepumpengerät zertifiziert benennen ließe.**
+- MatterCatalog fasst Klimageräte und Wärmepumpen in einer Kategorie mit mehr als 200 zertifizierten Modellen zusammen, die Raumklimageräte nicht von Heizungs-Wärmepumpen trennt.
+- Beispiel: Das Zertifizierungsregister führt die Bosch Climate 2200i mit dem Gerätetyp Raumklimagerät, nicht Wärmepumpe.
+- Die CSA-Datenbank führt Einträge namens Smart Heat Pump von Tuya, beschrieben als smarte Thermostate für Wärmepumpensysteme. Ein Thermostat steuert die Heizung; es ist nicht die Wärmepumpe, die sich als Matter-Wärmepumpe meldet.
+- Ist Ihre Wärmepumpe nur über die Hersteller-App oder eine lokale API erreichbar, bleibt das vorerst der praktische Weg.
+- Arbeiten an Heizung, Kältemittel und Netzspannung einer Wärmepumpe darf nur ein qualifizierter Fachbetrieb ausführen. Automatisierungen dürfen Schutzfunktionen des Herstellers wie Abtauung, Mindestlaufzeiten oder Frostschutz nicht übersteuern. Prüfen Sie die Garantiebedingungen, bevor Sie eine Fremd
+- **Monitoring liest Verbrauchs- oder Erzeugungsdaten über eine Stromwandlerzange oder eine lokale Hersteller-API und funktioniert heute. Die Matter-Steuerung von Wechselrichter, Batterie oder Wärmepumpe setzt ein zertifiziertes Produkt und eine Steuerung voraus, die dessen Gerätetyp unterstützt.**
+- Unser Home-Assistant-Leitfaden für Balkonsolar behandelt das Monitoring: Er liest die Wechselrichterleistung in Home Assistant ein. Das funktioniert jetzt und bleibt die praktische Option.
+- Mit einem passenden zertifizierten Produkt und einer Steuerung, die dessen Gerätetyp unterstützt, könnte Matter lokale Steuerung ohne herstellerspezifische Integration bringen. Wie viel davon möglich ist, hängt von beiden ab.
+- Bis dahin ist der Monitoring-Ansatz aus den Balkonsolar-Leitfäden der verlässliche Einstieg. Betrachten Sie Matter-Energieunterstützung als mögliche spätere Ergänzung.
+- Was Sie vor dem Kauf prüfen sollten
+- **Kaufen Sie nach dem, was ein Produkt heute kann, und behandeln Sie Matter-Energieunterstützung als geprüften Bonus statt als Versprechen.**
+- Suchen Sie die genaue Modellnummer in der CSA-Produktdatenbank und notieren Sie Zertifikats-ID und Produkttyp. Ein Matter-Logo allein nennt den Gerätetyp nicht.
+- Prüfen Sie, ob Ihre Steuerungs-App diesen Gerätetyp unterstützt: Lesen Sie die aktuelle Dokumentation, nicht nur die Matter-Versionsnummer.
+- Fragen Sie den Hersteller, welche Werte und Befehle über Matter funktionieren und ob ein Firmware-Update nötig ist.
+- Fragen Sie, ob das Produkt über eine lokale API nutzbar bleibt, falls die Matter-Unterstützung nicht reicht.
+- Lassen Sie Wechselrichter und Speicher von einer Elektrofachkraft planen und melden Sie die Anlage dort an, wo Netzbetreiber oder Behörden es verlangen.
+- Arbeiten an Netzverdrahtung, Wechselrichtern, Batterien und Wärmepumpen können Stromschlag, Brand oder Schäden verursachen. Beauftragen Sie eine Elektrofachkraft oder einen Fachbetrieb und beachten Sie Herstellerangaben und örtliche Vorschriften. Diese Seite ist keine Elektro- oder Rechtsberatung.
+- Die Spezifikation tut es: Solarstrom ist seit Matter 1.4 ein Gerätetyp. Käufliche Hardware ist eine andere Frage. Eine Drittanbieter-Auswertung des Registers zählt zwei zertifizierte Solar- oder Batteriemodelle, ohne sie zu nennen, und diese Seite fand keinen Wechselrichter, den sie benennen könnte.
+- Ein Matter-Thermostat, das Ihre Heizung regelt, lässt sich wie jedes andere Thermostat steuern. Die Wärmepumpe selbst als Matter-Wärmepumpengerät zu steuern ist etwas anderes: Diese Seite fand kein zertifiziertes Produkt, das sie nennen könnte, und die Matter-Dokumentation von Home Assistant beschre
+- Nein. Diese Leitfäden behandeln das Einlesen von Wechselrichterdaten in Home Assistant zur Überwachung, was heute funktioniert. Dieser Artikel behandelt native Matter-Energiegerätetypen, für die zertifizierte Hardware selten ist.
+- Dann erscheint er nicht als Matter-Energiegerät. Monitoring über eine lokale Hersteller-API oder eine Stromwandlerzange ist der übliche Weg für Verbrauchsübersicht und einfache Automatisierung; siehe die Integrationsleitfäden zu Balkonsolar.
+- Nicht unbedingt, verlassen Sie sich aber nicht auf ein Update. Ob vorhandene Hardware Matter erhält, entscheidet Ihr Hersteller. Lassen Sie es sich schriftlich bestätigen oder warten Sie auf ein Zertifikat, bevor Sie wegen dieser Funktion etwas kaufen.
+- Funktioniert Matter-Energieunterstützung auch bei einem Speicher ohne Solarmodule?
+- In der Spezifikation ja: Batteriespeicher ist ein eigener Gerätetyp. In der Praxis braucht es einen zertifizierten Speicher und eine Steuerung, die den Typ unterstützt, und diese Seite fand keinen Speicher, den sie nennen könnte.
+- Stellt Ihr Hub Werte von Wechselrichter, Speicher oder Wärmepumpe als normale Entitäten bereit, kann eine lokale-LLM-Automatisierung sie wie andere Daten nutzen. Sicherheitsrelevante Schaltvorgänge gehören in feste Regeln, nicht in Modellausgaben.
+- Wo prüfe ich die Matter-Zertifizierung eines bestimmten Produkts?
+- Suchen Sie das genaue Modell in der Produktdatenbank der Connectivity Standards Alliance oder im Zertifizierungsregister und lesen Sie den eingetragenen Gerätetyp. Werbetexte wie Matter-kompatibel sagen nicht, welche Energiefunktionen enthalten sind.
+- Matter 1.4, veröffentlicht 2024 von der Connectivity Standards Alliance. E-Auto-Ladegeräte kamen mit Matter 1.3. Matter 1.5 (2025) und 1.6 (2026) ergänzten Tarif-, Netzlimit- und Thermostatfunktionen, aber keinen neuen Gerätetyp für Wechselrichter oder Wärmepumpen.
+- Nicht direkt. Matter 1.6 bringt Thermostat Suggestions, womit ein Thermostat Vorschläge eines Smart-Home-Ökosystems gegen Ihre Präferenzen abwägt, bevor er handelt, und ein Produkt muss das umsetzen.
+- Welche Smart-Home-Plattformen unterstützen Matter-Energiegeräte?
+- Das ist unterschiedlich. Homey meldete die Matter-1.5-Zertifizierung mit Unterstützung für E-Auto-Ladegeräte, Wärmepumpen und Solarmodule. Home Assistant dokumentiert unter den Energiegeräten eine Boost-Aktion für Warmwasserbereiter. Die Alexa-Liste unterstützter Matter-Kategorien nennt keine Katego
+- Welche Wechselrichter arbeiten heute mit Smart Metern, Wärmepumpen und Energiemanagementsystemen zusammen?
+- Außerhalb von Matter hängt das vom Ökosystem des Herstellers und seinen Schnittstellen ab. SMA gibt zum Beispiel an, kompatible Wärmepumpen in seine Heimenergielösung einzubinden. Fragen Sie jeden Hersteller, welche Zähler und Wärmepumpen unterstützt werden und ob es eine lokale API gibt.
+- [CSA: Ankündigung Matter 1.3](https://csa-iot.org/newsroom/matter-enabling-universal-grid-friendly-integration-for-energy-smart-appliances-and-more/) und [Matter 1.4](https://csa-iot.org/newsroom/matter-1-4-enables-more-capable-smart-homes/) (englisch)
+- [CSA: Matter 1.5](https://csa-iot.org/newsroom/matter-1-5-introduces-cameras-closures-and-enhanced-energy-management-capabilities/) und [Matter 1.6](https://csa-iot.org/newsroom/matter-1-6-enables-more-intuitive-setup-multi-ecosystem-experiences-and-context-driven-control/) (englisch)
+- [CSA-Produktdatenbank](https://csa-iot.org/csa-iot_products/) und [Registereintrag zur Bosch Climate 2200i](https://on.dcl.csa-iot.org/dcl/model/models/4617/32864)
+- [MatterCatalog: zertifizierte Modelle je Matter-Version](https://mattercatalog.com/blog/matter-versions-explained), [Energiegeräte](https://mattercatalog.com/blog/matter-energy-management-devices) und [Klimageräte und Wärmepumpen](https://mattercatalog.com/matter-certified/air-conditioners-and-heat-
+- [Matter Smart Home: Energiemanagement mit Matter](https://matter-smarthome.de/produkte/energiemanagement-mit-matter-out-of-the-box/)
+- [Matter-Dokumentation von Home Assistant](https://www.home-assistant.io/integrations/matter/), [Alexa-Matter-Kategorien](https://developer.amazon.com/en-US/docs/alexa/smarthome/matter-support.html) und [Matter Alpha zu Homey](https://www.matteralpha.com/news/homey-matter-1-5-upgrade-ev-chargers-heat
+- [Matter-Testgeräte im Quellcode von Home Assistant](https://github.com/home-assistant/core/tree/dev/tests/components/matter/fixtures/nodes)
+- [SMA Home Energy Solution](https://www.sma.de/sma-home-energy-solution)
+- [Beste Balkonsolar-Mikrowechselrichter](/de/balcony-solar/best-balcony-solar-microinverters) — aktuelle Wechselrichter-Hardware, die schon heute funktioniert
+- [Home Assistant + Balkonsolar, ohne Cloud](/de/balcony-solar/home-assistant-balcony-solar-no-cloud) — der reine Monitoring-Integrationspfad, der schon heute funktioniert
+- Matter solaire et pompe à chaleur : encore tôt (2026)
+- Matter solaire et pompe à chaleur : encore tôt (2026)
+- La spécification Matter prévoit des types d\'appareils pour le solaire, les batteries domestiques et les pompes à chaleur depuis la version 1.4 ; les bornes de recharge sont arrivées une version plus tôt, avec la 1.3. Acheter du matériel qui les utilise est une autre affaire : pour le solaire et les
+- Matter solaire et pompe à chaleur (Matter Solar) : types prévus depuis la version 1.4, mais matériel certifié encore rare. À vérifier avant d\'acheter.
+- Matter solaire et pompe à chaleur : les types existent, le matériel certifié reste rare. À vérifier avant d\'acheter.
+- **Il est encore tôt. Matter prévoit le solaire, les batteries et les pompes à chaleur depuis la 1.4, mais aucun appareil achetable avec ces types n\'a pu être nommé.** Solaire et batteries : de premières entrées seulement ; aucune trouvée pour une pompe à chaleur de chauffage.
+- Puis-je piloter localement avec Matter mon onduleur solaire ou ma pompe à chaleur aujourd\'hui ?
+- Dans la plupart des foyers, pas encore. La spécification prévoit le solaire, les batteries et les pompes à chaleur depuis Matter 1.4, et les bornes de recharge depuis la 1.3. Un décompte tiers du registre de certification de la Connectivity Standards Alliance recense deux modèles solaires ou batteri
+- Le solaire, la batterie et la pompe à chaleur sont arrivés avec Matter 1.4, les bornes de recharge avec Matter 1.3
+- Pour le solaire et les batteries, seulement de premières entrées, et un certificat ne signifie pas qu\'un produit est en vente chez vous
+- Votre application doit aussi prendre en charge le type d\'appareil ; les plateformes diffèrent
+- La surveillance par pince ampèremétrique ou API locale du fabricant fonctionne dès aujourd\'hui sans Matter énergie
+- Comment la spécification a évolué depuis Matter 1.3
+- Onduleurs et batteries : la situation
+- Pompes à chaleur : la situation
+- À vérifier avant d\'acheter
+- Matter prévoit le solaire, les batteries et les pompes à chaleur depuis la version 1.4, mais le matériel certifié est rare et la prise en charge inégale : vérifiez les deux avant d\'acheter.
+- Matter est un langage commun qui permet aux objets connectés de parler à une box ou à une application. Il a désormais des mots pour les onduleurs solaires, les batteries, les pompes à chaleur et les bornes de recharge. Un mot dans le langage ne veut pas dire qu\'un fabricant vend un appareil qui le 
+- Matter a ajouté les bornes de recharge avec la version 1.3, puis le solaire, les batteries, les pompes à chaleur et les chauffe-eau avec la 1.4
+- Pour le solaire et les batteries, les registres montrent de premières entrées, mais cette page n\'a pu nommer aucun onduleur, batterie ou pompe à chaleur de chauffage achetable avec ces types
+- Un thermostat de pompe à chaleur ou un climatiseur compatible Matter n\'est pas la même chose qu\'une pompe à chaleur Matter
+- La prise en charge est inégale : Homey annonce le solaire, les pompes à chaleur et les bornes, tandis que la documentation Matter de Home Assistant ne mentionne rien pour le solaire, la batterie ou la pompe à chaleur. Son code source contient toutefois des appareils de test pour les mesures solaires
+- Pour une solution qui fonctionne maintenant, utilisez la surveillance par pince ampèremétrique ou API locale du fabricant
+- **Les types d\'appareils énergétiques de Matter décrivent ce qu\'un produit remonte, comme la puissance, l\'énergie et l\'état de fonctionnement, et les commandes qu\'il peut accepter. Un type dans la spécification est un gabarit pour les fabricants, pas la preuve qu\'un produit existe.**
+- La spécification couvre le solaire (onduleurs, champs de panneaux et systèmes hybrides solaire et batterie), le stockage par batterie, les pompes à chaleur, les chauffe-eau, les bornes de recharge (EVSE) et une fonction Device Energy Management qui permet à un contrôleur d\'ajuster le moment où un a
+- Un contrôleur n\'offre que ce qu\'il a implémenté. Un appareil certifié peut être ajouté au réseau alors qu\'une application n\'affiche que peu ou pas de mesures d\'énergie : vérifiez la plateforme avant d\'acheter.
+- Attendez-vous d\'abord à des implémentations partielles : un produit peut remonter des mesures sans accepter toutes les commandes prévues par le type.
+- Comment la spécification a évolué depuis Matter 1.3
+- **Matter 1.3 a apporté la recharge et la remontée d\'énergie, la 1.4 les types solaire, batterie, pompe à chaleur et chauffe-eau, la 1.5 les tarifs et limites de réseau et la 1.6 Thermostat Suggestions. La spécification va plus vite que les produits.**
+- Matter 1.3 (2024) : prise en charge des bornes de recharge et de la remontée d\'énergie. La CSA annonçait ensuite les types solaire, batterie, pompe à chaleur et chauffe-eau.
+- Matter 1.4 (2024) : ajout des types solaire, batterie, pompe à chaleur et chauffe-eau, ainsi que de Device Energy Management.
+- Matter 1.5 (2025) : ajout d\'un type tarif d\'électricité pour que les fournisseurs transmettent prix et intensité carbone, meilleur comptage intelligent, partage des limites de raccordement et de puissance, et améliorations pour la recharge.
+- Matter 1.6 (2026) : mise en service par NFC, Joint Fabric et Thermostat Suggestions. Aucun nouveau type pour les onduleurs, batteries ou pompes à chaleur.
+- Onduleurs et batteries : la situation
+- **Un décompte du registre de certification par MatterCatalog recense deux modèles solaires et batteries certifiés en Matter 1.4 sans en nommer aucun : cette page ne peut donc affirmer qu\'un onduleur ou une batterie précis le prend en charge.**
+- Le même site ne liste aucun onduleur solaire ni batterie domestique dans son propre catalogue. Un certificat atteste qu\'un modèle a passé les tests, pas qu\'il est vendu dans votre pays.
+- Un éditeur de hub énergie Matter a déclaré en 2025 au blog Matter Smart Home n\'avoir encore trouvé sur le marché aucun vrai produit énergétique avec cette intégration.
+- La base de produits de la CSA montre aussi des passerelles énergie Matter, par exemple de Panasonic. Une passerelle n\'est ni un onduleur ni une batterie.
+- Avec un produit adapté et une application qui le prend en charge, des automatisations pourraient réagir à la production et à l\'état de la batterie, comme dans la synthèse sur la gestion locale de l\'énergie.
+- Ne modifiez pas l\'injection sur le réseau, les limites de charge ou les réglages de batterie d\'une façon non autorisée par le fabricant ou le gestionnaire de réseau. Le câblage et le raccordement relèvent d\'un électricien qualifié. Cet article est une information générale, pas un conseil électriq
+- Pompes à chaleur : la situation
+- **Les registres contiennent de nombreux climatiseurs et quelques thermostats pour pompes à chaleur, mais cette page n\'a trouvé aucune pompe à chaleur de chauffage qu\'elle puisse désigner comme certifiée en tant que pompe à chaleur Matter.**
+- MatterCatalog regroupe climatiseurs et pompes à chaleur dans une catégorie de plus de 200 modèles certifiés, qui ne sépare pas les climatiseurs de pièce des pompes à chaleur de chauffage.
+- Exemple : le registre de certification enregistre le Bosch Climate 2200i comme climatiseur de pièce, et non comme pompe à chaleur.
+- La base de la CSA liste des entrées Smart Heat Pump de Tuya, décrites comme des thermostats intelligents pour systèmes à pompe à chaleur. Un thermostat pilote le chauffage ; ce n\'est pas la pompe à chaleur qui se déclare comme pompe à chaleur Matter.
+- Si votre pompe à chaleur n\'est accessible que par l\'application du fabricant ou une API locale, c\'est pour l\'instant la voie pratique.
+- Les interventions sur le chauffage, le fluide frigorigène et le secteur d\'une pompe à chaleur doivent être confiées à un installateur qualifié. Les automatisations ne doivent pas contourner les protections du fabricant, comme le dégivrage, les durées minimales de fonctionnement ou le hors-gel. Véri
+- **La surveillance lit les données de consommation ou de production via une pince ampèremétrique ou une API locale et fonctionne aujourd\'hui. Le pilotage Matter d\'un onduleur, d\'une batterie ou d\'une pompe à chaleur exige un produit certifié et un contrôleur qui prend en charge son type.**
+- Notre guide Home Assistant pour le solaire de balcon porte sur la surveillance : il lit la production de l’onduleur dans Home Assistant. Cela fonctionne maintenant et reste l\'option pratique.
+- Avec un produit certifié adapté et un contrôleur qui prend en charge son type, Matter pourrait apporter un pilotage local sans intégration propre au fabricant. L\'étendue dépend des deux.
+- D\'ici là, l\'approche de surveillance des guides solaire de balcon est le point de départ fiable. Considérez Matter énergie comme un ajout possible plus tard.
+- À vérifier avant d\'acheter
+- **Achetez pour ce que le produit fait aujourd\'hui et considérez Matter énergie comme un bonus vérifié, pas comme une promesse.**
+- Cherchez la référence exacte dans la base de produits de la CSA et notez l\'identifiant du certificat et le type de produit. Un logo Matter seul n\'indique pas le type d\'appareil.
+- Vérifiez que votre application prend en charge ce type : lisez sa documentation à jour, pas seulement le numéro de version Matter.
+- Demandez au fabricant quelles mesures et commandes passent par Matter et s\'il faut une mise à jour du micrologiciel.
+- Demandez si le produit reste utilisable via une API locale si la prise en charge Matter est insuffisante.
+- Faites étudier l\'onduleur et la batterie par un électricien qualifié et déclarez l\'installation là où le gestionnaire de réseau ou l\'administration l\'exigent.
+- Les travaux sur le câblage secteur, les onduleurs, les batteries et les pompes à chaleur exposent à l\'électrocution, à l\'incendie ou à des dommages. Faites appel à un électricien ou installateur qualifié et respectez les consignes du fabricant et la réglementation locale. Cette page n\'est pas un 
+- La spécification, oui : le solaire est un type d\'appareil depuis Matter 1.4. Le matériel achetable est une autre question. Un décompte tiers du registre recense deux modèles solaires ou batteries certifiés sans les nommer, et cette page n\'a trouvé aucun onduleur qu\'elle puisse nommer. Vérifiez le
+- Puis-je régler la température de ma pompe à chaleur depuis Home Assistant via Matter ?
+- Un thermostat Matter qui commande votre chauffage se pilote comme tout autre thermostat. Piloter la pompe à chaleur elle-même en tant que pompe à chaleur Matter est différent : cette page n\'a trouvé aucun produit certifié à citer, et la documentation Matter de Home Assistant ne décrit aucune gestio
+- Est-ce la même chose que les guides d\'intégration Home Assistant du solaire de balcon ?
+- Non. Ces guides portent sur la lecture des données d\'onduleur dans Home Assistant pour la surveillance, qui fonctionne aujourd\'hui. Cet article traite des types d\'appareils énergétiques Matter, pour lesquels le matériel certifié est rare.
+- Il n\'apparaîtra pas comme appareil énergétique Matter. La surveillance via une API locale du fabricant ou une pince ampèremétrique est la voie habituelle pour suivre la consommation et automatiser simplement ; voyez les guides d\'intégration du solaire de balcon.
+- Faut-il un nouvel onduleur pour avoir Matter ?
+- Pas forcément, mais ne comptez pas sur une mise à jour. C\'est le fabricant qui décide si un matériel existant recevra Matter : demandez une réponse écrite ou attendez un certificat avant d\'acheter pour cette fonction.
+- Matter énergie fonctionne-t-il avec une batterie sans panneaux solaires ?
+- Dans la spécification, oui : le stockage par batterie est un type à part. En pratique, il faut une batterie certifiée et un contrôleur compatible, et cette page n\'a trouvé aucune batterie qu\'elle puisse nommer.
+- Une automatisation peut-elle combiner les données énergie Matter avec un LLM local ?
+- Si votre box expose les mesures de l\'onduleur, de la batterie ou de la pompe à chaleur comme des entités ordinaires, une automatisation avec LLM local peut les utiliser comme les autres données. Gardez les commutations liées à la sécurité dans des règles fixes, pas dans les réponses d\'un modèle.
+- Où vérifier la certification Matter d\'un produit précis ?
+- Cherchez le modèle exact dans la base de produits de la Connectivity Standards Alliance ou dans le registre de certification et lisez le type d\'appareil inscrit. Une mention compatible Matter ne dit pas quelles fonctions énergie sont incluses.
+- Quelle version de Matter a ajouté les onduleurs solaires et les pompes à chaleur ?
+- Matter 1.4, publiée en 2024 par la Connectivity Standards Alliance. Les bornes de recharge sont arrivées avec Matter 1.3. Matter 1.5 (2025) et 1.6 (2026) ont ajouté tarifs, limites de réseau et fonctions de thermostat, sans nouveau type d\'onduleur ou de pompe à chaleur.
+- Pas directement. Matter 1.6 ajoute Thermostat Suggestions, qui permet à un thermostat de mettre en balance les suggestions d\'un écosystème domotique et vos préférences avant d\'agir, et un produit doit l\'implémenter.
+- Quelles plateformes prennent en charge les appareils énergie Matter ?
+- Cela varie. Homey a annoncé sa certification Matter 1.5 avec bornes de recharge, pompes à chaleur et panneaux solaires. Home Assistant documente une action boost pour chauffe-eau parmi les appareils énergie. La liste Alexa des catégories Matter ne mentionne ni solaire, ni batterie, ni borne. Consult
+- Quels onduleurs fonctionnent aujourd\'hui avec compteurs intelligents, pompes à chaleur et gestion d\'énergie ?
+- Hors Matter, cela dépend de l\'écosystème du fabricant et de ses interfaces. SMA indique par exemple intégrer les pompes à chaleur compatibles dans sa solution énergétique. Demandez à chaque fabricant quels compteurs et pompes sont pris en charge et s\'il existe une API locale.
+- [CSA : annonce de Matter 1.3](https://csa-iot.org/newsroom/matter-enabling-universal-grid-friendly-integration-for-energy-smart-appliances-and-more/) et [Matter 1.4](https://csa-iot.org/newsroom/matter-1-4-enables-more-capable-smart-homes/) (en anglais)
+- [CSA : Matter 1.5](https://csa-iot.org/newsroom/matter-1-5-introduces-cameras-closures-and-enhanced-energy-management-capabilities/) et [Matter 1.6](https://csa-iot.org/newsroom/matter-1-6-enables-more-intuitive-setup-multi-ecosystem-experiences-and-context-driven-control/) (en anglais)
+- [Base de produits de la CSA](https://csa-iot.org/csa-iot_products/) et [fiche du registre pour le Bosch Climate 2200i](https://on.dcl.csa-iot.org/dcl/model/models/4617/32864)
+- [MatterCatalog : modèles certifiés par version](https://mattercatalog.com/blog/matter-versions-explained), [appareils énergie](https://mattercatalog.com/blog/matter-energy-management-devices) et [climatiseurs et pompes à chaleur](https://mattercatalog.com/matter-certified/air-conditioners-and-heat-p
+- [Matter Smart Home : gestion de l\'énergie avec Matter](https://matter-smarthome.de/en/products/energy-management-with-matter-out-of-the-box/) (en anglais)
+- [Documentation Matter de Home Assistant](https://www.home-assistant.io/integrations/matter/), [catégories Matter d\'Alexa](https://developer.amazon.com/en-US/docs/alexa/smarthome/matter-support.html) et [Matter Alpha sur Homey](https://www.matteralpha.com/news/homey-matter-1-5-upgrade-ev-chargers-he
+- [Appareils de test Matter dans le code de Home Assistant](https://github.com/home-assistant/core/tree/dev/tests/components/matter/fixtures/nodes)
+- [SMA Home Energy Solution](https://www.sma.de/fr/sma-home-energy-solution)
+- [Meilleurs micro-onduleurs solaires de balcon](/fr/balcony-solar/best-balcony-solar-microinverters) — choix de matériel onduleur actuel qui fonctionne dès aujourd\'hui
+- [Home Assistant + solaire de balcon, sans cloud](/fr/balcony-solar/home-assistant-balcony-solar-no-cloud) — la voie d\'intégration de surveillance seule qui fonctionne dès aujourd\'hui
+- Matterの太陽光・ヒートポンプ対応はまだ初期（2026年）
+- Matter対応の太陽光・ヒートポンプはまだ初期（2026年）
+- Matterの仕様には、バージョン1.4から太陽光発電、家庭用蓄電池、ヒートポンプのデバイスタイプがあります。EV充電器はその前の1.3で追加されました。ただし対応製品を買えるかは別の話です。太陽光と蓄電池の認証記録はまだ最初の登録だけで、アプリ側の対応もまちまちです。本記事では、仕様が定義する内容、認証記録の状況、購入前の確認点、そしてこれらのデバイスタイプなしで動く監視専用の構成との違いを解説します。
+- Matterの太陽光・ヒートポンプ対応は1.4で仕様化されましたが、認証済み製品はまだ少なく、アプリ対応も不揃いです。購入前に確認すべき点を整理します。
+- Matterには太陽光とヒートポンプのデバイスタイプがありますが、認証済み製品はまだ少数です。購入前の確認点をまとめました。
+- home assistant matter 太陽光
+- **まだ初期段階です。Matterにはバージョン1.4から太陽光、蓄電池、ヒートポンプのデバイスタイプがありますが、本ページの調査では、これらに対応して購入できるインバーター、家庭用蓄電池、暖房用ヒートポンプを一つも特定できませんでした。** 太陽光と蓄電池の認証記録は最初の登録にとどまり、暖房用ヒートポンプの登録は見つかりませんでした。
+- 太陽光インバーターやヒートポンプを、今すぐMatterでローカル制御できますか？
+- ほとんどの家庭ではまだできません。仕様にはMatter 1.4から太陽光、蓄電池、ヒートポンプが、1.3からEV充電器があります。Connectivity Standards Allianceの認証台帳を第三者が集計したところ、太陽光または蓄電池の認証モデルは2件ですが製品名は示されていません。本ページでは、これらのデバイスタイプで購入できると名指しできるインバーター、蓄電池、暖房用ヒートポンプは見つかりませんでした。購入前に認証情報と操作アプリを確認してください。
+- 太陽光・蓄電池・ヒートポンプはMatter 1.4、EV充電器はMatter 1.3で追加
+- 太陽光と蓄電池の認証記録はまだ最初の登録段階で、認証があってもお住まいの地域で販売されているとは限らない
+- 操作アプリ側もそのデバイスタイプに対応している必要があり、対応状況はプラットフォームで異なる
+- CTクランプやメーカーのローカルAPIによる監視は、Matterのエネルギー対応なしで今日使える
+- Matterにはバージョン1.4から太陽光、蓄電池、ヒートポンプのデバイスタイプがありますが、認証済み製品は少なく操作側の対応も不揃いなので、購入前に両方を確認してください。
+- Matterは、スマート機器がハブやアプリと会話するための共通言語です。今では太陽光インバーター、家庭用蓄電池、ヒートポンプ、EV充電器を表す言葉があります。言葉があっても、メーカーがそれを話す機器を売っているとは限らず、アプリが理解できるとも限りません。
+- Matterは1.3でEV充電器を、1.4で太陽光、蓄電池、ヒートポンプ、給湯器を追加しました
+- 太陽光と蓄電池には最初の認証登録がありますが、本ページではこれらのタイプで購入できるインバーター、蓄電池、暖房用ヒートポンプを特定できませんでした
+- Matter対応のヒートポンプ用サーモスタットやエアコンは、Matterのヒートポンプ機器とは別物です
+- 対応はまちまちで、Homeyは太陽光パネル、ヒートポンプ、EV充電器への対応を表明していますが、Home AssistantのMatterドキュメントには太陽光、蓄電池、ヒートポンプの扱いの記載がありません。ただしソースコードにはMatterの太陽光・蓄電池の値を扱うテスト用機器があるため、お使いのバージョンで確認してください
+- 今すぐ使いたい場合は、CTクランプかメーカーのローカルAPIによる監視を使います
+- **Matterのエネルギー系デバイスタイプは、電力、電力量、動作状態など製品が報告する内容と、受け付けられる命令を定義します。仕様上のデバイスタイプはメーカー向けのひな形であり、製品が存在する証拠ではありません。**
+- 仕様は太陽光発電（インバーター、パネルアレイ、太陽光と蓄電のハイブリッド）、蓄電池、ヒートポンプ、給湯器、EV充電器（EVSE）、そして機器が電力を使うタイミングを調整できるDevice Energy Managementを対象にしています。
+- 操作側は実装した機能しか提供しません。認証済み機器がネットワークに追加できても、アプリにエネルギー値がほとんど表示されないことがあるため、購入前にプラットフォームを確認してください。
+- 当初は部分的な実装を想定してください。値は報告しても、デバイスタイプが許すすべての命令を受け付けるとは限りません。
+- **Matter 1.3でEV充電とエネルギー報告が、1.4で太陽光・蓄電池・ヒートポンプ・給湯器のデバイスタイプが、1.5で料金と系統制限のデータが、1.6でThermostat Suggestionsが加わりました。仕様は製品より先に進んでいます。**
+- Matter 1.3（2024年）：EV充電器とエネルギー報告に対応。CSAは太陽光、蓄電池、ヒートポンプ、給湯器のデバイスタイプが今後続くと説明しました。
+- Matter 1.4（2024年）：太陽光、蓄電池、ヒートポンプ、給湯器のデバイスタイプとDevice Energy Managementを追加。
+- Matter 1.5（2025年）：電力会社が料金と炭素強度を送れる電気料金のデバイスタイプ、スマートメーター機能の改善、系統接続と出力制限の共有、EV充電の強化を追加。
+- Matter 1.6（2026年）：NFCによる初期設定、Joint Fabric、Thermostat Suggestionsが中心。インバーター、蓄電池、ヒートポンプの新しいデバイスタイプはありません。
+- **MatterCatalogによる認証台帳の集計では、Matter 1.4の太陽光・蓄電池の認証モデルは2件ですが製品名は示されていないため、特定のインバーターや蓄電池が対応しているとは本ページでは言えません。**
+- 同サイトの製品カタログには、太陽光インバーターも家庭用蓄電池も掲載されていません。認証はモデルが試験に合格した記録であり、お住まいの国で販売されている意味ではありません。
+- Matterのエネルギーハブを提供する企業は2025年にブログMatter Smart Homeに対し、この連携を持つ実際のエネルギー製品はまだ市場で見つからないと述べています。
+- CSAの製品データベースには、Panasonicなどのエネルギーゲートウェイも掲載されています。ゲートウェイはインバーターでも蓄電池でもありません。
+- 適した製品があり、アプリが対応すれば、ローカルエネルギー管理の概要記事のように発電量や蓄電状態に応じた自動化が可能になり得ます。
+- 系統への逆潮流、充電上限、蓄電池の設定は、メーカーや送配電事業者が認めない形で変更しないでください。配線と系統連系の作業は有資格の電気工事士に依頼してください。本記事は一般的な情報であり、電気工事や法律に関する助言ではありません。
+- **認証記録には多くのエアコンと一部のヒートポンプ用サーモスタットがありますが、本ページではMatterのヒートポンプ機器として認証されたと名指しできる暖房用ヒートポンプは見つかりませんでした。**
+- MatterCatalogはエアコンとヒートポンプを1つの分類にまとめ、200を超える認証モデルを掲載していますが、ルームエアコンと暖房用ヒートポンプは区別されていません。
+- 例：認証台帳ではBosch Climate 2200iはヒートポンプではなくルームエアコンのデバイスタイプで登録されています。
+- CSAのデータベースにはTuyaのSmart Heat Pumpという登録があり、ヒートポンプシステム向けのスマートサーモスタットと説明されています。サーモスタットは暖房を制御する機器で、ヒートポンプ自体がMatterのヒートポンプとして名乗るものではありません。
+- ヒートポンプがメーカーアプリやローカルAPIでしか接続できない場合は、当面それが現実的な方法です。
+- ヒートポンプの暖房配管、冷媒、電源に関わる作業は有資格の施工業者に依頼してください。自動化で除霜、最低運転時間、凍結防止などメーカーの保護機能を上書きしないでください。第三者の制御を追加する前に保証条件を確認してください。
+- **監視はCTクランプやメーカーのローカルAPIで使用量や発電量を読み取る方法で、今日使えます。インバーター、蓄電池、ヒートポンプのMatter制御には、認証製品とそのデバイスタイプに対応した操作側の両方が必要です。**
+- 当サイトのバルコニーソーラー向けHome Assistantガイドは監視が中心で、インバーターの出力をHome Assistantに読み込みます。これは今すぐ機能し、実用的な選択肢であり続けます。
+- 適した認証製品と、そのデバイスタイプに対応した操作側があれば、Matterによりメーカー固有の連携なしでローカル制御できる可能性があります。どこまで使えるかは両方しだいです。
+- それまでは、バルコニーソーラーガイドの監視方式が確実な出発点です。Matterのエネルギー対応は将来の追加機能と考えてください。
+- **製品が今できることを基準に購入し、Matterのエネルギー対応は約束ではなく、確認できた場合の付加価値と考えてください。**
+- CSAの製品データベースで正確な型番を検索し、認証IDと製品タイプを控えます。Matterのロゴだけではデバイスタイプは分かりません。
+- 操作アプリがそのデバイスタイプに対応しているか、Matterのバージョン番号だけでなく最新のドキュメントで確認します。
+- どの値と命令がMatter経由で使えるか、ファームウェア更新が必要かをメーカーに質問します。
+- Matter対応が不十分な場合でもローカルAPIで使い続けられるかを確認します。
+- インバーターと蓄電池は有資格の電気工事士に設計を依頼し、送配電事業者や行政が求める届け出を行います。
+- 商用電源の配線、インバーター、蓄電池、ヒートポンプの作業は、感電、火災、機器の破損を招くおそれがあります。有資格の電気工事士や施工業者に依頼し、メーカーの指示と地域の法令に従ってください。本ページは電気工事や法律に関する助言ではありません。
+- Matterは今、太陽光インバーターに対応していますか？
+- 仕様上は対応しています。太陽光はMatter 1.4からのデバイスタイプです。買える製品があるかは別の問題です。第三者の台帳集計では太陽光または蓄電池の認証モデルは2件ですが製品名はなく、本ページで名前を挙げられるインバーターは見つかりませんでした。正確な型番の認証を確認してください。
+- Home AssistantからMatterでヒートポンプの温度を操作できますか？
+- 暖房を制御するMatter対応サーモスタットは、他のサーモスタットと同様に操作できます。ヒートポンプ自体をMatterのヒートポンプとして操作するのは別の話で、本ページで挙げられる認証製品はなく、Home AssistantのMatterドキュメントにもヒートポンプの扱いは記載されていません。
+- バルコニーソーラーのHome Assistant連携ガイドと同じ内容ですか？
+- いいえ。あのガイドはインバーターのデータをHome Assistantに取り込んで監視する方法で、今日使えます。本記事は認証製品がまだ少ないMatterのエネルギー系デバイスタイプを扱います。
+- インバーターがMatter認証されていない場合はどうなりますか？
+- Matterのエネルギー機器としては表示されません。使用量の把握や簡単な自動化には、メーカーのローカルAPIやCTクランプによる監視が一般的です。バルコニーソーラーの連携ガイドを参照してください。
+- Matter対応のために新しいインバーターが必要ですか？
+- 必ずしもそうではありませんが、更新を当てにしないでください。既存機器がMatterに対応するかはメーカー次第です。この機能を目的に購入する前に、書面での回答か認証を待ってください。
+- 太陽光パネルなしの蓄電池でもMatterのエネルギー対応は使えますか？
+- 仕様上は使えます。蓄電池は独立したデバイスタイプです。実際には認証蓄電池と対応した操作側が必要で、本ページで名前を挙げられる蓄電池は見つかりませんでした。
+- Matterのエネルギーデータをローカル LLMの自動化と組み合わせられますか？
+- ハブがインバーター、蓄電池、ヒートポンプの値を通常のエンティティとして公開すれば、ローカル LLMの自動化は他のデータと同様に利用できます。安全に関わる切り替えはモデルの出力ではなく固定ルールにしてください。
+- 特定の製品のMatter認証はどこで確認できますか？
+- Connectivity Standards Allianceの製品データベースか認証台帳で正確な型番を検索し、登録されたデバイスタイプを確認してください。「Matter対応」という宣伝文句では、どのエネルギー機能が含まれるか分かりません。
+- 2024年にConnectivity Standards Allianceが公開したMatter 1.4です。EV充電器は1.3で追加されました。1.5（2025年）と1.6（2026年）は料金、系統制限、サーモスタット機能を加えましたが、インバーターやヒートポンプの新タイプはありません。
+- Matter 1.6でヒートポンプの自動化は楽になりますか？
+- 直接は変わりません。Matter 1.6のThermostat Suggestionsは、スマートホームのエコシステムからの提案を、サーモスタットがユーザーの好みと照らして判断する仕組みで、製品側の実装が必要です。
+- Matterのエネルギー機器に対応するスマートホーム基盤はどれですか？
+- 対応はさまざまです。HomeyはEV充電器、ヒートポンプ、太陽光パネルに対応したMatter 1.5認証を発表しました。Home Assistantはエネルギー機器として給湯器のブースト操作を文書化しています。AlexaのMatter対応カテゴリー一覧に太陽光、蓄電池、EV充電器はありません。お使いの基盤の最新一覧を確認してください。
+- スマートメーター、ヒートポンプ、エネルギー管理システムと今日連携できるインバーターは？
+- Matter以外では、メーカーのエコシステムとインターフェースによります。たとえばSMAは、対応ヒートポンプを自社の家庭向けエネルギーソリューションに組み込むと説明しています。対応するメーターとヒートポンプ、ローカルAPIの有無を各メーカーに確認してください。
+- [CSA：Matter 1.3の発表](https://csa-iot.org/newsroom/matter-enabling-universal-grid-friendly-integration-for-energy-smart-appliances-and-more/)と[Matter 1.4](https://csa-iot.org/newsroom/matter-1-4-enables-more-capable-smart-homes/)（英語）
+- [CSA：Matter 1.5](https://csa-iot.org/newsroom/matter-1-5-introduces-cameras-closures-and-enhanced-energy-management-capabilities/)と[Matter 1.6](https://csa-iot.org/newsroom/matter-1-6-enables-more-intuitive-setup-multi-ecosystem-experiences-and-context-driven-control/)（英語）
+- [CSA製品データベース](https://csa-iot.org/csa-iot_products/)と[Bosch Climate 2200iの台帳記録](https://on.dcl.csa-iot.org/dcl/model/models/4617/32864)
+- [MatterCatalog：バージョン別の認証モデル](https://mattercatalog.com/blog/matter-versions-explained)、[エネルギー機器](https://mattercatalog.com/blog/matter-energy-management-devices)、[エアコンとヒートポンプ](https://mattercatalog.com/matter-certified/air-conditioners-and-heat-pumps)（CSAではない第三者）
+- [Matter Smart Home：Matterのエネルギー管理](https://matter-smarthome.de/en/products/energy-management-with-matter-out-of-the-box/)（英語）
+- [Home AssistantのMatterドキュメント](https://www.home-assistant.io/integrations/matter/)、[AlexaのMatterカテゴリー](https://developer.amazon.com/en-US/docs/alexa/smarthome/matter-support.html)、[Homeyに関するMatter Alpha](https://www.matteralpha.com/news/homey-matter-1-5-upgrade-ev-chargers-heat-pumps-solar)（英語）
+- [Home AssistantのソースコードにあるMatterテスト用機器](https://github.com/home-assistant/core/tree/dev/tests/components/matter/fixtures/nodes)
+- [SMA Home Energy Solution（英語）](https://www.sma.de/en/sma-home-energy-solution)
+- [バルコニーソーラー用マイクロインバーターおすすめ](/ja/balcony-solar/best-balcony-solar-microinverters) — 今日から機能する現行インバーターハードウェアの選択肢
+- [Home Assistant＋バルコニーソーラー、クラウドなし](/ja/balcony-solar/home-assistant-balcony-solar-no-cloud) — 今日から機能する監視専用連携の道
+- Matter 太阳能与热泵支持：仍处早期阶段（2026年）
+- Matter 太阳能和热泵设备支持：目前仍在早期（2026年）
+- Matter规范从1.4版起就包含太阳能发电、家用电池和热泵的设备类型，电动汽车充电桩则更早，在1.3版加入。但能否买到使用这些类型的硬件是另一回事：太阳能和电池的认证记录只有最早的几条条目，应用端的支持也参差不齐。本文介绍规范定义了什么、认证记录显示了什么、购买前应核对什么，以及它与无需这些设备类型即可运行的纯监测方案有何区别。
+- Matter太阳能与热泵设备类型自1.4版起已写入规范，但认证硬件仍然很少，各应用支持也不一致。了解购买前应核对的认证编号、设备类型和应用支持。
+- Matter已有太阳能与热泵设备类型，但认证硬件很少，应用支持不一。购买前请先核对这些要点。
+- home assistant matter 太阳能
+- **仍处早期。Matter从1.4版起就有太阳能、电池和热泵设备类型，但本页调研未能指出任何一款可以买到、并使用这些类型的逆变器、家用电池或供暖热泵。** 太阳能和电池的认证记录只有最早的条目，供暖热泵的条目我们没有找到。
+- 现在能用Matter在本地控制我的太阳能逆变器或热泵吗？
+- 对多数家庭来说还不能。规范自Matter 1.4起包含太阳能、电池和热泵，自1.3起包含电动汽车充电桩。第三方对Connectivity Standards Alliance认证账本的统计显示有两款认证的太阳能或电池型号，但未给出名称；本页也没有找到能确认使用这些设备类型且可以买到的逆变器、电池或供暖热泵。购买前请核对认证信息和你的控制应用。
+- 太阳能、电池和热泵随Matter 1.4加入，充电桩随Matter 1.3加入
+- 太阳能和电池的认证记录只有最早的条目，而且有证书不代表产品在你所在地区销售
+- 通过CT钳表或厂商本地API做监测，今天无需Matter能源支持即可使用
+- Matter从1.4版起包含太阳能、电池和热泵设备类型，但认证硬件很少、控制端支持不一，购买前两者都要核对。
+- Matter是智能设备与中枢或应用交流的通用语言。如今它有了描述太阳能逆变器、家用电池、热泵和充电桩的词汇。语言里有这个词，并不代表有厂商在卖会说它的设备，也不代表你的应用听得懂。
+- Matter在1.3版加入电动汽车充电桩，在1.4版加入太阳能、电池、热泵和热水器
+- 太阳能和电池已有最早的认证条目，但本页未能指出任何使用这些类型、可以买到的逆变器、电池或供暖热泵
+- 支持Matter的热泵温控器或空调，并不等同于Matter热泵设备
+- 支持程度不一：Homey称支持太阳能板、热泵和充电桩，而Home Assistant的Matter文档没有提到太阳能、电池或热泵的处理。不过其源代码中有用于Matter太阳能和电池读数的测试设备，请核对你所用的版本
+- 如果现在就要能用的方案，请用CT钳表或厂商本地API做监测
+- **Matter的能源设备类型描述产品上报的内容，例如功率、电量和运行状态，以及可以接受的指令。规范中的设备类型是给厂商的模板，并不能证明产品已经存在。**
+- 规范涵盖太阳能发电（逆变器、组件阵列以及光储混合系统）、电池储能、热泵、热水器、电动汽车充电桩（EVSE），以及让控制器调整设备用电时间的Device Energy Management功能。
+- 控制端只提供它实现了的功能。认证设备可以加入网络，但应用可能只显示很少甚至不显示能源数据，所以购买前要核实平台。
+- 初期应预期部分实现：产品可能上报读数，但不接受该设备类型允许的全部指令。
+- **Matter 1.3带来电动汽车充电和能耗上报，1.4加入太阳能、电池、热泵和热水器设备类型，1.5加入电价和电网限制数据，1.6加入Thermostat Suggestions。规范走得比产品快。**
+- Matter 1.3（2024年）：加入电动汽车充电桩和能耗上报。CSA表示太阳能、电池、热泵和热水器设备类型将随后推出。
+- Matter 1.4（2024年）：加入太阳能、电池、热泵和热水器设备类型，以及Device Energy Management。
+- Matter 1.5（2025年）：新增电价设备类型，让电力公司发送价格和碳强度数据，并改进智能计量、电网接入与功率限制信息以及充电功能。
+- Matter 1.6（2026年）：重点是NFC配网、Joint Fabric和Thermostat Suggestions，没有新增逆变器、电池或热泵设备类型。
+- **MatterCatalog对认证账本的统计显示，Matter 1.4的太阳能和电池认证型号有两款，但没有给出名称，因此本页无法说某款具体逆变器或电池支持它。**
+- 该网站自己的产品目录中没有列出任何太阳能逆变器或家用电池。证书记录的是型号通过了测试，并不代表在你的国家有售。
+- 一家Matter能源中枢厂商2025年对博客Matter Smart Home表示，尚未在市场上发现带有这种集成的真实能源产品。
+- CSA产品数据库中也有Matter能源网关，例如Panasonic的产品。网关既不是逆变器也不是电池。
+- 如果有合适的产品且应用支持，自动化就可能根据发电量和电池状态做出反应，如本地能源管理概览中所述。
+- 请勿以厂商或电网运营方不允许的方式更改并网馈电、充电上限或电池设置。布线和并网工作应由持证电工完成。本文仅为一般信息，不构成电气或法律建议。
+- **认证记录中有很多空调和一些热泵温控器，但本页没有找到可以确认并点名、已作为Matter热泵设备认证的供暖热泵。**
+- MatterCatalog把空调和热泵归为一类，认证型号超过200款，但没有把房间空调和供暖热泵分开。
+- 例如：认证账本将Bosch Climate 2200i登记为房间空调设备类型，而非热泵。
+- CSA数据库列有Tuya名为Smart Heat Pump的条目，描述为用于热泵系统的智能温控器。温控器控制供暖系统，并不是热泵自身以Matter热泵身份出现。
+- 如果你的热泵只能通过厂商应用或本地API连接，目前这仍是实际可行的途径。
+- 热泵的供暖、制冷剂和市电相关作业必须由合格安装商完成。自动化不得绕过厂商的保护功能，例如除霜、最短运行时间或防冻保护。添加第三方控制前请核对保修条款。
+- **监测是通过CT钳表或厂商本地API读取用电或发电数据，今天就能用。对逆变器、电池或热泵做Matter控制，则需要认证产品和支持其设备类型的控制端。**
+- 我们的阳台光伏Home Assistant指南讲的是监测：把逆变器输出读入Home Assistant。这目前有效，并且仍是实用的选择。
+- 如果有合适的认证产品和支持其设备类型的控制端，Matter可能实现无需厂商专属集成的本地控制。能用到什么程度取决于两者。
+- 在此之前，阳台光伏指南中的监测方案是可靠的起点。请把Matter能源支持看作日后可能的补充。
+- **按产品今天能做什么来购买，把Matter能源支持当作经过核实的加分项，而不是承诺。**
+- 在CSA产品数据库中查找准确型号，记下证书编号和产品类型。仅有Matter标志并不能说明设备类型。
+- 确认你的控制应用支持该设备类型：阅读当前文档，而不只是看Matter版本号。
+- 向厂商询问哪些读数和指令可通过Matter使用，是否需要固件更新。
+- 询问如果Matter支持不足，产品能否继续通过本地API使用。
+- 请持证电工规划逆变器和电池安装，并按电网运营方或主管部门要求办理登记。
+- 市电布线、逆变器、电池和热泵作业可能导致触电、火灾或设备损坏。请委托持证电工或安装商，并遵守厂商说明和当地法规。本页不构成电气或法律建议。
+- 规范支持：太阳能自Matter 1.4起就是一种设备类型。能否买到硬件是另一个问题。第三方账本统计有两款认证的太阳能或电池型号但未给出名称，本页也没有找到可以点名的逆变器。请核对准确型号的证书。
+- 可以通过Matter在Home Assistant里调节热泵温度吗？
+- 控制供暖的Matter温控器可以像其他温控器一样操作。把热泵本身作为Matter热泵设备来控制是另一回事：本页没有可点名的认证产品，Home Assistant的Matter文档也未描述热泵处理。
+- 不是。那些指南讲的是把逆变器数据读入Home Assistant做监测，今天就能用。本文讲的是Matter原生能源设备类型，相关认证硬件很少。
+- 它不会作为Matter能源设备出现。通常用厂商本地API或CT钳表监测来跟踪用电并做简单自动化，请参阅阳台光伏集成指南。
+- 不一定，但别指望固件更新。现有硬件是否获得Matter支持取决于厂商，为这个功能购买前请索取书面说明或等待认证。
+- 按规范可以：电池储能是独立的设备类型。实际需要认证电池和支持该类型的控制端，本页没有找到可点名的电池。
+- 能把Matter能源数据和本地 LLM自动化结合吗？
+- 如果中枢把逆变器、电池或热泵读数作为普通实体提供，本地 LLM自动化就能像使用其他数据一样使用它们。涉及安全的开关操作应写成固定规则，不要交给模型输出。
+- 在Connectivity Standards Alliance产品数据库或认证账本中查找准确型号，并查看登记的设备类型。“兼容Matter”之类的宣传语并未说明包含哪些能源功能。
+- 哪个Matter版本加入了太阳能逆变器和热泵设备类型？
+- Connectivity Standards Alliance于2024年发布的Matter 1.4。充电桩随1.3加入。1.5（2025年）和1.6（2026年）增加了电价、电网限制和温控器功能，但没有新增逆变器或热泵类型。
+- 没有直接改变。1.6的Thermostat Suggestions让温控器在执行前，将智能家居生态系统的建议与你的偏好进行权衡，但需要产品实现。
+- 情况不一。Homey宣布通过Matter 1.5认证，支持充电桩、热泵和太阳能板。Home Assistant在能源设备中记录了热水器的增强加热操作。Alexa支持的Matter类别列表中没有太阳能、电池或充电桩。请查看你所用平台的最新列表。
+- 目前哪些逆变器能与智能电表、热泵和能源管理系统协同？
+- 在Matter之外，这取决于厂商生态及其接口。例如SMA称其家庭能源方案可接入兼容热泵。请向各厂商确认支持哪些电表和热泵，是否提供本地API。
+- [CSA：Matter 1.3发布说明](https://csa-iot.org/newsroom/matter-enabling-universal-grid-friendly-integration-for-energy-smart-appliances-and-more/)与[Matter 1.4](https://csa-iot.org/newsroom/matter-1-4-enables-more-capable-smart-homes/)（英文）
+- [CSA：Matter 1.5](https://csa-iot.org/newsroom/matter-1-5-introduces-cameras-closures-and-enhanced-energy-management-capabilities/)与[Matter 1.6](https://csa-iot.org/newsroom/matter-1-6-enables-more-intuitive-setup-multi-ecosystem-experiences-and-context-driven-control/)（英文）
+- [CSA产品数据库](https://csa-iot.org/csa-iot_products/)与[Bosch Climate 2200i账本记录](https://on.dcl.csa-iot.org/dcl/model/models/4617/32864)
+- [MatterCatalog：按版本统计的认证型号](https://mattercatalog.com/blog/matter-versions-explained)、[能源设备](https://mattercatalog.com/blog/matter-energy-management-devices)和[空调与热泵](https://mattercatalog.com/matter-certified/air-conditioners-and-heat-pumps)（第三方，非CSA）
+- [Matter Smart Home：Matter能源管理](https://matter-smarthome.de/en/products/energy-management-with-matter-out-of-the-box/)（英文）
+- [Home Assistant的Matter文档](https://www.home-assistant.io/integrations/matter/)、[Alexa的Matter类别](https://developer.amazon.com/en-US/docs/alexa/smarthome/matter-support.html)和[Matter Alpha关于Homey的报道](https://www.matteralpha.com/news/homey-matter-1-5-upgrade-ev-chargers-heat-pumps-solar)（英文）
+- [Home Assistant源代码中的Matter测试设备](https://github.com/home-assistant/core/tree/dev/tests/components/matter/fixtures/nodes)
+- [SMA Home Energy Solution（英文）](https://www.sma.de/en/sma-home-energy-solution)
+- [阳台光伏微型逆变器推荐](/zh/balcony-solar/best-balcony-solar-microinverters) — 今天就能用的现行逆变器硬件选择
+- [Home Assistant + 阳台光伏，无需云端](/zh/balcony-solar/home-assistant-balcony-solar-no-cloud) — 今天就能用的纯监测集成路径
+- Matter para solar y bombas de calor: aún es pronto (2026)
+- Matter solar y bombas de calor: todavía incipiente (2026)
+- La especificación Matter tiene tipos de dispositivo para energía solar, baterías domésticas y bombas de calor desde la versión 1.4; los cargadores de vehículos eléctricos llegaron una versión antes, con la 1.3. Comprar hardware que los use es otra cosa: para solar y baterías, los registros de certif
+- Matter tiene tipos para solar y bombas de calor desde la 1.4, pero el hardware certificado escasea y el soporte es desigual. Qué mirar antes de comprar.
+- Matter tiene tipos para solar y bombas de calor, pero el hardware certificado escasea y el soporte es desigual. Qué comprobar antes de comprar.
+- matter gestion de energia
+- **Aún es pronto. Matter tiene tipos para solar, baterías y bombas de calor desde la 1.4, pero no pudimos nombrar ningún equipo comprable con ellos.** Para solar y baterías hay solo primeras entradas; no encontramos ninguna de bomba de calor de calefacción.
+- ¿Puedo controlar hoy en local con Matter mi inversor solar o mi bomba de calor?
+- En la mayoría de hogares, todavía no. La especificación incluye solar, baterías y bombas de calor desde Matter 1.4, y cargadores de vehículo eléctrico desde la 1.3. Un recuento de terceros del registro de certificación de la Connectivity Standards Alliance cuenta dos modelos solares o de batería cer
+- Solar, batería y bomba de calor llegaron con Matter 1.4; los cargadores, con Matter 1.3
+- Para solar y baterías hay solo primeras entradas, y un certificado no significa que el producto se venda donde vives
+- Tu aplicación de control también debe admitir el tipo de dispositivo; las plataformas difieren
+- El monitoreo con pinza amperimétrica o API local del fabricante funciona hoy sin soporte energético Matter
+- Cómo ha avanzado la especificación desde Matter 1.3
+- Inversores y baterías: la situación
+- Bombas de calor: la situación
+- Qué comprobar antes de comprar
+- Matter tiene tipos para solar, baterías y bombas de calor desde la versión 1.4, pero el hardware certificado escasea y el soporte es desigual: comprueba ambas cosas antes de comprar.
+- Matter es un idioma común con el que los dispositivos inteligentes hablan con un hub o una aplicación. Ya tiene palabras para inversores solares, baterías, bombas de calor y cargadores de coche. Que exista la palabra no significa que un fabricante venda un aparato que la hable ni que tu aplicación l
+- Matter añadió los cargadores de vehículo eléctrico en la versión 1.3, y solar, baterías, bombas de calor y calentadores de agua en la 1.4
+- Para solar y baterías, los registros muestran las primeras entradas, pero esta página no pudo nombrar ningún inversor, batería o bomba de calor de calefacción comprable con estos tipos
+- Un termostato de bomba de calor o un aire acondicionado con Matter no es lo mismo que una bomba de calor Matter
+- El soporte es desigual: Homey declara soporte para paneles solares, bombas de calor y cargadores, mientras la documentación Matter de Home Assistant no menciona nada de solar, batería o bomba de calor. Su código fuente sí incluye dispositivos de prueba para lecturas solares y de batería Matter, así 
+- Si quieres algo que funcione ahora, usa monitoreo con pinza amperimétrica o API local del fabricante
+- **Los tipos de dispositivo energético de Matter describen lo que un producto informa, como potencia, energía y estado de funcionamiento, y qué órdenes puede aceptar. Un tipo en la especificación es una plantilla para fabricantes, no una prueba de que exista el producto.**
+- La especificación cubre energía solar (inversores, campos de paneles y sistemas híbridos solar y batería), almacenamiento en batería, bombas de calor, calentadores de agua, cargadores de vehículo eléctrico (EVSE) y una función Device Energy Management que permite a un controlador ajustar cuándo cons
+- Un controlador solo ofrece lo que ha implementado. Un aparato certificado puede añadirse a la red aunque una aplicación muestre pocos o ningún dato de energía; revisa la plataforma antes de comprar.
+- Espera implementaciones parciales al principio: un producto puede informar lecturas sin aceptar todas las órdenes que permite el tipo.
+- Cómo ha avanzado la especificación desde Matter 1.3
+- **Matter 1.3 trajo la recarga de vehículos y la información de energía, la 1.4 los tipos solar, batería, bomba de calor y calentador de agua, la 1.5 datos de tarifas y límites de red y la 1.6 Thermostat Suggestions. La especificación va más rápido que los productos.**
+- Matter 1.3 (2024): añadió los cargadores de vehículo eléctrico y la información de energía. La CSA anunció que después llegarían los tipos solar, batería, bomba de calor y calentador de agua.
+- Matter 1.4 (2024): añadió los tipos solar, batería, bomba de calor y calentador de agua, además de Device Energy Management.
+- Matter 1.5 (2025): añadió un tipo de tarifa eléctrica para que las compañías envíen precios e intensidad de carbono, mejor medición inteligente, límites de conexión y potencia y mejoras en la recarga de vehículos.
+- Matter 1.6 (2026): puesta en marcha por NFC, Joint Fabric y Thermostat Suggestions. No añade ningún tipo nuevo de inversor, batería o bomba de calor.
+- Inversores y baterías: la situación
+- **Un recuento del registro de certificación hecho por MatterCatalog cuenta dos modelos solares y de batería certificados en Matter 1.4 sin nombrar ninguno, así que esta página no puede afirmar que un inversor o batería concreto lo admita.**
+- El mismo sitio no incluye ningún inversor solar ni batería doméstica en su propio catálogo. Un certificado indica que un modelo superó las pruebas, no que se venda en tu país.
+- Un proveedor de un hub energético Matter dijo en 2025 al blog Matter Smart Home que aún no había encontrado en el mercado productos energéticos reales con esta integración.
+- La base de productos de la CSA muestra también pasarelas de energía Matter, por ejemplo de Panasonic. Una pasarela no es un inversor ni una batería.
+- Con un producto adecuado y una aplicación que lo admita, las automatizaciones podrían reaccionar a la generación y al estado de la batería, como en el resumen de gestión local de energía.
+- No cambies el vertido a la red, los límites de carga ni los ajustes de la batería de forma no permitida por el fabricante o la distribuidora. El cableado y la conexión a la red son trabajo de un electricista cualificado. Este artículo es información general, no asesoramiento eléctrico ni legal.
+- Bombas de calor: la situación
+- **Los registros contienen muchos aires acondicionados y algunos termostatos para bombas de calor, pero esta página no encontró ninguna bomba de calor de calefacción que pueda señalar como certificada como dispositivo bomba de calor Matter.**
+- MatterCatalog agrupa aires acondicionados y bombas de calor en una categoría con más de 200 modelos certificados, que no separa los aparatos de habitación de las bombas de calor de calefacción.
+- Ejemplo: el registro de certificación anota el Bosch Climate 2200i como aire acondicionado de habitación, no como bomba de calor.
+- La base de la CSA incluye entradas Smart Heat Pump de Tuya, descritas como termostatos inteligentes para sistemas con bomba de calor. Un termostato controla la calefacción; no es la bomba de calor presentándose como bomba de calor Matter.
+- Si tu bomba de calor solo se conecta con la aplicación del fabricante o una API local, esa sigue siendo por ahora la vía práctica.
+- Los trabajos en la calefacción, el refrigerante y la red eléctrica de una bomba de calor deben hacerlos instaladores cualificados. Las automatizaciones no deben anular las protecciones del fabricante, como el desescarche, los tiempos mínimos de funcionamiento o la protección antihielo. Revisa la gar
+- **El monitoreo lee datos de consumo o generación con una pinza amperimétrica o una API local del fabricante y funciona hoy. El control Matter de un inversor, batería o bomba de calor depende de un producto certificado y de un controlador que admita su tipo.**
+- Nuestra guía de Home Assistant para solar de balcón trata el monitoreo: lee la salida del inversor en Home Assistant. Eso funciona ahora y sigue siendo la opción práctica.
+- Con un producto certificado adecuado y un controlador que admita su tipo, Matter podría aportar control local sin una integración propia del fabricante. Cuánto obtengas depende de ambos.
+- Hasta entonces, el enfoque de monitoreo de las guías de solar de balcón es el punto de partida fiable. Considera el soporte energético Matter como un posible añadido posterior.
+- Qué comprobar antes de comprar
+- **Compra por lo que el producto hace hoy y trata el soporte energético Matter como un extra verificado, no como una promesa.**
+- Busca el modelo exacto en la base de productos de la CSA y anota el identificador del certificado y el tipo de producto. Un logotipo Matter por sí solo no indica el tipo de dispositivo.
+- Confirma que tu aplicación admite ese tipo: lee su documentación actual, no solo el número de versión de Matter.
+- Pregunta al fabricante qué lecturas y órdenes funcionan por Matter y si hace falta actualizar el firmware.
+- Pregunta si el producto sigue siendo utilizable con una API local si el soporte Matter no basta.
+- Encarga el diseño del inversor y la batería a un electricista cualificado y registra la instalación donde lo exijan la distribuidora o las autoridades.
+- Los trabajos en cableado de red, inversores, baterías y bombas de calor pueden causar descargas, incendios o daños. Recurre a un electricista o instalador cualificado y sigue las instrucciones del fabricante y la normativa local. Esta página no es asesoramiento eléctrico ni legal.
+- ¿Matter admite hoy inversores solares?
+- La especificación sí: la energía solar es un tipo de dispositivo desde Matter 1.4. Que haya hardware comprable es otra cuestión. Un recuento de terceros del registro cuenta dos modelos solares o de batería certificados sin nombrarlos, y esta página no encontró ningún inversor que pueda nombrar. Comp
+- ¿Puedo controlar la temperatura de mi bomba de calor desde Home Assistant con Matter?
+- Un termostato Matter que gobierne tu calefacción se controla como cualquier otro. Controlar la propia bomba de calor como bomba de calor Matter es otra cosa: esta página no encontró ningún producto certificado que citar, y la documentación Matter de Home Assistant no describe ninguna gestión de bomb
+- ¿Es lo mismo que las guías de integración de solar de balcón con Home Assistant?
+- No. Esas guías tratan de leer datos del inversor en Home Assistant para monitoreo, algo que funciona hoy. Este artículo trata los tipos de dispositivo energético de Matter, para los que el hardware certificado escasea.
+- No aparecerá como dispositivo energético Matter. El monitoreo con una API local del fabricante o una pinza amperimétrica es la vía habitual para seguir el consumo y automatizar lo básico; consulta las guías de integración de solar de balcón.
+- ¿Necesito un inversor nuevo para tener Matter?
+- No necesariamente, pero no cuentes con una actualización. Que un equipo existente reciba Matter depende del fabricante: pide una respuesta por escrito o espera un certificado antes de comprar por esta función.
+- ¿Funciona el soporte energético Matter con una batería sin paneles solares?
+- En la especificación sí: el almacenamiento en batería es un tipo propio. En la práctica hace falta una batería certificada y un controlador compatible, y esta página no encontró ninguna batería que pueda nombrar.
+- ¿Puede una automatización combinar datos de energía Matter con un LLM local?
+- Si tu hub expone las lecturas del inversor, la batería o la bomba de calor como entidades normales, una automatización con LLM local puede usarlas como cualquier otro dato. Deja las conmutaciones relevantes para la seguridad en reglas fijas, no en la salida de un modelo.
+- ¿Dónde compruebo la certificación Matter de un producto concreto?
+- Busca el modelo exacto en la base de productos de la Connectivity Standards Alliance o en el registro de certificación y lee el tipo de dispositivo anotado. Textos como compatible con Matter no dicen qué funciones de energía incluye.
+- ¿Qué versión de Matter añadió los inversores solares y las bombas de calor?
+- Matter 1.4, publicada en 2024 por la Connectivity Standards Alliance. Los cargadores de vehículo eléctrico llegaron con Matter 1.3. Matter 1.5 (2025) y 1.6 (2026) añadieron tarifas, límites de red y funciones de termostato, sin ningún tipo nuevo de inversor o bomba de calor.
+- ¿Matter 1.6 facilita automatizar bombas de calor?
+- No directamente. Matter 1.6 añade Thermostat Suggestions, que permite a un termostato sopesar las sugerencias de un ecosistema domótico frente a tus preferencias antes de actuar, y un producto tiene que implementarlo.
+- ¿Qué plataformas admiten dispositivos de energía Matter?
+- Varía. Homey anunció la certificación Matter 1.5 con soporte para cargadores, bombas de calor y paneles solares. Home Assistant documenta una acción de refuerzo para calentadores de agua entre los dispositivos de energía. La lista de categorías Matter de Alexa no menciona solar, batería ni cargador.
+- ¿Qué inversores se integran hoy con contadores inteligentes, bombas de calor y sistemas de gestión de energía?
+- Fuera de Matter depende del ecosistema del fabricante y sus interfaces. SMA afirma, por ejemplo, que integra bombas de calor compatibles en su solución energética. Pregunta a cada fabricante qué contadores y bombas admite y si hay API local.
+- [CSA: anuncio de Matter 1.3](https://csa-iot.org/newsroom/matter-enabling-universal-grid-friendly-integration-for-energy-smart-appliances-and-more/) y [Matter 1.4](https://csa-iot.org/newsroom/matter-1-4-enables-more-capable-smart-homes/) (en inglés)
+- [CSA: Matter 1.5](https://csa-iot.org/newsroom/matter-1-5-introduces-cameras-closures-and-enhanced-energy-management-capabilities/) y [Matter 1.6](https://csa-iot.org/newsroom/matter-1-6-enables-more-intuitive-setup-multi-ecosystem-experiences-and-context-driven-control/) (en inglés)
+- [Base de productos de la CSA](https://csa-iot.org/csa-iot_products/) y [ficha del registro del Bosch Climate 2200i](https://on.dcl.csa-iot.org/dcl/model/models/4617/32864)
+- [MatterCatalog: modelos certificados por versión](https://mattercatalog.com/blog/matter-versions-explained), [dispositivos de energía](https://mattercatalog.com/blog/matter-energy-management-devices) y [aires acondicionados y bombas de calor](https://mattercatalog.com/matter-certified/air-conditione
+- [Matter Smart Home: gestión de energía con Matter](https://matter-smarthome.de/en/products/energy-management-with-matter-out-of-the-box/) (en inglés)
+- [Documentación Matter de Home Assistant](https://www.home-assistant.io/integrations/matter/), [categorías Matter de Alexa](https://developer.amazon.com/en-US/docs/alexa/smarthome/matter-support.html) y [Matter Alpha sobre Homey](https://www.matteralpha.com/news/homey-matter-1-5-upgrade-ev-chargers-h
+- [Dispositivos de prueba Matter en el código de Home Assistant](https://github.com/home-assistant/core/tree/dev/tests/components/matter/fixtures/nodes)
+- [SMA Home Energy Solution](https://www.sma.de/es/sma-home-energy-solution)
+- [Mejores microinversores solares de balcón](/es/balcony-solar/best-balcony-solar-microinverters) — elecciones de hardware de inversor actual que funcionan hoy
+- [Home Assistant + solar de balcón, sin nube](/es/balcony-solar/home-assistant-balcony-solar-no-cloud) — el camino de integración de solo monitoreo que funciona hoy
+- Matter para solar e bomba de calor: ainda é cedo (2026)
+- Matter solar e bombas de calor: ainda no começo (2026)
+- A especificação Matter tem tipos de dispositivo para energia solar, baterias domésticas e bombas de calor desde a versão 1.4; os carregadores de veículos elétricos chegaram uma versão antes, na 1.3. Comprar hardware que os use é outra história: para solar e baterias, os registros de certificação mos
+- O Matter tem tipos para solar e bomba de calor desde a 1.4, mas o hardware certificado é raro e o suporte é desigual. Veja o que checar antes de comprar.
+- O Matter tem tipos para solar e bomba de calor, mas o hardware certificado é raro e o suporte é desigual. O que verificar antes de comprar.
+- matter gerenciamento de energia
+- **Ainda é cedo. O Matter tem tipos para solar, baterias e bombas de calor desde a 1.4, mas não conseguimos citar nenhum equipamento à venda com eles.** Para solar e baterias há apenas primeiras entradas; nenhuma para bomba de calor de aquecimento.
+- Posso controlar hoje localmente, com Matter, meu inversor solar ou minha bomba de calor?
+- Na maioria das casas, ainda não. A especificação inclui solar, baterias e bombas de calor desde o Matter 1.4, e carregadores de veículos elétricos desde a 1.3. Uma contagem de terceiros do registro de certificação da Connectivity Standards Alliance aponta dois modelos solares ou de bateria certifica
+- Solar, bateria e bomba de calor chegaram no Matter 1.4; os carregadores, no Matter 1.3
+- Para solar e baterias há apenas as primeiras entradas, e um certificado não significa que o produto é vendido onde você mora
+- Seu aplicativo de controle também precisa suportar o tipo de dispositivo; as plataformas variam
+- O monitoramento com alicate amperímetro ou API local do fabricante funciona hoje sem suporte de energia Matter
+- Como a especificação evoluiu desde o Matter 1.3
+- Inversores e baterias: a situação
+- Bombas de calor: a situação
+- O que verificar antes de comprar
+- O Matter tem tipos para solar, baterias e bombas de calor desde a versão 1.4, mas o hardware certificado é raro e o suporte é desigual: verifique os dois antes de comprar.
+- Matter é um idioma comum que os dispositivos inteligentes usam para falar com um hub ou aplicativo. Agora ele tem palavras para inversores solares, baterias, bombas de calor e carregadores de carro. Existir a palavra não significa que um fabricante venda um aparelho que a fale, nem que seu aplicativ
+- O Matter adicionou os carregadores de veículos elétricos na versão 1.3, e solar, baterias, bombas de calor e aquecedores de água na 1.4
+- Para solar e baterias, os registros mostram as primeiras entradas, mas esta página não conseguiu citar nenhum inversor, bateria ou bomba de calor de aquecimento à venda com esses tipos
+- Um termostato de bomba de calor ou um ar-condicionado com Matter não é o mesmo que uma bomba de calor Matter
+- O suporte é desigual: a Homey declara suporte a painéis solares, bombas de calor e carregadores, enquanto a documentação Matter do Home Assistant não cita nada de solar, bateria ou bomba de calor. Já o código-fonte inclui dispositivos de teste para leituras solares e de bateria Matter; confira a sua
+- Se quer algo que funcione agora, use monitoramento com alicate amperímetro ou API local do fabricante
+- **Os tipos de dispositivo de energia do Matter descrevem o que um produto informa, como potência, energia e estado de operação, e quais comandos pode aceitar. Um tipo na especificação é um modelo para fabricantes, não prova de que o produto existe.**
+- A especificação cobre energia solar (inversores, conjuntos de painéis e sistemas híbridos solar e bateria), armazenamento em bateria, bombas de calor, aquecedores de água, carregadores de veículos elétricos (EVSE) e uma função Device Energy Management que permite a um controlador ajustar quando um a
+- Um controlador só oferece o que implementou. Um aparelho certificado pode entrar na rede enquanto um aplicativo mostra poucos ou nenhum dado de energia; verifique a plataforma antes de comprar.
+- Espere implementações parciais no início: um produto pode informar leituras sem aceitar todos os comandos que o tipo permite.
+- Como a especificação evoluiu desde o Matter 1.3
+- **O Matter 1.3 trouxe a recarga de veículos e o relatório de energia, o 1.4 os tipos solar, bateria, bomba de calor e aquecedor de água, o 1.5 dados de tarifa e limites da rede e o 1.6 Thermostat Suggestions. A especificação anda mais rápido que os produtos.**
+- Matter 1.3 (2024): adicionou carregadores de veículos elétricos e relatório de energia. A CSA anunciou que depois viriam os tipos solar, bateria, bomba de calor e aquecedor de água.
+- Matter 1.4 (2024): adicionou os tipos solar, bateria, bomba de calor e aquecedor de água, além do Device Energy Management.
+- Matter 1.5 (2025): adicionou um tipo de tarifa de energia elétrica para que as distribuidoras enviem preços e intensidade de carbono, medição inteligente melhor, limites de conexão e potência e melhorias na recarga de veículos.
+- Matter 1.6 (2026): foco em comissionamento por NFC, Joint Fabric e Thermostat Suggestions. Não traz tipo novo de inversor, bateria ou bomba de calor.
+- Inversores e baterias: a situação
+- **Uma contagem do registro de certificação feita pelo MatterCatalog aponta dois modelos solares e de bateria certificados em Matter 1.4 sem nomear nenhum, então esta página não pode afirmar que um inversor ou bateria específico tenha suporte.**
+- O mesmo site não lista nenhum inversor solar nem bateria doméstica em seu próprio catálogo. Um certificado registra que um modelo passou nos testes, não que ele é vendido no seu país.
+- Um fornecedor de hub de energia Matter disse em 2025 ao blog Matter Smart Home que ainda não havia encontrado no mercado produtos de energia reais com essa integração.
+- A base de produtos da CSA também mostra gateways de energia Matter, por exemplo da Panasonic. Um gateway não é inversor nem bateria.
+- Com um produto adequado e um aplicativo que o suporte, automações poderiam reagir à geração e ao estado da bateria, como na visão geral sobre gestão local de energia.
+- Não altere a injeção na rede, os limites de carga ou os ajustes da bateria de forma não permitida pelo fabricante ou pela distribuidora. Fiação e conexão à rede são trabalho de eletricista qualificado. Este artigo é informação geral, não orientação elétrica nem jurídica.
+- Bombas de calor: a situação
+- **Os registros contêm muitos ares-condicionados e alguns termostatos para bombas de calor, mas esta página não encontrou nenhuma bomba de calor de aquecimento que possa indicar como certificada como dispositivo bomba de calor Matter.**
+- O MatterCatalog agrupa ares-condicionados e bombas de calor em uma categoria com mais de 200 modelos certificados, sem separar aparelhos de ambiente de bombas de calor de aquecimento.
+- Exemplo: o registro de certificação anota o Bosch Climate 2200i como ar-condicionado de ambiente, não como bomba de calor.
+- A base da CSA lista entradas Smart Heat Pump da Tuya, descritas como termostatos inteligentes para sistemas com bomba de calor. Um termostato controla o aquecimento; não é a bomba de calor se apresentando como bomba de calor Matter.
+- Se sua bomba de calor só se conecta pelo aplicativo do fabricante ou por uma API local, esse continua sendo o caminho prático por enquanto.
+- Serviços no aquecimento, no fluido refrigerante e na rede elétrica de uma bomba de calor devem ser feitos por instalador qualificado. Automações não devem sobrepor as proteções do fabricante, como degelo, tempos mínimos de funcionamento ou proteção contra congelamento. Confira a garantia antes de ad
+- **O monitoramento lê dados de consumo ou geração com um alicate amperímetro ou uma API local do fabricante e funciona hoje. O controle Matter de um inversor, bateria ou bomba de calor depende de um produto certificado e de um controlador que suporte o seu tipo.**
+- Nosso guia de Home Assistant para energia solar de varanda trata de monitoramento: lê a saída do inversor no Home Assistant. Isso funciona agora e continua sendo a opção prática.
+- Com um produto certificado adequado e um controlador que suporte o seu tipo, o Matter poderia trazer controle local sem integração própria do fabricante. O quanto você terá depende dos dois.
+- Até lá, a abordagem de monitoramento dos guias de energia solar de varanda é o ponto de partida confiável. Trate o suporte de energia Matter como um possível acréscimo futuro.
+- O que verificar antes de comprar
+- **Compre pelo que o produto faz hoje e trate o suporte de energia Matter como um bônus verificado, não como promessa.**
+- Procure o modelo exato na base de produtos da CSA e anote o ID do certificado e o tipo de produto. Só o logotipo Matter não informa o tipo de dispositivo.
+- Confirme que seu aplicativo suporta esse tipo: leia a documentação atual, não apenas o número da versão Matter.
+- Pergunte ao fabricante quais leituras e comandos funcionam via Matter e se é preciso atualizar o firmware.
+- Pergunte se o produto continua utilizável por uma API local caso o suporte Matter não baste.
+- Peça a um eletricista qualificado que projete inversor e bateria e registre o sistema onde a distribuidora ou as autoridades exigirem.
+- Serviços em fiação da rede, inversores, baterias e bombas de calor podem causar choque, incêndio ou danos. Contrate eletricista ou instalador qualificado e siga as instruções do fabricante e as normas locais. Esta página não é orientação elétrica nem jurídica.
+- A especificação, sim: energia solar é um tipo de dispositivo desde o Matter 1.4. Ter hardware à venda é outra questão. Uma contagem de terceiros do registro aponta dois modelos solares ou de bateria certificados sem nomeá-los, e esta página não encontrou nenhum inversor que possa citar. Confira o ce
+- Um termostato Matter que comande seu aquecimento é controlado como qualquer outro. Controlar a própria bomba de calor como bomba de calor Matter é diferente: esta página não encontrou produto certificado para citar, e a documentação Matter do Home Assistant não descreve recursos para bombas de calor
+- É o mesmo que os guias de integração de energia solar de varanda com o Home Assistant?
+- Não. Esses guias tratam de ler dados do inversor no Home Assistant para monitoramento, o que funciona hoje. Este artigo trata dos tipos de dispositivo de energia do Matter, para os quais o hardware certificado é raro.
+- Ele não aparecerá como dispositivo de energia Matter. O monitoramento por API local do fabricante ou alicate amperímetro é o caminho usual para acompanhar o consumo e automatizar o básico; veja os guias de integração de energia solar de varanda.
+- Preciso de um inversor novo para ter Matter?
+- Não necessariamente, mas não conte com atualização. Se um equipamento existente receberá Matter depende do fabricante: peça resposta por escrito ou espere um certificado antes de comprar por essa função.
+- O suporte de energia Matter funciona com bateria sem painéis solares?
+- Na especificação, sim: armazenamento em bateria é um tipo próprio. Na prática, é preciso uma bateria certificada e um controlador compatível, e esta página não encontrou nenhuma bateria que possa citar.
+- Uma automação pode combinar dados de energia Matter com um LLM local?
+- Se o seu hub expõe as leituras do inversor, da bateria ou da bomba de calor como entidades comuns, uma automação com LLM local pode usá-las como qualquer outro dado. Deixe comutações ligadas à segurança em regras fixas, não na saída de um modelo.
+- Onde verifico a certificação Matter de um produto específico?
+- Procure o modelo exato na base de produtos da Connectivity Standards Alliance ou no registro de certificação e leia o tipo de dispositivo anotado. Textos como compatível com Matter não dizem quais funções de energia estão incluídas.
+- Qual versão do Matter adicionou inversores solares e bombas de calor?
+- O Matter 1.4, lançado em 2024 pela Connectivity Standards Alliance. Os carregadores de veículos elétricos vieram no Matter 1.3. O Matter 1.5 (2025) e o 1.6 (2026) adicionaram tarifas, limites da rede e funções de termostato, sem tipo novo de inversor ou bomba de calor.
+- Não diretamente. O Matter 1.6 traz Thermostat Suggestions, que permite a um termostato pesar sugestões de um ecossistema de casa inteligente contra suas preferências antes de agir, e um produto precisa implementar isso.
+- Quais plataformas suportam dispositivos de energia Matter?
+- Varia. A Homey anunciou certificação Matter 1.5 com suporte a carregadores, bombas de calor e painéis solares. O Home Assistant documenta uma ação de reforço para aquecedores de água entre os dispositivos de energia. A lista de categorias Matter da Alexa não cita solar, bateria nem carregador. Consu
+- Quais inversores se integram hoje a medidores inteligentes, bombas de calor e sistemas de gestão de energia?
+- Fora do Matter, depende do ecossistema do fabricante e das interfaces dele. A SMA afirma, por exemplo, integrar bombas de calor compatíveis à sua solução de energia. Pergunte a cada fabricante quais medidores e bombas são suportados e se há API local.
+- [CSA: anúncio do Matter 1.3](https://csa-iot.org/newsroom/matter-enabling-universal-grid-friendly-integration-for-energy-smart-appliances-and-more/) e [Matter 1.4](https://csa-iot.org/newsroom/matter-1-4-enables-more-capable-smart-homes/) (em inglês)
+- [CSA: Matter 1.5](https://csa-iot.org/newsroom/matter-1-5-introduces-cameras-closures-and-enhanced-energy-management-capabilities/) e [Matter 1.6](https://csa-iot.org/newsroom/matter-1-6-enables-more-intuitive-setup-multi-ecosystem-experiences-and-context-driven-control/) (em inglês)
+- [Base de produtos da CSA](https://csa-iot.org/csa-iot_products/) e [registro do Bosch Climate 2200i](https://on.dcl.csa-iot.org/dcl/model/models/4617/32864)
+- [MatterCatalog: modelos certificados por versão](https://mattercatalog.com/blog/matter-versions-explained), [dispositivos de energia](https://mattercatalog.com/blog/matter-energy-management-devices) e [ares-condicionados e bombas de calor](https://mattercatalog.com/matter-certified/air-conditioners-
+- [Matter Smart Home: gestão de energia com Matter](https://matter-smarthome.de/en/products/energy-management-with-matter-out-of-the-box/) (em inglês)
+- [Documentação Matter do Home Assistant](https://www.home-assistant.io/integrations/matter/), [categorias Matter da Alexa](https://developer.amazon.com/en-US/docs/alexa/smarthome/matter-support.html) e [Matter Alpha sobre a Homey](https://www.matteralpha.com/news/homey-matter-1-5-upgrade-ev-chargers-
+- [Dispositivos de teste Matter no código do Home Assistant](https://github.com/home-assistant/core/tree/dev/tests/components/matter/fixtures/nodes)
+- [SMA Home Energy Solution (em inglês)](https://www.sma.de/en/sma-home-energy-solution)
+- [Melhores microinversores solares de varanda](/pt/balcony-solar/best-balcony-solar-microinverters) — escolhas de hardware de inversor atual que funcionam hoje
+- [Home Assistant + energia solar de varanda, sem nuvem](/pt/balcony-solar/home-assistant-balcony-solar-no-cloud) — o caminho de integração apenas de monitoramento que funciona hoje
+- دعم Matter للطاقة الشمسية ومضخات الحرارة لا يزال مبكرا (⁨2026⁩)
+- دعم Matter للطاقة الشمسية ومضخات الحرارة مبكر (⁨2026⁩)
+- تتضمن مواصفة Matter أنواع أجهزة للطاقة الشمسية وبطاريات المنزل ومضخات الحرارة منذ الإصدار 1.4، أما شواحن السيارات الكهربائية فجاءت قبل ذلك بإصدار، مع 1.3. لكن شراء عتاد يستخدمها أمر آخر: سجلات اعتماد الطاقة الشمسية والبطاريات لا تعرض سوى المدخلات الأولى، ودعم التطبيقات متفاوت. يشرح هذا المقال ما تحد
+- أنواع أجهزة Matter للطاقة الشمسية ومضخات الحرارة موجودة منذ الإصدار 1.4، لكن العتاد المعتمد نادر والدعم متفاوت. إليك ما يجب فحصه قبل الشراء.
+- لدى Matter أنواع للطاقة الشمسية ومضخات الحرارة، لكن العتاد المعتمد نادر ودعم التطبيقات متفاوت. تحقق قبل الشراء.
+- home assistant matter solar
+- **لا يزال الأمر مبكرا. تتضمن Matter أنواعا للطاقة الشمسية والبطاريات ومضخات الحرارة منذ الإصدار 1.4، لكننا لم نتمكن من تسمية أي جهاز يمكن شراؤه بها.** بالنسبة للطاقة الشمسية والبطاريات لا توجد سوى مدخلات أولى، ولم نجد أي مدخل لمضخة حرارة للتدفئة.
+- هل يمكنني اليوم التحكم محليا عبر Matter في العاكس الشمسي أو مضخة الحرارة؟
+- في معظم المنازل ليس بعد. تتضمن المواصفة الطاقة الشمسية والبطاريات ومضخات الحرارة منذ Matter 1.4، وشواحن السيارات منذ 1.3. يحصي تجميع من طرف ثالث لسجل الاعتماد لدى Connectivity Standards Alliance طرازين معتمدين للطاقة الشمسية أو البطاريات دون تسميتهما، ولم تعثر هذه الصفحة على عاكس أو بطارية أو مضخة ح
+- أضيفت الطاقة الشمسية والبطارية ومضخة الحرارة مع Matter 1.4، وشواحن السيارات مع Matter 1.3
+- سجلات الطاقة الشمسية والبطاريات تعرض المدخلات الأولى فقط، والشهادة لا تعني أن المنتج يباع في بلدك
+- يجب أن يدعم تطبيق التحكم نوع الجهاز أيضا، وتختلف المنصات
+- المراقبة عبر مشبك تيار أو واجهة محلية من الشركة المصنعة تعمل اليوم دون دعم الطاقة في Matter
+- كيف تطورت المواصفة منذ Matter 1.3
+- العاكسات والبطاريات: الوضع الحالي
+- مضخات الحرارة: الوضع الحالي
+- ما ينبغي التحقق منه قبل الشراء
+- تتضمن Matter أنواعا للطاقة الشمسية والبطاريات ومضخات الحرارة منذ الإصدار 1.4، لكن العتاد المعتمد نادر ودعم أجهزة التحكم متفاوت، فتحقق من الأمرين قبل الشراء.
+- Matter لغة مشتركة تتحدث بها الأجهزة الذكية مع الموزع أو التطبيق. صار لديها كلمات للعاكسات الشمسية وبطاريات المنزل ومضخات الحرارة وشواحن السيارات. وجود الكلمة لا يعني أن شركة تبيع جهازا ينطقها، ولا أن تطبيقك يفهمها.
+- أضافت Matter شواحن السيارات الكهربائية في الإصدار 1.3، ثم الطاقة الشمسية والبطاريات ومضخات الحرارة وسخانات الماء في 1.4
+- للطاقة الشمسية والبطاريات مدخلات اعتماد أولى، لكن هذه الصفحة لم تتمكن من تسمية عاكس أو بطارية أو مضخة حرارة للتدفئة متاحة للشراء بهذه الأنواع
+- منظم حرارة لمضخة أو مكيف يدعم Matter ليس هو نفسه جهاز مضخة حرارة في Matter
+- الدعم متفاوت: تعلن Homey دعم الألواح الشمسية ومضخات الحرارة والشواحن، بينما لا تذكر وثائق Matter في Home Assistant شيئا عن الطاقة الشمسية أو البطارية أو مضخة الحرارة. لكن شيفرته المصدرية تتضمن أجهزة اختبار لقراءات الطاقة الشمسية والبطارية عبر Matter، فتحقق من إصدارك
+- إذا أردت حلا يعمل الآن فاستخدم المراقبة عبر مشبك تيار أو واجهة محلية من الشركة المصنعة
+- **تصف أنواع أجهزة الطاقة في Matter ما يبلغ عنه المنتج، مثل القدرة والطاقة وحالة التشغيل، وما قد يقبله من أوامر. نوع الجهاز في المواصفة قالب للشركات المصنعة، وليس دليلا على وجود منتج.**
+- تغطي المواصفة الطاقة الشمسية (العاكسات ومصفوفات الألواح والأنظمة الهجينة للطاقة الشمسية والبطارية) وتخزين البطاريات ومضخات الحرارة وسخانات الماء وشواحن السيارات الكهربائية (EVSE) ووظيفة Device Energy Management التي تتيح لجهاز التحكم ضبط وقت استهلاك الأجهزة للكهرباء.
+- لا يقدم جهاز التحكم إلا ما نفذه. قد يضاف جهاز معتمد إلى الشبكة بينما يعرض التطبيق قليلا من قراءات الطاقة أو لا شيء، فتحقق من المنصة قبل الشراء.
+- توقع تنفيذا جزئيا في البداية: قد يبلغ المنتج عن قراءات دون قبول كل الأوامر التي يسمح بها النوع.
+- كيف تطورت المواصفة منذ Matter 1.3
+- **جاء Matter 1.3 بشحن السيارات وتقارير الطاقة، و1.4 بأنواع الطاقة الشمسية والبطارية ومضخة الحرارة وسخان الماء، و1.5 ببيانات التعرفة وحدود الشبكة، و1.6 بميزة Thermostat Suggestions. المواصفة تسبق المنتجات.**
+- Matter 1.3 (⁨2024⁩): أضاف شواحن السيارات الكهربائية وتقارير الطاقة. وقالت CSA إن أنواع الطاقة الشمسية والبطارية ومضخة الحرارة وسخان الماء ستتبع.
+- Matter 1.4 (⁨2024⁩): أضاف أنواع الطاقة الشمسية والبطارية ومضخة الحرارة وسخان الماء، ومعها Device Energy Management.
+- Matter 1.5 (⁨2025⁩): أضاف نوع تعرفة كهرباء لتمكين شركات الكهرباء من إرسال الأسعار وكثافة الكربون، وحسن القياس الذكي ومشاركة حدود الربط والقدرة وشحن السيارات.
+- Matter 1.6 (⁨2026⁩): ركز على الإعداد عبر NFC وJoint Fabric وThermostat Suggestions، دون نوع جديد للعاكسات أو البطاريات أو مضخات الحرارة.
+- العاكسات والبطاريات: الوضع الحالي
+- **يحصي تجميع MatterCatalog لسجل الاعتماد طرازين معتمدين للطاقة الشمسية والبطاريات على Matter 1.4 دون تسمية أي منهما، لذلك لا تستطيع هذه الصفحة القول إن عاكسا أو بطارية بعينها تدعمه.**
+- لا يدرج الموقع نفسه أي عاكس شمسي أو بطارية منزلية في دليل منتجاته. تثبت الشهادة أن الطراز اجتاز الاختبار، لا أنه يباع في بلدك.
+- قالت شركة تقدم موزع طاقة يعمل بـ Matter لمدونة Matter Smart Home في ⁨2025⁩ إنها لم تعثر بعد في السوق على منتجات طاقة حقيقية بهذا التكامل.
+- تعرض قاعدة منتجات CSA أيضا بوابات طاقة Matter، من Panasonic مثلا. والبوابة ليست عاكسا ولا بطارية.
+- عند توفر منتج مناسب وتطبيق يدعمه، يمكن للأتمتة أن تستجيب للتوليد وحالة البطارية، كما في النظرة العامة على إدارة الطاقة المحلية.
+- لا تغير التصدير إلى الشبكة أو حدود الشحن أو إعدادات البطارية بطريقة لا تسمح بها الشركة المصنعة أو مشغل الشبكة. أعمال التوصيل والربط بالشبكة من اختصاص كهربائي مؤهل. هذا المقال معلومات عامة وليس استشارة كهربائية أو قانونية.
+- مضخات الحرارة: الوضع الحالي
+- **تحتوي سجلات الاعتماد على مكيفات كثيرة وبعض منظمات الحرارة لمضخات الحرارة، لكن هذه الصفحة لم تعثر على مضخة حرارة للتدفئة يمكن تسميتها على أنها معتمدة كجهاز مضخة حرارة في Matter.**
+- يجمع MatterCatalog المكيفات ومضخات الحرارة في فئة واحدة تضم أكثر من ⁨200⁩ طراز معتمد، دون فصل مكيفات الغرف عن مضخات التدفئة.
+- مثال: يسجل سجل الاعتماد Bosch Climate 2200i كنوع مكيف غرفة، لا كمضخة حرارة.
+- تدرج قاعدة CSA مدخلات باسم Smart Heat Pump من Tuya، موصوفة كمنظمات حرارة ذكية لأنظمة مضخات الحرارة. منظم الحرارة يتحكم في التدفئة، وليس هو المضخة التي تعرف نفسها كمضخة حرارة في Matter.
+- إذا كانت مضخة الحرارة تتصل فقط عبر تطبيق الشركة أو واجهة محلية، فهذا يبقى الطريق العملي حاليا.
+- يجب أن يقوم فني مؤهل بأعمال التدفئة وغاز التبريد والكهرباء في مضخة الحرارة. يجب ألا تتجاوز الأتمتة وظائف الحماية التي وضعتها الشركة المصنعة مثل إذابة الجليد وأدنى مدد التشغيل والحماية من التجمد. راجع شروط الضمان قبل إضافة تحكم من طرف ثالث.
+- **تقرأ المراقبة بيانات الاستهلاك أو التوليد عبر مشبك تيار أو واجهة محلية من الشركة المصنعة وتعمل اليوم. أما التحكم عبر Matter في عاكس أو بطارية أو مضخة حرارة فيتطلب منتجا معتمدا وجهاز تحكم يدعم نوعه.**
+- يتناول دليلنا للطاقة الشمسية للشرفة مع Home Assistant المراقبة: قراءة إخراج العاكس في Home Assistant. هذا يعمل الآن ويظل الخيار العملي.
+- مع منتج معتمد مناسب وجهاز تحكم يدعم نوعه، قد يتيح Matter تحكما محليا دون تكامل خاص بالشركة المصنعة. ومدى ما تحصل عليه يعتمد على الاثنين.
+- إلى ذلك الحين، تبقى المراقبة في أدلة الطاقة الشمسية للشرفة نقطة البداية الموثوقة. اعتبر دعم الطاقة في Matter إضافة محتملة لاحقا.
+- ما ينبغي التحقق منه قبل الشراء
+- **اشتر بناء على ما يفعله المنتج اليوم، واعتبر دعم الطاقة في Matter ميزة إضافية تحققت منها لا وعدا.**
+- ابحث عن رقم الطراز الدقيق في قاعدة منتجات CSA ودون رقم الشهادة ونوع المنتج. شعار Matter وحده لا يبين نوع الجهاز.
+- تأكد أن تطبيق التحكم يدعم هذا النوع بقراءة وثائقه الحالية، لا رقم إصدار Matter وحده.
+- اسأل الشركة المصنعة عن القراءات والأوامر التي تعمل عبر Matter وهل يلزم تحديث البرنامج الثابت.
+- اسأل هل يبقى المنتج قابلا للاستخدام عبر واجهة محلية إذا لم يكف دعم Matter.
+- اطلب من كهربائي مؤهل تخطيط تركيب العاكس والبطارية، وسجل النظام حيث يشترط مشغل الشبكة أو الجهات المختصة.
+- قد تسبب أعمال أسلاك الشبكة والعاكسات والبطاريات ومضخات الحرارة صعقا أو حريقا أو أضرارا. استعن بكهربائي أو فني مؤهل واتبع تعليمات الشركة المصنعة واللوائح المحلية. هذه الصفحة ليست استشارة كهربائية أو قانونية.
+- هل تدعم Matter العاكسات الشمسية اليوم؟
+- المواصفة تدعمها: الطاقة الشمسية نوع جهاز منذ Matter 1.4. أما توفر العتاد للشراء فمسألة أخرى. يحصي تجميع من طرف ثالث للسجل طرازين معتمدين للطاقة الشمسية أو البطاريات دون تسميتهما، ولم تعثر هذه الصفحة على عاكس يمكن تسميته. تحقق من شهادة الطراز الدقيق.
+- هل يمكنني ضبط حرارة مضخة الحرارة من Home Assistant عبر Matter؟
+- منظم حرارة يدعم Matter ويتحكم في التدفئة يمكن التحكم فيه مثل أي منظم. أما التحكم في المضخة نفسها كمضخة حرارة في Matter فأمر آخر: لا يوجد منتج معتمد تذكره هذه الصفحة، ولا تصف وثائق Matter في Home Assistant أي تعامل مع مضخات الحرارة.
+- هل هذا مثل أدلة تكامل الطاقة الشمسية للشرفة مع Home Assistant؟
+- لا. تلك الأدلة تتناول قراءة بيانات العاكس في Home Assistant للمراقبة، وهي تعمل اليوم. أما هذا المقال فيتناول أنواع أجهزة الطاقة في Matter التي يندر عتادها المعتمد.
+- ماذا لو لم يكن العاكس لدي معتمدا من Matter؟
+- لن يظهر كجهاز طاقة في Matter. المراقبة عبر واجهة محلية من الشركة أو مشبك تيار هي الطريق المعتاد لتتبع الاستهلاك والأتمتة البسيطة، راجع أدلة التكامل للطاقة الشمسية للشرفة.
+- هل أحتاج إلى عاكس جديد للحصول على دعم Matter؟
+- ليس بالضرورة، لكن لا تعول على تحديث. القرار بيد الشركة المصنعة، فاطلب ردا مكتوبا أو انتظر شهادة قبل الشراء من أجل هذه الميزة.
+- هل يعمل دعم الطاقة في Matter مع بطارية دون ألواح شمسية؟
+- في المواصفة نعم: تخزين البطاريات نوع مستقل. عمليا يلزم بطارية معتمدة وجهاز تحكم يدعم النوع، ولم تعثر هذه الصفحة على بطارية يمكن تسميتها.
+- هل يمكن للأتمتة دمج بيانات طاقة Matter مع نموذج LLM محلي؟
+- إذا عرض الموزع قراءات العاكس أو البطارية أو مضخة الحرارة كعناصر عادية، يستطيع التشغيل الآلي المعتمد على نموذج LLM محلي استخدامها كأي بيانات أخرى. أبق عمليات التبديل المتعلقة بالسلامة في قواعد ثابتة لا في مخرجات النموذج.
+- أين أتحقق من اعتماد Matter لمنتج معين؟
+- ابحث عن الطراز الدقيق في قاعدة منتجات Connectivity Standards Alliance أو في سجل الاعتماد واقرأ نوع الجهاز المسجل. عبارات مثل متوافق مع Matter لا تبين ميزات الطاقة المشمولة.
+- أي إصدار من Matter أضاف أنواع العاكسات الشمسية ومضخات الحرارة؟
+- إصدار Matter 1.4 الذي نشرته Connectivity Standards Alliance في ⁨2024⁩. وجاءت شواحن السيارات مع 1.3. أضاف 1.5 (⁨2025⁩) و1.6 (⁨2026⁩) وظائف التعرفة وحدود الشبكة ومنظم الحرارة دون نوع جديد للعاكسات أو مضخات الحرارة.
+- هل يسهل Matter 1.6 أتمتة مضخات الحرارة؟
+- ليس مباشرة. تتيح Thermostat Suggestions في 1.6 لمنظم الحرارة موازنة اقتراحات منظومة المنزل الذكي مع تفضيلاتك قبل التنفيذ، ويجب أن ينفذها المنتج.
+- ما منصات المنزل الذكي التي تدعم أجهزة طاقة Matter؟
+- يختلف الأمر. أعلنت Homey اعتماد Matter 1.5 مع دعم شواحن السيارات ومضخات الحرارة والألواح الشمسية. توثق Home Assistant إجراء تعزيز لسخان الماء ضمن أجهزة الطاقة. ولا تذكر قائمة فئات Matter في Alexa الطاقة الشمسية أو البطارية أو الشاحن. راجع القائمة الحالية لمنصتك.
+- ما العاكسات التي تتكامل اليوم مع العدادات الذكية ومضخات الحرارة وأنظمة إدارة الطاقة؟
+- خارج Matter يعتمد ذلك على منظومة الشركة المصنعة وواجهاتها. تقول SMA مثلا إنها تدمج مضخات الحرارة المتوافقة في حل الطاقة المنزلي. اسأل كل شركة عن العدادات والمضخات المدعومة وهل توفر واجهة محلية.
+- [CSA: إعلان Matter 1.3](https://csa-iot.org/newsroom/matter-enabling-universal-grid-friendly-integration-for-energy-smart-appliances-and-more/) و[Matter 1.4](https://csa-iot.org/newsroom/matter-1-4-enables-more-capable-smart-homes/) (بالإنجليزية)
+- [CSA: Matter 1.5](https://csa-iot.org/newsroom/matter-1-5-introduces-cameras-closures-and-enhanced-energy-management-capabilities/) و[Matter 1.6](https://csa-iot.org/newsroom/matter-1-6-enables-more-intuitive-setup-multi-ecosystem-experiences-and-context-driven-control/) (بالإنجليزية)
+- [قاعدة منتجات CSA](https://csa-iot.org/csa-iot_products/) و[سجل Bosch Climate 2200i](https://on.dcl.csa-iot.org/dcl/model/models/4617/32864)
+- [MatterCatalog: الطرازات المعتمدة حسب الإصدار](https://mattercatalog.com/blog/matter-versions-explained) و[أجهزة الطاقة](https://mattercatalog.com/blog/matter-energy-management-devices) و[المكيفات ومضخات الحرارة](https://mattercatalog.com/matter-certified/air-conditioners-and-heat-pumps) (طرف ثالث و
+- [Matter Smart Home: إدارة الطاقة مع Matter](https://matter-smarthome.de/en/products/energy-management-with-matter-out-of-the-box/) (بالإنجليزية)
+- [وثائق Matter في Home Assistant](https://www.home-assistant.io/integrations/matter/) و[فئات Matter في Alexa](https://developer.amazon.com/en-US/docs/alexa/smarthome/matter-support.html) و[Matter Alpha عن Homey](https://www.matteralpha.com/news/homey-matter-1-5-upgrade-ev-chargers-heat-pumps-solar) (
+- [أجهزة اختبار Matter في شيفرة Home Assistant](https://github.com/home-assistant/core/tree/dev/tests/components/matter/fixtures/nodes)
+- [SMA Home Energy Solution (بالإنجليزية)](https://www.sma.de/en/sma-home-energy-solution)
+- [أفضل عاكسات دقيقة للطاقة الشمسية للشرفة](/ar/balcony-solar/best-balcony-solar-microinverters) — خيارات عتاد العاكس الحالية التي تعمل اليوم
+- [Home Assistant + الطاقة الشمسية للشرفة، دون سحابة](/ar/balcony-solar/home-assistant-balcony-solar-no-cloud) — طريق التكامل القائم على المراقبة فقط الذي يعمل اليوم
+- Matter 태양광·히트펌프 지원: 아직 초기 단계 (2026년)
+- Matter 태양광과 히트펌프 지원은 아직 시작 단계 (2026년)
+- Matter 사양에는 버전 1.4부터 태양광 발전, 가정용 배터리, 히트펌프 기기 유형이 있으며, 전기차 충전기는 그보다 앞선 1.3에서 추가되었습니다. 하지만 이를 사용하는 하드웨어를 살 수 있는지는 별개의 문제입니다. 태양광과 배터리의 인증 기록에는 첫 항목들만 있고 앱 지원도 제각각입니다. 이 글은 사양이 정의하는 것, 인증 기록이 보여주는 것, 구매 전 확인할 점, 그리고 이런 기기 유형 없이도 작동하는 모니터링 전용 구성과의 차이를 설명합니다.
+- Matter 태양광·히트펌프 기기 유형은 1.4부터 사양에 있지만 인증 하드웨어는 아직 드물고 앱 지원도 제각각입니다. 구매 전에 확인할 항목을 정리했습니다.
+- Matter에는 태양광·히트펌프 기기 유형이 있지만 인증 하드웨어는 드뭅니다. 구매 전 확인할 항목을 정리했습니다.
+- home assistant matter 태양광
+- **아직 초기 단계입니다. Matter에는 버전 1.4부터 태양광, 배터리, 히트펌프 기기 유형이 있지만, 이 페이지의 조사에서는 이를 사용하는 구매 가능한 인버터, 가정용 배터리, 난방 히트펌프를 하나도 특정하지 못했습니다.** 태양광과 배터리는 첫 인증 항목만 있고, 난방 히트펌프 항목은 찾지 못했습니다.
+- 지금 Matter로 태양광 인버터나 히트펌프를 로컬에서 제어할 수 있나요?
+- 대부분의 가정에서는 아직 어렵습니다. 사양에는 Matter 1.4부터 태양광, 배터리, 히트펌프가, 1.3부터 전기차 충전기가 있습니다. Connectivity Standards Alliance 인증 원장을 제3자가 집계한 결과 인증된 태양광 또는 배터리 모델은 2개지만 이름은 제시되지 않았고, 이 페이지는 해당 기기 유형으로 구매할 수 있다고 지목할 만한 인버터, 배터리, 난방 히트펌프를 찾지 못했습니다. 구매 전에 인증 정보와 제어 앱을 확인하십시오.
+- 태양광·배터리·히트펌프는 Matter 1.4, 전기차 충전기는 Matter 1.3에서 추가
+- 태양광·배터리 인증 기록은 첫 항목 수준이며, 인증이 있다고 해당 지역에서 판매되는 것은 아님
+- 제어 앱도 그 기기 유형을 지원해야 하며 플랫폼마다 다름
+- CT 클램프나 제조사 로컬 API를 통한 모니터링은 Matter 에너지 지원 없이 지금 작동함
+- Matter에는 버전 1.4부터 태양광, 배터리, 히트펌프 기기 유형이 있지만 인증 하드웨어가 드물고 제어 쪽 지원이 제각각이므로 구매 전에 둘 다 확인해야 합니다.
+- Matter는 스마트 기기가 허브나 앱과 대화할 때 쓰는 공통 언어입니다. 이제 태양광 인버터, 가정용 배터리, 히트펌프, 전기차 충전기를 가리키는 단어가 있습니다. 단어가 있다고 해서 제조사가 그 말을 하는 기기를 판다는 뜻도, 앱이 알아듣는다는 뜻도 아닙니다.
+- Matter는 1.3에서 전기차 충전기를, 1.4에서 태양광, 배터리, 히트펌프, 온수기를 추가했습니다
+- 태양광·배터리 인증 기록에 첫 항목은 있지만 이 페이지는 해당 유형으로 구매 가능한 인버터, 배터리, 난방 히트펌프를 특정하지 못했습니다
+- Matter를 지원하는 히트펌프용 온도조절기나 에어컨은 Matter 히트펌프 기기와 다릅니다
+- 지원은 제각각입니다. Homey는 태양광 패널, 히트펌프, 충전기 지원을 밝혔지만 Home Assistant의 Matter 문서에는 태양광, 배터리, 히트펌프 처리에 관한 언급이 없습니다. 다만 소스 코드에는 Matter 태양광·배터리 값을 다루는 테스트 기기가 있으므로 사용 중인 버전을 확인하십시오
+- 지금 작동하는 방법을 원하면 CT 클램프나 제조사 로컬 API로 모니터링하십시오
+- **Matter의 에너지 기기 유형은 전력, 전력량, 작동 상태처럼 제품이 보고하는 내용과 받아들일 수 있는 명령을 정의합니다. 사양의 기기 유형은 제조사를 위한 틀이며 제품이 존재한다는 증거가 아닙니다.**
+- 사양은 태양광 발전(인버터, 패널 배열, 태양광·배터리 하이브리드), 배터리 저장장치, 히트펌프, 온수기, 전기차 충전기(EVSE), 그리고 컨트롤러가 기기의 전력 사용 시점을 조정할 수 있게 하는 Device Energy Management를 다룹니다.
+- 컨트롤러는 구현한 기능만 제공합니다. 인증 기기를 네트워크에 추가해도 앱에 에너지 값이 거의 또는 전혀 보이지 않을 수 있으니 구매 전에 플랫폼을 확인하십시오.
+- 초기에는 부분 구현을 예상하십시오. 값을 보고하더라도 기기 유형이 허용하는 모든 명령을 받지 않을 수 있습니다.
+- **Matter 1.3은 전기차 충전과 에너지 보고를, 1.4는 태양광·배터리·히트펌프·온수기 기기 유형을, 1.5는 요금과 계통 제한 데이터를, 1.6은 Thermostat Suggestions를 더했습니다. 사양이 제품보다 앞서 있습니다.**
+- Matter 1.3 (2024년): 전기차 충전기와 에너지 보고를 추가했습니다. CSA는 태양광, 배터리, 히트펌프, 온수기 기기 유형이 뒤따를 것이라고 밝혔습니다.
+- Matter 1.4 (2024년): 태양광, 배터리, 히트펌프, 온수기 기기 유형과 Device Energy Management를 추가했습니다.
+- Matter 1.5 (2025년): 전력회사가 가격과 탄소 집약도 데이터를 보낼 수 있는 전기요금 기기 유형, 향상된 스마트 계량, 계통 연결 및 전력 제한 공유, 전기차 충전 개선을 추가했습니다.
+- Matter 1.6 (2026년): NFC 초기 설정, Joint Fabric, Thermostat Suggestions가 중심이며 인버터, 배터리, 히트펌프의 새 기기 유형은 없습니다.
+- **MatterCatalog의 인증 원장 집계에 따르면 Matter 1.4 태양광·배터리 인증 모델은 2개지만 이름이 없어, 이 페이지는 특정 인버터나 배터리가 지원한다고 말할 수 없습니다.**
+- 같은 사이트의 자체 제품 목록에는 태양광 인버터나 가정용 배터리가 하나도 없습니다. 인증은 모델이 시험을 통과했다는 기록이지 해당 국가에서 판매된다는 뜻이 아닙니다.
+- 한 Matter 에너지 허브 업체는 2025년 블로그 Matter Smart Home에 이런 연동을 갖춘 실제 에너지 제품을 아직 시장에서 찾지 못했다고 말했습니다.
+- CSA 제품 데이터베이스에는 Panasonic 등의 Matter 에너지 게이트웨이도 있습니다. 게이트웨이는 인버터도 배터리도 아닙니다.
+- 적합한 제품이 있고 앱이 지원하면, 로컬 에너지 관리 개요 글처럼 발전량과 배터리 상태에 반응하는 자동화가 가능해질 수 있습니다.
+- 계통 송전, 충전 한도, 배터리 설정을 제조사나 전력망 운영자가 허용하지 않는 방식으로 바꾸지 마십시오. 배선과 계통 연계 작업은 자격을 갖춘 전기 기술자에게 맡기십시오. 이 글은 일반 정보이며 전기 또는 법률 자문이 아닙니다.
+- **인증 기록에는 에어컨이 많고 히트펌프용 온도조절기도 일부 있지만, 이 페이지는 Matter 히트펌프 기기로 인증되었다고 지목할 수 있는 난방 히트펌프를 찾지 못했습니다.**
+- MatterCatalog는 에어컨과 히트펌프를 한 범주로 묶어 200개가 넘는 인증 모델을 올려 두었지만, 실내 에어컨과 난방 히트펌프를 구분하지 않습니다.
+- 예: 인증 원장에는 Bosch Climate 2200i가 히트펌프가 아니라 실내 에어컨 기기 유형으로 기록되어 있습니다.
+- CSA 데이터베이스에는 Tuya의 Smart Heat Pump 항목이 있으며 히트펌프 시스템용 스마트 온도조절기로 설명됩니다. 온도조절기는 난방을 제어할 뿐, 히트펌프 자체가 Matter 히트펌프로 나타나는 것은 아닙니다.
+- 히트펌프가 제조사 앱이나 로컬 API로만 연결된다면 당분간은 그것이 현실적인 방법입니다.
+- 히트펌프의 난방 배관, 냉매, 전원 관련 작업은 자격을 갖춘 설치업체가 해야 합니다. 자동화가 제상, 최소 운전 시간, 동파 방지 같은 제조사의 보호 기능을 무시해서는 안 됩니다. 타사 제어를 추가하기 전에 보증 조건을 확인하십시오.
+- **모니터링은 CT 클램프나 제조사 로컬 API로 사용량이나 발전량을 읽는 방식이며 지금 작동합니다. 인버터, 배터리, 히트펌프의 Matter 제어는 인증 제품과 그 기기 유형을 지원하는 컨트롤러가 모두 필요합니다.**
+- 발코니 태양광용 Home Assistant 가이드는 모니터링을 다루며, 인버터 출력을 Home Assistant로 읽어들입니다. 이는 지금 작동하며 실용적인 옵션으로 남아 있습니다.
+- 적합한 인증 제품과 그 기기 유형을 지원하는 컨트롤러가 있다면, Matter로 제조사 전용 연동 없이 로컬 제어가 가능할 수 있습니다. 어디까지 되는지는 둘 다에 달려 있습니다.
+- 그때까지는 발코니 태양광 가이드의 모니터링 방식이 믿을 만한 출발점입니다. Matter 에너지 지원은 나중에 더해질 수 있는 기능으로 보십시오.
+- **제품이 지금 할 수 있는 것을 기준으로 구매하고, Matter 에너지 지원은 약속이 아니라 확인된 덤으로 여기십시오.**
+- CSA 제품 데이터베이스에서 정확한 모델명을 찾아 인증 ID와 제품 유형을 적어 두십시오. Matter 로고만으로는 기기 유형을 알 수 없습니다.
+- 제어 앱이 그 기기 유형을 지원하는지 Matter 버전 번호만 보지 말고 최신 문서로 확인하십시오.
+- 어떤 값과 명령이 Matter로 작동하는지, 펌웨어 업데이트가 필요한지 제조사에 문의하십시오.
+- Matter 지원이 부족할 때 로컬 API로 계속 쓸 수 있는지 확인하십시오.
+- 인버터와 배터리는 자격을 갖춘 전기 기술자에게 설계를 맡기고, 전력망 운영자나 관청이 요구하는 등록을 하십시오.
+- 전원 배선, 인버터, 배터리, 히트펌프 작업은 감전, 화재, 손상을 일으킬 수 있습니다. 자격을 갖춘 전기 기술자나 설치업체에 맡기고 제조사 지침과 현지 법규를 따르십시오. 이 페이지는 전기 또는 법률 자문이 아닙니다.
+- Matter는 지금 태양광 인버터를 지원하나요?
+- 사양은 지원합니다. 태양광은 Matter 1.4부터 기기 유형입니다. 살 수 있는 하드웨어가 있는지는 다른 문제입니다. 제3자의 원장 집계에는 인증된 태양광 또는 배터리 모델이 2개지만 이름이 없고, 이 페이지는 이름을 댈 수 있는 인버터를 찾지 못했습니다. 정확한 모델의 인증을 확인하십시오.
+- Matter로 Home Assistant에서 히트펌프 온도를 조절할 수 있나요?
+- 난방을 제어하는 Matter 온도조절기는 다른 온도조절기처럼 제어할 수 있습니다. 히트펌프 자체를 Matter 히트펌프로 제어하는 것은 다릅니다. 이 페이지가 지목할 인증 제품은 없고 Home Assistant의 Matter 문서에도 히트펌프 처리 설명이 없습니다.
+- 발코니 태양광 Home Assistant 연동 가이드와 같은 내용인가요?
+- 아닙니다. 그 가이드는 인버터 데이터를 Home Assistant로 읽어 모니터링하는 방법이며 지금 작동합니다. 이 글은 인증 하드웨어가 드문 Matter 에너지 기기 유형을 다룹니다.
+- 내 인버터가 Matter 인증이 없으면 어떻게 되나요?
+- Matter 에너지 기기로 표시되지 않습니다. 제조사 로컬 API나 CT 클램프 모니터링이 사용량 추적과 간단한 자동화의 일반적인 방법입니다. 발코니 태양광 연동 가이드를 참조하십시오.
+- Matter를 쓰려면 새 인버터가 필요한가요?
+- 꼭 그렇지는 않지만 업데이트를 기대하지 마십시오. 기존 장비가 Matter를 지원할지는 제조사에 달려 있습니다. 이 기능 때문에 구매하기 전에 서면 답변을 받거나 인증을 기다리십시오.
+- 태양광 패널 없는 배터리에서도 Matter 에너지 지원이 되나요?
+- 사양상으로는 됩니다. 배터리 저장장치는 별도의 기기 유형입니다. 실제로는 인증 배터리와 지원 컨트롤러가 필요하며, 이 페이지는 이름을 댈 수 있는 배터리를 찾지 못했습니다.
+- Matter 에너지 데이터를 로컬 LLM 자동화와 결합할 수 있나요?
+- 허브가 인버터, 배터리, 히트펌프 값을 일반 엔터티로 제공하면 로컬 LLM 자동화가 다른 데이터처럼 쓸 수 있습니다. 안전과 관련된 전환은 모델 출력이 아니라 고정 규칙에 두십시오.
+- 특정 제품의 Matter 인증은 어디서 확인하나요?
+- Connectivity Standards Alliance 제품 데이터베이스나 인증 원장에서 정확한 모델을 찾아 등록된 기기 유형을 확인하십시오. Matter 호환이라는 문구는 어떤 에너지 기능이 포함되는지 알려주지 않습니다.
+- Connectivity Standards Alliance가 2024년에 발표한 Matter 1.4입니다. 전기차 충전기는 1.3에서 추가되었습니다. 1.5(2025년)와 1.6(2026년)은 요금, 계통 제한, 온도조절기 기능을 더했지만 인버터나 히트펌프의 새 유형은 없습니다.
+- Matter 1.6은 히트펌프 자동화를 쉽게 해주나요?
+- 직접적으로는 아닙니다. 1.6의 Thermostat Suggestions는 온도조절기가 스마트홈 생태계의 제안을 사용자 선호와 비교한 뒤 동작하게 하며, 제품이 구현해야 합니다.
+- 어떤 스마트홈 플랫폼이 Matter 에너지 기기를 지원하나요?
+- 플랫폼마다 다릅니다. Homey는 전기차 충전기, 히트펌프, 태양광 패널을 지원하는 Matter 1.5 인증을 발표했습니다. Home Assistant는 에너지 기기 중 온수기 부스트 동작을 문서화합니다. Alexa의 Matter 지원 범주 목록에는 태양광, 배터리, 충전기가 없습니다. 사용하는 플랫폼의 최신 목록을 확인하십시오.
+- 스마트 미터, 히트펌프, 에너지 관리 시스템과 지금 연동되는 인버터는 무엇인가요?
+- Matter 밖에서는 제조사 생태계와 인터페이스에 달려 있습니다. 예를 들어 SMA는 호환 히트펌프를 자사 가정용 에너지 솔루션에 연동한다고 밝힙니다. 지원하는 미터와 히트펌프, 로컬 API 유무를 제조사마다 확인하십시오.
+- [CSA: Matter 1.3 발표](https://csa-iot.org/newsroom/matter-enabling-universal-grid-friendly-integration-for-energy-smart-appliances-and-more/) 및 [Matter 1.4](https://csa-iot.org/newsroom/matter-1-4-enables-more-capable-smart-homes/) (영어)
+- [CSA: Matter 1.5](https://csa-iot.org/newsroom/matter-1-5-introduces-cameras-closures-and-enhanced-energy-management-capabilities/) 및 [Matter 1.6](https://csa-iot.org/newsroom/matter-1-6-enables-more-intuitive-setup-multi-ecosystem-experiences-and-context-driven-control/) (영어)
+- [CSA 제품 데이터베이스](https://csa-iot.org/csa-iot_products/) 및 [Bosch Climate 2200i 원장 기록](https://on.dcl.csa-iot.org/dcl/model/models/4617/32864)
+- [MatterCatalog: 버전별 인증 모델](https://mattercatalog.com/blog/matter-versions-explained), [에너지 기기](https://mattercatalog.com/blog/matter-energy-management-devices), [에어컨과 히트펌프](https://mattercatalog.com/matter-certified/air-conditioners-and-heat-pumps) (CSA가 아닌 제3자)
+- [Matter Smart Home: Matter 에너지 관리](https://matter-smarthome.de/en/products/energy-management-with-matter-out-of-the-box/) (영어)
+- [Home Assistant Matter 문서](https://www.home-assistant.io/integrations/matter/), [Alexa Matter 범주](https://developer.amazon.com/en-US/docs/alexa/smarthome/matter-support.html), [Homey 관련 Matter Alpha](https://www.matteralpha.com/news/homey-matter-1-5-upgrade-ev-chargers-heat-pumps-solar) (영어)
+- [Home Assistant 소스 코드의 Matter 테스트 기기](https://github.com/home-assistant/core/tree/dev/tests/components/matter/fixtures/nodes)
+- [SMA Home Energy Solution (영어)](https://www.sma.de/en/sma-home-energy-solution)
+- [베스트 발코니 태양광 마이크로 인버터](/ko/balcony-solar/best-balcony-solar-microinverters) — 오늘 작동하는 현행 인버터 하드웨어 선택
+- [Home Assistant + 발코니 태양광, 클라우드 없이](/ko/balcony-solar/home-assistant-balcony-solar-no-cloud) — 오늘 작동하는 모니터링 전용 연동 경로
+
+## Justification for removed or replaced lines (2026-12-18, vs 725ad30af)
+
+Each entry names the line in the old file. Each removed line was looked at in its own language: English lines in full, long lines in the other eight locales by their opening part, matched to the English statement. The nine locale blocks correspond line for line, so a translated line carries the reason for the same statement in the other locales.
+
+- header L4: "// Verified 2026-07-16 against the Connectivity Standards Al" -- comment: verification date and single source are outdated; new header lists the 2026-12-18 sources
+- header L5: "// csa-iot.org/newsroom/matter-enabling-universal-grid-frien" -- comment: cited only the 1.3 announcement URL; sources now cover 1.3 to 1.6 and are on the page
+- header L6: "// CSA's own text: Matter 1.3 added device-type support for " -- comment: quoted only what 1.3 added; superseded by the released 1.4 device types
+- header L7: "// general household appliance loads, 'with additional devic" -- comment: future-tense "to follow in 1.4" quote; 1.4 has shipped
+- header L8: "// future, such as heat pumps, solar, batteries, and water h" -- comment: end of the same superseded quote
+- header L9: "// manufacturers or certified products for inverters/batteri" -- comment: note that the 1.3 page names no products; replaced by ledger and catalogue findings
+- header L10: "// case where the spec is ahead of the market, not a confirm" -- comment: "spec ahead of market" remains true but is now stated with the certification evidence
+- header L11: "// below as an early-mover/what's-coming explainer instead o" -- comment: "what is coming" reframing replaced by "still early"
+- header L12: "// piece, per the SH_26_45_VERIFICATION_LIST.md close-out de" -- comment: pointer to an old close-out decision, no longer the basis of the page
+- en L18: "dateModified: '2026-10-18'," -- metadata: dateModified moved to 2026-12-18 with this content change
+- en L19: "next_refresh_due: '2027-04-18'," -- metadata: next_refresh_due moved to 2027-06-18 (6 months from new date)
+- en L22: "title: 'Matter for Solar Inverters and Heat Pumps: What\'s C" -- title: "What's Coming" is wrong, the device types were released in Matter 1.4
+- en L23: "seoTitle: 'Matter for Solar Inverters + Heat Pumps: Not Yet " -- SEO title: "Not Yet" overstated a negative; the ledger shows two certified solar/battery models
+- en L25: "'Matter\'s specification has defined device types for energy" -- intro: said types "since 1.4+" including EV chargers (EV came in 1.3) and that nothing certified exists (ledger tally shows two)
+- en L27: "'Matter defines device types for solar inverters and heat pu" -- meta description: "no shipping certified products exist" is an unprovable absolute
+- en L29: "'Matter has a spec for solar inverters and heat pumps — but " -- twitter description: same unprovable absolute "no shipping certified products"
+- en L36: "'matter energy management device types'," -- keyword: internal phrasing with no searches in GSC; replaced by observed query "matter energy management"
+- en L39: "'is matter solar inverter support real'," -- keyword: question-form keyword with no GSC demand
+- en L42: "'**Not yet, as a real buying decision — Matter\'s specificat" -- lead: absolute "no certified product from any manufacturer", wrongly attributed to CSA material, and over 50 words
+- en L47: "'Not yet, for the specific 'Matter-certified inverter/heat p" -- short answer: claimed per CSA materials that no product exists; CSA publishes no such statement
+- en L49: "'Matter has defined device types for inverters, batteries, E" -- bullet: "1.4+" wrong for EV chargers, which arrived in 1.3
+- en L50: "'No shipping, Matter-certified product in these categories w" -- bullet: "no certified product confirmed" contradicts the ledger tally; restated as first entries only
+- en L51: "'Monitoring dashboards (already covered for balcony solar) a" -- bullet: "isn't available yet" too absolute; replaced by monitoring-works-today bullet
+- en L52: "'Check the manufacturer\'s own current documentation before " -- bullet: vague check advice; replaced by certificate and controller-app checks
+- en L54: "updatedDate: '2026-10'," -- updatedDate: moved to 2026-12
+- en L60: "{ label: 'How the Spec Has Moved Since Matter 1.4', anchor: " -- toc label: history starts at 1.3, where EV charging arrived
+- en L61: "{ label: 'Inverters and Batteries: What\'s Coming', anchor: " -- toc label: "What's Coming" wrong for released device types
+- en L62: "{ label: 'Heat Pumps: What\'s Coming', anchor: 'heat-pumps' " -- toc label: same "What's Coming" framing for heat pumps
+- en L67: "{ type: 'one-sentence', content: 'Matter has defined device " -- one-sentence snippet: repeated the unprovable "no certified product" and "1.4+" for EV
+- en L68: "{ type: 'plain-terms', content: 'Matter is a shared language" -- plain-terms snippet: tied to Home Assistant only and to the old negative claim
+- en L76: "'Matter has defined device types for energy management — inv" -- TL;DR: EV chargers were 1.3, not "1.4+"
+- en L77: "'As of write-time, no shipping, Matter-certified product in " -- TL;DR: attributed a market finding to CSA materials that do not say it
+- en L78: "'This is a spec-ahead-of-market situation: the capability is" -- TL;DR: "hardware isn't here yet" absolute, contradicted by certified entries
+- en L79: "'This is distinct from the monitoring/dashboard integrations" -- TL;DR: monitoring distinction condensed into the last TL;DR item and its own section
+- en L80: "'If you want something that works right now, monitoring-only" -- TL;DR: same "use monitoring now" advice kept in shorter form
+- en L87: "'**Matter\'s energy-management device types cover device sta" -- section lead: "no confirmed shipping product implements" unprovable; state list not sourced as written
+- en L89: "'Device types include: electrical energy meters, solar inver" -- item: listed EV chargers and meters as added in 1.4 and cited a roadmap post for it; corrected from the 1.4 release
+- en L90: "'A device that did implement one of these would advertise it" -- item: promised automatic Home Assistant discovery, which the HA Matter docs do not state for energy types
+- en L91: "'Even once products do ship, expect partial implementations " -- item: partial-implementation caution kept, rewritten shorter without "once one exists"
+- en L96: "title: 'How the Spec Has Moved Since Matter 1.4'," -- section title: timeline now starts at 1.3
+- en L98: "'**Matter 1.4 (2024) introduced the solar, battery, heat pum" -- section lead: omitted 1.3, and called 1.6 "thermostat-level energy preferences" instead of Thermostat Suggestions
+- en L100: "'Matter 1.4 (2024): the Connectivity Standards Alliance adde" -- item 1.4: "gave no timeline" is an unsourced statement; Device Energy Management was missing
+- en L101: "'Matter 1.5 (2025): added an electrical energy tariff device" -- item 1.5: "ready for implementation and certification" attribution not confirmed in the release text
+- en L102: "'Matter 1.6 (2026): focused on NFC commissioning, Joint Fabr" -- item 1.6: thermostat weighs ecosystem suggestions against preferences, not "commands from other devices"
+- en L103: "'Market check: research for this update found no named Matte" -- market check: edit-history wording ("this update"); facts moved to the inverter and FAQ text
+- en L108: "title: 'Inverters and Batteries: What\'s Coming'," -- section title: "What's Coming" replaced by "Where Things Stand"
+- en L110: "'**Once a manufacturer ships a Matter-certified inverter or " -- section lead: speculative feature promise (mode commands such as grid export) not sourced; replaced by ledger finding
+- en L112: "'This would eventually let an automation like the load-shift" -- item: speculative automation; kept as a conditional sentence with the same overview reference
+- en L113: "'For actual current-generation battery products and their lo" -- item: pointed to battery buying guides as the working path; covered by the monitoring section and related links
+- en L114: "'This article describes the Matter device-type capability as" -- item: generic "not a compliant list" disclaimer; replaced by certificate note and electrical warning callout
+- en L119: "title: 'Heat Pumps: What\'s Coming'," -- section title: "What's Coming" replaced by "Where Things Stand"
+- en L121: "'**A Matter heat pump device type, once implemented by a shi" -- section lead: listed attributes and behaviour of a product that was not identified
+- en L123: "'This would follow the same pattern as a Matter thermostat, " -- item: speculation about future behaviour with no source
+- en L124: "'Pairing this with the local energy monitoring described in " -- item: speculative load-shifting scenario; dropped to avoid unsafe-automation suggestion
+- en L125: "'As with inverters, this is an emerging category on the spec" -- item: "no manufacturer support" absolute; replaced by ledger, Bosch and Tuya examples
+- en L132: "'**Monitoring-only integration reads usage or generation dat" -- section lead: "since no certified products ship" unprovable; now conditional on certified product and controller
+- en L134: "'The balcony solar cluster\'s existing Home Assistant integr" -- item: internal term balcony solar cluster in reader text; first sentence replaced by a plain description of the guide, second sentence kept
+- en L135: "'Matter integration, once real products exist, would be a st" -- item: promised vendor-free control; now "could add", depending on product and controller
+- en L136: "'Given no Matter-certified inverter, battery, or heat pump p" -- item: repeated the "none shipping" absolute and "only working starting point"
+- en L143: "{ q: 'Does Matter support solar inverters today?', a: 'The s" -- FAQ solar: attributed the no-product finding to CSA materials; replaced by ledger tally
+- en L144: "{ q: 'Can I control my heat pump\'s temperature through Home" -- FAQ heat pump: predicted Home Assistant entities and stated no product implements the type
+- en L145: "{ q: 'Is this the same as the balcony solar Home Assistant i" -- FAQ balcony: ended with "not available in any shipping product", too absolute
+- en L146: "{ q: 'What happens if my inverter isn\'t Matter-certified?'," -- FAQ uncertified inverter: "every inverter on the market" cannot be verified
+- en L147: "{ q: 'Do I need a new inverter to get Matter support?', a: '" -- FAQ new inverter: "question is premature" and "no inverter has certification" contradicted by the tally
+- en L148: "{ q: 'Does Matter energy support work with battery-only setu" -- FAQ battery only: promised local control for battery-only setups without a source
+- en L149: "{ q: 'Can an automation combine Matter energy data with a lo" -- FAQ local LLM: "product doesn't exist" absolute; adds rule that safety switching stays in fixed rules
+- en L150: "{ q: 'Where do I check current Matter certification for a sp" -- FAQ certification check: now names the product database and ledger and the device type field
+- en L151: "{ q: 'Which Matter version added solar inverter and heat pum" -- FAQ version: did not mention EV chargers in 1.3 and repeated "no product shipping"
+- en L152: "{ q: 'Does Matter 1.6 make heat pumps easier to automate?', " -- FAQ 1.6: "commands from other devices" inaccurate; 1.6 describes ecosystem suggestions
+- en L162: "'[Best Balcony Solar Microinverters](/balcony-solar/best-bal" -- related link: removed the internal cross-cluster label; same link and description kept
+- en L163: "'[Home Assistant + Balcony Solar, No Cloud](/balcony-solar/h" -- related link: removed the internal cross-cluster label; same link and description kept
+- en L167: "schema: {" -- hand-written TechArticle object removed; page-helpers generates TechArticle
+- en L168: "'@context': 'https://schema.org'," -- schema @context line of the removed object
+- en L169: "'@type': 'TechArticle'," -- schema @type line of the removed object
+- en L170: "headline: 'Matter for Solar Inverters and Heat Pumps: What\'" -- stale "What's Coming" headline in duplicate schema
+- en L171: "description: 'Matter defines device types for solar inverter" -- stale "no shipping certified products" description in duplicate schema
+- en L172: "url: 'https://www.promptquorum.com/smart-home/matter-solar-i" -- url field, supplied by the generator
+- en L173: "inLanguage: 'en'," -- inLanguage, supplied by the generator
+- en L174: "author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: '" -- inline author object; author gate requires authorPerson(), added by the generator
+- en L175: "publisher: { '@type': 'Organization', name: 'PromptQuorum', " -- publisher, supplied by the generator
+- en L176: "datePublished: '2026-07-16'," -- datePublished, taken from publishDate by the generator
+- en L177: "dateModified: '2026-10-18'," -- stale hard-coded dateModified
+- en L178: "about: [{ '@type': 'Thing', name: 'Matter energy management'" -- about entities of the removed object
+- en L179: "'proficiencyLevel': 'Intermediate'," -- proficiencyLevel of the removed object; educationalLevel field stays
+- en L180: "speakable: { '@type': 'SpeakableSpecification', cssSelector:" -- speakable block of the removed object
+- en L181: "}," -- closing brace of the removed schema object
+- en L182: "faqSchema: {" -- hand-written faqSchema removed; FAQPage is generated from quickAnswerTop and section faqs
+- en L183: "'@context': 'https://schema.org'," -- faqSchema @context line
+- en L184: "'@type': 'FAQPage'," -- faqSchema @type line
+- en L185: "inLanguage: 'en'," -- faqSchema inLanguage, supplied by the generator
+- en L186: "mainEntity: [" -- faqSchema entity list opener
+- en L187: "{ '@type': 'Question', name: 'Does Matter support solar inve" -- duplicate solar answer with stale "no certified product" claim
+- en L188: "{ '@type': 'Question', name: 'Can I control my heat pump\'s " -- duplicate heat pump answer with stale claim
+- en L189: "{ '@type': 'Question', name: 'Is this the same as the balcon" -- duplicate balcony answer; visible FAQ is now the single source
+- en L190: "{ '@type': 'Question', name: 'What happens if my inverter is" -- duplicate answer claiming every inverter is uncertified
+- en L191: "{ '@type': 'Question', name: 'Where do I check current Matte" -- duplicate certification-check answer
+- en L192: "{ '@type': 'Question', name: 'Which Matter version added sol" -- duplicate version answer, stale
+- en L193: "]," -- closing bracket of entity list
+- en L194: "}," -- closing brace of faqSchema
+- en L196: "" -- closing line of the removed block
+- de L200: "dateModified: '2026-10-18'," -- metadata: dateModified moved to 2026-12-18 with this content change
+- de L201: "next_refresh_due: '2027-04-18'," -- metadata: next_refresh_due moved to 2027-06-18 (6 months from new date)
+- de L204: "title: 'Matter für Solarwechselrichter und Wärmepumpen: Was " -- title: "What's Coming" is wrong, the device types were released in Matter 1.4
+- de L205: "seoTitle: 'Matter für Wechselrichter + Wärmepumpen: Noch nic" -- SEO title: "Not Yet" overstated a negative; the ledger shows two certified solar/battery models
+- de L207: "'Die Matter-Spezifikation definiert seit Matter 1.4+ Gerätet" -- intro: said types "since 1.4+" including EV chargers (EV came in 1.3) and that nothing certified exists (ledger tally shows two)
+- de L209: "'Matter definiert Gerätetypen für Solarwechselrichter und Wä" -- meta description: "no shipping certified products exist" is an unprovable absolute
+- de L211: "'Matter hat eine Spezifikation für Solarwechselrichter und W" -- twitter description: same unprovable absolute "no shipping certified products"
+- de L218: "'matter energiemanagement geraetetypen'," -- keyword: internal phrasing with no searches in GSC; replaced by observed query "matter energy management"
+- de L221: "'ist matter solarwechselrichter unterstuetzung real'," -- keyword: question-form keyword with no GSC demand
+- de L224: "'**Noch nicht als reale Kaufentscheidung — die Matter-Spezif" -- lead: absolute "no certified product from any manufacturer", wrongly attributed to CSA material, and over 50 words
+- de L229: "'Noch nicht, für das konkrete Szenario „Matter-zertifizierte" -- short answer: claimed per CSA materials that no product exists; CSA publishes no such statement
+- de L231: "'Matter definiert seit Matter 1.4+ Gerätetypen für Wechselri" -- bullet: "1.4+" wrong for EV chargers, which arrived in 1.3
+- de L232: "'Kein ausgeliefertes, Matter-zertifiziertes Produkt in diese" -- bullet: "no certified product confirmed" contradicts the ledger tally; restated as first entries only
+- de L233: "'Monitoring-Dashboards (bereits für Balkonsolar behandelt) s" -- bullet: "isn't available yet" too absolute; replaced by monitoring-works-today bullet
+- de L234: "'Prüfen Sie die aktuelle Dokumentation des Herstellers, bevo" -- bullet: vague check advice; replaced by certificate and controller-app checks
+- de L236: "updatedDate: '2026-10'," -- updatedDate: moved to 2026-12
+- de L242: "{ label: 'Wie sich die Spezifikation seit Matter 1.4 entwick" -- toc label: history starts at 1.3, where EV charging arrived
+- de L243: "{ label: 'Wechselrichter und Batterien: Was kommt', anchor: " -- toc label: "What's Coming" wrong for released device types
+- de L244: "{ label: 'Wärmepumpen: Was kommt', anchor: 'heat-pumps' }," -- toc label: same "What's Coming" framing for heat pumps
+- de L249: "{ type: 'one-sentence', content: 'Matter definiert seit Matt" -- one-sentence snippet: repeated the unprovable "no certified product" and "1.4+" for EV
+- de L250: "{ type: 'plain-terms', content: 'Matter ist eine gemeinsame " -- plain-terms snippet: tied to Home Assistant only and to the old negative claim
+- de L258: "'Matter definiert seit Matter 1.4+ Gerätetypen für Energiema" -- TL;DR: EV chargers were 1.3, not "1.4+"
+- de L259: "'Bislang war kein ausgeliefertes, Matter-zertifiziertes Prod" -- TL;DR: attributed a market finding to CSA materials that do not say it
+- de L260: "'Dies ist eine Situation, in der die Spezifikation dem Markt" -- TL;DR: "hardware isn't here yet" absolute, contradicted by certified entries
+- de L261: "'Dies unterscheidet sich von den bereits im Balkonsolar-Clus" -- TL;DR: monitoring distinction condensed into the last TL;DR item and its own section
+- de L262: "'Wenn Sie etwas wollen, das jetzt schon funktioniert, ist re" -- TL;DR: same "use monitoring now" advice kept in shorter form
+- de L269: "'**Die Energiemanagement-Gerätetypen von Matter decken Gerät" -- section lead: "no confirmed shipping product implements" unprovable; state list not sourced as written
+- de L271: "'Gerätetypen umfassen: elektrische Energiezähler, Solarwechs" -- item: listed EV chargers and meters as added in 1.4 and cited a roadmap post for it; corrected from the 1.4 release
+- de L272: "'Ein Gerät, das einen dieser Typen implementieren würde, wür" -- item: promised automatic Home Assistant discovery, which the HA Matter docs do not state for energy types
+- de L273: "'Selbst wenn Produkte ausgeliefert werden, sind zunächst tei" -- item: partial-implementation caution kept, rewritten shorter without "once one exists"
+- de L278: "title: 'Wie sich die Spezifikation seit Matter 1.4 entwickel" -- section title: timeline now starts at 1.3
+- de L280: "'**Matter 1.4 (2024) führte die Gerätetypen Solar, Batterie," -- section lead: omitted 1.3, and called 1.6 "thermostat-level energy preferences" instead of Thermostat Suggestions
+- de L282: "'Matter 1.4 (2024): Die Connectivity Standards Alliance ergä" -- item 1.4: "gave no timeline" is an unsourced statement; Device Energy Management was missing
+- de L283: "'Matter 1.5 (2025): ergänzte einen Gerätetyp für elektrische" -- item 1.5: "ready for implementation and certification" attribution not confirmed in the release text
+- de L284: "'Matter 1.6 (2026): Schwerpunkt auf NFC-Inbetriebnahme, Join" -- item 1.6: thermostat weighs ecosystem suggestions against preferences, not "commands from other devices"
+- de L285: "'Marktcheck: Die Recherche für diese Aktualisierung fand kei" -- market check: edit-history wording ("this update"); facts moved to the inverter and FAQ text
+- de L290: "title: 'Wechselrichter und Batterien: Was kommt'," -- section title: "What's Coming" replaced by "Where Things Stand"
+- de L292: "'**Sobald ein Hersteller einen Matter-zertifizierten Wechsel" -- section lead: speculative feature promise (mode commands such as grid export) not sourced; replaced by ledger finding
+- de L294: "'Dies würde es letztlich einer Automatisierung wie den Lastv" -- item: speculative automation; kept as a conditional sentence with the same overview reference
+- de L295: "'Für tatsächliche aktuelle Batterieprodukte und deren lokale" -- item: pointed to battery buying guides as the working path; covered by the monitoring section and related links
+- de L296: "'Dieser Artikel beschreibt die in der Spezifikation definier" -- item: generic "not a compliant list" disclaimer; replaced by certificate note and electrical warning callout
+- de L301: "title: 'Wärmepumpen: Was kommt'," -- section title: "What's Coming" replaced by "Where Things Stand"
+- de L303: "'**Ein Matter-Wärmepumpen-Gerätetyp würde, sobald von einem " -- section lead: listed attributes and behaviour of a product that was not identified
+- de L305: "'Dies würde demselben Muster wie ein Matter-Thermostat folge" -- item: speculation about future behaviour with no source
+- de L306: "'Kombiniert mit der im Überblicksartikel beschriebenen lokal" -- item: speculative load-shifting scenario; dropped to avoid unsafe-automation suggestion
+- de L307: "'Wie bei Wechselrichtern ist dies eine aufkommende Kategorie" -- item: "no manufacturer support" absolute; replaced by ledger, Bosch and Tuya examples
+- de L314: "'**Reine Monitoring-Integration liest Nutzungs- oder Erzeugu" -- section lead: "since no certified products ship" unprovable; now conditional on certified product and controller
+- de L316: "'Die bestehenden Home-Assistant-Integrationsinhalte des Balk" -- item: internal term balcony solar cluster in reader text; first sentence replaced by a plain description of the guide, second sentence kept
+- de L317: "'Matter-Integration wäre, sobald echte Produkte existieren, " -- item: promised vendor-free control; now "could add", depending on product and controller
+- de L318: "'Da kein Matter-zertifiziertes Wechselrichter-, Batterie- od" -- item: repeated the "none shipping" absolute and "only working starting point"
+- de L325: "{ q: 'Unterstützt Matter heute Solarwechselrichter?', a: 'Di" -- FAQ solar: attributed the no-product finding to CSA materials; replaced by ledger tally
+- de L326: "{ q: 'Kann ich die Temperatur meiner Wärmepumpe über Home As" -- FAQ heat pump: predicted Home Assistant entities and stated no product implements the type
+- de L327: "{ q: 'Ist das dasselbe wie die Home-Assistant-Integrationsle" -- FAQ balcony: ended with "not available in any shipping product", too absolute
+- de L328: "{ q: 'Was passiert, wenn mein Wechselrichter nicht Matter-ze" -- FAQ uncertified inverter: "every inverter on the market" cannot be verified
+- de L329: "{ q: 'Brauche ich einen neuen Wechselrichter für Matter-Unte" -- FAQ new inverter: "question is premature" and "no inverter has certification" contradicted by the tally
+- de L330: "{ q: 'Funktioniert Matter-Energieunterstützung auch bei rein" -- FAQ battery only: promised local control for battery-only setups without a source
+- de L331: "{ q: 'Kann eine Automatisierung Matter-Energiedaten mit eine" -- FAQ local LLM: "product doesn't exist" absolute; adds rule that safety switching stays in fixed rules
+- de L332: "{ q: 'Wo prüfe ich die aktuelle Matter-Zertifizierung für ei" -- FAQ certification check: now names the product database and ledger and the device type field
+- de L333: "{ q: 'Welche Matter-Version hat Gerätetypen für Solarwechsel" -- FAQ version: did not mention EV chargers in 1.3 and repeated "no product shipping"
+- de L334: "{ q: 'Macht Matter 1.6 Wärmepumpen leichter automatisierbar?" -- FAQ 1.6: "commands from other devices" inaccurate; 1.6 describes ecosystem suggestions
+- de L344: "'[Beste Balkonsolar-Mikrowechselrichter](/de/balcony-solar/b" -- related link: removed the internal cross-cluster label; same link and description kept
+- de L345: "'[Home Assistant + Balkonsolar, ohne Cloud](/de/balcony-sola" -- related link: removed the internal cross-cluster label; same link and description kept
+- de L349: "schema: {" -- hand-written TechArticle object removed; page-helpers generates TechArticle
+- de L350: "'@context': 'https://schema.org'," -- schema @context line of the removed object
+- de L351: "'@type': 'TechArticle'," -- schema @type line of the removed object
+- de L352: "headline: 'Matter für Solarwechselrichter und Wärmepumpen: W" -- stale "What's Coming" headline in duplicate schema
+- de L353: "description: 'Matter definiert Gerätetypen für Solarwechselr" -- stale "no shipping certified products" description in duplicate schema
+- de L354: "url: 'https://www.promptquorum.com/de/smart-home/matter-sola" -- url field, supplied by the generator
+- de L355: "inLanguage: 'de'," -- inLanguage, supplied by the generator
+- de L356: "author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: '" -- inline author object; author gate requires authorPerson(), added by the generator
+- de L357: "publisher: { '@type': 'Organization', name: 'PromptQuorum', " -- publisher, supplied by the generator
+- de L358: "datePublished: '2026-07-16'," -- datePublished, taken from publishDate by the generator
+- de L359: "dateModified: '2026-10-18'," -- stale hard-coded dateModified
+- de L360: "about: [{ '@type': 'Thing', name: 'Matter Energiemanagement'" -- about entities of the removed object
+- de L361: "'proficiencyLevel': 'Intermediate'," -- proficiencyLevel of the removed object; educationalLevel field stays
+- de L362: "speakable: { '@type': 'SpeakableSpecification', cssSelector:" -- speakable block of the removed object
+- de L363: "}," -- closing brace of the removed schema object
+- de L364: "faqSchema: {" -- hand-written faqSchema removed; FAQPage is generated from quickAnswerTop and section faqs
+- de L365: "'@context': 'https://schema.org'," -- faqSchema @context line
+- de L366: "'@type': 'FAQPage'," -- faqSchema @type line
+- de L367: "inLanguage: 'de'," -- faqSchema inLanguage, supplied by the generator
+- de L368: "mainEntity: [" -- faqSchema entity list opener
+- de L369: "{ '@type': 'Question', name: 'Unterstützt Matter heute Solar" -- duplicate solar answer with stale "no certified product" claim
+- de L370: "{ '@type': 'Question', name: 'Kann ich die Temperatur meiner" -- duplicate heat pump answer with stale claim
+- de L371: "{ '@type': 'Question', name: 'Ist das dasselbe wie die Home-" -- duplicate balcony answer; visible FAQ is now the single source
+- de L372: "{ '@type': 'Question', name: 'Was passiert, wenn mein Wechse" -- duplicate answer claiming every inverter is uncertified
+- de L373: "{ '@type': 'Question', name: 'Wo prüfe ich die aktuelle Matt" -- duplicate certification-check answer
+- de L374: "{ '@type': 'Question', name: 'Welche Matter-Version hat Gerä" -- duplicate version answer, stale
+- de L375: "]," -- closing bracket of entity list
+- de L376: "}," -- closing brace of faqSchema
+- de L378: "" -- closing line of the removed block
+- fr L382: "dateModified: '2026-10-18'," -- metadata: dateModified moved to 2026-12-18 with this content change
+- fr L383: "next_refresh_due: '2027-04-18'," -- metadata: next_refresh_due moved to 2027-06-18 (6 months from new date)
+- fr L386: "title: 'Matter pour onduleurs solaires et pompes à chaleur :" -- title: "What's Coming" is wrong, the device types were released in Matter 1.4
+- fr L387: "seoTitle: 'Matter pour onduleurs + pompes à chaleur : pas en" -- SEO title: "Not Yet" overstated a negative; the ledger shows two certified solar/battery models
+- fr L389: "'La spécification Matter définit des types d\'appareils pour" -- intro: said types "since 1.4+" including EV chargers (EV came in 1.3) and that nothing certified exists (ledger tally shows two)
+- fr L391: "'Matter définit des types d\'appareils pour onduleurs solair" -- meta description: "no shipping certified products exist" is an unprovable absolute
+- fr L393: "'Matter a une spécification pour onduleurs solaires et pompe" -- twitter description: same unprovable absolute "no shipping certified products"
+- fr L399: "'matter maison connectee onduleur pompe a chaleur'," -- keyword: long word-chain phrase with no GSC demand; replaced by shorter solar and energy keywords
+- fr L400: "'matter types appareils gestion energie'," -- keyword: internal phrasing with no searches in GSC; replaced by observed query "matter energy management"
+- fr L402: "'matter integration pompe a chaleur'," -- keyword: heat pump integration phrase, replaced by the current shorter keyword form
+- fr L403: "'matter onduleur solaire support reel'," -- keyword: question-form keyword with no GSC demand
+- fr L406: "'**Pas encore, comme véritable décision d\'achat — la spécif" -- lead: absolute "no certified product from any manufacturer", wrongly attributed to CSA material, and over 50 words
+- fr L409: "question: 'Puis-je contrôler mon onduleur solaire ou ma pomp" -- question: translation reworded together with the rewritten answer
+- fr L411: "'Pas encore, pour le scénario précis « onduleur/pompe à chal" -- short answer: claimed per CSA materials that no product exists; CSA publishes no such statement
+- fr L413: "'Matter définit des types d\'appareils pour onduleurs, batte" -- bullet: "1.4+" wrong for EV chargers, which arrived in 1.3
+- fr L414: "'Aucun produit certifié Matter et commercialisé dans ces cat" -- bullet: "no certified product confirmed" contradicts the ledger tally; restated as first entries only
+- fr L415: "'Les tableaux de bord de surveillance (déjà couverts pour le" -- bullet: "isn't available yet" too absolute; replaced by monitoring-works-today bullet
+- fr L416: "'Vérifiez la documentation actuelle du fabricant avant de su" -- bullet: vague check advice; replaced by certificate and controller-app checks
+- fr L418: "updatedDate: '2026-10'," -- updatedDate: moved to 2026-12
+- fr L424: "{ label: 'Comment la spécification a évolué depuis Matter 1." -- toc label: history starts at 1.3, where EV charging arrived
+- fr L425: "{ label: 'Onduleurs et batteries : ce qui arrive', anchor: '" -- toc label: "What's Coming" wrong for released device types
+- fr L426: "{ label: 'Pompes à chaleur : ce qui arrive', anchor: 'heat-p" -- toc label: same "What's Coming" framing for heat pumps
+- fr L431: "{ type: 'one-sentence', content: 'Matter définit des types d" -- one-sentence snippet: repeated the unprovable "no certified product" and "1.4+" for EV
+- fr L432: "{ type: 'plain-terms', content: 'Matter est un langage commu" -- plain-terms snippet: tied to Home Assistant only and to the old negative claim
+- fr L440: "'Matter définit des types d\'appareils pour la gestion énerg" -- TL;DR: EV chargers were 1.3, not "1.4+"
+- fr L441: "'À l\'heure où ces lignes sont écrites, aucun produit certif" -- TL;DR: attributed a market finding to CSA materials that do not say it
+- fr L442: "'C\'est une situation où la spécification est en avance sur " -- TL;DR: "hardware isn't here yet" absolute, contradicted by certified entries
+- fr L443: "'Ceci diffère des intégrations de surveillance/tableau de bo" -- TL;DR: monitoring distinction condensed into the last TL;DR item and its own section
+- fr L444: "'Si vous voulez quelque chose qui fonctionne dès maintenant," -- TL;DR: same "use monitoring now" advice kept in shorter form
+- fr L451: "'**Les types d\'appareils de gestion énergétique de Matter c" -- section lead: "no confirmed shipping product implements" unprovable; state list not sourced as written
+- fr L453: "'Les types d\'appareils incluent : compteurs d\'énergie élec" -- item: listed EV chargers and meters as added in 1.4 and cited a roadmap post for it; corrected from the 1.4 release
+- fr L454: "'Un appareil qui implémenterait l\'un de ces types l\'annonc" -- item: promised automatic Home Assistant discovery, which the HA Matter docs do not state for energy types
+- fr L455: "'Même une fois que des produits seront commercialisés, atten" -- item: partial-implementation caution kept, rewritten shorter without "once one exists"
+- fr L460: "title: 'Comment la spécification a évolué depuis Matter 1.4'" -- section title: timeline now starts at 1.3
+- fr L462: "'**Matter 1.4 (2024) a introduit les types d\'appareils sola" -- section lead: omitted 1.3, and called 1.6 "thermostat-level energy preferences" instead of Thermostat Suggestions
+- fr L464: "'Matter 1.4 (2024) : la Connectivity Standards Alliance a aj" -- item 1.4: "gave no timeline" is an unsourced statement; Device Energy Management was missing
+- fr L465: "'Matter 1.5 (2025) : ajout d\'un type d\'appareil de tarif d" -- item 1.5: "ready for implementation and certification" attribution not confirmed in the release text
+- fr L466: "'Matter 1.6 (2026) : centrée sur la mise en service NFC, le " -- item 1.6: thermostat weighs ecosystem suggestions against preferences, not "commands from other devices"
+- fr L467: "'Vérification du marché : les recherches pour cette mise à j" -- market check: edit-history wording ("this update"); facts moved to the inverter and FAQ text
+- fr L472: "title: 'Onduleurs et batteries : ce qui arrive'," -- section title: "What's Coming" replaced by "Where Things Stand"
+- fr L474: "'**Une fois qu\'un fabricant commercialisera un onduleur ou " -- section lead: speculative feature promise (mode commands such as grid export) not sourced; replaced by ledger finding
+- fr L476: "'Cela permettrait éventuellement à une automatisation comme " -- item: speculative automation; kept as a conditional sentence with the same overview reference
+- fr L477: "'Pour les produits de batterie de génération actuelle réels " -- item: pointed to battery buying guides as the working path; covered by the monitoring section and related links
+- fr L478: "'Cet article décrit la capacité de type d\'appareil Matter t" -- item: generic "not a compliant list" disclaimer; replaced by certificate note and electrical warning callout
+- fr L483: "title: 'Pompes à chaleur : ce qui arrive'," -- section title: "What's Coming" replaced by "Where Things Stand"
+- fr L485: "'**Un type d\'appareil pompe à chaleur Matter, une fois impl" -- section lead: listed attributes and behaviour of a product that was not identified
+- fr L487: "'Cela suivrait le même schéma qu\'un thermostat Matter, éten" -- item: speculation about future behaviour with no source
+- fr L488: "'Combiné à la surveillance énergétique locale décrite dans l" -- item: speculative load-shifting scenario; dropped to avoid unsafe-automation suggestion
+- fr L489: "'Comme pour les onduleurs, c\'est une catégorie émergente cô" -- item: "no manufacturer support" absolute; replaced by ledger, Bosch and Tuya examples
+- fr L496: "'**L\'intégration de surveillance seule lit des données d\'u" -- section lead: "since no certified products ship" unprovable; now conditional on certified product and controller
+- fr L498: "'Le contenu d\'intégration Home Assistant existant du cluste" -- item: internal term balcony solar cluster in reader text; first sentence replaced by a plain description of the guide, second sentence kept
+- fr L499: "'L\'intégration Matter, une fois que des produits réels exis" -- item: promised vendor-free control; now "could add", depending on product and controller
+- fr L500: "'Étant donné qu\'aucun produit onduleur, batterie ou pompe à" -- item: repeated the "none shipping" absolute and "only working starting point"
+- fr L507: "{ q: 'Matter prend-il en charge les onduleurs solaires aujou" -- FAQ solar: attributed the no-product finding to CSA materials; replaced by ledger tally
+- fr L508: "{ q: 'Puis-je contrôler la température de ma pompe à chaleur" -- FAQ heat pump: predicted Home Assistant entities and stated no product implements the type
+- fr L509: "{ q: 'Est-ce la même chose que les guides d\'intégration Hom" -- FAQ balcony: ended with "not available in any shipping product", too absolute
+- fr L510: "{ q: 'Que se passe-t-il si mon onduleur n\'est pas certifié " -- FAQ uncertified inverter: "every inverter on the market" cannot be verified
+- fr L511: "{ q: 'Ai-je besoin d\'un nouvel onduleur pour obtenir le sup" -- FAQ new inverter: "question is premature" and "no inverter has certification" contradicted by the tally
+- fr L512: "{ q: 'Le support énergétique Matter fonctionne-t-il avec des" -- FAQ battery only: promised local control for battery-only setups without a source
+- fr L513: "{ q: 'Une automatisation peut-elle combiner des données éner" -- FAQ local LLM: "product doesn't exist" absolute; adds rule that safety switching stays in fixed rules
+- fr L514: "{ q: 'Où vérifier la certification Matter actuelle pour un p" -- FAQ certification check: now names the product database and ledger and the device type field
+- fr L515: "{ q: 'Quelle version de Matter a ajouté les types d\'apparei" -- FAQ version: did not mention EV chargers in 1.3 and repeated "no product shipping"
+- fr L516: "{ q: 'Matter 1.6 facilite-t-il l\'automatisation des pompes " -- FAQ 1.6: "commands from other devices" inaccurate; 1.6 describes ecosystem suggestions
+- fr L526: "'[Meilleurs micro-onduleurs solaires de balcon](/fr/balcony-" -- related link: removed the internal cross-cluster label; same link and description kept
+- fr L527: "'[Home Assistant + solaire de balcon, sans cloud](/fr/balcon" -- related link: removed the internal cross-cluster label; same link and description kept
+- fr L531: "schema: {" -- hand-written TechArticle object removed; page-helpers generates TechArticle
+- fr L532: "'@context': 'https://schema.org'," -- schema @context line of the removed object
+- fr L533: "'@type': 'TechArticle'," -- schema @type line of the removed object
+- fr L534: "headline: 'Matter pour onduleurs solaires et pompes à chaleu" -- stale "What's Coming" headline in duplicate schema
+- fr L535: "description: 'Matter définit des types d\'appareils pour ond" -- stale "no shipping certified products" description in duplicate schema
+- fr L536: "url: 'https://www.promptquorum.com/fr/smart-home/matter-sola" -- url field, supplied by the generator
+- fr L537: "inLanguage: 'fr'," -- inLanguage, supplied by the generator
+- fr L538: "author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: '" -- inline author object; author gate requires authorPerson(), added by the generator
+- fr L539: "publisher: { '@type': 'Organization', name: 'PromptQuorum', " -- publisher, supplied by the generator
+- fr L540: "datePublished: '2026-07-16'," -- datePublished, taken from publishDate by the generator
+- fr L541: "dateModified: '2026-10-18'," -- stale hard-coded dateModified
+- fr L542: "about: [{ '@type': 'Thing', name: 'Gestion énergétique Matte" -- about entities of the removed object
+- fr L543: "'proficiencyLevel': 'Intermediate'," -- proficiencyLevel of the removed object; educationalLevel field stays
+- fr L544: "speakable: { '@type': 'SpeakableSpecification', cssSelector:" -- speakable block of the removed object
+- fr L545: "}," -- closing brace of the removed schema object
+- fr L546: "faqSchema: {" -- hand-written faqSchema removed; FAQPage is generated from quickAnswerTop and section faqs
+- fr L547: "'@context': 'https://schema.org'," -- faqSchema @context line
+- fr L548: "'@type': 'FAQPage'," -- faqSchema @type line
+- fr L549: "inLanguage: 'fr'," -- faqSchema inLanguage, supplied by the generator
+- fr L550: "mainEntity: [" -- faqSchema entity list opener
+- fr L551: "{ '@type': 'Question', name: 'Matter prend-il en charge les " -- duplicate solar answer with stale "no certified product" claim
+- fr L552: "{ '@type': 'Question', name: 'Puis-je contrôler la températu" -- duplicate heat pump answer with stale claim
+- fr L553: "{ '@type': 'Question', name: 'Est-ce la même chose que les g" -- duplicate balcony answer; visible FAQ is now the single source
+- fr L554: "{ '@type': 'Question', name: 'Que se passe-t-il si mon ondul" -- duplicate answer claiming every inverter is uncertified
+- fr L555: "{ '@type': 'Question', name: 'Où vérifier la certification M" -- duplicate certification-check answer
+- fr L556: "{ '@type': 'Question', name: 'Quelle version de Matter a ajo" -- duplicate version answer, stale
+- fr L557: "]," -- closing bracket of entity list
+- fr L558: "}," -- closing brace of faqSchema
+- fr L560: "" -- closing line of the removed block
+- ja L564: "dateModified: '2026-10-18'," -- metadata: dateModified moved to 2026-12-18 with this content change
+- ja L565: "next_refresh_due: '2027-04-18'," -- metadata: next_refresh_due moved to 2027-06-18 (6 months from new date)
+- ja L568: "title: '太陽光インバーターとヒートポンプ向けMatter：今後の展望（2026年）'," -- title: "What's Coming" is wrong, the device types were released in Matter 1.4
+- ja L569: "seoTitle: '太陽光インバーター＋ヒートポンプのMatter：まだ先（2026年）'," -- SEO title: "Not Yet" overstated a negative; the ledger shows two certified solar/battery models
+- ja L571: "'Matter仕様は、Matter 1.4以降（Connectivity Standards Alliance自身のロー" -- intro: said types "since 1.4+" including EV chargers (EV came in 1.3) and that nothing certified exists (ledger tally shows two)
+- ja L573: "'Matterは太陽光インバーターとヒートポンプ向けにデバイスタイプを定義済み（Matter 1.4以降）ですが、現時点" -- meta description: "no shipping certified products exist" is an unprovable absolute
+- ja L575: "'Matterには太陽光インバーターとヒートポンプの仕様がありますが、出荷済みの認証製品はまだありません。仕様が定義する" -- twitter description: same unprovable absolute "no shipping certified products"
+- ja L581: "'matter スマートホーム インバーター ヒートポンプ'," -- keyword: long word-chain phrase with no GSC demand; replaced by shorter solar and energy keywords
+- ja L582: "'matter エネルギー管理 デバイスタイプ'," -- keyword: internal phrasing with no searches in GSC; replaced by observed query "matter energy management"
+- ja L583: "'home assistant matter 太陽光インバーター'," -- keyword: Home Assistant inverter phrase, reworded in the new keyword list
+- ja L584: "'matter ヒートポンプ 連携'," -- keyword: heat pump integration phrase, replaced by the current shorter keyword form
+- ja L585: "'matter 太陽光インバーター対応 本当か'," -- keyword: question-form keyword with no GSC demand
+- ja L588: "'**現実の購入判断としてはまだです — Matter仕様はMatter 1.4以降、エネルギー管理（インバーター、電池" -- lead: absolute "no certified product from any manufacturer", wrongly attributed to CSA material, and over 50 words
+- ja L591: "question: '太陽光インバーターやヒートポンプを今日Matterでローカル制御できますか？'," -- question: translation reworded together with the rewritten answer
+- ja L593: "'「Matter認証済みのインバーター/ヒートポンプ」という具体的なシナリオについては、まだです。Matter仕様はMa" -- short answer: claimed per CSA materials that no product exists; CSA publishes no such statement
+- ja L595: "'Matter 1.4以降、インバーター・電池・EV充電器・ヒートポンプのデバイスタイプが定義されている'," -- bullet: "1.4+" wrong for EV chargers, which arrived in 1.3
+- ja L596: "'現時点でこれらのカテゴリーの出荷済みMatter認証製品は確認されていない — 仕様が市場に先行している状況であり、購" -- bullet: "no certified product confirmed" contradicts the ledger tally; restated as first entries only
+- ja L597: "'（バルコニーソーラーで既に扱った）監視ダッシュボードは別の、今日から機能するアプローチ — 本記事はまだ利用できないネ" -- bullet: "isn't available yet" too absolute; replaced by monitoring-works-today bullet
+- ja L598: "'特定製品がこの対応を出荷していると仮定する前に、メーカーの最新のドキュメントを確認すること'," -- bullet: vague check advice; replaced by certificate and controller-app checks
+- ja L600: "updatedDate: '2026-10'," -- updatedDate: moved to 2026-12
+- ja L606: "{ label: 'Matter 1.4以降の仕様の進展', anchor: 'spec-timeline' }," -- toc label: history starts at 1.3, where EV charging arrived
+- ja L607: "{ label: 'インバーターと電池：今後の展望', anchor: 'inverters-batteries' }," -- toc label: "What's Coming" wrong for released device types
+- ja L608: "{ label: 'ヒートポンプ：今後の展望', anchor: 'heat-pumps' }," -- toc label: same "What's Coming" framing for heat pumps
+- ja L613: "{ type: 'one-sentence', content: 'Matter 1.4以降、インバーター・電池・EV充" -- one-sentence snippet: repeated the unprovable "no certified product" and "1.4+" for EV
+- ja L614: "{ type: 'plain-terms', content: 'Matterは、スマートホーム機器がHome Assi" -- plain-terms snippet: tied to Home Assistant only and to the old negative claim
+- ja L622: "'Matter 1.4以降、エネルギー管理（インバーター・電池・EV充電器・ヒートポンプ）のデバイスタイプが定義されてい" -- TL;DR: EV chargers were 1.3, not "1.4+"
+- ja L623: "'本稿執筆時点で、これらのカテゴリーの出荷済みMatter認証製品はいずれのメーカーからもConnectivity St" -- TL;DR: attributed a market finding to CSA materials that do not say it
+- ja L624: "'これは仕様が市場に先行している状況：機能は定義済みだがハードウェアはまだ存在しない — 本記事はアーリーアダプター向け" -- TL;DR: "hardware isn't here yet" absolute, contradicted by certified entries
+- ja L625: "'バルコニーソーラー・クラスターで既に扱った監視・ダッシュボード連携とは異なる — それらは使用データを読み取り、今日機" -- TL;DR: monitoring distinction condensed into the last TL;DR item and its own section
+- ja L626: "'今すぐ機能するものが欲しい場合、監視専用連携（CTクランプ、ベンダーのローカルAPI）が現在の道です — ローカルエネ" -- TL;DR: same "use monitoring now" advice kept in shorter form
+- ja L633: "'**Matterのエネルギー管理デバイスタイプは、機器の状態（充電中・放電中・発電中・待機中）、電力/エネルギー計測値" -- section lead: "no confirmed shipping product implements" unprovable; state list not sourced as written
+- ja L635: "'デバイスタイプには、電気エネルギーメーター、太陽光インバーター、蓄電システム、EV充電器、ヒートポンプが含まれます —" -- item: listed EV chargers and meters as added in 1.4 and cited a roadmap post for it; corrected from the 1.4 release
+- ja L636: "'これらのいずれかを実装した機器は、他のMatter機器と同じペアリングフローでそれを表明し、Home Assistan" -- item: promised automatic Home Assistant discovery, which the HA Matter docs do not state for energy types
+- ja L637: "'製品が実際に出荷され始めても、当初は部分的な実装が予想されます — デバイスタイプの完全な仕様（例えば読み取り専用の状" -- item: partial-implementation caution kept, rewritten shorter without "once one exists"
+- ja L642: "title: 'Matter 1.4以降の仕様の進展'," -- section title: timeline now starts at 1.3
+- ja L644: "'**Matter 1.4（2024年）で太陽光・蓄電池・ヒートポンプ・給湯器のデバイスタイプが導入され、Matter " -- section lead: omitted 1.3, and called 1.6 "thermostat-level energy preferences" instead of Thermostat Suggestions
+- ja L646: "'Matter 1.4（2024年）：Connectivity Standards Allianceが、太陽光（インバー" -- item 1.4: "gave no timeline" is an unsourced statement; Device Energy Management was missing
+- ja L647: "'Matter 1.5（2025年）：電力会社が価格やCO₂排出強度のデータを送れる電力料金デバイスタイプ、スマートメー" -- item 1.5: "ready for implementation and certification" attribution not confirmed in the release text
+- ja L648: "'Matter 1.6（2026年）：NFCコミッショニング、Joint Fabric（マルチ管理者）、Thermost" -- item 1.6: thermostat weighs ecosystem suggestions against preferences, not "commands from other devices"
+- ja L649: "'市場の確認：今回の更新のための調査では、名前の確認できるMatter認証済みのインバーター、蓄電池、ヒートポンプ製品は" -- market check: edit-history wording ("this update"); facts moved to the inverter and FAQ text
+- ja L654: "title: 'インバーターと電池：今後の展望'," -- section title: "What's Coming" replaced by "Where Things Stand"
+- ja L656: "'**メーカーがMatter認証済みのインバーターや電池を出荷すれば、発電量、充電状態、充放電ステータスをローカルに報告" -- section lead: speculative feature promise (mode commands such as grid export) not sourced; replaced by ledger finding
+- ja L658: "'ハードウェアが存在するようになれば、これはローカルエネルギー管理の概要記事にある負荷シフトの例のような自動化が、固定ス" -- item: speculative automation; kept as a conditional sentence with the same overview reference
+- ja L659: "'実際に現行世代のバッテリー製品と、今日利用できるそのローカル連携オプション（Matterエネルギーデバイスタイプではな" -- item: pointed to battery buying guides as the working path; covered by the monitoring section and related links
+- ja L660: "'本記事は仕様で定義されたMatterデバイスタイプの機能を説明するものであり、対応製品の確認済みリストではありません " -- item: generic "not a compliant list" disclaimer; replaced by certificate note and electrical warning callout
+- ja L665: "title: 'ヒートポンプ：今後の展望'," -- section title: "What's Coming" replaced by "Where Things Stand"
+- ja L667: "'**Matterのヒートポンプデバイスタイプは、出荷製品によって実装されれば、モード、目標温度、稼働状態を公開し、Ho" -- section lead: listed attributes and behaviour of a product that was not identified
+- ja L669: "'これは、メーカーが出荷すれば、Matterサーモスタットと同じパターンをヒートポンプ固有の動作モードに拡張したものにな" -- item: speculation about future behaviour with no source
+- ja L670: "'概要記事で説明したローカルエネルギー監視と組み合わせれば、これはやがて、固定の時間帯スケジュールではなく、ローカルの発" -- item: speculative load-shifting scenario; dropped to avoid unsafe-automation suggestion
+- ja L671: "'インバーターと同様、これは仕様側では新興カテゴリーであり、本稿執筆時点で確認済みの出荷メーカー対応はありません — M" -- item: "no manufacturer support" absolute; replaced by ledger, Bosch and Tuya examples
+- ja L678: "'**監視専用連携は（CTクランプやベンダーのローカルAPI経由で）使用量や発電量データを読み取るだけでネイティブな機器" -- section lead: "since no certified products ship" unprovable; now conditional on certified product and controller
+- ja L680: "'バルコニーソーラー・クラスターの既存のHome Assistant連携コンテンツは監視・ダッシュボード中心です — イ" -- item: internal term balcony solar cluster in reader text; first sentence replaced by a plain description of the guide, second sentence kept
+- ja L681: "'実際の製品が存在するようになれば、Matter連携はさらに一歩進んだものになります：インバーターやヒートポンプは、ベン" -- item: promised vendor-free control; now "could add", depending on product and controller
+- ja L682: "'本稿執筆時点でMatter認証済みのインバーター、バッテリー、ヒートポンプ製品の出荷が確認されていないため、バルコニー" -- item: repeated the "none shipping" absolute and "only working starting point"
+- ja L689: "{ q: 'Matterは今日、太陽光インバーターに対応していますか？', a: '仕様上は対応しています — Matt" -- FAQ solar: attributed the no-product finding to CSA materials; replaced by ledger tally
+- ja L690: "{ q: 'Matter経由でHome Assistantを通じてヒートポンプの温度を制御できますか？', a: '本稿" -- FAQ heat pump: predicted Home Assistant entities and stated no product implements the type
+- ja L691: "{ q: 'これはバルコニーソーラーのHome Assistant連携ガイドと同じものですか？', a: 'いいえ。それ" -- FAQ balcony: ended with "not available in any shipping product", too absolute
+- ja L692: "{ q: '私のインバーターがMatter認証を受けていない場合どうなりますか？', a: 'それは本稿執筆時点で市場に" -- FAQ uncertified inverter: "every inverter on the market" cannot be verified
+- ja L693: "{ q: 'Matter対応を得るには新しいインバーターが必要ですか？', a: 'この質問は本稿執筆時点では時期尚早で" -- FAQ new inverter: "question is premature" and "no inverter has certification" contradicted by the tally
+- ja L694: "{ q: 'Matterのエネルギー対応は電池のみ（太陽光なし）の構成でも機能しますか？', a: '仕様上はイエスです" -- FAQ battery only: promised local control for battery-only setups without a source
+- ja L695: "{ q: '自動化はMatterのエネルギーデータをローカルLLMと組み合わせられますか？', a: 'インバーター、電" -- FAQ local LLM: "product doesn't exist" absolute; adds rule that safety switching stays in fixed rules
+- ja L696: "{ q: '特定製品の現在のMatter認証はどこで確認できますか？', a: 'メーカー自身の製品ドキュメント、または" -- FAQ certification check: now names the product database and ledger and the device type field
+- ja L697: "{ q: '太陽光インバーターとヒートポンプのデバイスタイプを追加したMatterのバージョンは？', a: '2024" -- FAQ version: did not mention EV chargers in 1.3 and repeated "no product shipping"
+- ja L698: "{ q: 'Matter 1.6でヒートポンプの自動化は容易になりますか？', a: '直接的にはなりません。Matte" -- FAQ 1.6: "commands from other devices" inaccurate; 1.6 describes ecosystem suggestions
+- ja L708: "'[バルコニーソーラー用マイクロインバーターおすすめ](/ja/balcony-solar/best-balcony-s" -- related link: removed the internal cross-cluster label; same link and description kept
+- ja L709: "'[Home Assistant＋バルコニーソーラー、クラウドなし](/ja/balcony-solar/home-as" -- related link: removed the internal cross-cluster label; same link and description kept
+- ja L713: "schema: {" -- hand-written TechArticle object removed; page-helpers generates TechArticle
+- ja L714: "'@context': 'https://schema.org'," -- schema @context line of the removed object
+- ja L715: "'@type': 'TechArticle'," -- schema @type line of the removed object
+- ja L716: "headline: '太陽光インバーターとヒートポンプ向けMatter：今後の展望（2026年）'," -- stale "What's Coming" headline in duplicate schema
+- ja L717: "description: 'Matterは太陽光インバーターとヒートポンプ向けにデバイスタイプを定義済み（Matter " -- stale "no shipping certified products" description in duplicate schema
+- ja L718: "url: 'https://www.promptquorum.com/ja/smart-home/matter-sola" -- url field, supplied by the generator
+- ja L719: "inLanguage: 'ja'," -- inLanguage, supplied by the generator
+- ja L720: "author: { '@type': 'Organization', name: 'PromptQuorum' }," -- Organization author object; author gate forbids it, the generator supplies the Person author
+- ja L721: "publisher: { '@type': 'Organization', name: 'PromptQuorum', " -- publisher, supplied by the generator
+- ja L722: "datePublished: '2026-07-16'," -- datePublished, taken from publishDate by the generator
+- ja L723: "dateModified: '2026-10-18'," -- stale hard-coded dateModified
+- ja L724: "about: [{ '@type': 'Thing', name: 'Matterエネルギー管理' }, { '@typ" -- about entities of the removed object
+- ja L725: "'proficiencyLevel': 'Intermediate'," -- proficiencyLevel of the removed object; educationalLevel field stays
+- ja L726: "speakable: { '@type': 'SpeakableSpecification', cssSelector:" -- speakable block of the removed object
+- ja L727: "}," -- closing brace of the removed schema object
+- ja L728: "faqSchema: {" -- hand-written faqSchema removed; FAQPage is generated from quickAnswerTop and section faqs
+- ja L729: "'@context': 'https://schema.org'," -- faqSchema @context line
+- ja L730: "'@type': 'FAQPage'," -- faqSchema @type line
+- ja L731: "inLanguage: 'ja'," -- faqSchema inLanguage, supplied by the generator
+- ja L732: "mainEntity: [" -- faqSchema entity list opener
+- ja L733: "{ '@type': 'Question', name: 'Matterは今日、太陽光インバーターに対応していますか？'" -- duplicate solar answer with stale "no certified product" claim
+- ja L734: "{ '@type': 'Question', name: 'Matter経由でHome Assistantを通じてヒート" -- duplicate heat pump answer with stale claim
+- ja L735: "{ '@type': 'Question', name: 'これはバルコニーソーラーのHome Assistant連携ガ" -- duplicate balcony answer; visible FAQ is now the single source
+- ja L736: "{ '@type': 'Question', name: '私のインバーターがMatter認証を受けていない場合どうなり" -- duplicate answer claiming every inverter is uncertified
+- ja L737: "{ '@type': 'Question', name: '特定製品の現在のMatter認証はどこで確認できますか？'," -- duplicate certification-check answer
+- ja L738: "{ '@type': 'Question', name: '太陽光インバーターとヒートポンプのデバイスタイプを追加したM" -- duplicate version answer, stale
+- ja L739: "]," -- closing bracket of entity list
+- ja L740: "}," -- closing brace of faqSchema
+- ja L742: "" -- closing line of the removed block
+- zh L746: "dateModified: '2026-10-18'," -- metadata: dateModified moved to 2026-12-18 with this content change
+- zh L747: "next_refresh_due: '2027-04-18'," -- metadata: next_refresh_due moved to 2027-06-18 (6 months from new date)
+- zh L750: "title: '太阳能逆变器与热泵的Matter支持：即将到来（2026年）'," -- title: "What's Coming" is wrong, the device types were released in Matter 1.4
+- zh L751: "seoTitle: '太阳能逆变器＋热泵的Matter：尚未到来（2026年）'," -- SEO title: "Not Yet" overstated a negative; the ledger shows two certified solar/battery models
+- zh L753: "'自Matter 1.4起（根据Connectivity Standards Alliance自己的路线图公告），Mat" -- intro: said types "since 1.4+" including EV chargers (EV came in 1.3) and that nothing certified exists (ledger tally shows two)
+- zh L755: "'Matter已为太阳能逆变器和热泵定义设备类型（Matter 1.4及以上），但截至目前尚无已上市的认证产品——这是即" -- meta description: "no shipping certified products exist" is an unprovable absolute
+- zh L757: "'Matter已有太阳能逆变器和热泵的规范——但尚无已上市的认证产品。规范定义了什么，以及该关注什么。'," -- twitter description: same unprovable absolute "no shipping certified products"
+- zh L763: "'matter 智能家居 逆变器 热泵'," -- keyword: long word-chain phrase with no GSC demand; replaced by shorter solar and energy keywords
+- zh L764: "'matter 能源管理 设备类型'," -- keyword: internal phrasing with no searches in GSC; replaced by observed query "matter energy management"
+- zh L765: "'home assistant matter 太阳能逆变器'," -- keyword: Home Assistant inverter phrase, reworded in the new keyword list
+- zh L766: "'matter 热泵 集成'," -- keyword: heat pump integration phrase, replaced by the current shorter keyword form
+- zh L767: "'matter 太阳能逆变器支持 是否属实'," -- keyword: question-form keyword with no GSC demand
+- zh L770: "'**作为一项真正的购买决策，目前还不行——自Matter 1.4起，Matter规范已为能源管理（逆变器、电池、电动车" -- lead: absolute "no certified product from any manufacturer", wrongly attributed to CSA material, and over 50 words
+- zh L773: "question: '我今天能用Matter本地控制太阳能逆变器或热泵吗？'," -- question: translation reworded together with the rewritten answer
+- zh L775: "'就'经Matter认证的逆变器/热泵'这一具体场景而言，还不行。自Matter 1.4起，Matter规范已包含能源管" -- short answer: claimed per CSA materials that no product exists; CSA publishes no such statement
+- zh L777: "'自Matter 1.4起，已为逆变器、电池、电动车充电器和热泵定义设备类型'," -- bullet: "1.4+" wrong for EV chargers, which arrived in 1.3
+- zh L778: "'截至目前，尚未确认这些类别中有已上市的Matter认证产品——这是规范领先于市场的情况，不是购买指南'," -- bullet: "no certified product confirmed" contradicts the ledger tally; restated as first entries only
+- zh L779: "'监测仪表盘（已在阳台光伏中介绍过）是一种不同的、今天就能用的方案——本文讨论的是尚不可用的原生设备级控制'," -- bullet: "isn't available yet" too absolute; replaced by monitoring-works-today bullet
+- zh L780: "'在假定某个具体产品支持此功能之前，请查阅厂商的最新文档'," -- bullet: vague check advice; replaced by certificate and controller-app checks
+- zh L782: "updatedDate: '2026-10'," -- updatedDate: moved to 2026-12
+- zh L788: "{ label: 'Matter 1.4 以来规范的演进', anchor: 'spec-timeline' }," -- toc label: history starts at 1.3, where EV charging arrived
+- zh L789: "{ label: '逆变器与电池：即将到来', anchor: 'inverters-batteries' }," -- toc label: "What's Coming" wrong for released device types
+- zh L790: "{ label: '热泵：即将到来', anchor: 'heat-pumps' }," -- toc label: same "What's Coming" framing for heat pumps
+- zh L795: "{ type: 'one-sentence', content: '自Matter 1.4起，已为逆变器、电池、电动车充" -- one-sentence snippet: repeated the unprovable "no certified product" and "1.4+" for EV
+- zh L796: "{ type: 'plain-terms', content: 'Matter是智能家居设备与Home Assistan" -- plain-terms snippet: tied to Home Assistant only and to the old negative claim
+- zh L804: "'自Matter 1.4起，已为能源管理——逆变器、电池、电动车充电器、热泵——定义了设备类型'," -- TL;DR: EV chargers were 1.3, not "1.4+"
+- zh L805: "'截至本文撰写时，根据Connectivity Standards Alliance自己的材料，尚未确认任何厂商在这些类" -- TL;DR: attributed a market finding to CSA materials that do not say it
+- zh L806: "'这是规范领先于市场的情况：能力已定义，硬件尚未出现——请将本文视为面向早期关注者的解读，而非购买指南'," -- TL;DR: "hardware isn't here yet" absolute, contradicted by certified entries
+- zh L807: "'这与阳台光伏专题中已经介绍过的监测/仪表盘集成不同——那些方案读取用电数据，今天就能用，且不依赖Matter认证'," -- TL;DR: monitoring distinction condensed into the last TL;DR item and its own section
+- zh L808: "'如果你想要现在就能用的方案，纯监测集成（CT钳表、厂商本地API）是当前的路径——参见本地能源管理概览'," -- TL;DR: same "use monitoring now" advice kept in shorter form
+- zh L815: "'**Matter的能源管理设备类型涵盖设备状态（充电、放电、发电、空闲）、功率/电量读数，以及指令支持（启动/停止、模" -- section lead: "no confirmed shipping product implements" unprovable; state list not sourced as written
+- zh L817: "'设备类型包括：电能表、太阳能逆变器、储能系统、电动车充电器和热泵——根据Connectivity Standards " -- item: listed EV chargers and meters as added in 1.4 and cited a roadmap post for it; corrected from the 1.4 release
+- zh L818: "'若有设备实现了其中之一，它会像其他任何Matter设备一样通过相同的配对流程被Home Assistant自动发现并公" -- item: promised automatic Home Assistant discovery, which the HA Matter docs do not state for energy types
+- zh L819: "'即便产品真正开始上市，最初也应预期是部分实现——设备类型的完整规范（例如接受指令，而不仅仅是上报只读状态）往往被早期厂" -- item: partial-implementation caution kept, rewritten shorter without "once one exists"
+- zh L824: "title: 'Matter 1.4 以来规范的演进'," -- section title: timeline now starts at 1.3
+- zh L826: "'**Matter 1.4（2024年）引入了太阳能、电池、热泵和热水器设备类型；Matter 1.5（2025年）增加" -- section lead: omitted 1.3, and called 1.6 "thermostat-level energy preferences" instead of Thermostat Suggestions
+- zh L828: "'Matter 1.4（2024年）：Connectivity Standards Alliance新增了太阳能（涵盖逆" -- item 1.4: "gave no timeline" is an unsourced statement; Device Energy Management was missing
+- zh L829: "'Matter 1.5（2025年）：新增电能电价设备类型，使电力公司可发送价格和碳强度数据，同时改进智能计量、电网接入" -- item 1.5: "ready for implementation and certification" attribution not confirmed in the release text
+- zh L830: "'Matter 1.6（2026年）：重点是NFC配网、Joint Fabric（多管理员）和Thermostat Su" -- item 1.6: thermostat weighs ecosystem suggestions against preferences, not "commands from other devices"
+- zh L831: "'市场核查：为本次更新所做的调研未发现任何可点名的经Matter认证的逆变器、电池或热泵产品。一家Matter能源网关厂" -- market check: edit-history wording ("this update"); facts moved to the inverter and FAQ text
+- zh L836: "title: '逆变器与电池：即将到来'," -- section title: "What's Coming" replaced by "Where Things Stand"
+- zh L838: "'**一旦有厂商推出经Matter认证的逆变器或电池，它应能本地上报发电量、电量状态和充放电状态，并接受来自Home A" -- section lead: speculative feature promise (mode commands such as grid export) not sourced; replaced by ledger finding
+- zh L840: "'一旦硬件存在，这最终将让类似本地能源管理概览中负荷转移示例的自动化，能够响应实时发电量和电池状态，而不只是固定的时间表" -- item: speculative automation; kept as a conditional sentence with the same overview reference
+- zh L841: "'关于当前真实存在的电池产品及其目前的本地集成方式（使用厂商特定的本地API或监测，而非Matter能源设备类型），请参" -- item: pointed to battery buying guides as the working path; covered by the monitoring section and related links
+- zh L842: "'本文描述的是规范中定义的Matter设备类型能力，而非一份已确认合规产品的清单——在假定某个具体的逆变器或电池型号已上" -- item: generic "not a compliant list" disclaimer; replaced by certificate note and electrical warning callout
+- zh L847: "title: '热泵：即将到来'," -- section title: "What's Coming" replaced by "Where Things Stand"
+- zh L849: "'**Matter热泵设备类型一旦被某款上市产品实现，应能公开模式、目标温度和运行状态，让Home Assistant能" -- section lead: listed attributes and behaviour of a product that was not identified
+- zh L851: "'一旦厂商推出相应产品，这将遵循与Matter温控器相同的模式，并扩展到热泵特有的运行模式。'," -- item: speculation about future behaviour with no source
+- zh L852: "'将其与概览文章中描述的本地能源监测结合，最终将让自动化在本地发电量高时优先运行热泵，而不是遵循固定的时段计划——这是一" -- item: speculative load-shifting scenario; dropped to avoid unsafe-automation suggestion
+- zh L853: "'与逆变器一样，这在规范层面是一个新兴类别，截至本文撰写时没有确认的厂商上市支持——请直接查阅热泵厂商当前的公告，而不要" -- item: "no manufacturer support" absolute; replaced by ledger, Bosch and Tuya examples
+- zh L860: "'**纯监测集成（通过CT钳表或厂商本地API）读取用电或发电数据，没有原生设备控制，并且今天就能用；而这些类别的Mat" -- section lead: "since no certified products ship" unprovable; now conditional on certified product and controller
+- zh L862: "'阳台光伏专题现有的Home Assistant集成内容以监测/仪表盘为主——将逆变器输出读入Home Assistan" -- item: internal term balcony solar cluster in reader text; first sentence replaced by a plain description of the guide, second sentence kept
+- zh L863: "'一旦真实产品存在，Matter集成将更进一步：逆变器或热泵将成为一等本地设备，可像其他任何Matter设备一样被发现和" -- item: promised vendor-free control; now "could add", depending on product and controller
+- zh L864: "'鉴于截至本文撰写时没有确认已上市的Matter认证逆变器、电池或热泵产品，阳台光伏指南中的监测方案是今天唯一可行的起点" -- item: repeated the "none shipping" absolute and "only working starting point"
+- zh L871: "{ q: 'Matter今天支持太阳能逆变器吗？', a: '规范层面是支持的——自Matter 1.4起，Matter" -- FAQ solar: attributed the no-product finding to CSA materials; replaced by ledger tally
+- zh L872: "{ q: '我能通过Home Assistant用Matter控制热泵温度吗？', a: '截至本文撰写时还不行——没有" -- FAQ heat pump: predicted Home Assistant entities and stated no product implements the type
+- zh L873: "{ q: '这和阳台光伏的Home Assistant集成指南是一回事吗？', a: '不是。那些指南讲的是为了监测目的" -- FAQ balcony: ended with "not available in any shipping product", too absolute
+- zh L874: "{ q: '如果我的逆变器没有Matter认证会怎样？', a: '截至本文撰写时，市面上所有逆变器都是这种情况——没有" -- FAQ uncertified inverter: "every inverter on the market" cannot be verified
+- zh L875: "{ q: '我需要换新逆变器才能获得Matter支持吗？', a: '截至本文撰写时，这个问题为时尚早——无论新旧，目前" -- FAQ new inverter: "question is premature" and "no inverter has certification" contradicted by the tally
+- zh L876: "{ q: 'Matter的能源支持能用于仅有电池（没有太阳能）的配置吗？', a: '在规范层面可以——储能设备类型的定" -- FAQ battery only: promised local control for battery-only setups without a source
+- zh L877: "{ q: '自动化能把Matter能源数据与本地LLM结合使用吗？', a: '一旦逆变器、电池或热泵的状态通过Matt" -- FAQ local LLM: "product doesn't exist" absolute; adds rule that safety switching stays in fixed rules
+- zh L878: "{ q: '在哪里可以查询某个具体产品当前的Matter认证情况？', a: '请直接查阅厂商自己的产品文档，或Conn" -- FAQ certification check: now names the product database and ledger and the device type field
+- zh L879: "{ q: '哪个Matter版本新增了太阳能逆变器和热泵设备类型？', a: '是2024年由Connectivity " -- FAQ version: did not mention EV chargers in 1.3 and repeated "no product shipping"
+- zh L880: "{ q: 'Matter 1.6会让热泵更容易自动化吗？', a: '不是直接的。Matter 1.6新增的Thermo" -- FAQ 1.6: "commands from other devices" inaccurate; 1.6 describes ecosystem suggestions
+- zh L890: "'[阳台光伏微型逆变器推荐](/zh/balcony-solar/best-balcony-solar-microinv" -- related link: removed the internal cross-cluster label; same link and description kept
+- zh L891: "'[Home Assistant + 阳台光伏，无需云端](/zh/balcony-solar/home-assista" -- related link: removed the internal cross-cluster label; same link and description kept
+- zh L895: "schema: {" -- hand-written TechArticle object removed; page-helpers generates TechArticle
+- zh L896: "'@context': 'https://schema.org'," -- schema @context line of the removed object
+- zh L897: "'@type': 'TechArticle'," -- schema @type line of the removed object
+- zh L898: "headline: '太阳能逆变器与热泵的Matter支持：即将到来（2026年）'," -- stale "What's Coming" headline in duplicate schema
+- zh L899: "description: 'Matter已为太阳能逆变器和热泵定义设备类型（Matter 1.4及以上），但截至目前尚无" -- stale "no shipping certified products" description in duplicate schema
+- zh L900: "url: 'https://www.promptquorum.com/zh/smart-home/matter-sola" -- url field, supplied by the generator
+- zh L901: "inLanguage: 'zh'," -- inLanguage, supplied by the generator
+- zh L902: "author: { '@type': 'Organization', name: 'PromptQuorum' }," -- Organization author object; author gate forbids it, the generator supplies the Person author
+- zh L903: "publisher: { '@type': 'Organization', name: 'PromptQuorum', " -- publisher, supplied by the generator
+- zh L904: "datePublished: '2026-07-16'," -- datePublished, taken from publishDate by the generator
+- zh L905: "dateModified: '2026-10-18'," -- stale hard-coded dateModified
+- zh L906: "about: [{ '@type': 'Thing', name: 'Matter能源管理' }, { '@type':" -- about entities of the removed object
+- zh L907: "'proficiencyLevel': 'Intermediate'," -- proficiencyLevel of the removed object; educationalLevel field stays
+- zh L908: "speakable: { '@type': 'SpeakableSpecification', cssSelector:" -- speakable block of the removed object
+- zh L909: "}," -- closing brace of the removed schema object
+- zh L910: "faqSchema: {" -- hand-written faqSchema removed; FAQPage is generated from quickAnswerTop and section faqs
+- zh L911: "'@context': 'https://schema.org'," -- faqSchema @context line
+- zh L912: "'@type': 'FAQPage'," -- faqSchema @type line
+- zh L913: "inLanguage: 'zh'," -- faqSchema inLanguage, supplied by the generator
+- zh L914: "mainEntity: [" -- faqSchema entity list opener
+- zh L915: "{ '@type': 'Question', name: 'Matter今天支持太阳能逆变器吗？', acceptedA" -- duplicate solar answer with stale "no certified product" claim
+- zh L916: "{ '@type': 'Question', name: '我能通过Home Assistant用Matter控制热泵温" -- duplicate heat pump answer with stale claim
+- zh L917: "{ '@type': 'Question', name: '这和阳台光伏的Home Assistant集成指南是一回事吗" -- duplicate balcony answer; visible FAQ is now the single source
+- zh L918: "{ '@type': 'Question', name: '如果我的逆变器没有Matter认证会怎样？', accept" -- duplicate answer claiming every inverter is uncertified
+- zh L919: "{ '@type': 'Question', name: '在哪里可以查询某个具体产品当前的Matter认证情况？', " -- duplicate certification-check answer
+- zh L920: "{ '@type': 'Question', name: '哪个Matter版本新增了太阳能逆变器和热泵设备类型？', " -- duplicate version answer, stale
+- zh L921: "]," -- closing bracket of entity list
+- zh L922: "}," -- closing brace of faqSchema
+- zh L924: "" -- closing line of the removed block
+- es L928: "dateModified: '2026-10-18'," -- metadata: dateModified moved to 2026-12-18 with this content change
+- es L929: "next_refresh_due: '2027-04-18'," -- metadata: next_refresh_due moved to 2027-06-18 (6 months from new date)
+- es L932: "title: 'Matter para inversores solares y bombas de calor: lo" -- title: "What's Coming" is wrong, the device types were released in Matter 1.4
+- es L933: "seoTitle: 'Matter para inversores + bombas de calor: aún no " -- SEO title: "Not Yet" overstated a negative; the ledger shows two certified solar/battery models
+- es L935: "'La especificación Matter ha definido tipos de dispositivo p" -- intro: said types "since 1.4+" including EV chargers (EV came in 1.3) and that nothing certified exists (ledger tally shows two)
+- es L937: "'Matter define tipos de dispositivo para inversores solares " -- meta description: "no shipping certified products exist" is an unprovable absolute
+- es L939: "'Matter tiene una especificación para inversores solares y b" -- twitter description: same unprovable absolute "no shipping certified products"
+- es L945: "'matter hogar inteligente inversor bomba calor'," -- keyword: long word-chain phrase with no GSC demand; replaced by shorter solar and energy keywords
+- es L946: "'matter tipos dispositivo gestion energia'," -- keyword: internal phrasing with no searches in GSC; replaced by observed query "matter energy management"
+- es L948: "'matter integracion bomba de calor'," -- keyword: heat pump integration phrase, replaced by the current shorter keyword form
+- es L949: "'soporte matter inversor solar es real'," -- keyword: question-form keyword with no GSC demand
+- es L952: "'**Todavía no, como decisión de compra real — la especificac" -- lead: absolute "no certified product from any manufacturer", wrongly attributed to CSA material, and over 50 words
+- es L955: "question: '¿Puedo controlar mi inversor solar o bomba de cal" -- question: translation reworded together with the rewritten answer
+- es L957: "'Todavía no, para el escenario específico de 'inversor/bomba" -- short answer: claimed per CSA materials that no product exists; CSA publishes no such statement
+- es L959: "'Matter ha definido tipos de dispositivo para inversores, ba" -- bullet: "1.4+" wrong for EV chargers, which arrived in 1.3
+- es L960: "'Ningún producto certificado Matter y comercializado en esta" -- bullet: "no certified product confirmed" contradicts the ledger tally; restated as first entries only
+- es L961: "'Los paneles de monitoreo (ya cubiertos para el solar de bal" -- bullet: "isn't available yet" too absolute; replaced by monitoring-works-today bullet
+- es L962: "'Verifica la documentación actual del fabricante antes de su" -- bullet: vague check advice; replaced by certificate and controller-app checks
+- es L964: "updatedDate: '2026-10'," -- updatedDate: moved to 2026-12
+- es L970: "{ label: 'Cómo ha avanzado la especificación desde Matter 1." -- toc label: history starts at 1.3, where EV charging arrived
+- es L971: "{ label: 'Inversores y baterías: lo que viene', anchor: 'inv" -- toc label: "What's Coming" wrong for released device types
+- es L972: "{ label: 'Bombas de calor: lo que viene', anchor: 'heat-pump" -- toc label: same "What's Coming" framing for heat pumps
+- es L977: "{ type: 'one-sentence', content: 'Matter ha definido tipos d" -- one-sentence snippet: repeated the unprovable "no certified product" and "1.4+" for EV
+- es L978: "{ type: 'plain-terms', content: 'Matter es un lenguaje común" -- plain-terms snippet: tied to Home Assistant only and to the old negative claim
+- es L986: "'Matter ha definido tipos de dispositivo para gestión energé" -- TL;DR: EV chargers were 1.3, not "1.4+"
+- es L987: "'Al momento de escribir esto, no se confirmó ningún producto" -- TL;DR: attributed a market finding to CSA materials that do not say it
+- es L988: "'Esta es una situación donde la especificación va por delant" -- TL;DR: "hardware isn't here yet" absolute, contradicted by certified entries
+- es L989: "'Esto es distinto de las integraciones de monitoreo/panel ya" -- TL;DR: monitoring distinction condensed into the last TL;DR item and its own section
+- es L990: "'Si quieres algo que funcione ahora mismo, la integración de" -- TL;DR: same "use monitoring now" advice kept in shorter form
+- es L997: "'**Los tipos de dispositivo de gestión energética de Matter " -- section lead: "no confirmed shipping product implements" unprovable; state list not sourced as written
+- es L999: "'Los tipos de dispositivo incluyen: medidores de energía elé" -- item: listed EV chargers and meters as added in 1.4 and cited a roadmap post for it; corrected from the 1.4 release
+- es L1000: "'Un dispositivo que sí implementara uno de estos lo anunciar" -- item: promised automatic Home Assistant discovery, which the HA Matter docs do not state for energy types
+- es L1001: "'Incluso cuando los productos se comercialicen, espera imple" -- item: partial-implementation caution kept, rewritten shorter without "once one exists"
+- es L1006: "title: 'Cómo ha avanzado la especificación desde Matter 1.4'" -- section title: timeline now starts at 1.3
+- es L1008: "'**Matter 1.4 (2024) introdujo los tipos de dispositivo de s" -- section lead: omitted 1.3, and called 1.6 "thermostat-level energy preferences" instead of Thermostat Suggestions
+- es L1010: "'Matter 1.4 (2024): la Connectivity Standards Alliance añadi" -- item 1.4: "gave no timeline" is an unsourced statement; Device Energy Management was missing
+- es L1011: "'Matter 1.5 (2025): añadió un tipo de dispositivo de tarifa " -- item 1.5: "ready for implementation and certification" attribution not confirmed in the release text
+- es L1012: "'Matter 1.6 (2026): se centró en la puesta en marcha por NFC" -- item 1.6: thermostat weighs ecosystem suggestions against preferences, not "commands from other devices"
+- es L1013: "'Comprobación del mercado: la investigación de esta actualiz" -- market check: edit-history wording ("this update"); facts moved to the inverter and FAQ text
+- es L1018: "title: 'Inversores y baterías: lo que viene'," -- section title: "What's Coming" replaced by "Where Things Stand"
+- es L1020: "'**Una vez que un fabricante comercialice un inversor o bate" -- section lead: speculative feature promise (mode commands such as grid export) not sourced; replaced by ledger finding
+- es L1022: "'Esto eventualmente permitiría que una automatización como l" -- item: speculative automation; kept as a conditional sentence with the same overview reference
+- es L1023: "'Para productos de batería de generación actual reales y sus" -- item: pointed to battery buying guides as the working path; covered by the monitoring section and related links
+- es L1024: "'Este artículo describe la capacidad de tipo de dispositivo " -- item: generic "not a compliant list" disclaimer; replaced by certificate note and electrical warning callout
+- es L1029: "title: 'Bombas de calor: lo que viene'," -- section title: "What's Coming" replaced by "Where Things Stand"
+- es L1031: "'**Un tipo de dispositivo bomba de calor Matter, una vez imp" -- section lead: listed attributes and behaviour of a product that was not identified
+- es L1033: "'Esto seguiría el mismo patrón que un termostato Matter, ext" -- item: speculation about future behaviour with no source
+- es L1034: "'Combinado con el monitoreo energético local descrito en el " -- item: speculative load-shifting scenario; dropped to avoid unsafe-automation suggestion
+- es L1035: "'Como con los inversores, esta es una categoría emergente en" -- item: "no manufacturer support" absolute; replaced by ledger, Bosch and Tuya examples
+- es L1042: "'**La integración de solo monitoreo lee datos de uso o gener" -- section lead: "since no certified products ship" unprovable; now conditional on certified product and controller
+- es L1044: "'El contenido de integración existente de Home Assistant del" -- item: internal term balcony solar cluster in reader text; first sentence replaced by a plain description of the guide, second sentence kept
+- es L1045: "'La integración Matter, una vez que existan productos reales" -- item: promised vendor-free control; now "could add", depending on product and controller
+- es L1046: "'Dado que no se confirmó ningún producto de inversor, baterí" -- item: repeated the "none shipping" absolute and "only working starting point"
+- es L1053: "{ q: '¿Matter soporta inversores solares hoy?', a: 'La espec" -- FAQ solar: attributed the no-product finding to CSA materials; replaced by ledger tally
+- es L1054: "{ q: '¿Puedo controlar la temperatura de mi bomba de calor a" -- FAQ heat pump: predicted Home Assistant entities and stated no product implements the type
+- es L1055: "{ q: '¿Es esto lo mismo que las guías de integración Home As" -- FAQ balcony: ended with "not available in any shipping product", too absolute
+- es L1056: "{ q: '¿Qué pasa si mi inversor no está certificado Matter?'," -- FAQ uncertified inverter: "every inverter on the market" cannot be verified
+- es L1057: "{ q: '¿Necesito un inversor nuevo para obtener soporte Matte" -- FAQ new inverter: "question is premature" and "no inverter has certification" contradicted by the tally
+- es L1058: "{ q: '¿El soporte energético de Matter funciona con configur" -- FAQ battery only: promised local control for battery-only setups without a source
+- es L1059: "{ q: '¿Puede una automatización combinar datos energéticos M" -- FAQ local LLM: "product doesn't exist" absolute; adds rule that safety switching stays in fixed rules
+- es L1060: "{ q: '¿Dónde verifico la certificación Matter actual de un p" -- FAQ certification check: now names the product database and ledger and the device type field
+- es L1061: "{ q: '¿Qué versión de Matter añadió los tipos de dispositivo" -- FAQ version: did not mention EV chargers in 1.3 and repeated "no product shipping"
+- es L1062: "{ q: '¿Facilita Matter 1.6 la automatización de bombas de ca" -- FAQ 1.6: "commands from other devices" inaccurate; 1.6 describes ecosystem suggestions
+- es L1072: "'[Mejores microinversores solares de balcón](/es/balcony-sol" -- related link: removed the internal cross-cluster label; same link and description kept
+- es L1073: "'[Home Assistant + solar de balcón, sin nube](/es/balcony-so" -- related link: removed the internal cross-cluster label; same link and description kept
+- es L1077: "schema: {" -- hand-written TechArticle object removed; page-helpers generates TechArticle
+- es L1078: "'@context': 'https://schema.org'," -- schema @context line of the removed object
+- es L1079: "'@type': 'TechArticle'," -- schema @type line of the removed object
+- es L1080: "headline: 'Matter para inversores solares y bombas de calor:" -- stale "What's Coming" headline in duplicate schema
+- es L1081: "description: 'Matter define tipos de dispositivo para invers" -- stale "no shipping certified products" description in duplicate schema
+- es L1082: "url: 'https://www.promptquorum.com/es/smart-home/matter-sola" -- url field, supplied by the generator
+- es L1083: "inLanguage: 'es'," -- inLanguage, supplied by the generator
+- es L1084: "author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: '" -- inline author object; author gate requires authorPerson(), added by the generator
+- es L1085: "publisher: { '@type': 'Organization', name: 'PromptQuorum', " -- publisher, supplied by the generator
+- es L1086: "datePublished: '2026-07-16'," -- datePublished, taken from publishDate by the generator
+- es L1087: "dateModified: '2026-10-18'," -- stale hard-coded dateModified
+- es L1088: "about: [{ '@type': 'Thing', name: 'Gestión energética Matter" -- about entities of the removed object
+- es L1089: "'proficiencyLevel': 'Intermediate'," -- proficiencyLevel of the removed object; educationalLevel field stays
+- es L1090: "speakable: { '@type': 'SpeakableSpecification', cssSelector:" -- speakable block of the removed object
+- es L1091: "}," -- closing brace of the removed schema object
+- es L1092: "faqSchema: {" -- hand-written faqSchema removed; FAQPage is generated from quickAnswerTop and section faqs
+- es L1093: "'@context': 'https://schema.org'," -- faqSchema @context line
+- es L1094: "'@type': 'FAQPage'," -- faqSchema @type line
+- es L1095: "inLanguage: 'es'," -- faqSchema inLanguage, supplied by the generator
+- es L1096: "mainEntity: [" -- faqSchema entity list opener
+- es L1097: "{ '@type': 'Question', name: '¿Matter soporta inversores sol" -- duplicate solar answer with stale "no certified product" claim
+- es L1098: "{ '@type': 'Question', name: '¿Puedo controlar la temperatur" -- duplicate heat pump answer with stale claim
+- es L1099: "{ '@type': 'Question', name: '¿Es esto lo mismo que las guía" -- duplicate balcony answer; visible FAQ is now the single source
+- es L1100: "{ '@type': 'Question', name: '¿Qué pasa si mi inversor no es" -- duplicate answer claiming every inverter is uncertified
+- es L1101: "{ '@type': 'Question', name: '¿Dónde verifico la certificaci" -- duplicate certification-check answer
+- es L1102: "{ '@type': 'Question', name: '¿Qué versión de Matter añadió " -- duplicate version answer, stale
+- es L1103: "]," -- closing bracket of entity list
+- es L1104: "}," -- closing brace of faqSchema
+- es L1106: "" -- closing line of the removed block
+- pt L1110: "dateModified: '2026-10-18'," -- metadata: dateModified moved to 2026-12-18 with this content change
+- pt L1111: "next_refresh_due: '2027-04-18'," -- metadata: next_refresh_due moved to 2027-06-18 (6 months from new date)
+- pt L1114: "title: 'Matter para inversores solares e bombas de calor: o " -- title: "What's Coming" is wrong, the device types were released in Matter 1.4
+- pt L1115: "seoTitle: 'Matter para inversores + bombas de calor: ainda n" -- SEO title: "Not Yet" overstated a negative; the ledger shows two certified solar/battery models
+- pt L1117: "'A especificação Matter define tipos de dispositivo para har" -- intro: said types "since 1.4+" including EV chargers (EV came in 1.3) and that nothing certified exists (ledger tally shows two)
+- pt L1119: "'O Matter define tipos de dispositivo para inversores solare" -- meta description: "no shipping certified products exist" is an unprovable absolute
+- pt L1121: "'O Matter tem uma especificação para inversores solares e bo" -- twitter description: same unprovable absolute "no shipping certified products"
+- pt L1127: "'matter casa inteligente inversor bomba de calor'," -- keyword: long word-chain phrase with no GSC demand; replaced by shorter solar and energy keywords
+- pt L1128: "'matter tipos dispositivo gestao energia'," -- keyword: internal phrasing with no searches in GSC; replaced by observed query "matter energy management"
+- pt L1130: "'matter integracao bomba de calor'," -- keyword: heat pump integration phrase, replaced by the current shorter keyword form
+- pt L1131: "'suporte matter inversor solar e real'," -- keyword: question-form keyword with no GSC demand
+- pt L1134: "'**Ainda não, como decisão de compra real — a especificação " -- lead: absolute "no certified product from any manufacturer", wrongly attributed to CSA material, and over 50 words
+- pt L1137: "question: 'Posso controlar meu inversor solar ou bomba de ca" -- question: translation reworded together with the rewritten answer
+- pt L1139: "'Ainda não, para o cenário específico de 'inversor/bomba de " -- short answer: claimed per CSA materials that no product exists; CSA publishes no such statement
+- pt L1141: "'O Matter define tipos de dispositivo para inversores, bater" -- bullet: "1.4+" wrong for EV chargers, which arrived in 1.3
+- pt L1142: "'Nenhum produto certificado Matter e à venda nessas categori" -- bullet: "no certified product confirmed" contradicts the ledger tally; restated as first entries only
+- pt L1143: "'Painéis de monitoramento (já cobertos para energia solar de" -- bullet: "isn't available yet" too absolute; replaced by monitoring-works-today bullet
+- pt L1144: "'Verifique a documentação atual do fabricante antes de supor" -- bullet: vague check advice; replaced by certificate and controller-app checks
+- pt L1146: "updatedDate: '2026-10'," -- updatedDate: moved to 2026-12
+- pt L1152: "{ label: 'Como a especificação evoluiu desde o Matter 1.4', " -- toc label: history starts at 1.3, where EV charging arrived
+- pt L1153: "{ label: 'Inversores e baterias: o que está por vir', anchor" -- toc label: "What's Coming" wrong for released device types
+- pt L1154: "{ label: 'Bombas de calor: o que está por vir', anchor: 'hea" -- toc label: same "What's Coming" framing for heat pumps
+- pt L1159: "{ type: 'one-sentence', content: 'O Matter define tipos de d" -- one-sentence snippet: repeated the unprovable "no certified product" and "1.4+" for EV
+- pt L1160: "{ type: 'plain-terms', content: 'O Matter é uma linguagem co" -- plain-terms snippet: tied to Home Assistant only and to the old negative claim
+- pt L1168: "'O Matter define tipos de dispositivo para gestão energética" -- TL;DR: EV chargers were 1.3, not "1.4+"
+- pt L1169: "'No momento em que este texto foi escrito, nenhum produto ce" -- TL;DR: attributed a market finding to CSA materials that do not say it
+- pt L1170: "'Esta é uma situação em que a especificação está à frente do" -- TL;DR: "hardware isn't here yet" absolute, contradicted by certified entries
+- pt L1171: "'Isso é diferente das integrações de monitoramento/painel já" -- TL;DR: monitoring distinction condensed into the last TL;DR item and its own section
+- pt L1172: "'Se você quer algo que funcione agora, a integração apenas d" -- TL;DR: same "use monitoring now" advice kept in shorter form
+- pt L1179: "'**Os tipos de dispositivo de gestão energética do Matter co" -- section lead: "no confirmed shipping product implements" unprovable; state list not sourced as written
+- pt L1181: "'Os tipos de dispositivo incluem: medidores de energia elétr" -- item: listed EV chargers and meters as added in 1.4 and cited a roadmap post for it; corrected from the 1.4 release
+- pt L1182: "'Um dispositivo que implementasse um desses o anunciaria e s" -- item: promised automatic Home Assistant discovery, which the HA Matter docs do not state for energy types
+- pt L1183: "'Mesmo quando produtos forem comercializados, espere impleme" -- item: partial-implementation caution kept, rewritten shorter without "once one exists"
+- pt L1188: "title: 'Como a especificação evoluiu desde o Matter 1.4'," -- section title: timeline now starts at 1.3
+- pt L1190: "'**O Matter 1.4 (2024) introduziu os tipos de dispositivo so" -- section lead: omitted 1.3, and called 1.6 "thermostat-level energy preferences" instead of Thermostat Suggestions
+- pt L1192: "'Matter 1.4 (2024): a Connectivity Standards Alliance acresc" -- item 1.4: "gave no timeline" is an unsourced statement; Device Energy Management was missing
+- pt L1193: "'Matter 1.5 (2025): acrescentou um tipo de dispositivo de ta" -- item 1.5: "ready for implementation and certification" attribution not confirmed in the release text
+- pt L1194: "'Matter 1.6 (2026): focado em comissionamento por NFC, Joint" -- item 1.6: thermostat weighs ecosystem suggestions against preferences, not "commands from other devices"
+- pt L1195: "'Verificação do mercado: a pesquisa para esta atualização nã" -- market check: edit-history wording ("this update"); facts moved to the inverter and FAQ text
+- pt L1200: "title: 'Inversores e baterias: o que está por vir'," -- section title: "What's Coming" replaced by "Where Things Stand"
+- pt L1202: "'**Assim que um fabricante lançar um inversor ou bateria cer" -- section lead: speculative feature promise (mode commands such as grid export) not sourced; replaced by ledger finding
+- pt L1204: "'Isso eventualmente permitiria que uma automação como os exe" -- item: speculative automation; kept as a conditional sentence with the same overview reference
+- pt L1205: "'Para produtos de bateria de geração atual reais e suas opçõ" -- item: pointed to battery buying guides as the working path; covered by the monitoring section and related links
+- pt L1206: "'Este artigo descreve a capacidade de tipo de dispositivo Ma" -- item: generic "not a compliant list" disclaimer; replaced by certificate note and electrical warning callout
+- pt L1211: "title: 'Bombas de calor: o que está por vir'," -- section title: "What's Coming" replaced by "Where Things Stand"
+- pt L1213: "'**Um tipo de dispositivo bomba de calor Matter, uma vez imp" -- section lead: listed attributes and behaviour of a product that was not identified
+- pt L1215: "'Isso seguiria o mesmo padrão de um termostato Matter, esten" -- item: speculation about future behaviour with no source
+- pt L1216: "'Combinado com o monitoramento energético local descrito no " -- item: speculative load-shifting scenario; dropped to avoid unsafe-automation suggestion
+- pt L1217: "'Assim como com inversores, esta é uma categoria emergente d" -- item: "no manufacturer support" absolute; replaced by ledger, Bosch and Tuya examples
+- pt L1224: "'**A integração apenas de monitoramento lê dados de uso ou g" -- section lead: "since no certified products ship" unprovable; now conditional on certified product and controller
+- pt L1226: "'O conteúdo de integração existente do Home Assistant no clu" -- item: internal term balcony solar cluster in reader text; first sentence replaced by a plain description of the guide, second sentence kept
+- pt L1227: "'A integração Matter, quando produtos reais existirem, seria" -- item: promised vendor-free control; now "could add", depending on product and controller
+- pt L1228: "'Dado que nenhum produto de inversor, bateria ou bomba de ca" -- item: repeated the "none shipping" absolute and "only working starting point"
+- pt L1235: "{ q: 'O Matter suporta inversores solares hoje?', a: 'A espe" -- FAQ solar: attributed the no-product finding to CSA materials; replaced by ledger tally
+- pt L1236: "{ q: 'Posso controlar a temperatura da minha bomba de calor " -- FAQ heat pump: predicted Home Assistant entities and stated no product implements the type
+- pt L1237: "{ q: 'Isso é o mesmo que os guias de integração Home Assista" -- FAQ balcony: ended with "not available in any shipping product", too absolute
+- pt L1238: "{ q: 'O que acontece se meu inversor não for certificado Mat" -- FAQ uncertified inverter: "every inverter on the market" cannot be verified
+- pt L1239: "{ q: 'Preciso de um inversor novo para obter suporte Matter?" -- FAQ new inverter: "question is premature" and "no inverter has certification" contradicted by the tally
+- pt L1240: "{ q: 'O suporte energético do Matter funciona com configuraç" -- FAQ battery only: promised local control for battery-only setups without a source
+- pt L1241: "{ q: 'Uma automação pode combinar dados energéticos Matter c" -- FAQ local LLM: "product doesn't exist" absolute; adds rule that safety switching stays in fixed rules
+- pt L1242: "{ q: 'Onde verifico a certificação Matter atual de um produt" -- FAQ certification check: now names the product database and ledger and the device type field
+- pt L1243: "{ q: 'Qual versão do Matter adicionou os tipos de dispositiv" -- FAQ version: did not mention EV chargers in 1.3 and repeated "no product shipping"
+- pt L1244: "{ q: 'O Matter 1.6 facilita a automação de bombas de calor?'" -- FAQ 1.6: "commands from other devices" inaccurate; 1.6 describes ecosystem suggestions
+- pt L1254: "'[Melhores microinversores solares de varanda](/pt/balcony-s" -- related link: removed the internal cross-cluster label; same link and description kept
+- pt L1255: "'[Home Assistant + energia solar de varanda, sem nuvem](/pt/" -- related link: removed the internal cross-cluster label; same link and description kept
+- pt L1259: "schema: {" -- hand-written TechArticle object removed; page-helpers generates TechArticle
+- pt L1260: "'@context': 'https://schema.org'," -- schema @context line of the removed object
+- pt L1261: "'@type': 'TechArticle'," -- schema @type line of the removed object
+- pt L1262: "headline: 'Matter para inversores solares e bombas de calor:" -- stale "What's Coming" headline in duplicate schema
+- pt L1263: "description: 'O Matter define tipos de dispositivo para inve" -- stale "no shipping certified products" description in duplicate schema
+- pt L1264: "url: 'https://www.promptquorum.com/pt/smart-home/matter-sola" -- url field, supplied by the generator
+- pt L1265: "inLanguage: 'pt-BR'," -- inLanguage, supplied by the generator
+- pt L1266: "author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: '" -- inline author object; author gate requires authorPerson(), added by the generator
+- pt L1267: "publisher: { '@type': 'Organization', name: 'PromptQuorum', " -- publisher, supplied by the generator
+- pt L1268: "datePublished: '2026-07-16'," -- datePublished, taken from publishDate by the generator
+- pt L1269: "dateModified: '2026-10-18'," -- stale hard-coded dateModified
+- pt L1270: "about: [{ '@type': 'Thing', name: 'Gestão energética Matter'" -- about entities of the removed object
+- pt L1271: "'proficiencyLevel': 'Intermediate'," -- proficiencyLevel of the removed object; educationalLevel field stays
+- pt L1272: "speakable: { '@type': 'SpeakableSpecification', cssSelector:" -- speakable block of the removed object
+- pt L1273: "}," -- closing brace of the removed schema object
+- pt L1274: "faqSchema: {" -- hand-written faqSchema removed; FAQPage is generated from quickAnswerTop and section faqs
+- pt L1275: "'@context': 'https://schema.org'," -- faqSchema @context line
+- pt L1276: "'@type': 'FAQPage'," -- faqSchema @type line
+- pt L1277: "inLanguage: 'pt-BR'," -- faqSchema inLanguage, supplied by the generator
+- pt L1278: "mainEntity: [" -- faqSchema entity list opener
+- pt L1279: "{ '@type': 'Question', name: 'O Matter suporta inversores so" -- duplicate solar answer with stale "no certified product" claim
+- pt L1280: "{ '@type': 'Question', name: 'Posso controlar a temperatura " -- duplicate heat pump answer with stale claim
+- pt L1281: "{ '@type': 'Question', name: 'Isso é o mesmo que os guias de" -- duplicate balcony answer; visible FAQ is now the single source
+- pt L1282: "{ '@type': 'Question', name: 'O que acontece se meu inversor" -- duplicate answer claiming every inverter is uncertified
+- pt L1283: "{ '@type': 'Question', name: 'Onde verifico a certificação M" -- duplicate certification-check answer
+- pt L1284: "{ '@type': 'Question', name: 'Qual versão do Matter adiciono" -- duplicate version answer, stale
+- pt L1285: "]," -- closing bracket of entity list
+- pt L1286: "}," -- closing brace of faqSchema
+- pt L1288: "" -- closing line of the removed block
+- ar L1292: "dateModified: '2026-10-18'," -- metadata: dateModified moved to 2026-12-18 with this content change
+- ar L1293: "next_refresh_due: '2027-04-18'," -- metadata: next_refresh_due moved to 2027-06-18 (6 months from new date)
+- ar L1296: "title: 'معيار Matter للعاكسات الشمسية ومضخات الحرارة: ما الق" -- title: "What's Coming" is wrong, the device types were released in Matter 1.4
+- ar L1297: "seoTitle: 'Matter للعاكسات + مضخات الحرارة: ليس بعد (⁨2026⁩)" -- SEO title: "Not Yet" overstated a negative; the ledger shows two certified solar/battery models
+- ar L1299: "'حدّدت مواصفة Matter أنواع أجهزة لعتاد إدارة الطاقة — العاكس" -- intro: said types "since 1.4+" including EV chargers (EV came in 1.3) and that nothing certified exists (ledger tally shows two)
+- ar L1301: "'يحدد Matter أنواع أجهزة للعاكسات الشمسية ومضخات الحرارة (Ma" -- meta description: "no shipping certified products exist" is an unprovable absolute
+- ar L1303: "'لدى Matter مواصفة للعاكسات الشمسية ومضخات الحرارة — لكن لا " -- twitter description: same unprovable absolute "no shipping certified products"
+- ar L1309: "'matter منزل ذكي عاكس مضخة حرارة'," -- keyword: long word-chain phrase with no GSC demand; replaced by shorter solar and energy keywords
+- ar L1310: "'matter أنواع أجهزة إدارة الطاقة'," -- keyword: internal phrasing with no searches in GSC; replaced by observed query "matter energy management"
+- ar L1311: "'home assistant matter عاكس شمسي'," -- keyword: Home Assistant inverter phrase, reworded in the new keyword list
+- ar L1312: "'matter دمج مضخة حرارة'," -- keyword: heat pump integration phrase, replaced by the current shorter keyword form
+- ar L1313: "'هل دعم matter للعاكس الشمسي حقيقي'," -- keyword: question-form keyword with no GSC demand
+- ar L1316: "'**ليس بعد، كقرار شراء حقيقي — حدّدت مواصفة Matter أنواع أجه" -- lead: absolute "no certified product from any manufacturer", wrongly attributed to CSA material, and over 50 words
+- ar L1319: "question: 'هل يمكنني التحكم في عاكسي الشمسي أو مضخة الحرارة " -- question: translation reworded together with the rewritten answer
+- ar L1321: "'ليس بعد، بالنسبة لسيناريو 'العاكس/مضخة الحرارة المعتمدة بمع" -- short answer: claimed per CSA materials that no product exists; CSA publishes no such statement
+- ar L1323: "'حدّد Matter أنواع أجهزة للعاكسات والبطاريات وشواحن السيارات" -- bullet: "1.4+" wrong for EV chargers, which arrived in 1.3
+- ar L1324: "'لم يُؤكَّد أي منتج معتمد بمعيار Matter ومطروح في هذه الفئات" -- bullet: "no certified product confirmed" contradicts the ledger tally; restated as first entries only
+- ar L1325: "'لوحات المراقبة (التي سبق تناولها للطاقة الشمسية للشرفة) نهج" -- bullet: "isn't available yet" too absolute; replaced by monitoring-works-today bullet
+- ar L1326: "'تحقق من الوثائق الحالية للشركة المصنّعة قبل افتراض أن منتجً" -- bullet: vague check advice; replaced by certificate and controller-app checks
+- ar L1328: "updatedDate: '2026-10'," -- updatedDate: moved to 2026-12
+- ar L1334: "{ label: 'كيف تطورت المواصفة منذ Matter 1.4', anchor: 'spec-" -- toc label: history starts at 1.3, where EV charging arrived
+- ar L1335: "{ label: 'العاكسات والبطاريات: ما القادم', anchor: 'inverter" -- toc label: "What's Coming" wrong for released device types
+- ar L1336: "{ label: 'مضخات الحرارة: ما القادم', anchor: 'heat-pumps' }," -- toc label: same "What's Coming" framing for heat pumps
+- ar L1341: "{ type: 'one-sentence', content: 'حدّد Matter أنواع أجهزة لل" -- one-sentence snippet: repeated the unprovable "no certified product" and "1.4+" for EV
+- ar L1342: "{ type: 'plain-terms', content: 'Matter لغة مشتركة تستخدمها " -- plain-terms snippet: tied to Home Assistant only and to the old negative claim
+- ar L1350: "'حدّد Matter أنواع أجهزة لإدارة الطاقة — عاكسات، بطاريات، شو" -- TL;DR: EV chargers were 1.3, not "1.4+"
+- ar L1351: "'حتى وقت كتابة هذا النص، لم يُؤكَّد أي منتج معتمد بمعيار Mat" -- TL;DR: attributed a market finding to CSA materials that do not say it
+- ar L1352: "'هذه حالة تسبق فيها المواصفة السوق: القدرة محددة، لكن العتاد" -- TL;DR: "hardware isn't here yet" absolute, contradicted by certified entries
+- ar L1353: "'يختلف هذا عن تكاملات المراقبة/اللوحة التي سبق تناولها في مج" -- TL;DR: monitoring distinction condensed into the last TL;DR item and its own section
+- ar L1354: "'إذا أردت شيئًا يعمل الآن، فإن التكامل القائم على المراقبة ف" -- TL;DR: same "use monitoring now" advice kept in shorter form
+- ar L1361: "'**تغطي أنواع أجهزة إدارة الطاقة في Matter حالة الجهاز (شحن،" -- section lead: "no confirmed shipping product implements" unprovable; state list not sourced as written
+- ar L1363: "'تشمل أنواع الأجهزة: عدادات الطاقة الكهربائية، والعاكسات الش" -- item: listed EV chargers and meters as added in 1.4 and cited a roadmap post for it; corrected from the 1.4 release
+- ar L1364: "'الجهاز الذي ينفّذ أحد هذه الأنواع سيُعلن عن ذلك ويُكتشف تلق" -- item: promised automatic Home Assistant discovery, which the HA Matter docs do not state for energy types
+- ar L1365: "'حتى عندما تُطرح المنتجات فعلًا، توقّع تنفيذات جزئية في البد" -- item: partial-implementation caution kept, rewritten shorter without "once one exists"
+- ar L1370: "title: 'كيف تطورت المواصفة منذ Matter 1.4'," -- section title: timeline now starts at 1.3
+- ar L1372: "'**قدّم Matter 1.4 (2024) أنواع الأجهزة للطاقة الشمسية والبط" -- section lead: omitted 1.3, and called 1.6 "thermostat-level energy preferences" instead of Thermostat Suggestions
+- ar L1374: "'Matter 1.4 (2024): أضاف تحالف Connectivity Standards Allian" -- item 1.4: "gave no timeline" is an unsourced statement; Device Energy Management was missing
+- ar L1375: "'Matter 1.5 (2025): أضاف نوع جهاز لتعرفة الطاقة الكهربائية ل" -- item 1.5: "ready for implementation and certification" attribution not confirmed in the release text
+- ar L1376: "'Matter 1.6 (2026): ركّز على التشغيل الأولي عبر NFC وJoint F" -- item 1.6: thermostat weighs ecosystem suggestions against preferences, not "commands from other devices"
+- ar L1377: "'فحص السوق: لم يعثر البحث الخاص بهذا التحديث على أي منتج عاك" -- market check: edit-history wording ("this update"); facts moved to the inverter and FAQ text
+- ar L1382: "title: 'العاكسات والبطاريات: ما القادم'," -- section title: "What's Coming" replaced by "Where Things Stand"
+- ar L1384: "'**بمجرد أن تطرح شركة مصنّعة عاكسًا أو بطارية معتمدة بمعيار " -- section lead: speculative feature promise (mode commands such as grid export) not sourced; replaced by ledger finding
+- ar L1386: "'سيتيح هذا في النهاية لأتمتة مثل أمثلة تحويل الحمل في نظرة ع" -- item: speculative automation; kept as a conditional sentence with the same overview reference
+- ar L1387: "'للحصول على منتجات بطارية حالية فعلية وخيارات دمجها المحلية " -- item: pointed to battery buying guides as the working path; covered by the monitoring section and related links
+- ar L1388: "'يصف هذا المقال قدرة نوع جهاز Matter كما هي محددة في المواصف" -- item: generic "not a compliant list" disclaimer; replaced by certificate note and electrical warning callout
+- ar L1393: "title: 'مضخات الحرارة: ما القادم'," -- section title: "What's Coming" replaced by "Where Things Stand"
+- ar L1395: "'**نوع جهاز مضخة الحرارة في Matter، بمجرد تنفيذه من قبل منتج" -- section lead: listed attributes and behaviour of a product that was not identified
+- ar L1397: "'سيتبع هذا نفس نمط منظم الحرارة المعتمد بمعيار Matter، ممتدً" -- item: speculation about future behaviour with no source
+- ar L1398: "'بالاقتران مع مراقبة الطاقة المحلية الموصوفة في مقال النظرة " -- item: speculative load-shifting scenario; dropped to avoid unsafe-automation suggestion
+- ar L1399: "'كما هو الحال مع العاكسات، هذه فئة ناشئة على جانب المواصفة د" -- item: "no manufacturer support" absolute; replaced by ledger, Bosch and Tuya examples
+- ar L1406: "'**يقرأ التكامل القائم على المراقبة فقط بيانات الاستخدام أو " -- section lead: "since no certified products ship" unprovable; now conditional on certified product and controller
+- ar L1408: "'محتوى تكامل Home Assistant الحالي في مجموعة الطاقة الشمسية " -- item: internal term balcony solar cluster in reader text; first sentence replaced by a plain description of the guide, second sentence kept
+- ar L1409: "'سيكون تكامل Matter، بمجرد وجود منتجات حقيقية، خطوة أبعد: يص" -- item: promised vendor-free control; now "could add", depending on product and controller
+- ar L1410: "'نظرًا لعدم تأكيد طرح أي منتج عاكس أو بطارية أو مضخة حرارة م" -- item: repeated the "none shipping" absolute and "only working starting point"
+- ar L1417: "{ q: 'هل يدعم Matter العاكسات الشمسية اليوم؟', a: 'المواصفة " -- FAQ solar: attributed the no-product finding to CSA materials; replaced by ledger tally
+- ar L1418: "{ q: 'هل يمكنني التحكم في درجة حرارة مضخة الحرارة عبر Home A" -- FAQ heat pump: predicted Home Assistant entities and stated no product implements the type
+- ar L1419: "{ q: 'هل هذا نفس أدلة تكامل Home Assistant للطاقة الشمسية لل" -- FAQ balcony: ended with "not available in any shipping product", too absolute
+- ar L1420: "{ q: 'ماذا يحدث إذا لم يكن عاكسي معتمدًا بمعيار Matter؟', a:" -- FAQ uncertified inverter: "every inverter on the market" cannot be verified
+- ar L1421: "{ q: 'هل أحتاج عاكسًا جديدًا للحصول على دعم Matter؟', a: 'ال" -- FAQ new inverter: "question is premature" and "no inverter has certification" contradicted by the tally
+- ar L1422: "{ q: 'هل يعمل دعم الطاقة في Matter مع إعدادات البطارية فقط (" -- FAQ battery only: promised local control for battery-only setups without a source
+- ar L1423: "{ q: 'هل يمكن لأتمتة أن تجمع بين بيانات طاقة Matter ونموذج L" -- FAQ local LLM: "product doesn't exist" absolute; adds rule that safety switching stays in fixed rules
+- ar L1424: "{ q: 'أين أتحقق من اعتماد Matter الحالي لمنتج معين؟', a: 'تح" -- FAQ certification check: now names the product database and ledger and the device type field
+- ar L1425: "{ q: 'أي إصدار من Matter أضاف أنواع الأجهزة للعاكسات الشمسية" -- FAQ version: did not mention EV chargers in 1.3 and repeated "no product shipping"
+- ar L1426: "{ q: 'هل يسهّل Matter 1.6 أتمتة المضخات الحرارية؟', a: 'ليس " -- FAQ 1.6: "commands from other devices" inaccurate; 1.6 describes ecosystem suggestions
+- ar L1436: "'[أفضل عاكسات دقيقة للطاقة الشمسية للشرفة](/ar/balcony-solar" -- related link: removed the internal cross-cluster label; same link and description kept
+- ar L1437: "'[Home Assistant + الطاقة الشمسية للشرفة، دون سحابة](/ar/bal" -- related link: removed the internal cross-cluster label; same link and description kept
+- ar L1441: "schema: {" -- hand-written TechArticle object removed; page-helpers generates TechArticle
+- ar L1442: "'@context': 'https://schema.org'," -- schema @context line of the removed object
+- ar L1443: "'@type': 'TechArticle'," -- schema @type line of the removed object
+- ar L1444: "headline: 'معيار Matter للعاكسات الشمسية ومضخات الحرارة: ما " -- stale "What's Coming" headline in duplicate schema
+- ar L1445: "description: 'يحدد Matter أنواع أجهزة للعاكسات الشمسية ومضخا" -- stale "no shipping certified products" description in duplicate schema
+- ar L1446: "url: 'https://www.promptquorum.com/ar/smart-home/matter-sola" -- url field, supplied by the generator
+- ar L1447: "inLanguage: 'ar'," -- inLanguage, supplied by the generator
+- ar L1448: "author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: '" -- inline author object; author gate requires authorPerson(), added by the generator
+- ar L1449: "publisher: { '@type': 'Organization', name: 'PromptQuorum', " -- publisher, supplied by the generator
+- ar L1450: "datePublished: '2026-07-16'," -- datePublished, taken from publishDate by the generator
+- ar L1451: "dateModified: '2026-10-18'," -- stale hard-coded dateModified
+- ar L1452: "about: [{ '@type': 'Thing', name: 'إدارة طاقة Matter' }, { '" -- about entities of the removed object
+- ar L1453: "'proficiencyLevel': 'Intermediate'," -- proficiencyLevel of the removed object; educationalLevel field stays
+- ar L1454: "speakable: { '@type': 'SpeakableSpecification', cssSelector:" -- speakable block of the removed object
+- ar L1455: "}," -- closing brace of the removed schema object
+- ar L1456: "faqSchema: {" -- hand-written faqSchema removed; FAQPage is generated from quickAnswerTop and section faqs
+- ar L1457: "'@context': 'https://schema.org'," -- faqSchema @context line
+- ar L1458: "'@type': 'FAQPage'," -- faqSchema @type line
+- ar L1459: "inLanguage: 'ar'," -- faqSchema inLanguage, supplied by the generator
+- ar L1460: "mainEntity: [" -- faqSchema entity list opener
+- ar L1461: "{ '@type': 'Question', name: 'هل يدعم Matter العاكسات الشمسي" -- duplicate solar answer with stale "no certified product" claim
+- ar L1462: "{ '@type': 'Question', name: 'هل يمكنني التحكم في درجة حرارة" -- duplicate heat pump answer with stale claim
+- ar L1463: "{ '@type': 'Question', name: 'هل هذا نفس أدلة تكامل Home Ass" -- duplicate balcony answer; visible FAQ is now the single source
+- ar L1464: "{ '@type': 'Question', name: 'ماذا يحدث إذا لم يكن عاكسي معت" -- duplicate answer claiming every inverter is uncertified
+- ar L1465: "{ '@type': 'Question', name: 'أين أتحقق من اعتماد Matter الح" -- duplicate certification-check answer
+- ar L1466: "{ '@type': 'Question', name: 'أي إصدار من Matter أضاف أنواع " -- duplicate version answer, stale
+- ar L1467: "]," -- closing bracket of entity list
+- ar L1468: "}," -- closing brace of faqSchema
+- ar L1470: "" -- closing line of the removed block
+- ko L1474: "dateModified: '2026-10-18'," -- metadata: dateModified moved to 2026-12-18 with this content change
+- ko L1475: "next_refresh_due: '2027-04-18'," -- metadata: next_refresh_due moved to 2027-06-18 (6 months from new date)
+- ko L1478: "title: '태양광 인버터와 히트펌프를 위한 Matter: 다가오는 것 (2026년)'," -- title: "What's Coming" is wrong, the device types were released in Matter 1.4
+- ko L1479: "seoTitle: '태양광 인버터 + 히트펌프용 Matter: 아직 아님 (2026년)'," -- SEO title: "Not Yet" overstated a negative; the ledger shows two certified solar/battery models
+- ko L1481: "'Matter 사양은 Matter 1.4 이상부터(Connectivity Standards Alliance " -- intro: said types "since 1.4+" including EV chargers (EV came in 1.3) and that nothing certified exists (ledger tally shows two)
+- ko L1483: "'Matter는 태양광 인버터와 히트펌프용 기기 유형을 정의했지만(Matter 1.4 이상), 현재 기준 출" -- meta description: "no shipping certified products exist" is an unprovable absolute
+- ko L1485: "'Matter에는 태양광 인버터와 히트펌프를 위한 사양이 있지만 — 아직 출시된 인증 제품은 없습니다. 사양" -- twitter description: same unprovable absolute "no shipping certified products"
+- ko L1491: "'matter 스마트홈 인버터 히트펌프'," -- keyword: long word-chain phrase with no GSC demand; replaced by shorter solar and energy keywords
+- ko L1492: "'matter 에너지 관리 기기 유형'," -- keyword: internal phrasing with no searches in GSC; replaced by observed query "matter energy management"
+- ko L1493: "'home assistant matter 태양광 인버터'," -- keyword: Home Assistant inverter phrase, reworded in the new keyword list
+- ko L1494: "'matter 히트펌프 연동'," -- keyword: heat pump integration phrase, replaced by the current shorter keyword form
+- ko L1495: "'matter 태양광 인버터 지원 사실인가'," -- keyword: question-form keyword with no GSC demand
+- ko L1498: "'**실제 구매 결정으로서는 아직 아닙니다 — Matter 사양은 Matter 1.4 이상부터 에너지 관리(" -- lead: absolute "no certified product from any manufacturer", wrongly attributed to CSA material, and over 50 words
+- ko L1501: "question: '오늘 Matter로 태양광 인버터나 히트펌프를 로컬로 제어할 수 있나요?'," -- question: translation reworded together with the rewritten answer
+- ko L1503: "''Matter 인증 인버터/히트펌프'라는 구체적인 시나리오에 대해서는 아직 아닙니다. Matter 사양은 " -- short answer: claimed per CSA materials that no product exists; CSA publishes no such statement
+- ko L1505: "'Matter는 Matter 1.4 이상부터 인버터, 배터리, 전기차 충전기, 히트펌프를 위한 기기 유형을 " -- bullet: "1.4+" wrong for EV chargers, which arrived in 1.3
+- ko L1506: "'현재 기준 이 카테고리에서 출시되고 Matter 인증을 받은 제품은 확인되지 않음 — 이는 사양이 시장보다" -- bullet: "no certified product confirmed" contradicts the ledger tally; restated as first entries only
+- ko L1507: "'모니터링 대시보드(이미 발코니 태양광에서 다룸)는 오늘 작동하는 다른 접근 방식임 — 이 글은 아직 이용할" -- bullet: "isn't available yet" too absolute; replaced by monitoring-works-today bullet
+- ko L1508: "'특정 제품이 이 지원을 제공한다고 가정하기 전에 제조사의 최신 문서를 확인할 것'," -- bullet: vague check advice; replaced by certificate and controller-app checks
+- ko L1510: "updatedDate: '2026-10'," -- updatedDate: moved to 2026-12
+- ko L1516: "{ label: 'Matter 1.4 이후 사양의 진전', anchor: 'spec-timeline' }," -- toc label: history starts at 1.3, where EV charging arrived
+- ko L1517: "{ label: '인버터와 배터리: 다가오는 것', anchor: 'inverters-batteries' }" -- toc label: "What's Coming" wrong for released device types
+- ko L1518: "{ label: '히트펌프: 다가오는 것', anchor: 'heat-pumps' }," -- toc label: same "What's Coming" framing for heat pumps
+- ko L1523: "{ type: 'one-sentence', content: 'Matter는 Matter 1.4 이상부터 인버" -- one-sentence snippet: repeated the unprovable "no certified product" and "1.4+" for EV
+- ko L1524: "{ type: 'plain-terms', content: 'Matter는 스마트홈 기기가 Home Assis" -- plain-terms snippet: tied to Home Assistant only and to the old negative claim
+- ko L1532: "'Matter는 Matter 1.4 이상부터 에너지 관리(인버터, 배터리, 전기차 충전기, 히트펌프)를 위한" -- TL;DR: EV chargers were 1.3, not "1.4+"
+- ko L1533: "'이 글을 쓰는 시점 기준, Connectivity Standards Alliance 자체 자료에 따르면 어" -- TL;DR: attributed a market finding to CSA materials that do not say it
+- ko L1534: "'이는 사양이 시장보다 앞서 있는 상황입니다: 기능은 정의되었지만 하드웨어는 아직 없습니다 — 이를 얼리어답" -- TL;DR: "hardware isn't here yet" absolute, contradicted by certified entries
+- ko L1535: "'이는 발코니 태양광 클러스터에서 이미 다룬 모니터링/대시보드 연동과는 다릅니다 — 그것들은 사용 데이터를 " -- TL;DR: monitoring distinction condensed into the last TL;DR item and its own section
+- ko L1536: "'지금 당장 작동하는 것을 원한다면, 모니터링 전용 연동(CT 클램프, 벤더 로컬 API)이 현재의 경로입니" -- TL;DR: same "use monitoring now" advice kept in shorter form
+- ko L1543: "'**Matter의 에너지 관리 기기 유형은 기기 상태(충전 중, 방전 중, 발전 중, 유휴 상태), 전력/" -- section lead: "no confirmed shipping product implements" unprovable; state list not sourced as written
+- ko L1545: "'기기 유형에는 전력량계, 태양광 인버터, 배터리 저장 시스템, 전기차 충전기, 히트펌프가 포함됩니다 — C" -- item: listed EV chargers and meters as added in 1.4 and cited a roadmap post for it; corrected from the 1.4 release
+- ko L1546: "'이 중 하나를 구현한 기기는 이를 알리고 다른 Matter 기기와 동일한 페어링 과정을 통해 Home As" -- item: promised automatic Home Assistant discovery, which the HA Matter docs do not state for energy types
+- ko L1547: "'제품이 실제로 출시되더라도 처음에는 부분적인 구현을 예상해야 합니다 — 기기 유형의 전체 사양(예: 읽기 " -- item: partial-implementation caution kept, rewritten shorter without "once one exists"
+- ko L1552: "title: 'Matter 1.4 이후 사양의 진전'," -- section title: timeline now starts at 1.3
+- ko L1554: "'**Matter 1.4(2024)가 태양광·배터리·히트펌프·온수기 기기 유형을 도입했고, Matter 1." -- section lead: omitted 1.3, and called 1.6 "thermostat-level energy preferences" instead of Thermostat Suggestions
+- ko L1556: "'Matter 1.4(2024): Connectivity Standards Alliance가 태양광(인버터," -- item 1.4: "gave no timeline" is an unsourced statement; Device Energy Management was missing
+- ko L1557: "'Matter 1.5(2025): 전력회사가 가격과 탄소 집약도 데이터를 보낼 수 있는 전기 에너지 요금 기" -- item 1.5: "ready for implementation and certification" attribution not confirmed in the release text
+- ko L1558: "'Matter 1.6(2026): NFC 커미셔닝, Joint Fabric(다중 관리자), Thermosta" -- item 1.6: thermostat weighs ecosystem suggestions against preferences, not "commands from other devices"
+- ko L1559: "'시장 확인: 이번 업데이트를 위한 조사에서는 이름을 확인할 수 있는 Matter 인증 인버터, 배터리, 히" -- market check: edit-history wording ("this update"); facts moved to the inverter and FAQ text
+- ko L1564: "title: '인버터와 배터리: 다가오는 것'," -- section title: "What's Coming" replaced by "Where Things Stand"
+- ko L1566: "'**제조사가 Matter 인증 인버터나 배터리를 출시하면, 발전량, 충전 상태, 충전/방전 상태를 로컬로 " -- section lead: speculative feature promise (mode commands such as grid export) not sourced; replaced by ledger finding
+- ko L1568: "'하드웨어가 존재하게 되면, 이는 궁극적으로 로컬 에너지 관리 개요의 부하 이동 예시 같은 자동화가 고정된 " -- item: speculative automation; kept as a conditional sentence with the same overview reference
+- ko L1569: "'오늘날 실제 현행 배터리 제품과 그 로컬 연동 옵션(Matter 에너지 기기 유형이 아니라 제조사 고유의 " -- item: pointed to battery buying guides as the working path; covered by the monitoring section and related links
+- ko L1570: "'이 글은 사양에 정의된 Matter 기기 유형의 기능을 설명하는 것이지, 확인된 준수 제품 목록이 아닙니다" -- item: generic "not a compliant list" disclaimer; replaced by certificate note and electrical warning callout
+- ko L1575: "title: '히트펌프: 다가오는 것'," -- section title: "What's Coming" replaced by "Where Things Stand"
+- ko L1577: "'**Matter 히트펌프 기기 유형은 출시 제품에 구현되면 모드, 목표 온도, 작동 상태를 노출해 Home" -- section lead: listed attributes and behaviour of a product that was not identified
+- ko L1579: "'제조사가 출시하면, 이는 Matter 온도조절기와 동일한 패턴을 따르되 히트펌프 특유의 작동 모드로 확장된" -- item: speculation about future behaviour with no source
+- ko L1580: "'개요 글에서 설명한 로컬 에너지 모니터링과 결합하면, 이는 궁극적으로 고정된 시간대 일정 대신 로컬 발전량" -- item: speculative load-shifting scenario; dropped to avoid unsafe-automation suggestion
+- ko L1581: "'인버터와 마찬가지로, 이는 사양 측면에서는 신흥 카테고리이며 이 글을 쓰는 시점 기준 확인된 제조사의 출시" -- item: "no manufacturer support" absolute; replaced by ledger, Bosch and Tuya examples
+- ko L1588: "'**모니터링 전용 연동은 (CT 클램프나 벤더의 로컬 API를 통해) 네이티브 기기 제어 없이 사용량이나 " -- section lead: "since no certified products ship" unprovable; now conditional on certified product and controller
+- ko L1590: "'발코니 태양광 클러스터의 기존 Home Assistant 연동 콘텐츠는 모니터링/대시보드 중심입니다 — 인" -- item: internal term balcony solar cluster in reader text; first sentence replaced by a plain description of the guide, second sentence kept
+- ko L1591: "'실제 제품이 존재하게 되면, Matter 연동은 한 걸음 더 나아갈 것입니다: 인버터나 히트펌프는 벤더 고" -- item: promised vendor-free control; now "could add", depending on product and controller
+- ko L1592: "'이 글을 쓰는 시점 기준 Matter 인증을 받고 출시된 인버터, 배터리, 히트펌프 제품이 확인되지 않았으" -- item: repeated the "none shipping" absolute and "only working starting point"
+- ko L1599: "{ q: 'Matter가 오늘 태양광 인버터를 지원하나요?', a: '사양상으로는 그렇습니다 — Matter" -- FAQ solar: attributed the no-product finding to CSA materials; replaced by ledger tally
+- ko L1600: "{ q: 'Home Assistant를 통해 Matter로 히트펌프 온도를 제어할 수 있나요?', a: '이" -- FAQ heat pump: predicted Home Assistant entities and stated no product implements the type
+- ko L1601: "{ q: '이것이 발코니 태양광용 Home Assistant 연동 가이드와 같은 것인가요?', a: '아닙니" -- FAQ balcony: ended with "not available in any shipping product", too absolute
+- ko L1602: "{ q: '내 인버터가 Matter 인증을 받지 않았다면 어떻게 되나요?', a: '이 글을 쓰는 시점 기준" -- FAQ uncertified inverter: "every inverter on the market" cannot be verified
+- ko L1603: "{ q: 'Matter 지원을 받으려면 새 인버터가 필요한가요?', a: '이 글을 쓰는 시점 기준 이 질문" -- FAQ new inverter: "question is premature" and "no inverter has certification" contradicted by the tally
+- ko L1604: "{ q: 'Matter 에너지 지원이 배터리 전용 설정(태양광 없음)에서도 작동하나요?', a: '사양상으로" -- FAQ battery only: promised local control for battery-only setups without a source
+- ko L1605: "{ q: '자동화가 Matter 에너지 데이터를 로컬 LLM과 결합할 수 있나요?', a: '인버터, 배터리" -- FAQ local LLM: "product doesn't exist" absolute; adds rule that safety switching stays in fixed rules
+- ko L1606: "{ q: '특정 제품의 현재 Matter 인증은 어디서 확인하나요?', a: '제조사 자체의 제품 문서나 C" -- FAQ certification check: now names the product database and ledger and the device type field
+- ko L1607: "{ q: '태양광 인버터와 히트펌프 기기 유형을 추가한 Matter 버전은 무엇인가요?', a: '2024년" -- FAQ version: did not mention EV chargers in 1.3 and repeated "no product shipping"
+- ko L1608: "{ q: 'Matter 1.6으로 히트펌프 자동화가 쉬워지나요?', a: '직접적으로는 아닙니다. Matte" -- FAQ 1.6: "commands from other devices" inaccurate; 1.6 describes ecosystem suggestions
+- ko L1618: "'[베스트 발코니 태양광 마이크로 인버터](/ko/balcony-solar/best-balcony-solar" -- related link: removed the internal cross-cluster label; same link and description kept
+- ko L1619: "'[Home Assistant + 발코니 태양광, 클라우드 없이](/ko/balcony-solar/home-" -- related link: removed the internal cross-cluster label; same link and description kept
+- ko L1623: "schema: {" -- hand-written TechArticle object removed; page-helpers generates TechArticle
+- ko L1624: "'@context': 'https://schema.org'," -- schema @context line of the removed object
+- ko L1625: "'@type': 'TechArticle'," -- schema @type line of the removed object
+- ko L1626: "headline: '태양광 인버터와 히트펌프를 위한 Matter: 다가오는 것 (2026년)'," -- stale "What's Coming" headline in duplicate schema
+- ko L1627: "description: 'Matter는 태양광 인버터와 히트펌프용 기기 유형을 정의했지만(Matter 1.4" -- stale "no shipping certified products" description in duplicate schema
+- ko L1628: "url: 'https://www.promptquorum.com/ko/smart-home/matter-sola" -- url field, supplied by the generator
+- ko L1629: "inLanguage: 'ko'," -- inLanguage, supplied by the generator
+- ko L1630: "author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: '" -- inline author object; author gate requires authorPerson(), added by the generator
+- ko L1631: "publisher: { '@type': 'Organization', name: 'PromptQuorum', " -- publisher, supplied by the generator
+- ko L1632: "datePublished: '2026-07-16'," -- datePublished, taken from publishDate by the generator
+- ko L1633: "dateModified: '2026-10-18'," -- stale hard-coded dateModified
+- ko L1634: "about: [{ '@type': 'Thing', name: 'Matter 에너지 관리' }, { '@typ" -- about entities of the removed object
+- ko L1635: "'proficiencyLevel': 'Intermediate'," -- proficiencyLevel of the removed object; educationalLevel field stays
+- ko L1636: "speakable: { '@type': 'SpeakableSpecification', cssSelector:" -- speakable block of the removed object
+- ko L1637: "}," -- closing brace of the removed schema object
+- ko L1638: "faqSchema: {" -- hand-written faqSchema removed; FAQPage is generated from quickAnswerTop and section faqs
+- ko L1639: "'@context': 'https://schema.org'," -- faqSchema @context line
+- ko L1640: "'@type': 'FAQPage'," -- faqSchema @type line
+- ko L1641: "inLanguage: 'ko'," -- faqSchema inLanguage, supplied by the generator
+- ko L1642: "mainEntity: [" -- faqSchema entity list opener
+- ko L1643: "{ '@type': 'Question', name: 'Matter가 오늘 태양광 인버터를 지원하나요?', a" -- duplicate solar answer with stale "no certified product" claim
+- ko L1644: "{ '@type': 'Question', name: 'Home Assistant를 통해 Matter로 히트펌" -- duplicate heat pump answer with stale claim
+- ko L1645: "{ '@type': 'Question', name: '이것이 발코니 태양광용 Home Assistant 연동" -- duplicate balcony answer; visible FAQ is now the single source
+- ko L1646: "{ '@type': 'Question', name: '내 인버터가 Matter 인증을 받지 않았다면 어떻게 " -- duplicate answer claiming every inverter is uncertified
+- ko L1647: "{ '@type': 'Question', name: '특정 제품의 현재 Matter 인증은 어디서 확인하나요" -- duplicate certification-check answer
+- ko L1648: "{ '@type': 'Question', name: '태양광 인버터와 히트펌프 기기 유형을 추가한 Matte" -- duplicate version answer, stale
+- ko L1649: "]," -- closing bracket of entity list
+- ko L1650: "}," -- closing brace of faqSchema
