@@ -1,8 +1,8 @@
 // AI Notebook Review: free, MIT-licensed native research notebook for Mac and Windows with an on-device AI option (Ollama)
 // Slug: ai-notebook-review
 // Companion to: anythingllm-review, khoj-ai-second-brain-review, hyperlink-nexa-review, ollama-review, lm-studio-review
-// Facts verified 2026-11-14 against lukoplt.github.io/AI-notebook (landing page) and GitHub lukoplt/AI-notebook (README, Releases v0.15.0 of 2026-10-12, commits, API).
-// Not hands-on tested. Stale-project warning is OFF (31 days since the last update on 2026-10-14).
+// Facts verified 2026-11-14, re-checked 2026-12-18, against lukoplt.github.io/AI-notebook (landing page) and GitHub lukoplt/AI-notebook (README, Releases v0.15.0 of 2026-10-12, commits, API).
+// Not hands-on tested. Stale-project warning is OFF (65 days since the last update on 2026-10-14, checked 2026-12-18; due about 2027-01-12).
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
@@ -12,17 +12,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-14',
-    dateModified: '2026-11-14',
-    next_refresh_due: '2027-05-14',
+    dateModified: '2026-12-18',
+    next_refresh_due: '2027-06-18',
     theme: 'Productivity & Knowledge Tools',
     heroImage: '/images/ai-notebook-review-hero-en.webp',
     title: 'AI Notebook Review: Free Open-Source NotebookLM Alternative',
     seoTitle: 'AI Notebook Review: Open-Source NotebookLM Alternative',
     intro: 'AI Notebook is a free, MIT-licensed desktop notebook for Mac and Windows. You add your own documents, ask questions, and get answers with numbered citations that point back to the source passages. This review covers what the maker\'s website and GitHub repository say, which parts can run on your own computer through Ollama, where data can leave the machine, and how it compares with other document-chat tools in the directory.',
-    metaDescription: 'AI Notebook review: free MIT-licensed Mac and Windows notebook that answers over your documents with citations and can run on Ollama. Not hands-on tested.',
-    twitterDescription: 'AI Notebook review: open-source NotebookLM alternative for Mac and Windows with an on-device AI option. Price, privacy paths, limits and alternatives.',
+    metaDescription: 'AI Notebook review: free, open-source NotebookLM alternative for Mac and Windows with cited answers and local AI via Ollama. Not hands-on tested.',
+    twitterDescription: 'AI Notebook review: open-source NotebookLM alternative for Mac and Windows with a local AI option. Price, privacy paths, limits and alternatives.',
     audience: 'Mac and Windows users who want to chat with their own documents and care where the text is processed — covers price, install, local and cloud providers, privacy, limits and alternatives.',
-    readTime: '7 min read',
+    readTime: '8 min read',
     educationalLevel: 'Beginner',
     affiliateDisclosure: false,
     primaryTerm: 'AI Notebook review',
@@ -34,12 +34,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'offline document chat app',
       'ollama document chat mac windows',
       'private pdf chat app',
+      'local ai notebook',
+      'ollama notebooklm',
     ],
     current_hardware_mentioned: [
       'Mac',
       'Windows',
     ],
-    leadAnswerBlock: '**AI Notebook is a free, MIT-licensed notebook for Mac and Windows that answers questions about your own documents with citations, and with Ollama as the provider its AI calls stay on your device, per the README.** Cloud providers are an optional choice. It is an early 0.x project by one developer, and this review rests on the maker\'s website and repository, not on hands-on testing.',
+    leadAnswerBlock: '**AI Notebook is a free, MIT-licensed Mac and Windows notebook that answers questions about your documents with citations; with Ollama, the README says, no AI calls leave your device.** It is an early one-developer project, not hands-on tested here.',
     quickAnswerTop: {
       en: {
         question: 'Does AI Notebook keep my documents on my computer?',
@@ -51,7 +53,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Extras include a note editor with version history, summary and key-point transformations, and optional web search.',
           'The README lists two gaps: no OCR for scanned PDFs, and Excel formulas are not evaluated.',
         ],
-        updatedDate: '2026-11-14',
+        updatedDate: '2026-12-18',
       },
     },
     toc: [
@@ -78,7 +80,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'AI Notebook is a free, open-source desktop app that, per its README, answers questions over your own documents with citations and can run fully offline with Ollama.',
+            text: 'AI Notebook is a free, open-source desktop app that, per its README, answers questions over your own documents with citations and can run its AI models on your own computer through Ollama.',
           },
           {
             type: 'plain-terms',
@@ -137,6 +139,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Attribute': 'Voice input / output', 'AI Notebook': 'Not stated' },
           { 'Attribute': 'Persistent memory', 'AI Notebook': 'Local database of notebooks, sources and notes' },
           { 'Attribute': 'Tool use / actions', 'AI Notebook': 'Not stated' },
+          { 'Attribute': 'Interface language', 'AI Notebook': 'English and Czech, per the README' },
         ],
         note: 'Attributes follow the personal-assistants comparison used in the Local LLM Software Directory. A missing statement on the site means unknown, not unsupported.',
       },
@@ -152,6 +155,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Chat.** Streamed answers with clickable [N] citations, built on semantic plus keyword retrieval.',
           '**Notes and transformations.** A note editor with version history, plus summary, key-point and entity transformations and custom prompts.',
           '**Export and search.** Markdown, PDF, ZIP or full-database export, global search, tags and optional web search.',
+          '**Folder chat and context preview (0.15.0).** A folder can be added once and rescanned; chat can be limited to chosen folders, source sets or files, and a preview shows what the model will receive before you send.',
+          '**More file types (0.15.0).** The release notes add Outlook .msg and .eml e-mail and macro-enabled .xlsm, .docm and .pptm files; macros are never read or run.',
+          '**Languages.** Local detection covers Czech, Slovak, English and German. The 0.15.0 notes keep nomic-embed-text as the default embedding model and say the multilingual embedding benchmark has not been run yet, so test retrieval in your own language.',
         ],
       },
       localVsCloud: {
@@ -159,7 +165,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Local vs. Cloud: Where Your Text Goes',
         content: [
           '**AI Notebook can run chat and embeddings on your device, but it also supports remote providers, so the privacy result depends on your choice.** Local use goes through Ollama or another server that speaks the OpenAI API; the release notes list presets for LM Studio and vLLM. An Open WebUI server on your network works for chat only.',
-          'Anthropic and OpenAI are available for chat, and OpenAI also for embeddings; those calls leave your device. The README lists the other outbound calls: web pages you add by URL, an optional once-a-day update check against api.github.com, and optional web search. On Windows, Ollama is required for local AI.',
+          'Anthropic and OpenAI are available for chat, and OpenAI also for embeddings; those calls leave your device. The README lists the other outbound calls: web pages you add by URL, an optional once-a-day update check against api.github.com, and optional web search. For Windows the README lists Ollama as the requirement for local AI, although its provider table also names OpenAI-compatible servers such as LM Studio.',
+          'Setup needs the internet too: Ollama and its models are downloaded once (about 5 GB for the default pair), and the Windows installer adds Microsoft’s WebView2 runtime if it is missing. According to the source code, the optional web search sends your query to DuckDuckGo’s Instant Answer API.',
         ],
       },
       privacy: {
@@ -168,6 +175,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**The README says that with Ollama as the provider the app makes no AI calls off your device, and the website says your documents are not training data.** Notebooks, sources, notes and chats live in one local SQLite database, and API keys are kept in the operating system credential store, not in that database. The code is open and PromptQuorum did not examine network traffic, so these statements are the maker\'s own.',
           'The license is MIT and the app is free. Known limits per the README: no OCR for scanned PDFs, and Excel formulas are not evaluated.',
+          'The maker’s website also states that no account is required.',
         ],
       },
       tradeOffs: {
@@ -209,6 +217,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'AI Notebook vs. Alternatives',
         content: [
           'These are the closest tools in the directory for chatting with your own documents.',
+          'AI Notebook’s README says it was inspired by Open Notebook, which is not listed in the directory.',
         ],
         columns: ['App', 'Platforms', 'Price and license', 'Role', 'Key difference'],
         rows: [
@@ -238,7 +247,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Platforms': 'Mac, Windows',
             'Price and license': 'Free, proprietary',
             'Role': 'On-device file search',
-            'Key difference': 'Searches your files in place, not a notebook of chosen sources',
+            'Key difference': 'No longer downloadable from official channels',
+          },
+          {
+            'App': '[SurfSense](/power-local-llm/surfsense-review)',
+            'Platforms': 'Windows, Apple Silicon Mac, Linux',
+            'Price and license': 'Free app, Apache 2.0; own web plugins paid',
+            'Role': 'Desktop research agent',
+            'Key difference': 'Also produces slides, reports and podcasts',
+          },
+          {
+            'App': '[Open Notebook](https://github.com/lfnovo/open-notebook)',
+            'Platforms': 'Self-hosted, usually with Docker',
+            'Price and license': 'Free, MIT',
+            'Role': 'Research notebook in the browser',
+            'Key difference': 'Podcast generation; more setup',
           },
         ],
         note: 'Platform, price, and feature details for third-party apps change frequently. Verify current specifics on each project\'s own page before deciding.',
@@ -260,7 +283,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Linux users.** No Linux build was found.',
           '**Anyone with scanned PDFs.** The README lists no OCR.',
           '**Teams that need vendor support.** It is a one-developer project.',
-          '**Anyone unwilling to run Ollama.** Without it, answers come from a cloud provider you configure.',
+          '**Anyone unwilling to run a local model server.** Without Ollama or another local OpenAI-compatible server, answers come from a remote provider you configure.',
         ],
       },
       faq: {
@@ -280,8 +303,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             a: 'In a single SQLite database in the app-data folder; on Mac that is Application Support/AINotebook, per the README.',
           },
           {
-            q: 'How does it differ from Google NotebookLM?',
-            a: 'The README presents it as a free, offline-capable desktop alternative that works with your own models, while NotebookLM is a hosted Google service. PromptQuorum did not compare features.',
+            q: 'How does it differ from Google NotebookLM (now Gemini Notebook)?',
+            a: 'Google renamed NotebookLM to Gemini Notebook on 16 July 2026; it remains a hosted Google service. AI Notebook’s README presents itself as a free, offline-capable desktop alternative that works with your own models. PromptQuorum did not compare features.',
+          },
+          {
+            q: 'Does AI Notebook create audio overviews or podcasts?',
+            a: 'Neither the README’s feature list nor the 0.15.0 release notes mention one. SurfSense and Open Notebook list podcast generation.',
+          },
+          {
+            q: 'Does a citation prove that an answer is correct?',
+            a: 'No. It shows which passage the app used; open it and check that it really supports the sentence. PromptQuorum did not test citation accuracy.',
           },
         ],
       },
@@ -300,6 +331,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[AI Notebook website](https://lukoplt.github.io/AI-notebook) — features, privacy statements and install steps.',
           '[GitHub repository](https://github.com/lukoplt/AI-notebook) — README, MIT license, providers and outbound calls.',
           '[GitHub Releases](https://github.com/lukoplt/AI-notebook/releases) — installers and the release date of version 0.15.0.',
+          '[Google: NotebookLM → Gemini Notebook](https://blog.google/innovation-and-ai/products/gemini-notebook/notebooklm-gemini-notebook/) — announcement of the new name, 16 July 2026.',
+          '[Open Notebook](https://github.com/lfnovo/open-notebook) — README and MIT license of the project that inspired AI Notebook.',
+          '[WebSearch.swift](https://github.com/lukoplt/AI-notebook/blob/main/Sources/AINotebookCore/Providers/WebSearch.swift) — the optional web search and the service it calls.',
         ],
       },
       relatedReading: {
@@ -308,7 +342,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[AnythingLLM Review](/power-local-llm/anythingllm-review) — document chat with a built-in vector store.',
           '[Khoj Review](/power-local-llm/khoj-ai-second-brain-review) — a self-hosted AI second brain over your own documents.',
-          '[Hyperlink (Nexa AI) Review](/power-local-llm/hyperlink-nexa-review) — on-device AI search across your files.',
+          '[Hyperlink (Nexa AI) Review](/power-local-llm/hyperlink-nexa-review) — on-device file search that is no longer downloadable.',
+          '[SurfSense Review](/power-local-llm/surfsense-review) — an open-source desktop research agent for your own files.',
           '[Ollama Review](/power-local-llm/ollama-review) — the local runtime AI Notebook uses for on-device AI.',
           '[LM Studio Review](/power-local-llm/lm-studio-review) — the desktop alternative for running local models.',
           '[The Complete Local LLM Software Directory](/directory) — a broader directory of local AI tools across platforms.',
@@ -320,17 +355,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-14',
-    dateModified: '2026-11-14',
-    next_refresh_due: '2027-05-14',
+    dateModified: '2026-12-18',
+    next_refresh_due: '2027-06-18',
     theme: 'Productivity & Knowledge Tools',
     heroImage: '/images/ai-notebook-review-hero-de.webp',
     title: 'AI Notebook Rezension: Kostenlose Open-Source-Alternative zu NotebookLM',
     seoTitle: 'AI Notebook Rezension: Open-Source-NotebookLM-Alternative',
     intro: 'AI Notebook ist ein kostenloses, MIT-lizenziertes Desktop-Notizbuch für Mac und Windows. Sie fügen eigene Dokumente hinzu, stellen Fragen und erhalten Antworten mit nummerierten Quellenangaben, die auf die Originalstellen verweisen. Diese Rezension fasst zusammen, was Website und GitHub-Repository sagen, welche Teile über Ollama auf Ihrem eigenen Rechner laufen können, wo Daten das Gerät verlassen können und wie das Programm im Vergleich zu anderen Dokumenten-Chat-Werkzeugen im Verzeichnis abschneidet.',
-    metaDescription: 'AI Notebook Rezension: kostenloses Notizbuch (MIT) für Mac und Windows, das Dokumente mit Quellen beantwortet und lokal über Ollama läuft. Ungetestet.',
-    twitterDescription: 'AI Notebook Rezension: Open-Source-Alternative zu NotebookLM für Mac und Windows mit KI-Option auf dem Gerät. Preis, Datenwege, Grenzen und Alternativen.',
+    metaDescription: 'AI Notebook Rezension: freie NotebookLM-Alternative für Mac und Windows mit Quellenangaben und lokaler KI über Ollama. Nicht selbst getestet.',
+    twitterDescription: 'AI Notebook Rezension: Open-Source-Alternative zu NotebookLM für Mac und Windows mit lokaler KI als Option. Preis, Datenwege, Grenzen und Alternativen.',
     audience: 'Mac- und Windows-Nutzer, die mit eigenen Dokumenten chatten möchten und darauf achten, wo der Text verarbeitet wird — behandelt Preis, Installation, lokale und Cloud-Anbieter, Datenschutz, Grenzen und Alternativen.',
-    readTime: '7 Min. Lesezeit',
+    readTime: '8 Min. Lesezeit',
     educationalLevel: 'Beginner',
     affiliateDisclosure: false,
     primaryTerm: 'AI Notebook review',
@@ -342,12 +377,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'offline dokumenten-chat app',
       'ollama dokumenten-chat mac windows',
       'private pdf-chat app',
+      'lokale ki notizbuch',
+      'notebook llm',
     ],
     current_hardware_mentioned: [
       'Mac',
       'Windows',
     ],
-    leadAnswerBlock: '**AI Notebook ist ein kostenloses, MIT-lizenziertes Notizbuch für Mac und Windows, das Fragen zu Ihren eigenen Dokumenten mit Quellenangaben beantwortet; mit Ollama als Anbieter bleiben die KI-Aufrufe laut README auf Ihrem Gerät.** Cloud-Anbieter sind eine Wahlmöglichkeit. Es ist ein frühes 0.x-Projekt eines einzelnen Entwicklers, und diese Rezension stützt sich auf Website und Repository des Herstellers, nicht auf eigene Tests.',
+    leadAnswerBlock: '**AI Notebook ist ein kostenloses, MIT-lizenziertes Notizbuch für Mac und Windows, das Fragen zu Ihren Dokumenten mit Quellenangaben beantwortet; mit Ollama verlassen laut README keine KI-Aufrufe Ihr Gerät.** Ein frühes Ein-Personen-Projekt, hier nicht selbst getestet.',
     quickAnswerTop: {
       de: {
         question: 'Bleiben meine Dokumente auf meinem Computer?',
@@ -359,7 +396,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Dazu kommen ein Notizeditor mit Versionsverlauf, Zusammenfassungen und Kernpunkt-Transformationen sowie optionale Websuche.',
           'Das README nennt zwei Lücken: keine OCR für gescannte PDFs, und Excel-Formeln werden nicht berechnet.',
         ],
-        updatedDate: '2026-11-14',
+        updatedDate: '2026-12-18',
       },
     },
     toc: [
@@ -386,7 +423,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'AI Notebook ist eine kostenlose Open-Source-Desktop-App, die laut README Fragen zu Ihren eigenen Dokumenten mit Quellenangaben beantwortet und mit Ollama vollständig offline laufen kann.',
+            text: 'AI Notebook ist eine kostenlose Open-Source-Desktop-App, die laut README Fragen zu Ihren eigenen Dokumenten mit Quellenangaben beantwortet und ihre KI-Modelle über Ollama auf Ihrem eigenen Rechner ausführen kann.',
           },
           {
             type: 'plain-terms',
@@ -445,6 +482,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Merkmal': 'Spracheingabe / -ausgabe', 'AI Notebook': 'Nicht angegeben' },
           { 'Merkmal': 'Dauerhaftes Gedächtnis', 'AI Notebook': 'Lokale Datenbank mit Notizbüchern, Quellen und Notizen' },
           { 'Merkmal': 'Werkzeugnutzung / Aktionen', 'AI Notebook': 'Nicht angegeben' },
+          { 'Merkmal': 'Sprache der Oberfläche', 'AI Notebook': 'Laut README Englisch und Tschechisch' },
         ],
         note: 'Die Merkmale folgen dem Vergleich der persönlichen Assistenten im Local LLM Software Directory. Eine fehlende Angabe auf der Website bedeutet unbekannt, nicht nicht unterstützt.',
       },
@@ -460,6 +498,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Chat.** Gestreamte Antworten mit anklickbaren [N]-Quellenangaben, aufbauend auf semantischer und Stichwortsuche.',
           '**Notizen und Transformationen.** Ein Notizeditor mit Versionsverlauf sowie Zusammenfassungs-, Kernpunkt- und Entitäten-Transformationen und eigene Prompts.',
           '**Export und Suche.** Export als Markdown, PDF, ZIP oder komplette Datenbank, globale Suche, Tags und optionale Websuche.',
+          '**Ordner-Chat und Kontextvorschau (0.15.0).** Ein Ordner wird einmal hinzugefügt und lässt sich neu einlesen; der Chat kann auf ausgewählte Ordner, Quellensets oder Dateien begrenzt werden, und eine Vorschau zeigt vor dem Senden, was das Modell erhält.',
+          '**Weitere Dateitypen (0.15.0).** Die Release-Hinweise ergänzen Outlook-E-Mails (.msg, .eml) und Dateien mit Makros (.xlsm, .docm, .pptm); Makros werden nie gelesen oder ausgeführt.',
+          '**Sprachen.** Die lokale Spracherkennung umfasst Tschechisch, Slowakisch, Englisch und Deutsch. Laut den Hinweisen zu 0.15.0 bleibt nomic-embed-text das Standard-Embedding-Modell, und der mehrsprachige Embedding-Benchmark wurde noch nicht durchgeführt; prüfen Sie die Trefferqualität daher in Ihrer Sprache.',
         ],
       },
       localVsCloud: {
@@ -467,7 +508,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Lokal oder Cloud: Wohin Ihr Text geht',
         content: [
           '**AI Notebook kann Chat und Embeddings auf Ihrem Gerät ausführen, unterstützt aber auch entfernte Anbieter, sodass das Datenschutzergebnis von Ihrer Wahl abhängt.** Lokale Nutzung läuft über Ollama oder einen anderen Server, der die OpenAI-API spricht; die Release-Hinweise nennen Voreinstellungen für LM Studio und vLLM. Ein Open-WebUI-Server in Ihrem Netzwerk funktioniert nur für den Chat.',
-          'Anthropic und OpenAI stehen für den Chat zur Verfügung, OpenAI auch für Embeddings; diese Aufrufe verlassen Ihr Gerät. Das README nennt die übrigen ausgehenden Aufrufe: per URL hinzugefügte Webseiten, eine optionale tägliche Update-Prüfung bei api.github.com und die optionale Websuche. Unter Windows ist Ollama für lokale KI erforderlich.',
+          'Anthropic und OpenAI stehen für den Chat zur Verfügung, OpenAI auch für Embeddings; diese Aufrufe verlassen Ihr Gerät. Das README nennt die übrigen ausgehenden Aufrufe: per URL hinzugefügte Webseiten, eine optionale tägliche Update-Prüfung bei api.github.com und die optionale Websuche. Für Windows nennt das README Ollama als Voraussetzung für lokale KI, obwohl seine Anbietertabelle auch OpenAI-kompatible Server wie LM Studio aufführt.',
+          'Auch die Einrichtung braucht Internet: Ollama und seine Modelle werden einmal heruntergeladen (etwa 5 GB für das Standardpaar), und das Windows-Installationsprogramm ergänzt bei Bedarf Microsofts WebView2-Laufzeit. Laut Quellcode sendet die optionale Websuche Ihre Anfrage an die Instant Answer API von DuckDuckGo.',
         ],
       },
       privacy: {
@@ -476,6 +518,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Laut README führt die App mit Ollama als Anbieter keine KI-Aufrufe außerhalb Ihres Geräts aus, und laut Website sind Ihre Dokumente keine Trainingsdaten.** Notizbücher, Quellen, Notizen und Chats liegen in einer lokalen SQLite-Datenbank, und API-Schlüssel werden im Zugangsdatenspeicher des Betriebssystems abgelegt, nicht in dieser Datenbank. Der Code ist offen, und PromptQuorum hat den Netzwerkverkehr nicht untersucht; diese Aussagen stammen daher vom Hersteller.',
           'Die Lizenz ist MIT, und die App ist kostenlos. Bekannte Grenzen laut README: keine OCR für gescannte PDFs, und Excel-Formeln werden nicht berechnet.',
+          'Laut Website des Herstellers ist außerdem kein Konto erforderlich.',
         ],
       },
       tradeOffs: {
@@ -517,6 +560,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'AI Notebook im Vergleich zu Alternativen',
         content: [
           'Das sind die ähnlichsten Werkzeuge im Verzeichnis, um mit eigenen Dokumenten zu chatten.',
+          'Laut README wurde AI Notebook von Open Notebook angeregt, das nicht im Verzeichnis steht.',
         ],
         columns: ['App', 'Plattformen', 'Preis und Lizenz', 'Rolle', 'Wichtigster Unterschied'],
         rows: [
@@ -546,7 +590,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Plattformen': 'Mac, Windows',
             'Preis und Lizenz': 'Kostenlos, proprietär',
             'Rolle': 'Dateisuche auf dem Gerät',
-            'Wichtigster Unterschied': 'Durchsucht Ihre Dateien direkt, kein Notizbuch ausgewählter Quellen',
+            'Wichtigster Unterschied': 'Nicht mehr über offizielle Kanäle herunterladbar',
+          },
+          {
+            'App': '[SurfSense](/de/power-local-llm/surfsense-review)',
+            'Plattformen': 'Windows, Mac mit Apple Silicon, Linux',
+            'Preis und Lizenz': 'Kostenlose App, Apache 2.0; eigene Web-Plugins kostenpflichtig',
+            'Rolle': 'Desktop-Rechercheagent',
+            'Wichtigster Unterschied': 'Erstellt auch Folien, Berichte und Podcasts',
+          },
+          {
+            'App': '[Open Notebook](https://github.com/lfnovo/open-notebook)',
+            'Plattformen': 'Selbst gehostet, meist mit Docker',
+            'Preis und Lizenz': 'Kostenlos, MIT',
+            'Rolle': 'Recherche-Notizbuch im Browser',
+            'Wichtigster Unterschied': 'Podcast-Erzeugung; mehr Einrichtung',
           },
         ],
         note: 'Angaben zu Plattformen, Preisen und Funktionen von Drittanbieter-Apps ändern sich häufig. Prüfen Sie die aktuellen Details auf der Seite des jeweiligen Projekts, bevor Sie sich entscheiden.',
@@ -568,7 +626,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Linux-Nutzer.** Ein Linux-Build wurde nicht gefunden.',
           '**Alle mit gescannten PDFs.** Das README nennt keine OCR.',
           '**Teams, die Herstellersupport brauchen.** Es ist das Projekt eines Einzelentwicklers.',
-          '**Wer Ollama nicht betreiben möchte.** Ohne Ollama stammen Antworten von einem Cloud-Anbieter, den Sie konfigurieren.',
+          '**Wer keinen lokalen Modellserver betreiben möchte.** Ohne Ollama oder einen anderen lokalen OpenAI-kompatiblen Server stammen Antworten von einem entfernten Anbieter, den Sie konfigurieren.',
         ],
       },
       faq: {
@@ -588,8 +646,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             a: 'In einer einzelnen SQLite-Datenbank im Datenordner der App; auf dem Mac ist das laut README Application Support/AINotebook.',
           },
           {
-            q: 'Wie unterscheidet es sich von Google NotebookLM?',
-            a: 'Das README stellt es als kostenlose, offlinefähige Desktop-Alternative vor, die mit Ihren eigenen Modellen arbeitet, während NotebookLM ein gehosteter Google-Dienst ist. PromptQuorum hat die Funktionen nicht verglichen.',
+            q: 'Wie unterscheidet es sich von Google NotebookLM (jetzt Gemini Notebook)?',
+            a: 'Seit dem 16. Juli 2026 heißt NotebookLM bei Google Gemini Notebook; es bleibt ein gehosteter Google-Dienst. Das README stellt AI Notebook als kostenlose, offlinefähige Desktop-Alternative vor, die mit Ihren eigenen Modellen arbeitet. PromptQuorum hat die Funktionen nicht verglichen.',
+          },
+          {
+            q: 'Erstellt AI Notebook Audio-Zusammenfassungen oder Podcasts?',
+            a: 'Weder die Funktionsliste im README noch die Release-Hinweise zu 0.15.0 nennen so etwas. SurfSense und Open Notebook führen die Podcast-Erzeugung auf.',
+          },
+          {
+            q: 'Beweist eine Quellenangabe, dass die Antwort stimmt?',
+            a: 'Nein. Sie zeigt, welche Textstelle die App genutzt hat; öffnen Sie sie und prüfen Sie, ob sie den Satz wirklich stützt. PromptQuorum hat die Genauigkeit der Quellenangaben nicht getestet.',
           },
         ],
       },
@@ -608,6 +674,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[AI-Notebook-Website](https://lukoplt.github.io/AI-notebook) — Funktionen, Datenschutzangaben und Installationsschritte.',
           '[GitHub-Repository](https://github.com/lukoplt/AI-notebook) — README, MIT-Lizenz, Anbieter und ausgehende Aufrufe.',
           '[GitHub Releases](https://github.com/lukoplt/AI-notebook/releases) — Installer und Veröffentlichungsdatum von Version 0.15.0.',
+          '[Google: NotebookLM → Gemini Notebook](https://blog.google/innovation-and-ai/products/gemini-notebook/notebooklm-gemini-notebook/) — Ankündigung des neuen Namens vom 16. Juli 2026.',
+          '[Open Notebook](https://github.com/lfnovo/open-notebook) — README und MIT-Lizenz des Projekts, das AI Notebook angeregt hat.',
+          '[WebSearch.swift](https://github.com/lukoplt/AI-notebook/blob/main/Sources/AINotebookCore/Providers/WebSearch.swift) — die optionale Websuche und der aufgerufene Dienst.',
         ],
       },
       relatedReading: {
@@ -616,7 +685,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[AnythingLLM Rezension](/de/power-local-llm/anythingllm-review) — Dokumenten-Chat mit eingebautem Vektorspeicher.',
           '[Khoj Rezension](/de/power-local-llm/khoj-ai-second-brain-review) — ein selbst gehostetes KI-Zweitgehirn über Ihre eigenen Dokumente.',
-          '[Hyperlink (Nexa AI) Rezension](/de/power-local-llm/hyperlink-nexa-review) — KI-Suche über Ihre Dateien auf dem Gerät.',
+          '[Hyperlink (Nexa AI) Rezension](/de/power-local-llm/hyperlink-nexa-review) — Dateisuche auf dem Gerät, die nicht mehr herunterladbar ist.',
+          '[SurfSense Rezension](/de/power-local-llm/surfsense-review) — ein quelloffener Desktop-Rechercheagent für eigene Dateien.',
           '[Ollama Rezension](/de/power-local-llm/ollama-review) — die lokale Laufzeit, die AI Notebook für KI auf dem Gerät nutzt.',
           '[LM Studio Rezension](/de/power-local-llm/lm-studio-review) — die Desktop-Alternative zum Betrieb lokaler Modelle.',
           '[Das vollständige Local LLM Software Directory](/de/directory) — ein breiteres Verzeichnis lokaler KI-Werkzeuge über Plattformen hinweg.',
@@ -628,17 +698,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-14',
-    dateModified: '2026-11-14',
-    next_refresh_due: '2027-05-14',
+    dateModified: '2026-12-18',
+    next_refresh_due: '2027-06-18',
     theme: 'Productivity & Knowledge Tools',
     heroImage: '/images/ai-notebook-review-hero-fr.webp',
     title: 'Test d’AI Notebook : alternative libre et gratuite à NotebookLM',
     seoTitle: 'Test d’AI Notebook : alternative libre à NotebookLM',
     intro: 'AI Notebook est un carnet de bureau gratuit, sous licence MIT, pour Mac et Windows. Vous y ajoutez vos propres documents, posez des questions et obtenez des réponses avec des citations numérotées qui renvoient aux passages d’origine. Ce test résume ce que disent le site et le dépôt GitHub de l’éditeur, quelles parties peuvent tourner sur votre propre ordinateur via Ollama, où les données peuvent quitter la machine et comment l’outil se compare aux autres outils de chat avec documents du répertoire.',
-    metaDescription: 'Test d’AI Notebook : carnet gratuit (MIT) pour Mac et Windows qui répond sur vos documents avec citations et peut tourner en local avec Ollama. Non testé.',
-    twitterDescription: 'Test d’AI Notebook : alternative libre à NotebookLM pour Mac et Windows avec option d’IA sur l’appareil. Prix, flux de données, limites et alternatives.',
+    metaDescription: 'Test d’AI Notebook : alternative libre à NotebookLM pour Mac et Windows, réponses avec citations et IA locale via Ollama. Non testé en pratique.',
+    twitterDescription: 'Test d’AI Notebook : alternative libre à NotebookLM pour Mac et Windows avec option d’IA locale. Prix, flux de données, limites et alternatives.',
     audience: 'Utilisateurs de Mac et Windows qui veulent discuter avec leurs propres documents et se soucient de l’endroit où le texte est traité — couvre prix, installation, fournisseurs locaux et cloud, confidentialité, limites et alternatives.',
-    readTime: '7 min de lecture',
+    readTime: '8 min de lecture',
     educationalLevel: 'Beginner',
     affiliateDisclosure: false,
     primaryTerm: 'AI Notebook review',
@@ -650,12 +720,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'chat avec documents hors ligne',
       'ollama chat documents mac windows',
       'chat pdf privé',
+      'notebook ia locale',
+      'notebook llm',
     ],
     current_hardware_mentioned: [
       'Mac',
       'Windows',
     ],
-    leadAnswerBlock: '**AI Notebook est un carnet gratuit, sous licence MIT, pour Mac et Windows qui répond à des questions sur vos propres documents avec des citations ; avec Ollama comme fournisseur, ses appels d’IA restent sur votre appareil, selon le README.** Les fournisseurs cloud sont un choix facultatif. C’est un projet 0.x précoce d’un seul développeur, et ce test repose sur le site et le dépôt de l’éditeur, pas sur des essais pratiques.',
+    leadAnswerBlock: '**AI Notebook est un carnet gratuit sous licence MIT pour Mac et Windows qui répond à vos questions sur vos documents avec des citations ; avec Ollama, selon le README, aucun appel d’IA ne quitte votre appareil.** Un projet précoce d’un seul développeur, non testé ici.',
     quickAnswerTop: {
       fr: {
         question: 'AI Notebook garde-t-il mes documents sur mon ordinateur ?',
@@ -667,7 +739,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'S’y ajoutent un éditeur de notes avec historique des versions, des transformations de résumé et de points clés, et une recherche web facultative.',
           'Le README signale deux lacunes : pas d’OCR pour les PDF numérisés, et les formules Excel ne sont pas évaluées.',
         ],
-        updatedDate: '2026-11-14',
+        updatedDate: '2026-12-18',
       },
     },
     toc: [
@@ -694,7 +766,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'AI Notebook est une application de bureau libre et gratuite qui, selon son README, répond à des questions sur vos propres documents avec des citations et peut tourner entièrement hors ligne avec Ollama.',
+            text: 'AI Notebook est une application de bureau libre et gratuite qui, selon son README, répond à des questions sur vos propres documents avec des citations et peut exécuter ses modèles d’IA sur votre ordinateur avec Ollama.',
           },
           {
             type: 'plain-terms',
@@ -753,6 +825,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Attribut': 'Entrée / sortie vocale', 'AI Notebook': 'Non indiqué' },
           { 'Attribut': 'Mémoire persistante', 'AI Notebook': 'Base de données locale de carnets, sources et notes' },
           { 'Attribut': 'Outils / actions', 'AI Notebook': 'Non indiqué' },
+          { 'Attribut': 'Langue de l’interface', 'AI Notebook': 'Anglais et tchèque, selon le README' },
         ],
         note: 'Les attributs suivent la comparaison des assistants personnels utilisée dans le Local LLM Software Directory. Une mention absente du site signifie inconnu, pas non pris en charge.',
       },
@@ -768,6 +841,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Chat.** Réponses diffusées en continu avec citations [N] cliquables, fondées sur une recherche sémantique et par mots-clés.',
           '**Notes et transformations.** Un éditeur de notes avec historique des versions, plus des transformations de résumé, de points clés et d’entités et des prompts personnalisés.',
           '**Export et recherche.** Export en Markdown, PDF, ZIP ou base de données complète, recherche globale, étiquettes et recherche web facultative.',
+          '**Chat par dossiers et aperçu du contexte (0.15.0).** Un dossier s’ajoute une fois et peut être réanalysé ; le chat peut se limiter à des dossiers, ensembles de sources ou fichiers choisis, et un aperçu montre avant l’envoi ce que le modèle recevra.',
+          '**Plus de types de fichiers (0.15.0).** Les notes de version ajoutent les e-mails Outlook .msg et .eml et les fichiers avec macros .xlsm, .docm et .pptm ; les macros ne sont jamais lues ni exécutées.',
+          '**Langues.** La détection locale couvre le tchèque, le slovaque, l’anglais et l’allemand. Les notes de la 0.15.0 conservent nomic-embed-text comme modèle d’embeddings par défaut et indiquent que le banc d’essai multilingue n’a pas encore été exécuté : vérifiez la recherche dans votre langue.',
         ],
       },
       localVsCloud: {
@@ -775,7 +851,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Local ou cloud : où va votre texte',
         content: [
           '**AI Notebook peut exécuter le chat et les embeddings sur votre appareil, mais il prend aussi en charge des fournisseurs distants ; le résultat pour la confidentialité dépend donc de votre choix.** L’usage local passe par Ollama ou un autre serveur parlant l’API OpenAI ; les notes de version citent des préréglages pour LM Studio et vLLM. Un serveur Open WebUI sur votre réseau ne fonctionne que pour le chat.',
-          'Anthropic et OpenAI sont disponibles pour le chat, et OpenAI aussi pour les embeddings ; ces appels quittent votre appareil. Le README liste les autres appels sortants : les pages web ajoutées par URL, une vérification de mise à jour facultative une fois par jour auprès d’api.github.com, et la recherche web facultative. Sous Windows, Ollama est requis pour l’IA locale.',
+          'Anthropic et OpenAI sont disponibles pour le chat, et OpenAI aussi pour les embeddings ; ces appels quittent votre appareil. Le README liste les autres appels sortants : les pages web ajoutées par URL, une vérification de mise à jour facultative une fois par jour auprès d’api.github.com, et la recherche web facultative. Pour Windows, le README cite Ollama comme prérequis de l’IA locale, bien que son tableau des fournisseurs mentionne aussi des serveurs compatibles OpenAI comme LM Studio.',
+          'L’installation demande aussi Internet : Ollama et ses modèles se téléchargent une fois (environ 5 Go pour le couple par défaut), et l’installateur Windows ajoute au besoin le composant WebView2 de Microsoft. D’après le code source, la recherche web facultative envoie votre requête à l’API Instant Answer de DuckDuckGo.',
         ],
       },
       privacy: {
@@ -784,6 +861,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Le README indique qu’avec Ollama comme fournisseur l’application n’effectue aucun appel d’IA hors de votre appareil, et le site précise que vos documents ne servent pas de données d’entraînement.** Carnets, sources, notes et conversations se trouvent dans une base SQLite locale, et les clés d’API sont conservées dans le coffre d’identifiants du système, pas dans cette base. Le code est ouvert et PromptQuorum n’a pas examiné le trafic réseau ; ces déclarations sont donc celles de l’éditeur.',
           'La licence est MIT et l’application est gratuite. Limites connues selon le README : pas d’OCR pour les PDF numérisés, et les formules Excel ne sont pas évaluées.',
+          'Le site de l’éditeur indique aussi qu’aucun compte n’est nécessaire.',
         ],
       },
       tradeOffs: {
@@ -825,6 +903,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'AI Notebook face aux alternatives',
         content: [
           'Voici les outils les plus proches du répertoire pour discuter avec vos propres documents.',
+          'Le README d’AI Notebook indique qu’il s’inspire d’Open Notebook, absent du répertoire.',
         ],
         columns: ['Application', 'Plateformes', 'Prix et licence', 'Rôle', 'Différence clé'],
         rows: [
@@ -833,7 +912,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Plateformes': 'Mac, Windows',
             'Prix et licence': 'Gratuit, MIT',
             'Rôle': 'Carnet avec citations',
-            'Différence clé': 'Carnets de sources ; local via Ollama ',
+            'Différence clé': 'Carnets de sources ; local via Ollama',
           },
           {
             'Application': '[AnythingLLM](/fr/power-local-llm/anythingllm-review)',
@@ -854,7 +933,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Plateformes': 'Mac, Windows',
             'Prix et licence': 'Gratuit, propriétaire',
             'Rôle': 'Recherche de fichiers sur l’appareil',
-            'Différence clé': 'Cherche dans vos fichiers sur place, pas un carnet de sources choisies',
+            'Différence clé': 'N’est plus téléchargeable par les canaux officiels',
+          },
+          {
+            'Application': '[SurfSense](/fr/power-local-llm/surfsense-review)',
+            'Plateformes': 'Windows, Mac Apple Silicon, Linux',
+            'Prix et licence': 'Application gratuite, Apache 2.0 ; ses plugins web sont payants',
+            'Rôle': 'Agent de recherche de bureau',
+            'Différence clé': 'Produit aussi diapositives, rapports et podcasts',
+          },
+          {
+            'Application': '[Open Notebook](https://github.com/lfnovo/open-notebook)',
+            'Plateformes': 'Auto-hébergé, généralement avec Docker',
+            'Prix et licence': 'Gratuit, MIT',
+            'Rôle': 'Carnet de recherche dans le navigateur',
+            'Différence clé': 'Génération de podcasts ; installation plus lourde',
           },
         ],
         note: 'Les détails de plateformes, de prix et de fonctionnalités des applications tierces changent souvent. Vérifiez les informations actuelles sur la page de chaque projet avant de décider.',
@@ -876,7 +969,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Utilisateurs de Linux.** Aucune version Linux n’a été trouvée.',
           '**Quiconque a des PDF numérisés.** Le README ne mentionne pas d’OCR.',
           '**Équipes qui ont besoin d’un support éditeur.** C’est le projet d’un seul développeur.',
-          '**Quiconque refuse de faire tourner Ollama.** Sans lui, les réponses viennent d’un fournisseur cloud que vous configurez.',
+          '**Ceux qui ne veulent pas faire tourner un serveur de modèles local.** Sans Ollama ni autre serveur local compatible OpenAI, les réponses viennent d’un fournisseur distant que vous configurez.',
         ],
       },
       faq: {
@@ -896,8 +989,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             a: 'Dans une seule base SQLite du dossier de données de l’application ; sur Mac, il s’agit d’Application Support/AINotebook, selon le README.',
           },
           {
-            q: 'En quoi diffère-t-il de Google NotebookLM ?',
-            a: 'Le README le présente comme une alternative de bureau gratuite, utilisable hors ligne et avec vos propres modèles, alors que NotebookLM est un service hébergé par Google. PromptQuorum n’a pas comparé les fonctionnalités.',
+            q: 'En quoi diffère-t-il de Google NotebookLM (devenu Gemini Notebook) ?',
+            a: 'Google a renommé NotebookLM en Gemini Notebook le 16 juillet 2026 ; cela reste un service hébergé par Google. Le README présente AI Notebook comme une alternative de bureau gratuite, utilisable hors ligne avec vos propres modèles. PromptQuorum n’a pas comparé les fonctions.',
+          },
+          {
+            q: 'AI Notebook crée-t-il des résumés audio ou des podcasts ?',
+            a: 'Ni la liste des fonctions du README ni les notes de la version 0.15.0 n’en mentionnent. SurfSense et Open Notebook annoncent la génération de podcasts.',
+          },
+          {
+            q: 'Une citation prouve-t-elle qu’une réponse est juste ?',
+            a: 'Non. Elle montre le passage utilisé par l’application ; ouvrez-le et vérifiez qu’il soutient bien la phrase. PromptQuorum n’a pas testé l’exactitude des citations.',
           },
         ],
       },
@@ -916,6 +1017,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Site d’AI Notebook](https://lukoplt.github.io/AI-notebook) — fonctionnalités, déclarations de confidentialité et étapes d’installation.',
           '[Dépôt GitHub](https://github.com/lukoplt/AI-notebook) — README, licence MIT, fournisseurs et appels sortants.',
           '[GitHub Releases](https://github.com/lukoplt/AI-notebook/releases) — installateurs et date de sortie de la version 0.15.0.',
+          '[Google: NotebookLM → Gemini Notebook](https://blog.google/innovation-and-ai/products/gemini-notebook/notebooklm-gemini-notebook/) — annonce du nouveau nom, 16 juillet 2026.',
+          '[Open Notebook](https://github.com/lfnovo/open-notebook) — README et licence MIT du projet qui a inspiré AI Notebook.',
+          '[WebSearch.swift](https://github.com/lukoplt/AI-notebook/blob/main/Sources/AINotebookCore/Providers/WebSearch.swift) — la recherche web facultative et le service appelé.',
         ],
       },
       relatedReading: {
@@ -924,7 +1028,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Test d’AnythingLLM](/fr/power-local-llm/anythingllm-review) — chat avec documents et base vectorielle intégrée.',
           '[Test de Khoj](/fr/power-local-llm/khoj-ai-second-brain-review) — un second cerveau IA auto-hébergé sur vos propres documents.',
-          '[Test de Hyperlink (Nexa AI)](/fr/power-local-llm/hyperlink-nexa-review) — recherche IA sur vos fichiers, sur l’appareil.',
+          '[Test de Hyperlink (Nexa AI)](/fr/power-local-llm/hyperlink-nexa-review) — recherche de fichiers sur l’appareil, qui n’est plus téléchargeable.',
+          '[Test de SurfSense](/fr/power-local-llm/surfsense-review) — un agent de recherche libre pour vos propres fichiers.',
           '[Test d’Ollama](/fr/power-local-llm/ollama-review) — l’environnement local qu’AI Notebook utilise pour l’IA sur l’appareil.',
           '[Test de LM Studio](/fr/power-local-llm/lm-studio-review) — l’alternative de bureau pour faire tourner des modèles locaux.',
           '[Le répertoire complet des logiciels de LLM locaux](/fr/directory) — un répertoire plus large d’outils d’IA locale, toutes plateformes confondues.',
@@ -936,17 +1041,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-14',
-    dateModified: '2026-11-14',
-    next_refresh_due: '2027-05-14',
+    dateModified: '2026-12-18',
+    next_refresh_due: '2027-06-18',
     theme: 'Productivity & Knowledge Tools',
     heroImage: '/images/ai-notebook-review-hero-es.webp',
     title: 'Reseña de AI Notebook: alternativa gratuita y de código abierto a NotebookLM',
     seoTitle: 'Reseña de AI Notebook: alternativa abierta a NotebookLM',
     intro: 'AI Notebook es un cuaderno de escritorio gratuito, con licencia MIT, para Mac y Windows. Añades tus propios documentos, haces preguntas y recibes respuestas con citas numeradas que remiten a los pasajes de origen. Esta reseña resume lo que dicen el sitio web y el repositorio de GitHub del autor, qué partes pueden ejecutarse en tu propio equipo con Ollama, dónde pueden salir los datos de la máquina y cómo se compara con otras herramientas de chat con documentos del directorio.',
-    metaDescription: 'Reseña de AI Notebook: cuaderno gratuito (MIT) para Mac y Windows que responde sobre tus documentos con citas y funciona en local con Ollama. Sin probar.',
-    twitterDescription: 'Reseña de AI Notebook: alternativa abierta a NotebookLM para Mac y Windows con opción de IA en el dispositivo. Precio, flujos de datos, límites y alternativas.',
+    metaDescription: 'Reseña de AI Notebook: alternativa abierta a NotebookLM para Mac y Windows con respuestas citadas e IA local mediante Ollama. Sin probar en práctica.',
+    twitterDescription: 'Reseña de AI Notebook: alternativa abierta a NotebookLM para Mac y Windows con opción de IA local. Precio, flujos de datos, límites y alternativas.',
     audience: 'Usuarios de Mac y Windows que quieren charlar con sus propios documentos y les importa dónde se procesa el texto — cubre precio, instalación, proveedores locales y en la nube, privacidad, límites y alternativas.',
-    readTime: '7 min de lectura',
+    readTime: '8 min de lectura',
     educationalLevel: 'Beginner',
     affiliateDisclosure: false,
     primaryTerm: 'AI Notebook review',
@@ -958,12 +1063,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'chat con documentos sin conexión',
       'ollama chat documentos mac windows',
       'chat de pdf privado',
+      'notebook ia local',
+      'notebook llm',
     ],
     current_hardware_mentioned: [
       'Mac',
       'Windows',
     ],
-    leadAnswerBlock: '**AI Notebook es un cuaderno gratuito, con licencia MIT, para Mac y Windows que responde preguntas sobre tus propios documentos con citas; con Ollama como proveedor, sus llamadas de IA se quedan en tu dispositivo, según el README.** Los proveedores en la nube son una opción. Es un proyecto 0.x temprano de un solo desarrollador, y esta reseña se basa en el sitio web y el repositorio del autor, no en pruebas prácticas.',
+    leadAnswerBlock: '**AI Notebook es un cuaderno gratuito con licencia MIT para Mac y Windows que responde preguntas sobre tus documentos con citas; con Ollama, según el README, ninguna llamada de IA sale de tu dispositivo.** Es un proyecto temprano de una persona, sin probar aquí.',
     quickAnswerTop: {
       es: {
         question: '¿AI Notebook mantiene mis documentos en mi ordenador?',
@@ -975,7 +1082,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Incluye un editor de notas con historial de versiones, transformaciones de resumen y puntos clave, y búsqueda web opcional.',
           'El README señala dos carencias: no hay OCR para PDF escaneados y las fórmulas de Excel no se evalúan.',
         ],
-        updatedDate: '2026-11-14',
+        updatedDate: '2026-12-18',
       },
     },
     toc: [
@@ -1002,7 +1109,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'AI Notebook es una app de escritorio gratuita y de código abierto que, según su README, responde preguntas sobre tus propios documentos con citas y puede funcionar totalmente sin conexión con Ollama.',
+            text: 'AI Notebook es una app de escritorio gratuita y de código abierto que, según su README, responde preguntas sobre tus propios documentos con citas y puede ejecutar sus modelos de IA en tu propio equipo con Ollama.',
           },
           {
             type: 'plain-terms',
@@ -1061,6 +1168,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Atributo': 'Entrada / salida de voz', 'AI Notebook': 'No indicado' },
           { 'Atributo': 'Memoria persistente', 'AI Notebook': 'Base de datos local de cuadernos, fuentes y notas' },
           { 'Atributo': 'Uso de herramientas / acciones', 'AI Notebook': 'No indicado' },
+          { 'Atributo': 'Idioma de la interfaz', 'AI Notebook': 'Inglés y checo, según el README' },
         ],
         note: 'Los atributos siguen la comparativa de asistentes personales del Local LLM Software Directory. Que falte una indicación en el sitio significa desconocido, no no compatible.',
       },
@@ -1076,6 +1184,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Chat.** Respuestas en streaming con citas [N] en las que se puede hacer clic, basadas en búsqueda semántica y por palabras clave.',
           '**Notas y transformaciones.** Un editor de notas con historial de versiones, además de transformaciones de resumen, puntos clave y entidades y prompts personalizados.',
           '**Exportación y búsqueda.** Exportación a Markdown, PDF, ZIP o base de datos completa, búsqueda global, etiquetas y búsqueda web opcional.',
+          '**Chat por carpetas y vista previa del contexto (0.15.0).** Una carpeta se añade una vez y se puede volver a analizar; el chat puede limitarse a carpetas, conjuntos de fuentes o archivos elegidos, y una vista previa muestra antes de enviar lo que recibirá el modelo.',
+          '**Más tipos de archivo (0.15.0).** Las notas de versión añaden correos de Outlook .msg y .eml y archivos con macros .xlsm, .docm y .pptm; las macros nunca se leen ni se ejecutan.',
+          '**Idiomas.** La detección local cubre checo, eslovaco, inglés y alemán. Las notas de la 0.15.0 mantienen nomic-embed-text como modelo de embeddings por defecto y dicen que la evaluación multilingüe aún no se ha ejecutado, así que comprueba la recuperación en tu idioma.',
         ],
       },
       localVsCloud: {
@@ -1083,7 +1194,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Local o nube: adónde va tu texto',
         content: [
           '**AI Notebook puede ejecutar el chat y los embeddings en tu dispositivo, pero también admite proveedores remotos, así que el resultado de privacidad depende de tu elección.** El uso local pasa por Ollama u otro servidor que hable la API de OpenAI; las notas de versión citan preajustes para LM Studio y vLLM. Un servidor Open WebUI en tu red solo sirve para el chat.',
-          'Anthropic y OpenAI están disponibles para el chat, y OpenAI también para los embeddings; esas llamadas salen de tu dispositivo. El README enumera las demás llamadas salientes: páginas web que añades por URL, una comprobación de actualizaciones opcional una vez al día en api.github.com y la búsqueda web opcional. En Windows, Ollama es necesario para la IA local.',
+          'Anthropic y OpenAI están disponibles para el chat, y OpenAI también para los embeddings; esas llamadas salen de tu dispositivo. El README enumera las demás llamadas salientes: páginas web que añades por URL, una comprobación de actualizaciones opcional una vez al día en api.github.com y la búsqueda web opcional. Para Windows, el README cita Ollama como requisito de la IA local, aunque su tabla de proveedores también nombra servidores compatibles con OpenAI como LM Studio.',
+          'La instalación también necesita internet: Ollama y sus modelos se descargan una vez (unos 5 GB el par por defecto) y el instalador de Windows añade el componente WebView2 de Microsoft si falta. Según el código fuente, la búsqueda web opcional envía tu consulta a la API Instant Answer de DuckDuckGo.',
         ],
       },
       privacy: {
@@ -1092,6 +1204,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**El README dice que con Ollama como proveedor la app no realiza llamadas de IA fuera de tu dispositivo, y el sitio web afirma que tus documentos no son datos de entrenamiento.** Cuadernos, fuentes, notas y chats viven en una base de datos SQLite local, y las claves de API se guardan en el almacén de credenciales del sistema operativo, no en esa base. El código es abierto y PromptQuorum no examinó el tráfico de red, así que estas afirmaciones son del autor.',
           'La licencia es MIT y la app es gratuita. Límites conocidos según el README: no hay OCR para PDF escaneados y las fórmulas de Excel no se evalúan.',
+          'El sitio web del autor indica además que no se necesita cuenta.',
         ],
       },
       tradeOffs: {
@@ -1133,6 +1246,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'AI Notebook frente a alternativas',
         content: [
           'Estas son las herramientas más cercanas del directorio para charlar con tus propios documentos.',
+          'El README de AI Notebook dice que se inspiró en Open Notebook, que no figura en el directorio.',
         ],
         columns: ['App', 'Plataformas', 'Precio y licencia', 'Papel', 'Diferencia clave'],
         rows: [
@@ -1162,7 +1276,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Plataformas': 'Mac, Windows',
             'Precio y licencia': 'Gratis, propietario',
             'Papel': 'Búsqueda de archivos en el dispositivo',
-            'Diferencia clave': 'Busca en tus archivos tal cual, no es un cuaderno de fuentes elegidas',
+            'Diferencia clave': 'Ya no se puede descargar por canales oficiales',
+          },
+          {
+            'App': '[SurfSense](/es/power-local-llm/surfsense-review)',
+            'Plataformas': 'Windows, Mac con Apple Silicon, Linux',
+            'Precio y licencia': 'App gratuita, Apache 2.0; sus plugins web son de pago',
+            'Papel': 'Agente de investigación de escritorio',
+            'Diferencia clave': 'También crea diapositivas, informes y pódcast',
+          },
+          {
+            'App': '[Open Notebook](https://github.com/lfnovo/open-notebook)',
+            'Plataformas': 'Autoalojado, normalmente con Docker',
+            'Precio y licencia': 'Gratis, MIT',
+            'Papel': 'Cuaderno de investigación en el navegador',
+            'Diferencia clave': 'Genera pódcast; más configuración',
           },
         ],
         note: 'Los datos de plataformas, precios y funciones de las apps de terceros cambian con frecuencia. Comprueba los detalles actuales en la página de cada proyecto antes de decidir.',
@@ -1184,7 +1312,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Usuarios de Linux.** No se encontró versión para Linux.',
           '**Quien tenga PDF escaneados.** El README no menciona OCR.',
           '**Equipos que necesitan soporte del fabricante.** Es el proyecto de un solo desarrollador.',
-          '**Quien no quiera ejecutar Ollama.** Sin él, las respuestas vienen de un proveedor en la nube que tú configuras.',
+          '**Quien no quiera ejecutar un servidor de modelos local.** Sin Ollama u otro servidor local compatible con OpenAI, las respuestas vienen de un proveedor remoto que tú configuras.',
         ],
       },
       faq: {
@@ -1204,8 +1332,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             a: 'En una sola base de datos SQLite dentro de la carpeta de datos de la app; en Mac es Application Support/AINotebook, según el README.',
           },
           {
-            q: '¿En qué se diferencia de Google NotebookLM?',
-            a: 'El README lo presenta como una alternativa de escritorio gratuita, apta para uso sin conexión y con tus propios modelos, mientras que NotebookLM es un servicio alojado de Google. PromptQuorum no comparó las funciones.',
+            q: '¿En qué se diferencia de Google NotebookLM (ahora Gemini Notebook)?',
+            a: 'Google cambió el nombre de NotebookLM a Gemini Notebook el 16 de julio de 2026; sigue siendo un servicio alojado por Google. El README presenta AI Notebook como una alternativa de escritorio gratuita que puede funcionar sin conexión con tus propios modelos. PromptQuorum no comparó las funciones.',
+          },
+          {
+            q: '¿AI Notebook crea resúmenes de audio o pódcast?',
+            a: 'Ni la lista de funciones del README ni las notas de la versión 0.15.0 lo mencionan. SurfSense y Open Notebook anuncian la generación de pódcast.',
+          },
+          {
+            q: '¿Una cita demuestra que la respuesta es correcta?',
+            a: 'No. Muestra qué pasaje usó la app; ábrelo y comprueba que de verdad respalda la frase. PromptQuorum no probó la precisión de las citas.',
           },
         ],
       },
@@ -1224,6 +1360,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Sitio web de AI Notebook](https://lukoplt.github.io/AI-notebook) — funciones, declaraciones de privacidad y pasos de instalación.',
           '[Repositorio de GitHub](https://github.com/lukoplt/AI-notebook) — README, licencia MIT, proveedores y llamadas salientes.',
           '[GitHub Releases](https://github.com/lukoplt/AI-notebook/releases) — instaladores y fecha de publicación de la versión 0.15.0.',
+          '[Google: NotebookLM → Gemini Notebook](https://blog.google/innovation-and-ai/products/gemini-notebook/notebooklm-gemini-notebook/) — anuncio del nuevo nombre, 16 de julio de 2026.',
+          '[Open Notebook](https://github.com/lfnovo/open-notebook) — README y licencia MIT del proyecto que inspiró AI Notebook.',
+          '[WebSearch.swift](https://github.com/lukoplt/AI-notebook/blob/main/Sources/AINotebookCore/Providers/WebSearch.swift) — la búsqueda web opcional y el servicio al que llama.',
         ],
       },
       relatedReading: {
@@ -1232,7 +1371,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Reseña de AnythingLLM](/es/power-local-llm/anythingllm-review) — chat con documentos y almacén vectorial integrado.',
           '[Reseña de Khoj](/es/power-local-llm/khoj-ai-second-brain-review) — un segundo cerebro con IA autoalojado sobre tus propios documentos.',
-          '[Reseña de Hyperlink (Nexa AI)](/es/power-local-llm/hyperlink-nexa-review) — búsqueda con IA en tus archivos, en el dispositivo.',
+          '[Reseña de Hyperlink (Nexa AI)](/es/power-local-llm/hyperlink-nexa-review) — búsqueda de archivos en el dispositivo que ya no se puede descargar.',
+          '[Reseña de SurfSense](/es/power-local-llm/surfsense-review) — un agente de investigación de código abierto para tus propios archivos.',
           '[Reseña de Ollama](/es/power-local-llm/ollama-review) — el entorno local que AI Notebook usa para la IA en el dispositivo.',
           '[Reseña de LM Studio](/es/power-local-llm/lm-studio-review) — la alternativa de escritorio para ejecutar modelos locales.',
           '[El directorio completo de software de LLM locales](/es/directory) — un directorio más amplio de herramientas de IA local para todas las plataformas.',
@@ -1244,17 +1384,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-14',
-    dateModified: '2026-11-14',
-    next_refresh_due: '2027-05-14',
+    dateModified: '2026-12-18',
+    next_refresh_due: '2027-06-18',
     theme: 'Productivity & Knowledge Tools',
     heroImage: '/images/ai-notebook-review-hero-pt.webp',
     title: 'Análise do AI Notebook: alternativa gratuita e de código aberto ao NotebookLM',
     seoTitle: 'Análise do AI Notebook: alternativa aberta ao NotebookLM',
     intro: 'O AI Notebook é um caderno de desktop gratuito, com licença MIT, para Mac e Windows. Você adiciona seus próprios documentos, faz perguntas e recebe respostas com citações numeradas que apontam para os trechos de origem. Esta análise resume o que dizem o site e o repositório do GitHub do autor, quais partes podem rodar no seu próprio computador com o Ollama, onde os dados podem sair da máquina e como ele se compara a outras ferramentas de chat com documentos do diretório.',
-    metaDescription: 'Análise do AI Notebook: caderno gratuito (MIT) para Mac e Windows que responde sobre seus documentos com citações e roda local com Ollama. Não testado.',
-    twitterDescription: 'Análise do AI Notebook: alternativa aberta ao NotebookLM para Mac e Windows com opção de IA no dispositivo. Preço, fluxos de dados, limites e alternativas.',
+    metaDescription: 'Análise do AI Notebook: alternativa aberta ao NotebookLM para Mac e Windows, com respostas citadas e IA local via Ollama. Não testado na prática.',
+    twitterDescription: 'Análise do AI Notebook: alternativa aberta ao NotebookLM para Mac e Windows com opção de IA local. Preço, fluxos de dados, limites e alternativas.',
     audience: 'Usuários de Mac e Windows que querem conversar com os próprios documentos e se importam com onde o texto é processado — cobre preço, instalação, provedores locais e na nuvem, privacidade, limites e alternativas.',
-    readTime: '7 min de leitura',
+    readTime: '8 min de leitura',
     educationalLevel: 'Beginner',
     affiliateDisclosure: false,
     primaryTerm: 'AI Notebook review',
@@ -1266,12 +1406,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'chat com documentos offline',
       'ollama chat documentos mac windows',
       'chat de pdf privado',
+      'notebook ia local',
+      'notebook llm',
     ],
     current_hardware_mentioned: [
       'Mac',
       'Windows',
     ],
-    leadAnswerBlock: '**O AI Notebook é um caderno gratuito, com licença MIT, para Mac e Windows que responde a perguntas sobre os seus próprios documentos com citações; com o Ollama como provedor, as chamadas de IA ficam no seu dispositivo, segundo o README.** Provedores na nuvem são uma opção. É um projeto 0.x inicial de um único desenvolvedor, e esta análise se baseia no site e no repositório do autor, não em testes práticos.',
+    leadAnswerBlock: '**O AI Notebook é um caderno gratuito com licença MIT para Mac e Windows que responde a perguntas sobre seus documentos com citações; com o Ollama, segundo o README, nenhuma chamada de IA sai do seu dispositivo.** É um projeto inicial de uma pessoa, não testado aqui.',
     quickAnswerTop: {
       pt: {
         question: 'O AI Notebook mantém meus documentos no meu computador?',
@@ -1283,7 +1425,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Há ainda um editor de notas com histórico de versões, transformações de resumo e pontos principais e busca na web opcional.',
           'O README cita duas lacunas: não há OCR para PDFs digitalizados e as fórmulas do Excel não são avaliadas.',
         ],
-        updatedDate: '2026-11-14',
+        updatedDate: '2026-12-18',
       },
     },
     toc: [
@@ -1310,7 +1452,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'O AI Notebook é um app de desktop gratuito e de código aberto que, segundo o README, responde a perguntas sobre os seus próprios documentos com citações e pode rodar totalmente offline com o Ollama.',
+            text: 'O AI Notebook é um app de desktop gratuito e de código aberto que, segundo o README, responde a perguntas sobre os seus próprios documentos com citações e pode rodar os modelos de IA no seu próprio computador com o Ollama.',
           },
           {
             type: 'plain-terms',
@@ -1369,6 +1511,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Atributo': 'Entrada / saída de voz', 'AI Notebook': 'Não informado' },
           { 'Atributo': 'Memória persistente', 'AI Notebook': 'Banco de dados local de cadernos, fontes e notas' },
           { 'Atributo': 'Uso de ferramentas / ações', 'AI Notebook': 'Não informado' },
+          { 'Atributo': 'Idioma da interface', 'AI Notebook': 'Inglês e tcheco, segundo o README' },
         ],
         note: 'Os atributos seguem a comparação de assistentes pessoais usada no Local LLM Software Directory. Uma informação ausente no site significa desconhecido, não não suportado.',
       },
@@ -1384,6 +1527,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Chat.** Respostas em streaming com citações [N] clicáveis, baseadas em busca semântica e por palavras-chave.',
           '**Notas e transformações.** Um editor de notas com histórico de versões, além de transformações de resumo, pontos principais e entidades e prompts personalizados.',
           '**Exportação e busca.** Exportação em Markdown, PDF, ZIP ou banco de dados completo, busca global, etiquetas e busca na web opcional.',
+          '**Chat por pastas e prévia do contexto (0.15.0).** Uma pasta é adicionada uma vez e pode ser verificada de novo; o chat pode se limitar a pastas, conjuntos de fontes ou arquivos escolhidos, e uma prévia mostra antes do envio o que o modelo vai receber.',
+          '**Mais tipos de arquivo (0.15.0).** As notas de versão acrescentam e-mails do Outlook .msg e .eml e arquivos com macros .xlsm, .docm e .pptm; as macros nunca são lidas nem executadas.',
+          '**Idiomas.** A detecção local cobre tcheco, eslovaco, inglês e alemão. As notas da 0.15.0 mantêm o nomic-embed-text como modelo de embeddings padrão e dizem que o benchmark multilíngue ainda não foi executado; teste a busca no seu idioma.',
         ],
       },
       localVsCloud: {
@@ -1391,7 +1537,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Local ou nuvem: para onde vai o seu texto',
         content: [
           '**O AI Notebook pode executar o chat e os embeddings no seu dispositivo, mas também aceita provedores remotos, então o resultado de privacidade depende da sua escolha.** O uso local passa pelo Ollama ou por outro servidor que fale a API da OpenAI; as notas de versão citam predefinições para LM Studio e vLLM. Um servidor Open WebUI na sua rede serve apenas para o chat.',
-          'A Anthropic e a OpenAI estão disponíveis para o chat, e a OpenAI também para embeddings; essas chamadas saem do seu dispositivo. O README lista as demais chamadas de saída: páginas da web adicionadas por URL, uma verificação de atualização opcional uma vez por dia em api.github.com e a busca na web opcional. No Windows, o Ollama é necessário para a IA local.',
+          'A Anthropic e a OpenAI estão disponíveis para o chat, e a OpenAI também para embeddings; essas chamadas saem do seu dispositivo. O README lista as demais chamadas de saída: páginas da web adicionadas por URL, uma verificação de atualização opcional uma vez por dia em api.github.com e a busca na web opcional. Para o Windows, o README cita o Ollama como requisito da IA local, embora a tabela de provedores também mencione servidores compatíveis com a OpenAI, como o LM Studio.',
+          'A instalação também precisa de internet: o Ollama e os modelos são baixados uma vez (cerca de 5 GB o par padrão), e o instalador do Windows adiciona o componente WebView2 da Microsoft se ele faltar. Segundo o código-fonte, a busca na web opcional envia sua consulta à API Instant Answer do DuckDuckGo.',
         ],
       },
       privacy: {
@@ -1400,6 +1547,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**O README diz que, com o Ollama como provedor, o app não faz chamadas de IA fora do seu dispositivo, e o site afirma que seus documentos não são dados de treinamento.** Cadernos, fontes, notas e chats ficam em um banco de dados SQLite local, e as chaves de API são guardadas no cofre de credenciais do sistema operacional, não nesse banco. O código é aberto e a PromptQuorum não examinou o tráfego de rede, então essas afirmações são do autor.',
           'A licença é MIT e o app é gratuito. Limites conhecidos segundo o README: não há OCR para PDFs digitalizados e as fórmulas do Excel não são avaliadas.',
+          'O site do autor também informa que não é preciso ter conta.',
         ],
       },
       tradeOffs: {
@@ -1441,6 +1589,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'AI Notebook e alternativas',
         content: [
           'Estas são as ferramentas mais próximas do diretório para conversar com os próprios documentos.',
+          'O README do AI Notebook diz que ele foi inspirado no Open Notebook, que não está no diretório.',
         ],
         columns: ['App', 'Plataformas', 'Preço e licença', 'Função', 'Diferença principal'],
         rows: [
@@ -1470,7 +1619,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Plataformas': 'Mac, Windows',
             'Preço e licença': 'Grátis, proprietário',
             'Função': 'Busca de arquivos no dispositivo',
-            'Diferença principal': 'Pesquisa seus arquivos no lugar, não é um caderno de fontes escolhidas',
+            'Diferença principal': 'Não pode mais ser baixado pelos canais oficiais',
+          },
+          {
+            'App': '[SurfSense](/pt/power-local-llm/surfsense-review)',
+            'Plataformas': 'Windows, Mac com Apple Silicon, Linux',
+            'Preço e licença': 'App gratuito, Apache 2.0; plugins web próprios são pagos',
+            'Função': 'Agente de pesquisa de desktop',
+            'Diferença principal': 'Também cria slides, relatórios e podcasts',
+          },
+          {
+            'App': '[Open Notebook](https://github.com/lfnovo/open-notebook)',
+            'Plataformas': 'Auto-hospedado, em geral com Docker',
+            'Preço e licença': 'Gratuito, MIT',
+            'Função': 'Caderno de pesquisa no navegador',
+            'Diferença principal': 'Gera podcasts; mais configuração',
           },
         ],
         note: 'Detalhes de plataformas, preços e recursos de apps de terceiros mudam com frequência. Confira as informações atuais na página de cada projeto antes de decidir.',
@@ -1492,7 +1655,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Usuários de Linux.** Nenhum build para Linux foi encontrado.',
           '**Quem tem PDFs digitalizados.** O README não cita OCR.',
           '**Equipes que precisam de suporte do fabricante.** É o projeto de um único desenvolvedor.',
-          '**Quem não quer executar o Ollama.** Sem ele, as respostas vêm de um provedor na nuvem que você configura.',
+          '**Quem não quer rodar um servidor de modelos local.** Sem o Ollama ou outro servidor local compatível com a OpenAI, as respostas vêm de um provedor remoto que você configura.',
         ],
       },
       faq: {
@@ -1512,8 +1675,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             a: 'Em um único banco de dados SQLite na pasta de dados do app; no Mac, é Application Support/AINotebook, segundo o README.',
           },
           {
-            q: 'Como ele difere do Google NotebookLM?',
-            a: 'O README o apresenta como uma alternativa de desktop gratuita, capaz de funcionar offline e com seus próprios modelos, enquanto o NotebookLM é um serviço hospedado do Google. A PromptQuorum não comparou os recursos.',
+            q: 'Como ele difere do Google NotebookLM (agora Gemini Notebook)?',
+            a: 'O Google renomeou o NotebookLM para Gemini Notebook em 16 de julho de 2026; continua sendo um serviço hospedado pelo Google. O README apresenta o AI Notebook como uma alternativa de desktop gratuita, capaz de funcionar offline com os seus próprios modelos. A PromptQuorum não comparou os recursos.',
+          },
+          {
+            q: 'O AI Notebook cria resumos em áudio ou podcasts?',
+            a: 'Nem a lista de recursos do README nem as notas da versão 0.15.0 mencionam isso. SurfSense e Open Notebook anunciam geração de podcasts.',
+          },
+          {
+            q: 'Uma citação prova que a resposta está certa?',
+            a: 'Não. Ela mostra qual trecho o app usou; abra-o e confira se ele realmente sustenta a frase. A PromptQuorum não testou a precisão das citações.',
           },
         ],
       },
@@ -1532,6 +1703,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Site do AI Notebook](https://lukoplt.github.io/AI-notebook) — recursos, declarações de privacidade e passos de instalação.',
           '[Repositório do GitHub](https://github.com/lukoplt/AI-notebook) — README, licença MIT, provedores e chamadas de saída.',
           '[GitHub Releases](https://github.com/lukoplt/AI-notebook/releases) — instaladores e data de lançamento da versão 0.15.0.',
+          '[Google: NotebookLM → Gemini Notebook](https://blog.google/innovation-and-ai/products/gemini-notebook/notebooklm-gemini-notebook/) — anúncio do novo nome, 16 de julho de 2026.',
+          '[Open Notebook](https://github.com/lfnovo/open-notebook) — README e licença MIT do projeto que inspirou o AI Notebook.',
+          '[WebSearch.swift](https://github.com/lukoplt/AI-notebook/blob/main/Sources/AINotebookCore/Providers/WebSearch.swift) — a busca na web opcional e o serviço chamado.',
         ],
       },
       relatedReading: {
@@ -1540,7 +1714,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Análise do AnythingLLM](/pt/power-local-llm/anythingllm-review) — chat com documentos e armazenamento vetorial integrado.',
           '[Análise do Khoj](/pt/power-local-llm/khoj-ai-second-brain-review) — um segundo cérebro com IA auto-hospedado sobre os seus próprios documentos.',
-          '[Análise do Hyperlink (Nexa AI)](/pt/power-local-llm/hyperlink-nexa-review) — busca com IA nos seus arquivos, no dispositivo.',
+          '[Análise do Hyperlink (Nexa AI)](/pt/power-local-llm/hyperlink-nexa-review) — busca de arquivos no dispositivo que não pode mais ser baixada.',
+          '[Análise do SurfSense](/pt/power-local-llm/surfsense-review) — um agente de pesquisa de código aberto para os seus arquivos.',
           '[Análise do Ollama](/pt/power-local-llm/ollama-review) — o ambiente local que o AI Notebook usa para a IA no dispositivo.',
           '[Análise do LM Studio](/pt/power-local-llm/lm-studio-review) — a alternativa de desktop para rodar modelos locais.',
           '[O Diretório de Software de LLM Local completo](/pt/directory) — um diretório mais amplo de ferramentas de IA local em várias plataformas.',
@@ -1552,17 +1727,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-14',
-    dateModified: '2026-11-14',
-    next_refresh_due: '2027-05-14',
+    dateModified: '2026-12-18',
+    next_refresh_due: '2027-06-18',
     theme: 'Productivity & Knowledge Tools',
     heroImage: '/images/ai-notebook-review-hero-ja.webp',
     title: 'AI Notebookレビュー：NotebookLMの無料オープンソース代替',
     seoTitle: 'AI Notebookレビュー：NotebookLM代替のOSS',
     intro: 'AI Notebookは、MacとWindowsで使える無料のデスクトップノートブック（MITライセンス）です。自分の文書を追加して質問すると、出典の該当箇所を指す番号付きの引用つきで回答が返ります。このレビューでは、公式サイトとGitHubリポジトリの記載、Ollama経由で自分のPC上で動かせる部分、データが端末の外に出る可能性がある場面、ディレクトリ内の他の文書チャットツールとの比較をまとめます。',
-    metaDescription: 'AI Notebookのレビュー。MacとWindows向けの無料ノートブック（MIT）で、文書への質問に引用つきで回答し、Ollamaでローカル実行も可能。実機テストは未実施です。',
-    twitterDescription: 'AI Notebookのレビュー。MacとWindows向けNotebookLM代替のオープンソース。オンデバイスAIの選択肢、価格、データの流れ、制限、代替ツール。',
+    metaDescription: 'AI Notebookレビュー：Mac・Windows向けの無料NotebookLM代替。引用つき回答とOllamaによるローカルAIに対応。実機テストは未実施です。',
+    twitterDescription: 'AI Notebookのレビュー。MacとWindows向けNotebookLM代替のオープンソース。ローカルAIの選択肢、価格、データの流れ、制限、代替ツール。',
     audience: '自分の文書とチャットしたく、テキストがどこで処理されるかを気にするMacとWindowsのユーザー向け — 価格、インストール、ローカルとクラウドのプロバイダー、プライバシー、制限、代替ツールを扱います。',
-    readTime: '7分で読める',
+    readTime: '8分で読める',
     educationalLevel: 'Beginner',
     affiliateDisclosure: false,
     primaryTerm: 'AI Notebook review',
@@ -1574,12 +1749,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'オフライン 文書チャット',
       'ollama 文書チャット mac windows',
       'プライベート pdf チャット',
+      'ローカルai ノートブック',
     ],
     current_hardware_mentioned: [
       'Mac',
       'Windows',
     ],
-    leadAnswerBlock: '**AI Notebookは、自分の文書への質問に引用つきで答えるMacとWindows向けの無料ノートブック（MITライセンス）で、READMEによれば、Ollamaをプロバイダーにするとデバイスの外へAI呼び出しを行いません。** クラウドプロバイダーは任意の選択肢です。開発者1人による初期の0.xプロジェクトで、このレビューは公式サイトとリポジトリの記載に基づいており、実機テストはしていません。',
+    leadAnswerBlock: '**AI Notebookは、自分の文書への質問に引用つきで答えるMac・Windows向けの無料ノートブック（MIT）で、READMEによればOllama利用時はAI呼び出しがデバイス外に出ません。** 開発者1人の初期プロジェクトで、実機テストはしていません。',
     quickAnswerTop: {
       ja: {
         question: 'AI Notebookは文書を自分のPC内にとどめますか？',
@@ -1591,7 +1767,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'バージョン履歴つきのノートエディタ、要約や要点の変換、任意のWeb検索も備えています。',
           'READMEは2つの制約を挙げています：スキャンPDFにはOCRがなく、Excelの数式は評価されません。',
         ],
-        updatedDate: '2026-11-14',
+        updatedDate: '2026-12-18',
       },
     },
     toc: [
@@ -1618,7 +1794,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'AI Notebookは、READMEによれば、自分の文書への質問に引用つきで答え、Ollamaで完全オフライン動作もできる無料のオープンソースのデスクトップアプリです。',
+            text: 'AI Notebookは、READMEによれば、自分の文書への質問に引用つきで答え、Ollamaを使えばAIモデルを自分のPC上で動かせる無料のオープンソースのデスクトップアプリです。',
           },
           {
             type: 'plain-terms',
@@ -1677,6 +1853,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '項目': '音声入力 / 出力', 'AI Notebook': '記載なし' },
           { '項目': '永続的なメモリ', 'AI Notebook': 'ノートブック、ソース、ノートのローカルデータベース' },
           { '項目': 'ツール利用 / アクション', 'AI Notebook': '記載なし' },
+          { '項目': '画面の言語', 'AI Notebook': 'READMEによれば英語とチェコ語' },
         ],
         note: '項目は、Local LLM Software Directoryで使っているパーソナルアシスタントの比較に沿っています。サイトに記載がない場合は、未対応ではなく不明という意味です。',
       },
@@ -1692,6 +1869,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**チャット。** ストリーミング表示の回答と、クリックできる[N]引用。意味検索とキーワード検索を組み合わせています。',
           '**ノートと変換。** バージョン履歴つきのノートエディタに加え、要約、要点、エンティティの変換とカスタムプロンプト。',
           '**エクスポートと検索。** Markdown、PDF、ZIP、データベース全体のエクスポート、全体検索、タグ、任意のWeb検索。',
+          '**フォルダーチャットとコンテキストのプレビュー（0.15.0）。** フォルダーは一度追加すれば再スキャンできます。チャットの対象を選んだフォルダー、ソースのセット、ファイルに絞れ、送信前にモデルが受け取る内容をプレビューできます。',
+          '**対応ファイルの追加（0.15.0）。** リリースノートでは、Outlookの.msg・.emlメールと、マクロ有効の.xlsm・.docm・.pptmが追加されています。マクロは読み込みも実行もされません。',
+          '**言語。** ローカルの言語判定はチェコ語、スロバキア語、英語、ドイツ語に対応します。0.15.0のノートによると、既定の埋め込みモデルはnomic-embed-textのままで、多言語の埋め込みベンチマークはまだ実施されていないため、日本語の検索精度は自分で確かめてください。',
         ],
       },
       localVsCloud: {
@@ -1699,7 +1879,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'ローカルかクラウドか：テキストの送られ先',
         content: [
           '**AI Notebookはチャットと埋め込みを自分のデバイス上で実行できますが、リモートのプロバイダーにも対応しているため、プライバシーの結果は選択次第です。** ローカル利用はOllamaまたはOpenAI APIに対応した別のサーバー経由で行い、リリースノートにはLM StudioとvLLM向けのプリセットが挙げられています。ネットワーク上のOpen WebUIサーバーはチャット専用です。',
-          'AnthropicとOpenAIはチャットに使え、OpenAIは埋め込みにも使えます。これらの呼び出しはデバイスの外に出ます。READMEは他の外部通信も挙げています：URLで追加したWebページ、api.github.comへの任意の1日1回の更新確認、任意のWeb検索です。WindowsではローカルAIにOllamaが必要です。',
+          'AnthropicとOpenAIはチャットに使え、OpenAIは埋め込みにも使えます。これらの呼び出しはデバイスの外に出ます。READMEは他の外部通信も挙げています：URLで追加したWebページ、api.github.comへの任意の1日1回の更新確認、任意のWeb検索です。READMEはWindowsのローカルAIの要件としてOllamaを挙げていますが、プロバイダー表にはLM StudioなどのOpenAI互換サーバーも記載されています。',
+          '導入時にもインターネットが必要です。Ollamaとモデルは最初に一度ダウンロードし（既定の2モデルで約5 GB）、Windowsのインストーラーは必要に応じてMicrosoftのWebView2ランタイムを追加します。ソースコードによれば、任意のWeb検索は入力した検索語をDuckDuckGoのInstant Answer APIに送ります。',
         ],
       },
       privacy: {
@@ -1708,6 +1889,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**READMEによれば、Ollamaをプロバイダーにするとアプリはデバイスの外へAI呼び出しを行わず、公式サイトは文書が学習データにならないとしています。** ノートブック、ソース、ノート、チャットは1つのローカルSQLiteデータベースに保存され、APIキーはそのデータベースではなくOSの資格情報ストアに保管されます。コードは公開されていますが、PromptQuorumはネットワーク通信を調べていないため、これらは開発元の記述です。',
           'ライセンスはMITで、アプリは無料です。READMEによる既知の制限：スキャンPDFにはOCRがなく、Excelの数式は評価されません。',
+          '開発者のサイトには、アカウントは不要とも書かれています。',
         ],
       },
       tradeOffs: {
@@ -1749,6 +1931,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'AI Notebookと代替ツールの比較',
         content: [
           '自分の文書とチャットするための、ディレクトリ内で最も近いツールです。',
+          'AI NotebookのREADMEは、Open Notebookに着想を得たと記しています。Open Notebookはこのディレクトリには掲載されていません。',
         ],
         columns: ['アプリ', '対応', '価格とライセンス', '役割', '主な違い'],
         rows: [
@@ -1778,7 +1961,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '対応': 'Mac、Windows',
             '価格とライセンス': '無料、プロプライエタリ',
             '役割': 'オンデバイスのファイル検索',
-            '主な違い': '選んだソースのノートブックではなく、ファイルをその場で検索する',
+            '主な違い': '公式の配布元からはダウンロードできなくなっています',
+          },
+          {
+            'アプリ': '[SurfSense](/ja/power-local-llm/surfsense-review)',
+            '対応': 'Windows、Apple Silicon搭載Mac、Linux',
+            '価格とライセンス': 'アプリは無料、Apache 2.0。独自のWebプラグインは有料',
+            '役割': 'デスクトップの調査エージェント',
+            '主な違い': 'スライド、レポート、ポッドキャストも作成',
+          },
+          {
+            'アプリ': '[Open Notebook](https://github.com/lfnovo/open-notebook)',
+            '対応': 'セルフホスト（主にDocker）',
+            '価格とライセンス': '無料、MIT',
+            '役割': 'ブラウザで使う調査ノート',
+            '主な違い': 'ポッドキャスト生成。設定の手間は多め',
           },
         ],
         note: 'サードパーティ製アプリのプラットフォーム、価格、機能の詳細は頻繁に変わります。判断する前に、各プロジェクトの公式ページで最新情報をご確認ください。',
@@ -1800,7 +1997,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Linuxユーザー。** Linux版は見つかりませんでした。',
           '**スキャンPDFを扱う人。** READMEにOCRの記載はありません。',
           '**ベンダーのサポートが必要なチーム。** 開発者1人のプロジェクトです。',
-          '**Ollamaを動かしたくない人。** 使わない場合、回答は自分で設定したクラウドプロバイダーから得ることになります。',
+          '**ローカルのモデルサーバーを動かしたくない人。** Ollamaなどのローカルな OpenAI互換サーバーがなければ、回答は自分で設定したリモートのプロバイダーから返ります。',
         ],
       },
       faq: {
@@ -1820,8 +2017,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             a: 'アプリのデータフォルダ内の1つのSQLiteデータベースです。READMEによれば、MacではApplication Support/AINotebookです。',
           },
           {
-            q: 'Google NotebookLMとの違いは何ですか？',
-            a: 'READMEは、自分のモデルで動かせるオフライン対応の無料デスクトップ代替として紹介しており、NotebookLMはGoogleのホスト型サービスです。PromptQuorumは機能の比較をしていません。',
+            q: 'Google NotebookLM（現Gemini Notebook）との違いは何ですか？',
+            a: 'Googleは2026年7月16日にNotebookLMをGemini Notebookに改称しました。引き続きGoogleがホストするサービスです。READMEはAI Notebookを、自分のモデルを使いオフラインでも動かせる無料のデスクトップ版の代替として紹介しています。PromptQuorumは機能を比較していません。',
+          },
+          {
+            q: 'AI Notebookは音声の概要やポッドキャストを作れますか？',
+            a: 'READMEの機能一覧にも0.15.0のリリースノートにも記載はありません。SurfSenseとOpen Notebookはポッドキャスト生成を掲げています。',
+          },
+          {
+            q: '引用があれば回答は正しいといえますか？',
+            a: 'いいえ。引用はアプリが使った箇所を示すだけです。開いて、その文を本当に裏づけているか確認してください。PromptQuorumは引用の正確さをテストしていません。',
           },
         ],
       },
@@ -1840,6 +2045,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[AI Notebook公式サイト](https://lukoplt.github.io/AI-notebook) — 機能、プライバシーに関する記述、インストール手順。',
           '[GitHubリポジトリ](https://github.com/lukoplt/AI-notebook) — README、MITライセンス、プロバイダー、外部通信。',
           '[GitHub Releases](https://github.com/lukoplt/AI-notebook/releases) — インストーラーとバージョン0.15.0の公開日。',
+          '[Google: NotebookLM → Gemini Notebook](https://blog.google/innovation-and-ai/products/gemini-notebook/notebooklm-gemini-notebook/) — 2026年7月16日の名称変更の発表。',
+          '[Open Notebook](https://github.com/lfnovo/open-notebook) — AI Notebookの着想元プロジェクトのREADMEとMITライセンス。',
+          '[WebSearch.swift](https://github.com/lukoplt/AI-notebook/blob/main/Sources/AINotebookCore/Providers/WebSearch.swift) — 任意のWeb検索と呼び出し先のサービス。',
         ],
       },
       relatedReading: {
@@ -1848,7 +2056,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[AnythingLLMレビュー](/ja/power-local-llm/anythingllm-review) — ベクトルストア内蔵の文書チャット。',
           '[Khojレビュー](/ja/power-local-llm/khoj-ai-second-brain-review) — 自分の文書を対象にしたセルフホスト型のAIセカンドブレイン。',
-          '[Hyperlink (Nexa AI)レビュー](/ja/power-local-llm/hyperlink-nexa-review) — ファイルをオンデバイスで検索するAI。',
+          '[Hyperlink (Nexa AI)レビュー](/ja/power-local-llm/hyperlink-nexa-review) — 現在はダウンロードできない、端末内のファイル検索。',
+          '[SurfSenseレビュー](/ja/power-local-llm/surfsense-review) — 自分のファイルを扱うオープンソースのデスクトップ調査エージェント。',
           '[Ollamaレビュー](/ja/power-local-llm/ollama-review) — AI Notebookがオンデバイス処理に使えるローカルランタイム。',
           '[LM Studioレビュー](/ja/power-local-llm/lm-studio-review) — ローカルモデルを動かすデスクトップ版の選択肢。',
           '[Local LLM Software Directory 完全版](/ja/directory) — プラットフォームを横断してローカルAIツールを集めた、より広いディレクトリ。',
@@ -1860,17 +2069,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-14',
-    dateModified: '2026-11-14',
-    next_refresh_due: '2027-05-14',
+    dateModified: '2026-12-18',
+    next_refresh_due: '2027-06-18',
     theme: 'Productivity & Knowledge Tools',
     heroImage: '/images/ai-notebook-review-hero-zh.webp',
     title: 'AI Notebook评测：免费开源的NotebookLM替代方案',
     seoTitle: 'AI Notebook评测：开源的NotebookLM替代',
     intro: 'AI Notebook是一款适用于Mac和Windows的免费桌面笔记本应用（MIT许可证）。你添加自己的文档并提问，得到的回答附带编号引用，指向原文出处。本评测梳理官网和GitHub仓库的说明、哪些部分可通过Ollama在你自己的电脑上运行、数据在哪些环节可能离开本机，以及它与目录中其他文档对话工具的对比。',
-    metaDescription: 'AI Notebook评测：适用于Mac和Windows的免费笔记本（MIT），基于你的文档带引用地回答，可通过Ollama在本地运行。未经实际测试。',
-    twitterDescription: 'AI Notebook评测：适用于Mac和Windows的开源NotebookLM替代，提供设备端AI选项。价格、数据路径、局限与替代方案。',
+    metaDescription: 'AI Notebook评测：面向Mac和Windows的免费开源NotebookLM替代品，回答附带引用，可借助Ollama运行本地AI。本站未做实际测试。',
+    twitterDescription: 'AI Notebook评测：适用于Mac和Windows的开源NotebookLM替代，提供本地AI选项。价格、数据路径、局限与替代方案。',
     audience: '想与自己的文档对话、并关心文本在哪里处理的Mac和Windows用户 — 涵盖价格、安装、本地与云端提供商、隐私、局限和替代方案。',
-    readTime: '阅读约7分钟',
+    readTime: '阅读约8分钟',
     educationalLevel: 'Beginner',
     affiliateDisclosure: false,
     primaryTerm: 'AI Notebook review',
@@ -1882,12 +2091,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '离线文档对话应用',
       'ollama 文档对话 mac windows',
       '私密 pdf 对话应用',
+      '本地 ai 笔记本',
     ],
     current_hardware_mentioned: [
       'Mac',
       'Windows',
     ],
-    leadAnswerBlock: '**AI Notebook是一款适用于Mac和Windows的免费笔记本应用（MIT许可证），带引用地回答关于你自己文档的问题；据README，以Ollama作为提供商时，它不会向设备之外发起AI调用。** 云端提供商是可选项。它是一名开发者的早期0.x项目，本评测依据官网和仓库的说明，没有做实际测试。',
+    leadAnswerBlock: '**AI Notebook是一款面向Mac和Windows的免费笔记本应用（MIT许可证），带引用地回答关于你文档的问题；据README，使用Ollama时AI调用不会离开设备。** 它是一人开发的早期项目，本站未做实际测试。',
     quickAnswerTop: {
       zh: {
         question: 'AI Notebook会把我的文档留在本机吗？',
@@ -1899,7 +2109,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '另有带版本历史的笔记编辑器、摘要和要点转换，以及可选的网页搜索。',
           'README列出两项不足：扫描版PDF没有OCR，Excel公式不会被计算。',
         ],
-        updatedDate: '2026-11-14',
+        updatedDate: '2026-12-18',
       },
     },
     toc: [
@@ -1926,7 +2136,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: '据README，AI Notebook是一款免费开源的桌面应用，带引用地回答关于你自己文档的问题，并可借助Ollama完全离线运行。',
+            text: '据README，AI Notebook是一款免费开源的桌面应用，带引用地回答关于你自己文档的问题，并可通过Ollama在你自己的电脑上运行AI模型。',
           },
           {
             type: 'plain-terms',
@@ -1985,6 +2195,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '属性': '语音输入 / 输出', 'AI Notebook': '未说明' },
           { '属性': '持久记忆', 'AI Notebook': '笔记本、来源和笔记的本地数据库' },
           { '属性': '工具调用 / 操作', 'AI Notebook': '未说明' },
+          { '属性': '界面语言', 'AI Notebook': '据README为英语和捷克语' },
         ],
         note: '这些属性沿用Local LLM Software Directory中个人助手对比所用的项目。网站未说明的内容表示未知，而不是不支持。',
       },
@@ -2000,6 +2211,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**对话。** 流式输出的回答，附可点击的[N]引用，基于语义检索加关键词检索。',
           '**笔记与转换。** 带版本历史的笔记编辑器，以及摘要、要点、实体转换和自定义提示词。',
           '**导出与搜索。** 可导出为Markdown、PDF、ZIP或整个数据库，并支持全局搜索、标签和可选的网页搜索。',
+          '**文件夹对话与上下文预览（0.15.0）。** 文件夹添加一次即可重新扫描；对话可限定在选定的文件夹、来源集或文件内，发送前还能预览模型将收到的内容。',
+          '**更多文件类型（0.15.0）。** 发布说明新增Outlook的.msg和.eml邮件，以及启用宏的.xlsm、.docm和.pptm文件；宏从不会被读取或运行。',
+          '**语言。** 本地语言识别支持捷克语、斯洛伐克语、英语和德语。0.15.0说明中默认嵌入模型仍是nomic-embed-text，多语言嵌入基准测试尚未运行，因此请自行检验中文检索效果。',
         ],
       },
       localVsCloud: {
@@ -2007,7 +2221,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '本地还是云端：文本发往何处',
         content: [
           '**AI Notebook可以在你的设备上运行对话和嵌入，但也支持远程提供商，因此隐私结果取决于你的选择。** 本地使用通过Ollama或其他兼容OpenAI API的服务器；发布说明列出了LM Studio和vLLM的预设。网络上的Open WebUI服务器只能用于对话。',
-          'Anthropic和OpenAI可用于对话，OpenAI还可用于嵌入；这些调用会离开你的设备。README列出了其他对外调用：按URL添加的网页、对api.github.com的可选每日更新检查，以及可选的网页搜索。在Windows上，本地AI需要Ollama。',
+          'Anthropic和OpenAI可用于对话，OpenAI还可用于嵌入；这些调用会离开你的设备。README列出了其他对外调用：按URL添加的网页、对api.github.com的可选每日更新检查，以及可选的网页搜索。README把Ollama列为Windows上本地AI的要求，不过其提供商表格也列出了LM Studio等兼容OpenAI的服务器。',
+          '安装阶段也需要联网：Ollama及其模型需下载一次（默认两个模型约5 GB），Windows安装程序会在缺少时添加微软的WebView2运行时。根据源代码，可选的网页搜索会把你的查询发送到DuckDuckGo的Instant Answer API。',
         ],
       },
       privacy: {
@@ -2016,6 +2231,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**README称，以Ollama作为提供商时应用不会向设备之外发起AI调用，官网称你的文档不会被用作训练数据。** 笔记本、来源、笔记和对话保存在一个本地SQLite数据库中，API密钥存放在操作系统的凭据库，而不是该数据库里。代码是公开的，但PromptQuorum没有检查网络流量，因此这些说法属于开发者自述。',
           '许可证为MIT，应用免费。据README，已知局限：扫描版PDF没有OCR，Excel公式不会被计算。',
+          '开发者网站还称无需账户。',
         ],
       },
       tradeOffs: {
@@ -2057,6 +2273,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'AI Notebook与替代方案对比',
         content: [
           '以下是目录中与自己文档对话最接近的工具。',
+          'AI Notebook的README称其灵感来自Open Notebook，该项目未收录在本目录中。',
         ],
         columns: ['应用', '平台', '价格与许可', '定位', '主要区别'],
         rows: [
@@ -2086,7 +2303,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '平台': 'Mac、Windows',
             '价格与许可': '免费，专有',
             '定位': '设备端文件搜索',
-            '主要区别': '就地搜索你的文件，而不是由所选来源构成的笔记本',
+            '主要区别': '已无法从官方渠道下载',
+          },
+          {
+            '应用': '[SurfSense](/zh/power-local-llm/surfsense-review)',
+            '平台': 'Windows、Apple芯片Mac、Linux',
+            '价格与许可': '应用免费，Apache 2.0；自家网页插件收费',
+            '定位': '桌面研究智能体',
+            '主要区别': '还可生成幻灯片、报告和播客',
+          },
+          {
+            '应用': '[Open Notebook](https://github.com/lfnovo/open-notebook)',
+            '平台': '自托管，通常使用Docker',
+            '价格与许可': '免费，MIT',
+            '定位': '浏览器中的研究笔记本',
+            '主要区别': '可生成播客；配置步骤更多',
           },
         ],
         note: '第三方应用的平台、价格和功能细节经常变化。决定之前，请到各项目自己的页面核对最新信息。',
@@ -2108,7 +2339,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Linux用户。** 未找到Linux版本。',
           '**处理扫描版PDF的人。** README未提及OCR。',
           '**需要厂商支持的团队。** 这是一名开发者的项目。',
-          '**不愿运行Ollama的人。** 不用Ollama时，回答来自你自己配置的云端提供商。',
+          '**不愿运行本地模型服务器的人。** 没有Ollama或其他本地的兼容OpenAI服务器时，回答来自你配置的远程提供商。',
         ],
       },
       faq: {
@@ -2128,8 +2359,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             a: '保存在应用数据文件夹内的单个SQLite数据库中；据README，在Mac上是Application Support/AINotebook。',
           },
           {
-            q: '它与Google NotebookLM有何不同？',
-            a: 'README把它介绍为免费、可离线、可使用你自己模型的桌面替代方案，而NotebookLM是Google的托管服务。PromptQuorum没有对比功能。',
+            q: '它与Google NotebookLM（现名Gemini Notebook）有何不同？',
+            a: 'Google于2026年7月16日把NotebookLM更名为Gemini Notebook，它仍是由Google托管的服务。README将AI Notebook描述为免费、可离线使用、搭配自有模型的桌面替代品。PromptQuorum没有对比功能。',
+          },
+          {
+            q: 'AI Notebook能生成音频概览或播客吗？',
+            a: 'README的功能列表和0.15.0发布说明均未提及。SurfSense和Open Notebook标明支持生成播客。',
+          },
+          {
+            q: '有引用就说明回答正确吗？',
+            a: '不是。引用只显示应用使用了哪段原文；请打开核对它是否真的支持那句话。PromptQuorum没有测试引用的准确性。',
           },
         ],
       },
@@ -2148,6 +2387,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[AI Notebook官网](https://lukoplt.github.io/AI-notebook) — 功能、隐私说明和安装步骤。',
           '[GitHub仓库](https://github.com/lukoplt/AI-notebook) — README、MIT许可证、提供商和对外调用。',
           '[GitHub Releases](https://github.com/lukoplt/AI-notebook/releases) — 安装包和0.15.0版的发布日期。',
+          '[Google: NotebookLM → Gemini Notebook](https://blog.google/innovation-and-ai/products/gemini-notebook/notebooklm-gemini-notebook/) — 2026年7月16日发布的更名公告。',
+          '[Open Notebook](https://github.com/lfnovo/open-notebook) — AI Notebook灵感来源项目的README和MIT许可证。',
+          '[WebSearch.swift](https://github.com/lukoplt/AI-notebook/blob/main/Sources/AINotebookCore/Providers/WebSearch.swift) — 可选网页搜索及其调用的服务。',
         ],
       },
       relatedReading: {
@@ -2156,7 +2398,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[AnythingLLM评测](/zh/power-local-llm/anythingllm-review) — 内置向量库的文档对话。',
           '[Khoj评测](/zh/power-local-llm/khoj-ai-second-brain-review) — 基于你自己文档的自托管AI第二大脑。',
-          '[Hyperlink (Nexa AI)评测](/zh/power-local-llm/hyperlink-nexa-review) — 在设备上搜索你文件的AI。',
+          '[Hyperlink (Nexa AI)评测](/zh/power-local-llm/hyperlink-nexa-review) — 设备端文件搜索工具，现已无法下载。',
+          '[SurfSense评测](/zh/power-local-llm/surfsense-review) — 处理个人文件的开源桌面研究智能体。',
           '[Ollama评测](/zh/power-local-llm/ollama-review) — AI Notebook用于设备端AI的本地运行环境。',
           '[LM Studio评测](/zh/power-local-llm/lm-studio-review) — 运行本地模型的桌面端替代方案。',
           '[Local LLM Software Directory完整版](/zh/directory) — 涵盖多个平台的本地AI工具目录。',
@@ -2168,17 +2411,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-14',
-    dateModified: '2026-11-14',
-    next_refresh_due: '2027-05-14',
+    dateModified: '2026-12-18',
+    next_refresh_due: '2027-06-18',
     theme: 'Productivity & Knowledge Tools',
     heroImage: '/images/ai-notebook-review-hero-ko.webp',
     title: 'AI Notebook 리뷰: 무료 오픈소스 NotebookLM 대안',
     seoTitle: 'AI Notebook 리뷰: 오픈소스 NotebookLM 대안',
     intro: 'AI Notebook은 Mac과 Windows에서 쓰는 무료 데스크톱 노트북 앱(MIT 라이선스)입니다. 내 문서를 추가하고 질문하면 원문 출처를 가리키는 번호 인용과 함께 답변을 받습니다. 이 리뷰는 공식 웹사이트와 GitHub 저장소의 설명, Ollama를 통해 내 컴퓨터에서 실행할 수 있는 부분, 데이터가 기기 밖으로 나갈 수 있는 지점, 디렉터리의 다른 문서 채팅 도구와의 비교를 정리합니다.',
-    metaDescription: 'AI Notebook 리뷰: Mac·Windows용 무료 노트북 앱(MIT)으로 내 문서에 인용과 함께 답하며 Ollama로 로컬 실행도 가능합니다. 직접 테스트하지 않았습니다.',
-    twitterDescription: 'AI Notebook 리뷰: Mac·Windows용 오픈소스 NotebookLM 대안, 온디바이스 AI 선택지. 가격, 데이터 경로, 한계, 대안.',
+    metaDescription: 'AI Notebook 리뷰: Mac·Windows용 무료 NotebookLM 대안. 인용이 붙는 답변과 Ollama 로컬 AI를 지원합니다. 직접 테스트하지 않았습니다.',
+    twitterDescription: 'AI Notebook 리뷰: Mac·Windows용 오픈소스 NotebookLM 대안, 로컬 AI 선택지. 가격, 데이터 경로, 한계, 대안.',
     audience: '내 문서와 대화하고 싶고 텍스트가 어디서 처리되는지 신경 쓰는 Mac·Windows 사용자 — 가격, 설치, 로컬·클라우드 제공자, 개인정보, 한계, 대안을 다룹니다.',
-    readTime: '7분 읽기',
+    readTime: '8분 읽기',
     educationalLevel: 'Beginner',
     affiliateDisclosure: false,
     primaryTerm: 'AI Notebook review',
@@ -2190,12 +2433,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '오프라인 문서 채팅 앱',
       'ollama 문서 채팅 mac windows',
       '비공개 pdf 채팅 앱',
+      '로컬 ai 노트북',
     ],
     current_hardware_mentioned: [
       'Mac',
       'Windows',
     ],
-    leadAnswerBlock: '**AI Notebook은 내 문서에 대한 질문에 인용과 함께 답하는 Mac·Windows용 무료 노트북 앱(MIT 라이선스)이며, README에 따르면 Ollama를 제공자로 쓰면 AI 호출이 기기 밖으로 나가지 않습니다.** 클라우드 제공자는 선택 사항입니다. 개발자 한 명의 초기 0.x 프로젝트이며, 이 리뷰는 공식 웹사이트와 저장소의 설명에 근거하고 직접 테스트하지 않았습니다.',
+    leadAnswerBlock: '**AI Notebook은 내 문서에 대한 질문에 인용과 함께 답하는 Mac·Windows용 무료 노트북 앱(MIT)이며, README에 따르면 Ollama를 쓰면 AI 호출이 기기 밖으로 나가지 않습니다.** 개발자 한 명의 초기 프로젝트이며 직접 테스트하지 않았습니다.',
     quickAnswerTop: {
       ko: {
         question: 'AI Notebook은 내 문서를 내 컴퓨터에만 두나요?',
@@ -2207,7 +2451,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '버전 기록이 있는 노트 편집기, 요약·핵심 포인트 변환, 선택형 웹 검색도 제공합니다.',
           'README는 두 가지 한계를 밝힙니다: 스캔 PDF에는 OCR이 없고, Excel 수식은 계산되지 않습니다.',
         ],
-        updatedDate: '2026-11-14',
+        updatedDate: '2026-12-18',
       },
     },
     toc: [
@@ -2234,7 +2478,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'AI Notebook은 README에 따르면 내 문서에 대한 질문에 인용과 함께 답하고 Ollama로 완전한 오프라인 실행이 가능한 무료 오픈소스 데스크톱 앱입니다.',
+            text: 'AI Notebook은 README에 따르면 내 문서에 대한 질문에 인용과 함께 답하고 Ollama를 통해 AI 모델을 내 컴퓨터에서 실행할 수 있는 무료 오픈소스 데스크톱 앱입니다.',
           },
           {
             type: 'plain-terms',
@@ -2293,6 +2537,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '항목': '음성 입력 / 출력', 'AI Notebook': '명시되지 않음' },
           { '항목': '지속적 메모리', 'AI Notebook': '노트북, 소스, 노트의 로컬 데이터베이스' },
           { '항목': '도구 사용 / 액션', 'AI Notebook': '명시되지 않음' },
+          { '항목': '인터페이스 언어', 'AI Notebook': 'README에 따르면 영어와 체코어' },
         ],
         note: '항목은 Local LLM Software Directory에서 쓰는 개인 비서 비교를 따릅니다. 사이트에 언급이 없으면 미지원이 아니라 알 수 없다는 뜻입니다.',
       },
@@ -2308,6 +2553,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**채팅.** 스트리밍 답변과 클릭 가능한 [N] 인용을 제공하며 의미 검색과 키워드 검색을 함께 씁니다.',
           '**노트와 변환.** 버전 기록이 있는 노트 편집기와 요약, 핵심 포인트, 개체 변환 및 사용자 지정 프롬프트.',
           '**내보내기와 검색.** Markdown, PDF, ZIP 또는 전체 데이터베이스 내보내기, 전체 검색, 태그, 선택형 웹 검색.',
+          '**폴더 채팅과 컨텍스트 미리보기(0.15.0).** 폴더는 한 번 추가하면 다시 검사할 수 있습니다. 채팅 범위를 선택한 폴더, 소스 묶음, 파일로 좁힐 수 있고, 보내기 전에 모델이 받을 내용을 미리 볼 수 있습니다.',
+          '**지원 파일 추가(0.15.0).** 릴리스 노트에는 Outlook .msg·.eml 메일과 매크로 사용 .xlsm, .docm, .pptm 파일이 추가되었습니다. 매크로는 읽거나 실행하지 않습니다.',
+          '**언어.** 로컬 언어 감지는 체코어, 슬로바키아어, 영어, 독일어를 지원합니다. 0.15.0 노트에 따르면 기본 임베딩 모델은 그대로 nomic-embed-text이며 다국어 임베딩 벤치마크는 아직 실행되지 않았으므로, 한국어 검색 품질은 직접 확인하세요.',
         ],
       },
       localVsCloud: {
@@ -2315,7 +2563,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '로컬 대 클라우드: 텍스트가 가는 곳',
         content: [
           '**AI Notebook은 채팅과 임베딩을 내 기기에서 실행할 수 있지만 원격 제공자도 지원하므로 개인정보 결과는 선택에 달려 있습니다.** 로컬 사용은 Ollama 또는 OpenAI API를 쓰는 다른 서버를 통해 이루어지며, 릴리스 노트에는 LM Studio와 vLLM용 프리셋이 나와 있습니다. 네트워크의 Open WebUI 서버는 채팅에만 쓸 수 있습니다.',
-          'Anthropic과 OpenAI는 채팅에 쓸 수 있고 OpenAI는 임베딩에도 쓸 수 있으며, 이 호출은 기기 밖으로 나갑니다. README는 그 밖의 외부 호출도 나열합니다: URL로 추가한 웹 페이지, api.github.com에 대한 선택형 하루 한 번 업데이트 확인, 선택형 웹 검색입니다. Windows에서는 로컬 AI에 Ollama가 필요합니다.',
+          'Anthropic과 OpenAI는 채팅에 쓸 수 있고 OpenAI는 임베딩에도 쓸 수 있으며, 이 호출은 기기 밖으로 나갑니다. README는 그 밖의 외부 호출도 나열합니다: URL로 추가한 웹 페이지, api.github.com에 대한 선택형 하루 한 번 업데이트 확인, 선택형 웹 검색입니다. README는 Windows의 로컬 AI 요구 사항으로 Ollama를 들지만, 제공자 표에는 LM Studio 같은 OpenAI 호환 서버도 나옵니다.',
+          '설치 과정에도 인터넷이 필요합니다. Ollama와 모델은 한 번 내려받아야 하며(기본 두 모델 약 5 GB), Windows 설치 프로그램은 없을 경우 Microsoft WebView2 런타임을 추가합니다. 소스 코드에 따르면 선택형 웹 검색은 검색어를 DuckDuckGo의 Instant Answer API로 보냅니다.',
         ],
       },
       privacy: {
@@ -2324,6 +2573,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**README에 따르면 Ollama를 제공자로 쓰면 앱이 기기 밖으로 AI 호출을 하지 않으며, 웹사이트는 내 문서가 학습 데이터가 아니라고 밝힙니다.** 노트북, 소스, 노트, 채팅은 하나의 로컬 SQLite 데이터베이스에 있고 API 키는 그 데이터베이스가 아니라 운영체제의 자격 증명 저장소에 보관됩니다. 코드는 공개되어 있지만 PromptQuorum은 네트워크 트래픽을 조사하지 않았으므로 이 내용은 개발자의 설명입니다.',
           '라이선스는 MIT이며 앱은 무료입니다. README에 따른 알려진 한계: 스캔 PDF에는 OCR이 없고 Excel 수식은 계산되지 않습니다.',
+          '개발자 웹사이트는 계정이 필요 없다고도 밝힙니다.',
         ],
       },
       tradeOffs: {
@@ -2365,6 +2615,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'AI Notebook과 대안 비교',
         content: [
           '내 문서와 대화하는 용도로 디렉터리에서 가장 가까운 도구들입니다.',
+          'AI Notebook의 README는 Open Notebook에서 영감을 받았다고 밝힙니다. Open Notebook은 디렉터리에 없습니다.',
         ],
         columns: ['앱', '플랫폼', '가격과 라이선스', '역할', '주요 차이'],
         rows: [
@@ -2394,7 +2645,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '플랫폼': 'Mac, Windows',
             '가격과 라이선스': '무료, 독점',
             '역할': '온디바이스 파일 검색',
-            '주요 차이': '선택한 소스의 노트북이 아니라 파일을 그 자리에서 검색',
+            '주요 차이': '공식 경로에서 더 이상 내려받을 수 없음',
+          },
+          {
+            '앱': '[SurfSense](/ko/power-local-llm/surfsense-review)',
+            '플랫폼': 'Windows, Apple Silicon Mac, Linux',
+            '가격과 라이선스': '앱 무료, Apache 2.0; 자체 웹 플러그인은 유료',
+            '역할': '데스크톱 리서치 에이전트',
+            '주요 차이': '슬라이드, 보고서, 팟캐스트도 생성',
+          },
+          {
+            '앱': '[Open Notebook](https://github.com/lfnovo/open-notebook)',
+            '플랫폼': '자체 호스팅, 주로 Docker 사용',
+            '가격과 라이선스': '무료, MIT',
+            '역할': '브라우저에서 쓰는 리서치 노트북',
+            '주요 차이': '팟캐스트 생성; 설정이 더 필요',
           },
         ],
         note: '서드파티 앱의 플랫폼, 가격, 기능 세부 사항은 자주 바뀝니다. 결정하기 전에 각 프로젝트의 공식 페이지에서 최신 내용을 확인하세요.',
@@ -2416,7 +2681,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Linux 사용자.** Linux 빌드는 찾지 못했습니다.',
           '**스캔 PDF를 다루는 사람.** README에 OCR 언급이 없습니다.',
           '**제조사 지원이 필요한 팀.** 개발자 한 명의 프로젝트입니다.',
-          '**Ollama를 실행하고 싶지 않은 사람.** 없으면 답변은 직접 설정한 클라우드 제공자에서 옵니다.',
+          '**로컬 모델 서버를 실행하고 싶지 않은 사용자.** Ollama 같은 로컬 OpenAI 호환 서버가 없으면 답변은 직접 설정한 원격 제공자에게서 옵니다.',
         ],
       },
       faq: {
@@ -2436,8 +2701,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             a: '앱 데이터 폴더 안의 하나의 SQLite 데이터베이스입니다. README에 따르면 Mac에서는 Application Support/AINotebook입니다.',
           },
           {
-            q: 'Google NotebookLM과 무엇이 다른가요?',
-            a: 'README는 내 모델로 오프라인에서도 쓸 수 있는 무료 데스크톱 대안으로 소개하며, NotebookLM은 Google이 호스팅하는 서비스입니다. PromptQuorum은 기능을 비교하지 않았습니다.',
+            q: 'Google NotebookLM(현 Gemini Notebook)과 무엇이 다른가요?',
+            a: 'Google은 2026년 7월 16일 NotebookLM의 이름을 Gemini Notebook으로 바꿨으며, 여전히 Google이 호스팅하는 서비스입니다. README는 AI Notebook을 내 모델로 오프라인에서도 쓸 수 있는 무료 데스크톱 대안으로 소개합니다. PromptQuorum은 기능을 비교하지 않았습니다.',
+          },
+          {
+            q: 'AI Notebook은 오디오 개요나 팟캐스트를 만드나요?',
+            a: 'README의 기능 목록과 0.15.0 릴리스 노트에는 그런 언급이 없습니다. SurfSense와 Open Notebook은 팟캐스트 생성을 내세웁니다.',
+          },
+          {
+            q: '인용이 있으면 답변이 맞는 건가요?',
+            a: '아닙니다. 인용은 앱이 어떤 구절을 사용했는지 보여줄 뿐입니다. 열어서 그 문장을 실제로 뒷받침하는지 확인하세요. PromptQuorum은 인용 정확도를 테스트하지 않았습니다.',
           },
         ],
       },
@@ -2456,6 +2729,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[AI Notebook 웹사이트](https://lukoplt.github.io/AI-notebook) — 기능, 개인정보 관련 설명, 설치 단계.',
           '[GitHub 저장소](https://github.com/lukoplt/AI-notebook) — README, MIT 라이선스, 제공자, 외부 호출.',
           '[GitHub Releases](https://github.com/lukoplt/AI-notebook/releases) — 설치 파일과 버전 0.15.0의 출시일.',
+          '[Google: NotebookLM → Gemini Notebook](https://blog.google/innovation-and-ai/products/gemini-notebook/notebooklm-gemini-notebook/) — 2026년 7월 16일 이름 변경 발표.',
+          '[Open Notebook](https://github.com/lfnovo/open-notebook) — AI Notebook에 영감을 준 프로젝트의 README와 MIT 라이선스.',
+          '[WebSearch.swift](https://github.com/lukoplt/AI-notebook/blob/main/Sources/AINotebookCore/Providers/WebSearch.swift) — 선택형 웹 검색과 호출하는 서비스.',
         ],
       },
       relatedReading: {
@@ -2464,7 +2740,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[AnythingLLM 리뷰](/ko/power-local-llm/anythingllm-review) — 벡터 저장소 내장 문서 채팅.',
           '[Khoj 리뷰](/ko/power-local-llm/khoj-ai-second-brain-review) — 내 문서를 대상으로 한 셀프 호스팅 AI 세컨드 브레인.',
-          '[Hyperlink (Nexa AI) 리뷰](/ko/power-local-llm/hyperlink-nexa-review) — 파일을 온디바이스로 검색하는 AI.',
+          '[Hyperlink (Nexa AI) 리뷰](/ko/power-local-llm/hyperlink-nexa-review) — 지금은 내려받을 수 없는 온디바이스 파일 검색 도구.',
+          '[SurfSense 리뷰](/ko/power-local-llm/surfsense-review) — 내 파일을 다루는 오픈소스 데스크톱 리서치 에이전트.',
           '[Ollama 리뷰](/ko/power-local-llm/ollama-review) — AI Notebook이 온디바이스 AI에 쓰는 로컬 런타임.',
           '[LM Studio 리뷰](/ko/power-local-llm/lm-studio-review) — 로컬 모델을 실행하는 데스크톱 대안.',
           '[전체 Local LLM Software Directory](/ko/directory) — 여러 플랫폼의 로컬 AI 도구를 모은 더 넓은 디렉터리.',
@@ -2476,17 +2753,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-14',
-    dateModified: '2026-11-14',
-    next_refresh_due: '2027-05-14',
+    dateModified: '2026-12-18',
+    next_refresh_due: '2027-06-18',
     theme: 'Productivity & Knowledge Tools',
     heroImage: '/images/ai-notebook-review-hero-ar.webp',
     title: 'مراجعة AI Notebook: بديل مجاني مفتوح المصدر لـ NotebookLM',
     seoTitle: 'مراجعة AI Notebook: بديل مفتوح المصدر لـ NotebookLM',
     intro: 'AI Notebook دفتر ملاحظات مجاني لسطح المكتب (بترخيص MIT) يعمل على Mac وWindows. تضيف مستنداتك الخاصة وتطرح الأسئلة، فتحصل على إجابات مع استشهادات مرقّمة تشير إلى المقاطع الأصلية. تلخّص هذه المراجعة ما يقوله موقع المطوّر ومستودع GitHub، وأي الأجزاء يمكن تشغيلها على حاسوبك عبر Ollama، وأين قد تغادر البيانات الجهاز، وكيف يقارن بأدوات الدردشة مع المستندات الأخرى في الدليل.',
-    metaDescription: 'مراجعة AI Notebook: دفتر ملاحظات مجاني (MIT) لأجهزة Mac وWindows يجيب عن أسئلة مستنداتك مع استشهادات، ويمكن تشغيله محليًا عبر Ollama. لم يُختبر عمليًا بعد.',
-    twitterDescription: 'مراجعة AI Notebook: بديل مفتوح المصدر لـ NotebookLM على Mac وWindows مع خيار ذكاء اصطناعي على الجهاز. السعر ومسارات البيانات والقيود والبدائل.',
+    metaDescription: 'مراجعة AI Notebook: بديل مفتوح المصدر لـ NotebookLM على Mac وWindows بإجابات موثّقة وذكاء اصطناعي محلي عبر Ollama. لم يُختبر عمليًا.',
+    twitterDescription: 'مراجعة AI Notebook: بديل مفتوح المصدر لـ NotebookLM على Mac وWindows مع خيار ذكاء اصطناعي محلي. السعر ومسارات البيانات والقيود والبدائل.',
     audience: 'مستخدمو Mac وWindows الذين يريدون الدردشة مع مستنداتهم ويهتمون بمكان معالجة النص — يغطي السعر والتثبيت والمزوّدين المحليين والسحابيين والخصوصية والقيود والبدائل.',
-    readTime: '7 دقائق للقراءة',
+    readTime: '8 دقائق للقراءة',
     educationalLevel: 'Beginner',
     affiliateDisclosure: false,
     primaryTerm: 'AI Notebook review',
@@ -2498,12 +2775,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'تطبيق دردشة مع المستندات دون اتصال',
       'ollama دردشة المستندات mac windows',
       'دردشة pdf خاصة',
+      'دفتر ملاحظات بذكاء اصطناعي محلي',
     ],
     current_hardware_mentioned: [
       'Mac',
       'Windows',
     ],
-    leadAnswerBlock: '**AI Notebook دفتر ملاحظات مجاني بترخيص MIT لأجهزة Mac وWindows يجيب عن الأسئلة حول مستنداتك الخاصة مع استشهادات، وبحسب README فإن استخدام Ollama كمزوّد يُبقي استدعاءات الذكاء الاصطناعي على جهازك.** المزوّدون السحابيون خيار اختياري. هو مشروع مبكر بإصدار مبكر من مطوّر واحد، وتعتمد هذه المراجعة على موقع المطوّر ومستودعه، لا على اختبار عملي.',
+    leadAnswerBlock: '**AI Notebook دفتر مجاني بترخيص MIT لأجهزة Mac وWindows يجيب عن أسئلة مستنداتك مع استشهادات، وبحسب README لا تغادر استدعاءات الذكاء الاصطناعي جهازك عند استخدام Ollama.** مشروع مبكر لمطوّر واحد، ولم نختبره عمليًا.',
     quickAnswerTop: {
       ar: {
         question: 'هل يُبقي AI Notebook مستنداتي على حاسوبي؟',
@@ -2515,7 +2793,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'تشمل الإضافات محرر ملاحظات مع سجل إصدارات، وتحويلات التلخيص والنقاط الرئيسية، وبحثًا اختياريًا على الويب.',
           'يذكر README قيدين: لا يوجد OCR لملفات PDF الممسوحة ضوئيًا، ولا تُحتسب صيغ Excel.',
         ],
-        updatedDate: '2026-11-14',
+        updatedDate: '2026-12-18',
       },
     },
     toc: [
@@ -2542,7 +2820,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'AI Notebook تطبيق سطح مكتب مجاني ومفتوح المصدر يجيب، بحسب README، عن الأسئلة حول مستنداتك الخاصة مع استشهادات، ويمكنه العمل دون اتصال كليًا عبر Ollama.',
+            text: 'AI Notebook تطبيق سطح مكتب مجاني ومفتوح المصدر يجيب، بحسب README، عن الأسئلة حول مستنداتك الخاصة مع استشهادات، ويمكنه تشغيل نماذج الذكاء الاصطناعي على حاسوبك عبر Ollama.',
           },
           {
             type: 'plain-terms',
@@ -2601,6 +2879,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'الخاصية': 'الإدخال / الإخراج الصوتي', 'AI Notebook': 'غير مذكور' },
           { 'الخاصية': 'الذاكرة الدائمة', 'AI Notebook': 'قاعدة بيانات محلية للدفاتر والمصادر والملاحظات' },
           { 'الخاصية': 'استخدام الأدوات / الإجراءات', 'AI Notebook': 'غير مذكور' },
+          { 'الخاصية': 'لغة الواجهة', 'AI Notebook': 'الإنجليزية والتشيكية بحسب README' },
         ],
         note: 'تتبع الخصائص مقارنة المساعدين الشخصيين المستخدمة في Local LLM Software Directory. وغياب الذكر في الموقع يعني غير معروف، لا غير مدعوم.',
       },
@@ -2616,6 +2895,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**الدردشة.** إجابات متدفقة مع استشهادات [N] قابلة للنقر، قائمة على استرجاع دلالي وبالكلمات المفتاحية معًا.',
           '**الملاحظات والتحويلات.** محرر ملاحظات مع سجل إصدارات، إضافة إلى تحويلات التلخيص والنقاط الرئيسية والكيانات وموجّهات مخصصة.',
           '**التصدير والبحث.** تصدير إلى Markdown أو PDF أو ZIP أو قاعدة البيانات كاملة، وبحث شامل ووسوم وبحث اختياري على الويب.',
+          '**الدردشة مع المجلدات ومعاينة السياق (0.15.0).** يُضاف المجلد مرة واحدة ويمكن إعادة فحصه، ويمكن حصر الدردشة في مجلدات أو مجموعات مصادر أو ملفات مختارة، وتُظهر معاينة قبل الإرسال ما سيتلقاه النموذج.',
+          '**أنواع ملفات إضافية (0.15.0).** تضيف ملاحظات الإصدار رسائل Outlook بصيغتي .msg و.eml وملفات .xlsm و.docm و.pptm المزوّدة بوحدات ماكرو؛ ولا تُقرأ وحدات الماكرو ولا تُشغَّل أبدًا.',
+          '**اللغات.** يغطي التعرف المحلي على اللغة التشيكية والسلوفاكية والإنجليزية والألمانية. وتُبقي ملاحظات الإصدار 0.15.0 النموذج nomic-embed-text نموذج التضمين الافتراضي وتذكر أن اختبار التضمين متعدد اللغات لم يُجرَ بعد، لذا تحقّق من جودة الاسترجاع بالعربية بنفسك.',
         ],
       },
       localVsCloud: {
@@ -2623,7 +2905,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'محلي أم سحابي: أين يذهب نصك',
         content: [
           '**يمكن لـ AI Notebook تشغيل الدردشة والتضمينات على جهازك، لكنه يدعم أيضًا مزوّدين بعيدين، لذا تتوقف نتيجة الخصوصية على اختيارك.** يتم الاستخدام المحلي عبر Ollama أو خادم آخر يتحدث واجهة OpenAI؛ وتذكر ملاحظات الإصدار إعدادات مسبقة لـ LM Studio وvLLM. وخادم Open WebUI على شبكتك يعمل للدردشة فقط.',
-          'تتوفر Anthropic وOpenAI للدردشة، وOpenAI للتضمينات أيضًا؛ وتغادر هذه الاستدعاءات جهازك. ويسرد README الاستدعاءات الصادرة الأخرى: صفحات الويب التي تضيفها بعنوان URL، وفحص تحديث اختياري مرة يوميًا لدى api.github.com، والبحث الاختياري على الويب. وعلى Windows يلزم Ollama للذكاء الاصطناعي المحلي.',
+          'تتوفر Anthropic وOpenAI للدردشة، وOpenAI للتضمينات أيضًا؛ وتغادر هذه الاستدعاءات جهازك. ويسرد README الاستدعاءات الصادرة الأخرى: صفحات الويب التي تضيفها بعنوان URL، وفحص تحديث اختياري مرة يوميًا لدى api.github.com، والبحث الاختياري على الويب. ويذكر README أن Ollama هو متطلب الذكاء الاصطناعي المحلي على Windows، مع أن جدول المزوّدين فيه يسمّي أيضًا خوادم متوافقة مع OpenAI مثل LM Studio.',
+          'ويحتاج الإعداد إلى الإنترنت أيضًا: يُنزَّل Ollama ونماذجه مرة واحدة (نحو 5 غيغابايت للنموذجين الافتراضيين)، ويضيف مثبّت Windows بيئة WebView2 من Microsoft إن لم تكن موجودة. وبحسب الشيفرة المصدرية، يرسل البحث الاختياري على الويب استعلامك إلى واجهة Instant Answer التابعة لـ DuckDuckGo.',
         ],
       },
       privacy: {
@@ -2632,6 +2915,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**يذكر README أن التطبيق لا يجري استدعاءات للذكاء الاصطناعي خارج جهازك عند استخدام Ollama كمزوّد، ويذكر الموقع أن مستنداتك ليست بيانات تدريب.** تُحفظ الدفاتر والمصادر والملاحظات والمحادثات في قاعدة بيانات SQLite محلية واحدة، وتُخزَّن مفاتيح API في مخزن اعتماد نظام التشغيل لا في تلك القاعدة. الشيفرة مفتوحة ولم تفحص PromptQuorum حركة الشبكة، لذا فهذه التصريحات من المطوّر نفسه.',
           'الترخيص هو MIT والتطبيق مجاني. القيود المعروفة بحسب README: لا يوجد OCR لملفات PDF الممسوحة ضوئيًا، ولا تُحتسب صيغ Excel.',
+          'ويذكر موقع المطوّر كذلك أنه لا حاجة إلى حساب.',
         ],
       },
       tradeOffs: {
@@ -2673,6 +2957,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'AI Notebook مقابل البدائل',
         content: [
           'هذه أقرب الأدوات في الدليل للدردشة مع مستنداتك الخاصة.',
+          'يذكر README أن AI Notebook استُلهم من Open Notebook، وهو غير مدرج في الدليل.',
         ],
         columns: ['التطبيق', 'المنصات', 'السعر والترخيص', 'الدور', 'الفرق الرئيسي'],
         rows: [
@@ -2702,7 +2987,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'المنصات': 'Mac وWindows',
             'السعر والترخيص': 'مجاني، مغلق المصدر',
             'الدور': 'بحث في الملفات على الجهاز',
-            'الفرق الرئيسي': 'يبحث في ملفاتك في مكانها، وليس دفترًا لمصادر مختارة',
+            'الفرق الرئيسي': 'لم يعد متاحًا للتنزيل من القنوات الرسمية',
+          },
+          {
+            'التطبيق': '[SurfSense](/ar/power-local-llm/surfsense-review)',
+            'المنصات': 'Windows وMac بمعالج Apple Silicon وLinux',
+            'السعر والترخيص': 'التطبيق مجاني، Apache 2.0؛ وإضافاته الخاصة للويب مدفوعة',
+            'الدور': 'وكيل بحث لسطح المكتب',
+            'الفرق الرئيسي': 'ينشئ أيضًا شرائح وتقارير وبودكاست',
+          },
+          {
+            'التطبيق': '[Open Notebook](https://github.com/lfnovo/open-notebook)',
+            'المنصات': 'استضافة ذاتية، عادةً عبر Docker',
+            'السعر والترخيص': 'مجاني، MIT',
+            'الدور': 'دفتر بحث في المتصفح',
+            'الفرق الرئيسي': 'توليد البودكاست؛ إعداد أكثر',
           },
         ],
         note: 'تتغير تفاصيل المنصات والأسعار والميزات في التطبيقات التابعة لجهات خارجية كثيرًا. تحقق من التفاصيل الحالية في صفحة كل مشروع قبل أن تقرر.',
@@ -2724,7 +3023,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**مستخدمو Linux.** لم يُعثر على إصدار لنظام Linux.',
           '**من لديهم ملفات PDF ممسوحة ضوئيًا.** لا يذكر README وجود OCR.',
           '**الفرق التي تحتاج إلى دعم من المطوّر.** هو مشروع من مطوّر واحد.',
-          '**من لا يرغب في تشغيل Ollama.** بدونه تأتي الإجابات من مزوّد سحابي تضبطه بنفسك.',
+          '**من لا يرغب في تشغيل خادم نماذج محلي.** دون Ollama أو خادم محلي آخر متوافق مع OpenAI تأتي الإجابات من مزوّد بعيد تضبطه بنفسك.',
         ],
       },
       faq: {
@@ -2744,8 +3043,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             a: 'في قاعدة بيانات SQLite واحدة داخل مجلد بيانات التطبيق؛ وعلى Mac هو Application Support/AINotebook بحسب README.',
           },
           {
-            q: 'بماذا يختلف عن Google NotebookLM؟',
-            a: 'يقدّمه README كبديل مجاني لسطح المكتب يعمل دون اتصال مع نماذجك الخاصة، بينما NotebookLM خدمة تستضيفها Google. لم تقارن PromptQuorum الميزات.',
+            q: 'بماذا يختلف عن Google NotebookLM (الذي صار Gemini Notebook)؟',
+            a: 'غيّرت Google اسم NotebookLM إلى Gemini Notebook في 16 يوليو 2026، وما زال خدمة تستضيفها Google. ويقدّم README تطبيق AI Notebook بديلًا مجانيًا لسطح المكتب يمكنه العمل دون اتصال مع نماذجك الخاصة. لم تقارن PromptQuorum الميزات.',
+          },
+          {
+            q: 'هل ينشئ AI Notebook ملخصات صوتية أو بودكاست؟',
+            a: 'لا تذكر قائمة الميزات في README ولا ملاحظات الإصدار 0.15.0 شيئًا من ذلك. ويعلن SurfSense وOpen Notebook عن توليد البودكاست.',
+          },
+          {
+            q: 'هل يثبت الاستشهاد أن الإجابة صحيحة؟',
+            a: 'لا. إنه يبيّن المقطع الذي استخدمه التطبيق فقط؛ افتحه وتأكد أنه يدعم الجملة فعلًا. لم تختبر PromptQuorum دقة الاستشهادات.',
           },
         ],
       },
@@ -2764,6 +3071,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[موقع AI Notebook](https://lukoplt.github.io/AI-notebook) — الميزات وتصريحات الخصوصية وخطوات التثبيت.',
           '[مستودع GitHub](https://github.com/lukoplt/AI-notebook) — README وترخيص MIT والمزوّدون والاستدعاءات الصادرة.',
           '[GitHub Releases](https://github.com/lukoplt/AI-notebook/releases) — المثبّتات وتاريخ صدور الإصدار 0.15.0.',
+          '[Google: NotebookLM → Gemini Notebook](https://blog.google/innovation-and-ai/products/gemini-notebook/notebooklm-gemini-notebook/) — إعلان الاسم الجديد في 16 يوليو 2026.',
+          '[Open Notebook](https://github.com/lfnovo/open-notebook) — README وترخيص MIT للمشروع الذي استُلهم منه AI Notebook.',
+          '[WebSearch.swift](https://github.com/lukoplt/AI-notebook/blob/main/Sources/AINotebookCore/Providers/WebSearch.swift) — البحث الاختياري على الويب والخدمة التي يستدعيها.',
         ],
       },
       relatedReading: {
@@ -2772,7 +3082,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[مراجعة AnythingLLM](/ar/power-local-llm/anythingllm-review) — دردشة مع المستندات ومخزن متجهات مدمج.',
           '[مراجعة Khoj](/ar/power-local-llm/khoj-ai-second-brain-review) — عقل ثانٍ بالذكاء الاصطناعي مستضاف ذاتيًا لمستنداتك.',
-          '[مراجعة Hyperlink (Nexa AI)](/ar/power-local-llm/hyperlink-nexa-review) — بحث بالذكاء الاصطناعي في ملفاتك على الجهاز.',
+          '[مراجعة Hyperlink (Nexa AI)](/ar/power-local-llm/hyperlink-nexa-review) — بحث في الملفات على الجهاز لم يعد متاحًا للتنزيل.',
+          '[مراجعة SurfSense](/ar/power-local-llm/surfsense-review) — وكيل بحث مفتوح المصدر لملفاتك الخاصة.',
           '[مراجعة Ollama](/ar/power-local-llm/ollama-review) — بيئة التشغيل المحلية التي يستخدمها AI Notebook للذكاء الاصطناعي على الجهاز.',
           '[مراجعة LM Studio](/ar/power-local-llm/lm-studio-review) — بديل سطح المكتب لتشغيل النماذج المحلية.',
           '[دليل Local LLM Software Directory الكامل](/ar/directory) — دليل أوسع لأدوات الذكاء الاصطناعي المحلي عبر المنصات.',

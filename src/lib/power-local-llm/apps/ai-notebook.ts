@@ -9,6 +9,7 @@
 // user's opt-in choice. Other outbound calls per README: URLs you add, an optional daily update check against api.github.com, optional web search.
 // Data: one local SQLite database (macOS ~/Library/Application Support/AINotebook/db.sqlite); API keys in the OS credential vault. Known gaps per README: no OCR
 // for scanned PDFs, Excel formulas not evaluated. Not checked: answer quality, retrieval accuracy, network traffic, stability. No hands-on testing by PromptQuorum.
+// Re-checked 2026-12-18: v0.15.0 still latest, last push 2026-10-14, 21 stars; README, release notes and web-search source re-read. Interface languages: English and Czech.
 
 import type { ToolRecord } from './types'
 
@@ -24,7 +25,7 @@ export const app: ToolRecord = {
   license: 'MIT',
   price: 'free', // landing page: "free, open source"
   hardware: { ramGb: null, vramGb: null, cpuOnly: null, variesByModel: true }, // depends on the model you load; README default pair is a ~5 GB download
-  stars: 20, // GitHub API read 2026-11-14
+  stars: 21, // GitHub API read 2026-12-18
   addedDate: '2026-11-14',
   status: 'listed',
   uses: ['docs', 'chat'],
@@ -50,12 +51,12 @@ export const app: ToolRecord = {
   compare: { localLlm: true, multiFormat: true, desktopApp: true },
   reviewSlug: 'ai-notebook-review',
   pqReview: {
-    date: '2026-11-14',
+    date: '2026-12-18',
     version: '0.15.0',
     versionSourceUrl: 'https://github.com/lukoplt/AI-notebook/releases/latest',
   },
   verdict: 'Best for Mac or Windows users who want a free, open-source, NotebookLM-style notebook over their own files and are willing to run Ollama to keep it offline; limited by its early 0.x stage, unsigned installers, no OCR for scanned PDFs, and privacy and answer-quality claims PromptQuorum did not test.',
-  lastVerifiedDate: '2026-11-14',
-  lastUpstreamUpdate: '2026-10-14', // GitHub: release v0.15.0 (2026-10-12) and last push to main (2026-10-14T18:11:26Z); read 2026-11-14
+  lastVerifiedDate: '2026-12-18',
+  lastUpstreamUpdate: '2026-10-14', // GitHub: release v0.15.0 (2026-10-12) and last push to main (2026-10-14T18:11:26Z); read 2026-12-18 (unchanged)
   lastUpstreamUpdateSource: 'https://github.com/lukoplt/AI-notebook',
 }
