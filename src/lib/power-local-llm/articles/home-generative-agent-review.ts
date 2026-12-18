@@ -856,6 +856,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "Sollte ich eine ältere Installation aktualisieren?",
             "a": "Das Änderungsprotokoll nennt Gründe: 3.46.0 verlangt bei aktivierter PIN diese vor zeitverzögerten Befehlen, und 3.46.2 hält die Sprachausgabe über OpenAI am Laufen, auch nachdem OpenAI seine Sprachmodelle am 6. Januar 2027 abgeschaltet hat. Lesen Sie vorher das [Änderungsprotokoll](https://github.com/goruck/home-generative-agent/blob/main/CHANGELOG.md)."
+          },
+          {
+            "q": "Funktioniert Home Generative Agent auf Deutsch?",
+            "a": "Eine deutsche Oberfläche gibt es nicht: Laut der [Konfigurationsanleitung](https://github.com/goruck/home-generative-agent/blob/main/docs/configuration.md) ist Deutsch nicht übersetzt, fehlende Texte erscheinen auf Englisch, und auch die PIN-Abfragen sind bei deutscher Serversprache englisch. Eine PIN in Zahlwörtern zu sprechen ist nur für Englisch, Tschechisch und Russisch dokumentiert. Kamerabeschreibungen kommen auf Englisch, solange Sie die Option für die Beschreibungssprache nicht setzen. Für lokale Sprachausgabe hat das empfohlene [Kokoro-Modell](https://huggingface.co/hexgrad/Kokoro-82M/blob/main/VOICES.md) keine deutsche Stimme; [Speaches](https://github.com/speaches-ai/speaches) kann stattdessen piper nutzen, etwa mit [de_DE-thorsten-medium](https://huggingface.co/speaches-ai/piper-de_DE-thorsten-medium). Geprüft am 18. Dezember 2026; wie gut der Agent Deutsch versteht, wurde nicht getestet."
           }
         ]
       },
@@ -2068,6 +2072,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "古いインストールは更新すべきですか？",
             "a": "変更履歴には理由があります。PINを有効にしている場合、3.46.0では時間差の命令の前にPINを求めるようになり、3.46.2ではOpenAIが2027年1月6日に音声モデルを停止した後も音声合成が動きます。更新前に[変更履歴](https://github.com/goruck/home-generative-agent/blob/main/CHANGELOG.md)を確認してください。"
+          },
+          {
+            "q": "Home Generative Agentは日本語で使えますか？",
+            "a": "[設定ガイド](https://github.com/goruck/home-generative-agent/blob/main/docs/configuration.md)によると、設定画面の日本語訳はなく、未翻訳の文言は英語で表示されます。サーバーの言語が日本語でもPINの確認文は英語です。PINを数の言葉で読み上げる方法は、英語・チェコ語・ロシア語のみが記載されています。カメラ画像の説明は、説明言語のオプションを指定しないと英語になります。ローカルの音声合成では、[Speaches](https://github.com/speaches-ai/speaches)が使う[Kokoroの音声一覧](https://huggingface.co/hexgrad/Kokoro-82M/blob/main/VOICES.md)に日本語の声があります。2026年12月18日に確認した内容で、日本語の理解や音声の品質はテストしていません。"
           }
         ]
       },
@@ -3684,6 +3692,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "이전 설치는 업데이트해야 합니까?",
             "a": "변경 기록에 이유가 있습니다. PIN을 켠 경우 3.46.0은 지연 실행 명령 전에 PIN을 요구하고, 3.46.2는 OpenAI가 2027년 1월 6일 음성 모델을 종료한 뒤에도 OpenAI 음성 합성이 동작하게 합니다. 업데이트 전에 [변경 기록](https://github.com/goruck/home-generative-agent/blob/main/CHANGELOG.md)을 읽으세요."
+          },
+          {
+            "q": "Home Generative Agent를 한국어로 쓸 수 있습니까?",
+            "a": "[설정 가이드](https://github.com/goruck/home-generative-agent/blob/main/docs/configuration.md)에 따르면 한국어 설정 화면은 없어 번역되지 않은 문구는 영어로 표시되며, 서버 언어가 한국어여도 PIN 확인 문구는 영어입니다. PIN을 숫자 단어로 말하는 방식은 영어, 체코어, 러시아어만 문서에 나옵니다. 카메라 이미지 설명은 설명 언어 옵션을 지정하지 않으면 영어로 나옵니다. 로컬 음성 합성도 주의해야 합니다. 권장되는 [Kokoro 모델](https://huggingface.co/hexgrad/Kokoro-82M/blob/main/VOICES.md)에는 한국어 음성이 없고, speaches-ai가 Hugging Face에 올린 piper 모델에서도 한국어 모델을 찾지 못했습니다. 로컬에서 한국어로 말하게 하려면 한국어를 지원하는 다른 TTS 서버나 엔진이 필요합니다. 2026년 12월 18일 확인 기준이며, 에이전트의 한국어 이해 품질은 테스트하지 않았습니다."
           }
         ]
       },

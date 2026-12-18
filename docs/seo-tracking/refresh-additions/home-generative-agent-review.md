@@ -348,3 +348,11 @@ Every removed line was replaced in place by an updated line in the same field; n
 - "LangGraph" was dropped from the meta, Twitter and schema descriptions to fit version and GPU information within budget; LangGraph stays in the intro and overview.
 - PIN prompt languages now include Simplified Chinese (agent/pin_messages.py, changelog 3.45.0).
 - Leads state again that a running Home Assistant is needed; memory rights, Assist API scope, README 2026.12 note and a consent/recording-law sentence added.
+
+## 2026-12-18 (vs origin/main)
+- Funktioniert Home Generative Agent auf Deutsch?
+- Eine deutsche Oberfläche gibt es nicht: Laut der [Konfigurationsanleitung](https://github.com/goruck/home-generative-agent/blob/main/docs/configuration.md) ist Deutsch nicht übersetzt, fehlende Texte erscheinen auf Englisch, und auch die PIN-Abfragen sind bei deutscher Serversprache englisch. Eine P
+- Home Generative Agentは日本語で使えますか？
+- [設定ガイド](https://github.com/goruck/home-generative-agent/blob/main/docs/configuration.md)によると、設定画面の日本語訳はなく、未翻訳の文言は英語で表示されます。サーバーの言語が日本語でもPINの確認文は英語です。PINを数の言葉で読み上げる方法は、英語・チェコ語・ロシア語のみが記載されています。カメラ画像の説明は、説明言語のオプションを指定しないと英語になります。ローカルの音声合成では、[Speaches](https://github.com/speaches-ai/speaches)が使う[Kokoroの
+- Home Generative Agent를 한국어로 쓸 수 있습니까?
+- [설정 가이드](https://github.com/goruck/home-generative-agent/blob/main/docs/configuration.md)에 따르면 한국어 설정 화면은 없어 번역되지 않은 문구는 영어로 표시되며, 서버 언어가 한국어여도 PIN 확인 문구는 영어입니다. PIN을 숫자 단어로 말하는 방식은 영어, 체코어, 러시아어만 문서에 나옵니다. 카메라 이미지 설명은 설명 언어 옵션을 지정하지 않으면 영어로 나옵니다. 로컬 음성 합성도 주의해야 합니다. 권장되는 [Kokoro 모델](https://hugging
