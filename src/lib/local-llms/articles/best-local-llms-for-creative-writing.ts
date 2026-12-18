@@ -158,7 +158,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          '**Gemma 4 31B is the prose pick for a 24 GB GPU.** About 19–20 GB of weights, 256K context, Apache 2.0, and the only model in this guide with a published EQ-Bench Creative Writing v3 score (reported by Featherless: rubric 16.01, Elo 1407.6).',
+          '**Gemma 4 31B is the prose pick for 24 GB.** About 19–20 GB, 256K context, Apache 2.0, and the highest Elo of this guide\'s 24 GB models on EQ-Bench Creative Writing v3, per Featherless (rubric 16.01, Elo 1407.6).',
           '**Qwen3.8-27B is the long-project pick.** 18–19 GB on Ollama, 256K context, Apache 2.0. Its model card does not mention creative writing and no creative score is published, so test its voice on your own scenes.',
           '**Match the model to your memory first.** 8 GB: Qwen3.5 9B. 12 GB: Gemma 4 12B. 16 GB: Mistral Small 3 24B. 24 GB: Gemma 4 31B or Qwen3.8-27B. 48 GB or more: Llama 3.3 70B.',
           '**Older community models are no longer the default.** Fimbulvetr-11B (CC BY-NC 4.0, non-commercial) and Midnight-Rose-70B (a Llama 2 merge) predate the models above; use them only if you prefer their voice.',
@@ -255,7 +255,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'gemma-4-31b',
         title: '#1 Gemma 4 31B: Prose Pick for a 24 GB GPU',
         content: [
-          '**Gemma 4 31B is our first pick for prose on a 24 GB GPU or a 32 GB Mac.** It is a dense 30.7B model (19–20 GB on Ollama) with 256K context under Apache 2.0, and the only model in this guide with a published EQ-Bench Creative Writing v3 result: rubric 16.01, Elo 1407.6, as reported by Featherless.',
+          '**Gemma 4 31B is our first pick for prose on a 24 GB GPU or a 32 GB Mac.** It is a dense 30.7B model (19–20 GB on Ollama) with 256K context under Apache 2.0, and Featherless reports rubric 16.01 and Elo 1407.6 for it on EQ-Bench Creative Writing v3, the highest Elo of any model in this guide that fits 24 GB.',
           'Google\'s model card lists text generation such as poems and scripts as an intended use and recommends temperature 1.0, top-p 0.95, top-k 64. At 19–20 GB the model leaves little room for context on a 24 GB card, so keep the context window modest or choose Gemma 4 26B A4B (16–19 GB), a mixture-of-experts model that activates about 4B parameters per token and scored 1286.9 Elo on the same Featherless list.',
         ],
         columns: [
@@ -361,7 +361,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'On the EQ-Bench Creative Writing v3 list read via [evals.report](https://evals.report/benchmarks/eq-bench?tab=scores) (data snapshot 2026-12-14), Claude Opus 4.7 leads at 2206 Elo, followed by GPT-5.5 at 2035.',
-          'The best open-weight entry on that list is Kimi K2.6 at 1782 Elo. Featherless lists the open models it recommends at that level at 753B (GLM-5.3), 763B (DeepSeek-V4.1-Flash) and 2.8T (Kimi K3) parameters, far beyond the 8–48 GB tiers in this guide.',
+          'The best open-weight entry on that list is Kimi K2.6 at 1782 Elo. Featherless also discusses GLM-5.3 (753B parameters), DeepSeek-V4.1-Flash (763B) and Kimi K3 (2.8T) but gives none of them a creative-writing score; all three are far beyond the 8–48 GB tiers in this guide.',
           '**When local is the right call:** unpublished manuscripts, client work under NDA, offline work, and projects where per-token cost matters.',
           '**Hybrid workflow:** draft and brainstorm locally; use a cloud model only for non-sensitive polish, after checking the provider\'s data terms.',
         ],
@@ -404,7 +404,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'prompting-settings',
         title: 'Settings and Prompts That Improve Local LLM Creative Writing',
         content: [
-          'Five habits change output more than switching models.',
+          'Five habits can change output as much as switching models.',
         ],
         numberedItems: [
           '**Set sampling for prose, not for code.** Vendor defaults: Gemma 4 temperature 1.0, top-p 0.95, top-k 64; Qwen3.8 1.0 / 0.95 / top-k 20 in thinking mode and 0.7 / 0.8 / top-k 20 in non-thinking mode; Hermes 4.3 0.6 / 0.95 / top-k 20. As an editorial starting range, try temperature 0.9–1.1 for prose and 0.7–0.85 for tight dialogue.',
@@ -470,7 +470,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'What is the best local LLM for creative writing?',
-            a: 'Gemma 4 31B and Qwen3.8-27B are the best local starting points in this ranking, and both fit one 24 GB GPU (19–20 GB and 18–19 GB of weights). Gemma 4 31B is the prose pick because it has a published EQ-Bench Creative Writing v3 score; Qwen3.8-27B is the long-project pick. On smaller cards use Gemma 4 12B (12 GB) or Mistral Small 3 24B (16 GB). This is an editorial ranking, so test two candidates on your own scenes.',
+            a: 'Gemma 4 31B and Qwen3.8-27B are the best local starting points in this ranking, and both fit one 24 GB GPU (19–20 GB and 18–19 GB of weights). Gemma 4 31B is the prose pick because, of the models in this guide that fit 24 GB, it ranks highest by Elo on EQ-Bench Creative Writing v3 as reported by Featherless (rubric 16.01, Elo 1407.6); Qwen3.8-27B is the long-project pick. On smaller cards use Gemma 4 12B (12 GB) or Mistral Small 3 24B (16 GB). This is an editorial ranking, so test two candidates on your own scenes.',
           },
           {
             q: 'What is the best local LLM for story writing and novels?',
@@ -494,7 +494,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Does the model remember earlier parts of my story?',
-            a: 'Only within its context window. The models in this guide offer 32K to 256K tokens, but longer context uses more memory, and a model forgets anything outside the window. For long projects, start each session with a short story summary and the character sheet.',
+            a: 'Only within its context window. The main picks in this guide offer 32K to 256K tokens, but longer context uses more memory, and a model forgets anything outside the window. For long projects, start each session with a short story summary and the character sheet.',
           },
           {
             q: 'Can a local LLM replace Claude or ChatGPT for fiction?',
@@ -698,7 +698,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          '**Gemma 4 31B es la opción para prosa en una GPU de 24 GB.** Unos 19–20 GB de pesos, contexto de 256K, Apache 2.0 y el único modelo de esta guía con una puntuación publicada en EQ-Bench Creative Writing v3 (según Featherless: rúbrica 16.01, Elo 1407.6).',
+          '**Gemma 4 31B es la opción para prosa en una GPU de 24 GB.** Unos 19–20 GB de pesos, contexto de 256K, Apache 2.0 y el modelo de esta guía mejor clasificado por Elo en EQ-Bench Creative Writing v3 entre los que caben en 24 GB, según Featherless (rúbrica 16.01, Elo 1407.6).',
           '**Qwen3.8-27B es la opción para proyectos largos.** 18–19 GB en Ollama, contexto de 256K, Apache 2.0. Su ficha de modelo no menciona la escritura creativa y no hay puntuación creativa publicada, así que prueba su voz con tus propias escenas.',
           '**Elige primero según tu memoria.** 8 GB: Qwen3.5 9B. 12 GB: Gemma 4 12B. 16 GB: Mistral Small 3 24B. 24 GB: Gemma 4 31B o Qwen3.8-27B. 48 GB o más: Llama 3.3 70B.',
           '**Los modelos antiguos de la comunidad ya no son la opción por defecto.** Fimbulvetr-11B (CC BY-NC 4.0, no comercial) y Midnight-Rose-70B (una fusión de Llama 2) son anteriores a los modelos de arriba; úsalos solo si prefieres su voz.',
@@ -795,7 +795,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'gemma-4-31b',
         title: '#1 Gemma 4 31B: la opción para prosa en una GPU de 24 GB',
         content: [
-          '**Gemma 4 31B es nuestra primera opción para prosa en una GPU de 24 GB o un Mac de 32 GB.** Es un modelo denso de 30.7B parámetros (19–20 GB en Ollama) con contexto de 256K bajo Apache 2.0, y el único modelo de esta guía con un resultado publicado en EQ-Bench Creative Writing v3: rúbrica 16.01, Elo 1407.6, según Featherless.',
+          '**Gemma 4 31B es nuestra primera opción para prosa en una GPU de 24 GB o un Mac de 32 GB.** Es un modelo denso de 30.7B parámetros (19–20 GB en Ollama) con contexto de 256K bajo Apache 2.0, y el modelo de esta guía mejor clasificado por Elo en EQ-Bench Creative Writing v3 entre los que caben en 24 GB, según Featherless: rúbrica 16.01, Elo 1407.6.',
           'La ficha de modelo de Google menciona la generación de texto, como poemas y guiones, entre sus usos previstos y recomienda temperatura 1.0, top-p 0.95 y top-k 64. Con 19–20 GB queda poco margen para el contexto en una tarjeta de 24 GB, así que mantén la ventana de contexto moderada o elige Gemma 4 26B A4B (16–19 GB), un modelo de mezcla de expertos que activa unos 4B parámetros por token y obtuvo 1286.9 Elo en la misma lista de Featherless.',
         ],
         columns: [
@@ -901,7 +901,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'En la lista EQ-Bench Creative Writing v3 consultada vía [evals.report](https://evals.report/benchmarks/eq-bench?tab=scores) (datos del 2026-12-14), Claude Opus 4.7 lidera con 2206 Elo, seguido de GPT-5.5 con 2035.',
-          'La mejor entrada de pesos abiertos de esa lista es Kimi K2.6 con 1782 Elo. Featherless indica para los modelos abiertos que recomienda a ese nivel 753B (GLM-5.3), 763B (DeepSeek-V4.1-Flash) y 2.8T (Kimi K3) parámetros, muy por encima de los niveles de 8 a 48 GB de esta guía.',
+          'La mejor entrada de pesos abiertos de esa lista es Kimi K2.6 con 1782 Elo. Featherless también trata GLM-5.3 (753B parámetros), DeepSeek-V4.1-Flash (763B) y Kimi K3 (2.8T), pero no da a ninguno una puntuación de escritura creativa; los tres quedan muy por encima de los niveles de 8 a 48 GB de esta guía.',
           '**Cuándo conviene lo local:** manuscritos inéditos, trabajo para clientes bajo NDA, trabajo sin conexión y proyectos en los que importa el coste por token.',
           '**Flujo híbrido:** esboza y haz lluvia de ideas en local; usa un modelo en la nube solo para el pulido de textos no sensibles, tras revisar las condiciones de datos del proveedor.',
         ],
@@ -944,7 +944,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'prompting-settings',
         title: 'Ajustes y prompts que mejoran la escritura creativa con LLM locales',
         content: [
-          'Cinco hábitos cambian el resultado más que cambiar de modelo.',
+          'Cinco hábitos pueden cambiar el resultado tanto como cambiar de modelo.',
         ],
         numberedItems: [
           '**Configura el muestreo para prosa, no para código.** Valores de los fabricantes: Gemma 4 temperatura 1.0, top-p 0.95, top-k 64; Qwen3.8 1.0 / 0.95 / top-k 20 en modo de pensamiento y 0.7 / 0.8 / top-k 20 sin pensamiento; Hermes 4.3 0.6 / 0.95 / top-k 20. Como rango editorial de partida, prueba temperatura 0.9–1.1 para prosa y 0.7–0.85 para diálogos ajustados.',
@@ -1010,7 +1010,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: '¿Cuál es el mejor LLM local para escritura creativa?',
-            a: 'Gemma 4 31B y Qwen3.8-27B son los mejores puntos de partida locales de este ranking, y ambos caben en una GPU de 24 GB (19–20 GB y 18–19 GB de pesos). Gemma 4 31B es la opción para prosa porque tiene una puntuación publicada en EQ-Bench Creative Writing v3; Qwen3.8-27B es la opción para proyectos largos. En tarjetas más pequeñas usa Gemma 4 12B (12 GB) o Mistral Small 3 24B (16 GB). Es un ranking editorial: prueba dos candidatos con tus propias escenas.',
+            a: 'Gemma 4 31B y Qwen3.8-27B son los mejores puntos de partida locales de este ranking, y ambos caben en una GPU de 24 GB (19–20 GB y 18–19 GB de pesos). Gemma 4 31B es la opción para prosa porque, entre los modelos de esta guía que caben en 24 GB, es el mejor clasificado por Elo en EQ-Bench Creative Writing v3 según Featherless (rúbrica 16.01, Elo 1407.6); Qwen3.8-27B es la opción para proyectos largos. En tarjetas más pequeñas usa Gemma 4 12B (12 GB) o Mistral Small 3 24B (16 GB). Es un ranking editorial: prueba dos candidatos con tus propias escenas.',
           },
           {
             q: '¿Cuál es el mejor LLM local para escribir relatos y novelas?',
@@ -1034,7 +1034,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿El modelo recuerda las partes anteriores de mi historia?',
-            a: 'Solo dentro de su ventana de contexto. Los modelos de esta guía ofrecen de 32K a 256K tokens, pero un contexto mayor usa más memoria, y el modelo olvida lo que queda fuera de la ventana. En proyectos largos, empieza cada sesión con un breve resumen de la historia y la ficha de personajes.',
+            a: 'Solo dentro de su ventana de contexto. Las opciones principales de esta guía ofrecen de 32K a 256K tokens, pero un contexto mayor usa más memoria, y el modelo olvida lo que queda fuera de la ventana. En proyectos largos, empieza cada sesión con un breve resumen de la historia y la ficha de personajes.',
           },
           {
             q: '¿Puede un LLM local sustituir a Claude o ChatGPT en ficción?',
@@ -1238,7 +1238,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          '**Gemma 4 31B هو خيار النثر لبطاقة GPU بذاكرة 24 GB.** نحو 19–20 GB من الأوزان، وسياق 256K، ورخصة Apache 2.0، وهو النموذج الوحيد في هذا الدليل الذي له درجة منشورة في EQ-Bench Creative Writing v3 (بحسب Featherless: المعيار 16.01، وElo 1407.6).',
+          '**Gemma 4 31B هو خيار النثر لبطاقة GPU بذاكرة 24 GB.** نحو 19–20 GB من الأوزان، وسياق 256K، ورخصة Apache 2.0، وهو أعلى نماذج هذا الدليل التي تتسع لها 24 GB ترتيبًا حسب Elo في EQ-Bench Creative Writing v3، بحسب Featherless (المعيار 16.01، وElo 1407.6).',
           '**Qwen3.8-27B هو خيار المشاريع الطويلة.** حجمه 18–19 GB على Ollama، وسياقه 256K، ورخصته Apache 2.0. لا تذكر بطاقة النموذج الكتابة الإبداعية ولا توجد درجة إبداعية منشورة، لذا جرّب أسلوبه على مشاهدك.',
           '**اختر حسب ذاكرتك أولًا.** 8 GB: Qwen3.5 9B. 12 GB: Gemma 4 12B. 16 GB: Mistral Small 3 24B. 24 GB: Gemma 4 31B أو Qwen3.8-27B. 48 GB فأكثر: Llama 3.3 70B.',
           '**لم تعد نماذج المجتمع القديمة هي الخيار الافتراضي.** Fimbulvetr-11B (رخصة CC BY-NC 4.0، غير تجارية) وMidnight-Rose-70B (دمج مبني على Llama 2) أقدم من النماذج أعلاه؛ استخدمهما فقط إذا فضّلت أسلوبهما.',
@@ -1335,7 +1335,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'gemma-4-31b',
         title: '#1 Gemma 4 31B: خيار النثر لبطاقة GPU بذاكرة 24 GB',
         content: [
-          '**Gemma 4 31B هو خيارنا الأول للنثر على بطاقة GPU بذاكرة 24 GB أو جهاز Mac بذاكرة 32 GB.** هو نموذج كثيف بحجم 30.7B معامل (19–20 GB على Ollama) بسياق 256K ورخصة Apache 2.0، وهو النموذج الوحيد في هذا الدليل الذي له نتيجة منشورة في EQ-Bench Creative Writing v3: المعيار 16.01 وElo 1407.6، بحسب Featherless.',
+          '**Gemma 4 31B هو خيارنا الأول للنثر على بطاقة GPU بذاكرة 24 GB أو جهاز Mac بذاكرة 32 GB.** هو نموذج كثيف بحجم 30.7B معامل (19–20 GB على Ollama) بسياق 256K ورخصة Apache 2.0، وهو أعلى نماذج هذا الدليل التي تتسع لها 24 GB ترتيبًا حسب Elo في EQ-Bench Creative Writing v3، بحسب Featherless: المعيار 16.01 وElo 1407.6.',
           'تذكر بطاقة نموذج Google توليد النصوص، مثل القصائد والسيناريوهات، ضمن الاستخدامات المقصودة وتوصي بدرجة حرارة 1.0 وtop-p 0.95 وtop-k 64. مع 19–20 GB تبقى مساحة قليلة للسياق على بطاقة 24 GB، لذا أبقِ نافذة السياق معتدلة أو اختر Gemma 4 26B A4B (16–19 GB)، وهو نموذج مزيج خبراء ينشّط نحو 4B معامل لكل رمز وسجّل 1286.9 Elo في قائمة Featherless نفسها.',
         ],
         columns: [
@@ -1441,7 +1441,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'في قائمة EQ-Bench Creative Writing v3 المقروءة عبر [evals.report](https://evals.report/benchmarks/eq-bench?tab=scores) (بيانات 2026-12-14) يتصدر Claude Opus 4.7 بـ 2206 Elo، يليه GPT-5.5 بـ 2035.',
-          'أفضل نموذج مفتوح الأوزان في تلك القائمة هو Kimi K2.6 بـ 1782 Elo. وتذكر Featherless للنماذج المفتوحة التي توصي بها عند هذا المستوى أحجامًا قدرها 753B (GLM-5.3) و763B (DeepSeek-V4.1-Flash) و2.8T (Kimi K3) معامل، أي أعلى بكثير من فئات 8 إلى 48 GB في هذا الدليل.',
+          'أفضل نموذج مفتوح الأوزان في تلك القائمة هو Kimi K2.6 بـ 1782 Elo. وتتناول Featherless أيضًا GLM-5.3 (753B معامل) وDeepSeek-V4.1-Flash (763B) وKimi K3 (2.8T)، لكنها لا تعطي أيًّا منها درجة في الكتابة الإبداعية؛ والثلاثة أعلى بكثير من فئات 8 إلى 48 GB في هذا الدليل.',
           '**متى يكون المحلي هو الخيار الصحيح:** مخطوطات غير منشورة، وأعمال العملاء الخاضعة لاتفاقية NDA، والعمل دون اتصال، والمشاريع التي تهمّ فيها تكلفة الرمز.',
           '**سير العمل الهجين:** اكتب المسوّدات وولّد الأفكار محليًا؛ واستخدم نموذجًا سحابيًا فقط لصقل النصوص غير الحساسة بعد مراجعة شروط البيانات لدى المزوّد.',
         ],
@@ -1484,7 +1484,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'prompting-settings',
         title: 'إعدادات ومطالبات تحسّن الكتابة الإبداعية بنماذج LLM المحلية',
         content: [
-          'خمس عادات تغيّر الناتج أكثر من تبديل النموذج.',
+          'خمس عادات يمكن أن تغيّر الناتج بقدر تبديل النموذج.',
         ],
         numberedItems: [
           '**اضبط أخذ العينات للنثر لا للبرمجة.** القيم الافتراضية لدى المطوّرين: Gemma 4 درجة حرارة 1.0 وtop-p 0.95 وtop-k 64؛ Qwen3.8 القيم 1.0 / 0.95 / top-k 20 في وضع التفكير و0.7 / 0.8 / top-k 20 دون تفكير؛ Hermes 4.3 القيم 0.6 / 0.95 / top-k 20. وكنطاق تحريري للبدء جرّب درجة حرارة 0.9–1.1 للنثر و0.7–0.85 للحوار المحكم.',
@@ -1550,7 +1550,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'ما أفضل LLM محلي للكتابة الإبداعية؟',
-            a: 'يُعد Gemma 4 31B وQwen3.8-27B أفضل نقطتي بداية محليتين في هذا الترتيب، ويعمل كلاهما على GPU بذاكرة 24 GB (أوزان بحجم 19–20 GB و18–19 GB). Gemma 4 31B هو خيار النثر لأن له درجة منشورة في EQ-Bench Creative Writing v3؛ أما Qwen3.8-27B فهو خيار المشاريع الطويلة. على البطاقات الأصغر استخدم Gemma 4 12B (12 GB) أو Mistral Small 3 24B (16 GB). هذا ترتيب تحريري، لذا جرّب مرشحَين على مشاهدك الخاصة.',
+            a: 'يُعد Gemma 4 31B وQwen3.8-27B أفضل نقطتي بداية محليتين في هذا الترتيب، ويعمل كلاهما على GPU بذاكرة 24 GB (أوزان بحجم 19–20 GB و18–19 GB). Gemma 4 31B هو خيار النثر لأنه أعلى نماذج هذا الدليل التي تتسع لها 24 GB ترتيبًا حسب Elo في EQ-Bench Creative Writing v3 بحسب Featherless (المعيار 16.01، وElo 1407.6)؛ أما Qwen3.8-27B فهو خيار المشاريع الطويلة. على البطاقات الأصغر استخدم Gemma 4 12B (12 GB) أو Mistral Small 3 24B (16 GB). هذا ترتيب تحريري، لذا جرّب مرشحَين على مشاهدك الخاصة.',
           },
           {
             q: 'ما أفضل LLM محلي لكتابة القصص والروايات؟',
@@ -1574,7 +1574,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'هل يتذكر النموذج الأجزاء السابقة من قصتي؟',
-            a: 'فقط داخل نافذة السياق. تقدّم نماذج هذا الدليل من 32K إلى 256K رمز، لكن السياق الأطول يستهلك ذاكرة أكثر، وينسى النموذج كل ما هو خارج النافذة. في المشاريع الطويلة ابدأ كل جلسة بملخص قصير للقصة وبطاقة الشخصيات.',
+            a: 'فقط داخل نافذة السياق. تقدّم الخيارات الرئيسية في هذا الدليل من 32K إلى 256K رمز، لكن السياق الأطول يستهلك ذاكرة أكثر، وينسى النموذج كل ما هو خارج النافذة. في المشاريع الطويلة ابدأ كل جلسة بملخص قصير للقصة وبطاقة الشخصيات.',
           },
           {
             q: 'هل يمكن أن يحل LLM محلي محل Claude أو ChatGPT في الخيال؟',
@@ -1778,7 +1778,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          '**O Gemma 4 31B é a escolha de prosa para uma GPU de 24 GB.** Cerca de 19–20 GB de pesos, contexto de 256K, Apache 2.0 e o único modelo deste guia com pontuação publicada no EQ-Bench Creative Writing v3 (segundo a Featherless: rubrica 16.01, Elo 1407.6).',
+          '**O Gemma 4 31B é a escolha de prosa para uma GPU de 24 GB.** Cerca de 19–20 GB de pesos, contexto de 256K, Apache 2.0 e o modelo deste guia mais bem colocado por Elo no EQ-Bench Creative Writing v3 entre os que cabem em 24 GB, segundo a Featherless (rubrica 16.01, Elo 1407.6).',
           '**O Qwen3.8-27B é a escolha para projetos longos.** 18–19 GB no Ollama, contexto de 256K, Apache 2.0. A ficha do modelo não menciona escrita criativa e não há pontuação criativa publicada; teste a voz dele com suas próprias cenas.',
           '**Escolha primeiro pela memória.** 8 GB: Qwen3.5 9B. 12 GB: Gemma 4 12B. 16 GB: Mistral Small 3 24B. 24 GB: Gemma 4 31B ou Qwen3.8-27B. 48 GB ou mais: Llama 3.3 70B.',
           '**Modelos antigos da comunidade deixaram de ser o padrão.** Fimbulvetr-11B (CC BY-NC 4.0, não comercial) e Midnight-Rose-70B (uma mescla de Llama 2) são anteriores aos modelos acima; use-os só se preferir a voz deles.',
@@ -1875,7 +1875,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'gemma-4-31b',
         title: '#1 Gemma 4 31B: escolha de prosa para uma GPU de 24 GB',
         content: [
-          '**O Gemma 4 31B é nossa primeira escolha para prosa em uma GPU de 24 GB ou um Mac de 32 GB.** É um modelo denso de 30.7B parâmetros (19–20 GB no Ollama) com contexto de 256K sob Apache 2.0, e o único modelo deste guia com resultado publicado no EQ-Bench Creative Writing v3: rubrica 16.01, Elo 1407.6, segundo a Featherless.',
+          '**O Gemma 4 31B é nossa primeira escolha para prosa em uma GPU de 24 GB ou um Mac de 32 GB.** É um modelo denso de 30.7B parâmetros (19–20 GB no Ollama) com contexto de 256K sob Apache 2.0, e o modelo deste guia mais bem colocado por Elo no EQ-Bench Creative Writing v3 entre os que cabem em 24 GB, segundo a Featherless: rubrica 16.01, Elo 1407.6.',
           'A ficha do modelo do Google lista geração de texto, como poemas e roteiros, entre os usos previstos e recomenda temperatura 1.0, top-p 0.95 e top-k 64. Com 19–20 GB sobra pouco espaço para contexto em uma placa de 24 GB; por isso mantenha a janela de contexto moderada ou escolha o Gemma 4 26B A4B (16–19 GB), um modelo de mistura de especialistas que ativa cerca de 4B parâmetros por token e marcou 1286.9 Elo na mesma lista da Featherless.',
         ],
         columns: [
@@ -1981,7 +1981,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Na lista EQ-Bench Creative Writing v3 consultada via [evals.report](https://evals.report/benchmarks/eq-bench?tab=scores) (dados de 2026-12-14), o Claude Opus 4.7 lidera com 2206 Elo, seguido pelo GPT-5.5 com 2035.',
-          'A melhor entrada de pesos abertos dessa lista é o Kimi K2.6, com 1782 Elo. A Featherless indica, para os modelos abertos que recomenda nesse nível, 753B (GLM-5.3), 763B (DeepSeek-V4.1-Flash) e 2.8T (Kimi K3) parâmetros, muito acima das faixas de 8 a 48 GB deste guia.',
+          'A melhor entrada de pesos abertos dessa lista é o Kimi K2.6, com 1782 Elo. A Featherless também aborda GLM-5.3 (753B parâmetros), DeepSeek-V4.1-Flash (763B) e Kimi K3 (2.8T), mas não dá a nenhum deles pontuação de escrita criativa; os três ficam muito acima das faixas de 8 a 48 GB deste guia.',
           '**Quando o local é a escolha certa:** manuscritos inéditos, trabalho para clientes sob NDA, trabalho offline e projetos em que o custo por token pesa.',
           '**Fluxo híbrido:** esboce e faça brainstorming localmente; use um modelo na nuvem apenas para o polimento de textos não sensíveis, depois de conferir os termos de dados do provedor.',
         ],
@@ -2024,7 +2024,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'prompting-settings',
         title: 'Ajustes e prompts que melhoram a escrita criativa com LLMs locais',
         content: [
-          'Cinco hábitos mudam mais o resultado do que trocar de modelo.',
+          'Cinco hábitos podem mudar o resultado tanto quanto trocar de modelo.',
         ],
         numberedItems: [
           '**Ajuste a amostragem para prosa, não para código.** Valores dos fabricantes: Gemma 4 temperatura 1.0, top-p 0.95, top-k 64; Qwen3.8 1.0 / 0.95 / top-k 20 no modo de raciocínio e 0.7 / 0.8 / top-k 20 sem raciocínio; Hermes 4.3 0.6 / 0.95 / top-k 20. Como faixa editorial inicial, experimente temperatura 0.9–1.1 para prosa e 0.7–0.85 para diálogos enxutos.',
@@ -2090,7 +2090,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Qual é o melhor LLM local para escrita criativa?',
-            a: 'Gemma 4 31B e Qwen3.8-27B são os melhores pontos de partida locais deste ranking, e ambos cabem em uma GPU de 24 GB (19–20 GB e 18–19 GB de pesos). O Gemma 4 31B é a escolha de prosa porque tem pontuação publicada no EQ-Bench Creative Writing v3; o Qwen3.8-27B é a escolha para projetos longos. Em placas menores use Gemma 4 12B (12 GB) ou Mistral Small 3 24B (16 GB). O ranking é editorial: teste dois candidatos com suas próprias cenas.',
+            a: 'Gemma 4 31B e Qwen3.8-27B são os melhores pontos de partida locais deste ranking, e ambos cabem em uma GPU de 24 GB (19–20 GB e 18–19 GB de pesos). O Gemma 4 31B é a escolha de prosa porque, entre os modelos deste guia que cabem em 24 GB, é o mais bem colocado por Elo no EQ-Bench Creative Writing v3 segundo a Featherless (rubrica 16.01, Elo 1407.6); o Qwen3.8-27B é a escolha para projetos longos. Em placas menores use Gemma 4 12B (12 GB) ou Mistral Small 3 24B (16 GB). O ranking é editorial: teste dois candidatos com suas próprias cenas.',
           },
           {
             q: 'Qual é o melhor LLM local para escrever contos e romances?',
@@ -2114,7 +2114,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'O modelo lembra das partes anteriores da minha história?',
-            a: 'Somente dentro da janela de contexto. Os modelos deste guia oferecem de 32K a 256K tokens, mas um contexto maior usa mais memória, e o modelo esquece o que fica fora da janela. Em projetos longos, comece cada sessão com um resumo curto da história e a ficha de personagens.',
+            a: 'Somente dentro da janela de contexto. As principais escolhas deste guia oferecem de 32K a 256K tokens, mas um contexto maior usa mais memória, e o modelo esquece o que fica fora da janela. Em projetos longos, comece cada sessão com um resumo curto da história e a ficha de personagens.',
           },
           {
             q: 'Um LLM local pode substituir o Claude ou o ChatGPT na ficção?',
@@ -2215,7 +2215,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     twitterDescription: 'Beste lokale LLMs für kreatives Schreiben 2026 nach VRAM: Gemma 4 31B, Qwen3.8-27B, Gemma 4 12B, Mistral Small 3 24B, Llama 3.3 70B. Mit Lizenzen und Ollama-Tags.',
     heroImage: '/images/best-local-llms-for-creative-writing-hero-de.webp',
     publishDate: '2026-04-04',
-    leadAnswerBlock: '**Gemma 4 31B und Qwen3.8-27B sind die lokalen Startmodelle für kreatives Schreiben; beide passen auf eine 24-GB-GPU.** Gemma 4 31B für Prosa, Qwen3.8-27B für lange Projekte. Redaktionelle Rangliste, kein PromptQuorum-Test.',
+    leadAnswerBlock: '**Gemma 4 31B und Qwen3.8-27B eignen sich als lokale Startmodelle für kreatives Schreiben; beide passen auf eine 24-GB-GPU.** Gemma 4 31B für Prosa, Qwen3.8-27B für lange Projekte. Redaktionelle Rangliste, kein PromptQuorum-Test.',
     audience: 'Einsteiger, die ihr erstes lokales LLM auf Consumer-Hardware betreiben',
     dateModified: '2026-12-18',
     readTime: '9 Min. Lesezeit',
@@ -2318,7 +2318,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          '**Gemma 4 31B ist die Prosa-Wahl für 24 GB.** Rund 19–20 GB, 256K Kontext, Apache 2.0, einziges Modell hier mit veröffentlichtem EQ-Bench-Wert (laut Featherless: Rubrik 16,01, Elo 1407,6).',
+          '**Gemma 4 31B ist die Prosa-Wahl für 24 GB.** Rund 19–20 GB, 256K Kontext, Apache 2.0, laut Featherless nach Elo das höchstplatzierte 24-GB-taugliche Modell hier im EQ-Bench-Creative-Writing-v3 (Rubrik 16,01, Elo 1407,6).',
           '**Qwen3.8-27B ist die Wahl für lange Projekte.** 18–19 GB bei Ollama, 256K Kontext, Apache 2.0. Die Modellkarte erwähnt kreatives Schreiben nicht, und es gibt keinen veröffentlichten Kreativwert; prüfen Sie den Stil an eigenen Szenen.',
           '**Wählen Sie zuerst nach Speicher.** 8 GB: Qwen3.5 9B. 12 GB: Gemma 4 12B. 16 GB: Mistral Small 3 24B. 24 GB: Gemma 4 31B oder Qwen3.8-27B. Ab 48 GB: Llama 3.3 70B.',
           '**Ältere Community-Modelle sind nicht mehr die Standardwahl.** Fimbulvetr-11B (CC BY-NC 4.0, nicht kommerziell) und Midnight-Rose-70B (ein Llama-2-Merge) sind älter als die obigen Modelle; nutzen Sie sie nur, wenn Ihnen ihr Stil besser gefällt.',
@@ -2415,7 +2415,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'gemma-4-31b',
         title: '#1 Gemma 4 31B: Prosa-Wahl für eine 24-GB-GPU',
         content: [
-          '**Gemma 4 31B ist unsere erste Wahl für Prosa auf einer 24-GB-GPU oder einem 32-GB-Mac.** Es ist ein dichtes Modell mit 30,7B Parametern (19–20 GB bei Ollama) und 256K Kontext unter Apache 2.0 und das einzige Modell in diesem Ratgeber mit veröffentlichtem EQ-Bench-Creative-Writing-v3-Ergebnis: Rubrik 16,01, Elo 1407,6, laut Featherless.',
+          '**Gemma 4 31B ist unsere erste Wahl für Prosa auf einer 24-GB-GPU oder einem 32-GB-Mac.** Es ist ein dichtes Modell mit 30,7B Parametern (19–20 GB bei Ollama) und 256K Kontext unter Apache 2.0 und laut Featherless nach Elo das höchstplatzierte Modell dieses Ratgebers im EQ-Bench-Creative-Writing-v3, das in 24 GB passt: Rubrik 16,01, Elo 1407,6.',
           'Die Modellkarte von Google nennt Textgenerierung wie Gedichte und Skripte als vorgesehenen Einsatz und empfiehlt Temperatur 1,0, top-p 0,95, top-k 64. Mit 19–20 GB bleibt auf einer 24-GB-Karte wenig Platz für Kontext; halten Sie das Kontextfenster daher moderat oder wählen Sie Gemma 4 26B A4B (16–19 GB), ein Mixture-of-Experts-Modell, das pro Token etwa 4B Parameter aktiviert und in derselben Featherless-Liste 1286,9 Elo erreichte.',
         ],
         columns: [
@@ -2521,7 +2521,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'In der EQ-Bench-Creative-Writing-v3-Liste über [evals.report](https://evals.report/benchmarks/eq-bench?tab=scores) (Datenstand 2026-12-14) führt Claude Opus 4.7 mit 2206 Elo, gefolgt von GPT-5.5 mit 2035.',
-          'Der beste Open-Weight-Eintrag der Liste ist Kimi K2.6 mit 1782 Elo. Featherless nennt für die offenen Modelle, die es auf diesem Niveau empfiehlt, 753B (GLM-5.3), 763B (DeepSeek-V4.1-Flash) und 2,8T (Kimi K3) Parameter, weit jenseits der Speicherstufen von 8 bis 48 GB in diesem Ratgeber.',
+          'Der beste Open-Weight-Eintrag der Liste ist Kimi K2.6 mit 1782 Elo. Featherless behandelt außerdem GLM-5.3 (753B Parameter), DeepSeek-V4.1-Flash (763B) und Kimi K3 (2,8T), gibt aber keinem davon einen Wert für kreatives Schreiben; alle drei liegen weit jenseits der Speicherstufen von 8 bis 48 GB in diesem Ratgeber.',
           '**Wann lokal die richtige Wahl ist:** unveröffentlichte Manuskripte, Kundenarbeit unter NDA, Offline-Arbeit und Projekte, bei denen Kosten pro Token zählen.',
           '**Hybrid-Workflow:** Entwerfen und Brainstorming lokal; ein Cloud-Modell nur für unkritisches Polishing, nachdem Sie die Datenbedingungen des Anbieters geprüft haben.',
         ],
@@ -2564,7 +2564,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'prompting-settings',
         title: 'Einstellungen und Prompts, die lokales kreatives Schreiben verbessern',
         content: [
-          'Fünf Gewohnheiten verändern das Ergebnis stärker als ein Modellwechsel.',
+          'Fünf Gewohnheiten können das Ergebnis so stark verändern wie ein Modellwechsel.',
         ],
         numberedItems: [
           '**Stellen Sie das Sampling auf Prosa ein, nicht auf Code.** Herstellervorgaben: Gemma 4 Temperatur 1,0, top-p 0,95, top-k 64; Qwen3.8 1,0 / 0,95 / top-k 20 im Thinking-Modus und 0,7 / 0,8 / top-k 20 im Nicht-Thinking-Modus; Hermes 4.3 0,6 / 0,95 / top-k 20. Als redaktionellen Startbereich probieren Sie Temperatur 0,9–1,1 für Prosa und 0,7–0,85 für knappe Dialoge.',
@@ -2630,7 +2630,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Welches lokale LLM ist das beste für kreatives Schreiben?',
-            a: 'Gemma 4 31B und Qwen3.8-27B sind in dieser Rangliste die besten lokalen Startpunkte, und beide passen auf eine 24-GB-GPU (19–20 GB bzw. 18–19 GB Gewichte). Gemma 4 31B ist die Prosa-Wahl, weil es einen veröffentlichten EQ-Bench-Creative-Writing-v3-Wert hat; Qwen3.8-27B ist die Wahl für lange Projekte. Auf kleineren Karten eignen sich Gemma 4 12B (12 GB) oder Mistral Small 3 24B (16 GB). Es ist eine redaktionelle Rangliste: Testen Sie zwei Kandidaten an eigenen Szenen.',
+            a: 'Gemma 4 31B und Qwen3.8-27B sind in dieser Rangliste die besten lokalen Startpunkte, und beide passen auf eine 24-GB-GPU (19–20 GB bzw. 18–19 GB Gewichte). Gemma 4 31B ist die Prosa-Wahl, weil es laut Featherless unter den Modellen dieses Ratgebers, die in 24 GB passen, im EQ-Bench-Creative-Writing-v3 nach Elo am höchsten steht (Rubrik 16,01, Elo 1407,6); Qwen3.8-27B ist die Wahl für lange Projekte. Auf kleineren Karten eignen sich Gemma 4 12B (12 GB) oder Mistral Small 3 24B (16 GB). Es ist eine redaktionelle Rangliste: Testen Sie zwei Kandidaten an eigenen Szenen.',
           },
           {
             q: 'Welches lokale LLM eignet sich am besten für Geschichten und Romane?',
@@ -2654,7 +2654,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Erinnert sich das Modell an frühere Teile meiner Geschichte?',
-            a: 'Nur innerhalb seines Kontextfensters. Die Modelle in diesem Ratgeber bieten 32K bis 256K Token, doch längerer Kontext braucht mehr Speicher, und ein Modell vergisst alles außerhalb des Fensters. Beginnen Sie bei langen Projekten jede Sitzung mit einer kurzen Zusammenfassung der Geschichte und dem Figurensteckbrief.',
+            a: 'Nur innerhalb seines Kontextfensters. Die Hauptempfehlungen dieses Ratgebers bieten 32K bis 256K Token, doch längerer Kontext braucht mehr Speicher, und ein Modell vergisst alles außerhalb des Fensters. Beginnen Sie bei langen Projekten jede Sitzung mit einer kurzen Zusammenfassung der Geschichte und dem Figurensteckbrief.',
           },
           {
             q: 'Kann ein lokales LLM Claude oder ChatGPT für Fiktion ersetzen?',
@@ -2858,7 +2858,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          '**Gemma 4 31B est le choix prose pour un GPU de 24 Go.** Environ 19–20 Go de poids, contexte de 256K, Apache 2.0, et le seul modèle de ce guide avec un score EQ-Bench Creative Writing v3 publié (selon Featherless : rubrique 16.01, Elo 1407.6).',
+          '**Gemma 4 31B est le choix prose sur 24 Go.** Environ 19–20 Go, 256K, Apache 2.0, et le meilleur Elo des modèles 24 Go de ce guide sur EQ-Bench Creative Writing v3, selon Featherless (rubrique 16.01, Elo 1407.6).',
           '**Qwen3.8-27B est le choix pour les projets longs.** 18–19 Go sur Ollama, contexte de 256K, Apache 2.0. Sa fiche de modèle ne mentionne pas l\'écriture créative et aucun score créatif n\'est publié : testez sa voix sur vos propres scènes.',
           '**Choisissez d\'abord selon votre mémoire.** 8 Go : Qwen3.5 9B. 12 Go : Gemma 4 12B. 16 Go : Mistral Small 3 24B. 24 Go : Gemma 4 31B ou Qwen3.8-27B. 48 Go ou plus : Llama 3.3 70B.',
           '**Les anciens modèles communautaires ne sont plus le choix par défaut.** Fimbulvetr-11B (CC BY-NC 4.0, non commercial) et Midnight-Rose-70B (une fusion de Llama 2) sont antérieurs aux modèles ci-dessus ; ne les utilisez que si vous préférez leur voix.',
@@ -2955,7 +2955,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'gemma-4-31b',
         title: '#1 Gemma 4 31B : le choix prose pour un GPU de 24 Go',
         content: [
-          '**Gemma 4 31B est notre premier choix pour la prose sur un GPU de 24 Go ou un Mac de 32 Go.** C\'est un modèle dense de 30.7B paramètres (19–20 Go sur Ollama) avec un contexte de 256K sous Apache 2.0, et le seul modèle de ce guide avec un résultat EQ-Bench Creative Writing v3 publié : rubrique 16.01, Elo 1407.6, selon Featherless.',
+          '**Gemma 4 31B est notre premier choix pour la prose sur un GPU de 24 Go ou un Mac de 32 Go.** C\'est un modèle dense de 30.7B paramètres (19–20 Go sur Ollama) avec un contexte de 256K sous Apache 2.0, et le modèle de ce guide le mieux classé à l\'Elo sur EQ-Bench Creative Writing v3 parmi ceux qui tiennent sur 24 Go, selon Featherless : rubrique 16.01, Elo 1407.6.',
           'La fiche de modèle de Google cite la génération de texte, comme les poèmes et les scénarios, parmi les usages prévus et recommande une température de 1.0, top-p 0.95, top-k 64. Avec 19–20 Go, il reste peu de place pour le contexte sur une carte de 24 Go : gardez une fenêtre de contexte modérée ou choisissez Gemma 4 26B A4B (16–19 Go), un modèle à mélange d\'experts qui active environ 4B paramètres par token et a obtenu 1286.9 Elo dans la même liste Featherless.',
         ],
         columns: [
@@ -3061,7 +3061,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Dans la liste EQ-Bench Creative Writing v3 consultée via [evals.report](https://evals.report/benchmarks/eq-bench?tab=scores) (données du 2026-12-14), Claude Opus 4.7 mène avec 2206 Elo, suivi de GPT-5.5 avec 2035.',
-          'La meilleure entrée à poids ouverts de cette liste est Kimi K2.6 avec 1782 Elo. Featherless indique pour les modèles ouverts qu\'il recommande à ce niveau 753B (GLM-5.3), 763B (DeepSeek-V4.1-Flash) et 2.8T (Kimi K3) paramètres, très au-delà des paliers de 8 à 48 Go de ce guide.',
+          'La meilleure entrée à poids ouverts de cette liste est Kimi K2.6 avec 1782 Elo. Featherless traite aussi GLM-5.3 (753B paramètres), DeepSeek-V4.1-Flash (763B) et Kimi K3 (2.8T), mais ne donne à aucun d\'eux un score d\'écriture créative ; tous trois sont très au-delà des paliers de 8 à 48 Go de ce guide.',
           '**Quand le local s\'impose :** manuscrits inédits, travaux clients sous NDA, travail hors ligne et projets où le coût par token compte.',
           '**Flux hybride :** rédigez et faites du brainstorming en local ; n\'utilisez un modèle cloud que pour le polissage de textes non sensibles, après avoir vérifié les conditions de traitement des données du fournisseur.',
         ],
@@ -3104,7 +3104,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'prompting-settings',
         title: 'Réglages et prompts qui améliorent l\'écriture créative avec un LLM local',
         content: [
-          'Cinq habitudes changent davantage le résultat que le changement de modèle.',
+          'Cinq habitudes peuvent changer le résultat autant qu\'un changement de modèle.',
         ],
         numberedItems: [
           '**Réglez l\'échantillonnage pour la prose, pas pour le code.** Valeurs des éditeurs : Gemma 4 température 1.0, top-p 0.95, top-k 64 ; Qwen3.8 1.0 / 0.95 / top-k 20 en mode de réflexion et 0.7 / 0.8 / top-k 20 hors réflexion ; Hermes 4.3 0.6 / 0.95 / top-k 20. Comme plage éditoriale de départ, essayez une température de 0.9–1.1 pour la prose et 0.7–0.85 pour les dialogues serrés.',
@@ -3170,7 +3170,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Quel est le meilleur LLM local pour l\'écriture créative ?',
-            a: 'Gemma 4 31B et Qwen3.8-27B sont les meilleurs points de départ locaux de ce classement, et tous deux tiennent sur un GPU de 24 Go (19–20 Go et 18–19 Go de poids). Gemma 4 31B est le choix prose car il a un score EQ-Bench Creative Writing v3 publié ; Qwen3.8-27B est le choix pour les projets longs. Sur des cartes plus petites, utilisez Gemma 4 12B (12 Go) ou Mistral Small 3 24B (16 Go). Le classement est éditorial : testez deux candidats sur vos propres scènes.',
+            a: 'Gemma 4 31B et Qwen3.8-27B sont les meilleurs points de départ locaux de ce classement, et tous deux tiennent sur un GPU de 24 Go (19–20 Go et 18–19 Go de poids). Gemma 4 31B est le choix prose car, parmi les modèles de ce guide qui tiennent sur 24 Go, il est le mieux classé à l\'Elo sur EQ-Bench Creative Writing v3 selon Featherless (rubrique 16.01, Elo 1407.6) ; Qwen3.8-27B est le choix pour les projets longs. Sur des cartes plus petites, utilisez Gemma 4 12B (12 Go) ou Mistral Small 3 24B (16 Go). Le classement est éditorial : testez deux candidats sur vos propres scènes.',
           },
           {
             q: 'Quel est le meilleur LLM local pour écrire des histoires et des romans ?',
@@ -3194,7 +3194,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Le modèle se souvient-il des parties précédentes de mon histoire ?',
-            a: 'Uniquement dans sa fenêtre de contexte. Les modèles de ce guide offrent de 32K à 256K tokens, mais un contexte plus long consomme plus de mémoire, et le modèle oublie tout ce qui sort de la fenêtre. Pour les longs projets, commencez chaque session par un court résumé de l\'histoire et la fiche de personnages.',
+            a: 'Uniquement dans sa fenêtre de contexte. Les principaux choix de ce guide offrent de 32K à 256K tokens, mais un contexte plus long consomme plus de mémoire, et le modèle oublie tout ce qui sort de la fenêtre. Pour les longs projets, commencez chaque session par un court résumé de l\'histoire et la fiche de personnages.',
           },
           {
             q: 'Un LLM local peut-il remplacer Claude ou ChatGPT pour la fiction ?',
@@ -3398,7 +3398,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          '**Gemma 4 31B は24 GB GPUの散文向けです。** 重みは約19〜20 GB、256Kコンテキスト、Apache 2.0。このガイドで EQ-Bench Creative Writing v3 のスコアが公開されている唯一のモデルです（Featherless報告: ルーブリック16.01、Elo 1407.6）。',
+          '**Gemma 4 31B は24 GB GPUの散文向けです。** 重みは約19〜20 GB、256Kコンテキスト、Apache 2.0。Featherlessの報告では、このガイドで24 GBに収まるモデルのうち、EQ-Bench Creative Writing v3のEloが最も高いモデルです（ルーブリック16.01、Elo 1407.6）。',
           '**Qwen3.8-27B は長編プロジェクト向けです。** Ollamaで18–19 GB、256Kコンテキスト、Apache 2.0。モデルカードに創作の記載はなく、創作スコアも公開されていないため、自分の場面で文体を確認してください。',
           '**まずメモリで選びます。** 8 GB: Qwen3.5 9B。12 GB: Gemma 4 12B。16 GB: Mistral Small 3 24B。24 GB: Gemma 4 31B または Qwen3.8-27B。48 GB以上: Llama 3.3 70B。',
           '**古いコミュニティモデルは既定の選択ではなくなりました。** Fimbulvetr-11B（CC BY-NC 4.0、非商用）と Midnight-Rose-70B（Llama 2のマージ）は上記モデルより前のものです。文体が好みの場合のみ使います。',
@@ -3495,7 +3495,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'gemma-4-31b',
         title: '#1 Gemma 4 31B: 24 GB GPUの散文向け',
         content: [
-          '**Gemma 4 31B は、24 GBのGPUまたは32 GBのMacでの散文向けの第一候補です。** 30.7Bパラメータの密モデル（Ollamaで19〜20 GB）で、256KコンテキストをApache 2.0で使えます。このガイドで EQ-Bench Creative Writing v3 の結果が公開されている唯一のモデルです（Featherless報告: ルーブリック16.01、Elo 1407.6）。',
+          '**Gemma 4 31B は、24 GBのGPUまたは32 GBのMacでの散文向けの第一候補です。** 30.7Bパラメータの密モデル（Ollamaで19〜20 GB）で、256KコンテキストをApache 2.0で使えます。Featherlessの報告では、このガイドで24 GBに収まるモデルのうち、EQ-Bench Creative Writing v3のEloが最も高いモデルです（ルーブリック16.01、Elo 1407.6）。',
           'Googleのモデルカードは、詩や脚本などのテキスト生成を想定用途として挙げ、温度1.0、top-p 0.95、top-k 64を推奨しています。19〜20 GBでは24 GBのカードにコンテキスト用の余裕がほとんど残らないため、コンテキストウィンドウは控えめにするか、Gemma 4 26B A4B（16〜19 GB）を選んでください。これはトークンごとに約4Bパラメータを有効にするMixture-of-Expertsモデルで、同じFeatherlessの一覧で1286.9 Eloでした。',
         ],
         columns: [
@@ -3601,7 +3601,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '[evals.report](https://evals.report/benchmarks/eq-bench?tab=scores) 経由で見たEQ-Bench Creative Writing v3の一覧（データ基準日2026-12-14）では、Claude Opus 4.7が2206 Eloで首位、GPT-5.5が2035で続きます。',
-          'その一覧のオープンウェイト最上位はKimi K2.6の1782 Eloです。Featherlessがこのレベルで推奨するオープンモデルのサイズは、753B（GLM-5.3）、763B（DeepSeek-V4.1-Flash）、2.8T（Kimi K3）パラメータで、このガイドの8〜48 GB帯をはるかに超えています。',
+          'その一覧のオープンウェイト最上位はKimi K2.6の1782 Eloです。FeatherlessはGLM-5.3（753Bパラメータ）、DeepSeek-V4.1-Flash（763B）、Kimi K3（2.8T）も取り上げていますが、いずれにも創作スコアを示していません。3つともこのガイドの8〜48 GB帯をはるかに超えています。',
           '**ローカルが適している場面:** 未公開の原稿、NDAのもとでの顧客案件、オフライン作業、トークン単価が問題になるプロジェクト。',
           '**ハイブリッド運用:** 下書きとブレインストーミングはローカルで行い、クラウドモデルは機密でない文章の推敲だけに使います。事前にプロバイダーのデータ取り扱い条件を確認してください。',
         ],
@@ -3637,14 +3637,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Qwen3.5 9B:** モデルカードによると、対応は201の言語と方言に拡大されています。Qwen3.8-27Bのカードには言語数の記載がありません。',
           '**Mistral Small 3 24B:** モデルカードには、中国語、日本語、韓国語を含む数十の言語が挙げられています。',
           '**Llama 3.3 70B:** Metaは対応言語を8つ（英語、ドイツ語、フランス語、イタリア語、ポルトガル語、ヒンディー語、スペイン語、タイ語）と記載し、ファインチューニングと安全対策なしでの他言語での利用は勧めていません。日本語、中国語、韓国語、アラビア語はこの一覧に含まれません。',
-          '**試し方:** システムプロンプトと300字ほどの場面の依頼を対象言語で書き、表現が自然か、希望した丁寧さや文体の水準になっているかを確認します。',
+          '**試し方:** システムプロンプトと300語（英単語換算）ほどの場面の依頼を対象言語で書き、表現が自然か、希望した丁寧さや文体の水準になっているかを確認します。',
         ],
       },
       promptingSettings: {
         id: 'prompting-settings',
         title: 'ローカルLLMの創作を良くする設定とプロンプト',
         content: [
-          'モデルを替えるより、次の5つの習慣のほうが出力を大きく変えます。',
+          '次の5つの習慣は、モデルを替えるのと同じくらい出力を変えることがあります。',
         ],
         numberedItems: [
           '**サンプリングはコード用ではなく散文用にします。** 開発元の既定値は、Gemma 4が温度1.0・top-p 0.95・top-k 64、Qwen3.8が思考モードで1.0 / 0.95 / top-k 20、非思考モードで0.7 / 0.8 / top-k 20、Hermes 4.3が0.6 / 0.95 / top-k 20です。編集部の出発点として、散文は温度0.9〜1.1、引き締まった会話は0.7〜0.85を試してください。',
@@ -3664,7 +3664,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**意図して広げます:** サーバー起動時に `OLLAMA_CONTEXT_LENGTH` を設定するか（例: `OLLAMA_CONTEXT_LENGTH=8192 ollama serve`）、Ollamaアプリの設定にあるコンテキストのスライダーを使います。コンテキストを大きくするとメモリが増えるため、モデルが収まるか確認してください。',
           '**ウィンドウの予算を立てます:** システムプロンプト、キャラクターシート、あらすじ、これまでの本文、返答が同じウィンドウを共有します。1トークンあたり英単語約0.75語という一般的な目安（推定）では、4096トークンは合計で約3000語です。',
           '**モデルではなくキャッシュを小さくします:** OllamaのドキュメントにはFlash Attentionを `OLLAMA_FLASH_ATTENTION=1` で有効にし、K/Vコンテキストキャッシュを `OLLAMA_KV_CACHE_TYPE` で量子化する方法が記載されています。[Ollama FAQ](https://docs.ollama.com/faq)によると、`q8_0` は既定の `f16` の約半分のメモリで精度低下はごくわずか、`q4_0` は約4分の1で小〜中程度の精度低下です。この設定は全モデルに共通で、効果はモデルによって異なるため、同じ場面で前後を比べてください。',
-          '**それでもあらすじは持っておきます:** 大きなウィンドウでも長編1冊は収まりません。各セッションの冒頭に300字のあらすじとキャラクターシートを置けば、コンテキストの消費は小さく、名前や設定の一貫性を保てます。',
+          '**それでもあらすじは持っておきます:** 大きなウィンドウでも長編1冊は収まりません。各セッションの冒頭に300語（英単語換算）のあらすじとキャラクターシートを置けば、コンテキストの消費は小さく、名前や設定の一貫性を保てます。',
         ],
       },
       modelfileSetup: {
@@ -3710,7 +3710,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: '創作文章に最適なローカルLLMはどれですか？',
-            a: 'この順位では Gemma 4 31B と Qwen3.8-27B が最良の出発点で、どちらも24 GBのGPUに収まります（重みは19〜20 GBと18–19 GB）。Gemma 4 31B は EQ-Bench Creative Writing v3 のスコアが公開されているため散文向け、Qwen3.8-27B は長編プロジェクト向けです。小さいカードでは Gemma 4 12B（12 GB）か Mistral Small 3 24B（16 GB）を使います。編集部の順位なので、2つの候補を自分の場面で試してください。',
+            a: 'この順位では Gemma 4 31B と Qwen3.8-27B が最良の出発点で、どちらも24 GBのGPUに収まります（重みは19〜20 GBと18–19 GB）。Gemma 4 31B は、このガイドで24 GBに収まるモデルのうちEQ-Bench Creative Writing v3のEloが最も高い（Featherless報告: ルーブリック16.01、Elo 1407.6）ため散文向け、Qwen3.8-27B は長編プロジェクト向けです。小さいカードでは Gemma 4 12B（12 GB）か Mistral Small 3 24B（16 GB）を使います。編集部の順位なので、2つの候補を自分の場面で試してください。',
           },
           {
             q: '物語や小説を書くのに最適なローカルLLMはどれですか？',
@@ -3734,7 +3734,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'モデルは物語の前の部分を覚えていますか？',
-            a: 'コンテキストウィンドウの範囲内だけです。このガイドのモデルは32K〜256Kトークンですが、コンテキストが長いほどメモリを使い、ウィンドウの外のことは忘れます。長いプロジェクトでは、各セッションの冒頭で短いあらすじとキャラクターシートを渡してください。',
+            a: 'コンテキストウィンドウの範囲内だけです。このガイドの主な推奨モデルは32K〜256Kトークンですが、コンテキストが長いほどメモリを使い、ウィンドウの外のことは忘れます。長いプロジェクトでは、各セッションの冒頭で短いあらすじとキャラクターシートを渡してください。',
           },
           {
             q: 'ローカルLLMはフィクションでClaudeやChatGPTの代わりになりますか？',
@@ -3770,7 +3770,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'ローカルLLMで日本語・中国語・韓国語の小説は書けますか？',
-            a: '対応言語の範囲はモデルカードごとに異なります。Gemma 4は35以上の言語にそのまま対応（事前学習は140以上）、Qwen3.5 9Bは201の言語と方言、Mistral Small 3は中国語・日本語・韓国語を記載しています。Llama 3.3は8言語を挙げていますが、この3言語は含まれません。モデルカードは対応範囲を示すもので文章の質ではなく、英語以外の散文について創作スコアも見つかっていません。決める前に、自分の言語で300字ほどの場面を試してください。',
+            a: '対応言語の範囲はモデルカードごとに異なります。Gemma 4は35以上の言語にそのまま対応（事前学習は140以上）、Qwen3.5 9Bは201の言語と方言、Mistral Small 3は中国語・日本語・韓国語を記載しています。Llama 3.3は8言語を挙げていますが、この3言語は含まれません。モデルカードは対応範囲を示すもので文章の質ではなく、英語以外の散文について創作スコアも見つかっていません。決める前に、自分の言語で300語（英単語換算）ほどの場面を試してください。',
           },
         ],
       },
@@ -3938,7 +3938,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          '**Gemma 4 31B 是24 GB显卡上的散文首选。** 权重约19–20 GB，256K上下文，Apache 2.0，也是本指南中唯一公开了EQ-Bench Creative Writing v3得分的模型（Featherless报告：评分细则16.01，Elo 1407.6）。',
+          '**Gemma 4 31B 是24 GB显卡上的散文首选。** 权重约19–20 GB，256K上下文，Apache 2.0，据Featherless报告，它也是本指南中能放进24 GB的模型里EQ-Bench Creative Writing v3 Elo排名最高的（评分细则16.01，Elo 1407.6）。',
           '**Qwen3.8-27B 是长篇项目首选。** Ollama上18–19 GB，256K上下文，Apache 2.0。其模型卡未提及创意写作，也没有公开的创作得分，请用自己的场景测试它的文风。',
           '**先按内存选型。** 8 GB：Qwen3.5 9B。12 GB：Gemma 4 12B。16 GB：Mistral Small 3 24B。24 GB：Gemma 4 31B 或 Qwen3.8-27B。48 GB及以上：Llama 3.3 70B。',
           '**较早的社区模型已不再是默认选择。** Fimbulvetr-11B（CC BY-NC 4.0，仅限非商业）和 Midnight-Rose-70B（Llama 2合并模型）早于上述模型；只有偏爱它们的文风时才使用。',
@@ -4035,7 +4035,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'gemma-4-31b',
         title: '#1 Gemma 4 31B：24 GB显卡上的散文首选',
         content: [
-          '**Gemma 4 31B 是24 GB显卡或32 GB Mac上写散文的首选。** 它是一个30.7B参数的稠密模型（Ollama上19–20 GB），具备256K上下文，采用Apache 2.0许可，也是本指南中唯一公开了EQ-Bench Creative Writing v3结果的模型：评分细则16.01，Elo 1407.6（Featherless报告）。',
+          '**Gemma 4 31B 是24 GB显卡或32 GB Mac上写散文的首选。** 它是一个30.7B参数的稠密模型（Ollama上19–20 GB），具备256K上下文，采用Apache 2.0许可，据Featherless报告，它也是本指南中能放进24 GB的模型里EQ-Bench Creative Writing v3 Elo排名最高的：评分细则16.01，Elo 1407.6。',
           'Google的模型卡将诗歌、剧本等文本生成列为预期用途，并推荐温度1.0、top-p 0.95、top-k 64。19–20 GB在24 GB显卡上几乎不给上下文留空间，因此请把上下文窗口设得适中，或选择 Gemma 4 26B A4B（16–19 GB）：它是每个token约激活4B参数的混合专家模型，在同一份Featherless榜单上得分1286.9 Elo。',
         ],
         columns: [
@@ -4141,7 +4141,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '在通过 [evals.report](https://evals.report/benchmarks/eq-bench?tab=scores) 查看的EQ-Bench Creative Writing v3榜单中（数据日期2026-12-14），Claude Opus 4.7以2206 Elo领先，GPT-5.5为2035。',
-          '该榜单中开放权重最高的是Kimi K2.6，为1782 Elo。Featherless给出其在这一水平推荐的开放模型的大小为753B（GLM-5.3）、763B（DeepSeek-V4.1-Flash）和2.8T（Kimi K3）参数，远超本指南中的8至48 GB档位。',
+          '该榜单中开放权重最高的是Kimi K2.6，为1782 Elo。Featherless还介绍了GLM-5.3（753B参数）、DeepSeek-V4.1-Flash（763B）和Kimi K3（2.8T），但没有给出其中任何一个的创意写作得分；这三者都远超本指南中的8至48 GB档位。',
           '**适合本地的情形：** 未发表的稿件、受NDA约束的客户项目、离线工作，以及按token计费成为负担的项目。',
           '**混合工作流：** 草稿和头脑风暴在本地完成；仅在检查服务商的数据条款之后，用云端模型润色非敏感内容。',
         ],
@@ -4177,14 +4177,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Qwen3.5 9B：** 模型卡片称支持已扩展到201种语言和方言。Qwen3.8-27B的卡片没有给出语言数量。',
           '**Mistral Small 3 24B：** 模型卡片列出数十种语言，包括中文、日语和韩语。',
           '**Llama 3.3 70B：** Meta列出八种支持语言（英语、德语、法语、意大利语、葡萄牙语、印地语、西班牙语和泰语），并建议在未经微调和防护措施的情况下不要用于其他语言。日语、中文、韩语和阿拉伯语不在该列表中。',
-          '**测试方法：** 用目标语言写系统提示词和一个300字的场景请求，检查措辞是否自然，以及敬语或语体层级是否符合你的要求。',
+          '**测试方法：** 用目标语言写系统提示词和一个约300个英文单词的场景请求，检查措辞是否自然，以及敬语或语体层级是否符合你的要求。',
         ],
       },
       promptingSettings: {
         id: 'prompting-settings',
         title: '提升本地LLM创意写作效果的设置与提示词',
         content: [
-          '这五个习惯对输出的影响比换模型更大。',
+          '这五个习惯对输出的影响可以和换模型一样大。',
         ],
         numberedItems: [
           '**采样参数按散文设置，而不是按代码设置。** 厂商默认值：Gemma 4 温度1.0、top-p 0.95、top-k 64；Qwen3.8 在思考模式下为1.0 / 0.95 / top-k 20，非思考模式下为0.7 / 0.8 / top-k 20；Hermes 4.3 为0.6 / 0.95 / top-k 20。作为编辑建议的起点，散文试温度0.9–1.1，紧凑的对话试0.7–0.85。',
@@ -4204,7 +4204,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**有意识地调大：** 启动服务器时设置 `OLLAMA_CONTEXT_LENGTH`，例如 `OLLAMA_CONTEXT_LENGTH=8192 ollama serve`，或使用Ollama应用设置中的上下文滑块。上下文越大需要的内存越多，请确认模型仍能装下。',
           '**规划窗口预算：** 系统提示词、角色设定表、摘要、之前的文本和回复共用同一个窗口。按每个token约0.75个英文单词的常见经验值（估算），4096 tokens合计约3000个单词。',
           '**压缩缓存，而不是模型：** Ollama文档介绍了用 `OLLAMA_FLASH_ATTENTION=1` 启用Flash Attention，并用 `OLLAMA_KV_CACHE_TYPE` 量化K/V上下文缓存。根据[Ollama常见问题](https://docs.ollama.com/faq)，`q8_0` 占用的内存约为默认 `f16` 的一半，精度损失很小；`q4_0` 约为四分之一，精度损失为小到中等。该设置对所有模型全局生效，效果因模型而异，请对比设置前后的同一场景。',
-          '**仍然保留故事摘要：** 即使窗口很大，也装不下整部长篇小说。每次会话开头放一份300字摘要和角色设定表，占用的上下文很少，却能保持人名和事实一致。',
+          '**仍然保留故事摘要：** 即使窗口很大，也装不下整部长篇小说。每次会话开头放一份约300个英文单词的摘要和角色设定表，占用的上下文很少，却能保持人名和事实一致。',
         ],
       },
       modelfileSetup: {
@@ -4239,7 +4239,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '差提示词与好提示词',
         items: [
           '❌ “写一个奇幻故事” → ✅ “写一个500字的奇幻场景：走私者与巨龙就古代文物讨价还价。使用感官细节，让对话保持紧张。”',
-          '❌ “写点有意思的东西” → ✅ “写一个300字的开场场景：一次出了岔子的劫案。主角在行动中途发现搭档背叛了自己。用简短有力的句子配合节奏。”',
+          '❌ “写点有意思的东西” → ✅ “写一个300个英文单词的开场场景：一次出了岔子的劫案。主角在行动中途发现搭档背叛了自己。用简短有力的句子配合节奏。”',
           '❌ “写一个悬疑故事” → ✅ “续写这段侦探场景：[前文]。侦探凭一个细节发现嫌疑人在说谎。请用画面展示而不是直接叙述她如何发现矛盾。”',
           '❌ “让它更有意思” → ✅ “把上一段改写成黑色小说风格：对白简短，内心独白带着愤世嫉俗，加入具体的感官细节（声音、气味、触感）。”',
         ],
@@ -4250,7 +4250,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: '创意写作最好的本地LLM是哪个？',
-            a: '在本排名中，Gemma 4 31B 和 Qwen3.8-27B 是最好的本地起点，两者都能放进一张24 GB显卡（权重19–20 GB和18–19 GB）。Gemma 4 31B 因有公开的EQ-Bench Creative Writing v3得分而成为散文首选；Qwen3.8-27B 是长篇项目首选。显卡更小时，用 Gemma 4 12B（12 GB）或 Mistral Small 3 24B（16 GB）。这是编辑排名，请用自己的场景测试两个候选。',
+            a: '在本排名中，Gemma 4 31B 和 Qwen3.8-27B 是最好的本地起点，两者都能放进一张24 GB显卡（权重19–20 GB和18–19 GB）。Gemma 4 31B 成为散文首选，是因为据Featherless报告，在本指南能放进24 GB的模型中它的EQ-Bench Creative Writing v3 Elo排名最高（评分细则16.01，Elo 1407.6）；Qwen3.8-27B 是长篇项目首选。显卡更小时，用 Gemma 4 12B（12 GB）或 Mistral Small 3 24B（16 GB）。这是编辑排名，请用自己的场景测试两个候选。',
           },
           {
             q: '写故事和小说最好的本地LLM是哪个？',
@@ -4274,7 +4274,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '模型会记住故事前面的内容吗？',
-            a: '只在其上下文窗口之内。本指南中的模型提供32K到256K tokens，但上下文越长占用内存越多，窗口之外的内容模型都会忘记。长篇项目请在每次会话开头提供简短的故事摘要和角色设定表。',
+            a: '只在其上下文窗口之内。本指南的主要推荐模型提供32K到256K tokens，但上下文越长占用内存越多，窗口之外的内容模型都会忘记。长篇项目请在每次会话开头提供简短的故事摘要和角色设定表。',
           },
           {
             q: '本地LLM能在小说创作上取代Claude或ChatGPT吗？',
@@ -4310,7 +4310,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '本地LLM能写出好的日语、中文或韩语小说吗？',
-            a: '各模型卡片的语言覆盖不同：Gemma 4称开箱即用支持35种以上语言（预训练涵盖140种以上），Qwen3.5 9B称201种语言和方言，Mistral Small 3列出中文、日语和韩语；Llama 3.3列出八种语言，其中不含这三种。模型卡片描述的是覆盖范围而非文笔质量，我们也没有找到针对非英语散文的创意评分。在决定之前，请用你的语言测试一个300字的场景。',
+            a: '各模型卡片的语言覆盖不同：Gemma 4称开箱即用支持35种以上语言（预训练涵盖140种以上），Qwen3.5 9B称201种语言和方言，Mistral Small 3列出中文、日语和韩语；Llama 3.3列出八种语言，其中不含这三种。模型卡片描述的是覆盖范围而非文笔质量，我们也没有找到针对非英语散文的创意评分。在决定之前，请用你的语言测试一个300个英文单词左右的场景。',
           },
         ],
       },
@@ -4478,7 +4478,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          '**Gemma 4 31B는 24 GB GPU의 산문용입니다.** 가중치 약 19–20 GB, 256K 컨텍스트, Apache 2.0이며, 이 가이드에서 EQ-Bench Creative Writing v3 점수가 공개된 유일한 모델입니다(Featherless 보고: 루브릭 16.01, Elo 1407.6).',
+          '**Gemma 4 31B는 24 GB GPU의 산문용입니다.** 가중치 약 19–20 GB, 256K 컨텍스트, Apache 2.0이며, Featherless 보고에 따르면 이 가이드에서 24 GB에 들어가는 모델 가운데 EQ-Bench Creative Writing v3 Elo 순위가 가장 높습니다(루브릭 16.01, Elo 1407.6).',
           '**Qwen3.8-27B는 장편 프로젝트용입니다.** Ollama에서 18–19 GB, 256K 컨텍스트, Apache 2.0입니다. 모델 카드에는 창작 글쓰기 언급이 없고 창작 점수도 공개되어 있지 않으므로 본인의 장면으로 문체를 확인하십시오.',
           '**먼저 메모리로 고릅니다.** 8 GB: Qwen3.5 9B. 12 GB: Gemma 4 12B. 16 GB: Mistral Small 3 24B. 24 GB: Gemma 4 31B 또는 Qwen3.8-27B. 48 GB 이상: Llama 3.3 70B.',
           '**오래된 커뮤니티 모델은 더 이상 기본 선택이 아닙니다.** Fimbulvetr-11B(CC BY-NC 4.0, 비상업용)와 Midnight-Rose-70B(Llama 2 병합 모델)는 위 모델들보다 앞선 모델이므로 문체가 마음에 들 때만 사용하십시오.',
@@ -4575,7 +4575,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'gemma-4-31b',
         title: '#1 Gemma 4 31B: 24 GB GPU의 산문용',
         content: [
-          '**Gemma 4 31B는 24 GB GPU 또는 32 GB Mac에서 산문을 쓸 때의 첫 번째 추천입니다.** 파라미터 30.7B의 밀집(dense) 모델(Ollama에서 19–20 GB)이며 256K 컨텍스트를 Apache 2.0으로 제공합니다. 이 가이드에서 EQ-Bench Creative Writing v3 결과가 공개된 유일한 모델입니다(Featherless 보고: 루브릭 16.01, Elo 1407.6).',
+          '**Gemma 4 31B는 24 GB GPU 또는 32 GB Mac에서 산문을 쓸 때의 첫 번째 추천입니다.** 파라미터 30.7B의 밀집(dense) 모델(Ollama에서 19–20 GB)이며 256K 컨텍스트를 Apache 2.0으로 제공합니다. Featherless 보고에 따르면 이 가이드에서 24 GB에 들어가는 모델 가운데 EQ-Bench Creative Writing v3 Elo 순위가 가장 높습니다(루브릭 16.01, Elo 1407.6).',
           'Google의 모델 카드는 시와 대본 같은 텍스트 생성을 의도된 용도로 나열하고 온도 1.0, top-p 0.95, top-k 64를 권장합니다. 19–20 GB로는 24 GB 카드에 컨텍스트용 여유가 거의 남지 않으므로 컨텍스트 창을 적당히 유지하거나 Gemma 4 26B A4B(16–19 GB)를 선택하십시오. 이는 토큰당 약 4B 파라미터를 활성화하는 전문가 혼합(MoE) 모델이며 같은 Featherless 목록에서 1286.9 Elo였습니다.',
         ],
         columns: [
@@ -4681,7 +4681,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '[evals.report](https://evals.report/benchmarks/eq-bench?tab=scores)로 본 EQ-Bench Creative Writing v3 목록(데이터 기준일 2026-12-14)에서 Claude Opus 4.7이 2206 Elo로 1위, GPT-5.5가 2035로 뒤를 잇습니다.',
-          '그 목록에서 오픈 웨이트 최고 항목은 Kimi K2.6의 1782 Elo입니다. Featherless는 이 수준에서 추천하는 오픈 모델의 크기를 753B(GLM-5.3), 763B(DeepSeek-V4.1-Flash), 2.8T(Kimi K3) 파라미터로 제시하며, 이는 이 가이드의 8~48 GB 구간을 훨씬 넘습니다.',
+          '그 목록에서 오픈 웨이트 최고 항목은 Kimi K2.6의 1782 Elo입니다. Featherless는 GLM-5.3(753B 파라미터), DeepSeek-V4.1-Flash(763B), Kimi K3(2.8T)도 다루지만 어느 모델에도 창작 글쓰기 점수를 제시하지 않으며, 세 모델 모두 이 가이드의 8~48 GB 구간을 훨씬 넘습니다.',
           '**로컬이 맞는 경우:** 미발표 원고, NDA 하의 고객 작업, 오프라인 작업, 토큰당 비용이 중요한 프로젝트.',
           '**하이브리드 워크플로:** 초안과 브레인스토밍은 로컬에서 하고, 클라우드 모델은 민감하지 않은 문장 다듬기에만 사용하십시오. 먼저 제공업체의 데이터 약관을 확인하십시오.',
         ],
@@ -4717,14 +4717,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Qwen3.5 9B:** 모델 카드에 따르면 지원이 201개 언어와 방언으로 확대되었습니다. Qwen3.8-27B 카드에는 언어 수가 적혀 있지 않습니다.',
           '**Mistral Small 3 24B:** 모델 카드에는 중국어, 일본어, 한국어를 포함한 수십 개 언어가 나열되어 있습니다.',
           '**Llama 3.3 70B:** Meta는 지원 언어를 여덟 개(영어, 독일어, 프랑스어, 이탈리아어, 포르투갈어, 힌디어, 스페인어, 태국어)로 밝히고, 파인튜닝과 안전장치 없이 다른 언어에 쓰는 것은 권하지 않습니다. 일본어, 중국어, 한국어, 아랍어는 이 목록에 없습니다.',
-          '**시험 방법:** 시스템 프롬프트와 300자 안팎의 장면 요청을 대상 언어로 작성하고, 표현이 자연스러운지와 원하는 존대나 문체 수준이 맞는지 확인하십시오.',
+          '**시험 방법:** 시스템 프롬프트와 300단어 안팎의 장면 요청을 대상 언어로 작성하고, 표현이 자연스러운지와 원하는 존대나 문체 수준이 맞는지 확인하십시오.',
         ],
       },
       promptingSettings: {
         id: 'prompting-settings',
         title: '로컬 LLM 창작 글쓰기를 개선하는 설정과 프롬프트',
         content: [
-          '모델을 바꾸는 것보다 다음 다섯 가지 습관이 결과를 더 크게 바꿉니다.',
+          '다음 다섯 가지 습관은 모델을 바꾸는 것만큼 결과를 바꿀 수 있습니다.',
         ],
         numberedItems: [
           '**샘플링은 코드용이 아니라 산문용으로 설정합니다.** 개발사 기본값은 Gemma 4가 온도 1.0, top-p 0.95, top-k 64, Qwen3.8이 사고 모드에서 1.0 / 0.95 / top-k 20, 비사고 모드에서 0.7 / 0.8 / top-k 20, Hermes 4.3이 0.6 / 0.95 / top-k 20입니다. 편집 권장 출발점으로 산문은 온도 0.9–1.1, 간결한 대화는 0.7–0.85를 시도하십시오.',
@@ -4790,7 +4790,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: '창작 글쓰기에 가장 좋은 로컬 LLM은 무엇인가요?',
-            a: '이 순위에서는 Gemma 4 31B와 Qwen3.8-27B가 가장 좋은 로컬 출발점이며 둘 다 24 GB GPU 한 장에 들어갑니다(가중치 19–20 GB와 18–19 GB). Gemma 4 31B는 EQ-Bench Creative Writing v3 점수가 공개되어 있어 산문용으로, Qwen3.8-27B는 장편 프로젝트용으로 추천합니다. 더 작은 카드에서는 Gemma 4 12B(12 GB) 또는 Mistral Small 3 24B(16 GB)를 사용하십시오. 편집 순위이므로 후보 두 개를 본인의 장면으로 테스트하십시오.',
+            a: '이 순위에서는 Gemma 4 31B와 Qwen3.8-27B가 가장 좋은 로컬 출발점이며 둘 다 24 GB GPU 한 장에 들어갑니다(가중치 19–20 GB와 18–19 GB). Gemma 4 31B는 Featherless 보고 기준으로 이 가이드의 24 GB급 모델 중 EQ-Bench Creative Writing v3 Elo 순위가 가장 높아(루브릭 16.01, Elo 1407.6) 산문용으로, Qwen3.8-27B는 장편 프로젝트용으로 추천합니다. 더 작은 카드에서는 Gemma 4 12B(12 GB) 또는 Mistral Small 3 24B(16 GB)를 사용하십시오. 편집 순위이므로 후보 두 개를 본인의 장면으로 테스트하십시오.',
           },
           {
             q: '소설과 이야기 쓰기에 가장 좋은 로컬 AI(LLM)는 무엇인가요?',
@@ -4814,7 +4814,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '모델이 이야기의 앞부분을 기억하나요?',
-            a: '컨텍스트 창 안에서만 기억합니다. 이 가이드의 모델은 32K~256K 토큰을 제공하지만 컨텍스트가 길수록 메모리를 더 쓰고, 창 밖의 내용은 잊어버립니다. 긴 프로젝트에서는 세션마다 짧은 줄거리 요약과 인물 시트로 시작하십시오.',
+            a: '컨텍스트 창 안에서만 기억합니다. 이 가이드의 주요 추천 모델은 32K~256K 토큰을 제공하지만 컨텍스트가 길수록 메모리를 더 쓰고, 창 밖의 내용은 잊어버립니다. 긴 프로젝트에서는 세션마다 짧은 줄거리 요약과 인물 시트로 시작하십시오.',
           },
           {
             q: '로컬 LLM이 소설 쓰기에서 Claude나 ChatGPT를 대체할 수 있나요?',
@@ -4850,7 +4850,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '로컬 LLM으로 일본어, 중국어, 한국어 소설을 잘 쓸 수 있나요?',
-            a: '지원 언어 범위는 모델 카드마다 다릅니다. Gemma 4는 35개 이상의 언어를 바로 지원(사전 학습은 140개 이상), Qwen3.5 9B는 201개 언어와 방언, Mistral Small 3는 중국어·일본어·한국어를 명시합니다. Llama 3.3은 여덟 개 언어를 나열하지만 이 세 언어는 없습니다. 모델 카드는 지원 범위를 설명할 뿐 문장 품질을 설명하지는 않으며, 영어 이외 산문에 대한 창작 점수는 찾지 못했습니다. 결정하기 전에 본인의 언어로 300자 안팎의 장면을 시험하십시오.',
+            a: '지원 언어 범위는 모델 카드마다 다릅니다. Gemma 4는 35개 이상의 언어를 바로 지원(사전 학습은 140개 이상), Qwen3.5 9B는 201개 언어와 방언, Mistral Small 3는 중국어·일본어·한국어를 명시합니다. Llama 3.3은 여덟 개 언어를 나열하지만 이 세 언어는 없습니다. 모델 카드는 지원 범위를 설명할 뿐 문장 품질을 설명하지는 않으며, 영어 이외 산문에 대한 창작 점수는 찾지 못했습니다. 결정하기 전에 본인의 언어로 300단어 안팎의 장면을 시험하십시오.',
           },
         ],
       },
