@@ -109462,5 +109462,36 @@
       "period": "28 days to 2026-12-18 (en)"
     },
     "deployedAt": null
+  },
+  {
+    "id": "837c2004-ff0a-4e69-b3dd-fca032df8a8e",
+    "slug": "/power-local-llm/on-device-ai-translator-review",
+    "date": "2026-12-18T13:02:11.046Z",
+    "fields": [
+      {
+        "field": "en.metaDescription",
+        "old": "On-Device AI Translator review: a closed-source iPhone app that translates with Hy-MT2, TranslateGemma and Qwen on the device. Plans and privacy.",
+        "new": "On-Device AI Translator review: on-device translation on iPhone with local AI models Hy-MT2, TranslateGemma and Qwen. Licenses, plans and privacy."
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "On-Device AI Translator im Test: nicht quelloffene iPhone-App, die mit Hy-MT2, TranslateGemma und Qwen auf dem Gerät übersetzt. Preise, Datenschutz.",
+        "new": "On-Device AI Translator Rezension: nicht quelloffene iPhone-App, die mit Hy-MT2, TranslateGemma und Qwen auf dem Gerät übersetzt. Bezahlpläne, Datenschutz."
+      }
+    ],
+    "reason": "Full refresh: rating, platforms, model licences, online-use wording, 9 locales",
+    "queries": [
+      "on device translation",
+      "apple ai translate",
+      "translategemma gguf"
+    ],
+    "baseline": {
+      "position": 8.56,
+      "impressions": 290,
+      "clicks": 6,
+      "ctr": 0.020689655172413793,
+      "period": "28 days to 2026-12-18 (en)"
+    },
+    "deployedAt": null
   }
 ]
