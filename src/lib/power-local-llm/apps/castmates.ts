@@ -14,10 +14,10 @@ import type { ToolRecord } from './types'
 
 export const app: ToolRecord = {
   slug: 'castmates',
-  name: 'Castmates: AI Characters',
+  name: 'AI Character Chat: Castmates',
   categories: ['roleplay-companions'],
   interfaces: ['mobile'],
-  locality: 'local', // developer states the AI runs on the iPhone after a one-time model download (~1.9 GB); works offline in airplane mode
+  locality: 'local', // developer states the AI runs on the iPhone after a one-time model download (~1.8 GB); works offline in airplane mode
   platforms: ['ios'], // iPhone and iPad, iOS/iPadOS 17.0+; the product site says iPhone only; no Android plans mentioned
   worksWith: null,
   engine: 'builtin', // bundles its own on-device model (~1.8 GB per the website). The developer named Impish Llama 3B (Q4_K_M, llama.cpp) on 2026-10-19; release 1.2.8 (2026-11-03) announced a new model that is not named

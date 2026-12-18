@@ -26,7 +26,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Castmates Review: Offline AI Character Chat for iPhone',
     seoTitle: 'Castmates Review: Offline AI Character Chat for iPhone',
     intro:
-      'Castmates: AI Characters is an iPhone app for roleplay and character chat, listed on the App Store under the seller name Josip Markovic and, according to its privacy policy, developed and operated from Croatia. It was first released on 6 July 2026. This review reflects its App Store listing, website and privacy policy in their state on 18 December 2026.',
+      'AI Character Chat: Castmates is an iPhone app for roleplay and character chat, listed on the App Store under the seller name Josip Markovic and, according to its privacy policy, developed and operated from Croatia. It was first released on 6 July 2026. This review reflects its App Store listing, website and privacy policy in their state on 18 December 2026.',
     metaDescription:
       'Castmates review: free offline iPhone app with 35 AI characters, custom characters and no account. Pricing, privacy and what the sources do not confirm.',
     twitterDescription:
@@ -128,7 +128,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['Platform', 'Where to get it'],
         rows: [
-          { 'Platform': 'iPhone and iPad', 'Where to get it': '[App Store](https://apps.apple.com/us/app/castmates-ai-characters/id6785844694) (iOS or iPadOS 17.0 or later, 83 MB)' },
+          { 'Platform': 'iPhone and iPad', 'Where to get it': '[App Store](https://apps.apple.com/us/app/castmates-ai-characters/id6785844694) (iOS/iPadOS 17.0+, 83 MB; listing: up to 1.9 GB)' },
           { 'Platform': 'Website', 'Where to get it': '[get-castmates.com](https://get-castmates.com)' },
           { 'Platform': 'Privacy policy', 'Where to get it': '[get-castmates.com/privacy](https://get-castmates.com/privacy) (dated 10 October 2026)' },
           { 'Platform': 'Content and safety', 'Where to get it': '[get-castmates.com/age-suitability](https://get-castmates.com/age-suitability)' },
@@ -144,7 +144,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['Plan', 'What it includes', 'US price'],
         rows: [
-          { 'Plan': 'Free', 'What it includes': '30 msgs, 3 call + 5 group a day; 1 custom character', 'US price': '$0' },
+          { 'Plan': 'Free', 'What it includes': 'Per day: 30 msgs, 3 call, 5 group msgs; 1 custom character', 'US price': '$0' },
           { 'Plan': 'Pro monthly', 'What it includes': 'Unlimited messages, characters and voice calls, Mature mode', 'US price': '$6.99/month' },
           { 'Plan': 'Pro annual', 'What it includes': 'Same as monthly', 'US price': '$29.99/year' },
           { 'Plan': 'Pro lifetime', 'What it includes': 'Same as monthly, bought once', 'US price': '$44.99' },
@@ -172,7 +172,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Optionally try a voice call',
-            whyItMatters: 'Tap the phone in a chat to talk to the character out loud. The first call needs a one-time voice download of about 360 MB, and the free plan allows 3 call messages a day.',
+            whyItMatters: 'Tap the phone in a chat to talk to the character out loud. The voice is a one-time download of about 360 MB, fetched ahead on Wi-Fi since version 1.3.13, and the free plan allows 3 call messages a day.',
           },
           {
             title: 'Optionally unlock Pro',
@@ -195,7 +195,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Lorebooks and chat editing (1.2.3).** The release notes add lorebooks, which give your own characters world details that come into play when a keyword appears, and let you edit what a character said, continue it or branch a chat from any message.',
           '**Sharing and notifications (1.2.3).** The release notes add a share card for a favorite reply, where only the card is shared, and optional notifications: characters can message you first and a new scene can wait in the evening, both switchable in Settings › Notifications.',
           '**Model control.** Settings include on-device model management, a content-lock PIN and the Mature-mode switch.',
-          '**Battery use.** The FAQ says replies draw power much like a game and that nothing runs in the background.',
+          '**Battery use.** The FAQ says replies draw power much like a game and that nothing runs in the background; the 1.3.1 release note says messages your characters send while you are away are written in the background.',
           '**Group scenes (1.3.11).** Two characters can share one chat; name one to pick who answers. The release note says 5 group messages a day are free, Pro is unlimited, and group scenes work in English chats only for now.',
           '**Languages (1.3.0).** Chat in Spanish, French, Italian or Portuguese (beta) and get answers in that language; with the iPhone set to one of them the app is translated too. Voice calls are English only.',
           '**Old chats and writing help (1.3.4 and 1.3.5).** The release notes add import of chat histories from SillyTavern, Chub, Character.AI (CAI Tools), Agnai, RisuAI, oobabooga or KoboldAI Lite, and a "Write for me" button that suggests three replies.',
@@ -208,7 +208,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**The developer says conversations, custom characters, avatars and memories stay on the iPhone and that the company never receives, sees or stores them.** The policy names one kind of remote download: the one-time language-model files, fetched from models.get-castmates.com on Cloudflare R2.',
           'The App Store label reads "Data Not Linked to You", in line with the [privacy policy](https://get-castmates.com/privacy), dated 10 October 2026, which says anonymous usage events go to Mixpanel (app opens, onboarding progress, paywall views and message counts, tied to a random on-device identifier, with IP-based location disabled) and that RevenueCat tracks subscription status through an anonymized app-user ID. The policy says these events hold no message content and nothing that identifies you, and it does not state how long Mixpanel keeps them. Purchases go through Apple.',
-          '**The privacy policy does not mention voice calls (1.2.3).** It is dated 10 October 2026, before they shipped, and says nothing about speech recognition, voice output or the voice download. The website and the release notes say recognition and the voice both run on the phone, so audio stays on the phone, per those sources; the one-time voice download of about 360 MB is a second remote download, and the sources do not say where it is hosted.',
+          '**The privacy policy does not mention voice calls (1.2.3).** It is dated 10 October 2026, before they shipped, and says nothing about speech recognition, voice output or the voice download. The website and the release notes say recognition and the voice both run on the phone, so audio stays on the phone, per those sources; the one-time voice download of about 360 MB is a second remote download, and the sources do not say where it is hosted. The 1.3.3 release note also describes a 48 MB Wi-Fi-only download that arrives in the background.',
         ],
         callouts: [
           {
@@ -221,13 +221,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'content-safety',
         title: 'Age Rating and Content Controls',
         content: [
-          '**The App Store rates Castmates 18+ and flags frequent sexual content or nudity and suggestive themes; the developer\'s content page calls it safe-for-work by default.** The details below come from that page, and PromptQuorum has not tested how well the controls hold up.',
+          '**The App Store rates Castmates 18+ and flags frequent sexual content or nudity and suggestive themes; the developer\'s content page says it runs by default in a safe-for-work mode (no explicit content), and the age rating remains 18+.** The details below come from that page, and PromptQuorum has not tested how well the controls hold up.',
         ],
         items: [
           '**Default mode.** Romance and mature themes appear, but an on-device guard fades intimate scenes to black; the page says "Castmates is not a pornography app".',
           '**Mature mode.** Optional and for adults: it needs an active Pro plan, a one-time date-of-birth check (entries under 18 are refused), the PIN if one is set, and enough device memory for the mature model.',
           '**Content-lock PIN.** A parent or guardian can set a PIN in Settings; it is stored only as a salted hash.',
-          '**Always blocked.** An on-device filter on chat messages and created characters blocks any sexualization of minors and other clearly illegal content in every mode.',
+          '**Always blocked.** Per that page, an on-device filter on chat messages and created characters is meant to block any sexualization of minors and other clearly illegal content in every mode.',
           '**Reporting.** Every AI message and character has a Report action.',
           '**Fiction only.** Characters are fictional and not a source of medical, legal or psychological advice, including coach or mentor personas.',
         ],
@@ -249,7 +249,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Voice calls and card import.** PromptQuorum did not try either. The on-device recognition and voice, the 360 MB voice download and the supported card formats come from the website, the release notes and the developer, and the privacy policy predates voice calls. Group scenes and the translated interface were not tried either, and no source names the current model.',
           '**Source code and license.** The app is closed source and no public repository was found.',
           '**Traffic.** PromptQuorum has not audited network traffic, so the analytics described in the policy are not independently verified.',
-          '**Company details.** The website shows only "© 2026 Castmates" and a hidden support email; the privacy policy gives no legal entity.',
+          '**Company details.** The website shows "© 2026 Castmates" and a support email, the App Store copyright line names Markovic Software, obrt za usluge, and the privacy policy names no legal entity.',
           '**Track record.** The app is a little over five months old and the sources give no support commitment.',
         ],
       },
@@ -288,7 +288,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Is my chat used to train a model?',
-            a: 'The privacy policy says the company never receives, sees or stores conversations, and it contrasts this with cloud AI apps that log chats. PromptQuorum has not verified this.',
+            a: 'The App Store listing says nothing is logged on the developer\'s servers or used to train models. The privacy policy says the company never receives, sees or stores conversations. PromptQuorum has not verified this.',
           },
           {
             q: 'Can I delete the model?',
@@ -318,7 +318,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           'Josip Markovic, the developer behind Castmates, shared the following about the app and the reasons for building it. It is presented as the developer\'s own words, lightly edited for readability, not as PromptQuorum\'s independent editorial assessment:',
           '"I built Castmates because every character app I tried wanted an account and sent every message to a server. A 3B model on a phone sounded too small for real stories, so most of the work went into making it hold a scene: session summaries so characters remember you, guards that catch the model breaking character, and a lot of eval runs on a Mac before anything ships. Next up is a faster first download and seasonal characters, starting with three Halloween ones."',
-          'Developer update, 26 October 2026: version 1.2.2 added character-card import and export, version 1.2.3 added voice calls, and three Halloween characters brought the cast to 35 characters and 127 scenarios. According to the developer, the model, the RAM requirement and the privacy label are unchanged.',
+          'Developer update, 26 October 2026 (before 1.2.8): version 1.2.2 added character-card import and export, version 1.2.3 added voice calls, and three Halloween characters brought the cast to 35 characters and 127 scenarios. According to the developer, the model, the RAM requirement and the privacy label are unchanged.',
         ],
         note: '— Josip Markovic, developer',
       },
@@ -335,7 +335,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Castmates on the App Store](https://apps.apple.com/us/app/castmates-ai-characters/id6785844694) — price, version history, requirements, age rating and privacy label, read on 18 December 2026.',
           '[Castmates website](https://get-castmates.com) — features, pricing, on-device claims and FAQ, read on 18 December 2026.',
           '[Castmates privacy policy](https://get-castmates.com/privacy) — data handling, analytics and model hosting, dated 10 October 2026.',
-          '[Castmates content and safety page](https://get-castmates.com/age-suitability) — age gating, Mature mode and content filter.',
+          '[Castmates content and safety page](https://get-castmates.com/age-suitability) — age gating, Mature mode and content filter (dated 30 June 2026).',
           'Developer message to PromptQuorum, 26 October 2026 — updated character and scenario counts, the on-device speech recognition and voice engines, and the card import details; not independently verified.',
         ],
       },
@@ -397,7 +397,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Castmates-Rezension: Offline-KI-Charakterchat für das iPhone',
     seoTitle: 'Castmates-Rezension: Offline-KI-Charakterchat fürs iPhone',
     intro:
-      'Castmates: AI Characters ist eine iPhone-App für Rollenspiele und Charakterchats, die im App Store unter dem Verkäufernamen Josip Markovic geführt wird und laut Datenschutzerklärung in Kroatien entwickelt und betrieben wird. Sie erschien erstmals am 6. Juli 2026. Diese Rezension gibt den App-Store-Eintrag, die Website und die Datenschutzerklärung wieder, wie am 18. Dezember 2026 geprüft.',
+      'KI-Figuren-Chat: Castmates ist eine iPhone-App für Rollenspiele und Charakterchats, die im App Store unter dem Verkäufernamen Josip Markovic geführt wird und laut Datenschutzerklärung in Kroatien entwickelt und betrieben wird. Sie erschien erstmals am 6. Juli 2026. Diese Rezension gibt den App-Store-Eintrag, die Website und die Datenschutzerklärung wieder, wie am 18. Dezember 2026 geprüft.',
     metaDescription:
       'Castmates-Rezension: kostenlose Offline-iPhone-App mit 35 KI-Charakteren, eigenen Charakteren und ohne Konto. Preise, Datenschutz und offene Punkte.',
     twitterDescription:
@@ -499,7 +499,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['Plattform', 'Bezugsquelle'],
         rows: [
-          { 'Plattform': 'iPhone und iPad', 'Bezugsquelle': '[App Store](https://apps.apple.com/us/app/castmates-ai-characters/id6785844694) (ab iOS bzw. iPadOS 17.0, 83 MB)' },
+          { 'Plattform': 'iPhone und iPad', 'Bezugsquelle': '[App Store](https://apps.apple.com/us/app/castmates-ai-characters/id6785844694) (iOS/iPadOS ab 17.0, 83 MB; Eintrag: bis 1,9 GB)' },
           { 'Plattform': 'Website', 'Bezugsquelle': '[get-castmates.com](https://get-castmates.com)' },
           { 'Plattform': 'Datenschutzerklärung', 'Bezugsquelle': '[get-castmates.com/privacy](https://get-castmates.com/privacy) (Stand 10. Oktober 2026)' },
           { 'Plattform': 'Inhalte und Sicherheit', 'Bezugsquelle': '[get-castmates.com/age-suitability](https://get-castmates.com/age-suitability)' },
@@ -515,7 +515,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['Tarif', 'Enthalten', 'Preis (DE-Store)'],
         rows: [
-          { 'Tarif': 'Kostenlos', 'Enthalten': 'Pro Tag 30, Anruf 3, Gruppe 5; 1 eigener Charakter', 'Preis (DE-Store)': '0 €' },
+          { 'Tarif': 'Kostenlos', 'Enthalten': 'Pro Tag: 30 Nachr., 3 Anruf, 5 Gruppe; 1 eigener Charakter', 'Preis (DE-Store)': '0 €' },
           { 'Tarif': 'Pro monatlich', 'Enthalten': 'Unbegrenzt Nachrichten, Charaktere und Sprachanrufe, Mature-Modus', 'Preis (DE-Store)': '7,99 €/Monat' },
           { 'Tarif': 'Pro jährlich', 'Enthalten': 'Wie monatlich', 'Preis (DE-Store)': '34,99 €/Jahr' },
           { 'Tarif': 'Pro Lifetime', 'Enthalten': 'Wie monatlich, einmalig gekauft', 'Preis (DE-Store)': '49,99 €' },
@@ -543,7 +543,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Optional einen Sprachanruf ausprobieren',
-            whyItMatters: 'Tippen Sie in einem Chat auf das Telefon-Symbol, um laut mit dem Charakter zu sprechen. Der erste Anruf erfordert einen einmaligen Sprach-Download von etwa 360 MB, und die kostenlose Stufe erlaubt 3 Anruf-Nachrichten pro Tag.',
+            whyItMatters: 'Tippen Sie in einem Chat auf das Telefon-Symbol, um laut mit dem Charakter zu sprechen. Die Stimme ist ein einmaliger Download von etwa 360 MB, der seit Version 1.3.13 vorab per WLAN geladen wird, und die kostenlose Stufe erlaubt 3 Anruf-Nachrichten pro Tag.',
           },
           {
             title: 'Optional Pro freischalten',
@@ -566,7 +566,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Lorebooks und Chat-Bearbeitung (1.2.3).** Die Release Notes ergänzen Lorebooks, die eigenen Charakteren Weltdetails geben, die bei einem Stichwort ins Spiel kommen, und erlauben es, eine Charakterantwort zu bearbeiten, fortsetzen zu lassen oder einen Chat ab jeder Nachricht zu verzweigen.',
           '**Teilen und Benachrichtigungen (1.2.3).** Die Release Notes ergänzen eine Teilen-Karte für eine Lieblingsantwort, bei der nur die Karte geteilt wird, sowie optionale Benachrichtigungen: Charaktere können Sie zuerst anschreiben, und abends kann eine neue Szene warten; beides lässt sich unter Settings › Notifications abschalten.',
           '**Modellverwaltung.** Die Einstellungen enthalten die Verwaltung des Modells auf dem Gerät, eine Inhaltssperre per PIN und den Schalter für den Mature-Modus.',
-          '**Akkuverbrauch.** Laut FAQ verbrauchen Antworten ähnlich viel Strom wie ein Spiel, und im Hintergrund läuft nichts.',
+          '**Akkuverbrauch.** Laut FAQ verbrauchen Antworten ähnlich viel Strom wie ein Spiel, und im Hintergrund läuft nichts; laut der Release Note zu 1.3.1 werden Nachrichten, die Charaktere während Ihrer Abwesenheit senden, im Hintergrund geschrieben.',
           '**Gruppenszenen (1.3.11).** Zwei Charaktere können sich einen Chat teilen; wer namentlich angesprochen wird, antwortet. Laut Release Note sind 5 Gruppennachrichten pro Tag kostenlos, Pro ist unbegrenzt, und Gruppenszenen funktionieren vorerst nur in englischen Chats.',
           '**Sprachen (1.3.0).** Sie können auf Spanisch, Französisch, Italienisch oder Portugiesisch (Beta) chatten und erhalten Antworten in dieser Sprache; ist das iPhone darauf eingestellt, ist auch die App übersetzt. Sprachanrufe gibt es nur auf Englisch.',
           '**Alte Chats und Schreibhilfe (1.3.4 und 1.3.5).** Die Release Notes ergänzen den Import von Chatverläufen aus SillyTavern, Chub, Character.AI (CAI Tools), Agnai, RisuAI, oobabooga oder KoboldAI Lite und eine Schaltfläche „Write for me“ mit drei Antwortvorschlägen.',
@@ -579,7 +579,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Laut Entwickler bleiben Gespräche, eigene Charaktere, Avatare und Erinnerungen auf dem iPhone, und das Unternehmen erhält, sieht oder speichert sie nie.** Die Erklärung nennt eine Art von Fremd-Download: die einmaligen Sprachmodell-Dateien von models.get-castmates.com, gehostet bei Cloudflare R2.',
           'Das App-Store-Label lautet „Nicht mit dir verknüpfte Daten“, passend zur [Datenschutzerklärung](https://get-castmates.com/privacy) (zuletzt aktualisiert am 10. Oktober 2026), die angibt, dass anonyme Nutzungsereignisse an Mixpanel gehen (App-Starts, Onboarding-Fortschritt, Paywall-Aufrufe und Nachrichtenzahlen, verknüpft mit einer zufälligen Kennung auf dem Gerät, bei deaktivierter IP-basierter Ortung) und dass RevenueCat den Abostatus über eine anonymisierte App-Nutzer-ID verwaltet. Die Erklärung sagt, diese Ereignisse enthielten keine Nachrichteninhalte und nichts, was Sie identifiziert, und nennt keine Speicherdauer bei Mixpanel. Käufe laufen über Apple.',
-          '**Die Datenschutzerklärung erwähnt Sprachanrufe (1.2.3) nicht.** Sie wurde zuletzt am 10. Oktober 2026 aktualisiert, vor deren Erscheinen, und sagt nichts zu Spracherkennung, Sprachausgabe oder Sprach-Download. Laut Website und Release Notes laufen Erkennung und Stimme beide auf dem Telefon, das Audio bleibt demnach auf dem Gerät; der einmalige Sprach-Download von etwa 360 MB ist ein zweiter Fremd-Download, und die Quellen sagen nicht, wo er gehostet wird.',
+          '**Die Datenschutzerklärung erwähnt Sprachanrufe (1.2.3) nicht.** Sie wurde zuletzt am 10. Oktober 2026 aktualisiert, vor deren Erscheinen, und sagt nichts zu Spracherkennung, Sprachausgabe oder Sprach-Download. Laut Website und Release Notes laufen Erkennung und Stimme beide auf dem Telefon, das Audio bleibt demnach auf dem Gerät; der einmalige Sprach-Download von etwa 360 MB ist ein zweiter Fremd-Download, und die Quellen sagen nicht, wo er gehostet wird. Die Release Note zu 1.3.3 beschreibt außerdem einen 48-MB-Download nur per WLAN, der im Hintergrund eintrifft.',
         ],
         callouts: [
           {
@@ -592,13 +592,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'content-safety',
         title: 'Altersfreigabe und Inhaltskontrollen',
         content: [
-          '**Der App Store stuft Castmates ab 18 ein und nennt häufige sexuelle Inhalte oder Nacktheit sowie anzügliche Themen; die Inhaltsseite des Entwicklers nennt die App standardmäßig jugendfrei.** Die Details stammen von dieser Seite, und PromptQuorum hat nicht getestet, wie gut die Kontrollen greifen.',
+          '**Der App Store stuft Castmates ab 18 ein und nennt häufige sexuelle Inhalte oder Nacktheit sowie anzügliche Themen; die Inhaltsseite des Entwicklers sagt, die App laufe standardmäßig in einem Safe-for-Work-Modus (ohne explizite Inhalte); die Altersfreigabe bleibt ab 18.** Die Details stammen von dieser Seite, und PromptQuorum hat nicht getestet, wie gut die Kontrollen greifen.',
         ],
         items: [
           '**Standardmodus.** Romantik und reife Themen kommen vor, doch eine Schutzfunktion auf dem Gerät blendet intime Szenen ab; die Seite sagt „Castmates is not a pornography app“.',
           '**Mature-Modus.** Optional und für Erwachsene: Er erfordert ein aktives Pro-Abo, eine einmalige Geburtsdatumsprüfung (Angaben unter 18 werden abgelehnt), die PIN, falls gesetzt, und genug Gerätespeicher für das Mature-Modell.',
           '**PIN-Inhaltssperre.** Eltern oder Erziehungsberechtigte können in den Einstellungen eine PIN setzen; sie wird nur als gesalzener Hash gespeichert.',
-          '**Immer gesperrt.** Ein Filter auf dem Gerät für Chatnachrichten und erstellte Charaktere blockiert in jedem Modus jede Sexualisierung Minderjähriger und andere eindeutig illegale Inhalte.',
+          '**Immer gesperrt.** Laut dieser Seite soll ein Filter auf dem Gerät für Chatnachrichten und erstellte Charaktere in jedem Modus jede Sexualisierung Minderjähriger und andere eindeutig illegale Inhalte blockieren.',
           '**Melden.** Jede KI-Nachricht und jeder Charakter hat eine Melden-Funktion.',
           '**Nur Fiktion.** Die Charaktere sind fiktiv und keine Quelle für medizinische, rechtliche oder psychologische Beratung, auch nicht als Coach- oder Mentor-Personas.',
         ],
@@ -620,7 +620,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Sprachanrufe und Kartenimport.** PromptQuorum hat keines von beiden ausprobiert. Die Erkennung und Stimme auf dem Gerät, der Sprach-Download von 360 MB und die unterstützten Kartenformate stammen von Website, Release Notes und Entwickler, und die Datenschutzerklärung ist älter als die Sprachanrufe. Auch Gruppenszenen und die übersetzte Oberfläche wurden nicht ausprobiert, und keine Quelle nennt das aktuelle Modell.',
           '**Quellcode und Lizenz.** Die App ist nicht quelloffen, ein öffentliches Repository wurde nicht gefunden.',
           '**Datenverkehr.** PromptQuorum hat den Netzwerkverkehr nicht geprüft; die in der Erklärung beschriebenen Analysen sind daher nicht unabhängig verifiziert.',
-          '**Unternehmensangaben.** Die Website zeigt nur „© 2026 Castmates“ und eine verborgene Support-E-Mail; die Datenschutzerklärung nennt keine juristische Person.',
+          '**Unternehmensangaben.** Die Website zeigt „© 2026 Castmates“ und eine Support-E-Mail, die Copyright-Zeile im App Store nennt Markovic Software, obrt za usluge, und die Datenschutzerklärung nennt keine juristische Person.',
           '**Erfahrungswerte.** Die App ist gut fünf Monate alt, und die Quellen machen keine Support-Zusage.',
         ],
       },
@@ -659,7 +659,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Wird mein Chat zum Training eines Modells verwendet?',
-            a: 'Die Datenschutzerklärung sagt, das Unternehmen erhalte, sehe oder speichere Gespräche nie, und grenzt sich von Cloud-KI-Apps ab, die Chats protokollieren. PromptQuorum hat das nicht überprüft.',
+            a: 'Laut App-Store-Eintrag wird nichts auf den Servern des Entwicklers protokolliert oder zum Training von Modellen verwendet. Die Datenschutzerklärung sagt, das Unternehmen erhalte, sehe oder speichere Gespräche nie. PromptQuorum hat das nicht überprüft.',
           },
           {
             q: 'Kann ich das Modell löschen?',
@@ -689,7 +689,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           'Josip Markovic, der Entwickler hinter Castmates, hat Folgendes zur App und zu den Gründen für ihre Entwicklung mitgeteilt. Es wird als eigene Worte des Entwicklers wiedergegeben, zur besseren Lesbarkeit leicht redigiert, nicht als unabhängige redaktionelle Einschätzung von PromptQuorum:',
           '„Ich habe Castmates gebaut, weil jede Charakter-App, die ich ausprobiert habe, ein Konto wollte und jede Nachricht an einen Server schickte. Ein 3B-Modell auf einem Telefon klang zu klein für echte Geschichten, deshalb ging der Großteil der Arbeit darauf, es eine Szene halten zu lassen: Sitzungszusammenfassungen, damit sich Charaktere an Sie erinnern, Schutzmechanismen, die erkennen, wenn das Modell aus der Rolle fällt, und viele Eval-Läufe auf einem Mac, bevor etwas erscheint. Als Nächstes kommen ein schnellerer erster Download und saisonale Charaktere, beginnend mit drei Halloween-Charakteren.“',
-          'Update des Entwicklers, 26. Oktober 2026: Version 1.2.2 brachte Import und Export von Charakterkarten, Version 1.2.3 brachte Sprachanrufe, und drei Halloween-Charaktere erweiterten die Besetzung auf 35 Charaktere und 127 Szenarien. Laut Entwickler sind Modell, RAM-Anforderung und Datenschutzlabel unverändert.',
+          'Update des Entwicklers, 26. Oktober 2026 (vor 1.2.8): Version 1.2.2 brachte Import und Export von Charakterkarten, Version 1.2.3 brachte Sprachanrufe, und drei Halloween-Charaktere erweiterten die Besetzung auf 35 Charaktere und 127 Szenarien. Laut Entwickler sind Modell, RAM-Anforderung und Datenschutzlabel unverändert.',
         ],
         note: '— Josip Markovic, Entwickler',
       },
@@ -706,7 +706,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Castmates im App Store](https://apps.apple.com/us/app/castmates-ai-characters/id6785844694) — Preis, Versionshistorie, Anforderungen, Altersfreigabe und Datenschutzlabel, geprüft am 18. Dezember 2026.',
           '[Castmates-Website](https://get-castmates.com) — Funktionen, Preise, Angaben zur Ausführung auf dem Gerät und FAQ, geprüft am 18. Dezember 2026.',
           '[Castmates-Datenschutzerklärung](https://get-castmates.com/privacy) — Datenverarbeitung, Analysen und Modell-Hosting, zuletzt aktualisiert am 10. Oktober 2026.',
-          '[Castmates-Seite zu Inhalten und Sicherheit](https://get-castmates.com/age-suitability) — Altersprüfung, Mature-Modus und Inhaltsfilter.',
+          '[Castmates-Seite zu Inhalten und Sicherheit](https://get-castmates.com/age-suitability) — Altersprüfung, Mature-Modus und Inhaltsfilter. Stand 30. Juni 2026.',
           'Nachricht des Entwicklers an PromptQuorum, 26. Oktober 2026 — aktualisierte Charakter- und Szenarienzahlen, die Spracherkennungs- und Stimm-Engines auf dem Gerät und Details zum Kartenimport; nicht unabhängig verifiziert.',
         ],
       },
@@ -736,7 +736,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Reseña de Castmates: chat de personajes con IA sin conexión para iPhone',
     seoTitle: 'Reseña de Castmates: chat de personajes con IA offline',
     intro:
-      'Castmates: AI Characters es una app para iPhone de rol y chat con personajes, publicada en el App Store con el nombre de vendedor Josip Markovic y, según su política de privacidad, desarrollada y operada desde Croacia. Se lanzó por primera vez el 6 de julio de 2026. Esta reseña refleja su ficha del App Store, su sitio web y su política de privacidad tal como se comprobaron el 18 de diciembre de 2026.',
+      'Personajes IA: Castmates es una app para iPhone de rol y chat con personajes, publicada en el App Store con el nombre de vendedor Josip Markovic y, según su política de privacidad, desarrollada y operada desde Croacia. Se lanzó por primera vez el 6 de julio de 2026. Esta reseña refleja su ficha del App Store, su sitio web y su política de privacidad tal como se comprobaron el 18 de diciembre de 2026.',
     metaDescription:
       'Reseña de Castmates: app gratis para iPhone sin conexión con 35 personajes de IA, personajes propios y sin cuenta. Precios, privacidad y dudas abiertas.',
     twitterDescription:
@@ -811,7 +811,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Desarrollador: un único vendedor del App Store, sin empresa nombrada en el sitio web y sin código fuente público.',
           'Mantenimiento: la primera versión salió el 6 de julio de 2026 y la 1.3.14 el 17 de diciembre de 2026, así que no corresponde ningún aviso de proyecto abandonado.',
-          'Alcance: el App Store muestra una media de 4.2 con 5 valoraciones, por lo que la app tiene poco historial público.',
+          'Alcance: el App Store muestra una media de 4,2 con 5 valoraciones, por lo que la app tiene poco historial público.',
           'Plataformas: iPhone y iPad con iOS o iPadOS 17.0 o posterior, en inglés y en cuatro idiomas en beta (español, francés, italiano y portugués).',
           'Edad: la ficha la clasifica para mayores de 18 y el modo Mature queda tras Pro y una comprobación de fecha de nacimiento.',
         ],
@@ -838,7 +838,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['Plataforma', 'Dónde conseguirla'],
         rows: [
-          { 'Plataforma': 'iPhone y iPad', 'Dónde conseguirla': '[App Store](https://apps.apple.com/us/app/castmates-ai-characters/id6785844694) (iOS o iPadOS 17.0 o posterior, 83 MB)' },
+          { 'Plataforma': 'iPhone y iPad', 'Dónde conseguirla': '[App Store](https://apps.apple.com/us/app/castmates-ai-characters/id6785844694) (iOS/iPadOS 17.0+, 83 MB; ficha: hasta 1,9 GB)' },
           { 'Plataforma': 'Sitio web', 'Dónde conseguirla': '[get-castmates.com](https://get-castmates.com)' },
           { 'Plataforma': 'Política de privacidad', 'Dónde conseguirla': '[get-castmates.com/privacy](https://get-castmates.com/privacy) (actualizada el 10 de octubre de 2026)' },
           { 'Plataforma': 'Contenido y seguridad', 'Dónde conseguirla': '[get-castmates.com/age-suitability](https://get-castmates.com/age-suitability)' },
@@ -854,7 +854,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['Plan', 'Qué incluye', 'Precio (tienda ES)'],
         rows: [
-          { 'Plan': 'Gratis', 'Qué incluye': 'Al día: 30, llamada 3, grupo 5; 1 personaje propio', 'Precio (tienda ES)': '0 €' },
+          { 'Plan': 'Gratis', 'Qué incluye': 'Al día: 30 mens., 3 de llamada, 5 de grupo; 1 propio', 'Precio (tienda ES)': '0 €' },
           { 'Plan': 'Pro mensual', 'Qué incluye': 'Mensajes, personajes y llamadas de voz ilimitados, modo Mature', 'Precio (tienda ES)': '7,99 €/mes' },
           { 'Plan': 'Pro anual', 'Qué incluye': 'Igual que el mensual', 'Precio (tienda ES)': '34,99 €/año' },
           { 'Plan': 'Pro de por vida', 'Qué incluye': 'Igual que el mensual, pago único', 'Precio (tienda ES)': '49,99 €' },
@@ -874,7 +874,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Descarga el modelo con Wi-Fi',
-            whyItMatters: 'El primer arranque descarga un archivo de modelo único de unos 1.8 GB, que puedes borrar después para liberar espacio. Luego, según el desarrollador, la app funciona sin conexión.',
+            whyItMatters: 'El primer arranque descarga un archivo de modelo único de unos 1,8 GB, que puedes borrar después para liberar espacio. Luego, según el desarrollador, la app funciona sin conexión.',
           },
           {
             title: 'Elige o crea un personaje',
@@ -882,7 +882,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Opcionalmente, prueba una llamada de voz',
-            whyItMatters: 'Toca el teléfono en un chat para hablar en voz alta con el personaje. La primera llamada requiere una descarga de voz única de unos 360 MB, y el plan gratuito permite 3 mensajes de llamada al día.',
+            whyItMatters: 'Toca el teléfono en un chat para hablar en voz alta con el personaje. La voz es una descarga única de unos 360 MB, que desde la versión 1.3.13 se baja por adelantado con Wi-Fi, y el plan gratuito permite 3 mensajes de llamada al día.',
           },
           {
             title: 'Desbloquea Pro si quieres',
@@ -905,7 +905,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Lorebooks y edición del chat (1.2.3).** Las notas de la versión añaden lorebooks, que dan a tus personajes propios detalles del mundo que entran en juego cuando aparece una palabra clave, y permiten editar lo que dijo un personaje, hacer que continúe o ramificar un chat desde cualquier mensaje.',
           '**Compartir y notificaciones (1.2.3).** Las notas de la versión añaden una tarjeta para compartir una respuesta favorita, de la que solo se comparte la tarjeta, y notificaciones opcionales: los personajes pueden escribirte primero y una escena nueva puede esperarte por la tarde; ambas se desactivan en Settings › Notifications.',
           '**Control del modelo.** Los ajustes incluyen la gestión del modelo en el dispositivo, un bloqueo de contenido con PIN y el interruptor del modo Mature.',
-          '**Uso de batería.** Las preguntas frecuentes dicen que las respuestas consumen energía como un juego y que nada se ejecuta en segundo plano.',
+          '**Uso de batería.** Las preguntas frecuentes dicen que las respuestas consumen energía como un juego y que nada se ejecuta en segundo plano; la nota de la 1.3.1 dice que los mensajes que los personajes envían mientras no estás se escriben en segundo plano.',
           '**Escenas en grupo (1.3.11).** Dos personajes pueden compartir un chat; si nombras a uno, responde ese. Según la nota de versión, hay 5 mensajes de grupo gratis al día, Pro es ilimitado y por ahora solo funciona en chats en inglés.',
           '**Idiomas (1.3.0).** Puedes chatear en español, francés, italiano o portugués (beta) y recibir respuesta en ese idioma; con el iPhone en uno de ellos, la app también aparece traducida. Las llamadas de voz son solo en inglés.',
           '**Chats anteriores y ayuda al escribir (1.3.4 y 1.3.5).** Las notas añaden la importación de historiales de SillyTavern, Chub, Character.AI (CAI Tools), Agnai, RisuAI, oobabooga o KoboldAI Lite, y un botón «Write for me» que propone tres respuestas.',
@@ -918,7 +918,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**El desarrollador dice que las conversaciones, los personajes propios, los avatares y los recuerdos se quedan en el iPhone y que la empresa nunca los recibe, ve ni almacena.** La política nombra un tipo de descarga remota: los archivos del modelo de lenguaje, que se bajan una vez desde models.get-castmates.com en Cloudflare R2.',
           'La etiqueta del App Store dice «Datos no vinculados contigo», en línea con la [política de privacidad](https://get-castmates.com/privacy), actualizada por última vez el 10 de octubre de 2026, que dice que los eventos de uso anónimos van a Mixpanel (aperturas de la app, progreso de incorporación, vistas del muro de pago y recuento de mensajes, ligados a un identificador aleatorio del dispositivo, con la ubicación por IP desactivada) y que RevenueCat gestiona el estado de la suscripción mediante un ID de usuario de app anonimizado. La política afirma que estos eventos no contienen mensajes ni nada que te identifique, y no indica cuánto tiempo los conserva Mixpanel. Las compras pasan por Apple.',
-          '**La política de privacidad no menciona las llamadas de voz (1.2.3).** Se actualizó por última vez el 10 de octubre de 2026, antes de su lanzamiento, y no dice nada sobre el reconocimiento de voz, la salida de voz ni la descarga de voz. Según el sitio web y las notas de la versión, el reconocimiento y la voz se ejecutan en el teléfono, por lo que el audio se queda en el dispositivo; la descarga de voz única de unos 360 MB es una segunda descarga remota, y las fuentes no indican dónde se aloja.',
+          '**La política de privacidad no menciona las llamadas de voz (1.2.3).** Se actualizó por última vez el 10 de octubre de 2026, antes de su lanzamiento, y no dice nada sobre el reconocimiento de voz, la salida de voz ni la descarga de voz. Según el sitio web y las notas de la versión, el reconocimiento y la voz se ejecutan en el teléfono, por lo que el audio se queda en el dispositivo; la descarga de voz única de unos 360 MB es una segunda descarga remota, y las fuentes no indican dónde se aloja. La nota de la 1.3.3 describe además una descarga de 48 MB, solo con Wi-Fi, que llega en segundo plano.',
         ],
         callouts: [
           {
@@ -931,13 +931,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'content-safety',
         title: 'Clasificación por edad y controles de contenido',
         content: [
-          '**El App Store clasifica Castmates para mayores de 18 y señala contenido sexual o desnudez frecuentes y temas sugerentes; la página de contenido del desarrollador la describe como apta para todos los públicos por defecto.** Los detalles proceden de esa página, y PromptQuorum no ha probado la eficacia de los controles.',
+          '**El App Store clasifica Castmates para mayores de 18 y señala contenido sexual o desnudez frecuentes y temas sugerentes; la página de contenido del desarrollador dice que por defecto funciona en un modo «safe-for-work» (sin contenido explícito); la clasificación sigue siendo para mayores de 18.** Los detalles proceden de esa página, y PromptQuorum no ha probado la eficacia de los controles.',
         ],
         items: [
           '**Modo predeterminado.** Aparecen romance y temas maduros, pero una protección en el dispositivo funde a negro las escenas íntimas; la página dice «Castmates is not a pornography app».',
           '**Modo Mature.** Opcional y para adultos: requiere un plan Pro activo, una comprobación única de fecha de nacimiento (se rechazan fechas de menores de 18), el PIN si hay uno y memoria suficiente en el dispositivo para el modelo maduro.',
           '**Bloqueo de contenido con PIN.** Un padre, madre o tutor puede fijar un PIN en Ajustes; solo se guarda como hash con sal.',
-          '**Siempre bloqueado.** Un filtro en el dispositivo para mensajes y personajes creados bloquea cualquier sexualización de menores y otros contenidos claramente ilegales en todos los modos.',
+          '**Siempre bloqueado.** Según esa página, un filtro en el dispositivo para mensajes y personajes creados está pensado para bloquear en todos los modos cualquier sexualización de menores y otros contenidos claramente ilegales.',
           '**Denuncias.** Cada mensaje de la IA y cada personaje tiene una acción Denunciar.',
           '**Solo ficción.** Los personajes son ficticios y no son fuente de consejo médico, legal ni psicológico, tampoco los de tipo coach o mentor.',
         ],
@@ -959,7 +959,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Llamadas de voz e importación de tarjetas.** PromptQuorum no probó ninguna de las dos. El reconocimiento y la voz en el dispositivo, la descarga de voz de 360 MB y los formatos de tarjeta admitidos proceden del sitio web, las notas de la versión y el desarrollador, y la política de privacidad es anterior a las llamadas de voz. Tampoco se probaron las escenas en grupo ni la interfaz traducida, y ninguna fuente nombra el modelo actual.',
           '**Código fuente y licencia.** La app es de código cerrado y no se encontró ningún repositorio público.',
           '**Tráfico.** PromptQuorum no ha auditado el tráfico de red, por lo que la analítica descrita en la política no está verificada de forma independiente.',
-          '**Datos de la empresa.** El sitio web solo muestra «© 2026 Castmates» y un correo de soporte oculto; la política de privacidad no indica una entidad legal.',
+          '**Datos de la empresa.** El sitio web muestra «© 2026 Castmates» y un correo de soporte, la línea de copyright del App Store nombra a Markovic Software, obrt za usluge, y la política de privacidad no indica una entidad legal.',
           '**Trayectoria.** La app tiene algo más de cinco meses y las fuentes no ofrecen ningún compromiso de soporte.',
         ],
       },
@@ -998,7 +998,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Se usa mi chat para entrenar un modelo?',
-            a: 'La política de privacidad dice que la empresa nunca recibe, ve ni almacena las conversaciones, y lo contrasta con las apps de IA en la nube que registran chats. PromptQuorum no lo ha verificado.',
+            a: 'Según la ficha del App Store, nada se registra en los servidores del desarrollador ni se usa para entrenar modelos. La política de privacidad dice que la empresa nunca recibe, ve ni almacena las conversaciones. PromptQuorum no lo ha verificado.',
           },
           {
             q: '¿Puedo borrar el modelo?',
@@ -1028,7 +1028,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           'Josip Markovic, el desarrollador de Castmates, compartió lo siguiente sobre la app y los motivos por los que la creó. Se presenta como las propias palabras del desarrollador, ligeramente editadas para facilitar la lectura, no como una evaluación editorial independiente de PromptQuorum:',
           '«Creé Castmates porque todas las apps de personajes que probé querían una cuenta y enviaban cada mensaje a un servidor. Un modelo de 3B en un teléfono parecía demasiado pequeño para historias de verdad, así que la mayor parte del trabajo consistió en lograr que mantuviera una escena: resúmenes de sesión para que los personajes te recuerden, protecciones que detectan cuando el modelo rompe el personaje y muchas pruebas de evaluación en un Mac antes de publicar nada. Lo siguiente son una primera descarga más rápida y personajes de temporada, empezando por tres de Halloween.»',
-          'Actualización del desarrollador, 26 de octubre de 2026: la versión 1.2.2 añadió la importación y exportación de tarjetas de personaje, la versión 1.2.3 añadió las llamadas de voz y tres personajes de Halloween llevaron el reparto a 35 personajes y 127 escenarios. Según el desarrollador, el modelo, el requisito de RAM y la etiqueta de privacidad no han cambiado.',
+          'Actualización del desarrollador, 26 de octubre de 2026 (antes de la 1.2.8): la versión 1.2.2 añadió la importación y exportación de tarjetas de personaje, la versión 1.2.3 añadió las llamadas de voz y tres personajes de Halloween llevaron el reparto a 35 personajes y 127 escenarios. Según el desarrollador, el modelo, el requisito de RAM y la etiqueta de privacidad no han cambiado.',
         ],
         note: '— Josip Markovic, desarrollador',
       },
@@ -1045,7 +1045,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Castmates en el App Store](https://apps.apple.com/us/app/castmates-ai-characters/id6785844694) — precio, historial de versiones, requisitos, clasificación por edad y etiqueta de privacidad, comprobados el 18 de diciembre de 2026.',
           '[Sitio web de Castmates](https://get-castmates.com) — funciones, precios, afirmaciones sobre el funcionamiento en el dispositivo y preguntas frecuentes, comprobados el 18 de diciembre de 2026.',
           '[Política de privacidad de Castmates](https://get-castmates.com/privacy) — tratamiento de datos, analítica y alojamiento del modelo, actualizada por última vez el 10 de octubre de 2026.',
-          '[Página de contenido y seguridad de Castmates](https://get-castmates.com/age-suitability) — verificación de edad, modo Mature y filtro de contenido.',
+          '[Página de contenido y seguridad de Castmates](https://get-castmates.com/age-suitability) — verificación de edad, modo Mature y filtro de contenido. Actualizada el 30 de junio de 2026.',
           'Mensaje del desarrollador a PromptQuorum, 26 de octubre de 2026 — recuentos actualizados de personajes y escenarios, los motores de reconocimiento y voz en el dispositivo y los detalles de la importación de tarjetas; no verificado de forma independiente.',
         ],
       },
@@ -1075,7 +1075,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Test de Castmates : chat de personnages IA hors ligne pour iPhone',
     seoTitle: 'Test de Castmates : chat de personnages IA hors ligne',
     intro:
-      'Castmates: AI Characters est une application iPhone de jeu de rôle et de chat avec des personnages, publiée sur l\'App Store sous le nom de vendeur Josip Markovic et, selon sa politique de confidentialité, développée et exploitée depuis la Croatie. Elle est sortie pour la première fois le 6 juillet 2026. Ce test reflète sa fiche App Store, son site web et sa politique de confidentialité tels que vérifiés le 18 décembre 2026.',
+      'Personnages IA : Castmates est une application iPhone de jeu de rôle et de chat avec des personnages, publiée sur l\'App Store sous le nom de vendeur Josip Markovic et, selon sa politique de confidentialité, développée et exploitée depuis la Croatie. Elle est sortie pour la première fois le 6 juillet 2026. Ce test reflète sa fiche App Store, son site web et sa politique de confidentialité tels que vérifiés le 18 décembre 2026.',
     metaDescription:
       'Test de Castmates : appli iPhone gratuite hors ligne, 35 personnages IA, personnages perso, sans compte. Prix, vie privée et points non confirmés.',
     twitterDescription:
@@ -1150,7 +1150,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Développeur : un vendeur unique sur l\'App Store, sans société nommée sur le site et sans code source public.',
           'Maintenance : la première version date du 6 juillet 2026 et la 1.3.14 du 17 décembre 2026, aucune alerte de projet à l’abandon ne s’applique donc.',
-          'Audience : l\'App Store affiche une moyenne de 4.2 sur 5 notes, l\'appli a donc peu d\'historique public.',
+          'Audience : l\'App Store affiche une moyenne de 4,2 sur 5 notes, l\'appli a donc peu d\'historique public.',
           'Plateformes : iPhone et iPad sous iOS ou iPadOS 17.0 ou ultérieur, en anglais et dans quatre langues en bêta (espagnol, français, italien, portugais).',
           'Âge : la fiche la classe 18+ et le mode Mature est réservé à Pro et à une vérification de la date de naissance.',
         ],
@@ -1177,7 +1177,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['Plateforme', 'Où la télécharger'],
         rows: [
-          { 'Plateforme': 'iPhone et iPad', 'Où la télécharger': '[App Store](https://apps.apple.com/us/app/castmates-ai-characters/id6785844694) (iOS ou iPadOS 17.0 ou plus récent, 83 Mo)' },
+          { 'Plateforme': 'iPhone et iPad', 'Où la télécharger': '[App Store](https://apps.apple.com/us/app/castmates-ai-characters/id6785844694) (iOS/iPadOS 17.0+, 83 Mo ; fiche : jusqu’à 1,9 Go)' },
           { 'Plateforme': 'Site web', 'Où la télécharger': '[get-castmates.com](https://get-castmates.com)' },
           { 'Plateforme': 'Politique de confidentialité', 'Où la télécharger': '[get-castmates.com/privacy](https://get-castmates.com/privacy) (mise à jour le 10 octobre 2026)' },
           { 'Plateforme': 'Contenu et sécurité', 'Où la télécharger': '[get-castmates.com/age-suitability](https://get-castmates.com/age-suitability)' },
@@ -1193,7 +1193,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['Offre', 'Contenu', 'Prix (boutique FR)'],
         rows: [
-          { 'Offre': 'Gratuit', 'Contenu': 'Par jour : 30, appel 3, groupe 5 ; 1 personnage perso', 'Prix (boutique FR)': '0 €' },
+          { 'Offre': 'Gratuit', 'Contenu': 'Par jour : 30 msg, 3 en appel, 5 en groupe ; 1 perso', 'Prix (boutique FR)': '0 €' },
           { 'Offre': 'Pro mensuel', 'Contenu': 'Messages, personnages et appels vocaux illimités, mode Mature', 'Prix (boutique FR)': '7,99 €/mois' },
           { 'Offre': 'Pro annuel', 'Contenu': 'Comme le mensuel', 'Prix (boutique FR)': '34,99 €/an' },
           { 'Offre': 'Pro à vie', 'Contenu': 'Comme le mensuel, achat unique', 'Prix (boutique FR)': '49,99 €' },
@@ -1213,7 +1213,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Télécharger le modèle en Wi-Fi',
-            whyItMatters: 'Le premier lancement récupère un fichier de modèle unique d\'environ 1.8 Go, que vous pouvez supprimer ensuite pour libérer de l\'espace. Ensuite, selon le développeur, l\'appli fonctionne sans connexion.',
+            whyItMatters: 'Le premier lancement récupère un fichier de modèle unique d\'environ 1,8 Go, que vous pouvez supprimer ensuite pour libérer de l\'espace. Ensuite, selon le développeur, l\'appli fonctionne sans connexion.',
           },
           {
             title: 'Choisir ou créer un personnage',
@@ -1221,7 +1221,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Essayer éventuellement un appel vocal',
-            whyItMatters: 'Touchez le téléphone dans un chat pour parler à voix haute au personnage. Le premier appel nécessite un téléchargement vocal unique d\'environ 360 Mo, et l\'offre gratuite autorise 3 messages d\'appel par jour.',
+            whyItMatters: 'Touchez le téléphone dans un chat pour parler à voix haute au personnage. La voix est un téléchargement unique d\'environ 360 Mo, récupéré à l\'avance en Wi-Fi depuis la version 1.3.13, et l\'offre gratuite autorise 3 messages d\'appel par jour.',
           },
           {
             title: 'Débloquer Pro si besoin',
@@ -1244,7 +1244,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Lorebooks et édition du chat (1.2.3).** Les notes de version ajoutent les lorebooks, qui donnent à vos propres personnages des détails de monde qui entrent en jeu lorsqu\'un mot-clé apparaît, et permettent de modifier ce qu\'un personnage a dit, de le laisser continuer ou de créer une branche du chat à partir de n\'importe quel message.',
           '**Partage et notifications (1.2.3).** Les notes de version ajoutent une carte à partager pour une réponse favorite, dont seule la carte est partagée, et des notifications facultatives : les personnages peuvent vous écrire en premier et une nouvelle scène peut vous attendre le soir ; les deux se désactivent dans Settings › Notifications.',
           '**Contrôle du modèle.** Les réglages comprennent la gestion du modèle sur l\'appareil, un verrou de contenu par code PIN et l\'interrupteur du mode Mature.',
-          '**Consommation de batterie.** La FAQ indique que les réponses consomment à peu près comme un jeu et que rien ne tourne en arrière-plan.',
+          '**Consommation de batterie.** La FAQ indique que les réponses consomment à peu près comme un jeu et que rien ne tourne en arrière-plan ; la note de la 1.3.1 indique que les messages envoyés par les personnages en votre absence sont rédigés en arrière-plan.',
           '**Scènes de groupe (1.3.11).** Deux personnages peuvent partager une discussion ; nommez-en un pour choisir qui répond. Selon la note de version, 5 messages de groupe par jour sont gratuits, Pro est illimité, et cela ne fonctionne pour l’instant qu’en anglais.',
           '**Langues (1.3.0).** Vous pouvez discuter en espagnol, français, italien ou portugais (bêta) et recevoir les réponses dans cette langue ; si l’iPhone est réglé sur l’une d’elles, l’appli est aussi traduite. Les appels vocaux sont en anglais uniquement.',
           '**Anciennes discussions et aide à l’écriture (1.3.4 et 1.3.5).** Les notes ajoutent l’import d’historiques depuis SillyTavern, Chub, Character.AI (CAI Tools), Agnai, RisuAI, oobabooga ou KoboldAI Lite, et un bouton « Write for me » qui propose trois réponses.',
@@ -1257,7 +1257,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Selon le développeur, les conversations, personnages personnalisés, avatars et souvenirs restent sur l’iPhone et la société ne les reçoit, ne les voit ni ne les stocke jamais.** La politique nomme un seul type de téléchargement distant : les fichiers du modèle de langage, récupérés une fois sur models.get-castmates.com, hébergé chez Cloudflare R2.',
           'L\'étiquette de l\'App Store indique « Données non liées à vous », en accord avec la [politique de confidentialité](https://get-castmates.com/privacy), mise à jour le 10 octobre 2026, qui dit que des événements d\'usage anonymes sont envoyés à Mixpanel (ouvertures de l\'appli, progression de l\'onboarding, vues du paywall et nombre de messages, associés à un identifiant aléatoire de l\'appareil, la localisation par IP étant désactivée) et que RevenueCat suit l\'état de l\'abonnement via un identifiant d\'utilisateur anonymisé. La politique affirme que ces événements ne contiennent aucun message ni rien qui vous identifie, et n\'indique pas combien de temps Mixpanel les conserve. Les achats passent par Apple.',
-          '**La politique de confidentialité ne mentionne pas les appels vocaux (1.2.3).** Elle a été mise à jour pour la dernière fois le 10 octobre 2026, avant leur arrivée, et ne dit rien de la reconnaissance vocale, de la sortie vocale ni du téléchargement vocal. Selon le site et les notes de version, la reconnaissance et la voix s\'exécutent sur le téléphone, donc l\'audio reste sur l\'appareil ; le téléchargement vocal unique d\'environ 360 Mo est un second téléchargement distant, et les sources n\'indiquent pas où il est hébergé.',
+          '**La politique de confidentialité ne mentionne pas les appels vocaux (1.2.3).** Elle a été mise à jour pour la dernière fois le 10 octobre 2026, avant leur arrivée, et ne dit rien de la reconnaissance vocale, de la sortie vocale ni du téléchargement vocal. Selon le site et les notes de version, la reconnaissance et la voix s\'exécutent sur le téléphone, donc l\'audio reste sur l\'appareil ; le téléchargement vocal unique d\'environ 360 Mo est un second téléchargement distant, et les sources n\'indiquent pas où il est hébergé. La note de la 1.3.3 décrit aussi un téléchargement de 48 Mo, en Wi-Fi uniquement, qui arrive en arrière-plan.',
         ],
         callouts: [
           {
@@ -1270,13 +1270,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'content-safety',
         title: 'Classification d\'âge et contrôles de contenu',
         content: [
-          '**L\'App Store classe Castmates 18+ et signale du contenu sexuel ou de la nudité fréquents ainsi que des thèmes suggestifs ; la page de contenu du développeur la présente comme tout public par défaut.** Les détails ci-dessous viennent de cette page, et PromptQuorum n\'a pas testé l\'efficacité des contrôles.',
+          '**L\'App Store classe Castmates 18+ et signale du contenu sexuel ou de la nudité fréquents ainsi que des thèmes suggestifs ; la page de contenu du développeur indique qu\'elle fonctionne par défaut en mode « safe-for-work » (sans contenu explicite) ; la classification reste 18+.** Les détails ci-dessous viennent de cette page, et PromptQuorum n\'a pas testé l\'efficacité des contrôles.',
         ],
         items: [
           '**Mode par défaut.** Romance et thèmes matures apparaissent, mais une protection sur l\'appareil fait un fondu au noir sur les scènes intimes ; la page affirme « Castmates is not a pornography app ».',
           '**Mode Mature.** Optionnel et réservé aux adultes : il exige un abonnement Pro actif, une vérification unique de la date de naissance (les dates de moins de 18 ans sont refusées), le code PIN s\'il est défini et assez de mémoire sur l\'appareil pour le modèle mature.',
           '**Verrou de contenu par PIN.** Un parent ou tuteur peut définir un code PIN dans les Réglages ; il n\'est stocké que sous forme de hachage salé.',
-          '**Toujours bloqué.** Un filtre sur l\'appareil, appliqué aux messages et aux personnages créés, bloque toute sexualisation de mineurs et les autres contenus clairement illégaux dans tous les modes.',
+          '**Toujours bloqué.** Selon cette page, un filtre sur l’appareil, appliqué aux messages et aux personnages créés, est censé bloquer dans tous les modes toute sexualisation de mineurs et les autres contenus clairement illégaux.',
           '**Signalement.** Chaque message de l\'IA et chaque personnage dispose d\'une action Signaler.',
           '**Fiction uniquement.** Les personnages sont fictifs et ne constituent pas une source de conseils médicaux, juridiques ou psychologiques, y compris les personas de coach ou de mentor.',
         ],
@@ -1298,7 +1298,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Appels vocaux et import de cartes.** PromptQuorum n\'a essayé ni l\'un ni l\'autre. La reconnaissance et la voix sur l\'appareil, le téléchargement vocal de 360 Mo et les formats de carte pris en charge proviennent du site, des notes de version et du développeur, et la politique de confidentialité est antérieure aux appels vocaux. Les scènes de groupe et l’interface traduite n’ont pas été essayées non plus, et aucune source ne nomme le modèle actuel.',
           '**Code source et licence.** L\'appli est propriétaire et aucun dépôt public n\'a été trouvé.',
           '**Trafic.** PromptQuorum n\'a pas audité le trafic réseau ; les analyses décrites dans la politique ne sont donc pas vérifiées de façon indépendante.',
-          '**Informations sur la société.** Le site n\'affiche que « © 2026 Castmates » et une adresse de support masquée ; la politique de confidentialité ne donne aucune entité juridique.',
+          '**Informations sur la société.** Le site affiche « © 2026 Castmates » et une adresse de support, la mention de copyright de l\'App Store nomme Markovic Software, obrt za usluge, et la politique de confidentialité ne donne aucune entité juridique.',
           '**Recul.** L’appli a un peu plus de cinq mois et les sources ne prennent aucun engagement de support.',
         ],
       },
@@ -1337,7 +1337,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Mon chat sert-il à entraîner un modèle ?',
-            a: 'La politique de confidentialité dit que la société ne reçoit, ne voit ni ne stocke jamais les conversations, et l\'oppose aux applis d\'IA dans le cloud qui journalisent les chats. PromptQuorum ne l\'a pas vérifié.',
+            a: 'Selon la fiche App Store, rien n’est journalisé sur les serveurs du développeur ni utilisé pour entraîner des modèles. La politique de confidentialité dit que la société ne reçoit, ne voit ni ne stocke jamais les conversations. PromptQuorum ne l’a pas vérifié.',
           },
           {
             q: 'Puis-je supprimer le modèle ?',
@@ -1367,7 +1367,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           'Josip Markovic, le développeur de Castmates, a partagé ce qui suit au sujet de l\'application et des raisons pour lesquelles il l\'a créée. Ce texte est présenté comme les propres mots du développeur, légèrement retouchés pour la lisibilité, et non comme une évaluation éditoriale indépendante de PromptQuorum :',
           '« J\'ai créé Castmates parce que chaque appli de personnages que j\'ai essayée exigeait un compte et envoyait chaque message à un serveur. Un modèle de 3B sur un téléphone semblait trop petit pour de vraies histoires ; l\'essentiel du travail a donc consisté à lui faire tenir une scène : des résumés de session pour que les personnages se souviennent de vous, des garde-fous qui repèrent quand le modèle sort de son rôle, et de nombreuses séries d\'évaluation sur un Mac avant toute publication. Prochaines étapes : un premier téléchargement plus rapide et des personnages saisonniers, en commençant par trois personnages d\'Halloween. »',
-          'Mise à jour du développeur, 26 octobre 2026 : la version 1.2.2 a ajouté l\'import et l\'export de cartes de personnage, la version 1.2.3 les appels vocaux, et trois personnages d\'Halloween ont porté la distribution à 35 personnages et 127 scénarios. Selon le développeur, le modèle, la RAM requise et l\'étiquette de confidentialité n\'ont pas changé.',
+          'Mise à jour du développeur, 26 octobre 2026 (avant la 1.2.8) : la version 1.2.2 a ajouté l\'import et l\'export de cartes de personnage, la version 1.2.3 les appels vocaux, et trois personnages d\'Halloween ont porté la distribution à 35 personnages et 127 scénarios. Selon le développeur, le modèle, la RAM requise et l\'étiquette de confidentialité n\'ont pas changé.',
         ],
         note: '— Josip Markovic, développeur',
       },
@@ -1384,7 +1384,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Castmates sur l\'App Store](https://apps.apple.com/us/app/castmates-ai-characters/id6785844694) — prix, historique des versions, prérequis, classification d\'âge et étiquette de confidentialité, vérifiés le 18 décembre 2026.',
           '[Site web de Castmates](https://get-castmates.com) — fonctions, tarifs, affirmations sur le fonctionnement sur l\'appareil et FAQ, vérifiés le 18 décembre 2026.',
           '[Politique de confidentialité de Castmates](https://get-castmates.com/privacy) — traitement des données, analyses et hébergement du modèle, mise à jour le 10 octobre 2026.',
-          '[Page contenu et sécurité de Castmates](https://get-castmates.com/age-suitability) — vérification d\'âge, mode Mature et filtre de contenu.',
+          '[Page contenu et sécurité de Castmates](https://get-castmates.com/age-suitability) — vérification d\'âge, mode Mature et filtre de contenu. Mise à jour le 30 juin 2026.',
           'Message du développeur à PromptQuorum, 26 octobre 2026 — nombres de personnages et de scénarios mis à jour, moteurs de reconnaissance et de voix sur l\'appareil et détails de l\'import de cartes ; non vérifié de manière indépendante.',
         ],
       },
@@ -1414,7 +1414,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Castmatesレビュー：iPhone向けオフラインAIキャラクターチャット',
     seoTitle: 'Castmatesレビュー：オフラインAIキャラクターチャット',
     intro:
-      'Castmates: AI Charactersは、ロールプレイとキャラクターチャット向けのiPhoneアプリです。App Storeでは販売元名Josip Markovicで掲載され、プライバシーポリシーによればクロアチアで開発・運営されています。初回リリースは2026年7月6日です。本レビューは、2026年12月18日に確認したApp Storeの掲載情報、公式サイト、プライバシーポリシーに基づいています。',
+      'AIキャラとチャット: Castmatesは、ロールプレイとキャラクターチャット向けのiPhoneアプリです。App Storeでは販売元名Josip Markovicで掲載され、プライバシーポリシーによればクロアチアで開発・運営されています。初回リリースは2026年7月6日です。本レビューは、2026年12月18日に確認したApp Storeの掲載情報、公式サイト、プライバシーポリシーに基づいています。',
     metaDescription:
       'Castmatesレビュー：35体のAIキャラクターとカスタムキャラクターを備え、アカウント不要で使える無料のオフラインiPhoneアプリ。料金、プライバシー、未確認事項を整理します。',
     twitterDescription:
@@ -1516,7 +1516,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['プラットフォーム', '入手先'],
         rows: [
-          { 'プラットフォーム': 'iPhone・iPad', '入手先': '[App Store](https://apps.apple.com/us/app/castmates-ai-characters/id6785844694)（iOS／iPadOS 17.0以降、83 MB）' },
+          { 'プラットフォーム': 'iPhone・iPad', '入手先': '[App Store](https://apps.apple.com/us/app/castmates-ai-characters/id6785844694)（iOS／iPadOS 17.0以降、83 MB。掲載情報：最大1.9 GB）' },
           { 'プラットフォーム': '公式サイト', '入手先': '[get-castmates.com](https://get-castmates.com)' },
           { 'プラットフォーム': 'プライバシーポリシー', '入手先': '[get-castmates.com/privacy](https://get-castmates.com/privacy)（2026年10月10日更新）' },
           { 'プラットフォーム': 'コンテンツと安全', '入手先': '[get-castmates.com/age-suitability](https://get-castmates.com/age-suitability)' },
@@ -1532,7 +1532,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['プラン', '内容', '価格（日本ストア）'],
         rows: [
-          { 'プラン': '無料', '内容': '1日30件・通話3件・グループ5件、自作1体', '価格（日本ストア）': '¥0' },
+          { 'プラン': '無料', '内容': '1日：通常30件・通話3件・グループ5件、自作1体', '価格（日本ストア）': '¥0' },
           { 'プラン': 'Pro 月額', '内容': 'メッセージ・キャラ・音声通話が無制限、Matureモード', '価格（日本ストア）': '¥1,100/月' },
           { 'プラン': 'Pro 年額', '内容': '月額と同じ', '価格（日本ストア）': '¥5,000/年' },
           { 'プラン': 'Pro 買い切り', '内容': '月額と同じ、一度の購入', '価格（日本ストア）': '¥7,000' },
@@ -1560,7 +1560,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: '必要に応じて音声通話を試す',
-            whyItMatters: 'チャット内の電話アイコンをタップすると、キャラクターと声で会話できます。初回の通話には約360 MBの音声データの一度きりのダウンロードが必要で、無料プランでは通話メッセージが1日3件までです。',
+            whyItMatters: 'チャット内の電話アイコンをタップすると、キャラクターと声で会話できます。約360 MBの音声データは一度きりのダウンロードで、バージョン1.3.13以降はWi-Fi経由で事前に取得されます。無料プランでは通話メッセージが1日3件までです。',
           },
           {
             title: '必要ならProを解除する',
@@ -1583,7 +1583,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**ロアブックとチャット編集（1.2.3）。** リリースノートでは、キーワードが出たときに働く世界設定を自作キャラクターに持たせるロアブックが加わり、キャラクターの発言の編集、続きの生成、任意のメッセージからのチャット分岐ができるようになりました。',
           '**共有と通知（1.2.3）。** リリースノートでは、お気に入りの返答をカードにして共有する機能（共有されるのはカードのみ）と、任意の通知が加わりました。キャラクターから先にメッセージが届くことがあり、夕方に新しい場面が待っていることもあります。どちらもSettings › Notificationsでオフにできます。',
           '**モデル管理。** 設定には、端末上のモデル管理、PINによるコンテンツロック、Matureモードの切り替えがあります。',
-          '**バッテリー消費。** FAQによると、返答時の消費電力はゲームと同程度で、バックグラウンドでは何も動きません。',
+          '**バッテリー消費。** FAQによると、返答時の消費電力はゲームと同程度で、バックグラウンドでは何も動きません。一方、1.3.1のリリースノートは、不在中にキャラクターが送るメッセージはバックグラウンドで作成されるとしています。',
           '**グループシーン（1.3.11）。**2体のキャラクターが1つのチャットに参加でき、名前を呼ぶと誰が答えるかを指定できます。リリースノートによると、グループメッセージは1日5件まで無料、Proは無制限で、現時点では英語チャットのみです。',
           '**対応言語（1.3.0）。**スペイン語、フランス語、イタリア語、ポルトガル語（ベータ）でチャットすると、その言語で返答します。iPhoneをこれらの言語に設定すると画面表示も翻訳されます。音声通話は英語のみです。',
           '**過去の会話と入力支援（1.3.4と1.3.5）。**リリースノートによると、SillyTavern、Chub、Character.AI（CAI Tools）、Agnai、RisuAI、oobabooga、KoboldAI Liteの会話履歴を読み込めるほか、返信案を3つ示す「Write for me」ボタンが追加されました。',
@@ -1596,7 +1596,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**開発者によると、会話、カスタムキャラクター、アバター、記憶はiPhone内に留まり、会社が受け取る、閲覧する、保存することはありません。**ポリシーが挙げる外部ダウンロードは、言語モデルのファイルのみです。Cloudflare R2上のmodels.get-castmates.comから一度だけ取得します。',
           'App Storeのラベルは「ユーザに関連付けられないデータ」で、2026年10月10日更新の[プライバシーポリシー](https://get-castmates.com/privacy)の内容と一致しています。同ポリシーは、匿名の利用イベントがMixpanelに送られ（アプリの起動、オンボーディングの進行、ペイウォールの表示、メッセージ数。端末上のランダムな識別子に紐づき、IPによる位置情報は無効）、RevenueCatが匿名化されたアプリユーザーIDでサブスクリプション状態を管理すると説明しています。ポリシーは、これらのイベントにメッセージの内容や個人を特定できる情報は含まれないとし、Mixpanelでの保持期間は示していません。購入はAppleを通じて行われます。',
-          '**プライバシーポリシーは音声通話（1.2.3）に触れていません。** 最終更新は提供前の2026年10月10日で、音声認識、音声出力、音声データのダウンロードについての記載はありません。公式サイトとリリースノートによれば、認識と音声はどちらも端末上で動作するため、音声は端末内にとどまります。約360 MBの音声データの一度きりのダウンロードは2つ目の外部ダウンロードで、配信元はどの情報源にも記載がありません。',
+          '**プライバシーポリシーは音声通話（1.2.3）に触れていません。** 最終更新は提供前の2026年10月10日で、音声認識、音声出力、音声データのダウンロードについての記載はありません。公式サイトとリリースノートによれば、認識と音声はどちらも端末上で動作するため、音声は端末内にとどまります。約360 MBの音声データの一度きりのダウンロードは2つ目の外部ダウンロードで、配信元はどの情報源にも記載がありません。1.3.3のリリースノートには、Wi-Fi接続時のみバックグラウンドで届く48 MBのダウンロードも記載されています。',
         ],
         callouts: [
           {
@@ -1609,13 +1609,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'content-safety',
         title: '年齢区分とコンテンツ制御',
         content: [
-          '**App StoreはCastmatesを18歳以上とし、頻繁な性的コンテンツや露出、きわどいテーマを挙げています。開発者のコンテンツページでは、初期状態は全年齢向け（SFW）とされています。** 以下の詳細はそのページに基づいており、PromptQuorumは制御がどれほど機能するかをテストしていません。',
+          '**App StoreはCastmatesを18歳以上とし、頻繁な性的コンテンツや露出、きわどいテーマを挙げています。開発者のコンテンツページでは、初期状態では露骨な内容を含まないSFW（職場でも安全な）モードで動作するとされています。年齢区分は18歳以上のままです。** 以下の詳細はそのページに基づいており、PromptQuorumは制御がどれほど機能するかをテストしていません。',
         ],
         items: [
           '**標準モード。** ロマンスや大人向けのテーマは登場しますが、端末上のガードが親密な場面をフェードアウトさせます。ページには「Castmates is not a pornography app」とあります。',
           '**Matureモード。** 任意で成人向けです。有効なProプラン、一度きりの生年月日の確認（18歳未満の入力は拒否）、PINが設定されていればそのPIN、そしてMature用モデルを動かせるだけの端末メモリが必要です。',
           '**PINによるコンテンツロック。** 保護者は設定でPINを設定できます。PINはソルト付きハッシュとしてのみ保存されます。',
-          '**常にブロック。** チャットメッセージと作成したキャラクターに適用される端末上のフィルターは、未成年者の性的描写やその他の明らかに違法なコンテンツを、すべてのモードでブロックします。',
+          '**常にブロック。** 同ページによると、チャットメッセージと作成したキャラクターに適用される端末上のフィルターは、未成年者の性的描写やその他の明らかに違法なコンテンツを、すべてのモードでブロックすることを意図しています。',
           '**報告。** すべてのAIメッセージとキャラクターに「報告」アクションがあります。',
           '**フィクションのみ。** キャラクターは架空の存在であり、コーチやメンターのペルソナも含め、医療・法律・心理に関する助言の情報源ではありません。',
         ],
@@ -1637,7 +1637,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**音声通話とカードのインポート。** PromptQuorumはどちらも試していません。端末上の認識と音声、360 MBの音声データ、対応するカード形式は、公式サイト、リリースノート、開発者の説明によるもので、プライバシーポリシーは音声通話の提供前のものです。グループシーンと翻訳された画面表示も試しておらず、現在のモデル名を示す情報源はありません。',
           '**ソースコードとライセンス。** アプリはクローズドソースで、公開リポジトリは見つかりませんでした。',
           '**通信。** ネットワーク通信は監査していないため、ポリシーに記載された分析は独立して検証されていません。',
-          '**会社情報。** 公式サイトには「© 2026 Castmates」と隠されたサポートメールしかなく、プライバシーポリシーにも法人名はありません。',
+          '**会社情報。** 公式サイトには「© 2026 Castmates」とサポート用メールアドレスがあり、App Storeの著作権表示にはMarkovic Software, obrt za uslugeの名があります。プライバシーポリシーに法人名はありません。',
           '**実績。**公開から5か月あまりのアプリで、情報源にサポートの約束は見当たりません。',
         ],
       },
@@ -1676,7 +1676,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'チャットがモデルの学習に使われますか？',
-            a: 'プライバシーポリシーは、同社が会話を受け取ったり、見たり、保存したりすることはないとし、チャットを記録するクラウドAIアプリと対比しています。PromptQuorumはこれを検証していません。',
+            a: 'App Storeの掲載情報では、開発者のサーバーには何も記録されず、モデルの学習にも使われないとされています。プライバシーポリシーは、同社が会話を受け取ったり、見たり、保存したりすることはないとしています。PromptQuorumはこれを検証していません。',
           },
           {
             q: 'モデルを削除できますか？',
@@ -1706,7 +1706,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           'Castmatesの開発者であるJosip Markovic氏が、このアプリと開発の理由について次のように述べています。以下は、読みやすさのために軽く編集した開発者自身の言葉として提示するものであり、PromptQuorumによる独立した編集上の評価ではありません:',
           '「私がCastmatesを作ったのは、これまで試したキャラクターアプリがどれもアカウントを求め、すべてのメッセージをサーバーに送っていたからです。スマートフォン上の3Bモデルでは本格的な物語には小さすぎるように思えたため、作業の大半は、場面を保たせることに費やしました。キャラクターが自分のことを覚えているためのセッション要約、モデルがキャラクターを崩したときに検知するガード、そして公開前にMacで重ねた多数の評価実行です。次は、初回ダウンロードの高速化と季節限定キャラクターで、最初はハロウィンの3キャラクターを予定しています。」',
-          '開発者からの更新（2026年10月26日）：バージョン1.2.2でキャラクターカードのインポートとエクスポートが、1.2.3で音声通話が加わり、ハロウィンの3キャラクターによってキャラクターは35体、シナリオは127になりました。開発者によれば、モデル、必要RAM、プライバシーラベルは変わっていません。',
+          '開発者からの更新（2026年10月26日、1.2.8より前）：バージョン1.2.2でキャラクターカードのインポートとエクスポートが、1.2.3で音声通話が加わり、ハロウィンの3キャラクターによってキャラクターは35体、シナリオは127になりました。開発者によれば、モデル、必要RAM、プライバシーラベルは変わっていません。',
         ],
         note: '— Josip Markovic氏、開発者',
       },
@@ -1723,7 +1723,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[App StoreのCastmates](https://apps.apple.com/us/app/castmates-ai-characters/id6785844694) — 価格、バージョン履歴、要件、年齢区分、プライバシーラベル。2026年12月18日確認。',
           '[Castmates公式サイト](https://get-castmates.com) — 機能、料金、端末上での動作に関する主張、FAQ。2026年12月18日確認。',
           '[Castmatesプライバシーポリシー](https://get-castmates.com/privacy) — データの扱い、分析、モデルのホスティング。2026年10月10日更新。',
-          '[Castmatesのコンテンツと安全のページ](https://get-castmates.com/age-suitability) — 年齢確認、Matureモード、コンテンツフィルター。',
+          '[Castmatesのコンテンツと安全のページ](https://get-castmates.com/age-suitability) — 年齢確認、Matureモード、コンテンツフィルター。2026年6月30日更新。',
           '開発者からPromptQuorumへのメッセージ（2026年10月26日）— 更新されたキャラクター数とシナリオ数、端末上の音声認識・音声エンジン、カードのインポートの詳細。独立した検証はしていません。',
         ],
       },
@@ -1753,7 +1753,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Análise do Castmates: chat de personagens com IA offline para iPhone',
     seoTitle: 'Análise do Castmates: chat de personagens com IA offline',
     intro:
-      'O Castmates: AI Characters é um app para iPhone de roleplay e chat com personagens, listado na App Store com o nome de vendedor Josip Markovic e, segundo sua política de privacidade, desenvolvido e operado na Croácia. Foi lançado pela primeira vez em 6 de julho de 2026. Esta análise reflete a página da App Store, o site e a política de privacidade conforme verificados em 18 de dezembro de 2026.',
+      'O Personagens IA: Castmates é um app para iPhone de roleplay e chat com personagens, listado na App Store com o nome de vendedor Josip Markovic e, segundo sua política de privacidade, desenvolvido e operado na Croácia. Foi lançado pela primeira vez em 6 de julho de 2026. Esta análise reflete a página da App Store, o site e a política de privacidade conforme verificados em 18 de dezembro de 2026.',
     metaDescription:
       'Análise do Castmates: app grátis e offline para iPhone com 35 personagens de IA, personagens próprios, sem conta. Preços, privacidade e pontos em aberto.',
     twitterDescription:
@@ -1828,7 +1828,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Desenvolvedor: um único vendedor da App Store, sem empresa nomeada no site e sem código-fonte público.',
           'Manutenção: a primeira versão saiu em 6 de julho de 2026 e a 1.3.14 em 17 de dezembro de 2026, portanto não se aplica aviso de projeto parado.',
-          'Alcance: a App Store mostra média de 4.2 em 5 avaliações, então o app tem pouco histórico público.',
+          'Alcance: a App Store mostra média de 4,2 em 5 avaliações, então o app tem pouco histórico público.',
           'Plataformas: iPhone e iPad com iOS ou iPadOS 17.0 ou posterior, em inglês e em quatro idiomas beta (espanhol, francês, italiano e português).',
           'Idade: a página o classifica como 18+ e o modo Mature fica atrás do Pro e de uma verificação de data de nascimento.',
         ],
@@ -1855,7 +1855,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['Plataforma', 'Onde baixar'],
         rows: [
-          { 'Plataforma': 'iPhone e iPad', 'Onde baixar': '[App Store](https://apps.apple.com/us/app/castmates-ai-characters/id6785844694) (iOS ou iPadOS 17.0 ou posterior, 83 MB)' },
+          { 'Plataforma': 'iPhone e iPad', 'Onde baixar': '[App Store](https://apps.apple.com/us/app/castmates-ai-characters/id6785844694) (iOS/iPadOS 17.0+, 83 MB; página: até 1,9 GB)' },
           { 'Plataforma': 'Site', 'Onde baixar': '[get-castmates.com](https://get-castmates.com)' },
           { 'Plataforma': 'Política de privacidade', 'Onde baixar': '[get-castmates.com/privacy](https://get-castmates.com/privacy) (atualizada em 10 de outubro de 2026)' },
           { 'Plataforma': 'Conteúdo e segurança', 'Onde baixar': '[get-castmates.com/age-suitability](https://get-castmates.com/age-suitability)' },
@@ -1871,7 +1871,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['Plano', 'O que inclui', 'Preço (loja BR)'],
         rows: [
-          { 'Plano': 'Grátis', 'O que inclui': 'Por dia: 30, chamada 3, grupo 5; 1 personagem próprio', 'Preço (loja BR)': 'R$ 0' },
+          { 'Plano': 'Grátis', 'O que inclui': 'Por dia: 30 msgs, 3 em chamada, 5 em grupo; 1 próprio', 'Preço (loja BR)': 'R$ 0' },
           { 'Plano': 'Pro mensal', 'O que inclui': 'Mensagens, personagens e chamadas de voz ilimitados, modo Mature', 'Preço (loja BR)': 'R$ 49,90/mês' },
           { 'Plano': 'Pro anual', 'O que inclui': 'Igual ao mensal', 'Preço (loja BR)': 'R$ 199,90/ano' },
           { 'Plano': 'Pro vitalício', 'O que inclui': 'Igual ao mensal, compra única', 'Preço (loja BR)': 'R$ 299,90' },
@@ -1891,7 +1891,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Baixe o modelo no Wi-Fi',
-            whyItMatters: 'Na primeira execução, o app busca um arquivo de modelo único de cerca de 1.8 GB, que você pode apagar depois para liberar espaço. Depois disso, segundo o desenvolvedor, o app funciona sem conexão.',
+            whyItMatters: 'Na primeira execução, o app busca um arquivo de modelo único de cerca de 1,8 GB, que você pode apagar depois para liberar espaço. Depois disso, segundo o desenvolvedor, o app funciona sem conexão.',
           },
           {
             title: 'Escolha ou crie um personagem',
@@ -1899,7 +1899,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Opcionalmente, experimente uma chamada de voz',
-            whyItMatters: 'Toque no telefone em um chat para falar em voz alta com o personagem. A primeira chamada exige um download de voz único de cerca de 360 MB, e o plano gratuito permite 3 mensagens de chamada por dia.',
+            whyItMatters: 'Toque no telefone em um chat para falar em voz alta com o personagem. A voz é um download único de cerca de 360 MB, baixado com antecedência no Wi-Fi desde a versão 1.3.13, e o plano gratuito permite 3 mensagens de chamada por dia.',
           },
           {
             title: 'Libere o Pro, se quiser',
@@ -1922,7 +1922,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Lorebooks e edição do chat (1.2.3).** As notas da versão acrescentam lorebooks, que dão aos seus personagens próprios detalhes de mundo que entram em jogo quando uma palavra-chave aparece, e permitem editar o que um personagem disse, deixá-lo continuar ou ramificar um chat a partir de qualquer mensagem.',
           '**Compartilhamento e notificações (1.2.3).** As notas da versão acrescentam um cartão para compartilhar uma resposta favorita, do qual só o cartão é compartilhado, e notificações opcionais: os personagens podem escrever primeiro e uma cena nova pode esperar à noite; ambas se desativam em Settings › Notifications.',
           '**Controle do modelo.** As configurações incluem o gerenciamento do modelo no aparelho, um bloqueio de conteúdo por PIN e a chave do modo Mature.',
-          '**Uso de bateria.** O FAQ diz que as respostas consomem energia como um jogo e que nada roda em segundo plano.',
+          '**Uso de bateria.** O FAQ diz que as respostas consomem energia como um jogo e que nada roda em segundo plano; a nota da 1.3.1 diz que as mensagens que os personagens enviam enquanto você está fora são escritas em segundo plano.',
           '**Cenas em grupo (1.3.11).** Dois personagens podem dividir um chat; cite o nome de um para escolher quem responde. Segundo a nota de versão, há 5 mensagens em grupo grátis por dia, o Pro é ilimitado e por enquanto só funciona em chats em inglês.',
           '**Idiomas (1.3.0).** Dá para conversar em espanhol, francês, italiano ou português (beta) e receber respostas nesse idioma; com o iPhone em um deles, o app também aparece traduzido. As chamadas de voz são só em inglês.',
           '**Conversas antigas e ajuda para escrever (1.3.4 e 1.3.5).** As notas incluem a importação de históricos do SillyTavern, Chub, Character.AI (CAI Tools), Agnai, RisuAI, oobabooga ou KoboldAI Lite e um botão "Write for me" que sugere três respostas.',
@@ -1935,7 +1935,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Segundo o desenvolvedor, conversas, personagens próprios, avatares e memórias ficam no iPhone e a empresa nunca os recebe, vê ou armazena.** A política cita um único tipo de download remoto: os arquivos do modelo de linguagem, baixados uma vez de models.get-castmates.com, hospedado no Cloudflare R2.',
           'O rótulo da App Store diz "Dados não vinculados a você", em linha com a [política de privacidade](https://get-castmates.com/privacy), atualizada em 10 de outubro de 2026, que diz que eventos de uso anônimos vão para o Mixpanel (aberturas do app, progresso da integração, visualizações do paywall e contagem de mensagens, ligados a um identificador aleatório do aparelho, com a localização por IP desativada) e que o RevenueCat gerencia o status da assinatura por meio de um ID de usuário do app anonimizado. A política afirma que esses eventos não contêm conteúdo de mensagens nem nada que identifique você, e não informa por quanto tempo o Mixpanel os guarda. As compras passam pela Apple.',
-          '**A política de privacidade não menciona as chamadas de voz (1.2.3).** Foi atualizada pela última vez em 10 de outubro de 2026, antes de elas serem lançadas, e não diz nada sobre reconhecimento de voz, saída de voz nem sobre o download de voz. Segundo o site e as notas da versão, o reconhecimento e a voz rodam no celular, então o áudio fica no aparelho; o download de voz único de cerca de 360 MB é um segundo download remoto, e as fontes não dizem onde ele é hospedado.',
+          '**A política de privacidade não menciona as chamadas de voz (1.2.3).** Foi atualizada pela última vez em 10 de outubro de 2026, antes de elas serem lançadas, e não diz nada sobre reconhecimento de voz, saída de voz nem sobre o download de voz. Segundo o site e as notas da versão, o reconhecimento e a voz rodam no celular, então o áudio fica no aparelho; o download de voz único de cerca de 360 MB é um segundo download remoto, e as fontes não dizem onde ele é hospedado. A nota da 1.3.3 descreve ainda um download de 48 MB, só no Wi-Fi, que chega em segundo plano.',
         ],
         callouts: [
           {
@@ -1948,13 +1948,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'content-safety',
         title: 'Classificação etária e controles de conteúdo',
         content: [
-          '**A App Store classifica o Castmates como 18+ e aponta conteúdo sexual ou nudez frequentes e temas sugestivos; a página de conteúdo do desenvolvedor o descreve como seguro para todos os públicos por padrão.** Os detalhes abaixo vêm dessa página, e a PromptQuorum não testou a eficácia dos controles.',
+          '**A App Store classifica o Castmates como 18+ e aponta conteúdo sexual ou nudez frequentes e temas sugestivos; a página de conteúdo do desenvolvedor diz que, por padrão, ele funciona em um modo "safe-for-work" (sem conteúdo explícito); a classificação continua 18+.** Os detalhes abaixo vêm dessa página, e a PromptQuorum não testou a eficácia dos controles.',
         ],
         items: [
           '**Modo padrão.** Aparecem romance e temas maduros, mas uma proteção no aparelho escurece cenas íntimas; a página diz "Castmates is not a pornography app".',
           '**Modo Mature.** Opcional e para adultos: exige um plano Pro ativo, uma verificação única de data de nascimento (datas de menores de 18 são recusadas), o PIN, se houver, e memória suficiente no aparelho para o modelo maduro.',
           '**Bloqueio de conteúdo por PIN.** Um responsável pode definir um PIN em Ajustes; ele é armazenado apenas como hash com salt.',
-          '**Sempre bloqueado.** Um filtro no aparelho para mensagens e personagens criados bloqueia qualquer sexualização de menores e outros conteúdos claramente ilegais em todos os modos.',
+          '**Sempre bloqueado.** Segundo essa página, um filtro no aparelho para mensagens e personagens criados se destina a bloquear em todos os modos qualquer sexualização de menores e outros conteúdos claramente ilegais.',
           '**Denúncia.** Cada mensagem da IA e cada personagem tem uma ação Denunciar.',
           '**Apenas ficção.** Os personagens são fictícios e não são fonte de aconselhamento médico, jurídico ou psicológico, inclusive as personas de coach ou mentor.',
         ],
@@ -1976,7 +1976,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Chamadas de voz e importação de cartões.** A PromptQuorum não testou nenhuma das duas. O reconhecimento e a voz no aparelho, o download de voz de 360 MB e os formatos de cartão aceitos vêm do site, das notas da versão e do desenvolvedor, e a política de privacidade é anterior às chamadas de voz. As cenas em grupo e a interface traduzida também não foram testadas, e nenhuma fonte informa o modelo atual.',
           '**Código-fonte e licença.** O app é de código fechado e nenhum repositório público foi encontrado.',
           '**Tráfego.** A PromptQuorum não auditou o tráfego de rede, então as análises descritas na política não foram verificadas de forma independente.',
-          '**Dados da empresa.** O site mostra apenas "© 2026 Castmates" e um e-mail de suporte oculto; a política de privacidade não informa uma entidade legal.',
+          '**Dados da empresa.** O site mostra "© 2026 Castmates" e um e-mail de suporte, a linha de copyright da App Store cita Markovic Software, obrt za usluge, e a política de privacidade não informa uma entidade legal.',
           '**Histórico.** O app tem pouco mais de cinco meses e as fontes não assumem compromisso de suporte.',
         ],
       },
@@ -2015,7 +2015,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Meu chat é usado para treinar um modelo?',
-            a: 'A política de privacidade diz que a empresa nunca recebe, vê ou armazena conversas, e contrasta isso com apps de IA na nuvem que registram chats. A PromptQuorum não verificou isso.',
+            a: 'Segundo a página da App Store, nada é registrado nos servidores do desenvolvedor nem usado para treinar modelos. A política de privacidade diz que a empresa nunca recebe, vê ou armazena conversas. A PromptQuorum não verificou isso.',
           },
           {
             q: 'Posso apagar o modelo?',
@@ -2045,7 +2045,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           'Josip Markovic, o desenvolvedor do Castmates, compartilhou o seguinte sobre o aplicativo e os motivos de tê-lo criado. É apresentado como as próprias palavras do desenvolvedor, levemente editadas para facilitar a leitura, não como uma avaliação editorial independente da PromptQuorum:',
           '"Criei o Castmates porque todo app de personagens que experimentei exigia uma conta e enviava cada mensagem a um servidor. Um modelo de 3B em um celular parecia pequeno demais para histórias de verdade, então a maior parte do trabalho foi fazê-lo sustentar uma cena: resumos de sessão para que os personagens se lembrem de você, proteções que detectam quando o modelo sai do personagem e muitas rodadas de avaliação em um Mac antes de qualquer lançamento. Os próximos passos são um primeiro download mais rápido e personagens sazonais, começando por três de Halloween."',
-          'Atualização do desenvolvedor, 26 de outubro de 2026: a versão 1.2.2 acrescentou a importação e a exportação de cartões de personagem, a versão 1.2.3 acrescentou as chamadas de voz e três personagens de Halloween levaram o elenco a 35 personagens e 127 cenários. Segundo o desenvolvedor, o modelo, o requisito de RAM e o rótulo de privacidade não mudaram.',
+          'Atualização do desenvolvedor, 26 de outubro de 2026 (antes da 1.2.8): a versão 1.2.2 acrescentou a importação e a exportação de cartões de personagem, a versão 1.2.3 acrescentou as chamadas de voz e três personagens de Halloween levaram o elenco a 35 personagens e 127 cenários. Segundo o desenvolvedor, o modelo, o requisito de RAM e o rótulo de privacidade não mudaram.',
         ],
         note: '— Josip Markovic, desenvolvedor',
       },
@@ -2062,7 +2062,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Castmates na App Store](https://apps.apple.com/us/app/castmates-ai-characters/id6785844694) — preço, histórico de versões, requisitos, classificação etária e rótulo de privacidade, verificados em 18 de dezembro de 2026.',
           '[Site do Castmates](https://get-castmates.com) — recursos, preços, afirmações sobre o funcionamento no aparelho e FAQ, verificados em 18 de dezembro de 2026.',
           '[Política de privacidade do Castmates](https://get-castmates.com/privacy) — tratamento de dados, análises e hospedagem do modelo, atualizada em 10 de outubro de 2026.',
-          '[Página de conteúdo e segurança do Castmates](https://get-castmates.com/age-suitability) — verificação de idade, modo Mature e filtro de conteúdo.',
+          '[Página de conteúdo e segurança do Castmates](https://get-castmates.com/age-suitability) — verificação de idade, modo Mature e filtro de conteúdo. Atualizada em 30 de junho de 2026.',
           'Mensagem do desenvolvedor à PromptQuorum, 26 de outubro de 2026 — contagens atualizadas de personagens e cenários, os mecanismos de reconhecimento e voz no aparelho e os detalhes da importação de cartões; não verificado de forma independente.',
         ],
       },
@@ -2092,7 +2092,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'مراجعة Castmates: دردشة شخصيات بالذكاء الاصطناعي دون إنترنت لـ iPhone',
     seoTitle: 'مراجعة Castmates: دردشة شخصيات ذكاء اصطناعي دون إنترنت',
     intro:
-      'Castmates: AI Characters تطبيق iPhone للعب الأدوار ودردشة الشخصيات، مدرج في App Store باسم البائع Josip Markovic، وتفيد سياسة الخصوصية بأنه يُطوَّر ويُدار من كرواتيا. صدر لأول مرة في 6 يوليو 2026. تعكس هذه المراجعة صفحة App Store والموقع وسياسة الخصوصية كما جرى التحقق منها في 18 ديسمبر 2026.',
+      'AI Character Chat: Castmates تطبيق iPhone للعب الأدوار ودردشة الشخصيات، مدرج في App Store باسم البائع Josip Markovic، وتفيد سياسة الخصوصية بأنه يُطوَّر ويُدار من كرواتيا. صدر لأول مرة في 6 يوليو 2026. تعكس هذه المراجعة صفحة App Store والموقع وسياسة الخصوصية كما جرى التحقق منها في 18 ديسمبر 2026.',
     metaDescription:
       'مراجعة Castmates: تطبيق iPhone مجاني دون إنترنت بـ 35 شخصية ذكاء اصطناعي وشخصيات مخصصة ودون حساب. الأسعار والخصوصية وما لم تؤكده المصادر بعد.',
     twitterDescription:
@@ -2194,7 +2194,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['المنصة', 'كيف تحصل عليه'],
         rows: [
-          { 'المنصة': 'iPhone وiPad', 'كيف تحصل عليه': '[App Store](https://apps.apple.com/us/app/castmates-ai-characters/id6785844694) (iOS أو iPadOS 17.0 أو أحدث، 83 MB)' },
+          { 'المنصة': 'iPhone وiPad', 'كيف تحصل عليه': '[App Store](https://apps.apple.com/us/app/castmates-ai-characters/id6785844694) (iOS/iPadOS 17.0+، 83 MB؛ الصفحة: حتى 1.9 GB)' },
           { 'المنصة': 'الموقع', 'كيف تحصل عليه': '[get-castmates.com](https://get-castmates.com)' },
           { 'المنصة': 'سياسة الخصوصية', 'كيف تحصل عليه': '[get-castmates.com/privacy](https://get-castmates.com/privacy) (محدّثة في 10 أكتوبر 2026)' },
           { 'المنصة': 'المحتوى والأمان', 'كيف تحصل عليه': '[get-castmates.com/age-suitability](https://get-castmates.com/age-suitability)' },
@@ -2210,7 +2210,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['الخطة', 'ما تشمله', 'السعر (المتجر الأمريكي)'],
         rows: [
-          { 'الخطة': 'مجاني', 'ما تشمله': 'يوميًا: 30، مكالمة 3، جماعية 5؛ شخصية مخصصة واحدة', 'السعر (المتجر الأمريكي)': '$0' },
+          { 'الخطة': 'مجاني', 'ما تشمله': 'يوميًا: 30 رسالة، 3 للمكالمات، 5 جماعية؛ شخصية مخصصة واحدة', 'السعر (المتجر الأمريكي)': '$0' },
           { 'الخطة': 'Pro شهري', 'ما تشمله': 'رسائل وشخصيات ومكالمات صوتية غير محدودة، وضع Mature', 'السعر (المتجر الأمريكي)': '$6.99/شهر' },
           { 'الخطة': 'Pro سنوي', 'ما تشمله': 'مثل الشهري', 'السعر (المتجر الأمريكي)': '$29.99/سنة' },
           { 'الخطة': 'Pro مدى الحياة', 'ما تشمله': 'مثل الشهري، شراء لمرة واحدة', 'السعر (المتجر الأمريكي)': '$44.99' },
@@ -2238,7 +2238,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'جرّب مكالمة صوتية إن أردت',
-            whyItMatters: 'اضغط على أيقونة الهاتف في دردشة لتتحدث بصوتك مع الشخصية. تتطلب أول مكالمة تنزيل بيانات صوت لمرة واحدة بحجم نحو 360 MB، وتسمح الخطة المجانية بـ 3 رسائل مكالمات يوميًا.',
+            whyItMatters: 'اضغط على أيقونة الهاتف في دردشة لتتحدث بصوتك مع الشخصية. بيانات الصوت تنزيل لمرة واحدة بحجم نحو 360 MB، تُجلب مسبقًا عبر Wi-Fi منذ الإصدار 1.3.13، وتسمح الخطة المجانية بـ 3 رسائل مكالمات يوميًا.',
           },
           {
             title: 'افتح Pro إن أردت',
@@ -2261,7 +2261,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**كتب المعرفة وتحرير الدردشة (1.2.3).** تضيف ملاحظات الإصدار كتب المعرفة (lorebooks) التي تمنح شخصياتك الخاصة تفاصيل عن العالم تدخل في اللعب حين تظهر كلمة مفتاحية، وتتيح تعديل ما قالته الشخصية أو جعلها تواصل أو تفريع الدردشة من أي رسالة.',
           '**المشاركة والإشعارات (1.2.3).** تضيف ملاحظات الإصدار بطاقة لمشاركة رد مفضّل، ولا تُشارَك سوى البطاقة، وإشعارات اختيارية: قد تراسلك الشخصيات أولًا وقد يكون في انتظارك مشهد جديد مساءً؛ ويمكن إيقاف الاثنين من Settings › Notifications.',
           '**التحكم في النموذج.** تتضمن الإعدادات إدارة النموذج على الجهاز وقفل محتوى برمز PIN ومفتاح وضع Mature.',
-          '**استهلاك البطارية.** تقول الأسئلة الشائعة إن الردود تستهلك الطاقة كما تفعل لعبة وإن شيئًا لا يعمل في الخلفية.',
+          '**استهلاك البطارية.** تقول الأسئلة الشائعة إن الردود تستهلك الطاقة كما تفعل لعبة وإن شيئًا لا يعمل في الخلفية؛ لكن ملاحظة الإصدار 1.3.1 تقول إن الرسائل التي ترسلها الشخصيات أثناء غيابك تُكتب في الخلفية.',
           '**المشاهد الجماعية (1.3.11).** يمكن لشخصيتين مشاركة محادثة واحدة، وتسمية إحداهما تحدد من يجيب. بحسب ملاحظة الإصدار، 5 رسائل جماعية يوميًا مجانية وPro بلا حدود، وتعمل حاليًا في المحادثات الإنجليزية فقط.',
           '**اللغات (1.3.0).** يمكنك المحادثة بالإسبانية أو الفرنسية أو الإيطالية أو البرتغالية (تجريبية) وتتلقى الرد باللغة نفسها، وإذا كان الهاتف مضبوطًا على إحداها تُترجَم الواجهة أيضًا. المكالمات الصوتية بالإنجليزية فقط.',
           '**المحادثات السابقة والمساعدة في الكتابة (1.3.4 و1.3.5).** تضيف ملاحظات الإصدار استيراد سجلات المحادثة من SillyTavern وChub وCharacter.AI (CAI Tools) وAgnai وRisuAI وoobabooga وKoboldAI Lite، وزر "Write for me" الذي يقترح ثلاثة ردود.',
@@ -2274,7 +2274,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**يقول المطوّر إن المحادثات والشخصيات المخصصة والصور الرمزية والذكريات تبقى على iPhone، وإن الشركة لا تستلمها ولا تطّلع عليها ولا تخزنها أبدًا.** تذكر السياسة نوعًا واحدًا من التنزيل الخارجي: ملفات النموذج اللغوي التي تُنزَّل مرة واحدة من models.get-castmates.com المستضاف على Cloudflare R2.',
           'تقول بطاقة App Store "بيانات غير مرتبطة بك"، وهذا يتوافق مع [سياسة الخصوصية](https://get-castmates.com/privacy) المحدّثة في 10 أكتوبر 2026 التي تذكر أن أحداث استخدام مجهولة تُرسل إلى Mixpanel (فتح التطبيق وتقدم الإعداد الأولي ومشاهدات شاشة الدفع وعدد الرسائل، مرتبطة بمعرّف عشوائي على الجهاز مع تعطيل تحديد الموقع عبر IP) وأن RevenueCat يدير حالة الاشتراك عبر معرّف مستخدم مجهول للتطبيق. وتقول السياسة إن هذه الأحداث لا تحتوي على محتوى الرسائل ولا على ما يحدد هويتك، ولا تذكر مدة احتفاظ Mixpanel بها. وتتم عمليات الشراء عبر Apple.',
-          '**لا تذكر سياسة الخصوصية المكالمات الصوتية (1.2.3).** حُدّثت آخر مرة في 10 أكتوبر 2026، قبل إطلاقها، ولا تقول شيئًا عن التعرف على الكلام ولا الإخراج الصوتي ولا تنزيل بيانات الصوت. يقول الموقع وملاحظات الإصدار إن التعرف والصوت يعملان على الهاتف، فيبقى الصوت على الجهاز؛ أما تنزيل بيانات الصوت لمرة واحدة بحجم نحو 360 MB فهو تنزيل بعيد ثانٍ، ولا تذكر المصادر مكان استضافته.',
+          '**لا تذكر سياسة الخصوصية المكالمات الصوتية (1.2.3).** حُدّثت آخر مرة في 10 أكتوبر 2026، قبل إطلاقها، ولا تقول شيئًا عن التعرف على الكلام ولا الإخراج الصوتي ولا تنزيل بيانات الصوت. يقول الموقع وملاحظات الإصدار إن التعرف والصوت يعملان على الهاتف، فيبقى الصوت على الجهاز؛ أما تنزيل بيانات الصوت لمرة واحدة بحجم نحو 360 MB فهو تنزيل بعيد ثانٍ، ولا تذكر المصادر مكان استضافته. وتصف ملاحظة الإصدار 1.3.3 أيضًا تنزيلًا بحجم 48 MB عبر Wi-Fi فقط يصل في الخلفية.',
         ],
         callouts: [
           {
@@ -2287,13 +2287,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'content-safety',
         title: 'التصنيف العمري وضوابط المحتوى',
         content: [
-          '**يصنّف App Store تطبيق Castmates 18+ ويشير إلى محتوى جنسي أو عري متكرر وموضوعات إيحائية؛ وتصفه صفحة المحتوى لدى المطوّر بأنه مناسب للجميع افتراضيًا.** التفاصيل أدناه مأخوذة من تلك الصفحة، ولم تختبر PromptQuorum مدى فعالية الضوابط.',
+          '**يصنّف App Store تطبيق Castmates 18+ ويشير إلى محتوى جنسي أو عري متكرر وموضوعات إيحائية؛ وتقول صفحة المحتوى لدى المطوّر إنه يعمل افتراضيًا في وضع آمن للعمل (دون محتوى صريح)، ويبقى التصنيف العمري 18+.** التفاصيل أدناه مأخوذة من تلك الصفحة، ولم تختبر PromptQuorum مدى فعالية الضوابط.',
         ],
         items: [
           '**الوضع الافتراضي.** تظهر الرومانسية والموضوعات الناضجة، لكن حاجزًا على الجهاز يُخفت المشاهد الحميمة؛ وتقول الصفحة "Castmates is not a pornography app".',
           '**وضع Mature.** اختياري وللبالغين: يتطلب خطة Pro نشطة، وتحققًا لمرة واحدة من تاريخ الميلاد (تُرفض الإدخالات لأقل من 18)، ورمز PIN إن وُجد، وذاكرة كافية على الجهاز للنموذج الناضج.',
           '**قفل المحتوى برمز PIN.** يمكن لولي الأمر ضبط PIN في الإعدادات؛ ويُخزَّن فقط على شكل تجزئة مملّحة.',
-          '**محظور دائمًا.** يحجب مرشّح على الجهاز لرسائل الدردشة والشخصيات المنشأة أي تصوير جنسي للقاصرين وغيره من المحتوى غير القانوني بوضوح في كل الأوضاع.',
+          '**محظور دائمًا.** بحسب تلك الصفحة، يُفترض أن يحجب مرشّح على الجهاز لرسائل الدردشة والشخصيات المنشأة أي تصوير جنسي للقاصرين وغيره من المحتوى غير القانوني بوضوح في كل الأوضاع.',
           '**الإبلاغ.** لكل رسالة من الذكاء الاصطناعي ولكل شخصية إجراء إبلاغ.',
           '**خيال فقط.** الشخصيات خيالية وليست مصدرًا لنصيحة طبية أو قانونية أو نفسية، بما في ذلك شخصيات المدرّب أو المرشد.',
         ],
@@ -2315,7 +2315,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**المكالمات الصوتية واستيراد البطاقات.** لم تجرّب PromptQuorum أيًّا منهما. التعرف والصوت على الجهاز وتنزيل الصوت بحجم 360 MB وصيغ البطاقات المدعومة مصدرها الموقع وملاحظات الإصدار والمطوّر، وسياسة الخصوصية أقدم من المكالمات الصوتية. كما لم تُجرَّب المشاهد الجماعية ولا الواجهة المترجمة، ولا يسمّي أي مصدر النموذج الحالي.',
           '**الشفرة المصدرية والترخيص.** التطبيق مغلق المصدر ولم يُعثر على مستودع عام.',
           '**الحركة على الشبكة.** لم تدقّق PromptQuorum حركة الشبكة، لذا فالتحليلات الواردة في السياسة غير موثّقة بشكل مستقل.',
-          '**بيانات الشركة.** لا يعرض الموقع سوى "© 2026 Castmates" وبريد دعم مخفي؛ ولا تذكر سياسة الخصوصية كيانًا قانونيًا.',
+          '**بيانات الشركة.** يعرض الموقع "© 2026 Castmates" وبريدًا للدعم، ويذكر سطر حقوق النشر في App Store اسم Markovic Software, obrt za usluge، ولا تذكر سياسة الخصوصية كيانًا قانونيًا.',
           '**السجل.** عمر التطبيق يزيد قليلًا على خمسة أشهر، ولا تقدم المصادر التزامًا بالدعم.',
         ],
       },
@@ -2354,7 +2354,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'هل تُستخدم دردشتي لتدريب نموذج؟',
-            a: 'تقول سياسة الخصوصية إن الشركة لا تتلقى المحادثات ولا تراها ولا تخزّنها أبدًا، وتقابل ذلك بتطبيقات الذكاء الاصطناعي السحابية التي تسجّل الدردشات. لم تتحقق PromptQuorum من ذلك.',
+            a: 'تقول صفحة App Store إنه لا يُسجَّل شيء على خوادم المطوّر ولا يُستخدم لتدريب النماذج. وتقول سياسة الخصوصية إن الشركة لا تتلقى المحادثات ولا تراها ولا تخزّنها أبدًا. لم تتحقق PromptQuorum من ذلك.',
           },
           {
             q: 'هل يمكنني حذف النموذج؟',
@@ -2384,7 +2384,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           'شارك Josip Markovic، مطوّر Castmates، ما يلي عن التطبيق وأسباب بنائه. يُعرض هنا بوصفه كلمات المطوّر نفسه بعد تحرير طفيف لتسهيل القراءة، وليس تقييمًا تحريريًا مستقلًا من PromptQuorum:',
           '"بنيت Castmates لأن كل تطبيق شخصيات جربته كان يطلب حسابًا ويرسل كل رسالة إلى خادم. بدا لي نموذج بحجم 3B على الهاتف أصغر من أن يروي قصصًا حقيقية، لذلك ذهب معظم العمل إلى جعله يحافظ على المشهد: ملخصات للجلسات كي تتذكرك الشخصيات، وضوابط تلتقط اللحظة التي يخرج فيها النموذج عن الشخصية، وكثير من جولات التقييم على جهاز Mac قبل إطلاق أي شيء. الخطوة التالية هي تنزيل أول أسرع وشخصيات موسمية، بدءًا بثلاث شخصيات لعيد الهالوين."',
-          'تحديث من المطوّر، 26 أكتوبر 2026: أضاف الإصدار 1.2.2 استيراد بطاقات الشخصيات وتصديرها، وأضاف الإصدار 1.2.3 المكالمات الصوتية، ورفعت ثلاث شخصيات لعيد الهالوين عدد الشخصيات إلى 35 شخصية و127 سيناريو. وبحسب المطوّر، لم يتغير النموذج ولا متطلب الذاكرة ولا بطاقة الخصوصية.',
+          'تحديث من المطوّر، 26 أكتوبر 2026 (قبل الإصدار 1.2.8): أضاف الإصدار 1.2.2 استيراد بطاقات الشخصيات وتصديرها، وأضاف الإصدار 1.2.3 المكالمات الصوتية، ورفعت ثلاث شخصيات لعيد الهالوين عدد الشخصيات إلى 35 شخصية و127 سيناريو. وبحسب المطوّر، لم يتغير النموذج ولا متطلب الذاكرة ولا بطاقة الخصوصية.',
         ],
         note: '— Josip Markovic، مطوّر',
       },
@@ -2401,7 +2401,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Castmates على App Store](https://apps.apple.com/us/app/castmates-ai-characters/id6785844694) — السعر وسجل الإصدارات والمتطلبات والتصنيف العمري وبطاقة الخصوصية، جرى التحقق منها في 18 ديسمبر 2026.',
           '[موقع Castmates](https://get-castmates.com) — الميزات والأسعار وادعاءات التشغيل على الجهاز والأسئلة الشائعة، جرى التحقق منها في 18 ديسمبر 2026.',
           '[سياسة خصوصية Castmates](https://get-castmates.com/privacy) — معالجة البيانات والتحليلات واستضافة النموذج، محدّثة في 10 أكتوبر 2026.',
-          '[صفحة المحتوى والأمان في Castmates](https://get-castmates.com/age-suitability) — التحقق من العمر ووضع Mature ومرشّح المحتوى.',
+          '[صفحة المحتوى والأمان في Castmates](https://get-castmates.com/age-suitability) — التحقق من العمر ووضع Mature ومرشّح المحتوى. محدّثة في 30 يونيو 2026.',
           'رسالة من المطوّر إلى PromptQuorum، 26 أكتوبر 2026 — أعداد الشخصيات والسيناريوهات المحدّثة، ومحرّكا التعرف على الكلام والصوت على الجهاز، وتفاصيل استيراد البطاقات؛ لم يجرِ التحقق منها بصورة مستقلة.',
         ],
       },
@@ -2431,7 +2431,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Castmates 评测：iPhone 离线 AI 角色聊天',
     seoTitle: 'Castmates 评测：iPhone 离线 AI 角色聊天应用',
     intro:
-      'Castmates: AI Characters 是一款面向角色扮演和角色聊天的 iPhone 应用，在 App Store 中以卖家名称 Josip Markovic 上架，据其隐私政策，由位于克罗地亚的开发者开发并运营。它于 2026 年 7 月 6 日首次发布。本评测基于 2026 年 12 月 18 日核对的 App Store 页面、官网和隐私政策。',
+      'AI角色聊天：Castmates 是一款面向角色扮演和角色聊天的 iPhone 应用，在 App Store 中以卖家名称 Josip Markovic 上架，据其隐私政策，由位于克罗地亚的开发者开发并运营。它于 2026 年 7 月 6 日首次发布。本评测基于 2026 年 12 月 18 日核对的 App Store 页面、官网和隐私政策。',
     metaDescription:
       'Castmates 评测：免费离线 iPhone 应用，内置 35 个 AI 角色，可自建角色，无需账号。价格、隐私以及来源未能证实的内容。',
     twitterDescription:
@@ -2533,7 +2533,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['平台', '获取方式'],
         rows: [
-          { '平台': 'iPhone 和 iPad', '获取方式': '[App Store](https://apps.apple.com/us/app/castmates-ai-characters/id6785844694)（iOS 或 iPadOS 17.0 及以上，83 MB）' },
+          { '平台': 'iPhone 和 iPad', '获取方式': '[App Store](https://apps.apple.com/us/app/castmates-ai-characters/id6785844694)（iOS/iPadOS 17.0+，83 MB；页面：最高 1.9 GB）' },
           { '平台': '官网', '获取方式': '[get-castmates.com](https://get-castmates.com)' },
           { '平台': '隐私政策', '获取方式': '[get-castmates.com/privacy](https://get-castmates.com/privacy)（2026 年 10 月 10 日更新）' },
           { '平台': '内容与安全', '获取方式': '[get-castmates.com/age-suitability](https://get-castmates.com/age-suitability)' },
@@ -2549,7 +2549,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['方案', '包含内容', '美国商店价格'],
         rows: [
-          { '方案': '免费', '包含内容': '每天 30 条、通话 3 条、群组 5 条；1 个自定义角色', '美国商店价格': '$0' },
+          { '方案': '免费', '包含内容': '每天：消息 30 条、通话 3 条、群组 5 条；1 个自定义角色', '美国商店价格': '$0' },
           { '方案': 'Pro 月度', '包含内容': '消息、角色和语音通话不限，含 Mature 模式', '美国商店价格': '$6.99/月' },
           { '方案': 'Pro 年度', '包含内容': '同月度', '美国商店价格': '$29.99/年' },
           { '方案': 'Pro 买断', '包含内容': '同月度，一次性购买', '美国商店价格': '$44.99' },
@@ -2577,7 +2577,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: '可选：试试语音通话',
-            whyItMatters: '在聊天中点按电话图标，即可对角色开口说话。首次通话需要一次性下载约 360 MB 的语音数据，免费方案每天可发 3 条通话消息。',
+            whyItMatters: '在聊天中点按电话图标，即可对角色开口说话。语音数据约 360 MB，只需下载一次，自 1.3.13 版起会提前通过 Wi-Fi 下载；免费方案每天可发 3 条通话消息。',
           },
           {
             title: '按需解锁 Pro',
@@ -2600,7 +2600,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Lorebook 与聊天编辑（1.2.3）。** 更新说明新增了 lorebook，可为自建角色加入世界设定，在出现关键词时生效；还可以编辑角色说过的话、让其继续，或从任意一条消息分出新的聊天分支。',
           '**分享与通知（1.2.3）。** 更新说明新增了把喜欢的回复做成卡片分享的功能（只分享卡片），以及可选的通知：角色可以先给你发消息，傍晚还可能有新场景等你；两者都可在 Settings › Notifications 中关闭。',
           '**模型管理。** 设置包括设备上的模型管理、PIN 内容锁和 Mature 模式开关。',
-          '**耗电。** 常见问题称，回复时的耗电与玩游戏相当，后台不运行任何内容。',
+          '**耗电。** 常见问题称，回复时的耗电与玩游戏相当，后台不运行任何内容；而 1.3.1 版本说明称，你离开时角色发来的消息是在后台写好的。',
           '**群组场景（1.3.11）。**两个角色可共享一个聊天，点名即可指定由谁回答。版本说明称每天 5 条群组消息免费，Pro 不限量，目前仅支持英语聊天。',
           '**语言（1.3.0）。**可用西班牙语、法语、意大利语或葡萄牙语（测试版）聊天并获得同语言回复；iPhone 设为这些语言时应用界面也会翻译。语音通话仅限英语。',
           '**旧聊天与写作辅助（1.3.4 和 1.3.5）。**版本说明新增从 SillyTavern、Chub、Character.AI（CAI Tools）、Agnai、RisuAI、oobabooga 或 KoboldAI Lite 导入聊天记录，以及给出三条回复建议的“Write for me”按钮。',
@@ -2613,7 +2613,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**开发者称对话、自定义角色、头像和记忆都保留在 iPhone 上，公司从不接收、查看或存储。**政策只列出一类远程下载：一次性下载的语言模型文件，来自托管在 Cloudflare R2 上的 models.get-castmates.com。',
           'App Store 标签写的是“未关联到你的数据”，与 2026 年 10 月 10 日更新的[隐私政策](https://get-castmates.com/privacy)一致。该政策称，匿名使用事件会发送到 Mixpanel（应用打开、引导进度、付费墙查看和消息数量，关联到设备上的随机标识符，已关闭基于 IP 的定位），并称 RevenueCat 通过匿名化的应用用户 ID 管理订阅状态。政策称这些事件不含消息内容，也不含可识别你的信息，但没有说明 Mixpanel 保留多久。购买通过 Apple 完成。',
-          '**隐私政策没有提到语音通话（1.2.3）。** 政策最后更新于 2026 年 10 月 10 日，早于其上线，对语音识别、语音输出和语音数据下载只字未提。官网和更新说明称，识别和语音都在手机上运行，因此音频留在设备上；一次性下载约 360 MB 的语音数据是第二个远程下载，各来源均未说明其托管位置。',
+          '**隐私政策没有提到语音通话（1.2.3）。** 政策最后更新于 2026 年 10 月 10 日，早于其上线，对语音识别、语音输出和语音数据下载只字未提。官网和更新说明称，识别和语音都在手机上运行，因此音频留在设备上；一次性下载约 360 MB 的语音数据是第二个远程下载，各来源均未说明其托管位置。1.3.3 版本说明还提到一个仅限 Wi-Fi、在后台下载的 48 MB 更新数据。',
         ],
         callouts: [
           {
@@ -2626,13 +2626,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'content-safety',
         title: '年龄分级与内容控制',
         content: [
-          '**App Store 将 Castmates 标为 18+，并列出频繁出现的性内容或裸露以及暗示性主题；开发者的内容页面称其默认适合所有人（SFW）。** 以下细节来自该页面，PromptQuorum 没有测试这些控制的实际效果。',
+          '**App Store 将 Castmates 标为 18+，并列出频繁出现的性内容或裸露以及暗示性主题；开发者的内容页面称，应用默认以 SFW（适合工作场合、不含露骨内容）模式运行；年龄分级仍为 18+。** 以下细节来自该页面，PromptQuorum 没有测试这些控制的实际效果。',
         ],
         items: [
           '**默认模式。** 会出现浪漫和成熟主题，但设备上的防护会将亲密场景淡出；页面写明“Castmates is not a pornography app”。',
           '**Mature 模式。** 可选，仅限成年人：需要有效的 Pro 订阅、一次性的出生日期验证（未满 18 岁的输入会被拒绝）、已设置时的 PIN，以及足够运行 Mature 模型的设备内存。',
           '**PIN 内容锁。** 家长或监护人可在设置中设置 PIN；它仅以加盐哈希形式存储。',
-          '**始终拦截。** 设备上针对聊天消息和自建角色的过滤器，会在所有模式下拦截任何涉及未成年人的性化内容及其他明显违法的内容。',
+          '**始终拦截。** 据该页面，设备上针对聊天消息和自建角色的过滤器旨在于所有模式下拦截任何涉及未成年人的性化内容及其他明显违法的内容。',
           '**举报。** 每条 AI 消息和每个角色都有“举报”操作。',
           '**仅为虚构。** 角色是虚构的，不能作为医疗、法律或心理建议的来源，教练或导师类人设也不例外。',
         ],
@@ -2654,7 +2654,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**语音通话与角色卡导入。** PromptQuorum 两者都没有试用。设备端识别与语音、360 MB 语音下载以及支持的角色卡格式来自官网、更新说明和开发者，隐私政策早于语音通话。群组场景和翻译后的界面同样未试用，任何来源都未给出当前模型名称。',
           '**源代码与许可证。** 该应用闭源，也没有找到公开仓库。',
           '**流量。** PromptQuorum 没有审计网络流量，因此政策中所述的分析未经独立核实。',
-          '**公司信息。** 官网只显示“© 2026 Castmates”和一个隐藏的支持邮箱；隐私政策也没有给出法律实体。',
+          '**公司信息。** 官网显示“© 2026 Castmates”和一个支持邮箱，App Store 的版权行写的是 Markovic Software, obrt za usluge，隐私政策没有给出法律实体。',
           '**使用记录。**应用发布仅五个多月，来源中没有任何支持承诺。',
         ],
       },
@@ -2693,7 +2693,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '我的聊天会被用来训练模型吗？',
-            a: '隐私政策称公司从不接收、查看或存储对话，并以此对比会记录聊天的云端 AI 应用。PromptQuorum 没有核实这一点。',
+            a: 'App Store 页面称，开发者的服务器不记录任何内容，也不会用于训练模型。隐私政策称公司从不接收、查看或存储对话。PromptQuorum 没有核实这一点。',
           },
           {
             q: '可以删除模型吗？',
@@ -2723,7 +2723,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           'Castmates 的开发者 Josip Markovic 分享了以下关于这款应用及其开发原因的内容。以下内容以开发者本人的话呈现，为便于阅读略作编辑，并非 PromptQuorum 独立的编辑评估：',
           '“我做 Castmates，是因为我试过的每一款角色应用都要求注册账号，并把每条消息发送到服务器。手机上的 3B 模型听起来对真正的故事来说太小了，所以大部分工作都花在让它撑住一个场景上：让角色记住你的会话摘要、发现模型出戏时的防护机制，以及在任何版本发布前在 Mac 上进行的大量评测运行。接下来是更快的首次下载和季节性角色，先从三个万圣节角色开始。”',
-          '开发者更新（2026 年 10 月 26 日）：1.2.2 版新增角色卡导入与导出，1.2.3 版新增语音通话，三个万圣节角色使阵容达到 35 个角色和 127 个场景。据开发者称，模型、内存要求和隐私标签均未改变。',
+          '开发者更新（2026 年 10 月 26 日，早于 1.2.8 版）：1.2.2 版新增角色卡导入与导出，1.2.3 版新增语音通话，三个万圣节角色使阵容达到 35 个角色和 127 个场景。据开发者称，模型、内存要求和隐私标签均未改变。',
         ],
         note: '— Josip Markovic，开发者',
       },
@@ -2740,7 +2740,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[App Store 上的 Castmates](https://apps.apple.com/us/app/castmates-ai-characters/id6785844694) — 价格、版本历史、系统要求、年龄分级和隐私标签，2026 年 12 月 18 日核对。',
           '[Castmates 官网](https://get-castmates.com) — 功能、价格、设备上运行的说法和常见问题，2026 年 12 月 18 日核对。',
           '[Castmates 隐私政策](https://get-castmates.com/privacy) — 数据处理、分析和模型托管，2026 年 10 月 10 日更新。',
-          '[Castmates 内容与安全页面](https://get-castmates.com/age-suitability) — 年龄验证、Mature 模式和内容过滤器。',
+          '[Castmates 内容与安全页面](https://get-castmates.com/age-suitability) — 年龄验证、Mature 模式和内容过滤器。2026 年 6 月 30 日更新。',
           '开发者致 PromptQuorum 的消息，2026 年 10 月 26 日 — 更新后的角色与场景数量、设备端语音识别与语音引擎，以及角色卡导入的细节；未经独立验证。',
         ],
       },
@@ -2770,7 +2770,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Castmates 리뷰: iPhone용 오프라인 AI 캐릭터 채팅',
     seoTitle: 'Castmates 리뷰: 오프라인 AI 캐릭터 채팅 앱',
     intro:
-      'Castmates: AI Characters는 롤플레이와 캐릭터 채팅을 위한 iPhone 앱으로, App Store에는 판매자명 Josip Markovic으로 등록되어 있으며 개인정보 처리방침에 따르면 크로아티아에서 개발·운영됩니다. 2026년 7월 6일에 처음 출시되었습니다. 이 리뷰는 2026년 12월 18일에 확인한 App Store 페이지, 웹사이트, 개인정보 처리방침을 반영합니다.',
+      'AI Character Chat: Castmates는 롤플레이와 캐릭터 채팅을 위한 iPhone 앱으로, App Store에는 판매자명 Josip Markovic으로 등록되어 있으며 개인정보 처리방침에 따르면 크로아티아에서 개발·운영됩니다. 2026년 7월 6일에 처음 출시되었습니다. 이 리뷰는 2026년 12월 18일에 확인한 App Store 페이지, 웹사이트, 개인정보 처리방침을 반영합니다.',
     metaDescription:
       'Castmates 리뷰: AI 캐릭터 35종과 커스텀 캐릭터를 제공하며 계정이 필요 없는 무료 오프라인 iPhone 앱. 가격, 개인정보, 미확인 사항.',
     twitterDescription:
@@ -2872,7 +2872,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['플랫폼', '받는 곳'],
         rows: [
-          { '플랫폼': 'iPhone·iPad', '받는 곳': '[App Store](https://apps.apple.com/us/app/castmates-ai-characters/id6785844694) (iOS 또는 iPadOS 17.0 이상, 83 MB)' },
+          { '플랫폼': 'iPhone·iPad', '받는 곳': '[App Store](https://apps.apple.com/us/app/castmates-ai-characters/id6785844694) (iOS/iPadOS 17.0+, 83 MB, 페이지 표기 최대 1.9 GB)' },
           { '플랫폼': '웹사이트', '받는 곳': '[get-castmates.com](https://get-castmates.com)' },
           { '플랫폼': '개인정보 처리방침', '받는 곳': '[get-castmates.com/privacy](https://get-castmates.com/privacy) (2026년 10월 10일 업데이트)' },
           { '플랫폼': '콘텐츠와 안전', '받는 곳': '[get-castmates.com/age-suitability](https://get-castmates.com/age-suitability)' },
@@ -2888,7 +2888,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['플랜', '포함 내용', '가격(미국 스토어)'],
         rows: [
-          { '플랜': '무료', '포함 내용': '하루 30건·통화 3건·그룹 5건, 커스텀 1개', '가격(미국 스토어)': '$0' },
+          { '플랜': '무료', '포함 내용': '하루: 메시지 30건·통화 3건·그룹 5건, 커스텀 1개', '가격(미국 스토어)': '$0' },
           { '플랜': 'Pro 월간', '포함 내용': '메시지·캐릭터·음성 통화 무제한, Mature 모드', '가격(미국 스토어)': '$6.99/월' },
           { '플랜': 'Pro 연간', '포함 내용': '월간과 동일', '가격(미국 스토어)': '$29.99/년' },
           { '플랜': 'Pro 평생', '포함 내용': '월간과 동일, 한 번 구매', '가격(미국 스토어)': '$44.99' },
@@ -2916,7 +2916,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: '원하면 음성 통화 해 보기',
-            whyItMatters: '채팅에서 전화 아이콘을 탭하면 캐릭터와 소리 내어 대화할 수 있습니다. 첫 통화에는 약 360 MB의 음성 데이터를 한 번 내려받아야 하며, 무료 플랜은 하루 3개의 통화 메시지를 허용합니다.',
+            whyItMatters: '채팅에서 전화 아이콘을 탭하면 캐릭터와 소리 내어 대화할 수 있습니다. 음성 데이터(약 360 MB)는 한 번만 내려받으며 버전 1.3.13부터는 Wi-Fi로 미리 받습니다. 무료 플랜은 하루 3개의 통화 메시지를 허용합니다.',
           },
           {
             title: '필요하면 Pro 활성화',
@@ -2939,7 +2939,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**로어북과 채팅 편집(1.2.3).** 릴리스 노트에서 키워드가 나올 때 작동하는 세계관 정보를 직접 만든 캐릭터에 부여하는 로어북이 추가되었고, 캐릭터가 한 말을 수정하거나 이어 가게 하거나 어느 메시지에서든 채팅을 분기할 수 있게 되었습니다.',
           '**공유와 알림(1.2.3).** 릴리스 노트에서 마음에 드는 응답을 카드로 만들어 공유하는 기능(카드만 공유됨)과 선택 알림이 추가되었습니다. 캐릭터가 먼저 메시지를 보낼 수 있고 저녁에 새 장면이 기다리고 있을 수 있으며, 둘 다 Settings › Notifications에서 끌 수 있습니다.',
           '**모델 제어.** 설정에는 기기 내 모델 관리, PIN 콘텐츠 잠금, Mature 모드 스위치가 있습니다.',
-          '**배터리 사용.** FAQ에 따르면 응답은 게임과 비슷한 전력을 쓰며 백그라운드에서는 아무것도 실행되지 않습니다.',
+          '**배터리 사용.** FAQ에 따르면 응답은 게임과 비슷한 전력을 쓰며 백그라운드에서는 아무것도 실행되지 않습니다. 다만 1.3.1 릴리스 노트는 자리를 비운 동안 캐릭터가 보내는 메시지를 백그라운드에서 작성한다고 설명합니다.',
           '**그룹 장면(1.3.11).** 캐릭터 두 명이 한 채팅에 함께할 수 있으며, 이름을 부르면 누가 답할지 정해집니다. 릴리스 노트에 따르면 하루 그룹 메시지 5건이 무료이고 Pro는 무제한이며, 현재는 영어 채팅에서만 됩니다.',
           '**언어(1.3.0).** 스페인어, 프랑스어, 이탈리아어, 포르투갈어(베타)로 대화하면 같은 언어로 답하며, iPhone을 해당 언어로 설정하면 앱 화면도 번역됩니다. 음성 통화는 영어만 지원합니다.',
           '**이전 대화와 작성 도움(1.3.4 및 1.3.5).** 릴리스 노트에 따르면 SillyTavern, Chub, Character.AI(CAI Tools), Agnai, RisuAI, oobabooga, KoboldAI Lite의 대화 기록을 가져올 수 있고, 답장 세 개를 제안하는 "Write for me" 버튼이 추가됐습니다.',
@@ -2952,7 +2952,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**개발자는 대화, 커스텀 캐릭터, 아바타, 메모리가 iPhone에 머물며 회사가 이를 받거나 보거나 저장하지 않는다고 설명합니다.** 정책이 언급하는 원격 다운로드는 언어 모델 파일 한 종류이며, Cloudflare R2에서 호스팅되는 models.get-castmates.com에서 한 번 내려받습니다.',
           'App Store 라벨은 "사용자에게 연결되지 않은 데이터"로, 2026년 10월 10일에 업데이트된 [개인정보 처리방침](https://get-castmates.com/privacy)과 일치합니다. 이 방침은 익명 사용 이벤트가 Mixpanel로 전송되며(앱 열기, 온보딩 진행, 결제 화면 조회, 메시지 수. 기기의 임의 식별자에 연결되고 IP 기반 위치는 비활성화) RevenueCat이 익명화된 앱 사용자 ID로 구독 상태를 관리한다고 설명합니다. 방침은 이 이벤트에 메시지 내용이나 사용자를 식별하는 정보가 없다고 하며, Mixpanel이 이를 얼마나 보관하는지는 밝히지 않습니다. 결제는 Apple을 통해 이루어집니다.',
-          '**개인정보 처리방침은 음성 통화(1.2.3)를 언급하지 않습니다.** 방침은 음성 통화가 출시되기 전인 2026년 10월 10일에 마지막으로 갱신되었고, 음성 인식, 음성 출력, 음성 데이터 다운로드에 대해 아무 말도 하지 않습니다. 웹사이트와 릴리스 노트에 따르면 인식과 음성은 모두 휴대폰에서 실행되므로 오디오는 기기에 머뭅니다. 약 360 MB의 음성 데이터 일회성 다운로드는 두 번째 원격 다운로드이며, 어느 출처도 호스팅 위치를 밝히지 않습니다.',
+          '**개인정보 처리방침은 음성 통화(1.2.3)를 언급하지 않습니다.** 방침은 음성 통화가 출시되기 전인 2026년 10월 10일에 마지막으로 갱신되었고, 음성 인식, 음성 출력, 음성 데이터 다운로드에 대해 아무 말도 하지 않습니다. 웹사이트와 릴리스 노트에 따르면 인식과 음성은 모두 휴대폰에서 실행되므로 오디오는 기기에 머뭅니다. 약 360 MB의 음성 데이터 일회성 다운로드는 두 번째 원격 다운로드이며, 어느 출처도 호스팅 위치를 밝히지 않습니다. 1.3.3 릴리스 노트에는 Wi-Fi에서만 백그라운드로 받는 48 MB 다운로드도 설명되어 있습니다.',
         ],
         callouts: [
           {
@@ -2965,13 +2965,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'content-safety',
         title: '연령 등급과 콘텐츠 제어',
         content: [
-          '**App Store는 Castmates를 18+로 분류하며 빈번한 성적 콘텐츠 또는 노출과 암시적인 주제를 표시합니다. 개발자의 콘텐츠 페이지는 기본값을 전체 이용가(SFW)로 설명합니다.** 아래 세부 내용은 그 페이지에 근거하며, PromptQuorum은 제어 기능이 얼마나 잘 작동하는지 테스트하지 않았습니다.',
+          '**App Store는 Castmates를 18+로 분류하며 빈번한 성적 콘텐츠 또는 노출과 암시적인 주제를 표시합니다. 개발자의 콘텐츠 페이지는 기본적으로 노골적인 내용이 없는 SFW(직장에서도 안전한) 모드로 실행된다고 설명하며, 연령 등급은 18+ 그대로입니다.** 아래 세부 내용은 그 페이지에 근거하며, PromptQuorum은 제어 기능이 얼마나 잘 작동하는지 테스트하지 않았습니다.',
         ],
         items: [
           '**기본 모드.** 로맨스와 성숙한 주제가 등장하지만 기기 내 보호 장치가 은밀한 장면을 페이드아웃합니다. 페이지에는 "Castmates is not a pornography app"이라고 적혀 있습니다.',
           '**Mature 모드.** 선택 사항이며 성인용입니다. 활성 Pro 플랜, 일회성 생년월일 확인(18세 미만 입력은 거부), 설정된 경우 PIN, Mature 모델을 실행할 만큼의 기기 메모리가 필요합니다.',
           '**PIN 콘텐츠 잠금.** 보호자는 설정에서 PIN을 지정할 수 있으며, PIN은 솔트가 적용된 해시로만 저장됩니다.',
-          '**항상 차단.** 채팅 메시지와 만든 캐릭터에 적용되는 기기 내 필터는 모든 모드에서 미성년자를 성적으로 묘사하는 내용과 명백히 불법적인 그 밖의 콘텐츠를 차단합니다.',
+          '**항상 차단.** 해당 페이지에 따르면 채팅 메시지와 만든 캐릭터에 적용되는 기기 내 필터는 모든 모드에서 미성년자를 성적으로 묘사하는 내용과 명백히 불법적인 그 밖의 콘텐츠를 차단하도록 만들어졌습니다.',
           '**신고.** 모든 AI 메시지와 캐릭터에는 신고 동작이 있습니다.',
           '**픽션 전용.** 캐릭터는 가상의 존재이며 코치나 멘토 페르소나를 포함해 의료·법률·심리 조언의 출처가 아닙니다.',
         ],
@@ -2993,7 +2993,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**음성 통화와 카드 가져오기.** PromptQuorum은 둘 다 사용해 보지 않았습니다. 기기 내 인식과 음성, 360 MB 음성 다운로드, 지원되는 카드 형식은 웹사이트, 릴리스 노트, 개발자에게서 나온 것이며 개인정보 처리방침은 음성 통화보다 앞선 것입니다. 그룹 장면과 번역된 화면도 시험하지 않았으며, 현재 모델 이름을 밝힌 출처는 없습니다.',
           '**소스 코드와 라이선스.** 앱은 비공개 소스이며 공개 저장소를 찾지 못했습니다.',
           '**트래픽.** 네트워크 트래픽을 감사하지 않았으므로 방침에 나온 분석은 독립적으로 검증되지 않았습니다.',
-          '**회사 정보.** 웹사이트에는 "© 2026 Castmates"와 숨겨진 지원 이메일만 있고 개인정보 처리방침에도 법인명이 없습니다.',
+          '**회사 정보.** 웹사이트에는 "© 2026 Castmates"와 지원 이메일이 있고, App Store 저작권 표시에는 Markovic Software, obrt za usluge가 적혀 있으며, 개인정보 처리방침에는 법인명이 없습니다.',
           '**실적.** 출시된 지 다섯 달이 조금 넘었고, 출처에는 지원 약속이 없습니다.',
         ],
       },
@@ -3032,7 +3032,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '내 채팅이 모델 학습에 쓰입니까?',
-            a: '개인정보 처리방침은 회사가 대화를 받거나 보거나 저장하지 않는다고 하며, 채팅을 기록하는 클라우드 AI 앱과 대비합니다. PromptQuorum은 이를 검증하지 않았습니다.',
+            a: 'App Store 페이지에 따르면 개발자의 서버에는 아무것도 기록되지 않으며 모델 학습에도 쓰이지 않습니다. 개인정보 처리방침은 회사가 대화를 받거나 보거나 저장하지 않는다고 합니다. PromptQuorum은 이를 검증하지 않았습니다.',
           },
           {
             q: '모델을 삭제할 수 있습니까?',
@@ -3062,7 +3062,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           'Castmates의 개발자 Josip Markovic이 앱과 개발 이유에 대해 다음과 같이 전했습니다. 가독성을 위해 가볍게 편집한 개발자 본인의 말로 제시하는 것이며, PromptQuorum의 독립적인 편집 평가가 아닙니다:',
           '"제가 Castmates를 만든 이유는, 써 본 캐릭터 앱이 하나같이 계정을 요구하고 모든 메시지를 서버로 보냈기 때문입니다. 휴대폰에서 돌아가는 3B 모델은 제대로 된 이야기를 하기에 너무 작아 보였기에, 작업의 대부분은 모델이 장면을 유지하게 만드는 데 들어갔습니다. 캐릭터가 나를 기억하도록 하는 세션 요약, 모델이 캐릭터에서 벗어나는 것을 잡아내는 가드, 그리고 출시 전에 Mac에서 돌린 많은 평가 실행입니다. 다음은 더 빠른 첫 다운로드와 시즌 한정 캐릭터이며, 먼저 할로윈 캐릭터 세 개를 선보입니다."',
-          '개발자 업데이트(2026년 10월 26일): 버전 1.2.2에서 캐릭터 카드 가져오기와 내보내기가, 1.2.3에서 음성 통화가 추가되었고, 할로윈 캐릭터 세 개로 캐릭터는 35종, 시나리오는 127개가 되었습니다. 개발자에 따르면 모델, RAM 요구 사항, 개인정보 라벨은 그대로입니다.',
+          '개발자 업데이트(2026년 10월 26일, 1.2.8 이전): 버전 1.2.2에서 캐릭터 카드 가져오기와 내보내기가, 1.2.3에서 음성 통화가 추가되었고, 할로윈 캐릭터 세 개로 캐릭터는 35종, 시나리오는 127개가 되었습니다. 개발자에 따르면 모델, RAM 요구 사항, 개인정보 라벨은 그대로입니다.',
         ],
         note: '— Josip Markovic, 개발자',
       },
@@ -3079,7 +3079,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[App Store의 Castmates](https://apps.apple.com/us/app/castmates-ai-characters/id6785844694) — 가격, 버전 기록, 요구 사항, 연령 등급, 개인정보 라벨. 2026년 12월 18일 확인.',
           '[Castmates 웹사이트](https://get-castmates.com) — 기능, 가격, 기기 내 실행 주장, FAQ. 2026년 12월 18일 확인.',
           '[Castmates 개인정보 처리방침](https://get-castmates.com/privacy) — 데이터 처리, 분석, 모델 호스팅. 2026년 10월 10일 업데이트.',
-          '[Castmates 콘텐츠 및 안전 페이지](https://get-castmates.com/age-suitability) — 연령 확인, Mature 모드, 콘텐츠 필터.',
+          '[Castmates 콘텐츠 및 안전 페이지](https://get-castmates.com/age-suitability) — 연령 확인, Mature 모드, 콘텐츠 필터. 2026년 6월 30일 업데이트.',
           '개발자가 PromptQuorum에 보낸 메시지(2026년 10월 26일) — 갱신된 캐릭터·시나리오 수, 기기 내 음성 인식·음성 엔진, 카드 가져오기 세부 사항. 독립적으로 검증되지 않음.',
         ],
       },
