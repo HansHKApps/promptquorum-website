@@ -772,18 +772,18 @@ function SectionBlock({ section, colors, skinCls, id, lang, renderLinks }: { sec
       {section.image && (
         <figure role="button" tabIndex={0} onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); e.currentTarget.click() } }} className="my-8 flex flex-col items-center cursor-zoom-in" onClick={() => setLightboxImage({
           src: section.image!,
-          alt: section.imageAlt || section.imageCaption || (section.title ? `${section.title} diagram` : 'PromptQuorum article diagram'),
-          caption: section.imageCaption,
+          alt: section.imageAlt || section.imageCaption?.replace(/`/g, '') || (section.title ? `${section.title} diagram` : 'PromptQuorum article diagram'),
+          caption: section.imageCaption?.replace(/`/g, ''),
         })}>
           <img
             src={section.image}
-            alt={section.imageAlt || section.imageCaption || (section.title ? `${section.title} diagram` : 'PromptQuorum article diagram')}
+            alt={section.imageAlt || section.imageCaption?.replace(/`/g, '') || (section.title ? `${section.title} diagram` : 'PromptQuorum article diagram')}
             className="w-full max-w-2xl rounded-lg border border-primary/20 shadow-sm hover:shadow-md transition-shadow"
             loading="lazy"
           />
           {section.imageCaption && (
             <figcaption className="text-sm text-text-secondary italic mt-3 text-center max-w-2xl">
-              {section.imageCaption}
+              {withCodeSpans(section.imageCaption, (s) => s)}
             </figcaption>
           )}
         </figure>
@@ -804,7 +804,7 @@ function SectionBlock({ section, colors, skinCls, id, lang, renderLinks }: { sec
         <figure className="my-8 flex flex-col items-center bg-primary/5 border border-dashed border-primary/30 rounded-lg p-8">
           <div className="text-center">
             <p className="text-primary/60 text-sm font-semibold mb-2">📊 Image Coming Soon</p>
-            <p className="text-text-secondary text-sm">{section.imageCaption}</p>
+            <p className="text-text-secondary text-sm">{withCodeSpans(section.imageCaption ?? '', (s) => s)}</p>
           </div>
         </figure>
       )}
