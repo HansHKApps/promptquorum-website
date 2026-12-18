@@ -40,11 +40,12 @@
 - Importance matrix: the `--imatrix` option lets the quantizer use an importance matrix file, which the guide says can reduce accuracy loss.
 - No local setup: the guide also points to the GGUF-my-repo space on Hugging Face for building quants without installing anything.
 - Quantization can introduce accuracy loss, which the guide says is usually measured as perplexity or Kullback-Leibler divergence. This article did not measure that loss for any format, so compare outputs from two quantizations on your own prompts.
+- llama-server is the HTTP server binary that ships with llama.cpp. A single binary exposes llama.cpp\'s own native API, an OpenAI-compatible API, and a built-in browser-based chat UI, all backed by the same loaded model and KV cache.
 - An Anthropic Messages API-compatible route and a reranking endpoint, both listed in the server documentation\'s feature list
 - Continuous batching, parallel decoding for several users, schema-constrained JSON output and function calling (tool use), per the same feature list
-- A router mode that can serve several models and unload the least recently used ones when memory runs short (`--models-max` defaults to 4, per the documentation)
+- A router mode that can serve several models and unloads the least recently used one when the model limit is reached (`--models-max`, default 4, per the documentation); unloading based on free memory needs `--models-memory-margin`, which is off by default
 - Llama Chat, the built-in chat app served by the binary; the v1.2.0 release notes list MCP as a built-in extension, tool permission modes and Hugging Face sign-in among its changes
-- **The shortest documented install is the README\'s one-line installer, and the first command is `llama cli -hf ggml-org/Qwen3.5-0.8B-GGUF`.** Docker, prebuilt release binaries and a CMake build from source are the other routes the project documents.
+- **The README\'s quick start begins with its one-line installer, and the first command is `llama cli -hf ggml-org/Qwen3.5-0.8B-GGUF`.** Docker, prebuilt release binaries and a CMake build from source are the other routes the project documents.
 - install-llama-cpp-package-manager
 - Which Package Managers Install llama.cpp?
 - Besides the one-line installer, the project\'s [install guide](https://github.com/ggml-org/llama.cpp/blob/master/docs/install.md) lists pre-built packages for five channels.
@@ -53,7 +54,7 @@
 - `sudo port install llama.cpp`
 - `nix profile install nixpkgs#llama-cpp`
 - According to the install guide, the Homebrew and Winget packages are updated automatically with new llama.cpp releases, and the conda-forge builds cover CUDA and Vulkan (Windows, Linux) and Apple Metal (macOS). Check the installed version with the `--version` flag.
-- Ollama is one of the most widely used ways people run local LLMs without touching a build system, and it is commonly reported — in community and third-party technical write-ups — to use llama.cpp as its underlying inference engine on most platforms. Ollama\'s own [README](https://github.com/ollama/o
+- Ollama is a common way to run local LLMs without touching a build system, and it is commonly reported — in community and third-party technical write-ups — to use llama.cpp as its underlying inference engine on most platforms. Ollama\'s own [README](https://github.com/ollama/ollama#supported-backends
 - What Is the Llama Desktop App?
 - Llama is a free desktop app for macOS and Windows from the team behind llama.cpp and Hugging Face. The [llama.app](https://llama.app) site describes it as a small menu-bar (Mac) or system-tray (Windows) app that runs open models with llama.cpp, with a built-in chat and an OpenAI-compatible API on lo
 - Aimed at readers who want llama.cpp without a terminal: the site says the app picks quantization, context size and other settings for the machine, while every llama.cpp setting stays editable in a plain-text file
@@ -71,7 +72,7 @@
 - A larger `-c` value needs more KV-cache memory on top of the model weights. If loading fails or the system starts swapping, lower the context size, choose a smaller quantization, or reduce the layers sent to the GPU with `-ngl`.
 - Run `curl -LsSf https://llama.app/install.sh | sh` on Linux or macOS or `irm https://llama.app/install.ps1 | iex` in Windows PowerShell, then `llama cli -hf ggml-org/Qwen3.5-0.8B-GGUF` to download a small model from Hugging Face and chat in the terminal; `llama serve -hf ggml-org/Qwen3.5-0.8B-GGUF` 
 - Ollama is commonly reported, in community and third-party technical write-ups, to use llama.cpp as its inference engine on most platforms, adding its own model registry, CLI, and Modelfile system on top. Ollama\'s own README lists llama.cpp under supported backends.
-- llama-server includes a built-in browser-based web UI, but the engine itself has no graphical installer. The team also offers the separate Llama desktop app for macOS and Windows. Several third-party apps, including Ollama-compatible and OpenAI-API-compatible front ends, can connect to llama-server 
+- llama-server includes a built-in browser-based web UI, but the engine itself has no graphical installer. The team also offers the separate Llama desktop app for macOS and Windows. Several third-party apps, including OpenAI-API-compatible front ends, can connect to llama-server instead.
 - How do I install llama.cpp with Homebrew (brew install llama.cpp) or winget?
 - Run `brew install llama.cpp` on macOS or Linux, or `winget install llama.cpp` on Windows. The project\'s install guide also lists conda-forge, MacPorts and Nix, and says the Homebrew and Winget packages are updated automatically with new releases.
 - What is the latest llama.cpp release?
@@ -159,11 +160,12 @@
 - Importance-Matrix: Mit `--imatrix` kann der Quantisierer eine Importance-Matrix-Datei nutzen, die laut Leitfaden den Genauigkeitsverlust verringern kann.
 - Ohne lokale Einrichtung: Der Leitfaden verweist außerdem auf den Space GGUF-my-repo bei Hugging Face, um Quants ohne Installation zu erzeugen.
 - Quantisierung kann Genauigkeit kosten; laut Leitfaden wird dieser Verlust meist als Perplexity oder Kullback-Leibler-Divergenz gemessen. In diesem Artikel wurde der Verlust für kein Format gemessen; vergleichen Sie daher die Ausgaben zweier Quantisierungen mit Ihren eigenen Prompts.
+- llama-server ist die HTTP-Server-Binärdatei, die mit llama.cpp mitgeliefert wird. Eine einzige Binärdatei stellt die eigene native API von llama.cpp, eine OpenAI-kompatible API und eine eingebaute browserbasierte Chat-Oberfläche bereit — alle auf demselben geladenen Modell und Cache basierend.
 - Eine zur Anthropic Messages API kompatible Route und ein Reranking-Endpunkt, beide in der Feature-Liste der Server-Dokumentation aufgeführt
 - Continuous Batching, paralleles Decoding für mehrere Nutzer, schemabeschränkte JSON-Ausgabe und Function Calling (Tool-Nutzung), laut derselben Feature-Liste
-- Ein Router-Modus, der mehrere Modelle bereitstellen und die am längsten ungenutzten entladen kann, wenn der Speicher knapp wird (`--models-max` ist laut Dokumentation standardmäßig 4)
+- Ein Router-Modus, der mehrere Modelle bereitstellen kann und das am längsten ungenutzte entlädt, wenn die Modell-Obergrenze erreicht ist (`--models-max`, laut Dokumentation standardmäßig 4); speicherbasiertes Entladen erfordert `--models-memory-margin`, das standardmäßig deaktiviert ist
 - Llama Chat, die vom Binary ausgelieferte eingebaute Chat-App; die Release Notes zu v1.2.0 nennen unter den Änderungen MCP als eingebaute Erweiterung, Berechtigungsmodi für Tools und die Anmeldung bei Hugging Face
-- **Der kürzeste dokumentierte Weg ist der Einzeiler-Installer aus der README, und der erste Befehl lautet `llama cli -hf ggml-org/Qwen3.5-0.8B-GGUF`.** Docker, vorkompilierte Release-Binärdateien und ein CMake-Build aus dem Quellcode sind die weiteren Wege, die das Projekt dokumentiert.
+- **Der Quick Start der README beginnt mit dem Einzeiler-Installer, und der erste Befehl lautet `llama cli -hf ggml-org/Qwen3.5-0.8B-GGUF`.** Docker, vorkompilierte Release-Binärdateien und ein CMake-Build aus dem Quellcode sind die weiteren Wege, die das Projekt dokumentiert.
 - install-llama-cpp-package-manager
 - Welche Paketmanager installieren llama.cpp?
 - Neben dem Einzeiler-Installer listet die [Installationsanleitung](https://github.com/ggml-org/llama.cpp/blob/master/docs/install.md) des Projekts vorgefertigte Pakete für fünf Kanäle auf.
@@ -172,7 +174,7 @@
 - `sudo port install llama.cpp`
 - `nix profile install nixpkgs#llama-cpp`
 - Laut Installationsanleitung werden die Pakete für Homebrew und Winget automatisch mit neuen llama.cpp-Releases aktualisiert; die conda-forge-Builds decken CUDA und Vulkan (Windows, Linux) sowie Apple Metal (macOS) ab. Prüfen Sie die installierte Version mit dem Flag `--version`.
-- Ollama ist eine der am weitesten verbreiteten Arten, lokale LLMs auszuführen, ohne ein Build-System anzufassen, und wird in Community- und Drittanbieter-Fachbeiträgen häufig als auf llama.cpp basierend beschrieben, als Inferenz-Engine auf den meisten Plattformen. Ollamas eigene [README](https://gith
+- Ollama ist ein gängiger Weg, lokale LLMs auszuführen, ohne ein Build-System anzufassen, und wird in Community- und Drittanbieter-Fachbeiträgen häufig als auf llama.cpp basierend beschrieben, als Inferenz-Engine auf den meisten Plattformen. Ollamas eigene [README](https://github.com/ollama/ollama#sup
 - Was ist die Desktop-App Llama?
 - Llama ist eine kostenlose Desktop-App für macOS und Windows vom Team hinter llama.cpp und Hugging Face. Die Seite [llama.app](https://llama.app) beschreibt sie als kleine Menüleisten- (Mac) bzw. Infobereich-App (Windows), die offene Modelle mit llama.cpp ausführt, mit eingebautem Chat und einer Open
 - Gedacht für alle, die llama.cpp ohne Terminal nutzen möchten: Laut Website wählt die App Quantisierung, Kontextgröße und weitere Einstellungen passend zum Rechner, während sich jede llama.cpp-Einstellung weiterhin in einer Textdatei ändern lässt
@@ -190,7 +192,7 @@
 - Ein größerer `-c`-Wert braucht zusätzlich zu den Modellgewichten mehr KV-Cache-Speicher. Schlägt das Laden fehl oder beginnt das System zu swappen, verkleinern Sie die Kontextgröße, wählen eine kleinere Quantisierung oder reduzieren mit `-ngl` die auf die GPU ausgelagerten Schichten.
 - Führen Sie unter Linux oder macOS `curl -LsSf https://llama.app/install.sh | sh` oder in der Windows-PowerShell `irm https://llama.app/install.ps1 | iex` aus und starten Sie dann `llama cli -hf ggml-org/Qwen3.5-0.8B-GGUF`, um ein kleines Modell von Hugging Face zu laden und im Terminal zu chatten; `
 - Ollama wird in Community- und Drittanbieter-Fachbeiträgen häufig als auf llama.cpp basierend beschrieben, als Inferenz-Engine auf den meisten Plattformen, ergänzt um eine eigene Modell-Registry, CLI und ein Modelfile-System. Ollamas eigene README führt llama.cpp unter den unterstützten Backends auf.
-- llama-server enthält eine eingebaute browserbasierte Web-UI, die Engine selbst hat jedoch keinen grafischen Installer. Das Team bietet außerdem die separate Desktop-App Llama für macOS und Windows an. Mehrere Drittanbieter-Apps, darunter Ollama-kompatible und OpenAI-API-kompatible Frontends, können 
+- llama-server enthält eine eingebaute browserbasierte Web-UI, die Engine selbst hat jedoch keinen grafischen Installer. Das Team bietet außerdem die separate Desktop-App Llama für macOS und Windows an. Mehrere Drittanbieter-Apps, darunter OpenAI-API-kompatible Frontends, können sich stattdessen mit l
 - Wie installiere ich llama.cpp mit Homebrew (brew install llama.cpp) oder winget?
 - Führen Sie unter macOS oder Linux `brew install llama.cpp` aus, unter Windows `winget install llama.cpp`. Die Installationsanleitung des Projekts nennt außerdem conda-forge, MacPorts und Nix und besagt, dass die Pakete für Homebrew und Winget automatisch mit neuen Releases aktualisiert werden.
 - Was ist das neueste llama.cpp-Release?
@@ -280,11 +282,12 @@
 - Matrice d\'importance : l\'option `--imatrix` permet au quantificateur d\'utiliser un fichier de matrice d\'importance qui, selon le guide, peut réduire la perte de précision.
 - Sans installation locale : le guide renvoie aussi vers le space GGUF-my-repo sur Hugging Face pour produire des quants sans rien installer.
 - La quantification peut entraîner une perte de précision que le guide dit mesurer généralement par la perplexité ou la divergence de Kullback-Leibler. Cet article n\'a mesuré cette perte pour aucun format : comparez donc les sorties de deux quantifications sur vos propres prompts.
+- llama-server est le binaire serveur HTTP fourni avec llama.cpp. Un seul binaire expose l\'API native propre à llama.cpp, une API compatible OpenAI, et une interface de chat web intégrée, le tout adossé au même modèle chargé et au même cache.
 - Une route compatible avec l\'API Anthropic Messages et un point de terminaison de reranking, tous deux listés dans les fonctionnalités de la documentation du serveur
 - Le batching continu, le décodage parallèle pour plusieurs utilisateurs, la sortie JSON contrainte par schéma et l\'appel de fonctions (tool use), selon la même liste de fonctionnalités
-- Un mode routeur capable de servir plusieurs modèles et de décharger les moins récemment utilisés quand la mémoire manque (`--models-max` vaut 4 par défaut, selon la documentation)
+- Un mode routeur capable de servir plusieurs modèles, qui décharge le moins récemment utilisé quand la limite de modèles est atteinte (`--models-max`, 4 par défaut selon la documentation) ; le déchargement selon la mémoire libre exige `--models-memory-margin`, désactivé par défaut
 - Llama Chat, l\'application de chat intégrée servie par le binaire ; les notes de version de la v1.2.0 citent parmi ses changements MCP comme extension intégrée, des modes d\'autorisation des outils et la connexion à Hugging Face
-- **L\'installation documentée la plus courte est la commande unique du README, et la première commande est `llama cli -hf ggml-org/Qwen3.5-0.8B-GGUF`.** Docker, les binaires précompilés et une compilation CMake depuis les sources sont les autres voies documentées par le projet.
+- **Le démarrage rapide du README commence par l\'installateur en une ligne, et la première commande est `llama cli -hf ggml-org/Qwen3.5-0.8B-GGUF`.** Docker, les binaires précompilés et une compilation CMake depuis les sources sont les autres voies documentées par le projet.
 - install-llama-cpp-package-manager
 - Quels gestionnaires de paquets installent llama.cpp ?
 - Outre l\'installateur en une ligne, le [guide d\'installation](https://github.com/ggml-org/llama.cpp/blob/master/docs/install.md) du projet répertorie des paquets précompilés pour cinq canaux.
@@ -293,7 +296,7 @@
 - `sudo port install llama.cpp`
 - `nix profile install nixpkgs#llama-cpp`
 - Selon le guide d\'installation, les paquets Homebrew et Winget sont mis à jour automatiquement à chaque nouvelle version de llama.cpp, et les builds conda-forge couvrent CUDA et Vulkan (Windows, Linux) ainsi qu\'Apple Metal (macOS). Vérifiez la version installée avec l\'option `--version`.
-- Ollama est l\'une des façons les plus répandues d\'exécuter des LLM locaux sans toucher à un système de compilation, et il est fréquemment décrit — dans des articles techniques communautaires et tiers — comme utilisant llama.cpp comme moteur d\'inférence sous-jacent sur la plupart des plateformes. L
+- Ollama est un moyen courant d\'exécuter des LLM locaux sans toucher à un système de compilation, et il est fréquemment décrit — dans des articles techniques communautaires et tiers — comme utilisant llama.cpp comme moteur d\'inférence sous-jacent sur la plupart des plateformes. Le [README](https://g
 - Qu\'est-ce que l\'application de bureau Llama ?
 - Llama est une application de bureau gratuite pour macOS et Windows, conçue par l\'équipe derrière llama.cpp et Hugging Face. Le site [llama.app](https://llama.app) la décrit comme une petite application de barre de menus (Mac) ou de zone de notification (Windows) qui exécute des modèles ouverts avec
 - Destinée à ceux qui veulent llama.cpp sans terminal : selon le site, l\'application choisit la quantification, la taille de contexte et d\'autres réglages adaptés à la machine, tandis que chaque réglage de llama.cpp reste modifiable dans un fichier texte
@@ -311,7 +314,7 @@
 - Une valeur de `-c` plus grande demande plus de mémoire de cache KV en plus des poids du modèle. Si le chargement échoue ou si le système se met à swapper, réduisez la taille du contexte, choisissez une quantification plus petite ou diminuez avec `-ngl` le nombre de couches envoyées au GPU.
 - Exécutez `curl -LsSf https://llama.app/install.sh | sh` sous Linux ou macOS, ou `irm https://llama.app/install.ps1 | iex` dans PowerShell sous Windows, puis `llama cli -hf ggml-org/Qwen3.5-0.8B-GGUF` pour télécharger un petit modèle depuis Hugging Face et discuter dans le terminal ; `llama serve -hf
 - Ollama est fréquemment décrit, dans des articles techniques communautaires et tiers, comme utilisant llama.cpp comme moteur d\'inférence sur la plupart des plateformes, en ajoutant son propre registre de modèles, sa CLI et son système Modelfile. Le README d\'Ollama mentionne llama.cpp parmi les back
-- llama-server inclut une interface web intégrée dans le navigateur, mais le moteur lui-même n\'a pas d\'installateur graphique. L\'équipe propose aussi l\'application de bureau Llama, distincte, pour macOS et Windows. Plusieurs applications tierces, dont des frontends compatibles Ollama et compatible
+- llama-server inclut une interface web intégrée dans le navigateur, mais le moteur lui-même n\'a pas d\'installateur graphique. L\'équipe propose aussi l\'application de bureau Llama, distincte, pour macOS et Windows. Plusieurs applications tierces, dont des frontends compatibles avec l\'API OpenAI, 
 - Comment installer llama.cpp avec Homebrew (brew install llama.cpp) ou winget ?
 - Lancez `brew install llama.cpp` sur macOS ou Linux, ou `winget install llama.cpp` sur Windows. Le guide d\'installation du projet répertorie aussi conda-forge, MacPorts et Nix, et indique que les paquets Homebrew et Winget sont mis à jour automatiquement à chaque nouvelle version.
 - Quelle est la dernière version de llama.cpp ?
@@ -404,10 +407,12 @@
 - 重要度行列：`--imatrix`オプションで重要度行列ファイルを量子化に使えます。ガイドによると、精度の低下を抑えられる場合があります。
 - ローカル環境が不要な方法：ガイドは、何もインストールせずにquantを作れるHugging FaceのGGUF-my-repo Spaceも紹介しています。
 - 量子化は精度の低下を招くことがあり、ガイドによると通常はパープレキシティやカルバック・ライブラー情報量で測定されます。この記事ではどの形式についてもその低下を測定していません。2つの量子化の出力を、ご自身のプロンプトで比べてください。
+- llama-serverはllama.cppに同梱されるHTTPサーバーバイナリです。単一のバイナリで、llama.cpp独自のネイティブAPI、OpenAI互換API、そして内蔵のブラウザベースチャットUIを提供し、いずれも同じロード済みモデルとKVキャッシュを共有します。
 - Anthropic Messages API互換のルートとリランキング用エンドポイント（どちらもサーバーのドキュメントの機能一覧に記載）
 - 継続的バッチ処理、複数ユーザー向けの並列デコード、スキーマ制約付きのJSON出力、関数呼び出し（ツール利用）（同じ機能一覧より）
-- 複数のモデルを提供し、メモリが不足すると最も長く使われていないモデルをアンロードできるルーターモード（ドキュメントによると`--models-max`の既定は4）
+- 複数のモデルを提供でき、モデル数の上限（`--models-max`、ドキュメントによると既定は4）に達すると最も長く使われていないモデルをアンロードするルーターモード。空きメモリに基づくアンロードには`--models-memory-margin`が必要で、既定では無効
 - バイナリが配信する内蔵チャットアプリLlama Chat。v1.2.0のリリースノートには、変更点としてMCPの内蔵拡張、ツールの権限モード、Hugging Faceへのサインインが挙げられています
+- **READMEのクイックスタートは冒頭でワンライナーのインストーラーを示しており、最初のコマンドは`llama cli -hf ggml-org/Qwen3.5-0.8B-GGUF`です。** Docker、ビルド済みリリースバイナリ、ソースからのCMakeビルドも、プロジェクトが案内する導入方法です。
 - install-llama-cpp-package-manager
 - どのパッケージマネージャーでllama.cppをインストールできますか？
 - ワンライナーのインストーラーのほかに、プロジェクトの[インストールガイド](https://github.com/ggml-org/llama.cpp/blob/master/docs/install.md)には5つの経路のビルド済みパッケージが記載されています。
@@ -416,7 +421,7 @@
 - `sudo port install llama.cpp`
 - `nix profile install nixpkgs#llama-cpp`
 - インストールガイドによると、HomebrewとWingetのパッケージはllama.cppの新しいリリースに合わせて自動更新され、conda-forgeのビルドはCUDAとVulkan（Windows、Linux）およびApple Metal（macOS）に対応しています。導入したバージョンは`--version`フラグで確認できます。
-- Ollamaは、ビルドシステムに触れずにローカルLLMを実行する最も広く使われている方法の一つであり、コミュニティやサードパーティの技術記事では、ほとんどのプラットフォームでllama.cppを基盤の推論エンジンとして利用していると一般的に説明されています。Ollama自身の[README](https://github.com/ollama/ollama#supported-backends)も、対応バックエンドとしてllama.cppを挙げています。プラットフォームごとにどこまで当てはまるかはコミュニティの報告によるもので、本記事では検証していません。
+- Ollamaは、ビルドシステムに触れずにローカルLLMを実行する一般的な方法の一つであり、コミュニティやサードパーティの技術記事では、ほとんどのプラットフォームでllama.cppを基盤の推論エンジンとして利用していると一般的に説明されています。Ollama自身の[README](https://github.com/ollama/ollama#supported-backends)も、対応バックエンドとしてllama.cppを挙げています。プラットフォームごとにどこまで当てはまるかはコミュニティの報告によるもので、本記事では検証していません。
 - Llamaは、llama.cppとHugging Faceのチームが提供する、macOSとWindows向けの無料デスクトップアプリです。[llama.app](https://llama.app)のサイトでは、llama.cppでオープンモデルを動かす小さなメニューバー（Mac）／システムトレイ（Windows）アプリとされ、チャット機能と、localhostのポート9931で動くOpenAI互換APIを備えています。
 - ターミナルを使わずにllama.cppを使いたい方向けです。サイトによると、アプリが量子化やコンテキストサイズなどをマシンに合わせて選び、llama.cppの各設定はテキストファイルで引き続き編集できます
 - サイトによると、モデルはHugging Faceのキャッシュに保存されるため、アプリとllama.cppで同じダウンロード済みファイルを共有できます
@@ -433,7 +438,7 @@
 - `-c`の値を大きくすると、モデルの重みに加えてKVキャッシュのメモリが必要になります。読み込みに失敗する、またはシステムがスワップし始めた場合は、コンテキストサイズを小さくするか、より小さい量子化を選ぶか、`-ngl`でGPUに送るレイヤーを減らしてください。
 - LinuxやmacOSでは`curl -LsSf https://llama.app/install.sh | sh`、Windows PowerShellでは`irm https://llama.app/install.ps1 | iex`を実行し、続けて`llama cli -hf ggml-org/Qwen3.5-0.8B-GGUF`で小さなモデルをHugging Faceから取得してターミナルで対話します。代わりに`llama serve -hf ggml-org/Qwen3.5-0.8B-GGUF`を実行するとOpenAI互換サーバーが起動します。これは2026-12-18に確認した
 - コミュニティやサードパーティの技術記事では、Ollamaはほとんどのプラットフォームでllama.cppを推論エンジンとして利用し、その上に独自のモデルレジストリ、CLI、Modelfileシステムを追加していると一般的に説明されています。Ollama自身のREADMEも、対応バックエンドとしてllama.cppを挙げています。
-- llama-serverにはブラウザベースの内蔵ウェブUIが含まれていますが、エンジン本体にグラフィカルなインストーラーはありません。チームは別にmacOSとWindows向けのデスクトップアプリLlamaも提供しています。Ollama互換やOpenAI API互換のフロントエンドを含む複数のサードパーティアプリが、代わりにllama-serverに接続できます。
+- llama-serverにはブラウザベースの内蔵ウェブUIが含まれていますが、エンジン本体にグラフィカルなインストーラーはありません。チームは別にmacOSとWindows向けのデスクトップアプリLlamaも提供しています。OpenAI API互換のフロントエンドを含む複数のサードパーティアプリが、代わりにllama-serverに接続できます。
 - Homebrew (brew install llama.cpp)やwingetでllama.cppをインストールするには？
 - macOSまたはLinuxでは`brew install llama.cpp`、Windowsでは`winget install llama.cpp`を実行します。プロジェクトのインストールガイドにはconda-forge、MacPorts、Nixも載っており、HomebrewとWingetのパッケージは新しいリリースに合わせて自動更新されると書かれています。
 - GitHubのリリースページにある最新の正式リリースはv1.2.0で、2026-12-16に公開されました。バージョン1.0.0（2026-11-13）でllama.cppとggmlのライブラリにセマンティックバージョニングが導入され、メジャーバージョンの更新はAPIまたはABIの互換性を損なう変更を示します。
@@ -514,11 +519,12 @@
 - 重要性矩阵：`--imatrix`选项让量化器使用重要性矩阵文件，指南称这可以减少精度损失。
 - 无需本地环境：指南还指向Hugging Face上的GGUF-my-repo space，无需安装任何东西即可生成量化文件。
 - 量化可能带来精度损失，指南称这种损失通常用困惑度（perplexity）或KL散度来衡量。本文没有测量任何格式的损失，请用自己的提示词对比两种量化的输出。
+- llama-server是llama.cpp自带的HTTP服务器二进制程序。单一二进制文件即可提供llama.cpp自身的原生API、OpenAI兼容API，以及内置的基于浏览器的聊天界面，全部基于同一加载模型和KV缓存运行。
 - 与Anthropic Messages API兼容的路由和重排序（reranking）端点，均列在服务器文档的功能列表中
 - 连续批处理、面向多用户的并行解码、按模式约束的JSON输出和函数调用（工具使用），出自同一功能列表
-- 路由模式：可提供多个模型，并在内存不足时卸载最久未使用的模型（据文档，`--models-max`默认为4）
+- 路由模式：可提供多个模型，达到模型数量上限时卸载最久未使用的模型（`--models-max`，据文档默认为4）；按空闲内存卸载需要`--models-memory-margin`，默认关闭
 - Llama Chat：由该二进制文件提供的内置聊天应用；v1.2.0的发布说明在其变更中列出了作为内置扩展的MCP、工具权限模式和Hugging Face登录
-- **README中记录的最简短安装方式是一行命令安装脚本，第一条命令是`llama cli -hf ggml-org/Qwen3.5-0.8B-GGUF`。** Docker、预编译发行版二进制文件以及从源码用CMake构建，是项目记录的其他方式。
+- **README的快速上手部分以一行命令安装脚本开头，第一条命令是`llama cli -hf ggml-org/Qwen3.5-0.8B-GGUF`。** Docker、预编译发行版二进制文件以及从源码用CMake构建，是项目记录的其他方式。
 - install-llama-cpp-package-manager
 - 除了一行命令的安装脚本外，项目的[安装指南](https://github.com/ggml-org/llama.cpp/blob/master/docs/install.md)还列出了五种渠道的预编译包。
 - `winget install llama.cpp`
@@ -526,7 +532,7 @@
 - `sudo port install llama.cpp`
 - `nix profile install nixpkgs#llama-cpp`
 - 根据安装指南，Homebrew和Winget的包会随llama.cpp新版本自动更新，conda-forge的构建覆盖CUDA和Vulkan（Windows、Linux）以及Apple Metal（macOS）。可用`--version`参数查看已安装的版本。
-- Ollama是无需接触构建系统即可运行本地LLM的最常用方式之一，社区和第三方技术文章普遍报告称，它在大多数平台上以llama.cpp作为底层推理引擎。Ollama自己的[README](https://github.com/ollama/ollama#supported-backends)也在支持的后端中列出了llama.cpp；各平台的具体适用范围来自社区报道，本文没有实测。
+- Ollama是无需接触构建系统即可运行本地LLM的常见方式之一，社区和第三方技术文章普遍报告称，它在大多数平台上以llama.cpp作为底层推理引擎。Ollama自己的[README](https://github.com/ollama/ollama#supported-backends)也在支持的后端中列出了llama.cpp；各平台的具体适用范围来自社区报道，本文没有实测。
 - Llama是由llama.cpp和Hugging Face背后团队推出的免费桌面应用，支持macOS和Windows。[llama.app](https://llama.app)网站将其描述为一款小型菜单栏（Mac）或系统托盘（Windows）应用，用llama.cpp运行开放模型，内置聊天功能，并在localhost的9931端口提供与OpenAI兼容的API。
 - 面向想用llama.cpp但不想用终端的读者：网站称，应用会按机器情况选择量化、上下文长度等设置，而llama.cpp的每项设置仍可在一个纯文本文件中修改
 - 据网站称，模型保存在Hugging Face缓存中，因此应用与llama.cpp可共用同一批已下载的文件
@@ -540,7 +546,7 @@
 - `-c`取值越大，除模型权重外还需要更多KV缓存内存。如果加载失败或系统开始使用交换空间，请减小上下文长度、选择更小的量化，或用`-ngl`减少送入GPU的层数。
 - Linux或macOS运行`curl -LsSf https://llama.app/install.sh | sh`，Windows PowerShell运行`irm https://llama.app/install.ps1 | iex`，然后运行`llama cli -hf ggml-org/Qwen3.5-0.8B-GGUF`，从Hugging Face下载小模型并在终端对话；改运行`llama serve -hf ggml-org/Qwen3.5-0.8B-GGUF`则启动兼容OpenAI的服务器。这些是2026-12-18查看的项目README中的命令；Docker、预编译二进制文
 - 社区和第三方技术文章普遍报告称，Ollama在大多数平台上以llama.cpp作为推理引擎，并在其上添加了自有的模型注册表、命令行界面和Modelfile系统。Ollama自己的README在支持的后端中列出了llama.cpp。
-- llama-server内置了基于浏览器的Web界面，但引擎本身没有图形安装程序。团队另外提供适用于macOS和Windows的独立Llama桌面应用。包括兼容Ollama和兼容OpenAI API的前端在内的多款第三方应用，可以改为连接llama-server。
+- llama-server内置了基于浏览器的Web界面，但引擎本身没有图形安装程序。团队另外提供适用于macOS和Windows的独立Llama桌面应用。包括兼容OpenAI API的前端在内的多款第三方应用，可以改为连接llama-server。
 - 如何用Homebrew (brew install llama.cpp)或winget安装llama.cpp？
 - 在macOS或Linux上运行`brew install llama.cpp`，在Windows上运行`winget install llama.cpp`。项目的安装指南还列出了conda-forge、MacPorts和Nix，并说明Homebrew和Winget的包会随新版本自动更新。
 - GitHub发布页上最新的正式版本是v1.2.0，发布于2026-12-16。1.0.0版（2026-11-13）为llama.cpp和ggml库引入了语义化版本，因此主版本号升级即表示API或ABI出现不兼容变更。
@@ -621,11 +627,12 @@
 - Matriz de importancia: la opción `--imatrix` permite al cuantizador usar un archivo de matriz de importancia que, según la guía, puede reducir la pérdida de precisión.
 - Sin instalación local: la guía también remite al space GGUF-my-repo de Hugging Face para crear cuantizaciones sin instalar nada.
 - La cuantización puede introducir pérdida de precisión, que según la guía suele medirse como perplejidad o divergencia de Kullback-Leibler. Este artículo no midió esa pérdida en ningún formato, así que compara las salidas de dos cuantizaciones con tus propios prompts.
+- llama-server es el binario de servidor HTTP que se incluye con llama.cpp. Un único binario expone la API nativa propia de llama.cpp, una API compatible con OpenAI, y una interfaz de chat integrada basada en navegador, todo respaldado por el mismo modelo cargado y la misma caché.
 - Una ruta compatible con la API Anthropic Messages y un endpoint de reranking, ambos en la lista de funciones de la documentación del servidor
 - Batching continuo, decodificación en paralelo para varios usuarios, salida JSON restringida por esquema y llamadas a funciones (tool use), según la misma lista de funciones
-- Un modo router que puede servir varios modelos y descargar los usados hace más tiempo cuando falta memoria (`--models-max` es 4 por defecto, según la documentación)
+- Un modo router que puede servir varios modelos y descarga el usado hace más tiempo cuando se alcanza el límite de modelos (`--models-max`, 4 por defecto según la documentación); la descarga según la memoria libre requiere `--models-memory-margin`, desactivado por defecto
 - Llama Chat, la app de chat integrada que sirve el binario; las notas de la versión v1.2.0 citan entre sus cambios MCP como extensión integrada, modos de permisos para herramientas y el inicio de sesión en Hugging Face
-- **La instalación documentada más corta es el comando de una línea del README, y el primer comando es `llama cli -hf ggml-org/Qwen3.5-0.8B-GGUF`.** Docker, los binarios precompilados y una compilación con CMake desde el código fuente son las otras vías que documenta el proyecto.
+- **El inicio rápido del README empieza con su instalador de una línea, y el primer comando es `llama cli -hf ggml-org/Qwen3.5-0.8B-GGUF`.** Docker, los binarios precompilados y una compilación con CMake desde el código fuente son las otras vías que documenta el proyecto.
 - install-llama-cpp-package-manager
 - ¿Qué gestores de paquetes instalan llama.cpp?
 - Además del instalador de una línea, la [guía de instalación](https://github.com/ggml-org/llama.cpp/blob/master/docs/install.md) del proyecto lista paquetes precompilados para cinco canales.
@@ -634,7 +641,7 @@
 - `sudo port install llama.cpp`
 - `nix profile install nixpkgs#llama-cpp`
 - Según la guía de instalación, los paquetes de Homebrew y Winget se actualizan automáticamente con cada nueva versión de llama.cpp, y las compilaciones de conda-forge cubren CUDA y Vulkan (Windows, Linux) y Apple Metal (macOS). Comprueba la versión instalada con la opción `--version`.
-- Ollama es una de las formas más usadas de ejecutar LLMs locales sin tocar un sistema de compilación, y numerosos artículos técnicos de la comunidad y de terceros afirman que usa llama.cpp como motor de inferencia subyacente en la mayoría de las plataformas. El propio [README](https://github.com/olla
+- Ollama es una forma habitual de ejecutar LLMs locales sin tocar un sistema de compilación, y numerosos artículos técnicos de la comunidad y de terceros afirman que usa llama.cpp como motor de inferencia subyacente en la mayoría de las plataformas. El propio [README](https://github.com/ollama/ollama#
 - ¿Qué es la app de escritorio Llama?
 - Llama es una app de escritorio gratuita para macOS y Windows del equipo detrás de llama.cpp y Hugging Face. El sitio [llama.app](https://llama.app) la describe como una pequeña app de barra de menús (Mac) o de bandeja del sistema (Windows) que ejecuta modelos abiertos con llama.cpp, con un chat inte
 - Pensada para quien quiere llama.cpp sin terminal: según el sitio, la app elige la cuantización, el tamaño de contexto y otros ajustes adecuados para el equipo, mientras que cada ajuste de llama.cpp sigue siendo editable en un archivo de texto
@@ -652,7 +659,7 @@
 - Un valor mayor de `-c` necesita más memoria de caché KV además de los pesos del modelo. Si la carga falla o el sistema empieza a usar swap, reduce el tamaño de contexto, elige una cuantización menor o baja con `-ngl` las capas enviadas a la GPU.
 - Ejecuta `curl -LsSf https://llama.app/install.sh | sh` en Linux o macOS, o `irm https://llama.app/install.ps1 | iex` en PowerShell de Windows, y luego `llama cli -hf ggml-org/Qwen3.5-0.8B-GGUF` para descargar un modelo pequeño de Hugging Face y chatear en la terminal; `llama serve -hf ggml-org/Qwen3
 - Numerosos artículos técnicos de la comunidad y de terceros afirman que Ollama usa llama.cpp como motor de inferencia en la mayoría de las plataformas, añadiendo por encima su propio registro de modelos, CLI y sistema Modelfile. El propio README de Ollama incluye llama.cpp entre los backends compatib
-- llama-server incluye una interfaz web integrada basada en navegador, pero el propio motor no tiene instalador gráfico. El equipo ofrece además, aparte, la app de escritorio Llama para macOS y Windows. Varias apps de terceros, incluidos frontends compatibles con Ollama y con la API de OpenAI, pueden 
+- llama-server incluye una interfaz web integrada basada en navegador, pero el propio motor no tiene instalador gráfico. El equipo ofrece además, aparte, la app de escritorio Llama para macOS y Windows. Varias apps de terceros, incluidos frontends compatibles con la API de OpenAI, pueden conectarse a 
 - ¿Cómo instalo llama.cpp con Homebrew (brew install llama.cpp) o winget?
 - Ejecuta `brew install llama.cpp` en macOS o Linux, o `winget install llama.cpp` en Windows. La guía de instalación del proyecto también lista conda-forge, MacPorts y Nix, e indica que los paquetes de Homebrew y Winget se actualizan automáticamente con cada nueva versión.
 - ¿Cuál es la última versión de llama.cpp?
@@ -746,11 +753,12 @@
 - Matriz de importância: a opção `--imatrix` permite que o quantizador use um arquivo de matriz de importância que, segundo o guia, pode reduzir a perda de precisão.
 - Sem instalação local: o guia também aponta para o space GGUF-my-repo no Hugging Face para criar quants sem instalar nada.
 - A quantização pode causar perda de precisão, que segundo o guia costuma ser medida como perplexidade ou divergência de Kullback-Leibler. Este artigo não mediu essa perda em nenhum formato, então compare as saídas de duas quantizações com os seus próprios prompts.
+- O llama-server é o binário de servidor HTTP que acompanha o llama.cpp. Um único binário expõe a API nativa própria do llama.cpp, uma API compatível com a OpenAI, e uma interface de chat embutida baseada em navegador, tudo apoiado no mesmo modelo carregado e no mesmo cache.
 - Uma rota compatível com a API Anthropic Messages e um endpoint de reranking, ambos na lista de recursos da documentação do servidor
 - Batching contínuo, decodificação paralela para vários usuários, saída JSON restrita por esquema e chamada de funções (tool use), segundo a mesma lista de recursos
-- Um modo roteador que pode servir vários modelos e descarregar os menos usados recentemente quando falta memória (`--models-max` é 4 por padrão, segundo a documentação)
+- Um modo roteador que pode servir vários modelos e descarrega o usado há mais tempo quando o limite de modelos é atingido (`--models-max`, 4 por padrão segundo a documentação); o descarregamento pela memória livre exige `--models-memory-margin`, desativado por padrão
 - O Llama Chat, o app de chat integrado servido pelo binário; as notas da versão v1.2.0 citam entre as mudanças o MCP como extensão integrada, modos de permissão de ferramentas e o login na Hugging Face
-- **A instalação documentada mais curta é o comando de uma linha do README, e o primeiro comando é `llama cli -hf ggml-org/Qwen3.5-0.8B-GGUF`.** Docker, binários pré-compilados e uma compilação com CMake a partir do código-fonte são os outros caminhos que o projeto documenta.
+- **O início rápido do README começa com o instalador de uma linha, e o primeiro comando é `llama cli -hf ggml-org/Qwen3.5-0.8B-GGUF`.** Docker, binários pré-compilados e uma compilação com CMake a partir do código-fonte são os outros caminhos que o projeto documenta.
 - install-llama-cpp-package-manager
 - Quais gerenciadores de pacotes instalam o llama.cpp?
 - Além do instalador de uma linha, o [guia de instalação](https://github.com/ggml-org/llama.cpp/blob/master/docs/install.md) do projeto lista pacotes pré-compilados para cinco canais.
@@ -759,7 +767,7 @@
 - `sudo port install llama.cpp`
 - `nix profile install nixpkgs#llama-cpp`
 - Segundo o guia de instalação, os pacotes do Homebrew e do Winget são atualizados automaticamente a cada nova versão do llama.cpp, e os builds do conda-forge cobrem CUDA e Vulkan (Windows, Linux) e Apple Metal (macOS). Confira a versão instalada com a opção `--version`.
-- O Ollama é uma das formas mais usadas de rodar LLMs locais sem mexer em um sistema de build, e diversos artigos técnicos de comunidade e de terceiros descrevem que ele usa o llama.cpp como mecanismo de inferência subjacente na maioria das plataformas. O próprio [README](https://github.com/ollama/oll
+- O Ollama é uma forma comum de rodar LLMs locais sem mexer em um sistema de build, e diversos artigos técnicos de comunidade e de terceiros descrevem que ele usa o llama.cpp como mecanismo de inferência subjacente na maioria das plataformas. O próprio [README](https://github.com/ollama/ollama#support
 - O que é o app de desktop Llama?
 - O Llama é um app de desktop gratuito para macOS e Windows, feito pela equipe por trás do llama.cpp e da Hugging Face. O site [llama.app](https://llama.app) o descreve como um pequeno app de barra de menus (Mac) ou de bandeja do sistema (Windows) que executa modelos abertos com o llama.cpp, com chat 
 - Voltado a quem quer o llama.cpp sem terminal: segundo o site, o app escolhe a quantização, o tamanho de contexto e outras configurações adequadas ao computador, enquanto cada configuração do llama.cpp continua editável em um arquivo de texto
@@ -777,7 +785,7 @@
 - Um valor maior de `-c` exige mais memória de cache KV além dos pesos do modelo. Se o carregamento falhar ou o sistema começar a usar swap, reduza o tamanho do contexto, escolha uma quantização menor ou diminua com `-ngl` as camadas enviadas à GPU.
 - Execute `curl -LsSf https://llama.app/install.sh | sh` no Linux ou macOS, ou `irm https://llama.app/install.ps1 | iex` no PowerShell do Windows, e depois `llama cli -hf ggml-org/Qwen3.5-0.8B-GGUF` para baixar um modelo pequeno do Hugging Face e conversar no terminal; `llama serve -hf ggml-org/Qwen3.
 - Diversos artigos técnicos de comunidade e de terceiros descrevem que o Ollama usa o llama.cpp como mecanismo de inferência na maioria das plataformas, adicionando por cima seu próprio registro de modelos, CLI e sistema Modelfile. O próprio README do Ollama lista o llama.cpp entre os backends suporta
-- O llama-server inclui uma interface web embutida baseada em navegador, mas o motor em si não tem instalador gráfico. A equipe oferece ainda, à parte, o app de desktop Llama para macOS e Windows. Vários apps de terceiros, incluindo front-ends compatíveis com Ollama e com a API da OpenAI, podem se con
+- O llama-server inclui uma interface web embutida baseada em navegador, mas o motor em si não tem instalador gráfico. A equipe oferece ainda, à parte, o app de desktop Llama para macOS e Windows. Vários apps de terceiros, incluindo front-ends compatíveis com a API da OpenAI, podem se conectar ao llam
 - Como instalar o llama.cpp com Homebrew (brew install llama.cpp) ou winget?
 - Execute `brew install llama.cpp` no macOS ou Linux, ou `winget install llama.cpp` no Windows. O guia de instalação do projeto também lista conda-forge, MacPorts e Nix e diz que os pacotes do Homebrew e do Winget são atualizados automaticamente a cada nova versão.
 - Qual é a versão mais recente do llama.cpp?
@@ -870,11 +878,12 @@
 - مصفوفة الأهمية: يتيح الخيار `--imatrix` للمضغِّط استخدام ملف مصفوفة أهمية، وهو ما يقول الدليل إنه قد يقلل فقدان الدقة.
 - دون إعداد محلي: يشير الدليل أيضًا إلى مساحة GGUF-my-repo على Hugging Face لإنشاء صيغ مضغوطة دون تثبيت أي شيء.
 - قد يسبب الضغط الكمي فقدانًا في الدقة، ويقول الدليل إنه يُقاس عادةً بالحيرة (perplexity) أو بتباعد كولباك-لايبلر. لم تقِس هذه المقالة هذا الفقدان لأي صيغة، فقارن مخرجات ضغطين كميين على مطالباتك أنت.
+- llama-server هو الملف التنفيذي لخادم HTTP المرفق مع llama.cpp. يوفّر ملف تنفيذي واحد الواجهة البرمجية الأصلية الخاصة بـllama.cpp، وواجهة برمجية متوافقة مع OpenAI، وواجهة دردشة مدمجة عبر المتصفح، وكل ذلك مبني على النموذج المحمّل نفسه والذاكرة المؤقتة نفسها.
 - مسار متوافق مع Anthropic Messages API ونقطة نهاية لإعادة الترتيب (reranking)، وكلاهما في قائمة ميزات وثائق الخادم
 - تجميع مستمر للطلبات (continuous batching) وفك ترميز متوازٍ لعدة مستخدمين وإخراج JSON مقيّد بمخطط واستدعاء الدوال (tool use)، وفق قائمة الميزات نفسها
-- وضع موجِّه (router) يخدم عدة نماذج ويفرغ الأقدم استخدامًا عند نقص الذاكرة (القيمة الافتراضية لـ `--models-max` هي 4 وفق الوثائق)
+- وضع موجِّه (router) يخدم عدة نماذج ويفرغ الأقدم استخدامًا عند بلوغ الحد الأقصى لعدد النماذج (`--models-max`، وقيمته الافتراضية 4 وفق الوثائق)؛ أما التفريغ بحسب الذاكرة المتاحة فيتطلب `--models-memory-margin` وهو معطّل افتراضيًا
 - Llama Chat، تطبيق الدردشة المدمج الذي يقدّمه الملف التنفيذي؛ وتذكر ملاحظات الإصدار v1.2.0 من تغييراته MCP بوصفه امتدادًا مدمجًا وأوضاع أذونات الأدوات وتسجيل الدخول إلى Hugging Face
-- **أقصر طريقة تثبيت موثّقة هي أمر README ذو السطر الواحد، وأول أمر هو `llama cli -hf ggml-org/Qwen3.5-0.8B-GGUF`.** أما Docker وملفات الإصدارات الجاهزة والبناء من المصدر بـ CMake فهي الطرق الأخرى التي يوثّقها المشروع.
+- **يبدأ قسم البدء السريع في README بأمر التثبيت ذي السطر الواحد، وأول أمر هو `llama cli -hf ggml-org/Qwen3.5-0.8B-GGUF`.** أما Docker وملفات الإصدارات الجاهزة والبناء من المصدر بـ CMake فهي الطرق الأخرى التي يوثّقها المشروع.
 - install-llama-cpp-package-manager
 - ما مديرو الحزم الذين يثبّتون llama.cpp؟
 - إلى جانب المثبّت بسطر واحد، يسرد [دليل التثبيت](https://github.com/ggml-org/llama.cpp/blob/master/docs/install.md) للمشروع حزمًا مبنية مسبقًا لخمس قنوات.
@@ -883,7 +892,7 @@
 - `sudo port install llama.cpp`
 - `nix profile install nixpkgs#llama-cpp`
 - وفق دليل التثبيت تُحدَّث حزمتا Homebrew وWinget تلقائيًا مع كل إصدار جديد من llama.cpp، وتغطي بنى conda-forge ‏CUDA وVulkan (Windows وLinux) وApple Metal (macOS). تحقق من الإصدار المثبّت بالخيار `--version`.
-- يُعد Ollama من أكثر الطرق شيوعًا لتشغيل النماذج اللغوية المحلية دون التعامل مع نظام بناء، وتصفه مقالات تقنية مجتمعية وطرف ثالث عادة بأنه يستخدم llama.cpp كمحرك استدلال أساسي على معظم المنصات. ويذكر ملف [README](https://github.com/ollama/ollama#supported-backends) الخاص بـ Ollama برنامج llama.cpp ضمن
+- يُعد Ollama طريقة شائعة لتشغيل النماذج اللغوية المحلية دون التعامل مع نظام بناء، وتصفه مقالات تقنية مجتمعية وطرف ثالث عادة بأنه يستخدم llama.cpp كمحرك استدلال أساسي على معظم المنصات. ويذكر ملف [README](https://github.com/ollama/ollama#supported-backends) الخاص بـ Ollama برنامج llama.cpp ضمن الخلفيات
 - Llama تطبيق مكتبي مجاني لنظامي macOS وWindows من الفريق الذي يقف وراء llama.cpp وHugging Face. يصفه موقع [llama.app](https://llama.app) بأنه تطبيق صغير في شريط القوائم (Mac) أو في منطقة الإشعارات (Windows) يشغّل نماذج مفتوحة عبر llama.cpp، مع دردشة مدمجة وواجهة API متوافقة مع OpenAI على localhost ال
 - موجّه لمن يريد llama.cpp دون طرفية: يقول الموقع إن التطبيق يختار التكميم وحجم السياق وغيرهما بما يناسب الجهاز، بينما يبقى كل إعداد في llama.cpp قابلًا للتعديل في ملف نصي
 - وفق الموقع تُخزَّن النماذج في ذاكرة Hugging Face المؤقتة، فيستطيع التطبيق وllama.cpp مشاركة الملفات المنزَّلة نفسها
@@ -900,7 +909,7 @@
 - تحتاج قيمة `-c` الأكبر إلى ذاكرة KV أكثر فوق أوزان النموذج. إذا فشل التحميل أو بدأ النظام باستخدام الذاكرة الافتراضية على القرص، فقلّل حجم السياق أو اختر ضغطًا كميًا أصغر أو خفّض عدد الطبقات المرسلة إلى GPU بـ `-ngl`.
 - شغّل `curl -LsSf https://llama.app/install.sh | sh` على Linux أو macOS، أو `irm https://llama.app/install.ps1 | iex` في PowerShell على Windows، ثم `llama cli -hf ggml-org/Qwen3.5-0.8B-GGUF` لتنزيل نموذج صغير من Hugging Face والمحادثة في الطرفية؛ أما `llama serve -hf ggml-org/Qwen3.5-0.8B-GGUF` فيبدأ
 - تصفه مقالات تقنية مجتمعية وطرف ثالث عادة بأن Ollama يستخدم llama.cpp كمحرك استدلال على معظم المنصات، مضيفًا فوقه سجل نماذج وواجهة سطر أوامر ونظام Modelfile خاصًا به. ويذكر README الخاص بـ Ollama برنامج llama.cpp ضمن الخلفيات المدعومة.
-- يتضمن llama-server واجهة ويب مدمجة عبر المتصفح، لكن المحرك نفسه بلا مثبّت رسومي. ويقدّم الفريق أيضًا تطبيق Llama المكتبي المنفصل لنظامي macOS وWindows. يمكن لعدة تطبيقات طرف ثالث، منها واجهات أمامية متوافقة مع Ollama ومتوافقة مع واجهة OpenAI البرمجية، الاتصال بـllama-server بدلاً من ذلك.
+- يتضمن llama-server واجهة ويب مدمجة عبر المتصفح، لكن المحرك نفسه بلا مثبّت رسومي. ويقدّم الفريق أيضًا تطبيق Llama المكتبي المنفصل لنظامي macOS وWindows. يمكن لعدة تطبيقات طرف ثالث، منها واجهات أمامية متوافقة مع واجهة OpenAI البرمجية، الاتصال بـllama-server بدلاً من ذلك.
 - كيف أثبّت llama.cpp عبر Homebrew (brew install llama.cpp) أو winget؟
 - شغّل `brew install llama.cpp` على macOS أو Linux، أو `winget install llama.cpp` على Windows. يسرد دليل التثبيت للمشروع أيضًا conda-forge وMacPorts وNix، ويذكر أن حزمتي Homebrew وWinget تُحدَّثان تلقائيًا مع كل إصدار جديد.
 - ما أحدث إصدار من llama.cpp؟
@@ -992,11 +1001,12 @@
 - 중요도 행렬: `--imatrix` 옵션으로 양자화기가 중요도 행렬 파일을 사용할 수 있으며, 가이드에 따르면 정확도 손실을 줄일 수 있습니다.
 - 로컬 설정 없이: 가이드는 아무것도 설치하지 않고 quant를 만들 수 있는 Hugging Face의 GGUF-my-repo space도 소개합니다.
 - 양자화는 정확도 손실을 가져올 수 있으며, 가이드에 따르면 이 손실은 보통 퍼플렉시티나 쿨백-라이블러 발산으로 측정합니다. 이 글은 어떤 형식에 대해서도 이 손실을 측정하지 않았으므로, 두 양자화의 출력을 직접 쓰는 프롬프트로 비교해 보십시오.
+- llama-server는 llama.cpp에 포함된 HTTP 서버 바이너리입니다. 단일 바이너리가 llama.cpp 고유의 네이티브 API, OpenAI 호환 API, 그리고 내장 브라우저 기반 채팅 UI를 모두 제공하며, 이 모든 것은 동일하게 로드된 모델과 KV 캐시를 기반으로 합니다.
 - Anthropic Messages API 호환 라우트와 리랭킹 엔드포인트(둘 다 서버 문서의 기능 목록에 있음)
 - 연속 배칭, 여러 사용자를 위한 병렬 디코딩, 스키마로 제한한 JSON 출력, 함수 호출(도구 사용)(같은 기능 목록 기준)
-- 여러 모델을 제공하고 메모리가 부족하면 가장 오래 쓰지 않은 모델을 내리는 라우터 모드(문서에 따르면 `--models-max` 기본값은 4)
+- 여러 모델을 제공할 수 있고, 모델 수 한도(`--models-max`, 문서에 따르면 기본값 4)에 도달하면 가장 오래 쓰지 않은 모델을 내리는 라우터 모드. 여유 메모리에 따른 내리기에는 `--models-memory-margin`이 필요하며 기본적으로 꺼져 있음
 - 바이너리가 제공하는 내장 채팅 앱 Llama Chat. v1.2.0 릴리스 노트는 변경 사항으로 내장 확장으로서의 MCP, 도구 권한 모드, Hugging Face 로그인을 꼽습니다
-- **README에 문서화된 가장 간단한 설치 방법은 한 줄 설치 명령이며, 첫 명령어는 `llama cli -hf ggml-org/Qwen3.5-0.8B-GGUF`입니다.** Docker, 빌드된 릴리스 바이너리, 소스에서 CMake로 빌드하는 방법도 프로젝트가 문서화한 다른 경로입니다.
+- **README의 빠른 시작은 한 줄 설치 명령으로 시작하며, 첫 명령어는 `llama cli -hf ggml-org/Qwen3.5-0.8B-GGUF`입니다.** Docker, 빌드된 릴리스 바이너리, 소스에서 CMake로 빌드하는 방법도 프로젝트가 문서화한 다른 경로입니다.
 - install-llama-cpp-package-manager
 - 어떤 패키지 관리자로 llama.cpp를 설치할 수 있습니까?
 - 한 줄 설치 스크립트 외에도 프로젝트의 [설치 가이드](https://github.com/ggml-org/llama.cpp/blob/master/docs/install.md)는 다섯 가지 경로의 사전 빌드 패키지를 안내합니다.
@@ -1005,7 +1015,7 @@
 - `sudo port install llama.cpp`
 - `nix profile install nixpkgs#llama-cpp`
 - 설치 가이드에 따르면 Homebrew와 Winget 패키지는 llama.cpp 새 릴리스에 맞춰 자동으로 갱신되며, conda-forge 빌드는 CUDA와 Vulkan(Windows, Linux) 및 Apple Metal(macOS)을 지원합니다. 설치된 버전은 `--version` 플래그로 확인할 수 있습니다.
-- Ollama는 빌드 시스템을 건드리지 않고 로컬 LLM을 실행하는 가장 널리 쓰이는 방법 중 하나이며, 커뮤니티와 제3자 기술 자료에서는 대부분의 플랫폼에서 llama.cpp를 기본 추론 엔진으로 사용한다고 흔히 설명됩니다. Ollama의 [README](https://github.com/ollama/ollama#supported-backends)도 지원 백엔드에 llama.cpp를 명시하고 있습니다. 플랫폼별 적용 범위는 커뮤니티의 보고에 따른 것이며 이 글에서 직접 확인하지는 않았습니다.
+- Ollama는 빌드 시스템을 건드리지 않고 로컬 LLM을 실행하는 흔한 방법이며, 커뮤니티와 제3자 기술 자료에서는 대부분의 플랫폼에서 llama.cpp를 기본 추론 엔진으로 사용한다고 흔히 설명됩니다. Ollama의 [README](https://github.com/ollama/ollama#supported-backends)도 지원 백엔드에 llama.cpp를 명시하고 있습니다. 플랫폼별 적용 범위는 커뮤니티의 보고에 따른 것이며 이 글에서 직접 확인하지는 않았습니다.
 - Llama는 llama.cpp와 Hugging Face 뒤에 있는 팀이 만든 macOS 및 Windows용 무료 데스크톱 앱입니다. [llama.app](https://llama.app) 사이트는 이를 llama.cpp로 오픈 모델을 실행하는 작은 메뉴 막대(Mac) 또는 시스템 트레이(Windows) 앱으로 소개하며, 채팅 기능과 localhost 포트 9931의 OpenAI 호환 API를 제공합니다.
 - 터미널 없이 llama.cpp를 쓰고 싶은 사용자를 위한 앱입니다. 사이트에 따르면 앱이 양자화와 컨텍스트 크기 등을 기기에 맞게 정하고, llama.cpp의 모든 설정은 텍스트 파일에서 계속 수정할 수 있습니다
 - 사이트에 따르면 모델은 Hugging Face 캐시에 저장되므로, 앱과 llama.cpp가 내려받은 같은 파일을 공유할 수 있습니다
@@ -1022,7 +1032,7 @@
 - `-c` 값이 클수록 모델 가중치에 더해 KV 캐시 메모리가 더 필요합니다. 로드에 실패하거나 시스템이 스왑을 쓰기 시작하면 컨텍스트 크기를 줄이거나, 더 작은 양자화를 고르거나, `-ngl`로 GPU에 보내는 레이어 수를 줄이십시오.
 - Linux나 macOS에서는 `curl -LsSf https://llama.app/install.sh | sh`, Windows PowerShell에서는 `irm https://llama.app/install.ps1 | iex`를 실행한 뒤 `llama cli -hf ggml-org/Qwen3.5-0.8B-GGUF`로 작은 모델을 Hugging Face에서 내려받아 터미널에서 대화합니다. 대신 `llama serve -hf ggml-org/Qwen3.5-0.8B-GGUF`를 실행하면 OpenAI 호환 서버가 시작됩니다. 2026-1
 - 커뮤니티와 제3자 기술 자료에서는 Ollama가 대부분의 플랫폼에서 llama.cpp를 추론 엔진으로 사용하며 그 위에 자체 모델 레지스트리, CLI, Modelfile 시스템을 추가한다고 흔히 설명합니다. Ollama의 README도 지원 백엔드에 llama.cpp를 명시합니다.
-- llama-server에는 브라우저 기반 내장 웹 UI가 포함되어 있지만, 엔진 자체에는 그래픽 설치 프로그램이 없습니다. 팀은 macOS와 Windows용 별도의 Llama 데스크톱 앱도 제공합니다. Ollama 호환 및 OpenAI API 호환 프런트엔드를 포함한 여러 서드파티 앱이 대신 llama-server에 연결할 수 있습니다.
+- llama-server에는 브라우저 기반 내장 웹 UI가 포함되어 있지만, 엔진 자체에는 그래픽 설치 프로그램이 없습니다. 팀은 macOS와 Windows용 별도의 Llama 데스크톱 앱도 제공합니다. OpenAI API 호환 프런트엔드를 포함한 여러 서드파티 앱이 대신 llama-server에 연결할 수 있습니다.
 - Homebrew (brew install llama.cpp)나 winget으로 llama.cpp를 어떻게 설치합니까?
 - macOS나 Linux에서는 `brew install llama.cpp`, Windows에서는 `winget install llama.cpp`를 실행합니다. 프로젝트의 설치 가이드는 conda-forge, MacPorts, Nix도 안내하며, Homebrew와 Winget 패키지는 새 릴리스에 맞춰 자동으로 갱신된다고 설명합니다.
 - llama.cpp의 최신 릴리스는 무엇입니까?
