@@ -9,6 +9,8 @@
 // LOCALITY = hybrid: HGA is the agent layer inside Home Assistant; models come from providers you configure — Edge (Ollama, OpenAI-compatible
 // servers such as vLLM/llama.cpp/LiteLLM) or Cloud (OpenAI, Gemini, Anthropic). README: "including fully local, so no data has to leave your home".
 // Optional external pieces: face-service (face recognition), Speaches (local STT/TTS). Not tested hands-on.
+// Re-checked 2026-12-18: latest stable v3.46.2 published 2026-12-10 (pre-release v3.47.0-beta.5 of 2026-12-13 not used); last commit on main
+// 2026-12-18T04:44Z; MIT, not archived.
 // Install effort: HACS click-install, but the Quick Start needs the PostgreSQL+pgvector HA app (Home Assistant OS or Supervised only), a restart,
 // a model provider and a Setup run => several services, rated terminal-setup like Home Assistant Assist.
 
@@ -26,7 +28,7 @@ export const app: ToolRecord = {
   license: 'MIT',
   price: 'free', // software is free; cloud providers bill you directly
   hardware: { ramGb: null, vramGb: null, cpuOnly: null, variesByModel: true }, // docs recommend Ollama models (gpt-oss, qwen3:8b, qwen3-vl:8b) but give no minimum RAM/VRAM
-  stars: 371, // github.com/goruck/home-generative-agent, GitHub API 2026-11-01
+  stars: 391, // github.com/goruck/home-generative-agent, GitHub API 2026-11-01
   addedDate: '2026-11-01',
   status: 'listed',
   uses: ['agent', 'chat'],
@@ -51,12 +53,12 @@ export const app: ToolRecord = {
   mcpSupport: true, // README: extra tools can be added "through an MCP server or an integration that registers a Home Assistant LLM API"
   reviewSlug: 'home-generative-agent-review',
   pqReview: {
-    date: '2026-11-01',
-    version: '3.44.10',
-    versionSourceUrl: 'https://github.com/goruck/home-generative-agent/releases/tag/v3.44.10',
+    date: '2026-12-18',
+    version: '3.46.2',
+    versionSourceUrl: 'https://github.com/goruck/home-generative-agent/releases/tag/v3.46.2',
   },
   verdict: 'Best for existing Home Assistant users who want an LLM agent that can control entities, write automations and watch cameras, and who accept a multi-step setup (database app, model provider) and that camera and prompt data go wherever the chosen model provider runs.',
-  lastVerifiedDate: '2026-11-01',
-  lastUpstreamUpdate: '2026-11-01', // GitHub API: default-branch push 2026-11-01T19:08Z (latest stable release v3.44.10 on 2026-10-23), read 2026-11-01
+  lastVerifiedDate: '2026-12-18',
+  lastUpstreamUpdate: '2026-12-18', // GitHub API: last default-branch commit 2026-12-18T04:44Z (latest stable release v3.46.2 on 2026-12-10), read 2026-12-18
   lastUpstreamUpdateSource: 'https://github.com/goruck/home-generative-agent',
 }
