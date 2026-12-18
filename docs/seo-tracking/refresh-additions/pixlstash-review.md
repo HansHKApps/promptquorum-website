@@ -1,5 +1,5 @@
 
-## 2026-12-18 (vs HEAD)
+## 2026-12-18 (vs b6d63deff)
 - @/lib/power-local-llm/app-facts
 - **PixlStash is a free, GPL-licensed image library manager for Windows, macOS and Linux that tags, captions and searches pictures with local AI models.** Version 2.1.0 adds a generation studio that uses ComfyUI. This review rests on the website and repository, not on hands-on testing.
 - Semantic and face search, text search inside pictures, a duplicate queue, LoRA training and, new in 2.1, a Studio that generates people, outfits, places and props through ComfyUI.
@@ -13,13 +13,13 @@
 - GPL-3.0 backend, MIT frontend (per site)
 - Yes, read with Florence-2 (per site)
 - REST API, plus an MCP server for AI agents
-- **PixlStash is an image library manager that can also drive image generation through ComfyUI; it is not a chat app.** The repository README calls it an image library for photographers and creators that searches, tags, scores and organises large picture collections.
+- **PixlStash is an image library manager that can also drive image generation through ComfyUI; it is not a chat app.** The repository README describes it as a library for photographers and creators, with search, tagging and scoring for big sets of pictures.
 - It can read folders you already have and build projects, people and sets from their names without copying, moving or renaming anything. You can run it as a desktop app or as a headless server with a browser interface.
 - This review draws on the website, its install, feature, AI, privacy and release-note pages, and the GitHub repository. It involved no hands-on testing, so speed, tagging accuracy and stability are not rated here.
 - The app detects your hardware and downloads a matching NVIDIA, experimental AMD or CPU backend once; the install page puts it at a few hundred MB to a few GB. NVIDIA cards need driver 580 or newer.
 - Version 2.1 updates the library database when you open it. The release notes say Settings › Libraries can return a library to 2.0.4, removing whatever the new features made. Copy the library folder while PixlStash is stopped before you upgrade.
 - **The core idea is to review, search and reuse a large library quickly.** Everything below comes from the features page, the README and the release notes.
-- **Tagging and captions.** Four taggers (PixlStash Tagger, WD14, Florence-2, JoyCaption) are chosen per request, a label review queue ranks the tags the models most likely got wrong, and detected objects can be exported as COCO or Ideogram JSON.
+- **Tagging and captions.** Four taggers (PixlStash Tagger, WD14, Florence-2, JoyCaption) are chosen per request, a label review queue puts the doubtful tags first, and detected objects can be exported as COCO or Ideogram JSON.
 - **Text in pictures.** Documents, receipts and screenshots are read in the background, and searches match their text.
 - **Workflows and recipes.** ComfyUI workflows become a library of cards, each picture keeps its prompt, models, settings and seed, and a paint tool in the Edit tab redraws only the area you mark.
 - **LoRA training.** Train a LoRA from a person or a picture set with your own AI-toolkit install and GPU.
@@ -28,7 +28,7 @@
 - Tagger choices are the PixlStash Tagger, described as a wd-convnext-tagger-v3 finetune, plus WD14, Florence-2 and JoyCaption. Moondream2 installs as a plugin through pixlstash-cli.
 - The desktop app includes a CPU runtime. The AI page says its models work offline on first launch, while the README says model weights are downloaded on first start, so plan for internet access then. LoRA training needs a GPU. NVIDIA CUDA acceleration is an optional download, Apple Silicon Macs use t
 - Studio pictures and workflows need a ComfyUI, on the same machine or another one. The built-in MiniMax H3 Image text-to-image workflow loads local model files. Workflows you add yourself can use whatever nodes ComfyUI offers, including paid cloud nodes, which fall outside the local-only description.
-- **The privacy policy says your library never reaches the developer.** It states there is no account, no cloud sync and no central server, and that the update check and an anonymous install ID are both off until you enable them. The [copy on the website](https://pixlstash.dev/privacy.html) is dated 3
+- **The privacy policy says your library never reaches the developer.** It states there is no account, no cloud sync and no central server, and that the update check and an anonymous install ID are both off until you enable them. If you turn them on, they send version and install details or a random I
 - Face grouping creates face embeddings of the people in your pictures. They stay on your machine per the developer, but whether that is permitted for pictures of other people is your responsibility. The README says the default buffalo_l recognition weights are licensed for non-commercial research onl
 - Young project, ${st.en('pixlstash')} GitHub stars; face-model licences differ from the code licence.
 - Immich and PhotoPrism, also in the directory, are self-hosted photo libraries that overlap with PixlStash. The other rows cover part of the same job: vision models that caption pictures, a bookmarking app and the generator PixlStash connects to.
@@ -38,6 +38,7 @@
 - [PhotoPrism](/power-local-llm/photoprism-review)
 - Free Community, paid tiers, AGPL-3.0
 - Web library for personal photo collections
+- Free; code Apache 2.0, model weights vary
 - **People building LoRA datasets.** Scoring, review queues, caption export and training sit in one app.
 - **Intel Mac owners who want the desktop app.** It is Apple Silicon only; pip or Docker run the server instead.
 - **Teams that need several user accounts.** The README describes an owner account plus read-only share links.
@@ -88,7 +89,7 @@
 - Zur Wahl stehen der PixlStash Tagger, beschrieben als Finetune von wd-convnext-tagger-v3, sowie WD14, Florence-2 und JoyCaption. Moondream2 wird als Plugin über pixlstash-cli installiert.
 - Die Desktop-App bringt eine CPU-Laufzeit mit. Laut KI-Seite arbeiten ihre Modelle ab dem ersten Start offline, laut README werden die Modellgewichte beim ersten Start geladen; planen Sie dafür einen Internetzugang ein. Das LoRA-Training braucht eine GPU. NVIDIA-CUDA-Beschleunigung ist ein optionaler
 - Studio-Bilder und Workflows benötigen ein ComfyUI, auf demselben oder einem anderen Rechner. Der mitgelieferte Text-zu-Bild-Workflow MiniMax H3 Image lädt lokale Modelldateien. Selbst hinzugefügte Workflows können alle Knoten von ComfyUI nutzen, auch kostenpflichtige Cloud-Knoten; diese fallen nicht
-- **Laut Datenschutzerklärung erreicht Ihre Bibliothek den Entwickler nie.** Es gibt demnach weder Konto noch Cloud-Synchronisation noch zentralen Server, und Update-Prüfung sowie anonyme Installations-ID sind bis zur Aktivierung ausgeschaltet. Die [Fassung auf der Website](https://pixlstash.dev/priva
+- **Laut Datenschutzerklärung erreicht Ihre Bibliothek den Entwickler nie.** Es gibt demnach weder Konto noch Cloud-Synchronisation noch zentralen Server, und Update-Prüfung sowie anonyme Installations-ID sind bis zur Aktivierung ausgeschaltet. Sind sie aktiviert, senden sie Versions- und Installation
 - Die Gesichtsgruppierung erzeugt Gesichts-Embeddings der Personen in Ihren Bildern. Sie bleiben laut Entwickler auf Ihrem Rechner; ob das bei Bildern anderer Personen zulässig ist, liegt in Ihrer Verantwortung. Laut README sind die Standard-Erkennungsgewichte buffalo_l nur für nichtkommerzielle Forsc
 - Junges Projekt mit ${st.de('pixlstash')} GitHub-Sternen; Lizenzen der Gesichtsmodelle weichen von der Codelizenz ab.
 - Immich und PhotoPrism, ebenfalls im Verzeichnis, sind selbst gehostete Fotobibliotheken, die sich mit PixlStash überschneiden. Die übrigen Zeilen decken einen Teil derselben Aufgabe ab: Vision-Modelle zum Beschriften, eine Lesezeichen-App und der Generator, an den PixlStash angebunden ist.
@@ -99,6 +100,7 @@
 - [PhotoPrism](/de/power-local-llm/photoprism-review)
 - Community kostenlos, Bezahlstufen, AGPL-3.0
 - Web-Bibliothek für private Fotosammlungen
+- Kostenlos; Code Apache 2.0, Modellgewichte je nach Basis
 - **Wer LoRA-Datensätze aufbaut.** Bewertung, Prüfwarteschlangen, Export von Beschriftungen und Training stecken in einer App.
 - **Besitzer von Intel-Macs, die die Desktop-App wollen.** Sie gibt es nur für Apple Silicon; pip oder Docker betreiben stattdessen den Server.
 - **Teams, die mehrere Benutzerkonten brauchen.** Die README beschreibt ein Eigentümerkonto und schreibgeschützte Freigabelinks.
@@ -165,6 +167,7 @@
 - Serveur (Docker), navigateur
 - Community gratuite, offres payantes, AGPL-3.0
 - Photothèque web pour collections personnelles
+- Gratuit ; code Apache 2.0, poids selon le modèle
 - **Ceux qui constituent des jeux de données LoRA.** Notation, files de révision, export des légendes et entraînement réunis dans une seule application.
 - **Les propriétaires de Mac Intel qui veulent l’application de bureau.** Elle n’existe que pour Apple Silicon ; pip ou Docker font tourner le serveur.
 - **Les équipes qui ont besoin de plusieurs comptes.** Le README décrit un compte propriétaire et des liens de partage en lecture seule.
@@ -215,7 +218,7 @@
 - タガーはwd-convnext-tagger-v3のファインチューンと説明されているPixlStash Taggerのほか、WD14、Florence-2、JoyCaptionから選べます。Moondream2はpixlstash-cliでプラグインとして追加できます。
 - デスクトップアプリにはCPUランタイムが含まれます。AIページはモデルが初回起動からオフラインで動くとしていますが、READMEは重みを初回起動時にダウンロードすると述べているため、そのときはインターネット接続を用意してください。LoRA学習にはGPUが必要です。NVIDIA CUDA高速化は任意のダウンロード、Apple Silicon Macは自身のGPUを使用し、AMD ROCm対応は実験的です。RAMやVRAMの要件は公開されていません。
 - Studioの画像生成とワークフローには、同じマシンまたは別のマシンのComfyUIが必要です。同梱のMiniMax H3 Image（テキストから画像）ワークフローはローカルのモデルファイルを読み込みます。自分で追加するワークフローは有料のクラウドノードを含むComfyUIのあらゆるノードを使えるため、その場合は「ローカルのみ」の説明の対象外です。
-- **プライバシーポリシーによると、ライブラリが開発者に届くことはありません。**アカウント、クラウド同期、中央サーバーはなく、更新確認と匿名のインストールIDは有効にするまでオフとされています。[公式サイト版](https://pixlstash.dev/privacy.html)は2026年8月3日付です。より新しい[リポジトリ版](https://github.com/pikselkroken/pixlstash/blob/main/PRIVACY.md)（2026年10月28日付）には、選択したモデルファイルのSHA-256フィンガープリントを送る任意のCivitai照会も記載されていま
+- **プライバシーポリシーによると、ライブラリが開発者に届くことはありません。**アカウント、クラウド同期、中央サーバーはなく、更新確認と匿名のインストールIDは有効にするまでオフとされています。有効にすると送られるのはバージョンやインストールの情報、またはランダムなIDで、ライブラリの内容は送られません。初期状態では何も共有されず、共有は取り消せます。[公式サイト版](https://pixlstash.dev/privacy.html)は2026年8月3日付です。より新しい[リポジトリ版](https://github.com/pikselkroken/pixlstash/blob/main
 - 顔のグループ化は、画像に写る人物の顔の埋め込みを作成します。開発者によればそれはお使いのマシンに残りますが、他人の画像で行ってよいかは利用者の責任です。READMEによると、標準の認識モデルbuffalo_lの重みは非商用の研究に限ってライセンスされており、商用にはApache 2.0のAuraFaceパックが用意されています。AuraFaceも同じ顔検出器SCRFD-10Gを使うため、その部分のInsightFaceの利用条件も確認してください。公式サイトはフロントエンドをMIT、バックエンドをGPLv3と記載し、GitHubはGPL-3.0と表示します。本レビューでは通信内容を調べていませ
 - 若いプロジェクト（GitHubスター${st.ja('pixlstash')}）。顔モデルのライセンスはコードのライセンスと異なる。
 - 同じくディレクトリに掲載されているImmichとPhotoPrismは、PixlStashと重なる部分があるセルフホスト型の写真ライブラリです。その他の行は同じ作業の一部を担うもので、キャプションを付けるビジョンモデル、ブックマークアプリ、PixlStashが接続する生成ツールです。
@@ -224,6 +227,7 @@
 - PixlStashにはないスマホのバックアップアプリ
 - [PhotoPrism](/ja/power-local-llm/photoprism-review)
 - Community版は無料、有料プランあり、AGPL-3.0
+- 無料。コードはApache 2.0、重みはモデルごとに異なる
 - **LoRA用データセットを作る人。**スコア付け、確認キュー、キャプション書き出し、学習が1つのアプリにまとまっています。
 - **デスクトップアプリを使いたいIntel Macの所有者。**アプリはApple Siliconのみで、代わりにpipかDockerでサーバーを動かします。
 - **複数のユーザーアカウントが必要なチーム。**READMEが説明するのは所有者アカウントと読み取り専用の共有リンクです。
@@ -269,7 +273,7 @@
 - 可选打标器包括PixlStash Tagger（据称是wd-convnext-tagger-v3的微调版本）、WD14、Florence-2和JoyCaption。Moondream2可通过pixlstash-cli以插件形式安装。
 - 桌面应用自带CPU运行时。AI页面称其模型首次启动即可离线运行，而README称模型权重在首次启动时下载，因此届时请准备网络连接。LoRA训练需要GPU。NVIDIA CUDA加速为可选下载，Apple Silicon Mac使用自身GPU，AMD ROCm支持为实验性质，官网未公布内存或显存要求。
 - Studio出图和工作流需要本机或另一台机器上的ComfyUI。内置的MiniMax H3 Image文生图工作流加载本地模型文件。你自行添加的工作流可以使用ComfyUI的任何节点，包括收费的云端节点，这些不在“仅本地”说明范围内。
-- **据隐私政策，你的图像库永远不会到达开发者手中。**政策称没有账号、云同步和中央服务器，更新检查和匿名安装ID在你启用前均为关闭。[官网版本](https://pixlstash.dev/privacy.html)日期为2026年8月3日；更新的[仓库版本](https://github.com/pikselkroken/pixlstash/blob/main/PRIVACY.md)（2026年10月28日）还说明了一项可选的Civitai查询，会发送你所选模型文件的SHA-256指纹。
+- **据隐私政策，你的图像库永远不会到达开发者手中。**政策称没有账号、云同步和中央服务器，更新检查和匿名安装ID在你启用前均为关闭。启用后发送的只是版本和安装信息或随机ID，绝不包含图像库内容。默认不分享任何内容，分享链接可以撤销。[官网版本](https://pixlstash.dev/privacy.html)日期为2026年8月3日；更新的[仓库版本](https://github.com/pikselkroken/pixlstash/blob/main/PRIVACY.md)（2026年10月28日）还说明了一项可选的Civitai查询，会发送你所选模型文件的SHA-256指纹。
 - 人脸分组会为图片中的人物生成人脸嵌入。开发者称它们保留在你的机器上，但对他人照片这样做是否合法由你负责。README称默认的buffalo_l识别权重仅授权用于非商业研究，商业用途可改用Apache 2.0许可的AuraFace模型包。AuraFace仍使用同一个SCRFD-10G人脸检测器，因此也请核实InsightFace对它的使用条款。官网称前端为MIT、后端为GPLv3；GitHub显示GPL-3.0。本评测未检查网络流量。
 - 项目较新，GitHub星标${st.zh('pixlstash')}；人脸模型许可与代码许可不同。
 - 同在目录中的Immich和PhotoPrism是与PixlStash有重叠的自托管照片库。其他几行只覆盖同一工作的一部分：生成描述的视觉模型、书签应用，以及PixlStash所连接的生成器。
@@ -322,7 +326,7 @@
 - Se puede elegir entre PixlStash Tagger, descrito como un ajuste fino de wd-convnext-tagger-v3, WD14, Florence-2 y JoyCaption. Moondream2 se instala como complemento con pixlstash-cli.
 - La app de escritorio incluye un entorno de CPU. La página de IA dice que sus modelos funcionan sin conexión desde el primer inicio, pero el README indica que los pesos se descargan en ese primer arranque, así que ten Internet disponible. El entrenamiento de LoRA requiere GPU. La aceleración NVIDIA C
 - Las imágenes del Studio y los flujos necesitan un ComfyUI, en el mismo equipo o en otro. El flujo de texto a imagen MiniMax H3 Image incluido carga archivos de modelo locales. Los flujos que añadas pueden usar cualquier nodo de ComfyUI, incluidos nodos de nube de pago, que quedan fuera de la descrip
-- **Según la política de privacidad, tu biblioteca nunca llega al desarrollador.** Indica que no hay cuenta, sincronización en la nube ni servidor central, y que la comprobación de actualizaciones y el identificador de instalación anónimo están desactivados hasta que los actives. La [copia de la web](
+- **Según la política de privacidad, tu biblioteca nunca llega al desarrollador.** Indica que no hay cuenta, sincronización en la nube ni servidor central, y que la comprobación de actualizaciones y el identificador de instalación anónimo están desactivados hasta que los actives. Si los activas, envía
 - La agrupación de caras crea representaciones faciales de las personas de tus fotos. Según el desarrollador permanecen en tu equipo, pero es responsabilidad tuya que sea lícito hacerlo con fotos de otras personas. El README indica que los pesos de reconocimiento buffalo_l predeterminados solo están l
 - Proyecto joven, ${st.es('pixlstash')} estrellas en GitHub; la licencia de los modelos faciales difiere de la del código.
 - Immich y PhotoPrism, también en el directorio, son bibliotecas de fotos autoalojadas que se solapan con PixlStash. Las demás filas cubren parte de la misma tarea: modelos de visión que describen imágenes, una app de marcadores y el generador al que se conecta PixlStash.
@@ -333,6 +337,7 @@
 - Servidor (Docker), navegador
 - Community gratis, planes de pago, AGPL-3.0
 - Biblioteca web para colecciones personales
+- Gratis; código Apache 2.0, pesos según el modelo
 - **Quienes preparan conjuntos de datos para LoRA.** Puntuación, colas de revisión, exportación de descripciones y entrenamiento en una sola app.
 - **Usuarios de Mac con Intel que quieran la app de escritorio.** Solo existe para Apple Silicon; pip o Docker ejecutan el servidor.
 - **Equipos que necesiten varias cuentas de usuario.** El README describe una cuenta de propietario y enlaces compartidos de solo lectura.
@@ -383,7 +388,7 @@
 - As opções são o PixlStash Tagger, descrito como um fine-tuning do wd-convnext-tagger-v3, além de WD14, Florence-2 e JoyCaption. O Moondream2 é instalado como plugin pelo pixlstash-cli.
 - O app de desktop inclui um ambiente de CPU. A página de IA diz que os modelos funcionam offline desde a primeira execução, mas o README informa que os pesos são baixados nesse primeiro início, então tenha acesso à internet. O treino de LoRA precisa de GPU. A aceleração NVIDIA CUDA é um download opci
 - As imagens do Studio e os fluxos precisam de um ComfyUI, na mesma máquina ou em outra. O fluxo de texto para imagem MiniMax H3 Image incluído carrega arquivos de modelo locais. Fluxos que você adicionar podem usar qualquer nó do ComfyUI, inclusive nós pagos na nuvem, que ficam fora da descrição “som
-- **Segundo a política de privacidade, sua biblioteca nunca chega ao desenvolvedor.** Ela afirma que não há conta, sincronização na nuvem nem servidor central, e que a verificação de atualizações e o ID anônimo de instalação ficam desligados até você ativá-los. A [versão do site](https://pixlstash.dev
+- **Segundo a política de privacidade, sua biblioteca nunca chega ao desenvolvedor.** Ela afirma que não há conta, sincronização na nuvem nem servidor central, e que a verificação de atualizações e o ID anônimo de instalação ficam desligados até você ativá-los. Se ativados, enviam dados de versão e in
 - O agrupamento de rostos cria representações faciais das pessoas nas suas fotos. Segundo o desenvolvedor, elas ficam na sua máquina, mas cabe a você avaliar se isso é permitido com fotos de outras pessoas. O README informa que os pesos de reconhecimento buffalo_l padrão são licenciados apenas para pe
 - Projeto jovem, ${st.pt('pixlstash')} estrelas no GitHub; a licença dos modelos de rosto difere da licença do código.
 - Immich e PhotoPrism, também no diretório, são bibliotecas de fotos auto-hospedadas que se sobrepõem ao PixlStash. As demais linhas cobrem parte da mesma tarefa: modelos de visão que legendam imagens, um app de favoritos e o gerador ao qual o PixlStash se conecta.
@@ -394,6 +399,7 @@
 - Servidor (Docker), navegador
 - Community grátis, planos pagos, AGPL-3.0
 - Biblioteca web para coleções pessoais
+- Grátis; código Apache 2.0, pesos variam por modelo
 - **Quem monta conjuntos de dados para LoRA.** Pontuação, filas de revisão, exportação de legendas e treino em um só app.
 - **Donos de Mac Intel que querem o app de desktop.** Ele é só para Apple Silicon; pip ou Docker rodam o servidor.
 - **Equipes que precisam de várias contas de usuário.** O README descreve uma conta de proprietário e links de compartilhamento somente leitura.
@@ -446,7 +452,7 @@
 - الخيارات هي PixlStash Tagger، الموصوف بأنه ضبط دقيق لنموذج wd-convnext-tagger-v3، إضافةً إلى WD14 وFlorence-2 وJoyCaption. ويُثبَّت Moondream2 كإضافة عبر pixlstash-cli.
 - يتضمن تطبيق سطح المكتب بيئة تشغيل للمعالج. تقول صفحة الذكاء الاصطناعي إن نماذجه تعمل دون اتصال من أول تشغيل، بينما يذكر ملف README أن أوزان النماذج تُنزَّل عند التشغيل الأول، فوفّر اتصالًا بالإنترنت حينها. ويحتاج تدريب LoRA إلى بطاقة رسوميات. تسريع NVIDIA CUDA تنزيل اختياري، وتستخدم أجهزة Apple Sili
 - تحتاج صور Studio ومسارات العمل إلى ComfyUI على الجهاز نفسه أو على جهاز آخر. ويحمّل مسار تحويل النص إلى صورة المرفق MiniMax H3 Image ملفات نماذج محلية. أما المسارات التي تضيفها فيمكنها استخدام أي عقدة في ComfyUI، بما فيها العقد السحابية المدفوعة، وهي خارج وصف «محلي فقط».
-- **بحسب سياسة الخصوصية لا تصل مكتبتك إلى المطوّر أبدًا.** إذ تذكر أنه لا حساب ولا مزامنة سحابية ولا خادم مركزي، وأن التحقق من التحديثات ومعرّف التثبيت المجهول معطّلان إلى أن تفعّلهما. تحمل [نسخة الموقع](https://pixlstash.dev/privacy.html) تاريخ 3 أغسطس 2026، أما [النسخة الأحدث في المستودع](https://gi
+- **بحسب سياسة الخصوصية لا تصل مكتبتك إلى المطوّر أبدًا.** إذ تذكر أنه لا حساب ولا مزامنة سحابية ولا خادم مركزي، وأن التحقق من التحديثات ومعرّف التثبيت المجهول معطّلان إلى أن تفعّلهما. وإذا فعّلتهما أرسلا بيانات الإصدار والتثبيت أو معرّفًا عشوائيًا، لا محتوى المكتبة أبدًا. ولا يُشارك شيء افتراضيًا، وي
 - ينشئ تجميع الوجوه تمثيلات رقمية لوجوه الأشخاص في صورك. ويقول المطوّر إنها تبقى على جهازك، لكن مشروعية ذلك مع صور الآخرين مسؤوليتك. يذكر ملف README أن أوزان التعرف الافتراضية buffalo_l مرخّصة للبحث غير التجاري فقط، ويوفر حزمة AuraFace بترخيص Apache 2.0 للاستخدام التجاري. وتستخدم AuraFace كاشف الوجوه 
 - مشروع حديث بعدد ${st.ar('pixlstash')} من نجوم GitHub؛ وترخيص نماذج الوجوه يختلف عن ترخيص الشيفرة.
 - Immich وPhotoPrism، الواردان أيضًا في الدليل، مكتبتا صور مستضافتان ذاتيًا تتقاطعان مع PixlStash. أما بقية الصفوف فتغطي جزءًا من المهمة نفسها: نماذج رؤية تصف الصور، وتطبيق للإشارات المرجعية، والمولّد الذي يتصل به PixlStash.
@@ -456,6 +462,7 @@
 - [PhotoPrism](/ar/power-local-llm/photoprism-review)
 - نسخة Community مجانية وخطط مدفوعة، AGPL-3.0
 - مكتبة ويب لمجموعات الصور الشخصية
+- مجاني؛ الشيفرة Apache 2.0 وتراخيص الأوزان تختلف
 - **من يبني مجموعات بيانات لـ LoRA.** التقييم وقوائم المراجعة وتصدير الأوصاف والتدريب في تطبيق واحد.
 - **مالكو Intel Mac الذين يريدون تطبيق سطح المكتب.** فهو متاح لـ Apple Silicon فقط؛ ويمكن تشغيل الخادم عبر pip أو Docker.
 - **الفرق التي تحتاج إلى عدة حسابات مستخدمين.** يصف ملف README حساب مالك وروابط مشاركة للقراءة فقط.
@@ -506,7 +513,7 @@
 - 태거는 wd-convnext-tagger-v3의 파인튜닝으로 설명되는 PixlStash Tagger와 WD14, Florence-2, JoyCaption 중에서 고를 수 있습니다. Moondream2는 pixlstash-cli로 플러그인 설치합니다.
 - 데스크톱 앱에는 CPU 런타임이 포함되어 있습니다. AI 페이지는 모델이 첫 실행부터 오프라인으로 작동한다고 하지만 README는 가중치를 첫 실행 때 내려받는다고 하므로, 그때는 인터넷 연결을 준비하십시오. LoRA 학습에는 GPU가 필요합니다. NVIDIA CUDA 가속은 선택 다운로드이고, Apple Silicon Mac은 자체 GPU를 사용하며, AMD ROCm 지원은 실험적이고, RAM이나 VRAM 요구 사항은 공개되어 있지 않습니다.
 - Studio 이미지와 워크플로에는 같은 컴퓨터나 다른 컴퓨터의 ComfyUI가 필요합니다. 기본 제공되는 MiniMax H3 Image 텍스트-이미지 워크플로는 로컬 모델 파일을 불러옵니다. 직접 추가한 워크플로는 유료 클라우드 노드를 포함해 ComfyUI의 모든 노드를 쓸 수 있으며, 이 경우는 “로컬 전용” 설명에 해당하지 않습니다.
-- **개인정보 처리방침에 따르면 사용자의 라이브러리는 개발자에게 전달되지 않습니다.** 계정, 클라우드 동기화, 중앙 서버가 없고, 업데이트 확인과 익명 설치 ID는 직접 켜기 전까지 꺼져 있다고 밝힙니다. [사이트 게시본](https://pixlstash.dev/privacy.html)은 2026년 8월 3일자이며, 더 최신인 [저장소 게시본](https://github.com/pikselkroken/pixlstash/blob/main/PRIVACY.md)(2026년 10월 28일자)에는 선택한 모델 파일의 SHA-256 지문을 보
+- **개인정보 처리방침에 따르면 사용자의 라이브러리는 개발자에게 전달되지 않습니다.** 계정, 클라우드 동기화, 중앙 서버가 없고, 업데이트 확인과 익명 설치 ID는 직접 켜기 전까지 꺼져 있다고 밝힙니다. 켜면 버전·설치 정보 또는 무작위 ID만 전송되며 라이브러리 내용은 전송되지 않습니다. 기본적으로 아무것도 공유되지 않고, 공유는 철회할 수 있습니다. [사이트 게시본](https://pixlstash.dev/privacy.html)은 2026년 8월 3일자이며, 더 최신인 [저장소 게시본](https://github.com/pi
 - 얼굴 묶기 기능은 사진 속 인물의 얼굴 임베딩을 만듭니다. 개발자에 따르면 임베딩은 사용자의 컴퓨터에 남지만, 다른 사람의 사진에 이를 적용해도 되는지는 사용자의 책임입니다. README는 기본 인식 가중치 buffalo_l이 비상업 연구용으로만 허가된다고 밝히며, 상업용으로는 Apache 2.0의 AuraFace 팩을 제공합니다. AuraFace도 같은 SCRFD-10G 얼굴 검출기를 사용하므로, 이에 대한 InsightFace 이용 조건도 확인하십시오. 공식 사이트는 프런트엔드 MIT, 백엔드 GPLv3로 안내하고 GitHub는
 - 신생 프로젝트(GitHub 스타 ${st.ko('pixlstash')}개). 얼굴 모델 라이선스가 코드 라이선스와 다릅니다.
 - 디렉터리에 함께 있는 Immich와 PhotoPrism은 PixlStash와 겹치는 부분이 있는 셀프호스팅 사진 라이브러리입니다. 나머지 행은 같은 작업의 일부를 담당하는 캡션용 비전 모델, 북마크 앱, 그리고 PixlStash가 연결되는 생성기입니다.
@@ -514,6 +521,7 @@
 - 서버(Docker), iOS, Android, 웹
 - [PhotoPrism](/ko/power-local-llm/photoprism-review)
 - Community 무료, 유료 등급, AGPL-3.0
+- 무료. 코드는 Apache 2.0, 가중치는 모델별 상이
 - **LoRA 데이터셋을 만드는 사용자.** 평가, 검토 대기열, 캡션 내보내기, 학습이 한 앱에 있습니다.
 - **데스크톱 앱을 원하는 Intel Mac 사용자.** 앱은 Apple Silicon 전용이며, 대신 pip나 Docker로 서버를 실행합니다.
 - **여러 사용자 계정이 필요한 팀.** README는 소유자 계정과 읽기 전용 공유 링크를 설명합니다.
@@ -536,401 +544,420 @@
 - [저장소의 개인정보 처리방침](https://github.com/pikselkroken/pixlstash/blob/main/PRIVACY.md) — 2026년 10월 28일자 최신본.
 - [Immich 리뷰](/ko/power-local-llm/immich-review) — 휴대폰 백업을 지원하는 셀프호스팅 사진·동영상 라이브러리.
 
-## Justification for removed or replaced lines (2026-12-18)
+## Justification for removed or replaced lines (2026-12-18, against b6d63deff)
 
-- [en / meta / old line 13] `dateModified: '2026-10-17',` : Outdated: 1.11.5-era dates, reading time, or lead that said GPL-3.0 only and site-names-no-license, both superseded by 2.1.0 and the current site.
-- [en / meta / old line 14] `next_refresh_due: '2027-04-17',` : Outdated: 1.11.5-era dates, reading time, or lead that said GPL-3.0 only and site-names-no-license, both superseded by 2.1.0 and the current site.
-- [en / meta / old line 27] `readTime: '9 min read',` : Outdated: 1.11.5-era dates, reading time, or lead that said GPL-3.0 only and site-names-no-license, both superseded by 2.1.0 and the current site.
-- [en / meta / old line 43] `'**PixlStash is a free, GPL-3.0 image library manager that runs as a desktop app or a headless server and uses` : Outdated: 1.11.5-era dates, reading time, or lead that said GPL-3.0 only and site-names-no-license, both superseded by 2.1.0 and the current site.
-- [en / quick-answer / old line 52] `'Semantic search, face search, duplicate queue and a calibrated quality score.',` : Outdated: version 1.11.5 feature list and old checked date; 2.1.0 adds Studio, LoRA training and text search.
-- [en / quick-answer / old line 56] `updatedDate: '2026-10-17',` : Outdated: version 1.11.5 feature list and old checked date; 2.1.0 adds Studio, LoRA training and text search.
-- [en / key-takeaways / old line 93] `'Version reviewed: 1.11.5, released 8 October 2026; the repository itself was last updated on 17 October 2026,` : Verified wrong or outdated: old version, release date, feature list and maturity line (now 2.1.0 of 17 Dec 2026).
-- [en / key-takeaways / old line 96] `'Standout features: semantic and face search, tag review queue, duplicate queue, ComfyUI nodes.',` : Verified wrong or outdated: old version, release date, feature list and maturity line (now 2.1.0 of 17 Dec 2026).
-- [en / key-takeaways / old line 97] `'Maturity: a young project that publishes no file-format list and no library-size limits.',` : Verified wrong or outdated: old version, release date, feature list and maturity line (now 2.1.0 of 17 Dec 2026).
-- [en / get-it / old line 108] `{ 'Platform': 'Windows desktop app', 'Get It': '[PixlStash-desktop-1.11.5-win-x64.exe](https://github.com/piks` : Outdated: 1.11.5 file names, Python 3.10+ (PyPI now requires 3.11+); note extended with download size and Intel Mac route.
-- [en / get-it / old line 109] `{ 'Platform': 'macOS desktop app', 'Get It': '[PixlStash-desktop-1.11.5-mac-arm64.dmg](https://github.com/piks` : Outdated: 1.11.5 file names, Python 3.10+ (PyPI now requires 3.11+); note extended with download size and Intel Mac route.
-- [en / get-it / old line 111] `{ 'Platform': 'Windows server installer', 'Get It': '[pixlstash-server-1.11.5-windows-x64.exe](https://github.` : Outdated: 1.11.5 file names, Python 3.10+ (PyPI now requires 3.11+); note extended with download size and Intel Mac route.
-- [en / get-it / old line 113] `{ 'Platform': 'pip (Python 3.10+)', 'Get It': '[pip install pixlstash](https://pixlstash.dev/install.html)' },` : Outdated: 1.11.5 file names, Python 3.10+ (PyPI now requires 3.11+); note extended with download size and Intel Mac route.
-- [en / get-it / old line 118] `note: 'The macOS app does not run on Intel Macs. On Linux the AppImage may need libfuse2 on newer distribution` : Outdated: 1.11.5 file names, Python 3.10+ (PyPI now requires 3.11+); note extended with download size and Intel Mac route.
-- [en / at-a-glance / old line 127] `{ 'Attribute': 'License', 'PixlStash': 'GPL-3.0 (per GitHub)' },` : Verified wrong: the site now states licences (GPLv3 backend, MIT frontend), OCR through Florence-2 and an MCP server.
-- [en / at-a-glance / old line 129] `{ 'Attribute': 'Reads text in images (OCR)', 'PixlStash': 'Not stated on the site' },` : Verified wrong: the site now states licences (GPLv3 backend, MIT frontend), OCR through Florence-2 and an MCP server.
-- [en / at-a-glance / old line 131] `{ 'Attribute': 'Local API', 'PixlStash': 'REST API; endpoints not documented on site' },` : Verified wrong: the site now states licences (GPLv3 backend, MIT frontend), OCR through Florence-2 and an MCP server.
-- [en / what-is-pixlstash / old line 139] `'**PixlStash is an image library manager, not a chat app or an image generator.** The repository describes it ` : Outdated or wrong: PixlStash 2.x can drive image generation, so not-an-image-generator is false; source list now includes release notes.
-- [en / what-is-pixlstash / old line 140] `'Version 1.11 reads folders you already have and builds projects, people and sets from their names without cop` : Outdated or wrong: PixlStash 2.x can drive image generation, so not-an-image-generator is false; source list now includes release notes.
-- [en / what-is-pixlstash / old line 141] `'This review draws on the website, its install, feature, AI and privacy pages, and the GitHub repository. It i` : Outdated or wrong: PixlStash 2.x can drive image generation, so not-an-image-generator is false; source list now includes release notes.
-- [en / how-to-get-started / old line 157] `whyItMatters: 'The app detects your hardware and downloads a matching NVIDIA, experimental AMD or CPU backend ` : Outdated: upgrade advice was about 1.11; 2.1 migrates the database (release notes).
-- [en / how-to-get-started / old line 165] `whyItMatters: 'The 1.11 release notes say it adds database columns, so copy the library folder while PixlStash` : Outdated: upgrade advice was about 1.11; 2.1 migrates the database (release notes).
-- [en / features / old line 173] `'**The core idea is to review and search a large library quickly.** Everything below comes from the features p` : Outdated: feature descriptions extended for 2.x; the old facts are kept inside the new wording.
-- [en / features / old line 177] `'**Tagging and captions.** Four taggers (PixlStash Tagger, WD14, Florence-2, JoyCaption) are chosen per reques` : Outdated: feature descriptions extended for 2.x; the old facts are kept inside the new wording.
-- [en / models-hardware / old line 189] `'**All models run on your machine, and the weights download on first start.** The AI page names OpenCLIP ViT-B` : Risk fix or wrong: every-model-works-offline contradicts the README download note; Florence-2 also reads text; default-taggers wording was unverified.
-- [en / models-hardware / old line 190] `'The default taggers are the PixlStash Tagger, described as a wd-convnext-tagger-v3 finetune, plus WD14 and Jo` : Risk fix or wrong: every-model-works-offline contradicts the README download note; Florence-2 also reads text; default-taggers wording was unverified.
-- [en / models-hardware / old line 191] `'The desktop app includes a CPU runtime, so every model works offline on first launch. NVIDIA CUDA acceleratio` : Risk fix or wrong: every-model-works-offline contradicts the README download note; Florence-2 also reads text; default-taggers wording was unverified.
-- [en / privacy / old line 198] `'**The privacy policy, last updated 3 August 2026, says your library never reaches the developer.** It states ` : Outdated: only the 3 Aug 2026 policy was cited; the 28 Oct 2026 repository copy adds a Civitai lookup; face-model licence facts added from README.
-- [en / privacy / old line 200] `'Face grouping creates face embeddings of the people in your pictures. They stay on your machine per the site,` : Outdated: only the 3 Aug 2026 policy was cited; the 28 Oct 2026 repository copy adds a Civitai lookup; face-model licence facts added from README.
-- [en / tradeoffs / old line 232] `'Limitation / caveat': 'Young project with few stars; the site names no license.',` : Verified wrong: the site does name a licence; hand-typed star count replaced by the live starsFor value.
-- [en / vs-alternatives / old line 241] `'The directory holds no other image-library manager, so these are tools that cover part of the same job: visio` : Verified wrong: the directory does hold image-library managers (Immich, PhotoPrism); intro and table corrected.
-- [en / who-should-not-use / old line 296] `'**Intel Mac owners.** The macOS app is Apple Silicon only.',` : Outdated or imprecise: account model, licence guidance and Intel Mac route corrected from README and install page.
-- [en / who-should-not-use / old line 297] `'**Teams that need multi-user access.** The site does not describe multi-user support.',` : Outdated or imprecise: account model, licence guidance and Intel Mac route corrected from README and install page.
-- [en / who-should-not-use / old line 299] `'**Commercial users who have not checked model licences.** Only the face packs come with licence guidance.',` : Outdated or imprecise: account model, licence guidance and Intel Mac route corrected from README and install page.
-- [en / faq / old line 308] `a: 'No. The desktop app includes a CPU runtime; NVIDIA CUDA and experimental AMD acceleration are optional dow` : Outdated or wrong: the 1.12 release-candidate question is obsolete; Python version, demo link (now via features page) and GPU answer corrected.
-- [en / faq / old line 316] `a: 'Yes. A Windows server installer, a Docker image and a pip package serve the browser interface on port 9537` : Outdated or wrong: the 1.12 release-candidate question is obsolete; Python version, demo link (now via features page) and GPU answer corrected.
-- [en / faq / old line 319] `q: 'Which version are the v1.12 release candidates?',` : Outdated or wrong: the 1.12 release-candidate question is obsolete; Python version, demo link (now via features page) and GPU answer corrected.
-- [en / faq / old line 320] `a: 'They are pre-releases on GitHub. This review covers the latest stable release, 1.11.5.',` : Outdated or wrong: the 1.12 release-candidate question is obsolete; Python version, demo link (now via features page) and GPU answer corrected.
-- [en / faq / old line 324] `a: 'Yes, the site links a [live demo](https://demo.pixlstash.dev/).',` : Outdated or wrong: the 1.12 release-candidate question is obsolete; Python version, demo link (now via features page) and GPU answer corrected.
-- [en / verdict / old line 332] `'PixlStash is a promising fit for creators who need to tame a large image library with local AI: it installs l` : Verified wrong: site-names-no-license and 89 stars are no longer true.
-- [en / verdict / old line 333] `'The caveats are maturity and transparency: no file-format list, no scale figures, a site that names no licens` : Verified wrong: site-names-no-license and 89 stars are no longer true.
-- [en / sources / old line 344] `'[PixlStash what\'s new](https://pixlstash.dev/whatsnew.html) — version 1.11 changes and version history.',` : Outdated: source descriptions named version 1.11 and omitted the backend/frontend licence split.
-- [en / sources / old line 346] `'[PixlStash on GitHub](https://github.com/pikselkroken/pixlstash) — GPL-3.0 license, release assets and star c` : Outdated: source descriptions named version 1.11 and omitted the backend/frontend licence split.
-- [de / meta / old line 366] `dateModified: '2026-10-17',` : Outdated: 1.11.5-era dates, reading time, or lead that said GPL-3.0 only and site-names-no-license, both superseded by 2.1.0 and the current site.
-- [de / meta / old line 367] `next_refresh_due: '2027-04-17',` : Outdated: 1.11.5-era dates, reading time, or lead that said GPL-3.0 only and site-names-no-license, both superseded by 2.1.0 and the current site.
-- [de / meta / old line 380] `readTime: '9 Min. Lesezeit',` : Outdated: 1.11.5-era dates, reading time, or lead that said GPL-3.0 only and site-names-no-license, both superseded by 2.1.0 and the current site.
-- [de / meta / old line 396] `'**PixlStash ist ein kostenloser Bildbibliotheks-Manager unter GPL-3.0, der als Desktop-App oder als Server oh` : Outdated: 1.11.5-era dates, reading time, or lead that said GPL-3.0 only and site-names-no-license, both superseded by 2.1.0 and the current site.
-- [de / quick-answer / old line 405] `'Semantische Suche, Gesichtssuche, Duplikat-Warteschlange und ein kalibrierter Qualitätswert.',` : Outdated: version 1.11.5 feature list and old checked date; 2.1.0 adds Studio, LoRA training and text search.
-- [de / quick-answer / old line 409] `updatedDate: '2026-10-17',` : Outdated: version 1.11.5 feature list and old checked date; 2.1.0 adds Studio, LoRA training and text search.
-- [de / key-takeaways / old line 446] `'Getestete Version: 1.11.5, veröffentlicht am 8. Oktober 2026; das Repository selbst wurde zuletzt am 17. Okto` : Verified wrong or outdated: old version, release date, feature list and maturity line (now 2.1.0 of 17 Dec 2026). Label changed to Geprüfte Version because the page states no hands-on testing.
-- [de / key-takeaways / old line 449] `'Besondere Funktionen: semantische Suche und Gesichtssuche, Tag-Prüfwarteschlange, Duplikat-Warteschlange, Com` : Verified wrong or outdated: old version, release date, feature list and maturity line (now 2.1.0 of 17 Dec 2026).
-- [de / key-takeaways / old line 450] `'Reife: ein junges Projekt, das weder eine Liste unterstützter Dateiformate noch Grenzen der Bibliotheksgröße ` : Verified wrong or outdated: old version, release date, feature list and maturity line (now 2.1.0 of 17 Dec 2026).
-- [de / get-it / old line 461] `{ 'Plattform': 'Windows-Desktop-App', 'Download': '[PixlStash-desktop-1.11.5-win-x64.exe](https://github.com/p` : Outdated: 1.11.5 file names, Python 3.10+ (PyPI now requires 3.11+); note extended with download size and Intel Mac route.
-- [de / get-it / old line 462] `{ 'Plattform': 'macOS-Desktop-App', 'Download': '[PixlStash-desktop-1.11.5-mac-arm64.dmg](https://github.com/p` : Outdated: 1.11.5 file names, Python 3.10+ (PyPI now requires 3.11+); note extended with download size and Intel Mac route.
-- [de / get-it / old line 464] `{ 'Plattform': 'Windows-Server-Installer', 'Download': '[pixlstash-server-1.11.5-windows-x64.exe](https://gith` : Outdated: 1.11.5 file names, Python 3.10+ (PyPI now requires 3.11+); note extended with download size and Intel Mac route.
-- [de / get-it / old line 466] `{ 'Plattform': 'pip (Python 3.10+)', 'Download': '[pip install pixlstash](https://pixlstash.dev/install.html)'` : Outdated: 1.11.5 file names, Python 3.10+ (PyPI now requires 3.11+); note extended with download size and Intel Mac route.
-- [de / get-it / old line 471] `note: 'Die macOS-App läuft nicht auf Intel-Macs. Unter Linux benötigt das AppImage auf neueren Distributionen ` : Outdated: 1.11.5 file names, Python 3.10+ (PyPI now requires 3.11+); note extended with download size and Intel Mac route.
-- [de / at-a-glance / old line 480] `{ 'Merkmal': 'Lizenz', 'PixlStash': 'GPL-3.0 (laut GitHub)' },` : Verified wrong: the site now states licences (GPLv3 backend, MIT frontend), OCR through Florence-2 and an MCP server.
-- [de / at-a-glance / old line 482] `{ 'Merkmal': 'Liest Text in Bildern (OCR)', 'PixlStash': 'Auf der Website nicht angegeben' },` : Verified wrong: the site now states licences (GPLv3 backend, MIT frontend), OCR through Florence-2 and an MCP server.
-- [de / at-a-glance / old line 484] `{ 'Merkmal': 'Lokale API', 'PixlStash': 'REST-API; Endpunkte nicht dokumentiert' },` : Verified wrong: the site now states licences (GPLv3 backend, MIT frontend), OCR through Florence-2 and an MCP server.
-- [de / what-is-pixlstash / old line 492] `'**PixlStash ist ein Manager für Bildbibliotheken, keine Chat-App und kein Bildgenerator.** Das Repository bes` : Outdated or wrong: PixlStash 2.x can drive image generation, so not-an-image-generator is false; source list now includes release notes.
-- [de / what-is-pixlstash / old line 493] `'Version 1.11 liest vorhandene Ordner und erstellt aus deren Namen Projekte, Personen und Sets, ohne etwas zu ` : Outdated or wrong: PixlStash 2.x can drive image generation, so not-an-image-generator is false; source list now includes release notes.
-- [de / what-is-pixlstash / old line 494] `'Diese Rezension stützt sich auf die Website mit ihren Seiten zu Installation, Funktionen, KI und Datenschutz ` : Outdated or wrong: PixlStash 2.x can drive image generation, so not-an-image-generator is false; source list now includes release notes.
-- [de / how-to-get-started / old line 510] `whyItMatters: 'Die App erkennt Ihre Hardware und lädt einmalig ein passendes NVIDIA-, experimentelles AMD- ode` : Outdated: upgrade advice was about 1.11; 2.1 migrates the database (release notes).
-- [de / how-to-get-started / old line 518] `whyItMatters: 'Laut den Hinweisen zu Version 1.11 kommen Datenbankspalten hinzu; kopieren Sie den Bibliothekso` : Outdated: upgrade advice was about 1.11; 2.1 migrates the database (release notes).
-- [de / features / old line 526] `'**Kernidee ist, eine große Bibliothek schnell zu prüfen und zu durchsuchen.** Alles Folgende stammt von der F` : Outdated: feature descriptions extended for 2.x; the old facts are kept inside the new wording.
-- [de / features / old line 530] `'**Verschlagwortung und Beschriftung.** Vier Tagger (PixlStash Tagger, WD14, Florence-2, JoyCaption) werden pr` : Outdated: feature descriptions extended for 2.x; the old facts are kept inside the new wording.
-- [de / models-hardware / old line 542] `'**Alle Modelle laufen auf Ihrem Rechner, und die Gewichte werden beim ersten Start geladen.** Die KI-Seite ne` : Risk fix or wrong: every-model-works-offline contradicts the README download note; Florence-2 also reads text; default-taggers wording was unverified.
-- [de / models-hardware / old line 543] `'Standard-Tagger sind der PixlStash Tagger, beschrieben als Finetune von wd-convnext-tagger-v3, sowie WD14 und` : Risk fix or wrong: every-model-works-offline contradicts the README download note; Florence-2 also reads text; default-taggers wording was unverified.
-- [de / models-hardware / old line 544] `'Die Desktop-App enthält eine CPU-Laufzeit, sodass jedes Modell beim ersten Start offline funktioniert. NVIDIA` : Risk fix or wrong: every-model-works-offline contradicts the README download note; Florence-2 also reads text; default-taggers wording was unverified.
-- [de / privacy / old line 551] `'**Laut Datenschutzerklärung (zuletzt aktualisiert am 3. August 2026) erreicht Ihre Bibliothek den Entwickler ` : Outdated: only the 3 Aug 2026 policy was cited; the 28 Oct 2026 repository copy adds a Civitai lookup; face-model licence facts added from README.
-- [de / privacy / old line 553] `'Die Gesichtsgruppierung erzeugt Gesichts-Embeddings der Personen auf Ihren Bildern. Laut Website bleiben sie ` : Outdated: only the 3 Aug 2026 policy was cited; the 28 Oct 2026 repository copy adds a Civitai lookup; face-model licence facts added from README.
-- [de / tradeoffs / old line 585] `'Einschränkung / Hinweis': 'Junges Projekt mit wenigen Sternen; die Website nennt keine Lizenz.',` : Verified wrong: the site does name a licence; hand-typed star count replaced by the live starsFor value.
-- [de / vs-alternatives / old line 594] `'Das Verzeichnis enthält keinen weiteren Manager für Bildbibliotheken; die folgenden Werkzeuge decken daher nu` : Verified wrong: the directory does hold image-library managers (Immich, PhotoPrism); intro and table corrected.
-- [de / who-should-not-use / old line 649] `'**Besitzer von Intel-Macs.** Die macOS-App gibt es nur für Apple Silicon.',` : Outdated or imprecise: account model, licence guidance and Intel Mac route corrected from README and install page.
-- [de / who-should-not-use / old line 650] `'**Teams, die Mehrbenutzerzugriff brauchen.** Die Website beschreibt keine Mehrbenutzerunterstützung.',` : Outdated or imprecise: account model, licence guidance and Intel Mac route corrected from README and install page.
-- [de / who-should-not-use / old line 652] `'**Kommerzielle Nutzer, die die Modelllizenzen nicht geprüft haben.** Nur für die Gesichtspakete gibt es Lizen` : Outdated or imprecise: account model, licence guidance and Intel Mac route corrected from README and install page.
-- [de / faq / old line 661] `a: 'Nein. Die Desktop-App enthält eine CPU-Laufzeit; NVIDIA-CUDA und die experimentelle AMD-Beschleunigung sin` : Outdated or wrong: the 1.12 release-candidate question is obsolete; Python version, demo link (now via features page) and GPU answer corrected.
-- [de / faq / old line 669] `a: 'Ja. Ein Windows-Server-Installer, ein Docker-Image und ein pip-Paket stellen die Browser-Oberfläche auf Po` : Outdated or wrong: the 1.12 release-candidate question is obsolete; Python version, demo link (now via features page) and GPU answer corrected.
-- [de / faq / old line 672] `q: 'Was sind die Release-Kandidaten von Version 1.12?',` : Outdated or wrong: the 1.12 release-candidate question is obsolete; Python version, demo link (now via features page) and GPU answer corrected.
-- [de / faq / old line 673] `a: 'Es sind Vorabversionen auf GitHub. Diese Rezension behandelt die aktuelle stabile Version 1.11.5.',` : Outdated or wrong: the 1.12 release-candidate question is obsolete; Python version, demo link (now via features page) and GPU answer corrected.
-- [de / faq / old line 677] `a: 'Ja, die Website verlinkt eine [Live-Demo](https://demo.pixlstash.dev/).',` : Outdated or wrong: the 1.12 release-candidate question is obsolete; Python version, demo link (now via features page) and GPU answer corrected.
-- [de / verdict / old line 685] `'PixlStash ist ein vielversprechender Kandidat für Kreative, die eine große Bildbibliothek mit lokaler KI bänd` : Verified wrong: site-names-no-license and 89 stars are no longer true.
-- [de / verdict / old line 686] `'Die Vorbehalte betreffen Reife und Transparenz: keine Liste der Dateiformate, keine Angaben zur Skalierung, e` : Verified wrong: site-names-no-license and 89 stars are no longer true.
-- [de / sources / old line 697] `'[Neuerungen bei PixlStash](https://pixlstash.dev/whatsnew.html) — Änderungen in Version 1.11 und Versionsverl` : Outdated: source descriptions named version 1.11 and omitted the backend/frontend licence split.
-- [de / sources / old line 699] `'[PixlStash auf GitHub](https://github.com/pikselkroken/pixlstash) — GPL-3.0-Lizenz, Release-Dateien und Stern` : Outdated: source descriptions named version 1.11 and omitted the backend/frontend licence split.
-- [fr / meta / old line 719] `dateModified: '2026-10-17',` : Outdated: 1.11.5-era dates, reading time, or lead that said GPL-3.0 only and site-names-no-license, both superseded by 2.1.0 and the current site.
-- [fr / meta / old line 720] `next_refresh_due: '2027-04-17',` : Outdated: 1.11.5-era dates, reading time, or lead that said GPL-3.0 only and site-names-no-license, both superseded by 2.1.0 and the current site.
-- [fr / meta / old line 723] `title: 'Test de PixlStash : gestionnaire de bibliothèque d’images auto-hébergé avec étiquetage IA local',` : Title implied testing (Test de) although the page states no hands-on testing; hero regenerated to match.
-- [fr / meta / old line 724] `seoTitle: 'Test de PixlStash : bibliothèque d’images avec IA locale',` : Title implied testing (Test de) although the page states no hands-on testing; hero regenerated to match.
-- [fr / meta / old line 726] `'PixlStash est un gestionnaire de bibliothèque d’images auto-hébergé qui étiquette, légende et indexe vos imag` : Outdated: 1.11.5-era dates, reading time, or lead that said GPL-3.0 only and site-names-no-license, both superseded by 2.1.0 and the current site. Also removes testing wording (Test/testée) on a page without hands-on testing.
-- [fr / meta / old line 728] `'Test de PixlStash : gestionnaire d’images GPL-3.0 pour Windows, macOS et Linux avec étiquetage IA local, rech` : Outdated: 1.11.5-era dates, reading time, or lead that said GPL-3.0 only and site-names-no-license, both superseded by 2.1.0 and the current site. Also removes testing wording (Test/testée) on a page without hands-on testing.
-- [fr / meta / old line 730] `'Test de PixlStash : une application de bureau et serveur gratuite sous GPL-3.0 qui étiquette, légende et rech` : Outdated: 1.11.5-era dates, reading time, or lead that said GPL-3.0 only and site-names-no-license, both superseded by 2.1.0 and the current site. Also removes testing wording (Test/testée) on a page without hands-on testing.
-- [fr / meta / old line 733] `readTime: '9 min de lecture',` : Outdated: 1.11.5-era dates, reading time, or lead that said GPL-3.0 only and site-names-no-license, both superseded by 2.1.0 and the current site.
-- [fr / meta / old line 736] `primaryTerm: 'Test de PixlStash',` : Title implied testing (Test de) although the page states no hands-on testing; hero regenerated to match.
-- [fr / meta / old line 738] `'test pixlstash',` : Outdated: 1.11.5-era dates, reading time, or lead that said GPL-3.0 only and site-names-no-license, both superseded by 2.1.0 and the current site. Also removes testing wording (Test/testée) on a page without hands-on testing.
-- [fr / meta / old line 749] `'**PixlStash est un gestionnaire de bibliothèque d’images gratuit sous GPL-3.0, qui fonctionne en application ` : Outdated: 1.11.5-era dates, reading time, or lead that said GPL-3.0 only and site-names-no-license, both superseded by 2.1.0 and the current site. Also removes testing wording (Test/testée) on a page without hands-on testing.
-- [fr / quick-answer / old line 758] `'Recherche sémantique, recherche par visage, file des doublons et score de qualité calibré.',` : Outdated: version 1.11.5 feature list and old checked date; 2.1.0 adds Studio, LoRA training and text search.
-- [fr / quick-answer / old line 762] `updatedDate: '2026-10-17',` : Outdated: version 1.11.5 feature list and old checked date; 2.1.0 adds Studio, LoRA training and text search.
-- [fr / key-takeaways / old line 799] `'Version testée : 1.11.5, publiée le 8 octobre 2026 ; le dépôt lui-même a été mis à jour pour la dernière fois` : Verified wrong or outdated: old version, release date, feature list and maturity line (now 2.1.0 of 17 Dec 2026). Also removes testing wording (Test/testée) on a page without hands-on testing.
-- [fr / key-takeaways / old line 802] `'Points forts : recherche sémantique et par visage, file de révision des étiquettes, file des doublons, nœuds ` : Verified wrong or outdated: old version, release date, feature list and maturity line (now 2.1.0 of 17 Dec 2026).
-- [fr / key-takeaways / old line 803] `'Maturité : un projet jeune qui ne publie ni liste de formats de fichiers ni limites de taille de bibliothèque` : Verified wrong or outdated: old version, release date, feature list and maturity line (now 2.1.0 of 17 Dec 2026).
-- [fr / get-it / old line 814] `{ 'Plateforme': 'Application Windows', 'Téléchargement': '[PixlStash-desktop-1.11.5-win-x64.exe](https://githu` : Outdated: 1.11.5 file names, Python 3.10+ (PyPI now requires 3.11+); note extended with download size and Intel Mac route.
-- [fr / get-it / old line 815] `{ 'Plateforme': 'Application macOS', 'Téléchargement': '[PixlStash-desktop-1.11.5-mac-arm64.dmg](https://githu` : Outdated: 1.11.5 file names, Python 3.10+ (PyPI now requires 3.11+); note extended with download size and Intel Mac route.
-- [fr / get-it / old line 817] `{ 'Plateforme': 'Installeur serveur Windows', 'Téléchargement': '[pixlstash-server-1.11.5-windows-x64.exe](htt` : Outdated: 1.11.5 file names, Python 3.10+ (PyPI now requires 3.11+); note extended with download size and Intel Mac route.
-- [fr / get-it / old line 819] `{ 'Plateforme': 'pip (Python 3.10+)', 'Téléchargement': '[pip install pixlstash](https://pixlstash.dev/install` : Outdated: 1.11.5 file names, Python 3.10+ (PyPI now requires 3.11+); note extended with download size and Intel Mac route.
-- [fr / get-it / old line 824] `note: 'L’application macOS ne fonctionne pas sur les Mac Intel. Sous Linux, l’AppImage peut nécessiter libfuse` : Outdated: 1.11.5 file names, Python 3.10+ (PyPI now requires 3.11+); note extended with download size and Intel Mac route.
-- [fr / at-a-glance / old line 833] `{ 'Attribut': 'Licence', 'PixlStash': 'GPL-3.0 (selon GitHub)' },` : Verified wrong: the site now states licences (GPLv3 backend, MIT frontend), OCR through Florence-2 and an MCP server.
-- [fr / at-a-glance / old line 835] `{ 'Attribut': 'Lit le texte des images (OCR)', 'PixlStash': 'Non précisé sur le site' },` : Verified wrong: the site now states licences (GPLv3 backend, MIT frontend), OCR through Florence-2 and an MCP server.
-- [fr / at-a-glance / old line 837] `{ 'Attribut': 'API locale', 'PixlStash': 'API REST ; points d’accès non documentés' },` : Verified wrong: the site now states licences (GPLv3 backend, MIT frontend), OCR through Florence-2 and an MCP server.
-- [fr / what-is-pixlstash / old line 845] `'**PixlStash est un gestionnaire de bibliothèque d’images, pas une application de chat ni un générateur d’imag` : Outdated or wrong: PixlStash 2.x can drive image generation, so not-an-image-generator is false; source list now includes release notes.
-- [fr / what-is-pixlstash / old line 846] `'La version 1.11 lit les dossiers que vous avez déjà et crée projets, personnes et ensembles à partir de leurs` : Outdated or wrong: PixlStash 2.x can drive image generation, so not-an-image-generator is false; source list now includes release notes.
-- [fr / what-is-pixlstash / old line 847] `'Ce test s’appuie sur le site web, ses pages d’installation, de fonctionnalités, d’IA et de confidentialité, e` : Outdated or wrong: PixlStash 2.x can drive image generation, so not-an-image-generator is false; source list now includes release notes. Also removes testing wording (Test/testée) on a page without hands-on testing.
-- [fr / how-to-get-started / old line 863] `whyItMatters: 'L’application détecte votre matériel et télécharge une fois un backend NVIDIA, AMD expérimental` : Outdated: upgrade advice was about 1.11; 2.1 migrates the database (release notes).
-- [fr / how-to-get-started / old line 871] `whyItMatters: 'Selon les notes de la version 1.11, des colonnes sont ajoutées à la base de données ; copiez le` : Outdated: upgrade advice was about 1.11; 2.1 migrates the database (release notes).
-- [fr / features / old line 879] `'**L’idée centrale est de passer en revue et de rechercher rapidement une grande bibliothèque.** Tout ce qui s` : Outdated: feature descriptions extended for 2.x; the old facts are kept inside the new wording.
-- [fr / features / old line 883] `'**Étiquetage et légendes.** Quatre outils (PixlStash Tagger, WD14, Florence-2, JoyCaption) se choisissent par` : Outdated: feature descriptions extended for 2.x; the old facts are kept inside the new wording.
-- [fr / models-hardware / old line 895] `'**Tous les modèles s’exécutent sur votre machine, et les poids sont téléchargés au premier lancement.** La pa` : Risk fix or wrong: every-model-works-offline contradicts the README download note; Florence-2 also reads text; default-taggers wording was unverified.
-- [fr / models-hardware / old line 896] `'Les outils d’étiquetage par défaut sont le PixlStash Tagger, décrit comme un finetune de wd-convnext-tagger-v` : Risk fix or wrong: every-model-works-offline contradicts the README download note; Florence-2 also reads text; default-taggers wording was unverified.
-- [fr / models-hardware / old line 897] `'L’application de bureau inclut un runtime CPU, de sorte que tous les modèles fonctionnent hors ligne dès le p` : Risk fix or wrong: every-model-works-offline contradicts the README download note; Florence-2 also reads text; default-taggers wording was unverified.
-- [fr / privacy / old line 904] `'**Selon la politique de confidentialité (dernière mise à jour le 3 août 2026), votre bibliothèque n’atteint j` : Outdated: only the 3 Aug 2026 policy was cited; the 28 Oct 2026 repository copy adds a Civitai lookup; face-model licence facts added from README.
-- [fr / privacy / old line 906] `'Le regroupement des visages crée des embeddings faciaux des personnes présentes sur vos images. Ils restent s` : Outdated: only the 3 Aug 2026 policy was cited; the 28 Oct 2026 repository copy adds a Civitai lookup; face-model licence facts added from README. Also removes testing wording (Test/testée) on a page without hands-on testing.
-- [fr / tradeoffs / old line 938] `'Limite / réserve': 'Projet jeune avec peu d’étoiles ; le site ne cite aucune licence.',` : Verified wrong: the site does name a licence; hand-typed star count replaced by the live starsFor value.
-- [fr / vs-alternatives / old line 947] `'L’annuaire ne contient aucun autre gestionnaire de bibliothèque d’images ; les outils suivants ne couvrent do` : Verified wrong: the directory does hold image-library managers (Immich, PhotoPrism); intro and table corrected.
-- [fr / who-should-not-use / old line 1002] `'**Les propriétaires de Mac Intel.** L’application macOS n’existe que pour Apple Silicon.',` : Outdated or imprecise: account model, licence guidance and Intel Mac route corrected from README and install page.
-- [fr / who-should-not-use / old line 1003] `'**Les équipes qui ont besoin d’un accès multi-utilisateur.** Le site ne décrit pas de prise en charge multi-u` : Outdated or imprecise: account model, licence guidance and Intel Mac route corrected from README and install page.
-- [fr / who-should-not-use / old line 1005] `'**Les utilisateurs commerciaux qui n’ont pas vérifié les licences des modèles.** Seuls les packs de visages s` : Outdated or imprecise: account model, licence guidance and Intel Mac route corrected from README and install page.
-- [fr / faq / old line 1014] `a: 'Non. L’application de bureau inclut un runtime CPU ; NVIDIA CUDA et l’accélération AMD expérimentale sont ` : Outdated or wrong: the 1.12 release-candidate question is obsolete; Python version, demo link (now via features page) and GPU answer corrected.
-- [fr / faq / old line 1022] `a: 'Oui. Un installeur serveur Windows, une image Docker et un paquet pip servent l’interface du navigateur su` : Outdated or wrong: the 1.12 release-candidate question is obsolete; Python version, demo link (now via features page) and GPU answer corrected.
-- [fr / faq / old line 1025] `q: 'Que sont les versions candidates de la 1.12 ?',` : Outdated or wrong: the 1.12 release-candidate question is obsolete; Python version, demo link (now via features page) and GPU answer corrected.
-- [fr / faq / old line 1026] `a: 'Ce sont des préversions sur GitHub. Ce test porte sur la dernière version stable, la 1.11.5.',` : Outdated or wrong: the 1.12 release-candidate question is obsolete; Python version, demo link (now via features page) and GPU answer corrected. Also removes testing wording (Test/testée) on a page without hands-on testing.
-- [fr / faq / old line 1030] `a: 'Oui, le site renvoie vers une [démo en ligne](https://demo.pixlstash.dev/).',` : Outdated or wrong: the 1.12 release-candidate question is obsolete; Python version, demo link (now via features page) and GPU answer corrected.
-- [fr / verdict / old line 1038] `'PixlStash est un choix prometteur pour les créateurs qui veulent dompter une grande bibliothèque d’images ave` : Verified wrong: site-names-no-license and 89 stars are no longer true.
-- [fr / verdict / old line 1039] `'Les réserves tiennent à la maturité et à la transparence : pas de liste de formats de fichiers, pas de chiffr` : Verified wrong: site-names-no-license and 89 stars are no longer true.
-- [fr / sources / old line 1050] `'[Nouveautés de PixlStash](https://pixlstash.dev/whatsnew.html) — changements de la version 1.11 et historique` : Outdated: source descriptions named version 1.11 and omitted the backend/frontend licence split.
-- [fr / sources / old line 1052] `'[PixlStash sur GitHub](https://github.com/pikselkroken/pixlstash) — licence GPL-3.0, fichiers de version et n` : Outdated: source descriptions named version 1.11 and omitted the backend/frontend licence split.
-- [ja / meta / old line 1072] `dateModified: '2026-10-17',` : Outdated: 1.11.5-era dates, reading time, or lead that said GPL-3.0 only and site-names-no-license, both superseded by 2.1.0 and the current site.
-- [ja / meta / old line 1073] `next_refresh_due: '2027-04-17',` : Outdated: 1.11.5-era dates, reading time, or lead that said GPL-3.0 only and site-names-no-license, both superseded by 2.1.0 and the current site.
-- [ja / meta / old line 1086] `readTime: '9分で読める',` : Outdated: 1.11.5-era dates, reading time, or lead that said GPL-3.0 only and site-names-no-license, both superseded by 2.1.0 and the current site.
-- [ja / meta / old line 1102] `'**PixlStashは、デスクトップアプリまたはヘッドレスサーバーとして動作する無料のGPL-3.0画像ライブラリ管理ツールで、ローカルAIモデルを使って画像のタグ付け、キャプション生成、スコア付け、検索を行います。` : Outdated: 1.11.5-era dates, reading time, or lead that said GPL-3.0 only and site-names-no-license, both superseded by 2.1.0 and the current site.
-- [ja / quick-answer / old line 1111] `'セマンティック検索、顔検索、重複キュー、補正済みの品質スコア。',` : Outdated: version 1.11.5 feature list and old checked date; 2.1.0 adds Studio, LoRA training and text search.
-- [ja / quick-answer / old line 1115] `updatedDate: '2026-10-17',` : Outdated: version 1.11.5 feature list and old checked date; 2.1.0 adds Studio, LoRA training and text search.
-- [ja / key-takeaways / old line 1152] `'確認したバージョン：1.11.5（2026年10月8日公開）。リポジトリ自体は2026年10月17日に更新されているため、放置プロジェクトの警告は該当しません。',` : Verified wrong or outdated: old version, release date, feature list and maturity line (now 2.1.0 of 17 Dec 2026).
-- [ja / key-takeaways / old line 1155] `'主な機能：セマンティック検索と顔検索、タグ確認キュー、重複キュー、ComfyUIノード。',` : Verified wrong or outdated: old version, release date, feature list and maturity line (now 2.1.0 of 17 Dec 2026).
-- [ja / key-takeaways / old line 1156] `'成熟度：新しいプロジェクトで、対応ファイル形式の一覧もライブラリ規模の上限も公開されていません。',` : Verified wrong or outdated: old version, release date, feature list and maturity line (now 2.1.0 of 17 Dec 2026).
-- [ja / get-it / old line 1167] `{ 'プラットフォーム': 'Windowsデスクトップアプリ', '入手先': '[PixlStash-desktop-1.11.5-win-x64.exe](https://github.com/pikselkrok` : Outdated: 1.11.5 file names, Python 3.10+ (PyPI now requires 3.11+); note extended with download size and Intel Mac route.
-- [ja / get-it / old line 1168] `{ 'プラットフォーム': 'macOSデスクトップアプリ', '入手先': '[PixlStash-desktop-1.11.5-mac-arm64.dmg](https://github.com/pikselkrok` : Outdated: 1.11.5 file names, Python 3.10+ (PyPI now requires 3.11+); note extended with download size and Intel Mac route.
-- [ja / get-it / old line 1170] `{ 'プラットフォーム': 'Windowsサーバーインストーラー', '入手先': '[pixlstash-server-1.11.5-windows-x64.exe](https://github.com/pikse` : Outdated: 1.11.5 file names, Python 3.10+ (PyPI now requires 3.11+); note extended with download size and Intel Mac route.
-- [ja / get-it / old line 1172] `{ 'プラットフォーム': 'pip（Python 3.10以上）', '入手先': '[pip install pixlstash](https://pixlstash.dev/install.html)' },` : Outdated: 1.11.5 file names, Python 3.10+ (PyPI now requires 3.11+); note extended with download size and Intel Mac route.
-- [ja / get-it / old line 1177] `note: 'macOS版はIntel Macでは動作しません。Linuxでは、新しいディストリビューションでAppImageにlibfuse2が必要になる場合があります。Windowsのインストーラーは署名されています` : Outdated: 1.11.5 file names, Python 3.10+ (PyPI now requires 3.11+); note extended with download size and Intel Mac route.
-- [ja / at-a-glance / old line 1186] `{ '項目': 'ライセンス', 'PixlStash': 'GPL-3.0（GitHubによる）' },` : Verified wrong: the site now states licences (GPLv3 backend, MIT frontend), OCR through Florence-2 and an MCP server.
-- [ja / at-a-glance / old line 1188] `{ '項目': '画像内の文字認識（OCR）', 'PixlStash': 'サイトに記載なし' },` : Verified wrong: the site now states licences (GPLv3 backend, MIT frontend), OCR through Florence-2 and an MCP server.
-- [ja / at-a-glance / old line 1190] `{ '項目': 'ローカルAPI', 'PixlStash': 'REST API。エンドポイントは未公開' },` : Verified wrong: the site now states licences (GPLv3 backend, MIT frontend), OCR through Florence-2 and an MCP server.
-- [ja / what-is-pixlstash / old line 1198] `'**PixlStashは画像ライブラリ管理ツールであり、チャットアプリでも画像生成ツールでもありません。**リポジトリでは、「手に負えなくなった画像ライブラリ」から目的の画像を探すためのツールと説明されています。画像を` : Outdated or wrong: PixlStash 2.x can drive image generation, so not-an-image-generator is false; source list now includes release notes.
-- [ja / what-is-pixlstash / old line 1199] `'バージョン1.11は、すでにあるフォルダーを読み取り、その名前からプロジェクト、人物、セットを作成します。ファイルのコピー、移動、名前変更は行いません。デスクトップアプリとして、またはブラウザー画面を備えたサーバーでヘ` : Outdated or wrong: PixlStash 2.x can drive image generation, so not-an-image-generator is false; source list now includes release notes.
-- [ja / what-is-pixlstash / old line 1200] `'このレビューは、公式サイトのインストール・機能・AI・プライバシーの各ページとGitHubリポジトリに基づいています。実機での検証は行っていないため、速度、タグ付けの精度、安定性は評価していません。',` : Outdated or wrong: PixlStash 2.x can drive image generation, so not-an-image-generator is false; source list now includes release notes.
-- [ja / how-to-get-started / old line 1216] `whyItMatters: 'アプリがハードウェアを検出し、NVIDIA、実験的なAMD、CPUのうち合うバックエンドを一度だけダウンロードします。インストールページでは数百MBから数GBとされています。',` : Outdated: upgrade advice was about 1.11; 2.1 migrates the database (release notes).
-- [ja / how-to-get-started / old line 1224] `whyItMatters: '1.11のリリースノートによると、データベースに列が追加されます。PixlStashを停止した状態でライブラリフォルダーをコピーしてください。',` : Outdated: upgrade advice was about 1.11; 2.1 migrates the database (release notes).
-- [ja / features / old line 1232] `'**中心となる考え方は、大量のライブラリを素早く確認して検索できるようにすることです。**以下はすべて機能ページの記載に基づきます。',` : Outdated: feature descriptions extended for 2.x; the old facts are kept inside the new wording.
-- [ja / features / old line 1236] `'**タグ付けとキャプション。**4種類のタガー（PixlStash Tagger、WD14、Florence-2、JoyCaption）をリクエストごとに選べます。確認キューでは、モデルが間違えやすいタグが順に並びます` : Outdated: feature descriptions extended for 2.x; the old facts are kept inside the new wording.
-- [ja / models-hardware / old line 1248] `'**すべてのモデルは自分のマシンで動作し、重みは初回起動時にダウンロードされます。**AIページには、セマンティック検索にOpenCLIP ViT-B-32、顔にbuffalo_lパックのInsightFace SCR` : Risk fix or wrong: every-model-works-offline contradicts the README download note; Florence-2 also reads text; default-taggers wording was unverified.
-- [ja / models-hardware / old line 1249] `'標準のタガーは、wd-convnext-tagger-v3のファインチューンとされるPixlStash Taggerに加え、WD14とJoyCaptionです。Moondream2はpixlstash-cli経由でプラ` : Risk fix or wrong: every-model-works-offline contradicts the README download note; Florence-2 also reads text; default-taggers wording was unverified.
-- [ja / models-hardware / old line 1250] `'デスクトップアプリにはCPUランタイムが含まれるため、すべてのモデルが初回起動からオフラインで動きます。NVIDIA CUDAの高速化は任意のダウンロードで、AMD ROCmへの対応は実験的でデスクトップアプリのみです` : Risk fix or wrong: every-model-works-offline contradicts the README download note; Florence-2 also reads text; default-taggers wording was unverified.
-- [ja / privacy / old line 1257] `'**プライバシーポリシー（2026年8月3日更新）によると、ライブラリが開発者に届くことはありません。**アカウント、クラウド同期、中央サーバーはなく、共有は任意で取り消せるとされています。更新確認と匿名のインストール` : Outdated: only the 3 Aug 2026 policy was cited; the 28 Oct 2026 repository copy adds a Civitai lookup; face-model licence facts added from README.
-- [ja / privacy / old line 1259] `'顔のグルーピングでは、画像に写る人物の顔埋め込みが作成されます。サイトによればそれらは手元のマシンに残りますが、他人が写った画像や商用利用で許されるかどうかは利用者の責任です。サイトは商用利用向けにAuraFaceパッ` : Outdated: only the 3 Aug 2026 policy was cited; the 28 Oct 2026 repository copy adds a Civitai lookup; face-model licence facts added from README.
-- [ja / tradeoffs / old line 1291] `'制限・注意点': 'スターが少ない新しいプロジェクト。サイトにライセンス記載なし。',` : Verified wrong: the site does name a licence; hand-typed star count replaced by the live starsFor value.
-- [ja / vs-alternatives / old line 1300] `'ディレクトリには他の画像ライブラリ管理ツールがないため、ここでは同じ作業の一部をカバーするツールを挙げます。画像にキャプションを付けるビジョンモデル、セルフホスト型のタグ付けアプリ、PixlStashが連携する画像生成` : Verified wrong: the directory does hold image-library managers (Immich, PhotoPrism); intro and table corrected.
-- [ja / who-should-not-use / old line 1355] `'**Intel Macをお使いの人。**macOS版はApple Siliconのみです。',` : Outdated or imprecise: account model, licence guidance and Intel Mac route corrected from README and install page.
-- [ja / who-should-not-use / old line 1356] `'**複数ユーザーでのアクセスが必要なチーム。**サイトにマルチユーザー対応の説明はありません。',` : Outdated or imprecise: account model, licence guidance and Intel Mac route corrected from README and install page.
-- [ja / who-should-not-use / old line 1358] `'**モデルのライセンスを確認していない商用ユーザー。**ライセンスの案内があるのは顔パックだけです。',` : Outdated or imprecise: account model, licence guidance and Intel Mac route corrected from README and install page.
-- [ja / faq / old line 1367] `a: 'いいえ。デスクトップアプリにはCPUランタイムが含まれています。NVIDIA CUDAと実験的なAMD高速化は任意のダウンロードです。',` : Outdated or wrong: the 1.12 release-candidate question is obsolete; Python version, demo link (now via features page) and GPU answer corrected.
-- [ja / faq / old line 1375] `a: 'はい。Windowsサーバーインストーラー、Dockerイメージ、pipパッケージのいずれでも、ポート9537でブラウザー画面を提供します。',` : Outdated or wrong: the 1.12 release-candidate question is obsolete; Python version, demo link (now via features page) and GPU answer corrected.
-- [ja / faq / old line 1378] `q: 'v1.12のリリース候補とは何ですか？',` : Outdated or wrong: the 1.12 release-candidate question is obsolete; Python version, demo link (now via features page) and GPU answer corrected.
-- [ja / faq / old line 1379] `a: 'GitHub上のプレリリースです。このレビューは最新の安定版1.11.5が対象です。',` : Outdated or wrong: the 1.12 release-candidate question is obsolete; Python version, demo link (now via features page) and GPU answer corrected.
-- [ja / faq / old line 1383] `a: 'はい。サイトから[ライブデモ](https://demo.pixlstash.dev/)にリンクされています。',` : Outdated or wrong: the 1.12 release-candidate question is obsolete; Python version, demo link (now via features page) and GPU answer corrected.
-- [ja / verdict / old line 1391] `'PixlStashは、大量の画像ライブラリをローカルAIで整理したいクリエイターに有望な選択肢です。通常のアプリのようにインストールでき、既存のフォルダーをその場で読み取り、モデルを手元のマシンに置いたままにします。'` : Verified wrong: site-names-no-license and 89 stars are no longer true.
-- [ja / verdict / old line 1392] `'注意点は成熟度と透明性です。ファイル形式の一覧もスケールの数値もなく、サイトにライセンスの記載がなく、GitHubのスターは89です。かけがえのないアーカイブに使う前に、まずフォルダーのコピーで試し、事前にバックアップ` : Verified wrong: site-names-no-license and 89 stars are no longer true.
-- [ja / sources / old line 1403] `'[PixlStashの新機能](https://pixlstash.dev/whatsnew.html) — バージョン1.11の変更点とバージョン履歴。',` : Outdated: source descriptions named version 1.11 and omitted the backend/frontend licence split.
-- [ja / sources / old line 1405] `'[GitHubのPixlStash](https://github.com/pikselkroken/pixlstash) — GPL-3.0ライセンス、リリースファイル、スター数。',` : Outdated: source descriptions named version 1.11 and omitted the backend/frontend licence split.
-- [zh / meta / old line 1425] `dateModified: '2026-10-17',` : Outdated: 1.11.5-era dates, reading time, or lead that said GPL-3.0 only and site-names-no-license, both superseded by 2.1.0 and the current site.
-- [zh / meta / old line 1426] `next_refresh_due: '2027-04-17',` : Outdated: 1.11.5-era dates, reading time, or lead that said GPL-3.0 only and site-names-no-license, both superseded by 2.1.0 and the current site.
-- [zh / meta / old line 1439] `readTime: '阅读约9分钟',` : Outdated: 1.11.5-era dates, reading time, or lead that said GPL-3.0 only and site-names-no-license, both superseded by 2.1.0 and the current site.
-- [zh / meta / old line 1455] `'**PixlStash是一款免费的GPL-3.0图像库管理工具，可作为桌面应用或无界面服务器运行，用本地AI模型为图片打标签、生成描述、评分和搜索。**官网称没有任何模型会向API发送数据，也无需账号。本评测针对1.1` : Outdated: 1.11.5-era dates, reading time, or lead that said GPL-3.0 only and site-names-no-license, both superseded by 2.1.0 and the current site.
-- [zh / quick-answer / old line 1464] `'语义搜索、人脸搜索、重复项队列和经过校准的质量评分。',` : Outdated: version 1.11.5 feature list and old checked date; 2.1.0 adds Studio, LoRA training and text search.
-- [zh / quick-answer / old line 1468] `updatedDate: '2026-10-17',` : Outdated: version 1.11.5 feature list and old checked date; 2.1.0 adds Studio, LoRA training and text search.
-- [zh / key-takeaways / old line 1505] `'评测版本：1.11.5，发布于2026年10月8日；仓库本身最近一次更新在2026年10月17日，因此不适用项目停更警告。',` : Verified wrong or outdated: old version, release date, feature list and maturity line (now 2.1.0 of 17 Dec 2026).
-- [zh / key-takeaways / old line 1508] `'突出功能：语义搜索与人脸搜索、标签审核队列、重复项队列、ComfyUI节点。',` : Verified wrong or outdated: old version, release date, feature list and maturity line (now 2.1.0 of 17 Dec 2026).
-- [zh / key-takeaways / old line 1509] `'成熟度：项目较新，既没有公布支持的文件格式列表，也没有公布图像库规模上限。',` : Verified wrong or outdated: old version, release date, feature list and maturity line (now 2.1.0 of 17 Dec 2026).
-- [zh / get-it / old line 1520] `{ '平台': 'Windows桌面应用', '获取方式': '[PixlStash-desktop-1.11.5-win-x64.exe](https://github.com/pikselkroken/pixlsta` : Outdated: 1.11.5 file names, Python 3.10+ (PyPI now requires 3.11+); note extended with download size and Intel Mac route.
-- [zh / get-it / old line 1521] `{ '平台': 'macOS桌面应用', '获取方式': '[PixlStash-desktop-1.11.5-mac-arm64.dmg](https://github.com/pikselkroken/pixlsta` : Outdated: 1.11.5 file names, Python 3.10+ (PyPI now requires 3.11+); note extended with download size and Intel Mac route.
-- [zh / get-it / old line 1523] `{ '平台': 'Windows服务器安装包', '获取方式': '[pixlstash-server-1.11.5-windows-x64.exe](https://github.com/pikselkroken/pi` : Outdated: 1.11.5 file names, Python 3.10+ (PyPI now requires 3.11+); note extended with download size and Intel Mac route.
-- [zh / get-it / old line 1525] `{ '平台': 'pip（Python 3.10+）', '获取方式': '[pip install pixlstash](https://pixlstash.dev/install.html)' },` : Outdated: 1.11.5 file names, Python 3.10+ (PyPI now requires 3.11+); note extended with download size and Intel Mac route.
-- [zh / get-it / old line 1530] `note: 'macOS应用无法在Intel Mac上运行。在较新的Linux发行版上，AppImage可能需要libfuse2。Windows安装包已签名，但首次运行时SmartScreen仍可能提示；安装页说明了如何` : Outdated: 1.11.5 file names, Python 3.10+ (PyPI now requires 3.11+); note extended with download size and Intel Mac route.
-- [zh / at-a-glance / old line 1539] `{ '属性': '许可证', 'PixlStash': 'GPL-3.0（据GitHub）' },` : Verified wrong: the site now states licences (GPLv3 backend, MIT frontend), OCR through Florence-2 and an MCP server.
-- [zh / at-a-glance / old line 1541] `{ '属性': '识别图片中的文字（OCR）', 'PixlStash': '官网未说明' },` : Verified wrong: the site now states licences (GPLv3 backend, MIT frontend), OCR through Florence-2 and an MCP server.
-- [zh / at-a-glance / old line 1543] `{ '属性': '本地API', 'PixlStash': 'REST API；端点未公开文档' },` : Verified wrong: the site now states licences (GPLv3 backend, MIT frontend), OCR through Florence-2 and an MCP server.
-- [zh / what-is-pixlstash / old line 1551] `'**PixlStash是图像库管理工具，不是聊天应用，也不是图像生成器。**仓库将其描述为在“已经失控的图像库”中找东西的工具：它自动导入并给图片打标签，按内容或人脸搜索，并通过REST API向ComfyUI等其他工` : Outdated or wrong: PixlStash 2.x can drive image generation, so not-an-image-generator is false; source list now includes release notes.
-- [zh / what-is-pixlstash / old line 1552] `'1.11版会读取你已有的文件夹，并根据文件夹名称创建项目、人物和集合，不会复制、移动或重命名任何文件。你可以把它作为桌面应用使用，也可以在服务器上无界面运行并通过浏览器访问。',` : Outdated or wrong: PixlStash 2.x can drive image generation, so not-an-image-generator is false; source list now includes release notes.
-- [zh / what-is-pixlstash / old line 1553] `'本评测依据官网的安装、功能、AI和隐私页面以及GitHub仓库。我们没有实际上手测试，因此这里不评价速度、打标签的准确度和稳定性。',` : Outdated or wrong: PixlStash 2.x can drive image generation, so not-an-image-generator is false; source list now includes release notes.
-- [zh / how-to-get-started / old line 1569] `whyItMatters: '应用会检测你的硬件，并一次性下载匹配的NVIDIA、实验性AMD或CPU后端；安装页给出的大小是几百MB到几GB。',` : Outdated: upgrade advice was about 1.11; 2.1 migrates the database (release notes).
-- [zh / how-to-get-started / old line 1577] `whyItMatters: '1.11的发布说明提到它会给数据库新增列，请在PixlStash停止运行时复制图像库文件夹。',` : Outdated: upgrade advice was about 1.11; 2.1 migrates the database (release notes).
-- [zh / features / old line 1585] `'**核心思路是快速审阅和搜索大型图像库。**以下内容均来自功能页。',` : Outdated: feature descriptions extended for 2.x; the old facts are kept inside the new wording.
-- [zh / features / old line 1589] `'**打标签与描述。**四种打标签工具（PixlStash Tagger、WD14、Florence-2、JoyCaption）按请求选择，审核队列会把模型最可能出错的标签排在前面。',` : Outdated: feature descriptions extended for 2.x; the old facts are kept inside the new wording.
-- [zh / models-hardware / old line 1601] `'**所有模型都在你的电脑上运行，权重在首次启动时下载。**AI页面列出：语义搜索用OpenCLIP ViT-B-32，人脸用InsightFace SCRFD-10G配buffalo_l包，描述与分割用Florence` : Risk fix or wrong: every-model-works-offline contradicts the README download note; Florence-2 also reads text; default-taggers wording was unverified.
-- [zh / models-hardware / old line 1602] `'默认的打标签工具是PixlStash Tagger（据称是wd-convnext-tagger-v3的微调版），另有WD14和JoyCaption。Moondream2可通过pixlstash-cli作为插件安装。',` : Risk fix or wrong: every-model-works-offline contradicts the README download note; Florence-2 also reads text; default-taggers wording was unverified.
-- [zh / models-hardware / old line 1603] `'桌面应用内置CPU运行时，因此所有模型从首次启动起即可离线运行。NVIDIA CUDA加速是可选下载，AMD ROCm支持属于实验性质且仅限桌面应用，官网没有公布RAM或VRAM要求。',` : Risk fix or wrong: every-model-works-offline contradicts the README download note; Florence-2 also reads text; default-taggers wording was unverified.
-- [zh / privacy / old line 1610] `'**据隐私政策（2026年8月3日更新），你的图像库永远不会到达开发者手中。**政策称没有账号、云同步和中央服务器，分享是可选且可撤销的。更新检查和匿名安装ID默认均为关闭；开启后只会发送版本、安装类型或随机ID，绝不` : Outdated: only the 3 Aug 2026 policy was cited; the 28 Oct 2026 repository copy adds a Civitai lookup; face-model licence facts added from README.
-- [zh / privacy / old line 1612] `'人脸分组会为图片中的人物生成人脸嵌入。据官网，这些数据保留在你的电脑上，但对他人的照片或商业用途是否允许，需要你自行负责；官网为商业用途提供AuraFace包，对其余模型没有给出许可条款。据GitHub，代码采用GPL` : Outdated: only the 3 Aug 2026 policy was cited; the 28 Oct 2026 repository copy adds a Civitai lookup; face-model licence facts added from README.
-- [zh / tradeoffs / old line 1644] `'限制 / 注意事项': '项目较新、星标不多；官网未写明许可证。',` : Verified wrong: the site does name a licence; hand-typed star count replaced by the live starsFor value.
-- [zh / vs-alternatives / old line 1653] `'目录中没有其他图像库管理工具，所以下面列出的是只覆盖同一任务一部分的工具：给图片生成描述的视觉模型、自托管的打标签应用，以及PixlStash所连接的图像生成器。',` : Verified wrong: the directory does hold image-library managers (Immich, PhotoPrism); intro and table corrected.
-- [zh / who-should-not-use / old line 1708] `'**Intel Mac用户。**macOS应用仅支持Apple Silicon。',` : Outdated or imprecise: account model, licence guidance and Intel Mac route corrected from README and install page.
-- [zh / who-should-not-use / old line 1709] `'**需要多用户访问的团队。**官网没有描述多用户支持。',` : Outdated or imprecise: account model, licence guidance and Intel Mac route corrected from README and install page.
-- [zh / who-should-not-use / old line 1711] `'**尚未核对模型许可证的商业用户。**只有人脸包附带许可说明。',` : Outdated or imprecise: account model, licence guidance and Intel Mac route corrected from README and install page.
-- [zh / faq / old line 1720] `a: '不需要。桌面应用内置CPU运行时；NVIDIA CUDA和实验性的AMD加速是可选下载。',` : Outdated or wrong: the 1.12 release-candidate question is obsolete; Python version, demo link (now via features page) and GPU answer corrected.
-- [zh / faq / old line 1728] `a: '可以。Windows服务器安装包、Docker镜像和pip包都会在9537端口提供浏览器界面。',` : Outdated or wrong: the 1.12 release-candidate question is obsolete; Python version, demo link (now via features page) and GPU answer corrected.
-- [zh / faq / old line 1731] `q: 'v1.12的候选版本是什么？',` : Outdated or wrong: the 1.12 release-candidate question is obsolete; Python version, demo link (now via features page) and GPU answer corrected.
-- [zh / faq / old line 1732] `a: '它们是GitHub上的预发布版本。本评测针对最新稳定版1.11.5。',` : Outdated or wrong: the 1.12 release-candidate question is obsolete; Python version, demo link (now via features page) and GPU answer corrected.
-- [zh / faq / old line 1736] `a: '有，官网提供了[在线演示](https://demo.pixlstash.dev/)链接。',` : Outdated or wrong: the 1.12 release-candidate question is obsolete; Python version, demo link (now via features page) and GPU answer corrected.
-- [zh / verdict / old line 1744] `'对于需要用本地AI管理大型图像库的创作者，PixlStash是一个有前景的选择：它像普通应用一样安装，原地读取现有文件夹，并把模型保留在你的电脑上。',` : Verified wrong: site-names-no-license and 89 stars are no longer true.
-- [zh / verdict / old line 1745] `'需要留意的是成熟度和透明度：没有文件格式列表，没有规模数据，官网未写明许可证，GitHub星标为89。在把它指向无法替代的档案之前，先在文件夹副本上试用，并提前备份。',` : Verified wrong: site-names-no-license and 89 stars are no longer true.
-- [zh / sources / old line 1756] `'[PixlStash新功能](https://pixlstash.dev/whatsnew.html) — 1.11版变更和版本历史。',` : Outdated: source descriptions named version 1.11 and omitted the backend/frontend licence split.
-- [zh / sources / old line 1758] `'[PixlStash的GitHub仓库](https://github.com/pikselkroken/pixlstash) — GPL-3.0许可证、发布文件和星标数。',` : Outdated: source descriptions named version 1.11 and omitted the backend/frontend licence split.
-- [es / meta / old line 1778] `dateModified: '2026-10-17',` : Outdated: 1.11.5-era dates, reading time, or lead that said GPL-3.0 only and site-names-no-license, both superseded by 2.1.0 and the current site.
-- [es / meta / old line 1779] `next_refresh_due: '2027-04-17',` : Outdated: 1.11.5-era dates, reading time, or lead that said GPL-3.0 only and site-names-no-license, both superseded by 2.1.0 and the current site.
-- [es / meta / old line 1792] `readTime: '9 min de lectura',` : Outdated: 1.11.5-era dates, reading time, or lead that said GPL-3.0 only and site-names-no-license, both superseded by 2.1.0 and the current site.
-- [es / meta / old line 1808] `'**PixlStash es un gestor gratuito de bibliotecas de imágenes bajo GPL-3.0 que se ejecuta como app de escritor` : Outdated: 1.11.5-era dates, reading time, or lead that said GPL-3.0 only and site-names-no-license, both superseded by 2.1.0 and the current site.
-- [es / quick-answer / old line 1817] `'Búsqueda semántica, búsqueda facial, cola de duplicados y una puntuación de calidad calibrada.',` : Outdated: version 1.11.5 feature list and old checked date; 2.1.0 adds Studio, LoRA training and text search.
-- [es / quick-answer / old line 1821] `updatedDate: '2026-10-17',` : Outdated: version 1.11.5 feature list and old checked date; 2.1.0 adds Studio, LoRA training and text search.
-- [es / key-takeaways / old line 1858] `'Versión analizada: 1.11.5, publicada el 8 de octubre de 2026; el propio repositorio se actualizó por última v` : Verified wrong or outdated: old version, release date, feature list and maturity line (now 2.1.0 of 17 Dec 2026).
-- [es / key-takeaways / old line 1861] `'Funciones destacadas: búsqueda semántica y facial, cola de revisión de etiquetas, cola de duplicados, nodos d` : Verified wrong or outdated: old version, release date, feature list and maturity line (now 2.1.0 of 17 Dec 2026).
-- [es / key-takeaways / old line 1862] `'Madurez: un proyecto joven que no publica una lista de formatos de archivo ni límites de tamaño de biblioteca` : Verified wrong or outdated: old version, release date, feature list and maturity line (now 2.1.0 of 17 Dec 2026).
-- [es / get-it / old line 1873] `{ 'Plataforma': 'App de escritorio para Windows', 'Descarga': '[PixlStash-desktop-1.11.5-win-x64.exe](https://` : Outdated: 1.11.5 file names, Python 3.10+ (PyPI now requires 3.11+); note extended with download size and Intel Mac route.
-- [es / get-it / old line 1874] `{ 'Plataforma': 'App de escritorio para macOS', 'Descarga': '[PixlStash-desktop-1.11.5-mac-arm64.dmg](https://` : Outdated: 1.11.5 file names, Python 3.10+ (PyPI now requires 3.11+); note extended with download size and Intel Mac route.
-- [es / get-it / old line 1876] `{ 'Plataforma': 'Instalador de servidor para Windows', 'Descarga': '[pixlstash-server-1.11.5-windows-x64.exe](` : Outdated: 1.11.5 file names, Python 3.10+ (PyPI now requires 3.11+); note extended with download size and Intel Mac route.
-- [es / get-it / old line 1878] `{ 'Plataforma': 'pip (Python 3.10+)', 'Descarga': '[pip install pixlstash](https://pixlstash.dev/install.html)` : Outdated: 1.11.5 file names, Python 3.10+ (PyPI now requires 3.11+); note extended with download size and Intel Mac route.
-- [es / get-it / old line 1883] `note: 'La app de macOS no funciona en Mac con Intel. En Linux, el AppImage puede necesitar libfuse2 en distrib` : Outdated: 1.11.5 file names, Python 3.10+ (PyPI now requires 3.11+); note extended with download size and Intel Mac route.
-- [es / at-a-glance / old line 1892] `{ 'Atributo': 'Licencia', 'PixlStash': 'GPL-3.0 (según GitHub)' },` : Verified wrong: the site now states licences (GPLv3 backend, MIT frontend), OCR through Florence-2 and an MCP server.
-- [es / at-a-glance / old line 1894] `{ 'Atributo': 'Lee texto en imágenes (OCR)', 'PixlStash': 'No indicado en el sitio' },` : Verified wrong: the site now states licences (GPLv3 backend, MIT frontend), OCR through Florence-2 and an MCP server.
-- [es / at-a-glance / old line 1896] `{ 'Atributo': 'API local', 'PixlStash': 'API REST; endpoints sin documentar' },` : Verified wrong: the site now states licences (GPLv3 backend, MIT frontend), OCR through Florence-2 and an MCP server.
-- [es / what-is-pixlstash / old line 1904] `'**PixlStash es un gestor de bibliotecas de imágenes, no una app de chat ni un generador de imágenes.** El rep` : Outdated or wrong: PixlStash 2.x can drive image generation, so not-an-image-generator is false; source list now includes release notes.
-- [es / what-is-pixlstash / old line 1905] `'La versión 1.11 lee las carpetas que ya tienes y crea proyectos, personas y conjuntos a partir de sus nombres` : Outdated or wrong: PixlStash 2.x can drive image generation, so not-an-image-generator is false; source list now includes release notes.
-- [es / what-is-pixlstash / old line 1906] `'Esta reseña se basa en el sitio web, sus páginas de instalación, funciones, IA y privacidad, y el repositorio` : Outdated or wrong: PixlStash 2.x can drive image generation, so not-an-image-generator is false; source list now includes release notes.
-- [es / how-to-get-started / old line 1922] `whyItMatters: 'La app detecta tu hardware y descarga una sola vez un backend adecuado de NVIDIA, AMD experimen` : Outdated: upgrade advice was about 1.11; 2.1 migrates the database (release notes).
-- [es / how-to-get-started / old line 1930] `whyItMatters: 'Las notas de la versión 1.11 indican que añade columnas a la base de datos, así que copia la ca` : Outdated: upgrade advice was about 1.11; 2.1 migrates the database (release notes).
-- [es / features / old line 1938] `'**La idea central es revisar y buscar rápidamente en una biblioteca grande.** Todo lo siguiente procede de la` : Outdated: feature descriptions extended for 2.x; the old facts are kept inside the new wording.
-- [es / features / old line 1942] `'**Etiquetado y descripciones.** Cuatro etiquetadores (PixlStash Tagger, WD14, Florence-2, JoyCaption) se elig` : Outdated: feature descriptions extended for 2.x; the old facts are kept inside the new wording.
-- [es / models-hardware / old line 1954] `'**Todos los modelos se ejecutan en tu equipo y los pesos se descargan en el primer inicio.** La página de IA ` : Risk fix or wrong: every-model-works-offline contradicts the README download note; Florence-2 also reads text; default-taggers wording was unverified.
-- [es / models-hardware / old line 1955] `'Los etiquetadores por defecto son PixlStash Tagger, descrito como un finetune de wd-convnext-tagger-v3, ademá` : Risk fix or wrong: every-model-works-offline contradicts the README download note; Florence-2 also reads text; default-taggers wording was unverified.
-- [es / models-hardware / old line 1956] `'La app de escritorio incluye un runtime de CPU, de modo que todos los modelos funcionan sin conexión desde el` : Risk fix or wrong: every-model-works-offline contradicts the README download note; Florence-2 also reads text; default-taggers wording was unverified.
-- [es / privacy / old line 1963] `'**Según la política de privacidad (última actualización: 3 de agosto de 2026), tu biblioteca nunca llega al d` : Outdated: only the 3 Aug 2026 policy was cited; the 28 Oct 2026 repository copy adds a Civitai lookup; face-model licence facts added from README.
-- [es / privacy / old line 1965] `'La agrupación de rostros crea embeddings faciales de las personas que aparecen en tus imágenes. Según el siti` : Outdated: only the 3 Aug 2026 policy was cited; the 28 Oct 2026 repository copy adds a Civitai lookup; face-model licence facts added from README.
-- [es / tradeoffs / old line 1997] `'Limitación / salvedad': 'Proyecto joven con pocas estrellas; el sitio no cita licencia.',` : Verified wrong: the site does name a licence; hand-typed star count replaced by the live starsFor value.
-- [es / vs-alternatives / old line 2006] `'El directorio no incluye otro gestor de bibliotecas de imágenes, así que estas herramientas cubren solo parte` : Verified wrong: the directory does hold image-library managers (Immich, PhotoPrism); intro and table corrected.
-- [es / who-should-not-use / old line 2061] `'**Propietarios de Mac con Intel.** La app de macOS es solo para Apple Silicon.',` : Outdated or imprecise: account model, licence guidance and Intel Mac route corrected from README and install page.
-- [es / who-should-not-use / old line 2062] `'**Equipos que necesitan acceso multiusuario.** El sitio no describe compatibilidad multiusuario.',` : Outdated or imprecise: account model, licence guidance and Intel Mac route corrected from README and install page.
-- [es / who-should-not-use / old line 2064] `'**Usuarios comerciales que no hayan revisado las licencias de los modelos.** Solo los paquetes de rostros inc` : Outdated or imprecise: account model, licence guidance and Intel Mac route corrected from README and install page.
-- [es / faq / old line 2073] `a: 'No. La app de escritorio incluye un runtime de CPU; NVIDIA CUDA y la aceleración experimental de AMD son d` : Outdated or wrong: the 1.12 release-candidate question is obsolete; Python version, demo link (now via features page) and GPU answer corrected.
-- [es / faq / old line 2081] `a: 'Sí. Un instalador de servidor para Windows, una imagen de Docker y un paquete pip sirven la interfaz del n` : Outdated or wrong: the 1.12 release-candidate question is obsolete; Python version, demo link (now via features page) and GPU answer corrected.
-- [es / faq / old line 2084] `q: '¿Qué son las versiones candidatas de la 1.12?',` : Outdated or wrong: the 1.12 release-candidate question is obsolete; Python version, demo link (now via features page) and GPU answer corrected.
-- [es / faq / old line 2085] `a: 'Son versiones preliminares en GitHub. Esta reseña cubre la última versión estable, la 1.11.5.',` : Outdated or wrong: the 1.12 release-candidate question is obsolete; Python version, demo link (now via features page) and GPU answer corrected.
-- [es / faq / old line 2089] `a: 'Sí, el sitio enlaza una [demostración en vivo](https://demo.pixlstash.dev/).',` : Outdated or wrong: the 1.12 release-candidate question is obsolete; Python version, demo link (now via features page) and GPU answer corrected.
-- [es / verdict / old line 2097] `'PixlStash es una opción prometedora para creadores que necesitan domar una gran biblioteca de imágenes con IA` : Verified wrong: site-names-no-license and 89 stars are no longer true.
-- [es / verdict / old line 2098] `'Las salvedades son la madurez y la transparencia: no hay lista de formatos de archivo ni cifras de escala, el` : Verified wrong: site-names-no-license and 89 stars are no longer true.
-- [es / sources / old line 2109] `'[Novedades de PixlStash](https://pixlstash.dev/whatsnew.html) — cambios de la versión 1.11 e historial de ver` : Outdated: source descriptions named version 1.11 and omitted the backend/frontend licence split.
-- [es / sources / old line 2111] `'[PixlStash en GitHub](https://github.com/pikselkroken/pixlstash) — licencia GPL-3.0, archivos de versión y nú` : Outdated: source descriptions named version 1.11 and omitted the backend/frontend licence split.
-- [pt / meta / old line 2131] `dateModified: '2026-10-17',` : Outdated: 1.11.5-era dates, reading time, or lead that said GPL-3.0 only and site-names-no-license, both superseded by 2.1.0 and the current site.
-- [pt / meta / old line 2132] `next_refresh_due: '2027-04-17',` : Outdated: 1.11.5-era dates, reading time, or lead that said GPL-3.0 only and site-names-no-license, both superseded by 2.1.0 and the current site.
-- [pt / meta / old line 2145] `readTime: '9 min de leitura',` : Outdated: 1.11.5-era dates, reading time, or lead that said GPL-3.0 only and site-names-no-license, both superseded by 2.1.0 and the current site.
-- [pt / meta / old line 2161] `'**O PixlStash é um gerenciador gratuito de biblioteca de imagens sob GPL-3.0 que roda como app de desktop ou ` : Outdated: 1.11.5-era dates, reading time, or lead that said GPL-3.0 only and site-names-no-license, both superseded by 2.1.0 and the current site.
-- [pt / quick-answer / old line 2170] `'Busca semântica, busca facial, fila de duplicatas e uma pontuação de qualidade calibrada.',` : Outdated: version 1.11.5 feature list and old checked date; 2.1.0 adds Studio, LoRA training and text search.
-- [pt / quick-answer / old line 2174] `updatedDate: '2026-10-17',` : Outdated: version 1.11.5 feature list and old checked date; 2.1.0 adds Studio, LoRA training and text search.
-- [pt / key-takeaways / old line 2211] `'Versão analisada: 1.11.5, lançada em 8 de outubro de 2026; o próprio repositório foi atualizado pela última v` : Verified wrong or outdated: old version, release date, feature list and maturity line (now 2.1.0 of 17 Dec 2026).
-- [pt / key-takeaways / old line 2214] `'Recursos de destaque: busca semântica e facial, fila de revisão de tags, fila de duplicatas, nós do ComfyUI.'` : Verified wrong or outdated: old version, release date, feature list and maturity line (now 2.1.0 of 17 Dec 2026).
-- [pt / key-takeaways / old line 2215] `'Maturidade: um projeto jovem que não publica lista de formatos de arquivo nem limites de tamanho de bibliotec` : Verified wrong or outdated: old version, release date, feature list and maturity line (now 2.1.0 of 17 Dec 2026).
-- [pt / get-it / old line 2226] `{ 'Plataforma': 'App de desktop para Windows', 'Download': '[PixlStash-desktop-1.11.5-win-x64.exe](https://git` : Outdated: 1.11.5 file names, Python 3.10+ (PyPI now requires 3.11+); note extended with download size and Intel Mac route.
-- [pt / get-it / old line 2227] `{ 'Plataforma': 'App de desktop para macOS', 'Download': '[PixlStash-desktop-1.11.5-mac-arm64.dmg](https://git` : Outdated: 1.11.5 file names, Python 3.10+ (PyPI now requires 3.11+); note extended with download size and Intel Mac route.
-- [pt / get-it / old line 2229] `{ 'Plataforma': 'Instalador de servidor para Windows', 'Download': '[pixlstash-server-1.11.5-windows-x64.exe](` : Outdated: 1.11.5 file names, Python 3.10+ (PyPI now requires 3.11+); note extended with download size and Intel Mac route.
-- [pt / get-it / old line 2231] `{ 'Plataforma': 'pip (Python 3.10+)', 'Download': '[pip install pixlstash](https://pixlstash.dev/install.html)` : Outdated: 1.11.5 file names, Python 3.10+ (PyPI now requires 3.11+); note extended with download size and Intel Mac route.
-- [pt / get-it / old line 2236] `note: 'O app para macOS não roda em Macs com Intel. No Linux, o AppImage pode precisar do libfuse2 em distribu` : Outdated: 1.11.5 file names, Python 3.10+ (PyPI now requires 3.11+); note extended with download size and Intel Mac route.
-- [pt / at-a-glance / old line 2245] `{ 'Atributo': 'Licença', 'PixlStash': 'GPL-3.0 (segundo o GitHub)' },` : Verified wrong: the site now states licences (GPLv3 backend, MIT frontend), OCR through Florence-2 and an MCP server.
-- [pt / at-a-glance / old line 2247] `{ 'Atributo': 'Lê texto em imagens (OCR)', 'PixlStash': 'Não informado no site' },` : Verified wrong: the site now states licences (GPLv3 backend, MIT frontend), OCR through Florence-2 and an MCP server.
-- [pt / at-a-glance / old line 2249] `{ 'Atributo': 'API local', 'PixlStash': 'API REST; endpoints não documentados' },` : Verified wrong: the site now states licences (GPLv3 backend, MIT frontend), OCR through Florence-2 and an MCP server.
-- [pt / what-is-pixlstash / old line 2257] `'**O PixlStash é um gerenciador de biblioteca de imagens, não um app de chat nem um gerador de imagens.** O re` : Outdated or wrong: PixlStash 2.x can drive image generation, so not-an-image-generator is false; source list now includes release notes.
-- [pt / what-is-pixlstash / old line 2258] `'A versão 1.11 lê as pastas que você já tem e cria projetos, pessoas e conjuntos a partir dos nomes delas, sem` : Outdated or wrong: PixlStash 2.x can drive image generation, so not-an-image-generator is false; source list now includes release notes.
-- [pt / what-is-pixlstash / old line 2259] `'Esta análise se baseia no site, em suas páginas de instalação, recursos, IA e privacidade, e no repositório d` : Outdated or wrong: PixlStash 2.x can drive image generation, so not-an-image-generator is false; source list now includes release notes.
-- [pt / how-to-get-started / old line 2275] `whyItMatters: 'O app detecta seu hardware e baixa uma única vez um backend adequado de NVIDIA, AMD experimenta` : Outdated: upgrade advice was about 1.11; 2.1 migrates the database (release notes).
-- [pt / how-to-get-started / old line 2283] `whyItMatters: 'As notas da versão 1.11 dizem que ela adiciona colunas ao banco de dados; copie a pasta da bibl` : Outdated: upgrade advice was about 1.11; 2.1 migrates the database (release notes).
-- [pt / features / old line 2291] `'**A ideia central é revisar e pesquisar uma biblioteca grande com rapidez.** Tudo o que segue vem da página d` : Outdated: feature descriptions extended for 2.x; the old facts are kept inside the new wording.
-- [pt / features / old line 2295] `'**Marcação e legendas.** Quatro marcadores (PixlStash Tagger, WD14, Florence-2, JoyCaption) são escolhidos a ` : Outdated: feature descriptions extended for 2.x; the old facts are kept inside the new wording.
-- [pt / models-hardware / old line 2307] `'**Todos os modelos rodam no seu computador, e os pesos são baixados na primeira execução.** A página de IA ci` : Risk fix or wrong: every-model-works-offline contradicts the README download note; Florence-2 also reads text; default-taggers wording was unverified.
-- [pt / models-hardware / old line 2308] `'Os marcadores padrão são o PixlStash Tagger, descrito como um finetune do wd-convnext-tagger-v3, além de WD14` : Risk fix or wrong: every-model-works-offline contradicts the README download note; Florence-2 also reads text; default-taggers wording was unverified.
-- [pt / models-hardware / old line 2309] `'O app de desktop inclui um runtime de CPU, então todos os modelos funcionam offline desde a primeira execução` : Risk fix or wrong: every-model-works-offline contradicts the README download note; Florence-2 also reads text; default-taggers wording was unverified.
-- [pt / privacy / old line 2316] `'**Segundo a política de privacidade (atualizada em 3 de agosto de 2026), sua biblioteca nunca chega ao desenv` : Outdated: only the 3 Aug 2026 policy was cited; the 28 Oct 2026 repository copy adds a Civitai lookup; face-model licence facts added from README.
-- [pt / privacy / old line 2318] `'O agrupamento de rostos cria embeddings faciais das pessoas nas suas imagens. Segundo o site, eles ficam no s` : Outdated: only the 3 Aug 2026 policy was cited; the 28 Oct 2026 repository copy adds a Civitai lookup; face-model licence facts added from README.
-- [pt / tradeoffs / old line 2350] `'Limitação / ressalva': 'Projeto jovem com poucas estrelas; o site não cita licença.',` : Verified wrong: the site does name a licence; hand-typed star count replaced by the live starsFor value.
-- [pt / vs-alternatives / old line 2359] `'O diretório não tem outro gerenciador de biblioteca de imagens, então estas ferramentas cobrem só parte da me` : Verified wrong: the directory does hold image-library managers (Immich, PhotoPrism); intro and table corrected.
-- [pt / who-should-not-use / old line 2414] `'**Donos de Mac com Intel.** O app para macOS é só para Apple Silicon.',` : Outdated or imprecise: account model, licence guidance and Intel Mac route corrected from README and install page.
-- [pt / who-should-not-use / old line 2415] `'**Equipes que precisam de acesso multiusuário.** O site não descreve suporte multiusuário.',` : Outdated or imprecise: account model, licence guidance and Intel Mac route corrected from README and install page.
-- [pt / who-should-not-use / old line 2417] `'**Usuários comerciais que não conferiram as licenças dos modelos.** Só os pacotes de rostos trazem orientação` : Outdated or imprecise: account model, licence guidance and Intel Mac route corrected from README and install page.
-- [pt / faq / old line 2426] `a: 'Não. O app de desktop inclui um runtime de CPU; NVIDIA CUDA e a aceleração AMD experimental são downloads ` : Outdated or wrong: the 1.12 release-candidate question is obsolete; Python version, demo link (now via features page) and GPU answer corrected.
-- [pt / faq / old line 2434] `a: 'Sim. Um instalador de servidor para Windows, uma imagem Docker e um pacote pip servem a interface do naveg` : Outdated or wrong: the 1.12 release-candidate question is obsolete; Python version, demo link (now via features page) and GPU answer corrected.
-- [pt / faq / old line 2437] `q: 'O que são as versões candidatas da 1.12?',` : Outdated or wrong: the 1.12 release-candidate question is obsolete; Python version, demo link (now via features page) and GPU answer corrected.
-- [pt / faq / old line 2438] `a: 'São pré-lançamentos no GitHub. Esta análise cobre a versão estável mais recente, a 1.11.5.',` : Outdated or wrong: the 1.12 release-candidate question is obsolete; Python version, demo link (now via features page) and GPU answer corrected.
-- [pt / faq / old line 2442] `a: 'Sim, o site linka uma [demonstração ao vivo](https://demo.pixlstash.dev/).',` : Outdated or wrong: the 1.12 release-candidate question is obsolete; Python version, demo link (now via features page) and GPU answer corrected.
-- [pt / verdict / old line 2450] `'O PixlStash é uma opção promissora para criadores que precisam domar uma grande biblioteca de imagens com IA ` : Verified wrong: site-names-no-license and 89 stars are no longer true.
-- [pt / verdict / old line 2451] `'As ressalvas são maturidade e transparência: sem lista de formatos de arquivo, sem números de escala, um site` : Verified wrong: site-names-no-license and 89 stars are no longer true.
-- [pt / sources / old line 2462] `'[Novidades do PixlStash](https://pixlstash.dev/whatsnew.html) — mudanças da versão 1.11 e histórico de versõe` : Outdated: source descriptions named version 1.11 and omitted the backend/frontend licence split.
-- [pt / sources / old line 2464] `'[PixlStash no GitHub](https://github.com/pikselkroken/pixlstash) — licença GPL-3.0, arquivos de versão e núme` : Outdated: source descriptions named version 1.11 and omitted the backend/frontend licence split.
-- [ar / meta / old line 2484] `dateModified: '2026-10-17',` : Outdated: 1.11.5-era dates, reading time, or lead that said GPL-3.0 only and site-names-no-license, both superseded by 2.1.0 and the current site.
-- [ar / meta / old line 2485] `next_refresh_due: '2027-04-17',` : Outdated: 1.11.5-era dates, reading time, or lead that said GPL-3.0 only and site-names-no-license, both superseded by 2.1.0 and the current site.
-- [ar / meta / old line 2491] `'PixlStash مدير مكتبة صور مستضاف ذاتيًا، يضع الوسوم على صورك ويكتب لها أوصافًا ويفهرسها بنماذج ذكاء اصطناعي تع` : Outdated: 1.11.5-era dates, reading time, or lead that said GPL-3.0 only and site-names-no-license, both superseded by 2.1.0 and the current site.
-- [ar / meta / old line 2498] `readTime: '9 دقائق للقراءة',` : Outdated: 1.11.5-era dates, reading time, or lead that said GPL-3.0 only and site-names-no-license, both superseded by 2.1.0 and the current site.
-- [ar / meta / old line 2514] `'**PixlStash مدير مكتبة صور مجاني بترخيص GPL-3.0 يعمل كتطبيق لسطح المكتب أو كخادم دون واجهة، ويستخدم نماذج ذكا` : Outdated: 1.11.5-era dates, reading time, or lead that said GPL-3.0 only and site-names-no-license, both superseded by 2.1.0 and the current site.
-- [ar / quick-answer / old line 2523] `'بحث دلالي وبحث بالوجه وطابور تكرارات ودرجة جودة معايَرة.',` : Outdated: version 1.11.5 feature list and old checked date; 2.1.0 adds Studio, LoRA training and text search.
-- [ar / quick-answer / old line 2527] `updatedDate: '2026-10-17',` : Outdated: version 1.11.5 feature list and old checked date; 2.1.0 adds Studio, LoRA training and text search.
-- [ar / key-takeaways / old line 2560] `text: 'تخيّله مديرَ صور مصممًا لمن لديهم أكوامًا ضخمة من الصور المولّدة بالذكاء الاصطناعي أو صور المراجع: يضع ` : Verified wrong or outdated: old version, release date, feature list and maturity line (now 2.1.0 of 17 Dec 2026).
-- [ar / key-takeaways / old line 2564] `'الإصدار الذي رُوجع: 1.11.5 الصادر في 8 أكتوبر 2026؛ وقد حُدّث المستودع نفسه آخر مرة في 17 أكتوبر 2026، لذا لا` : Verified wrong or outdated: old version, release date, feature list and maturity line (now 2.1.0 of 17 Dec 2026).
-- [ar / key-takeaways / old line 2567] `'أبرز الميزات: البحث الدلالي والبحث بالوجه وطابور مراجعة الوسوم وطابور التكرارات وعُقد ComfyUI.',` : Verified wrong or outdated: old version, release date, feature list and maturity line (now 2.1.0 of 17 Dec 2026).
-- [ar / key-takeaways / old line 2568] `'النضج: مشروع حديث لا ينشر قائمة بصيغ الملفات المدعومة ولا حدودًا لحجم المكتبة.',` : Verified wrong or outdated: old version, release date, feature list and maturity line (now 2.1.0 of 17 Dec 2026).
-- [ar / get-it / old line 2579] `{ 'المنصة': 'تطبيق Windows لسطح المكتب', 'التنزيل': '[PixlStash-desktop-1.11.5-win-x64.exe](https://github.com` : Outdated: 1.11.5 file names, Python 3.10+ (PyPI now requires 3.11+); note extended with download size and Intel Mac route.
-- [ar / get-it / old line 2580] `{ 'المنصة': 'تطبيق macOS لسطح المكتب', 'التنزيل': '[PixlStash-desktop-1.11.5-mac-arm64.dmg](https://github.com` : Outdated: 1.11.5 file names, Python 3.10+ (PyPI now requires 3.11+); note extended with download size and Intel Mac route.
-- [ar / get-it / old line 2582] `{ 'المنصة': 'مثبّت الخادم لنظام Windows', 'التنزيل': '[pixlstash-server-1.11.5-windows-x64.exe](https://github` : Outdated: 1.11.5 file names, Python 3.10+ (PyPI now requires 3.11+); note extended with download size and Intel Mac route.
-- [ar / get-it / old line 2584] `{ 'المنصة': 'pip (Python 3.10+)', 'التنزيل': '[pip install pixlstash](https://pixlstash.dev/install.html)' },` : Outdated: 1.11.5 file names, Python 3.10+ (PyPI now requires 3.11+); note extended with download size and Intel Mac route.
-- [ar / get-it / old line 2589] `note: 'لا يعمل تطبيق macOS على أجهزة Mac ذات معالج Intel. وفي Linux قد يحتاج AppImage إلى libfuse2 في التوزيعا` : Outdated: 1.11.5 file names, Python 3.10+ (PyPI now requires 3.11+); note extended with download size and Intel Mac route.
-- [ar / at-a-glance / old line 2598] `{ 'الخاصية': 'الترخيص', 'PixlStash': 'GPL-3.0 (بحسب GitHub)' },` : Verified wrong: the site now states licences (GPLv3 backend, MIT frontend), OCR through Florence-2 and an MCP server.
-- [ar / at-a-glance / old line 2600] `{ 'الخاصية': 'قراءة النص في الصور (OCR)', 'PixlStash': 'غير مذكور في الموقع' },` : Verified wrong: the site now states licences (GPLv3 backend, MIT frontend), OCR through Florence-2 and an MCP server.
-- [ar / at-a-glance / old line 2602] `{ 'الخاصية': 'واجهة API محلية', 'PixlStash': 'REST API؛ نقاط الوصول غير موثقة' },` : Verified wrong: the site now states licences (GPLv3 backend, MIT frontend), OCR through Florence-2 and an MCP server.
-- [ar / what-is-pixlstash / old line 2610] `'**PixlStash مدير مكتبة صور، وليس تطبيق دردشة ولا مولّد صور.** يصفه المستودع بأنه أداة للعثور على الأشياء في «` : Outdated or wrong: PixlStash 2.x can drive image generation, so not-an-image-generator is false; source list now includes release notes.
-- [ar / what-is-pixlstash / old line 2611] `'يقرأ الإصدار 1.11 المجلدات التي لديك بالفعل وينشئ منها مشاريع وأشخاصًا ومجموعات من أسمائها، دون نسخ أو نقل أو` : Outdated or wrong: PixlStash 2.x can drive image generation, so not-an-image-generator is false; source list now includes release notes.
-- [ar / what-is-pixlstash / old line 2612] `'تعتمد هذه المراجعة على الموقع وصفحاته للتثبيت والميزات والذكاء الاصطناعي والخصوصية، وعلى مستودع GitHub. لم يُ` : Outdated or wrong: PixlStash 2.x can drive image generation, so not-an-image-generator is false; source list now includes release notes.
-- [ar / how-to-get-started / old line 2628] `whyItMatters: 'يكتشف التطبيق عتادك وينزّل مرة واحدة واجهة خلفية مناسبة لـ NVIDIA أو AMD التجريبية أو CPU؛ وتقد` : Outdated: upgrade advice was about 1.11; 2.1 migrates the database (release notes).
-- [ar / how-to-get-started / old line 2636] `whyItMatters: 'تذكر ملاحظات الإصدار 1.11 أنه يضيف أعمدة إلى قاعدة البيانات، فانسخ مجلد المكتبة والتطبيق متوقف.` : Outdated: upgrade advice was about 1.11; 2.1 migrates the database (release notes).
-- [ar / features / old line 2644] `'**الفكرة الأساسية هي مراجعة مكتبة كبيرة والبحث فيها بسرعة.** كل ما يلي مأخوذ من صفحة الميزات.',` : Outdated: feature descriptions extended for 2.x; the old facts are kept inside the new wording.
-- [ar / features / old line 2648] `'**الوسم والأوصاف.** تُختار أربع أدوات وسم (PixlStash Tagger وWD14 وFlorence-2 وJoyCaption) لكل طلب، ويرتّب طا` : Outdated: feature descriptions extended for 2.x; the old facts are kept inside the new wording.
-- [ar / models-hardware / old line 2660] `'**تعمل جميع النماذج على جهازك، وتُنزَّل الأوزان عند التشغيل الأول.** تذكر صفحة الذكاء الاصطناعي OpenCLIP ViT-` : Risk fix or wrong: every-model-works-offline contradicts the README download note; Florence-2 also reads text; default-taggers wording was unverified.
-- [ar / models-hardware / old line 2661] `'أدوات الوسم الافتراضية هي PixlStash Tagger الموصوف بأنه ضبط دقيق لـ wd-convnext-tagger-v3، إضافة إلى WD14 وJo` : Risk fix or wrong: every-model-works-offline contradicts the README download note; Florence-2 also reads text; default-taggers wording was unverified.
-- [ar / models-hardware / old line 2662] `'يتضمن تطبيق سطح المكتب بيئة تشغيل على CPU، فتعمل جميع النماذج دون اتصال منذ التشغيل الأول. تسريع NVIDIA CUDA ` : Risk fix or wrong: every-model-works-offline contradicts the README download note; Florence-2 also reads text; default-taggers wording was unverified.
-- [ar / privacy / old line 2669] `'**بحسب سياسة الخصوصية (آخر تحديث في 3 أغسطس 2026) لا تصل مكتبتك إلى المطوّر أبدًا.** تذكر السياسة أنه لا يوجد` : Outdated: only the 3 Aug 2026 policy was cited; the 28 Oct 2026 repository copy adds a Civitai lookup; face-model licence facts added from README.
-- [ar / privacy / old line 2671] `'يُنشئ تجميع الوجوه تضمينات وجهية للأشخاص في صورك. يقول الموقع إنها تبقى على جهازك، لكن كون ذلك مسموحًا لصور أ` : Outdated: only the 3 Aug 2026 policy was cited; the 28 Oct 2026 repository copy adds a Civitai lookup; face-model licence facts added from README.
-- [ar / tradeoffs / old line 2703] `'القيد / تنبيه': 'مشروع حديث بنجوم قليلة؛ ولا يذكر الموقع ترخيصًا.',` : Verified wrong: the site does name a licence; hand-typed star count replaced by the live starsFor value.
-- [ar / vs-alternatives / old line 2712] `'لا يضم الدليل مدير مكتبة صور آخر، لذا فالأدوات التالية تغطي جزءًا فقط من المهمة نفسها: نماذج رؤية تصف الصور، ` : Verified wrong: the directory does hold image-library managers (Immich, PhotoPrism); intro and table corrected.
-- [ar / who-should-not-use / old line 2767] `'**مالكو أجهزة Mac ذات معالج Intel.** تطبيق macOS مخصص لـ Apple Silicon فقط.',` : Outdated or imprecise: account model, licence guidance and Intel Mac route corrected from README and install page.
-- [ar / who-should-not-use / old line 2768] `'**الفرق التي تحتاج إلى وصول متعدد المستخدمين.** لا يصف الموقع دعم تعدد المستخدمين.',` : Outdated or imprecise: account model, licence guidance and Intel Mac route corrected from README and install page.
-- [ar / who-should-not-use / old line 2770] `'**المستخدمون التجاريون الذين لم يراجعوا تراخيص النماذج.** حزم الوجوه وحدها مرفقة بإرشاد للترخيص.',` : Outdated or imprecise: account model, licence guidance and Intel Mac route corrected from README and install page.
-- [ar / faq / old line 2779] `a: 'لا. يتضمن تطبيق سطح المكتب بيئة تشغيل على CPU؛ أما NVIDIA CUDA وتسريع AMD التجريبي فتنزيلان اختياريان.',` : Outdated or wrong: the 1.12 release-candidate question is obsolete; Python version, demo link (now via features page) and GPU answer corrected.
-- [ar / faq / old line 2787] `a: 'نعم. يقدّم مثبّت خادم Windows وصورة Docker وحزمة pip واجهة المتصفح على المنفذ 9537.',` : Outdated or wrong: the 1.12 release-candidate question is obsolete; Python version, demo link (now via features page) and GPU answer corrected.
-- [ar / faq / old line 2790] `q: 'ما هي النسخ المرشحة للإصدار 1.12؟',` : Outdated or wrong: the 1.12 release-candidate question is obsolete; Python version, demo link (now via features page) and GPU answer corrected.
-- [ar / faq / old line 2791] `a: 'هي إصدارات تمهيدية على GitHub. وتغطي هذه المراجعة أحدث إصدار مستقر، وهو 1.11.5.',` : Outdated or wrong: the 1.12 release-candidate question is obsolete; Python version, demo link (now via features page) and GPU answer corrected.
-- [ar / faq / old line 2795] `a: 'نعم، يربط الموقع بـ[عرض تجريبي مباشر](https://demo.pixlstash.dev/).',` : Outdated or wrong: the 1.12 release-candidate question is obsolete; Python version, demo link (now via features page) and GPU answer corrected.
-- [ar / verdict / old line 2803] `'PixlStash خيار واعد للمبدعين الذين يحتاجون إلى ترويض مكتبة صور كبيرة بذكاء اصطناعي محلي: يُثبَّت كأي تطبيق عا` : Verified wrong: site-names-no-license and 89 stars are no longer true.
-- [ar / verdict / old line 2804] `'التحفظات تتعلق بالنضج والشفافية: لا قائمة بصيغ الملفات ولا أرقام لقابلية التوسع، والموقع لا يذكر ترخيصًا، و89` : Verified wrong: site-names-no-license and 89 stars are no longer true.
-- [ar / sources / old line 2815] `'[جديد PixlStash](https://pixlstash.dev/whatsnew.html) — تغييرات الإصدار 1.11 وسجل الإصدارات.',` : Outdated: source descriptions named version 1.11 and omitted the backend/frontend licence split.
-- [ar / sources / old line 2817] `'[PixlStash على GitHub](https://github.com/pikselkroken/pixlstash) — ترخيص GPL-3.0 وملفات الإصدار وعدد النجوم.` : Outdated: source descriptions named version 1.11 and omitted the backend/frontend licence split.
-- [ko / meta / old line 2837] `dateModified: '2026-10-17',` : Outdated: 1.11.5-era dates, reading time, or lead that said GPL-3.0 only and site-names-no-license, both superseded by 2.1.0 and the current site.
-- [ko / meta / old line 2838] `next_refresh_due: '2027-04-17',` : Outdated: 1.11.5-era dates, reading time, or lead that said GPL-3.0 only and site-names-no-license, both superseded by 2.1.0 and the current site.
-- [ko / meta / old line 2851] `readTime: '9분 읽기',` : Outdated: 1.11.5-era dates, reading time, or lead that said GPL-3.0 only and site-names-no-license, both superseded by 2.1.0 and the current site.
-- [ko / meta / old line 2867] `'**PixlStash는 데스크톱 앱 또는 헤드리스 서버로 실행되는 무료 GPL-3.0 이미지 라이브러리 관리 도구로, 로컬 AI 모델을 사용해 이미지를 태깅하고 캡션을 생성하며 점수를 매기고 검색` : Outdated: 1.11.5-era dates, reading time, or lead that said GPL-3.0 only and site-names-no-license, both superseded by 2.1.0 and the current site.
-- [ko / quick-answer / old line 2876] `'시맨틱 검색, 얼굴 검색, 중복 대기열, 보정된 품질 점수를 제공합니다.',` : Outdated: version 1.11.5 feature list and old checked date; 2.1.0 adds Studio, LoRA training and text search.
-- [ko / quick-answer / old line 2880] `updatedDate: '2026-10-17',` : Outdated: version 1.11.5 feature list and old checked date; 2.1.0 adds Studio, LoRA training and text search.
-- [ko / key-takeaways / old line 2917] `'검토한 버전: 2026년 10월 8일에 공개된 1.11.5. 저장소 자체는 2026년 10월 17일에 마지막으로 업데이트되었으므로 방치된 프로젝트 경고는 해당되지 않습니다.',` : Verified wrong or outdated: old version, release date, feature list and maturity line (now 2.1.0 of 17 Dec 2026).
-- [ko / key-takeaways / old line 2920] `'주요 기능: 시맨틱 검색과 얼굴 검색, 태그 검토 대기열, 중복 대기열, ComfyUI 노드.',` : Verified wrong or outdated: old version, release date, feature list and maturity line (now 2.1.0 of 17 Dec 2026).
-- [ko / key-takeaways / old line 2921] `'성숙도: 신생 프로젝트로, 지원 파일 형식 목록도 라이브러리 규모 한도도 공개하지 않습니다.',` : Verified wrong or outdated: old version, release date, feature list and maturity line (now 2.1.0 of 17 Dec 2026).
-- [ko / get-it / old line 2932] `{ '플랫폼': 'Windows 데스크톱 앱', '받기': '[PixlStash-desktop-1.11.5-win-x64.exe](https://github.com/pikselkroken/pixls` : Outdated: 1.11.5 file names, Python 3.10+ (PyPI now requires 3.11+); note extended with download size and Intel Mac route.
-- [ko / get-it / old line 2933] `{ '플랫폼': 'macOS 데스크톱 앱', '받기': '[PixlStash-desktop-1.11.5-mac-arm64.dmg](https://github.com/pikselkroken/pixls` : Outdated: 1.11.5 file names, Python 3.10+ (PyPI now requires 3.11+); note extended with download size and Intel Mac route.
-- [ko / get-it / old line 2935] `{ '플랫폼': 'Windows 서버 설치 프로그램', '받기': '[pixlstash-server-1.11.5-windows-x64.exe](https://github.com/pikselkroke` : Outdated: 1.11.5 file names, Python 3.10+ (PyPI now requires 3.11+); note extended with download size and Intel Mac route.
-- [ko / get-it / old line 2937] `{ '플랫폼': 'pip (Python 3.10 이상)', '받기': '[pip install pixlstash](https://pixlstash.dev/install.html)' },` : Outdated: 1.11.5 file names, Python 3.10+ (PyPI now requires 3.11+); note extended with download size and Intel Mac route.
-- [ko / get-it / old line 2942] `note: 'macOS 앱은 Intel Mac에서 실행되지 않습니다. Linux에서는 최신 배포판에서 AppImage에 libfuse2가 필요할 수 있습니다. Windows 설치 프로그램은 서명되어` : Outdated: 1.11.5 file names, Python 3.10+ (PyPI now requires 3.11+); note extended with download size and Intel Mac route.
-- [ko / at-a-glance / old line 2951] `{ '항목': '라이선스', 'PixlStash': 'GPL-3.0 (GitHub 기준)' },` : Verified wrong: the site now states licences (GPLv3 backend, MIT frontend), OCR through Florence-2 and an MCP server.
-- [ko / at-a-glance / old line 2953] `{ '항목': '이미지 속 글자 인식(OCR)', 'PixlStash': '사이트에 명시 없음' },` : Verified wrong: the site now states licences (GPLv3 backend, MIT frontend), OCR through Florence-2 and an MCP server.
-- [ko / at-a-glance / old line 2955] `{ '항목': '로컬 API', 'PixlStash': 'REST API. 엔드포인트 문서는 없음' },` : Verified wrong: the site now states licences (GPLv3 backend, MIT frontend), OCR through Florence-2 and an MCP server.
-- [ko / what-is-pixlstash / old line 2963] `'**PixlStash는 이미지 라이브러리 관리 도구이며 채팅 앱도, 이미지 생성기도 아닙니다.** 저장소는 이를 “감당할 수 없게 불어난 이미지 라이브러리”에서 원하는 것을 찾도록 돕는 도구로 설` : Outdated or wrong: PixlStash 2.x can drive image generation, so not-an-image-generator is false; source list now includes release notes.
-- [ko / what-is-pixlstash / old line 2964] `'버전 1.11은 이미 가진 폴더를 읽고 그 이름으로 프로젝트, 인물, 세트를 만들며 어떤 것도 복사, 이동, 이름 변경하지 않습니다. 데스크톱 앱으로 쓰거나 브라우저 화면이 있는 서버에서 헤드리스` : Outdated or wrong: PixlStash 2.x can drive image generation, so not-an-image-generator is false; source list now includes release notes.
-- [ko / what-is-pixlstash / old line 2965] `'이 리뷰는 공식 사이트의 설치, 기능, AI, 개인정보 페이지와 GitHub 저장소를 근거로 합니다. 직접 사용해 테스트하지 않았으므로 속도, 태깅 정확도, 안정성은 평가하지 않습니다.',` : Outdated or wrong: PixlStash 2.x can drive image generation, so not-an-image-generator is false; source list now includes release notes.
-- [ko / how-to-get-started / old line 2981] `whyItMatters: '앱이 하드웨어를 감지해 맞는 NVIDIA, 실험적 AMD, CPU 백엔드를 한 번 내려받습니다. 설치 페이지는 그 크기를 수백 MB에서 수 GB로 안내합니다.',` : Outdated: upgrade advice was about 1.11; 2.1 migrates the database (release notes).
-- [ko / how-to-get-started / old line 2989] `whyItMatters: '1.11 릴리스 노트에 따르면 데이터베이스에 열이 추가되므로, PixlStash를 종료한 상태에서 라이브러리 폴더를 복사하십시오.',` : Outdated: upgrade advice was about 1.11; 2.1 migrates the database (release notes).
-- [ko / features / old line 2997] `'**핵심 아이디어는 큰 라이브러리를 빠르게 검토하고 검색하는 것입니다.** 아래 내용은 모두 기능 페이지에서 가져왔습니다.',` : Outdated: feature descriptions extended for 2.x; the old facts are kept inside the new wording.
-- [ko / features / old line 3001] `'**태깅과 캡션.** 네 가지 태거(PixlStash Tagger, WD14, Florence-2, JoyCaption)를 요청마다 고르며, 검토 대기열은 모델이 틀릴 가능성이 가장 높은 태그를 ` : Outdated: feature descriptions extended for 2.x; the old facts are kept inside the new wording.
-- [ko / models-hardware / old line 3013] `'**모든 모델은 사용자의 컴퓨터에서 실행되며 가중치는 첫 실행 때 내려받습니다.** AI 페이지는 시맨틱 검색에 OpenCLIP ViT-B-32, 얼굴에 buffalo_l 팩을 쓰는 Insight` : Risk fix or wrong: every-model-works-offline contradicts the README download note; Florence-2 also reads text; default-taggers wording was unverified.
-- [ko / models-hardware / old line 3014] `'기본 태거는 wd-convnext-tagger-v3의 파인튜닝으로 설명되는 PixlStash Tagger와 WD14, JoyCaption입니다. Moondream2는 pixlstash-cli로 플` : Risk fix or wrong: every-model-works-offline contradicts the README download note; Florence-2 also reads text; default-taggers wording was unverified.
-- [ko / models-hardware / old line 3015] `'데스크톱 앱에는 CPU 런타임이 포함되어 있어 모든 모델이 첫 실행부터 오프라인으로 동작합니다. NVIDIA CUDA 가속은 선택적 다운로드이고, AMD ROCm 지원은 실험적이며 데스크톱 앱에서` : Risk fix or wrong: every-model-works-offline contradicts the README download note; Florence-2 also reads text; default-taggers wording was unverified.
-- [ko / privacy / old line 3022] `'**개인정보 처리방침(2026년 8월 3일 업데이트)에 따르면 사용자의 라이브러리는 개발자에게 전달되지 않습니다.** 계정, 클라우드 동기화, 중앙 서버가 없고, 공유는 선택 사항이며 철회할 수 ` : Outdated: only the 3 Aug 2026 policy was cited; the 28 Oct 2026 repository copy adds a Civitai lookup; face-model licence facts added from README.
-- [ko / privacy / old line 3024] `'얼굴 그룹화는 이미지 속 인물의 얼굴 임베딩을 만듭니다. 사이트에 따르면 이 데이터는 사용자의 컴퓨터에 남지만, 다른 사람의 이미지나 상업적 용도로 허용되는지는 사용자의 책임입니다. 사이트는 상업` : Outdated: only the 3 Aug 2026 policy was cited; the 28 Oct 2026 repository copy adds a Civitai lookup; face-model licence facts added from README.
-- [ko / tradeoffs / old line 3056] `'한계 / 유의 사항': '별이 적은 신생 프로젝트이며 사이트에 라이선스 표기가 없습니다.',` : Verified wrong: the site does name a licence; hand-typed star count replaced by the live starsFor value.
-- [ko / vs-alternatives / old line 3065] `'디렉터리에는 다른 이미지 라이브러리 관리 도구가 없으므로, 여기서는 같은 작업의 일부만 다루는 도구를 소개합니다. 이미지에 캡션을 붙이는 비전 모델, 셀프호스팅 태깅 앱, PixlStash가 연결` : Verified wrong: the directory does hold image-library managers (Immich, PhotoPrism); intro and table corrected.
-- [ko / who-should-not-use / old line 3120] `'**Intel Mac 사용자.** macOS 앱은 Apple Silicon 전용입니다.',` : Outdated or imprecise: account model, licence guidance and Intel Mac route corrected from README and install page.
-- [ko / who-should-not-use / old line 3121] `'**다중 사용자 접근이 필요한 팀.** 사이트는 다중 사용자 지원을 설명하지 않습니다.',` : Outdated or imprecise: account model, licence guidance and Intel Mac route corrected from README and install page.
-- [ko / who-should-not-use / old line 3123] `'**모델 라이선스를 확인하지 않은 상업적 사용자.** 라이선스 안내가 있는 것은 얼굴 팩뿐입니다.',` : Outdated or imprecise: account model, licence guidance and Intel Mac route corrected from README and install page.
-- [ko / faq / old line 3132] `a: '아니요. 데스크톱 앱에는 CPU 런타임이 포함되어 있으며, NVIDIA CUDA와 실험적 AMD 가속은 선택적 다운로드입니다.',` : Outdated or wrong: the 1.12 release-candidate question is obsolete; Python version, demo link (now via features page) and GPU answer corrected.
-- [ko / faq / old line 3140] `a: '네. Windows 서버 설치 프로그램, Docker 이미지, pip 패키지 모두 9537 포트에서 브라우저 화면을 제공합니다.',` : Outdated or wrong: the 1.12 release-candidate question is obsolete; Python version, demo link (now via features page) and GPU answer corrected.
-- [ko / faq / old line 3143] `q: 'v1.12 릴리스 후보는 무엇인가요?',` : Outdated or wrong: the 1.12 release-candidate question is obsolete; Python version, demo link (now via features page) and GPU answer corrected.
-- [ko / faq / old line 3144] `a: 'GitHub의 사전 릴리스입니다. 이 리뷰는 최신 안정 버전인 1.11.5를 대상으로 합니다.',` : Outdated or wrong: the 1.12 release-candidate question is obsolete; Python version, demo link (now via features page) and GPU answer corrected.
-- [ko / faq / old line 3148] `a: '네, 사이트에서 [라이브 데모](https://demo.pixlstash.dev/)로 연결됩니다.',` : Outdated or wrong: the 1.12 release-candidate question is obsolete; Python version, demo link (now via features page) and GPU answer corrected.
-- [ko / verdict / old line 3156] `'PixlStash는 큰 이미지 라이브러리를 로컬 AI로 다스리려는 크리에이터에게 유망한 선택지입니다. 일반 앱처럼 설치되고, 기존 폴더를 제자리에서 읽으며, 모델을 사용자의 컴퓨터에 둡니다.',` : Verified wrong: site-names-no-license and 89 stars are no longer true.
-- [ko / verdict / old line 3157] `'유의할 점은 성숙도와 투명성입니다. 파일 형식 목록과 규모 수치가 없고, 사이트에 라이선스 표기가 없으며, GitHub 별은 89개입니다. 대체할 수 없는 아카이브에 쓰기 전에 먼저 폴더 사본으로` : Verified wrong: site-names-no-license and 89 stars are no longer true.
-- [ko / sources / old line 3168] `'[PixlStash 새 소식](https://pixlstash.dev/whatsnew.html) — 버전 1.11 변경 사항과 버전 기록.',` : Outdated: source descriptions named version 1.11 and omitted the backend/frontend licence split.
-- [ko / sources / old line 3170] `'[GitHub의 PixlStash](https://github.com/pikselkroken/pixlstash) — GPL-3.0 라이선스, 릴리스 파일, 별 개수.',` : Outdated: source descriptions named version 1.11 and omitted the backend/frontend licence split.
+Every removed line was read in all 9 locales. The blocks share one layout, so a line at the same position carries the same claim and the same reason; position is the line offset inside the locale block.
+
+### en
+- 4 `dateModified: '2026-10-17',` : dateModified moved to 2026-12-18 because visible content changed.
+- 5 `next_refresh_due: '2027-04-17',` : Refresh date follows the new dateModified (semi-annual).
+- 18 `readTime: '9 min read',` : Reading time updated because the page grew.
+- 34 `'**PixlStash is a free, GPL-3.0 image library manager that runs as a desktop app or a head` : Lead was wrong for 2.1.0: version 1.11.5 is superseded and the no-model-sends-to-any-API claim ignores the configurable OpenAI-compatible captioner. Privacy facts stay in the privacy section.
+- 43 `'Semantic search, face search, duplicate queue and a calibrated quality score.',` : Feature bullet outdated; 2.x adds text search, LoRA training and Studio. Search and duplicates stay in the new bullet.
+- 47 `updatedDate: '2026-10-17',` : Quick-answer checked date updated.
+- 84 `'Version reviewed: 1.11.5, released 8 October 2026; the repository itself was last updated` : Version 1.11.5 of 8 October superseded by 2.1.0 of 17 December; stale check redone.
+- 87 `'Standout features: semantic and face search, tag review queue, duplicate queue, ComfyUI n` : Feature summary outdated; new line keeps search, queues and ComfyUI and adds text search and LoRA training.
+- 88 `'Maturity: a young project that publishes no file-format list and no library-size limits.'` : Maturity line kept in substance and extended with the repository start date.
+- 99 `{ 'Platform': 'Windows desktop app', 'Get It': '[PixlStash-desktop-1.11.5-win-x64.exe](htt` : File name wrong for the current release.
+- 100 `{ 'Platform': 'macOS desktop app', 'Get It': '[PixlStash-desktop-1.11.5-mac-arm64.dmg](htt` : File name wrong for the current release.
+- 102 `{ 'Platform': 'Windows server installer', 'Get It': '[pixlstash-server-1.11.5-windows-x64.` : File name wrong for the current release.
+- 104 `{ 'Platform': 'pip (Python 3.10+)', 'Get It': '[pip install pixlstash](https://pixlstash.d` : Python 3.10 is wrong for 2.1.0; PyPI requires 3.11 or newer.
+- 109 `note: 'The macOS app does not run on Intel Macs. On Linux the AppImage may need libfuse2 o` : Note extended with download size and the Intel Mac route; libfuse2 and SmartScreen facts retained.
+- 118 `{ 'Attribute': 'License', 'PixlStash': 'GPL-3.0 (per GitHub)' },` : Licence row incomplete: the site now states GPLv3 backend and MIT frontend.
+- 120 `{ 'Attribute': 'Reads text in images (OCR)', 'PixlStash': 'Not stated on the site' },` : Wrong now: the developer states text in images is read with Florence-2.
+- 122 `{ 'Attribute': 'Local API', 'PixlStash': 'REST API; endpoints not documented on site' },` : Wrong now: an MCP server exists and the REST API is documented.
+- 130 `'**PixlStash is an image library manager, not a chat app or an image generator.** The repo` : Wrong for 2.x: it can generate images through ComfyUI, so not an image generator is false; the old README quote is gone from the README description.
+- 131 `'Version 1.11 reads folders you already have and builds projects, people and sets from the` : Version 1.11 wording outdated; import-in-place facts retained.
+- 132 `'This review draws on the website, its install, feature, AI and privacy pages, and the Git` : Source list now includes the release notes; the no-hands-on-testing statement is retained.
+- 148 `whyItMatters: 'The app detects your hardware and downloads a matching NVIDIA, experimental` : Step extended with the NVIDIA driver 580 requirement; rest retained.
+- 156 `whyItMatters: 'The 1.11 release notes say it adds database columns, so copy the library fo` : Upgrade advice referred to 1.11; replaced with the 2.1 database migration and return path.
+- 164 `'**The core idea is to review and search a large library quickly.** Everything below comes` : Summary now also covers reuse and names all three sources.
+- 168 `'**Tagging and captions.** Four taggers (PixlStash Tagger, WD14, Florence-2, JoyCaption) a` : Sentence extended with COCO and Ideogram export; taggers and review queue retained.
+- 180 `'**All models run on your machine, and the weights download on first start.** The AI page ` : Florence-2 also reads text; the model list is retained.
+- 181 `'The default taggers are the PixlStash Tagger, described as a wd-convnext-tagger-v3 finetu` : Default-taggers wording was not supported by the sources; the tagger list is retained and Florence-2 added.
+- 182 `'The desktop app includes a CPU runtime, so every model works offline on first launch. NVI` : Every-model-works-offline conflicts with the README first-start download; desktop-only AMD is outdated (README documents ROCm for a server install).
+- 189 `'**The privacy policy, last updated 3 August 2026, says your library never reaches the dev` : Only the 3 August policy was cited; both copies are now cited. What the optional checks send and revocable sharing are retained in a restored sentence.
+- 191 `'Face grouping creates face embeddings of the people in your pictures. They stay on your m` : Licence statements outdated (site now names licences); face-data responsibility, AuraFace and no-traffic-inspection are retained.
+- 223 `'Limitation / caveat': 'Young project with few stars; the site names no license.',` : Wrong now: the site names a licence; typed star wording replaced by the live star value.
+- 232 `'The directory holds no other image-library manager, so these are tools that cover part of` : False: the directory lists Immich and PhotoPrism; intro corrected.
+- 287 `'**Intel Mac owners.** The macOS app is Apple Silicon only.',` : Extended with the pip or Docker route for Intel Macs.
+- 288 `'**Teams that need multi-user access.** The site does not describe multi-user support.',` : Rewritten to what the README documents (one owner account plus read-only links).
+- 290 `'**Commercial users who have not checked model licences.** Only the face packs come with l` : Now names the non-commercial condition of the default face weights.
+- 299 `a: 'No. The desktop app includes a CPU runtime; NVIDIA CUDA and experimental AMD accelerat` : Answer extended with the LoRA GPU requirement.
+- 307 `a: 'Yes. A Windows server installer, a Docker image and a pip package serve the browser in` : Python requirement added.
+- 310 `q: 'Which version are the v1.12 release candidates?',` : Question obsolete: 1.12 release candidates were superseded by stable releases.
+- 311 `a: 'They are pre-releases on GitHub. This review covers the latest stable release, 1.11.5.` : Answer obsolete for the same reason.
+- 315 `a: 'Yes, the site links a [live demo](https://demo.pixlstash.dev/).',` : The demo link is now reached through the features page.
+- 323 `'PixlStash is a promising fit for creators who need to tame a large image library with loc` : Verdict updated: LoRA training added; local-model fact is stated in the models section.
+- 324 `'The caveats are maturity and transparency: no file-format list, no scale figures, a site ` : No-licence and 89-stars claims are wrong now; maturity caveats and backup advice retained.
+- 335 `'[PixlStash what\'s new](https://pixlstash.dev/whatsnew.html) — version 1.11 changes and v` : Source description named version 1.11.
+- 337 `'[PixlStash on GitHub](https://github.com/pikselkroken/pixlstash) — GPL-3.0 license, relea` : Source description updated (licence split is covered in the privacy section).
+
+### de
+- 4 `dateModified: '2026-10-17',` : dateModified moved to 2026-12-18 because visible content changed.
+- 5 `next_refresh_due: '2027-04-17',` : Refresh date follows the new dateModified (semi-annual).
+- 18 `readTime: '9 Min. Lesezeit',` : Reading time updated because the page grew.
+- 34 `'**PixlStash ist ein kostenloser Bildbibliotheks-Manager unter GPL-3.0, der als Desktop-Ap` : Lead was wrong for 2.1.0: version 1.11.5 is superseded and the no-model-sends-to-any-API claim ignores the configurable OpenAI-compatible captioner. Privacy facts stay in the privacy section.
+- 43 `'Semantische Suche, Gesichtssuche, Duplikat-Warteschlange und ein kalibrierter Qualitätswe` : Feature bullet outdated; 2.x adds text search, LoRA training and Studio. Search and duplicates stay in the new bullet.
+- 47 `updatedDate: '2026-10-17',` : Quick-answer checked date updated.
+- 84 `'Getestete Version: 1.11.5, veröffentlicht am 8. Oktober 2026; das Repository selbst wurde` : Version 1.11.5 of 8 October superseded by 2.1.0 of 17 December; stale check redone.
+- 87 `'Besondere Funktionen: semantische Suche und Gesichtssuche, Tag-Prüfwarteschlange, Duplika` : Feature summary outdated; new line keeps search, queues and ComfyUI and adds text search and LoRA training.
+- 88 `'Reife: ein junges Projekt, das weder eine Liste unterstützter Dateiformate noch Grenzen d` : Maturity line kept in substance and extended with the repository start date.
+- 99 `{ 'Plattform': 'Windows-Desktop-App', 'Download': '[PixlStash-desktop-1.11.5-win-x64.exe](` : File name wrong for the current release.
+- 100 `{ 'Plattform': 'macOS-Desktop-App', 'Download': '[PixlStash-desktop-1.11.5-mac-arm64.dmg](` : File name wrong for the current release.
+- 102 `{ 'Plattform': 'Windows-Server-Installer', 'Download': '[pixlstash-server-1.11.5-windows-x` : File name wrong for the current release.
+- 104 `{ 'Plattform': 'pip (Python 3.10+)', 'Download': '[pip install pixlstash](https://pixlstas` : Python 3.10 is wrong for 2.1.0; PyPI requires 3.11 or newer.
+- 109 `note: 'Die macOS-App läuft nicht auf Intel-Macs. Unter Linux benötigt das AppImage auf neu` : Note extended with download size and the Intel Mac route; libfuse2 and SmartScreen facts retained.
+- 118 `{ 'Merkmal': 'Lizenz', 'PixlStash': 'GPL-3.0 (laut GitHub)' },` : Licence row incomplete: the site now states GPLv3 backend and MIT frontend.
+- 120 `{ 'Merkmal': 'Liest Text in Bildern (OCR)', 'PixlStash': 'Auf der Website nicht angegeben'` : Wrong now: the developer states text in images is read with Florence-2.
+- 122 `{ 'Merkmal': 'Lokale API', 'PixlStash': 'REST-API; Endpunkte nicht dokumentiert' },` : Wrong now: an MCP server exists and the REST API is documented.
+- 130 `'**PixlStash ist ein Manager für Bildbibliotheken, keine Chat-App und kein Bildgenerator.*` : Wrong for 2.x: it can generate images through ComfyUI, so not an image generator is false; the old README quote is gone from the README description.
+- 131 `'Version 1.11 liest vorhandene Ordner und erstellt aus deren Namen Projekte, Personen und ` : Version 1.11 wording outdated; import-in-place facts retained.
+- 132 `'Diese Rezension stützt sich auf die Website mit ihren Seiten zu Installation, Funktionen,` : Source list now includes the release notes; the no-hands-on-testing statement is retained.
+- 148 `whyItMatters: 'Die App erkennt Ihre Hardware und lädt einmalig ein passendes NVIDIA-, expe` : Step extended with the NVIDIA driver 580 requirement; rest retained.
+- 156 `whyItMatters: 'Laut den Hinweisen zu Version 1.11 kommen Datenbankspalten hinzu; kopieren ` : Upgrade advice referred to 1.11; replaced with the 2.1 database migration and return path.
+- 164 `'**Kernidee ist, eine große Bibliothek schnell zu prüfen und zu durchsuchen.** Alles Folge` : Summary now also covers reuse and names all three sources.
+- 168 `'**Verschlagwortung und Beschriftung.** Vier Tagger (PixlStash Tagger, WD14, Florence-2, J` : Sentence extended with COCO and Ideogram export; taggers and review queue retained.
+- 180 `'**Alle Modelle laufen auf Ihrem Rechner, und die Gewichte werden beim ersten Start gelade` : Florence-2 also reads text; the model list is retained.
+- 181 `'Standard-Tagger sind der PixlStash Tagger, beschrieben als Finetune von wd-convnext-tagge` : Default-taggers wording was not supported by the sources; the tagger list is retained and Florence-2 added.
+- 182 `'Die Desktop-App enthält eine CPU-Laufzeit, sodass jedes Modell beim ersten Start offline ` : Every-model-works-offline conflicts with the README first-start download; desktop-only AMD is outdated (README documents ROCm for a server install).
+- 189 `'**Laut Datenschutzerklärung (zuletzt aktualisiert am 3. August 2026) erreicht Ihre Biblio` : Only the 3 August policy was cited; both copies are now cited. What the optional checks send and revocable sharing are retained in a restored sentence.
+- 191 `'Die Gesichtsgruppierung erzeugt Gesichts-Embeddings der Personen auf Ihren Bildern. Laut ` : Licence statements outdated (site now names licences); face-data responsibility, AuraFace and no-traffic-inspection are retained.
+- 223 `'Einschränkung / Hinweis': 'Junges Projekt mit wenigen Sternen; die Website nennt keine Li` : Wrong now: the site names a licence; typed star wording replaced by the live star value.
+- 232 `'Das Verzeichnis enthält keinen weiteren Manager für Bildbibliotheken; die folgenden Werkz` : False: the directory lists Immich and PhotoPrism; intro corrected.
+- 287 `'**Besitzer von Intel-Macs.** Die macOS-App gibt es nur für Apple Silicon.',` : Extended with the pip or Docker route for Intel Macs.
+- 288 `'**Teams, die Mehrbenutzerzugriff brauchen.** Die Website beschreibt keine Mehrbenutzerunt` : Rewritten to what the README documents (one owner account plus read-only links).
+- 290 `'**Kommerzielle Nutzer, die die Modelllizenzen nicht geprüft haben.** Nur für die Gesichts` : Now names the non-commercial condition of the default face weights.
+- 299 `a: 'Nein. Die Desktop-App enthält eine CPU-Laufzeit; NVIDIA-CUDA und die experimentelle AM` : Answer extended with the LoRA GPU requirement.
+- 307 `a: 'Ja. Ein Windows-Server-Installer, ein Docker-Image und ein pip-Paket stellen die Brows` : Python requirement added.
+- 310 `q: 'Was sind die Release-Kandidaten von Version 1.12?',` : Question obsolete: 1.12 release candidates were superseded by stable releases.
+- 311 `a: 'Es sind Vorabversionen auf GitHub. Diese Rezension behandelt die aktuelle stabile Vers` : Answer obsolete for the same reason.
+- 315 `a: 'Ja, die Website verlinkt eine [Live-Demo](https://demo.pixlstash.dev/).',` : The demo link is now reached through the features page.
+- 323 `'PixlStash ist ein vielversprechender Kandidat für Kreative, die eine große Bildbibliothek` : Verdict updated: LoRA training added; local-model fact is stated in the models section.
+- 324 `'Die Vorbehalte betreffen Reife und Transparenz: keine Liste der Dateiformate, keine Angab` : No-licence and 89-stars claims are wrong now; maturity caveats and backup advice retained.
+- 335 `'[Neuerungen bei PixlStash](https://pixlstash.dev/whatsnew.html) — Änderungen in Version 1` : Source description named version 1.11.
+- 337 `'[PixlStash auf GitHub](https://github.com/pikselkroken/pixlstash) — GPL-3.0-Lizenz, Relea` : Source description updated (licence split is covered in the privacy section).
+
+### fr
+- 4 `dateModified: '2026-10-17',` : dateModified moved to 2026-12-18 because visible content changed.
+- 5 `next_refresh_due: '2027-04-17',` : Refresh date follows the new dateModified (semi-annual).
+- 8 `title: 'Test de PixlStash : gestionnaire de bibliothèque d’images auto-hébergé avec étique` : FR title said Test de on a page with no hands-on testing; now Analyse de (hero regenerated).
+- 9 `seoTitle: 'Test de PixlStash : bibliothèque d’images avec IA locale',` : FR SEO title: same Test wording removed; shortened to fit the FR budget.
+- 11 `'PixlStash est un gestionnaire de bibliothèque d’images auto-hébergé qui étiquette, légend` : Intro wording fix (FR: Ce test implied testing; AR: said official interface where official website is meant).
+- 13 `'Test de PixlStash : gestionnaire d’images GPL-3.0 pour Windows, macOS et Linux avec étiqu` : FR meta description: Test wording removed.
+- 15 `'Test de PixlStash : une application de bureau et serveur gratuite sous GPL-3.0 qui étique` : FR social description: Test wording removed.
+- 18 `readTime: '9 min de lecture',` : Reading time updated because the page grew.
+- 21 `primaryTerm: 'Test de PixlStash',` : FR primary term follows the new title.
+- 23 `'test pixlstash',` : FR keyword changed from test to analyse for the same reason.
+- 34 `'**PixlStash est un gestionnaire de bibliothèque d’images gratuit sous GPL-3.0, qui foncti` : Lead was wrong for 2.1.0: version 1.11.5 is superseded and the no-model-sends-to-any-API claim ignores the configurable OpenAI-compatible captioner. Privacy facts stay in the privacy section.
+- 43 `'Recherche sémantique, recherche par visage, file des doublons et score de qualité calibré` : Feature bullet outdated; 2.x adds text search, LoRA training and Studio. Search and duplicates stay in the new bullet.
+- 47 `updatedDate: '2026-10-17',` : Quick-answer checked date updated.
+- 84 `'Version testée : 1.11.5, publiée le 8 octobre 2026 ; le dépôt lui-même a été mis à jour p` : Version 1.11.5 of 8 October superseded by 2.1.0 of 17 December; stale check redone.
+- 87 `'Points forts : recherche sémantique et par visage, file de révision des étiquettes, file ` : Feature summary outdated; new line keeps search, queues and ComfyUI and adds text search and LoRA training.
+- 88 `'Maturité : un projet jeune qui ne publie ni liste de formats de fichiers ni limites de ta` : Maturity line kept in substance and extended with the repository start date.
+- 99 `{ 'Plateforme': 'Application Windows', 'Téléchargement': '[PixlStash-desktop-1.11.5-win-x6` : File name wrong for the current release.
+- 100 `{ 'Plateforme': 'Application macOS', 'Téléchargement': '[PixlStash-desktop-1.11.5-mac-arm6` : File name wrong for the current release.
+- 102 `{ 'Plateforme': 'Installeur serveur Windows', 'Téléchargement': '[pixlstash-server-1.11.5-` : File name wrong for the current release.
+- 104 `{ 'Plateforme': 'pip (Python 3.10+)', 'Téléchargement': '[pip install pixlstash](https://p` : Python 3.10 is wrong for 2.1.0; PyPI requires 3.11 or newer.
+- 109 `note: 'L’application macOS ne fonctionne pas sur les Mac Intel. Sous Linux, l’AppImage peu` : Note extended with download size and the Intel Mac route; libfuse2 and SmartScreen facts retained.
+- 118 `{ 'Attribut': 'Licence', 'PixlStash': 'GPL-3.0 (selon GitHub)' },` : Licence row incomplete: the site now states GPLv3 backend and MIT frontend.
+- 120 `{ 'Attribut': 'Lit le texte des images (OCR)', 'PixlStash': 'Non précisé sur le site' },` : Wrong now: the developer states text in images is read with Florence-2.
+- 122 `{ 'Attribut': 'API locale', 'PixlStash': 'API REST ; points d’accès non documentés' },` : Wrong now: an MCP server exists and the REST API is documented.
+- 130 `'**PixlStash est un gestionnaire de bibliothèque d’images, pas une application de chat ni ` : Wrong for 2.x: it can generate images through ComfyUI, so not an image generator is false; the old README quote is gone from the README description.
+- 131 `'La version 1.11 lit les dossiers que vous avez déjà et crée projets, personnes et ensembl` : Version 1.11 wording outdated; import-in-place facts retained.
+- 132 `'Ce test s’appuie sur le site web, ses pages d’installation, de fonctionnalités, d’IA et d` : Source list now includes the release notes; the no-hands-on-testing statement is retained.
+- 148 `whyItMatters: 'L’application détecte votre matériel et télécharge une fois un backend NVID` : Step extended with the NVIDIA driver 580 requirement; rest retained.
+- 156 `whyItMatters: 'Selon les notes de la version 1.11, des colonnes sont ajoutées à la base de` : Upgrade advice referred to 1.11; replaced with the 2.1 database migration and return path.
+- 164 `'**L’idée centrale est de passer en revue et de rechercher rapidement une grande bibliothè` : Summary now also covers reuse and names all three sources.
+- 168 `'**Étiquetage et légendes.** Quatre outils (PixlStash Tagger, WD14, Florence-2, JoyCaption` : Sentence extended with COCO and Ideogram export; taggers and review queue retained.
+- 180 `'**Tous les modèles s’exécutent sur votre machine, et les poids sont téléchargés au premie` : Florence-2 also reads text; the model list is retained.
+- 181 `'Les outils d’étiquetage par défaut sont le PixlStash Tagger, décrit comme un finetune de ` : Default-taggers wording was not supported by the sources; the tagger list is retained and Florence-2 added.
+- 182 `'L’application de bureau inclut un runtime CPU, de sorte que tous les modèles fonctionnent` : Every-model-works-offline conflicts with the README first-start download; desktop-only AMD is outdated (README documents ROCm for a server install).
+- 189 `'**Selon la politique de confidentialité (dernière mise à jour le 3 août 2026), votre bibl` : Only the 3 August policy was cited; both copies are now cited. What the optional checks send and revocable sharing are retained in a restored sentence.
+- 191 `'Le regroupement des visages crée des embeddings faciaux des personnes présentes sur vos i` : Licence statements outdated (site now names licences); face-data responsibility, AuraFace and no-traffic-inspection are retained.
+- 223 `'Limite / réserve': 'Projet jeune avec peu d’étoiles ; le site ne cite aucune licence.',` : Wrong now: the site names a licence; typed star wording replaced by the live star value.
+- 232 `'L’annuaire ne contient aucun autre gestionnaire de bibliothèque d’images ; les outils sui` : False: the directory lists Immich and PhotoPrism; intro corrected.
+- 287 `'**Les propriétaires de Mac Intel.** L’application macOS n’existe que pour Apple Silicon.'` : Extended with the pip or Docker route for Intel Macs.
+- 288 `'**Les équipes qui ont besoin d’un accès multi-utilisateur.** Le site ne décrit pas de pri` : Rewritten to what the README documents (one owner account plus read-only links).
+- 290 `'**Les utilisateurs commerciaux qui n’ont pas vérifié les licences des modèles.** Seuls le` : Now names the non-commercial condition of the default face weights.
+- 299 `a: 'Non. L’application de bureau inclut un runtime CPU ; NVIDIA CUDA et l’accélération AMD` : Answer extended with the LoRA GPU requirement.
+- 307 `a: 'Oui. Un installeur serveur Windows, une image Docker et un paquet pip servent l’interf` : Python requirement added.
+- 310 `q: 'Que sont les versions candidates de la 1.12 ?',` : Question obsolete: 1.12 release candidates were superseded by stable releases.
+- 311 `a: 'Ce sont des préversions sur GitHub. Ce test porte sur la dernière version stable, la 1` : Answer obsolete for the same reason.
+- 315 `a: 'Oui, le site renvoie vers une [démo en ligne](https://demo.pixlstash.dev/).',` : The demo link is now reached through the features page.
+- 323 `'PixlStash est un choix prometteur pour les créateurs qui veulent dompter une grande bibli` : Verdict updated: LoRA training added; local-model fact is stated in the models section.
+- 324 `'Les réserves tiennent à la maturité et à la transparence : pas de liste de formats de fic` : No-licence and 89-stars claims are wrong now; maturity caveats and backup advice retained.
+- 335 `'[Nouveautés de PixlStash](https://pixlstash.dev/whatsnew.html) — changements de la versio` : Source description named version 1.11.
+- 337 `'[PixlStash sur GitHub](https://github.com/pikselkroken/pixlstash) — licence GPL-3.0, fich` : Source description updated (licence split is covered in the privacy section).
+
+### ja
+- 4 `dateModified: '2026-10-17',` : dateModified moved to 2026-12-18 because visible content changed.
+- 5 `next_refresh_due: '2027-04-17',` : Refresh date follows the new dateModified (semi-annual).
+- 18 `readTime: '9分で読める',` : Reading time updated because the page grew.
+- 34 `'**PixlStashは、デスクトップアプリまたはヘッドレスサーバーとして動作する無料のGPL-3.0画像ライブラリ管理ツールで、ローカルAIモデルを使って画像のタグ付け、キャプ` : Lead was wrong for 2.1.0: version 1.11.5 is superseded and the no-model-sends-to-any-API claim ignores the configurable OpenAI-compatible captioner. Privacy facts stay in the privacy section.
+- 43 `'セマンティック検索、顔検索、重複キュー、補正済みの品質スコア。',` : Feature bullet outdated; 2.x adds text search, LoRA training and Studio. Search and duplicates stay in the new bullet.
+- 47 `updatedDate: '2026-10-17',` : Quick-answer checked date updated.
+- 84 `'確認したバージョン：1.11.5（2026年10月8日公開）。リポジトリ自体は2026年10月17日に更新されているため、放置プロジェクトの警告は該当しません。',` : Version 1.11.5 of 8 October superseded by 2.1.0 of 17 December; stale check redone.
+- 87 `'主な機能：セマンティック検索と顔検索、タグ確認キュー、重複キュー、ComfyUIノード。',` : Feature summary outdated; new line keeps search, queues and ComfyUI and adds text search and LoRA training.
+- 88 `'成熟度：新しいプロジェクトで、対応ファイル形式の一覧もライブラリ規模の上限も公開されていません。',` : Maturity line kept in substance and extended with the repository start date.
+- 99 `{ 'プラットフォーム': 'Windowsデスクトップアプリ', '入手先': '[PixlStash-desktop-1.11.5-win-x64.exe](https://g` : File name wrong for the current release.
+- 100 `{ 'プラットフォーム': 'macOSデスクトップアプリ', '入手先': '[PixlStash-desktop-1.11.5-mac-arm64.dmg](https://g` : File name wrong for the current release.
+- 102 `{ 'プラットフォーム': 'Windowsサーバーインストーラー', '入手先': '[pixlstash-server-1.11.5-windows-x64.exe](http` : File name wrong for the current release.
+- 104 `{ 'プラットフォーム': 'pip（Python 3.10以上）', '入手先': '[pip install pixlstash](https://pixlstash.dev/` : Python 3.10 is wrong for 2.1.0; PyPI requires 3.11 or newer.
+- 109 `note: 'macOS版はIntel Macでは動作しません。Linuxでは、新しいディストリビューションでAppImageにlibfuse2が必要になる場合があります。Wind` : Note extended with download size and the Intel Mac route; libfuse2 and SmartScreen facts retained.
+- 118 `{ '項目': 'ライセンス', 'PixlStash': 'GPL-3.0（GitHubによる）' },` : Licence row incomplete: the site now states GPLv3 backend and MIT frontend.
+- 120 `{ '項目': '画像内の文字認識（OCR）', 'PixlStash': 'サイトに記載なし' },` : Wrong now: the developer states text in images is read with Florence-2.
+- 122 `{ '項目': 'ローカルAPI', 'PixlStash': 'REST API。エンドポイントは未公開' },` : Wrong now: an MCP server exists and the REST API is documented.
+- 130 `'**PixlStashは画像ライブラリ管理ツールであり、チャットアプリでも画像生成ツールでもありません。**リポジトリでは、「手に負えなくなった画像ライブラリ」から目的の画像を探` : Wrong for 2.x: it can generate images through ComfyUI, so not an image generator is false; the old README quote is gone from the README description.
+- 131 `'バージョン1.11は、すでにあるフォルダーを読み取り、その名前からプロジェクト、人物、セットを作成します。ファイルのコピー、移動、名前変更は行いません。デスクトップアプリとして、` : Version 1.11 wording outdated; import-in-place facts retained.
+- 132 `'このレビューは、公式サイトのインストール・機能・AI・プライバシーの各ページとGitHubリポジトリに基づいています。実機での検証は行っていないため、速度、タグ付けの精度、安定性` : Source list now includes the release notes; the no-hands-on-testing statement is retained.
+- 148 `whyItMatters: 'アプリがハードウェアを検出し、NVIDIA、実験的なAMD、CPUのうち合うバックエンドを一度だけダウンロードします。インストールページでは数百MBか` : Step extended with the NVIDIA driver 580 requirement; rest retained.
+- 156 `whyItMatters: '1.11のリリースノートによると、データベースに列が追加されます。PixlStashを停止した状態でライブラリフォルダーをコピーしてください。',` : Upgrade advice referred to 1.11; replaced with the 2.1 database migration and return path.
+- 164 `'**中心となる考え方は、大量のライブラリを素早く確認して検索できるようにすることです。**以下はすべて機能ページの記載に基づきます。',` : Summary now also covers reuse and names all three sources.
+- 168 `'**タグ付けとキャプション。**4種類のタガー（PixlStash Tagger、WD14、Florence-2、JoyCaption）をリクエストごとに選べます。確認キューでは` : Sentence extended with COCO and Ideogram export; taggers and review queue retained.
+- 180 `'**すべてのモデルは自分のマシンで動作し、重みは初回起動時にダウンロードされます。**AIページには、セマンティック検索にOpenCLIP ViT-B-32、顔にbuffalo_` : Florence-2 also reads text; the model list is retained.
+- 181 `'標準のタガーは、wd-convnext-tagger-v3のファインチューンとされるPixlStash Taggerに加え、WD14とJoyCaptionです。Moondream` : Default-taggers wording was not supported by the sources; the tagger list is retained and Florence-2 added.
+- 182 `'デスクトップアプリにはCPUランタイムが含まれるため、すべてのモデルが初回起動からオフラインで動きます。NVIDIA CUDAの高速化は任意のダウンロードで、AMD ROCmへの` : Every-model-works-offline conflicts with the README first-start download; desktop-only AMD is outdated (README documents ROCm for a server install).
+- 189 `'**プライバシーポリシー（2026年8月3日更新）によると、ライブラリが開発者に届くことはありません。**アカウント、クラウド同期、中央サーバーはなく、共有は任意で取り消せるとさ` : Only the 3 August policy was cited; both copies are now cited. What the optional checks send and revocable sharing are retained in a restored sentence.
+- 191 `'顔のグルーピングでは、画像に写る人物の顔埋め込みが作成されます。サイトによればそれらは手元のマシンに残りますが、他人が写った画像や商用利用で許されるかどうかは利用者の責任です。サ` : Licence statements outdated (site now names licences); face-data responsibility, AuraFace and no-traffic-inspection are retained.
+- 223 `'制限・注意点': 'スターが少ない新しいプロジェクト。サイトにライセンス記載なし。',` : Wrong now: the site names a licence; typed star wording replaced by the live star value.
+- 232 `'ディレクトリには他の画像ライブラリ管理ツールがないため、ここでは同じ作業の一部をカバーするツールを挙げます。画像にキャプションを付けるビジョンモデル、セルフホスト型のタグ付けアプ` : False: the directory lists Immich and PhotoPrism; intro corrected.
+- 287 `'**Intel Macをお使いの人。**macOS版はApple Siliconのみです。',` : Extended with the pip or Docker route for Intel Macs.
+- 288 `'**複数ユーザーでのアクセスが必要なチーム。**サイトにマルチユーザー対応の説明はありません。',` : Rewritten to what the README documents (one owner account plus read-only links).
+- 290 `'**モデルのライセンスを確認していない商用ユーザー。**ライセンスの案内があるのは顔パックだけです。',` : Now names the non-commercial condition of the default face weights.
+- 299 `a: 'いいえ。デスクトップアプリにはCPUランタイムが含まれています。NVIDIA CUDAと実験的なAMD高速化は任意のダウンロードです。',` : Answer extended with the LoRA GPU requirement.
+- 307 `a: 'はい。Windowsサーバーインストーラー、Dockerイメージ、pipパッケージのいずれでも、ポート9537でブラウザー画面を提供します。',` : Python requirement added.
+- 310 `q: 'v1.12のリリース候補とは何ですか？',` : Question obsolete: 1.12 release candidates were superseded by stable releases.
+- 311 `a: 'GitHub上のプレリリースです。このレビューは最新の安定版1.11.5が対象です。',` : Answer obsolete for the same reason.
+- 315 `a: 'はい。サイトから[ライブデモ](https://demo.pixlstash.dev/)にリンクされています。',` : The demo link is now reached through the features page.
+- 323 `'PixlStashは、大量の画像ライブラリをローカルAIで整理したいクリエイターに有望な選択肢です。通常のアプリのようにインストールでき、既存のフォルダーをその場で読み取り、モデ` : Verdict updated: LoRA training added; local-model fact is stated in the models section.
+- 324 `'注意点は成熟度と透明性です。ファイル形式の一覧もスケールの数値もなく、サイトにライセンスの記載がなく、GitHubのスターは89です。かけがえのないアーカイブに使う前に、まずフォ` : No-licence and 89-stars claims are wrong now; maturity caveats and backup advice retained.
+- 335 `'[PixlStashの新機能](https://pixlstash.dev/whatsnew.html) — バージョン1.11の変更点とバージョン履歴。',` : Source description named version 1.11.
+- 337 `'[GitHubのPixlStash](https://github.com/pikselkroken/pixlstash) — GPL-3.0ライセンス、リリースファイル、スター` : Source description updated (licence split is covered in the privacy section).
+
+### zh
+- 4 `dateModified: '2026-10-17',` : dateModified moved to 2026-12-18 because visible content changed.
+- 5 `next_refresh_due: '2027-04-17',` : Refresh date follows the new dateModified (semi-annual).
+- 18 `readTime: '阅读约9分钟',` : Reading time updated because the page grew.
+- 34 `'**PixlStash是一款免费的GPL-3.0图像库管理工具，可作为桌面应用或无界面服务器运行，用本地AI模型为图片打标签、生成描述、评分和搜索。**官网称没有任何模型会向AP` : Lead was wrong for 2.1.0: version 1.11.5 is superseded and the no-model-sends-to-any-API claim ignores the configurable OpenAI-compatible captioner. Privacy facts stay in the privacy section.
+- 43 `'语义搜索、人脸搜索、重复项队列和经过校准的质量评分。',` : Feature bullet outdated; 2.x adds text search, LoRA training and Studio. Search and duplicates stay in the new bullet.
+- 47 `updatedDate: '2026-10-17',` : Quick-answer checked date updated.
+- 84 `'评测版本：1.11.5，发布于2026年10月8日；仓库本身最近一次更新在2026年10月17日，因此不适用项目停更警告。',` : Version 1.11.5 of 8 October superseded by 2.1.0 of 17 December; stale check redone.
+- 87 `'突出功能：语义搜索与人脸搜索、标签审核队列、重复项队列、ComfyUI节点。',` : Feature summary outdated; new line keeps search, queues and ComfyUI and adds text search and LoRA training.
+- 88 `'成熟度：项目较新，既没有公布支持的文件格式列表，也没有公布图像库规模上限。',` : Maturity line kept in substance and extended with the repository start date.
+- 99 `{ '平台': 'Windows桌面应用', '获取方式': '[PixlStash-desktop-1.11.5-win-x64.exe](https://github.com/` : File name wrong for the current release.
+- 100 `{ '平台': 'macOS桌面应用', '获取方式': '[PixlStash-desktop-1.11.5-mac-arm64.dmg](https://github.com/` : File name wrong for the current release.
+- 102 `{ '平台': 'Windows服务器安装包', '获取方式': '[pixlstash-server-1.11.5-windows-x64.exe](https://github` : File name wrong for the current release.
+- 104 `{ '平台': 'pip（Python 3.10+）', '获取方式': '[pip install pixlstash](https://pixlstash.dev/instal` : Python 3.10 is wrong for 2.1.0; PyPI requires 3.11 or newer.
+- 109 `note: 'macOS应用无法在Intel Mac上运行。在较新的Linux发行版上，AppImage可能需要libfuse2。Windows安装包已签名，但首次运行时Smart` : Note extended with download size and the Intel Mac route; libfuse2 and SmartScreen facts retained.
+- 118 `{ '属性': '许可证', 'PixlStash': 'GPL-3.0（据GitHub）' },` : Licence row incomplete: the site now states GPLv3 backend and MIT frontend.
+- 120 `{ '属性': '识别图片中的文字（OCR）', 'PixlStash': '官网未说明' },` : Wrong now: the developer states text in images is read with Florence-2.
+- 122 `{ '属性': '本地API', 'PixlStash': 'REST API；端点未公开文档' },` : Wrong now: an MCP server exists and the REST API is documented.
+- 130 `'**PixlStash是图像库管理工具，不是聊天应用，也不是图像生成器。**仓库将其描述为在“已经失控的图像库”中找东西的工具：它自动导入并给图片打标签，按内容或人脸搜索，并通过` : Wrong for 2.x: it can generate images through ComfyUI, so not an image generator is false; the old README quote is gone from the README description.
+- 131 `'1.11版会读取你已有的文件夹，并根据文件夹名称创建项目、人物和集合，不会复制、移动或重命名任何文件。你可以把它作为桌面应用使用，也可以在服务器上无界面运行并通过浏览器访问。',` : Version 1.11 wording outdated; import-in-place facts retained.
+- 132 `'本评测依据官网的安装、功能、AI和隐私页面以及GitHub仓库。我们没有实际上手测试，因此这里不评价速度、打标签的准确度和稳定性。',` : Source list now includes the release notes; the no-hands-on-testing statement is retained.
+- 148 `whyItMatters: '应用会检测你的硬件，并一次性下载匹配的NVIDIA、实验性AMD或CPU后端；安装页给出的大小是几百MB到几GB。',` : Step extended with the NVIDIA driver 580 requirement; rest retained.
+- 156 `whyItMatters: '1.11的发布说明提到它会给数据库新增列，请在PixlStash停止运行时复制图像库文件夹。',` : Upgrade advice referred to 1.11; replaced with the 2.1 database migration and return path.
+- 164 `'**核心思路是快速审阅和搜索大型图像库。**以下内容均来自功能页。',` : Summary now also covers reuse and names all three sources.
+- 168 `'**打标签与描述。**四种打标签工具（PixlStash Tagger、WD14、Florence-2、JoyCaption）按请求选择，审核队列会把模型最可能出错的标签排在前面` : Sentence extended with COCO and Ideogram export; taggers and review queue retained.
+- 180 `'**所有模型都在你的电脑上运行，权重在首次启动时下载。**AI页面列出：语义搜索用OpenCLIP ViT-B-32，人脸用InsightFace SCRFD-10G配buffa` : Florence-2 also reads text; the model list is retained.
+- 181 `'默认的打标签工具是PixlStash Tagger（据称是wd-convnext-tagger-v3的微调版），另有WD14和JoyCaption。Moondream2可通过pi` : Default-taggers wording was not supported by the sources; the tagger list is retained and Florence-2 added.
+- 182 `'桌面应用内置CPU运行时，因此所有模型从首次启动起即可离线运行。NVIDIA CUDA加速是可选下载，AMD ROCm支持属于实验性质且仅限桌面应用，官网没有公布RAM或VRAM` : Every-model-works-offline conflicts with the README first-start download; desktop-only AMD is outdated (README documents ROCm for a server install).
+- 189 `'**据隐私政策（2026年8月3日更新），你的图像库永远不会到达开发者手中。**政策称没有账号、云同步和中央服务器，分享是可选且可撤销的。更新检查和匿名安装ID默认均为关闭；开启` : Only the 3 August policy was cited; both copies are now cited. What the optional checks send and revocable sharing are retained in a restored sentence.
+- 191 `'人脸分组会为图片中的人物生成人脸嵌入。据官网，这些数据保留在你的电脑上，但对他人的照片或商业用途是否允许，需要你自行负责；官网为商业用途提供AuraFace包，对其余模型没有给出` : Licence statements outdated (site now names licences); face-data responsibility, AuraFace and no-traffic-inspection are retained.
+- 223 `'限制 / 注意事项': '项目较新、星标不多；官网未写明许可证。',` : Wrong now: the site names a licence; typed star wording replaced by the live star value.
+- 232 `'目录中没有其他图像库管理工具，所以下面列出的是只覆盖同一任务一部分的工具：给图片生成描述的视觉模型、自托管的打标签应用，以及PixlStash所连接的图像生成器。',` : False: the directory lists Immich and PhotoPrism; intro corrected.
+- 287 `'**Intel Mac用户。**macOS应用仅支持Apple Silicon。',` : Extended with the pip or Docker route for Intel Macs.
+- 288 `'**需要多用户访问的团队。**官网没有描述多用户支持。',` : Rewritten to what the README documents (one owner account plus read-only links).
+- 290 `'**尚未核对模型许可证的商业用户。**只有人脸包附带许可说明。',` : Now names the non-commercial condition of the default face weights.
+- 299 `a: '不需要。桌面应用内置CPU运行时；NVIDIA CUDA和实验性的AMD加速是可选下载。',` : Answer extended with the LoRA GPU requirement.
+- 307 `a: '可以。Windows服务器安装包、Docker镜像和pip包都会在9537端口提供浏览器界面。',` : Python requirement added.
+- 310 `q: 'v1.12的候选版本是什么？',` : Question obsolete: 1.12 release candidates were superseded by stable releases.
+- 311 `a: '它们是GitHub上的预发布版本。本评测针对最新稳定版1.11.5。',` : Answer obsolete for the same reason.
+- 315 `a: '有，官网提供了[在线演示](https://demo.pixlstash.dev/)链接。',` : The demo link is now reached through the features page.
+- 323 `'对于需要用本地AI管理大型图像库的创作者，PixlStash是一个有前景的选择：它像普通应用一样安装，原地读取现有文件夹，并把模型保留在你的电脑上。',` : Verdict updated: LoRA training added; local-model fact is stated in the models section.
+- 324 `'需要留意的是成熟度和透明度：没有文件格式列表，没有规模数据，官网未写明许可证，GitHub星标为89。在把它指向无法替代的档案之前，先在文件夹副本上试用，并提前备份。',` : No-licence and 89-stars claims are wrong now; maturity caveats and backup advice retained.
+- 335 `'[PixlStash新功能](https://pixlstash.dev/whatsnew.html) — 1.11版变更和版本历史。',` : Source description named version 1.11.
+- 337 `'[PixlStash的GitHub仓库](https://github.com/pikselkroken/pixlstash) — GPL-3.0许可证、发布文件和星标数。',` : Source description updated (licence split is covered in the privacy section).
+
+### es
+- 4 `dateModified: '2026-10-17',` : dateModified moved to 2026-12-18 because visible content changed.
+- 5 `next_refresh_due: '2027-04-17',` : Refresh date follows the new dateModified (semi-annual).
+- 18 `readTime: '9 min de lectura',` : Reading time updated because the page grew.
+- 34 `'**PixlStash es un gestor gratuito de bibliotecas de imágenes bajo GPL-3.0 que se ejecuta ` : Lead was wrong for 2.1.0: version 1.11.5 is superseded and the no-model-sends-to-any-API claim ignores the configurable OpenAI-compatible captioner. Privacy facts stay in the privacy section.
+- 43 `'Búsqueda semántica, búsqueda facial, cola de duplicados y una puntuación de calidad calib` : Feature bullet outdated; 2.x adds text search, LoRA training and Studio. Search and duplicates stay in the new bullet.
+- 47 `updatedDate: '2026-10-17',` : Quick-answer checked date updated.
+- 84 `'Versión analizada: 1.11.5, publicada el 8 de octubre de 2026; el propio repositorio se ac` : Version 1.11.5 of 8 October superseded by 2.1.0 of 17 December; stale check redone.
+- 87 `'Funciones destacadas: búsqueda semántica y facial, cola de revisión de etiquetas, cola de` : Feature summary outdated; new line keeps search, queues and ComfyUI and adds text search and LoRA training.
+- 88 `'Madurez: un proyecto joven que no publica una lista de formatos de archivo ni límites de ` : Maturity line kept in substance and extended with the repository start date.
+- 99 `{ 'Plataforma': 'App de escritorio para Windows', 'Descarga': '[PixlStash-desktop-1.11.5-w` : File name wrong for the current release.
+- 100 `{ 'Plataforma': 'App de escritorio para macOS', 'Descarga': '[PixlStash-desktop-1.11.5-mac` : File name wrong for the current release.
+- 102 `{ 'Plataforma': 'Instalador de servidor para Windows', 'Descarga': '[pixlstash-server-1.11` : File name wrong for the current release.
+- 104 `{ 'Plataforma': 'pip (Python 3.10+)', 'Descarga': '[pip install pixlstash](https://pixlsta` : Python 3.10 is wrong for 2.1.0; PyPI requires 3.11 or newer.
+- 109 `note: 'La app de macOS no funciona en Mac con Intel. En Linux, el AppImage puede necesitar` : Note extended with download size and the Intel Mac route; libfuse2 and SmartScreen facts retained.
+- 118 `{ 'Atributo': 'Licencia', 'PixlStash': 'GPL-3.0 (según GitHub)' },` : Licence row incomplete: the site now states GPLv3 backend and MIT frontend.
+- 120 `{ 'Atributo': 'Lee texto en imágenes (OCR)', 'PixlStash': 'No indicado en el sitio' },` : Wrong now: the developer states text in images is read with Florence-2.
+- 122 `{ 'Atributo': 'API local', 'PixlStash': 'API REST; endpoints sin documentar' },` : Wrong now: an MCP server exists and the REST API is documented.
+- 130 `'**PixlStash es un gestor de bibliotecas de imágenes, no una app de chat ni un generador d` : Wrong for 2.x: it can generate images through ComfyUI, so not an image generator is false; the old README quote is gone from the README description.
+- 131 `'La versión 1.11 lee las carpetas que ya tienes y crea proyectos, personas y conjuntos a p` : Version 1.11 wording outdated; import-in-place facts retained.
+- 132 `'Esta reseña se basa en el sitio web, sus páginas de instalación, funciones, IA y privacid` : Source list now includes the release notes; the no-hands-on-testing statement is retained.
+- 148 `whyItMatters: 'La app detecta tu hardware y descarga una sola vez un backend adecuado de N` : Step extended with the NVIDIA driver 580 requirement; rest retained.
+- 156 `whyItMatters: 'Las notas de la versión 1.11 indican que añade columnas a la base de datos,` : Upgrade advice referred to 1.11; replaced with the 2.1 database migration and return path.
+- 164 `'**La idea central es revisar y buscar rápidamente en una biblioteca grande.** Todo lo sig` : Summary now also covers reuse and names all three sources.
+- 168 `'**Etiquetado y descripciones.** Cuatro etiquetadores (PixlStash Tagger, WD14, Florence-2,` : Sentence extended with COCO and Ideogram export; taggers and review queue retained.
+- 180 `'**Todos los modelos se ejecutan en tu equipo y los pesos se descargan en el primer inicio` : Florence-2 also reads text; the model list is retained.
+- 181 `'Los etiquetadores por defecto son PixlStash Tagger, descrito como un finetune de wd-convn` : Default-taggers wording was not supported by the sources; the tagger list is retained and Florence-2 added.
+- 182 `'La app de escritorio incluye un runtime de CPU, de modo que todos los modelos funcionan s` : Every-model-works-offline conflicts with the README first-start download; desktop-only AMD is outdated (README documents ROCm for a server install).
+- 189 `'**Según la política de privacidad (última actualización: 3 de agosto de 2026), tu bibliot` : Only the 3 August policy was cited; both copies are now cited. What the optional checks send and revocable sharing are retained in a restored sentence.
+- 191 `'La agrupación de rostros crea embeddings faciales de las personas que aparecen en tus imá` : Licence statements outdated (site now names licences); face-data responsibility, AuraFace and no-traffic-inspection are retained.
+- 223 `'Limitación / salvedad': 'Proyecto joven con pocas estrellas; el sitio no cita licencia.',` : Wrong now: the site names a licence; typed star wording replaced by the live star value.
+- 232 `'El directorio no incluye otro gestor de bibliotecas de imágenes, así que estas herramient` : False: the directory lists Immich and PhotoPrism; intro corrected.
+- 287 `'**Propietarios de Mac con Intel.** La app de macOS es solo para Apple Silicon.',` : Extended with the pip or Docker route for Intel Macs.
+- 288 `'**Equipos que necesitan acceso multiusuario.** El sitio no describe compatibilidad multiu` : Rewritten to what the README documents (one owner account plus read-only links).
+- 290 `'**Usuarios comerciales que no hayan revisado las licencias de los modelos.** Solo los paq` : Now names the non-commercial condition of the default face weights.
+- 299 `a: 'No. La app de escritorio incluye un runtime de CPU; NVIDIA CUDA y la aceleración exper` : Answer extended with the LoRA GPU requirement.
+- 307 `a: 'Sí. Un instalador de servidor para Windows, una imagen de Docker y un paquete pip sirv` : Python requirement added.
+- 310 `q: '¿Qué son las versiones candidatas de la 1.12?',` : Question obsolete: 1.12 release candidates were superseded by stable releases.
+- 311 `a: 'Son versiones preliminares en GitHub. Esta reseña cubre la última versión estable, la ` : Answer obsolete for the same reason.
+- 315 `a: 'Sí, el sitio enlaza una [demostración en vivo](https://demo.pixlstash.dev/).',` : The demo link is now reached through the features page.
+- 323 `'PixlStash es una opción prometedora para creadores que necesitan domar una gran bibliotec` : Verdict updated: LoRA training added; local-model fact is stated in the models section.
+- 324 `'Las salvedades son la madurez y la transparencia: no hay lista de formatos de archivo ni ` : No-licence and 89-stars claims are wrong now; maturity caveats and backup advice retained.
+- 335 `'[Novedades de PixlStash](https://pixlstash.dev/whatsnew.html) — cambios de la versión 1.1` : Source description named version 1.11.
+- 337 `'[PixlStash en GitHub](https://github.com/pikselkroken/pixlstash) — licencia GPL-3.0, arch` : Source description updated (licence split is covered in the privacy section).
+
+### pt
+- 4 `dateModified: '2026-10-17',` : dateModified moved to 2026-12-18 because visible content changed.
+- 5 `next_refresh_due: '2027-04-17',` : Refresh date follows the new dateModified (semi-annual).
+- 18 `readTime: '9 min de leitura',` : Reading time updated because the page grew.
+- 34 `'**O PixlStash é um gerenciador gratuito de biblioteca de imagens sob GPL-3.0 que roda com` : Lead was wrong for 2.1.0: version 1.11.5 is superseded and the no-model-sends-to-any-API claim ignores the configurable OpenAI-compatible captioner. Privacy facts stay in the privacy section.
+- 43 `'Busca semântica, busca facial, fila de duplicatas e uma pontuação de qualidade calibrada.` : Feature bullet outdated; 2.x adds text search, LoRA training and Studio. Search and duplicates stay in the new bullet.
+- 47 `updatedDate: '2026-10-17',` : Quick-answer checked date updated.
+- 84 `'Versão analisada: 1.11.5, lançada em 8 de outubro de 2026; o próprio repositório foi atua` : Version 1.11.5 of 8 October superseded by 2.1.0 of 17 December; stale check redone.
+- 87 `'Recursos de destaque: busca semântica e facial, fila de revisão de tags, fila de duplicat` : Feature summary outdated; new line keeps search, queues and ComfyUI and adds text search and LoRA training.
+- 88 `'Maturidade: um projeto jovem que não publica lista de formatos de arquivo nem limites de ` : Maturity line kept in substance and extended with the repository start date.
+- 99 `{ 'Plataforma': 'App de desktop para Windows', 'Download': '[PixlStash-desktop-1.11.5-win-` : File name wrong for the current release.
+- 100 `{ 'Plataforma': 'App de desktop para macOS', 'Download': '[PixlStash-desktop-1.11.5-mac-ar` : File name wrong for the current release.
+- 102 `{ 'Plataforma': 'Instalador de servidor para Windows', 'Download': '[pixlstash-server-1.11` : File name wrong for the current release.
+- 104 `{ 'Plataforma': 'pip (Python 3.10+)', 'Download': '[pip install pixlstash](https://pixlsta` : Python 3.10 is wrong for 2.1.0; PyPI requires 3.11 or newer.
+- 109 `note: 'O app para macOS não roda em Macs com Intel. No Linux, o AppImage pode precisar do ` : Note extended with download size and the Intel Mac route; libfuse2 and SmartScreen facts retained.
+- 118 `{ 'Atributo': 'Licença', 'PixlStash': 'GPL-3.0 (segundo o GitHub)' },` : Licence row incomplete: the site now states GPLv3 backend and MIT frontend.
+- 120 `{ 'Atributo': 'Lê texto em imagens (OCR)', 'PixlStash': 'Não informado no site' },` : Wrong now: the developer states text in images is read with Florence-2.
+- 122 `{ 'Atributo': 'API local', 'PixlStash': 'API REST; endpoints não documentados' },` : Wrong now: an MCP server exists and the REST API is documented.
+- 130 `'**O PixlStash é um gerenciador de biblioteca de imagens, não um app de chat nem um gerado` : Wrong for 2.x: it can generate images through ComfyUI, so not an image generator is false; the old README quote is gone from the README description.
+- 131 `'A versão 1.11 lê as pastas que você já tem e cria projetos, pessoas e conjuntos a partir ` : Version 1.11 wording outdated; import-in-place facts retained.
+- 132 `'Esta análise se baseia no site, em suas páginas de instalação, recursos, IA e privacidade` : Source list now includes the release notes; the no-hands-on-testing statement is retained.
+- 148 `whyItMatters: 'O app detecta seu hardware e baixa uma única vez um backend adequado de NVI` : Step extended with the NVIDIA driver 580 requirement; rest retained.
+- 156 `whyItMatters: 'As notas da versão 1.11 dizem que ela adiciona colunas ao banco de dados; c` : Upgrade advice referred to 1.11; replaced with the 2.1 database migration and return path.
+- 164 `'**A ideia central é revisar e pesquisar uma biblioteca grande com rapidez.** Tudo o que s` : Summary now also covers reuse and names all three sources.
+- 168 `'**Marcação e legendas.** Quatro marcadores (PixlStash Tagger, WD14, Florence-2, JoyCaptio` : Sentence extended with COCO and Ideogram export; taggers and review queue retained.
+- 180 `'**Todos os modelos rodam no seu computador, e os pesos são baixados na primeira execução.` : Florence-2 also reads text; the model list is retained.
+- 181 `'Os marcadores padrão são o PixlStash Tagger, descrito como um finetune do wd-convnext-tag` : Default-taggers wording was not supported by the sources; the tagger list is retained and Florence-2 added.
+- 182 `'O app de desktop inclui um runtime de CPU, então todos os modelos funcionam offline desde` : Every-model-works-offline conflicts with the README first-start download; desktop-only AMD is outdated (README documents ROCm for a server install).
+- 189 `'**Segundo a política de privacidade (atualizada em 3 de agosto de 2026), sua biblioteca n` : Only the 3 August policy was cited; both copies are now cited. What the optional checks send and revocable sharing are retained in a restored sentence.
+- 191 `'O agrupamento de rostos cria embeddings faciais das pessoas nas suas imagens. Segundo o s` : Licence statements outdated (site now names licences); face-data responsibility, AuraFace and no-traffic-inspection are retained.
+- 223 `'Limitação / ressalva': 'Projeto jovem com poucas estrelas; o site não cita licença.',` : Wrong now: the site names a licence; typed star wording replaced by the live star value.
+- 232 `'O diretório não tem outro gerenciador de biblioteca de imagens, então estas ferramentas c` : False: the directory lists Immich and PhotoPrism; intro corrected.
+- 287 `'**Donos de Mac com Intel.** O app para macOS é só para Apple Silicon.',` : Extended with the pip or Docker route for Intel Macs.
+- 288 `'**Equipes que precisam de acesso multiusuário.** O site não descreve suporte multiusuário` : Rewritten to what the README documents (one owner account plus read-only links).
+- 290 `'**Usuários comerciais que não conferiram as licenças dos modelos.** Só os pacotes de rost` : Now names the non-commercial condition of the default face weights.
+- 299 `a: 'Não. O app de desktop inclui um runtime de CPU; NVIDIA CUDA e a aceleração AMD experim` : Answer extended with the LoRA GPU requirement.
+- 307 `a: 'Sim. Um instalador de servidor para Windows, uma imagem Docker e um pacote pip servem ` : Python requirement added.
+- 310 `q: 'O que são as versões candidatas da 1.12?',` : Question obsolete: 1.12 release candidates were superseded by stable releases.
+- 311 `a: 'São pré-lançamentos no GitHub. Esta análise cobre a versão estável mais recente, a 1.1` : Answer obsolete for the same reason.
+- 315 `a: 'Sim, o site linka uma [demonstração ao vivo](https://demo.pixlstash.dev/).',` : The demo link is now reached through the features page.
+- 323 `'O PixlStash é uma opção promissora para criadores que precisam domar uma grande bibliotec` : Verdict updated: LoRA training added; local-model fact is stated in the models section.
+- 324 `'As ressalvas são maturidade e transparência: sem lista de formatos de arquivo, sem número` : No-licence and 89-stars claims are wrong now; maturity caveats and backup advice retained.
+- 335 `'[Novidades do PixlStash](https://pixlstash.dev/whatsnew.html) — mudanças da versão 1.11 e` : Source description named version 1.11.
+- 337 `'[PixlStash no GitHub](https://github.com/pikselkroken/pixlstash) — licença GPL-3.0, arqui` : Source description updated (licence split is covered in the privacy section).
+
+### ar
+- 4 `dateModified: '2026-10-17',` : dateModified moved to 2026-12-18 because visible content changed.
+- 5 `next_refresh_due: '2027-04-17',` : Refresh date follows the new dateModified (semi-annual).
+- 11 `'PixlStash مدير مكتبة صور مستضاف ذاتيًا، يضع الوسوم على صورك ويكتب لها أوصافًا ويفهرسها بن` : Intro wording fix (FR: Ce test implied testing; AR: said official interface where official website is meant).
+- 18 `readTime: '9 دقائق للقراءة',` : Reading time updated because the page grew.
+- 34 `'**PixlStash مدير مكتبة صور مجاني بترخيص GPL-3.0 يعمل كتطبيق لسطح المكتب أو كخادم دون واجه` : Lead was wrong for 2.1.0: version 1.11.5 is superseded and the no-model-sends-to-any-API claim ignores the configurable OpenAI-compatible captioner. Privacy facts stay in the privacy section.
+- 43 `'بحث دلالي وبحث بالوجه وطابور تكرارات ودرجة جودة معايَرة.',` : Feature bullet outdated; 2.x adds text search, LoRA training and Studio. Search and duplicates stay in the new bullet.
+- 47 `updatedDate: '2026-10-17',` : Quick-answer checked date updated.
+- 80 `text: 'تخيّله مديرَ صور مصممًا لمن لديهم أكوامًا ضخمة من الصور المولّدة بالذكاء الاصطناعي ` : AR grammar error fixed (accusative after the predicate).
+- 84 `'الإصدار الذي رُوجع: 1.11.5 الصادر في 8 أكتوبر 2026؛ وقد حُدّث المستودع نفسه آخر مرة في 17` : Version 1.11.5 of 8 October superseded by 2.1.0 of 17 December; stale check redone.
+- 87 `'أبرز الميزات: البحث الدلالي والبحث بالوجه وطابور مراجعة الوسوم وطابور التكرارات وعُقد Com` : Feature summary outdated; new line keeps search, queues and ComfyUI and adds text search and LoRA training.
+- 88 `'النضج: مشروع حديث لا ينشر قائمة بصيغ الملفات المدعومة ولا حدودًا لحجم المكتبة.',` : Maturity line kept in substance and extended with the repository start date.
+- 99 `{ 'المنصة': 'تطبيق Windows لسطح المكتب', 'التنزيل': '[PixlStash-desktop-1.11.5-win-x64.exe` : File name wrong for the current release.
+- 100 `{ 'المنصة': 'تطبيق macOS لسطح المكتب', 'التنزيل': '[PixlStash-desktop-1.11.5-mac-arm64.dmg` : File name wrong for the current release.
+- 102 `{ 'المنصة': 'مثبّت الخادم لنظام Windows', 'التنزيل': '[pixlstash-server-1.11.5-windows-x64` : File name wrong for the current release.
+- 104 `{ 'المنصة': 'pip (Python 3.10+)', 'التنزيل': '[pip install pixlstash](https://pixlstash.de` : Python 3.10 is wrong for 2.1.0; PyPI requires 3.11 or newer.
+- 109 `note: 'لا يعمل تطبيق macOS على أجهزة Mac ذات معالج Intel. وفي Linux قد يحتاج AppImage إلى ` : Note extended with download size and the Intel Mac route; libfuse2 and SmartScreen facts retained.
+- 118 `{ 'الخاصية': 'الترخيص', 'PixlStash': 'GPL-3.0 (بحسب GitHub)' },` : Licence row incomplete: the site now states GPLv3 backend and MIT frontend.
+- 120 `{ 'الخاصية': 'قراءة النص في الصور (OCR)', 'PixlStash': 'غير مذكور في الموقع' },` : Wrong now: the developer states text in images is read with Florence-2.
+- 122 `{ 'الخاصية': 'واجهة API محلية', 'PixlStash': 'REST API؛ نقاط الوصول غير موثقة' },` : Wrong now: an MCP server exists and the REST API is documented.
+- 130 `'**PixlStash مدير مكتبة صور، وليس تطبيق دردشة ولا مولّد صور.** يصفه المستودع بأنه أداة للع` : Wrong for 2.x: it can generate images through ComfyUI, so not an image generator is false; the old README quote is gone from the README description.
+- 131 `'يقرأ الإصدار 1.11 المجلدات التي لديك بالفعل وينشئ منها مشاريع وأشخاصًا ومجموعات من أسمائه` : Version 1.11 wording outdated; import-in-place facts retained.
+- 132 `'تعتمد هذه المراجعة على الموقع وصفحاته للتثبيت والميزات والذكاء الاصطناعي والخصوصية، وعلى ` : Source list now includes the release notes; the no-hands-on-testing statement is retained.
+- 148 `whyItMatters: 'يكتشف التطبيق عتادك وينزّل مرة واحدة واجهة خلفية مناسبة لـ NVIDIA أو AMD ال` : Step extended with the NVIDIA driver 580 requirement; rest retained.
+- 156 `whyItMatters: 'تذكر ملاحظات الإصدار 1.11 أنه يضيف أعمدة إلى قاعدة البيانات، فانسخ مجلد الم` : Upgrade advice referred to 1.11; replaced with the 2.1 database migration and return path.
+- 164 `'**الفكرة الأساسية هي مراجعة مكتبة كبيرة والبحث فيها بسرعة.** كل ما يلي مأخوذ من صفحة المي` : Summary now also covers reuse and names all three sources.
+- 168 `'**الوسم والأوصاف.** تُختار أربع أدوات وسم (PixlStash Tagger وWD14 وFlorence-2 وJoyCaption` : Sentence extended with COCO and Ideogram export; taggers and review queue retained.
+- 180 `'**تعمل جميع النماذج على جهازك، وتُنزَّل الأوزان عند التشغيل الأول.** تذكر صفحة الذكاء الا` : Florence-2 also reads text; the model list is retained.
+- 181 `'أدوات الوسم الافتراضية هي PixlStash Tagger الموصوف بأنه ضبط دقيق لـ wd-convnext-tagger-v3` : Default-taggers wording was not supported by the sources; the tagger list is retained and Florence-2 added.
+- 182 `'يتضمن تطبيق سطح المكتب بيئة تشغيل على CPU، فتعمل جميع النماذج دون اتصال منذ التشغيل الأول` : Every-model-works-offline conflicts with the README first-start download; desktop-only AMD is outdated (README documents ROCm for a server install).
+- 189 `'**بحسب سياسة الخصوصية (آخر تحديث في 3 أغسطس 2026) لا تصل مكتبتك إلى المطوّر أبدًا.** تذكر` : Only the 3 August policy was cited; both copies are now cited. What the optional checks send and revocable sharing are retained in a restored sentence.
+- 191 `'يُنشئ تجميع الوجوه تضمينات وجهية للأشخاص في صورك. يقول الموقع إنها تبقى على جهازك، لكن كو` : Licence statements outdated (site now names licences); face-data responsibility, AuraFace and no-traffic-inspection are retained.
+- 223 `'القيد / تنبيه': 'مشروع حديث بنجوم قليلة؛ ولا يذكر الموقع ترخيصًا.',` : Wrong now: the site names a licence; typed star wording replaced by the live star value.
+- 232 `'لا يضم الدليل مدير مكتبة صور آخر، لذا فالأدوات التالية تغطي جزءًا فقط من المهمة نفسها: نم` : False: the directory lists Immich and PhotoPrism; intro corrected.
+- 287 `'**مالكو أجهزة Mac ذات معالج Intel.** تطبيق macOS مخصص لـ Apple Silicon فقط.',` : Extended with the pip or Docker route for Intel Macs.
+- 288 `'**الفرق التي تحتاج إلى وصول متعدد المستخدمين.** لا يصف الموقع دعم تعدد المستخدمين.',` : Rewritten to what the README documents (one owner account plus read-only links).
+- 290 `'**المستخدمون التجاريون الذين لم يراجعوا تراخيص النماذج.** حزم الوجوه وحدها مرفقة بإرشاد ل` : Now names the non-commercial condition of the default face weights.
+- 299 `a: 'لا. يتضمن تطبيق سطح المكتب بيئة تشغيل على CPU؛ أما NVIDIA CUDA وتسريع AMD التجريبي فتن` : Answer extended with the LoRA GPU requirement.
+- 307 `a: 'نعم. يقدّم مثبّت خادم Windows وصورة Docker وحزمة pip واجهة المتصفح على المنفذ 9537.',` : Python requirement added.
+- 310 `q: 'ما هي النسخ المرشحة للإصدار 1.12؟',` : Question obsolete: 1.12 release candidates were superseded by stable releases.
+- 311 `a: 'هي إصدارات تمهيدية على GitHub. وتغطي هذه المراجعة أحدث إصدار مستقر، وهو 1.11.5.',` : Answer obsolete for the same reason.
+- 315 `a: 'نعم، يربط الموقع بـ[عرض تجريبي مباشر](https://demo.pixlstash.dev/).',` : The demo link is now reached through the features page.
+- 323 `'PixlStash خيار واعد للمبدعين الذين يحتاجون إلى ترويض مكتبة صور كبيرة بذكاء اصطناعي محلي: ` : Verdict updated: LoRA training added; local-model fact is stated in the models section.
+- 324 `'التحفظات تتعلق بالنضج والشفافية: لا قائمة بصيغ الملفات ولا أرقام لقابلية التوسع، والموقع ` : No-licence and 89-stars claims are wrong now; maturity caveats and backup advice retained.
+- 335 `'[جديد PixlStash](https://pixlstash.dev/whatsnew.html) — تغييرات الإصدار 1.11 وسجل الإصدار` : Source description named version 1.11.
+- 337 `'[PixlStash على GitHub](https://github.com/pikselkroken/pixlstash) — ترخيص GPL-3.0 وملفات ` : Source description updated (licence split is covered in the privacy section).
+
+### ko
+- 4 `dateModified: '2026-10-17',` : dateModified moved to 2026-12-18 because visible content changed.
+- 5 `next_refresh_due: '2027-04-17',` : Refresh date follows the new dateModified (semi-annual).
+- 18 `readTime: '9분 읽기',` : Reading time updated because the page grew.
+- 34 `'**PixlStash는 데스크톱 앱 또는 헤드리스 서버로 실행되는 무료 GPL-3.0 이미지 라이브러리 관리 도구로, 로컬 AI 모델을 사용해 이미지를 태깅하고` : Lead was wrong for 2.1.0: version 1.11.5 is superseded and the no-model-sends-to-any-API claim ignores the configurable OpenAI-compatible captioner. Privacy facts stay in the privacy section.
+- 43 `'시맨틱 검색, 얼굴 검색, 중복 대기열, 보정된 품질 점수를 제공합니다.',` : Feature bullet outdated; 2.x adds text search, LoRA training and Studio. Search and duplicates stay in the new bullet.
+- 47 `updatedDate: '2026-10-17',` : Quick-answer checked date updated.
+- 84 `'검토한 버전: 2026년 10월 8일에 공개된 1.11.5. 저장소 자체는 2026년 10월 17일에 마지막으로 업데이트되었으므로 방치된 프로젝트 경고는 해당되` : Version 1.11.5 of 8 October superseded by 2.1.0 of 17 December; stale check redone.
+- 87 `'주요 기능: 시맨틱 검색과 얼굴 검색, 태그 검토 대기열, 중복 대기열, ComfyUI 노드.',` : Feature summary outdated; new line keeps search, queues and ComfyUI and adds text search and LoRA training.
+- 88 `'성숙도: 신생 프로젝트로, 지원 파일 형식 목록도 라이브러리 규모 한도도 공개하지 않습니다.',` : Maturity line kept in substance and extended with the repository start date.
+- 99 `{ '플랫폼': 'Windows 데스크톱 앱', '받기': '[PixlStash-desktop-1.11.5-win-x64.exe](https://github.co` : File name wrong for the current release.
+- 100 `{ '플랫폼': 'macOS 데스크톱 앱', '받기': '[PixlStash-desktop-1.11.5-mac-arm64.dmg](https://github.co` : File name wrong for the current release.
+- 102 `{ '플랫폼': 'Windows 서버 설치 프로그램', '받기': '[pixlstash-server-1.11.5-windows-x64.exe](https://gi` : File name wrong for the current release.
+- 104 `{ '플랫폼': 'pip (Python 3.10 이상)', '받기': '[pip install pixlstash](https://pixlstash.dev/inst` : Python 3.10 is wrong for 2.1.0; PyPI requires 3.11 or newer.
+- 109 `note: 'macOS 앱은 Intel Mac에서 실행되지 않습니다. Linux에서는 최신 배포판에서 AppImage에 libfuse2가 필요할 수 있습니다. W` : Note extended with download size and the Intel Mac route; libfuse2 and SmartScreen facts retained.
+- 118 `{ '항목': '라이선스', 'PixlStash': 'GPL-3.0 (GitHub 기준)' },` : Licence row incomplete: the site now states GPLv3 backend and MIT frontend.
+- 120 `{ '항목': '이미지 속 글자 인식(OCR)', 'PixlStash': '사이트에 명시 없음' },` : Wrong now: the developer states text in images is read with Florence-2.
+- 122 `{ '항목': '로컬 API', 'PixlStash': 'REST API. 엔드포인트 문서는 없음' },` : Wrong now: an MCP server exists and the REST API is documented.
+- 130 `'**PixlStash는 이미지 라이브러리 관리 도구이며 채팅 앱도, 이미지 생성기도 아닙니다.** 저장소는 이를 “감당할 수 없게 불어난 이미지 라이브러리”에서` : Wrong for 2.x: it can generate images through ComfyUI, so not an image generator is false; the old README quote is gone from the README description.
+- 131 `'버전 1.11은 이미 가진 폴더를 읽고 그 이름으로 프로젝트, 인물, 세트를 만들며 어떤 것도 복사, 이동, 이름 변경하지 않습니다. 데스크톱 앱으로 쓰거나 브` : Version 1.11 wording outdated; import-in-place facts retained.
+- 132 `'이 리뷰는 공식 사이트의 설치, 기능, AI, 개인정보 페이지와 GitHub 저장소를 근거로 합니다. 직접 사용해 테스트하지 않았으므로 속도, 태깅 정확도, 안` : Source list now includes the release notes; the no-hands-on-testing statement is retained.
+- 148 `whyItMatters: '앱이 하드웨어를 감지해 맞는 NVIDIA, 실험적 AMD, CPU 백엔드를 한 번 내려받습니다. 설치 페이지는 그 크기를 수백 MB에서` : Step extended with the NVIDIA driver 580 requirement; rest retained.
+- 156 `whyItMatters: '1.11 릴리스 노트에 따르면 데이터베이스에 열이 추가되므로, PixlStash를 종료한 상태에서 라이브러리 폴더를 복사하십시오.',` : Upgrade advice referred to 1.11; replaced with the 2.1 database migration and return path.
+- 164 `'**핵심 아이디어는 큰 라이브러리를 빠르게 검토하고 검색하는 것입니다.** 아래 내용은 모두 기능 페이지에서 가져왔습니다.',` : Summary now also covers reuse and names all three sources.
+- 168 `'**태깅과 캡션.** 네 가지 태거(PixlStash Tagger, WD14, Florence-2, JoyCaption)를 요청마다 고르며, 검토 대기열은 모델` : Sentence extended with COCO and Ideogram export; taggers and review queue retained.
+- 180 `'**모든 모델은 사용자의 컴퓨터에서 실행되며 가중치는 첫 실행 때 내려받습니다.** AI 페이지는 시맨틱 검색에 OpenCLIP ViT-B-32, 얼굴에 buf` : Florence-2 also reads text; the model list is retained.
+- 181 `'기본 태거는 wd-convnext-tagger-v3의 파인튜닝으로 설명되는 PixlStash Tagger와 WD14, JoyCaption입니다. Moondrea` : Default-taggers wording was not supported by the sources; the tagger list is retained and Florence-2 added.
+- 182 `'데스크톱 앱에는 CPU 런타임이 포함되어 있어 모든 모델이 첫 실행부터 오프라인으로 동작합니다. NVIDIA CUDA 가속은 선택적 다운로드이고, AMD ROC` : Every-model-works-offline conflicts with the README first-start download; desktop-only AMD is outdated (README documents ROCm for a server install).
+- 189 `'**개인정보 처리방침(2026년 8월 3일 업데이트)에 따르면 사용자의 라이브러리는 개발자에게 전달되지 않습니다.** 계정, 클라우드 동기화, 중앙 서버가 없고` : Only the 3 August policy was cited; both copies are now cited. What the optional checks send and revocable sharing are retained in a restored sentence.
+- 191 `'얼굴 그룹화는 이미지 속 인물의 얼굴 임베딩을 만듭니다. 사이트에 따르면 이 데이터는 사용자의 컴퓨터에 남지만, 다른 사람의 이미지나 상업적 용도로 허용되는지는` : Licence statements outdated (site now names licences); face-data responsibility, AuraFace and no-traffic-inspection are retained.
+- 223 `'한계 / 유의 사항': '별이 적은 신생 프로젝트이며 사이트에 라이선스 표기가 없습니다.',` : Wrong now: the site names a licence; typed star wording replaced by the live star value.
+- 232 `'디렉터리에는 다른 이미지 라이브러리 관리 도구가 없으므로, 여기서는 같은 작업의 일부만 다루는 도구를 소개합니다. 이미지에 캡션을 붙이는 비전 모델, 셀프호스팅` : False: the directory lists Immich and PhotoPrism; intro corrected.
+- 287 `'**Intel Mac 사용자.** macOS 앱은 Apple Silicon 전용입니다.',` : Extended with the pip or Docker route for Intel Macs.
+- 288 `'**다중 사용자 접근이 필요한 팀.** 사이트는 다중 사용자 지원을 설명하지 않습니다.',` : Rewritten to what the README documents (one owner account plus read-only links).
+- 290 `'**모델 라이선스를 확인하지 않은 상업적 사용자.** 라이선스 안내가 있는 것은 얼굴 팩뿐입니다.',` : Now names the non-commercial condition of the default face weights.
+- 299 `a: '아니요. 데스크톱 앱에는 CPU 런타임이 포함되어 있으며, NVIDIA CUDA와 실험적 AMD 가속은 선택적 다운로드입니다.',` : Answer extended with the LoRA GPU requirement.
+- 307 `a: '네. Windows 서버 설치 프로그램, Docker 이미지, pip 패키지 모두 9537 포트에서 브라우저 화면을 제공합니다.',` : Python requirement added.
+- 310 `q: 'v1.12 릴리스 후보는 무엇인가요?',` : Question obsolete: 1.12 release candidates were superseded by stable releases.
+- 311 `a: 'GitHub의 사전 릴리스입니다. 이 리뷰는 최신 안정 버전인 1.11.5를 대상으로 합니다.',` : Answer obsolete for the same reason.
+- 315 `a: '네, 사이트에서 [라이브 데모](https://demo.pixlstash.dev/)로 연결됩니다.',` : The demo link is now reached through the features page.
+- 323 `'PixlStash는 큰 이미지 라이브러리를 로컬 AI로 다스리려는 크리에이터에게 유망한 선택지입니다. 일반 앱처럼 설치되고, 기존 폴더를 제자리에서 읽으며, 모` : Verdict updated: LoRA training added; local-model fact is stated in the models section.
+- 324 `'유의할 점은 성숙도와 투명성입니다. 파일 형식 목록과 규모 수치가 없고, 사이트에 라이선스 표기가 없으며, GitHub 별은 89개입니다. 대체할 수 없는 아카` : No-licence and 89-stars claims are wrong now; maturity caveats and backup advice retained.
+- 335 `'[PixlStash 새 소식](https://pixlstash.dev/whatsnew.html) — 버전 1.11 변경 사항과 버전 기록.',` : Source description named version 1.11.
+- 337 `'[GitHub의 PixlStash](https://github.com/pikselkroken/pixlstash) — GPL-3.0 라이선스, 릴리스 파일, 별 ` : Source description updated (licence split is covered in the privacy section).

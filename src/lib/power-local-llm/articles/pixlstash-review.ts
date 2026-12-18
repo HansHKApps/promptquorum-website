@@ -142,7 +142,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'what-is-pixlstash',
         title: 'What PixlStash Is',
         content: [
-          '**PixlStash is an image library manager that can also drive image generation through ComfyUI; it is not a chat app.** The repository README calls it an image library for photographers and creators that searches, tags, scores and organises large picture collections.',
+          '**PixlStash is an image library manager that can also drive image generation through ComfyUI; it is not a chat app.** The repository README describes it as a library for photographers and creators, with search, tagging and scoring for big sets of pictures.',
           'It can read folders you already have and build projects, people and sets from their names without copying, moving or renaming anything. You can run it as a desktop app or as a headless server with a browser interface.',
           'This review draws on the website, its install, feature, AI, privacy and release-note pages, and the GitHub repository. It involved no hands-on testing, so speed, tagging accuracy and stability are not rated here.',
         ],
@@ -180,7 +180,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '**Import in place.** Existing folders become projects, sets and people; imports run in the background and resume if interrupted.',
-          '**Tagging and captions.** Four taggers (PixlStash Tagger, WD14, Florence-2, JoyCaption) are chosen per request, a label review queue ranks the tags the models most likely got wrong, and detected objects can be exported as COCO or Ideogram JSON.',
+          '**Tagging and captions.** Four taggers (PixlStash Tagger, WD14, Florence-2, JoyCaption) are chosen per request, a label review queue puts the doubtful tags first, and detected objects can be exported as COCO or Ideogram JSON.',
           '**Search.** Describe a picture in words, find visually similar pictures, or search by an uploaded face; set operations combine characters and sets.',
           '**Scoring.** A smart score sorts large sets by what is worth reviewing and applies a penalty for malformed anatomy and render defects.',
           '**Duplicates.** A queue compares candidates, stacks them and sends extras to a scrapheap that restores deleted pictures.',
@@ -206,7 +206,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'Privacy, License and Cost',
         content: [
-          '**The privacy policy says your library never reaches the developer.** It states there is no account, no cloud sync and no central server, and that the update check and an anonymous install ID are both off until you enable them. The [copy on the website](https://pixlstash.dev/privacy.html) is dated 3 August 2026; the newer [copy in the repository](https://github.com/pikselkroken/pixlstash/blob/main/PRIVACY.md), dated 28 October 2026, also describes an optional Civitai lookup that sends the SHA-256 fingerprint of model files you select.',
+          '**The privacy policy says your library never reaches the developer.** It states there is no account, no cloud sync and no central server, and that the update check and an anonymous install ID are both off until you enable them. If you turn them on, they send version and install details or a random ID, never library content. Nothing is shared by default, and shares can be revoked. The [copy on the website](https://pixlstash.dev/privacy.html) is dated 3 August 2026; the newer [copy in the repository](https://github.com/pikselkroken/pixlstash/blob/main/PRIVACY.md), dated 28 October 2026, also describes an optional Civitai lookup that sends the SHA-256 fingerprint of model files you select.',
           'Model weights come from services such as Hugging Face and, for GPU add-ons, from PyPI and the PyTorch index, so the first run needs internet access. The AI page also mentions a captioner for OpenAI-compatible vision APIs; any remote endpoint you configure falls outside the local-only claim.',
           'Face grouping creates face embeddings of the people in your pictures. They stay on your machine per the developer, but whether that is permitted for pictures of other people is your responsibility. The README says the default buffalo_l recognition weights are licensed for non-commercial research only and offers the Apache 2.0 AuraFace pack for commercial use. AuraFace keeps the same SCRFD-10G face detector, so check the InsightFace terms for that too. The site states MIT for the frontend and GPLv3 for the backend; GitHub reports GPL-3.0. This review did not inspect network traffic.',
         ],
@@ -284,7 +284,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'App': '[LLaVA](/power-local-llm/llava-review)',
             'Platforms': 'Windows, macOS, Linux',
-            'Price and license': 'Free, Apache 2.0',
+            'Price and license': 'Free; code Apache 2.0, model weights vary',
             'Role': 'Vision-language model',
             'Key difference': 'A model library for developers, not an app',
           },
@@ -595,7 +595,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'Datenschutz, Lizenz und Kosten',
         content: [
-          '**Laut Datenschutzerklärung erreicht Ihre Bibliothek den Entwickler nie.** Es gibt demnach weder Konto noch Cloud-Synchronisation noch zentralen Server, und Update-Prüfung sowie anonyme Installations-ID sind bis zur Aktivierung ausgeschaltet. Die [Fassung auf der Website](https://pixlstash.dev/privacy.html) trägt den 3. August 2026; die neuere [Fassung im Repository](https://github.com/pikselkroken/pixlstash/blob/main/PRIVACY.md) vom 28. Oktober 2026 beschreibt zusätzlich eine optionale Civitai-Abfrage, die den SHA-256-Fingerabdruck ausgewählter Modelldateien sendet.',
+          '**Laut Datenschutzerklärung erreicht Ihre Bibliothek den Entwickler nie.** Es gibt demnach weder Konto noch Cloud-Synchronisation noch zentralen Server, und Update-Prüfung sowie anonyme Installations-ID sind bis zur Aktivierung ausgeschaltet. Sind sie aktiviert, senden sie Versions- und Installationsangaben oder eine zufällige ID, nie Bibliotheksinhalte. Standardmäßig wird nichts geteilt, und Freigaben lassen sich widerrufen. Die [Fassung auf der Website](https://pixlstash.dev/privacy.html) trägt den 3. August 2026; die neuere [Fassung im Repository](https://github.com/pikselkroken/pixlstash/blob/main/PRIVACY.md) vom 28. Oktober 2026 beschreibt zusätzlich eine optionale Civitai-Abfrage, die den SHA-256-Fingerabdruck ausgewählter Modelldateien sendet.',
           'Modellgewichte stammen von Diensten wie Hugging Face und, bei GPU-Erweiterungen, von PyPI und dem PyTorch-Index, daher braucht der erste Start einen Internetzugang. Die KI-Seite erwähnt außerdem einen Beschrifter für OpenAI-kompatible Vision-APIs; ein von Ihnen konfigurierter Remote-Endpunkt fällt nicht unter die Aussage „nur lokal“.',
           'Die Gesichtsgruppierung erzeugt Gesichts-Embeddings der Personen in Ihren Bildern. Sie bleiben laut Entwickler auf Ihrem Rechner; ob das bei Bildern anderer Personen zulässig ist, liegt in Ihrer Verantwortung. Laut README sind die Standard-Erkennungsgewichte buffalo_l nur für nichtkommerzielle Forschung lizenziert; für kommerzielle Nutzung gibt es das Paket AuraFace unter Apache 2.0. AuraFace nutzt denselben Gesichtsdetektor SCRFD-10G; prüfen Sie dafür ebenfalls die Bedingungen von InsightFace. Die Website nennt MIT für das Frontend und GPLv3 für das Backend; GitHub meldet GPL-3.0. Der Netzwerkverkehr wurde für diese Rezension nicht untersucht.',
         ],
@@ -673,7 +673,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'App': '[LLaVA](/de/power-local-llm/llava-review)',
             'Plattformen': 'Windows, macOS, Linux',
-            'Preis und Lizenz': 'Kostenlos, Apache 2.0',
+            'Preis und Lizenz': 'Kostenlos; Code Apache 2.0, Modellgewichte je nach Basis',
             'Rolle': 'Vision-Sprachmodell',
             'Wichtigster Unterschied': 'Eine Modellbibliothek für Entwickler, keine App',
           },
@@ -984,7 +984,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'Confidentialité, licence et coût',
         content: [
-          '**Selon la politique de confidentialité, votre bibliothèque n’atteint jamais le développeur.** Elle indique qu’il n’y a ni compte, ni synchronisation cloud, ni serveur central, et que la vérification des mises à jour et l’identifiant d’installation anonyme restent désactivés tant que vous ne les activez pas. La [version du site](https://pixlstash.dev/privacy.html) date du 3 août 2026 ; la [version plus récente du dépôt](https://github.com/pikselkroken/pixlstash/blob/main/PRIVACY.md), datée du 28 octobre 2026, décrit aussi une recherche Civitai optionnelle qui envoie l’empreinte SHA-256 des fichiers de modèle sélectionnés.',
+          '**Selon la politique de confidentialité, votre bibliothèque n’atteint jamais le développeur.** Elle indique qu’il n’y a ni compte, ni synchronisation cloud, ni serveur central, et que la vérification des mises à jour et l’identifiant d’installation anonyme restent désactivés tant que vous ne les activez pas. Une fois activés, ils envoient des informations de version et d’installation ou un identifiant aléatoire, jamais le contenu de la bibliothèque. Rien n’est partagé par défaut et les partages sont révocables. La [version du site](https://pixlstash.dev/privacy.html) date du 3 août 2026 ; la [version plus récente du dépôt](https://github.com/pikselkroken/pixlstash/blob/main/PRIVACY.md), datée du 28 octobre 2026, décrit aussi une recherche Civitai optionnelle qui envoie l’empreinte SHA-256 des fichiers de modèle sélectionnés.',
           'Les poids des modèles viennent de services tels que Hugging Face et, pour les extensions GPU, de PyPI et de l’index PyTorch ; le premier lancement exige donc un accès à Internet. La page IA mentionne aussi un outil de légendage pour des API de vision compatibles OpenAI ; tout point d’accès distant que vous configurez sort de l’affirmation « uniquement local ».',
           'Le regroupement des visages crée des embeddings faciaux des personnes présentes sur vos images. Selon le développeur, ils restent sur votre machine, mais la licéité de ce traitement pour des images d’autres personnes relève de votre responsabilité. Le README indique que les poids de reconnaissance buffalo_l par défaut sont réservés à la recherche non commerciale et propose le pack AuraFace sous Apache 2.0 pour l’usage commercial. AuraFace conserve le même détecteur de visages SCRFD-10G : vérifiez aussi les conditions d’InsightFace pour celui-ci. Le site annonce MIT pour l’interface et GPLv3 pour le backend ; GitHub indique GPL-3.0. Cette analyse n’a pas inspecté le trafic réseau.',
         ],
@@ -1062,7 +1062,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'Application': '[LLaVA](/fr/power-local-llm/llava-review)',
             'Plateformes': 'Windows, macOS, Linux',
-            'Prix et licence': 'Gratuit, Apache 2.0',
+            'Prix et licence': 'Gratuit ; code Apache 2.0, poids selon le modèle',
             'Rôle': 'Modèle vision-langage',
             'Différence principale': 'Une bibliothèque de modèles pour développeurs, pas une application',
           },
@@ -1373,7 +1373,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'プライバシー、ライセンス、費用',
         content: [
-          '**プライバシーポリシーによると、ライブラリが開発者に届くことはありません。**アカウント、クラウド同期、中央サーバーはなく、更新確認と匿名のインストールIDは有効にするまでオフとされています。[公式サイト版](https://pixlstash.dev/privacy.html)は2026年8月3日付です。より新しい[リポジトリ版](https://github.com/pikselkroken/pixlstash/blob/main/PRIVACY.md)（2026年10月28日付）には、選択したモデルファイルのSHA-256フィンガープリントを送る任意のCivitai照会も記載されています。',
+          '**プライバシーポリシーによると、ライブラリが開発者に届くことはありません。**アカウント、クラウド同期、中央サーバーはなく、更新確認と匿名のインストールIDは有効にするまでオフとされています。有効にすると送られるのはバージョンやインストールの情報、またはランダムなIDで、ライブラリの内容は送られません。初期状態では何も共有されず、共有は取り消せます。[公式サイト版](https://pixlstash.dev/privacy.html)は2026年8月3日付です。より新しい[リポジトリ版](https://github.com/pikselkroken/pixlstash/blob/main/PRIVACY.md)（2026年10月28日付）には、選択したモデルファイルのSHA-256フィンガープリントを送る任意のCivitai照会も記載されています。',
           'モデルの重みはHugging Faceなどのサービスから、GPUアドオンはPyPIとPyTorchのインデックスから取得されるため、初回起動にはインターネット接続が必要です。AIページにはOpenAI互換のビジョンAPI向けキャプション機能も記載されています。ユーザーが設定したリモートのエンドポイントは「ローカルのみ」という説明の対象外です。',
           '顔のグループ化は、画像に写る人物の顔の埋め込みを作成します。開発者によればそれはお使いのマシンに残りますが、他人の画像で行ってよいかは利用者の責任です。READMEによると、標準の認識モデルbuffalo_lの重みは非商用の研究に限ってライセンスされており、商用にはApache 2.0のAuraFaceパックが用意されています。AuraFaceも同じ顔検出器SCRFD-10Gを使うため、その部分のInsightFaceの利用条件も確認してください。公式サイトはフロントエンドをMIT、バックエンドをGPLv3と記載し、GitHubはGPL-3.0と表示します。本レビューでは通信内容を調べていません。',
         ],
@@ -1451,7 +1451,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'アプリ': '[LLaVA](/ja/power-local-llm/llava-review)',
             '対応環境': 'Windows、macOS、Linux',
-            '価格とライセンス': '無料、Apache 2.0',
+            '価格とライセンス': '無料。コードはApache 2.0、重みはモデルごとに異なる',
             '役割': '視覚言語モデル',
             '主な違い': '開発者向けのモデルライブラリで、アプリではない',
           },
@@ -1762,7 +1762,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: '隐私、许可证与费用',
         content: [
-          '**据隐私政策，你的图像库永远不会到达开发者手中。**政策称没有账号、云同步和中央服务器，更新检查和匿名安装ID在你启用前均为关闭。[官网版本](https://pixlstash.dev/privacy.html)日期为2026年8月3日；更新的[仓库版本](https://github.com/pikselkroken/pixlstash/blob/main/PRIVACY.md)（2026年10月28日）还说明了一项可选的Civitai查询，会发送你所选模型文件的SHA-256指纹。',
+          '**据隐私政策，你的图像库永远不会到达开发者手中。**政策称没有账号、云同步和中央服务器，更新检查和匿名安装ID在你启用前均为关闭。启用后发送的只是版本和安装信息或随机ID，绝不包含图像库内容。默认不分享任何内容，分享链接可以撤销。[官网版本](https://pixlstash.dev/privacy.html)日期为2026年8月3日；更新的[仓库版本](https://github.com/pikselkroken/pixlstash/blob/main/PRIVACY.md)（2026年10月28日）还说明了一项可选的Civitai查询，会发送你所选模型文件的SHA-256指纹。',
           '模型权重来自Hugging Face等服务，GPU附加组件则来自PyPI和PyTorch索引，因此首次运行需要联网。AI页面还提到一个面向OpenAI兼容视觉API的描述工具；你配置的任何远程端点都不在“仅限本地”的说法之内。',
           '人脸分组会为图片中的人物生成人脸嵌入。开发者称它们保留在你的机器上，但对他人照片这样做是否合法由你负责。README称默认的buffalo_l识别权重仅授权用于非商业研究，商业用途可改用Apache 2.0许可的AuraFace模型包。AuraFace仍使用同一个SCRFD-10G人脸检测器，因此也请核实InsightFace对它的使用条款。官网称前端为MIT、后端为GPLv3；GitHub显示GPL-3.0。本评测未检查网络流量。',
         ],
@@ -1840,7 +1840,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             '应用': '[LLaVA](/zh/power-local-llm/llava-review)',
             '平台': 'Windows、macOS、Linux',
-            '价格与许可证': '免费，Apache 2.0',
+            '价格与许可证': '免费；代码Apache 2.0，模型权重许可各异',
             '角色': '视觉语言模型',
             '主要区别': '面向开发者的模型库，不是应用',
           },
@@ -2151,7 +2151,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'Privacidad, licencia y coste',
         content: [
-          '**Según la política de privacidad, tu biblioteca nunca llega al desarrollador.** Indica que no hay cuenta, sincronización en la nube ni servidor central, y que la comprobación de actualizaciones y el identificador de instalación anónimo están desactivados hasta que los actives. La [copia de la web](https://pixlstash.dev/privacy.html) es del 3 de agosto de 2026; la [copia más reciente del repositorio](https://github.com/pikselkroken/pixlstash/blob/main/PRIVACY.md), del 28 de octubre de 2026, describe además una consulta opcional a Civitai que envía la huella SHA-256 de los archivos de modelo que elijas.',
+          '**Según la política de privacidad, tu biblioteca nunca llega al desarrollador.** Indica que no hay cuenta, sincronización en la nube ni servidor central, y que la comprobación de actualizaciones y el identificador de instalación anónimo están desactivados hasta que los actives. Si los activas, envían datos de versión e instalación o un ID aleatorio, nunca el contenido de la biblioteca. Por defecto no se comparte nada y los enlaces compartidos se pueden revocar. La [copia de la web](https://pixlstash.dev/privacy.html) es del 3 de agosto de 2026; la [copia más reciente del repositorio](https://github.com/pikselkroken/pixlstash/blob/main/PRIVACY.md), del 28 de octubre de 2026, describe además una consulta opcional a Civitai que envía la huella SHA-256 de los archivos de modelo que elijas.',
           'Los pesos de los modelos proceden de servicios como Hugging Face y, en los complementos de GPU, de PyPI y del índice de PyTorch, por lo que el primer inicio necesita acceso a internet. La página de IA menciona también un generador de descripciones para APIs de visión compatibles con OpenAI; cualquier endpoint remoto que configures queda fuera de la afirmación «solo local».',
           'La agrupación de caras crea representaciones faciales de las personas de tus fotos. Según el desarrollador permanecen en tu equipo, pero es responsabilidad tuya que sea lícito hacerlo con fotos de otras personas. El README indica que los pesos de reconocimiento buffalo_l predeterminados solo están licenciados para investigación no comercial y ofrece el paquete AuraFace, bajo Apache 2.0, para uso comercial. AuraFace usa el mismo detector facial SCRFD-10G, así que revisa también las condiciones de InsightFace para él. La web declara MIT para la interfaz y GPLv3 para el backend; GitHub muestra GPL-3.0. Esta reseña no inspeccionó el tráfico de red.',
         ],
@@ -2229,7 +2229,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'App': '[LLaVA](/es/power-local-llm/llava-review)',
             'Plataformas': 'Windows, macOS, Linux',
-            'Precio y licencia': 'Gratis, Apache 2.0',
+            'Precio y licencia': 'Gratis; código Apache 2.0, pesos según el modelo',
             'Función': 'Modelo de visión y lenguaje',
             'Diferencia clave': 'Una biblioteca de modelos para desarrolladores, no una app',
           },
@@ -2540,7 +2540,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'Privacidade, licença e custo',
         content: [
-          '**Segundo a política de privacidade, sua biblioteca nunca chega ao desenvolvedor.** Ela afirma que não há conta, sincronização na nuvem nem servidor central, e que a verificação de atualizações e o ID anônimo de instalação ficam desligados até você ativá-los. A [versão do site](https://pixlstash.dev/privacy.html) é de 3 de agosto de 2026; a [versão mais nova do repositório](https://github.com/pikselkroken/pixlstash/blob/main/PRIVACY.md), de 28 de outubro de 2026, descreve também uma consulta opcional ao Civitai que envia a impressão SHA-256 dos arquivos de modelo que você escolher.',
+          '**Segundo a política de privacidade, sua biblioteca nunca chega ao desenvolvedor.** Ela afirma que não há conta, sincronização na nuvem nem servidor central, e que a verificação de atualizações e o ID anônimo de instalação ficam desligados até você ativá-los. Se ativados, enviam dados de versão e instalação ou um ID aleatório, nunca o conteúdo da biblioteca. Nada é compartilhado por padrão, e os compartilhamentos podem ser revogados. A [versão do site](https://pixlstash.dev/privacy.html) é de 3 de agosto de 2026; a [versão mais nova do repositório](https://github.com/pikselkroken/pixlstash/blob/main/PRIVACY.md), de 28 de outubro de 2026, descreve também uma consulta opcional ao Civitai que envia a impressão SHA-256 dos arquivos de modelo que você escolher.',
           'Os pesos dos modelos vêm de serviços como o Hugging Face e, nos complementos de GPU, do PyPI e do índice do PyTorch, por isso a primeira execução precisa de acesso à internet. A página de IA também menciona um legendador para APIs de visão compatíveis com a OpenAI; qualquer endpoint remoto que você configurar fica fora da afirmação «somente local».',
           'O agrupamento de rostos cria representações faciais das pessoas nas suas fotos. Segundo o desenvolvedor, elas ficam na sua máquina, mas cabe a você avaliar se isso é permitido com fotos de outras pessoas. O README informa que os pesos de reconhecimento buffalo_l padrão são licenciados apenas para pesquisa não comercial e oferece o pacote AuraFace, sob Apache 2.0, para uso comercial. O AuraFace usa o mesmo detector de rostos SCRFD-10G; verifique também os termos da InsightFace para ele. O site declara MIT para a interface e GPLv3 para o backend; o GitHub mostra GPL-3.0. Esta análise não inspecionou o tráfego de rede.',
         ],
@@ -2618,7 +2618,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'App': '[LLaVA](/pt/power-local-llm/llava-review)',
             'Plataformas': 'Windows, macOS, Linux',
-            'Preço e licença': 'Grátis, Apache 2.0',
+            'Preço e licença': 'Grátis; código Apache 2.0, pesos variam por modelo',
             'Papel': 'Modelo de visão e linguagem',
             'Diferença principal': 'Uma biblioteca de modelos para desenvolvedores, não um app',
           },
@@ -2929,7 +2929,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'الخصوصية والترخيص والتكلفة',
         content: [
-          '**بحسب سياسة الخصوصية لا تصل مكتبتك إلى المطوّر أبدًا.** إذ تذكر أنه لا حساب ولا مزامنة سحابية ولا خادم مركزي، وأن التحقق من التحديثات ومعرّف التثبيت المجهول معطّلان إلى أن تفعّلهما. تحمل [نسخة الموقع](https://pixlstash.dev/privacy.html) تاريخ 3 أغسطس 2026، أما [النسخة الأحدث في المستودع](https://github.com/pikselkroken/pixlstash/blob/main/PRIVACY.md) بتاريخ 28 أكتوبر 2026 فتصف أيضًا استعلامًا اختياريًا من Civitai يرسل بصمة SHA-256 لملفات النماذج التي تختارها.',
+          '**بحسب سياسة الخصوصية لا تصل مكتبتك إلى المطوّر أبدًا.** إذ تذكر أنه لا حساب ولا مزامنة سحابية ولا خادم مركزي، وأن التحقق من التحديثات ومعرّف التثبيت المجهول معطّلان إلى أن تفعّلهما. وإذا فعّلتهما أرسلا بيانات الإصدار والتثبيت أو معرّفًا عشوائيًا، لا محتوى المكتبة أبدًا. ولا يُشارك شيء افتراضيًا، ويمكن إلغاء المشاركات. تحمل [نسخة الموقع](https://pixlstash.dev/privacy.html) تاريخ 3 أغسطس 2026، أما [النسخة الأحدث في المستودع](https://github.com/pikselkroken/pixlstash/blob/main/PRIVACY.md) بتاريخ 28 أكتوبر 2026 فتصف أيضًا استعلامًا اختياريًا من Civitai يرسل بصمة SHA-256 لملفات النماذج التي تختارها.',
           'تأتي أوزان النماذج من خدمات مثل Hugging Face، ومن PyPI وفهرس PyTorch لإضافات وحدة معالجة الرسوم، لذا يحتاج التشغيل الأول إلى اتصال بالإنترنت. وتذكر صفحة الذكاء الاصطناعي أيضًا أداة وصف لواجهات رؤية متوافقة مع OpenAI؛ وأي نقطة وصول بعيدة تهيئها تقع خارج ادعاء «محلي فقط».',
           'ينشئ تجميع الوجوه تمثيلات رقمية لوجوه الأشخاص في صورك. ويقول المطوّر إنها تبقى على جهازك، لكن مشروعية ذلك مع صور الآخرين مسؤوليتك. يذكر ملف README أن أوزان التعرف الافتراضية buffalo_l مرخّصة للبحث غير التجاري فقط، ويوفر حزمة AuraFace بترخيص Apache 2.0 للاستخدام التجاري. وتستخدم AuraFace كاشف الوجوه SCRFD-10G نفسه، فتحقق من شروط InsightFace الخاصة به أيضًا. يذكر الموقع MIT للواجهة وGPLv3 للخلفية، ويعرض GitHub ترخيص GPL-3.0. لم تفحص هذه المراجعة حركة الشبكة.',
         ],
@@ -3007,7 +3007,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'التطبيق': '[LLaVA](/ar/power-local-llm/llava-review)',
             'المنصات': 'Windows وmacOS وLinux',
-            'السعر والترخيص': 'مجاني، Apache 2.0',
+            'السعر والترخيص': 'مجاني؛ الشيفرة Apache 2.0 وتراخيص الأوزان تختلف',
             'الدور': 'نموذج رؤية ولغة',
             'الفرق الأهم': 'مكتبة نماذج للمطورين، وليس تطبيقًا',
           },
@@ -3318,7 +3318,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: '개인정보, 라이선스, 비용',
         content: [
-          '**개인정보 처리방침에 따르면 사용자의 라이브러리는 개발자에게 전달되지 않습니다.** 계정, 클라우드 동기화, 중앙 서버가 없고, 업데이트 확인과 익명 설치 ID는 직접 켜기 전까지 꺼져 있다고 밝힙니다. [사이트 게시본](https://pixlstash.dev/privacy.html)은 2026년 8월 3일자이며, 더 최신인 [저장소 게시본](https://github.com/pikselkroken/pixlstash/blob/main/PRIVACY.md)(2026년 10월 28일자)에는 선택한 모델 파일의 SHA-256 지문을 보내는 선택적 Civitai 조회도 설명되어 있습니다.',
+          '**개인정보 처리방침에 따르면 사용자의 라이브러리는 개발자에게 전달되지 않습니다.** 계정, 클라우드 동기화, 중앙 서버가 없고, 업데이트 확인과 익명 설치 ID는 직접 켜기 전까지 꺼져 있다고 밝힙니다. 켜면 버전·설치 정보 또는 무작위 ID만 전송되며 라이브러리 내용은 전송되지 않습니다. 기본적으로 아무것도 공유되지 않고, 공유는 철회할 수 있습니다. [사이트 게시본](https://pixlstash.dev/privacy.html)은 2026년 8월 3일자이며, 더 최신인 [저장소 게시본](https://github.com/pikselkroken/pixlstash/blob/main/PRIVACY.md)(2026년 10월 28일자)에는 선택한 모델 파일의 SHA-256 지문을 보내는 선택적 Civitai 조회도 설명되어 있습니다.',
           '모델 가중치는 Hugging Face 같은 서비스에서, GPU 추가 구성 요소는 PyPI와 PyTorch 인덱스에서 받아 오므로 첫 실행에는 인터넷 연결이 필요합니다. AI 페이지는 OpenAI 호환 비전 API용 캡션 기능도 언급하며, 사용자가 설정한 원격 엔드포인트는 “로컬 전용”이라는 설명의 범위 밖입니다.',
           '얼굴 묶기 기능은 사진 속 인물의 얼굴 임베딩을 만듭니다. 개발자에 따르면 임베딩은 사용자의 컴퓨터에 남지만, 다른 사람의 사진에 이를 적용해도 되는지는 사용자의 책임입니다. README는 기본 인식 가중치 buffalo_l이 비상업 연구용으로만 허가된다고 밝히며, 상업용으로는 Apache 2.0의 AuraFace 팩을 제공합니다. AuraFace도 같은 SCRFD-10G 얼굴 검출기를 사용하므로, 이에 대한 InsightFace 이용 조건도 확인하십시오. 공식 사이트는 프런트엔드 MIT, 백엔드 GPLv3로 안내하고 GitHub는 GPL-3.0으로 표시합니다. 이 리뷰는 네트워크 트래픽을 조사하지 않았습니다.',
         ],
@@ -3396,7 +3396,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             '앱': '[LLaVA](/ko/power-local-llm/llava-review)',
             '플랫폼': 'Windows, macOS, Linux',
-            '가격과 라이선스': '무료, Apache 2.0',
+            '가격과 라이선스': '무료. 코드는 Apache 2.0, 가중치는 모델별 상이',
             '역할': '비전-언어 모델',
             '핵심 차이': '개발자용 모델 라이브러리이며 앱이 아님',
           },
