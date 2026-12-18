@@ -466,7 +466,7 @@
 - en L92: Risk fix: implied every platform reaches every device; now conditional on platform support.
 - en L93: Wrong fact: not all devices connect over "the same wires"; now same kinds of connection, device support differs.
 - en L115: Mandatory fact update: release 2026.10.4 to 2026.12.2 and 1,500+ to 1,600+; risk fix: the Zendure example now applies only to a model that has a local API.
-- en L116: Outdated fact: stable release 5.2.3 replaced by 5.2.5 (18 Nov 2026).
+- en L116: Outdated fact: stable release 5.2.3 replaced by 5.2.5 (18 Nov 2026). The unsourced remark on how hard openHAB is to learn (R3) was removed from this line too.
 - en L117: Outdated facts: controller, Modbus, MQTT, OpenDTU adapter and device versions; wrong fact: the adapter staleness warning now names Fronius and SMA Energy Meter (OpenDTU adapter was released again) and states the repository activity.
 - en L118: Outdated fact: release 5.0.9 replaced by 5.0.12 (18 Dec 2026).
 - en L119: Wrong fact: documentation is not only German and English (docs.evcc.io lists more languages); outdated release 0.318.2 replaced by 0.321.1.
@@ -484,7 +484,7 @@
 - en L311: Outdated adapter versions; wrong implication: SMA Energy Meter is an energy meter, not an inverter adapter.
 - en L315: Wrong fact by omission: openWB is an open-source EV surplus-charging option; general platforms stay as the second sentence, licence caveat stated.
 - en L319: Risk fix: switching platforms can change which devices are supported; reader is told to check the model first.
-- en L323: Outdated count (1,600+); risk fix: device reach is not identical across platforms, reader is told to check device support.
+- en L323: Outdated count (1,600+); risk fix: device reach is not identical across platforms, reader is told to check device support. The unsourced remark on how hard openHAB is to learn (R3) was removed from this line too.
 - en L330: Sources moved from the "links" field, which this cluster does not render, to visible list items.
 - en L331: Same source kept as a visible markdown item (the old "links" entry was not displayed): www.home-assistant.io/installation/.
 - en L332: Citation replaced: Home Assistant blog post on the Yellow end of life (project primary source) instead of the Nabu Casa support page; now visible.
@@ -521,7 +521,7 @@
 - de L461: Risk fix: implied every platform reaches every device; now conditional on platform support.
 - de L462: Wrong fact: not all devices connect over "the same wires"; now same kinds of connection, device support differs.
 - de L484: Mandatory fact update: release 2026.10.4 to 2026.12.2 and 1,500+ to 1,600+; risk fix: the Zendure example now applies only to a model that has a local API.
-- de L485: Outdated fact: stable release 5.2.3 replaced by 5.2.5 (18 Nov 2026).
+- de L485: Outdated fact: stable release 5.2.3 replaced by 5.2.5 (18 Nov 2026). The unsourced remark on how hard openHAB is to learn (R3) was removed from this line too.
 - de L486: Outdated facts: controller, Modbus, MQTT, OpenDTU adapter and device versions; wrong fact: the adapter staleness warning now names Fronius and SMA Energy Meter (OpenDTU adapter was released again) and states the repository activity.
 - de L487: Outdated fact: release 5.0.9 replaced by 5.0.12 (18 Dec 2026).
 - de L488: Wrong fact: documentation is not only German and English (docs.evcc.io lists more languages); outdated release 0.318.2 replaced by 0.321.1.
@@ -550,7 +550,7 @@
 - de L680: Outdated adapter versions; wrong implication: SMA Energy Meter is an energy meter, not an inverter adapter.
 - de L684: Wrong fact by omission: openWB is an open-source EV surplus-charging option; general platforms stay as the second sentence, licence caveat stated.
 - de L688: Risk fix: switching platforms can change which devices are supported; reader is told to check the model first.
-- de L692: Outdated count (1,600+); risk fix: device reach is not identical across platforms, reader is told to check device support.
+- de L692: Outdated count (1,600+); risk fix: device reach is not identical across platforms, reader is told to check device support. The unsourced remark on how hard openHAB is to learn (R3) was removed from this line too.
 - de L699: Sources moved from the "links" field, which this cluster does not render, to visible list items.
 - de L700: Same source kept as a visible markdown item (the old "links" entry was not displayed): www.home-assistant.io/installation/.
 - de L701: Citation replaced: Home Assistant blog post on the Yellow end of life (project primary source) instead of the Nabu Casa support page; now visible.
@@ -588,7 +588,7 @@
 - ar L829: Risk fix: implied every platform reaches every device; now conditional on platform support.
 - ar L830: Wrong fact: not all devices connect over "the same wires"; now same kinds of connection, device support differs.
 - ar L852: Mandatory fact update: release 2026.10.4 to 2026.12.2 and 1,500+ to 1,600+; risk fix: the Zendure example now applies only to a model that has a local API.
-- ar L853: Outdated fact: stable release 5.2.3 replaced by 5.2.5 (18 Nov 2026).
+- ar L853: Outdated fact: stable release 5.2.3 replaced by 5.2.5 (18 Nov 2026). The unsourced remark on how hard openHAB is to learn (R3) was removed from this line too.
 - ar L854: Outdated facts: controller, Modbus, MQTT, OpenDTU adapter and device versions; wrong fact: the adapter staleness warning now names Fronius and SMA Energy Meter (OpenDTU adapter was released again) and states the repository activity.
 - ar L855: Outdated fact: release 5.0.9 replaced by 5.0.12 (18 Dec 2026).
 - ar L856: Wrong fact: documentation is not only German and English (docs.evcc.io lists more languages); outdated release 0.318.2 replaced by 0.321.1.
@@ -607,7 +607,7 @@
 - ar L1048: Outdated adapter versions; wrong implication: SMA Energy Meter is an energy meter, not an inverter adapter.
 - ar L1052: Wrong fact by omission: openWB is an open-source EV surplus-charging option; general platforms stay as the second sentence, licence caveat stated.
 - ar L1056: Risk fix: switching platforms can change which devices are supported; reader is told to check the model first.
-- ar L1060: Outdated count (1,600+); risk fix: device reach is not identical across platforms, reader is told to check device support.
+- ar L1060: Outdated count (1,600+); risk fix: device reach is not identical across platforms, reader is told to check device support. The unsourced remark on how hard openHAB is to learn (R3) was removed from this line too.
 - ar L1067: Sources moved from the "links" field, which this cluster does not render, to visible list items.
 - ar L1068: Same source kept as a visible markdown item (the old "links" entry was not displayed): www.home-assistant.io/installation/.
 - ar L1069: Citation replaced: Home Assistant blog post on the Yellow end of life (project primary source) instead of the Nabu Casa support page; now visible.
@@ -645,7 +645,7 @@
 - es L1202: Risk fix: implied every platform reaches every device; now conditional on platform support.
 - es L1203: Wrong fact: not all devices connect over "the same wires"; now same kinds of connection, device support differs.
 - es L1225: Mandatory fact update: release 2026.10.4 to 2026.12.2 and 1,500+ to 1,600+; risk fix: the Zendure example now applies only to a model that has a local API.
-- es L1226: Outdated fact: stable release 5.2.3 replaced by 5.2.5 (18 Nov 2026).
+- es L1226: Outdated fact: stable release 5.2.3 replaced by 5.2.5 (18 Nov 2026). The unsourced remark on how hard openHAB is to learn (R3) was removed from this line too.
 - es L1227: Outdated facts: controller, Modbus, MQTT, OpenDTU adapter and device versions; wrong fact: the adapter staleness warning now names Fronius and SMA Energy Meter (OpenDTU adapter was released again) and states the repository activity.
 - es L1228: Outdated fact: release 5.0.9 replaced by 5.0.12 (18 Dec 2026).
 - es L1229: Wrong fact: documentation is not only German and English (docs.evcc.io lists more languages); outdated release 0.318.2 replaced by 0.321.1.
@@ -664,7 +664,7 @@
 - es L1421: Outdated adapter versions; wrong implication: SMA Energy Meter is an energy meter, not an inverter adapter.
 - es L1425: Wrong fact by omission: openWB is an open-source EV surplus-charging option; general platforms stay as the second sentence, licence caveat stated.
 - es L1429: Risk fix: switching platforms can change which devices are supported; reader is told to check the model first.
-- es L1433: Outdated count (1,600+); risk fix: device reach is not identical across platforms, reader is told to check device support.
+- es L1433: Outdated count (1,600+); risk fix: device reach is not identical across platforms, reader is told to check device support. The unsourced remark on how hard openHAB is to learn (R3) was removed from this line too.
 - es L1440: Sources moved from the "links" field, which this cluster does not render, to visible list items.
 - es L1441: Same source kept as a visible markdown item (the old "links" entry was not displayed): www.home-assistant.io/installation/.
 - es L1442: Citation replaced: Home Assistant blog post on the Yellow end of life (project primary source) instead of the Nabu Casa support page; now visible.
@@ -701,7 +701,7 @@
 - fr L1571: Risk fix: implied every platform reaches every device; now conditional on platform support.
 - fr L1572: Wrong fact: not all devices connect over "the same wires"; now same kinds of connection, device support differs.
 - fr L1594: Mandatory fact update: release 2026.10.4 to 2026.12.2 and 1,500+ to 1,600+; risk fix: the Zendure example now applies only to a model that has a local API.
-- fr L1595: Outdated fact: stable release 5.2.3 replaced by 5.2.5 (18 Nov 2026).
+- fr L1595: Outdated fact: stable release 5.2.3 replaced by 5.2.5 (18 Nov 2026). The unsourced remark on how hard openHAB is to learn (R3) was removed from this line too.
 - fr L1596: Outdated facts: controller, Modbus, MQTT, OpenDTU adapter and device versions; wrong fact: the adapter staleness warning now names Fronius and SMA Energy Meter (OpenDTU adapter was released again) and states the repository activity.
 - fr L1597: Outdated fact: release 5.0.9 replaced by 5.0.12 (18 Dec 2026).
 - fr L1598: Wrong fact: documentation is not only German and English (docs.evcc.io lists more languages); outdated release 0.318.2 replaced by 0.321.1.
@@ -720,7 +720,7 @@
 - fr L1790: Outdated adapter versions; wrong implication: SMA Energy Meter is an energy meter, not an inverter adapter.
 - fr L1794: Wrong fact by omission: openWB is an open-source EV surplus-charging option; general platforms stay as the second sentence, licence caveat stated.
 - fr L1798: Risk fix: switching platforms can change which devices are supported; reader is told to check the model first.
-- fr L1802: Outdated count (1,600+); risk fix: device reach is not identical across platforms, reader is told to check device support.
+- fr L1802: Outdated count (1,600+); risk fix: device reach is not identical across platforms, reader is told to check device support. The unsourced remark on how hard openHAB is to learn (R3) was removed from this line too.
 - fr L1809: Sources moved from the "links" field, which this cluster does not render, to visible list items.
 - fr L1810: Same source kept as a visible markdown item (the old "links" entry was not displayed): www.home-assistant.io/installation/.
 - fr L1811: Citation replaced: Home Assistant blog post on the Yellow end of life (project primary source) instead of the Nabu Casa support page; now visible.
@@ -757,7 +757,7 @@
 - ja L1940: Risk fix: implied every platform reaches every device; now conditional on platform support.
 - ja L1941: Wrong fact: not all devices connect over "the same wires"; now same kinds of connection, device support differs.
 - ja L1963: Mandatory fact update: release 2026.10.4 to 2026.12.2 and 1,500+ to 1,600+; risk fix: the Zendure example now applies only to a model that has a local API.
-- ja L1964: Outdated fact: stable release 5.2.3 replaced by 5.2.5 (18 Nov 2026).
+- ja L1964: Outdated fact: stable release 5.2.3 replaced by 5.2.5 (18 Nov 2026). The unsourced remark on how hard openHAB is to learn (R3) was removed from this line too.
 - ja L1965: Outdated facts: controller, Modbus, MQTT, OpenDTU adapter and device versions; wrong fact: the adapter staleness warning now names Fronius and SMA Energy Meter (OpenDTU adapter was released again) and states the repository activity.
 - ja L1966: Outdated fact: release 5.0.9 replaced by 5.0.12 (18 Dec 2026).
 - ja L1967: Wrong fact: documentation is not only German and English (docs.evcc.io lists more languages); outdated release 0.318.2 replaced by 0.321.1.
@@ -776,7 +776,7 @@
 - ja L2159: Outdated adapter versions; wrong implication: SMA Energy Meter is an energy meter, not an inverter adapter.
 - ja L2163: Wrong fact by omission: openWB is an open-source EV surplus-charging option; general platforms stay as the second sentence, licence caveat stated.
 - ja L2167: Risk fix: switching platforms can change which devices are supported; reader is told to check the model first.
-- ja L2171: Outdated count (1,600+); risk fix: device reach is not identical across platforms, reader is told to check device support.
+- ja L2171: Outdated count (1,600+); risk fix: device reach is not identical across platforms, reader is told to check device support. The unsourced remark on how hard openHAB is to learn (R3) was removed from this line too.
 - ja L2178: Sources moved from the "links" field, which this cluster does not render, to visible list items.
 - ja L2179: Same source kept as a visible markdown item (the old "links" entry was not displayed): www.home-assistant.io/installation/.
 - ja L2180: Citation replaced: Home Assistant blog post on the Yellow end of life (project primary source) instead of the Nabu Casa support page; now visible.
@@ -814,7 +814,7 @@
 - ko L2313: Risk fix: implied every platform reaches every device; now conditional on platform support.
 - ko L2314: Wrong fact: not all devices connect over "the same wires"; now same kinds of connection, device support differs.
 - ko L2336: Mandatory fact update: release 2026.10.4 to 2026.12.2 and 1,500+ to 1,600+; risk fix: the Zendure example now applies only to a model that has a local API.
-- ko L2337: Outdated fact: stable release 5.2.3 replaced by 5.2.5 (18 Nov 2026).
+- ko L2337: Outdated fact: stable release 5.2.3 replaced by 5.2.5 (18 Nov 2026). The unsourced remark on how hard openHAB is to learn (R3) was removed from this line too.
 - ko L2338: Outdated facts: controller, Modbus, MQTT, OpenDTU adapter and device versions; wrong fact: the adapter staleness warning now names Fronius and SMA Energy Meter (OpenDTU adapter was released again) and states the repository activity.
 - ko L2339: Outdated fact: release 5.0.9 replaced by 5.0.12 (18 Dec 2026).
 - ko L2340: Wrong fact: documentation is not only German and English (docs.evcc.io lists more languages); outdated release 0.318.2 replaced by 0.321.1.
@@ -833,7 +833,7 @@
 - ko L2532: Outdated adapter versions; wrong implication: SMA Energy Meter is an energy meter, not an inverter adapter.
 - ko L2536: Wrong fact by omission: openWB is an open-source EV surplus-charging option; general platforms stay as the second sentence, licence caveat stated.
 - ko L2540: Risk fix: switching platforms can change which devices are supported; reader is told to check the model first.
-- ko L2544: Outdated count (1,600+); risk fix: device reach is not identical across platforms, reader is told to check device support.
+- ko L2544: Outdated count (1,600+); risk fix: device reach is not identical across platforms, reader is told to check device support. The unsourced remark on how hard openHAB is to learn (R3) was removed from this line too.
 - ko L2551: Sources moved from the "links" field, which this cluster does not render, to visible list items.
 - ko L2552: Same source kept as a visible markdown item (the old "links" entry was not displayed): www.home-assistant.io/installation/.
 - ko L2553: Citation replaced: Home Assistant blog post on the Yellow end of life (project primary source) instead of the Nabu Casa support page; now visible.
@@ -870,7 +870,7 @@
 - pt L2681: Risk fix: implied every platform reaches every device; now conditional on platform support.
 - pt L2682: Wrong fact: not all devices connect over "the same wires"; now same kinds of connection, device support differs.
 - pt L2704: Mandatory fact update: release 2026.10.4 to 2026.12.2 and 1,500+ to 1,600+; risk fix: the Zendure example now applies only to a model that has a local API.
-- pt L2705: Outdated fact: stable release 5.2.3 replaced by 5.2.5 (18 Nov 2026).
+- pt L2705: Outdated fact: stable release 5.2.3 replaced by 5.2.5 (18 Nov 2026). The unsourced remark on how hard openHAB is to learn (R3) was removed from this line too.
 - pt L2706: Outdated facts: controller, Modbus, MQTT, OpenDTU adapter and device versions; wrong fact: the adapter staleness warning now names Fronius and SMA Energy Meter (OpenDTU adapter was released again) and states the repository activity.
 - pt L2707: Outdated fact: release 5.0.9 replaced by 5.0.12 (18 Dec 2026).
 - pt L2708: Wrong fact: documentation is not only German and English (docs.evcc.io lists more languages); outdated release 0.318.2 replaced by 0.321.1.
@@ -889,7 +889,7 @@
 - pt L2900: Outdated adapter versions; wrong implication: SMA Energy Meter is an energy meter, not an inverter adapter.
 - pt L2904: Wrong fact by omission: openWB is an open-source EV surplus-charging option; general platforms stay as the second sentence, licence caveat stated.
 - pt L2908: Risk fix: switching platforms can change which devices are supported; reader is told to check the model first.
-- pt L2912: Outdated count (1,600+); risk fix: device reach is not identical across platforms, reader is told to check device support.
+- pt L2912: Outdated count (1,600+); risk fix: device reach is not identical across platforms, reader is told to check device support. The unsourced remark on how hard openHAB is to learn (R3) was removed from this line too.
 - pt L2919: Sources moved from the "links" field, which this cluster does not render, to visible list items.
 - pt L2920: Same source kept as a visible markdown item (the old "links" entry was not displayed): www.home-assistant.io/installation/.
 - pt L2921: Citation replaced: Home Assistant blog post on the Yellow end of life (project primary source) instead of the Nabu Casa support page; now visible.
@@ -927,7 +927,7 @@
 - zh L3055: Risk fix: implied every platform reaches every device; now conditional on platform support.
 - zh L3056: Wrong fact: not all devices connect over "the same wires"; now same kinds of connection, device support differs.
 - zh L3078: Mandatory fact update: release 2026.10.4 to 2026.12.2 and 1,500+ to 1,600+; risk fix: the Zendure example now applies only to a model that has a local API.
-- zh L3079: Outdated fact: stable release 5.2.3 replaced by 5.2.5 (18 Nov 2026).
+- zh L3079: Outdated fact: stable release 5.2.3 replaced by 5.2.5 (18 Nov 2026). The unsourced remark on how hard openHAB is to learn (R3) was removed from this line too.
 - zh L3080: Outdated facts: controller, Modbus, MQTT, OpenDTU adapter and device versions; wrong fact: the adapter staleness warning now names Fronius and SMA Energy Meter (OpenDTU adapter was released again) and states the repository activity.
 - zh L3081: Outdated fact: release 5.0.9 replaced by 5.0.12 (18 Dec 2026).
 - zh L3082: Wrong fact: documentation is not only German and English (docs.evcc.io lists more languages); outdated release 0.318.2 replaced by 0.321.1.
@@ -947,7 +947,7 @@
 - zh L3274: Outdated adapter versions; wrong implication: SMA Energy Meter is an energy meter, not an inverter adapter.
 - zh L3278: Wrong fact by omission: openWB is an open-source EV surplus-charging option; general platforms stay as the second sentence, licence caveat stated.
 - zh L3282: Risk fix: switching platforms can change which devices are supported; reader is told to check the model first.
-- zh L3286: Outdated count (1,600+); risk fix: device reach is not identical across platforms, reader is told to check device support.
+- zh L3286: Outdated count (1,600+); risk fix: device reach is not identical across platforms, reader is told to check device support. The unsourced remark on how hard openHAB is to learn (R3) was removed from this line too.
 - zh L3293: Sources moved from the "links" field, which this cluster does not render, to visible list items.
 - zh L3294: Same source kept as a visible markdown item (the old "links" entry was not displayed): www.home-assistant.io/installation/.
 - zh L3295: Citation replaced: Home Assistant blog post on the Yellow end of life (project primary source) instead of the Nabu Casa support page; now visible.
@@ -994,12 +994,57 @@
 - ZH scenario intro: removed "official", which EN does not say.
 - DE ESPHome scenario: added the missing companion-guide sentence (parity). FR: typo (space before full stop).
 
-## Risk gate after the independent review (2026-12-18, final file)
+## Risk gate, final file (2026-12-18)
 
-Risk gate: PASS, 10/10 (own run; CRITICAL 0, HIGH 0). Refresh integrity: script FAIL on removed lines (375), accepted because each is justified above; copy overlap 0.
+Risk gate: PASS, 10/10 (own run; CRITICAL 0, HIGH 0, 1 MEDIUM, some LOW). Refresh integrity: the script reports FAIL on 412 removed or replaced lines, accepted because each is justified in this file; 572 new text lines; copy overlap 0 against 11 saved competitor pages.
 
-All 9 locales read in full. That read found two more wrong statements (simultaneous Modbus polling; EVCC reading Victron over MQTT), fixed in all 9 locales after checking docs.evcc.io (modbusproxy) and the EVCC victron-energy meter template. After the edit the text dumps were diffed against the text just read; only those sentences and one German word changed, and each changed sentence was read.
+All 9 final-file dumps were read in full after the last article edit.
 
-Remaining LOW notes, not changed: "only commercial option" (Victron also sells hardware; the page says partly open source / vendor hardware); unsourced but hedged remark on the openHAB learning curve; no explicit "not legal advice" line next to the EU funding note; ar and ko readers get the English FactsDisclaimer (site-level).
+Remaining MEDIUM, not changed: the page rates setup effort (matrix column; "Home Assistant and openHAB ... require more configuration work" than the two purpose-specific tools). These are editorial trade-off ratings without a source.
+
+Remaining LOW, not changed: "all platforms handle Modbus and MQTT" / "all major platforms connect over the same protocols" are slightly broad; no explicit "not legal advice" line next to the EU funding note; ar/ko get the English FactsDisclaimer; the ja ioBroker takeaway says "German-language" where EN says "German"; the zh ioBroker takeaway does not repeat the name Home Assistant.
 
 DE query coverage: 5 queries, 4 grade A, 1 grade B ("evcc alternative kostenlos"), 0 gaps.
+
+## Addendum: full 9-locale read (2026-12-18), base lines newly replaced
+
+- en L77: Risk fix (superlative): "only commercial option" was disputable because vendors such as Victron also sell commercially; now "only paid-licence software".
+- en L295: Wrong fact: the FAQ said load automation needs Home Assistant, ioBroker or EVCC; openHAB does it too, as the page itself describes. openHAB added.
+- de L446: Risk fix (superlative): "only commercial option" was disputable because vendors such as Victron also sell commercially; now "only paid-licence software".
+- de L664: Wrong fact: the FAQ said load automation needs Home Assistant, ioBroker or EVCC; openHAB does it too, as the page itself describes. openHAB added.
+- ar L814: Risk fix (superlative): "only commercial option" was disputable because vendors such as Victron also sell commercially; now "only paid-licence software".
+- ar L1032: Wrong fact: the FAQ said load automation needs Home Assistant, ioBroker or EVCC; openHAB does it too, as the page itself describes. openHAB added.
+- es L1187: Risk fix (superlative): "only commercial option" was disputable because vendors such as Victron also sell commercially; now "only paid-licence software".
+- es L1405: Wrong fact: the FAQ said load automation needs Home Assistant, ioBroker or EVCC; openHAB does it too, as the page itself describes. openHAB added.
+- fr L1556: Risk fix (superlative): "only commercial option" was disputable because vendors such as Victron also sell commercially; now "only paid-licence software".
+- fr L1774: Wrong fact: the FAQ said load automation needs Home Assistant, ioBroker or EVCC; openHAB does it too, as the page itself describes. openHAB added.
+- ja L1925: Risk fix (superlative): "only commercial option" was disputable because vendors such as Victron also sell commercially; now "only paid-licence software".
+- ja L2143: Wrong fact: the FAQ said load automation needs Home Assistant, ioBroker or EVCC; openHAB does it too, as the page itself describes. openHAB added.
+- ko L2298: Risk fix (superlative): "only commercial option" was disputable because vendors such as Victron also sell commercially; now "only paid-licence software".
+- ko L2478: Translation parity: the Korean one-sentence summary dropped "write" and so claimed that any simultaneous Modbus command conflicts.
+- ko L2516: Wrong fact: the FAQ said load automation needs Home Assistant, ioBroker or EVCC; openHAB does it too, as the page itself describes. openHAB added.
+- pt L2666: Risk fix (superlative): "only commercial option" was disputable because vendors such as Victron also sell commercially; now "only paid-licence software".
+- pt L2884: Wrong fact: the FAQ said load automation needs Home Assistant, ioBroker or EVCC; openHAB does it too, as the page itself describes. openHAB added.
+- zh L3040: Risk fix (superlative): "only commercial option" was disputable because vendors such as Victron also sell commercially; now "only paid-licence software".
+- zh L3258: Wrong fact: the FAQ said load automation needs Home Assistant, ioBroker or EVCC; openHAB does it too, as the page itself describes. openHAB added.
+
+## Addendum: unsourced learning-difficulty comparisons removed (2026-12-18)
+
+- en L50: Risk fix (R3): the takeaway claimed many users find openHAB harder to learn than two named tools, with no source; now it states how openHAB is configured.
+- en L287: Risk fix (R3): the FAQ answer ranked how hard named tools are to learn without a source; now it only states that openHAB can be set up in its web UI or in text files.
+- de L419: Risk fix (R3): the takeaway claimed many users find openHAB harder to learn than two named tools, with no source; now it states how openHAB is configured.
+- de L656: Risk fix (R3): the FAQ answer ranked how hard named tools are to learn without a source; now it only states that openHAB can be set up in its web UI or in text files.
+- ar L787: Risk fix (R3): the takeaway claimed many users find openHAB harder to learn than two named tools, with no source; now it states how openHAB is configured.
+- ar L1024: Risk fix (R3): the FAQ answer ranked how hard named tools are to learn without a source; now it only states that openHAB can be set up in its web UI or in text files.
+- es L1160: Risk fix (R3): the takeaway claimed many users find openHAB harder to learn than two named tools, with no source; now it states how openHAB is configured.
+- es L1397: Risk fix (R3): the FAQ answer ranked how hard named tools are to learn without a source; now it only states that openHAB can be set up in its web UI or in text files.
+- fr L1529: Risk fix (R3): the takeaway claimed many users find openHAB harder to learn than two named tools, with no source; now it states how openHAB is configured.
+- fr L1766: Risk fix (R3): the FAQ answer ranked how hard named tools are to learn without a source; now it only states that openHAB can be set up in its web UI or in text files.
+- ja L1898: Risk fix (R3): the takeaway claimed many users find openHAB harder to learn than two named tools, with no source; now it states how openHAB is configured.
+- ja L2135: Risk fix (R3): the FAQ answer ranked how hard named tools are to learn without a source; now it only states that openHAB can be set up in its web UI or in text files.
+- ko L2271: Risk fix (R3): the takeaway claimed many users find openHAB harder to learn than two named tools, with no source; now it states how openHAB is configured.
+- ko L2508: Risk fix (R3): the FAQ answer ranked how hard named tools are to learn without a source; now it only states that openHAB can be set up in its web UI or in text files.
+- pt L2639: Risk fix (R3): the takeaway claimed many users find openHAB harder to learn than two named tools, with no source; now it states how openHAB is configured.
+- pt L2876: Risk fix (R3): the FAQ answer ranked how hard named tools are to learn without a source; now it only states that openHAB can be set up in its web UI or in text files.
+- zh L3013: Risk fix (R3): the takeaway claimed many users find openHAB harder to learn than two named tools, with no source; now it states how openHAB is configured.
+- zh L3250: Risk fix (R3): the FAQ answer ranked how hard named tools are to learn without a source; now it only states that openHAB can be set up in its web UI or in text files.
