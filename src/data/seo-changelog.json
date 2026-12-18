@@ -107196,5 +107196,41 @@
       "t14": "2026-12-30",
       "t28": "2027-01-13"
     }
+  },
+  {
+    "id": "1533ad60-3023-4ebc-8b00-de03e79f2ed7",
+    "slug": "/power-local-llm/best-laptop-for-local-llm",
+    "date": "2026-12-18T07:09:42.250Z",
+    "fields": [
+      {
+        "field": "ja seoTitle",
+        "old": "ローカルLLM向けノートPCおすすめ2026：MacとThinkPad",
+        "new": "ローカルLLMノートPCおすすめ：Mac・ThinkPad"
+      },
+      {
+        "field": "ja metaDescription",
+        "old": "…必要なRAM・VRAM・unified memoryを購入スタイル別に比較します。",
+        "new": "…RAM・VRAM・unified memoryを購入スタイル別に比較。"
+      },
+      {
+        "field": "ko seoTitle",
+        "old": "로컬 LLM 노트북 추천 2026: MacBook부터 ThinkPad까지",
+        "new": "로컬 LLM 노트북 추천 2026: MacBook·ThinkPad"
+      }
+    ],
+    "reason": "Full refresh 2026-12-18: RTX Spark family, M6 MacBook Pro, FAQs (bandwidth ceiling, KV cache, MacBook Neo), lead + first bullet shortened for above-the-fold; ja/ko titles and ja description shortened to meet locale length budgets (not a ranking-driven rewrite). EN title/meta unchanged.",
+    "queries": [
+      "best laptop to run llm locally",
+      "local llm laptop",
+      "best computer to run local llm"
+    ],
+    "baseline": {
+      "position": 5.99,
+      "impressions": 9550,
+      "clicks": 131,
+      "ctr": 0.013717277486910994,
+      "period": "28d 2026-11-21 to 2026-12-18"
+    },
+    "deployedAt": null
   }
 ]
