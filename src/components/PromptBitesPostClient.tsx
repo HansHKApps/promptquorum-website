@@ -485,8 +485,8 @@ function BodySection({ section, lang }: { section: LLMSection; lang: Language })
 function TldrSection({ items, lang, skin }: { items: string[]; lang: Language; skin: ArticleSkin }) {
   const hub = skin === 'hub'
   return (
-    <div className={hub ? 'rounded-xl bg-hub-violet-tint border border-hub-violet-edge p-5 mb-8' : 'rounded-xl bg-primary/5 border border-primary/20 p-5 mb-8'}>
-      <p className={hub ? 'text-xs font-bold uppercase tracking-widest text-hub-violet-ink mb-3' : 'text-xs font-bold uppercase tracking-widest text-primary mb-3'}>{KEY_TAKEAWAYS_LABEL[lang]}</p>
+    <div className={hub ? 'rounded-xl bg-hub-violet-tint border border-hub-violet-edge p-3 sm:p-5 mb-8' : 'rounded-xl bg-primary/5 border border-primary/20 p-3 sm:p-5 mb-8'}>
+      <p className={hub ? 'text-xs font-bold uppercase tracking-widest text-hub-violet-ink mb-2 sm:mb-3' : 'text-xs font-bold uppercase tracking-widest text-primary mb-2 sm:mb-3'}>{KEY_TAKEAWAYS_LABEL[lang]}</p>
       <ul className="space-y-2">
         {items.map((item, i) => (
           <li key={i} className="flex gap-2 text-sm text-text-secondary">
@@ -576,7 +576,7 @@ function PromptBitesPostClientInner({ slug, lang, articleData, availableLangs, s
         <AskHansBannerPanels />
 
         {/* Breadcrumb + language switcher */}
-        <div className="flex items-start justify-between gap-4 mb-6">
+        <div className="flex items-start justify-between gap-4 mb-3 sm:mb-6">
           <nav className="text-sm text-text-secondary min-w-0">
             <Link href={lang === 'en' ? '/' : `/${lang}`} className="hover:text-primary transition-colors shrink-0">
               {(BREADCRUMB_LABELS[lang] ?? BREADCRUMB_LABELS["en"]!).home}
@@ -585,31 +585,27 @@ function PromptBitesPostClientInner({ slug, lang, articleData, availableLangs, s
             <Link href={promptBitesHubHref(lang)} className="hover:text-primary transition-colors shrink-0">
               {(BREADCRUMB_LABELS[lang] ?? BREADCRUMB_LABELS["en"]!).hub}
             </Link>
-            <span className="mx-2">›</span>
-            <span className="text-text-primary break-words">{article.title}</span>
+            <span className="hidden sm:inline">
+              <span className="mx-2">›</span>
+              <span className="text-text-primary break-words">{article.title}</span>
+            </span>
           </nav>
           <div className="shrink-0">
             <LanguageSwitcher initialLang={lang} />
           </div>
         </div>
 
-        <ClusterBanner cluster="prompt-bites" />
-
         {/* Title */}
-        <h1 className="prompt-bite-h1 text-3xl sm:text-4xl font-bold text-text-primary mb-3 leading-tight">
+        <h1 className="prompt-bite-h1 text-xl sm:text-4xl font-bold text-text-primary mb-2 sm:mb-3 leading-tight">
           {renderHubTitle(article.title ?? '', skin, lang)}
         </h1>
-        <AuthorByline lang={lang} className="mb-6 text-sm text-text-muted" />
-
-        <AffiliateBannerSlot at="AP1" />
-        <AcademyBannerSlot placement="top" />
-        <AskHansBannerSlot placement="top" />
+        <AuthorByline lang={lang} className="mb-3 sm:mb-6 text-sm text-text-muted" />
 
         {/* Lead Answer Block — canonical definition for AI crawlers */}
         {article.leadAnswerBlock && (
-          <div className={skinCls.leadBlock}>
+          <div className={skinCls.leadBlockCompact}>
             <p
-              className="text-text-primary font-semibold leading-relaxed"
+              className="text-text-primary font-semibold text-sm sm:text-base leading-normal sm:leading-relaxed"
               dangerouslySetInnerHTML={{ __html: mdLinksToHtml(article.leadAnswerBlock, lang) }}
             />
           </div>
@@ -617,7 +613,7 @@ function PromptBitesPostClientInner({ slug, lang, articleData, availableLangs, s
 
         {/* Last updated date */}
         {((article as any).dateModified ?? (article as any).publishDate) && (
-          <div className="mb-8">
+          <div className="mb-3 sm:mb-8">
             <time
               dateTime={(article as any).dateModified ?? (article as any).publishDate}
               className={hub ? skinCls.updatedBadge : 'inline-flex items-center gap-1.5 bg-emerald-50 border border-emerald-300 text-emerald-700 px-2.5 py-0.5 rounded-full text-xs font-semibold'}
@@ -635,6 +631,12 @@ function PromptBitesPostClientInner({ slug, lang, articleData, availableLangs, s
         {tldrSection?.isTldr && tldrSection.items && tldrSection.items.length > 0 && tldrSection.items[0] !== 'TBD' && (
           <TldrSection items={tldrSection.items} lang={lang} skin={skin} />
         )}
+
+        {/* Banners come after the lead and Key Takeaways so the opening text is on the first screen (GEO Rule 36) */}
+        <ClusterBanner cluster="prompt-bites" />
+        <AffiliateBannerSlot at="AP1" />
+        <AcademyBannerSlot placement="top" />
+        <AskHansBannerSlot placement="top" />
 
         {/* Static Hero Image for Discover */}
         {(article as any).heroImage && (
@@ -688,6 +690,9 @@ function PromptBitesPostClientInner({ slug, lang, articleData, availableLangs, s
             <p className={hub ? 'text-xs font-bold uppercase tracking-widest text-hub-violet-ink mb-3' : 'text-xs font-bold uppercase tracking-widest text-primary mb-3'}>
               {QUICK_ANSWER_LABEL[lang]}
             </p>
+            {quickAnswer.question && (
+              <p className="font-semibold text-text-primary mb-2">{quickAnswer.question}</p>
+            )}
             <p className="prompt-bite-answer text-text-primary leading-relaxed mb-4">
               {quickAnswer.answer}
             </p>
