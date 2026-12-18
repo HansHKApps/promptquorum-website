@@ -14,8 +14,9 @@ const SPECS = {
   ko: ['Xperia 스마트폰에서 로컬 LLM을 실행할 수 있습니까?', ['RAM 6 GB: 1–2B부터', 'RAM 8 GB: 4B 모델', 'RAM 12–16 GB: 8–9B'], 'PromptQuorum 추정'],
   ar: ['هل يستطيع هاتف Xperia تشغيل نموذج لغة محلي\u200A؟', ['ذاكرة 6 GB: ابدأ بنموذج 1–2B', 'ذاكرة 8 GB: نماذج 4B', 'ذاكرة 12–16 GB: نماذج 8–9B'], 'تقدير PromptQuorum'],
 };
+const TITLE_LINES = { ja: ['XperiaでローカルLLMを', '動かせる？'], zh: ['Xperia手机能运行', '本地LLM吗？'] };
 for (const [lang, [title, highlights, footer]] of Object.entries(SPECS)) {
-  const res = await fetch(`${BASE}/api/hero-image`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ lang, title, highlights, footer }) });
+  const res = await fetch(`${BASE}/api/hero-image`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ lang, title, titleLines: TITLE_LINES[lang], highlights, footer }) });
   if (!res.ok) throw new Error(`${lang}: HTTP ${res.status} ${await res.text()}`);
   const out = `public/images/run-local-llm-on-xperia-japan-overview-hero-${lang}.webp`;
   await fs.writeFile(out, await sharp(Buffer.from(await res.arrayBuffer())).webp({ lossless: true }).toBuffer());

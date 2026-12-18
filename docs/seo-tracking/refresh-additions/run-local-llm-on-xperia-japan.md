@@ -410,7 +410,7 @@
 - [code] Unused de/fr/ja/zh sub-keys inside the EN quickAnswerTop: never rendered for those locales; removed.
 - [code] Section body2 old prose (setup): rebuilt as numbered steps; MLC Chat, battery and privacy points moved to the alternatives and safety sections.
 
-## 2026-12-18 (vs HEAD)
+## 2026-12-18 (vs 95b2d8afa~1)
 - Local LLM on Xperia (2026): Which Models Fit Your RAM
 - Run a local LLM on Xperia: RAM by 1, 5 and 10 series phone, which model files suit 6 to 16 GB, and how to set up PocketPal AI from Google Play.
 - Yes. RAM decides the model size: about 1–2B on 6 GB, 4B on 8 GB, and 8–9B on 12–16 GB. PocketPal AI from Google Play is a simple start.
@@ -438,12 +438,12 @@
 - 8 GB / Snapdragon 6 Gen 3
 - Which Model File to Download
 - <strong>Pick the file size first: a model has to fit in free RAM, not only in storage.</strong> Sizes are for 4-bit (Q4) GGUF files on Hugging Face; the RAM column is a PromptQuorum estimate, not a measurement.
-- LFM2.5-1.2B-JP and Llama-3-ELYZA-JP-8B come from their developers ([Liquid AI](https://huggingface.co/LiquidAI/LFM2.5-1.2B-JP-GGUF), [ELYZA](https://huggingface.co/elyza/Llama-3-ELYZA-JP-8B-GGUF)). The Qwen3.5 and Rinna files are community conversions, so check the model card and licence before use.
-- Phi-4 is a 14B model with a 9.05 GB Q4 file, so it is a poor fit for a phone; Phi-4-mini (2.49 GB) is the smaller sibling. TinyLlama 1.1B (0.67 GB) is an English model and not a good choice for Japanese.
+- LFM2.5-1.2B-JP and Llama-3-ELYZA-JP-8B come from their developers ([Liquid AI](https://huggingface.co/LiquidAI/LFM2.5-1.2B-JP-GGUF), [ELYZA](https://huggingface.co/elyza/Llama-3-ELYZA-JP-8B-GGUF)). The Qwen3.5 ([4B](https://huggingface.co/bartowski/Qwen_Qwen3.5-4B-GGUF), [9B](https://huggingface.co/
+- Phi-4 is a 14B model with a 9.05 GB Q4 file, so it is a poor fit for a phone; [Phi-4-mini](https://huggingface.co/bartowski/microsoft_Phi-4-mini-instruct-GGUF) (2.49 GB) is the smaller sibling. [TinyLlama 1.1B](https://huggingface.co/TheBloke/TinyLlama-1.1B-Chat-v1.0-GGUF) (0.67 GB) is an English mo
 - Japanese; Llama 3 licence
 - Set Up PocketPal AI in Four Steps
 - <strong>PocketPal AI is an open-source (MIT) app that runs GGUF models on the phone and needs no root access.</strong> The latest release is 1.25.1 from December 2, 2026 ([GitHub releases](https://github.com/a-ghorbani/pocketpal-ai/releases)). Its store listing says to expect 6 GB of RAM or more for
-- 1. Install [PocketPal AI from Google Play](https://play.google.com/store/apps/details?id=com.pocketpalai&hl=en). Chat is free; an optional one-time purchase adds extra features.
+- 1. Install [PocketPal AI from Google Play](https://play.google.com/store/apps/details?id=com.pocketpalai&hl=en). Chat is free; optional in-app purchases add extra features.
 - 2. On Wi-Fi, open the model list and download a model, or add a GGUF file from Hugging Face. Keep several GB of storage free beyond the file size.
 - 3. Load the model and start chatting. If it fails to load or the app closes, close other apps or pick a smaller file.
 - 4. Type with your usual Japanese keyboard, such as Gboard or ATOK. Whether the answer is good Japanese depends on the model, not the keyboard.
@@ -451,7 +451,7 @@
 - <strong>MLC Chat warning:</strong> the Android demo APK has had no new release since September 26, 2024, so it may be outdated. Check before relying on it. MLC describes it as built for the Samsung S23.
 - Battery, Heat, Privacy and Limits
 - <strong>Running a model on the phone works the chip hard, so expect faster battery drain and a warmer phone.</strong> Stop if Android shows a temperature warning, and do not run long sessions under bedding, in direct sun or while the phone is already hot from charging.
-- PocketPal\'s developer states that chats stay on the phone unless you turn on an online feature such as web search, a remote server or an online system voice. The app still uses the network for things like model downloads ([privacy note](https://github.com/a-ghorbani/pocketpal-ai#readme)). Read each
+- PocketPal\'s developer states that chats stay on the phone unless you turn on an online feature such as web search, a remote server or an online system voice. The app still uses the network for things like model downloads, purchases and a compatibility check at launch ([privacy note](https://github.
 - Processing on the phone avoids sending your prompt text to a cloud AI provider. Whether your use meets Japan\'s Act on the Protection of Personal Information (APPI) depends on your case; this is not legal advice.
 - Sony\'s [Xperia AI page](https://www.sony.jp/xperia/special/ai/) lists Xperia Intelligence (camera, display and audio) and Google AI such as Gemini, for which it says an internet connection is required. The page does not describe loading a model of your own.
 - Small models make mistakes and do not know current events unless an online search is turned on. Check important answers.
@@ -505,12 +505,12 @@
 - 8 GB / Snapdragon 6 Gen 3
 - Welche Modelldatei Sie laden sollten
 - <strong>Wählen Sie zuerst die Dateigröße: Ein Modell muss in den freien RAM passen, nicht nur in den Speicher.</strong> Die Größen gelten für 4-Bit-GGUF-Dateien (Q4) auf Hugging Face; die RAM-Spalte ist eine Schätzung von PromptQuorum, keine Messung.
-- LFM2.5-1.2B-JP und Llama-3-ELYZA-JP-8B stammen von den Entwicklern ([Liquid AI](https://huggingface.co/LiquidAI/LFM2.5-1.2B-JP-GGUF), [ELYZA](https://huggingface.co/elyza/Llama-3-ELYZA-JP-8B-GGUF)). Die Dateien für Qwen3.5 und Rinna sind Community-Konvertierungen; prüfen Sie vorher Modellkarte und L
-- Phi-4 ist ein 14B-Modell mit einer 9,05 GB großen Q4-Datei und passt schlecht auf ein Smartphone; Phi-4-mini (2,49 GB) ist die kleinere Variante. TinyLlama 1.1B (0,67 GB) ist ein englisches Modell und für Japanisch keine gute Wahl.
+- LFM2.5-1.2B-JP und Llama-3-ELYZA-JP-8B stammen von den Entwicklern ([Liquid AI](https://huggingface.co/LiquidAI/LFM2.5-1.2B-JP-GGUF), [ELYZA](https://huggingface.co/elyza/Llama-3-ELYZA-JP-8B-GGUF)). Die Dateien für Qwen3.5 ([4B](https://huggingface.co/bartowski/Qwen_Qwen3.5-4B-GGUF), [9B](https://hu
+- Phi-4 ist ein 14B-Modell mit einer 9,05 GB großen Q4-Datei und passt schlecht auf ein Smartphone; [Phi-4-mini](https://huggingface.co/bartowski/microsoft_Phi-4-mini-instruct-GGUF) (2,49 GB) ist die kleinere Variante. [TinyLlama 1.1B](https://huggingface.co/TheBloke/TinyLlama-1.1B-Chat-v1.0-GGUF) (0,
 - Japanisch; Llama-3-Lizenz
 - PocketPal AI in vier Schritten einrichten
 - <strong>PocketPal AI ist eine Open-Source-App (MIT), die GGUF-Modelle auf dem Smartphone ausführt und keinen Root-Zugriff braucht.</strong> Die neueste Version ist 1.25.1 vom 2. Dezember 2026 ([GitHub-Releases](https://github.com/a-ghorbani/pocketpal-ai/releases)). Laut Store-Eintrag sollte man für 
-- 1. [PocketPal AI aus Google Play](https://play.google.com/store/apps/details?id=com.pocketpalai&hl=de) installieren. Der Chat ist kostenlos; ein optionaler Einmalkauf bringt Zusatzfunktionen.
+- 1. [PocketPal AI aus Google Play](https://play.google.com/store/apps/details?id=com.pocketpalai&hl=de) installieren. Der Chat ist kostenlos; optionale In-App-Käufe bringen Zusatzfunktionen.
 - 2. Im WLAN die Modellliste öffnen und ein Modell herunterladen oder eine GGUF-Datei von Hugging Face hinzufügen. Neben der Dateigröße mehrere GB Speicher frei halten.
 - 3. Modell laden und losschreiben. Lädt es nicht oder schließt sich die App, andere Apps beenden oder eine kleinere Datei wählen.
 - 4. Mit Ihrer gewohnten japanischen Tastatur tippen, etwa Gboard oder ATOK. Wie gut das Japanisch der Antwort ist, hängt vom Modell ab, nicht von der Tastatur.
@@ -518,7 +518,7 @@
 - <strong>Warnung zu MLC Chat:</strong> Für die Android-Demo-APK gab es seit dem 26. September 2024 kein neues Release, sie ist also möglicherweise veraltet. Prüfen Sie das, bevor Sie sich darauf verlassen. MLC beschreibt sie als für das Samsung S23 gebaut.
 - Akku, Wärme, Datenschutz und Grenzen
 - <strong>Ein Modell auf dem Smartphone fordert den Chip stark, daher entlädt sich der Akku schneller und das Gerät wird wärmer.</strong> Hören Sie auf, wenn Android eine Temperaturwarnung zeigt, und führen Sie keine langen Sitzungen unter Bettzeug, in praller Sonne oder bei vom Laden bereits heißem G
-- Laut dem Entwickler von PocketPal bleiben Chats auf dem Gerät, solange Sie keine Online-Funktion wie Websuche, einen Remote-Server oder eine Online-Systemstimme einschalten. Die App nutzt trotzdem das Netz, etwa für Modell-Downloads ([Datenschutzhinweis](https://github.com/a-ghorbani/pocketpal-ai#re
+- Laut dem Entwickler von PocketPal bleiben Chats auf dem Gerät, solange Sie keine Online-Funktion wie Websuche, einen Remote-Server oder eine Online-Systemstimme einschalten. Die App nutzt trotzdem das Netz, etwa für Modell-Downloads, Käufe und eine Kompatibilitätsabfrage beim Start ([Datenschutzhinw
 - Die Verarbeitung auf dem Gerät vermeidet, dass Ihr Prompt-Text an einen Cloud-KI-Anbieter geschickt wird. Ob Ihre Nutzung dem japanischen Datenschutzgesetz APPI entspricht, hängt vom Einzelfall ab; dies ist keine Rechtsberatung.
 - Sonys [Xperia-KI-Seite](https://www.sony.jp/xperia/special/ai/) nennt Xperia Intelligence (Kamera, Display und Audio) sowie Google-KI wie Gemini, für die laut Sony eine Internetverbindung nötig ist. Das Laden eines eigenen Modells beschreibt die Seite nicht.
 - Kleine Modelle machen Fehler und kennen keine aktuellen Ereignisse, solange keine Online-Suche eingeschaltet ist. Prüfen Sie wichtige Antworten.
@@ -553,8 +553,8 @@
 - 8 Go (10 VIII, 10 VII, 5 V) : un modèle 4B
 - 12 ou 16 Go (1 VIII, 1 VII, 1 VI, 1 V) : modèles 8–9B
 - Ces repères de RAM sont une estimation de PromptQuorum, pas une mesure
-- 6 Go (10 VI, 10 V) : LFM2.5-1.2B-JP (0.73 Go)
-- 8 Go (10 VIII, 10 VII, 5 V) : Qwen3.5 4B, environ 3.0 Go
+- 6 Go (10 VI, 10 V) : LFM2.5-1.2B-JP (0,73 Go)
+- 8 Go (10 VIII, 10 VII, 5 V) : Qwen3.5 4B, environ 3,0 Go
 - 12–16 Go (série 1) : Llama-3-ELYZA-JP-8B ou Qwen3.5 9B
 - PocketPal AI s\'installe depuis Google Play, sans root
 - RAM et puce selon le modèle Xperia
@@ -572,13 +572,13 @@
 - 8 Go / Snapdragon 6 Gen 3
 - Quel fichier de modèle télécharger
 - <strong>Choisissez d\'abord la taille du fichier : un modèle doit tenir dans la RAM libre, pas seulement dans le stockage.</strong> Les tailles concernent des fichiers GGUF 4 bits (Q4) sur Hugging Face ; la colonne RAM est une estimation de PromptQuorum, pas une mesure.
-- LFM2.5-1.2B-JP et Llama-3-ELYZA-JP-8B sont publiés par leurs développeurs ([Liquid AI](https://huggingface.co/LiquidAI/LFM2.5-1.2B-JP-GGUF), [ELYZA](https://huggingface.co/elyza/Llama-3-ELYZA-JP-8B-GGUF)). Les fichiers Qwen3.5 et Rinna sont des conversions communautaires : vérifiez la fiche du modèl
-- Phi-4 est un modèle 14B dont le fichier Q4 pèse 9.05 Go : il convient mal à un téléphone ; Phi-4-mini (2.49 Go) en est la version réduite. TinyLlama 1.1B (0.67 Go) est un modèle anglais, peu adapté au japonais.
+- LFM2.5-1.2B-JP et Llama-3-ELYZA-JP-8B sont publiés par leurs développeurs ([Liquid AI](https://huggingface.co/LiquidAI/LFM2.5-1.2B-JP-GGUF), [ELYZA](https://huggingface.co/elyza/Llama-3-ELYZA-JP-8B-GGUF)). Les fichiers Qwen3.5 ([4B](https://huggingface.co/bartowski/Qwen_Qwen3.5-4B-GGUF), [9B](https:
+- Phi-4 est un modèle 14B dont le fichier Q4 pèse 9,05 Go : il convient mal à un téléphone ; [Phi-4-mini](https://huggingface.co/bartowski/microsoft_Phi-4-mini-instruct-GGUF) (2,49 Go) en est la version réduite. [TinyLlama 1.1B](https://huggingface.co/TheBloke/TinyLlama-1.1B-Chat-v1.0-GGUF) (0,67 Go) 
 - Japonais ; licence LFM1.0
 - Japonais ; licence Llama 3
 - Installer PocketPal AI en quatre étapes
 - <strong>PocketPal AI est une application open source (MIT) qui exécute des modèles GGUF sur le téléphone, sans accès root.</strong> La dernière version est la 1.25.1 du 2 décembre 2026 ([versions sur GitHub](https://github.com/a-ghorbani/pocketpal-ai/releases)). Sa fiche sur le store indique de prév
-- 1. Installez [PocketPal AI depuis Google Play](https://play.google.com/store/apps/details?id=com.pocketpalai&hl=fr). La discussion est gratuite ; un achat unique facultatif ajoute des fonctions.
+- 1. Installez [PocketPal AI depuis Google Play](https://play.google.com/store/apps/details?id=com.pocketpalai&hl=fr). La discussion est gratuite ; des achats intégrés facultatifs ajoutent des fonctions.
 - 2. En Wi-Fi, ouvrez la liste des modèles et téléchargez-en un, ou ajoutez un fichier GGUF depuis Hugging Face. Gardez plusieurs Go libres en plus de la taille du fichier.
 - 3. Chargez le modèle et commencez à discuter. S\'il ne se charge pas ou si l\'application se ferme, fermez les autres applications ou prenez un fichier plus petit.
 - 4. Saisissez avec votre clavier japonais habituel, par exemple Gboard ou ATOK. La qualité du japonais de la réponse dépend du modèle, pas du clavier.
@@ -586,7 +586,7 @@
 - <strong>Avertissement sur MLC Chat :</strong> l\'APK de démonstration Android n\'a pas eu de nouvelle version depuis le 26 septembre 2024 et peut être dépassé. Vérifiez avant de vous y fier. MLC le décrit comme conçu pour le Samsung S23.
 - Batterie, chaleur, vie privée et limites
 - <strong>Exécuter un modèle sur le téléphone sollicite fortement la puce : la batterie se vide plus vite et l\'appareil chauffe.</strong> Arrêtez si Android affiche une alerte de température, et évitez les longues sessions sous une couette, en plein soleil ou quand le téléphone est déjà chaud à cause
-- Le développeur de PocketPal indique que les discussions restent sur le téléphone tant que vous n\'activez pas une fonction en ligne comme la recherche web, un serveur distant ou une voix système en ligne. L\'application utilise tout de même le réseau, par exemple pour télécharger des modèles ([note 
+- Le développeur de PocketPal indique que les discussions restent sur le téléphone tant que vous n\'activez pas une fonction en ligne comme la recherche web, un serveur distant ou une voix système en ligne. L\'application utilise tout de même le réseau, par exemple pour le téléchargement de modèles, l
 - Le traitement sur le téléphone évite d\'envoyer le texte de vos requêtes à un fournisseur d\'IA dans le cloud. La conformité de votre usage à la loi japonaise sur la protection des informations personnelles (APPI) dépend de votre situation ; ceci n\'est pas un conseil juridique.
 - La [page IA de Xperia chez Sony](https://www.sony.jp/xperia/special/ai/) présente Xperia Intelligence (appareil photo, écran et audio) et l\'IA de Google comme Gemini, pour laquelle Sony précise qu\'une connexion internet est nécessaire. La page ne décrit pas le chargement d\'un modèle de votre choi
 - Les petits modèles se trompent et ignorent l\'actualité tant qu\'aucune recherche en ligne n\'est activée. Vérifiez les réponses importantes.
@@ -601,11 +601,11 @@
 - Quel Xperia est le meilleur pour un LLM local ?
 - Pour la taille du modèle, tout Xperia 1 avec 16 Go de RAM (1 VIII, 1 VII, 1 VI ou 1 V) offre le plus de place, puis viennent les versions 12 Go. Une puce plus récente répond plus vite, mais ne fait pas tenir un modèle plus gros. Si vous avez déjà un Xperia 1 de 12 Go, inutile d\'en changer juste pou
 - Un Xperia 10 VI ou 10 V peut-il exécuter un LLM local ?
-- Oui, avec de petits fichiers. Les deux ont 6 Go de RAM : commencez par un modèle 1–2B comme LFM2.5-1.2B-JP (0.73 Go). Un modèle 4B peut se charger, mais laisse peu de mémoire et peut fermer l\'application.
+- Oui, avec de petits fichiers. Les deux ont 6 Go de RAM : commencez par un modèle 1–2B comme LFM2.5-1.2B-JP (0,73 Go). Un modèle 4B peut se charger, mais laisse peu de mémoire et peut fermer l\'application.
 - Et les Xperia plus anciens ?
 - La même règle de RAM s\'applique. Sony indique 12 ou 16 Go pour le Xperia 1 IV, 8 Go pour les 5 IV et 5 III, et 6 Go pour le 10 IV. Le Xperia Ace III a 4 Go, sous les 6 Go suggérés par PocketPal. Les puces plus anciennes répondent plus lentement.
 - Combien de stockage faut-il pour un modèle ?
-- Environ la taille du fichier : de 0.73 Go pour LFM2.5-1.2B-JP à 6.2 Go pour Qwen3.5 9B, plus l\'application. Gardez de la marge et téléchargez en Wi-Fi.
+- Environ la taille du fichier : de 0,73 Go pour LFM2.5-1.2B-JP à 6,2 Go pour Qwen3.5 9B, plus l\'application. Gardez de la marge et téléchargez en Wi-Fi.
 - Est-ce que cela fonctionne hors ligne ?
 - Discuter avec un modèle téléchargé dans PocketPal AI fonctionne sans connexion, y compris en mode avion (機内モード). Le téléchargement de l\'application et des modèles exige internet, comme les fonctions en ligne telles que la recherche web ou un serveur distant.
 - Pourquoi mon Xperia chauffe-t-il ou se décharge-t-il vite ?
@@ -639,17 +639,17 @@
 - 8 GB / Snapdragon 6 Gen 3
 - 8 GB / Snapdragon 6 Gen 3
 - <strong>最初にファイルサイズで選びます。モデルはストレージだけでなく、空きRAMにも収まる必要があります。</strong>サイズはHugging FaceにあるGGUFの4ビット（Q4）ファイルの値で、RAM欄はPromptQuorumの推定です（実測ではありません）。
-- LFM2.5-1.2B-JPとLlama-3-ELYZA-JP-8Bは開発元が公開しています（[Liquid AI](https://huggingface.co/LiquidAI/LFM2.5-1.2B-JP-GGUF)、[ELYZA](https://huggingface.co/elyza/Llama-3-ELYZA-JP-8B-GGUF)）。Qwen3.5とRinnaのファイルは有志による変換版なので、使う前にモデルカードとライセンスを確認してください。
-- Phi-4は14Bモデルで、Q4ファイルが9.05 GBあり、スマートフォンには向きません。小型版はPhi-4-mini（2.49 GB）です。TinyLlama 1.1B（0.67 GB）は英語モデルで、日本語には向きません。
+- LFM2.5-1.2B-JPとLlama-3-ELYZA-JP-8Bは開発元が公開しています（[Liquid AI](https://huggingface.co/LiquidAI/LFM2.5-1.2B-JP-GGUF)、[ELYZA](https://huggingface.co/elyza/Llama-3-ELYZA-JP-8B-GGUF)）。Qwen3.5（[4B](https://huggingface.co/bartowski/Qwen_Qwen3.5-4B-GGUF)、[9B](https://huggingface.co/bartowski/Qwen_Qwen3.5-9B-GG
+- Phi-4は14Bモデルで、Q4ファイルが9.05 GBあり、スマートフォンには向きません。小型版は[Phi-4-mini](https://huggingface.co/bartowski/microsoft_Phi-4-mini-instruct-GGUF)（2.49 GB）です。[TinyLlama 1.1B](https://huggingface.co/TheBloke/TinyLlama-1.1B-Chat-v1.0-GGUF)（0.67 GB）は英語モデルで、日本語には向きません。
 - <strong>PocketPal AIは、GGUFモデルを端末上で動かすオープンソース（MIT）アプリで、root権限は不要です。</strong>最新版は2026年12月2日公開の1.25.1です（[GitHubリリース](https://github.com/a-ghorbani/pocketpal-ai/releases)）。ストアの説明では、小さいモデルでもRAM 6 GB以上が目安とされています。
-- 1. [Google PlayでPocketPal AI](https://play.google.com/store/apps/details?id=com.pocketpalai&hl=ja)をインストールします。チャットは無料で、任意の買い切り課金で機能が追加されます。
+- 1. [Google PlayでPocketPal AI](https://play.google.com/store/apps/details?id=com.pocketpalai&hl=ja)をインストールします。チャットは無料で、任意のアプリ内課金で機能が追加されます。
 - 2. Wi-Fi接続でモデル一覧を開き、モデルをダウンロードするか、Hugging FaceのGGUFファイルを追加します。ファイルサイズに加えて数GBの空きを残してください。
 - 3. モデルを読み込んで会話を始めます。読み込めない、またはアプリが落ちる場合は、他のアプリを閉じるか小さいファイルを選びます。
 - 4. GboardやATOKなど、普段の日本語キーボードで入力します。回答の日本語の質はキーボードではなくモデルで決まります。
-- ほかの選択肢：[Google AI Edge Gallery](https://play.google.com/store/apps/details?id=com.google.ai.edge.gallery&hl=ja)（Apache 2.0、Android 12以降、2026年12月17日の1.0.25）と、Google Playにはなく[MLCのドキュメントにあるAPK](https://llm.mlc.ai/docs/deploy/android.html)で入れるMLC Chatがあります。[MLC Chatレビュー](/ja/power-local-llm/mlc-chat-rev
+- ほかの選択肢：[Google AI Edge Gallery](https://play.google.com/store/apps/details?id=com.google.ai.edge.gallery&hl=ja)（Apache 2.0、Android 12以降、2026年12月17日の1.0.25）と、Google Playにはなく[MLCのドキュメントにあるAPK](https://llm.mlc.ai/docs/deploy/android.html)で入れるMLC Chatがあります。どちらも上の表のGGUFファイルは読み込めず、独自のモデル形式を使います。[MLC Chatレ
 - <strong>MLC Chatに関する注意：</strong>Android版デモAPKは2024年9月26日以降新しいリリースがなく、内容が古くなっている可能性があります。利用前に確認してください。MLCはこのAPKをSamsung S23向けにビルドしたものと説明しています。
 - <strong>端末上でモデルを動かすとチップに大きな負荷がかかり、バッテリーの減りが速くなり本体も温かくなります。</strong>Androidが温度の警告を出したら中止してください。布団の中、直射日光の下、充電ですでに熱い状態での長時間利用は避けてください。
-- PocketPalの開発者は、Web検索、リモートサーバー、オンラインのシステム音声などのオンライン機能をオンにしない限り、会話は端末内にとどまると説明しています。ただし、モデルのダウンロードなどではアプリがネットワークを使います（[プライバシーの説明](https://github.com/a-ghorbani/pocketpal-ai#readme)）。機密性の高い内容を入力する前に、各アプリの設定と説明を確認してください。
+- PocketPalの開発者は、Web検索、リモートサーバー、オンラインのシステム音声などのオンライン機能をオンにしない限り、会話は端末内にとどまると説明しています。ただし、モデルのダウンロード、購入、起動時の互換性確認などではアプリがネットワークを使います（[プライバシーの説明](https://github.com/a-ghorbani/pocketpal-ai#readme)）。機密性の高い内容を入力する前に、各アプリの設定と説明を確認してください。
 - 端末内で処理すれば、入力した文章をクラウドAI事業者に送らずに済みます。個人情報保護法（APPI）に適合するかどうかは利用状況によって異なります。これは法的助言ではありません。
 - ソニーの[XperiaのAI紹介ページ](https://www.sony.jp/xperia/special/ai/)は、Xperia Intelligence（カメラ・画質・音質）と、GeminiなどのGoogle AIを紹介しており、Geminiにはインターネット接続が必要としています。自分で選んだモデルを読み込む方法は記載されていません。
 - 小さいモデルは間違えることがあり、オンライン検索をオンにしない限り最新の出来事は知りません。重要な回答は確認してください。
@@ -681,8 +681,8 @@
 - 8 GB (10 VIII, 10 VII, 5 V): um modelo 4B
 - 12 ou 16 GB (1 VIII, 1 VII, 1 VI, 1 V): modelos 8–9B
 - A orientação de RAM é uma estimativa da PromptQuorum, não uma medição
-- 6 GB (10 VI, 10 V): LFM2.5-1.2B-JP (0.73 GB)
-- 8 GB (10 VIII, 10 VII, 5 V): Qwen3.5 4B, cerca de 3.0 GB
+- 6 GB (10 VI, 10 V): LFM2.5-1.2B-JP (0,73 GB)
+- 8 GB (10 VIII, 10 VII, 5 V): Qwen3.5 4B, cerca de 3,0 GB
 - 12–16 GB (linha 1): Llama-3-ELYZA-JP-8B ou Qwen3.5 9B
 - O PocketPal AI é instalado pelo Google Play, sem root
 - RAM e chip por modelo Xperia
@@ -700,11 +700,11 @@
 - 8 GB / Snapdragon 6 Gen 3
 - Qual arquivo de modelo baixar
 - <strong>Escolha primeiro o tamanho do arquivo: o modelo precisa caber na RAM livre, não só no armazenamento.</strong> Os tamanhos são de arquivos GGUF de 4 bits (Q4) no Hugging Face; a coluna de RAM é uma estimativa da PromptQuorum, não uma medição.
-- O LFM2.5-1.2B-JP e o Llama-3-ELYZA-JP-8B são publicados pelos próprios desenvolvedores ([Liquid AI](https://huggingface.co/LiquidAI/LFM2.5-1.2B-JP-GGUF), [ELYZA](https://huggingface.co/elyza/Llama-3-ELYZA-JP-8B-GGUF)). Os arquivos de Qwen3.5 e Rinna são conversões da comunidade: confira o cartão do 
-- O Phi-4 é um modelo 14B com um arquivo Q4 de 9.05 GB, pouco adequado para um celular; o Phi-4-mini (2.49 GB) é a versão menor. O TinyLlama 1.1B (0.67 GB) é um modelo em inglês e não é boa escolha para japonês.
+- O LFM2.5-1.2B-JP e o Llama-3-ELYZA-JP-8B são publicados pelos próprios desenvolvedores ([Liquid AI](https://huggingface.co/LiquidAI/LFM2.5-1.2B-JP-GGUF), [ELYZA](https://huggingface.co/elyza/Llama-3-ELYZA-JP-8B-GGUF)). Os arquivos de Qwen3.5 ([4B](https://huggingface.co/bartowski/Qwen_Qwen3.5-4B-GGU
+- O Phi-4 é um modelo 14B com um arquivo Q4 de 9,05 GB, pouco adequado para um celular; o [Phi-4-mini](https://huggingface.co/bartowski/microsoft_Phi-4-mini-instruct-GGUF) (2,49 GB) é a versão menor. O [TinyLlama 1.1B](https://huggingface.co/TheBloke/TinyLlama-1.1B-Chat-v1.0-GGUF) (0,67 GB) é um model
 - Configure o PocketPal AI em quatro passos
 - <strong>O PocketPal AI é um aplicativo de código aberto (MIT) que roda modelos GGUF no celular e não exige acesso root.</strong> A versão mais recente é a 1.25.1, de 2 de dezembro de 2026 ([versões no GitHub](https://github.com/a-ghorbani/pocketpal-ai/releases)). A página na loja recomenda 6 GB de R
-- 1. Instale o [PocketPal AI pelo Google Play](https://play.google.com/store/apps/details?id=com.pocketpalai&hl=pt_BR). O chat é gratuito; uma compra única opcional adiciona recursos.
+- 1. Instale o [PocketPal AI pelo Google Play](https://play.google.com/store/apps/details?id=com.pocketpalai&hl=pt_BR). O chat é gratuito; compras opcionais no app adicionam recursos.
 - 2. No Wi-Fi, abra a lista de modelos e baixe um, ou adicione um arquivo GGUF do Hugging Face. Deixe vários GB livres além do tamanho do arquivo.
 - 3. Carregue o modelo e comece a conversar. Se ele não carregar ou o aplicativo fechar, feche outros aplicativos ou escolha um arquivo menor.
 - 4. Digite com seu teclado japonês habitual, como Gboard ou ATOK. A qualidade do japonês na resposta depende do modelo, não do teclado.
@@ -712,7 +712,7 @@
 - <strong>Aviso sobre o MLC Chat:</strong> o APK de demonstração para Android não recebe versão nova desde 26 de setembro de 2024, então pode estar desatualizado. Verifique antes de depender dele. A MLC o descreve como compilado para o Samsung S23.
 - Bateria, calor, privacidade e limites
 - <strong>Rodar um modelo no celular exige muito do chip, então a bateria acaba mais rápido e o aparelho esquenta.</strong> Pare se o Android mostrar um alerta de temperatura e evite sessões longas sob cobertas, sob sol direto ou com o celular já quente por causa da recarga.
-- O desenvolvedor do PocketPal informa que as conversas ficam no celular, a menos que você ative um recurso on-line, como busca na web, servidor remoto ou voz de sistema on-line. O aplicativo ainda usa a rede, por exemplo para baixar modelos ([nota de privacidade](https://github.com/a-ghorbani/pocketp
+- O desenvolvedor do PocketPal informa que as conversas ficam no celular, a menos que você ative um recurso on-line, como busca na web, servidor remoto ou voz de sistema on-line. O aplicativo ainda usa a rede, por exemplo para baixar modelos, fazer compras e verificar a compatibilidade na abertura ([n
 - Processar no celular evita enviar o texto dos seus prompts a um provedor de IA na nuvem. Se o seu uso atende à lei japonesa de proteção de informações pessoais (APPI) depende do caso; isto não é aconselhamento jurídico.
 - A [página de IA do Xperia da Sony](https://www.sony.jp/xperia/special/ai/) cita o Xperia Intelligence (câmera, tela e áudio) e a IA do Google, como o Gemini, para o qual a Sony informa ser necessária conexão com a internet. A página não descreve como carregar um modelo próprio.
 - Modelos pequenos erram e não conhecem acontecimentos atuais sem uma busca on-line ativada. Confira respostas importantes.
@@ -727,11 +727,11 @@
 - Qual Xperia é melhor para um LLM local?
 - Para o tamanho do modelo, qualquer Xperia 1 com 16 GB de RAM (1 VIII, 1 VII, 1 VI ou 1 V) dá mais folga, seguido das versões de 12 GB. Um chip mais novo responde mais rápido, mas não faz um modelo maior caber. Se você já tem um Xperia 1 de 12 GB, não precisa trocar só para testar modelos locais.
 - Um Xperia 10 VI ou 10 V roda um LLM local?
-- Sim, com arquivos pequenos. Os dois têm 6 GB de RAM, então comece com um modelo 1–2B como o LFM2.5-1.2B-JP (0.73 GB). Um modelo 4B pode carregar, mas deixa pouca memória e pode fechar o aplicativo.
+- Sim, com arquivos pequenos. Os dois têm 6 GB de RAM, então comece com um modelo 1–2B como o LFM2.5-1.2B-JP (0,73 GB). Um modelo 4B pode carregar, mas deixa pouca memória e pode fechar o aplicativo.
 - E os Xperia mais antigos?
 - Vale a mesma regra de RAM. A Sony informa 12 ou 16 GB para o Xperia 1 IV, 8 GB para o 5 IV e o 5 III e 6 GB para o 10 IV. O Xperia Ace III tem 4 GB, abaixo dos 6 GB sugeridos pelo PocketPal. Chips antigos respondem mais devagar.
 - Quanto armazenamento um modelo exige?
-- Aproximadamente o tamanho do arquivo: de 0.73 GB no LFM2.5-1.2B-JP a 6.2 GB no Qwen3.5 9B, mais o aplicativo. Deixe folga e baixe pelo Wi-Fi.
+- Aproximadamente o tamanho do arquivo: de 0,73 GB no LFM2.5-1.2B-JP a 6,2 GB no Qwen3.5 9B, mais o aplicativo. Deixe folga e baixe pelo Wi-Fi.
 - Conversar com um modelo baixado no PocketPal AI funciona sem conexão, inclusive no modo avião (機内モード). Baixar o aplicativo e os modelos exige internet, assim como recursos on-line como busca na web ou servidor remoto.
 - Por que meu Xperia esquenta ou descarrega rápido?
 - Gerar texto mantém o chip ocupado. Use um modelo menor, faça sessões curtas, tire uma capa grossa se o celular estiver quente e pause quando o Android avisar sobre a temperatura.
@@ -747,8 +747,8 @@
 - 8 GB (10 VIII, 10 VII, 5 V): un modelo 4B
 - 12 o 16 GB (1 VIII, 1 VII, 1 VI, 1 V): modelos 8–9B
 - La guía de RAM es una estimación de PromptQuorum, no una medición
-- 6 GB (10 VI, 10 V): LFM2.5-1.2B-JP (0.73 GB)
-- 8 GB (10 VIII, 10 VII, 5 V): Qwen3.5 4B, unos 3.0 GB
+- 6 GB (10 VI, 10 V): LFM2.5-1.2B-JP (0,73 GB)
+- 8 GB (10 VIII, 10 VII, 5 V): Qwen3.5 4B, unos 3,0 GB
 - 12–16 GB (serie 1): Llama-3-ELYZA-JP-8B o Qwen3.5 9B
 - PocketPal AI se instala desde Google Play, sin root
 - RAM y chip según el modelo Xperia
@@ -766,12 +766,12 @@
 - 8 GB / Snapdragon 6 Gen 3
 - Qué archivo de modelo descargar
 - <strong>Elige primero el tamaño del archivo: un modelo debe caber en la RAM libre, no solo en el almacenamiento.</strong> Los tamaños son de archivos GGUF de 4 bits (Q4) en Hugging Face; la columna de RAM es una estimación de PromptQuorum, no una medición.
-- LFM2.5-1.2B-JP y Llama-3-ELYZA-JP-8B los publican sus desarrolladores ([Liquid AI](https://huggingface.co/LiquidAI/LFM2.5-1.2B-JP-GGUF), [ELYZA](https://huggingface.co/elyza/Llama-3-ELYZA-JP-8B-GGUF)). Los archivos de Qwen3.5 y Rinna son conversiones de la comunidad: revisa la ficha del modelo y la 
-- Phi-4 es un modelo 14B con un archivo Q4 de 9.05 GB, poco adecuado para un teléfono; Phi-4-mini (2.49 GB) es su versión pequeña. TinyLlama 1.1B (0.67 GB) es un modelo en inglés y no es buena opción para japonés.
+- LFM2.5-1.2B-JP y Llama-3-ELYZA-JP-8B los publican sus desarrolladores ([Liquid AI](https://huggingface.co/LiquidAI/LFM2.5-1.2B-JP-GGUF), [ELYZA](https://huggingface.co/elyza/Llama-3-ELYZA-JP-8B-GGUF)). Los archivos de Qwen3.5 ([4B](https://huggingface.co/bartowski/Qwen_Qwen3.5-4B-GGUF), [9B](https:/
+- Phi-4 es un modelo 14B con un archivo Q4 de 9,05 GB, poco adecuado para un teléfono; [Phi-4-mini](https://huggingface.co/bartowski/microsoft_Phi-4-mini-instruct-GGUF) (2,49 GB) es su versión pequeña. [TinyLlama 1.1B](https://huggingface.co/TheBloke/TinyLlama-1.1B-Chat-v1.0-GGUF) (0,67 GB) es un mode
 - Japonés; licencia Llama 3
 - Configura PocketPal AI en cuatro pasos
 - <strong>PocketPal AI es una aplicación de código abierto (MIT) que ejecuta modelos GGUF en el teléfono y no requiere acceso root.</strong> La última versión es la 1.25.1, del 2 de diciembre de 2026 ([versiones en GitHub](https://github.com/a-ghorbani/pocketpal-ai/releases)). Su ficha en la tienda in
-- 1. Instala [PocketPal AI desde Google Play](https://play.google.com/store/apps/details?id=com.pocketpalai&hl=es). Chatear es gratis; una compra única opcional añade funciones.
+- 1. Instala [PocketPal AI desde Google Play](https://play.google.com/store/apps/details?id=com.pocketpalai&hl=es). Chatear es gratis; compras integradas opcionales añaden funciones.
 - 2. Con Wi-Fi, abre la lista de modelos y descarga uno, o añade un archivo GGUF desde Hugging Face. Deja varios GB libres además del tamaño del archivo.
 - 3. Carga el modelo y empieza a chatear. Si no carga o la aplicación se cierra, cierra otras aplicaciones o elige un archivo más pequeño.
 - 4. Escribe con tu teclado japonés habitual, como Gboard o ATOK. Que la respuesta tenga buen japonés depende del modelo, no del teclado.
@@ -779,7 +779,7 @@
 - <strong>Aviso sobre MLC Chat:</strong> el APK de demostración para Android no tiene una versión nueva desde el 26 de septiembre de 2024, así que puede estar desactualizado. Compruébalo antes de depender de él. MLC indica que está compilado para el Samsung S23.
 - Batería, calor, privacidad y límites
 - <strong>Ejecutar un modelo en el teléfono exige mucho al chip, así que la batería se gasta antes y el aparato se calienta.</strong> Para si Android muestra un aviso de temperatura y evita sesiones largas bajo ropa de cama, al sol directo o con el teléfono ya caliente por la carga.
-- El desarrollador de PocketPal indica que los chats se quedan en el teléfono salvo que actives una función en línea, como la búsqueda web, un servidor remoto o una voz del sistema en línea. La aplicación usa la red igualmente, por ejemplo para descargar modelos ([nota de privacidad](https://github.co
+- El desarrollador de PocketPal indica que los chats se quedan en el teléfono salvo que actives una función en línea, como la búsqueda web, un servidor remoto o una voz del sistema en línea. La aplicación usa la red igualmente, por ejemplo para descargar modelos, realizar compras y comprobar la compat
 - Procesar en el teléfono evita enviar el texto de tus consultas a un proveedor de IA en la nube. Que tu uso cumpla la ley japonesa de protección de la información personal (APPI) depende de tu caso; esto no es asesoramiento legal.
 - La [página de IA de Xperia de Sony](https://www.sony.jp/xperia/special/ai/) menciona Xperia Intelligence (cámara, pantalla y audio) e IA de Google como Gemini, para la que Sony indica que se necesita conexión a internet. La página no describe cómo cargar un modelo propio.
 - Los modelos pequeños cometen errores y no conocen la actualidad si no hay una búsqueda en línea activada. Verifica las respuestas importantes.
@@ -795,11 +795,11 @@
 - ¿Qué Xperia es mejor para un LLM local?
 - Para el tamaño del modelo, cualquier Xperia 1 con 16 GB de RAM (1 VIII, 1 VII, 1 VI o 1 V) da más margen, y después vienen las versiones de 12 GB. Un chip más nuevo responde más rápido, pero no hace que quepa un modelo mayor. Si ya tienes un Xperia 1 de 12 GB, no necesitas cambiarlo solo para probar
 - ¿Puede un Xperia 10 VI o 10 V ejecutar un LLM local?
-- Sí, con archivos pequeños. Ambos tienen 6 GB de RAM, así que empieza con un modelo 1–2B como LFM2.5-1.2B-JP (0.73 GB). Un modelo 4B puede cargar, pero deja poca memoria y puede cerrar la aplicación.
+- Sí, con archivos pequeños. Ambos tienen 6 GB de RAM, así que empieza con un modelo 1–2B como LFM2.5-1.2B-JP (0,73 GB). Un modelo 4B puede cargar, pero deja poca memoria y puede cerrar la aplicación.
 - ¿Y los Xperia más antiguos?
 - Se aplica la misma regla de RAM. Sony indica 12 o 16 GB para el Xperia 1 IV, 8 GB para el 5 IV y el 5 III y 6 GB para el 10 IV. El Xperia Ace III tiene 4 GB, por debajo de los 6 GB que sugiere PocketPal. Los chips antiguos responden más despacio.
 - ¿Cuánto almacenamiento necesita un modelo?
-- Aproximadamente el tamaño del archivo: de 0.73 GB para LFM2.5-1.2B-JP a 6.2 GB para Qwen3.5 9B, más la aplicación. Deja margen y descarga por Wi-Fi.
+- Aproximadamente el tamaño del archivo: de 0,73 GB para LFM2.5-1.2B-JP a 6,2 GB para Qwen3.5 9B, más la aplicación. Deja margen y descarga por Wi-Fi.
 - Chatear con un modelo descargado en PocketPal AI funciona sin conexión, también en modo avión (機内モード). Descargar la aplicación y los modelos requiere internet, igual que las funciones en línea como la búsqueda web o un servidor remoto.
 - ¿Por qué mi Xperia se calienta o se descarga rápido?
 - Generar texto mantiene ocupado el chip. Usa un modelo más pequeño, haz sesiones cortas, quita una funda gruesa si el teléfono está caliente y haz una pausa si Android avisa de la temperatura.
@@ -831,17 +831,17 @@
 - 8 GB / Snapdragon 6 Gen 3
 - 8 GB / Snapdragon 6 Gen 3
 - <strong>先看文件大小：模型不仅要放得进存储，还要放得进可用内存。</strong>大小指Hugging Face上的4位（Q4）GGUF文件；内存一栏是PromptQuorum的估算，并非实测。
-- LFM2.5-1.2B-JP和Llama-3-ELYZA-JP-8B由开发方发布（[Liquid AI](https://huggingface.co/LiquidAI/LFM2.5-1.2B-JP-GGUF)、[ELYZA](https://huggingface.co/elyza/Llama-3-ELYZA-JP-8B-GGUF)）。Qwen3.5和Rinna的文件是社区转换版，使用前请查看模型卡和许可证。
-- Phi-4是14B模型，Q4文件为9.05 GB，不适合手机；较小的版本是Phi-4-mini（2.49 GB）。TinyLlama 1.1B（0.67 GB）是英语模型，不适合日语。
+- LFM2.5-1.2B-JP和Llama-3-ELYZA-JP-8B由开发方发布（[Liquid AI](https://huggingface.co/LiquidAI/LFM2.5-1.2B-JP-GGUF)、[ELYZA](https://huggingface.co/elyza/Llama-3-ELYZA-JP-8B-GGUF)）。Qwen3.5（[4B](https://huggingface.co/bartowski/Qwen_Qwen3.5-4B-GGUF)、[9B](https://huggingface.co/bartowski/Qwen_Qwen3.5-9B-GGUF)）和R
+- Phi-4是14B模型，Q4文件为9.05 GB，不适合手机；较小的版本是[Phi-4-mini](https://huggingface.co/bartowski/microsoft_Phi-4-mini-instruct-GGUF)（2.49 GB）。[TinyLlama 1.1B](https://huggingface.co/TheBloke/TinyLlama-1.1B-Chat-v1.0-GGUF)（0.67 GB）是英语模型，不适合日语。
 - <strong>PocketPal AI是在手机上运行GGUF模型的开源（MIT）应用，无需Root权限。</strong>最新版本为2026年12月2日发布的1.25.1（[GitHub版本页](https://github.com/a-ghorbani/pocketpal-ai/releases)）。其商店说明称，较小的模型也应有6 GB或以上内存。
-- 1. 从[Google Play安装PocketPal AI](https://play.google.com/store/apps/details?id=com.pocketpalai&hl=zh_CN)。聊天免费，可选的一次性购买会增加功能。
+- 1. 从[Google Play安装PocketPal AI](https://play.google.com/store/apps/details?id=com.pocketpalai&hl=zh_CN)。聊天免费，可选的应用内购买会增加功能。
 - 2. 连接Wi-Fi，打开模型列表下载模型，或添加Hugging Face上的GGUF文件。除文件大小外，请再预留数GB空间。
 - 3. 加载模型并开始对话。如果加载失败或应用闪退，请关闭其他应用或换用更小的文件。
 - 4. 用平时的日语键盘输入，例如Gboard或ATOK。回答的日语质量取决于模型，而不是键盘。
-- 其他选择：[Google AI Edge Gallery](https://play.google.com/store/apps/details?id=com.google.ai.edge.gallery&hl=zh_CN)（Apache 2.0，Android 12及以上，2026年12月17日的1.0.25版），以及未上架Google Play、需通过[MLC文档中的APK](https://llm.mlc.ai/docs/deploy/android.html)安装的MLC Chat。参见[MLC Chat评测](/zh/power-local-llm/mlc-chat-review)和
+- 其他选择：[Google AI Edge Gallery](https://play.google.com/store/apps/details?id=com.google.ai.edge.gallery&hl=zh_CN)（Apache 2.0，Android 12及以上，2026年12月17日的1.0.25版），以及未上架Google Play、需通过[MLC文档中的APK](https://llm.mlc.ai/docs/deploy/android.html)安装的MLC Chat。这两款应用都无法加载上表中的GGUF文件，它们使用各自的模型格式。参见[MLC Chat评测](/zh/
 - <strong>MLC Chat提醒：</strong>Android演示版APK自2024年9月26日起没有新版本，可能已经过时。依赖它之前请先核实。MLC说明该APK是为Samsung S23构建的。
 - <strong>在手机上运行模型会让芯片高负荷工作，耗电更快，机身也会变热。</strong>如果Android显示温度警告，请停止使用；不要在被子里、阳光直射下或手机因充电已经发烫时长时间运行。
-- PocketPal开发者表示，除非开启联网功能（如网页搜索、远程服务器或在线系统语音），对话会保留在手机上。应用仍会联网，例如下载模型（[隐私说明](https://github.com/a-ghorbani/pocketpal-ai#readme)）。输入敏感内容前，请查看各应用的设置和隐私说明。
+- PocketPal开发者表示，除非开启联网功能（如网页搜索、远程服务器或在线系统语音），对话会保留在手机上。应用仍会联网，例如下载模型、购买以及启动时的兼容性检查（[隐私说明](https://github.com/a-ghorbani/pocketpal-ai#readme)）。输入敏感内容前，请查看各应用的设置和隐私说明。
 - 在手机上处理可避免把提示词发送给云端AI服务商。您的使用是否符合日本《个人信息保护法》（APPI）要视具体情况而定；本文不构成法律建议。
 - 索尼的[Xperia AI介绍页](https://www.sony.jp/xperia/special/ai/)介绍了Xperia Intelligence（相机、画质和音质）以及Gemini等Google AI，并说明Gemini需要联网。该页面没有介绍如何加载自选模型。
 - 小模型会出错，未开启在线搜索时也不了解最新事件。重要的回答请自行核实。
@@ -892,11 +892,11 @@
 - 8 GB / Snapdragon 6 Gen 3
 - 8 GB / Snapdragon 6 Gen 3
 - <strong>اختر حجم الملف أولًا: يجب أن يتسع النموذج في الذاكرة المتاحة، لا في التخزين فقط.</strong> الأحجام لملفات GGUF بدقة 4 بت (Q4) على Hugging Face، وعمود الذاكرة تقدير من PromptQuorum وليس قياسًا.
-- ينشر المطورون LFM2.5-1.2B-JP وLlama-3-ELYZA-JP-8B بأنفسهم ([Liquid AI](https://huggingface.co/LiquidAI/LFM2.5-1.2B-JP-GGUF)، [ELYZA](https://huggingface.co/elyza/Llama-3-ELYZA-JP-8B-GGUF)). أما ملفات Qwen3.5 وRinna فهي تحويلات من المجتمع، فراجع بطاقة النموذج والترخيص قبل الاستخدام.
-- Phi-4 نموذج بحجم 14B وملفه بدقة Q4 يبلغ 9.05 GB، ولذلك لا يناسب الهاتف؛ نسخته الأصغر هي Phi-4-mini (2.49 GB). أما TinyLlama 1.1B (0.67 GB) فنموذج إنجليزي ولا يصلح للغة اليابانية.
+- ينشر المطورون LFM2.5-1.2B-JP وLlama-3-ELYZA-JP-8B بأنفسهم ([Liquid AI](https://huggingface.co/LiquidAI/LFM2.5-1.2B-JP-GGUF)، [ELYZA](https://huggingface.co/elyza/Llama-3-ELYZA-JP-8B-GGUF)). أما ملفات Qwen3.5 ([4B](https://huggingface.co/bartowski/Qwen_Qwen3.5-4B-GGUF), [9B](https://huggingface.co/ba
+- Phi-4 نموذج بحجم 14B وملفه بدقة Q4 يبلغ 9.05 GB، ولذلك لا يناسب الهاتف؛ نسخته الأصغر هي [Phi-4-mini](https://huggingface.co/bartowski/microsoft_Phi-4-mini-instruct-GGUF) (2.49 GB). أما [TinyLlama 1.1B](https://huggingface.co/TheBloke/TinyLlama-1.1B-Chat-v1.0-GGUF) (0.67 GB) فنموذج إنجليزي ولا يصلح ل
 - إعداد PocketPal AI في أربع خطوات
 - <strong>PocketPal AI تطبيق مفتوح المصدر (MIT) يشغّل نماذج GGUF على الهاتف ولا يحتاج إلى صلاحيات root.</strong> أحدث إصدار هو 1.25.1 بتاريخ 2 ديسمبر 2026 ([إصدارات GitHub](https://github.com/a-ghorbani/pocketpal-ai/releases)). يذكر وصف المتجر أن النماذج الصغيرة تحتاج إلى ذاكرة 6 GB أو أكثر.
-- 1. ثبّت [PocketPal AI من Google Play](https://play.google.com/store/apps/details?id=com.pocketpalai&hl=ar). الدردشة مجانية، وتضيف عملية شراء اختيارية لمرة واحدة ميزات أخرى.
+- 1. ثبّت [PocketPal AI من Google Play](https://play.google.com/store/apps/details?id=com.pocketpalai&hl=ar). الدردشة مجانية، وتضيف عمليات شراء اختيارية داخل التطبيق ميزات أخرى.
 - 2. عبر Wi-Fi افتح قائمة النماذج ونزّل نموذجًا، أو أضف ملف GGUF من Hugging Face. اترك عدة GB خالية فوق حجم الملف.
 - 3. حمّل النموذج وابدأ الدردشة. إذا تعذر التحميل أو أُغلق التطبيق، فأغلق التطبيقات الأخرى أو اختر ملفًا أصغر.
 - 4. اكتب بلوحة المفاتيح اليابانية المعتادة لديك، مثل Gboard أو ATOK. جودة اللغة اليابانية في الرد تعتمد على النموذج لا على لوحة المفاتيح.
@@ -904,7 +904,7 @@
 - <strong>تنبيه بشأن MLC Chat:</strong> لم يصدر إصدار جديد من ملف APK التجريبي لنظام Android منذ 26 سبتمبر 2024، وقد يكون قديمًا. تحقق قبل الاعتماد عليه. تصفه MLC بأنه مبني لهاتف Samsung S23.
 - البطارية والحرارة والخصوصية والحدود
 - <strong>تشغيل نموذج على الهاتف يُجهد المعالج، فتنفد البطارية أسرع ويسخن الجهاز.</strong> توقف إذا أظهر Android تحذيرًا من الحرارة، وتجنب الجلسات الطويلة تحت الأغطية أو تحت الشمس المباشرة أو حين يكون الهاتف ساخنًا أصلًا بسبب الشحن.
-- يقول مطور PocketPal إن المحادثات تبقى على الهاتف ما لم تُفعّل ميزة عبر الإنترنت مثل البحث على الويب أو خادم بعيد أو صوت نظام عبر الإنترنت. ومع ذلك يستخدم التطبيق الشبكة، مثلًا لتنزيل النماذج ([ملاحظة الخصوصية](https://github.com/a-ghorbani/pocketpal-ai#readme)). راجع إعدادات كل تطبيق وملاحظة الخصوصي
+- يقول مطور PocketPal إن المحادثات تبقى على الهاتف ما لم تُفعّل ميزة عبر الإنترنت مثل البحث على الويب أو خادم بعيد أو صوت نظام عبر الإنترنت. ومع ذلك يستخدم التطبيق الشبكة، مثلًا لتنزيل النماذج وعمليات الشراء وفحص التوافق عند التشغيل ([ملاحظة الخصوصية](https://github.com/a-ghorbani/pocketpal-ai#readme)
 - المعالجة على الهاتف تجنّبك إرسال نص طلباتك إلى مزوّد ذكاء اصطناعي سحابي. أما توافق استخدامك مع قانون حماية المعلومات الشخصية الياباني (APPI) فيتوقف على حالتك، وهذه ليست استشارة قانونية.
 - تعرض [صفحة الذكاء الاصطناعي في Xperia لدى Sony](https://www.sony.jp/xperia/special/ai/) ميزات Xperia Intelligence (الكاميرا والشاشة والصوت) وذكاء Google الاصطناعي مثل Gemini الذي تذكر Sony أنه يتطلب اتصالًا بالإنترنت. ولا تصف الصفحة طريقة لتحميل نموذج من اختيارك.
 - النماذج الصغيرة تخطئ ولا تعرف الأحداث الجارية ما لم يُفعَّل البحث عبر الإنترنت. تحقق من الإجابات المهمة.
@@ -956,17 +956,17 @@
 - 8 GB / Snapdragon 6 Gen 3
 - 8 GB / Snapdragon 6 Gen 3
 - <strong>먼저 파일 크기로 고르십시오. 모델은 저장 공간뿐 아니라 여유 RAM에도 들어가야 합니다.</strong> 크기는 Hugging Face의 4비트(Q4) GGUF 파일 기준이며, RAM 열은 PromptQuorum의 추정치로 측정값이 아닙니다.
-- LFM2.5-1.2B-JP와 Llama-3-ELYZA-JP-8B는 개발사가 배포합니다([Liquid AI](https://huggingface.co/LiquidAI/LFM2.5-1.2B-JP-GGUF), [ELYZA](https://huggingface.co/elyza/Llama-3-ELYZA-JP-8B-GGUF)). Qwen3.5와 Rinna 파일은 커뮤니티 변환본이므로 사용 전에 모델 카드와 라이선스를 확인하십시오.
-- Phi-4는 Q4 파일이 9.05 GB인 14B 모델이라 휴대전화에는 맞지 않습니다. 작은 버전은 Phi-4-mini(2.49 GB)입니다. TinyLlama 1.1B(0.67 GB)는 영어 모델이라 일본어에는 적합하지 않습니다.
+- LFM2.5-1.2B-JP와 Llama-3-ELYZA-JP-8B는 개발사가 배포합니다([Liquid AI](https://huggingface.co/LiquidAI/LFM2.5-1.2B-JP-GGUF), [ELYZA](https://huggingface.co/elyza/Llama-3-ELYZA-JP-8B-GGUF)). Qwen3.5([4B](https://huggingface.co/bartowski/Qwen_Qwen3.5-4B-GGUF), [9B](https://huggingface.co/bartowski/Qwen_Qwen3.5-9
+- Phi-4는 Q4 파일이 9.05 GB인 14B 모델이라 휴대전화에는 맞지 않습니다. 작은 버전은 [Phi-4-mini](https://huggingface.co/bartowski/microsoft_Phi-4-mini-instruct-GGUF)(2.49 GB)입니다. [TinyLlama 1.1B](https://huggingface.co/TheBloke/TinyLlama-1.1B-Chat-v1.0-GGUF)(0.67 GB)는 영어 모델이라 일본어에는 적합하지 않습니다.
 - <strong>PocketPal AI는 휴대전화에서 GGUF 모델을 실행하는 오픈 소스(MIT) 앱으로 root 권한이 필요 없습니다.</strong> 최신 버전은 2026년 12월 2일의 1.25.1입니다([GitHub 릴리스](https://github.com/a-ghorbani/pocketpal-ai/releases)). 스토어 설명에 따르면 작은 모델에도 RAM 6 GB 이상이 권장됩니다.
-- 1. [Google Play에서 PocketPal AI](https://play.google.com/store/apps/details?id=com.pocketpalai&hl=ko)를 설치합니다. 채팅은 무료이며 선택형 일회성 구매로 기능이 추가됩니다.
+- 1. [Google Play에서 PocketPal AI](https://play.google.com/store/apps/details?id=com.pocketpalai&hl=ko)를 설치합니다. 채팅은 무료이며 선택형 인앱 구매로 기능이 추가됩니다.
 - 2. Wi-Fi에 연결한 뒤 모델 목록에서 내려받거나 Hugging Face의 GGUF 파일을 추가합니다. 파일 크기 외에 수 GB의 여유 공간을 남겨 두십시오.
 - 3. 모델을 불러와 대화를 시작합니다. 불러오지 못하거나 앱이 종료되면 다른 앱을 닫거나 더 작은 파일을 고르십시오.
 - 4. Gboard나 ATOK 같은 평소의 일본어 키보드로 입력합니다. 답변의 일본어 품질은 키보드가 아니라 모델에 달려 있습니다.
-- 다른 선택지: [Google AI Edge Gallery](https://play.google.com/store/apps/details?id=com.google.ai.edge.gallery&hl=ko)(Apache 2.0, Android 12 이상, 2026년 12월 17일의 1.0.25)와, Google Play에 없고 [MLC 문서의 APK](https://llm.mlc.ai/docs/deploy/android.html)로 설치하는 MLC Chat이 있습니다. [MLC Chat 리뷰](/ko/power-local-llm/mlc-
+- 다른 선택지: [Google AI Edge Gallery](https://play.google.com/store/apps/details?id=com.google.ai.edge.gallery&hl=ko)(Apache 2.0, Android 12 이상, 2026년 12월 17일의 1.0.25)와, Google Play에 없고 [MLC 문서의 APK](https://llm.mlc.ai/docs/deploy/android.html)로 설치하는 MLC Chat이 있습니다. 두 앱 모두 위 표의 GGUF 파일은 불러올 수 없으며 자체 모델 형
 - <strong>MLC Chat 주의:</strong> Android 데모 APK는 2024년 9월 26일 이후 새 릴리스가 없어 오래된 버전일 수 있습니다. 의존하기 전에 확인하십시오. MLC는 이 APK가 Samsung S23용으로 빌드되었다고 설명합니다.
 - <strong>휴대전화에서 모델을 실행하면 칩에 큰 부하가 걸려 배터리가 빨리 닳고 기기가 따뜻해집니다.</strong> Android가 온도 경고를 표시하면 중단하고, 이불 속이나 직사광선 아래, 충전으로 이미 뜨거운 상태에서는 오래 실행하지 마십시오.
-- PocketPal 개발자는 웹 검색, 원격 서버, 온라인 시스템 음성 같은 온라인 기능을 켜지 않는 한 대화가 휴대전화에 남는다고 밝힙니다. 다만 모델 다운로드 등에는 앱이 네트워크를 사용합니다([개인정보 안내](https://github.com/a-ghorbani/pocketpal-ai#readme)). 민감한 내용을 입력하기 전에 각 앱의 설정과 안내를 확인하십시오.
+- PocketPal 개발자는 웹 검색, 원격 서버, 온라인 시스템 음성 같은 온라인 기능을 켜지 않는 한 대화가 휴대전화에 남는다고 밝힙니다. 다만 모델 다운로드, 구매, 실행 시 호환성 확인 등에는 앱이 네트워크를 사용합니다([개인정보 안내](https://github.com/a-ghorbani/pocketpal-ai#readme)). 민감한 내용을 입력하기 전에 각 앱의 설정과 안내를 확인하십시오.
 - 휴대전화에서 처리하면 프롬프트 내용을 클라우드 AI 사업자에게 보내지 않아도 됩니다. 일본 개인정보 보호법(APPI)을 충족하는지는 상황에 따라 다르며, 이는 법률 자문이 아닙니다.
 - Sony의 [Xperia AI 소개 페이지](https://www.sony.jp/xperia/special/ai/)는 Xperia Intelligence(카메라, 화질, 음질)와 Gemini 같은 Google AI를 소개하며, Gemini에는 인터넷 연결이 필요하다고 안내합니다. 원하는 모델을 직접 불러오는 방법은 설명하지 않습니다.
 - 작은 모델은 틀릴 수 있고, 온라인 검색을 켜지 않으면 최신 사건을 알지 못합니다. 중요한 답변은 확인하십시오.
