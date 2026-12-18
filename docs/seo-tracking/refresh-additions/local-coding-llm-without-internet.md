@@ -2516,3 +2516,5 @@ EN reasons were written per line from the old text. Other locales reuse the EN r
 - [en,es,pt,de,fr,ja,zh,ar,ko] preFlightChecklist step 1, `:7b` replaced by `qwen2.5-coder:7b`: verified-wrong fact (the qwen3-coder library has only 30b and 480b tags, so the short tag named a model that does not exist).
 - [en,es,pt,de,fr,ja,zh,ar,ko] modelChoice "Skip" item, "Both fail in obvious ways" reworded to "Both tend to struggle": risk fix (R3, unsourced fact-shaped negative about two named models).
 - [en,es,pt,de,fr,ja,zh,ar,ko] preFlightChecklist step 1, added "use the name you pulled" on 16 GB machines: the verify command names the 30B model, which the fallback path does not download.
+
+- updates section, ar and ko: removed the old first `callouts` array. It was a duplicate property, overridden at runtime by the new array (dead code, TS1117); rendered text is unchanged.
