@@ -229,3 +229,14 @@
 - JA only: the moved sentence repeating the 24 GB GPU / 32 GB Mac starting point was dropped, because the intro already states it (review finding).
 - Apple Silicon 32 GB bullet x9: qwen3.8:27b-mlx download size 18 GB -> 19 GB (verified wrong against the Ollama library page).
 - AR current-Macs bullet: shipping wording changed so the edit-history validator does not read it as page history; meaning "from late October 2026" unchanged.
+
+## 2026-12-18 (vs origin/main)
+- **Die Antwort beginnt erst nach langer Wartezeit**: Bei Qwen3.8 ist der Thinking-Modus standardmäßig aktiv, das Modell erzeugt also vor der Antwort erst seinen Gedankengang. Für einfache Aufgaben starten Sie mit `ollama run qwen3.8:27b --think=false`, geben im Chat `/set nothink` ein oder setzen in 
+- Gibt es kleinere GGUF-Dateien von Qwen3.8-27B für eine 16-GB-GPU?
+- Ja. Es sind keine 27B-Tags der Ollama-Bibliothek, aber das [GGUF-Repository von Unsloth](https://huggingface.co/unsloth/Qwen3.8-27B-GGUF) enthält unter anderem UD-IQ3_S (12,0 GB), UD-Q3_K_XL (13,1 GB) und UD-IQ4_XS (14,4 GB). Zur Dateigröße kommt der Speicher für den Kontext-Cache hinzu, daher bleib
+- **回答が始まるまで時間がかかる**：Qwen3.8 は初期設定で thinking モードがオンになっており、最終回答の前に推論の過程を出力します。簡単な作業では `ollama run qwen3.8:27b --think=false` で起動するか、チャット中に `/set nothink` と入力するか、Ollama API（`/api/chat`）のリクエストで `"think": false` を指定してください（[Ollama の thinking ドキュメント](https://docs.ollama.com/capabilities/thinking)）。OpenAI 互換
+- 16GB の GPU で使える、より小さい Qwen3.8-27B の GGUF はありますか？
+- あります。Ollama ライブラリの 27B タグではありませんが、[Unsloth の GGUF リポジトリ](https://huggingface.co/unsloth/Qwen3.8-27B-GGUF) には UD-IQ3_S（12.0 GB）、UD-Q3_K_XL（13.1 GB）、UD-IQ4_XS（14.4 GB）のファイルがあります。ファイルサイズに加えてコンテキストキャッシュ用のメモリが必要なため、16GB では余裕が小さく、コンテキスト長を短くする必要がある場合があります。量子化ビット数を下げると回答の品質が落ちることがあります。品質と速度は実際の作業で確認してください。
+- **답변이 시작되기까지 오래 걸림**: Qwen3.8은 기본적으로 thinking 모드가 켜져 있어 최종 답변 전에 추론 과정을 먼저 생성합니다. 간단한 작업에는 `ollama run qwen3.8:27b --think=false`로 시작하거나, 채팅 창에서 `/set nothink`를 입력하거나, Ollama API(`/api/chat`) 요청에 `"think": false`를 지정하십시오([Ollama thinking 문서](https://docs.ollama.com/capabilities/thinking)). OpenAI 호환
+- 16 GB GPU용으로 더 작은 Qwen3.8-27B GGUF가 있습니까?
+- 있습니다. Ollama 라이브러리의 27B 태그는 아니지만, [Unsloth의 GGUF 저장소](https://huggingface.co/unsloth/Qwen3.8-27B-GGUF)에는 UD-IQ3_S(12.0 GB), UD-Q3_K_XL(13.1 GB), UD-IQ4_XS(14.4 GB) 파일이 있습니다. 파일 크기 외에 컨텍스트 캐시용 메모리가 필요하므로 16 GB에서는 여유가 작고, 컨텍스트 길이를 줄여야 할 수 있습니다. 양자화 비트를 낮추면 답변 품질이 떨어질 수 있습니다. 품질과 속도는 직접 사용할 작업으로 확인하십시오
