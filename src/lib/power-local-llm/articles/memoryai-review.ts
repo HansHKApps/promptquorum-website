@@ -21,7 +21,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'MemoryAI Review: Free Offline AI Chat for iPhone and Android',
     seoTitle: 'MemoryAI Review: Free Offline AI Chat App for Phones',
     intro:
-      'MemoryAI comes from Alessandro Facchini (trading as Facchinits), an independent developer in Italy, and was first released on the App Store on 30 March 2026. This review reflects its store listings, website, user manual and privacy policy as checked on 18 December 2026.',
+      'MemoryAI comes from Alessandro Facchini (trading as Facchinits), an independent developer in Italy, and was first released on the App Store on 30 March 2026. This review reflects its store listings, website, user manual and privacy policy.',
     metaDescription:
       'MemoryAI review: free, closed-source offline AI chat for iPhone and Android with editable Agent Memory, document Q&A and optional web search. Privacy.',
     twitterDescription:
@@ -381,7 +381,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'MemoryAI-Rezension: Kostenlose Offline-KI-Chat-App für iPhone und Android',
     seoTitle: 'MemoryAI-Rezension: Kostenlose Offline-KI-Chat-App',
     intro:
-      'MemoryAI stammt von Alessandro Facchini (Handelsname Facchinits), einem unabhängigen Entwickler in Italien, und wurde am 30. März 2026 erstmals im App Store veröffentlicht. Diese Rezension gibt die Store-Einträge, die Website, das Benutzerhandbuch und die Datenschutzerklärung wieder, wie am 18. Dezember 2026 geprüft.',
+      'MemoryAI stammt von Alessandro Facchini (Handelsname Facchinits), einem unabhängigen Entwickler in Italien, und wurde am 30. März 2026 erstmals im App Store veröffentlicht. Diese Rezension gibt die Store-Einträge, die Website, das Benutzerhandbuch und die Datenschutzerklärung wieder.',
     metaDescription:
       'MemoryAI-Rezension: kostenlose Offline-KI-Chat-App für iPhone und Android ohne offenen Code, mit Agent Memory, Dokumenten-Q&A und Websuche. Datenschutz.',
     twitterDescription:
@@ -709,7 +709,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Análisis de MemoryAI: chat de IA offline y gratuito para iPhone y Android',
     seoTitle: 'Análisis de MemoryAI: app de chat de IA offline gratis',
     intro:
-      'MemoryAI es obra de Alessandro Facchini (nombre comercial Facchinits), un desarrollador independiente de Italia, y se publicó por primera vez en la App Store el 30 de marzo de 2026. Este análisis refleja sus fichas en las tiendas, su web, su manual de usuario y su política de privacidad, consultados el 18 de diciembre de 2026.',
+      'MemoryAI es obra de Alessandro Facchini (nombre comercial Facchinits), un desarrollador independiente de Italia, y se publicó por primera vez en la App Store el 30 de marzo de 2026. Este análisis refleja sus fichas en las tiendas, su web, su manual de usuario y su política de privacidad.',
     metaDescription:
       'Análisis de MemoryAI: chat de IA offline, gratis y de código cerrado para iPhone y Android, con memoria editable, documentos y búsqueda web. Privacidad.',
     twitterDescription:
@@ -1037,7 +1037,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Avis MemoryAI : chat IA gratuit hors ligne pour iPhone et Android',
     seoTitle: 'Avis MemoryAI : appli de chat IA gratuite hors ligne',
     intro:
-      'MemoryAI est développée par Alessandro Facchini (nom commercial Facchinits), un développeur indépendant en Italie, et a été publiée pour la première fois sur l’App Store le 30 mars 2026. Ce test reflète ses fiches sur les boutiques, son site, son manuel d’utilisation et sa politique de confidentialité, consultés le 18 décembre 2026.',
+      'MemoryAI est développée par Alessandro Facchini (nom commercial Facchinits), un développeur indépendant en Italie, et a été publiée pour la première fois sur l’App Store le 30 mars 2026. Ce test reflète ses fiches sur les boutiques, son site, son manuel d’utilisation et sa politique de confidentialité.',
     metaDescription:
       'Test de MemoryAI : chat IA hors ligne gratuit et propriétaire sur iPhone et Android, avec mémoire modifiable, documents et recherche web. Confidentialité.',
     twitterDescription:
@@ -1365,7 +1365,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'MemoryAIレビュー:iPhone・Android向けの無料オフラインAIチャット',
     seoTitle: 'MemoryAIレビュー:無料のオフラインAIチャットアプリ',
     intro:
-      'MemoryAIは、イタリアの個人開発者Alessandro Facchini(屋号Facchinits)が手がけ、2026年3月30日にApp Storeで初公開されました。本レビューは、ストアの掲載情報、公式サイト、ユーザーマニュアル、プライバシーポリシーを2026年12月18日に確認した内容です。',
+      'MemoryAIは、イタリアの個人開発者Alessandro Facchini(屋号Facchinits)が手がけ、2026年3月30日にApp Storeで初公開されました。本レビューは、ストアの掲載情報、公式サイト、ユーザーマニュアル、プライバシーポリシーを確認した内容です。',
     metaDescription:
       'MemoryAIレビュー:iPhone・Android向けの無料オフラインAIチャット(非公開ソース)。編集できるメモリ、文書Q&A、任意のWeb検索に対応。プライバシーと制限も解説します。',
     twitterDescription:
@@ -1693,7 +1693,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'MemoryAI: Análise do App Gratuito de Chat de IA Offline para iPhone e Android',
     seoTitle: 'Análise do MemoryAI: App Grátis de Chat de IA Offline',
     intro:
-      'O MemoryAI é criado por Alessandro Facchini (nome comercial Facchinits), um desenvolvedor independente na Itália, e foi lançado na App Store em 30 de março de 2026. Esta análise reflete as fichas nas lojas, o site, o manual do usuário e a política de privacidade, consultados em 18 de dezembro de 2026.',
+      'O MemoryAI é criado por Alessandro Facchini (nome comercial Facchinits), um desenvolvedor independente na Itália, e foi lançado na App Store em 30 de março de 2026. Esta análise reflete as fichas nas lojas, o site, o manual do usuário e a política de privacidade.',
     metaDescription:
       'Análise do MemoryAI: chat de IA offline, grátis e de código fechado para iPhone e Android, com memória editável, documentos e busca na web. Privacidade.',
     twitterDescription:
@@ -2021,7 +2021,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'مراجعة MemoryAI: تطبيق دردشة ذكاء اصطناعي مجاني دون اتصال لـ iPhone وأندرويد',
     seoTitle: 'مراجعة MemoryAI: دردشة ذكاء اصطناعي مجانية دون اتصال',
     intro:
-      'MemoryAI من تطوير Alessandro Facchini (الاسم التجاري Facchinits)، وهو مطوّر مستقل في إيطاليا، وصدر لأول مرة على App Store في 30 مارس 2026. تعكس هذه المراجعة صفحات المتاجر والموقع ودليل المستخدم وسياسة الخصوصية كما جرى التحقق منها في 18 ديسمبر 2026.',
+      'MemoryAI من تطوير Alessandro Facchini (الاسم التجاري Facchinits)، وهو مطوّر مستقل في إيطاليا، وصدر لأول مرة على App Store في 30 مارس 2026. تعكس هذه المراجعة صفحات المتاجر والموقع ودليل المستخدم وسياسة الخصوصية.',
     metaDescription:
       'مراجعة MemoryAI: دردشة ذكاء اصطناعي مجانية ومغلقة المصدر دون اتصال لـ iPhone وأندرويد، بذاكرة قابلة للتعديل وأسئلة المستندات وبحث ويب اختياري.',
     twitterDescription:
@@ -2677,7 +2677,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'MemoryAI 리뷰: iPhone·Android용 무료 오프라인 AI 채팅 앱',
     seoTitle: 'MemoryAI 리뷰: 무료 오프라인 AI 채팅 앱',
     intro:
-      'MemoryAI는 이탈리아의 독립 개발자 Alessandro Facchini(상호 Facchinits)가 만든 앱으로, 2026년 3월 30일 App Store에 처음 출시되었습니다. 이 리뷰는 스토어 게재 정보, 웹사이트, 사용 설명서, 개인정보 처리방침을 2026년 12월 18일에 확인한 내용입니다.',
+      'MemoryAI는 이탈리아의 독립 개발자 Alessandro Facchini(상호 Facchinits)가 만든 앱으로, 2026년 3월 30일 App Store에 처음 출시되었습니다. 이 리뷰는 스토어 게재 정보, 웹사이트, 사용 설명서, 개인정보 처리방침을 확인한 내용입니다.',
     metaDescription:
       'MemoryAI 리뷰: iPhone·Android용 무료 비공개 소스 오프라인 AI 채팅 앱. 편집 가능한 메모리, 문서 질의응답, 선택형 웹 검색과 개인정보를 정리했습니다.',
     twitterDescription:

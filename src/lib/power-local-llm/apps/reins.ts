@@ -54,12 +54,12 @@ export const app: ToolRecord = {
   compare: { offline: true, modelDownloads: true, visionInput: true },
   reviewSlug: 'reins-review',
   pqReview: {
-    date: '2026-10-30',
-    version: '2.3.3',
+    date: '2026-12-18',
+    version: '2.4.0',
     versionSourceUrl: 'https://apps.apple.com/us/app/id6739738501',
   },
   verdict: 'Best for iPhone and iPad owners who already run Ollama or LM Studio at home and want a free, login-free chat client that can also run MLX models offline, if they accept that the v2 app is closed source and that what the paid Pro tier unlocks is not documented.',
-  lastVerifiedDate: '2026-10-30',
-  lastUpstreamUpdate: '2026-10-21', // App Store currentVersionReleaseDate 2026-10-21T13:09:18Z (v2.3.3), read 2026-10-30
+  lastVerifiedDate: '2026-12-18',
+  lastUpstreamUpdate: '2026-12-12', // App Store currentVersionReleaseDate of 2.4.0, read 2026-12-18
   lastUpstreamUpdateSource: 'https://apps.apple.com/us/app/id6739738501',
 }

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 290" width="800" height="290" role="img" aria-label="하드웨어: 어떤 모델이 들어가는가" lang="ko">
+<title>하드웨어: 어떤 모델이 들어가는가</title>
+<metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/"><rdf:Description><dc:creator>PromptQuorum</dc:creator><dc:rights>© PromptQuorum — promptquorum.com</dc:rights><dc:source>https://www.promptquorum.com/power-local-llm/local-coding-llm-without-internet</dc:source><dc:title>하드웨어: 어떤 모델이 들어가는가</dc:title></rdf:Description></rdf:RDF></metadata>
+<rect width="800" height="290" fill="#FFFFFF"/>
+<text x="400" y="30" font-size="20" font-weight="700" fill="#1C1B1F" text-anchor="middle" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">하드웨어: 어떤 모델이 들어가는가</text>
+<text x="400" y="54" font-size="13" font-weight="400" fill="#49454F" text-anchor="middle" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">메모리별 노트북 칩과 그래픽 카드</text>
+<text x="30" y="85" font-size="12" font-weight="700" fill="#79747E" text-anchor="start" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">하드웨어</text>
+<text x="290" y="85" font-size="12" font-weight="700" fill="#79747E" text-anchor="start" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">Qwen3-Coder 30B (약 19 GB)</text>
+<text x="490" y="85" font-size="12" font-weight="700" fill="#79747E" text-anchor="start" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">예상</text>
+<line x1="18" y1="96" x2="782" y2="96" stroke="#E8DEF8" stroke-width="1.5"/>
+<rect x="18" y="98" width="764" height="32" rx="3" fill="#F7F2FA"/>
+<text x="30" y="118" font-size="12" font-weight="700" fill="#6750A4" text-anchor="start" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">MacBook Pro M5 Pro 또는 Max, 64 GB</text>
+<text x="290" y="118" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="start" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">들어감</text>
+<text x="490" y="118" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="start" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">Docker, 편집기, 브라우저에 가장 여유</text>
+<line x1="18" y1="130" x2="782" y2="130" stroke="#E8DEF8" stroke-width="1"/>
+<text x="30" y="150" font-size="12" font-weight="700" fill="#1C1B1F" text-anchor="start" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">Apple Silicon Mac, 32 GB</text>
+<text x="290" y="150" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="start" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">들어감</text>
+<text x="490" y="150" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="start" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">컨텍스트용으로 약 4–6 GB 남음</text>
+<line x1="18" y1="162" x2="782" y2="162" stroke="#E8DEF8" stroke-width="1"/>
+<text x="30" y="182" font-size="12" font-weight="700" fill="#1C1B1F" text-anchor="start" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">Apple Silicon Mac, 16 GB</text>
+<text x="290" y="182" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="start" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">들어가지 않음</text>
+<text x="490" y="182" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="start" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">짧은 컨텍스트로 Qwen2.5-Coder 7B 사용</text>
+<line x1="18" y1="194" x2="782" y2="194" stroke="#E8DEF8" stroke-width="1"/>
+<text x="30" y="214" font-size="12" font-weight="700" fill="#1C1B1F" text-anchor="start" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">VRAM 24 GB 노트북 GPU</text>
+<text x="290" y="214" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="start" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">들어감</text>
+<text x="490" y="214" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="start" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">예: RTX 5090 Laptop GPU</text>
+<line x1="18" y1="226" x2="782" y2="226" stroke="#E8DEF8" stroke-width="1"/>
+<text x="30" y="246" font-size="12" font-weight="700" fill="#1C1B1F" text-anchor="start" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">VRAM 16 GB 노트북 GPU</text>
+<text x="290" y="246" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="start" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">전부 들어가지 않음</text>
+<text x="490" y="246" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="start" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">일부가 느린 시스템 RAM으로 넘어감</text>
+<line x1="18" y1="258" x2="782" y2="258" stroke="#E8DEF8" stroke-width="1"/>
+<text x="782" y="278" font-size="10" fill="#79747E" text-anchor="end" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">promptquorum.com</text>
+</svg>

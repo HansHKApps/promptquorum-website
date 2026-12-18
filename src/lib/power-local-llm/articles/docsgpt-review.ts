@@ -151,7 +151,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Link": "[Pricing page](https://www.docsgpt.cloud/pricing)"
           }
         ],
-        "note": "The Docker route needs Docker Compose 2.24 or newer. A general minimum hardware specification was not found on the pages read on 18 December 2026."
+        "note": "The Docker route needs Docker Compose 2.24 or newer. A general minimum hardware specification was not found on the pages."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -1467,7 +1467,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "リンク": "[料金ページ](https://www.docsgpt.cloud/pricing)"
           }
         ],
-        "note": "Docker利用にはDocker Compose 2.24以降が必要です。2026年12月18日に確認したページには、一般的な最低ハードウェア要件は見当たりませんでした。"
+        "note": "Docker利用にはDocker Compose 2.24以降が必要です。確認したページには、一般的な最低ハードウェア要件は見当たりませんでした。"
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -2783,7 +2783,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "링크": "[가격 페이지](https://www.docsgpt.cloud/pricing)"
           }
         ],
-        "note": "Docker 방식은 Docker Compose 2.24 이상이 필요합니다. 2026년 12월 18일에 확인한 페이지에서는 일반적인 최소 하드웨어 사양을 찾지 못했습니다."
+        "note": "Docker 방식은 Docker Compose 2.24 이상이 필요합니다. 확인한 페이지에서는 일반적인 최소 하드웨어 사양을 찾지 못했습니다."
       },
       "atAGlance": {
         "id": "at-a-glance",

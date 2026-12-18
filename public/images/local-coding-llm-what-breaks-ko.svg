@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 290" width="800" height="290" role="img" aria-label="오프라인에서 안 되는 것과 해결법" lang="ko">
+<title>오프라인에서 안 되는 것과 해결법</title>
+<metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/"><rdf:Description><dc:creator>PromptQuorum</dc:creator><dc:rights>© PromptQuorum — promptquorum.com</dc:rights><dc:source>https://www.promptquorum.com/power-local-llm/local-coding-llm-without-internet</dc:source><dc:title>오프라인에서 안 되는 것과 해결법</dc:title></rdf:Description></rdf:RDF></metadata>
+<rect width="800" height="290" fill="#FFFFFF"/>
+<text x="400" y="30" font-size="20" font-weight="700" fill="#1C1B1F" text-anchor="middle" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">오프라인에서 안 되는 것과 해결법</text>
+<text x="400" y="54" font-size="13" font-weight="400" fill="#49454F" text-anchor="middle" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">연결을 끊기 전에 준비</text>
+<text x="30" y="85" font-size="12" font-weight="700" fill="#79747E" text-anchor="start" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">안 되는 것</text>
+<text x="310" y="85" font-size="12" font-weight="700" fill="#79747E" text-anchor="start" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">해결법</text>
+<line x1="18" y1="96" x2="782" y2="96" stroke="#E8DEF8" stroke-width="1.5"/>
+<rect x="18" y="98" width="764" height="32" rx="3" fill="#F7F2FA"/>
+<text x="30" y="118" font-size="12" font-weight="700" fill="#6750A4" text-anchor="start" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">새 패키지 설치</text>
+<text x="310" y="118" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="start" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">필요할 만한 의존성을 미리 캐시</text>
+<line x1="18" y1="130" x2="782" y2="130" stroke="#E8DEF8" stroke-width="1"/>
+<text x="30" y="150" font-size="12" font-weight="700" fill="#1C1B1F" text-anchor="start" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">모델보다 새로운 API</text>
+<text x="310" y="150" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="start" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">소스를 클론해 rg로 검색</text>
+<line x1="18" y1="162" x2="782" y2="162" stroke="#E8DEF8" stroke-width="1"/>
+<text x="30" y="182" font-size="12" font-weight="700" fill="#1C1B1F" text-anchor="start" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">OAuth와 API 로그인</text>
+<text x="310" y="182" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="start" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">출발 전에 로그인, 토큰은 만료될 수 있음</text>
+<line x1="18" y1="194" x2="782" y2="194" stroke="#E8DEF8" stroke-width="1"/>
+<text x="30" y="214" font-size="12" font-weight="700" fill="#1C1B1F" text-anchor="start" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">원격 서비스 대상 테스트</text>
+<text x="310" y="214" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="start" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">로컬 목과 녹화한 데이터를 사용</text>
+<line x1="18" y1="226" x2="782" y2="226" stroke="#E8DEF8" stroke-width="1"/>
+<text x="30" y="246" font-size="12" font-weight="700" fill="#1C1B1F" text-anchor="start" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">클라우드 이미지·글꼴·CDN</text>
+<text x="310" y="246" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="start" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">고정 파일을 저장소에 보관</text>
+<line x1="18" y1="258" x2="782" y2="258" stroke="#E8DEF8" stroke-width="1"/>
+<text x="782" y="278" font-size="10" fill="#79747E" text-anchor="end" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">promptquorum.com</text>
+</svg>

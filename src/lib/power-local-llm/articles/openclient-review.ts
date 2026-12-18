@@ -21,7 +21,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'OpenClient Review: Free Open-Source Chat App for iPhone and Mac',
     seoTitle: 'OpenClient Review: Open-Source iOS Chat App for Ollama',
     intro:
-      'OpenClient is a free, open-source chat app for iPhone, iPad and Mac from Arturo Carretero Calvo, an independent developer. Since version 1.8.0 it can run models on a compatible Apple device (Apple Intelligence or a downloaded MLX model), and it can also connect to an Ollama, LiteLLM, LM Studio or other OpenAI-compatible server that you run. This review reflects the App Store listing, the GitHub repository and the maker\'s website, privacy policy and terms, accessed on 18 December 2026.',
+      'OpenClient is a free, open-source chat app for iPhone, iPad and Mac from Arturo Carretero Calvo, an independent developer. Since version 1.8.0 it can run models on a compatible Apple device (Apple Intelligence or a downloaded MLX model), and it can also connect to an Ollama, LiteLLM, LM Studio or other OpenAI-compatible server that you run. This review reflects the App Store listing, the GitHub repository and the maker\'s website, privacy policy and terms.',
     metaDescription:
       'OpenClient review: a free, open-source iPhone, iPad and Mac chat app for on-device models or your own Ollama or LM Studio server. Privacy and limits.',
     twitterDescription:
@@ -280,10 +280,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Sources',
         items: [
-          '[OpenClient on the App Store](https://apps.apple.com/us/app/id6761379499) — version, update date, price, support tiers, requirements and release notes, accessed 18 December 2026.',
+          '[OpenClient on the App Store](https://apps.apple.com/us/app/id6761379499) — version, update date, price, support tiers, requirements and release notes.',
           '[OpenClient website](https://www.arturocarreterocalvo.com/openclient-llm/) — on-device models, supported servers and pricing statement.',
           '[OpenClient privacy policy](https://www.arturocarreterocalvo.com/openclient-llm/privacy.html) and [terms of use](https://www.arturocarreterocalvo.com/openclient-llm/terms) — data handling, third-party services and purchases; both dated 14 December 2026.',
-          '[artcc/openclient-llm on GitHub](https://github.com/artcc/openclient-llm) — README, AGPL v3.0 license, releases, roadmap link and contributor list, accessed 18 December 2026.',
+          '[artcc/openclient-llm on GitHub](https://github.com/artcc/openclient-llm) — README, AGPL v3.0 license, releases, roadmap link and contributor list.',
         ],
       },
       relatedReading: {
@@ -342,7 +342,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'OpenClient-Rezension: kostenlose Open-Source-Chat-App für iPhone und Mac',
     seoTitle: 'OpenClient-Rezension: Open-Source-Chat für iOS und Ollama',
     intro:
-      'OpenClient ist eine kostenlose, quelloffene Chat-App für iPhone, iPad und Mac von Arturo Carretero Calvo, einem unabhängigen Entwickler. Seit Version 1.8.0 kann sie Modelle auf einem kompatiblen Apple-Gerät ausführen (Apple Intelligence oder ein heruntergeladenes MLX-Modell) und sich außerdem mit einem Ollama-, LiteLLM-, LM-Studio- oder anderen OpenAI-kompatiblen Server verbinden, den Sie selbst betreiben. Diese Rezension beruht auf dem App-Store-Eintrag, dem GitHub-Repository sowie der Website, Datenschutzerklärung und den Nutzungsbedingungen des Entwicklers, geprüft am 18. Dezember 2026.',
+      'OpenClient ist eine kostenlose, quelloffene Chat-App für iPhone, iPad und Mac von Arturo Carretero Calvo, einem unabhängigen Entwickler. Seit Version 1.8.0 kann sie Modelle auf einem kompatiblen Apple-Gerät ausführen (Apple Intelligence oder ein heruntergeladenes MLX-Modell) und sich außerdem mit einem Ollama-, LiteLLM-, LM-Studio- oder anderen OpenAI-kompatiblen Server verbinden, den Sie selbst betreiben. Diese Rezension beruht auf dem App-Store-Eintrag, dem GitHub-Repository sowie der Website, Datenschutzerklärung und den Nutzungsbedingungen des Entwicklers.',
     metaDescription:
       'OpenClient-Rezension: kostenlose Open-Source-Chat-App für iPhone, iPad und Mac, mit Modellen auf dem Gerät oder eigenem Ollama- oder LM-Studio-Server.',
     twitterDescription:
@@ -604,10 +604,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Quellen',
         items: [
-          '[OpenClient im App Store](https://apps.apple.com/de/app/id6761379499) — Version, Aktualisierungsdatum, Preis, Unterstützungsstufen, Anforderungen und Versionshinweise, geprüft am 18. Dezember 2026.',
+          '[OpenClient im App Store](https://apps.apple.com/de/app/id6761379499) — Version, Aktualisierungsdatum, Preis, Unterstützungsstufen, Anforderungen und Versionshinweise.',
           '[OpenClient-Website](https://www.arturocarreterocalvo.com/openclient-llm/) — Modelle auf dem Gerät, unterstützte Server und Preisangabe.',
           '[Datenschutzerklärung](https://www.arturocarreterocalvo.com/openclient-llm/privacy.html) und [Nutzungsbedingungen](https://www.arturocarreterocalvo.com/openclient-llm/terms) — Datenverarbeitung, Drittdienste und Käufe; beide Stand 14. Dezember 2026.',
-          '[artcc/openclient-llm auf GitHub](https://github.com/artcc/openclient-llm) — README, Lizenz AGPL v3.0, Releases, Roadmap-Link und Mitwirkende, geprüft am 18. Dezember 2026.',
+          '[artcc/openclient-llm auf GitHub](https://github.com/artcc/openclient-llm) — README, Lizenz AGPL v3.0, Releases, Roadmap-Link und Mitwirkende.',
         ],
       },
       relatedReading: {
@@ -635,7 +635,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Análisis de OpenClient: app de chat open source para iPhone y Mac',
     seoTitle: 'Análisis de OpenClient: chat open source para iOS y Ollama',
     intro:
-      'OpenClient es una app de chat gratuita y de código abierto para iPhone, iPad y Mac de Arturo Carretero Calvo, un desarrollador independiente. Desde la versión 1.8.0 puede ejecutar modelos en un dispositivo Apple compatible (Apple Intelligence o un modelo MLX descargado) y también conectarse a un servidor Ollama, LiteLLM, LM Studio u otro compatible con OpenAI que tú administres. Este análisis se basa en la ficha de la App Store, el repositorio de GitHub y la web, la política de privacidad y los términos del desarrollador, consultados el 18 de diciembre de 2026.',
+      'OpenClient es una app de chat gratuita y de código abierto para iPhone, iPad y Mac de Arturo Carretero Calvo, un desarrollador independiente. Desde la versión 1.8.0 puede ejecutar modelos en un dispositivo Apple compatible (Apple Intelligence o un modelo MLX descargado) y también conectarse a un servidor Ollama, LiteLLM, LM Studio u otro compatible con OpenAI que tú administres. Este análisis se basa en la ficha de la App Store, el repositorio de GitHub y la web, la política de privacidad y los términos del desarrollador.',
     metaDescription:
       'OpenClient: app de chat gratuita y de código abierto para iPhone, iPad y Mac, con modelos en el dispositivo o tu servidor Ollama o LM Studio.',
     twitterDescription:
@@ -896,10 +896,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Fuentes',
         items: [
-          '[OpenClient en la App Store](https://apps.apple.com/es/app/id6761379499) — versión, fecha de actualización, precio, niveles de apoyo, requisitos y notas de versión, consultado el 18 de diciembre de 2026.',
+          '[OpenClient en la App Store](https://apps.apple.com/es/app/id6761379499) — versión, fecha de actualización, precio, niveles de apoyo, requisitos y notas de versión.',
           '[Web de OpenClient](https://www.arturocarreterocalvo.com/openclient-llm/) — modelos en el dispositivo, servidores compatibles y precio.',
           '[Política de privacidad](https://www.arturocarreterocalvo.com/openclient-llm/privacy.html) y [términos de uso](https://www.arturocarreterocalvo.com/openclient-llm/terms) — tratamiento de datos, servicios de terceros y compras; ambos del 14 de diciembre de 2026.',
-          '[artcc/openclient-llm en GitHub](https://github.com/artcc/openclient-llm) — README, licencia AGPL v3.0, versiones, enlace a la hoja de ruta y colaboradores, consultado el 18 de diciembre de 2026.',
+          '[artcc/openclient-llm en GitHub](https://github.com/artcc/openclient-llm) — README, licencia AGPL v3.0, versiones, enlace a la hoja de ruta y colaboradores.',
         ],
       },
       relatedReading: {
@@ -927,7 +927,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Avis OpenClient : chat open source gratuit pour iPhone et Mac',
     seoTitle: 'Avis OpenClient : chat open source pour iOS et Ollama',
     intro:
-      'OpenClient est une app de chat gratuite et open source pour iPhone, iPad et Mac, développée par Arturo Carretero Calvo, un développeur indépendant. Depuis la version 1.8.0, elle peut exécuter des modèles sur un appareil Apple compatible (Apple Intelligence ou un modèle MLX téléchargé) et se connecter à un serveur Ollama, LiteLLM, LM Studio ou compatible OpenAI que vous administrez. Cet avis s’appuie sur la fiche App Store, le dépôt GitHub ainsi que le site, la politique de confidentialité et les conditions du développeur, consultés le 18 décembre 2026.',
+      'OpenClient est une app de chat gratuite et open source pour iPhone, iPad et Mac, développée par Arturo Carretero Calvo, un développeur indépendant. Depuis la version 1.8.0, elle peut exécuter des modèles sur un appareil Apple compatible (Apple Intelligence ou un modèle MLX téléchargé) et se connecter à un serveur Ollama, LiteLLM, LM Studio ou compatible OpenAI que vous administrez. Cet avis s’appuie sur la fiche App Store, le dépôt GitHub ainsi que le site, la politique de confidentialité et les conditions du développeur.',
     metaDescription:
       'OpenClient : app de chat gratuite et open source pour iPhone, iPad et Mac, avec modèles sur l’appareil ou votre serveur Ollama ou LM Studio.',
     twitterDescription:
@@ -1188,10 +1188,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Sources',
         items: [
-          '[OpenClient sur l’App Store](https://apps.apple.com/fr/app/id6761379499) — version, date de mise à jour, prix, formules de soutien, configuration requise et notes de version, consulté le 18 décembre 2026.',
+          '[OpenClient sur l’App Store](https://apps.apple.com/fr/app/id6761379499) — version, date de mise à jour, prix, formules de soutien, configuration requise et notes de version.',
           '[Site d’OpenClient](https://www.arturocarreterocalvo.com/openclient-llm/) — modèles sur l’appareil, serveurs pris en charge et tarification.',
           '[Politique de confidentialité](https://www.arturocarreterocalvo.com/openclient-llm/privacy.html) et [conditions d’utilisation](https://www.arturocarreterocalvo.com/openclient-llm/terms) — données, services tiers et achats ; datées du 14 décembre 2026.',
-          '[artcc/openclient-llm sur GitHub](https://github.com/artcc/openclient-llm) — README, licence AGPL v3.0, versions, lien vers la feuille de route et contributeurs, consulté le 18 décembre 2026.',
+          '[artcc/openclient-llm sur GitHub](https://github.com/artcc/openclient-llm) — README, licence AGPL v3.0, versions, lien vers la feuille de route et contributeurs.',
         ],
       },
       relatedReading: {
@@ -1219,7 +1219,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'OpenClientレビュー：iPhoneとMacの無料オープンソースチャットアプリ',
     seoTitle: 'OpenClientレビュー：iOS向けOSSチャット',
     intro:
-      'OpenClientは、個人開発者Arturo Carretero Calvo氏による、iPhone・iPad・Mac向けの無料オープンソースチャットアプリです。バージョン1.8.0以降、対応するApple端末上でモデル（Apple IntelligenceまたはダウンロードしたMLXモデル）を実行でき、ご自身で運用するOllama、LiteLLM、LM Studio、その他のOpenAI互換サーバーにも接続できます。本レビューはApp Storeの掲載情報、GitHubリポジトリ、開発者のサイト・プライバシーポリシー・利用規約を2026年12月18日に確認した内容に基づきます。',
+      'OpenClientは、個人開発者Arturo Carretero Calvo氏による、iPhone・iPad・Mac向けの無料オープンソースチャットアプリです。バージョン1.8.0以降、対応するApple端末上でモデル（Apple IntelligenceまたはダウンロードしたMLXモデル）を実行でき、ご自身で運用するOllama、LiteLLM、LM Studio、その他のOpenAI互換サーバーにも接続できます。本レビューはApp Storeの掲載情報、GitHubリポジトリ、開発者のサイト・プライバシーポリシー・利用規約を確認した内容に基づきます。',
     metaDescription:
       'OpenClientレビュー：端末上のモデルでも、自分のOllamaやLM Studioサーバーでも使える無料のiPhone・iPad・Mac用OSSチャットアプリ。',
     twitterDescription:
@@ -1479,10 +1479,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: '出典',
         items: [
-          '[App StoreのOpenClient](https://apps.apple.com/jp/app/id6761379499) — バージョン、更新日、価格、支援プラン、要件、リリースノート（2026年12月18日確認）。',
+          '[App StoreのOpenClient](https://apps.apple.com/jp/app/id6761379499) — バージョン、更新日、価格、支援プラン、要件、リリースノート。',
           '[OpenClient公式サイト](https://www.arturocarreterocalvo.com/openclient-llm/) — 端末上のモデル、対応サーバー、料金の説明。',
           '[プライバシーポリシー](https://www.arturocarreterocalvo.com/openclient-llm/privacy.html)と[利用規約](https://www.arturocarreterocalvo.com/openclient-llm/terms) — データの扱い、外部サービス、購入（いずれも2026年12月14日付）。',
-          '[GitHubのartcc/openclient-llm](https://github.com/artcc/openclient-llm) — README、AGPL v3.0ライセンス、リリース、ロードマップ、貢献者（2026年12月18日確認）。',
+          '[GitHubのartcc/openclient-llm](https://github.com/artcc/openclient-llm) — README、AGPL v3.0ライセンス、リリース、ロードマップ、貢献者。',
         ],
       },
       relatedReading: {
@@ -1510,7 +1510,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Análise do OpenClient: app de chat open source para iPhone e Mac',
     seoTitle: 'Análise do OpenClient: chat open source para iOS e Ollama',
     intro:
-      'O OpenClient é um app de chat gratuito e de código aberto para iPhone, iPad e Mac, de Arturo Carretero Calvo, um desenvolvedor independente. Desde a versão 1.8.0, ele pode executar modelos em um aparelho Apple compatível (Apple Intelligence ou um modelo MLX baixado) e também se conectar a um servidor Ollama, LiteLLM, LM Studio ou outro compatível com OpenAI que você administra. Esta análise se baseia na página da App Store, no repositório do GitHub e no site, na política de privacidade e nos termos do desenvolvedor, consultados em 18 de dezembro de 2026.',
+      'O OpenClient é um app de chat gratuito e de código aberto para iPhone, iPad e Mac, de Arturo Carretero Calvo, um desenvolvedor independente. Desde a versão 1.8.0, ele pode executar modelos em um aparelho Apple compatível (Apple Intelligence ou um modelo MLX baixado) e também se conectar a um servidor Ollama, LiteLLM, LM Studio ou outro compatível com OpenAI que você administra. Esta análise se baseia na página da App Store, no repositório do GitHub e no site, na política de privacidade e nos termos do desenvolvedor.',
     metaDescription:
       'OpenClient: app de chat grátis e de código aberto para iPhone, iPad e Mac, com modelos no aparelho ou no seu servidor Ollama ou LM Studio. Veja limites.',
     twitterDescription:
@@ -1771,10 +1771,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Fontes',
         items: [
-          '[OpenClient na App Store](https://apps.apple.com/br/app/id6761379499) — versão, data de atualização, preço, níveis de apoio, requisitos e notas da versão, consultado em 18 de dezembro de 2026.',
+          '[OpenClient na App Store](https://apps.apple.com/br/app/id6761379499) — versão, data de atualização, preço, níveis de apoio, requisitos e notas da versão.',
           '[Site do OpenClient](https://www.arturocarreterocalvo.com/openclient-llm/) — modelos no aparelho, servidores compatíveis e preço.',
           '[Política de privacidade](https://www.arturocarreterocalvo.com/openclient-llm/privacy.html) e [termos de uso](https://www.arturocarreterocalvo.com/openclient-llm/terms) — dados, serviços de terceiros e compras; ambos de 14 de dezembro de 2026.',
-          '[artcc/openclient-llm no GitHub](https://github.com/artcc/openclient-llm) — README, licença AGPL v3.0, releases, link do roadmap e colaboradores, consultado em 18 de dezembro de 2026.',
+          '[artcc/openclient-llm no GitHub](https://github.com/artcc/openclient-llm) — README, licença AGPL v3.0, releases, link do roadmap e colaboradores.',
         ],
       },
       relatedReading: {
@@ -2217,7 +2217,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '获取方式': '[GitHub](https://github.com/artcc/openclient-llm)（AGPL v3.0）',
           },
         ],
-        note: '评测版本：1.8.0，App Store 显示更新于 2026年12月18日（GitHub 列有 12月15日的 Mac 版 1.8.5）。应用免费，任何功能都无需购买。可选支持（美国区商店，2026年12月18日核对）：打赏 2.99、3.99 或 8.99 美元，或订阅每月 2.99 美元、每年 8.99 美元。',
+        note: '评测版本：1.8.0，App Store 显示更新于 2026年12月18日（GitHub 列有 12月15日的 Mac 版 1.8.5）。应用免费，任何功能都无需购买。可选支持（美国区商店）：打赏 2.99、3.99 或 8.99 美元，或订阅每月 2.99 美元、每年 8.99 美元。',
       },
       onDevice: {
         id: 'on-device-models',
@@ -2353,10 +2353,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: '来源',
         items: [
-          '[App Store 上的 OpenClient](https://apps.apple.com/us/app/id6761379499) — 版本、更新日期、价格、支持档位、系统要求和版本说明，2026年12月18日核对。',
+          '[App Store 上的 OpenClient](https://apps.apple.com/us/app/id6761379499) — 版本、更新日期、价格、支持档位、系统要求和版本说明。',
           '[OpenClient 网站](https://www.arturocarreterocalvo.com/openclient-llm/) — 设备端模型、支持的服务器和收费说明。',
           '[隐私政策](https://www.arturocarreterocalvo.com/openclient-llm/privacy.html)和[使用条款](https://www.arturocarreterocalvo.com/openclient-llm/terms) — 数据处理、第三方服务和购买；均为 2026年12月14日版。',
-          '[GitHub 上的 artcc/openclient-llm](https://github.com/artcc/openclient-llm) — README、AGPL v3.0 许可证、版本发布、路线图链接和贡献者，2026年12月18日核对。',
+          '[GitHub 上的 artcc/openclient-llm](https://github.com/artcc/openclient-llm) — README、AGPL v3.0 许可证、版本发布、路线图链接和贡献者。',
         ],
       },
       relatedReading: {
@@ -2384,7 +2384,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'OpenClient 리뷰: iPhone과 Mac용 무료 오픈소스 채팅 앱',
     seoTitle: 'OpenClient 리뷰: iOS용 오픈소스 Ollama 채팅 앱',
     intro:
-      'OpenClient는 개인 개발자 Arturo Carretero Calvo가 만든 iPhone, iPad, Mac용 무료 오픈소스 채팅 앱입니다. 1.8.0 버전부터 호환 Apple 기기에서 모델(Apple Intelligence 또는 내려받은 MLX 모델)을 실행할 수 있고, 직접 운영하는 Ollama, LiteLLM, LM Studio 또는 OpenAI 호환 서버에도 연결할 수 있습니다. 이 리뷰는 App Store 등록 정보, GitHub 저장소, 개발자 웹사이트, 개인정보 처리방침, 이용 약관을 2026년 12월 18일에 확인한 내용을 바탕으로 합니다.',
+      'OpenClient는 개인 개발자 Arturo Carretero Calvo가 만든 iPhone, iPad, Mac용 무료 오픈소스 채팅 앱입니다. 1.8.0 버전부터 호환 Apple 기기에서 모델(Apple Intelligence 또는 내려받은 MLX 모델)을 실행할 수 있고, 직접 운영하는 Ollama, LiteLLM, LM Studio 또는 OpenAI 호환 서버에도 연결할 수 있습니다. 이 리뷰는 App Store 등록 정보, GitHub 저장소, 개발자 웹사이트, 개인정보 처리방침, 이용 약관을 확인한 내용을 바탕으로 합니다.',
     metaDescription:
       'OpenClient 리뷰: 기기 내 모델이나 직접 운영하는 Ollama·LM Studio 서버를 쓰는 iPhone·iPad·Mac용 무료 오픈소스 채팅 앱. 개인정보와 한계 정리.',
     twitterDescription:
@@ -2644,10 +2644,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: '출처',
         items: [
-          '[App Store의 OpenClient](https://apps.apple.com/kr/app/id6761379499) — 버전, 업데이트 날짜, 가격, 후원 단계, 요구 사항, 릴리스 노트, 2026년 12월 18일 확인.',
+          '[App Store의 OpenClient](https://apps.apple.com/kr/app/id6761379499) — 버전, 업데이트 날짜, 가격, 후원 단계, 요구 사항, 릴리스 노트.',
           '[OpenClient 웹사이트](https://www.arturocarreterocalvo.com/openclient-llm/) — 기기 내 모델, 지원 서버, 요금 안내.',
           '[개인정보 처리방침](https://www.arturocarreterocalvo.com/openclient-llm/privacy.html) 및 [이용 약관](https://www.arturocarreterocalvo.com/openclient-llm/terms) — 데이터 처리, 제3자 서비스, 구매. 모두 2026년 12월 14일자.',
-          '[GitHub의 artcc/openclient-llm](https://github.com/artcc/openclient-llm) — README, AGPL v3.0 라이선스, 릴리스, 로드맵 링크, 기여자, 2026년 12월 18일 확인.',
+          '[GitHub의 artcc/openclient-llm](https://github.com/artcc/openclient-llm) — README, AGPL v3.0 라이선스, 릴리스, 로드맵 링크, 기여자.',
         ],
       },
       relatedReading: {

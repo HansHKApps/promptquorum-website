@@ -18,7 +18,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "heroImage": "/images/picoclaw-review-hero-en.webp",
     "title": "PicoClaw Review: Open-Source Agent for Local AI on Small Devices",
     "seoTitle": "PicoClaw Review: Agent for Local AI, Android APK, Ollama",
-    "intro": "PicoClaw is a free, MIT-licensed personal AI agent written in Go by the hardware company Sipeed. It is meant to run on low-cost Linux boards, old Android phones and ordinary desktops, and it forwards your requests to a language model you choose: a cloud provider, or your own Ollama or vLLM server. This review is based on [picoclaw.io](https://picoclaw.io), the [GitHub repository](https://github.com/sipeed/picoclaw) and the project documentation, checked on 18 December 2026; PromptQuorum has not tested PicoClaw hands-on.",
+    "intro": "PicoClaw is a free, MIT-licensed personal AI agent written in Go by the hardware company Sipeed. It is meant to run on low-cost Linux boards, old Android phones and ordinary desktops, and it forwards your requests to a language model you choose: a cloud provider, or your own Ollama or vLLM server. This review is based on [picoclaw.io](https://picoclaw.io), the [GitHub repository](https://github.com/sipeed/picoclaw) and the project documentation; PromptQuorum has not tested PicoClaw hands-on.",
     "metaDescription": "PicoClaw review: free MIT-licensed Go agent for local AI with Ollama or vLLM, or cloud models. Android APK, setup, security reports, maintenance status.",
     "twitterDescription": "PicoClaw review: a small open-source agent from Sipeed that connects chat apps to your own local AI server (Ollama or vLLM) or a cloud model. What the sources confirm and what they do not.",
     "audience": "Tinkerers with a Raspberry Pi, a RISC-V board, a spare Android phone or a home server who want a lightweight AI assistant and need to know what PicoClaw does, what it needs and what the sources leave open.",
@@ -152,7 +152,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "This review is based on picoclaw.io, the GitHub repository and the documentation site, checked on 18 December 2026. PromptQuorum has not installed, run or benchmarked PicoClaw, so speed, memory use and answer quality are not assessed."
+            "text": "This review is based on picoclaw.io, the GitHub repository and the documentation site. PromptQuorum has not installed, run or benchmarked PicoClaw, so speed, memory use and answer quality are not assessed."
           }
         ]
       },
@@ -421,14 +421,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "sources",
         "title": "Sources",
         "items": [
-          "[PicoClaw website](https://picoclaw.io) — product overview, FAQ, hardware figures and footer links, checked 18 December 2026.",
-          "[PicoClaw download page](https://picoclaw.io/download) — download sources and the onboarding command, checked 18 December 2026.",
-          "[PicoClaw on GitHub](https://github.com/sipeed/picoclaw) — README, MIT licence, security notice and commit history, checked 18 December 2026.",
-          "[PicoClaw releases](https://github.com/sipeed/picoclaw/releases) — version 0.3.1 of 3 July 2026 and its file list, checked 18 December 2026.",
-          "[PicoClaw documentation](https://docs.picoclaw.io) — chat channels, Android installation and configuration guides, checked 18 December 2026.",
-          "[National Vulnerability Database](https://nvd.nist.gov/vuln/detail/CVE-2026-36045) — the CVE records named above, checked 18 December 2026.",
-          "[Pull request 3500](https://github.com/sipeed/picoclaw/pull/3500) — report that the command filter can still be bypassed, open when checked on 18 December 2026.",
-          "[agent.go in PicoClaw 0.3.1](https://github.com/sipeed/picoclaw/blob/v0.3.1/pkg/agent/agent.go) — the reload code for approval hooks, checked 18 December 2026."
+          "[PicoClaw website](https://picoclaw.io) — product overview, FAQ, hardware figures and footer links.",
+          "[PicoClaw download page](https://picoclaw.io/download) — download sources and the onboarding command.",
+          "[PicoClaw on GitHub](https://github.com/sipeed/picoclaw) — README, MIT licence, security notice and commit history.",
+          "[PicoClaw releases](https://github.com/sipeed/picoclaw/releases) — version 0.3.1 of 3 July 2026 and its file list.",
+          "[PicoClaw documentation](https://docs.picoclaw.io) — chat channels, Android installation and configuration guides.",
+          "[National Vulnerability Database](https://nvd.nist.gov/vuln/detail/CVE-2026-36045) — the CVE records named above.",
+          "[Pull request 3500](https://github.com/sipeed/picoclaw/pull/3500) — report that the command filter can still be bypassed, open when.",
+          "[agent.go in PicoClaw 0.3.1](https://github.com/sipeed/picoclaw/blob/v0.3.1/pkg/agent/agent.go) — the reload code for approval hooks."
         ]
       },
       "relatedReading": {
@@ -525,7 +525,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "heroImage": "/images/picoclaw-review-hero-de.webp",
     "title": "PicoClaw-Rezension: Open-Source-Agent für lokale KI auf kleinen Geräten",
     "seoTitle": "PicoClaw-Rezension: Agent für lokale KI, Android-APK",
-    "intro": "PicoClaw ist ein kostenloser, MIT-lizenzierter persönlicher KI-Agent, den das Hardwareunternehmen Sipeed in Go geschrieben hat. Er soll auf günstigen Linux-Boards, alten Android-Smartphones und normalen Desktop-Rechnern laufen und leitet Ihre Anfragen an ein Sprachmodell Ihrer Wahl weiter: einen Cloud-Anbieter oder Ihren eigenen Ollama- oder vLLM-Server. Diese Rezension stützt sich auf [picoclaw.io](https://picoclaw.io), das [GitHub-Repository](https://github.com/sipeed/picoclaw) und die Projektdokumentation, geprüft am 18. Dezember 2026; PromptQuorum hat PicoClaw nicht selbst getestet.",
+    "intro": "PicoClaw ist ein kostenloser, MIT-lizenzierter persönlicher KI-Agent, den das Hardwareunternehmen Sipeed in Go geschrieben hat. Er soll auf günstigen Linux-Boards, alten Android-Smartphones und normalen Desktop-Rechnern laufen und leitet Ihre Anfragen an ein Sprachmodell Ihrer Wahl weiter: einen Cloud-Anbieter oder Ihren eigenen Ollama- oder vLLM-Server. Diese Rezension stützt sich auf [picoclaw.io](https://picoclaw.io), das [GitHub-Repository](https://github.com/sipeed/picoclaw) und die Projektdokumentation; PromptQuorum hat PicoClaw nicht selbst getestet.",
     "metaDescription": "PicoClaw-Rezension: kostenloser Go-Agent für lokale KI mit Ollama oder vLLM, auch mit Cloud-Modellen. Android-APK, Einrichtung, Sicherheit und Pflegestand.",
     "twitterDescription": "PicoClaw-Rezension: ein kleiner Open-Source-Agent von Sipeed, der Chat-Apps mit Ihrem eigenen Server für lokale KI (Ollama oder vLLM) oder einem Cloud-Modell verbindet. Was die Quellen bestätigen und was nicht.",
     "audience": "Bastler mit Raspberry Pi, RISC-V-Board, ausrangiertem Android-Smartphone oder Heimserver, die einen schlanken KI-Assistenten suchen und wissen möchten, was PicoClaw kann, was es braucht und was die Quellen offenlassen.",
@@ -658,7 +658,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Diese Rezension stützt sich auf picoclaw.io, das GitHub-Repository und die Dokumentationsseite, geprüft am 18. Dezember 2026. PromptQuorum hat PicoClaw weder installiert noch ausgeführt oder gemessen; Geschwindigkeit, Speicherbedarf und Antwortqualität werden daher nicht bewertet."
+            "text": "Diese Rezension stützt sich auf picoclaw.io, das GitHub-Repository und die Dokumentationsseite. PromptQuorum hat PicoClaw weder installiert noch ausgeführt oder gemessen; Geschwindigkeit, Speicherbedarf und Antwortqualität werden daher nicht bewertet."
           }
         ]
       },
@@ -927,14 +927,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "sources",
         "title": "Quellen",
         "items": [
-          "[PicoClaw-Website](https://picoclaw.io) — Produktübersicht, FAQ, Hardwareangaben und Fußzeilenlinks, geprüft am 18. Dezember 2026.",
-          "[PicoClaw-Download-Seite](https://picoclaw.io/download) — Bezugsquellen und Onboarding-Befehl, geprüft am 18. Dezember 2026.",
-          "[PicoClaw auf GitHub](https://github.com/sipeed/picoclaw) — README, MIT-Lizenz, Sicherheitshinweis und Commit-Verlauf, geprüft am 18. Dezember 2026.",
-          "[PicoClaw-Releases](https://github.com/sipeed/picoclaw/releases) — Version 0.3.1 vom 3. Juli 2026 und ihre Dateiliste, geprüft am 18. Dezember 2026.",
-          "[PicoClaw-Dokumentation](https://docs.picoclaw.io) — Chat-Kanäle, Android-Installation und Konfigurationsanleitungen, geprüft am 18. Dezember 2026.",
-          "[National Vulnerability Database](https://nvd.nist.gov/vuln/detail/CVE-2026-36045) — die oben genannten CVE-Einträge, geprüft am 18. Dezember 2026.",
+          "[PicoClaw-Website](https://picoclaw.io) — Produktübersicht, FAQ, Hardwareangaben und Fußzeilenlinks.",
+          "[PicoClaw-Download-Seite](https://picoclaw.io/download) — Bezugsquellen und Onboarding-Befehl.",
+          "[PicoClaw auf GitHub](https://github.com/sipeed/picoclaw) — README, MIT-Lizenz, Sicherheitshinweis und Commit-Verlauf.",
+          "[PicoClaw-Releases](https://github.com/sipeed/picoclaw/releases) — Version 0.3.1 vom 3. Juli 2026 und ihre Dateiliste.",
+          "[PicoClaw-Dokumentation](https://docs.picoclaw.io) — Chat-Kanäle, Android-Installation und Konfigurationsanleitungen.",
+          "[National Vulnerability Database](https://nvd.nist.gov/vuln/detail/CVE-2026-36045) — die oben genannten CVE-Einträge.",
           "[Pull Request 3500](https://github.com/sipeed/picoclaw/pull/3500) — Meldung, dass sich der Befehlsfilter weiterhin umgehen lässt, bei der Prüfung am 18. Dezember 2026 offen.",
-          "[agent.go in PicoClaw 0.3.1](https://github.com/sipeed/picoclaw/blob/v0.3.1/pkg/agent/agent.go) — der Code zum Neuladen der Freigabe-Hooks, geprüft am 18. Dezember 2026."
+          "[agent.go in PicoClaw 0.3.1](https://github.com/sipeed/picoclaw/blob/v0.3.1/pkg/agent/agent.go) — der Code zum Neuladen der Freigabe-Hooks."
         ]
       },
       "relatedReading": {
@@ -1091,7 +1091,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Esta reseña se basa en picoclaw.io, el repositorio de GitHub y el sitio de documentación, comprobados el 18 de diciembre de 2026. PromptQuorum no ha instalado, ejecutado ni medido PicoClaw, así que no se evalúan la velocidad, el uso de memoria ni la calidad de las respuestas."
+            "text": "Esta reseña se basa en picoclaw.io, el repositorio de GitHub y el sitio de documentación. PromptQuorum no ha instalado, ejecutado ni medido PicoClaw, así que no se evalúan la velocidad, el uso de memoria ni la calidad de las respuestas."
           }
         ]
       },
@@ -1360,14 +1360,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "sources",
         "title": "Fuentes",
         "items": [
-          "[Sitio web de PicoClaw](https://picoclaw.io) — resumen del producto, preguntas frecuentes, cifras de hardware y enlaces del pie, comprobado el 18 de diciembre de 2026.",
-          "[Página de descargas de PicoClaw](https://picoclaw.io/download) — fuentes de descarga y comando de onboarding, comprobada el 18 de diciembre de 2026.",
-          "[PicoClaw en GitHub](https://github.com/sipeed/picoclaw) — README, licencia MIT, aviso de seguridad e historial de commits, comprobado el 18 de diciembre de 2026.",
-          "[Versiones de PicoClaw](https://github.com/sipeed/picoclaw/releases) — versión 0.3.1 del 3 de julio de 2026 y su lista de archivos, comprobado el 18 de diciembre de 2026.",
-          "[Documentación de PicoClaw](https://docs.picoclaw.io) — canales de chat, instalación en Android y guías de configuración, comprobada el 18 de diciembre de 2026.",
-          "[National Vulnerability Database](https://nvd.nist.gov/vuln/detail/CVE-2026-36045) — las entradas CVE citadas arriba, comprobado el 18 de diciembre de 2026.",
+          "[Sitio web de PicoClaw](https://picoclaw.io) — resumen del producto, preguntas frecuentes, cifras de hardware y enlaces del pie.",
+          "[Página de descargas de PicoClaw](https://picoclaw.io/download) — fuentes de descarga y comando de onboarding.",
+          "[PicoClaw en GitHub](https://github.com/sipeed/picoclaw) — README, licencia MIT, aviso de seguridad e historial de commits.",
+          "[Versiones de PicoClaw](https://github.com/sipeed/picoclaw/releases) — versión 0.3.1 del 3 de julio de 2026 y su lista de archivos.",
+          "[Documentación de PicoClaw](https://docs.picoclaw.io) — canales de chat, instalación en Android y guías de configuración.",
+          "[National Vulnerability Database](https://nvd.nist.gov/vuln/detail/CVE-2026-36045) — las entradas CVE citadas arriba.",
           "[Pull request 3500](https://github.com/sipeed/picoclaw/pull/3500) — aviso de que el filtro de comandos aún puede saltarse, abierto al comprobarlo el 18 de diciembre de 2026.",
-          "[agent.go en PicoClaw 0.3.1](https://github.com/sipeed/picoclaw/blob/v0.3.1/pkg/agent/agent.go) — el código de recarga de los hooks de aprobación, comprobado el 18 de diciembre de 2026."
+          "[agent.go en PicoClaw 0.3.1](https://github.com/sipeed/picoclaw/blob/v0.3.1/pkg/agent/agent.go) — el código de recarga de los hooks de aprobación."
         ]
       },
       "relatedReading": {
@@ -1392,7 +1392,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "heroImage": "/images/picoclaw-review-hero-fr.webp",
     "title": "PicoClaw, avis : agent open source pour l’IA locale sur petits appareils",
     "seoTitle": "PicoClaw, avis : agent open source pour l’IA locale",
-    "intro": "PicoClaw est un agent IA personnel gratuit, sous licence MIT, écrit en Go par l’entreprise de matériel Sipeed. Il est conçu pour tourner sur des cartes Linux bon marché, de vieux téléphones Android et des ordinateurs de bureau ordinaires, et il transmet vos requêtes à un modèle de langage de votre choix : un fournisseur cloud ou votre propre serveur Ollama ou vLLM. Cet avis s’appuie sur [picoclaw.io](https://picoclaw.io), le [dépôt GitHub](https://github.com/sipeed/picoclaw) et la documentation du projet, consultés le 18 décembre 2026 ; PromptQuorum n’a pas testé PicoClaw en pratique.",
+    "intro": "PicoClaw est un agent IA personnel gratuit, sous licence MIT, écrit en Go par l’entreprise de matériel Sipeed. Il est conçu pour tourner sur des cartes Linux bon marché, de vieux téléphones Android et des ordinateurs de bureau ordinaires, et il transmet vos requêtes à un modèle de langage de votre choix : un fournisseur cloud ou votre propre serveur Ollama ou vLLM. Cet avis s’appuie sur [picoclaw.io](https://picoclaw.io), le [dépôt GitHub](https://github.com/sipeed/picoclaw) et la documentation du projet ; PromptQuorum n’a pas testé PicoClaw en pratique.",
     "metaDescription": "PicoClaw, notre avis : agent gratuit en Go pour l’IA locale avec Ollama ou vLLM, ou des modèles cloud. APK Android, installation, sécurité, maintenance.",
     "twitterDescription": "PicoClaw, notre avis : un petit agent open source de Sipeed qui relie des applications de chat à votre propre serveur d’IA locale (Ollama ou vLLM) ou à un modèle cloud. Ce que les sources confirment ou non.",
     "audience": "Bricoleurs disposant d’un Raspberry Pi, d’une carte RISC-V, d’un vieux téléphone Android ou d’un serveur domestique, qui veulent un assistant IA léger et souhaitent savoir ce que fait PicoClaw, ce qu’il exige et ce que les sources laissent ouvert.",
@@ -1524,7 +1524,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Cet avis s’appuie sur picoclaw.io, le dépôt GitHub et le site de documentation, consultés le 18 décembre 2026. PromptQuorum n’a ni installé, ni exécuté, ni mesuré PicoClaw : la vitesse, la consommation de mémoire et la qualité des réponses ne sont donc pas évaluées."
+            "text": "Cet avis s’appuie sur picoclaw.io, le dépôt GitHub et le site de documentation. PromptQuorum n’a ni installé, ni exécuté, ni mesuré PicoClaw : la vitesse, la consommation de mémoire et la qualité des réponses ne sont donc pas évaluées."
           }
         ]
       },
@@ -1793,14 +1793,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "sources",
         "title": "Sources",
         "items": [
-          "[Site de PicoClaw](https://picoclaw.io) — présentation du produit, FAQ, chiffres matériels et liens de pied de page, consulté le 18 décembre 2026.",
-          "[Page de téléchargement de PicoClaw](https://picoclaw.io/download) — sources de téléchargement et commande d’onboarding, consultée le 18 décembre 2026.",
-          "[PicoClaw sur GitHub](https://github.com/sipeed/picoclaw) — README, licence MIT, avis de sécurité et historique des commits, consulté le 18 décembre 2026.",
-          "[Versions de PicoClaw](https://github.com/sipeed/picoclaw/releases) — version 0.3.1 du 3 juillet 2026 et sa liste de fichiers, consulté le 18 décembre 2026.",
-          "[Documentation de PicoClaw](https://docs.picoclaw.io) — canaux de chat, installation Android et guides de configuration, consultée le 18 décembre 2026.",
-          "[National Vulnerability Database](https://nvd.nist.gov/vuln/detail/CVE-2026-36045) — les entrées CVE citées ci-dessus, consulté le 18 décembre 2026.",
+          "[Site de PicoClaw](https://picoclaw.io) — présentation du produit, FAQ, chiffres matériels et liens de pied de page.",
+          "[Page de téléchargement de PicoClaw](https://picoclaw.io/download) — sources de téléchargement et commande d’onboarding.",
+          "[PicoClaw sur GitHub](https://github.com/sipeed/picoclaw) — README, licence MIT, avis de sécurité et historique des commits.",
+          "[Versions de PicoClaw](https://github.com/sipeed/picoclaw/releases) — version 0.3.1 du 3 juillet 2026 et sa liste de fichiers.",
+          "[Documentation de PicoClaw](https://docs.picoclaw.io) — canaux de chat, installation Android et guides de configuration.",
+          "[National Vulnerability Database](https://nvd.nist.gov/vuln/detail/CVE-2026-36045) — les entrées CVE citées ci-dessus.",
           "[Pull request 3500](https://github.com/sipeed/picoclaw/pull/3500) — signalement d’un contournement encore possible du filtre de commandes, ouverte lors de la consultation le 18 décembre 2026.",
-          "[agent.go dans PicoClaw 0.3.1](https://github.com/sipeed/picoclaw/blob/v0.3.1/pkg/agent/agent.go) — le code de rechargement des hooks d’approbation, consulté le 18 décembre 2026."
+          "[agent.go dans PicoClaw 0.3.1](https://github.com/sipeed/picoclaw/blob/v0.3.1/pkg/agent/agent.go) — le code de rechargement des hooks d’approbation."
         ]
       },
       "relatedReading": {
@@ -1825,7 +1825,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "heroImage": "/images/picoclaw-review-hero-ja.webp",
     "title": "PicoClawレビュー：小型デバイスのローカルAI向けオープンソースエージェント",
     "seoTitle": "PicoClawレビュー：ローカルAI向けGo製エージェント",
-    "intro": "PicoClawは、ハードウェア企業Sipeedが Go 言語で開発した、無料のMITライセンスの個人用AIエージェントです。低価格のLinuxボード、古いAndroidスマートフォン、一般的なデスクトップPCで動作するよう作られており、リクエストを自分で選んだ言語モデル（クラウドプロバイダー、または自分のOllamaやvLLMサーバー）に転送します。このレビューは、[picoclaw.io](https://picoclaw.io)、[GitHubリポジトリ](https://github.com/sipeed/picoclaw)、プロジェクトのドキュメントに基づいており、2026年12月18日に確認しました。PromptQuorumはPicoClawを実際には試していません。",
+    "intro": "PicoClawは、ハードウェア企業Sipeedが Go 言語で開発した、無料のMITライセンスの個人用AIエージェントです。低価格のLinuxボード、古いAndroidスマートフォン、一般的なデスクトップPCで動作するよう作られており、リクエストを自分で選んだ言語モデル（クラウドプロバイダー、または自分のOllamaやvLLMサーバー）に転送します。このレビューは、[picoclaw.io](https://picoclaw.io)、[GitHubリポジトリ](https://github.com/sipeed/picoclaw)、プロジェクトのドキュメントに基づいており、確認しました。PromptQuorumはPicoClawを実際には試していません。",
     "metaDescription": "PicoClawレビュー：OllamaやvLLMのローカルAIにもクラウドにも接続できる、Go製の無料エージェント。Android版APK、導入方法、セキュリティ報告、保守状況をまとめます。",
     "twitterDescription": "PicoClawレビュー：チャットアプリを自分のローカルAIサーバー（OllamaやvLLM）やクラウドモデルにつなぐ、Sipeedの小型オープンソースエージェント。情報源で確認できた点とできない点。",
     "audience": "Raspberry Pi、RISC-Vボード、余っているAndroidスマートフォン、自宅サーバーを持ち、軽量なAIアシスタントを探している方で、PicoClawにできること、必要なもの、情報源が明らかにしていない点を知りたい方。",
@@ -1957,7 +1957,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "このレビューは、picoclaw.io、GitHubリポジトリ、ドキュメントサイトに基づき、2026年12月18日に確認しました。PromptQuorumはPicoClawをインストールも実行も計測もしていないため、速度、メモリ使用量、回答品質は評価していません。"
+            "text": "このレビューは、picoclaw.io、GitHubリポジトリ、ドキュメントサイトに基づき、確認しました。PromptQuorumはPicoClawをインストールも実行も計測もしていないため、速度、メモリ使用量、回答品質は評価していません。"
           }
         ]
       },
@@ -2226,14 +2226,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "sources",
         "title": "情報源",
         "items": [
-          "[PicoClaw公式サイト](https://picoclaw.io) — 製品概要、FAQ、ハードウェアの数値、フッターのリンク。2026年12月18日確認。",
-          "[PicoClawのダウンロードページ](https://picoclaw.io/download) — ダウンロード元とオンボーディングのコマンド。2026年12月18日確認。",
-          "[GitHubのPicoClaw](https://github.com/sipeed/picoclaw) — README、MITライセンス、セキュリティに関する注意、コミット履歴。2026年12月18日確認。",
-          "[PicoClawのリリース](https://github.com/sipeed/picoclaw/releases) — 2026年7月3日のバージョン0.3.1とファイル一覧。2026年12月18日確認。",
-          "[PicoClawのドキュメント](https://docs.picoclaw.io) — チャットチャンネル、Androidへのインストール、設定ガイド。2026年12月18日確認。",
-          "[National Vulnerability Database](https://nvd.nist.gov/vuln/detail/CVE-2026-36045) — 上記のCVE項目。2026年12月18日確認。",
+          "[PicoClaw公式サイト](https://picoclaw.io) — 製品概要、FAQ、ハードウェアの数値、フッターのリンク。",
+          "[PicoClawのダウンロードページ](https://picoclaw.io/download) — ダウンロード元とオンボーディングのコマンド。",
+          "[GitHubのPicoClaw](https://github.com/sipeed/picoclaw) — README、MITライセンス、セキュリティに関する注意、コミット履歴。",
+          "[PicoClawのリリース](https://github.com/sipeed/picoclaw/releases) — 2026年7月3日のバージョン0.3.1とファイル一覧。",
+          "[PicoClawのドキュメント](https://docs.picoclaw.io) — チャットチャンネル、Androidへのインストール、設定ガイド。",
+          "[National Vulnerability Database](https://nvd.nist.gov/vuln/detail/CVE-2026-36045) — 上記のCVE項目。",
           "[プルリクエスト3500](https://github.com/sipeed/picoclaw/pull/3500) — コマンドフィルターがまだ回避できるという報告。2026年12月18日の確認時点で未マージ。",
-          "[PicoClaw 0.3.1のagent.go](https://github.com/sipeed/picoclaw/blob/v0.3.1/pkg/agent/agent.go) — 承認フックの再読み込みコード。2026年12月18日確認。"
+          "[PicoClaw 0.3.1のagent.go](https://github.com/sipeed/picoclaw/blob/v0.3.1/pkg/agent/agent.go) — 承認フックの再読み込みコード。"
         ]
       },
       "relatedReading": {
@@ -2258,7 +2258,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "heroImage": "/images/picoclaw-review-hero-pt.webp",
     "title": "Análise do PicoClaw: agente de código aberto para IA local em dispositivos pequenos",
     "seoTitle": "Análise do PicoClaw: agente de IA local para Android",
-    "intro": "O PicoClaw é um agente de IA pessoal gratuito, com licença MIT, escrito em Go pela empresa de hardware Sipeed. Ele foi feito para rodar em placas Linux baratas, celulares Android antigos e computadores comuns, e encaminha seus pedidos a um modelo de linguagem que você escolhe: um provedor na nuvem ou o seu próprio servidor Ollama ou vLLM. Esta análise se baseia no [picoclaw.io](https://picoclaw.io), no [repositório do GitHub](https://github.com/sipeed/picoclaw) e na documentação do projeto, consultados em 18 de dezembro de 2026; a PromptQuorum não testou o PicoClaw na prática.",
+    "intro": "O PicoClaw é um agente de IA pessoal gratuito, com licença MIT, escrito em Go pela empresa de hardware Sipeed. Ele foi feito para rodar em placas Linux baratas, celulares Android antigos e computadores comuns, e encaminha seus pedidos a um modelo de linguagem que você escolhe: um provedor na nuvem ou o seu próprio servidor Ollama ou vLLM. Esta análise se baseia no [picoclaw.io](https://picoclaw.io), no [repositório do GitHub](https://github.com/sipeed/picoclaw) e na documentação do projeto; a PromptQuorum não testou o PicoClaw na prática.",
     "metaDescription": "Análise do PicoClaw: agente gratuito em Go para IA local com Ollama ou vLLM, ou modelos na nuvem. APK para Android, instalação, segurança e manutenção.",
     "twitterDescription": "Análise do PicoClaw: um pequeno agente de código aberto da Sipeed que liga apps de chat ao seu próprio servidor de IA local (Ollama ou vLLM) ou a um modelo na nuvem. O que as fontes confirmam e o que não.",
     "audience": "Entusiastas com Raspberry Pi, placa RISC-V, celular Android sobrando ou servidor doméstico que querem um assistente de IA leve e precisam saber o que o PicoClaw faz, o que exige e o que as fontes deixam em aberto.",
@@ -2391,7 +2391,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Esta análise se baseia no picoclaw.io, no repositório do GitHub e no site de documentação, consultados em 18 de dezembro de 2026. A PromptQuorum não instalou, executou nem mediu o PicoClaw, portanto velocidade, uso de memória e qualidade das respostas não são avaliados."
+            "text": "Esta análise se baseia no picoclaw.io, no repositório do GitHub e no site de documentação. A PromptQuorum não instalou, executou nem mediu o PicoClaw, portanto velocidade, uso de memória e qualidade das respostas não são avaliados."
           }
         ]
       },
@@ -2660,14 +2660,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "sources",
         "title": "Fontes",
         "items": [
-          "[Site do PicoClaw](https://picoclaw.io) — visão geral do produto, FAQ, números de hardware e links do rodapé, consultado em 18 de dezembro de 2026.",
-          "[Página de download do PicoClaw](https://picoclaw.io/download) — fontes de download e comando de onboarding, consultada em 18 de dezembro de 2026.",
-          "[PicoClaw no GitHub](https://github.com/sipeed/picoclaw) — README, licença MIT, aviso de segurança e histórico de commits, consultado em 18 de dezembro de 2026.",
-          "[Versões do PicoClaw](https://github.com/sipeed/picoclaw/releases) — versão 0.3.1 de 3 de julho de 2026 e sua lista de arquivos, consultado em 18 de dezembro de 2026.",
-          "[Documentação do PicoClaw](https://docs.picoclaw.io) — canais de chat, instalação no Android e guias de configuração, consultada em 18 de dezembro de 2026.",
-          "[National Vulnerability Database](https://nvd.nist.gov/vuln/detail/CVE-2026-36045) — os registros CVE citados acima, consultado em 18 de dezembro de 2026.",
+          "[Site do PicoClaw](https://picoclaw.io) — visão geral do produto, FAQ, números de hardware e links do rodapé.",
+          "[Página de download do PicoClaw](https://picoclaw.io/download) — fontes de download e comando de onboarding.",
+          "[PicoClaw no GitHub](https://github.com/sipeed/picoclaw) — README, licença MIT, aviso de segurança e histórico de commits.",
+          "[Versões do PicoClaw](https://github.com/sipeed/picoclaw/releases) — versão 0.3.1 de 3 de julho de 2026 e sua lista de arquivos.",
+          "[Documentação do PicoClaw](https://docs.picoclaw.io) — canais de chat, instalação no Android e guias de configuração.",
+          "[National Vulnerability Database](https://nvd.nist.gov/vuln/detail/CVE-2026-36045) — os registros CVE citados acima.",
           "[Pull request 3500](https://github.com/sipeed/picoclaw/pull/3500) — relato de que o filtro de comandos ainda pode ser contornado, aberto na consulta de 18 de dezembro de 2026.",
-          "[agent.go no PicoClaw 0.3.1](https://github.com/sipeed/picoclaw/blob/v0.3.1/pkg/agent/agent.go) — o código de recarga dos hooks de aprovação, consultado em 18 de dezembro de 2026."
+          "[agent.go no PicoClaw 0.3.1](https://github.com/sipeed/picoclaw/blob/v0.3.1/pkg/agent/agent.go) — o código de recarga dos hooks de aprovação."
         ]
       },
       "relatedReading": {
@@ -3093,14 +3093,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "sources",
         "title": "المصادر",
         "items": [
-          "[موقع PicoClaw](https://picoclaw.io) — نظرة عامة على المنتج والأسئلة الشائعة وأرقام العتاد وروابط التذييل، روجع في 18 ديسمبر 2026.",
+          "[موقع PicoClaw](https://picoclaw.io) — نظرة عامة على المنتج والأسئلة الشائعة وأرقام العتاد وروابط التذييل.",
           "[صفحة تنزيل PicoClaw](https://picoclaw.io/download) — مصادر التنزيل وأمر الإعداد الأولي، روجعت في 18 ديسمبر 2026.",
-          "[PicoClaw على GitHub](https://github.com/sipeed/picoclaw) — ملف README وترخيص MIT وتنبيه الأمان وسجل الإيداعات، روجع في 18 ديسمبر 2026.",
+          "[PicoClaw على GitHub](https://github.com/sipeed/picoclaw) — ملف README وترخيص MIT وتنبيه الأمان وسجل الإيداعات.",
           "[إصدارات PicoClaw](https://github.com/sipeed/picoclaw/releases) — الإصدار 0.3.1 بتاريخ 3 يوليو 2026 وقائمة ملفاته، روجعت في 18 ديسمبر 2026.",
           "[وثائق PicoClaw](https://docs.picoclaw.io) — قنوات الدردشة والتثبيت على Android وأدلة الإعداد، روجعت في 18 ديسمبر 2026.",
           "[قاعدة بيانات الثغرات الوطنية](https://nvd.nist.gov/vuln/detail/CVE-2026-36045) — سجلات CVE المذكورة أعلاه، روجعت في 18 ديسمبر 2026.",
           "[طلب السحب 3500](https://github.com/sipeed/picoclaw/pull/3500) — بلاغ بأن مرشّح الأوامر لا يزال قابلًا للتجاوز، وكان مفتوحًا عند المراجعة في 18 ديسمبر 2026.",
-          "[ملف agent.go في PicoClaw 0.3.1](https://github.com/sipeed/picoclaw/blob/v0.3.1/pkg/agent/agent.go) — شيفرة إعادة تحميل خطافات الموافقة، روجع في 18 ديسمبر 2026."
+          "[ملف agent.go في PicoClaw 0.3.1](https://github.com/sipeed/picoclaw/blob/v0.3.1/pkg/agent/agent.go) — شيفرة إعادة تحميل خطافات الموافقة."
         ]
       },
       "relatedReading": {
@@ -3125,7 +3125,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "heroImage": "/images/picoclaw-review-hero-zh.webp",
     "title": "PicoClaw 点评：适合小型设备本地 AI 的开源智能体",
     "seoTitle": "PicoClaw 点评：本地 AI 开源智能体与安卓版",
-    "intro": "PicoClaw 是硬件公司 Sipeed 用 Go 语言编写的免费个人 AI 智能体，采用 MIT 许可证。它面向低成本 Linux 开发板、旧 Android 手机和普通桌面电脑，会把你的请求转发给你选定的语言模型：云端服务商，或你自己的 Ollama、vLLM 服务器。本文基于 [picoclaw.io](https://picoclaw.io)、[GitHub 仓库](https://github.com/sipeed/picoclaw)和项目文档，核查于 2026 年 12 月 18 日；PromptQuorum 没有实际测试过 PicoClaw。",
+    "intro": "PicoClaw 是硬件公司 Sipeed 用 Go 语言编写的免费个人 AI 智能体，采用 MIT 许可证。它面向低成本 Linux 开发板、旧 Android 手机和普通桌面电脑，会把你的请求转发给你选定的语言模型：云端服务商，或你自己的 Ollama、vLLM 服务器。本文基于 [picoclaw.io](https://picoclaw.io)、[GitHub 仓库](https://github.com/sipeed/picoclaw)和项目文档；PromptQuorum 没有实际测试过 PicoClaw。",
     "metaDescription": "PicoClaw 点评：用 Go 编写的免费开源智能体，可接入 Ollama 或 vLLM 的本地 AI，也可用云端模型。介绍安卓 APK、安装步骤、已公开的安全报告与维护现状。",
     "twitterDescription": "PicoClaw 点评：Sipeed 推出的小型开源智能体，把聊天应用接到你自己的本地 AI 服务器（Ollama 或 vLLM）或云端模型。哪些信息有资料证实，哪些没有。",
     "audience": "拥有树莓派、RISC-V 开发板、闲置 Android 手机或家用服务器、想找一个轻量 AI 助手，并想了解 PicoClaw 能做什么、需要什么、哪些信息资料中没有说明的爱好者。",
@@ -3257,7 +3257,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "本文基于 picoclaw.io、GitHub 仓库和文档网站，核查于 2026 年 12 月 18 日。PromptQuorum 没有安装、运行或测评 PicoClaw，因此未评估其速度、内存占用和回答质量。"
+            "text": "本文基于 picoclaw.io、GitHub 仓库和文档网站。PromptQuorum 没有安装、运行或测评 PicoClaw，因此未评估其速度、内存占用和回答质量。"
           }
         ]
       },
@@ -3526,14 +3526,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "sources",
         "title": "资料来源",
         "items": [
-          "[PicoClaw 官网](https://picoclaw.io) — 产品概述、常见问题、硬件数据和页脚链接，核查于 2026 年 12 月 18 日。",
-          "[PicoClaw 下载页](https://picoclaw.io/download) — 下载来源和初始化命令，核查于 2026 年 12 月 18 日。",
-          "[GitHub 上的 PicoClaw](https://github.com/sipeed/picoclaw) — README、MIT 许可证、安全提示和提交记录，核查于 2026 年 12 月 18 日。",
-          "[PicoClaw 发布页](https://github.com/sipeed/picoclaw/releases) — 2026 年 7 月 3 日的 0.3.1 版及其文件列表，核查于 2026 年 12 月 18 日。",
-          "[PicoClaw 文档](https://docs.picoclaw.io) — 聊天渠道、Android 安装和配置指南，核查于 2026 年 12 月 18 日。",
-          "[美国国家漏洞数据库](https://nvd.nist.gov/vuln/detail/CVE-2026-36045) — 上述 CVE 条目，核查于 2026 年 12 月 18 日。",
+          "[PicoClaw 官网](https://picoclaw.io) — 产品概述、常见问题、硬件数据和页脚链接。",
+          "[PicoClaw 下载页](https://picoclaw.io/download) — 下载来源和初始化命令。",
+          "[GitHub 上的 PicoClaw](https://github.com/sipeed/picoclaw) — README、MIT 许可证、安全提示和提交记录。",
+          "[PicoClaw 发布页](https://github.com/sipeed/picoclaw/releases) — 2026 年 7 月 3 日的 0.3.1 版及其文件列表。",
+          "[PicoClaw 文档](https://docs.picoclaw.io) — 聊天渠道、Android 安装和配置指南。",
+          "[美国国家漏洞数据库](https://nvd.nist.gov/vuln/detail/CVE-2026-36045) — 上述 CVE 条目。",
           "[拉取请求 3500](https://github.com/sipeed/picoclaw/pull/3500) — 称命令过滤器仍可被绕过的报告，2026 年 12 月 18 日 核查时尚未合并。",
-          "[PicoClaw 0.3.1 中的 agent.go](https://github.com/sipeed/picoclaw/blob/v0.3.1/pkg/agent/agent.go) — 审批钩子的重新加载代码，核查于 2026 年 12 月 18 日。"
+          "[PicoClaw 0.3.1 中的 agent.go](https://github.com/sipeed/picoclaw/blob/v0.3.1/pkg/agent/agent.go) — 审批钩子的重新加载代码。"
         ]
       },
       "relatedReading": {
@@ -3558,7 +3558,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "heroImage": "/images/picoclaw-review-hero-ko.webp",
     "title": "PicoClaw 리뷰: 소형 기기의 로컬 AI를 위한 오픈소스 에이전트",
     "seoTitle": "PicoClaw 리뷰: 로컬 AI 에이전트, GitHub·Sipeed",
-    "intro": "PicoClaw는 하드웨어 기업 Sipeed가 Go로 작성한 무료 MIT 라이선스 개인용 AI 에이전트입니다. 저가 Linux 보드, 오래된 Android 휴대폰, 일반 데스크톱에서 실행하도록 설계되었으며, 사용자가 고른 언어 모델(클라우드 제공업체 또는 직접 운영하는 Ollama·vLLM 서버)로 요청을 전달합니다. 이 리뷰는 [picoclaw.io](https://picoclaw.io), [GitHub 저장소](https://github.com/sipeed/picoclaw), 프로젝트 문서를 바탕으로 하며 2026년 12월 18일에 확인했습니다. PromptQuorum은 PicoClaw를 직접 사용해 보지 않았습니다.",
+    "intro": "PicoClaw는 하드웨어 기업 Sipeed가 Go로 작성한 무료 MIT 라이선스 개인용 AI 에이전트입니다. 저가 Linux 보드, 오래된 Android 휴대폰, 일반 데스크톱에서 실행하도록 설계되었으며, 사용자가 고른 언어 모델(클라우드 제공업체 또는 직접 운영하는 Ollama·vLLM 서버)로 요청을 전달합니다. 이 리뷰는 [picoclaw.io](https://picoclaw.io), [GitHub 저장소](https://github.com/sipeed/picoclaw), 프로젝트 문서를 바탕으로 하며 확인했습니다. PromptQuorum은 PicoClaw를 직접 사용해 보지 않았습니다.",
     "metaDescription": "PicoClaw 리뷰: Sipeed가 GitHub에 공개한 무료 Go 에이전트. Ollama·vLLM 로컬 AI나 클라우드에 연결합니다. Android APK, 보안 보고, 유지 관리 현황.",
     "twitterDescription": "PicoClaw 리뷰: 채팅 앱을 직접 운영하는 로컬 AI 서버(Ollama·vLLM)나 클라우드 모델에 연결하는 Sipeed의 소형 오픈소스 에이전트. 출처로 확인된 것과 아닌 것.",
     "audience": "Raspberry Pi, RISC-V 보드, 남는 Android 휴대폰, 홈 서버를 가지고 있으며 가벼운 AI 어시스턴트를 찾는 분 중 PicoClaw가 무엇을 하는지, 무엇이 필요한지, 출처가 밝히지 않은 부분이 무엇인지 알고 싶은 분.",
@@ -3691,7 +3691,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "이 리뷰는 picoclaw.io, GitHub 저장소, 문서 사이트를 바탕으로 2026년 12월 18일에 확인했습니다. PromptQuorum은 PicoClaw를 설치하거나 실행하거나 측정하지 않았으므로 속도, 메모리 사용량, 답변 품질은 평가하지 않습니다."
+            "text": "이 리뷰는 picoclaw.io, GitHub 저장소, 문서 사이트를 바탕으로 확인했습니다. PromptQuorum은 PicoClaw를 설치하거나 실행하거나 측정하지 않았으므로 속도, 메모리 사용량, 답변 품질은 평가하지 않습니다."
           }
         ]
       },
@@ -3960,14 +3960,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "sources",
         "title": "출처",
         "items": [
-          "[PicoClaw 웹사이트](https://picoclaw.io) — 제품 개요, FAQ, 하드웨어 수치, 푸터 링크. 2026년 12월 18일 확인.",
-          "[PicoClaw 다운로드 페이지](https://picoclaw.io/download) — 다운로드 출처와 온보딩 명령. 2026년 12월 18일 확인.",
-          "[GitHub의 PicoClaw](https://github.com/sipeed/picoclaw) — README, MIT 라이선스, 보안 안내, 커밋 기록. 2026년 12월 18일 확인.",
-          "[PicoClaw 릴리스](https://github.com/sipeed/picoclaw/releases) — 2026년 7월 3일의 버전 0.3.1과 파일 목록. 2026년 12월 18일 확인.",
-          "[PicoClaw 문서](https://docs.picoclaw.io) — 채팅 채널, Android 설치, 설정 가이드. 2026년 12월 18일 확인.",
-          "[National Vulnerability Database](https://nvd.nist.gov/vuln/detail/CVE-2026-36045) — 위에서 언급한 CVE 항목. 2026년 12월 18일 확인.",
+          "[PicoClaw 웹사이트](https://picoclaw.io) — 제품 개요, FAQ, 하드웨어 수치, 푸터 링크.",
+          "[PicoClaw 다운로드 페이지](https://picoclaw.io/download) — 다운로드 출처와 온보딩 명령.",
+          "[GitHub의 PicoClaw](https://github.com/sipeed/picoclaw) — README, MIT 라이선스, 보안 안내, 커밋 기록.",
+          "[PicoClaw 릴리스](https://github.com/sipeed/picoclaw/releases) — 2026년 7월 3일의 버전 0.3.1과 파일 목록.",
+          "[PicoClaw 문서](https://docs.picoclaw.io) — 채팅 채널, Android 설치, 설정 가이드.",
+          "[National Vulnerability Database](https://nvd.nist.gov/vuln/detail/CVE-2026-36045) — 위에서 언급한 CVE 항목.",
           "[풀 리퀘스트 3500](https://github.com/sipeed/picoclaw/pull/3500) — 명령 필터를 여전히 우회할 수 있다는 보고. 2026년 12월 18일 확인 시점에 열려 있음.",
-          "[PicoClaw 0.3.1의 agent.go](https://github.com/sipeed/picoclaw/blob/v0.3.1/pkg/agent/agent.go) — 승인 훅 다시 불러오기 코드. 2026년 12월 18일 확인."
+          "[PicoClaw 0.3.1의 agent.go](https://github.com/sipeed/picoclaw/blob/v0.3.1/pkg/agent/agent.go) — 승인 훅 다시 불러오기 코드."
         ]
       },
       "relatedReading": {

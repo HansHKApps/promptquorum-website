@@ -13,7 +13,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-21',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-18',
     next_refresh_due: '2027-04-21',
     theme: 'RAG & Document Chat',
     heroImage: '/images/surfsense-review-hero-en.webp',
@@ -24,7 +24,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     metaDescription:
       'SurfSense review: free, open-source desktop AI agent for your documents, with local-model support. Pricing, privacy claims and what we could not verify.',
     twitterDescription:
-      'SurfSense review: an Apache-2.0 desktop app where an AI agent works through your files locally. Plugin pricing, privacy claims and open questions.',
+      'SurfSense review: a free Apache-2.0 desktop app where an AI agent works through your files locally. Privacy claims and open questions.',
     audience:
       'People who want to chat with their own documents without a cloud upload, and who need to know what SurfSense costs, what leaves the computer and what the sources do not confirm.',
     readTime: '8 min read',
@@ -41,19 +41,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_hardware_mentioned: ['Windows PC', 'Mac with Apple Silicon', 'Linux PC'],
     leadAnswerBlock:
-      '**SurfSense (version 2.2.2, released 16 October 2026) is a free, open-source desktop app that, per its own site, lets an AI agent research, transform and edit your documents on your machine, with no account and the index kept on disk.** You choose the model yourself, and documents leave the computer only if you pick a remote one. Every privacy claim comes from the project; PromptQuorum has not tested the app or its network traffic.',
+      '**SurfSense is a free, open-source desktop app (version 2.4.0, released 24 November 2026) that, per its own site, lets an AI agent research, transform and edit your documents on your machine, with no account and the index kept on disk.** You choose the model yourself, and documents leave the computer only if you pick a remote one. Every privacy claim comes from the project; PromptQuorum has not tested the app or its network traffic.',
     quickAnswerTop: {
       en: {
         question: 'Is SurfSense really free and private?',
         answer:
-          'The app and its updates are free with no usage cap, and the privacy policy says the desktop app has no account, telemetry or crash reporting. A remote model provider would still see your prompts and document excerpts, and the project\'s own web plugins need a paid license.',
+          'Since version 2.4.0 the whole app is free, with no licence, account, trial or usage cap, and the privacy policy says the desktop app has no telemetry or crash reporting. A remote model provider would still see your prompts and document excerpts.',
         bullets: [
           'Reads PDF, Word, Excel, PowerPoint, CSV, Markdown, HTML and images (OCR), plus audio recordings.',
           'Can merge, split and extract PDFs, and generate podcasts, mind maps, flashcards and quizzes.',
           'Works with any OpenAI-compatible API or a local model.',
           'Edits copies of your files rather than the originals.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -89,9 +89,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Maintenance: v2.2.0, v2.2.1 and v2.2.2 were published on 9, 14 and 16 October 2026, so no stale-project warning applies.',
+          'Maintenance: v2.4.0 was published on 24 November 2026, so no stale-project warning applies.',
           'License: Apache-2.0, with the full source on GitHub.',
-          'Cost: the app is free; only the project\'s own web plugins and an Enterprise tier are paid.',
+          'Cost: free since version 2.4.0; the company that sold paid licences wound down on 27 November 2026.',
           'Hosted version: the earlier cloud service was scheduled for data deletion on 18 October 2026, so the desktop app is the only route.',
           'Gate: the download form asks for an email address before it hands over the installer.',
         ],
@@ -125,21 +125,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Platform': 'Source code', 'Where to get it': '[github.com/MODSetter/SurfSense](https://github.com/MODSetter/SurfSense)' },
           { 'Platform': 'Privacy policy', 'Where to get it': '[surfsense.com/privacy](https://www.surfsense.com/privacy) (updated 18 September 2026)' },
         ],
-        note: 'Version reviewed: v2.2.2, published on 16 October 2026 per the GitHub release page, which is the app\'s latest upstream update at the time of checking. The downloads page lists no system requirements. Known issues in the release notes: the first start needs free disk space roughly the size of the database file, and rolling back to 2.2.1 means restoring a database backup by hand.',
+        note: 'Latest release: v2.4.0, published on 24 November 2026 per the GitHub release page. The downloads page lists no system requirements.',
       },
       pricing: {
         id: 'pricing',
         title: 'Pricing',
         content: [
-          '**The app itself costs nothing; a paid Individual plan adds the project\'s own web plugins.**',
+          '**SurfSense is free: the app, every update and every feature, with no licence, account or trial.** SurfSense Inc. wound down on 27 November 2026, and the project continues as open source maintained by its creator.',
         ],
         columns: ['Plan', 'What it includes', 'Price (USD)'],
         rows: [
-          { 'Plan': 'Free', 'What it includes': 'App and all updates, no account or usage cap, plus a 30-day plugin license for an email address', 'Price (USD)': '$0' },
-          { 'Plan': 'Individual', 'What it includes': 'Plugins for Google, YouTube, TikTok, Maps, Amazon, Walmart, Indeed, web crawler, priority support', 'Price (USD)': '$60 first year, then $120/year' },
-          { 'Plan': 'Enterprise', 'What it includes': 'Self-hosted deployment inside your network, central controls, audit logging, named support', 'Price (USD)': 'Custom, invoiced annually' },
+          { 'Plan': 'Free', 'What it includes': 'All features, third-party plugins and MCP servers', 'Price (USD)': '$0' },
         ],
-        note: 'Prices are from the [pricing page](https://www.surfsense.com/pricing), read on 21 October 2026. Third-party plugins and MCP servers need no license, and the license does not lock any of the app\'s own features.',
+        note: 'Source: the [pricing page](https://www.surfsense.com/pricing) and the v2.4.0 release notes. The plugins SurfSense hosted and its hosted web search stopped on 27 November 2026; web search now needs your own SearXNG server.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -166,7 +164,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Optionally add plugins',
-            whyItMatters: 'Open Settings › Plugins to add web plugins or MCP servers.',
+            whyItMatters: 'Add third-party plugins or MCP servers in the settings if you need them.',
           },
         ],
       },
@@ -179,7 +177,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Cited research.** Answers draw on your sources and cite them; since 2.2.2, PDFs with a text layer and Word files are ready in seconds because they no longer wait on Docling.',
           '**Audio.** Recordings can be added as sources and are transcribed with on-device speech recognition; the chat box has a microphone for voice input.',
-          '**Plugins.** Under Settings › Plugins, web and platform plugins (search, crawling, video and shopping sites) extend the agent; they need internet access and the license described under Pricing.',
+          '**Plugins and web search.** Third-party plugins keep working. The plugins SurfSense hosted stopped on 27 November 2026, and web search needs your own SearXNG server.',
           '**MCP.** Third-party MCP servers (the site names DeepWiki and Notion) can be added from the plugin registry or by URL and stay off until enabled.',
           '**Tool permissions.** Each tool can be set to Always allowed, Needs approval or Blocked.',
           '**Office files and podcasts.** Office support through LibreOffice is optional and switched on in Settings; podcasts are saved as MP3.',
@@ -195,7 +193,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'The project presents the app as able to run offline and air-gapped, but PromptQuorum has not audited the code or the network traffic, so these are the project\'s claims. Its own web plugins always need internet access.',
+            text: 'The project presents the app as able to run offline and air-gapped, but PromptQuorum has not audited the code or the network traffic, so these are the project\'s claims. Web search needs your own SearXNG server and internet access.',
           },
         ],
       },
@@ -250,7 +248,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Does SurfSense need an account?',
-            a: 'No. There is no sign-in; the only personal detail the policy names is the email address used for the download form and the trial license.',
+            a: 'No. There is no account, sign-in or licence.',
           },
           {
             q: 'Can I run it fully offline?',
@@ -271,7 +269,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Verdict',
         content:
-          'SurfSense is a free, Apache-2.0 desktop app that, per the project, keeps a document agent on your own machine with a model of your choice, and it is actively updated, with three releases in the week before this check. Against that, its privacy and offline claims are unverified here, it has no Intel Mac or mobile build, the plugins that read websites cost money and the hosted version it grew out of is gone. It suits people who want a private, NotebookLM-style workflow and are comfortable connecting their own model; readers who prefer a longer-established tool can compare [AnythingLLM](/power-local-llm/anythingllm-review) or [PrivateGPT](/power-local-llm/privategpt-review).',
+          'SurfSense is a free, Apache-2.0 desktop app that, per the project, keeps a document agent on your own machine with a model of your choice. Its privacy and offline claims are unverified here, it has no Intel Mac or mobile build, web search needs your own SearXNG server, and the company behind the paid version wound down, so the creator maintains it as a side project. It suits people who want a private, NotebookLM-style workflow and can connect their own model; compare [AnythingLLM](/power-local-llm/anythingllm-review) or [PrivateGPT](/power-local-llm/privategpt-review).',
       },
       sources: {
         id: 'sources',
@@ -304,7 +302,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/power-local-llm/surfsense-review',
       inLanguage: 'en',
       datePublished: '2026-10-21',
-      dateModified: '2026-12-11',
+      dateModified: '2026-12-18',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Beginner',
@@ -332,7 +330,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-21',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-18',
     next_refresh_due: '2027-04-21',
     theme: 'RAG & Document Chat',
     heroImage: '/images/surfsense-review-hero-de.webp',
@@ -343,7 +341,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     metaDescription:
       'SurfSense-Rezension: kostenloser, quelloffener Desktop-KI-Agent für Ihre Dokumente mit lokalen Modellen. Preise, Datenschutzangaben und offene Punkte.',
     twitterDescription:
-      'SurfSense-Rezension: Desktop-App unter Apache-2.0, in der ein KI-Agent Ihre Dateien lokal durcharbeitet. Plugin-Preise, Datenschutzangaben und offene Fragen.',
+      'SurfSense-Rezension: kostenlose Desktop-App unter Apache-2.0 mit einem KI-Agenten für Ihre Dateien. Datenschutzangaben und offene Punkte.',
     audience:
       'Menschen, die mit eigenen Dokumenten chatten möchten, ohne sie in die Cloud hochzuladen, und wissen müssen, was SurfSense kostet, was den Rechner verlässt und was die Quellen nicht bestätigen.',
     readTime: '8 Min. Lesezeit',
@@ -360,19 +358,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_hardware_mentioned: ['Windows PC', 'Mac with Apple Silicon', 'Linux PC'],
     leadAnswerBlock:
-      '**SurfSense (Version 2.2.2, veröffentlicht am 16. Oktober 2026) ist eine kostenlose, quelloffene Desktop-App, in der laut eigener Website ein KI-Agent Ihre Dokumente auf Ihrem Rechner recherchiert, umwandelt und bearbeitet, ohne Konto und mit auf der Festplatte gehaltenem Index.** Das Modell wählen Sie selbst, und Dokumente verlassen den Rechner nur, wenn Sie ein Remote-Modell nutzen. Jede Datenschutzangabe stammt vom Projekt; PromptQuorum hat weder die App noch ihren Netzwerkverkehr getestet.',
+      '**SurfSense ist eine kostenlose, quelloffene Desktop-App (Version 2.4.0 vom 24. November 2026), in der laut Website ein KI-Agent Ihre Dokumente auf Ihrem Rechner durchsucht, umwandelt und bearbeitet, ohne Konto und mit dem Index auf Ihrer Festplatte.** Das Modell wählen Sie selbst; Dokumente verlassen den Rechner nur bei einem entfernten Modell. Alle Datenschutzangaben stammen vom Projekt; PromptQuorum hat weder App noch Netzwerkverkehr getestet.',
     quickAnswerTop: {
       de: {
         question: 'Ist SurfSense wirklich kostenlos und privat?',
         answer:
-          'Die App und ihre Updates sind ohne Nutzungslimit kostenlos, und laut Datenschutzerklärung hat die Desktop-App kein Konto, keine Telemetrie und keine Absturzberichte. Ein Remote-Modellanbieter sähe dennoch Ihre Prompts und Dokumentauszüge, und die eigenen Web-Plugins des Projekts erfordern eine kostenpflichtige Lizenz.',
+          'Seit Version 2.4.0 ist die gesamte App kostenlos, ohne Lizenz, Konto, Testphase oder Nutzungsgrenze, und laut Datenschutzerklärung hat die Desktop-App weder Telemetrie noch Absturzberichte. Ein entfernter Modellanbieter sieht trotzdem Ihre Eingaben und Dokumentauszüge.',
         bullets: [
           'Liest PDF, Word, Excel, PowerPoint, CSV, Markdown, HTML und Bilder (OCR) sowie Audioaufnahmen.',
           'Kann PDFs zusammenführen, teilen und extrahieren sowie Podcasts, Mindmaps, Karteikarten und Quizze erzeugen.',
           'Funktioniert mit jeder OpenAI-kompatiblen API oder einem lokalen Modell.',
           'Bearbeitet Kopien Ihrer Dateien statt der Originale.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -408,9 +406,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Pflege: v2.2.0, v2.2.1 und v2.2.2 erschienen am 9., 14. und 16. Oktober 2026, daher gilt keine Warnung vor einem veralteten Projekt.',
+          'Pflege: v2.4.0 erschien am 24. November 2026, daher gilt keine Warnung vor einem veralteten Projekt.',
           'Lizenz: Apache-2.0, der vollständige Quellcode liegt auf GitHub.',
-          'Kosten: Die App ist kostenlos; kostenpflichtig sind nur die eigenen Web-Plugins des Projekts und eine Enterprise-Stufe.',
+          'Kosten: seit Version 2.4.0 kostenlos; die Firma, die Lizenzen verkaufte, wurde zum 27. November 2026 abgewickelt.',
           'Gehostete Version: Für den früheren Cloud-Dienst war die Datenlöschung für den 18. Oktober 2026 angesetzt, die Desktop-App ist daher der einzige Weg.',
           'Hürde: Das Download-Formular verlangt eine E-Mail-Adresse, bevor es den Installer herausgibt.',
         ],
@@ -444,21 +442,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Plattform': 'Quellcode', 'Bezugsquelle': '[github.com/MODSetter/SurfSense](https://github.com/MODSetter/SurfSense)' },
           { 'Plattform': 'Datenschutzerklärung', 'Bezugsquelle': '[surfsense.com/privacy](https://www.surfsense.com/privacy) (Stand 18. September 2026)' },
         ],
-        note: 'Geprüfte Version: v2.2.2, laut GitHub-Release-Seite am 16. Oktober 2026 veröffentlicht; das ist das neueste Upstream-Update der App zum Zeitpunkt der Prüfung. Die Download-Seite nennt keine Systemanforderungen. Bekannte Probleme laut Release Notes: Der erste Start braucht freien Speicherplatz in etwa der Größe der Datenbankdatei, und ein Rollback auf 2.2.1 erfordert das manuelle Wiederherstellen einer Datenbanksicherung.',
+        note: 'Neueste Version: v2.4.0, laut GitHub-Release-Seite am 24. November 2026 veröffentlicht. Die Download-Seite nennt keine Systemanforderungen.',
       },
       pricing: {
         id: 'pricing',
         title: 'Preise',
         content: [
-          '**Die App und ihre Updates sind kostenlos; ein kostenpflichtiger Individual-Tarif ergänzt die eigenen Web-Plugins des Projekts.**',
+          '**SurfSense ist kostenlos: App, alle Updates und alle Funktionen, ohne Lizenz, Konto oder Testphase.** SurfSense Inc. wurde zum 27. November 2026 abgewickelt; das Projekt läuft als Open Source unter der Pflege seines Entwicklers weiter.',
         ],
         columns: ['Tarif', 'Enthalten', 'Preis (USD)'],
         rows: [
-          { 'Tarif': 'Kostenlos', 'Enthalten': 'App und alle Updates, kein Konto und kein Nutzungslimit, dazu eine 30-Tage-Plugin-Lizenz gegen E-Mail-Adresse', 'Preis (USD)': '0 $' },
-          { 'Tarif': 'Individual', 'Enthalten': 'Plugins für Google, YouTube, TikTok, Maps, Amazon, Walmart, Indeed, Web-Crawler, bevorzugter Support', 'Preis (USD)': '60 $ im ersten Jahr, danach 120 $/Jahr' },
-          { 'Tarif': 'Enterprise', 'Enthalten': 'Selbst gehostet im eigenen Netzwerk, zentrale Steuerung, Audit-Protokoll, benannter Support', 'Preis (USD)': 'Individuell, jährliche Rechnung' },
+          { 'Tarif': 'Kostenlos', 'Enthalten': 'Alle Funktionen, Plugins von Drittanbietern und MCP-Server', 'Preis (USD)': '0 $' },
         ],
-        note: 'Die Preise stammen von der [Preisseite](https://www.surfsense.com/pricing), abgerufen am 21. Oktober 2026; die Seite nennt nur US-Dollar, daher wurde nichts umgerechnet. Plugins und MCP-Server von Drittanbietern brauchen keine Lizenz, und die Lizenz sperrt keine App-eigenen Funktionen.',
+        note: 'Quelle: die [Preisseite](https://www.surfsense.com/pricing) und die Release Notes zu v2.4.0. Die von SurfSense gehosteten Plugins und die gehostete Websuche endeten am 27. November 2026; die Websuche braucht jetzt einen eigenen SearXNG-Server.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -485,7 +481,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Optional Plugins hinzufügen',
-            whyItMatters: 'Öffnen Sie Einstellungen › Plugins, um Web-Plugins oder MCP-Server hinzuzufügen.',
+            whyItMatters: 'Fügen Sie bei Bedarf in den Einstellungen Plugins von Drittanbietern oder MCP-Server hinzu.',
           },
         ],
       },
@@ -498,7 +494,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Zitierte Recherche.** Antworten stützen sich auf Ihre Quellen und zitieren sie; seit 2.2.2 sind PDFs mit Textebene und Word-Dateien in Sekunden bereit, weil sie nicht mehr auf Docling warten.',
           '**Audio.** Aufnahmen lassen sich als Quellen hinzufügen und werden mit Spracherkennung auf dem Gerät transkribiert; das Chatfeld hat ein Mikrofon für Spracheingabe.',
-          '**Plugins.** Unter Einstellungen › Plugins erweitern Web- und Plattform-Plugins (Suche, Crawling, Video- und Shopping-Seiten) den Agenten; sie brauchen Internetzugang und die unter Preise beschriebene Lizenz.',
+          '**Plugins und Websuche.** Plugins von Drittanbietern funktionieren weiter. Die von SurfSense gehosteten Plugins endeten am 27. November 2026, und die Websuche braucht einen eigenen SearXNG-Server.',
           '**MCP.** MCP-Server von Drittanbietern (die Website nennt DeepWiki und Notion) lassen sich aus dem Plugin-Verzeichnis oder per URL hinzufügen und bleiben bis zur Aktivierung aus.',
           '**Tool-Berechtigungen.** Jedes Tool lässt sich auf „Immer erlaubt“, „Genehmigung nötig“ oder „Blockiert“ setzen.',
           '**Office-Dateien und Podcasts.** Die Office-Unterstützung über LibreOffice ist optional und wird in den Einstellungen aktiviert; Podcasts werden als MP3 gespeichert.',
@@ -514,7 +510,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'Das Projekt stellt die App als offline und Air-Gap-fähig dar, doch PromptQuorum hat weder den Code noch den Netzwerkverkehr geprüft; es sind also Angaben des Projekts. Die eigenen Web-Plugins brauchen immer Internetzugang.',
+            text: 'Das Projekt stellt die App als offline und Air-Gap-fähig dar, doch PromptQuorum hat weder den Code noch den Netzwerkverkehr geprüft; es sind also Angaben des Projekts. Die Websuche braucht einen eigenen SearXNG-Server und Internetzugang.',
           },
         ],
       },
@@ -569,7 +565,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Braucht SurfSense ein Konto?',
-            a: 'Nein. Laut Erklärung hat die Desktop-App kein Konto und keine Anmeldung; als einziges persönliches Merkmal nennt sie die E-Mail-Adresse für das Download-Formular und die Testlizenz.',
+            a: 'Nein. Es gibt weder Konto noch Anmeldung oder Lizenz.',
           },
           {
             q: 'Kann ich es komplett offline betreiben?',
@@ -590,7 +586,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Fazit',
         content:
-          'SurfSense ist eine kostenlose Desktop-App unter Apache-2.0, die laut Projekt einen Dokumenten-Agenten auf dem eigenen Rechner mit einem Modell Ihrer Wahl betreibt, und sie wird aktiv gepflegt, mit drei Veröffentlichungen in der Woche vor dieser Prüfung. Dagegen stehen: Die Datenschutz- und Offline-Angaben sind hier nicht überprüft, es gibt keinen Build für Intel-Macs oder Mobilgeräte, die Plugins, die Webseiten lesen, kosten Geld, und die gehostete Version, aus der die App hervorging, ist weg. Sie eignet sich für Menschen, die einen privaten Arbeitsablauf im Stil von NotebookLM wollen und ein eigenes Modell anbinden mögen; wer ein länger etabliertes Werkzeug bevorzugt, kann [AnythingLLM](/de/power-local-llm/anythingllm-review) oder [PrivateGPT](/de/power-local-llm/privategpt-review) vergleichen.',
+          'SurfSense ist eine kostenlose Desktop-App unter Apache-2.0, die laut Projekt einen Dokumentagenten mit frei wählbarem Modell auf Ihrem Rechner hält. Die Datenschutz- und Offline-Angaben sind hier ungeprüft, es gibt keine Version für Intel-Macs oder Mobilgeräte, die Websuche braucht einen eigenen SearXNG-Server, und die Firma hinter der Bezahlversion wurde abgewickelt, sodass der Entwickler die App nebenbei pflegt. Geeignet für alle, die privat im NotebookLM-Stil arbeiten und ein eigenes Modell anbinden können; vergleichen Sie [AnythingLLM](/de/power-local-llm/anythingllm-review) oder [PrivateGPT](/de/power-local-llm/privategpt-review).',
       },
       sources: {
         id: 'sources',
@@ -619,7 +615,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-21',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-18',
     next_refresh_due: '2027-04-21',
     theme: 'RAG & Document Chat',
     heroImage: '/images/surfsense-review-hero-es.webp',
@@ -630,7 +626,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     metaDescription:
       'Reseña de SurfSense: agente de IA de escritorio gratuito y abierto para tus documentos y modelos locales. Precios, privacidad y puntos sin verificar.',
     twitterDescription:
-      'Reseña de SurfSense: app de escritorio con licencia Apache-2.0 en la que un agente de IA trabaja con tus archivos en local. Precios de plugins, privacidad y dudas abiertas.',
+      'Reseña de SurfSense: app de escritorio gratuita Apache-2.0 con un agente de IA sobre tus archivos. Privacidad y dudas abiertas.',
     audience:
       'Personas que quieren conversar con sus propios documentos sin subirlos a la nube y que necesitan saber qué cuesta SurfSense, qué sale del equipo y qué no confirman las fuentes.',
     readTime: '8 min de lectura',
@@ -647,19 +643,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_hardware_mentioned: ['Windows PC', 'Mac with Apple Silicon', 'Linux PC'],
     leadAnswerBlock:
-      '**SurfSense (versión 2.2.2, publicada el 16 de octubre de 2026) es una aplicación de escritorio gratuita y de código abierto en la que, según su propio sitio, un agente de IA investiga, transforma y edita tus documentos en tu equipo, sin cuenta y con el índice guardado en el disco.** El modelo lo eliges tú, y los documentos solo salen del equipo si eliges uno remoto. Toda afirmación de privacidad procede del proyecto; PromptQuorum no ha probado la aplicación ni su tráfico de red.',
+      '**SurfSense es una aplicación de escritorio gratuita y de código abierto (versión 2.4.0, del 24 de noviembre de 2026) en la que, según su web, un agente de IA investiga, transforma y edita tus documentos en tu equipo, sin cuenta y con el índice en tu disco.** El modelo lo eliges tú y los documentos solo salen del equipo si eliges uno remoto. Las afirmaciones de privacidad son del proyecto; PromptQuorum no ha probado la app ni su tráfico de red.',
     quickAnswerTop: {
       es: {
         question: '¿Es SurfSense realmente gratuita y privada?',
         answer:
-          'La aplicación y sus actualizaciones son gratuitas y sin límite de uso, y la política de privacidad dice que la app de escritorio no tiene cuenta, telemetría ni informes de fallos. Un proveedor de modelos remoto sí vería tus prompts y fragmentos de documentos, y los plugins web propios del proyecto requieren una licencia de pago.',
+          'Desde la versión 2.4.0 toda la app es gratuita, sin licencia, cuenta, periodo de prueba ni límite de uso, y la política de privacidad afirma que la app de escritorio no tiene telemetría ni informes de fallos. Un proveedor de modelos remoto seguiría viendo tus indicaciones y extractos de documentos.',
         bullets: [
           'Lee PDF, Word, Excel, PowerPoint, CSV, Markdown, HTML e imágenes (OCR), además de grabaciones de audio.',
           'Puede unir, dividir y extraer PDF, y generar pódcasts, mapas mentales, tarjetas de estudio y cuestionarios.',
           'Funciona con cualquier API compatible con OpenAI o con un modelo local.',
           'Edita copias de tus archivos en lugar de los originales.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -695,9 +691,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Mantenimiento: v2.2.0, v2.2.1 y v2.2.2 se publicaron el 9, el 14 y el 16 de octubre de 2026, así que no se aplica ninguna advertencia de proyecto abandonado.',
+          'Mantenimiento: v2.4.0 se publicó el 24 de noviembre de 2026, así que no se aplica ninguna advertencia de proyecto abandonado.',
           'Licencia: Apache-2.0, con todo el código fuente en GitHub.',
-          'Coste: la aplicación es gratuita; solo son de pago los plugins web propios del proyecto y un nivel Enterprise.',
+          'Coste: gratis desde la versión 2.4.0; la empresa que vendía las licencias cesó su actividad el 27 de noviembre de 2026.',
           'Versión alojada: el servicio en la nube anterior tenía prevista la eliminación de datos el 18 de octubre de 2026, de modo que la app de escritorio es la única vía.',
           'Requisito: el formulario de descarga pide una dirección de correo antes de entregar el instalador.',
         ],
@@ -731,21 +727,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Plataforma': 'Código fuente', 'Dónde conseguirla': '[github.com/MODSetter/SurfSense](https://github.com/MODSetter/SurfSense)' },
           { 'Plataforma': 'Política de privacidad', 'Dónde conseguirla': '[surfsense.com/privacy](https://www.surfsense.com/privacy) (actualizada el 18 de septiembre de 2026)' },
         ],
-        note: 'Versión revisada: v2.2.2, publicada el 16 de octubre de 2026 según la página de versiones de GitHub, que es la última actualización de la app en el momento de la comprobación. La página de descargas no indica requisitos del sistema. Problemas conocidos según las notas de la versión: el primer inicio necesita espacio libre en disco de aproximadamente el tamaño del archivo de la base de datos, y volver a la 2.2.1 exige restaurar a mano una copia de seguridad de la base de datos.',
+        note: 'Última versión: v2.4.0, publicada el 24 de noviembre de 2026 según GitHub. La página de descargas no indica requisitos del sistema.',
       },
       pricing: {
         id: 'pricing',
         title: 'Precios',
         content: [
-          '**La aplicación y sus actualizaciones son gratuitas; un plan Individual de pago añade los plugins web propios del proyecto.**',
+          '**SurfSense es gratis: la app, todas las actualizaciones y todas las funciones, sin licencia, cuenta ni periodo de prueba.** SurfSense Inc. cesó su actividad el 27 de noviembre de 2026 y el proyecto continúa como código abierto mantenido por su creador.',
         ],
         columns: ['Plan', 'Qué incluye', 'Precio (USD)'],
         rows: [
-          { 'Plan': 'Gratis', 'Qué incluye': 'App y actualizaciones, sin cuenta ni límite, más licencia de plugins de 30 días (correo)', 'Precio (USD)': '$0' },
-          { 'Plan': 'Individual', 'Qué incluye': 'Plugins de Google, YouTube, TikTok, Maps, Amazon, Walmart, Indeed, rastreador web, soporte prioritario', 'Precio (USD)': '$60 el primer año, después $120/año' },
-          { 'Plan': 'Enterprise', 'Qué incluye': 'Autoalojado en tu red, controles centrales, registro de auditoría, soporte con nombre asignado', 'Precio (USD)': 'A medida, facturación anual' },
+          { 'Plan': 'Gratis', 'Qué incluye': 'Todas las funciones, plugins de terceros y servidores MCP', 'Precio (USD)': '$0' },
         ],
-        note: 'Los precios proceden de la [página de precios](https://www.surfsense.com/pricing), consultada el 21 de octubre de 2026; la página solo indica dólares estadounidenses, así que no se ha convertido nada. Los plugins y servidores MCP de terceros no necesitan licencia, y la licencia no bloquea ninguna función propia de la app.',
+        note: 'Fuente: la [página de precios](https://www.surfsense.com/pricing) y las notas de la versión v2.4.0. Los plugins alojados por SurfSense y su búsqueda web alojada terminaron el 27 de noviembre de 2026; la búsqueda web requiere ahora tu propio servidor SearXNG.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -772,7 +766,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Añade plugins si quieres',
-            whyItMatters: 'Abre Ajustes › Plugins para añadir plugins web o servidores MCP.',
+            whyItMatters: 'Si los necesitas, añade plugins de terceros o servidores MCP en los ajustes.',
           },
         ],
       },
@@ -785,7 +779,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Investigación con citas.** Las respuestas se apoyan en tus fuentes y las citan; desde la 2.2.2, los PDF con capa de texto y los archivos de Word están listos en segundos porque ya no esperan a Docling.',
           '**Audio.** Las grabaciones se pueden añadir como fuentes y se transcriben con reconocimiento de voz en el dispositivo; el cuadro de chat tiene un micrófono para la entrada de voz.',
-          '**Plugins.** En Ajustes › Plugins, plugins web y de plataformas (búsqueda, rastreo, vídeo y tiendas) amplían el agente; necesitan acceso a internet y la licencia descrita en Precios.',
+          '**Plugins y búsqueda web.** Los plugins de terceros siguen funcionando. Los alojados por SurfSense terminaron el 27 de noviembre de 2026 y la búsqueda web requiere tu propio servidor SearXNG.',
           '**MCP.** Se pueden añadir servidores MCP de terceros (el sitio menciona DeepWiki y Notion) desde el registro de plugins o por URL, y permanecen desactivados hasta que los activas.',
           '**Permisos de herramientas.** Cada herramienta puede ajustarse a Siempre permitida, Requiere aprobación o Bloqueada.',
           '**Archivos de Office y pódcasts.** La compatibilidad con Office mediante LibreOffice es opcional y se activa en Ajustes; los pódcasts se guardan como MP3.',
@@ -801,7 +795,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'El proyecto presenta la app como capaz de funcionar sin conexión y aislada de la red, pero PromptQuorum no ha auditado el código ni el tráfico de red, así que son afirmaciones del proyecto. Sus plugins web propios siempre necesitan acceso a internet.',
+            text: 'El proyecto presenta la app como capaz de funcionar sin conexión y aislada de la red, pero PromptQuorum no ha auditado el código ni el tráfico de red, así que son afirmaciones del proyecto. La búsqueda web necesita tu propio servidor SearXNG y acceso a internet.',
           },
         ],
       },
@@ -856,7 +850,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: '¿Necesita SurfSense una cuenta?',
-            a: 'No. Según la política, la app de escritorio no tiene cuenta ni inicio de sesión; el único dato personal que menciona es el correo usado en el formulario de descarga y para la licencia de prueba.',
+            a: 'No. No hay cuenta, inicio de sesión ni licencia.',
           },
           {
             q: '¿Puedo usarla totalmente sin conexión?',
@@ -877,7 +871,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Veredicto',
         content:
-          'SurfSense es una app de escritorio gratuita (Apache-2.0) que, según el proyecto, mantiene un agente de documentos en tu propio equipo con el modelo que elijas, y se mantiene activamente, con tres versiones en la semana previa a esta comprobación. En contra, sus afirmaciones de privacidad y de funcionamiento sin conexión no están verificadas aquí, no hay versión para Mac Intel ni para móvil, los plugins que leen sitios web cuestan dinero y la versión alojada de la que surgió ya no existe. Encaja con quien quiere un flujo de trabajo privado al estilo de NotebookLM y no le importa conectar su propio modelo; quien prefiera una herramienta más consolidada puede comparar [AnythingLLM](/es/power-local-llm/anythingllm-review) o [PrivateGPT](/es/power-local-llm/privategpt-review).',
+          'SurfSense es una app de escritorio gratuita con licencia Apache-2.0 que, según el proyecto, mantiene un agente documental en tu equipo con el modelo que elijas. Sus afirmaciones de privacidad y uso sin conexión no están verificadas aquí, no hay versión para Mac Intel ni móvil, la búsqueda web requiere tu propio servidor SearXNG y la empresa de la versión de pago cesó su actividad, por lo que su creador la mantiene como proyecto secundario. Encaja con quien quiera un flujo privado al estilo NotebookLM y conecte su propio modelo; compara [AnythingLLM](/es/power-local-llm/anythingllm-review) o [PrivateGPT](/es/power-local-llm/privategpt-review).',
       },
       sources: {
         id: 'sources',
@@ -906,7 +900,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-21',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-18',
     next_refresh_due: '2027-04-21',
     theme: 'RAG & Document Chat',
     heroImage: '/images/surfsense-review-hero-fr.webp',
@@ -917,7 +911,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     metaDescription:
       'Test de SurfSense : agent IA de bureau gratuit et open source pour vos documents, avec modèles locaux. Tarifs, confidentialité et points non vérifiés.',
     twitterDescription:
-      'Test de SurfSense : application de bureau sous licence Apache-2.0 où un agent IA travaille localement sur vos fichiers. Tarifs des plugins, confidentialité et zones d’ombre.',
+      'Avis sur SurfSense : application de bureau gratuite sous Apache-2.0 avec un agent IA sur vos fichiers. Confidentialité et zones d’ombre.',
     audience:
       'Les personnes qui veulent dialoguer avec leurs propres documents sans les envoyer dans le cloud et qui doivent savoir ce que coûte SurfSense, ce qui quitte l’ordinateur et ce que les sources ne confirment pas.',
     readTime: '8 min de lecture',
@@ -934,19 +928,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_hardware_mentioned: ['Windows PC', 'Mac with Apple Silicon', 'Linux PC'],
     leadAnswerBlock:
-      '**SurfSense (version 2.2.2, publiée le 16 octobre 2026) est une application de bureau gratuite et open source où, selon son propre site, un agent IA analyse, transforme et modifie vos documents sur votre machine, sans compte et avec l’index conservé sur le disque.** Vous choisissez vous-même le modèle, et les documents ne quittent l’ordinateur que si vous retenez un modèle distant. Toutes les déclarations de confidentialité viennent du projet ; PromptQuorum n’a testé ni l’application ni son trafic réseau.',
+      '**SurfSense est une application de bureau gratuite et open source (version 2.4.0 du 24 novembre 2026) dans laquelle, selon son site, un agent IA recherche, transforme et modifie vos documents sur votre machine, sans compte et avec l’index sur votre disque.** Vous choisissez le modèle, et les documents ne quittent l’ordinateur que si vous en choisissez un distant. Les affirmations sur la confidentialité viennent du projet ; PromptQuorum n’a testé ni l’application ni son trafic réseau.',
     quickAnswerTop: {
       fr: {
         question: 'SurfSense est-elle vraiment gratuite et privée ?',
         answer:
-          'L’application et ses mises à jour sont gratuites, sans plafond d’usage, et la politique de confidentialité indique que l’application de bureau n’a ni compte, ni télémétrie, ni rapports de plantage. Un fournisseur de modèle distant verrait tout de même vos requêtes et des extraits de documents, et les plugins web du projet exigent une licence payante.',
+          'Depuis la version 2.4.0, toute l’application est gratuite, sans licence, compte, essai ni plafond d’usage, et la politique de confidentialité indique que l’application de bureau n’a ni télémétrie ni rapports de plantage. Un fournisseur de modèle distant verrait tout de même vos requêtes et des extraits de documents.',
         bullets: [
           'Lit PDF, Word, Excel, PowerPoint, CSV, Markdown, HTML et images (OCR), ainsi que des enregistrements audio.',
           'Peut fusionner, scinder et extraire des PDF, et générer podcasts, cartes mentales, fiches et quiz.',
           'Fonctionne avec toute API compatible OpenAI ou un modèle local.',
           'Modifie des copies de vos fichiers, pas les originaux.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -982,9 +976,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Maintenance : les versions 2.2.0, 2.2.1 et 2.2.2 sont sorties les 9, 14 et 16 octobre 2026, donc aucun avertissement de projet abandonné ne s’applique.',
+          'Maintenance : la version 2.4.0 est sortie le 24 novembre 2026, donc aucun avertissement de projet abandonné ne s’applique.',
           'Licence : Apache-2.0, avec l’intégralité du code source sur GitHub.',
-          'Coût : l’application est gratuite ; seuls les plugins web du projet et un niveau Enterprise sont payants.',
+          'Coût : gratuit depuis la version 2.4.0 ; la société qui vendait les licences a cessé son activité le 27 novembre 2026.',
           'Version hébergée : l’ancien service cloud devait supprimer ses données le 18 octobre 2026, l’application de bureau est donc la seule voie.',
           'Condition : le formulaire de téléchargement demande une adresse e-mail avant de fournir l’installeur.',
         ],
@@ -1018,21 +1012,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Plateforme': 'Code source', 'Où l’obtenir': '[github.com/MODSetter/SurfSense](https://github.com/MODSetter/SurfSense)' },
           { 'Plateforme': 'Politique de confidentialité', 'Où l’obtenir': '[surfsense.com/privacy](https://www.surfsense.com/privacy) (mise à jour le 18 septembre 2026)' },
         ],
-        note: 'Version testée : v2.2.2, publiée le 16 octobre 2026 selon la page de versions GitHub, soit la dernière mise à jour de l’application au moment de la vérification. La page de téléchargement n’indique aucune configuration requise. Problèmes connus d’après les notes de version : le premier démarrage exige un espace disque libre à peu près égal à la taille du fichier de base de données, et revenir à la 2.2.1 oblige à restaurer manuellement une sauvegarde de la base.',
+        note: 'Dernière version : v2.4.0, publiée le 24 novembre 2026 selon GitHub. La page de téléchargement n’indique aucune configuration requise.',
       },
       pricing: {
         id: 'pricing',
         title: 'Tarifs',
         content: [
-          '**L’application et ses mises à jour sont gratuites ; un forfait Individual payant ajoute les plugins web du projet.**',
+          '**SurfSense est gratuit : l’application, toutes les mises à jour et toutes les fonctions, sans licence, compte ni essai.** SurfSense Inc. a cessé son activité le 27 novembre 2026 et le projet continue en open source, maintenu par son créateur.',
         ],
         columns: ['Forfait', 'Contenu', 'Prix (USD)'],
         rows: [
-          { 'Forfait': 'Gratuit', 'Contenu': 'App et mises à jour, sans compte ni plafond, plus licence plugins de 30 jours (e-mail)', 'Prix (USD)': '0 $' },
-          { 'Forfait': 'Individual', 'Contenu': 'Plugins Google, YouTube, TikTok, Maps, Amazon, Walmart, Indeed, crawler web, support prioritaire', 'Prix (USD)': '60 $ la première année, puis 120 $/an' },
-          { 'Forfait': 'Enterprise', 'Contenu': 'Déploiement auto-hébergé dans votre réseau, contrôles centralisés, journal d’audit, support nominatif', 'Prix (USD)': 'Sur mesure, facturation annuelle' },
+          { 'Forfait': 'Gratuit', 'Contenu': 'Toutes les fonctions, plugins tiers et serveurs MCP', 'Prix (USD)': '0 $' },
         ],
-        note: 'Les prix viennent de la [page des tarifs](https://www.surfsense.com/pricing), consultée le 21 octobre 2026 ; elle n’indique que des dollars américains, rien n’a donc été converti. Les plugins et serveurs MCP tiers n’exigent aucune licence, et la licence ne verrouille aucune fonction propre à l’application.',
+        note: 'Source : la [page des tarifs](https://www.surfsense.com/pricing) et les notes de la version v2.4.0. Les plugins hébergés par SurfSense et sa recherche web hébergée ont pris fin le 27 novembre 2026 ; la recherche web nécessite désormais votre propre serveur SearXNG.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -1059,7 +1051,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Ajouter des plugins (facultatif)',
-            whyItMatters: 'Ouvrez Paramètres › Plugins pour ajouter des plugins web ou des serveurs MCP.',
+            whyItMatters: 'Ajoutez au besoin des plugins tiers ou des serveurs MCP dans les réglages.',
           },
         ],
       },
@@ -1072,7 +1064,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Recherche avec citations.** Les réponses s’appuient sur vos sources et les citent ; depuis la 2.2.2, les PDF avec couche texte et les fichiers Word sont prêts en quelques secondes, car ils n’attendent plus Docling.',
           '**Audio.** Les enregistrements peuvent être ajoutés comme sources et sont transcrits par reconnaissance vocale sur l’appareil ; la zone de discussion offre un micro pour la saisie vocale.',
-          '**Plugins.** Sous Paramètres › Plugins, des plugins web et de plateformes (recherche, exploration, sites vidéo et marchands) étendent l’agent ; ils exigent un accès internet et la licence décrite dans Tarifs.',
+          '**Plugins et recherche web.** Les plugins tiers continuent de fonctionner. Ceux hébergés par SurfSense ont pris fin le 27 novembre 2026, et la recherche web nécessite votre propre serveur SearXNG.',
           '**MCP.** Des serveurs MCP tiers (le site cite DeepWiki et Notion) peuvent être ajoutés depuis le registre de plugins ou par URL et restent désactivés tant que vous ne les activez pas.',
           '**Autorisations des outils.** Chaque outil peut être réglé sur Toujours autorisé, Approbation requise ou Bloqué.',
           '**Fichiers Office et podcasts.** La prise en charge d’Office via LibreOffice est facultative et s’active dans les paramètres ; les podcasts sont enregistrés en MP3.',
@@ -1088,7 +1080,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'Le projet présente l’application comme capable de fonctionner hors ligne et en environnement isolé, mais PromptQuorum n’a audité ni le code ni le trafic réseau ; ce sont donc des déclarations du projet. Ses plugins web exigent toujours un accès internet.',
+            text: 'Le projet présente l’application comme capable de fonctionner hors ligne et en environnement isolé, mais PromptQuorum n’a audité ni le code ni le trafic réseau ; ce sont donc des déclarations du projet. La recherche web nécessite votre propre serveur SearXNG et un accès à internet.',
           },
         ],
       },
@@ -1143,7 +1135,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'SurfSense exige-t-elle un compte ?',
-            a: 'Non. Selon la politique, l’application de bureau n’a ni compte ni connexion ; la seule donnée personnelle citée est l’adresse e-mail utilisée pour le formulaire de téléchargement et la licence d’essai.',
+            a: 'Non. Il n’y a ni compte, ni connexion, ni licence.',
           },
           {
             q: 'Peut-on l’utiliser entièrement hors ligne ?',
@@ -1164,7 +1156,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Verdict',
         content:
-          'SurfSense est une application de bureau gratuite sous licence Apache-2.0 qui, selon le projet, garde un agent documentaire sur votre propre machine avec le modèle de votre choix ; elle est activement maintenue, avec trois versions la semaine précédant cette vérification. En contrepartie, ses déclarations de confidentialité et de fonctionnement hors ligne ne sont pas vérifiées ici, il n’existe ni version pour Mac Intel ni version mobile, les plugins qui lisent le web sont payants et la version hébergée dont elle est issue a disparu. Elle convient à ceux qui veulent un flux de travail privé à la NotebookLM et connecter leur propre modèle ; ceux qui préfèrent un outil plus établi peuvent comparer [AnythingLLM](/fr/power-local-llm/anythingllm-review) ou [PrivateGPT](/fr/power-local-llm/privategpt-review).',
+          'SurfSense est une application de bureau gratuite sous licence Apache-2.0 qui, selon le projet, garde un agent documentaire sur votre machine avec le modèle de votre choix. Les affirmations sur la confidentialité et le hors ligne ne sont pas vérifiées ici, il n’existe pas de version Mac Intel ou mobile, la recherche web exige votre propre serveur SearXNG et la société de l’offre payante a cessé son activité : le créateur la maintient en projet secondaire. Elle convient à qui veut un flux privé façon NotebookLM avec son propre modèle ; comparez [AnythingLLM](/fr/power-local-llm/anythingllm-review) ou [PrivateGPT](/fr/power-local-llm/privategpt-review).',
       },
       sources: {
         id: 'sources',
@@ -1193,7 +1185,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-21',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-18',
     next_refresh_due: '2027-04-21',
     theme: 'RAG & Document Chat',
     heroImage: '/images/surfsense-review-hero-ja.webp',
@@ -1204,7 +1196,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     metaDescription:
       'SurfSenseのレビュー：自分の文書を扱える無料のオープンソース・デスクトップAIエージェント。ローカルモデル対応。料金、プライバシーの主張、未確認の点を解説します。',
     twitterDescription:
-      'SurfSenseのレビュー：AIエージェントが自分のPC上で文書を調査・編集する、Apache-2.0のデスクトップアプリ。プラグイン料金、プライバシーの主張、未確認の点を解説します。',
+      'SurfSenseレビュー: AIエージェントが手元のファイルを扱う、Apache-2.0の無料デスクトップアプリ。プライバシーの主張と未確認点。',
     audience:
       '文書をクラウドへアップロードせずにAIと対話したい方のうち、SurfSenseの費用、PCから外へ出るデータ、情報源で確認できない点を知りたい方。',
     readTime: '8分で読める',
@@ -1221,19 +1213,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_hardware_mentioned: ['Windows PC', 'Mac with Apple Silicon', 'Linux PC'],
     leadAnswerBlock:
-      '**SurfSense（バージョン2.2.2、2026年10月16日公開）は、公式サイトによれば、AIエージェントが自分のPC上で文書の調査・変換・編集を行う、無料のオープンソース・デスクトップアプリです。アカウントは不要で、インデックスはディスクに保存されます。** モデルは自分で選べ、リモートモデルを選んだ場合にのみ文書がPCの外へ出ます。プライバシーに関する主張はすべてプロジェクト側のものであり、PromptQuorumはアプリもネットワーク通信も検証していません。',
+      '**SurfSenseは無料のオープンソースのデスクトップアプリ（バージョン2.4.0、2026年11月24日公開）で、公式サイトによると、アカウント不要でインデックスをディスクに保ったまま、AIエージェントが手元の文書を調査・変換・編集します。** モデルは自分で選び、リモートモデルを選んだ場合のみ文書が外部に出ます。プライバシーに関する記述はすべてプロジェクト側の主張で、PromptQuorumはアプリも通信も検証していません。',
     quickAnswerTop: {
       ja: {
         question: 'SurfSenseは本当に無料でプライベートですか？',
         answer:
-          'アプリと更新は使用量の上限なしで無料で、プライバシーポリシーによればデスクトップアプリにはアカウント、テレメトリ、クラッシュレポートがありません。ただしリモートのモデル提供元にはプロンプトと文書の抜粋が渡り、プロジェクト独自のWebプラグインには有料ライセンスが必要です。',
+          'バージョン2.4.0からアプリ全体が無料で、ライセンス、アカウント、試用期間、利用上限はありません。プライバシーポリシーによると、デスクトップアプリにはテレメトリもクラッシュ報告もありません。ただしリモートのモデル提供者には、入力内容と文書の抜粋が渡ります。',
         bullets: [
           'PDF、Word、Excel、PowerPoint、CSV、Markdown、HTML、画像（OCR）、音声録音を読み込めます。',
           'PDFの結合・分割・抽出のほか、ポッドキャスト、マインドマップ、フラッシュカード、クイズを生成できます。',
           'OpenAI互換のAPIまたはローカルモデルで動作します。',
           '元のファイルではなく、そのコピーを編集します。',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1269,9 +1261,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          '保守状況：v2.2.0、v2.2.1、v2.2.2が2026年10月9日、14日、16日に公開されており、放置プロジェクトの警告は該当しません。',
+          '保守状況：v2.4.0が2026年11月24日に公開されており、放置プロジェクトの警告は該当しません。',
           'ライセンス：Apache-2.0で、ソースコードはGitHubで全公開されています。',
-          '費用：アプリは無料で、有料なのはプロジェクト独自のWebプラグインとEnterpriseプランのみです。',
+          '費用: バージョン2.4.0から無料。有料ライセンスを販売していた会社は2026年11月27日に事業を終了しました。',
           'ホスト版：以前のクラウドサービスは2026年10月18日にデータ削除の予定で、デスクトップアプリが唯一の手段です。',
           '入手条件：ダウンロードフォームは、インストーラーを渡す前にメールアドレスの入力を求めます。',
         ],
@@ -1305,21 +1297,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'プラットフォーム': 'ソースコード', '入手先': '[github.com/MODSetter/SurfSense](https://github.com/MODSetter/SurfSense)' },
           { 'プラットフォーム': 'プライバシーポリシー', '入手先': '[surfsense.com/privacy](https://www.surfsense.com/privacy)（2026年9月18日更新）' },
         ],
-        note: '確認したバージョン：v2.2.2。GitHubのリリースページによれば2026年10月16日公開で、確認時点でのアプリの最新アップデートです。ダウンロードページにシステム要件の記載はありません。リリースノートの既知の問題：初回起動にはデータベースファイルと同程度の空きディスク容量が必要で、2.2.1へ戻すにはデータベースのバックアップを手動で復元する必要があります。',
+        note: '最新版：v2.4.0（GitHubのリリースページによれば2026年11月24日公開）。ダウンロードページにシステム要件の記載はありません。',
       },
       pricing: {
         id: 'pricing',
         title: '料金',
         content: [
-          '**アプリと更新は無料で、有料のIndividualプランがプロジェクト独自のWebプラグインを追加します。**',
+          '**SurfSenseは無料です。アプリ、すべての更新、すべての機能が、ライセンス、アカウント、試用期間なしで使えます。** SurfSense Inc.は2026年11月27日に事業を終了し、プロジェクトは作者が保守するオープンソースとして続いています。',
         ],
         columns: ['プラン', '内容', '価格（USD）'],
         rows: [
-          { 'プラン': '無料', '内容': 'アプリとすべての更新（アカウント・使用量の上限なし）と、メールアドレスで得られる30日間のプラグインライセンス', '価格（USD）': '$0' },
-          { 'プラン': 'Individual', '内容': 'Google Search、YouTube、TikTok、Google Maps、Amazon、Walmart、Indeed用プラグイン、Webクローラー、優先サポート', '価格（USD）': '初年度$60、以降は年$120' },
-          { 'プラン': 'Enterprise', '内容': 'ネットワーク内でのセルフホスト導入、集中管理、監査ログ、担当者指名のサポート', '価格（USD）': '個別見積もり、年次請求' },
+          { 'プラン': '無料', '内容': '全機能、サードパーティ製プラグイン、MCPサーバー', '価格（USD）': '$0' },
         ],
-        note: '価格は[料金ページ](https://www.surfsense.com/pricing)で2026年10月21日に確認したものです。同ページは米ドル表記のみのため、換算はしていません。サードパーティ製プラグインとMCPサーバーにライセンスは不要で、ライセンスがアプリ自体の機能を制限することもありません。',
+        note: '出典: [料金ページ](https://www.surfsense.com/pricing)とv2.4.0のリリースノート。SurfSenseがホストしていたプラグインとウェブ検索は2026年11月27日に終了し、ウェブ検索には自前のSearXNGサーバーが必要です。',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -1346,7 +1336,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: '必要に応じてプラグインを追加する',
-            whyItMatters: '「設定 › プラグイン」でWebプラグインやMCPサーバーを追加します。',
+            whyItMatters: '必要に応じて、設定でサードパーティ製プラグインやMCPサーバーを追加します。',
           },
         ],
       },
@@ -1359,7 +1349,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**引用付きのリサーチ。** 回答はソースに基づき引用されます。2.2.2以降、テキスト層のあるPDFとWordファイルはDoclingを待たずに数秒で使える状態になります。',
           '**音声。** 録音をソースとして追加でき、端末上の音声認識で文字起こしされます。チャット欄にはマイクによる音声入力もあります。',
-          '**プラグイン。** 「設定 › プラグイン」で、Web・プラットフォーム向けプラグイン（検索、クロール、動画・ショッピングサイト）によりエージェントを拡張できます。インターネット接続と、料金の項で説明したライセンスが必要です。',
+          '**プラグインとウェブ検索。** サードパーティ製プラグインは引き続き使えます。SurfSenseがホストしていたプラグインは2026年11月27日に終了し、ウェブ検索には自前のSearXNGサーバーが必要です。',
           '**MCP。** サードパーティ製MCPサーバー（サイトではDeepWikiとNotionを例示）をプラグインレジストリまたはURLで追加でき、有効にするまでオフのままです。',
           '**ツールの権限。** 各ツールを「常に許可」「承認が必要」「ブロック」から選べます。',
           '**Officeファイルとポッドキャスト。** LibreOfficeによるOffice対応は任意で、設定でオンにします。ポッドキャストはMP3で保存されます。',
@@ -1375,7 +1365,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'プロジェクトはアプリがオフライン・エアギャップ環境で動作すると説明していますが、PromptQuorumはコードもネットワーク通信も監査していないため、これらはプロジェクト側の主張です。独自のWebプラグインは常にインターネット接続が必要です。',
+            text: 'プロジェクトはアプリがオフライン・エアギャップ環境で動作すると説明していますが、PromptQuorumはコードもネットワーク通信も監査していないため、これらはプロジェクト側の主張です。ウェブ検索には自前のSearXNGサーバーとインターネット接続が必要です。',
           },
         ],
       },
@@ -1430,7 +1420,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'SurfSenseにアカウントは必要ですか？',
-            a: 'いいえ。ポリシーによればデスクトップアプリにアカウントやサインインはなく、挙げられている個人情報は、ダウンロードフォームと試用ライセンスに使うメールアドレスのみです。',
+            a: 'いいえ。アカウント、サインイン、ライセンスはありません。',
           },
           {
             q: '完全にオフラインで使えますか？',
@@ -1451,7 +1441,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '総評',
         content:
-          'SurfSenseは、プロジェクトによれば、AIエージェントが自分のPC上で、選んだモデルを使って文書を調査・編集できる、Apache-2.0の無料デスクトップアプリです。今回の確認の前の1週間に3回リリースされており、活発に更新されています。一方で、プライバシーとオフラインの主張は本レビューでは未検証で、Intel Mac版とモバイル版はなく、Webプラグインは有料ライセンスが必要で、前身のホスト版はすでにありません。プライベートなNotebookLM型のワークフローを望み、自分でモデルを接続することに抵抗がない人に向きます。実績の長いツールを好む場合は、[AnythingLLM](/ja/power-local-llm/anythingllm-review)や[PrivateGPT](/ja/power-local-llm/privategpt-review)と比べてみてください。',
+          'SurfSenseはApache-2.0の無料デスクトップアプリで、プロジェクトによれば、好みのモデルを使う文書エージェントを自分のPC上に置けます。プライバシーとオフラインの主張はここでは未検証で、Intel Mac版やモバイル版はなく、ウェブ検索には自前のSearXNGサーバーが必要です。有料版の会社は事業を終了し、作者が副業的に保守しています。NotebookLM風の非公開ワークフローを自分のモデルで使いたい人向きです。[AnythingLLM](/ja/power-local-llm/anythingllm-review)や[PrivateGPT](/ja/power-local-llm/privategpt-review)とも比較してください。',
       },
       sources: {
         id: 'sources',
@@ -1480,7 +1470,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-21',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-18',
     next_refresh_due: '2027-04-21',
     theme: 'RAG & Document Chat',
     heroImage: '/images/surfsense-review-hero-pt.webp',
@@ -1491,7 +1481,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     metaDescription:
       'Análise do SurfSense: agente de IA de desktop gratuito e aberto para seus documentos, com modelos locais. Preços, privacidade e o que não verificamos.',
     twitterDescription:
-      'Análise do SurfSense: app de desktop com licença Apache-2.0 em que um agente de IA trabalha com seus arquivos localmente. Preços de plugins, privacidade e dúvidas em aberto.',
+      'Análise do SurfSense: app de desktop gratuito Apache-2.0 com um agente de IA sobre seus arquivos. Privacidade e pontos em aberto.',
     audience:
       'Pessoas que querem conversar com os próprios documentos sem enviá-los para a nuvem e que precisam saber quanto o SurfSense custa, o que sai do computador e o que as fontes não confirmam.',
     readTime: '8 min de leitura',
@@ -1508,19 +1498,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_hardware_mentioned: ['Windows PC', 'Mac with Apple Silicon', 'Linux PC'],
     leadAnswerBlock:
-      '**O SurfSense (versão 2.2.2, lançada em 16 de outubro de 2026) é um aplicativo de desktop gratuito e de código aberto em que, segundo o próprio site, um agente de IA pesquisa, transforma e edita seus documentos no seu computador, sem conta e com o índice guardado no disco.** Você escolhe o modelo, e os documentos só saem do computador se você optar por um remoto. Toda afirmação de privacidade vem do projeto; a PromptQuorum não testou o aplicativo nem o tráfego de rede.',
+      '**O SurfSense é um aplicativo de desktop gratuito e de código aberto (versão 2.4.0, de 24 de novembro de 2026) no qual, segundo o site, um agente de IA pesquisa, transforma e edita seus documentos na sua máquina, sem conta e com o índice no seu disco.** Você escolhe o modelo, e os documentos só saem do computador se escolher um remoto. As afirmações de privacidade são do projeto; a PromptQuorum não testou o app nem o tráfego de rede.',
     quickAnswerTop: {
       pt: {
         question: 'O SurfSense é mesmo gratuito e privado?',
         answer:
-          'O aplicativo e as atualizações são gratuitos, sem limite de uso, e a política de privacidade diz que o app de desktop não tem conta, telemetria nem relatórios de falhas. Um provedor de modelo remoto ainda veria seus prompts e trechos de documentos, e os plugins web do próprio projeto exigem uma licença paga.',
+          'Desde a versão 2.4.0 o aplicativo inteiro é gratuito, sem licença, conta, teste ou limite de uso, e a política de privacidade afirma que o app de desktop não tem telemetria nem relatórios de falhas. Um provedor de modelo remoto ainda veria seus prompts e trechos de documentos.',
         bullets: [
           'Lê PDF, Word, Excel, PowerPoint, CSV, Markdown, HTML e imagens (OCR), além de gravações de áudio.',
           'Pode mesclar, dividir e extrair PDFs e gerar podcasts, mapas mentais, flashcards e questionários.',
           'Funciona com qualquer API compatível com a OpenAI ou com um modelo local.',
           'Edita cópias dos seus arquivos, não os originais.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1556,9 +1546,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Manutenção: as versões 2.2.0, 2.2.1 e 2.2.2 foram publicadas em 9, 14 e 16 de outubro de 2026, então não se aplica aviso de projeto abandonado.',
+          'Manutenção: a versão 2.4.0 foi publicada em 24 de novembro de 2026, então não se aplica aviso de projeto abandonado.',
           'Licença: Apache-2.0, com todo o código-fonte no GitHub.',
-          'Custo: o aplicativo é gratuito; só os plugins web do projeto e um nível Enterprise são pagos.',
+          'Custo: gratuito desde a versão 2.4.0; a empresa que vendia as licenças encerrou as atividades em 27 de novembro de 2026.',
           'Versão hospedada: o serviço em nuvem anterior tinha a exclusão de dados prevista para 18 de outubro de 2026, então o app de desktop é o único caminho.',
           'Exigência: o formulário de download pede um endereço de e-mail antes de entregar o instalador.',
         ],
@@ -1592,21 +1582,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Plataforma': 'Código-fonte', 'Onde obter': '[github.com/MODSetter/SurfSense](https://github.com/MODSetter/SurfSense)' },
           { 'Plataforma': 'Política de privacidade', 'Onde obter': '[surfsense.com/privacy](https://www.surfsense.com/privacy) (atualizada em 18 de setembro de 2026)' },
         ],
-        note: 'Versão analisada: v2.2.2, publicada em 16 de outubro de 2026 segundo a página de versões do GitHub, que é a atualização mais recente do app no momento da verificação. A página de downloads não lista requisitos de sistema. Problemas conhecidos nas notas da versão: a primeira inicialização precisa de espaço livre em disco aproximadamente do tamanho do arquivo do banco de dados, e voltar para a 2.2.1 exige restaurar manualmente um backup do banco de dados.',
+        note: 'Versão mais recente: v2.4.0, publicada em 24 de novembro de 2026 segundo o GitHub. A página de downloads não lista requisitos de sistema.',
       },
       pricing: {
         id: 'pricing',
         title: 'Preços',
         content: [
-          '**O aplicativo e as atualizações são gratuitos; um plano Individual pago acrescenta os plugins web do projeto.**',
+          '**O SurfSense é gratuito: o aplicativo, todas as atualizações e todos os recursos, sem licença, conta ou teste.** A SurfSense Inc. encerrou as atividades em 27 de novembro de 2026, e o projeto segue como código aberto mantido pelo criador.',
         ],
         columns: ['Plano', 'O que inclui', 'Preço (USD)'],
         rows: [
-          { 'Plano': 'Grátis', 'O que inclui': 'App e atualizações, sem conta nem limite, mais licença de plugins de 30 dias (e-mail)', 'Preço (USD)': '$0' },
-          { 'Plano': 'Individual', 'O que inclui': 'Plugins Google, YouTube, TikTok, Maps, Amazon, Walmart, Indeed, rastreador web, suporte prioritário', 'Preço (USD)': '$60 no primeiro ano, depois $120/ano' },
-          { 'Plano': 'Enterprise', 'O que inclui': 'Auto-hospedado na sua rede, controles centrais, registro de auditoria, suporte nomeado', 'Preço (USD)': 'Sob medida, cobrança anual' },
+          { 'Plano': 'Grátis', 'O que inclui': 'Todos os recursos, plugins de terceiros e servidores MCP', 'Preço (USD)': '$0' },
         ],
-        note: 'Os preços vêm da [página de preços](https://www.surfsense.com/pricing), consultada em 21 de outubro de 2026; a página informa apenas dólares americanos, então nada foi convertido. Plugins e servidores MCP de terceiros não exigem licença, e a licença não bloqueia nenhum recurso do próprio app.',
+        note: 'Fonte: a [página de preços](https://www.surfsense.com/pricing) e as notas da versão v2.4.0. Os plugins hospedados pelo SurfSense e a busca web hospedada foram encerrados em 27 de novembro de 2026; a busca web agora exige seu próprio servidor SearXNG.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -1633,7 +1621,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Adicione plugins, se quiser',
-            whyItMatters: 'Abra Configurações › Plugins para adicionar plugins web ou servidores MCP.',
+            whyItMatters: 'Se precisar, adicione plugins de terceiros ou servidores MCP nas configurações.',
           },
         ],
       },
@@ -1646,7 +1634,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Pesquisa com citações.** As respostas se baseiam nas suas fontes e as citam; desde a 2.2.2, PDFs com camada de texto e arquivos do Word ficam prontos em segundos porque não esperam mais pelo Docling.',
           '**Áudio.** Gravações podem ser adicionadas como fontes e são transcritas com reconhecimento de fala no dispositivo; a caixa de chat tem um microfone para entrada por voz.',
-          '**Plugins.** Em Configurações › Plugins, plugins web e de plataformas (busca, rastreamento, sites de vídeo e de compras) ampliam o agente; eles precisam de acesso à internet e da licença descrita em Preços.',
+          '**Plugins e busca web.** Plugins de terceiros continuam funcionando. Os hospedados pelo SurfSense foram encerrados em 27 de novembro de 2026, e a busca web exige seu próprio servidor SearXNG.',
           '**MCP.** Servidores MCP de terceiros (o site cita DeepWiki e Notion) podem ser adicionados pelo registro de plugins ou por URL e ficam desligados até você ativá-los.',
           '**Permissões de ferramentas.** Cada ferramenta pode ser definida como Sempre permitida, Requer aprovação ou Bloqueada.',
           '**Arquivos do Office e podcasts.** O suporte ao Office via LibreOffice é opcional e ativado em Configurações; os podcasts são salvos como MP3.',
@@ -1662,7 +1650,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'O projeto apresenta o app como capaz de funcionar offline e isolado da rede, mas a PromptQuorum não auditou o código nem o tráfego de rede, então são afirmações do projeto. Os plugins web próprios sempre precisam de acesso à internet.',
+            text: 'O projeto apresenta o app como capaz de funcionar offline e isolado da rede, mas a PromptQuorum não auditou o código nem o tráfego de rede, então são afirmações do projeto. A busca web precisa do seu próprio servidor SearXNG e de acesso à internet.',
           },
         ],
       },
@@ -1717,7 +1705,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'O SurfSense exige uma conta?',
-            a: 'Não. Segundo a política, o app de desktop não tem conta nem login; o único dado pessoal citado é o e-mail usado no formulário de download e na licença de teste.',
+            a: 'Não. Não há conta, login nem licença.',
           },
           {
             q: 'Posso usá-lo totalmente offline?',
@@ -1738,7 +1726,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Veredicto',
         content:
-          'O SurfSense é um aplicativo de desktop gratuito (Apache-2.0) que, segundo o projeto, mantém um agente de documentos no seu próprio computador com o modelo que você escolher, e é mantido ativamente, com três versões na semana anterior a esta verificação. Em contrapartida, as afirmações de privacidade e de uso offline não foram verificadas aqui, não há versão para Mac Intel nem para celular, os plugins que leem sites custam dinheiro e a versão hospedada de que ele surgiu acabou. Serve a quem quer um fluxo de trabalho privado no estilo do NotebookLM e não se importa em conectar o próprio modelo; quem prefere uma ferramenta mais consolidada pode comparar [AnythingLLM](/pt/power-local-llm/anythingllm-review) ou [PrivateGPT](/pt/power-local-llm/privategpt-review).',
+          'O SurfSense é um app de desktop gratuito sob Apache-2.0 que, segundo o projeto, mantém um agente de documentos na sua máquina com o modelo que você escolher. As afirmações de privacidade e uso offline não foram verificadas aqui, não há versão para Mac Intel nem mobile, a busca web exige seu próprio servidor SearXNG e a empresa da versão paga encerrou as atividades, de modo que o criador o mantém como projeto paralelo. Serve para quem quer um fluxo privado no estilo NotebookLM com o próprio modelo; compare [AnythingLLM](/pt/power-local-llm/anythingllm-review) ou [PrivateGPT](/pt/power-local-llm/privategpt-review).',
       },
       sources: {
         id: 'sources',
@@ -1767,7 +1755,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-21',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-18',
     next_refresh_due: '2027-04-21',
     theme: 'RAG & Document Chat',
     heroImage: '/images/surfsense-review-hero-ar.webp',
@@ -1778,7 +1766,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     metaDescription:
       'مراجعة SurfSense: وكيل ذكاء اصطناعي مجاني ومفتوح المصدر لسطح المكتب لمستنداتك مع دعم النماذج المحلية. الأسعار وادعاءات الخصوصية وما لم نتمكن من التحقق منه.',
     twitterDescription:
-      'مراجعة SurfSense: تطبيق سطح مكتب برخصة Apache-2.0 يبحث فيه وكيل ذكاء اصطناعي في مستنداتك ويحرّرها على جهازك. أسعار الإضافات وادعاءات الخصوصية والأسئلة المفتوحة.',
+      'مراجعة SurfSense: تطبيق سطح مكتب مجاني بترخيص Apache-2.0 فيه وكيل ذكاء اصطناعي يعمل على ملفاتك. الخصوصية والأسئلة المفتوحة.',
     audience:
       'من يريدون الدردشة مع مستنداتهم دون رفعها إلى السحابة، ويحتاجون إلى معرفة تكلفة SurfSense وما يغادر الجهاز وما لا تؤكده المصادر.',
     readTime: '8 دقائق للقراءة',
@@ -1795,19 +1783,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_hardware_mentioned: ['Windows PC', 'Mac with Apple Silicon', 'Linux PC'],
     leadAnswerBlock:
-      '**SurfSense (الإصدار 2.2.2، صدر في 16 أكتوبر 2026) تطبيق مجاني ومفتوح المصدر لسطح المكتب يتيح، بحسب موقعه الرسمي، لوكيل ذكاء اصطناعي أن يبحث في مستنداتك ويحوّلها ويحرّرها على جهازك، دون حساب ومع بقاء الفهرس على القرص.** تختار النموذج بنفسك، ولا تغادر المستندات الجهاز إلا إذا اخترت نموذجًا بعيدًا. كل ادعاءات الخصوصية مصدرها المشروع؛ ولم تختبر PromptQuorum التطبيق ولا حركة الشبكة.',
+      '**SurfSense تطبيق سطح مكتب مجاني ومفتوح المصدر (الإصدار 2.4.0 بتاريخ 24 نوفمبر 2026)، ووفق موقعه يتيح لوكيل ذكاء اصطناعي البحث في مستنداتك وتحويلها وتحريرها على جهازك، دون حساب ومع بقاء الفهرس على القرص.** تختار النموذج بنفسك، ولا تغادر المستندات الجهاز إلا إذا اخترت نموذجاً بعيداً. ادعاءات الخصوصية مصدرها المشروع، ولم تختبر PromptQuorum التطبيق ولا حركة شبكته.',
     quickAnswerTop: {
       ar: {
         question: 'هل SurfSense مجاني وخاص فعلًا؟',
         answer:
-          'التطبيق وتحديثاته مجانيان دون حد للاستخدام، وتقول سياسة الخصوصية إن تطبيق سطح المكتب لا يملك حسابًا ولا قياسًا عن بُعد ولا تقارير أعطال. ومع ذلك سيرى مزوّد النموذج البعيد مطالباتك ومقتطفات من مستنداتك، وتتطلب إضافات الويب الخاصة بالمشروع رخصة مدفوعة.',
+          'منذ الإصدار 2.4.0 أصبح التطبيق كاملاً مجانياً دون ترخيص أو حساب أو فترة تجريبية أو حد للاستخدام، وتقول سياسة الخصوصية إن تطبيق سطح المكتب بلا قياس عن بُعد ولا تقارير أعطال. ومع ذلك يرى مزوّد النموذج البعيد مطالباتك ومقتطفات مستنداتك.',
         bullets: [
           'يقرأ ملفات PDF وWord وExcel وPowerPoint وCSV وMarkdown وHTML والصور (OCR) إضافة إلى التسجيلات الصوتية.',
           'يمكنه دمج ملفات PDF وتقسيمها واستخراج أجزاء منها، وإنشاء بودكاست وخرائط ذهنية وبطاقات تعليمية واختبارات.',
           'يعمل مع أي واجهة API متوافقة مع OpenAI أو مع نموذج محلي.',
           'يحرّر نسخًا من ملفاتك لا الأصول.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1843,9 +1831,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'الصيانة: صدرت الإصدارات 2.2.0 و2.2.1 و2.2.2 في 9 و14 و16 أكتوبر 2026، لذا لا ينطبق تحذير المشروع المهجور.',
+          'الصيانة: صدر الإصدار 2.4.0 في 24 نوفمبر 2026، فلا ينطبق تحذير المشروع المتروك.',
           'الرخصة: Apache-2.0، والشيفرة المصدرية كاملة على GitHub.',
-          'التكلفة: التطبيق مجاني؛ المدفوع فقط إضافات الويب الخاصة بالمشروع ومستوى Enterprise.',
+          'التكلفة: مجاني منذ الإصدار 2.4.0، وقد أنهت الشركة التي كانت تبيع التراخيص نشاطها في 27 نوفمبر 2026.',
           'النسخة المستضافة: كان من المقرر حذف بيانات خدمة السحابة السابقة في 18 أكتوبر 2026، لذا فإن تطبيق سطح المكتب هو السبيل الوحيد.',
           'الشرط: يطلب نموذج التنزيل عنوان بريد إلكتروني قبل تسليم المثبّت.',
         ],
@@ -1879,21 +1867,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'المنصة': 'الشيفرة المصدرية', 'مصدر الحصول عليه': '[github.com/MODSetter/SurfSense](https://github.com/MODSetter/SurfSense)' },
           { 'المنصة': 'سياسة الخصوصية', 'مصدر الحصول عليه': '[surfsense.com/privacy](https://www.surfsense.com/privacy) (حُدّثت في 18 سبتمبر 2026)' },
         ],
-        note: 'الإصدار الذي روجع: v2.2.2، نُشر في 16 أكتوبر 2026 بحسب صفحة الإصدارات على GitHub، وهو أحدث تحديث للتطبيق وقت التحقق. لا تذكر صفحة التنزيلات متطلبات النظام. المشكلات المعروفة في ملاحظات الإصدار: يحتاج التشغيل الأول إلى مساحة قرص خالية بحجم ملف قاعدة البيانات تقريبًا، والرجوع إلى 2.2.1 يتطلب استعادة نسخة احتياطية من قاعدة البيانات يدويًا.',
+        note: 'أحدث إصدار: v2.4.0 المنشور في 24 نوفمبر 2026 وفق صفحة الإصدارات على GitHub. لا تذكر صفحة التنزيل متطلبات للنظام.',
       },
       pricing: {
         id: 'pricing',
         title: 'الأسعار',
         content: [
-          '**التطبيق وتحديثاته مجانيان؛ وتضيف خطة Individual المدفوعة إضافات الويب الخاصة بالمشروع.**',
+          '**SurfSense مجاني: التطبيق وكل التحديثات وكل الميزات دون ترخيص أو حساب أو فترة تجريبية.** أنهت SurfSense Inc. نشاطها في 27 نوفمبر 2026، ويستمر المشروع مفتوح المصدر بصيانة مطوّره.',
         ],
         columns: ['الخطة', 'ما تشمله', 'السعر (USD)'],
         rows: [
-          { 'الخطة': 'مجانية', 'ما تشمله': 'التطبيق وكل التحديثات، دون حساب أو حد للاستخدام، مع رخصة إضافات لمدة 30 يومًا مقابل عنوان بريد إلكتروني', 'السعر (USD)': '$0' },
-          { 'الخطة': 'Individual', 'ما تشمله': 'إضافات Google Search وYouTube وTikTok وGoogle Maps وAmazon وWalmart وIndeed، وزاحف الويب، ودعم ذو أولوية', 'السعر (USD)': '$60 في السنة الأولى ثم $120 سنويًا' },
-          { 'الخطة': 'Enterprise', 'ما تشمله': 'نشر مستضاف ذاتيًا داخل شبكتك، وضوابط مركزية، وسجل تدقيق، ودعم باسم مسؤول محدد', 'السعر (USD)': 'حسب الاتفاق، فوترة سنوية' },
+          { 'الخطة': 'مجانية', 'ما تشمله': 'كل الميزات وإضافات الأطراف الأخرى وخوادم MCP', 'السعر (USD)': '$0' },
         ],
-        note: 'الأسعار من [صفحة الأسعار](https://www.surfsense.com/pricing) التي اطُّلع عليها في 21 أكتوبر 2026؛ وتذكر الصفحة الدولار الأمريكي فقط، لذا لم يُجرَ أي تحويل. لا تتطلب إضافات الطرف الثالث وخوادم MCP رخصة، ولا تقفل الرخصة أي ميزة من ميزات التطبيق نفسه.',
+        note: 'المصدر: [صفحة الأسعار](https://www.surfsense.com/pricing) وملاحظات الإصدار v2.4.0. توقفت الإضافات التي كانت تستضيفها SurfSense وبحث الويب المستضاف في 27 نوفمبر 2026، ويحتاج بحث الويب الآن إلى خادم SearXNG خاص بك.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -1920,7 +1906,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'أضف الإضافات إن أردت',
-            whyItMatters: 'افتح الإعدادات › الإضافات لإضافة إضافات الويب أو خوادم MCP.',
+            whyItMatters: 'أضف عند الحاجة إضافات من أطراف أخرى أو خوادم MCP من الإعدادات.',
           },
         ],
       },
@@ -1933,7 +1919,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**بحث مع اقتباسات.** تعتمد الإجابات على مصادرك وتقتبس منها؛ ومنذ الإصدار 2.2.2 تصبح ملفات PDF ذات الطبقة النصية وملفات Word جاهزة في ثوانٍ لأنها لم تعد تنتظر Docling.',
           '**الصوت.** يمكن إضافة التسجيلات كمصادر وتُفرَّغ نصيًا بالتعرف على الكلام على الجهاز نفسه؛ ويضم مربع الدردشة ميكروفونًا للإدخال الصوتي.',
-          '**الإضافات.** ضمن الإعدادات › الإضافات توسّع إضافات الويب والمنصات (البحث والزحف ومواقع الفيديو والتسوق) قدرات الوكيل؛ وهي تحتاج إلى اتصال بالإنترنت وإلى الرخصة الموضحة في قسم الأسعار.',
+          '**الإضافات وبحث الويب.** تستمر إضافات الأطراف الأخرى في العمل. توقفت الإضافات التي كانت تستضيفها SurfSense في 27 نوفمبر 2026، ويحتاج بحث الويب إلى خادم SearXNG خاص بك.',
           '**MCP.** يمكن إضافة خوادم MCP من أطراف ثالثة (يذكر الموقع DeepWiki وNotion) من سجل الإضافات أو عبر عنوان URL، وتبقى معطّلة حتى تفعّلها.',
           '**أذونات الأدوات.** يمكن ضبط كل أداة على «مسموح دائمًا» أو «تتطلب موافقة» أو «محظورة».',
           '**ملفات Office والبودكاست.** دعم Office عبر LibreOffice اختياري ويُفعَّل من الإعدادات؛ وتُحفظ البودكاست بصيغة MP3.',
@@ -1949,7 +1935,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'يقدّم المشروع التطبيق على أنه قادر على العمل دون اتصال وفي بيئة معزولة، لكن PromptQuorum لم تدقق الشيفرة ولا حركة الشبكة، فهذه ادعاءات المشروع. أما إضافات الويب الخاصة به فتحتاج دائمًا إلى الإنترنت.',
+            text: 'يقدّم المشروع التطبيق على أنه قادر على العمل دون اتصال وفي بيئة معزولة، لكن PromptQuorum لم تدقق الشيفرة ولا حركة الشبكة، فهذه ادعاءات المشروع. يحتاج بحث الويب إلى خادم SearXNG خاص بك وإلى اتصال بالإنترنت.',
           },
         ],
       },
@@ -2004,7 +1990,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'هل يحتاج SurfSense إلى حساب؟',
-            a: 'لا. بحسب السياسة لا يملك تطبيق سطح المكتب حسابًا ولا تسجيل دخول؛ والبيانات الشخصية الوحيدة المذكورة هي البريد الإلكتروني المستخدم في نموذج التنزيل ورخصة التجربة.',
+            a: 'لا. لا يوجد حساب ولا تسجيل دخول ولا ترخيص.',
           },
           {
             q: 'هل يمكن تشغيله دون اتصال بالكامل؟',
@@ -2025,7 +2011,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'الخلاصة',
         content:
-          'SurfSense تطبيق مجاني لسطح المكتب برخصة Apache-2.0 يتيح، بحسب المشروع، لوكيل ذكاء اصطناعي أن يبحث في مستنداتك ويحرّرها على جهازك بالنموذج الذي تختاره، وهو يُحدَّث بنشاط مع ثلاثة إصدارات في الأسبوع السابق لهذا التحقق. في المقابل، لم تُتحقق هنا ادعاءات الخصوصية والعمل دون اتصال، ولا توجد نسخة لأجهزة Mac بمعالج Intel أو للجوال، وتتطلب إضافات الويب رخصة مدفوعة، وقد اختفت النسخة المستضافة التي نشأ منها. يناسب من يريد سير عمل خاصًا على غرار NotebookLM ولا يمانع ربط نموذجه الخاص؛ ومن يفضّل أداة أقدم حضورًا يمكنه مقارنة [AnythingLLM](/ar/power-local-llm/anythingllm-review) أو [PrivateGPT](/ar/power-local-llm/privategpt-review).',
+          'SurfSense تطبيق سطح مكتب مجاني بترخيص Apache-2.0، ووفق المشروع يبقي وكيل المستندات على جهازك مع النموذج الذي تختاره. ادعاءات الخصوصية والعمل دون اتصال غير متحقق منها هنا، ولا توجد نسخة لأجهزة Mac بمعالج Intel ولا للهواتف، ويحتاج بحث الويب إلى خادم SearXNG خاص بك، وقد أنهت شركة النسخة المدفوعة نشاطها فصار مطوّره يصونه كمشروع جانبي. يناسب من يريد سير عمل خاصاً بأسلوب NotebookLM مع نموذجه الخاص؛ قارن مع [AnythingLLM](/ar/power-local-llm/anythingllm-review) أو [PrivateGPT](/ar/power-local-llm/privategpt-review).',
       },
       sources: {
         id: 'sources',
@@ -2054,7 +2040,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-21',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-18',
     next_refresh_due: '2027-04-21',
     theme: 'RAG & Document Chat',
     heroImage: '/images/surfsense-review-hero-zh.webp',
@@ -2065,7 +2051,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     metaDescription:
       'SurfSense 评测：免费开源的桌面 AI 智能体，可处理你自己的文档并支持本地模型。涵盖 Apache-2.0 许可、定价、隐私说明以及我们未能核实的内容。',
     twitterDescription:
-      'SurfSense 评测：采用 Apache-2.0 许可的桌面应用，AI 智能体在你自己的电脑上研究和编辑文档。插件定价、隐私说明与未解问题。',
+      'SurfSense 评测：免费的 Apache-2.0 桌面应用，AI 智能体在本地处理您的文件。隐私说法与未确认事项。',
     audience:
       '希望在不上传云端的情况下与自己的文档对话，并想了解 SurfSense 费用、哪些数据会离开电脑以及哪些内容来源未能证实的读者。',
     readTime: '阅读约8分钟',
@@ -2082,19 +2068,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_hardware_mentioned: ['Windows PC', 'Mac with Apple Silicon', 'Linux PC'],
     leadAnswerBlock:
-      '**SurfSense（2.2.2 版，2026 年 10 月 16 日发布）是一款免费的开源桌面应用，据其官网介绍，AI 智能体可在你的电脑上研究、转换和编辑文档，无需账号，索引保存在本地磁盘。** 模型由你自行选择，只有选用远程模型时文档才会离开电脑。所有隐私说明均来自项目方；PromptQuorum 未测试该应用及其网络流量。',
+      '**SurfSense 是一款免费开源的桌面应用（2.4.0 版，2026年11月24日发布），官网称其 AI 智能体可在您的电脑上研究、转换和编辑文档，无需账户，索引保存在本地磁盘。** 模型由您选择，只有选用远程模型时文档才会离开电脑。所有隐私说法均来自该项目；PromptQuorum 未测试过该应用及其网络流量。',
     quickAnswerTop: {
       zh: {
         question: 'SurfSense 真的免费且私密吗？',
         answer:
-          '应用及其更新免费且无使用上限，隐私政策称桌面应用没有账号、遥测或崩溃报告。不过远程模型提供商仍会看到你的提示词和文档摘录，而项目自有的网页插件需要付费许可证。',
+          '自 2.4.0 版起整个应用免费，没有许可证、账户、试用期或用量上限；隐私政策称桌面应用没有遥测和崩溃报告。但远程模型提供商仍会看到您的提示词和文档摘录。',
         bullets: [
           '可读取 PDF、Word、Excel、PowerPoint、CSV、Markdown、HTML 和图片（OCR），以及音频录音。',
           '可合并、拆分和提取 PDF，并生成播客、思维导图、闪卡和测验。',
           '支持任何兼容 OpenAI 的 API 或本地模型。',
           '编辑的是文件副本，而非原件。',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -2130,9 +2116,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          '维护情况：v2.2.0、v2.2.1 和 v2.2.2 分别于 2026 年 10 月 9 日、14 日和 16 日发布，因此不适用停止维护警告。',
+          '维护状态：v2.4.0 于 2026年11月24日发布，因此不适用停滞项目警告。',
           '许可证：Apache-2.0，完整源码在 GitHub 上。',
-          '费用：应用免费；只有项目自有的网页插件和 Enterprise 档位收费。',
+          '费用：自 2.4.0 版起免费；出售付费许可证的公司已于 2026年11月27日结束运营。',
           '托管版：此前的云服务计划于 2026 年 10 月 18 日删除数据，因此桌面应用是唯一途径。',
           '门槛：下载表单要求先填写电子邮件地址，才提供安装程序。',
         ],
@@ -2166,21 +2152,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '平台': '源代码', '获取方式': '[github.com/MODSetter/SurfSense](https://github.com/MODSetter/SurfSense)' },
           { '平台': '隐私政策', '获取方式': '[surfsense.com/privacy](https://www.surfsense.com/privacy)（2026 年 9 月 18 日更新）' },
         ],
-        note: '评测版本：v2.2.2，据 GitHub 发布页面于 2026 年 10 月 16 日发布，是核对时该应用的最新上游更新。下载页面未列出系统要求。发布说明中的已知问题：首次启动需要与数据库文件大小相当的可用磁盘空间，回退到 2.2.1 需要手动恢复数据库备份。',
+        note: '最新版本：v2.4.0（据 GitHub 发布页于 2026年11月24日发布）；下载页未列出系统要求。',
       },
       pricing: {
         id: 'pricing',
         title: '定价',
         content: [
-          '**应用及其更新免费；付费的 Individual 方案提供项目自有的网页插件。**',
+          '**SurfSense 免费：应用、所有更新和所有功能均无需许可证、账户或试用。** SurfSense Inc. 于 2026年11月27日结束运营，项目以开源形式由其创建者继续维护。',
         ],
         columns: ['方案', '包含内容', '价格（USD）'],
         rows: [
-          { '方案': '免费', '包含内容': '应用及所有更新，无需账号、无使用上限，另可凭电子邮件获得 30 天插件许可证', '价格（USD）': '$0' },
-          { '方案': 'Individual', '包含内容': 'Google Search、YouTube、TikTok、Google Maps、Amazon、Walmart 和 Indeed 插件、网页爬虫及优先支持', '价格（USD）': '首年 $60，之后 $120/年' },
-          { '方案': 'Enterprise', '包含内容': '在你的网络内自托管部署、集中管控、审计日志、指定专人支持', '价格（USD）': '定制，按年开票' },
+          { '方案': '免费', '包含内容': '全部功能、第三方插件和 MCP 服务器', '价格（USD）': '$0' },
         ],
-        note: '价格来自[定价页面](https://www.surfsense.com/pricing)，查看于 2026 年 10 月 21 日；该页面仅标注美元，因此未做换算。第三方插件和 MCP 服务器无需许可证，许可证也不会锁定应用自身的任何功能。',
+        note: '来源：[价格页面](https://www.surfsense.com/pricing)和 v2.4.0 版本说明。SurfSense 托管的插件和托管网页搜索已于 2026年11月27日停止；网页搜索现在需要您自己的 SearXNG 服务器。',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -2207,7 +2191,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: '可选：添加插件',
-            whyItMatters: '打开“设置 › 插件”，添加网页插件或 MCP 服务器。',
+            whyItMatters: '如有需要，在设置中添加第三方插件或 MCP 服务器。',
           },
         ],
       },
@@ -2220,7 +2204,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**带引用的研究。** 回答基于你的来源并附上引用；自 2.2.2 起，带文本层的 PDF 和 Word 文件几秒内即可就绪，不再等待 Docling。',
           '**音频。** 录音可作为来源添加，并通过设备端语音识别转写；聊天框带有麦克风，可语音输入。',
-          '**插件。** 在“设置 › 插件”中，网页和平台插件（搜索、爬取、视频和购物网站）可扩展智能体；它们需要联网以及“定价”一节所述的许可证。',
+          '**插件与网页搜索。** 第三方插件仍可使用。SurfSense 托管的插件已于 2026年11月27日停止，网页搜索需要您自己的 SearXNG 服务器。',
           '**MCP。** 可从插件注册表或通过 URL 添加第三方 MCP 服务器（官网提到 DeepWiki 和 Notion），启用前保持关闭。',
           '**工具权限。** 每个工具可设为“始终允许”“需要批准”或“已阻止”。',
           '**Office 文件与播客。** 通过 LibreOffice 支持 Office 文件为可选项，在设置中开启；播客保存为 MP3。',
@@ -2236,7 +2220,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: '项目方称该应用可离线、物理隔离运行，但 PromptQuorum 未审计代码或网络流量，因此这些都是项目方的说法。其自有网页插件始终需要联网。',
+            text: '项目方称该应用可离线、物理隔离运行，但 PromptQuorum 未审计代码或网络流量，因此这些都是项目方的说法。网页搜索需要您自己的 SearXNG 服务器和网络连接。',
           },
         ],
       },
@@ -2291,7 +2275,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'SurfSense 需要账号吗？',
-            a: '不需要。据政策，桌面应用没有账号或登录；它提到的唯一个人信息，是用于下载表单和试用许可证的电子邮件地址。',
+            a: '不需要。没有账户、登录或许可证。',
           },
           {
             q: '可以完全离线使用吗？',
@@ -2312,7 +2296,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '结论',
         content:
-          '据项目方称，SurfSense 是一款采用 Apache-2.0 许可的免费桌面应用，AI 智能体可用你选择的模型在你自己的电脑上研究和编辑文档，且更新活跃，本次核对前一周内发布了三个版本。不足之处是：其隐私和离线说法在此未经核实，没有 Intel Mac 版或移动版，网页插件需要付费许可证，而它所源自的托管版已经消失。它适合想要私密的 NotebookLM 式工作流、并愿意自行接入模型的人；更看重成熟工具的读者可对比 [AnythingLLM](/zh/power-local-llm/anythingllm-review) 或 [PrivateGPT](/zh/power-local-llm/privategpt-review)。',
+          'SurfSense 是一款采用 Apache-2.0 许可的免费桌面应用，项目称它让文档智能体在您自己的电脑上运行，并可自选模型。隐私和离线说法在此未经核实，没有 Intel Mac 版或移动版，网页搜索需要自建 SearXNG 服务器，付费版背后的公司已结束运营，现由创建者业余维护。适合想用自己的模型搭建类似 NotebookLM 的私密工作流的用户；可对比 [AnythingLLM](/zh/power-local-llm/anythingllm-review) 或 [PrivateGPT](/zh/power-local-llm/privategpt-review)。',
       },
       sources: {
         id: 'sources',
@@ -2341,7 +2325,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-21',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-18',
     next_refresh_due: '2027-04-21',
     theme: 'RAG & Document Chat',
     heroImage: '/images/surfsense-review-hero-ko.webp',
@@ -2352,7 +2336,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     metaDescription:
       'SurfSense 리뷰: 내 문서를 다루는 무료 오픈소스 데스크톱 AI 에이전트, 로컬 모델 지원. 요금, 개인정보 보호 주장, 확인하지 못한 사항을 정리했습니다.',
     twitterDescription:
-      'SurfSense 리뷰: AI 에이전트가 내 컴퓨터에서 문서를 조사하고 편집하는 Apache-2.0 데스크톱 앱. 플러그인 요금, 개인정보 보호 주장, 남은 의문점을 정리했습니다.',
+      'SurfSense 리뷰: AI 에이전트가 내 파일을 다루는 무료 Apache-2.0 데스크톱 앱. 개인정보 주장과 미확인 사항.',
     audience:
       '문서를 클라우드에 올리지 않고 대화하고 싶으면서, SurfSense의 비용과 컴퓨터 밖으로 나가는 데이터, 출처로 확인되지 않는 사항을 알고 싶은 독자.',
     readTime: '8분 읽기',
@@ -2369,19 +2353,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_hardware_mentioned: ['Windows PC', 'Mac with Apple Silicon', 'Linux PC'],
     leadAnswerBlock:
-      '**SurfSense(2.2.2 버전, 2026년 10월 16일 출시)는 공식 사이트에 따르면 AI 에이전트가 내 컴퓨터에서 문서를 조사·변환·편집하는 무료 오픈소스 데스크톱 앱으로, 계정이 필요 없고 인덱스는 디스크에 보관됩니다.** 모델은 직접 고르며, 원격 모델을 선택할 때만 문서가 컴퓨터 밖으로 나갑니다. 개인정보 보호에 관한 모든 주장은 프로젝트 측에서 나온 것이며, PromptQuorum은 앱과 네트워크 트래픽을 테스트하지 않았습니다.',
+      '**SurfSense는 무료 오픈소스 데스크톱 앱(버전 2.4.0, 2026년 11월 24일 출시)으로, 공식 사이트에 따르면 계정 없이 색인을 디스크에 둔 채 AI 에이전트가 내 컴퓨터에서 문서를 조사·변환·편집합니다.** 모델은 직접 고르며, 원격 모델을 선택할 때만 문서가 컴퓨터 밖으로 나갑니다. 개인정보 관련 주장은 모두 프로젝트 측 설명이며 PromptQuorum은 앱과 네트워크 트래픽을 테스트하지 않았습니다.',
     quickAnswerTop: {
       ko: {
         question: 'SurfSense는 정말 무료이고 프라이빗한가요?',
         answer:
-          '앱과 업데이트는 사용 한도 없이 무료이며, 개인정보 처리방침에 따르면 데스크톱 앱에는 계정, 원격 측정, 충돌 보고가 없습니다. 다만 원격 모델 제공업체는 프롬프트와 문서 발췌를 보게 되고, 프로젝트 자체 웹 플러그인에는 유료 라이선스가 필요합니다.',
+          '버전 2.4.0부터 앱 전체가 무료이며 라이선스, 계정, 체험 기간, 사용량 제한이 없습니다. 개인정보 처리방침에 따르면 데스크톱 앱에는 원격 측정과 충돌 보고가 없습니다. 다만 원격 모델 제공업체는 입력한 프롬프트와 문서 발췌를 보게 됩니다.',
         bullets: [
           'PDF, Word, Excel, PowerPoint, CSV, Markdown, HTML, 이미지(OCR)와 오디오 녹음을 읽습니다.',
           'PDF를 병합·분할·추출할 수 있고 팟캐스트, 마인드맵, 플래시카드, 퀴즈를 생성할 수 있습니다.',
           'OpenAI 호환 API 또는 로컬 모델과 함께 작동합니다.',
           '원본이 아니라 파일의 사본을 편집합니다.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -2417,9 +2401,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          '유지보수: v2.2.0, v2.2.1, v2.2.2가 2026년 10월 9일, 14일, 16일에 공개되어 방치 프로젝트 경고는 해당되지 않습니다.',
+          '유지 관리: v2.4.0이 2026년 11월 24일에 공개되어 방치 프로젝트 경고는 해당하지 않습니다.',
           '라이선스: Apache-2.0이며 전체 소스 코드가 GitHub에 있습니다.',
-          '비용: 앱은 무료이고, 프로젝트 자체 웹 플러그인과 Enterprise 요금제만 유료입니다.',
+          '비용: 버전 2.4.0부터 무료이며, 유료 라이선스를 팔던 회사는 2026년 11월 27일에 운영을 종료했습니다.',
           '호스팅 버전: 이전 클라우드 서비스는 2026년 10월 18일에 데이터를 삭제할 예정이어서 데스크톱 앱이 유일한 방법입니다.',
           '조건: 다운로드 양식은 설치 프로그램을 내려주기 전에 이메일 주소를 요구합니다.',
         ],
@@ -2453,21 +2437,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '플랫폼': '소스 코드', '입수처': '[github.com/MODSetter/SurfSense](https://github.com/MODSetter/SurfSense)' },
           { '플랫폼': '개인정보 처리방침', '입수처': '[surfsense.com/privacy](https://www.surfsense.com/privacy)(2026년 9월 18일 업데이트)' },
         ],
-        note: '검토한 버전: v2.2.2. GitHub 릴리스 페이지에 따르면 2026년 10월 16일에 공개되었으며, 확인 시점의 앱 최신 업스트림 업데이트입니다. 다운로드 페이지에는 시스템 요구 사항이 나와 있지 않습니다. 릴리스 노트의 알려진 문제: 첫 실행에는 데이터베이스 파일 크기에 가까운 여유 디스크 공간이 필요하고, 2.2.1로 되돌리려면 데이터베이스 백업을 수동으로 복원해야 합니다.',
+        note: '최신 버전: v2.4.0(GitHub 릴리스 페이지 기준 2026년 11월 24일 공개). 다운로드 페이지에 시스템 요구 사항은 없습니다.',
       },
       pricing: {
         id: 'pricing',
         title: '요금',
         content: [
-          '**앱과 업데이트는 무료이며, 유료 Individual 요금제는 프로젝트 자체 웹 플러그인을 추가합니다.**',
+          '**SurfSense는 무료입니다. 앱, 모든 업데이트, 모든 기능을 라이선스, 계정, 체험 기간 없이 사용합니다.** SurfSense Inc.는 2026년 11월 27일에 운영을 종료했고, 프로젝트는 개발자가 관리하는 오픈소스로 이어집니다.',
         ],
         columns: ['요금제', '포함 내용', '가격(USD)'],
         rows: [
-          { '요금제': '무료', '포함 내용': '앱과 모든 업데이트(계정·사용 한도 없음), 이메일 주소로 받는 30일 플러그인 라이선스', '가격(USD)': '$0' },
-          { '요금제': 'Individual', '포함 내용': 'Google Search, YouTube, TikTok, Google Maps, Amazon, Walmart, Indeed 플러그인, 웹 크롤러, 우선 지원', '가격(USD)': '첫해 $60, 이후 연 $120' },
-          { '요금제': 'Enterprise', '포함 내용': '내부 네트워크 안의 자체 호스팅 배포, 중앙 관리, 감사 로그, 담당자 지정 지원', '가격(USD)': '별도 협의, 연간 청구' },
+          { '요금제': '무료', '포함 내용': '모든 기능, 서드파티 플러그인, MCP 서버', '가격(USD)': '$0' },
         ],
-        note: '가격은 [요금 페이지](https://www.surfsense.com/pricing)에서 2026년 10월 21일에 확인한 값입니다. 이 페이지는 미국 달러만 표기하므로 환산하지 않았습니다. 서드파티 플러그인과 MCP 서버에는 라이선스가 필요 없으며, 라이선스가 앱 자체 기능을 잠그지도 않습니다.',
+        note: '출처: [가격 페이지](https://www.surfsense.com/pricing)와 v2.4.0 릴리스 노트. SurfSense가 호스팅하던 플러그인과 웹 검색은 2026년 11월 27일에 중단되었고, 웹 검색에는 자체 SearXNG 서버가 필요합니다.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -2494,7 +2476,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: '필요하면 플러그인 추가',
-            whyItMatters: '설정 › 플러그인에서 웹 플러그인이나 MCP 서버를 추가합니다.',
+            whyItMatters: '필요하면 설정에서 서드파티 플러그인이나 MCP 서버를 추가합니다.',
           },
         ],
       },
@@ -2507,7 +2489,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**인용이 달린 리서치.** 답변은 내 소스를 바탕으로 하며 출처를 인용합니다. 2.2.2부터 텍스트 레이어가 있는 PDF와 Word 파일은 Docling을 기다리지 않아 몇 초 만에 준비됩니다.',
           '**오디오.** 녹음을 소스로 추가하면 기기 내 음성 인식으로 받아쓰기가 되며, 채팅 입력창에는 음성 입력용 마이크가 있습니다.',
-          '**플러그인.** 설정 › 플러그인에서 웹·플랫폼 플러그인(검색, 크롤링, 동영상·쇼핑 사이트)으로 에이전트를 확장할 수 있으며, 인터넷 연결과 요금 항목에서 설명한 라이선스가 필요합니다.',
+          '**플러그인과 웹 검색.** 서드파티 플러그인은 계속 작동합니다. SurfSense가 호스팅하던 플러그인은 2026년 11월 27일에 중단되었고 웹 검색에는 자체 SearXNG 서버가 필요합니다.',
           '**MCP.** 서드파티 MCP 서버(사이트에서는 DeepWiki와 Notion을 예로 듦)를 플러그인 레지스트리나 URL로 추가할 수 있고, 켜기 전에는 꺼진 상태로 유지됩니다.',
           '**도구 권한.** 각 도구를 항상 허용, 승인 필요, 차단 중에서 설정할 수 있습니다.',
           '**Office 파일과 팟캐스트.** LibreOffice를 통한 Office 지원은 선택 사항이며 설정에서 켭니다. 팟캐스트는 MP3로 저장됩니다.',
@@ -2523,7 +2505,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: '프로젝트는 이 앱이 오프라인·에어갭 환경에서 작동한다고 소개하지만 PromptQuorum은 코드나 네트워크 트래픽을 감사하지 않았으므로 이는 프로젝트 측 주장입니다. 자체 웹 플러그인은 항상 인터넷 연결이 필요합니다.',
+            text: '프로젝트는 이 앱이 오프라인·에어갭 환경에서 작동한다고 소개하지만 PromptQuorum은 코드나 네트워크 트래픽을 감사하지 않았으므로 이는 프로젝트 측 주장입니다. 웹 검색에는 자체 SearXNG 서버와 인터넷 연결이 필요합니다.',
           },
         ],
       },
@@ -2578,7 +2560,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'SurfSense에 계정이 필요한가요?',
-            a: '아니요. 방침에 따르면 데스크톱 앱에는 계정이나 로그인이 없으며, 언급된 개인 정보는 다운로드 양식과 체험 라이선스에 쓰이는 이메일 주소뿐입니다.',
+            a: '아니요. 계정, 로그인, 라이선스가 없습니다.',
           },
           {
             q: '완전히 오프라인으로 쓸 수 있나요?',
@@ -2599,7 +2581,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '결론',
         content:
-          'SurfSense는 프로젝트에 따르면 AI 에이전트가 내 컴퓨터에서 원하는 모델로 문서를 조사하고 편집하는 Apache-2.0 라이선스의 무료 데스크톱 앱이며, 이번 확인 직전 한 주에 세 번 릴리스되는 등 활발하게 업데이트됩니다. 반면 개인정보 보호와 오프라인 주장은 여기서 검증되지 않았고, Intel Mac이나 모바일 버전이 없으며, 웹 플러그인에는 유료 라이선스가 필요하고, 출발점이었던 호스팅 버전은 사라졌습니다. 프라이빗한 NotebookLM 방식의 작업 흐름을 원하고 직접 모델을 연결하는 데 부담이 없는 분께 적합합니다. 더 오래 자리 잡은 도구를 선호한다면 [AnythingLLM](/ko/power-local-llm/anythingllm-review)이나 [PrivateGPT](/ko/power-local-llm/privategpt-review)와 비교해 볼 수 있습니다.',
+          'SurfSense는 Apache-2.0 라이선스의 무료 데스크톱 앱으로, 프로젝트에 따르면 원하는 모델을 쓰는 문서 에이전트를 내 컴퓨터에 둡니다. 개인정보와 오프라인 관련 주장은 여기서 검증되지 않았고, Intel Mac용이나 모바일 버전이 없으며, 웹 검색에는 자체 SearXNG 서버가 필요합니다. 유료 버전의 회사는 운영을 종료해 개발자가 부수 프로젝트로 관리합니다. 자신의 모델로 NotebookLM 방식의 비공개 작업 흐름을 원하는 사람에게 맞습니다. [AnythingLLM](/ko/power-local-llm/anythingllm-review)이나 [PrivateGPT](/ko/power-local-llm/privategpt-review)와 비교해 보십시오.',
       },
       sources: {
         id: 'sources',

@@ -13,7 +13,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-10-30",
-    "dateModified": "2026-10-30",
+    "dateModified": "2026-12-18",
     "next_refresh_due": "2027-04-30",
     "theme": "Mobile & Edge LLMs",
     "heroImage": "/images/reins-review-hero-en.webp",
@@ -48,7 +48,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "iPad",
       "Apple silicon"
     ],
-    "leadAnswerBlock": "**Reins (version 2.3.3, updated on 21 October 2026) is an iPhone and iPad chat app that talks to your own Ollama, LM Studio or OpenAI-compatible server and can also run MLX models on the device.** It is free to download and sells optional Reins Pro plans. The developer says it has no login and collects no data, and every statement here comes from the App Store listing, the maker's site and its policy documents.",
+    "leadAnswerBlock": "**Reins (version 2.4.0, updated on 12 December 2026) is an iPhone and iPad chat app that talks to your own Ollama, LM Studio or OpenAI-compatible server and can also run MLX models on the device.** It is free to download and sells optional Reins Pro plans. The developer says it has no login and collects no data, and every statement here comes from the App Store listing, the maker's site and its policy documents.",
     "quickAnswerTop": {
       "en": {
         "question": "Does Reins need a server, or can it run models by itself?",
@@ -136,7 +136,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Maintenance: version 2.3.3 was released on 21 October 2026 and the GitHub repository was last pushed on 14 October 2026, so no stale-project warning applies.",
+          "Maintenance: version 2.4.0 was released on 12 December 2026 and the GitHub repository was last pushed on 14 October 2026, so no stale-project warning applies.",
           "Engines: your own Ollama, LM Studio or OpenAI-compatible server, Ollama Cloud, or MLX and Apple Foundation Models on the device.",
           "Cost: free download with monthly, yearly and lifetime Reins Pro plans.",
           "Source: closed since version 2; the public repository holds the code only up to version 1.3.4.",
@@ -189,7 +189,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "How to get it": "[github.com/ibrahimcetin/reins](https://github.com/ibrahimcetin/reins), version 1.3.4 and earlier only"
           }
         ],
-        "note": "Version reviewed: 2.3.3, released on 21 October 2026 per the App Store; the app is 72.8 MB before any model download. The listing also shows macOS compatibility and the repository README names Mac, but the listing does not say whether that is a native Mac build. Prices are from the US storefront and vary by country."
+        "note": "Version reviewed: 2.4.0, released on 12 December 2026 per the App Store; the app is 81.2 MB before any model download. The listing also shows macOS compatibility and the repository README names Mac, but the listing does not say whether that is a native Mac build. Prices are from the US storefront and vary by country."
       },
       "requirements": {
         "id": "requirements",
@@ -391,7 +391,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "url": "https://www.promptquorum.com/power-local-llm/reins-review",
       "inLanguage": "en",
       "datePublished": "2026-10-30",
-      "dateModified": "2026-10-30",
+      "dateModified": "2026-12-18",
       "author": {
         "@type": "Person",
         "name": "Hans Kuepper",
@@ -460,7 +460,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-10-30",
-    "dateModified": "2026-10-30",
+    "dateModified": "2026-12-18",
     "next_refresh_due": "2027-04-30",
     "theme": "Mobile & Edge LLMs",
     "heroImage": "/images/reins-review-hero-de.webp",
@@ -495,7 +495,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "iPad",
       "Apple silicon"
     ],
-    "leadAnswerBlock": "**Reins (Version 2.3.3, aktualisiert am 21. Oktober 2026) ist eine Chat-App für iPhone und iPad, die mit Ihrem eigenen Ollama-, LM-Studio- oder OpenAI-kompatiblen Server spricht und auch MLX-Modelle auf dem Gerät ausführen kann.** Der Download ist kostenlos, optional gibt es Reins-Pro-Tarife. Laut Entwickler gibt es keinen Login und keine Datenerhebung; jede Aussage hier stammt aus dem App-Store-Eintrag, der Website des Herstellers und seinen Richtliniendokumenten.",
+    "leadAnswerBlock": "**Reins (Version 2.4.0, aktualisiert am 12. Dezember 2026) ist eine Chat-App für iPhone und iPad, die mit Ihrem eigenen Ollama-, LM-Studio- oder OpenAI-kompatiblen Server spricht und auch MLX-Modelle auf dem Gerät ausführen kann.** Der Download ist kostenlos, optional gibt es Reins-Pro-Tarife. Laut Entwickler gibt es keinen Login und keine Datenerhebung; jede Aussage hier stammt aus dem App-Store-Eintrag, der Website des Herstellers und seinen Richtliniendokumenten.",
     "quickAnswerTop": {
       "de": {
         "question": "Braucht Reins einen Server, oder kann es Modelle selbst ausführen?",
@@ -583,7 +583,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Pflege: Version 2.3.3 erschien am 21. Oktober 2026, das GitHub-Repository wurde zuletzt am 14. Oktober 2026 aktualisiert; ein Warnhinweis für veraltete Projekte entfällt daher.",
+          "Pflege: Version 2.4.0 erschien am 12. Dezember 2026, das GitHub-Repository wurde zuletzt am 14. Oktober 2026 aktualisiert; ein Warnhinweis für veraltete Projekte entfällt daher.",
           "Engines: Ihr eigener Ollama-, LM-Studio- oder OpenAI-kompatibler Server, Ollama Cloud oder MLX und Apple Foundation Models auf dem Gerät.",
           "Kosten: kostenloser Download mit Reins Pro als Monats-, Jahres- und Lifetime-Tarif.",
           "Quellcode: seit Version 2 geschlossen; das öffentliche Repository enthält den Code nur bis Version 1.3.4.",
@@ -636,7 +636,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Bezug": "[github.com/ibrahimcetin/reins](https://github.com/ibrahimcetin/reins), nur Version 1.3.4 und älter"
           }
         ],
-        "note": "Geprüfte Version: 2.3.3, laut App Store am 21. Oktober 2026 veröffentlicht; die App ist vor jedem Modell-Download 72,8 MB groß. Der Eintrag zeigt außerdem macOS-Kompatibilität und die README des Repositorys nennt den Mac, doch es steht nicht dort, ob es sich um eine native Mac-Version handelt. Die Preise stammen aus dem deutschen App Store und variieren je nach Land."
+        "note": "Geprüfte Version: 2.4.0, laut App Store am 12. Dezember 2026 veröffentlicht; die App ist vor jedem Modell-Download 81,2 MB groß. Der Eintrag zeigt außerdem macOS-Kompatibilität und die README des Repositorys nennt den Mac, doch es steht nicht dort, ob es sich um eine native Mac-Version handelt. Die Preise stammen aus dem deutschen App Store und variieren je nach Land."
       },
       "requirements": {
         "id": "requirements",
@@ -835,7 +835,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-10-30",
-    "dateModified": "2026-10-30",
+    "dateModified": "2026-12-18",
     "next_refresh_due": "2027-04-30",
     "theme": "Mobile & Edge LLMs",
     "heroImage": "/images/reins-review-hero-es.webp",
@@ -870,7 +870,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "iPad",
       "Apple silicon"
     ],
-    "leadAnswerBlock": "**Reins (versión 2.3.3, actualizada el 21 de octubre de 2026) es una app de chat para iPhone y iPad que habla con tu propio servidor Ollama, LM Studio o compatible con OpenAI y que también puede ejecutar modelos MLX en el dispositivo.** La descarga es gratuita y vende planes opcionales Reins Pro. El desarrollador dice que no hay inicio de sesión ni recopilación de datos, y cada afirmación de aquí procede de la ficha de la App Store, el sitio del desarrollador y sus documentos legales.",
+    "leadAnswerBlock": "**Reins (versión 2.4.0, actualizada el 12 de diciembre de 2026) es una app de chat para iPhone y iPad que habla con tu propio servidor Ollama, LM Studio o compatible con OpenAI y que también puede ejecutar modelos MLX en el dispositivo.** La descarga es gratuita y vende planes opcionales Reins Pro. El desarrollador dice que no hay inicio de sesión ni recopilación de datos, y cada afirmación de aquí procede de la ficha de la App Store, el sitio del desarrollador y sus documentos legales.",
     "quickAnswerTop": {
       "es": {
         "question": "¿Reins necesita un servidor o puede ejecutar modelos por sí solo?",
@@ -958,7 +958,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Mantenimiento: la versión 2.3.3 se publicó el 21 de octubre de 2026 y el repositorio de GitHub se actualizó por última vez el 14 de octubre de 2026, por lo que no se aplica ninguna advertencia de proyecto abandonado.",
+          "Mantenimiento: la versión 2.4.0 se publicó el 12 de diciembre de 2026 y el repositorio de GitHub se actualizó por última vez el 14 de octubre de 2026, por lo que no se aplica ninguna advertencia de proyecto abandonado.",
           "Motores: tu propio servidor Ollama, LM Studio o compatible con OpenAI, Ollama Cloud, o MLX y Apple Foundation Models en el dispositivo.",
           "Coste: descarga gratuita con planes Reins Pro mensual, anual y de por vida.",
           "Código: cerrado desde la versión 2; el repositorio público contiene el código solo hasta la versión 1.3.4.",
@@ -1011,7 +1011,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Cómo conseguirla": "[github.com/ibrahimcetin/reins](https://github.com/ibrahimcetin/reins), solo la versión 1.3.4 y anteriores"
           }
         ],
-        "note": "Versión revisada: 2.3.3, publicada el 21 de octubre de 2026 según la App Store; la app ocupa 72,8 MB antes de descargar ningún modelo. La ficha muestra también compatibilidad con macOS y el README del repositorio nombra el Mac, pero la ficha no indica si es una versión nativa para Mac. Los precios son de la tienda española y varían según el país."
+        "note": "Versión revisada: 2.4.0, publicada el 12 de diciembre de 2026 según la App Store; la app ocupa 81,2 MB antes de descargar ningún modelo. La ficha muestra también compatibilidad con macOS y el README del repositorio nombra el Mac, pero la ficha no indica si es una versión nativa para Mac. Los precios son de la tienda española y varían según el país."
       },
       "requirements": {
         "id": "requirements",
@@ -1210,7 +1210,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-10-30",
-    "dateModified": "2026-10-30",
+    "dateModified": "2026-12-18",
     "next_refresh_due": "2027-04-30",
     "theme": "Mobile & Edge LLMs",
     "heroImage": "/images/reins-review-hero-fr.webp",
@@ -1245,7 +1245,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "iPad",
       "Apple silicon"
     ],
-    "leadAnswerBlock": "**Reins (version 2.3.3, mise à jour le 21 octobre 2026) est une appli de chat pour iPhone et iPad qui dialogue avec votre propre serveur Ollama, LM Studio ou compatible OpenAI et peut aussi exécuter des modèles MLX sur l’appareil.** Le téléchargement est gratuit et des formules Reins Pro facultatives sont proposées. Le développeur affirme qu’il n’y a ni connexion ni collecte de données ; chaque affirmation ici provient de la fiche de l’App Store, du site du développeur et de ses documents juridiques.",
+    "leadAnswerBlock": "**Reins (version 2.4.0, mise à jour le 12 décembre 2026) est une appli de chat pour iPhone et iPad qui dialogue avec votre propre serveur Ollama, LM Studio ou compatible OpenAI et peut aussi exécuter des modèles MLX sur l’appareil.** Le téléchargement est gratuit et des formules Reins Pro facultatives sont proposées. Le développeur affirme qu’il n’y a ni connexion ni collecte de données ; chaque affirmation ici provient de la fiche de l’App Store, du site du développeur et de ses documents juridiques.",
     "quickAnswerTop": {
       "fr": {
         "question": "Reins a-t-il besoin d’un serveur, ou peut-il exécuter des modèles seul ?",
@@ -1333,7 +1333,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Maintenance : la version 2.3.3 est sortie le 21 octobre 2026 et le dépôt GitHub a été mis à jour pour la dernière fois le 14 octobre 2026 ; aucun avertissement de projet délaissé ne s’applique.",
+          "Maintenance : la version 2.4.0 est sortie le 12 décembre 2026 et le dépôt GitHub a été mis à jour pour la dernière fois le 14 octobre 2026 ; aucun avertissement de projet délaissé ne s’applique.",
           "Moteurs : votre propre serveur Ollama, LM Studio ou compatible OpenAI, Ollama Cloud, ou MLX et Apple Foundation Models sur l’appareil.",
           "Coût : téléchargement gratuit avec Reins Pro en formule mensuelle, annuelle et à vie.",
           "Code source : fermé depuis la version 2 ; le dépôt public ne contient le code que jusqu’à la version 1.3.4.",
@@ -1386,7 +1386,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Comment l’obtenir": "[github.com/ibrahimcetin/reins](https://github.com/ibrahimcetin/reins), version 1.3.4 et antérieures seulement"
           }
         ],
-        "note": "Version testée : 2.3.3, publiée le 21 octobre 2026 d’après l’App Store ; l’appli pèse 72,8 Mo avant tout téléchargement de modèle. La fiche indique aussi une compatibilité macOS et le README du dépôt cite le Mac, mais la fiche ne précise pas s’il s’agit d’une version Mac native. Les prix viennent de l’App Store français et varient selon le pays."
+        "note": "Version testée : 2.4.0, publiée le 12 décembre 2026 d’après l’App Store ; l’appli pèse 81,2 Mo avant tout téléchargement de modèle. La fiche indique aussi une compatibilité macOS et le README du dépôt cite le Mac, mais la fiche ne précise pas s’il s’agit d’une version Mac native. Les prix viennent de l’App Store français et varient selon le pays."
       },
       "requirements": {
         "id": "requirements",
@@ -1585,7 +1585,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-10-30",
-    "dateModified": "2026-10-30",
+    "dateModified": "2026-12-18",
     "next_refresh_due": "2027-04-30",
     "theme": "Mobile & Edge LLMs",
     "heroImage": "/images/reins-review-hero-ja.webp",
@@ -1620,7 +1620,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "iPad",
       "Apple silicon"
     ],
-    "leadAnswerBlock": "**Reins（バージョン2.3.3、2026年10月21日更新）は、自分で運用するOllama、LM Studio、OpenAI互換サーバーと通信し、端末上でMLXモデルも実行できるiPhone・iPad向けチャットアプリです。**ダウンロードは無料で、任意のReins Proプランがあります。開発者はログイン不要でデータ収集もないと説明しており、ここでの記述はすべてApp Storeの掲載情報、開発者の公式サイト、ポリシー文書に基づきます。",
+    "leadAnswerBlock": "**Reins（バージョン2.4.0、2026年12月12日更新）は、自分で運用するOllama、LM Studio、OpenAI互換サーバーと通信し、端末上でMLXモデルも実行できるiPhone・iPad向けチャットアプリです。**ダウンロードは無料で、任意のReins Proプランがあります。開発者はログイン不要でデータ収集もないと説明しており、ここでの記述はすべてApp Storeの掲載情報、開発者の公式サイト、ポリシー文書に基づきます。",
     "quickAnswerTop": {
       "ja": {
         "question": "Reinsはサーバーが必須ですか。それとも単体でモデルを実行できますか。",
@@ -1708,7 +1708,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "メンテナンス：バージョン2.3.3は2026年10月21日に公開され、GitHubリポジトリの最終プッシュは2026年10月14日のため、更新停滞の警告は不要です。",
+          "メンテナンス：バージョン2.4.0は2026年12月12日に公開され、GitHubリポジトリの最終プッシュは2026年10月14日のため、更新停滞の警告は不要です。",
           "エンジン：自分のOllama、LM Studio、OpenAI互換サーバー、Ollama Cloud、または端末上のMLXとAppleのFoundation Models。",
           "費用：ダウンロードは無料で、Reins Proは月額・年額・買い切りの3種類です。",
           "ソース：バージョン2以降は非公開で、公開リポジトリのコードはバージョン1.3.4までです。",
@@ -1761,7 +1761,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "入手方法": "[github.com/ibrahimcetin/reins](https://github.com/ibrahimcetin/reins)、バージョン1.3.4以前のみ"
           }
         ],
-        "note": "レビュー対象のバージョンは2.3.3で、App Storeによれば2026年10月21日に公開されました。モデルをダウンロードする前のアプリサイズは72.8 MBです。掲載情報にはmacOS対応も表示され、リポジトリのREADMEもMacに触れていますが、ネイティブのMac版かどうかは書かれていません。価格は日本のApp Storeのもので、国によって異なります。"
+        "note": "レビュー対象のバージョンは2.4.0で、App Storeによれば2026年12月12日に公開されました。モデルをダウンロードする前のアプリサイズは81.2 MBです。掲載情報にはmacOS対応も表示され、リポジトリのREADMEもMacに触れていますが、ネイティブのMac版かどうかは書かれていません。価格は日本のApp Storeのもので、国によって異なります。"
       },
       "requirements": {
         "id": "requirements",
@@ -1960,7 +1960,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-10-30",
-    "dateModified": "2026-10-30",
+    "dateModified": "2026-12-18",
     "next_refresh_due": "2027-04-30",
     "theme": "Mobile & Edge LLMs",
     "heroImage": "/images/reins-review-hero-pt.webp",
@@ -1995,7 +1995,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "iPad",
       "Apple silicon"
     ],
-    "leadAnswerBlock": "**O Reins (versão 2.3.3, atualizado em 21 de outubro de 2026) é um app de chat para iPhone e iPad que conversa com o seu próprio servidor Ollama, LM Studio ou compatível com OpenAI e também pode executar modelos MLX no aparelho.** O download é gratuito e há planos opcionais Reins Pro. O desenvolvedor diz que não há login nem coleta de dados, e cada afirmação aqui vem da página da App Store, do site do desenvolvedor e de seus documentos legais.",
+    "leadAnswerBlock": "**O Reins (versão 2.4.0, atualizado em 12 de dezembro de 2026) é um app de chat para iPhone e iPad que conversa com o seu próprio servidor Ollama, LM Studio ou compatível com OpenAI e também pode executar modelos MLX no aparelho.** O download é gratuito e há planos opcionais Reins Pro. O desenvolvedor diz que não há login nem coleta de dados, e cada afirmação aqui vem da página da App Store, do site do desenvolvedor e de seus documentos legais.",
     "quickAnswerTop": {
       "pt": {
         "question": "O Reins precisa de um servidor ou consegue executar modelos sozinho?",
@@ -2083,7 +2083,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Manutenção: a versão 2.3.3 foi lançada em 21 de outubro de 2026 e o repositório do GitHub foi atualizado pela última vez em 14 de outubro de 2026, portanto não há aviso de projeto abandonado.",
+          "Manutenção: a versão 2.4.0 foi lançada em 12 de dezembro de 2026 e o repositório do GitHub foi atualizado pela última vez em 14 de outubro de 2026, portanto não há aviso de projeto abandonado.",
           "Motores: seu próprio servidor Ollama, LM Studio ou compatível com OpenAI, Ollama Cloud, ou MLX e Apple Foundation Models no aparelho.",
           "Custo: download gratuito com o Reins Pro nos planos mensal, anual e vitalício.",
           "Código: fechado desde a versão 2; o repositório público contém o código apenas até a versão 1.3.4.",
@@ -2136,7 +2136,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Como obter": "[github.com/ibrahimcetin/reins](https://github.com/ibrahimcetin/reins), somente a versão 1.3.4 e anteriores"
           }
         ],
-        "note": "Versão analisada: 2.3.3, lançada em 21 de outubro de 2026 segundo a App Store; o app tem 72,8 MB antes de qualquer download de modelo. A página também mostra compatibilidade com macOS e o README do repositório cita o Mac, mas ela não diz se é uma versão nativa para Mac. Os preços vêm da App Store brasileira e variam conforme o país."
+        "note": "Versão analisada: 2.4.0, lançada em 12 de dezembro de 2026 segundo a App Store; o app tem 81,2 MB antes de qualquer download de modelo. A página também mostra compatibilidade com macOS e o README do repositório cita o Mac, mas ela não diz se é uma versão nativa para Mac. Os preços vêm da App Store brasileira e variam conforme o país."
       },
       "requirements": {
         "id": "requirements",
@@ -2335,7 +2335,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-10-30",
-    "dateModified": "2026-10-30",
+    "dateModified": "2026-12-18",
     "next_refresh_due": "2027-04-30",
     "theme": "Mobile & Edge LLMs",
     "heroImage": "/images/reins-review-hero-ar.webp",
@@ -2370,7 +2370,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "iPad",
       "Apple silicon"
     ],
-    "leadAnswerBlock": "**Reins (الإصدار 2.3.3، حُدّث في 21 أكتوبر 2026) تطبيق دردشة لـ iPhone وiPad يتحدث مع خادم Ollama أو LM Studio أو خادم متوافق مع OpenAI تديره بنفسك، ويستطيع أيضًا تشغيل نماذج MLX على الجهاز.** التنزيل مجاني وتتوفر خطط Reins Pro اختيارية. يقول المطوّر إنه لا يوجد تسجيل دخول ولا جمع بيانات، وكل عبارة هنا مصدرها صفحة App Store وموقع المطوّر ووثائقه القانونية.",
+    "leadAnswerBlock": "**Reins (الإصدار 2.4.0، حُدّث في 12 ديسمبر 2026) تطبيق دردشة لـ iPhone وiPad يتحدث مع خادم Ollama أو LM Studio أو خادم متوافق مع OpenAI تديره بنفسك، ويستطيع أيضًا تشغيل نماذج MLX على الجهاز.** التنزيل مجاني وتتوفر خطط Reins Pro اختيارية. يقول المطوّر إنه لا يوجد تسجيل دخول ولا جمع بيانات، وكل عبارة هنا مصدرها صفحة App Store وموقع المطوّر ووثائقه القانونية.",
     "quickAnswerTop": {
       "ar": {
         "question": "هل يحتاج Reins إلى خادم، أم يستطيع تشغيل النماذج بنفسه؟",
@@ -2458,7 +2458,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "الصيانة: صدر الإصدار 2.3.3 في 21 أكتوبر 2026 وآخر دفع إلى مستودع GitHub كان في 14 أكتوبر 2026، فلا ينطبق تحذير المشروع المهمل.",
+          "الصيانة: صدر الإصدار 2.4.0 في 12 ديسمبر 2026 وآخر دفع إلى مستودع GitHub كان في 14 أكتوبر 2026، فلا ينطبق تحذير المشروع المهمل.",
           "المحركات: خادم Ollama أو LM Studio أو خادم متوافق مع OpenAI تديره بنفسك، أو Ollama Cloud، أو MLX وApple Foundation Models على الجهاز.",
           "التكلفة: تنزيل مجاني مع Reins Pro بخطط شهرية وسنوية ومدى الحياة.",
           "الشيفرة: مغلقة منذ الإصدار 2؛ المستودع العام يحتوي الشيفرة حتى الإصدار 1.3.4 فقط.",
@@ -2511,7 +2511,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "مصدر الحصول عليه": "[github.com/ibrahimcetin/reins](https://github.com/ibrahimcetin/reins)، الإصدار 1.3.4 وما قبله فقط"
           }
         ],
-        "note": "الإصدار المراجَع: 2.3.3، صدر في 21 أكتوبر 2026 بحسب App Store؛ وحجم التطبيق 72.8 ميغابايت قبل تنزيل أي نموذج. تُظهر الصفحة أيضًا توافقًا مع macOS ويذكر README المستودع جهاز Mac، لكنها لا تبيّن إن كانت نسخة Mac أصلية. الأسعار من المتجر الأمريكي وتختلف حسب البلد."
+        "note": "الإصدار المراجَع: 2.4.0، صدر في 12 ديسمبر 2026 بحسب App Store؛ وحجم التطبيق 81.2 ميغابايت قبل تنزيل أي نموذج. تُظهر الصفحة أيضًا توافقًا مع macOS ويذكر README المستودع جهاز Mac، لكنها لا تبيّن إن كانت نسخة Mac أصلية. الأسعار من المتجر الأمريكي وتختلف حسب البلد."
       },
       "requirements": {
         "id": "requirements",
@@ -2710,7 +2710,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-10-30",
-    "dateModified": "2026-10-30",
+    "dateModified": "2026-12-18",
     "next_refresh_due": "2027-04-30",
     "theme": "Mobile & Edge LLMs",
     "heroImage": "/images/reins-review-hero-zh.webp",
@@ -2745,7 +2745,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "iPad",
       "Apple silicon"
     ],
-    "leadAnswerBlock": "**Reins（版本 2.3.3，2026 年 10 月 21 日更新）是一款 iPhone 和 iPad 聊天应用，可与你自己的 Ollama、LM Studio 或兼容 OpenAI 的服务器通信，也能在设备上运行 MLX 模型。**应用可免费下载，并提供可选的 Reins Pro 方案。开发者称应用无需登录、不收集数据；本文所有陈述均来自 App Store 页面、开发者官网及其政策文件。",
+    "leadAnswerBlock": "**Reins（版本 2.4.0，2026 年 12 月 12 日更新）是一款 iPhone 和 iPad 聊天应用，可与你自己的 Ollama、LM Studio 或兼容 OpenAI 的服务器通信，也能在设备上运行 MLX 模型。**应用可免费下载，并提供可选的 Reins Pro 方案。开发者称应用无需登录、不收集数据；本文所有陈述均来自 App Store 页面、开发者官网及其政策文件。",
     "quickAnswerTop": {
       "zh": {
         "question": "Reins 必须有服务器，还是能自己运行模型？",
@@ -2833,7 +2833,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "维护情况：2.3.3 版于 2026 年 10 月 21 日发布，GitHub 仓库最近一次推送在 2026 年 10 月 14 日，因此无需显示停更警告。",
+          "维护情况：2.4.0 版于 2026 年 12 月 12 日发布，GitHub 仓库最近一次推送在 2026 年 10 月 14 日，因此无需显示停更警告。",
           "推理引擎：你自己的 Ollama、LM Studio 或兼容 OpenAI 的服务器、Ollama Cloud，或设备上的 MLX 与 Apple Foundation Models。",
           "费用：免费下载，Reins Pro 提供月付、年付和买断方案。",
           "源代码：第 2 版起闭源；公开仓库只包含截至 1.3.4 版的代码。",
@@ -2886,7 +2886,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "获取方式": "[github.com/ibrahimcetin/reins](https://github.com/ibrahimcetin/reins)，仅限 1.3.4 版及更早版本"
           }
         ],
-        "note": "评测版本：2.3.3，据 App Store 于 2026 年 10 月 21 日发布；下载任何模型前应用大小为 72.8 MB。页面还显示支持 macOS，仓库 README 也提到 Mac，但页面没有说明是否为原生 Mac 版本。价格取自美国区，各国家和地区有所不同。"
+        "note": "评测版本：2.4.0，据 App Store 于 2026 年 12 月 12 日发布；下载任何模型前应用大小为 81.2 MB。页面还显示支持 macOS，仓库 README 也提到 Mac，但页面没有说明是否为原生 Mac 版本。价格取自美国区，各国家和地区有所不同。"
       },
       "requirements": {
         "id": "requirements",
@@ -3085,7 +3085,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-10-30",
-    "dateModified": "2026-10-30",
+    "dateModified": "2026-12-18",
     "next_refresh_due": "2027-04-30",
     "theme": "Mobile & Edge LLMs",
     "heroImage": "/images/reins-review-hero-ko.webp",
@@ -3120,7 +3120,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "iPad",
       "Apple silicon"
     ],
-    "leadAnswerBlock": "**Reins(버전 2.3.3, 2026년 10월 21일 업데이트)는 직접 운영하는 Ollama, LM Studio 또는 OpenAI 호환 서버와 통신하고 기기에서 MLX 모델도 실행할 수 있는 iPhone·iPad용 채팅 앱입니다.** 다운로드는 무료이며 선택형 Reins Pro 요금제가 있습니다. 개발자는 로그인과 데이터 수집이 없다고 밝히고 있으며, 여기 모든 서술은 App Store 페이지, 개발자 웹사이트, 정책 문서에 근거합니다.",
+    "leadAnswerBlock": "**Reins(버전 2.4.0, 2026년 12월 12일 업데이트)는 직접 운영하는 Ollama, LM Studio 또는 OpenAI 호환 서버와 통신하고 기기에서 MLX 모델도 실행할 수 있는 iPhone·iPad용 채팅 앱입니다.** 다운로드는 무료이며 선택형 Reins Pro 요금제가 있습니다. 개발자는 로그인과 데이터 수집이 없다고 밝히고 있으며, 여기 모든 서술은 App Store 페이지, 개발자 웹사이트, 정책 문서에 근거합니다.",
     "quickAnswerTop": {
       "ko": {
         "question": "Reins는 서버가 꼭 필요한가요, 아니면 혼자서 모델을 실행할 수 있나요?",
@@ -3208,7 +3208,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "유지 관리: 버전 2.3.3이 2026년 10월 21일에 출시되었고 GitHub 저장소의 마지막 푸시는 2026년 10월 14일이어서 업데이트 중단 경고는 해당하지 않습니다.",
+          "유지 관리: 버전 2.4.0이 2026년 12월 12일에 출시되었고 GitHub 저장소의 마지막 푸시는 2026년 10월 14일이어서 업데이트 중단 경고는 해당하지 않습니다.",
           "엔진: 직접 운영하는 Ollama, LM Studio, OpenAI 호환 서버, Ollama Cloud, 또는 기기의 MLX와 Apple Foundation Models.",
           "비용: 무료 다운로드이며 Reins Pro는 월간·연간·평생 요금제입니다.",
           "소스: 버전 2부터 비공개이며 공개 저장소에는 버전 1.3.4까지의 코드만 있습니다.",
@@ -3261,7 +3261,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "입수 방법": "[github.com/ibrahimcetin/reins](https://github.com/ibrahimcetin/reins), 버전 1.3.4 이하만"
           }
         ],
-        "note": "리뷰한 버전은 2.3.3으로 App Store에 따르면 2026년 10월 21일에 출시되었으며, 모델을 내려받기 전 앱 크기는 72.8 MB입니다. 페이지에는 macOS 호환도 표시되고 저장소 README도 Mac을 언급하지만, 네이티브 Mac 버전인지는 나와 있지 않습니다. 가격은 한국 스토어 기준이며 국가마다 다릅니다."
+        "note": "리뷰한 버전은 2.4.0으로 App Store에 따르면 2026년 12월 12일에 출시되었으며, 모델을 내려받기 전 앱 크기는 81.2 MB입니다. 페이지에는 macOS 호환도 표시되고 저장소 README도 Mac을 언급하지만, 네이티브 Mac 버전인지는 나와 있지 않습니다. 가격은 한국 스토어 기준이며 국가마다 다릅니다."
       },
       "requirements": {
         "id": "requirements",

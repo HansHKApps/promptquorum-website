@@ -75,7 +75,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: 'Even if your kit never sends power to the grid, you still tell Enedis it exists. Enedis recommends doing this online.' },
         ],
         callouts: [
-          { type: 'note', text: 'This section reports Enedis\'s own published procedure. Confirm the current wording on [enedis.fr](https://www.enedis.fr/autoconsommer-la-totalite-de-lenergie-produite-par-vos-panneaux) before you connect a kit. This page is not legal or electrical-safety advice; have a qualified electrician check your setup. Sources consulted 18 December 2026.' },
+          { type: 'note', text: 'This section reports Enedis\'s own published procedure. Confirm the current wording on [enedis.fr](https://www.enedis.fr/autoconsommer-la-totalite-de-lenergie-produite-par-vos-panneaux) before you connect a kit. This page is not legal or electrical-safety advice; have a qualified electrician check your setup.' },
         ],
       },
       wiringStandard: {
@@ -231,7 +231,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: 'Auch wenn Ihr Set nie Strom ins Netz liefert, teilen Sie Enedis mit, dass es existiert. Enedis empfiehlt dafür den Online-Weg.' },
         ],
         callouts: [
-          { type: 'note', text: 'Dieser Abschnitt gibt das von Enedis veröffentlichte Verfahren wieder. Prüfen Sie den aktuellen Wortlaut auf [enedis.fr](https://www.enedis.fr/autoconsommer-la-totalite-de-lenergie-produite-par-vos-panneaux), bevor Sie ein Set anschließen. Diese Seite ist keine Rechts- oder Elektrosicherheitsberatung; lassen Sie Ihre Installation von einer Elektrofachkraft prüfen. Quellen abgerufen am 18. Dezember 2026.' },
+          { type: 'note', text: 'Dieser Abschnitt gibt das von Enedis veröffentlichte Verfahren wieder. Prüfen Sie den aktuellen Wortlaut auf [enedis.fr](https://www.enedis.fr/autoconsommer-la-totalite-de-lenergie-produite-par-vos-panneaux), bevor Sie ein Set anschließen. Diese Seite ist keine Rechts- oder Elektrosicherheitsberatung; lassen Sie Ihre Installation von einer Elektrofachkraft prüfen.' },
         ],
       },
       wiringStandard: {
@@ -388,7 +388,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: 'Même si votre kit n\'envoie jamais de courant sur le réseau, vous signalez son existence à Enedis. Enedis recommande de le faire en ligne.' },
         ],
         callouts: [
-          { type: 'note', text: 'Cette section reprend la procédure publiée par Enedis. Vérifiez le texte en vigueur sur [enedis.fr](https://www.enedis.fr/autoconsommer-la-totalite-de-lenergie-produite-par-vos-panneaux) avant de brancher un kit. Cette page ne constitue ni un conseil juridique ni un conseil en sécurité électrique ; faites vérifier votre installation par un électricien qualifié. Sources consultées le 18 décembre 2026.' },
+          { type: 'note', text: 'Cette section reprend la procédure publiée par Enedis. Vérifiez le texte en vigueur sur [enedis.fr](https://www.enedis.fr/autoconsommer-la-totalite-de-lenergie-produite-par-vos-panneaux) avant de brancher un kit. Cette page ne constitue ni un conseil juridique ni un conseil en sécurité électrique ; faites vérifier votre installation par un électricien qualifié.' },
         ],
       },
       wiringStandard: {
@@ -545,7 +545,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: 'キットが系統に電力を送らなくても、Enedisにその存在を伝える必要があります。Enedisはオンラインでの手続きを勧めています。' },
         ],
         callouts: [
-          { type: 'note', text: 'この節はEnedisが公表している手続きを紹介するものです。キットを接続する前に、[enedis.fr](https://www.enedis.fr/autoconsommer-la-totalite-de-lenergie-produite-par-vos-panneaux)で最新の記載を確認してください。本ページは法律や電気安全に関する助言ではありません。設置内容は有資格の電気技師に確認してもらってください。情報源の確認日は2026年12月18日です。' },
+          { type: 'note', text: 'この節はEnedisが公表している手続きを紹介するものです。キットを接続する前に、[enedis.fr](https://www.enedis.fr/autoconsommer-la-totalite-de-lenergie-produite-par-vos-panneaux)で最新の記載を確認してください。本ページは法律や電気安全に関する助言ではありません。設置内容は有資格の電気技師に確認してもらってください。' },
         ],
       },
       wiringStandard: {
@@ -702,7 +702,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: '即使您的套件从不向电网送电，也要告知Enedis它的存在。Enedis建议在线办理。' },
         ],
         callouts: [
-          { type: 'note', text: '本节转述Enedis公布的流程。接入套件前，请在[enedis.fr](https://www.enedis.fr/autoconsommer-la-totalite-de-lenergie-produite-par-vos-panneaux)核对最新表述。本页不构成法律或用电安全建议，请让有资质的电工检查您的安装。资料查阅日期为2026年12月18日。' },
+          { type: 'note', text: '本节转述Enedis公布的流程。接入套件前，请在[enedis.fr](https://www.enedis.fr/autoconsommer-la-totalite-de-lenergie-produite-par-vos-panneaux)核对最新表述。本页不构成法律或用电安全建议，请让有资质的电工检查您的安装。' },
         ],
       },
       wiringStandard: {
@@ -859,7 +859,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: 'Aunque tu kit nunca envíe electricidad a la red, debes comunicar a Enedis que existe. Enedis recomienda hacerlo en línea.' },
         ],
         callouts: [
-          { type: 'note', text: 'Esta sección recoge el procedimiento publicado por Enedis. Confirma el texto vigente en [enedis.fr](https://www.enedis.fr/autoconsommer-la-totalite-de-lenergie-produite-par-vos-panneaux) antes de conectar un kit. Esta página no es asesoramiento jurídico ni de seguridad eléctrica; pide a un electricista cualificado que revise tu instalación. Fuentes consultadas el 18 de diciembre de 2026.' },
+          { type: 'note', text: 'Esta sección recoge el procedimiento publicado por Enedis. Confirma el texto vigente en [enedis.fr](https://www.enedis.fr/autoconsommer-la-totalite-de-lenergie-produite-par-vos-panneaux) antes de conectar un kit. Esta página no es asesoramiento jurídico ni de seguridad eléctrica; pide a un electricista cualificado que revise tu instalación.' },
         ],
       },
       wiringStandard: {
@@ -1016,7 +1016,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: 'Mesmo que seu kit nunca envie energia à rede, você informa à Enedis que ele existe. A Enedis recomenda fazer isso online.' },
         ],
         callouts: [
-          { type: 'note', text: 'Esta seção reproduz o procedimento publicado pela Enedis. Confirme o texto vigente em [enedis.fr](https://www.enedis.fr/autoconsommer-la-totalite-de-lenergie-produite-par-vos-panneaux) antes de ligar um kit. Esta página não é aconselhamento jurídico nem de segurança elétrica; peça a um eletricista qualificado que verifique sua instalação. Fontes consultadas em 18 de dezembro de 2026.' },
+          { type: 'note', text: 'Esta seção reproduz o procedimento publicado pela Enedis. Confirme o texto vigente em [enedis.fr](https://www.enedis.fr/autoconsommer-la-totalite-de-lenergie-produite-par-vos-panneaux) antes de ligar um kit. Esta página não é aconselhamento jurídico nem de segurança elétrica; peça a um eletricista qualificado que verifique sua instalação.' },
         ],
       },
       wiringStandard: {
@@ -1173,7 +1173,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: 'حتى لو لم يرسل طقمك أي طاقة إلى الشبكة، عليك إبلاغ Enedis بوجوده. وتوصي Enedis بإجراء ذلك إلكترونيًا.' },
         ],
         callouts: [
-          { type: 'note', text: 'يعرض هذا القسم الإجراء المنشور لدى Enedis. تأكد من الصياغة الحالية في [enedis.fr](https://www.enedis.fr/autoconsommer-la-totalite-de-lenergie-produite-par-vos-panneaux) قبل توصيل أي طقم. هذه الصفحة ليست استشارة قانونية ولا استشارة في السلامة الكهربائية؛ اطلب من كهربائي مؤهل فحص تركيبتك. تم الاطلاع على المصادر في 18 ديسمبر 2026.' },
+          { type: 'note', text: 'يعرض هذا القسم الإجراء المنشور لدى Enedis. تأكد من الصياغة الحالية في [enedis.fr](https://www.enedis.fr/autoconsommer-la-totalite-de-lenergie-produite-par-vos-panneaux) قبل توصيل أي طقم. هذه الصفحة ليست استشارة قانونية ولا استشارة في السلامة الكهربائية؛ اطلب من كهربائي مؤهل فحص تركيبتك.' },
         ],
       },
       wiringStandard: {
@@ -1330,7 +1330,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: '키트가 계통에 전력을 보내지 않더라도 Enedis에 그 존재를 알려야 합니다. Enedis는 온라인 신고를 권장합니다.' },
         ],
         callouts: [
-          { type: 'note', text: '이 부분은 Enedis가 공개한 절차를 전달하는 것입니다. 키트를 연결하기 전에 [enedis.fr](https://www.enedis.fr/autoconsommer-la-totalite-de-lenergie-produite-par-vos-panneaux)에서 최신 문구를 확인하세요. 이 페이지는 법률 자문이나 전기 안전 자문이 아닙니다. 설치 상태는 자격 있는 전기 기술자에게 점검받으세요. 출처 확인일은 2026년 12월 18일입니다.' },
+          { type: 'note', text: '이 부분은 Enedis가 공개한 절차를 전달하는 것입니다. 키트를 연결하기 전에 [enedis.fr](https://www.enedis.fr/autoconsommer-la-totalite-de-lenergie-produite-par-vos-panneaux)에서 최신 문구를 확인하세요. 이 페이지는 법률 자문이나 전기 안전 자문이 아닙니다. 설치 상태는 자격 있는 전기 기술자에게 점검받으세요.' },
         ],
       },
       wiringStandard: {

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 290" width="800" height="290" role="img" aria-label="Pile de développement hors ligne : 5 composants" lang="fr">
+<title>Pile de développement hors ligne : 5 composants</title>
+<metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/"><rdf:Description><dc:creator>PromptQuorum</dc:creator><dc:rights>© PromptQuorum — promptquorum.com</dc:rights><dc:source>https://www.promptquorum.com/power-local-llm/local-coding-llm-without-internet</dc:source><dc:title>Pile de développement hors ligne : 5 composants</dc:title></rdf:Description></rdf:RDF></metadata>
+<rect width="800" height="290" fill="#FFFFFF"/>
+<text x="400" y="30" font-size="20" font-weight="700" fill="#1C1B1F" text-anchor="middle" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">Pile de développement hors ligne : 5 composants</text>
+<text x="400" y="54" font-size="13" font-weight="400" fill="#49454F" text-anchor="middle" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">Mettre en cache une fois en ligne · environ 50 à 80 Go</text>
+<text x="30" y="85" font-size="12" font-weight="700" fill="#79747E" text-anchor="start" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">Composant</text>
+<text x="220" y="85" font-size="12" font-weight="700" fill="#79747E" text-anchor="start" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">Remplacement hors ligne</text>
+<text x="620" y="85" font-size="12" font-weight="700" fill="#79747E" text-anchor="start" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">Espace disque</text>
+<line x1="18" y1="96" x2="782" y2="96" stroke="#E8DEF8" stroke-width="1.5"/>
+<rect x="18" y="98" width="764" height="32" rx="3" fill="#F7F2FA"/>
+<text x="30" y="118" font-size="12" font-weight="700" fill="#6750A4" text-anchor="start" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">Modèle local</text>
+<text x="220" y="118" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="start" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">Ollama + Qwen3-Coder 30B</text>
+<text x="620" y="118" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="start" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">environ 19 Go</text>
+<line x1="18" y1="130" x2="782" y2="130" stroke="#E8DEF8" stroke-width="1"/>
+<text x="30" y="150" font-size="12" font-weight="700" fill="#1C1B1F" text-anchor="start" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">Outil d’éditeur</text>
+<text x="220" y="150" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="start" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">Cline ou Aider</text>
+<text x="620" y="150" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="start" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">faible</text>
+<line x1="18" y1="162" x2="782" y2="162" stroke="#E8DEF8" stroke-width="1"/>
+<text x="30" y="182" font-size="12" font-weight="700" fill="#1C1B1F" text-anchor="start" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">Cache de paquets</text>
+<text x="220" y="182" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="start" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">Verdaccio (npm), devpi ou wheels (pip), cargo, go</text>
+<text x="620" y="182" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="start" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">selon le projet</text>
+<line x1="18" y1="194" x2="782" y2="194" stroke="#E8DEF8" stroke-width="1"/>
+<text x="30" y="214" font-size="12" font-weight="700" fill="#1C1B1F" text-anchor="start" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">Documentation</text>
+<text x="220" y="214" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="start" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">DevDocs ou Zeal</text>
+<text x="620" y="214" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="start" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">quelques Go</text>
+<line x1="18" y1="226" x2="782" y2="226" stroke="#E8DEF8" stroke-width="1"/>
+<text x="30" y="246" font-size="12" font-weight="700" fill="#1C1B1F" text-anchor="start" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">Recherche locale</text>
+<text x="220" y="246" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="start" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">ripgrep et rga</text>
+<text x="620" y="246" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="start" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">environ 10 Mo</text>
+<line x1="18" y1="258" x2="782" y2="258" stroke="#E8DEF8" stroke-width="1"/>
+<text x="782" y="278" font-size="10" fill="#79747E" text-anchor="end" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">promptquorum.com</text>
+</svg>

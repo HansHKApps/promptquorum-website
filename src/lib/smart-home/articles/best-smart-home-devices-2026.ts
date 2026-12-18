@@ -6,7 +6,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
     freshness_tier: 'monthly',
     publishDate: '2026-06-04',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-18',
     next_refresh_due: '2027-04-01',
     last_full_refresh: '2026-12-11',
     next_seo_review_due: '2027-04-01',
@@ -243,7 +243,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { Sensor: 'Motion', Pick: 'Aqara P1 (~$25–30)', Use: 'Lights and occupancy triggers' },
           { Sensor: 'Door/window', Pick: 'SONOFF SNZB-04P (~$15–25)', Use: 'Entry alerts, security automations' },
           { Sensor: 'Temperature/humidity', Pick: 'Zigbee temp sensor', Use: 'Climate automation' },
-          { Sensor: 'Presence (advanced)', Pick: 'Aqara FP2 (~$85)', Use: 'Stationary-person detection for lighting' },
+          { Sensor: 'Presence (advanced)', Pick: 'Aqara FP2 (~$83)', Use: 'Stationary-person detection for lighting' },
         ],
         items: [
           '**Motion ≠ presence.** A PIR motion sensor detects movement; an mmWave presence sensor like the Aqara FP2 can detect a stationary person — use mmWave for offices, bedrooms, bathrooms, and living-room lighting automation where "did they leave the room" matters.',
@@ -253,7 +253,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         affiliateLinks: [
           { label: 'Check Aqara P1 price →', url: 'https://www.aqara.com/en/product/motion-sensor-p1/', productName: 'Aqara P1', productCategory: 'Zigbee sensor', priceRange: '~$25–30' },
           { label: 'Check SONOFF SNZB-04P price →', url: 'https://sonoff.tech/en-us/products/sonoff-zigbee-door-window-sensor-snzb-04p', productName: 'SONOFF SNZB-04P', productCategory: 'Zigbee sensor', priceRange: '~$15–25' },
-          { label: 'Check Aqara FP2 price →', url: 'https://www.aqara.com/us/product/presence-sensor-fp2/', productName: 'Aqara FP2', productCategory: 'Presence sensor', priceRange: '~$85' },
+          { label: 'Check Aqara FP2 price →', url: 'https://www.aqara.com/us/product/presence-sensor-fp2/', productName: 'Aqara FP2', productCategory: 'Presence sensor', priceRange: '~$83' },
         ],
       },
       locks: {
@@ -350,7 +350,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { label: 'Check Connect ZBT-2 price →', url: 'https://www.home-assistant.io/connect/zbt-2/', productName: 'Home Assistant Connect ZBT-2', productCategory: 'Zigbee/Thread coordinator', priceRange: '$49/€45' },
           { label: 'Check current Reolink prices →', url: 'https://reolink.com/product/rlc-810a/', productName: 'Reolink RLC-810A', productCategory: 'Security camera', priceRange: '~$80–130' },
           { label: 'Check Aqara P1 price →', url: 'https://www.aqara.com/en/product/motion-sensor-p1/', productName: 'Aqara P1', productCategory: 'Zigbee sensor', priceRange: '~$25–30' },
-          { label: 'Check Aqara FP2 price →', url: 'https://www.aqara.com/us/product/presence-sensor-fp2/', productName: 'Aqara FP2', productCategory: 'Presence sensor', priceRange: '~$85' },
+          { label: 'Check Aqara FP2 price →', url: 'https://www.aqara.com/us/product/presence-sensor-fp2/', productName: 'Aqara FP2', productCategory: 'Presence sensor', priceRange: '~$83' },
         ],
       },
       whatNotToBuy: {
@@ -446,7 +446,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       author: authorPerson(),
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-06-04',
-      dateModified: '2026-12-11',
+      dateModified: '2026-12-18',
       about: [{ '@type': 'Thing', name: 'Smart home devices' }, { '@type': 'Thing', name: 'Home Assistant' }, { '@type': 'Thing', name: 'Local control' }, { '@type': 'Thing', name: 'Zigbee' }, { '@type': 'Thing', name: 'Matter' }],
       'proficiencyLevel': 'Intermediate',
       speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] },
@@ -533,7 +533,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ar: {
     freshness_tier: 'monthly',
     publishDate: '2026-06-04',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-18',
     next_refresh_due: '2027-04-01',
     last_full_refresh: '2026-12-11',
     next_seo_review_due: '2027-04-01',
@@ -769,7 +769,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'المستشعر': 'الحركة', 'الاختيار': 'Aqara P1 (~$25–30)', 'الاستخدام': 'محفزات الإضاءة والتواجد' },
           { 'المستشعر': 'الباب/النافذة', 'الاختيار': 'SONOFF SNZB-04P (~$15–25)', 'الاستخدام': 'تنبيهات الدخول، أتمتة الأمان' },
           { 'المستشعر': 'الحرارة/الرطوبة', 'الاختيار': 'مستشعر حرارة Zigbee', 'الاستخدام': 'أتمتة التحكم بالمناخ' },
-          { 'المستشعر': 'التواجد (متقدم)', 'الاختيار': 'Aqara FP2 (~$85)', 'الاستخدام': 'كشف الشخص الساكن للإضاءة' },
+          { 'المستشعر': 'التواجد (متقدم)', 'الاختيار': 'Aqara FP2 (~$83)', 'الاستخدام': 'كشف الشخص الساكن للإضاءة' },
         ],
         items: [
           '**الحركة ≠ التواجد.** مستشعر الحركة PIR يكتشف الحركة؛ أما مستشعر التواجد بتقنية mmWave مثل Aqara FP2 فيمكنه كشف شخص ساكن — استخدم mmWave للمكاتب وغرف النوم والحمامات وأتمتة إضاءة غرفة المعيشة حيث يهم "هل غادروا الغرفة".',
@@ -779,7 +779,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         affiliateLinks: [
           { label: 'تحقق من سعر Aqara P1 ←', url: 'https://www.aqara.com/en/product/motion-sensor-p1/', productName: 'Aqara P1', productCategory: 'Zigbee sensor', priceRange: '~$25–30' },
           { label: 'تحقق من سعر SONOFF SNZB-04P ←', url: 'https://sonoff.tech/en-us/products/sonoff-zigbee-door-window-sensor-snzb-04p', productName: 'SONOFF SNZB-04P', productCategory: 'Zigbee sensor', priceRange: '~$15–25' },
-          { label: 'تحقق من سعر Aqara FP2 ←', url: 'https://www.aqara.com/us/product/presence-sensor-fp2/', productName: 'Aqara FP2', productCategory: 'Presence sensor', priceRange: '~$85' },
+          { label: 'تحقق من سعر Aqara FP2 ←', url: 'https://www.aqara.com/us/product/presence-sensor-fp2/', productName: 'Aqara FP2', productCategory: 'Presence sensor', priceRange: '~$83' },
         ],
       },
       locks: {
@@ -876,7 +876,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { label: 'تحقق من سعر Connect ZBT-2 ←', url: 'https://www.home-assistant.io/connect/zbt-2/', productName: 'Home Assistant Connect ZBT-2', productCategory: 'Zigbee/Thread coordinator', priceRange: '$49' },
           { label: 'تحقق من أسعار Reolink الحالية ←', url: 'https://reolink.com/product/rlc-810a/', productName: 'Reolink RLC-810A', productCategory: 'Security camera', priceRange: '~$80–130' },
           { label: 'تحقق من سعر Aqara P1 ←', url: 'https://www.aqara.com/en/product/motion-sensor-p1/', productName: 'Aqara P1', productCategory: 'Zigbee sensor', priceRange: '~$25–30' },
-          { label: 'تحقق من سعر Aqara FP2 ←', url: 'https://www.aqara.com/us/product/presence-sensor-fp2/', productName: 'Aqara FP2', productCategory: 'Presence sensor', priceRange: '~$85' },
+          { label: 'تحقق من سعر Aqara FP2 ←', url: 'https://www.aqara.com/us/product/presence-sensor-fp2/', productName: 'Aqara FP2', productCategory: 'Presence sensor', priceRange: '~$83' },
         ],
       },
       whatNotToBuy: {
@@ -972,7 +972,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       author: authorPerson(),
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-06-04',
-      dateModified: '2026-12-11',
+      dateModified: '2026-12-18',
       about: [{ '@type': 'Thing', name: 'أجهزة المنزل الذكي' }, { '@type': 'Thing', name: 'Home Assistant' }, { '@type': 'Thing', name: 'التحكم المحلي' }, { '@type': 'Thing', name: 'Zigbee' }, { '@type': 'Thing', name: 'Matter' }],
       'proficiencyLevel': 'Intermediate',
       speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] },
@@ -1059,7 +1059,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   de: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-06-04',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-18',
     next_refresh_due: '2027-04-01',
     theme: 'Smart Home Foundations',
     affiliateDisclosure: true,
@@ -1495,7 +1495,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       author: authorPerson(),
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-06-04',
-      dateModified: '2026-12-11',
+      dateModified: '2026-12-18',
       about: [{ '@type': 'Thing', name: 'Smart-Home-Geräte' }, { '@type': 'Thing', name: 'Home Assistant' }, { '@type': 'Thing', name: 'Lokale Steuerung' }, { '@type': 'Thing', name: 'Zigbee' }, { '@type': 'Thing', name: 'Matter' }],
       'proficiencyLevel': 'Intermediate',
       speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] },
@@ -1592,7 +1592,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   es: {
     freshness_tier: 'monthly',
     publishDate: '2026-06-04',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-18',
     next_refresh_due: '2027-04-01',
     last_full_refresh: '2026-12-11',
     next_seo_review_due: '2027-04-01',
@@ -2031,7 +2031,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       author: authorPerson(),
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-06-04',
-      dateModified: '2026-12-11',
+      dateModified: '2026-12-18',
       about: [{ '@type': 'Thing', name: 'Dispositivos smart home' }, { '@type': 'Thing', name: 'Home Assistant' }, { '@type': 'Thing', name: 'Control local' }, { '@type': 'Thing', name: 'Zigbee' }, { '@type': 'Thing', name: 'Matter' }],
       'proficiencyLevel': 'Intermediate',
       speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] },
@@ -2118,7 +2118,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ko: {
     freshness_tier: 'monthly',
     publishDate: '2026-06-04',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-18',
     next_refresh_due: '2027-04-01',
     last_full_refresh: '2026-12-11',
     next_seo_review_due: '2027-04-01',
@@ -2354,7 +2354,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '센서': '동작', '추천 제품': 'Aqara P1(약 $25–30)', '용도': '조명 및 재실 감지 트리거' },
           { '센서': '문/창문', '추천 제품': 'SONOFF SNZB-04P(약 $15–25)', '용도': '출입 알림, 보안 자동화' },
           { '센서': '온도/습도', '추천 제품': 'Zigbee 온도 센서', '용도': '냉난방 자동화' },
-          { '센서': '재실 감지(고급)', '추천 제품': 'Aqara FP2(약 $85)', '용도': '조명을 위한 정지 상태 재실 감지' },
+          { '센서': '재실 감지(고급)', '추천 제품': 'Aqara FP2(약 $83)', '용도': '조명을 위한 정지 상태 재실 감지' },
         ],
         items: [
           '**동작 ≠ 재실.** PIR 동작 센서는 움직임을 감지하고, Aqara FP2 같은 mmWave 재실 센서는 정지 상태의 사람을 감지할 수 있습니다 — "방을 떠났는지"가 중요한 사무실, 침실, 욕실, 거실 조명 자동화에는 mmWave를 사용하십시오.',
@@ -2364,7 +2364,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         affiliateLinks: [
           { label: 'Aqara P1 가격 확인 →', url: 'https://www.aqara.com/en/product/motion-sensor-p1/', productName: 'Aqara P1', productCategory: 'Zigbee sensor', priceRange: '~$25–30' },
           { label: 'SONOFF SNZB-04P 가격 확인 →', url: 'https://sonoff.tech/en-us/products/sonoff-zigbee-door-window-sensor-snzb-04p', productName: 'SONOFF SNZB-04P', productCategory: 'Zigbee sensor', priceRange: '~$15–25' },
-          { label: 'Aqara FP2 가격 확인 →', url: 'https://www.aqara.com/us/product/presence-sensor-fp2/', productName: 'Aqara FP2', productCategory: 'Presence sensor', priceRange: '~$85' },
+          { label: 'Aqara FP2 가격 확인 →', url: 'https://www.aqara.com/us/product/presence-sensor-fp2/', productName: 'Aqara FP2', productCategory: 'Presence sensor', priceRange: '~$83' },
         ],
       },
       locks: {
@@ -2461,7 +2461,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { label: 'Connect ZBT-2 가격 확인 →', url: 'https://www.home-assistant.io/connect/zbt-2/', productName: 'Home Assistant Connect ZBT-2', productCategory: 'Zigbee/Thread coordinator', priceRange: '$49' },
           { label: 'Reolink 현재 가격 확인 →', url: 'https://reolink.com/product/rlc-810a/', productName: 'Reolink RLC-810A', productCategory: 'Security camera', priceRange: '~$80–130' },
           { label: 'Aqara P1 가격 확인 →', url: 'https://www.aqara.com/en/product/motion-sensor-p1/', productName: 'Aqara P1', productCategory: 'Zigbee sensor', priceRange: '~$25–30' },
-          { label: 'Aqara FP2 가격 확인 →', url: 'https://www.aqara.com/us/product/presence-sensor-fp2/', productName: 'Aqara FP2', productCategory: 'Presence sensor', priceRange: '~$85' },
+          { label: 'Aqara FP2 가격 확인 →', url: 'https://www.aqara.com/us/product/presence-sensor-fp2/', productName: 'Aqara FP2', productCategory: 'Presence sensor', priceRange: '~$83' },
         ],
       },
       whatNotToBuy: {
@@ -2557,7 +2557,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       author: authorPerson(),
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-06-04',
-      dateModified: '2026-12-11',
+      dateModified: '2026-12-18',
       about: [{ '@type': 'Thing', name: 'Smart home devices' }, { '@type': 'Thing', name: 'Home Assistant' }, { '@type': 'Thing', name: 'Local control' }, { '@type': 'Thing', name: 'Zigbee' }, { '@type': 'Thing', name: 'Matter' }],
       'proficiencyLevel': 'Intermediate',
       speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] },
@@ -2644,7 +2644,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   fr: {
     freshness_tier: 'monthly',
     publishDate: '2026-06-04',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-18',
     next_refresh_due: '2027-04-01',
     last_full_refresh: '2026-12-11',
     next_seo_review_due: '2027-04-01',
@@ -3082,7 +3082,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       author: authorPerson(),
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-06-04',
-      dateModified: '2026-12-11',
+      dateModified: '2026-12-18',
       about: [{ '@type': 'Thing', name: 'Appareils de maison connectée' }, { '@type': 'Thing', name: 'Home Assistant' }, { '@type': 'Thing', name: 'Contrôle local' }, { '@type': 'Thing', name: 'Zigbee' }, { '@type': 'Thing', name: 'Matter' }],
       'proficiencyLevel': 'Intermediate',
       speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] },
@@ -3169,7 +3169,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ja: {
     freshness_tier: 'monthly',
     publishDate: '2026-06-04',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-18',
     next_refresh_due: '2027-04-01',
     last_full_refresh: '2026-12-11',
     next_seo_review_due: '2027-04-01',
@@ -3608,7 +3608,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       author: authorPerson(),
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-06-04',
-      dateModified: '2026-12-11',
+      dateModified: '2026-12-18',
       about: [{ '@type': 'Thing', name: 'スマートホーム機器' }, { '@type': 'Thing', name: 'Home Assistant' }, { '@type': 'Thing', name: 'ローカル制御' }, { '@type': 'Thing', name: 'Zigbee' }, { '@type': 'Thing', name: 'Matter' }],
       'proficiencyLevel': 'Intermediate',
       speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] },
@@ -3695,7 +3695,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   pt: {
     freshness_tier: 'monthly',
     publishDate: '2026-06-04',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-18',
     next_refresh_due: '2027-04-01',
     last_full_refresh: '2026-12-11',
     next_seo_review_due: '2027-04-01',
@@ -4133,7 +4133,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       author: authorPerson(),
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-06-04',
-      dateModified: '2026-12-11',
+      dateModified: '2026-12-18',
       about: [{ '@type': 'Thing', name: 'Dispositivos de casa inteligente' }, { '@type': 'Thing', name: 'Home Assistant' }, { '@type': 'Thing', name: 'Controle local' }, { '@type': 'Thing', name: 'Zigbee' }, { '@type': 'Thing', name: 'Matter' }],
       'proficiencyLevel': 'Intermediate',
       speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] },
@@ -4220,7 +4220,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   zh: {
     freshness_tier: 'monthly',
     publishDate: '2026-06-04',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-18',
     next_refresh_due: '2027-04-01',
     last_full_refresh: '2026-12-11',
     next_seo_review_due: '2027-04-01',
@@ -4456,7 +4456,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 传感器: '人体', 推荐: 'Aqara P1（约 $25–30）', 用途: '灯光与在室触发' },
           { 传感器: '门窗', 推荐: 'SONOFF SNZB-04P（约 $15–25）', 用途: '入侵提醒、安防自动化' },
           { 传感器: '温湿度', 推荐: 'Zigbee 温湿度传感器', 用途: '空调/暖通自动化' },
-          { 传感器: '存在感应（进阶）', 推荐: 'Aqara FP2（约 $85）', 用途: '静止人体检测，用于灯光' },
+          { 传感器: '存在感应（进阶）', 推荐: 'Aqara FP2（约 $83）', 用途: '静止人体检测，用于灯光' },
         ],
         items: [
           '**移动 ≠ 存在。** PIR 人体传感器检测移动；像 Aqara FP2 这样的 mmWave 存在传感器能检测静止的人——在办公室、卧室、浴室以及客厅照明自动化中，当"这个人是否已经离开房间"很重要时，用 mmWave。',
@@ -4466,7 +4466,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         affiliateLinks: [
           { label: '查看 Aqara P1 价格 →', url: 'https://www.aqara.com/en/product/motion-sensor-p1/', productName: 'Aqara P1', productCategory: 'Zigbee 传感器', priceRange: '约 $25–30' },
           { label: '查看 SONOFF SNZB-04P 价格 →', url: 'https://sonoff.tech/en-us/products/sonoff-zigbee-door-window-sensor-snzb-04p', productName: 'SONOFF SNZB-04P', productCategory: 'Zigbee 传感器', priceRange: '约 $15–25' },
-          { label: '查看 Aqara FP2 价格 →', url: 'https://www.aqara.com/us/product/presence-sensor-fp2/', productName: 'Aqara FP2', productCategory: '存在传感器', priceRange: '约 $85' },
+          { label: '查看 Aqara FP2 价格 →', url: 'https://www.aqara.com/us/product/presence-sensor-fp2/', productName: 'Aqara FP2', productCategory: '存在传感器', priceRange: '约 $83' },
         ],
       },
       locks: {
@@ -4563,7 +4563,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { label: '查看 Connect ZBT-2 价格 →', url: 'https://www.home-assistant.io/connect/zbt-2/', productName: 'Home Assistant Connect ZBT-2', productCategory: 'Zigbee/Thread 协调器', priceRange: '$49' },
           { label: '查看 Reolink 当前价格 →', url: 'https://reolink.com/product/rlc-810a/', productName: 'Reolink RLC-810A', productCategory: '安防摄像头', priceRange: '约 $80–130' },
           { label: '查看 Aqara P1 价格 →', url: 'https://www.aqara.com/en/product/motion-sensor-p1/', productName: 'Aqara P1', productCategory: 'Zigbee 传感器', priceRange: '约 $25–30' },
-          { label: '查看 Aqara FP2 价格 →', url: 'https://www.aqara.com/us/product/presence-sensor-fp2/', productName: 'Aqara FP2', productCategory: '存在传感器', priceRange: '约 $85' },
+          { label: '查看 Aqara FP2 价格 →', url: 'https://www.aqara.com/us/product/presence-sensor-fp2/', productName: 'Aqara FP2', productCategory: '存在传感器', priceRange: '约 $83' },
         ],
       },
       whatNotToBuy: {
@@ -4659,7 +4659,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       author: authorPerson(),
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-06-04',
-      dateModified: '2026-12-11',
+      dateModified: '2026-12-18',
       about: [{ '@type': 'Thing', name: '智能家居设备' }, { '@type': 'Thing', name: 'Home Assistant' }, { '@type': 'Thing', name: '本地控制' }, { '@type': 'Thing', name: 'Zigbee' }, { '@type': 'Thing', name: 'Matter' }],
       'proficiencyLevel': 'Intermediate',
       speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] },

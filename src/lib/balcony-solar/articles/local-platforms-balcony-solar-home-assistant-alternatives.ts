@@ -40,7 +40,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       en: {
         question: 'Which local platform fits balcony solar and battery storage?',
-        answer: 'Home Assistant lists 1,600+ integrations on home-assistant.io (checked 18 Dec 2026) and has a large community, which makes it a common default for general automation. EVCC is the purpose-built choice if EV surplus charging is your goal. ioBroker is the strong alternative for DACH (German-speaking) users. For monitoring with minimal setup, Solar Assistant (commercial, €59 one-time) or a Grafana/InfluxDB stack (open source) are simpler options.',
+        answer: 'Home Assistant lists 1,600+ integrations on home-assistant.io and has a large community, which makes it a common default for general automation. EVCC is the purpose-built choice if EV surplus charging is your goal. ioBroker is the strong alternative for DACH (German-speaking) users. For monitoring with minimal setup, Solar Assistant (commercial, €59 one-time) or a Grafana/InfluxDB stack (open source) are simpler options.',
         bullets: [
           'All major platforms connect over the same protocols — Modbus, MQTT, REST. Protocol is not what differentiates them',
           'Home Assistant: 1,600+ integrations listed on its own site, large community, active control + automation — a common default',
@@ -71,7 +71,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           'All nine platforms in this guide connect over the same interfaces — Modbus TCP/RTU, MQTT, REST. Ready-made device support differs, so check your model.',
-          'Home Assistant lists 1,600+ integrations on home-assistant.io (checked 18 Dec 2026) and has a large community — a common default for anyone who wants general automation plus solar monitoring.',
+          'Home Assistant lists 1,600+ integrations on home-assistant.io and has a large community — a common default for anyone who wants general automation plus solar monitoring.',
           'EVCC is purpose-built for PV-surplus EV charging and supports hundreds of devices. The software is free, but many commercial EV chargers need a paid sponsor token.',
           'ioBroker is a common Home Assistant alternative for DACH (German, Austrian, Swiss) users — a large Node.js-based adapter ecosystem with dedicated German-language community support.',
           'Solar Assistant is the only paid-licence software in this comparison (€59 one-time, 30-day free trial). It is built for monitoring; on supported inverters it can also change settings from Home Assistant or over MQTT, so check your model first.',
@@ -224,7 +224,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         tableFormat: true,
         callouts: [
-          { type: 'note', text: 'All "Runs locally" entries are Yes — that is the shared premise of every platform in this list. The local interfaces described here do not need a vendor cloud; some integrations, such as vehicle data in EVCC, do use one. Internet access is still needed for installation and updates, Solar Assistant needs it once to activate its licence, and optional remote access or cloud features go through external servers. The difference lies in what each platform does with the data once it arrives.' },
+          { type: 'note', text: 'All "Runs locally" entries are Yes — that is the shared premise of every platform in this list. The local interfaces described here do not need a vendor cloud; some integrations, such as vehicle data in EVCC, do use one. Internet access is still needed for installation and updates, Solar Assistant needs it once to activate its licence, and optional remote access or cloud features go through external servers. The difference lies in what each platform does with the data once it arrives. Setup difficulty is our own editorial estimate, not a measurement.' },
         ],
       },
       scenarios: {
@@ -262,7 +262,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'trade-note',
         title: 'Trade Note: Hardware Tariffs',
         content: [
-          '**The platforms in this guide are software with no direct exposure to trade tariffs.** The hardware they connect to is a different matter. The EU has restricted EU funding for projects using inverters from suppliers classed as high-risk since 1 May 2026; this applies to publicly funded projects, not to private purchases, and it is defined by the supplier\'s country (China, Russia, Iran and North Korea, per pv magazine), not by product brand ([pv magazine](https://www.pv-magazine.com/2026/05/04/eu-funding-ban-on-high-risk-inverters-including-chinese-suppliers-extends-to-bess/)). On 9 Dec 2026 the European Commission also published a proposed DiversifyEU package that could exclude high-risk inverter suppliers from EU-funded clean-energy projects and allow targeted trade measures on inverter imports if necessary; it still needs approval by the European Parliament and Council ([pv magazine](https://www.pv-magazine.com/2026/12/10/eu-targets-solar-inverters-in-push-to-cut-high-risk-dependencies/)). No EU anti-dumping case on Chinese inverters or lithium storage batteries was identified in our search (checked 2026-12-18).',
+          '**The platforms in this guide are software with no direct exposure to trade tariffs.** The hardware they connect to is a different matter. The EU has restricted EU funding for projects using inverters from suppliers classed as high-risk since 1 May 2026; this applies to publicly funded projects, not to private purchases, and it is defined by the supplier\'s country (China, Russia, Iran and North Korea, per pv magazine), not by product brand ([pv magazine](https://www.pv-magazine.com/2026/05/04/eu-funding-ban-on-high-risk-inverters-including-chinese-suppliers-extends-to-bess/)). On 9 Dec 2026 the European Commission also published a proposed DiversifyEU package that could exclude high-risk inverter suppliers from EU-funded clean-energy projects and allow targeted trade measures on inverter imports if necessary; it still needs approval by the European Parliament and Council ([pv magazine](https://www.pv-magazine.com/2026/12/10/eu-targets-solar-inverters-in-push-to-cut-high-risk-dependencies/)). No EU anti-dumping case on Chinese inverters or lithium storage batteries was identified in our search.',
           'Platform choice is trade-neutral — the software runs on any hardware once it is connected. Hardware prices and rules can change on short notice, so check current prices and the legal position when you buy.',
         ],
       },
@@ -424,7 +424,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       de: {
         question: 'Welche lokale Plattform passt zur Verbindung von Balkonkraftwerk und Batteriespeicher?',
-        answer: 'Home Assistant listet auf home-assistant.io mehr als 1.600 Integrationen (geprüft am 18. Dezember 2026) und hat eine große Community; das macht es zu einem verbreiteten Standard für allgemeine Automatisierung. EVCC ist die zweckgebaute Option, wenn Überschuss-Laden des E-Autos das Ziel ist. ioBroker ist die starke Alternative für DACH-Nutzer. Für Monitoring mit wenig Aufwand sind Solar Assistant (kommerziell, einmalig 59 €) oder ein Grafana/InfluxDB-Stack (Open Source) die einfacheren Optionen.',
+        answer: 'Home Assistant listet auf home-assistant.io mehr als 1.600 Integrationen und hat eine große Community; das macht es zu einem verbreiteten Standard für allgemeine Automatisierung. EVCC ist die zweckgebaute Option, wenn Überschuss-Laden des E-Autos das Ziel ist. ioBroker ist die starke Alternative für DACH-Nutzer. Für Monitoring mit wenig Aufwand sind Solar Assistant (kommerziell, einmalig 59 €) oder ein Grafana/InfluxDB-Stack (Open Source) die einfacheren Optionen.',
         bullets: [
           'Alle Hauptplattformen verbinden sich über dieselben Protokolle — Modbus, MQTT, REST. Das Protokoll unterscheidet sie nicht',
           'Home Assistant: über 1.600 Integrationen auf der eigenen Website gelistet, große Community, aktive Steuerung und Automatisierung — ein verbreiteter Standard',
@@ -455,7 +455,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           'Alle neun Plattformen nutzen dieselben Schnittstellen — Modbus TCP/RTU, MQTT, REST. Fertige Geräteunterstützung variiert, prüfen Sie Ihr Modell.',
-          'Home Assistant listet auf home-assistant.io mehr als 1.600 Integrationen (geprüft am 18. Dezember 2026) und hat eine große Community — ein verbreiteter Standard für alle, die allgemeine Automatisierung plus Solar-Monitoring wollen.',
+          'Home Assistant listet auf home-assistant.io mehr als 1.600 Integrationen und hat eine große Community — ein verbreiteter Standard für alle, die allgemeine Automatisierung plus Solar-Monitoring wollen.',
           'EVCC ist zweckgebaut für PV-Überschuss-Laden des E-Autos und unterstützt Hunderte Geräte. Die Software ist kostenlos, viele kommerzielle Wallboxen brauchen aber ein kostenpflichtiges Sponsor-Token.',
           'ioBroker ist eine verbreitete Alternative zu Home Assistant für DACH-Nutzer — ein großes Node.js-basiertes Adapter-Ökosystem mit engagierter deutschsprachiger Community-Unterstützung.',
           'Solar Assistant ist die einzige lizenzpflichtige Software in diesem Vergleich (einmalig 59 €, 30 Tage kostenlos testen). Es ist auf Monitoring ausgelegt; bei unterstützten Wechselrichtern kann es zusätzlich Einstellungen ändern, über Home Assistant oder MQTT — prüfen Sie zuerst Ihr Modell.',
@@ -608,7 +608,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         tableFormat: true,
         callouts: [
-          { type: 'note', text: 'Alle „Läuft lokal“-Einträge sind Ja — das ist die gemeinsame Grundlage aller Plattformen in dieser Liste. Die hier beschriebenen lokalen Schnittstellen brauchen keine Hersteller-Cloud; manche Integrationen, etwa Fahrzeugdaten in EVCC, nutzen aber eine. Für Installation und Updates ist trotzdem Internet nötig, Solar Assistant braucht es einmalig zur Lizenzaktivierung, und optionaler Fernzugriff oder Cloud-Funktionen laufen über externe Server. Der Unterschied liegt darin, was jede Plattform mit den Daten macht, sobald sie ankommen.' },
+          { type: 'note', text: 'Alle „Läuft lokal“-Einträge sind Ja — das ist die gemeinsame Grundlage aller Plattformen in dieser Liste. Die hier beschriebenen lokalen Schnittstellen brauchen keine Hersteller-Cloud; manche Integrationen, etwa Fahrzeugdaten in EVCC, nutzen aber eine. Für Installation und Updates ist trotzdem Internet nötig, Solar Assistant braucht es einmalig zur Lizenzaktivierung, und optionaler Fernzugriff oder Cloud-Funktionen laufen über externe Server. Der Unterschied liegt darin, was jede Plattform mit den Daten macht, sobald sie ankommen. Der Einrichtungsaufwand ist unsere redaktionelle Einschätzung, kein Messwert.' },
         ],
       },
       scenarios: {
@@ -646,7 +646,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'trade-note',
         title: 'Handelspolitischer Hinweis',
         content: [
-          '**Die Plattformen in diesem Leitfaden sind Software ohne direkte Zollexposition.** Die Hardware, mit der sie sich verbinden, ist eine andere Sache. Die EU beschränkt seit dem 1. Mai 2026 EU-Fördermittel für Projekte mit Wechselrichtern von Lieferanten, die als Hochrisiko eingestuft sind; das betrifft öffentlich geförderte Projekte, nicht private Käufe, und maßgeblich ist laut pv magazine das Herkunftsland des Lieferanten (China, Russland, Iran, Nordkorea), nicht die Marke ([pv magazine](https://www.pv-magazine.com/2026/05/04/eu-funding-ban-on-high-risk-inverters-including-chinese-suppliers-extends-to-bess/)). Am 9.12.2026 hat die Europäische Kommission außerdem ein vorgeschlagenes DiversifyEU-Paket veröffentlicht, das als Hochrisiko eingestufte Wechselrichter-Lieferanten von EU-geförderten Projekten für saubere Energie ausschließen und bei Bedarf gezielte Handelsmaßnahmen gegen Wechselrichterimporte erlauben könnte; Europäisches Parlament und Rat müssen noch zustimmen ([pv magazine](https://www.pv-magazine.com/2026/12/10/eu-targets-solar-inverters-in-push-to-cut-high-risk-dependencies/)). Ein EU-Antidumpingverfahren zu chinesischen Wechselrichtern oder Lithium-Speicherbatterien wurde bei unserer Suche nicht gefunden (geprüft am 18.12.2026).',
+          '**Die Plattformen in diesem Leitfaden sind Software ohne direkte Zollexposition.** Die Hardware, mit der sie sich verbinden, ist eine andere Sache. Die EU beschränkt seit dem 1. Mai 2026 EU-Fördermittel für Projekte mit Wechselrichtern von Lieferanten, die als Hochrisiko eingestuft sind; das betrifft öffentlich geförderte Projekte, nicht private Käufe, und maßgeblich ist laut pv magazine das Herkunftsland des Lieferanten (China, Russland, Iran, Nordkorea), nicht die Marke ([pv magazine](https://www.pv-magazine.com/2026/05/04/eu-funding-ban-on-high-risk-inverters-including-chinese-suppliers-extends-to-bess/)). Am 9.12.2026 hat die Europäische Kommission außerdem ein vorgeschlagenes DiversifyEU-Paket veröffentlicht, das als Hochrisiko eingestufte Wechselrichter-Lieferanten von EU-geförderten Projekten für saubere Energie ausschließen und bei Bedarf gezielte Handelsmaßnahmen gegen Wechselrichterimporte erlauben könnte; Europäisches Parlament und Rat müssen noch zustimmen ([pv magazine](https://www.pv-magazine.com/2026/12/10/eu-targets-solar-inverters-in-push-to-cut-high-risk-dependencies/)). Ein EU-Antidumpingverfahren zu chinesischen Wechselrichtern oder Lithium-Speicherbatterien wurde bei unserer Suche nicht gefunden.',
           'Die Plattformwahl ist zollneutral — die Software läuft auf jeder Hardware, sobald sie verbunden ist. Hardwarepreise und Regeln können sich kurzfristig ändern; prüfen Sie beim Kauf aktuelle Preise und die Rechtslage.',
         ],
       },
@@ -807,7 +807,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       ar: {
         question: 'أي منصة محلية تناسب توصيل الطاقة الشمسية في الشرفة والتخزين بالبطاريات؟',
-        answer: 'تعرض Home Assistant على موقعها home-assistant.io أكثر من 1600 تكامل (تم التحقق في 18 ديسمبر 2026) ولها مجتمع كبير، ما يجعلها خياراً افتراضياً شائعاً للأتمتة العامة. وEVCC هي الخيار المخصص إذا كان هدفك شحن السيارة الكهربائية بفائض الطاقة الشمسية. أما ioBroker فهي البديل القوي لمستخدمي منطقة DACH. وللمراقبة بأقل جهد، يُعدّ Solar Assistant (تجاري، دفعة واحدة 59 يورو) أو حزمة Grafana/InfluxDB (مفتوحة المصدر) أبسط.',
+        answer: 'تعرض Home Assistant على موقعها home-assistant.io أكثر من 1600 تكامل ولها مجتمع كبير، ما يجعلها خياراً افتراضياً شائعاً للأتمتة العامة. وEVCC هي الخيار المخصص إذا كان هدفك شحن السيارة الكهربائية بفائض الطاقة الشمسية. أما ioBroker فهي البديل القوي لمستخدمي منطقة DACH. وللمراقبة بأقل جهد، يُعدّ Solar Assistant (تجاري، دفعة واحدة 59 يورو) أو حزمة Grafana/InfluxDB (مفتوحة المصدر) أبسط.',
         bullets: [
           'جميع المنصات الرئيسية تتصل عبر نفس البروتوكولات — Modbus وMQTT وREST. البروتوكول ليس ما يميزها',
           'Home Assistant: أكثر من 1600 تكامل مدرجة على موقعها، مجتمع كبير، تحكم نشط وأتمتة — خيار افتراضي شائع',
@@ -838,7 +838,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           'جميع المنصات التسع في هذا الدليل تتصل عبر نفس الواجهات — Modbus TCP/RTU وMQTT وREST. دعم الأجهزة الجاهز يختلف، فتحقق من طرازك.',
-          'تعرض Home Assistant على موقعها home-assistant.io أكثر من 1600 تكامل (تم التحقق في 18 ديسمبر 2026) ولها مجتمع كبير — خيار افتراضي شائع لمن يريد أتمتة عامة إضافة إلى مراقبة الطاقة الشمسية.',
+          'تعرض Home Assistant على موقعها home-assistant.io أكثر من 1600 تكامل ولها مجتمع كبير — خيار افتراضي شائع لمن يريد أتمتة عامة إضافة إلى مراقبة الطاقة الشمسية.',
           'EVCC مخصصة لشحن السيارة الكهربائية بفائض الطاقة الشمسية وتدعم مئات الأجهزة. البرنامج مجاني، لكن كثيراً من شواحن السيارات الكهربائية التجارية تتطلب رمز راعٍ مدفوعاً.',
           'ioBroker بديل شائع لـ Home Assistant لمستخدمي منطقة DACH (ألمانيا والنمسا وسويسرا) — نظام بيئي كبير من المحولات يعتمد Node.js مع دعم مجتمعي باللغة الألمانية.',
           'Solar Assistant هو البرنامج الوحيد ذو الترخيص المدفوع في هذه المقارنة (دفعة واحدة 59 يورو، تجربة مجانية 30 يوماً). صُمم للمراقبة؛ وفي العاكسات المدعومة يمكنه أيضاً تغيير الإعدادات عبر Home Assistant أو MQTT، فتحقق من طرازك أولاً.',
@@ -991,7 +991,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         tableFormat: true,
         callouts: [
-          { type: 'note', text: 'جميع إدخالات "يعمل محلياً" هي نعم — هذا هو الأساس المشترك لكل منصة في هذه القائمة. الواجهات المحلية الموصوفة هنا لا تحتاج إلى سحابة الشركة المصنّعة، لكن بعض التكاملات، مثل بيانات السيارة في EVCC، تستخدمها. لكن الإنترنت لازم للتثبيت والتحديثات، ويحتاجه Solar Assistant مرة واحدة لتفعيل الترخيص، والوصول عن بُعد أو الميزات السحابية الاختيارية تمر عبر خوادم خارجية. الفارق يكمن فيما تفعله كل منصة بالبيانات بمجرد وصولها.' },
+          { type: 'note', text: 'جميع إدخالات "يعمل محلياً" هي نعم — هذا هو الأساس المشترك لكل منصة في هذه القائمة. الواجهات المحلية الموصوفة هنا لا تحتاج إلى سحابة الشركة المصنّعة، لكن بعض التكاملات، مثل بيانات السيارة في EVCC، تستخدمها. لكن الإنترنت لازم للتثبيت والتحديثات، ويحتاجه Solar Assistant مرة واحدة لتفعيل الترخيص، والوصول عن بُعد أو الميزات السحابية الاختيارية تمر عبر خوادم خارجية. الفارق يكمن فيما تفعله كل منصة بالبيانات بمجرد وصولها. صعوبة الإعداد تقدير تحريري من جانبنا وليست قياسًا.' },
         ],
       },
       scenarios: {
@@ -1029,7 +1029,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'trade-note',
         title: 'ملاحظة تجارية: الرسوم الجمركية على الأجهزة',
         content: [
-          '**المنصات في هذا الدليل برمجيات لا تتأثر مباشرة بالرسوم الجمركية.** أما العتاد الذي تتصل به فمسألة أخرى. ويقيّد الاتحاد الأوروبي منذ 1 مايو 2026 التمويل الأوروبي للمشاريع التي تستخدم عاكسات من موردين مصنّفين عالي المخاطر؛ وهذا يخص المشاريع الممولة من المال العام لا المشتريات الخاصة، والمعيار هو بلد المورّد (الصين وروسيا وإيران وكوريا الشمالية بحسب pv magazine) لا العلامة التجارية ([pv magazine](https://www.pv-magazine.com/2026/05/04/eu-funding-ban-on-high-risk-inverters-including-chinese-suppliers-extends-to-bess/)). وفي 9 ديسمبر 2026 نشرت المفوضية الأوروبية أيضاً مقترح حزمة DiversifyEU التي قد تستبعد موردي العاكسات عالية المخاطر من مشاريع الطاقة النظيفة الممولة من الاتحاد الأوروبي وتتيح تدابير تجارية موجهة على واردات العاكسات عند الضرورة؛ ولا تزال بحاجة إلى موافقة البرلمان الأوروبي والمجلس ([pv magazine](https://www.pv-magazine.com/2026/12/10/eu-targets-solar-inverters-in-push-to-cut-high-risk-dependencies/)). ولم تُحدَّد في بحثنا أي قضية إغراق أوروبية بشأن العاكسات الصينية أو بطاريات التخزين الليثيومية (تم التحقق في 2026-12-18).',
+          '**المنصات في هذا الدليل برمجيات لا تتأثر مباشرة بالرسوم الجمركية.** أما العتاد الذي تتصل به فمسألة أخرى. ويقيّد الاتحاد الأوروبي منذ 1 مايو 2026 التمويل الأوروبي للمشاريع التي تستخدم عاكسات من موردين مصنّفين عالي المخاطر؛ وهذا يخص المشاريع الممولة من المال العام لا المشتريات الخاصة، والمعيار هو بلد المورّد (الصين وروسيا وإيران وكوريا الشمالية بحسب pv magazine) لا العلامة التجارية ([pv magazine](https://www.pv-magazine.com/2026/05/04/eu-funding-ban-on-high-risk-inverters-including-chinese-suppliers-extends-to-bess/)). وفي 9 ديسمبر 2026 نشرت المفوضية الأوروبية أيضاً مقترح حزمة DiversifyEU التي قد تستبعد موردي العاكسات عالية المخاطر من مشاريع الطاقة النظيفة الممولة من الاتحاد الأوروبي وتتيح تدابير تجارية موجهة على واردات العاكسات عند الضرورة؛ ولا تزال بحاجة إلى موافقة البرلمان الأوروبي والمجلس ([pv magazine](https://www.pv-magazine.com/2026/12/10/eu-targets-solar-inverters-in-push-to-cut-high-risk-dependencies/)). ولم تُحدَّد في بحثنا أي قضية إغراق أوروبية بشأن العاكسات الصينية أو بطاريات التخزين الليثيومية.',
           'اختيار المنصة محايد جمركياً — يعمل البرنامج على أي عتاد بعد توصيله. وقد تتغير أسعار العتاد وقواعده بسرعة، فتحقق من الأسعار الحالية والوضع القانوني عند الشراء.',
         ],
       },
@@ -1195,7 +1195,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       es: {
         question: '¿Qué plataforma local encaja para conectar solar de balcón y almacenamiento de baterías?',
-        answer: 'Home Assistant lista más de 1.600 integraciones en home-assistant.io (consultado el 18 de diciembre de 2026) y tiene una comunidad grande, por lo que es una opción predeterminada habitual para la automatización general. EVCC es la opción específica si tu objetivo es cargar el coche eléctrico con excedente solar. ioBroker es la alternativa sólida para usuarios DACH. Para monitoreo con poco esfuerzo, Solar Assistant (comercial, 59 € de pago único) o una pila Grafana/InfluxDB (código abierto) son más sencillos.',
+        answer: 'Home Assistant lista más de 1.600 integraciones en home-assistant.io y tiene una comunidad grande, por lo que es una opción predeterminada habitual para la automatización general. EVCC es la opción específica si tu objetivo es cargar el coche eléctrico con excedente solar. ioBroker es la alternativa sólida para usuarios DACH. Para monitoreo con poco esfuerzo, Solar Assistant (comercial, 59 € de pago único) o una pila Grafana/InfluxDB (código abierto) son más sencillos.',
         bullets: [
           'Todas las plataformas principales se conectan mediante los mismos protocolos — Modbus, MQTT, REST. El protocolo no es lo que las diferencia',
           'Home Assistant: más de 1.600 integraciones listadas en su propio sitio, comunidad grande, control activo + automatización — opción predeterminada habitual',
@@ -1226,7 +1226,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           'Las nueve plataformas usan las mismas interfaces — Modbus TCP/RTU, MQTT, REST. El soporte de dispositivos varía: comprueba tu modelo.',
-          'Home Assistant lista más de 1.600 integraciones en home-assistant.io (consultado el 18 de diciembre de 2026) y tiene una comunidad grande — opción predeterminada habitual para quien quiera automatización general más monitoreo solar.',
+          'Home Assistant lista más de 1.600 integraciones en home-assistant.io y tiene una comunidad grande — opción predeterminada habitual para quien quiera automatización general más monitoreo solar.',
           'EVCC está pensado para cargar el coche eléctrico con excedente fotovoltaico y es compatible con cientos de dispositivos. El software es gratuito, pero muchos cargadores comerciales requieren un token de patrocinador de pago.',
           'ioBroker es una alternativa habitual a Home Assistant para usuarios DACH (alemanes, austriacos, suizos) — un gran ecosistema de adaptadores basados en Node.js con soporte dedicado de la comunidad en alemán.',
           'Solar Assistant es el único software de licencia de pago de esta comparación (59 € de pago único, prueba gratuita de 30 días). Está pensado para el monitoreo; en inversores compatibles también puede cambiar ajustes desde Home Assistant o por MQTT, así que comprueba antes tu modelo.',
@@ -1379,7 +1379,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         tableFormat: true,
         callouts: [
-          { type: 'note', text: 'Todos los registros "Funciona localmente" son Sí — esa es la premisa compartida de todas las plataformas de esta lista. Las interfaces locales descritas aquí no necesitan la nube del fabricante; algunas integraciones, como los datos del vehículo en EVCC, sí la usan. Aun así se necesita internet para la instalación y las actualizaciones, Solar Assistant lo necesita una vez para activar la licencia, y el acceso remoto o las funciones en la nube opcionales pasan por servidores externos. La diferencia está en lo que cada plataforma hace con los datos una vez que llegan.' },
+          { type: 'note', text: 'Todos los registros "Funciona localmente" son Sí — esa es la premisa compartida de todas las plataformas de esta lista. Las interfaces locales descritas aquí no necesitan la nube del fabricante; algunas integraciones, como los datos del vehículo en EVCC, sí la usan. Aun así se necesita internet para la instalación y las actualizaciones, Solar Assistant lo necesita una vez para activar la licencia, y el acceso remoto o las funciones en la nube opcionales pasan por servidores externos. La diferencia está en lo que cada plataforma hace con los datos una vez que llegan. La dificultad de configuración es una estimación editorial nuestra, no una medición.' },
         ],
       },
       scenarios: {
@@ -1579,7 +1579,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       fr: {
         question: 'Quelle plateforme locale choisir pour connecter solaire balcon et stockage batterie ?',
-        answer: 'Home Assistant liste plus de 1 600 intégrations sur home-assistant.io (consulté le 18 décembre 2026) et dispose d\'une grande communauté, ce qui en fait un choix par défaut courant pour l\'automatisation générale. EVCC est l\'option dédiée si la recharge du véhicule électrique avec le surplus solaire est votre objectif. ioBroker est l\'alternative solide pour les utilisateurs DACH. Pour un suivi simple à mettre en place, Solar Assistant (commercial, 59 € en une fois) ou une pile Grafana/InfluxDB (open source) sont plus simples.',
+        answer: 'Home Assistant liste plus de 1 600 intégrations sur home-assistant.io et dispose d\'une grande communauté, ce qui en fait un choix par défaut courant pour l\'automatisation générale. EVCC est l\'option dédiée si la recharge du véhicule électrique avec le surplus solaire est votre objectif. ioBroker est l\'alternative solide pour les utilisateurs DACH. Pour un suivi simple à mettre en place, Solar Assistant (commercial, 59 € en une fois) ou une pile Grafana/InfluxDB (open source) sont plus simples.',
         bullets: [
           'Toutes les plateformes se connectent via les mêmes protocoles — Modbus, MQTT, REST. Le protocole ne les différencie pas',
           'Home Assistant : plus de 1 600 intégrations listées sur son propre site, grande communauté, contrôle actif et automatisation — choix par défaut courant',
@@ -1610,7 +1610,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           'Les neuf plateformes de ce guide se connectent via les mêmes interfaces — Modbus TCP/RTU, MQTT, REST. La prise en charge des appareils varie : vérifiez votre modèle.',
-          'Home Assistant liste plus de 1 600 intégrations sur home-assistant.io (consulté le 18 décembre 2026) et dispose d\'une grande communauté — choix par défaut courant pour quiconque souhaite automatisation généraliste et monitoring solaire.',
+          'Home Assistant liste plus de 1 600 intégrations sur home-assistant.io et dispose d\'une grande communauté — choix par défaut courant pour quiconque souhaite automatisation généraliste et monitoring solaire.',
           'EVCC est conçu pour la recharge du véhicule électrique avec le surplus PV et fonctionne avec des centaines d\'appareils. Le logiciel est gratuit, mais beaucoup de bornes de recharge commerciales exigent un jeton de sponsor payant.',
           'ioBroker est une alternative courante à Home Assistant pour les utilisateurs DACH (allemands, autrichiens, suisses) — vaste écosystème d\'adaptateurs Node.js avec une communauté germanophone engagée.',
           'Solar Assistant est le seul logiciel sous licence payante de ce comparatif (59 € en une fois, essai gratuit de 30 jours). Il est conçu pour le suivi ; sur les onduleurs pris en charge, il peut aussi modifier des réglages depuis Home Assistant ou via MQTT, vérifiez donc d\'abord votre modèle.',
@@ -1763,7 +1763,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         tableFormat: true,
         callouts: [
-          { type: 'note', text: 'Toutes les entrées "Fonctionne localement" sont Oui — c\'est la prémisse partagée par toutes les plateformes de cette liste. Les interfaces locales décrites ici ne nécessitent pas le cloud du fabricant ; certaines intégrations, comme les données du véhicule dans EVCC, en utilisent toutefois un. Internet reste nécessaire pour l\'installation et les mises à jour, Solar Assistant en a besoin une fois pour activer sa licence, et l\'accès à distance ou les fonctions cloud facultatifs passent par des serveurs externes. La différence réside dans ce que chaque plateforme fait des données une fois qu\'elles arrivent.' },
+          { type: 'note', text: 'Toutes les entrées "Fonctionne localement" sont Oui — c\'est la prémisse partagée par toutes les plateformes de cette liste. Les interfaces locales décrites ici ne nécessitent pas le cloud du fabricant ; certaines intégrations, comme les données du véhicule dans EVCC, en utilisent toutefois un. Internet reste nécessaire pour l\'installation et les mises à jour, Solar Assistant en a besoin une fois pour activer sa licence, et l\'accès à distance ou les fonctions cloud facultatifs passent par des serveurs externes. La différence réside dans ce que chaque plateforme fait des données une fois qu\'elles arrivent. La difficulté d’installation est une estimation éditoriale de notre part, pas une mesure.' },
         ],
       },
       scenarios: {
@@ -1963,7 +1963,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       ja: {
         question: 'バルコニー太陽光と蓄電システムを接続するローカルプラットフォームはどれが向いていますか？',
-        answer: 'Home Assistantは公式サイトhome-assistant.ioで1,600以上のインテグレーションを掲載し（2026年12月18日確認）、コミュニティも大きいため、汎用的な自動化の定番になっています。余剰電力でEVを充電したいならEVCCが専用の選択肢です。ioBrokerはDACH圏ユーザー向けの有力な代替です。手間を抑えたモニタリングなら、Solar Assistant（商用、買い切り€59）かGrafana/InfluxDBスタック（オープンソース）が簡単です。',
+        answer: 'Home Assistantは公式サイトhome-assistant.ioで1,600以上のインテグレーションを掲載し、コミュニティも大きいため、汎用的な自動化の定番になっています。余剰電力でEVを充電したいならEVCCが専用の選択肢です。ioBrokerはDACH圏ユーザー向けの有力な代替です。手間を抑えたモニタリングなら、Solar Assistant（商用、買い切り€59）かGrafana/InfluxDBスタック（オープンソース）が簡単です。',
         bullets: [
           'すべての主要プラットフォームは同じプロトコル — Modbus、MQTT、REST — で接続します。プロトコル自体は選択の差別化要因ではありません',
           'Home Assistant：公式サイトに1,600以上のインテグレーション掲載、大きなコミュニティ、能動的制御と自動化 — 定番の選択肢',
@@ -1994,7 +1994,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           'このガイドの9つのプラットフォームはすべて同じインターフェース — Modbus TCP/RTU、MQTT、REST — で接続します。機器の標準対応は異なるため、お使いのモデルを確認してください。',
-          'Home Assistantはhome-assistant.ioで1,600以上のインテグレーションを掲載し（2026年12月18日確認）、コミュニティも大きい — 汎用自動化と太陽光モニタリングを求める人の定番の選択肢です。',
+          'Home Assistantはhome-assistant.ioで1,600以上のインテグレーションを掲載し、コミュニティも大きい — 汎用自動化と太陽光モニタリングを求める人の定番の選択肢です。',
           'EVCCはPV余剰でのEV充電に特化し、数百台のデバイスに対応します。ソフトウェアは無料ですが、多くの商用EV充電器には有料のスポンサートークンが必要です。',
           'ioBroker は DACH（ドイツ語・オーストリア・スイス）ユーザーに多い Home Assistant の代替です — 大規模な Node.js ベースのアダプターエコシステムと専用ドイツ語コミュニティサポートを持ちます。',
           'Solar Assistantはこの比較で唯一の有料ライセンスソフトウェアです（買い切り€59、30日間無料トライアル）。モニタリング向けですが、対応インバーターではHome AssistantやMQTT経由で設定変更もできます。まずお使いのモデルを確認してください。',
@@ -2147,7 +2147,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         tableFormat: true,
         callouts: [
-          { type: 'note', text: '「ローカル動作」の欄はすべて「はい」です — これはリスト内すべてのプラットフォームの共通前提です。ここで扱うローカル接続にメーカーのクラウドは不要ですが、EVCCの車両データなど一部の連携はクラウドを使います。ただし導入と更新にはインターネットが必要で、Solar Assistantはライセンス認証に一度だけ接続を要し、任意のリモートアクセスやクラウド機能は外部サーバーを経由します。違いはデータが届いた後で各プラットフォームが何をするかにあります。' },
+          { type: 'note', text: '「ローカル動作」の欄はすべて「はい」です — これはリスト内すべてのプラットフォームの共通前提です。ここで扱うローカル接続にメーカーのクラウドは不要ですが、EVCCの車両データなど一部の連携はクラウドを使います。ただし導入と更新にはインターネットが必要で、Solar Assistantはライセンス認証に一度だけ接続を要し、任意のリモートアクセスやクラウド機能は外部サーバーを経由します。違いはデータが届いた後で各プラットフォームが何をするかにあります。設定の難易度は当サイトの編集上の目安であり、測定値ではありません。' },
         ],
       },
       scenarios: {
@@ -2185,7 +2185,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'trade-note',
         title: 'ハードウェア関税についての注記',
         content: [
-          '**本ガイドのプラットフォームはソフトウェアであり、関税の直接の影響を受けません。** 接続先のハードウェアについては別の話です。EUは2026年5月1日から、高リスクと分類された供給元のインバーターを使うプロジェクトへのEU資金提供を制限しています。対象は公的資金のプロジェクトで、個人の購入は対象外です。基準はブランドではなく供給元の国です（pv magazineによると中国、ロシア、イラン、北朝鮮）（[pv magazine](https://www.pv-magazine.com/2026/05/04/eu-funding-ban-on-high-risk-inverters-including-chinese-suppliers-extends-to-bess/)）。欧州委員会は2026年12月9日、DiversifyEUという政策パッケージ案も公表しました。高リスクのインバーター供給元をEU資金によるクリーンエネルギー事業から除外し、必要に応じてインバーター輸入に的を絞った貿易措置を取れる内容ですが、欧州議会と理事会の承認がまだ必要です（[pv magazine](https://www.pv-magazine.com/2026/12/10/eu-targets-solar-inverters-in-push-to-cut-high-risk-dependencies/)）。中国製インバーターやリチウム蓄電池に対するEUのアンチダンピング案件は、当方の調査では確認されませんでした（2026年12月18日確認）。',
+          '**本ガイドのプラットフォームはソフトウェアであり、関税の直接の影響を受けません。** 接続先のハードウェアについては別の話です。EUは2026年5月1日から、高リスクと分類された供給元のインバーターを使うプロジェクトへのEU資金提供を制限しています。対象は公的資金のプロジェクトで、個人の購入は対象外です。基準はブランドではなく供給元の国です（pv magazineによると中国、ロシア、イラン、北朝鮮）（[pv magazine](https://www.pv-magazine.com/2026/05/04/eu-funding-ban-on-high-risk-inverters-including-chinese-suppliers-extends-to-bess/)）。欧州委員会は2026年12月9日、DiversifyEUという政策パッケージ案も公表しました。高リスクのインバーター供給元をEU資金によるクリーンエネルギー事業から除外し、必要に応じてインバーター輸入に的を絞った貿易措置を取れる内容ですが、欧州議会と理事会の承認がまだ必要です（[pv magazine](https://www.pv-magazine.com/2026/12/10/eu-targets-solar-inverters-in-push-to-cut-high-risk-dependencies/)）。中国製インバーターやリチウム蓄電池に対するEUのアンチダンピング案件は、当方の調査では確認されませんでした。',
           'プラットフォームの選択は関税に左右されません。接続さえできれば、ソフトウェアはどのハードウェアでも動きます。ハードウェアの価格や規則は急に変わり得るため、購入時に最新の価格と法的状況を確認してください。',
         ],
       },
@@ -2351,7 +2351,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       ko: {
         question: '발코니 태양광 및 배터리 저장 장치 연결에 적합한 로컬 플랫폼은 무엇입니까?',
-        answer: 'Home Assistant는 home-assistant.io에 1,600개 이상의 통합을 게시하고 있고(2026년 12월 18일 확인) 커뮤니티도 커서 범용 자동화의 일반적인 기본 선택지입니다. 태양광 잉여 전력으로 전기차를 충전하는 것이 목표라면 EVCC가 전용 선택지입니다. ioBroker는 DACH 사용자에게 강력한 대안입니다. 설정을 최소화한 모니터링에는 Solar Assistant(상용, 1회 €59)나 Grafana/InfluxDB 스택(오픈소스)이 더 간단합니다.',
+        answer: 'Home Assistant는 home-assistant.io에 1,600개 이상의 통합을 게시하고 있고 커뮤니티도 커서 범용 자동화의 일반적인 기본 선택지입니다. 태양광 잉여 전력으로 전기차를 충전하는 것이 목표라면 EVCC가 전용 선택지입니다. ioBroker는 DACH 사용자에게 강력한 대안입니다. 설정을 최소화한 모니터링에는 Solar Assistant(상용, 1회 €59)나 Grafana/InfluxDB 스택(오픈소스)이 더 간단합니다.',
         bullets: [
           '모든 주요 플랫폼은 동일한 프로토콜(Modbus, MQTT, REST)로 연결됩니다. 프로토콜이 차별점이 아닙니다',
           'Home Assistant: 공식 사이트에 1,600개 이상의 통합 게시, 큰 커뮤니티, 능동적 제어 및 자동화 — 일반적인 기본 선택지',
@@ -2382,7 +2382,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           '이 가이드의 9개 플랫폼 모두 동일한 인터페이스(Modbus TCP/RTU, MQTT, REST)를 통해 연결됩니다. 기본 장치 지원은 플랫폼마다 다르므로 모델을 확인하세요.',
-          'Home Assistant는 home-assistant.io에 1,600개 이상의 통합을 게시하고 있으며(2026년 12월 18일 확인) 커뮤니티도 큽니다 — 범용 자동화와 태양광 모니터링을 원하는 분께 일반적인 기본 선택지입니다.',
+          'Home Assistant는 home-assistant.io에 1,600개 이상의 통합을 게시하고 있으며 커뮤니티도 큽니다 — 범용 자동화와 태양광 모니터링을 원하는 분께 일반적인 기본 선택지입니다.',
           'EVCC는 태양광 잉여 전력으로 전기차를 충전하는 데 특화되어 있으며 수백 종의 기기를 지원합니다. 소프트웨어는 무료이지만 많은 상용 전기차 충전기는 유료 스폰서 토큰이 필요합니다.',
           'ioBroker는 DACH(독일, 오스트리아, 스위스) 사용자에게 흔한 Home Assistant 대안입니다 — 전용 독일어 커뮤니티 지원을 갖춘 대규모 Node.js 기반 어댑터 에코시스템입니다.',
           'Solar Assistant는 이 비교에서 유일한 유료 라이선스 소프트웨어입니다(1회 €59, 30일 무료 체험). 모니터링용이지만, 지원 인버터에서는 Home Assistant나 MQTT를 통해 설정도 바꿀 수 있으니 먼저 모델을 확인하세요.',
@@ -2535,7 +2535,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         tableFormat: true,
         callouts: [
-          { type: 'note', text: '모든 "로컬 실행" 항목은 예 — 이것이 이 목록의 모든 플랫폼의 공통 전제입니다. 여기서 설명하는 로컬 인터페이스에는 제조사 클라우드가 필요 없지만, EVCC의 차량 데이터처럼 일부 연동은 클라우드를 사용합니다. 다만 설치와 업데이트에는 인터넷이 필요하고, Solar Assistant는 라이선스 활성화에 한 번 인터넷이 필요하며, 선택 사항인 원격 접속이나 클라우드 기능은 외부 서버를 거칩니다. 차이점은 데이터가 도착한 후 각 플랫폼이 그것으로 무엇을 하느냐입니다.' },
+          { type: 'note', text: '모든 "로컬 실행" 항목은 예 — 이것이 이 목록의 모든 플랫폼의 공통 전제입니다. 여기서 설명하는 로컬 인터페이스에는 제조사 클라우드가 필요 없지만, EVCC의 차량 데이터처럼 일부 연동은 클라우드를 사용합니다. 다만 설치와 업데이트에는 인터넷이 필요하고, Solar Assistant는 라이선스 활성화에 한 번 인터넷이 필요하며, 선택 사항인 원격 접속이나 클라우드 기능은 외부 서버를 거칩니다. 차이점은 데이터가 도착한 후 각 플랫폼이 그것으로 무엇을 하느냐입니다. 설정 난이도는 측정값이 아니라 당사 편집부의 추정입니다.' },
         ],
       },
       scenarios: {
@@ -2573,7 +2573,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'trade-note',
         title: '무역 참고: 하드웨어 관세',
         content: [
-          '**이 가이드의 플랫폼은 관세의 직접적인 영향을 받지 않는 소프트웨어입니다.** 연결되는 하드웨어는 다릅니다. EU는 2026년 5월 1일부터 고위험으로 분류된 공급업체의 인버터를 쓰는 프로젝트에 대한 EU 자금 지원을 제한하고 있으며, 이는 공공 자금 프로젝트에 해당하고 개인 구매에는 적용되지 않습니다. 기준은 브랜드가 아니라 공급업체의 국가입니다(pv magazine에 따르면 중국, 러시아, 이란, 북한)([pv magazine](https://www.pv-magazine.com/2026/05/04/eu-funding-ban-on-high-risk-inverters-including-chinese-suppliers-extends-to-bess/)). 유럽연합 집행위원회는 2026년 12월 9일 DiversifyEU 패키지 제안도 발표했습니다. 고위험 인버터 공급업체를 EU 자금이 투입되는 청정에너지 프로젝트에서 배제하고, 필요하면 인버터 수입에 대한 표적 무역 조치를 할 수 있게 하는 내용이며, 유럽의회와 이사회의 승인이 아직 필요합니다([pv magazine](https://www.pv-magazine.com/2026/12/10/eu-targets-solar-inverters-in-push-to-cut-high-risk-dependencies/)). 중국산 인버터나 리튬 저장 배터리에 대한 EU 반덤핑 사건은 저희 검색에서 확인되지 않았습니다(2026년 12월 18일 확인).',
+          '**이 가이드의 플랫폼은 관세의 직접적인 영향을 받지 않는 소프트웨어입니다.** 연결되는 하드웨어는 다릅니다. EU는 2026년 5월 1일부터 고위험으로 분류된 공급업체의 인버터를 쓰는 프로젝트에 대한 EU 자금 지원을 제한하고 있으며, 이는 공공 자금 프로젝트에 해당하고 개인 구매에는 적용되지 않습니다. 기준은 브랜드가 아니라 공급업체의 국가입니다(pv magazine에 따르면 중국, 러시아, 이란, 북한)([pv magazine](https://www.pv-magazine.com/2026/05/04/eu-funding-ban-on-high-risk-inverters-including-chinese-suppliers-extends-to-bess/)). 유럽연합 집행위원회는 2026년 12월 9일 DiversifyEU 패키지 제안도 발표했습니다. 고위험 인버터 공급업체를 EU 자금이 투입되는 청정에너지 프로젝트에서 배제하고, 필요하면 인버터 수입에 대한 표적 무역 조치를 할 수 있게 하는 내용이며, 유럽의회와 이사회의 승인이 아직 필요합니다([pv magazine](https://www.pv-magazine.com/2026/12/10/eu-targets-solar-inverters-in-push-to-cut-high-risk-dependencies/)). 중국산 인버터나 리튬 저장 배터리에 대한 EU 반덤핑 사건은 저희 검색에서 확인되지 않았습니다.',
           '플랫폼 선택은 관세와 무관합니다. 연결만 되면 소프트웨어는 어떤 하드웨어에서든 실행됩니다. 하드웨어 가격과 규정은 갑자기 바뀔 수 있으므로 구매 시 현재 가격과 법적 상황을 확인하세요.',
         ],
       },
@@ -2734,7 +2734,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       pt: {
         question: 'Qual plataforma local usar para conectar solar de varanda e armazenamento de energia?',
-        answer: 'O Home Assistant lista mais de 1.600 integrações em home-assistant.io (consultado em 18 de dezembro de 2026) e tem uma grande comunidade, o que o torna um padrão comum para automação geral. O EVCC é a opção dedicada se o seu objetivo é carregar o carro elétrico com o excedente solar. O ioBroker é a alternativa forte para usuários DACH. Para monitoramento com pouco esforço, o Solar Assistant (comercial, €59 em pagamento único) ou uma pilha Grafana/InfluxDB (código aberto) são mais simples.',
+        answer: 'O Home Assistant lista mais de 1.600 integrações em home-assistant.io e tem uma grande comunidade, o que o torna um padrão comum para automação geral. O EVCC é a opção dedicada se o seu objetivo é carregar o carro elétrico com o excedente solar. O ioBroker é a alternativa forte para usuários DACH. Para monitoramento com pouco esforço, o Solar Assistant (comercial, €59 em pagamento único) ou uma pilha Grafana/InfluxDB (código aberto) são mais simples.',
         bullets: [
           'Todas as principais plataformas se conectam pelos mesmos protocolos — Modbus, MQTT, REST. O protocolo não é o que as diferencia',
           'Home Assistant: mais de 1.600 integrações listadas no próprio site, grande comunidade, controle ativo e automação — padrão comum',
@@ -2765,7 +2765,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           'Todas as nove plataformas usam as mesmas interfaces — Modbus TCP/RTU, MQTT, REST. O suporte a dispositivos varia: confira o seu modelo.',
-          'O Home Assistant lista mais de 1.600 integrações em home-assistant.io (consultado em 18 de dezembro de 2026) e tem uma grande comunidade — um padrão comum para quem quer automação geral mais monitoramento solar.',
+          'O Home Assistant lista mais de 1.600 integrações em home-assistant.io e tem uma grande comunidade — um padrão comum para quem quer automação geral mais monitoramento solar.',
           'O EVCC é feito para carregar o carro elétrico com excedente fotovoltaico e é compatível com centenas de dispositivos. O software é gratuito, mas muitos carregadores comerciais exigem um token de patrocinador pago.',
           'ioBroker é uma alternativa comum ao Home Assistant para usuários da região DACH (Alemanha, Áustria, Suíça) — um grande ecossistema de adaptadores baseado em Node.js com suporte de comunidade em idioma alemão.',
           'O Solar Assistant é o único software de licença paga desta comparação (€59 em pagamento único, teste gratuito de 30 dias). Ele é feito para monitoramento; em inversores compatíveis também pode alterar configurações pelo Home Assistant ou por MQTT, então verifique antes o seu modelo.',
@@ -2918,7 +2918,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         tableFormat: true,
         callouts: [
-          { type: 'note', text: 'Todas as entradas "Executa localmente" são Sim — essa é a premissa compartilhada de todas as plataformas desta lista. As interfaces locais descritas aqui não precisam da nuvem do fabricante; algumas integrações, como os dados do veículo no EVCC, usam uma. Ainda assim, é preciso internet para instalação e atualizações, o Solar Assistant precisa dela uma vez para ativar a licença, e o acesso remoto ou os recursos em nuvem opcionais passam por servidores externos. A diferença está no que cada plataforma faz com os dados quando eles chegam.' },
+          { type: 'note', text: 'Todas as entradas "Executa localmente" são Sim — essa é a premissa compartilhada de todas as plataformas desta lista. As interfaces locais descritas aqui não precisam da nuvem do fabricante; algumas integrações, como os dados do veículo no EVCC, usam uma. Ainda assim, é preciso internet para instalação e atualizações, o Solar Assistant precisa dela uma vez para ativar a licença, e o acesso remoto ou os recursos em nuvem opcionais passam por servidores externos. A diferença está no que cada plataforma faz com os dados quando eles chegam. A dificuldade de configuração é uma estimativa editorial nossa, não uma medição.' },
         ],
       },
       scenarios: {
@@ -3123,7 +3123,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       zh: {
         question: '连接阳台光伏与储能系统，应选择哪个本地平台？',
-        answer: 'Home Assistant在home-assistant.io上列出1600多个集成（2026年12月18日核实），社区也很大，因此是通用自动化的常见默认选择。若目标是用光伏余电给电动车充电，EVCC是专用选择。ioBroker是DACH地区用户的有力替代。若只想以最少配置做监控，Solar Assistant（商业软件，一次性€59）或Grafana/InfluxDB组合（开源）更简单。',
+        answer: 'Home Assistant在home-assistant.io上列出1600多个集成，社区也很大，因此是通用自动化的常见默认选择。若目标是用光伏余电给电动车充电，EVCC是专用选择。ioBroker是DACH地区用户的有力替代。若只想以最少配置做监控，Solar Assistant（商业软件，一次性€59）或Grafana/InfluxDB组合（开源）更简单。',
         bullets: [
           '所有主流平台均通过相同协议连接——Modbus、MQTT、REST。协议本身不是区分各平台的因素',
           'Home Assistant：官网列出1600多个集成、社区大、支持主动控制与自动化——常见的默认选择',
@@ -3154,7 +3154,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           '本指南中的全部九个平台均通过相同接口连接——Modbus TCP/RTU、MQTT、REST。各平台的现成设备支持不同，请核对您的型号。',
-          'Home Assistant 在 home-assistant.io 上列出 1600 多个集成（2026年12月18日核实），社区也很大——适合希望将通用自动化与太阳能监控结合的用户，是常见的默认选择。',
+          'Home Assistant 在 home-assistant.io 上列出 1600 多个集成，社区也很大——适合希望将通用自动化与太阳能监控结合的用户，是常见的默认选择。',
           'EVCC专为光伏余电给电动车充电而设计，支持数百种设备。软件免费，但许多商用电动车充电桩需要付费的赞助令牌。',
           'ioBroker 是德语区（德国、奥地利、瑞士）用户常见的替代方案——基于 Node.js 的庞大适配器生态系统，拥有专属的德语社区支持。',
           'Solar Assistant是本对比中唯一需要付费许可的软件（一次性€59，30天免费试用）。它以监控为主；对受支持的逆变器，也可通过Home Assistant或MQTT修改设置，请先确认您的型号。',
@@ -3307,7 +3307,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         tableFormat: true,
         callouts: [
-          { type: 'note', text: '所有"本地运行"条目均为"是"——这是本列表中所有平台的共同前提。本文所述的本地接口无需厂商云；但部分集成（例如 EVCC 读取车辆数据）会使用厂商云。不过安装和更新仍需联网，Solar Assistant需要联网一次以激活许可证，可选的远程访问或云功能会经过外部服务器。区别在于每个平台在数据到达后对其的处理方式。' },
+          { type: 'note', text: '所有"本地运行"条目均为"是"——这是本列表中所有平台的共同前提。本文所述的本地接口无需厂商云；但部分集成（例如 EVCC 读取车辆数据）会使用厂商云。不过安装和更新仍需联网，Solar Assistant需要联网一次以激活许可证，可选的远程访问或云功能会经过外部服务器。区别在于每个平台在数据到达后对其的处理方式。设置难度是本站的编辑判断，并非实测数据。' },
         ],
       },
       scenarios: {
@@ -3345,7 +3345,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'trade-note',
         title: '贸易说明：硬件关税',
         content: [
-          '**本指南中的平台是软件，不直接受关税影响。** 它们所连接的硬件则不同。自2026年5月1日起，欧盟限制对使用被列为高风险供应商逆变器的项目提供欧盟资金；这针对公共资助的项目，不涉及个人购买；其划分依据是供应商所属国家（据 pv magazine：中国、俄罗斯、伊朗、朝鲜），而非品牌（[pv magazine](https://www.pv-magazine.com/2026/05/04/eu-funding-ban-on-high-risk-inverters-including-chinese-suppliers-extends-to-bess/)）。欧盟委员会还于2026年12月9日公布了DiversifyEU一揽子方案提案，可能将高风险逆变器供应商排除在欧盟资助的清洁能源项目之外，并在必要时对逆变器进口采取有针对性的贸易措施；该提案仍需欧洲议会和理事会批准（[pv magazine](https://www.pv-magazine.com/2026/12/10/eu-targets-solar-inverters-in-push-to-cut-high-risk-dependencies/)）。在我们的检索中未发现欧盟针对中国逆变器或锂储能电池的反倾销案件（2026年12月18日核查）。',
+          '**本指南中的平台是软件，不直接受关税影响。** 它们所连接的硬件则不同。自2026年5月1日起，欧盟限制对使用被列为高风险供应商逆变器的项目提供欧盟资金；这针对公共资助的项目，不涉及个人购买；其划分依据是供应商所属国家（据 pv magazine：中国、俄罗斯、伊朗、朝鲜），而非品牌（[pv magazine](https://www.pv-magazine.com/2026/05/04/eu-funding-ban-on-high-risk-inverters-including-chinese-suppliers-extends-to-bess/)）。欧盟委员会还于2026年12月9日公布了DiversifyEU一揽子方案提案，可能将高风险逆变器供应商排除在欧盟资助的清洁能源项目之外，并在必要时对逆变器进口采取有针对性的贸易措施；该提案仍需欧洲议会和理事会批准（[pv magazine](https://www.pv-magazine.com/2026/12/10/eu-targets-solar-inverters-in-push-to-cut-high-risk-dependencies/)）。在我们的检索中未发现欧盟针对中国逆变器或锂储能电池的反倾销案件。',
           '平台选择与关税无关 — 只要连接成功，软件可在任何硬件上运行。硬件价格和规则可能在短期内变化，购买时请核对当前价格和法律状况。',
         ],
       },

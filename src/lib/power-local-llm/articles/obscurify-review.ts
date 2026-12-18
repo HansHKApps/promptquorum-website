@@ -21,7 +21,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/obscurify-review-hero-en.webp',
     title: 'Obscurify.ai Review: Anonymous AI Chat With an Optional Local Mode',
     seoTitle: 'Obscurify.ai Review: Anonymous AI Chat With a Local Mode',
-    intro: 'Obscurify.ai is an AI chat service at [obscurify.ai](https://obscurify.ai) that calls itself "your VPN for AI": an account is a random 20-character code instead of an email address, and the site lists more than 300 cloud models. A Local Mode runs small open models inside the browser. This review reflects the website, its legal pages, the public GitHub code and the Google Play listing, checked on 18 December 2026; PromptQuorum did not test the service hands-on.',
+    intro: 'Obscurify.ai is an AI chat service at [obscurify.ai](https://obscurify.ai) that calls itself "your VPN for AI": an account is a random 20-character code instead of an email address, and the site lists more than 300 cloud models. A Local Mode runs small open models inside the browser. This review reflects the website, its legal pages, the public GitHub code and the Google Play listing; PromptQuorum did not test the service hands-on.',
     metaDescription: 'Is Obscurify.ai safe? It asks for no email, but model providers see cloud prompts. Review of free chat, paid plans, Android app and local mode.',
     twitterDescription: 'Obscurify.ai review: anonymous AI chat on the web and Android. Who runs it, what it costs, what the privacy policy says is logged, and what stays unverified.',
     audience: 'People who want to use cloud AI models without an email or phone number, and who need to know what the sources confirm, what is only the operator\'s claim and what is unknown.',
@@ -95,7 +95,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'This review is based on the official website, its privacy policy and terms, the public GitHub repositories and the Google Play listing, checked on 18 December 2026. It involved no hands-on use, traffic analysis or benchmarking.',
+            text: 'This review is based on the official website, its privacy policy and terms, the public GitHub repositories and the Google Play listing. It involved no hands-on use, traffic analysis or benchmarking.',
           },
         ],
       },
@@ -337,12 +337,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Sources',
         items: [
-          '[Obscurify.ai website](https://obscurify.ai) and [About page](https://obscurify.ai/about) — product description, operator and launch date, guest limits, checked 18 December 2026.',
-          '[Obscurify.ai pricing](https://obscurify.ai/pricing) — plans and billing, checked 18 December 2026.',
+          '[Obscurify.ai website](https://obscurify.ai) and [About page](https://obscurify.ai/about) — product description, operator and launch date, guest limits.',
+          '[Obscurify.ai pricing](https://obscurify.ai/pricing) — plans and billing.',
           '[Privacy policy](https://obscurify.ai/privacy) and [Terms of Service](https://obscurify.ai/terms) — data, retention, providers, payments and eligibility; both updated 11 December 2026.',
-          '[Encrypted Mode page](https://obscurify.ai/end-to-end-encrypted-ai-chat) and [Local Mode tutorial](https://obscurify.ai/tutorials/local_mode) — how the two modes work and their limits, checked 18 December 2026.',
-          '[Obscurify-ai on GitHub](https://github.com/Obscurify-ai) — source code, licences, releases and READMEs, checked 18 December 2026.',
-          '[Google Play listing](https://play.google.com/store/apps/details?id=ai.obscurify.play) and [Android page](https://obscurify.ai/android) — app availability and update date, checked 18 December 2026.',
+          '[Encrypted Mode page](https://obscurify.ai/end-to-end-encrypted-ai-chat) and [Local Mode tutorial](https://obscurify.ai/tutorials/local_mode) — how the two modes work and their limits.',
+          '[Obscurify-ai on GitHub](https://github.com/Obscurify-ai) — source code, licences, releases and READMEs.',
+          '[Google Play listing](https://play.google.com/store/apps/details?id=ai.obscurify.play) and [Android page](https://obscurify.ai/android) — app availability and update date.',
         ],
       },
       relatedReading: {
@@ -368,7 +368,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/obscurify-review-hero-de.webp',
     title: 'Obscurify.ai-Rezension: Anonymer KI-Chat mit optionalem lokalem Modus',
     seoTitle: 'Obscurify.ai-Rezension: Anonymer KI-Chat mit lokalem Modus',
-    intro: 'Obscurify.ai ist ein KI-Chat-Dienst unter [obscurify.ai](https://obscurify.ai), der sich selbst als „VPN für KI“ bezeichnet: Als Konto dient ein zufälliger Code aus 20 Zeichen statt einer E-Mail-Adresse, und die Website nennt mehr als 300 Cloud-Modelle. Ein lokaler Modus führt kleine offene Modelle im Browser aus. Diese Rezension gibt die Website, ihre Rechtstexte, den öffentlichen GitHub-Code und den Google-Play-Eintrag wieder, geprüft am 18. Dezember 2026; PromptQuorum hat den Dienst nicht praktisch getestet.',
+    intro: 'Obscurify.ai ist ein KI-Chat-Dienst unter [obscurify.ai](https://obscurify.ai), der sich selbst als „VPN für KI“ bezeichnet: Als Konto dient ein zufälliger Code aus 20 Zeichen statt einer E-Mail-Adresse, und die Website nennt mehr als 300 Cloud-Modelle. Ein lokaler Modus führt kleine offene Modelle im Browser aus. Diese Rezension gibt die Website, ihre Rechtstexte, den öffentlichen GitHub-Code und den Google-Play-Eintrag wieder; PromptQuorum hat den Dienst nicht praktisch getestet.',
     metaDescription: 'Ist Obscurify.ai sicher? Rezension zu kostenlosem Gast-Chat, Bezahltarifen, Android-App, lokalem Modus und dem, was laut Datenschutz protokolliert wird.',
     twitterDescription: 'Obscurify.ai-Rezension: anonymer KI-Chat im Web und auf Android. Wer ihn betreibt, was er kostet, was laut Datenschutzerklärung protokolliert wird und was ungeprüft bleibt.',
     audience: 'Menschen, die Cloud-KI-Modelle ohne E-Mail-Adresse oder Telefonnummer nutzen möchten und wissen müssen, was die Quellen bestätigen, was nur der Betreiber behauptet und was unbekannt ist.',
@@ -441,7 +441,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'Diese Rezension beruht auf der offiziellen Website, der Datenschutzerklärung und den Nutzungsbedingungen, den öffentlichen GitHub-Repositories und dem Google-Play-Eintrag, geprüft am 18. Dezember 2026. Sie umfasste keine praktische Nutzung, Datenverkehrsanalyse oder Benchmarks.',
+            text: 'Diese Rezension beruht auf der offiziellen Website, der Datenschutzerklärung und den Nutzungsbedingungen, den öffentlichen GitHub-Repositories und dem Google-Play-Eintrag. Sie umfasste keine praktische Nutzung, Datenverkehrsanalyse oder Benchmarks.',
           },
         ],
       },
@@ -683,12 +683,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Quellen',
         items: [
-          '[Obscurify.ai-Website](https://obscurify.ai) und [Seite „About“](https://obscurify.ai/about) — Produktbeschreibung, Betreiber und Startdatum, Gast-Limits, geprüft am 18. Dezember 2026.',
-          '[Obscurify.ai-Preise](https://obscurify.ai/pricing) — Tarife und Abrechnung, geprüft am 18. Dezember 2026.',
+          '[Obscurify.ai-Website](https://obscurify.ai) und [Seite „About“](https://obscurify.ai/about) — Produktbeschreibung, Betreiber und Startdatum, Gast-Limits.',
+          '[Obscurify.ai-Preise](https://obscurify.ai/pricing) — Tarife und Abrechnung.',
           '[Datenschutzerklärung](https://obscurify.ai/privacy) und [Nutzungsbedingungen](https://obscurify.ai/terms) — Daten, Speicherdauer, Anbieter, Zahlungen und Zulassung; beide aktualisiert am 11. Dezember 2026.',
-          '[Seite zum verschlüsselten Modus](https://obscurify.ai/end-to-end-encrypted-ai-chat) und [Anleitung zum lokalen Modus](https://obscurify.ai/tutorials/local_mode) — Funktionsweise und Grenzen beider Modi, geprüft am 18. Dezember 2026.',
-          '[Obscurify-ai auf GitHub](https://github.com/Obscurify-ai) — Quellcode, Lizenzen, Releases und READMEs, geprüft am 18. Dezember 2026.',
-          '[Google-Play-Eintrag](https://play.google.com/store/apps/details?id=ai.obscurify.play) und [Android-Seite](https://obscurify.ai/android) — Verfügbarkeit der App und Aktualisierungsdatum, geprüft am 18. Dezember 2026.',
+          '[Seite zum verschlüsselten Modus](https://obscurify.ai/end-to-end-encrypted-ai-chat) und [Anleitung zum lokalen Modus](https://obscurify.ai/tutorials/local_mode) — Funktionsweise und Grenzen beider Modi.',
+          '[Obscurify-ai auf GitHub](https://github.com/Obscurify-ai) — Quellcode, Lizenzen, Releases und READMEs.',
+          '[Google-Play-Eintrag](https://play.google.com/store/apps/details?id=ai.obscurify.play) und [Android-Seite](https://obscurify.ai/android) — Verfügbarkeit der App und Aktualisierungsdatum.',
         ],
       },
       relatedReading: {
@@ -787,7 +787,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'Esta reseña se basa en el sitio oficial, su política de privacidad y términos, los repositorios públicos de GitHub y la ficha de Google Play, revisados el 18 de diciembre de 2026. No incluyó uso práctico, análisis de tráfico ni pruebas de rendimiento.',
+            text: 'Esta reseña se basa en el sitio oficial, su política de privacidad y términos, los repositorios públicos de GitHub y la ficha de Google Play. No incluyó uso práctico, análisis de tráfico ni pruebas de rendimiento.',
           },
         ],
       },
@@ -1029,12 +1029,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Fuentes',
         items: [
-          '[Sitio de Obscurify.ai](https://obscurify.ai) y [página About](https://obscurify.ai/about) — descripción del producto, operador y fecha de lanzamiento, límites de invitado, revisados el 18 de diciembre de 2026.',
-          '[Precios de Obscurify.ai](https://obscurify.ai/pricing) — planes y facturación, revisados el 18 de diciembre de 2026.',
+          '[Sitio de Obscurify.ai](https://obscurify.ai) y [página About](https://obscurify.ai/about) — descripción del producto, operador y fecha de lanzamiento, límites de invitado.',
+          '[Precios de Obscurify.ai](https://obscurify.ai/pricing) — planes y facturación.',
           '[Política de privacidad](https://obscurify.ai/privacy) y [términos del servicio](https://obscurify.ai/terms) — datos, retención, proveedores, pagos y requisitos; ambos actualizados el 11 de diciembre de 2026.',
-          '[Página del modo cifrado](https://obscurify.ai/end-to-end-encrypted-ai-chat) y [tutorial del modo local](https://obscurify.ai/tutorials/local_mode) — funcionamiento y límites de ambos modos, revisados el 18 de diciembre de 2026.',
-          '[Obscurify-ai en GitHub](https://github.com/Obscurify-ai) — código fuente, licencias, versiones y README, revisados el 18 de diciembre de 2026.',
-          '[Ficha de Google Play](https://play.google.com/store/apps/details?id=ai.obscurify.play) y [página de Android](https://obscurify.ai/android) — disponibilidad de la app y fecha de actualización, revisadas el 18 de diciembre de 2026.',
+          '[Página del modo cifrado](https://obscurify.ai/end-to-end-encrypted-ai-chat) y [tutorial del modo local](https://obscurify.ai/tutorials/local_mode) — funcionamiento y límites de ambos modos.',
+          '[Obscurify-ai en GitHub](https://github.com/Obscurify-ai) — código fuente, licencias, versiones y README.',
+          '[Ficha de Google Play](https://play.google.com/store/apps/details?id=ai.obscurify.play) y [página de Android](https://obscurify.ai/android) — disponibilidad de la app y fecha de actualización.',
         ],
       },
       relatedReading: {
@@ -1060,7 +1060,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/obscurify-review-hero-fr.webp',
     title: 'Test d\'Obscurify.ai : chat IA anonyme avec mode local optionnel',
     seoTitle: 'Test d\'Obscurify.ai : chat IA anonyme avec mode local',
-    intro: 'Obscurify.ai est un service de chat IA sur [obscurify.ai](https://obscurify.ai) qui se présente comme « votre VPN pour l\'IA » : le compte est un code aléatoire de 20 caractères au lieu d\'une adresse e-mail, et le site recense plus de 300 modèles cloud. Un mode local exécute de petits modèles ouverts dans le navigateur. Cet avis reprend le site, ses textes juridiques, le code public sur GitHub et la fiche Google Play, vérifiés le 18 décembre 2026 ; PromptQuorum n\'a pas testé le service.',
+    intro: 'Obscurify.ai est un service de chat IA sur [obscurify.ai](https://obscurify.ai) qui se présente comme « votre VPN pour l\'IA » : le compte est un code aléatoire de 20 caractères au lieu d\'une adresse e-mail, et le site recense plus de 300 modèles cloud. Un mode local exécute de petits modèles ouverts dans le navigateur. Cet avis reprend le site, ses textes juridiques, le code public sur GitHub et la fiche Google Play ; PromptQuorum n\'a pas testé le service.',
     metaDescription: 'Obscurify.ai est-il sûr ? Avis sur le chat invité gratuit, les offres payantes, l\'application Android, le mode local et les données journalisées.',
     twitterDescription: 'Avis sur Obscurify.ai : chat IA anonyme sur le web et Android. Qui l\'exploite, son coût, ce que la politique de confidentialité dit journaliser et ce qui reste non vérifié.',
     audience: 'Les personnes qui veulent utiliser des modèles d\'IA cloud sans e-mail ni numéro de téléphone et qui doivent savoir ce que les sources confirment, ce que seul l\'exploitant affirme et ce qui reste inconnu.',
@@ -1133,7 +1133,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'Cet avis repose sur le site officiel, sa politique de confidentialité et ses conditions, les dépôts GitHub publics et la fiche Google Play, vérifiés le 18 décembre 2026. Il n\'implique aucun usage pratique, analyse de trafic ni benchmark.',
+            text: 'Cet avis repose sur le site officiel, sa politique de confidentialité et ses conditions, les dépôts GitHub publics et la fiche Google Play. Il n\'implique aucun usage pratique, analyse de trafic ni benchmark.',
           },
         ],
       },
@@ -1375,12 +1375,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Sources',
         items: [
-          '[Site d\'Obscurify.ai](https://obscurify.ai) et [page About](https://obscurify.ai/about) — description du produit, exploitant et date de lancement, limites invité, vérifiés le 18 décembre 2026.',
-          '[Tarifs d\'Obscurify.ai](https://obscurify.ai/pricing) — offres et facturation, vérifiés le 18 décembre 2026.',
+          '[Site d\'Obscurify.ai](https://obscurify.ai) et [page About](https://obscurify.ai/about) — description du produit, exploitant et date de lancement, limites invité.',
+          '[Tarifs d\'Obscurify.ai](https://obscurify.ai/pricing) — offres et facturation.',
           '[Politique de confidentialité](https://obscurify.ai/privacy) et [conditions d\'utilisation](https://obscurify.ai/terms) — données, conservation, fournisseurs, paiements et éligibilité ; mises à jour le 11 décembre 2026.',
-          '[Page du mode chiffré](https://obscurify.ai/end-to-end-encrypted-ai-chat) et [tutoriel du mode local](https://obscurify.ai/tutorials/local_mode) — fonctionnement et limites des deux modes, vérifiés le 18 décembre 2026.',
-          '[Obscurify-ai sur GitHub](https://github.com/Obscurify-ai) — code source, licences, versions et README, vérifiés le 18 décembre 2026.',
-          '[Fiche Google Play](https://play.google.com/store/apps/details?id=ai.obscurify.play) et [page Android](https://obscurify.ai/android) — disponibilité de l\'application et date de mise à jour, vérifiées le 18 décembre 2026.',
+          '[Page du mode chiffré](https://obscurify.ai/end-to-end-encrypted-ai-chat) et [tutoriel du mode local](https://obscurify.ai/tutorials/local_mode) — fonctionnement et limites des deux modes.',
+          '[Obscurify-ai sur GitHub](https://github.com/Obscurify-ai) — code source, licences, versions et README.',
+          '[Fiche Google Play](https://play.google.com/store/apps/details?id=ai.obscurify.play) et [page Android](https://obscurify.ai/android) — disponibilité de l\'application et date de mise à jour.',
         ],
       },
       relatedReading: {
@@ -1406,7 +1406,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/obscurify-review-hero-ja.webp',
     title: 'Obscurify.aiレビュー：ローカルモードも使える匿名AIチャット',
     seoTitle: 'Obscurify.aiレビュー：匿名AIチャットの安全性',
-    intro: 'Obscurify.aiは[obscurify.ai](https://obscurify.ai)で提供されているAIチャットサービスで、自らを「AIのためのVPN」と称しています。アカウントはメールアドレスではなくランダムな20文字のコードで、サイトには300以上のクラウドモデルが掲載されています。ローカルモードでは、小型のオープンモデルをブラウザ内で実行します。本レビューは、ウェブサイト、法的文書、GitHubの公開コード、Google Playの掲載情報を2026年12月18日に確認した内容です。PromptQuorumは実際の使用テストを行っていません。',
+    intro: 'Obscurify.aiは[obscurify.ai](https://obscurify.ai)で提供されているAIチャットサービスで、自らを「AIのためのVPN」と称しています。アカウントはメールアドレスではなくランダムな20文字のコードで、サイトには300以上のクラウドモデルが掲載されています。ローカルモードでは、小型のオープンモデルをブラウザ内で実行します。本レビューは、ウェブサイト、法的文書、GitHubの公開コード、Google Playの掲載情報を確認した内容です。PromptQuorumは実際の使用テストを行っていません。',
     metaDescription: 'Obscurify.aiは安全か。無料のゲストチャット、有料プラン、Androidアプリ、ローカルモード、プライバシーポリシーが記録すると述べる内容を解説します。',
     twitterDescription: 'Obscurify.aiレビュー：ウェブとAndroidで使える匿名AIチャット。運営者、料金、ポリシーが記録すると述べる内容、未検証の点をまとめました。',
     audience: 'メールアドレスや電話番号を使わずにクラウドのAIモデルを利用したい方で、情報源で確認できること、運営者の主張にすぎないこと、不明なことを知りたい方。',
@@ -1479,7 +1479,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: '本レビューは公式サイト、プライバシーポリシーと利用規約、GitHubの公開リポジトリ、Google Playの掲載情報を2026年12月18日に確認した内容に基づきます。実際の使用、通信解析、ベンチマークは行っていません。',
+            text: '本レビューは公式サイト、プライバシーポリシーと利用規約、GitHubの公開リポジトリ、Google Playの掲載情報を確認した内容に基づきます。実際の使用、通信解析、ベンチマークは行っていません。',
           },
         ],
       },
@@ -1721,12 +1721,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: '出典',
         items: [
-          '[Obscurify.ai公式サイト](https://obscurify.ai)と[Aboutページ](https://obscurify.ai/about) — 製品説明、運営者、開始時期、ゲストの制限。2026年12月18日確認。',
-          '[Obscurify.aiの料金](https://obscurify.ai/pricing) — プラン、請求。2026年12月18日確認。',
+          '[Obscurify.ai公式サイト](https://obscurify.ai)と[Aboutページ](https://obscurify.ai/about) — 製品説明、運営者、開始時期、ゲストの制限。',
+          '[Obscurify.aiの料金](https://obscurify.ai/pricing) — プラン、請求。',
           '[プライバシーポリシー](https://obscurify.ai/privacy)と[利用規約](https://obscurify.ai/terms) — データ、保存期間、提供元、支払い、利用資格。いずれも2026年12月11日更新。',
-          '[暗号化モードのページ](https://obscurify.ai/end-to-end-encrypted-ai-chat)と[ローカルモードのチュートリアル](https://obscurify.ai/tutorials/local_mode) — 両モードの仕組みと制限。2026年12月18日確認。',
-          '[GitHubのObscurify-ai](https://github.com/Obscurify-ai) — ソースコード、ライセンス、リリース、README。2026年12月18日確認。',
-          '[Google Playの掲載ページ](https://play.google.com/store/apps/details?id=ai.obscurify.play)と[Androidのページ](https://obscurify.ai/android) — アプリの提供状況と更新日。2026年12月18日確認。',
+          '[暗号化モードのページ](https://obscurify.ai/end-to-end-encrypted-ai-chat)と[ローカルモードのチュートリアル](https://obscurify.ai/tutorials/local_mode) — 両モードの仕組みと制限。',
+          '[GitHubのObscurify-ai](https://github.com/Obscurify-ai) — ソースコード、ライセンス、リリース、README。',
+          '[Google Playの掲載ページ](https://play.google.com/store/apps/details?id=ai.obscurify.play)と[Androidのページ](https://obscurify.ai/android) — アプリの提供状況と更新日。',
         ],
       },
       relatedReading: {
@@ -1825,7 +1825,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'Esta análise se baseia no site oficial, na política de privacidade e nos termos, nos repositórios públicos do GitHub e na página do Google Play, conferidos em 18 de dezembro de 2026. Não houve uso prático, análise de tráfego nem benchmarks.',
+            text: 'Esta análise se baseia no site oficial, na política de privacidade e nos termos, nos repositórios públicos do GitHub e na página do Google Play. Não houve uso prático, análise de tráfego nem benchmarks.',
           },
         ],
       },
@@ -2067,12 +2067,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Fontes',
         items: [
-          '[Site do Obscurify.ai](https://obscurify.ai) e [página About](https://obscurify.ai/about) — descrição do produto, operadora e data de lançamento, limites de visitante, conferidos em 18 de dezembro de 2026.',
-          '[Preços do Obscurify.ai](https://obscurify.ai/pricing) — planos e cobrança, conferidos em 18 de dezembro de 2026.',
+          '[Site do Obscurify.ai](https://obscurify.ai) e [página About](https://obscurify.ai/about) — descrição do produto, operadora e data de lançamento, limites de visitante.',
+          '[Preços do Obscurify.ai](https://obscurify.ai/pricing) — planos e cobrança.',
           '[Política de privacidade](https://obscurify.ai/privacy) e [termos de serviço](https://obscurify.ai/terms) — dados, retenção, provedores, pagamentos e elegibilidade; ambos atualizados em 11 de dezembro de 2026.',
-          '[Página do modo criptografado](https://obscurify.ai/end-to-end-encrypted-ai-chat) e [tutorial do modo local](https://obscurify.ai/tutorials/local_mode) — funcionamento e limites dos dois modos, conferidos em 18 de dezembro de 2026.',
-          '[Obscurify-ai no GitHub](https://github.com/Obscurify-ai) — código-fonte, licenças, versões e READMEs, conferidos em 18 de dezembro de 2026.',
-          '[Página no Google Play](https://play.google.com/store/apps/details?id=ai.obscurify.play) e [página do Android](https://obscurify.ai/android) — disponibilidade do app e data de atualização, conferidas em 18 de dezembro de 2026.',
+          '[Página do modo criptografado](https://obscurify.ai/end-to-end-encrypted-ai-chat) e [tutorial do modo local](https://obscurify.ai/tutorials/local_mode) — funcionamento e limites dos dois modos.',
+          '[Obscurify-ai no GitHub](https://github.com/Obscurify-ai) — código-fonte, licenças, versões e READMEs.',
+          '[Página no Google Play](https://play.google.com/store/apps/details?id=ai.obscurify.play) e [página do Android](https://obscurify.ai/android) — disponibilidade do app e data de atualização.',
         ],
       },
       relatedReading: {
@@ -2098,7 +2098,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/obscurify-review-hero-ar.webp',
     title: 'مراجعة Obscurify.ai: دردشة ذكاء اصطناعي مجهولة الهوية مع وضع محلي اختياري',
     seoTitle: 'مراجعة Obscurify.ai: دردشة مجهولة مع وضع محلي',
-    intro: '‏Obscurify.ai خدمة دردشة بالذكاء الاصطناعي على [obscurify.ai](https://obscurify.ai) تصف نفسها بأنها «شبكة VPN للذكاء الاصطناعي»: الحساب رمز عشوائي من 20 خانة بدلًا من البريد الإلكتروني، ويذكر الموقع أكثر من 300 نموذج سحابي. ويشغّل الوضع المحلي نماذج مفتوحة صغيرة داخل المتصفح. تعكس هذه المراجعة الموقع ونصوصه القانونية والشيفرة العامة على GitHub وصفحة Google Play، وقد جرى التحقق منها في 18 ديسمبر 2026؛ ولم تختبر PromptQuorum الخدمة عمليًا.',
+    intro: '‏Obscurify.ai خدمة دردشة بالذكاء الاصطناعي على [obscurify.ai](https://obscurify.ai) تصف نفسها بأنها «شبكة VPN للذكاء الاصطناعي»: الحساب رمز عشوائي من 20 خانة بدلًا من البريد الإلكتروني، ويذكر الموقع أكثر من 300 نموذج سحابي. ويشغّل الوضع المحلي نماذج مفتوحة صغيرة داخل المتصفح. تعكس هذه المراجعة الموقع ونصوصه القانونية والشيفرة العامة على GitHub وصفحة Google Play؛ ولم تختبر PromptQuorum الخدمة عمليًا.',
     metaDescription: 'هل Obscurify.ai آمن؟ مراجعة للدردشة المجانية للضيوف والخطط المدفوعة وتطبيق Android والوضع المحلي وما تقول سياسة الخصوصية إنه يُسجَّل.',
     twitterDescription: 'مراجعة Obscurify.ai: دردشة ذكاء اصطناعي مجهولة على الويب وAndroid. من يشغّلها، وكم تكلف، وما تقول سياسة الخصوصية إنه يُسجَّل، وما لم يُتحقق منه.',
     audience: 'من يريد استخدام نماذج الذكاء الاصطناعي السحابية دون بريد إلكتروني أو رقم هاتف، ويحتاج إلى معرفة ما تؤكده المصادر وما هو مجرد ادعاء من المشغّل وما هو مجهول.',
@@ -2171,7 +2171,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'تستند هذه المراجعة إلى الموقع الرسمي وسياسة الخصوصية وشروط الخدمة ومستودعات GitHub العامة وصفحة Google Play، وقد جرى التحقق منها في 18 ديسمبر 2026. ولم تشمل استخدامًا عمليًا أو تحليلًا لحركة البيانات أو اختبارات أداء.',
+            text: 'تستند هذه المراجعة إلى الموقع الرسمي وسياسة الخصوصية وشروط الخدمة ومستودعات GitHub العامة وصفحة Google Play. ولم تشمل استخدامًا عمليًا أو تحليلًا لحركة البيانات أو اختبارات أداء.',
           },
         ],
       },
@@ -2413,12 +2413,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'المصادر',
         items: [
-          '[موقع Obscurify.ai](https://obscurify.ai) و[صفحة About](https://obscurify.ai/about) — وصف المنتج والمشغّل وتاريخ الإطلاق وحدود الضيف، تم التحقق في 18 ديسمبر 2026.',
-          '[أسعار Obscurify.ai](https://obscurify.ai/pricing) — الخطط والفوترة، تم التحقق في 18 ديسمبر 2026.',
+          '[موقع Obscurify.ai](https://obscurify.ai) و[صفحة About](https://obscurify.ai/about) — وصف المنتج والمشغّل وتاريخ الإطلاق وحدود الضيف.',
+          '[أسعار Obscurify.ai](https://obscurify.ai/pricing) — الخطط والفوترة.',
           '[سياسة الخصوصية](https://obscurify.ai/privacy) و[شروط الخدمة](https://obscurify.ai/terms) — البيانات ومدة الاحتفاظ والمزوّدون والمدفوعات والأهلية؛ كلتاهما محدَّثة في 11 ديسمبر 2026.',
-          '[صفحة الوضع المشفر](https://obscurify.ai/end-to-end-encrypted-ai-chat) و[درس الوضع المحلي](https://obscurify.ai/tutorials/local_mode) — آلية الوضعين وحدودهما، تم التحقق في 18 ديسمبر 2026.',
-          '[Obscurify-ai على GitHub](https://github.com/Obscurify-ai) — الشيفرة المصدرية والتراخيص والإصدارات وملفات README، تم التحقق في 18 ديسمبر 2026.',
-          '[صفحة Google Play](https://play.google.com/store/apps/details?id=ai.obscurify.play) و[صفحة Android](https://obscurify.ai/android) — توفر التطبيق وتاريخ التحديث، تم التحقق في 18 ديسمبر 2026.',
+          '[صفحة الوضع المشفر](https://obscurify.ai/end-to-end-encrypted-ai-chat) و[درس الوضع المحلي](https://obscurify.ai/tutorials/local_mode) — آلية الوضعين وحدودهما.',
+          '[Obscurify-ai على GitHub](https://github.com/Obscurify-ai) — الشيفرة المصدرية والتراخيص والإصدارات وملفات README.',
+          '[صفحة Google Play](https://play.google.com/store/apps/details?id=ai.obscurify.play) و[صفحة Android](https://obscurify.ai/android) — توفر التطبيق وتاريخ التحديث.',
         ],
       },
       relatedReading: {
@@ -2444,7 +2444,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/obscurify-review-hero-zh.webp',
     title: 'Obscurify.ai 评测：支持可选本地模式的匿名 AI 聊天',
     seoTitle: 'Obscurify.ai 评测：匿名 AI 聊天安全吗',
-    intro: 'Obscurify.ai 是一项位于 [obscurify.ai](https://obscurify.ai) 的 AI 聊天服务，自称“你的 AI VPN”：账户是一串随机的 20 位代码，而不是邮箱地址，网站列出 300 多个云端模型。本地模式可在浏览器中运行小型开源模型。本评测反映的是网站、法律文件、GitHub 公开代码和 Google Play 页面的内容，核对日期为 2026年12月18日；PromptQuorum 未对该服务进行实际测试。',
+    intro: 'Obscurify.ai 是一项位于 [obscurify.ai](https://obscurify.ai) 的 AI 聊天服务，自称“你的 AI VPN”：账户是一串随机的 20 位代码，而不是邮箱地址，网站列出 300 多个云端模型。本地模式可在浏览器中运行小型开源模型。本评测反映的是网站、法律文件、GitHub 公开代码和 Google Play 页面的内容；PromptQuorum 未对该服务进行实际测试。',
     metaDescription: 'Obscurify.ai 安全吗？本评测介绍其免费访客聊天、付费套餐、安卓应用、浏览器本地模式，以及隐私政策称会记录哪些内容，并指出哪些说法尚未经过核实。',
     twitterDescription: 'Obscurify.ai 评测：网页和安卓上的匿名 AI 聊天。运营方是谁、价格多少、隐私政策称记录什么，以及哪些内容未经核实。',
     audience: '希望不提供邮箱或手机号即可使用云端 AI 模型，并需要分清哪些有来源佐证、哪些只是运营方说法、哪些未知的人。',
@@ -2517,7 +2517,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: '本评测基于官方网站、隐私政策与服务条款、GitHub 公开仓库和 Google Play 页面，核对日期为 2026年12月18日。未进行实际使用、流量分析或基准测试。',
+            text: '本评测基于官方网站、隐私政策与服务条款、GitHub 公开仓库和 Google Play 页面。未进行实际使用、流量分析或基准测试。',
           },
         ],
       },
@@ -2759,12 +2759,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: '来源',
         items: [
-          '[Obscurify.ai 官网](https://obscurify.ai) 和 [About 页面](https://obscurify.ai/about) — 产品介绍、运营方和上线时间、访客限制，2026年12月18日核对。',
-          '[Obscurify.ai 价格页面](https://obscurify.ai/pricing) — 套餐和计费，2026年12月18日核对。',
+          '[Obscurify.ai 官网](https://obscurify.ai) 和 [About 页面](https://obscurify.ai/about) — 产品介绍、运营方和上线时间、访客限制。',
+          '[Obscurify.ai 价格页面](https://obscurify.ai/pricing) — 套餐和计费。',
           '[隐私政策](https://obscurify.ai/privacy) 和 [服务条款](https://obscurify.ai/terms) — 数据、保留期限、提供商、支付和使用资格；均于 2026年12月11日更新。',
-          '[加密模式页面](https://obscurify.ai/end-to-end-encrypted-ai-chat) 和 [本地模式教程](https://obscurify.ai/tutorials/local_mode) — 两种模式的原理与限制，2026年12月18日核对。',
-          '[GitHub 上的 Obscurify-ai](https://github.com/Obscurify-ai) — 源代码、许可证、版本和 README，2026年12月18日核对。',
-          '[Google Play 页面](https://play.google.com/store/apps/details?id=ai.obscurify.play) 和 [安卓页面](https://obscurify.ai/android) — 应用上架情况和更新日期，2026年12月18日核对。',
+          '[加密模式页面](https://obscurify.ai/end-to-end-encrypted-ai-chat) 和 [本地模式教程](https://obscurify.ai/tutorials/local_mode) — 两种模式的原理与限制。',
+          '[GitHub 上的 Obscurify-ai](https://github.com/Obscurify-ai) — 源代码、许可证、版本和 README。',
+          '[Google Play 页面](https://play.google.com/store/apps/details?id=ai.obscurify.play) 和 [安卓页面](https://obscurify.ai/android) — 应用上架情况和更新日期。',
         ],
       },
       relatedReading: {
@@ -2790,7 +2790,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/obscurify-review-hero-ko.webp',
     title: 'Obscurify.ai 리뷰: 로컬 모드를 갖춘 익명 AI 채팅',
     seoTitle: 'Obscurify.ai 리뷰: 익명 AI 채팅과 로컬 모드',
-    intro: 'Obscurify.ai는 [obscurify.ai](https://obscurify.ai)에서 제공하는 AI 채팅 서비스로, 스스로를 "AI를 위한 VPN"이라고 소개합니다. 계정은 이메일 주소 대신 무작위 20자리 코드이며, 사이트에는 300개가 넘는 클라우드 모델이 올라 있습니다. 로컬 모드는 작은 오픈 모델을 브라우저 안에서 실행합니다. 이 리뷰는 웹사이트, 법적 고지, GitHub 공개 코드, Google Play 등록 정보를 2026년 12월 18일에 확인한 내용이며, PromptQuorum은 서비스를 직접 테스트하지 않았습니다.',
+    intro: 'Obscurify.ai는 [obscurify.ai](https://obscurify.ai)에서 제공하는 AI 채팅 서비스로, 스스로를 "AI를 위한 VPN"이라고 소개합니다. 계정은 이메일 주소 대신 무작위 20자리 코드이며, 사이트에는 300개가 넘는 클라우드 모델이 올라 있습니다. 로컬 모드는 작은 오픈 모델을 브라우저 안에서 실행합니다. 이 리뷰는 웹사이트, 법적 고지, GitHub 공개 코드, Google Play 등록 정보를 확인한 내용이며, PromptQuorum은 서비스를 직접 테스트하지 않았습니다.',
     metaDescription: 'Obscurify.ai는 안전할까요? 무료 게스트 채팅, 유료 요금제, Android 앱, 브라우저 로컬 모드, 개인정보 처리방침이 기록한다는 내용을 정리합니다.',
     twitterDescription: 'Obscurify.ai 리뷰: 웹과 Android의 익명 AI 채팅. 운영사, 요금, 처리방침이 기록한다는 내용, 확인되지 않은 점을 정리했습니다.',
     audience: '이메일이나 전화번호 없이 클라우드 AI 모델을 쓰고 싶고, 출처로 확인되는 것, 운영사의 주장일 뿐인 것, 알 수 없는 것을 구분해야 하는 분.',
@@ -2863,7 +2863,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: '이 리뷰는 공식 웹사이트, 개인정보 처리방침과 이용약관, GitHub 공개 저장소, Google Play 등록 정보를 2026년 12월 18일에 확인한 내용에 근거합니다. 직접 사용, 트래픽 분석, 벤치마크는 하지 않았습니다.',
+            text: '이 리뷰는 공식 웹사이트, 개인정보 처리방침과 이용약관, GitHub 공개 저장소, Google Play 등록 정보를 확인한 내용에 근거합니다. 직접 사용, 트래픽 분석, 벤치마크는 하지 않았습니다.',
           },
         ],
       },
@@ -3105,12 +3105,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: '출처',
         items: [
-          '[Obscurify.ai 웹사이트](https://obscurify.ai)와 [About 페이지](https://obscurify.ai/about) — 제품 설명, 운영사, 출시 시점, 게스트 제한. 2026년 12월 18일 확인.',
-          '[Obscurify.ai 요금](https://obscurify.ai/pricing) — 요금제, 청구. 2026년 12월 18일 확인.',
+          '[Obscurify.ai 웹사이트](https://obscurify.ai)와 [About 페이지](https://obscurify.ai/about) — 제품 설명, 운영사, 출시 시점, 게스트 제한.',
+          '[Obscurify.ai 요금](https://obscurify.ai/pricing) — 요금제, 청구.',
           '[개인정보 처리방침](https://obscurify.ai/privacy)과 [이용약관](https://obscurify.ai/terms) — 데이터, 보관 기간, 제공업체, 결제, 이용 자격. 모두 2026년 12월 11일 갱신.',
-          '[암호화 모드 페이지](https://obscurify.ai/end-to-end-encrypted-ai-chat)와 [로컬 모드 튜토리얼](https://obscurify.ai/tutorials/local_mode) — 두 모드의 작동 방식과 한계. 2026년 12월 18일 확인.',
-          '[GitHub의 Obscurify-ai](https://github.com/Obscurify-ai) — 소스 코드, 라이선스, 릴리스, README. 2026년 12월 18일 확인.',
-          '[Google Play 등록 페이지](https://play.google.com/store/apps/details?id=ai.obscurify.play)와 [Android 페이지](https://obscurify.ai/android) — 앱 제공 여부와 업데이트 날짜. 2026년 12월 18일 확인.',
+          '[암호화 모드 페이지](https://obscurify.ai/end-to-end-encrypted-ai-chat)와 [로컬 모드 튜토리얼](https://obscurify.ai/tutorials/local_mode) — 두 모드의 작동 방식과 한계.',
+          '[GitHub의 Obscurify-ai](https://github.com/Obscurify-ai) — 소스 코드, 라이선스, 릴리스, README.',
+          '[Google Play 등록 페이지](https://play.google.com/store/apps/details?id=ai.obscurify.play)와 [Android 페이지](https://obscurify.ai/android) — 앱 제공 여부와 업데이트 날짜.',
         ],
       },
       relatedReading: {

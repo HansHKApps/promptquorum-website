@@ -367,7 +367,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Was ist LM Studio Bionic?',
-            a: 'Bionic ist eine eigenständige Agent-App von LM Studio für Mac, Windows und Linux, die offene Modelle für Programmierung, Recherche und Dateiarbeit nutzt. Sie führt lokale Modelle über die LM-Studio-Runtime aus und kann über ein LM-Studio-Konto Cloud-Modelle verwenden. Sie ist nicht als Open Source veröffentlicht und ersetzt die LM-Studio-Chat-App nicht. Die Preisseite von LM Studio nennt einen Free-Plan, Bionic+ für 20 US-Dollar pro Monat und Pro für 100 US-Dollar pro Monat (geprüft am 18. Dezember 2026).',
+            a: 'Bionic ist eine eigenständige Agent-App von LM Studio für Mac, Windows und Linux, die offene Modelle für Programmierung, Recherche und Dateiarbeit nutzt. Sie führt lokale Modelle über die LM-Studio-Runtime aus und kann über ein LM-Studio-Konto Cloud-Modelle verwenden. Sie ist nicht als Open Source veröffentlicht und ersetzt die LM-Studio-Chat-App nicht. Die Preisseite von LM Studio nennt einen Free-Plan, Bionic+ für 20 US-Dollar pro Monat und Pro für 100 US-Dollar pro Monat.',
           },
           {
             q: 'Welche App hat die größere Modellbibliothek?',
@@ -535,7 +535,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Qu\'est-ce que LM Studio Bionic ?',
-            a: 'Bionic est une application d\'agent distincte de LM Studio, pour Mac, Windows et Linux, qui utilise des modèles ouverts pour le code, la recherche et le travail sur les fichiers. Elle exécute des modèles locaux avec le runtime de LM Studio et peut utiliser des modèles cloud via un compte LM Studio. Elle n\'est pas publiée en open source et ne remplace pas l\'application de chat LM Studio. La page tarifaire de LM Studio liste une offre Free, Bionic+ à 20 $ US par mois et Pro à 100 $ US par mois (vérifié le 18 décembre 2026).',
+            a: 'Bionic est une application d\'agent distincte de LM Studio, pour Mac, Windows et Linux, qui utilise des modèles ouverts pour le code, la recherche et le travail sur les fichiers. Elle exécute des modèles locaux avec le runtime de LM Studio et peut utiliser des modèles cloud via un compte LM Studio. Elle n\'est pas publiée en open source et ne remplace pas l\'application de chat LM Studio. La page tarifaire de LM Studio liste une offre Free, Bionic+ à 20 $ US par mois et Pro à 100 $ US par mois.',
           },
           {
             q: 'Quelle application propose la plus grande bibliothèque de modèles ?',
@@ -703,7 +703,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'LM Studio Bionicとは何ですか？',
-            a: 'BionicはLM Studioの独立したエージェントアプリ（Mac・Windows・Linux対応）で、オープンモデルをコーディング、リサーチ、ファイル作業に使います。ローカルモデルはLM Studioのランタイムで実行し、LM Studioアカウント経由でクラウドモデルも利用できます。オープンソースとしては公開されておらず、LM Studioのチャットアプリの代わりにもなりません。LM Studioの料金ページには、Freeプラン、月額20米ドルのBionic+、月額100米ドルのProが掲載されています（2026年12月18日に確認）。',
+            a: 'BionicはLM Studioの独立したエージェントアプリ（Mac・Windows・Linux対応）で、オープンモデルをコーディング、リサーチ、ファイル作業に使います。ローカルモデルはLM Studioのランタイムで実行し、LM Studioアカウント経由でクラウドモデルも利用できます。オープンソースとしては公開されておらず、LM Studioのチャットアプリの代わりにもなりません。LM Studioの料金ページには、Freeプラン、月額20米ドルのBionic+、月額100米ドルのProが掲載されています。',
           },
           {
             q: 'どちらのアプリがモデルライブラリが大きいですか？',
@@ -1046,7 +1046,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'O que é o LM Studio Bionic?',
-            a: 'O Bionic é um app de agente separado do LM Studio, para Mac, Windows e Linux, que usa modelos abertos para programação, pesquisa e trabalho com arquivos. Executa modelos locais pelo runtime do LM Studio e pode usar modelos na nuvem por meio de uma conta LM Studio. Não é publicado como código aberto e não substitui o app de chat do LM Studio. A página de preços do LM Studio lista um plano Free, o Bionic+ por US$ 20 por mês e o Pro por US$ 100 por mês (verificado em 18 de dezembro de 2026).',
+            a: 'O Bionic é um app de agente separado do LM Studio, para Mac, Windows e Linux, que usa modelos abertos para programação, pesquisa e trabalho com arquivos. Executa modelos locais pelo runtime do LM Studio e pode usar modelos na nuvem por meio de uma conta LM Studio. Não é publicado como código aberto e não substitui o app de chat do LM Studio. A página de preços do LM Studio lista um plano Free, o Bionic+ por US$ 20 por mês e o Pro por US$ 100 por mês.',
           },
           {
             q: 'Qual app tem a maior biblioteca de modelos?',
@@ -1221,7 +1221,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '¿Qué es LM Studio Bionic?',
-            a: 'Bionic es una app de agente independiente de LM Studio, para Mac, Windows y Linux, que usa modelos abiertos para programación, investigación y trabajo con archivos. Ejecuta modelos locales con el runtime de LM Studio y puede usar modelos en la nube mediante una cuenta de LM Studio. No se publica como código abierto y no sustituye a la app de chat de LM Studio. La página de precios de LM Studio muestra un plan Free, Bionic+ a 20 US$ al mes y Pro a 100 US$ al mes (comprobado el 18 de diciembre de 2026).',
+            a: 'Bionic es una app de agente independiente de LM Studio, para Mac, Windows y Linux, que usa modelos abiertos para programación, investigación y trabajo con archivos. Ejecuta modelos locales con el runtime de LM Studio y puede usar modelos en la nube mediante una cuenta de LM Studio. No se publica como código abierto y no sustituye a la app de chat de LM Studio. La página de precios de LM Studio muestra un plan Free, Bionic+ a 20 US$ al mes y Pro a 100 US$ al mes.',
           },
           {
             q: '¿Qué app tiene la biblioteca de modelos más grande?',
@@ -1396,7 +1396,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'ما هو LM Studio Bionic؟',
-            a: 'Bionic تطبيق وكيل مستقل من LM Studio لأنظمة Mac وWindows وLinux، يستخدم النماذج المفتوحة في البرمجة والبحث والعمل على الملفات. يشغّل النماذج المحلية عبر بيئة تشغيل LM Studio ويمكنه استخدام نماذج سحابية عبر حساب LM Studio. لم يُنشر كمصدر مفتوح، ولا يحل محل تطبيق الدردشة LM Studio. وتعرض صفحة أسعار LM Studio خطة Free، وBionic+ بسعر 20 دولاراً أمريكياً شهرياً، وPro بسعر 100 دولار أمريكي شهرياً (تم التحقق في 18 ديسمبر 2026).',
+            a: 'Bionic تطبيق وكيل مستقل من LM Studio لأنظمة Mac وWindows وLinux، يستخدم النماذج المفتوحة في البرمجة والبحث والعمل على الملفات. يشغّل النماذج المحلية عبر بيئة تشغيل LM Studio ويمكنه استخدام نماذج سحابية عبر حساب LM Studio. لم يُنشر كمصدر مفتوح، ولا يحل محل تطبيق الدردشة LM Studio. وتعرض صفحة أسعار LM Studio خطة Free، وBionic+ بسعر 20 دولاراً أمريكياً شهرياً، وPro بسعر 100 دولار أمريكي شهرياً.',
           },
           {
             q: 'أي تطبيق لديه مكتبة نماذج أكبر؟',
@@ -1582,7 +1582,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'LM Studio Bionic이란 무엇입니까?',
-            a: 'Bionic은 LM Studio의 별도 에이전트 앱(Mac, Windows, Linux)으로, 오픈 모델을 코딩, 리서치, 파일 작업에 활용합니다. 로컬 모델은 LM Studio 런타임으로 실행하고, LM Studio 계정을 통해 클라우드 모델도 사용할 수 있습니다. 오픈 소스로 공개되지 않았으며 LM Studio 채팅 앱을 대체하지 않습니다. LM Studio 요금 페이지에는 Free 플랜, 월 20달러(USD)의 Bionic+, 월 100달러(USD)의 Pro가 안내되어 있습니다(2026년 12월 18일 확인).',
+            a: 'Bionic은 LM Studio의 별도 에이전트 앱(Mac, Windows, Linux)으로, 오픈 모델을 코딩, 리서치, 파일 작업에 활용합니다. 로컬 모델은 LM Studio 런타임으로 실행하고, LM Studio 계정을 통해 클라우드 모델도 사용할 수 있습니다. 오픈 소스로 공개되지 않았으며 LM Studio 채팅 앱을 대체하지 않습니다. LM Studio 요금 페이지에는 Free 플랜, 월 20달러(USD)의 Bionic+, 월 100달러(USD)의 Pro가 안내되어 있습니다.',
           },
           {
             q: '어느 앱이 더 큰 모델 라이브러리를 제공합니까?',

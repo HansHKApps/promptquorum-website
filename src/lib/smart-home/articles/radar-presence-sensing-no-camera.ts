@@ -354,7 +354,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Der Aqara FP2 verbindet sich über Wi-Fi (2,4 GHz) plus Bluetooth und koppelt sich über die lokale HomeKit-Controller-Integration mit Home Assistant — ein Aqara-Hub ist nicht nötig; Aqara weist darauf hin, dass einige neuere Funktionen ein Aqara-Abonnement erfordern können. DIY-Builds auf Basis von Hi-Link LD2410/LD2410C/LD2450 laufen auf einem ESP32 mit ESPHome, das von Haus aus lokal ist. Prüfen Sie vor dem Kauf die Integrationsmethode des konkreten Produkts, falls Ihnen lokale Steuerung wichtig ist — nicht jeder Radarsensor auf dem Markt vermeidet eine Cloud-Abhängigkeit.',
           'Da sich die Entität wie ein Standard-Präsenzsensor verhält, lassen sich bestehende, um Bewegungsmelder herum gebaute Automatisierungen oft mit minimalen Änderungen an einen Radarsensor anpassen — die Auslöser-Entität ersetzen, die Automatisierungslogik beibehalten.',
           'Das Kombinieren von Radar mit anderen Sensortypen (Kontaktsensoren, einer Kamera, Audio) per Sensor-Fusion kann Fehlalarme weiter reduzieren — Details im Leitfaden zur Sensor-Fusion im Smart Home.',
-          'Batteriebetriebene Option: Der Aqara FP300 kombiniert PIR und 60-GHz-mmWave-Radar, läuft mit zwei CR2450-Zellen (laut Aqara etwa 3 Jahre mit Zigbee, etwa 2 Jahre mit Thread) und hat im US-Shop von Aqara einen Listenpreis von 49,99 $ (geprüft am 18. Dezember 2026); die angegebene Reichweite beträgt bis zu 6 m. Er koppelt über einen Zigbee-Koordinator oder über Thread mit einem Thread-fähigen Matter-Controller statt über WLAN — passend für Räume ohne Steckdose in der Nähe.',
+          'Batteriebetriebene Option: Der Aqara FP300 kombiniert PIR und 60-GHz-mmWave-Radar, läuft mit zwei CR2450-Zellen (laut Aqara etwa 3 Jahre mit Zigbee, etwa 2 Jahre mit Thread) und hat im US-Shop von Aqara einen Listenpreis von 49,99 $; die angegebene Reichweite beträgt bis zu 6 m. Er koppelt über einen Zigbee-Koordinator oder über Thread mit einem Thread-fähigen Matter-Controller statt über WLAN — passend für Räume ohne Steckdose in der Nähe.',
         ],
       },
       cameraFreeSecurity: {
@@ -442,7 +442,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: "Détection de présence radar : occupation d'une pièce sans caméra (2026)",
     seoTitle: 'Capteur de présence radar sans caméra : guide (2026)',
     intro:
-      'Les capteurs radar mmWave détectent l\'occupation d\'une pièce et même des micro-mouvements comme la respiration, sans capturer aucune image, ce qui en fait une alternative plus respectueuse de la vie privée qu\'une caméra pour les automatisations basées sur la présence. L\'Aqara FP2 (82,99 $ au prix catalogue de la boutique américaine d\'Aqara, vérifié le 18 décembre 2026) est une option prête à l\'emploi, tandis que les modules LD2410/LD2410C/LD2450 de Hi-Link (un montage DIY ESPHome avec un LD2410C et une carte ESP32 démarre à environ 10 $ de pièces, une estimation qui varie selon le vendeur) constituent la voie courante à moindre coût. Cet article explique comment fonctionne la détection de présence radar, quel module choisir, où le fixer, où il surpasse une caméra ou un capteur de mouvement, et comment l\'intégrer à Home Assistant.',
+      'Les capteurs radar mmWave détectent l\'occupation d\'une pièce et même des micro-mouvements comme la respiration, sans capturer aucune image, ce qui en fait une alternative plus respectueuse de la vie privée qu\'une caméra pour les automatisations basées sur la présence. L\'Aqara FP2 (82,99 $ au prix catalogue de la boutique américaine d\'Aqara) est une option prête à l\'emploi, tandis que les modules LD2410/LD2410C/LD2450 de Hi-Link (un montage DIY ESPHome avec un LD2410C et une carte ESP32 démarre à environ 10 $ de pièces, une estimation qui varie selon le vendeur) constituent la voie courante à moindre coût. Cet article explique comment fonctionne la détection de présence radar, quel module choisir, où le fixer, où il surpasse une caméra ou un capteur de mouvement, et comment l\'intégrer à Home Assistant.',
     metaDescription:
       'Les capteurs de présence radar repèrent une personne immobile sans caméra. LD2410C, LD2450, Aqara FP2 et FP300 comparés : prix, alimentation, pose.',
     twitterDescription:
@@ -566,7 +566,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'L\'Aqara FP2 se connecte en Wi-Fi (2,4 GHz) plus Bluetooth, et s\'associe à Home Assistant via l\'intégration locale HomeKit Controller — aucun hub Aqara n\'est requis ; Aqara précise que certaines fonctions récentes peuvent exiger un abonnement Aqara. Les montages DIY basés sur Hi-Link LD2410/LD2410C/LD2450 tournent sur un ESP32 avec ESPHome, qui est local par conception. Vérifiez la méthode d\'intégration du produit spécifique avant l\'achat si le contrôle local compte pour vous — tous les capteurs radar du marché n\'évitent pas une dépendance cloud.',
           "Comme l'entité se comporte comme un capteur de présence standard, les automatisations existantes construites autour de capteurs de mouvement peuvent souvent être adaptées à un capteur radar avec des changements minimes — remplacez l'entité déclencheuse, conservez la logique d'automatisation.",
           "Combiner le radar avec d'autres types de capteurs (capteurs de contact, une caméra, l'audio) via la fusion de capteurs peut réduire davantage les faux positifs — voir la fusion de capteurs dans le guide de la maison connectée.",
-          'Option sur batterie : l\'Aqara FP300 associe PIR et radar mmWave 60 GHz, fonctionne avec deux piles CR2450 (Aqara annonce environ 3 ans en Zigbee, environ 2 ans en Thread) et est affiché à 49,99 $ dans la boutique américaine d\'Aqara (vérifié le 18 décembre 2026), pour une portée annoncée jusqu\'à 6 m. Il s\'appaire via un coordinateur Zigbee, ou en Thread avec un contrôleur Matter compatible Thread, plutôt qu\'en Wi-Fi, ce qui convient aux pièces sans prise à proximité.',
+          'Option sur batterie : l\'Aqara FP300 associe PIR et radar mmWave 60 GHz, fonctionne avec deux piles CR2450 (Aqara annonce environ 3 ans en Zigbee, environ 2 ans en Thread) et est affiché à 49,99 $ dans la boutique américaine d\'Aqara, pour une portée annoncée jusqu\'à 6 m. Il s\'appaire via un coordinateur Zigbee, ou en Thread avec un contrôleur Matter compatible Thread, plutôt qu\'en Wi-Fi, ce qui convient aux pièces sans prise à proximité.',
         ],
       },
       cameraFreeSecurity: {
@@ -778,7 +778,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Aqara FP2はWi-Fi（2.4GHz）とBluetoothで接続し、ローカルのHomeKitコントローラー連携を通じてHome Assistantとペアリングします — Aqaraハブは不要です。ただしAqaraは、一部の新機能にはAqaraのサブスクリプションが必要な場合があるとしています。Hi-Link LD2410/LD2410C/LD2450ベースのDIYビルドは、本来ローカルであるESPHomeを使ってESP32上で動作します。ローカル制御が重要な場合は、購入前に具体的な製品の連携方法を確認してください — 市場のすべてのレーダーセンサーがクラウド依存を回避しているわけではありません。',
           'エンティティは標準的な人感センサーのように振る舞うため、人感センサーを中心に構築された既存の自動化は、多くの場合、最小限の変更でレーダーセンサーに適応できます — トリガーエンティティを置き換え、自動化ロジックはそのまま維持します。',
           'センサーフュージョンによりレーダーを他のセンサータイプ（接点センサー、カメラ、音声）と組み合わせることで、誤検知をさらに減らせます — スマートホームガイドのセンサーフュージョンを参照してください。',
-          '電池式の選択肢：Aqara FP300はPIRと60GHz mmWaveレーダーを組み合わせ、CR2450電池2個で動作します（Aqara公表値でZigbeeなら約3年、Threadなら約2年）。Aqara米国ストアの定価は49.99ドル（2026年12月18日確認）で、公称検知距離は最大6mです。Wi-Fiではなく、Zigbeeコーディネーター経由、またはThread対応のMatterコントローラーを使うThread接続でペアリングするため、近くにコンセントがない部屋に向いています。',
+          '電池式の選択肢：Aqara FP300はPIRと60GHz mmWaveレーダーを組み合わせ、CR2450電池2個で動作します（Aqara公表値でZigbeeなら約3年、Threadなら約2年）。Aqara米国ストアの定価は49.99ドルで、公称検知距離は最大6mです。Wi-Fiではなく、Zigbeeコーディネーター経由、またはThread対応のMatterコントローラーを使うThread接続でペアリングするため、近くにコンセントがない部屋に向いています。',
         ],
       },
       cameraFreeSecurity: {
@@ -990,7 +990,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Aqara FP2通过Wi-Fi（2.4GHz）加蓝牙连接，并通过本地HomeKit Controller集成与Home Assistant配对——无需Aqara网关；Aqara提示部分新功能可能需要Aqara订阅。基于Hi-Link LD2410/LD2410C/LD2450的DIY构建运行在ESP32上，使用天生本地化的ESPHome。如果本地控制对你很重要，购买前请确认具体产品的集成方式——并非市场上所有雷达传感器都能避免云依赖。',
           '由于该实体的行为与标准存在传感器相同，围绕运动传感器构建的现有自动化通常只需极少改动即可适配雷达传感器——替换触发实体，保留自动化逻辑不变。',
           '通过传感器融合将雷达与其他类型的传感器（接触传感器、摄像头、音频）结合，可进一步减少误报——请参阅智能家居指南中的传感器融合部分。',
-          '电池供电选项：Aqara FP300结合PIR与60 GHz mmWave雷达，使用两节CR2450电池（Aqara称Zigbee模式约3年、Thread模式约2年），Aqara美国商店标价49.99美元（2026年12月18日核实），标称探测距离最远6米。它通过Zigbee协调器配对，或通过支持Thread的Matter控制器以Thread方式配对，而非Wi-Fi，适合附近没有插座的房间。',
+          '电池供电选项：Aqara FP300结合PIR与60 GHz mmWave雷达，使用两节CR2450电池（Aqara称Zigbee模式约3年、Thread模式约2年），Aqara美国商店标价49.99美元，标称探测距离最远6米。它通过Zigbee协调器配对，或通过支持Thread的Matter控制器以Thread方式配对，而非Wi-Fi，适合附近没有插座的房间。',
         ],
       },
       cameraFreeSecurity: {
@@ -1202,7 +1202,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'El Aqara FP2 se conecta por Wi-Fi (2,4 GHz) además de Bluetooth, y se empareja con Home Assistant mediante la integración local de HomeKit Controller — no se necesita un hub Aqara; Aqara advierte de que algunas funciones nuevas pueden requerir una suscripción de Aqara. Los montajes DIY basados en Hi-Link LD2410/LD2410C/LD2450 funcionan en un ESP32 con ESPHome, que es local por diseño. Comprueba el método de integración del producto concreto antes de comprarlo si el control local te importa: no todos los sensores de radar del mercado evitan una dependencia de la nube.',
           'Como la entidad se comporta como un sensor de presencia estándar, las automatizaciones existentes creadas en torno a sensores de movimiento a menudo pueden adaptarse a un sensor de radar con cambios mínimos: sustituye la entidad activadora y mantén la lógica de la automatización.',
           'Combinar el radar con otros tipos de sensores (sensores de contacto, una cámara, audio) mediante fusión de sensores puede reducir aún más los falsos positivos: consulta la fusión de sensores en la guía de la casa inteligente.',
-          'Opción con batería: el Aqara FP300 combina PIR y radar mmWave de 60 GHz, funciona con dos pilas CR2450 (Aqara indica unos 3 años con Zigbee y unos 2 con Thread) y figura a 49,99 $ en la tienda estadounidense de Aqara (comprobado el 18 de diciembre de 2026), con un alcance declarado de hasta 6 m. Se empareja mediante un coordinador Zigbee, o por Thread con un controlador Matter compatible con Thread, en lugar de Wi-Fi, lo que encaja en estancias sin enchufe cerca.',
+          'Opción con batería: el Aqara FP300 combina PIR y radar mmWave de 60 GHz, funciona con dos pilas CR2450 (Aqara indica unos 3 años con Zigbee y unos 2 con Thread) y figura a 49,99 $ en la tienda estadounidense de Aqara, con un alcance declarado de hasta 6 m. Se empareja mediante un coordinador Zigbee, o por Thread con un controlador Matter compatible con Thread, en lugar de Wi-Fi, lo que encaja en estancias sin enchufe cerca.',
         ],
       },
       cameraFreeSecurity: {
@@ -1414,7 +1414,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'O Aqara FP2 se conecta via Wi-Fi (2,4 GHz) mais Bluetooth, e se conecta ao Home Assistant através da integração local HomeKit Controller — não é preciso um hub Aqara; a Aqara avisa que alguns recursos novos podem exigir uma assinatura Aqara. Montagens DIY baseadas em Hi-Link LD2410/LD2410C/LD2450 rodam em um ESP32 com ESPHome, que é local por design. Verifique o método de integração do produto específico antes de comprar se o controle local for importante para você — nem todo sensor de radar do mercado evita uma dependência de nuvem.',
           'Como a entidade se comporta como um sensor de presença padrão, automações existentes construídas em torno de sensores de movimento muitas vezes podem ser adaptadas para um sensor de radar com mudanças mínimas — substitua a entidade de gatilho, mantenha a lógica da automação.',
           'Combinar radar com outros tipos de sensores (sensores de contato, uma câmera, áudio) via fusão de sensores pode reduzir ainda mais os falsos positivos — veja a fusão de sensores no guia de casa inteligente.',
-          'Opção a bateria: o Aqara FP300 combina PIR e radar mmWave de 60 GHz, funciona com duas pilhas CR2450 (a Aqara informa cerca de 3 anos com Zigbee e cerca de 2 anos com Thread) e aparece por US$ 49,99 na loja da Aqara nos EUA (verificado em 18 de dezembro de 2026), com alcance declarado de até 6 m. Ele é pareado por um coordenador Zigbee, ou via Thread com um controlador Matter compatível com Thread, em vez de Wi-Fi, o que combina com cômodos sem tomada por perto.',
+          'Opção a bateria: o Aqara FP300 combina PIR e radar mmWave de 60 GHz, funciona com duas pilhas CR2450 (a Aqara informa cerca de 3 anos com Zigbee e cerca de 2 anos com Thread) e aparece por US$ 49,99 na loja da Aqara nos EUA, com alcance declarado de até 6 m. Ele é pareado por um coordenador Zigbee, ou via Thread com um controlador Matter compatível com Thread, em vez de Wi-Fi, o que combina com cômodos sem tomada por perto.',
         ],
       },
       cameraFreeSecurity: {
@@ -1626,7 +1626,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'يتصل Aqara FP2 عبر واي فاي (2.4 جيجاهرتز) بالإضافة إلى بلوتوث، ويقترن بـ Home Assistant من خلال تكامل HomeKit Controller المحلي — ولا يلزم محور Aqara؛ وتنبّه Aqara إلى أن بعض الميزات الأحدث قد تتطلب اشتراك Aqara. تعمل مشاريع التركيب الذاتي المعتمدة على Hi-Link LD2410/LD2410C/LD2450 على لوحة ESP32 باستخدام ESPHome، وهو محلي بطبيعته. تحقق من طريقة تكامل المنتج المحدد قبل الشراء إذا كان التحكم المحلي مهمًا بالنسبة لك — فليست كل مستشعرات الرادار في السوق تتجنب الاعتماد على السحابة.',
           'نظرًا لأن الكيان يتصرف مثل مستشعر حضور قياسي، يمكن غالبًا تكييف الأتمتة الحالية المبنية حول مستشعرات الحركة لتعمل مع مستشعر الرادار بتغييرات طفيفة — استبدل كيان التفعيل، واحتفظ بمنطق الأتمتة.',
           'يمكن أن يؤدي الجمع بين الرادار وأنواع مستشعرات أخرى (مستشعرات التلامس، كاميرا، الصوت) عبر دمج المستشعرات إلى تقليل الإيجابيات الكاذبة أكثر — راجع دمج المستشعرات في دليل المنزل الذكي.',
-          'خيار يعمل بالبطارية: يجمع Aqara FP300 بين PIR ورادار mmWave بتردد 60 GHz، ويعمل ببطاريتي CR2450 (تذكر Aqara نحو 3 سنوات مع Zigbee ونحو سنتين مع Thread)، وسعره المعلن في متجر Aqara الأمريكي 49.99 دولارًا (تم التحقق في 18 ديسمبر 2026)، بمدى معلن يصل إلى 6 م. يُقرن عبر منسّق Zigbee، أو عبر Thread مع وحدة تحكم Matter تدعم Thread، بدل Wi-Fi، وهذا يناسب الغرف التي لا يوجد بقربها مأخذ كهرباء.',
+          'خيار يعمل بالبطارية: يجمع Aqara FP300 بين PIR ورادار mmWave بتردد 60 GHz، ويعمل ببطاريتي CR2450 (تذكر Aqara نحو 3 سنوات مع Zigbee ونحو سنتين مع Thread)، وسعره المعلن في متجر Aqara الأمريكي 49.99 دولارًا، بمدى معلن يصل إلى 6 م. يُقرن عبر منسّق Zigbee، أو عبر Thread مع وحدة تحكم Matter تدعم Thread، بدل Wi-Fi، وهذا يناسب الغرف التي لا يوجد بقربها مأخذ كهرباء.',
         ],
       },
       cameraFreeSecurity: {
@@ -1838,7 +1838,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Aqara FP2는 Wi-Fi(2.4GHz)와 블루투스로 연결되며, 로컬 HomeKit Controller 연동을 통해 Home Assistant와 페어링됩니다 — Aqara 허브는 필요하지 않습니다. 다만 Aqara는 일부 최신 기능에 Aqara 구독이 필요할 수 있다고 안내합니다. Hi-Link LD2410/LD2410C/LD2450 기반 DIY 빌드는 본질적으로 로컬인 ESPHome을 사용해 ESP32에서 구동됩니다. 로컬 제어가 중요하다면 구매 전 해당 제품의 구체적인 연동 방식을 확인하세요 — 시장의 모든 레이더 센서가 클라우드 의존성을 피하는 것은 아닙니다.',
           '이 엔티티는 표준 존재 센서처럼 동작하므로, 동작 센서를 중심으로 구축된 기존 자동화는 대개 최소한의 변경만으로 레이더 센서에 맞게 조정할 수 있습니다 — 트리거 엔티티만 교체하고 자동화 로직은 그대로 유지하세요.',
           '센서 퓨전을 통해 레이더를 다른 유형의 센서(접촉 센서, 카메라, 오디오)와 결합하면 오탐을 더 줄일 수 있습니다 — 스마트홈 가이드의 센서 퓨전 부분을 참고하세요.',
-          '배터리 옵션: Aqara FP300은 PIR과 60GHz mmWave 레이더를 결합하고 CR2450 배터리 2개로 작동합니다(Aqara 발표 기준 Zigbee에서 약 3년, Thread에서 약 2년). Aqara 미국 스토어 표시가는 49.99달러(2026년 12월 18일 확인), 공칭 감지 거리는 최대 6m입니다. Wi-Fi 대신 Zigbee 코디네이터로, 또는 Thread를 지원하는 Matter 컨트롤러를 통해 Thread로 페어링하므로 근처에 콘센트가 없는 방에 적합합니다.',
+          '배터리 옵션: Aqara FP300은 PIR과 60GHz mmWave 레이더를 결합하고 CR2450 배터리 2개로 작동합니다(Aqara 발표 기준 Zigbee에서 약 3년, Thread에서 약 2년). Aqara 미국 스토어 표시가는 49.99달러, 공칭 감지 거리는 최대 6m입니다. Wi-Fi 대신 Zigbee 코디네이터로, 또는 Thread를 지원하는 Matter 컨트롤러를 통해 Thread로 페어링하므로 근처에 콘센트가 없는 방에 적합합니다.',
         ],
       },
       cameraFreeSecurity: {

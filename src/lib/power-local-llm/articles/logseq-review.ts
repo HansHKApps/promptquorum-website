@@ -20,7 +20,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/logseq-review-hero-en.webp',
     title: 'Logseq Review: Open-Source Outliner With Local-First Notes',
     seoTitle: 'Logseq Review: Local-First Notes and a Local MCP Server',
-    intro: 'Logseq is an open-source outliner and knowledge base from [Logseq, Inc.](https://logseq.com) that keeps your notes on your own device. The app has no built-in AI model; the current database-version beta adds an optional MCP server so that an external AI client can read and edit a graph. This review is based on the project\'s website, GitHub repository, documentation and privacy policy, as read on 18 December 2026; PromptQuorum has not tested the app hands-on. The AI plugin [logseq-copilot](/power-local-llm/logseq-copilot-review) is a separate third-party project, not Logseq itself.',
+    intro: 'Logseq is an open-source outliner and knowledge base from [Logseq, Inc.](https://logseq.com) that keeps your notes on your own device. The app has no built-in AI model; the current database-version beta adds an optional MCP server so that an external AI client can read and edit a graph. This review is based on the project\'s website, GitHub repository, documentation and privacy policy; PromptQuorum has not tested the app hands-on. The AI plugin [logseq-copilot](/power-local-llm/logseq-copilot-review) is a separate third-party project, not Logseq itself.',
     metaDescription: 'Logseq review: open-source notes kept on your device, with a local MCP server for local models via LM Studio. Version 2.0.4, price, privacy.',
     twitterDescription: 'Logseq review: local-first, open-source notes with no built-in AI but an optional MCP server. What the sources confirm and what they do not.',
     audience: 'Note-takers who want to know whether Logseq keeps data on their device, how AI tools can connect to it and what the sources leave unconfirmed.',
@@ -132,7 +132,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'This review is based on the project\'s website, repository, documentation and privacy policy, as read on 18 December 2026. PromptQuorum has not installed or loaded Logseq, so stability and the MCP workflow are not assessed.',
+            text: 'This review is based on the project\'s website, repository, documentation and privacy policy. PromptQuorum has not installed or loaded Logseq, so stability and the MCP workflow are not assessed.',
           },
         ],
       },
@@ -320,9 +320,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Sources',
         items: [
-          '[Logseq on GitHub](https://github.com/logseq/logseq) — README, licence and repository activity, read 18 December 2026.',
+          '[Logseq on GitHub](https://github.com/logseq/logseq) — README, licence and repository activity.',
           '[Logseq 2.0.2 release](https://github.com/logseq/logseq/releases/tag/2.0.2) — release notes, installer files and publication date.',
-          '[Logseq website](https://logseq.com) — product claims and download page, read 18 December 2026.',
+          '[Logseq website](https://logseq.com) — product claims and download page.',
           '[Logseq privacy policy](https://logseq.com/privacy-policy) — data collected, dated 28 July 2023.',
           '[Logseq DB version docs](https://github.com/logseq/docs/blob/master/db-version.md) — MCP server, Sync, Publish, plugins, importer and CLI.',
           '[Logseq on the App Store](https://apps.apple.com/us/app/logseq/id1601013908) — older iOS listing with its version and release date.',
@@ -428,7 +428,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/logseq-review-hero-de.webp',
     title: 'Logseq-Rezension: Vorteile fürs Wissensmanagement',
     seoTitle: 'Logseq-Rezension: Vorteile fürs Wissensmanagement',
-    intro: 'Logseq ist ein quelloffener Outliner und Wissensspeicher von [Logseq, Inc.](https://logseq.com), der Ihre Notizen auf Ihrem eigenen Gerät hält. Die App enthält kein eigenes KI-Modell; die aktuelle Beta der Datenbankversion ergänzt einen optionalen MCP-Server, über den ein externer KI-Client einen Graphen lesen und bearbeiten kann. Diese Rezension stützt sich auf die Website des Projekts, das GitHub-Repository, die Dokumentation und die Datenschutzerklärung, geprüft am 18. Dezember 2026; PromptQuorum hat die App nicht selbst getestet. Das KI-Plugin [logseq-copilot](/de/power-local-llm/logseq-copilot-review) ist ein eigenständiges Drittprojekt und nicht Logseq selbst.',
+    intro: 'Logseq ist ein quelloffener Outliner und Wissensspeicher von [Logseq, Inc.](https://logseq.com), der Ihre Notizen auf Ihrem eigenen Gerät hält. Die App enthält kein eigenes KI-Modell; die aktuelle Beta der Datenbankversion ergänzt einen optionalen MCP-Server, über den ein externer KI-Client einen Graphen lesen und bearbeiten kann. Diese Rezension stützt sich auf die Website des Projekts, das GitHub-Repository, die Dokumentation und die Datenschutzerklärung; PromptQuorum hat die App nicht selbst getestet. Das KI-Plugin [logseq-copilot](/de/power-local-llm/logseq-copilot-review) ist ein eigenständiges Drittprojekt und nicht Logseq selbst.',
     metaDescription: 'Logseq-Rezension: Vorteile fürs Wissensmanagement, lokale Notizen als persönliches Wiki, lokaler MCP-Server, Version 2.0.4, Preis und Unterschiede zu Roam.',
     twitterDescription: 'Logseq-Rezension: lokale, quelloffene Notizen ohne eingebaute KI, aber mit optionalem MCP-Server. Was die Quellen bestätigen und was nicht.',
     audience: 'Notizen-Schreibende, die wissen möchten, ob Logseq Daten auf dem Gerät belässt, wie sich KI-Werkzeuge anbinden lassen und was die Quellen offenlassen.',
@@ -540,7 +540,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'Diese Rezension stützt sich auf die Website, das Repository, die Dokumentation und die Datenschutzerklärung des Projekts, geprüft am 18. Dezember 2026. PromptQuorum hat Logseq weder installiert noch geladen; Stabilität und der MCP-Ablauf sind daher nicht bewertet.',
+            text: 'Diese Rezension stützt sich auf die Website, das Repository, die Dokumentation und die Datenschutzerklärung des Projekts. PromptQuorum hat Logseq weder installiert noch geladen; Stabilität und der MCP-Ablauf sind daher nicht bewertet.',
           },
         ],
       },
@@ -728,9 +728,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Quellen',
         items: [
-          '[Logseq auf GitHub](https://github.com/logseq/logseq) — README, Lizenz und Repository-Aktivität, geprüft am 18. Dezember 2026.',
+          '[Logseq auf GitHub](https://github.com/logseq/logseq) — README, Lizenz und Repository-Aktivität.',
           '[Logseq-Release 2.0.2](https://github.com/logseq/logseq/releases/tag/2.0.2) — Release-Notes, Installer-Dateien und Veröffentlichungsdatum.',
-          '[Logseq-Website](https://logseq.com) — Produktaussagen und Download-Seite, geprüft am 18. Dezember 2026.',
+          '[Logseq-Website](https://logseq.com) — Produktaussagen und Download-Seite.',
           '[Logseq-Datenschutzerklärung](https://logseq.com/privacy-policy) — erhobene Daten, zuletzt aktualisiert am 28. Juli 2023.',
           '[Logseq-Dokumentation zur DB-Version](https://github.com/logseq/docs/blob/master/db-version.md) — MCP-Server, Sync, Publish, Plugins, Importer und CLI.',
           '[Logseq im App Store](https://apps.apple.com/de/app/logseq/id1601013908) — älterer iOS-Eintrag mit Version und Veröffentlichungsdatum.',
@@ -764,7 +764,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/logseq-review-hero-es.webp',
     title: 'Qué es Logseq: reseña del outliner de notas en local',
     seoTitle: 'Qué es Logseq: reseña, notas en local y servidor MCP',
-    intro: 'Logseq es un organizador en esquema y base de conocimiento de código abierto de [Logseq, Inc.](https://logseq.com) que guarda tus notas en tu propio dispositivo. La app no incluye ningún modelo de IA; la beta actual de la versión con base de datos añade un servidor MCP opcional para que un cliente de IA externo pueda leer y editar un grafo. Esta reseña se basa en el sitio web del proyecto, su repositorio de GitHub, la documentación y la política de privacidad, consultados el 18 de diciembre de 2026; PromptQuorum no ha probado la app en persona. El plugin de IA [logseq-copilot](/es/power-local-llm/logseq-copilot-review) es un proyecto independiente de terceros, no Logseq en sí.',
+    intro: 'Logseq es un organizador en esquema y base de conocimiento de código abierto de [Logseq, Inc.](https://logseq.com) que guarda tus notas en tu propio dispositivo. La app no incluye ningún modelo de IA; la beta actual de la versión con base de datos añade un servidor MCP opcional para que un cliente de IA externo pueda leer y editar un grafo. Esta reseña se basa en el sitio web del proyecto, su repositorio de GitHub, la documentación y la política de privacidad; PromptQuorum no ha probado la app en persona. El plugin de IA [logseq-copilot](/es/power-local-llm/logseq-copilot-review) es un proyecto independiente de terceros, no Logseq en sí.',
     metaDescription: 'Qué es Logseq: notas de código abierto guardadas en tu dispositivo, con servidor MCP local para modelos locales vía LM Studio. Versión y precio.',
     twitterDescription: 'Reseña de Logseq: notas locales y de código abierto sin IA integrada, pero con servidor MCP opcional. Qué confirman las fuentes y qué no.',
     audience: 'Personas que toman notas y quieren saber si Logseq mantiene los datos en su dispositivo, cómo se conectan herramientas de IA y qué dejan sin confirmar las fuentes.',
@@ -876,7 +876,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'Esta reseña se basa en el sitio web, el repositorio, la documentación y la política de privacidad del proyecto, consultados el 18 de diciembre de 2026. PromptQuorum no ha instalado ni cargado Logseq, así que la estabilidad y el flujo con MCP no se evalúan.',
+            text: 'Esta reseña se basa en el sitio web, el repositorio, la documentación y la política de privacidad del proyecto. PromptQuorum no ha instalado ni cargado Logseq, así que la estabilidad y el flujo con MCP no se evalúan.',
           },
         ],
       },
@@ -1064,7 +1064,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Fuentes',
         items: [
-          '[Logseq en GitHub](https://github.com/logseq/logseq) — README, licencia y actividad del repositorio, consultados el 18 de diciembre de 2026.',
+          '[Logseq en GitHub](https://github.com/logseq/logseq) — README, licencia y actividad del repositorio.',
           '[Versión 2.0.2 de Logseq](https://github.com/logseq/logseq/releases/tag/2.0.2) — notas de la versión, archivos de instalación y fecha de publicación.',
           '[Sitio web de Logseq](https://logseq.com) — afirmaciones del producto y página de descarga, consultados el 24 de octubre de 2026.',
           '[Política de privacidad de Logseq](https://logseq.com/privacy-policy) — datos recopilados, actualizada por última vez el 28 de julio de 2023.',
@@ -1100,7 +1100,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/logseq-review-hero-fr.webp',
     title: 'Logseq : présentation de l’outliner open source à notes locales',
     seoTitle: 'Logseq : présentation de l’outliner open source local',
-    intro: 'Logseq est un outliner et une base de connaissances open source de [Logseq, Inc.](https://logseq.com) qui garde vos notes sur votre propre appareil. L’application n’embarque aucun modèle d’IA ; la bêta actuelle de la version à base de données ajoute un serveur MCP optionnel qui permet à un client d’IA externe de lire et de modifier un graphe. Ce test s’appuie sur le site du projet, son dépôt GitHub, sa documentation et sa politique de confidentialité, consultés le 18 décembre 2026 ; PromptQuorum n’a pas testé l’application en pratique. Le plugin d’IA [logseq-copilot](/fr/power-local-llm/logseq-copilot-review) est un projet tiers distinct, et non Logseq lui-même.',
+    intro: 'Logseq est un outliner et une base de connaissances open source de [Logseq, Inc.](https://logseq.com) qui garde vos notes sur votre propre appareil. L’application n’embarque aucun modèle d’IA ; la bêta actuelle de la version à base de données ajoute un serveur MCP optionnel qui permet à un client d’IA externe de lire et de modifier un graphe. Ce test s’appuie sur le site du projet, son dépôt GitHub, sa documentation et sa politique de confidentialité ; PromptQuorum n’a pas testé l’application en pratique. Le plugin d’IA [logseq-copilot](/fr/power-local-llm/logseq-copilot-review) est un projet tiers distinct, et non Logseq lui-même.',
     metaDescription: 'Présentation de Logseq : notes open source gardées sur votre appareil, serveur MCP local pour modèles locaux via LM Studio. Version 2.0.4, prix, limites.',
     twitterDescription: 'Présentation de Logseq : notes locales et open source sans IA intégrée, mais avec un serveur MCP optionnel. Ce que les sources confirment ou non.',
     audience: 'Les personnes qui prennent des notes et veulent savoir si Logseq garde les données sur l’appareil, comment y brancher des outils d’IA et ce que les sources laissent sans réponse.',
@@ -1211,7 +1211,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'Ce test s’appuie sur le site, le dépôt, la documentation et la politique de confidentialité du projet, consultés le 18 décembre 2026. PromptQuorum n’a ni installé ni chargé Logseq ; la stabilité et le fonctionnement avec MCP ne sont donc pas évalués.',
+            text: 'Ce test s’appuie sur le site, le dépôt, la documentation et la politique de confidentialité du projet. PromptQuorum n’a ni installé ni chargé Logseq ; la stabilité et le fonctionnement avec MCP ne sont donc pas évalués.',
           },
         ],
       },
@@ -1399,7 +1399,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Sources',
         items: [
-          '[Logseq sur GitHub](https://github.com/logseq/logseq) — README, licence et activité du dépôt, consultés le 18 décembre 2026.',
+          '[Logseq sur GitHub](https://github.com/logseq/logseq) — README, licence et activité du dépôt.',
           '[Version 2.0.2 de Logseq](https://github.com/logseq/logseq/releases/tag/2.0.2) — notes de version, fichiers d’installation et date de publication.',
           '[Site web de Logseq](https://logseq.com) — affirmations sur le produit et page de téléchargement, consultés le 24 octobre 2026.',
           '[Politique de confidentialité de Logseq](https://logseq.com/privacy-policy) — données collectées, mise à jour pour la dernière fois le 28 juillet 2023.',
@@ -1435,7 +1435,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/logseq-review-hero-ja.webp',
     title: 'Logseqとは？ローカル保存ノートと同期をレビュー',
     seoTitle: 'Logseqとは？ローカル保存ノートと同期をレビュー',
-    intro: 'Logseqは、[Logseq, Inc.](https://logseq.com)が開発するオープンソースのアウトライナー兼ナレッジベースで、ノートを自分の端末に保存します。アプリ自体にはAIモデルが含まれません。現行のデータベース版ベータには任意のMCPサーバーが加わり、外部のAIクライアントからグラフを読み書きできます。このレビューは、2026年12月18日に確認したプロジェクトの公式サイト、GitHubリポジトリ、ドキュメント、プライバシーポリシーに基づきます。PromptQuorumは実機でのテストを行っていません。AIプラグインの[logseq-copilot](/ja/power-local-llm/logseq-copilot-review)は第三者の別プロジェクトで、Logseq本体ではありません。',
+    intro: 'Logseqは、[Logseq, Inc.](https://logseq.com)が開発するオープンソースのアウトライナー兼ナレッジベースで、ノートを自分の端末に保存します。アプリ自体にはAIモデルが含まれません。現行のデータベース版ベータには任意のMCPサーバーが加わり、外部のAIクライアントからグラフを読み書きできます。このレビューは、確認したプロジェクトの公式サイト、GitHubリポジトリ、ドキュメント、プライバシーポリシーに基づきます。PromptQuorumは実機でのテストを行っていません。AIプラグインの[logseq-copilot](/ja/power-local-llm/logseq-copilot-review)は第三者の別プロジェクトで、Logseq本体ではありません。',
     metaDescription: 'Logseqとは何かを解説：端末にノートを保存するオープンソースのアウトライナー。同期とセルフホスト、ローカルLLM向けMCPサーバー、最新版2.0.4、料金を確認。',
     twitterDescription: 'Logseqレビュー：AI非搭載のローカル保存オープンソースノート。任意のMCPサーバーあり。情報源で確認できた点とできなかった点。',
     audience: 'Logseqがデータを端末に残すのか、AIツールをどう接続できるのか、情報源がどこまで確認できていないのかを知りたいノートユーザー向けです。',
@@ -1547,7 +1547,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'このレビューは、2026年12月18日に確認したプロジェクトのサイト、リポジトリ、ドキュメント、プライバシーポリシーに基づきます。PromptQuorumはLogseqをインストールも読み込みもしていないため、安定性とMCPの使い勝手は評価していません。',
+            text: 'このレビューは、確認したプロジェクトのサイト、リポジトリ、ドキュメント、プライバシーポリシーに基づきます。PromptQuorumはLogseqをインストールも読み込みもしていないため、安定性とMCPの使い勝手は評価していません。',
           },
         ],
       },
@@ -1737,7 +1737,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[GitHub上のLogseq](https://github.com/logseq/logseq) — README、ライセンス、リポジトリの動き（2026年10月24日確認）。',
           '[Logseq 2.0.2リリース](https://github.com/logseq/logseq/releases/tag/2.0.2) — リリースノート、インストーラーファイル、公開日。',
-          '[Logseq公式サイト](https://logseq.com) — 製品の説明とダウンロードページ（2026年12月18日確認）。',
+          '[Logseq公式サイト](https://logseq.com) — 製品の説明とダウンロードページ。',
           '[Logseqのプライバシーポリシー](https://logseq.com/privacy-policy) — 収集されるデータ（2023年7月28日更新）。',
           '[LogseqのDB版ドキュメント](https://github.com/logseq/docs/blob/master/db-version.md) — MCPサーバー、Sync、Publish、プラグイン、インポーター、CLI。',
           '[App StoreのLogseq](https://apps.apple.com/jp/app/logseq/id1601013908) — バージョンと公開日が分かる古いiOS掲載。',
@@ -1771,7 +1771,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/logseq-review-hero-pt.webp',
     title: 'Análise do Logseq: outliner de código aberto com notas locais',
     seoTitle: 'Análise do Logseq: notas locais e servidor MCP local',
-    intro: 'O Logseq é um outliner e base de conhecimento de código aberto da [Logseq, Inc.](https://logseq.com) que guarda suas notas no seu próprio dispositivo. O app não traz nenhum modelo de IA; a beta atual da versão com banco de dados adiciona um servidor MCP opcional para que um cliente de IA externo possa ler e editar um grafo. Esta análise se baseia no site do projeto, no repositório do GitHub, na documentação e na política de privacidade, consultados em 18 de dezembro de 2026; a PromptQuorum não testou o app na prática. O plugin de IA [logseq-copilot](/pt/power-local-llm/logseq-copilot-review) é um projeto independente de terceiros, não o Logseq em si.',
+    intro: 'O Logseq é um outliner e base de conhecimento de código aberto da [Logseq, Inc.](https://logseq.com) que guarda suas notas no seu próprio dispositivo. O app não traz nenhum modelo de IA; a beta atual da versão com banco de dados adiciona um servidor MCP opcional para que um cliente de IA externo possa ler e editar um grafo. Esta análise se baseia no site do projeto, no repositório do GitHub, na documentação e na política de privacidade; a PromptQuorum não testou o app na prática. O plugin de IA [logseq-copilot](/pt/power-local-llm/logseq-copilot-review) é um projeto independente de terceiros, não o Logseq em si.',
     metaDescription: 'Análise do Logseq: notas de código aberto guardadas no seu dispositivo, servidor MCP local para modelos locais via LM Studio. Versão e preço.',
     twitterDescription: 'Análise do Logseq: notas locais e de código aberto sem IA embutida, mas com servidor MCP opcional. O que as fontes confirmam e o que não confirmam.',
     audience: 'Quem faz anotações e quer saber se o Logseq mantém os dados no dispositivo, como conectar ferramentas de IA e o que as fontes deixam sem confirmação.',
@@ -1881,7 +1881,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'Esta análise se baseia no site, no repositório, na documentação e na política de privacidade do projeto, consultados em 18 de dezembro de 2026. A PromptQuorum não instalou nem carregou o Logseq, então a estabilidade e o fluxo com MCP não são avaliados.',
+            text: 'Esta análise se baseia no site, no repositório, na documentação e na política de privacidade do projeto. A PromptQuorum não instalou nem carregou o Logseq, então a estabilidade e o fluxo com MCP não são avaliados.',
           },
         ],
       },
@@ -2069,7 +2069,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Fontes',
         items: [
-          '[Logseq no GitHub](https://github.com/logseq/logseq) — README, licença e atividade do repositório, consultados em 18 de dezembro de 2026.',
+          '[Logseq no GitHub](https://github.com/logseq/logseq) — README, licença e atividade do repositório.',
           '[Versão 2.0.2 do Logseq](https://github.com/logseq/logseq/releases/tag/2.0.2) — notas da versão, arquivos de instalação e data de publicação.',
           '[Site do Logseq](https://logseq.com) — afirmações sobre o produto e página de download, consultados em 24 de outubro de 2026.',
           '[Política de privacidade do Logseq](https://logseq.com/privacy-policy) — dados coletados, atualizada pela última vez em 28 de julho de 2023.',
@@ -2403,7 +2403,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'المصادر',
         items: [
-          '[Logseq على GitHub](https://github.com/logseq/logseq) — README والرخصة ونشاط المستودع، اطُّلع عليها في 18 ديسمبر 2026.',
+          '[Logseq على GitHub](https://github.com/logseq/logseq) — README والرخصة ونشاط المستودع.',
           '[إصدار Logseq 2.0.2](https://github.com/logseq/logseq/releases/tag/2.0.2) — ملاحظات الإصدار وملفات التثبيت وتاريخ النشر.',
           '[موقع Logseq](https://logseq.com) — ادعاءات المنتج وصفحة التنزيل، اطُّلع عليهما في 24 أكتوبر 2026.',
           '[سياسة خصوصية Logseq](https://logseq.com/privacy-policy) — البيانات المجموعة، حُدّثت آخر مرة في 28 يوليو 2023.',
@@ -2439,7 +2439,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/logseq-review-hero-zh.webp',
     title: 'Logseq 评测：开源大纲笔记，数据留在本地',
     seoTitle: 'Logseq 评测：本地优先笔记应用与本地 MCP 服务器',
-    intro: 'Logseq 是 [Logseq, Inc.](https://logseq.com) 开发的开源大纲笔记与知识库，把笔记保存在你自己的设备上。应用本身不含任何 AI 模型；当前数据库版 Beta 新增了一个可选的 MCP 服务器，外部 AI 客户端可以通过它读取和编辑图谱。本评测基于项目官网、GitHub 仓库、文档和隐私政策，核查日期为 2026 年 12 月 18 日；PromptQuorum 未实际测试该应用。AI 插件 [logseq-copilot](/zh/power-local-llm/logseq-copilot-review) 是独立的第三方项目，并非 Logseq 本身。',
+    intro: 'Logseq 是 [Logseq, Inc.](https://logseq.com) 开发的开源大纲笔记与知识库，把笔记保存在你自己的设备上。应用本身不含任何 AI 模型；当前数据库版 Beta 新增了一个可选的 MCP 服务器，外部 AI 客户端可以通过它读取和编辑图谱。本评测基于项目官网、GitHub 仓库、文档和隐私政策；PromptQuorum 未实际测试该应用。AI 插件 [logseq-copilot](/zh/power-local-llm/logseq-copilot-review) 是独立的第三方项目，并非 Logseq 本身。',
     metaDescription: 'Logseq 评测：笔记保存在设备上的开源大纲应用，本地 MCP 服务器可接入 LM Studio 等本地模型。说明最新版 2.0.4、价格、隐私与同步，PromptQuorum 未实测。',
     twitterDescription: 'Logseq 评测：本地优先的开源笔记，无内置 AI，但有可选 MCP 服务器。来源证实了什么，又有哪些无法确认。',
     audience: '想知道 Logseq 是否把数据留在设备上、AI 工具如何接入、以及来源还有哪些未能确认的笔记用户。',
@@ -2550,7 +2550,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: '本评测基于项目官网、仓库、文档和隐私政策，核查日期为 2026 年 12 月 18 日。PromptQuorum 既未安装也未加载 Logseq，因此稳定性和 MCP 的使用体验均未评估。',
+            text: '本评测基于项目官网、仓库、文档和隐私政策。PromptQuorum 既未安装也未加载 Logseq，因此稳定性和 MCP 的使用体验均未评估。',
           },
         ],
       },
@@ -2740,7 +2740,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[GitHub 上的 Logseq](https://github.com/logseq/logseq) — README、许可证与仓库动态，核查于 2026 年 10 月 24 日。',
           '[Logseq 2.0.2 版本](https://github.com/logseq/logseq/releases/tag/2.0.2) — 版本说明、安装文件和发布日期。',
-          '[Logseq 官网](https://logseq.com) — 产品说明和下载页面，核查于 2026 年 12 月 18 日。',
+          '[Logseq 官网](https://logseq.com) — 产品说明和下载页面。',
           '[Logseq 隐私政策](https://logseq.com/privacy-policy) — 所收集的数据，最近更新于 2023 年 7 月 28 日。',
           '[Logseq DB 版文档](https://github.com/logseq/docs/blob/master/db-version.md) — MCP 服务器、Sync、Publish、插件、导入器和 CLI。',
           '[App Store 上的 Logseq](https://apps.apple.com/cn/app/logseq/id1601013908) — 带有版本和发布日期的较早 iOS 页面。',
@@ -2774,7 +2774,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/logseq-review-hero-ko.webp',
     title: 'Logseq 리뷰: 로컬 노트, 동기화, 로컬 MCP 서버',
     seoTitle: 'Logseq 리뷰: 로컬 노트, 동기화, 로컬 MCP 서버',
-    intro: 'Logseq는 [Logseq, Inc.](https://logseq.com)가 만든 오픈소스 아웃라이너 겸 지식 베이스로, 노트를 사용자의 기기에 보관합니다. 앱 자체에는 AI 모델이 없으며, 현재의 데이터베이스 버전 베타에는 외부 AI 클라이언트가 그래프를 읽고 편집할 수 있는 선택형 MCP 서버가 추가되었습니다. 이 리뷰는 2026년 12월 18일에 확인한 프로젝트 웹사이트, GitHub 저장소, 문서, 개인정보 처리방침을 바탕으로 하며, PromptQuorum은 앱을 직접 테스트하지 않았습니다. AI 플러그인 [logseq-copilot](/ko/power-local-llm/logseq-copilot-review)은 별도의 서드파티 프로젝트이며 Logseq 자체가 아닙니다.',
+    intro: 'Logseq는 [Logseq, Inc.](https://logseq.com)가 만든 오픈소스 아웃라이너 겸 지식 베이스로, 노트를 사용자의 기기에 보관합니다. 앱 자체에는 AI 모델이 없으며, 현재의 데이터베이스 버전 베타에는 외부 AI 클라이언트가 그래프를 읽고 편집할 수 있는 선택형 MCP 서버가 추가되었습니다. 이 리뷰는 확인한 프로젝트 웹사이트, GitHub 저장소, 문서, 개인정보 처리방침을 바탕으로 하며, PromptQuorum은 앱을 직접 테스트하지 않았습니다. AI 플러그인 [logseq-copilot](/ko/power-local-llm/logseq-copilot-review)은 별도의 서드파티 프로젝트이며 Logseq 자체가 아닙니다.',
     metaDescription: 'Logseq 리뷰: 노트를 기기에 저장하는 오픈소스 아웃라이너. 사용법의 기본, 동기화와 셀프 호스팅, 로컬 MCP 서버, 최신 버전 2.0.4와 가격을 정리했습니다.',
     twitterDescription: 'Logseq 리뷰: AI가 내장되지 않은 로컬 우선 오픈소스 노트와 선택형 MCP 서버. 출처로 확인된 것과 확인되지 않은 것.',
     audience: 'Logseq가 데이터를 기기에 두는지, AI 도구를 어떻게 연결할 수 있는지, 출처가 무엇을 확인하지 못했는지 알고 싶은 노트 사용자를 위한 글입니다.',
@@ -2886,7 +2886,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: '이 리뷰는 2026년 12월 18일에 확인한 프로젝트의 웹사이트, 저장소, 문서, 개인정보 처리방침을 바탕으로 합니다. PromptQuorum은 Logseq를 설치하거나 불러와 보지 않았으므로 안정성과 MCP 사용 흐름은 평가하지 않았습니다.',
+            text: '이 리뷰는 확인한 프로젝트의 웹사이트, 저장소, 문서, 개인정보 처리방침을 바탕으로 합니다. PromptQuorum은 Logseq를 설치하거나 불러와 보지 않았으므로 안정성과 MCP 사용 흐름은 평가하지 않았습니다.',
           },
         ],
       },
@@ -3076,7 +3076,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[GitHub의 Logseq](https://github.com/logseq/logseq) — README, 라이선스, 저장소 활동. 2026년 10월 24일 확인.',
           '[Logseq 2.0.2 릴리스](https://github.com/logseq/logseq/releases/tag/2.0.2) — 릴리스 노트, 설치 파일, 공개일.',
-          '[Logseq 웹사이트](https://logseq.com) — 제품 설명과 다운로드 페이지. 2026년 12월 18일 확인.',
+          '[Logseq 웹사이트](https://logseq.com) — 제품 설명과 다운로드 페이지.',
           '[Logseq 개인정보 처리방침](https://logseq.com/privacy-policy) — 수집 데이터. 2023년 7월 28일 마지막 갱신.',
           '[Logseq DB 버전 문서](https://github.com/logseq/docs/blob/master/db-version.md) — MCP 서버, Sync, Publish, 플러그인, 가져오기 도구, CLI.',
           '[App Store의 Logseq](https://apps.apple.com/kr/app/logseq/id1601013908) — 버전과 공개일이 표시된 이전 iOS 항목.',

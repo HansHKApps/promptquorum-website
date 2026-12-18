@@ -10,7 +10,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: 'Best Local LLM Apps for Android in Japan (2026)',
     metaDescription: 'PocketPal AI, MLC Chat and Termux + Ollama run Japanese LLMs offline on Android. Compare Qwen3.5 4B/9B and Llama-3-ELYZA-JP-8B by RAM, setup and APPI fit.',
     publishDate: '2026-05-27',
-    dateModified: '2026-12-13',
+    dateModified: '2026-12-18',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-04-17',
     current_models_mentioned: ['Qwen3.5 4B', 'Qwen3.5 9B', 'Llama-3-ELYZA-JP-8B', 'Rinna 3.6B'],
@@ -80,7 +80,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'PocketPal AI is the easiest route in Japan — it installs from Google Play and imports any GGUF model from Hugging Face, including Llama-3-ELYZA-JP-8B (4.92 GB at Q4_K_M)',
           'MLC Chat is not on Google Play — install the demo APK from MLC\'s GitHub; it runs only models from its prebuilt list',
           'Termux + Ollama works with pkg install ollama; install Termux from F-Droid or GitHub, because the Google Play build is experimental',
-          'Qwen3.5 4B (3.3 GB) suits 6 GB phones; Llama-3-ELYZA-JP-8B needs about 8 GB RAM and Qwen3.5 9B about 12 GB RAM (PromptQuorum estimates)',
+          'Qwen3.5 4B (3.3 GB) can fit 6 GB phones but is tight; Llama-3-ELYZA-JP-8B needs about 8 GB RAM and Qwen3.5 9B about 12 GB RAM (PromptQuorum estimates)',
           'Japanese text usually needs more tokens than English, so expect fewer tokens per second than English benchmarks suggest',
         ],
       },
@@ -88,7 +88,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'The 3 Best Apps for Local LLMs on Android in Japan',
         content: [
           '<strong>Three Android routes run Japanese-capable local LLMs offline: PocketPal AI, MLC Chat, and Termux + Ollama.</strong> After the model download, prompts are processed on the device and no conversation text is sent to a cloud server, which keeps personal conversations out of third-party provision questions under APPI (個人情報保護法, Japan\'s Personal Information Protection Act). This is a technical description, not legal advice. This applies to running a downloaded model; it does not cover optional remote-server or sharing features, so check each app\'s settings.',
-          'PocketPal AI (MIT licence) installs from [Google Play](https://play.google.com/store/apps/details?id=com.pocketpalai) and loads GGUF files from Hugging Face, so Llama-3-ELYZA-JP-8B and Qwen3.5 run without waiting for an app update. Latest release: v1.20.0 on October 14, 2026 ([GitHub releases](https://github.com/a-ghorbani/pocketpal-ai/releases)). Setup needs a manual model download. See the <a href="/prompt-bites/run-local-llm-on-xperia-japan" class="text-primary hover:underline">Xperia local LLM guide</a> for device-specific RAM and storage tips.',
+          'PocketPal AI (MIT licence) installs from [Google Play](https://play.google.com/store/apps/details?id=com.pocketpalai) and loads GGUF files from Hugging Face, so Llama-3-ELYZA-JP-8B and Qwen3.5 run without waiting for an app update. Latest release: v1.25.1 on December 2, 2026 ([GitHub releases](https://github.com/a-ghorbani/pocketpal-ai/releases)). Setup needs a manual model download. See the <a href="/prompt-bites/run-local-llm-on-xperia-japan" class="text-primary hover:underline">Xperia local LLM guide</a> for device-specific RAM and storage tips.',
           '[MLC Chat](https://github.com/mlc-ai/mlc-llm) is not on Google Play. MLC distributes the Android app as a demo APK on [GitHub](https://llm.mlc.ai/docs/deploy/android.html) that requires installing from unknown sources, and its docs describe that APK as built for a Samsung S23 (Snapdragon 8 Gen 2). It runs only models from its prebuilt list; no Japanese-specific model is confirmed there. The MLC LLM repository was last updated on October 6, 2026, but the Android app folder last changed on April 22, 2026. See the [MLC Chat review](/power-local-llm/mlc-chat-review).',
           'Termux + Ollama needs a terminal but offers the full [Ollama](https://ollama.com) library. Install Termux from F-Droid or GitHub, because its README calls the Google Play build experimental ([Termux on GitHub](https://github.com/termux/termux-app), last updated September 26, 2026). Ollama itself is at v0.40.6 (October 16, 2026), and the Termux package builds 0.40.3.',
         ],
@@ -127,7 +127,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'How to Choose the Right Japanese Model',
         content: [
           '<strong>Three models cover most Android phones: Qwen3.5 4B for 6 GB devices, and Llama-3-ELYZA-JP-8B or Qwen3.5 9B for 8 GB and 12 GB+ devices.</strong> Pick by RAM, task and whether you need multilingual output. RAM figures are PromptQuorum estimates (download size plus headroom), not measurements.',
-          'Qwen3.5 4B (qwen3.5:4b, 3.3–4.0 GB in Ollama) is the lightweight pick for mid-range phones. [Ollama](https://ollama.com/library/qwen3.5) lists Qwen3.5 as supporting 201 languages and dialects but does not rate Japanese separately, so test it on your own prompts. Plan on 6 GB RAM.',
+          'Qwen3.5 4B (qwen3.5:4b, 3.3–4.0 GB in Ollama) is the lightweight pick for mid-range phones. [Ollama](https://ollama.com/library/qwen3.5) lists Qwen3.5 as supporting 201 languages and dialects but does not rate Japanese separately, so test it on your own prompts. It can fit in 6 GB RAM but is tight; 8 GB is more comfortable.',
           'Llama-3-ELYZA-JP-8B is a Japanese-adapted Llama 3 8B from ELYZA. The Q4_K_M GGUF is 4.92 GB ([Hugging Face](https://huggingface.co/elyza/Llama-3-ELYZA-JP-8B-GGUF)) under the Meta Llama 3 Community License, so plan on 8 GB RAM. Use it for Japanese writing and instruction-following where a Japanese-specific model is preferred. It replaces the older "ELYZA-7B" name used on this page earlier.',
           'Qwen3.5 9B (qwen3.5:9b, 6.6–7.6 GB in Ollama) is the multilingual pick for Japanese, Chinese and English in one conversation. Plan on 12 GB RAM or more; it will be slow on phones. It replaces Qwen3 8B, which this page recommended before.',
           'Rinna 3.6B (MIT licence, 2023) is Japanese-native but is published as Transformers weights rather than an official GGUF, so it does not load in these apps without a community conversion. Japanese text usually needs more tokens than English for the same content, so expect fewer tokens per second than English benchmarks suggest. For CPU-only picks see <a href="/local-llms/best-cpu-only-llm" class="text-primary hover:underline">best CPU-only LLMs</a>; for the full app comparison see the <a href="/power-local-llm/best-local-llm-apps-android-2026" class="text-primary hover:underline">best local LLM apps for Android guide</a>.',
@@ -159,7 +159,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Which model runs best on a phone with 6 GB RAM?',
-            a: 'Qwen3.5 4B (3.3–4.0 GB download) is the best fit for 6 GB RAM. Llama-3-ELYZA-JP-8B (4.92 GB) needs about 8 GB and Qwen3.5 9B (6.6 GB+) about 12 GB by our estimate. See the <a href="/prompt-bites/run-local-llm-on-xperia-japan" class="text-primary hover:underline">Xperia local LLM guide</a> for step-by-step setup.',
+            a: 'Qwen3.5 4B (3.3–4.0 GB in Ollama) can fit in 6 GB RAM but is tight; 8 GB is more comfortable. Llama-3-ELYZA-JP-8B (4.92 GB) needs about 8 GB and Qwen3.5 9B (6.6 GB+) about 12 GB by our estimate. See the <a href="/prompt-bites/run-local-llm-on-xperia-japan" class="text-primary hover:underline">Xperia local LLM guide</a> for step-by-step setup.',
           },
           {
             q: 'Is MLC Chat available on Google Play?',
@@ -200,7 +200,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: 'Beste lokale LLM-Apps für Android in Japan (2026)',
     metaDescription: 'PocketPal AI, MLC Chat und Termux + Ollama führen japanische LLMs offline auf Android aus. Qwen3.5 4B/9B und Llama-3-ELYZA-JP-8B nach RAM, Setup und APPI im Vergleich.',
     publishDate: '2026-05-27',
-    dateModified: '2026-12-13',
+    dateModified: '2026-12-18',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-04-17',
     current_models_mentioned: ['Qwen3.5 4B', 'Qwen3.5 9B', 'Llama-3-ELYZA-JP-8B', 'Rinna 3.6B'],
@@ -230,7 +230,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'PocketPal AI ist der einfachste Weg in Japan — Installation über Google Play, Import beliebiger GGUF-Modelle von Hugging Face, darunter Llama-3-ELYZA-JP-8B (4,92 GB bei Q4_K_M)',
           'MLC Chat ist nicht in Google Play — die Demo-APK kommt von MLCs GitHub; die App führt nur Modelle aus ihrer vorgefertigten Liste aus',
           'Termux + Ollama funktioniert mit pkg install ollama; Termux aus F-Droid oder von GitHub installieren, da die Google-Play-Version experimentell ist',
-          'Qwen3.5 4B (3,3 GB) passt zu 6-GB-Smartphones; Llama-3-ELYZA-JP-8B braucht etwa 8 GB RAM, Qwen3.5 9B etwa 12 GB RAM (PromptQuorum-Schätzungen)',
+          'Qwen3.5 4B (3,3 GB) läuft auf 6-GB-Smartphones nur knapp; Llama-3-ELYZA-JP-8B braucht etwa 8 GB RAM, Qwen3.5 9B etwa 12 GB RAM (PromptQuorum-Schätzungen)',
           'Japanischer Text braucht meist mehr Tokens als englischer, daher sind weniger Tokens pro Sekunde zu erwarten, als englische Benchmarks nahelegen',
         ],
       },
@@ -238,7 +238,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Die 3 besten Apps für lokale LLMs auf Android in Japan',
         content: [
           '<strong>Drei Android-Wege führen japanischfähige lokale LLMs offline aus: PocketPal AI, MLC Chat und Termux + Ollama.</strong> Nach dem Modell-Download werden Eingaben auf dem Gerät verarbeitet, und kein Gesprächstext geht an einen Cloud-Server. Damit entfallen für persönliche Gespräche Fragen der Drittübermittlung nach dem APPI (個人情報保護法, Japans Datenschutzgesetz). Das ist eine technische Beschreibung, keine Rechtsberatung. Das gilt für den Betrieb eines heruntergeladenen Modells, nicht für optionale Funktionen mit entfernten Servern oder zum Teilen; prüfen Sie die Einstellungen der jeweiligen App.',
-          'PocketPal AI (MIT-Lizenz) wird über [Google Play](https://play.google.com/store/apps/details?id=com.pocketpalai) installiert und lädt GGUF-Dateien von Hugging Face, sodass Llama-3-ELYZA-JP-8B und Qwen3.5 ohne App-Update laufen. Aktuelle Version: v1.20.0 vom 14. Oktober 2026 ([GitHub Releases](https://github.com/a-ghorbani/pocketpal-ai/releases)). Die Einrichtung erfordert einen manuellen Modell-Download. Gerätespezifische RAM- und Speichertipps finden Sie im <a href="/de/prompt-bites/run-local-llm-on-xperia-japan" class="text-primary hover:underline">Xperia-LLM-Leitfaden</a>.',
+          'PocketPal AI (MIT-Lizenz) wird über [Google Play](https://play.google.com/store/apps/details?id=com.pocketpalai) installiert und lädt GGUF-Dateien von Hugging Face, sodass Llama-3-ELYZA-JP-8B und Qwen3.5 ohne App-Update laufen. Aktuelle Version: v1.25.1 vom 2. Dezember 2026 ([GitHub Releases](https://github.com/a-ghorbani/pocketpal-ai/releases)). Die Einrichtung erfordert einen manuellen Modell-Download. Gerätespezifische RAM- und Speichertipps finden Sie im <a href="/de/prompt-bites/run-local-llm-on-xperia-japan" class="text-primary hover:underline">Xperia-LLM-Leitfaden</a>.',
           '[MLC Chat](https://github.com/mlc-ai/mlc-llm) ist nicht in Google Play. MLC verteilt die Android-App als Demo-APK auf [GitHub](https://llm.mlc.ai/docs/deploy/android.html); sie erfordert die Installation aus unbekannten Quellen, und laut Dokumentation ist diese APK für ein Samsung S23 (Snapdragon 8 Gen 2) gebaut. Sie führt nur Modelle aus der vorgefertigten Liste aus; ein japanspezifisches Modell ist dort nicht bestätigt. Das MLC-LLM-Repository wurde zuletzt am 6. Oktober 2026 aktualisiert, der Android-App-Ordner zuletzt am 22. April 2026. Siehe den [MLC-Chat-Test](/de/power-local-llm/mlc-chat-review).',
           'Termux + Ollama erfordert ein Terminal, bietet dafür die komplette [Ollama](https://ollama.com)-Bibliothek. Installieren Sie Termux aus F-Droid oder von GitHub, da die README die Google-Play-Version als experimentell bezeichnet ([Termux auf GitHub](https://github.com/termux/termux-app), zuletzt aktualisiert am 26. September 2026). Ollama selbst steht bei v0.40.6 (16. Oktober 2026), das Termux-Paket baut 0.40.3.',
         ],
@@ -277,7 +277,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'So wählen Sie das richtige japanische Modell',
         content: [
           '<strong>Drei Modelle decken die meisten Android-Smartphones ab: Qwen3.5 4B für 6-GB-Geräte sowie Llama-3-ELYZA-JP-8B oder Qwen3.5 9B für Geräte mit 8 GB bzw. 12 GB+.</strong> Die Wahl hängt von RAM, Aufgabe und dem Bedarf an mehrsprachiger Ausgabe ab. Die RAM-Angaben sind PromptQuorum-Schätzungen (Download-Größe plus Reserve), keine Messwerte.',
-          'Qwen3.5 4B (qwen3.5:4b, 3,3–4,0 GB in Ollama) ist die leichte Wahl für Mittelklasse-Smartphones. [Ollama](https://ollama.com/library/qwen3.5) nennt für Qwen3.5 Unterstützung für 201 Sprachen und Dialekte, bewertet Japanisch aber nicht separat — testen Sie es mit eigenen Prompts. Rechnen Sie mit 6 GB RAM.',
+          'Qwen3.5 4B (qwen3.5:4b, 3,3–4,0 GB in Ollama) ist die leichte Wahl für Mittelklasse-Smartphones. [Ollama](https://ollama.com/library/qwen3.5) nennt für Qwen3.5 Unterstützung für 201 Sprachen und Dialekte, bewertet Japanisch aber nicht separat — testen Sie es mit eigenen Prompts. Mit 6 GB RAM ist es knapp; 8 GB sind komfortabler.',
           'Llama-3-ELYZA-JP-8B ist ein auf Japanisch angepasstes Llama 3 8B von ELYZA. Das Q4_K_M-GGUF ist 4,92 GB groß ([Hugging Face](https://huggingface.co/elyza/Llama-3-ELYZA-JP-8B-GGUF)) und steht unter der Meta Llama 3 Community License; rechnen Sie mit 8 GB RAM. Einsatz für japanisches Schreiben und Instruktionsbefolgung, wenn ein japanspezifisches Modell gewünscht ist. Es ersetzt den früher auf dieser Seite genannten Namen „ELYZA-7B“.',
           'Qwen3.5 9B (qwen3.5:9b, 6,6–7,6 GB in Ollama) ist die mehrsprachige Wahl für Japanisch, Chinesisch und Englisch in einem Gespräch. Rechnen Sie mit 12 GB RAM oder mehr; auf Smartphones ist es langsam. Es ersetzt Qwen3 8B, das diese Seite zuvor empfohlen hat.',
           'Rinna 3.6B (MIT-Lizenz, 2023) ist japanisch-nativ, wird aber als Transformers-Gewichte statt als offizielles GGUF veröffentlicht und lädt daher ohne Community-Konvertierung nicht in diesen Apps. Japanischer Text braucht meist mehr Tokens als englischer für denselben Inhalt, daher sind weniger Tokens pro Sekunde zu erwarten, als englische Benchmarks nahelegen. CPU-only-Empfehlungen finden Sie unter <a href="/de/local-llms/best-cpu-only-llm" class="text-primary hover:underline">beste CPU-only LLMs</a>; den vollständigen App-Vergleich im <a href="/de/power-local-llm/best-local-llm-apps-android-2026" class="text-primary hover:underline">Leitfaden für die besten lokalen LLM-Apps für Android</a>.',
@@ -309,7 +309,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Welches Modell läuft am besten auf einem Smartphone mit 6 GB RAM?',
-            a: 'Qwen3.5 4B (3,3–4,0 GB Download) passt am besten zu 6 GB RAM. Llama-3-ELYZA-JP-8B (4,92 GB) braucht nach unserer Schätzung etwa 8 GB, Qwen3.5 9B (ab 6,6 GB) etwa 12 GB. Schritt-für-Schritt-Anleitung im <a href="/de/prompt-bites/run-local-llm-on-xperia-japan" class="text-primary hover:underline">Xperia-LLM-Leitfaden</a>.',
+            a: 'Qwen3.5 4B (3,3–4,0 GB in Ollama) passt in 6 GB RAM, aber nur knapp; 8 GB sind komfortabler. Llama-3-ELYZA-JP-8B (4,92 GB) braucht nach unserer Schätzung etwa 8 GB, Qwen3.5 9B (ab 6,6 GB) etwa 12 GB. Schritt-für-Schritt-Anleitung im <a href="/de/prompt-bites/run-local-llm-on-xperia-japan" class="text-primary hover:underline">Xperia-LLM-Leitfaden</a>.',
           },
           {
             q: 'Ist MLC Chat in Google Play verfügbar?',
@@ -350,7 +350,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: 'Meilleures apps LLM locales pour Android au Japon (2026)',
     metaDescription: 'PocketPal AI, MLC Chat et Termux + Ollama font tourner des LLM japonais hors ligne sur Android. Comparatif Qwen3.5 4B/9B et Llama-3-ELYZA-JP-8B : RAM, installation, APPI.',
     publishDate: '2026-05-27',
-    dateModified: '2026-12-13',
+    dateModified: '2026-12-18',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-04-17',
     current_models_mentioned: ['Qwen3.5 4B', 'Qwen3.5 9B', 'Llama-3-ELYZA-JP-8B', 'Rinna 3.6B'],
@@ -380,7 +380,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'PocketPal AI est la voie la plus simple au Japon — installation via Google Play et import de tout modèle GGUF depuis Hugging Face, dont Llama-3-ELYZA-JP-8B (4,92 Go en Q4_K_M)',
           'MLC Chat n\'est pas sur Google Play — l\'APK de démonstration vient du GitHub de MLC ; elle n\'exécute que les modèles de sa liste préconstruite',
           'Termux + Ollama fonctionne avec pkg install ollama ; installez Termux depuis F-Droid ou GitHub, car la version Google Play est expérimentale',
-          'Qwen3.5 4B (3,3 Go) convient aux téléphones de 6 Go ; Llama-3-ELYZA-JP-8B demande environ 8 Go de RAM et Qwen3.5 9B environ 12 Go (estimations PromptQuorum)',
+          'Qwen3.5 4B (3,3 Go) tient de justesse sur un téléphone de 6 Go ; Llama-3-ELYZA-JP-8B demande environ 8 Go de RAM et Qwen3.5 9B environ 12 Go (estimations PromptQuorum)',
           'Le texte japonais exige généralement plus de tokens que l\'anglais : prévoyez moins de tokens par seconde que ne le suggèrent les benchmarks en anglais',
         ],
       },
@@ -388,7 +388,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Les 3 meilleures apps pour LLM locaux sur Android au Japon',
         content: [
           '<strong>Trois voies Android exécutent des LLM locaux compatibles japonais hors ligne : PocketPal AI, MLC Chat et Termux + Ollama.</strong> Après le téléchargement du modèle, les requêtes sont traitées sur l\'appareil et aucun texte de conversation n\'est envoyé à un serveur cloud, ce qui écarte pour les conversations personnelles les questions de transmission à des tiers au regard de l\'APPI (個人情報保護法, loi japonaise sur la protection des informations personnelles). Il s\'agit d\'une description technique, non d\'un conseil juridique. Cela vaut pour l’exécution d’un modèle téléchargé, pas pour les fonctions optionnelles de serveur distant ou de partage ; vérifiez les réglages de chaque application.',
-          'PocketPal AI (licence MIT) s\'installe depuis [Google Play](https://play.google.com/store/apps/details?id=com.pocketpalai) et charge des fichiers GGUF depuis Hugging Face ; Llama-3-ELYZA-JP-8B et Qwen3.5 fonctionnent donc sans attendre une mise à jour de l\'app. Dernière version : v1.20.0 du 14 octobre 2026 ([versions GitHub](https://github.com/a-ghorbani/pocketpal-ai/releases)). La configuration demande un téléchargement manuel du modèle. Consultez le <a href="/fr/prompt-bites/run-local-llm-on-xperia-japan" class="text-primary hover:underline">guide LLM local pour Xperia</a> pour les conseils de RAM et de stockage par appareil.',
+          'PocketPal AI (licence MIT) s\'installe depuis [Google Play](https://play.google.com/store/apps/details?id=com.pocketpalai) et charge des fichiers GGUF depuis Hugging Face ; Llama-3-ELYZA-JP-8B et Qwen3.5 fonctionnent donc sans attendre une mise à jour de l\'app. Dernière version : v1.25.1 du 2 décembre 2026 ([versions GitHub](https://github.com/a-ghorbani/pocketpal-ai/releases)). La configuration demande un téléchargement manuel du modèle. Consultez le <a href="/fr/prompt-bites/run-local-llm-on-xperia-japan" class="text-primary hover:underline">guide LLM local pour Xperia</a> pour les conseils de RAM et de stockage par appareil.',
           '[MLC Chat](https://github.com/mlc-ai/mlc-llm) n\'est pas sur Google Play. MLC distribue l\'app Android sous forme d\'APK de démonstration sur [GitHub](https://llm.mlc.ai/docs/deploy/android.html), à installer depuis des sources inconnues ; sa documentation indique que cet APK est compilé pour un Samsung S23 (Snapdragon 8 Gen 2). Elle n\'exécute que les modèles de sa liste préconstruite ; aucun modèle spécifique au japonais n\'y est confirmé. Le dépôt MLC LLM a été mis à jour pour la dernière fois le 6 octobre 2026, mais le dossier de l\'app Android le 22 avril 2026. Voir le [test de MLC Chat](/fr/power-local-llm/mlc-chat-review).',
           'Termux + Ollama exige un terminal mais donne accès à toute la bibliothèque [Ollama](https://ollama.com). Installez Termux depuis F-Droid ou GitHub, car son README qualifie la version Google Play d\'expérimentale ([Termux sur GitHub](https://github.com/termux/termux-app), dernière mise à jour le 26 septembre 2026). Ollama est en v0.40.6 (16 octobre 2026) et le paquet Termux compile la 0.40.3.',
         ],
@@ -427,7 +427,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Comment choisir le bon modèle japonais',
         content: [
           '<strong>Trois modèles couvrent la plupart des téléphones Android : Qwen3.5 4B pour les appareils de 6 Go, Llama-3-ELYZA-JP-8B ou Qwen3.5 9B pour 8 Go et 12 Go et plus.</strong> Choisissez selon la RAM, la tâche et le besoin d\'une sortie multilingue. Les chiffres de RAM sont des estimations PromptQuorum (taille du téléchargement plus marge), pas des mesures.',
-          'Qwen3.5 4B (qwen3.5:4b, 3,3–4,0 Go dans Ollama) est le choix léger pour les téléphones milieu de gamme. [Ollama](https://ollama.com/library/qwen3.5) indique que Qwen3.5 prend en charge 201 langues et dialectes sans évaluer le japonais séparément ; testez-le avec vos propres prompts. Prévoyez 6 Go de RAM.',
+          'Qwen3.5 4B (qwen3.5:4b, 3,3–4,0 Go dans Ollama) est le choix léger pour les téléphones milieu de gamme. [Ollama](https://ollama.com/library/qwen3.5) indique que Qwen3.5 prend en charge 201 langues et dialectes sans évaluer le japonais séparément ; testez-le avec vos propres prompts. Il tient dans 6 Go de RAM, mais de justesse ; 8 Go sont plus confortables.',
           'Llama-3-ELYZA-JP-8B est un Llama 3 8B adapté au japonais par ELYZA. Le GGUF Q4_K_M pèse 4,92 Go ([Hugging Face](https://huggingface.co/elyza/Llama-3-ELYZA-JP-8B-GGUF)) sous la Meta Llama 3 Community License ; prévoyez 8 Go de RAM. Utilisez-le pour la rédaction en japonais et le suivi d\'instructions lorsqu\'un modèle spécifique au japonais est préféré. Il remplace le nom « ELYZA-7B » employé auparavant sur cette page.',
           'Qwen3.5 9B (qwen3.5:9b, 6,6–7,6 Go dans Ollama) est le choix multilingue pour le japonais, le chinois et l\'anglais dans une même conversation. Prévoyez 12 Go de RAM ou plus ; il sera lent sur téléphone. Il remplace Qwen3 8B, recommandé auparavant par cette page.',
           'Rinna 3.6B (licence MIT, 2023) est natif japonais mais publié en poids Transformers plutôt qu\'en GGUF officiel ; il ne se charge donc pas dans ces apps sans conversion communautaire. Le texte japonais exige généralement plus de tokens que l\'anglais pour le même contenu : prévoyez moins de tokens par seconde que ne le suggèrent les benchmarks en anglais. Pour les modèles CPU seul, voir <a href="/fr/local-llms/best-cpu-only-llm" class="text-primary hover:underline">meilleurs LLM CPU seul</a> ; pour le comparatif complet des apps, voir le <a href="/fr/power-local-llm/best-local-llm-apps-android-2026" class="text-primary hover:underline">guide des meilleures apps LLM locales pour Android</a>.',
@@ -459,7 +459,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Quel modèle convient le mieux à un téléphone de 6 Go de RAM ?',
-            a: 'Qwen3.5 4B (téléchargement de 3,3–4,0 Go) convient le mieux à 6 Go de RAM. Llama-3-ELYZA-JP-8B (4,92 Go) demande environ 8 Go et Qwen3.5 9B (6,6 Go et plus) environ 12 Go selon nos estimations. Voir le <a href="/fr/prompt-bites/run-local-llm-on-xperia-japan" class="text-primary hover:underline">guide LLM local pour Xperia</a> pour la configuration pas à pas.',
+            a: 'Qwen3.5 4B (3,3–4,0 Go dans Ollama) peut tenir dans 6 Go de RAM, mais de justesse ; 8 Go sont plus confortables. Llama-3-ELYZA-JP-8B (4,92 Go) demande environ 8 Go et Qwen3.5 9B (6,6 Go et plus) environ 12 Go selon nos estimations. Voir le <a href="/fr/prompt-bites/run-local-llm-on-xperia-japan" class="text-primary hover:underline">guide LLM local pour Xperia</a> pour la configuration pas à pas.',
           },
           {
             q: 'MLC Chat est-il disponible sur Google Play ?',
@@ -500,7 +500,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: '日本のAndroid向けローカルLLMアプリ比較（2026）',
     metaDescription: 'PocketPal AI、MLC Chat、Termux + OllamaでAndroidでも日本語LLMをオフライン実行。Qwen3.5 4B/9BとLlama-3-ELYZA-JP-8BをRAM・手順・APPIで比較。',
     publishDate: '2026-05-27',
-    dateModified: '2026-12-13',
+    dateModified: '2026-12-18',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-04-17',
     current_models_mentioned: ['Qwen3.5 4B', 'Qwen3.5 9B', 'Llama-3-ELYZA-JP-8B', 'Rinna 3.6B'],
@@ -530,7 +530,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'PocketPal AIは日本で最も簡単な方法です — Google Playから導入でき、Llama-3-ELYZA-JP-8B（Q4_K_Mで4.92 GB）を含むHugging Face上の任意のGGUFモデルを読み込めます',
           'MLC ChatはGoogle Playにありません — デモ用APKはMLCのGitHubから入手し、構築済みモデル一覧のモデルのみ実行できます',
           'Termux + Ollamaはpkg install ollamaで動作します。Google Play版は実験的なため、TermuxはF-DroidまたはGitHubから導入してください',
-          'Qwen3.5 4B（3.3 GB）は6 GBのスマートフォン向け、Llama-3-ELYZA-JP-8Bは約8 GB、Qwen3.5 9Bは約12 GBのRAMが目安です（PromptQuorumの推定）',
+          'Qwen3.5 4B（3.3 GB）は6 GBのスマートフォンでも動きますが余裕は少なく、Llama-3-ELYZA-JP-8Bは約8 GB、Qwen3.5 9Bは約12 GBのRAMが目安です（PromptQuorumの推定）',
           '日本語は同じ内容でも英語よりトークン数が多くなる傾向があり、英語のベンチマークより毎秒トークン数は低くなります',
         ],
       },
@@ -538,7 +538,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: '日本のAndroidでローカルLLMを動かす3つのアプリ',
         content: [
           '<strong>日本語対応のローカルLLMをオフラインで動かすAndroidの方法は、PocketPal AI、MLC Chat、Termux + Ollamaの3つです。</strong>モデルのダウンロード後は端末内で処理され、会話テキストがクラウドサーバーに送信されないため、個人的な会話についてAPPI（個人情報保護法）上の第三者提供の問題を避けられます。これは技術的な説明であり、法的助言ではありません。これはダウンロードしたモデルを実行する場合の説明で、任意のリモートサーバー接続や共有機能は対象外です。各アプリの設定を確認してください。',
-          'PocketPal AI（MITライセンス）は[Google Play](https://play.google.com/store/apps/details?id=com.pocketpalai)から導入でき、Hugging FaceのGGUFファイルを読み込めるため、Llama-3-ELYZA-JP-8BやQwen3.5をアプリの更新を待たずに使えます。最新版はv1.20.0（2026年10月14日、[GitHubリリース](https://github.com/a-ghorbani/pocketpal-ai/releases)）。モデルは手動でダウンロードする必要があります。端末ごとのRAMとストレージの目安は<a href="/ja/prompt-bites/run-local-llm-on-xperia-japan" class="text-primary hover:underline">Xperia向けローカルLLMガイド</a>を参照してください。',
+          'PocketPal AI（MITライセンス）は[Google Play](https://play.google.com/store/apps/details?id=com.pocketpalai)から導入でき、Hugging FaceのGGUFファイルを読み込めるため、Llama-3-ELYZA-JP-8BやQwen3.5をアプリの更新を待たずに使えます。最新版はv1.25.1（2026年12月2日、[GitHubリリース](https://github.com/a-ghorbani/pocketpal-ai/releases)）。モデルは手動でダウンロードする必要があります。端末ごとのRAMとストレージの目安は<a href="/ja/prompt-bites/run-local-llm-on-xperia-japan" class="text-primary hover:underline">Xperia向けローカルLLMガイド</a>を参照してください。',
           '[MLC Chat](https://github.com/mlc-ai/mlc-llm)はGoogle Playにありません。MLCはAndroid版を[GitHub](https://llm.mlc.ai/docs/deploy/android.html)でデモ用APKとして配布しており、提供元不明のアプリのインストールが必要で、ドキュメントではSamsung S23（Snapdragon 8 Gen 2）向けにビルドされたAPKと説明されています。実行できるのは構築済みモデル一覧のモデルのみで、日本語特化モデルは確認できていません。MLC LLMリポジトリの最終更新は2026年10月6日ですが、Androidアプリのフォルダの最終更新は2026年4月22日です。[MLC Chatレビュー](/ja/power-local-llm/mlc-chat-review)も参照してください。',
           'Termux + Ollamaはターミナル操作が必要ですが、[Ollama](https://ollama.com)ライブラリ全体を使えます。READMEがGoogle Play版を実験的としているため、TermuxはF-DroidまたはGitHubから導入してください（[GitHubのTermux](https://github.com/termux/termux-app)、最終更新2026年9月26日）。Ollama本体はv0.40.6（2026年10月16日）で、Termuxのパッケージは0.40.3をビルドしています。',
         ],
@@ -573,7 +573,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: '日本語モデルの選び方',
         content: [
           '<strong>3つのモデルでほとんどのAndroid端末をカバーできます：6 GB端末にはQwen3.5 4B、8 GB・12 GB以上の端末にはLlama-3-ELYZA-JP-8BまたはQwen3.5 9Bです。</strong>RAM、用途、多言語出力の必要性で選びます。RAMの数値は実測ではなく、PromptQuorumによる推定（ダウンロードサイズに余裕を加えたもの）です。',
-          'Qwen3.5 4B（qwen3.5:4b、Ollamaで3.3〜4.0 GB）はミドルレンジ端末向けの軽量な選択肢です。[Ollama](https://ollama.com/library/qwen3.5)はQwen3.5が201の言語と方言に対応するとしていますが、日本語の品質を個別には示していないため、自分のプロンプトで試してください。目安は6 GBのRAMです。',
+          'Qwen3.5 4B（qwen3.5:4b、Ollamaで3.3〜4.0 GB）はミドルレンジ端末向けの軽量な選択肢です。[Ollama](https://ollama.com/library/qwen3.5)はQwen3.5が201の言語と方言に対応するとしていますが、日本語の品質を個別には示していないため、自分のプロンプトで試してください。6 GBのRAMでは余裕が少なく、8 GBあると快適です。',
           'Llama-3-ELYZA-JP-8Bは、ELYZAがLlama 3 8Bを日本語向けに適応させたモデルです。Q4_K_MのGGUFは4.92 GB（[Hugging Face](https://huggingface.co/elyza/Llama-3-ELYZA-JP-8B-GGUF)）で、Meta Llama 3 Community Licenseに基づきます。目安は8 GBのRAMです。日本語特化モデルを使いたい日本語の文章作成や指示追従に向いています。このページで以前使っていた「ELYZA-7B」に代わるものです。',
           'Qwen3.5 9B（qwen3.5:9b、Ollamaで6.6〜7.6 GB）は、日本語・中国語・英語を1つの会話で扱う多言語向けの選択肢です。目安は12 GB以上のRAMで、スマートフォンでは動作が遅くなります。このページで以前推奨していたQwen3 8Bに代わるものです。',
           'Rinna 3.6B（MITライセンス、2023年）は日本語ネイティブですが、公式GGUFではなくTransformers形式の重みで公開されているため、コミュニティによる変換なしではこれらのアプリで読み込めません。日本語は同じ内容でも英語よりトークン数が多くなる傾向があり、英語のベンチマークより毎秒トークン数は低くなります。CPUのみの選択肢は<a href="/ja/local-llms/best-cpu-only-llm" class="text-primary hover:underline">CPUのみで動くおすすめLLM</a>、アプリ全体の比較は<a href="/ja/power-local-llm/best-local-llm-apps-android-2026" class="text-primary hover:underline">Android向けローカルLLMアプリのガイド</a>を参照してください。',
@@ -605,7 +605,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'RAM 6 GBのスマートフォンで最も適したモデルは？',
-            a: '6 GBのRAMにはQwen3.5 4B（ダウンロード3.3〜4.0 GB）が最適です。Llama-3-ELYZA-JP-8B（4.92 GB）は約8 GB、Qwen3.5 9B（6.6 GB以上）は約12 GBが当社推定の目安です。手順は<a href="/ja/prompt-bites/run-local-llm-on-xperia-japan" class="text-primary hover:underline">Xperia向けローカルLLMガイド</a>を参照してください。',
+            a: 'Qwen3.5 4B（Ollamaで3.3〜4.0 GB）は6 GBのRAMに収まりますが余裕は少なく、8 GBのほうが快適です。Llama-3-ELYZA-JP-8B（4.92 GB）は約8 GB、Qwen3.5 9B（6.6 GB以上）は約12 GBが当社推定の目安です。手順は<a href="/ja/prompt-bites/run-local-llm-on-xperia-japan" class="text-primary hover:underline">Xperia向けローカルLLMガイド</a>を参照してください。',
           },
           {
             q: 'MLC ChatはGoogle Playで入手できますか？',
@@ -646,7 +646,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: 'Mejores apps de LLM local para Android en Japón (2026)',
     metaDescription: 'PocketPal AI, MLC Chat y Termux + Ollama ejecutan LLM en japonés sin conexión en Android. Comparativa de Qwen3.5 4B/9B y Llama-3-ELYZA-JP-8B: RAM, instalación y APPI.',
     publishDate: '2026-05-27',
-    dateModified: '2026-12-13',
+    dateModified: '2026-12-18',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-04-17',
     current_models_mentioned: ['Qwen3.5 4B', 'Qwen3.5 9B', 'Llama-3-ELYZA-JP-8B', 'Rinna 3.6B'],
@@ -676,7 +676,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'PocketPal AI es la vía más sencilla en Japón: se instala desde Google Play e importa cualquier modelo GGUF de Hugging Face, incluido Llama-3-ELYZA-JP-8B (4,92 GB en Q4_K_M)',
           'MLC Chat no está en Google Play: el APK de demostración se descarga del GitHub de MLC y solo ejecuta modelos de su lista precompilada',
           'Termux + Ollama funciona con pkg install ollama; instala Termux desde F-Droid o GitHub, porque la versión de Google Play es experimental',
-          'Qwen3.5 4B (3,3 GB) encaja en móviles de 6 GB; Llama-3-ELYZA-JP-8B necesita unos 8 GB de RAM y Qwen3.5 9B unos 12 GB (estimaciones de PromptQuorum)',
+          'Qwen3.5 4B (3,3 GB) cabe justo en móviles de 6 GB; Llama-3-ELYZA-JP-8B necesita unos 8 GB de RAM y Qwen3.5 9B unos 12 GB (estimaciones de PromptQuorum)',
           'El texto en japonés suele requerir más tokens que el inglés, así que espera menos tokens por segundo de los que sugieren los benchmarks en inglés',
         ],
       },
@@ -684,7 +684,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Las 3 mejores apps de LLM local en Android en Japón',
         content: [
           '<strong>Tres vías en Android ejecutan LLM locales compatibles con japonés sin conexión: PocketPal AI, MLC Chat y Termux + Ollama.</strong> Tras descargar el modelo, las consultas se procesan en el dispositivo y ningún texto de conversación se envía a un servidor en la nube, lo que evita en las conversaciones personales las cuestiones de cesión a terceros bajo la APPI (個人情報保護法, ley japonesa de protección de la información personal). Es una descripción técnica, no asesoramiento jurídico. Esto se aplica al ejecutar un modelo descargado, no a las funciones opcionales de servidor remoto o de compartir; revisa los ajustes de cada app.',
-          'PocketPal AI (licencia MIT) se instala desde [Google Play](https://play.google.com/store/apps/details?id=com.pocketpalai) y carga archivos GGUF de Hugging Face, de modo que Llama-3-ELYZA-JP-8B y Qwen3.5 funcionan sin esperar una actualización de la app. Última versión: v1.20.0 del 14 de octubre de 2026 ([versiones en GitHub](https://github.com/a-ghorbani/pocketpal-ai/releases)). La configuración requiere descargar el modelo manualmente. Consulta la <a href="/es/prompt-bites/run-local-llm-on-xperia-japan" class="text-primary hover:underline">guía de LLM local en Xperia</a> para consejos de RAM y almacenamiento por dispositivo.',
+          'PocketPal AI (licencia MIT) se instala desde [Google Play](https://play.google.com/store/apps/details?id=com.pocketpalai) y carga archivos GGUF de Hugging Face, de modo que Llama-3-ELYZA-JP-8B y Qwen3.5 funcionan sin esperar una actualización de la app. Última versión: v1.25.1 del 2 de diciembre de 2026 ([versiones en GitHub](https://github.com/a-ghorbani/pocketpal-ai/releases)). La configuración requiere descargar el modelo manualmente. Consulta la <a href="/es/prompt-bites/run-local-llm-on-xperia-japan" class="text-primary hover:underline">guía de LLM local en Xperia</a> para consejos de RAM y almacenamiento por dispositivo.',
           '[MLC Chat](https://github.com/mlc-ai/mlc-llm) no está en Google Play. MLC distribuye la app de Android como APK de demostración en [GitHub](https://llm.mlc.ai/docs/deploy/android.html), que exige instalar desde fuentes desconocidas; su documentación indica que ese APK está compilado para un Samsung S23 (Snapdragon 8 Gen 2). Solo ejecuta modelos de su lista precompilada; no hay confirmado ningún modelo específico para japonés. El repositorio de MLC LLM se actualizó por última vez el 6 de octubre de 2026, pero la carpeta de la app de Android cambió por última vez el 22 de abril de 2026. Consulta la [reseña de MLC Chat](/es/power-local-llm/mlc-chat-review).',
           'Termux + Ollama requiere una terminal, pero da acceso a toda la biblioteca de [Ollama](https://ollama.com). Instala Termux desde F-Droid o GitHub, porque su README califica la versión de Google Play de experimental ([Termux en GitHub](https://github.com/termux/termux-app), última actualización el 26 de septiembre de 2026). Ollama está en la v0.40.6 (16 de octubre de 2026) y el paquete de Termux compila la 0.40.3.',
         ],
@@ -723,7 +723,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Cómo elegir el modelo japonés adecuado',
         content: [
           '<strong>Tres modelos cubren la mayoría de los móviles Android: Qwen3.5 4B para dispositivos de 6 GB, y Llama-3-ELYZA-JP-8B o Qwen3.5 9B para 8 GB y 12 GB o más.</strong> Elige según la RAM, la tarea y si necesitas salida multilingüe. Las cifras de RAM son estimaciones de PromptQuorum (tamaño de descarga más margen), no mediciones.',
-          'Qwen3.5 4B (qwen3.5:4b, 3,3–4,0 GB en Ollama) es la opción ligera para móviles de gama media. [Ollama](https://ollama.com/library/qwen3.5) indica que Qwen3.5 admite 201 idiomas y dialectos, pero no valora el japonés por separado; pruébalo con tus propios prompts. Cuenta con 6 GB de RAM.',
+          'Qwen3.5 4B (qwen3.5:4b, 3,3–4,0 GB en Ollama) es la opción ligera para móviles de gama media. [Ollama](https://ollama.com/library/qwen3.5) indica que Qwen3.5 admite 201 idiomas y dialectos, pero no valora el japonés por separado; pruébalo con tus propios prompts. Cabe en 6 GB de RAM, pero justo; 8 GB son más cómodos.',
           'Llama-3-ELYZA-JP-8B es un Llama 3 8B adaptado al japonés por ELYZA. El GGUF Q4_K_M pesa 4,92 GB ([Hugging Face](https://huggingface.co/elyza/Llama-3-ELYZA-JP-8B-GGUF)) bajo la Meta Llama 3 Community License; cuenta con 8 GB de RAM. Úsalo para redacción en japonés y seguimiento de instrucciones cuando prefieras un modelo específico para japonés. Sustituye al nombre «ELYZA-7B» que esta página usaba antes.',
           'Qwen3.5 9B (qwen3.5:9b, 6,6–7,6 GB en Ollama) es la opción multilingüe para japonés, chino e inglés en una misma conversación. Cuenta con 12 GB de RAM o más; irá lento en móviles. Sustituye a Qwen3 8B, que esta página recomendaba antes.',
           'Rinna 3.6B (licencia MIT, 2023) es nativo en japonés, pero se publica como pesos de Transformers y no como GGUF oficial, así que no se carga en estas apps sin una conversión de la comunidad. El texto en japonés suele requerir más tokens que el inglés para el mismo contenido, así que espera menos tokens por segundo de los que sugieren los benchmarks en inglés. Para opciones solo CPU, consulta <a href="/es/local-llms/best-cpu-only-llm" class="text-primary hover:underline">los mejores LLM solo CPU</a>; para la comparativa completa de apps, la <a href="/es/power-local-llm/best-local-llm-apps-android-2026" class="text-primary hover:underline">guía de las mejores apps de LLM local para Android</a>.',
@@ -755,7 +755,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '¿Qué modelo funciona mejor en un móvil con 6 GB de RAM?',
-            a: 'Qwen3.5 4B (descarga de 3,3–4,0 GB) es el que mejor encaja en 6 GB de RAM. Llama-3-ELYZA-JP-8B (4,92 GB) necesita unos 8 GB y Qwen3.5 9B (6,6 GB o más) unos 12 GB según nuestra estimación. Consulta la <a href="/es/prompt-bites/run-local-llm-on-xperia-japan" class="text-primary hover:underline">guía de LLM local en Xperia</a> para la configuración paso a paso.',
+            a: 'Qwen3.5 4B (3,3–4,0 GB en Ollama) puede caber en 6 GB de RAM, pero justo; 8 GB son más cómodos. Llama-3-ELYZA-JP-8B (4,92 GB) necesita unos 8 GB y Qwen3.5 9B (6,6 GB o más) unos 12 GB según nuestra estimación. Consulta la <a href="/es/prompt-bites/run-local-llm-on-xperia-japan" class="text-primary hover:underline">guía de LLM local en Xperia</a> para la configuración paso a paso.',
           },
           {
             q: '¿Está MLC Chat disponible en Google Play?',
@@ -796,7 +796,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: 'Melhores apps de LLM local para Android no Japão (2026)',
     metaDescription: 'PocketPal AI, MLC Chat e Termux + Ollama rodam LLMs em japonês offline no Android. Compare Qwen3.5 4B/9B e Llama-3-ELYZA-JP-8B por RAM, instalação e APPI.',
     publishDate: '2026-05-27',
-    dateModified: '2026-12-13',
+    dateModified: '2026-12-18',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-04-17',
     current_models_mentioned: ['Qwen3.5 4B', 'Qwen3.5 9B', 'Llama-3-ELYZA-JP-8B', 'Rinna 3.6B'],
@@ -826,7 +826,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'O PocketPal AI é o caminho mais simples no Japão: instala-se pelo Google Play e importa qualquer modelo GGUF do Hugging Face, incluindo o Llama-3-ELYZA-JP-8B (4,92 GB em Q4_K_M)',
           'O MLC Chat não está no Google Play: o APK de demonstração vem do GitHub da MLC e executa apenas modelos da sua lista pré-compilada',
           'O Termux + Ollama funciona com pkg install ollama; instale o Termux pelo F-Droid ou GitHub, pois a versão do Google Play é experimental',
-          'O Qwen3.5 4B (3,3 GB) serve para celulares de 6 GB; o Llama-3-ELYZA-JP-8B exige cerca de 8 GB de RAM e o Qwen3.5 9B cerca de 12 GB (estimativas da PromptQuorum)',
+          'O Qwen3.5 4B (3,3 GB) cabe no limite em celulares de 6 GB; o Llama-3-ELYZA-JP-8B exige cerca de 8 GB de RAM e o Qwen3.5 9B cerca de 12 GB (estimativas da PromptQuorum)',
           'O texto em japonês costuma exigir mais tokens que o inglês, então espere menos tokens por segundo do que sugerem os benchmarks em inglês',
         ],
       },
@@ -834,7 +834,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Os 3 melhores apps de LLM local no Android no Japão',
         content: [
           '<strong>Três caminhos no Android executam LLMs locais com suporte a japonês offline: PocketPal AI, MLC Chat e Termux + Ollama.</strong> Após o download do modelo, as consultas são processadas no aparelho e nenhum texto de conversa é enviado a um servidor na nuvem, o que afasta, nas conversas pessoais, as questões de compartilhamento com terceiros sob a APPI (個人情報保護法, lei japonesa de proteção de informações pessoais). Esta é uma descrição técnica, não aconselhamento jurídico. Isso vale para a execução de um modelo baixado, não para recursos opcionais de servidor remoto ou de compartilhamento; verifique as configurações de cada app.',
-          'O PocketPal AI (licença MIT) instala-se pelo [Google Play](https://play.google.com/store/apps/details?id=com.pocketpalai) e carrega arquivos GGUF do Hugging Face, de modo que o Llama-3-ELYZA-JP-8B e o Qwen3.5 funcionam sem esperar uma atualização do app. Versão mais recente: v1.20.0, de 14 de outubro de 2026 ([releases no GitHub](https://github.com/a-ghorbani/pocketpal-ai/releases)). A configuração exige baixar o modelo manualmente. Veja o <a href="/pt/prompt-bites/run-local-llm-on-xperia-japan" class="text-primary hover:underline">guia de LLM local no Xperia</a> para dicas de RAM e armazenamento por aparelho.',
+          'O PocketPal AI (licença MIT) instala-se pelo [Google Play](https://play.google.com/store/apps/details?id=com.pocketpalai) e carrega arquivos GGUF do Hugging Face, de modo que o Llama-3-ELYZA-JP-8B e o Qwen3.5 funcionam sem esperar uma atualização do app. Versão mais recente: v1.25.1, de 2 de dezembro de 2026 ([releases no GitHub](https://github.com/a-ghorbani/pocketpal-ai/releases)). A configuração exige baixar o modelo manualmente. Veja o <a href="/pt/prompt-bites/run-local-llm-on-xperia-japan" class="text-primary hover:underline">guia de LLM local no Xperia</a> para dicas de RAM e armazenamento por aparelho.',
           'O [MLC Chat](https://github.com/mlc-ai/mlc-llm) não está no Google Play. A MLC distribui o app Android como APK de demonstração no [GitHub](https://llm.mlc.ai/docs/deploy/android.html), que exige instalação de fontes desconhecidas; a documentação descreve esse APK como compilado para um Samsung S23 (Snapdragon 8 Gen 2). Ele executa apenas modelos da lista pré-compilada; nenhum modelo específico para japonês está confirmado ali. O repositório do MLC LLM foi atualizado pela última vez em 6 de outubro de 2026, mas a pasta do app Android mudou pela última vez em 22 de abril de 2026. Veja a [análise do MLC Chat](/pt/power-local-llm/mlc-chat-review).',
           'O Termux + Ollama exige um terminal, mas oferece toda a biblioteca do [Ollama](https://ollama.com). Instale o Termux pelo F-Droid ou GitHub, pois o README descreve a versão do Google Play como experimental ([Termux no GitHub](https://github.com/termux/termux-app), última atualização em 26 de setembro de 2026). O Ollama está na v0.40.6 (16 de outubro de 2026) e o pacote do Termux compila a 0.40.3.',
         ],
@@ -873,7 +873,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Como escolher o modelo japonês certo',
         content: [
           '<strong>Três modelos cobrem a maioria dos celulares Android: Qwen3.5 4B para aparelhos de 6 GB, e Llama-3-ELYZA-JP-8B ou Qwen3.5 9B para 8 GB e 12 GB ou mais.</strong> Escolha conforme a RAM, a tarefa e a necessidade de saída multilíngue. Os valores de RAM são estimativas da PromptQuorum (tamanho do download mais margem), não medições.',
-          'O Qwen3.5 4B (qwen3.5:4b, 3,3–4,0 GB no Ollama) é a opção leve para celulares intermediários. O [Ollama](https://ollama.com/library/qwen3.5) informa que o Qwen3.5 oferece suporte a 201 idiomas e dialetos, mas não avalia o japonês separadamente; teste com seus próprios prompts. Conte com 6 GB de RAM.',
+          'O Qwen3.5 4B (qwen3.5:4b, 3,3–4,0 GB no Ollama) é a opção leve para celulares intermediários. O [Ollama](https://ollama.com/library/qwen3.5) informa que o Qwen3.5 oferece suporte a 201 idiomas e dialetos, mas não avalia o japonês separadamente; teste com seus próprios prompts. Cabe em 6 GB de RAM, mas no limite; 8 GB são mais confortáveis.',
           'O Llama-3-ELYZA-JP-8B é um Llama 3 8B adaptado ao japonês pela ELYZA. O GGUF Q4_K_M tem 4,92 GB ([Hugging Face](https://huggingface.co/elyza/Llama-3-ELYZA-JP-8B-GGUF)) sob a Meta Llama 3 Community License; conte com 8 GB de RAM. Use-o para redação em japonês e seguimento de instruções quando preferir um modelo específico para japonês. Ele substitui o nome "ELYZA-7B" usado antes nesta página.',
           'O Qwen3.5 9B (qwen3.5:9b, 6,6–7,6 GB no Ollama) é a opção multilíngue para japonês, chinês e inglês numa mesma conversa. Conte com 12 GB de RAM ou mais; ele ficará lento em celulares. Substitui o Qwen3 8B, que esta página recomendava antes.',
           'O Rinna 3.6B (licença MIT, 2023) é nativo em japonês, mas é publicado como pesos Transformers, não como GGUF oficial, então não carrega nestes apps sem uma conversão da comunidade. O texto em japonês costuma exigir mais tokens que o inglês para o mesmo conteúdo, então espere menos tokens por segundo do que sugerem os benchmarks em inglês. Para opções só com CPU, veja <a href="/pt/local-llms/best-cpu-only-llm" class="text-primary hover:underline">melhores LLMs só com CPU</a>; para a comparação completa de apps, veja o <a href="/pt/power-local-llm/best-local-llm-apps-android-2026" class="text-primary hover:underline">guia dos melhores apps de LLM local para Android</a>.',
@@ -905,7 +905,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Qual modelo funciona melhor em um celular com 6 GB de RAM?',
-            a: 'O Qwen3.5 4B (download de 3,3–4,0 GB) é o que melhor se encaixa em 6 GB de RAM. O Llama-3-ELYZA-JP-8B (4,92 GB) exige cerca de 8 GB e o Qwen3.5 9B (6,6 GB ou mais) cerca de 12 GB, segundo nossa estimativa. Veja o <a href="/pt/prompt-bites/run-local-llm-on-xperia-japan" class="text-primary hover:underline">guia de LLM local no Xperia</a> para a configuração passo a passo.',
+            a: 'O Qwen3.5 4B (3,3–4,0 GB no Ollama) pode caber em 6 GB de RAM, mas no limite; 8 GB são mais confortáveis. O Llama-3-ELYZA-JP-8B (4,92 GB) exige cerca de 8 GB e o Qwen3.5 9B (6,6 GB ou mais) cerca de 12 GB, segundo nossa estimativa. Veja o <a href="/pt/prompt-bites/run-local-llm-on-xperia-japan" class="text-primary hover:underline">guia de LLM local no Xperia</a> para a configuração passo a passo.',
           },
           {
             q: 'O MLC Chat está disponível no Google Play?',
@@ -946,7 +946,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: 'أفضل تطبيقات LLM المحلية لـ Android في اليابان (2026)',
     metaDescription: 'يشغّل PocketPal AI وMLC Chat وTermux + Ollama نماذج LLM يابانية دون إنترنت على Android. قارن Qwen3.5 4B/9B وLlama-3-ELYZA-JP-8B حسب RAM والإعداد وقانون APPI.',
     publishDate: '2026-05-27',
-    dateModified: '2026-12-13',
+    dateModified: '2026-12-18',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-04-17',
     current_models_mentioned: ['Qwen3.5 4B', 'Qwen3.5 9B', 'Llama-3-ELYZA-JP-8B', 'Rinna 3.6B'],
@@ -976,7 +976,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'PocketPal AI هو أسهل طريق في اليابان — يُثبَّت من Google Play ويستورد أي نموذج GGUF من Hugging Face، ومنها Llama-3-ELYZA-JP-8B (4.92 جيجابايت بصيغة Q4_K_M)',
           'MLC Chat غير متاح في Google Play — يُنزَّل ملف APK التجريبي من GitHub الخاص بـ MLC، ويشغّل فقط نماذج قائمته المُعدّة مسبقاً',
           'يعمل Termux + Ollama بالأمر pkg install ollama؛ ثبّت Termux من F-Droid أو GitHub لأن نسخة Google Play تجريبية',
-          'يناسب Qwen3.5 4B (3.3 جيجابايت) هواتف 6 جيجابايت؛ ويحتاج Llama-3-ELYZA-JP-8B إلى نحو 8 جيجابايت RAM وQwen3.5 9B إلى نحو 12 جيجابايت (تقديرات PromptQuorum)',
+          'يعمل Qwen3.5 4B (3.3 جيجابايت) على هواتف 6 جيجابايت لكن بهامش ضيق؛ ويحتاج Llama-3-ELYZA-JP-8B إلى نحو 8 جيجابايت RAM وQwen3.5 9B إلى نحو 12 جيجابايت (تقديرات PromptQuorum)',
           'يحتاج النص الياباني عادةً إلى رموز (tokens) أكثر من الإنجليزي، فتوقّع عدد رموز في الثانية أقل مما توحي به المقاييس الإنجليزية',
         ],
       },
@@ -984,7 +984,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'أفضل 3 تطبيقات للنماذج المحلية على Android في اليابان',
         content: [
           '<strong>توجد ثلاث طرق على Android لتشغيل نماذج LLM محلية تدعم اليابانية دون إنترنت: PocketPal AI وMLC Chat وTermux + Ollama.</strong> بعد تنزيل النموذج تُعالَج الطلبات على الجهاز ولا يُرسل أي نص محادثة إلى خادم سحابي، مما يُبعد المحادثات الشخصية عن مسائل الإفصاح لأطراف ثالثة بموجب قانون APPI (個人情報保護法، قانون حماية المعلومات الشخصية في اليابان). هذا وصف تقني وليس استشارة قانونية. ينطبق ذلك على تشغيل نموذج مُنزَّل، ولا يشمل ميزات الخادم البعيد أو المشاركة الاختيارية، لذا راجع إعدادات كل تطبيق.',
-          'يُثبَّت PocketPal AI (رخصة MIT) من [Google Play](https://play.google.com/store/apps/details?id=com.pocketpalai) ويحمّل ملفات GGUF من Hugging Face، فيعمل Llama-3-ELYZA-JP-8B وQwen3.5 دون انتظار تحديث للتطبيق. آخر إصدار: v1.20.0 بتاريخ 14 أكتوبر 2026 ([إصدارات GitHub](https://github.com/a-ghorbani/pocketpal-ai/releases)). يتطلب الإعداد تنزيل النموذج يدوياً. راجع <a href="/ar/prompt-bites/run-local-llm-on-xperia-japan" class="text-primary hover:underline">دليل Xperia للنماذج المحلية</a> لنصائح RAM والتخزين لكل جهاز.',
+          'يُثبَّت PocketPal AI (رخصة MIT) من [Google Play](https://play.google.com/store/apps/details?id=com.pocketpalai) ويحمّل ملفات GGUF من Hugging Face، فيعمل Llama-3-ELYZA-JP-8B وQwen3.5 دون انتظار تحديث للتطبيق. آخر إصدار: v1.25.1 بتاريخ 2 ديسمبر 2026 ([إصدارات GitHub](https://github.com/a-ghorbani/pocketpal-ai/releases)). يتطلب الإعداد تنزيل النموذج يدوياً. راجع <a href="/ar/prompt-bites/run-local-llm-on-xperia-japan" class="text-primary hover:underline">دليل Xperia للنماذج المحلية</a> لنصائح RAM والتخزين لكل جهاز.',
           '[MLC Chat](https://github.com/mlc-ai/mlc-llm) غير متاح في Google Play. توزّع MLC تطبيق Android كملف APK تجريبي على [GitHub](https://llm.mlc.ai/docs/deploy/android.html) يتطلب التثبيت من مصادر غير معروفة، وتصف وثائقها هذا الملف بأنه مبني لهاتف Samsung S23 (معالج Snapdragon 8 Gen 2). يشغّل فقط نماذج قائمته المُعدّة مسبقاً، ولم يُؤكَّد وجود نموذج مخصص لليابانية فيها. آخر تحديث لمستودع MLC LLM كان في 6 أكتوبر 2026، لكن مجلد تطبيق Android تغيّر آخر مرة في 22 أبريل 2026. راجع أيضاً [مراجعة MLC Chat](/ar/power-local-llm/mlc-chat-review).',
           'يتطلب Termux + Ollama استخدام الطرفية لكنه يتيح مكتبة [Ollama](https://ollama.com) الكاملة. ثبّت Termux من F-Droid أو GitHub لأن ملف README يصف نسخة Google Play بأنها تجريبية ([Termux على GitHub](https://github.com/termux/termux-app)، آخر تحديث 26 سبتمبر 2026). Ollama نفسه عند الإصدار v0.40.6 (16 أكتوبر 2026)، وحزمة Termux تبني الإصدار 0.40.3.',
         ],
@@ -1023,7 +1023,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'كيف تختار النموذج الياباني المناسب',
         content: [
           '<strong>تغطي ثلاثة نماذج معظم هواتف Android: Qwen3.5 4B لأجهزة 6 جيجابايت، وLlama-3-ELYZA-JP-8B أو Qwen3.5 9B لأجهزة 8 جيجابايت و12 جيجابايت فأكثر.</strong> اختر حسب RAM والمهمة والحاجة إلى مخرجات متعددة اللغات. أرقام RAM تقديرات من PromptQuorum (حجم التنزيل مع هامش إضافي) وليست قياسات.',
-          'Qwen3.5 4B (qwen3.5:4b، من 3.3 إلى 4.0 جيجابايت في Ollama) هو الخيار الخفيف للهواتف المتوسطة. يذكر [Ollama](https://ollama.com/library/qwen3.5) أن Qwen3.5 يدعم 201 لغة ولهجة دون تقييم الياباني على حدة، فجرّبه بطلباتك الخاصة. خطّط لـ 6 جيجابايت RAM.',
+          'Qwen3.5 4B (qwen3.5:4b، من 3.3 إلى 4.0 جيجابايت في Ollama) هو الخيار الخفيف للهواتف المتوسطة. يذكر [Ollama](https://ollama.com/library/qwen3.5) أن Qwen3.5 يدعم 201 لغة ولهجة دون تقييم الياباني على حدة، فجرّبه بطلباتك الخاصة. يمكن أن يتسع في 6 جيجابايت RAM لكن بهامش ضيق؛ و8 جيجابايت أكثر راحة.',
           'Llama-3-ELYZA-JP-8B نموذج Llama 3 8B كيّفته ELYZA للغة اليابانية. ملف GGUF بصيغة Q4_K_M حجمه 4.92 جيجابايت ([Hugging Face](https://huggingface.co/elyza/Llama-3-ELYZA-JP-8B-GGUF)) ضمن رخصة Meta Llama 3 Community License، فخطّط لـ 8 جيجابايت RAM. استخدمه للكتابة باليابانية واتباع التعليمات عندما تفضّل نموذجاً مخصصاً لليابانية. وهو يحل محل الاسم «ELYZA-7B» الذي استخدمته هذه الصفحة سابقاً.',
           'Qwen3.5 9B (qwen3.5:9b، من 6.6 إلى 7.6 جيجابايت في Ollama) هو الخيار متعدد اللغات لليابانية والصينية والإنجليزية في محادثة واحدة. خطّط لـ 12 جيجابايت RAM أو أكثر؛ وسيكون بطيئاً على الهواتف. وهو يحل محل Qwen3 8B الذي أوصت به هذه الصفحة سابقاً.',
           'Rinna 3.6B (رخصة MIT، 2023) نموذج ياباني أصلي لكنه منشور بأوزان Transformers وليس بصيغة GGUF رسمية، لذا لا يُحمَّل في هذه التطبيقات دون تحويل من المجتمع. يحتاج النص الياباني عادةً إلى رموز أكثر من الإنجليزي للمحتوى نفسه، فتوقّع عدد رموز في الثانية أقل مما توحي به المقاييس الإنجليزية. لخيارات المعالج فقط راجع <a href="/ar/local-llms/best-cpu-only-llm" class="text-primary hover:underline">أفضل نماذج LLM للمعالج فقط</a>، وللمقارنة الكاملة بين التطبيقات راجع <a href="/ar/power-local-llm/best-local-llm-apps-android-2026" class="text-primary hover:underline">دليل أفضل تطبيقات LLM المحلية لـ Android</a>.',
@@ -1055,7 +1055,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'أي نموذج يعمل بأفضل شكل على هاتف بذاكرة 6 جيجابايت؟',
-            a: 'يناسب Qwen3.5 4B (تنزيل 3.3–4.0 جيجابايت) ذاكرة 6 جيجابايت أكثر من غيره. وبحسب تقديرنا يحتاج Llama-3-ELYZA-JP-8B (4.92 جيجابايت) إلى نحو 8 جيجابايت وQwen3.5 9B (6.6 جيجابايت فأكثر) إلى نحو 12 جيجابايت. للإعداد خطوة بخطوة راجع <a href="/ar/prompt-bites/run-local-llm-on-xperia-japan" class="text-primary hover:underline">دليل Xperia للنماذج المحلية</a>.',
+            a: 'يمكن أن يتسع Qwen3.5 4B (من 3.3 إلى 4.0 جيجابايت في Ollama) في ذاكرة 6 جيجابايت لكن بهامش ضيق؛ و8 جيجابايت أكثر راحة. وبحسب تقديرنا يحتاج Llama-3-ELYZA-JP-8B (4.92 جيجابايت) إلى نحو 8 جيجابايت وQwen3.5 9B (6.6 جيجابايت فأكثر) إلى نحو 12 جيجابايت. للإعداد خطوة بخطوة راجع <a href="/ar/prompt-bites/run-local-llm-on-xperia-japan" class="text-primary hover:underline">دليل Xperia للنماذج المحلية</a>.',
           },
           {
             q: 'هل MLC Chat متاح في Google Play؟',
@@ -1096,7 +1096,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: '日本Android本地LLM应用推荐（2026）',
     metaDescription: 'PocketPal AI、MLC Chat和Termux + Ollama可在Android上离线运行日语LLM。按内存、安装方式和APPI对比Qwen3.5 4B/9B与Llama-3-ELYZA-JP-8B。',
     publishDate: '2026-05-27',
-    dateModified: '2026-12-13',
+    dateModified: '2026-12-18',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-04-17',
     current_models_mentioned: ['Qwen3.5 4B', 'Qwen3.5 9B', 'Llama-3-ELYZA-JP-8B', 'Rinna 3.6B'],
@@ -1126,7 +1126,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'PocketPal AI是日本最简单的方式——可从Google Play安装，并导入Hugging Face上的任意GGUF模型，包括Llama-3-ELYZA-JP-8B（Q4_K_M为4.92 GB）',
           'MLC Chat未上架Google Play——演示版APK来自MLC的GitHub，只能运行其预构建列表中的模型',
           'Termux + Ollama通过pkg install ollama即可运行；Google Play版Termux为实验性版本，请从F-Droid或GitHub安装',
-          'Qwen3.5 4B（3.3 GB）适合6 GB手机；Llama-3-ELYZA-JP-8B约需8 GB内存，Qwen3.5 9B约需12 GB（PromptQuorum估算）',
+          'Qwen3.5 4B（3.3 GB）可在6 GB手机上运行但内存吃紧；Llama-3-ELYZA-JP-8B约需8 GB内存，Qwen3.5 9B约需12 GB（PromptQuorum估算）',
           '日语文本通常比英语需要更多token，因此每秒token数会低于英语基准测试的结果',
         ],
       },
@@ -1134,7 +1134,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: '日本Android上运行本地LLM的3款最佳应用',
         content: [
           '<strong>在Android上离线运行支持日语的本地LLM有三种方式：PocketPal AI、MLC Chat和Termux + Ollama。</strong>模型下载完成后，提示词在设备上处理，对话文本不会发送到云服务器，因此个人对话不涉及APPI（個人情報保護法，日本《个人信息保护法》）下向第三方提供的问题。以上为技术说明，不构成法律意见。以上针对运行已下载的模型，不包括可选的远程服务器或分享功能，请检查各应用的设置。',
-          'PocketPal AI（MIT许可证）可从[Google Play](https://play.google.com/store/apps/details?id=com.pocketpalai)安装，并加载Hugging Face上的GGUF文件，因此无需等待应用更新即可使用Llama-3-ELYZA-JP-8B和Qwen3.5。最新版本：v1.20.0（2026年10月14日，[GitHub发布页](https://github.com/a-ghorbani/pocketpal-ai/releases)）。设置时需手动下载模型。各机型的内存和存储建议见<a href="/zh/prompt-bites/run-local-llm-on-xperia-japan" class="text-primary hover:underline">Xperia本地LLM指南</a>。',
+          'PocketPal AI（MIT许可证）可从[Google Play](https://play.google.com/store/apps/details?id=com.pocketpalai)安装，并加载Hugging Face上的GGUF文件，因此无需等待应用更新即可使用Llama-3-ELYZA-JP-8B和Qwen3.5。最新版本：v1.25.1（2026年12月2日，[GitHub发布页](https://github.com/a-ghorbani/pocketpal-ai/releases)）。设置时需手动下载模型。各机型的内存和存储建议见<a href="/zh/prompt-bites/run-local-llm-on-xperia-japan" class="text-primary hover:underline">Xperia本地LLM指南</a>。',
           '[MLC Chat](https://github.com/mlc-ai/mlc-llm)未上架Google Play。MLC将Android版作为演示版APK发布在[GitHub](https://llm.mlc.ai/docs/deploy/android.html)上，需要允许安装未知来源应用，其文档称该APK是为Samsung S23（骁龙8 Gen 2）构建的。它只能运行预构建列表中的模型，尚未确认有日语专用模型。MLC LLM仓库最后更新于2026年10月6日，但Android应用目录最后变更于2026年4月22日。另见[MLC Chat评测](/zh/power-local-llm/mlc-chat-review)。',
           'Termux + Ollama需要使用终端，但可使用完整的[Ollama](https://ollama.com)库。请从F-Droid或GitHub安装Termux，因为其README称Google Play版为实验性版本（[GitHub上的Termux](https://github.com/termux/termux-app)，最后更新于2026年9月26日）。Ollama本身为v0.40.6（2026年10月16日），Termux软件包构建的是0.40.3。',
         ],
@@ -1162,7 +1162,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: '如何选择合适的日语模型',
         content: [
           '<strong>三个模型可覆盖大多数Android手机：6 GB设备用Qwen3.5 4B，8 GB和12 GB以上设备用Llama-3-ELYZA-JP-8B或Qwen3.5 9B。</strong>请根据内存、任务以及是否需要多语言输出来选择。内存数字为PromptQuorum的估算值（下载大小加余量），并非实测。',
-          'Qwen3.5 4B（qwen3.5:4b，在Ollama中为3.3–4.0 GB）是中端手机的轻量之选。[Ollama](https://ollama.com/library/qwen3.5)称Qwen3.5支持201种语言和方言，但未单独评估日语质量，请用自己的提示词测试。建议6 GB内存。',
+          'Qwen3.5 4B（qwen3.5:4b，在Ollama中为3.3–4.0 GB）是中端手机的轻量之选。[Ollama](https://ollama.com/library/qwen3.5)称Qwen3.5支持201种语言和方言，但未单独评估日语质量，请用自己的提示词测试。6 GB内存可以装下但比较吃紧，8 GB更从容。',
           'Llama-3-ELYZA-JP-8B是ELYZA对Llama 3 8B做日语适配后的模型。Q4_K_M的GGUF为4.92 GB（[Hugging Face](https://huggingface.co/elyza/Llama-3-ELYZA-JP-8B-GGUF)），遵循Meta Llama 3 Community License，建议8 GB内存。当您更倾向于日语专用模型时，可用于日语写作和指令遵循。它取代了本页此前使用的“ELYZA-7B”这一名称。',
           'Qwen3.5 9B（qwen3.5:9b，在Ollama中为6.6–7.6 GB）是在同一对话中处理日语、中文和英语的多语言之选。建议12 GB或更多内存，在手机上运行会较慢。它取代了本页此前推荐的Qwen3 8B。',
           'Rinna 3.6B（MIT许可证，2023年）是日语原生模型，但以Transformers权重而非官方GGUF发布，因此没有社区转换版就无法在这些应用中加载。日语文本通常比英语需要更多token，因此每秒token数会低于英语基准测试的结果。纯CPU方案见<a href="/zh/local-llms/best-cpu-only-llm" class="text-primary hover:underline">最佳纯CPU LLM</a>；完整的应用对比见<a href="/zh/power-local-llm/best-local-llm-apps-android-2026" class="text-primary hover:underline">Android最佳本地LLM应用指南</a>。',
@@ -1194,7 +1194,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '6 GB内存的手机运行哪个模型最合适？',
-            a: '6 GB内存最适合Qwen3.5 4B（下载3.3–4.0 GB）。按我们的估算，Llama-3-ELYZA-JP-8B（4.92 GB）约需8 GB，Qwen3.5 9B（6.6 GB以上）约需12 GB。分步设置请见<a href="/zh/prompt-bites/run-local-llm-on-xperia-japan" class="text-primary hover:underline">Xperia本地LLM指南</a>。',
+            a: 'Qwen3.5 4B（在Ollama中为3.3–4.0 GB）可装入6 GB内存，但比较吃紧；8 GB更从容。按我们的估算，Llama-3-ELYZA-JP-8B（4.92 GB）约需8 GB，Qwen3.5 9B（6.6 GB以上）约需12 GB。分步设置请见<a href="/zh/prompt-bites/run-local-llm-on-xperia-japan" class="text-primary hover:underline">Xperia本地LLM指南</a>。',
           },
           {
             q: 'MLC Chat可以在Google Play上获取吗？',
@@ -1235,7 +1235,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: '일본 Android 로컬 LLM 앱 추천 (2026)',
     metaDescription: 'PocketPal AI, MLC Chat, Termux + Ollama로 Android에서 일본어 LLM을 오프라인 실행합니다. Qwen3.5 4B/9B와 Llama-3-ELYZA-JP-8B를 RAM, 설치 방법, APPI 기준으로 비교합니다.',
     publishDate: '2026-05-27',
-    dateModified: '2026-12-13',
+    dateModified: '2026-12-18',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-04-17',
     current_models_mentioned: ['Qwen3.5 4B', 'Qwen3.5 9B', 'Llama-3-ELYZA-JP-8B', 'Rinna 3.6B'],
@@ -1273,7 +1273,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       description: 'PocketPal AI, MLC Chat, Termux + Ollama로 Android에서 일본어 LLM을 오프라인 실행합니다. Qwen3.5 4B/9B와 Llama-3-ELYZA-JP-8B를 RAM, 설치 방법, APPI 기준으로 비교합니다.',
       url: 'https://www.promptquorum.com/ko/prompt-bites/best-local-llm-apps-japan-android',
       datePublished: '2026-05-27',
-      dateModified: '2026-12-13',
+      dateModified: '2026-12-18',
       proficiencyLevel: 'Intermediate',
     },
     breadcrumbSchema: {
@@ -1308,7 +1308,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'PocketPal AI는 일본에서 가장 쉬운 방법입니다 — Google Play에서 설치하고 Hugging Face의 모든 GGUF 모델을 불러올 수 있으며, Llama-3-ELYZA-JP-8B(Q4_K_M 기준 4.92 GB)도 포함됩니다',
           'MLC Chat은 Google Play에 없습니다 — 데모 APK는 MLC의 GitHub에서 받으며, 사전 구성된 목록의 모델만 실행합니다',
           'Termux + Ollama는 pkg install ollama로 동작합니다. Google Play 버전은 실험적이므로 Termux는 F-Droid 또는 GitHub에서 설치하십시오',
-          'Qwen3.5 4B(3.3 GB)는 6 GB 스마트폰에 적합하며, Llama-3-ELYZA-JP-8B는 약 8 GB, Qwen3.5 9B는 약 12 GB RAM이 필요합니다(PromptQuorum 추정)',
+          'Qwen3.5 4B(3.3 GB)는 6 GB 스마트폰에서 빠듯하게 동작하며, Llama-3-ELYZA-JP-8B는 약 8 GB, Qwen3.5 9B는 약 12 GB RAM이 필요합니다(PromptQuorum 추정)',
           '일본어는 같은 내용도 영어보다 토큰이 더 많이 필요한 편이어서, 영어 벤치마크보다 초당 토큰 수가 낮게 나옵니다',
         ],
       },
@@ -1316,7 +1316,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: '일본 Android에서 로컬 LLM을 실행하는 3가지 최고 앱',
         content: [
           '<strong>일본어를 지원하는 로컬 LLM을 오프라인으로 실행하는 Android 방법은 PocketPal AI, MLC Chat, Termux + Ollama 세 가지입니다.</strong> 모델을 내려받은 뒤에는 기기에서 처리되며 대화 텍스트가 클라우드 서버로 전송되지 않으므로, 개인 대화에서 APPI(個人情報保護法, 일본 개인정보 보호법)상 제3자 제공 문제를 피할 수 있습니다. 이는 기술적 설명이며 법률 자문이 아닙니다. 이는 내려받은 모델을 실행하는 경우에 해당하며, 선택 사항인 원격 서버나 공유 기능은 포함하지 않으므로 각 앱의 설정을 확인하십시오.',
-          'PocketPal AI(MIT 라이선스)는 [Google Play](https://play.google.com/store/apps/details?id=com.pocketpalai)에서 설치하며 Hugging Face의 GGUF 파일을 불러오므로, 앱 업데이트를 기다리지 않고 Llama-3-ELYZA-JP-8B와 Qwen3.5를 사용할 수 있습니다. 최신 버전: v1.20.0(2026년 10월 14일, [GitHub 릴리스](https://github.com/a-ghorbani/pocketpal-ai/releases)). 모델을 수동으로 내려받아야 합니다. 기기별 RAM 및 저장 공간 팁은 <a href="/ko/prompt-bites/run-local-llm-on-xperia-japan" class="text-primary hover:underline">Xperia 로컬 LLM 가이드</a>를 참조하십시오.',
+          'PocketPal AI(MIT 라이선스)는 [Google Play](https://play.google.com/store/apps/details?id=com.pocketpalai)에서 설치하며 Hugging Face의 GGUF 파일을 불러오므로, 앱 업데이트를 기다리지 않고 Llama-3-ELYZA-JP-8B와 Qwen3.5를 사용할 수 있습니다. 최신 버전: v1.25.1(2026년 12월 2일, [GitHub 릴리스](https://github.com/a-ghorbani/pocketpal-ai/releases)). 모델을 수동으로 내려받아야 합니다. 기기별 RAM 및 저장 공간 팁은 <a href="/ko/prompt-bites/run-local-llm-on-xperia-japan" class="text-primary hover:underline">Xperia 로컬 LLM 가이드</a>를 참조하십시오.',
           '[MLC Chat](https://github.com/mlc-ai/mlc-llm)은 Google Play에 없습니다. MLC는 Android 앱을 [GitHub](https://llm.mlc.ai/docs/deploy/android.html)의 데모 APK로 배포하며 출처를 알 수 없는 앱 설치를 허용해야 하고, 문서는 해당 APK가 Samsung S23(Snapdragon 8 Gen 2)용으로 빌드되었다고 설명합니다. 사전 구성된 목록의 모델만 실행하며, 일본어 전용 모델은 확인되지 않았습니다. MLC LLM 저장소의 마지막 업데이트는 2026년 10월 6일이지만, Android 앱 폴더의 마지막 변경은 2026년 4월 22일입니다. [MLC Chat 리뷰](/ko/power-local-llm/mlc-chat-review)도 참조하십시오.',
           'Termux + Ollama는 터미널이 필요하지만 전체 [Ollama](https://ollama.com) 라이브러리를 사용할 수 있습니다. README가 Google Play 버전을 실험적이라고 하므로 Termux는 F-Droid 또는 GitHub에서 설치하십시오([GitHub의 Termux](https://github.com/termux/termux-app), 마지막 업데이트 2026년 9월 26일). Ollama 자체는 v0.40.6(2026년 10월 16일)이며, Termux 패키지는 0.40.3을 빌드합니다.',
         ],
@@ -1351,7 +1351,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: '올바른 일본어 모델 선택 방법',
         content: [
           '<strong>세 가지 모델로 대부분의 Android 스마트폰을 커버합니다: 6 GB 기기에는 Qwen3.5 4B, 8 GB 및 12 GB 이상 기기에는 Llama-3-ELYZA-JP-8B 또는 Qwen3.5 9B입니다.</strong> RAM, 작업, 다국어 출력 필요 여부에 따라 선택하십시오. RAM 수치는 실측이 아니라 PromptQuorum의 추정치(다운로드 크기에 여유분을 더한 값)입니다.',
-          'Qwen3.5 4B(qwen3.5:4b, Ollama에서 3.3–4.0 GB)는 중급 스마트폰을 위한 가벼운 선택입니다. [Ollama](https://ollama.com/library/qwen3.5)는 Qwen3.5가 201개 언어와 방언을 지원한다고 밝히지만 일본어 품질을 따로 평가하지는 않으므로, 직접 프롬프트로 테스트하십시오. RAM 6 GB를 기준으로 하십시오.',
+          'Qwen3.5 4B(qwen3.5:4b, Ollama에서 3.3–4.0 GB)는 중급 스마트폰을 위한 가벼운 선택입니다. [Ollama](https://ollama.com/library/qwen3.5)는 Qwen3.5가 201개 언어와 방언을 지원한다고 밝히지만 일본어 품질을 따로 평가하지는 않으므로, 직접 프롬프트로 테스트하십시오. RAM 6 GB에 들어갈 수 있지만 빠듯하며, 8 GB가 더 여유롭습니다.',
           'Llama-3-ELYZA-JP-8B는 ELYZA가 Llama 3 8B를 일본어에 맞게 조정한 모델입니다. Q4_K_M GGUF는 4.92 GB([Hugging Face](https://huggingface.co/elyza/Llama-3-ELYZA-JP-8B-GGUF))이며 Meta Llama 3 Community License를 따릅니다. RAM 8 GB를 기준으로 하십시오. 일본어 전용 모델을 선호할 때 일본어 작문과 지시 수행에 사용하십시오. 이 페이지에서 이전에 쓰던 “ELYZA-7B”를 대체합니다.',
           'Qwen3.5 9B(qwen3.5:9b, Ollama에서 6.6–7.6 GB)는 한 대화에서 일본어, 중국어, 영어를 함께 다루는 다국어 선택지입니다. RAM 12 GB 이상을 기준으로 하며, 스마트폰에서는 느립니다. 이 페이지에서 이전에 추천하던 Qwen3 8B를 대체합니다.',
           'Rinna 3.6B(MIT 라이선스, 2023년)는 일본어 네이티브 모델이지만 공식 GGUF가 아니라 Transformers 가중치로 공개되어 있어, 커뮤니티 변환본 없이는 이 앱들에서 불러올 수 없습니다. 일본어는 같은 내용도 영어보다 토큰이 더 많이 필요한 편이어서 영어 벤치마크보다 초당 토큰 수가 낮게 나옵니다. CPU 전용 모델은 <a href="/ko/local-llms/best-cpu-only-llm" class="text-primary hover:underline">최고의 CPU 전용 LLM</a>, 전체 앱 비교는 <a href="/ko/power-local-llm/best-local-llm-apps-android-2026" class="text-primary hover:underline">Android 최고의 로컬 LLM 앱 가이드</a>를 참조하십시오.',
@@ -1383,7 +1383,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'RAM 6 GB 스마트폰에서 어떤 모델이 가장 잘 동작합니까?',
-            a: 'RAM 6 GB에는 Qwen3.5 4B(다운로드 3.3–4.0 GB)가 가장 적합합니다. 당사 추정으로 Llama-3-ELYZA-JP-8B(4.92 GB)는 약 8 GB, Qwen3.5 9B(6.6 GB 이상)는 약 12 GB가 필요합니다. 단계별 설정은 <a href="/ko/prompt-bites/run-local-llm-on-xperia-japan" class="text-primary hover:underline">Xperia 로컬 LLM 가이드</a>를 참조하십시오.',
+            a: 'Qwen3.5 4B(Ollama에서 3.3–4.0 GB)는 RAM 6 GB에 들어갈 수 있지만 빠듯하며, 8 GB가 더 여유롭습니다. 당사 추정으로 Llama-3-ELYZA-JP-8B(4.92 GB)는 약 8 GB, Qwen3.5 9B(6.6 GB 이상)는 약 12 GB가 필요합니다. 단계별 설정은 <a href="/ko/prompt-bites/run-local-llm-on-xperia-japan" class="text-primary hover:underline">Xperia 로컬 LLM 가이드</a>를 참조하십시오.',
           },
           {
             q: 'MLC Chat을 Google Play에서 받을 수 있습니까?',

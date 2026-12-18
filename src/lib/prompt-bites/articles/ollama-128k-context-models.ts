@@ -7,7 +7,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     theme: 'Ollama',
     heroImage: '/images/ollama-128k-context-models-overview-hero-en.webp',
     title: 'Which Ollama Models Support 128K Context?',
-    dateModified: '2026-10-20',
+    dateModified: '2026-12-18',
     seoTitle: 'Ollama 128K Context 2026 | Prompt Bites | PromptQuorum',
     metaDescription: 'Llama 3.1 8B supports 128K context on Ollama. Qwen3-30B-A3B (MoE) reaches 256K context. Full context windows significantly increase VRAM. Updated 2026.',
     publishDate: '2026-05-18',
@@ -24,7 +24,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     quickAnswerTop: {
       en: {
         question: 'Which Ollama models support 128K context?',
-        answer: 'Llama 3.1 8B supports 128K context on Ollama. Qwen3-30B-A3B, a mixture-of-experts model, reaches 256K context. Note: running full context dramatically increases VRAM — a 128K window needs 3–4× more VRAM than the default 4K window.',
+        answer: 'Llama 3.1 8B supports 128K context on Ollama. Qwen3-30B-A3B, a mixture-of-experts model, reaches 256K context. Note: running full context dramatically increases VRAM — a 128K window needs 3–4× more VRAM than the 4K default on GPUs under 24 GiB.',
         bullets: [
           'Llama 3.1 8B: 128K context, ~16 GB VRAM at full context',
           'Qwen3-30B-A3B: 256K context, ~24+ GB VRAM at full context',
@@ -32,11 +32,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         ],
         updatedDate: '2026-09',
       },
-      de: { question: 'Welche Ollama-Modelle unterstützen 128K-Kontext?', answer: 'Llama 3.1 8B unterstützt 128K-Kontext in Ollama. Qwen3-30B-A3B erreicht 256K Kontext. Hinweis: Das Ausführen mit vollem Kontext erhöht den VRAM drastisch — ein 128K-Fenster benötigt 3–4× mehr VRAM als das Standard-4K-Fenster.', bullets: ['Llama 3.1 8B: 128K-Kontext, ~16 GB VRAM bei vollem Kontext', 'Qwen3-30B-A3B: 256K Kontext, 24+ GB VRAM bei vollem Kontext', 'Für normalen Einsatz num_ctx 4096 setzen, um VRAM zu sparen'], updatedDate: '2026-09' },
-      fr: { question: 'Quels modèles Ollama supportent le contexte 128K ?', answer: 'Llama 3.1 8B prend en charge un contexte de 128K sur Ollama. Qwen3-30B-A3B atteint 256K de contexte. Attention : exécuter le contexte complet augmente fortement la VRAM — une fenêtre de 128K nécessite 3 à 4× plus de VRAM que la fenêtre par défaut de 4K.', bullets: ['Llama 3.1 8B : contexte 128K, ~16 Go de VRAM au contexte complet', 'Qwen3-30B-A3B : contexte 256K, 24+ Go de VRAM au contexte complet', 'Utiliser num_ctx 4096 pour un usage normal et économiser la VRAM'], updatedDate: '2026-09' },
-      ja: { question: 'Ollamaで128Kコンテキスト対応モデルは？', answer: 'Llama 3.1 8BはOllamaで128Kコンテキストに対応しています。Qwen3-30B-A3Bは256Kコンテキストに到達します。注意：フルコンテキストで実行するとVRAMが大幅に増加します — 128Kウィンドウはデフォルト4Kの3〜4倍のVRAMが必要です。', bullets: ['Llama 3.1 8B：128Kコンテキスト、フルコンテキストで~16 GB VRAM', 'Qwen3-30B-A3B：256Kコンテキスト、フルコンテキストで24+ GB VRAM', '通常使用はnum_ctx 4096でVRAMを節約'], updatedDate: '2026-09' },
-      zh: { question: 'Ollama上哪些模型支持128K上下文？', answer: 'Llama 3.1 8B在Ollama上支持128K上下文。Qwen3-30B-A3B可达256K上下文。注意：运行完整上下文会大幅增加显存占用——128K窗口比默认4K窗口需要多3–4倍显存。', bullets: ['Llama 3.1 8B：128K上下文，完整上下文需~16 GB显存', 'Qwen3-30B-A3B：256K上下文，完整上下文需24+ GB显存', '日常使用设置num_ctx 4096以节省显存'], updatedDate: '2026-09' },
-      es: { question: '¿Qué modelos de Ollama admiten contexto de 128K?', answer: 'Llama 3.1 8B admite contexto de 128K en Ollama. Qwen3-30B-A3B alcanza 256K de contexto. Nota: ejecutar el contexto completo aumenta drásticamente la VRAM — una ventana de 128K necesita entre 3 y 4 veces más VRAM que la ventana predeterminada de 4K.', bullets: ['Llama 3.1 8B: contexto de 128K, ~16 GB de VRAM con contexto completo', 'Qwen3-30B-A3B: contexto de 256K, 24+ GB de VRAM con contexto completo', 'Establece num_ctx 4096 para uso normal y ahorra VRAM'], updatedDate: '2026-09' },
+      de: { question: 'Welche Ollama-Modelle unterstützen 128K-Kontext?', answer: 'Llama 3.1 8B unterstützt 128K-Kontext in Ollama. Qwen3-30B-A3B erreicht 256K Kontext. Hinweis: Das Ausführen mit vollem Kontext erhöht den VRAM drastisch — ein 128K-Fenster benötigt 3–4× mehr VRAM als das 4K-Standardfenster auf GPUs unter 24 GiB.', bullets: ['Llama 3.1 8B: 128K-Kontext, ~16 GB VRAM bei vollem Kontext', 'Qwen3-30B-A3B: 256K Kontext, 24+ GB VRAM bei vollem Kontext', 'Für normalen Einsatz num_ctx 4096 setzen, um VRAM zu sparen'], updatedDate: '2026-09' },
+      fr: { question: 'Quels modèles Ollama supportent le contexte 128K ?', answer: 'Llama 3.1 8B prend en charge un contexte de 128K sur Ollama. Qwen3-30B-A3B atteint 256K de contexte. Attention : exécuter le contexte complet augmente fortement la VRAM — une fenêtre de 128K nécessite 3 à 4× plus de VRAM que la fenêtre par défaut de 4K sur les GPU de moins de 24 Gio.', bullets: ['Llama 3.1 8B : contexte 128K, ~16 Go de VRAM au contexte complet', 'Qwen3-30B-A3B : contexte 256K, 24+ Go de VRAM au contexte complet', 'Utiliser num_ctx 4096 pour un usage normal et économiser la VRAM'], updatedDate: '2026-09' },
+      ja: { question: 'Ollamaで128Kコンテキスト対応モデルは？', answer: 'Llama 3.1 8BはOllamaで128Kコンテキストに対応しています。Qwen3-30B-A3Bは256Kコンテキストに到達します。注意：フルコンテキストで実行するとVRAMが大幅に増加します — 128Kウィンドウは24 GiB未満のGPUでのデフォルト4Kの3〜4倍のVRAMが必要です。', bullets: ['Llama 3.1 8B：128Kコンテキスト、フルコンテキストで~16 GB VRAM', 'Qwen3-30B-A3B：256Kコンテキスト、フルコンテキストで24+ GB VRAM', '通常使用はnum_ctx 4096でVRAMを節約'], updatedDate: '2026-09' },
+      zh: { question: 'Ollama上哪些模型支持128K上下文？', answer: 'Llama 3.1 8B在Ollama上支持128K上下文。Qwen3-30B-A3B可达256K上下文。注意：运行完整上下文会大幅增加显存占用——128K窗口比24 GiB以下显卡默认的4K窗口需要多3–4倍显存。', bullets: ['Llama 3.1 8B：128K上下文，完整上下文需~16 GB显存', 'Qwen3-30B-A3B：256K上下文，完整上下文需24+ GB显存', '日常使用设置num_ctx 4096以节省显存'], updatedDate: '2026-09' },
+      es: { question: '¿Qué modelos de Ollama admiten contexto de 128K?', answer: 'Llama 3.1 8B admite contexto de 128K en Ollama. Qwen3-30B-A3B alcanza 256K de contexto. Nota: ejecutar el contexto completo aumenta drásticamente la VRAM — una ventana de 128K necesita entre 3 y 4 veces más VRAM que la ventana predeterminada de 4K en GPU de menos de 24 GiB.', bullets: ['Llama 3.1 8B: contexto de 128K, ~16 GB de VRAM con contexto completo', 'Qwen3-30B-A3B: contexto de 256K, 24+ GB de VRAM con contexto completo', 'Establece num_ctx 4096 para uso normal y ahorra VRAM'], updatedDate: '2026-09' },
     },
     sections: {
       tldr: {
@@ -70,7 +70,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         ],
         columns: ['Context Length', 'KV-Cache (7B)', 'Total VRAM (7B Q4)'],
         rows: [
-          { 'Context Length': '4K (default)', 'KV-Cache (7B)': '~0.5 GB', 'Total VRAM (7B Q4)': '~5.5 GB' },
+          { 'Context Length': '4K (default <24 GiB)', 'KV-Cache (7B)': '~0.5 GB', 'Total VRAM (7B Q4)': '~5.5 GB' },
           { 'Context Length': '16K', 'KV-Cache (7B)': '~1.5 GB', 'Total VRAM (7B Q4)': '~6.5 GB' },
           { 'Context Length': '32K', 'KV-Cache (7B)': '~3 GB', 'Total VRAM (7B Q4)': '~8 GB' },
           { 'Context Length': '128K', 'KV-Cache (7B)': '~10 GB', 'Total VRAM (7B Q4)': '~15 GB' },
@@ -116,13 +116,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: 'Ollama 128K Kontext 2026 | Prompt Bites | PromptQuorum',
     metaDescription: 'Llama 3.1 8B und Qwen3-30B-A3B unterstützen 128K+ Kontext auf Ollama. Qwen3-30B-A3B erreicht 256K. Voller Kontext erhöht den VRAM-Bedarf stark.',
     publishDate: '2026-05-18',
-    dateModified: '2026-10-20',
+    dateModified: '2026-12-18',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2026-11-18',
     quickAnswerTop: {
       de: {
         question: 'Welche Ollama-Modelle unterstützen 128K Kontext?',
-        answer: 'Llama 3.1 8B unterstützt 128K Kontext auf Ollama. Qwen3-30B-A3B, ein Mixture-of-Experts-Modell, erreicht 256K Kontext. Hinweis: Voller Kontext erhöht den VRAM-Bedarf erheblich — ein 128K-Fenster benötigt 3–4× mehr VRAM als das Standard-4K-Fenster.',
+        answer: 'Llama 3.1 8B unterstützt 128K Kontext auf Ollama. Qwen3-30B-A3B, ein Mixture-of-Experts-Modell, erreicht 256K Kontext. Hinweis: Voller Kontext erhöht den VRAM-Bedarf erheblich — ein 128K-Fenster benötigt 3–4× mehr VRAM als das 4K-Standardfenster auf GPUs unter 24 GiB.',
         bullets: [
           'Llama 3.1 8B: 128K Kontext, ~16 GB VRAM bei vollem Kontext',
           'Qwen3-30B-A3B: 256K Kontext, 24+ GB VRAM bei vollem Kontext',
@@ -163,7 +163,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         ],
         columns: ['Kontextlänge', 'KV-Cache (7B)', 'Gesamt-VRAM (7B Q4)'],
         rows: [
-          { 'Kontextlänge': '4K (Standard)', 'KV-Cache (7B)': '~0,5 GB', 'Gesamt-VRAM (7B Q4)': '~5,5 GB' },
+          { 'Kontextlänge': '4K (Standard <24 GiB)', 'KV-Cache (7B)': '~0,5 GB', 'Gesamt-VRAM (7B Q4)': '~5,5 GB' },
           { 'Kontextlänge': '16K', 'KV-Cache (7B)': '~1,5 GB', 'Gesamt-VRAM (7B Q4)': '~6,5 GB' },
           { 'Kontextlänge': '32K', 'KV-Cache (7B)': '~3 GB', 'Gesamt-VRAM (7B Q4)': '~8 GB' },
           { 'Kontextlänge': '128K', 'KV-Cache (7B)': '~10 GB', 'Gesamt-VRAM (7B Q4)': '~15 GB' },
@@ -209,13 +209,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: 'Ollama 128K contexte 2026 | Prompt Bites | PromptQuorum',
     metaDescription: 'Llama 3.1 8B et Qwen3-30B-A3B supportent 128K+ contexte sur Ollama. Qwen3-30B-A3B atteint 256K. Le contexte complet augmente fortement la VRAM.',
     publishDate: '2026-05-18',
-    dateModified: '2026-10-20',
+    dateModified: '2026-12-18',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2026-11-18',
     quickAnswerTop: {
       fr: {
         question: 'Quels modèles Ollama supportent le contexte 128K ?',
-        answer: 'Llama 3.1 8B supporte le contexte 128K sur Ollama. Qwen3-30B-A3B, un modèle mixture-of-experts, atteint 256K de contexte. Attention : le contexte complet augmente fortement la VRAM — une fenêtre 128K nécessite 3–4× plus de VRAM que la fenêtre par défaut de 4K.',
+        answer: 'Llama 3.1 8B supporte le contexte 128K sur Ollama. Qwen3-30B-A3B, un modèle mixture-of-experts, atteint 256K de contexte. Attention : le contexte complet augmente fortement la VRAM — une fenêtre 128K nécessite 3–4× plus de VRAM que la fenêtre par défaut de 4K sur les GPU de moins de 24 Gio.',
         bullets: [
           'Llama 3.1 8B : contexte 128K, ~16 GB VRAM en contexte complet',
           'Qwen3-30B-A3B : contexte 256K, 24+ GB VRAM en contexte complet',
@@ -256,7 +256,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         ],
         columns: ['Longueur de contexte', 'KV-Cache (7B)', 'VRAM total (7B Q4)'],
         rows: [
-          { 'Longueur de contexte': '4K (défaut)', 'KV-Cache (7B)': '~0,5 GB', 'VRAM total (7B Q4)': '~5,5 GB' },
+          { 'Longueur de contexte': '4K (défaut <24 Gio)', 'KV-Cache (7B)': '~0,5 GB', 'VRAM total (7B Q4)': '~5,5 GB' },
           { 'Longueur de contexte': '16K', 'KV-Cache (7B)': '~1,5 GB', 'VRAM total (7B Q4)': '~6,5 GB' },
           { 'Longueur de contexte': '32K', 'KV-Cache (7B)': '~3 GB', 'VRAM total (7B Q4)': '~8 GB' },
           { 'Longueur de contexte': '128K', 'KV-Cache (7B)': '~10 GB', 'VRAM total (7B Q4)': '~15 GB' },
@@ -299,10 +299,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     theme: 'Ollama',
     heroImage: '/images/ollama-128k-context-models-overview-hero-ja.webp',
     title: 'Ollamaで128Kコンテキストに対応するモデルは？',
-    seoTitle: 'Ollama 128Kコンテキスト2026 | Prompt Bites | PromptQuorum',
+    seoTitle: 'Ollamaの128Kコンテキスト対応モデル2026',
     metaDescription: 'Llama 3.1 8BとQwen3-30B-A3BはOllamaで128K以上のコンテキストに対応。Qwen3-30B-A3Bは256Kに到達。フルコンテキストはVRAMを大幅に増加させます。',
     publishDate: '2026-05-18',
-    dateModified: '2026-10-20',
+    dateModified: '2026-12-18',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2026-11-18',
     quickAnswerTop: {
@@ -349,7 +349,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         ],
         columns: ['コンテキスト長', 'KV-Cache (7B)', '合計VRAM (7B Q4)'],
         rows: [
-          { 'コンテキスト長': '4K（デフォルト）', 'KV-Cache (7B)': '~0.5 GB', '合計VRAM (7B Q4)': '~5.5 GB' },
+          { 'コンテキスト長': '4K（デフォルト、24 GiB未満）', 'KV-Cache (7B)': '~0.5 GB', '合計VRAM (7B Q4)': '~5.5 GB' },
           { 'コンテキスト長': '16K', 'KV-Cache (7B)': '~1.5 GB', '合計VRAM (7B Q4)': '~6.5 GB' },
           { 'コンテキスト長': '32K', 'KV-Cache (7B)': '~3 GB', '合計VRAM (7B Q4)': '~8 GB' },
           { 'コンテキスト長': '128K', 'KV-Cache (7B)': '~10 GB', '合計VRAM (7B Q4)': '~15 GB' },
@@ -392,16 +392,16 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     theme: 'Ollama',
     heroImage: '/images/ollama-128k-context-models-overview-hero-zh.webp',
     title: 'Ollama上哪些模型支持128K上下文？',
-    seoTitle: 'Ollama 128K上下文2026 | Prompt Bites | PromptQuorum',
+    seoTitle: 'Ollama支持128K上下文的模型 2026',
     metaDescription: 'Llama 3.1 8B和Qwen3-30B-A3B在Ollama上支持128K以上上下文。Qwen3-30B-A3B可达256K。完整上下文会大幅增加VRAM需求。',
     publishDate: '2026-05-18',
-    dateModified: '2026-10-20',
+    dateModified: '2026-12-18',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2026-11-18',
     quickAnswerTop: {
       zh: {
         question: 'Ollama上哪些模型支持128K上下文？',
-        answer: 'Llama 3.1 8B在Ollama上支持128K上下文。Qwen3-30B-A3B是一个混合专家（MoE）模型，可达256K上下文。注意：运行完整上下文会大幅增加VRAM——128K窗口比默认4K窗口需要多3–4倍VRAM。',
+        answer: 'Llama 3.1 8B在Ollama上支持128K上下文。Qwen3-30B-A3B是一个混合专家（MoE）模型，可达256K上下文。注意：运行完整上下文会大幅增加VRAM——128K窗口比24 GiB以下显卡默认的4K窗口需要多3–4倍VRAM。',
         bullets: [
           'Llama 3.1 8B：128K上下文，完整上下文约需16 GB VRAM',
           'Qwen3-30B-A3B：256K上下文，完整上下文需24+ GB VRAM',
@@ -442,7 +442,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         ],
         columns: ['上下文长度', 'KV-Cache (7B)', '总VRAM (7B Q4)'],
         rows: [
-          { '上下文长度': '4K（默认）', 'KV-Cache (7B)': '~0.5 GB', '总VRAM (7B Q4)': '~5.5 GB' },
+          { '上下文长度': '4K（默认，<24 GiB）', 'KV-Cache (7B)': '~0.5 GB', '总VRAM (7B Q4)': '~5.5 GB' },
           { '上下文长度': '16K', 'KV-Cache (7B)': '~1.5 GB', '总VRAM (7B Q4)': '~6.5 GB' },
           { '上下文长度': '32K', 'KV-Cache (7B)': '~3 GB', '总VRAM (7B Q4)': '~8 GB' },
           { '上下文长度': '128K', 'KV-Cache (7B)': '~10 GB', '总VRAM (7B Q4)': '~15 GB' },
@@ -488,13 +488,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: 'Ollama contexto 128K 2026 | Prompt Bites | PromptQuorum',
     metaDescription: 'Llama 3.1 8B e Qwen3-30B-A3B suportam 128K+ de contexto no Ollama; Qwen3-30B-A3B chega a 256K. O contexto completo aumenta muito a VRAM. 2026.',
     publishDate: '2026-05-18',
-    dateModified: '2026-10-20',
+    dateModified: '2026-12-18',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2026-11-18',
     quickAnswerTop: {
       pt: {
         question: 'Quais modelos do Ollama suportam contexto de 128K?',
-        answer: 'Llama 3.1 8B suporta contexto de 128K no Ollama. O Qwen3-30B-A3B, um modelo mixture-of-experts, chega a 256K de contexto. Nota: executar o contexto completo aumenta drasticamente a VRAM — uma janela de 128K precisa de 3 a 4 vezes mais VRAM que a janela padrão de 4K.',
+        answer: 'Llama 3.1 8B suporta contexto de 128K no Ollama. O Qwen3-30B-A3B, um modelo mixture-of-experts, chega a 256K de contexto. Nota: executar o contexto completo aumenta drasticamente a VRAM — uma janela de 128K precisa de 3 a 4 vezes mais VRAM que a janela padrão de 4K em GPUs com menos de 24 GiB.',
         bullets: [
           'Llama 3.1 8B: contexto de 128K, ~16 GB de VRAM com contexto completo',
           'Qwen3-30B-A3B: contexto de 256K, 24+ GB de VRAM com contexto completo',
@@ -535,7 +535,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         ],
         columns: ['Comprimento de contexto', 'KV-Cache (7B)', 'VRAM total (7B Q4)'],
         rows: [
-          { 'Comprimento de contexto': '4K (padrão)', 'KV-Cache (7B)': '~0,5 GB', 'VRAM total (7B Q4)': '~5,5 GB' },
+          { 'Comprimento de contexto': '4K (padrão <24 GiB)', 'KV-Cache (7B)': '~0,5 GB', 'VRAM total (7B Q4)': '~5,5 GB' },
           { 'Comprimento de contexto': '16K', 'KV-Cache (7B)': '~1,5 GB', 'VRAM total (7B Q4)': '~6,5 GB' },
           { 'Comprimento de contexto': '32K', 'KV-Cache (7B)': '~3 GB', 'VRAM total (7B Q4)': '~8 GB' },
           { 'Comprimento de contexto': '128K', 'KV-Cache (7B)': '~10 GB', 'VRAM total (7B Q4)': '~15 GB' },
@@ -581,13 +581,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: 'Ollama contexto 128K 2026 | Prompt Bites | PromptQuorum',
     metaDescription: 'Llama 3.1 8B y Qwen3-30B-A3B admiten 128K de contexto o más en Ollama; Qwen3-30B-A3B llega a 256K. El contexto completo aumenta mucho la VRAM. 2026.',
     publishDate: '2026-05-18',
-    dateModified: '2026-10-20',
+    dateModified: '2026-12-18',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2026-11-18',
     quickAnswerTop: {
       es: {
         question: '¿Qué modelos de Ollama admiten contexto de 128K?',
-        answer: 'Llama 3.1 8B admite contexto de 128K en Ollama. Qwen3-30B-A3B, un modelo mixture-of-experts, alcanza 256K de contexto. Nota: ejecutar el contexto completo aumenta drásticamente la VRAM — una ventana de 128K necesita entre 3 y 4 veces más VRAM que la ventana predeterminada de 4K.',
+        answer: 'Llama 3.1 8B admite contexto de 128K en Ollama. Qwen3-30B-A3B, un modelo mixture-of-experts, alcanza 256K de contexto. Nota: ejecutar el contexto completo aumenta drásticamente la VRAM — una ventana de 128K necesita entre 3 y 4 veces más VRAM que la ventana predeterminada de 4K en GPU de menos de 24 GiB.',
         bullets: [
           'Llama 3.1 8B: contexto de 128K, ~16 GB de VRAM con contexto completo',
           'Qwen3-30B-A3B: contexto de 256K, 24+ GB de VRAM con contexto completo',
@@ -628,7 +628,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         ],
         columns: ['Longitud de contexto', 'KV-Cache (7B)', 'VRAM total (7B Q4)'],
         rows: [
-          { 'Longitud de contexto': '4K (predeterminado)', 'KV-Cache (7B)': '~0,5 GB', 'VRAM total (7B Q4)': '~5,5 GB' },
+          { 'Longitud de contexto': '4K (predeterminado <24 GiB)', 'KV-Cache (7B)': '~0,5 GB', 'VRAM total (7B Q4)': '~5,5 GB' },
           { 'Longitud de contexto': '16K', 'KV-Cache (7B)': '~1,5 GB', 'VRAM total (7B Q4)': '~6,5 GB' },
           { 'Longitud de contexto': '32K', 'KV-Cache (7B)': '~3 GB', 'VRAM total (7B Q4)': '~8 GB' },
           { 'Longitud de contexto': '128K', 'KV-Cache (7B)': '~10 GB', 'VRAM total (7B Q4)': '~15 GB' },
@@ -672,15 +672,15 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     heroImage: '/images/ollama-128k-context-models-overview-hero-ar.webp',
     title: 'ما نماذج ⁨Ollama⁩ التي تدعم سياق ⁨128K⁩؟',
     seoTitle: '⁨Ollama⁩ سياق ⁨128K⁩: ⁨Llama 3.1 8B⁩ و⁨Qwen 3 2026⁩',
-    metaDescription: '⁨Llama 3.1 8B⁩ يدعم سياق ⁨128K⁩ على ⁨Ollama⁩؛ ⁨Qwen3-30B-A3B⁩ يصل إلى ⁨256K⁩. نافذة ⁨128K⁩ تستهلك ⁨3⁩–⁨4⁩ أضعاف ⁨VRAM⁩ مقارنةً بالإعداد الافتراضي ⁨4K⁩.',
+    metaDescription: 'يدعم Llama 3.1 8B سياق 128K على Ollama، ويصل Qwen3-30B-A3B إلى 256K. السياق الكامل يزيد استهلاك VRAM كثيرًا، فاضبط num_ctx حسب بطاقتك.',
     publishDate: '2026-05-18',
-    dateModified: '2026-10-20',
+    dateModified: '2026-12-18',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2026-11-18',
     quickAnswerTop: {
       ar: {
         question: 'ما نماذج Ollama التي تدعم سياق 128K؟',
-        answer: 'يدعم Llama 3.1 8B سياقاً بحجم 128K في Ollama. يصل Qwen3-30B-A3B، وهو نموذج mixture-of-experts، إلى سياق 256K. ملاحظة: تشغيل السياق الكامل يزيد VRAM بشكل كبير — نافذة بحجم 128K تحتاج إلى 3 إلى 4 أضعاف الـ VRAM مقارنةً بالنافذة الافتراضية البالغة 4K.',
+        answer: 'يدعم Llama 3.1 8B سياقاً بحجم 128K في Ollama. يصل Qwen3-30B-A3B، وهو نموذج mixture-of-experts، إلى سياق 256K. ملاحظة: تشغيل السياق الكامل يزيد VRAM بشكل كبير — نافذة بحجم 128K تحتاج إلى 3 إلى 4 أضعاف الـ VRAM مقارنةً بالنافذة الافتراضية البالغة 4K على بطاقات أقل من 24 GiB.',
         bullets: [
           'Llama 3.1 8B: سياق 128K، حوالي 16 GB من VRAM مع السياق الكامل',
           'Qwen3-30B-A3B: سياق 256K، أكثر من 24 GB من VRAM مع السياق الكامل',
@@ -721,7 +721,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         ],
         columns: ['طول السياق', 'KV-Cache (7B)', 'إجمالي VRAM (7B Q4)'],
         rows: [
-          { 'طول السياق': '4K (افتراضي)', 'KV-Cache (7B)': '~0.5 GB', 'إجمالي VRAM (7B Q4)': '~5.5 GB' },
+          { 'طول السياق': '4K (افتراضي <24 GiB)', 'KV-Cache (7B)': '~0.5 GB', 'إجمالي VRAM (7B Q4)': '~5.5 GB' },
           { 'طول السياق': '16K', 'KV-Cache (7B)': '~1.5 GB', 'إجمالي VRAM (7B Q4)': '~6.5 GB' },
           { 'طول السياق': '32K', 'KV-Cache (7B)': '~3 GB', 'إجمالي VRAM (7B Q4)': '~8 GB' },
           { 'طول السياق': '128K', 'KV-Cache (7B)': '~10 GB', 'إجمالي VRAM (7B Q4)': '~15 GB' },
@@ -764,16 +764,16 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     theme: 'Ollama',
     heroImage: '/images/ollama-128k-context-models-overview-hero-ko.webp',
     title: 'Ollama에서 128K 컨텍스트를 지원하는 모델은 무엇입니까?',
-    seoTitle: 'Ollama 128K 컨텍스트 2026 | Prompt Bites | PromptQuorum',
-    metaDescription: 'Llama 3.1 8B와 Qwen3-30B-A3B는 Ollama에서 128K 이상의 컨텍스트를 지원합니다. Qwen3-30B-A3B는 256K에 도달합니다. 전체 컨텍스트 실행 시 VRAM이 크게 증가합니다. 2026년 업데이트.',
+    seoTitle: 'Ollama 128K 컨텍스트 지원 모델 2026',
+    metaDescription: 'Llama 3.1 8B와 Qwen3-30B-A3B는 Ollama에서 128K 이상 컨텍스트를 지원합니다. 전체 컨텍스트는 VRAM 사용을 크게 늘립니다.',
     publishDate: '2026-05-18',
-    dateModified: '2026-10-20',
+    dateModified: '2026-12-18',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2026-11-18',
     quickAnswerTop: {
       ko: {
         question: 'Ollama에서 128K 컨텍스트를 지원하는 모델은 무엇입니까?',
-        answer: 'Llama 3.1 8B는 Ollama에서 128K 컨텍스트를 지원합니다. 전문가 혼합(MoE) 모델인 Qwen3-30B-A3B는 256K 컨텍스트에 도달합니다. 주의: 전체 컨텍스트 실행 시 VRAM이 크게 증가합니다 — 128K 윈도우는 기본 4K 윈도우보다 3~4배 더 많은 VRAM이 필요합니다.',
+        answer: 'Llama 3.1 8B는 Ollama에서 128K 컨텍스트를 지원합니다. 전문가 혼합(MoE) 모델인 Qwen3-30B-A3B는 256K 컨텍스트에 도달합니다. 주의: 전체 컨텍스트 실행 시 VRAM이 크게 증가합니다 — 128K 윈도우는 24 GiB 미만 GPU의 기본 4K 윈도우보다 3~4배 더 많은 VRAM이 필요합니다.',
         bullets: [
           'Llama 3.1 8B: 128K 컨텍스트, 전체 컨텍스트 시 ~16 GB VRAM',
           'Qwen3-30B-A3B: 256K 컨텍스트, 전체 컨텍스트 시 24+ GB VRAM',
@@ -814,7 +814,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         ],
         columns: ['컨텍스트 길이', 'KV-Cache (7B)', '총 VRAM (7B Q4)'],
         rows: [
-          { '컨텍스트 길이': '4K (기본값)', 'KV-Cache (7B)': '~0.5 GB', '총 VRAM (7B Q4)': '~5.5 GB' },
+          { '컨텍스트 길이': '4K (기본값, <24 GiB)', 'KV-Cache (7B)': '~0.5 GB', '총 VRAM (7B Q4)': '~5.5 GB' },
           { '컨텍스트 길이': '16K', 'KV-Cache (7B)': '~1.5 GB', '총 VRAM (7B Q4)': '~6.5 GB' },
           { '컨텍스트 길이': '32K', 'KV-Cache (7B)': '~3 GB', '총 VRAM (7B Q4)': '~8 GB' },
           { '컨텍스트 길이': '128K', 'KV-Cache (7B)': '~10 GB', '총 VRAM (7B Q4)': '~15 GB' },

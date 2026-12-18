@@ -3976,8 +3976,8 @@
       "model": "GPT-6.2 Astra",
       "type": "closed",
       "release_date": "2026-11-17",
-      "status": "current",
-      "superseded_by": null,
+      "status": "superseded",
+      "superseded_by": "GPT-6.3 Astra",
       "source_url": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
       "verified_date": "2026-11-22",
       "notes": "Frontier successor to GPT-6 Astra. RE-VERIFIED 2026-11-22: developers.openai.com/api/docs/models (direct fetch) confirms GPT-6.2 Astra as current, $8/$40 MTok, knowledge cutoff July 2026, 1.05M context. Original entry (2026-11-19) flagged HTTP 403 on announcement page; primary API docs page resolved cleanly this cycle."
@@ -4329,6 +4329,28 @@
       "source_url": "https://www.deepseek.com",
       "verified_date": "2026-12-06",
       "notes": "Space-variant display name for DeepSeek V4-Flash (hyphen variant already in registry). Added to resolve UNKNOWN_MODEL in site article local-ai-trend-2027-frontier-desktop-ai.ts which references this model using a space instead of a hyphen. Same model as 'DeepSeek V4-Flash'."
+    },
+    {
+      "company": "OpenAI",
+      "family": "GPT",
+      "model": "GPT-6.3 Astra",
+      "type": "closed",
+      "release_date": "2026-12-11",
+      "status": "current",
+      "source_url": "https://developers.openai.com/api/docs/models/gpt-6.3-astra",
+      "verified_date": "2026-12-18",
+      "notes": "API id gpt-6.3-astra per the OpenAI model page; release date from press coverage (MacRumors, 2026-12-11)."
+    },
+    {
+      "company": "Alibaba / Qwen",
+      "family": "Qwen",
+      "model": "Qwen4-35B-A3B",
+      "type": "open-weight",
+      "release_date": "2026-12-03",
+      "status": "current",
+      "source_url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "verified_date": "2026-12-18",
+      "notes": "Apache 2.0 per the Hugging Face model card; release_date is the repository creation date."
     }
   ],
   "sources": [

@@ -16,7 +16,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro: 'In Germany, tenants and condominium owners have had a legal claim to plug-in solar devices ("Steckersolargeräte") since October 17, 2024, which moves the landlord question from "may I?" to "how, and on what terms?". This page explains what the law says, what landlords and owner communities may require, how a large landlord (Vonovia) has handled requests, and what the EU building directive does and does not demand. It is general information about Germany, not legal advice.',
     metaDescription: 'Since October 2024, German tenants and condo owners can claim a plug-in solar device. What landlords may require, and what the EU EPBD says.',
     publishDate: '2026-07-18',
-    dateModified: '2026-10-31',
+    dateModified: '2026-12-18',
     readTime: '5 min read',
     educationalLevel: 'Beginner',
     audience: 'Landlords, property managers, housing associations and tenants in Germany assessing plug-in solar',
@@ -105,7 +105,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'landlord-rules',
         title: 'What Landlords and Owner Communities Can Require, and What Renters Should Do',
         content: [
-          '**Rules on how a device is mounted are allowed; rules that empty the claim are not.** The device itself is limited by the law and the product standard: the EEG definition allows up to 800 W inverter output and 2,000 W of modules, while the product standard DIN VDE V 0126-95 allows up to 960 W of modules with a normal household plug and up to 2,000 Wp with a special energy plug installed by an electrician. The operator registers the device in the Marktstammdatenregister (five technical details); since the Solarpaket I (May 2024) the grid operator no longer has to be informed directly.',
+          '**Rules on how a device is mounted are allowed; rules that empty the claim are not.** The device itself is limited by the law and the product standard: the simplified connection in § 8(5a) EEG covers up to 800 VA of inverter output and 2 kW of installed module power, while the product standard DIN VDE V 0126-95 allows up to 960 W of modules with a normal household plug and up to 2,000 Wp with a special energy plug installed by an electrician. The operator registers the device in the Marktstammdatenregister (five technical details); since the Solarpaket I (May 2024) the grid operator no longer has to be informed directly.',
           '**For renters, the practical sequence is to ask in writing, name the device and the mounting method, offer to follow reasonable mounting rules and keep the answer.** If consent is refused without a reason, consumer advice centres and tenant associations can help. This is general information, not legal advice.',
           '**Conditions that the VDIV lists as generally permissible are narrow and concrete:** proof of private liability insurance, standard-compliant components, proper installation, registration and removal on move-out. A genuine safety defect can justify a refusal; the tenant-side losses reported above involved modules hung outside or standing above the railing, so describe the mounting method precisely in your request. This is general information, not legal advice.',
         ],
@@ -214,7 +214,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Which limits apply to a plug-in solar device in Germany?',
-            a: 'The EEG definition allows up to 800 W inverter output and 2,000 W of modules. The product standard DIN VDE V 0126-95 allows up to 960 W of modules with a normal household plug and up to 2,000 Wp with a special energy plug installed by an electrician. The standard does not cover devices with storage.',
+            a: 'The simplified connection in § 8(5a) EEG covers up to 800 VA of inverter output and 2 kW of installed module power. The product standard DIN VDE V 0126-95 allows up to 960 W of modules with a normal household plug and up to 2,000 Wp with a special energy plug installed by an electrician. The standard does not cover devices with storage.',
           },
           {
             q: 'What conditions may a landlord attach to balcony solar?',
@@ -246,7 +246,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro: 'في ألمانيا، يتمتع المستأجرون وملّاك الوحدات بحق قانوني في الأجهزة الشمسية القابلة للتوصيل بالمقبس («Steckersolargeräte») منذ 17 أكتوبر 2024، مما ينقل سؤال المؤجّر من «هل يجوز لي؟» إلى «كيف وبأي شروط؟». تشرح هذه الصفحة ما ينص عليه القانون، وما يجوز للمؤجّرين وجمعيات الملّاك اشتراطه، وكيف تعاملت شركة عقارية كبيرة (Vonovia) مع الطلبات، وما تتطلبه توجيهات الاتحاد الأوروبي للمباني وما لا تتطلبه. هذه معلومات عامة عن ألمانيا وليست استشارة قانونية.',
     metaDescription: 'منذ أكتوبر 2024 يحق للمستأجرين وملّاك الوحدات في ألمانيا المطالبة بجهاز شمسي قابل للتوصيل بالمقبس. ما يجوز للمؤجّر اشتراطه، وما تقوله EPBD.',
     publishDate: '2026-07-18',
-    dateModified: '2026-10-31',
+    dateModified: '2026-12-18',
     readTime: '5 دقائق للقراءة',
     educationalLevel: 'Beginner',
     audience: 'المؤجّرون ومديرو العقارات وجمعيات الإسكان والمستأجرون في ألمانيا الذين يقيّمون الطاقة الشمسية القابلة للتوصيل بالمقبس',
@@ -335,7 +335,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'landlord-rules',
         title: 'ما يجوز للمؤجّرين وجمعيات الملّاك اشتراطه، وما ينبغي للمستأجرين فعله',
         content: [
-          '**القواعد المتعلقة بطريقة تركيب الجهاز مسموحة؛ أما القواعد التي تُفرغ الحق من مضمونه فغير مسموحة.** والجهاز نفسه مقيَّد بالقانون ومعيار المنتج: يسمح تعريف EEG بخرج عاكس يصل إلى 800 W وألواح بقدرة 2,000 W، بينما يسمح معيار المنتج DIN VDE V 0126-95 بما يصل إلى 960 W من الألواح مع مقبس منزلي عادي، وما يصل إلى 2,000 Wp مع مقبس طاقة خاص يركّبه كهربائي. ويسجّل المشغّل الجهاز بنفسه في Marktstammdatenregister (خمس بيانات فنية)؛ ومنذ Solarpaket I (مايو 2024) لم يعد لازمًا إبلاغ مشغّل الشبكة مباشرة.',
+          '**القواعد المتعلقة بطريقة تركيب الجهاز مسموحة؛ أما القواعد التي تُفرغ الحق من مضمونه فغير مسموحة.** والجهاز نفسه مقيَّد بالقانون ومعيار المنتج: يشمل الربط المبسّط في المادة 8 (5a) من EEG خرج عاكس حتى 800 VA وقدرة ألواح مركّبة حتى 2 kW، بينما يسمح معيار المنتج DIN VDE V 0126-95 بما يصل إلى 960 W من الألواح مع مقبس منزلي عادي، وما يصل إلى 2,000 Wp مع مقبس طاقة خاص يركّبه كهربائي. ويسجّل المشغّل الجهاز بنفسه في Marktstammdatenregister (خمس بيانات فنية)؛ ومنذ Solarpaket I (مايو 2024) لم يعد لازمًا إبلاغ مشغّل الشبكة مباشرة.',
           '**أما بالنسبة إلى المستأجرين، فالتسلسل العملي هو أن يطلبوا كتابةً، ويحددوا الجهاز وطريقة التثبيت، ويعرضوا اتباع قواعد تثبيت معقولة، ويحتفظوا بالرد.** وإذا رُفضت الموافقة دون سبب، يمكن لمراكز استشارات المستهلكين ورابطات المستأجرين المساعدة. هذه معلومات عامة وليست استشارة قانونية.',
           '**الشروط التي تدرجها VDIV على أنها جائزة عمومًا ضيقة ومحددة:** إثبات تأمين المسؤولية المدنية الخاص، ومكونات مطابقة للمعيار، وتركيب سليم، والتسجيل، والإزالة عند الانتقال. وقد يبرر عيب سلامة حقيقي الرفض؛ وقضايا خسارة المستأجرين المذكورة أعلاه تعلقت بألواح معلّقة من الخارج أو مرتفعة فوق الحاجز، لذا صِف طريقة التركيب بدقة في طلبك. هذه معلومات عامة وليست استشارة قانونية.',
         ],
@@ -444,7 +444,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'ما الحدود المطبقة على الجهاز الشمسي القابل للتوصيل بالمقبس في ألمانيا؟',
-            a: 'يسمح تعريف EEG بخرج عاكس يصل إلى 800 W وألواح بقدرة 2,000 W. ويسمح معيار المنتج DIN VDE V 0126-95 بما يصل إلى 960 W من الألواح مع مقبس منزلي عادي، وما يصل إلى 2,000 Wp مع مقبس طاقة خاص يركّبه كهربائي. ولا يغطي المعيار الأجهزة المزوّدة بتخزين.',
+            a: 'يشمل الربط المبسّط في المادة 8 (5a) من EEG خرج عاكس حتى 800 VA وقدرة ألواح مركّبة حتى 2 kW. ويسمح معيار المنتج DIN VDE V 0126-95 بما يصل إلى 960 W من الألواح مع مقبس منزلي عادي، وما يصل إلى 2,000 Wp مع مقبس طاقة خاص يركّبه كهربائي. ولا يغطي المعيار الأجهزة المزوّدة بتخزين.',
           },
           {
             q: 'ما الشروط التي يجوز للمؤجّر فرضها على الطاقة الشمسية للشرفة؟',
@@ -476,7 +476,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro: 'In Deutschland haben Mieter und Wohnungseigentümer seit dem 17. Oktober 2024 einen gesetzlichen Anspruch auf Steckersolargeräte. Damit verschiebt sich die Vermieterfrage von „Darf ich?“ zu „Wie und zu welchen Bedingungen?“. Diese Seite erklärt, was das Gesetz sagt, was Vermieter und Eigentümergemeinschaften verlangen dürfen, wie ein großer Vermieter (Vonovia) mit Anfragen umgeht und was die EU-Gebäuderichtlinie fordert und was nicht. Es sind allgemeine Informationen zu Deutschland, keine Rechtsberatung.',
     metaDescription: 'Seit Oktober 2024 haben Mieter und Eigentümer Anspruch auf ein Steckersolargerät. Was Vermieter verlangen dürfen, was Gerichte sagen und was die EPBD sagt.',
     publishDate: '2026-07-18',
-    dateModified: '2026-10-31',
+    dateModified: '2026-12-18',
     readTime: '5 Min. Lesezeit',
     educationalLevel: 'Beginner',
     audience: 'Vermieter, Immobilienverwalter, Wohnungsgesellschaften und Mieter in Deutschland, die Steckersolar bewerten',
@@ -565,7 +565,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'landlord-rules',
         title: 'Was Vermieter und Eigentümergemeinschaften verlangen dürfen und was Mieter tun sollten',
         content: [
-          '**Regeln zur Art der Anbringung sind zulässig, Regeln, die den Anspruch aushöhlen, nicht.** Das Gerät selbst ist durch Gesetz und Produktnorm begrenzt: Die EEG-Definition erlaubt bis zu 800 W Wechselrichterleistung und 2.000 W Modulleistung, die Produktnorm DIN VDE V 0126-95 erlaubt mit normalem Haushaltsstecker bis zu 960 W Modulleistung und mit einem speziellen Energiestecker, den ein Elektriker installiert, bis zu 2.000 Wp. Der Betreiber meldet das Gerät selbst im Marktstammdatenregister an (fünf technische Angaben); seit dem Solarpaket I (Mai 2024) muss der Netzbetreiber nicht mehr direkt informiert werden.',
+          '**Regeln zur Art der Anbringung sind zulässig, Regeln, die den Anspruch aushöhlen, nicht.** Das Gerät selbst ist durch Gesetz und Produktnorm begrenzt: Die vereinfachte Regelung in § 8 Abs. 5a EEG gilt bis 800 VA Wechselrichterleistung und 2 kW installierte Modulleistung, die Produktnorm DIN VDE V 0126-95 erlaubt mit normalem Haushaltsstecker bis zu 960 W Modulleistung und mit einem speziellen Energiestecker, den ein Elektriker installiert, bis zu 2.000 Wp. Der Betreiber meldet das Gerät selbst im Marktstammdatenregister an (fünf technische Angaben); seit dem Solarpaket I (Mai 2024) muss der Netzbetreiber nicht mehr direkt informiert werden.',
           '**Für Mieter heißt das praktisch: schriftlich anfragen, das Gerät und die Befestigungsart benennen, anbieten, sich an angemessene Montageregeln zu halten, und die Antwort aufbewahren.** Wird die Zustimmung ohne Begründung verweigert, können Verbraucherzentralen und Mietervereine helfen. Dies sind allgemeine Informationen, keine Rechtsberatung.',
           '**Die Bedingungen, die der VDIV als grundsätzlich zulässig aufführt, sind eng und konkret:** Nachweis einer privaten Haftpflichtversicherung, normgerechte Komponenten, fachgerechte Installation, Anmeldung und Rückbau beim Auszug. Ein echter Sicherheitsmangel kann eine Ablehnung rechtfertigen; die oben berichteten Niederlagen auf Mieterseite betrafen außen aufgehängte oder über das Geländer ragende Module, beschreiben Sie die Befestigungsart in Ihrer Anfrage daher genau. Dies sind allgemeine Informationen, keine Rechtsberatung.',
         ],
@@ -674,7 +674,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Welche Grenzen gelten für ein Steckersolargerät in Deutschland?',
-            a: 'Die EEG-Definition erlaubt bis zu 800 W Wechselrichterleistung und 2.000 W Modulleistung. Die Produktnorm DIN VDE V 0126-95 erlaubt mit normalem Haushaltsstecker bis zu 960 W Modulleistung und mit einem speziellen Energiestecker, den ein Elektriker installiert, bis zu 2.000 Wp. Die Norm deckt Geräte mit Speicher nicht ab.',
+            a: 'Die vereinfachte Regelung in § 8 Abs. 5a EEG gilt bis 800 VA Wechselrichterleistung und 2 kW installierte Modulleistung. Die Produktnorm DIN VDE V 0126-95 erlaubt mit normalem Haushaltsstecker bis zu 960 W Modulleistung und mit einem speziellen Energiestecker, den ein Elektriker installiert, bis zu 2.000 Wp. Die Norm deckt Geräte mit Speicher nicht ab.',
           },
           {
             q: 'Welche Bedingungen darf ein Vermieter an ein Balkonkraftwerk knüpfen?',
@@ -706,7 +706,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro: 'En Alemania, los inquilinos y los copropietarios tienen desde el 17 de octubre de 2024 un derecho legal a los dispositivos solares plug-in («Steckersolargeräte»), lo que desplaza la pregunta del arrendador de «¿puedo?» a «¿cómo y con qué condiciones?». Esta página explica lo que dice la ley, lo que pueden exigir los arrendadores y las comunidades de propietarios, cómo ha gestionado las solicitudes un gran arrendador (Vonovia) y lo que la directiva europea de edificios exige y no exige. Es información general sobre Alemania, no asesoramiento jurídico.',
     metaDescription: 'Desde octubre de 2024, en Alemania inquilinos y copropietarios pueden reclamar un dispositivo solar plug-in. Qué pueden exigir los arrendadores y la EPBD.',
     publishDate: '2026-07-18',
-    dateModified: '2026-10-31',
+    dateModified: '2026-12-18',
     readTime: '5 min de lectura',
     educationalLevel: 'Beginner',
     audience: 'Arrendadores, administradores de propiedades, asociaciones de vivienda e inquilinos en Alemania que evalúan la energía solar plug-in',
@@ -795,7 +795,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'landlord-rules',
         title: 'Qué pueden exigir arrendadores y comunidades, y qué deben hacer los inquilinos',
         content: [
-          '**Se admiten reglas sobre cómo se monta el dispositivo; no se admiten las que vacían el derecho.** El propio dispositivo está limitado por la ley y la norma de producto: la definición de la EEG permite hasta 800 W de potencia del inversor y 2.000 W de módulos, mientras que la norma de producto DIN VDE V 0126-95 permite hasta 960 W de módulos con un enchufe doméstico normal y hasta 2.000 Wp con un enchufe de energía especial instalado por un electricista. El operador registra el dispositivo en el Marktstammdatenregister (cinco datos técnicos); desde el Solarpaket I (mayo de 2024) ya no hace falta informar directamente al gestor de red.',
+          '**Se admiten reglas sobre cómo se monta el dispositivo; no se admiten las que vacían el derecho.** El propio dispositivo está limitado por la ley y la norma de producto: la conexión simplificada del § 8(5a) EEG cubre hasta 800 VA de potencia del inversor y 2 kW de potencia instalada en módulos, mientras que la norma de producto DIN VDE V 0126-95 permite hasta 960 W de módulos con un enchufe doméstico normal y hasta 2.000 Wp con un enchufe de energía especial instalado por un electricista. El operador registra el dispositivo en el Marktstammdatenregister (cinco datos técnicos); desde el Solarpaket I (mayo de 2024) ya no hace falta informar directamente al gestor de red.',
           '**Para los inquilinos, la secuencia práctica es preguntar por escrito, nombrar el dispositivo y el método de montaje, ofrecerse a seguir reglas de montaje razonables y conservar la respuesta.** Si se deniega el consentimiento sin motivo, las asociaciones de consumidores y de inquilinos pueden ayudar. Es información general, no asesoramiento jurídico.',
           '**Las condiciones que la VDIV enumera como generalmente admisibles son acotadas y concretas:** prueba de un seguro privado de responsabilidad civil, componentes conformes a la norma, instalación adecuada, registro y retirada al mudarse. Un defecto real de seguridad puede justificar una negativa; las derrotas de inquilinos descritas arriba afectaban a módulos colgados por fuera o que sobresalían de la barandilla, así que describe con precisión el método de montaje en tu solicitud. Es información general, no asesoramiento jurídico.',
         ],
@@ -904,7 +904,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Qué límites se aplican a un dispositivo solar plug-in en Alemania?',
-            a: 'La definición de la EEG permite hasta 800 W de potencia del inversor y 2.000 W de módulos. La norma de producto DIN VDE V 0126-95 permite hasta 960 W de módulos con un enchufe doméstico normal y hasta 2.000 Wp con un enchufe de energía especial instalado por un electricista. La norma no cubre dispositivos con almacenamiento.',
+            a: 'La conexión simplificada del § 8(5a) EEG cubre hasta 800 VA de potencia del inversor y 2 kW de potencia instalada en módulos. La norma de producto DIN VDE V 0126-95 permite hasta 960 W de módulos con un enchufe doméstico normal y hasta 2.000 Wp con un enchufe de energía especial instalado por un electricista. La norma no cubre dispositivos con almacenamiento.',
           },
           {
             q: '¿Qué condiciones puede imponer un arrendador a la energía solar de balcón?',
@@ -936,7 +936,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro: 'En Allemagne, les locataires et les copropriétaires disposent depuis le 17 octobre 2024 d\'un droit légal aux appareils solaires plug-in (« Steckersolargeräte »), ce qui fait passer la question du bailleur de « puis-je ? » à « comment et à quelles conditions ? ». Cette page explique ce que dit la loi, ce que les bailleurs et les copropriétés peuvent exiger, comment un grand bailleur (Vonovia) a traité les demandes, et ce que la directive européenne sur les bâtiments exige ou non. Ce sont des informations générales sur l\'Allemagne, pas un conseil juridique.',
     metaDescription: 'Depuis octobre 2024, locataires et copropriétaires allemands ont droit à un appareil solaire plug-in. Ce que les bailleurs peuvent exiger, et l\'EPBD.',
     publishDate: '2026-07-18',
-    dateModified: '2026-10-31',
+    dateModified: '2026-12-18',
     readTime: '5 min de lecture',
     educationalLevel: 'Beginner',
     audience: 'Bailleurs, gestionnaires immobiliers, organismes de logement et locataires en Allemagne évaluant le solaire plug-in',
@@ -1025,7 +1025,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'landlord-rules',
         title: 'Ce que bailleurs et copropriétés peuvent exiger, et ce que les locataires doivent faire',
         content: [
-          '**Les règles sur la fixation de l\'appareil sont admises ; celles qui vident le droit de sa substance ne le sont pas.** L\'appareil lui-même est limité par la loi et la norme produit : la définition de l\'EEG autorise jusqu\'à 800 W de puissance d\'onduleur et 2 000 W de modules, tandis que la norme produit DIN VDE V 0126-95 autorise jusqu\'à 960 W de modules avec une prise domestique normale et jusqu\'à 2 000 Wp avec une prise énergie spéciale installée par un électricien. L\'exploitant déclare lui-même l\'appareil dans le Marktstammdatenregister (cinq données techniques) ; depuis le Solarpaket I (mai 2024), le gestionnaire de réseau n\'a plus à être informé directement.',
+          '**Les règles sur la fixation de l\'appareil sont admises ; celles qui vident le droit de sa substance ne le sont pas.** L\'appareil lui-même est limité par la loi et la norme produit : le raccordement simplifié du § 8 (5a) EEG couvre jusqu\'à 800 VA de puissance d\'onduleur et 2 kW de puissance installée en modules, tandis que la norme produit DIN VDE V 0126-95 autorise jusqu\'à 960 W de modules avec une prise domestique normale et jusqu\'à 2 000 Wp avec une prise énergie spéciale installée par un électricien. L\'exploitant déclare lui-même l\'appareil dans le Marktstammdatenregister (cinq données techniques) ; depuis le Solarpaket I (mai 2024), le gestionnaire de réseau n\'a plus à être informé directement.',
           '**Pour les locataires, la marche à suivre pratique est de demander par écrit, de nommer l\'appareil et le mode de fixation, de proposer de suivre des règles de fixation raisonnables et de conserver la réponse.** Si l\'accord est refusé sans motif, les associations de consommateurs et de locataires peuvent aider. Ce sont des informations générales, pas un conseil juridique.',
           '**Les conditions que la VDIV cite comme généralement admissibles sont étroites et concrètes :** preuve d\'une assurance responsabilité civile privée, composants conformes à la norme, installation correcte, enregistrement et dépose au départ. Un véritable défaut de sécurité peut justifier un refus ; les échecs de locataires rapportés ci-dessus concernaient des modules accrochés à l\'extérieur ou dépassant au-dessus du garde-corps, décrivez donc précisément le mode de fixation dans votre demande. Ce sont des informations générales, pas un conseil juridique.',
         ],
@@ -1134,7 +1134,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Quelles limites s\'appliquent à un appareil solaire plug-in en Allemagne ?',
-            a: 'La définition de l\'EEG autorise jusqu\'à 800 W de puissance d\'onduleur et 2 000 W de modules. La norme produit DIN VDE V 0126-95 autorise jusqu\'à 960 W de modules avec une prise domestique normale et jusqu\'à 2 000 Wp avec une prise énergie spéciale installée par un électricien. La norme ne couvre pas les appareils avec stockage.',
+            a: 'Le raccordement simplifié du § 8 (5a) EEG couvre jusqu\'à 800 VA de puissance d\'onduleur et 2 kW de puissance installée en modules. La norme produit DIN VDE V 0126-95 autorise jusqu\'à 960 W de modules avec une prise domestique normale et jusqu\'à 2 000 Wp avec une prise énergie spéciale installée par un électricien. La norme ne couvre pas les appareils avec stockage.',
           },
           {
             q: 'Quelles conditions un bailleur peut-il poser au solaire de balcon ?',
@@ -1166,7 +1166,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro: 'ドイツでは、2024年10月17日から、借主と区分所有者にプラグイン式ソーラー機器（「Steckersolargeräte」）を求める法的な権利があります。これにより、貸主にとっての問いは「設置してよいか」から「どのような条件で、どう設置するか」に移りました。このページでは、法律の内容、貸主や管理組合が求めてよいこと、大手貸主（Vonovia）の対応、EUの建築物指令が求めていること・求めていないことを説明します。ドイツに関する一般的な情報であり、法的助言ではありません。',
     metaDescription: '2024年10月以降、ドイツの借主と区分所有者はプラグイン式ソーラー機器を求める権利があります。貸主が求められることと、EU指令EPBDの内容を解説。',
     publishDate: '2026-07-18',
-    dateModified: '2026-10-31',
+    dateModified: '2026-12-18',
     readTime: '5分で読める',
     educationalLevel: 'Beginner',
     audience: 'プラグイン式ソーラーを検討しているドイツの貸主、不動産管理者、住宅会社、借主',
@@ -1251,7 +1251,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'landlord-rules',
         title: '貸主・管理組合が求められることと、借主がすべきこと',
         content: [
-          '**機器の取り付け方法に関するルールは認められますが、権利を空洞化させるルールは認められません。** 機器そのものは法律と製品規格で制限されています。EEGの定義ではインバーター出力は最大800 W、モジュールは2,000 Wまでです。製品規格DIN VDE V 0126-95では、通常の家庭用プラグでモジュール最大960 W、電気技術者が設置する専用エネルギープラグで最大2,000 Wpまで認められます。運転者はMarktstammdatenregisterに機器を自分で登録します（技術情報5項目）。Solarpaket I（2024年5月）以降、系統事業者に直接通知する必要はなくなりました。',
+          '**機器の取り付け方法に関するルールは認められますが、権利を空洞化させるルールは認められません。** 機器そのものは法律と製品規格で制限されています。EEG第8条第5a項の簡易接続は、インバーター出力800 VA以下、モジュールの設置出力2 kW以下が対象です。製品規格DIN VDE V 0126-95では、通常の家庭用プラグでモジュール最大960 W、電気技術者が設置する専用エネルギープラグで最大2,000 Wpまで認められます。運転者はMarktstammdatenregisterに機器を自分で登録します（技術情報5項目）。Solarpaket I（2024年5月）以降、系統事業者に直接通知する必要はなくなりました。',
           '**借主にとっての実際の手順は、書面で申し出る、機器と取り付け方法を明示する、合理的な取り付けルールに従うと申し出る、回答を保管する、の4つです。** 理由なく同意が拒否された場合は、消費者相談センターや借家人団体が支援してくれます。これは一般的な情報であり、法的助言ではありません。',
           '**VDIVが一般に認められる条件として挙げているものは、限定的で具体的です。** 個人賠償責任保険の証明、規格適合部品、適切な設置、登録、退去時の撤去です。実際の安全上の欠陥があれば拒否の理由になり得ます。上で報じた借主側の敗訴事例は、外側に掛けたモジュールや手すりより上に出たモジュールに関するものでしたので、申請では取り付け方法を正確に説明してください。これは一般的な情報であり、法的助言ではありません。',
         ],
@@ -1360,7 +1360,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'ドイツでプラグイン式ソーラー機器にはどのような上限がありますか？',
-            a: 'EEGの定義ではインバーター出力は最大800 W、モジュールは2,000 Wまでです。製品規格DIN VDE V 0126-95では、通常の家庭用プラグでモジュール最大960 W、電気技術者が設置する専用エネルギープラグで最大2,000 Wpまで認められます。この規格は蓄電池付きの機器を対象としていません。',
+            a: 'EEG第8条第5a項の簡易接続は、インバーター出力800 VA以下、モジュールの設置出力2 kW以下が対象です。製品規格DIN VDE V 0126-95では、通常の家庭用プラグでモジュール最大960 W、電気技術者が設置する専用エネルギープラグで最大2,000 Wpまで認められます。この規格は蓄電池付きの機器を対象としていません。',
           },
           {
             q: '貸主はバルコニーソーラーにどのような条件を付けられますか。',
@@ -1392,7 +1392,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro: '독일에서는 세입자와 구분소유자가 2024년 10월 17일부터 플러그인 태양광 장치("Steckersolargeräte")를 요구할 법적 권리를 갖습니다. 이로써 임대인의 질문은 "설치해도 되는가"에서 "어떤 조건으로, 어떻게 하는가"로 옮겨 갔습니다. 이 글은 법이 정하는 내용, 임대인과 관리조합이 요구할 수 있는 것, 대형 임대인(Vonovia)의 대응, EU 건축물 지침이 요구하는 것과 요구하지 않는 것을 설명합니다. 독일에 관한 일반 정보이며 법률 자문이 아닙니다.',
     metaDescription: '2024년 10월부터 독일 세입자와 구분소유자는 플러그인 태양광 장치를 요구할 수 있습니다. 임대인이 요구할 수 있는 것과 EU EPBD의 내용을 정리합니다.',
     publishDate: '2026-07-18',
-    dateModified: '2026-10-31',
+    dateModified: '2026-12-18',
     readTime: '5분 읽기',
     educationalLevel: 'Beginner',
     audience: '플러그인 태양광을 검토하는 독일의 임대인, 부동산 관리자, 주택협회, 세입자',
@@ -1477,7 +1477,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'landlord-rules',
         title: '임대인과 관리조합이 요구할 수 있는 것, 세입자가 할 일',
         content: [
-          '**장치를 설치하는 방식에 대한 규칙은 허용되지만, 권리를 공동화하는 규칙은 허용되지 않습니다.** 장치 자체는 법과 제품 표준으로 제한됩니다. EEG 정의는 인버터 출력 최대 800 W, 모듈 2,000 W까지를 허용하고, 제품 표준 DIN VDE V 0126-95는 일반 가정용 플러그에서 모듈 최대 960 W, 전기기술자가 설치하는 특수 에너지 플러그에서 최대 2,000 Wp를 허용합니다. 운영자는 Marktstammdatenregister에 직접 장치를 등록합니다(기술 정보 5가지). Solarpaket I(2024년 5월) 이후 전력망 사업자에 직접 알릴 필요는 없습니다.',
+          '**장치를 설치하는 방식에 대한 규칙은 허용되지만, 권리를 공동화하는 규칙은 허용되지 않습니다.** 장치 자체는 법과 제품 표준으로 제한됩니다. EEG 제8조 5a항의 간소화 연결은 인버터 출력 800 VA 이하, 모듈 설치 용량 2 kW 이하에 적용되고, 제품 표준 DIN VDE V 0126-95는 일반 가정용 플러그에서 모듈 최대 960 W, 전기기술자가 설치하는 특수 에너지 플러그에서 최대 2,000 Wp를 허용합니다. 운영자는 Marktstammdatenregister에 직접 장치를 등록합니다(기술 정보 5가지). Solarpaket I(2024년 5월) 이후 전력망 사업자에 직접 알릴 필요는 없습니다.',
           '**세입자의 실무 순서는 서면으로 요청하고, 장치와 설치 방식을 명시하고, 합리적인 설치 규칙을 따르겠다고 제안하고, 답변을 보관하는 것입니다.** 이유 없이 동의가 거부되면 소비자 상담센터와 세입자 단체가 도움을 줄 수 있습니다. 이는 일반 정보이며 법률 자문이 아닙니다.',
           '**VDIV가 일반적으로 허용되는 조건으로 꼽는 것은 한정적이고 구체적입니다.** 개인 배상책임보험 증빙, 규격에 맞는 부품, 적절한 설치, 등록, 퇴거 시 철거입니다. 실제 안전상 결함이 있으면 거부의 근거가 될 수 있습니다. 위에서 보도한 세입자 패소 사례는 바깥쪽에 걸었거나 난간 위로 튀어나온 모듈에 관한 것이었으므로, 신청서에 설치 방식을 정확히 기재하시기 바랍니다. 이는 일반 정보이며 법률 자문이 아닙니다.',
         ],
@@ -1586,7 +1586,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '독일에서 플러그인 태양광 장치에는 어떤 한도가 적용됩니까?',
-            a: 'EEG 정의는 인버터 출력 최대 800 W, 모듈 2,000 W까지를 허용합니다. 제품 표준 DIN VDE V 0126-95는 일반 가정용 플러그에서 모듈 최대 960 W, 전기기술자가 설치하는 특수 에너지 플러그에서 최대 2,000 Wp를 허용합니다. 이 표준은 저장장치가 포함된 장치를 다루지 않습니다.',
+            a: 'EEG 제8조 5a항의 간소화 연결은 인버터 출력 800 VA 이하, 모듈 설치 용량 2 kW 이하에 적용됩니다. 제품 표준 DIN VDE V 0126-95는 일반 가정용 플러그에서 모듈 최대 960 W, 전기기술자가 설치하는 특수 에너지 플러그에서 최대 2,000 Wp를 허용합니다. 이 표준은 저장장치가 포함된 장치를 다루지 않습니다.',
           },
           {
             q: '임대인은 발코니 태양광에 어떤 조건을 붙일 수 있나요?',
@@ -1618,7 +1618,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro: 'Na Alemanha, inquilinos e condôminos têm desde 17 de outubro de 2024 um direito legal a dispositivos solares plug-in ("Steckersolargeräte"), o que desloca a pergunta do locador de "posso?" para "como e em que condições?". Esta página explica o que diz a lei, o que locadores e comunidades de proprietários podem exigir, como um grande locador (Vonovia) tratou os pedidos e o que a diretiva europeia de edifícios exige ou não exige. São informações gerais sobre a Alemanha, não aconselhamento jurídico.',
     metaDescription: 'Desde outubro de 2024, inquilinos e condôminos alemães podem reivindicar um dispositivo solar plug-in. O que locadores podem exigir e o que diz a EPBD.',
     publishDate: '2026-07-18',
-    dateModified: '2026-10-31',
+    dateModified: '2026-12-18',
     readTime: '5 min de leitura',
     educationalLevel: 'Beginner',
     audience: 'Locadores, administradores de imóveis, associações habitacionais e inquilinos na Alemanha avaliando solar plug-in',
@@ -1707,7 +1707,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'landlord-rules',
         title: 'O que locadores e comunidades podem exigir, e o que inquilinos devem fazer',
         content: [
-          '**Regras sobre como o dispositivo é fixado são permitidas; regras que esvaziam o direito não são.** O próprio dispositivo é limitado pela lei e pela norma de produto: a definição da EEG permite até 800 W de potência do inversor e 2.000 W de módulos, enquanto a norma de produto DIN VDE V 0126-95 permite até 960 W de módulos com uma tomada doméstica normal e até 2.000 Wp com uma tomada de energia especial instalada por um eletricista. O operador registra o dispositivo no Marktstammdatenregister (cinco dados técnicos); desde o Solarpaket I (maio de 2024), a operadora de rede não precisa mais ser informada diretamente.',
+          '**Regras sobre como o dispositivo é fixado são permitidas; regras que esvaziam o direito não são.** O próprio dispositivo é limitado pela lei e pela norma de produto: a ligação simplificada do § 8(5a) da EEG abrange até 800 VA de potência do inversor e 2 kW de potência instalada em módulos, enquanto a norma de produto DIN VDE V 0126-95 permite até 960 W de módulos com uma tomada doméstica normal e até 2.000 Wp com uma tomada de energia especial instalada por um eletricista. O operador registra o dispositivo no Marktstammdatenregister (cinco dados técnicos); desde o Solarpaket I (maio de 2024), a operadora de rede não precisa mais ser informada diretamente.',
           '**Para inquilinos, a sequência prática é perguntar por escrito, nomear o dispositivo e o método de fixação, oferecer-se para seguir regras razoáveis de fixação e guardar a resposta.** Se o consentimento for recusado sem motivo, centros de defesa do consumidor e associações de inquilinos podem ajudar. São informações gerais, não aconselhamento jurídico.',
           '**As condições que a VDIV lista como em geral admissíveis são restritas e concretas:** comprovante de seguro privado de responsabilidade civil, componentes em conformidade com a norma, instalação adequada, registro e remoção na saída. Um defeito real de segurança pode justificar a recusa; as derrotas de inquilinos relatadas acima envolviam módulos pendurados do lado de fora ou acima do guarda-corpo, por isso descreva com precisão o método de fixação no seu pedido. São informações gerais, não aconselhamento jurídico.',
         ],
@@ -1816,7 +1816,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Quais limites se aplicam a um dispositivo solar plug-in na Alemanha?',
-            a: 'A definição da EEG permite até 800 W de potência do inversor e 2.000 W de módulos. A norma de produto DIN VDE V 0126-95 permite até 960 W de módulos com uma tomada doméstica normal e até 2.000 Wp com uma tomada de energia especial instalada por um eletricista. A norma não cobre dispositivos com armazenamento.',
+            a: 'A ligação simplificada do § 8(5a) da EEG abrange até 800 VA de potência do inversor e 2 kW de potência instalada em módulos. A norma de produto DIN VDE V 0126-95 permite até 960 W de módulos com uma tomada doméstica normal e até 2.000 Wp com uma tomada de energia especial instalada por um eletricista. A norma não cobre dispositivos com armazenamento.',
           },
           {
             q: 'Que condições um locador pode impor à energia solar de varanda?',
@@ -1848,7 +1848,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro: '在德国，租户和业主自2024年10月17日起依法有权要求安装插拔式光伏设备（“Steckersolargeräte”），这使房东的问题从“我可以吗？”变成了“怎么装、条件是什么？”。本页说明法律规定了什么、房东和业主委员会可以提出哪些要求、大型房东（Vonovia）如何处理申请，以及欧盟建筑指令要求和不要求什么。以下是关于德国的一般信息，不构成法律建议。',
     metaDescription: '2024年10月起，德国租户和业主有权要求安装插拔式光伏设备。房东可提出哪些要求、法院目前如何裁判，欧盟EPBD指令是否要求房东安装，以及租户的实际做法。',
     publishDate: '2026-07-18',
-    dateModified: '2026-10-31',
+    dateModified: '2026-12-18',
     readTime: '阅读约5分钟',
     educationalLevel: 'Beginner',
     audience: '正在评估插拔式光伏的德国房东、物业管理人员、住房协会和租户',
@@ -1933,7 +1933,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'landlord-rules',
         title: '房东和业主委员会可以提出哪些要求，租户该怎么做',
         content: [
-          '**关于设备安装方式的规则是允许的；使该权利落空的规则则不允许。** 设备本身受法律和产品标准限制：EEG的定义允许逆变器输出最高800 W、组件最高2,000 W；产品标准DIN VDE V 0126-95在使用普通家用插头时允许组件最高960 W，使用由电工安装的专用能源插头时最高2,000 Wp。运营者自行在Marktstammdatenregister中登记设备（五项技术信息）；自Solarpaket I（2024年5月）起，无需再直接通知电网运营商。',
+          '**关于设备安装方式的规则是允许的；使该权利落空的规则则不允许。** 设备本身受法律和产品标准限制：EEG第8条第5a款的简化接入适用于逆变器输出不超过800 VA、组件装机功率不超过2 kW的设备；产品标准DIN VDE V 0126-95在使用普通家用插头时允许组件最高960 W，使用由电工安装的专用能源插头时最高2,000 Wp。运营者自行在Marktstammdatenregister中登记设备（五项技术信息）；自Solarpaket I（2024年5月）起，无需再直接通知电网运营商。',
           '**对租户而言，实际步骤是：书面提出申请，说明设备和安装方式，表示愿意遵守合理的安装规则，并保存答复。** 如果无理由被拒绝，消费者咨询中心和租户协会可以提供帮助。以上为一般信息，不构成法律建议。',
           '**VDIV列为一般可接受的条件范围狭窄且具体：** 个人责任险证明、符合标准的部件、规范安装、登记以及搬离时拆除。确实存在的安全缺陷可以成为拒绝的理由；上文报道的租户败诉案件涉及挂在外侧或高出栏杆的组件，因此请在申请中准确说明安装方式。以上为一般性信息，不构成法律意见。',
         ],
@@ -2042,7 +2042,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '德国的插拔式光伏设备适用哪些上限？',
-            a: 'EEG的定义允许逆变器输出最高800 W、组件最高2,000 W。产品标准DIN VDE V 0126-95在使用普通家用插头时允许组件最高960 W，使用由电工安装的专用能源插头时最高2,000 Wp。该标准不涵盖带储能的设备。',
+            a: 'EEG第8条第5a款的简化接入适用于逆变器输出不超过800 VA、组件装机功率不超过2 kW的设备。产品标准DIN VDE V 0126-95在使用普通家用插头时允许组件最高960 W，使用由电工安装的专用能源插头时最高2,000 Wp。该标准不涵盖带储能的设备。',
           },
           {
             q: '房东可以对阳台光伏附加哪些条件？',

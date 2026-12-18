@@ -18,7 +18,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/tolaria-review-hero-en.webp',
     title: 'Tolaria Review: Open-Source Markdown Notes with Git and AI Agents',
     seoTitle: 'Tolaria App Review: Markdown Notes with Git, MCP and AI',
-    intro: 'Tolaria, made by Refactoring founder Luca, is a free and open-source desktop app that keeps Markdown notes as plain files in a Git-backed vault and can hand them to AI coding agents or to local and hosted models. This review is based on the project\'s [website](https://tolaria.md), documentation and GitHub repository, checked on 18 December 2026; PromptQuorum has not tested the app hands-on.',
+    intro: 'Tolaria, made by Refactoring founder Luca, is a free and open-source desktop app that keeps Markdown notes as plain files in a Git-backed vault and can hand them to AI coding agents or to local and hosted models. This review is based on the project\'s [website](https://tolaria.md), documentation and GitHub repository; PromptQuorum has not tested the app hands-on.',
     metaDescription: 'Tolaria app review: free open-source Markdown notes with Git, MCP and AI agents. Mac, Windows, Linux, iOS beta; source on GitHub. Not tested by us.',
     twitterDescription: 'Tolaria review: plain Markdown files, an integrated Git client and AI agents or local models on top. Free and open source; what the sources confirm and what they do not.',
     audience: 'Note-takers, researchers and developers who want a local-first Markdown notes app with AI help and need to know what the sources confirm, what the project only claims and what it costs.',
@@ -139,7 +139,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'This review is based on the website, documentation and GitHub repository, checked on 18 December 2026. PromptQuorum has not installed or benchmarked the app, so speed, stability and AI results are not assessed.',
+            text: 'This review is based on the website, documentation and GitHub repository. PromptQuorum has not installed or benchmarked the app, so speed, stability and AI results are not assessed.',
           },
         ],
       },
@@ -334,7 +334,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Key difference': 'Self-hosted notes with RAG search through a configured LLM provider; Tolaria is a desktop app on local files',
           },
         ],
-        note: 'SiYuan and Blinko are in the PromptQuorum directory. Obsidian\'s pricing page lists Sync from 4 US dollars per user and month, billed annually (checked 18 December 2026). Confirm each app\'s current price, license and platforms with its maker.',
+        note: 'SiYuan and Blinko are in the PromptQuorum directory. Obsidian\'s pricing page lists Sync from 4 US dollars per user and month, billed annually. Confirm each app\'s current price, license and platforms with its maker.',
       },
       faq: {
         id: 'faq',
@@ -383,12 +383,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Sources',
         items: [
-          '[Tolaria website](https://tolaria.md) — feature overview, AI paths, license and links, checked 18 December 2026.',
-          '[Tolaria download page](https://tolaria.md/download/) — platforms and Windows signing note, checked 18 December 2026.',
+          '[Tolaria website](https://tolaria.md) — feature overview, AI paths, license and links.',
+          '[Tolaria download page](https://tolaria.md/download/) — platforms and Windows signing note.',
           '[Tolaria on GitHub](https://github.com/refactoringhq/tolaria) — README, documentation, release channels and telemetry design note; latest commit on 18 December 2026.',
-          '[Stable release v2026-12-04](https://github.com/refactoringhq/tolaria/releases/tag/v2026-12-04) — installer files and release date, checked 18 December 2026.',
-          '[Tolaria privacy policy](https://tolaria.md/privacy) — Android app only, last updated 15 December 2026, checked 18 December 2026.',
-          '[Obsidian pricing](https://obsidian.md/pricing) and [license overview](https://obsidian.md/license) — used for the comparison, checked 18 December 2026.',
+          '[Stable release v2026-12-04](https://github.com/refactoringhq/tolaria/releases/tag/v2026-12-04) — installer files and release date.',
+          '[Tolaria privacy policy](https://tolaria.md/privacy) — Android app only, last updated 15 December 2026.',
+          '[Obsidian pricing](https://obsidian.md/pricing) and [license overview](https://obsidian.md/license) — used for the comparison.',
         ],
       },
       relatedReading: {
@@ -486,7 +486,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/tolaria-review-hero-de.webp',
     title: 'Tolaria-Rezension: Open-Source-Markdown-Notizen mit Git und KI-Agenten',
     seoTitle: 'Tolaria-App: Markdown-Notizen mit Git, MCP und KI',
-    intro: 'Tolaria ist eine kostenlose Open-Source-Desktop-App von Luca, dem Gründer von Refactoring, die Markdown-Notizen als einfache Dateien in einem Git-Tresor (Vault) verwaltet und sie an KI-Coding-Agenten oder an lokale und gehostete Modelle weitergeben kann. Diese Rezension stützt sich auf die [Website](https://tolaria.md), die Dokumentation und das GitHub-Repository des Projekts, geprüft am 18. Dezember 2026; PromptQuorum hat die App nicht selbst getestet.',
+    intro: 'Tolaria ist eine kostenlose Open-Source-Desktop-App von Luca, dem Gründer von Refactoring, die Markdown-Notizen als einfache Dateien in einem Git-Tresor (Vault) verwaltet und sie an KI-Coding-Agenten oder an lokale und gehostete Modelle weitergeben kann. Diese Rezension stützt sich auf die [Website](https://tolaria.md), die Dokumentation und das GitHub-Repository des Projekts; PromptQuorum hat die App nicht selbst getestet.',
     metaDescription: 'Tolaria-App: kostenlose Markdown-Notizen mit Git, MCP und KI-Agenten. Download für Mac, Windows und Linux, iOS-Beta. Von uns nicht selbst getestet.',
     twitterDescription: 'Tolaria-Rezension: einfache Markdown-Dateien, ein eingebauter Git-Client und darüber KI-Agenten oder lokale Modelle. Kostenlos und quelloffen; was die Quellen bestätigen und was nicht.',
     audience: 'Notizenschreiber, Forschende und Entwickler, die eine lokale Markdown-Notiz-App mit KI-Unterstützung suchen und wissen müssen, was die Quellen bestätigen, was das Projekt nur behauptet und was die App kostet.',
@@ -605,7 +605,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'Diese Rezension basiert auf Website, Dokumentation und GitHub-Repository, geprüft am 18. Dezember 2026. PromptQuorum hat die App weder installiert noch gemessen; Geschwindigkeit, Stabilität und KI-Ergebnisse werden daher nicht bewertet.',
+            text: 'Diese Rezension basiert auf Website, Dokumentation und GitHub-Repository. PromptQuorum hat die App weder installiert noch gemessen; Geschwindigkeit, Stabilität und KI-Ergebnisse werden daher nicht bewertet.',
           },
         ],
       },
@@ -800,7 +800,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Wichtigster Unterschied': 'Selbst gehostete Notizen mit RAG-Suche über einen eingerichteten LLM-Anbieter; Tolaria ist eine Desktop-App auf lokalen Dateien',
           },
         ],
-        note: 'SiYuan und Blinko stehen im PromptQuorum-Verzeichnis. Laut Preisseite kostet Obsidian Sync ab 4 US-Dollar je Nutzer und Monat bei jährlicher Abrechnung (geprüft am 18. Dezember 2026). Prüfen Sie Preis, Lizenz und Plattformen jeder App beim Hersteller.',
+        note: 'SiYuan und Blinko stehen im PromptQuorum-Verzeichnis. Laut Preisseite kostet Obsidian Sync ab 4 US-Dollar je Nutzer und Monat bei jährlicher Abrechnung. Prüfen Sie Preis, Lizenz und Plattformen jeder App beim Hersteller.',
       },
       faq: {
         id: 'faq',
@@ -849,12 +849,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Quellen',
         items: [
-          '[Website von Tolaria](https://tolaria.md) — Funktionsüberblick, KI-Wege, Lizenz und Links, geprüft am 18. Dezember 2026.',
-          '[Download-Seite von Tolaria](https://tolaria.md/download/) — Plattformen und Hinweis zur Windows-Signatur, geprüft am 18. Dezember 2026.',
+          '[Website von Tolaria](https://tolaria.md) — Funktionsüberblick, KI-Wege, Lizenz und Links.',
+          '[Download-Seite von Tolaria](https://tolaria.md/download/) — Plattformen und Hinweis zur Windows-Signatur.',
           '[Tolaria auf GitHub](https://github.com/refactoringhq/tolaria) — README, Dokumentation, Release-Kanäle und Telemetrie-Entwurfsnotiz; letzter Commit am 18. Dezember 2026.',
-          '[Stable-Release v2026-12-04](https://github.com/refactoringhq/tolaria/releases/tag/v2026-12-04) — Installationsdateien und Veröffentlichungsdatum, geprüft am 18. Dezember 2026.',
-          '[Datenschutzerklärung von Tolaria](https://tolaria.md/privacy) — nur Android-App, zuletzt aktualisiert am 15. Dezember 2026, geprüft am 18. Dezember 2026.',
-          '[Obsidian-Preise](https://obsidian.md/de/pricing) und [Lizenzübersicht](https://obsidian.md/de/license) — für den Vergleich genutzt, geprüft am 18. Dezember 2026.',
+          '[Stable-Release v2026-12-04](https://github.com/refactoringhq/tolaria/releases/tag/v2026-12-04) — Installationsdateien und Veröffentlichungsdatum.',
+          '[Datenschutzerklärung von Tolaria](https://tolaria.md/privacy) — nur Android-App, zuletzt aktualisiert am 15. Dezember 2026.',
+          '[Obsidian-Preise](https://obsidian.md/de/pricing) und [Lizenzübersicht](https://obsidian.md/de/license) — für den Vergleich genutzt.',
         ],
       },
       relatedReading: {
@@ -880,7 +880,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/tolaria-review-hero-es.webp',
     title: 'Reseña de Tolaria: notas Markdown de código abierto con Git y agentes de IA',
     seoTitle: 'Reseña de Tolaria: notas Markdown con Git y agentes IA',
-    intro: 'Tolaria es una aplicación de escritorio gratuita y de código abierto, creada por Luca, fundador de Refactoring, que guarda tus notas Markdown como archivos simples en un vault gestionado con Git y puede entregarlas a agentes de código con IA o a modelos locales y alojados. Esta reseña se basa en el [sitio web](https://tolaria.md), la documentación y el repositorio de GitHub del proyecto, consultados el 18 de diciembre de 2026; PromptQuorum no ha probado la aplicación en la práctica.',
+    intro: 'Tolaria es una aplicación de escritorio gratuita y de código abierto, creada por Luca, fundador de Refactoring, que guarda tus notas Markdown como archivos simples en un vault gestionado con Git y puede entregarlas a agentes de código con IA o a modelos locales y alojados. Esta reseña se basa en el [sitio web](https://tolaria.md), la documentación y el repositorio de GitHub del proyecto; PromptQuorum no ha probado la aplicación en la práctica.',
     metaDescription: 'Reseña de Tolaria: app gratuita de código abierto que guarda notas Markdown como archivos en un vault Git y conecta agentes de IA y modelos. Sin probar.',
     twitterDescription: 'Reseña de Tolaria: archivos Markdown simples, un cliente Git integrado y, encima, agentes de IA o modelos locales. Gratis y de código abierto; qué confirman las fuentes y qué no.',
     audience: 'Personas que toman notas, investigadores y desarrolladores que quieren una app de notas Markdown local con ayuda de IA y necesitan saber qué confirman las fuentes, qué solo afirma el proyecto y cuánto cuesta.',
@@ -996,7 +996,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'Esta reseña se basa en el sitio web, la documentación y el repositorio de GitHub, consultados el 18 de diciembre de 2026. PromptQuorum no ha instalado ni medido la aplicación, así que no se evalúan la velocidad, la estabilidad ni los resultados de la IA.',
+            text: 'Esta reseña se basa en el sitio web, la documentación y el repositorio de GitHub. PromptQuorum no ha instalado ni medido la aplicación, así que no se evalúan la velocidad, la estabilidad ni los resultados de la IA.',
           },
         ],
       },
@@ -1191,7 +1191,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Diferencia clave': 'Notas autoalojadas con búsqueda RAG mediante un proveedor de LLM configurado; Tolaria es una app de escritorio sobre archivos locales',
           },
         ],
-        note: 'SiYuan y Blinko están en el directorio de PromptQuorum. La página de precios de Obsidian indica Sync desde 4 dólares estadounidenses por usuario y mes con facturación anual (consultado el 18 de diciembre de 2026). Confirma precio, licencia y plataformas de cada app con su creador.',
+        note: 'SiYuan y Blinko están en el directorio de PromptQuorum. La página de precios de Obsidian indica Sync desde 4 dólares estadounidenses por usuario y mes con facturación anual. Confirma precio, licencia y plataformas de cada app con su creador.',
       },
       faq: {
         id: 'faq',
@@ -1240,12 +1240,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Fuentes',
         items: [
-          '[Sitio web de Tolaria](https://tolaria.md) — resumen de funciones, vías de IA, licencia y enlaces, consultado el 18 de diciembre de 2026.',
-          '[Página de descarga de Tolaria](https://tolaria.md/download/) — plataformas y nota sobre la firma de Windows, consultada el 18 de diciembre de 2026.',
+          '[Sitio web de Tolaria](https://tolaria.md) — resumen de funciones, vías de IA, licencia y enlaces.',
+          '[Página de descarga de Tolaria](https://tolaria.md/download/) — plataformas y nota sobre la firma de Windows.',
           '[Tolaria en GitHub](https://github.com/refactoringhq/tolaria) — README, documentación, canales de publicación y nota de diseño sobre telemetría; último commit el 18 de diciembre de 2026.',
-          '[Versión estable v2026-12-04](https://github.com/refactoringhq/tolaria/releases/tag/v2026-12-04) — archivos de instalación y fecha de publicación, consultada el 18 de diciembre de 2026.',
-          '[Política de privacidad de Tolaria](https://tolaria.md/privacy) — solo la app de Android, actualizada por última vez el 15 de diciembre de 2026, consultada el 18 de diciembre de 2026.',
-          '[Precios de Obsidian](https://obsidian.md/es/pricing) y [resumen de licencias](https://obsidian.md/es/license) — usados para la comparación, consultados el 18 de diciembre de 2026.',
+          '[Versión estable v2026-12-04](https://github.com/refactoringhq/tolaria/releases/tag/v2026-12-04) — archivos de instalación y fecha de publicación.',
+          '[Política de privacidad de Tolaria](https://tolaria.md/privacy) — solo la app de Android, actualizada por última vez el 15 de diciembre de 2026.',
+          '[Precios de Obsidian](https://obsidian.md/es/pricing) y [resumen de licencias](https://obsidian.md/es/license) — usados para la comparación.',
         ],
       },
       relatedReading: {
@@ -1271,7 +1271,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/tolaria-review-hero-fr.webp',
     title: 'Tolaria : avis sur les notes Markdown open source avec Git et IA',
     seoTitle: 'Tolaria : avis sur ces notes Markdown avec Git et IA',
-    intro: 'Tolaria est une application de bureau gratuite et open source, créée par Luca, fondateur de Refactoring, qui conserve vos notes Markdown sous forme de fichiers simples dans un coffre (vault) géré par Git et peut les confier à des agents de code IA ou à des modèles locaux et hébergés. Cet avis s’appuie sur le [site](https://tolaria.md), la documentation et le dépôt GitHub du projet, consultés le 18 décembre 2026 ; PromptQuorum n’a pas testé l’application en pratique.',
+    intro: 'Tolaria est une application de bureau gratuite et open source, créée par Luca, fondateur de Refactoring, qui conserve vos notes Markdown sous forme de fichiers simples dans un coffre (vault) géré par Git et peut les confier à des agents de code IA ou à des modèles locaux et hébergés. Cet avis s’appuie sur le [site](https://tolaria.md), la documentation et le dépôt GitHub du projet ; PromptQuorum n’a pas testé l’application en pratique.',
     metaDescription: 'Avis sur Tolaria : appli gratuite et open source qui garde les notes Markdown en fichiers dans un vault Git et relie agents IA et modèles. Non testée.',
     twitterDescription: 'Avis sur Tolaria : des fichiers Markdown simples, un client Git intégré, puis des agents IA ou des modèles locaux. Gratuit et open source ; ce que les sources confirment ou non.',
     audience: 'Personnes qui prennent des notes, chercheurs et développeurs qui veulent une application de notes Markdown locale avec aide IA et qui doivent savoir ce que les sources confirment, ce que le projet affirme seulement et ce que cela coûte.',
@@ -1387,7 +1387,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'Cet avis s’appuie sur le site, la documentation et le dépôt GitHub, consultés le 18 décembre 2026. PromptQuorum n’a ni installé ni mesuré l’application : rapidité, stabilité et résultats de l’IA ne sont pas évalués.',
+            text: 'Cet avis s’appuie sur le site, la documentation et le dépôt GitHub. PromptQuorum n’a ni installé ni mesuré l’application : rapidité, stabilité et résultats de l’IA ne sont pas évalués.',
           },
         ],
       },
@@ -1582,7 +1582,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Différence clé': 'Notes auto-hébergées avec recherche RAG via un fournisseur de LLM configuré ; Tolaria est une application de bureau sur fichiers locaux',
           },
         ],
-        note: 'SiYuan et Blinko figurent dans l’annuaire PromptQuorum. La page de tarifs d’Obsidian indique Sync à partir de 4 dollars américains par utilisateur et par mois, facturé à l’année (consultée le 18 décembre 2026). Vérifiez le prix, la licence et les plateformes de chaque application auprès de son éditeur.',
+        note: 'SiYuan et Blinko figurent dans l’annuaire PromptQuorum. La page de tarifs d’Obsidian indique Sync à partir de 4 dollars américains par utilisateur et par mois, facturé à l’année. Vérifiez le prix, la licence et les plateformes de chaque application auprès de son éditeur.',
       },
       faq: {
         id: 'faq',
@@ -1631,12 +1631,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Sources',
         items: [
-          '[Site de Tolaria](https://tolaria.md) — aperçu des fonctions, voies d’IA, licence et liens, consulté le 18 décembre 2026.',
-          '[Page de téléchargement de Tolaria](https://tolaria.md/download/) — plateformes et remarque sur la signature Windows, consultée le 18 décembre 2026.',
+          '[Site de Tolaria](https://tolaria.md) — aperçu des fonctions, voies d’IA, licence et liens.',
+          '[Page de téléchargement de Tolaria](https://tolaria.md/download/) — plateformes et remarque sur la signature Windows.',
           '[Tolaria sur GitHub](https://github.com/refactoringhq/tolaria) — README, documentation, canaux de publication et note de conception sur la télémétrie ; dernier commit le 18 décembre 2026.',
-          '[Version stable v2026-12-04](https://github.com/refactoringhq/tolaria/releases/tag/v2026-12-04) — fichiers d’installation et date de publication, consultée le 18 décembre 2026.',
-          '[Politique de confidentialité de Tolaria](https://tolaria.md/privacy) — application Android seulement, mise à jour le 15 décembre 2026, consultée le 18 décembre 2026.',
-          '[Tarifs d’Obsidian](https://obsidian.md/fr/pricing) et [aperçu des licences](https://obsidian.md/fr/license) — utilisés pour la comparaison, consultés le 18 décembre 2026.',
+          '[Version stable v2026-12-04](https://github.com/refactoringhq/tolaria/releases/tag/v2026-12-04) — fichiers d’installation et date de publication.',
+          '[Politique de confidentialité de Tolaria](https://tolaria.md/privacy) — application Android seulement, mise à jour le 15 décembre 2026.',
+          '[Tarifs d’Obsidian](https://obsidian.md/fr/pricing) et [aperçu des licences](https://obsidian.md/fr/license) — utilisés pour la comparaison.',
         ],
       },
       relatedReading: {
@@ -1662,7 +1662,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/tolaria-review-hero-ja.webp',
     title: 'Tolariaレビュー：GitとAIエージェントに対応したオープンソースのMarkdownノートアプリ',
     seoTitle: 'Tolariaレビュー：Git管理のMarkdownノートとAI',
-    intro: 'Tolariaは、Refactoring創業者のLucaが公開している無料のオープンソース・デスクトップアプリです。MarkdownのノートをプレーンなファイルとしてGit管理のvaultに保存し、AIコーディングエージェントやローカル／クラウドのモデルに渡せます。本レビューはプロジェクトの[公式サイト](https://tolaria.md)、ドキュメント、GitHubリポジトリを2026年12月18日に確認した内容に基づいており、PromptQuorumは実機での動作テストを行っていません。',
+    intro: 'Tolariaは、Refactoring創業者のLucaが公開している無料のオープンソース・デスクトップアプリです。MarkdownのノートをプレーンなファイルとしてGit管理のvaultに保存し、AIコーディングエージェントやローカル／クラウドのモデルに渡せます。本レビューはプロジェクトの[公式サイト](https://tolaria.md)、ドキュメント、GitHubリポジトリを確認した内容に基づいており、PromptQuorumは実機での動作テストを行っていません。',
     metaDescription: 'Tolariaレビュー：MarkdownノートをプレーンファイルとしてGit管理のvaultに保存し、AIエージェントやモデルと連携する無料のオープンソースアプリ。未検証。',
     twitterDescription: 'Tolariaレビュー：プレーンなMarkdownファイル、内蔵Gitクライアント、その上にAIエージェントやローカルモデル。無料のオープンソースで、情報源が確認した点と未確認の点。',
     audience: 'AI支援付きのローカル優先Markdownノートアプリを探しているノート利用者、研究者、開発者で、情報源が確認していること、プロジェクトが主張しているだけのこと、費用を知りたい方向けです。',
@@ -1778,7 +1778,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: '本レビューは公式サイト、ドキュメント、GitHubリポジトリを2026年12月18日に確認した内容に基づきます。PromptQuorumはアプリをインストールも計測もしていないため、速度、安定性、AIの結果は評価していません。',
+            text: '本レビューは公式サイト、ドキュメント、GitHubリポジトリを確認した内容に基づきます。PromptQuorumはアプリをインストールも計測もしていないため、速度、安定性、AIの結果は評価していません。',
           },
         ],
       },
@@ -1973,7 +1973,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '主な違い': '設定したLLM提供元を介したRAG検索付きのセルフホスト型ノート。Tolariaはローカルファイル上のデスクトップアプリ',
           },
         ],
-        note: 'SiYuanとBlinkoはPromptQuorumのディレクトリに掲載されています。Obsidianの料金ページでは、Syncは年払いで1ユーザー月額4米ドルからです（2026年12月18日確認）。各アプリの価格、ライセンス、対応プラットフォームは開発元で確認してください。',
+        note: 'SiYuanとBlinkoはPromptQuorumのディレクトリに掲載されています。Obsidianの料金ページでは、Syncは年払いで1ユーザー月額4米ドルからです。各アプリの価格、ライセンス、対応プラットフォームは開発元で確認してください。',
       },
       faq: {
         id: 'faq',
@@ -2022,12 +2022,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: '情報源',
         items: [
-          '[Tolaria公式サイト](https://tolaria.md) — 機能概要、AIの利用経路、ライセンス、リンク。2026年12月18日に確認。',
-          '[Tolariaダウンロードページ](https://tolaria.md/download/) — 対応プラットフォームとWindows署名に関する注記。2026年12月18日に確認。',
+          '[Tolaria公式サイト](https://tolaria.md) — 機能概要、AIの利用経路、ライセンス、リンク。',
+          '[Tolariaダウンロードページ](https://tolaria.md/download/) — 対応プラットフォームとWindows署名に関する注記。',
           '[GitHubのTolaria](https://github.com/refactoringhq/tolaria) — README、ドキュメント、リリースチャンネル、テレメトリの設計メモ。最新コミットは2026年12月18日。',
-          '[安定版リリース v2026-12-04](https://github.com/refactoringhq/tolaria/releases/tag/v2026-12-04) — インストーラーのファイルとリリース日。2026年12月18日に確認。',
-          '[Tolariaプライバシーポリシー](https://tolaria.md/privacy) — Androidアプリのみ対象、最終更新2026年12月15日。2026年12月18日に確認。',
-          '[Obsidianの料金](https://obsidian.md/ja/pricing)と[ライセンス概要](https://obsidian.md/ja/license) — 比較に使用。2026年12月18日に確認。',
+          '[安定版リリース v2026-12-04](https://github.com/refactoringhq/tolaria/releases/tag/v2026-12-04) — インストーラーのファイルとリリース日。',
+          '[Tolariaプライバシーポリシー](https://tolaria.md/privacy) — Androidアプリのみ対象、最終更新2026年12月15日。',
+          '[Obsidianの料金](https://obsidian.md/ja/pricing)と[ライセンス概要](https://obsidian.md/ja/license) — 比較に使用。',
         ],
       },
       relatedReading: {
@@ -2053,7 +2053,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/tolaria-review-hero-pt.webp',
     title: 'Análise do Tolaria: notas Markdown de código aberto com Git e agentes de IA',
     seoTitle: 'Análise do Tolaria: notas Markdown com Git e agentes de IA',
-    intro: 'O Tolaria é um aplicativo de desktop gratuito e de código aberto, criado por Luca, fundador da Refactoring, que guarda suas notas Markdown como arquivos simples em um vault controlado pelo Git e pode entregá-las a agentes de código com IA ou a modelos locais e hospedados. Esta análise se baseia no [site](https://tolaria.md), na documentação e no repositório do GitHub do projeto, consultados em 18 de dezembro de 2026; a PromptQuorum não testou o aplicativo na prática.',
+    intro: 'O Tolaria é um aplicativo de desktop gratuito e de código aberto, criado por Luca, fundador da Refactoring, que guarda suas notas Markdown como arquivos simples em um vault controlado pelo Git e pode entregá-las a agentes de código com IA ou a modelos locais e hospedados. Esta análise se baseia no [site](https://tolaria.md), na documentação e no repositório do GitHub do projeto; a PromptQuorum não testou o aplicativo na prática.',
     metaDescription: 'Análise do Tolaria: app gratuito de código aberto que guarda notas Markdown como arquivos em um vault Git e conecta agentes de IA e modelos. Sem testes.',
     twitterDescription: 'Análise do Tolaria: arquivos Markdown simples, cliente Git integrado e, por cima, agentes de IA ou modelos locais. Gratuito e de código aberto; o que as fontes confirmam e o que não.',
     audience: 'Quem faz anotações, pesquisadores e desenvolvedores que querem um app de notas Markdown local com ajuda de IA e precisam saber o que as fontes confirmam, o que o projeto apenas afirma e quanto custa.',
@@ -2169,7 +2169,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'Esta análise se baseia no site, na documentação e no repositório do GitHub, consultados em 18 de dezembro de 2026. A PromptQuorum não instalou nem mediu o aplicativo, então velocidade, estabilidade e resultados da IA não são avaliados.',
+            text: 'Esta análise se baseia no site, na documentação e no repositório do GitHub. A PromptQuorum não instalou nem mediu o aplicativo, então velocidade, estabilidade e resultados da IA não são avaliados.',
           },
         ],
       },
@@ -2364,7 +2364,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Diferença principal': 'Notas auto-hospedadas com busca RAG por um provedor de LLM configurado; o Tolaria é um app de desktop sobre arquivos locais',
           },
         ],
-        note: 'SiYuan e Blinko estão no diretório da PromptQuorum. A página de preços do Obsidian informa o Sync a partir de 4 dólares americanos por usuário por mês, com cobrança anual (consultado em 18 de dezembro de 2026). Confirme preço, licença e plataformas de cada app com o fabricante.',
+        note: 'SiYuan e Blinko estão no diretório da PromptQuorum. A página de preços do Obsidian informa o Sync a partir de 4 dólares americanos por usuário por mês, com cobrança anual. Confirme preço, licença e plataformas de cada app com o fabricante.',
       },
       faq: {
         id: 'faq',
@@ -2413,12 +2413,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Fontes',
         items: [
-          '[Site do Tolaria](https://tolaria.md) — visão geral dos recursos, caminhos de IA, licença e links, consultado em 18 de dezembro de 2026.',
-          '[Página de download do Tolaria](https://tolaria.md/download/) — plataformas e nota sobre a assinatura do Windows, consultada em 18 de dezembro de 2026.',
+          '[Site do Tolaria](https://tolaria.md) — visão geral dos recursos, caminhos de IA, licença e links.',
+          '[Página de download do Tolaria](https://tolaria.md/download/) — plataformas e nota sobre a assinatura do Windows.',
           '[Tolaria no GitHub](https://github.com/refactoringhq/tolaria) — README, documentação, canais de lançamento e nota de projeto sobre telemetria; último commit em 18 de dezembro de 2026.',
-          '[Versão estável v2026-12-04](https://github.com/refactoringhq/tolaria/releases/tag/v2026-12-04) — arquivos de instalação e data de lançamento, consultada em 18 de dezembro de 2026.',
-          '[Política de privacidade do Tolaria](https://tolaria.md/privacy) — apenas o app Android, atualizada pela última vez em 15 de dezembro de 2026, consultada em 18 de dezembro de 2026.',
-          '[Preços do Obsidian](https://obsidian.md/pricing) e [visão geral das licenças](https://obsidian.md/license) (em inglês) — usados na comparação, consultados em 18 de dezembro de 2026.',
+          '[Versão estável v2026-12-04](https://github.com/refactoringhq/tolaria/releases/tag/v2026-12-04) — arquivos de instalação e data de lançamento.',
+          '[Política de privacidade do Tolaria](https://tolaria.md/privacy) — apenas o app Android, atualizada pela última vez em 15 de dezembro de 2026.',
+          '[Preços do Obsidian](https://obsidian.md/pricing) e [visão geral das licenças](https://obsidian.md/license) (em inglês) — usados na comparação.',
         ],
       },
       relatedReading: {
@@ -2755,7 +2755,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'الفرق الأبرز': 'ملاحظات مستضافة ذاتيًا مع بحث RAG عبر مزوّد LLM مضبوط؛ أما Tolaria فتطبيق سطح مكتب على ملفات محلية',
           },
         ],
-        note: 'SiYuan وBlinko موجودان في دليل PromptQuorum. وتذكر صفحة أسعار Obsidian أن Sync يبدأ من 4 دولارات أمريكية للمستخدم شهريًا بفوترة سنوية (جرى الاطلاع في 18 ديسمبر 2026). تأكد من سعر كل تطبيق وترخيصه ومنصاته لدى الجهة المطوّرة.',
+        note: 'SiYuan وBlinko موجودان في دليل PromptQuorum. وتذكر صفحة أسعار Obsidian أن Sync يبدأ من 4 دولارات أمريكية للمستخدم شهريًا بفوترة سنوية. تأكد من سعر كل تطبيق وترخيصه ومنصاته لدى الجهة المطوّرة.',
       },
       faq: {
         id: 'faq',
@@ -2804,12 +2804,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'المصادر',
         items: [
-          '[موقع Tolaria](https://tolaria.md) — نظرة عامة على الميزات ومسارات الذكاء الاصطناعي والترخيص والروابط، جرى الاطلاع عليه في 18 ديسمبر 2026.',
-          '[صفحة تنزيل Tolaria](https://tolaria.md/download/) — المنصات وملاحظة توقيع Windows، جرى الاطلاع عليها في 18 ديسمبر 2026.',
+          '[موقع Tolaria](https://tolaria.md) — نظرة عامة على الميزات ومسارات الذكاء الاصطناعي والترخيص والروابط.',
+          '[صفحة تنزيل Tolaria](https://tolaria.md/download/) — المنصات وملاحظة توقيع Windows.',
           '[Tolaria على GitHub](https://github.com/refactoringhq/tolaria) — README والوثائق وقنوات الإصدار ومذكرة تصميم القياس عن بُعد؛ آخر commit في 18 ديسمبر 2026.',
-          '[الإصدار المستقر v2026-12-04](https://github.com/refactoringhq/tolaria/releases/tag/v2026-12-04) — ملفات التثبيت وتاريخ الإصدار، جرى الاطلاع عليها في 18 ديسمبر 2026.',
-          '[سياسة خصوصية Tolaria](https://tolaria.md/privacy) — تطبيق Android فقط، آخر تحديث 15 ديسمبر 2026، جرى الاطلاع عليها في 18 ديسمبر 2026.',
-          '[أسعار Obsidian](https://obsidian.md/ar/pricing) و[نظرة عامة على الترخيص](https://obsidian.md/ar/license) — استُخدمت للمقارنة، جرى الاطلاع عليها في 18 ديسمبر 2026.',
+          '[الإصدار المستقر v2026-12-04](https://github.com/refactoringhq/tolaria/releases/tag/v2026-12-04) — ملفات التثبيت وتاريخ الإصدار.',
+          '[سياسة خصوصية Tolaria](https://tolaria.md/privacy) — تطبيق Android فقط، آخر تحديث 15 ديسمبر 2026.',
+          '[أسعار Obsidian](https://obsidian.md/ar/pricing) و[نظرة عامة على الترخيص](https://obsidian.md/ar/license) — استُخدمت للمقارنة.',
         ],
       },
       relatedReading: {
@@ -2835,7 +2835,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/tolaria-review-hero-zh.webp',
     title: 'Tolaria 解析：支持 Git 和 AI 智能体的开源 Markdown 笔记应用',
     seoTitle: 'Tolaria 解析：Git+AI 的 Markdown 笔记',
-    intro: 'Tolaria 是 Refactoring 创始人 Luca 开发的免费开源桌面应用，把 Markdown 笔记作为普通文件保存在由 Git 管理的 vault 中，并可交给 AI 编程智能体或本地、云端模型处理。本文依据项目的[官网](https://tolaria.md)、文档和 GitHub 仓库，核对于 2026年12月18日；PromptQuorum 没有对该应用做实际测试。',
+    intro: 'Tolaria 是 Refactoring 创始人 Luca 开发的免费开源桌面应用，把 Markdown 笔记作为普通文件保存在由 Git 管理的 vault 中，并可交给 AI 编程智能体或本地、云端模型处理。本文依据项目的[官网](https://tolaria.md)、文档和 GitHub 仓库；PromptQuorum 没有对该应用做实际测试。',
     metaDescription: 'Tolaria 解析：免费开源桌面应用，将 Markdown 笔记作为普通文件存入 Git 管理的 vault，并接入 AI 智能体和模型。我们尚未实测。',
     twitterDescription: 'Tolaria 解析：普通 Markdown 文件、内置 Git 客户端，再叠加 AI 智能体或本地模型。免费开源；来源已确认和未确认的内容。',
     audience: '想要带 AI 辅助的本地优先 Markdown 笔记应用的笔记用户、研究者和开发者，他们需要了解来源确认了什么、项目只是声称了什么，以及费用如何。',
@@ -2951,7 +2951,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: '本文依据官网、文档和 GitHub 仓库，核对于 2026年12月18日。PromptQuorum 没有安装或测量该应用，因此不评估速度、稳定性和 AI 结果。',
+            text: '本文依据官网、文档和 GitHub 仓库。PromptQuorum 没有安装或测量该应用，因此不评估速度、稳定性和 AI 结果。',
           },
         ],
       },
@@ -3195,12 +3195,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: '来源',
         items: [
-          '[Tolaria 官网](https://tolaria.md) — 功能概览、AI 使用路径、许可证和链接，核对于 2026年12月18日。',
-          '[Tolaria 下载页](https://tolaria.md/download/) — 支持平台和 Windows 签名说明，核对于 2026年12月18日。',
+          '[Tolaria 官网](https://tolaria.md) — 功能概览、AI 使用路径、许可证和链接。',
+          '[Tolaria 下载页](https://tolaria.md/download/) — 支持平台和 Windows 签名说明。',
           '[GitHub 上的 Tolaria](https://github.com/refactoringhq/tolaria) — README、文档、发布渠道和遥测设计说明；最新提交于 2026年12月18日。',
-          '[稳定版发布 v2026-12-04](https://github.com/refactoringhq/tolaria/releases/tag/v2026-12-04) — 安装包文件和发布日期，核对于 2026年12月18日。',
-          '[Tolaria 隐私政策](https://tolaria.md/privacy) — 仅适用于 Android 应用，最近更新于 2026年12月15日，核对于 2026年12月18日。',
-          '[Obsidian 价格](https://obsidian.md/zh/pricing)和[许可证概览](https://obsidian.md/zh/license) — 用于对比，核对于 2026年12月18日。',
+          '[稳定版发布 v2026-12-04](https://github.com/refactoringhq/tolaria/releases/tag/v2026-12-04) — 安装包文件和发布日期。',
+          '[Tolaria 隐私政策](https://tolaria.md/privacy) — 仅适用于 Android 应用，最近更新于 2026年12月15日。',
+          '[Obsidian 价格](https://obsidian.md/zh/pricing)和[许可证概览](https://obsidian.md/zh/license) — 用于对比。',
         ],
       },
       relatedReading: {
@@ -3226,7 +3226,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/tolaria-review-hero-ko.webp',
     title: 'Tolaria 리뷰: Git과 AI 에이전트를 지원하는 오픈소스 Markdown 노트 앱',
     seoTitle: 'Tolaria 리뷰: Git·AI 지원 Markdown 노트 앱',
-    intro: 'Tolaria는 Refactoring 창업자 Luca가 만든 무료 오픈소스 데스크톱 앱으로, Markdown 노트를 일반 파일로 Git이 관리하는 vault에 보관하고 AI 코딩 에이전트나 로컬·호스팅 모델에 넘길 수 있습니다. 이 리뷰는 프로젝트의 [웹사이트](https://tolaria.md), 문서, GitHub 저장소를 2026년 12월 18일에 확인한 내용을 바탕으로 하며, PromptQuorum은 앱을 직접 테스트하지 않았습니다.',
+    intro: 'Tolaria는 Refactoring 창업자 Luca가 만든 무료 오픈소스 데스크톱 앱으로, Markdown 노트를 일반 파일로 Git이 관리하는 vault에 보관하고 AI 코딩 에이전트나 로컬·호스팅 모델에 넘길 수 있습니다. 이 리뷰는 프로젝트의 [웹사이트](https://tolaria.md), 문서, GitHub 저장소를 확인한 내용을 바탕으로 하며, PromptQuorum은 앱을 직접 테스트하지 않았습니다.',
     metaDescription: 'Tolaria 리뷰: Markdown 노트를 일반 파일로 Git vault에 보관하고 AI 에이전트와 모델을 연결하는 무료 오픈소스 데스크톱 앱입니다. 직접 테스트하지 않았습니다.',
     twitterDescription: 'Tolaria 리뷰: 일반 Markdown 파일, 내장 Git 클라이언트, 그 위의 AI 에이전트와 로컬 모델. 무료 오픈소스이며, 출처가 확인한 내용과 확인하지 못한 내용을 정리했습니다.',
     audience: 'AI 지원이 있는 로컬 우선 Markdown 노트 앱을 찾는 노트 사용자, 연구자, 개발자로서 출처가 확인한 내용, 프로젝트가 주장만 하는 내용, 비용을 알아야 하는 분들입니다.',
@@ -3342,7 +3342,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: '이 리뷰는 웹사이트, 문서, GitHub 저장소를 2026년 12월 18일에 확인한 내용을 바탕으로 합니다. PromptQuorum은 앱을 설치하거나 측정하지 않았으므로 속도, 안정성, AI 결과는 평가하지 않습니다.',
+            text: '이 리뷰는 웹사이트, 문서, GitHub 저장소를 확인한 내용을 바탕으로 합니다. PromptQuorum은 앱을 설치하거나 측정하지 않았으므로 속도, 안정성, AI 결과는 평가하지 않습니다.',
           },
         ],
       },
@@ -3537,7 +3537,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '핵심 차이점': '설정한 LLM 제공업체를 통한 RAG 검색이 있는 셀프 호스팅 노트. Tolaria는 로컬 파일 기반 데스크톱 앱',
           },
         ],
-        note: 'SiYuan과 Blinko는 PromptQuorum 디렉터리에 있습니다. Obsidian 요금 페이지에 따르면 Sync는 연간 결제 시 사용자당 월 4미국달러부터입니다(2026년 12월 18일 확인). 각 앱의 가격, 라이선스, 플랫폼은 개발사에서 확인하십시오.',
+        note: 'SiYuan과 Blinko는 PromptQuorum 디렉터리에 있습니다. Obsidian 요금 페이지에 따르면 Sync는 연간 결제 시 사용자당 월 4미국달러부터입니다. 각 앱의 가격, 라이선스, 플랫폼은 개발사에서 확인하십시오.',
       },
       faq: {
         id: 'faq',
@@ -3586,12 +3586,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: '출처',
         items: [
-          '[Tolaria 웹사이트](https://tolaria.md) — 기능 개요, AI 사용 경로, 라이선스와 링크. 2026년 12월 18일 확인.',
-          '[Tolaria 다운로드 페이지](https://tolaria.md/download/) — 플랫폼과 Windows 서명 관련 안내. 2026년 12월 18일 확인.',
+          '[Tolaria 웹사이트](https://tolaria.md) — 기능 개요, AI 사용 경로, 라이선스와 링크.',
+          '[Tolaria 다운로드 페이지](https://tolaria.md/download/) — 플랫폼과 Windows 서명 관련 안내.',
           '[GitHub의 Tolaria](https://github.com/refactoringhq/tolaria) — README, 문서, 릴리스 채널, 텔레메트리 설계 메모. 최신 커밋은 2026년 12월 18일.',
-          '[안정 릴리스 v2026-12-04](https://github.com/refactoringhq/tolaria/releases/tag/v2026-12-04) — 설치 파일과 릴리스 날짜. 2026년 12월 18일 확인.',
-          '[Tolaria 개인정보 처리방침](https://tolaria.md/privacy) — Android 앱 전용, 2026년 12월 15일 최종 업데이트. 2026년 12월 18일 확인.',
-          '[Obsidian 요금](https://obsidian.md/ko/pricing)과 [라이선스 개요](https://obsidian.md/ko/license) — 비교에 사용. 2026년 12월 18일 확인.',
+          '[안정 릴리스 v2026-12-04](https://github.com/refactoringhq/tolaria/releases/tag/v2026-12-04) — 설치 파일과 릴리스 날짜.',
+          '[Tolaria 개인정보 처리방침](https://tolaria.md/privacy) — Android 앱 전용, 2026년 12월 15일 최종 업데이트.',
+          '[Obsidian 요금](https://obsidian.md/ko/pricing)과 [라이선스 개요](https://obsidian.md/ko/license) — 비교에 사용.',
         ],
       },
       relatedReading: {

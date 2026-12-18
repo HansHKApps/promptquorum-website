@@ -144,7 +144,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "This review is based on the GitHub repository, its documentation and changelog and the Home Assistant Community thread, as read on 18 December 2026. PromptQuorum has not installed, run or benchmarked Home Generative Agent, so reliability, speed and the quality of the automations it writes are not assessed."
+            "text": "This review is based on the GitHub repository, its documentation and changelog and the Home Assistant Community thread. PromptQuorum has not installed, run or benchmarked Home Generative Agent, so reliability, speed and the quality of the automations it writes are not assessed."
           }
         ]
       },
@@ -392,13 +392,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "sources",
         "title": "Sources",
         "items": [
-          "[Home Generative Agent on GitHub](https://github.com/goruck/home-generative-agent) — README, MIT licence and commit history, accessed 18 December 2026.",
-          "[Installation guide](https://github.com/goruck/home-generative-agent/blob/main/docs/installation.md) — HACS and manual install, Ollama models and GPU memory tiers, accessed 18 December 2026.",
-          "[Configuration guide](https://github.com/goruck/home-generative-agent/blob/main/docs/configuration.md) — model providers, LLM APIs, speech, memory and options, accessed 18 December 2026.",
-          "[Home Generative Agent releases](https://github.com/goruck/home-generative-agent/releases) — version 3.46.2 of 10 December 2026 and its file list, accessed 18 December 2026.",
-          "[Home Assistant Community thread](https://community.home-assistant.io/t/a-generative-agent-integration-based-on-langchain-and-langgraph/864923) — the project's announcement and user discussion, accessed 18 December 2026.",
-          "[Changelog](https://github.com/goruck/home-generative-agent/blob/main/CHANGELOG.md) — changes in 3.45.0 to 3.46.2, accessed 18 December 2026.",
-          "[Home Assistant Ollama integration](https://www.home-assistant.io/integrations/ollama) — the built-in route to a local model, accessed 18 December 2026."
+          "[Home Generative Agent on GitHub](https://github.com/goruck/home-generative-agent) — README, MIT licence and commit history.",
+          "[Installation guide](https://github.com/goruck/home-generative-agent/blob/main/docs/installation.md) — HACS and manual install, Ollama models and GPU memory tiers.",
+          "[Configuration guide](https://github.com/goruck/home-generative-agent/blob/main/docs/configuration.md) — model providers, LLM APIs, speech, memory and options.",
+          "[Home Generative Agent releases](https://github.com/goruck/home-generative-agent/releases) — version 3.46.2 of 10 December 2026 and its file list.",
+          "[Home Assistant Community thread](https://community.home-assistant.io/t/a-generative-agent-integration-based-on-langchain-and-langgraph/864923) — the project's announcement and user discussion.",
+          "[Changelog](https://github.com/goruck/home-generative-agent/blob/main/CHANGELOG.md) — changes in 3.45.0 to 3.46.2.",
+          "[Home Assistant Ollama integration](https://www.home-assistant.io/integrations/ollama) — the built-in route to a local model."
         ]
       },
       "relatedReading": {
@@ -620,7 +620,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Diese Rezension stützt sich auf das GitHub-Repository, seine Dokumentation und das Änderungsprotokoll sowie den Home-Assistant-Community-Thread, abgerufen am 18. Dezember 2026. PromptQuorum hat Home Generative Agent weder installiert noch ausgeführt oder gemessen; Zuverlässigkeit, Geschwindigkeit und die Qualität der geschriebenen Automatisierungen sind daher nicht bewertet."
+            "text": "Diese Rezension stützt sich auf das GitHub-Repository, seine Dokumentation und das Änderungsprotokoll sowie den Home-Assistant-Community-Thread. PromptQuorum hat Home Generative Agent weder installiert noch ausgeführt oder gemessen; Zuverlässigkeit, Geschwindigkeit und die Qualität der geschriebenen Automatisierungen sind daher nicht bewertet."
           }
         ]
       },
@@ -868,13 +868,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "sources",
         "title": "Quellen",
         "items": [
-          "[Home Generative Agent auf GitHub](https://github.com/goruck/home-generative-agent) — README, MIT-Lizenz und Commit-Verlauf, abgerufen am 18. Dezember 2026.",
-          "[Installationsanleitung](https://github.com/goruck/home-generative-agent/blob/main/docs/installation.md) — HACS- und manuelle Installation, Ollama-Modelle und GPU-Speicherstufen, abgerufen am 18. Dezember 2026.",
-          "[Konfigurationsanleitung](https://github.com/goruck/home-generative-agent/blob/main/docs/configuration.md) — Modellanbieter, LLM-APIs, Sprache, Gedächtnis und Optionen, abgerufen am 18. Dezember 2026.",
-          "[Releases von Home Generative Agent](https://github.com/goruck/home-generative-agent/releases) — Version 3.46.2 vom 10. Dezember 2026 und ihre Dateiliste, abgerufen am 18. Dezember 2026.",
-          "[Home-Assistant-Community-Thread](https://community.home-assistant.io/t/a-generative-agent-integration-based-on-langchain-and-langgraph/864923) — Ankündigung des Projekts und Diskussion der Nutzer, abgerufen am 18. Dezember 2026.",
-          "[Änderungsprotokoll](https://github.com/goruck/home-generative-agent/blob/main/CHANGELOG.md) — Änderungen von 3.45.0 bis 3.46.2, abgerufen am 18. Dezember 2026.",
-          "[Ollama-Integration von Home Assistant](https://www.home-assistant.io/integrations/ollama) — der eingebaute Weg zu einem lokalen Modell, abgerufen am 18. Dezember 2026."
+          "[Home Generative Agent auf GitHub](https://github.com/goruck/home-generative-agent) — README, MIT-Lizenz und Commit-Verlauf.",
+          "[Installationsanleitung](https://github.com/goruck/home-generative-agent/blob/main/docs/installation.md) — HACS- und manuelle Installation, Ollama-Modelle und GPU-Speicherstufen.",
+          "[Konfigurationsanleitung](https://github.com/goruck/home-generative-agent/blob/main/docs/configuration.md) — Modellanbieter, LLM-APIs, Sprache, Gedächtnis und Optionen.",
+          "[Releases von Home Generative Agent](https://github.com/goruck/home-generative-agent/releases) — Version 3.46.2 vom 10. Dezember 2026 und ihre Dateiliste.",
+          "[Home-Assistant-Community-Thread](https://community.home-assistant.io/t/a-generative-agent-integration-based-on-langchain-and-langgraph/864923) — Ankündigung des Projekts und Diskussion der Nutzer.",
+          "[Änderungsprotokoll](https://github.com/goruck/home-generative-agent/blob/main/CHANGELOG.md) — Änderungen von 3.45.0 bis 3.46.2.",
+          "[Ollama-Integration von Home Assistant](https://www.home-assistant.io/integrations/ollama) — der eingebaute Weg zu einem lokalen Modell."
         ]
       },
       "relatedReading": {
@@ -1024,7 +1024,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Esta reseña se basa en el repositorio de GitHub, su documentación y su registro de cambios, y el hilo de la comunidad de Home Assistant, consultados el 18 de diciembre de 2026. PromptQuorum no ha instalado, ejecutado ni medido Home Generative Agent, así que no se evalúan la fiabilidad, la velocidad ni la calidad de las automatizaciones que escribe."
+            "text": "Esta reseña se basa en el repositorio de GitHub, su documentación y su registro de cambios, y el hilo de la comunidad de Home Assistant. PromptQuorum no ha instalado, ejecutado ni medido Home Generative Agent, así que no se evalúan la fiabilidad, la velocidad ni la calidad de las automatizaciones que escribe."
           }
         ]
       },
@@ -1272,13 +1272,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "sources",
         "title": "Fuentes",
         "items": [
-          "[Home Generative Agent en GitHub](https://github.com/goruck/home-generative-agent) — README, licencia MIT e historial de commits, consultados el 18 de diciembre de 2026.",
-          "[Guía de instalación](https://github.com/goruck/home-generative-agent/blob/main/docs/installation.md) — instalación con HACS y manual, modelos de Ollama y niveles de memoria de GPU, consultada el 18 de diciembre de 2026.",
-          "[Guía de configuración](https://github.com/goruck/home-generative-agent/blob/main/docs/configuration.md) — proveedores de modelos, API LLM, voz, memoria y opciones, consultada el 18 de diciembre de 2026.",
-          "[Releases de Home Generative Agent](https://github.com/goruck/home-generative-agent/releases) — versión 3.46.2 del 10 de diciembre de 2026 y su lista de archivos, consultadas el 18 de diciembre de 2026.",
-          "[Hilo de la comunidad de Home Assistant](https://community.home-assistant.io/t/a-generative-agent-integration-based-on-langchain-and-langgraph/864923) — anuncio del proyecto y debate de los usuarios, consultado el 18 de diciembre de 2026.",
-          "[Registro de cambios](https://github.com/goruck/home-generative-agent/blob/main/CHANGELOG.md) — cambios de la 3.45.0 a la 3.46.2, consultado el 18 de diciembre de 2026.",
-          "[Integración de Ollama de Home Assistant](https://www.home-assistant.io/integrations/ollama) — la vía integrada hacia un modelo local, consultada el 18 de diciembre de 2026."
+          "[Home Generative Agent en GitHub](https://github.com/goruck/home-generative-agent) — README, licencia MIT e historial de commits.",
+          "[Guía de instalación](https://github.com/goruck/home-generative-agent/blob/main/docs/installation.md) — instalación con HACS y manual, modelos de Ollama y niveles de memoria de GPU.",
+          "[Guía de configuración](https://github.com/goruck/home-generative-agent/blob/main/docs/configuration.md) — proveedores de modelos, API LLM, voz, memoria y opciones.",
+          "[Releases de Home Generative Agent](https://github.com/goruck/home-generative-agent/releases) — versión 3.46.2 del 10 de diciembre de 2026 y su lista de archivos.",
+          "[Hilo de la comunidad de Home Assistant](https://community.home-assistant.io/t/a-generative-agent-integration-based-on-langchain-and-langgraph/864923) — anuncio del proyecto y debate de los usuarios.",
+          "[Registro de cambios](https://github.com/goruck/home-generative-agent/blob/main/CHANGELOG.md) — cambios de la 3.45.0 a la 3.46.2.",
+          "[Integración de Ollama de Home Assistant](https://www.home-assistant.io/integrations/ollama) — la vía integrada hacia un modelo local."
         ]
       },
       "relatedReading": {
@@ -1428,7 +1428,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Cet avis s’appuie sur le dépôt GitHub, sa documentation et son journal des modifications, ainsi que sur le fil de la communauté Home Assistant, consultés le 18 décembre 2026. PromptQuorum n’a ni installé, ni exécuté, ni mesuré Home Generative Agent ; la fiabilité, la vitesse et la qualité des automatisations écrites ne sont donc pas évaluées."
+            "text": "Cet avis s’appuie sur le dépôt GitHub, sa documentation et son journal des modifications, ainsi que sur le fil de la communauté Home Assistant. PromptQuorum n’a ni installé, ni exécuté, ni mesuré Home Generative Agent ; la fiabilité, la vitesse et la qualité des automatisations écrites ne sont donc pas évaluées."
           }
         ]
       },
@@ -1676,13 +1676,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "sources",
         "title": "Sources",
         "items": [
-          "[Home Generative Agent sur GitHub](https://github.com/goruck/home-generative-agent) — README, licence MIT et historique des commits, consultés le 18 décembre 2026.",
-          "[Guide d’installation](https://github.com/goruck/home-generative-agent/blob/main/docs/installation.md) — installation via HACS et manuelle, modèles Ollama et paliers de mémoire GPU, consulté le 18 décembre 2026.",
-          "[Guide de configuration](https://github.com/goruck/home-generative-agent/blob/main/docs/configuration.md) — fournisseurs de modèles, API LLM, voix, mémoire et options, consulté le 18 décembre 2026.",
-          "[Releases de Home Generative Agent](https://github.com/goruck/home-generative-agent/releases) — version 3.46.2 du 10 décembre 2026 et sa liste de fichiers, consultées le 18 décembre 2026.",
-          "[Fil de la communauté Home Assistant](https://community.home-assistant.io/t/a-generative-agent-integration-based-on-langchain-and-langgraph/864923) — annonce du projet et discussion des utilisateurs, consulté le 18 décembre 2026.",
-          "[Journal des modifications](https://github.com/goruck/home-generative-agent/blob/main/CHANGELOG.md) — changements de la 3.45.0 à la 3.46.2, consulté le 18 décembre 2026.",
-          "[Intégration Ollama de Home Assistant](https://www.home-assistant.io/integrations/ollama) — la voie intégrée vers un modèle local, consultée le 18 décembre 2026."
+          "[Home Generative Agent sur GitHub](https://github.com/goruck/home-generative-agent) — README, licence MIT et historique des commits.",
+          "[Guide d’installation](https://github.com/goruck/home-generative-agent/blob/main/docs/installation.md) — installation via HACS et manuelle, modèles Ollama et paliers de mémoire GPU.",
+          "[Guide de configuration](https://github.com/goruck/home-generative-agent/blob/main/docs/configuration.md) — fournisseurs de modèles, API LLM, voix, mémoire et options.",
+          "[Releases de Home Generative Agent](https://github.com/goruck/home-generative-agent/releases) — version 3.46.2 du 10 décembre 2026 et sa liste de fichiers.",
+          "[Fil de la communauté Home Assistant](https://community.home-assistant.io/t/a-generative-agent-integration-based-on-langchain-and-langgraph/864923) — annonce du projet et discussion des utilisateurs.",
+          "[Journal des modifications](https://github.com/goruck/home-generative-agent/blob/main/CHANGELOG.md) — changements de la 3.45.0 à la 3.46.2.",
+          "[Intégration Ollama de Home Assistant](https://www.home-assistant.io/integrations/ollama) — la voie intégrée vers un modèle local."
         ]
       },
       "relatedReading": {
@@ -1832,7 +1832,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "このレビューは、2026年12月18日に確認したGitHubリポジトリ、そのドキュメントと変更履歴、Home Assistantコミュニティのスレッドに基づいています。PromptQuorumはHome Generative Agentをインストール・実行・計測していないため、信頼性、速度、作成されるオートメーションの品質は評価していません。"
+            "text": "このレビューは、確認したGitHubリポジトリ、そのドキュメントと変更履歴、Home Assistantコミュニティのスレッドに基づいています。PromptQuorumはHome Generative Agentをインストール・実行・計測していないため、信頼性、速度、作成されるオートメーションの品質は評価していません。"
           }
         ]
       },
@@ -2080,13 +2080,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "sources",
         "title": "情報源",
         "items": [
-          "[GitHubのHome Generative Agent](https://github.com/goruck/home-generative-agent) — README、MITライセンス、コミット履歴。2026年12月18日確認。",
-          "[インストールガイド](https://github.com/goruck/home-generative-agent/blob/main/docs/installation.md) — HACSと手動のインストール、Ollamaモデル、GPUメモリの目安。2026年12月18日確認。",
-          "[設定ガイド](https://github.com/goruck/home-generative-agent/blob/main/docs/configuration.md) — モデルプロバイダー、LLM API、音声、記憶、オプション。2026年12月18日確認。",
-          "[Home Generative Agentのリリース](https://github.com/goruck/home-generative-agent/releases) — 2026年12月10日のバージョン3.46.2とファイル一覧。2026年12月18日確認。",
-          "[Home Assistantコミュニティのスレッド](https://community.home-assistant.io/t/a-generative-agent-integration-based-on-langchain-and-langgraph/864923) — プロジェクトの告知とユーザーの議論。2026年12月18日確認。",
-          "[変更履歴](https://github.com/goruck/home-generative-agent/blob/main/CHANGELOG.md) — 3.45.0から3.46.2までの変更。2026年12月18日確認。",
-          "[Home AssistantのOllamaインテグレーション](https://www.home-assistant.io/integrations/ollama) — ローカルモデルを使う標準の方法。2026年12月18日確認。"
+          "[GitHubのHome Generative Agent](https://github.com/goruck/home-generative-agent) — README、MITライセンス、コミット履歴。",
+          "[インストールガイド](https://github.com/goruck/home-generative-agent/blob/main/docs/installation.md) — HACSと手動のインストール、Ollamaモデル、GPUメモリの目安。",
+          "[設定ガイド](https://github.com/goruck/home-generative-agent/blob/main/docs/configuration.md) — モデルプロバイダー、LLM API、音声、記憶、オプション。",
+          "[Home Generative Agentのリリース](https://github.com/goruck/home-generative-agent/releases) — 2026年12月10日のバージョン3.46.2とファイル一覧。",
+          "[Home Assistantコミュニティのスレッド](https://community.home-assistant.io/t/a-generative-agent-integration-based-on-langchain-and-langgraph/864923) — プロジェクトの告知とユーザーの議論。",
+          "[変更履歴](https://github.com/goruck/home-generative-agent/blob/main/CHANGELOG.md) — 3.45.0から3.46.2までの変更。",
+          "[Home AssistantのOllamaインテグレーション](https://www.home-assistant.io/integrations/ollama) — ローカルモデルを使う標準の方法。"
         ]
       },
       "relatedReading": {
@@ -2236,7 +2236,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Esta análise se baseia no repositório do GitHub, na documentação, no registro de alterações e no tópico da comunidade do Home Assistant, consultados em 18 de dezembro de 2026. A PromptQuorum não instalou, executou nem mediu o Home Generative Agent, então confiabilidade, velocidade e qualidade das automações que ele escreve não foram avaliadas."
+            "text": "Esta análise se baseia no repositório do GitHub, na documentação, no registro de alterações e no tópico da comunidade do Home Assistant. A PromptQuorum não instalou, executou nem mediu o Home Generative Agent, então confiabilidade, velocidade e qualidade das automações que ele escreve não foram avaliadas."
           }
         ]
       },
@@ -2484,13 +2484,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "sources",
         "title": "Fontes",
         "items": [
-          "[Home Generative Agent no GitHub](https://github.com/goruck/home-generative-agent) — README, licença MIT e histórico de commits, consultados em 18 de dezembro de 2026.",
-          "[Guia de instalação](https://github.com/goruck/home-generative-agent/blob/main/docs/installation.md) — instalação pelo HACS e manual, modelos do Ollama e faixas de memória de GPU, consultado em 18 de dezembro de 2026.",
-          "[Guia de configuração](https://github.com/goruck/home-generative-agent/blob/main/docs/configuration.md) — provedores de modelos, APIs LLM, voz, memória e opções, consultado em 18 de dezembro de 2026.",
-          "[Releases do Home Generative Agent](https://github.com/goruck/home-generative-agent/releases) — versão 3.46.2 de 10 de dezembro de 2026 e sua lista de arquivos, consultadas em 18 de dezembro de 2026.",
-          "[Tópico da comunidade do Home Assistant](https://community.home-assistant.io/t/a-generative-agent-integration-based-on-langchain-and-langgraph/864923) — anúncio do projeto e discussão dos usuários, consultado em 18 de dezembro de 2026.",
-          "[Registro de alterações](https://github.com/goruck/home-generative-agent/blob/main/CHANGELOG.md) — mudanças da 3.45.0 à 3.46.2, consultado em 18 de dezembro de 2026.",
-          "[Integração Ollama do Home Assistant](https://www.home-assistant.io/integrations/ollama) — o caminho nativo para um modelo local, consultada em 18 de dezembro de 2026."
+          "[Home Generative Agent no GitHub](https://github.com/goruck/home-generative-agent) — README, licença MIT e histórico de commits.",
+          "[Guia de instalação](https://github.com/goruck/home-generative-agent/blob/main/docs/installation.md) — instalação pelo HACS e manual, modelos do Ollama e faixas de memória de GPU.",
+          "[Guia de configuração](https://github.com/goruck/home-generative-agent/blob/main/docs/configuration.md) — provedores de modelos, APIs LLM, voz, memória e opções.",
+          "[Releases do Home Generative Agent](https://github.com/goruck/home-generative-agent/releases) — versão 3.46.2 de 10 de dezembro de 2026 e sua lista de arquivos.",
+          "[Tópico da comunidade do Home Assistant](https://community.home-assistant.io/t/a-generative-agent-integration-based-on-langchain-and-langgraph/864923) — anúncio do projeto e discussão dos usuários.",
+          "[Registro de alterações](https://github.com/goruck/home-generative-agent/blob/main/CHANGELOG.md) — mudanças da 3.45.0 à 3.46.2.",
+          "[Integração Ollama do Home Assistant](https://www.home-assistant.io/integrations/ollama) — o caminho nativo para um modelo local."
         ]
       },
       "relatedReading": {
@@ -2888,13 +2888,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "sources",
         "title": "المصادر",
         "items": [
-          "[Home Generative Agent على GitHub](https://github.com/goruck/home-generative-agent) — README وترخيص MIT وسجل الإيداعات، جرى الاطلاع عليها في 18 ديسمبر 2026.",
-          "[دليل التثبيت](https://github.com/goruck/home-generative-agent/blob/main/docs/installation.md) — التثبيت عبر HACS واليدوي ونماذج Ollama ومستويات ذاكرة GPU، جرى الاطلاع عليه في 18 ديسمبر 2026.",
-          "[دليل الإعداد](https://github.com/goruck/home-generative-agent/blob/main/docs/configuration.md) — مزودو النماذج وواجهات LLM والصوت والذاكرة والخيارات، جرى الاطلاع عليه في 18 ديسمبر 2026.",
-          "[إصدارات Home Generative Agent](https://github.com/goruck/home-generative-agent/releases) — الإصدار 3.46.2 بتاريخ 10 ديسمبر 2026 وقائمة ملفاته، جرى الاطلاع عليها في 18 ديسمبر 2026.",
-          "[موضوع مجتمع Home Assistant](https://community.home-assistant.io/t/a-generative-agent-integration-based-on-langchain-and-langgraph/864923) — إعلان المشروع ونقاش المستخدمين، جرى الاطلاع عليه في 18 ديسمبر 2026.",
-          "[سجل التغييرات](https://github.com/goruck/home-generative-agent/blob/main/CHANGELOG.md) — التغييرات من 3.45.0 إلى 3.46.2، جرى الاطلاع عليه في 18 ديسمبر 2026.",
-          "[تكامل Ollama في Home Assistant](https://www.home-assistant.io/integrations/ollama) — الطريق المدمج إلى نموذج محلي، جرى الاطلاع عليه في 18 ديسمبر 2026."
+          "[Home Generative Agent على GitHub](https://github.com/goruck/home-generative-agent) — README وترخيص MIT وسجل الإيداعات.",
+          "[دليل التثبيت](https://github.com/goruck/home-generative-agent/blob/main/docs/installation.md) — التثبيت عبر HACS واليدوي ونماذج Ollama ومستويات ذاكرة GPU.",
+          "[دليل الإعداد](https://github.com/goruck/home-generative-agent/blob/main/docs/configuration.md) — مزودو النماذج وواجهات LLM والصوت والذاكرة والخيارات.",
+          "[إصدارات Home Generative Agent](https://github.com/goruck/home-generative-agent/releases) — الإصدار 3.46.2 بتاريخ 10 ديسمبر 2026 وقائمة ملفاته.",
+          "[موضوع مجتمع Home Assistant](https://community.home-assistant.io/t/a-generative-agent-integration-based-on-langchain-and-langgraph/864923) — إعلان المشروع ونقاش المستخدمين.",
+          "[سجل التغييرات](https://github.com/goruck/home-generative-agent/blob/main/CHANGELOG.md) — التغييرات من 3.45.0 إلى 3.46.2.",
+          "[تكامل Ollama في Home Assistant](https://www.home-assistant.io/integrations/ollama) — الطريق المدمج إلى نموذج محلي."
         ]
       },
       "relatedReading": {
@@ -3292,13 +3292,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "sources",
         "title": "资料来源",
         "items": [
-          "[GitHub 上的 Home Generative Agent](https://github.com/goruck/home-generative-agent) — README、MIT 许可证和提交历史，2026 年 12 月 18 日查阅。",
-          "[安装指南](https://github.com/goruck/home-generative-agent/blob/main/docs/installation.md) — HACS 与手动安装、Ollama 模型和显存分级，2026 年 12 月 18 日查阅。",
-          "[配置指南](https://github.com/goruck/home-generative-agent/blob/main/docs/configuration.md) — 模型服务商、LLM API、语音、记忆和选项，2026 年 12 月 18 日查阅。",
-          "[Home Generative Agent 发布页](https://github.com/goruck/home-generative-agent/releases) — 2026 年 12 月 10 日的 3.46.2 版及其文件列表，2026 年 12 月 18 日查阅。",
-          "[Home Assistant 社区帖子](https://community.home-assistant.io/t/a-generative-agent-integration-based-on-langchain-and-langgraph/864923) — 项目公告和用户讨论，2026 年 12 月 18 日查阅。",
-          "[更新日志](https://github.com/goruck/home-generative-agent/blob/main/CHANGELOG.md) — 3.45.0 至 3.46.2 的变更，2026 年 12 月 18 日查阅。",
-          "[Home Assistant 的 Ollama 集成](https://www.home-assistant.io/integrations/ollama) — 接入本地模型的内置方式，2026 年 12 月 18 日查阅。"
+          "[GitHub 上的 Home Generative Agent](https://github.com/goruck/home-generative-agent) — README、MIT 许可证和提交历史。",
+          "[安装指南](https://github.com/goruck/home-generative-agent/blob/main/docs/installation.md) — HACS 与手动安装、Ollama 模型和显存分级。",
+          "[配置指南](https://github.com/goruck/home-generative-agent/blob/main/docs/configuration.md) — 模型服务商、LLM API、语音、记忆和选项。",
+          "[Home Generative Agent 发布页](https://github.com/goruck/home-generative-agent/releases) — 2026 年 12 月 10 日的 3.46.2 版及其文件列表。",
+          "[Home Assistant 社区帖子](https://community.home-assistant.io/t/a-generative-agent-integration-based-on-langchain-and-langgraph/864923) — 项目公告和用户讨论。",
+          "[更新日志](https://github.com/goruck/home-generative-agent/blob/main/CHANGELOG.md) — 3.45.0 至 3.46.2 的变更。",
+          "[Home Assistant 的 Ollama 集成](https://www.home-assistant.io/integrations/ollama) — 接入本地模型的内置方式。"
         ]
       },
       "relatedReading": {
@@ -3448,7 +3448,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "이 리뷰는 2026년 12월 18일에 확인한 GitHub 저장소, 문서와 변경 기록, Home Assistant 커뮤니티 스레드를 바탕으로 합니다. PromptQuorum은 Home Generative Agent를 설치·실행·측정하지 않았으므로 신뢰성, 속도, 작성되는 자동화의 품질은 평가하지 않았습니다."
+            "text": "이 리뷰는 확인한 GitHub 저장소, 문서와 변경 기록, Home Assistant 커뮤니티 스레드를 바탕으로 합니다. PromptQuorum은 Home Generative Agent를 설치·실행·측정하지 않았으므로 신뢰성, 속도, 작성되는 자동화의 품질은 평가하지 않았습니다."
           }
         ]
       },
@@ -3696,13 +3696,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "sources",
         "title": "자료 출처",
         "items": [
-          "[GitHub의 Home Generative Agent](https://github.com/goruck/home-generative-agent) — README, MIT 라이선스, 커밋 기록. 2026년 12월 18일 확인.",
-          "[설치 가이드](https://github.com/goruck/home-generative-agent/blob/main/docs/installation.md) — HACS 및 수동 설치, Ollama 모델, GPU 메모리 구간. 2026년 12월 18일 확인.",
-          "[설정 가이드](https://github.com/goruck/home-generative-agent/blob/main/docs/configuration.md) — 모델 제공자, LLM API, 음성, 기억, 옵션. 2026년 12월 18일 확인.",
-          "[Home Generative Agent 릴리스](https://github.com/goruck/home-generative-agent/releases) — 2026년 12월 10일의 버전 3.46.2와 파일 목록. 2026년 12월 18일 확인.",
-          "[Home Assistant 커뮤니티 스레드](https://community.home-assistant.io/t/a-generative-agent-integration-based-on-langchain-and-langgraph/864923) — 프로젝트 공지와 사용자 토론. 2026년 12월 18일 확인.",
-          "[변경 기록](https://github.com/goruck/home-generative-agent/blob/main/CHANGELOG.md) — 3.45.0부터 3.46.2까지의 변경. 2026년 12월 18일 확인.",
-          "[Home Assistant의 Ollama 통합](https://www.home-assistant.io/integrations/ollama) — 로컬 모델을 연결하는 기본 방법. 2026년 12월 18일 확인."
+          "[GitHub의 Home Generative Agent](https://github.com/goruck/home-generative-agent) — README, MIT 라이선스, 커밋 기록.",
+          "[설치 가이드](https://github.com/goruck/home-generative-agent/blob/main/docs/installation.md) — HACS 및 수동 설치, Ollama 모델, GPU 메모리 구간.",
+          "[설정 가이드](https://github.com/goruck/home-generative-agent/blob/main/docs/configuration.md) — 모델 제공자, LLM API, 음성, 기억, 옵션.",
+          "[Home Generative Agent 릴리스](https://github.com/goruck/home-generative-agent/releases) — 2026년 12월 10일의 버전 3.46.2와 파일 목록.",
+          "[Home Assistant 커뮤니티 스레드](https://community.home-assistant.io/t/a-generative-agent-integration-based-on-langchain-and-langgraph/864923) — 프로젝트 공지와 사용자 토론.",
+          "[변경 기록](https://github.com/goruck/home-generative-agent/blob/main/CHANGELOG.md) — 3.45.0부터 3.46.2까지의 변경.",
+          "[Home Assistant의 Ollama 통합](https://www.home-assistant.io/integrations/ollama) — 로컬 모델을 연결하는 기본 방법."
         ]
       },
       "relatedReading": {

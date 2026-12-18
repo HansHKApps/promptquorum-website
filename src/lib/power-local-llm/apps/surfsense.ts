@@ -15,7 +15,7 @@ export const app: ToolRecord = {
   worksWith: ['OpenAI API'], // README: any OpenAI-compatible API, or a local model
   engine: 'external',
   license: 'Apache-2.0',
-  price: 'freemium', // app is free; some SurfSense plugins (Google Search, Web Crawl, YouTube, …) need a paid license, 30-day free trial — surfsense.com/pricing
+  price: 'free', // free since v2.4.0 (2026-11-24): surfsense.com/pricing and release notes, read 2026-12-18
   hardware: { ramGb: null, vramGb: null, cpuOnly: null, variesByModel: true },
   stars: 16499, // github.com/MODSetter/SurfSense, read 2026-10-17
   addedDate: '2026-10-17',
@@ -49,8 +49,8 @@ export const app: ToolRecord = {
     version: '2.2.2',
     versionSourceUrl: 'https://github.com/MODSetter/SurfSense/releases',
   },
-  verdict: 'Best for people who want a private, NotebookLM-style desktop agent over their own documents with a model of their choice; limited by unverified privacy and offline claims, no Intel Mac or mobile build, paid web plugins, and the shutdown of the hosted version it grew out of.',
-  lastVerifiedDate: '2026-12-12',
+  verdict: 'Best for people who want a private, NotebookLM-style desktop agent over their own documents with a model of their choice; limited by unverified privacy and offline claims, no Intel Mac or mobile build, web search that needs your own SearXNG server, and the wind-down of the company behind the former paid plans.',
+  lastVerifiedDate: '2026-12-18',
   lastUpstreamUpdate: '2026-11-24', // GitHub release v2.4.0, read 2026-12-12
   lastUpstreamUpdateSource: 'https://github.com/MODSetter/SurfSense/releases',
 }
