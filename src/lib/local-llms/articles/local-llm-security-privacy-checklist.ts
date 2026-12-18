@@ -101,7 +101,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Local inference keeps prompt data off third-party servers. The remaining risks are: telemetry from the inference tool, model files from untrusted sources, unpatched versions, and the Ollama API being exposed on the network.',
             'Update Ollama to 0.17.1 or later: CVE-2026-7482 ("Bleeding Llama", rated critical) let an unauthenticated attacker read process memory from an exposed Ollama API.',
             'Ollama binds to localhost by default -- it is not accessible from other devices unless you explicitly set OLLAMA_HOST=0.0.0.0.',
-            'Verify what LM Studio sends: per its privacy policy it has no telemetry, but update checks and model search send anonymized data. Decline telemetry in GPT4All at first launch (it is opt-in) and block outbound traffic after downloading models.',
+            'Verify what LM Studio sends: per its privacy policy it has no telemetry, but update checks send app version, build, OS and IP address, and model search queries are anonymized. Decline telemetry in GPT4All at first launch (it is opt-in) and block outbound traffic after downloading models.',
             'Download model weights only from Hugging Face (huggingface.co) or the official Ollama library. Verify SHA256 checksums for sensitive deployments.',
             'For regulated data (HIPAA, GDPR, legal privilege): enable full-disk encryption, use an air-gapped machine, and audit all installed extensions.',
             'The engine under the tools matters too: eSecurity Planet describes llama.cpp as a backend or integration layer for Ollama, LM Studio, Jan and GPT4All. Two llama-server flaws (CVE-2026-43631 and CVE-2026-43632, CVSS 9.2) apply to servers run with `--sleep-idle-seconds` that untrusted clients can reach.',
@@ -114,7 +114,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '**Yes for prompt privacy: none of the four sends your chat prompts to a model provider when you run a local model.** What differs is each tool\'s network footprint and what you should check.',
           ],
           items: [
-            '**LM Studio:** the [LM Studio privacy policy](https://lmstudio.ai/app-privacy) states that the app "does not include telemetry or user-specific tracking" and does not handle your chats or documents unless you use LM Studio Cloud Services. Update checks and model search send limited, anonymized data. Enable "Serve on Local Network" only when other devices need the API.',
+            '**LM Studio:** the [LM Studio privacy policy](https://lmstudio.ai/app-privacy) states that the app "does not include telemetry or user-specific tracking" and does not handle your chats or documents unless you use LM Studio Cloud Services. Update checks send app version, build, OS and IP address; model search queries are anonymized. Enable "Serve on Local Network" only when other devices need the API.',
             '**Ollama:** per the [Ollama FAQ](https://docs.ollama.com/faq), "We don\'t see your prompts or data when you run locally", and the server binds to 127.0.0.1 port 11434 by default. Cloud models and web search are optional features that send prompts to Ollama\'s servers; set `OLLAMA_NO_CLOUD=1` to turn them off. Keep it updated (see the vulnerabilities section below).',
             '**Jan:** open source under the Apache 2.0 licence ([GitHub](https://github.com/janhq/jan)). Its [privacy page](https://docs.jan.ai/desktop/privacy) says analytics are opt-in ("Zero data collection until you say so"), chosen at first launch, and that your chats stay yours. Connecting a cloud provider sends your messages to that provider.',
             '**GPT4All:** telemetry and sharing chats to the Datalake are opt-in. Decline both at first launch and check the settings afterwards.',
@@ -139,7 +139,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             },
             {
               'When': 'Model search or download',
-              'What is sent': 'Anonymized search queries',
+              'What is sent': 'Anonymized search queries; IP on downloads',
               'Policy note': 'Not tied to a user profile',
             },
             {
@@ -168,7 +168,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           ],
           items: [
             '**CVE-2026-7482 ("Bleeding Llama"):** a heap out-of-bounds read in Ollama\'s GGUF model loader, fixed in Ollama 0.17.1; [The Hacker News](https://thehackernews.com/2026/05/ollama-out-of-bounds-read-vulnerability.html) reports a CVSS score of 9.1. An unauthenticated attacker who can reach the API can upload a crafted GGUF file and read process memory, which can include environment variables, API keys and conversation data. An install bound to localhost is not reachable from the network; exposed instances are.',
-            '**CVE-2026-42248 and CVE-2026-42249 (CVSS 7.7 each):** the Ollama for Windows updater does not verify the update binary and builds its staging path from HTTP response headers. [CERT Polska](https://cert.pl/en/posts/2026/04/CVE-2026-42248) lists versions 0.12.10 through 0.17.5 and named no patched release at disclosure; other reports give a higher upper bound. An attacker needs control of the update server the client contacts. Until a fix is confirmed in the Ollama release notes, Windows users can turn off automatic updates and install new versions manually from the official download.',
+            '**CVE-2026-42248 and CVE-2026-42249 (CVSS 4.0 7.7 from CERT Polska; NVD rates both 9.8 under CVSS 3.1):** the Ollama for Windows updater does not verify the update binary and builds its staging path from HTTP response headers. [CERT Polska](https://cert.pl/en/posts/2026/04/CVE-2026-42248) lists versions 0.12.10 through 0.17.5 and named no patched release at disclosure; other reports give a higher upper bound. An attacker needs control of the update server the client contacts. Until a fix is confirmed in the Ollama release notes, Windows users can turn off automatic updates and install new versions manually from the official download.',
             '**How to check your setup:** run `ollama --version` and update if it is below 0.17.1. Confirm `OLLAMA_HOST` is not set to 0.0.0.0, then try to reach port 11434 from another device on your network; the connection should be refused.',
           ],
         },
@@ -179,7 +179,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '**Many local tools share one inference engine, so a bug in that engine can matter beyond a single app.** [eSecurity Planet](https://www.esecurityplanet.com/threats/def-con-34-10-vulnerabilities-put-local-ai-at-risk/) describes llama.cpp as a backend or integration layer for Ollama, LM Studio, Jan and GPT4All, and reports 10 llama.cpp vulnerabilities from Cyera research presented in connection with DEF CON 34.',
           ],
           items: [
-            '**CVE-2026-43631 and CVE-2026-43632:** two use-after-free flaws in llama-server, each scored CVSS 4.0 9.2 in the [NVD entry](https://nvd.nist.gov/vuln/detail/CVE-2026-43632) (CVSS 3.1: 8.1, high attack complexity). The NVD text lists llama.cpp builds b7492 through b9060 and says they are triggered when llama-server runs with `--sleep-idle-seconds`; an attacker who can reach such a server could crash it or potentially run code.',
+            '**CVE-2026-43631 and CVE-2026-43632:** two use-after-free flaws in llama-server, each scored CVSS 4.0 9.2 in the [NVD entry](https://nvd.nist.gov/vuln/detail/CVE-2026-43632) (CVSS 3.1: 8.1, high attack complexity). The NVD text lists llama.cpp builds b7492 through b9060 and says they are triggered when llama-server runs with `--sleep-idle-seconds`; an attacker who can reach such a server could crash it or potentially run code. Cyera says both CVSS 9.2 flaws were among the five still unpatched at its most recent check.',
             '**How far it reaches:** [Cyera](https://www.cyera.com/blog/local-ai-security-fragility-vulnerabilities-inside-the-engine-running-your-local-models) lists the ten findings across the Android JNI wrapper, the llama-server HTTP lifecycle and GGUF metadata handling, and eSecurity Planet reports that five were still unpatched in a June 2026 assessment. Whether a desktop app is affected depends on whether it bundles an affected build and exposes llama-server, so check the vendor\'s release notes and the [llama.cpp releases](https://github.com/ggml-org/llama.cpp/releases) instead of relying on this snapshot.',
             '**What to do:** if you run llama-server yourself, leave `--sleep-idle-seconds` off on any server that untrusted clients can reach, put authentication in front of it instead of binding it to 0.0.0.0, and do not restore saved state or KV-cache files from sources you do not trust. These mitigations come from eSecurity Planet; for desktop apps, keep them on a current release and keep the API port closed to other devices.',
           ],
@@ -191,7 +191,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '**The model inference itself is private -- when you run a local model, your prompts are not sent to the model provider\'s servers.** But three other data flows can leak information:',
           ],
           items: [
-            '**Application telemetry**: LM Studio states in its privacy policy that it includes no telemetry or user-specific tracking, but update checks and model search send anonymized data. GPT4All telemetry is opt-in. Other tools may collect usage analytics, so verify with a firewall.',
+            '**Application telemetry**: LM Studio states in its privacy policy that it includes no telemetry or user-specific tracking, but update checks send app version, build, OS and IP address, and model search queries are anonymized. GPT4All telemetry is opt-in. Other tools may collect usage analytics, so verify with a firewall.',
             '**Model download sources**: malicious GGUF files can contain code that executes during model loading in vulnerable inference engines. An unverified model file is a supply chain risk.',
             '**Network exposure**: Ollama\'s API server is accessible to any process on your machine. If misconfigured with `OLLAMA_HOST=0.0.0.0`, it becomes accessible to your entire network without authentication.',
           ],
@@ -240,7 +240,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             },
             {
               type: 'plain-terms',
-              text: 'Local LLMs are private by default only if configured correctly — the 5 steps above cover the main attack surfaces for a local inference setup.',
+              text: 'Whether a local LLM stays private depends on its configuration. Five core steps cover the main attack surfaces: network access, model files, API binding, prompt logs and plugins.',
             },
           ],
           numberedItems: [
@@ -314,7 +314,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'network-isolation',
           title: 'How Do You Block Outbound Connections from Local LLMs?',
           content: '**Block outbound connections after the model is downloaded to prevent the inference tool from phoning home.** On macOS, use a per-application firewall such as LuLu or Little Snitch; on Linux, use an `iptables` owner rule for the `ollama` service user, or OpenSnitch:',
-          codeBlock: '# Linux: the official installer runs Ollama as the user "ollama"\nsudo iptables -A OUTPUT -m owner --uid-owner ollama ! -d 127.0.0.0/8 -j REJECT\nsudo ip6tables -A OUTPUT -m owner --uid-owner ollama ! -d ::1 -j REJECT\n# These rules are lost on reboot unless you save them\n\n# macOS: use LuLu or Little Snitch and deny outgoing connections for Ollama',
+          codeBlock: '# Linux: the official installer runs Ollama as the user "ollama"\nsudo iptables -A OUTPUT -m owner --uid-owner ollama ! -d 127.0.0.0/8 -j REJECT\nsudo ip6tables -A OUTPUT -m owner --uid-owner ollama ! -d ::1 -j REJECT\n# These rules are lost on reboot unless you save them\n# ollama pull fails while these rules are active\n# To remove them:\n# sudo iptables -D OUTPUT -m owner --uid-owner ollama ! -d 127.0.0.0/8 -j REJECT\n# sudo ip6tables -D OUTPUT -m owner --uid-owner ollama ! -d ::1 -j REJECT\n# Covers only the systemd service, not a manual `ollama serve` or Docker\n\n# macOS: use LuLu or Little Snitch and deny outgoing connections for Ollama',
           codeLanguage: 'bash',
         },
         telemetry: {
@@ -328,7 +328,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             },
             {
               Tool: '[LM Studio](https://lmstudio.ai)',
-              'Telemetry Default': 'None per policy; update/search send anonymized data',
+              'Telemetry Default': 'None per policy; update check sends IP',
               'How to Confirm/Disable': 'Nothing to disable; verify with a firewall or packet capture',
             },
             {
@@ -359,7 +359,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           faqs: [
             {
               q: 'Can a local LLM access my files or the internet?',
-              a: 'No -- the model itself is a static file that generates text. It has no ability to read your file system or make network requests. However, the inference tool running the model (Ollama, LM Studio) has normal OS-level access. Some tools include features that do read files -- such as GPT4All\'s LocalDocs or LM Studio\'s file attachment feature. These features are opt-in and explicitly documented.',
+              a: 'Not by itself -- the model itself is a static file that generates text. A model file by itself only produces text; a vulnerable loader, or tools you give the model, can read files or use the network. However, the inference tool running the model (Ollama, LM Studio) has normal OS-level access. Some tools include features that do read files -- such as GPT4All\'s LocalDocs or LM Studio\'s file attachment feature. These features are opt-in and explicitly documented.',
             },
             {
               q: 'Is it safe to use a local LLM with HIPAA-covered data?',
@@ -391,7 +391,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             },
             {
               q: 'Does LM Studio collect data or send it to its servers?',
-              a: 'The LM Studio privacy policy states that the application does not include telemetry or user-specific tracking. Update checks send the app version, OS and IP address (via CDN), and model search and downloads send anonymized search queries. Chat content and documents are not handled unless you use LM Studio Cloud Services. There is no usage-data setting to disable; verify with a firewall or packet capture.',
+              a: 'The LM Studio privacy policy states that the application does not include telemetry or user-specific tracking. Update checks send the app version, OS and IP address (via CDN), model search sends anonymized search queries, and model downloads also expose your IP address. Chat content and documents are not handled unless you use LM Studio Cloud Services. There is no usage-data setting to disable; verify with a firewall or packet capture.',
             },
             {
               q: 'Is Ollama safe to use?',
@@ -399,11 +399,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             },
             {
               q: 'How do I prevent Ollama from being accessed by other devices on my network?',
-              a: 'By default, Ollama binds to localhost (127.0.0.1:11434) and is not accessible from other devices. If you previously set OLLAMA_HOST=0.0.0.0 to allow network access, revert it: `export OLLAMA_HOST=127.0.0.1:11434`. Verify isolation by attempting to connect from another device on your network -- it should fail.',
+              a: 'By default, Ollama binds to localhost (127.0.0.1:11434) and is not accessible from other devices. If you previously set OLLAMA_HOST=0.0.0.0 to allow network access, remove the setting where you made it and restart Ollama. Linux service: run `sudo systemctl edit ollama.service`, delete the OLLAMA_HOST line, then `sudo systemctl daemon-reload && sudo systemctl restart ollama`. macOS app: run `launchctl unsetenv OLLAMA_HOST`, then quit and reopen Ollama. Windows: delete the OLLAMA_HOST environment variable and restart Ollama. Verify isolation by attempting to connect from another device on your network -- it should fail.',
             },
             {
               q: 'How do the four tools differ in their published privacy defaults?',
-              a: 'Per their own documentation: LM Studio states it has no telemetry, with update checks and model search sending anonymized data; Ollama states it does not see local prompts and binds to localhost by default; Jan makes analytics opt-in at first launch; GPT4All makes telemetry and Datalake sharing opt-in. This compares disclosed defaults, not overall security; verify with a firewall.',
+              a: 'Per their own documentation: LM Studio states it has no telemetry, with update checks sending version, OS and IP address and model search queries anonymized; Ollama states it does not see local prompts and binds to localhost by default; Jan makes analytics opt-in at first launch; GPT4All makes telemetry and Datalake sharing opt-in. This compares disclosed defaults, not overall security; verify with a firewall.',
             },
             {
               q: 'What are the biggest security risks of running a local LLM?',
@@ -411,7 +411,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             },
             {
               q: 'Do the llama.cpp vulnerabilities make LM Studio, Ollama, Jan or GPT4All unsafe?',
-              a: 'Not automatically. The two CVSS 9.2 flaws (CVE-2026-43631 and CVE-2026-43632) are in llama-server and, per the NVD, apply to builds b7492 through b9060 when `--sleep-idle-seconds` is enabled and an attacker can reach the server. Whether a desktop app is affected depends on the llama.cpp build it bundles and whether it exposes a server. Keep the app on a current release, keep API ports closed to other devices and read the vendor release notes. This is general information, not a security audit.',
+              a: 'Not automatically. The two CVSS 9.2 flaws (CVE-2026-43631 and CVE-2026-43632) are in llama-server and, per the NVD, apply to builds b7492 through b9060 when `--sleep-idle-seconds` is enabled and an attacker can reach the server. Whether a desktop app is affected depends on the llama.cpp build it bundles and whether it exposes a server. Keep the app on a current release, keep API ports closed to other devices and read the vendor release notes. This is general information, not a security audit. Cyera says both CVSS 9.2 flaws were among the five still unpatched at its most recent check.',
             },
           ],
         },
@@ -441,8 +441,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           content: '**Most local LLM security failures come from configuration oversights, not model vulnerabilities.** These are the six most frequent mistakes and how to fix each one.',
           items: [
             '**Mistake:** Downloading models from third-party sites (Discord, random GitHub releases). **Fix:** Use Hugging Face (huggingface.co) or Ollama library only. Verify with `sha256sum`.',
-            '**Mistake:** Assuming local inference = full privacy. **Fix:** Block outbound traffic after the model download, inspect LM Studio and GPT4All with a firewall, and decline GPT4All telemetry at first launch. Run `netstat -an | grep 11434` to confirm no unexpected ports.',
-            '**Mistake:** Leaving `OLLAMA_HOST=0.0.0.0` active after testing. **Fix:** Revert: `export OLLAMA_HOST=127.0.0.1:11434`. Test from another device — connection should be refused.',
+            '**Mistake:** Assuming local inference = full privacy. **Fix:** Block outbound traffic after the model download, inspect LM Studio and GPT4All with a firewall, and decline GPT4All telemetry at first launch. Run `netstat -an | grep 11434` and check that port 11434 listens on 127.0.0.1 only.',
+            '**Mistake:** Leaving `OLLAMA_HOST=0.0.0.0` active after testing. **Fix:** Remove the setting where you made it and restart Ollama (Linux service: `sudo systemctl edit ollama.service`, delete the line, `sudo systemctl daemon-reload && sudo systemctl restart ollama`; macOS app: `launchctl unsetenv OLLAMA_HOST`, quit and reopen; Windows: delete the environment variable and restart). Test from another device — connection should be refused.',
             '**Mistake:** Skipping disk encryption for HIPAA/GDPR workloads. **Fix:** Enable FileVault (macOS) or BitLocker (Windows). Encrypt the LM Studio chat log folder separately.',
             '**Mistake:** Not reviewing third-party extensions in Open WebUI or Jan AI. **Fix:** Audit installed extensions monthly. Remove any requesting network access you don\'t recognize.',
             '**Mistake:** Running an old Ollama version after a disclosed vulnerability. **Fix:** Run `ollama --version` and update to 0.17.1 or later. On Windows, also review the updater advisories in the vulnerabilities section above.',
@@ -538,7 +538,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             name: 'Can a local LLM access my files or the internet?',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'No -- the model itself is a static file that generates text. It has no ability to read your file system or make network requests. However, the inference tool running the model (Ollama, LM Studio) has normal OS-level access. Some tools include features that do read files -- such as GPT4All\'s LocalDocs or LM Studio\'s file attachment feature. These features are opt-in and explicitly documented.',
+              text: 'Not by itself -- the model itself is a static file that generates text. A model file by itself only produces text; a vulnerable loader, or tools you give the model, can read files or use the network. However, the inference tool running the model (Ollama, LM Studio) has normal OS-level access. Some tools include features that do read files -- such as GPT4All\'s LocalDocs or LM Studio\'s file attachment feature. These features are opt-in and explicitly documented.',
             },
           },
           {
@@ -602,7 +602,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             name: 'Does LM Studio collect data or send it to its servers?',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'The LM Studio privacy policy states that the application does not include telemetry or user-specific tracking. Update checks send the app version, OS and IP address (via CDN), and model search and downloads send anonymized search queries. Chat content and documents are not handled unless you use LM Studio Cloud Services. There is no usage-data setting to disable; verify with a firewall or packet capture.',
+              text: 'The LM Studio privacy policy states that the application does not include telemetry or user-specific tracking. Update checks send the app version, OS and IP address (via CDN), model search sends anonymized search queries, and model downloads also expose your IP address. Chat content and documents are not handled unless you use LM Studio Cloud Services. There is no usage-data setting to disable; verify with a firewall or packet capture.',
             },
           },
           {
@@ -618,7 +618,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             name: 'How do I prevent Ollama from being accessed by other devices on my network?',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'By default, Ollama binds to localhost (127.0.0.1:11434) and is not accessible from other devices. If you previously set OLLAMA_HOST=0.0.0.0 to allow network access, revert it: `export OLLAMA_HOST=127.0.0.1:11434`. Verify isolation by attempting to connect from another device on your network -- it should fail.',
+              text: 'By default, Ollama binds to localhost (127.0.0.1:11434) and is not accessible from other devices. If you previously set OLLAMA_HOST=0.0.0.0 to allow network access, remove the setting where you made it and restart Ollama. Linux service: run `sudo systemctl edit ollama.service`, delete the OLLAMA_HOST line, then `sudo systemctl daemon-reload && sudo systemctl restart ollama`. macOS app: run `launchctl unsetenv OLLAMA_HOST`, then quit and reopen Ollama. Windows: delete the OLLAMA_HOST environment variable and restart Ollama. Verify isolation by attempting to connect from another device on your network -- it should fail.',
             },
           },
           {
@@ -626,7 +626,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             name: 'How do the four tools differ in their published privacy defaults?',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'Per their own documentation: LM Studio states it has no telemetry, with update checks and model search sending anonymized data; Ollama states it does not see local prompts and binds to localhost by default; Jan makes analytics opt-in at first launch; GPT4All makes telemetry and Datalake sharing opt-in. This compares disclosed defaults, not overall security; verify with a firewall.',
+              text: 'Per their own documentation: LM Studio states it has no telemetry, with update checks sending version, OS and IP address and model search queries anonymized; Ollama states it does not see local prompts and binds to localhost by default; Jan makes analytics opt-in at first launch; GPT4All makes telemetry and Datalake sharing opt-in. This compares disclosed defaults, not overall security; verify with a firewall.',
             },
           },
           {
@@ -642,7 +642,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             name: 'Do the llama.cpp vulnerabilities make LM Studio, Ollama, Jan or GPT4All unsafe?',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'Not automatically. The two CVSS 9.2 flaws (CVE-2026-43631 and CVE-2026-43632) are in llama-server and, per the NVD, apply to builds b7492 through b9060 when `--sleep-idle-seconds` is enabled and an attacker can reach the server. Whether a desktop app is affected depends on the llama.cpp build it bundles and whether it exposes a server. Keep the app on a current release, keep API ports closed to other devices and read the vendor release notes. This is general information, not a security audit.',
+              text: 'Not automatically. The two CVSS 9.2 flaws (CVE-2026-43631 and CVE-2026-43632) are in llama-server and, per the NVD, apply to builds b7492 through b9060 when `--sleep-idle-seconds` is enabled and an attacker can reach the server. Whether a desktop app is affected depends on the llama.cpp build it bundles and whether it exposes a server. Keep the app on a current release, keep API ports closed to other devices and read the vendor release notes. This is general information, not a security audit. Cyera says both CVSS 9.2 flaws were among the five still unpatched at its most recent check.',
             },
           },
         ],
@@ -727,7 +727,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'La inferencia local mantiene los datos de los prompts fuera de servidores de terceros. Los riesgos restantes son: telemetría de la herramienta de inferencia, archivos de modelos de fuentes no confiables, versiones sin parchear y la API de Ollama expuesta en la red.',
           'Actualiza Ollama a la versión 0.17.1 o posterior: CVE-2026-7482 ("Bleeding Llama", de gravedad crítica) permitía a un atacante sin autenticación leer la memoria del proceso desde una API de Ollama expuesta.',
           'Ollama se enlaza a localhost por defecto -- no es accesible desde otros dispositivos a menos que establezcas explícitamente OLLAMA_HOST=0.0.0.0.',
-          'Verifica qué envía LM Studio: según su política de privacidad no incluye telemetría, pero las comprobaciones de actualización y la búsqueda de modelos envían datos anonimizados. Rechaza la telemetría de GPT4All en el primer inicio (es opt-in) y bloquea el tráfico saliente tras descargar los modelos.',
+          'Verifica qué envía LM Studio: según su política de privacidad no incluye telemetría, pero las comprobaciones de actualización envían versión de la app, build, sistema operativo y dirección IP, y las búsquedas de modelos van anonimizadas. Rechaza la telemetría de GPT4All en el primer inicio (es opt-in) y bloquea el tráfico saliente tras descargar los modelos.',
           'Descarga los pesos del modelo únicamente desde Hugging Face (huggingface.co) o la biblioteca oficial de Ollama. Verifica los checksums SHA256 para implementaciones sensibles.',
           'Para datos regulados (HIPAA, GDPR, privilegio legal): habilita el cifrado de disco completo, usa una máquina con air-gap y audita todas las extensiones instaladas.',
           'El motor que hay debajo de las herramientas también importa: según eSecurity Planet, llama.cpp es un backend o capa de integración de Ollama, LM Studio, Jan y GPT4All. Dos fallos de llama-server (CVE-2026-43631 y CVE-2026-43632, CVSS 9.2) afectan a servidores ejecutados con `--sleep-idle-seconds` que clientes no confiables pueden alcanzar.',
@@ -740,7 +740,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Sí en cuanto a privacidad de prompts: ninguna de las cuatro herramientas envía los prompts de tus chats a un proveedor de modelos cuando ejecutas un modelo local.** Lo que cambia es la huella de red de cada herramienta y lo que conviene comprobar.',
         ],
         items: [
-          '**LM Studio:** la [política de privacidad de LM Studio](https://lmstudio.ai/app-privacy) indica que la app "no incluye telemetría ni seguimiento específico de usuarios" y que no gestiona tus chats ni documentos salvo que uses los servicios en la nube de LM Studio. Las comprobaciones de actualización y la búsqueda de modelos envían datos limitados y anonimizados. Activa "Serve on Local Network" solo cuando otros dispositivos necesiten la API.',
+          '**LM Studio:** la [política de privacidad de LM Studio](https://lmstudio.ai/app-privacy) indica que la app "no incluye telemetría ni seguimiento específico de usuarios" y que no gestiona tus chats ni documentos salvo que uses los servicios en la nube de LM Studio. Las comprobaciones de actualización envían versión de la app, build, sistema operativo y dirección IP; las consultas de búsqueda de modelos van anonimizadas. Activa "Serve on Local Network" solo cuando otros dispositivos necesiten la API.',
           '**Ollama:** según las [preguntas frecuentes de Ollama](https://docs.ollama.com/faq) ("We don\'t see your prompts or data when you run locally", es decir, no ven tus prompts ni tus datos cuando lo ejecutas en local), el servidor se enlaza por defecto a 127.0.0.1 en el puerto 11434. Los modelos en la nube y la búsqueda web son funciones opcionales que envían prompts a los servidores de Ollama; establece `OLLAMA_NO_CLOUD=1` para desactivarlas. Mantenlo actualizado (consulta la sección de vulnerabilidades más abajo).',
           '**Jan:** código abierto con licencia Apache 2.0 ([GitHub](https://github.com/janhq/jan)). Su [página de privacidad](https://docs.jan.ai/desktop/privacy) indica que la analítica es opt-in ("Zero data collection until you say so", es decir, ninguna recopilación de datos hasta que tú lo decidas), se elige en el primer inicio y que tus chats siguen siendo tuyos. Si conectas un proveedor en la nube, tus mensajes se envían a ese proveedor.',
           '**GPT4All:** la telemetría y el uso compartido de chats con el Datalake son opt-in. Recházalos ambos en el primer inicio y revisa los ajustes después.',
@@ -765,7 +765,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'Cuándo': 'Búsqueda o descarga de modelos',
-            'Qué se envía': 'Consultas de búsqueda anonimizadas',
+            'Qué se envía': 'Consultas anonimizadas; IP en las descargas',
             'Nota de la política': 'No vinculadas a un perfil de usuario',
           },
           {
@@ -794,7 +794,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '**CVE-2026-7482 ("Bleeding Llama"):** una lectura fuera de límites en el heap del cargador de modelos GGUF de Ollama, corregida en Ollama 0.17.1; [The Hacker News](https://thehackernews.com/2026/05/ollama-out-of-bounds-read-vulnerability.html) informa de una puntuación CVSS de 9.1. Un atacante sin autenticación que pueda alcanzar la API puede subir un archivo GGUF manipulado y leer la memoria del proceso, que puede incluir variables de entorno, claves de API y datos de conversaciones. Una instalación enlazada a localhost no es accesible desde la red; las instancias expuestas sí.',
-          '**CVE-2026-42248 y CVE-2026-42249 (CVSS 7.7 cada una):** el actualizador de Ollama para Windows no verifica el binario de actualización y construye su ruta de preparación a partir de las cabeceras de la respuesta HTTP. [CERT Polska](https://cert.pl/en/posts/2026/04/CVE-2026-42248) enumera las versiones 0.12.10 a 0.17.5 y no indicó ninguna versión corregida en el momento de la divulgación; otros informes dan un límite superior mayor. El atacante necesita controlar el servidor de actualizaciones con el que contacta el cliente. Hasta que se confirme una corrección en las notas de versión de Ollama, los usuarios de Windows pueden desactivar las actualizaciones automáticas e instalar las nuevas versiones manualmente desde la descarga oficial.',
+          '**CVE-2026-42248 y CVE-2026-42249 (CVSS 4.0 7.7 según CERT Polska; NVD puntúa ambas con 9.8 en CVSS 3.1):** el actualizador de Ollama para Windows no verifica el binario de actualización y construye su ruta de preparación a partir de las cabeceras de la respuesta HTTP. [CERT Polska](https://cert.pl/en/posts/2026/04/CVE-2026-42248) enumera las versiones 0.12.10 a 0.17.5 y no indicó ninguna versión corregida en el momento de la divulgación; otros informes dan un límite superior mayor. El atacante necesita controlar el servidor de actualizaciones con el que contacta el cliente. Hasta que se confirme una corrección en las notas de versión de Ollama, los usuarios de Windows pueden desactivar las actualizaciones automáticas e instalar las nuevas versiones manualmente desde la descarga oficial.',
           '**Cómo comprobar tu configuración:** ejecuta `ollama --version` y actualiza si es inferior a 0.17.1. Confirma que `OLLAMA_HOST` no esté establecido en 0.0.0.0 e intenta acceder al puerto 11434 desde otro dispositivo de tu red; la conexión debería ser rechazada.',
         ],
       },
@@ -805,7 +805,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Muchas herramientas locales comparten el mismo motor de inferencia, así que un error en ese motor puede importar más allá de una sola aplicación.** [eSecurity Planet](https://www.esecurityplanet.com/threats/def-con-34-10-vulnerabilities-put-local-ai-at-risk/) describe llama.cpp como un backend o capa de integración de Ollama, LM Studio, Jan y GPT4All, e informa de 10 vulnerabilidades de llama.cpp procedentes de una investigación de Cyera presentada en relación con DEF CON 34.',
         ],
         items: [
-          '**CVE-2026-43631 y CVE-2026-43632:** dos fallos use-after-free en llama-server, cada uno puntuado con CVSS 4.0 9.2 en la [ficha del NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-43632) (CVSS 3.1: 8.1, complejidad de ataque alta). El texto del NVD indica los builds de llama.cpp b7492 a b9060 y que se activan cuando llama-server se ejecuta con `--sleep-idle-seconds`; un atacante que alcance ese servidor podría bloquearlo o, potencialmente, ejecutar código.',
+          '**CVE-2026-43631 y CVE-2026-43632:** dos fallos use-after-free en llama-server, cada uno puntuado con CVSS 4.0 9.2 en la [ficha del NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-43632) (CVSS 3.1: 8.1, complejidad de ataque alta). El texto del NVD indica los builds de llama.cpp b7492 a b9060 y que se activan cuando llama-server se ejecuta con `--sleep-idle-seconds`; un atacante que alcance ese servidor podría bloquearlo o, potencialmente, ejecutar código. Cyera indica que los dos fallos con CVSS 9.2 estaban entre los cinco aún sin parche en su última comprobación.',
           '**Hasta dónde llega:** [Cyera](https://www.cyera.com/blog/local-ai-security-fragility-vulnerabilities-inside-the-engine-running-your-local-models) reparte los diez hallazgos entre el wrapper JNI de Android, el ciclo de vida HTTP de llama-server y el tratamiento de metadatos GGUF, y eSecurity Planet informa de que cinco seguían sin parchear en una evaluación de junio de 2026. Que una aplicación de escritorio esté afectada depende de si incluye un build afectado y expone llama-server, así que consulta las notas de versión del fabricante y las [versiones de llama.cpp](https://github.com/ggml-org/llama.cpp/releases) en lugar de fiarte de esta instantánea.',
           '**Qué hacer:** si ejecutas llama-server tú mismo, deja `--sleep-idle-seconds` desactivado en cualquier servidor al que puedan llegar clientes no confiables, pon autenticación delante en lugar de enlazarlo a 0.0.0.0 y no restaures estados guardados ni archivos de caché KV de fuentes en las que no confíes. Estas mitigaciones proceden de eSecurity Planet; en las aplicaciones de escritorio, mantenlas en una versión actual y el puerto de la API cerrado a otros dispositivos.',
         ],
@@ -817,7 +817,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**La inferencia del modelo en sí es privada -- al ejecutar un modelo local, tus prompts no se envían a los servidores del proveedor del modelo.** Pero otros tres flujos de datos pueden filtrar información:',
         ],
         items: [
-          '**Telemetría de aplicaciones**: LM Studio indica en su política de privacidad que no incluye telemetría ni seguimiento de usuarios, pero las comprobaciones de actualización y la búsqueda de modelos envían datos anonimizados. La telemetría de GPT4All es opt-in. Otras herramientas pueden recopilar análisis de uso; verifica con un firewall.',
+          '**Telemetría de aplicaciones**: LM Studio indica en su política de privacidad que no incluye telemetría ni seguimiento de usuarios, pero las comprobaciones de actualización envían versión de la app, build, sistema operativo y dirección IP, y las búsquedas de modelos van anonimizadas. La telemetría de GPT4All es opt-in. Otras herramientas pueden recopilar análisis de uso; verifica con un firewall.',
           '**Fuentes de descarga de modelos**: los archivos GGUF maliciosos pueden contener código que se ejecuta durante la carga del modelo en motores de inferencia vulnerables. Un archivo de modelo no verificado es un riesgo de cadena de suministro.',
           '**Exposición de red**: el servidor API de Ollama es accesible para cualquier proceso en tu máquina. Si se configura incorrectamente con `OLLAMA_HOST=0.0.0.0`, se vuelve accesible a toda tu red sin autenticación.',
         ],
@@ -866,7 +866,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: 'plain-terms',
-            text: 'Los LLMs locales son privados por defecto solo si están bien configurados — los 5 pasos anteriores cubren las principales superficies de ataque de una configuración de inferencia local.',
+            text: 'Que un LLM local siga siendo privado depende de su configuración. Cinco pasos básicos cubren las principales superficies de ataque: acceso a la red, archivos de modelo, enlace de la API, registros de prompts y plugins.',
           },
         ],
         numberedItems: [
@@ -940,7 +940,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'network-isolation',
         title: '¿Cómo bloquear las conexiones salientes de los LLMs locales?',
         content: '**Bloquea las conexiones salientes después de descargar el modelo para evitar que la herramienta de inferencia haga llamadas al exterior.** En macOS, usa un firewall por aplicación como LuLu o Little Snitch; en Linux, usa una regla `iptables` por propietario para el usuario de servicio `ollama`, u OpenSnitch:',
-        codeBlock: '# Linux: el instalador oficial ejecuta Ollama como el usuario "ollama"\nsudo iptables -A OUTPUT -m owner --uid-owner ollama ! -d 127.0.0.0/8 -j REJECT\nsudo ip6tables -A OUTPUT -m owner --uid-owner ollama ! -d ::1 -j REJECT\n# Estas reglas se pierden al reiniciar si no las guardas\n\n# macOS: usa LuLu o Little Snitch y deniega las conexiones salientes de Ollama',
+        codeBlock: '# Linux: el instalador oficial ejecuta Ollama como el usuario "ollama"\nsudo iptables -A OUTPUT -m owner --uid-owner ollama ! -d 127.0.0.0/8 -j REJECT\nsudo ip6tables -A OUTPUT -m owner --uid-owner ollama ! -d ::1 -j REJECT\n# Estas reglas se pierden al reiniciar si no las guardas\n# ollama pull falla mientras estas reglas estén activas\n# Para eliminarlas:\n# sudo iptables -D OUTPUT -m owner --uid-owner ollama ! -d 127.0.0.0/8 -j REJECT\n# sudo ip6tables -D OUTPUT -m owner --uid-owner ollama ! -d ::1 -j REJECT\n# Solo cubre el servicio systemd, no un `ollama serve` manual ni Docker\n\n# macOS: usa LuLu o Little Snitch y deniega las conexiones salientes de Ollama',
         codeLanguage: 'bash',
       },
       telemetry: {
@@ -954,7 +954,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Herramienta: '[LM Studio](https://lmstudio.ai)',
-            'Telemetría por defecto': 'Ninguna (política); actualización/búsqueda anónimas',
+            'Telemetría por defecto': 'Ninguna (política); la actualización envía la IP',
             'Cómo confirmar/deshabilitar': 'Nada que desactivar; verifica con un firewall',
           },
           {
@@ -985,7 +985,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: '¿Puede un LLM local acceder a mis archivos o a internet?',
-            a: 'No -- el modelo en sí es un archivo estático que genera texto. No tiene capacidad para leer tu sistema de archivos ni hacer solicitudes de red. Sin embargo, la herramienta de inferencia que ejecuta el modelo (Ollama, LM Studio) tiene acceso normal a nivel de sistema operativo. Algunas herramientas incluyen funciones que sí leen archivos -- como LocalDocs de GPT4All o la función de adjuntar archivos de LM Studio. Estas funciones son opt-in y están explícitamente documentadas.',
+            a: 'No por sí solo -- el modelo en sí es un archivo estático que genera texto. Un archivo de modelo por sí solo únicamente genera texto; un cargador vulnerable, o las herramientas que das al modelo, pueden leer archivos o usar la red. Sin embargo, la herramienta de inferencia que ejecuta el modelo (Ollama, LM Studio) tiene acceso normal a nivel de sistema operativo. Algunas herramientas incluyen funciones que sí leen archivos -- como LocalDocs de GPT4All o la función de adjuntar archivos de LM Studio. Estas funciones son opt-in y están explícitamente documentadas.',
           },
           {
             q: '¿Es seguro usar un LLM local con datos cubiertos por HIPAA?',
@@ -1017,7 +1017,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿LM Studio recopila datos o los envía a sus servidores?',
-            a: 'La política de privacidad de LM Studio indica que la aplicación no incluye telemetría ni seguimiento específico de usuarios. Las comprobaciones de actualización envían la versión de la app, el sistema operativo y la IP (vía CDN), y la búsqueda y descarga de modelos envían consultas de búsqueda anonimizadas. El contenido de los chats y documentos no se procesa salvo que uses los servicios en la nube de LM Studio. No hay ningún ajuste de datos de uso que desactivar; verifica con un firewall o una captura de paquetes.',
+            a: 'La política de privacidad de LM Studio indica que la aplicación no incluye telemetría ni seguimiento específico de usuarios. Las comprobaciones de actualización envían la versión de la app, el sistema operativo y la IP (vía CDN), la búsqueda de modelos envía consultas anonimizadas y las descargas de modelos también exponen tu dirección IP. El contenido de los chats y documentos no se procesa salvo que uses los servicios en la nube de LM Studio. No hay ningún ajuste de datos de uso que desactivar; verifica con un firewall o una captura de paquetes.',
           },
           {
             q: '¿Es seguro usar Ollama?',
@@ -1025,11 +1025,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Cómo evito que otros dispositivos en mi red accedan a Ollama?',
-            a: 'Por defecto, Ollama se enlaza a localhost (127.0.0.1:11434) y no es accesible desde otros dispositivos. Si anteriormente configuraste OLLAMA_HOST=0.0.0.0 para permitir acceso en red, reviértelo: `export OLLAMA_HOST=127.0.0.1:11434`. Verifica el aislamiento intentando conectarte desde otro dispositivo en tu red -- debería fallar.',
+            a: 'Por defecto, Ollama se enlaza a localhost (127.0.0.1:11434) y no es accesible desde otros dispositivos. Si anteriormente configuraste OLLAMA_HOST=0.0.0.0 para permitir acceso en red, elimina el ajuste donde lo creaste y reinicia Ollama. Servicio en Linux: ejecuta `sudo systemctl edit ollama.service`, borra la línea OLLAMA_HOST y luego `sudo systemctl daemon-reload && sudo systemctl restart ollama`. App de macOS: ejecuta `launchctl unsetenv OLLAMA_HOST`, cierra Ollama y vuelve a abrirlo. Windows: elimina la variable de entorno OLLAMA_HOST y reinicia Ollama. Verifica el aislamiento intentando conectarte desde otro dispositivo en tu red -- debería fallar.',
           },
           {
             q: '¿En qué se diferencian las cuatro herramientas según sus valores por defecto publicados?',
-            a: 'Según su documentación: LM Studio indica que no incluye telemetría (las comprobaciones de actualización y la búsqueda de modelos envían datos anonimizados); Ollama afirma no ver los prompts locales y se enlaza por defecto a localhost; en Jan la analítica es opt-in; en GPT4All la telemetría y el uso compartido con el Datalake son opt-in. Es una comparación de valores declarados, no de seguridad global; verifica con un firewall.',
+            a: 'Según su documentación: LM Studio indica que no incluye telemetría (las comprobaciones de actualización envían versión, sistema operativo e IP; las búsquedas de modelos van anonimizadas); Ollama afirma no ver los prompts locales y se enlaza por defecto a localhost; en Jan la analítica es opt-in; en GPT4All la telemetría y el uso compartido con el Datalake son opt-in. Es una comparación de valores declarados, no de seguridad global; verifica con un firewall.',
           },
           {
             q: '¿Cuáles son los mayores riesgos de seguridad de ejecutar un LLM local?',
@@ -1037,7 +1037,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Hacen las vulnerabilidades de llama.cpp que LM Studio, Ollama, Jan o GPT4All sean inseguros?',
-            a: 'No automáticamente. Los dos fallos con CVSS 9.2 (CVE-2026-43631 y CVE-2026-43632) están en llama-server y, según el NVD, afectan a los builds b7492 a b9060 cuando `--sleep-idle-seconds` está activado y un atacante alcanza el servidor. Que una aplicación de escritorio esté afectada depende del build de llama.cpp que incluya y de si expone un servidor. Mantén la aplicación actualizada, los puertos de API cerrados a otros dispositivos y lee las notas de versión del fabricante. Es información general, no una auditoría de seguridad.',
+            a: 'No automáticamente. Los dos fallos con CVSS 9.2 (CVE-2026-43631 y CVE-2026-43632) están en llama-server y, según el NVD, afectan a los builds b7492 a b9060 cuando `--sleep-idle-seconds` está activado y un atacante alcanza el servidor. Que una aplicación de escritorio esté afectada depende del build de llama.cpp que incluya y de si expone un servidor. Mantén la aplicación actualizada, los puertos de API cerrados a otros dispositivos y lee las notas de versión del fabricante. Es información general, no una auditoría de seguridad. Cyera indica que los dos fallos con CVSS 9.2 estaban entre los cinco aún sin parche en su última comprobación.',
           },
         ],
       },
@@ -1067,8 +1067,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: '**La mayoría de los fallos de seguridad en LLMs locales provienen de descuidos de configuración, no de vulnerabilidades del modelo.** Estos son los seis errores más frecuentes y cómo corregir cada uno.',
         items: [
           '**Error:** Descargar modelos de sitios de terceros (Discord, GitHub releases aleatorios). **Solución:** Usa solo Hugging Face (huggingface.co) o la biblioteca de Ollama. Verifica con `sha256sum`.',
-          '**Error:** Asumir que inferencia local = privacidad total. **Solución:** Bloquea el tráfico saliente tras descargar el modelo, inspecciona LM Studio y GPT4All con un firewall y rechaza la telemetría de GPT4All en el primer inicio. Ejecuta `netstat -an | grep 11434` para confirmar que no hay puertos inesperados.',
-          '**Error:** Dejar `OLLAMA_HOST=0.0.0.0` activo después de pruebas. **Solución:** Revierte: `export OLLAMA_HOST=127.0.0.1:11434`. Prueba desde otro dispositivo -- la conexión debe ser rechazada.',
+          '**Error:** Asumir que inferencia local = privacidad total. **Solución:** Bloquea el tráfico saliente tras descargar el modelo, inspecciona LM Studio y GPT4All con un firewall y rechaza la telemetría de GPT4All en el primer inicio. Ejecuta `netstat -an | grep 11434` y comprueba que el puerto 11434 escucha solo en 127.0.0.1.',
+          '**Error:** Dejar `OLLAMA_HOST=0.0.0.0` activo después de pruebas. **Solución:** Elimina el ajuste donde lo creaste y reinicia Ollama (servicio en Linux: `sudo systemctl edit ollama.service`, borra la línea, `sudo systemctl daemon-reload && sudo systemctl restart ollama`; app de macOS: `launchctl unsetenv OLLAMA_HOST`, cerrar y abrir; Windows: elimina la variable de entorno y reinicia). Prueba desde otro dispositivo -- la conexión debe ser rechazada.',
           '**Error:** Omitir el cifrado de disco para cargas de trabajo HIPAA/GDPR. **Solución:** Habilita FileVault (macOS) o BitLocker (Windows). Cifra la carpeta de registros de chat de LM Studio por separado.',
           '**Error:** No revisar las extensiones de terceros en Open WebUI o Jan AI. **Solución:** Audita las extensiones instaladas mensualmente. Elimina cualquiera que solicite acceso a la red que no reconozcas.',
           '**Error:** Seguir con una versión antigua de Ollama tras divulgarse una vulnerabilidad. **Solución:** Ejecuta `ollama --version` y actualiza a 0.17.1 o posterior. En Windows, revisa además los avisos sobre el actualizador en la sección de vulnerabilidades de más arriba.',
@@ -1164,7 +1164,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: '¿Puede un LLM local acceder a mis archivos o a internet?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'No -- el modelo en sí es un archivo estático que genera texto. No tiene capacidad para leer tu sistema de archivos ni hacer solicitudes de red. Sin embargo, la herramienta de inferencia que ejecuta el modelo (Ollama, LM Studio) tiene acceso normal a nivel de sistema operativo. Algunas herramientas incluyen funciones que sí leen archivos -- como LocalDocs de GPT4All o la función de adjuntar archivos de LM Studio. Estas funciones son opt-in y están explícitamente documentadas.',
+            text: 'No por sí solo -- el modelo en sí es un archivo estático que genera texto. Un archivo de modelo por sí solo únicamente genera texto; un cargador vulnerable, o las herramientas que das al modelo, pueden leer archivos o usar la red. Sin embargo, la herramienta de inferencia que ejecuta el modelo (Ollama, LM Studio) tiene acceso normal a nivel de sistema operativo. Algunas herramientas incluyen funciones que sí leen archivos -- como LocalDocs de GPT4All o la función de adjuntar archivos de LM Studio. Estas funciones son opt-in y están explícitamente documentadas.',
           },
         },
         {
@@ -1228,7 +1228,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: '¿LM Studio recopila datos o los envía a sus servidores?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'La política de privacidad de LM Studio indica que la aplicación no incluye telemetría ni seguimiento específico de usuarios. Las comprobaciones de actualización envían la versión de la app, el sistema operativo y la IP (vía CDN), y la búsqueda y descarga de modelos envían consultas de búsqueda anonimizadas. El contenido de los chats y documentos no se procesa salvo que uses los servicios en la nube de LM Studio. No hay ningún ajuste de datos de uso que desactivar; verifica con un firewall o una captura de paquetes.',
+            text: 'La política de privacidad de LM Studio indica que la aplicación no incluye telemetría ni seguimiento específico de usuarios. Las comprobaciones de actualización envían la versión de la app, el sistema operativo y la IP (vía CDN), la búsqueda de modelos envía consultas anonimizadas y las descargas de modelos también exponen tu dirección IP. El contenido de los chats y documentos no se procesa salvo que uses los servicios en la nube de LM Studio. No hay ningún ajuste de datos de uso que desactivar; verifica con un firewall o una captura de paquetes.',
           },
         },
         {
@@ -1244,7 +1244,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: '¿Cómo evito que otros dispositivos en mi red accedan a Ollama?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Por defecto, Ollama se enlaza a localhost (127.0.0.1:11434) y no es accesible desde otros dispositivos. Si anteriormente configuraste OLLAMA_HOST=0.0.0.0 para permitir acceso en red, reviértelo: `export OLLAMA_HOST=127.0.0.1:11434`. Verifica el aislamiento intentando conectarte desde otro dispositivo en tu red -- debería fallar.',
+            text: 'Por defecto, Ollama se enlaza a localhost (127.0.0.1:11434) y no es accesible desde otros dispositivos. Si anteriormente configuraste OLLAMA_HOST=0.0.0.0 para permitir acceso en red, elimina el ajuste donde lo creaste y reinicia Ollama. Servicio en Linux: ejecuta `sudo systemctl edit ollama.service`, borra la línea OLLAMA_HOST y luego `sudo systemctl daemon-reload && sudo systemctl restart ollama`. App de macOS: ejecuta `launchctl unsetenv OLLAMA_HOST`, cierra Ollama y vuelve a abrirlo. Windows: elimina la variable de entorno OLLAMA_HOST y reinicia Ollama. Verifica el aislamiento intentando conectarte desde otro dispositivo en tu red -- debería fallar.',
           },
         },
         {
@@ -1252,7 +1252,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: '¿En qué se diferencian las cuatro herramientas según sus valores por defecto publicados?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Según su documentación: LM Studio indica que no incluye telemetría (las comprobaciones de actualización y la búsqueda de modelos envían datos anonimizados); Ollama afirma no ver los prompts locales y se enlaza por defecto a localhost; en Jan la analítica es opt-in; en GPT4All la telemetría y el uso compartido con el Datalake son opt-in. Es una comparación de valores declarados, no de seguridad global; verifica con un firewall.',
+            text: 'Según su documentación: LM Studio indica que no incluye telemetría (las comprobaciones de actualización envían versión, sistema operativo e IP; las búsquedas de modelos van anonimizadas); Ollama afirma no ver los prompts locales y se enlaza por defecto a localhost; en Jan la analítica es opt-in; en GPT4All la telemetría y el uso compartido con el Datalake son opt-in. Es una comparación de valores declarados, no de seguridad global; verifica con un firewall.',
           },
         },
         {
@@ -1268,7 +1268,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: '¿Hacen las vulnerabilidades de llama.cpp que LM Studio, Ollama, Jan o GPT4All sean inseguros?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'No automáticamente. Los dos fallos con CVSS 9.2 (CVE-2026-43631 y CVE-2026-43632) están en llama-server y, según el NVD, afectan a los builds b7492 a b9060 cuando `--sleep-idle-seconds` está activado y un atacante alcanza el servidor. Que una aplicación de escritorio esté afectada depende del build de llama.cpp que incluya y de si expone un servidor. Mantén la aplicación actualizada, los puertos de API cerrados a otros dispositivos y lee las notas de versión del fabricante. Es información general, no una auditoría de seguridad.',
+            text: 'No automáticamente. Los dos fallos con CVSS 9.2 (CVE-2026-43631 y CVE-2026-43632) están en llama-server y, según el NVD, afectan a los builds b7492 a b9060 cuando `--sleep-idle-seconds` está activado y un atacante alcanza el servidor. Que una aplicación de escritorio esté afectada depende del build de llama.cpp que incluya y de si expone un servidor. Mantén la aplicación actualizada, los puertos de API cerrados a otros dispositivos y lee las notas de versión del fabricante. Es información general, no una auditoría de seguridad. Cyera indica que los dos fallos con CVSS 9.2 estaban entre los cinco aún sin parche en su última comprobación.',
           },
         },
       ],
@@ -1353,7 +1353,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'يُبقي الاستدلال المحلي بيانات المطالبات بعيدة عن خوادم الطرف الثالث. المخاطر المتبقية هي: القياس عن بُعد لأداة الاستدلال، وملفات النماذج من مصادر غير موثوقة، والإصدارات غير المحدَّثة، وواجهة API لـOllama المكشوفة على الشبكة.',
           'حدّث Ollama إلى الإصدار 0.17.1 أو أحدث: أتاحت الثغرة CVE-2026-7482 ("Bleeding Llama"، بتصنيف حرج) لمهاجم غير مصادَق قراءة ذاكرة العملية من واجهة API مكشوفة لـOllama.',
           'يرتبط Ollama بـlocalhost افتراضيًا — وهو غير قابل للوصول من أجهزة أخرى ما لم تضبط صراحةً OLLAMA_HOST=0.0.0.0.',
-          'تحقق مما يرسله LM Studio: وفق سياسة الخصوصية لا يتضمن قياسًا عن بُعد، لكن فحوصات التحديث والبحث عن النماذج ترسل بيانات مجهولة الهوية. ارفض القياس عن بُعد في GPT4All عند أول تشغيل (هو اختياري) واحجب الاتصالات الصادرة بعد تنزيل النماذج.',
+          'تحقق مما يرسله LM Studio: وفق سياسة الخصوصية لا يتضمن قياسًا عن بُعد، لكن فحوصات التحديث ترسل إصدار التطبيق ورقم البناء ونظام التشغيل وعنوان IP، أما استعلامات البحث عن النماذج فمجهولة الهوية. ارفض القياس عن بُعد في GPT4All عند أول تشغيل (هو اختياري) واحجب الاتصالات الصادرة بعد تنزيل النماذج.',
           'نزّل أوزان النموذج فقط من Hugging Face (huggingface.co) أو مكتبة Ollama الرسمية. تحقق من checksums بصيغة SHA256 للتطبيقات الحساسة.',
           'للبيانات الخاضعة للتنظيم (HIPAA، GDPR، الامتياز القانوني): فعّل تشفير القرص الكامل، استخدم جهازًا معزولًا عن الشبكة (air-gap) ودقّق جميع الإضافات المثبتة.',
           'المحرك الذي تقوم عليه الأدوات مهم أيضًا: تصف eSecurity Planet مكتبة llama.cpp بأنها واجهة خلفية أو طبقة تكامل لأدوات Ollama وLM Studio وJan وGPT4All. تنطبق ثغرتان في llama-server (CVE-2026-43631 وCVE-2026-43632، بدرجة CVSS تبلغ 9.2) على الخوادم التي تعمل بالخيار `--sleep-idle-seconds` ويمكن لعملاء غير موثوقين الوصول إليها.',
@@ -1366,7 +1366,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**نعم من حيث خصوصية المطالبات: لا ترسل أي من الأدوات الأربع مطالبات محادثاتك إلى مزوّد نماذج عند تشغيل نموذج محلي.** ما يختلف هو البصمة الشبكية لكل أداة وما ينبغي أن تتحقق منه.',
         ],
         items: [
-          '**LM Studio:** تنص [سياسة خصوصية LM Studio](https://lmstudio.ai/app-privacy) على أن التطبيق "لا يتضمن قياسًا عن بُعد ولا تتبعًا خاصًا بالمستخدم" وأنه لا يعالج محادثاتك ولا مستنداتك إلا إذا استخدمت خدمات LM Studio السحابية. ترسل فحوصات التحديث والبحث عن النماذج بيانات محدودة ومجهولة الهوية. فعّل "Serve on Local Network" فقط عندما تحتاج أجهزة أخرى إلى واجهة API.',
+          '**LM Studio:** تنص [سياسة خصوصية LM Studio](https://lmstudio.ai/app-privacy) على أن التطبيق "لا يتضمن قياسًا عن بُعد ولا تتبعًا خاصًا بالمستخدم" وأنه لا يعالج محادثاتك ولا مستنداتك إلا إذا استخدمت خدمات LM Studio السحابية. ترسل فحوصات التحديث إصدار التطبيق ورقم البناء ونظام التشغيل وعنوان IP؛ أما استعلامات البحث عن النماذج فمجهولة الهوية. فعّل "Serve on Local Network" فقط عندما تحتاج أجهزة أخرى إلى واجهة API.',
           '**Ollama:** وفق [الأسئلة الشائعة لـOllama](https://docs.ollama.com/faq) ("We don\'t see your prompts or data when you run locally"، أي أنهم لا يرون مطالباتك ولا بياناتك عند التشغيل محليًا)، يرتبط الخادم افتراضيًا بالعنوان 127.0.0.1 والمنفذ 11434. النماذج السحابية والبحث على الويب ميزتان اختياريتان ترسلان المطالبات إلى خوادم Ollama؛ اضبط `OLLAMA_NO_CLOUD=1` لتعطيلهما. أبقِه محدَّثًا (راجع قسم الثغرات أدناه).',
           '**Jan:** مفتوح المصدر برخصة Apache 2.0 ([GitHub](https://github.com/janhq/jan)). تذكر [صفحة الخصوصية](https://docs.jan.ai/desktop/privacy) أن التحليلات اختيارية ("Zero data collection until you say so"، أي لا جمع للبيانات حتى تقرر أنت)، وتُحدَّد عند أول تشغيل، وأن محادثاتك تبقى ملكك. ربط مزوّد سحابي يعني إرسال رسائلك إلى ذلك المزوّد.',
           '**GPT4All:** القياس عن بُعد ومشاركة المحادثات مع Datalake اختياريان. ارفضهما معًا عند أول تشغيل وراجع الإعدادات بعد ذلك.',
@@ -1391,7 +1391,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'متى': 'البحث عن نموذج أو تنزيله',
-            'ما الذي يُرسَل': 'استعلامات بحث مجهولة الهوية',
+            'ما الذي يُرسَل': 'استعلامات مجهولة الهوية؛ عنوان IP عند التنزيل',
             'ملاحظة السياسة': 'غير مرتبطة بملف مستخدم',
           },
           {
@@ -1420,7 +1420,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '**CVE-2026-7482 ("Bleeding Llama"):** قراءة خارج الحدود في الكومة (heap) داخل محمِّل نماذج GGUF في Ollama، أُصلحت في Ollama 0.17.1؛ يذكر موقع [The Hacker News](https://thehackernews.com/2026/05/ollama-out-of-bounds-read-vulnerability.html) درجة CVSS قدرها 9.1. يمكن لمهاجم غير مصادَق يصل إلى واجهة API رفع ملف GGUF مُعدّ خصيصًا وقراءة ذاكرة العملية، وقد تتضمن متغيرات البيئة ومفاتيح API وبيانات المحادثات. التثبيت المرتبط بـlocalhost لا يمكن الوصول إليه من الشبكة؛ أما النسخ المكشوفة فيمكن الوصول إليها.',
-          '**CVE-2026-42248 وCVE-2026-42249 (بدرجة CVSS تبلغ 7.7 لكل منهما):** لا يتحقق مُحدِّث Ollama لنظام Windows من الملف التنفيذي للتحديث، ويبني مسار التجهيز المؤقت من ترويسات استجابة HTTP. يدرج [CERT Polska](https://cert.pl/en/posts/2026/04/CVE-2026-42248) الإصدارات من 0.12.10 إلى 0.17.5 ولم يذكر إصدارًا مُصلَحًا وقت الإفصاح؛ وتعطي تقارير أخرى حدًا أعلى أكبر. يحتاج المهاجم إلى التحكم في خادم التحديثات الذي يتصل به العميل. إلى أن يُؤكَّد إصلاح في ملاحظات إصدار Ollama، يمكن لمستخدمي Windows تعطيل التحديث التلقائي وتثبيت الإصدارات الجديدة يدويًا من صفحة التنزيل الرسمية.',
+          '**CVE-2026-42248 وCVE-2026-42249 (درجة CVSS 4.0 تبلغ 7.7 بحسب CERT Polska؛ ويمنحهما NVD درجة 9.8 وفق CVSS 3.1):** لا يتحقق مُحدِّث Ollama لنظام Windows من الملف التنفيذي للتحديث، ويبني مسار التجهيز المؤقت من ترويسات استجابة HTTP. يدرج [CERT Polska](https://cert.pl/en/posts/2026/04/CVE-2026-42248) الإصدارات من 0.12.10 إلى 0.17.5 ولم يذكر إصدارًا مُصلَحًا وقت الإفصاح؛ وتعطي تقارير أخرى حدًا أعلى أكبر. يحتاج المهاجم إلى التحكم في خادم التحديثات الذي يتصل به العميل. إلى أن يُؤكَّد إصلاح في ملاحظات إصدار Ollama، يمكن لمستخدمي Windows تعطيل التحديث التلقائي وتثبيت الإصدارات الجديدة يدويًا من صفحة التنزيل الرسمية.',
           '**كيف تتحقق من إعدادك:** شغّل `ollama --version` وحدّث إذا كان الإصدار أقل من 0.17.1. تأكد من أن `OLLAMA_HOST` غير مضبوط على 0.0.0.0، ثم حاول الوصول إلى المنفذ 11434 من جهاز آخر على شبكتك؛ يجب أن يُرفض الاتصال.',
         ],
       },
@@ -1431,7 +1431,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**تشترك أدوات محلية كثيرة في محرك استدلال واحد، لذا قد يتجاوز أثر خلل في هذا المحرك تطبيقًا بعينه.** تصف [eSecurity Planet](https://www.esecurityplanet.com/threats/def-con-34-10-vulnerabilities-put-local-ai-at-risk/) مكتبة llama.cpp بأنها واجهة خلفية أو طبقة تكامل لأدوات Ollama وLM Studio وJan وGPT4All، وتورد 10 ثغرات في llama.cpp من بحث لشركة Cyera عُرض بالتزامن مع مؤتمر DEF CON 34.',
         ],
         items: [
-          '**CVE-2026-43631 وCVE-2026-43632:** ثغرتان من نوع use-after-free في llama-server، تحمل كل منهما درجة CVSS 4.0 تبلغ 9.2 في [سجل NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-43632) (درجة CVSS 3.1 تبلغ 8.1 مع تعقيد هجوم مرتفع). يذكر نص NVD إصدارات البناء b7492 إلى b9060 من llama.cpp ويقول إنهما تُفعَّلان عند تشغيل llama-server بالخيار `--sleep-idle-seconds`؛ وقد يتمكن مهاجم يصل إلى خادم كهذا من إيقافه عن العمل أو ربما تنفيذ شيفرة.',
+          '**CVE-2026-43631 وCVE-2026-43632:** ثغرتان من نوع use-after-free في llama-server، تحمل كل منهما درجة CVSS 4.0 تبلغ 9.2 في [سجل NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-43632) (درجة CVSS 3.1 تبلغ 8.1 مع تعقيد هجوم مرتفع). يذكر نص NVD إصدارات البناء b7492 إلى b9060 من llama.cpp ويقول إنهما تُفعَّلان عند تشغيل llama-server بالخيار `--sleep-idle-seconds`؛ وقد يتمكن مهاجم يصل إلى خادم كهذا من إيقافه عن العمل أو ربما تنفيذ شيفرة. وتقول Cyera إن الثغرتين بدرجة 9.2 كانتا ضمن الثغرات الخمس التي لم تُرقَّع حتى آخر تحقق لها.',
           '**مدى الأثر:** توزّع [Cyera](https://www.cyera.com/blog/local-ai-security-fragility-vulnerabilities-inside-the-engine-running-your-local-models) النتائج العشر على غلاف Android JNI ودورة حياة HTTP في llama-server ومعالجة بيانات GGUF الوصفية، وتفيد eSecurity Planet بأن خمسًا منها كانت لا تزال دون إصلاح في تقييم يونيو 2026. يعتمد تأثر تطبيق سطح المكتب على ما إذا كان يضم بناءً متأثرًا ويكشف llama-server، فراجع ملاحظات إصدار الجهة المطوّرة و[إصدارات llama.cpp](https://github.com/ggml-org/llama.cpp/releases) بدل الاعتماد على هذه اللقطة.',
           '**ما العمل:** إذا كنت تشغّل llama-server بنفسك، فأبقِ الخيار `--sleep-idle-seconds` معطّلًا على أي خادم يمكن لعملاء غير موثوقين الوصول إليه، وضع مصادقة أمامه بدلًا من ربطه بالعنوان 0.0.0.0، ولا تستعد حالات محفوظة أو ملفات ذاكرة KV من مصادر لا تثق بها. هذه التدابير مصدرها eSecurity Planet؛ وفي تطبيقات سطح المكتب أبقِها على إصدار حديث وأبقِ منفذ API مغلقًا أمام الأجهزة الأخرى.',
         ],
@@ -1443,7 +1443,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**استدلال النموذج نفسه خاص — عند تشغيل نموذج محلي لا تُرسَل مطالباتك إلى خوادم مزوّد النموذج.** لكن ثلاثة تدفقات بيانات أخرى قد تُسرّب المعلومات:',
         ],
         items: [
-          '**القياس عن بُعد للتطبيقات**: تنص سياسة خصوصية LM Studio على أنه لا يتضمن قياسًا عن بُعد ولا تتبعًا خاصًا بالمستخدم، لكن فحوصات التحديث والبحث عن النماذج ترسل بيانات مجهولة الهوية. القياس عن بُعد في GPT4All اختياري. قد تجمع أدوات أخرى تحليلات استخدام، فتحقق بجدار حماية.',
+          '**القياس عن بُعد للتطبيقات**: تنص سياسة خصوصية LM Studio على أنه لا يتضمن قياسًا عن بُعد ولا تتبعًا خاصًا بالمستخدم، لكن فحوصات التحديث ترسل إصدار التطبيق ورقم البناء ونظام التشغيل وعنوان IP، أما استعلامات البحث عن النماذج فمجهولة الهوية. القياس عن بُعد في GPT4All اختياري. قد تجمع أدوات أخرى تحليلات استخدام، فتحقق بجدار حماية.',
           '**مصادر تنزيل النماذج**: قد تحتوي ملفات GGUF الضارة على شيفرة تُنفَّذ أثناء تحميل النموذج في محركات استدلال ضعيفة. ملف نموذج غير مُتحقق منه يمثّل خطر سلسلة توريد.',
           '**التعرّض للشبكة**: خادم API لـOllama قابل للوصول لأي عملية على جهازك. إذا أُعِدّ بشكل خاطئ بـ`OLLAMA_HOST=0.0.0.0`، يصبح قابلًا للوصول من شبكتك بالكامل دون مصادقة.',
         ],
@@ -1492,7 +1492,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: 'plain-terms',
-            text: 'نماذج LLM المحلية خاصة افتراضيًا فقط إذا أُعِدّت بشكل صحيح — تغطي الخطوات الخمس أعلاه أهم أسطح الهجوم في إعداد الاستدلال المحلي.',
+            text: 'يعتمد بقاء نموذج LLM المحلي خاصًا على إعداداته. خمس خطوات أساسية تغطي أهم أسطح الهجوم: الوصول إلى الشبكة وملفات النماذج وربط API وسجلات المطالبات والإضافات.',
           },
         ],
         numberedItems: [
@@ -1566,7 +1566,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'network-isolation',
         title: 'كيف تحظر الاتصالات الصادرة لنماذج LLM المحلية؟',
         content: '**احظر الاتصالات الصادرة بعد تنزيل النموذج لمنع أداة الاستدلال من إجراء مكالمات خارجية.** على macOS، استخدم جدار حماية لكل تطبيق مثل LuLu أو Little Snitch؛ وعلى Linux، استخدم قاعدة `iptables` بحسب المالك لمستخدم الخدمة `ollama`، أو OpenSnitch:',
-        codeBlock: '# Linux: يشغّل المثبّت الرسمي Ollama باسم المستخدم "ollama"\nsudo iptables -A OUTPUT -m owner --uid-owner ollama ! -d 127.0.0.0/8 -j REJECT\nsudo ip6tables -A OUTPUT -m owner --uid-owner ollama ! -d ::1 -j REJECT\n# تضيع هذه القواعد بعد إعادة التشغيل ما لم تحفظها\n\n# macOS: استخدم LuLu أو Little Snitch وامنع الاتصالات الصادرة من Ollama',
+        codeBlock: '# Linux: يشغّل المثبّت الرسمي Ollama باسم المستخدم "ollama"\nsudo iptables -A OUTPUT -m owner --uid-owner ollama ! -d 127.0.0.0/8 -j REJECT\nsudo ip6tables -A OUTPUT -m owner --uid-owner ollama ! -d ::1 -j REJECT\n# تضيع هذه القواعد بعد إعادة التشغيل ما لم تحفظها\n# يفشل ollama pull ما دامت هذه القواعد مفعّلة\n# لإزالتها:\n# sudo iptables -D OUTPUT -m owner --uid-owner ollama ! -d 127.0.0.0/8 -j REJECT\n# sudo ip6tables -D OUTPUT -m owner --uid-owner ollama ! -d ::1 -j REJECT\n# تشمل خدمة systemd فقط، لا `ollama serve` اليدوي ولا Docker\n\n# macOS: استخدم LuLu أو Little Snitch وامنع الاتصالات الصادرة من Ollama',
         codeLanguage: 'bash',
       },
       telemetry: {
@@ -1580,7 +1580,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Herramienta: '[LM Studio](https://lmstudio.ai)',
-            'Telemetría por defecto': 'لا شيء (السياسة)؛ التحديث/البحث مجهولان',
+            'Telemetría por defecto': 'لا شيء (السياسة)؛ فحص التحديث يرسل IP',
             'Cómo confirmar/deshabilitar': 'لا شيء لتعطيله؛ تحقق بجدار حماية',
           },
           {
@@ -1611,7 +1611,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'هل يمكن لنموذج LLM محلي الوصول إلى ملفاتي أو الإنترنت؟',
-            a: 'لا — النموذج نفسه ملف ثابت يولّد نصًا. لا يملك القدرة على قراءة نظام ملفاتك أو إجراء طلبات شبكة. ومع ذلك، فإن أداة الاستدلال التي تُشغّل النموذج (Ollama، LM Studio) تملك وصولًا عاديًا على مستوى نظام التشغيل. تتضمن بعض الأدوات ميزات تقرأ الملفات فعلاً — مثل LocalDocs في GPT4All أو ميزة إرفاق الملفات في LM Studio. هذه الميزات اختيارية وموثّقة صراحةً.',
+            a: 'ليس من تلقاء نفسه — النموذج نفسه ملف ثابت يولّد نصًا. ملف النموذج وحده لا يُنتج سوى النص؛ لكن أداة تحميل معرّضة للثغرات، أو الأدوات التي تمنحها للنموذج، قد تقرأ الملفات أو تستخدم الشبكة. ومع ذلك، فإن أداة الاستدلال التي تُشغّل النموذج (Ollama، LM Studio) تملك وصولًا عاديًا على مستوى نظام التشغيل. تتضمن بعض الأدوات ميزات تقرأ الملفات فعلاً — مثل LocalDocs في GPT4All أو ميزة إرفاق الملفات في LM Studio. هذه الميزات اختيارية وموثّقة صراحةً.',
           },
           {
             q: 'هل من الآمن استخدام نموذج LLM محلي مع بيانات مشمولة بـHIPAA؟',
@@ -1643,7 +1643,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'هل يجمع LM Studio بيانات أو يرسلها إلى خوادمه؟',
-            a: 'تنص سياسة خصوصية LM Studio على أن التطبيق لا يتضمن قياسًا عن بُعد ولا تتبعًا خاصًا بالمستخدم. ترسل فحوصات التحديث إصدار التطبيق ونظام التشغيل وعنوان IP (عبر شبكة CDN)، وترسل عمليات البحث عن النماذج وتنزيلها استعلامات بحث مجهولة الهوية. لا يعالج التطبيق محتوى المحادثات والمستندات إلا إذا استخدمت خدمات LM Studio السحابية. لا يوجد إعداد لبيانات الاستخدام يمكن تعطيله؛ تحقق بجدار حماية أو التقاط حزم.',
+            a: 'تنص سياسة خصوصية LM Studio على أن التطبيق لا يتضمن قياسًا عن بُعد ولا تتبعًا خاصًا بالمستخدم. ترسل فحوصات التحديث إصدار التطبيق ونظام التشغيل وعنوان IP (عبر شبكة CDN)، وترسل عمليات البحث عن النماذج استعلامات مجهولة الهوية، كما تكشف عمليات تنزيل النماذج عنوان IP الخاص بك. لا يعالج التطبيق محتوى المحادثات والمستندات إلا إذا استخدمت خدمات LM Studio السحابية. لا يوجد إعداد لبيانات الاستخدام يمكن تعطيله؛ تحقق بجدار حماية أو التقاط حزم.',
           },
           {
             q: 'هل Ollama آمن للاستخدام؟',
@@ -1651,11 +1651,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'كيف أمنع الأجهزة الأخرى على شبكتي من الوصول إلى Ollama؟',
-            a: 'افتراضيًا، يرتبط Ollama بـlocalhost (127.0.0.1:11434) وهو غير قابل للوصول من أجهزة أخرى. إذا سبق أن ضبطت OLLAMA_HOST=0.0.0.0 للسماح بالوصول الشبكي، أعِده: `export OLLAMA_HOST=127.0.0.1:11434`. تحقق من العزل بمحاولة الاتصال من جهاز آخر على شبكتك — يجب أن يفشل.',
+            a: 'افتراضيًا، يرتبط Ollama بـlocalhost (127.0.0.1:11434) وهو غير قابل للوصول من أجهزة أخرى. إذا سبق أن ضبطت OLLAMA_HOST=0.0.0.0 للسماح بالوصول الشبكي، فاحذف الإعداد من المكان الذي أضفته فيه ثم أعد تشغيل Ollama. خدمة Linux: نفّذ `sudo systemctl edit ollama.service` واحذف سطر OLLAMA_HOST ثم `sudo systemctl daemon-reload && sudo systemctl restart ollama`. تطبيق macOS: نفّذ `launchctl unsetenv OLLAMA_HOST` ثم أغلق Ollama وأعد فتحه. Windows: احذف متغير البيئة OLLAMA_HOST وأعد تشغيل Ollama. تحقق من العزل بمحاولة الاتصال من جهاز آخر على شبكتك — يجب أن يفشل.',
           },
           {
             q: 'كيف تختلف الأدوات الأربع في إعداداتها الافتراضية المنشورة للخصوصية؟',
-            a: 'بحسب وثائق كل أداة: يذكر LM Studio أنه لا يتضمن قياسًا عن بُعد (وترسل فحوصات التحديث والبحث عن النماذج بيانات مجهولة الهوية)؛ ويذكر Ollama أنه لا يرى المطالبات المحلية ويرتبط افتراضيًا بـlocalhost؛ وفي Jan التحليلات اختيارية؛ وفي GPT4All القياس عن بُعد ومشاركة Datalake اختياريان. هذه مقارنة لإعدادات معلنة لا للأمان الشامل؛ تحقق بجدار حماية.',
+            a: 'بحسب وثائق كل أداة: يذكر LM Studio أنه لا يتضمن قياسًا عن بُعد (ترسل فحوصات التحديث الإصدار ونظام التشغيل وعنوان IP، واستعلامات البحث عن النماذج مجهولة الهوية)؛ ويذكر Ollama أنه لا يرى المطالبات المحلية ويرتبط افتراضيًا بـlocalhost؛ وفي Jan التحليلات اختيارية؛ وفي GPT4All القياس عن بُعد ومشاركة Datalake اختياريان. هذه مقارنة لإعدادات معلنة لا للأمان الشامل؛ تحقق بجدار حماية.',
           },
           {
             q: 'ما أكبر المخاطر الأمنية لتشغيل نموذج LLM محلي؟',
@@ -1663,7 +1663,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'هل تجعل ثغرات llama.cpp أدوات LM Studio وOllama وJan وGPT4All غير آمنة؟',
-            a: 'ليس تلقائيًا. الثغرتان بدرجة CVSS تبلغ 9.2 (CVE-2026-43631 وCVE-2026-43632) في llama-server، وبحسب NVD تنطبقان على إصدارات البناء b7492 إلى b9060 عند تفعيل `--sleep-idle-seconds` ووصول مهاجم إلى الخادم. يعتمد تأثر تطبيق سطح المكتب على بناء llama.cpp الذي يضمه وعلى كشفه لخادم. أبقِ التطبيق على إصدار حديث، ومنافذ API مغلقة أمام الأجهزة الأخرى، واقرأ ملاحظات إصدار الجهة المطوّرة. هذه معلومات عامة وليست تدقيقًا أمنيًا.',
+            a: 'ليس تلقائيًا. الثغرتان بدرجة CVSS تبلغ 9.2 (CVE-2026-43631 وCVE-2026-43632) في llama-server، وبحسب NVD تنطبقان على إصدارات البناء b7492 إلى b9060 عند تفعيل `--sleep-idle-seconds` ووصول مهاجم إلى الخادم. يعتمد تأثر تطبيق سطح المكتب على بناء llama.cpp الذي يضمه وعلى كشفه لخادم. أبقِ التطبيق على إصدار حديث، ومنافذ API مغلقة أمام الأجهزة الأخرى، واقرأ ملاحظات إصدار الجهة المطوّرة. هذه معلومات عامة وليست تدقيقًا أمنيًا. وتقول Cyera إن الثغرتين بدرجة 9.2 كانتا ضمن الثغرات الخمس التي لم تُرقَّع حتى آخر تحقق لها.',
           },
         ],
       },
@@ -1693,8 +1693,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: '**معظم إخفاقات الأمان في نماذج LLM المحلية تنبع من إهمال الإعداد، لا من ثغرات النموذج.** هذه هي الأخطاء الستة الأكثر تكرارًا وكيفية تصحيح كل منها.',
         items: [
           '**خطأ:** تنزيل النماذج من مواقع طرف ثالث (Discord، إصدارات GitHub عشوائية). **الحل:** استخدم فقط Hugging Face (huggingface.co) أو مكتبة Ollama. تحقق بـ`sha256sum`.',
-          '**خطأ:** افتراض أن الاستدلال المحلي = خصوصية كاملة. **الحل:** احجب الاتصالات الصادرة بعد تنزيل النموذج وافحص حركة LM Studio وGPT4All بجدار حماية، وارفض القياس عن بُعد في GPT4All عند أول تشغيل. شغّل `netstat -an | grep 11434` للتأكد من عدم وجود منافذ غير متوقعة.',
-          '**خطأ:** ترك `OLLAMA_HOST=0.0.0.0` نشطًا بعد الاختبار. **الحل:** أعِده: `export OLLAMA_HOST=127.0.0.1:11434`. اختبر من جهاز آخر — يجب رفض الاتصال.',
+          '**خطأ:** افتراض أن الاستدلال المحلي = خصوصية كاملة. **الحل:** احجب الاتصالات الصادرة بعد تنزيل النموذج وافحص حركة LM Studio وGPT4All بجدار حماية، وارفض القياس عن بُعد في GPT4All عند أول تشغيل. شغّل `netstat -an | grep 11434` وتأكد من أن المنفذ 11434 يستمع على 127.0.0.1 فقط.',
+          '**خطأ:** ترك `OLLAMA_HOST=0.0.0.0` نشطًا بعد الاختبار. **الحل:** احذف الإعداد من المكان الذي أضفته فيه وأعد تشغيل Ollama (خدمة Linux: `sudo systemctl edit ollama.service` واحذف السطر ثم `sudo systemctl daemon-reload && sudo systemctl restart ollama`؛ تطبيق macOS: `launchctl unsetenv OLLAMA_HOST` ثم أغلقه وافتحه؛ Windows: احذف متغير البيئة وأعد التشغيل). اختبر من جهاز آخر — يجب رفض الاتصال.',
           '**خطأ:** تجاهل تشفير القرص لأحمال عمل HIPAA/GDPR. **الحل:** فعّل FileVault (macOS) أو BitLocker (Windows). شفّر مجلد سجلات محادثة LM Studio بشكل منفصل.',
           '**خطأ:** عدم مراجعة إضافات الطرف الثالث في Open WebUI أو Jan AI. **الحل:** دقّق الإضافات المثبتة شهريًا. احذف أي إضافة تطلب وصولًا للشبكة لا تعرفها.',
           '**خطأ:** الاستمرار في تشغيل إصدار قديم من Ollama بعد الإفصاح عن ثغرة. **الحل:** شغّل `ollama --version` وحدّث إلى 0.17.1 أو أحدث. على Windows، راجع أيضًا تنبيهات المُحدِّث في قسم الثغرات أعلاه.',
@@ -1790,7 +1790,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: 'هل يمكن لنموذج LLM محلي الوصول إلى ملفاتي أو الإنترنت؟',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'لا — النموذج نفسه ملف ثابت يولّد نصًا. لا يملك القدرة على قراءة نظام ملفاتك أو إجراء طلبات شبكة. ومع ذلك، فإن أداة الاستدلال التي تُشغّل النموذج (Ollama، LM Studio) تملك وصولًا عاديًا على مستوى نظام التشغيل. تتضمن بعض الأدوات ميزات تقرأ الملفات فعلاً — مثل LocalDocs في GPT4All أو ميزة إرفاق الملفات في LM Studio. هذه الميزات اختيارية وموثّقة صراحةً.',
+            text: 'ليس من تلقاء نفسه — النموذج نفسه ملف ثابت يولّد نصًا. ملف النموذج وحده لا يُنتج سوى النص؛ لكن أداة تحميل معرّضة للثغرات، أو الأدوات التي تمنحها للنموذج، قد تقرأ الملفات أو تستخدم الشبكة. ومع ذلك، فإن أداة الاستدلال التي تُشغّل النموذج (Ollama، LM Studio) تملك وصولًا عاديًا على مستوى نظام التشغيل. تتضمن بعض الأدوات ميزات تقرأ الملفات فعلاً — مثل LocalDocs في GPT4All أو ميزة إرفاق الملفات في LM Studio. هذه الميزات اختيارية وموثّقة صراحةً.',
           },
         },
         {
@@ -1854,7 +1854,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: 'هل يجمع LM Studio بيانات أو يرسلها إلى خوادمه؟',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'تنص سياسة خصوصية LM Studio على أن التطبيق لا يتضمن قياسًا عن بُعد ولا تتبعًا خاصًا بالمستخدم. ترسل فحوصات التحديث إصدار التطبيق ونظام التشغيل وعنوان IP (عبر شبكة CDN)، وترسل عمليات البحث عن النماذج وتنزيلها استعلامات بحث مجهولة الهوية. لا يعالج التطبيق محتوى المحادثات والمستندات إلا إذا استخدمت خدمات LM Studio السحابية. لا يوجد إعداد لبيانات الاستخدام يمكن تعطيله؛ تحقق بجدار حماية أو التقاط حزم.',
+            text: 'تنص سياسة خصوصية LM Studio على أن التطبيق لا يتضمن قياسًا عن بُعد ولا تتبعًا خاصًا بالمستخدم. ترسل فحوصات التحديث إصدار التطبيق ونظام التشغيل وعنوان IP (عبر شبكة CDN)، وترسل عمليات البحث عن النماذج استعلامات مجهولة الهوية، كما تكشف عمليات تنزيل النماذج عنوان IP الخاص بك. لا يعالج التطبيق محتوى المحادثات والمستندات إلا إذا استخدمت خدمات LM Studio السحابية. لا يوجد إعداد لبيانات الاستخدام يمكن تعطيله؛ تحقق بجدار حماية أو التقاط حزم.',
           },
         },
         {
@@ -1870,7 +1870,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: 'كيف أمنع الأجهزة الأخرى على شبكتي من الوصول إلى Ollama؟',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'افتراضيًا، يرتبط Ollama بـlocalhost (127.0.0.1:11434) وهو غير قابل للوصول من أجهزة أخرى. إذا سبق أن ضبطت OLLAMA_HOST=0.0.0.0 للسماح بالوصول الشبكي، أعِده: `export OLLAMA_HOST=127.0.0.1:11434`. تحقق من العزل بمحاولة الاتصال من جهاز آخر على شبكتك — يجب أن يفشل.',
+            text: 'افتراضيًا، يرتبط Ollama بـlocalhost (127.0.0.1:11434) وهو غير قابل للوصول من أجهزة أخرى. إذا سبق أن ضبطت OLLAMA_HOST=0.0.0.0 للسماح بالوصول الشبكي، فاحذف الإعداد من المكان الذي أضفته فيه ثم أعد تشغيل Ollama. خدمة Linux: نفّذ `sudo systemctl edit ollama.service` واحذف سطر OLLAMA_HOST ثم `sudo systemctl daemon-reload && sudo systemctl restart ollama`. تطبيق macOS: نفّذ `launchctl unsetenv OLLAMA_HOST` ثم أغلق Ollama وأعد فتحه. Windows: احذف متغير البيئة OLLAMA_HOST وأعد تشغيل Ollama. تحقق من العزل بمحاولة الاتصال من جهاز آخر على شبكتك — يجب أن يفشل.',
           },
         },
         {
@@ -1878,7 +1878,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: 'كيف تختلف الأدوات الأربع في إعداداتها الافتراضية المنشورة للخصوصية؟',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'بحسب وثائق كل أداة: يذكر LM Studio أنه لا يتضمن قياسًا عن بُعد (وترسل فحوصات التحديث والبحث عن النماذج بيانات مجهولة الهوية)؛ ويذكر Ollama أنه لا يرى المطالبات المحلية ويرتبط افتراضيًا بـlocalhost؛ وفي Jan التحليلات اختيارية؛ وفي GPT4All القياس عن بُعد ومشاركة Datalake اختياريان. هذه مقارنة لإعدادات معلنة لا للأمان الشامل؛ تحقق بجدار حماية.',
+            text: 'بحسب وثائق كل أداة: يذكر LM Studio أنه لا يتضمن قياسًا عن بُعد (ترسل فحوصات التحديث الإصدار ونظام التشغيل وعنوان IP، واستعلامات البحث عن النماذج مجهولة الهوية)؛ ويذكر Ollama أنه لا يرى المطالبات المحلية ويرتبط افتراضيًا بـlocalhost؛ وفي Jan التحليلات اختيارية؛ وفي GPT4All القياس عن بُعد ومشاركة Datalake اختياريان. هذه مقارنة لإعدادات معلنة لا للأمان الشامل؛ تحقق بجدار حماية.',
           },
         },
         {
@@ -1894,7 +1894,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: 'هل تجعل ثغرات llama.cpp أدوات LM Studio وOllama وJan وGPT4All غير آمنة؟',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'ليس تلقائيًا. الثغرتان بدرجة CVSS تبلغ 9.2 (CVE-2026-43631 وCVE-2026-43632) في llama-server، وبحسب NVD تنطبقان على إصدارات البناء b7492 إلى b9060 عند تفعيل `--sleep-idle-seconds` ووصول مهاجم إلى الخادم. يعتمد تأثر تطبيق سطح المكتب على بناء llama.cpp الذي يضمه وعلى كشفه لخادم. أبقِ التطبيق على إصدار حديث، ومنافذ API مغلقة أمام الأجهزة الأخرى، واقرأ ملاحظات إصدار الجهة المطوّرة. هذه معلومات عامة وليست تدقيقًا أمنيًا.',
+            text: 'ليس تلقائيًا. الثغرتان بدرجة CVSS تبلغ 9.2 (CVE-2026-43631 وCVE-2026-43632) في llama-server، وبحسب NVD تنطبقان على إصدارات البناء b7492 إلى b9060 عند تفعيل `--sleep-idle-seconds` ووصول مهاجم إلى الخادم. يعتمد تأثر تطبيق سطح المكتب على بناء llama.cpp الذي يضمه وعلى كشفه لخادم. أبقِ التطبيق على إصدار حديث، ومنافذ API مغلقة أمام الأجهزة الأخرى، واقرأ ملاحظات إصدار الجهة المطوّرة. هذه معلومات عامة وليست تدقيقًا أمنيًا. وتقول Cyera إن الثغرتين بدرجة 9.2 كانتا ضمن الثغرات الخمس التي لم تُرقَّع حتى آخر تحقق لها.',
           },
         },
       ],
@@ -2007,7 +2007,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'A inferência local mantém os dados dos prompts fora de servidores de terceiros. Os riscos restantes são: telemetria da ferramenta de inferência, arquivos de modelo de fontes não confiáveis, versões sem patches e a API do Ollama exposta na rede.',
           'Atualize o Ollama para a versão 0.17.1 ou posterior: o CVE-2026-7482 ("Bleeding Llama", classificado como crítico) permitia que um invasor não autenticado lesse a memória do processo a partir de uma API do Ollama exposta.',
           'O Ollama escuta apenas no localhost por padrão -- ele não fica acessível a outros dispositivos, a menos que você defina explicitamente OLLAMA_HOST=0.0.0.0.',
-          'Verifique o que o LM Studio envia: segundo a política de privacidade, ele não tem telemetria, mas as verificações de atualização e a busca de modelos enviam dados anonimizados. Recuse a telemetria do GPT4All na primeira execução (ela é opt-in) e bloqueie o tráfego de saída depois de baixar os modelos.',
+          'Verifique o que o LM Studio envia: segundo a política de privacidade, ele não tem telemetria, mas as verificações de atualização enviam versão do app, build, sistema operacional e endereço IP, e as buscas de modelos são anonimizadas. Recuse a telemetria do GPT4All na primeira execução (ela é opt-in) e bloqueie o tráfego de saída depois de baixar os modelos.',
           'Baixe pesos de modelos apenas do Hugging Face (huggingface.co) ou da biblioteca oficial do Ollama. Verifique os checksums SHA256 em implantações sensíveis.',
           'Para dados regulados (HIPAA, LGPD, sigilo profissional): habilite a criptografia de disco completo, use uma máquina air-gapped e audite todas as extensões instaladas.',
           'LGPD e ANPD: a inferência local pode dispensar o compartilhamento de dados de prompt com provedores de nuvem na etapa de inferência; os demais deveres da LGPD continuam aplicáveis.',
@@ -2022,7 +2022,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Sim, quanto à privacidade dos prompts: nenhum dos quatro envia seus prompts de chat a um provedor de modelo quando você executa um modelo local.** O que muda é a pegada de rede de cada ferramenta e o que você deve verificar.',
         ],
         items: [
-          '**LM Studio:** a [política de privacidade do LM Studio](https://lmstudio.ai/app-privacy) afirma que o app "does not include telemetry or user-specific tracking" (não inclui telemetria nem rastreamento específico de usuários) e não trata seus chats nem documentos, a menos que você use os serviços em nuvem do LM Studio. As verificações de atualização e a busca de modelos enviam dados limitados e anonimizados. Habilite "Serve on Local Network" apenas quando outros dispositivos precisarem da API.',
+          '**LM Studio:** a [política de privacidade do LM Studio](https://lmstudio.ai/app-privacy) afirma que o app "does not include telemetry or user-specific tracking" (não inclui telemetria nem rastreamento específico de usuários) e não trata seus chats nem documentos, a menos que você use os serviços em nuvem do LM Studio. As verificações de atualização enviam versão do app, build, sistema operacional e endereço IP; as consultas de busca de modelos são anonimizadas. Habilite "Serve on Local Network" apenas quando outros dispositivos precisarem da API.',
           '**Ollama:** segundo o [FAQ do Ollama](https://docs.ollama.com/faq), "We don\'t see your prompts or data when you run locally" (não vemos seus prompts ou dados quando você executa localmente), e o servidor escuta em 127.0.0.1, porta 11434, por padrão. Modelos em nuvem e busca na web são recursos opcionais que enviam prompts aos servidores do Ollama; defina `OLLAMA_NO_CLOUD=1` para desativá-los. Mantenha-o atualizado (veja a seção de vulnerabilidades abaixo).',
           '**Jan:** código aberto sob a licença Apache 2.0 ([GitHub](https://github.com/janhq/jan)). Sua [página de privacidade](https://docs.jan.ai/desktop/privacy) diz que o analytics é opt-in ("Zero data collection until you say so"), escolhido na primeira execução, e que seus chats continuam sendo seus. Conectar um provedor de nuvem envia suas mensagens a esse provedor.',
           '**GPT4All:** a telemetria e o compartilhamento de chats com o Datalake são opt-in. Recuse ambos na primeira execução e confira as configurações depois.',
@@ -2047,7 +2047,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'Quando': 'Busca ou download de modelo',
-            'O que é enviado': 'Consultas de busca anonimizadas',
+            'O que é enviado': 'Consultas anonimizadas; IP nos downloads',
             'Nota da política': 'Não ligadas a um perfil de usuário',
           },
           {
@@ -2076,7 +2076,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '**CVE-2026-7482 ("Bleeding Llama"):** uma leitura fora dos limites do heap no carregador de modelos GGUF do Ollama, corrigida na versão 0.17.1; o [The Hacker News](https://thehackernews.com/2026/05/ollama-out-of-bounds-read-vulnerability.html) relata uma pontuação CVSS de 9.1. Um invasor não autenticado que consiga alcançar a API pode enviar um arquivo GGUF manipulado e ler a memória do processo, o que pode incluir variáveis de ambiente, chaves de API e dados de conversas. Uma instalação vinculada ao localhost não é alcançável pela rede; instâncias expostas são.',
-          '**CVE-2026-42248 e CVE-2026-42249 (CVSS 7.7 cada):** o atualizador do Ollama para Windows não verifica o binário de atualização e monta o caminho de staging a partir de cabeçalhos de resposta HTTP. O [CERT Polska](https://cert.pl/en/posts/2026/04/CVE-2026-42248) lista as versões de 0.12.10 a 0.17.5 e não citou nenhuma versão corrigida na divulgação; outros relatos indicam um limite superior mais alto. O invasor precisa controlar o servidor de atualização que o cliente contata. Até que uma correção seja confirmada nas notas de versão do Ollama, usuários do Windows podem desativar as atualizações automáticas e instalar novas versões manualmente a partir do download oficial.',
+          '**CVE-2026-42248 e CVE-2026-42249 (CVSS 4.0 7.7 segundo o CERT Polska; o NVD atribui 9.8 a ambas no CVSS 3.1):** o atualizador do Ollama para Windows não verifica o binário de atualização e monta o caminho de staging a partir de cabeçalhos de resposta HTTP. O [CERT Polska](https://cert.pl/en/posts/2026/04/CVE-2026-42248) lista as versões de 0.12.10 a 0.17.5 e não citou nenhuma versão corrigida na divulgação; outros relatos indicam um limite superior mais alto. O invasor precisa controlar o servidor de atualização que o cliente contata. Até que uma correção seja confirmada nas notas de versão do Ollama, usuários do Windows podem desativar as atualizações automáticas e instalar novas versões manualmente a partir do download oficial.',
           '**Como verificar sua configuração:** execute `ollama --version` e atualize se a versão for inferior à 0.17.1. Confirme que `OLLAMA_HOST` não está definido como 0.0.0.0 e tente alcançar a porta 11434 a partir de outro dispositivo da sua rede; a conexão deve ser recusada.',
         ],
       },
@@ -2087,7 +2087,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Muitas ferramentas locais compartilham o mesmo motor de inferência, então um bug nesse motor pode importar além de um único app.** A [eSecurity Planet](https://www.esecurityplanet.com/threats/def-con-34-10-vulnerabilities-put-local-ai-at-risk/) descreve o llama.cpp como um backend ou camada de integração de Ollama, LM Studio, Jan e GPT4All e relata 10 vulnerabilidades do llama.cpp numa pesquisa da Cyera apresentada em conexão com a DEF CON 34.',
         ],
         items: [
-          '**CVE-2026-43631 e CVE-2026-43632:** duas falhas use-after-free no llama-server, cada uma com CVSS 4.0 9.2 na [entrada do NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-43632) (CVSS 3.1: 8.1, alta complexidade de ataque). O texto do NVD lista os builds do llama.cpp b7492 a b9060 e diz que elas são acionadas quando o llama-server roda com `--sleep-idle-seconds`; um atacante que alcance esse servidor poderia derrubá-lo ou, potencialmente, executar código.',
+          '**CVE-2026-43631 e CVE-2026-43632:** duas falhas use-after-free no llama-server, cada uma com CVSS 4.0 9.2 na [entrada do NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-43632) (CVSS 3.1: 8.1, alta complexidade de ataque). O texto do NVD lista os builds do llama.cpp b7492 a b9060 e diz que elas são acionadas quando o llama-server roda com `--sleep-idle-seconds`; um atacante que alcance esse servidor poderia derrubá-lo ou, potencialmente, executar código. A Cyera afirma que as duas falhas CVSS 9.2 estavam entre as cinco ainda sem correção em sua última verificação.',
           '**Até onde vai:** a [Cyera](https://www.cyera.com/blog/local-ai-security-fragility-vulnerabilities-inside-the-engine-running-your-local-models) distribui as dez descobertas entre o wrapper JNI do Android, o ciclo de vida HTTP do llama-server e o tratamento de metadados GGUF, e a eSecurity Planet relata que cinco ainda estavam sem correção numa avaliação de junho de 2026. Se um app de desktop é afetado depende de ele incluir um build afetado e expor o llama-server; consulte as notas de versão do fabricante e as [versões do llama.cpp](https://github.com/ggml-org/llama.cpp/releases) em vez de confiar neste retrato.',
           '**O que fazer:** se você executa o llama-server por conta própria, deixe `--sleep-idle-seconds` desativado em qualquer servidor que clientes não confiáveis alcancem, coloque autenticação na frente em vez de vinculá-lo a 0.0.0.0 e não restaure estados salvos nem arquivos de cache KV de fontes em que você não confia. Essas mitigações vêm da eSecurity Planet; em apps de desktop, mantenha uma versão atual e a porta da API fechada para outros dispositivos.',
         ],
@@ -2099,7 +2099,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**A inferência do modelo em si é privada -- ao executar um modelo local, seus prompts não são enviados aos servidores do provedor do modelo.** Mas outros três fluxos de dados podem vazar informações:',
         ],
         items: [
-          '**Telemetria do aplicativo**: o LM Studio afirma em sua política de privacidade que não inclui telemetria nem rastreamento específico de usuários, mas as verificações de atualização e a busca de modelos enviam dados anonimizados. A telemetria do GPT4All é opt-in. Outras ferramentas podem coletar analytics de uso, por isso verifique com um firewall.',
+          '**Telemetria do aplicativo**: o LM Studio afirma em sua política de privacidade que não inclui telemetria nem rastreamento específico de usuários, mas as verificações de atualização enviam versão do app, build, sistema operacional e endereço IP, e as buscas de modelos são anonimizadas. A telemetria do GPT4All é opt-in. Outras ferramentas podem coletar analytics de uso, por isso verifique com um firewall.',
           '**Fontes de download de modelos**: arquivos GGUF maliciosos podem conter código que é executado durante o carregamento do modelo em motores de inferência vulneráveis. Um arquivo de modelo não verificado é um risco de cadeia de suprimentos.',
           '**Exposição à rede**: o servidor de API do Ollama é acessível a qualquer processo da sua máquina. Se for configurado incorretamente com `OLLAMA_HOST=0.0.0.0`, ele passa a ficar acessível a toda a sua rede sem autenticação.',
         ],
@@ -2149,7 +2149,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: 'plain-terms',
-            text: 'LLMs locais só são privados por padrão se estiverem configurados corretamente — os 5 passos acima cobrem as principais superfícies de ataque de uma configuração de inferência local.',
+            text: 'Se um LLM local permanece privado depende da configuração. Cinco passos essenciais cobrem as principais superfícies de ataque: acesso à rede, arquivos de modelo, vínculo da API, logs de prompts e plugins.',
           },
         ],
         numberedItems: [
@@ -2232,7 +2232,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'network-isolation',
         title: 'Como bloquear conexões de saída de LLMs locais?',
         content: '**Bloqueie as conexões de saída depois que o modelo for baixado para impedir que a ferramenta de inferência envie dados para fora.** No macOS, use um firewall por aplicativo, como LuLu ou Little Snitch; no Linux, use uma regra `iptables` por proprietário para o usuário de serviço `ollama`, ou o OpenSnitch:',
-        codeBlock: '# Linux: o instalador oficial executa o Ollama como o usuário "ollama"\nsudo iptables -A OUTPUT -m owner --uid-owner ollama ! -d 127.0.0.0/8 -j REJECT\nsudo ip6tables -A OUTPUT -m owner --uid-owner ollama ! -d ::1 -j REJECT\n# Essas regras se perdem ao reiniciar se você não as salvar\n\n# macOS: use LuLu ou Little Snitch e negue as conexões de saída do Ollama',
+        codeBlock: '# Linux: o instalador oficial executa o Ollama como o usuário "ollama"\nsudo iptables -A OUTPUT -m owner --uid-owner ollama ! -d 127.0.0.0/8 -j REJECT\nsudo ip6tables -A OUTPUT -m owner --uid-owner ollama ! -d ::1 -j REJECT\n# Essas regras se perdem ao reiniciar se você não as salvar\n# ollama pull falha enquanto estas regras estiverem ativas\n# Para removê-las:\n# sudo iptables -D OUTPUT -m owner --uid-owner ollama ! -d 127.0.0.0/8 -j REJECT\n# sudo ip6tables -D OUTPUT -m owner --uid-owner ollama ! -d ::1 -j REJECT\n# Cobre apenas o serviço systemd, não um `ollama serve` manual nem Docker\n\n# macOS: use LuLu ou Little Snitch e negue as conexões de saída do Ollama',
         codeLanguage: 'bash',
       },
       telemetry: {
@@ -2246,7 +2246,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Ferramenta: '[LM Studio](https://lmstudio.ai)',
-            'Telemetria padrão': 'Nenhuma (política); busca/atualização enviam dados anônimos',
+            'Telemetria padrão': 'Nenhuma (política); a atualização envia o IP',
             'Como confirmar/desativar': 'Nada a desativar; verifique com firewall/captura de pacotes',
           },
           {
@@ -2277,7 +2277,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Um LLM local pode acessar meus arquivos ou a internet?',
-            a: 'Não -- o modelo em si é um arquivo estático que gera texto. Ele não tem capacidade de ler seu sistema de arquivos ou fazer solicitações de rede. No entanto, a ferramenta de inferência que executa o modelo (Ollama, LM Studio) tem acesso normal em nível de sistema operacional. Algumas ferramentas incluem funções que realmente leem arquivos -- como o LocalDocs do GPT4All ou o recurso de anexar arquivos do LM Studio. Esses recursos são opt-in e explicitamente documentados.',
+            a: 'Não por si só -- o modelo em si é um arquivo estático que gera texto. Um arquivo de modelo sozinho só produz texto; um carregador vulnerável, ou ferramentas que você dá ao modelo, podem ler arquivos ou usar a rede. No entanto, a ferramenta de inferência que executa o modelo (Ollama, LM Studio) tem acesso normal em nível de sistema operacional. Algumas ferramentas incluem funções que realmente leem arquivos -- como o LocalDocs do GPT4All ou o recurso de anexar arquivos do LM Studio. Esses recursos são opt-in e explicitamente documentados.',
           },
           {
             q: 'É seguro usar um LLM local com dados cobertos pela HIPAA?',
@@ -2309,7 +2309,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'O LM Studio coleta dados ou os envia para os servidores dele?',
-            a: 'A política de privacidade do LM Studio afirma que o aplicativo não inclui telemetria nem rastreamento específico de usuários. As verificações de atualização enviam a versão do app, o sistema operacional e o endereço IP (via CDN), e a busca e o download de modelos enviam consultas de busca anonimizadas. O conteúdo de chats e documentos não é tratado, a menos que você use os serviços em nuvem do LM Studio. Não há configuração de dados de uso para desativar; verifique com um firewall ou captura de pacotes.',
+            a: 'A política de privacidade do LM Studio afirma que o aplicativo não inclui telemetria nem rastreamento específico de usuários. As verificações de atualização enviam a versão do app, o sistema operacional e o endereço IP (via CDN), a busca de modelos envia consultas anonimizadas e os downloads de modelos também expõem seu endereço IP. O conteúdo de chats e documentos não é tratado, a menos que você use os serviços em nuvem do LM Studio. Não há configuração de dados de uso para desativar; verifique com um firewall ou captura de pacotes.',
           },
           {
             q: 'O Ollama é seguro de usar?',
@@ -2317,11 +2317,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Como impeço que o Ollama seja acessado por outros dispositivos da minha rede?',
-            a: 'Por padrão, o Ollama escuta no localhost (127.0.0.1:11434) e não fica acessível a outros dispositivos. Se você definiu antes OLLAMA_HOST=0.0.0.0 para permitir acesso pela rede, reverta: `export OLLAMA_HOST=127.0.0.1:11434`. Verifique o isolamento tentando se conectar a partir de outro dispositivo da sua rede -- a conexão deve falhar.',
+            a: 'Por padrão, o Ollama escuta no localhost (127.0.0.1:11434) e não fica acessível a outros dispositivos. Se você definiu antes OLLAMA_HOST=0.0.0.0 para permitir acesso pela rede, remova a configuração onde ela foi criada e reinicie o Ollama. Serviço no Linux: execute `sudo systemctl edit ollama.service`, apague a linha OLLAMA_HOST e depois `sudo systemctl daemon-reload && sudo systemctl restart ollama`. App no macOS: execute `launchctl unsetenv OLLAMA_HOST`, feche o Ollama e abra novamente. Windows: apague a variável de ambiente OLLAMA_HOST e reinicie o Ollama. Verifique o isolamento tentando se conectar a partir de outro dispositivo da sua rede -- a conexão deve falhar.',
           },
           {
             q: 'Como as quatro ferramentas diferem nos padrões de privacidade publicados?',
-            a: 'Segundo a documentação de cada uma: o LM Studio afirma não ter telemetria (verificações de atualização e busca de modelos enviam dados anonimizados); o Ollama afirma não ver prompts locais e escuta no localhost por padrão; no Jan o analytics é opt-in; no GPT4All a telemetria e o compartilhamento no Datalake são opt-in. É uma comparação de padrões declarados, não de segurança geral; verifique com um firewall.',
+            a: 'Segundo a documentação de cada uma: o LM Studio afirma não ter telemetria (verificações de atualização enviam versão, sistema operacional e IP; buscas de modelos são anonimizadas); o Ollama afirma não ver prompts locais e escuta no localhost por padrão; no Jan o analytics é opt-in; no GPT4All a telemetria e o compartilhamento no Datalake são opt-in. É uma comparação de padrões declarados, não de segurança geral; verifique com um firewall.',
           },
           {
             q: 'Quais são os maiores riscos de segurança de executar um LLM local?',
@@ -2329,7 +2329,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'As vulnerabilidades do llama.cpp tornam LM Studio, Ollama, Jan ou GPT4All inseguros?',
-            a: 'Não automaticamente. As duas falhas com CVSS 9.2 (CVE-2026-43631 e CVE-2026-43632) estão no llama-server e, segundo o NVD, valem para os builds b7492 a b9060 quando `--sleep-idle-seconds` está ativado e um atacante alcança o servidor. Se um app de desktop é afetado depende do build do llama.cpp que ele inclui e de ele expor ou não um servidor. Mantenha o app atualizado, as portas de API fechadas para outros dispositivos e leia as notas de versão do fabricante. São informações gerais, não uma auditoria de segurança.',
+            a: 'Não automaticamente. As duas falhas com CVSS 9.2 (CVE-2026-43631 e CVE-2026-43632) estão no llama-server e, segundo o NVD, valem para os builds b7492 a b9060 quando `--sleep-idle-seconds` está ativado e um atacante alcança o servidor. Se um app de desktop é afetado depende do build do llama.cpp que ele inclui e de ele expor ou não um servidor. Mantenha o app atualizado, as portas de API fechadas para outros dispositivos e leia as notas de versão do fabricante. São informações gerais, não uma auditoria de segurança. A Cyera afirma que as duas falhas CVSS 9.2 estavam entre as cinco ainda sem correção em sua última verificação.',
           },
         ],
       },
@@ -2359,8 +2359,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: '**A maioria das falhas de segurança em LLMs locais vem de descuidos de configuração, não de vulnerabilidades do modelo.** Estes são os seis erros mais frequentes e como corrigir cada um.',
         items: [
           '**Erro:** Baixar modelos de sites de terceiros (Discord, releases aleatórios do GitHub). **Correção:** Use apenas o Hugging Face (huggingface.co) ou a biblioteca do Ollama. Verifique com `sha256sum`.',
-          '**Erro:** Presumir que inferência local = privacidade total. **Correção:** Bloqueie o tráfego de saída após o download do modelo, inspecione o LM Studio e o GPT4All com um firewall e recuse a telemetria do GPT4All na primeira execução. Execute `netstat -an | grep 11434` para confirmar que não há portas inesperadas.',
-          '**Erro:** Deixar `OLLAMA_HOST=0.0.0.0` ativo após os testes. **Correção:** Reverta: `export OLLAMA_HOST=127.0.0.1:11434`. Teste a partir de outro dispositivo — a conexão deve ser recusada.',
+          '**Erro:** Presumir que inferência local = privacidade total. **Correção:** Bloqueie o tráfego de saída após o download do modelo, inspecione o LM Studio e o GPT4All com um firewall e recuse a telemetria do GPT4All na primeira execução. Execute `netstat -an | grep 11434` e verifique se a porta 11434 escuta apenas em 127.0.0.1.',
+          '**Erro:** Deixar `OLLAMA_HOST=0.0.0.0` ativo após os testes. **Correção:** Remova a configuração onde ela foi criada e reinicie o Ollama (serviço no Linux: `sudo systemctl edit ollama.service`, apague a linha, `sudo systemctl daemon-reload && sudo systemctl restart ollama`; app no macOS: `launchctl unsetenv OLLAMA_HOST`, fechar e abrir; Windows: apague a variável de ambiente e reinicie). Teste a partir de outro dispositivo — a conexão deve ser recusada.',
           '**Erro:** Pular a criptografia de disco em cargas de trabalho sujeitas à HIPAA/LGPD. **Correção:** Habilite o FileVault (macOS) ou o BitLocker (Windows). Criptografe separadamente a pasta de registros de chat do LM Studio.',
           '**Erro:** Não revisar extensões de terceiros no Open WebUI ou no Jan AI. **Correção:** Audite as extensões instaladas todo mês. Remova as que solicitam acesso à rede e que você não reconhece.',
           '**Erro:** Continuar com uma versão antiga do Ollama após a divulgação de uma vulnerabilidade. **Correção:** Execute `ollama --version` e atualize para a versão 0.17.1 ou posterior. No Windows, revise também os avisos sobre o atualizador na seção de vulnerabilidades acima.',
@@ -2477,7 +2477,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Lokale Inferenz hält Prompt-Daten von den Servern Dritter fern. Die verbleibenden Risiken sind: Telemetrie des Inferenz-Tools, Modelldateien aus nicht vertrauenswürdigen Quellen, ungepatchte Versionen und die Ollama-API, die im Netzwerk verfügbar gemacht wird.',
           'Aktualisieren Sie Ollama auf Version 0.17.1 oder neuer: CVE-2026-7482 („Bleeding Llama“, als kritisch eingestuft) erlaubte einem nicht authentifizierten Angreifer, den Prozessspeicher einer exponierten Ollama-API auszulesen.',
           'Ollama bindet sich standardmäßig an localhost -- es ist nicht von anderen Geräten aus erreichbar, es sei denn, Sie setzen explizit OLLAMA_HOST=0.0.0.0.',
-          'Prüfen Sie, was LM Studio sendet: Laut Datenschutzerklärung enthält es keine Telemetrie, aber Update-Prüfungen und Modellsuche senden anonymisierte Daten. Lehnen Sie die Telemetrie in GPT4All beim ersten Start ab (Opt-in) und blockieren Sie nach dem Modell-Download ausgehenden Datenverkehr.',
+          'Prüfen Sie, was LM Studio sendet: Laut Datenschutzerklärung enthält es keine Telemetrie, aber Update-Prüfungen senden App-Version, Build, Betriebssystem und IP-Adresse; die Suchanfragen der Modellsuche sind anonymisiert. Lehnen Sie die Telemetrie in GPT4All beim ersten Start ab (Opt-in) und blockieren Sie nach dem Modell-Download ausgehenden Datenverkehr.',
           'Laden Sie Modellgewichte nur von Hugging Face (huggingface.co) oder aus der offiziellen Ollama-Bibliothek herunter. Überprüfen Sie SHA256-Prüfsummen für sensible Bereitstellungen.',
           'Für regulierte Daten (HIPAA, DSGVO, rechtliche Privilegien): Aktivieren Sie Vollverschlüsselung der Festplatte, verwenden Sie einen isolierten Computer und überprüfen Sie alle installierten Erweiterungen.',
           'Auch die Engine unter den Tools zählt: Laut eSecurity Planet dient llama.cpp als Backend bzw. Integrationsschicht für Ollama, LM Studio, Jan und GPT4All. Zwei Schwachstellen in llama-server (CVE-2026-43631 und CVE-2026-43632, CVSS 9,2) betreffen Server, die mit `--sleep-idle-seconds` laufen und für nicht vertrauenswürdige Clients erreichbar sind.',
@@ -2490,7 +2490,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Ja, was die Vertraulichkeit der Prompts betrifft: Keines der vier Tools sendet Ihre Chat-Prompts an einen Modellanbieter, wenn Sie ein lokales Modell ausführen.** Unterschiedlich sind der Netzwerk-Fußabdruck jedes Tools und das, was Sie prüfen sollten.',
         ],
         items: [
-          '**LM Studio:** Die [Datenschutzerklärung von LM Studio](https://lmstudio.ai/app-privacy) gibt an, dass die App keine Telemetrie und kein nutzerbezogenes Tracking enthält und Ihre Chats oder Dokumente nicht verarbeitet, sofern Sie nicht die LM-Studio-Cloud-Dienste nutzen. Update-Prüfungen und Modellsuche senden begrenzte, anonymisierte Daten. Aktivieren Sie „Serve on Local Network“ nur, wenn andere Geräte die API brauchen.',
+          '**LM Studio:** Die [Datenschutzerklärung von LM Studio](https://lmstudio.ai/app-privacy) gibt an, dass die App keine Telemetrie und kein nutzerbezogenes Tracking enthält und Ihre Chats oder Dokumente nicht verarbeitet, sofern Sie nicht die LM-Studio-Cloud-Dienste nutzen. Update-Prüfungen senden App-Version, Build, Betriebssystem und IP-Adresse; die Suchanfragen der Modellsuche sind anonymisiert. Aktivieren Sie „Serve on Local Network“ nur, wenn andere Geräte die API brauchen.',
           '**Ollama:** Laut [Ollama-FAQ](https://docs.ollama.com/faq) gilt: „We don\'t see your prompts or data when you run locally“, und der Server bindet sich standardmäßig an 127.0.0.1 auf Port 11434. Cloud-Modelle und Websuche sind optionale Funktionen, die Prompts an die Server von Ollama senden; mit `OLLAMA_NO_CLOUD=1` schalten Sie sie ab. Halten Sie Ollama aktuell (siehe Abschnitt zu den Sicherheitslücken unten).',
           '**Jan:** Open Source unter der Apache-2.0-Lizenz ([GitHub](https://github.com/janhq/jan)). Die [Datenschutzseite](https://docs.jan.ai/desktop/privacy) sagt, Analytics seien Opt-in („Zero data collection until you say so“), beim ersten Start zu wählen, und Ihre Chats blieben Ihre. Wenn Sie einen Cloud-Anbieter anbinden, gehen Ihre Nachrichten an diesen Anbieter.',
           '**GPT4All:** Telemetrie und das Teilen von Chats im Datalake sind Opt-in. Lehnen Sie beides beim ersten Start ab und prüfen Sie danach die Einstellungen.',
@@ -2515,7 +2515,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'Wann': 'Modellsuche oder Download',
-            'Was gesendet wird': 'Anonymisierte Suchanfragen',
+            'Was gesendet wird': 'Anonymisierte Suchanfragen; IP bei Downloads',
             'Hinweis laut Policy': 'Keinem Nutzerprofil zugeordnet',
           },
           {
@@ -2544,7 +2544,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '**CVE-2026-7482 („Bleeding Llama“):** ein Heap-Out-of-Bounds-Read im GGUF-Modell-Loader von Ollama, behoben in Ollama 0.17.1; [The Hacker News](https://thehackernews.com/2026/05/ollama-out-of-bounds-read-vulnerability.html) nennt einen CVSS-Wert von 9,1. Ein nicht authentifizierter Angreifer, der die API erreichen kann, kann eine manipulierte GGUF-Datei hochladen und Prozessspeicher auslesen, der Umgebungsvariablen, API-Schlüssel und Gesprächsdaten enthalten kann. Eine an localhost gebundene Installation ist aus dem Netzwerk nicht erreichbar; exponierte Instanzen sind es.',
-          '**CVE-2026-42248 und CVE-2026-42249 (je CVSS 7,7):** Der Updater von Ollama für Windows prüft die Update-Binärdatei nicht und bildet seinen Staging-Pfad aus HTTP-Antwort-Headern. [CERT Polska](https://cert.pl/en/posts/2026/04/CVE-2026-42248) nennt die Versionen 0.12.10 bis 0.17.5 und führte bei der Veröffentlichung keine gepatchte Version auf; andere Berichte geben eine höhere Obergrenze an. Ein Angreifer braucht die Kontrolle über den Update-Server, den der Client kontaktiert. Bis eine Korrektur in den Ollama-Release-Notes bestätigt ist, können Windows-Nutzer automatische Updates abschalten und neue Versionen manuell vom offiziellen Download installieren.',
+          '**CVE-2026-42248 und CVE-2026-42249 (CVSS 4.0: 7,7 laut CERT Polska; die NVD bewertet beide unter CVSS 3.1 mit 9,8):** Der Updater von Ollama für Windows prüft die Update-Binärdatei nicht und bildet seinen Staging-Pfad aus HTTP-Antwort-Headern. [CERT Polska](https://cert.pl/en/posts/2026/04/CVE-2026-42248) nennt die Versionen 0.12.10 bis 0.17.5 und führte bei der Veröffentlichung keine gepatchte Version auf; andere Berichte geben eine höhere Obergrenze an. Ein Angreifer braucht die Kontrolle über den Update-Server, den der Client kontaktiert. Bis eine Korrektur in den Ollama-Release-Notes bestätigt ist, können Windows-Nutzer automatische Updates abschalten und neue Versionen manuell vom offiziellen Download installieren.',
           '**So prüfen Sie Ihr Setup:** Führen Sie `ollama --version` aus und aktualisieren Sie, wenn die Version unter 0.17.1 liegt. Vergewissern Sie sich, dass `OLLAMA_HOST` nicht auf 0.0.0.0 gesetzt ist, und versuchen Sie dann, Port 11434 von einem anderen Gerät in Ihrem Netzwerk zu erreichen; die Verbindung sollte abgelehnt werden.',
         ],
       },
@@ -2555,7 +2555,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Viele lokale Tools nutzen dieselbe Inferenz-Engine, daher kann ein Fehler in dieser Engine über eine einzelne App hinaus relevant sein.** [eSecurity Planet](https://www.esecurityplanet.com/threats/def-con-34-10-vulnerabilities-put-local-ai-at-risk/) beschreibt llama.cpp als Backend bzw. Integrationsschicht für Ollama, LM Studio, Jan und GPT4All und berichtet über 10 Schwachstellen in llama.cpp aus einer Untersuchung von Cyera, die im Umfeld der DEF CON 34 vorgestellt wurde.',
         ],
         items: [
-          '**CVE-2026-43631 und CVE-2026-43632:** zwei Use-after-free-Fehler in llama-server, die im [NVD-Eintrag](https://nvd.nist.gov/vuln/detail/CVE-2026-43632) jeweils mit CVSS 4.0 9,2 bewertet sind (CVSS 3.1: 8,1, hohe Angriffskomplexität). Der NVD-Text nennt die llama.cpp-Builds b7492 bis b9060 und besagt, dass sie ausgelöst werden, wenn llama-server mit `--sleep-idle-seconds` läuft; ein Angreifer, der einen solchen Server erreicht, könnte ihn zum Absturz bringen oder möglicherweise Code ausführen.',
+          '**CVE-2026-43631 und CVE-2026-43632:** zwei Use-after-free-Fehler in llama-server, die im [NVD-Eintrag](https://nvd.nist.gov/vuln/detail/CVE-2026-43632) jeweils mit CVSS 4.0 9,2 bewertet sind (CVSS 3.1: 8,1, hohe Angriffskomplexität). Der NVD-Text nennt die llama.cpp-Builds b7492 bis b9060 und besagt, dass sie ausgelöst werden, wenn llama-server mit `--sleep-idle-seconds` läuft; ein Angreifer, der einen solchen Server erreicht, könnte ihn zum Absturz bringen oder möglicherweise Code ausführen. Laut Cyera gehörten beide Lücken mit CVSS 9,2 bei der letzten Prüfung zu den fünf noch ungepatchten.',
           '**Wie weit das reicht:** [Cyera](https://www.cyera.com/blog/local-ai-security-fragility-vulnerabilities-inside-the-engine-running-your-local-models) ordnet die zehn Funde dem Android-JNI-Wrapper, dem HTTP-Lebenszyklus von llama-server und der GGUF-Metadatenverarbeitung zu, und eSecurity Planet berichtet, dass in einer Bewertung vom Juni 2026 fünf noch ungepatcht waren. Ob eine Desktop-App betroffen ist, hängt davon ab, ob sie einen betroffenen Build mitbringt und llama-server bereitstellt. Prüfen Sie deshalb die Release Notes des Herstellers und die [llama.cpp-Releases](https://github.com/ggml-org/llama.cpp/releases), statt sich auf diese Momentaufnahme zu verlassen.',
           '**Was Sie tun können:** Wenn Sie llama-server selbst betreiben, lassen Sie `--sleep-idle-seconds` auf jedem Server aus, den nicht vertrauenswürdige Clients erreichen, setzen Sie eine Authentifizierung davor, statt ihn an 0.0.0.0 zu binden, und stellen Sie keinen gespeicherten Zustand und keine KV-Cache-Dateien aus nicht vertrauenswürdigen Quellen wieder her. Diese Maßnahmen stammen von eSecurity Planet; halten Sie Desktop-Apps auf einem aktuellen Release und den API-Port für andere Geräte geschlossen.',
         ],
@@ -2567,7 +2567,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Die Modell-Inferenz selbst ist privat -- beim Betrieb eines lokalen Modells werden Ihre Prompts nicht an die Server des Modellanbieters gesendet.** Aber drei weitere Datenflüsse können zu Informationslecks führen:',
         ],
         items: [
-          '**Anwendungs-Telemetrie**: LM Studio gibt in seiner Datenschutzerklärung an, keine Telemetrie und kein nutzerbezogenes Tracking zu enthalten, aber Update-Prüfungen und Modellsuche senden anonymisierte Daten. Die GPT4All-Telemetrie ist Opt-in. Andere Tools erfassen eventuell Nutzungsanalysen, prüfen Sie daher mit einer Firewall.',
+          '**Anwendungs-Telemetrie**: LM Studio gibt in seiner Datenschutzerklärung an, keine Telemetrie und kein nutzerbezogenes Tracking zu enthalten, aber Update-Prüfungen senden App-Version, Build, Betriebssystem und IP-Adresse; die Suchanfragen der Modellsuche sind anonymisiert. Die GPT4All-Telemetrie ist Opt-in. Andere Tools erfassen eventuell Nutzungsanalysen, prüfen Sie daher mit einer Firewall.',
           '**Modell-Download-Quellen**: Bösartige GGUF-Dateien können Code enthalten, der sich beim Laden von Modellen in anfälligen Inferenz-Engines ausführt. Eine ungeprüfte Modelldatei ist ein Supply-Chain-Risiko.',
           '**Netzwerk-Exposition**: Die Ollama-API ist für jeden Prozess auf Ihrem Computer zugänglich. Bei Fehlkonfiguration mit `OLLAMA_HOST=0.0.0.0` wird sie für Ihr gesamtes Netzwerk ohne Authentifizierung erreichbar.',
         ],
@@ -2616,7 +2616,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: 'plain-terms',
-            text: 'Lokale LLMs sind nur dann standardmäßig privat, wenn sie richtig konfiguriert sind — die 5 Schritte oben decken die wichtigsten Angriffsflächen eines lokalen Inferenz-Setups ab.',
+            text: 'Ob ein lokales LLM privat bleibt, hängt von der Konfiguration ab. Fünf Kernschritte decken die wichtigsten Angriffsflächen ab: Netzwerkzugriff, Modelldateien, API-Bindung, Prompt-Protokolle und Plugins.',
           },
         ],
         numberedItems: [
@@ -2646,7 +2646,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Überprüfen Sie installierte Erweiterungen und Plugins',
-            whyItMatters: 'Verhindert, dass bösartige Drittanbieter-Erweiterungen das Netzwerk zugänglich machen.',
+            whyItMatters: 'Verhindert, dass bösartige Drittanbieter-Erweiterungen auf das Netzwerk zugreifen.',
           },
           {
             title: 'Verwenden Sie ein dediziertes Benutzerkonto für LLM-Arbeiten',
@@ -2699,7 +2699,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'network-isolation',
         title: 'Wie Sie ausgehende Verbindungen von lokalen LLMs blockieren',
         content: '**Blockieren Sie ausgehende Verbindungen nach dem Modell-Download, um zu verhindern, dass das Inferenz-Tool nach Hause "telefoniert".** Unter macOS nutzen Sie eine Firewall pro Anwendung wie LuLu oder Little Snitch; unter Linux eine `iptables`-Owner-Regel für den Dienstbenutzer `ollama` oder OpenSnitch:',
-        codeBlock: '# Linux: Der offizielle Installer führt Ollama als Benutzer "ollama" aus\nsudo iptables -A OUTPUT -m owner --uid-owner ollama ! -d 127.0.0.0/8 -j REJECT\nsudo ip6tables -A OUTPUT -m owner --uid-owner ollama ! -d ::1 -j REJECT\n# Ohne Speichern gehen die Regeln beim Neustart verloren\n\n# macOS: LuLu oder Little Snitch verwenden und ausgehende Verbindungen von Ollama verbieten',
+        codeBlock: '# Linux: Der offizielle Installer führt Ollama als Benutzer "ollama" aus\nsudo iptables -A OUTPUT -m owner --uid-owner ollama ! -d 127.0.0.0/8 -j REJECT\nsudo ip6tables -A OUTPUT -m owner --uid-owner ollama ! -d ::1 -j REJECT\n# Ohne Speichern gehen die Regeln beim Neustart verloren\n# ollama pull schlägt fehl, solange diese Regeln aktiv sind\n# Zum Entfernen:\n# sudo iptables -D OUTPUT -m owner --uid-owner ollama ! -d 127.0.0.0/8 -j REJECT\n# sudo ip6tables -D OUTPUT -m owner --uid-owner ollama ! -d ::1 -j REJECT\n# Gilt nur für den systemd-Dienst, nicht für ein manuelles `ollama serve` oder Docker\n\n# macOS: LuLu oder Little Snitch verwenden und ausgehende Verbindungen von Ollama verbieten',
         codeLanguage: 'bash',
       },
       telemetry: {
@@ -2713,7 +2713,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Tool: '[LM Studio](https://lmstudio.ai)',
-            'Telemetrie Standard': 'Keine laut Policy; Update/Suche anonymisiert',
+            'Telemetrie Standard': 'Keine laut Policy; Update-Prüfung sendet IP',
             'Überprüfung/Deaktivieren': 'Nichts zu deaktivieren; per Firewall prüfen',
           },
           {
@@ -2744,7 +2744,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Kann ein lokales LLM auf meine Dateien oder das Internet zugreifen?',
-            a: 'Nein -- das Modell selbst ist eine statische Datei, die Text generiert. Es hat keine Fähigkeit, Ihr Dateisystem zu lesen oder Netzwerkanfragen zu stellen. Das Inferenz-Tool, das das Modell ausführt (Ollama, LM Studio), hat jedoch normalen Betriebssystem-Zugriff. Einige Tools haben Funktionen, die Dateien lesen -- wie GPT4Alls LocalDocs oder LM Studios Datei-Anhang-Funktion. Diese Funktionen sind optional und ausdrücklich dokumentiert.',
+            a: 'Nicht von sich aus -- das Modell selbst ist eine statische Datei, die Text generiert. Eine Modelldatei allein erzeugt nur Text; ein verwundbarer Loader oder Werkzeuge, die Sie dem Modell geben, können jedoch Dateien lesen oder das Netzwerk nutzen. Das Inferenz-Tool, das das Modell ausführt (Ollama, LM Studio), hat jedoch normalen Betriebssystem-Zugriff. Einige Tools haben Funktionen, die Dateien lesen -- wie GPT4Alls LocalDocs oder LM Studios Datei-Anhang-Funktion. Diese Funktionen sind optional und ausdrücklich dokumentiert.',
           },
           {
             q: 'Ist es sicher, ein lokales LLM mit HIPAA-geschützten Daten zu verwenden?',
@@ -2772,11 +2772,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Ist LM Studio sicher? Wie steht es um den Datenschutz?',
-            a: 'Ja, was den Datenschutz betrifft: Laut Datenschutzerklärung von LM Studio bleiben Chats und Dokumente auf Ihrem Gerät, sofern Sie nicht die LM-Studio-Cloud-Dienste nutzen, und die App enthält keine Telemetrie und kein nutzerbezogenes Tracking. Die verbleibenden Risiken hat jedes lokale Tool: Modelldateien von nicht vertrauenswürdigen Verlegern, eine lokale API, die mit „Serve on Local Network“ ins Netzwerk geöffnet wird, und eine veraltete App-Version. Laden Sie Modelle von bekannten Hugging-Face-Verlegern herunter, aktivieren Sie die Einstellung nur bei Bedarf und halten Sie die App aktuell.',
+            a: 'Ja, was die Vertraulichkeit der Prompts betrifft: Laut Datenschutzerklärung von LM Studio bleiben Chats und Dokumente auf Ihrem Gerät, sofern Sie nicht die LM-Studio-Cloud-Dienste nutzen, und die App enthält keine Telemetrie und kein nutzerbezogenes Tracking. Die verbleibenden Risiken hat jedes lokale Tool: Modelldateien von nicht vertrauenswürdigen Verlegern, eine lokale API, die mit „Serve on Local Network“ ins Netzwerk geöffnet wird, und eine veraltete App-Version. Laden Sie Modelle von bekannten Hugging-Face-Verlegern herunter, aktivieren Sie die Einstellung nur bei Bedarf und halten Sie die App aktuell.',
           },
           {
             q: 'Sammelt LM Studio Daten oder sendet es Daten an seine Server?',
-            a: 'Laut Datenschutzerklärung von LM Studio enthält die Anwendung keine Telemetrie und kein nutzerbezogenes Tracking. Update-Prüfungen senden App-Version, Betriebssystem und IP-Adresse (über CDN), Modellsuche und -downloads senden anonymisierte Suchanfragen. Chat-Inhalte und Dokumente werden nur verarbeitet, wenn Sie die LM-Studio-Cloud-Dienste nutzen. Es gibt keine Einstellung zum Deaktivieren; prüfen Sie per Firewall oder Paketmitschnitt.',
+            a: 'Laut Datenschutzerklärung von LM Studio enthält die Anwendung keine Telemetrie und kein nutzerbezogenes Tracking. Update-Prüfungen senden App-Version, Betriebssystem und IP-Adresse (über CDN), die Modellsuche sendet anonymisierte Suchanfragen, und Modell-Downloads legen zusätzlich Ihre IP-Adresse offen. Chat-Inhalte und Dokumente werden nur verarbeitet, wenn Sie die LM-Studio-Cloud-Dienste nutzen. Es gibt keine Einstellung zum Deaktivieren; prüfen Sie per Firewall oder Paketmitschnitt.',
           },
           {
             q: 'Ist Ollama sicher?',
@@ -2784,11 +2784,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Wie verhindere ich, dass andere Geräte in meinem Netzwerk auf Ollama zugreifen?',
-            a: 'Standardmäßig bindet sich Ollama an localhost (127.0.0.1:11434) und ist von anderen Geräten nicht erreichbar. Falls Sie zuvor OLLAMA_HOST=0.0.0.0 gesetzt haben, um Netzwerkzugriff zu erlauben, machen Sie das rückgängig: `export OLLAMA_HOST=127.0.0.1:11434`. Prüfen Sie die Isolation, indem Sie versuchen, von einem anderen Gerät in Ihrem Netzwerk eine Verbindung herzustellen -- sie sollte scheitern.',
+            a: 'Standardmäßig bindet sich Ollama an localhost (127.0.0.1:11434) und ist von anderen Geräten nicht erreichbar. Falls Sie zuvor OLLAMA_HOST=0.0.0.0 gesetzt haben, um Netzwerkzugriff zu erlauben, entfernen Sie die Einstellung dort, wo Sie sie vorgenommen haben, und starten Sie Ollama neu. Linux-Dienst: `sudo systemctl edit ollama.service` ausführen, die OLLAMA_HOST-Zeile löschen, dann `sudo systemctl daemon-reload && sudo systemctl restart ollama`. macOS-App: `launchctl unsetenv OLLAMA_HOST` ausführen, Ollama beenden und neu öffnen. Windows: die Umgebungsvariable OLLAMA_HOST löschen und Ollama neu starten. Prüfen Sie die Isolation, indem Sie versuchen, von einem anderen Gerät in Ihrem Netzwerk eine Verbindung herzustellen -- sie sollte scheitern.',
           },
           {
             q: 'Wie unterscheiden sich die vier Tools bei den veröffentlichten Datenschutz-Voreinstellungen?',
-            a: 'Nach der jeweiligen Dokumentation: LM Studio gibt an, keine Telemetrie zu enthalten (Update-Prüfungen und Modellsuche senden anonymisierte Daten); Ollama sieht lokale Prompts nach eigener Angabe nicht und bindet sich standardmäßig an localhost; bei Jan sind Analytics Opt-in; bei GPT4All sind Telemetrie und Datalake-Teilen Opt-in. Das vergleicht angegebene Voreinstellungen, keine Gesamtsicherheit; prüfen Sie per Firewall.',
+            a: 'Nach der jeweiligen Dokumentation: LM Studio gibt an, keine Telemetrie zu enthalten (Update-Prüfungen senden Version, Betriebssystem und IP-Adresse; Suchanfragen sind anonymisiert); Ollama sieht lokale Prompts nach eigener Angabe nicht und bindet sich standardmäßig an localhost; bei Jan sind Analytics Opt-in; bei GPT4All sind Telemetrie und Datalake-Teilen Opt-in. Das vergleicht angegebene Voreinstellungen, keine Gesamtsicherheit; prüfen Sie per Firewall.',
           },
           {
             q: 'Reicht Ollama allein für BSI-C5-Anforderungen aus?',
@@ -2808,7 +2808,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Machen die Sicherheitslücken in llama.cpp LM Studio, Ollama, Jan oder GPT4All unsicher?',
-            a: 'Nicht automatisch. Die beiden Schwachstellen mit CVSS 9,2 (CVE-2026-43631 und CVE-2026-43632) liegen in llama-server und gelten laut NVD für die Builds b7492 bis b9060, wenn `--sleep-idle-seconds` aktiviert ist und ein Angreifer den Server erreicht. Ob eine Desktop-App betroffen ist, hängt vom mitgelieferten llama.cpp-Build ab und davon, ob sie einen Server bereitstellt. Halten Sie die App aktuell, die API-Ports für andere Geräte geschlossen und lesen Sie die Release Notes des Herstellers. Dies sind allgemeine Informationen, kein Sicherheitsaudit.',
+            a: 'Nicht automatisch. Die beiden Schwachstellen mit CVSS 9,2 (CVE-2026-43631 und CVE-2026-43632) liegen in llama-server und gelten laut NVD für die Builds b7492 bis b9060, wenn `--sleep-idle-seconds` aktiviert ist und ein Angreifer den Server erreicht. Ob eine Desktop-App betroffen ist, hängt vom mitgelieferten llama.cpp-Build ab und davon, ob sie einen Server bereitstellt. Halten Sie die App aktuell, die API-Ports für andere Geräte geschlossen und lesen Sie die Release Notes des Herstellers. Dies sind allgemeine Informationen, kein Sicherheitsaudit. Laut Cyera gehörten beide Lücken mit CVSS 9,2 bei der letzten Prüfung zu den fünf noch ungepatchten.',
           },
         ],
       },
@@ -2837,8 +2837,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: '**Die meisten Sicherheitsfehler bei lokalen LLMs entstehen durch Konfigurationsversäumnisse, nicht durch Modellschwachstellen.** Dies sind die sechs häufigsten Fehler und wie Sie sie beheben.',
         items: [
           '**Fehler:** Herunterladen von Modellen von Drittanbieter-Seiten (Discord, zufällige GitHub-Releases). **Lösung:** Verwenden Sie nur Hugging Face (huggingface.co) oder Ollama-Bibliothek. Verifizieren Sie mit `sha256sum`.',
-          '**Fehler:** Annahme, dass lokale Inferenz = vollständiger Datenschutz. **Lösung:** Blockieren Sie nach dem Modell-Download ausgehenden Datenverkehr, prüfen Sie LM Studio und GPT4All per Firewall und lehnen Sie die GPT4All-Telemetrie beim ersten Start ab. Führen Sie `netstat -an | grep 11434` aus, um unerwartete Ports zu bestätigen.',
-          '**Fehler:** `OLLAMA_HOST=0.0.0.0` aktiv lassen nach Tests. **Lösung:** Zurücksetzen: `export OLLAMA_HOST=127.0.0.1:11434`. Test von anderen Geräten -- Verbindung sollte abgelehnt werden.',
+          '**Fehler:** Annahme, dass lokale Inferenz = vollständiger Datenschutz. **Lösung:** Blockieren Sie nach dem Modell-Download ausgehenden Datenverkehr, prüfen Sie LM Studio und GPT4All per Firewall und lehnen Sie die GPT4All-Telemetrie beim ersten Start ab. Führen Sie `netstat -an | grep 11434` aus und prüfen Sie, dass Port 11434 nur auf 127.0.0.1 lauscht.',
+          '**Fehler:** `OLLAMA_HOST=0.0.0.0` aktiv lassen nach Tests. **Lösung:** Entfernen Sie die Einstellung dort, wo Sie sie vorgenommen haben, und starten Sie Ollama neu (Linux-Dienst: `sudo systemctl edit ollama.service`, Zeile löschen, `sudo systemctl daemon-reload && sudo systemctl restart ollama`; macOS-App: `launchctl unsetenv OLLAMA_HOST`, beenden und neu öffnen; Windows: Umgebungsvariable löschen und neu starten). Test von anderen Geräten -- Verbindung sollte abgelehnt werden.',
           '**Fehler:** Festplattenverschlüsselung für HIPAA/DSGVO-Workloads überspringen. **Lösung:** Aktivieren Sie FileVault (macOS) oder BitLocker (Windows). Verschlüsseln Sie den LM Studio Chat-Log-Ordner separat.',
           '**Fehler:** Nicht überprüfbare Drittanbieter-Erweiterungen in Open WebUI oder Jan AI. **Lösung:** Überwachen Sie installierte Erweiterungen monatlich. Entfernen Sie alle, die Netzwerkzugriff anfordern, den Sie nicht erkennen.',
           '**Fehler:** Eine veraltete Ollama-Version nach einer bekannt gewordenen Sicherheitslücke weiterbetreiben. **Lösung:** Führen Sie `ollama --version` aus und aktualisieren Sie auf 0.17.1 oder neuer. Prüfen Sie unter Windows zusätzlich die Updater-Hinweise im Abschnitt zu den Sicherheitslücken oben.',
@@ -2979,7 +2979,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'L\'inférence locale garde les données d\'invites hors des serveurs tiers. Les risques subsistants : télémétrie de l\'outil d\'inférence, fichiers de modèles de sources non fiables, versions non corrigées et API d\'Ollama exposée au réseau.',
           'Mettez Ollama à jour vers la version 0.17.1 ou ultérieure : CVE-2026-7482 (« Bleeding Llama », classée critique) permettait à un attaquant non authentifié de lire la mémoire du processus depuis une API d\'Ollama exposée.',
           'Ollama se lie à localhost par défaut -- inaccessible depuis d\'autres appareils sauf si vous définissez explicitement OLLAMA_HOST=0.0.0.0.',
-          'Vérifiez ce que LM Studio envoie : selon sa politique de confidentialité, il n\'inclut aucune télémétrie, mais les vérifications de mise à jour et la recherche de modèles envoient des données anonymisées. Refusez la télémétrie de GPT4All au premier lancement (opt-in) et bloquez le trafic sortant après le téléchargement des modèles.',
+          'Vérifiez ce que LM Studio envoie : selon sa politique de confidentialité, il n\'inclut aucune télémétrie, mais les vérifications de mise à jour envoient la version de l\'application, le build, le système d\'exploitation et l\'adresse IP, et les recherches de modèles sont anonymisées. Refusez la télémétrie de GPT4All au premier lancement (opt-in) et bloquez le trafic sortant après le téléchargement des modèles.',
           'Téléchargez les poids de modèles uniquement depuis Hugging Face (huggingface.co) ou la bibliothèque officielle d\'Ollama. Vérifiez les empreintes SHA256 pour les déploiements sensibles.',
           'Pour les données réglementées (HIPAA, RGPD, secret professionnel) : chiffrement complet du disque, machine isolée du réseau et audit de toutes les extensions installées.',
           'Le moteur sous les outils compte aussi : selon eSecurity Planet, llama.cpp sert de backend ou de couche d\'intégration pour Ollama, LM Studio, Jan et GPT4All. Deux failles de llama-server (CVE-2026-43631 et CVE-2026-43632, CVSS 9.2) concernent les serveurs lancés avec `--sleep-idle-seconds` et accessibles à des clients non fiables.',
@@ -2992,7 +2992,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Oui pour la confidentialité des invites : aucun des quatre n\'envoie vos invites de discussion à un fournisseur de modèle lorsque vous exécutez un modèle local.** Ce qui diffère, c\'est l\'empreinte réseau de chaque outil et ce qu\'il faut vérifier.',
         ],
         items: [
-          '**LM Studio :** la [politique de confidentialité de LM Studio](https://lmstudio.ai/app-privacy) indique que l\'application n\'inclut ni télémétrie ni suivi par utilisateur et ne traite ni vos discussions ni vos documents, sauf si vous utilisez les services cloud de LM Studio. Les vérifications de mise à jour et la recherche de modèles envoient des données limitées et anonymisées. Activez « Serve on Local Network » seulement si d\'autres appareils ont besoin de l\'API.',
+          '**LM Studio :** la [politique de confidentialité de LM Studio](https://lmstudio.ai/app-privacy) indique que l\'application n\'inclut ni télémétrie ni suivi par utilisateur et ne traite ni vos discussions ni vos documents, sauf si vous utilisez les services cloud de LM Studio. Les vérifications de mise à jour envoient la version de l\'application, le build, le système d\'exploitation et l\'adresse IP ; les requêtes de recherche de modèles sont anonymisées. Activez « Serve on Local Network » seulement si d\'autres appareils ont besoin de l\'API.',
           '**Ollama :** selon la [FAQ d\'Ollama](https://docs.ollama.com/faq) : « We don\'t see your prompts or data when you run locally », et le serveur se lie par défaut à 127.0.0.1, port 11434. Les modèles cloud et la recherche web sont des fonctions optionnelles qui envoient les invites aux serveurs d\'Ollama ; définissez `OLLAMA_NO_CLOUD=1` pour les désactiver. Gardez Ollama à jour (voir la section sur les vulnérabilités ci-dessous).',
           '**Jan :** open source sous licence Apache 2.0 ([GitHub](https://github.com/janhq/jan)). Sa [page de confidentialité](https://docs.jan.ai/desktop/privacy) indique que les analytics sont en opt-in (« Zero data collection until you say so »), choisis au premier lancement, et que vos discussions vous appartiennent. Connecter un fournisseur cloud envoie vos messages à ce fournisseur.',
           '**GPT4All :** la télémétrie et le partage des discussions vers le Datalake sont en opt-in. Refusez les deux au premier lancement et vérifiez les réglages ensuite.',
@@ -3017,7 +3017,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'Quand': 'Recherche ou téléchargement de modèle',
-            'Ce qui est envoyé': 'Requêtes de recherche anonymisées',
+            'Ce qui est envoyé': 'Requêtes anonymisées ; IP lors des téléchargements',
             'Note de la politique': 'Non liées à un profil utilisateur',
           },
           {
@@ -3046,7 +3046,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '**CVE-2026-7482 (« Bleeding Llama ») :** une lecture hors limites du tas dans le chargeur de modèles GGUF d\'Ollama, corrigée dans Ollama 0.17.1 ; [The Hacker News](https://thehackernews.com/2026/05/ollama-out-of-bounds-read-vulnerability.html) rapporte un score CVSS de 9.1. Un attaquant non authentifié pouvant atteindre l\'API peut téléverser un fichier GGUF forgé et lire la mémoire du processus, qui peut contenir des variables d\'environnement, des clés API et des données de conversation. Une installation liée à localhost n\'est pas joignable depuis le réseau ; les instances exposées le sont.',
-          '**CVE-2026-42248 et CVE-2026-42249 (CVSS 7.7 chacune) :** le programme de mise à jour d\'Ollama pour Windows ne vérifie pas le binaire de mise à jour et construit son chemin de préparation à partir d\'en-têtes de réponse HTTP. [CERT Polska](https://cert.pl/en/posts/2026/04/CVE-2026-42248) indique les versions 0.12.10 à 0.17.5 et ne nommait aucune version corrigée lors de la divulgation ; d\'autres rapports donnent une borne supérieure plus élevée. Un attaquant doit contrôler le serveur de mise à jour que contacte le client. Tant qu\'un correctif n\'est pas confirmé dans les notes de version d\'Ollama, les utilisateurs de Windows peuvent désactiver les mises à jour automatiques et installer les nouvelles versions manuellement depuis le téléchargement officiel.',
+          '**CVE-2026-42248 et CVE-2026-42249 (CVSS 4.0 7,7 selon CERT Polska ; la NVD attribue 9,8 aux deux en CVSS 3.1) :** le programme de mise à jour d\'Ollama pour Windows ne vérifie pas le binaire de mise à jour et construit son chemin de préparation à partir d\'en-têtes de réponse HTTP. [CERT Polska](https://cert.pl/en/posts/2026/04/CVE-2026-42248) indique les versions 0.12.10 à 0.17.5 et ne nommait aucune version corrigée lors de la divulgation ; d\'autres rapports donnent une borne supérieure plus élevée. Un attaquant doit contrôler le serveur de mise à jour que contacte le client. Tant qu\'un correctif n\'est pas confirmé dans les notes de version d\'Ollama, les utilisateurs de Windows peuvent désactiver les mises à jour automatiques et installer les nouvelles versions manuellement depuis le téléchargement officiel.',
           '**Comment vérifier votre configuration :** exécutez `ollama --version` et mettez à jour si la version est inférieure à 0.17.1. Confirmez que `OLLAMA_HOST` n\'est pas défini sur 0.0.0.0, puis tentez d\'atteindre le port 11434 depuis un autre appareil de votre réseau ; la connexion doit être refusée.',
         ],
       },
@@ -3057,7 +3057,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**De nombreux outils locaux partagent le même moteur d\'inférence : un bogue de ce moteur peut donc dépasser le cadre d\'une seule application.** [eSecurity Planet](https://www.esecurityplanet.com/threats/def-con-34-10-vulnerabilities-put-local-ai-at-risk/) décrit llama.cpp comme un backend ou une couche d\'intégration pour Ollama, LM Studio, Jan et GPT4All, et rapporte 10 vulnérabilités de llama.cpp issues d\'une recherche de Cyera présentée en lien avec la DEF CON 34.',
         ],
         items: [
-          '**CVE-2026-43631 et CVE-2026-43632 :** deux failles use-after-free dans llama-server, chacune notée CVSS 4.0 9.2 dans la [fiche NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-43632) (CVSS 3.1 : 8.1, complexité d\'attaque élevée). Le texte NVD cite les builds llama.cpp b7492 à b9060 et indique qu\'elles se déclenchent lorsque llama-server tourne avec `--sleep-idle-seconds` ; un attaquant qui atteint un tel serveur pourrait le faire planter ou, potentiellement, exécuter du code.',
+          '**CVE-2026-43631 et CVE-2026-43632 :** deux failles use-after-free dans llama-server, chacune notée CVSS 4.0 9.2 dans la [fiche NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-43632) (CVSS 3.1 : 8.1, complexité d\'attaque élevée). Le texte NVD cite les builds llama.cpp b7492 à b9060 et indique qu\'elles se déclenchent lorsque llama-server tourne avec `--sleep-idle-seconds` ; un attaquant qui atteint un tel serveur pourrait le faire planter ou, potentiellement, exécuter du code. Cyera indique que les deux failles CVSS 9.2 faisaient partie des cinq encore non corrigées lors de sa dernière vérification.',
           '**Jusqu\'où cela va :** [Cyera](https://www.cyera.com/blog/local-ai-security-fragility-vulnerabilities-inside-the-engine-running-your-local-models) répartit les dix constats entre le wrapper Android JNI, le cycle de vie HTTP de llama-server et le traitement des métadonnées GGUF, et eSecurity Planet indique que cinq n\'étaient pas encore corrigés lors d\'une évaluation de juin 2026. Qu\'une application de bureau soit touchée dépend de la présence d\'un build concerné et de l\'exposition de llama-server : consultez les notes de version de l\'éditeur et les [versions de llama.cpp](https://github.com/ggml-org/llama.cpp/releases) plutôt que de vous fier à cet instantané.',
           '**Que faire :** si vous exploitez llama-server vous-même, laissez `--sleep-idle-seconds` désactivé sur tout serveur accessible à des clients non fiables, placez une authentification devant au lieu de le lier à 0.0.0.0, et ne restaurez pas d\'état sauvegardé ni de fichiers de cache KV provenant de sources non fiables. Ces mesures viennent d\'eSecurity Planet ; pour les applications de bureau, gardez-les à jour et le port de l\'API fermé aux autres appareils.',
         ],
@@ -3069,7 +3069,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**L\'inférence du modèle est privée -- avec un modèle local, vos invites ne sont pas envoyées aux serveurs du fournisseur.** Trois autres flux de données risquent des fuites :',
         ],
         items: [
-          '**Télémétrie applicative** : LM Studio indique dans sa politique de confidentialité n\'inclure ni télémétrie ni suivi par utilisateur, mais les vérifications de mise à jour et la recherche de modèles envoient des données anonymisées. La télémétrie de GPT4All est en opt-in. D\'autres outils peuvent collecter des analyses d\'usage ; vérifiez avec un pare-feu.',
+          '**Télémétrie applicative** : LM Studio indique dans sa politique de confidentialité n\'inclure ni télémétrie ni suivi par utilisateur, mais les vérifications de mise à jour envoient la version de l\'application, le build, le système d\'exploitation et l\'adresse IP, et les recherches de modèles sont anonymisées. La télémétrie de GPT4All est en opt-in. D\'autres outils peuvent collecter des analyses d\'usage ; vérifiez avec un pare-feu.',
           '**Sources de téléchargement** : fichiers GGUF malveillants exploitent des failles dans llama.cpp. Fichier non vérifié = risque de chaîne d\'approvisionnement.',
           '**Exposition réseau** : serveur Ollama accessible à tout processus. Mal configuré avec `OLLAMA_HOST=0.0.0.0`, il devient accessible à tout le réseau sans authentification.',
         ],
@@ -3118,7 +3118,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: 'plain-terms',
-            text: 'Les LLM locaux ne sont privés par défaut que s\'ils sont correctement configurés — les 5 étapes ci-dessus couvrent les principales surfaces d\'attaque d\'une configuration d\'inférence locale.',
+            text: 'La confidentialité d\'un LLM local dépend de sa configuration. Cinq étapes clés couvrent les principales surfaces d\'attaque : accès réseau, fichiers de modèles, liaison de l\'API, journaux d\'invites et plugins.',
           },
         ],
         numberedItems: [
@@ -3192,7 +3192,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'network-isolation',
         title: 'Comment bloquer les connexions sortantes des LLM locaux ?',
         content: '**Bloquez les connexions sortantes une fois le modèle téléchargé pour éviter que l\'outil d\'inférence ne « téléphone à la maison ».** Sous macOS, utilisez un pare-feu par application comme LuLu ou Little Snitch ; sous Linux, une règle `iptables` par propriétaire pour l\'utilisateur de service `ollama`, ou OpenSnitch :',
-        codeBlock: '# Linux : l\'installeur officiel exécute Ollama sous l\'utilisateur "ollama"\nsudo iptables -A OUTPUT -m owner --uid-owner ollama ! -d 127.0.0.0/8 -j REJECT\nsudo ip6tables -A OUTPUT -m owner --uid-owner ollama ! -d ::1 -j REJECT\n# Ces règles sont perdues au redémarrage si vous ne les enregistrez pas\n\n# macOS : utilisez LuLu ou Little Snitch et refusez les connexions sortantes d\'Ollama',
+        codeBlock: '# Linux : l\'installeur officiel exécute Ollama sous l\'utilisateur "ollama"\nsudo iptables -A OUTPUT -m owner --uid-owner ollama ! -d 127.0.0.0/8 -j REJECT\nsudo ip6tables -A OUTPUT -m owner --uid-owner ollama ! -d ::1 -j REJECT\n# Ces règles sont perdues au redémarrage si vous ne les enregistrez pas\n# ollama pull échoue tant que ces règles sont actives\n# Pour les supprimer :\n# sudo iptables -D OUTPUT -m owner --uid-owner ollama ! -d 127.0.0.0/8 -j REJECT\n# sudo ip6tables -D OUTPUT -m owner --uid-owner ollama ! -d ::1 -j REJECT\n# Ne couvre que le service systemd, pas un `ollama serve` manuel ni Docker\n\n# macOS : utilisez LuLu ou Little Snitch et refusez les connexions sortantes d\'Ollama',
         codeLanguage: 'bash',
       },
       telemetry: {
@@ -3206,7 +3206,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Outil: '[LM Studio](https://lmstudio.ai)',
-            'Télémétrie Défaut': 'Aucune (politique) ; MàJ/recherche anonymes',
+            'Télémétrie Défaut': 'Aucune (politique) ; la MàJ envoie l\'IP',
             'Vérification/Désactiver': 'Rien à désactiver ; vérifier via pare-feu',
           },
           {
@@ -3237,7 +3237,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Un LLM local peut-il accéder à mes fichiers ou à Internet ?',
-            a: 'Non -- le modèle lui-même est un fichier statique qui génère du texte. Il ne peut ni lire votre système de fichiers ni effectuer de requêtes réseau. En revanche, l\'outil d\'inférence qui exécute le modèle (Ollama, LM Studio) dispose d\'un accès normal au niveau du système d\'exploitation. Certains outils proposent des fonctions qui lisent des fichiers -- comme LocalDocs de GPT4All ou la pièce jointe de LM Studio. Ces fonctions sont optionnelles et explicitement documentées.',
+            a: 'Pas à lui seul -- le modèle lui-même est un fichier statique qui génère du texte. Un fichier de modèle seul ne produit que du texte ; un chargeur vulnérable, ou des outils que vous donnez au modèle, peuvent lire des fichiers ou utiliser le réseau. En revanche, l\'outil d\'inférence qui exécute le modèle (Ollama, LM Studio) dispose d\'un accès normal au niveau du système d\'exploitation. Certains outils proposent des fonctions qui lisent des fichiers -- comme LocalDocs de GPT4All ou la pièce jointe de LM Studio. Ces fonctions sont optionnelles et explicitement documentées.',
           },
           {
             q: 'Est-il sûr d\'utiliser un LLM local avec des données couvertes par HIPAA ?',
@@ -3269,7 +3269,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'LM Studio collecte-t-il des données ou les envoie-t-il à ses serveurs ?',
-            a: 'La politique de confidentialité de LM Studio indique que l\'application n\'inclut ni télémétrie ni suivi par utilisateur. Les vérifications de mise à jour envoient la version de l\'application, le système d\'exploitation et l\'adresse IP (via un CDN), et la recherche et le téléchargement de modèles envoient des requêtes de recherche anonymisées. Le contenu des discussions et les documents ne sont pas traités, sauf si vous utilisez les services cloud de LM Studio. Aucun réglage de données d\'usage n\'est à désactiver ; vérifiez avec un pare-feu ou une capture de paquets.',
+            a: 'La politique de confidentialité de LM Studio indique que l\'application n\'inclut ni télémétrie ni suivi par utilisateur. Les vérifications de mise à jour envoient la version de l\'application, le système d\'exploitation et l\'adresse IP (via un CDN), la recherche de modèles envoie des requêtes anonymisées et les téléchargements de modèles exposent aussi votre adresse IP. Le contenu des discussions et les documents ne sont pas traités, sauf si vous utilisez les services cloud de LM Studio. Aucun réglage de données d\'usage n\'est à désactiver ; vérifiez avec un pare-feu ou une capture de paquets.',
           },
           {
             q: 'Ollama est-il sûr à utiliser ?',
@@ -3277,11 +3277,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Comment empêcher l\'accès à Ollama depuis d\'autres appareils de mon réseau ?',
-            a: 'Par défaut, Ollama se lie à localhost (127.0.0.1:11434) et n\'est pas accessible depuis d\'autres appareils. Si vous avez défini OLLAMA_HOST=0.0.0.0 pour autoriser l\'accès réseau, annulez-le : `export OLLAMA_HOST=127.0.0.1:11434`. Vérifiez l\'isolation en tentant de vous connecter depuis un autre appareil de votre réseau -- la connexion doit échouer.',
+            a: 'Par défaut, Ollama se lie à localhost (127.0.0.1:11434) et n\'est pas accessible depuis d\'autres appareils. Si vous avez défini OLLAMA_HOST=0.0.0.0 pour autoriser l\'accès réseau, supprimez le réglage à l\'endroit où vous l\'avez créé, puis redémarrez Ollama. Service Linux : exécutez `sudo systemctl edit ollama.service`, supprimez la ligne OLLAMA_HOST, puis `sudo systemctl daemon-reload && sudo systemctl restart ollama`. Application macOS : exécutez `launchctl unsetenv OLLAMA_HOST`, quittez puis rouvrez Ollama. Windows : supprimez la variable d\'environnement OLLAMA_HOST et redémarrez Ollama. Vérifiez l\'isolation en tentant de vous connecter depuis un autre appareil de votre réseau -- la connexion doit échouer.',
           },
           {
             q: 'En quoi les quatre outils diffèrent-ils selon leurs réglages de confidentialité publiés ?',
-            a: 'Selon leur documentation : LM Studio indique ne pas inclure de télémétrie (les vérifications de mise à jour et la recherche de modèles envoient des données anonymisées) ; Ollama indique ne pas voir les invites locales et se lie à localhost par défaut ; chez Jan, les analytics sont en opt-in ; chez GPT4All, la télémétrie et le partage Datalake sont en opt-in. Il s\'agit d\'une comparaison de réglages déclarés, pas de la sécurité globale ; vérifiez avec un pare-feu.',
+            a: 'Selon leur documentation : LM Studio indique ne pas inclure de télémétrie (les vérifications de mise à jour envoient version, système et adresse IP ; les recherches de modèles sont anonymisées) ; Ollama indique ne pas voir les invites locales et se lie à localhost par défaut ; chez Jan, les analytics sont en opt-in ; chez GPT4All, la télémétrie et le partage Datalake sont en opt-in. Il s\'agit d\'une comparaison de réglages déclarés, pas de la sécurité globale ; vérifiez avec un pare-feu.',
           },
           {
             q: 'Quels sont les principaux risques de sécurité d\'un LLM local ?',
@@ -3289,7 +3289,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Les vulnérabilités de llama.cpp rendent-elles LM Studio, Ollama, Jan ou GPT4All dangereux ?',
-            a: 'Pas automatiquement. Les deux failles CVSS 9.2 (CVE-2026-43631 et CVE-2026-43632) se trouvent dans llama-server et, selon la NVD, concernent les builds b7492 à b9060 lorsque `--sleep-idle-seconds` est activé et qu\'un attaquant atteint le serveur. Qu\'une application de bureau soit touchée dépend du build llama.cpp qu\'elle embarque et de l\'exposition éventuelle d\'un serveur. Gardez l\'application à jour, les ports d\'API fermés aux autres appareils et lisez les notes de version de l\'éditeur. Ce sont des informations générales, pas un audit de sécurité.',
+            a: 'Pas automatiquement. Les deux failles CVSS 9.2 (CVE-2026-43631 et CVE-2026-43632) se trouvent dans llama-server et, selon la NVD, concernent les builds b7492 à b9060 lorsque `--sleep-idle-seconds` est activé et qu\'un attaquant atteint le serveur. Qu\'une application de bureau soit touchée dépend du build llama.cpp qu\'elle embarque et de l\'exposition éventuelle d\'un serveur. Gardez l\'application à jour, les ports d\'API fermés aux autres appareils et lisez les notes de version de l\'éditeur. Ce sont des informations générales, pas un audit de sécurité. Cyera indique que les deux failles CVSS 9.2 faisaient partie des cinq encore non corrigées lors de sa dernière vérification.',
           },
         ],
       },
@@ -3319,8 +3319,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: '**La plupart des défaillances de sécurité des LLM locaux viennent d\'oublis de configuration, pas de vulnérabilités des modèles.** Voici les six erreurs les plus fréquentes et comment corriger chacune.',
         items: [
           '**Erreur :** télécharger des modèles depuis des sites tiers (Discord, versions GitHub aléatoires). **Correction :** utilisez uniquement Hugging Face (huggingface.co) ou la bibliothèque Ollama. Vérifiez avec `sha256sum`.',
-          '**Erreur :** supposer que l\'inférence locale = confidentialité totale. **Correction :** bloquez le trafic sortant après le téléchargement du modèle, inspectez LM Studio et GPT4All avec un pare-feu et refusez la télémétrie de GPT4All au premier lancement. Exécutez `netstat -an | grep 11434` pour confirmer l\'absence de ports inattendus.',
-          '**Erreur :** laisser `OLLAMA_HOST=0.0.0.0` actif après des tests. **Correction :** rétablissez : `export OLLAMA_HOST=127.0.0.1:11434`. Testez depuis un autre appareil — la connexion doit être refusée.',
+          '**Erreur :** supposer que l\'inférence locale = confidentialité totale. **Correction :** bloquez le trafic sortant après le téléchargement du modèle, inspectez LM Studio et GPT4All avec un pare-feu et refusez la télémétrie de GPT4All au premier lancement. Exécutez `netstat -an | grep 11434` et vérifiez que le port 11434 n\'écoute que sur 127.0.0.1.',
+          '**Erreur :** laisser `OLLAMA_HOST=0.0.0.0` actif après des tests. **Correction :** supprimez le réglage là où vous l\'avez créé et redémarrez Ollama (service Linux : `sudo systemctl edit ollama.service`, supprimez la ligne, `sudo systemctl daemon-reload && sudo systemctl restart ollama` ; application macOS : `launchctl unsetenv OLLAMA_HOST`, quitter et rouvrir ; Windows : supprimez la variable d\'environnement et redémarrez). Testez depuis un autre appareil — la connexion doit être refusée.',
           '**Erreur :** ignorer le chiffrement du disque pour des charges HIPAA/RGPD. **Correction :** activez FileVault (macOS) ou BitLocker (Windows). Chiffrez séparément le dossier des journaux de discussion de LM Studio.',
           '**Erreur :** ne pas passer en revue les extensions tierces dans Open WebUI ou Jan AI. **Correction :** auditez chaque mois les extensions installées. Supprimez celles qui demandent un accès réseau que vous ne reconnaissez pas.',
           '**Erreur :** exécuter une ancienne version d\'Ollama après la divulgation d\'une vulnérabilité. **Correction :** exécutez `ollama --version` et mettez à jour vers la version 0.17.1 ou ultérieure. Sous Windows, consultez aussi les avis sur le programme de mise à jour dans la section sur les vulnérabilités ci-dessus.',
@@ -3460,7 +3460,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'ローカル推論はプロンプトデータをサードパーティサーバーから遠ざけます。残るリスクは、推論ツールのテレメトリ、信頼できない出所のモデルファイル、未更新のバージョン、ネットワークに公開されたOllama APIです。',
           'Ollamaは0.17.1以降に更新してください。CVE-2026-7482（「Bleeding Llama」、深刻度はcritical）により、認証なしの攻撃者が、公開されたOllama APIからプロセスメモリを読み取れました。',
           'Ollamaはデフォルトでlocalhostにバインドされます。明示的にOLLAMA_HOST=0.0.0.0を設定しない限り、他のデバイスからはアクセスできません。',
-          'LM Studioの通信内容を確認しましょう。プライバシーポリシー上テレメトリはありませんが、更新確認とモデル検索は匿名化データを送信します。GPT4Allのテレメトリはオプトインなので初回起動時に拒否し、モデルのダウンロード後は外向き通信を遮断してください。',
+          'LM Studioの通信内容を確認しましょう。プライバシーポリシー上テレメトリはありませんが、更新確認はアプリのバージョン、ビルド、OS、IPアドレスを送信し、モデル検索のクエリは匿名化されます。GPT4Allのテレメトリはオプトインなので初回起動時に拒否し、モデルのダウンロード後は外向き通信を遮断してください。',
           'モデルウェイトはHugging Face（huggingface.co）またはOllama公式ライブラリからのみダウンロードしてください。機密性の高い環境ではSHA256チェックサムを確認してください。',
           '規制対象データ（HIPAA、GDPR、法的特権）：ディスク全体暗号化を有効にし、ネットワーク分離されたマシンを使用し、インストール済みの拡張機能をすべて監査します。',
           'ツールの土台となるエンジンも重要です。eSecurity Planetによると、llama.cppはOllama、LM Studio、Jan、GPT4Allのバックエンドまたは統合レイヤーです。llama-serverの2件の脆弱性（CVE-2026-43631とCVE-2026-43632、CVSS 9.2）は、`--sleep-idle-seconds`付きで起動し、信頼できないクライアントから到達できるサーバーが対象です。',
@@ -3474,7 +3474,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**プロンプトのプライバシーについては安全です。ローカルモデルを実行する場合、4つのツールのいずれもチャットのプロンプトをモデル提供元に送信しません。** 違いは、各ツールのネットワーク上の挙動と、確認すべき点にあります。',
         ],
         items: [
-          '**LM Studio：** [LM Studioのプライバシーポリシー](https://lmstudio.ai/app-privacy)は、アプリに「テレメトリやユーザー固有のトラッキングは含まれない」と記載しており、LM Studio Cloud Servicesを使わない限りチャットやドキュメントを扱わないとしています。更新確認とモデル検索は、限定的な匿名化データを送信します。他のデバイスからAPIを使う必要がある場合にのみ「Serve on Local Network」を有効にしてください。',
+          '**LM Studio：** [LM Studioのプライバシーポリシー](https://lmstudio.ai/app-privacy)は、アプリに「テレメトリやユーザー固有のトラッキングは含まれない」と記載しており、LM Studio Cloud Servicesを使わない限りチャットやドキュメントを扱わないとしています。更新確認はアプリのバージョン、ビルド、OS、IPアドレスを送信します。匿名化されるのはモデル検索のクエリです。他のデバイスからAPIを使う必要がある場合にのみ「Serve on Local Network」を有効にしてください。',
           '**Ollama：** [Ollama FAQ](https://docs.ollama.com/faq)には「ローカルで実行する場合、プロンプトやデータは当社には見えません」とあり、サーバーはデフォルトで127.0.0.1のポート11434にバインドされます。クラウドモデルとWeb検索はオプション機能で、プロンプトをOllamaのサーバーに送信します。無効にするには`OLLAMA_NO_CLOUD=1`を設定します。常に最新版に保ってください（下の脆弱性セクションを参照）。',
           '**Jan：** Apache 2.0ライセンスのオープンソースです（[GitHub](https://github.com/janhq/jan)）。[プライバシーページ](https://docs.jan.ai/desktop/privacy)によると、アナリティクスはオプトインで（「あなたが許可するまでデータ収集はゼロ」）、初回起動時に選択し、チャットはユーザーのものです。クラウドプロバイダーに接続すると、メッセージはそのプロバイダーに送信されます。',
           '**GPT4All：** テレメトリとチャットのDatalake共有はオプトインです。初回起動時に両方を拒否し、その後も設定を確認してください。',
@@ -3499,7 +3499,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'タイミング': 'モデルの検索・ダウンロード',
-            '送信される内容': '匿名化された検索クエリ',
+            '送信される内容': '匿名化された検索クエリ；ダウンロード時はIP',
             'ポリシーの注記': 'ユーザープロファイルと紐付けなし',
           },
           {
@@ -3528,7 +3528,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '**CVE-2026-7482（「Bleeding Llama」）：** OllamaのGGUFモデルローダーにおけるヒープ領域外読み取りで、Ollama 0.17.1で修正されました。[The Hacker News](https://thehackernews.com/2026/05/ollama-out-of-bounds-read-vulnerability.html)はCVSSスコア9.1と報じています。APIに到達できる認証なしの攻撃者が、細工したGGUFファイルをアップロードしてプロセスメモリを読み取れ、環境変数、APIキー、会話データが含まれる可能性があります。localhostにバインドされたインストールはネットワークから到達できませんが、公開されたインスタンスは到達可能です。',
-          '**CVE-2026-42248とCVE-2026-42249（いずれもCVSS 7.7）：** Windows版Ollamaのアップデーターは、更新用バイナリを検証せず、HTTPレスポンスヘッダーからステージング用パスを組み立てます。[CERT Polska](https://cert.pl/en/posts/2026/04/CVE-2026-42248)は影響を受けるバージョンを0.12.10から0.17.5までとし、公表時点では修正済みリリースを挙げていません。他の報告ではより新しいバージョンまでを上限としています。攻撃者には、クライアントが接続する更新サーバーの制御が必要です。修正がOllamaのリリースノートで確認できるまでは、Windowsユーザーは自動更新をオフにし、公式ダウンロードから新バージョンを手動でインストールできます。',
+          '**CVE-2026-42248とCVE-2026-42249（CERT PolskaのCVSS 4.0は7.7、NVDのCVSS 3.1は両方9.8）：** Windows版Ollamaのアップデーターは、更新用バイナリを検証せず、HTTPレスポンスヘッダーからステージング用パスを組み立てます。[CERT Polska](https://cert.pl/en/posts/2026/04/CVE-2026-42248)は影響を受けるバージョンを0.12.10から0.17.5までとし、公表時点では修正済みリリースを挙げていません。他の報告ではより新しいバージョンまでを上限としています。攻撃者には、クライアントが接続する更新サーバーの制御が必要です。修正がOllamaのリリースノートで確認できるまでは、Windowsユーザーは自動更新をオフにし、公式ダウンロードから新バージョンを手動でインストールできます。',
           '**環境の確認方法：** `ollama --version`を実行し、0.17.1未満なら更新します。`OLLAMA_HOST`が0.0.0.0に設定されていないことを確認し、ネットワーク上の別のデバイスからポート11434に接続を試みてください。接続は拒否されるはずです。',
         ],
       },
@@ -3539,7 +3539,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**多くのローカルツールは同じ推論エンジンを共有しているため、そのエンジンのバグは1つのアプリにとどまらない場合があります。** [eSecurity Planet](https://www.esecurityplanet.com/threats/def-con-34-10-vulnerabilities-put-local-ai-at-risk/)は、llama.cppをOllama、LM Studio、Jan、GPT4Allのバックエンドまたは統合レイヤーと説明し、DEF CON 34に関連して発表されたCyeraの調査によるllama.cppの10件の脆弱性を報告しています。',
         ],
         items: [
-          '**CVE-2026-43631とCVE-2026-43632：**llama-serverの2件のuse-after-freeで、[NVDのエントリ](https://nvd.nist.gov/vuln/detail/CVE-2026-43632)ではそれぞれCVSS 4.0で9.2と評価されています（CVSS 3.1は8.1、攻撃の複雑さは高）。NVDの記載ではllama.cppのビルドb7492からb9060が対象で、llama-serverを`--sleep-idle-seconds`付きで実行したときに発生します。そのようなサーバーに到達できる攻撃者は、サーバーをクラッシュさせるか、場合によってはコードを実行できる可能性があります。',
+          '**CVE-2026-43631とCVE-2026-43632：**llama-serverの2件のuse-after-freeで、[NVDのエントリ](https://nvd.nist.gov/vuln/detail/CVE-2026-43632)ではそれぞれCVSS 4.0で9.2と評価されています（CVSS 3.1は8.1、攻撃の複雑さは高）。NVDの記載ではllama.cppのビルドb7492からb9060が対象で、llama-serverを`--sleep-idle-seconds`付きで実行したときに発生します。そのようなサーバーに到達できる攻撃者は、サーバーをクラッシュさせるか、場合によってはコードを実行できる可能性があります。Cyeraによると、直近の確認時点で未修正だった5件にはCVSS 9.2の2件がどちらも含まれていました。',
           '**影響の範囲：**[Cyera](https://www.cyera.com/blog/local-ai-security-fragility-vulnerabilities-inside-the-engine-running-your-local-models)は10件をAndroid JNIラッパー、llama-serverのHTTPライフサイクル、GGUFメタデータ処理に分類しており、eSecurity Planetは2026年6月の評価で5件が未修正だったと報じています。デスクトップアプリが影響を受けるかどうかは、影響を受けるビルドを同梱し、llama-serverを公開しているかに左右されます。このスナップショットに頼らず、ベンダーのリリースノートと[llama.cppのリリース](https://github.com/ggml-org/llama.cpp/releases)を確認してください。',
           '**対策：**llama-serverを自分で運用する場合は、信頼できないクライアントが到達できるサーバーでは`--sleep-idle-seconds`をオフにし、0.0.0.0にバインドする代わりに前段で認証を設け、信頼できない出所の保存状態やKVキャッシュファイルを復元しないでください。これらの緩和策はeSecurity Planetによるものです。デスクトップアプリは最新リリースに保ち、APIポートを他のデバイスに対して閉じておいてください。',
         ],
@@ -3551,7 +3551,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**モデル推論自体はプライベートです。** プロンプトはモデルプロバイダーのサーバーに送信されません。しかし、他の3つのデータフローが情報漏洩を引き起こす可能性があります：',
         ],
         items: [
-          '**アプリケーションテレメトリ**：LM Studioはプライバシーポリシーでテレメトリやユーザー固有のトラッキングを含まないと明記していますが、更新確認とモデル検索は匿名化されたデータを送信します。GPT4Allのテレメトリはオプトインです。他のツールは使用分析を収集する場合があるため、ファイアウォールで確認してください。',
+          '**アプリケーションテレメトリ**：LM Studioはプライバシーポリシーでテレメトリやユーザー固有のトラッキングを含まないと明記していますが、更新確認はアプリのバージョン、ビルド、OS、IPアドレスを送信し、モデル検索のクエリは匿名化されます。GPT4Allのテレメトリはオプトインです。他のツールは使用分析を収集する場合があるため、ファイアウォールで確認してください。',
           '**モデルダウンロード出所**：悪意のあるGGUFファイルは、llama.cppの脆弱な推論エンジン内でモデル読み込み時に実行されるコードを含む可能性があります。未検証のモデルファイルはサプライチェーンリスクです。',
           '**ネットワーク公開**：OllamaのAPIサーバーはマシン上のすべてのプロセスからアクセス可能です。`OLLAMA_HOST=0.0.0.0`で不適切に設定されると、認証なしにネットワーク全体からアクセス可能になります。',
         ],
@@ -3600,7 +3600,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: 'plain-terms',
-            text: 'ローカルLLMは、正しく設定した場合に限りデフォルトでプライベートです。上の5つのステップが、ローカル推論環境の主な攻撃面をカバーしています。',
+            text: 'ローカルLLMがプライベートかどうかは設定次第です。ネットワークアクセス、モデルファイル、APIのバインド先、プロンプトログ、プラグインという5つの基本対策が主な攻撃面をカバーします。',
           },
         ],
         numberedItems: [
@@ -3685,7 +3685,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'network-isolation',
         title: 'ローカルLLMからのアウトバウンド接続をブロックする方法',
         content: '**モデルダウンロード後の推論ツール「電話がかかる」のを防ぐため、アウトバウンド接続をブロックしてください。**macOSではLuLuやLittle Snitchなどのアプリ単位のファイアウォールを、Linuxではサービスユーザー`ollama`向けの`iptables`オーナールール、またはOpenSnitchを使います：',
-        codeBlock: '# Linux: 公式インストーラーはOllamaをユーザー "ollama" で実行します\nsudo iptables -A OUTPUT -m owner --uid-owner ollama ! -d 127.0.0.0/8 -j REJECT\nsudo ip6tables -A OUTPUT -m owner --uid-owner ollama ! -d ::1 -j REJECT\n# 保存しないと、このルールは再起動で失われます\n\n# macOS: LuLuまたはLittle SnitchでOllamaの外向き接続を拒否してください',
+        codeBlock: '# Linux: 公式インストーラーはOllamaをユーザー "ollama" で実行します\nsudo iptables -A OUTPUT -m owner --uid-owner ollama ! -d 127.0.0.0/8 -j REJECT\nsudo ip6tables -A OUTPUT -m owner --uid-owner ollama ! -d ::1 -j REJECT\n# 保存しないと、このルールは再起動で失われます\n# このルールが有効な間は ollama pull が失敗します\n# 解除するには：\n# sudo iptables -D OUTPUT -m owner --uid-owner ollama ! -d 127.0.0.0/8 -j REJECT\n# sudo ip6tables -D OUTPUT -m owner --uid-owner ollama ! -d ::1 -j REJECT\n# 対象はsystemdサービスのみで、手動の `ollama serve` やDockerは対象外\n\n# macOS: LuLuまたはLittle SnitchでOllamaの外向き接続を拒否してください',
         codeLanguage: 'bash',
       },
       telemetry: {
@@ -3699,7 +3699,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'ツール': '[LM Studio](https://lmstudio.ai)',
-            'テレメトリデフォルト': 'ポリシー上なし；更新・検索は匿名データ',
+            'テレメトリデフォルト': 'ポリシー上なし；更新確認はIPを送信',
             '確認/無効化方法': '無効化する設定なし；ファイアウォールで確認',
           },
           {
@@ -3730,7 +3730,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'ローカルLLMはファイルやインターネットにアクセスできますか？',
-            a: 'いいえ。モデル自体はテキストを生成する静的ファイルです。ファイルシステムを読み込むまたはネットワークリクエストを行う機能はありません。ただし、モデルを実行する推論ツール（Ollama、LM Studio）は通常のOS レベルアクセスを持ちます。GPT4AllのLocalDocsやLM Studioのファイル添付機能など、ファイルを読み込む機能を含むツールもあります。これらの機能はオプトインで、明示的に文書化されています。',
+            a: 'モデル単体ではできません。モデル自体はテキストを生成する静的ファイルです。モデルファイル単体はテキストを生成するだけですが、脆弱なローダーやモデルに与えたツールは、ファイルを読んだりネットワークを使ったりできます。ただし、モデルを実行する推論ツール（Ollama、LM Studio）は通常のOS レベルアクセスを持ちます。GPT4AllのLocalDocsやLM Studioのファイル添付機能など、ファイルを読み込む機能を含むツールもあります。これらの機能はオプトインで、明示的に文書化されています。',
           },
           {
             q: 'HIPAA対象データでローカルLLMを使用しても安全ですか？',
@@ -3762,7 +3762,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'LM Studioはデータを収集したり、サーバーに送信したりしますか？',
-            a: 'LM Studioのプライバシーポリシーには、アプリにテレメトリやユーザー固有のトラッキングは含まれないと記載されています。更新確認はアプリのバージョン、OS、IPアドレス（CDN経由）を送信し、モデル検索とダウンロードは匿名化された検索クエリを送信します。LM Studio Cloud Servicesを使わない限り、チャットの内容とドキュメントは扱われません。無効にできる使用状況データの設定はないため、ファイアウォールやパケットキャプチャで確認してください。',
+            a: 'LM Studioのプライバシーポリシーには、アプリにテレメトリやユーザー固有のトラッキングは含まれないと記載されています。更新確認はアプリのバージョン、OS、IPアドレス（CDN経由）を送信し、モデル検索は匿名化された検索クエリを送信し、モデルのダウンロードではIPアドレスも相手に伝わります。LM Studio Cloud Servicesを使わない限り、チャットの内容とドキュメントは扱われません。無効にできる使用状況データの設定はないため、ファイアウォールやパケットキャプチャで確認してください。',
           },
           {
             q: 'Ollamaは安全に使えますか？',
@@ -3770,11 +3770,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'ネットワーク上の他のデバイスからOllamaにアクセスされるのを防ぐには？',
-            a: 'デフォルトでは、Ollamaはlocalhost（127.0.0.1:11434）にバインドされ、他のデバイスからはアクセスできません。以前にネットワークアクセスを許可するためOLLAMA_HOST=0.0.0.0を設定していた場合は、元に戻してください：`export OLLAMA_HOST=127.0.0.1:11434`。ネットワーク上の別のデバイスから接続を試みて、分離を確認します。接続は失敗するはずです。',
+            a: 'デフォルトでは、Ollamaはlocalhost（127.0.0.1:11434）にバインドされ、他のデバイスからはアクセスできません。以前にネットワークアクセスを許可するためOLLAMA_HOST=0.0.0.0を設定していた場合は、設定した場所から削除してOllamaを再起動してください。Linuxのサービスでは`sudo systemctl edit ollama.service`でOLLAMA_HOSTの行を削除し、`sudo systemctl daemon-reload && sudo systemctl restart ollama`を実行します。macOSアプリでは`launchctl unsetenv OLLAMA_HOST`を実行してから終了し、再度起動します。Windowsでは環境変数OLLAMA_HOSTを削除して再起動します。ネットワーク上の別のデバイスから接続を試みて、分離を確認します。接続は失敗するはずです。',
           },
           {
             q: '4つのツールは、公開されているプライバシーのデフォルト設定でどう違いますか？',
-            a: '各ツールの公式ドキュメントによると、LM Studioはテレメトリを含まないとしています（更新確認とモデル検索は匿名化データを送信）。Ollamaはローカルのプロンプトを見ないとし、デフォルトでlocalhostにバインドされます。Janのアナリティクスはオプトイン、GPT4Allのテレメトリとデータレイク共有もオプトインです。これは公開されたデフォルト設定の比較であり、総合的な安全性の順位ではありません。ファイアウォールで確認してください。',
+            a: '各ツールの公式ドキュメントによると、LM Studioはテレメトリを含まないとしています（更新確認はバージョン、OS、IPアドレスを送信し、検索クエリは匿名化）。Ollamaはローカルのプロンプトを見ないとし、デフォルトでlocalhostにバインドされます。Janのアナリティクスはオプトイン、GPT4Allのテレメトリとデータレイク共有もオプトインです。これは公開されたデフォルト設定の比較であり、総合的な安全性の順位ではありません。ファイアウォールで確認してください。',
           },
           {
             q: 'ローカルLLMを動かす際の最大のセキュリティリスクは何ですか？',
@@ -3782,7 +3782,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'llama.cppの脆弱性により、LM Studio、Ollama、Jan、GPT4Allは危険になりますか？',
-            a: '自動的にそうなるわけではありません。CVSS 9.2の2件（CVE-2026-43631とCVE-2026-43632）はllama-serverにあり、NVDによれば`--sleep-idle-seconds`が有効で攻撃者がサーバーに到達できる場合に、ビルドb7492からb9060が対象です。デスクトップアプリが影響を受けるかどうかは、同梱するllama.cppのビルドと、サーバーを公開しているかによります。アプリを最新に保ち、APIポートを他のデバイスに対して閉じ、ベンダーのリリースノートを確認してください。これは一般的な情報であり、セキュリティ監査ではありません。',
+            a: '自動的にそうなるわけではありません。CVSS 9.2の2件（CVE-2026-43631とCVE-2026-43632）はllama-serverにあり、NVDによれば`--sleep-idle-seconds`が有効で攻撃者がサーバーに到達できる場合に、ビルドb7492からb9060が対象です。デスクトップアプリが影響を受けるかどうかは、同梱するllama.cppのビルドと、サーバーを公開しているかによります。アプリを最新に保ち、APIポートを他のデバイスに対して閉じ、ベンダーのリリースノートを確認してください。これは一般的な情報であり、セキュリティ監査ではありません。Cyeraによると、直近の確認時点で未修正だった5件にはCVSS 9.2の2件がどちらも含まれていました。',
           },
         ],
       },
@@ -3810,8 +3810,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'ローカルLLMセキュリティの一般的な誤解',
         items: [
           '**ミス：** Discordやランダムな GitHub リリースなど、サードパーティのサイトからモデルをダウンロードする。**対処：** Hugging Face（huggingface.co）または Ollama ライブラリのみを使用し、`sha256sum` で検証します。',
-          '**ミス：** ローカル推論なら完全にプライベートだと思い込む。**対処：** モデルのダウンロード後はアウトバウンド通信をブロックし、LM Studio と GPT4All はファイアウォールで確認し、GPT4All のテレメトリは初回起動時に拒否します。`netstat -an | grep 11434` で想定外のポートがないことを確認します。',
-          '**ミス：** テスト後に `OLLAMA_HOST=0.0.0.0` を有効のままにする。**対処：** `export OLLAMA_HOST=127.0.0.1:11434` で元に戻し、別のデバイスから接続を試して拒否されることを確認します。',
+          '**ミス：** ローカル推論なら完全にプライベートだと思い込む。**対処：** モデルのダウンロード後はアウトバウンド通信をブロックし、LM Studio と GPT4All はファイアウォールで確認し、GPT4All のテレメトリは初回起動時に拒否します。`netstat -an | grep 11434` でポート11434が127.0.0.1だけで待ち受けていることを確認します。',
+          '**ミス：** テスト後に `OLLAMA_HOST=0.0.0.0` を有効のままにする。**対処：** 設定した場所から削除してOllamaを再起動します（Linuxサービス：`sudo systemctl edit ollama.service`で行を削除し`sudo systemctl daemon-reload && sudo systemctl restart ollama`、macOSアプリ：`launchctl unsetenv OLLAMA_HOST`後に再起動、Windows：環境変数を削除して再起動）。その後、別のデバイスから接続を試して拒否されることを確認します。',
           '**ミス：** HIPAA/GDPR 対象の業務でディスク暗号化を省略する。**対処：** FileVault（macOS）または BitLocker（Windows）を有効にし、LM Studio のチャットログフォルダは別途暗号化します。',
           '**ミス：** Open WebUI や Jan AI のサードパーティ拡張機能を確認しない。**対処：** インストール済みの拡張機能を毎月監査し、身に覚えのないネットワークアクセスを求めるものは削除します。',
           '**ミス：** 脆弱性が公表された後も古いOllamaバージョンを使い続ける。**対処：** `ollama --version`を実行し、0.17.1以降に更新します。Windowsでは、上の脆弱性セクションにあるアップデーター関連の勧告も確認してください。',
@@ -3951,7 +3951,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '本地推理将提示数据保留在第三方服务器之外。剩余风险包括：推理工具的遥测、来自不可信来源的模型文件、未打补丁的版本，以及暴露在网络上的Ollama API。',
           '请将Ollama更新到0.17.1或更高版本：CVE-2026-7482（“Bleeding Llama”，严重级别为critical）曾使未经身份验证的攻击者可以从暴露的Ollama API读取进程内存。',
           'Ollama默认绑定到localhost，除非您明确设置OLLAMA_HOST=0.0.0.0，否则无法从其他设备访问。',
-          '核查LM Studio发送的内容：按其隐私政策不含遥测，但更新检查和模型搜索会发送匿名化数据。GPT4All的遥测为选择性加入，首次启动时请拒绝，并在下载模型后阻止出站流量。',
+          '核查LM Studio发送的内容：按其隐私政策不含遥测，但更新检查会发送应用版本、构建号、操作系统和IP地址，模型搜索查询是匿名化的。GPT4All的遥测为选择性加入，首次启动时请拒绝，并在下载模型后阻止出站流量。',
           '仅从Hugging Face（huggingface.co）或官方Ollama库下载模型权重。对于敏感部署，请验证SHA256校验和。',
           '对于受管制的数据（HIPAA、GDPR、法律特权）：启用完全磁盘加密、使用网络隔离的机器，并审计所有已安装的扩展。',
           '工具底层的引擎同样重要：据eSecurity Planet介绍，llama.cpp是Ollama、LM Studio、Jan和GPT4All的后端或集成层。llama-server的两个漏洞（CVE-2026-43631和CVE-2026-43632，CVSS 9.2）影响以`--sleep-idle-seconds`运行、且不可信客户端可以访问的服务器。',
@@ -3965,7 +3965,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**就提示隐私而言是安全的：运行本地模型时，这四款工具都不会把您的聊天提示发送给模型提供商。** 区别在于各工具的网络行为，以及您应该检查的内容。',
         ],
         items: [
-          '**LM Studio：** [LM Studio隐私政策](https://lmstudio.ai/app-privacy)称该应用“不含遥测或用户级跟踪”，除非您使用LM Studio云服务，否则不会处理您的聊天或文档。更新检查和模型搜索会发送有限的匿名化数据。仅在其他设备需要访问API时才启用“Serve on Local Network”。',
+          '**LM Studio：** [LM Studio隐私政策](https://lmstudio.ai/app-privacy)称该应用“不含遥测或用户级跟踪”，除非您使用LM Studio云服务，否则不会处理您的聊天或文档。更新检查会发送应用版本、构建号、操作系统和IP地址；匿名化的只是模型搜索查询。仅在其他设备需要访问API时才启用“Serve on Local Network”。',
           '**Ollama：** 根据[Ollama FAQ](https://docs.ollama.com/faq)，“在本地运行时，我们看不到您的提示或数据”，服务器默认绑定到127.0.0.1的11434端口。云模型和网络搜索是可选功能，会把提示发送到Ollama的服务器；设置`OLLAMA_NO_CLOUD=1`即可关闭。请保持更新（见下方漏洞部分）。',
           '**Jan：** 采用Apache 2.0许可证的开源软件（[GitHub](https://github.com/janhq/jan)）。其[隐私页面](https://docs.jan.ai/desktop/privacy)称分析功能为选择性加入（“在您同意之前不收集任何数据”），在首次启动时选择，聊天内容归您所有。连接云提供商后，您的消息会发送给该提供商。',
           '**GPT4All：** 遥测和向Datalake共享聊天均为选择性加入。首次启动时请两者都拒绝，之后再检查设置。',
@@ -3990,7 +3990,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '何时': '搜索或下载模型',
-            '发送内容': '匿名化的搜索查询',
+            '发送内容': '匿名化的搜索查询；下载时含IP',
             '政策说明': '不与用户档案关联',
           },
           {
@@ -4019,7 +4019,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '**CVE-2026-7482（“Bleeding Llama”）：** Ollama的GGUF模型加载器中的堆越界读取，已在Ollama 0.17.1中修复；[The Hacker News](https://thehackernews.com/2026/05/ollama-out-of-bounds-read-vulnerability.html)报道其CVSS评分为9.1。能够访问API的未经身份验证的攻击者可以上传精心构造的GGUF文件并读取进程内存，其中可能包含环境变量、API密钥和对话数据。绑定到localhost的安装无法从网络访问，而暴露的实例可以。',
-          '**CVE-2026-42248和CVE-2026-42249（CVSS均为7.7）：** Windows版Ollama的更新程序不验证更新二进制文件，并根据HTTP响应头构造暂存路径。[CERT Polska](https://cert.pl/en/posts/2026/04/CVE-2026-42248)列出受影响版本为0.12.10至0.17.5，披露时未给出已修补的版本；其他报道给出了更高的上限。攻击者需要控制客户端所连接的更新服务器。在Ollama发布说明确认修复之前，Windows用户可以关闭自动更新，并从官方下载页面手动安装新版本。',
+          '**CVE-2026-42248和CVE-2026-42249（CERT Polska给出的CVSS 4.0为7.7；NVD按CVSS 3.1将两者均评为9.8）：** Windows版Ollama的更新程序不验证更新二进制文件，并根据HTTP响应头构造暂存路径。[CERT Polska](https://cert.pl/en/posts/2026/04/CVE-2026-42248)列出受影响版本为0.12.10至0.17.5，披露时未给出已修补的版本；其他报道给出了更高的上限。攻击者需要控制客户端所连接的更新服务器。在Ollama发布说明确认修复之前，Windows用户可以关闭自动更新，并从官方下载页面手动安装新版本。',
           '**如何检查您的设置：** 运行`ollama --version`，如果低于0.17.1就请更新。确认`OLLAMA_HOST`没有设置为0.0.0.0，然后尝试从网络中的另一台设备访问端口11434，连接应被拒绝。',
         ],
       },
@@ -4030,7 +4030,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**许多本地工具共用同一个推理引擎，因此该引擎中的缺陷可能影响不止一个应用。** [eSecurity Planet](https://www.esecurityplanet.com/threats/def-con-34-10-vulnerabilities-put-local-ai-at-risk/)称llama.cpp是Ollama、LM Studio、Jan和GPT4All的后端或集成层，并报道了Cyera在DEF CON 34期间发布的研究中发现的10个llama.cpp漏洞。',
         ],
         items: [
-          '**CVE-2026-43631和CVE-2026-43632：**llama-server中的两个use-after-free漏洞，在[NVD条目](https://nvd.nist.gov/vuln/detail/CVE-2026-43632)中各获CVSS 4.0的9.2分（CVSS 3.1为8.1，攻击复杂度高）。NVD文本列出的llama.cpp构建为b7492至b9060，并称在llama-server以`--sleep-idle-seconds`运行时触发；能访问此类服务器的攻击者可能使其崩溃，或有可能执行代码。',
+          '**CVE-2026-43631和CVE-2026-43632：**llama-server中的两个use-after-free漏洞，在[NVD条目](https://nvd.nist.gov/vuln/detail/CVE-2026-43632)中各获CVSS 4.0的9.2分（CVSS 3.1为8.1，攻击复杂度高）。NVD文本列出的llama.cpp构建为b7492至b9060，并称在llama-server以`--sleep-idle-seconds`运行时触发；能访问此类服务器的攻击者可能使其崩溃，或有可能执行代码。Cyera表示，在其最近一次核查时，这两个CVSS 9.2漏洞都属于仍未修补的五个漏洞之列。',
           '**影响范围：**[Cyera](https://www.cyera.com/blog/local-ai-security-fragility-vulnerabilities-inside-the-engine-running-your-local-models)将这十项发现归入Android JNI封装、llama-server的HTTP生命周期和GGUF元数据处理，eSecurity Planet则报道在2026年6月的评估中仍有五项未修复。桌面应用是否受影响，取决于它是否捆绑了受影响的构建并对外提供llama-server，请查看厂商的发行说明和[llama.cpp发布页](https://github.com/ggml-org/llama.cpp/releases)，不要只依赖这份快照。',
           '**怎么做：**如果您自己运行llama-server，请在不可信客户端能访问的服务器上关闭`--sleep-idle-seconds`，在前面加上认证而不是绑定到0.0.0.0，并且不要从不信任的来源恢复已保存的状态或KV缓存文件。这些缓解措施来自eSecurity Planet；对桌面应用，请保持当前版本，并让API端口对其他设备关闭。',
         ],
@@ -4042,7 +4042,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**模型推理本身是私密的----运行本地模型时，您的提示不会发送到模型提供商的服务器。** 但是，其他三个数据流可能导致信息泄露：',
         ],
         items: [
-          '**应用程序遥测**：LM Studio的隐私政策称其不含遥测或用户级跟踪，但更新检查和模型搜索会发送匿名化数据。GPT4All的遥测为选择性加入。其他一些工具可能收集使用分析，请用防火墙验证。',
+          '**应用程序遥测**：LM Studio的隐私政策称其不含遥测或用户级跟踪，但更新检查会发送应用版本、构建号、操作系统和IP地址，模型搜索查询是匿名化的。GPT4All的遥测为选择性加入。其他一些工具可能收集使用分析，请用防火墙验证。',
           '**模型下载来源**：恶意GGUF文件可能包含在易受攻击的推理引擎中加载模型时执行的代码。未验证的模型文件是供应链风险。',
           '**网络暴露**：Ollama的API服务器可被您机器上的任何进程访问。如果使用`OLLAMA_HOST=0.0.0.0`错误配置，整个网络都可以在没有认证的情况下访问它。',
         ],
@@ -4087,7 +4087,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: 'plain-terms',
-            text: '只有配置正确，本地LLM才默认私密——上面的5个步骤涵盖了本地推理设置的主要攻击面。',
+            text: '本地LLM能否保持私密取决于配置。五个核心步骤涵盖主要攻击面：网络访问、模型文件、API绑定、提示日志和插件。',
           },
         ],
         numberedItems: [
@@ -4172,7 +4172,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'network-isolation',
         title: '如何阻止来自本地LLM的出站连接',
         content: '**在下载模型后阻止出站连接，以防止推理工具"回家拨号"。**在macOS上使用LuLu或Little Snitch等按应用控制的防火墙；在Linux上为服务用户`ollama`设置`iptables`属主规则，或使用OpenSnitch：',
-        codeBlock: '# Linux：官方安装脚本以用户 "ollama" 运行Ollama\nsudo iptables -A OUTPUT -m owner --uid-owner ollama ! -d 127.0.0.0/8 -j REJECT\nsudo ip6tables -A OUTPUT -m owner --uid-owner ollama ! -d ::1 -j REJECT\n# 如不保存，这些规则在重启后会丢失\n\n# macOS：使用LuLu或Little Snitch拒绝Ollama的出站连接',
+        codeBlock: '# Linux：官方安装脚本以用户 "ollama" 运行Ollama\nsudo iptables -A OUTPUT -m owner --uid-owner ollama ! -d 127.0.0.0/8 -j REJECT\nsudo ip6tables -A OUTPUT -m owner --uid-owner ollama ! -d ::1 -j REJECT\n# 如不保存，这些规则在重启后会丢失\n# 这些规则生效期间 ollama pull 会失败\n# 删除规则：\n# sudo iptables -D OUTPUT -m owner --uid-owner ollama ! -d 127.0.0.0/8 -j REJECT\n# sudo ip6tables -D OUTPUT -m owner --uid-owner ollama ! -d ::1 -j REJECT\n# 仅覆盖systemd服务，不包括手动运行的 `ollama serve` 或Docker\n\n# macOS：使用LuLu或Little Snitch拒绝Ollama的出站连接',
         codeLanguage: 'bash',
       },
       telemetry: {
@@ -4186,7 +4186,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '工具': '[LM Studio](https://lmstudio.ai)',
-            '遥测默认': '政策称无；更新/搜索发匿名数据',
+            '遥测默认': '政策称无；更新检查发送IP',
             '验证/禁用方式': '无需禁用；用防火墙验证',
           },
           {
@@ -4217,7 +4217,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: '本地LLM可以访问我的文件或互联网吗？',
-            a: '不能。模型本身是生成文本的静态文件。它无法读取文件系统或发出网络请求。但是，运行模型的推理工具（Ollama、LM Studio）拥有正常的操作系统级访问。一些工具包含读取文件的功能――例如GPT4All的LocalDocs或LM Studio的文件附加功能。这些功能是可选的并且明确记录。',
+            a: '单靠模型本身不能。模型本身是生成文本的静态文件。模型文件本身只会生成文本；但有漏洞的加载器，或您交给模型的工具，可能读取文件或使用网络。但是，运行模型的推理工具（Ollama、LM Studio）拥有正常的操作系统级访问。一些工具包含读取文件的功能――例如GPT4All的LocalDocs或LM Studio的文件附加功能。这些功能是可选的并且明确记录。',
           },
           {
             q: '使用本地LLM处理HIPAA数据安全吗？',
@@ -4249,7 +4249,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'LM Studio是否收集数据或将数据发送到其服务器？',
-            a: 'LM Studio的隐私政策称该应用不含遥测或用户级跟踪。更新检查会发送应用版本、操作系统和IP地址（经CDN），模型搜索和下载会发送匿名化的搜索查询。除非您使用LM Studio云服务，否则不会处理聊天内容和文档。没有可禁用的使用数据设置；请用防火墙或抓包验证。',
+            a: 'LM Studio的隐私政策称该应用不含遥测或用户级跟踪。更新检查会发送应用版本、操作系统和IP地址（经CDN），模型搜索会发送匿名化的搜索查询，下载模型时还会暴露您的IP地址。除非您使用LM Studio云服务，否则不会处理聊天内容和文档。没有可禁用的使用数据设置；请用防火墙或抓包验证。',
           },
           {
             q: 'Ollama使用安全吗？',
@@ -4257,11 +4257,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '如何防止网络中的其他设备访问Ollama？',
-            a: '默认情况下，Ollama绑定到localhost（127.0.0.1:11434），其他设备无法访问。如果您之前为允许网络访问而设置了OLLAMA_HOST=0.0.0.0，请还原：`export OLLAMA_HOST=127.0.0.1:11434`。通过尝试从网络中的另一台设备连接来验证隔离效果，连接应当失败。',
+            a: '默认情况下，Ollama绑定到localhost（127.0.0.1:11434），其他设备无法访问。如果您之前为允许网络访问而设置了OLLAMA_HOST=0.0.0.0，请在当初设置的位置删除它，然后重启Ollama。Linux服务：运行`sudo systemctl edit ollama.service`删除OLLAMA_HOST行，再运行`sudo systemctl daemon-reload && sudo systemctl restart ollama`。macOS应用：运行`launchctl unsetenv OLLAMA_HOST`，然后退出并重新打开。Windows：删除OLLAMA_HOST环境变量并重启Ollama。通过尝试从网络中的另一台设备连接来验证隔离效果，连接应当失败。',
           },
           {
             q: '四款工具在已公布的隐私默认设置上有何不同？',
-            a: '根据各自文档：LM Studio称不含遥测（更新检查和模型搜索会发送匿名化数据）；Ollama称看不到本地提示，并默认绑定到localhost；Jan的分析功能为选择性加入；GPT4All的遥测和Datalake共享也为选择性加入。这是对已公布默认设置的比较，并非整体安全性排名；请用防火墙验证。',
+            a: '根据各自文档：LM Studio称不含遥测（更新检查发送版本、操作系统和IP地址，搜索查询为匿名化）；Ollama称看不到本地提示，并默认绑定到localhost；Jan的分析功能为选择性加入；GPT4All的遥测和Datalake共享也为选择性加入。这是对已公布默认设置的比较，并非整体安全性排名；请用防火墙验证。',
           },
           {
             q: '运行本地LLM最大的安全风险是什么？',
@@ -4269,7 +4269,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'llama.cpp的漏洞会让LM Studio、Ollama、Jan或GPT4All变得不安全吗？',
-            a: '不会自动如此。两个CVSS 9.2的漏洞（CVE-2026-43631和CVE-2026-43632）位于llama-server，据NVD，在启用`--sleep-idle-seconds`且攻击者能访问服务器时，影响构建b7492至b9060。桌面应用是否受影响，取决于它捆绑的llama.cpp构建以及是否对外提供服务器。请保持应用为最新版本，让API端口对其他设备关闭，并阅读厂商的发行说明。这是一般性信息，不是安全审计。',
+            a: '不会自动如此。两个CVSS 9.2的漏洞（CVE-2026-43631和CVE-2026-43632）位于llama-server，据NVD，在启用`--sleep-idle-seconds`且攻击者能访问服务器时，影响构建b7492至b9060。桌面应用是否受影响，取决于它捆绑的llama.cpp构建以及是否对外提供服务器。请保持应用为最新版本，让API端口对其他设备关闭，并阅读厂商的发行说明。这是一般性信息，不是安全审计。Cyera表示，在其最近一次核查时，这两个CVSS 9.2漏洞都属于仍未修补的五个漏洞之列。',
           },
         ],
       },
@@ -4298,8 +4298,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: '**本地LLM安全故障的大多数情况源于配置疏忽，而非模型漏洞。** 这些是6个最频繁的错误及其修复方法。',
         items: [
           '**错误：** 从第三方网站（Discord、随机GitHub发布）下载模型。**修复：** 仅使用Hugging Face（huggingface.co）或Ollama库。使用`sha256sum`验证。',
-          '**错误：** 假设本地推理=完全隐私。**修复：** 下载模型后阻止出站流量，用防火墙检查LM Studio和GPT4All，并在GPT4All首次启动时拒绝遥测。运行`netstat -an | grep 11434`确认无意外端口。',
-          '**错误：** 测试后仍保留`OLLAMA_HOST=0.0.0.0`。**修复：** 还原：`export OLLAMA_HOST=127.0.0.1:11434`。从另一设备测试――连接应被拒绝。',
+          '**错误：** 假设本地推理=完全隐私。**修复：** 下载模型后阻止出站流量，用防火墙检查LM Studio和GPT4All，并在GPT4All首次启动时拒绝遥测。运行`netstat -an | grep 11434`确认11434端口仅在127.0.0.1上监听。',
+          '**错误：** 测试后仍保留`OLLAMA_HOST=0.0.0.0`。**修复：** 在当初设置的位置删除该项并重启Ollama（Linux服务：`sudo systemctl edit ollama.service`删除该行，再运行`sudo systemctl daemon-reload && sudo systemctl restart ollama`；macOS应用：`launchctl unsetenv OLLAMA_HOST`后退出重开；Windows：删除环境变量并重启）。 从另一设备测试――连接应被拒绝。',
           '**错误：** HIPAA/GDPR工作负载跳过磁盘加密。**修复：** 启用FileVault（macOS）或BitLocker（Windows）。单独加密LM Studio聊天日志文件夹。',
           '**错误：** 未检查Open WebUI或Jan AI中的第三方扩展。**修复：** 每月审计已安装的扩展。删除任何请求您无法识别的网络访问的扩展。',
           '**错误：** 在漏洞披露后仍运行旧版Ollama。**修复：** 运行`ollama --version`并更新到0.17.1或更高版本。在Windows上，还请查看上方漏洞部分中关于更新程序的安全公告。',
@@ -4465,7 +4465,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '로컬 추론은 프롬프트 데이터를 서드파티 서버에서 보호합니다. 남은 위험 요소는 추론 도구의 텔레메트리, 신뢰할 수 없는 출처의 모델 파일, 패치되지 않은 버전, 그리고 네트워크에 노출된 Ollama API입니다.',
           'Ollama를 0.17.1 이상으로 업데이트하십시오. CVE-2026-7482(“Bleeding Llama”, 심각도 critical)로 인해 인증되지 않은 공격자가 노출된 Ollama API에서 프로세스 메모리를 읽을 수 있었습니다.',
           'Ollama는 기본적으로 localhost에 바인딩됩니다. OLLAMA_HOST=0.0.0.0을 명시적으로 설정하지 않는 한 다른 장치에서 접근할 수 없습니다.',
-          'LM Studio가 보내는 데이터를 확인하십시오. 개인정보 처리방침상 텔레메트리는 없지만 업데이트 확인과 모델 검색은 익명화된 데이터를 전송합니다. GPT4All 텔레메트리는 옵트인이므로 첫 실행 시 거부하고, 모델 다운로드 후에는 아웃바운드 트래픽을 차단하십시오.',
+          'LM Studio가 보내는 데이터를 확인하십시오. 개인정보 처리방침상 텔레메트리는 없지만 업데이트 확인은 앱 버전, 빌드, OS, IP 주소를 전송하며 모델 검색어는 익명화됩니다. GPT4All 텔레메트리는 옵트인이므로 첫 실행 시 거부하고, 모델 다운로드 후에는 아웃바운드 트래픽을 차단하십시오.',
           '모델 가중치는 Hugging Face(huggingface.co) 또는 공식 Ollama 라이브러리에서만 다운로드하십시오. 민감한 배포의 경우 SHA256 체크섬을 검증하십시오.',
           '규제 데이터(HIPAA, GDPR, 법적 특권)의 경우: 전체 디스크 암호화를 활성화하고, 에어갭 장치를 사용하며, 설치된 모든 확장 프로그램을 감사하십시오.',
           '도구 아래의 엔진도 중요합니다. eSecurity Planet에 따르면 llama.cpp는 Ollama, LM Studio, Jan, GPT4All의 백엔드 또는 통합 계층입니다. llama-server의 취약점 2건(CVE-2026-43631, CVE-2026-43632, CVSS 9.2)은 `--sleep-idle-seconds`로 실행되며 신뢰할 수 없는 클라이언트가 접근할 수 있는 서버에 해당합니다.',
@@ -4478,7 +4478,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**프롬프트 개인정보 보호 측면에서는 안전합니다. 로컬 모델을 실행할 때 네 가지 도구 모두 채팅 프롬프트를 모델 제공자에게 전송하지 않습니다.** 차이는 각 도구의 네트워크 동작과 확인해야 할 사항에 있습니다.',
         ],
         items: [
-          '**LM Studio:** [LM Studio 개인정보 처리방침](https://lmstudio.ai/app-privacy)은 이 앱에 “텔레메트리나 사용자별 추적이 포함되어 있지 않다”고 밝히며, LM Studio 클라우드 서비스를 사용하지 않는 한 채팅이나 문서를 처리하지 않는다고 명시합니다. 업데이트 확인과 모델 검색은 제한적인 익명화 데이터를 전송합니다. 다른 장치에서 API가 필요할 때만 “Serve on Local Network”를 활성화하십시오.',
+          '**LM Studio:** [LM Studio 개인정보 처리방침](https://lmstudio.ai/app-privacy)은 이 앱에 “텔레메트리나 사용자별 추적이 포함되어 있지 않다”고 밝히며, LM Studio 클라우드 서비스를 사용하지 않는 한 채팅이나 문서를 처리하지 않는다고 명시합니다. 업데이트 확인은 앱 버전, 빌드, OS, IP 주소를 전송하며, 익명화되는 것은 모델 검색어입니다. 다른 장치에서 API가 필요할 때만 “Serve on Local Network”를 활성화하십시오.',
           '**Ollama:** [Ollama FAQ](https://docs.ollama.com/faq)에 따르면 “로컬에서 실행할 때 우리는 사용자의 프롬프트나 데이터를 볼 수 없습니다”이며, 서버는 기본적으로 127.0.0.1의 11434 포트에 바인딩됩니다. 클라우드 모델과 웹 검색은 프롬프트를 Ollama 서버로 전송하는 선택 기능이며, `OLLAMA_NO_CLOUD=1`을 설정하면 끌 수 있습니다. 항상 최신 상태로 유지하십시오(아래 취약점 섹션 참조).',
           '**Jan:** Apache 2.0 라이선스의 오픈 소스입니다([GitHub](https://github.com/janhq/jan)). [개인정보 페이지](https://docs.jan.ai/desktop/privacy)에 따르면 분석은 옵트인이며(“동의하기 전까지 데이터 수집 없음”), 첫 실행 시 선택하고, 채팅은 사용자의 것입니다. 클라우드 제공자에 연결하면 메시지가 해당 제공자에게 전송됩니다.',
           '**GPT4All:** 텔레메트리와 Datalake로의 채팅 공유는 옵트인입니다. 첫 실행 시 둘 다 거부하고, 이후 설정을 확인하십시오.',
@@ -4503,7 +4503,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '시점': '모델 검색·다운로드',
-            '전송되는 내용': '익명화된 검색어',
+            '전송되는 내용': '익명화된 검색어; 다운로드 시 IP',
             '방침 참고': '사용자 프로필과 연결 안 됨',
           },
           {
@@ -4532,7 +4532,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '**CVE-2026-7482(“Bleeding Llama”):** Ollama의 GGUF 모델 로더에서 발생하는 힙 범위 밖 읽기 취약점으로, Ollama 0.17.1에서 수정되었습니다. [The Hacker News](https://thehackernews.com/2026/05/ollama-out-of-bounds-read-vulnerability.html)는 CVSS 점수 9.1로 보도했습니다. API에 접근할 수 있는 인증되지 않은 공격자는 조작된 GGUF 파일을 업로드하여 프로세스 메모리를 읽을 수 있으며, 여기에는 환경 변수, API 키, 대화 데이터가 포함될 수 있습니다. localhost에 바인딩된 설치는 네트워크에서 접근할 수 없지만, 노출된 인스턴스는 접근할 수 있습니다.',
-          '**CVE-2026-42248 및 CVE-2026-42249(각각 CVSS 7.7):** Windows용 Ollama 업데이터는 업데이트 바이너리를 검증하지 않으며 HTTP 응답 헤더로 스테이징 경로를 구성합니다. [CERT Polska](https://cert.pl/en/posts/2026/04/CVE-2026-42248)는 영향받는 버전을 0.12.10부터 0.17.5까지로 나열했으며, 공개 시점에는 패치된 릴리스를 명시하지 않았습니다. 다른 보도에서는 더 높은 상한을 제시합니다. 공격자는 클라이언트가 접속하는 업데이트 서버를 제어해야 합니다. Ollama 릴리스 노트에서 수정이 확인될 때까지 Windows 사용자는 자동 업데이트를 끄고 공식 다운로드에서 새 버전을 수동으로 설치할 수 있습니다.',
+          '**CVE-2026-42248 및 CVE-2026-42249(CERT Polska의 CVSS 4.0은 7.7, NVD는 CVSS 3.1에서 둘 다 9.8):** Windows용 Ollama 업데이터는 업데이트 바이너리를 검증하지 않으며 HTTP 응답 헤더로 스테이징 경로를 구성합니다. [CERT Polska](https://cert.pl/en/posts/2026/04/CVE-2026-42248)는 영향받는 버전을 0.12.10부터 0.17.5까지로 나열했으며, 공개 시점에는 패치된 릴리스를 명시하지 않았습니다. 다른 보도에서는 더 높은 상한을 제시합니다. 공격자는 클라이언트가 접속하는 업데이트 서버를 제어해야 합니다. Ollama 릴리스 노트에서 수정이 확인될 때까지 Windows 사용자는 자동 업데이트를 끄고 공식 다운로드에서 새 버전을 수동으로 설치할 수 있습니다.',
           '**설정 확인 방법:** `ollama --version`을 실행하고 0.17.1 미만이면 업데이트하십시오. `OLLAMA_HOST`가 0.0.0.0으로 설정되어 있지 않은지 확인한 다음, 네트워크의 다른 장치에서 포트 11434에 접속을 시도하십시오. 연결이 거부되어야 합니다.',
         ],
       },
@@ -4543,7 +4543,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**많은 로컬 도구가 같은 추론 엔진을 공유하므로 그 엔진의 버그는 앱 하나에 그치지 않을 수 있습니다.** [eSecurity Planet](https://www.esecurityplanet.com/threats/def-con-34-10-vulnerabilities-put-local-ai-at-risk/)은 llama.cpp를 Ollama, LM Studio, Jan, GPT4All의 백엔드 또는 통합 계층으로 설명하며, DEF CON 34와 관련해 발표된 Cyera 연구의 llama.cpp 취약점 10건을 보도했습니다.',
         ],
         items: [
-          '**CVE-2026-43631과 CVE-2026-43632:** llama-server의 use-after-free 결함 2건으로, [NVD 항목](https://nvd.nist.gov/vuln/detail/CVE-2026-43632)에서 각각 CVSS 4.0 9.2점입니다(CVSS 3.1은 8.1, 공격 복잡도 높음). NVD 설명은 llama.cpp 빌드 b7492부터 b9060까지를 언급하며 llama-server를 `--sleep-idle-seconds`로 실행할 때 발생한다고 합니다. 이런 서버에 접근할 수 있는 공격자는 서버를 중단시키거나 코드를 실행할 가능성이 있습니다.',
+          '**CVE-2026-43631과 CVE-2026-43632:** llama-server의 use-after-free 결함 2건으로, [NVD 항목](https://nvd.nist.gov/vuln/detail/CVE-2026-43632)에서 각각 CVSS 4.0 9.2점입니다(CVSS 3.1은 8.1, 공격 복잡도 높음). NVD 설명은 llama.cpp 빌드 b7492부터 b9060까지를 언급하며 llama-server를 `--sleep-idle-seconds`로 실행할 때 발생한다고 합니다. 이런 서버에 접근할 수 있는 공격자는 서버를 중단시키거나 코드를 실행할 가능성이 있습니다. Cyera는 가장 최근 확인 시점에 아직 패치되지 않은 5건에 CVSS 9.2 결함 2건이 모두 포함됐다고 밝혔습니다.',
           '**영향 범위:** [Cyera](https://www.cyera.com/blog/local-ai-security-fragility-vulnerabilities-inside-the-engine-running-your-local-models)는 10건을 Android JNI 래퍼, llama-server의 HTTP 수명주기, GGUF 메타데이터 처리로 나누어 제시하며, eSecurity Planet은 2026년 6월 평가에서 5건이 아직 패치되지 않았다고 보도했습니다. 데스크톱 앱이 영향을 받는지는 영향받는 빌드를 포함하고 llama-server를 노출하는지에 달려 있으므로, 이 스냅샷에 의존하지 말고 공급업체 릴리스 노트와 [llama.cpp 릴리스](https://github.com/ggml-org/llama.cpp/releases)를 확인하십시오.',
           '**대응 방법:** llama-server를 직접 운영한다면 신뢰할 수 없는 클라이언트가 접근할 수 있는 서버에서는 `--sleep-idle-seconds`를 끄고, 0.0.0.0에 바인딩하는 대신 앞단에 인증을 두며, 신뢰할 수 없는 출처의 저장 상태나 KV 캐시 파일을 복원하지 마십시오. 이 완화책은 eSecurity Planet이 제시한 것입니다. 데스크톱 앱은 최신 릴리스를 유지하고 API 포트를 다른 기기에 닫아 두십시오.',
         ],
@@ -4555,7 +4555,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**모델 추론 자체는 비공개입니다. 로컬 모델을 실행할 때 프롬프트는 모델 제공자의 서버로 전송되지 않습니다.** 그러나 세 가지 다른 데이터 흐름이 정보를 유출할 수 있습니다:',
         ],
         items: [
-          '**애플리케이션 텔레메트리**: LM Studio는 개인정보 처리방침에서 텔레메트리와 사용자별 추적이 없다고 밝히지만, 업데이트 확인과 모델 검색은 익명화된 데이터를 전송합니다. GPT4All 텔레메트리는 옵트인입니다. 다른 도구는 사용 분석을 수집할 수 있으므로 방화벽으로 확인하십시오.',
+          '**애플리케이션 텔레메트리**: LM Studio는 개인정보 처리방침에서 텔레메트리와 사용자별 추적이 없다고 밝히지만, 업데이트 확인은 앱 버전, 빌드, OS, IP 주소를 전송하며 모델 검색어는 익명화됩니다. GPT4All 텔레메트리는 옵트인입니다. 다른 도구는 사용 분석을 수집할 수 있으므로 방화벽으로 확인하십시오.',
           '**모델 다운로드 출처**: 악성 GGUF 파일은 취약한 추론 엔진에서 모델 로딩 중에 실행되는 코드를 포함할 수 있습니다. 검증되지 않은 모델 파일은 공급망 위험입니다.',
           '**네트워크 노출**: Ollama의 API 서버는 장치의 모든 프로세스에서 접근할 수 있습니다. `OLLAMA_HOST=0.0.0.0`으로 잘못 구성되면 인증 없이 전체 네트워크에서 접근 가능해집니다.',
         ],
@@ -4604,7 +4604,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: 'plain-terms',
-            text: '로컬 LLM은 올바르게 구성한 경우에만 기본적으로 비공개입니다. 위의 5단계는 로컬 추론 환경의 주요 공격 표면을 다룹니다.',
+            text: '로컬 LLM이 비공개로 유지되는지는 구성에 달려 있습니다. 네트워크 접근, 모델 파일, API 바인딩, 프롬프트 로그, 플러그인의 다섯 가지 핵심 단계가 주요 공격 표면을 다룹니다.',
           },
         ],
         numberedItems: [
@@ -4678,7 +4678,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'network-isolation',
         title: '로컬 LLM에서 아웃바운드 연결을 어떻게 차단합니까?',
         content: '**모델을 다운로드한 후 아웃바운드 연결을 차단하여 추론 도구가 외부에 연락하는 것을 방지하십시오.** macOS에서는 LuLu나 Little Snitch 같은 애플리케이션별 방화벽을, Linux에서는 서비스 사용자 `ollama`에 대한 `iptables` 소유자 규칙이나 OpenSnitch를 사용하십시오:',
-        codeBlock: '# Linux: 공식 설치 프로그램은 Ollama를 "ollama" 사용자로 실행합니다\nsudo iptables -A OUTPUT -m owner --uid-owner ollama ! -d 127.0.0.0/8 -j REJECT\nsudo ip6tables -A OUTPUT -m owner --uid-owner ollama ! -d ::1 -j REJECT\n# 저장하지 않으면 재부팅 시 규칙이 사라집니다\n\n# macOS: LuLu 또는 Little Snitch로 Ollama의 외부 연결을 차단하십시오',
+        codeBlock: '# Linux: 공식 설치 프로그램은 Ollama를 "ollama" 사용자로 실행합니다\nsudo iptables -A OUTPUT -m owner --uid-owner ollama ! -d 127.0.0.0/8 -j REJECT\nsudo ip6tables -A OUTPUT -m owner --uid-owner ollama ! -d ::1 -j REJECT\n# 저장하지 않으면 재부팅 시 규칙이 사라집니다\n# 이 규칙이 적용되는 동안 ollama pull은 실패합니다\n# 규칙 제거:\n# sudo iptables -D OUTPUT -m owner --uid-owner ollama ! -d 127.0.0.0/8 -j REJECT\n# sudo ip6tables -D OUTPUT -m owner --uid-owner ollama ! -d ::1 -j REJECT\n# systemd 서비스에만 적용되며 수동 `ollama serve`나 Docker에는 적용되지 않습니다\n\n# macOS: LuLu 또는 Little Snitch로 Ollama의 외부 연결을 차단하십시오',
         codeLanguage: 'bash',
       },
       telemetry: {
@@ -4692,7 +4692,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Tool: '[LM Studio](https://lmstudio.ai)',
-            'Telemetry Default': '정책상 없음; 업데이트/검색은 익명 데이터',
+            'Telemetry Default': '정책상 없음; 업데이트 확인은 IP 전송',
             'How to Confirm/Disable': '끌 설정 없음; 방화벽으로 확인',
           },
           {
@@ -4723,7 +4723,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: '로컬 LLM이 내 파일이나 인터넷에 접근할 수 있습니까?',
-            a: '아니요. 모델 자체는 텍스트를 생성하는 정적 파일입니다. 파일 시스템을 읽거나 네트워크 요청을 할 수 있는 기능이 없습니다. 그러나 모델을 실행하는 추론 도구(Ollama, LM Studio)는 일반적인 OS 수준의 접근 권한을 갖습니다. 일부 도구에는 파일을 읽는 기능이 포함되어 있습니다. 예를 들어 GPT4All의 LocalDocs 또는 LM Studio의 파일 첨부 기능이 있습니다. 이러한 기능은 옵트인이며 명시적으로 문서화되어 있습니다.',
+            a: '모델 자체만으로는 불가능합니다. 모델 자체는 텍스트를 생성하는 정적 파일입니다. 모델 파일 자체는 텍스트만 생성하지만, 취약한 로더나 모델에 부여한 도구는 파일을 읽거나 네트워크를 사용할 수 있습니다. 그러나 모델을 실행하는 추론 도구(Ollama, LM Studio)는 일반적인 OS 수준의 접근 권한을 갖습니다. 일부 도구에는 파일을 읽는 기능이 포함되어 있습니다. 예를 들어 GPT4All의 LocalDocs 또는 LM Studio의 파일 첨부 기능이 있습니다. 이러한 기능은 옵트인이며 명시적으로 문서화되어 있습니다.',
           },
           {
             q: 'HIPAA 적용 데이터에 로컬 LLM을 사용하는 것이 안전합니까?',
@@ -4755,7 +4755,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'LM Studio가 데이터를 수집하거나 서버로 전송합니까?',
-            a: 'LM Studio의 개인정보 처리방침에 따르면 이 애플리케이션에는 텔레메트리와 사용자별 추적이 없습니다. 업데이트 확인은 앱 버전, OS, IP 주소(CDN 경유)를 전송하고, 모델 검색과 다운로드는 익명화된 검색어를 전송합니다. LM Studio 클라우드 서비스를 사용하지 않는 한 채팅 내용과 문서는 처리되지 않습니다. 끌 수 있는 사용 데이터 설정은 없으므로 방화벽이나 패킷 캡처로 확인하십시오.',
+            a: 'LM Studio의 개인정보 처리방침에 따르면 이 애플리케이션에는 텔레메트리와 사용자별 추적이 없습니다. 업데이트 확인은 앱 버전, OS, IP 주소(CDN 경유)를 전송하고, 모델 검색은 익명화된 검색어를 전송하고, 모델 다운로드 시에는 IP 주소도 노출됩니다. LM Studio 클라우드 서비스를 사용하지 않는 한 채팅 내용과 문서는 처리되지 않습니다. 끌 수 있는 사용 데이터 설정은 없으므로 방화벽이나 패킷 캡처로 확인하십시오.',
           },
           {
             q: 'Ollama는 안전하게 사용할 수 있습니까?',
@@ -4763,11 +4763,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '네트워크의 다른 장치에서 Ollama에 접근하지 못하게 하려면 어떻게 해야 합니까?',
-            a: '기본적으로 Ollama는 localhost(127.0.0.1:11434)에 바인딩되며 다른 장치에서 접근할 수 없습니다. 네트워크 접근을 허용하려고 이전에 OLLAMA_HOST=0.0.0.0을 설정했다면 되돌리십시오: `export OLLAMA_HOST=127.0.0.1:11434`. 네트워크의 다른 장치에서 연결을 시도하여 격리를 확인하십시오. 연결이 실패해야 합니다.',
+            a: '기본적으로 Ollama는 localhost(127.0.0.1:11434)에 바인딩되며 다른 장치에서 접근할 수 없습니다. 네트워크 접근을 허용하려고 이전에 OLLAMA_HOST=0.0.0.0을 설정했다면, 설정한 위치에서 삭제한 뒤 Ollama를 다시 시작하십시오. Linux 서비스: `sudo systemctl edit ollama.service`에서 OLLAMA_HOST 줄을 삭제한 다음 `sudo systemctl daemon-reload && sudo systemctl restart ollama`를 실행합니다. macOS 앱: `launchctl unsetenv OLLAMA_HOST`를 실행하고 종료 후 다시 여십시오. Windows: OLLAMA_HOST 환경 변수를 삭제하고 다시 시작하십시오. 네트워크의 다른 장치에서 연결을 시도하여 격리를 확인하십시오. 연결이 실패해야 합니다.',
           },
           {
             q: '네 가지 도구는 공개된 개인정보 기본 설정에서 어떻게 다릅니까?',
-            a: '각 도구의 문서에 따르면 LM Studio는 텔레메트리가 없다고 밝힙니다(업데이트 확인과 모델 검색은 익명화된 데이터를 전송). Ollama는 로컬 프롬프트를 볼 수 없다고 하며 기본적으로 localhost에 바인딩됩니다. Jan의 분석은 옵트인이고 GPT4All의 텔레메트리와 Datalake 공유도 옵트인입니다. 공개된 기본 설정의 비교일 뿐 전체 보안 순위가 아닙니다. 방화벽으로 확인하십시오.',
+            a: '각 도구의 문서에 따르면 LM Studio는 텔레메트리가 없다고 밝힙니다(업데이트 확인은 버전, OS, IP 주소를 전송하고 검색어는 익명화). Ollama는 로컬 프롬프트를 볼 수 없다고 하며 기본적으로 localhost에 바인딩됩니다. Jan의 분석은 옵트인이고 GPT4All의 텔레메트리와 Datalake 공유도 옵트인입니다. 공개된 기본 설정의 비교일 뿐 전체 보안 순위가 아닙니다. 방화벽으로 확인하십시오.',
           },
           {
             q: '로컬 LLM을 실행할 때 가장 큰 보안 위험은 무엇입니까?',
@@ -4775,7 +4775,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'llama.cpp 취약점 때문에 LM Studio, Ollama, Jan, GPT4All이 안전하지 않게 됩니까?',
-            a: '자동으로 그렇게 되지는 않습니다. CVSS 9.2의 두 결함(CVE-2026-43631, CVE-2026-43632)은 llama-server에 있으며, NVD에 따르면 `--sleep-idle-seconds`가 켜져 있고 공격자가 서버에 접근할 수 있을 때 빌드 b7492부터 b9060까지에 해당합니다. 데스크톱 앱이 영향을 받는지는 포함된 llama.cpp 빌드와 서버 노출 여부에 달려 있습니다. 앱을 최신으로 유지하고 API 포트를 다른 기기에 닫아 두며 공급업체 릴리스 노트를 확인하십시오. 이는 일반 정보이며 보안 감사가 아닙니다.',
+            a: '자동으로 그렇게 되지는 않습니다. CVSS 9.2의 두 결함(CVE-2026-43631, CVE-2026-43632)은 llama-server에 있으며, NVD에 따르면 `--sleep-idle-seconds`가 켜져 있고 공격자가 서버에 접근할 수 있을 때 빌드 b7492부터 b9060까지에 해당합니다. 데스크톱 앱이 영향을 받는지는 포함된 llama.cpp 빌드와 서버 노출 여부에 달려 있습니다. 앱을 최신으로 유지하고 API 포트를 다른 기기에 닫아 두며 공급업체 릴리스 노트를 확인하십시오. 이는 일반 정보이며 보안 감사가 아닙니다. Cyera는 가장 최근 확인 시점에 아직 패치되지 않은 5건에 CVSS 9.2 결함 2건이 모두 포함됐다고 밝혔습니다.',
           },
         ],
       },
@@ -4805,8 +4805,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: '**대부분의 로컬 LLM 보안 실패는 모델 취약점이 아닌 구성 실수에서 비롯됩니다.** 다음은 가장 빈번한 여섯 가지 실수와 각각의 해결 방법입니다.',
         items: [
           '**실수:** 서드파티 사이트(Discord, 무작위 GitHub 릴리스)에서 모델 다운로드. **해결:** Hugging Face(huggingface.co) 또는 Ollama 라이브러리만 사용하십시오. `sha256sum`으로 검증하십시오.',
-          '**실수:** 로컬 추론 = 완전한 개인정보 보호라고 가정. **해결:** 모델 다운로드 후 아웃바운드 트래픽을 차단하고 LM Studio와 GPT4All을 방화벽으로 점검하십시오. GPT4All 텔레메트리는 첫 실행 시 거부하십시오. `netstat -an | grep 11434`를 실행하여 예상치 못한 포트가 없는지 확인하십시오.',
-          '**실수:** 테스트 후 `OLLAMA_HOST=0.0.0.0`을 활성화된 상태로 방치. **해결:** 되돌리십시오: `export OLLAMA_HOST=127.0.0.1:11434`. 다른 장치에서 테스트하십시오. 연결이 거부되어야 합니다.',
+          '**실수:** 로컬 추론 = 완전한 개인정보 보호라고 가정. **해결:** 모델 다운로드 후 아웃바운드 트래픽을 차단하고 LM Studio와 GPT4All을 방화벽으로 점검하십시오. GPT4All 텔레메트리는 첫 실행 시 거부하십시오. `netstat -an | grep 11434`를 실행하여 11434 포트가 127.0.0.1에서만 수신 대기하는지 확인하십시오.',
+          '**실수:** 테스트 후 `OLLAMA_HOST=0.0.0.0`을 활성화된 상태로 방치. **해결:** 설정한 위치에서 삭제하고 Ollama를 다시 시작하십시오(Linux 서비스: `sudo systemctl edit ollama.service`에서 줄 삭제 후 `sudo systemctl daemon-reload && sudo systemctl restart ollama`; macOS 앱: `launchctl unsetenv OLLAMA_HOST` 후 종료하고 다시 실행; Windows: 환경 변수 삭제 후 재시작). 다른 장치에서 테스트하십시오. 연결이 거부되어야 합니다.',
           '**실수:** HIPAA/GDPR 워크로드에 대한 디스크 암호화 건너뜀. **해결:** FileVault(macOS) 또는 BitLocker(Windows)를 활성화하십시오. LM Studio 채팅 로그 폴더를 별도로 암호화하십시오.',
           '**실수:** Open WebUI 또는 Jan AI의 서드파티 확장 프로그램 검토 안 함. **해결:** 매월 설치된 확장 프로그램을 감사하십시오. 인식하지 못하는 네트워크 접근을 요청하는 확장 프로그램을 제거하십시오.',
           '**실수:** 취약점이 공개된 후에도 오래된 Ollama 버전을 계속 실행. **해결:** `ollama --version`을 실행하고 0.17.1 이상으로 업데이트하십시오. Windows에서는 위 취약점 섹션의 업데이터 관련 권고도 확인하십시오.',
