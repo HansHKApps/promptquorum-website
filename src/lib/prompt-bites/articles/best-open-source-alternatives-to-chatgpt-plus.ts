@@ -63,7 +63,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       },
       comparison: {
         title: 'Free ChatGPT Plus Alternatives Compared',
-        content: 'Key differences for users switching from ChatGPT Plus. Four of the five can run models entirely on your own machine; Groq is a hosted API. “Best” on this page is our editorial judgement from licence, cost, setup effort and features, not a benchmark result.',
+        content: 'Key differences for users switching from ChatGPT Plus. Four of the five can run models entirely on your own machine; Groq is a hosted API. “Best” and “easiest” on this page are our editorial judgement from licence, cost, setup effort and features, not a benchmark result.',
         columns: [
           'Tool',
           'Setup',
@@ -161,7 +161,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       models: {
         title: 'Free language models that replace ChatGPT',
         content: [
-          'Two open model families cover most ChatGPT Plus use cases on a single machine. Sizes below are the Ollama download sizes; plan for the model size plus context memory.',
+          'In our editorial judgement, two open model families cover most ChatGPT Plus use cases on a single machine. Sizes below are the Ollama download sizes; plan for the model size plus context memory.',
           'On the hardest reasoning and long-document tasks, OpenAI’s current paid models usually remain stronger than models that fit on one consumer machine. Test your own prompts before you cancel.',
         ],
         columns: [
@@ -228,7 +228,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       lmStudio: {
         title: 'LM Studio — Best for Testing Models',
         content: [
-          'LM Studio is free for personal and business use, but it is closed-source software, not open source. It is the fastest way to browse, download and compare many models side by side before you commit to a setup.',
+          'LM Studio is free for personal and business use, but it is closed-source software, not open source. In our view, it is a convenient way to browse, download and compare many models side by side before you commit to a setup.',
           'LM Studio also offers Bionic, a separate agent app with optional paid cloud plans from $20 a month. Running local models in the desktop app stays free.',
         ],
       },
@@ -280,7 +280,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         faqs: [
           {
             q: 'Can open-source local models match ChatGPT Plus quality?',
-            a: 'For everyday writing, summarizing and coding help, open models such as gpt-oss:20b and Qwen3.8 27B run on one consumer machine and cover most tasks. On the hardest reasoning and long-context work, OpenAI’s paid models usually stay ahead. Test your own prompts before cancelling.',
+            a: 'For everyday writing, summarizing and coding help, open models such as gpt-oss:20b and Qwen3.8 27B run on one consumer machine and, in our judgement, cover most tasks. On the hardest reasoning and long-context work, OpenAI’s paid models usually stay ahead. Test your own prompts before cancelling.',
           },
           {
             q: 'What are the best free language models like ChatGPT?',
@@ -288,7 +288,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'What hardware do I need to run a free ChatGPT alternative locally?',
-            a: 'Minimum: 8 GB RAM for small 3B models on CPU. Better: 16 GB for gpt-oss:20b. Best: about 24 GB of GPU memory for Qwen3.8 27B, or 32 GB of unified memory on a Mac (macOS reserves about 8 GB). Apple Silicon Macs use unified memory and handle these models well.',
+            a: 'Minimum: 8 GB RAM for small 3B models on CPU. Better: 16 GB for gpt-oss:20b. Best: about 24 GB of GPU memory for Qwen3.8 27B, or 32 GB of unified memory on a Mac (we budget about 8 GB of it for macOS and apps). Apple Silicon Macs use unified memory and, in our judgement, handle these models well.',
           },
           {
             q: 'Is Groq really free?',
@@ -320,7 +320,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           name: 'Can open-source local models match ChatGPT Plus quality?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'For everyday writing, summarizing and coding help, open models such as gpt-oss:20b and Qwen3.8 27B run on one consumer machine and cover most tasks. On the hardest reasoning and long-context work, OpenAI’s paid models usually stay ahead. Test your own prompts before cancelling.',
+            text: 'For everyday writing, summarizing and coding help, open models such as gpt-oss:20b and Qwen3.8 27B run on one consumer machine and, in our judgement, cover most tasks. On the hardest reasoning and long-context work, OpenAI’s paid models usually stay ahead. Test your own prompts before cancelling.',
           },
         },
         {
@@ -336,7 +336,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           name: 'What hardware do I need to run a free ChatGPT alternative locally?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Minimum: 8 GB RAM for small 3B models on CPU. Better: 16 GB for gpt-oss:20b. Best: about 24 GB of GPU memory for Qwen3.8 27B, or 32 GB of unified memory on a Mac (macOS reserves about 8 GB). Apple Silicon Macs use unified memory and handle these models well.',
+            text: 'Minimum: 8 GB RAM for small 3B models on CPU. Better: 16 GB for gpt-oss:20b. Best: about 24 GB of GPU memory for Qwen3.8 27B, or 32 GB of unified memory on a Mac (we budget about 8 GB of it for macOS and apps). Apple Silicon Macs use unified memory and, in our judgement, handle these models well.',
           },
         },
         {
@@ -458,7 +458,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       },
       comparison: {
         title: 'Kostenlose ChatGPT-Plus-Alternativen im Vergleich',
-        content: 'Die wichtigsten Unterschiede für Umsteiger von ChatGPT Plus. Vier der fünf Lösungen können Modelle vollständig auf dem eigenen Rechner ausführen; Groq ist eine gehostete API. „Beste“ ist auf dieser Seite unsere redaktionelle Einschätzung nach Lizenz, Kosten, Einrichtungsaufwand und Funktionen, kein Benchmark-Ergebnis.',
+        content: 'Die wichtigsten Unterschiede für Umsteiger von ChatGPT Plus. Vier der fünf Lösungen können Modelle vollständig auf dem eigenen Rechner ausführen; Groq ist eine gehostete API. „Beste“ und „einfachste“ sind auf dieser Seite unsere redaktionelle Einschätzung nach Lizenz, Kosten, Einrichtungsaufwand und Funktionen, kein Benchmark-Ergebnis.',
         columns: [
           'Tool',
           'Einrichtung',
@@ -556,7 +556,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       models: {
         title: 'Kostenlose Sprachmodelle als ChatGPT-Ersatz',
         content: [
-          'Zwei offene Modellfamilien decken die meisten ChatGPT-Plus-Anwendungen auf einem einzelnen Rechner ab. Die Größen sind die Ollama-Downloadgrößen; plane Modellgröße plus Kontextspeicher ein.',
+          'Nach unserer redaktionellen Einschätzung decken zwei offene Modellfamilien die meisten ChatGPT-Plus-Anwendungen auf einem einzelnen Rechner ab. Die Größen sind die Ollama-Downloadgrößen; plane Modellgröße plus Kontextspeicher ein.',
           'Bei den schwierigsten Reasoning- und Langdokument-Aufgaben bleiben die aktuellen kostenpflichtigen OpenAI-Modelle meist stärker als Modelle, die auf einen Verbraucher-Rechner passen. Teste vor der Kündigung eigene Prompts.',
         ],
         columns: [
@@ -623,7 +623,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       lmStudio: {
         title: 'LM Studio — ideal zum Testen von Modellen',
         content: [
-          'LM Studio ist für private und geschäftliche Nutzung kostenlos, aber Closed-Source-Software und nicht Open Source. Es ist der schnellste Weg, viele Modelle zu durchsuchen, herunterzuladen und nebeneinander zu vergleichen, bevor du dich festlegst.',
+          'LM Studio ist für private und geschäftliche Nutzung kostenlos, aber Closed-Source-Software und nicht Open Source. Aus unserer Sicht ist es ein bequemer Weg, viele Modelle zu durchsuchen, herunterzuladen und nebeneinander zu vergleichen, bevor du dich festlegst.',
           'LM Studio bietet außerdem Bionic an, eine separate Agenten-App mit optionalen Cloud-Tarifen ab 20 $ im Monat. Lokale Modelle in der Desktop-App zu nutzen bleibt kostenlos.',
         ],
       },
@@ -675,7 +675,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         faqs: [
           {
             q: 'Erreichen Open-Source-Modelle die Qualität von ChatGPT Plus?',
-            a: 'Für alltägliches Schreiben, Zusammenfassen und Coding-Hilfe laufen offene Modelle wie gpt-oss:20b und Qwen3.8 27B auf einem Verbraucher-Rechner und decken die meisten Aufgaben ab. Bei schwierigstem Reasoning und sehr langen Kontexten liegen die kostenpflichtigen OpenAI-Modelle meist vorn. Teste vor der Kündigung eigene Prompts.',
+            a: 'Für alltägliches Schreiben, Zusammenfassen und Coding-Hilfe laufen offene Modelle wie gpt-oss:20b und Qwen3.8 27B auf einem Verbraucher-Rechner und decken nach unserer Einschätzung die meisten Aufgaben ab. Bei schwierigstem Reasoning und sehr langen Kontexten liegen die kostenpflichtigen OpenAI-Modelle meist vorn. Teste vor der Kündigung eigene Prompts.',
           },
           {
             q: 'Was sind die besten kostenlosen Sprachmodelle wie ChatGPT?',
@@ -683,7 +683,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Welche Hardware brauche ich für eine kostenlose ChatGPT-Alternative lokal?',
-            a: 'Minimum: 8 GB RAM für kleine 3B-Modelle auf der CPU. Besser: 16 GB für gpt-oss:20b. Optimal: etwa 24 GB GPU-Speicher für Qwen3.8 27B, auf einem Mac 32 GB Unified Memory (macOS belegt etwa 8 GB). Apple-Silicon-Macs nutzen Unified Memory und verarbeiten diese Modelle gut.',
+            a: 'Minimum: 8 GB RAM für kleine 3B-Modelle auf der CPU. Besser: 16 GB für gpt-oss:20b. Optimal: etwa 24 GB GPU-Speicher für Qwen3.8 27B, auf einem Mac 32 GB Unified Memory (davon rechnen wir etwa 8 GB für macOS und Apps ein). Apple-Silicon-Macs nutzen Unified Memory und verarbeiten diese Modelle nach unserer Einschätzung gut.',
           },
           {
             q: 'Ist Groq wirklich kostenlos?',
@@ -715,7 +715,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           name: 'Erreichen Open-Source-Modelle die Qualität von ChatGPT Plus?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Für alltägliches Schreiben, Zusammenfassen und Coding-Hilfe laufen offene Modelle wie gpt-oss:20b und Qwen3.8 27B auf einem Verbraucher-Rechner und decken die meisten Aufgaben ab. Bei schwierigstem Reasoning und sehr langen Kontexten liegen die kostenpflichtigen OpenAI-Modelle meist vorn. Teste vor der Kündigung eigene Prompts.',
+            text: 'Für alltägliches Schreiben, Zusammenfassen und Coding-Hilfe laufen offene Modelle wie gpt-oss:20b und Qwen3.8 27B auf einem Verbraucher-Rechner und decken nach unserer Einschätzung die meisten Aufgaben ab. Bei schwierigstem Reasoning und sehr langen Kontexten liegen die kostenpflichtigen OpenAI-Modelle meist vorn. Teste vor der Kündigung eigene Prompts.',
           },
         },
         {
@@ -731,7 +731,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           name: 'Welche Hardware brauche ich für eine kostenlose ChatGPT-Alternative lokal?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Minimum: 8 GB RAM für kleine 3B-Modelle auf der CPU. Besser: 16 GB für gpt-oss:20b. Optimal: etwa 24 GB GPU-Speicher für Qwen3.8 27B, auf einem Mac 32 GB Unified Memory (macOS belegt etwa 8 GB). Apple-Silicon-Macs nutzen Unified Memory und verarbeiten diese Modelle gut.',
+            text: 'Minimum: 8 GB RAM für kleine 3B-Modelle auf der CPU. Besser: 16 GB für gpt-oss:20b. Optimal: etwa 24 GB GPU-Speicher für Qwen3.8 27B, auf einem Mac 32 GB Unified Memory (davon rechnen wir etwa 8 GB für macOS und Apps ein). Apple-Silicon-Macs nutzen Unified Memory und verarbeiten diese Modelle nach unserer Einschätzung gut.',
           },
         },
         {
@@ -815,7 +815,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       },
       comparison: {
         title: 'Alternatives gratuites à ChatGPT Plus comparées',
-        content: 'Les principales différences pour qui quitte ChatGPT Plus. Quatre des cinq peuvent exécuter les modèles entièrement sur votre machine ; Groq est une API hébergée. Sur cette page, « meilleur » exprime notre avis éditorial (licence, coût, installation, fonctions) et non un résultat de benchmark.',
+        content: 'Les principales différences pour qui quitte ChatGPT Plus. Quatre des cinq peuvent exécuter les modèles entièrement sur votre machine ; Groq est une API hébergée. Sur cette page, « meilleur » et « le plus simple » expriment notre avis éditorial (licence, coût, installation, fonctions) et non un résultat de benchmark.',
         columns: [
           'Outil',
           'Installation',
@@ -913,7 +913,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       models: {
         title: 'Modèles de langage gratuits pour remplacer ChatGPT',
         content: [
-          'Deux familles de modèles ouverts couvrent la plupart des usages de ChatGPT Plus sur une seule machine. Les tailles sont celles du téléchargement Ollama ; prévoyez la taille du modèle plus la mémoire de contexte.',
+          'Selon notre appréciation éditoriale, deux familles de modèles ouverts couvrent la plupart des usages de ChatGPT Plus sur une seule machine. Les tailles sont celles du téléchargement Ollama ; prévoyez la taille du modèle plus la mémoire de contexte.',
           'Sur les tâches de raisonnement les plus difficiles et les documents très longs, les modèles payants actuels d’OpenAI restent généralement plus performants que ceux qui tiennent sur une machine grand public. Testez vos propres prompts avant de résilier.',
         ],
         columns: [
@@ -980,7 +980,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       lmStudio: {
         title: 'LM Studio — idéal pour tester des modèles',
         content: [
-          'LM Studio est gratuit pour un usage personnel et professionnel, mais c’est un logiciel à code fermé, pas open source. C’est le moyen le plus rapide de parcourir, télécharger et comparer plusieurs modèles avant de choisir une installation.',
+          'LM Studio est gratuit pour un usage personnel et professionnel, mais c’est un logiciel à code fermé, pas open source. À nos yeux, c’est un moyen pratique de parcourir, télécharger et comparer plusieurs modèles avant de choisir une installation.',
           'LM Studio propose aussi Bionic, une application d’agent distincte avec des offres cloud payantes en option à partir de 20 $ par mois. L’exécution de modèles locaux dans l’application de bureau reste gratuite.',
         ],
       },
@@ -1032,7 +1032,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         faqs: [
           {
             q: 'Les modèles open source locaux égalent-ils la qualité de ChatGPT Plus ?',
-            a: 'Pour la rédaction, le résumé et l’aide au code au quotidien, des modèles ouverts comme gpt-oss:20b et Qwen3.8 27B tournent sur une machine grand public et couvrent la plupart des tâches. Sur le raisonnement le plus difficile et les très longs contextes, les modèles payants d’OpenAI restent généralement devant. Testez vos propres prompts avant de résilier.',
+            a: 'Pour la rédaction, le résumé et l’aide au code au quotidien, des modèles ouverts comme gpt-oss:20b et Qwen3.8 27B tournent sur une machine grand public et couvrent, à notre avis, la plupart des tâches. Sur le raisonnement le plus difficile et les très longs contextes, les modèles payants d’OpenAI restent généralement devant. Testez vos propres prompts avant de résilier.',
           },
           {
             q: 'Quels sont les meilleurs modèles de langage gratuits comme ChatGPT ?',
@@ -1040,7 +1040,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'De quel matériel ai-je besoin pour une alternative gratuite à ChatGPT en local ?',
-            a: 'Minimum : 8 Go de RAM pour de petits modèles 3B sur CPU. Mieux : 16 Go pour gpt-oss:20b. Idéal : environ 24 Go de mémoire GPU pour Qwen3.8 27B, ou 32 Go de mémoire unifiée sur un Mac (macOS en réserve environ 8 Go). Les Mac Apple Silicon utilisent la mémoire unifiée et gèrent bien ces modèles.',
+            a: 'Minimum : 8 Go de RAM pour de petits modèles 3B sur CPU. Mieux : 16 Go pour gpt-oss:20b. Idéal : environ 24 Go de mémoire GPU pour Qwen3.8 27B, ou 32 Go de mémoire unifiée sur un Mac (nous en prévoyons environ 8 Go pour macOS et les applications). Les Mac Apple Silicon utilisent la mémoire unifiée et, à notre avis, gèrent bien ces modèles.',
           },
           {
             q: 'Groq est-il vraiment gratuit ?',
@@ -1072,7 +1072,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           name: 'Les modèles open source locaux égalent-ils la qualité de ChatGPT Plus ?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Pour la rédaction, le résumé et l’aide au code au quotidien, des modèles ouverts comme gpt-oss:20b et Qwen3.8 27B tournent sur une machine grand public et couvrent la plupart des tâches. Sur le raisonnement le plus difficile et les très longs contextes, les modèles payants d’OpenAI restent généralement devant. Testez vos propres prompts avant de résilier.',
+            text: 'Pour la rédaction, le résumé et l’aide au code au quotidien, des modèles ouverts comme gpt-oss:20b et Qwen3.8 27B tournent sur une machine grand public et couvrent, à notre avis, la plupart des tâches. Sur le raisonnement le plus difficile et les très longs contextes, les modèles payants d’OpenAI restent généralement devant. Testez vos propres prompts avant de résilier.',
           },
         },
         {
@@ -1088,7 +1088,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           name: 'De quel matériel ai-je besoin pour une alternative gratuite à ChatGPT en local ?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Minimum : 8 Go de RAM pour de petits modèles 3B sur CPU. Mieux : 16 Go pour gpt-oss:20b. Idéal : environ 24 Go de mémoire GPU pour Qwen3.8 27B, ou 32 Go de mémoire unifiée sur un Mac (macOS en réserve environ 8 Go). Les Mac Apple Silicon utilisent la mémoire unifiée et gèrent bien ces modèles.',
+            text: 'Minimum : 8 Go de RAM pour de petits modèles 3B sur CPU. Mieux : 16 Go pour gpt-oss:20b. Idéal : environ 24 Go de mémoire GPU pour Qwen3.8 27B, ou 32 Go de mémoire unifiée sur un Mac (nous en prévoyons environ 8 Go pour macOS et les applications). Les Mac Apple Silicon utilisent la mémoire unifiée et, à notre avis, gèrent bien ces modèles.',
           },
         },
         {
@@ -1172,7 +1172,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       },
       comparison: {
         title: 'ChatGPT Plusの無料代替を比較',
-        content: 'ChatGPT Plusから乗り換える人向けの主な違い。5つのうち4つはモデルを自分のマシンだけで実行でき、GroqはホストAPIです。このページの「最良」は、ライセンス・費用・導入の手間・機能に基づく当サイトの編集上の判断で、ベンチマーク結果ではありません。',
+        content: 'ChatGPT Plusから乗り換える人向けの主な違い。5つのうち4つはモデルを自分のマシンだけで実行でき、GroqはホストAPIです。このページの「最良」「最も簡単」は、ライセンス・費用・導入の手間・機能に基づく当サイトの編集上の判断で、ベンチマーク結果ではありません。',
         columns: [
           'ツール',
           'セットアップ',
@@ -1270,7 +1270,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       models: {
         title: 'ChatGPTの代わりになる無料の言語モデル',
         content: [
-          '2つのオープンモデルファミリーで、1台のマシン上のChatGPT Plusの用途の大半をカバーできます。サイズはOllamaのダウンロードサイズで、モデルサイズに加えてコンテキスト用メモリも見込んでください。',
+          '編集部の判断では、2つのオープンモデルファミリーで、1台のマシン上のChatGPT Plusの用途の大半をカバーできます。サイズはOllamaのダウンロードサイズで、モデルサイズに加えてコンテキスト用メモリも見込んでください。',
           '最も難しい推論や長大な文書のタスクでは、一般的なマシンに収まるモデルよりOpenAIの現行有料モデルのほうが通常は強力です。解約する前に自分のプロンプトで試してください。',
         ],
         columns: [
@@ -1337,7 +1337,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       lmStudio: {
         title: 'LM Studio — モデルのテストに最適',
         content: [
-          'LM Studioは個人利用・業務利用ともに無料ですが、オープンソースではなくクローズドソースのソフトウェアです。構成を決める前に、多数のモデルを閲覧・ダウンロードして並べて比較する最速の方法です。',
+          'LM Studioは個人利用・業務利用ともに無料ですが、オープンソースではなくクローズドソースのソフトウェアです。当サイトの見方では、構成を決める前に多数のモデルを閲覧・ダウンロードして並べて比較するのに便利な方法です。',
           'LM Studioには別アプリのエージェント「Bionic」もあり、任意の有料クラウドプランは月額20ドルからです。デスクトップアプリでのローカルモデル実行は引き続き無料です。',
         ],
       },
@@ -1389,7 +1389,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         faqs: [
           {
             q: 'オープンソースのローカルモデルはChatGPT Plusの品質に匹敵しますか？',
-            a: '日常的な文章作成、要約、コーディング支援なら、gpt-oss:20bやQwen3.8 27Bなどのオープンモデルが1台の一般的なマシンで動き、大半のタスクをカバーします。最も難しい推論や長大なコンテキストでは、OpenAIの有料モデルが通常は上回ります。解約前に自分のプロンプトで試してください。',
+            a: '日常的な文章作成、要約、コーディング支援なら、gpt-oss:20bやQwen3.8 27Bなどのオープンモデルが1台の一般的なマシンで動き、当サイトの判断では大半のタスクをカバーします。最も難しい推論や長大なコンテキストでは、OpenAIの有料モデルが通常は上回ります。解約前に自分のプロンプトで試してください。',
           },
           {
             q: 'ChatGPTのような無料の言語モデルのおすすめは？',
@@ -1397,7 +1397,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'ChatGPT代替をローカルで動かすのに必要なハードウェアは？',
-            a: '最小：小型の3Bモデルを動かすCPUと8GB RAM。推奨：gpt-oss:20bに16GB。理想：Qwen3.8 27Bに約24GBのGPUメモリ、Macならユニファイドメモリ32GB（macOSが約8GBを使用）。Apple SiliconのMacはユニファイドメモリを使い、これらのモデルをうまく処理できます。',
+            a: '最小：小型の3Bモデルを動かすCPUと8GB RAM。推奨：gpt-oss:20bに16GB。理想：Qwen3.8 27Bに約24GBのGPUメモリ、Macならユニファイドメモリ32GB（うち約8GBはmacOSとアプリ用として見込んでいます）。Apple SiliconのMacはユニファイドメモリを使い、当サイトの判断ではこれらのモデルをうまく処理できます。',
           },
           {
             q: 'Groqは本当に無料ですか？',
@@ -1429,7 +1429,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           name: 'オープンソースのローカルモデルはChatGPT Plusの品質に匹敵しますか？',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: '日常的な文章作成、要約、コーディング支援なら、gpt-oss:20bやQwen3.8 27Bなどのオープンモデルが1台の一般的なマシンで動き、大半のタスクをカバーします。最も難しい推論や長大なコンテキストでは、OpenAIの有料モデルが通常は上回ります。解約前に自分のプロンプトで試してください。',
+            text: '日常的な文章作成、要約、コーディング支援なら、gpt-oss:20bやQwen3.8 27Bなどのオープンモデルが1台の一般的なマシンで動き、当サイトの判断では大半のタスクをカバーします。最も難しい推論や長大なコンテキストでは、OpenAIの有料モデルが通常は上回ります。解約前に自分のプロンプトで試してください。',
           },
         },
         {
@@ -1445,7 +1445,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           name: 'ChatGPT代替をローカルで動かすのに必要なハードウェアは？',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: '最小：小型の3Bモデルを動かすCPUと8GB RAM。推奨：gpt-oss:20bに16GB。理想：Qwen3.8 27Bに約24GBのGPUメモリ、Macならユニファイドメモリ32GB（macOSが約8GBを使用）。Apple SiliconのMacはユニファイドメモリを使い、これらのモデルをうまく処理できます。',
+            text: '最小：小型の3Bモデルを動かすCPUと8GB RAM。推奨：gpt-oss:20bに16GB。理想：Qwen3.8 27Bに約24GBのGPUメモリ、Macならユニファイドメモリ32GB（うち約8GBはmacOSとアプリ用として見込んでいます）。Apple SiliconのMacはユニファイドメモリを使い、当サイトの判断ではこれらのモデルをうまく処理できます。',
           },
         },
         {
@@ -1529,7 +1529,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       },
       comparison: {
         title: 'Alternativas gratuitas a ChatGPT Plus comparadas',
-        content: 'Diferencias clave para quien deja ChatGPT Plus. Cuatro de las cinco pueden ejecutar modelos por completo en tu equipo; Groq es una API alojada. En esta página, «mejor» es nuestra valoración editorial según licencia, coste, instalación y funciones, no el resultado de un benchmark.',
+        content: 'Diferencias clave para quien deja ChatGPT Plus. Cuatro de las cinco pueden ejecutar modelos por completo en tu equipo; Groq es una API alojada. En esta página, «mejor» y «más fácil» son nuestra valoración editorial según licencia, coste, instalación y funciones, no el resultado de un benchmark.',
         columns: [
           'Herramienta',
           'Instalación',
@@ -1627,7 +1627,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       models: {
         title: 'Modelos de lenguaje gratis que sustituyen a ChatGPT',
         content: [
-          'Dos familias de modelos abiertos cubren la mayoría de los usos de ChatGPT Plus en un solo equipo. Los tamaños son los de descarga de Ollama; cuenta el tamaño del modelo más la memoria de contexto.',
+          'Según nuestra valoración editorial, dos familias de modelos abiertos cubren la mayoría de los usos de ChatGPT Plus en un solo equipo. Los tamaños son los de descarga de Ollama; cuenta el tamaño del modelo más la memoria de contexto.',
           'En las tareas de razonamiento más difíciles y los documentos muy largos, los modelos de pago actuales de OpenAI suelen seguir siendo más fuertes que los que caben en un equipo doméstico. Prueba tus propios prompts antes de cancelar.',
         ],
         columns: [
@@ -1694,7 +1694,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       lmStudio: {
         title: 'LM Studio — ideal para probar modelos',
         content: [
-          'LM Studio es gratis para uso personal y profesional, pero es software de código cerrado, no open source. Es la forma más rápida de explorar, descargar y comparar varios modelos antes de decidirte por una configuración.',
+          'LM Studio es gratis para uso personal y profesional, pero es software de código cerrado, no open source. A nuestro juicio, es una forma cómoda de explorar, descargar y comparar varios modelos antes de decidirte por una configuración.',
           'LM Studio también ofrece Bionic, una app de agente independiente con planes en la nube opcionales desde 20 $ al mes. Ejecutar modelos locales en la app de escritorio sigue siendo gratis.',
         ],
       },
@@ -1746,7 +1746,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         faqs: [
           {
             q: '¿Pueden los modelos open source locales igualar la calidad de ChatGPT Plus?',
-            a: 'Para escribir, resumir y recibir ayuda de programación en el día a día, modelos abiertos como gpt-oss:20b y Qwen3.8 27B funcionan en un equipo doméstico y cubren la mayoría de las tareas. En el razonamiento más difícil y los contextos muy largos, los modelos de pago de OpenAI suelen ir por delante. Prueba tus propios prompts antes de cancelar.',
+            a: 'Para escribir, resumir y recibir ayuda de programación en el día a día, modelos abiertos como gpt-oss:20b y Qwen3.8 27B funcionan en un equipo doméstico y, a nuestro juicio, cubren la mayoría de las tareas. En el razonamiento más difícil y los contextos muy largos, los modelos de pago de OpenAI suelen ir por delante. Prueba tus propios prompts antes de cancelar.',
           },
           {
             q: '¿Cuáles son los mejores modelos de lenguaje gratis como ChatGPT?',
@@ -1754,7 +1754,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '¿Qué hardware necesito para ejecutar localmente una alternativa gratuita a ChatGPT?',
-            a: 'Mínimo: 8 GB de RAM para modelos pequeños de 3B en CPU. Mejor: 16 GB para gpt-oss:20b. Óptimo: unos 24 GB de memoria de GPU para Qwen3.8 27B, o 32 GB de memoria unificada en un Mac (macOS reserva unos 8 GB). Los Mac con Apple Silicon usan memoria unificada y manejan bien estos modelos.',
+            a: 'Mínimo: 8 GB de RAM para modelos pequeños de 3B en CPU. Mejor: 16 GB para gpt-oss:20b. Óptimo: unos 24 GB de memoria de GPU para Qwen3.8 27B, o 32 GB de memoria unificada en un Mac (calculamos unos 8 GB para macOS y las aplicaciones). Los Mac con Apple Silicon usan memoria unificada y, a nuestro juicio, manejan bien estos modelos.',
           },
           {
             q: '¿Groq es realmente gratis?',
@@ -1786,7 +1786,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           name: '¿Pueden los modelos open source locales igualar la calidad de ChatGPT Plus?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Para escribir, resumir y recibir ayuda de programación en el día a día, modelos abiertos como gpt-oss:20b y Qwen3.8 27B funcionan en un equipo doméstico y cubren la mayoría de las tareas. En el razonamiento más difícil y los contextos muy largos, los modelos de pago de OpenAI suelen ir por delante. Prueba tus propios prompts antes de cancelar.',
+            text: 'Para escribir, resumir y recibir ayuda de programación en el día a día, modelos abiertos como gpt-oss:20b y Qwen3.8 27B funcionan en un equipo doméstico y, a nuestro juicio, cubren la mayoría de las tareas. En el razonamiento más difícil y los contextos muy largos, los modelos de pago de OpenAI suelen ir por delante. Prueba tus propios prompts antes de cancelar.',
           },
         },
         {
@@ -1802,7 +1802,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           name: '¿Qué hardware necesito para ejecutar localmente una alternativa gratuita a ChatGPT?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Mínimo: 8 GB de RAM para modelos pequeños de 3B en CPU. Mejor: 16 GB para gpt-oss:20b. Óptimo: unos 24 GB de memoria de GPU para Qwen3.8 27B, o 32 GB de memoria unificada en un Mac (macOS reserva unos 8 GB). Los Mac con Apple Silicon usan memoria unificada y manejan bien estos modelos.',
+            text: 'Mínimo: 8 GB de RAM para modelos pequeños de 3B en CPU. Mejor: 16 GB para gpt-oss:20b. Óptimo: unos 24 GB de memoria de GPU para Qwen3.8 27B, o 32 GB de memoria unificada en un Mac (calculamos unos 8 GB para macOS y las aplicaciones). Los Mac con Apple Silicon usan memoria unificada y, a nuestro juicio, manejan bien estos modelos.',
           },
         },
         {
@@ -1886,7 +1886,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       },
       comparison: {
         title: 'ChatGPT Plus免费替代方案对比',
-        content: '从ChatGPT Plus转换时的主要差异。五种方案中有四种可以完全在你自己的机器上运行模型；Groq是托管API。本页的“最佳”是我们基于许可证、费用、安装难度和功能的编辑判断，而非基准测试结果。',
+        content: '从ChatGPT Plus转换时的主要差异。五种方案中有四种可以完全在你自己的机器上运行模型；Groq是托管API。本页的“最佳”和“最简单”是我们基于许可证、费用、安装难度和功能的编辑判断，而非基准测试结果。',
         columns: [
           '工具',
           '安装方式',
@@ -1984,7 +1984,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       models: {
         title: '可替代ChatGPT的免费语言模型',
         content: [
-          '两个开放模型系列可在单台机器上覆盖ChatGPT Plus的大部分用途。下列大小为Ollama下载大小，请按模型大小再加上下文内存来规划。',
+          '按我们的编辑判断，两个开放模型系列可在单台机器上覆盖ChatGPT Plus的大部分用途。下列大小为Ollama下载大小，请按模型大小再加上下文内存来规划。',
           '在最困难的推理和超长文档任务上，OpenAI当前的付费模型通常仍强于能装进一台消费级机器的模型。取消订阅前，请先用你自己的提示词测试。',
         ],
         columns: [
@@ -2051,7 +2051,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       lmStudio: {
         title: 'LM Studio —— 最适合测试模型',
         content: [
-          'LM Studio对个人和商业使用都免费，但它是闭源软件，不是开源软件。在确定方案之前，它是浏览、下载并并排比较多个模型的最快方式。',
+          'LM Studio对个人和商业使用都免费，但它是闭源软件，不是开源软件。我们认为，在确定方案之前，它是浏览、下载并并排比较多个模型的便捷方式。',
           'LM Studio还提供独立的智能体应用Bionic，可选的付费云套餐每月20美元起。在桌面应用中运行本地模型仍然免费。',
         ],
       },
@@ -2103,7 +2103,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         faqs: [
           {
             q: '开源本地模型能达到ChatGPT Plus的质量吗？',
-            a: '对于日常写作、总结和编程辅助，gpt-oss:20b、Qwen3.8 27B等开放模型可在一台消费级机器上运行，覆盖大多数任务。在最困难的推理和超长上下文任务上，OpenAI的付费模型通常仍然领先。取消订阅前请先用自己的提示词测试。',
+            a: '对于日常写作、总结和编程辅助，gpt-oss:20b、Qwen3.8 27B等开放模型可在一台消费级机器上运行，我们认为能覆盖大多数任务。在最困难的推理和超长上下文任务上，OpenAI的付费模型通常仍然领先。取消订阅前请先用自己的提示词测试。',
           },
           {
             q: '有哪些类似ChatGPT的最佳免费语言模型？',
@@ -2111,7 +2111,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '在本地运行免费ChatGPT替代需要什么硬件？',
-            a: '最低：8 GB内存，用CPU运行小型3B模型。更好：16 GB运行gpt-oss:20b。最佳：约24 GB显存运行Qwen3.8 27B，Mac则需32 GB统一内存（macOS约占用8 GB）。Apple Silicon Mac使用统一内存，能很好地运行这些模型。',
+            a: '最低：8 GB内存，用CPU运行小型3B模型。更好：16 GB运行gpt-oss:20b。最佳：约24 GB显存运行Qwen3.8 27B，Mac则需32 GB统一内存（我们按其中约8 GB留给macOS和应用来估算）。Apple Silicon Mac使用统一内存，我们认为能很好地运行这些模型。',
           },
           {
             q: 'Groq真的免费吗？',
@@ -2143,7 +2143,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           name: '开源本地模型能达到ChatGPT Plus的质量吗？',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: '对于日常写作、总结和编程辅助，gpt-oss:20b、Qwen3.8 27B等开放模型可在一台消费级机器上运行，覆盖大多数任务。在最困难的推理和超长上下文任务上，OpenAI的付费模型通常仍然领先。取消订阅前请先用自己的提示词测试。',
+            text: '对于日常写作、总结和编程辅助，gpt-oss:20b、Qwen3.8 27B等开放模型可在一台消费级机器上运行，我们认为能覆盖大多数任务。在最困难的推理和超长上下文任务上，OpenAI的付费模型通常仍然领先。取消订阅前请先用自己的提示词测试。',
           },
         },
         {
@@ -2159,7 +2159,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           name: '在本地运行免费ChatGPT替代需要什么硬件？',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: '最低：8 GB内存，用CPU运行小型3B模型。更好：16 GB运行gpt-oss:20b。最佳：约24 GB显存运行Qwen3.8 27B，Mac则需32 GB统一内存（macOS约占用8 GB）。Apple Silicon Mac使用统一内存，能很好地运行这些模型。',
+            text: '最低：8 GB内存，用CPU运行小型3B模型。更好：16 GB运行gpt-oss:20b。最佳：约24 GB显存运行Qwen3.8 27B，Mac则需32 GB统一内存（我们按其中约8 GB留给macOS和应用来估算）。Apple Silicon Mac使用统一内存，我们认为能很好地运行这些模型。',
           },
         },
         {
@@ -2243,7 +2243,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       },
       comparison: {
         title: 'Alternativas gratuitas ao ChatGPT Plus comparadas',
-        content: 'Principais diferenças para quem está saindo do ChatGPT Plus. Quatro das cinco podem rodar modelos inteiramente na sua máquina; a Groq é uma API hospedada. Nesta página, “melhor” é nossa avaliação editorial por licença, custo, configuração e recursos, não o resultado de um benchmark.',
+        content: 'Principais diferenças para quem está saindo do ChatGPT Plus. Quatro das cinco podem rodar modelos inteiramente na sua máquina; a Groq é uma API hospedada. Nesta página, “melhor” e “mais fácil” são nossa avaliação editorial por licença, custo, configuração e recursos, não o resultado de um benchmark.',
         columns: [
           'Ferramenta',
           'Instalação',
@@ -2341,7 +2341,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       models: {
         title: 'Modelos de linguagem gratuitos que substituem o ChatGPT',
         content: [
-          'Duas famílias de modelos abertos cobrem a maioria dos usos do ChatGPT Plus em uma única máquina. Os tamanhos são os de download do Ollama; considere o tamanho do modelo mais a memória de contexto.',
+          'Na nossa avaliação editorial, duas famílias de modelos abertos cobrem a maioria dos usos do ChatGPT Plus em uma única máquina. Os tamanhos são os de download do Ollama; considere o tamanho do modelo mais a memória de contexto.',
           'Nas tarefas de raciocínio mais difíceis e em documentos muito longos, os modelos pagos atuais da OpenAI costumam continuar mais fortes do que os que cabem em uma máquina doméstica. Teste seus próprios prompts antes de cancelar.',
         ],
         columns: [
@@ -2408,7 +2408,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       lmStudio: {
         title: 'LM Studio — ideal para testar modelos',
         content: [
-          'O LM Studio é gratuito para uso pessoal e comercial, mas é software de código fechado, não open source. É a forma mais rápida de navegar, baixar e comparar vários modelos antes de escolher uma configuração.',
+          'O LM Studio é gratuito para uso pessoal e comercial, mas é software de código fechado, não open source. Na nossa avaliação, é uma forma prática de navegar, baixar e comparar vários modelos antes de escolher uma configuração.',
           'O LM Studio também oferece o Bionic, um app de agente separado com planos de nuvem opcionais a partir de US$ 20 por mês. Rodar modelos locais no app de desktop continua gratuito.',
         ],
       },
@@ -2460,7 +2460,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         faqs: [
           {
             q: 'Os modelos open source locais igualam a qualidade do ChatGPT Plus?',
-            a: 'Para escrever, resumir e receber ajuda de programação no dia a dia, modelos abertos como gpt-oss:20b e Qwen3.8 27B rodam em uma máquina doméstica e cobrem a maioria das tarefas. No raciocínio mais difícil e em contextos muito longos, os modelos pagos da OpenAI costumam continuar à frente. Teste seus próprios prompts antes de cancelar.',
+            a: 'Para escrever, resumir e receber ajuda de programação no dia a dia, modelos abertos como gpt-oss:20b e Qwen3.8 27B rodam em uma máquina doméstica e, na nossa avaliação, cobrem a maioria das tarefas. No raciocínio mais difícil e em contextos muito longos, os modelos pagos da OpenAI costumam continuar à frente. Teste seus próprios prompts antes de cancelar.',
           },
           {
             q: 'Quais são os melhores modelos de linguagem gratuitos como o ChatGPT?',
@@ -2468,7 +2468,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'De que hardware preciso para rodar localmente uma alternativa gratuita ao ChatGPT?',
-            a: 'Mínimo: 8 GB de RAM para modelos pequenos de 3B na CPU. Melhor: 16 GB para o gpt-oss:20b. Ideal: cerca de 24 GB de memória de GPU para o Qwen3.8 27B, ou 32 GB de memória unificada em um Mac (o macOS reserva cerca de 8 GB). Macs com Apple Silicon usam memória unificada e lidam bem com esses modelos.',
+            a: 'Mínimo: 8 GB de RAM para modelos pequenos de 3B na CPU. Melhor: 16 GB para o gpt-oss:20b. Ideal: cerca de 24 GB de memória de GPU para o Qwen3.8 27B, ou 32 GB de memória unificada em um Mac (contamos cerca de 8 GB para o macOS e os aplicativos). Macs com Apple Silicon usam memória unificada e, na nossa avaliação, lidam bem com esses modelos.',
           },
           {
             q: 'A Groq é realmente gratuita?',
@@ -2500,7 +2500,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           name: 'Os modelos open source locais igualam a qualidade do ChatGPT Plus?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Para escrever, resumir e receber ajuda de programação no dia a dia, modelos abertos como gpt-oss:20b e Qwen3.8 27B rodam em uma máquina doméstica e cobrem a maioria das tarefas. No raciocínio mais difícil e em contextos muito longos, os modelos pagos da OpenAI costumam continuar à frente. Teste seus próprios prompts antes de cancelar.',
+            text: 'Para escrever, resumir e receber ajuda de programação no dia a dia, modelos abertos como gpt-oss:20b e Qwen3.8 27B rodam em uma máquina doméstica e, na nossa avaliação, cobrem a maioria das tarefas. No raciocínio mais difícil e em contextos muito longos, os modelos pagos da OpenAI costumam continuar à frente. Teste seus próprios prompts antes de cancelar.',
           },
         },
         {
@@ -2516,7 +2516,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           name: 'De que hardware preciso para rodar localmente uma alternativa gratuita ao ChatGPT?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Mínimo: 8 GB de RAM para modelos pequenos de 3B na CPU. Melhor: 16 GB para o gpt-oss:20b. Ideal: cerca de 24 GB de memória de GPU para o Qwen3.8 27B, ou 32 GB de memória unificada em um Mac (o macOS reserva cerca de 8 GB). Macs com Apple Silicon usam memória unificada e lidam bem com esses modelos.',
+            text: 'Mínimo: 8 GB de RAM para modelos pequenos de 3B na CPU. Melhor: 16 GB para o gpt-oss:20b. Ideal: cerca de 24 GB de memória de GPU para o Qwen3.8 27B, ou 32 GB de memória unificada em um Mac (contamos cerca de 8 GB para o macOS e os aplicativos). Macs com Apple Silicon usam memória unificada e, na nossa avaliação, lidam bem com esses modelos.',
           },
         },
         {
@@ -2600,7 +2600,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       },
       comparison: {
         title: 'مقارنة بدائل ChatGPT Plus المجانية',
-        content: 'أهم الفروق لمن ينتقل من ChatGPT Plus. أربعة من الخمسة يمكنها تشغيل النماذج بالكامل على جهازك؛ أما Groq فهي واجهة API مستضافة. وصف «الأفضل» في هذه الصفحة هو تقييمنا التحريري وفق الترخيص والتكلفة وسهولة الإعداد والميزات، وليس نتيجة اختبار معياري.',
+        content: 'أهم الفروق لمن ينتقل من ChatGPT Plus. أربعة من الخمسة يمكنها تشغيل النماذج بالكامل على جهازك؛ أما Groq فهي واجهة API مستضافة. وصفا «الأفضل» و«الأسهل» في هذه الصفحة هما تقييمنا التحريري وفق الترخيص والتكلفة وسهولة الإعداد والميزات، وليس نتيجة اختبار معياري.',
         columns: [
           'الأداة',
           'الإعداد',
@@ -2698,7 +2698,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       models: {
         title: 'نماذج لغوية مجانية تحل محل ChatGPT',
         content: [
-          'عائلتان من النماذج المفتوحة تغطيان معظم استخدامات ChatGPT Plus على جهاز واحد. الأحجام أدناه هي أحجام تنزيل Ollama؛ احسب حجم النموذج مضافاً إليه ذاكرة السياق.',
+          'في تقديرنا التحريري، تغطي عائلتان من النماذج المفتوحة معظم استخدامات ChatGPT Plus على جهاز واحد. الأحجام أدناه هي أحجام تنزيل Ollama؛ احسب حجم النموذج مضافاً إليه ذاكرة السياق.',
           'في مهام الاستدلال الأصعب والمستندات الطويلة جداً، تظل نماذج OpenAI المدفوعة الحالية عادةً أقوى من النماذج التي تتسع في جهاز استهلاكي واحد. جرّب موجهاتك الخاصة قبل إلغاء الاشتراك.',
         ],
         columns: [
@@ -2765,7 +2765,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       lmStudio: {
         title: 'LM Studio — الأفضل لاختبار النماذج',
         content: [
-          'LM Studio مجاني للاستخدام الشخصي والتجاري، لكنه برنامج مغلق المصدر وليس مفتوح المصدر. وهو أسرع طريقة لتصفح عدة نماذج وتنزيلها ومقارنتها جنباً إلى جنب قبل اختيار الإعداد النهائي.',
+          'LM Studio مجاني للاستخدام الشخصي والتجاري، لكنه برنامج مغلق المصدر وليس مفتوح المصدر. وهو في تقديرنا طريقة مريحة لتصفح عدة نماذج وتنزيلها ومقارنتها جنباً إلى جنب قبل اختيار الإعداد النهائي.',
           'يقدم LM Studio أيضاً Bionic، وهو تطبيق وكيل منفصل مع خطط سحابية مدفوعة اختيارية تبدأ من 20 دولاراً شهرياً. ويظل تشغيل النماذج المحلية في تطبيق سطح المكتب مجانياً.',
         ],
       },
@@ -2817,7 +2817,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         faqs: [
           {
             q: 'هل تضاهي النماذج المحلية المفتوحة جودة ChatGPT Plus؟',
-            a: 'في الكتابة والتلخيص ومساعدة البرمجة اليومية، تعمل نماذج مفتوحة مثل gpt-oss:20b وQwen3.8 27B على جهاز استهلاكي واحد وتغطي معظم المهام. أما في الاستدلال الأصعب والسياقات الطويلة جداً فتتقدم نماذج OpenAI المدفوعة عادةً. جرّب موجهاتك قبل إلغاء الاشتراك.',
+            a: 'في الكتابة والتلخيص ومساعدة البرمجة اليومية، تعمل نماذج مفتوحة مثل gpt-oss:20b وQwen3.8 27B على جهاز استهلاكي واحد، وفي تقديرنا تغطي معظم المهام. أما في الاستدلال الأصعب والسياقات الطويلة جداً فتتقدم نماذج OpenAI المدفوعة عادةً. جرّب موجهاتك قبل إلغاء الاشتراك.',
           },
           {
             q: 'ما أفضل النماذج اللغوية المجانية الشبيهة بـChatGPT؟',
@@ -2825,7 +2825,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'ما العتاد اللازم لتشغيل بديل ChatGPT مجاني محلياً؟',
-            a: 'الحد الأدنى: ذاكرة 8 GB لنماذج 3B الصغيرة على المعالج. الأفضل: 16 GB لـgpt-oss:20b. الأمثل: نحو 24 GB من ذاكرة المعالج الرسومي لـQwen3.8 27B، أو 32 GB من الذاكرة الموحدة على جهاز Mac (يحتفظ macOS بنحو 8 GB). أجهزة Mac بمعالجات Apple Silicon تستخدم ذاكرة موحدة وتتعامل جيداً مع هذه النماذج.',
+            a: 'الحد الأدنى: ذاكرة 8 GB لنماذج 3B الصغيرة على المعالج. الأفضل: 16 GB لـgpt-oss:20b. الأمثل: نحو 24 GB من ذاكرة المعالج الرسومي لـQwen3.8 27B، أو 32 GB من الذاكرة الموحدة على جهاز Mac (نحتسب منها نحو 8 GB لنظام macOS والتطبيقات). أجهزة Mac بمعالجات Apple Silicon تستخدم ذاكرة موحدة، وفي تقديرنا تتعامل جيداً مع هذه النماذج.',
           },
           {
             q: 'هل Groq مجانية حقاً؟',
@@ -2857,7 +2857,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           name: 'هل تضاهي النماذج المحلية المفتوحة جودة ChatGPT Plus؟',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'في الكتابة والتلخيص ومساعدة البرمجة اليومية، تعمل نماذج مفتوحة مثل gpt-oss:20b وQwen3.8 27B على جهاز استهلاكي واحد وتغطي معظم المهام. أما في الاستدلال الأصعب والسياقات الطويلة جداً فتتقدم نماذج OpenAI المدفوعة عادةً. جرّب موجهاتك قبل إلغاء الاشتراك.',
+            text: 'في الكتابة والتلخيص ومساعدة البرمجة اليومية، تعمل نماذج مفتوحة مثل gpt-oss:20b وQwen3.8 27B على جهاز استهلاكي واحد، وفي تقديرنا تغطي معظم المهام. أما في الاستدلال الأصعب والسياقات الطويلة جداً فتتقدم نماذج OpenAI المدفوعة عادةً. جرّب موجهاتك قبل إلغاء الاشتراك.',
           },
         },
         {
@@ -2873,7 +2873,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           name: 'ما العتاد اللازم لتشغيل بديل ChatGPT مجاني محلياً؟',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'الحد الأدنى: ذاكرة 8 GB لنماذج 3B الصغيرة على المعالج. الأفضل: 16 GB لـgpt-oss:20b. الأمثل: نحو 24 GB من ذاكرة المعالج الرسومي لـQwen3.8 27B، أو 32 GB من الذاكرة الموحدة على جهاز Mac (يحتفظ macOS بنحو 8 GB). أجهزة Mac بمعالجات Apple Silicon تستخدم ذاكرة موحدة وتتعامل جيداً مع هذه النماذج.',
+            text: 'الحد الأدنى: ذاكرة 8 GB لنماذج 3B الصغيرة على المعالج. الأفضل: 16 GB لـgpt-oss:20b. الأمثل: نحو 24 GB من ذاكرة المعالج الرسومي لـQwen3.8 27B، أو 32 GB من الذاكرة الموحدة على جهاز Mac (نحتسب منها نحو 8 GB لنظام macOS والتطبيقات). أجهزة Mac بمعالجات Apple Silicon تستخدم ذاكرة موحدة، وفي تقديرنا تتعامل جيداً مع هذه النماذج.',
           },
         },
         {
@@ -2957,7 +2957,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       },
       comparison: {
         title: '무료 ChatGPT Plus 대안 비교',
-        content: 'ChatGPT Plus에서 전환하는 사용자를 위한 주요 차이점입니다. 다섯 가지 중 네 가지는 내 기기에서만 모델을 실행할 수 있고, Groq는 호스팅 API입니다. 이 페이지의 ‘최고’는 라이선스, 비용, 설치 난이도, 기능을 기준으로 한 편집부의 판단이며 벤치마크 결과가 아닙니다.',
+        content: 'ChatGPT Plus에서 전환하는 사용자를 위한 주요 차이점입니다. 다섯 가지 중 네 가지는 내 기기에서만 모델을 실행할 수 있고, Groq는 호스팅 API입니다. 이 페이지의 ‘최고’와 ‘가장 쉬운’은 라이선스, 비용, 설치 난이도, 기능을 기준으로 한 편집부의 판단이며 벤치마크 결과가 아닙니다.',
         columns: [
           '도구',
           '설치',
@@ -3055,7 +3055,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       models: {
         title: 'ChatGPT를 대체하는 무료 언어 모델',
         content: [
-          '두 오픈 모델 계열이 한 대의 기기에서 ChatGPT Plus 용도의 대부분을 다룹니다. 아래 크기는 Ollama 다운로드 크기이며, 모델 크기에 컨텍스트용 메모리를 더해 계획하십시오.',
+          '편집부 판단으로는, 두 오픈 모델 계열이 한 대의 기기에서 ChatGPT Plus 용도의 대부분을 다룹니다. 아래 크기는 Ollama 다운로드 크기이며, 모델 크기에 컨텍스트용 메모리를 더해 계획하십시오.',
           '가장 어려운 추론과 매우 긴 문서 작업에서는 일반 소비자용 기기에 들어가는 모델보다 OpenAI의 현재 유료 모델이 대체로 더 강력합니다. 해지하기 전에 직접 프롬프트로 테스트해 보십시오.',
         ],
         columns: [
@@ -3122,7 +3122,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       lmStudio: {
         title: 'LM Studio — 모델 테스트에 최적',
         content: [
-          'LM Studio는 개인과 업무 용도 모두 무료이지만 오픈소스가 아닌 클로즈드 소스 소프트웨어입니다. 구성을 정하기 전에 여러 모델을 탐색하고 내려받아 나란히 비교하는 가장 빠른 방법입니다.',
+          'LM Studio는 개인과 업무 용도 모두 무료이지만 오픈소스가 아닌 클로즈드 소스 소프트웨어입니다. 저희가 보기에는 구성을 정하기 전에 여러 모델을 탐색하고 내려받아 나란히 비교하기에 편리한 방법입니다.',
           'LM Studio는 별도의 에이전트 앱인 Bionic도 제공하며, 선택형 유료 클라우드 요금제는 월 20달러부터입니다. 데스크톱 앱에서 로컬 모델을 실행하는 것은 계속 무료입니다.',
         ],
       },
@@ -3174,7 +3174,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         faqs: [
           {
             q: '오픈소스 로컬 모델이 ChatGPT Plus 품질에 필적할 수 있습니까?',
-            a: '일상적인 글쓰기, 요약, 코딩 지원에는 gpt-oss:20b와 Qwen3.8 27B 같은 오픈 모델이 소비자용 기기 한 대에서 실행되며 대부분의 작업을 처리합니다. 가장 어려운 추론과 매우 긴 컨텍스트에서는 OpenAI 유료 모델이 대체로 앞섭니다. 해지 전에 직접 프롬프트로 테스트해 보십시오.',
+            a: '일상적인 글쓰기, 요약, 코딩 지원에는 gpt-oss:20b와 Qwen3.8 27B 같은 오픈 모델이 소비자용 기기 한 대에서 실행되며, 저희 판단으로는 대부분의 작업을 처리합니다. 가장 어려운 추론과 매우 긴 컨텍스트에서는 OpenAI 유료 모델이 대체로 앞섭니다. 해지 전에 직접 프롬프트로 테스트해 보십시오.',
           },
           {
             q: 'ChatGPT 같은 최고의 무료 언어 모델은 무엇입니까?',
@@ -3182,7 +3182,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'ChatGPT 대안을 로컬에서 실행하려면 어떤 하드웨어가 필요합니까?',
-            a: '최소: CPU에서 작은 3B 모델을 위한 8GB RAM. 권장: gpt-oss:20b를 위한 16GB. 최적: Qwen3.8 27B를 위한 약 24GB의 GPU 메모리, Mac에서는 통합 메모리 32GB(macOS가 약 8GB 사용). Apple Silicon Mac은 통합 메모리를 사용해 이 모델들을 잘 처리합니다.',
+            a: '최소: CPU에서 작은 3B 모델을 위한 8GB RAM. 권장: gpt-oss:20b를 위한 16GB. 최적: Qwen3.8 27B를 위한 약 24GB의 GPU 메모리, Mac에서는 통합 메모리 32GB(이 중 약 8GB는 macOS와 앱 몫으로 잡습니다). Apple Silicon Mac은 통합 메모리를 사용하며, 저희 판단으로는 이 모델들을 잘 처리합니다.',
           },
           {
             q: 'Groq는 정말 무료입니까?',
@@ -3214,7 +3214,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           name: '오픈소스 로컬 모델이 ChatGPT Plus 품질에 필적할 수 있습니까?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: '일상적인 글쓰기, 요약, 코딩 지원에는 gpt-oss:20b와 Qwen3.8 27B 같은 오픈 모델이 소비자용 기기 한 대에서 실행되며 대부분의 작업을 처리합니다. 가장 어려운 추론과 매우 긴 컨텍스트에서는 OpenAI 유료 모델이 대체로 앞섭니다. 해지 전에 직접 프롬프트로 테스트해 보십시오.',
+            text: '일상적인 글쓰기, 요약, 코딩 지원에는 gpt-oss:20b와 Qwen3.8 27B 같은 오픈 모델이 소비자용 기기 한 대에서 실행되며, 저희 판단으로는 대부분의 작업을 처리합니다. 가장 어려운 추론과 매우 긴 컨텍스트에서는 OpenAI 유료 모델이 대체로 앞섭니다. 해지 전에 직접 프롬프트로 테스트해 보십시오.',
           },
         },
         {
@@ -3230,7 +3230,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           name: 'ChatGPT 대안을 로컬에서 실행하려면 어떤 하드웨어가 필요합니까?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: '최소: CPU에서 작은 3B 모델을 위한 8GB RAM. 권장: gpt-oss:20b를 위한 16GB. 최적: Qwen3.8 27B를 위한 약 24GB의 GPU 메모리, Mac에서는 통합 메모리 32GB(macOS가 약 8GB 사용). Apple Silicon Mac은 통합 메모리를 사용해 이 모델들을 잘 처리합니다.',
+            text: '최소: CPU에서 작은 3B 모델을 위한 8GB RAM. 권장: gpt-oss:20b를 위한 16GB. 최적: Qwen3.8 27B를 위한 약 24GB의 GPU 메모리, Mac에서는 통합 메모리 32GB(이 중 약 8GB는 macOS와 앱 몫으로 잡습니다). Apple Silicon Mac은 통합 메모리를 사용하며, 저희 판단으로는 이 모델들을 잘 처리합니다.',
           },
         },
         {

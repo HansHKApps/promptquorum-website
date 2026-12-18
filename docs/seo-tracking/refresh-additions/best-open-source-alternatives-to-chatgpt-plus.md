@@ -4,7 +4,7 @@
 - **Our pick for a free, local ChatGPT Plus alternative is Ollama + Open WebUI: open models such as gpt-oss and Qwen3.8 run on your own hardware, with no subscription.**
 - Our pick for a free, local alternative to ChatGPT Plus in 2026 is Ollama with Open WebUI, which can run open models such as gpt-oss and Qwen3.8.
 - Ollama + Open WebUI: free and local
-- Key differences for users switching from ChatGPT Plus. Four of the five can run models entirely on your own machine; Groq is a hosted API. “Best” on this page is our editorial judgement from licence, cost, setup effort and features, not a benchmark result.
+- Key differences for users switching from ChatGPT Plus. Four of the five can run models entirely on your own machine; Groq is a hosted API. “Best” and “easiest” on this page are our editorial judgement from licence, cost, setup effort and features, not a benchmark result.
 - gpt-oss, Qwen3.8, any Ollama model
 - gpt-oss-120b, gpt-oss-20b, Qwen3.8 27B
 - What you give up when you drop ChatGPT Plus
@@ -17,24 +17,26 @@
 - Included (usage limits apply)
 - Needs a search provider; queries leave your machine
 - Your computer (with a local model)
+- In our editorial judgement, two open model families cover most ChatGPT Plus use cases on a single machine. Sizes below are the Ollama download sizes; plan for the model size plus context memory.
 - Fits on one 80 GB GPU, Apache 2.0
 - Text + image input, 1M context, Apache 2.0
 - With 16 GB of memory, gpt-oss:20b (14 GB download) is the practical starting point. With roughly 24 GB, qwen3.8:27b (18–19 GB) adds image input and a 256K context window.
 - Licence note: Open WebUI uses its own Open WebUI License (BSD-3-based with a branding clause that restricts removing the Open WebUI name and logo above 50 users), so it is source-available rather than an OSI-approved open-source licence. Ollama is MIT.
+- LM Studio is free for personal and business use, but it is closed-source software, not open source. In our view, it is a convenient way to browse, download and compare many models side by side before you commit to a setup.
 - LM Studio also offers Bionic, a separate agent app with optional paid cloud plans from $20 a month. Running local models in the desktop app stays free.
 - Groq serves open models such as gpt-oss-120b, gpt-oss-20b and Qwen3.8 27B through an OpenAI-compatible API. It is an API, not a chat app, so pair it with Open WebUI or Jan. Prompts are processed in the cloud, and the free plan is rate-limited — check the limits in your Groq console before relying on
 - Groq lists Qwen3.8 27B as a preview model: it is meant for evaluation and can be discontinued at short notice.
 - Latest releases at the time of this update. All five tools had a release or repository activity within the last three months.
 - [LM Studio](https://lmstudio.ai/changelog/lmstudio-v0.4.31)
-- For everyday writing, summarizing and coding help, open models such as gpt-oss:20b and Qwen3.8 27B run on one consumer machine and cover most tasks. On the hardest reasoning and long-context work, OpenAI’s paid models usually stay ahead. Test your own prompts before cancelling.
+- For everyday writing, summarizing and coding help, open models such as gpt-oss:20b and Qwen3.8 27B run on one consumer machine and, in our judgement, cover most tasks. On the hardest reasoning and long-context work, OpenAI’s paid models usually stay ahead. Test your own prompts before cancelling.
 - gpt-oss:20b (14 GB download, Apache 2.0) is the easiest start on 16 GB of memory. qwen3.8:27b (18–19 GB) adds image input and 256K context. Both run through Ollama and Open WebUI at no cost.
-- Minimum: 8 GB RAM for small 3B models on CPU. Better: 16 GB for gpt-oss:20b. Best: about 24 GB of GPU memory for Qwen3.8 27B, or 32 GB of unified memory on a Mac (macOS reserves about 8 GB). Apple Silicon Macs use unified memory and handle these models well.
+- Minimum: 8 GB RAM for small 3B models on CPU. Better: 16 GB for gpt-oss:20b. Best: about 24 GB of GPU memory for Qwen3.8 27B, or 32 GB of unified memory on a Mac (we budget about 8 GB of it for macOS and apps). Apple Silicon Macs use unified memory and, in our judgement, handle these models well.
 - Is the free ChatGPT plan enough instead of Plus?
 - It can be for occasional use: OpenAI’s plan page lists unlimited GPT-6 text chats (subject to abuse safeguards) and limited uploads, images, voice and deep research. Your prompts are still processed in OpenAI’s cloud. If you need them to stay on your own computer, use a local setup such as Ollama wi
 - [Local LLMs vs ChatGPT Plus](/local-llms/local-llms-vs-chatgpt-plus) -- 3-year cost comparison
-- For everyday writing, summarizing and coding help, open models such as gpt-oss:20b and Qwen3.8 27B run on one consumer machine and cover most tasks. On the hardest reasoning and long-context work, OpenAI’s paid models usually stay ahead. Test your own prompts before cancelling.
+- For everyday writing, summarizing and coding help, open models such as gpt-oss:20b and Qwen3.8 27B run on one consumer machine and, in our judgement, cover most tasks. On the hardest reasoning and long-context work, OpenAI’s paid models usually stay ahead. Test your own prompts before cancelling.
 - gpt-oss:20b (14 GB download, Apache 2.0) is the easiest start on 16 GB of memory. qwen3.8:27b (18–19 GB) adds image input and 256K context. Both run through Ollama and Open WebUI at no cost.
-- Minimum: 8 GB RAM for small 3B models on CPU. Better: 16 GB for gpt-oss:20b. Best: about 24 GB of GPU memory for Qwen3.8 27B, or 32 GB of unified memory on a Mac (macOS reserves about 8 GB). Apple Silicon Macs use unified memory and handle these models well.
+- Minimum: 8 GB RAM for small 3B models on CPU. Better: 16 GB for gpt-oss:20b. Best: about 24 GB of GPU memory for Qwen3.8 27B, or 32 GB of unified memory on a Mac (we budget about 8 GB of it for macOS and apps). Apple Silicon Macs use unified memory and, in our judgement, handle these models well.
 - Is the free ChatGPT plan enough instead of Plus?
 - It can be for occasional use: OpenAI’s plan page lists unlimited GPT-6 text chats (subject to abuse safeguards) and limited uploads, images, voice and deep research. Your prompts are still processed in OpenAI’s cloud. If you need them to stay on your own computer, use a local setup such as Ollama wi
 - ChatGPT Plus Alternative: kostenlos und lokal (2026)
@@ -44,7 +46,7 @@
 - Open-Source-ChatGPT-Alternativen führen KI-Sprachmodelle auf dem eigenen Computer oder in einem kostenlosen Cloud-Tarif aus, statt 23 €/Monat an OpenAI zu zahlen.
 - Ollama + Open WebUI: gratis und lokal
 - Alle fünf kosten 0 $ — ChatGPT Plus kostet in Deutschland 23 €/Monat (276 €/Jahr)
-- Die wichtigsten Unterschiede für Umsteiger von ChatGPT Plus. Vier der fünf Lösungen können Modelle vollständig auf dem eigenen Rechner ausführen; Groq ist eine gehostete API. „Beste“ ist auf dieser Seite unsere redaktionelle Einschätzung nach Lizenz, Kosten, Einrichtungsaufwand und Funktionen, kein 
+- Die wichtigsten Unterschiede für Umsteiger von ChatGPT Plus. Vier der fünf Lösungen können Modelle vollständig auf dem eigenen Rechner ausführen; Groq ist eine gehostete API. „Beste“ und „einfachste“ sind auf dieser Seite unsere redaktionelle Einschätzung nach Lizenz, Kosten, Einrichtungsaufwand und
 - gpt-oss, Qwen3.8, jedes Ollama-Modell
 - Lokal mit lokalen Modellen
 - Lokal mit lokalen Modellen
@@ -61,18 +63,20 @@
 - Enthalten (mit Nutzungslimits)
 - Braucht einen Suchanbieter; Anfragen verlassen den Rechner
 - Dein Rechner (mit lokalem Modell)
+- Nach unserer redaktionellen Einschätzung decken zwei offene Modellfamilien die meisten ChatGPT-Plus-Anwendungen auf einem einzelnen Rechner ab. Die Größen sind die Ollama-Downloadgrößen; plane Modellgröße plus Kontextspeicher ein.
 - Passt auf eine 80-GB-GPU, Apache 2.0
 - Text- und Bildeingabe, 1M Kontext, Apache 2.0
 - Mit 16 GB Speicher ist gpt-oss:20b (14 GB Download) der praktische Einstieg. Mit etwa 24 GB bietet qwen3.8:27b (18–19 GB) zusätzlich Bildeingabe und 256K Kontextfenster.
 - Zur Lizenz: Open WebUI nutzt eine eigene Open WebUI License (BSD-3-Basis mit Branding-Klausel, die das Entfernen von Name und Logo ab mehr als 50 Nutzern einschränkt). Der Quellcode ist einsehbar, die Lizenz aber keine von der OSI anerkannte Open-Source-Lizenz. Ollama steht unter MIT.
+- LM Studio ist für private und geschäftliche Nutzung kostenlos, aber Closed-Source-Software und nicht Open Source. Aus unserer Sicht ist es ein bequemer Weg, viele Modelle zu durchsuchen, herunterzuladen und nebeneinander zu vergleichen, bevor du dich festlegst.
 - LM Studio bietet außerdem Bionic an, eine separate Agenten-App mit optionalen Cloud-Tarifen ab 20 $ im Monat. Lokale Modelle in der Desktop-App zu nutzen bleibt kostenlos.
 - Groq stellt offene Modelle wie gpt-oss-120b, gpt-oss-20b und Qwen3.8 27B über eine OpenAI-kompatible API bereit. Es ist eine API, keine Chat-App; kombiniere sie mit Open WebUI oder Jan. Prompts werden in der Cloud verarbeitet, und der Gratis-Tarif ist ratenbegrenzt — prüfe die Limits in deiner Groq-
 - Groq führt Qwen3.8 27B als Preview-Modell: Es ist zum Testen gedacht und kann kurzfristig eingestellt werden.
 - Aktuelle Releases zum Zeitpunkt dieses Updates. Alle fünf Tools hatten in den letzten drei Monaten ein Release oder Aktivität im Repository.
 - [LM Studio](https://lmstudio.ai/changelog/lmstudio-v0.4.31)
-- Für alltägliches Schreiben, Zusammenfassen und Coding-Hilfe laufen offene Modelle wie gpt-oss:20b und Qwen3.8 27B auf einem Verbraucher-Rechner und decken die meisten Aufgaben ab. Bei schwierigstem Reasoning und sehr langen Kontexten liegen die kostenpflichtigen OpenAI-Modelle meist vorn. Teste vor 
+- Für alltägliches Schreiben, Zusammenfassen und Coding-Hilfe laufen offene Modelle wie gpt-oss:20b und Qwen3.8 27B auf einem Verbraucher-Rechner und decken nach unserer Einschätzung die meisten Aufgaben ab. Bei schwierigstem Reasoning und sehr langen Kontexten liegen die kostenpflichtigen OpenAI-Mode
 - gpt-oss:20b (14 GB Download, Apache 2.0) ist mit 16 GB Speicher der leichteste Einstieg. qwen3.8:27b (18–19 GB) bietet zusätzlich Bildeingabe und 256K Kontext. Beide laufen kostenlos über Ollama und Open WebUI.
-- Minimum: 8 GB RAM für kleine 3B-Modelle auf der CPU. Besser: 16 GB für gpt-oss:20b. Optimal: etwa 24 GB GPU-Speicher für Qwen3.8 27B, auf einem Mac 32 GB Unified Memory (macOS belegt etwa 8 GB). Apple-Silicon-Macs nutzen Unified Memory und verarbeiten diese Modelle gut.
+- Minimum: 8 GB RAM für kleine 3B-Modelle auf der CPU. Besser: 16 GB für gpt-oss:20b. Optimal: etwa 24 GB GPU-Speicher für Qwen3.8 27B, auf einem Mac 32 GB Unified Memory (davon rechnen wir etwa 8 GB für macOS und Apps ein). Apple-Silicon-Macs nutzen Unified Memory und verarbeiten diese Modelle nach u
 - Reicht der kostenlose ChatGPT-Tarif statt Plus?
 - Für gelegentliche Nutzung oft ja: Die Tarifseite von OpenAI nennt unbegrenzte GPT-6-Text-Chats (vorbehaltlich Missbrauchsschutz) und begrenzte Uploads, Bilder, Sprachfunktion und Deep Research. Die Prompts werden aber weiter in der Cloud von OpenAI verarbeitet. Sollen sie auf deinem Rechner bleiben,
 - [Welches LLM ist aktuell das beste?](/de/prompt-bites/best-llm-right-now) -- die aktuell besten LLMs
@@ -80,9 +84,9 @@
 - [Bestes Frontend für Ollama?](/de/prompt-bites/best-frontend-for-ollama) -- Ollama-Oberflächen im Überblick
 - [Jan vs LM Studio: Welches ist besser?](/de/prompt-bites/jan-vs-lm-studio) -- Client-Vergleich
 - [Lokale LLMs vs. ChatGPT Plus](/de/local-llms/local-llms-vs-chatgpt-plus) -- Kostenvergleich über 3 Jahre
-- Für alltägliches Schreiben, Zusammenfassen und Coding-Hilfe laufen offene Modelle wie gpt-oss:20b und Qwen3.8 27B auf einem Verbraucher-Rechner und decken die meisten Aufgaben ab. Bei schwierigstem Reasoning und sehr langen Kontexten liegen die kostenpflichtigen OpenAI-Modelle meist vorn. Teste vor 
+- Für alltägliches Schreiben, Zusammenfassen und Coding-Hilfe laufen offene Modelle wie gpt-oss:20b und Qwen3.8 27B auf einem Verbraucher-Rechner und decken nach unserer Einschätzung die meisten Aufgaben ab. Bei schwierigstem Reasoning und sehr langen Kontexten liegen die kostenpflichtigen OpenAI-Mode
 - gpt-oss:20b (14 GB Download, Apache 2.0) ist mit 16 GB Speicher der leichteste Einstieg. qwen3.8:27b (18–19 GB) bietet zusätzlich Bildeingabe und 256K Kontext. Beide laufen kostenlos über Ollama und Open WebUI.
-- Minimum: 8 GB RAM für kleine 3B-Modelle auf der CPU. Besser: 16 GB für gpt-oss:20b. Optimal: etwa 24 GB GPU-Speicher für Qwen3.8 27B, auf einem Mac 32 GB Unified Memory (macOS belegt etwa 8 GB). Apple-Silicon-Macs nutzen Unified Memory und verarbeiten diese Modelle gut.
+- Minimum: 8 GB RAM für kleine 3B-Modelle auf der CPU. Besser: 16 GB für gpt-oss:20b. Optimal: etwa 24 GB GPU-Speicher für Qwen3.8 27B, auf einem Mac 32 GB Unified Memory (davon rechnen wir etwa 8 GB für macOS und Apps ein). Apple-Silicon-Macs nutzen Unified Memory und verarbeiten diese Modelle nach u
 - Reicht der kostenlose ChatGPT-Tarif statt Plus?
 - Für gelegentliche Nutzung oft ja: Die Tarifseite von OpenAI nennt unbegrenzte GPT-6-Text-Chats (vorbehaltlich Missbrauchsschutz) und begrenzte Uploads, Bilder, Sprachfunktion und Deep Research. Die Prompts werden aber weiter in der Cloud von OpenAI verarbeitet. Sollen sie auf deinem Rechner bleiben,
 - Modèles gratuits comme ChatGPT Plus : gpt-oss ou Qwen3.8 en local avec Ollama + Open WebUI, Jan ou LM Studio. 5 options comparées, sans abonnement.
@@ -91,7 +95,7 @@
 - Les alternatives open source à ChatGPT exécutent des modèles de langage sur votre ordinateur ou via une offre cloud gratuite, au lieu de payer 23 €/mois à OpenAI.
 - Ollama + Open WebUI : gratuit, local
 - Les cinq coûtent 0 $ — ChatGPT Plus coûte 23 €/mois (276 €/an) en France
-- Les principales différences pour qui quitte ChatGPT Plus. Quatre des cinq peuvent exécuter les modèles entièrement sur votre machine ; Groq est une API hébergée. Sur cette page, « meilleur » exprime notre avis éditorial (licence, coût, installation, fonctions) et non un résultat de benchmark.
+- Les principales différences pour qui quitte ChatGPT Plus. Quatre des cinq peuvent exécuter les modèles entièrement sur votre machine ; Groq est une API hébergée. Sur cette page, « meilleur » et « le plus simple » expriment notre avis éditorial (licence, coût, installation, fonctions) et non un résul
 - gpt-oss, Qwen3.8, tout modèle Ollama
 - Local avec des modèles locaux
 - Local avec des modèles locaux
@@ -108,18 +112,20 @@
 - Incluse (limites d’usage)
 - Recherche tierce requise ; requêtes hors de la machine
 - Votre ordinateur (avec un modèle local)
+- Selon notre appréciation éditoriale, deux familles de modèles ouverts couvrent la plupart des usages de ChatGPT Plus sur une seule machine. Les tailles sont celles du téléchargement Ollama ; prévoyez la taille du modèle plus la mémoire de contexte.
 - Tient sur un GPU de 80 Go, Apache 2.0
 - Entrée texte + image, contexte 1M, Apache 2.0
 - Avec 16 Go de mémoire, gpt-oss:20b (14 Go à télécharger) est le point de départ réaliste. Avec environ 24 Go, qwen3.8:27b (18–19 Go) ajoute l’entrée image et une fenêtre de contexte de 256K.
 - Licence : Open WebUI utilise sa propre Open WebUI License (base BSD-3 avec une clause de marque qui limite le retrait du nom et du logo au-delà de 50 utilisateurs). Le code est consultable, mais ce n’est pas une licence open source approuvée par l’OSI. Ollama est sous MIT.
+- LM Studio est gratuit pour un usage personnel et professionnel, mais c’est un logiciel à code fermé, pas open source. À nos yeux, c’est un moyen pratique de parcourir, télécharger et comparer plusieurs modèles avant de choisir une installation.
 - LM Studio propose aussi Bionic, une application d’agent distincte avec des offres cloud payantes en option à partir de 20 $ par mois. L’exécution de modèles locaux dans l’application de bureau reste gratuite.
 - Groq sert des modèles ouverts comme gpt-oss-120b, gpt-oss-20b et Qwen3.8 27B via une API compatible OpenAI. C’est une API, pas une application de chat : associez-la à Open WebUI ou Jan. Les prompts sont traités dans le cloud et l’offre gratuite est limitée en débit — vérifiez les limites dans votre 
 - Groq classe Qwen3.8 27B parmi les modèles en préversion : destiné à l’évaluation, il peut être retiré à bref délai.
 - Dernières versions au moment de cette mise à jour. Les cinq outils ont eu une version ou une activité sur leur dépôt au cours des trois derniers mois.
 - [LM Studio](https://lmstudio.ai/changelog/lmstudio-v0.4.31)
-- Pour la rédaction, le résumé et l’aide au code au quotidien, des modèles ouverts comme gpt-oss:20b et Qwen3.8 27B tournent sur une machine grand public et couvrent la plupart des tâches. Sur le raisonnement le plus difficile et les très longs contextes, les modèles payants d’OpenAI restent généralem
+- Pour la rédaction, le résumé et l’aide au code au quotidien, des modèles ouverts comme gpt-oss:20b et Qwen3.8 27B tournent sur une machine grand public et couvrent, à notre avis, la plupart des tâches. Sur le raisonnement le plus difficile et les très longs contextes, les modèles payants d’OpenAI re
 - gpt-oss:20b (14 Go à télécharger, Apache 2.0) est le départ le plus simple avec 16 Go de mémoire. qwen3.8:27b (18–19 Go) ajoute l’entrée image et un contexte de 256K. Les deux fonctionnent gratuitement via Ollama et Open WebUI.
-- Minimum : 8 Go de RAM pour de petits modèles 3B sur CPU. Mieux : 16 Go pour gpt-oss:20b. Idéal : environ 24 Go de mémoire GPU pour Qwen3.8 27B, ou 32 Go de mémoire unifiée sur un Mac (macOS en réserve environ 8 Go). Les Mac Apple Silicon utilisent la mémoire unifiée et gèrent bien ces modèles.
+- Minimum : 8 Go de RAM pour de petits modèles 3B sur CPU. Mieux : 16 Go pour gpt-oss:20b. Idéal : environ 24 Go de mémoire GPU pour Qwen3.8 27B, ou 32 Go de mémoire unifiée sur un Mac (nous en prévoyons environ 8 Go pour macOS et les applications). Les Mac Apple Silicon utilisent la mémoire unifiée e
 - L’offre gratuite de ChatGPT suffit-elle à la place de Plus ?
 - Souvent oui pour un usage occasionnel : la page des offres d’OpenAI annonce des conversations textuelles GPT-6 illimitées (sous réserve de protections contre les abus) et des envois, images, voix et recherche approfondie limités. Vos prompts restent toutefois traités dans le cloud d’OpenAI. S’ils do
 - [Quel est le meilleur LLM en ce moment ?](/fr/prompt-bites/best-llm-right-now) -- les meilleurs LLMs actuels
@@ -127,32 +133,34 @@
 - [Meilleur frontend pour Ollama ?](/fr/prompt-bites/best-frontend-for-ollama) -- guide des interfaces Ollama
 - [Jan vs LM Studio : lequel est le meilleur ?](/fr/prompt-bites/jan-vs-lm-studio) -- comparatif des clients
 - [LLMs locaux vs ChatGPT Plus](/fr/local-llms/local-llms-vs-chatgpt-plus) -- coût sur 3 ans
-- Pour la rédaction, le résumé et l’aide au code au quotidien, des modèles ouverts comme gpt-oss:20b et Qwen3.8 27B tournent sur une machine grand public et couvrent la plupart des tâches. Sur le raisonnement le plus difficile et les très longs contextes, les modèles payants d’OpenAI restent généralem
+- Pour la rédaction, le résumé et l’aide au code au quotidien, des modèles ouverts comme gpt-oss:20b et Qwen3.8 27B tournent sur une machine grand public et couvrent, à notre avis, la plupart des tâches. Sur le raisonnement le plus difficile et les très longs contextes, les modèles payants d’OpenAI re
 - gpt-oss:20b (14 Go à télécharger, Apache 2.0) est le départ le plus simple avec 16 Go de mémoire. qwen3.8:27b (18–19 Go) ajoute l’entrée image et un contexte de 256K. Les deux fonctionnent gratuitement via Ollama et Open WebUI.
-- Minimum : 8 Go de RAM pour de petits modèles 3B sur CPU. Mieux : 16 Go pour gpt-oss:20b. Idéal : environ 24 Go de mémoire GPU pour Qwen3.8 27B, ou 32 Go de mémoire unifiée sur un Mac (macOS en réserve environ 8 Go). Les Mac Apple Silicon utilisent la mémoire unifiée et gèrent bien ces modèles.
+- Minimum : 8 Go de RAM pour de petits modèles 3B sur CPU. Mieux : 16 Go pour gpt-oss:20b. Idéal : environ 24 Go de mémoire GPU pour Qwen3.8 27B, ou 32 Go de mémoire unifiée sur un Mac (nous en prévoyons environ 8 Go pour macOS et les applications). Les Mac Apple Silicon utilisent la mémoire unifiée e
 - L’offre gratuite de ChatGPT suffit-elle à la place de Plus ?
 - Souvent oui pour un usage occasionnel : la page des offres d’OpenAI annonce des conversations textuelles GPT-6 illimitées (sous réserve de protections contre les abus) et des envois, images, voix et recherche approfondie limités. Vos prompts restent toutefois traités dans le cloud d’OpenAI. S’ils do
 - ChatGPT Plusのような無料の言語モデル。gpt-ossやQwen3.8をOllama+Open WebUI、Jan、LM Studioでローカル実行。5つの代替を比較、月額不要。
 - **ChatGPT Plusの無料ローカル代替として当サイトが選ぶのはOllama + Open WebUIです。gpt-ossやQwen3.8を自分のPCで実行でき、月額は不要です。**
 - 2026年のChatGPT Plusの無料ローカル代替として当サイトが選ぶのはOllama + Open WebUIで、gpt-ossやQwen3.8などのオープンモデルを実行できます。
 - Ollama + Open WebUI：無料・ローカル
-- ChatGPT Plusから乗り換える人向けの主な違い。5つのうち4つはモデルを自分のマシンだけで実行でき、GroqはホストAPIです。このページの「最良」は、ライセンス・費用・導入の手間・機能に基づく当サイトの編集上の判断で、ベンチマーク結果ではありません。
+- ChatGPT Plusから乗り換える人向けの主な違い。5つのうち4つはモデルを自分のマシンだけで実行でき、GroqはホストAPIです。このページの「最良」「最も簡単」は、ライセンス・費用・導入の手間・機能に基づく当サイトの編集上の判断で、ベンチマーク結果ではありません。
 - gpt-oss、Qwen3.8、任意のOllamaモデル
 - gpt-oss-120b、gpt-oss-20b、Qwen3.8 27B
 - Plusを解約しても、OpenAI側で何も使えなくなるわけではありません。ChatGPTの無料プランは、不正利用防止の条件付きでGPT-6の無制限テキストチャットを掲げており、ファイルアップロード、画像生成、音声、詳細なリサーチには制限があります。Plusでは上限が広がり、推論モデルのGPT-6.3が使えます。ローカル構成なら利用上限がなくプロンプトは自分のマシンに残りますが、機能によっては追加の設定が必要です。
 - 検索プロバイダーが必要。検索内容は外部に送信される
+- 編集部の判断では、2つのオープンモデルファミリーで、1台のマシン上のChatGPT Plusの用途の大半をカバーできます。サイズはOllamaのダウンロードサイズで、モデルサイズに加えてコンテキスト用メモリも見込んでください。
 - 80GBのGPU1枚に収まる、Apache 2.0
 - テキスト+画像入力、1Mコンテキスト、Apache 2.0
 - メモリ16GBなら、gpt-oss:20b（ダウンロード14GB）が現実的な出発点です。約24GBあれば、qwen3.8:27b（18〜19GB）で画像入力と256Kのコンテキストウィンドウが加わります。
 - ライセンスについて：Open WebUIは独自のOpen WebUI License（BSD-3ベースで、利用者が50人を超える場合は名称やロゴの削除を制限する条項付き）を採用しています。ソースは公開されていますが、OSIが承認したオープンソースライセンスではありません。OllamaはMITです。
+- LM Studioは個人利用・業務利用ともに無料ですが、オープンソースではなくクローズドソースのソフトウェアです。当サイトの見方では、構成を決める前に多数のモデルを閲覧・ダウンロードして並べて比較するのに便利な方法です。
 - LM Studioには別アプリのエージェント「Bionic」もあり、任意の有料クラウドプランは月額20ドルからです。デスクトップアプリでのローカルモデル実行は引き続き無料です。
 - Groqはgpt-oss-120b、gpt-oss-20bやQwen3.8 27BなどのオープンモデルをOpenAI互換APIで提供します。これはAPIでありチャットアプリではないため、Open WebUIやJanと組み合わせます。プロンプトはクラウドで処理され、無料プランにはレート制限があります。頼る前にGroqコンソールで制限を確認してください。
 - GroqはQwen3.8 27Bをプレビューモデルに分類しています。評価用であり、短い予告期間で提供終了になる可能性があります。
 - この更新時点の最新リリースです。5つのツールすべてで、直近3か月以内にリリースまたはリポジトリの更新がありました。
 - [LM Studio](https://lmstudio.ai/changelog/lmstudio-v0.4.31)
-- 日常的な文章作成、要約、コーディング支援なら、gpt-oss:20bやQwen3.8 27Bなどのオープンモデルが1台の一般的なマシンで動き、大半のタスクをカバーします。最も難しい推論や長大なコンテキストでは、OpenAIの有料モデルが通常は上回ります。解約前に自分のプロンプトで試してください。
+- 日常的な文章作成、要約、コーディング支援なら、gpt-oss:20bやQwen3.8 27Bなどのオープンモデルが1台の一般的なマシンで動き、当サイトの判断では大半のタスクをカバーします。最も難しい推論や長大なコンテキストでは、OpenAIの有料モデルが通常は上回ります。解約前に自分のプロンプトで試してください。
 - gpt-oss:20b（ダウンロード14GB、Apache 2.0）はメモリ16GBで最も始めやすい選択肢です。qwen3.8:27b（18〜19GB）は画像入力と256Kコンテキストが加わります。どちらもOllamaとOpen WebUIで無料で動かせます。
-- 最小：小型の3Bモデルを動かすCPUと8GB RAM。推奨：gpt-oss:20bに16GB。理想：Qwen3.8 27Bに約24GBのGPUメモリ、Macならユニファイドメモリ32GB（macOSが約8GBを使用）。Apple SiliconのMacはユニファイドメモリを使い、これらのモデルをうまく処理できます。
+- 最小：小型の3Bモデルを動かすCPUと8GB RAM。推奨：gpt-oss:20bに16GB。理想：Qwen3.8 27Bに約24GBのGPUメモリ、Macならユニファイドメモリ32GB（うち約8GBはmacOSとアプリ用として見込んでいます）。Apple SiliconのMacはユニファイドメモリを使い、当サイトの判断ではこれらのモデルをうまく処理できます。
 - Plusの代わりにChatGPTの無料プランで足りますか？
 - たまに使う程度なら足りる場合があります。OpenAIのプランページは、不正利用防止の条件付きでGPT-6の無制限テキストチャットと、制限付きのアップロード、画像、音声、詳細なリサーチを掲げています。ただしプロンプトはOpenAIのクラウドで処理されます。自分のパソコンに留めたい場合は、OllamaとOpen WebUIなどのローカル構成を使ってください。
 - [現在最良のLLMは何ですか？](/ja/prompt-bites/best-llm-right-now) -- 現時点の主要LLM
@@ -160,9 +168,9 @@
 - [Ollamaに最適なフロントエンドは？](/ja/prompt-bites/best-frontend-for-ollama) -- OllamaのUIガイド
 - [Jan vs LM Studio：どちらが優れていますか？](/ja/prompt-bites/jan-vs-lm-studio) -- クライアント比較
 - [ローカルLLMとChatGPT Plusの比較](/ja/local-llms/local-llms-vs-chatgpt-plus) -- 3年間のコスト
-- 日常的な文章作成、要約、コーディング支援なら、gpt-oss:20bやQwen3.8 27Bなどのオープンモデルが1台の一般的なマシンで動き、大半のタスクをカバーします。最も難しい推論や長大なコンテキストでは、OpenAIの有料モデルが通常は上回ります。解約前に自分のプロンプトで試してください。
+- 日常的な文章作成、要約、コーディング支援なら、gpt-oss:20bやQwen3.8 27Bなどのオープンモデルが1台の一般的なマシンで動き、当サイトの判断では大半のタスクをカバーします。最も難しい推論や長大なコンテキストでは、OpenAIの有料モデルが通常は上回ります。解約前に自分のプロンプトで試してください。
 - gpt-oss:20b（ダウンロード14GB、Apache 2.0）はメモリ16GBで最も始めやすい選択肢です。qwen3.8:27b（18〜19GB）は画像入力と256Kコンテキストが加わります。どちらもOllamaとOpen WebUIで無料で動かせます。
-- 最小：小型の3Bモデルを動かすCPUと8GB RAM。推奨：gpt-oss:20bに16GB。理想：Qwen3.8 27Bに約24GBのGPUメモリ、Macならユニファイドメモリ32GB（macOSが約8GBを使用）。Apple SiliconのMacはユニファイドメモリを使い、これらのモデルをうまく処理できます。
+- 最小：小型の3Bモデルを動かすCPUと8GB RAM。推奨：gpt-oss:20bに16GB。理想：Qwen3.8 27Bに約24GBのGPUメモリ、Macならユニファイドメモリ32GB（うち約8GBはmacOSとアプリ用として見込んでいます）。Apple SiliconのMacはユニファイドメモリを使い、当サイトの判断ではこれらのモデルをうまく処理できます。
 - Plusの代わりにChatGPTの無料プランで足りますか？
 - たまに使う程度なら足りる場合があります。OpenAIのプランページは、不正利用防止の条件付きでGPT-6の無制限テキストチャットと、制限付きのアップロード、画像、音声、詳細なリサーチを掲げています。ただしプロンプトはOpenAIのクラウドで処理されます。自分のパソコンに留めたい場合は、OllamaとOpen WebUIなどのローカル構成を使ってください。
 - Modelos de lenguaje gratis como ChatGPT Plus: gpt-oss o Qwen3.8 en local con Ollama + Open WebUI, Jan o LM Studio. Compara 5 opciones, sin suscripción.
@@ -171,7 +179,7 @@
 - Las alternativas open source a ChatGPT ejecutan modelos de lenguaje en tu ordenador o en un plan de nube gratuito, en lugar de pagar la suscripción Plus a OpenAI.
 - Ollama + Open WebUI: gratis y local
 - Las cinco cuestan 0 $; ChatGPT Plus cuesta 23 €/mes en España y 20 $/mes en EE. UU.
-- Diferencias clave para quien deja ChatGPT Plus. Cuatro de las cinco pueden ejecutar modelos por completo en tu equipo; Groq es una API alojada. En esta página, «mejor» es nuestra valoración editorial según licencia, coste, instalación y funciones, no el resultado de un benchmark.
+- Diferencias clave para quien deja ChatGPT Plus. Cuatro de las cinco pueden ejecutar modelos por completo en tu equipo; Groq es una API alojada. En esta página, «mejor» y «más fácil» son nuestra valoración editorial según licencia, coste, instalación y funciones, no el resultado de un benchmark.
 - gpt-oss, Qwen3.8, cualquier modelo de Ollama
 - Local con modelos locales
 - Local con modelos locales
@@ -188,18 +196,20 @@
 - Incluida (con límites de uso)
 - Requiere buscador externo; las consultas salen del equipo
 - Tu ordenador (con un modelo local)
+- Según nuestra valoración editorial, dos familias de modelos abiertos cubren la mayoría de los usos de ChatGPT Plus en un solo equipo. Los tamaños son los de descarga de Ollama; cuenta el tamaño del modelo más la memoria de contexto.
 - Cabe en una GPU de 80 GB, Apache 2.0
 - Entrada de texto e imagen, contexto 1M, Apache 2.0
 - Con 16 GB de memoria, gpt-oss:20b (14 GB de descarga) es el punto de partida práctico. Con unos 24 GB, qwen3.8:27b (18–19 GB) añade entrada de imagen y una ventana de contexto de 256K.
 - Sobre la licencia: Open WebUI usa su propia Open WebUI License (basada en BSD-3 con una cláusula de marca que restringe quitar el nombre y el logotipo con más de 50 usuarios). El código es visible, pero no es una licencia open source aprobada por la OSI. Ollama usa MIT.
+- LM Studio es gratis para uso personal y profesional, pero es software de código cerrado, no open source. A nuestro juicio, es una forma cómoda de explorar, descargar y comparar varios modelos antes de decidirte por una configuración.
 - LM Studio también ofrece Bionic, una app de agente independiente con planes en la nube opcionales desde 20 $ al mes. Ejecutar modelos locales en la app de escritorio sigue siendo gratis.
 - Groq sirve modelos abiertos como gpt-oss-120b, gpt-oss-20b y Qwen3.8 27B mediante una API compatible con OpenAI. Es una API, no una app de chat, así que combínala con Open WebUI o Jan. Los prompts se procesan en la nube y el plan gratuito tiene límites de uso: revisa los límites en tu consola de Gro
 - Groq clasifica Qwen3.8 27B como modelo en vista previa: está pensado para evaluación y puede retirarse con poco aviso.
 - Últimas versiones en el momento de esta actualización. Las cinco herramientas tuvieron una versión o actividad en su repositorio en los últimos tres meses.
 - [LM Studio](https://lmstudio.ai/changelog/lmstudio-v0.4.31)
-- Para escribir, resumir y recibir ayuda de programación en el día a día, modelos abiertos como gpt-oss:20b y Qwen3.8 27B funcionan en un equipo doméstico y cubren la mayoría de las tareas. En el razonamiento más difícil y los contextos muy largos, los modelos de pago de OpenAI suelen ir por delante. 
+- Para escribir, resumir y recibir ayuda de programación en el día a día, modelos abiertos como gpt-oss:20b y Qwen3.8 27B funcionan en un equipo doméstico y, a nuestro juicio, cubren la mayoría de las tareas. En el razonamiento más difícil y los contextos muy largos, los modelos de pago de OpenAI suel
 - gpt-oss:20b (14 GB de descarga, Apache 2.0) es el inicio más fácil con 16 GB de memoria. qwen3.8:27b (18–19 GB) añade entrada de imagen y contexto de 256K. Ambos funcionan gratis con Ollama y Open WebUI.
-- Mínimo: 8 GB de RAM para modelos pequeños de 3B en CPU. Mejor: 16 GB para gpt-oss:20b. Óptimo: unos 24 GB de memoria de GPU para Qwen3.8 27B, o 32 GB de memoria unificada en un Mac (macOS reserva unos 8 GB). Los Mac con Apple Silicon usan memoria unificada y manejan bien estos modelos.
+- Mínimo: 8 GB de RAM para modelos pequeños de 3B en CPU. Mejor: 16 GB para gpt-oss:20b. Óptimo: unos 24 GB de memoria de GPU para Qwen3.8 27B, o 32 GB de memoria unificada en un Mac (calculamos unos 8 GB para macOS y las aplicaciones). Los Mac con Apple Silicon usan memoria unificada y, a nuestro jui
 - ¿Basta el plan gratuito de ChatGPT en lugar de Plus?
 - Para un uso ocasional puede bastar: la página de planes de OpenAI anuncia chats de texto ilimitados con GPT-6 (sujetos a medidas contra abusos) y archivos, imágenes, voz e investigación a fondo limitados. Tus prompts se siguen procesando en la nube de OpenAI. Si deben quedarse en tu ordenador, usa u
 - [¿Cuál es el mejor LLM ahora mismo?](/es/prompt-bites/best-llm-right-now) -- los mejores LLM actuales
@@ -207,46 +217,48 @@
 - [¿Mejor frontend para Ollama?](/es/prompt-bites/best-frontend-for-ollama) -- guía de interfaces para Ollama
 - [¿Jan vs LM Studio: cuál es mejor?](/es/prompt-bites/jan-vs-lm-studio) -- comparativa de clientes
 - [LLM locales vs ChatGPT Plus](/es/local-llms/local-llms-vs-chatgpt-plus) -- coste a 3 años
-- Para escribir, resumir y recibir ayuda de programación en el día a día, modelos abiertos como gpt-oss:20b y Qwen3.8 27B funcionan en un equipo doméstico y cubren la mayoría de las tareas. En el razonamiento más difícil y los contextos muy largos, los modelos de pago de OpenAI suelen ir por delante. 
+- Para escribir, resumir y recibir ayuda de programación en el día a día, modelos abiertos como gpt-oss:20b y Qwen3.8 27B funcionan en un equipo doméstico y, a nuestro juicio, cubren la mayoría de las tareas. En el razonamiento más difícil y los contextos muy largos, los modelos de pago de OpenAI suel
 - gpt-oss:20b (14 GB de descarga, Apache 2.0) es el inicio más fácil con 16 GB de memoria. qwen3.8:27b (18–19 GB) añade entrada de imagen y contexto de 256K. Ambos funcionan gratis con Ollama y Open WebUI.
-- Mínimo: 8 GB de RAM para modelos pequeños de 3B en CPU. Mejor: 16 GB para gpt-oss:20b. Óptimo: unos 24 GB de memoria de GPU para Qwen3.8 27B, o 32 GB de memoria unificada en un Mac (macOS reserva unos 8 GB). Los Mac con Apple Silicon usan memoria unificada y manejan bien estos modelos.
+- Mínimo: 8 GB de RAM para modelos pequeños de 3B en CPU. Mejor: 16 GB para gpt-oss:20b. Óptimo: unos 24 GB de memoria de GPU para Qwen3.8 27B, o 32 GB de memoria unificada en un Mac (calculamos unos 8 GB para macOS y las aplicaciones). Los Mac con Apple Silicon usan memoria unificada y, a nuestro jui
 - ¿Basta el plan gratuito de ChatGPT en lugar de Plus?
 - Para un uso ocasional puede bastar: la página de planes de OpenAI anuncia chats de texto ilimitados con GPT-6 (sujetos a medidas contra abusos) y archivos, imágenes, voz e investigación a fondo limitados. Tus prompts se siguen procesando en la nube de OpenAI. Si deben quedarse en tu ordenador, usa u
 - 类似ChatGPT Plus的免费语言模型：用Ollama+Open WebUI、Jan或LM Studio在本地运行gpt-oss和Qwen3.8。对比5种方案，无需订阅。
 - **对于2026年ChatGPT Plus的免费本地替代方案，我们首选Ollama + Open WebUI：gpt-oss、Qwen3.8等开放模型在你自己的硬件上运行，无需订阅。**
 - 对于2026年ChatGPT Plus的免费本地替代，我们首选Ollama搭配Open WebUI，它可运行gpt-oss、Qwen3.8等开放模型。
 - Ollama + Open WebUI：免费、本地运行
-- 从ChatGPT Plus转换时的主要差异。五种方案中有四种可以完全在你自己的机器上运行模型；Groq是托管API。本页的“最佳”是我们基于许可证、费用、安装难度和功能的编辑判断，而非基准测试结果。
+- 从ChatGPT Plus转换时的主要差异。五种方案中有四种可以完全在你自己的机器上运行模型；Groq是托管API。本页的“最佳”和“最简单”是我们基于许可证、费用、安装难度和功能的编辑判断，而非基准测试结果。
 - gpt-oss、Qwen3.8、任意Ollama模型
 - gpt-oss-120b、gpt-oss-20b、Qwen3.8 27B
 - 取消Plus后，在OpenAI那边并不是什么都没有：ChatGPT免费计划标明可无限进行GPT-6文本对话（受防滥用限制），文件上传、图片生成、语音和深度研究则有限额。Plus提供更高限额和GPT-6.3推理模型。本地方案没有用量上限，提示词留在自己的机器上，但部分功能需要额外配置。
+- 按我们的编辑判断，两个开放模型系列可在单台机器上覆盖ChatGPT Plus的大部分用途。下列大小为Ollama下载大小，请按模型大小再加上下文内存来规划。
 - 支持文本和图像输入，1M上下文，Apache 2.0
 - 有16 GB内存时，gpt-oss:20b（下载14 GB）是切实可行的起点。约24 GB时，qwen3.8:27b（18–19 GB）增加图像输入和256K上下文窗口。
 - 关于许可证：Open WebUI使用自有的Open WebUI License（基于BSD-3，附带品牌条款，用户超过50人时限制移除名称和标志）。源代码可见，但它不是OSI认可的开源许可证。Ollama采用MIT。
+- LM Studio对个人和商业使用都免费，但它是闭源软件，不是开源软件。我们认为，在确定方案之前，它是浏览、下载并并排比较多个模型的便捷方式。
 - LM Studio还提供独立的智能体应用Bionic，可选的付费云套餐每月20美元起。在桌面应用中运行本地模型仍然免费。
 - Groq通过OpenAI兼容的API提供gpt-oss-120b、gpt-oss-20b和Qwen3.8 27B等开放模型。它是API而不是聊天应用，需要搭配Open WebUI或Jan使用。提示词在云端处理，免费计划有速率限制，依赖之前请先在Groq控制台查看限额。
 - Groq将Qwen3.8 27B列为预览模型：仅供评估使用，可能在短时间通知后下线。
 - 以下为本次更新时的最新版本。五款工具在最近三个月内都有版本发布或代码仓库活动。
 - [LM Studio](https://lmstudio.ai/changelog/lmstudio-v0.4.31)
-- 对于日常写作、总结和编程辅助，gpt-oss:20b、Qwen3.8 27B等开放模型可在一台消费级机器上运行，覆盖大多数任务。在最困难的推理和超长上下文任务上，OpenAI的付费模型通常仍然领先。取消订阅前请先用自己的提示词测试。
+- 对于日常写作、总结和编程辅助，gpt-oss:20b、Qwen3.8 27B等开放模型可在一台消费级机器上运行，我们认为能覆盖大多数任务。在最困难的推理和超长上下文任务上，OpenAI的付费模型通常仍然领先。取消订阅前请先用自己的提示词测试。
 - gpt-oss:20b（下载14 GB，Apache 2.0）是16 GB内存下最容易上手的选择。qwen3.8:27b（18–19 GB）增加图像输入和256K上下文。两者都可通过Ollama和Open WebUI免费运行。
-- 最低：8 GB内存，用CPU运行小型3B模型。更好：16 GB运行gpt-oss:20b。最佳：约24 GB显存运行Qwen3.8 27B，Mac则需32 GB统一内存（macOS约占用8 GB）。Apple Silicon Mac使用统一内存，能很好地运行这些模型。
+- 最低：8 GB内存，用CPU运行小型3B模型。更好：16 GB运行gpt-oss:20b。最佳：约24 GB显存运行Qwen3.8 27B，Mac则需32 GB统一内存（我们按其中约8 GB留给macOS和应用来估算）。Apple Silicon Mac使用统一内存，我们认为能很好地运行这些模型。
 - 偶尔使用的话可能够用：OpenAI的套餐页面标明GPT-6文本对话无限（受防滥用限制），上传、图片、语音和深度研究有限额。但提示词仍在OpenAI云端处理。如果希望内容留在自己的电脑上，请使用Ollama加Open WebUI这类本地方案。
 - [当前最好的 LLM 是什么？](/zh/prompt-bites/best-llm-right-now) -- 目前的主流模型
 - [目前最佳的Ollama模型是什么？](/zh/prompt-bites/best-ollama-models-right-now) -- Ollama热门模型
 - [Ollama 最佳前端是什么？](/zh/prompt-bites/best-frontend-for-ollama) -- Ollama界面指南
 - [Jan vs LM Studio：哪个更好？](/zh/prompt-bites/jan-vs-lm-studio) -- 客户端对比
 - [本地LLM与ChatGPT Plus对比](/zh/local-llms/local-llms-vs-chatgpt-plus) -- 3年成本
-- 对于日常写作、总结和编程辅助，gpt-oss:20b、Qwen3.8 27B等开放模型可在一台消费级机器上运行，覆盖大多数任务。在最困难的推理和超长上下文任务上，OpenAI的付费模型通常仍然领先。取消订阅前请先用自己的提示词测试。
+- 对于日常写作、总结和编程辅助，gpt-oss:20b、Qwen3.8 27B等开放模型可在一台消费级机器上运行，我们认为能覆盖大多数任务。在最困难的推理和超长上下文任务上，OpenAI的付费模型通常仍然领先。取消订阅前请先用自己的提示词测试。
 - gpt-oss:20b（下载14 GB，Apache 2.0）是16 GB内存下最容易上手的选择。qwen3.8:27b（18–19 GB）增加图像输入和256K上下文。两者都可通过Ollama和Open WebUI免费运行。
-- 最低：8 GB内存，用CPU运行小型3B模型。更好：16 GB运行gpt-oss:20b。最佳：约24 GB显存运行Qwen3.8 27B，Mac则需32 GB统一内存（macOS约占用8 GB）。Apple Silicon Mac使用统一内存，能很好地运行这些模型。
+- 最低：8 GB内存，用CPU运行小型3B模型。更好：16 GB运行gpt-oss:20b。最佳：约24 GB显存运行Qwen3.8 27B，Mac则需32 GB统一内存（我们按其中约8 GB留给macOS和应用来估算）。Apple Silicon Mac使用统一内存，我们认为能很好地运行这些模型。
 - 偶尔使用的话可能够用：OpenAI的套餐页面标明GPT-6文本对话无限（受防滥用限制），上传、图片、语音和深度研究有限额。但提示词仍在OpenAI云端处理。如果希望内容留在自己的电脑上，请使用Ollama加Open WebUI这类本地方案。
 - Alternativas gratuitas e open source ao ChatGPT Plus 2026
 - Modelos gratuitos como o ChatGPT Plus: rode gpt-oss ou Qwen3.8 localmente com Ollama + Open WebUI, Jan ou LM Studio. 5 opções comparadas, sem assinatura.
 - **Nossa alternativa local e gratuita ao ChatGPT Plus é Ollama + Open WebUI: modelos como gpt-oss e Qwen3.8 rodam no seu próprio hardware, sem assinatura.**
 - Nossa escolha de alternativa local e gratuita ao ChatGPT Plus em 2026 é o Ollama com Open WebUI, capaz de rodar modelos abertos como gpt-oss e Qwen3.8.
 - Ollama + Open WebUI: grátis e local
-- Principais diferenças para quem está saindo do ChatGPT Plus. Quatro das cinco podem rodar modelos inteiramente na sua máquina; a Groq é uma API hospedada. Nesta página, “melhor” é nossa avaliação editorial por licença, custo, configuração e recursos, não o resultado de um benchmark.
+- Principais diferenças para quem está saindo do ChatGPT Plus. Quatro das cinco podem rodar modelos inteiramente na sua máquina; a Groq é uma API hospedada. Nesta página, “melhor” e “mais fácil” são nossa avaliação editorial por licença, custo, configuração e recursos, não o resultado de um benchmark.
 - gpt-oss, Qwen3.8, qualquer modelo do Ollama
 - gpt-oss-120b, gpt-oss-20b, Qwen3.8 27B
 - O que você perde ao sair do ChatGPT Plus
@@ -259,18 +271,20 @@
 - Incluída (com limites de uso)
 - Exige um provedor de busca; as consultas saem da máquina
 - Seu computador (com um modelo local)
+- Na nossa avaliação editorial, duas famílias de modelos abertos cobrem a maioria dos usos do ChatGPT Plus em uma única máquina. Os tamanhos são os de download do Ollama; considere o tamanho do modelo mais a memória de contexto.
 - Cabe em uma GPU de 80 GB, Apache 2.0
 - Entrada de texto e imagem, contexto 1M, Apache 2.0
 - Com 16 GB de memória, o gpt-oss:20b (14 GB de download) é o ponto de partida prático. Com cerca de 24 GB, o qwen3.8:27b (18–19 GB) adiciona entrada de imagem e janela de contexto de 256K.
 - Sobre a licença: o Open WebUI usa a própria Open WebUI License (baseada na BSD-3, com uma cláusula de marca que restringe remover o nome e o logotipo acima de 50 usuários). O código é visível, mas não é uma licença open source aprovada pela OSI. O Ollama usa MIT.
+- O LM Studio é gratuito para uso pessoal e comercial, mas é software de código fechado, não open source. Na nossa avaliação, é uma forma prática de navegar, baixar e comparar vários modelos antes de escolher uma configuração.
 - O LM Studio também oferece o Bionic, um app de agente separado com planos de nuvem opcionais a partir de US$ 20 por mês. Rodar modelos locais no app de desktop continua gratuito.
 - A Groq serve modelos abertos como gpt-oss-120b, gpt-oss-20b e Qwen3.8 27B por uma API compatível com a OpenAI. É uma API, não um app de chat, então combine com Open WebUI ou Jan. Os prompts são processados na nuvem e o plano gratuito tem limites de uso: confira os limites no seu console da Groq ante
 - A Groq lista o Qwen3.8 27B como modelo em prévia: ele serve para avaliação e pode ser descontinuado com pouco aviso.
 - Últimas versões no momento desta atualização. As cinco ferramentas tiveram um lançamento ou atividade no repositório nos últimos três meses.
 - [LM Studio](https://lmstudio.ai/changelog/lmstudio-v0.4.31)
-- Para escrever, resumir e receber ajuda de programação no dia a dia, modelos abertos como gpt-oss:20b e Qwen3.8 27B rodam em uma máquina doméstica e cobrem a maioria das tarefas. No raciocínio mais difícil e em contextos muito longos, os modelos pagos da OpenAI costumam continuar à frente. Teste seus
+- Para escrever, resumir e receber ajuda de programação no dia a dia, modelos abertos como gpt-oss:20b e Qwen3.8 27B rodam em uma máquina doméstica e, na nossa avaliação, cobrem a maioria das tarefas. No raciocínio mais difícil e em contextos muito longos, os modelos pagos da OpenAI costumam continuar
 - O gpt-oss:20b (14 GB de download, Apache 2.0) é o início mais fácil com 16 GB de memória. O qwen3.8:27b (18–19 GB) adiciona entrada de imagem e contexto de 256K. Ambos rodam de graça com Ollama e Open WebUI.
-- Mínimo: 8 GB de RAM para modelos pequenos de 3B na CPU. Melhor: 16 GB para o gpt-oss:20b. Ideal: cerca de 24 GB de memória de GPU para o Qwen3.8 27B, ou 32 GB de memória unificada em um Mac (o macOS reserva cerca de 8 GB). Macs com Apple Silicon usam memória unificada e lidam bem com esses modelos.
+- Mínimo: 8 GB de RAM para modelos pequenos de 3B na CPU. Melhor: 16 GB para o gpt-oss:20b. Ideal: cerca de 24 GB de memória de GPU para o Qwen3.8 27B, ou 32 GB de memória unificada em um Mac (contamos cerca de 8 GB para o macOS e os aplicativos). Macs com Apple Silicon usam memória unificada e, na no
 - O plano gratuito do ChatGPT basta no lugar do Plus?
 - Para uso ocasional, pode bastar: a página de planos da OpenAI anuncia conversas de texto ilimitadas com o GPT-6 (sujeitas a proteções contra abuso) e arquivos, imagens, voz e pesquisa aprofundada limitados. Seus prompts continuam sendo processados na nuvem da OpenAI. Se eles precisam ficar no seu co
 - [Qual é o melhor LLM agora?](/pt/prompt-bites/best-llm-right-now) -- os melhores LLMs atuais
@@ -278,9 +292,9 @@
 - [Melhor frontend para Ollama?](/pt/prompt-bites/best-frontend-for-ollama) -- guia de interfaces para Ollama
 - [Jan vs LM Studio: qual é melhor?](/pt/prompt-bites/jan-vs-lm-studio) -- comparação de clientes
 - [LLMs locais vs ChatGPT Plus](/pt/local-llms/local-llms-vs-chatgpt-plus) -- custo em 3 anos
-- Para escrever, resumir e receber ajuda de programação no dia a dia, modelos abertos como gpt-oss:20b e Qwen3.8 27B rodam em uma máquina doméstica e cobrem a maioria das tarefas. No raciocínio mais difícil e em contextos muito longos, os modelos pagos da OpenAI costumam continuar à frente. Teste seus
+- Para escrever, resumir e receber ajuda de programação no dia a dia, modelos abertos como gpt-oss:20b e Qwen3.8 27B rodam em uma máquina doméstica e, na nossa avaliação, cobrem a maioria das tarefas. No raciocínio mais difícil e em contextos muito longos, os modelos pagos da OpenAI costumam continuar
 - O gpt-oss:20b (14 GB de download, Apache 2.0) é o início mais fácil com 16 GB de memória. O qwen3.8:27b (18–19 GB) adiciona entrada de imagem e contexto de 256K. Ambos rodam de graça com Ollama e Open WebUI.
-- Mínimo: 8 GB de RAM para modelos pequenos de 3B na CPU. Melhor: 16 GB para o gpt-oss:20b. Ideal: cerca de 24 GB de memória de GPU para o Qwen3.8 27B, ou 32 GB de memória unificada em um Mac (o macOS reserva cerca de 8 GB). Macs com Apple Silicon usam memória unificada e lidam bem com esses modelos.
+- Mínimo: 8 GB de RAM para modelos pequenos de 3B na CPU. Melhor: 16 GB para o gpt-oss:20b. Ideal: cerca de 24 GB de memória de GPU para o Qwen3.8 27B, ou 32 GB de memória unificada em um Mac (contamos cerca de 8 GB para o macOS e os aplicativos). Macs com Apple Silicon usam memória unificada e, na no
 - O plano gratuito do ChatGPT basta no lugar do Plus?
 - Para uso ocasional, pode bastar: a página de planos da OpenAI anuncia conversas de texto ilimitadas com o GPT-6 (sujeitas a proteções contra abuso) e arquivos, imagens, voz e pesquisa aprofundada limitados. Seus prompts continuam sendo processados na nuvem da OpenAI. Se eles precisam ficar no seu co
 - أفضل بدائل مجانية ومحلية لـ⁨ChatGPT Plus 2026⁩
@@ -288,7 +302,7 @@
 - **اختيارنا لبديل محلي مجاني لـChatGPT Plus في 2026 هو Ollama + Open WebUI: يشغّل نماذج مفتوحة مثل gpt-oss وQwen3.8 على جهازك الخاص، دون أي اشتراك.**
 - اختيارنا لبديل محلي مجاني لـChatGPT Plus في 2026 هو Ollama مع Open WebUI، القادر على تشغيل نماذج مفتوحة مثل gpt-oss وQwen3.8.
 - Ollama + Open WebUI: محلي ومجاني
-- أهم الفروق لمن ينتقل من ChatGPT Plus. أربعة من الخمسة يمكنها تشغيل النماذج بالكامل على جهازك؛ أما Groq فهي واجهة API مستضافة. وصف «الأفضل» في هذه الصفحة هو تقييمنا التحريري وفق الترخيص والتكلفة وسهولة الإعداد والميزات، وليس نتيجة اختبار معياري.
+- أهم الفروق لمن ينتقل من ChatGPT Plus. أربعة من الخمسة يمكنها تشغيل النماذج بالكامل على جهازك؛ أما Groq فهي واجهة API مستضافة. وصفا «الأفضل» و«الأسهل» في هذه الصفحة هما تقييمنا التحريري وفق الترخيص والتكلفة وسهولة الإعداد والميزات، وليس نتيجة اختبار معياري.
 - gpt-oss وQwen3.8 وأي نموذج Ollama
 - gpt-oss-120b، gpt-oss-20b وQwen3.8 27B
 - ما تتخلى عنه عند ترك ChatGPT Plus
@@ -300,18 +314,20 @@
 - متاحة بعد إعداد محركات الصوت
 - متاح (ضمن حدود الاستخدام)
 - يحتاج مزود بحث؛ وتغادر الاستعلامات جهازك
+- في تقديرنا التحريري، تغطي عائلتان من النماذج المفتوحة معظم استخدامات ChatGPT Plus على جهاز واحد. الأحجام أدناه هي أحجام تنزيل Ollama؛ احسب حجم النموذج مضافاً إليه ذاكرة السياق.
 - يتسع له معالج رسوميات واحد بسعة 80 GB، ترخيص Apache 2.0
 - إدخال نص وصورة، سياق 1M، Apache 2.0
 - مع ذاكرة 16 GB يكون gpt-oss:20b (تنزيل 14 GB) نقطة انطلاق عملية. ومع نحو 24 GB يضيف qwen3.8:27b (18–19 GB) إدخال الصور ونافذة سياق 256K.
 - عن الترخيص: يستخدم Open WebUI ترخيصه الخاص Open WebUI License (مبني على BSD-3 مع بند للعلامة التجارية يقيّد إزالة الاسم والشعار عند تجاوز 50 مستخدماً). الشيفرة متاحة للاطلاع، لكنه ليس ترخيص مصدر مفتوح معتمداً من OSI. أما Ollama فبترخيص MIT.
+- LM Studio مجاني للاستخدام الشخصي والتجاري، لكنه برنامج مغلق المصدر وليس مفتوح المصدر. وهو في تقديرنا طريقة مريحة لتصفح عدة نماذج وتنزيلها ومقارنتها جنباً إلى جنب قبل اختيار الإعداد النهائي.
 - يقدم LM Studio أيضاً Bionic، وهو تطبيق وكيل منفصل مع خطط سحابية مدفوعة اختيارية تبدأ من 20 دولاراً شهرياً. ويظل تشغيل النماذج المحلية في تطبيق سطح المكتب مجانياً.
 - تقدم Groq نماذج مفتوحة مثل gpt-oss-120b وgpt-oss-20b وQwen3.8 27B عبر واجهة API متوافقة مع OpenAI. هي واجهة API وليست تطبيق محادثة، لذا استخدمها مع Open WebUI أو Jan. تُعالج الموجهات في السحابة، والخطة المجانية محدودة المعدل، فتحقق من الحدود في لوحة Groq قبل الاعتماد عليها.
 - تصنّف Groq نموذج Qwen3.8 27B نموذجاً تجريبياً: هو مخصص للتقييم وقد يُوقَف خلال مهلة قصيرة.
 - أحدث الإصدارات وقت هذا التحديث. شهدت الأدوات الخمس كلها إصداراً أو نشاطاً في المستودع خلال الأشهر الثلاثة الأخيرة.
 - [LM Studio](https://lmstudio.ai/changelog/lmstudio-v0.4.31)
-- في الكتابة والتلخيص ومساعدة البرمجة اليومية، تعمل نماذج مفتوحة مثل gpt-oss:20b وQwen3.8 27B على جهاز استهلاكي واحد وتغطي معظم المهام. أما في الاستدلال الأصعب والسياقات الطويلة جداً فتتقدم نماذج OpenAI المدفوعة عادةً. جرّب موجهاتك قبل إلغاء الاشتراك.
+- في الكتابة والتلخيص ومساعدة البرمجة اليومية، تعمل نماذج مفتوحة مثل gpt-oss:20b وQwen3.8 27B على جهاز استهلاكي واحد، وفي تقديرنا تغطي معظم المهام. أما في الاستدلال الأصعب والسياقات الطويلة جداً فتتقدم نماذج OpenAI المدفوعة عادةً. جرّب موجهاتك قبل إلغاء الاشتراك.
 - يُعد gpt-oss:20b (تنزيل 14 GB، ترخيص Apache 2.0) أسهل بداية بذاكرة 16 GB. ويضيف qwen3.8:27b (18–19 GB) إدخال الصور وسياق 256K. كلاهما يعمل مجاناً عبر Ollama وOpen WebUI.
-- الحد الأدنى: ذاكرة 8 GB لنماذج 3B الصغيرة على المعالج. الأفضل: 16 GB لـgpt-oss:20b. الأمثل: نحو 24 GB من ذاكرة المعالج الرسومي لـQwen3.8 27B، أو 32 GB من الذاكرة الموحدة على جهاز Mac (يحتفظ macOS بنحو 8 GB). أجهزة Mac بمعالجات Apple Silicon تستخدم ذاكرة موحدة وتتعامل جيداً مع هذه النماذج.
+- الحد الأدنى: ذاكرة 8 GB لنماذج 3B الصغيرة على المعالج. الأفضل: 16 GB لـgpt-oss:20b. الأمثل: نحو 24 GB من ذاكرة المعالج الرسومي لـQwen3.8 27B، أو 32 GB من الذاكرة الموحدة على جهاز Mac (نحتسب منها نحو 8 GB لنظام macOS والتطبيقات). أجهزة Mac بمعالجات Apple Silicon تستخدم ذاكرة موحدة، وفي تقديرنا تتعامل
 - هل تكفي خطة ChatGPT المجانية بدلاً من Plus؟
 - قد تكفي للاستخدام المتقطع: تذكر صفحة خطط OpenAI محادثات GPT-6 النصية غير المحدودة (مع ضوابط منع إساءة الاستخدام)، ورفعاً وصوراً وصوتاً وبحثاً متعمقاً بحدود. لكن الموجهات تظل تُعالج في سحابة OpenAI. وإذا أردت بقاءها على حاسوبك فاستخدم إعداداً محلياً مثل Ollama مع Open WebUI.
 - [ما أفضل نموذج لغوي كبير الآن؟](/ar/prompt-bites/best-llm-right-now) -- أفضل النماذج الحالية
@@ -319,33 +335,35 @@
 - [أفضل واجهة أمامية لـ Ollama؟](/ar/prompt-bites/best-frontend-for-ollama) -- دليل واجهات Ollama
 - [Jan مقابل LM Studio: أيهما أفضل؟](/ar/prompt-bites/jan-vs-lm-studio) -- مقارنة التطبيقين
 - [النماذج المحلية مقابل ChatGPT Plus](/ar/local-llms/local-llms-vs-chatgpt-plus) -- تكلفة 3 سنوات
-- في الكتابة والتلخيص ومساعدة البرمجة اليومية، تعمل نماذج مفتوحة مثل gpt-oss:20b وQwen3.8 27B على جهاز استهلاكي واحد وتغطي معظم المهام. أما في الاستدلال الأصعب والسياقات الطويلة جداً فتتقدم نماذج OpenAI المدفوعة عادةً. جرّب موجهاتك قبل إلغاء الاشتراك.
+- في الكتابة والتلخيص ومساعدة البرمجة اليومية، تعمل نماذج مفتوحة مثل gpt-oss:20b وQwen3.8 27B على جهاز استهلاكي واحد، وفي تقديرنا تغطي معظم المهام. أما في الاستدلال الأصعب والسياقات الطويلة جداً فتتقدم نماذج OpenAI المدفوعة عادةً. جرّب موجهاتك قبل إلغاء الاشتراك.
 - يُعد gpt-oss:20b (تنزيل 14 GB، ترخيص Apache 2.0) أسهل بداية بذاكرة 16 GB. ويضيف qwen3.8:27b (18–19 GB) إدخال الصور وسياق 256K. كلاهما يعمل مجاناً عبر Ollama وOpen WebUI.
-- الحد الأدنى: ذاكرة 8 GB لنماذج 3B الصغيرة على المعالج. الأفضل: 16 GB لـgpt-oss:20b. الأمثل: نحو 24 GB من ذاكرة المعالج الرسومي لـQwen3.8 27B، أو 32 GB من الذاكرة الموحدة على جهاز Mac (يحتفظ macOS بنحو 8 GB). أجهزة Mac بمعالجات Apple Silicon تستخدم ذاكرة موحدة وتتعامل جيداً مع هذه النماذج.
+- الحد الأدنى: ذاكرة 8 GB لنماذج 3B الصغيرة على المعالج. الأفضل: 16 GB لـgpt-oss:20b. الأمثل: نحو 24 GB من ذاكرة المعالج الرسومي لـQwen3.8 27B، أو 32 GB من الذاكرة الموحدة على جهاز Mac (نحتسب منها نحو 8 GB لنظام macOS والتطبيقات). أجهزة Mac بمعالجات Apple Silicon تستخدم ذاكرة موحدة، وفي تقديرنا تتعامل
 - هل تكفي خطة ChatGPT المجانية بدلاً من Plus؟
 - قد تكفي للاستخدام المتقطع: تذكر صفحة خطط OpenAI محادثات GPT-6 النصية غير المحدودة (مع ضوابط منع إساءة الاستخدام)، ورفعاً وصوراً وصوتاً وبحثاً متعمقاً بحدود. لكن الموجهات تظل تُعالج في سحابة OpenAI. وإذا أردت بقاءها على حاسوبك فاستخدم إعداداً محلياً مثل Ollama مع Open WebUI.
 - ChatGPT Plus 같은 무료 언어 모델: Ollama+Open WebUI, Jan, LM Studio로 gpt-oss와 Qwen3.8을 로컬에서 실행하세요. 5가지 대안 비교, 구독 불필요.
 - **2026년 ChatGPT Plus의 무료 로컬 대안으로 저희가 고른 것은 Ollama + Open WebUI입니다. gpt-oss, Qwen3.8 같은 오픈 모델이 내 하드웨어에서 실행되며 구독이 필요 없습니다.**
 - 2026년 ChatGPT Plus의 무료 로컬 대안으로 저희가 고른 것은 Ollama + Open WebUI이며, gpt-oss, Qwen3.8 같은 오픈 모델을 실행할 수 있습니다.
 - Ollama + Open WebUI: 무료, 로컬 실행
-- ChatGPT Plus에서 전환하는 사용자를 위한 주요 차이점입니다. 다섯 가지 중 네 가지는 내 기기에서만 모델을 실행할 수 있고, Groq는 호스팅 API입니다. 이 페이지의 ‘최고’는 라이선스, 비용, 설치 난이도, 기능을 기준으로 한 편집부의 판단이며 벤치마크 결과가 아닙니다.
+- ChatGPT Plus에서 전환하는 사용자를 위한 주요 차이점입니다. 다섯 가지 중 네 가지는 내 기기에서만 모델을 실행할 수 있고, Groq는 호스팅 API입니다. 이 페이지의 ‘최고’와 ‘가장 쉬운’은 라이선스, 비용, 설치 난이도, 기능을 기준으로 한 편집부의 판단이며 벤치마크 결과가 아닙니다.
 - gpt-oss, Qwen3.8, 모든 Ollama 모델
 - gpt-oss-120b, gpt-oss-20b, Qwen3.8 27B
 - Plus를 해지해도 OpenAI에서 아무것도 못 쓰는 것은 아닙니다. ChatGPT 무료 플랜은 악용 방지 조건하에 GPT-6 무제한 텍스트 대화를 안내하며, 파일 업로드, 이미지 생성, 음성, 심층 리서치에는 제한이 있습니다. Plus는 더 높은 한도와 GPT-6.3 추론 모델을 제공합니다. 로컬 구성은 사용 한도가 없고 프롬프트가 내 기기에 남지만, 일부 기능은 추가 설정이 필요합니다.
 - 요금제 한도 없음, 속도는 하드웨어에 따라 다름
 - 검색 제공자 설정 필요, 검색어는 외부로 전송됨
+- 편집부 판단으로는, 두 오픈 모델 계열이 한 대의 기기에서 ChatGPT Plus 용도의 대부분을 다룹니다. 아래 크기는 Ollama 다운로드 크기이며, 모델 크기에 컨텍스트용 메모리를 더해 계획하십시오.
 - 80GB GPU 한 장에 적재 가능, Apache 2.0
 - 텍스트+이미지 입력, 1M 컨텍스트, Apache 2.0
 - 메모리 16GB라면 gpt-oss:20b(다운로드 14GB)가 현실적인 출발점입니다. 약 24GB가 있으면 qwen3.8:27b(18–19GB)로 이미지 입력과 256K 컨텍스트 창을 쓸 수 있습니다.
 - 라이선스 참고: Open WebUI는 자체 Open WebUI License(BSD-3 기반이며, 사용자가 50명을 넘으면 이름과 로고 제거를 제한하는 브랜딩 조항 포함)를 사용합니다. 소스는 공개되어 있지만 OSI가 승인한 오픈소스 라이선스는 아닙니다. Ollama는 MIT입니다.
+- LM Studio는 개인과 업무 용도 모두 무료이지만 오픈소스가 아닌 클로즈드 소스 소프트웨어입니다. 저희가 보기에는 구성을 정하기 전에 여러 모델을 탐색하고 내려받아 나란히 비교하기에 편리한 방법입니다.
 - LM Studio는 별도의 에이전트 앱인 Bionic도 제공하며, 선택형 유료 클라우드 요금제는 월 20달러부터입니다. 데스크톱 앱에서 로컬 모델을 실행하는 것은 계속 무료입니다.
 - Groq는 gpt-oss-120b, gpt-oss-20b, Qwen3.8 27B 같은 오픈 모델을 OpenAI 호환 API로 제공합니다. 채팅 앱이 아닌 API이므로 Open WebUI나 Jan과 함께 쓰십시오. 프롬프트는 클라우드에서 처리되며 무료 플랜에는 속도 제한이 있으니, 의존하기 전에 Groq 콘솔에서 한도를 확인하십시오.
 - Groq는 Qwen3.8 27B를 프리뷰 모델로 분류합니다. 평가용이며 짧은 예고 후 중단될 수 있습니다.
 - 이번 업데이트 시점의 최신 릴리스입니다. 다섯 도구 모두 최근 3개월 안에 릴리스 또는 저장소 활동이 있었습니다.
 - [LM Studio](https://lmstudio.ai/changelog/lmstudio-v0.4.31)
-- 일상적인 글쓰기, 요약, 코딩 지원에는 gpt-oss:20b와 Qwen3.8 27B 같은 오픈 모델이 소비자용 기기 한 대에서 실행되며 대부분의 작업을 처리합니다. 가장 어려운 추론과 매우 긴 컨텍스트에서는 OpenAI 유료 모델이 대체로 앞섭니다. 해지 전에 직접 프롬프트로 테스트해 보십시오.
+- 일상적인 글쓰기, 요약, 코딩 지원에는 gpt-oss:20b와 Qwen3.8 27B 같은 오픈 모델이 소비자용 기기 한 대에서 실행되며, 저희 판단으로는 대부분의 작업을 처리합니다. 가장 어려운 추론과 매우 긴 컨텍스트에서는 OpenAI 유료 모델이 대체로 앞섭니다. 해지 전에 직접 프롬프트로 테스트해 보십시오.
 - gpt-oss:20b(다운로드 14GB, Apache 2.0)는 16GB 메모리에서 가장 쉽게 시작할 수 있습니다. qwen3.8:27b(18–19GB)는 이미지 입력과 256K 컨텍스트를 더합니다. 둘 다 Ollama와 Open WebUI로 무료 실행됩니다.
-- 최소: CPU에서 작은 3B 모델을 위한 8GB RAM. 권장: gpt-oss:20b를 위한 16GB. 최적: Qwen3.8 27B를 위한 약 24GB의 GPU 메모리, Mac에서는 통합 메모리 32GB(macOS가 약 8GB 사용). Apple Silicon Mac은 통합 메모리를 사용해 이 모델들을 잘 처리합니다.
+- 최소: CPU에서 작은 3B 모델을 위한 8GB RAM. 권장: gpt-oss:20b를 위한 16GB. 최적: Qwen3.8 27B를 위한 약 24GB의 GPU 메모리, Mac에서는 통합 메모리 32GB(이 중 약 8GB는 macOS와 앱 몫으로 잡습니다). Apple Silicon Mac은 통합 메모리를 사용하며, 저희 판단으로는 이 모델들을 잘 처리합니다.
 - Plus 대신 ChatGPT 무료 플랜으로 충분합니까?
 - 가끔 사용하는 정도라면 충분할 수 있습니다. OpenAI 요금제 페이지는 악용 방지 조건하의 GPT-6 무제한 텍스트 대화와 제한된 업로드, 이미지, 음성, 심층 리서치를 안내합니다. 다만 프롬프트는 여전히 OpenAI 클라우드에서 처리됩니다. 내 컴퓨터에 남겨야 한다면 Ollama와 Open WebUI 같은 로컬 구성을 사용하십시오.
 - [지금 가장 좋은 LLM은 무엇입니까?](/ko/prompt-bites/best-llm-right-now) -- 현재 주요 LLM
@@ -353,9 +371,9 @@
 - [Ollama 최적 프론트엔드는?](/ko/prompt-bites/best-frontend-for-ollama) -- Ollama UI 가이드
 - [Jan vs LM Studio: 어느 쪽이 더 낫습니까?](/ko/prompt-bites/jan-vs-lm-studio) -- 클라이언트 비교
 - [로컬 LLM과 ChatGPT Plus 비교](/ko/local-llms/local-llms-vs-chatgpt-plus) -- 3년 비용
-- 일상적인 글쓰기, 요약, 코딩 지원에는 gpt-oss:20b와 Qwen3.8 27B 같은 오픈 모델이 소비자용 기기 한 대에서 실행되며 대부분의 작업을 처리합니다. 가장 어려운 추론과 매우 긴 컨텍스트에서는 OpenAI 유료 모델이 대체로 앞섭니다. 해지 전에 직접 프롬프트로 테스트해 보십시오.
+- 일상적인 글쓰기, 요약, 코딩 지원에는 gpt-oss:20b와 Qwen3.8 27B 같은 오픈 모델이 소비자용 기기 한 대에서 실행되며, 저희 판단으로는 대부분의 작업을 처리합니다. 가장 어려운 추론과 매우 긴 컨텍스트에서는 OpenAI 유료 모델이 대체로 앞섭니다. 해지 전에 직접 프롬프트로 테스트해 보십시오.
 - gpt-oss:20b(다운로드 14GB, Apache 2.0)는 16GB 메모리에서 가장 쉽게 시작할 수 있습니다. qwen3.8:27b(18–19GB)는 이미지 입력과 256K 컨텍스트를 더합니다. 둘 다 Ollama와 Open WebUI로 무료 실행됩니다.
-- 최소: CPU에서 작은 3B 모델을 위한 8GB RAM. 권장: gpt-oss:20b를 위한 16GB. 최적: Qwen3.8 27B를 위한 약 24GB의 GPU 메모리, Mac에서는 통합 메모리 32GB(macOS가 약 8GB 사용). Apple Silicon Mac은 통합 메모리를 사용해 이 모델들을 잘 처리합니다.
+- 최소: CPU에서 작은 3B 모델을 위한 8GB RAM. 권장: gpt-oss:20b를 위한 16GB. 최적: Qwen3.8 27B를 위한 약 24GB의 GPU 메모리, Mac에서는 통합 메모리 32GB(이 중 약 8GB는 macOS와 앱 몫으로 잡습니다). Apple Silicon Mac은 통합 메모리를 사용하며, 저희 판단으로는 이 모델들을 잘 처리합니다.
 - Plus 대신 ChatGPT 무료 플랜으로 충분합니까?
 - 가끔 사용하는 정도라면 충분할 수 있습니다. OpenAI 요금제 페이지는 악용 방지 조건하의 GPT-6 무제한 텍스트 대화와 제한된 업로드, 이미지, 음성, 심층 리서치를 안내합니다. 다만 프롬프트는 여전히 OpenAI 클라우드에서 처리됩니다. 내 컴퓨터에 남겨야 한다면 Ollama와 Open WebUI 같은 로컬 구성을 사용하십시오.
 
@@ -368,3 +386,4 @@
 - Above-the-fold: shorter leads and first takeaway bullets.
 - Schema and language defects: duplicate FAQ question (same as the quick-answer question) replaced; inline Organization author removed (GEO Rule 50); English related-reading titles on non-EN pages localized.
 - Date fields: dateModified, updatedDate, next_refresh_due, model list.
+- Risk fixes (second round): unsourced "fastest way" (LM Studio), unhedged "cover most use cases/tasks", "macOS reserves about 8 GB" and "handle these models well" reworded as editorial judgement or our own budget figure; "easiest" added to the editorial-judgement sentence.
