@@ -851,3 +851,28 @@
 - ko line 3004: `'[Google Play의 MemoryAI](https://play.google.com/store/apps/details?id=com.ts.memoryai) — ...` — source check date
 - ko line 3005: `'[MemoryAI 웹사이트](https://alessandrofacchini.github.io/memoryai/) — 개발자가 제공하는 영어·이탈리아어 제품 페...` — source: website checked again, description updated
 - ko line 3006: `'[MemoryAI 웹사이트와 개인정보 처리방침](https://alessandrofacchini.github.io/memoryai-privacy/) — 데이터 ...` — source: privacy policy date updated
+
+## 2026-12-18 repetition restructure (all 9 locales): removed or shortened lines, with justification
+
+Reason for all entries: repetition budget (each fact once in the top summary and once in its owning section). Maker quote and testing statements unchanged.
+
+| Removed or shortened | Where the fact still is |
+|---|---|
+| Intro: two-engine clause | What Is MemoryAI (engines) |
+| Quick answer: offline-after-download, optional web search, Android dictation, usage statistics and crash reports | Lead block (download, statistics, crash reports), Features (web search), Get Started (dictation warning), Privacy |
+| Quick answer bullets: Agent Memory, parental controls | Lead block, Features, Kid Mode |
+| TL;DR sentences: Agent Memory, document questions, parental controls, on-phone memory | Lead block, Features, Kid Mode |
+| TL;DR items: developer, platforms | Intro (developer), FAQ (no company), Get It (iOS 16.4, Android 9), FAQ (Mac), Features note (Android extras), unverified list (closed source) |
+| TL;DR callout: source list and check date (testing statement kept) | Intro, Sources |
+| Get It: "source code", "feedback only, no source code", versions note | Unverified list (closed source), TL;DR maintenance (versions and dates) |
+| Features: engines and GGUF import; Android dictation sentence; computer connection in the note | What Is MemoryAI, Get Started, Features item and Privacy |
+| Kid Mode: source list in the lead sentence; statistics wording (hedge kept: collection can continue) | Same section, Privacy |
+| Privacy: policy update date; "closed source"; repeated statistics sentence | Get It table (date), unverified list, list in the same section |
+| Who Should Use It: restated features and strength caveat | Features, Kid Mode limits, unverified list |
+| Unverified list: "closed source" in the traffic item, version numbers, computer connection | Source code item, Get It, Features |
+| Comparison note: "only closed-source app" | Comparison table licences, unverified list |
+| Verdict: restated features, "closed source", "checked in code" | Features, unverified list, Privacy |
+| FAQ: "Can I edit what the AI remembers?", "Can I use my own models?" (no new information) | Features (Agent Memory), Get Started (embedding model), What Is MemoryAI (GGUF, LiteRT models) |
+| FAQ answers: repeated developer name and issue link | Intro, Get It table |
+| Sources: repeated check dates and policy date | Intro (check date), Get It table (policy date) |
+| Twitter and schema descriptions: reworded | Meta description and page body |
