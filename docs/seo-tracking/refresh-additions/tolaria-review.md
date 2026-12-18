@@ -12,17 +12,17 @@
 - This review is based on the website, documentation and GitHub repository, checked on 18 December 2026. PromptQuorum has not installed or benchmarked the app, so speed, stability and AI results are not assessed.
 - **Tolaria is a free download for macOS, Windows and Linux, with a Homebrew cask on macOS; iPhone and iPad are in a public TestFlight beta.**
 - Public beta: [join through TestFlight](https://testflight.apple.com/join/7aPD4GAB); not listed on the App Store when checked
-- No public download found on 18 December 2026, although the repository contains an Android release build and the website has an Android privacy policy
+- No public download found on 18 December 2026, although the repository contains an Android release build setup and the website has an Android privacy policy
 - [tolaria.md/privacy](https://tolaria.md/privacy) covers the Android app only; for the desktop app see the [telemetry design note](https://github.com/refactoringhq/tolaria/blob/main/docs/adr/0016-sentry-posthog-telemetry.md)
 - Version reviewed: stable 2026.12.4, released on 4 December 2026 ([release page](https://github.com/refactoringhq/tolaria/releases/tag/v2026-12-04)); the project was last updated on 18 December 2026, with alpha builds published that day. The desktop app is free and the website describes no paid tier.
 - The README says a vault works completely offline; Git remotes, hosted model providers and update checks need a connection
-- The download page lists no minimum operating-system versions. The README says Windows installers are Authenticode-signed, while the install page says that signing will be added only after certificate provisioning; company-managed devices may need IT approval first. On Linux, the README says the bund
+- The download page lists no minimum operating-system versions. The README says Windows installers are Authenticode-signed, while the install page says that signing will be added only after certificate provisioning; company-managed devices may need IT approval first. PromptQuorum inspected the 2026.12
 - Clone the Getting Started vault for a guided tour, or open an existing folder of Markdown files, such as an Obsidian-style vault.
-- Add a model provider in Settings, or install a supported coding-agent CLI that Tolaria then detects. External tools can be connected through the MCP setup dialog.
+- Add a model provider in Settings, or install a supported coding-agent CLI that Tolaria then detects. External tools can be connected through the MCP setup dialog. MCP setup needs Node.js 18+ or Bun 1+ on your PATH.
 - **Git client.** Commit, push, pull, whole-vault and per-note history, diffs and conflict handling against any remote you connect. An optional AutoGit setting commits and pushes saved changes after a pause or when the app becomes inactive.
 - **Note list views.** Recent stable releases added a Kanban layout (18 November 2026), a Calendar layout (29 November 2026) and pinned views (4 December 2026).
 - **AI agents and models.** The AI panel streams CLI coding agents that the documentation lists as Claude Code, Codex, GitHub Copilot, OpenCode, Pi, Antigravity CLI, Kiro and Hermes Agent, and answers in chat mode from note context through Ollama, LM Studio, OpenAI, Anthropic, Gemini, OpenRouter or an
-- AI is where data can leave the machine. Coding agents run on your computer under their own authentication, a hosted model provider receives the note context you send it, and Ollama or LM Studio keep that context local. Provider API keys are not stored in vault settings; you save them on the device o
+- AI is where data can leave the machine. Coding agents run on your computer under their own authentication, a hosted model provider receives the note context you send it, and Ollama or LM Studio keep that context local when both the endpoint and the model are local. Coding agents such as Claude Code 
 - Other connections exist too. By default the desktop app checks the project\'s update feed on GitHub for new versions, which you can turn off in Settings, and remote images in pasted web content are downloaded into the vault\'s attachments folder.
 - These are the project\'s declarations and observations from its source code, not audit results; PromptQuorum did not inspect network traffic. The website\'s [privacy policy](https://tolaria.md/privacy), last updated on 15 December 2026, covers only the Android app; no desktop policy was found, and t
 - **Mobile apps.** The iPhone and iPad beta was not tried, the documentation lists its feature set only briefly, and no public Android download was found.
@@ -31,6 +31,7 @@
 - macOS, Windows, Linux, iOS, Android
 - Free to use, optional paid sync and publishing / not open source
 - Also stores notes as local Markdown files and has a large plugin catalogue; Tolaria is AGPL-licensed and builds Git and agent access into the app
+- Docker server; macOS, Windows, Linux, Android
 - SiYuan and Blinko are in the PromptQuorum directory. Obsidian\'s pricing page lists Sync from 4 US dollars per user and month, billed annually (checked 18 December 2026). Confirm each app\'s current price, license and platforms with its maker.
 - Stable is promoted manually and is the channel the download page points to; Alpha follows every push to the main branch, so it gets features earlier but can be rougher. Several alpha builds were published on 18 December 2026 alone, and the documentation advises committing or pushing vault changes be
 - Is there a mobile or Android app?
@@ -60,17 +61,17 @@
 - Diese Rezension basiert auf Website, Dokumentation und GitHub-Repository, geprüft am 18. Dezember 2026. PromptQuorum hat die App weder installiert noch gemessen; Geschwindigkeit, Stabilität und KI-Ergebnisse werden daher nicht bewertet.
 - **Tolaria ist ein kostenloser Download für macOS, Windows und Linux, auf macOS auch als Homebrew-Cask; iPhone und iPad befinden sich in einer öffentlichen TestFlight-Beta.**
 - Öffentliche Beta: [über TestFlight beitreten](https://testflight.apple.com/join/7aPD4GAB); bei der Prüfung nicht im App Store gelistet
-- Am 18. Dezember 2026 wurde kein öffentlicher Download gefunden, obwohl das Repository einen Android-Release-Build enthält und die Website eine Datenschutzerklärung für Android hat
+- Am 18. Dezember 2026 wurde kein öffentlicher Download gefunden, obwohl das Repository eine Konfiguration für Android-Release-Builds enthält und die Website eine Datenschutzerklärung für Android hat
 - [tolaria.md/privacy](https://tolaria.md/privacy) gilt nur für die Android-App; für die Desktop-App siehe die [Telemetrie-Entwurfsnotiz](https://github.com/refactoringhq/tolaria/blob/main/docs/adr/0016-sentry-posthog-telemetry.md)
 - Geprüfte Version: Stable 2026.12.4, veröffentlicht am 4. Dezember 2026 ([Release-Seite](https://github.com/refactoringhq/tolaria/releases/tag/v2026-12-04)); das Projekt wurde zuletzt am 18. Dezember 2026 aktualisiert, an diesem Tag erschienen Alpha-Builds. Die Desktop-App ist kostenlos, und die Webs
 - Laut README funktioniert ein Vault vollständig offline; Git-Remotes, gehostete Modellanbieter und die Update-Prüfung brauchen eine Verbindung
 - Die Download-Seite nennt keine Mindestversionen der Betriebssysteme. Laut README sind die Windows-Installer per Authenticode signiert, die Installationsseite sagt dagegen, diese Signatur werde nach der Zertifikatsbeschaffung noch ergänzt; auf firmenverwalteten Geräten kann zuvor eine Freigabe durch 
 - Klonen Sie den Getting-Started-Vault für eine geführte Tour oder öffnen Sie einen vorhandenen Ordner mit Markdown-Dateien, etwa einen Vault im Obsidian-Stil.
-- Richten Sie in den Einstellungen einen Modellanbieter ein oder installieren Sie ein unterstütztes Coding-Agent-CLI, das Tolaria dann erkennt. Externe Werkzeuge lassen sich über den MCP-Einrichtungsdialog anbinden.
+- Richten Sie in den Einstellungen einen Modellanbieter ein oder installieren Sie ein unterstütztes Coding-Agent-CLI, das Tolaria dann erkennt. Externe Werkzeuge lassen sich über den MCP-Einrichtungsdialog anbinden. Die MCP-Einrichtung braucht Node.js 18+ oder Bun 1+ im PATH.
 - **Git-Client.** Commit, Push, Pull, Verlauf für den ganzen Vault und je Notiz, Diffs und Konfliktbehandlung gegenüber jedem Remote, das Sie verbinden. Eine optionale Einstellung AutoGit committet und pusht gespeicherte Änderungen nach einer Pause oder wenn die App inaktiv wird.
 - **Ansichten der Notizliste.** Neuere Stable-Versionen brachten ein Kanban-Layout (18. November 2026), ein Kalender-Layout (29. November 2026) und angeheftete Ansichten (4. Dezember 2026).
 - **KI-Agenten und Modelle.** Das KI-Panel streamt CLI-Coding-Agenten, die die Dokumentation als Claude Code, Codex, GitHub Copilot, OpenCode, Pi, Antigravity CLI, Kiro und Hermes Agent aufführt, und antwortet im Chat-Modus aus dem Notizkontext über Ollama, LM Studio, OpenAI, Anthropic, Gemini, OpenRo
-- Bei der KI können Daten den Rechner verlassen. Coding-Agenten laufen auf Ihrem Computer mit ihrer eigenen Authentifizierung, ein gehosteter Modellanbieter erhält den Notizkontext, den Sie ihm senden, und Ollama oder LM Studio halten diesen Kontext lokal. API-Schlüssel der Anbieter werden nicht in de
+- Bei der KI können Daten den Rechner verlassen. Coding-Agenten laufen auf Ihrem Computer mit ihrer eigenen Authentifizierung, ein gehosteter Modellanbieter erhält den Notizkontext, den Sie ihm senden, und Ollama oder LM Studio halten diesen Kontext lokal, wenn Endpunkt und Modell lokal sind. Coding-A
 - Es gibt weitere Verbindungen. Standardmäßig prüft die Desktop-App den Update-Feed des Projekts auf GitHub auf neue Versionen, was sich in den Einstellungen abschalten lässt, und entfernte Bilder in eingefügten Webinhalten werden in den Anhänge-Ordner des Vaults heruntergeladen.
 - Dies sind Angaben des Projekts und Beobachtungen aus dem Quellcode, keine Prüfergebnisse; PromptQuorum hat den Netzwerkverkehr nicht untersucht. Die [Datenschutzerklärung](https://tolaria.md/privacy) der Website, zuletzt aktualisiert am 15. Dezember 2026, gilt nur für die Android-App; eine Erklärung
 - **Mobile Apps.** Die Beta für iPhone und iPad wurde nicht ausprobiert, die Dokumentation beschreibt den Funktionsumfang nur knapp, und ein öffentlicher Android-Download wurde nicht gefunden.
@@ -79,6 +80,7 @@
 - macOS, Windows, Linux, iOS, Android
 - Kostenlos nutzbar, Sync und Publish optional kostenpflichtig / nicht quelloffen
 - Speichert Notizen ebenfalls als lokale Markdown-Dateien und hat einen großen Plugin-Katalog; Tolaria steht unter AGPL und bringt Git und Agenten-Zugriff in der App mit
+- Docker-Server; macOS, Windows, Linux, Android
 - SiYuan und Blinko stehen im PromptQuorum-Verzeichnis. Laut Preisseite kostet Obsidian Sync ab 4 US-Dollar je Nutzer und Monat bei jährlicher Abrechnung (geprüft am 18. Dezember 2026). Prüfen Sie Preis, Lizenz und Plattformen jeder App beim Hersteller.
 - Stable wird manuell freigegeben und ist der Kanal, auf den die Download-Seite verweist; Alpha folgt jedem Push auf den Hauptzweig, erhält Funktionen früher, kann aber unausgereifter sein. Allein am 18. Dezember 2026 erschienen mehrere Alpha-Builds, und die Dokumentation rät, Vault-Änderungen vor ein
 - Gibt es eine mobile App oder eine Android-App?
@@ -106,17 +108,17 @@
 - Esta reseña se basa en el sitio web, la documentación y el repositorio de GitHub, consultados el 18 de diciembre de 2026. PromptQuorum no ha instalado ni medido la aplicación, así que no se evalúan la velocidad, la estabilidad ni los resultados de la IA.
 - **Tolaria se descarga gratis para macOS, Windows y Linux, con un cask de Homebrew en macOS; iPhone y iPad están en una beta pública de TestFlight.**
 - Beta pública: [únete por TestFlight](https://testflight.apple.com/join/7aPD4GAB); no figuraba en la App Store al consultarlo
-- El 18 de diciembre de 2026 no se encontró ninguna descarga pública, aunque el repositorio contiene una compilación de lanzamiento para Android y el sitio tiene una política de privacidad para Android
+- El 18 de diciembre de 2026 no se encontró ninguna descarga pública, aunque el repositorio contiene la configuración para compilar la versión de Android y el sitio tiene una política de privacidad para Android
 - [tolaria.md/privacy](https://tolaria.md/privacy) solo cubre la app de Android; para la de escritorio consulta la [nota de diseño sobre telemetría](https://github.com/refactoringhq/tolaria/blob/main/docs/adr/0016-sentry-posthog-telemetry.md)
 - Versión revisada: estable 2026.12.4, publicada el 4 de diciembre de 2026 ([página de la versión](https://github.com/refactoringhq/tolaria/releases/tag/v2026-12-04)); el proyecto se actualizó por última vez el 18 de diciembre de 2026, con compilaciones alfa publicadas ese día. La app de escritorio es
 - Según el README, un vault funciona totalmente sin conexión; los remotos Git, los proveedores alojados y la búsqueda de actualizaciones necesitan conexión
 - La página de descarga no indica versiones mínimas de sistema operativo. El README dice que los instaladores de Windows están firmados con Authenticode, mientras que la página de instalación señala que esa firma se añadirá tras obtener el certificado; en equipos gestionados por una empresa puede hace
 - Clona el vault Getting Started para una visita guiada, o abre una carpeta existente de archivos Markdown, como un vault al estilo de Obsidian.
-- Añade un proveedor de modelos en los ajustes o instala un CLI de agente de código compatible, que Tolaria detecta después. Las herramientas externas se conectan mediante el diálogo de configuración de MCP.
+- Añade un proveedor de modelos en los ajustes o instala un CLI de agente de código compatible, que Tolaria detecta después. Las herramientas externas se conectan mediante el diálogo de configuración de MCP. La configuración de MCP necesita Node.js 18+ o Bun 1+ en el PATH.
 - **Cliente Git.** Commit, push, pull, historial del vault completo y por nota, diffs y gestión de conflictos contra cualquier remoto que conectes. Un ajuste opcional, AutoGit, hace commit y push de los cambios guardados tras una pausa o cuando la app queda inactiva.
 - **Vistas de la lista de notas.** Las versiones estables recientes añadieron un diseño Kanban (18 de noviembre de 2026), uno de calendario (29 de noviembre de 2026) y vistas fijadas (4 de diciembre de 2026).
 - **Agentes de IA y modelos.** El panel de IA transmite en directo agentes de código en CLI que la documentación enumera como Claude Code, Codex, GitHub Copilot, OpenCode, Pi, Antigravity CLI, Kiro y Hermes Agent, y responde en modo chat a partir del contexto de las notas mediante Ollama, LM Studio, O
-- La IA es donde los datos pueden salir del equipo. Los agentes de código se ejecutan en tu ordenador con su propia autenticación, un proveedor de modelos alojado recibe el contexto de las notas que le envías, y Ollama o LM Studio mantienen ese contexto en local. Las claves de API de los proveedores n
+- La IA es donde los datos pueden salir del equipo. Los agentes de código se ejecutan en tu ordenador con su propia autenticación, un proveedor de modelos alojado recibe el contexto de las notas que le envías, y Ollama o LM Studio mantienen ese contexto en local cuando tanto el punto de acceso como el
 - Hay además otras conexiones. De forma predeterminada, la app de escritorio consulta en GitHub el canal de actualizaciones del proyecto, algo que puedes desactivar en los ajustes, y las imágenes remotas de contenido web pegado se descargan en la carpeta de adjuntos del vault.
 - Son declaraciones del proyecto y observaciones de su código fuente, no resultados de una auditoría; PromptQuorum no inspeccionó el tráfico de red. La [política de privacidad](https://tolaria.md/privacy) del sitio, actualizada por última vez el 15 de diciembre de 2026, solo cubre la app de Android; n
 - **Apps móviles.** No se probó la beta para iPhone y iPad, la documentación describe sus funciones solo brevemente y no se encontró ninguna descarga pública para Android.
@@ -125,6 +127,7 @@
 - macOS, Windows, Linux, iOS, Android
 - Uso gratuito, sincronización y publicación opcionales de pago / no es de código abierto
 - También guarda las notas como archivos Markdown locales y tiene un gran catálogo de plugins; Tolaria usa licencia AGPL e integra Git y el acceso de agentes en la app
+- Servidor Docker; macOS, Windows, Linux, Android
 - SiYuan y Blinko están en el directorio de PromptQuorum. La página de precios de Obsidian indica Sync desde 4 dólares estadounidenses por usuario y mes con facturación anual (consultado el 18 de diciembre de 2026). Confirma precio, licencia y plataformas de cada app con su creador.
 - Stable se promueve a mano y es el canal al que apunta la página de descarga; Alpha sigue cada push a la rama principal, recibe las novedades antes pero puede ser más inestable. Solo el 18 de diciembre de 2026 se publicaron varias compilaciones alfa, y la documentación aconseja confirmar o subir los 
 - ¿Hay una app móvil o para Android?
@@ -156,17 +159,17 @@
 - Cet avis s’appuie sur le site, la documentation et le dépôt GitHub, consultés le 18 décembre 2026. PromptQuorum n’a ni installé ni mesuré l’application : rapidité, stabilité et résultats de l’IA ne sont pas évalués.
 - **Tolaria se télécharge gratuitement pour macOS, Windows et Linux, avec un cask Homebrew sur macOS ; iPhone et iPad sont en bêta publique TestFlight.**
 - Bêta publique : [rejoindre via TestFlight](https://testflight.apple.com/join/7aPD4GAB) ; absente de l’App Store lors de la vérification
-- Aucun téléchargement public trouvé le 18 décembre 2026, bien que le dépôt contienne une version de publication Android et que le site propose une politique de confidentialité Android
+- Aucun téléchargement public trouvé le 18 décembre 2026, bien que le dépôt contienne la configuration de build pour Android et que le site propose une politique de confidentialité Android
 - [tolaria.md/privacy](https://tolaria.md/privacy) ne couvre que l’application Android ; pour le bureau, voir la [note de conception sur la télémétrie](https://github.com/refactoringhq/tolaria/blob/main/docs/adr/0016-sentry-posthog-telemetry.md)
 - Version examinée : stable 2026.12.4, publiée le 4 décembre 2026 ([page de la version](https://github.com/refactoringhq/tolaria/releases/tag/v2026-12-04)) ; le projet a été mis à jour pour la dernière fois le 18 décembre 2026, avec des versions alpha publiées ce jour-là. L’application de bureau est g
 - Selon le README, un vault fonctionne entièrement hors ligne ; les dépôts Git distants, les fournisseurs hébergés et la recherche de mises à jour exigent une connexion
 - La page de téléchargement n’indique aucune version minimale des systèmes. Le README dit que les installeurs Windows sont signés Authenticode, alors que la page d’installation précise que cette signature sera ajoutée après l’obtention du certificat ; sur un poste géré par l’entreprise, une validation
 - Clonez le vault Getting Started pour une visite guidée, ou ouvrez un dossier existant de fichiers Markdown, par exemple un vault de type Obsidian.
-- Ajoutez un fournisseur de modèle dans les réglages ou installez un CLI d’agent de code pris en charge, que Tolaria détecte ensuite. Les outils externes se connectent via la boîte de configuration MCP.
+- Ajoutez un fournisseur de modèle dans les réglages ou installez un CLI d’agent de code pris en charge, que Tolaria détecte ensuite. Les outils externes se connectent via la boîte de configuration MCP. La configuration MCP exige Node.js 18+ ou Bun 1+ dans le PATH.
 - **Client Git.** Commit, push, pull, historique du vault entier et par note, diffs et gestion des conflits avec tout dépôt distant que vous connectez. Un réglage facultatif, AutoGit, valide et pousse les changements enregistrés après une pause ou quand l’application devient inactive.
 - **Vues de la liste de notes.** Les versions stables récentes ont ajouté une disposition Kanban (18 novembre 2026), une disposition calendrier (29 novembre 2026) et des vues épinglées (4 décembre 2026).
 - **Agents IA et modèles.** Le panneau d’IA diffuse en continu des agents de code en CLI que la documentation cite comme Claude Code, Codex, GitHub Copilot, OpenCode, Pi, Antigravity CLI, Kiro et Hermes Agent, et répond en mode chat à partir du contexte des notes via Ollama, LM Studio, OpenAI, Anthrop
-- C’est avec l’IA que des données peuvent quitter l’ordinateur. Les agents de code s’exécutent sur votre machine avec leur propre authentification, un fournisseur de modèle hébergé reçoit le contexte des notes que vous lui envoyez, et Ollama ou LM Studio gardent ce contexte en local. Les clés d’API de
+- C’est avec l’IA que des données peuvent quitter l’ordinateur. Les agents de code s’exécutent sur votre machine avec leur propre authentification, un fournisseur de modèle hébergé reçoit le contexte des notes que vous lui envoyez, et Ollama ou LM Studio gardent ce contexte en local lorsque le point d
 - D’autres connexions existent. Par défaut, l’application de bureau consulte le flux de mises à jour du projet sur GitHub, ce que vous pouvez désactiver dans les réglages, et les images distantes d’un contenu web collé sont téléchargées dans le dossier des pièces jointes du vault.
 - Ce sont des déclarations du projet et des observations tirées de son code source, non des résultats d’audit ; PromptQuorum n’a pas inspecté le trafic réseau. La [politique de confidentialité](https://tolaria.md/privacy) du site, mise à jour le 15 décembre 2026, ne couvre que l’application Android ; 
 - **Applications mobiles.** La bêta iPhone et iPad n’a pas été essayée, la documentation n’en décrit les fonctions que brièvement et aucun téléchargement Android public n’a été trouvé.
@@ -175,6 +178,7 @@
 - macOS, Windows, Linux, iOS, Android
 - Utilisation gratuite, synchronisation et publication payantes en option / non open source
 - Conserve aussi les notes en fichiers Markdown locaux et dispose d’un vaste catalogue d’extensions ; Tolaria est sous licence AGPL et intègre Git et l’accès des agents dans l’application
+- Serveur Docker ; macOS, Windows, Linux, Android
 - SiYuan et Blinko figurent dans l’annuaire PromptQuorum. La page de tarifs d’Obsidian indique Sync à partir de 4 dollars américains par utilisateur et par mois, facturé à l’année (consultée le 18 décembre 2026). Vérifiez le prix, la licence et les plateformes de chaque application auprès de son édite
 - Stable est promue manuellement et c’est le canal vers lequel pointe la page de téléchargement ; Alpha suit chaque push sur la branche principale, reçoit les nouveautés plus tôt mais peut être plus instable. Plusieurs versions alpha sont parues pour la seule journée du 18 décembre 2026, et la documen
 - Existe-t-il une application mobile ou Android ?
@@ -204,17 +208,17 @@
 - READMEは用途として、セカンドブレインや個人の知識管理、AIの文脈として使う社内ドキュメントの整理、AIアシスタントの記憶や手順の保管の3つを挙げています。アプリはTauri、React、TypeScriptで作られています。
 - **Tolariaは無料で、macOS、Windows、Linux向けに配布されており、macOSにはHomebrew caskもあります。iPhoneとiPadはTestFlightの公開ベータ版です。**
 - 公開ベータ版：[TestFlightから参加](https://testflight.apple.com/join/7aPD4GAB)。確認時点でApp Storeには掲載されていません
-- 2026年12月18日時点で公開ダウンロードは見つかりませんでした。ただしリポジトリにはAndroidのリリースビルドがあり、公式サイトにはAndroid向けのプライバシーポリシーがあります
+- 2026年12月18日時点で公開ダウンロードは見つかりませんでした。ただしリポジトリにはAndroid向けリリースビルドの設定があり、公式サイトにはAndroid向けのプライバシーポリシーがあります
 - [tolaria.md/privacy](https://tolaria.md/privacy)はAndroidアプリのみが対象です。デスクトップ版は[テレメトリの設計メモ](https://github.com/refactoringhq/tolaria/blob/main/docs/adr/0016-sentry-posthog-telemetry.md)を参照
 - 確認したバージョン：安定版2026.12.4（2026年12月4日リリース、[リリースページ](https://github.com/refactoringhq/tolaria/releases/tag/v2026-12-04)）。プロジェクトの最終更新は2026年12月18日で、同日にもアルファ版が公開されました。デスクトップアプリは無料で、公式サイトに有料プランの記載はありません。
 - READMEではvaultは完全にオフラインで動作するとされ、Gitリモート、ホスト型モデル、更新確認には接続が必要です
-- ダウンロードページには最低OSバージョンの記載がありません。READMEはWindowsインストーラーがAuthenticode署名済みとしていますが、インストールページでは証明書の準備後に署名を追加するとしており、企業管理の端末ではIT部門の承認が必要になる場合があります。READMEによると、Linuxでは同梱のMCPサーバーにディストリビューションから導入したNode.jsが必要です。
+- ダウンロードページには最低OSバージョンの記載がありません。READMEはWindowsインストーラーがAuthenticode署名済みとしていますが、インストールページでは証明書の準備後に署名を追加するとしており、企業管理の端末ではIT部門の承認が必要になる場合があります。PromptQuorumが2026年12月18日に2026.12.4のセットアップ.exeを実行せずに調べたところ、埋め込みのAuthenticode署名は見つかりませんでした。MCPの設定には、どのOSでもPATH上のNode.js 18以上またはBun 1以上が必要です。READMEによると、LinuxではNode.j
 - ガイド付きツアー用のGetting Started vaultをクローンするか、Obsidian形式のvaultなど、既存のMarkdownフォルダを開きます。
-- 設定でモデル提供元を追加するか、対応するコーディングエージェントのCLIをインストールするとTolariaが検出します。外部ツールはMCP設定ダイアログから接続できます。
+- 設定でモデル提供元を追加するか、対応するコーディングエージェントのCLIをインストールするとTolariaが検出します。外部ツールはMCP設定ダイアログから接続できます。MCPの設定にはPATH上のNode.js 18以上またはBun 1以上が必要です。
 - **Gitクライアント。** コミット、push、pull、vault全体とノートごとの履歴、差分、競合の処理を、接続した任意のリモートに対して行えます。任意設定のAutoGitは、入力が止まった後やアプリが非アクティブになった時に、保存済みの変更をコミットしてpushします。
 - **ノート一覧の表示。** 最近の安定版で、カンバン表示（2026年11月18日）、カレンダー表示（2026年11月29日）、ピン留めビュー（2026年12月4日）が追加されました。
 - **AIエージェントとモデル。** AIパネルは、ドキュメントがClaude Code、Codex、GitHub Copilot、OpenCode、Pi、Antigravity CLI、Kiro、Hermes Agentと挙げるCLIコーディングエージェントをストリーミング表示し、Ollama、LM Studio、OpenAI、Anthropic、Gemini、OpenRouter、OpenAI互換エンドポイント経由で、ノートの内容を踏まえたチャット形式の回答も行います。Tolariaはノートの検索、読み取り、作成、更新、追記ができるMCPサーバーも公開しており、Claude Code、Ant
-- データがパソコンの外に出る可能性があるのはAIの部分です。コーディングエージェントは各自の認証でお使いのPC上で動作し、ホスト型のモデル提供元には送信したノートの内容が渡され、OllamaやLM Studioを使えばその内容はローカルに留まります。提供元のAPIキーはvaultの設定には保存されず、端末に保存するか環境変数から読み込みます。テレメトリは初回起動時の同意ダイアログによるオプトインです。ダイアログの文言が説明するのはクラッシュレポート（スタックトレース、アプリのバージョン、OSとアーキテクチャ。vaultの内容やファイルパスは含まれません）ですが、ソースコードでは、同意するとクラッ
+- データがパソコンの外に出る可能性があるのはAIの部分です。コーディングエージェントは各自の認証でお使いのPC上で動作し、ホスト型のモデル提供元には送信したノートの内容が渡され、OllamaやLM Studioでは、エンドポイントとモデルの両方がローカルであれば、その内容はローカルに留まります。Claude CodeやCodexなどのコーディングエージェントは、通常、作業対象のノート内容を各自の提供元に送信します。提供元のAPIキーはvaultの設定には保存されず、端末に保存するか環境変数から読み込みます。テレメトリは初回起動時の同意ダイアログによるオプトインです。ダイアログの文言が説明するのは
 - ほかにも通信があります。デスクトップアプリは既定でGitHub上のプロジェクトの更新フィードを確認して新版を調べます（設定でオフにできます）。また、貼り付けたWebコンテンツ内のリモート画像はvaultの添付フォルダにダウンロードされます。
 - これらはプロジェクトの申告とソースコードからの観察であり、監査結果ではありません。PromptQuorumはネットワーク通信を調べていません。公式サイトの[プライバシーポリシー](https://tolaria.md/privacy)（最終更新2026年12月15日）はAndroidアプリのみが対象です。デスクトップ向けのポリシーは見つからず、デスクトップについて最も近い文書はリポジトリ内の[テレメトリの設計メモ](https://github.com/refactoringhq/tolaria/blob/main/docs/adr/0016-sentry-posthog-telemetry.
 - **モバイルアプリ。** iPhone・iPad向けのベータ版は試しておらず、ドキュメントは機能について簡単にしか触れていません。Androidの公開ダウンロードは見つかりませんでした。
@@ -223,13 +227,14 @@
 - macOS、Windows、Linux、iOS、Android
 - 利用は無料、同期と公開は任意の有料サービス／オープンソースではない
 - 同じくノートをローカルのMarkdownファイルで保存し、多数のプラグインがあります。TolariaはAGPLで、Gitとエージェント連携をアプリに組み込んでいます
+- Dockerサーバー／macOS、Windows、Linux、Android
 - SiYuanとBlinkoはPromptQuorumのディレクトリに掲載されています。Obsidianの料金ページでは、Syncは年払いで1ユーザー月額4米ドルからです（2026年12月18日確認）。各アプリの価格、ライセンス、対応プラットフォームは開発元で確認してください。
 - Stableは手動で昇格され、ダウンロードページが指すチャンネルです。Alphaはメインブランチへのプッシュごとに更新され、機能が早く届く一方、安定性は劣ることがあります。2026年12月18日の1日だけでも複数のアルファ版が公開されており、ドキュメントはチャンネルを切り替える前にvaultの変更をコミットまたはpushするよう勧めています。
-- iPhoneとiPad向けアプリは[TestFlight](https://testflight.apple.com/join/7aPD4GAB)で公開ベータ提供中です。ドキュメントによればWYSIWYGエディタ、Gitの自動コミット、iCloudまたはファイル経由の同期を備え、AIパネルや一部の上級機能は今のところデスクトップ専用です。Androidの公開ダウンロードは2026年12月18日時点で見つかりませんでしたが、リポジトリにはAndroidのリリースビルドがあります。
+- iPhoneとiPad向けアプリは[TestFlight](https://testflight.apple.com/join/7aPD4GAB)で公開ベータ提供中です。ドキュメントによればWYSIWYGエディタ、Gitの自動コミット、iCloudまたはファイル経由の同期を備え、AIパネルや一部の上級機能は今のところデスクトップ専用です。Androidの公開ダウンロードは2026年12月18日時点で見つかりませんでしたが、リポジトリにはAndroid向けリリースビルドの設定があります。
 - TolariaはObsidianとどう違いますか。
 - どちらもノートをローカルのMarkdownファイルで保存します。TolariaはAGPL-3.0-or-laterのオープンソースで、Gitクライアント、AIエージェント、MCPサーバーを内蔵しています。Obsidianは無料で使えますがオープンソースではなく、多数のプラグインがあり、同期と公開は任意の有料サービスです。インストールガイドは、Obsidian形式のvaultを最初に開くのに適したフォルダの一つに挙げています。
 - TolariaはClaude CodeやCursorなどのMCPツールで使えますか。
-- ドキュメントによれば使えます。TolariaのMCPサーバーはノートの検索、読み取り、作成、更新、追記ができ、設定ダイアログでClaude Code、Antigravity CLI、Cursor、汎用MCP設定に登録内容を書き込むか、スニペットをコピーできます。ダイアログを閉じれば他社ツールのファイルは変更されません。
+- ドキュメントによれば使えます。TolariaのMCPサーバーはノートの検索、読み取り、作成、更新、追記ができ、設定ダイアログでClaude Code、Antigravity CLI、Cursor、汎用MCP設定に登録内容を書き込むか、スニペットをコピーできます。ダイアログを閉じれば他社ツールのファイルは変更されません。MCPの設定にはPATH上のNode.js 18以上またはBun 1以上が必要です。
 - ソースコードは[GitHub](https://github.com/refactoringhq/tolaria)にあります。公式サイトはAGPL-3.0-or-later、GitHub APIはAGPL-3.0と示しています。サイトは、Tolariaの名称とロゴが商標ポリシーの対象だとも記しているので、ブランドを再利用する前に確認してください。これは法的助言ではありません。
 - Tolariaは、MarkdownノートをプレーンなファイルのままGitで管理し、すでに使っているAIエージェントやモデルに渡せる、積極的に開発されている無料のオープンソースの選択肢です。一方で、WindowsとLinuxのビルドは初期段階とされ、プロジェクトは名前の挙がる1人の開発者が提示しており、見つかったプライバシーポリシーはAndroidアプリ向けのみでデスクトップ版は対象外であり、速度やAIに関する主張は本稿では確認できませんでした。プレーンなファイルとGitが好きで、レビュー可能な差分つきのAI支援がほしい方に向いています。文書化されたデスクトップ版のプライバシーポリシー、成熟した
 - [Tolaria公式サイト](https://tolaria.md) — 機能概要、AIの利用経路、ライセンス、リンク。2026年12月18日に確認。
@@ -249,17 +254,17 @@
 - Esta análise se baseia no site, na documentação e no repositório do GitHub, consultados em 18 de dezembro de 2026. A PromptQuorum não instalou nem mediu o aplicativo, então velocidade, estabilidade e resultados da IA não são avaliados.
 - **O Tolaria é um download gratuito para macOS, Windows e Linux, com um cask do Homebrew no macOS; iPhone e iPad estão em um beta público no TestFlight.**
 - Beta público: [entre pelo TestFlight](https://testflight.apple.com/join/7aPD4GAB); não estava na App Store quando verificado
-- Nenhum download público foi encontrado em 18 de dezembro de 2026, embora o repositório contenha uma versão de lançamento para Android e o site tenha uma política de privacidade para Android
+- Nenhum download público foi encontrado em 18 de dezembro de 2026, embora o repositório contenha a configuração para gerar o app Android e o site tenha uma política de privacidade para Android
 - [tolaria.md/privacy](https://tolaria.md/privacy) cobre apenas o app Android; para o desktop, veja a [nota de projeto sobre telemetria](https://github.com/refactoringhq/tolaria/blob/main/docs/adr/0016-sentry-posthog-telemetry.md)
 - Versão analisada: estável 2026.12.4, lançada em 4 de dezembro de 2026 ([página da versão](https://github.com/refactoringhq/tolaria/releases/tag/v2026-12-04)); o projeto foi atualizado pela última vez em 18 de dezembro de 2026, com builds alfa publicados nesse dia. O app de desktop é gratuito e o sit
 - Segundo o README, um vault funciona totalmente offline; remotos Git, provedores hospedados e a verificação de atualizações exigem conexão
 - A página de download não informa versões mínimas de sistema operacional. O README diz que os instaladores do Windows têm assinatura Authenticode, enquanto a página de instalação afirma que essa assinatura ainda será acrescentada após a obtenção do certificado; em dispositivos gerenciados por empresa
 - Clone o vault Getting Started para um tour guiado, ou abra uma pasta existente de arquivos Markdown, como um vault no estilo do Obsidian.
-- Adicione um provedor de modelos nas configurações ou instale uma CLI de agente de código compatível, que o Tolaria passa a detectar. Ferramentas externas podem ser conectadas pela janela de configuração do MCP.
+- Adicione um provedor de modelos nas configurações ou instale uma CLI de agente de código compatível, que o Tolaria passa a detectar. Ferramentas externas podem ser conectadas pela janela de configuração do MCP. A configuração do MCP exige Node.js 18+ ou Bun 1+ no PATH.
 - **Cliente Git.** Commit, push, pull, histórico do vault inteiro e por nota, diffs e tratamento de conflitos em qualquer remoto que você conectar. Uma opção chamada AutoGit faz commit e push das mudanças salvas após uma pausa ou quando o app fica inativo.
 - **Visualizações da lista de notas.** Versões estáveis recentes adicionaram um layout Kanban (18 de novembro de 2026), um layout de calendário (29 de novembro de 2026) e visualizações fixadas (4 de dezembro de 2026).
 - **Agentes de IA e modelos.** O painel de IA transmite em tempo real agentes de código em CLI que a documentação lista como Claude Code, Codex, GitHub Copilot, OpenCode, Pi, Antigravity CLI, Kiro e Hermes Agent, e responde em modo de chat a partir do contexto das notas por meio de Ollama, LM Studio, 
-- É na IA que os dados podem sair do computador. Os agentes de código rodam na sua máquina com a própria autenticação, um provedor de modelos hospedado recebe o contexto das notas que você envia, e Ollama ou LM Studio mantêm esse contexto local. As chaves de API dos provedores não são guardadas nas co
+- É na IA que os dados podem sair do computador. Os agentes de código rodam na sua máquina com a própria autenticação, um provedor de modelos hospedado recebe o contexto das notas que você envia, e Ollama ou LM Studio mantêm esse contexto local quando o endpoint e o modelo são locais. Agentes de códig
 - Há também outras conexões. Por padrão, o app de desktop consulta no GitHub o canal de atualizações do projeto, o que você pode desativar nas configurações, e imagens remotas de conteúdo web colado são baixadas para a pasta de anexos do vault.
 - Essas são declarações do projeto e observações do código-fonte, não resultados de auditoria; a PromptQuorum não inspecionou o tráfego de rede. A [política de privacidade](https://tolaria.md/privacy) do site, atualizada pela última vez em 15 de dezembro de 2026, cobre apenas o app Android; nenhuma po
 - **Apps móveis.** O beta para iPhone e iPad não foi testado, a documentação descreve seus recursos apenas de forma breve e nenhum download público para Android foi encontrado.
@@ -268,6 +273,7 @@
 - macOS, Windows, Linux, iOS, Android
 - Uso gratuito, sincronização e publicação opcionais pagas / não é de código aberto
 - Também guarda as notas como arquivos Markdown locais e tem um grande catálogo de plugins; o Tolaria usa licença AGPL e embute Git e acesso de agentes no app
+- Servidor Docker; macOS, Windows, Linux, Android
 - SiYuan e Blinko estão no diretório da PromptQuorum. A página de preços do Obsidian informa o Sync a partir de 4 dólares americanos por usuário por mês, com cobrança anual (consultado em 18 de dezembro de 2026). Confirme preço, licença e plataformas de cada app com o fabricante.
 - O Stable é promovido manualmente e é o canal para o qual a página de download aponta; o Alpha acompanha cada push na branch principal, recebe novidades mais cedo, mas pode ser mais instável. Vários builds alfa foram publicados só em 18 de dezembro de 2026, e a documentação recomenda fazer commit ou 
 - Existe um app para celular ou Android?
@@ -295,17 +301,17 @@
 - تستند هذه المراجعة إلى الموقع والوثائق ومستودع GitHub، وقد جرى الاطلاع عليها في 18 ديسمبر 2026. لم تثبّت PromptQuorum التطبيق ولم تقِس أداءه، لذلك لا يُقيَّم هنا السرعة ولا الاستقرار ولا نتائج الذكاء الاصطناعي.
 - **Tolaria متاح للتنزيل مجانًا لأنظمة macOS وWindows وLinux، مع حزمة Homebrew cask على macOS؛ أما iPhone وiPad فهما في نسخة تجريبية عامة عبر TestFlight.**
 - نسخة تجريبية عامة: [انضم عبر TestFlight](https://testflight.apple.com/join/7aPD4GAB)؛ لم تكن مدرجة في App Store وقت التحقق
-- لم نعثر في 18 ديسمبر 2026 على تنزيل عام، مع أن المستودع يتضمن إصدار بناء لنظام Android وللموقع سياسة خصوصية خاصة بـ Android
+- لم نعثر في 18 ديسمبر 2026 على تنزيل عام، مع أن المستودع يتضمن إعدادات بناء إصدار Android وللموقع سياسة خصوصية خاصة بـ Android
 - [tolaria.md/privacy](https://tolaria.md/privacy) تغطي تطبيق Android فقط؛ أما تطبيق سطح المكتب فراجع بشأنه [مذكرة تصميم القياس عن بُعد](https://github.com/refactoringhq/tolaria/blob/main/docs/adr/0016-sentry-posthog-telemetry.md)
 - الإصدار الذي رُوجع: المستقر 2026.12.4 الصادر في 4 ديسمبر 2026 ([صفحة الإصدار](https://github.com/refactoringhq/tolaria/releases/tag/v2026-12-04))؛ وحُدّث المشروع آخر مرة في 18 ديسمبر 2026 مع نسخ ألفا نُشرت في ذلك اليوم. تطبيق سطح المكتب مجاني ولا يصف الموقع أي باقة مدفوعة.
 - يقول README إن المخزن يعمل دون اتصال بالكامل؛ أما مستودعات Git البعيدة والمزوّدون المستضافون والتحقق من التحديثات فتحتاج إلى اتصال
-- لا تذكر صفحة التنزيل حدًا أدنى لإصدارات أنظمة التشغيل. يقول README إن مثبّتات Windows موقّعة بتوقيع Authenticode، بينما تذكر صفحة التثبيت أن هذا التوقيع سيُضاف بعد الحصول على الشهادة؛ وقد تحتاج الأجهزة المُدارة من الشركات إلى موافقة قسم تقنية المعلومات أولًا. وعلى Linux، بحسب README، يحتاج خادم MCP 
+- لا تذكر صفحة التنزيل حدًا أدنى لإصدارات أنظمة التشغيل. يقول README إن مثبّتات Windows موقّعة بتوقيع Authenticode، بينما تذكر صفحة التثبيت أن هذا التوقيع سيُضاف بعد الحصول على الشهادة؛ وقد تحتاج الأجهزة المُدارة من الشركات إلى موافقة قسم تقنية المعلومات أولًا. فحصت PromptQuorum في 18 ديسمبر 2026 ملف 
 - استنسخ مخزن Getting Started لجولة موجّهة، أو افتح مجلدًا موجودًا من ملفات Markdown، مثل مخزن على نمط Obsidian.
-- أضف مزوّد نماذج من الإعدادات أو ثبّت واجهة أوامر لوكيل برمجة مدعوم ليكتشفه Tolaria. ويمكن ربط الأدوات الخارجية عبر مربع حوار إعداد MCP.
+- أضف مزوّد نماذج من الإعدادات أو ثبّت واجهة أوامر لوكيل برمجة مدعوم ليكتشفه Tolaria. ويمكن ربط الأدوات الخارجية عبر مربع حوار إعداد MCP. يتطلب إعداد MCP وجود Node.js 18+ أو Bun 1+ ضمن PATH.
 - **عميل Git.** التزام وpush وpull وسجل للمخزن كله ولكل ملاحظة، وفروقات (diffs) ومعالجة التعارضات مع أي مستودع بعيد تربطه. ويتيح إعداد اختياري باسم AutoGit إجراء commit وpush للتغييرات المحفوظة بعد فترة توقف أو عند خمول التطبيق.
 - **عروض قائمة الملاحظات.** أضافت الإصدارات المستقرة الأخيرة تخطيط Kanban (18 نوفمبر 2026) وتخطيط التقويم (29 نوفمبر 2026) والعروض المثبّتة (4 ديسمبر 2026).
 - **وكلاء الذكاء الاصطناعي والنماذج.** تبثّ لوحة الذكاء الاصطناعي وكلاء برمجة بواجهة الأوامر تذكرهم الوثائق: Claude Code وCodex وGitHub Copilot وOpenCode وPi وAntigravity CLI وKiro وHermes Agent، وتجيب في وضع المحادثة انطلاقًا من سياق الملاحظات عبر Ollama أو LM Studio أو OpenAI أو Anthropic أو Gemini 
-- الذكاء الاصطناعي هو الموضع الذي قد تغادر فيه البيانات الجهاز. يعمل وكلاء البرمجة على حاسوبك بمصادقتهم الخاصة، ويتلقى مزوّد النماذج المستضاف سياق الملاحظات الذي ترسله إليه، بينما تُبقي Ollama أو LM Studio هذا السياق محليًا. لا تُخزَّن مفاتيح واجهات البرمجة للمزوّدين في إعدادات المخزن؛ بل تحفظها على ا
+- الذكاء الاصطناعي هو الموضع الذي قد تغادر فيه البيانات الجهاز. يعمل وكلاء البرمجة على حاسوبك بمصادقتهم الخاصة، ويتلقى مزوّد النماذج المستضاف سياق الملاحظات الذي ترسله إليه، بينما تُبقي Ollama أو LM Studio هذا السياق محليًا عندما تكون نقطة النهاية والنموذج كلاهما محليين. وعادةً ما ترسل وكلاء البرمجة م
 - وهناك اتصالات أخرى. يتحقق تطبيق سطح المكتب افتراضيًا من خلاصة تحديثات المشروع على GitHub بحثًا عن إصدارات جديدة، ويمكنك إيقاف ذلك من الإعدادات، كما تُنزَّل الصور البعيدة في محتوى الويب الملصق إلى مجلد المرفقات في المخزن.
 - هذه تصريحات من المشروع وملاحظات من شيفرته المصدرية، لا نتائج تدقيق؛ ولم تفحص PromptQuorum حركة الشبكة. [سياسة الخصوصية](https://tolaria.md/privacy) في الموقع، المحدّثة آخر مرة في 15 ديسمبر 2026، تغطي تطبيق Android فقط؛ ولم نعثر على سياسة لسطح المكتب، وأقرب وثيقة لسطح المكتب هي [مذكرة تصميم القياس عن
 - **تطبيقات الجوال.** لم تُجرَّب النسخة التجريبية لـ iPhone وiPad، ولا تصف الوثائق ميزاتها إلا بإيجاز، ولم يُعثر على تنزيل عام لنظام Android.
@@ -314,6 +320,7 @@
 - macOS وWindows وLinux وiOS وAndroid
 - استخدام مجاني مع مزامنة ونشر اختياريين مدفوعين / ليس مفتوح المصدر
 - يحفظ الملاحظات أيضًا كملفات Markdown محلية ولديه مجموعة كبيرة من الإضافات؛ أما Tolaria فمرخّص بـ AGPL ويدمج Git ووصول الوكلاء في التطبيق
+- خادم Docker؛ macOS وWindows وLinux وAndroid
 - SiYuan وBlinko موجودان في دليل PromptQuorum. وتذكر صفحة أسعار Obsidian أن Sync يبدأ من 4 دولارات أمريكية للمستخدم شهريًا بفوترة سنوية (جرى الاطلاع في 18 ديسمبر 2026). تأكد من سعر كل تطبيق وترخيصه ومنصاته لدى الجهة المطوّرة.
 - تُرقّى Stable يدويًا وهي القناة التي تشير إليها صفحة التنزيل؛ أما Alpha فتتبع كل دفعة إلى الفرع الرئيسي، فتصلها الميزات أبكر لكنها قد تكون أقل استقرارًا. نُشرت عدة نسخ ألفا في يوم 18 ديسمبر 2026 وحده، وتنصح الوثائق بإجراء commit أو push لتغييرات المخزن قبل تبديل القناة.
 - هل يوجد تطبيق للجوال أو لنظام Android؟
@@ -321,7 +328,7 @@
 - كيف يقارن Tolaria بتطبيق Obsidian؟
 - كلاهما يحفظ الملاحظات كملفات Markdown محلية. Tolaria مفتوح المصدر بترخيص AGPL-3.0-or-later ويتضمن عميل Git ووكلاء ذكاء اصطناعي وخادم MCP. أما Obsidian فمجاني الاستخدام لكنه ليس مفتوح المصدر، ولديه مجموعة كبيرة من الإضافات ويبيع المزامنة والنشر اختياريًا. ويذكر دليل التثبيت مخزنًا على نمط Obsidian بو
 - هل يعمل Tolaria مع أدوات MCP مثل Claude Code أو Cursor؟
-- نعم، بحسب الوثائق. لدى Tolaria خادم MCP يمكنه البحث في الملاحظات وقراءتها وإنشاؤها وتحديثها والإلحاق بها، ومربع حوار للإعداد يكتب إدخاله لـ Claude Code أو Antigravity CLI أو Cursor أو إعداد MCP عام، أو يتيح نسخ المقطع. وإغلاق المربع لا يمس ملفات الأطراف الأخرى.
+- نعم، بحسب الوثائق. لدى Tolaria خادم MCP يمكنه البحث في الملاحظات وقراءتها وإنشاؤها وتحديثها والإلحاق بها، ومربع حوار للإعداد يكتب إدخاله لـ Claude Code أو Antigravity CLI أو Cursor أو إعداد MCP عام، أو يتيح نسخ المقطع. وإغلاق المربع لا يمس ملفات الأطراف الأخرى. يتطلب إعداد MCP وجود Node.js 18+ أو Bu
 - الشيفرة المصدرية على [GitHub](https://github.com/refactoringhq/tolaria). يذكر الموقع AGPL-3.0-or-later وتُبلغ واجهة GitHub البرمجية عن AGPL-3.0. ويضيف الموقع أن اسم Tolaria وشعاره تغطيهما سياسة علامة تجارية؛ راجعها قبل إعادة استخدام الهوية البصرية. وهذا ليس استشارة قانونية.
 - Tolaria طريقة مجانية ومفتوحة المصدر وبتطوير نشط للاحتفاظ بملاحظات Markdown كملفات عادية تحت Git وتسليمها إلى وكلاء الذكاء الاصطناعي أو النماذج التي تستخدمها أصلًا. في المقابل، توصف نسخ Windows وLinux بأنها مبكرة، ويقدّم المشروع مطوّر واحد مسمّى، وسياسة الخصوصية الوحيدة التي عُثر عليها تغطي تطبيق And
 - [موقع Tolaria](https://tolaria.md) — نظرة عامة على الميزات ومسارات الذكاء الاصطناعي والترخيص والروابط، جرى الاطلاع عليه في 18 ديسمبر 2026.
@@ -345,17 +352,17 @@
 - 本文依据官网、文档和 GitHub 仓库，核对于 2026年12月18日。PromptQuorum 没有安装或测量该应用，因此不评估速度、稳定性和 AI 结果。
 - **Tolaria 可免费下载，支持 macOS、Windows 和 Linux，macOS 上另有 Homebrew cask；iPhone 和 iPad 版处于 TestFlight 公开测试阶段。**
 - 公开测试版：[通过 TestFlight 加入](https://testflight.apple.com/join/7aPD4GAB)；核对时未在 App Store 上架
-- 2026年12月18日未找到公开下载，尽管仓库中包含 Android 发布版本构建，官网也有 Android 隐私政策
+- 2026年12月18日未找到公开下载，尽管仓库中包含 Android 发布构建配置，官网也有 Android 隐私政策
 - [tolaria.md/privacy](https://tolaria.md/privacy) 仅适用于 Android 应用；桌面版请参阅[遥测设计说明](https://github.com/refactoringhq/tolaria/blob/main/docs/adr/0016-sentry-posthog-telemetry.md)
 - 核对的版本：稳定版 2026.12.4，发布于 2026年12月4日（[发布页面](https://github.com/refactoringhq/tolaria/releases/tag/v2026-12-04)）；项目最近一次更新在 2026年12月18日，当天也发布了 alpha 版。桌面应用免费，官网未描述任何付费档。
 - README 称 vault 可完全离线使用；Git 远程仓库、托管模型提供方和更新检查需要联网
-- 下载页没有列出最低操作系统版本。README 称 Windows 安装包已做 Authenticode 签名，而安装页说该签名将在证书办理完成后添加；企业管理的设备可能需要先经 IT 部门批准。README 称，在 Linux 上内置的 MCP 服务器需要从发行版安装 Node.js。
+- 下载页没有列出最低操作系统版本。README 称 Windows 安装包已做 Authenticode 签名，而安装页说该签名将在证书办理完成后添加；企业管理的设备可能需要先经 IT 部门批准。PromptQuorum 于 2026年12月18日检查了 2026.12.4 的安装 .exe（未运行），未发现内嵌的 Authenticode 签名。无论哪个系统，MCP 设置都需要 PATH 中有 Node.js 18+ 或 Bun 1+；README 称在 Linux 上应从发行版安装 Node.js。
 - 克隆 Getting Started vault 进行引导式浏览，或打开已有的 Markdown 文件夹，例如 Obsidian 风格的 vault。
-- 在设置中添加模型提供方，或安装受支持的编程智能体命令行工具，Tolaria 随后会检测到它。外部工具可通过 MCP 设置对话框接入。
+- 在设置中添加模型提供方，或安装受支持的编程智能体命令行工具，Tolaria 随后会检测到它。外部工具可通过 MCP 设置对话框接入。MCP 设置需要 PATH 中有 Node.js 18+ 或 Bun 1+。
 - **Git 客户端。** 可对你连接的任意远程仓库执行提交、push、pull，查看整个 vault 和单篇笔记的历史、差异，并处理冲突。可选的 AutoGit 设置会在停顿后或应用转为非活动状态时，自动提交并 push 已保存的改动。
 - **笔记列表视图。** 近期稳定版新增了看板布局（2026年11月18日）、日历布局（2026年11月29日）和固定视图（2026年12月4日）。
 - **AI 智能体与模型。** AI 面板以流式方式呈现命令行编程智能体（文档列出 Claude Code、Codex、GitHub Copilot、OpenCode、Pi、Antigravity CLI、Kiro 和 Hermes Agent），并通过 Ollama、LM Studio、OpenAI、Anthropic、Gemini、OpenRouter 或任意兼容 OpenAI 的端点，以聊天模式基于笔记上下文作答。Tolaria 还提供 MCP 服务器，可搜索、读取、创建、更新和追加笔记，并提供面向 Claude Code、Antigravity CLI、Cursor 和通用 MCP 配置
-- 数据可能离开本机的环节在 AI。编程智能体在你的电脑上以各自的认证运行；托管模型提供方会收到你发送的笔记内容，而 Ollama 或 LM Studio 能把这些内容留在本地。提供方的 API 密钥不会保存在 vault 设置中，你可以保存在本设备上，或从环境变量读取。遥测通过首次启动时的同意对话框选择开启：对话框文字描述的是崩溃报告（堆栈跟踪、应用版本、操作系统和架构，不含 vault 内容或文件路径），但按源代码，同意后会同时开启崩溃报告和使用分析。设置中两者各有独立开关。
+- 数据可能离开本机的环节在 AI。编程智能体在你的电脑上以各自的认证运行；托管模型提供方会收到你发送的笔记内容，而在端点和模型都在本地时，Ollama 或 LM Studio 能把这些内容留在本地。Claude Code、Codex 等编程智能体通常会把所处理的笔记内容发送给各自的提供方。提供方的 API 密钥不会保存在 vault 设置中，你可以保存在本设备上，或从环境变量读取。遥测通过首次启动时的同意对话框选择开启：对话框文字描述的是崩溃报告（堆栈跟踪、应用版本、操作系统和架构，不含 vault 内容或文件路径），但按源代码，同意后会同时开启崩溃报告和使用分析。设置中两者各有独立开关。
 - 此外还有其他网络连接。桌面应用默认会检查项目在 GitHub 上的更新源以发现新版本（可在设置中关闭），粘贴的网页内容中的远程图片会下载到 vault 的附件文件夹。
 - 以上是项目的声明和对其源代码的观察，不是审计结果；PromptQuorum 没有检查网络流量。官网的[隐私政策](https://tolaria.md/privacy)（最近更新于 2026年12月15日）仅适用于 Android 应用；没有找到桌面版政策，与桌面版最接近的文档是仓库中的[遥测设计说明](https://github.com/refactoringhq/tolaria/blob/main/docs/adr/0016-sentry-posthog-telemetry.md)。
 - **移动应用。** 没有试用 iPhone 和 iPad 测试版，文档对其功能只作了简要说明，也未找到公开的 Android 下载。
@@ -363,12 +370,13 @@
 - [Obsidian](https://obsidian.md/zh/pricing)
 - macOS、Windows、Linux、iOS、Android
 - 同样把笔记保存为本地 Markdown 文件，插件目录庞大；Tolaria 采用 AGPL 许可证，并在应用内置 Git 和智能体访问
+- Docker 服务器；macOS、Windows、Linux、Android
 - SiYuan 和 Blinko 收录在 PromptQuorum 目录中。Obsidian 价格页显示 Sync 按年付费时每用户每月 4 美元起（2026年12月18日核对）。各应用的价格、许可证和平台请向开发方确认。
 - Stable 由手动晋升，是下载页指向的渠道；Alpha 跟随主分支的每次推送，功能到得更早，但可能更不稳定。仅 2026年12月18日一天就发布了多个 alpha 版，文档建议在切换渠道前先提交或 push vault 的改动。
-- iPhone 和 iPad 应用正通过 [TestFlight](https://testflight.apple.com/join/7aPD4GAB) 进行公开测试。据文档，它提供所见即所得编辑器、Git 自动提交，以及通过 iCloud 或“文件”同步，而 AI 面板和部分高级功能目前仅限桌面版。2026年12月18日未找到公开的 Android 下载，尽管仓库中包含 Android 发布版本构建。
+- iPhone 和 iPad 应用正通过 [TestFlight](https://testflight.apple.com/join/7aPD4GAB) 进行公开测试。据文档，它提供所见即所得编辑器、Git 自动提交，以及通过 iCloud 或“文件”同步，而 AI 面板和部分高级功能目前仅限桌面版。2026年12月18日未找到公开的 Android 下载，尽管仓库中包含 Android 发布构建配置。
 - 两者都把笔记保存为本地 Markdown 文件。Tolaria 以 AGPL-3.0-or-later 开源，内置 Git 客户端、AI 智能体和 MCP 服务器。Obsidian 可免费使用但不开源，插件目录庞大，同步和发布为可选付费服务。安装指南把 Obsidian 风格的 vault 列为适合起步的文件夹之一。
 - Tolaria 能与 Claude Code、Cursor 等 MCP 工具配合吗？
-- 据文档可以。Tolaria 的 MCP 服务器可搜索、读取、创建、更新和追加笔记，设置对话框可为 Claude Code、Antigravity CLI、Cursor 或通用 MCP 配置写入条目，也可复制代码片段。关闭对话框不会改动第三方文件。
+- 据文档可以。Tolaria 的 MCP 服务器可搜索、读取、创建、更新和追加笔记，设置对话框可为 Claude Code、Antigravity CLI、Cursor 或通用 MCP 配置写入条目，也可复制代码片段。关闭对话框不会改动第三方文件。MCP 设置需要 PATH 中有 Node.js 18+ 或 Bun 1+。
 - 源代码在 [GitHub](https://github.com/refactoringhq/tolaria) 上。官网写的是 AGPL-3.0-or-later，GitHub API 显示为 AGPL-3.0。官网还说明 Tolaria 的名称和标志受商标政策约束；复用品牌前请先查看。这不构成法律意见。
 - Tolaria 是一种免费、开源且开发活跃的方式：把 Markdown 笔记作为普通文件放在 Git 之下，并交给你已在使用的 AI 智能体或模型。另一方面，Windows 和 Linux 版本被描述为早期阶段，项目由一位具名开发者推出，找到的唯一隐私政策适用于 Android 应用而非桌面版，其速度和 AI 方面的说法本文都无法核实。它适合已经喜欢普通文件和 Git、并希望获得带可审阅差异的 AI 辅助的人；需要有文档的桌面版隐私政策、成熟的手机应用或内置 AI 的人，应先试用或另寻他选。
 - [Tolaria 官网](https://tolaria.md) — 功能概览、AI 使用路径、许可证和链接，核对于 2026年12月18日。
@@ -390,17 +398,17 @@
 - 이 리뷰는 웹사이트, 문서, GitHub 저장소를 2026년 12월 18일에 확인한 내용을 바탕으로 합니다. PromptQuorum은 앱을 설치하거나 측정하지 않았으므로 속도, 안정성, AI 결과는 평가하지 않습니다.
 - **Tolaria는 macOS, Windows, Linux용을 무료로 내려받을 수 있고 macOS에는 Homebrew cask도 있으며, iPhone과 iPad는 TestFlight 공개 베타입니다.**
 - 공개 베타: [TestFlight로 참여](https://testflight.apple.com/join/7aPD4GAB). 확인 시점에는 App Store에 등록되어 있지 않았습니다
-- 2026년 12월 18일 기준 공개 다운로드를 찾지 못했습니다. 다만 저장소에는 Android 릴리스 빌드가 있고 웹사이트에는 Android 개인정보 처리방침이 있습니다
+- 2026년 12월 18일 기준 공개 다운로드를 찾지 못했습니다. 다만 저장소에는 Android 릴리스 빌드 설정이 있고 웹사이트에는 Android 개인정보 처리방침이 있습니다
 - [tolaria.md/privacy](https://tolaria.md/privacy)는 Android 앱에만 적용됩니다. 데스크톱 앱은 [텔레메트리 설계 메모](https://github.com/refactoringhq/tolaria/blob/main/docs/adr/0016-sentry-posthog-telemetry.md) 참고
 - 확인한 버전: 안정 버전 2026.12.4, 2026년 12월 4일 릴리스([릴리스 페이지](https://github.com/refactoringhq/tolaria/releases/tag/v2026-12-04)). 프로젝트는 2026년 12월 18일에 마지막으로 업데이트되었고 그날에도 알파 빌드가 공개되었습니다. 데스크톱 앱은 무료이며 웹사이트에는 유료 요금제가 나와 있지 않습니다.
 - README는 vault가 완전히 오프라인으로 작동한다고 하며, Git 원격 저장소와 호스팅 모델 제공업체, 업데이트 확인에는 연결이 필요합니다
-- 다운로드 페이지에는 최소 운영체제 버전이 나와 있지 않습니다. README는 Windows 설치 파일이 Authenticode로 서명되었다고 하지만 설치 페이지는 인증서 준비 후 서명을 추가할 예정이라고 하며, 회사가 관리하는 기기에서는 먼저 IT 부서의 승인이 필요할 수 있습니다. README에 따르면 Linux에서 내장 MCP 서버를 쓰려면 배포판에서 설치한 Node.js가 필요합니다.
+- 다운로드 페이지에는 최소 운영체제 버전이 나와 있지 않습니다. README는 Windows 설치 파일이 Authenticode로 서명되었다고 하지만 설치 페이지는 인증서 준비 후 서명을 추가할 예정이라고 하며, 회사가 관리하는 기기에서는 먼저 IT 부서의 승인이 필요할 수 있습니다. PromptQuorum이 2026년 12월 18일에 2026.12.4 설치 .exe를 실행하지 않고 검사한 결과, 내장된 Authenticode 서명은 없었습니다. MCP 설정에는 모든 운영체제에서 PATH에 Node.js 18+ 또는 Bun 1+가 필
 - 안내 투어용 Getting Started vault를 복제하거나 Obsidian 방식의 vault 같은 기존 Markdown 폴더를 엽니다.
-- 설정에서 모델 제공업체를 추가하거나 지원되는 코딩 에이전트 CLI를 설치하면 Tolaria가 이를 감지합니다. 외부 도구는 MCP 설정 대화상자로 연결할 수 있습니다.
+- 설정에서 모델 제공업체를 추가하거나 지원되는 코딩 에이전트 CLI를 설치하면 Tolaria가 이를 감지합니다. 외부 도구는 MCP 설정 대화상자로 연결할 수 있습니다. MCP 설정에는 PATH에 Node.js 18+ 또는 Bun 1+가 필요합니다.
 - **Git 클라이언트.** 연결한 모든 원격 저장소에 대해 커밋, push, pull, vault 전체와 노트별 기록, diff, 충돌 처리를 할 수 있습니다. 선택 설정인 AutoGit은 편집이 잠시 멈추거나 앱이 비활성화되면 저장된 변경 사항을 커밋하고 push합니다.
 - **노트 목록 보기.** 최근 안정 버전에 칸반 레이아웃(2026년 11월 18일), 캘린더 레이아웃(2026년 11월 29일), 고정 보기(2026년 12월 4일)가 추가되었습니다.
 - **AI 에이전트와 모델.** AI 패널은 문서가 Claude Code, Codex, GitHub Copilot, OpenCode, Pi, Antigravity CLI, Kiro, Hermes Agent로 나열한 CLI 코딩 에이전트의 출력을 스트리밍하고, Ollama, LM Studio, OpenAI, Anthropic, Gemini, OpenRouter 또는 OpenAI 호환 엔드포인트를 통해 노트 맥락을 바탕으로 채팅 모드로 답합니다. Tolaria는 노트를 검색·읽기·생성·갱신·덧붙이기를 할 수 있는 MCP 서버도 제공하며,
-- 데이터가 컴퓨터를 떠날 수 있는 부분은 AI입니다. 코딩 에이전트는 자체 인증으로 사용자의 컴퓨터에서 실행되고, 호스팅 모델 제공업체는 사용자가 보낸 노트 맥락을 받으며, Ollama나 LM Studio는 그 맥락을 로컬에 유지합니다. 제공업체의 API 키는 vault 설정에 저장되지 않으며 기기에 저장하거나 환경 변수에서 읽어 옵니다. 텔레메트리는 첫 실행 시 동의 대화상자를 통한 옵트인입니다. 대화상자 문구는 충돌 보고서(스택 트레이스, 앱 버전, 운영체제와 아키텍처이며 vault 내용과 파일 경로는 제외)를 설명하지만, 소스 
+- 데이터가 컴퓨터를 떠날 수 있는 부분은 AI입니다. 코딩 에이전트는 자체 인증으로 사용자의 컴퓨터에서 실행되고, 호스팅 모델 제공업체는 사용자가 보낸 노트 맥락을 받으며, Ollama나 LM Studio는 엔드포인트와 모델이 모두 로컬이면 그 맥락을 로컬에 유지합니다. Claude Code나 Codex 같은 코딩 에이전트는 보통 작업 중인 노트 내용을 자체 제공업체로 보냅니다. 제공업체의 API 키는 vault 설정에 저장되지 않으며 기기에 저장하거나 환경 변수에서 읽어 옵니다. 텔레메트리는 첫 실행 시 동의 대화상자를 통한 옵트인
 - 다른 연결도 있습니다. 데스크톱 앱은 기본적으로 GitHub의 프로젝트 업데이트 피드를 확인해 새 버전을 찾으며 설정에서 끌 수 있고, 붙여넣은 웹 콘텐츠의 원격 이미지는 vault의 첨부 폴더로 내려받습니다.
 - 이는 프로젝트의 선언과 소스 코드에서 관찰한 내용이며 감사 결과가 아닙니다. PromptQuorum은 네트워크 트래픽을 검사하지 않았습니다. 웹사이트의 [개인정보 처리방침](https://tolaria.md/privacy)(2026년 12월 15일 최종 업데이트)은 Android 앱에만 적용됩니다. 데스크톱용 방침은 찾지 못했으며, 데스크톱에 관해 가장 가까운 문서는 저장소의 [텔레메트리 설계 메모](https://github.com/refactoringhq/tolaria/blob/main/docs/adr/0016-sentry-po
 - **모바일 앱.** iPhone·iPad 베타는 사용해 보지 않았고 문서도 기능을 간략하게만 설명하며, 공개된 Android 다운로드는 찾지 못했습니다.
@@ -409,13 +417,14 @@
 - macOS, Windows, Linux, iOS, Android
 - 무료 사용, 동기화와 게시는 선택형 유료 / 오픈소스 아님
 - 역시 노트를 로컬 Markdown 파일로 저장하고 플러그인이 많습니다. Tolaria는 AGPL 라이선스이며 Git과 에이전트 접근을 앱에 내장합니다
+- Docker 서버; macOS, Windows, Linux, Android
 - SiYuan과 Blinko는 PromptQuorum 디렉터리에 있습니다. Obsidian 요금 페이지에 따르면 Sync는 연간 결제 시 사용자당 월 4미국달러부터입니다(2026년 12월 18일 확인). 각 앱의 가격, 라이선스, 플랫폼은 개발사에서 확인하십시오.
 - Stable은 수동으로 승격되며 다운로드 페이지가 가리키는 채널입니다. Alpha는 메인 브랜치에 푸시할 때마다 따라가므로 기능이 더 일찍 들어오지만 덜 안정적일 수 있습니다. 2026년 12월 18일 하루에만 알파 빌드가 여러 번 공개되었고, 문서는 채널을 바꾸기 전에 vault 변경 사항을 커밋하거나 push하라고 권합니다.
-- iPhone과 iPad용 앱이 [TestFlight](https://testflight.apple.com/join/7aPD4GAB) 공개 베타로 제공됩니다. 문서에 따르면 WYSIWYG 편집기, Git 자동 커밋, iCloud 또는 파일을 통한 동기화를 제공하고, AI 패널과 일부 고급 기능은 아직 데스크톱 전용입니다. 2026년 12월 18일 기준 공개된 Android 다운로드는 찾지 못했지만 저장소에는 Android 릴리스 빌드가 있습니다.
+- iPhone과 iPad용 앱이 [TestFlight](https://testflight.apple.com/join/7aPD4GAB) 공개 베타로 제공됩니다. 문서에 따르면 WYSIWYG 편집기, Git 자동 커밋, iCloud 또는 파일을 통한 동기화를 제공하고, AI 패널과 일부 고급 기능은 아직 데스크톱 전용입니다. 2026년 12월 18일 기준 공개된 Android 다운로드는 찾지 못했지만 저장소에는 Android 릴리스 빌드 설정이 있습니다.
 - Tolaria는 Obsidian과 어떻게 다른가요?
 - 둘 다 노트를 로컬 Markdown 파일로 저장합니다. Tolaria는 AGPL-3.0-or-later 오픈소스이며 Git 클라이언트, AI 에이전트, MCP 서버를 내장합니다. Obsidian은 무료로 쓸 수 있지만 오픈소스가 아니며, 플러그인이 많고 동기화와 게시는 선택형 유료 서비스입니다. 설치 안내서는 Obsidian 방식의 vault를 시작하기 좋은 폴더 중 하나로 듭니다.
 - Tolaria는 Claude Code나 Cursor 같은 MCP 도구와 함께 쓸 수 있나요?
-- 문서에 따르면 가능합니다. Tolaria의 MCP 서버는 노트를 검색·읽기·생성·갱신·덧붙이기 할 수 있고, 설정 대화상자가 Claude Code, Antigravity CLI, Cursor 또는 일반 MCP 설정에 항목을 써 주거나 스니펫을 복사하게 해 줍니다. 대화상자를 닫으면 타사 파일은 바뀌지 않습니다.
+- 문서에 따르면 가능합니다. Tolaria의 MCP 서버는 노트를 검색·읽기·생성·갱신·덧붙이기 할 수 있고, 설정 대화상자가 Claude Code, Antigravity CLI, Cursor 또는 일반 MCP 설정에 항목을 써 주거나 스니펫을 복사하게 해 줍니다. 대화상자를 닫으면 타사 파일은 바뀌지 않습니다. MCP 설정에는 PATH에 Node.js 18+ 또는 Bun 1+가 필요합니다.
 - 소스 코드는 [GitHub](https://github.com/refactoringhq/tolaria)에 있습니다. 웹사이트는 AGPL-3.0-or-later라고 하고 GitHub API는 AGPL-3.0으로 보고합니다. 웹사이트는 Tolaria의 이름과 로고가 상표 정책의 적용을 받는다고도 밝히므로 브랜드를 재사용하기 전에 확인하십시오. 이는 법률 자문이 아닙니다.
 - Tolaria는 Markdown 노트를 일반 파일로 Git 아래에 두고, 이미 쓰고 있는 AI 에이전트나 모델에 넘기는 무료 오픈소스이자 활발히 개발되는 방법입니다. 반면 Windows와 Linux 빌드는 초기 단계로 설명되고, 프로젝트는 이름이 밝혀진 한 명의 개발자가 제시하며, 확인된 개인정보 처리방침은 데스크톱이 아닌 Android 앱에만 적용되고, 속도나 AI에 관한 주장은 여기서 확인할 수 없었습니다. 일반 파일과 Git을 좋아하고 검토 가능한 diff와 함께 AI의 도움을 원하는 분에게 맞으며, 문서화된 데스크톱 개인정보
 - [Tolaria 웹사이트](https://tolaria.md) — 기능 개요, AI 사용 경로, 라이선스와 링크. 2026년 12월 18일 확인.
@@ -447,15 +456,16 @@
 - [en] "'How to get it': 'No standalone policy found; see the [telemetry design note](https://github.com/refactoringhq" -> false now: tolaria.md/privacy exists (dated 2026-12-15, Android app only)
 - [en] "note: 'Version reviewed: stable 2026.10.13, released on 13 October 2026 ([release page](https://github.com/ref" -> old version and date; replaced with v2026-12-04 and last update 2026-12-18
 - [en] "'What the sources say': 'The README says a vault works completely offline; Git remotes and hosted model provid" -> incomplete: the update check also needs a connection (automaticUpdateChecks.ts)
-- [en] "note: 'The download page lists no minimum operating-system versions. The README says Windows installers are Au" -> added the Linux Node.js requirement for the MCP server from the README; EN also reworded the signing wording to (will be added only after) so the SEO gate does not read it as a placeholder; other wording unchanged
+- [en] "note: 'The download page lists no minimum operating-system versions. The README says Windows installers are Au" -> added that MCP setup needs Node.js 18+ or Bun 1+ on every OS (src-tauri/src/mcp.rs; README for Linux) and the dated Authenticode check of the setup .exe; EN also reworded the signing wording to (will be added only after) so the SEO gate does not read it as a placeholder; other wording unchanged
 - [en] "whyItMatters: 'Clone the Getting Started vault for a guided tour, or open an existing folder of Markdown files" -> added the Obsidian-style vault example from the open-a-vault doc; rest unchanged
-- [en] "whyItMatters: 'Add a model provider in Settings, or install a supported coding-agent CLI that Tolaria then det" -> added the MCP setup dialog; rest unchanged
+- [en] "whyItMatters: 'Add a model provider in Settings, or install a supported coding-agent CLI that Tolaria then det" -> added the MCP setup dialog and its Node.js 18+/Bun 1+ requirement; rest unchanged
 - [en] "'**Git client.** Commit, push, pull, whole-vault and per-note history, diffs and conflict handling against any" -> added AutoGit (guides/commit-and-push.md); rest unchanged
 - [en] "'**AI agents and models.** The AI panel streams CLI coding agents that the documentation lists as Claude Code," -> added MCP append and client setup list (concepts/ai.md); agent and provider list unchanged
-- [en] "'AI is where data can leave the machine. Coding agents run on your computer under their own authentication, a " -> telemetry sentence was misleading: accepting the dialog enables crash reports and usage analytics; rest of the paragraph unchanged
+- [en] "'AI is where data can leave the machine. Coding agents run on your computer under their own authentication, a " -> privacy paragraph was misleading: the telemetry dialog also enables usage analytics, coding agents usually send note content to their provider, and Ollama/LM Studio stay local only with a local endpoint and model
 - [en] "text: 'These are the project\'s declarations and observations from its source code, not audit results; PromptQ" -> false now: a privacy policy page exists (Android app only)
 - [en] "'**Mobile beta.** The iPhone and iPad app and the TestFlight access process were not tried, and the documentat" -> access is public now; added that no public Android download was found
 - [en] "'**Privacy beyond the code.** No privacy policy is published, and the opt-in and path-scrubbing statements com" -> false now: a privacy policy is published for the Android app
+- [en] "Platforms: 'Self-hosted web app (Docker)'," -> Blinko platform cell was incomplete: Blinko also ships macOS, Windows, Linux and Android apps (blinko-review and Blinko tile)
 - [en] "note: 'Both apps are in the PromptQuorum directory; confirm each app\'s current price, license and platforms o" -> Obsidian row added, so 'Both apps' is wrong; added Obsidian price source
 - [en] "a: 'Stable is promoted manually and is the channel the download page points to; Alpha follows every push to th" -> alpha-build example date updated
 - [en] "q: 'Is there a mobile app?'," -> question widened to Android (GSC query 'tolaria android')
@@ -485,15 +495,16 @@
 - [de] "Bezug: 'Keine eigenständige Erklärung gefunden; siehe die [Telemetrie-Entwurfsnotiz](https://github.com/refact" -> false now: tolaria.md/privacy exists (dated 2026-12-15, Android app only)
 - [de] "note: 'Geprüfte Version: Stable 2026.10.13, veröffentlicht am 13. Oktober 2026 ([Release-Seite](https://github" -> old version and date; replaced with v2026-12-04 and last update 2026-12-18
 - [de] "'Angaben der Quellen': 'Laut README funktioniert ein Vault vollständig offline; Git-Remotes und gehostete Mode" -> incomplete: the update check also needs a connection (automaticUpdateChecks.ts)
-- [de] "note: 'Die Download-Seite nennt keine Mindestversionen der Betriebssysteme. Laut README sind die Windows-Insta" -> added the Linux Node.js requirement for the MCP server from the README; EN also reworded the signing wording to (will be added only after) so the SEO gate does not read it as a placeholder; other wording unchanged
+- [de] "note: 'Die Download-Seite nennt keine Mindestversionen der Betriebssysteme. Laut README sind die Windows-Insta" -> added that MCP setup needs Node.js 18+ or Bun 1+ on every OS (src-tauri/src/mcp.rs; README for Linux) and the dated Authenticode check of the setup .exe; EN also reworded the signing wording to (will be added only after) so the SEO gate does not read it as a placeholder; other wording unchanged
 - [de] "whyItMatters: 'Klonen Sie den Getting-Started-Vault für eine geführte Tour oder öffnen Sie einen vorhandenen O" -> added the Obsidian-style vault example from the open-a-vault doc; rest unchanged
-- [de] "whyItMatters: 'Richten Sie in den Einstellungen einen Modellanbieter ein oder installieren Sie ein unterstützt" -> added the MCP setup dialog; rest unchanged
+- [de] "whyItMatters: 'Richten Sie in den Einstellungen einen Modellanbieter ein oder installieren Sie ein unterstützt" -> added the MCP setup dialog and its Node.js 18+/Bun 1+ requirement; rest unchanged
 - [de] "'**Git-Client.** Commit, Push, Pull, Verlauf für den ganzen Vault und je Notiz, Diffs und Konfliktbehandlung g" -> added AutoGit (guides/commit-and-push.md); rest unchanged
 - [de] "'**KI-Agenten und Modelle.** Das KI-Panel streamt CLI-Coding-Agenten, die die Dokumentation als Claude Code, C" -> added MCP append and client setup list (concepts/ai.md); agent and provider list unchanged
-- [de] "'Bei der KI können Daten den Rechner verlassen. Coding-Agenten laufen auf Ihrem Computer mit ihrer eigenen Aut" -> telemetry sentence was misleading: accepting the dialog enables crash reports and usage analytics; rest of the paragraph unchanged
+- [de] "'Bei der KI können Daten den Rechner verlassen. Coding-Agenten laufen auf Ihrem Computer mit ihrer eigenen Aut" -> privacy paragraph was misleading: the telemetry dialog also enables usage analytics, coding agents usually send note content to their provider, and Ollama/LM Studio stay local only with a local endpoint and model
 - [de] "text: 'Dies sind Angaben des Projekts und Beobachtungen aus dem Quellcode, keine Prüfergebnisse; PromptQuorum " -> false now: a privacy policy page exists (Android app only)
 - [de] "'**Mobile Beta.** Die App für iPhone und iPad und der TestFlight-Zugang wurden nicht ausprobiert, und die Doku" -> access is public now; added that no public Android download was found
 - [de] "'**Datenschutz jenseits des Codes.** Es gibt keine veröffentlichte Datenschutzerklärung, und die Aussagen zu E" -> false now: a privacy policy is published for the Android app
+- [de] "Plattformen: 'Selbst gehostete Web-App (Docker)'," -> Blinko platform cell was incomplete: Blinko also ships macOS, Windows, Linux and Android apps (blinko-review and Blinko tile)
 - [de] "note: 'Beide Apps stehen im PromptQuorum-Verzeichnis; prüfen Sie aktuellen Preis, Lizenz und Plattformen im je" -> Obsidian row added, so 'Both apps' is wrong; added Obsidian price source
 - [de] "a: 'Stable wird manuell freigegeben und ist der Kanal, auf den die Download-Seite verweist; Alpha folgt jedem " -> alpha-build example date updated
 - [de] "q: 'Gibt es eine mobile App?'," -> question widened to Android (GSC query 'tolaria android')
@@ -520,15 +531,16 @@
 - [es] "'Cómo conseguirlo': 'No se encontró una política propia; consulta la [nota de diseño sobre telemetría](https:/" -> false now: tolaria.md/privacy exists (dated 2026-12-15, Android app only)
 - [es] "note: 'Versión revisada: estable 2026.10.13, publicada el 13 de octubre de 2026 ([página de la versión](https:" -> old version and date; replaced with v2026-12-04 and last update 2026-12-18
 - [es] "'Qué dicen las fuentes': 'Según el README, un vault funciona totalmente sin conexión; los remotos Git y los pr" -> incomplete: the update check also needs a connection (automaticUpdateChecks.ts)
-- [es] "note: 'La página de descarga no indica versiones mínimas de sistema operativo. El README dice que los instalad" -> added the Linux Node.js requirement for the MCP server from the README; EN also reworded the signing wording to (will be added only after) so the SEO gate does not read it as a placeholder; other wording unchanged
+- [es] "note: 'La página de descarga no indica versiones mínimas de sistema operativo. El README dice que los instalad" -> added that MCP setup needs Node.js 18+ or Bun 1+ on every OS (src-tauri/src/mcp.rs; README for Linux) and the dated Authenticode check of the setup .exe; EN also reworded the signing wording to (will be added only after) so the SEO gate does not read it as a placeholder; other wording unchanged
 - [es] "whyItMatters: 'Clona el vault Getting Started para una visita guiada, o abre una carpeta existente de archivos" -> added the Obsidian-style vault example from the open-a-vault doc; rest unchanged
-- [es] "whyItMatters: 'Añade un proveedor de modelos en los ajustes o instala un CLI de agente de código compatible, q" -> added the MCP setup dialog; rest unchanged
+- [es] "whyItMatters: 'Añade un proveedor de modelos en los ajustes o instala un CLI de agente de código compatible, q" -> added the MCP setup dialog and its Node.js 18+/Bun 1+ requirement; rest unchanged
 - [es] "'**Cliente Git.** Commit, push, pull, historial del vault completo y por nota, diffs y gestión de conflictos c" -> added AutoGit (guides/commit-and-push.md); rest unchanged
 - [es] "'**Agentes de IA y modelos.** El panel de IA transmite en directo agentes de código en CLI que la documentació" -> added MCP append and client setup list (concepts/ai.md); agent and provider list unchanged
-- [es] "'La IA es donde los datos pueden salir del equipo. Los agentes de código se ejecutan en tu ordenador con su pr" -> telemetry sentence was misleading: accepting the dialog enables crash reports and usage analytics; rest of the paragraph unchanged
+- [es] "'La IA es donde los datos pueden salir del equipo. Los agentes de código se ejecutan en tu ordenador con su pr" -> privacy paragraph was misleading: the telemetry dialog also enables usage analytics, coding agents usually send note content to their provider, and Ollama/LM Studio stay local only with a local endpoint and model
 - [es] "text: 'Son declaraciones del proyecto y observaciones de su código fuente, no resultados de una auditoría; Pro" -> false now: a privacy policy page exists (Android app only)
 - [es] "'**Beta móvil.** No se probó la app para iPhone y iPad ni el proceso de acceso por TestFlight, y la documentac" -> access is public now; added that no public Android download was found
 - [es] "'**Privacidad más allá del código.** No hay política de privacidad publicada, y lo que se dice sobre el consen" -> false now: a privacy policy is published for the Android app
+- [es] "Plataformas: 'App web autoalojada (Docker)'," -> Blinko platform cell was incomplete: Blinko also ships macOS, Windows, Linux and Android apps (blinko-review and Blinko tile)
 - [es] "note: 'Ambas apps están en el directorio de PromptQuorum; confirma el precio, la licencia y las plataformas ac" -> Obsidian row added, so 'Both apps' is wrong; added Obsidian price source
 - [es] "a: 'Stable se promueve a mano y es el canal al que apunta la página de descarga; Alpha sigue cada push a la ra" -> alpha-build example date updated
 - [es] "q: '¿Hay una app móvil?'," -> question widened to Android (GSC query 'tolaria android')
@@ -559,15 +571,16 @@
 - [fr] "'Comment l’obtenir': 'Aucune politique dédiée trouvée ; voir la [note de conception sur la télémétrie](https:/" -> false now: tolaria.md/privacy exists (dated 2026-12-15, Android app only)
 - [fr] "note: 'Version testée : stable 2026.10.13, publiée le 13 octobre 2026 ([page de la version](https://github.com" -> old version and date; replaced with v2026-12-04 and last update 2026-12-18
 - [fr] "'Ce que disent les sources': 'Selon le README, un vault fonctionne entièrement hors ligne ; les dépôts Git dis" -> incomplete: the update check also needs a connection (automaticUpdateChecks.ts)
-- [fr] "note: 'La page de téléchargement n’indique aucune version minimale des systèmes. Le README dit que les install" -> added the Linux Node.js requirement for the MCP server from the README; EN also reworded the signing wording to (will be added only after) so the SEO gate does not read it as a placeholder; other wording unchanged
+- [fr] "note: 'La page de téléchargement n’indique aucune version minimale des systèmes. Le README dit que les install" -> added that MCP setup needs Node.js 18+ or Bun 1+ on every OS (src-tauri/src/mcp.rs; README for Linux) and the dated Authenticode check of the setup .exe; EN also reworded the signing wording to (will be added only after) so the SEO gate does not read it as a placeholder; other wording unchanged
 - [fr] "whyItMatters: 'Clonez le vault Getting Started pour une visite guidée, ou ouvrez un dossier existant de fichie" -> added the Obsidian-style vault example from the open-a-vault doc; rest unchanged
-- [fr] "whyItMatters: 'Ajoutez un fournisseur de modèle dans les réglages ou installez un CLI d’agent de code pris en " -> added the MCP setup dialog; rest unchanged
+- [fr] "whyItMatters: 'Ajoutez un fournisseur de modèle dans les réglages ou installez un CLI d’agent de code pris en " -> added the MCP setup dialog and its Node.js 18+/Bun 1+ requirement; rest unchanged
 - [fr] "'**Client Git.** Commit, push, pull, historique du vault entier et par note, diffs et gestion des conflits ave" -> added AutoGit (guides/commit-and-push.md); rest unchanged
 - [fr] "'**Agents IA et modèles.** Le panneau d’IA diffuse en continu des agents de code en CLI que la documentation c" -> added MCP append and client setup list (concepts/ai.md); agent and provider list unchanged
-- [fr] "'C’est avec l’IA que des données peuvent quitter l’ordinateur. Les agents de code s’exécutent sur votre machin" -> telemetry sentence was misleading: accepting the dialog enables crash reports and usage analytics; rest of the paragraph unchanged
+- [fr] "'C’est avec l’IA que des données peuvent quitter l’ordinateur. Les agents de code s’exécutent sur votre machin" -> privacy paragraph was misleading: the telemetry dialog also enables usage analytics, coding agents usually send note content to their provider, and Ollama/LM Studio stay local only with a local endpoint and model
 - [fr] "text: 'Ce sont des déclarations du projet et des observations tirées de son code source, non des résultats d’a" -> false now: a privacy policy page exists (Android app only)
 - [fr] "'**Bêta mobile.** L’application iPhone et iPad et la procédure d’accès TestFlight n’ont pas été essayées, et l" -> access is public now; added that no public Android download was found
 - [fr] "'**Confidentialité au-delà du code.** Aucune politique de confidentialité n’est publiée, et les affirmations s" -> false now: a privacy policy is published for the Android app
+- [fr] "Plateformes: 'Application web auto-hébergée (Docker)'," -> Blinko platform cell was incomplete: Blinko also ships macOS, Windows, Linux and Android apps (blinko-review and Blinko tile)
 - [fr] "note: 'Les deux applications figurent dans l’annuaire PromptQuorum ; vérifiez le prix, la licence et les plate" -> Obsidian row added, so 'Both apps' is wrong; added Obsidian price source
 - [fr] "a: 'Stable est promue manuellement et c’est le canal vers lequel pointe la page de téléchargement ; Alpha suit" -> alpha-build example date updated
 - [fr] "q: 'Existe-t-il une application mobile ?'," -> question widened to Android (GSC query 'tolaria android')
@@ -596,15 +609,16 @@
 - [ja] "'入手方法': '独立したポリシーは見つからず、[テレメトリの設計メモ](https://github.com/refactoringhq/tolaria/blob/main/docs/adr/0016-sentry-p" -> false now: tolaria.md/privacy exists (dated 2026-12-15, Android app only)
 - [ja] "note: '確認したバージョン：安定版2026.10.13（2026年10月13日リリース、[リリースページ](https://github.com/refactoringhq/tolaria/releases/tag" -> old version and date; replaced with v2026-12-04 and last update 2026-12-18
 - [ja] "'情報源の記載': 'READMEではvaultは完全にオフラインで動作するとされ、Gitリモートとホスト型モデルには接続が必要です'," -> incomplete: the update check also needs a connection (automaticUpdateChecks.ts)
-- [ja] "note: 'ダウンロードページには最低OSバージョンの記載がありません。READMEはWindowsインストーラーがAuthenticode署名済みとしていますが、インストールページでは証明書の準備後に署名を追加すると" -> added the Linux Node.js requirement for the MCP server from the README; EN also reworded the signing wording to (will be added only after) so the SEO gate does not read it as a placeholder; other wording unchanged
+- [ja] "note: 'ダウンロードページには最低OSバージョンの記載がありません。READMEはWindowsインストーラーがAuthenticode署名済みとしていますが、インストールページでは証明書の準備後に署名を追加すると" -> added that MCP setup needs Node.js 18+ or Bun 1+ on every OS (src-tauri/src/mcp.rs; README for Linux) and the dated Authenticode check of the setup .exe; EN also reworded the signing wording to (will be added only after) so the SEO gate does not read it as a placeholder; other wording unchanged
 - [ja] "whyItMatters: 'ガイド付きツアー用のGetting Started vaultをクローンするか、既存のMarkdownフォルダを開きます。'," -> added the Obsidian-style vault example from the open-a-vault doc; rest unchanged
-- [ja] "whyItMatters: '設定でモデル提供元を追加するか、対応するコーディングエージェントのCLIをインストールするとTolariaが検出します。'," -> added the MCP setup dialog; rest unchanged
+- [ja] "whyItMatters: '設定でモデル提供元を追加するか、対応するコーディングエージェントのCLIをインストールするとTolariaが検出します。'," -> added the MCP setup dialog and its Node.js 18+/Bun 1+ requirement; rest unchanged
 - [ja] "'**Gitクライアント。** コミット、push、pull、vault全体とノートごとの履歴、差分、競合の処理を、接続した任意のリモートに対して行えます。'," -> added AutoGit (guides/commit-and-push.md); rest unchanged
 - [ja] "'**AIエージェントとモデル。** AIパネルは、ドキュメントがClaude Code、Codex、GitHub Copilot、OpenCode、Pi、Antigravity CLI、Kiro、Hermes Agen" -> added MCP append and client setup list (concepts/ai.md); agent and provider list unchanged
-- [ja] "'データがパソコンの外に出る可能性があるのはAIの部分です。コーディングエージェントは各自の認証でお使いのPC上で動作し、ホスト型のモデル提供元には送信したノートの内容が渡され、OllamaやLM Studioを使えばそ" -> telemetry sentence was misleading: accepting the dialog enables crash reports and usage analytics; rest of the paragraph unchanged
+- [ja] "'データがパソコンの外に出る可能性があるのはAIの部分です。コーディングエージェントは各自の認証でお使いのPC上で動作し、ホスト型のモデル提供元には送信したノートの内容が渡され、OllamaやLM Studioを使えばそ" -> privacy paragraph was misleading: the telemetry dialog also enables usage analytics, coding agents usually send note content to their provider, and Ollama/LM Studio stay local only with a local endpoint and model
 - [ja] "text: 'これらはプロジェクトの申告とソースコードからの観察であり、監査結果ではありません。PromptQuorumはネットワーク通信を調べていません。公式サイトとダウンロードページにプライバシーポリシーのページは見" -> false now: a privacy policy page exists (Android app only)
 - [ja] "'**モバイルのベータ版。** iPhone・iPad向けアプリとTestFlightへのアクセス手順は試しておらず、ドキュメントも機能について簡単にしか触れていません。'," -> access is public now; added that no public Android download was found
 - [ja] "'**コード以外のプライバシー。** プライバシーポリシーは公開されておらず、オプトインやパス除去に関する記述はリポジトリに基づくもので、監査ではありません。'," -> false now: a privacy policy is published for the Android app
+- [ja] "'対応プラットフォーム': 'セルフホスト型Webアプリ（Docker）'," -> Blinko platform cell was incomplete: Blinko also ships macOS, Windows, Linux and Android apps (blinko-review and Blinko tile)
 - [ja] "note: '両アプリともPromptQuorumのディレクトリに掲載されています。最新の価格、ライセンス、対応プラットフォームは各アプリの掲載ページで確認してください。'," -> Obsidian row added, so 'Both apps' is wrong; added Obsidian price source
 - [ja] "a: 'Stableは手動で昇格され、ダウンロードページが指すチャンネルです。Alphaはメインブランチへのプッシュごとに更新され、機能が早く届く一方、安定性は劣ることがあります。2026年10月24日には数時間のうちに" -> alpha-build example date updated
 - [ja] "q: 'モバイルアプリはありますか。'," -> question widened to Android (GSC query 'tolaria android')
@@ -631,15 +645,16 @@
 - [pt] "'Onde obter': 'Nenhuma política própria encontrada; veja a [nota de projeto sobre telemetria](https://github.c" -> false now: tolaria.md/privacy exists (dated 2026-12-15, Android app only)
 - [pt] "note: 'Versão analisada: estável 2026.10.13, lançada em 13 de outubro de 2026 ([página da versão](https://gith" -> old version and date; replaced with v2026-12-04 and last update 2026-12-18
 - [pt] "'O que dizem as fontes': 'Segundo o README, um vault funciona totalmente offline; remotos Git e provedores hos" -> incomplete: the update check also needs a connection (automaticUpdateChecks.ts)
-- [pt] "note: 'A página de download não informa versões mínimas de sistema operacional. O README diz que os instalador" -> added the Linux Node.js requirement for the MCP server from the README; EN also reworded the signing wording to (will be added only after) so the SEO gate does not read it as a placeholder; other wording unchanged
+- [pt] "note: 'A página de download não informa versões mínimas de sistema operacional. O README diz que os instalador" -> added that MCP setup needs Node.js 18+ or Bun 1+ on every OS (src-tauri/src/mcp.rs; README for Linux) and the dated Authenticode check of the setup .exe; EN also reworded the signing wording to (will be added only after) so the SEO gate does not read it as a placeholder; other wording unchanged
 - [pt] "whyItMatters: 'Clone o vault Getting Started para um tour guiado, ou abra uma pasta existente de arquivos Mark" -> added the Obsidian-style vault example from the open-a-vault doc; rest unchanged
-- [pt] "whyItMatters: 'Adicione um provedor de modelos nas configurações ou instale uma CLI de agente de código compat" -> added the MCP setup dialog; rest unchanged
+- [pt] "whyItMatters: 'Adicione um provedor de modelos nas configurações ou instale uma CLI de agente de código compat" -> added the MCP setup dialog and its Node.js 18+/Bun 1+ requirement; rest unchanged
 - [pt] "'**Cliente Git.** Commit, push, pull, histórico do vault inteiro e por nota, diffs e tratamento de conflitos e" -> added AutoGit (guides/commit-and-push.md); rest unchanged
 - [pt] "'**Agentes de IA e modelos.** O painel de IA transmite em tempo real agentes de código em CLI que a documentaç" -> added MCP append and client setup list (concepts/ai.md); agent and provider list unchanged
-- [pt] "'É na IA que os dados podem sair do computador. Os agentes de código rodam na sua máquina com a própria autent" -> telemetry sentence was misleading: accepting the dialog enables crash reports and usage analytics; rest of the paragraph unchanged
+- [pt] "'É na IA que os dados podem sair do computador. Os agentes de código rodam na sua máquina com a própria autent" -> privacy paragraph was misleading: the telemetry dialog also enables usage analytics, coding agents usually send note content to their provider, and Ollama/LM Studio stay local only with a local endpoint and model
 - [pt] "text: 'Essas são declarações do projeto e observações do código-fonte, não resultados de auditoria; a PromptQu" -> false now: a privacy policy page exists (Android app only)
 - [pt] "'**Beta móvel.** O app para iPhone e iPad e o processo de acesso pelo TestFlight não foram testados, e a docum" -> access is public now; added that no public Android download was found
 - [pt] "'**Privacidade além do código.** Não há política de privacidade publicada, e as afirmações sobre consentimento" -> false now: a privacy policy is published for the Android app
+- [pt] "Plataformas: 'App web auto-hospedado (Docker)'," -> Blinko platform cell was incomplete: Blinko also ships macOS, Windows, Linux and Android apps (blinko-review and Blinko tile)
 - [pt] "note: 'Os dois apps estão no diretório da PromptQuorum; confirme preço, licença e plataformas atuais na ficha " -> Obsidian row added, so 'Both apps' is wrong; added Obsidian price source
 - [pt] "a: 'O Stable é promovido manualmente e é o canal para o qual a página de download aponta; o Alpha acompanha ca" -> alpha-build example date updated
 - [pt] "q: 'Existe um app para celular?'," -> question widened to Android (GSC query 'tolaria android')
@@ -666,15 +681,16 @@
 - [ar] "'مصدر الحصول عليه': 'لم نجد سياسة مستقلة؛ راجع [مذكرة تصميم القياس عن بُعد](https://github.com/refactoringhq/t" -> false now: tolaria.md/privacy exists (dated 2026-12-15, Android app only)
 - [ar] "note: 'الإصدار الذي رُوجع: المستقر 2026.10.13 الصادر في 13 أكتوبر 2026 ([صفحة الإصدار](https://github.com/refa" -> old version and date; replaced with v2026-12-04 and last update 2026-12-18
 - [ar] "'ما تقوله المصادر': 'يقول README إن المخزن يعمل دون اتصال بالكامل؛ أما مستودعات Git البعيدة والمزوّدون المستضا" -> incomplete: the update check also needs a connection (automaticUpdateChecks.ts)
-- [ar] "note: 'لا تذكر صفحة التنزيل حدًا أدنى لإصدارات أنظمة التشغيل. يقول README إن مثبّتات Windows موقّعة بتوقيع Aut" -> added the Linux Node.js requirement for the MCP server from the README; EN also reworded the signing wording to (will be added only after) so the SEO gate does not read it as a placeholder; other wording unchanged
+- [ar] "note: 'لا تذكر صفحة التنزيل حدًا أدنى لإصدارات أنظمة التشغيل. يقول README إن مثبّتات Windows موقّعة بتوقيع Aut" -> added that MCP setup needs Node.js 18+ or Bun 1+ on every OS (src-tauri/src/mcp.rs; README for Linux) and the dated Authenticode check of the setup .exe; EN also reworded the signing wording to (will be added only after) so the SEO gate does not read it as a placeholder; other wording unchanged
 - [ar] "whyItMatters: 'استنسخ مخزن Getting Started لجولة موجّهة، أو افتح مجلدًا موجودًا من ملفات Markdown.'," -> added the Obsidian-style vault example from the open-a-vault doc; rest unchanged
-- [ar] "whyItMatters: 'أضف مزوّد نماذج من الإعدادات أو ثبّت واجهة أوامر لوكيل برمجة مدعوم ليكتشفه Tolaria.'," -> added the MCP setup dialog; rest unchanged
+- [ar] "whyItMatters: 'أضف مزوّد نماذج من الإعدادات أو ثبّت واجهة أوامر لوكيل برمجة مدعوم ليكتشفه Tolaria.'," -> added the MCP setup dialog and its Node.js 18+/Bun 1+ requirement; rest unchanged
 - [ar] "'**عميل Git.** التزام وpush وpull وسجل للمخزن كله ولكل ملاحظة، وفروقات (diffs) ومعالجة التعارضات مع أي مستودع " -> added AutoGit (guides/commit-and-push.md); rest unchanged
 - [ar] "'**وكلاء الذكاء الاصطناعي والنماذج.** تبثّ لوحة الذكاء الاصطناعي وكلاء برمجة بواجهة الأوامر تذكرهم الوثائق: Cl" -> added MCP append and client setup list (concepts/ai.md); agent and provider list unchanged
-- [ar] "'الذكاء الاصطناعي هو الموضع الذي قد تغادر فيه البيانات الجهاز. يعمل وكلاء البرمجة على حاسوبك بمصادقتهم الخاصة،" -> telemetry sentence was misleading: accepting the dialog enables crash reports and usage analytics; rest of the paragraph unchanged
+- [ar] "'الذكاء الاصطناعي هو الموضع الذي قد تغادر فيه البيانات الجهاز. يعمل وكلاء البرمجة على حاسوبك بمصادقتهم الخاصة،" -> privacy paragraph was misleading: the telemetry dialog also enables usage analytics, coding agents usually send note content to their provider, and Ollama/LM Studio stay local only with a local endpoint and model
 - [ar] "text: 'هذه تصريحات من المشروع وملاحظات من شيفرته المصدرية، لا نتائج تدقيق؛ ولم تفحص PromptQuorum حركة الشبكة. " -> false now: a privacy policy page exists (Android app only)
 - [ar] "'**النسخة التجريبية للجوال.** لم يُجرَّب تطبيق iPhone وiPad ولا آلية الوصول عبر TestFlight، ولا تصف الوثائق مي" -> access is public now; added that no public Android download was found
 - [ar] "'**الخصوصية خارج الشيفرة.** لا توجد سياسة خصوصية منشورة، وما يُقال عن الموافقة وإزالة المسارات مصدره المستودع " -> false now: a privacy policy is published for the Android app
+- [ar] "'المنصات': 'تطبيق ويب مستضاف ذاتيًا (Docker)'," -> Blinko platform cell was incomplete: Blinko also ships macOS, Windows, Linux and Android apps (blinko-review and Blinko tile)
 - [ar] "note: 'التطبيقان موجودان في دليل PromptQuorum؛ تأكد من السعر والترخيص والمنصات الحالية في صفحة كل تطبيق.'," -> Obsidian row added, so 'Both apps' is wrong; added Obsidian price source
 - [ar] "a: 'تُرقّى Stable يدويًا وهي القناة التي تشير إليها صفحة التنزيل؛ أما Alpha فتتبع كل دفعة إلى الفرع الرئيسي، ف" -> alpha-build example date updated
 - [ar] "q: 'هل يوجد تطبيق للجوال؟'," -> question widened to Android (GSC query 'tolaria android')
@@ -705,15 +721,16 @@
 - [zh] "'获取方式': '未找到独立的政策；请参阅[遥测设计说明](https://github.com/refactoringhq/tolaria/blob/main/docs/adr/0016-sentry-posthog-" -> false now: tolaria.md/privacy exists (dated 2026-12-15, Android app only)
 - [zh] "note: '核对的版本：稳定版 2026.10.13，发布于 2026年10月13日（[发布页面](https://github.com/refactoringhq/tolaria/releases/tag/v2026" -> old version and date; replaced with v2026-12-04 and last update 2026-12-18
 - [zh] "'来源说明': 'README 称 vault 可完全离线使用；Git 远程仓库和托管模型提供方需要联网'," -> incomplete: the update check also needs a connection (automaticUpdateChecks.ts)
-- [zh] "note: '下载页没有列出最低操作系统版本。README 称 Windows 安装包已做 Authenticode 签名，而安装页说该签名将在证书办理完成后添加；企业管理的设备可能需要先经 IT 部门批准。'," -> added the Linux Node.js requirement for the MCP server from the README; EN also reworded the signing wording to (will be added only after) so the SEO gate does not read it as a placeholder; other wording unchanged
+- [zh] "note: '下载页没有列出最低操作系统版本。README 称 Windows 安装包已做 Authenticode 签名，而安装页说该签名将在证书办理完成后添加；企业管理的设备可能需要先经 IT 部门批准。'," -> added that MCP setup needs Node.js 18+ or Bun 1+ on every OS (src-tauri/src/mcp.rs; README for Linux) and the dated Authenticode check of the setup .exe; EN also reworded the signing wording to (will be added only after) so the SEO gate does not read it as a placeholder; other wording unchanged
 - [zh] "whyItMatters: '克隆 Getting Started vault 进行引导式浏览，或打开已有的 Markdown 文件夹。'," -> added the Obsidian-style vault example from the open-a-vault doc; rest unchanged
-- [zh] "whyItMatters: '在设置中添加模型提供方，或安装受支持的编程智能体命令行工具，Tolaria 随后会检测到它。'," -> added the MCP setup dialog; rest unchanged
+- [zh] "whyItMatters: '在设置中添加模型提供方，或安装受支持的编程智能体命令行工具，Tolaria 随后会检测到它。'," -> added the MCP setup dialog and its Node.js 18+/Bun 1+ requirement; rest unchanged
 - [zh] "'**Git 客户端。** 可对你连接的任意远程仓库执行提交、push、pull，查看整个 vault 和单篇笔记的历史、差异，并处理冲突。'," -> added AutoGit (guides/commit-and-push.md); rest unchanged
 - [zh] "'**AI 智能体与模型。** AI 面板以流式方式呈现命令行编程智能体（文档列出 Claude Code、Codex、GitHub Copilot、OpenCode、Pi、Antigravity CLI、Kiro 和 " -> added MCP append and client setup list (concepts/ai.md); agent and provider list unchanged
-- [zh] "'数据可能离开本机的环节在 AI。编程智能体在你的电脑上以各自的认证运行；托管模型提供方会收到你发送的笔记内容，而 Ollama 或 LM Studio 能把这些内容留在本地。提供方的 API 密钥不会保存在 vault" -> telemetry sentence was misleading: accepting the dialog enables crash reports and usage analytics; rest of the paragraph unchanged
+- [zh] "'数据可能离开本机的环节在 AI。编程智能体在你的电脑上以各自的认证运行；托管模型提供方会收到你发送的笔记内容，而 Ollama 或 LM Studio 能把这些内容留在本地。提供方的 API 密钥不会保存在 vault" -> privacy paragraph was misleading: the telemetry dialog also enables usage analytics, coding agents usually send note content to their provider, and Ollama/LM Studio stay local only with a local endpoint and model
 - [zh] "text: '以上是项目的声明和对其源代码的观察，不是审计结果；PromptQuorum 没有检查网络流量。官网和下载页上都没有找到隐私政策页面；最接近的文档是仓库中的[遥测设计说明](https://github.co" -> false now: a privacy policy page exists (Android app only)
 - [zh] "'**移动端测试版。** 没有试用 iPhone 和 iPad 应用及其 TestFlight 访问流程，文档对其功能也只作了简要说明。'," -> access is public now; added that no public Android download was found
 - [zh] "'**代码之外的隐私。** 没有发布隐私政策，关于同意机制和路径清除的说法来自仓库，而非审计。'," -> false now: a privacy policy is published for the Android app
+- [zh] "'平台': '自托管 Web 应用（Docker）'," -> Blinko platform cell was incomplete: Blinko also ships macOS, Windows, Linux and Android apps (blinko-review and Blinko tile)
 - [zh] "note: '两款应用都收录在 PromptQuorum 目录中；请在各自的条目中确认当前价格、许可证和平台。'," -> Obsidian row added, so 'Both apps' is wrong; added Obsidian price source
 - [zh] "a: 'Stable 由手动晋升，是下载页指向的渠道；Alpha 跟随主分支的每次推送，功能到得更早，但可能更不稳定。2026年10月24日数小时内就发布了多个 alpha 版，文档建议在切换渠道前先提交或 push v" -> alpha-build example date updated
 - [zh] "q: '有手机应用吗？'," -> question widened to Android (GSC query 'tolaria android')
@@ -742,15 +759,16 @@
 - [ko] "'입수 방법': '독립된 방침을 찾지 못했으며 [텔레메트리 설계 메모](https://github.com/refactoringhq/tolaria/blob/main/docs/adr/0016-sentr" -> false now: tolaria.md/privacy exists (dated 2026-12-15, Android app only)
 - [ko] "note: '확인한 버전: 안정 버전 2026.10.13, 2026년 10월 13일 릴리스([릴리스 페이지](https://github.com/refactoringhq/tolaria/releases" -> old version and date; replaced with v2026-12-04 and last update 2026-12-18
 - [ko] "'출처의 설명': 'README는 vault가 완전히 오프라인으로 작동한다고 하며, Git 원격 저장소와 호스팅 모델 제공업체에는 연결이 필요합니다'," -> incomplete: the update check also needs a connection (automaticUpdateChecks.ts)
-- [ko] "note: '다운로드 페이지에는 최소 운영체제 버전이 나와 있지 않습니다. README는 Windows 설치 파일이 Authenticode로 서명되었다고 하지만 설치 페이지는 인증서 준비 후 서명을" -> added the Linux Node.js requirement for the MCP server from the README; EN also reworded the signing wording to (will be added only after) so the SEO gate does not read it as a placeholder; other wording unchanged
+- [ko] "note: '다운로드 페이지에는 최소 운영체제 버전이 나와 있지 않습니다. README는 Windows 설치 파일이 Authenticode로 서명되었다고 하지만 설치 페이지는 인증서 준비 후 서명을" -> added that MCP setup needs Node.js 18+ or Bun 1+ on every OS (src-tauri/src/mcp.rs; README for Linux) and the dated Authenticode check of the setup .exe; EN also reworded the signing wording to (will be added only after) so the SEO gate does not read it as a placeholder; other wording unchanged
 - [ko] "whyItMatters: '안내 투어용 Getting Started vault를 복제하거나 기존 Markdown 폴더를 엽니다.'," -> added the Obsidian-style vault example from the open-a-vault doc; rest unchanged
-- [ko] "whyItMatters: '설정에서 모델 제공업체를 추가하거나 지원되는 코딩 에이전트 CLI를 설치하면 Tolaria가 이를 감지합니다.'," -> added the MCP setup dialog; rest unchanged
+- [ko] "whyItMatters: '설정에서 모델 제공업체를 추가하거나 지원되는 코딩 에이전트 CLI를 설치하면 Tolaria가 이를 감지합니다.'," -> added the MCP setup dialog and its Node.js 18+/Bun 1+ requirement; rest unchanged
 - [ko] "'**Git 클라이언트.** 연결한 모든 원격 저장소에 대해 커밋, push, pull, vault 전체와 노트별 기록, diff, 충돌 처리를 할 수 있습니다.'," -> added AutoGit (guides/commit-and-push.md); rest unchanged
 - [ko] "'**AI 에이전트와 모델.** AI 패널은 문서가 Claude Code, Codex, GitHub Copilot, OpenCode, Pi, Antigravity CLI, Kiro, Hermes A" -> added MCP append and client setup list (concepts/ai.md); agent and provider list unchanged
-- [ko] "'데이터가 컴퓨터를 떠날 수 있는 부분은 AI입니다. 코딩 에이전트는 자체 인증으로 사용자의 컴퓨터에서 실행되고, 호스팅 모델 제공업체는 사용자가 보낸 노트 맥락을 받으며, Ollama나 LM St" -> telemetry sentence was misleading: accepting the dialog enables crash reports and usage analytics; rest of the paragraph unchanged
+- [ko] "'데이터가 컴퓨터를 떠날 수 있는 부분은 AI입니다. 코딩 에이전트는 자체 인증으로 사용자의 컴퓨터에서 실행되고, 호스팅 모델 제공업체는 사용자가 보낸 노트 맥락을 받으며, Ollama나 LM St" -> privacy paragraph was misleading: the telemetry dialog also enables usage analytics, coding agents usually send note content to their provider, and Ollama/LM Studio stay local only with a local endpoint and model
 - [ko] "text: '이는 프로젝트의 선언과 소스 코드에서 관찰한 내용이며 감사 결과가 아닙니다. PromptQuorum은 네트워크 트래픽을 검사하지 않았습니다. 웹사이트와 다운로드 페이지에서 개인정보 처리" -> false now: a privacy policy page exists (Android app only)
 - [ko] "'**모바일 베타.** iPhone·iPad 앱과 TestFlight 접근 절차는 사용해 보지 않았으며, 문서도 기능을 간략하게만 설명합니다.'," -> access is public now; added that no public Android download was found
 - [ko] "'**코드 밖의 개인정보.** 공개된 개인정보 처리방침이 없고, 옵트인과 경로 제거에 관한 설명은 감사가 아니라 저장소에서 나온 것입니다.'," -> false now: a privacy policy is published for the Android app
+- [ko] "'플랫폼': '셀프 호스팅 웹 앱(Docker)'," -> Blinko platform cell was incomplete: Blinko also ships macOS, Windows, Linux and Android apps (blinko-review and Blinko tile)
 - [ko] "note: '두 앱 모두 PromptQuorum 디렉터리에 있습니다. 현재 가격, 라이선스, 플랫폼은 각 앱의 항목에서 확인하십시오.'," -> Obsidian row added, so 'Both apps' is wrong; added Obsidian price source
 - [ko] "a: 'Stable은 수동으로 승격되며 다운로드 페이지가 가리키는 채널입니다. Alpha는 메인 브랜치에 푸시할 때마다 따라가므로 기능이 더 일찍 들어오지만 덜 안정적일 수 있습니다. 2026년 1" -> alpha-build example date updated
 - [ko] "q: '모바일 앱이 있습니까?'," -> question widened to Android (GSC query 'tolaria android')

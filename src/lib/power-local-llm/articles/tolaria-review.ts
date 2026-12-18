@@ -176,7 +176,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Option: 'Android',
-            'How to get it': 'No public download found on 18 December 2026, although the repository contains an Android release build and the website has an Android privacy policy',
+            'How to get it': 'No public download found on 18 December 2026, although the repository contains an Android release build setup and the website has an Android privacy policy',
           },
           {
             Option: 'Website',
@@ -226,7 +226,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'What the sources say': 'The README says a vault works completely offline; Git remotes, hosted model providers and update checks need a connection',
           },
         ],
-        note: 'The download page lists no minimum operating-system versions. The README says Windows installers are Authenticode-signed, while the install page says that signing will be added only after certificate provisioning; company-managed devices may need IT approval first. On Linux, the README says the bundled MCP server needs Node.js installed from your distribution.',
+        note: 'The download page lists no minimum operating-system versions. The README says Windows installers are Authenticode-signed, while the install page says that signing will be added only after certificate provisioning; company-managed devices may need IT approval first. PromptQuorum inspected the 2026.12.4 setup .exe on 18 December 2026 without running it and found no embedded Authenticode signature. The MCP setup needs Node.js 18+ or Bun 1+ on your PATH on every system; on Linux, the README says to install Node.js from your distribution.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -249,7 +249,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Connect AI (optional)',
-            whyItMatters: 'Add a model provider in Settings, or install a supported coding-agent CLI that Tolaria then detects. External tools can be connected through the MCP setup dialog.',
+            whyItMatters: 'Add a model provider in Settings, or install a supported coding-agent CLI that Tolaria then detects. External tools can be connected through the MCP setup dialog. MCP setup needs Node.js 18+ or Bun 1+ on your PATH.',
           },
         ],
       },
@@ -274,7 +274,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Data Flow and Privacy',
         content: [
           '**The project describes Tolaria as files-first and offline-first: notes live in a folder you choose, there is no account, and the README says a vault works completely offline.** Sync is Git against any remote you set up, with "zero dependency on Tolaria servers" according to the README.',
-          'AI is where data can leave the machine. Coding agents run on your computer under their own authentication, a hosted model provider receives the note context you send it, and Ollama or LM Studio keep that context local. Provider API keys are not stored in vault settings; you save them on the device or read them from an environment variable. Telemetry is opt-in through a consent dialog on first launch: the dialog text describes crash reports (stack traces, app version, operating system and architecture, with no vault content or file paths), but in the source code, accepting it turns on both crash reporting and usage analytics. Settings has a separate switch for each.',
+          'AI is where data can leave the machine. Coding agents run on your computer under their own authentication, a hosted model provider receives the note context you send it, and Ollama or LM Studio keep that context local when both the endpoint and the model are local. Coding agents such as Claude Code or Codex usually send the note content they work on to their own provider. Provider API keys are not stored in vault settings; you save them on the device or read them from an environment variable. Telemetry is opt-in through a consent dialog on first launch: the dialog text describes crash reports (stack traces, app version, operating system and architecture, with no vault content or file paths), but in the source code, accepting it turns on both crash reporting and usage analytics. Settings has a separate switch for each.',
           'Other connections exist too. By default the desktop app checks the project\'s update feed on GitHub for new versions, which you can turn off in Settings, and remote images in pasted web content are downloaded into the vault\'s attachments folder.',
         ],
         callouts: [
@@ -329,7 +329,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             App: '[Blinko](/power-local-llm/blinko-review)',
-            Platforms: 'Self-hosted web app (Docker)',
+            Platforms: 'Docker server; macOS, Windows, Linux, Android',
             'Price / license': 'Free / GPL-3.0',
             'Key difference': 'Self-hosted notes with RAG search through a configured LLM provider; Tolaria is a desktop app on local files',
           },
@@ -354,7 +354,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Is there a mobile or Android app?',
-            a: 'An iPhone and iPad app is in public beta through [TestFlight](https://testflight.apple.com/join/7aPD4GAB). According to the documentation it offers a WYSIWYG editor, Git auto-commit and sync through iCloud or Files, while the AI panel and some power features are desktop-only so far. No public Android download was found on 18 December 2026, although the repository contains an Android release build.',
+            a: 'An iPhone and iPad app is in public beta through [TestFlight](https://testflight.apple.com/join/7aPD4GAB). According to the documentation it offers a WYSIWYG editor, Git auto-commit and sync through iCloud or Files, while the AI panel and some power features are desktop-only so far. No public Android download was found on 18 December 2026, although the repository contains an Android release build setup.',
           },
           {
             q: 'How does Tolaria compare with Obsidian?',
@@ -362,7 +362,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Does Tolaria work with MCP tools such as Claude Code or Cursor?',
-            a: 'Yes, per the documentation. Tolaria has an MCP server that can search, read, create, update and append to notes, and a setup dialog that writes its entry for Claude Code, Antigravity CLI, Cursor or a generic MCP config, or lets you copy the snippet. Closing the dialog leaves third-party files untouched.',
+            a: 'Yes, per the documentation. Tolaria has an MCP server that can search, read, create, update and append to notes, and a setup dialog that writes its entry for Claude Code, Antigravity CLI, Cursor or a generic MCP config, or lets you copy the snippet. Closing the dialog leaves third-party files untouched. MCP setup needs Node.js 18+ or Bun 1+ on your PATH.',
           },
           {
             q: 'What license is Tolaria under, and can I reuse the name?',
@@ -642,7 +642,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Option: 'Android',
-            Bezug: 'Am 18. Dezember 2026 wurde kein öffentlicher Download gefunden, obwohl das Repository einen Android-Release-Build enthält und die Website eine Datenschutzerklärung für Android hat',
+            Bezug: 'Am 18. Dezember 2026 wurde kein öffentlicher Download gefunden, obwohl das Repository eine Konfiguration für Android-Release-Builds enthält und die Website eine Datenschutzerklärung für Android hat',
           },
           {
             Option: 'Website',
@@ -692,7 +692,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Angaben der Quellen': 'Laut README funktioniert ein Vault vollständig offline; Git-Remotes, gehostete Modellanbieter und die Update-Prüfung brauchen eine Verbindung',
           },
         ],
-        note: 'Die Download-Seite nennt keine Mindestversionen der Betriebssysteme. Laut README sind die Windows-Installer per Authenticode signiert, die Installationsseite sagt dagegen, diese Signatur werde nach der Zertifikatsbeschaffung noch ergänzt; auf firmenverwalteten Geräten kann zuvor eine Freigabe durch die IT nötig sein. Unter Linux braucht der mitgelieferte MCP-Server laut README ein aus der Distribution installiertes Node.js.',
+        note: 'Die Download-Seite nennt keine Mindestversionen der Betriebssysteme. Laut README sind die Windows-Installer per Authenticode signiert, die Installationsseite sagt dagegen, diese Signatur werde nach der Zertifikatsbeschaffung noch ergänzt; auf firmenverwalteten Geräten kann zuvor eine Freigabe durch die IT nötig sein. PromptQuorum hat die Setup-.exe von 2026.12.4 am 18. Dezember 2026 untersucht, ohne sie auszuführen, und keine eingebettete Authenticode-Signatur gefunden. Die MCP-Einrichtung braucht auf jedem System Node.js 18+ oder Bun 1+ im PATH; unter Linux soll Node.js laut README aus der Distribution installiert werden.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -715,7 +715,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'KI anbinden (optional)',
-            whyItMatters: 'Richten Sie in den Einstellungen einen Modellanbieter ein oder installieren Sie ein unterstütztes Coding-Agent-CLI, das Tolaria dann erkennt. Externe Werkzeuge lassen sich über den MCP-Einrichtungsdialog anbinden.',
+            whyItMatters: 'Richten Sie in den Einstellungen einen Modellanbieter ein oder installieren Sie ein unterstütztes Coding-Agent-CLI, das Tolaria dann erkennt. Externe Werkzeuge lassen sich über den MCP-Einrichtungsdialog anbinden. Die MCP-Einrichtung braucht Node.js 18+ oder Bun 1+ im PATH.',
           },
         ],
       },
@@ -740,7 +740,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Datenfluss und Datenschutz',
         content: [
           '**Das Projekt beschreibt Tolaria als „files-first“ und „offline-first“: Notizen liegen in einem Ordner Ihrer Wahl, es gibt kein Konto, und laut README funktioniert ein Vault vollständig offline.** Die Synchronisierung läuft über Git mit einem beliebigen Remote, nach dem README „ohne Abhängigkeit von Tolaria-Servern“.',
-          'Bei der KI können Daten den Rechner verlassen. Coding-Agenten laufen auf Ihrem Computer mit ihrer eigenen Authentifizierung, ein gehosteter Modellanbieter erhält den Notizkontext, den Sie ihm senden, und Ollama oder LM Studio halten diesen Kontext lokal. API-Schlüssel der Anbieter werden nicht in den Vault-Einstellungen gespeichert; Sie hinterlegen sie auf dem Gerät oder lesen sie aus einer Umgebungsvariablen. Die Telemetrie ist über einen Einwilligungsdialog beim ersten Start freiwillig: Der Dialogtext beschreibt Absturzberichte (Stacktraces, App-Version, Betriebssystem und Architektur, ohne Vault-Inhalte oder Dateipfade), laut Quellcode schaltet die Zustimmung aber sowohl Absturzberichte als auch die Nutzungsanalyse ein. In den Einstellungen gibt es für beides einen eigenen Schalter.',
+          'Bei der KI können Daten den Rechner verlassen. Coding-Agenten laufen auf Ihrem Computer mit ihrer eigenen Authentifizierung, ein gehosteter Modellanbieter erhält den Notizkontext, den Sie ihm senden, und Ollama oder LM Studio halten diesen Kontext lokal, wenn Endpunkt und Modell lokal sind. Coding-Agenten wie Claude Code oder Codex senden die bearbeiteten Notizinhalte in der Regel an ihren eigenen Anbieter. API-Schlüssel der Anbieter werden nicht in den Vault-Einstellungen gespeichert; Sie hinterlegen sie auf dem Gerät oder lesen sie aus einer Umgebungsvariablen. Die Telemetrie ist über einen Einwilligungsdialog beim ersten Start freiwillig: Der Dialogtext beschreibt Absturzberichte (Stacktraces, App-Version, Betriebssystem und Architektur, ohne Vault-Inhalte oder Dateipfade), laut Quellcode schaltet die Zustimmung aber sowohl Absturzberichte als auch die Nutzungsanalyse ein. In den Einstellungen gibt es für beides einen eigenen Schalter.',
           'Es gibt weitere Verbindungen. Standardmäßig prüft die Desktop-App den Update-Feed des Projekts auf GitHub auf neue Versionen, was sich in den Einstellungen abschalten lässt, und entfernte Bilder in eingefügten Webinhalten werden in den Anhänge-Ordner des Vaults heruntergeladen.',
         ],
         callouts: [
@@ -795,7 +795,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             App: '[Blinko](/de/power-local-llm/blinko-review)',
-            Plattformen: 'Selbst gehostete Web-App (Docker)',
+            Plattformen: 'Docker-Server; macOS, Windows, Linux, Android',
             'Preis / Lizenz': 'Kostenlos / GPL-3.0',
             'Wichtigster Unterschied': 'Selbst gehostete Notizen mit RAG-Suche über einen eingerichteten LLM-Anbieter; Tolaria ist eine Desktop-App auf lokalen Dateien',
           },
@@ -820,7 +820,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Gibt es eine mobile App oder eine Android-App?',
-            a: 'Eine App für iPhone und iPad befindet sich in einer öffentlichen Beta über [TestFlight](https://testflight.apple.com/join/7aPD4GAB). Laut Dokumentation bietet sie einen WYSIWYG-Editor, automatische Git-Commits und Synchronisierung über iCloud oder Dateien, während das KI-Panel und einige Profifunktionen bisher nur am Desktop verfügbar sind. Am 18. Dezember 2026 wurde kein öffentlicher Android-Download gefunden, obwohl das Repository einen Android-Release-Build enthält.',
+            a: 'Eine App für iPhone und iPad befindet sich in einer öffentlichen Beta über [TestFlight](https://testflight.apple.com/join/7aPD4GAB). Laut Dokumentation bietet sie einen WYSIWYG-Editor, automatische Git-Commits und Synchronisierung über iCloud oder Dateien, während das KI-Panel und einige Profifunktionen bisher nur am Desktop verfügbar sind. Am 18. Dezember 2026 wurde kein öffentlicher Android-Download gefunden, obwohl das Repository eine Konfiguration für Android-Release-Builds enthält.',
           },
           {
             q: 'Wie schneidet Tolaria im Vergleich mit Obsidian ab?',
@@ -828,7 +828,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Funktioniert Tolaria mit MCP-Werkzeugen wie Claude Code oder Cursor?',
-            a: 'Ja, laut Dokumentation. Tolaria hat einen MCP-Server, der Notizen suchen, lesen, anlegen, aktualisieren und ergänzen kann, und einen Einrichtungsdialog, der den Eintrag für Claude Code, Antigravity CLI, Cursor oder eine generische MCP-Konfiguration schreibt oder das Snippet kopieren lässt. Beim Schließen des Dialogs bleiben fremde Dateien unverändert.',
+            a: 'Ja, laut Dokumentation. Tolaria hat einen MCP-Server, der Notizen suchen, lesen, anlegen, aktualisieren und ergänzen kann, und einen Einrichtungsdialog, der den Eintrag für Claude Code, Antigravity CLI, Cursor oder eine generische MCP-Konfiguration schreibt oder das Snippet kopieren lässt. Beim Schließen des Dialogs bleiben fremde Dateien unverändert. Die MCP-Einrichtung braucht Node.js 18+ oder Bun 1+ im PATH.',
           },
           {
             q: 'Unter welcher Lizenz steht Tolaria, und darf ich den Namen verwenden?',
@@ -1033,7 +1033,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'Opción': 'Android',
-            'Cómo conseguirlo': 'El 18 de diciembre de 2026 no se encontró ninguna descarga pública, aunque el repositorio contiene una compilación de lanzamiento para Android y el sitio tiene una política de privacidad para Android',
+            'Cómo conseguirlo': 'El 18 de diciembre de 2026 no se encontró ninguna descarga pública, aunque el repositorio contiene la configuración para compilar la versión de Android y el sitio tiene una política de privacidad para Android',
           },
           {
             'Opción': 'Sitio web',
@@ -1083,7 +1083,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Qué dicen las fuentes': 'Según el README, un vault funciona totalmente sin conexión; los remotos Git, los proveedores alojados y la búsqueda de actualizaciones necesitan conexión',
           },
         ],
-        note: 'La página de descarga no indica versiones mínimas de sistema operativo. El README dice que los instaladores de Windows están firmados con Authenticode, mientras que la página de instalación señala que esa firma se añadirá tras obtener el certificado; en equipos gestionados por una empresa puede hacer falta la aprobación de TI. En Linux, según el README, el servidor MCP incluido necesita Node.js instalado desde tu distribución.',
+        note: 'La página de descarga no indica versiones mínimas de sistema operativo. El README dice que los instaladores de Windows están firmados con Authenticode, mientras que la página de instalación señala que esa firma se añadirá tras obtener el certificado; en equipos gestionados por una empresa puede hacer falta la aprobación de TI. PromptQuorum inspeccionó el .exe de instalación de 2026.12.4 el 18 de diciembre de 2026, sin ejecutarlo, y no encontró ninguna firma Authenticode incrustada. La configuración de MCP necesita Node.js 18+ o Bun 1+ en el PATH en cualquier sistema; en Linux, el README indica instalar Node.js desde tu distribución.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -1106,7 +1106,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Conectar la IA (opcional)',
-            whyItMatters: 'Añade un proveedor de modelos en los ajustes o instala un CLI de agente de código compatible, que Tolaria detecta después. Las herramientas externas se conectan mediante el diálogo de configuración de MCP.',
+            whyItMatters: 'Añade un proveedor de modelos en los ajustes o instala un CLI de agente de código compatible, que Tolaria detecta después. Las herramientas externas se conectan mediante el diálogo de configuración de MCP. La configuración de MCP necesita Node.js 18+ o Bun 1+ en el PATH.',
           },
         ],
       },
@@ -1131,7 +1131,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Flujo de datos y privacidad',
         content: [
           '**El proyecto describe Tolaria como «files-first» y «offline-first»: las notas viven en una carpeta que tú eliges, no hay cuenta y, según el README, un vault funciona totalmente sin conexión.** La sincronización es Git contra cualquier remoto que configures, con «cero dependencia de los servidores de Tolaria» según el README.',
-          'La IA es donde los datos pueden salir del equipo. Los agentes de código se ejecutan en tu ordenador con su propia autenticación, un proveedor de modelos alojado recibe el contexto de las notas que le envías, y Ollama o LM Studio mantienen ese contexto en local. Las claves de API de los proveedores no se guardan en los ajustes del vault: las guardas en el dispositivo o las lees desde una variable de entorno. La telemetría es voluntaria mediante un cuadro de consentimiento en el primer arranque: su texto describe informes de fallos (trazas de error, versión de la app, sistema operativo y arquitectura, sin contenido del vault ni rutas de archivo), pero según el código fuente, aceptar activa tanto los informes de fallos como la analítica de uso. Los ajustes tienen un interruptor para cada uno.',
+          'La IA es donde los datos pueden salir del equipo. Los agentes de código se ejecutan en tu ordenador con su propia autenticación, un proveedor de modelos alojado recibe el contexto de las notas que le envías, y Ollama o LM Studio mantienen ese contexto en local cuando tanto el punto de acceso como el modelo son locales. Los agentes de código como Claude Code o Codex suelen enviar a su propio proveedor el contenido de las notas con el que trabajan. Las claves de API de los proveedores no se guardan en los ajustes del vault: las guardas en el dispositivo o las lees desde una variable de entorno. La telemetría es voluntaria mediante un cuadro de consentimiento en el primer arranque: su texto describe informes de fallos (trazas de error, versión de la app, sistema operativo y arquitectura, sin contenido del vault ni rutas de archivo), pero según el código fuente, aceptar activa tanto los informes de fallos como la analítica de uso. Los ajustes tienen un interruptor para cada uno.',
           'Hay además otras conexiones. De forma predeterminada, la app de escritorio consulta en GitHub el canal de actualizaciones del proyecto, algo que puedes desactivar en los ajustes, y las imágenes remotas de contenido web pegado se descargan en la carpeta de adjuntos del vault.',
         ],
         callouts: [
@@ -1186,7 +1186,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             App: '[Blinko](/es/power-local-llm/blinko-review)',
-            Plataformas: 'App web autoalojada (Docker)',
+            Plataformas: 'Servidor Docker; macOS, Windows, Linux, Android',
             'Precio / licencia': 'Gratis / GPL-3.0',
             'Diferencia clave': 'Notas autoalojadas con búsqueda RAG mediante un proveedor de LLM configurado; Tolaria es una app de escritorio sobre archivos locales',
           },
@@ -1211,7 +1211,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Hay una app móvil o para Android?',
-            a: 'Una app para iPhone y iPad está en beta pública mediante [TestFlight](https://testflight.apple.com/join/7aPD4GAB). Según la documentación ofrece un editor WYSIWYG, commits automáticos de Git y sincronización mediante iCloud o Archivos, mientras que el panel de IA y algunas funciones avanzadas son por ahora solo de escritorio. El 18 de diciembre de 2026 no se encontró ninguna descarga pública para Android, aunque el repositorio contiene una compilación de lanzamiento para Android.',
+            a: 'Una app para iPhone y iPad está en beta pública mediante [TestFlight](https://testflight.apple.com/join/7aPD4GAB). Según la documentación ofrece un editor WYSIWYG, commits automáticos de Git y sincronización mediante iCloud o Archivos, mientras que el panel de IA y algunas funciones avanzadas son por ahora solo de escritorio. El 18 de diciembre de 2026 no se encontró ninguna descarga pública para Android, aunque el repositorio contiene la configuración para compilar la versión de Android.',
           },
           {
             q: '¿Cómo se compara Tolaria con Obsidian?',
@@ -1219,7 +1219,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Funciona Tolaria con herramientas MCP como Claude Code o Cursor?',
-            a: 'Sí, según la documentación. Tolaria tiene un servidor MCP que puede buscar, leer, crear, actualizar y ampliar notas, y un diálogo de configuración que escribe su entrada para Claude Code, Antigravity CLI, Cursor o una configuración MCP genérica, o permite copiar el fragmento. Al cerrar el diálogo, los archivos de terceros no se tocan.',
+            a: 'Sí, según la documentación. Tolaria tiene un servidor MCP que puede buscar, leer, crear, actualizar y ampliar notas, y un diálogo de configuración que escribe su entrada para Claude Code, Antigravity CLI, Cursor o una configuración MCP genérica, o permite copiar el fragmento. Al cerrar el diálogo, los archivos de terceros no se tocan. La configuración de MCP necesita Node.js 18+ o Bun 1+ en el PATH.',
           },
           {
             q: '¿Con qué licencia se distribuye Tolaria y puedo reutilizar el nombre?',
@@ -1424,7 +1424,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Option: 'Android',
-            'Comment l’obtenir': 'Aucun téléchargement public trouvé le 18 décembre 2026, bien que le dépôt contienne une version de publication Android et que le site propose une politique de confidentialité Android',
+            'Comment l’obtenir': 'Aucun téléchargement public trouvé le 18 décembre 2026, bien que le dépôt contienne la configuration de build pour Android et que le site propose une politique de confidentialité Android',
           },
           {
             Option: 'Site web',
@@ -1474,7 +1474,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Ce que disent les sources': 'Selon le README, un vault fonctionne entièrement hors ligne ; les dépôts Git distants, les fournisseurs hébergés et la recherche de mises à jour exigent une connexion',
           },
         ],
-        note: 'La page de téléchargement n’indique aucune version minimale des systèmes. Le README dit que les installeurs Windows sont signés Authenticode, alors que la page d’installation précise que cette signature sera ajoutée après l’obtention du certificat ; sur un poste géré par l’entreprise, une validation de la DSI peut être nécessaire. Sous Linux, selon le README, le serveur MCP fourni a besoin de Node.js installé depuis votre distribution.',
+        note: 'La page de téléchargement n’indique aucune version minimale des systèmes. Le README dit que les installeurs Windows sont signés Authenticode, alors que la page d’installation précise que cette signature sera ajoutée après l’obtention du certificat ; sur un poste géré par l’entreprise, une validation de la DSI peut être nécessaire. PromptQuorum a examiné le .exe d’installation 2026.12.4 le 18 décembre 2026, sans l’exécuter, et n’y a trouvé aucune signature Authenticode intégrée. La configuration MCP exige Node.js 18+ ou Bun 1+ dans le PATH sur tous les systèmes ; sous Linux, le README demande d’installer Node.js depuis votre distribution.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -1497,7 +1497,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Connecter l’IA (facultatif)',
-            whyItMatters: 'Ajoutez un fournisseur de modèle dans les réglages ou installez un CLI d’agent de code pris en charge, que Tolaria détecte ensuite. Les outils externes se connectent via la boîte de configuration MCP.',
+            whyItMatters: 'Ajoutez un fournisseur de modèle dans les réglages ou installez un CLI d’agent de code pris en charge, que Tolaria détecte ensuite. Les outils externes se connectent via la boîte de configuration MCP. La configuration MCP exige Node.js 18+ ou Bun 1+ dans le PATH.',
           },
         ],
       },
@@ -1522,7 +1522,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Flux de données et confidentialité',
         content: [
           '**Le projet décrit Tolaria comme « files-first » et « offline-first » : les notes vivent dans un dossier de votre choix, il n’y a pas de compte et, selon le README, un vault fonctionne entièrement hors ligne.** La synchronisation passe par Git vers n’importe quel dépôt distant, avec « zéro dépendance aux serveurs de Tolaria » d’après le README.',
-          'C’est avec l’IA que des données peuvent quitter l’ordinateur. Les agents de code s’exécutent sur votre machine avec leur propre authentification, un fournisseur de modèle hébergé reçoit le contexte des notes que vous lui envoyez, et Ollama ou LM Studio gardent ce contexte en local. Les clés d’API des fournisseurs ne sont pas stockées dans les réglages du vault : vous les enregistrez sur l’appareil ou les lisez depuis une variable d’environnement. La télémétrie est facultative grâce à une boîte de dialogue de consentement au premier lancement : son texte décrit des rapports de plantage (traces de pile, version de l’application, système et architecture, sans contenu de vault ni chemins de fichiers), mais d’après le code source, accepter active à la fois les rapports de plantage et les statistiques d’usage. Les réglages proposent un interrupteur pour chacun.',
+          'C’est avec l’IA que des données peuvent quitter l’ordinateur. Les agents de code s’exécutent sur votre machine avec leur propre authentification, un fournisseur de modèle hébergé reçoit le contexte des notes que vous lui envoyez, et Ollama ou LM Studio gardent ce contexte en local lorsque le point d’accès et le modèle sont tous deux locaux. Les agents de code comme Claude Code ou Codex envoient généralement à leur propre fournisseur le contenu des notes qu’ils traitent. Les clés d’API des fournisseurs ne sont pas stockées dans les réglages du vault : vous les enregistrez sur l’appareil ou les lisez depuis une variable d’environnement. La télémétrie est facultative grâce à une boîte de dialogue de consentement au premier lancement : son texte décrit des rapports de plantage (traces de pile, version de l’application, système et architecture, sans contenu de vault ni chemins de fichiers), mais d’après le code source, accepter active à la fois les rapports de plantage et les statistiques d’usage. Les réglages proposent un interrupteur pour chacun.',
           'D’autres connexions existent. Par défaut, l’application de bureau consulte le flux de mises à jour du projet sur GitHub, ce que vous pouvez désactiver dans les réglages, et les images distantes d’un contenu web collé sont téléchargées dans le dossier des pièces jointes du vault.',
         ],
         callouts: [
@@ -1577,7 +1577,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Application: '[Blinko](/fr/power-local-llm/blinko-review)',
-            Plateformes: 'Application web auto-hébergée (Docker)',
+            Plateformes: 'Serveur Docker ; macOS, Windows, Linux, Android',
             'Prix / licence': 'Gratuit / GPL-3.0',
             'Différence clé': 'Notes auto-hébergées avec recherche RAG via un fournisseur de LLM configuré ; Tolaria est une application de bureau sur fichiers locaux',
           },
@@ -1602,7 +1602,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Existe-t-il une application mobile ou Android ?',
-            a: 'Une application pour iPhone et iPad est en bêta publique via [TestFlight](https://testflight.apple.com/join/7aPD4GAB). Selon la documentation, elle propose un éditeur WYSIWYG, des commits Git automatiques et une synchronisation par iCloud ou Fichiers, tandis que le panneau d’IA et certaines fonctions avancées restent pour l’instant réservés au bureau. Aucun téléchargement Android public n’a été trouvé le 18 décembre 2026, bien que le dépôt contienne une version de publication Android.',
+            a: 'Une application pour iPhone et iPad est en bêta publique via [TestFlight](https://testflight.apple.com/join/7aPD4GAB). Selon la documentation, elle propose un éditeur WYSIWYG, des commits Git automatiques et une synchronisation par iCloud ou Fichiers, tandis que le panneau d’IA et certaines fonctions avancées restent pour l’instant réservés au bureau. Aucun téléchargement Android public n’a été trouvé le 18 décembre 2026, bien que le dépôt contienne la configuration de build pour Android.',
           },
           {
             q: 'Comment Tolaria se compare-t-il à Obsidian ?',
@@ -1610,7 +1610,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Tolaria fonctionne-t-il avec des outils MCP comme Claude Code ou Cursor ?',
-            a: 'Oui, selon la documentation. Tolaria dispose d’un serveur MCP capable de chercher, lire, créer, mettre à jour et compléter des notes, et d’une boîte de configuration qui écrit son entrée pour Claude Code, Antigravity CLI, Cursor ou une configuration MCP générique, ou permet de copier l’extrait. Fermer la boîte laisse les fichiers tiers intacts.',
+            a: 'Oui, selon la documentation. Tolaria dispose d’un serveur MCP capable de chercher, lire, créer, mettre à jour et compléter des notes, et d’une boîte de configuration qui écrit son entrée pour Claude Code, Antigravity CLI, Cursor ou une configuration MCP générique, ou permet de copier l’extrait. Fermer la boîte laisse les fichiers tiers intacts. La configuration MCP exige Node.js 18+ ou Bun 1+ dans le PATH.',
           },
           {
             q: 'Sous quelle licence est Tolaria, et puis-je réutiliser son nom ?',
@@ -1815,7 +1815,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '項目': 'Android',
-            '入手方法': '2026年12月18日時点で公開ダウンロードは見つかりませんでした。ただしリポジトリにはAndroidのリリースビルドがあり、公式サイトにはAndroid向けのプライバシーポリシーがあります',
+            '入手方法': '2026年12月18日時点で公開ダウンロードは見つかりませんでした。ただしリポジトリにはAndroid向けリリースビルドの設定があり、公式サイトにはAndroid向けのプライバシーポリシーがあります',
           },
           {
             '項目': '公式サイト',
@@ -1865,7 +1865,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '情報源の記載': 'READMEではvaultは完全にオフラインで動作するとされ、Gitリモート、ホスト型モデル、更新確認には接続が必要です',
           },
         ],
-        note: 'ダウンロードページには最低OSバージョンの記載がありません。READMEはWindowsインストーラーがAuthenticode署名済みとしていますが、インストールページでは証明書の準備後に署名を追加するとしており、企業管理の端末ではIT部門の承認が必要になる場合があります。READMEによると、Linuxでは同梱のMCPサーバーにディストリビューションから導入したNode.jsが必要です。',
+        note: 'ダウンロードページには最低OSバージョンの記載がありません。READMEはWindowsインストーラーがAuthenticode署名済みとしていますが、インストールページでは証明書の準備後に署名を追加するとしており、企業管理の端末ではIT部門の承認が必要になる場合があります。PromptQuorumが2026年12月18日に2026.12.4のセットアップ.exeを実行せずに調べたところ、埋め込みのAuthenticode署名は見つかりませんでした。MCPの設定には、どのOSでもPATH上のNode.js 18以上またはBun 1以上が必要です。READMEによると、LinuxではNode.jsをディストリビューションから導入します。',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -1888,7 +1888,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'AIを接続する（任意）',
-            whyItMatters: '設定でモデル提供元を追加するか、対応するコーディングエージェントのCLIをインストールするとTolariaが検出します。外部ツールはMCP設定ダイアログから接続できます。',
+            whyItMatters: '設定でモデル提供元を追加するか、対応するコーディングエージェントのCLIをインストールするとTolariaが検出します。外部ツールはMCP設定ダイアログから接続できます。MCPの設定にはPATH上のNode.js 18以上またはBun 1以上が必要です。',
           },
         ],
       },
@@ -1913,7 +1913,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'データの流れとプライバシー',
         content: [
           '**プロジェクトはTolariaを「files-first」「offline-first」と説明しています。ノートは自分で選んだフォルダにあり、アカウントは不要で、READMEによればvaultは完全にオフラインで動作します。** 同期は設定した任意のリモートに対するGitで行い、READMEでは「Tolariaのサーバーへの依存はゼロ」とされています。',
-          'データがパソコンの外に出る可能性があるのはAIの部分です。コーディングエージェントは各自の認証でお使いのPC上で動作し、ホスト型のモデル提供元には送信したノートの内容が渡され、OllamaやLM Studioを使えばその内容はローカルに留まります。提供元のAPIキーはvaultの設定には保存されず、端末に保存するか環境変数から読み込みます。テレメトリは初回起動時の同意ダイアログによるオプトインです。ダイアログの文言が説明するのはクラッシュレポート（スタックトレース、アプリのバージョン、OSとアーキテクチャ。vaultの内容やファイルパスは含まれません）ですが、ソースコードでは、同意するとクラッシュレポートと使用状況分析の両方が有効になります。設定にはそれぞれ別のスイッチがあります。',
+          'データがパソコンの外に出る可能性があるのはAIの部分です。コーディングエージェントは各自の認証でお使いのPC上で動作し、ホスト型のモデル提供元には送信したノートの内容が渡され、OllamaやLM Studioでは、エンドポイントとモデルの両方がローカルであれば、その内容はローカルに留まります。Claude CodeやCodexなどのコーディングエージェントは、通常、作業対象のノート内容を各自の提供元に送信します。提供元のAPIキーはvaultの設定には保存されず、端末に保存するか環境変数から読み込みます。テレメトリは初回起動時の同意ダイアログによるオプトインです。ダイアログの文言が説明するのはクラッシュレポート（スタックトレース、アプリのバージョン、OSとアーキテクチャ。vaultの内容やファイルパスは含まれません）ですが、ソースコードでは、同意するとクラッシュレポートと使用状況分析の両方が有効になります。設定にはそれぞれ別のスイッチがあります。',
           'ほかにも通信があります。デスクトップアプリは既定でGitHub上のプロジェクトの更新フィードを確認して新版を調べます（設定でオフにできます）。また、貼り付けたWebコンテンツ内のリモート画像はvaultの添付フォルダにダウンロードされます。',
         ],
         callouts: [
@@ -1968,7 +1968,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'アプリ': '[Blinko](/ja/power-local-llm/blinko-review)',
-            '対応プラットフォーム': 'セルフホスト型Webアプリ（Docker）',
+            '対応プラットフォーム': 'Dockerサーバー／macOS、Windows、Linux、Android',
             '価格／ライセンス': '無料 / GPL-3.0',
             '主な違い': '設定したLLM提供元を介したRAG検索付きのセルフホスト型ノート。Tolariaはローカルファイル上のデスクトップアプリ',
           },
@@ -1993,7 +1993,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'モバイルアプリやAndroid版はありますか。',
-            a: 'iPhoneとiPad向けアプリは[TestFlight](https://testflight.apple.com/join/7aPD4GAB)で公開ベータ提供中です。ドキュメントによればWYSIWYGエディタ、Gitの自動コミット、iCloudまたはファイル経由の同期を備え、AIパネルや一部の上級機能は今のところデスクトップ専用です。Androidの公開ダウンロードは2026年12月18日時点で見つかりませんでしたが、リポジトリにはAndroidのリリースビルドがあります。',
+            a: 'iPhoneとiPad向けアプリは[TestFlight](https://testflight.apple.com/join/7aPD4GAB)で公開ベータ提供中です。ドキュメントによればWYSIWYGエディタ、Gitの自動コミット、iCloudまたはファイル経由の同期を備え、AIパネルや一部の上級機能は今のところデスクトップ専用です。Androidの公開ダウンロードは2026年12月18日時点で見つかりませんでしたが、リポジトリにはAndroid向けリリースビルドの設定があります。',
           },
           {
             q: 'TolariaはObsidianとどう違いますか。',
@@ -2001,7 +2001,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'TolariaはClaude CodeやCursorなどのMCPツールで使えますか。',
-            a: 'ドキュメントによれば使えます。TolariaのMCPサーバーはノートの検索、読み取り、作成、更新、追記ができ、設定ダイアログでClaude Code、Antigravity CLI、Cursor、汎用MCP設定に登録内容を書き込むか、スニペットをコピーできます。ダイアログを閉じれば他社ツールのファイルは変更されません。',
+            a: 'ドキュメントによれば使えます。TolariaのMCPサーバーはノートの検索、読み取り、作成、更新、追記ができ、設定ダイアログでClaude Code、Antigravity CLI、Cursor、汎用MCP設定に登録内容を書き込むか、スニペットをコピーできます。ダイアログを閉じれば他社ツールのファイルは変更されません。MCPの設定にはPATH上のNode.js 18以上またはBun 1以上が必要です。',
           },
           {
             q: 'Tolariaのライセンスは何で、名前は再利用できますか。',
@@ -2206,7 +2206,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'Opção': 'Android',
-            'Onde obter': 'Nenhum download público foi encontrado em 18 de dezembro de 2026, embora o repositório contenha uma versão de lançamento para Android e o site tenha uma política de privacidade para Android',
+            'Onde obter': 'Nenhum download público foi encontrado em 18 de dezembro de 2026, embora o repositório contenha a configuração para gerar o app Android e o site tenha uma política de privacidade para Android',
           },
           {
             'Opção': 'Site',
@@ -2256,7 +2256,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'O que dizem as fontes': 'Segundo o README, um vault funciona totalmente offline; remotos Git, provedores hospedados e a verificação de atualizações exigem conexão',
           },
         ],
-        note: 'A página de download não informa versões mínimas de sistema operacional. O README diz que os instaladores do Windows têm assinatura Authenticode, enquanto a página de instalação afirma que essa assinatura ainda será acrescentada após a obtenção do certificado; em dispositivos gerenciados por empresas, pode ser preciso aprovação da TI. No Linux, segundo o README, o servidor MCP incluído precisa do Node.js instalado pela sua distribuição.',
+        note: 'A página de download não informa versões mínimas de sistema operacional. O README diz que os instaladores do Windows têm assinatura Authenticode, enquanto a página de instalação afirma que essa assinatura ainda será acrescentada após a obtenção do certificado; em dispositivos gerenciados por empresas, pode ser preciso aprovação da TI. A PromptQuorum inspecionou o .exe de instalação da versão 2026.12.4 em 18 de dezembro de 2026, sem executá-lo, e não encontrou assinatura Authenticode incorporada. A configuração do MCP exige Node.js 18+ ou Bun 1+ no PATH em qualquer sistema; no Linux, o README manda instalar o Node.js pela distribuição.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -2279,7 +2279,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Conectar a IA (opcional)',
-            whyItMatters: 'Adicione um provedor de modelos nas configurações ou instale uma CLI de agente de código compatível, que o Tolaria passa a detectar. Ferramentas externas podem ser conectadas pela janela de configuração do MCP.',
+            whyItMatters: 'Adicione um provedor de modelos nas configurações ou instale uma CLI de agente de código compatível, que o Tolaria passa a detectar. Ferramentas externas podem ser conectadas pela janela de configuração do MCP. A configuração do MCP exige Node.js 18+ ou Bun 1+ no PATH.',
           },
         ],
       },
@@ -2304,7 +2304,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Fluxo de dados e privacidade',
         content: [
           '**O projeto descreve o Tolaria como "files-first" e "offline-first": as notas ficam em uma pasta de sua escolha, não há conta e, segundo o README, um vault funciona totalmente offline.** A sincronização é Git em qualquer remoto que você configurar, com "zero dependência dos servidores do Tolaria" segundo o README.',
-          'É na IA que os dados podem sair do computador. Os agentes de código rodam na sua máquina com a própria autenticação, um provedor de modelos hospedado recebe o contexto das notas que você envia, e Ollama ou LM Studio mantêm esse contexto local. As chaves de API dos provedores não são guardadas nas configurações do vault: você as salva no dispositivo ou as lê de uma variável de ambiente. A telemetria é voluntária por meio de uma caixa de consentimento na primeira abertura: o texto da caixa descreve relatórios de falhas (stack traces, versão do app, sistema operacional e arquitetura, sem conteúdo do vault nem caminhos de arquivo), mas, segundo o código-fonte, aceitar ativa tanto os relatórios de falhas quanto a análise de uso. As configurações têm uma chave separada para cada um.',
+          'É na IA que os dados podem sair do computador. Os agentes de código rodam na sua máquina com a própria autenticação, um provedor de modelos hospedado recebe o contexto das notas que você envia, e Ollama ou LM Studio mantêm esse contexto local quando o endpoint e o modelo são locais. Agentes de código como Claude Code ou Codex normalmente enviam ao próprio provedor o conteúdo das notas em que trabalham. As chaves de API dos provedores não são guardadas nas configurações do vault: você as salva no dispositivo ou as lê de uma variável de ambiente. A telemetria é voluntária por meio de uma caixa de consentimento na primeira abertura: o texto da caixa descreve relatórios de falhas (stack traces, versão do app, sistema operacional e arquitetura, sem conteúdo do vault nem caminhos de arquivo), mas, segundo o código-fonte, aceitar ativa tanto os relatórios de falhas quanto a análise de uso. As configurações têm uma chave separada para cada um.',
           'Há também outras conexões. Por padrão, o app de desktop consulta no GitHub o canal de atualizações do projeto, o que você pode desativar nas configurações, e imagens remotas de conteúdo web colado são baixadas para a pasta de anexos do vault.',
         ],
         callouts: [
@@ -2359,7 +2359,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             App: '[Blinko](/pt/power-local-llm/blinko-review)',
-            Plataformas: 'App web auto-hospedado (Docker)',
+            Plataformas: 'Servidor Docker; macOS, Windows, Linux, Android',
             'Preço / licença': 'Grátis / GPL-3.0',
             'Diferença principal': 'Notas auto-hospedadas com busca RAG por um provedor de LLM configurado; o Tolaria é um app de desktop sobre arquivos locais',
           },
@@ -2384,7 +2384,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Existe um app para celular ou Android?',
-            a: 'Um app para iPhone e iPad está em beta público pelo [TestFlight](https://testflight.apple.com/join/7aPD4GAB). Segundo a documentação, ele oferece editor WYSIWYG, commits automáticos do Git e sincronização por iCloud ou Arquivos, enquanto o painel de IA e alguns recursos avançados ainda são exclusivos do desktop. Nenhum download público para Android foi encontrado em 18 de dezembro de 2026, embora o repositório contenha uma versão de lançamento para Android.',
+            a: 'Um app para iPhone e iPad está em beta público pelo [TestFlight](https://testflight.apple.com/join/7aPD4GAB). Segundo a documentação, ele oferece editor WYSIWYG, commits automáticos do Git e sincronização por iCloud ou Arquivos, enquanto o painel de IA e alguns recursos avançados ainda são exclusivos do desktop. Nenhum download público para Android foi encontrado em 18 de dezembro de 2026, embora o repositório contenha a configuração para gerar o app Android.',
           },
           {
             q: 'Como o Tolaria se compara ao Obsidian?',
@@ -2392,7 +2392,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'O Tolaria funciona com ferramentas MCP como Claude Code ou Cursor?',
-            a: 'Sim, segundo a documentação. O Tolaria tem um servidor MCP que pode buscar, ler, criar, atualizar e acrescentar conteúdo a notas, e uma janela de configuração que grava a entrada para Claude Code, Antigravity CLI, Cursor ou uma configuração MCP genérica, ou permite copiar o trecho. Fechar a janela deixa os arquivos de terceiros intactos.',
+            a: 'Sim, segundo a documentação. O Tolaria tem um servidor MCP que pode buscar, ler, criar, atualizar e acrescentar conteúdo a notas, e uma janela de configuração que grava a entrada para Claude Code, Antigravity CLI, Cursor ou uma configuração MCP genérica, ou permite copiar o trecho. Fechar a janela deixa os arquivos de terceiros intactos. A configuração do MCP exige Node.js 18+ ou Bun 1+ no PATH.',
           },
           {
             q: 'Qual é a licença do Tolaria e posso reutilizar o nome?',
@@ -2597,7 +2597,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'الخيار': 'Android',
-            'مصدر الحصول عليه': 'لم نعثر في 18 ديسمبر 2026 على تنزيل عام، مع أن المستودع يتضمن إصدار بناء لنظام Android وللموقع سياسة خصوصية خاصة بـ Android',
+            'مصدر الحصول عليه': 'لم نعثر في 18 ديسمبر 2026 على تنزيل عام، مع أن المستودع يتضمن إعدادات بناء إصدار Android وللموقع سياسة خصوصية خاصة بـ Android',
           },
           {
             'الخيار': 'الموقع',
@@ -2647,7 +2647,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'ما تقوله المصادر': 'يقول README إن المخزن يعمل دون اتصال بالكامل؛ أما مستودعات Git البعيدة والمزوّدون المستضافون والتحقق من التحديثات فتحتاج إلى اتصال',
           },
         ],
-        note: 'لا تذكر صفحة التنزيل حدًا أدنى لإصدارات أنظمة التشغيل. يقول README إن مثبّتات Windows موقّعة بتوقيع Authenticode، بينما تذكر صفحة التثبيت أن هذا التوقيع سيُضاف بعد الحصول على الشهادة؛ وقد تحتاج الأجهزة المُدارة من الشركات إلى موافقة قسم تقنية المعلومات أولًا. وعلى Linux، بحسب README، يحتاج خادم MCP المرفق إلى Node.js مثبّتًا من توزيعتك.',
+        note: 'لا تذكر صفحة التنزيل حدًا أدنى لإصدارات أنظمة التشغيل. يقول README إن مثبّتات Windows موقّعة بتوقيع Authenticode، بينما تذكر صفحة التثبيت أن هذا التوقيع سيُضاف بعد الحصول على الشهادة؛ وقد تحتاج الأجهزة المُدارة من الشركات إلى موافقة قسم تقنية المعلومات أولًا. فحصت PromptQuorum في 18 ديسمبر 2026 ملف التثبيت exe. للإصدار 2026.12.4 دون تشغيله، ولم تجد فيه توقيع Authenticode مضمّنًا. يتطلب إعداد MCP وجود Node.js 18+ أو Bun 1+ ضمن PATH على أي نظام؛ وعلى Linux يوصي README بتثبيت Node.js من توزيعتك.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -2670,7 +2670,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'ربط الذكاء الاصطناعي (اختياري)',
-            whyItMatters: 'أضف مزوّد نماذج من الإعدادات أو ثبّت واجهة أوامر لوكيل برمجة مدعوم ليكتشفه Tolaria. ويمكن ربط الأدوات الخارجية عبر مربع حوار إعداد MCP.',
+            whyItMatters: 'أضف مزوّد نماذج من الإعدادات أو ثبّت واجهة أوامر لوكيل برمجة مدعوم ليكتشفه Tolaria. ويمكن ربط الأدوات الخارجية عبر مربع حوار إعداد MCP. يتطلب إعداد MCP وجود Node.js 18+ أو Bun 1+ ضمن PATH.',
           },
         ],
       },
@@ -2695,7 +2695,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'تدفق البيانات والخصوصية',
         content: [
           '**يصف المشروع Tolaria بأنه «files-first» و«offline-first»: تعيش الملاحظات في مجلد تختاره، ولا يوجد حساب، ويقول README إن المخزن يعمل دون اتصال بالكامل.** المزامنة عبر Git مع أي مستودع بعيد تُعدّه، و«دون أي اعتماد على خوادم Tolaria» بحسب README.',
-          'الذكاء الاصطناعي هو الموضع الذي قد تغادر فيه البيانات الجهاز. يعمل وكلاء البرمجة على حاسوبك بمصادقتهم الخاصة، ويتلقى مزوّد النماذج المستضاف سياق الملاحظات الذي ترسله إليه، بينما تُبقي Ollama أو LM Studio هذا السياق محليًا. لا تُخزَّن مفاتيح واجهات البرمجة للمزوّدين في إعدادات المخزن؛ بل تحفظها على الجهاز أو تقرؤها من متغير بيئة. القياس عن بُعد اختياري عبر مربع حوار للموافقة عند أول تشغيل: يصف نص المربع تقارير الأعطال (تتبّعات الأخطاء وإصدار التطبيق ونظام التشغيل والمعمارية، دون محتوى المخزن أو مسارات الملفات)، لكن بحسب الشيفرة المصدرية فإن القبول يفعّل تقارير الأعطال وتحليلات الاستخدام معًا. وفي الإعدادات مفتاح منفصل لكل منهما.',
+          'الذكاء الاصطناعي هو الموضع الذي قد تغادر فيه البيانات الجهاز. يعمل وكلاء البرمجة على حاسوبك بمصادقتهم الخاصة، ويتلقى مزوّد النماذج المستضاف سياق الملاحظات الذي ترسله إليه، بينما تُبقي Ollama أو LM Studio هذا السياق محليًا عندما تكون نقطة النهاية والنموذج كلاهما محليين. وعادةً ما ترسل وكلاء البرمجة مثل Claude Code أو Codex محتوى الملاحظات الذي تعمل عليه إلى مزوّدها الخاص. لا تُخزَّن مفاتيح واجهات البرمجة للمزوّدين في إعدادات المخزن؛ بل تحفظها على الجهاز أو تقرؤها من متغير بيئة. القياس عن بُعد اختياري عبر مربع حوار للموافقة عند أول تشغيل: يصف نص المربع تقارير الأعطال (تتبّعات الأخطاء وإصدار التطبيق ونظام التشغيل والمعمارية، دون محتوى المخزن أو مسارات الملفات)، لكن بحسب الشيفرة المصدرية فإن القبول يفعّل تقارير الأعطال وتحليلات الاستخدام معًا. وفي الإعدادات مفتاح منفصل لكل منهما.',
           'وهناك اتصالات أخرى. يتحقق تطبيق سطح المكتب افتراضيًا من خلاصة تحديثات المشروع على GitHub بحثًا عن إصدارات جديدة، ويمكنك إيقاف ذلك من الإعدادات، كما تُنزَّل الصور البعيدة في محتوى الويب الملصق إلى مجلد المرفقات في المخزن.',
         ],
         callouts: [
@@ -2750,7 +2750,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'التطبيق': '[Blinko](/ar/power-local-llm/blinko-review)',
-            'المنصات': 'تطبيق ويب مستضاف ذاتيًا (Docker)',
+            'المنصات': 'خادم Docker؛ macOS وWindows وLinux وAndroid',
             'السعر / الرخصة': 'مجاني / GPL-3.0',
             'الفرق الأبرز': 'ملاحظات مستضافة ذاتيًا مع بحث RAG عبر مزوّد LLM مضبوط؛ أما Tolaria فتطبيق سطح مكتب على ملفات محلية',
           },
@@ -2775,7 +2775,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'هل يوجد تطبيق للجوال أو لنظام Android؟',
-            a: 'تطبيق iPhone وiPad في مرحلة تجريبية عامة عبر [TestFlight](https://testflight.apple.com/join/7aPD4GAB). وبحسب الوثائق فهو يقدّم محرر WYSIWYG والتزامات Git تلقائية ومزامنة عبر iCloud أو الملفات، بينما لوحة الذكاء الاصطناعي وبعض الميزات المتقدمة متاحة حتى الآن على سطح المكتب فقط. ولم نعثر في 18 ديسمبر 2026 على تنزيل عام لنظام Android، مع أن المستودع يتضمن إصدار بناء لنظام Android.',
+            a: 'تطبيق iPhone وiPad في مرحلة تجريبية عامة عبر [TestFlight](https://testflight.apple.com/join/7aPD4GAB). وبحسب الوثائق فهو يقدّم محرر WYSIWYG والتزامات Git تلقائية ومزامنة عبر iCloud أو الملفات، بينما لوحة الذكاء الاصطناعي وبعض الميزات المتقدمة متاحة حتى الآن على سطح المكتب فقط. ولم نعثر في 18 ديسمبر 2026 على تنزيل عام لنظام Android، مع أن المستودع يتضمن إعدادات بناء إصدار Android.',
           },
           {
             q: 'كيف يقارن Tolaria بتطبيق Obsidian؟',
@@ -2783,7 +2783,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'هل يعمل Tolaria مع أدوات MCP مثل Claude Code أو Cursor؟',
-            a: 'نعم، بحسب الوثائق. لدى Tolaria خادم MCP يمكنه البحث في الملاحظات وقراءتها وإنشاؤها وتحديثها والإلحاق بها، ومربع حوار للإعداد يكتب إدخاله لـ Claude Code أو Antigravity CLI أو Cursor أو إعداد MCP عام، أو يتيح نسخ المقطع. وإغلاق المربع لا يمس ملفات الأطراف الأخرى.',
+            a: 'نعم، بحسب الوثائق. لدى Tolaria خادم MCP يمكنه البحث في الملاحظات وقراءتها وإنشاؤها وتحديثها والإلحاق بها، ومربع حوار للإعداد يكتب إدخاله لـ Claude Code أو Antigravity CLI أو Cursor أو إعداد MCP عام، أو يتيح نسخ المقطع. وإغلاق المربع لا يمس ملفات الأطراف الأخرى. يتطلب إعداد MCP وجود Node.js 18+ أو Bun 1+ ضمن PATH.',
           },
           {
             q: 'ما ترخيص Tolaria، وهل يمكنني إعادة استخدام الاسم؟',
@@ -2988,7 +2988,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '选项': 'Android',
-            '获取方式': '2026年12月18日未找到公开下载，尽管仓库中包含 Android 发布版本构建，官网也有 Android 隐私政策',
+            '获取方式': '2026年12月18日未找到公开下载，尽管仓库中包含 Android 发布构建配置，官网也有 Android 隐私政策',
           },
           {
             '选项': '官网',
@@ -3038,7 +3038,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '来源说明': 'README 称 vault 可完全离线使用；Git 远程仓库、托管模型提供方和更新检查需要联网',
           },
         ],
-        note: '下载页没有列出最低操作系统版本。README 称 Windows 安装包已做 Authenticode 签名，而安装页说该签名将在证书办理完成后添加；企业管理的设备可能需要先经 IT 部门批准。README 称，在 Linux 上内置的 MCP 服务器需要从发行版安装 Node.js。',
+        note: '下载页没有列出最低操作系统版本。README 称 Windows 安装包已做 Authenticode 签名，而安装页说该签名将在证书办理完成后添加；企业管理的设备可能需要先经 IT 部门批准。PromptQuorum 于 2026年12月18日检查了 2026.12.4 的安装 .exe（未运行），未发现内嵌的 Authenticode 签名。无论哪个系统，MCP 设置都需要 PATH 中有 Node.js 18+ 或 Bun 1+；README 称在 Linux 上应从发行版安装 Node.js。',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -3061,7 +3061,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: '接入 AI（可选）',
-            whyItMatters: '在设置中添加模型提供方，或安装受支持的编程智能体命令行工具，Tolaria 随后会检测到它。外部工具可通过 MCP 设置对话框接入。',
+            whyItMatters: '在设置中添加模型提供方，或安装受支持的编程智能体命令行工具，Tolaria 随后会检测到它。外部工具可通过 MCP 设置对话框接入。MCP 设置需要 PATH 中有 Node.js 18+ 或 Bun 1+。',
           },
         ],
       },
@@ -3086,7 +3086,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '数据流向与隐私',
         content: [
           '**项目把 Tolaria 描述为“files-first”和“offline-first”：笔记存放在你选定的文件夹里，没有账号，README 称 vault 可完全离线使用。** 同步是对你设置的任意远程仓库使用 Git，README 称“不依赖 Tolaria 的服务器”。',
-          '数据可能离开本机的环节在 AI。编程智能体在你的电脑上以各自的认证运行；托管模型提供方会收到你发送的笔记内容，而 Ollama 或 LM Studio 能把这些内容留在本地。提供方的 API 密钥不会保存在 vault 设置中，你可以保存在本设备上，或从环境变量读取。遥测通过首次启动时的同意对话框选择开启：对话框文字描述的是崩溃报告（堆栈跟踪、应用版本、操作系统和架构，不含 vault 内容或文件路径），但按源代码，同意后会同时开启崩溃报告和使用分析。设置中两者各有独立开关。',
+          '数据可能离开本机的环节在 AI。编程智能体在你的电脑上以各自的认证运行；托管模型提供方会收到你发送的笔记内容，而在端点和模型都在本地时，Ollama 或 LM Studio 能把这些内容留在本地。Claude Code、Codex 等编程智能体通常会把所处理的笔记内容发送给各自的提供方。提供方的 API 密钥不会保存在 vault 设置中，你可以保存在本设备上，或从环境变量读取。遥测通过首次启动时的同意对话框选择开启：对话框文字描述的是崩溃报告（堆栈跟踪、应用版本、操作系统和架构，不含 vault 内容或文件路径），但按源代码，同意后会同时开启崩溃报告和使用分析。设置中两者各有独立开关。',
           '此外还有其他网络连接。桌面应用默认会检查项目在 GitHub 上的更新源以发现新版本（可在设置中关闭），粘贴的网页内容中的远程图片会下载到 vault 的附件文件夹。',
         ],
         callouts: [
@@ -3141,7 +3141,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '应用': '[Blinko](/zh/power-local-llm/blinko-review)',
-            '平台': '自托管 Web 应用（Docker）',
+            '平台': 'Docker 服务器；macOS、Windows、Linux、Android',
             '价格 / 许可证': '免费 / GPL-3.0',
             '主要区别': '自托管笔记，通过已配置的 LLM 提供方提供 RAG 搜索；Tolaria 是基于本地文件的桌面应用',
           },
@@ -3166,7 +3166,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '有手机应用或 Android 版吗？',
-            a: 'iPhone 和 iPad 应用正通过 [TestFlight](https://testflight.apple.com/join/7aPD4GAB) 进行公开测试。据文档，它提供所见即所得编辑器、Git 自动提交，以及通过 iCloud 或“文件”同步，而 AI 面板和部分高级功能目前仅限桌面版。2026年12月18日未找到公开的 Android 下载，尽管仓库中包含 Android 发布版本构建。',
+            a: 'iPhone 和 iPad 应用正通过 [TestFlight](https://testflight.apple.com/join/7aPD4GAB) 进行公开测试。据文档，它提供所见即所得编辑器、Git 自动提交，以及通过 iCloud 或“文件”同步，而 AI 面板和部分高级功能目前仅限桌面版。2026年12月18日未找到公开的 Android 下载，尽管仓库中包含 Android 发布构建配置。',
           },
           {
             q: 'Tolaria 和 Obsidian 相比如何？',
@@ -3174,7 +3174,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Tolaria 能与 Claude Code、Cursor 等 MCP 工具配合吗？',
-            a: '据文档可以。Tolaria 的 MCP 服务器可搜索、读取、创建、更新和追加笔记，设置对话框可为 Claude Code、Antigravity CLI、Cursor 或通用 MCP 配置写入条目，也可复制代码片段。关闭对话框不会改动第三方文件。',
+            a: '据文档可以。Tolaria 的 MCP 服务器可搜索、读取、创建、更新和追加笔记，设置对话框可为 Claude Code、Antigravity CLI、Cursor 或通用 MCP 配置写入条目，也可复制代码片段。关闭对话框不会改动第三方文件。MCP 设置需要 PATH 中有 Node.js 18+ 或 Bun 1+。',
           },
           {
             q: 'Tolaria 采用什么许可证？我能复用名称吗？',
@@ -3379,7 +3379,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '옵션': 'Android',
-            '입수 방법': '2026년 12월 18일 기준 공개 다운로드를 찾지 못했습니다. 다만 저장소에는 Android 릴리스 빌드가 있고 웹사이트에는 Android 개인정보 처리방침이 있습니다',
+            '입수 방법': '2026년 12월 18일 기준 공개 다운로드를 찾지 못했습니다. 다만 저장소에는 Android 릴리스 빌드 설정이 있고 웹사이트에는 Android 개인정보 처리방침이 있습니다',
           },
           {
             '옵션': '웹사이트',
@@ -3429,7 +3429,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '출처의 설명': 'README는 vault가 완전히 오프라인으로 작동한다고 하며, Git 원격 저장소와 호스팅 모델 제공업체, 업데이트 확인에는 연결이 필요합니다',
           },
         ],
-        note: '다운로드 페이지에는 최소 운영체제 버전이 나와 있지 않습니다. README는 Windows 설치 파일이 Authenticode로 서명되었다고 하지만 설치 페이지는 인증서 준비 후 서명을 추가할 예정이라고 하며, 회사가 관리하는 기기에서는 먼저 IT 부서의 승인이 필요할 수 있습니다. README에 따르면 Linux에서 내장 MCP 서버를 쓰려면 배포판에서 설치한 Node.js가 필요합니다.',
+        note: '다운로드 페이지에는 최소 운영체제 버전이 나와 있지 않습니다. README는 Windows 설치 파일이 Authenticode로 서명되었다고 하지만 설치 페이지는 인증서 준비 후 서명을 추가할 예정이라고 하며, 회사가 관리하는 기기에서는 먼저 IT 부서의 승인이 필요할 수 있습니다. PromptQuorum이 2026년 12월 18일에 2026.12.4 설치 .exe를 실행하지 않고 검사한 결과, 내장된 Authenticode 서명은 없었습니다. MCP 설정에는 모든 운영체제에서 PATH에 Node.js 18+ 또는 Bun 1+가 필요합니다. README에 따르면 Linux에서는 배포판에서 Node.js를 설치합니다.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -3452,7 +3452,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'AI 연결(선택)',
-            whyItMatters: '설정에서 모델 제공업체를 추가하거나 지원되는 코딩 에이전트 CLI를 설치하면 Tolaria가 이를 감지합니다. 외부 도구는 MCP 설정 대화상자로 연결할 수 있습니다.',
+            whyItMatters: '설정에서 모델 제공업체를 추가하거나 지원되는 코딩 에이전트 CLI를 설치하면 Tolaria가 이를 감지합니다. 외부 도구는 MCP 설정 대화상자로 연결할 수 있습니다. MCP 설정에는 PATH에 Node.js 18+ 또는 Bun 1+가 필요합니다.',
           },
         ],
       },
@@ -3477,7 +3477,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '데이터 흐름과 개인정보',
         content: [
           '**프로젝트는 Tolaria를 "files-first", "offline-first"라고 설명합니다. 노트는 사용자가 고른 폴더에 있고 계정이 없으며, README에 따르면 vault는 완전히 오프라인으로 작동합니다.** 동기화는 설정한 모든 원격 저장소에 대한 Git으로 이루어지며, README는 "Tolaria 서버에 대한 의존성이 없다"고 밝힙니다.',
-          '데이터가 컴퓨터를 떠날 수 있는 부분은 AI입니다. 코딩 에이전트는 자체 인증으로 사용자의 컴퓨터에서 실행되고, 호스팅 모델 제공업체는 사용자가 보낸 노트 맥락을 받으며, Ollama나 LM Studio는 그 맥락을 로컬에 유지합니다. 제공업체의 API 키는 vault 설정에 저장되지 않으며 기기에 저장하거나 환경 변수에서 읽어 옵니다. 텔레메트리는 첫 실행 시 동의 대화상자를 통한 옵트인입니다. 대화상자 문구는 충돌 보고서(스택 트레이스, 앱 버전, 운영체제와 아키텍처이며 vault 내용과 파일 경로는 제외)를 설명하지만, 소스 코드상 동의하면 충돌 보고서와 사용 분석이 모두 켜집니다. 설정에는 각각의 스위치가 있습니다.',
+          '데이터가 컴퓨터를 떠날 수 있는 부분은 AI입니다. 코딩 에이전트는 자체 인증으로 사용자의 컴퓨터에서 실행되고, 호스팅 모델 제공업체는 사용자가 보낸 노트 맥락을 받으며, Ollama나 LM Studio는 엔드포인트와 모델이 모두 로컬이면 그 맥락을 로컬에 유지합니다. Claude Code나 Codex 같은 코딩 에이전트는 보통 작업 중인 노트 내용을 자체 제공업체로 보냅니다. 제공업체의 API 키는 vault 설정에 저장되지 않으며 기기에 저장하거나 환경 변수에서 읽어 옵니다. 텔레메트리는 첫 실행 시 동의 대화상자를 통한 옵트인입니다. 대화상자 문구는 충돌 보고서(스택 트레이스, 앱 버전, 운영체제와 아키텍처이며 vault 내용과 파일 경로는 제외)를 설명하지만, 소스 코드상 동의하면 충돌 보고서와 사용 분석이 모두 켜집니다. 설정에는 각각의 스위치가 있습니다.',
           '다른 연결도 있습니다. 데스크톱 앱은 기본적으로 GitHub의 프로젝트 업데이트 피드를 확인해 새 버전을 찾으며 설정에서 끌 수 있고, 붙여넣은 웹 콘텐츠의 원격 이미지는 vault의 첨부 폴더로 내려받습니다.',
         ],
         callouts: [
@@ -3532,7 +3532,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '앱': '[Blinko](/ko/power-local-llm/blinko-review)',
-            '플랫폼': '셀프 호스팅 웹 앱(Docker)',
+            '플랫폼': 'Docker 서버; macOS, Windows, Linux, Android',
             '가격 / 라이선스': '무료 / GPL-3.0',
             '핵심 차이점': '설정한 LLM 제공업체를 통한 RAG 검색이 있는 셀프 호스팅 노트. Tolaria는 로컬 파일 기반 데스크톱 앱',
           },
@@ -3557,7 +3557,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '모바일 앱이나 Android 앱이 있습니까?',
-            a: 'iPhone과 iPad용 앱이 [TestFlight](https://testflight.apple.com/join/7aPD4GAB) 공개 베타로 제공됩니다. 문서에 따르면 WYSIWYG 편집기, Git 자동 커밋, iCloud 또는 파일을 통한 동기화를 제공하고, AI 패널과 일부 고급 기능은 아직 데스크톱 전용입니다. 2026년 12월 18일 기준 공개된 Android 다운로드는 찾지 못했지만 저장소에는 Android 릴리스 빌드가 있습니다.',
+            a: 'iPhone과 iPad용 앱이 [TestFlight](https://testflight.apple.com/join/7aPD4GAB) 공개 베타로 제공됩니다. 문서에 따르면 WYSIWYG 편집기, Git 자동 커밋, iCloud 또는 파일을 통한 동기화를 제공하고, AI 패널과 일부 고급 기능은 아직 데스크톱 전용입니다. 2026년 12월 18일 기준 공개된 Android 다운로드는 찾지 못했지만 저장소에는 Android 릴리스 빌드 설정이 있습니다.',
           },
           {
             q: 'Tolaria는 Obsidian과 어떻게 다른가요?',
@@ -3565,7 +3565,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Tolaria는 Claude Code나 Cursor 같은 MCP 도구와 함께 쓸 수 있나요?',
-            a: '문서에 따르면 가능합니다. Tolaria의 MCP 서버는 노트를 검색·읽기·생성·갱신·덧붙이기 할 수 있고, 설정 대화상자가 Claude Code, Antigravity CLI, Cursor 또는 일반 MCP 설정에 항목을 써 주거나 스니펫을 복사하게 해 줍니다. 대화상자를 닫으면 타사 파일은 바뀌지 않습니다.',
+            a: '문서에 따르면 가능합니다. Tolaria의 MCP 서버는 노트를 검색·읽기·생성·갱신·덧붙이기 할 수 있고, 설정 대화상자가 Claude Code, Antigravity CLI, Cursor 또는 일반 MCP 설정에 항목을 써 주거나 스니펫을 복사하게 해 줍니다. 대화상자를 닫으면 타사 파일은 바뀌지 않습니다. MCP 설정에는 PATH에 Node.js 18+ 또는 Bun 1+가 필요합니다.',
           },
           {
             q: 'Tolaria의 라이선스는 무엇이며 이름을 재사용해도 됩니까?',

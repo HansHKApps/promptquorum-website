@@ -6,7 +6,7 @@
 // pushed 2026-10-24; commits API: latest commit 2026-10-24T12:47Z).
 // Rechecked 2026-12-18: stable v2026-12-04, repository pushed 2026-12-18, 20,717 stars. tolaria.md/privacy (dated 2026-12-15) covers the Android app only;
 // no desktop privacy policy and no country is named there, so hqCountry stays unset. No public Android download found; iOS is a public TestFlight beta.
-// Source disagreements stated in the review rather than resolved: homepage star count (~9.9k) vs GitHub API (20,189); README says Windows
+// Source disagreements stated in the review rather than resolved: website star figure (20.3k on 2026-12-18) lags the GitHub API (20,717); README says Windows
 // installers are Authenticode-signed while the install page says that signing is still to be added.
 // Compare attributes below are limited to what the docs state (local models via Ollama/LM Studio, chat over note context); semantic search is not stated.
 
@@ -24,7 +24,7 @@ export const app: ToolRecord = {
   license: 'AGPL-3.0-or-later', // tolaria.md; the GitHub API reports AGPL-3.0; name and logo fall under a separate trademark policy
   price: 'free', // "free forever", no paid tier described
   hardware: { ramGb: null, vramGb: null, cpuOnly: null }, // no requirement stated; inference happens in the connected agent or provider
-  stars: 20717, // GitHub API read 2026-12-18 (the website shows ~9.9k, likely an older snapshot)
+  stars: 20717, // GitHub API read 2026-12-18 (the website showed 20.3k on 2026-12-18)
   addedDate: '2026-10-24',
   status: 'listed',
   uses: ['docs'],
