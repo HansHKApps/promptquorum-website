@@ -6,13 +6,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     designSkin: 'hub',
     theme: 'Industry Trends & Predictions',
     heroImage: '/images/local-ai-trend-2027-ai-nas-home-server-overview-hero-en.webp',
-    title: 'Local AI Trends 2027, Part 7 of 10: The NAS Is Becoming an AI Memory Layer, Unevenly',
-    seoTitle: 'AI Trends 2027 Part 7: NAS as AI Memory Layer, Status',
-    metaDescription: 'Part 7 of 10 in Local AI Trends 2027: what UGREEN, Synology, QNAP and Asustor shipped or announced for local AI on NAS in 2026, and the memory-price effect.',
+    title: 'Local AI Trends 2027 #7: NAS as AI Memory',
+    seoTitle: 'NAS for Local AI 2027: Synology, QNAP, UGREEN, Asustor',
+    metaDescription: 'NAS 2027 and local AI: what UGREEN, Synology, QNAP and Asustor sell, test in beta or have announced, what stays on the device, and memory prices.',
     publishDate: '2026-07-16',
-    dateModified: '2026-10-19',
+    dateModified: '2026-12-18',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-04-19',
+    next_refresh_due: '2027-06-18',
     current_models_mentioned: [],
     current_hardware_mentioned: ['UGREEN NASync iDX6011 / iDX6011 Pro', 'QNAP QAI-h1290FX', 'Synology DS Plus / neo+ series', 'Asustor Flashstor Gen3'],
     educationalLevel: 'Advanced',
@@ -30,18 +30,18 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     ],
     is_living_page: false,
     leadAnswerBlock:
-      '<strong>The forecast that the NAS would become an always-on private AI memory layer is partly happening: UGREEN sells NAS models with a local AI assistant, QNAP announced a GPU-capable Edge AI Storage Server on April 30, 2026, Synology released on-device AI models as a beta on June 22, 2026, and Asustor announced optional local AI for its Flashstor Gen3 — but continuous background indexing is not yet a stable, mainstream feature, and rising memory prices are pushing NAS hardware toward smaller specs and higher prices.</strong> This is Part 7 of 10 in PromptQuorum\'s Local AI Trends 2027 series — see also Part 4 on <a href="/prompt-bites/local-ai-trend-2027-private-rag">private RAG</a> and Part 8 on <a href="/prompt-bites/local-ai-trend-2027-local-agentic-ai">local agentic AI</a>, both of which depend on exactly this kind of persistent local memory layer.',
+      '<strong>Partly: NAS devices are gaining local AI, but a stable, always-on private AI memory layer is not mainstream yet. UGREEN, QNAP, Synology and Asustor have shipped, tested or announced features.</strong>',
     quickAnswerTop: {
       en: {
         question: 'Is the NAS becoming an AI memory layer for local AI?',
-        answer: 'Partly. In 2026, UGREEN started selling NAS models with a local AI assistant, QNAP announced a GPU-capable Edge AI Storage Server (April 30, 2026), Synology released on-device AI models as a beta (June 22, 2026) and Asustor announced optional local AI for Flashstor Gen3 (Computex 2026). Continuous, always-on background indexing is still limited or in beta, and rising memory prices are pushing NAS specs down and prices up. For current hardware picks, see PromptQuorum\'s NAS buying guides.',
+        answer: 'Partly. In 2026, UGREEN started selling NAS models with a local AI assistant, QNAP announced a GPU-capable Edge AI Storage Server (April 30, 2026), Synology has on-device AI in beta and Asustor announced optional local AI for Flashstor Gen3 (Computex 2026). Continuous, always-on background indexing is still limited or in beta, and rising memory prices are pushing NAS specs down and prices up. For current hardware picks, see PromptQuorum\'s NAS buying guides.',
         bullets: [
-          'Shipped or announced in 2026: UGREEN iDX6011 series (local assistant), QNAP QAI-h1290FX (GPU server), Synology AI Console 2.0 and AI Runtime 1.0 (beta), Asustor Flashstor Gen3 (optional local AI)',
-          'Always-on background indexing is the missing piece: Synology\'s Drive AI Search is still beta and needs supported GPU-equipped models',
+          'Shipped or announced in 2026: UGREEN iDX6011 series (local assistant), QNAP QAI-h1290FX (GPU server), Synology AI Console 2.1 and AI Runtime 1.0 (beta), Asustor Flashstor Gen3 (optional local AI)',
+          'Always-on background indexing is not settled yet: Synology\'s AI Search is in beta and needs a GPU model, and QNAP also labels its Qsirch RAG search a beta',
           'Memory prices work against the trend: Synology\'s neo+ series ships with 4 GB of RAM, and forum posts report UGREEN paused pre-orders in March 2026 citing market conditions',
           'For hardware to buy today, see PromptQuorum\'s NAS buying guides — this article tracks where the category stands, not which box to buy',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     sections: {
@@ -49,8 +49,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          'The July forecast is partly confirmed: UGREEN, QNAP, Synology and Asustor have each shipped or announced local AI features for NAS hardware in 2026',
-          'Synology\'s on-device models (AI Console 2.0, AI Runtime 1.0, Drive AI Search) have been in beta since June 22, 2026 and need supported GPU-equipped models',
+          '4 NAS makers shipped or announced local AI',
+          'Synology\'s on-device AI (AI Console 2.1, AI Runtime 1.0, AI Search in Drive 4.1) is still in beta and needs supported GPU-equipped models',
           'UGREEN\'s iDX6011 series runs a local assistant that ships switched off by default; NAS Compares\' review called the AI layer the least mature part of the product',
           'QNAP\'s QAI-h1290FX (announced April 30, 2026) is a GPU server for small offices, not a home NAS, and the press release gives no price',
           'Memory prices are squeezing NAS specs and prices, and continuous background indexing is still not a stable, mainstream feature',
@@ -65,17 +65,17 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'How Far Has the NAS Category Moved Toward Local AI?',
         content: [
           '<strong>The NAS category is moving toward local AI, but unevenly: some vendors ship an assistant, some ship a GPU server, and the always-on indexing layer is still in beta.</strong> The idea behind this trend is that a device already running around the clock for backup and file sharing is the natural place to keep a private AI knowledge base current. This is Part 7 of 10 in PromptQuorum\'s Local AI Trends 2027 series. It connects to Part 8, <a href="/prompt-bites/local-ai-trend-2027-local-agentic-ai">local agentic AI</a>, which needs a memory source an agent can query between sessions, and to Part 4, <a href="/prompt-bites/local-ai-trend-2027-private-rag">private RAG</a>, which needs a continuously updated index to retrieve from.',
-          'Correction to the July 2026 version of this bite: it said vendors had not shipped this in any form and attributed the direction to IDC and Gartner commentary on edge computing. Several products had in fact been announced between January and June 2026 (listed below), and the analyst attribution could not be re-verified, so it has been removed. What remains a forecast: that NAS devices get dedicated NPU headroom and a stable software layer that indexes files continuously by default.',
+          'PromptQuorum\'s forecast, not a vendor commitment: that NAS devices get dedicated NPU headroom and a stable software layer that indexes files continuously by default.',
         ],
       },
       shippedProducts: {
         id: 'nas-vendors-local-ai',
         title: 'Which NAS Vendors Have Shipped or Announced Local AI?',
         content: [
-          '<strong>UGREEN is furthest along on consumer-priced hardware.</strong> Its NASync iDX6011 and iDX6011 Pro run a local assistant called Uliya on an Intel Core Ultra CPU; the Pro uses a Core Ultra 7 255H with 64 GB of soldered, non-expandable LPDDR5X. In <a href="https://nascompares.com/2026/01/21/ugreen-idx6011-pro-ai-nas-review/">NAS Compares\' review</a> (published January 21, 2026, updated April 18, 2026), AI is switched off by default and users download the models themselves. The assistant summarizes documents, transcribes voice memos and recognizes photos, but the reviewer lists no background pre-crawling of directories, scored the hardware 9/10 and the software 7/10, and called the AI layer the least mature part.',
-          '<strong>QNAP targets small offices with a GPU server, not a home NAS.</strong> The <a href="https://www.qnap.com/en/news/2026/qnap-unveils-qai-h1290fx-a-breakthrough-edge-ai-storage-server-for-private-llm-and-generative-ai-workloads">QAI-h1290FX press release</a> (April 30, 2026) describes a 16-core AMD EPYC 7302P system with twelve U.2 NVMe/SATA slots, an optional NVIDIA RTX PRO 6000 Blackwell Max-Q GPU with up to 96 GB of memory, GPU access in containers, and AnythingLLM, OpenWebUI and Ollama as preloaded tools. The release gives no price or ship date; <a href="https://itdaily.com/news/workplace/qnap-qai-h1290fx/">ITdaily</a> reported a base-unit price of €17,655 excluding VAT, with SSDs and GPU sold separately.',
-          '<strong>Synology moved from a cloud bridge to on-device models, but only in beta.</strong> <a href="https://techaeris.com/2025/10/08/diskstation-manager-73-announced-synology/">DSM 7.3 (October 2025)</a> added AI Console mainly as a way to connect the NAS to external AI providers. On June 22, 2026, Synology\'s beta program listed <a href="https://www.synology.com/en-global/beta/2026_AIConsole_2_0_Beta/release_note">AI Console 2.0</a> and <a href="https://www.synology.com/en-global/beta/2026_AIRuntime_1_0_Beta/release_note">AI Runtime 1.0</a>, which run embedding, OCR, speech-to-text and image-captioning models on the NAS for AI Search in Synology Drive; they need supported GPU-equipped models, and the AI Runtime release notes name only a short list of rack models. A <a href="https://www.synology.com/beta/2026_DSM_Agent_1_0_Beta">DSM Agent 1.0 beta</a> (requires DSM 7.4) adds a troubleshooting assistant; Synology marks it evaluation-only and not downgradable.',
-          '<strong>Asustor announced optional, local-only AI on Flashstor Gen3.</strong> For Computex 2026 (June 2–5), <a href="https://www.storagenewsletter.com/2026/04/30/computex-2026-asustor-will-promote-local-ai-usb4-networking-expansion-units-and-24-bays/">Asustor presented</a> an all-flash NAS with an AMD Ryzen 5 Pro 8640U rated at 16 TOPS and six or twelve M.2 slots, with AI features it describes as optional and local. The coverage gives no prices or ship dates.',
+          '<strong>UGREEN sells a NAS series with a built-in local assistant.</strong> Its NASync iDX6011 and iDX6011 Pro run a local assistant called Uliya on an Intel Core Ultra CPU; the Pro uses a Core Ultra 7 255H with 64 GB of soldered, non-expandable LPDDR5X. In <a href="https://nascompares.com/2026/01/21/ugreen-idx6011-pro-ai-nas-review/">NAS Compares\' review</a> (published January 21, 2026, updated April 18, 2026), AI is switched off by default and users download the models themselves. The assistant summarizes documents, transcribes voice memos and recognizes photos, but the reviewer lists no background pre-crawling of directories, scored the hardware 9/10 and the software 7/10, and called the AI layer the least mature part. According to the same review, the assistant can also use online search and cloud AI providers through an API key.',
+          '<strong>QNAP targets small offices with a GPU server, not a home NAS.</strong> The <a href="https://www.qnap.com/en/news/2026/qnap-unveils-qai-h1290fx-a-breakthrough-edge-ai-storage-server-for-private-llm-and-generative-ai-workloads">QAI-h1290FX press release</a> (April 30, 2026) describes a 16-core AMD EPYC 7302P system with twelve U.2 NVMe/SATA slots, an optional NVIDIA RTX PRO 6000 Blackwell Max-Q GPU with up to 96 GB of memory, GPU access in containers, and AnythingLLM, OpenWebUI and Ollama as preloaded tools. The release gives no price or ship date; <a href="https://itdaily.com/news/workplace/qnap-qai-h1290fx/">ITdaily</a> reported a base-unit price of €17,655 excluding VAT, with SSDs and GPU sold separately. QNAP\'s <a href="https://www.qnap.com/en/pages/on-premise-rag-nas">on-premise RAG page</a> describes files being indexed automatically in the background and answered offline on GPU-equipped Edge AI NAS; its <a href="https://www.qnap.com/en/solution/rag-ai-search">Qsirch RAG page</a> still labels the search a beta. Both are vendor descriptions.',
+          '<strong>Synology moved from a cloud bridge to on-device models, but only in beta.</strong> <a href="https://techaeris.com/2025/10/08/diskstation-manager-73-announced-synology/">DSM 7.3 (October 2025)</a> added AI Console mainly as a way to connect the NAS to external AI providers. An AI Console 2.0 beta followed on June 22, 2026. Synology\'s <a href="https://www.synology.com/en-global/beta">beta program page</a> now lists AI Console 2.1 (December 1, 2026: download and manage local models, offline activation), AI Runtime 1.0 (November 17: embedding, OCR, speech-to-text and image captioning on the NAS) and Drive 4.1 with AI Search (November 24). The AI features target GPU-equipped models; the AI Console 2.1 beta is for evaluation only and cannot be downgraded to an official version afterwards. The <a href="https://www.synology.com/en-global/beta/2026_AIRuntime_1_0_Beta/release_note">AI Runtime 1.0 beta release notes</a> list only a few rack models (FS3420, FS6420, RS11626xs+, RS6426xs+, RS4826xs+, RS3626xs), each with a compatible GPU card. The <a href="https://www.synology.com/en-global/company/news/article/dsm74">DSM 7.4 announcement</a> (June 16, 2026) scheduled the DSM Agent assistant for Q3 2026 and AI Search for Q4 2026. DSM Agent is not a purely local feature; see the data question in the FAQ.',
+          '<strong>Asustor announced optional, local-only AI on Flashstor Gen3.</strong> For Computex 2026 (June 2–5), <a href="https://www.storagenewsletter.com/2026/04/30/computex-2026-asustor-will-promote-local-ai-usb4-networking-expansion-units-and-24-bays/">Asustor presented</a> an all-flash NAS with an AMD Ryzen 5 Pro 8640U rated at 16 TOPS and six or twelve M.2 slots, with AI features it describes as optional and local. The coverage gives no prices or ship dates. <a href="https://www.asustor.com/news/news_detail?id=36263">Asustor\'s own announcement</a> (April 29, 2026) gives no release date or price either.',
         ],
       },
       alwaysOnAiMemory: {
@@ -83,7 +83,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'What Does an Always-On AI Memory Layer Look Like, and How Close Is It?',
         content: [
           '<strong>In this model, the NAS runs a lightweight background service that continuously embeds new and changed files into a private vector index, so a local LLM always has an up-to-date knowledge base to query without a separate machine staying on to build that index.</strong> Keeping a RAG index current typically means a script or service running on a workstation or dedicated server every time files change; on a NAS, that job runs on hardware that is already powered on around the clock, so the incremental cost is mostly software.',
-          'Synology\'s Drive AI Search beta is the clearest step toward this so far, because it uses on-device embedding models to power search. UGREEN\'s assistant, by contrast, was reviewed without background pre-crawling of directories. That supports the two series trends above: an agent following Part 8\'s <a href="/prompt-bites/local-ai-trend-2027-local-agentic-ai">local agentic AI</a> pattern gets long-term memory it can query across sessions, a setup following Part 4\'s <a href="/prompt-bites/local-ai-trend-2027-private-rag">private RAG</a> pattern gets a retrieval index that stays current, and Part 9, <a href="/prompt-bites/local-ai-trend-2027-data-sovereignty-compliance">data sovereignty and compliance</a>, benefits because the index and the source files never leave the local network.',
+          'Synology\'s Drive AI Search beta is the clearest step toward this so far, because it uses on-device embedding models to power search. UGREEN\'s assistant, by contrast, was reviewed without background pre-crawling of directories. That supports the two series trends above: an agent following Part 8\'s <a href="/prompt-bites/local-ai-trend-2027-local-agentic-ai">local agentic AI</a> pattern gets long-term memory it can query across sessions, a setup following Part 4\'s <a href="/prompt-bites/local-ai-trend-2027-private-rag">private RAG</a> pattern gets a retrieval index that stays current, and Part 9, <a href="/prompt-bites/local-ai-trend-2027-data-sovereignty-compliance">data sovereignty and compliance</a>, benefits as long as indexing and the model both run locally and no cloud option is switched on. QNAP describes automatic background indexing on its GPU-equipped business NAS, a vendor claim we found no independent confirmation of.',
           'The tradeoff is added load on the NAS itself — background embedding jobs compete with file serving and backup for CPU, GPU or NPU cycles. Synology\'s beta requires a GPU-equipped model, and QNAP\'s approach adds a discrete GPU, which suggests general-purpose NAS CPUs are not yet enough on their own.',
         ],
       },
@@ -91,7 +91,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'memory-price-squeeze',
         title: 'How Are Memory Prices Affecting AI NAS Hardware?',
         content: [
-          '<strong>Rising memory prices are pushing NAS hardware the opposite way from the cheaper AI headroom this trend assumed.</strong> Synology\'s neo+ series, launched on August 7, 2026 according to <a href="https://tbreak.com/synology-nas-neo-plus-series-uae">tbreak</a>, ships with 4 GB of non-ECC DDR4, and Synology said the line reinforces its commitment to accessibility as memory market dynamics shift. UGREEN paused pre-orders for the iDX6011 series on March 11, 2026 citing current market conditions (<a href="https://www.computerbase.de/forum/threads/ai-nas-idx6011-und-idx6011-pro-ugreen-stoppt-vorbestellungen-wegen-aktueller-markt-lage.2267442/page-3">ComputerBase forum thread</a>); it did not name memory prices, and forum posts in a related ComputerBase thread dated April 10, 2026 report that UGREEN raised production and resumed taking orders. <a href="https://www.trendforce.com/presscenter/news/20260930-13258.html">TrendForce\'s 4Q26 outlook</a>, as reported on September 30, 2026, expects conventional DRAM contract prices to rise another 10–15% quarter over quarter.',
+          '<strong>Rising memory prices are pushing NAS hardware the opposite way from the cheaper AI headroom this trend assumed.</strong> Synology\'s neo+ series, launched on August 7, 2026 according to <a href="https://tbreak.com/synology-nas-neo-plus-series-uae">tbreak</a>, ships with 4 GB of non-ECC DDR4, and Synology said the line reinforces its commitment to accessibility as memory market dynamics shift. UGREEN paused pre-orders for the iDX6011 series on March 11, 2026 citing current market conditions (<a href="https://www.computerbase.de/forum/threads/ai-nas-idx6011-und-idx6011-pro-ugreen-stoppt-vorbestellungen-wegen-aktueller-markt-lage.2267442/page-3">ComputerBase forum thread</a>); it did not name memory prices, and forum posts in a related ComputerBase thread dated April 10, 2026 report that UGREEN raised production and resumed taking orders. <a href="https://www.trendforce.com/presscenter/news/20260930-13258.html">TrendForce\'s 4Q26 outlook</a>, as reported on September 30, 2026, expects conventional DRAM contract prices to rise another 10–15% quarter over quarter. A newer <a href="https://www.trendforce.com/presscenter/news/20261127-13327.html">TrendForce forecast</a> (November 27, 2026) expects, in its base case, contract price increases to narrow through 2027, possibly level off in the second half, and decline in 2028. These are forecasts, not guarantees.',
           'Pricing for the UGREEN iDX6011 Pro 64 GB has moved a lot, but the cause is not confirmed. Pre-sale pricing was $1,559 (super early bird) against a suggested retail price of $2,599, per NAS Compares. <a href="https://syskb.com/ugreen-idx6011-pro-nas-ia/">SysKB</a> reported on September 23, 2026 that UGREEN France sells the Pro at €5,999.99 without drives. We could not confirm why the price changed. Because the Pro\'s 64 GB of memory is soldered, you cannot add RAM later.',
         ],
       },
@@ -125,11 +125,23 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Which NAS makers have announced local AI features in 2026?',
-            a: 'UGREEN (iDX6011 and iDX6011 Pro with the Uliya assistant), QNAP (QAI-h1290FX Edge AI Storage Server, announced April 30, 2026), Synology (AI Console 2.0, AI Runtime 1.0 and DSM Agent 1.0 as betas, listed June 22, 2026) and Asustor (optional local AI on Flashstor Gen3, shown for Computex 2026). Synology\'s and Asustor\'s features were not yet shipping as stable releases when we checked.',
+            a: 'UGREEN (iDX6011 and iDX6011 Pro with the Uliya assistant), QNAP (QAI-h1290FX Edge AI Storage Server, announced April 30, 2026), Synology (AI Console, AI Runtime and AI Search in Drive, all still beta) and Asustor (optional local AI on Flashstor Gen3, shown for Computex 2026). Synology\'s on-device models were still beta and Asustor had given no ship date when we checked.',
           },
           {
             q: 'Do rising memory prices make AI NAS hardware more expensive?',
             a: 'Memory prices are rising, and some vendors have responded with smaller specs, for example Synology\'s neo+ series with 4 GB of RAM. UGREEN\'s store prices for the iDX6011 series are also much higher than the pre-sale prices, but UGREEN has not said why, and the listings may not be like-for-like, so we cannot attribute the change to memory prices. Check current prices and whether drives are included before you buy.',
+          },
+          {
+            q: 'Does AI on a NAS keep my data on the device?',
+            a: 'Not automatically. Local models can process files on the NAS, but several products also offer cloud options. Synology\'s <a href="https://www.synology.com/en-global/company/legal/Services_Data_Collection_Disclosure">data collection disclosure</a> says DSM Agent processes conversation and system data mainly on Synology servers and can send certain data to third-party AI providers. When you use a cloud model with QNAP\'s <a href="https://www.qnap.com/en/solution/rag-ai-search">Qsirch RAG search</a>, the relevant parts of your selected folders go to that provider. <a href="https://nascompares.com/2026/01/21/ugreen-idx6011-pro-ai-nas-review/">NAS Compares</a> describes optional online search and cloud API keys on UGREEN. Check which features are switched on before you index sensitive files.',
+          },
+          {
+            q: 'Which NAS lets me build a private knowledge base and chat with my own documents locally?',
+            a: 'Going by vendor and reviewer descriptions: UGREEN\'s iDX6011 series runs a local assistant after you download the models. QNAP describes a RAG knowledge base on GPU-equipped Edge AI NAS that indexes files in the background and respects folder permissions. Synology\'s AI Search in Drive is still a beta for GPU-equipped models. A local model can answer wrongly, so check answers against the source file.',
+          },
+          {
+            q: 'Are there new Synology NAS models for 2027?',
+            a: 'In the Synology material we checked, we found no announced 2027 DiskStation lineup. Synology\'s 2026 launches include the neo+ series. <a href="https://geekculture.co/synology-expands-storage-video-surveillance-data-protection-lineup-amid-leap-to-agentic-ai/">Geek Culture\'s Computex 2026 coverage</a> gives the first quarter of 2027 for the DVA 3000, a video-analytics appliance for surveillance, not a general-purpose NAS.',
           },
         ],
       },
@@ -139,13 +151,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     designSkin: 'hub',
     theme: 'Industry Trends & Predictions',
     heroImage: '/images/local-ai-trend-2027-ai-nas-home-server-overview-hero-de.webp',
-    title: 'Local AI Trends 2027, Teil 7 von 10: Das NAS wird zur KI-Gedächtnisebene, aber ungleichmäßig',
-    seoTitle: 'KI-Trends 2027 Teil 7: NAS als KI-Gedächtnis, Stand',
-    metaDescription: 'Teil 7 von 10 der Serie Local AI Trends 2027: Was UGREEN, Synology, QNAP und Asustor 2026 für lokale KI im NAS ausgeliefert oder angekündigt haben.',
+    title: 'Lokale KI 2027 #7: NAS als KI-Gedächtnis',
+    seoTitle: 'NAS 2027 für lokale KI: Synology, QNAP, UGREEN, Asustor',
+    metaDescription: 'NAS 2027 und lokale KI: was Synology, QNAP, UGREEN und Asustor verkaufen, als Beta testen oder angekündigt haben, samt Datenschutz und Speicherpreisen.',
     publishDate: '2026-07-16',
-    dateModified: '2026-10-19',
+    dateModified: '2026-12-18',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-04-19',
+    next_refresh_due: '2027-06-18',
     current_models_mentioned: [],
     current_hardware_mentioned: ['UGREEN NASync iDX6011 / iDX6011 Pro', 'QNAP QAI-h1290FX', 'Synology DS Plus / neo+ series', 'Asustor Flashstor Gen3'],
     educationalLevel: 'Advanced',
@@ -163,18 +175,18 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     ],
     is_living_page: false,
     leadAnswerBlock:
-      '<strong>Die Prognose, das NAS werde zu einer ständig aktiven privaten KI-Gedächtnisebene, trifft teilweise zu: UGREEN verkauft NAS-Modelle mit lokalem KI-Assistenten, QNAP hat am 30. April 2026 einen GPU-fähigen Edge-AI-Storage-Server angekündigt, Synology hat am 22. Juni 2026 KI-Modelle für den Betrieb direkt auf dem Gerät als Beta bereitgestellt, und Asustor hat optionale lokale KI für das Flashstor Gen3 angekündigt — kontinuierliche Hintergrund-Indexierung ist jedoch noch kein stabiles Standardfeature, und steigende Speicherpreise drücken NAS-Hardware zu kleineren Ausstattungen und höheren Preisen.</strong> Dies ist Teil 7 von 10 der Local-AI-Trends-2027-Serie von PromptQuorum — siehe auch Teil 4 zu <a href="/de/prompt-bites/local-ai-trend-2027-private-rag">privatem RAG</a> und Teil 8 zu <a href="/de/prompt-bites/local-ai-trend-2027-local-agentic-ai">lokaler agentischer KI</a>, die beide genau auf diese Art dauerhafter lokaler Gedächtnisebene angewiesen sind.',
+      '<strong>Teilweise: NAS erhalten lokale KI, doch eine stabile, ständig aktive private KI-Gedächtnisschicht ist noch kein Standard. UGREEN, QNAP, Synology und Asustor liefern, testen oder kündigen Funktionen an.</strong>',
     quickAnswerTop: {
       de: {
         question: 'Wird das NAS zur KI-Gedächtnisebene für lokale KI?',
-        answer: 'Teilweise. 2026 hat UGREEN NAS-Modelle mit lokalem KI-Assistenten auf den Markt gebracht, QNAP hat einen GPU-fähigen Edge-AI-Storage-Server angekündigt (30. April 2026), Synology hat KI-Modelle für den Betrieb auf dem Gerät als Beta veröffentlicht (22. Juni 2026), und Asustor hat optionale lokale KI für das Flashstor Gen3 angekündigt (Computex 2026). Kontinuierliche, ständig laufende Hintergrund-Indexierung ist weiterhin eingeschränkt oder in der Beta, und steigende Speicherpreise drücken die NAS-Ausstattung nach unten und die Preise nach oben. Aktuelle Hardware-Empfehlungen finden Sie in den NAS-Kaufratgebern von PromptQuorum.',
+        answer: 'Teilweise. 2026 hat UGREEN NAS-Modelle mit lokalem KI-Assistenten auf den Markt gebracht, QNAP hat einen GPU-fähigen Edge-AI-Storage-Server angekündigt (30. April 2026), Synology hat KI auf dem Gerät in der Beta, und Asustor hat optionale lokale KI für das Flashstor Gen3 angekündigt (Computex 2026). Kontinuierliche, ständig laufende Hintergrund-Indexierung ist weiterhin eingeschränkt oder in der Beta, und steigende Speicherpreise drücken die NAS-Ausstattung nach unten und die Preise nach oben. Aktuelle Hardware-Empfehlungen finden Sie in den NAS-Kaufratgebern von PromptQuorum.',
         bullets: [
-          '2026 ausgeliefert oder angekündigt: UGREEN iDX6011-Serie (lokaler Assistent), QNAP QAI-h1290FX (GPU-Server), Synology AI Console 2.0 und AI Runtime 1.0 (Beta), Asustor Flashstor Gen3 (optionale lokale KI)',
-          'Das fehlende Stück ist die ständige Hintergrund-Indexierung: Synologys KI-Suche für Drive ist noch Beta und braucht unterstützte Modelle mit GPU',
+          '2026 ausgeliefert oder angekündigt: UGREEN iDX6011-Serie (lokaler Assistent), QNAP QAI-h1290FX (GPU-Server), Synology AI Console 2.1 und AI Runtime 1.0 (Beta), Asustor Flashstor Gen3 (optionale lokale KI)',
+          'Die ständige Hintergrund-Indexierung ist noch nicht ausgereift: Synologys KI-Suche ist Beta und braucht ein Modell mit GPU, und auch QNAP kennzeichnet seine Qsirch-RAG-Suche als Beta',
           'Speicherpreise wirken gegen den Trend: Synologys neo+-Serie kommt mit 4 GB RAM, und laut Forenbeiträgen setzte UGREEN die Vorbestellungen im März 2026 mit Verweis auf die Marktlage aus',
           'Für Hardware, die Sie heute kaufen sollten, siehe die NAS-Kaufratgeber von PromptQuorum — dieser Artikel zeigt den Stand der Kategorie, nicht welche Box zu kaufen ist',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     sections: {
@@ -182,8 +194,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          'Die Prognose vom Juli trifft teilweise zu: UGREEN, QNAP, Synology und Asustor haben 2026 jeweils lokale KI-Funktionen für NAS-Hardware ausgeliefert oder angekündigt',
-          'Synologys KI-Modelle für den Betrieb auf dem Gerät (AI Console 2.0, AI Runtime 1.0, KI-Suche in Drive) sind seit dem 22. Juni 2026 in der Beta und brauchen unterstützte Modelle mit GPU',
+          '4 NAS-Hersteller: lokale KI geliefert/angekündigt',
+          'Synologys KI auf dem Gerät (AI Console 2.1, AI Runtime 1.0, KI-Suche in Drive 4.1) ist noch Beta und braucht unterstützte Modelle mit GPU',
           'UGREENs iDX6011-Serie führt einen lokalen Assistenten aus, der standardmäßig ausgeschaltet ausgeliefert wird; die Rezension von NAS Compares nannte die KI-Ebene den am wenigsten ausgereiften Teil des Produkts',
           'QNAPs QAI-h1290FX (angekündigt am 30. April 2026) ist ein GPU-Server für kleine Büros, kein Heim-NAS, und die Pressemitteilung nennt keinen Preis',
           'Speicherpreise setzen NAS-Ausstattung und -Preise unter Druck, und kontinuierliche Hintergrund-Indexierung ist weiterhin kein stabiles Standardfeature',
@@ -198,17 +210,17 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Wie weit ist die NAS-Kategorie Richtung lokale KI gekommen?',
         content: [
           '<strong>Die NAS-Kategorie bewegt sich in Richtung lokaler KI, aber ungleichmäßig: Manche Hersteller liefern einen Assistenten, manche einen GPU-Server, und die ständig laufende Indexierungsebene ist noch in der Beta.</strong> Die Idee hinter diesem Trend: Ein Gerät, das ohnehin rund um die Uhr für Backup und Dateifreigabe läuft, ist der naheliegende Ort, um eine private KI-Wissensbasis aktuell zu halten. Dies ist Teil 7 von 10 der Local-AI-Trends-2027-Serie von PromptQuorum. Er hängt mit Teil 8 zusammen, <a href="/de/prompt-bites/local-ai-trend-2027-local-agentic-ai">lokale agentische KI</a>, die eine Gedächtnisquelle braucht, die ein Agent zwischen Sitzungen abfragen kann, und mit Teil 4, <a href="/de/prompt-bites/local-ai-trend-2027-private-rag">privates RAG</a>, das einen kontinuierlich aktualisierten Index zum Abrufen braucht.',
-          'Korrektur zur Fassung dieses Beitrags vom Juli 2026: Dort stand, Hersteller hätten dies in keiner Form ausgeliefert, und die Richtung wurde Aussagen von IDC und Gartner zu Edge-Computing zugeschrieben. Mehrere Produkte waren tatsächlich zwischen Januar und Juni 2026 angekündigt worden (siehe unten), und die Zuschreibung an die Analysten ließ sich nicht erneut belegen und wurde entfernt. Prognose bleibt: dass NAS-Geräte eigene NPU-Reserven und eine stabile Softwareebene erhalten, die Dateien standardmäßig kontinuierlich indexiert.',
+          'Prognose von PromptQuorum, keine Herstellerzusage: dass NAS-Geräte eigene NPU-Reserven und eine stabile Softwareebene erhalten, die Dateien standardmäßig kontinuierlich indexiert.',
         ],
       },
       shippedProducts: {
         id: 'nas-vendors-local-ai',
         title: 'Welche NAS-Hersteller haben lokale KI ausgeliefert oder angekündigt?',
         content: [
-          '<strong>UGREEN ist bei Hardware zu Verbraucherpreisen am weitesten.</strong> Die NASync iDX6011 und iDX6011 Pro führen einen lokalen Assistenten namens Uliya auf einer Intel-Core-Ultra-CPU aus; das Pro-Modell nutzt einen Core Ultra 7 255H mit 64 GB aufgelötetem, nicht erweiterbarem LPDDR5X. Im <a href="https://nascompares.com/2026/01/21/ugreen-idx6011-pro-ai-nas-review/">Test von NAS Compares</a> (veröffentlicht am 21. Januar 2026, aktualisiert am 18. April 2026) ist die KI standardmäßig ausgeschaltet, und die Modelle laden Nutzer selbst herunter. Der Assistent fasst Dokumente zusammen, transkribiert Sprachmemos und erkennt Fotos; der Tester nennt jedoch kein Vorab-Durchsuchen von Verzeichnissen im Hintergrund, bewertete die Hardware mit 9/10 und die Software mit 7/10 und nannte die KI-Ebene den am wenigsten ausgereiften Teil.',
-          '<strong>QNAP zielt mit einem GPU-Server auf kleine Büros, nicht auf das Heim-NAS.</strong> Die <a href="https://www.qnap.com/en/news/2026/qnap-unveils-qai-h1290fx-a-breakthrough-edge-ai-storage-server-for-private-llm-and-generative-ai-workloads">Pressemitteilung zum QAI-h1290FX</a> (30. April 2026) beschreibt ein System mit 16-Kern-AMD-EPYC-7302P, zwölf U.2-NVMe/SATA-Schächten, optional einer NVIDIA RTX PRO 6000 Blackwell Max-Q GPU mit bis zu 96 GB Speicher, GPU-Zugriff in Containern sowie AnythingLLM, OpenWebUI und Ollama als vorinstallierten Werkzeugen. Die Mitteilung nennt weder Preis noch Liefertermin; <a href="https://itdaily.com/news/workplace/qnap-qai-h1290fx/">ITdaily</a> berichtete von einem Preis für das Basisgerät von 17.655 € ohne MwSt., SSDs und GPU separat.',
-          '<strong>Synology ist von der Cloud-Brücke zu Modellen auf dem Gerät gewechselt, aber nur als Beta.</strong> <a href="https://techaeris.com/2025/10/08/diskstation-manager-73-announced-synology/">DSM 7.3 (Oktober 2025)</a> brachte AI Console vor allem als Weg, das NAS mit externen KI-Anbietern zu verbinden. Am 22. Juni 2026 führte das Beta-Programm von Synology <a href="https://www.synology.com/en-global/beta/2026_AIConsole_2_0_Beta/release_note">AI Console 2.0</a> und <a href="https://www.synology.com/en-global/beta/2026_AIRuntime_1_0_Beta/release_note">AI Runtime 1.0</a> auf, die Embedding-, OCR-, Spracherkennungs- und Bildbeschreibungsmodelle für die KI-Suche in Synology Drive auf dem NAS ausführen; sie brauchen unterstützte Modelle mit GPU, und die Release Notes von AI Runtime nennen nur eine kurze Liste von Rack-Modellen. Eine <a href="https://www.synology.com/beta/2026_DSM_Agent_1_0_Beta">Beta von DSM Agent 1.0</a> (setzt DSM 7.4 voraus) ergänzt einen Assistenten zur Fehlersuche; Synology kennzeichnet sie als reine Testversion ohne Möglichkeit zum Downgrade.',
-          '<strong>Asustor hat optionale, rein lokale KI für das Flashstor Gen3 angekündigt.</strong> Zur Computex 2026 (2.–5. Juni) <a href="https://www.storagenewsletter.com/2026/04/30/computex-2026-asustor-will-promote-local-ai-usb4-networking-expansion-units-and-24-bays/">zeigte Asustor</a> ein All-Flash-NAS mit AMD Ryzen 5 Pro 8640U (16 TOPS) und sechs oder zwölf M.2-Steckplätzen, mit KI-Funktionen, die es als optional und lokal beschreibt. Die Berichterstattung nennt weder Preise noch Liefertermine.',
+          '<strong>UGREEN verkauft eine NAS-Serie mit integriertem lokalem Assistenten.</strong> Die NASync iDX6011 und iDX6011 Pro führen einen lokalen Assistenten namens Uliya auf einer Intel-Core-Ultra-CPU aus; das Pro-Modell nutzt einen Core Ultra 7 255H mit 64 GB aufgelötetem, nicht erweiterbarem LPDDR5X. Im <a href="https://nascompares.com/2026/01/21/ugreen-idx6011-pro-ai-nas-review/">Test von NAS Compares</a> (veröffentlicht am 21. Januar 2026, aktualisiert am 18. April 2026) ist die KI standardmäßig ausgeschaltet, und die Modelle laden Nutzer selbst herunter. Der Assistent fasst Dokumente zusammen, transkribiert Sprachmemos und erkennt Fotos; der Tester nennt jedoch kein Vorab-Durchsuchen von Verzeichnissen im Hintergrund, bewertete die Hardware mit 9/10 und die Software mit 7/10 und nannte die KI-Ebene den am wenigsten ausgereiften Teil. Laut demselben Test kann der Assistent über einen API-Schlüssel auch die Online-Suche und Cloud-KI-Anbieter nutzen.',
+          '<strong>QNAP zielt mit einem GPU-Server auf kleine Büros, nicht auf das Heim-NAS.</strong> Die <a href="https://www.qnap.com/en/news/2026/qnap-unveils-qai-h1290fx-a-breakthrough-edge-ai-storage-server-for-private-llm-and-generative-ai-workloads">Pressemitteilung zum QAI-h1290FX</a> (30. April 2026) beschreibt ein System mit 16-Kern-AMD-EPYC-7302P, zwölf U.2-NVMe/SATA-Schächten, optional einer NVIDIA RTX PRO 6000 Blackwell Max-Q GPU mit bis zu 96 GB Speicher, GPU-Zugriff in Containern sowie AnythingLLM, OpenWebUI und Ollama als vorinstallierten Werkzeugen. Die Mitteilung nennt weder Preis noch Liefertermin; <a href="https://itdaily.com/news/workplace/qnap-qai-h1290fx/">ITdaily</a> berichtete von einem Preis für das Basisgerät von 17.655 € ohne MwSt., SSDs und GPU separat. Die <a href="https://www.qnap.com/de-de/pages/on-premise-rag-nas">On-Premise-RAG-Seite</a> von QNAP beschreibt, dass Dateien auf Edge-AI-NAS mit GPU automatisch im Hintergrund indexiert und offline beantwortet werden; die <a href="https://www.qnap.com/de-de/solution/rag-ai-search">Qsirch-RAG-Seite</a> kennzeichnet die Suche weiterhin als Beta. Beides sind Herstellerangaben.',
+          '<strong>Synology ist von der Cloud-Brücke zu Modellen auf dem Gerät gewechselt, aber nur als Beta.</strong> <a href="https://techaeris.com/2025/10/08/diskstation-manager-73-announced-synology/">DSM 7.3 (Oktober 2025)</a> brachte AI Console vor allem als Weg, das NAS mit externen KI-Anbietern zu verbinden. Am 22. Juni 2026 folgte eine Beta von AI Console 2.0. Die <a href="https://www.synology.com/de-de/beta">Beta-Programmseite</a> von Synology führt inzwischen AI Console 2.1 (1. Dezember 2026: lokale Modelle herunterladen und verwalten, Offline-Aktivierung), AI Runtime 1.0 (17. November: Embeddings, OCR, Spracherkennung und Bildbeschreibung auf dem NAS) und Drive 4.1 mit KI-Suche (24. November). Die KI-Funktionen richten sich an Modelle mit GPU; die Beta von AI Console 2.1 ist nur zur Erprobung gedacht und lässt sich danach nicht auf eine offizielle Version zurücksetzen. Die <a href="https://www.synology.com/de-de/beta/2026_AIRuntime_1_0_Beta/release_note">Release Notes der Beta von AI Runtime 1.0</a> nennen nur wenige Rack-Modelle (FS3420, FS6420, RS11626xs+, RS6426xs+, RS4826xs+, RS3626xs), jeweils mit kompatibler GPU-Karte. Die <a href="https://www.synology.com/de-de/company/news/article/dsm74">Ankündigung zu DSM 7.4</a> (16. Juni 2026) stellte den Assistenten DSM Agent für das 3. Quartal 2026 und die KI-Suche für das 4. Quartal 2026 in Aussicht. DSM Agent ist keine rein lokale Funktion; siehe die Frage zu den Daten in den FAQ.',
+          '<strong>Asustor hat optionale, rein lokale KI für das Flashstor Gen3 angekündigt.</strong> Zur Computex 2026 (2.–5. Juni) <a href="https://www.storagenewsletter.com/2026/04/30/computex-2026-asustor-will-promote-local-ai-usb4-networking-expansion-units-and-24-bays/">zeigte Asustor</a> ein All-Flash-NAS mit AMD Ryzen 5 Pro 8640U (16 TOPS) und sechs oder zwölf M.2-Steckplätzen, mit KI-Funktionen, die es als optional und lokal beschreibt. Die Berichterstattung nennt weder Preise noch Liefertermine. Auch die <a href="https://www.asustor.com/de/news/news_detail?id=36263">eigene Ankündigung von Asustor</a> (29. April 2026) nennt weder Termin noch Preis.',
         ],
       },
       alwaysOnAiMemory: {
@@ -216,7 +228,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Wie sieht eine ständig aktive KI-Gedächtnisebene aus, und wie nah sind wir daran?',
         content: [
           '<strong>In diesem Modell betreibt das NAS einen schlanken Hintergrunddienst, der neue und geänderte Dateien kontinuierlich in einen privaten Vektorindex einbettet, sodass ein lokales LLM stets eine aktuelle Wissensbasis abfragen kann, ohne dass eine separate Maschine läuft, um diesen Index aufzubauen.</strong> Einen RAG-Index aktuell zu halten bedeutet meist, dass bei jeder Dateiänderung ein Skript oder Dienst auf einer Workstation oder einem dedizierten Server läuft; auf einem NAS läuft diese Aufgabe auf Hardware, die ohnehin rund um die Uhr eingeschaltet ist — die zusätzlichen Kosten liegen also vor allem in der Software.',
-          'Synologys Beta der KI-Suche in Drive ist bisher der deutlichste Schritt in diese Richtung, weil sie Embedding-Modelle auf dem Gerät für die Suche nutzt. Der Assistent von UGREEN wurde dagegen ohne Vorab-Durchsuchen von Verzeichnissen im Hintergrund getestet. Das stützt die beiden oben genannten Serientrends: Ein Agent nach dem Muster aus Teil 8 (<a href="/de/prompt-bites/local-ai-trend-2027-local-agentic-ai">lokale agentische KI</a>) erhält ein Langzeitgedächtnis, das er über Sitzungen hinweg abfragen kann, ein Setup nach dem Muster aus Teil 4 (<a href="/de/prompt-bites/local-ai-trend-2027-private-rag">privates RAG</a>) erhält einen Retrieval-Index, der aktuell bleibt, und Teil 9, <a href="/de/prompt-bites/local-ai-trend-2027-data-sovereignty-compliance">Datenhoheit und Compliance</a>, profitiert, da Index und Quelldateien das lokale Netzwerk nie verlassen.',
+          'Synologys Beta der KI-Suche in Drive ist bisher der deutlichste Schritt in diese Richtung, weil sie Embedding-Modelle auf dem Gerät für die Suche nutzt. Der Assistent von UGREEN wurde dagegen ohne Vorab-Durchsuchen von Verzeichnissen im Hintergrund getestet. Das stützt die beiden oben genannten Serientrends: Ein Agent nach dem Muster aus Teil 8 (<a href="/de/prompt-bites/local-ai-trend-2027-local-agentic-ai">lokale agentische KI</a>) erhält ein Langzeitgedächtnis, das er über Sitzungen hinweg abfragen kann, ein Setup nach dem Muster aus Teil 4 (<a href="/de/prompt-bites/local-ai-trend-2027-private-rag">privates RAG</a>) erhält einen Retrieval-Index, der aktuell bleibt, und Teil 9, <a href="/de/prompt-bites/local-ai-trend-2027-data-sovereignty-compliance">Datenhoheit und Compliance</a>, profitiert, solange Indexierung und Modell lokal laufen und keine Cloud-Option eingeschaltet ist. QNAP beschreibt eine automatische Hintergrund-Indexierung auf seinen Business-NAS mit GPU, eine Herstellerangabe, für die wir keine unabhängige Bestätigung gefunden haben.',
           'Der Kompromiss ist zusätzliche Last auf dem NAS selbst — Hintergrund-Embedding-Jobs konkurrieren mit Dateiauslieferung und Backup um CPU-, GPU- oder NPU-Zyklen. Synologys Beta setzt ein Modell mit GPU voraus, und QNAPs Ansatz ergänzt eine dedizierte GPU, was darauf hindeutet, dass Allzweck-CPUs in NAS-Geräten allein noch nicht ausreichen.',
         ],
       },
@@ -224,8 +236,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'memory-price-squeeze',
         title: 'Wie wirken sich Speicherpreise auf KI-NAS-Hardware aus?',
         content: [
-          '<strong>Steigende Speicherpreise schieben NAS-Hardware in die entgegengesetzte Richtung zu der günstigeren KI-Reserve, die dieser Trend vorausgesetzt hat.</strong> Synologys neo+-Serie, laut <a href="https://tbreak.com/synology-nas-neo-plus-series-uae">tbreak</a> am 7. August 2026 vorgestellt, kommt mit 4 GB Non-ECC-DDR4; Synology erklärte, die Serie unterstreiche angesichts der Marktdynamik beim Speicher den Anspruch auf Zugänglichkeit. UGREEN setzte die Vorbestellungen für die iDX6011-Serie am 11. März 2026 mit Verweis auf die aktuelle Marktlage aus (<a href="https://www.computerbase.de/forum/threads/ai-nas-idx6011-und-idx6011-pro-ugreen-stoppt-vorbestellungen-wegen-aktueller-markt-lage.2267442/page-3">ComputerBase forum thread</a>); Speicherpreise nannte das Unternehmen nicht, und Forenbeiträge in einem verwandten ComputerBase-Thread vom 10. April 2026 berichten, UGREEN habe die Produktion erhöht und nehme wieder Bestellungen an. <a href="https://www.trendforce.com/presscenter/news/20260930-13258.html">TrendForces Ausblick für das 4. Quartal 2026</a> erwartet laut Bericht vom 30. September 2026, dass die DRAM-Vertragspreise für Standardspeicher gegenüber dem Vorquartal um weitere 10–15 % steigen.',
-          'Die Preise für das UGREEN iDX6011 Pro mit 64 GB haben sich stark bewegt, die Ursache ist aber nicht bestätigt. Für Anzahlungs-Inhaber lag der Vorverkaufspreis laut ComputerBase bei 1.559 € (Super Early Bird; NAS Compares nennt 1.559 US-Dollar), bei einer unverbindlichen Preisempfehlung von rund 2.599 €. <a href="https://syskb.com/ugreen-idx6011-pro-nas-ia/">SysKB</a> berichtete am 23. September 2026, dass UGREEN Frankreich das Pro-Modell für 5.999,99 € ohne Festplatten verkauft. Warum sich der Preis geändert hat, konnten wir nicht bestätigen. Weil die 64 GB Speicher des Pro-Modells aufgelötet sind, lässt sich später kein RAM nachrüsten.',
+          '<strong>Steigende Speicherpreise schieben NAS-Hardware in die entgegengesetzte Richtung zu der günstigeren KI-Reserve, die dieser Trend vorausgesetzt hat.</strong> Synologys neo+-Serie, laut <a href="https://tbreak.com/synology-nas-neo-plus-series-uae">tbreak</a> am 7. August 2026 vorgestellt, kommt mit 4 GB Non-ECC-DDR4; Synology erklärte, die Serie unterstreiche angesichts der Marktdynamik beim Speicher den Anspruch auf Zugänglichkeit. UGREEN setzte die Vorbestellungen für die iDX6011-Serie am 11. März 2026 mit Verweis auf die aktuelle Marktlage aus (<a href="https://www.computerbase.de/forum/threads/ai-nas-idx6011-und-idx6011-pro-ugreen-stoppt-vorbestellungen-wegen-aktueller-markt-lage.2267442/page-3">ComputerBase forum thread</a>); Speicherpreise nannte das Unternehmen nicht, und Forenbeiträge in einem verwandten ComputerBase-Thread vom 10. April 2026 berichten, UGREEN habe die Produktion erhöht und nehme wieder Bestellungen an. <a href="https://www.trendforce.com/presscenter/news/20260930-13258.html">TrendForces Ausblick für das 4. Quartal 2026</a> erwartet laut Bericht vom 30. September 2026, dass die DRAM-Vertragspreise für Standardspeicher gegenüber dem Vorquartal um weitere 10–15 % steigen. Eine neuere <a href="https://www.trendforce.com/presscenter/news/20261127-13327.html">TrendForce-Prognose</a> (27. November 2026) erwartet im Basisszenario, dass die Anstiege der Vertragspreise im Laufe von 2027 kleiner werden, sich in der zweiten Jahreshälfte möglicherweise stabilisieren und 2028 in Rückgänge übergehen. Das sind Prognosen, keine Zusagen.',
+          'Die Preise für das UGREEN iDX6011 Pro mit 64 GB haben sich stark bewegt, die Ursache ist aber nicht bestätigt. Laut NAS Compares lag der Vorverkaufspreis bei 1.559 US-Dollar (Super Early Bird), bei einer unverbindlichen Preisempfehlung von 2.599 US-Dollar. <a href="https://syskb.com/ugreen-idx6011-pro-nas-ia/">SysKB</a> berichtete am 23. September 2026, dass UGREEN Frankreich das Pro-Modell für 5.999,99 € ohne Festplatten verkauft. Warum sich der Preis geändert hat, konnten wir nicht bestätigen. Weil die 64 GB Speicher des Pro-Modells aufgelötet sind, lässt sich später kein RAM nachrüsten.',
         ],
       },
       hardwareTodayVsTomorrow: {
@@ -258,11 +270,23 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Welche NAS-Hersteller haben 2026 lokale KI-Funktionen angekündigt?',
-            a: 'UGREEN (iDX6011 und iDX6011 Pro mit dem Assistenten Uliya), QNAP (Edge-AI-Storage-Server QAI-h1290FX, angekündigt am 30. April 2026), Synology (AI Console 2.0, AI Runtime 1.0 und DSM Agent 1.0 als Betas, am 22. Juni 2026 gelistet) und Asustor (optionale lokale KI im Flashstor Gen3, zur Computex 2026 gezeigt). Die Funktionen von Synology und Asustor wurden zum Zeitpunkt unserer Prüfung noch nicht als stabile Versionen ausgeliefert.',
+            a: 'UGREEN (iDX6011 und iDX6011 Pro mit dem Assistenten Uliya), QNAP (Edge-AI-Storage-Server QAI-h1290FX, angekündigt am 30. April 2026), Synology (AI Console, AI Runtime und KI-Suche in Drive, alle noch Beta) und Asustor (optionale lokale KI im Flashstor Gen3, zur Computex 2026 gezeigt). Synologys Modelle auf dem Gerät waren zum Zeitpunkt unserer Prüfung noch Beta, und Asustor hatte keinen Liefertermin genannt.',
           },
           {
             q: 'Machen steigende Speicherpreise KI-NAS-Hardware teurer?',
             a: 'Die Speicherpreise steigen, und manche Hersteller haben mit kleineren Ausstattungen reagiert, etwa Synologys neo+-Serie mit 4 GB RAM. Auch die Shop-Preise der iDX6011-Serie bei UGREEN liegen deutlich über den Vorverkaufspreisen, doch UGREEN hat dies nicht begründet, und die Angebote sind womöglich nicht direkt vergleichbar, sodass wir die Änderung nicht den Speicherpreisen zuordnen können. Prüfen Sie vor dem Kauf aktuelle Preise und ob Laufwerke enthalten sind.',
+          },
+          {
+            q: 'Bleiben meine Daten bei KI auf dem NAS auf dem Gerät?',
+            a: 'Nicht automatisch. Lokale Modelle können Dateien auf dem NAS verarbeiten, mehrere Produkte bieten aber auch Cloud-Optionen. Laut der <a href="https://www.synology.com/de-de/company/legal/Services_Data_Collection_Disclosure">Offenlegung zur Datenerhebung</a> von Synology verarbeitet DSM Agent Gesprächs- und Systemdaten überwiegend auf Synology-Servern und kann bestimmte Daten an externe KI-Anbieter senden. Nutzen Sie bei QNAPs <a href="https://www.qnap.com/de-de/solution/rag-ai-search">Qsirch-RAG-Suche</a> ein Cloud-Modell, gehen die relevanten Teile der ausgewählten Ordner an diesen Anbieter. <a href="https://nascompares.com/2026/01/21/ugreen-idx6011-pro-ai-nas-review/">NAS Compares</a> beschreibt bei UGREEN eine optionale Online-Suche und Cloud-API-Schlüssel. Prüfen Sie, welche Funktionen eingeschaltet sind, bevor Sie sensible Dateien indexieren.',
+          },
+          {
+            q: 'Mit welchem NAS kann ich eine private Wissensdatenbank aufbauen und lokal mit meinen eigenen Dokumenten chatten?',
+            a: 'Nach Angaben von Herstellern und Testern: Die iDX6011-Serie von UGREEN betreibt einen lokalen Assistenten, nachdem Sie die Modelle heruntergeladen haben. QNAP beschreibt eine RAG-Wissensdatenbank auf Edge-AI-NAS mit GPU, die Dateien im Hintergrund indexiert und Ordnerrechte beachtet. Die KI-Suche von Synology Drive ist noch eine Beta für Modelle mit GPU. Ein lokales Modell kann falsch antworten, prüfen Sie Antworten daher an der Quelldatei.',
+          },
+          {
+            q: 'Gibt es neue Synology-NAS-Modelle für 2027?',
+            a: 'In den von uns geprüften Synology-Unterlagen haben wir keine angekündigte DiskStation-Modellreihe für 2027 gefunden. Zu den Neuheiten von 2026 gehört die neo+-Serie. Die <a href="https://geekculture.co/synology-expands-storage-video-surveillance-data-protection-lineup-amid-leap-to-agentic-ai/">Computex-2026-Berichterstattung von Geek Culture</a> nennt das 1. Quartal 2027 für die DVA 3000, eine Videoanalyse-Appliance für die Überwachung und kein Allzweck-NAS.',
           },
         ],
       },
@@ -272,13 +296,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     designSkin: 'hub',
     theme: 'Industry Trends & Predictions',
     heroImage: '/images/local-ai-trend-2027-ai-nas-home-server-overview-hero-fr.webp',
-    title: 'Tendances de l\'IA locale 2027, partie 7 sur 10 : le NAS devient une couche de mémoire IA, mais de façon inégale',
-    seoTitle: 'Tendances IA 2027 partie 7 : NAS et mémoire IA, état',
-    metaDescription: 'Partie 7 sur 10 de Local AI Trends 2027 : ce que UGREEN, Synology, QNAP et Asustor ont lancé ou annoncé en 2026 pour l\'IA locale sur NAS.',
+    title: 'IA locale 2027 #7 : le NAS, mémoire IA',
+    seoTitle: 'NAS 2027 et IA locale : Synology, QNAP, UGREEN, Asustor',
+    metaDescription: 'NAS 2027 et IA locale : ce que Synology, QNAP, UGREEN et Asustor vendent, testent en bêta ou ont annoncé, vos données et les prix de la mémoire.',
     publishDate: '2026-07-16',
-    dateModified: '2026-10-19',
+    dateModified: '2026-12-18',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-04-19',
+    next_refresh_due: '2027-06-18',
     current_models_mentioned: [],
     current_hardware_mentioned: ['UGREEN NASync iDX6011 / iDX6011 Pro', 'QNAP QAI-h1290FX', 'Synology DS Plus / neo+ series', 'Asustor Flashstor Gen3'],
     educationalLevel: 'Advanced',
@@ -296,18 +320,18 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     ],
     is_living_page: false,
     leadAnswerBlock:
-      '<strong>La prévision selon laquelle le NAS deviendrait une couche de mémoire IA privée permanente se réalise en partie : UGREEN vend des NAS avec un assistant IA local, QNAP a annoncé le 30 avril 2026 un serveur de stockage Edge AI compatible GPU, Synology a publié le 22 juin 2026 des modèles d\'IA exécutés sur l\'appareil en version bêta, et Asustor a annoncé une IA locale optionnelle pour son Flashstor Gen3 — mais l\'indexation continue en arrière-plan n\'est pas encore une fonction stable et grand public, et la hausse des prix de la mémoire pousse le matériel NAS vers des configurations plus modestes et des prix plus élevés.</strong> Voici la partie 7 sur 10 de la série Local AI Trends 2027 de PromptQuorum — voir aussi la partie 4 sur le <a href="/fr/prompt-bites/local-ai-trend-2027-private-rag">RAG privé</a> et la partie 8 sur l\'<a href="/fr/prompt-bites/local-ai-trend-2027-local-agentic-ai">IA agentique locale</a>, qui dépendent toutes deux précisément de ce type de couche de mémoire locale persistante.',
+      '<strong>En partie : les NAS gagnent une IA locale, mais une mémoire IA privée stable et toujours active n\'est pas courante. UGREEN, QNAP, Synology et Asustor vendent, testent ou annoncent des fonctions.</strong>',
     quickAnswerTop: {
       fr: {
         question: 'Le NAS devient-il une couche de mémoire IA pour l\'IA locale ?',
-        answer: 'En partie. En 2026, UGREEN a commencé à vendre des NAS avec assistant IA local, QNAP a annoncé un serveur de stockage Edge AI compatible GPU (30 avril 2026), Synology a publié des modèles d\'IA exécutés sur l\'appareil en version bêta (22 juin 2026) et Asustor a annoncé une IA locale optionnelle pour le Flashstor Gen3 (Computex 2026). L\'indexation continue en arrière-plan reste limitée ou en bêta, et la hausse des prix de la mémoire tire les configurations NAS vers le bas et les prix vers le haut. Pour le matériel actuel, voir les guides d\'achat NAS de PromptQuorum.',
+        answer: 'En partie. En 2026, UGREEN a commencé à vendre des NAS avec assistant IA local, QNAP a annoncé un serveur de stockage Edge AI compatible GPU (30 avril 2026), Synology propose une IA sur l\'appareil en bêta et Asustor a annoncé une IA locale optionnelle pour le Flashstor Gen3 (Computex 2026). L\'indexation continue en arrière-plan reste limitée ou en bêta, et la hausse des prix de la mémoire tire les configurations NAS vers le bas et les prix vers le haut. Pour le matériel actuel, voir les guides d\'achat NAS de PromptQuorum.',
         bullets: [
-          'Lancé ou annoncé en 2026 : série UGREEN iDX6011 (assistant local), QNAP QAI-h1290FX (serveur GPU), Synology AI Console 2.0 et AI Runtime 1.0 (bêta), Asustor Flashstor Gen3 (IA locale optionnelle)',
-          'L\'indexation permanente en arrière-plan reste la pièce manquante : la recherche IA de Synology Drive est encore en bêta et exige des modèles compatibles avec GPU',
+          'Lancé ou annoncé en 2026 : série UGREEN iDX6011 (assistant local), QNAP QAI-h1290FX (serveur GPU), Synology AI Console 2.1 et AI Runtime 1.0 (bêta), Asustor Flashstor Gen3 (IA locale optionnelle)',
+          'L\'indexation permanente en arrière-plan n\'est pas encore acquise : la recherche IA de Synology est en bêta et exige un modèle avec GPU, et QNAP présente aussi sa recherche RAG Qsirch comme une bêta',
           'Les prix de la mémoire vont à contre-courant : la série neo+ de Synology arrive avec 4 Go de RAM, et, selon des messages de forum, UGREEN a suspendu les précommandes en mars 2026 en invoquant l\'état du marché',
           'Pour le matériel à acheter aujourd\'hui, voir les guides d\'achat NAS de PromptQuorum — cet article fait le point sur la catégorie, pas sur quel boîtier acheter',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     sections: {
@@ -315,8 +339,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          'La prévision de juillet est en partie confirmée : UGREEN, QNAP, Synology et Asustor ont chacun lancé ou annoncé en 2026 des fonctions d\'IA locale pour le matériel NAS',
-          'Les modèles exécutés sur l\'appareil par Synology (AI Console 2.0, AI Runtime 1.0, recherche IA de Drive) sont en bêta depuis le 22 juin 2026 et exigent des modèles compatibles avec GPU',
+          '4 fabricants de NAS : IA locale lancée ou annoncée',
+          'L\'IA sur l\'appareil de Synology (AI Console 2.1, AI Runtime 1.0, recherche IA de Drive 4.1) est encore en bêta et exige des modèles compatibles avec GPU',
           'La série iDX6011 d\'UGREEN exécute un assistant local livré désactivé par défaut ; le test de NAS Compares a jugé la couche IA la partie la moins aboutie du produit',
           'Le QAI-h1290FX de QNAP (annoncé le 30 avril 2026) est un serveur GPU pour petites structures, pas un NAS domestique, et le communiqué n\'indique aucun prix',
           'Les prix de la mémoire pèsent sur les configurations et les tarifs des NAS, et l\'indexation continue en arrière-plan n\'est toujours pas une fonction stable et grand public',
@@ -331,17 +355,17 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Jusqu\'où la catégorie NAS a-t-elle avancé vers l\'IA locale ?',
         content: [
           '<strong>La catégorie NAS avance vers l\'IA locale, mais de façon inégale : certains fabricants livrent un assistant, d\'autres un serveur GPU, et la couche d\'indexation permanente est encore en bêta.</strong> L\'idée de cette tendance : un appareil déjà allumé en permanence pour la sauvegarde et le partage de fichiers est l\'endroit naturel pour garder à jour une base de connaissances IA privée. Voici la partie 7 sur 10 de la série Local AI Trends 2027 de PromptQuorum. Elle se relie à la partie 8, l\'<a href="/fr/prompt-bites/local-ai-trend-2027-local-agentic-ai">IA agentique locale</a>, qui a besoin d\'une source de mémoire qu\'un agent peut interroger entre les sessions, et à la partie 4, le <a href="/fr/prompt-bites/local-ai-trend-2027-private-rag">RAG privé</a>, qui a besoin d\'un index mis à jour en continu.',
-          'Correction de la version de juillet 2026 de ce bite : elle indiquait que les fabricants n\'avaient rien livré de tel et attribuait cette direction à des commentaires d\'IDC et de Gartner sur l\'informatique en périphérie. Plusieurs produits avaient en fait été annoncés entre janvier et juin 2026 (liste ci-dessous), et l\'attribution aux analystes n\'a pas pu être revérifiée ; elle a donc été retirée. Reste une prévision : que les NAS reçoivent une marge NPU dédiée et une couche logicielle stable qui indexe les fichiers en continu par défaut.',
+          'Prévision de PromptQuorum, et non un engagement des fabricants : que les NAS reçoivent une marge NPU dédiée et une couche logicielle stable qui indexe les fichiers en continu par défaut.',
         ],
       },
       shippedProducts: {
         id: 'nas-vendors-local-ai',
         title: 'Quels fabricants de NAS ont lancé ou annoncé de l\'IA locale ?',
         content: [
-          '<strong>UGREEN est le plus avancé sur le matériel à prix grand public.</strong> Ses NASync iDX6011 et iDX6011 Pro exécutent un assistant local appelé Uliya sur un processeur Intel Core Ultra ; le Pro utilise un Core Ultra 7 255H avec 64 Go de LPDDR5X soudée, non extensible. Dans le <a href="https://nascompares.com/2026/01/21/ugreen-idx6011-pro-ai-nas-review/">test de NAS Compares</a> (publié le 21 janvier 2026, mis à jour le 18 avril 2026), l\'IA est désactivée par défaut et les utilisateurs téléchargent eux-mêmes les modèles. L\'assistant résume des documents, transcrit des mémos vocaux et reconnaît des photos, mais le testeur ne signale aucune exploration préalable des dossiers en arrière-plan, a noté le matériel 9/10 et le logiciel 7/10, et a qualifié la couche IA de partie la moins aboutie.',
-          '<strong>QNAP vise les petites structures avec un serveur GPU, pas un NAS domestique.</strong> Le <a href="https://www.qnap.com/en/news/2026/qnap-unveils-qai-h1290fx-a-breakthrough-edge-ai-storage-server-for-private-llm-and-generative-ai-workloads">communiqué du QAI-h1290FX</a> (30 avril 2026) décrit un système AMD EPYC 7302P à 16 cœurs avec douze baies U.2 NVMe/SATA, un GPU NVIDIA RTX PRO 6000 Blackwell Max-Q optionnel jusqu\'à 96 Go de mémoire, l\'accès GPU dans les conteneurs, et AnythingLLM, OpenWebUI et Ollama préinstallés. Le communiqué n\'indique ni prix ni date d\'expédition ; <a href="https://itdaily.com/news/workplace/qnap-qai-h1290fx/">ITdaily</a> a rapporté un prix de l\'unité de base de 17 655 € hors TVA, SSD et GPU en sus.',
-          '<strong>Synology est passé d\'un pont vers le cloud à des modèles sur l\'appareil, mais seulement en bêta.</strong> <a href="https://techaeris.com/2025/10/08/diskstation-manager-73-announced-synology/">DSM 7.3 (octobre 2025)</a> a introduit AI Console surtout comme moyen de relier le NAS à des fournisseurs d\'IA externes. Le 22 juin 2026, le programme bêta de Synology a listé <a href="https://www.synology.com/en-global/beta/2026_AIConsole_2_0_Beta/release_note">AI Console 2.0</a> et <a href="https://www.synology.com/en-global/beta/2026_AIRuntime_1_0_Beta/release_note">AI Runtime 1.0</a>, qui exécutent sur le NAS des modèles d\'embedding, d\'OCR, de reconnaissance vocale et de description d\'images pour la recherche IA de Synology Drive ; ils exigent des modèles compatibles avec GPU, et les notes de version d\'AI Runtime ne citent qu\'une courte liste de modèles en rack. Une <a href="https://www.synology.com/beta/2026_DSM_Agent_1_0_Beta">bêta de DSM Agent 1.0</a> (nécessite DSM 7.4) ajoute un assistant de dépannage ; Synology la signale comme réservée à l\'évaluation et sans retour en arrière possible.',
-          '<strong>Asustor a annoncé une IA locale optionnelle sur le Flashstor Gen3.</strong> Pour le Computex 2026 (2–5 juin), <a href="https://www.storagenewsletter.com/2026/04/30/computex-2026-asustor-will-promote-local-ai-usb4-networking-expansion-units-and-24-bays/">Asustor a présenté</a> un NAS tout flash avec un AMD Ryzen 5 Pro 8640U évalué à 16 TOPS et six ou douze emplacements M.2, avec des fonctions d\'IA qu\'il décrit comme optionnelles et locales. La couverture n\'indique ni prix ni dates d\'expédition.',
+          '<strong>UGREEN vend une série de NAS avec un assistant local intégré.</strong> Ses NASync iDX6011 et iDX6011 Pro exécutent un assistant local appelé Uliya sur un processeur Intel Core Ultra ; le Pro utilise un Core Ultra 7 255H avec 64 Go de LPDDR5X soudée, non extensible. Dans le <a href="https://nascompares.com/2026/01/21/ugreen-idx6011-pro-ai-nas-review/">test de NAS Compares</a> (publié le 21 janvier 2026, mis à jour le 18 avril 2026), l\'IA est désactivée par défaut et les utilisateurs téléchargent eux-mêmes les modèles. L\'assistant résume des documents, transcrit des mémos vocaux et reconnaît des photos, mais le testeur ne signale aucune exploration préalable des dossiers en arrière-plan, a noté le matériel 9/10 et le logiciel 7/10, et a qualifié la couche IA de partie la moins aboutie. Selon le même test, l\'assistant peut aussi utiliser la recherche en ligne et des fournisseurs d\'IA dans le cloud via une clé API.',
+          '<strong>QNAP vise les petites structures avec un serveur GPU, pas un NAS domestique.</strong> Le <a href="https://www.qnap.com/en/news/2026/qnap-unveils-qai-h1290fx-a-breakthrough-edge-ai-storage-server-for-private-llm-and-generative-ai-workloads">communiqué du QAI-h1290FX</a> (30 avril 2026) décrit un système AMD EPYC 7302P à 16 cœurs avec douze baies U.2 NVMe/SATA, un GPU NVIDIA RTX PRO 6000 Blackwell Max-Q optionnel jusqu\'à 96 Go de mémoire, l\'accès GPU dans les conteneurs, et AnythingLLM, OpenWebUI et Ollama préinstallés. Le communiqué n\'indique ni prix ni date d\'expédition ; <a href="https://itdaily.com/news/workplace/qnap-qai-h1290fx/">ITdaily</a> a rapporté un prix de l\'unité de base de 17 655 € hors TVA, SSD et GPU en sus. La <a href="https://www.qnap.com/fr-fr/pages/on-premise-rag-nas">page RAG sur site</a> de QNAP décrit des fichiers indexés automatiquement en arrière-plan et interrogés hors ligne sur les NAS Edge AI avec GPU ; sa <a href="https://www.qnap.com/fr-fr/solution/rag-ai-search">page Qsirch RAG</a> présente encore la recherche comme une bêta. Il s\'agit de descriptions du fabricant.',
+          '<strong>Synology est passé d\'un pont vers le cloud à des modèles sur l\'appareil, mais seulement en bêta.</strong> <a href="https://techaeris.com/2025/10/08/diskstation-manager-73-announced-synology/">DSM 7.3 (octobre 2025)</a> a introduit AI Console surtout comme moyen de relier le NAS à des fournisseurs d\'IA externes. Une bêta d\'AI Console 2.0 a suivi le 22 juin 2026. La <a href="https://www.synology.com/fr-fr/beta">page du programme bêta</a> de Synology liste désormais AI Console 2.1 (1er décembre 2026 : téléchargement et gestion de modèles locaux, activation hors ligne), AI Runtime 1.0 (17 novembre : embeddings, OCR, reconnaissance vocale et description d\'images sur le NAS) et Drive 4.1 avec recherche IA (24 novembre). Les fonctions d\'IA visent des modèles avec GPU ; la bêta d\'AI Console 2.1 est réservée à l\'évaluation et ne permet pas de revenir ensuite à une version officielle. Les <a href="https://www.synology.com/fr-fr/beta/2026_AIRuntime_1_0_Beta/release_note">notes de version de la bêta d\'AI Runtime 1.0</a> ne citent que quelques modèles en rack (FS3420, FS6420, RS11626xs+, RS6426xs+, RS4826xs+, RS3626xs), avec une carte GPU compatible. L\'<a href="https://www.synology.com/fr-fr/company/news/article/dsm74">annonce de DSM 7.4</a> (16 juin 2026) prévoyait l\'assistant DSM Agent au 3e trimestre 2026 et la recherche IA au 4e trimestre 2026. DSM Agent n\'est pas une fonction purement locale ; voir la question sur les données dans la FAQ.',
+          '<strong>Asustor a annoncé une IA locale optionnelle sur le Flashstor Gen3.</strong> Pour le Computex 2026 (2–5 juin), <a href="https://www.storagenewsletter.com/2026/04/30/computex-2026-asustor-will-promote-local-ai-usb4-networking-expansion-units-and-24-bays/">Asustor a présenté</a> un NAS tout flash avec un AMD Ryzen 5 Pro 8640U évalué à 16 TOPS et six ou douze emplacements M.2, avec des fonctions d\'IA qu\'il décrit comme optionnelles et locales. La couverture n\'indique ni prix ni dates d\'expédition. La <a href="https://www.asustor.com/fr/news/news_detail?id=36263">propre annonce d\'Asustor</a> (29 avril 2026) ne donne ni date ni prix non plus.',
         ],
       },
       alwaysOnAiMemory: {
@@ -349,7 +373,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'À quoi ressemble une couche de mémoire IA permanente, et en sommes-nous proches ?',
         content: [
           '<strong>Dans ce modèle, le NAS exécute un service léger en arrière-plan qui intègre en continu les fichiers nouveaux et modifiés dans un index vectoriel privé, de sorte qu\'un LLM local dispose toujours d\'une base de connaissances à jour à interroger, sans qu\'une machine distincte reste allumée pour construire cet index.</strong> Garder un index RAG à jour suppose en général un script ou un service tournant sur un poste de travail ou un serveur dédié à chaque modification de fichiers ; sur un NAS, cette tâche s\'exécute sur un matériel déjà allumé en permanence, donc le coût supplémentaire est surtout logiciel.',
-          'La bêta de la recherche IA de Synology Drive est pour l\'instant le pas le plus net dans cette direction, car elle utilise des modèles d\'embedding sur l\'appareil pour alimenter la recherche. L\'assistant d\'UGREEN, lui, a été testé sans exploration préalable des dossiers en arrière-plan. Cela soutient les deux tendances de la série citées plus haut : un agent suivant le schéma de la partie 8 (<a href="/fr/prompt-bites/local-ai-trend-2027-local-agentic-ai">IA agentique locale</a>) obtient une mémoire à long terme interrogeable d\'une session à l\'autre, une configuration suivant le schéma de la partie 4 (<a href="/fr/prompt-bites/local-ai-trend-2027-private-rag">RAG privé</a>) obtient un index de recherche qui reste à jour, et la partie 9, <a href="/fr/prompt-bites/local-ai-trend-2027-data-sovereignty-compliance">souveraineté des données et conformité</a>, y gagne puisque l\'index et les fichiers sources ne quittent jamais le réseau local.',
+          'La bêta de la recherche IA de Synology Drive est pour l\'instant le pas le plus net dans cette direction, car elle utilise des modèles d\'embedding sur l\'appareil pour alimenter la recherche. L\'assistant d\'UGREEN, lui, a été testé sans exploration préalable des dossiers en arrière-plan. Cela soutient les deux tendances de la série citées plus haut : un agent suivant le schéma de la partie 8 (<a href="/fr/prompt-bites/local-ai-trend-2027-local-agentic-ai">IA agentique locale</a>) obtient une mémoire à long terme interrogeable d\'une session à l\'autre, une configuration suivant le schéma de la partie 4 (<a href="/fr/prompt-bites/local-ai-trend-2027-private-rag">RAG privé</a>) obtient un index de recherche qui reste à jour, et la partie 9, <a href="/fr/prompt-bites/local-ai-trend-2027-data-sovereignty-compliance">souveraineté des données et conformité</a>, y gagne tant que l\'indexation et le modèle s\'exécutent localement et qu\'aucune option cloud n\'est activée. QNAP décrit une indexation automatique en arrière-plan sur ses NAS professionnels avec GPU, une affirmation du fabricant pour laquelle nous n\'avons trouvé aucune confirmation indépendante.',
           'Le compromis est une charge supplémentaire sur le NAS lui-même — les tâches d\'embedding en arrière-plan se disputent les cycles de CPU, de GPU ou de NPU avec le service de fichiers et la sauvegarde. La bêta de Synology exige un modèle équipé d\'un GPU, et l\'approche de QNAP ajoute un GPU dédié, ce qui laisse penser que les CPU généralistes des NAS ne suffisent pas encore à eux seuls.',
         ],
       },
@@ -357,8 +381,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'memory-price-squeeze',
         title: 'Comment les prix de la mémoire affectent-ils le matériel NAS pour l\'IA ?',
         content: [
-          '<strong>La hausse des prix de la mémoire pousse le matériel NAS dans le sens inverse de la marge IA moins chère que supposait cette tendance.</strong> La série neo+ de Synology, lancée le 7 août 2026 selon <a href="https://tbreak.com/synology-nas-neo-plus-series-uae">tbreak</a>, arrive avec 4 Go de DDR4 sans ECC ; Synology a déclaré que la gamme renforçait son engagement en faveur de l\'accessibilité alors que le marché de la mémoire évolue. UGREEN a suspendu les précommandes de la série iDX6011 le 11 mars 2026 en invoquant l\'état actuel du marché (<a href="https://www.computerbase.de/forum/threads/ai-nas-idx6011-und-idx6011-pro-ugreen-stoppt-vorbestellungen-wegen-aktueller-markt-lage.2267442/page-3">ComputerBase forum thread</a>) ; l\'entreprise n\'a pas cité les prix de la mémoire, et des messages d\'un fil ComputerBase connexe daté du 10 avril 2026 indiquent qu\'UGREEN a augmenté sa production et reprend les commandes. <a href="https://www.trendforce.com/presscenter/news/20260930-13258.html">Les prévisions de TrendForce pour le 4e trimestre 2026</a>, rapportées le 30 septembre 2026, attendent une nouvelle hausse de 10 à 15 % d\'un trimestre à l\'autre des prix contractuels de la DRAM conventionnelle.',
-          'Le prix de l\'UGREEN iDX6011 Pro 64 Go a beaucoup bougé, mais la cause n\'est pas confirmée. Pour les déposants, le prix de prévente était de 1 559 € selon ComputerBase (Super Early Bird ; NAS Compares indique 1 559 dollars américains), pour un prix public conseillé d\'environ 2 599 €. <a href="https://syskb.com/ugreen-idx6011-pro-nas-ia/">SysKB</a> a rapporté le 23 septembre 2026 qu\'UGREEN France vend le Pro 5 999,99 € sans disques. Nous n\'avons pas pu confirmer pourquoi le prix a changé. La mémoire de 64 Go du Pro étant soudée, vous ne pourrez pas ajouter de RAM plus tard.',
+          '<strong>La hausse des prix de la mémoire pousse le matériel NAS dans le sens inverse de la marge IA moins chère que supposait cette tendance.</strong> La série neo+ de Synology, lancée le 7 août 2026 selon <a href="https://tbreak.com/synology-nas-neo-plus-series-uae">tbreak</a>, arrive avec 4 Go de DDR4 sans ECC ; Synology a déclaré que la gamme renforçait son engagement en faveur de l\'accessibilité alors que le marché de la mémoire évolue. UGREEN a suspendu les précommandes de la série iDX6011 le 11 mars 2026 en invoquant l\'état actuel du marché (<a href="https://www.computerbase.de/forum/threads/ai-nas-idx6011-und-idx6011-pro-ugreen-stoppt-vorbestellungen-wegen-aktueller-markt-lage.2267442/page-3">ComputerBase forum thread</a>) ; l\'entreprise n\'a pas cité les prix de la mémoire, et des messages d\'un fil ComputerBase connexe daté du 10 avril 2026 indiquent qu\'UGREEN a augmenté sa production et reprend les commandes. <a href="https://www.trendforce.com/presscenter/news/20260930-13258.html">Les prévisions de TrendForce pour le 4e trimestre 2026</a>, rapportées le 30 septembre 2026, attendent une nouvelle hausse de 10 à 15 % d\'un trimestre à l\'autre des prix contractuels de la DRAM conventionnelle. Une <a href="https://www.trendforce.com/presscenter/news/20261127-13327.html">prévision plus récente de TrendForce</a> (27 novembre 2026) attend, dans son scénario central, des hausses de prix contractuels de plus en plus faibles au cours de 2027, une possible stabilisation au second semestre et des baisses en 2028. Ce sont des prévisions, pas des garanties.',
+          'Le prix de l\'UGREEN iDX6011 Pro 64 Go a beaucoup bougé, mais la cause n\'est pas confirmée. Selon NAS Compares, le prix de prévente était de 1 559 dollars américains (Super Early Bird), pour un prix public conseillé de 2 599 dollars. <a href="https://syskb.com/ugreen-idx6011-pro-nas-ia/">SysKB</a> a rapporté le 23 septembre 2026 qu\'UGREEN France vend le Pro 5 999,99 € sans disques. Nous n\'avons pas pu confirmer pourquoi le prix a changé. La mémoire de 64 Go du Pro étant soudée, vous ne pourrez pas ajouter de RAM plus tard.',
         ],
       },
       hardwareTodayVsTomorrow: {
@@ -391,11 +415,23 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Quels fabricants de NAS ont annoncé des fonctions d\'IA locale en 2026 ?',
-            a: 'UGREEN (iDX6011 et iDX6011 Pro avec l\'assistant Uliya), QNAP (serveur de stockage Edge AI QAI-h1290FX, annoncé le 30 avril 2026), Synology (AI Console 2.0, AI Runtime 1.0 et DSM Agent 1.0 en bêta, listés le 22 juin 2026) et Asustor (IA locale optionnelle sur le Flashstor Gen3, présenté au Computex 2026). Les fonctions de Synology et d\'Asustor n\'étaient pas encore livrées en versions stables lors de notre vérification.',
+            a: 'UGREEN (iDX6011 et iDX6011 Pro avec l\'assistant Uliya), QNAP (serveur de stockage Edge AI QAI-h1290FX, annoncé le 30 avril 2026), Synology (AI Console, AI Runtime et recherche IA de Drive, tous encore en bêta) et Asustor (IA locale optionnelle sur le Flashstor Gen3, présenté au Computex 2026). Les modèles sur l\'appareil de Synology étaient encore en bêta et Asustor n\'avait donné aucune date de livraison lors de notre vérification.',
           },
           {
             q: 'La hausse des prix de la mémoire rend-elle le matériel NAS pour l\'IA plus cher ?',
             a: 'Les prix de la mémoire augmentent et certains fabricants ont répondu par des configurations plus modestes, par exemple la série neo+ de Synology avec 4 Go de RAM. Les prix en boutique de la série iDX6011 d\'UGREEN sont aussi nettement supérieurs aux prix de prévente, mais UGREEN ne l\'a pas expliqué et les offres ne sont peut-être pas comparables à l\'identique ; nous ne pouvons donc pas imputer le changement aux prix de la mémoire. Vérifiez les prix actuels et l\'inclusion éventuelle des disques avant d\'acheter.',
+          },
+          {
+            q: 'Avec l\'IA sur un NAS, mes données restent-elles sur l\'appareil ?',
+            a: 'Pas automatiquement. Des modèles locaux peuvent traiter les fichiers sur le NAS, mais plusieurs produits proposent aussi des options cloud. La <a href="https://www.synology.com/fr-fr/company/legal/Services_Data_Collection_Disclosure">déclaration de collecte des données</a> de Synology indique que DSM Agent traite les données de conversation et système principalement sur les serveurs de Synology et peut envoyer certaines données à des fournisseurs d\'IA tiers. Avec un modèle cloud dans la <a href="https://www.qnap.com/fr-fr/solution/rag-ai-search">recherche RAG Qsirch</a> de QNAP, les parties pertinentes des dossiers choisis partent chez ce fournisseur. <a href="https://nascompares.com/2026/01/21/ugreen-idx6011-pro-ai-nas-review/">NAS Compares</a> décrit chez UGREEN une recherche en ligne et des clés d\'API cloud facultatives. Vérifiez les fonctions activées avant d\'indexer des fichiers sensibles.',
+          },
+          {
+            q: 'Quel NAS permet de créer une base de connaissances privée et de discuter avec ses propres documents en local ?',
+            a: 'D\'après les fabricants et les testeurs : la série iDX6011 d\'UGREEN exécute un assistant local après téléchargement des modèles. QNAP décrit une base de connaissances RAG sur NAS Edge AI avec GPU, qui indexe les fichiers en arrière-plan et respecte les droits des dossiers. La recherche IA de Synology Drive est encore une bêta pour les modèles avec GPU. Un modèle local peut se tromper : vérifiez les réponses dans le fichier source.',
+          },
+          {
+            q: 'Y a-t-il de nouveaux NAS Synology pour 2027 ?',
+            a: 'Dans les documents Synology que nous avons consultés, nous n\'avons trouvé aucune gamme DiskStation 2027 annoncée. Les nouveautés 2026 comprennent la série neo+. La <a href="https://geekculture.co/synology-expands-storage-video-surveillance-data-protection-lineup-amid-leap-to-agentic-ai/">couverture du Computex 2026 par Geek Culture</a> indique le 1er trimestre 2027 pour le DVA 3000, un boîtier d\'analyse vidéo destiné à la surveillance et non un NAS généraliste.',
           },
         ],
       },
@@ -405,13 +441,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     designSkin: 'hub',
     theme: 'Industry Trends & Predictions',
     heroImage: '/images/local-ai-trend-2027-ai-nas-home-server-overview-hero-ja.webp',
-    title: 'ローカルAIトレンド2027、全10回中第7回:NASはAIメモリ層になりつつあるが、進み方にはばらつきがある',
-    seoTitle: 'AIトレンド2027 第7回:NASのAIメモリ層化の現状',
-    metaDescription: 'ローカルAIトレンド2027の第7回:UGREEN、Synology、QNAP、Asustorが2026年にNAS向けローカルAIで投入・発表したことと、メモリ価格の影響を整理します。',
+    title: 'ローカルAI 2027 #7：NASはAI記憶層へ',
+    seoTitle: 'ローカルAI向けNAS 2027：主要各社の動向',
+    metaDescription: 'ローカルAI向けNASの2027年に向けた現状。UGREEN、Synology、QNAP、Asustorの販売中・ベータ・発表済みの機能と、端末に残るデータ、メモリ価格の影響を整理。',
     publishDate: '2026-07-16',
-    dateModified: '2026-10-19',
+    dateModified: '2026-12-18',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-04-19',
+    next_refresh_due: '2027-06-18',
     current_models_mentioned: [],
     current_hardware_mentioned: ['UGREEN NASync iDX6011 / iDX6011 Pro', 'QNAP QAI-h1290FX', 'Synology DS Plus / neo+ series', 'Asustor Flashstor Gen3'],
     educationalLevel: 'Advanced',
@@ -429,18 +465,18 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     ],
     is_living_page: false,
     leadAnswerBlock:
-      '<strong>NASが常時稼働のプライベートAIメモリ層になるという予測は、一部が現実になっています。UGREENはローカルAIアシスタント付きのNASを販売し、QNAPは2026年4月30日にGPU対応のEdge AIストレージサーバーを発表し、Synologyは2026年6月22日にデバイス上で動作するAIモデルをベータ版として公開し、AsustorはFlashstor Gen3向けにオプションのローカルAIを発表しました。ただし、バックグラウンドでの継続的なインデックス作成はまだ安定した主流機能ではなく、メモリ価格の上昇がNASのハードウェアを小容量化・高価格化の方向へ押しています。</strong> これはPromptQuorumのLocal AI Trends 2027シリーズ全10回の第7回です。<a href="/ja/prompt-bites/local-ai-trend-2027-private-rag">プライベートRAG</a>(第4回)と<a href="/ja/prompt-bites/local-ai-trend-2027-local-agentic-ai">ローカルエージェント型AI</a>(第8回)も参照してください。どちらも、まさにこうした永続的なローカルメモリ層に依存しています。',
+      '<strong>一部は実現しています。NASにローカルAIは載り始めましたが、安定して常時稼働するプライベートAI記憶層はまだ一般的ではありません。UGREEN、QNAP、Synology、Asustorが機能を販売・テスト・発表しています。</strong>',
     quickAnswerTop: {
       ja: {
         question: 'NASはローカルAIのためのAIメモリ層になりつつあるのですか?',
-        answer: '一部はそのとおりです。2026年にUGREENはローカルAIアシスタント付きのNASを販売開始し、QNAPはGPU対応のEdge AIストレージサーバーを発表し(2026年4月30日)、Synologyはデバイス上で動作するAIモデルをベータ版として公開し(2026年6月22日)、AsustorはFlashstor Gen3向けにオプションのローカルAIを発表しました(Computex 2026)。常時稼働のバックグラウンド・インデックス作成は依然として限定的かベータ段階にあり、メモリ価格の上昇がNASの仕様を引き下げ、価格を引き上げています。現在購入できるハードウェアについては、PromptQuorumのNAS購入ガイドを参照してください。',
+        answer: '一部はそのとおりです。2026年にUGREENはローカルAIアシスタント付きのNASを販売開始し、QNAPはGPU対応のEdge AIストレージサーバーを発表し(2026年4月30日)、Synologyはデバイス上のAIをベータ提供し、AsustorはFlashstor Gen3向けにオプションのローカルAIを発表しました(Computex 2026)。常時稼働のバックグラウンド・インデックス作成は依然として限定的かベータ段階にあり、メモリ価格の上昇がNASの仕様を引き下げ、価格を引き上げています。現在購入できるハードウェアについては、PromptQuorumのNAS購入ガイドを参照してください。',
         bullets: [
-          '2026年に投入・発表されたもの:UGREEN iDX6011シリーズ(ローカルアシスタント)、QNAP QAI-h1290FX(GPUサーバー)、Synology AI Console 2.0とAI Runtime 1.0(ベータ)、Asustor Flashstor Gen3(オプションのローカルAI)',
-          '欠けているのは常時稼働のバックグラウンド・インデックス作成です。SynologyのDrive向けAI検索はまだベータで、対応するGPU搭載モデルが必要です',
+          '2026年に投入・発表されたもの:UGREEN iDX6011シリーズ(ローカルアシスタント)、QNAP QAI-h1290FX(GPUサーバー)、Synology AI Console 2.1とAI Runtime 1.0(ベータ)、Asustor Flashstor Gen3(オプションのローカルAI)',
+          '常時のバックグラウンド・インデックス作成はまだ固まっていません。SynologyのAI検索はベータでGPU搭載モデルが必要で、QNAPもQsirch RAG検索をベータと表示しています',
           'メモリ価格はトレンドに逆行しています。Synologyのneo+シリーズは4 GBのRAMで出荷され、フォーラムの投稿によると、UGREENは2026年3月に市場状況を理由に予約受付を一時停止しました',
           '今購入するハードウェアについてはPromptQuorumのNAS購入ガイドを参照してください。この記事はカテゴリの現状を扱い、どの機種を買うべきかは扱いません',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     sections: {
@@ -448,8 +484,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          '7月の予測は一部が裏付けられました。UGREEN、QNAP、Synology、Asustorはいずれも2026年にNASハードウェア向けのローカルAI機能を投入または発表しています',
-          'Synologyのデバイス上のAIモデル(AI Console 2.0、AI Runtime 1.0、DriveのAI検索)は2026年6月22日からベータ版で、対応するGPU搭載モデルが必要です',
+          'NASメーカー4社がローカルAIを投入か発表',
+          'Synologyのデバイス上のAI(AI Console 2.1、AI Runtime 1.0、Drive 4.1のAI検索)はまだベータで、対応するGPU搭載モデルが必要です',
           'UGREENのiDX6011シリーズはローカルアシスタントを搭載していますが、初期状態ではオフです。NAS Comparesのレビューは、AI層を製品の中で最も成熟度が低い部分と評価しました',
           'QNAPのQAI-h1290FX(2026年4月30日発表)は小規模オフィス向けのGPUサーバーで、家庭用NASではなく、プレスリリースに価格の記載はありません',
           'メモリ価格がNASの仕様と価格を圧迫しており、継続的なバックグラウンド・インデックス作成は依然として安定した主流機能ではありません',
@@ -464,17 +500,17 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'NASカテゴリはローカルAIにどこまで近づいたのですか?',
         content: [
           '<strong>NASカテゴリはローカルAIへ向かっていますが、進み方にはばらつきがあります。アシスタントを出荷するメーカー、GPUサーバーを出荷するメーカーがあり、常時稼働のインデックス層はまだベータ段階です。</strong>このトレンドの考え方は、バックアップやファイル共有のためにすでに24時間稼働しているデバイスが、プライベートAI知識ベースを最新に保つ場所として自然だというものです。これはPromptQuorumのLocal AI Trends 2027シリーズ全10回の第7回です。エージェントがセッション間で参照できるメモリ源を必要とする第8回の<a href="/ja/prompt-bites/local-ai-trend-2027-local-agentic-ai">ローカルエージェント型AI</a>と、継続的に更新される検索用インデックスを必要とする第4回の<a href="/ja/prompt-bites/local-ai-trend-2027-private-rag">プライベートRAG</a>につながっています。',
-          'この記事の2026年7月版についての訂正:同版は、メーカーはこれをいかなる形でも出荷していないと述べ、この方向性をエッジコンピューティングに関するIDCとGartnerの見解に帰属させていました。実際には、複数の製品が2026年1月から6月にかけてすでに発表されており(下記参照)、アナリストへの帰属は再確認できなかったため削除しました。引き続き予測にとどまるのは、NASに専用のNPU余力と、ファイルを標準で継続的にインデックス化する安定したソフトウェア層が備わるかどうかです。',
+          'PromptQuorumの予測(メーカーの約束ではありません)は、NASに専用のNPU余力と、ファイルを標準で継続的にインデックス化する安定したソフトウェア層が備わるというものです。',
         ],
       },
       shippedProducts: {
         id: 'nas-vendors-local-ai',
         title: 'どのNASメーカーがローカルAIを投入または発表したのですか?',
         content: [
-          '<strong>消費者向け価格帯のハードウェアでは、UGREENが最も先行しています。</strong>NASync iDX6011とiDX6011 Proは、Intel Core Ultra CPU上でUliyaというローカルアシスタントを動かします。ProはCore Ultra 7 255Hと、基板直付けで増設できない64 GBのLPDDR5Xを搭載します。<a href="https://nascompares.com/2026/01/21/ugreen-idx6011-pro-ai-nas-review/">NAS Comparesのレビュー</a>(2026年1月21日公開、2026年4月18日更新)によると、AIは初期状態でオフで、モデルはユーザー自身がダウンロードします。アシスタントは文書の要約、音声メモの文字起こし、写真認識を行いますが、レビュアーはディレクトリのバックグラウンド先行クロールがない点を挙げ、ハードウェアを9/10、ソフトウェアを7/10と評価し、AI層を最も成熟度が低い部分としています。',
-          '<strong>QNAPは、家庭用NASではなくGPUサーバーで小規模オフィスを狙っています。</strong><a href="https://www.qnap.com/en/news/2026/qnap-unveils-qai-h1290fx-a-breakthrough-edge-ai-storage-server-for-private-llm-and-generative-ai-workloads">QAI-h1290FXのプレスリリース</a>(2026年4月30日)には、16コアのAMD EPYC 7302P、12基のU.2 NVMe/SATAスロット、最大96 GBメモリのNVIDIA RTX PRO 6000 Blackwell Max-Q GPU(オプション)、コンテナ内でのGPUアクセス、プリインストールのAnythingLLM、OpenWebUI、Ollamaが記載されています。価格と出荷日は記載されておらず、<a href="https://itdaily.com/news/workplace/qnap-qai-h1290fx/">ITdaily</a>は基本ユニットの価格を税抜17,655ユーロ(SSDとGPUは別売)と報じました。',
-          '<strong>Synologyはクラウドへの橋渡しからデバイス上のモデルへ移行しましたが、まだベータ段階です。</strong><a href="https://techaeris.com/2025/10/08/diskstation-manager-73-announced-synology/">DSM 7.3(2025年10月)</a>のAI Consoleは、主にNASを外部のAIプロバイダーに接続する手段でした。2026年6月22日、Synologyのベータプログラムには<a href="https://www.synology.com/en-global/beta/2026_AIConsole_2_0_Beta/release_note">AI Console 2.0</a>と<a href="https://www.synology.com/en-global/beta/2026_AIRuntime_1_0_Beta/release_note">AI Runtime 1.0</a>が掲載されました。これらはSynology DriveのAI検索のために、埋め込み、OCR、音声認識、画像キャプション生成のモデルをNAS上で実行します。対応するGPU搭載モデルが必要で、AI Runtimeのリリースノートに挙げられているのは少数のラックモデルのみです。<a href="https://www.synology.com/beta/2026_DSM_Agent_1_0_Beta">DSM Agent 1.0ベータ</a>(DSM 7.4が必要)はトラブルシューティング用アシスタントを追加します。Synologyは評価専用で元のバージョンに戻せないと明記しています。',
-          '<strong>Asustorは、Flashstor Gen3向けにオプションのローカル専用AIを発表しました。</strong>Computex 2026(6月2日~5日)向けに、<a href="https://www.storagenewsletter.com/2026/04/30/computex-2026-asustor-will-promote-local-ai-usb4-networking-expansion-units-and-24-bays/">Asustorは</a>16 TOPSのAMD Ryzen 5 Pro 8640Uと6基または12基のM.2スロットを備えたオールフラッシュNASを紹介し、AI機能はオプションかつローカルだと説明しています。報道では価格も出荷日も示されていません。',
+          '<strong>UGREENは、ローカルアシスタントを内蔵したNASシリーズを販売しています。</strong>NASync iDX6011とiDX6011 Proは、Intel Core Ultra CPU上でUliyaというローカルアシスタントを動かします。ProはCore Ultra 7 255Hと、基板直付けで増設できない64 GBのLPDDR5Xを搭載します。<a href="https://nascompares.com/2026/01/21/ugreen-idx6011-pro-ai-nas-review/">NAS Comparesのレビュー</a>(2026年1月21日公開、2026年4月18日更新)によると、AIは初期状態でオフで、モデルはユーザー自身がダウンロードします。アシスタントは文書の要約、音声メモの文字起こし、写真認識を行いますが、レビュアーはディレクトリのバックグラウンド先行クロールがない点を挙げ、ハードウェアを9/10、ソフトウェアを7/10と評価し、AI層を最も成熟度が低い部分としています。同じレビューによると、このアシスタントはAPIキーを使ってオンライン検索やクラウドAIプロバイダーも利用できます。',
+          '<strong>QNAPは、家庭用NASではなくGPUサーバーで小規模オフィスを狙っています。</strong><a href="https://www.qnap.com/en/news/2026/qnap-unveils-qai-h1290fx-a-breakthrough-edge-ai-storage-server-for-private-llm-and-generative-ai-workloads">QAI-h1290FXのプレスリリース</a>(2026年4月30日)には、16コアのAMD EPYC 7302P、12基のU.2 NVMe/SATAスロット、最大96 GBメモリのNVIDIA RTX PRO 6000 Blackwell Max-Q GPU(オプション)、コンテナ内でのGPUアクセス、プリインストールのAnythingLLM、OpenWebUI、Ollamaが記載されています。価格と出荷日は記載されておらず、<a href="https://itdaily.com/news/workplace/qnap-qai-h1290fx/">ITdaily</a>は基本ユニットの価格を税抜17,655ユーロ(SSDとGPUは別売)と報じました。QNAPの<a href="https://www.qnap.com/ja-jp/pages/on-premise-rag-nas">オンプレミスRAGのページ</a>は、GPU搭載のEdge AI NASでファイルがバックグラウンドで自動的にインデックス化され、オフラインで回答されると説明しています。一方、<a href="https://www.qnap.com/ja-jp/solution/rag-ai-search">Qsirch RAGのページ</a>は検索を今もベータと表示しています。いずれもメーカーの説明です。',
+          '<strong>Synologyはクラウドへの橋渡しからデバイス上のモデルへ移行しましたが、まだベータ段階です。</strong><a href="https://techaeris.com/2025/10/08/diskstation-manager-73-announced-synology/">DSM 7.3(2025年10月)</a>のAI Consoleは、主にNASを外部のAIプロバイダーに接続する手段でした。2026年6月22日にはAI Console 2.0のベータが続きました。Synologyの<a href="https://www.synology.com/ja-jp/beta">ベータプログラムのページ</a>には現在、AI Console 2.1(2026年12月1日:ローカルモデルのダウンロードと管理、オフライン有効化)、AI Runtime 1.0(11月17日:NAS上での埋め込み、OCR、音声認識、画像キャプション生成)、AI検索を備えたDrive 4.1(11月24日)が掲載されています。AI機能はGPU搭載モデルが対象です。AI Runtime 1.0ベータの<a href="https://www.synology.com/ja-jp/beta/2026_AIRuntime_1_0_Beta/release_note">リリースノート</a>に記載されている対応機種は、少数のラックモデル(FS3420、FS6420、RS11626xs+、RS6426xs+、RS4826xs+、RS3626xs)のみで、対応GPUカードが必要です。AI Console 2.1ベータは評価専用で、導入後は正式版に戻せません。<a href="https://www.synology.com/ja-jp/company/news/article/dsm74">DSM 7.4の発表</a>(2026年6月16日)では、アシスタントのDSM Agentを2026年第3四半期、AI検索を2026年第4四半期に提供するとしていました。DSM Agentは完全にローカルな機能ではありません。FAQのデータに関する質問をご覧ください。',
+          '<strong>Asustorは、Flashstor Gen3向けにオプションのローカル専用AIを発表しました。</strong>Computex 2026(6月2日~5日)向けに、<a href="https://www.storagenewsletter.com/2026/04/30/computex-2026-asustor-will-promote-local-ai-usb4-networking-expansion-units-and-24-bays/">Asustorは</a>16 TOPSのAMD Ryzen 5 Pro 8640Uと6基または12基のM.2スロットを備えたオールフラッシュNASを紹介し、AI機能はオプションかつローカルだと説明しています。報道では価格も出荷日も示されていません。<a href="https://www.asustor.com/ja/news/news_detail?id=36263">Asustor自身の発表</a>(2026年4月29日)にも、発売日や価格は記載されていません。',
         ],
       },
       alwaysOnAiMemory: {
@@ -482,7 +518,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: '常時稼働のAIメモリ層とはどのようなもので、どこまで近づいていますか?',
         content: [
           '<strong>このモデルでは、NASが軽量なバックグラウンドサービスを動かし、新規・変更されたファイルをプライベートなベクトルインデックスに継続的に埋め込むことで、ローカルLLMが常に最新の知識ベースを参照でき、インデックス構築のために別のマシンを稼働させ続ける必要がなくなります。</strong>RAGインデックスを最新に保つには、通常、ファイルが変わるたびにワークステーションや専用サーバーでスクリプトやサービスを動かす必要があります。NASなら、すでに24時間稼働しているハードウェア上で実行できるため、追加コストは主にソフトウェアです。',
-          'SynologyのDrive向けAI検索ベータは、これまでのところこの方向への最も明確な一歩です。検索のためにデバイス上の埋め込みモデルを使うからです。一方、UGREENのアシスタントは、ディレクトリのバックグラウンド先行クロールなしでレビューされています。これは上記の2つのシリーズトレンドを裏付けます。第8回の<a href="/ja/prompt-bites/local-ai-trend-2027-local-agentic-ai">ローカルエージェント型AI</a>のパターンに沿うエージェントはセッションをまたいで参照できる長期記憶を得られ、第4回の<a href="/ja/prompt-bites/local-ai-trend-2027-private-rag">プライベートRAG</a>のパターンに沿う構成は最新に保たれる検索インデックスを得られます。第9回の<a href="/ja/prompt-bites/local-ai-trend-2027-data-sovereignty-compliance">データ主権とコンプライアンス</a>にも、インデックスと元ファイルがローカルネットワークの外に出ないという利点があります。',
+          'SynologyのDrive向けAI検索ベータは、これまでのところこの方向への最も明確な一歩です。検索のためにデバイス上の埋め込みモデルを使うからです。一方、UGREENのアシスタントは、ディレクトリのバックグラウンド先行クロールなしでレビューされています。これは上記の2つのシリーズトレンドを裏付けます。第8回の<a href="/ja/prompt-bites/local-ai-trend-2027-local-agentic-ai">ローカルエージェント型AI</a>のパターンに沿うエージェントはセッションをまたいで参照できる長期記憶を得られ、第4回の<a href="/ja/prompt-bites/local-ai-trend-2027-private-rag">プライベートRAG</a>のパターンに沿う構成は最新に保たれる検索インデックスを得られます。第9回の<a href="/ja/prompt-bites/local-ai-trend-2027-data-sovereignty-compliance">データ主権とコンプライアンス</a>にも、インデックス作成とモデルの両方をローカルで実行し、クラウドのオプションを有効にしない限り利点があります。QNAPはGPU搭載の法人向けNASでの自動バックグラウンド・インデックス作成を説明していますが、これはメーカーの主張で、独立した確認は見つかりませんでした。',
           'トレードオフは、NAS自体への負荷が増えることです。バックグラウンドの埋め込みジョブは、ファイル配信やバックアップとCPU、GPU、NPUのサイクルを奪い合います。SynologyのベータはGPU搭載モデルを必要とし、QNAPのアプローチは専用GPUを追加します。これは、汎用のNAS用CPUだけではまだ足りないことを示唆しています。',
         ],
       },
@@ -490,7 +526,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'memory-price-squeeze',
         title: 'メモリ価格はAI向けNASハードウェアにどう影響していますか?',
         content: [
-          '<strong>メモリ価格の上昇は、このトレンドが前提としていた「AI用の余力が安くなる」方向とは逆に、NASハードウェアを動かしています。</strong><a href="https://tbreak.com/synology-nas-neo-plus-series-uae">tbreak</a>によると2026年8月7日に発売されたSynologyのneo+シリーズは、4 GBの非ECC DDR4で出荷されます。Synologyは、メモリ市場の動向が変わる中でこのシリーズはアクセシビリティへの取り組みを強化するものだと述べています。UGREENは2026年3月11日、現在の市場状況を理由にiDX6011シリーズの予約受付を一時停止しました(<a href="https://www.computerbase.de/forum/threads/ai-nas-idx6011-und-idx6011-pro-ugreen-stoppt-vorbestellungen-wegen-aktueller-markt-lage.2267442/page-3">ComputerBase forum thread</a>)。メモリ価格には言及しておらず、2026年4月10日付のComputerBase関連スレッドの投稿は、UGREENが生産を増やして受注を再開したと伝えています。<a href="https://www.trendforce.com/presscenter/news/20260930-13258.html">TrendForceの2026年第4四半期見通し</a>(2026年9月30日に報道)は、汎用DRAMの契約価格がさらに前四半期比10~15%上昇すると予想しています。',
+          '<strong>メモリ価格の上昇は、このトレンドが前提としていた「AI用の余力が安くなる」方向とは逆に、NASハードウェアを動かしています。</strong><a href="https://tbreak.com/synology-nas-neo-plus-series-uae">tbreak</a>によると2026年8月7日に発売されたSynologyのneo+シリーズは、4 GBの非ECC DDR4で出荷されます。Synologyは、メモリ市場の動向が変わる中でこのシリーズはアクセシビリティへの取り組みを強化するものだと述べています。UGREENは2026年3月11日、現在の市場状況を理由にiDX6011シリーズの予約受付を一時停止しました(<a href="https://www.computerbase.de/forum/threads/ai-nas-idx6011-und-idx6011-pro-ugreen-stoppt-vorbestellungen-wegen-aktueller-markt-lage.2267442/page-3">ComputerBase forum thread</a>)。メモリ価格には言及しておらず、2026年4月10日付のComputerBase関連スレッドの投稿は、UGREENが生産を増やして受注を再開したと伝えています。<a href="https://www.trendforce.com/presscenter/news/20260930-13258.html">TrendForceの2026年第4四半期見通し</a>(2026年9月30日に報道)は、汎用DRAMの契約価格がさらに前四半期比10~15%上昇すると予想しています。より新しい<a href="https://www.trendforce.com/presscenter/news/20261127-13327.html">TrendForceの予測</a>(2026年11月27日)は、基本シナリオとして、契約価格の上昇幅が2027年を通じて縮小し、下半期に横ばいになる可能性があり、2028年には下落すると見込んでいます。これは予測であり、保証ではありません。',
           'UGREEN iDX6011 Pro 64 GBの価格は大きく動きましたが、原因は確認できていません。NAS Comparesによると、予約販売価格は1,559ドル(スーパーアーリーバード)、希望小売価格は2,599ドルでした。<a href="https://syskb.com/ugreen-idx6011-pro-nas-ia/">SysKB</a>は2026年9月23日、UGREENフランスがProをドライブなしで5,999.99ユーロで販売していると報じました。価格が変わった理由は確認できませんでした。日本での価格は異なる場合があります。ProのメモリはLPDDR5X 64 GBが基板に直付けされているため、後からRAMを増設することはできません。',
         ],
       },
@@ -524,11 +560,23 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '2026年にローカルAI機能を発表したNASメーカーはどこですか?',
-            a: 'UGREEN(アシスタントUliya搭載のiDX6011とiDX6011 Pro)、QNAP(Edge AIストレージサーバーQAI-h1290FX、2026年4月30日発表)、Synology(AI Console 2.0、AI Runtime 1.0、DSM Agent 1.0がベータ版として2026年6月22日に掲載)、Asustor(Flashstor Gen3のオプションのローカルAI、Computex 2026で展示)です。確認した時点で、SynologyとAsustorの機能はまだ安定版として出荷されていませんでした。',
+            a: 'UGREEN(アシスタントUliya搭載のiDX6011とiDX6011 Pro)、QNAP(Edge AIストレージサーバーQAI-h1290FX、2026年4月30日発表)、Synology(AI Console、AI Runtime、DriveのAI検索、いずれもベータ)、Asustor(Flashstor Gen3のオプションのローカルAI、Computex 2026で展示)です。確認した時点で、Synologyのデバイス上のモデルはまだベータで、Asustorは出荷日を示していませんでした。',
           },
           {
             q: 'メモリ価格の上昇でAI向けNASハードウェアは高くなりますか?',
             a: 'メモリ価格は上昇しており、一部のメーカーはRAM 4 GBのSynology neo+シリーズのように仕様を小さくして対応しています。UGREENのiDX6011シリーズのストア価格も予約販売価格よりはるかに高くなっていますが、UGREENは理由を説明しておらず、リストの条件も同じとは限らないため、変化をメモリ価格に結びつけることはできません。購入前に、最新の価格とドライブが含まれるかどうかを確認してください。',
+          },
+          {
+            q: 'NASのAIなら、データは機器の中にとどまりますか？',
+            a: '自動的にそうなるわけではありません。ローカルモデルはNAS上でファイルを処理できますが、いくつかの製品にはクラウドのオプションもあります。Synologyの<a href="https://www.synology.com/ja-jp/company/legal/Services_Data_Collection_Disclosure">データ収集に関する開示</a>によると、DSM Agentは会話データとシステムデータを主にSynologyのサーバーで処理し、一部のデータを第三者のAIプロバイダーに送ることがあります。QNAPの<a href="https://www.qnap.com/ja-jp/solution/rag-ai-search">Qsirch RAG検索</a>でクラウドモデルを使う場合、選択したフォルダーの関連部分がそのプロバイダーに送られます。<a href="https://nascompares.com/2026/01/21/ugreen-idx6011-pro-ai-nas-review/">NAS Compares</a>は、UGREENでのオプションのオンライン検索とクラウドAPIキーを説明しています。機密ファイルをインデックス化する前に、どの機能が有効かを確認してください。',
+          },
+          {
+            q: 'プライベートなナレッジベースを作り、自分の文書とローカルでチャットできるNASはどれですか？',
+            a: 'メーカーとレビュアーの説明によると、UGREENのiDX6011シリーズはモデルをダウンロードすればローカルアシスタントが動きます。QNAPは、GPU搭載のEdge AI NASで、バックグラウンドでファイルをインデックス化し、フォルダー権限を守るRAGナレッジベースを説明しています。Synology DriveのAI検索はまだGPU搭載モデル向けのベータです。ローカルモデルは誤答することがあるため、回答は元ファイルで確認してください。',
+          },
+          {
+            q: '2027年向けのSynologyの新しいNASはありますか？',
+            a: '確認したSynologyの資料では、発表済みの2027年版DiskStationのラインアップは見つかりませんでした。2026年の新製品にはneo+シリーズがあります。<a href="https://geekculture.co/synology-expands-storage-video-surveillance-data-protection-lineup-amid-leap-to-agentic-ai/">Geek CultureのComputex 2026報道</a>は、DVA 3000を2027年第1四半期としています。これは監視向けの映像解析アプライアンスで、汎用NASではありません。',
           },
         ],
       },
@@ -538,13 +586,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     designSkin: 'hub',
     theme: 'Industry Trends & Predictions',
     heroImage: '/images/local-ai-trend-2027-ai-nas-home-server-overview-hero-zh.webp',
-    title: '本地AI趋势2027,第7篇(共10篇):NAS正在成为AI记忆层,但进展并不均衡',
-    seoTitle: 'AI趋势2027第7篇:NAS成为AI记忆层的现状',
-    metaDescription: '本地AI趋势2027第7篇:梳理UGREEN、Synology、QNAP和Asustor在2026年为NAS推出或发布的本地AI功能,以及内存价格带来的影响。',
+    title: '本地AI趋势2027 #7：NAS成AI记忆层',
+    seoTitle: '本地AI NAS 2027：Synology、QNAP最新进展',
+    metaDescription: '面向2027年的本地AI NAS现状：UGREEN、Synology、QNAP和Asustor已发售、测试中和已宣布的功能，哪些数据留在设备上，以及内存价格上涨对硬件的影响。',
     publishDate: '2026-07-16',
-    dateModified: '2026-10-19',
+    dateModified: '2026-12-18',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-04-19',
+    next_refresh_due: '2027-06-18',
     current_models_mentioned: [],
     current_hardware_mentioned: ['UGREEN NASync iDX6011 / iDX6011 Pro', 'QNAP QAI-h1290FX', 'Synology DS Plus / neo+ series', 'Asustor Flashstor Gen3'],
     educationalLevel: 'Advanced',
@@ -562,18 +610,18 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     ],
     is_living_page: false,
     leadAnswerBlock:
-      '<strong>NAS将成为常驻运行的私有AI记忆层这一预测,目前只实现了一部分:UGREEN已销售带本地AI助手的NAS,QNAP于2026年4月30日发布了支持GPU的Edge AI存储服务器,Synology于2026年6月22日以测试版形式推出了在设备上运行的AI模型,Asustor则宣布Flashstor Gen3提供可选的本地AI——但后台持续索引尚不是稳定的主流功能,内存价格上涨还在把NAS硬件推向更小的配置和更高的价格。</strong> 这是PromptQuorum“本地AI趋势2027”系列(共10篇)的第7篇——另请参阅第4篇<a href="/zh/prompt-bites/local-ai-trend-2027-private-rag">私有RAG</a>和第8篇<a href="/zh/prompt-bites/local-ai-trend-2027-local-agentic-ai">本地智能体AI</a>,二者都恰好依赖这种持久的本地记忆层。',
+      '<strong>部分成真：NAS正在加入本地AI，但稳定且常驻运行的私有AI记忆层尚未普及。UGREEN、QNAP、Synology和Asustor正在销售、测试或发布相关功能。</strong>',
     quickAnswerTop: {
       zh: {
         question: 'NAS正在成为本地AI的AI记忆层吗?',
-        answer: '部分是。2026年,UGREEN开始销售带本地AI助手的NAS,QNAP发布了支持GPU的Edge AI存储服务器(2026年4月30日),Synology以测试版形式推出了在设备上运行的AI模型(2026年6月22日),Asustor宣布Flashstor Gen3提供可选的本地AI(Computex 2026)。后台持续运行的索引仍然有限或处于测试阶段,而内存价格上涨正在拉低NAS配置、推高价格。当前可购买的硬件,请参阅PromptQuorum的NAS选购指南。',
+        answer: '部分是。2026年,UGREEN开始销售带本地AI助手的NAS,QNAP发布了支持GPU的Edge AI存储服务器(2026年4月30日),Synology的设备端AI处于测试阶段,Asustor宣布Flashstor Gen3提供可选的本地AI(Computex 2026)。后台持续运行的索引仍然有限或处于测试阶段,而内存价格上涨正在拉低NAS配置、推高价格。当前可购买的硬件,请参阅PromptQuorum的NAS选购指南。',
         bullets: [
-          '2026年已推出或发布:UGREEN iDX6011系列(本地助手)、QNAP QAI-h1290FX(GPU服务器)、Synology AI Console 2.0和AI Runtime 1.0(测试版)、Asustor Flashstor Gen3(可选本地AI)',
-          '缺少的一环是后台持续索引:Synology的Drive AI搜索仍是测试版,并且需要受支持的配备GPU的型号',
+          '2026年已推出或发布:UGREEN iDX6011系列(本地助手)、QNAP QAI-h1290FX(GPU服务器)、Synology AI Console 2.1和AI Runtime 1.0(测试版)、Asustor Flashstor Gen3(可选本地AI)',
+          '全天候后台索引尚未成熟：Synology的AI搜索仍是测试版且需要GPU型号，QNAP也将其Qsirch RAG搜索标注为测试版',
           '内存价格与趋势背道而驰:Synology的neo+系列仅配备4 GB内存,据论坛帖子称,UGREEN也在2026年3月以市场状况为由暂停了预订',
           '想了解现在该买什么硬件,请参阅PromptQuorum的NAS选购指南——本文跟踪的是品类现状,而不是该买哪一台',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     sections: {
@@ -581,8 +629,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          '7月的预测得到部分印证:UGREEN、QNAP、Synology和Asustor在2026年都已推出或发布了面向NAS硬件的本地AI功能',
-          'Synology在设备上运行的模型(AI Console 2.0、AI Runtime 1.0、Drive的AI搜索)自2026年6月22日起处于测试阶段,需要受支持的配备GPU的型号',
+          '4家NAS厂商已推出或宣布本地AI',
+          'Synology的设备端AI(AI Console 2.1、AI Runtime 1.0、Drive 4.1的AI搜索)仍是测试版，需要受支持的配备GPU的型号',
           'UGREEN的iDX6011系列运行本地助手,但出厂时默认关闭;NAS Compares的评测称AI层是该产品中最不成熟的部分',
           'QNAP的QAI-h1290FX(2026年4月30日发布)是面向小型办公室的GPU服务器,不是家用NAS,新闻稿也没有给出价格',
           '内存价格正在挤压NAS的配置与价格,而后台持续索引仍不是稳定的主流功能',
@@ -597,17 +645,17 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'NAS品类在本地AI方向上走了多远?',
         content: [
           '<strong>NAS品类正在朝本地AI方向发展,但进展并不均衡:有的厂商提供助手,有的提供GPU服务器,而常驻运行的索引层仍处于测试阶段。</strong>这一趋势的思路是:一台为了备份和文件共享而本来就全天运行的设备,是保持私有AI知识库最新的天然场所。这是PromptQuorum“本地AI趋势2027”系列(共10篇)的第7篇。它与第8篇<a href="/zh/prompt-bites/local-ai-trend-2027-local-agentic-ai">本地智能体AI</a>相关联,后者需要一个智能体可在会话之间查询的记忆来源;也与第4篇<a href="/zh/prompt-bites/local-ai-trend-2027-private-rag">私有RAG</a>相关联,后者需要持续更新的检索索引。',
-          '对本文2026年7月版的更正:该版本称厂商尚未以任何形式推出此类产品,并把这一方向归因于IDC和Gartner关于边缘计算的评论。实际上,多款产品在2026年1月至6月之间就已发布(见下文),而对分析机构的归因无法再次核实,因此已删除。仍属预测的是:NAS将获得专用的NPU余量,以及默认持续为文件建立索引的稳定软件层。',
+          '以下是PromptQuorum的预测，并非厂商承诺:NAS将获得专用的NPU余量,以及默认持续为文件建立索引的稳定软件层。',
         ],
       },
       shippedProducts: {
         id: 'nas-vendors-local-ai',
         title: '哪些NAS厂商已推出或发布了本地AI?',
         content: [
-          '<strong>在消费级价位的硬件上,UGREEN走得最靠前。</strong>NASync iDX6011和iDX6011 Pro在Intel Core Ultra处理器上运行名为Uliya的本地助手;Pro版使用Core Ultra 7 255H,配备焊接在主板上、无法扩展的64 GB LPDDR5X。根据<a href="https://nascompares.com/2026/01/21/ugreen-idx6011-pro-ai-nas-review/">NAS Compares的评测</a>(2026年1月21日发布,2026年4月18日更新),AI默认关闭,模型需用户自行下载。该助手可以总结文档、转写语音备忘录并识别照片,但评测者指出它不会在后台预先抓取目录,并给硬件打了9/10、软件打了7/10,称AI层是最不成熟的部分。',
-          '<strong>QNAP用GPU服务器瞄准小型办公室,而不是家用NAS。</strong><a href="https://www.qnap.com/en/news/2026/qnap-unveils-qai-h1290fx-a-breakthrough-edge-ai-storage-server-for-private-llm-and-generative-ai-workloads">QAI-h1290FX的新闻稿</a>(2026年4月30日)介绍了一套配备16核AMD EPYC 7302P、十二个U.2 NVMe/SATA插槽、可选NVIDIA RTX PRO 6000 Blackwell Max-Q GPU(最高96 GB显存)的系统,支持在容器中访问GPU,并预装AnythingLLM、OpenWebUI和Ollama。新闻稿没有给出价格或发货日期;<a href="https://itdaily.com/news/workplace/qnap-qai-h1290fx/">ITdaily</a>报道称基础机型价格为17,655欧元(不含增值税),SSD和GPU另购。',
-          '<strong>Synology已从云端桥接转向在设备上运行模型,但仍只是测试版。</strong><a href="https://techaeris.com/2025/10/08/diskstation-manager-73-announced-synology/">DSM 7.3(2025年10月)</a>推出的AI Console主要用于把NAS连接到外部AI服务商。2026年6月22日,Synology的测试计划列出了<a href="https://www.synology.com/en-global/beta/2026_AIConsole_2_0_Beta/release_note">AI Console 2.0</a>和<a href="https://www.synology.com/en-global/beta/2026_AIRuntime_1_0_Beta/release_note">AI Runtime 1.0</a>,它们在NAS上运行嵌入、OCR、语音转文字和图像描述模型,为Synology Drive的AI搜索提供支持;需要受支持的配备GPU的型号,而AI Runtime的发行说明只列出了少数机架式型号。<a href="https://www.synology.com/beta/2026_DSM_Agent_1_0_Beta">DSM Agent 1.0测试版</a>(需要DSM 7.4)新增了故障排查助手;Synology将其标注为仅供评估且无法降级。',
-          '<strong>Asustor宣布Flashstor Gen3提供可选的纯本地AI。</strong>在Computex 2026(6月2日至5日)上,<a href="https://www.storagenewsletter.com/2026/04/30/computex-2026-asustor-will-promote-local-ai-usb4-networking-expansion-units-and-24-bays/">Asustor展示了</a>一款采用16 TOPS的AMD Ryzen 5 Pro 8640U、配备六个或十二个M.2插槽的全闪存NAS,并称其AI功能为可选且在本地运行。相关报道没有给出价格或发货日期。',
+          '<strong>UGREEN销售内置本地助手的NAS系列。</strong>NASync iDX6011和iDX6011 Pro在Intel Core Ultra处理器上运行名为Uliya的本地助手;Pro版使用Core Ultra 7 255H,配备焊接在主板上、无法扩展的64 GB LPDDR5X。根据<a href="https://nascompares.com/2026/01/21/ugreen-idx6011-pro-ai-nas-review/">NAS Compares的评测</a>(2026年1月21日发布,2026年4月18日更新),AI默认关闭,模型需用户自行下载。该助手可以总结文档、转写语音备忘录并识别照片,但评测者指出它不会在后台预先抓取目录,并给硬件打了9/10、软件打了7/10,称AI层是最不成熟的部分。据同一评测，该助手还可以通过API密钥使用在线搜索和云端AI服务商。',
+          '<strong>QNAP用GPU服务器瞄准小型办公室,而不是家用NAS。</strong><a href="https://www.qnap.com/en/news/2026/qnap-unveils-qai-h1290fx-a-breakthrough-edge-ai-storage-server-for-private-llm-and-generative-ai-workloads">QAI-h1290FX的新闻稿</a>(2026年4月30日)介绍了一套配备16核AMD EPYC 7302P、十二个U.2 NVMe/SATA插槽、可选NVIDIA RTX PRO 6000 Blackwell Max-Q GPU(最高96 GB显存)的系统,支持在容器中访问GPU,并预装AnythingLLM、OpenWebUI和Ollama。新闻稿没有给出价格或发货日期;<a href="https://itdaily.com/news/workplace/qnap-qai-h1290fx/">ITdaily</a>报道称基础机型价格为17,655欧元(不含增值税),SSD和GPU另购。QNAP的<a href="https://www.qnap.com/zh-cn/pages/on-premise-rag-nas">本地部署RAG页面</a>称，在配备GPU的Edge AI NAS上，文件会在后台自动建立索引并离线作答；其<a href="https://www.qnap.com/zh-cn/solution/rag-ai-search">Qsirch RAG页面</a>仍将该搜索标注为测试版。两者均为厂商说法。',
+          '<strong>Synology已从云端桥接转向在设备上运行模型，但仍只是测试版。</strong><a href="https://techaeris.com/2025/10/08/diskstation-manager-73-announced-synology/">DSM 7.3(2025年10月)</a>推出的AI Console主要用于把NAS连接到外部AI服务商。2026年6月22日又推出了AI Console 2.0测试版。Synology的<a href="https://www.synology.com/en-global/beta">测试计划页面</a>目前列出AI Console 2.1(2026年12月1日：下载和管理本地模型、离线激活)、AI Runtime 1.0(11月17日：在NAS上进行嵌入、OCR、语音转文字和图像描述)以及带AI搜索的Drive 4.1(11月24日)。这些AI功能面向配备GPU的型号；AI Console 2.1测试版仅供评估，安装后无法降级回正式版本。AI Runtime 1.0测试版的<a href="https://www.synology.com/zh-cn/beta/2026_AIRuntime_1_0_Beta/release_note">发行说明</a>仅列出少数机架式型号(FS3420、FS6420、RS11626xs+、RS6426xs+、RS4826xs+、RS3626xs)，且需安装兼容的GPU卡。<a href="https://www.synology.com/en-global/company/news/article/dsm74">DSM 7.4公告</a>(2026年6月16日)计划在2026年第三季度推出DSM Agent助手，第四季度推出AI搜索。DSM Agent并非纯本地功能，请参见常见问题中关于数据的问题。',
+          '<strong>Asustor宣布Flashstor Gen3提供可选的纯本地AI。</strong>在Computex 2026(6月2日至5日)上,<a href="https://www.storagenewsletter.com/2026/04/30/computex-2026-asustor-will-promote-local-ai-usb4-networking-expansion-units-and-24-bays/">Asustor展示了</a>一款采用16 TOPS的AMD Ryzen 5 Pro 8640U、配备六个或十二个M.2插槽的全闪存NAS,并称其AI功能为可选且在本地运行。相关报道没有给出价格或发货日期。<a href="https://www.asustor.com/news/news_detail?id=36263">Asustor自己的公告</a>(2026年4月29日)同样没有给出发售日期或价格。',
         ],
       },
       alwaysOnAiMemory: {
@@ -615,7 +663,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: '常驻运行的AI记忆层是什么样子,我们离它有多近?',
         content: [
           '<strong>在这一模型中,NAS运行一个轻量的后台服务,持续把新增和修改的文件嵌入到私有向量索引中,使本地LLM始终有最新的知识库可查询,而无需另一台机器保持开机来构建索引。</strong>要让RAG索引保持最新,通常意味着每当文件变化时都要在工作站或专用服务器上运行脚本或服务;而在NAS上,这项任务运行在本来就全天开机的硬件上,因此额外成本主要在软件。',
-          'Synology的Drive AI搜索测试版是迄今朝这个方向迈出的最明确一步,因为它用设备上的嵌入模型来支持搜索。相比之下,UGREEN的助手在评测中没有后台预先抓取目录的功能。这支持了上文提到的两个系列趋势:遵循第8篇<a href="/zh/prompt-bites/local-ai-trend-2027-local-agentic-ai">本地智能体AI</a>模式的智能体可获得跨会话查询的长期记忆;遵循第4篇<a href="/zh/prompt-bites/local-ai-trend-2027-private-rag">私有RAG</a>模式的方案可获得始终保持最新的检索索引;第9篇<a href="/zh/prompt-bites/local-ai-trend-2027-data-sovereignty-compliance">数据主权与合规</a>也因此受益,因为索引和源文件从不离开本地网络。',
+          'Synology的Drive AI搜索测试版是迄今朝这个方向迈出的最明确一步,因为它用设备上的嵌入模型来支持搜索。相比之下,UGREEN的助手在评测中没有后台预先抓取目录的功能。这支持了上文提到的两个系列趋势:遵循第8篇<a href="/zh/prompt-bites/local-ai-trend-2027-local-agentic-ai">本地智能体AI</a>模式的智能体可获得跨会话查询的长期记忆;遵循第4篇<a href="/zh/prompt-bites/local-ai-trend-2027-private-rag">私有RAG</a>模式的方案可获得始终保持最新的检索索引;第9篇<a href="/zh/prompt-bites/local-ai-trend-2027-data-sovereignty-compliance">数据主权与合规</a>也因此受益,前提是索引和模型都在本地运行，且未开启任何云端选项。QNAP称其配备GPU的商用NAS可自动进行后台索引，这是厂商说法，我们未找到独立证实。',
           '代价是NAS自身负载增加——后台嵌入任务要与文件服务和备份争抢CPU、GPU或NPU周期。Synology的测试版需要配备GPU的型号,QNAP的方案则增加了独立GPU,这表明通用NAS处理器单靠自身还不够。',
         ],
       },
@@ -623,7 +671,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'memory-price-squeeze',
         title: '内存价格如何影响AI NAS硬件?',
         content: [
-          '<strong>内存价格上涨正把NAS硬件推向与这一趋势所假设的“AI余量变得更便宜”相反的方向。</strong>据<a href="https://tbreak.com/synology-nas-neo-plus-series-uae">tbreak</a>报道,Synology的neo+系列于2026年8月7日发布,配备4 GB非ECC DDR4内存;Synology表示,在内存市场动态变化之际,该系列强化了其普及化承诺。UGREEN于2026年3月11日以当前市场状况为由暂停了iDX6011系列的预订(<a href="https://www.computerbase.de/forum/threads/ai-nas-idx6011-und-idx6011-pro-ugreen-stoppt-vorbestellungen-wegen-aktueller-markt-lage.2267442/page-3">ComputerBase forum thread</a>);它没有提及内存价格,ComputerBase在2026年4月10日的相关论坛帖子称UGREEN已提高产量并重新接受订单。<a href="https://www.trendforce.com/presscenter/news/20260930-13258.html">TrendForce对2026年第四季度的展望</a>(2026年9月30日的报道)预计常规DRAM合约价格将再环比上涨10%至15%。',
+          '<strong>内存价格上涨正把NAS硬件推向与这一趋势所假设的“AI余量变得更便宜”相反的方向。</strong>据<a href="https://tbreak.com/synology-nas-neo-plus-series-uae">tbreak</a>报道,Synology的neo+系列于2026年8月7日发布,配备4 GB非ECC DDR4内存;Synology表示,在内存市场动态变化之际,该系列强化了其普及化承诺。UGREEN于2026年3月11日以当前市场状况为由暂停了iDX6011系列的预订(<a href="https://www.computerbase.de/forum/threads/ai-nas-idx6011-und-idx6011-pro-ugreen-stoppt-vorbestellungen-wegen-aktueller-markt-lage.2267442/page-3">ComputerBase forum thread</a>);它没有提及内存价格,ComputerBase在2026年4月10日的相关论坛帖子称UGREEN已提高产量并重新接受订单。<a href="https://www.trendforce.com/presscenter/news/20260930-13258.html">TrendForce对2026年第四季度的展望</a>(2026年9月30日的报道)预计常规DRAM合约价格将再环比上涨10%至15%。更新的<a href="https://www.trendforce.com/presscenter/news/20261127-13327.html">TrendForce预测</a>(2026年11月27日)在基准情景下认为，合约价涨幅将在2027年逐步收窄，下半年可能持平，2028年转为下跌。这些是预测，并非保证。',
           'UGREEN iDX6011 Pro 64 GB的价格变化很大,但原因尚未得到确认。据NAS Compares,预售价为1,559美元(超级早鸟价),建议零售价为2,599美元。<a href="https://syskb.com/ugreen-idx6011-pro-nas-ia/">SysKB</a>在2026年9月23日报道称,UGREEN法国站以不含硬盘的方式销售Pro,价格为5,999.99欧元。我们无法确认价格变化的原因。由于Pro的64 GB内存是焊接的,之后无法再增加内存。',
         ],
       },
@@ -657,11 +705,23 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '2026年有哪些NAS厂商宣布了本地AI功能?',
-            a: 'UGREEN(搭载Uliya助手的iDX6011和iDX6011 Pro)、QNAP(Edge AI存储服务器QAI-h1290FX,2026年4月30日发布)、Synology(AI Console 2.0、AI Runtime 1.0和DSM Agent 1.0均为测试版,2026年6月22日列出)以及Asustor(Flashstor Gen3的可选本地AI,在Computex 2026展出)。我们核查时,Synology和Asustor的功能尚未作为稳定版本发货。',
+            a: 'UGREEN(搭载Uliya助手的iDX6011和iDX6011 Pro)、QNAP(Edge AI存储服务器QAI-h1290FX，2026年4月30日发布)、Synology(AI Console、AI Runtime和Drive的AI搜索，均仍为测试版)以及Asustor(Flashstor Gen3的可选本地AI，在Computex 2026展出)。我们核查时，Synology的设备端模型仍是测试版，Asustor尚未给出发货日期。',
           },
           {
             q: '内存价格上涨会让AI NAS硬件更贵吗?',
             a: '内存价格正在上涨,部分厂商已用更小的配置应对,例如仅配备4 GB内存的Synology neo+系列。UGREEN iDX6011系列的商店价格也远高于预售价,但UGREEN没有解释原因,而且这些条目可能并非同条件对比,因此我们无法把变化归因于内存价格。购买前请确认当前价格以及是否包含硬盘。',
+          },
+          {
+            q: 'NAS上的AI会让我的数据留在设备上吗？',
+            a: '不一定。本地模型可以在NAS上处理文件，但多款产品也提供云端选项。Synology的<a href="https://www.synology.com/en-global/company/legal/Services_Data_Collection_Disclosure">数据收集披露</a>称，DSM Agent主要在Synology服务器上处理对话和系统数据，并可能将部分数据发送给第三方AI服务商。在QNAP的<a href="https://www.qnap.com/zh-cn/solution/rag-ai-search">Qsirch RAG搜索</a>中使用云端模型时，所选文件夹的相关内容会发送给该服务商。<a href="https://nascompares.com/2026/01/21/ugreen-idx6011-pro-ai-nas-review/">NAS Compares</a>介绍了UGREEN的可选在线搜索和云端API密钥。在为敏感文件建立索引之前，请检查开启了哪些功能。',
+          },
+          {
+            q: '哪款NAS能让我搭建私有知识库并在本地与自己的文档对话？',
+            a: '根据厂商和评测者的描述：UGREEN的iDX6011系列在下载模型后运行本地助手。QNAP介绍了在配备GPU的Edge AI NAS上的RAG知识库，可在后台索引文件并遵循文件夹权限。Synology Drive的AI搜索仍是面向GPU型号的测试版。本地模型可能答错，请对照源文件核实。',
+          },
+          {
+            q: '2027年有新的Synology NAS型号吗？',
+            a: '在我们查阅的Synology资料中，未发现已发布的2027款DiskStation产品线。2026年的新品包括neo+系列。<a href="https://geekculture.co/synology-expands-storage-video-surveillance-data-protection-lineup-amid-leap-to-agentic-ai/">Geek Culture的Computex 2026报道</a>称DVA 3000将于2027年第一季度推出，它是用于安防监控的视频分析设备，并非通用NAS。',
           },
         ],
       },
@@ -671,13 +731,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     designSkin: 'hub',
     theme: 'Industry Trends & Predictions',
     heroImage: '/images/local-ai-trend-2027-ai-nas-home-server-overview-hero-es.webp',
-    title: 'Tendencias de IA local 2027, parte 7 de 10: el NAS se convierte en una capa de memoria de IA, pero de forma desigual',
-    seoTitle: 'Tendencias IA 2027 parte 7: NAS como memoria de IA',
-    metaDescription: 'Parte 7 de 10 de Local AI Trends 2027: qué han lanzado o anunciado UGREEN, Synology, QNAP y Asustor en 2026 para IA local en NAS y el efecto de la memoria.',
+    title: 'IA local 2027 #7: el NAS como memoria',
+    seoTitle: 'NAS 2027 para IA local: Synology, QNAP, UGREEN, Asustor',
+    metaDescription: 'NAS e IA local de cara a 2027: qué venden, prueban en beta o han anunciado Synology, QNAP, UGREEN y Asustor, tus datos y el precio de la memoria.',
     publishDate: '2026-07-16',
-    dateModified: '2026-10-19',
+    dateModified: '2026-12-18',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-04-19',
+    next_refresh_due: '2027-06-18',
     current_models_mentioned: [],
     current_hardware_mentioned: ['UGREEN NASync iDX6011 / iDX6011 Pro', 'QNAP QAI-h1290FX', 'Synology DS Plus / neo+ series', 'Asustor Flashstor Gen3'],
     educationalLevel: 'Advanced',
@@ -695,18 +755,18 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     ],
     is_living_page: false,
     leadAnswerBlock:
-      '<strong>La previsión de que el NAS se convertiría en una capa de memoria de IA privada siempre activa se está cumpliendo en parte: UGREEN vende NAS con un asistente de IA local, QNAP anunció el 30 de abril de 2026 un servidor de almacenamiento Edge AI compatible con GPU, Synology publicó el 22 de junio de 2026 modelos de IA que se ejecutan en el propio equipo en versión beta, y Asustor anunció IA local opcional para su Flashstor Gen3 — pero la indexación continua en segundo plano aún no es una función estable y generalizada, y la subida de los precios de la memoria empuja el hardware NAS hacia configuraciones más pequeñas y precios más altos.</strong> Esta es la parte 7 de 10 de la serie Local AI Trends 2027 de PromptQuorum — consulta también la parte 4 sobre <a href="/es/prompt-bites/local-ai-trend-2027-private-rag">RAG privado</a> y la parte 8 sobre <a href="/es/prompt-bites/local-ai-trend-2027-local-agentic-ai">IA agéntica local</a>, que dependen precisamente de este tipo de capa de memoria local persistente.',
+      '<strong>En parte: los NAS incorporan IA local, pero una memoria de IA privada estable y siempre activa aún no es habitual. UGREEN, QNAP, Synology y Asustor venden, prueban o anuncian funciones.</strong>',
     quickAnswerTop: {
       es: {
         question: '¿Se está convirtiendo el NAS en una capa de memoria de IA para la IA local?',
-        answer: 'En parte. En 2026, UGREEN empezó a vender NAS con un asistente de IA local, QNAP anunció un servidor de almacenamiento Edge AI compatible con GPU (30 de abril de 2026), Synology publicó modelos de IA que se ejecutan en el propio equipo como beta (22 de junio de 2026) y Asustor anunció IA local opcional para el Flashstor Gen3 (Computex 2026). La indexación continua en segundo plano sigue siendo limitada o está en beta, y la subida de los precios de la memoria reduce las configuraciones de los NAS y eleva los precios. Para elegir hardware actual, consulta las guías de compra de NAS de PromptQuorum.',
+        answer: 'En parte. En 2026, UGREEN empezó a vender NAS con un asistente de IA local, QNAP anunció un servidor de almacenamiento Edge AI compatible con GPU (30 de abril de 2026), Synology tiene IA en el equipo en beta y Asustor anunció IA local opcional para el Flashstor Gen3 (Computex 2026). La indexación continua en segundo plano sigue siendo limitada o está en beta, y la subida de los precios de la memoria reduce las configuraciones de los NAS y eleva los precios. Para elegir hardware actual, consulta las guías de compra de NAS de PromptQuorum.',
         bullets: [
-          'Lanzado o anunciado en 2026: serie UGREEN iDX6011 (asistente local), QNAP QAI-h1290FX (servidor con GPU), Synology AI Console 2.0 y AI Runtime 1.0 (beta), Asustor Flashstor Gen3 (IA local opcional)',
-          'La pieza que falta es la indexación continua en segundo plano: la búsqueda con IA de Synology Drive sigue en beta y requiere modelos compatibles con GPU',
+          'Lanzado o anunciado en 2026: serie UGREEN iDX6011 (asistente local), QNAP QAI-h1290FX (servidor con GPU), Synology AI Console 2.1 y AI Runtime 1.0 (beta), Asustor Flashstor Gen3 (IA local opcional)',
+          'La indexación continua en segundo plano aún no está resuelta: la búsqueda con IA de Synology está en beta y requiere un modelo con GPU, y QNAP también marca su búsqueda RAG Qsirch como beta',
           'Los precios de la memoria van en contra de la tendencia: la serie neo+ de Synology incluye 4 GB de RAM, y, según mensajes de foro, UGREEN pausó las reservas en marzo de 2026 alegando la situación del mercado',
           'Para el hardware que puedes comprar hoy, consulta las guías de compra de NAS de PromptQuorum — este artículo sigue el estado de la categoría, no qué equipo comprar',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     sections: {
@@ -714,8 +774,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          'La previsión de julio se confirma en parte: UGREEN, QNAP, Synology y Asustor han lanzado o anunciado en 2026 funciones de IA local para hardware NAS',
-          'Los modelos de Synology que se ejecutan en el equipo (AI Console 2.0, AI Runtime 1.0, búsqueda con IA en Drive) están en beta desde el 22 de junio de 2026 y requieren modelos compatibles con GPU',
+          '4 marcas de NAS: IA local lanzada o anunciada',
+          'La IA en el equipo de Synology (AI Console 2.1, AI Runtime 1.0, búsqueda con IA en Drive 4.1) sigue en beta y requiere modelos compatibles con GPU',
           'La serie iDX6011 de UGREEN ejecuta un asistente local que se entrega desactivado por defecto; la reseña de NAS Compares calificó la capa de IA como la parte menos madura del producto',
           'El QAI-h1290FX de QNAP (anunciado el 30 de abril de 2026) es un servidor con GPU para oficinas pequeñas, no un NAS doméstico, y el comunicado no indica precio',
           'Los precios de la memoria presionan las configuraciones y los precios de los NAS, y la indexación continua en segundo plano sigue sin ser una función estable y generalizada',
@@ -730,17 +790,17 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: '¿Hasta dónde ha avanzado la categoría NAS hacia la IA local?',
         content: [
           '<strong>La categoría NAS avanza hacia la IA local, pero de forma desigual: unos fabricantes entregan un asistente, otros un servidor con GPU, y la capa de indexación siempre activa sigue en beta.</strong> La idea detrás de esta tendencia es que un dispositivo que ya funciona las 24 horas para copias de seguridad y uso compartido de archivos es el lugar natural para mantener al día una base de conocimiento de IA privada. Esta es la parte 7 de 10 de la serie Local AI Trends 2027 de PromptQuorum. Se conecta con la parte 8, <a href="/es/prompt-bites/local-ai-trend-2027-local-agentic-ai">IA agéntica local</a>, que necesita una fuente de memoria que un agente pueda consultar entre sesiones, y con la parte 4, <a href="/es/prompt-bites/local-ai-trend-2027-private-rag">RAG privado</a>, que necesita un índice actualizado de forma continua del que recuperar información.',
-          'Corrección a la versión de julio de 2026 de este bite: decía que los fabricantes no habían lanzado esto de ninguna forma y atribuía la dirección a comentarios de IDC y Gartner sobre computación en el borde. En realidad, varios productos ya se habían anunciado entre enero y junio de 2026 (lista abajo), y la atribución a los analistas no pudo volver a verificarse, por lo que se ha eliminado. Sigue siendo una previsión que los NAS reciban margen de NPU dedicado y una capa de software estable que indexe los archivos de forma continua por defecto.',
+          'Previsión de PromptQuorum, no un compromiso de los fabricantes: los NAS recibirán margen de NPU dedicado y una capa de software estable que indexará los archivos de forma continua por defecto.',
         ],
       },
       shippedProducts: {
         id: 'nas-vendors-local-ai',
         title: '¿Qué fabricantes de NAS han lanzado o anunciado IA local?',
         content: [
-          '<strong>UGREEN es el más avanzado en hardware de precio para el consumidor.</strong> Sus NASync iDX6011 e iDX6011 Pro ejecutan un asistente local llamado Uliya en una CPU Intel Core Ultra; el Pro usa un Core Ultra 7 255H con 64 GB de LPDDR5X soldada y no ampliable. En la <a href="https://nascompares.com/2026/01/21/ugreen-idx6011-pro-ai-nas-review/">reseña de NAS Compares</a> (publicada el 21 de enero de 2026, actualizada el 18 de abril de 2026), la IA viene desactivada por defecto y los usuarios descargan los modelos por su cuenta. El asistente resume documentos, transcribe notas de voz y reconoce fotos, pero el analista no menciona un rastreo previo de carpetas en segundo plano, puntuó el hardware con 9/10 y el software con 7/10, y calificó la capa de IA como la parte menos madura.',
-          '<strong>QNAP apunta a las oficinas pequeñas con un servidor con GPU, no con un NAS doméstico.</strong> El <a href="https://www.qnap.com/en/news/2026/qnap-unveils-qai-h1290fx-a-breakthrough-edge-ai-storage-server-for-private-llm-and-generative-ai-workloads">comunicado del QAI-h1290FX</a> (30 de abril de 2026) describe un sistema con AMD EPYC 7302P de 16 núcleos, doce bahías U.2 NVMe/SATA, una GPU NVIDIA RTX PRO 6000 Blackwell Max-Q opcional con hasta 96 GB de memoria, acceso a la GPU en contenedores, y AnythingLLM, OpenWebUI y Ollama preinstalados. El comunicado no da precio ni fecha de envío; <a href="https://itdaily.com/news/workplace/qnap-qai-h1290fx/">ITdaily</a> informó de un precio de la unidad base de 17.655 € sin IVA, con SSD y GPU aparte.',
-          '<strong>Synology ha pasado de un puente hacia la nube a modelos en el propio equipo, pero solo en beta.</strong> <a href="https://techaeris.com/2025/10/08/diskstation-manager-73-announced-synology/">DSM 7.3 (octubre de 2025)</a> añadió AI Console sobre todo como forma de conectar el NAS con proveedores de IA externos. El 22 de junio de 2026, el programa beta de Synology listó <a href="https://www.synology.com/en-global/beta/2026_AIConsole_2_0_Beta/release_note">AI Console 2.0</a> y <a href="https://www.synology.com/en-global/beta/2026_AIRuntime_1_0_Beta/release_note">AI Runtime 1.0</a>, que ejecutan en el NAS modelos de embeddings, OCR, voz a texto y descripción de imágenes para la búsqueda con IA en Synology Drive; requieren modelos compatibles con GPU, y las notas de versión de AI Runtime citan solo una lista corta de modelos de rack. Una <a href="https://www.synology.com/beta/2026_DSM_Agent_1_0_Beta">beta de DSM Agent 1.0</a> (requiere DSM 7.4) añade un asistente de diagnóstico; Synology la marca como solo para evaluación y sin posibilidad de volver a una versión anterior.',
-          '<strong>Asustor anunció IA local opcional en el Flashstor Gen3.</strong> Para el Computex 2026 (2–5 de junio), <a href="https://www.storagenewsletter.com/2026/04/30/computex-2026-asustor-will-promote-local-ai-usb4-networking-expansion-units-and-24-bays/">Asustor presentó</a> un NAS totalmente flash con un AMD Ryzen 5 Pro 8640U de 16 TOPS y seis o doce ranuras M.2, con funciones de IA que describe como opcionales y locales. La cobertura no indica precios ni fechas de envío.',
+          '<strong>UGREEN vende una serie de NAS con un asistente local integrado.</strong> Sus NASync iDX6011 e iDX6011 Pro ejecutan un asistente local llamado Uliya en una CPU Intel Core Ultra; el Pro usa un Core Ultra 7 255H con 64 GB de LPDDR5X soldada y no ampliable. En la <a href="https://nascompares.com/2026/01/21/ugreen-idx6011-pro-ai-nas-review/">reseña de NAS Compares</a> (publicada el 21 de enero de 2026, actualizada el 18 de abril de 2026), la IA viene desactivada por defecto y los usuarios descargan los modelos por su cuenta. El asistente resume documentos, transcribe notas de voz y reconoce fotos, pero el analista no menciona un rastreo previo de carpetas en segundo plano, puntuó el hardware con 9/10 y el software con 7/10, y calificó la capa de IA como la parte menos madura. Según el mismo análisis, el asistente también puede usar la búsqueda en línea y proveedores de IA en la nube con una clave de API.',
+          '<strong>QNAP apunta a las oficinas pequeñas con un servidor con GPU, no con un NAS doméstico.</strong> El <a href="https://www.qnap.com/en/news/2026/qnap-unveils-qai-h1290fx-a-breakthrough-edge-ai-storage-server-for-private-llm-and-generative-ai-workloads">comunicado del QAI-h1290FX</a> (30 de abril de 2026) describe un sistema con AMD EPYC 7302P de 16 núcleos, doce bahías U.2 NVMe/SATA, una GPU NVIDIA RTX PRO 6000 Blackwell Max-Q opcional con hasta 96 GB de memoria, acceso a la GPU en contenedores, y AnythingLLM, OpenWebUI y Ollama preinstalados. El comunicado no da precio ni fecha de envío; <a href="https://itdaily.com/news/workplace/qnap-qai-h1290fx/">ITdaily</a> informó de un precio de la unidad base de 17.655 € sin IVA, con SSD y GPU aparte. La <a href="https://www.qnap.com/es-es/pages/on-premise-rag-nas">página de RAG local</a> de QNAP describe archivos indexados automáticamente en segundo plano y consultados sin conexión en NAS Edge AI con GPU; su <a href="https://www.qnap.com/es-es/solution/rag-ai-search">página de Qsirch RAG</a> sigue marcando la búsqueda como beta. Ambas son descripciones del fabricante.',
+          '<strong>Synology ha pasado de un puente hacia la nube a modelos en el propio equipo, pero solo en beta.</strong> <a href="https://techaeris.com/2025/10/08/diskstation-manager-73-announced-synology/">DSM 7.3 (octubre de 2025)</a> añadió AI Console sobre todo como forma de conectar el NAS con proveedores de IA externos. El 22 de junio de 2026 siguió una beta de AI Console 2.0. La <a href="https://www.synology.com/es-es/beta">página del programa beta</a> de Synology muestra ahora AI Console 2.1 (1 de diciembre de 2026: descarga y gestión de modelos locales, activación sin conexión), AI Runtime 1.0 (17 de noviembre: embeddings, OCR, voz a texto y descripción de imágenes en el NAS) y Drive 4.1 con búsqueda con IA (24 de noviembre). Las funciones de IA están pensadas para modelos con GPU; la beta de AI Console 2.1 es solo para evaluación y no permite volver después a una versión oficial. Las <a href="https://www.synology.com/es-es/beta/2026_AIRuntime_1_0_Beta/release_note">notas de la beta de AI Runtime 1.0</a> solo citan unos pocos modelos en rack (FS3420, FS6420, RS11626xs+, RS6426xs+, RS4826xs+, RS3626xs), con una tarjeta GPU compatible. El <a href="https://www.synology.com/es-es/company/news/article/dsm74">anuncio de DSM 7.4</a> (16 de junio de 2026) previó el asistente DSM Agent para el tercer trimestre de 2026 y la búsqueda con IA para el cuarto. DSM Agent no es una función puramente local; consulta la pregunta sobre los datos en las preguntas frecuentes.',
+          '<strong>Asustor anunció IA local opcional en el Flashstor Gen3.</strong> Para el Computex 2026 (2–5 de junio), <a href="https://www.storagenewsletter.com/2026/04/30/computex-2026-asustor-will-promote-local-ai-usb4-networking-expansion-units-and-24-bays/">Asustor presentó</a> un NAS totalmente flash con un AMD Ryzen 5 Pro 8640U de 16 TOPS y seis o doce ranuras M.2, con funciones de IA que describe como opcionales y locales. La cobertura no indica precios ni fechas de envío. El <a href="https://www.asustor.com/es/news/news_detail?id=36263">propio anuncio de Asustor</a> (29 de abril de 2026) tampoco da fecha ni precio.',
         ],
       },
       alwaysOnAiMemory: {
@@ -748,7 +808,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: '¿Cómo es una capa de memoria de IA siempre activa y cuánto falta?',
         content: [
           '<strong>En este modelo, el NAS ejecuta un servicio ligero en segundo plano que incorpora de forma continua los archivos nuevos y modificados a un índice vectorial privado, de modo que un LLM local siempre dispone de una base de conocimiento actualizada sin que otra máquina permanezca encendida para construir ese índice.</strong> Mantener al día un índice RAG suele implicar un script o servicio en una estación de trabajo o un servidor dedicado cada vez que cambian los archivos; en un NAS, esa tarea se ejecuta en hardware que ya está encendido las 24 horas, así que el coste adicional es sobre todo de software.',
-          'La beta de búsqueda con IA de Synology Drive es hasta ahora el paso más claro en esta dirección, porque usa modelos de embeddings en el propio equipo para la búsqueda. El asistente de UGREEN, en cambio, se analizó sin rastreo previo de carpetas en segundo plano. Esto respalda las dos tendencias de la serie mencionadas arriba: un agente que sigue el patrón de la parte 8 (<a href="/es/prompt-bites/local-ai-trend-2027-local-agentic-ai">IA agéntica local</a>) obtiene memoria a largo plazo que puede consultar entre sesiones, una configuración que sigue el patrón de la parte 4 (<a href="/es/prompt-bites/local-ai-trend-2027-private-rag">RAG privado</a>) obtiene un índice de recuperación que se mantiene actualizado, y la parte 9, <a href="/es/prompt-bites/local-ai-trend-2027-data-sovereignty-compliance">soberanía de datos y cumplimiento normativo</a>, se beneficia porque el índice y los archivos de origen nunca salen de la red local.',
+          'La beta de búsqueda con IA de Synology Drive es hasta ahora el paso más claro en esta dirección, porque usa modelos de embeddings en el propio equipo para la búsqueda. El asistente de UGREEN, en cambio, se analizó sin rastreo previo de carpetas en segundo plano. Esto respalda las dos tendencias de la serie mencionadas arriba: un agente que sigue el patrón de la parte 8 (<a href="/es/prompt-bites/local-ai-trend-2027-local-agentic-ai">IA agéntica local</a>) obtiene memoria a largo plazo que puede consultar entre sesiones, una configuración que sigue el patrón de la parte 4 (<a href="/es/prompt-bites/local-ai-trend-2027-private-rag">RAG privado</a>) obtiene un índice de recuperación que se mantiene actualizado, y la parte 9, <a href="/es/prompt-bites/local-ai-trend-2027-data-sovereignty-compliance">soberanía de datos y cumplimiento normativo</a>, se beneficia siempre que la indexación y el modelo se ejecuten en local y no haya ninguna opción en la nube activada. QNAP describe indexación automática en segundo plano en sus NAS empresariales con GPU, una afirmación del fabricante para la que no encontramos confirmación independiente.',
           'La contrapartida es una carga adicional en el propio NAS: las tareas de embeddings en segundo plano compiten con el servicio de archivos y las copias de seguridad por ciclos de CPU, GPU o NPU. La beta de Synology requiere un modelo con GPU, y el enfoque de QNAP añade una GPU dedicada, lo que sugiere que las CPU de uso general de los NAS aún no bastan por sí solas.',
         ],
       },
@@ -756,8 +816,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'memory-price-squeeze',
         title: '¿Cómo afectan los precios de la memoria al hardware NAS para IA?',
         content: [
-          '<strong>La subida de los precios de la memoria empuja el hardware NAS en sentido contrario al margen de IA más barato que suponía esta tendencia.</strong> La serie neo+ de Synology, lanzada el 7 de agosto de 2026 según <a href="https://tbreak.com/synology-nas-neo-plus-series-uae">tbreak</a>, incluye 4 GB de DDR4 sin ECC; Synology afirmó que la serie refuerza su compromiso con la accesibilidad a medida que cambia el mercado de la memoria. UGREEN pausó las reservas de la serie iDX6011 el 11 de marzo de 2026 alegando las condiciones actuales del mercado (<a href="https://www.computerbase.de/forum/threads/ai-nas-idx6011-und-idx6011-pro-ugreen-stoppt-vorbestellungen-wegen-aktueller-markt-lage.2267442/page-3">ComputerBase forum thread</a>); no mencionó los precios de la memoria, y mensajes de un hilo relacionado del foro de ComputerBase del 10 de abril de 2026 indican que UGREEN aumentó la producción y volvió a aceptar pedidos. <a href="https://www.trendforce.com/presscenter/news/20260930-13258.html">La previsión de TrendForce para el cuarto trimestre de 2026</a>, según se informó el 30 de septiembre de 2026, espera que los precios contractuales de la DRAM convencional suban otro 10–15 % trimestral.',
-          'El precio del UGREEN iDX6011 Pro de 64 GB se ha movido mucho, pero la causa no está confirmada. Según NAS Compares, la preventa costaba $1,559 (super early bird) frente a un precio recomendado de $2,599. <a href="https://syskb.com/ugreen-idx6011-pro-nas-ia/">SysKB</a> informó el 23 de septiembre de 2026 de que UGREEN Francia vende el Pro a 5.999,99 € sin discos. No pudimos confirmar por qué cambió el precio. Como los 64 GB de memoria del Pro están soldados, no podrás añadir RAM después.',
+          '<strong>La subida de los precios de la memoria empuja el hardware NAS en sentido contrario al margen de IA más barato que suponía esta tendencia.</strong> La serie neo+ de Synology, lanzada el 7 de agosto de 2026 según <a href="https://tbreak.com/synology-nas-neo-plus-series-uae">tbreak</a>, incluye 4 GB de DDR4 sin ECC; Synology afirmó que la serie refuerza su compromiso con la accesibilidad a medida que cambia el mercado de la memoria. UGREEN pausó las reservas de la serie iDX6011 el 11 de marzo de 2026 alegando las condiciones actuales del mercado (<a href="https://www.computerbase.de/forum/threads/ai-nas-idx6011-und-idx6011-pro-ugreen-stoppt-vorbestellungen-wegen-aktueller-markt-lage.2267442/page-3">ComputerBase forum thread</a>); no mencionó los precios de la memoria, y mensajes de un hilo relacionado del foro de ComputerBase del 10 de abril de 2026 indican que UGREEN aumentó la producción y volvió a aceptar pedidos. <a href="https://www.trendforce.com/presscenter/news/20260930-13258.html">La previsión de TrendForce para el cuarto trimestre de 2026</a>, según se informó el 30 de septiembre de 2026, espera que los precios contractuales de la DRAM convencional suban otro 10–15 % trimestral. Una <a href="https://www.trendforce.com/presscenter/news/20261127-13327.html">previsión más reciente de TrendForce</a> (27 de noviembre de 2026) espera, en su escenario base, que las subidas de los precios contractuales se reduzcan a lo largo de 2027, que quizá se estabilicen en el segundo semestre y que bajen en 2028. Son previsiones, no garantías.',
+          'El precio del UGREEN iDX6011 Pro de 64 GB se ha movido mucho, pero la causa no está confirmada. Según NAS Compares, la preventa costaba 1.559 US$ (super early bird) frente a un precio recomendado de 2.599 US$. <a href="https://syskb.com/ugreen-idx6011-pro-nas-ia/">SysKB</a> informó el 23 de septiembre de 2026 de que UGREEN Francia vende el Pro a 5.999,99 € sin discos. No pudimos confirmar por qué cambió el precio. Como los 64 GB de memoria del Pro están soldados, no podrás añadir RAM después.',
         ],
       },
       hardwareTodayVsTomorrow: {
@@ -790,11 +850,23 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '¿Qué fabricantes de NAS han anunciado funciones de IA local en 2026?',
-            a: 'UGREEN (iDX6011 e iDX6011 Pro con el asistente Uliya), QNAP (servidor de almacenamiento Edge AI QAI-h1290FX, anunciado el 30 de abril de 2026), Synology (AI Console 2.0, AI Runtime 1.0 y DSM Agent 1.0 como betas, listadas el 22 de junio de 2026) y Asustor (IA local opcional en el Flashstor Gen3, presentado en el Computex 2026). Las funciones de Synology y Asustor aún no se entregaban como versiones estables cuando lo comprobamos.',
+            a: 'UGREEN (iDX6011 e iDX6011 Pro con el asistente Uliya), QNAP (servidor de almacenamiento Edge AI QAI-h1290FX, anunciado el 30 de abril de 2026), Synology (AI Console, AI Runtime y búsqueda con IA en Drive, todos aún en beta) y Asustor (IA local opcional en el Flashstor Gen3, presentado en el Computex 2026). Los modelos en el equipo de Synology seguían en beta y Asustor no había dado fecha de envío cuando lo comprobamos.',
           },
           {
             q: '¿La subida de los precios de la memoria encarece el hardware NAS para IA?',
             a: 'Los precios de la memoria suben y algunos fabricantes han respondido con configuraciones más pequeñas, por ejemplo la serie neo+ de Synology con 4 GB de RAM. Los precios en tienda de la serie iDX6011 de UGREEN también son mucho más altos que los de preventa, pero UGREEN no ha explicado por qué y las fichas podrían no ser comparables, así que no podemos atribuir el cambio a los precios de la memoria. Comprueba los precios actuales y si se incluyen los discos antes de comprar.',
+          },
+          {
+            q: '¿La IA en un NAS mantiene mis datos en el equipo?',
+            a: 'No de forma automática. Los modelos locales pueden procesar los archivos en el NAS, pero varios productos también ofrecen opciones en la nube. La <a href="https://www.synology.com/es-es/company/legal/Services_Data_Collection_Disclosure">declaración de recogida de datos</a> de Synology indica que DSM Agent procesa los datos de conversación y del sistema principalmente en servidores de Synology y puede enviar ciertos datos a proveedores de IA externos. Si usas un modelo en la nube con la <a href="https://www.qnap.com/es-es/solution/rag-ai-search">búsqueda RAG Qsirch</a> de QNAP, las partes relevantes de las carpetas elegidas van a ese proveedor. <a href="https://nascompares.com/2026/01/21/ugreen-idx6011-pro-ai-nas-review/">NAS Compares</a> describe en UGREEN una búsqueda en línea y claves de API en la nube opcionales. Comprueba qué funciones están activadas antes de indexar archivos sensibles.',
+          },
+          {
+            q: '¿Qué NAS permite crear una base de conocimiento privada y chatear con mis propios documentos en local?',
+            a: 'Según fabricantes y analistas: la serie iDX6011 de UGREEN ejecuta un asistente local tras descargar los modelos. QNAP describe una base de conocimiento RAG en NAS Edge AI con GPU que indexa los archivos en segundo plano y respeta los permisos de las carpetas. La búsqueda con IA de Synology Drive sigue en beta para modelos con GPU. Un modelo local puede equivocarse, así que comprueba las respuestas en el archivo original.',
+          },
+          {
+            q: '¿Hay nuevos NAS de Synology para 2027?',
+            a: 'En el material de Synology que revisamos no encontramos ninguna gama DiskStation de 2027 anunciada. Los lanzamientos de 2026 incluyen la serie neo+. La <a href="https://geekculture.co/synology-expands-storage-video-surveillance-data-protection-lineup-amid-leap-to-agentic-ai/">cobertura del Computex 2026 de Geek Culture</a> sitúa en el primer trimestre de 2027 el DVA 3000, un equipo de análisis de vídeo para vigilancia, no un NAS de uso general.',
           },
         ],
       },
@@ -804,13 +876,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     designSkin: 'hub',
     theme: 'Industry Trends & Predictions',
     heroImage: '/images/local-ai-trend-2027-ai-nas-home-server-overview-hero-pt.webp',
-    title: 'Tendências de IA local 2027, parte 7 de 10: o NAS está virando uma camada de memória de IA, mas de forma desigual',
-    seoTitle: 'Tendências de IA 2027 parte 7: NAS como memória de IA',
-    metaDescription: 'Parte 7 de 10 de Local AI Trends 2027: o que UGREEN, Synology, QNAP e Asustor lançaram ou anunciaram em 2026 para IA local em NAS e o efeito da memória.',
+    title: 'IA local 2027 #7: o NAS como memória',
+    seoTitle: 'NAS 2027 para IA local: Synology, QNAP, UGREEN, Asustor',
+    metaDescription: 'NAS e IA local rumo a 2027: o que Synology, QNAP, UGREEN e Asustor vendem, testam em beta ou anunciaram, seus dados e os preços da memória.',
     publishDate: '2026-07-16',
-    dateModified: '2026-10-19',
+    dateModified: '2026-12-18',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-04-19',
+    next_refresh_due: '2027-06-18',
     current_models_mentioned: [],
     current_hardware_mentioned: ['UGREEN NASync iDX6011 / iDX6011 Pro', 'QNAP QAI-h1290FX', 'Synology DS Plus / neo+ series', 'Asustor Flashstor Gen3'],
     educationalLevel: 'Advanced',
@@ -828,18 +900,18 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     ],
     is_living_page: false,
     leadAnswerBlock:
-      '<strong>A previsão de que o NAS viraria uma camada de memória de IA privada sempre ativa está se cumprindo em parte: a UGREEN vende NAS com um assistente de IA local, a QNAP anunciou em 30 de abril de 2026 um servidor de armazenamento Edge AI compatível com GPU, a Synology lançou em 22 de junho de 2026 modelos de IA executados no próprio equipamento em versão beta, e a Asustor anunciou IA local opcional para o Flashstor Gen3 — mas a indexação contínua em segundo plano ainda não é um recurso estável e popular, e a alta dos preços da memória empurra o hardware de NAS para configurações menores e preços maiores.</strong> Esta é a parte 7 de 10 da série Local AI Trends 2027 da PromptQuorum — veja também a parte 4, sobre <a href="/pt/prompt-bites/local-ai-trend-2027-private-rag">RAG privado</a>, e a parte 8, sobre <a href="/pt/prompt-bites/local-ai-trend-2027-local-agentic-ai">IA agêntica local</a>, que dependem justamente desse tipo de camada de memória local persistente.',
+      '<strong>Em parte: os NAS estão ganhando IA local, mas uma memória de IA privada estável e sempre ativa ainda não é comum. UGREEN, QNAP, Synology e Asustor vendem, testam ou anunciam recursos.</strong>',
     quickAnswerTop: {
       pt: {
         question: 'O NAS está virando uma camada de memória de IA para IA local?',
-        answer: 'Em parte. Em 2026, a UGREEN começou a vender NAS com assistente de IA local, a QNAP anunciou um servidor de armazenamento Edge AI compatível com GPU (30 de abril de 2026), a Synology lançou modelos de IA executados no próprio equipamento como beta (22 de junho de 2026) e a Asustor anunciou IA local opcional para o Flashstor Gen3 (Computex 2026). A indexação contínua em segundo plano ainda é limitada ou está em beta, e a alta dos preços da memória reduz as configurações dos NAS e aumenta os preços. Para escolher hardware atual, veja os guias de compra de NAS da PromptQuorum.',
+        answer: 'Em parte. Em 2026, a UGREEN começou a vender NAS com assistente de IA local, a QNAP anunciou um servidor de armazenamento Edge AI compatível com GPU (30 de abril de 2026), a Synology tem IA no equipamento em beta e a Asustor anunciou IA local opcional para o Flashstor Gen3 (Computex 2026). A indexação contínua em segundo plano ainda é limitada ou está em beta, e a alta dos preços da memória reduz as configurações dos NAS e aumenta os preços. Para escolher hardware atual, veja os guias de compra de NAS da PromptQuorum.',
         bullets: [
-          'Lançado ou anunciado em 2026: série UGREEN iDX6011 (assistente local), QNAP QAI-h1290FX (servidor com GPU), Synology AI Console 2.0 e AI Runtime 1.0 (beta), Asustor Flashstor Gen3 (IA local opcional)',
-          'A peça que falta é a indexação contínua em segundo plano: a busca com IA do Synology Drive ainda está em beta e exige modelos compatíveis com GPU',
+          'Lançado ou anunciado em 2026: série UGREEN iDX6011 (assistente local), QNAP QAI-h1290FX (servidor com GPU), Synology AI Console 2.1 e AI Runtime 1.0 (beta), Asustor Flashstor Gen3 (IA local opcional)',
+          'A indexação contínua em segundo plano ainda não está resolvida: a busca com IA da Synology está em beta e exige um modelo com GPU, e a QNAP também marca sua busca RAG Qsirch como beta',
           'Os preços da memória andam contra a tendência: a série neo+ da Synology vem com 4 GB de RAM, e, segundo postagens de fórum, a UGREEN pausou as pré-vendas em março de 2026 citando as condições de mercado',
           'Para o hardware que você pode comprar hoje, veja os guias de compra de NAS da PromptQuorum — este artigo acompanha o estado da categoria, não qual equipamento comprar',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     sections: {
@@ -847,8 +919,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          'A previsão de julho se confirma em parte: UGREEN, QNAP, Synology e Asustor lançaram ou anunciaram em 2026 recursos de IA local para hardware de NAS',
-          'Os modelos da Synology executados no equipamento (AI Console 2.0, AI Runtime 1.0, busca com IA no Drive) estão em beta desde 22 de junho de 2026 e exigem modelos compatíveis com GPU',
+          '4 marcas de NAS: IA local lançada ou anunciada',
+          'A IA no equipamento da Synology (AI Console 2.1, AI Runtime 1.0, busca com IA no Drive 4.1) ainda está em beta e exige modelos compatíveis com GPU',
           'A série iDX6011 da UGREEN executa um assistente local que vem desativado por padrão; a análise da NAS Compares chamou a camada de IA de a parte menos madura do produto',
           'O QAI-h1290FX da QNAP (anunciado em 30 de abril de 2026) é um servidor com GPU para escritórios pequenos, não um NAS doméstico, e o comunicado não informa preço',
           'Os preços da memória pressionam as configurações e os preços dos NAS, e a indexação contínua em segundo plano ainda não é um recurso estável e popular',
@@ -863,17 +935,17 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Até onde a categoria NAS avançou rumo à IA local?',
         content: [
           '<strong>A categoria NAS avança rumo à IA local, mas de forma desigual: alguns fabricantes entregam um assistente, outros um servidor com GPU, e a camada de indexação sempre ativa ainda está em beta.</strong> A ideia por trás dessa tendência é que um dispositivo que já fica ligado o dia todo para backup e compartilhamento de arquivos é o lugar natural para manter atualizada uma base de conhecimento de IA privada. Esta é a parte 7 de 10 da série Local AI Trends 2027 da PromptQuorum. Ela se conecta à parte 8, <a href="/pt/prompt-bites/local-ai-trend-2027-local-agentic-ai">IA agêntica local</a>, que precisa de uma fonte de memória que um agente possa consultar entre sessões, e à parte 4, <a href="/pt/prompt-bites/local-ai-trend-2027-private-rag">RAG privado</a>, que precisa de um índice atualizado continuamente para recuperar informações.',
-          'Correção à versão de julho de 2026 deste bite: ela dizia que os fabricantes não tinham lançado isso de nenhuma forma e atribuía a direção a comentários da IDC e da Gartner sobre computação de borda. Na verdade, vários produtos já tinham sido anunciados entre janeiro e junho de 2026 (lista abaixo), e a atribuição aos analistas não pôde ser verificada de novo, por isso foi removida. Continua sendo uma previsão que os NAS ganhem folga dedicada de NPU e uma camada de software estável que indexe arquivos continuamente por padrão.',
+          'Previsão da PromptQuorum, não um compromisso dos fabricantes: os NAS ganharão folga dedicada de NPU e uma camada de software estável que indexará arquivos continuamente por padrão.',
         ],
       },
       shippedProducts: {
         id: 'nas-vendors-local-ai',
         title: 'Quais fabricantes de NAS lançaram ou anunciaram IA local?',
         content: [
-          '<strong>A UGREEN é a mais avançada em hardware com preço de consumidor.</strong> Seus NASync iDX6011 e iDX6011 Pro executam um assistente local chamado Uliya em uma CPU Intel Core Ultra; o Pro usa um Core Ultra 7 255H com 64 GB de LPDDR5X soldada e não expansível. Na <a href="https://nascompares.com/2026/01/21/ugreen-idx6011-pro-ai-nas-review/">análise da NAS Compares</a> (publicada em 21 de janeiro de 2026, atualizada em 18 de abril de 2026), a IA vem desativada por padrão e os usuários baixam os modelos por conta própria. O assistente resume documentos, transcreve notas de voz e reconhece fotos, mas o analista não cita varredura prévia de pastas em segundo plano, deu nota 9/10 ao hardware e 7/10 ao software, e chamou a camada de IA de a parte menos madura.',
-          '<strong>A QNAP mira escritórios pequenos com um servidor com GPU, não com um NAS doméstico.</strong> O <a href="https://www.qnap.com/en/news/2026/qnap-unveils-qai-h1290fx-a-breakthrough-edge-ai-storage-server-for-private-llm-and-generative-ai-workloads">comunicado do QAI-h1290FX</a> (30 de abril de 2026) descreve um sistema com AMD EPYC 7302P de 16 núcleos, doze baias U.2 NVMe/SATA, uma GPU NVIDIA RTX PRO 6000 Blackwell Max-Q opcional com até 96 GB de memória, acesso à GPU em contêineres, e AnythingLLM, OpenWebUI e Ollama pré-instalados. O comunicado não informa preço nem data de envio; o <a href="https://itdaily.com/news/workplace/qnap-qai-h1290fx/">ITdaily</a> relatou um preço da unidade base de 17.655 € sem IVA, com SSDs e GPU à parte.',
-          '<strong>A Synology passou de uma ponte para a nuvem para modelos no próprio equipamento, mas só em beta.</strong> O <a href="https://techaeris.com/2025/10/08/diskstation-manager-73-announced-synology/">DSM 7.3 (outubro de 2025)</a> trouxe o AI Console principalmente como forma de conectar o NAS a provedores de IA externos. Em 22 de junho de 2026, o programa beta da Synology listou o <a href="https://www.synology.com/en-global/beta/2026_AIConsole_2_0_Beta/release_note">AI Console 2.0</a> e o <a href="https://www.synology.com/en-global/beta/2026_AIRuntime_1_0_Beta/release_note">AI Runtime 1.0</a>, que executam no NAS modelos de embeddings, OCR, fala para texto e descrição de imagens para a busca com IA no Synology Drive; eles exigem modelos compatíveis com GPU, e as notas de versão do AI Runtime citam apenas uma lista curta de modelos de rack. Um <a href="https://www.synology.com/beta/2026_DSM_Agent_1_0_Beta">beta do DSM Agent 1.0</a> (requer DSM 7.4) adiciona um assistente de diagnóstico; a Synology o marca como apenas para avaliação e sem possibilidade de voltar a uma versão anterior.',
-          '<strong>A Asustor anunciou IA local opcional no Flashstor Gen3.</strong> Para a Computex 2026 (2 a 5 de junho), a <a href="https://www.storagenewsletter.com/2026/04/30/computex-2026-asustor-will-promote-local-ai-usb4-networking-expansion-units-and-24-bays/">Asustor apresentou</a> um NAS totalmente flash com um AMD Ryzen 5 Pro 8640U de 16 TOPS e seis ou doze slots M.2, com recursos de IA que descreve como opcionais e locais. A cobertura não informa preços nem datas de envio.',
+          '<strong>A UGREEN vende uma série de NAS com um assistente local integrado.</strong> Seus NASync iDX6011 e iDX6011 Pro executam um assistente local chamado Uliya em uma CPU Intel Core Ultra; o Pro usa um Core Ultra 7 255H com 64 GB de LPDDR5X soldada e não expansível. Na <a href="https://nascompares.com/2026/01/21/ugreen-idx6011-pro-ai-nas-review/">análise da NAS Compares</a> (publicada em 21 de janeiro de 2026, atualizada em 18 de abril de 2026), a IA vem desativada por padrão e os usuários baixam os modelos por conta própria. O assistente resume documentos, transcreve notas de voz e reconhece fotos, mas o analista não cita varredura prévia de pastas em segundo plano, deu nota 9/10 ao hardware e 7/10 ao software, e chamou a camada de IA de a parte menos madura. Segundo a mesma análise, o assistente também pode usar a busca online e provedores de IA na nuvem com uma chave de API.',
+          '<strong>A QNAP mira escritórios pequenos com um servidor com GPU, não com um NAS doméstico.</strong> O <a href="https://www.qnap.com/en/news/2026/qnap-unveils-qai-h1290fx-a-breakthrough-edge-ai-storage-server-for-private-llm-and-generative-ai-workloads">comunicado do QAI-h1290FX</a> (30 de abril de 2026) descreve um sistema com AMD EPYC 7302P de 16 núcleos, doze baias U.2 NVMe/SATA, uma GPU NVIDIA RTX PRO 6000 Blackwell Max-Q opcional com até 96 GB de memória, acesso à GPU em contêineres, e AnythingLLM, OpenWebUI e Ollama pré-instalados. O comunicado não informa preço nem data de envio; o <a href="https://itdaily.com/news/workplace/qnap-qai-h1290fx/">ITdaily</a> relatou um preço da unidade base de 17.655 € sem IVA, com SSDs e GPU à parte. A <a href="https://www.qnap.com/pt-br/pages/on-premise-rag-nas">página de RAG local</a> da QNAP descreve arquivos indexados automaticamente em segundo plano e consultados offline em NAS Edge AI com GPU; a <a href="https://www.qnap.com/pt-br/solution/rag-ai-search">página do Qsirch RAG</a> ainda marca a busca como beta. Ambas são descrições do fabricante.',
+          '<strong>A Synology passou de uma ponte para a nuvem para modelos no próprio equipamento, mas só em beta.</strong> O <a href="https://techaeris.com/2025/10/08/diskstation-manager-73-announced-synology/">DSM 7.3 (outubro de 2025)</a> trouxe o AI Console principalmente como forma de conectar o NAS a provedores de IA externos. Em 22 de junho de 2026 veio um beta do AI Console 2.0. A <a href="https://www.synology.com/en-global/beta">página do programa beta</a> da Synology lista agora o AI Console 2.1 (1º de dezembro de 2026: baixar e gerenciar modelos locais, ativação offline), o AI Runtime 1.0 (17 de novembro: embeddings, OCR, fala para texto e descrição de imagens no NAS) e o Drive 4.1 com busca com IA (24 de novembro). Os recursos de IA são voltados a modelos com GPU; o beta do AI Console 2.1 é só para avaliação e não permite voltar depois a uma versão oficial. As <a href="https://www.synology.com/pt-br/beta/2026_AIRuntime_1_0_Beta/release_note">notas de versão do beta do AI Runtime 1.0</a> listam apenas alguns modelos de rack (FS3420, FS6420, RS11626xs+, RS6426xs+, RS4826xs+, RS3626xs), com uma placa GPU compatível. O <a href="https://www.synology.com/en-global/company/news/article/dsm74">anúncio do DSM 7.4</a> (16 de junho de 2026) previu o assistente DSM Agent para o terceiro trimestre de 2026 e a busca com IA para o quarto. O DSM Agent não é um recurso puramente local; veja a pergunta sobre dados nas perguntas frequentes.',
+          '<strong>A Asustor anunciou IA local opcional no Flashstor Gen3.</strong> Para a Computex 2026 (2 a 5 de junho), a <a href="https://www.storagenewsletter.com/2026/04/30/computex-2026-asustor-will-promote-local-ai-usb4-networking-expansion-units-and-24-bays/">Asustor apresentou</a> um NAS totalmente flash com um AMD Ryzen 5 Pro 8640U de 16 TOPS e seis ou doze slots M.2, com recursos de IA que descreve como opcionais e locais. A cobertura não informa preços nem datas de envio. O <a href="https://www.asustor.com/news/news_detail?id=36263">anúncio da própria Asustor</a> (29 de abril de 2026) também não informa data nem preço.',
         ],
       },
       alwaysOnAiMemory: {
@@ -881,7 +953,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Como é uma camada de memória de IA sempre ativa e quão perto estamos?',
         content: [
           '<strong>Nesse modelo, o NAS executa um serviço leve em segundo plano que incorpora continuamente arquivos novos e alterados a um índice vetorial privado, de modo que um LLM local sempre tem uma base de conhecimento atualizada para consultar, sem que outra máquina fique ligada para construir esse índice.</strong> Manter um índice RAG atualizado normalmente significa um script ou serviço rodando em uma estação de trabalho ou servidor dedicado sempre que os arquivos mudam; em um NAS, essa tarefa roda em um hardware que já fica ligado o dia todo, então o custo adicional é principalmente de software.',
-          'O beta da busca com IA do Synology Drive é, até agora, o passo mais claro nessa direção, porque usa modelos de embeddings no próprio equipamento para alimentar a busca. O assistente da UGREEN, por outro lado, foi analisado sem varredura prévia de pastas em segundo plano. Isso apoia as duas tendências da série citadas acima: um agente que segue o padrão da parte 8 (<a href="/pt/prompt-bites/local-ai-trend-2027-local-agentic-ai">IA agêntica local</a>) ganha memória de longo prazo que pode consultar entre sessões, uma configuração que segue o padrão da parte 4 (<a href="/pt/prompt-bites/local-ai-trend-2027-private-rag">RAG privado</a>) ganha um índice de recuperação que continua atualizado, e a parte 9, <a href="/pt/prompt-bites/local-ai-trend-2027-data-sovereignty-compliance">soberania de dados e conformidade</a>, se beneficia porque o índice e os arquivos de origem nunca saem da rede local.',
+          'O beta da busca com IA do Synology Drive é, até agora, o passo mais claro nessa direção, porque usa modelos de embeddings no próprio equipamento para alimentar a busca. O assistente da UGREEN, por outro lado, foi analisado sem varredura prévia de pastas em segundo plano. Isso apoia as duas tendências da série citadas acima: um agente que segue o padrão da parte 8 (<a href="/pt/prompt-bites/local-ai-trend-2027-local-agentic-ai">IA agêntica local</a>) ganha memória de longo prazo que pode consultar entre sessões, uma configuração que segue o padrão da parte 4 (<a href="/pt/prompt-bites/local-ai-trend-2027-private-rag">RAG privado</a>) ganha um índice de recuperação que continua atualizado, e a parte 9, <a href="/pt/prompt-bites/local-ai-trend-2027-data-sovereignty-compliance">soberania de dados e conformidade</a>, se beneficia desde que a indexação e o modelo rodem localmente e nenhuma opção na nuvem esteja ativada. A QNAP descreve indexação automática em segundo plano em seus NAS corporativos com GPU, uma afirmação do fabricante para a qual não encontramos confirmação independente.',
           'A contrapartida é carga adicional no próprio NAS: tarefas de embeddings em segundo plano competem com o serviço de arquivos e o backup por ciclos de CPU, GPU ou NPU. O beta da Synology exige um modelo com GPU, e a abordagem da QNAP adiciona uma GPU dedicada, o que sugere que as CPUs de uso geral dos NAS ainda não bastam sozinhas.',
         ],
       },
@@ -889,7 +961,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'memory-price-squeeze',
         title: 'Como os preços da memória afetam o hardware de NAS para IA?',
         content: [
-          '<strong>A alta dos preços da memória empurra o hardware de NAS no sentido oposto ao da folga de IA mais barata que essa tendência pressupunha.</strong> A série neo+ da Synology, lançada em 7 de agosto de 2026 segundo o <a href="https://tbreak.com/synology-nas-neo-plus-series-uae">tbreak</a>, vem com 4 GB de DDR4 sem ECC; a Synology disse que a série reforça seu compromisso com a acessibilidade em meio às mudanças do mercado de memória. A UGREEN pausou as pré-vendas da série iDX6011 em 11 de março de 2026 citando as condições atuais do mercado (<a href="https://www.computerbase.de/forum/threads/ai-nas-idx6011-und-idx6011-pro-ugreen-stoppt-vorbestellungen-wegen-aktueller-markt-lage.2267442/page-3">ComputerBase forum thread</a>); a empresa não citou os preços da memória, e postagens de um tópico relacionado do fórum do ComputerBase de 10 de abril de 2026 informam que a UGREEN aumentou a produção e voltou a aceitar pedidos. <a href="https://www.trendforce.com/presscenter/news/20260930-13258.html">A previsão da TrendForce para o quarto trimestre de 2026</a>, segundo reportagem de 30 de setembro de 2026, espera que os preços contratuais da DRAM convencional subam mais 10–15 % em relação ao trimestre anterior.',
+          '<strong>A alta dos preços da memória empurra o hardware de NAS no sentido oposto ao da folga de IA mais barata que essa tendência pressupunha.</strong> A série neo+ da Synology, lançada em 7 de agosto de 2026 segundo o <a href="https://tbreak.com/synology-nas-neo-plus-series-uae">tbreak</a>, vem com 4 GB de DDR4 sem ECC; a Synology disse que a série reforça seu compromisso com a acessibilidade em meio às mudanças do mercado de memória. A UGREEN pausou as pré-vendas da série iDX6011 em 11 de março de 2026 citando as condições atuais do mercado (<a href="https://www.computerbase.de/forum/threads/ai-nas-idx6011-und-idx6011-pro-ugreen-stoppt-vorbestellungen-wegen-aktueller-markt-lage.2267442/page-3">ComputerBase forum thread</a>); a empresa não citou os preços da memória, e postagens de um tópico relacionado do fórum do ComputerBase de 10 de abril de 2026 informam que a UGREEN aumentou a produção e voltou a aceitar pedidos. <a href="https://www.trendforce.com/presscenter/news/20260930-13258.html">A previsão da TrendForce para o quarto trimestre de 2026</a>, segundo reportagem de 30 de setembro de 2026, espera que os preços contratuais da DRAM convencional subam mais 10–15 % em relação ao trimestre anterior. Uma <a href="https://www.trendforce.com/presscenter/news/20261127-13327.html">previsão mais recente da TrendForce</a> (27 de novembro de 2026) espera, no cenário base, que as altas dos preços contratuais diminuam ao longo de 2027, possivelmente estabilizem no segundo semestre e caiam em 2028. São previsões, não garantias.',
           'O preço do UGREEN iDX6011 Pro de 64 GB mudou muito, mas a causa não está confirmada. Segundo a NAS Compares, a pré-venda custava US$ 1.559 (super early bird) para um preço sugerido de US$ 2.599. O <a href="https://syskb.com/ugreen-idx6011-pro-nas-ia/">SysKB</a> informou em 23 de setembro de 2026 que a UGREEN França vende o Pro por 5.999,99 € sem discos. Não conseguimos confirmar por que o preço mudou. Os preços no Brasil podem variar bastante devido a impostos de importação. Como os 64 GB de memória do Pro são soldados, não é possível adicionar RAM depois.',
         ],
       },
@@ -923,11 +995,23 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Quais fabricantes de NAS anunciaram recursos de IA local em 2026?',
-            a: 'UGREEN (iDX6011 e iDX6011 Pro com o assistente Uliya), QNAP (servidor de armazenamento Edge AI QAI-h1290FX, anunciado em 30 de abril de 2026), Synology (AI Console 2.0, AI Runtime 1.0 e DSM Agent 1.0 como betas, listados em 22 de junho de 2026) e Asustor (IA local opcional no Flashstor Gen3, apresentado na Computex 2026). Os recursos da Synology e da Asustor ainda não eram entregues como versões estáveis quando verificamos.',
+            a: 'UGREEN (iDX6011 e iDX6011 Pro com o assistente Uliya), QNAP (servidor de armazenamento Edge AI QAI-h1290FX, anunciado em 30 de abril de 2026), Synology (AI Console, AI Runtime e busca com IA no Drive, todos ainda em beta) e Asustor (IA local opcional no Flashstor Gen3, apresentado na Computex 2026). Os modelos no equipamento da Synology ainda estavam em beta e a Asustor não havia informado data de envio quando verificamos.',
           },
           {
             q: 'A alta dos preços da memória encarece o hardware de NAS para IA?',
             a: 'Os preços da memória estão subindo e alguns fabricantes responderam com configurações menores, por exemplo a série neo+ da Synology com 4 GB de RAM. Os preços de loja da série iDX6011 da UGREEN também estão bem acima dos preços de pré-venda, mas a UGREEN não explicou por quê e as fichas podem não ser comparáveis, então não dá para atribuir a mudança aos preços da memória. Confira os preços atuais e se os discos estão incluídos antes de comprar.',
+          },
+          {
+            q: 'A IA em um NAS mantém meus dados no equipamento?',
+            a: 'Não automaticamente. Modelos locais podem processar os arquivos no NAS, mas vários produtos também oferecem opções na nuvem. A <a href="https://www.synology.com/en-global/company/legal/Services_Data_Collection_Disclosure">declaração de coleta de dados</a> da Synology informa que o DSM Agent processa dados de conversa e do sistema principalmente em servidores da Synology e pode enviar certos dados a provedores de IA terceiros. Ao usar um modelo na nuvem na <a href="https://www.qnap.com/pt-br/solution/rag-ai-search">busca RAG Qsirch</a> da QNAP, as partes relevantes das pastas escolhidas vão para esse provedor. A <a href="https://nascompares.com/2026/01/21/ugreen-idx6011-pro-ai-nas-review/">NAS Compares</a> descreve na UGREEN uma busca online e chaves de API em nuvem opcionais. Verifique quais recursos estão ativados antes de indexar arquivos sensíveis.',
+          },
+          {
+            q: 'Qual NAS permite criar uma base de conhecimento privada e conversar com meus próprios documentos localmente?',
+            a: 'Segundo fabricantes e avaliadores: a série iDX6011 da UGREEN roda um assistente local depois que você baixa os modelos. A QNAP descreve uma base de conhecimento RAG em NAS Edge AI com GPU que indexa arquivos em segundo plano e respeita as permissões das pastas. A busca com IA do Synology Drive ainda é um beta para modelos com GPU. Um modelo local pode errar, então confira as respostas no arquivo de origem.',
+          },
+          {
+            q: 'Há novos NAS da Synology para 2027?',
+            a: 'No material da Synology que consultamos, não encontramos nenhuma linha DiskStation de 2027 anunciada. Os lançamentos de 2026 incluem a série neo+. A <a href="https://geekculture.co/synology-expands-storage-video-surveillance-data-protection-lineup-amid-leap-to-agentic-ai/">cobertura da Computex 2026 pela Geek Culture</a> indica o primeiro trimestre de 2027 para o DVA 3000, um equipamento de análise de vídeo para vigilância, não um NAS de uso geral.',
           },
         ],
       },
@@ -937,13 +1021,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     designSkin: 'hub',
     theme: 'Industry Trends & Predictions',
     heroImage: '/images/local-ai-trend-2027-ai-nas-home-server-overview-hero-ar.webp',
-    title: 'اتجاهات الذكاء الاصطناعي المحلي 2027، الجزء 7 من 10: يتحول NAS إلى طبقة ذاكرة للذكاء الاصطناعي، لكن بوتيرة متفاوتة',
-    seoTitle: 'اتجاهات الذكاء الاصطناعي 2027 ج7: NAS كذاكرة ذكاء',
-    metaDescription: 'الجزء 7 من 10 من Local AI Trends 2027: ما أطلقته أو أعلنته UGREEN وSynology وQNAP وAsustor في 2026 للذكاء الاصطناعي المحلي على NAS، وأثر أسعار الذاكرة.',
+    title: 'الذكاء الاصطناعي المحلي 2027 #7: ذاكرة NAS',
+    seoTitle: 'NAS للذكاء الاصطناعي المحلي 2027: Synology وQNAP',
+    metaDescription: 'أين تقف أجهزة NAS للذكاء الاصطناعي المحلي قبيل 2027: ما تبيعه أو تختبره أو أعلنته UGREEN وSynology وQNAP وAsustor، ومصير بياناتك وأسعار الذاكرة.',
     publishDate: '2026-07-16',
-    dateModified: '2026-10-19',
+    dateModified: '2026-12-18',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-04-19',
+    next_refresh_due: '2027-06-18',
     current_models_mentioned: [],
     current_hardware_mentioned: ['UGREEN NASync iDX6011 / iDX6011 Pro', 'QNAP QAI-h1290FX', 'Synology DS Plus / neo+ series', 'Asustor Flashstor Gen3'],
     educationalLevel: 'Advanced',
@@ -961,18 +1045,18 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     ],
     is_living_page: false,
     leadAnswerBlock:
-      '<strong>تتحقق جزئياً توقعات تحول NAS إلى طبقة ذاكرة خاصة للذكاء الاصطناعي تعمل دائماً: تبيع UGREEN أجهزة NAS مزودة بمساعد ذكاء اصطناعي محلي، وأعلنت QNAP في 30 أبريل 2026 عن خادم تخزين Edge AI يدعم GPU، وأطلقت Synology في 22 يونيو 2026 نماذج ذكاء اصطناعي تعمل على الجهاز نفسه بصيغة تجريبية، وأعلنت Asustor عن ذكاء اصطناعي محلي اختياري لجهاز Flashstor Gen3 — لكن الفهرسة المستمرة في الخلفية ليست بعد ميزة مستقرة وواسعة الانتشار، وارتفاع أسعار الذاكرة يدفع عتاد NAS نحو مواصفات أصغر وأسعار أعلى.</strong> هذا هو الجزء 7 من 10 من سلسلة Local AI Trends 2027 من PromptQuorum — راجع أيضاً الجزء 4 حول <a href="/ar/prompt-bites/local-ai-trend-2027-private-rag">RAG الخاص</a> والجزء 8 حول <a href="/ar/prompt-bites/local-ai-trend-2027-local-agentic-ai">الذكاء الاصطناعي الوكيل المحلي</a>، وكلاهما يعتمد تحديداً على هذا النوع من طبقات الذاكرة المحلية الدائمة.',
+      '<strong>جزئياً: تكتسب أجهزة NAS ذكاءً اصطناعياً محلياً، لكن ذاكرة ذكاء اصطناعي خاصة ومستقرة تعمل دائماً ليست شائعة بعد. تبيع UGREEN وQNAP وSynology وAsustor ميزات أو تختبرها أو تعلنها.</strong>',
     quickAnswerTop: {
       ar: {
         question: 'هل يتحول NAS إلى طبقة ذاكرة للذكاء الاصطناعي المحلي؟',
-        answer: 'جزئياً. في 2026 بدأت UGREEN ببيع أجهزة NAS مزودة بمساعد ذكاء اصطناعي محلي، وأعلنت QNAP عن خادم تخزين Edge AI يدعم GPU (30 أبريل 2026)، وأطلقت Synology نماذج ذكاء اصطناعي تعمل على الجهاز بصيغة تجريبية (22 يونيو 2026)، وأعلنت Asustor عن ذكاء اصطناعي محلي اختياري لجهاز Flashstor Gen3 (Computex 2026). لا تزال الفهرسة المستمرة في الخلفية محدودة أو تجريبية، ويؤدي ارتفاع أسعار الذاكرة إلى خفض مواصفات NAS ورفع أسعارها. للاطلاع على العتاد الحالي، راجع أدلة شراء NAS من PromptQuorum.',
+        answer: 'جزئياً. في 2026 بدأت UGREEN ببيع أجهزة NAS مزودة بمساعد ذكاء اصطناعي محلي، وأعلنت QNAP عن خادم تخزين Edge AI يدعم GPU (30 أبريل 2026)، وتقدّم Synology الذكاء الاصطناعي على الجهاز بصيغة تجريبية، وأعلنت Asustor عن ذكاء اصطناعي محلي اختياري لجهاز Flashstor Gen3 (Computex 2026). لا تزال الفهرسة المستمرة في الخلفية محدودة أو تجريبية، ويؤدي ارتفاع أسعار الذاكرة إلى خفض مواصفات NAS ورفع أسعارها. للاطلاع على العتاد الحالي، راجع أدلة شراء NAS من PromptQuorum.',
         bullets: [
-          'ما أُطلق أو أُعلن في 2026: سلسلة UGREEN iDX6011 (مساعد محلي)، وQNAP QAI-h1290FX (خادم GPU)، وSynology AI Console 2.0 وAI Runtime 1.0 (تجريبي)، وAsustor Flashstor Gen3 (ذكاء اصطناعي محلي اختياري)',
-          'القطعة الناقصة هي الفهرسة المستمرة في الخلفية: لا يزال بحث الذكاء الاصطناعي في Synology Drive تجريبياً ويتطلب طرازات مدعومة مزودة بـ GPU',
+          'ما أُطلق أو أُعلن في 2026: سلسلة UGREEN iDX6011 (مساعد محلي)، وQNAP QAI-h1290FX (خادم GPU)، وSynology AI Console 2.1 وAI Runtime 1.0 (تجريبي)، وAsustor Flashstor Gen3 (ذكاء اصطناعي محلي اختياري)',
+          'الفهرسة المستمرة في الخلفية لم تستقر بعد: بحث الذكاء الاصطناعي من Synology تجريبي ويتطلب طرازاً مزوداً بـ GPU، كما تصنّف QNAP بحث Qsirch RAG لديها بأنه تجريبي',
           'أسعار الذاكرة تسير عكس الاتجاه: سلسلة neo+ من Synology تأتي بذاكرة 4 GB، وتفيد مشاركات في منتدى بأن UGREEN أوقفت الطلبات المسبقة في مارس 2026 مشيرة إلى ظروف السوق',
           'للاطلاع على العتاد الذي يمكن شراؤه اليوم، راجع أدلة شراء NAS من PromptQuorum — هذا المقال يتتبع وضع الفئة، لا الجهاز الذي ينبغي شراؤه',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     sections: {
@@ -980,8 +1064,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          'تأكدت توقعات يوليو جزئياً: أطلقت UGREEN وQNAP وSynology وAsustor أو أعلنت جميعها في 2026 عن ميزات ذكاء اصطناعي محلي لعتاد NAS',
-          'نماذج Synology التي تعمل على الجهاز (AI Console 2.0 وAI Runtime 1.0 وبحث الذكاء الاصطناعي في Drive) تجريبية منذ 22 يونيو 2026 وتتطلب طرازات مدعومة مزودة بـ GPU',
+          '4 شركات NAS أطلقت أو أعلنت ذكاءً اصطناعياً محلياً',
+          'الذكاء الاصطناعي على الجهاز من Synology (AI Console 2.1 وAI Runtime 1.0 وبحث الذكاء الاصطناعي في Drive 4.1) ما يزال تجريبياً ويتطلب طرازات مدعومة مزودة بـ GPU',
           'تشغّل سلسلة iDX6011 من UGREEN مساعداً محلياً يُشحن معطلاً افتراضياً؛ ووصفت مراجعة NAS Compares طبقة الذكاء الاصطناعي بأنها أقل أجزاء المنتج نضجاً',
           'جهاز QAI-h1290FX من QNAP (أُعلن في 30 أبريل 2026) خادم GPU للمكاتب الصغيرة وليس NAS منزلياً، ولا يذكر البيان الصحفي سعراً',
           'تضغط أسعار الذاكرة على مواصفات NAS وأسعارها، ولا تزال الفهرسة المستمرة في الخلفية ميزة غير مستقرة وغير واسعة الانتشار',
@@ -996,17 +1080,17 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'إلى أي مدى تقدمت فئة NAS نحو الذكاء الاصطناعي المحلي؟',
         content: [
           '<strong>تتجه فئة NAS نحو الذكاء الاصطناعي المحلي لكن بوتيرة متفاوتة: بعض الشركات تشحن مساعداً، وبعضها يشحن خادم GPU، وطبقة الفهرسة الدائمة لا تزال تجريبية.</strong> فكرة هذا الاتجاه أن الجهاز الذي يعمل أصلاً على مدار الساعة للنسخ الاحتياطي ومشاركة الملفات هو المكان الطبيعي للحفاظ على قاعدة معرفة خاصة محدّثة للذكاء الاصطناعي. هذا هو الجزء 7 من 10 من سلسلة Local AI Trends 2027 من PromptQuorum. وهو يرتبط بالجزء 8، <a href="/ar/prompt-bites/local-ai-trend-2027-local-agentic-ai">الذكاء الاصطناعي الوكيل المحلي</a>، الذي يحتاج إلى مصدر ذاكرة يستطيع الوكيل الاستعلام عنه بين الجلسات، وبالجزء 4، <a href="/ar/prompt-bites/local-ai-trend-2027-private-rag">RAG الخاص</a>، الذي يحتاج إلى فهرس يُحدَّث باستمرار للاسترجاع منه.',
-          'تصحيح لنسخة يوليو 2026 من هذا المقال: ذكرت تلك النسخة أن الشركات لم تشحن هذا بأي شكل، ونسبت الاتجاه إلى تعليقات IDC وGartner حول الحوسبة الطرفية. في الواقع أُعلن عن عدة منتجات بين يناير ويونيو 2026 (انظر القائمة أدناه)، ولم يمكن إعادة التحقق من النسبة إلى المحللين فحُذفت. ما يبقى توقعاً هو أن تحصل أجهزة NAS على هامش NPU مخصص وطبقة برمجية مستقرة تفهرس الملفات باستمرار افتراضياً.',
+          'توقّع PromptQuorum، وليس التزاماً من الشركات المصنّعة، هو أن تحصل أجهزة NAS على هامش NPU مخصص وطبقة برمجية مستقرة تفهرس الملفات باستمرار افتراضياً.',
         ],
       },
       shippedProducts: {
         id: 'nas-vendors-local-ai',
         title: 'أي شركات NAS أطلقت أو أعلنت عن ذكاء اصطناعي محلي؟',
         content: [
-          '<strong>UGREEN هي الأكثر تقدماً في العتاد بأسعار المستهلكين.</strong> يشغّل NASync iDX6011 وiDX6011 Pro مساعداً محلياً اسمه Uliya على معالج Intel Core Ultra؛ ويستخدم طراز Pro معالج Core Ultra 7 255H مع 64 GB من ذاكرة LPDDR5X الملحومة غير القابلة للتوسعة. وفق <a href="https://nascompares.com/2026/01/21/ugreen-idx6011-pro-ai-nas-review/">مراجعة NAS Compares</a> (نُشرت في 21 يناير 2026 وحُدّثت في 18 أبريل 2026)، يكون الذكاء الاصطناعي معطلاً افتراضياً ويقوم المستخدمون بتنزيل النماذج بأنفسهم. يلخص المساعد المستندات وينسخ المذكرات الصوتية ويتعرف على الصور، لكن المراجع لا يذكر مسحاً مسبقاً للمجلدات في الخلفية، ومنح العتاد 9/10 والبرمجيات 7/10، ووصف طبقة الذكاء الاصطناعي بأنها أقل الأجزاء نضجاً.',
-          '<strong>تستهدف QNAP المكاتب الصغيرة بخادم GPU وليس بجهاز NAS منزلي.</strong> يصف <a href="https://www.qnap.com/en/news/2026/qnap-unveils-qai-h1290fx-a-breakthrough-edge-ai-storage-server-for-private-llm-and-generative-ai-workloads">البيان الصحفي لجهاز QAI-h1290FX</a> (30 أبريل 2026) نظاماً بمعالج AMD EPYC 7302P بـ 16 نواة واثني عشر منفذ U.2 NVMe/SATA ومعالج رسوميات NVIDIA RTX PRO 6000 Blackwell Max-Q اختياري بذاكرة تصل إلى 96 GB ووصول إلى GPU داخل الحاويات، مع AnythingLLM وOpenWebUI وOllama مثبتة مسبقاً. لا يذكر البيان سعراً ولا موعد شحن؛ وأفاد موقع <a href="https://itdaily.com/news/workplace/qnap-qai-h1290fx/">ITdaily</a> بسعر للوحدة الأساسية قدره 17,655 يورو دون ضريبة القيمة المضافة، مع بيع وحدات SSD ومعالج الرسوميات بشكل منفصل.',
-          '<strong>انتقلت Synology من جسر إلى السحابة إلى نماذج تعمل على الجهاز، لكن بصيغة تجريبية فقط.</strong> أضاف <a href="https://techaeris.com/2025/10/08/diskstation-manager-73-announced-synology/">DSM 7.3 (أكتوبر 2025)</a> أداة AI Console بوصفها وسيلة لربط NAS بمزودي ذكاء اصطناعي خارجيين في المقام الأول. وفي 22 يونيو 2026 أدرج برنامج Synology التجريبي <a href="https://www.synology.com/en-global/beta/2026_AIConsole_2_0_Beta/release_note">AI Console 2.0</a> و<a href="https://www.synology.com/en-global/beta/2026_AIRuntime_1_0_Beta/release_note">AI Runtime 1.0</a>، اللذين يشغّلان على NAS نماذج للتضمين وOCR وتحويل الكلام إلى نص ووصف الصور لبحث الذكاء الاصطناعي في Synology Drive؛ ويتطلبان طرازات مدعومة مزودة بـ GPU، وتذكر ملاحظات إصدار AI Runtime قائمة قصيرة فقط من طرازات الرفوف. ويضيف <a href="https://www.synology.com/beta/2026_DSM_Agent_1_0_Beta">إصدار DSM Agent 1.0 التجريبي</a> (يتطلب DSM 7.4) مساعداً لاستكشاف الأخطاء؛ وتصنفه Synology للتقييم فقط ولا يمكن الرجوع منه إلى إصدار سابق.',
-          '<strong>أعلنت Asustor عن ذكاء اصطناعي محلي اختياري فقط لجهاز Flashstor Gen3.</strong> في معرض Computex 2026 (2–5 يونيو) <a href="https://www.storagenewsletter.com/2026/04/30/computex-2026-asustor-will-promote-local-ai-usb4-networking-expansion-units-and-24-bays/">عرضت Asustor</a> جهاز NAS بذاكرة فلاش بالكامل بمعالج AMD Ryzen 5 Pro 8640U بقدرة 16 TOPS وستة أو اثني عشر منفذ M.2، مع ميزات ذكاء اصطناعي تصفها بأنها اختيارية ومحلية. لا تذكر التغطية أسعاراً ولا مواعيد شحن.',
+          '<strong>تبيع UGREEN سلسلة NAS مزودة بمساعد محلي مدمج.</strong> يشغّل NASync iDX6011 وiDX6011 Pro مساعداً محلياً اسمه Uliya على معالج Intel Core Ultra؛ ويستخدم طراز Pro معالج Core Ultra 7 255H مع 64 GB من ذاكرة LPDDR5X الملحومة غير القابلة للتوسعة. وفق <a href="https://nascompares.com/2026/01/21/ugreen-idx6011-pro-ai-nas-review/">مراجعة NAS Compares</a> (نُشرت في 21 يناير 2026 وحُدّثت في 18 أبريل 2026)، يكون الذكاء الاصطناعي معطلاً افتراضياً ويقوم المستخدمون بتنزيل النماذج بأنفسهم. يلخص المساعد المستندات وينسخ المذكرات الصوتية ويتعرف على الصور، لكن المراجع لا يذكر مسحاً مسبقاً للمجلدات في الخلفية، ومنح العتاد 9/10 والبرمجيات 7/10، ووصف طبقة الذكاء الاصطناعي بأنها أقل الأجزاء نضجاً. ووفق المراجعة نفسها يمكن للمساعد أيضاً استخدام البحث عبر الإنترنت ومزودي ذكاء اصطناعي سحابيين بمفتاح API.',
+          '<strong>تستهدف QNAP المكاتب الصغيرة بخادم GPU وليس بجهاز NAS منزلي.</strong> يصف <a href="https://www.qnap.com/en/news/2026/qnap-unveils-qai-h1290fx-a-breakthrough-edge-ai-storage-server-for-private-llm-and-generative-ai-workloads">البيان الصحفي لجهاز QAI-h1290FX</a> (30 أبريل 2026) نظاماً بمعالج AMD EPYC 7302P بـ 16 نواة واثني عشر منفذ U.2 NVMe/SATA ومعالج رسوميات NVIDIA RTX PRO 6000 Blackwell Max-Q اختياري بذاكرة تصل إلى 96 GB ووصول إلى GPU داخل الحاويات، مع AnythingLLM وOpenWebUI وOllama مثبتة مسبقاً. لا يذكر البيان سعراً ولا موعد شحن؛ وأفاد موقع <a href="https://itdaily.com/news/workplace/qnap-qai-h1290fx/">ITdaily</a> بسعر للوحدة الأساسية قدره 17,655 يورو دون ضريبة القيمة المضافة، مع بيع وحدات SSD ومعالج الرسوميات بشكل منفصل. تصف <a href="https://www.qnap.com/en/pages/on-premise-rag-nas">صفحة RAG المحلي</a> لدى QNAP فهرسة الملفات تلقائياً في الخلفية والإجابة دون اتصال على أجهزة Edge AI NAS المزودة بـ GPU؛ بينما ما تزال <a href="https://www.qnap.com/en/solution/rag-ai-search">صفحة Qsirch RAG</a> تصنّف البحث بأنه تجريبي. وكلاهما وصف من الشركة المصنّعة.',
+          '<strong>انتقلت Synology من جسر إلى السحابة إلى نماذج تعمل على الجهاز، لكن بصيغة تجريبية فقط.</strong> أضاف <a href="https://techaeris.com/2025/10/08/diskstation-manager-73-announced-synology/">DSM 7.3 (أكتوبر 2025)</a> أداة AI Console بوصفها وسيلة لربط NAS بمزودي ذكاء اصطناعي خارجيين في المقام الأول. وتلتها نسخة تجريبية من AI Console 2.0 في 22 يونيو 2026. وتعرض <a href="https://www.synology.com/en-global/beta">صفحة البرنامج التجريبي</a> لدى Synology الآن AI Console 2.1 (1 ديسمبر 2026: تنزيل النماذج المحلية وإدارتها، وتفعيل دون اتصال) وAI Runtime 1.0 (17 نوفمبر: التضمين وOCR وتحويل الكلام إلى نص ووصف الصور على NAS) وDrive 4.1 مع بحث الذكاء الاصطناعي (24 نوفمبر). تستهدف ميزات الذكاء الاصطناعي طرازات مزودة بـ GPU؛ ونسخة AI Console 2.1 التجريبية للتقييم فقط ولا يمكن الرجوع منها إلى إصدار رسمي. تقتصر <a href="https://www.synology.com/en-global/beta/2026_AIRuntime_1_0_Beta/release_note">ملاحظات إصدار النسخة التجريبية من AI Runtime 1.0</a> على عدد قليل من طرازات الرف (FS3420 وFS6420 وRS11626xs+ وRS6426xs+ وRS4826xs+ وRS3626xs)، مع بطاقة GPU متوافقة. وحدّد <a href="https://www.synology.com/en-global/company/news/article/dsm74">إعلان DSM 7.4</a> (16 يونيو 2026) موعد المساعد DSM Agent في الربع الثالث من 2026 وبحث الذكاء الاصطناعي في الربع الرابع. وDSM Agent ليس ميزة محلية بالكامل؛ راجع سؤال البيانات في الأسئلة الشائعة.',
+          '<strong>أعلنت Asustor عن ذكاء اصطناعي اختياري يعمل محليًا فقط لجهاز Flashstor Gen3.</strong> في معرض Computex 2026 (2–5 يونيو) <a href="https://www.storagenewsletter.com/2026/04/30/computex-2026-asustor-will-promote-local-ai-usb4-networking-expansion-units-and-24-bays/">عرضت Asustor</a> جهاز NAS بذاكرة فلاش بالكامل بمعالج AMD Ryzen 5 Pro 8640U بقدرة 16 TOPS وستة أو اثني عشر منفذ M.2، مع ميزات ذكاء اصطناعي تصفها بأنها اختيارية ومحلية. لا تذكر التغطية أسعاراً ولا مواعيد شحن. ولا يذكر <a href="https://www.asustor.com/news/news_detail?id=36263">إعلان Asustor نفسه</a> (29 أبريل 2026) موعد إصدار أو سعراً أيضاً.',
         ],
       },
       alwaysOnAiMemory: {
@@ -1014,7 +1098,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'كيف تبدو طبقة ذاكرة الذكاء الاصطناعي الدائمة، وما مدى قربنا منها؟',
         content: [
           '<strong>في هذا النموذج يشغّل NAS خدمة خلفية خفيفة تضمّن الملفات الجديدة والمعدّلة باستمرار في فهرس متجهات خاص، بحيث يجد نموذج LLM المحلي دائماً قاعدة معرفة محدّثة للاستعلام عنها، دون الحاجة إلى جهاز منفصل يظل قيد التشغيل لبناء هذا الفهرس.</strong> يعني إبقاء فهرس RAG محدّثاً عادةً تشغيل سكربت أو خدمة على محطة عمل أو خادم مخصص كلما تغيرت الملفات؛ أما على NAS فتعمل هذه المهمة على عتاد يعمل أصلاً على مدار الساعة، فتكون التكلفة الإضافية في الغالب برمجية.',
-          'تُعد النسخة التجريبية من بحث الذكاء الاصطناعي في Synology Drive أوضح خطوة في هذا الاتجاه حتى الآن، لأنها تستخدم نماذج تضمين على الجهاز لدعم البحث. أما مساعد UGREEN فقد جرت مراجعته دون مسح مسبق للمجلدات في الخلفية. وهذا يدعم اتجاهَي السلسلة المذكورين أعلاه: الوكيل الذي يتبع نمط الجزء 8 (<a href="/ar/prompt-bites/local-ai-trend-2027-local-agentic-ai">الذكاء الاصطناعي الوكيل المحلي</a>) يحصل على ذاكرة طويلة المدى يستعلم عنها عبر الجلسات، والإعداد الذي يتبع نمط الجزء 4 (<a href="/ar/prompt-bites/local-ai-trend-2027-private-rag">RAG الخاص</a>) يحصل على فهرس استرجاع يبقى محدّثاً، ويستفيد الجزء 9، <a href="/ar/prompt-bites/local-ai-trend-2027-data-sovereignty-compliance">سيادة البيانات والامتثال</a>، لأن الفهرس والملفات المصدرية لا تغادر الشبكة المحلية أبداً.',
+          'تُعد النسخة التجريبية من بحث الذكاء الاصطناعي في Synology Drive أوضح خطوة في هذا الاتجاه حتى الآن، لأنها تستخدم نماذج تضمين على الجهاز لدعم البحث. أما مساعد UGREEN فقد جرت مراجعته دون مسح مسبق للمجلدات في الخلفية. وهذا يدعم اتجاهَي السلسلة المذكورين أعلاه: الوكيل الذي يتبع نمط الجزء 8 (<a href="/ar/prompt-bites/local-ai-trend-2027-local-agentic-ai">الذكاء الاصطناعي الوكيل المحلي</a>) يحصل على ذاكرة طويلة المدى يستعلم عنها عبر الجلسات، والإعداد الذي يتبع نمط الجزء 4 (<a href="/ar/prompt-bites/local-ai-trend-2027-private-rag">RAG الخاص</a>) يحصل على فهرس استرجاع يبقى محدّثاً، ويستفيد الجزء 9، <a href="/ar/prompt-bites/local-ai-trend-2027-data-sovereignty-compliance">سيادة البيانات والامتثال</a>، طالما أن الفهرسة والنموذج يعملان محلياً ولم يُفعَّل أي خيار سحابي. تصف QNAP فهرسة تلقائية في الخلفية على أجهزتها المهنية المزودة بـ GPU، وهو ادعاء من الشركة لم نجد له تأكيداً مستقلاً.',
           'المقابل هو حمل إضافي على NAS نفسه — فمهام التضمين في الخلفية تنافس خدمة الملفات والنسخ الاحتياطي على دورات CPU أو GPU أو NPU. تتطلب النسخة التجريبية من Synology طرازاً مزوداً بـ GPU، ويضيف نهج QNAP معالج رسوميات مخصصاً، مما يوحي بأن معالجات NAS العامة الأغراض لا تكفي وحدها بعد.',
         ],
       },
@@ -1022,7 +1106,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'memory-price-squeeze',
         title: 'كيف تؤثر أسعار الذاكرة على عتاد NAS للذكاء الاصطناعي؟',
         content: [
-          '<strong>يدفع ارتفاع أسعار الذاكرة عتاد NAS في الاتجاه المعاكس لهامش الذكاء الاصطناعي الأرخص الذي افترضه هذا الاتجاه.</strong> تأتي سلسلة neo+ من Synology، التي أُطلقت في 7 أغسطس 2026 وفق <a href="https://tbreak.com/synology-nas-neo-plus-series-uae">tbreak</a>، بذاكرة DDR4 سعة 4 GB دون ECC؛ وقالت Synology إن السلسلة تعزز التزامها بإتاحة منتجاتها مع تغير ديناميكيات سوق الذاكرة. أوقفت UGREEN الطلبات المسبقة لسلسلة iDX6011 في 11 مارس 2026 مشيرة إلى ظروف السوق الحالية (<a href="https://www.computerbase.de/forum/threads/ai-nas-idx6011-und-idx6011-pro-ugreen-stoppt-vorbestellungen-wegen-aktueller-markt-lage.2267442/page-3">ComputerBase forum thread</a>)؛ ولم تذكر أسعار الذاكرة، وتفيد مشاركات في موضوع ذي صلة بمنتدى ComputerBase بتاريخ 10 أبريل 2026 بأن UGREEN رفعت الإنتاج وعادت لقبول الطلبات. وتتوقع <a href="https://www.trendforce.com/presscenter/news/20260930-13258.html">نظرة TrendForce للربع الرابع من 2026</a> وفق ما أُفيد في 30 سبتمبر 2026 ارتفاع أسعار عقود DRAM التقليدية بنسبة 10–15% إضافية مقارنة بالربع السابق.',
+          '<strong>يدفع ارتفاع أسعار الذاكرة عتاد NAS في الاتجاه المعاكس لهامش الذكاء الاصطناعي الأرخص الذي افترضه هذا الاتجاه.</strong> تأتي سلسلة neo+ من Synology، التي أُطلقت في 7 أغسطس 2026 وفق <a href="https://tbreak.com/synology-nas-neo-plus-series-uae">tbreak</a>، بذاكرة DDR4 سعة 4 GB دون ECC؛ وقالت Synology إن السلسلة تعزز التزامها بإتاحة منتجاتها مع تغير ديناميكيات سوق الذاكرة. أوقفت UGREEN الطلبات المسبقة لسلسلة iDX6011 في 11 مارس 2026 مشيرة إلى ظروف السوق الحالية (<a href="https://www.computerbase.de/forum/threads/ai-nas-idx6011-und-idx6011-pro-ugreen-stoppt-vorbestellungen-wegen-aktueller-markt-lage.2267442/page-3">ComputerBase forum thread</a>)؛ ولم تذكر أسعار الذاكرة، وتفيد مشاركات في موضوع ذي صلة بمنتدى ComputerBase بتاريخ 10 أبريل 2026 بأن UGREEN رفعت الإنتاج وعادت لقبول الطلبات. وتتوقع <a href="https://www.trendforce.com/presscenter/news/20260930-13258.html">نظرة TrendForce للربع الرابع من 2026</a> وفق ما أُفيد في 30 سبتمبر 2026 ارتفاع أسعار عقود DRAM التقليدية بنسبة 10–15% إضافية مقارنة بالربع السابق. وتتوقع <a href="https://www.trendforce.com/presscenter/news/20261127-13327.html">توقعات أحدث من TrendForce</a> (27 نوفمبر 2026) في السيناريو الأساسي أن تتقلص زيادات أسعار العقود خلال 2027، وقد تستقر في النصف الثاني، ثم تنخفض في 2028. هذه توقعات وليست ضمانات.',
           'تغير سعر UGREEN iDX6011 Pro بسعة 64 GB كثيراً، لكن السبب غير مؤكد. وفق NAS Compares كان سعر الطلب المسبق 1,559 دولاراً (Super Early Bird) مقابل سعر بيع مقترح قدره 2,599 دولاراً. وأفاد <a href="https://syskb.com/ugreen-idx6011-pro-nas-ia/">SysKB</a> في 23 سبتمبر 2026 بأن UGREEN فرنسا تبيع طراز Pro بسعر 5,999.99 يورو دون أقراص. لم نتمكن من تأكيد سبب تغير السعر. ولأن ذاكرة طراز Pro بسعة 64 GB ملحومة، لا يمكنك إضافة RAM لاحقاً. قد تختلف الأسعار في سوقك بحسب الرسوم والضرائب المحلية.',
         ],
       },
@@ -1056,11 +1140,23 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'أي شركات NAS أعلنت عن ميزات ذكاء اصطناعي محلي في 2026؟',
-            a: 'UGREEN (iDX6011 وiDX6011 Pro مع المساعد Uliya)، وQNAP (خادم التخزين Edge AI طراز QAI-h1290FX الذي أُعلن في 30 أبريل 2026)، وSynology (AI Console 2.0 وAI Runtime 1.0 وDSM Agent 1.0 بصيغة تجريبية، أُدرجت في 22 يونيو 2026)، وAsustor (ذكاء اصطناعي محلي اختياري في Flashstor Gen3، عُرض في Computex 2026). لم تكن ميزات Synology وAsustor تُشحن بإصدارات مستقرة وقت تحققنا.',
+            a: 'UGREEN (iDX6011 وiDX6011 Pro مع المساعد Uliya)، وQNAP (خادم التخزين Edge AI طراز QAI-h1290FX الذي أُعلن في 30 أبريل 2026)، وSynology (AI Console وAI Runtime وبحث الذكاء الاصطناعي في Drive، وكلها ما تزال تجريبية)، وAsustor (ذكاء اصطناعي محلي اختياري في Flashstor Gen3، عُرض في Computex 2026). كانت نماذج Synology على الجهاز ما تزال تجريبية ولم تكن Asustor قد أعلنت موعد شحن وقت تحققنا.',
           },
           {
             q: 'هل يجعل ارتفاع أسعار الذاكرة عتاد NAS للذكاء الاصطناعي أغلى؟',
             a: 'أسعار الذاكرة في ارتفاع، وقد ردت بعض الشركات بمواصفات أصغر، مثل سلسلة neo+ من Synology بذاكرة 4 GB. كما أن أسعار متجر UGREEN لسلسلة iDX6011 أعلى بكثير من أسعار الطلب المسبق، لكن UGREEN لم تشرح السبب وقد لا تكون القوائم قابلة للمقارنة المباشرة، لذلك لا يمكننا نسب التغير إلى أسعار الذاكرة. تحقق من الأسعار الحالية ومن شمول الأقراص قبل الشراء.',
+          },
+          {
+            q: 'هل يبقي الذكاء الاصطناعي على NAS بياناتي على الجهاز؟',
+            a: 'ليس تلقائياً. يمكن للنماذج المحلية معالجة الملفات على NAS، لكن عدة منتجات تتيح خيارات سحابية أيضاً. يذكر <a href="https://www.synology.com/en-global/company/legal/Services_Data_Collection_Disclosure">بيان جمع البيانات</a> لدى Synology أن DSM Agent يعالج بيانات المحادثة والنظام على خوادم Synology في الغالب، وقد يرسل بعض البيانات إلى مزودي ذكاء اصطناعي خارجيين. وعند استخدام نموذج سحابي مع <a href="https://www.qnap.com/en/solution/rag-ai-search">بحث Qsirch RAG</a> من QNAP تُرسل الأجزاء ذات الصلة من المجلدات المختارة إلى ذلك المزود. ويصف <a href="https://nascompares.com/2026/01/21/ugreen-idx6011-pro-ai-nas-review/">NAS Compares</a> في أجهزة UGREEN بحثاً اختيارياً عبر الإنترنت ومفاتيح API سحابية. تحقق من الميزات المفعّلة قبل فهرسة الملفات الحساسة.',
+          },
+          {
+            q: 'أي NAS يتيح لي بناء قاعدة معرفة خاصة والدردشة مع مستنداتي الخاصة محلياً؟',
+            a: 'بحسب أوصاف الشركات والمراجعين: تشغّل سلسلة iDX6011 من UGREEN مساعداً محلياً بعد تنزيل النماذج. وتصف QNAP قاعدة معرفة RAG على أجهزة Edge AI NAS المزودة بـ GPU تفهرس الملفات في الخلفية وتحترم أذونات المجلدات. وما يزال بحث الذكاء الاصطناعي في Synology Drive تجريبياً لطرازات GPU. قد يخطئ النموذج المحلي، فراجع الإجابات في الملف المصدر.',
+          },
+          {
+            q: 'هل هناك أجهزة NAS جديدة من Synology لعام 2027؟',
+            a: 'لم نجد في مواد Synology التي راجعناها أي تشكيلة DiskStation معلنة لعام 2027. وتشمل إصدارات 2026 سلسلة neo+. وتذكر <a href="https://geekculture.co/synology-expands-storage-video-surveillance-data-protection-lineup-amid-leap-to-agentic-ai/">تغطية Geek Culture لمعرض Computex 2026</a> أن DVA 3000 سيصدر في الربع الأول من 2027، وهو جهاز لتحليل الفيديو لأغراض المراقبة وليس NAS متعدد الأغراض.',
           },
         ],
       },
@@ -1070,13 +1166,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     designSkin: 'hub',
     theme: 'Industry Trends & Predictions',
     heroImage: '/images/local-ai-trend-2027-ai-nas-home-server-overview-hero-ko.webp',
-    title: '로컬 AI 트렌드 2027, 10부 중 7부: NAS가 AI 메모리 계층이 되어 가고 있지만 속도는 고르지 않습니다',
-    seoTitle: 'AI 트렌드 2027 7부: NAS AI 메모리 계층 현황',
-    metaDescription: 'Local AI Trends 2027 7부: UGREEN, Synology, QNAP, Asustor가 2026년 NAS용 로컬 AI로 출시·발표한 내용과 메모리 가격의 영향을 정리했습니다.',
+    title: '로컬 AI 2027 #7: NAS AI 메모리',
+    seoTitle: '로컬 AI NAS 2027: Synology·QNAP 현황',
+    metaDescription: '2027년을 앞둔 로컬 AI NAS 현황: UGREEN, Synology, QNAP, Asustor의 판매·베타·발표 기능과 기기에 남는 데이터, 메모리 가격의 영향을 정리합니다.',
     publishDate: '2026-07-16',
-    dateModified: '2026-10-19',
+    dateModified: '2026-12-18',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-04-19',
+    next_refresh_due: '2027-06-18',
     current_models_mentioned: [],
     current_hardware_mentioned: ['UGREEN NASync iDX6011 / iDX6011 Pro', 'QNAP QAI-h1290FX', 'Synology DS Plus / neo+ series', 'Asustor Flashstor Gen3'],
     educationalLevel: 'Advanced',
@@ -1094,18 +1190,18 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     ],
     is_living_page: false,
     leadAnswerBlock:
-      '<strong>NAS가 상시 가동되는 프라이빗 AI 메모리 계층이 될 것이라는 전망은 일부가 현실이 되고 있습니다. UGREEN은 로컬 AI 어시스턴트를 갖춘 NAS를 판매하고, QNAP은 2026년 4월 30일 GPU를 지원하는 Edge AI 스토리지 서버를 발표했으며, Synology는 2026년 6월 22일 기기에서 직접 실행되는 AI 모델을 베타로 공개했고, Asustor는 Flashstor Gen3용 선택형 로컬 AI를 발표했습니다. 다만 백그라운드 지속 인덱싱은 아직 안정적인 주류 기능이 아니며, 메모리 가격 상승이 NAS 하드웨어를 더 작은 사양과 더 높은 가격 쪽으로 몰고 있습니다.</strong> 이 글은 PromptQuorum의 Local AI Trends 2027 시리즈 10부 중 7부입니다. <a href="/ko/prompt-bites/local-ai-trend-2027-private-rag">프라이빗 RAG</a>(4부)와 <a href="/ko/prompt-bites/local-ai-trend-2027-local-agentic-ai">로컬 에이전틱 AI</a>(8부)도 함께 참고하세요. 두 주제 모두 바로 이러한 영속적 로컬 메모리 계층에 의존합니다.',
+      '<strong>부분적으로 실현됐습니다. NAS 기기에 로컬 AI가 들어오고 있지만, 안정적이고 상시 작동하는 프라이빗 AI 기억 계층은 아직 보편적이지 않습니다. UGREEN, QNAP, Synology, Asustor가 관련 기능을 판매하거나 테스트하거나 발표했습니다.</strong>',
     quickAnswerTop: {
       ko: {
         question: 'NAS가 로컬 AI를 위한 AI 메모리 계층이 되어 가고 있나요?',
-        answer: '일부는 그렇습니다. 2026년에 UGREEN은 로컬 AI 어시스턴트를 갖춘 NAS를 판매하기 시작했고, QNAP은 GPU를 지원하는 Edge AI 스토리지 서버를 발표했으며(2026년 4월 30일), Synology는 기기에서 직접 실행되는 AI 모델을 베타로 공개했고(2026년 6월 22일), Asustor는 Flashstor Gen3용 선택형 로컬 AI를 발표했습니다(Computex 2026). 상시 가동되는 백그라운드 인덱싱은 여전히 제한적이거나 베타 단계이며, 메모리 가격 상승이 NAS 사양을 낮추고 가격을 높이고 있습니다. 현재 구매할 하드웨어는 PromptQuorum의 NAS 구매 가이드를 참고하세요.',
+        answer: '일부는 그렇습니다. 2026년에 UGREEN은 로컬 AI 어시스턴트를 갖춘 NAS를 판매하기 시작했고, QNAP은 GPU를 지원하는 Edge AI 스토리지 서버를 발표했으며(2026년 4월 30일), Synology는 기기 내 AI를 베타로 제공하고, Asustor는 Flashstor Gen3용 선택형 로컬 AI를 발표했습니다(Computex 2026). 상시 가동되는 백그라운드 인덱싱은 여전히 제한적이거나 베타 단계이며, 메모리 가격 상승이 NAS 사양을 낮추고 가격을 높이고 있습니다. 현재 구매할 하드웨어는 PromptQuorum의 NAS 구매 가이드를 참고하세요.',
         bullets: [
-          '2026년에 출시·발표된 것: UGREEN iDX6011 시리즈(로컬 어시스턴트), QNAP QAI-h1290FX(GPU 서버), Synology AI Console 2.0 및 AI Runtime 1.0(베타), Asustor Flashstor Gen3(선택형 로컬 AI)',
-          '빠진 조각은 백그라운드 지속 인덱싱입니다. Synology의 Drive AI 검색은 아직 베타이며 지원되는 GPU 탑재 모델이 필요합니다',
+          '2026년에 출시·발표된 것: UGREEN iDX6011 시리즈(로컬 어시스턴트), QNAP QAI-h1290FX(GPU 서버), Synology AI Console 2.1 및 AI Runtime 1.0(베타), Asustor Flashstor Gen3(선택형 로컬 AI)',
+          '상시 백그라운드 인덱싱은 아직 자리 잡지 않았습니다. Synology의 AI 검색은 베타이며 GPU 모델이 필요하고, QNAP도 Qsirch RAG 검색을 베타로 표시합니다',
           '메모리 가격은 트렌드를 거스릅니다. Synology neo+ 시리즈는 RAM 4 GB로 출시되며, 포럼 게시글에 따르면 UGREEN은 2026년 3월 시장 상황을 이유로 사전 주문을 중단했습니다',
           '오늘 구매할 하드웨어는 PromptQuorum의 NAS 구매 가이드를 참고하세요. 이 글은 카테고리의 현황을 다루며, 어떤 기기를 사야 하는지는 다루지 않습니다',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     sections: {
@@ -1113,8 +1209,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          '7월의 전망은 일부가 확인되었습니다. UGREEN, QNAP, Synology, Asustor는 2026년에 NAS 하드웨어용 로컬 AI 기능을 각각 출시하거나 발표했습니다',
-          'Synology의 기기 내 실행 모델(AI Console 2.0, AI Runtime 1.0, Drive AI 검색)은 2026년 6월 22일부터 베타이며 지원되는 GPU 탑재 모델이 필요합니다',
+          'NAS 업체 4곳이 로컬 AI 출시·발표',
+          'Synology의 기기 내 AI(AI Console 2.1, AI Runtime 1.0, Drive 4.1의 AI 검색)는 아직 베타이며 지원되는 GPU 탑재 모델이 필요합니다',
           'UGREEN iDX6011 시리즈는 로컬 어시스턴트를 실행하지만 기본값은 꺼짐 상태로 출시됩니다. NAS Compares의 리뷰는 AI 계층을 제품에서 가장 덜 성숙한 부분이라고 평가했습니다',
           'QNAP QAI-h1290FX(2026년 4월 30일 발표)는 가정용 NAS가 아니라 소규모 사무실용 GPU 서버이며, 보도자료에는 가격이 없습니다',
           '메모리 가격이 NAS 사양과 가격을 압박하고 있으며, 백그라운드 지속 인덱싱은 여전히 안정적인 주류 기능이 아닙니다',
@@ -1129,17 +1225,17 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'NAS 카테고리는 로컬 AI 쪽으로 얼마나 나아갔나요?',
         content: [
           '<strong>NAS 카테고리는 로컬 AI 쪽으로 움직이고 있지만 속도는 고르지 않습니다. 어시스턴트를 출시하는 업체도 있고 GPU 서버를 출시하는 업체도 있으며, 상시 가동 인덱싱 계층은 아직 베타 단계입니다.</strong> 이 트렌드의 발상은 백업과 파일 공유를 위해 이미 24시간 가동되는 기기가 프라이빗 AI 지식 베이스를 최신 상태로 유지하기에 자연스러운 장소라는 것입니다. 이 글은 PromptQuorum의 Local AI Trends 2027 시리즈 10부 중 7부입니다. 에이전트가 세션 사이에 조회할 수 있는 메모리 소스가 필요한 8부 <a href="/ko/prompt-bites/local-ai-trend-2027-local-agentic-ai">로컬 에이전틱 AI</a>, 그리고 지속적으로 갱신되는 검색용 인덱스가 필요한 4부 <a href="/ko/prompt-bites/local-ai-trend-2027-private-rag">프라이빗 RAG</a>와 연결됩니다.',
-          '이 글의 2026년 7월판에 대한 정정: 해당 판은 업체들이 이를 어떤 형태로도 출시하지 않았다고 서술했고, 이 방향성을 엣지 컴퓨팅에 관한 IDC와 Gartner의 논평에 귀속시켰습니다. 실제로는 여러 제품이 2026년 1월부터 6월 사이에 이미 발표되었고(아래 목록 참조), 애널리스트 귀속은 다시 확인할 수 없어 삭제했습니다. 여전히 전망으로 남는 것은 NAS가 전용 NPU 여력과, 기본적으로 파일을 지속 인덱싱하는 안정적인 소프트웨어 계층을 갖추게 되는지 여부입니다.',
+          'PromptQuorum의 전망이며 제조사의 약속은 아닙니다. NAS가 전용 NPU 여력과, 기본적으로 파일을 지속 인덱싱하는 안정적인 소프트웨어 계층을 갖추게 될 것으로 봅니다.',
         ],
       },
       shippedProducts: {
         id: 'nas-vendors-local-ai',
         title: '어떤 NAS 업체가 로컬 AI를 출시하거나 발표했나요?',
         content: [
-          '<strong>소비자 가격대 하드웨어에서는 UGREEN이 가장 앞서 있습니다.</strong> NASync iDX6011과 iDX6011 Pro는 Intel Core Ultra CPU에서 Uliya라는 로컬 어시스턴트를 실행합니다. Pro는 Core Ultra 7 255H와 기판에 납땜되어 확장할 수 없는 64 GB LPDDR5X를 사용합니다. <a href="https://nascompares.com/2026/01/21/ugreen-idx6011-pro-ai-nas-review/">NAS Compares 리뷰</a>(2026년 1월 21일 게시, 2026년 4월 18일 업데이트)에 따르면 AI는 기본적으로 꺼져 있고 사용자가 직접 모델을 내려받아야 합니다. 어시스턴트는 문서 요약, 음성 메모 받아쓰기, 사진 인식을 수행하지만, 리뷰어는 디렉터리를 백그라운드에서 미리 크롤링하는 기능이 없다고 지적했고 하드웨어에 9/10, 소프트웨어에 7/10을 주었으며 AI 계층을 가장 덜 성숙한 부분이라고 평가했습니다.',
-          '<strong>QNAP은 가정용 NAS가 아니라 GPU 서버로 소규모 사무실을 겨냥합니다.</strong> <a href="https://www.qnap.com/en/news/2026/qnap-unveils-qai-h1290fx-a-breakthrough-edge-ai-storage-server-for-private-llm-and-generative-ai-workloads">QAI-h1290FX 보도자료</a>(2026년 4월 30일)는 16코어 AMD EPYC 7302P, U.2 NVMe/SATA 슬롯 12개, 최대 96 GB 메모리의 NVIDIA RTX PRO 6000 Blackwell Max-Q GPU(선택), 컨테이너 내 GPU 접근, 사전 설치된 AnythingLLM, OpenWebUI, Ollama를 갖춘 시스템을 설명합니다. 보도자료에는 가격과 출시일이 없으며, <a href="https://itdaily.com/news/workplace/qnap-qai-h1290fx/">ITdaily</a>는 기본 유닛 가격을 부가세 제외 17,655유로(SSD와 GPU는 별도)로 보도했습니다.',
-          '<strong>Synology는 클라우드 연결 방식에서 기기 내 모델로 옮겨 왔지만, 아직 베타 단계입니다.</strong> <a href="https://techaeris.com/2025/10/08/diskstation-manager-73-announced-synology/">DSM 7.3(2025년 10월)</a>의 AI Console은 주로 NAS를 외부 AI 제공업체에 연결하는 수단이었습니다. 2026년 6월 22일 Synology 베타 프로그램에는 <a href="https://www.synology.com/en-global/beta/2026_AIConsole_2_0_Beta/release_note">AI Console 2.0</a>과 <a href="https://www.synology.com/en-global/beta/2026_AIRuntime_1_0_Beta/release_note">AI Runtime 1.0</a>이 올라왔으며, Synology Drive의 AI 검색을 위해 임베딩, OCR, 음성 인식, 이미지 캡션 모델을 NAS에서 실행합니다. 지원되는 GPU 탑재 모델이 필요하며, AI Runtime 릴리스 노트에는 소수의 랙 모델만 명시되어 있습니다. <a href="https://www.synology.com/beta/2026_DSM_Agent_1_0_Beta">DSM Agent 1.0 베타</a>(DSM 7.4 필요)는 문제 해결 어시스턴트를 추가하며, Synology는 이를 평가 전용이며 이전 버전으로 되돌릴 수 없다고 표시합니다.',
-          '<strong>Asustor는 Flashstor Gen3용으로 선택형 로컬 전용 AI를 발표했습니다.</strong> Computex 2026(6월 2일~5일)에서 <a href="https://www.storagenewsletter.com/2026/04/30/computex-2026-asustor-will-promote-local-ai-usb4-networking-expansion-units-and-24-bays/">Asustor는</a> 16 TOPS의 AMD Ryzen 5 Pro 8640U와 M.2 슬롯 6개 또는 12개를 갖춘 올플래시 NAS를 선보였으며, AI 기능은 선택형이며 로컬에서 실행된다고 설명합니다. 해당 보도에는 가격이나 출시일이 나와 있지 않습니다.',
+          '<strong>UGREEN은 로컬 어시스턴트를 내장한 NAS 시리즈를 판매합니다.</strong> NASync iDX6011과 iDX6011 Pro는 Intel Core Ultra CPU에서 Uliya라는 로컬 어시스턴트를 실행합니다. Pro는 Core Ultra 7 255H와 기판에 납땜되어 확장할 수 없는 64 GB LPDDR5X를 사용합니다. <a href="https://nascompares.com/2026/01/21/ugreen-idx6011-pro-ai-nas-review/">NAS Compares 리뷰</a>(2026년 1월 21일 게시, 2026년 4월 18일 업데이트)에 따르면 AI는 기본적으로 꺼져 있고 사용자가 직접 모델을 내려받아야 합니다. 어시스턴트는 문서 요약, 음성 메모 받아쓰기, 사진 인식을 수행하지만, 리뷰어는 디렉터리를 백그라운드에서 미리 크롤링하는 기능이 없다고 지적했고 하드웨어에 9/10, 소프트웨어에 7/10을 주었으며 AI 계층을 가장 덜 성숙한 부분이라고 평가했습니다. 같은 리뷰에 따르면 이 어시스턴트는 API 키로 온라인 검색과 클라우드 AI 제공업체도 사용할 수 있습니다.',
+          '<strong>QNAP은 가정용 NAS가 아니라 GPU 서버로 소규모 사무실을 겨냥합니다.</strong> <a href="https://www.qnap.com/en/news/2026/qnap-unveils-qai-h1290fx-a-breakthrough-edge-ai-storage-server-for-private-llm-and-generative-ai-workloads">QAI-h1290FX 보도자료</a>(2026년 4월 30일)는 16코어 AMD EPYC 7302P, U.2 NVMe/SATA 슬롯 12개, 최대 96 GB 메모리의 NVIDIA RTX PRO 6000 Blackwell Max-Q GPU(선택), 컨테이너 내 GPU 접근, 사전 설치된 AnythingLLM, OpenWebUI, Ollama를 갖춘 시스템을 설명합니다. 보도자료에는 가격과 출시일이 없으며, <a href="https://itdaily.com/news/workplace/qnap-qai-h1290fx/">ITdaily</a>는 기본 유닛 가격을 부가세 제외 17,655유로(SSD와 GPU는 별도)로 보도했습니다. QNAP의 <a href="https://www.qnap.com/ko-kr/pages/on-premise-rag-nas">온프레미스 RAG 페이지</a>는 GPU 탑재 Edge AI NAS에서 파일이 백그라운드로 자동 인덱싱되고 오프라인에서 답변된다고 설명하지만, <a href="https://www.qnap.com/ko-kr/solution/rag-ai-search">Qsirch RAG 페이지</a>는 여전히 이 검색을 베타로 표시합니다. 둘 다 제조사의 설명입니다.',
+          '<strong>Synology는 클라우드 연결 방식에서 기기 내 모델로 옮겨 왔지만, 아직 베타 단계입니다.</strong> <a href="https://techaeris.com/2025/10/08/diskstation-manager-73-announced-synology/">DSM 7.3(2025년 10월)</a>의 AI Console은 주로 NAS를 외부 AI 제공업체에 연결하는 수단이었습니다. 2026년 6월 22일에는 AI Console 2.0 베타가 이어졌습니다. Synology <a href="https://www.synology.com/ko-kr/beta">베타 프로그램 페이지</a>에는 현재 AI Console 2.1(2026년 12월 1일: 로컬 모델 다운로드 및 관리, 오프라인 활성화), AI Runtime 1.0(11월 17일: NAS에서 임베딩, OCR, 음성 인식, 이미지 캡션), AI 검색을 갖춘 Drive 4.1(11월 24일)이 올라와 있습니다. AI 기능은 GPU 탑재 모델을 대상으로 하며, AI Console 2.1 베타는 평가 전용이고 설치 후 정식 버전으로 되돌릴 수 없습니다. AI Runtime 1.0 베타 <a href="https://www.synology.com/ko-kr/beta/2026_AIRuntime_1_0_Beta/release_note">릴리스 노트</a>에는 소수의 랙 모델(FS3420, FS6420, RS11626xs+, RS6426xs+, RS4826xs+, RS3626xs)만 올라 있으며 호환 GPU 카드가 필요합니다. <a href="https://www.synology.com/ko-kr/company/news/article/dsm74">DSM 7.4 발표</a>(2026년 6월 16일)에서는 어시스턴트 DSM Agent를 2026년 3분기, AI 검색을 4분기에 제공한다고 예고했습니다. DSM Agent는 완전히 로컬로 작동하는 기능이 아니며, FAQ의 데이터 관련 질문을 참고하세요.',
+          '<strong>Asustor는 Flashstor Gen3용으로 선택형 로컬 전용 AI를 발표했습니다.</strong> Computex 2026(6월 2일~5일)에서 <a href="https://www.storagenewsletter.com/2026/04/30/computex-2026-asustor-will-promote-local-ai-usb4-networking-expansion-units-and-24-bays/">Asustor는</a> 16 TOPS의 AMD Ryzen 5 Pro 8640U와 M.2 슬롯 6개 또는 12개를 갖춘 올플래시 NAS를 선보였으며, AI 기능은 선택형이며 로컬에서 실행된다고 설명합니다. 해당 보도에는 가격이나 출시일이 나와 있지 않습니다. <a href="https://www.asustor.com/ko/news/news_detail?id=36263">Asustor의 자체 발표</a>(2026년 4월 29일)에도 출시일이나 가격은 없습니다.',
         ],
       },
       alwaysOnAiMemory: {
@@ -1147,7 +1243,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: '상시 가동 AI 메모리 계층은 어떤 모습이며, 얼마나 가까워졌나요?',
         content: [
           '<strong>이 모델에서 NAS는 새로 생기거나 변경된 파일을 프라이빗 벡터 인덱스에 지속적으로 임베딩하는 경량 백그라운드 서비스를 실행하므로, 로컬 LLM은 이 인덱스를 만들기 위해 별도의 기기를 켜 둘 필요 없이 항상 최신 지식 베이스를 조회할 수 있습니다.</strong> RAG 인덱스를 최신 상태로 유지하려면 보통 파일이 바뀔 때마다 워크스테이션이나 전용 서버에서 스크립트나 서비스를 실행해야 합니다. NAS에서는 이 작업이 이미 24시간 켜져 있는 하드웨어에서 실행되므로 추가 비용은 대부분 소프트웨어입니다.',
-          'Synology의 Drive AI 검색 베타는 기기 내 임베딩 모델로 검색을 구동하므로, 지금까지 이 방향에서 가장 분명한 진전입니다. 반면 UGREEN의 어시스턴트는 디렉터리 백그라운드 사전 크롤링 없이 리뷰되었습니다. 이는 위의 두 시리즈 트렌드를 뒷받침합니다. 8부(<a href="/ko/prompt-bites/local-ai-trend-2027-local-agentic-ai">로컬 에이전틱 AI</a>)의 패턴을 따르는 에이전트는 세션을 넘어 조회할 수 있는 장기 기억을 얻고, 4부(<a href="/ko/prompt-bites/local-ai-trend-2027-private-rag">프라이빗 RAG</a>)의 패턴을 따르는 환경은 최신 상태를 유지하는 검색 인덱스를 얻으며, 9부(<a href="/ko/prompt-bites/local-ai-trend-2027-data-sovereignty-compliance">데이터 주권과 컴플라이언스</a>)도 인덱스와 원본 파일이 로컬 네트워크를 떠나지 않으므로 이점을 얻습니다.',
+          'Synology의 Drive AI 검색 베타는 기기 내 임베딩 모델로 검색을 구동하므로, 지금까지 이 방향에서 가장 분명한 진전입니다. 반면 UGREEN의 어시스턴트는 디렉터리 백그라운드 사전 크롤링 없이 리뷰되었습니다. 이는 위의 두 시리즈 트렌드를 뒷받침합니다. 8부(<a href="/ko/prompt-bites/local-ai-trend-2027-local-agentic-ai">로컬 에이전틱 AI</a>)의 패턴을 따르는 에이전트는 세션을 넘어 조회할 수 있는 장기 기억을 얻고, 4부(<a href="/ko/prompt-bites/local-ai-trend-2027-private-rag">프라이빗 RAG</a>)의 패턴을 따르는 환경은 최신 상태를 유지하는 검색 인덱스를 얻으며, 9부(<a href="/ko/prompt-bites/local-ai-trend-2027-data-sovereignty-compliance">데이터 주권과 컴플라이언스</a>)도 인덱싱과 모델이 모두 로컬에서 실행되고 클라우드 옵션이 켜져 있지 않은 한 이점을 얻습니다. QNAP은 GPU 탑재 업무용 NAS의 자동 백그라운드 인덱싱을 설명하지만, 이는 제조사 주장이며 독립적인 확인은 찾지 못했습니다.',
           '대가는 NAS 자체의 부하 증가입니다. 백그라운드 임베딩 작업은 파일 제공 및 백업과 CPU, GPU, NPU 사이클을 두고 경쟁합니다. Synology의 베타는 GPU 탑재 모델이 필요하고 QNAP의 접근 방식은 별도 GPU를 추가하는데, 이는 범용 NAS CPU만으로는 아직 충분하지 않다는 점을 시사합니다.',
         ],
       },
@@ -1155,7 +1251,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'memory-price-squeeze',
         title: '메모리 가격은 AI NAS 하드웨어에 어떤 영향을 주고 있나요?',
         content: [
-          '<strong>메모리 가격 상승은 이 트렌드가 전제했던 더 저렴한 AI 여력과 반대 방향으로 NAS 하드웨어를 몰고 있습니다.</strong> <a href="https://tbreak.com/synology-nas-neo-plus-series-uae">tbreak</a>에 따르면 2026년 8월 7일에 출시된 Synology neo+ 시리즈는 4 GB 비ECC DDR4로 출시됩니다. Synology는 메모리 시장 상황이 바뀌는 가운데 이 시리즈가 접근성에 대한 의지를 강화한다고 밝혔습니다. UGREEN은 2026년 3월 11일 현재의 시장 상황을 이유로 iDX6011 시리즈 사전 주문을 중단했습니다(<a href="https://www.computerbase.de/forum/threads/ai-nas-idx6011-und-idx6011-pro-ugreen-stoppt-vorbestellungen-wegen-aktueller-markt-lage.2267442/page-3">ComputerBase forum thread</a>). 메모리 가격은 언급하지 않았으며, 2026년 4월 10일자 ComputerBase 관련 포럼 스레드의 게시글은 UGREEN이 생산을 늘리고 주문을 다시 받기 시작했다고 전합니다. <a href="https://www.trendforce.com/presscenter/news/20260930-13258.html">TrendForce의 2026년 4분기 전망</a>(2026년 9월 30일 보도)은 범용 DRAM 계약 가격이 전 분기 대비 10~15% 추가 상승할 것으로 예상합니다.',
+          '<strong>메모리 가격 상승은 이 트렌드가 전제했던 더 저렴한 AI 여력과 반대 방향으로 NAS 하드웨어를 몰고 있습니다.</strong> <a href="https://tbreak.com/synology-nas-neo-plus-series-uae">tbreak</a>에 따르면 2026년 8월 7일에 출시된 Synology neo+ 시리즈는 4 GB 비ECC DDR4로 출시됩니다. Synology는 메모리 시장 상황이 바뀌는 가운데 이 시리즈가 접근성에 대한 의지를 강화한다고 밝혔습니다. UGREEN은 2026년 3월 11일 현재의 시장 상황을 이유로 iDX6011 시리즈 사전 주문을 중단했습니다(<a href="https://www.computerbase.de/forum/threads/ai-nas-idx6011-und-idx6011-pro-ugreen-stoppt-vorbestellungen-wegen-aktueller-markt-lage.2267442/page-3">ComputerBase forum thread</a>). 메모리 가격은 언급하지 않았으며, 2026년 4월 10일자 ComputerBase 관련 포럼 스레드의 게시글은 UGREEN이 생산을 늘리고 주문을 다시 받기 시작했다고 전합니다. <a href="https://www.trendforce.com/presscenter/news/20260930-13258.html">TrendForce의 2026년 4분기 전망</a>(2026년 9월 30일 보도)은 범용 DRAM 계약 가격이 전 분기 대비 10~15% 추가 상승할 것으로 예상합니다. 더 최근의 <a href="https://www.trendforce.com/presscenter/news/20261127-13327.html">TrendForce 전망</a>(2026년 11월 27일)은 기본 시나리오에서 계약 가격 상승폭이 2027년에 점차 줄고 하반기에는 정체될 수 있으며 2028년에는 하락할 것으로 봅니다. 이는 전망일 뿐 보장이 아닙니다.',
           'UGREEN iDX6011 Pro 64 GB의 가격은 크게 변했지만 원인은 확인되지 않았습니다. NAS Compares에 따르면 사전 판매가는 1,559달러(슈퍼 얼리버드), 권장 소비자가는 2,599달러였습니다. <a href="https://syskb.com/ugreen-idx6011-pro-nas-ia/">SysKB</a>는 2026년 9월 23일 UGREEN 프랑스가 Pro를 드라이브 없이 5,999.99유로에 판매한다고 보도했습니다. 가격이 바뀐 이유는 확인하지 못했습니다. 한국에서의 가격은 다를 수 있습니다. Pro의 64 GB 메모리는 납땜되어 있어 나중에 RAM을 추가할 수 없습니다.',
         ],
       },
@@ -1189,11 +1285,23 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '2026년에 로컬 AI 기능을 발표한 NAS 업체는 어디인가요?',
-            a: 'UGREEN(Uliya 어시스턴트를 갖춘 iDX6011 및 iDX6011 Pro), QNAP(Edge AI 스토리지 서버 QAI-h1290FX, 2026년 4월 30일 발표), Synology(AI Console 2.0, AI Runtime 1.0, DSM Agent 1.0이 베타로 2026년 6월 22일 게재), Asustor(Flashstor Gen3의 선택형 로컬 AI, Computex 2026 전시)입니다. 확인 시점에 Synology와 Asustor의 기능은 아직 안정 버전으로 출시되지 않았습니다.',
+            a: 'UGREEN(Uliya 어시스턴트를 갖춘 iDX6011 및 iDX6011 Pro), QNAP(Edge AI 스토리지 서버 QAI-h1290FX, 2026년 4월 30일 발표), Synology(AI Console, AI Runtime, Drive AI 검색, 모두 베타), Asustor(Flashstor Gen3의 선택형 로컬 AI, Computex 2026 전시)입니다. 확인 시점에 Synology의 기기 내 모델은 여전히 베타였고 Asustor는 출하일을 밝히지 않았습니다.',
           },
           {
             q: '메모리 가격 상승으로 AI NAS 하드웨어가 더 비싸지나요?',
             a: '메모리 가격은 오르고 있으며, 일부 업체는 RAM 4 GB의 Synology neo+ 시리즈처럼 더 작은 사양으로 대응했습니다. UGREEN iDX6011 시리즈의 스토어 가격도 사전 판매가보다 훨씬 높지만, UGREEN은 이유를 밝히지 않았고 목록의 조건이 같지 않을 수 있으므로 변화를 메모리 가격 탓으로 돌릴 수는 없습니다. 구매 전에 최신 가격과 드라이브 포함 여부를 확인하세요.',
+          },
+          {
+            q: 'NAS의 AI는 내 데이터를 기기 안에 보관하나요?',
+            a: '자동으로 그런 것은 아닙니다. 로컬 모델은 NAS에서 파일을 처리할 수 있지만, 여러 제품이 클라우드 옵션도 제공합니다. Synology의 <a href="https://www.synology.com/ko-kr/company/legal/Services_Data_Collection_Disclosure">데이터 수집 공개</a>에 따르면 DSM Agent는 대화 및 시스템 데이터를 주로 Synology 서버에서 처리하며 일부 데이터를 제3자 AI 제공업체에 보낼 수 있습니다. QNAP의 <a href="https://www.qnap.com/ko-kr/solution/rag-ai-search">Qsirch RAG 검색</a>에서 클라우드 모델을 쓰면 선택한 폴더의 관련 부분이 해당 업체로 전송됩니다. <a href="https://nascompares.com/2026/01/21/ugreen-idx6011-pro-ai-nas-review/">NAS Compares</a>는 UGREEN의 선택형 온라인 검색과 클라우드 API 키를 설명합니다. 민감한 파일을 인덱싱하기 전에 어떤 기능이 켜져 있는지 확인하세요.',
+          },
+          {
+            q: '비공개 지식 베이스를 만들고 내 문서와 로컬에서 대화할 수 있는 NAS는 무엇인가요?',
+            a: '제조사와 리뷰어의 설명에 따르면, UGREEN iDX6011 시리즈는 모델을 내려받으면 로컬 어시스턴트가 작동합니다. QNAP은 GPU 탑재 Edge AI NAS에서 파일을 백그라운드로 인덱싱하고 폴더 권한을 따르는 RAG 지식 베이스를 설명합니다. Synology Drive의 AI 검색은 아직 GPU 모델용 베타입니다. 로컬 모델은 틀린 답을 할 수 있으니 원본 파일로 확인하세요.',
+          },
+          {
+            q: '2027년용 새 Synology NAS 모델이 있나요?',
+            a: '확인한 Synology 자료에서는 발표된 2027년 DiskStation 라인업을 찾지 못했습니다. 2026년 출시 제품에는 neo+ 시리즈가 있습니다. <a href="https://geekculture.co/synology-expands-storage-video-surveillance-data-protection-lineup-amid-leap-to-agentic-ai/">Geek Culture의 Computex 2026 보도</a>는 DVA 3000을 2027년 1분기로 전합니다. 이는 감시용 영상 분석 장비이며 범용 NAS가 아닙니다.',
           },
         ],
       },
