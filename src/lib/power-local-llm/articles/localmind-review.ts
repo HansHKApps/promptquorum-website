@@ -56,7 +56,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       en: {
         question: 'Is LocalMind free, open source, and private?',
         answer:
-          'Per its listings and repository, yes: the app is free with no ads or purchases shown, the code is under the MIT license, and both stores declare that no data is collected. Network traffic goes only to the server or provider you configure.',
+          'Per its listings and repository, yes: the app is free with no ads or purchases shown, the code is under the MIT license, and both stores declare that no data is collected. Chat requests go directly to the server or provider you configure; model downloads and optional features such as web search, MCP tools or sync also use the network.',
         bullets: [
           'Free on [Google Play](https://play.google.com/store/apps/details?id=pro.momin.localmind) and the [App Store](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480); APK and source on [GitHub](https://github.com/abdulmominsakib/localmind).',
           'Backends: on-device GGUF and LiteRT models, Ollama, LM Studio, OpenRouter, Requesty, Standard Compute, and OpenAI-compatible servers.',
@@ -95,7 +95,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: 'plain-terms',
-            text: 'You install it from a store, choose where the model runs, and chat without creating an account; only the server or provider you pick receives your prompts.',
+            text: 'You install it from a store, choose where the model runs, and chat without creating an account; your prompts go to the server or provider you pick, and optional web search or MCP tools pass parts of them on.',
           },
         ],
         items: [
@@ -352,7 +352,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'What happens to my chats if I delete the app?',
-            a: 'The policy says there is no central server, so conversations are gone unless you backed them up manually; the README describes export and import of a backup archive.',
+            a: 'The policy says there is no central server, so conversations are gone unless you backed them up or had enabled S3 sync; the README describes export and import of a backup archive.',
           },
           {
             q: 'Where is the LocalMind source code on GitHub?',
@@ -389,7 +389,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Abdul Momin Sakib](https://momin.pro) — developer portfolio that lists LocalMind.',
           '[LocalMind Local API guide](https://github.com/abdulmominsakib/localmind/blob/main/docs/local-api.md) — the Android local server and its network warning.',
           '[Ollama FAQ](https://docs.ollama.com/faq) — the OLLAMA_HOST setting.',
-          '[Ollama authentication](https://docs.ollama.com/api/authentication) — the local API requires no authentication.',
+          '[Ollama authentication](https://docs.ollama.com/api/authentication) — Ollama\'s local API requires no authentication.',
           '[LM Studio: Serve on Local Network](https://lmstudio.ai/docs/developer/core/server/serve-on-network) — network access and authentication advice.',
         ],
       },
@@ -480,7 +480,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       de: {
         question: 'Ist LocalMind kostenlos, quelloffen und privat?',
         answer:
-          'Laut Einträgen und Repository ja: Die App ist kostenlos, es werden keine Werbung und keine Käufe angezeigt, der Code steht unter der MIT-Lizenz, und beide Stores geben an, dass keine Daten erhoben werden. Netzwerkverkehr geht nur an den Server oder Anbieter, den Sie einrichten.',
+          'Laut Einträgen und Repository ja: Die App ist kostenlos, es werden keine Werbung und keine Käufe angezeigt, der Code steht unter der MIT-Lizenz, und beide Stores geben an, dass keine Daten erhoben werden. Chat-Anfragen gehen direkt an den eingerichteten Server oder Anbieter; auch Modell-Downloads und optionale Funktionen wie Websuche, MCP-Tools oder Sync nutzen das Netzwerk.',
         bullets: [
           'Kostenlos bei [Google Play](https://play.google.com/store/apps/details?id=pro.momin.localmind) und im [App Store](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480); APK und Quellcode auf [GitHub](https://github.com/abdulmominsakib/localmind).',
           'Backends: GGUF- und LiteRT-Modelle auf dem Gerät, Ollama, LM Studio, OpenRouter, Requesty, Standard Compute und OpenAI-kompatible Server.',
@@ -519,7 +519,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: 'plain-terms',
-            text: 'Sie installieren die App aus einem Store, legen fest, wo das Modell läuft, und chatten ohne Konto; nur der gewählte Server oder Anbieter erhält Ihre Eingaben.',
+            text: 'Sie installieren die App aus einem Store, legen fest, wo das Modell läuft, und chatten ohne Konto. Ihre Eingaben gehen an den gewählten Server oder Anbieter; optionale Websuche oder MCP-Tools geben Teile davon weiter.',
           },
         ],
         items: [
@@ -776,7 +776,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Was passiert mit meinen Chats, wenn ich die App lösche?',
-            a: 'Laut Erklärung gibt es keinen zentralen Server; Unterhaltungen sind daher weg, sofern Sie sie nicht manuell gesichert haben. Das README beschreibt Export und Import eines Backup-Archivs.',
+            a: 'Laut Erklärung gibt es keinen zentralen Server; Unterhaltungen sind daher weg, sofern Sie sie nicht gesichert oder den S3-Sync aktiviert hatten. Das README beschreibt Export und Import eines Backup-Archivs.',
           },
           {
             q: 'Wo liegt der Quellcode von LocalMind auf GitHub?',
@@ -813,7 +813,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Abdul Momin Sakib](https://momin.pro) — Portfolio des Entwicklers, das LocalMind aufführt.',
           '[Anleitung zur lokalen API von LocalMind](https://github.com/abdulmominsakib/localmind/blob/main/docs/local-api.md) — der lokale Server unter Android und sein Netzwerkhinweis.',
           '[Ollama-FAQ](https://docs.ollama.com/faq) — die Einstellung OLLAMA_HOST.',
-          '[Ollama-Authentifizierung](https://docs.ollama.com/api/authentication) — die lokale API verlangt keine Authentifizierung.',
+          '[Ollama-Authentifizierung](https://docs.ollama.com/api/authentication) — die lokale API von Ollama verlangt keine Authentifizierung.',
           '[LM Studio: Serve on Local Network](https://lmstudio.ai/docs/developer/core/server/serve-on-network) — Netzwerkzugriff und Hinweis zur Authentifizierung.',
         ],
       },
@@ -872,7 +872,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       es: {
         question: '¿LocalMind es gratuita, de código abierto y privada?',
         answer:
-          'Según sus fichas y su repositorio, sí: la app es gratuita y no muestra anuncios ni compras, el código tiene licencia MIT y ambas tiendas declaran que no se recopilan datos. El tráfico de red va solo al servidor o proveedor que configures.',
+          'Según sus fichas y su repositorio, sí: la app es gratuita y no muestra anuncios ni compras, el código tiene licencia MIT y ambas tiendas declaran que no se recopilan datos. Las solicitudes del chat van directamente al servidor o proveedor que configures; las descargas de modelos y funciones opcionales como la búsqueda web, las herramientas MCP o la sincronización también usan la red.',
         bullets: [
           'Gratuita en [Google Play](https://play.google.com/store/apps/details?id=pro.momin.localmind) y en la [App Store](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480); APK y código en [GitHub](https://github.com/abdulmominsakib/localmind).',
           'Backends: modelos GGUF y LiteRT en el dispositivo, Ollama, LM Studio, OpenRouter, Requesty, Standard Compute y servidores compatibles con OpenAI.',
@@ -911,7 +911,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: 'plain-terms',
-            text: 'La instalas desde una tienda, eliges dónde se ejecuta el modelo y chateas sin crear una cuenta; solo el servidor o proveedor que elijas recibe tus mensajes.',
+            text: 'La instalas desde una tienda, eliges dónde se ejecuta el modelo y chateas sin crear una cuenta; tus mensajes van al servidor o proveedor que elijas, y la búsqueda web o las herramientas MCP opcionales transmiten partes de ellos.',
           },
         ],
         items: [
@@ -1168,7 +1168,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Qué pasa con mis chats si borro la app?',
-            a: 'Según la política no hay servidor central, así que las conversaciones se pierden salvo que las hayas guardado a mano; el README describe la exportación e importación de un archivo de copia de seguridad.',
+            a: 'Según la política no hay servidor central, así que las conversaciones se pierden salvo que las hayas guardado o tuvieras activada la sincronización S3; el README describe la exportación e importación de un archivo de copia de seguridad.',
           },
           {
             q: '¿Dónde está el código fuente de LocalMind en GitHub?',
@@ -1205,7 +1205,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Abdul Momin Sakib](https://momin.pro) — portafolio del desarrollador que incluye LocalMind.',
           '[Guía de la API local de LocalMind](https://github.com/abdulmominsakib/localmind/blob/main/docs/local-api.md) — el servidor local en Android y su advertencia de red.',
           '[Preguntas frecuentes de Ollama](https://docs.ollama.com/faq) — la variable OLLAMA_HOST.',
-          '[Autenticación en Ollama](https://docs.ollama.com/api/authentication) — la API local no exige autenticación.',
+          '[Autenticación en Ollama](https://docs.ollama.com/api/authentication) — la API local de Ollama no exige autenticación.',
           '[LM Studio: Serve on Local Network](https://lmstudio.ai/docs/developer/core/server/serve-on-network) — acceso en red y recomendación de autenticación.',
         ],
       },
@@ -1264,7 +1264,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       fr: {
         question: 'LocalMind est-elle gratuite, open source et privée ?',
         answer:
-          'D\'après ses fiches et son dépôt, oui : l\'appli est gratuite, sans publicité ni achat affichés, son code est sous licence MIT et les deux boutiques déclarent qu\'aucune donnée n\'est collectée. Le trafic réseau ne va qu\'au serveur ou au fournisseur que vous configurez.',
+          'D\'après ses fiches et son dépôt, oui : l\'appli est gratuite, sans publicité ni achat affichés, son code est sous licence MIT et les deux boutiques déclarent qu\'aucune donnée n\'est collectée. Les requêtes de chat vont directement au serveur ou au fournisseur que vous configurez ; le téléchargement de modèles et les fonctions facultatives (recherche web, outils MCP, synchronisation) utilisent aussi le réseau.',
         bullets: [
           'Gratuite sur [Google Play](https://play.google.com/store/apps/details?id=pro.momin.localmind) et l\'[App Store](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480) ; APK et code source sur [GitHub](https://github.com/abdulmominsakib/localmind).',
           'Backends : modèles GGUF et LiteRT sur l\'appareil, Ollama, LM Studio, OpenRouter, Requesty, Standard Compute et serveurs compatibles OpenAI.',
@@ -1303,7 +1303,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: 'plain-terms',
-            text: 'Vous l\'installez depuis une boutique, vous choisissez où tourne le modèle et vous discutez sans créer de compte ; seul le serveur ou le fournisseur choisi reçoit vos messages.',
+            text: 'Vous l\'installez depuis une boutique, vous choisissez où tourne le modèle et vous discutez sans créer de compte ; vos messages vont au serveur ou fournisseur choisi, et la recherche web ou les outils MCP facultatifs en transmettent des éléments.',
           },
         ],
         items: [
@@ -1560,7 +1560,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Que deviennent mes conversations si je supprime l\'appli ?',
-            a: 'Selon la politique, il n\'y a pas de serveur central : les conversations sont perdues sauf sauvegarde manuelle ; le README décrit l\'export et l\'import d\'une archive de sauvegarde.',
+            a: 'Selon la politique, il n\'y a pas de serveur central : les conversations sont perdues sauf si vous les aviez sauvegardées ou aviez activé la synchronisation S3 ; le README décrit l\'export et l\'import d\'une archive de sauvegarde.',
           },
           {
             q: 'Où se trouve le code source de LocalMind sur GitHub ?',
@@ -1597,7 +1597,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Abdul Momin Sakib](https://momin.pro) — portfolio du développeur qui présente LocalMind.',
           '[Guide de l\'API locale de LocalMind](https://github.com/abdulmominsakib/localmind/blob/main/docs/local-api.md) — le serveur local sur Android et son avertissement réseau.',
           '[FAQ d\'Ollama](https://docs.ollama.com/faq) — le réglage OLLAMA_HOST.',
-          '[Authentification Ollama](https://docs.ollama.com/api/authentication) — l\'API locale n\'exige aucune authentification.',
+          '[Authentification Ollama](https://docs.ollama.com/api/authentication) — l\'API locale d\'Ollama n\'exige aucune authentification.',
           '[LM Studio : Serve on Local Network](https://lmstudio.ai/docs/developer/core/server/serve-on-network) — accès réseau et conseil d\'authentification.',
         ],
       },
@@ -1656,7 +1656,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ja: {
         question: 'LocalMindは無料で、オープンソースで、プライバシーは守られますか?',
         answer:
-          '掲載情報とリポジトリによれば、はい。アプリは無料で広告や課金の表示はなく、コードはMITライセンスで、両ストアともデータは収集されないと表示しています。通信先は、利用者が設定したサーバーまたはプロバイダーのみです。',
+          '掲載情報とリポジトリによれば、はい。アプリは無料で広告や課金の表示はなく、コードはMITライセンスで、両ストアともデータは収集されないと表示しています。チャットのリクエストは設定したサーバーまたはプロバイダーに直接送られます。モデルのダウンロードや、ウェブ検索・MCPツール・同期などの任意機能もネットワークを使います。',
         bullets: [
           '[Google Play](https://play.google.com/store/apps/details?id=pro.momin.localmind)と[App Store](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480)で無料配布。APKとソースコードは[GitHub](https://github.com/abdulmominsakib/localmind)にあります。',
           'バックエンド：端末上のGGUF・LiteRTモデル、Ollama、LM Studio、OpenRouter、Requesty、Standard Compute、OpenAI互換サーバー。',
@@ -1695,7 +1695,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: 'plain-terms',
-            text: 'ストアからインストールし、モデルを動かす場所を選べば、アカウントなしでチャットできます。入力を受け取るのは、選んだサーバーまたはプロバイダーだけです。',
+            text: 'ストアからインストールし、モデルを動かす場所を選べば、アカウントなしでチャットできます。入力は選んだサーバーまたはプロバイダーに送られ、任意のウェブ検索やMCPツールを使うとその一部が外部にも渡ります。',
           },
         ],
         items: [
@@ -1952,7 +1952,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'アプリを削除するとチャットはどうなりますか?',
-            a: 'ポリシーによれば中央サーバーはないため、手動でバックアップしていない限り会話は失われます。READMEには、バックアップアーカイブの書き出しと読み込みが記載されています。',
+            a: 'ポリシーによれば中央サーバーはないため、バックアップしたかS3同期を有効にしていた場合を除き、会話は失われます。READMEには、バックアップアーカイブの書き出しと読み込みが記載されています。',
           },
           {
             q: 'LocalMindのソースコードはGitHubのどこにありますか？',
@@ -1989,7 +1989,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Abdul Momin Sakib](https://momin.pro) — LocalMindを掲載している開発者のポートフォリオ。',
           '[LocalMindのローカルAPIガイド](https://github.com/abdulmominsakib/localmind/blob/main/docs/local-api.md) — Androidのローカルサーバーとネットワークの注意点。',
           '[Ollama FAQ](https://docs.ollama.com/faq) — OLLAMA_HOSTの設定。',
-          '[Ollamaの認証](https://docs.ollama.com/api/authentication) — ローカルAPIは認証不要。',
+          '[Ollamaの認証](https://docs.ollama.com/api/authentication) — OllamaのローカルAPIは認証不要。',
           '[LM Studio：Serve on Local Network](https://lmstudio.ai/docs/developer/core/server/serve-on-network) — ネットワークアクセスと認証の推奨。',
         ],
       },
@@ -2048,7 +2048,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       pt: {
         question: 'O LocalMind é gratuito, de código aberto e privado?',
         answer:
-          'Segundo as fichas e o repositório, sim: o app é gratuito, sem anúncios nem compras exibidos, o código tem licença MIT e as duas lojas declaram que nenhum dado é coletado. O tráfego de rede vai apenas para o servidor ou provedor que você configurar.',
+          'Segundo as fichas e o repositório, sim: o app é gratuito, sem anúncios nem compras exibidos, o código tem licença MIT e as duas lojas declaram que nenhum dado é coletado. As solicitações do chat vão diretamente para o servidor ou provedor que você configurar; downloads de modelos e recursos opcionais, como busca na web, ferramentas MCP ou sincronização, também usam a rede.',
         bullets: [
           'Gratuito no [Google Play](https://play.google.com/store/apps/details?id=pro.momin.localmind) e na [App Store](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480); APK e código-fonte no [GitHub](https://github.com/abdulmominsakib/localmind).',
           'Backends: modelos GGUF e LiteRT no dispositivo, Ollama, LM Studio, OpenRouter, Requesty, Standard Compute e servidores compatíveis com OpenAI.',
@@ -2087,7 +2087,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: 'plain-terms',
-            text: 'Você instala pela loja, escolhe onde o modelo roda e conversa sem criar conta; só o servidor ou provedor escolhido recebe suas mensagens.',
+            text: 'Você instala pela loja, escolhe onde o modelo roda e conversa sem criar conta; suas mensagens vão para o servidor ou provedor escolhido, e a busca na web ou as ferramentas MCP opcionais repassam partes delas.',
           },
         ],
         items: [
@@ -2344,7 +2344,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'O que acontece com meus chats se eu apagar o app?',
-            a: 'Segundo a política não há servidor central, então as conversas se perdem a menos que você as tenha salvo manualmente; o README descreve a exportação e a importação de um arquivo de backup.',
+            a: 'Segundo a política não há servidor central, então as conversas se perdem a menos que você as tenha salvo ou tenha ativado a sincronização S3; o README descreve a exportação e a importação de um arquivo de backup.',
           },
           {
             q: 'Onde está o código-fonte do LocalMind no GitHub?',
@@ -2381,7 +2381,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Abdul Momin Sakib](https://momin.pro) — portfólio do desenvolvedor que lista o LocalMind.',
           '[Guia da API local do LocalMind](https://github.com/abdulmominsakib/localmind/blob/main/docs/local-api.md) — o servidor local no Android e seu aviso de rede.',
           '[Perguntas frequentes do Ollama](https://docs.ollama.com/faq) — a configuração OLLAMA_HOST.',
-          '[Autenticação no Ollama](https://docs.ollama.com/api/authentication) — a API local não exige autenticação.',
+          '[Autenticação no Ollama](https://docs.ollama.com/api/authentication) — a API local do Ollama não exige autenticação.',
           '[LM Studio: Serve on Local Network](https://lmstudio.ai/docs/developer/core/server/serve-on-network) — acesso pela rede e recomendação de autenticação.',
         ],
       },
@@ -2440,7 +2440,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ar: {
         question: 'هل LocalMind مجاني ومفتوح المصدر وخاص؟',
         answer:
-          'وفق صفحاته ومستودعه، نعم: التطبيق مجاني دون إعلانات أو مشتريات معروضة، والشيفرة بترخيص MIT، ويعلن المتجران أنه لا تُجمع أي بيانات. وتتجه حركة الشبكة فقط إلى الخادم أو المزوّد الذي تضبطه.',
+          'وفق صفحاته ومستودعه، نعم: التطبيق مجاني دون إعلانات أو مشتريات معروضة، والشيفرة بترخيص MIT، ويعلن المتجران أنه لا تُجمع أي بيانات. وتذهب طلبات الدردشة مباشرةً إلى الخادم أو المزوّد الذي تضبطه؛ كما يستخدم تنزيلُ النماذج والمزايا الاختيارية مثل البحث في الويب وأدوات MCP والمزامنة الشبكةَ أيضًا.',
         bullets: [
           'مجاني على [Google Play](https://play.google.com/store/apps/details?id=pro.momin.localmind) و[App Store](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480)؛ وملف APK والشيفرة المصدرية على [GitHub](https://github.com/abdulmominsakib/localmind).',
           'الواجهات الخلفية: نماذج GGUF وLiteRT على الجهاز، وOllama وLM Studio وOpenRouter وRequesty وStandard Compute والخوادم المتوافقة مع OpenAI.',
@@ -2479,7 +2479,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: 'plain-terms',
-            text: 'تثبّته من المتجر، وتختار أين يعمل النموذج، ثم تدردش دون إنشاء حساب؛ ولا يتلقى رسائلك سوى الخادم أو المزوّد الذي تختاره.',
+            text: 'تثبّته من المتجر، وتختار أين يعمل النموذج، ثم تدردش دون إنشاء حساب؛ وتذهب رسائلك إلى الخادم أو المزوّد الذي تختاره، ويمرّر البحث في الويب أو أدوات MCP الاختيارية أجزاءً منها.',
           },
         ],
         items: [
@@ -2736,7 +2736,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'ماذا يحدث لمحادثاتي إذا حذفت التطبيق؟',
-            a: 'تقول السياسة إنه لا يوجد خادم مركزي، فتضيع المحادثات ما لم تكن قد نسختها احتياطيًا يدويًا؛ ويصف README تصدير أرشيف النسخ الاحتياطي واستيراده.',
+            a: 'تقول السياسة إنه لا يوجد خادم مركزي، فتضيع المحادثات ما لم تكن قد نسختها احتياطيًا أو فعّلت مزامنة S3؛ ويصف README تصدير أرشيف النسخ الاحتياطي واستيراده.',
           },
           {
             q: 'أين توجد الشيفرة المصدرية لـ LocalMind على GitHub؟',
@@ -2747,7 +2747,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             a: 'نعم مع النماذج على الجهاز: يذكر نص App Store أن الدردشة على الجهاز تعمل دون اتصال بعد تنزيل النموذج. أما مزايا الخادم والسحابة والبحث في الويب فتحتاج إلى شبكة.',
           },
           {
-            q: 'كيف أصل LocalMind بـ Ollama؟',
+            q: 'كيف أربط LocalMind بـ Ollama؟',
             a: 'على الحاسوب اضبط OLLAMA_HOST=0.0.0.0. وفي LocalMind أدخل عنوان IP المحلي للحاسوب مع المنفذ 11434 لا localhost. وأبقِ الخادم في شبكة موثوقة.',
           },
           {
@@ -2773,7 +2773,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Abdul Momin Sakib](https://momin.pro) — موقع أعمال المطوّر الذي يعرض LocalMind.',
           '[دليل API المحلية في LocalMind](https://github.com/abdulmominsakib/localmind/blob/main/docs/local-api.md) — الخادم المحلي على Android وتحذيره الشبكي.',
           '[الأسئلة الشائعة لـ Ollama](https://docs.ollama.com/faq) — إعداد OLLAMA_HOST.',
-          '[المصادقة في Ollama](https://docs.ollama.com/api/authentication) — لا تتطلب واجهة API المحلية مصادقة.',
+          '[المصادقة في Ollama](https://docs.ollama.com/api/authentication) — لا تتطلب واجهة API المحلية في Ollama مصادقة.',
           '[LM Studio: Serve on Local Network](https://lmstudio.ai/docs/developer/core/server/serve-on-network) — الوصول عبر الشبكة والتوصية بالمصادقة.',
         ],
       },
@@ -2802,7 +2802,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/localmind-review-hero-zh.webp',
     title: 'LocalMind 评测：支持设备端与自建服务器模型的免费聊天应用',
-    seoTitle: 'LocalMind 评测：免费 Android/iPhone',
+    seoTitle: 'LocalMind 评测：免费 Android/iPhone应用',
     intro:
       'LocalMind 是独立开发者 [Abdul Momin Sakib](https://momin.pro) 推出的免费聊天应用，采用 MIT 许可证，支持 Android 和 iPhone。它会把你的输入发送到手机上的模型，或发送到你自己选择的服务器或服务商：Ollama、LM Studio、OpenRouter，或任何兼容 OpenAI 的端点。本评测基于 [Google Play 页面](https://play.google.com/store/apps/details?id=pro.momin.localmind)、[App Store 页面](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480)、[隐私政策](https://momin.pro/privacy-policy-localmind)以及公开的 [GitHub 代码仓库](https://github.com/abdulmominsakib/localmind)，核实于 2026 年 12 月 18 日；PromptQuorum 未对该应用进行实际测试。',
     metaDescription:
@@ -2832,7 +2832,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       zh: {
         question: 'LocalMind 免费、开源且注重隐私吗？',
         answer:
-          '根据其页面和代码仓库，是的：应用免费，未显示广告或内购，代码采用 MIT 许可证，两家应用商店都声明不收集数据。网络流量只会发往你所配置的服务器或服务商。',
+          '根据其页面和代码仓库，是的：应用免费，未显示广告或内购，代码采用 MIT 许可证，两家应用商店都声明不收集数据。聊天请求会直接发往你配置的服务器或服务商；下载模型以及网络搜索、MCP 工具、同步等可选功能也会使用网络。',
         bullets: [
           '在 [Google Play](https://play.google.com/store/apps/details?id=pro.momin.localmind) 和 [App Store](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480) 免费提供；APK 和源代码在 [GitHub](https://github.com/abdulmominsakib/localmind)。',
           '后端：设备端 GGUF 和 LiteRT 模型、Ollama、LM Studio、OpenRouter、Requesty、Standard Compute，以及兼容 OpenAI 的服务器。',
@@ -2871,7 +2871,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: 'plain-terms',
-            text: '从应用商店安装，选择模型运行的位置，无需注册账号即可聊天；只有你选定的服务器或服务商会收到你的输入。',
+            text: '从应用商店安装，选择模型运行的位置，无需注册账号即可聊天；你的输入会发给所选的服务器或服务商；启用可选的网络搜索或 MCP 工具时，部分内容还会传给它们。',
           },
         ],
         items: [
@@ -2948,7 +2948,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: '选择模型运行的位置',
-            whyItMatters: '下载模型到手机以离线使用，或添加您的服务器或 API 密钥。连接同一网络中的电脑时，请输入其局域网 IP 地址，而不是 localhost：Ollama 需设置 OLLAMA_HOST=0.0.0.0，LM Studio 需开启“Serve on Local Network”。Ollama 的本地 API 无需身份验证，请仅在可信网络中使用；LM Studio 建议启用身份验证。',
+            whyItMatters: '下载模型到手机以离线使用，或添加你的服务器或 API 密钥。连接同一网络中的电脑时，请输入其局域网 IP 地址，而不是 localhost：Ollama 需设置 OLLAMA_HOST=0.0.0.0，LM Studio 需开启“Serve on Local Network”。Ollama 的本地 API 无需身份验证，请仅在可信网络中使用；LM Studio 建议启用身份验证。',
           },
           {
             title: '聊天、添加附件或语音输入',
@@ -3007,11 +3007,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**MCP 工具。** 本地或远程 MCP 服务器，带全局和按聊天的开关；1.9.0 版本为设备端 Gemma 会话新增了并行 MCP 工具调用。',
           '**角色设定与参数。** 自定义系统提示词，可调 temperature、top_p、token 上限和上下文大小，并可在对话中途切换模型。',
           '**后台生成。** 1.9.0 新增：切换聊天时回复仍会继续生成。',
-          '**历史、备份与同步。** 可搜索的本地历史（支持文件夹、置顶和标签）、备份归档、可选的端到端加密同步到您自己控制的 S3 存储桶，界面语言至少 15 种。',
+          '**历史、备份与同步。** 可搜索的本地历史（支持文件夹、置顶和标签）、备份归档、可选的端到端加密同步到你自己控制的 S3 存储桶，界面语言至少 15 种。',
           '**网络搜索。** 默认关闭；使用 SearXNG、Brave Search 或 Tavily，读取排名靠前的页面，并向模型提供带引用的结果（1.11 版新增）。',
           '**文档库与记忆。** 导入文本、Markdown、代码和 PDF 文件，对话可在手机上检索它们，并能跨对话保留记忆（1.12.0 版新增）。',
           '**模型管理。** 可搜索 Hugging Face、通过网址添加模型或导入 GGUF 和 LiteRT 文件，后台下载可暂停（1.11 版新增）。',
-          '**本地 API 与图片。** 在 Android 上，应用可通过兼容 OpenAI 的端点把已加载的模型提供给其他应用；回复中还可包含您自己的 Stable Diffusion 服务器生成的图片。',
+          '**本地 API 与图片。** 在 Android 上，应用可通过兼容 OpenAI 的端点把已加载的模型提供给其他应用；回复中还可包含你自己的 Stable Diffusion 服务器生成的图片。',
         ],
       },
       privacy: {
@@ -3020,7 +3020,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**各来源的隐私说法一致：政策称 LocalMind 不使用分析或跟踪工具，也没有中央服务器；Google Play 的“数据安全”栏声明“未收集任何数据”和“未与第三方共享数据”，App Store 的隐私标签显示“未收集数据”。** [隐私政策](https://momin.pro/privacy-policy-localmind)指出，对话、设置和角色设定都保存在设备上。',
           '请求会直接发往你所配置的服务器或服务商：按政策所述，发往本地服务器的流量不会离开你的网络；使用云服务商时，密钥和请求直接发给该服务商，由其按自身条款处理。',
-          '部分可选功能会向外发送数据。网络搜索会发送到您配置的搜索服务，云端提供商会收到您的消息。Android 本地 API 指南指出，其他设备发来的 HTTP 流量未加密，请仅在可信网络中使用，避免端口转发。',
+          '部分可选功能会向外发送数据。网络搜索会发送到你配置的搜索服务，云端提供商会收到你的消息。Android 本地 API 指南指出，其他设备发来的 HTTP 流量未加密，请仅在可信网络中使用，避免端口转发。',
         ],
         callouts: [
           {
@@ -3116,11 +3116,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: '有桌面版吗？',
-            a: '没有 Windows 或 Linux 下载。App Store 列出了搭载 Apple 芯片的 Mac（macOS 14.6 或更高），README 提到面向大屏幕的分屏布局。您也可以从手机连接电脑上的 Ollama 或 LM Studio。',
+            a: '没有 Windows 或 Linux 下载。App Store 列出了搭载 Apple 芯片的 Mac（macOS 14.6 或更高），README 提到面向大屏幕的分屏布局。你也可以从手机连接电脑上的 Ollama 或 LM Studio。',
           },
           {
             q: '外出时如何连接家里的服务器？',
-            a: '现有来源未描述内置的远程访问功能。您需要自行搭建安全的网络通道，例如 VPN；不要把没有身份验证的 Ollama 服务器暴露到互联网上。',
+            a: '现有来源未描述内置的远程访问功能。你需要自行搭建安全的网络通道，例如 VPN；不要把没有身份验证的 Ollama 服务器暴露到互联网上。',
           },
           {
             q: '支持推理模型吗？',
@@ -3128,7 +3128,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '删除应用后聊天记录会怎样？',
-            a: '按政策所述没有中央服务器，因此除非你手动备份过，否则对话会丢失；README 介绍了备份归档的导出和导入。',
+            a: '按政策所述没有中央服务器，因此除非你备份过或启用过 S3 同步，否则对话会丢失；README 介绍了备份归档的导出和导入。',
           },
           {
             q: 'LocalMind 在 GitHub 上的源代码在哪里？',
@@ -3165,7 +3165,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Abdul Momin Sakib](https://momin.pro) — 介绍 LocalMind 的开发者作品集。',
           '[LocalMind 本地 API 指南](https://github.com/abdulmominsakib/localmind/blob/main/docs/local-api.md) — Android 本地服务器及其网络提示。',
           '[Ollama 常见问题](https://docs.ollama.com/faq) — OLLAMA_HOST 设置。',
-          '[Ollama 身份验证](https://docs.ollama.com/api/authentication) — 本地 API 无需身份验证。',
+          '[Ollama 身份验证](https://docs.ollama.com/api/authentication) — Ollama 的本地 API 无需身份验证。',
           '[LM Studio：Serve on Local Network](https://lmstudio.ai/docs/developer/core/server/serve-on-network) — 网络访问与身份验证建议。',
         ],
       },
@@ -3224,7 +3224,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ko: {
         question: 'LocalMind는 무료이고 오픈 소스이며 개인정보가 보호됩니까?',
         answer:
-          '게시 정보와 저장소에 따르면 그렇습니다. 앱은 무료이고 광고나 구매 항목이 표시되지 않으며, 코드는 MIT 라이선스이고, 두 스토어 모두 데이터를 수집하지 않는다고 표시합니다. 네트워크 트래픽은 사용자가 설정한 서버 또는 제공업체로만 갑니다.',
+          '게시 정보와 저장소에 따르면 그렇습니다. 앱은 무료이고 광고나 구매 항목이 표시되지 않으며, 코드는 MIT 라이선스이고, 두 스토어 모두 데이터를 수집하지 않는다고 표시합니다. 채팅 요청은 설정한 서버나 제공업체로 직접 전송됩니다. 모델 다운로드와 웹 검색, MCP 도구, 동기화 같은 선택 기능도 네트워크를 사용합니다.',
         bullets: [
           '[Google Play](https://play.google.com/store/apps/details?id=pro.momin.localmind)와 [App Store](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480)에서 무료. APK와 소스 코드는 [GitHub](https://github.com/abdulmominsakib/localmind)에 있습니다.',
           '백엔드: 기기 내 GGUF·LiteRT 모델, Ollama, LM Studio, OpenRouter, Requesty, Standard Compute, OpenAI 호환 서버를 지원합니다.',
@@ -3263,7 +3263,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: 'plain-terms',
-            text: '스토어에서 설치하고 모델을 실행할 위치를 고르면 계정 없이 채팅할 수 있으며, 입력 내용은 선택한 서버 또는 제공업체만 받습니다.',
+            text: '스토어에서 설치하고 모델을 실행할 위치를 고르면 계정 없이 채팅할 수 있습니다. 입력 내용은 선택한 서버나 제공업체로 전송되며, 선택 기능인 웹 검색이나 MCP 도구를 쓰면 일부가 그쪽에도 전달됩니다.',
           },
         ],
         items: [
@@ -3520,7 +3520,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '앱을 삭제하면 채팅은 어떻게 되나요?',
-            a: '처리방침에 따르면 중앙 서버가 없으므로 수동으로 백업하지 않았다면 대화는 사라집니다. README는 백업 아카이브 내보내기와 가져오기를 설명합니다.',
+            a: '처리방침에 따르면 중앙 서버가 없으므로 백업했거나 S3 동기화를 켜 두지 않았다면 대화는 사라집니다. README는 백업 아카이브 내보내기와 가져오기를 설명합니다.',
           },
           {
             q: 'LocalMind의 GitHub 소스 코드는 어디에 있습니까?',
@@ -3557,7 +3557,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Abdul Momin Sakib](https://momin.pro) — LocalMind를 소개하는 개발자 포트폴리오.',
           '[LocalMind 로컬 API 안내](https://github.com/abdulmominsakib/localmind/blob/main/docs/local-api.md) — Android 로컬 서버와 네트워크 주의 사항.',
           '[Ollama FAQ](https://docs.ollama.com/faq) — OLLAMA_HOST 설정.',
-          '[Ollama 인증](https://docs.ollama.com/api/authentication) — 로컬 API는 인증이 필요 없음.',
+          '[Ollama 인증](https://docs.ollama.com/api/authentication) — Ollama의 로컬 API는 인증이 필요 없음.',
           '[LM Studio: Serve on Local Network](https://lmstudio.ai/docs/developer/core/server/serve-on-network) — 네트워크 접속과 인증 권장.',
         ],
       },

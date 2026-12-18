@@ -24,11 +24,11 @@ export const app: ToolRecord = {
   interfaces: ['mobile'],
   locality: 'hybrid', // README: on-device GGUF/LiteRT models run offline; the same app also talks to your own Ollama / LM Studio server or to OpenRouter / Requesty cloud keys
   platforms: ['android', 'ios'], // README badge "Android | iOS"; Play listing + App Store listing (iOS 17.6+)
-  worksWith: ['Ollama', 'LM Studio', 'OpenRouter', 'Requesty', 'llama.cpp', 'MCP'], // README "Supported Backends" table + MCP feature; llama.cpp via the llamadart package
+  worksWith: ['Ollama', 'LM Studio', 'OpenRouter', 'Requesty', 'Standard Compute', 'llama.cpp', 'MCP'], // README "Supported Backends" table + MCP feature; llama.cpp via the llamadart package
   engine: 'both', // ships on-device engines (llamadart / flutter_gemma) AND connects to external servers
   license: 'MIT', // LICENSE file / GitHub license API; README and privacy policy both state MIT
   price: 'free',
-  hardware: { ramGb: null, vramGb: null, cpuOnly: null, variesByModel: true }, // no hard floor stated: on-device needs depend on the downloaded model, remote use needs only a connection to a server; App Store: iOS 17.6+, Play: minimum Android version not shown
+  hardware: { ramGb: null, vramGb: null, cpuOnly: null, variesByModel: true }, // no hard floor stated: on-device needs depend on the downloaded model, remote use needs only a connection to a server; App Store: iOS 17.6+, Android: minSdk 26 per the build file (listing shows none that was read)
   stars: 374, // GitHub, 2026-12-18
   addedDate: '2026-10-17',
   status: 'listed',

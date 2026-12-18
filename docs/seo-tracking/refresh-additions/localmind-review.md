@@ -854,3 +854,46 @@
 - zh, backend table note: replaced to separate the two sources correctly: the 1.8.2 release notes state MLX and built-in system model support, while the two model names come from the app source code, not the release notes. All other statements of the note are kept.
 - ko, On-device Notes cell: replaced because it omitted the built-in system model that the note under the same table names (1.8.2+88 release notes: built-in system AI model discovery; app test file names Gemini Nano and Apple Foundation Models). Old content is kept and extended.
 - ko, backend table note: replaced to separate the two sources correctly: the 1.8.2 release notes state MLX and built-in system model support, while the two model names come from the app source code, not the release notes. All other statements of the note are kept.
+
+## Follow-up 2026-12-18: independent review fixes
+
+- en, quick answer sentence 'network traffic goes only to your server or provider': removed as false (app also calls Hugging Face for model search and downloads; web search, MCP tools, S3 sync).
+- en, TL;DR clause 'only that server or provider receives your prompts': replaced as false (web search and MCP tools pass parts on).
+- en, FAQ on deleting the app: replaced to include the optional S3 sync listed in the README.
+- en, Ollama authentication source line: replaced to name Ollama, because LocalMind's own Local API is authenticated (README).
+- de, quick answer sentence 'network traffic goes only to your server or provider': removed as false (app also calls Hugging Face for model search and downloads; web search, MCP tools, S3 sync).
+- de, TL;DR clause 'only that server or provider receives your prompts': replaced as false (web search and MCP tools pass parts on).
+- de, FAQ on deleting the app: replaced to include the optional S3 sync listed in the README.
+- de, Ollama authentication source line: replaced to name Ollama, because LocalMind's own Local API is authenticated (README).
+- es, quick answer sentence 'network traffic goes only to your server or provider': removed as false (app also calls Hugging Face for model search and downloads; web search, MCP tools, S3 sync).
+- es, TL;DR clause 'only that server or provider receives your prompts': replaced as false (web search and MCP tools pass parts on).
+- es, FAQ on deleting the app: replaced to include the optional S3 sync listed in the README.
+- es, Ollama authentication source line: replaced to name Ollama, because LocalMind's own Local API is authenticated (README).
+- fr, quick answer sentence 'network traffic goes only to your server or provider': removed as false (app also calls Hugging Face for model search and downloads; web search, MCP tools, S3 sync).
+- fr, TL;DR clause 'only that server or provider receives your prompts': replaced as false (web search and MCP tools pass parts on).
+- fr, FAQ on deleting the app: replaced to include the optional S3 sync listed in the README.
+- fr, Ollama authentication source line: replaced to name Ollama, because LocalMind's own Local API is authenticated (README).
+- ja, quick answer sentence 'network traffic goes only to your server or provider': removed as false (app also calls Hugging Face for model search and downloads; web search, MCP tools, S3 sync).
+- ja, TL;DR clause 'only that server or provider receives your prompts': replaced as false (web search and MCP tools pass parts on).
+- ja, FAQ on deleting the app: replaced to include the optional S3 sync listed in the README.
+- ja, Ollama authentication source line: replaced to name Ollama, because LocalMind's own Local API is authenticated (README).
+- pt, quick answer sentence 'network traffic goes only to your server or provider': removed as false (app also calls Hugging Face for model search and downloads; web search, MCP tools, S3 sync).
+- pt, TL;DR clause 'only that server or provider receives your prompts': replaced as false (web search and MCP tools pass parts on).
+- pt, FAQ on deleting the app: replaced to include the optional S3 sync listed in the README.
+- pt, Ollama authentication source line: replaced to name Ollama, because LocalMind's own Local API is authenticated (README).
+- ar, quick answer sentence 'network traffic goes only to your server or provider': removed as false (app also calls Hugging Face for model search and downloads; web search, MCP tools, S3 sync).
+- ar, TL;DR clause 'only that server or provider receives your prompts': replaced as false (web search and MCP tools pass parts on).
+- ar, FAQ on deleting the app: replaced to include the optional S3 sync listed in the README.
+- ar, Ollama authentication source line: replaced to name Ollama, because LocalMind's own Local API is authenticated (README).
+- zh, quick answer sentence 'network traffic goes only to your server or provider': removed as false (app also calls Hugging Face for model search and downloads; web search, MCP tools, S3 sync).
+- zh, TL;DR clause 'only that server or provider receives your prompts': replaced as false (web search and MCP tools pass parts on).
+- zh, FAQ on deleting the app: replaced to include the optional S3 sync listed in the README.
+- zh, Ollama authentication source line: replaced to name Ollama, because LocalMind's own Local API is authenticated (README).
+- ko, quick answer sentence 'network traffic goes only to your server or provider': removed as false (app also calls Hugging Face for model search and downloads; web search, MCP tools, S3 sync).
+- ko, TL;DR clause 'only that server or provider receives your prompts': replaced as false (web search and MCP tools pass parts on).
+- ko, FAQ on deleting the app: replaced to include the optional S3 sync listed in the README.
+- ko, Ollama authentication source line: replaced to name Ollama, because LocalMind's own Local API is authenticated (README).
+- zh seoTitle: added the missing noun within budget.
+- zh, lines using the formal pronoun: changed to the informal one used on the rest of the page; meaning unchanged.
+- ar, Ollama FAQ question: verb corrected from 'arrive' to 'connect'.
+- ar hero: colon replaced by a dash in the image only, because the renderer set a space before the colon.
