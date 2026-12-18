@@ -738,3 +738,17 @@
 - ko (old line 2129): "{ q: 'Ollama의 어떤 태그가 어떤 DeepSeek-R1 디스틸입니까?', a: '1.5b, 7b, 14b, 32b, …" — answer extended with the existing Llama-8B tag; the Ollama 671b tag is R1-0528, not the original R1.
 - ko (old line 2130): "{ q: 'DeepSeek-R1은 여전히 DeepSeek의 최신 모델입니까?', a: '아닙니다. DeepSeek의 현재 세대…" — answer extended with the V4.1-Flash release (DeepSeek model card); V4-Flash was retired on 2026-09-10 (DeepSeek changelog), so the current line is V4-Pro and V4.1-Flash.
 - ko (old line 2148): "'2026-06-19 게시. 다음 검토 예정일 2027-06-19(연간 신선도 등급 — 연도에 고정된 모델 사실을 담은 지속형…" — internal freshness-tier jargon removed from reader text (it also called an annual page evergreen).
+
+## 2026-12-18 (vs origin/main)
+- **Prüfen Sie in Ollama die Kontextlänge.** Laut [Ollama-Dokumentation](https://docs.ollama.com/context-length) (geprüft am 18.12.2026) hängt der Standard vom VRAM ab: unter 24 GiB 4k, bei 24–48 GiB 32k und ab 48 GiB 256k Token. Ein langer Chain-of-Thought kann 4k schnell ausfüllen. Erhöhen Sie den W
+- **Wenn die Antwort ohne Denkschritte kommt:** Die [Modellkarte von DeepSeek-R1](https://huggingface.co/deepseek-ai/DeepSeek-R1) weist darauf hin, dass die R1-Serie bei manchen Anfragen nur einen leeren `<think>`-Block ausgibt und das Nachdenken überspringt. DeepSeek empfiehlt, den Beginn der Antwort
+- Nein. DeepSeek-V3 ist ein eigenständiges 671B-MoE-Chat-Modell, kein Reasoning-Modell und kein Distill. R1 ist das Reasoning-Modell; die Distills ahmen R1 nach, nicht V3. Gemeint ist das ursprüngliche V3: Laut DeepSeeks [Changelog](https://api-docs.deepseek.com/updates) bietet die Reihe ab V3.1 auch 
+- [Ollama-Dokumentation: Kontextlänge](https://docs.ollama.com/context-length) — Standard-Kontextlänge je nach VRAM und wie man sie ändert.
+- **Ollamaではコンテキスト長を確認してください。** [Ollamaのドキュメント](https://docs.ollama.com/context-length)（2026-12-18確認）によると、初期値はVRAMで決まります。24 GiB未満は4k、24〜48 GiBは32k、48 GiB以上は256kトークンです。長い思考の連鎖は4kをすぐに使い切ることがあります。アプリの設定スライダー、または`OLLAMA_CONTEXT_LENGTH=16000 ollama serve`のように指定して増やし、`ollama ps`でモデルがGPUに載ったままかを確認してください。長くする
+- **回答に思考過程が出ないとき。** [DeepSeek-R1のモデルカード](https://huggingface.co/deepseek-ai/DeepSeek-R1)は、R1シリーズが一部の質問で空の`<think>`ブロックだけを出力して推論を省くことがあると説明し、応答を`<think>`と改行で始めるように強制することを推奨しています。
+- いいえ。DeepSeek-V3は別個の671B MoEチャットモデルであり、推論モデルでも蒸留版でもありません。R1が推論モデルであり、蒸留版はV3ではなくR1を模倣します。ここでいうのは当初のV3です。DeepSeekの[変更履歴](https://api-docs.deepseek.com/updates)によると、V3.1以降は思考モードも備えていますが、本ページの蒸留版とは関係ありません。
+- [Ollamaドキュメント：コンテキスト長](https://docs.ollama.com/context-length) — VRAM別の初期コンテキスト長と変更方法。
+- **Ollama에서는 컨텍스트 길이를 확인하십시오.** [Ollama 문서](https://docs.ollama.com/context-length)(2026-12-18 확인)에 따르면 기본값은 VRAM에 따라 정해집니다. 24 GiB 미만은 4k, 24–48 GiB는 32k, 48 GiB 이상은 256k 토큰입니다. 긴 사고의 연쇄는 4k를 금방 채울 수 있습니다. Ollama 앱의 설정 슬라이더나 `OLLAMA_CONTEXT_LENGTH=16000 ollama serve`처럼 값을 올리고, `ollama ps`로 모델이 GPU에 
+- **답에 사고 과정이 보이지 않는 경우.** [DeepSeek-R1 모델 카드](https://huggingface.co/deepseek-ai/DeepSeek-R1)는 R1 시리즈가 일부 질문에서 빈 `<think>` 블록만 출력하고 추론을 건너뛰는 경향이 있다고 밝히며, 응답이 `<think>`와 줄바꿈으로 시작하도록 강제할 것을 권장합니다.
+- 아닙니다. DeepSeek-V3는 별도의 671B MoE 챗 모델이며, 추론 모델도 디스틸도 아닙니다. R1이 추론 모델이고, 디스틸은 V3가 아니라 R1을 모방합니다. 여기서 말하는 것은 원래의 V3입니다. DeepSeek [변경 로그](https://api-docs.deepseek.com/updates)에 따르면 V3.1부터는 사고 모드도 제공하지만, 이 글의 디스틸과는 관계가 없습니다.
+- [Ollama 문서: 컨텍스트 길이](https://docs.ollama.com/context-length) — VRAM별 기본 컨텍스트 길이와 변경 방법.
