@@ -1639,3 +1639,18 @@ Each entry names the line in the old file. Each removed line was looked at in it
 - ko L1648: "{ '@type': 'Question', name: '태양광 인버터와 히트펌프 기기 유형을 추가한 Matte" -- duplicate version answer, stale
 - ko L1649: "]," -- closing bracket of entity list
 - ko L1650: "}," -- closing brace of faqSchema
+
+## 2026-12-18 (vs origin/main)
+- Wie nutze ich heute PV-Überschuss mit der Wärmepumpe, wenn Matter noch fehlt?
+- Prüfen Sie, ob Ihre Wärmepumpe das Label SG Ready des Bundesverbands Wärmepumpe (BWP) trägt. Es kennzeichnet Wärmepumpen, die über eine definierte Schnittstelle angesteuert werden können; laut BWP lässt sich diese auch nutzen, um möglichst viel Solarstrom selbst zu verbrauchen. SG Ready ist nicht Ma
+- [BWP: SG Ready-Label und Modelldatenbank](https://www.waermepumpe.de/normen-technik/sg-ready/) (abgerufen am 18. Dezember 2026)
+- MatterとECHONET Liteはつながりますか？
+- ブリッジを作るための技術文書はありますが、太陽光や蓄電池の対応製品があるという意味ではありません。エコーネットコンソーシアムは2024年6月に「Matter ECHONET Liteブリッジ適用事例 第1版」を公開しており、適用例は照明とエアコンです。2025年3月の同団体の資料は、太陽光や蓄電池を含むMatter 1.4向けの第2版を2025年度上期に策定する予定としていましたが、2026年12月18日に規格書ページを確認した時点で掲載されていたのは第1版のみでした。日本の太陽光発電や蓄電池では、ECHONET Lite AIF認証を取得した機器とHEMSコントローラの組み合わせも確認してく
+- パナソニックのAiSEG3はMatterに対応しています。太陽光もMatterで操作できますか？
+- パナソニックが2025年10月に発表した内容は、2026年1月21日のバージョンアップで、Matter接続によりAiSEG3とスマートスピーカーを直接つなげられるようになるというものです。この発表には、Matterの太陽光や蓄電池のデバイスタイプに対応するとは書かれていません。AiSEG3と太陽光、蓄電池、エコキュートの連携条件は、同社の対応機器情報で確認してください。
+- [エコーネットコンソーシアム：規格書・仕様書（Matter ECHONET Liteブリッジ適用事例）](https://echonet.jp/spec_g/)（2026年12月18日確認）と[2025年3月の連携技術検討の資料](https://echonet.jp/wp/wp-content/uploads/pdf/General/Download/2025_symposium/Symposium2025_6_Murakami.pdf)
+- [ECHONET Lite AIF認証製品の一覧](https://echonet.jp/product/aif/)（2026年12月18日確認）
+- [パナソニック：AiSEG3の2026年1月バージョンアップ](https://news.panasonic.com/jp/topics/206429)（2025年10月3日発表）
+- 삼성 SmartThings는 Matter 태양광·배터리·히트펌프 기기를 지원하나요?
+- 삼성전자는 2025년 4월 9일 글로벌 뉴스룸에서 SmartThings가 Matter 1.4 지원을 확대한다고 발표하면서 온수기, 히트펌프, 태양광 발전 기기, 배터리 저장장치를 포함한 에너지 관리 기기를 언급했습니다. 이는 플랫폼 쪽의 지원 발표이며, 해당 유형으로 인증되어 국내에서 판매되는 제품이 있다는 뜻은 아닙니다. 삼성 브랜드 난방 기기라도 Matter 히트펌프 기기 유형으로 인증되었는지는 모델별로 확인하고, 앱에서 어떤 값이 보이는지도 확인하십시오.
+- [Samsung Newsroom: SmartThings 업데이트와 Matter 1.4 지원](https://news.samsung.com/global/samsung-announces-latest-smartthings-update) (2025년 4월 9일, 영어)
