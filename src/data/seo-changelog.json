@@ -109023,5 +109023,407 @@
       "period": "21 Nov to 18 Dec 2026 (en)"
     },
     "deployedAt": null
+  },
+  {
+    "id": "fefd6785-0b66-4c41-8cc6-b0a4e517d198",
+    "slug": "/smart-home/radar-presence-sensing-no-camera",
+    "date": "2026-12-18T12:07:55.732Z",
+    "fields": [
+      {
+        "field": "en.seoTitle",
+        "old": "Radar Presence Sensing, No Camera (2026)",
+        "new": "Radar Presence Sensor: Detect People, No Camera (2026)"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "Radar presence sensors detect room occupancy and overstay without a camera: how mmWave sensing works, what it costs, and where it beats PIR or cameras.",
+        "new": "Radar presence sensors notice a person sitting still without a camera. Compare LD2410C, LD2450, Aqara FP2 and FP300 on price, power and placement."
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "Radarpräsenzsensorik ohne Kamera (2026)",
+        "new": "Radar-Präsenzmelder ohne Kamera: Module & Preise (2026)"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Radarpräsenzsensoren erkennen Raumbelegung und Verweildauer ohne Kamera: wie mmWave funktioniert, was es kostet und wo es PIR-Melder oder Kameras übertrifft.",
+        "new": "Radar-Präsenzmelder erkennen auch still sitzende Personen ohne Kamera. LD2410C, LD2450, Aqara FP2 und FP300 nach Preis, Strom und Montage verglichen."
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Détection de présence radar sans caméra (2026)",
+        "new": "Capteur de présence radar sans caméra : guide (2026)"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Les capteurs de présence radar détectent l\\'occupation d\\'une pièce et la durée de présence sans caméra : fonctionnement du mmWave, coût et avantages face au PIR ou aux caméras.",
+        "new": "Les capteurs de présence radar repèrent une personne immobile sans caméra. LD2410C, LD2450, Aqara FP2 et FP300 comparés : prix, alimentation, pose."
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "カメラ不要のレーダー人感センサー（2026年）",
+        "new": "レーダー式人感センサー：カメラなしで在室検知（2026年）"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "レーダー式人感センサーはカメラなしで部屋の在室と滞在時間を検知します。mmWaveの仕組み、費用、PIRセンサーやカメラより優れる場面を解説します。",
+        "new": "レーダー式人感センサーは、カメラなしで静止した人も検知します。LD2410C、LD2450、Aqara FP2とFP300を価格・電源・設置で比較し、誤検知の対策も解説。"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "无摄像头雷达存在感应（2026年）",
+        "new": "雷达人体存在传感器：无需摄像头的检测指南（2026年）"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "雷达存在传感器无需摄像头即可检测房间占用和滞留时长：mmWave的工作原理、成本，以及何时优于PIR传感器或摄像头。",
+        "new": "雷达人体存在传感器无需摄像头即可发现静坐的人。从价格、供电和安装位置比较LD2410C、LD2450、Aqara FP2与FP300，并说明如何减少误报。"
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "Detección de presencia por radar sin cámara (2026)",
+        "new": "Sensor de presencia por radar sin cámara: guía (2026)"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Los sensores de presencia por radar detectan la ocupación de una sala y la permanencia sin cámara: cómo funciona el mmWave, cuánto cuesta y cuándo supera al PIR o a las cámaras.",
+        "new": "Los sensores de presencia por radar detectan a una persona quieta sin cámara. LD2410C, LD2450, Aqara FP2 y FP300 según precio, consumo y montaje."
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "Detecção de presença por radar sem câmera (2026)",
+        "new": "Sensor de presença por radar sem câmera: guia (2026)"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Sensores de presença por radar detectam a ocupação de um cômodo e o tempo de permanência sem câmera: como o mmWave funciona, quanto custa e quando supera PIR ou câmeras.",
+        "new": "Sensores de presença por radar percebem uma pessoa parada sem câmera. LD2410C, LD2450, Aqara FP2 e FP300 comparados por preço, consumo e instalação."
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "استشعار الحضور بالرادار دون كاميرا (2026)",
+        "new": "مستشعر الحضور بالرادار دون كاميرا: دليل (2026)"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "تكشف حساسات التواجد بالرادار إشغال الغرفة ومدة البقاء دون كاميرا: كيف يعمل mmWave وكم يكلّف ومتى يتفوق على حساسات PIR أو الكاميرات.",
+        "new": "تكتشف مستشعرات الحضور بالرادار شخصًا ساكنًا دون كاميرا. قارن LD2410C وLD2450 وAqara FP2 وFP300 من حيث السعر والطاقة ومكان التركيب."
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "카메라 없는 레이더 존재 감지 (2026년)",
+        "new": "카메라 없는 레이더 재실 센서: 선택과 설치 (2026년)"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "레이더 재실 센서는 카메라 없이 방의 재실과 체류 시간을 감지합니다. mmWave 원리, 비용, PIR 센서나 카메라보다 나은 경우를 설명합니다.",
+        "new": "레이더 재실 센서는 카메라 없이 가만히 앉은 사람도 감지합니다. LD2410C, LD2450, Aqara FP2·FP300을 가격, 전원, 설치 위치로 비교합니다."
+      }
+    ],
+    "reason": "Full refresh: module table, placement safety, verified prices",
+    "queries": [
+      "radar presence detection",
+      "radar presence sensor",
+      "人感センサー レーダー式"
+    ],
+    "baseline": {
+      "position": 12.79,
+      "impressions": 416,
+      "clicks": 1,
+      "ctr": 0.002403846153846154,
+      "period": "21 Nov to 18 Dec 2026 (en)"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "6c39979f-cc32-4707-8884-770903682ec7",
+    "slug": "/power-local-llm/deepseek-r1-vs-distills-explained-2026",
+    "date": "2026-12-18T12:43:53.909Z",
+    "fields": [
+      {
+        "field": "de.metaDescription",
+        "old": "Das echte 671B-DeepSeek-R1 läuft nicht zu Hause — Sie führen ein Distill aus. Hier steht genau, was die Distillation behält, was sie verliert und ob die Lücke für Sie zählt.",
+        "new": "Das echte 671B-DeepSeek-R1 läuft nicht zu Hause, ein Distill schon. Was die Distillation behält, was sie verliert und ob die Lücke für Sie wirklich zählt."
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Impossible de faire tourner le vrai DeepSeek-R1 671B chez vous — vous exécutez un distill. Voici précisément ce que la distillation conserve, ce qu\\'elle perd et si l\\'écart compte pour vous.",
+        "new": "Le vrai DeepSeek-R1 671B ne tourne pas chez vous, un distill oui. Ce que la distillation conserve, ce qu’elle perd et si cet écart compte pour vous."
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "你无法在家运行真正的 671B DeepSeek-R1，运行的是蒸馏版。本文准确说明蒸馏保留什么、失去什么，以及差距对你是否重要。",
+        "new": "你无法在家运行真正的 671B DeepSeek-R1，能运行的是蒸馏版。本文准确说明蒸馏保留了什么、失去了什么，对比公开基准分数，并判断这一差距对你的使用场景是否重要。"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "No puedes ejecutar el DeepSeek-R1 671B real en casa: ejecutas un distill. Aquí está exactamente qué conserva la destilación, qué pierde y si la brecha te importa.",
+        "new": "El DeepSeek-R1 671B real no corre en casa, pero un distill sí. Qué conserva la destilación, qué pierde y si esa brecha importa para tu caso de uso."
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "DeepSeek-R1 vs distills 2026: o que você perde",
+        "new": "DeepSeek-R1 vs distills 2026: o que você realmente perde"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Você não consegue rodar o DeepSeek-R1 671B real em casa — você roda um distill. Veja exatamente o que a destilação mantém, o que perde e se a diferença importa para você.",
+        "new": "O DeepSeek-R1 671B real não roda em casa, mas um distill sim. Veja o que a destilação mantém, o que perde e se a diferença importa no seu caso."
+      }
+    ],
+    "reason": "Full refresh: V4.1-Flash, verified distill specs, meta budgets, 9 locales",
+    "queries": [
+      "deepseek r1 distill",
+      "deepseek r1 vs distill"
+    ],
+    "baseline": {
+      "position": 19.7,
+      "impressions": 877,
+      "clicks": 2,
+      "ctr": 0.002280501710376283,
+      "period": "28 days to 2026-12-18 (en)"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "d03e3bba-f3ad-4564-a5c4-5ed4e7438966",
+    "slug": "/prompt-bites/best-pii-redaction-tool-local-llm",
+    "date": "2026-12-18T12:51:08.894Z",
+    "fields": [
+      {
+        "field": "en.title",
+        "old": "Best Local PII Redaction Tool or Library for LLMs?",
+        "new": "PII Redaction Library for LLMs"
+      },
+      {
+        "field": "en.seoTitle",
+        "old": "Local PII Redaction Library for LLMs | Prompt Bites",
+        "new": "LLM PII Redaction: Local Redaction Library Guide"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "Which local redaction library to use for PII in LLM inputs and outputs, how to detect PII in model output, and where a local LLM fits. No cloud needed.",
+        "new": "LLM PII redaction on your own hardware: which redaction library fits your data, when to use regex, NER or an LLM, and how to check model output."
+      },
+      {
+        "field": "de.title",
+        "old": "Bestes lokales PII-Schwärzungs-Tool oder -Bibliothek für LLMs?",
+        "new": "PII im LLM schwärzen"
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "Lokale PII-Schwärzungs-Bibliothek für LLMs | Prompt Bites",
+        "new": "PII-Schwärzung für LLMs: lokale Bibliotheken wählen"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Welche lokale Schwärzungs-Bibliothek für PII in LLM-Ein- und -Ausgaben, wie PII in Modellausgaben erkannt wird und wo ein lokales LLM passt. Ohne Cloud.",
+        "new": "PII-Schwärzung für LLMs auf eigener Hardware: welche Bibliothek zu Ihren Daten passt, wann Regex, NER oder LLM, und wie Sie Modellausgaben prüfen."
+      },
+      {
+        "field": "fr.title",
+        "old": "Meilleur outil ou bibliothèque locale d'anonymisation des PII pour les LLM ?",
+        "new": "Masquer les PII en LLM"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Bibliothèque locale d'anonymisation PII | Prompt Bites",
+        "new": "Anonymisation PII pour LLM : bibliothèques locales"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Quelle bibliothèque locale d'anonymisation pour les PII dans les entrées et sorties LLM, comment détecter les PII dans la sortie d'un modèle, et où placer un LLM local. Sans cloud.",
+        "new": "Anonymisation des PII pour LLM sur votre matériel : quelle bibliothèque choisir, quand utiliser regex, NER ou un LLM, et comment vérifier la sortie."
+      },
+      {
+        "field": "ja.title",
+        "old": "LLM向けのローカルPIIマスキングツール／ライブラリのおすすめは？",
+        "new": "LLMのPIIマスキングツール"
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "LLM向けローカルPIIマスキングライブラリ | Prompt Bites",
+        "new": "LLMのPIIマスキング｜ローカルのライブラリ選び"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "LLMの入出力のPIIに使うローカルのマスキングライブラリの選び方、モデル出力でPIIを検出する方法、ローカルLLMの位置づけを解説。クラウド不要。",
+        "new": "自分のマシンで行うLLMのPIIマスキング。データに合うライブラリの選び方、正規表現・NER・LLMの使い分け、モデル出力を確認する方法を解説します。"
+      },
+      {
+        "field": "zh.title",
+        "old": "适用于LLM的最佳本地PII脱敏工具或库是什么？",
+        "new": "LLM的PII脱敏库与工具"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "适用于LLM的本地PII脱敏库 | Prompt Bites",
+        "new": "LLM PII脱敏指南：本地开源脱敏库与工具怎么选"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "LLM输入输出中的PII应选哪个本地脱敏库、如何检测模型输出中的PII，以及本地LLM的定位。无需云端。",
+        "new": "在自有硬件上做LLM PII脱敏：哪种脱敏库适合你的数据，何时用正则、NER或LLM，以及如何检查模型输出中的个人信息。附部分开源工具的许可与语言范围。"
+      },
+      {
+        "field": "es.title",
+        "old": "¿Mejor herramienta o biblioteca local de redacción de PII para LLM?",
+        "new": "Redactar PII en LLM"
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "Biblioteca local de redacción de PII para LLM | Prompt Bites",
+        "new": "Redacción de PII para LLM: guía de bibliotecas locales"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Qué biblioteca local de redacción usar para PII en entradas y salidas de LLM, cómo detectar PII en la salida del modelo y dónde encaja un LLM local. Sin nube.",
+        "new": "Redacción de PII para LLM en tu propio equipo: qué biblioteca de redacción elegir, cuándo usar regex, NER o un LLM y cómo revisar la salida del modelo."
+      },
+      {
+        "field": "pt.title",
+        "old": "Melhor ferramenta ou biblioteca local de redação de PII para LLMs?",
+        "new": "Redigir PII em LLMs"
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "Biblioteca local de redação de PII para LLMs | Prompt Bites",
+        "new": "Redação de PII para LLMs: guia de bibliotecas locais"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Qual biblioteca local de redação usar para PII em entradas e saídas de LLMs, como detectar PII na saída do modelo e onde um LLM local se encaixa. Sem nuvem.",
+        "new": "Redação de PII para LLMs no seu próprio hardware: qual biblioteca de redação escolher, quando usar regex, NER ou LLM e como verificar a saída do modelo."
+      },
+      {
+        "field": "ar.title",
+        "old": "ما أفضل أداة أو مكتبة محلية لحجب بيانات PII في نماذج LLM؟",
+        "new": "حجب PII لنماذج LLM"
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "مكتبة محلية لحجب PII لنماذج LLM | Prompt Bites",
+        "new": "حجب PII لنماذج LLM: دليل المكتبات المحلية"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "أي مكتبة حجب محلية تستخدم لبيانات PII في مدخلات ومخرجات LLM، وكيف تكتشف PII في مخرجات النموذج، وأين يناسب LLM المحلي. دون سحابة.",
+        "new": "حجب بيانات PII لنماذج LLM على جهازك: أي مكتبة حجب تناسب بياناتك، ومتى تستخدم التعبيرات النمطية أو NER أو LLM، وكيف تفحص مخرجات النموذج."
+      },
+      {
+        "field": "ko.title",
+        "old": "LLM용 최고의 로컬 PII 마스킹 도구 또는 라이브러리는?",
+        "new": "LLM용 PII 마스킹 라이브러리"
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "LLM용 로컬 PII 마스킹 라이브러리 | Prompt Bites",
+        "new": "LLM PII 마스킹: 로컬 라이브러리 선택 가이드"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "LLM 입출력의 PII에 쓸 로컬 마스킹 라이브러리 선택법, 모델 출력에서 PII를 탐지하는 방법, 로컬 LLM의 위치를 설명합니다. 클라우드 불필요.",
+        "new": "내 하드웨어에서 하는 LLM PII 마스킹: 데이터에 맞는 마스킹 라이브러리, 정규식·NER·LLM을 쓸 때, 모델 출력을 점검하는 방법을 설명합니다."
+      }
+    ],
+    "reason": "Full refresh: verified tool facts, shorter titles, 9 locales, inbound links",
+    "queries": [
+      "redaction library",
+      "llm pii redaction",
+      "pii redaction llm"
+    ],
+    "baseline": {
+      "position": 24.4,
+      "impressions": 444,
+      "clicks": 6,
+      "ctr": 0.013513513513513514,
+      "period": "28 days to 2026-12-18 (en)"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "c2a55ee0-2bb6-4399-a13a-3af86ff2c395",
+    "slug": "/balcony-solar/balcony-solar-not-producing-power-fixes",
+    "date": "2026-12-18T12:58:25.963Z",
+    "fields": [
+      {
+        "field": "en.metaDescription",
+        "old": "Balcony solar not producing power? Step-by-step fixes in the order to check them: connection, shade, inverter status, outlet, grid shutdowns and limits.",
+        "new": "Balcony solar not producing power? Safe fixes in order: cables, shade, inverter light codes, socket and breaker, grid shutdowns, power limits and app."
+      },
+      {
+        "field": "de.title",
+        "old": "Balkonkraftwerk erzeugt keinen Strom? Häufige Ursachen und Lösungen",
+        "new": "Balkonkraftwerk liefert keinen Strom? Probleme und Lösungen"
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "Balkonkraftwerk funktioniert nicht? Anleitung zur Diagnose",
+        "new": "Balkonkraftwerk funktioniert nicht mehr? Ursachen & Hilfe"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Balkonkraftwerk erzeugt keinen Strom? Lösungen in der richtigen Prüfreihenfolge: Verbindung, Schatten, Wechselrichter, Steckdose, Netzabschaltung.",
+        "new": "Balkonkraftwerk liefert keinen Strom? Sicher prüfen: Kabel, Schatten, Wechselrichter-LED, Steckdose, Sicherung, Netzabschaltung, Drosselung und App."
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "¿Tu energía solar de balcón no genera energía? Soluciones paso a paso, en orden: conexión, sombra, inversor, toma, cortes de red y límites de potencia.",
+        "new": "¿Tu solar de balcón no produce? Revisa con seguridad: cables, sombras, luces del inversor, enchufe e interruptor, cortes de red, límites y la app."
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Energia solar de varanda não está gerando? Soluções passo a passo na ordem certa: conexão, sombra, status do inversor, tomada, quedas da rede e limites.",
+        "new": "Solar de varanda sem gerar? Verifique com segurança: cabos, sombra, luzes do inversor, tomada e disjuntor, queda da rede, limites de potência e app."
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "الطاقة الشمسية للشرفة لا تولّد طاقة؟ حلول خطوة بخطوة بترتيب الفحص: الاتصال، الظل، حالة الـ inverter، المقبس، انقطاعات الشبكة وحدود الإنتاج.",
+        "new": "منظومة الشرفة لا تنتج الكهرباء؟ افحص بأمان وبالترتيب: الكابلات والظل وأضواء العاكس والمقبس والقاطع وانقطاع الشبكة وتحديد القدرة والتطبيق."
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "バルコニー太陽光発電が発電しない時のトラブル対処ガイド",
+        "new": "ベランダ太陽光が発電しない原因と不具合の対処法まとめ"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "バルコニー太陽光発電が発電しない場合の対処法を、確認すべき順に解説します。接続、日陰、インバーターの状態、コンセント、停電時の自動停止や出力制限まで確認できます。",
+        "new": "ベランダ太陽光が発電しない原因と不具合の対処法。配線、日陰、インバーターのランプ表示、コンセントとブレーカー、系統停止、出力制限、アプリを安全に順番に確認する方法と、電気工事士に依頼すべきケースを解説します。"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "阳台光伏不发电？这份分步指南按实际检查顺序，逐一排查连接、遮挡、逆变器状态、插座，以及电网关断与功率限制等常见原因，帮你尽快找到问题所在。",
+        "new": "阳台光伏不发电？按顺序安全排查：线缆、遮挡、逆变器指示灯、插座与断路器、电网停机、功率限制和 App，并说明各类指示灯的含义，以及哪些情况需要联系持证电工处理。"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Le solaire de balcon ne produit plus d\\'électricité ? Solutions pas à pas, dans l\\'ordre : connexion, ombrage, onduleur, prise, coupures réseau et limites.",
+        "new": "Solaire de balcon sans production ? Vérifiez en sécurité : câbles, ombre, voyants de l\\'onduleur, prise, disjoncteur, coupure réseau, limites et appli."
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "베란다 태양광 작동 안 됨 문제 해결 가이드",
+        "new": "베란다 태양광 발전 안 됨? 원인과 안전한 문제 해결 가이드"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "베란다 태양광이 발전하지 않나요? 연결, 그늘, 인버터 상태, 콘센트, 계통 정전 차단과 출력 제한까지 확인할 순서대로 안내합니다.",
+        "new": "베란다 태양광이 발전하지 않습니까? 케이블, 그늘, 인버터 표시등, 콘센트와 차단기, 계통 정지, 출력 제한, 앱을 안전하게 순서대로 확인하고 전기 기술자를 불러야 하는 경우를 안내합니다."
+      }
+    ],
+    "reason": "Full refresh: electrical safety section, inverter light codes, verified manuals, 9 locales",
+    "queries": [
+      "balkonkraftwerk funktioniert nicht mehr",
+      "balkonkraftwerk liefert keinen strom"
+    ],
+    "baseline": {
+      "position": 6.43,
+      "impressions": 663,
+      "clicks": 9,
+      "ctr": 0.013574660633484163,
+      "period": "28 days to 2026-12-18 (de)"
+    },
+    "deployedAt": null
   }
 ]
