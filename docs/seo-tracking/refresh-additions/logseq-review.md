@@ -361,3 +361,18 @@
 - Table-of-contents anchor: the old one pointed to no section. Comma-only lines: items were appended to the list.
 - EN "last updated" and "checked": reworded for the edit-history validator.
 - No content section was removed.
+
+## 2026-12-18 (vs origin/main)
+- Wie nutzt man Logseq für das Wissensmanagement?
+- Die Dokumentation zur DB-Version beschreibt diese Bausteine: Für den aktuellen Tag wird automatisch eine Journalseite angelegt, Seitenverweise in [[ ]] verbinden Notizen, /todo macht aus einem Block eine Aufgabe und /Query öffnet einen Abfrage-Baukasten, der passende Blöcke sammelt. Dazu kommen Lern
+- Wo speichert Logseq die Daten, und wie sichere ich sie?
+- Laut Dokumentation zur DB-Version liegt ein Graph auf dem Desktop unter ~/logseq/graphs/GRAPH-NAME/, die Datenbank heißt db.sqlite. Automatische Backups entstehen dort im Ordner backups, die letzten 12 bleiben erhalten. Im Browser wählen Sie einen Ordner, danach wird stündlich gesichert. Manuell exp
+- 使えます。2.0.4のソースには[日本語の翻訳ファイル](https://github.com/logseq/logseq/blob/2.0.4/src/resources/dicts/ja.edn)が含まれ、設定（Settings）の言語（Language）の項目で表示言語を切り替えます。訳がどこまで揃っているかは、PromptQuorumでは確認していません（2026年12月18日確認）。
+- Logseqのデータはどこに保存され、どうバックアップしますか？
+- DB版のドキュメントによれば、デスクトップ版のグラフは ~/logseq/graphs/グラフ名/ にあり、本体はdb.sqliteです。自動バックアップはグラフのフォルダー内のbackupsに作られ、直近12件が残ります。ブラウザ版は保存先フォルダーを指定すると1時間ごとに作成します。手動では右上の三点メニューの「Export graph」から、SQLite DB、または添付ファイルを含むzipを書き出せます（2026年12月18日確認）。
+- ドキュメントによれば、ブロックで /todo と入力するか、末尾に #Task を付けるとタスクになり、Cmd-EnterでTodo、Doing、Doneを切り替えます。クエリは /Query コマンドでクエリビルダーを開いて作り、高度なクエリは /Advanced Query を使います。当日のジャーナルページは自動で作られ、[[ ]] 内に日付を表す言葉を入れて特定の日を参照できます。以前のファイル型アプリ向けの解説とは操作が異なる場合があります。
+- 가능합니다. 2.0.4 소스에는 [한국어 번역 파일](https://github.com/logseq/logseq/blob/2.0.4/src/resources/dicts/ko.edn)이 들어 있으며, 설정(Settings)의 언어(Language) 항목에서 표시 언어를 바꿉니다. 번역이 어느 정도 완성되었는지는 PromptQuorum이 확인하지 않았습니다(2026년 12월 18일 확인).
+- Logseq 데이터는 어디에 저장되며 어떻게 백업합니까?
+- DB 버전 문서에 따르면 데스크톱 그래프는 ~/logseq/graphs/그래프이름/ 에 있고 본체는 db.sqlite 파일입니다. 자동 백업은 그래프 폴더 안의 backups에 만들어지며 최근 12개가 보관됩니다. 브라우저에서는 백업 폴더를 지정하면 매시간 백업합니다. 직접 백업하려면 오른쪽 위 점 세 개 메뉴의 「Export graph」에서 SQLite DB 또는 첨부 파일을 포함한 zip을 내보냅니다(2026년 12월 18일 확인).
+- DB 버전에서 작업과 쿼리는 어떻게 사용합니까?
+- 문서에 따르면 블록에 /todo 를 입력하거나 끝에 #Task 를 붙이면 작업이 되고, Cmd-Enter로 Todo, Doing, Done 상태를 순환합니다. 쿼리는 /Query 명령으로 쿼리 빌더를 열어 만들며, 고급 쿼리에는 /Advanced Query 를 씁니다. 오늘의 저널 페이지는 자동으로 생성되고, [[ ]] 안에 날짜를 뜻하는 표현을 넣어 특정 날짜를 참조할 수 있습니다. 이전 파일 기반 앱을 기준으로 한 사용법 글과는 조작이 다를 수 있습니다.
