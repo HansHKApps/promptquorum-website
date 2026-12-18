@@ -751,6 +751,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Kann ich PixlStash kommerziell nutzen?',
             a: 'Der Code ist quelloffen, doch laut README sind die Standard-Gewichte der Gesichtserkennung nur für nichtkommerzielle Forschung bestimmt. Wechseln Sie zum Paket AuraFace und prüfen Sie die Lizenz jedes weiteren genutzten Modells. AuraFace nutzt weiterhin den Gesichtsdetektor SCRFD-10G; prüfen Sie dafür ebenfalls die Bedingungen von InsightFace.',
           },
+          {
+            q: 'Kann ich PixlStash auf Deutsch nutzen?',
+            a: 'Nur eingeschränkt. Im geprüften Repository fanden wir keine Übersetzungsdateien; die Oberfläche ist englisch. Auch die Suchmodelle [CLIP](https://huggingface.co/laion/CLIP-ViT-B-32-laion2B-s34B-b79K) und [all-MiniLM-L6-v2](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2) sind laut ihren Modellkarten auf Englisch ausgelegt. Deutsche Suchsätze können daher schlechtere Treffer liefern, probieren Sie auch englische Begriffe. Welche Sprachen die Texterkennung in Bildern beherrscht, nennen die offiziellen Seiten nicht (Stand 18. Dezember 2026, nicht selbst getestet).',
+          },
+          {
+            q: 'Zeigt PixlStash auch Prompts aus A1111 oder Forge an?',
+            a: 'Ja, laut Entwickler. Laut [README](https://github.com/pikselkroken/pixlstash#readme) zeigt der Reiter „Recipe“ bei Bildern und Videos aus ComfyUI, A1111 oder Forge Prompt, Modelle, LoRA-Stärken, Seed und Einstellungen. Beachten Sie den Export: Aus PNG-, JPEG- und WebP-Dateien werden die Generierungsdaten entfernt, sofern Sie nicht wählen, sie zu behalten (Stand 18. Dezember 2026).',
+          },
         ],
       },
       verdict: {
@@ -1528,6 +1536,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             q: 'PixlStashを商用利用できますか？',
             a: 'コードはオープンソースですが、READMEによると標準の顔認識の重みは非商用研究用です。AuraFaceパックに切り替え、使用する他のモデルのライセンスも確認してください。AuraFaceも顔検出器SCRFD-10Gを使うため、InsightFaceの利用条件も確認してください。',
+          },
+          {
+            q: 'PixlStashは日本語で使えますか？',
+            a: '日本語の入力はできます。[リリースノート](https://pixlstash.dev/whatsnew.html)は、2.1ですべての入力欄に日本語を入力できると記載しています。一方、確認したリポジトリには画面の翻訳ファイルが見当たらず、画面は英語です。また、検索に使う[CLIP](https://huggingface.co/laion/CLIP-ViT-B-32-laion2B-s34B-b79K)と[all-MiniLM-L6-v2](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2)は、モデルカードによると英語向けです。日本語で意味検索しても期待どおりに見つからない可能性があるため、英語の語句でも試してください。画像内の日本語の読み取り対応は、公式ページに記載がありません（2026年12月18日確認、実機テストなし）。',
+          },
+          {
+            q: 'A1111やForgeで作った画像のプロンプトも確認できますか？',
+            a: 'はい、開発者によると可能です。[README](https://github.com/pikselkroken/pixlstash#readme)は、ComfyUI、A1111、Forgeで作った画像と動画の「Recipe」タブに、プロンプト、モデル、LoRAの強度、シード、設定が表示されると説明しています。書き出し時は注意が必要です。PNG、JPEG、WebPからは、残す設定を選ばない限り生成データが取り除かれます（2026年12月18日確認）。',
           },
         ],
       },
@@ -3473,6 +3489,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             q: 'PixlStash를 상업적으로 사용할 수 있습니까?',
             a: '코드는 오픈 소스이지만 README에 따르면 기본 얼굴 인식 가중치는 비상업 연구용입니다. AuraFace 팩으로 바꾸고 사용하는 다른 모델의 라이선스도 확인하십시오. AuraFace도 SCRFD-10G 얼굴 검출기를 사용하므로 InsightFace 이용 조건도 확인하십시오.',
+          },
+          {
+            q: 'PixlStash를 한국어로 사용할 수 있습니까?',
+            a: '한국어 입력은 가능합니다. [릴리스 노트](https://pixlstash.dev/whatsnew.html)에 따르면 2.1에서는 모든 입력란에 한국어를 입력할 수 있습니다. 다만 확인한 저장소에는 화면 번역 파일이 없었으며 화면은 영어입니다. 또한 검색에 쓰는 [CLIP](https://huggingface.co/laion/CLIP-ViT-B-32-laion2B-s34B-b79K)와 [all-MiniLM-L6-v2](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2)는 모델 카드 기준으로 영어용 모델입니다. 한국어 시맨틱 검색은 기대한 결과가 나오지 않을 수 있으므로 영어 검색어로도 시험해 보십시오. 이미지 속 한글 인식 지원 여부는 공식 페이지에 나와 있지 않습니다(2026년 12월 18일 확인, 실사용 테스트 없음).',
+          },
+          {
+            q: 'A1111이나 Forge로 만든 이미지의 프롬프트도 확인할 수 있습니까?',
+            a: '개발자에 따르면 가능합니다. [README](https://github.com/pikselkroken/pixlstash#readme)는 ComfyUI, A1111, Forge로 만든 이미지와 동영상의 Recipe 탭에 프롬프트, 모델, LoRA 강도, 시드, 설정이 표시된다고 설명합니다. 내보낼 때는 주의하십시오. 유지하도록 선택하지 않으면 PNG, JPEG, WebP 파일에서 생성 데이터가 제거됩니다(2026년 12월 18일 확인).',
           },
         ],
       },

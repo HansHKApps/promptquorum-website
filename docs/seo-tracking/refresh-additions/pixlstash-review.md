@@ -965,3 +965,16 @@ Every removed line was read in all 9 locales. The blocks share one layout, so a 
 ## Review fixes (2026-12-18, independent review p24)
 
 Added text, all 9 locales: a SCRFD-10G / InsightFace terms sentence in the commercial-use FAQ answer; "This is not legal advice" in the face-data paragraph. Wording fixes: ES and PT lead answer now names the review (not the version) as based on the site and repository; FR "serveur sans interface" became "serveur sans fenêtre de bureau". No removed fact.
+
+## 2026-12-18 (vs origin/main)
+- Kann ich PixlStash auf Deutsch nutzen?
+- Nur eingeschränkt. Im geprüften Repository fanden wir keine Übersetzungsdateien; die Oberfläche ist englisch. Auch die Suchmodelle [CLIP](https://huggingface.co/laion/CLIP-ViT-B-32-laion2B-s34B-b79K) und [all-MiniLM-L6-v2](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2) sind laut ihre
+- Zeigt PixlStash auch Prompts aus A1111 oder Forge an?
+- Ja, laut Entwickler. Laut [README](https://github.com/pikselkroken/pixlstash#readme) zeigt der Reiter „Recipe“ bei Bildern und Videos aus ComfyUI, A1111 oder Forge Prompt, Modelle, LoRA-Stärken, Seed und Einstellungen. Beachten Sie den Export: Aus PNG-, JPEG- und WebP-Dateien werden die Generierungs
+- 日本語の入力はできます。[リリースノート](https://pixlstash.dev/whatsnew.html)は、2.1ですべての入力欄に日本語を入力できると記載しています。一方、確認したリポジトリには画面の翻訳ファイルが見当たらず、画面は英語です。また、検索に使う[CLIP](https://huggingface.co/laion/CLIP-ViT-B-32-laion2B-s34B-b79K)と[all-MiniLM-L6-v2](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2)は、モデルカードによると英語
+- A1111やForgeで作った画像のプロンプトも確認できますか？
+- はい、開発者によると可能です。[README](https://github.com/pikselkroken/pixlstash#readme)は、ComfyUI、A1111、Forgeで作った画像と動画の「Recipe」タブに、プロンプト、モデル、LoRAの強度、シード、設定が表示されると説明しています。書き出し時は注意が必要です。PNG、JPEG、WebPからは、残す設定を選ばない限り生成データが取り除かれます（2026年12月18日確認）。
+- PixlStash를 한국어로 사용할 수 있습니까?
+- 한국어 입력은 가능합니다. [릴리스 노트](https://pixlstash.dev/whatsnew.html)에 따르면 2.1에서는 모든 입력란에 한국어를 입력할 수 있습니다. 다만 확인한 저장소에는 화면 번역 파일이 없었으며 화면은 영어입니다. 또한 검색에 쓰는 [CLIP](https://huggingface.co/laion/CLIP-ViT-B-32-laion2B-s34B-b79K)와 [all-MiniLM-L6-v2](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2)는 
+- A1111이나 Forge로 만든 이미지의 프롬프트도 확인할 수 있습니까?
+- 개발자에 따르면 가능합니다. [README](https://github.com/pikselkroken/pixlstash#readme)는 ComfyUI, A1111, Forge로 만든 이미지와 동영상의 Recipe 탭에 프롬프트, 모델, LoRA 강도, 시드, 설정이 표시된다고 설명합니다. 내보낼 때는 주의하십시오. 유지하도록 선택하지 않으면 PNG, JPEG, WebP 파일에서 생성 데이터가 제거됩니다(2026년 12월 18일 확인).
