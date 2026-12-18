@@ -23,6 +23,8 @@ const ALL = [
   ['best-windows-laptop-local-llm-under-1500', 'best-windows-laptop-local-llm-under-1500-overview-hero', 'prompt-bites'],
   ['best-vpn-for-ai-development-china-2026', 'best-vpn-for-ai-development-china-2026-overview-hero', 'prompt-bites'],
   ['best-vpn-downloading-ai-models', 'best-vpn-downloading-ai-models-overview-hero', 'prompt-bites'],
+  // 2026-12-18 refresh: old hero carried an unsupported Groq speed claim.
+  ['best-open-source-alternatives-to-chatgpt-plus', 'best-open-source-alternatives-to-chatgpt-plus-overview-hero', 'prompt-bites'],
 ]
 // Optional slugs as arguments limit the run.
 const PAGES = process.argv.length > 2 ? ALL.filter(([s]) => process.argv.includes(s)) : ALL
