@@ -107486,5 +107486,30 @@
       "period": "all locales 28d 2026-11-21 to 2026-12-18"
     },
     "deployedAt": null
+  },
+  {
+    "id": "bc6ca9c2-74d5-4157-b643-f02dcee17bd6",
+    "slug": "/power-local-llm/home-assistant-assist-review",
+    "date": "2026-12-18T08:56:18.911Z",
+    "fields": [
+      {
+        "field": "ja.metaDescription",
+        "old": "Home Assistant Assistのレビュー。WhisperとPiperでローカル動作し、OllamaのLLMエージェントも使える内蔵音声アシスタントを解説。ドキュメントに基づく内容です。",
+        "new": "Home Assistant Assistをドキュメントから検証。WhisperとPiperによるローカル音声操作、Ollama連携、Home Assistant Cloud（現Link）の料金を整理します。"
+      }
+    ],
+    "reason": "Full refresh: FR/JA meta mention Cloud/Link price",
+    "queries": [
+      "home assistant cloud prix",
+      "home assistant cloud 料金"
+    ],
+    "baseline": {
+      "position": 7.5,
+      "impressions": 492,
+      "clicks": 11,
+      "ctr": 0.022357723577235773,
+      "period": "fr+ja 28d 2026-11-21 to 2026-12-18"
+    },
+    "deployedAt": null
   }
 ]
