@@ -2,13 +2,15 @@
 // Slug: mylio-photos-review
 // Companion to: excire-foto-review, ente-photos-review, immich-review, photoprism-review
 // Sources (all read 2026-10-30, no hands-on testing): mylio.com (home, download, sign-up pages), support.mylio.com (change log and release notes, version 24 release notes),
-// the Mylio privacy policy (mylio.com/privacy, "last revised on, and effective as of, 14 May 2018"), the US/DE/ES/FR/JP/KR/BR App Store listings (id908787435), the 2023 version 24 launch release
+// the Mylio privacy policy (mylio.com/privacy, revision line dated 14 May 2018), the US/DE/ES/FR/JP/KR/BR App Store listings (id908787435), the 2023 version 24 launch release
 // (news.mylio.com) and the 2024 price announcement (inspire.mylio.com). The request came from the site owner (link from localhosted.com), not from Mylio: no maker comment, no founder-review badge.
 // Last upstream update 2026-10-08 (Windows and Android build 7905; macOS/iOS 7904 on 2026-10-06) = 22 days before 2026-10-30 => stale warning OFF.
 // Prices: App Store "Mylio Premium" per storefront, never converted: US $25.00 / $239.99, DE/ES/FR 29,00 EUR / 249,99 EUR, JP 4,000 / 40,000 yen, KR 33,000 / 349,000 won, BR R$ 129,90 / R$ 1.199,90.
 // EN/ZH/AR use the US storefront (USD). Mylio's sign-up page prices ($25/$240 Individual, $40/$384 Duo, $50/$480 Family) name no currency and appear only in EN.
 // Locality is NOT verified: "every one of our AI tools runs exclusively on your local devices" (App Store) and "run AI locally, no internet needed" (home page) are vendor statements;
 // the Learn Panel "GPT-powered chat" (v24.0 notes) has no stated location; a third-party claim that search is "powered by Gemini" was not found on any Mylio page and is NOT used.
+// Refresh 2026-12-18: re-read mylio.com sign-up page, support.mylio.com (change log: newest build still 24.8 - 7905 of 2026-10-08; minimum-system-requirements, faq, storage), manual.mylio.com (install topic, version 24.3),
+// news.mylio.com free-version announcement, US App Store listing (24.8.7904, $25.00 / $239.99) and the privacy policy (still revised 14 May 2018). Last upstream update 2026-10-08 = 71 days before 2026-12-18 => stale warning OFF.
 // Not read: the Google Play listing (WebFetch cannot load it), so Android prices and the Play data-safety label are not covered. No affiliate links.
 
 import type { Language } from '@/lib/blog/blogContent'
@@ -19,13 +21,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-30',
-    dateModified: '2026-10-30',
-    next_refresh_due: '2027-04-30',
+    dateModified: '2026-12-18',
+    next_refresh_due: '2027-06-18',
     theme: 'Image & Video Generation',
     heroImage: '/images/mylio-photos-review-hero-en.webp',
     title: 'Mylio Photos Review: Multi-Device Photo Library with On-Device AI Search',
     seoTitle: 'Mylio Photos Review: Multi-Device Photo App, AI Search',
-    intro: 'Mylio Photos is a closed-source photo, video and document library for Windows, macOS, iOS and Android that syncs your files between your own devices and, according to Mylio, runs its AI tools (SmartTag search, face recognition and text recognition) on those devices. It is free to download and sold as a subscription, with optional encrypted cloud storage. This review reflects Mylio\'s website, release notes, App Store listing and privacy policy as checked on 30 October 2026; the current release is version 24.8.',
+    intro: 'Mylio Photos is a closed-source photo, video and document library for Windows, macOS, iOS and Android that syncs your files between your own devices and, according to Mylio, runs its AI tools (SmartTag search, face recognition and text recognition) on those devices. It is free to download and sold as a subscription, with optional encrypted cloud storage. This review reflects Mylio\'s website, release notes, App Store listing and privacy policy; the current release is version 24.8.',
     metaDescription: 'Mylio Photos review: closed-source photo library for Windows, Mac, iPhone and Android. Mylio says its AI search and face scanning run on your devices.',
     twitterDescription: 'Mylio Photos review: a multi-device photo library whose AI search, face and text recognition run on your devices, per Mylio. Plans, data flow, and what could not be verified.',
     audience: 'People with photos spread across phones, computers and drives who want one synced library with AI search, and who need to know what the sources confirm about where the AI runs, what the plans cost and what leaves the device.',
@@ -35,6 +37,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     primaryTerm: 'mylio photos review',
     targetKeywords: [
       'mylio photos review',
+      'is mylio photos free',
+      'mylio photos cost',
       'mylio photos 24.8',
       'photo library app with offline ai search',
       'photo manager face recognition on device',
@@ -43,7 +47,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: '**Mylio Photos is a closed-source photo library for Windows, macOS, iOS and Android that, according to Mylio, runs its AI tools (SmartTag search, face recognition and text recognition) on your own devices.** Version 24.8 was last updated on 8 October 2026. It is free to download and sold as a subscription, and Mylio does not say where its in-app help chatbot runs.',
+    leadAnswerBlock: '**Mylio Photos is a closed-source photo library for Windows, macOS, iOS and Android whose AI search and face recognition run, according to Mylio, on your own devices.** The download is free, paid plans are subscriptions, and Mylio does not say where its help chatbot runs.',
     quickAnswerTop: {
       en: {
         question: 'Does Mylio Photos run its AI on your own devices?',
@@ -55,7 +59,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Version 24.8: Windows and Android build 7905 on 8 October 2026, macOS and iOS build 7904 on 6 October 2026.',
           'Not tested by PromptQuorum: search quality, face accuracy and OCR results are unassessed.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -87,7 +91,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: 'plain-terms',
-            text: 'You install it on each device, sign in so they can sync, and let it scan your photos once; Mylio says nothing is sent to its servers for AI, though cloud storage and shared albums are optional features that do use them.',
+            text: 'You install it on each device, sign in so they can sync, and let it scan your photos once; Mylio says its AI tools run on your devices, though cloud storage and shared albums are optional features that do use them.',
           },
         ],
         items: [
@@ -100,7 +104,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'This review is based on Mylio\'s website, release notes, App Store listing and privacy policy, checked on 30 October 2026. PromptQuorum has not installed Mylio Photos, so search quality, speed and face accuracy are not assessed.',
+            text: 'This review is based on Mylio\'s website, release notes, App Store listing and privacy policy. PromptQuorum has not installed Mylio Photos, so search quality, speed and face accuracy are not assessed.',
           },
           {
             type: 'note',
@@ -153,15 +157,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'How to get it': '[Mylio privacy policy](https://mylio.com/privacy/): last revised on 14 May 2018',
           },
           { Option: 'Source code', 'How to get it': 'None: proprietary software' },
+          { 'Option': 'Per-user prices', 'How to get it': '[Sign-up page](https://mylio.com/signup-personal/): $25 monthly, $240 yearly or $360 for two years, currency not named' },
         ],
-        note: 'Version reviewed: Mylio Photos 24.8 (macOS and iOS build 7904, Windows and Android build 7905). The US App Store lists Mylio Premium at $25.00 a month or $239.99 a year. Mylio\'s sign-up page shows Individual at $25 a month or $240 a year, Duo at $40 or $384 and Family at $50 or $480, without naming the currency; an older Mylio announcement (2024) lists Mylio Photos+ at $119.99 a year, so confirm the current price at checkout.',
+        note: 'Version reviewed: Mylio Photos 24.8 (macOS and iOS build 7904, Windows and Android build 7905). The US App Store lists Mylio Premium at $25.00 a month or $239.99 a year. Mylio\'s sign-up page shows Individual at $25 a month or $240 a year, Duo at $40 or $384 and Family at $50 or $480, without naming the currency; an older Mylio announcement (2024) lists Mylio Photos+ at $119.99 a year, so confirm the current price at checkout. Mylio\'s announcement of the free version lists device syncing under the paid Mylio Photos+.',
       },
       requirements: {
         id: 'requirements',
         itemHeadings: true,
         title: 'Requirements',
         content: [
-          '**Mylio publishes no hardware minimums; the sources give operating-system support and the iOS requirement only.**',
+          '**Mylio\'s support site lists minimum operating-system versions, and a manual page for version 24.3 lists RAM, GPU and disk figures.**',
         ],
         columns: ['Item', 'What the sources say'],
         rows: [
@@ -171,7 +176,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Item: 'Minimum versions',
-            'What the sources say': 'The download page lists no minimum Windows, macOS or Android version',
+            'What the sources say': 'The download page lists no minimum version; Mylio\'s support page lists Windows 10 version 21H2 or later (64-bit) or Windows 11, macOS 11, iOS 16 and Android 11 (64-bit), while the US App Store listing shows iOS 13.0',
           },
           { Item: 'App size', 'What the sources say': 'The iOS app is 202.8 MB (US App Store listing)' },
           {
@@ -180,11 +185,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Item: 'Memory, GPU, disk',
-            'What the sources say': 'No RAM, GPU or disk requirement is published in the sources read',
+            'What the sources say': 'The version 24.3 manual lists 8 GB of RAM (16 GB or more recommended) and 64 GB of free disk space for the app, plus a DirectX 12 GPU with 4 GB of GPU memory on Windows; Mylio\'s storage page says the 64 GB is for the app and its working files, not the library',
           },
           { Item: 'Languages', 'What the sources say': 'The App Store listing shows English only' },
         ],
-        note: 'These details come from Mylio\'s download page and the US App Store listing; PromptQuorum did not measure indexing time or memory use.',
+        note: 'These details come from Mylio\'s download page, support pages, a manual page for version 24.3 and the US App Store listing; PromptQuorum did not measure indexing time or memory use.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -224,6 +229,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Organising.** Albums, ratings, categories, Spaces and workflows; the release notes say Family, Work and Custom Spaces need a paid plan or trial.',
           '**Editing and cameras.** Basic editing tools such as AutoTone and Levels, plus RAW and DNG support; version 24.8 added Sony camera support.',
           '**Sharing.** Shared Albums and shareable links.',
+          '**Backup.** Mylio describes a Vault as a device that holds your complete, full-resolution library; its support pages suggest at least one Vault and a second for redundancy, with an external hard drive as the common starting point. For drive size, Mylio suggests 2-4 TB for a family archive of 10,000 to 50,000 images and 4-8 TB for mixed RAW and JPEG.',
+          '**Duplicates.** Mylio\'s FAQ says Mylio Photos+ can find and remove duplicate photos.',
+          '**Browsing.** Mylio\'s plans page names LifeCalendar (photos by year, month or event), a Map view for trip photos and SpaceSaver, which it says keeps a large library reachable on a phone or tablet without filling its storage.',
         ],
         note: 'Release notes list the Mylio Drive+ and SecureCloud storage options separately from the AI features; they are paid extras.',
       },
@@ -246,7 +254,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'Data Flow and Privacy',
         content: [
-          '**According to the sources, three things reach Mylio\'s servers or other parties, and none of them is AI processing.** Devices sync through a Mylio account. Mylio Drive+, an optional paid feature, stores optimised copies of your files on servers powered by Backblaze, encrypted so that only devices signed in to your account can read them (version 24.4 notes). Shared Albums and shareable links publish the photos you pick on web pages that Mylio hosts (2023 launch release).',
+          '**According to the sources, three things reach Mylio\'s servers or other parties, and none is described as AI processing.** Where the help chat runs is not stated. Devices sync through a Mylio account. Mylio Drive+, an optional paid feature, stores optimised copies of your files on servers powered by Backblaze, encrypted so that only devices signed in to your account can read them (version 24.4 notes). Shared Albums and shareable links publish the photos you pick on web pages that Mylio hosts (2023 launch release).',
           'The privacy policy says it was last revised on 14 May 2018. It lists account details, your content and its metadata, usage data and device identifiers, says information may be stored and processed in the United States or other countries, and does not mention AI, face recognition or on-device processing. The US App Store privacy label lists name, device ID, user ID and crash data as linked to you, for analytics and app functionality.',
         ],
         callouts: [
@@ -271,9 +279,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**AI location.** Every on-device statement is Mylio\'s own; where the Learn Panel chatbot runs and what it sends is not stated, and the privacy policy does not cover AI.',
           '**AI quality.** Search relevance, face accuracy and text recognition were not tested.',
-          '**Free plan.** The release notes refer to a free plan, but the current sign-up page lists paid plans with a free trial and does not say what stays free.',
+          '**Free plan.** Mylio\'s FAQ and its announcement of the free version describe a free app, but the current sign-up page lists only paid plans with a free trial, so what stays free today is not confirmed.',
           '**Price.** The sign-up page does not name its currency, storefront prices differ, and older Mylio posts list lower figures.',
-          '**Minimums.** No minimum operating-system version for Windows, macOS or Android, and no RAM or storage requirement, is published in the sources read.',
+          '**Minimums.** The RAM, GPU and disk figures come from a manual page for version 24.3 rather than the current release, and the App Store and the support page list different iOS minimums.',
           '**Google Play.** The Play listing could not be read, so its data-safety label and Android prices are not covered.',
         ],
       },
@@ -326,16 +334,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             a: 'Mylio\'s home page says you can "run AI locally, no internet needed" and search "even offline"; it lists no exceptions, and sign-in, sync and the help chat naturally need a connection.',
           },
           {
-            q: 'How much does Mylio Photos cost?',
-            a: 'It is free to download and the paid plans are subscriptions; see the Get It note for storefront prices. Mylio\'s sign-up page also shows a 30-day money-back guarantee.',
+            q: 'Mylio Photos pricing: is it free, and what does it cost?',
+            a: 'Partly, according to Mylio. Its FAQ says the free Mylio Photos application works with the built-in storage on your device and any directly attached hard drives, and its announcement of the free version mentions no device or photo limit, while Mylio Photos+ adds device syncing, Protection Vaults, Photo DeDupe and Secure Sharing. The current sign-up page lists only paid plans, so confirm what stays free before relying on it. The paid plans are subscriptions (storefront prices are in the Get It note), and Mylio\'s sign-up page shows a 30-day money-back guarantee.',
           },
           {
             q: 'Can I try it before paying?',
-            a: 'Yes: the sign-up page offers a "Free Trial + Gift" and says you will not be charged today. The length of the trial is not stated.',
+            a: 'Yes: the sign-up page offers a "Free Trial + Gift" and says you will not be charged today. Mylio\'s FAQ says you can try all Mylio Photos+ benefits for 14 days; the sign-up page itself does not state a length, so confirm it at checkout.',
           },
           {
             q: 'Does Mylio send my photos to the cloud?',
-            a: 'Not for AI, per Mylio. Optional Mylio Drive+ storage and Shared Albums do store or publish files on servers, as described under Data Flow and Privacy.',
+            a: 'Mylio says its AI tools run on your devices; where the help chat runs is not stated. Optional Mylio Drive+ storage and Shared Albums do store or publish files on servers, as described under Data Flow and Privacy.',
           },
           {
             q: 'Is the project still maintained?',
@@ -352,15 +360,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Sources',
         items: [
-          '[Mylio Photos home page](https://mylio.com/) — platforms, plans and AI feature descriptions, checked 30 October 2026.',
-          '[Mylio download page](https://mylio.com/download/) — installers and store links, checked 30 October 2026.',
-          '[Mylio sign-up page](https://mylio.com/signup-personal/) — plans and prices, checked 30 October 2026.',
-          '[Mylio change log and release notes](https://support.mylio.com/change-log-and-release-notes) — versions 24.7 and 24.8 with build dates, checked 30 October 2026.',
-          '[Mylio version 24 release notes](https://support.mylio.com/version-24-release-notes) — Dynamic Search, face scanning, Learn Panel chat and Mylio Drive+, checked 30 October 2026.',
+          '[Mylio Photos home page](https://mylio.com/) — platforms, plans and AI feature descriptions.',
+          '[Mylio download page](https://mylio.com/download/) — installers and store links.',
+          '[Mylio sign-up page](https://mylio.com/signup-personal/) — plans and prices.',
+          '[Mylio change log and release notes](https://support.mylio.com/change-log-and-release-notes) — versions 24.7 and 24.8 with build dates.',
+          '[Mylio version 24 release notes](https://support.mylio.com/version-24-release-notes) — Dynamic Search, face scanning, Learn Panel chat and Mylio Drive+.',
           '[Mylio privacy policy](https://mylio.com/privacy/) — data collected and processing locations, revised 14 May 2018.',
-          '[Mylio Photos on the US App Store](https://apps.apple.com/us/app/mylio-photos/id908787435) — version 24.8.7904, in-app purchases, AI statement and privacy label, checked 30 October 2026.',
+          '[Mylio Photos on the US App Store](https://apps.apple.com/us/app/mylio-photos/id908787435) — version 24.8.7904, in-app purchases, AI statement and privacy label.',
           '[Mylio version 24 launch release](https://news.mylio.com/mylio-photos-new-version-to-solve-digital-clutter-privacy-concerns/) — SmartTags, local search index and Shared Albums, published 30 August 2023.',
           '[Mylio price announcement](https://inspire.mylio.com/important-announcement-mylio-photos-price-increase/) — 2024 Mylio Photos+ prices.',
+          '[Mylio minimum system requirements](https://support.mylio.com/minimum-system-requirements) — supported operating-system versions.',
+          '[Mylio manual: install Mylio Photos](https://manual.mylio.com/topic/install-mylio-photos) — RAM, GPU and disk figures, shown for version 24.3.',
+          '[Mylio support FAQ](https://support.mylio.com/faq) — free application, Mylio Photos+ trial and duplicate finder.',
+          '[Mylio announcement of the free version](https://news.mylio.com/announcing-free-mylio-photos-software-without-file-limits-and-improved-mylio-photos-subscription/) — free version and Mylio Photos+ features.',
+          '[Mylio storage guidance](https://support.mylio.com/how-much-storage-do-i-need-for-mylio-photos) — drive sizes and Vaults.',
+          '[Mylio plans page](https://mylio.com/plans/) — LifeCalendar, Map view and SpaceSaver descriptions.',
         ],
       },
       relatedReading: {
@@ -382,7 +396,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/power-local-llm/mylio-photos-review',
       inLanguage: 'en',
       datePublished: '2026-10-30',
-      dateModified: '2026-10-30',
+      dateModified: '2026-12-18',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Beginner',
@@ -432,13 +446,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-30',
-    dateModified: '2026-10-30',
-    next_refresh_due: '2027-04-30',
+    dateModified: '2026-12-18',
+    next_refresh_due: '2027-06-18',
     theme: 'Image & Video Generation',
     heroImage: '/images/mylio-photos-review-hero-de.webp',
     title: 'Mylio-Photos-Rezension: Foto-Bibliothek für mehrere Geräte mit KI-Suche auf dem Gerät',
     seoTitle: 'Mylio-Photos-Rezension: Foto-App für mehrere Geräte, KI',
-    intro: 'Mylio Photos ist eine nicht quelloffene Bibliothek für Fotos, Videos und Dokumente auf Windows, macOS, iOS und Android, die Ihre Dateien zwischen Ihren eigenen Geräten synchronisiert und ihre KI-Werkzeuge (SmartTag-Suche, Gesichtserkennung und Texterkennung) laut Mylio auf diesen Geräten ausführt. Der Download ist kostenlos, bezahlte Tarife laufen als Abonnement, dazu gibt es optionalen verschlüsselten Cloud-Speicher. Diese Rezension gibt Website, Versionshinweise, App-Store-Eintrag und Datenschutzerklärung von Mylio so wieder, wie sie am 30. Oktober 2026 geprüft wurden; aktuell ist Version 24.8.',
+    intro: 'Mylio Photos ist eine nicht quelloffene Bibliothek für Fotos, Videos und Dokumente auf Windows, macOS, iOS und Android, die Ihre Dateien zwischen Ihren eigenen Geräten synchronisiert und ihre KI-Werkzeuge (SmartTag-Suche, Gesichtserkennung und Texterkennung) laut Mylio auf diesen Geräten ausführt. Der Download ist kostenlos, bezahlte Tarife laufen als Abonnement, dazu gibt es optionalen verschlüsselten Cloud-Speicher. Diese Rezension gibt Website, Versionshinweise, App-Store-Eintrag und Datenschutzerklärung von Mylio wieder; aktuell ist Version 24.8.',
     metaDescription: 'Mylio-Photos-Rezension: Foto-Bibliothek für Windows, Mac, iPhone und Android. Laut Mylio laufen KI-Suche und Gesichtserkennung auf Ihren Geräten.',
     twitterDescription: 'Mylio-Photos-Rezension: eine Foto-Bibliothek für mehrere Geräte, deren KI-Suche, Gesichts- und Texterkennung laut Mylio auf Ihren Geräten laufen. Tarife, Datenfluss und was sich nicht prüfen ließ.',
     audience: 'Menschen mit Fotos auf Handys, Computern und Laufwerken, die eine synchronisierte Bibliothek mit KI-Suche wollen und wissen müssen, was die Quellen dazu bestätigen, wo die KI läuft, was die Tarife kosten und was das Gerät verlässt.',
@@ -448,6 +462,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     primaryTerm: 'mylio photos rezension',
     targetKeywords: [
       'mylio photos rezension',
+      'mylio photos kostenlos',
+      'mylio photos plus',
       'mylio photos 24.8',
       'foto bibliothek app ki suche offline',
       'fotos verwalten gesichtserkennung auf dem gerät',
@@ -456,7 +472,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: '**Mylio Photos ist eine nicht quelloffene Foto-Bibliothek für Windows, macOS, iOS und Android, die ihre KI-Werkzeuge (SmartTag-Suche, Gesichtserkennung und Texterkennung) laut Mylio auf Ihren eigenen Geräten ausführt.** Version 24.8 wurde zuletzt am 8. Oktober 2026 aktualisiert. Der Download ist kostenlos, bezahlte Tarife laufen als Abonnement, und Mylio sagt nicht, wo der Hilfe-Chatbot in der App läuft.',
+    leadAnswerBlock: '**Mylio Photos ist eine nicht quelloffene Foto-Bibliothek für Windows, macOS, iOS und Android, deren KI-Suche und Gesichtserkennung laut Mylio auf Ihren eigenen Geräten laufen.** Der Download ist kostenlos, Bezahltarife sind Abos, und Mylio nennt nicht, wo der Hilfe-Chatbot läuft.',
     quickAnswerTop: {
       de: {
         question: 'Führt Mylio Photos seine KI auf Ihren eigenen Geräten aus?',
@@ -468,7 +484,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Version 24.8: Build 7905 für Windows und Android am 8. Oktober 2026, Build 7904 für macOS und iOS am 6. Oktober 2026.',
           'Von PromptQuorum nicht getestet: Suchqualität, Gesichtsgenauigkeit und Texterkennung sind nicht bewertet.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -500,7 +516,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: 'plain-terms',
-            text: 'Sie installieren die App auf jedem Gerät, melden sich an, damit die Geräte synchronisieren, und lassen Ihre Fotos einmal scannen; laut Mylio wird dafür nichts an seine Server gesendet, Cloud-Speicher und geteilte Alben sind aber optionale Funktionen, die Server nutzen.',
+            text: 'Sie installieren die App auf jedem Gerät, melden sich an, damit die Geräte synchronisieren, und lassen Ihre Fotos einmal scannen; laut Mylio laufen seine KI-Werkzeuge auf Ihren Geräten, Cloud-Speicher und geteilte Alben sind aber optionale Funktionen, die Server nutzen.',
           },
         ],
         items: [
@@ -513,7 +529,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'Diese Rezension beruht auf Website, Versionshinweisen, App-Store-Eintrag und Datenschutzerklärung von Mylio, geprüft am 30. Oktober 2026. PromptQuorum hat Mylio Photos nicht installiert; Suchqualität, Geschwindigkeit und Gesichtsgenauigkeit sind daher nicht bewertet.',
+            text: 'Diese Rezension beruht auf Website, Versionshinweisen, App-Store-Eintrag und Datenschutzerklärung von Mylio. PromptQuorum hat Mylio Photos nicht installiert; Suchqualität, Geschwindigkeit und Gesichtsgenauigkeit sind daher nicht bewertet.',
           },
           {
             type: 'note',
@@ -566,15 +582,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'So erhalten Sie es': '[Mylio-Datenschutzerklärung](https://mylio.com/privacy/): zuletzt am 14. Mai 2018 überarbeitet',
           },
           { Option: 'Quellcode', 'So erhalten Sie es': 'Keiner: proprietäre Software' },
+          { 'Option': 'Preise pro Nutzer', 'So erhalten Sie es': '[Anmeldeseite](https://mylio.com/signup-personal/): 25 $ monatlich, 240 $ jährlich oder 360 $ für zwei Jahre, Währung nicht genannt' },
         ],
-        note: 'Geprüfte Version: Mylio Photos 24.8 (Build 7904 für macOS und iOS, Build 7905 für Windows und Android). Der deutsche App Store nennt Mylio Premium mit 29,00 € im Monat oder 249,99 € im Jahr. Mylios Anmeldeseite nennt Preise in Dollar, ohne die Währung zu bezeichnen, und eine ältere Mylio-Ankündigung (2024) nennt Mylio Photos+ für 119,99 $ im Jahr; prüfen Sie den aktuellen Preis daher an der Kasse.',
+        note: 'Geprüfte Version: Mylio Photos 24.8 (Build 7904 für macOS und iOS, Build 7905 für Windows und Android). Der deutsche App Store nennt Mylio Premium mit 29,00 € im Monat oder 249,99 € im Jahr. Mylios Anmeldeseite nennt Preise in Dollar, ohne die Währung zu bezeichnen, und eine ältere Mylio-Ankündigung (2024) nennt Mylio Photos+ für 119,99 $ im Jahr; prüfen Sie den aktuellen Preis daher an der Kasse. Die Ankündigung der kostenlosen Version führt die Geräte-Synchronisierung unter dem kostenpflichtigen Mylio Photos+.',
       },
       requirements: {
         id: 'requirements',
         itemHeadings: true,
         title: 'Anforderungen',
         content: [
-          '**Mylio veröffentlicht keine Hardware-Mindestanforderungen; die Quellen nennen nur die unterstützten Betriebssysteme und die iOS-Voraussetzung.**',
+          '**Mylios Support-Seite nennt Mindestversionen der Betriebssysteme, und eine Handbuchseite zu Version 24.3 nennt Werte für RAM, GPU und Speicherplatz.**',
         ],
         columns: ['Punkt', 'Was die Quellen sagen'],
         rows: [
@@ -584,7 +601,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Punkt: 'Mindestversionen',
-            'Was die Quellen sagen': 'Die Download-Seite nennt keine Mindestversion für Windows, macOS oder Android',
+            'Was die Quellen sagen': 'Die Download-Seite nennt keine Mindestversion; Mylios Support-Seite nennt Windows 10 Version 21H2 oder neuer (64 Bit) oder Windows 11, macOS 11, iOS 16 und Android 11 (64 Bit), der US-App-Store-Eintrag dagegen iOS 13.0',
           },
           { Punkt: 'App-Größe', 'Was die Quellen sagen': 'Die iOS-App ist 202,8 MB groß (US-App-Store-Eintrag)' },
           {
@@ -593,11 +610,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Punkt: 'Speicher, GPU, Festplatte',
-            'Was die Quellen sagen': 'Die gelesenen Quellen nennen keine Anforderung an RAM, GPU oder Speicherplatz',
+            'Was die Quellen sagen': 'Das Handbuch zu Version 24.3 nennt 8 GB RAM (16 GB oder mehr empfohlen) und 64 GB freien Speicherplatz für die App, unter Windows zudem eine DirectX-12-GPU mit 4 GB GPU-Speicher; laut Mylios Speicherseite gelten die 64 GB für die App und ihre Arbeitsdateien, nicht für die Bibliothek',
           },
           { Punkt: 'Sprachen', 'Was die Quellen sagen': 'Der App-Store-Eintrag zeigt nur Englisch' },
         ],
-        note: 'Diese Angaben stammen von Mylios Download-Seite und dem US-App-Store-Eintrag; PromptQuorum hat weder Indexierungszeit noch Speicherverbrauch gemessen.',
+        note: 'Diese Angaben stammen von Mylios Download-Seite, den Support-Seiten, einer Handbuchseite zu Version 24.3 und dem US-App-Store-Eintrag; PromptQuorum hat weder Indexierungszeit noch Speicherverbrauch gemessen.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -637,6 +654,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Ordnen.** Alben, Bewertungen, Kategorien, Spaces und Workflows; laut Versionshinweisen brauchen Family-, Work- und Custom-Spaces einen bezahlten Tarif oder die Testphase.',
           '**Bearbeiten und Kameras.** Einfache Bearbeitungswerkzeuge wie AutoTone und Levels sowie RAW- und DNG-Unterstützung; Version 24.8 ergänzte Sony-Kameras.',
           '**Teilen.** Shared Albums und teilbare Links.',
+          '**Sicherung.** Mylio beschreibt einen Vault als Gerät, das Ihre vollständige Bibliothek in voller Auflösung enthält; die Support-Seiten empfehlen mindestens einen Vault und einen zweiten zur Redundanz, als üblichen Einstieg eine externe Festplatte. Zur Laufwerksgröße nennt Mylio 2 bis 4 TB für ein Familienarchiv mit 10.000 bis 50.000 Bildern und 4 bis 8 TB für gemischte RAW- und JPEG-Bestände.',
+          '**Duplikate.** Laut Mylios FAQ kann Mylio Photos+ doppelte Fotos finden und entfernen.',
+          '**Durchsuchen.** Mylios Tarifseite nennt LifeCalendar (Fotos nach Jahr, Monat oder Ereignis), eine Kartenansicht für Reisefotos und SpaceSaver, das laut Mylio eine große Bibliothek auf Handy oder Tablet erreichbar hält, ohne deren Speicher zu füllen.',
         ],
         note: 'Die Versionshinweise führen die Speicheroptionen Mylio Drive+ und SecureCloud getrennt von den KI-Funktionen auf; sie sind kostenpflichtige Extras.',
       },
@@ -659,7 +679,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'Datenfluss und Datenschutz',
         content: [
-          '**Laut den Quellen erreichen drei Dinge Mylios Server oder Dritte, und keines davon ist KI-Verarbeitung.** Geräte synchronisieren über ein Mylio-Konto. Mylio Drive+, eine optionale kostenpflichtige Funktion, speichert optimierte Kopien Ihrer Dateien auf Servern auf Basis von Backblaze, verschlüsselt, sodass nur in Ihrem Konto angemeldete Geräte sie lesen können (Hinweise zu 24.4). Shared Albums und teilbare Links veröffentlichen die von Ihnen gewählten Fotos auf Webseiten, die Mylio hostet (Mitteilung zum Start 2023).',
+          '**Laut den Quellen erreichen drei Dinge Mylios Server oder Dritte, und keines wird als KI-Verarbeitung beschrieben.** Wo der Hilfe-Chat läuft, ist nicht angegeben. Geräte synchronisieren über ein Mylio-Konto. Mylio Drive+, eine optionale kostenpflichtige Funktion, speichert optimierte Kopien Ihrer Dateien auf Servern auf Basis von Backblaze, verschlüsselt, sodass nur in Ihrem Konto angemeldete Geräte sie lesen können (Hinweise zu 24.4). Shared Albums und teilbare Links veröffentlichen die von Ihnen gewählten Fotos auf Webseiten, die Mylio hostet (Mitteilung zum Start 2023).',
           'Die Datenschutzerklärung nennt als letzte Überarbeitung den 14. Mai 2018. Sie führt Kontodaten, Ihre Inhalte samt Metadaten, Nutzungsdaten und Gerätekennungen auf, sagt, Daten dürften in den USA oder anderen Ländern gespeichert und verarbeitet werden, und erwähnt weder KI noch Gesichtserkennung noch Verarbeitung auf dem Gerät. Das Datenschutzlabel im US-App-Store führt Name, Geräte-ID, Nutzer-ID und Absturzdaten als mit Ihnen verknüpft auf, für Analyse und App-Funktionen.',
         ],
         callouts: [
@@ -684,9 +704,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Ort der KI.** Jede Aussage zur Verarbeitung auf dem Gerät stammt von Mylio selbst; wo der Chatbot im Learn Panel läuft und was er sendet, ist nicht angegeben, und die Datenschutzerklärung deckt KI nicht ab.',
           '**KI-Qualität.** Suchrelevanz, Gesichtsgenauigkeit und Texterkennung wurden nicht getestet.',
-          '**Kostenloser Tarif.** Die Versionshinweise erwähnen einen kostenlosen Tarif, die aktuelle Anmeldeseite listet aber bezahlte Tarife mit Testphase und sagt nicht, was kostenlos bleibt.',
+          '**Kostenloser Tarif.** Mylios FAQ und die Ankündigung der kostenlosen Version beschreiben eine kostenlose App, die aktuelle Anmeldeseite listet aber nur bezahlte Tarife mit Testphase; was heute kostenlos bleibt, ist daher nicht bestätigt.',
           '**Preis.** Die Anmeldeseite nennt ihre Währung nicht, die Preise unterscheiden sich je Store, und ältere Mylio-Beiträge nennen niedrigere Beträge.',
-          '**Mindestanforderungen.** Weder eine Mindestversion von Windows, macOS oder Android noch eine Anforderung an RAM oder Speicher ist in den gelesenen Quellen angegeben.',
+          '**Mindestanforderungen.** Die Werte für RAM, GPU und Speicherplatz stammen aus einer Handbuchseite zu Version 24.3 statt zur aktuellen Version, und App Store und Support-Seite nennen unterschiedliche iOS-Mindestversionen.',
           '**Google Play.** Der Play-Eintrag ließ sich nicht lesen; sein Datensicherheitslabel und die Android-Preise sind daher nicht abgedeckt.',
         ],
       },
@@ -739,16 +759,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             a: 'Mylios Startseite sagt, Sie könnten „run AI locally, no internet needed“ und „even offline“ suchen; Ausnahmen nennt sie nicht, und Anmeldung, Synchronisierung und der Hilfe-Chat brauchen naturgemäß eine Verbindung.',
           },
           {
-            q: 'Was kostet Mylio Photos?',
-            a: 'Der Download ist kostenlos, die bezahlten Tarife sind Abonnements; die Preise je Store stehen in der Anmerkung unter „Bezugsquelle“. Mylios Anmeldeseite nennt zudem eine 30-Tage-Geld-zurück-Garantie.',
+            q: 'Ist Mylio Photos kostenlos, was bringt Plus und was kostet es?',
+            a: 'Teilweise, laut Mylio. Die FAQ sagt, die kostenlose App Mylio Photos arbeite mit dem eingebauten Speicher Ihres Geräts und direkt angeschlossenen Festplatten; die Ankündigung der kostenlosen Version nennt kein Geräte- oder Fotolimit, während Mylio Photos+ Geräte-Synchronisierung, Protection Vaults, Photo DeDupe und Secure Sharing ergänzt. Die aktuelle Anmeldeseite listet nur bezahlte Tarife; prüfen Sie daher, was kostenlos bleibt, bevor Sie sich darauf verlassen. Die bezahlten Tarife sind Abonnements (Store-Preise in der Anmerkung unter „Bezugsquelle“), und Mylios Anmeldeseite nennt eine 30-Tage-Geld-zurück-Garantie.',
           },
           {
             q: 'Kann ich es vor dem Bezahlen testen?',
-            a: 'Ja: Die Anmeldeseite bietet „Free Trial + Gift“ und sagt, dass heute nichts berechnet wird. Die Dauer der Testphase ist nicht angegeben.',
+            a: 'Ja: Die Anmeldeseite bietet „Free Trial + Gift“ und sagt, dass heute nichts berechnet wird. Mylios FAQ nennt 14 Tage, in denen Sie alle Vorteile von Mylio Photos+ testen können; die Anmeldeseite selbst nennt keine Dauer, bestätigen Sie sie daher an der Kasse.',
           },
           {
             q: 'Sendet Mylio meine Fotos in die Cloud?',
-            a: 'Laut Mylio nicht für die KI. Der optionale Speicher Mylio Drive+ und Shared Albums speichern oder veröffentlichen Dateien dagegen auf Servern, wie unter „Datenfluss und Datenschutz“ beschrieben.',
+            a: 'Laut Mylio laufen die KI-Werkzeuge auf Ihren Geräten; wo der Hilfe-Chat läuft, ist nicht angegeben. Der optionale Speicher Mylio Drive+ und Shared Albums speichern oder veröffentlichen Dateien dagegen auf Servern, wie unter „Datenfluss und Datenschutz“ beschrieben.',
           },
           {
             q: 'Wird das Projekt noch gepflegt?',
@@ -765,15 +785,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Quellen',
         items: [
-          '[Mylio-Photos-Startseite](https://mylio.com/) — Plattformen, Tarife und Beschreibung der KI-Funktionen, geprüft am 30. Oktober 2026.',
-          '[Mylio-Download-Seite](https://mylio.com/download/) — Installer und Store-Links, geprüft am 30. Oktober 2026.',
-          '[Mylio-Anmeldeseite](https://mylio.com/signup-personal/) — Tarife und Preise, geprüft am 30. Oktober 2026.',
-          '[Mylio-Änderungsprotokoll und Versionshinweise](https://support.mylio.com/change-log-and-release-notes) — Versionen 24.7 und 24.8 mit Build-Daten, geprüft am 30. Oktober 2026.',
-          '[Mylio-Versionshinweise zu Version 24](https://support.mylio.com/version-24-release-notes) — Dynamic Search, Gesichts-Scan, Chat im Learn Panel und Mylio Drive+, geprüft am 30. Oktober 2026.',
+          '[Mylio-Photos-Startseite](https://mylio.com/) — Plattformen, Tarife und Beschreibung der KI-Funktionen.',
+          '[Mylio-Download-Seite](https://mylio.com/download/) — Installer und Store-Links.',
+          '[Mylio-Anmeldeseite](https://mylio.com/signup-personal/) — Tarife und Preise.',
+          '[Mylio-Änderungsprotokoll und Versionshinweise](https://support.mylio.com/change-log-and-release-notes) — Versionen 24.7 und 24.8 mit Build-Daten.',
+          '[Mylio-Versionshinweise zu Version 24](https://support.mylio.com/version-24-release-notes) — Dynamic Search, Gesichts-Scan, Chat im Learn Panel und Mylio Drive+.',
           '[Mylio-Datenschutzerklärung](https://mylio.com/privacy/) — erhobene Daten und Verarbeitungsorte, überarbeitet am 14. Mai 2018.',
-          '[Mylio Photos im US-App-Store](https://apps.apple.com/us/app/mylio-photos/id908787435) — Version 24.8.7904, In-App-Käufe, KI-Aussage und Datenschutzlabel, geprüft am 30. Oktober 2026.',
+          '[Mylio Photos im US-App-Store](https://apps.apple.com/us/app/mylio-photos/id908787435) — Version 24.8.7904, In-App-Käufe, KI-Aussage und Datenschutzlabel.',
           '[Mitteilung zum Start von Mylio Version 24](https://news.mylio.com/mylio-photos-new-version-to-solve-digital-clutter-privacy-concerns/) — SmartTags, lokaler Suchindex und Shared Albums, veröffentlicht am 30. August 2023.',
           '[Mylio-Preisankündigung](https://inspire.mylio.com/important-announcement-mylio-photos-price-increase/) — Preise von Mylio Photos+ im Jahr 2024.',
+          '[Mylio: Mindestanforderungen](https://support.mylio.com/minimum-system-requirements) — unterstützte Betriebssystemversionen.',
+          '[Mylio-Handbuch: Mylio Photos installieren](https://manual.mylio.com/topic/install-mylio-photos) — Werte für RAM, GPU und Speicherplatz, angegeben für Version 24.3.',
+          '[Mylio-Support-FAQ](https://support.mylio.com/faq) — kostenlose App, Testphase von Mylio Photos+ und Duplikatsuche.',
+          '[Mylio: Ankündigung der kostenlosen Version](https://news.mylio.com/announcing-free-mylio-photos-software-without-file-limits-and-improved-mylio-photos-subscription/) — kostenlose Version und Funktionen von Mylio Photos+.',
+          '[Mylio: Speicherbedarf](https://support.mylio.com/how-much-storage-do-i-need-for-mylio-photos) — Laufwerksgrößen und Vaults.',
+          '[Mylio-Tarifseite](https://mylio.com/plans/) — Beschreibungen von LifeCalendar, Kartenansicht und SpaceSaver.',
         ],
       },
       relatedReading: {
@@ -793,13 +819,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-30',
-    dateModified: '2026-10-30',
-    next_refresh_due: '2027-04-30',
+    dateModified: '2026-12-18',
+    next_refresh_due: '2027-06-18',
     theme: 'Image & Video Generation',
     heroImage: '/images/mylio-photos-review-hero-es.webp',
     title: 'Reseña de Mylio Photos: biblioteca de fotos multidispositivo con búsqueda por IA en el dispositivo',
     seoTitle: 'Reseña de Mylio Photos: app de fotos multidispositivo y IA',
-    intro: 'Mylio Photos es una biblioteca de fotos, vídeos y documentos de código cerrado para Windows, macOS, iOS y Android que sincroniza tus archivos entre tus propios dispositivos y que, según Mylio, ejecuta sus herramientas de IA (búsqueda con SmartTags, reconocimiento facial y reconocimiento de texto) en esos dispositivos. La descarga es gratuita y los planes de pago son suscripciones, con almacenamiento en la nube cifrado como opción. Esta reseña recoge el sitio web, las notas de versión, la ficha de la App Store y la política de privacidad de Mylio tal como se revisaron el 30 de octubre de 2026; la versión actual es la 24.8.',
+    intro: 'Mylio Photos es una biblioteca de fotos, vídeos y documentos de código cerrado para Windows, macOS, iOS y Android que sincroniza tus archivos entre tus propios dispositivos y que, según Mylio, ejecuta sus herramientas de IA (búsqueda con SmartTags, reconocimiento facial y reconocimiento de texto) en esos dispositivos. La descarga es gratuita y los planes de pago son suscripciones, con almacenamiento en la nube cifrado como opción. Esta reseña recoge el sitio web, las notas de versión, la ficha de la App Store y la política de privacidad de Mylio; la versión actual es la 24.8.',
     metaDescription: 'Reseña de Mylio Photos: biblioteca de fotos para Windows, Mac, iPhone y Android. Según Mylio, su IA de búsqueda y caras corre en tus dispositivos.',
     twitterDescription: 'Reseña de Mylio Photos: una biblioteca de fotos multidispositivo cuya búsqueda con IA y reconocimiento de caras y texto se ejecutan en tus dispositivos, según Mylio. Planes, flujo de datos y lo que no se pudo verificar.',
     audience: 'Personas con fotos repartidas entre móviles, ordenadores y discos que quieren una biblioteca sincronizada con búsqueda por IA y necesitan saber qué confirman las fuentes sobre dónde se ejecuta la IA, cuánto cuestan los planes y qué sale del dispositivo.',
@@ -809,6 +835,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     primaryTerm: 'reseña mylio photos',
     targetKeywords: [
       'reseña mylio photos',
+      'mylio photos gratis',
+      'mylio photos+ precio',
       'mylio photos 24.8',
       'app biblioteca de fotos con búsqueda ia sin conexión',
       'gestor de fotos con reconocimiento facial en el dispositivo',
@@ -817,7 +845,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: '**Mylio Photos es una biblioteca de fotos de código cerrado para Windows, macOS, iOS y Android que, según Mylio, ejecuta sus herramientas de IA (búsqueda con SmartTags, reconocimiento facial y reconocimiento de texto) en tus propios dispositivos.** La versión 24.8 se actualizó por última vez el 8 de octubre de 2026. La descarga es gratuita, los planes de pago son suscripciones y Mylio no indica dónde se ejecuta el chatbot de ayuda de la app.',
+    leadAnswerBlock: '**Mylio Photos es una biblioteca de fotos de código cerrado para Windows, macOS, iOS y Android cuya búsqueda con IA y reconocimiento facial funcionan, según Mylio, en tus dispositivos.** La descarga es gratis, los planes de pago son suscripciones y Mylio no indica dónde corre su chatbot.',
     quickAnswerTop: {
       es: {
         question: '¿Mylio Photos ejecuta su IA en tus propios dispositivos?',
@@ -829,7 +857,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Versión 24.8: compilación 7905 para Windows y Android el 8 de octubre de 2026, y 7904 para macOS e iOS el 6 de octubre de 2026.',
           'PromptQuorum no la ha probado: la calidad de la búsqueda, la precisión facial y el OCR no están evaluados.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -861,7 +889,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: 'plain-terms',
-            text: 'La instalas en cada dispositivo, inicias sesión para que se sincronicen y dejas que escanee tus fotos una vez; según Mylio no se envía nada a sus servidores para la IA, aunque el almacenamiento en la nube y los álbumes compartidos son funciones opcionales que sí usan servidores.',
+            text: 'La instalas en cada dispositivo, inicias sesión para que se sincronicen y dejas que escanee tus fotos una vez; según Mylio sus herramientas de IA se ejecutan en tus dispositivos, aunque el almacenamiento en la nube y los álbumes compartidos son funciones opcionales que sí usan servidores.',
           },
         ],
         items: [
@@ -874,7 +902,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'Esta reseña se basa en el sitio web, las notas de versión, la ficha de la App Store y la política de privacidad de Mylio, revisados el 30 de octubre de 2026. PromptQuorum no ha instalado Mylio Photos, así que la calidad de la búsqueda, la velocidad y la precisión facial no están evaluadas.',
+            text: 'Esta reseña se basa en el sitio web, las notas de versión, la ficha de la App Store y la política de privacidad de Mylio. PromptQuorum no ha instalado Mylio Photos, así que la calidad de la búsqueda, la velocidad y la precisión facial no están evaluadas.',
           },
           {
             type: 'note',
@@ -927,15 +955,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Cómo conseguirlo': '[Política de privacidad de Mylio](https://mylio.com/privacy/): revisada por última vez el 14 de mayo de 2018',
           },
           { 'Opción': 'Código fuente', 'Cómo conseguirlo': 'Ninguno: software propietario' },
+          { 'Opción': 'Precios por usuario', 'Cómo conseguirlo': '[Página de registro](https://mylio.com/signup-personal/): $25 al mes, $240 al año o $360 por dos años, sin nombrar la moneda' },
         ],
-        note: 'Versión revisada: Mylio Photos 24.8 (compilación 7904 para macOS e iOS, 7905 para Windows y Android). La App Store de España indica Mylio Premium a €29.00 al mes o €249.99 al año. La página de registro de Mylio muestra precios en dólares sin nombrar la moneda y un anuncio anterior de Mylio (2024) indica Mylio Photos+ a $119.99 al año, así que confirma el precio actual al pagar.',
+        note: 'Versión revisada: Mylio Photos 24.8 (compilación 7904 para macOS e iOS, 7905 para Windows y Android). La App Store de España indica Mylio Premium a €29.00 al mes o €249.99 al año. La página de registro de Mylio muestra precios en dólares sin nombrar la moneda y un anuncio anterior de Mylio (2024) indica Mylio Photos+ a $119.99 al año, así que confirma el precio actual al pagar. El anuncio de la versión gratuita incluye la sincronización entre dispositivos en el plan de pago Mylio Photos+.',
       },
       requirements: {
         id: 'requirements',
         itemHeadings: true,
         title: 'Requisitos',
         content: [
-          '**Mylio no publica requisitos mínimos de hardware; las fuentes solo indican los sistemas operativos compatibles y el requisito de iOS.**',
+          '**El sitio de soporte de Mylio indica versiones mínimas de sistema operativo, y una página del manual de la versión 24.3 indica cifras de RAM, GPU y disco.**',
         ],
         columns: ['Elemento', 'Qué dicen las fuentes'],
         rows: [
@@ -945,7 +974,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Elemento: 'Versiones mínimas',
-            'Qué dicen las fuentes': 'La página de descargas no indica una versión mínima de Windows, macOS ni Android',
+            'Qué dicen las fuentes': 'La página de descargas no indica una versión mínima; la página de soporte de Mylio indica Windows 10 versión 21H2 o posterior (64 bits) o Windows 11, macOS 11, iOS 16 y Android 11 (64 bits), mientras que la ficha de la App Store de EE. UU. indica iOS 13.0',
           },
           {
             Elemento: 'Tamaño de la app',
@@ -957,11 +986,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Elemento: 'Memoria, GPU, disco',
-            'Qué dicen las fuentes': 'Las fuentes consultadas no publican requisitos de RAM, GPU ni espacio en disco',
+            'Qué dicen las fuentes': 'El manual de la versión 24.3 indica 8 GB de RAM (se recomiendan 16 GB o más) y 64 GB de espacio libre en disco para la app, y en Windows una GPU compatible con DirectX 12 con 4 GB de memoria; según la página de almacenamiento de Mylio, los 64 GB son para la app y sus archivos de trabajo, no para la biblioteca',
           },
           { Elemento: 'Idiomas', 'Qué dicen las fuentes': 'La ficha de la App Store muestra solo inglés' },
         ],
-        note: 'Estos datos proceden de la página de descargas de Mylio y de la ficha de la App Store de EE. UU.; PromptQuorum no midió el tiempo de indexación ni el uso de memoria.',
+        note: 'Estos datos proceden de la página de descargas de Mylio, de sus páginas de soporte, de una página del manual de la versión 24.3 y de la ficha de la App Store de EE. UU.; PromptQuorum no midió el tiempo de indexación ni el uso de memoria.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -1001,6 +1030,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Organización.** Álbumes, valoraciones, categorías, Spaces y flujos de trabajo; según las notas de versión, los Spaces Family, Work y Custom requieren un plan de pago o la prueba.',
           '**Edición y cámaras.** Herramientas de edición básicas como AutoTone y Levels, además de compatibilidad con RAW y DNG; la versión 24.8 añadió cámaras Sony.',
           '**Compartir.** Shared Albums y enlaces para compartir.',
+          '**Copia de seguridad.** Mylio describe un Vault como un dispositivo que guarda tu biblioteca completa en resolución total; sus páginas de soporte sugieren al menos un Vault y un segundo para tener redundancia, con un disco duro externo como punto de partida habitual. Como tamaño de disco, Mylio sugiere de 2 a 4 TB para un archivo familiar de 10.000 a 50.000 imágenes y de 4 a 8 TB para RAW y JPEG mezclados.',
+          '**Duplicados.** Según las preguntas frecuentes de Mylio, Mylio Photos+ puede encontrar y eliminar fotos duplicadas.',
+          '**Exploración.** La página de planes de Mylio menciona LifeCalendar (fotos por año, mes o evento), una vista de mapa para fotos de viajes y SpaceSaver, que según Mylio mantiene accesible una biblioteca grande en el móvil o la tableta sin llenar su almacenamiento.',
         ],
         note: 'Las notas de versión listan las opciones de almacenamiento Mylio Drive+ y SecureCloud aparte de las funciones de IA; son extras de pago.',
       },
@@ -1023,7 +1055,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'Flujo de datos y privacidad',
         content: [
-          '**Según las fuentes, tres cosas llegan a los servidores de Mylio o a terceros, y ninguna es procesamiento de IA.** Los dispositivos se sincronizan mediante una cuenta de Mylio. Mylio Drive+, una función de pago opcional, guarda copias optimizadas de tus archivos en servidores con tecnología de Backblaze, cifradas para que solo las lean los dispositivos con sesión iniciada en tu cuenta (notas de la 24.4). Los Shared Albums y los enlaces para compartir publican las fotos que elijas en páginas web alojadas por Mylio (comunicado de lanzamiento de 2023).',
+          '**Según las fuentes, tres cosas llegan a los servidores de Mylio o a terceros, y ninguna se describe como procesamiento de IA.** No se indica dónde se ejecuta el chat de ayuda. Los dispositivos se sincronizan mediante una cuenta de Mylio. Mylio Drive+, una función de pago opcional, guarda copias optimizadas de tus archivos en servidores con tecnología de Backblaze, cifradas para que solo las lean los dispositivos con sesión iniciada en tu cuenta (notas de la 24.4). Los Shared Albums y los enlaces para compartir publican las fotos que elijas en páginas web alojadas por Mylio (comunicado de lanzamiento de 2023).',
           'La política de privacidad indica que se revisó por última vez el 14 de mayo de 2018. Enumera datos de cuenta, tu contenido y sus metadatos, datos de uso e identificadores de dispositivo, dice que la información puede almacenarse y procesarse en Estados Unidos u otros países, y no menciona la IA, el reconocimiento facial ni el procesamiento en el dispositivo. La etiqueta de privacidad de la App Store de EE. UU. enumera nombre, ID de dispositivo, ID de usuario y datos de fallos como vinculados a ti, para análisis y funcionamiento de la app.',
         ],
         callouts: [
@@ -1048,9 +1080,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Dónde se ejecuta la IA.** Todas las afirmaciones sobre el dispositivo son del propio Mylio; no se indica dónde se ejecuta el chatbot del Learn Panel ni qué envía, y la política de privacidad no cubre la IA.',
           '**Calidad de la IA.** No se probaron la relevancia de la búsqueda, la precisión facial ni el reconocimiento de texto.',
-          '**Plan gratuito.** Las notas de versión mencionan un plan gratuito, pero la página de registro actual lista planes de pago con prueba gratuita y no dice qué sigue siendo gratis.',
+          '**Plan gratuito.** Las preguntas frecuentes de Mylio y el anuncio de la versión gratuita describen una app gratuita, pero la página de registro actual lista solo planes de pago con prueba gratuita, así que no está confirmado qué sigue siendo gratis hoy.',
           '**Precio.** La página de registro no nombra su moneda, los precios difieren según la tienda y publicaciones anteriores de Mylio indican cifras más bajas.',
-          '**Mínimos.** Las fuentes consultadas no publican una versión mínima de Windows, macOS ni Android, ni requisitos de RAM o almacenamiento.',
+          '**Mínimos.** Las cifras de RAM, GPU y disco proceden de una página del manual de la versión 24.3 y no de la versión actual, y la App Store y la página de soporte indican versiones mínimas de iOS distintas.',
           '**Google Play.** No se pudo leer la ficha de Play, así que su etiqueta de seguridad de datos y los precios en Android no están cubiertos.',
         ],
       },
@@ -1103,16 +1135,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             a: 'La página de inicio de Mylio dice que puedes «run AI locally, no internet needed» y buscar «even offline»; no indica excepciones, y el inicio de sesión, la sincronización y el chat de ayuda necesitan lógicamente conexión.',
           },
           {
-            q: '¿Cuánto cuesta Mylio Photos?',
-            a: 'La descarga es gratuita y los planes de pago son suscripciones; los precios por tienda están en la nota de «Dónde conseguirlo». La página de registro de Mylio también muestra una garantía de devolución de 30 días.',
+            q: '¿Mylio Photos es gratis y cuánto cuesta?',
+            a: 'En parte, según Mylio. Sus preguntas frecuentes dicen que la aplicación gratuita Mylio Photos funciona con el almacenamiento integrado del dispositivo y con los discos duros conectados directamente, y el anuncio de la versión gratuita no menciona límite de dispositivos ni de fotos, mientras que Mylio Photos+ añade sincronización entre dispositivos, Protection Vaults, Photo DeDupe y Secure Sharing. La página de registro actual lista solo planes de pago, así que confirma qué sigue siendo gratis antes de depender de ello. Los planes de pago son suscripciones (los precios por tienda están en la nota de «Dónde conseguirlo») y la página de registro de Mylio muestra una garantía de devolución de 30 días.',
           },
           {
             q: '¿Puedo probarlo antes de pagar?',
-            a: 'Sí: la página de registro ofrece «Free Trial + Gift» y dice que hoy no se te cobrará. No se indica la duración de la prueba.',
+            a: 'Sí: la página de registro ofrece «Free Trial + Gift» y dice que hoy no se te cobrará. Las preguntas frecuentes de Mylio dicen que puedes probar todas las ventajas de Mylio Photos+ durante 14 días; la propia página de registro no indica la duración, así que confírmala al pagar.',
           },
           {
             q: '¿Mylio envía mis fotos a la nube?',
-            a: 'Según Mylio, no para la IA. El almacenamiento opcional Mylio Drive+ y los Shared Albums sí guardan o publican archivos en servidores, como se describe en «Flujo de datos y privacidad».',
+            a: 'Según Mylio, sus herramientas de IA se ejecutan en tus dispositivos; no se indica dónde se ejecuta el chat de ayuda. El almacenamiento opcional Mylio Drive+ y los Shared Albums sí guardan o publican archivos en servidores, como se describe en «Flujo de datos y privacidad».',
           },
           {
             q: '¿Se sigue manteniendo el proyecto?',
@@ -1129,15 +1161,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Fuentes',
         items: [
-          '[Página de inicio de Mylio Photos](https://mylio.com/) — plataformas, planes y descripción de las funciones de IA, revisada el 30 de octubre de 2026.',
-          '[Página de descargas de Mylio](https://mylio.com/download/) — instaladores y enlaces de tienda, revisada el 30 de octubre de 2026.',
-          '[Página de registro de Mylio](https://mylio.com/signup-personal/) — planes y precios, revisada el 30 de octubre de 2026.',
-          '[Registro de cambios y notas de versión de Mylio](https://support.mylio.com/change-log-and-release-notes) — versiones 24.7 y 24.8 con fechas de compilación, revisado el 30 de octubre de 2026.',
-          '[Notas de versión de Mylio para la versión 24](https://support.mylio.com/version-24-release-notes) — Dynamic Search, escaneo de caras, chat del Learn Panel y Mylio Drive+, revisadas el 30 de octubre de 2026.',
+          '[Página de inicio de Mylio Photos](https://mylio.com/) — plataformas, planes y descripción de las funciones de IA.',
+          '[Página de descargas de Mylio](https://mylio.com/download/) — instaladores y enlaces de tienda.',
+          '[Página de registro de Mylio](https://mylio.com/signup-personal/) — planes y precios.',
+          '[Registro de cambios y notas de versión de Mylio](https://support.mylio.com/change-log-and-release-notes) — versiones 24.7 y 24.8 con fechas de compilación.',
+          '[Notas de versión de Mylio para la versión 24](https://support.mylio.com/version-24-release-notes) — Dynamic Search, escaneo de caras, chat del Learn Panel y Mylio Drive+.',
           '[Política de privacidad de Mylio](https://mylio.com/privacy/) — datos recopilados y lugares de procesamiento, revisada el 14 de mayo de 2018.',
-          '[Mylio Photos en la App Store de EE. UU.](https://apps.apple.com/us/app/mylio-photos/id908787435) — versión 24.8.7904, compras dentro de la app, afirmación sobre la IA y etiqueta de privacidad, revisada el 30 de octubre de 2026.',
+          '[Mylio Photos en la App Store de EE. UU.](https://apps.apple.com/us/app/mylio-photos/id908787435) — versión 24.8.7904, compras dentro de la app, afirmación sobre la IA y etiqueta de privacidad.',
           '[Comunicado de lanzamiento de la versión 24 de Mylio](https://news.mylio.com/mylio-photos-new-version-to-solve-digital-clutter-privacy-concerns/) — SmartTags, índice de búsqueda local y Shared Albums, publicado el 30 de agosto de 2023.',
           '[Anuncio de precios de Mylio](https://inspire.mylio.com/important-announcement-mylio-photos-price-increase/) — precios de Mylio Photos+ en 2024.',
+          '[Requisitos mínimos del sistema de Mylio](https://support.mylio.com/minimum-system-requirements) — versiones de sistema operativo compatibles.',
+          '[Manual de Mylio: instalar Mylio Photos](https://manual.mylio.com/topic/install-mylio-photos) — cifras de RAM, GPU y disco, indicadas para la versión 24.3.',
+          '[Preguntas frecuentes de soporte de Mylio](https://support.mylio.com/faq) — aplicación gratuita, prueba de Mylio Photos+ y buscador de duplicados.',
+          '[Anuncio de Mylio sobre la versión gratuita](https://news.mylio.com/announcing-free-mylio-photos-software-without-file-limits-and-improved-mylio-photos-subscription/) — versión gratuita y funciones de Mylio Photos+.',
+          '[Guía de almacenamiento de Mylio](https://support.mylio.com/how-much-storage-do-i-need-for-mylio-photos) — tamaños de disco y Vaults.',
+          '[Página de planes de Mylio](https://mylio.com/plans/) — descripciones de LifeCalendar, la vista de mapa y SpaceSaver.',
         ],
       },
       relatedReading: {
@@ -1157,13 +1195,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-30',
-    dateModified: '2026-10-30',
-    next_refresh_due: '2027-04-30',
+    dateModified: '2026-12-18',
+    next_refresh_due: '2027-06-18',
     theme: 'Image & Video Generation',
     heroImage: '/images/mylio-photos-review-hero-fr.webp',
     title: 'Test de Mylio Photos : bibliothèque de photos multi-appareils avec recherche IA sur l’appareil',
     seoTitle: 'Test de Mylio Photos : app photo multi-appareils, IA',
-    intro: 'Mylio Photos est une bibliothèque de photos, de vidéos et de documents à code fermé pour Windows, macOS, iOS et Android, qui synchronise vos fichiers entre vos propres appareils et dont les outils d’IA (recherche par SmartTags, reconnaissance des visages et reconnaissance de texte) s’exécutent, selon Mylio, sur ces appareils. Le téléchargement est gratuit, les offres payantes sont des abonnements, et un stockage cloud chiffré est proposé en option. Ce test reprend le site web, les notes de version, la fiche App Store et la politique de confidentialité de Mylio tels qu’ils ont été vérifiés le 30 octobre 2026 ; la version actuelle est la 24.8.',
+    intro: 'Mylio Photos est une bibliothèque de photos, de vidéos et de documents à code fermé pour Windows, macOS, iOS et Android, qui synchronise vos fichiers entre vos propres appareils et dont les outils d’IA (recherche par SmartTags, reconnaissance des visages et reconnaissance de texte) s’exécutent, selon Mylio, sur ces appareils. Le téléchargement est gratuit, les offres payantes sont des abonnements, et un stockage cloud chiffré est proposé en option. Ce test reprend le site web, les notes de version, la fiche App Store et la politique de confidentialité de Mylio ; la version actuelle est la 24.8.',
     metaDescription: 'Test de Mylio Photos : photothèque pour Windows, Mac, iPhone et Android. Selon Mylio, la recherche IA et l’analyse des visages tournent sur vos appareils.',
     twitterDescription: 'Test de Mylio Photos : une bibliothèque de photos multi-appareils dont la recherche IA et la reconnaissance des visages et du texte s’exécutent sur vos appareils, selon Mylio. Offres, flux de données et points non vérifiés.',
     audience: 'Les personnes dont les photos sont réparties entre téléphones, ordinateurs et disques, qui veulent une bibliothèque synchronisée avec recherche par IA et doivent savoir ce que les sources confirment sur l’endroit où l’IA s’exécute, le prix des offres et ce qui quitte l’appareil.',
@@ -1173,6 +1211,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     primaryTerm: 'test mylio photos',
     targetKeywords: [
       'test mylio photos',
+      'mylio photos gratuit',
+      'mylio photos+ abonnement',
       'mylio photos 24.8',
       'application bibliothèque photo recherche ia hors ligne',
       'gestionnaire de photos reconnaissance faciale sur l’appareil',
@@ -1181,7 +1221,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: '**Mylio Photos est une bibliothèque de photos à code fermé pour Windows, macOS, iOS et Android dont les outils d’IA (recherche par SmartTags, reconnaissance des visages et reconnaissance de texte) s’exécutent, selon Mylio, sur vos propres appareils.** La version 24.8 a été mise à jour pour la dernière fois le 8 octobre 2026. Le téléchargement est gratuit, les offres payantes sont des abonnements, et Mylio n’indique pas où s’exécute le chatbot d’aide de l’application.',
+    leadAnswerBlock: '**Mylio Photos est une photothèque à code fermé pour Windows, macOS, iOS et Android dont la recherche IA et la reconnaissance faciale s’exécutent, selon Mylio, sur vos appareils.** Le téléchargement est gratuit, les offres payantes sont des abonnements, et Mylio n’indique pas où tourne son chatbot.',
     quickAnswerTop: {
       fr: {
         question: 'Mylio Photos exécute-t-il son IA sur vos propres appareils ?',
@@ -1193,7 +1233,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Version 24.8 : build 7905 pour Windows et Android le 8 octobre 2026, build 7904 pour macOS et iOS le 6 octobre 2026.',
           'Non testé par PromptQuorum : la qualité de la recherche, la précision faciale et l’OCR ne sont pas évaluées.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1225,7 +1265,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: 'plain-terms',
-            text: 'Vous l’installez sur chaque appareil, vous vous connectez pour qu’ils se synchronisent et vous laissez analyser vos photos une fois ; selon Mylio, rien n’est envoyé à ses serveurs pour l’IA, mais le stockage cloud et les albums partagés sont des fonctions optionnelles qui utilisent bien des serveurs.',
+            text: 'Vous l’installez sur chaque appareil, vous vous connectez pour qu’ils se synchronisent et vous laissez analyser vos photos une fois ; selon Mylio, ses outils d’IA s’exécutent sur vos appareils, mais le stockage cloud et les albums partagés sont des fonctions optionnelles qui utilisent bien des serveurs.',
           },
         ],
         items: [
@@ -1238,7 +1278,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'Ce test repose sur le site web, les notes de version, la fiche App Store et la politique de confidentialité de Mylio, vérifiés le 30 octobre 2026. PromptQuorum n’a pas installé Mylio Photos : la qualité de la recherche, la vitesse et la précision faciale ne sont donc pas évaluées.',
+            text: 'Ce test repose sur le site web, les notes de version, la fiche App Store et la politique de confidentialité de Mylio. PromptQuorum n’a pas installé Mylio Photos : la qualité de la recherche, la vitesse et la précision faciale ne sont donc pas évaluées.',
           },
           {
             type: 'note',
@@ -1291,15 +1331,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Comment l’obtenir': '[Politique de confidentialité de Mylio](https://mylio.com/privacy/) : révisée pour la dernière fois le 14 mai 2018',
           },
           { Option: 'Code source', 'Comment l’obtenir': 'Aucun : logiciel propriétaire' },
+          { 'Option': 'Prix par utilisateur', 'Comment l’obtenir': '[Page d’inscription](https://mylio.com/signup-personal/) : 25 $ par mois, 240 $ par an ou 360 $ pour deux ans, sans nommer la devise' },
         ],
-        note: 'Version testée : Mylio Photos 24.8 (build 7904 pour macOS et iOS, build 7905 pour Windows et Android). L’App Store français indique Mylio Premium à 29,00 € par mois ou 249,99 € par an. La page d’inscription de Mylio affiche des prix en dollars sans nommer la devise, et une annonce plus ancienne de Mylio (2024) indique Mylio Photos+ à 119,99 $ par an ; confirmez donc le prix actuel au moment du paiement.',
+        note: 'Version testée : Mylio Photos 24.8 (build 7904 pour macOS et iOS, build 7905 pour Windows et Android). L’App Store français indique Mylio Premium à 29,00 € par mois ou 249,99 € par an. La page d’inscription de Mylio affiche des prix en dollars sans nommer la devise, et une annonce plus ancienne de Mylio (2024) indique Mylio Photos+ à 119,99 $ par an ; confirmez donc le prix actuel au moment du paiement. L’annonce de la version gratuite classe la synchronisation entre appareils dans l’offre payante Mylio Photos+.',
       },
       requirements: {
         id: 'requirements',
         itemHeadings: true,
         title: 'Prérequis',
         content: [
-          '**Mylio ne publie aucune configuration minimale ; les sources n’indiquent que les systèmes d’exploitation pris en charge et la condition requise pour iOS.**',
+          '**Le site d’assistance de Mylio indique des versions minimales des systèmes d’exploitation, et une page du manuel de la version 24.3 indique des valeurs de RAM, de GPU et d’espace disque.**',
         ],
         columns: ['Élément', 'Ce que disent les sources'],
         rows: [
@@ -1309,7 +1350,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'Élément': 'Versions minimales',
-            'Ce que disent les sources': 'La page de téléchargement n’indique aucune version minimale de Windows, macOS ou Android',
+            'Ce que disent les sources': 'La page de téléchargement n’indique aucune version minimale ; la page d’assistance de Mylio indique Windows 10 version 21H2 ou ultérieure (64 bits) ou Windows 11, macOS 11, iOS 16 et Android 11 (64 bits), alors que la fiche App Store américaine indique iOS 13.0',
           },
           {
             'Élément': 'Taille de l’app',
@@ -1321,11 +1362,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'Élément': 'Mémoire, GPU, disque',
-            'Ce que disent les sources': 'Aucune exigence de RAM, de GPU ou d’espace disque n’est publiée dans les sources lues',
+            'Ce que disent les sources': 'Le manuel de la version 24.3 indique 8 Go de RAM (16 Go ou plus recommandés) et 64 Go d’espace disque libre pour l’application, ainsi que, sous Windows, un GPU compatible DirectX 12 avec 4 Go de mémoire ; selon la page de stockage de Mylio, les 64 Go concernent l’application et ses fichiers de travail, pas la bibliothèque',
           },
           { 'Élément': 'Langues', 'Ce que disent les sources': 'La fiche App Store n’indique que l’anglais' },
         ],
-        note: 'Ces informations proviennent de la page de téléchargement de Mylio et de la fiche App Store américaine ; PromptQuorum n’a mesuré ni le temps d’indexation ni l’utilisation de la mémoire.',
+        note: 'Ces informations proviennent de la page de téléchargement de Mylio, de ses pages d’assistance, d’une page du manuel de la version 24.3 et de la fiche App Store américaine ; PromptQuorum n’a mesuré ni le temps d’indexation ni l’utilisation de la mémoire.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -1365,6 +1406,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Organisation.** Albums, notes, catégories, Spaces et flux de travail ; selon les notes de version, les Spaces Family, Work et Custom exigent une offre payante ou l’essai.',
           '**Retouche et appareils photo.** Outils de retouche de base comme AutoTone et Levels, ainsi que la prise en charge des formats RAW et DNG ; la version 24.8 a ajouté des appareils Sony.',
           '**Partage.** Shared Albums et liens de partage.',
+          '**Sauvegarde.** Mylio décrit un Vault comme un appareil qui contient votre bibliothèque complète en pleine résolution ; ses pages d’assistance conseillent au moins un Vault et un second pour la redondance, avec un disque dur externe comme point de départ courant. Pour la taille du disque, Mylio suggère 2 à 4 To pour une archive familiale de 10 000 à 50 000 images et 4 à 8 To pour un mélange de RAW et de JPEG.',
+          '**Doublons.** Selon la FAQ de Mylio, Mylio Photos+ peut trouver et supprimer les photos en double.',
+          '**Navigation.** La page des offres de Mylio cite LifeCalendar (photos par année, mois ou événement), une vue Carte pour les photos de voyage et SpaceSaver, qui, selon Mylio, garde une grande photothèque accessible sur un téléphone ou une tablette sans saturer son stockage.',
         ],
         note: 'Les notes de version présentent les options de stockage Mylio Drive+ et SecureCloud séparément des fonctions d’IA ; ce sont des extras payants.',
       },
@@ -1387,7 +1431,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'Flux de données et confidentialité',
         content: [
-          '**D’après les sources, trois éléments atteignent les serveurs de Mylio ou des tiers, et aucun n’est un traitement par IA.** Les appareils se synchronisent via un compte Mylio. Mylio Drive+, une fonction payante optionnelle, stocke des copies optimisées de vos fichiers sur des serveurs propulsés par Backblaze, chiffrées de sorte que seuls les appareils connectés à votre compte puissent les lire (notes de la 24.4). Les Shared Albums et les liens de partage publient les photos que vous choisissez sur des pages web hébergées par Mylio (communiqué de lancement de 2023).',
+          '**D’après les sources, trois éléments atteignent les serveurs de Mylio ou des tiers, et aucun n’est décrit comme un traitement par IA.** L’endroit où s’exécute le chat d’aide n’est pas indiqué. Les appareils se synchronisent via un compte Mylio. Mylio Drive+, une fonction payante optionnelle, stocke des copies optimisées de vos fichiers sur des serveurs propulsés par Backblaze, chiffrées de sorte que seuls les appareils connectés à votre compte puissent les lire (notes de la 24.4). Les Shared Albums et les liens de partage publient les photos que vous choisissez sur des pages web hébergées par Mylio (communiqué de lancement de 2023).',
           'La politique de confidentialité indique avoir été révisée pour la dernière fois le 14 mai 2018. Elle énumère les données de compte, votre contenu et ses métadonnées, les données d’usage et les identifiants d’appareil, précise que les informations peuvent être stockées et traitées aux États-Unis ou dans d’autres pays, et ne mentionne ni l’IA, ni la reconnaissance des visages, ni le traitement sur l’appareil. L’étiquette de confidentialité de l’App Store américain classe le nom, l’identifiant d’appareil, l’identifiant utilisateur et les données de plantage comme liés à vous, pour l’analyse et le fonctionnement de l’application.',
         ],
         callouts: [
@@ -1412,9 +1456,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Lieu d’exécution de l’IA.** Toute affirmation sur l’exécution sur l’appareil vient de Mylio lui-même ; l’endroit où s’exécute le chatbot du Learn Panel et ce qu’il envoie ne sont pas indiqués, et la politique de confidentialité ne couvre pas l’IA.',
           '**Qualité de l’IA.** La pertinence de la recherche, la précision faciale et la reconnaissance de texte n’ont pas été testées.',
-          '**Offre gratuite.** Les notes de version évoquent une offre gratuite, mais la page d’inscription actuelle liste des offres payantes avec essai gratuit et n’indique pas ce qui reste gratuit.',
+          '**Offre gratuite.** La FAQ de Mylio et l’annonce de la version gratuite décrivent une application gratuite, mais la page d’inscription actuelle liste uniquement des offres payantes avec essai gratuit ; ce qui reste gratuit aujourd’hui n’est donc pas confirmé.',
           '**Prix.** La page d’inscription ne nomme pas sa devise, les prix diffèrent selon le store et d’anciens billets de Mylio indiquent des montants plus bas.',
-          '**Minimums.** Aucune version minimale de Windows, macOS ou Android, ni aucune exigence de RAM ou de stockage, n’est publiée dans les sources lues.',
+          '**Minimums.** Les valeurs de RAM, de GPU et d’espace disque proviennent d’une page du manuel de la version 24.3 et non de la version actuelle, et l’App Store et la page d’assistance indiquent des versions minimales d’iOS différentes.',
           '**Google Play.** La fiche Play n’a pas pu être lue : son étiquette de sécurité des données et les prix sur Android ne sont donc pas couverts.',
         ],
       },
@@ -1467,16 +1511,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             a: 'La page d’accueil de Mylio dit que l’on peut « run AI locally, no internet needed » et chercher « even offline » ; elle n’indique aucune exception, et la connexion, la synchronisation et le chat d’aide exigent naturellement une connexion.',
           },
           {
-            q: 'Combien coûte Mylio Photos ?',
-            a: 'Le téléchargement est gratuit et les offres payantes sont des abonnements ; les prix par store figurent dans la note de « Où l’obtenir ». La page d’inscription de Mylio affiche aussi une garantie de remboursement de 30 jours.',
+            q: 'Mylio Photos est-il gratuit, et combien coûte-t-il ?',
+            a: 'En partie, selon Mylio. Sa FAQ indique que l’application gratuite Mylio Photos fonctionne avec le stockage intégré de votre appareil et les disques durs branchés directement, et l’annonce de la version gratuite ne mentionne aucune limite d’appareils ni de photos, tandis que Mylio Photos+ ajoute la synchronisation entre appareils, les Protection Vaults, Photo DeDupe et Secure Sharing. La page d’inscription actuelle liste uniquement des offres payantes ; confirmez donc ce qui reste gratuit avant de vous y fier. Les offres payantes sont des abonnements (les prix par store figurent dans la note de « Où l’obtenir »), et la page d’inscription de Mylio affiche une garantie de remboursement de 30 jours.',
           },
           {
             q: 'Puis-je l’essayer avant de payer ?',
-            a: 'Oui : la page d’inscription propose « Free Trial + Gift » et indique que rien ne sera débité aujourd’hui. La durée de l’essai n’est pas précisée.',
+            a: 'Oui : la page d’inscription propose « Free Trial + Gift » et indique que rien ne sera débité aujourd’hui. La FAQ de Mylio indique que vous pouvez essayer tous les avantages de Mylio Photos+ pendant 14 jours ; la page d’inscription elle-même ne précise pas la durée, confirmez-la donc au moment du paiement.',
           },
           {
             q: 'Mylio envoie-t-il mes photos dans le cloud ?',
-            a: 'Pas pour l’IA, selon Mylio. Le stockage optionnel Mylio Drive+ et les Shared Albums stockent ou publient en revanche des fichiers sur des serveurs, comme décrit dans « Flux de données et confidentialité ».',
+            a: 'Selon Mylio, ses outils d’IA s’exécutent sur vos appareils ; l’endroit où s’exécute le chat d’aide n’est pas indiqué. Le stockage optionnel Mylio Drive+ et les Shared Albums stockent ou publient en revanche des fichiers sur des serveurs, comme décrit dans « Flux de données et confidentialité ».',
           },
           {
             q: 'Le projet est-il toujours maintenu ?',
@@ -1493,15 +1537,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Sources',
         items: [
-          '[Page d’accueil de Mylio Photos](https://mylio.com/) — plateformes, offres et description des fonctions d’IA, vérifiée le 30 octobre 2026.',
-          '[Page de téléchargement de Mylio](https://mylio.com/download/) — installateurs et liens de store, vérifiée le 30 octobre 2026.',
-          '[Page d’inscription de Mylio](https://mylio.com/signup-personal/) — offres et prix, vérifiée le 30 octobre 2026.',
-          '[Journal des modifications et notes de version de Mylio](https://support.mylio.com/change-log-and-release-notes) — versions 24.7 et 24.8 avec dates de build, vérifié le 30 octobre 2026.',
-          '[Notes de version de Mylio pour la version 24](https://support.mylio.com/version-24-release-notes) — Dynamic Search, analyse des visages, chat du Learn Panel et Mylio Drive+, vérifiées le 30 octobre 2026.',
+          '[Page d’accueil de Mylio Photos](https://mylio.com/) — plateformes, offres et description des fonctions d’IA.',
+          '[Page de téléchargement de Mylio](https://mylio.com/download/) — installateurs et liens de store.',
+          '[Page d’inscription de Mylio](https://mylio.com/signup-personal/) — offres et prix.',
+          '[Journal des modifications et notes de version de Mylio](https://support.mylio.com/change-log-and-release-notes) — versions 24.7 et 24.8 avec dates de build.',
+          '[Notes de version de Mylio pour la version 24](https://support.mylio.com/version-24-release-notes) — Dynamic Search, analyse des visages, chat du Learn Panel et Mylio Drive+.',
           '[Politique de confidentialité de Mylio](https://mylio.com/privacy/) — données collectées et lieux de traitement, révisée le 14 mai 2018.',
-          '[Mylio Photos sur l’App Store américain](https://apps.apple.com/us/app/mylio-photos/id908787435) — version 24.8.7904, achats intégrés, affirmation sur l’IA et étiquette de confidentialité, vérifiés le 30 octobre 2026.',
+          '[Mylio Photos sur l’App Store américain](https://apps.apple.com/us/app/mylio-photos/id908787435) — version 24.8.7904, achats intégrés, affirmation sur l’IA et étiquette de confidentialité.',
           '[Communiqué de lancement de la version 24 de Mylio](https://news.mylio.com/mylio-photos-new-version-to-solve-digital-clutter-privacy-concerns/) — SmartTags, index de recherche local et Shared Albums, publié le 30 août 2023.',
           '[Annonce de prix de Mylio](https://inspire.mylio.com/important-announcement-mylio-photos-price-increase/) — prix de Mylio Photos+ en 2024.',
+          '[Configuration minimale de Mylio](https://support.mylio.com/minimum-system-requirements) — versions de systèmes d’exploitation prises en charge.',
+          '[Manuel Mylio : installer Mylio Photos](https://manual.mylio.com/topic/install-mylio-photos) — valeurs de RAM, de GPU et d’espace disque, indiquées pour la version 24.3.',
+          '[FAQ d’assistance de Mylio](https://support.mylio.com/faq) — application gratuite, essai de Mylio Photos+ et recherche de doublons.',
+          '[Annonce de Mylio sur la version gratuite](https://news.mylio.com/announcing-free-mylio-photos-software-without-file-limits-and-improved-mylio-photos-subscription/) — version gratuite et fonctions de Mylio Photos+.',
+          '[Conseils de stockage de Mylio](https://support.mylio.com/how-much-storage-do-i-need-for-mylio-photos) — tailles de disque et Vaults.',
+          '[Page des offres de Mylio](https://mylio.com/plans/) — descriptions de LifeCalendar, de la vue Carte et de SpaceSaver.',
         ],
       },
       relatedReading: {
@@ -1521,13 +1571,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-30',
-    dateModified: '2026-10-30',
-    next_refresh_due: '2027-04-30',
+    dateModified: '2026-12-18',
+    next_refresh_due: '2027-06-18',
     theme: 'Image & Video Generation',
     heroImage: '/images/mylio-photos-review-hero-ja.webp',
     title: 'Mylio Photosレビュー：端末内AI検索に対応したマルチデバイス写真ライブラリ',
     seoTitle: 'Mylio Photosレビュー：複数端末の写真管理とAI検索',
-    intro: 'Mylio Photosは、Windows・macOS・iOS・Android向けのクローズドソースの写真・動画・書類ライブラリで、自分の端末同士でファイルを同期します。Mylioによると、AIツール（SmartTag検索、顔認識、文字認識）はそれらの端末上で動作します。ダウンロードは無料で、有料プランはサブスクリプション制です。暗号化されたクラウドストレージもオプションで利用できます。このレビューは、2026年10月30日に確認したMylioのウェブサイト、リリースノート、App Storeの掲載情報、プライバシーポリシーに基づいており、現在のリリースはバージョン24.8です。',
+    intro: 'Mylio Photosは、Windows・macOS・iOS・Android向けのクローズドソースの写真・動画・書類ライブラリで、自分の端末同士でファイルを同期します。Mylioによると、AIツール（SmartTag検索、顔認識、文字認識）はそれらの端末上で動作します。ダウンロードは無料で、有料プランはサブスクリプション制です。暗号化されたクラウドストレージもオプションで利用できます。このレビューは、Mylioのウェブサイト、リリースノート、App Storeの掲載情報、プライバシーポリシーに基づいており、現在のリリースはバージョン24.8です。',
     metaDescription: 'Mylio Photosのレビュー。Windows・Mac・iPhone・Android向けのクローズドソース写真ライブラリで、Mylioによれば、AI検索と顔スキャンは端末上で動作します。',
     twitterDescription: 'Mylio Photosのレビュー：AI検索、顔認識、文字認識が端末上で動作するとMylioが説明する、マルチデバイス対応の写真ライブラリ。プラン、データの流れ、確認できなかった点。',
     audience: '写真がスマートフォン、パソコン、外付けドライブに散らばっていて、AI検索付きの同期ライブラリを探している方。AIがどこで動くのか、プランの料金、端末の外に出るデータは何かについて、情報源が何を確認しているかを知りたい方。',
@@ -1535,10 +1585,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     educationalLevel: 'Beginner',
     affiliateDisclosure: false,
     primaryTerm: 'mylio photos レビュー',
-    targetKeywords: ['mylio photos レビュー', 'mylio photos 24.8', '写真ライブラリ アプリ オフライン AI検索', '写真管理 顔認識 端末内', 'クラウドなし 写真 端末間同期', 'google フォト 代替 プライバシー'],
+    targetKeywords: ['mylio photos レビュー', 'mylio photos 24.8', '写真ライブラリ アプリ オフライン AI検索', '写真管理 顔認識 端末内', 'クラウドなし 写真 端末間同期', 'google フォト 代替 プライバシー', 'mylio photos 無料', 'mylio photos+'],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: '**Mylio Photosは、Windows・macOS・iOS・Android向けのクローズドソースの写真ライブラリで、Mylioによれば、AIツール（SmartTag検索、顔認識、文字認識）はお使いの端末上で動作します。** バージョン24.8の最終更新は2026年10月8日です。ダウンロードは無料で、有料プランはサブスクリプション制です。アプリ内のヘルプ用チャットボットがどこで動くかについては、Mylioは明記していません。',
+    leadAnswerBlock: '**Mylio Photosは、Windows・macOS・iOS・Android向けのクローズドソースの写真ライブラリで、Mylioによれば、AIツール（SmartTag検索、顔認識、文字認識）はお使いの端末上で動作します。** バージョン24.8の最新ビルドは2026年10月8日付です。ダウンロードは無料で、有料プランはサブスクリプション制です。アプリ内のヘルプ用チャットボットがどこで動くかについては、Mylioは明記していません。',
     quickAnswerTop: {
       ja: {
         question: 'Mylio PhotosはAIをお使いの端末上で実行しますか？',
@@ -1550,7 +1600,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'バージョン24.8：WindowsとAndroidはビルド7905（2026年10月8日）、macOSとiOSはビルド7904（2026年10月6日）。',
           'PromptQuorumは未検証：検索品質、顔認識の精度、OCRの結果は評価していません。',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1582,7 +1632,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: 'plain-terms',
-            text: '各端末にインストールしてサインインすると同期され、写真は最初に一度スキャンされます。MylioはAI処理のために自社サーバーへ何も送らないと説明していますが、クラウドストレージと共有アルバムはサーバーを使うオプション機能です。',
+            text: '各端末にインストールしてサインインすると同期され、写真は最初に一度スキャンされます。Mylioは、AIツールはお使いの端末上で動作すると説明していますが、クラウドストレージと共有アルバムはサーバーを使うオプション機能です。',
           },
         ],
         items: [
@@ -1595,7 +1645,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'このレビューは、2026年10月30日に確認したMylioのウェブサイト、リリースノート、App Storeの掲載情報、プライバシーポリシーに基づいています。PromptQuorumはMylio Photosをインストールしていないため、検索品質、速度、顔認識の精度は評価していません。',
+            text: 'このレビューは、Mylioのウェブサイト、リリースノート、App Storeの掲載情報、プライバシーポリシーに基づいています。PromptQuorumはMylio Photosをインストールしていないため、検索品質、速度、顔認識の精度は評価していません。',
           },
           {
             type: 'note',
@@ -1642,15 +1692,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '入手方法': '[Mylioのプライバシーポリシー](https://mylio.com/privacy/)：最終改訂は2018年5月14日',
           },
           { '項目': 'ソースコード', '入手方法': 'なし：プロプライエタリソフトウェア' },
+          { '項目': '利用者ごとの価格', '入手方法': '[登録ページ](https://mylio.com/signup-personal/)：月額$25、年額$240、2年で$360。通貨名の記載はありません' },
         ],
-        note: '確認したバージョン：Mylio Photos 24.8（macOSとiOSはビルド7904、WindowsとAndroidはビルド7905）。日本のApp StoreではMylio Premiumが月額¥4,000、年額¥40,000と表示されています。Mylioの登録ページは通貨名を示さずにドル建ての価格を表示しており、以前のMylioの告知（2024年）ではMylio Photos+が年額$119.99とされていたため、現在の価格は購入時にご確認ください。',
+        note: '確認したバージョン：Mylio Photos 24.8（macOSとiOSはビルド7904、WindowsとAndroidはビルド7905）。日本のApp StoreではMylio Premiumが月額¥4,000、年額¥40,000と表示されています。Mylioの登録ページは通貨名を示さずにドル建ての価格を表示しており、以前のMylioの告知（2024年）ではMylio Photos+が年額$119.99とされていたため、現在の価格は購入時にご確認ください。 無料版の発表では、デバイス同期は有料のMylio Photos+の機能とされています。',
       },
       requirements: {
         id: 'requirements',
         itemHeadings: true,
         title: '動作要件',
         content: [
-          '**Mylioはハードウェアの最小要件を公開しておらず、情報源にあるのは対応OSとiOSの要件だけです。**',
+          '**Mylioのサポートサイトには最小OSバージョンが載っており、バージョン24.3のマニュアルのページにはRAM・GPU・ディスクの数値が載っています。**',
         ],
         columns: ['項目', '情報源の記載'],
         rows: [
@@ -1658,16 +1709,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '項目': '対応OS',
             '情報源の記載': 'Windows（x64とARM64）、macOS、iOS・iPadOS 13.0以降、visionOS 1.0以降、Android',
           },
-          { '項目': '最小バージョン', '情報源の記載': 'ダウンロードページにはWindows・macOS・Androidの最小バージョンの記載がありません' },
+          { '項目': '最小バージョン', '情報源の記載': 'ダウンロードページには最小バージョンの記載がありませんが、Mylioのサポートページには、Windows 10バージョン21H2以降（64ビット）またはWindows 11、macOS 11、iOS 16、Android 11（64ビット）と記載されています。米国App Storeの掲載情報ではiOS 13.0です' },
           { '項目': 'アプリサイズ', '情報源の記載': 'iOSアプリは202.8 MB（米国App Storeの掲載情報）' },
           {
             '項目': 'アカウント',
             '情報源の記載': '端末はMylioアカウントを通じて同期されます（リリースノートの「devices signed into your account」）',
           },
-          { '項目': 'メモリ・GPU・ディスク', '情報源の記載': '確認した情報源には、RAM・GPU・ディスク容量の要件の記載がありません' },
+          { '項目': 'メモリ・GPU・ディスク', '情報源の記載': 'バージョン24.3のマニュアルには、RAM 8 GB（16 GB以上を推奨）、アプリ用の空きディスク容量64 GB、Windowsではメモリ4 GBのDirectX 12対応GPUと記載されています。Mylioのストレージのページによると、64 GBはアプリと作業ファイル用で、ライブラリ用ではありません' },
           { '項目': '言語', '情報源の記載': 'App Storeの掲載情報では英語のみ' },
         ],
-        note: 'これらの情報はMylioのダウンロードページと米国App Storeの掲載情報によるもので、PromptQuorumはインデックス作成にかかる時間やメモリ使用量を測定していません。',
+        note: 'これらの情報はMylioのダウンロードページ、サポートページ、バージョン24.3のマニュアルのページ、米国App Storeの掲載情報によるもので、PromptQuorumはインデックス作成にかかる時間やメモリ使用量を測定していません。',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -1707,6 +1758,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**整理。** アルバム、評価、カテゴリ、Spaces、ワークフロー。リリースノートによると、Family・Work・Custom Spacesには有料プランまたはトライアルが必要です。',
           '**編集とカメラ。** AutoToneやLevelsなどの基本的な編集ツールのほか、RAWとDNGに対応しています。バージョン24.8ではSonyのカメラが追加されました。',
           '**共有。** Shared Albumsと共有リンク。',
+          '**バックアップ。** Mylioは、Vaultを完全な解像度のライブラリ全体を保持する端末と説明しています。サポートページでは、少なくとも1つのVaultと、冗長化のための2つ目のVaultを勧めており、外付けハードディスクが一般的な出発点とされています。ドライブ容量の目安として、Mylioは1万～5万枚の家族アーカイブには2～4 TB、RAWとJPEGが混在する場合は4～8 TBを挙げています。',
+          '**重複写真。** MylioのFAQによると、Mylio Photos+はライブラリ内の重複写真を見つけて削除できます。',
+          '**閲覧。** Mylioのプランのページには、LifeCalendar（年・月・イベント別の写真）、旅行の写真向けの地図ビュー、SpaceSaverが挙げられています。Mylioによると、SpaceSaverは端末の容量を使い切らずに、スマートフォンやタブレットから大きなライブラリを参照できるようにします。',
         ],
         note: 'リリースノートでは、Mylio Drive+とSecureCloudのストレージオプションはAI機能とは別に記載されており、有料の追加機能です。',
       },
@@ -1729,7 +1783,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'データの流れとプライバシー',
         content: [
-          '**情報源によると、Mylioのサーバーや第三者に届くものは3つあり、いずれもAI処理ではありません。** 端末はMylioアカウントを通じて同期されます。オプションの有料機能Mylio Drive+は、ファイルの最適化されたコピーをBackblazeを基盤とするサーバーに保存し、アカウントにサインインした端末だけが読めるよう暗号化します（24.4のリリースノート）。Shared Albumsと共有リンクは、選んだ写真をMylioがホストするウェブページに公開します（2023年の発表資料）。',
+          '**情報源によると、Mylioのサーバーや第三者に届くものは3つあり、いずれもAI処理とは説明されていません。**ヘルプチャットがどこで動くかは示されていません。 端末はMylioアカウントを通じて同期されます。オプションの有料機能Mylio Drive+は、ファイルの最適化されたコピーをBackblazeを基盤とするサーバーに保存し、アカウントにサインインした端末だけが読めるよう暗号化します（24.4のリリースノート）。Shared Albumsと共有リンクは、選んだ写真をMylioがホストするウェブページに公開します（2023年の発表資料）。',
           'プライバシーポリシーの最終改訂日は2018年5月14日と記載されています。アカウント情報、コンテンツとそのメタデータ、利用データ、デバイス識別子が挙げられ、情報は米国またはその他の国で保存・処理される場合があるとされていますが、AI、顔認識、端末内処理には触れていません。米国App Storeのプライバシー表示では、氏名、デバイスID、ユーザーID、クラッシュデータが、分析とアプリ機能のために「ユーザーに紐づく」データとして挙げられています。',
         ],
         callouts: [
@@ -1754,9 +1808,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**AIが動く場所。** 端末内で動作するという記述はすべてMylio自身のものです。Learn Panelのチャットボットがどこで動き何を送るかは示されておらず、プライバシーポリシーはAIをカバーしていません。',
           '**AIの品質。** 検索の関連性、顔認識の精度、文字認識は検証していません。',
-          '**無料プラン。** リリースノートには無料プランへの言及がありますが、現在の登録ページは無料トライアル付きの有料プランを掲載しており、何が無料のまま残るかは書かれていません。',
+          '**無料プラン。** MylioのFAQと無料版の発表には無料アプリの説明がありますが、現在の登録ページは無料トライアル付きの有料プランだけを掲載しており、現時点で何が無料のまま残るかは確認できていません。',
           '**価格。** 登録ページは通貨名を示しておらず、ストアごとに価格が異なり、以前のMylioの投稿にはより低い金額が記載されています。',
-          '**最小要件。** 確認した情報源には、Windows・macOS・Androidの最小OSバージョンも、RAMやストレージの要件も記載がありません。',
+          '**最小要件。** RAM・GPU・ディスクの数値は、現行版ではなくバージョン24.3のマニュアルのページによるもので、App StoreとサポートページではiOSの最小バージョンが異なります。',
           '**Google Play。** Playの掲載情報を読み取れなかったため、データセーフティのラベルとAndroidでの価格は対象外です。',
         ],
       },
@@ -1809,16 +1863,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             a: 'Mylioのトップページには「run AI locally, no internet needed」とあり、「even offline」で検索できると書かれています。例外は挙げられていませんが、サインイン、同期、ヘルプチャットには当然ながら接続が必要です。',
           },
           {
-            q: 'Mylio Photosの料金はいくらですか？',
-            a: 'ダウンロードは無料で、有料プランはサブスクリプションです。ストアごとの価格は「入手方法」の注記をご覧ください。Mylioの登録ページには30日間の返金保証も表示されています。',
+            q: 'Mylio Photosは無料ですか？Mylio Photos+と料金は？',
+            a: 'Mylioによれば、一部は無料です。FAQには、無料のMylio Photosアプリは端末の内蔵ストレージと直接接続したハードディスクで動作すると書かれており、無料版の発表には端末数や写真数の制限は記載されておらず、Mylio Photos+がデバイス同期、Protection Vaults、Photo DeDupe、Secure Sharingを追加するとされています。現在の登録ページは有料プランだけを掲載しているため、頼りにする前に何が無料のまま残るかをご確認ください。有料プランはサブスクリプションで（ストアごとの価格は「入手方法」の注記をご覧ください）、Mylioの登録ページには30日間の返金保証が表示されています。',
           },
           {
             q: '支払う前に試せますか？',
-            a: 'はい。登録ページでは「Free Trial + Gift」が提供され、今日は請求されないと書かれています。トライアルの期間は明記されていません。',
+            a: 'はい。登録ページでは「Free Trial + Gift」が提供され、今日は請求されないと書かれています。MylioのFAQには、Mylio Photos+のすべての特典を14日間試せると書かれていますが、登録ページ自体には期間の記載がないため、購入時にご確認ください。',
           },
           {
             q: 'Mylioは写真をクラウドに送りますか？',
-            a: 'Mylioによれば、AIのためには送りません。ただし、オプションのMylio Drive+ストレージとShared Albumsは、「データの流れとプライバシー」で述べたとおり、ファイルをサーバーに保存または公開します。',
+            a: 'Mylioによれば、AIツールは端末上で動作します。ヘルプチャットがどこで動くかは示されていません。また、オプションのMylio Drive+ストレージとShared Albumsは、「データの流れとプライバシー」で述べたとおり、ファイルをサーバーに保存または公開します。',
           },
           {
             q: 'このプロジェクトはまだメンテナンスされていますか？',
@@ -1835,15 +1889,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: '情報源',
         items: [
-          '[Mylio Photosトップページ](https://mylio.com/) — 対応プラットフォーム、プラン、AI機能の説明。2026年10月30日確認。',
-          '[Mylioダウンロードページ](https://mylio.com/download/) — インストーラーとストアのリンク。2026年10月30日確認。',
-          '[Mylio登録ページ](https://mylio.com/signup-personal/) — プランと価格。2026年10月30日確認。',
-          '[Mylioの変更履歴とリリースノート](https://support.mylio.com/change-log-and-release-notes) — 24.7と24.8のバージョンとビルド日。2026年10月30日確認。',
-          '[Mylioのバージョン24リリースノート](https://support.mylio.com/version-24-release-notes) — Dynamic Search、顔スキャン、Learn Panelのチャット、Mylio Drive+。2026年10月30日確認。',
+          '[Mylio Photosトップページ](https://mylio.com/) — 対応プラットフォーム、プラン、AI機能の説明。',
+          '[Mylioダウンロードページ](https://mylio.com/download/) — インストーラーとストアのリンク。',
+          '[Mylio登録ページ](https://mylio.com/signup-personal/) — プランと価格。',
+          '[Mylioの変更履歴とリリースノート](https://support.mylio.com/change-log-and-release-notes) — 24.7と24.8のバージョンとビルド日。',
+          '[Mylioのバージョン24リリースノート](https://support.mylio.com/version-24-release-notes) — Dynamic Search、顔スキャン、Learn Panelのチャット、Mylio Drive+。',
           '[Mylioのプライバシーポリシー](https://mylio.com/privacy/) — 収集するデータと処理場所。2018年5月14日改訂。',
-          '[米国App StoreのMylio Photos](https://apps.apple.com/us/app/mylio-photos/id908787435) — バージョン24.8.7904、アプリ内課金、AIに関する記述、プライバシー表示。2026年10月30日確認。',
+          '[米国App StoreのMylio Photos](https://apps.apple.com/us/app/mylio-photos/id908787435) — バージョン24.8.7904、アプリ内課金、AIに関する記述、プライバシー表示。',
           '[Mylioのバージョン24発表資料](https://news.mylio.com/mylio-photos-new-version-to-solve-digital-clutter-privacy-concerns/) — SmartTag、ローカルの検索インデックス、Shared Albums。2023年8月30日公開。',
           '[Mylioの価格改定のお知らせ](https://inspire.mylio.com/important-announcement-mylio-photos-price-increase/) — 2024年のMylio Photos+の価格。',
+          '[Mylioの最小システム要件](https://support.mylio.com/minimum-system-requirements) — 対応OSのバージョン。',
+          '[Mylioマニュアル：Mylio Photosのインストール](https://manual.mylio.com/topic/install-mylio-photos) — RAM・GPU・ディスクの数値。バージョン24.3向けの記載。',
+          '[MylioサポートFAQ](https://support.mylio.com/faq) — 無料アプリ、Mylio Photos+のトライアル、重複写真の検出。',
+          '[Mylioの無料版に関する発表](https://news.mylio.com/announcing-free-mylio-photos-software-without-file-limits-and-improved-mylio-photos-subscription/) — 無料版とMylio Photos+の機能。',
+          '[Mylioのストレージの目安](https://support.mylio.com/how-much-storage-do-i-need-for-mylio-photos) — ドライブ容量とVault。',
+          '[Mylioのプランページ](https://mylio.com/plans/) — LifeCalendar、地図ビュー、SpaceSaverの説明。',
         ],
       },
       relatedReading: {
@@ -1863,13 +1923,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-30',
-    dateModified: '2026-10-30',
-    next_refresh_due: '2027-04-30',
+    dateModified: '2026-12-18',
+    next_refresh_due: '2027-06-18',
     theme: 'Image & Video Generation',
     heroImage: '/images/mylio-photos-review-hero-pt.webp',
     title: 'Análise do Mylio Photos: biblioteca de fotos multidispositivo com busca por IA no dispositivo',
     seoTitle: 'Análise do Mylio Photos: app de fotos multidispositivo, IA',
-    intro: 'O Mylio Photos é uma biblioteca de fotos, vídeos e documentos de código fechado para Windows, macOS, iOS e Android que sincroniza seus arquivos entre os seus próprios dispositivos e, segundo a Mylio, executa suas ferramentas de IA (busca com SmartTags, reconhecimento facial e reconhecimento de texto) nesses dispositivos. O download é gratuito e os planos pagos são assinaturas, com armazenamento em nuvem criptografado como opção. Esta análise reflete o site, as notas de versão, a página da App Store e a política de privacidade da Mylio conforme verificados em 30 de outubro de 2026; a versão atual é a 24.8.',
+    intro: 'O Mylio Photos é uma biblioteca de fotos, vídeos e documentos de código fechado para Windows, macOS, iOS e Android que sincroniza seus arquivos entre os seus próprios dispositivos e, segundo a Mylio, executa suas ferramentas de IA (busca com SmartTags, reconhecimento facial e reconhecimento de texto) nesses dispositivos. O download é gratuito e os planos pagos são assinaturas, com armazenamento em nuvem criptografado como opção. Esta análise reflete o site, as notas de versão, a página da App Store e a política de privacidade da Mylio; a versão atual é a 24.8.',
     metaDescription: 'Análise do Mylio Photos: fotos para Windows, Mac, iPhone e Android. Segundo a Mylio, busca por IA e leitura de rostos rodam nos seus dispositivos.',
     twitterDescription: 'Análise do Mylio Photos: uma biblioteca de fotos multidispositivo cuja busca por IA e reconhecimento de rostos e de texto rodam nos seus dispositivos, segundo a Mylio. Planos, fluxo de dados e o que não foi possível verificar.',
     audience: 'Pessoas com fotos espalhadas entre celulares, computadores e discos que querem uma biblioteca sincronizada com busca por IA e precisam saber o que as fontes confirmam sobre onde a IA roda, quanto custam os planos e o que sai do dispositivo.',
@@ -1879,6 +1939,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     primaryTerm: 'análise mylio photos',
     targetKeywords: [
       'análise mylio photos',
+      'mylio photos grátis',
+      'mylio photos+ preço',
       'mylio photos 24.8',
       'app biblioteca de fotos com busca por ia offline',
       'gerenciador de fotos com reconhecimento facial no dispositivo',
@@ -1887,7 +1949,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: '**O Mylio Photos é uma biblioteca de fotos de código fechado para Windows, macOS, iOS e Android que, segundo a Mylio, executa suas ferramentas de IA (busca com SmartTags, reconhecimento facial e reconhecimento de texto) nos seus próprios dispositivos.** A versão 24.8 foi atualizada pela última vez em 8 de outubro de 2026. O download é gratuito, os planos pagos são assinaturas e a Mylio não informa onde roda o chatbot de ajuda do app.',
+    leadAnswerBlock: '**Mylio Photos é uma biblioteca de fotos de código fechado para Windows, macOS, iOS e Android cuja busca com IA e reconhecimento facial rodam, segundo a Mylio, nos seus dispositivos.** O download é gratuito, os planos pagos são assinaturas e a Mylio não informa onde roda o chatbot.',
     quickAnswerTop: {
       pt: {
         question: 'O Mylio Photos executa sua IA nos seus próprios dispositivos?',
@@ -1899,7 +1961,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Versão 24.8: build 7905 para Windows e Android em 8 de outubro de 2026, build 7904 para macOS e iOS em 6 de outubro de 2026.',
           'Não testado pela PromptQuorum: qualidade da busca, precisão facial e resultados de OCR não foram avaliados.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1931,7 +1993,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: 'plain-terms',
-            text: 'Você instala em cada dispositivo, entra na conta para que eles sincronizem e deixa o app escanear suas fotos uma vez; segundo a Mylio, nada é enviado aos servidores dela para a IA, mas o armazenamento em nuvem e os álbuns compartilhados são recursos opcionais que usam servidores.',
+            text: 'Você instala em cada dispositivo, entra na conta para que eles sincronizem e deixa o app escanear suas fotos uma vez; segundo a Mylio, as ferramentas de IA dela rodam nos seus dispositivos, mas o armazenamento em nuvem e os álbuns compartilhados são recursos opcionais que usam servidores.',
           },
         ],
         items: [
@@ -1944,7 +2006,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'Esta análise se baseia no site, nas notas de versão, na página da App Store e na política de privacidade da Mylio, verificados em 30 de outubro de 2026. A PromptQuorum não instalou o Mylio Photos, então qualidade da busca, velocidade e precisão facial não foram avaliadas.',
+            text: 'Esta análise se baseia no site, nas notas de versão, na página da App Store e na política de privacidade da Mylio. A PromptQuorum não instalou o Mylio Photos, então qualidade da busca, velocidade e precisão facial não foram avaliadas.',
           },
           {
             type: 'note',
@@ -1997,15 +2059,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Onde obter': '[Política de privacidade da Mylio](https://mylio.com/privacy/): revisada pela última vez em 14 de maio de 2018',
           },
           { 'Opção': 'Código-fonte', 'Onde obter': 'Nenhum: software proprietário' },
+          { 'Opção': 'Preços por usuário', 'Onde obter': '[Página de cadastro](https://mylio.com/signup-personal/): $25 por mês, $240 por ano ou $360 por dois anos, sem nomear a moeda' },
         ],
-        note: 'Versão analisada: Mylio Photos 24.8 (build 7904 para macOS e iOS, build 7905 para Windows e Android). A App Store brasileira lista o Mylio Premium a R$ 129,90 por mês ou R$ 1.199,90 por ano. A página de cadastro da Mylio mostra preços em dólares sem nomear a moeda, e um anúncio anterior da Mylio (2024) lista o Mylio Photos+ a US$ 119,99 por ano; confirme o preço atual no momento da compra.',
+        note: 'Versão analisada: Mylio Photos 24.8 (build 7904 para macOS e iOS, build 7905 para Windows e Android). A App Store brasileira lista o Mylio Premium a R$ 129,90 por mês ou R$ 1.199,90 por ano. A página de cadastro da Mylio mostra preços em dólares sem nomear a moeda, e um anúncio anterior da Mylio (2024) lista o Mylio Photos+ a US$ 119,99 por ano; confirme o preço atual no momento da compra. O anúncio da versão gratuita coloca a sincronização entre dispositivos no plano pago Mylio Photos+.',
       },
       requirements: {
         id: 'requirements',
         itemHeadings: true,
         title: 'Requisitos',
         content: [
-          '**A Mylio não publica requisitos mínimos de hardware; as fontes trazem apenas os sistemas operacionais compatíveis e o requisito do iOS.**',
+          '**O site de suporte da Mylio lista as versões mínimas dos sistemas operacionais, e uma página do manual da versão 24.3 lista valores de RAM, GPU e disco.**',
         ],
         columns: ['Item', 'O que dizem as fontes'],
         rows: [
@@ -2015,7 +2078,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Item: 'Versões mínimas',
-            'O que dizem as fontes': 'A página de download não indica versão mínima de Windows, macOS ou Android',
+            'O que dizem as fontes': 'A página de download não indica versão mínima; a página de suporte da Mylio lista Windows 10 versão 21H2 ou posterior (64 bits) ou Windows 11, macOS 11, iOS 16 e Android 11 (64 bits), enquanto a página da App Store dos EUA indica iOS 13.0',
           },
           { Item: 'Tamanho do app', 'O que dizem as fontes': 'O app para iOS tem 202.8 MB (página da App Store dos EUA)' },
           {
@@ -2024,11 +2087,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Item: 'Memória, GPU, disco',
-            'O que dizem as fontes': 'As fontes lidas não publicam requisito de RAM, GPU ou espaço em disco',
+            'O que dizem as fontes': 'O manual da versão 24.3 lista 8 GB de RAM (recomendados 16 GB ou mais) e 64 GB de espaço livre em disco para o app, além de, no Windows, uma GPU compatível com DirectX 12 com 4 GB de memória; segundo a página de armazenamento da Mylio, os 64 GB são para o app e seus arquivos de trabalho, não para a biblioteca',
           },
           { Item: 'Idiomas', 'O que dizem as fontes': 'A página da App Store mostra apenas inglês' },
         ],
-        note: 'Esses dados vêm da página de download da Mylio e da página da App Store dos EUA; a PromptQuorum não mediu o tempo de indexação nem o uso de memória.',
+        note: 'Esses dados vêm da página de download da Mylio, de suas páginas de suporte, de uma página do manual da versão 24.3 e da página da App Store dos EUA; a PromptQuorum não mediu o tempo de indexação nem o uso de memória.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -2068,6 +2131,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Organização.** Álbuns, avaliações, categorias, Spaces e fluxos de trabalho; segundo as notas de versão, os Spaces Family, Work e Custom exigem um plano pago ou o teste.',
           '**Edição e câmeras.** Ferramentas básicas de edição como AutoTone e Levels, além de suporte a RAW e DNG; a versão 24.8 adicionou câmeras Sony.',
           '**Compartilhamento.** Shared Albums e links compartilháveis.',
+          '**Backup.** A Mylio descreve um Vault como um dispositivo que guarda sua biblioteca completa em resolução total; suas páginas de suporte sugerem pelo menos um Vault e um segundo para redundância, com um HD externo como ponto de partida comum. Para o tamanho do disco, a Mylio sugere de 2 a 4 TB para um arquivo familiar de 10.000 a 50.000 imagens e de 4 a 8 TB para RAW e JPEG misturados.',
+          '**Duplicatas.** Segundo as perguntas frequentes da Mylio, o Mylio Photos+ pode encontrar e remover fotos duplicadas.',
+          '**Navegação.** A página de planos da Mylio cita o LifeCalendar (fotos por ano, mês ou evento), uma visualização em mapa para fotos de viagem e o SpaceSaver, que, segundo a Mylio, mantém uma biblioteca grande acessível no celular ou tablet sem lotar o armazenamento.',
         ],
         note: 'As notas de versão listam as opções de armazenamento Mylio Drive+ e SecureCloud separadas dos recursos de IA; são extras pagos.',
       },
@@ -2090,7 +2156,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'Fluxo de dados e privacidade',
         content: [
-          '**Segundo as fontes, três coisas chegam aos servidores da Mylio ou a terceiros, e nenhuma delas é processamento de IA.** Os dispositivos sincronizam por meio de uma conta Mylio. O Mylio Drive+, um recurso pago opcional, guarda cópias otimizadas dos seus arquivos em servidores baseados na Backblaze, criptografadas para que só os dispositivos conectados à sua conta possam lê-las (notas da 24.4). Os Shared Albums e os links compartilháveis publicam as fotos que você escolher em páginas da web hospedadas pela Mylio (comunicado de lançamento de 2023).',
+          '**Segundo as fontes, três coisas chegam aos servidores da Mylio ou a terceiros, e nenhuma é descrita como processamento de IA.** Não se informa onde roda o chat de ajuda. Os dispositivos sincronizam por meio de uma conta Mylio. O Mylio Drive+, um recurso pago opcional, guarda cópias otimizadas dos seus arquivos em servidores baseados na Backblaze, criptografadas para que só os dispositivos conectados à sua conta possam lê-las (notas da 24.4). Os Shared Albums e os links compartilháveis publicam as fotos que você escolher em páginas da web hospedadas pela Mylio (comunicado de lançamento de 2023).',
           'A política de privacidade informa que foi revisada pela última vez em 14 de maio de 2018. Ela lista dados da conta, seu conteúdo e metadados, dados de uso e identificadores de dispositivo, diz que as informações podem ser armazenadas e processadas nos Estados Unidos ou em outros países, e não menciona IA, reconhecimento facial nem processamento no dispositivo. O rótulo de privacidade da App Store dos EUA lista nome, ID do dispositivo, ID do usuário e dados de falhas como vinculados a você, para análise e funcionamento do app.',
         ],
         callouts: [
@@ -2115,9 +2181,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Onde a IA roda.** Toda afirmação sobre o dispositivo vem da própria Mylio; onde o chatbot do Learn Panel roda e o que ele envia não é informado, e a política de privacidade não cobre IA.',
           '**Qualidade da IA.** Relevância da busca, precisão facial e reconhecimento de texto não foram testados.',
-          '**Plano gratuito.** As notas de versão mencionam um plano gratuito, mas a página de cadastro atual lista planos pagos com teste gratuito e não diz o que continua grátis.',
+          '**Plano gratuito.** As perguntas frequentes da Mylio e o anúncio da versão gratuita descrevem um app gratuito, mas a página de cadastro atual lista apenas planos pagos com teste gratuito, então o que continua grátis hoje não está confirmado.',
           '**Preço.** A página de cadastro não nomeia a moeda, os preços variam por loja e publicações antigas da Mylio trazem valores menores.',
-          '**Mínimos.** As fontes lidas não publicam versão mínima de Windows, macOS ou Android, nem requisito de RAM ou armazenamento.',
+          '**Mínimos.** Os valores de RAM, GPU e disco vêm de uma página do manual da versão 24.3, e não da versão atual, e a App Store e a página de suporte listam versões mínimas de iOS diferentes.',
           '**Google Play.** A página do Play não pôde ser lida, então o rótulo de segurança de dados e os preços no Android não estão cobertos.',
         ],
       },
@@ -2170,16 +2236,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             a: 'A página inicial da Mylio diz que você pode «run AI locally, no internet needed» e pesquisar «even offline»; ela não lista exceções, e login, sincronização e o chat de ajuda naturalmente precisam de conexão.',
           },
           {
-            q: 'Quanto custa o Mylio Photos?',
-            a: 'O download é gratuito e os planos pagos são assinaturas; os preços por loja estão na nota de «Onde obter». A página de cadastro da Mylio também mostra uma garantia de devolução de 30 dias.',
+            q: 'O Mylio Photos é gratuito e quanto custa?',
+            a: 'Em parte, segundo a Mylio. As perguntas frequentes dizem que o aplicativo gratuito Mylio Photos funciona com o armazenamento interno do dispositivo e com HDs conectados diretamente, e o anúncio da versão gratuita não menciona limite de dispositivos nem de fotos, enquanto o Mylio Photos+ acrescenta sincronização entre dispositivos, Protection Vaults, Photo DeDupe e Secure Sharing. A página de cadastro atual lista apenas planos pagos; por isso, confirme o que continua grátis antes de depender disso. Os planos pagos são assinaturas (os preços por loja estão na nota de «Onde obter»), e a página de cadastro da Mylio mostra uma garantia de devolução de 30 dias.',
           },
           {
             q: 'Posso testar antes de pagar?',
-            a: 'Sim: a página de cadastro oferece «Free Trial + Gift» e diz que você não será cobrado hoje. A duração do teste não é informada.',
+            a: 'Sim: a página de cadastro oferece «Free Trial + Gift» e diz que você não será cobrado hoje. As perguntas frequentes da Mylio dizem que você pode testar todos os benefícios do Mylio Photos+ por 14 dias; a própria página de cadastro não informa a duração, então confirme-a na hora do pagamento.',
           },
           {
             q: 'A Mylio envia minhas fotos para a nuvem?',
-            a: 'Não para a IA, segundo a Mylio. O armazenamento opcional Mylio Drive+ e os Shared Albums guardam ou publicam arquivos em servidores, como descrito em «Fluxo de dados e privacidade».',
+            a: 'Segundo a Mylio, as ferramentas de IA rodam nos seus dispositivos; não se informa onde roda o chat de ajuda. O armazenamento opcional Mylio Drive+ e os Shared Albums guardam ou publicam arquivos em servidores, como descrito em «Fluxo de dados e privacidade».',
           },
           {
             q: 'O projeto ainda é mantido?',
@@ -2196,15 +2262,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Fontes',
         items: [
-          '[Página inicial do Mylio Photos](https://mylio.com/) — plataformas, planos e descrição dos recursos de IA, verificada em 30 de outubro de 2026.',
-          '[Página de download da Mylio](https://mylio.com/download/) — instaladores e links das lojas, verificada em 30 de outubro de 2026.',
-          '[Página de cadastro da Mylio](https://mylio.com/signup-personal/) — planos e preços, verificada em 30 de outubro de 2026.',
-          '[Registro de alterações e notas de versão da Mylio](https://support.mylio.com/change-log-and-release-notes) — versões 24.7 e 24.8 com datas de build, verificado em 30 de outubro de 2026.',
-          '[Notas de versão da Mylio para a versão 24](https://support.mylio.com/version-24-release-notes) — Dynamic Search, leitura de rostos, chat do Learn Panel e Mylio Drive+, verificadas em 30 de outubro de 2026.',
+          '[Página inicial do Mylio Photos](https://mylio.com/) — plataformas, planos e descrição dos recursos de IA.',
+          '[Página de download da Mylio](https://mylio.com/download/) — instaladores e links das lojas.',
+          '[Página de cadastro da Mylio](https://mylio.com/signup-personal/) — planos e preços.',
+          '[Registro de alterações e notas de versão da Mylio](https://support.mylio.com/change-log-and-release-notes) — versões 24.7 e 24.8 com datas de build.',
+          '[Notas de versão da Mylio para a versão 24](https://support.mylio.com/version-24-release-notes) — Dynamic Search, leitura de rostos, chat do Learn Panel e Mylio Drive+.',
           '[Política de privacidade da Mylio](https://mylio.com/privacy/) — dados coletados e locais de processamento, revisada em 14 de maio de 2018.',
-          '[Mylio Photos na App Store dos EUA](https://apps.apple.com/us/app/mylio-photos/id908787435) — versão 24.8.7904, compras no app, afirmação sobre IA e rótulo de privacidade, verificados em 30 de outubro de 2026.',
+          '[Mylio Photos na App Store dos EUA](https://apps.apple.com/us/app/mylio-photos/id908787435) — versão 24.8.7904, compras no app, afirmação sobre IA e rótulo de privacidade.',
           '[Comunicado de lançamento da versão 24 da Mylio](https://news.mylio.com/mylio-photos-new-version-to-solve-digital-clutter-privacy-concerns/) — SmartTags, índice de busca local e Shared Albums, publicado em 30 de agosto de 2023.',
           '[Anúncio de preços da Mylio](https://inspire.mylio.com/important-announcement-mylio-photos-price-increase/) — preços do Mylio Photos+ em 2024.',
+          '[Requisitos mínimos do sistema da Mylio](https://support.mylio.com/minimum-system-requirements) — versões de sistema operacional compatíveis.',
+          '[Manual da Mylio: instalar o Mylio Photos](https://manual.mylio.com/topic/install-mylio-photos) — valores de RAM, GPU e disco, indicados para a versão 24.3.',
+          '[Perguntas frequentes de suporte da Mylio](https://support.mylio.com/faq) — aplicativo gratuito, teste do Mylio Photos+ e localizador de duplicatas.',
+          '[Anúncio da Mylio sobre a versão gratuita](https://news.mylio.com/announcing-free-mylio-photos-software-without-file-limits-and-improved-mylio-photos-subscription/) — versão gratuita e recursos do Mylio Photos+.',
+          '[Orientação de armazenamento da Mylio](https://support.mylio.com/how-much-storage-do-i-need-for-mylio-photos) — tamanhos de disco e Vaults.',
+          '[Página de planos da Mylio](https://mylio.com/plans/) — descrições do LifeCalendar, da visualização em mapa e do SpaceSaver.',
         ],
       },
       relatedReading: {
@@ -2224,13 +2296,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-30',
-    dateModified: '2026-10-30',
-    next_refresh_due: '2027-04-30',
+    dateModified: '2026-12-18',
+    next_refresh_due: '2027-06-18',
     theme: 'Image & Video Generation',
     heroImage: '/images/mylio-photos-review-hero-ar.webp',
     title: 'مراجعة Mylio Photos: مكتبة صور متعددة الأجهزة مع بحث بالذكاء الاصطناعي على الجهاز',
     seoTitle: 'مراجعة Mylio Photos: تطبيق صور متعدد الأجهزة وبحث ذكي',
-    intro: 'Mylio Photos مكتبة مغلقة المصدر للصور ومقاطع الفيديو والمستندات على Windows وmacOS وiOS وAndroid، تزامن ملفاتك بين أجهزتك أنت، وتقول Mylio إنها تشغّل أدوات الذكاء الاصطناعي فيها (بحث SmartTag والتعرف على الوجوه والتعرف على النص) على هذه الأجهزة. التنزيل مجاني والخطط المدفوعة اشتراكات، مع تخزين سحابي مشفّر اختياري. تعكس هذه المراجعة موقع Mylio وملاحظات الإصدار وصفحة App Store وسياسة الخصوصية كما جرى التحقق منها في 30 أكتوبر 2026؛ والإصدار الحالي هو 24.8.',
+    intro: 'Mylio Photos مكتبة مغلقة المصدر للصور ومقاطع الفيديو والمستندات على Windows وmacOS وiOS وAndroid، تزامن ملفاتك بين أجهزتك أنت، وتقول Mylio إنها تشغّل أدوات الذكاء الاصطناعي فيها (بحث SmartTag والتعرف على الوجوه والتعرف على النص) على هذه الأجهزة. التنزيل مجاني والخطط المدفوعة اشتراكات، مع تخزين سحابي مشفّر اختياري. تعكس هذه المراجعة موقع Mylio وملاحظات الإصدار وصفحة App Store وسياسة الخصوصية؛ والإصدار الحالي هو 24.8.',
     metaDescription: 'مراجعة Mylio Photos: مكتبة صور مغلقة المصدر لأجهزة Windows وMac وiPhone وAndroid. تقول Mylio إن البحث بالذكاء الاصطناعي ومسح الوجوه يعملان على أجهزتك.',
     twitterDescription: 'مراجعة Mylio Photos: مكتبة صور متعددة الأجهزة يعمل فيها البحث بالذكاء الاصطناعي والتعرف على الوجوه والنص على أجهزتك بحسب Mylio. الخطط وتدفق البيانات وما تعذّر التحقق منه.',
     audience: 'أصحاب الصور المتفرقة بين الهواتف والحواسيب والأقراص الذين يريدون مكتبة متزامنة مع بحث بالذكاء الاصطناعي، ويحتاجون إلى معرفة ما تؤكده المصادر عن مكان تشغيل الذكاء الاصطناعي وتكلفة الخطط وما يغادر الجهاز.',
@@ -2240,6 +2312,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     primaryTerm: 'مراجعة mylio photos',
     targetKeywords: [
       'مراجعة mylio photos',
+      'mylio photos مجاني',
+      'سعر mylio photos',
       'mylio photos 24.8',
       'تطبيق مكتبة صور مع بحث بالذكاء الاصطناعي دون اتصال',
       'مدير صور مع التعرف على الوجوه على الجهاز',
@@ -2248,7 +2322,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: '**Mylio Photos مكتبة صور مغلقة المصدر لأجهزة Windows وmacOS وiOS وAndroid، وتقول Mylio إنها تشغّل أدوات الذكاء الاصطناعي فيها (بحث SmartTag والتعرف على الوجوه والتعرف على النص) على أجهزتك أنت.** آخر تحديث للإصدار 24.8 كان في 8 أكتوبر 2026. التنزيل مجاني والخطط المدفوعة اشتراكات، ولا تذكر Mylio أين يعمل روبوت المساعدة داخل التطبيق.',
+    leadAnswerBlock: '**Mylio Photos مكتبة صور مغلقة المصدر لأنظمة Windows وmacOS وiOS وAndroid، وتقول Mylio إن بحثها بالذكاء الاصطناعي والتعرف على الوجوه يعملان على أجهزتك.** التنزيل مجاني والخطط المدفوعة اشتراكات، ولا تذكر Mylio أين يعمل روبوت المساعدة.',
     quickAnswerTop: {
       ar: {
         question: 'هل يشغّل Mylio Photos الذكاء الاصطناعي على أجهزتك أنت؟',
@@ -2260,7 +2334,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'الإصدار 24.8: البناء 7905 لـ Windows وAndroid في 8 أكتوبر 2026، والبناء 7904 لـ macOS وiOS في 6 أكتوبر 2026.',
           'لم تختبره PromptQuorum: جودة البحث ودقة الوجوه ونتائج OCR غير مقيَّمة.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -2292,7 +2366,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: 'plain-terms',
-            text: 'تثبّته على كل جهاز وتسجّل الدخول ليتزامن، ثم يمسح صورك مرة واحدة؛ وتقول Mylio إنه لا يُرسل شيء إلى خوادمها من أجل الذكاء الاصطناعي، لكن التخزين السحابي والألبومات المشتركة ميزتان اختياريتان تستخدمان الخوادم.',
+            text: 'تثبّته على كل جهاز وتسجّل الدخول ليتزامن، ثم يمسح صورك مرة واحدة؛ وتقول Mylio إن أدوات الذكاء الاصطناعي لديها تعمل على أجهزتك، لكن التخزين السحابي والألبومات المشتركة ميزتان اختياريتان تستخدمان الخوادم.',
           },
         ],
         items: [
@@ -2305,7 +2379,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'تستند هذه المراجعة إلى موقع Mylio وملاحظات الإصدار وصفحة App Store وسياسة الخصوصية، وقد جرى التحقق منها في 30 أكتوبر 2026. لم تثبّت PromptQuorum تطبيق Mylio Photos، لذا لم تُقيَّم جودة البحث والسرعة ودقة الوجوه.',
+            text: 'تستند هذه المراجعة إلى موقع Mylio وملاحظات الإصدار وصفحة App Store وسياسة الخصوصية. لم تثبّت PromptQuorum تطبيق Mylio Photos، لذا لم تُقيَّم جودة البحث والسرعة ودقة الوجوه.',
           },
           {
             type: 'note',
@@ -2358,15 +2432,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'مصدر الحصول عليه': '[سياسة الخصوصية لدى Mylio](https://mylio.com/privacy/): نُقحت آخر مرة في 14 مايو 2018',
           },
           { 'الخيار': 'الشيفرة المصدرية', 'مصدر الحصول عليه': 'لا توجد: برنامج مملوك' },
+          { 'الخيار': 'الأسعار لكل مستخدم', 'مصدر الحصول عليه': '[صفحة التسجيل](https://mylio.com/signup-personal/): $25 شهريًا أو $240 سنويًا أو $360 لسنتين، دون تسمية العملة' },
         ],
-        note: 'الإصدار الذي روجع: Mylio Photos 24.8 (البناء 7904 لـ macOS وiOS، والبناء 7905 لـ Windows وAndroid). يعرض App Store الأمريكي Mylio Premium بسعر $25.00 شهريًا أو $239.99 سنويًا. وتعرض صفحة التسجيل لدى Mylio الفردي بسعر $25 شهريًا أو $240 سنويًا، وDuo بسعر $40 أو $384، وFamily بسعر $50 أو $480، دون تسمية العملة؛ وتذكر إعلانات أقدم لـ Mylio (2024) أن Mylio Photos+ بسعر $119.99 سنويًا، فتأكد من السعر الحالي عند الدفع.',
+        note: 'الإصدار الذي روجع: Mylio Photos 24.8 (البناء 7904 لـ macOS وiOS، والبناء 7905 لـ Windows وAndroid). يعرض App Store الأمريكي Mylio Premium بسعر $25.00 شهريًا أو $239.99 سنويًا. وتعرض صفحة التسجيل لدى Mylio الفردي بسعر $25 شهريًا أو $240 سنويًا، وDuo بسعر $40 أو $384، وFamily بسعر $50 أو $480، دون تسمية العملة؛ وتذكر إعلانات أقدم لـ Mylio (2024) أن Mylio Photos+ بسعر $119.99 سنويًا، فتأكد من السعر الحالي عند الدفع. ويُدرج إعلان النسخة المجانية مزامنة الأجهزة ضمن Mylio Photos+ المدفوع.',
       },
       requirements: {
         id: 'requirements',
         itemHeadings: true,
         title: 'المتطلبات',
         content: [
-          '**لا تنشر Mylio حدًّا أدنى للعتاد؛ وتذكر المصادر أنظمة التشغيل المدعومة ومتطلب iOS فقط.**',
+          '**يسرد موقع الدعم لدى Mylio الحد الأدنى لإصدارات أنظمة التشغيل، وتسرد صفحة من دليل الإصدار 24.3 أرقام الذاكرة وGPU والقرص.**',
         ],
         columns: ['البند', 'ما تقوله المصادر'],
         rows: [
@@ -2376,7 +2451,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'البند': 'الحد الأدنى للإصدارات',
-            'ما تقوله المصادر': 'لا تذكر صفحة التنزيل حدًّا أدنى لإصدار Windows أو macOS أو Android',
+            'ما تقوله المصادر': 'لا تذكر صفحة التنزيل حدًّا أدنى للإصدارات، لكن صفحة الدعم لدى Mylio تسرد Windows 10 الإصدار 21H2 أو أحدث (64 بت) أو Windows 11 وmacOS 11 وiOS 16 وAndroid 11 (64 بت)، بينما تذكر صفحة App Store الأمريكي iOS 13.0',
           },
           { 'البند': 'حجم التطبيق', 'ما تقوله المصادر': 'حجم تطبيق iOS هو 202.8 MB (صفحة App Store الأمريكي)' },
           {
@@ -2385,11 +2460,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'البند': 'الذاكرة وGPU والقرص',
-            'ما تقوله المصادر': 'لا تنشر المصادر التي قُرئت أي متطلبات للذاكرة أو GPU أو مساحة القرص',
+            'ما تقوله المصادر': 'يسرد دليل الإصدار 24.3 ذاكرة RAM بسعة 8 GB (يُوصى بـ 16 GB أو أكثر) و64 GB من مساحة القرص الحرة للتطبيق، إضافةً إلى GPU يدعم DirectX 12 بذاكرة 4 GB على Windows؛ وبحسب صفحة التخزين لدى Mylio فإن 64 GB مخصصة للتطبيق وملفات عمله لا للمكتبة',
           },
           { 'البند': 'اللغات', 'ما تقوله المصادر': 'تُظهر صفحة App Store الإنجليزية فقط' },
         ],
-        note: 'تأتي هذه التفاصيل من صفحة التنزيل لدى Mylio وصفحة App Store الأمريكي؛ ولم تقِس PromptQuorum زمن الفهرسة ولا استخدام الذاكرة.',
+        note: 'تأتي هذه التفاصيل من صفحة التنزيل لدى Mylio وصفحات الدعم وصفحة من دليل الإصدار 24.3 وصفحة App Store الأمريكي؛ ولم تقِس PromptQuorum زمن الفهرسة ولا استخدام الذاكرة.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -2429,6 +2504,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**التنظيم.** ألبومات وتقييمات وفئات وSpaces وسير عمل؛ وتقول ملاحظات الإصدار إن Spaces من نوع Family وWork وCustom تتطلب خطة مدفوعة أو الفترة التجريبية.',
           '**التحرير والكاميرات.** أدوات تحرير أساسية مثل AutoTone وLevels، ودعم لـ RAW وDNG؛ وأضاف الإصدار 24.8 دعم كاميرات Sony.',
           '**المشاركة.** Shared Albums وروابط المشاركة.',
+          '**النسخ الاحتياطي.** تصف Mylio الـ Vault بأنه جهاز يحتفظ بمكتبتك الكاملة بدقتها الأصلية؛ وتقترح صفحات الدعم لديها Vault واحدًا على الأقل وثانيًا للتكرار، مع قرص صلب خارجي كنقطة بداية شائعة. وعن حجم القرص، تقترح Mylio من 2 إلى 4 TB لأرشيف عائلي من 10,000 إلى 50,000 صورة، ومن 4 إلى 8 TB لخليط من RAW وJPEG.',
+          '**الصور المكررة.** تقول الأسئلة الشائعة لدى Mylio إن Mylio Photos+ يستطيع العثور على الصور المكررة وإزالتها.',
+          '**التصفح.** تذكر صفحة الخطط لدى Mylio ميزة LifeCalendar (الصور بحسب السنة أو الشهر أو الحدث) وعرض الخريطة لصور الرحلات وSpaceSaver الذي تقول Mylio إنه يُبقي المكتبة الكبيرة متاحة على الهاتف أو الجهاز اللوحي دون ملء مساحة تخزينه.',
         ],
         note: 'تسرد ملاحظات الإصدار خياري التخزين Mylio Drive+ وSecureCloud منفصلين عن ميزات الذكاء الاصطناعي؛ وهما إضافتان مدفوعتان.',
       },
@@ -2451,7 +2529,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'تدفق البيانات والخصوصية',
         content: [
-          '**بحسب المصادر، تصل ثلاثة أشياء إلى خوادم Mylio أو أطراف أخرى، وليس أيٌّ منها معالجة بالذكاء الاصطناعي.** تتزامن الأجهزة عبر حساب Mylio. ويخزّن Mylio Drive+، وهو ميزة مدفوعة اختيارية، نسخًا محسّنة من ملفاتك على خوادم قائمة على Backblaze، مشفّرة بحيث لا تقرؤها سوى الأجهزة المسجَّل دخولها إلى حسابك (ملاحظات 24.4). وتنشر Shared Albums وروابط المشاركة الصور التي تختارها على صفحات ويب تستضيفها Mylio (إعلان الإطلاق عام 2023).',
+          '**بحسب المصادر، تصل ثلاثة أشياء إلى خوادم Mylio أو أطراف أخرى، ولا يوصف أيٌّ منها بأنه معالجة بالذكاء الاصطناعي.** ولا يُذكر أين تعمل دردشة المساعدة. تتزامن الأجهزة عبر حساب Mylio. ويخزّن Mylio Drive+، وهو ميزة مدفوعة اختيارية، نسخًا محسّنة من ملفاتك على خوادم قائمة على Backblaze، مشفّرة بحيث لا تقرؤها سوى الأجهزة المسجَّل دخولها إلى حسابك (ملاحظات 24.4). وتنشر Shared Albums وروابط المشاركة الصور التي تختارها على صفحات ويب تستضيفها Mylio (إعلان الإطلاق عام 2023).',
           'تذكر سياسة الخصوصية أنها نُقحت آخر مرة في 14 مايو 2018. وهي تسرد بيانات الحساب ومحتواك وبياناته الوصفية وبيانات الاستخدام ومعرّفات الأجهزة، وتقول إن المعلومات قد تُخزَّن وتُعالَج في الولايات المتحدة أو بلدان أخرى، ولا تذكر الذكاء الاصطناعي ولا التعرف على الوجوه ولا المعالجة على الجهاز. وتسرد بطاقة الخصوصية في App Store الأمريكي الاسم ومعرّف الجهاز ومعرّف المستخدم وبيانات الأعطال بوصفها مرتبطة بك، لأغراض التحليلات ووظائف التطبيق.',
         ],
         callouts: [
@@ -2476,9 +2554,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**مكان تشغيل الذكاء الاصطناعي.** كل عبارة عن المعالجة على الجهاز هي من Mylio نفسها؛ ولم يُذكر أين يعمل روبوت Learn Panel وما يرسله، ولا تغطي سياسة الخصوصية الذكاء الاصطناعي.',
           '**جودة الذكاء الاصطناعي.** لم تُختبر صلة نتائج البحث ودقة الوجوه والتعرف على النص.',
-          '**الخطة المجانية.** تشير ملاحظات الإصدار إلى خطة مجانية، لكن صفحة التسجيل الحالية تسرد خططًا مدفوعة مع فترة تجريبية ولا تقول ما الذي يبقى مجانيًا.',
+          '**الخطة المجانية.** تصف الأسئلة الشائعة لدى Mylio وإعلان النسخة المجانية تطبيقًا مجانيًا، لكن صفحة التسجيل الحالية تسرد خططًا مدفوعة فقط مع فترة تجريبية، لذا لم يتأكد ما الذي يبقى مجانيًا اليوم.',
           '**السعر.** لا تسمّي صفحة التسجيل عملتها، وتختلف الأسعار بحسب المتجر، وتذكر منشورات أقدم لـ Mylio أرقامًا أقل.',
-          '**الحد الأدنى.** لا تذكر المصادر التي قُرئت حدًّا أدنى لإصدار Windows أو macOS أو Android، ولا متطلبات للذاكرة أو التخزين.',
+          '**الحد الأدنى.** أرقام الذاكرة وGPU والقرص مأخوذة من صفحة دليل للإصدار 24.3 لا للإصدار الحالي، وتذكر صفحة App Store وصفحة الدعم حدودًا دنيا مختلفة لنظام iOS.',
           '**Google Play.** تعذّرت قراءة صفحة Play، لذا لا تشمل المراجعة بطاقة أمان البيانات فيها ولا أسعار Android.',
         ],
       },
@@ -2531,16 +2609,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             a: 'تقول الصفحة الرئيسية لدى Mylio إنك تستطيع «run AI locally, no internet needed» والبحث «even offline»؛ ولا تذكر استثناءات، وتحتاج عمليات تسجيل الدخول والمزامنة ودردشة المساعدة إلى اتصال بطبيعتها.',
           },
           {
-            q: 'كم يكلّف Mylio Photos؟',
-            a: 'التنزيل مجاني والخطط المدفوعة اشتراكات؛ وأسعار المتاجر في ملاحظة «كيف تحصل عليه». وتعرض صفحة التسجيل لدى Mylio أيضًا ضمان استرداد لمدة 30 يومًا.',
+            q: 'هل Mylio Photos مجاني، وكم يكلّف؟',
+            a: 'جزئيًا بحسب Mylio. تقول الأسئلة الشائعة لديها إن تطبيق Mylio Photos المجاني يعمل مع التخزين المدمج في جهازك والأقراص الصلبة الموصولة به مباشرة، ولا يذكر إعلان النسخة المجانية حدًّا للأجهزة أو الصور، بينما يضيف Mylio Photos+ مزامنة الأجهزة وProtection Vaults وPhoto DeDupe وSecure Sharing. وتسرد صفحة التسجيل الحالية خططًا مدفوعة فقط، فتأكد مما يبقى مجانيًا قبل الاعتماد عليه. والخطط المدفوعة اشتراكات (أسعار المتاجر في ملاحظة «كيف تحصل عليه»)، وتعرض صفحة التسجيل لدى Mylio ضمان استرداد لمدة 30 يومًا.',
           },
           {
             q: 'هل يمكنني تجربته قبل الدفع؟',
-            a: 'نعم: تعرض صفحة التسجيل «Free Trial + Gift» وتقول إنك لن تُحاسَب اليوم. ولم تُذكر مدة الفترة التجريبية.',
+            a: 'نعم: تعرض صفحة التسجيل «Free Trial + Gift» وتقول إنك لن تُحاسَب اليوم. وتقول الأسئلة الشائعة لدى Mylio إنك تستطيع تجربة كل مزايا Mylio Photos+ لمدة 14 يومًا؛ أما صفحة التسجيل نفسها فلا تذكر المدة، فتأكد منها عند الدفع.',
           },
           {
             q: 'هل ترسل Mylio صوري إلى السحابة؟',
-            a: 'ليس من أجل الذكاء الاصطناعي، بحسب Mylio. أما تخزين Mylio Drive+ الاختياري وShared Albums فيخزّنان الملفات أو ينشرانها على الخوادم، كما هو موضح في «تدفق البيانات والخصوصية».',
+            a: 'تقول Mylio إن أدوات الذكاء الاصطناعي لديها تعمل على أجهزتك، ولا يُذكر أين تعمل دردشة المساعدة. أما تخزين Mylio Drive+ الاختياري وShared Albums فيخزّنان الملفات أو ينشرانها على الخوادم، كما هو موضح في «تدفق البيانات والخصوصية».',
           },
           {
             q: 'هل ما زال المشروع يُصان؟',
@@ -2557,15 +2635,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'المصادر',
         items: [
-          '[الصفحة الرئيسية لـ Mylio Photos](https://mylio.com/) — المنصات والخطط ووصف ميزات الذكاء الاصطناعي، روجعت في 30 أكتوبر 2026.',
-          '[صفحة التنزيل لدى Mylio](https://mylio.com/download/) — المثبّتات وروابط المتاجر، روجعت في 30 أكتوبر 2026.',
-          '[صفحة التسجيل لدى Mylio](https://mylio.com/signup-personal/) — الخطط والأسعار، روجعت في 30 أكتوبر 2026.',
-          '[سجل التغييرات وملاحظات الإصدار لدى Mylio](https://support.mylio.com/change-log-and-release-notes) — الإصداران 24.7 و24.8 مع تواريخ البناء، روجع في 30 أكتوبر 2026.',
-          '[ملاحظات إصدار Mylio للإصدار 24](https://support.mylio.com/version-24-release-notes) — Dynamic Search ومسح الوجوه ودردشة Learn Panel وMylio Drive+، روجعت في 30 أكتوبر 2026.',
+          '[الصفحة الرئيسية لـ Mylio Photos](https://mylio.com/) — المنصات والخطط ووصف ميزات الذكاء الاصطناعي.',
+          '[صفحة التنزيل لدى Mylio](https://mylio.com/download/) — المثبّتات وروابط المتاجر.',
+          '[صفحة التسجيل لدى Mylio](https://mylio.com/signup-personal/) — الخطط والأسعار.',
+          '[سجل التغييرات وملاحظات الإصدار لدى Mylio](https://support.mylio.com/change-log-and-release-notes) — الإصداران 24.7 و24.8 مع تواريخ البناء.',
+          '[ملاحظات إصدار Mylio للإصدار 24](https://support.mylio.com/version-24-release-notes) — Dynamic Search ومسح الوجوه ودردشة Learn Panel وMylio Drive+.',
           '[سياسة الخصوصية لدى Mylio](https://mylio.com/privacy/) — البيانات المجمَّعة وأماكن المعالجة، نُقحت في 14 مايو 2018.',
-          '[Mylio Photos على App Store الأمريكي](https://apps.apple.com/us/app/mylio-photos/id908787435) — الإصدار 24.8.7904 وعمليات الشراء داخل التطبيق وعبارة الذكاء الاصطناعي وبطاقة الخصوصية، روجعت في 30 أكتوبر 2026.',
+          '[Mylio Photos على App Store الأمريكي](https://apps.apple.com/us/app/mylio-photos/id908787435) — الإصدار 24.8.7904 وعمليات الشراء داخل التطبيق وعبارة الذكاء الاصطناعي وبطاقة الخصوصية.',
           '[إعلان إطلاق الإصدار 24 من Mylio](https://news.mylio.com/mylio-photos-new-version-to-solve-digital-clutter-privacy-concerns/) — SmartTags وفهرس البحث المحلي وShared Albums، نُشر في 30 أغسطس 2023.',
           '[إعلان أسعار Mylio](https://inspire.mylio.com/important-announcement-mylio-photos-price-increase/) — أسعار Mylio Photos+ عام 2024.',
+          '[الحد الأدنى لمتطلبات نظام Mylio](https://support.mylio.com/minimum-system-requirements) — إصدارات أنظمة التشغيل المدعومة.',
+          '[دليل Mylio: تثبيت Mylio Photos](https://manual.mylio.com/topic/install-mylio-photos) — أرقام الذاكرة وGPU والقرص، مذكورة للإصدار 24.3.',
+          '[الأسئلة الشائعة لدعم Mylio](https://support.mylio.com/faq) — التطبيق المجاني وتجربة Mylio Photos+ والبحث عن الصور المكررة.',
+          '[إعلان Mylio عن النسخة المجانية](https://news.mylio.com/announcing-free-mylio-photos-software-without-file-limits-and-improved-mylio-photos-subscription/) — النسخة المجانية ومزايا Mylio Photos+.',
+          '[إرشادات التخزين لدى Mylio](https://support.mylio.com/how-much-storage-do-i-need-for-mylio-photos) — أحجام الأقراص وVaults.',
+          '[صفحة الخطط لدى Mylio](https://mylio.com/plans/) — وصف LifeCalendar وعرض الخريطة وSpaceSaver.',
         ],
       },
       relatedReading: {
@@ -2585,13 +2669,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-30',
-    dateModified: '2026-10-30',
-    next_refresh_due: '2027-04-30',
+    dateModified: '2026-12-18',
+    next_refresh_due: '2027-06-18',
     theme: 'Image & Video Generation',
     heroImage: '/images/mylio-photos-review-hero-zh.webp',
     title: 'Mylio Photos 评测：支持设备端 AI 搜索的多设备照片库',
     seoTitle: 'Mylio Photos 评测：多设备照片库与 AI 搜索',
-    intro: 'Mylio Photos 是适用于 Windows、macOS、iOS 和 Android 的闭源照片、视频和文档库，可在你自己的设备之间同步文件；据 Mylio 称，其 AI 工具（SmartTag 搜索、人脸识别和文字识别）在这些设备上运行。下载免费，付费方案为订阅制，另有可选的加密云存储。本评测依据 2026 年 10 月 30 日核查的 Mylio 官网、版本说明、App Store 页面和隐私政策；当前版本为 24.8。',
+    intro: 'Mylio Photos 是适用于 Windows、macOS、iOS 和 Android 的闭源照片、视频和文档库，可在你自己的设备之间同步文件；据 Mylio 称，其 AI 工具（SmartTag 搜索、人脸识别和文字识别）在这些设备上运行。下载免费，付费方案为订阅制，另有可选的加密云存储。本评测依据 Mylio 官网、版本说明、App Store 页面和隐私政策；当前版本为 24.8。',
     metaDescription: 'Mylio Photos 评测：适用于 Windows、Mac、iPhone 和 Android 的闭源照片库。据 Mylio 称，AI 搜索和人脸扫描在你的设备上运行。',
     twitterDescription: 'Mylio Photos 评测：据 Mylio 称，其 AI 搜索、人脸和文字识别在你的设备上运行的多设备照片库。方案、数据流向，以及未能核实的内容。',
     audience: '照片分散在手机、电脑和硬盘中、想要带 AI 搜索的同步照片库的用户，需要了解资料对 AI 运行位置、方案价格以及哪些数据会离开设备分别确认了什么。',
@@ -2599,10 +2683,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     educationalLevel: 'Beginner',
     affiliateDisclosure: false,
     primaryTerm: 'mylio photos 评测',
-    targetKeywords: ['mylio photos 评测', 'mylio photos 24.8', '离线 AI 搜索 照片库应用', '设备端人脸识别 照片管理', '无需云端 多设备同步照片', 'google 相册 私密替代'],
+    targetKeywords: ['mylio photos 评测', 'mylio photos 24.8', '离线 AI 搜索 照片库应用', '设备端人脸识别 照片管理', '无需云端 多设备同步照片', 'google 相册 私密替代', 'mylio photos 免费', 'mylio photos+ 价格'],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: '**Mylio Photos 是适用于 Windows、macOS、iOS 和 Android 的闭源照片库，据 Mylio 称，其 AI 工具（SmartTag 搜索、人脸识别和文字识别）在你自己的设备上运行。** 24.8 版最近一次更新是 2026 年 10 月 8 日。下载免费，付费方案为订阅制，Mylio 没有说明应用内帮助聊天机器人在哪里运行。',
+    leadAnswerBlock: '**Mylio Photos 是适用于 Windows、macOS、iOS 和 Android 的闭源照片库，据 Mylio 称，其 AI 工具（SmartTag 搜索、人脸识别和文字识别）在你自己的设备上运行。** 24.8 版的最新构建日期是 2026 年 10 月 8 日。下载免费，付费方案为订阅制，Mylio 没有说明应用内帮助聊天机器人在哪里运行。',
     quickAnswerTop: {
       zh: {
         question: 'Mylio Photos 的 AI 是否在你自己的设备上运行？',
@@ -2614,7 +2698,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '24.8 版：Windows 和 Android 为 2026 年 10 月 8 日的 7905 构建，macOS 和 iOS 为 2026 年 10 月 6 日的 7904 构建。',
           'PromptQuorum 未测试：搜索质量、人脸识别准确度和 OCR 结果均未评估。',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -2646,7 +2730,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: 'plain-terms',
-            text: '你在每台设备上安装并登录，让它们互相同步，然后让应用扫描一次照片；Mylio 称 AI 处理不会向其服务器发送任何内容，但云存储和共享相册是会使用服务器的可选功能。',
+            text: '你在每台设备上安装并登录，让它们互相同步，然后让应用扫描一次照片；Mylio 称其 AI 工具在你的设备上运行，但云存储和共享相册是会使用服务器的可选功能。',
           },
         ],
         items: [
@@ -2659,7 +2743,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: '本评测依据 2026 年 10 月 30 日核查的 Mylio 官网、版本说明、App Store 页面和隐私政策。PromptQuorum 没有安装 Mylio Photos，因此搜索质量、速度和人脸识别准确度均未评估。',
+            text: '本评测依据 Mylio 官网、版本说明、App Store 页面和隐私政策。PromptQuorum 没有安装 Mylio Photos，因此搜索质量、速度和人脸识别准确度均未评估。',
           },
           {
             type: 'note',
@@ -2706,15 +2790,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '获取方式': '[Mylio 隐私政策](https://mylio.com/privacy/)：最后修订于 2018 年 5 月 14 日',
           },
           { '选项': '源代码', '获取方式': '无：专有软件' },
+          { '选项': '每位用户的价格', '获取方式': '[注册页面](https://mylio.com/signup-personal/)：每月 $25、每年 $240 或两年 $360，未标明货币' },
         ],
-        note: '评测版本：Mylio Photos 24.8（macOS 和 iOS 为构建 7904，Windows 和 Android 为构建 7905）。美国 App Store 列出的 Mylio Premium 为每月 $25.00 或每年 $239.99。Mylio 注册页面显示 Individual 为每月 $25 或每年 $240，Duo 为 $40 或 $384，Family 为 $50 或 $480，但未标明货币；Mylio 较早的公告（2024 年）把 Mylio Photos+ 列为每年 $119.99，因此请在结账时确认当前价格。',
+        note: '评测版本：Mylio Photos 24.8（macOS 和 iOS 为构建 7904，Windows 和 Android 为构建 7905）。美国 App Store 列出的 Mylio Premium 为每月 $25.00 或每年 $239.99。Mylio 注册页面显示 Individual 为每月 $25 或每年 $240，Duo 为 $40 或 $384，Family 为 $50 或 $480，但未标明货币；Mylio 较早的公告（2024 年）把 Mylio Photos+ 列为每年 $119.99，因此请在结账时确认当前价格。免费版公告把设备同步列为付费版 Mylio Photos+ 的功能。',
       },
       requirements: {
         id: 'requirements',
         itemHeadings: true,
         title: '运行要求',
         content: [
-          '**Mylio 没有公布硬件最低要求；资料中只有支持的操作系统和 iOS 的要求。**',
+          '**Mylio 的支持网站列出了最低操作系统版本，版本 24.3 的手册页面列出了 RAM、GPU 和磁盘数值。**',
         ],
         columns: ['项目', '来源说明'],
         rows: [
@@ -2722,13 +2807,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '项目': '操作系统',
             '来源说明': 'Windows（x64 和 ARM64）、macOS、iOS 和 iPadOS 13.0 或更高版本、visionOS 1.0 或更高版本、Android',
           },
-          { '项目': '最低版本', '来源说明': '下载页面未列出 Windows、macOS 或 Android 的最低版本' },
+          { '项目': '最低版本', '来源说明': '下载页面未列出最低版本；Mylio 支持页面列出 Windows 10 21H2 或更高版本（64 位）或 Windows 11、macOS 11、iOS 16 和 Android 11（64 位），而美国 App Store 页面显示 iOS 13.0' },
           { '项目': '应用大小', '来源说明': 'iOS 应用为 202.8 MB（美国 App Store 页面）' },
           { '项目': '账户', '来源说明': '设备通过 Mylio 账户同步（版本说明中的“devices signed into your account”）' },
-          { '项目': '内存、GPU、磁盘', '来源说明': '所读资料均未公布 RAM、GPU 或磁盘空间要求' },
+          { '项目': '内存、GPU、磁盘', '来源说明': '24.3 版手册列出 8 GB RAM（建议 16 GB 或更多）和应用所需的 64 GB 可用磁盘空间，Windows 上另需带 4 GB 显存、支持 DirectX 12 的 GPU；据 Mylio 的存储页面，64 GB 是应用及其工作文件的空间，不含照片库' },
           { '项目': '语言', '来源说明': 'App Store 页面仅显示英语' },
         ],
-        note: '这些信息来自 Mylio 的下载页面和美国 App Store 页面；PromptQuorum 没有测量索引耗时或内存占用。',
+        note: '这些信息来自 Mylio 的下载页面、支持页面、24.3 版手册页面和美国 App Store 页面；PromptQuorum 没有测量索引耗时或内存占用。',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -2765,6 +2850,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**整理。** 相册、评分、类别、Spaces 和工作流；版本说明称 Family、Work 和 Custom Spaces 需要付费方案或试用。',
           '**编辑与相机。** AutoTone 和 Levels 等基础编辑工具，以及 RAW 和 DNG 支持；24.8 版新增了 Sony 相机支持。',
           '**分享。** Shared Albums 和分享链接。',
+          '**备份。** Mylio 把 Vault 描述为保存完整全分辨率照片库的设备；其支持页面建议至少设置一个 Vault，并再设第二个作冗余，外置硬盘是常见的起点。至于硬盘容量，Mylio 建议 1 万至 5 万张图片的家庭档案使用 2–4 TB，RAW 与 JPEG 混合则为 4–8 TB。',
+          '**重复照片。** 据 Mylio 的常见问题，Mylio Photos+ 可以查找并删除照片库中的重复照片。',
+          '**浏览。** Mylio 的方案页面提到 LifeCalendar（按年、月或事件查看照片）、用于旅行照片的地图视图，以及 SpaceSaver；据 Mylio 称，SpaceSaver 能让手机或平板访问大型照片库而不占满其存储空间。',
         ],
         note: '版本说明把 Mylio Drive+ 和 SecureCloud 两种存储选项与 AI 功能分开列出；它们是付费附加项。',
       },
@@ -2787,7 +2875,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: '数据流向与隐私',
         content: [
-          '**根据资料，有三类内容会到达 Mylio 的服务器或其他方，且都不是 AI 处理。** 设备通过 Mylio 账户同步。可选的付费功能 Mylio Drive+ 会把文件的优化副本存放在基于 Backblaze 的服务器上，并加密，使只有登录你账户的设备才能读取（24.4 版说明）。Shared Albums 和分享链接会把你选定的照片发布到由 Mylio 托管的网页上（2023 年发布公告）。',
+          '**根据资料，有三类内容会到达 Mylio 的服务器或其他方，资料也没有把其中任何一项描述为 AI 处理。**帮助聊天在哪里运行并未说明。 设备通过 Mylio 账户同步。可选的付费功能 Mylio Drive+ 会把文件的优化副本存放在基于 Backblaze 的服务器上，并加密，使只有登录你账户的设备才能读取（24.4 版说明）。Shared Albums 和分享链接会把你选定的照片发布到由 Mylio 托管的网页上（2023 年发布公告）。',
           '隐私政策称其最后修订于 2018 年 5 月 14 日。它列出账户信息、你的内容及其元数据、使用数据和设备标识符，称信息可能在美国或其他国家存储和处理，并且没有提到 AI、人脸识别或设备端处理。美国 App Store 的隐私标签把姓名、设备 ID、用户 ID 和崩溃数据列为与你关联的数据，用于分析和应用功能。',
         ],
         callouts: [
@@ -2812,9 +2900,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**AI 的运行位置。** 所有关于设备端运行的说法都来自 Mylio 自己；Learn Panel 聊天机器人在哪里运行、会发送什么均未说明，隐私政策也不涵盖 AI。',
           '**AI 质量。** 搜索相关性、人脸识别准确度和文字识别均未测试。',
-          '**免费方案。** 版本说明提到免费方案，但当前注册页面列出的是带免费试用的付费方案，没有说明哪些功能仍然免费。',
+          '**免费方案。** Mylio 的常见问题和免费版公告描述了免费应用，但当前注册页面只列出带免费试用的付费方案，因此目前哪些功能仍然免费并未得到确认。',
           '**价格。** 注册页面没有标明货币，各商店价格不同，Mylio 较早的文章列出的金额更低。',
-          '**最低要求。** 所读资料中没有公布 Windows、macOS 或 Android 的最低系统版本，也没有 RAM 或存储要求。',
+          '**最低要求。** RAM、GPU 和磁盘数值来自 24.3 版的手册页面而非当前版本，且 App Store 与支持页面列出的 iOS 最低版本不同。',
           '**Google Play。** 无法读取 Play 页面，因此其数据安全标签和 Android 价格不在本评测范围内。',
         ],
       },
@@ -2866,11 +2954,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Mylio Photos 可以离线使用吗？',
             a: 'Mylio 首页称你可以“run AI locally, no internet needed”并“even offline”搜索；页面没有列出例外，而登录、同步和帮助聊天自然需要联网。',
           },
-          { q: 'Mylio Photos 要多少钱？', a: '下载免费，付费方案为订阅制；各商店价格见“获取方式”的备注。Mylio 注册页面还显示 30 天退款保证。' },
-          { q: '付费前可以试用吗？', a: '可以：注册页面提供“Free Trial + Gift”，并称今天不会扣费。试用期时长没有说明。' },
+          { q: 'Mylio Photos 免费吗？要多少钱？', a: '据 Mylio 称，部分免费。其常见问题说免费的 Mylio Photos 应用可使用设备内置存储和直接连接的硬盘；免费版公告没有提到设备数量或照片数量限制，而 Mylio Photos+ 增加设备同步、Protection Vaults、Photo DeDupe 和 Secure Sharing。当前注册页面只列出付费方案，因此在依赖之前请先确认哪些功能仍然免费。付费方案为订阅制（各商店价格见“获取方式”的备注），Mylio 注册页面显示 30 天退款保证。' },
+          { q: '付费前可以试用吗？', a: '可以：注册页面提供“Free Trial + Gift”，并称今天不会扣费。Mylio 的常见问题称可以试用 Mylio Photos+ 的全部功能 14 天；注册页面本身未说明时长，请在结账时确认。' },
           {
             q: 'Mylio 会把我的照片发送到云端吗？',
-            a: '据 Mylio 称，AI 处理不会。可选的 Mylio Drive+ 存储和 Shared Albums 则会在服务器上存储或发布文件，详见“数据流向与隐私”。',
+            a: '据 Mylio 称，其 AI 工具在你的设备上运行；帮助聊天在哪里运行并未说明。可选的 Mylio Drive+ 存储和 Shared Albums 则会在服务器上存储或发布文件，详见“数据流向与隐私”。',
           },
           {
             q: '这个项目还在维护吗？',
@@ -2887,15 +2975,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: '来源',
         items: [
-          '[Mylio Photos 首页](https://mylio.com/) — 平台、方案和 AI 功能说明，2026 年 10 月 30 日核查。',
-          '[Mylio 下载页面](https://mylio.com/download/) — 安装包和商店链接，2026 年 10 月 30 日核查。',
-          '[Mylio 注册页面](https://mylio.com/signup-personal/) — 方案和价格，2026 年 10 月 30 日核查。',
-          '[Mylio 更新日志与版本说明](https://support.mylio.com/change-log-and-release-notes) — 24.7 和 24.8 版及构建日期，2026 年 10 月 30 日核查。',
-          '[Mylio 版本 24 版本说明](https://support.mylio.com/version-24-release-notes) — Dynamic Search、人脸扫描、Learn Panel 聊天和 Mylio Drive+，2026 年 10 月 30 日核查。',
+          '[Mylio Photos 首页](https://mylio.com/) — 平台、方案和 AI 功能说明。',
+          '[Mylio 下载页面](https://mylio.com/download/) — 安装包和商店链接。',
+          '[Mylio 注册页面](https://mylio.com/signup-personal/) — 方案和价格。',
+          '[Mylio 更新日志与版本说明](https://support.mylio.com/change-log-and-release-notes) — 24.7 和 24.8 版及构建日期。',
+          '[Mylio 版本 24 版本说明](https://support.mylio.com/version-24-release-notes) — Dynamic Search、人脸扫描、Learn Panel 聊天和 Mylio Drive+。',
           '[Mylio 隐私政策](https://mylio.com/privacy/) — 收集的数据和处理地点，2018 年 5 月 14 日修订。',
-          '[美国 App Store 上的 Mylio Photos](https://apps.apple.com/us/app/mylio-photos/id908787435) — 24.8.7904 版、应用内购买、AI 说法和隐私标签，2026 年 10 月 30 日核查。',
+          '[美国 App Store 上的 Mylio Photos](https://apps.apple.com/us/app/mylio-photos/id908787435) — 24.8.7904 版、应用内购买、AI 说法和隐私标签。',
           '[Mylio 版本 24 发布公告](https://news.mylio.com/mylio-photos-new-version-to-solve-digital-clutter-privacy-concerns/) — SmartTag、本地搜索索引和 Shared Albums，2023 年 8 月 30 日发布。',
           '[Mylio 价格公告](https://inspire.mylio.com/important-announcement-mylio-photos-price-increase/) — 2024 年 Mylio Photos+ 的价格。',
+          '[Mylio 最低系统要求](https://support.mylio.com/minimum-system-requirements) — 支持的操作系统版本。',
+          '[Mylio 手册：安装 Mylio Photos](https://manual.mylio.com/topic/install-mylio-photos) — RAM、GPU 和磁盘数值，对应 24.3 版。',
+          '[Mylio 支持常见问题](https://support.mylio.com/faq) — 免费应用、Mylio Photos+ 试用和重复照片查找。',
+          '[Mylio 免费版公告](https://news.mylio.com/announcing-free-mylio-photos-software-without-file-limits-and-improved-mylio-photos-subscription/) — 免费版和 Mylio Photos+ 的功能。',
+          '[Mylio 存储空间指南](https://support.mylio.com/how-much-storage-do-i-need-for-mylio-photos) — 硬盘容量和 Vault。',
+          '[Mylio 方案页面](https://mylio.com/plans/) — LifeCalendar、地图视图和 SpaceSaver 的说明。',
         ],
       },
       relatedReading: {
@@ -2915,13 +3009,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-30',
-    dateModified: '2026-10-30',
-    next_refresh_due: '2027-04-30',
+    dateModified: '2026-12-18',
+    next_refresh_due: '2027-06-18',
     theme: 'Image & Video Generation',
     heroImage: '/images/mylio-photos-review-hero-ko.webp',
     title: 'Mylio Photos 리뷰: 기기 내 AI 검색을 지원하는 멀티 디바이스 사진 라이브러리',
     seoTitle: 'Mylio Photos 리뷰: 멀티 디바이스 사진과 AI 검색',
-    intro: 'Mylio Photos는 Windows, macOS, iOS, Android용 비공개 소스 사진·동영상·문서 라이브러리로, 사용자의 기기 사이에서 파일을 동기화합니다. Mylio에 따르면 AI 도구(SmartTag 검색, 얼굴 인식, 텍스트 인식)는 그 기기에서 실행됩니다. 다운로드는 무료이며 유료 요금제는 구독 방식이고, 암호화된 클라우드 저장소를 선택적으로 이용할 수 있습니다. 이 리뷰는 2026년 10월 30일에 확인한 Mylio의 웹사이트, 릴리스 노트, App Store 페이지, 개인정보 처리방침을 바탕으로 하며, 현재 릴리스는 버전 24.8입니다.',
+    intro: 'Mylio Photos는 Windows, macOS, iOS, Android용 비공개 소스 사진·동영상·문서 라이브러리로, 사용자의 기기 사이에서 파일을 동기화합니다. Mylio에 따르면 AI 도구(SmartTag 검색, 얼굴 인식, 텍스트 인식)는 그 기기에서 실행됩니다. 다운로드는 무료이며 유료 요금제는 구독 방식이고, 암호화된 클라우드 저장소를 선택적으로 이용할 수 있습니다. 이 리뷰는 Mylio의 웹사이트, 릴리스 노트, App Store 페이지, 개인정보 처리방침을 바탕으로 하며, 현재 릴리스는 버전 24.8입니다.',
     metaDescription: 'Mylio Photos 리뷰: Windows, Mac, iPhone, Android용 비공개 소스 사진 라이브러리입니다. Mylio에 따르면 AI 검색과 얼굴 스캔은 내 기기에서 실행됩니다.',
     twitterDescription: 'Mylio Photos 리뷰: Mylio에 따르면 AI 검색과 얼굴·텍스트 인식이 내 기기에서 실행되는 멀티 디바이스 사진 라이브러리. 요금제, 데이터 흐름, 확인하지 못한 사항.',
     audience: '사진이 휴대폰, 컴퓨터, 드라이브에 흩어져 있어 AI 검색이 되는 동기화 라이브러리를 원하는 분들로, AI가 어디에서 실행되는지, 요금제 가격이 얼마인지, 기기 밖으로 무엇이 나가는지에 대해 자료가 무엇을 확인해 주는지 알아야 하는 분들입니다.',
@@ -2929,10 +3023,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     educationalLevel: 'Beginner',
     affiliateDisclosure: false,
     primaryTerm: 'mylio photos 리뷰',
-    targetKeywords: ['mylio photos 리뷰', 'mylio photos 24.8', '오프라인 ai 검색 사진 라이브러리 앱', '기기 내 얼굴 인식 사진 관리', '클라우드 없이 기기 간 사진 동기화', '구글 포토 대안 개인정보 보호'],
+    targetKeywords: ['mylio photos 리뷰', 'mylio photos 24.8', '오프라인 ai 검색 사진 라이브러리 앱', '기기 내 얼굴 인식 사진 관리', '클라우드 없이 기기 간 사진 동기화', '구글 포토 대안 개인정보 보호', 'mylio photos 무료', 'mylio photos+ 가격'],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: '**Mylio Photos는 Windows, macOS, iOS, Android용 비공개 소스 사진 라이브러리로, Mylio에 따르면 AI 도구(SmartTag 검색, 얼굴 인식, 텍스트 인식)는 사용자의 기기에서 실행됩니다.** 버전 24.8의 마지막 업데이트는 2026년 10월 8일입니다. 다운로드는 무료이고 유료 요금제는 구독 방식이며, 앱 안의 도움말 챗봇이 어디에서 실행되는지는 Mylio가 밝히지 않았습니다.',
+    leadAnswerBlock: '**Mylio Photos는 Windows, macOS, iOS, Android용 비공개 소스 사진 라이브러리로, Mylio에 따르면 AI 도구(SmartTag 검색, 얼굴 인식, 텍스트 인식)는 사용자의 기기에서 실행됩니다.** 버전 24.8의 최신 빌드는 2026년 10월 8일자입니다. 다운로드는 무료이고 유료 요금제는 구독 방식이며, 앱 안의 도움말 챗봇이 어디에서 실행되는지는 Mylio가 밝히지 않았습니다.',
     quickAnswerTop: {
       ko: {
         question: 'Mylio Photos는 AI를 사용자의 기기에서 실행합니까?',
@@ -2944,7 +3038,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '버전 24.8: Windows와 Android는 2026년 10월 8일 빌드 7905, macOS와 iOS는 2026년 10월 6일 빌드 7904.',
           'PromptQuorum은 테스트하지 않았습니다. 검색 품질, 얼굴 인식 정확도, OCR 결과는 평가하지 않았습니다.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -2976,7 +3070,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: 'plain-terms',
-            text: '각 기기에 설치하고 로그인하면 동기화되며 사진은 처음에 한 번 스캔됩니다. Mylio는 AI 처리를 위해 자사 서버로 아무것도 보내지 않는다고 설명하지만, 클라우드 저장소와 공유 앨범은 서버를 사용하는 선택 기능입니다.',
+            text: '각 기기에 설치하고 로그인하면 동기화되며 사진은 처음에 한 번 스캔됩니다. Mylio는 AI 도구가 사용자의 기기에서 실행된다고 설명하지만, 클라우드 저장소와 공유 앨범은 서버를 사용하는 선택 기능입니다.',
           },
         ],
         items: [
@@ -2989,7 +3083,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: '이 리뷰는 2026년 10월 30일에 확인한 Mylio의 웹사이트, 릴리스 노트, App Store 페이지, 개인정보 처리방침을 바탕으로 합니다. PromptQuorum은 Mylio Photos를 설치하지 않았으므로 검색 품질, 속도, 얼굴 인식 정확도는 평가하지 않았습니다.',
+            text: '이 리뷰는 Mylio의 웹사이트, 릴리스 노트, App Store 페이지, 개인정보 처리방침을 바탕으로 합니다. PromptQuorum은 Mylio Photos를 설치하지 않았으므로 검색 품질, 속도, 얼굴 인식 정확도는 평가하지 않았습니다.',
           },
           {
             type: 'note',
@@ -3036,15 +3130,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '입수 방법': '[Mylio 개인정보 처리방침](https://mylio.com/privacy/): 마지막 개정일 2018년 5월 14일',
           },
           { '옵션': '소스 코드', '입수 방법': '없음: 독점 소프트웨어' },
+          { '옵션': '사용자당 가격', '입수 방법': '[가입 페이지](https://mylio.com/signup-personal/): 월 $25, 연 $240 또는 2년 $360이며 통화는 밝히지 않았습니다' },
         ],
-        note: '확인한 버전: Mylio Photos 24.8(macOS와 iOS는 빌드 7904, Windows와 Android는 빌드 7905). 한국 App Store에는 Mylio Premium이 월 ₩33,000, 연 ₩349,000으로 표시됩니다. Mylio의 가입 페이지는 통화를 밝히지 않은 채 달러로 가격을 표시하고, 이전 Mylio 공지(2024년)는 Mylio Photos+를 연 $119.99로 안내했으므로 결제 시 현재 가격을 확인하십시오.',
+        note: '확인한 버전: Mylio Photos 24.8(macOS와 iOS는 빌드 7904, Windows와 Android는 빌드 7905). 한국 App Store에는 Mylio Premium이 월 ₩33,000, 연 ₩349,000으로 표시됩니다. Mylio의 가입 페이지는 통화를 밝히지 않은 채 달러로 가격을 표시하고, 이전 Mylio 공지(2024년)는 Mylio Photos+를 연 $119.99로 안내했으므로 결제 시 현재 가격을 확인하십시오. 무료 버전 발표에서는 기기 동기화가 유료 Mylio Photos+ 기능으로 안내됩니다.',
       },
       requirements: {
         id: 'requirements',
         itemHeadings: true,
         title: '요구 사항',
         content: [
-          '**Mylio는 하드웨어 최소 사양을 공개하지 않으며, 자료에는 지원 운영체제와 iOS 요구 사항만 있습니다.**',
+          '**Mylio의 지원 사이트에는 최소 운영체제 버전이 나와 있고, 버전 24.3 매뉴얼 페이지에는 RAM, GPU, 디스크 수치가 나와 있습니다.**',
         ],
         columns: ['항목', '출처의 설명'],
         rows: [
@@ -3052,16 +3147,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '항목': '운영체제',
             '출처의 설명': 'Windows(x64 및 ARM64), macOS, iOS 및 iPadOS 13.0 이상, visionOS 1.0 이상, Android',
           },
-          { '항목': '최소 버전', '출처의 설명': '다운로드 페이지에는 Windows, macOS, Android의 최소 버전이 나와 있지 않습니다' },
+          { '항목': '최소 버전', '출처의 설명': '다운로드 페이지에는 최소 버전이 나와 있지 않지만, Mylio 지원 페이지에는 Windows 10 버전 21H2 이상(64비트) 또는 Windows 11, macOS 11, iOS 16, Android 11(64비트)이 나와 있고, 미국 App Store 페이지에는 iOS 13.0으로 표시됩니다' },
           { '항목': '앱 크기', '출처의 설명': 'iOS 앱은 202.8 MB입니다(미국 App Store 페이지)' },
           {
             '항목': '계정',
             '출처의 설명': '기기는 Mylio 계정으로 동기화됩니다(릴리스 노트의 “devices signed into your account”)',
           },
-          { '항목': '메모리, GPU, 디스크', '출처의 설명': '확인한 자료에는 RAM, GPU, 디스크 공간 요구 사항이 공개되어 있지 않습니다' },
+          { '항목': '메모리, GPU, 디스크', '출처의 설명': '버전 24.3 매뉴얼에는 RAM 8 GB(16 GB 이상 권장)와 앱용 여유 디스크 공간 64 GB, Windows에서는 GPU 메모리 4 GB의 DirectX 12 지원 GPU가 나와 있습니다. Mylio의 저장 공간 페이지에 따르면 64 GB는 앱과 작업 파일용이며 라이브러리용이 아닙니다' },
           { '항목': '언어', '출처의 설명': 'App Store 페이지에는 영어만 표시됩니다' },
         ],
-        note: '이 정보는 Mylio의 다운로드 페이지와 미국 App Store 페이지에서 가져왔으며, PromptQuorum은 인덱싱 시간이나 메모리 사용량을 측정하지 않았습니다.',
+        note: '이 정보는 Mylio의 다운로드 페이지, 지원 페이지, 버전 24.3 매뉴얼 페이지, 미국 App Store 페이지에서 가져왔으며, PromptQuorum은 인덱싱 시간이나 메모리 사용량을 측정하지 않았습니다.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -3101,6 +3196,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**정리.** 앨범, 평점, 카테고리, Spaces, 워크플로. 릴리스 노트에 따르면 Family, Work, Custom Spaces에는 유료 요금제 또는 체험이 필요합니다.',
           '**편집 및 카메라.** AutoTone, Levels 같은 기본 편집 도구와 RAW, DNG 지원이 있으며, 버전 24.8에서 Sony 카메라가 추가되었습니다.',
           '**공유.** Shared Albums와 공유 링크.',
+          '**백업.** Mylio는 Vault를 전체 해상도 라이브러리를 모두 보관하는 기기로 설명합니다. 지원 페이지는 Vault를 최소 하나, 이중화를 위해 두 번째 Vault를 권하며, 외장 하드 드라이브를 흔한 출발점으로 듭니다. 드라이브 용량으로 Mylio는 이미지 1만~5만 장의 가족 아카이브에 2~4 TB, RAW와 JPEG가 섞인 경우 4~8 TB를 제안합니다.',
+          '**중복 사진.** Mylio의 FAQ에 따르면 Mylio Photos+는 라이브러리의 중복 사진을 찾아 삭제할 수 있습니다.',
+          '**탐색.** Mylio의 요금제 페이지는 LifeCalendar(연도, 월, 이벤트별 사진), 여행 사진용 지도 보기, SpaceSaver를 언급합니다. Mylio에 따르면 SpaceSaver는 휴대전화나 태블릿의 저장 공간을 채우지 않고도 큰 라이브러리를 이용할 수 있게 합니다.',
         ],
         note: '릴리스 노트는 Mylio Drive+와 SecureCloud 저장소 옵션을 AI 기능과 별도로 나열하며, 이들은 유료 부가 기능입니다.',
       },
@@ -3123,7 +3221,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: '데이터 흐름과 개인정보',
         content: [
-          '**자료에 따르면 Mylio의 서버나 제3자에 도달하는 것은 세 가지이며, 그중 AI 처리는 없습니다.** 기기는 Mylio 계정으로 동기화됩니다. 선택형 유료 기능인 Mylio Drive+는 파일의 최적화된 사본을 Backblaze 기반 서버에 저장하며, 계정에 로그인한 기기만 읽을 수 있도록 암호화합니다(24.4 릴리스 노트). Shared Albums와 공유 링크는 사용자가 고른 사진을 Mylio가 호스팅하는 웹 페이지에 게시합니다(2023년 출시 안내문).',
+          '**자료에 따르면 Mylio의 서버나 제3자에 도달하는 것은 세 가지이며, 그중 AI 처리로 설명된 것은 없습니다.** 도움말 채팅이 어디에서 실행되는지는 밝혀지지 않았습니다. 기기는 Mylio 계정으로 동기화됩니다. 선택형 유료 기능인 Mylio Drive+는 파일의 최적화된 사본을 Backblaze 기반 서버에 저장하며, 계정에 로그인한 기기만 읽을 수 있도록 암호화합니다(24.4 릴리스 노트). Shared Albums와 공유 링크는 사용자가 고른 사진을 Mylio가 호스팅하는 웹 페이지에 게시합니다(2023년 출시 안내문).',
           '개인정보 처리방침에는 마지막 개정일이 2018년 5월 14일로 적혀 있습니다. 계정 정보, 사용자의 콘텐츠와 메타데이터, 사용 데이터, 기기 식별자가 나열되어 있고, 정보가 미국 또는 다른 국가에서 저장·처리될 수 있다고 하지만 AI, 얼굴 인식, 기기 내 처리는 언급하지 않습니다. 미국 App Store의 개인정보 라벨에는 이름, 기기 ID, 사용자 ID, 충돌 데이터가 분석과 앱 기능을 위해 사용자에게 연결되는 데이터로 표시되어 있습니다.',
         ],
         callouts: [
@@ -3148,9 +3246,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**AI 실행 위치.** 기기 내 처리에 관한 설명은 모두 Mylio 자체의 것입니다. Learn Panel 챗봇이 어디에서 실행되고 무엇을 전송하는지는 밝혀지지 않았고, 개인정보 처리방침은 AI를 다루지 않습니다.',
           '**AI 품질.** 검색 관련성, 얼굴 인식 정확도, 텍스트 인식은 테스트하지 않았습니다.',
-          '**무료 요금제.** 릴리스 노트에는 무료 요금제가 언급되지만 현재 가입 페이지는 무료 체험이 있는 유료 요금제를 나열할 뿐 무엇이 계속 무료인지는 밝히지 않습니다.',
+          '**무료 요금제.** Mylio의 FAQ와 무료 버전 발표에는 무료 앱이 설명되어 있지만 현재 가입 페이지는 무료 체험이 있는 유료 요금제만 나열하므로, 지금 무엇이 계속 무료인지는 확인되지 않았습니다.',
           '**가격.** 가입 페이지는 통화를 밝히지 않고, 스토어마다 가격이 다르며, 이전 Mylio 게시물에는 더 낮은 금액이 적혀 있습니다.',
-          '**최소 사양.** 확인한 자료에는 Windows, macOS, Android의 최소 운영체제 버전도, RAM이나 저장 공간 요구 사항도 공개되어 있지 않습니다.',
+          '**최소 사양.** RAM, GPU, 디스크 수치는 현재 버전이 아닌 버전 24.3 매뉴얼 페이지에서 가져온 것이며, App Store와 지원 페이지는 iOS 최소 버전을 서로 다르게 표시합니다.',
           '**Google Play.** Play 페이지를 읽을 수 없었으므로 데이터 보안 라벨과 Android 가격은 다루지 않았습니다.',
         ],
       },
@@ -3203,16 +3301,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             a: 'Mylio 홈페이지는 “run AI locally, no internet needed”라고 하고 “even offline” 검색이 가능하다고 합니다. 예외는 나열하지 않았으며, 로그인, 동기화, 도움말 채팅에는 당연히 연결이 필요합니다.',
           },
           {
-            q: 'Mylio Photos의 가격은 얼마입니까?',
-            a: '다운로드는 무료이고 유료 요금제는 구독입니다. 스토어별 가격은 “입수 방법”의 주석을 참고하십시오. Mylio의 가입 페이지에는 30일 환불 보장도 표시됩니다.',
+            q: 'Mylio Photos는 무료이며 가격은 얼마입니까?',
+            a: 'Mylio에 따르면 일부는 무료입니다. FAQ에는 무료 Mylio Photos 앱이 기기 내장 저장소와 직접 연결한 하드 드라이브로 작동한다고 되어 있고, 무료 버전 발표에는 기기 수나 사진 수 제한이 언급되지 않으며, Mylio Photos+가 기기 동기화, Protection Vaults, Photo DeDupe, Secure Sharing을 더합니다. 현재 가입 페이지는 유료 요금제만 나열하므로, 의존하기 전에 무엇이 계속 무료인지 확인하십시오. 유료 요금제는 구독이며(스토어별 가격은 “입수 방법”의 주석 참고), Mylio 가입 페이지에는 30일 환불 보장이 표시됩니다.',
           },
           {
             q: '결제 전에 써 볼 수 있습니까?',
-            a: '네. 가입 페이지는 “Free Trial + Gift”를 제공하며 오늘은 결제되지 않는다고 안내합니다. 체험 기간은 명시되어 있지 않습니다.',
+            a: '네. 가입 페이지는 “Free Trial + Gift”를 제공하며 오늘은 결제되지 않는다고 안내합니다. Mylio의 FAQ는 Mylio Photos+의 모든 혜택을 14일간 체험할 수 있다고 밝히지만 가입 페이지 자체에는 기간이 없으므로 결제 시 확인하십시오.',
           },
           {
             q: 'Mylio는 내 사진을 클라우드로 보냅니까?',
-            a: 'Mylio에 따르면 AI를 위해서는 보내지 않습니다. 다만 선택 사항인 Mylio Drive+ 저장소와 Shared Albums는 “데이터 흐름과 개인정보”에서 설명한 대로 서버에 파일을 저장하거나 게시합니다.',
+            a: 'Mylio에 따르면 AI 도구는 사용자의 기기에서 실행되며, 도움말 채팅이 어디에서 실행되는지는 밝혀지지 않았습니다. 다만 선택 사항인 Mylio Drive+ 저장소와 Shared Albums는 “데이터 흐름과 개인정보”에서 설명한 대로 서버에 파일을 저장하거나 게시합니다.',
           },
           {
             q: '이 프로젝트는 아직 유지보수되고 있습니까?',
@@ -3229,15 +3327,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: '출처',
         items: [
-          '[Mylio Photos 홈페이지](https://mylio.com/) — 플랫폼, 요금제, AI 기능 설명. 2026년 10월 30일 확인.',
-          '[Mylio 다운로드 페이지](https://mylio.com/download/) — 설치 파일과 스토어 링크. 2026년 10월 30일 확인.',
-          '[Mylio 가입 페이지](https://mylio.com/signup-personal/) — 요금제와 가격. 2026년 10월 30일 확인.',
-          '[Mylio 변경 기록 및 릴리스 노트](https://support.mylio.com/change-log-and-release-notes) — 24.7 및 24.8 버전과 빌드 날짜. 2026년 10월 30일 확인.',
-          '[Mylio 버전 24 릴리스 노트](https://support.mylio.com/version-24-release-notes) — Dynamic Search, 얼굴 스캔, Learn Panel 채팅, Mylio Drive+. 2026년 10월 30일 확인.',
+          '[Mylio Photos 홈페이지](https://mylio.com/) — 플랫폼, 요금제, AI 기능 설명.',
+          '[Mylio 다운로드 페이지](https://mylio.com/download/) — 설치 파일과 스토어 링크.',
+          '[Mylio 가입 페이지](https://mylio.com/signup-personal/) — 요금제와 가격.',
+          '[Mylio 변경 기록 및 릴리스 노트](https://support.mylio.com/change-log-and-release-notes) — 24.7 및 24.8 버전과 빌드 날짜.',
+          '[Mylio 버전 24 릴리스 노트](https://support.mylio.com/version-24-release-notes) — Dynamic Search, 얼굴 스캔, Learn Panel 채팅, Mylio Drive+.',
           '[Mylio 개인정보 처리방침](https://mylio.com/privacy/) — 수집 데이터와 처리 위치. 2018년 5월 14일 개정.',
-          '[미국 App Store의 Mylio Photos](https://apps.apple.com/us/app/mylio-photos/id908787435) — 버전 24.8.7904, 인앱 구입, AI 설명, 개인정보 라벨. 2026년 10월 30일 확인.',
+          '[미국 App Store의 Mylio Photos](https://apps.apple.com/us/app/mylio-photos/id908787435) — 버전 24.8.7904, 인앱 구입, AI 설명, 개인정보 라벨.',
           '[Mylio 버전 24 출시 안내문](https://news.mylio.com/mylio-photos-new-version-to-solve-digital-clutter-privacy-concerns/) — SmartTag, 로컬 검색 인덱스, Shared Albums. 2023년 8월 30일 게시.',
           '[Mylio 가격 공지](https://inspire.mylio.com/important-announcement-mylio-photos-price-increase/) — 2024년 Mylio Photos+ 가격.',
+          '[Mylio 최소 시스템 요구 사항](https://support.mylio.com/minimum-system-requirements) — 지원되는 운영체제 버전.',
+          '[Mylio 매뉴얼: Mylio Photos 설치](https://manual.mylio.com/topic/install-mylio-photos) — RAM, GPU, 디스크 수치. 버전 24.3 기준.',
+          '[Mylio 지원 FAQ](https://support.mylio.com/faq) — 무료 앱, Mylio Photos+ 체험, 중복 사진 찾기.',
+          '[Mylio 무료 버전 발표](https://news.mylio.com/announcing-free-mylio-photos-software-without-file-limits-and-improved-mylio-photos-subscription/) — 무료 버전과 Mylio Photos+ 기능.',
+          '[Mylio 저장 공간 안내](https://support.mylio.com/how-much-storage-do-i-need-for-mylio-photos) — 드라이브 용량과 Vault.',
+          '[Mylio 요금제 페이지](https://mylio.com/plans/) — LifeCalendar, 지도 보기, SpaceSaver 설명.',
         ],
       },
       relatedReading: {
