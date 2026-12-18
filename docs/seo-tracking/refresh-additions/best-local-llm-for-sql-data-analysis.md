@@ -164,3 +164,12 @@
 - 모든 스키마와 데이터베이스 엔진에서 가장 좋은 모델은 없습니다. 컨텍스트까지 메모리에 들어가는 코딩 특화 모델 두세 개로 시작해 자신의 테이블에 같은 테스트 질문을 실행하고, 검증한 정답과 가장 자주 일치하는 모델을 선택하십시오.
 - LLM으로 로컬에서 데이터를 분석하려면 어떤 하드웨어가 필요합니까?
 - 모델 가중치와 컨텍스트가 모두 들어가야 하며, GPU의 VRAM이나 Mac의 통합 메모리에 올리는 것이 가장 좋습니다. 스키마가 클수록 더 긴 컨텍스트와 더 많은 메모리가 필요하므로, 모델 파일 크기만이 아니라 실제로 가장 큰 프롬프트를 기준으로 하드웨어를 고르십시오.
+
+## 2026-12-18 follow-up: justification for changed or removed lines
+- es, fr, pt metaDescription replaced: documented meta-budget fix (accepted). Old lengths es 162 and pt 176 characters were over the 155 limit; fr 139 was under the 140 minimum.
+- All 9 locales: comparative and reliability claims without a source ("outperform", "consistently", "noticeable in practice", "reliably", truncation "causes more errors") rewritten as hedged statements (risk fix). No topic or fact removed.
+- All 9 locales: the 15-30 tokens per column figure is now explicitly marked as a rough estimate, not a measured value.
+- en, de, fr, ja, es, pt, ar, ko: relocated lead paragraph in "What Matters for SQL Tasks" reduced to its first sentence. Its second sentence is covered by the next paragraph, its third by "Data Analysis Beyond SQL".
+- All 9 locales: FAQ on context window size gained one sentence (send only the tables relevant to the question), from the AR and JA competitor check.
+- All 9 locales: quickAnswerTop question (schema only, never rendered) set to the visible page title so every FAQPage question is visible text (seo:gate B3 fix).
+- en, de, fr, es, pt, ar: CSV FAQ claim that models miscalculate sums is hedged to 'can' (risk fix); fr plural agreement fixed (hallucinés).
