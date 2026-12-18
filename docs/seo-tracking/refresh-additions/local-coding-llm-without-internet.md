@@ -1169,7 +1169,7 @@
 
 ## Removed or replaced text (vs 03991a0f6)
 
-EN reasons were written per line from the old text. Other locales reuse the EN reason for the same field; fields marked "translation rewrite" replaced broken machine translation with no change to the EN meaning.
+EN reasons were written per line from the old text. For the other 8 locales every removed old line was then read; a fact reason is shared where the old line made the same claim, with a locale note where it differed or was broken. The deck fields were restored after this list was first made.
 
 - en dateModified: date of this refresh
 - en last_full_refresh: date of this refresh
@@ -1194,8 +1194,8 @@ EN reasons were written per line from the old text. Other locales reuse the EN r
 - en quickAnswerTop.en.bullets.4: Devdocs sync wording replaced by concrete preparation steps
 - en quickAnswerTop.en.updatedDate: date of this refresh
 - en toc.5.label: heading claimed M5 superiority without source
-- en gammaEmbedUrl: slide deck repeated wrong sizes and discontinued tool; deck removed
-- en gammaDescription: described the removed slide deck
+- en gammaEmbedUrl: restored in this run (see deck note below)
+- en gammaDescription: restored in this run (see deck note below)
 - en sections.tldr.items.1: wrong sizes (18 GB, 3 GB, 8 GB) corrected
 - en sections.tldr.items.2: 16 GB VRAM cannot hold a 19 GB model; floor is 24 GB
 - en sections.tldr.items.3: "no telemetry" was false for Cline; Continue.dev is final and unmaintained
@@ -1285,1236 +1285,1240 @@ EN reasons were written per line from the old text. Other locales reuse the EN r
 - en sections.faq.faqs.8.a: anecdote without source removed
 - en sections.faq.faqs.9.a: "local is faster than cloud" blanket claim unsupported
 - en sections.relatedReading.items.2: HumanEval+ promise removed
-- es dateModified: date of this refresh
-- es last_full_refresh: date of this refresh
-- es next_refresh_due: six months after this refresh
-- es seoTitle: 63 characters, over the 48-58 budget; shortened
-- es intro: named Continue.dev, which shipped its final release in June 2026; now Cline or Aider
-- es metaDescription: shortened to the description budget; "zero network calls" dropped from meta
+- es dateModified: old date 2026-11-06 replaced by the refresh date
+- es last_full_refresh: old 2026-08-27 replaced by the refresh date
+- es next_refresh_due: moved to six months after this refresh
+- es seoTitle: rewritten for the current title budget and wording
+- es intro: named Continue.dev (final release June 2026) and a "training cutoff" Qwen does not publish
+- es metaDescription: old stack wording and "zero network" claim; rewritten to the budget
 - es twitterDescription: listed discontinued Continue.dev
-- es current_models_mentioned.2: reordered to match the body
-- es current_models_mentioned.3: reordered to match the body
+- es current_models_mentioned.2: list reordered to match the body
+- es current_models_mentioned.3: list reordered to match the body
 - es current_models_mentioned.4: nomic-embed-text is not discussed in the body
-- es current_hardware_mentioned.0: replaced "Apple M5" with the chips Apple offers with 64 GB (M5 Pro, M5 Max)
-- es current_hardware_mentioned.1: replaced "Apple M5" with the chips Apple offers with 64 GB (M5 Pro, M5 Max)
-- es current_hardware_mentioned.2: M4 36 GB laptop no longer discussed as a current option
-- es current_hardware_mentioned.4: RTX 4070 Laptop not discussed in the body
-- es leadAnswerBlock: 18 GB corrected to 19 GB (Ollama tag page); lead shortened to 25-50 words
-- es quickAnswerTop.es.answer: removed autocomplete and "without any network calls" blanket claims; testing sentence kept
-- es quickAnswerTop.es.bullets.0: Continue.dev replaced by maintained Cline/Aider
-- es quickAnswerTop.es.bullets.1: 18 GB, 5 GB docs and 8 GB dump figures were wrong; Kiwix file is about 107 GB
-- es quickAnswerTop.es.bullets.2: names the chips that actually offer 64 GB
-- es quickAnswerTop.es.bullets.3: "cutoff" not published by Qwen; reworded to training data
-- es quickAnswerTop.es.bullets.4: Devdocs sync wording replaced by concrete preparation steps
+- es current_hardware_mentioned.0: "Apple M5" does not say which chip offers 64 GB (M5 Pro/Max)
+- es current_hardware_mentioned.1: same list, chip named exactly
+- es current_hardware_mentioned.2: M4 36 GB no longer discussed as a current option
+- es current_hardware_mentioned.4: RTX 4070 Laptop 8 GB is not discussed in the body
+- es leadAnswerBlock: said 18 GB and a 16 GB VRAM floor for a 19 GB model, unsourced doc sizes, too long
+- es quickAnswerTop.es.answer: named no maintained tool; claimed autocomplete with no network calls and Google-speed search; flight-test sentence kept
+- es quickAnswerTop.es.bullets.0: recommended discontinued Continue.dev
+- es quickAnswerTop.es.bullets.1: 18 GB / 5 GB docs / 8 GB dump figures wrong (Kiwix file about 107 GB)
+- es quickAnswerTop.es.bullets.2: "M series" and no-paging claim; 64 GB chips now named
+- es quickAnswerTop.es.bullets.3: what-breaks bullet named the cutoff date
+- es quickAnswerTop.es.bullets.4: Devdocs "sync" wording replaced by concrete steps
 - es quickAnswerTop.es.updatedDate: date of this refresh
-- es toc.5.label: heading claimed M5 superiority without source
-- es gammaEmbedUrl: slide deck repeated wrong sizes and discontinued tool; deck removed
-- es gammaDescription: described the removed slide deck
-- es sections.tldr.items.1: wrong sizes (18 GB, 3 GB, 8 GB) corrected
+- es toc.5.label: heading claimed M5 memory "wins" without a source
+- es gammaEmbedUrl: deck restored at the same address in this run
+- es gammaDescription: restored with 8 mistakes, correct models and no "6-step" count
+- es sections.tldr.items.1: 18 / 3 / 8 GB sizes were wrong
 - es sections.tldr.items.2: 16 GB VRAM cannot hold a 19 GB model; floor is 24 GB
-- es sections.tldr.items.3: "no telemetry" was false for Cline; Continue.dev is final and unmaintained
-- es sections.tldr.items.4: training-cutoff wording replaced by training data
-- es sections.quickFacts.items.0: Continue.dev replaced by Cline
-- es sections.quickFacts.items.1: dump size corrected to about 107 GB
-- es sections.quickFacts.items.2: names M5 Pro / M5 Max, the chips with 64 GB
-- es sections.quickFacts.items.3: "identical quality" claim reworded to identical behaviour
-- es sections.quickFacts.items.4: unsupported comparison with Copilot round trip removed; measured figure kept
-- es sections.quickFacts.items.5: Continue.dev removed, Codestral non-commercial licence caveat added
+- es sections.tldr.items.3: claimed no telemetry; Cline sends telemetry by default and Continue.dev is final
+- es sections.tldr.items.4: training cutoff wording; Qwen publishes none
+- es sections.quickFacts.items.0: listed Continue.dev and an unnamed 7B
+- es sections.quickFacts.items.1: left out that the Stack Overflow archive adds about 107 GB
+- es sections.quickFacts.items.2: named an M5 64 GB without the Pro/Max chip
+- es sections.quickFacts.items.3: claimed identical online and offline quality, unsupported
+- es sections.quickFacts.items.4: unsourced comparison with a Copilot round trip; measured figure kept
+- es sections.quickFacts.items.5: "all open source" was wrong: Codestral is non-commercial
 - es sections.offlineStack.snippetBlocks.0.text: tool wording aligned with the new stack
-- es sections.offlineStack.rows.0.Reemplazo offline: Continue.dev replaced by Cline
-- es sections.offlineStack.rows.0.Tamaño del caché: 19 GB per Ollama
-- es sections.offlineStack.rows.1.Reemplazo offline: spelling DevDocs
-- es sections.offlineStack.rows.1.Tamaño del caché: 3-5 GB figure had no source
-- es sections.offlineStack.rows.2.Reemplazo offline: Internet Archive torrent dump replaced by the Kiwix ZIM file
-- es sections.offlineStack.rows.2.Tamaño del caché: 8 GB was wrong; Kiwix lists about 107 GB
-- es sections.offlineStack.callouts.0.text: Continue.dev replaced by Cline
-- es sections.offlineStack.image: diagram contained wrong or nonexistent figures and was in English/Spanish only; removed
-- es sections.offlineStack.imageCaption: caption of the removed diagram, repeating its wrong figures
-- es sections.flightTest.content.0: kept narrative; added note that Continue.dev has since shipped its final release
-- es sections.flightTest.items.4: October 2025 training cutoff has no source; replaced by publication date of the model
-- es sections.preFlightChecklist.numberedItems.1: Continue.dev setup replaced by Cline/Aider; config.json path outdated
-- es sections.preFlightChecklist.numberedItems.5: Devdocs menu path and size unverified; reworded
-- es sections.preFlightChecklist.image: diagram contained wrong or nonexistent figures and was in English/Spanish only; removed
-- es sections.preFlightChecklist.imageCaption: caption of the removed diagram, repeating its wrong figures
-- es sections.hardware.title: "Why M5 wins" claim unsupported
-- es sections.hardware.content: "strongest single machine" superlative unsupported; 64 GB chip options stated
-- es sections.hardware.items.0: 18 GB corrected; simplified
-- es sections.hardware.items.1: wording aligned; same 4-6 GB headroom
-- es sections.hardware.items.2: 6-8 hour battery figure had no source
-- es sections.hardware.items.3: "runs passively, no fan noise" claim unsupported
-- es sections.hardware.items.4: unsourced throughput comparison replaced by the VRAM limit
-- es sections.hardware.callouts.0.text: figures aligned with 19 GB model and 7B fallback
-- es sections.hardware.image: diagram contained wrong or nonexistent figures and was in English/Spanish only; removed
-- es sections.hardware.imageCaption: caption of the removed diagram, repeating its wrong figures
-- es sections.modelChoice.content: dated August 2026 ranking claim removed
-- es sections.modelChoice.items.0: best-in-class claim and 32K context wrong or unsupported; 256K per Ollama
-- es sections.modelChoice.items.1: quality gap wording without benchmark reworded
-- es sections.modelChoice.items.2: DeepSeek-V3 is 404 GB, not a laptop choice
-- es sections.modelChoice.items.3: speed claim unsupported; licence caveat added
-- es sections.modelChoice.items.5: HumanEval+ per language promise not verifiable on the target page
-- es sections.modelChoice.image: diagram contained wrong or nonexistent figures and was in English/Spanish only; removed
-- es sections.modelChoice.imageCaption: caption of the removed diagram, repeating its wrong figures
-- es sections.dependencyCache.items.2: cargo vendor prints the snippet rather than writing it
-- es sections.offlineDocs.content: 95% coverage figure unsupported
-- es sections.offlineDocs.items.0: 150 languages and 3 GB figures unverified
-- es sections.offlineDocs.items.1: Zeal is not the macOS option and 5 GB unverified
-- es sections.offlineDocs.items.2: 8 GB torrent dump figure wrong; Kiwix ZIM about 107 GB
-- es sections.offlineDocs.items.4: broad knowledge claim softened
-- es sections.localSearch.content: "as fast as Google" comparison unsupported
-- es sections.localSearch.items.0: 10-50x speed figure unsupported
-- es sections.localSearch.items.3: minutes-to-200 ms figures unsupported
-- es sections.localSearch.items.4: Elasticsearch indexing advice replaced by Kiwix built-in search
-- es sections.localSearch.items.5: relied on Continue.dev shortcut; now any editor assistant, check the answer
-- es sections.ide.content: heading claim aligned with licence activation
-- es sections.ide.items.0: Continue.dev recommendation outdated; GitHub Copilot limits added
-- es sections.ide.items.1: 30-day licence ping claim unverified; offline activation codes
-- es sections.ide.items.2: "no telemetry, no licence checks" absolute removed
-- es sections.ide.items.3: absolute "by design" removed
-- es sections.ide.items.4: Cursor renamed Grok Build; Continue workaround outdated
-- es sections.ide.callouts.0.text: advice to prefer Continue.dev outdated; Aider maintenance caveat added
-- es sections.whatBreaks.content: count "five things" no longer matched the list
-- es sections.whatBreaks.items.1: October 2025 cutoff and August 2026 release had no source
-- es sections.whatBreaks.items.5: shortened; advice to verify kept
-- es sections.whatBreaks.image: diagram contained wrong or nonexistent figures and was in English/Spanish only; removed
-- es sections.whatBreaks.imageCaption: caption of the removed diagram, repeating its wrong figures
-- es sections.updates.items.0: "ollama tag" does not exist; ollama cp is the command
-- es sections.updates.items.2: Devdocs default and menu path unverified; check the setting advice kept
-- es sections.updates.items.3: quarterly Internet Archive schedule no longer the source used
-- es sections.updates.items.4: cadence aligned with the new sources
-- es sections.updates.callouts.0.text: Devdocs/ollama wording simplified, same monthly routine
-- es sections.teamCache.items.0: broken markdown link inside a command fixed
-- es sections.teamCache.items.1: Continue.dev config replaced; no-authentication safety note added
-- es sections.teamCache.items.5: 250 GB per month saving had no basis
-- es sections.commonMistakes.items.2: Cursor renamed; unsupported "silently falls back" detail removed
-- es sections.commonMistakes.items.4: "6 months" cutoff rule had no basis
-- es sections.sources.items.0: source list replaced by primary pages that carry the figures used
-- es sections.sources.items.1: source list replaced by primary pages that carry the figures used
-- es sections.sources.items.2: source list replaced by primary pages that carry the figures used
-- es sections.sources.items.3: source list replaced by primary pages that carry the figures used
-- es sections.sources.items.4: source list replaced by primary pages that carry the figures used
-- es sections.faq.faqs.0.a: sizes and dump figures corrected
-- es sections.faq.faqs.3.a: Continue.dev and licence-server claims outdated
-- es sections.faq.faqs.5.a: Continue Linux build claim outdated; "easiest platform" superlative removed
-- es sections.faq.faqs.6.a: reworded; adds copying the models folder
-- es sections.faq.faqs.8.a: anecdote without source removed
-- es sections.faq.faqs.9.a: "local is faster than cloud" blanket claim unsupported
-- es sections.relatedReading.items.2: HumanEval+ promise removed
-- es schema.@context: hand-written schema with non-canonical author, stale description and broken URLs; the page generates JSON-LD
-- es schema.@type: hand-written schema with non-canonical author, stale description and broken URLs; the page generates JSON-LD
-- es schema.headline: hand-written schema with non-canonical author, stale description and broken URLs; the page generates JSON-LD
-- es schema.description: hand-written schema with non-canonical author, stale description and broken URLs; the page generates JSON-LD
-- es schema.url: hand-written schema with non-canonical author, stale description and broken URLs; the page generates JSON-LD
-- es schema.inLanguage: hand-written schema with non-canonical author, stale description and broken URLs; the page generates JSON-LD
-- es schema.datePublished: hand-written schema with non-canonical author, stale description and broken URLs; the page generates JSON-LD
-- es schema.dateModified: hand-written schema with non-canonical author, stale description and broken URLs; the page generates JSON-LD
-- es schema.author.@type: hand-written schema with non-canonical author, stale description and broken URLs; the page generates JSON-LD
-- es schema.author.name: hand-written schema with non-canonical author, stale description and broken URLs; the page generates JSON-LD
-- es schema.author.sameAs: hand-written schema with non-canonical author, stale description and broken URLs; the page generates JSON-LD
-- es schema.publisher.@type: hand-written schema with non-canonical author, stale description and broken URLs; the page generates JSON-LD
-- es schema.publisher.name: hand-written schema with non-canonical author, stale description and broken URLs; the page generates JSON-LD
-- es schema.publisher.url: hand-written schema with non-canonical author, stale description and broken URLs; the page generates JSON-LD
-- es schema.proficiencyLevel: hand-written schema with non-canonical author, stale description and broken URLs; the page generates JSON-LD
-- pt dateModified: date of this refresh
-- pt last_full_refresh: date of this refresh
-- pt next_refresh_due: six months after this refresh
-- pt seoTitle: 63 characters, over the 48-58 budget; shortened
-- pt intro: named Continue.dev, which shipped its final release in June 2026; now Cline or Aider
-- pt metaDescription: shortened to the description budget; "zero network calls" dropped from meta
+- es sections.offlineStack.rows.0.Reemplazo offline: named discontinued Continue.dev
+- es sections.offlineStack.rows.0.Tamaño del caché: 18 GB was wrong (19 GB)
+- es sections.offlineStack.rows.1.Reemplazo offline: reworded with the current offline docs tools
+- es sections.offlineStack.rows.1.Tamaño del caché: 3-5 GB had no source
+- es sections.offlineStack.rows.2.Reemplazo offline: reworded to the Kiwix offline file
+- es sections.offlineStack.rows.2.Tamaño del caché: 8 GB was wrong (about 107 GB)
+- es sections.offlineStack.callouts.0.text: recommended Continue.dev
+- es sections.offlineStack.image: diagram showed 18 GB and Continue.dev; removed, file not used elsewhere
+- es sections.offlineStack.imageCaption: caption of the removed diagram with the same wrong figures
+- es sections.flightTest.content.0: adds that Continue.dev has since shipped its final release; the test account is unchanged
+- es sections.flightTest.items.4: model cutoff "October 2025" is not published; flight account kept
+- es sections.preFlightChecklist.numberedItems.1: Continue.dev config steps for a discontinued tool; now Cline or Aider
+- es sections.preFlightChecklist.numberedItems.5: unverified DevDocs menu path replaced
+- es sections.preFlightChecklist.image: diagram showed the old checklist and 3-5 GB; removed
+- es sections.preFlightChecklist.imageCaption: caption of the removed checklist diagram
+- es sections.hardware.title: claimed one laptop "wins" without source
+- es sections.hardware.content: "most powerful machine" superlative without source
+- es sections.hardware.items.0: 18 GB and unsourced 5-10 s model swap time
+- es sections.hardware.items.1: Chromium/sandbox example simplified; fit statement kept
+- es sections.hardware.items.2: 6-8 h battery and 3x efficiency claims had no source
+- es sections.hardware.items.3: "no fan noise, runs passively" is false under load
+- es sections.hardware.items.4: unsourced Razer Blade speed and 2 h battery figures
+- es sections.hardware.callouts.0.text: reworded; unsourced quality percentage (where present) removed
+- es sections.hardware.image: diagram showed unsourced tok/s and battery hours; removed
+- es sections.hardware.imageCaption: caption with unsourced 35-50 tok/s, 6-8 h and 2 h figures
+- es sections.modelChoice.content: "three options in August 2026" month snapshot and stale count
+- es sections.modelChoice.items.0: 18 GB, 32K context and "best in class" unsupported; 19 GB and 256K verified
+- es sections.modelChoice.items.1: 7B entry reworded; keeps the 16 GB / 8 GB VRAM guidance
+- es sections.modelChoice.items.2: DeepSeek-V3 as a 25 GB laptop model is wrong (404 GB)
+- es sections.modelChoice.items.3: left out the Mistral Non-Production License
+- es sections.modelChoice.items.5: promised per-language HumanEval+ scores not verified on the linked page
+- es sections.modelChoice.image: diagram showed a 25 GB DeepSeek-V3 (Ollama lists 404 GB); removed
+- es sections.modelChoice.imageCaption: caption repeated the 18 GB and 25 GB errors
+- es sections.dependencyCache.items.2: "builds offline forever" absolute; cargo steps restated
+- es sections.offlineDocs.content: "about 95% of what you would search" unsourced
+- es sections.offlineDocs.items.0: unsourced size and language count; "works forever" absolute
+- es sections.offlineDocs.items.1: unsourced 5 GB; Zeal platforms corrected
+- es sections.offlineDocs.items.2: 8 GB torrent dump figure wrong; replaced by the Kiwix file
+- es sections.offlineDocs.items.4: unverified library list simplified
+- es sections.localSearch.content: "as fast as Google" comparison removed
+- es sections.localSearch.items.0: unsourced 10-50x speed figure
+- es sections.localSearch.items.3: unsourced 2 min to 200 ms figures
+- es sections.localSearch.items.4: needed Elasticsearch over the old dump; now Kiwix search
+- es sections.localSearch.items.5: built on Continue.dev Cmd+L and an unsourced 1-2 s
+- es sections.ide.content: reworded; "AI tooling" framing kept in current terms
+- es sections.ide.items.0: recommended Continue.dev; stated Cursor/Copilot behaviour without current facts
+- es sections.ide.items.1: unsourced 30-day licence ping and Continue.dev JetBrains parity
+- es sections.ide.items.2: "by design, no telemetry" absolute removed
+- es sections.ide.items.3: "by design" absolute removed; pairing advice kept
+- es sections.ide.items.4: told readers to install Continue.dev inside Cursor; product since renamed
+- es sections.ide.callouts.0.text: preferred Continue.dev over Cline; maintenance caveat for Aider added
+- es sections.whatBreaks.content: "genuinely robust, five things" count and overclaim
+- es sections.whatBreaks.items.1: invented cutoff and release dates for Qwen3-Coder
+- es sections.whatBreaks.items.5: unsourced 80-90% accuracy figure
+- es sections.whatBreaks.image: diagram repeated the "cutoff" framing; removed
+- es sections.whatBreaks.imageCaption: caption of the removed diagram
+- es sections.updates.items.0: "ollama tag" is not an Ollama command; "ollama cp" is
+- es sections.updates.items.2: claimed DevDocs auto-updates by default with an unverified menu path
+- es sections.updates.items.3: claimed quarterly Stack Exchange dumps; Kiwix rebuilds irregularly
+- es sections.updates.items.4: cadence tied to the quarterly-dump claim
+- es sections.updates.callouts.0.text: named Devdocs routine and "no degradation" promise
+- es sections.teamCache.items.0: registry command was mangled into a markdown link
+- es sections.teamCache.items.1: pointed at Continue.dev config; adds that Ollama has no authentication
+- es sections.teamCache.items.5: unsourced "250 GB a month" and 60-to-5-minute business case
+- es sections.commonMistakes.items.2: told readers to install Continue.dev inside Cursor
+- es sections.commonMistakes.items.4: training cutoff and "last 6 months" framing
+- es sections.sources.items.0: generic Ollama library link replaced by the tags page
+- es sections.sources.items.1: Continue.dev docs (discontinued) replaced by the model card
+- es sections.sources.items.2: Aider homepage replaced by the Ollama FAQ
+- es sections.sources.items.3: list reordered; DevDocs repository still cited further down
+- es sections.sources.items.4: Stack Exchange archive source replaced; Kiwix files now cited
+- es sections.faq.faqs.0.a: 18 / 3 / 5 / 8 GB breakdown wrong
+- es sections.faq.faqs.3.a: recommended Continue.dev; unsourced 30-day licence figure
+- es sections.faq.faqs.5.a: "easiest platform" superlative and long unverified detail
+- es sections.faq.faqs.6.a: "monthly refresh is typical" unsupported; adds copying the models folder
+- es sections.faq.faqs.8.a: also called offline latency faster "anecdotally"
+- es sections.faq.faqs.9.a: claimed local is faster than cloud with unsourced Copilot latency
+- es sections.relatedReading.items.2: promised HumanEval+ scores not verified
+- es schema.@context: field of the hand-written TechArticle block (old title, old claims); the page generates this markup itself
+- es schema.@type: field of the hand-written TechArticle block (old title, old claims); the page generates this markup itself
+- es schema.headline: field of the hand-written TechArticle block (old title, old claims); the page generates this markup itself
+- es schema.description: field of the hand-written TechArticle block (old title, old claims); the page generates this markup itself
+- es schema.url: field of the hand-written TechArticle block (old title, old claims); the page generates this markup itself
+- es schema.inLanguage: field of the hand-written TechArticle block (old title, old claims); the page generates this markup itself
+- es schema.datePublished: field of the hand-written TechArticle block (old title, old claims); the page generates this markup itself
+- es schema.dateModified: field of the hand-written TechArticle block (old title, old claims); the page generates this markup itself
+- es schema.author.@type: field of the hand-written TechArticle block (old title, old claims); the page generates this markup itself
+- es schema.author.name: field of the hand-written TechArticle block (old title, old claims); the page generates this markup itself
+- es schema.author.sameAs: field of the hand-written TechArticle block (old title, old claims); the page generates this markup itself
+- es schema.publisher.@type: field of the hand-written TechArticle block (old title, old claims); the page generates this markup itself
+- es schema.publisher.name: field of the hand-written TechArticle block (old title, old claims); the page generates this markup itself
+- es schema.publisher.url: field of the hand-written TechArticle block (old title, old claims); the page generates this markup itself
+- es schema.proficiencyLevel: field of the hand-written TechArticle block (old title, old claims); the page generates this markup itself
+- pt dateModified: old date 2026-11-06 replaced by the refresh date
+- pt last_full_refresh: old 2026-08-27 replaced by the refresh date
+- pt next_refresh_due: moved to six months after this refresh
+- pt seoTitle: rewritten for the current title budget and wording
+- pt intro: named Continue.dev (final release June 2026) and a "training cutoff" Qwen does not publish
+- pt metaDescription: old stack wording and "zero network" claim; rewritten to the budget
 - pt twitterDescription: listed discontinued Continue.dev
-- pt current_models_mentioned.2: reordered to match the body
-- pt current_models_mentioned.3: reordered to match the body
+- pt current_models_mentioned.2: list reordered to match the body
+- pt current_models_mentioned.3: list reordered to match the body
 - pt current_models_mentioned.4: nomic-embed-text is not discussed in the body
-- pt current_hardware_mentioned.0: replaced "Apple M5" with the chips Apple offers with 64 GB (M5 Pro, M5 Max)
-- pt current_hardware_mentioned.1: replaced "Apple M5" with the chips Apple offers with 64 GB (M5 Pro, M5 Max)
-- pt current_hardware_mentioned.2: M4 36 GB laptop no longer discussed as a current option
-- pt current_hardware_mentioned.4: RTX 4070 Laptop not discussed in the body
-- pt leadAnswerBlock: 18 GB corrected to 19 GB (Ollama tag page); lead shortened to 25-50 words
-- pt quickAnswerTop.pt.answer: removed autocomplete and "without any network calls" blanket claims; testing sentence kept
-- pt quickAnswerTop.pt.bullets.0: Continue.dev replaced by maintained Cline/Aider
-- pt quickAnswerTop.pt.bullets.1: 18 GB, 5 GB docs and 8 GB dump figures were wrong; Kiwix file is about 107 GB
-- pt quickAnswerTop.pt.bullets.2: names the chips that actually offer 64 GB
-- pt quickAnswerTop.pt.bullets.3: "cutoff" not published by Qwen; reworded to training data
-- pt quickAnswerTop.pt.bullets.4: Devdocs sync wording replaced by concrete preparation steps
+- pt current_hardware_mentioned.0: "Apple M5" does not say which chip offers 64 GB (M5 Pro/Max)
+- pt current_hardware_mentioned.1: same list, chip named exactly
+- pt current_hardware_mentioned.2: M4 36 GB no longer discussed as a current option
+- pt current_hardware_mentioned.4: RTX 4070 Laptop 8 GB is not discussed in the body
+- pt leadAnswerBlock: said 18 GB and a 16 GB VRAM floor for a 19 GB model, unsourced doc sizes, too long
+- pt quickAnswerTop.pt.answer: named no maintained tool; claimed autocomplete with no network calls and Google-speed search; flight-test sentence kept
+- pt quickAnswerTop.pt.bullets.0: recommended discontinued Continue.dev
+- pt quickAnswerTop.pt.bullets.1: 18 GB / 5 GB docs / 8 GB dump figures wrong (Kiwix file about 107 GB)
+- pt quickAnswerTop.pt.bullets.2: "M series" and no-paging claim; 64 GB chips now named
+- pt quickAnswerTop.pt.bullets.3: this line was the checklist (order differed from EN); Devdocs "sync" wording replaced
+- pt quickAnswerTop.pt.bullets.4: this line was what-breaks (order differed); cutoff wording replaced
 - pt quickAnswerTop.pt.updatedDate: date of this refresh
-- pt toc.5.label: heading claimed M5 superiority without source
-- pt gammaEmbedUrl: slide deck repeated wrong sizes and discontinued tool; deck removed
-- pt gammaDescription: described the removed slide deck
-- pt sections.tldr.items.1: wrong sizes (18 GB, 3 GB, 8 GB) corrected
+- pt toc.5.label: heading claimed M5 memory "wins" without a source
+- pt gammaEmbedUrl: deck restored at the same address in this run
+- pt gammaDescription: restored with 8 mistakes, correct models and no "6-step" count
+- pt sections.tldr.items.1: 18 / 3 / 8 GB sizes were wrong
 - pt sections.tldr.items.2: 16 GB VRAM cannot hold a 19 GB model; floor is 24 GB
-- pt sections.tldr.items.3: "no telemetry" was false for Cline; Continue.dev is final and unmaintained
-- pt sections.tldr.items.4: training-cutoff wording replaced by training data
-- pt sections.quickFacts.items.0: Continue.dev replaced by Cline
-- pt sections.quickFacts.items.1: dump size corrected to about 107 GB
-- pt sections.quickFacts.items.2: names M5 Pro / M5 Max, the chips with 64 GB
-- pt sections.quickFacts.items.3: "identical quality" claim reworded to identical behaviour
-- pt sections.quickFacts.items.4: unsupported comparison with Copilot round trip removed; measured figure kept
-- pt sections.quickFacts.items.5: Continue.dev removed, Codestral non-commercial licence caveat added
+- pt sections.tldr.items.3: claimed no telemetry; Cline sends telemetry by default and Continue.dev is final
+- pt sections.tldr.items.4: training cutoff wording; Qwen publishes none
+- pt sections.quickFacts.items.0: listed Continue.dev and an unnamed 7B
+- pt sections.quickFacts.items.1: left out that the Stack Overflow archive adds about 107 GB
+- pt sections.quickFacts.items.2: named an M5 64 GB without the Pro/Max chip
+- pt sections.quickFacts.items.3: claimed identical online and offline quality, unsupported
+- pt sections.quickFacts.items.4: unsourced comparison with a Copilot round trip; measured figure kept
+- pt sections.quickFacts.items.5: "all open source" was wrong: Codestral is non-commercial
 - pt sections.offlineStack.snippetBlocks.0.text: tool wording aligned with the new stack
-- pt sections.offlineStack.rows.0.Substituto offline: Continue.dev replaced by Cline
-- pt sections.offlineStack.rows.0.Tamanho do cache: 19 GB per Ollama
-- pt sections.offlineStack.rows.1.Substituto offline: spelling DevDocs
-- pt sections.offlineStack.rows.1.Tamanho do cache: 3-5 GB figure had no source
-- pt sections.offlineStack.rows.2.Substituto offline: Internet Archive torrent dump replaced by the Kiwix ZIM file
-- pt sections.offlineStack.rows.2.Tamanho do cache: 8 GB was wrong; Kiwix lists about 107 GB
-- pt sections.offlineStack.callouts.0.text: Continue.dev replaced by Cline
-- pt sections.offlineStack.image: diagram contained wrong or nonexistent figures and was in English/Spanish only; removed
-- pt sections.offlineStack.imageCaption: caption of the removed diagram, repeating its wrong figures
-- pt sections.flightTest.content.0: kept narrative; added note that Continue.dev has since shipped its final release
-- pt sections.flightTest.items.4: October 2025 training cutoff has no source; replaced by publication date of the model
-- pt sections.preFlightChecklist.numberedItems.1: Continue.dev setup replaced by Cline/Aider; config.json path outdated
-- pt sections.preFlightChecklist.numberedItems.5: Devdocs menu path and size unverified; reworded
-- pt sections.preFlightChecklist.image: diagram contained wrong or nonexistent figures and was in English/Spanish only; removed
-- pt sections.preFlightChecklist.imageCaption: caption of the removed diagram, repeating its wrong figures
-- pt sections.hardware.title: "Why M5 wins" claim unsupported
-- pt sections.hardware.content: "strongest single machine" superlative unsupported; 64 GB chip options stated
-- pt sections.hardware.items.0: 18 GB corrected; simplified
-- pt sections.hardware.items.1: wording aligned; same 4-6 GB headroom
-- pt sections.hardware.items.2: 6-8 hour battery figure had no source
-- pt sections.hardware.items.3: "runs passively, no fan noise" claim unsupported
-- pt sections.hardware.items.4: unsourced throughput comparison replaced by the VRAM limit
-- pt sections.hardware.callouts.0.text: figures aligned with 19 GB model and 7B fallback
-- pt sections.hardware.image: diagram contained wrong or nonexistent figures and was in English/Spanish only; removed
-- pt sections.hardware.imageCaption: caption of the removed diagram, repeating its wrong figures
-- pt sections.modelChoice.content: dated August 2026 ranking claim removed
-- pt sections.modelChoice.items.0: best-in-class claim and 32K context wrong or unsupported; 256K per Ollama
-- pt sections.modelChoice.items.1: quality gap wording without benchmark reworded
-- pt sections.modelChoice.items.2: DeepSeek-V3 is 404 GB, not a laptop choice
-- pt sections.modelChoice.items.3: speed claim unsupported; licence caveat added
-- pt sections.modelChoice.items.5: HumanEval+ per language promise not verifiable on the target page
-- pt sections.modelChoice.image: diagram contained wrong or nonexistent figures and was in English/Spanish only; removed
-- pt sections.modelChoice.imageCaption: caption of the removed diagram, repeating its wrong figures
-- pt sections.dependencyCache.items.2: cargo vendor prints the snippet rather than writing it
-- pt sections.offlineDocs.content: 95% coverage figure unsupported
-- pt sections.offlineDocs.items.0: 150 languages and 3 GB figures unverified
-- pt sections.offlineDocs.items.1: Zeal is not the macOS option and 5 GB unverified
-- pt sections.offlineDocs.items.2: 8 GB torrent dump figure wrong; Kiwix ZIM about 107 GB
-- pt sections.offlineDocs.items.4: broad knowledge claim softened
-- pt sections.localSearch.content: "as fast as Google" comparison unsupported
-- pt sections.localSearch.items.0: 10-50x speed figure unsupported
-- pt sections.localSearch.items.3: minutes-to-200 ms figures unsupported
-- pt sections.localSearch.items.4: Elasticsearch indexing advice replaced by Kiwix built-in search
-- pt sections.localSearch.items.5: relied on Continue.dev shortcut; now any editor assistant, check the answer
-- pt sections.ide.content: heading claim aligned with licence activation
-- pt sections.ide.items.0: Continue.dev recommendation outdated; GitHub Copilot limits added
-- pt sections.ide.items.1: 30-day licence ping claim unverified; offline activation codes
-- pt sections.ide.items.2: "no telemetry, no licence checks" absolute removed
-- pt sections.ide.items.3: absolute "by design" removed
-- pt sections.ide.items.4: Cursor renamed Grok Build; Continue workaround outdated
-- pt sections.ide.callouts.0.text: advice to prefer Continue.dev outdated; Aider maintenance caveat added
-- pt sections.whatBreaks.content: count "five things" no longer matched the list
-- pt sections.whatBreaks.items.1: October 2025 cutoff and August 2026 release had no source
-- pt sections.whatBreaks.items.5: shortened; advice to verify kept
-- pt sections.whatBreaks.image: diagram contained wrong or nonexistent figures and was in English/Spanish only; removed
-- pt sections.whatBreaks.imageCaption: caption of the removed diagram, repeating its wrong figures
-- pt sections.updates.items.0: "ollama tag" does not exist; ollama cp is the command
-- pt sections.updates.items.2: Devdocs default and menu path unverified; check the setting advice kept
-- pt sections.updates.items.3: quarterly Internet Archive schedule no longer the source used
-- pt sections.updates.items.4: cadence aligned with the new sources
-- pt sections.updates.callouts.0.text: Devdocs/ollama wording simplified, same monthly routine
-- pt sections.teamCache.items.0: broken markdown link inside a command fixed
-- pt sections.teamCache.items.1: Continue.dev config replaced; no-authentication safety note added
-- pt sections.teamCache.items.5: 250 GB per month saving had no basis
-- pt sections.commonMistakes.items.2: Cursor renamed; unsupported "silently falls back" detail removed
-- pt sections.commonMistakes.items.4: "6 months" cutoff rule had no basis
-- pt sections.sources.items.0: source list replaced by primary pages that carry the figures used
-- pt sections.sources.items.1: source list replaced by primary pages that carry the figures used
-- pt sections.sources.items.2: source list replaced by primary pages that carry the figures used
-- pt sections.sources.items.3: source list replaced by primary pages that carry the figures used
-- pt sections.sources.items.4: source list replaced by primary pages that carry the figures used
-- pt sections.faq.faqs.0.a: sizes and dump figures corrected
-- pt sections.faq.faqs.3.a: Continue.dev and licence-server claims outdated
-- pt sections.faq.faqs.5.a: Continue Linux build claim outdated; "easiest platform" superlative removed
-- pt sections.faq.faqs.6.a: reworded; adds copying the models folder
-- pt sections.faq.faqs.8.a: anecdote without source removed
-- pt sections.faq.faqs.9.a: "local is faster than cloud" blanket claim unsupported
-- pt sections.relatedReading.items.2: HumanEval+ promise removed
-- pt schema.@context: hand-written schema with non-canonical author, stale description and broken URLs; the page generates JSON-LD
-- pt schema.@type: hand-written schema with non-canonical author, stale description and broken URLs; the page generates JSON-LD
-- pt schema.headline: hand-written schema with non-canonical author, stale description and broken URLs; the page generates JSON-LD
-- pt schema.description: hand-written schema with non-canonical author, stale description and broken URLs; the page generates JSON-LD
-- pt schema.url: hand-written schema with non-canonical author, stale description and broken URLs; the page generates JSON-LD
-- pt schema.inLanguage: hand-written schema with non-canonical author, stale description and broken URLs; the page generates JSON-LD
-- pt schema.datePublished: hand-written schema with non-canonical author, stale description and broken URLs; the page generates JSON-LD
-- pt schema.dateModified: hand-written schema with non-canonical author, stale description and broken URLs; the page generates JSON-LD
-- pt schema.author.@type: hand-written schema with non-canonical author, stale description and broken URLs; the page generates JSON-LD
-- pt schema.author.name: hand-written schema with non-canonical author, stale description and broken URLs; the page generates JSON-LD
-- pt schema.author.sameAs: hand-written schema with non-canonical author, stale description and broken URLs; the page generates JSON-LD
-- pt schema.publisher.@type: hand-written schema with non-canonical author, stale description and broken URLs; the page generates JSON-LD
-- pt schema.publisher.name: hand-written schema with non-canonical author, stale description and broken URLs; the page generates JSON-LD
-- pt schema.publisher.url: hand-written schema with non-canonical author, stale description and broken URLs; the page generates JSON-LD
-- pt schema.proficiencyLevel: hand-written schema with non-canonical author, stale description and broken URLs; the page generates JSON-LD
-- de dateModified: date of this refresh
-- de last_full_refresh: date of this refresh
-- de next_refresh_due: six months after this refresh
-- de seoTitle: 63 characters, over the 48-58 budget; shortened
-- de intro: named Continue.dev, which shipped its final release in June 2026; now Cline or Aider
-- de metaDescription: shortened to the description budget; "zero network calls" dropped from meta
+- pt sections.offlineStack.rows.0.Substituto offline: named discontinued Continue.dev
+- pt sections.offlineStack.rows.0.Tamanho do cache: 18 GB was wrong (19 GB)
+- pt sections.offlineStack.rows.1.Substituto offline: reworded with the current offline docs tools
+- pt sections.offlineStack.rows.1.Tamanho do cache: 3-5 GB had no source
+- pt sections.offlineStack.rows.2.Substituto offline: reworded to the Kiwix offline file
+- pt sections.offlineStack.rows.2.Tamanho do cache: 8 GB was wrong (about 107 GB)
+- pt sections.offlineStack.callouts.0.text: recommended Continue.dev
+- pt sections.offlineStack.image: pt used the English diagram with 18 GB and Continue.dev; removed
+- pt sections.offlineStack.imageCaption: caption of the removed diagram with the same wrong figures
+- pt sections.flightTest.content.0: adds that Continue.dev has since shipped its final release; the test account is unchanged
+- pt sections.flightTest.items.4: model cutoff "October 2025" is not published; flight account kept
+- pt sections.preFlightChecklist.numberedItems.1: Continue.dev config steps for a discontinued tool; now Cline or Aider
+- pt sections.preFlightChecklist.numberedItems.5: unverified DevDocs menu path replaced
+- pt sections.preFlightChecklist.image: diagram showed the old checklist and 3-5 GB; removed
+- pt sections.preFlightChecklist.imageCaption: caption of the removed checklist diagram
+- pt sections.hardware.title: claimed one laptop "wins" without source
+- pt sections.hardware.content: "most powerful machine" superlative without source
+- pt sections.hardware.items.0: 18 GB and unsourced 5-10 s model swap time
+- pt sections.hardware.items.1: Chromium/sandbox example simplified; fit statement kept
+- pt sections.hardware.items.2: 6-8 h battery and 3x efficiency claims had no source
+- pt sections.hardware.items.3: "no fan noise, runs passively" is false under load
+- pt sections.hardware.items.4: unsourced Razer Blade speed and 2 h battery figures
+- pt sections.hardware.callouts.0.text: reworded; unsourced quality percentage (where present) removed
+- pt sections.hardware.image: diagram showed unsourced tok/s and battery hours; removed
+- pt sections.hardware.imageCaption: caption with unsourced 35-50 tok/s, 6-8 h and 2 h figures
+- pt sections.modelChoice.content: "three options in August 2026" month snapshot and stale count
+- pt sections.modelChoice.items.0: 18 GB, 32K context and "best in class" unsupported; 19 GB and 256K verified
+- pt sections.modelChoice.items.1: 7B entry reworded; keeps the 16 GB / 8 GB VRAM guidance
+- pt sections.modelChoice.items.2: DeepSeek-V3 as a 25 GB laptop model is wrong (404 GB)
+- pt sections.modelChoice.items.3: left out the Mistral Non-Production License
+- pt sections.modelChoice.items.5: promised per-language HumanEval+ scores not verified on the linked page
+- pt sections.modelChoice.image: diagram showed a 25 GB DeepSeek-V3 (Ollama lists 404 GB); removed
+- pt sections.modelChoice.imageCaption: caption repeated the 18 GB and 25 GB errors
+- pt sections.dependencyCache.items.2: "builds offline forever" absolute; cargo steps restated
+- pt sections.offlineDocs.content: "about 95% of what you would search" unsourced
+- pt sections.offlineDocs.items.0: unsourced size and language count; "works forever" absolute
+- pt sections.offlineDocs.items.1: unsourced 5 GB; Zeal platforms corrected
+- pt sections.offlineDocs.items.2: 8 GB torrent dump figure wrong; replaced by the Kiwix file
+- pt sections.offlineDocs.items.4: unverified library list simplified
+- pt sections.localSearch.content: "as fast as Google" comparison removed
+- pt sections.localSearch.items.0: unsourced 10-50x speed figure
+- pt sections.localSearch.items.3: unsourced 2 min to 200 ms figures
+- pt sections.localSearch.items.4: needed Elasticsearch over the old dump; now Kiwix search
+- pt sections.localSearch.items.5: built on Continue.dev Cmd+L and an unsourced 1-2 s
+- pt sections.ide.content: reworded; "AI tooling" framing kept in current terms
+- pt sections.ide.items.0: recommended Continue.dev; stated Cursor/Copilot behaviour without current facts
+- pt sections.ide.items.1: unsourced 30-day licence ping and Continue.dev JetBrains parity
+- pt sections.ide.items.2: "by design, no telemetry" absolute removed
+- pt sections.ide.items.3: "by design" absolute removed; pairing advice kept
+- pt sections.ide.items.4: told readers to install Continue.dev inside Cursor; product since renamed
+- pt sections.ide.callouts.0.text: preferred Continue.dev over Cline; maintenance caveat for Aider added
+- pt sections.whatBreaks.content: "genuinely robust, five things" count and overclaim
+- pt sections.whatBreaks.items.1: invented cutoff and release dates for Qwen3-Coder
+- pt sections.whatBreaks.items.5: unsourced 80-90% accuracy figure
+- pt sections.whatBreaks.image: diagram repeated the "cutoff" framing; removed
+- pt sections.whatBreaks.imageCaption: caption of the removed diagram
+- pt sections.updates.items.0: "ollama tag" is not an Ollama command; "ollama cp" is
+- pt sections.updates.items.2: claimed DevDocs auto-updates by default with an unverified menu path
+- pt sections.updates.items.3: claimed quarterly Stack Exchange dumps; Kiwix rebuilds irregularly
+- pt sections.updates.items.4: cadence tied to the quarterly-dump claim
+- pt sections.updates.callouts.0.text: named Devdocs routine and "no degradation" promise
+- pt sections.teamCache.items.0: registry command was mangled into a markdown link
+- pt sections.teamCache.items.1: pointed at Continue.dev config; adds that Ollama has no authentication
+- pt sections.teamCache.items.5: unsourced "250 GB a month" and 60-to-5-minute business case
+- pt sections.commonMistakes.items.2: told readers to install Continue.dev inside Cursor
+- pt sections.commonMistakes.items.4: training cutoff and "last 6 months" framing
+- pt sections.sources.items.0: generic Ollama library link replaced by the tags page
+- pt sections.sources.items.1: Continue.dev docs (discontinued) replaced by the model card
+- pt sections.sources.items.2: Aider homepage replaced by the Ollama FAQ
+- pt sections.sources.items.3: list reordered; DevDocs repository still cited further down
+- pt sections.sources.items.4: Stack Exchange archive source replaced; Kiwix files now cited
+- pt sections.faq.faqs.0.a: 18 / 3 / 5 / 8 GB breakdown wrong
+- pt sections.faq.faqs.3.a: recommended Continue.dev; unsourced 30-day licence figure
+- pt sections.faq.faqs.5.a: "easiest platform" superlative and long unverified detail
+- pt sections.faq.faqs.6.a: "monthly refresh is typical" unsupported; adds copying the models folder
+- pt sections.faq.faqs.8.a: anecdotal 400-800 ms in-flight latency without source
+- pt sections.faq.faqs.9.a: claimed local is faster than cloud with unsourced Copilot latency
+- pt sections.relatedReading.items.2: promised HumanEval+ scores not verified
+- pt schema.@context: field of the hand-written TechArticle block (old title, old claims); the page generates this markup itself
+- pt schema.@type: field of the hand-written TechArticle block (old title, old claims); the page generates this markup itself
+- pt schema.headline: field of the hand-written TechArticle block (old title, old claims); the page generates this markup itself
+- pt schema.description: field of the hand-written TechArticle block (old title, old claims); the page generates this markup itself
+- pt schema.url: field of the hand-written TechArticle block (old title, old claims); the page generates this markup itself
+- pt schema.inLanguage: field of the hand-written TechArticle block (old title, old claims); the page generates this markup itself
+- pt schema.datePublished: field of the hand-written TechArticle block (old title, old claims); the page generates this markup itself
+- pt schema.dateModified: field of the hand-written TechArticle block (old title, old claims); the page generates this markup itself
+- pt schema.author.@type: field of the hand-written TechArticle block (old title, old claims); the page generates this markup itself
+- pt schema.author.name: field of the hand-written TechArticle block (old title, old claims); the page generates this markup itself
+- pt schema.author.sameAs: field of the hand-written TechArticle block (old title, old claims); the page generates this markup itself
+- pt schema.publisher.@type: field of the hand-written TechArticle block (old title, old claims); the page generates this markup itself
+- pt schema.publisher.name: field of the hand-written TechArticle block (old title, old claims); the page generates this markup itself
+- pt schema.publisher.url: field of the hand-written TechArticle block (old title, old claims); the page generates this markup itself
+- pt schema.proficiencyLevel: field of the hand-written TechArticle block (old title, old claims); the page generates this markup itself
+- de dateModified: old date 2026-11-06 replaced by the refresh date
+- de last_full_refresh: old 2026-08-27 replaced by the refresh date
+- de next_refresh_due: moved to six months after this refresh
+- de seoTitle: rewritten for the current title budget and wording
+- de intro: named Continue.dev (final release June 2026) and a "training cutoff" Qwen does not publish
+- de metaDescription: old stack wording and "zero network" claim; rewritten to the budget
 - de twitterDescription: listed discontinued Continue.dev
-- de current_models_mentioned.2: reordered to match the body
-- de current_models_mentioned.3: reordered to match the body
+- de current_models_mentioned.2: list reordered to match the body
+- de current_models_mentioned.3: list reordered to match the body
 - de current_models_mentioned.4: nomic-embed-text is not discussed in the body
-- de current_hardware_mentioned.0: replaced "Apple M5" with the chips Apple offers with 64 GB (M5 Pro, M5 Max)
-- de current_hardware_mentioned.1: replaced "Apple M5" with the chips Apple offers with 64 GB (M5 Pro, M5 Max)
-- de current_hardware_mentioned.2: M4 36 GB laptop no longer discussed as a current option
-- de current_hardware_mentioned.4: RTX 4070 Laptop not discussed in the body
-- de audience: translation rewrite: old wording was broken or differed from EN
-- de leadAnswerBlock: 18 GB corrected to 19 GB (Ollama tag page); lead shortened to 25-50 words
-- de quickAnswerTop.de.answer: removed autocomplete and "without any network calls" blanket claims; testing sentence kept
-- de quickAnswerTop.de.bullets.0: Continue.dev replaced by maintained Cline/Aider
-- de quickAnswerTop.de.bullets.1: 18 GB, 5 GB docs and 8 GB dump figures were wrong; Kiwix file is about 107 GB
-- de quickAnswerTop.de.bullets.2: names the chips that actually offer 64 GB
-- de quickAnswerTop.de.bullets.3: "cutoff" not published by Qwen; reworded to training data
-- de quickAnswerTop.de.bullets.4: Devdocs sync wording replaced by concrete preparation steps
+- de current_hardware_mentioned.0: "Apple M5" does not say which chip offers 64 GB (M5 Pro/Max)
+- de current_hardware_mentioned.1: same list, chip named exactly
+- de current_hardware_mentioned.2: M4 36 GB no longer discussed as a current option
+- de current_hardware_mentioned.4: RTX 4070 Laptop 8 GB is not discussed in the body
+- de audience: "nicht still abbaut" is a literal translation
+- de leadAnswerBlock: said 18 GB and a 16 GB VRAM floor for a 19 GB model, unsourced doc sizes, too long
+- de quickAnswerTop.de.answer: named no maintained tool; claimed autocomplete with no network calls and Google-speed search; flight-test sentence kept
+- de quickAnswerTop.de.bullets.0: recommended discontinued Continue.dev
+- de quickAnswerTop.de.bullets.1: 18 GB / 5 GB docs / 8 GB dump figures wrong (Kiwix file about 107 GB)
+- de quickAnswerTop.de.bullets.2: "M series" and no-paging claim; 64 GB chips now named
+- de quickAnswerTop.de.bullets.3: spoke of a training cutoff; replaced by what really breaks, in training-data wording
+- de quickAnswerTop.de.bullets.4: Devdocs "sync" wording replaced by concrete steps
 - de quickAnswerTop.de.updatedDate: date of this refresh
-- de toc.1.label: translation rewrite: old wording was broken or differed from EN
-- de toc.5.label: heading claimed M5 superiority without source
-- de toc.11.label: translation rewrite: old wording was broken or differed from EN
-- de gammaEmbedUrl: slide deck repeated wrong sizes and discontinued tool; deck removed
-- de gammaDescription: described the removed slide deck
-- de sections.tldr.items.0: translation rewrite: old wording was broken or differed from EN
-- de sections.tldr.items.1: wrong sizes (18 GB, 3 GB, 8 GB) corrected
+- de toc.1.label: literal translation of "Quick Facts"
+- de toc.5.label: heading claimed M5 memory "wins" without a source
+- de toc.11.label: label aligned with the new heading
+- de gammaEmbedUrl: deck restored at the same address in this run
+- de gammaDescription: restored with 8 mistakes, correct models and no "6-step" count
+- de sections.tldr.items.0: translation of the five-components line rewritten
+- de sections.tldr.items.1: 18 / 3 / 8 GB sizes were wrong
 - de sections.tldr.items.2: 16 GB VRAM cannot hold a 19 GB model; floor is 24 GB
-- de sections.tldr.items.3: "no telemetry" was false for Cline; Continue.dev is final and unmaintained
-- de sections.tldr.items.4: training-cutoff wording replaced by training data
-- de sections.tldr.items.5: translation rewrite: old wording was broken or differed from EN
-- de sections.quickFacts.title: translation rewrite: old wording was broken or differed from EN
-- de sections.quickFacts.items.0: Continue.dev replaced by Cline
-- de sections.quickFacts.items.1: dump size corrected to about 107 GB
-- de sections.quickFacts.items.2: names M5 Pro / M5 Max, the chips with 64 GB
-- de sections.quickFacts.items.3: "identical quality" claim reworded to identical behaviour
-- de sections.quickFacts.items.4: unsupported comparison with Copilot round trip removed; measured figure kept
-- de sections.quickFacts.items.5: Continue.dev removed, Codestral non-commercial licence caveat added
-- de sections.quickFacts.items.6: translation rewrite: old wording was broken or differed from EN
-- de sections.offlineStack.content: translation rewrite: old wording was broken or differed from EN
+- de sections.tldr.items.3: claimed no telemetry; Cline sends telemetry by default and Continue.dev is final
+- de sections.tldr.items.4: training cutoff wording; Qwen publishes none
+- de sections.tldr.items.5: translation of the flight-test summary rewritten; same results
+- de sections.quickFacts.title: literal translation of the heading
+- de sections.quickFacts.items.0: listed Continue.dev and an unnamed 7B
+- de sections.quickFacts.items.1: left out that the Stack Overflow archive adds about 107 GB
+- de sections.quickFacts.items.2: named an M5 64 GB without the Pro/Max chip
+- de sections.quickFacts.items.3: claimed identical online and offline quality, unsupported
+- de sections.quickFacts.items.4: unsourced comparison with a Copilot round trip; measured figure kept
+- de sections.quickFacts.items.5: "all open source" was wrong: Codestral is non-commercial
+- de sections.quickFacts.items.6: update line retranslated; "stays current" wording corrected to stays unchanged
+- de sections.offlineStack.content: translation of the section lead rewritten
 - de sections.offlineStack.snippetBlocks.0.text: tool wording aligned with the new stack
-- de sections.offlineStack.snippetBlocks.1.text: translation rewrite: old wording was broken or differed from EN
-- de sections.offlineStack.rows.0.Offline-Ersatz: Continue.dev replaced by Cline
-- de sections.offlineStack.rows.0.Cache-Größe: 19 GB per Ollama
-- de sections.offlineStack.rows.1.Offline-Ersatz: spelling DevDocs
-- de sections.offlineStack.rows.1.Cache-Größe: 3-5 GB figure had no source
-- de sections.offlineStack.rows.2.Offline-Ersatz: Internet Archive torrent dump replaced by the Kiwix ZIM file
-- de sections.offlineStack.rows.2.Cache-Größe: 8 GB was wrong; Kiwix lists about 107 GB
-- de sections.offlineStack.callouts.0.text: Continue.dev replaced by Cline
-- de sections.flightTest.content.0: kept narrative; added note that Continue.dev has since shipped its final release
-- de sections.flightTest.content.1: translation rewrite: old wording was broken or differed from EN
-- de sections.flightTest.items.1: translation rewrite: old wording was broken or differed from EN
-- de sections.flightTest.items.3: translation rewrite: old wording was broken or differed from EN
-- de sections.flightTest.items.4: October 2025 training cutoff has no source; replaced by publication date of the model
-- de sections.flightTest.items.5: translation rewrite: old wording was broken or differed from EN
-- de sections.flightTest.items.6: translation rewrite: old wording was broken or differed from EN
-- de sections.flightTest.items.7: translation rewrite: old wording was broken or differed from EN
-- de sections.flightTest.callouts.0.text: translation rewrite: old wording was broken or differed from EN
-- de sections.preFlightChecklist.content: translation rewrite: old wording was broken or differed from EN
-- de sections.preFlightChecklist.numberedItems.0: translation rewrite: old wording was broken or differed from EN
-- de sections.preFlightChecklist.numberedItems.1: Continue.dev setup replaced by Cline/Aider; config.json path outdated
-- de sections.preFlightChecklist.numberedItems.2: translation rewrite: old wording was broken or differed from EN
-- de sections.preFlightChecklist.numberedItems.3: translation rewrite: old wording was broken or differed from EN
-- de sections.preFlightChecklist.numberedItems.4: translation rewrite: old wording was broken or differed from EN
-- de sections.preFlightChecklist.numberedItems.5: Devdocs menu path and size unverified; reworded
-- de sections.preFlightChecklist.numberedItems.6: translation rewrite: old wording was broken or differed from EN
-- de sections.preFlightChecklist.numberedItems.7: translation rewrite: old wording was broken or differed from EN
-- de sections.preFlightChecklist.numberedItems.8: translation rewrite: old wording was broken or differed from EN
-- de sections.preFlightChecklist.numberedItems.9: translation rewrite: old wording was broken or differed from EN
-- de sections.preFlightChecklist.callouts.0.text: translation rewrite: old wording was broken or differed from EN
-- de sections.hardware.title: "Why M5 wins" claim unsupported
-- de sections.hardware.content: "strongest single machine" superlative unsupported; 64 GB chip options stated
-- de sections.hardware.items.0: 18 GB corrected; simplified
-- de sections.hardware.items.1: wording aligned; same 4-6 GB headroom
-- de sections.hardware.items.2: 6-8 hour battery figure had no source
-- de sections.hardware.items.3: "runs passively, no fan noise" claim unsupported
-- de sections.hardware.items.4: unsourced throughput comparison replaced by the VRAM limit
-- de sections.hardware.callouts.0.text: figures aligned with 19 GB model and 7B fallback
-- de sections.modelChoice.content: dated August 2026 ranking claim removed
-- de sections.modelChoice.items.0: best-in-class claim and 32K context wrong or unsupported; 256K per Ollama
-- de sections.modelChoice.items.1: quality gap wording without benchmark reworded
-- de sections.modelChoice.items.2: DeepSeek-V3 is 404 GB, not a laptop choice
-- de sections.modelChoice.items.3: speed claim unsupported; licence caveat added
-- de sections.modelChoice.items.4: translation rewrite: old wording was broken or differed from EN
-- de sections.modelChoice.items.5: HumanEval+ per language promise not verifiable on the target page
-- de sections.dependencyCache.content: translation rewrite: old wording was broken or differed from EN
-- de sections.dependencyCache.items.0: translation rewrite: old wording was broken or differed from EN
-- de sections.dependencyCache.items.2: cargo vendor prints the snippet rather than writing it
-- de sections.dependencyCache.items.3: translation rewrite: old wording was broken or differed from EN
-- de sections.dependencyCache.items.4: translation rewrite: old wording was broken or differed from EN
-- de sections.dependencyCache.items.5: translation rewrite: old wording was broken or differed from EN
-- de sections.dependencyCache.callouts.0.text: translation rewrite: old wording was broken or differed from EN
-- de sections.offlineDocs.content: 95% coverage figure unsupported
-- de sections.offlineDocs.items.0: 150 languages and 3 GB figures unverified
-- de sections.offlineDocs.items.1: Zeal is not the macOS option and 5 GB unverified
-- de sections.offlineDocs.items.2: 8 GB torrent dump figure wrong; Kiwix ZIM about 107 GB
-- de sections.offlineDocs.items.3: translation rewrite: old wording was broken or differed from EN
-- de sections.offlineDocs.items.4: broad knowledge claim softened
-- de sections.offlineDocs.callouts.0.text: translation rewrite: old wording was broken or differed from EN
-- de sections.localSearch.content: "as fast as Google" comparison unsupported
-- de sections.localSearch.items.0: 10-50x speed figure unsupported
-- de sections.localSearch.items.2: translation rewrite: old wording was broken or differed from EN
-- de sections.localSearch.items.3: minutes-to-200 ms figures unsupported
-- de sections.localSearch.items.4: Elasticsearch indexing advice replaced by Kiwix built-in search
-- de sections.localSearch.items.5: relied on Continue.dev shortcut; now any editor assistant, check the answer
-- de sections.ide.content: heading claim aligned with licence activation
-- de sections.ide.items.0: Continue.dev recommendation outdated; GitHub Copilot limits added
-- de sections.ide.items.1: 30-day licence ping claim unverified; offline activation codes
-- de sections.ide.items.2: "no telemetry, no licence checks" absolute removed
-- de sections.ide.items.3: absolute "by design" removed
-- de sections.ide.items.4: Cursor renamed Grok Build; Continue workaround outdated
-- de sections.ide.callouts.0.text: advice to prefer Continue.dev outdated; Aider maintenance caveat added
-- de sections.whatBreaks.title: translation rewrite: old wording was broken or differed from EN
-- de sections.whatBreaks.content: count "five things" no longer matched the list
-- de sections.whatBreaks.items.0: translation rewrite: old wording was broken or differed from EN
-- de sections.whatBreaks.items.1: October 2025 cutoff and August 2026 release had no source
-- de sections.whatBreaks.items.2: translation rewrite: old wording was broken or differed from EN
-- de sections.whatBreaks.items.3: translation rewrite: old wording was broken or differed from EN
-- de sections.whatBreaks.items.4: translation rewrite: old wording was broken or differed from EN
-- de sections.whatBreaks.items.5: shortened; advice to verify kept
-- de sections.updates.content: translation rewrite: old wording was broken or differed from EN
-- de sections.updates.items.0: "ollama tag" does not exist; ollama cp is the command
-- de sections.updates.items.1: translation rewrite: old wording was broken or differed from EN
-- de sections.updates.items.2: Devdocs default and menu path unverified; check the setting advice kept
-- de sections.updates.items.3: quarterly Internet Archive schedule no longer the source used
-- de sections.updates.items.4: cadence aligned with the new sources
-- de sections.updates.callouts.0.text: Devdocs/ollama wording simplified, same monthly routine
-- de sections.teamCache.content: translation rewrite: old wording was broken or differed from EN
-- de sections.teamCache.items.0: broken markdown link inside a command fixed
-- de sections.teamCache.items.1: Continue.dev config replaced; no-authentication safety note added
-- de sections.teamCache.items.2: translation rewrite: old wording was broken or differed from EN
-- de sections.teamCache.items.3: translation rewrite: old wording was broken or differed from EN
-- de sections.teamCache.items.4: translation rewrite: old wording was broken or differed from EN
-- de sections.teamCache.items.5: 250 GB per month saving had no basis
-- de sections.commonMistakes.items.0: translation rewrite: old wording was broken or differed from EN
-- de sections.commonMistakes.items.1: translation rewrite: old wording was broken or differed from EN
-- de sections.commonMistakes.items.2: Cursor renamed; unsupported "silently falls back" detail removed
-- de sections.commonMistakes.items.3: translation rewrite: old wording was broken or differed from EN
-- de sections.commonMistakes.items.4: "6 months" cutoff rule had no basis
-- de sections.commonMistakes.items.5: translation rewrite: old wording was broken or differed from EN
-- de sections.commonMistakes.items.6: translation rewrite: old wording was broken or differed from EN
-- de sections.sources.items.0: source list replaced by primary pages that carry the figures used
-- de sections.sources.items.1: source list replaced by primary pages that carry the figures used
-- de sections.sources.items.2: source list replaced by primary pages that carry the figures used
-- de sections.sources.items.3: source list replaced by primary pages that carry the figures used
-- de sections.sources.items.4: source list replaced by primary pages that carry the figures used
-- de sections.faq.faqs.0.a: sizes and dump figures corrected
-- de sections.faq.faqs.1.q: translation rewrite: old wording was broken or differed from EN
-- de sections.faq.faqs.2.a: translation rewrite: old wording was broken or differed from EN
-- de sections.faq.faqs.3.a: Continue.dev and licence-server claims outdated
-- de sections.faq.faqs.4.a: translation rewrite: old wording was broken or differed from EN
-- de sections.faq.faqs.5.a: Continue Linux build claim outdated; "easiest platform" superlative removed
-- de sections.faq.faqs.6.a: reworded; adds copying the models folder
-- de sections.faq.faqs.7.a: translation rewrite: old wording was broken or differed from EN
-- de sections.faq.faqs.8.q: translation rewrite: old wording was broken or differed from EN
-- de sections.faq.faqs.8.a: anecdote without source removed
-- de sections.faq.faqs.9.q: translation rewrite: old wording was broken or differed from EN
-- de sections.faq.faqs.9.a: "local is faster than cloud" blanket claim unsupported
-- de sections.relatedReading.items.0: translation rewrite: old wording was broken or differed from EN
-- de sections.relatedReading.items.1: translation rewrite: old wording was broken or differed from EN
-- de sections.relatedReading.items.2: HumanEval+ promise removed
-- de sections.relatedReading.items.3: translation rewrite: old wording was broken or differed from EN
-- de sections.relatedReading.items.4: translation rewrite: old wording was broken or differed from EN
-- de sections.relatedReading.items.6: translation rewrite: old wording was broken or differed from EN
-- fr dateModified: date of this refresh
-- fr last_full_refresh: date of this refresh
-- fr next_refresh_due: six months after this refresh
-- fr seoTitle: 63 characters, over the 48-58 budget; shortened
-- fr intro: named Continue.dev, which shipped its final release in June 2026; now Cline or Aider
-- fr metaDescription: shortened to the description budget; "zero network calls" dropped from meta
+- de sections.offlineStack.snippetBlocks.1.text: translation of the plain-terms box rewritten
+- de sections.offlineStack.rows.0.Offline-Ersatz: named discontinued Continue.dev
+- de sections.offlineStack.rows.0.Cache-Größe: 18 GB was wrong (19 GB)
+- de sections.offlineStack.rows.1.Offline-Ersatz: reworded with the current offline docs tools
+- de sections.offlineStack.rows.1.Cache-Größe: 3-5 GB had no source
+- de sections.offlineStack.rows.2.Offline-Ersatz: reworded to the Kiwix offline file
+- de sections.offlineStack.rows.2.Cache-Größe: 8 GB was wrong (about 107 GB)
+- de sections.offlineStack.callouts.0.text: recommended Continue.dev
+- de sections.flightTest.content.0: adds that Continue.dev has since shipped its final release; the test account is unchanged
+- de sections.flightTest.content.1: machine translation of the prompting tip rewritten; same link
+- de sections.flightTest.items.1: broken translation of hour 3 rewritten; same events and figures
+- de sections.flightTest.items.3: broken translation of hour 6 rewritten; same events and figures
+- de sections.flightTest.items.4: model cutoff "October 2025" is not published; flight account kept
+- de sections.flightTest.items.5: translation of hour 11 rewritten; 423 tests and 4.7 s unchanged
+- de sections.flightTest.items.6: broken translation of hour 13 rewritten; 17 commits unchanged
+- de sections.flightTest.items.7: translation of the net result rewritten; same figures
+- de sections.flightTest.callouts.0.text: translation of the rehearsal tip rewritten
+- de sections.preFlightChecklist.content: translation of the checklist lead rewritten
+- de sections.preFlightChecklist.numberedItems.0: used a ":7b" tag that does not exist for qwen3-coder
+- de sections.preFlightChecklist.numberedItems.1: Continue.dev config steps for a discontinued tool; now Cline or Aider
+- de sections.preFlightChecklist.numberedItems.2: translation of the cache step rewritten
+- de sections.preFlightChecklist.numberedItems.3: translation of the trial-install step rewritten
+- de sections.preFlightChecklist.numberedItems.4: translation of the clone step rewritten
+- de sections.preFlightChecklist.numberedItems.5: unverified DevDocs menu path replaced
+- de sections.preFlightChecklist.numberedItems.6: translation of the Docker step rewritten
+- de sections.preFlightChecklist.numberedItems.7: translation of the test-run step rewritten
+- de sections.preFlightChecklist.numberedItems.8: translation of the disconnect test rewritten
+- de sections.preFlightChecklist.numberedItems.9: translation of the charging step rewritten
+- de sections.preFlightChecklist.callouts.0.text: translation of the script tip rewritten
+- de sections.hardware.title: claimed one laptop "wins" without source
+- de sections.hardware.content: "most powerful machine" superlative without source
+- de sections.hardware.items.0: 18 GB and unsourced 5-10 s model swap time
+- de sections.hardware.items.1: Chromium/sandbox example simplified; fit statement kept
+- de sections.hardware.items.2: 6-8 h battery and 3x efficiency claims had no source
+- de sections.hardware.items.3: "no fan noise, runs passively" is false under load
+- de sections.hardware.items.4: unsourced Razer Blade speed and 2 h battery figures
+- de sections.hardware.callouts.0.text: reworded; unsourced quality percentage (where present) removed
+- de sections.modelChoice.content: "three options in August 2026" month snapshot and stale count
+- de sections.modelChoice.items.0: 18 GB, 32K context and "best in class" unsupported; 19 GB and 256K verified
+- de sections.modelChoice.items.1: 7B entry reworded; keeps the 16 GB / 8 GB VRAM guidance
+- de sections.modelChoice.items.2: DeepSeek-V3 as a 25 GB laptop model is wrong (404 GB)
+- de sections.modelChoice.items.3: no licence caveat; bold markup was also unclosed
+- de sections.modelChoice.items.4: said the skipped models fail "obviously"; hedged to "tend to struggle"
+- de sections.modelChoice.items.5: promised per-language HumanEval+ scores not verified on the linked page
+- de sections.dependencyCache.content: translation of the section lead rewritten
+- de sections.dependencyCache.items.0: translation of the npm item rewritten; same commands
+- de sections.dependencyCache.items.2: "builds offline forever" absolute; cargo steps restated
+- de sections.dependencyCache.items.3: translation of the go item rewritten; same commands
+- de sections.dependencyCache.items.4: translation of the pnpm/yarn item rewritten
+- de sections.dependencyCache.items.5: translation of the system-package item rewritten
+- de sections.dependencyCache.callouts.0.text: translation of the cache tip rewritten
+- de sections.offlineDocs.content: "about 95% of what you would search" unsourced
+- de sections.offlineDocs.items.0: unsourced size and language count; "works forever" absolute
+- de sections.offlineDocs.items.1: unsourced 5 GB; Zeal platforms corrected
+- de sections.offlineDocs.items.2: 8 GB torrent dump figure wrong; replaced by the Kiwix file
+- de sections.offlineDocs.items.3: translation of the project-docs item rewritten
+- de sections.offlineDocs.items.4: unverified library list simplified
+- de sections.offlineDocs.callouts.0.text: translation of the dump-quality note rewritten
+- de sections.localSearch.content: "as fast as Google" comparison removed
+- de sections.localSearch.items.0: unsourced 10-50x speed figure
+- de sections.localSearch.items.2: translation of use case 1 rewritten
+- de sections.localSearch.items.3: unsourced 2 min to 200 ms figures
+- de sections.localSearch.items.4: needed Elasticsearch over the old dump; now Kiwix search
+- de sections.localSearch.items.5: built on Continue.dev Cmd+L and an unsourced 1-2 s
+- de sections.ide.content: reworded; "AI tooling" framing kept in current terms
+- de sections.ide.items.0: recommended Continue.dev; stated Cursor/Copilot behaviour without current facts
+- de sections.ide.items.1: unsourced 30-day licence ping and Continue.dev JetBrains parity
+- de sections.ide.items.2: "by design, no telemetry" absolute removed
+- de sections.ide.items.3: "by design" absolute removed; pairing advice kept
+- de sections.ide.items.4: told readers to install Continue.dev inside Cursor; product since renamed
+- de sections.ide.callouts.0.text: preferred Continue.dev over Cline; maintenance caveat for Aider added
+- de sections.whatBreaks.title: heading retranslated
+- de sections.whatBreaks.content: "genuinely robust, five things" count and overclaim
+- de sections.whatBreaks.items.0: translation rewritten (old text garbled "stretch goals")
+- de sections.whatBreaks.items.1: invented cutoff and a "May 2026" release; advice on newer libraries was inverted ("older")
+- de sections.whatBreaks.items.2: translation of the OAuth item rewritten; same advice
+- de sections.whatBreaks.items.3: translation of the remote-test item rewritten; same advice
+- de sections.whatBreaks.items.4: translation of the asset item rewritten; same advice
+- de sections.whatBreaks.items.5: unsourced 80-90% accuracy figure
+- de sections.updates.content: translation of the section lead rewritten
+- de sections.updates.items.0: "ollama tag" is not an Ollama command; "ollama cp" is
+- de sections.updates.items.1: translation of the package-update item rewritten
+- de sections.updates.items.2: claimed DevDocs auto-updates by default with an unverified menu path
+- de sections.updates.items.3: claimed quarterly Stack Exchange dumps; Kiwix rebuilds irregularly
+- de sections.updates.items.4: cadence tied to the quarterly-dump claim
+- de sections.updates.callouts.0.text: named Devdocs routine and "no degradation" promise
+- de sections.teamCache.content: translation of the section lead rewritten
+- de sections.teamCache.items.0: reworded; registry command kept
+- de sections.teamCache.items.1: pointed at Continue.dev config; adds that Ollama has no authentication
+- de sections.teamCache.items.2: translation of the shared-docs item rewritten
+- de sections.teamCache.items.3: translation of the Git item rewritten
+- de sections.teamCache.items.4: translation of the container item rewritten
+- de sections.teamCache.items.5: unsourced "250 GB a month" and 60-to-5-minute business case
+- de sections.commonMistakes.items.0: translation of mistake 1 rewritten
+- de sections.commonMistakes.items.1: translation of mistake 2 rewritten
+- de sections.commonMistakes.items.2: told readers to install Continue.dev inside Cursor
+- de sections.commonMistakes.items.3: translation of mistake 4 rewritten
+- de sections.commonMistakes.items.4: training cutoff and "last 6 months" framing
+- de sections.commonMistakes.items.5: translation of mistake 6 rewritten
+- de sections.commonMistakes.items.6: translation of mistake 7 rewritten
+- de sections.sources.items.0: generic Ollama library link replaced by the tags page
+- de sections.sources.items.1: Continue.dev docs (discontinued) replaced by the model card
+- de sections.sources.items.2: Aider homepage replaced by the Ollama FAQ
+- de sections.sources.items.3: list reordered; DevDocs repository still cited further down
+- de sections.sources.items.4: Stack Exchange archive source replaced; Kiwix files now cited
+- de sections.faq.faqs.0.a: 18 / 3 / 5 / 8 GB breakdown wrong
+- de sections.faq.faqs.1.q: question retranslated
+- de sections.faq.faqs.2.a: translation of the Git answer rewritten; same advice
+- de sections.faq.faqs.3.a: recommended Continue.dev; unsourced 30-day licence figure
+- de sections.faq.faqs.4.a: translation of the clone answer rewritten; same commands
+- de sections.faq.faqs.5.a: "easiest platform" superlative and long unverified detail
+- de sections.faq.faqs.6.a: "monthly refresh is typical" unsupported; adds copying the models folder
+- de sections.faq.faqs.7.a: translation of the team-cache answer rewritten
+- de sections.faq.faqs.8.q: question retranslated
+- de sections.faq.faqs.8.a: anecdotal 400-800 ms in-flight latency without source
+- de sections.faq.faqs.9.q: question retranslated
+- de sections.faq.faqs.9.a: claimed local is faster than cloud with unsourced Copilot latency
+- de sections.relatedReading.items.0: translation of the link note rewritten; same link
+- de sections.relatedReading.items.1: translation of the link note rewritten; same link
+- de sections.relatedReading.items.2: promised HumanEval+ scores not verified
+- de sections.relatedReading.items.3: translation of the link note rewritten; same link
+- de sections.relatedReading.items.4: translation of the link note rewritten; same link
+- de sections.relatedReading.items.6: translation of the link note rewritten; same link
+- fr dateModified: old date 2026-11-06 replaced by the refresh date
+- fr last_full_refresh: old 2026-08-27 replaced by the refresh date
+- fr next_refresh_due: moved to six months after this refresh
+- fr seoTitle: rewritten for the current title budget and wording
+- fr intro: named Continue.dev (final release June 2026) and a "training cutoff" Qwen does not publish
+- fr metaDescription: old stack wording and "zero network" claim; rewritten to the budget
 - fr twitterDescription: listed discontinued Continue.dev
-- fr current_models_mentioned.2: reordered to match the body
-- fr current_models_mentioned.3: reordered to match the body
+- fr current_models_mentioned.2: list reordered to match the body
+- fr current_models_mentioned.3: list reordered to match the body
 - fr current_models_mentioned.4: nomic-embed-text is not discussed in the body
-- fr current_hardware_mentioned.0: replaced "Apple M5" with the chips Apple offers with 64 GB (M5 Pro, M5 Max)
-- fr current_hardware_mentioned.1: replaced "Apple M5" with the chips Apple offers with 64 GB (M5 Pro, M5 Max)
-- fr current_hardware_mentioned.2: M4 36 GB laptop no longer discussed as a current option
-- fr current_hardware_mentioned.4: RTX 4070 Laptop not discussed in the body
-- fr audience: translation rewrite: old wording was broken or differed from EN
-- fr leadAnswerBlock: 18 GB corrected to 19 GB (Ollama tag page); lead shortened to 25-50 words
-- fr quickAnswerTop.fr.answer: removed autocomplete and "without any network calls" blanket claims; testing sentence kept
-- fr quickAnswerTop.fr.bullets.0: Continue.dev replaced by maintained Cline/Aider
-- fr quickAnswerTop.fr.bullets.1: 18 GB, 5 GB docs and 8 GB dump figures were wrong; Kiwix file is about 107 GB
-- fr quickAnswerTop.fr.bullets.2: names the chips that actually offer 64 GB
-- fr quickAnswerTop.fr.bullets.3: "cutoff" not published by Qwen; reworded to training data
-- fr quickAnswerTop.fr.bullets.4: Devdocs sync wording replaced by concrete preparation steps
+- fr current_hardware_mentioned.0: "Apple M5" does not say which chip offers 64 GB (M5 Pro/Max)
+- fr current_hardware_mentioned.1: same list, chip named exactly
+- fr current_hardware_mentioned.2: M4 36 GB no longer discussed as a current option
+- fr current_hardware_mentioned.4: RTX 4070 Laptop 8 GB is not discussed in the body
+- fr audience: machine-translation wording, rewritten with the same meaning
+- fr leadAnswerBlock: said 18 GB and a 16 GB VRAM floor for a 19 GB model, unsourced doc sizes, too long
+- fr quickAnswerTop.fr.answer: named no maintained tool; claimed autocomplete with no network calls and Google-speed search; flight-test sentence kept
+- fr quickAnswerTop.fr.bullets.0: recommended discontinued Continue.dev
+- fr quickAnswerTop.fr.bullets.1: 18 GB / 5 GB docs / 8 GB dump figures wrong (Kiwix file about 107 GB)
+- fr quickAnswerTop.fr.bullets.2: "M series" and no-paging claim; 64 GB chips now named
+- fr quickAnswerTop.fr.bullets.3: spoke of a training cutoff; replaced by what really breaks, in training-data wording
+- fr quickAnswerTop.fr.bullets.4: Devdocs "sync" wording replaced by concrete steps
 - fr quickAnswerTop.fr.updatedDate: date of this refresh
-- fr toc.0.label: translation rewrite: old wording was broken or differed from EN
-- fr toc.1.label: translation rewrite: old wording was broken or differed from EN
-- fr toc.2.label: translation rewrite: old wording was broken or differed from EN
-- fr toc.3.label: translation rewrite: old wording was broken or differed from EN
-- fr toc.4.label: translation rewrite: old wording was broken or differed from EN
-- fr toc.5.label: heading claimed M5 superiority without source
-- fr toc.11.label: translation rewrite: old wording was broken or differed from EN
-- fr gammaEmbedUrl: slide deck repeated wrong sizes and discontinued tool; deck removed
-- fr gammaDescription: described the removed slide deck
-- fr sections.tldr.items.1: wrong sizes (18 GB, 3 GB, 8 GB) corrected
+- fr toc.0.label: literal translation of the label
+- fr toc.1.label: literal translation of "Quick Facts"
+- fr toc.2.label: label aligned with the section heading
+- fr toc.3.label: "Teste du Vol" was a spelling error
+- fr toc.4.label: label aligned with the section heading
+- fr toc.5.label: heading claimed M5 memory "wins" without a source
+- fr toc.11.label: label aligned with the new heading
+- fr gammaEmbedUrl: deck restored at the same address in this run
+- fr gammaDescription: restored with 8 mistakes, correct models and no "6-step" count
+- fr sections.tldr.items.1: 18 / 3 / 8 GB sizes were wrong
 - fr sections.tldr.items.2: 16 GB VRAM cannot hold a 19 GB model; floor is 24 GB
-- fr sections.tldr.items.3: "no telemetry" was false for Cline; Continue.dev is final and unmaintained
-- fr sections.tldr.items.4: training-cutoff wording replaced by training data
-- fr sections.quickFacts.title: translation rewrite: old wording was broken or differed from EN
-- fr sections.quickFacts.items.0: Continue.dev replaced by Cline
-- fr sections.quickFacts.items.1: dump size corrected to about 107 GB
-- fr sections.quickFacts.items.2: names M5 Pro / M5 Max, the chips with 64 GB
-- fr sections.quickFacts.items.3: "identical quality" claim reworded to identical behaviour
-- fr sections.quickFacts.items.4: unsupported comparison with Copilot round trip removed; measured figure kept
-- fr sections.quickFacts.items.5: Continue.dev removed, Codestral non-commercial licence caveat added
-- fr sections.quickFacts.items.6: translation rewrite: old wording was broken or differed from EN
+- fr sections.tldr.items.3: claimed no telemetry; Cline sends telemetry by default and Continue.dev is final
+- fr sections.tldr.items.4: training cutoff wording; Qwen publishes none
+- fr sections.quickFacts.title: literal translation of the heading
+- fr sections.quickFacts.items.0: listed Continue.dev and an unnamed 7B
+- fr sections.quickFacts.items.1: left out that the Stack Overflow archive adds about 107 GB
+- fr sections.quickFacts.items.2: named an M5 64 GB without the Pro/Max chip
+- fr sections.quickFacts.items.3: claimed identical online and offline quality, unsupported
+- fr sections.quickFacts.items.4: unsourced comparison with a Copilot round trip; measured figure kept
+- fr sections.quickFacts.items.5: "all open source" was wrong: Codestral is non-commercial
+- fr sections.quickFacts.items.6: update line retranslated; "stays current" wording corrected to stays unchanged
 - fr sections.offlineStack.snippetBlocks.0.text: tool wording aligned with the new stack
-- fr sections.offlineStack.snippetBlocks.1.text: translation rewrite: old wording was broken or differed from EN
-- fr sections.offlineStack.rows.0.Remplacement Hors Ligne: Continue.dev replaced by Cline
-- fr sections.offlineStack.rows.0.Taille du Cache: 19 GB per Ollama
-- fr sections.offlineStack.rows.1.Remplacement Hors Ligne: spelling DevDocs
-- fr sections.offlineStack.rows.1.Taille du Cache: 3-5 GB figure had no source
-- fr sections.offlineStack.rows.2.Remplacement Hors Ligne: Internet Archive torrent dump replaced by the Kiwix ZIM file
-- fr sections.offlineStack.rows.2.Taille du Cache: 8 GB was wrong; Kiwix lists about 107 GB
-- fr sections.offlineStack.callouts.0.text: Continue.dev replaced by Cline
-- fr sections.flightTest.content.0: kept narrative; added note that Continue.dev has since shipped its final release
-- fr sections.flightTest.content.1: translation rewrite: old wording was broken or differed from EN
-- fr sections.flightTest.items.0: translation rewrite: old wording was broken or differed from EN
-- fr sections.flightTest.items.1: translation rewrite: old wording was broken or differed from EN
-- fr sections.flightTest.items.2: translation rewrite: old wording was broken or differed from EN
-- fr sections.flightTest.items.3: translation rewrite: old wording was broken or differed from EN
-- fr sections.flightTest.items.4: October 2025 training cutoff has no source; replaced by publication date of the model
-- fr sections.flightTest.items.6: translation rewrite: old wording was broken or differed from EN
-- fr sections.flightTest.items.7: translation rewrite: old wording was broken or differed from EN
-- fr sections.flightTest.callouts.0.text: translation rewrite: old wording was broken or differed from EN
-- fr sections.preFlightChecklist.content: translation rewrite: old wording was broken or differed from EN
-- fr sections.preFlightChecklist.numberedItems.0: translation rewrite: old wording was broken or differed from EN
-- fr sections.preFlightChecklist.numberedItems.1: Continue.dev setup replaced by Cline/Aider; config.json path outdated
-- fr sections.preFlightChecklist.numberedItems.2: translation rewrite: old wording was broken or differed from EN
-- fr sections.preFlightChecklist.numberedItems.3: translation rewrite: old wording was broken or differed from EN
-- fr sections.preFlightChecklist.numberedItems.5: Devdocs menu path and size unverified; reworded
-- fr sections.preFlightChecklist.numberedItems.6: translation rewrite: old wording was broken or differed from EN
-- fr sections.preFlightChecklist.numberedItems.8: translation rewrite: old wording was broken or differed from EN
-- fr sections.preFlightChecklist.numberedItems.9: translation rewrite: old wording was broken or differed from EN
-- fr sections.hardware.title: "Why M5 wins" claim unsupported
-- fr sections.hardware.content: "strongest single machine" superlative unsupported; 64 GB chip options stated
-- fr sections.hardware.items.0: 18 GB corrected; simplified
-- fr sections.hardware.items.1: wording aligned; same 4-6 GB headroom
-- fr sections.hardware.items.2: 6-8 hour battery figure had no source
-- fr sections.hardware.items.3: "runs passively, no fan noise" claim unsupported
-- fr sections.hardware.items.4: unsourced throughput comparison replaced by the VRAM limit
-- fr sections.hardware.callouts.0.text: figures aligned with 19 GB model and 7B fallback
-- fr sections.modelChoice.content: dated August 2026 ranking claim removed
-- fr sections.modelChoice.items.0: best-in-class claim and 32K context wrong or unsupported; 256K per Ollama
-- fr sections.modelChoice.items.1: quality gap wording without benchmark reworded
-- fr sections.modelChoice.items.2: DeepSeek-V3 is 404 GB, not a laptop choice
-- fr sections.modelChoice.items.3: speed claim unsupported; licence caveat added
-- fr sections.modelChoice.items.4: translation rewrite: old wording was broken or differed from EN
-- fr sections.modelChoice.items.5: HumanEval+ per language promise not verifiable on the target page
-- fr sections.dependencyCache.content: translation rewrite: old wording was broken or differed from EN
-- fr sections.dependencyCache.items.2: cargo vendor prints the snippet rather than writing it
-- fr sections.dependencyCache.items.3: translation rewrite: old wording was broken or differed from EN
-- fr sections.dependencyCache.items.4: translation rewrite: old wording was broken or differed from EN
-- fr sections.dependencyCache.callouts.0.text: translation rewrite: old wording was broken or differed from EN
-- fr sections.offlineDocs.title: translation rewrite: old wording was broken or differed from EN
-- fr sections.offlineDocs.content: 95% coverage figure unsupported
-- fr sections.offlineDocs.items.0: 150 languages and 3 GB figures unverified
-- fr sections.offlineDocs.items.1: Zeal is not the macOS option and 5 GB unverified
-- fr sections.offlineDocs.items.2: 8 GB torrent dump figure wrong; Kiwix ZIM about 107 GB
-- fr sections.offlineDocs.items.4: broad knowledge claim softened
-- fr sections.offlineDocs.callouts.0.text: translation rewrite: old wording was broken or differed from EN
-- fr sections.localSearch.content: "as fast as Google" comparison unsupported
-- fr sections.localSearch.items.0: 10-50x speed figure unsupported
-- fr sections.localSearch.items.3: minutes-to-200 ms figures unsupported
-- fr sections.localSearch.items.4: Elasticsearch indexing advice replaced by Kiwix built-in search
-- fr sections.localSearch.items.5: relied on Continue.dev shortcut; now any editor assistant, check the answer
-- fr sections.ide.content: heading claim aligned with licence activation
-- fr sections.ide.items.0: Continue.dev recommendation outdated; GitHub Copilot limits added
-- fr sections.ide.items.1: 30-day licence ping claim unverified; offline activation codes
-- fr sections.ide.items.2: "no telemetry, no licence checks" absolute removed
-- fr sections.ide.items.3: absolute "by design" removed
-- fr sections.ide.items.4: Cursor renamed Grok Build; Continue workaround outdated
-- fr sections.ide.callouts.0.text: advice to prefer Continue.dev outdated; Aider maintenance caveat added
-- fr sections.whatBreaks.title: translation rewrite: old wording was broken or differed from EN
-- fr sections.whatBreaks.content: count "five things" no longer matched the list
-- fr sections.whatBreaks.items.0: translation rewrite: old wording was broken or differed from EN
-- fr sections.whatBreaks.items.1: October 2025 cutoff and August 2026 release had no source
-- fr sections.whatBreaks.items.2: translation rewrite: old wording was broken or differed from EN
-- fr sections.whatBreaks.items.4: translation rewrite: old wording was broken or differed from EN
-- fr sections.whatBreaks.items.5: shortened; advice to verify kept
-- fr sections.updates.content: translation rewrite: old wording was broken or differed from EN
-- fr sections.updates.items.0: "ollama tag" does not exist; ollama cp is the command
-- fr sections.updates.items.2: Devdocs default and menu path unverified; check the setting advice kept
-- fr sections.updates.items.3: quarterly Internet Archive schedule no longer the source used
-- fr sections.updates.items.4: cadence aligned with the new sources
-- fr sections.updates.callouts.0.text: Devdocs/ollama wording simplified, same monthly routine
-- fr sections.teamCache.content: translation rewrite: old wording was broken or differed from EN
-- fr sections.teamCache.items.0: broken markdown link inside a command fixed
-- fr sections.teamCache.items.1: Continue.dev config replaced; no-authentication safety note added
-- fr sections.teamCache.items.2: translation rewrite: old wording was broken or differed from EN
-- fr sections.teamCache.items.3: translation rewrite: old wording was broken or differed from EN
-- fr sections.teamCache.items.5: 250 GB per month saving had no basis
-- fr sections.commonMistakes.items.0: translation rewrite: old wording was broken or differed from EN
-- fr sections.commonMistakes.items.1: translation rewrite: old wording was broken or differed from EN
-- fr sections.commonMistakes.items.2: Cursor renamed; unsupported "silently falls back" detail removed
-- fr sections.commonMistakes.items.3: translation rewrite: old wording was broken or differed from EN
-- fr sections.commonMistakes.items.4: "6 months" cutoff rule had no basis
-- fr sections.commonMistakes.items.5: translation rewrite: old wording was broken or differed from EN
-- fr sections.commonMistakes.items.6: translation rewrite: old wording was broken or differed from EN
-- fr sections.sources.items.0: source list replaced by primary pages that carry the figures used
-- fr sections.sources.items.1: source list replaced by primary pages that carry the figures used
-- fr sections.sources.items.2: source list replaced by primary pages that carry the figures used
-- fr sections.sources.items.3: source list replaced by primary pages that carry the figures used
-- fr sections.sources.items.4: source list replaced by primary pages that carry the figures used
-- fr sections.faq.faqs.0.a: sizes and dump figures corrected
-- fr sections.faq.faqs.2.a: translation rewrite: old wording was broken or differed from EN
-- fr sections.faq.faqs.3.a: Continue.dev and licence-server claims outdated
-- fr sections.faq.faqs.4.a: translation rewrite: old wording was broken or differed from EN
-- fr sections.faq.faqs.5.a: Continue Linux build claim outdated; "easiest platform" superlative removed
-- fr sections.faq.faqs.6.q: translation rewrite: old wording was broken or differed from EN
-- fr sections.faq.faqs.6.a: reworded; adds copying the models folder
-- fr sections.faq.faqs.7.a: translation rewrite: old wording was broken or differed from EN
-- fr sections.faq.faqs.8.a: anecdote without source removed
-- fr sections.faq.faqs.9.a: "local is faster than cloud" blanket claim unsupported
-- fr sections.relatedReading.items.0: translation rewrite: old wording was broken or differed from EN
-- fr sections.relatedReading.items.1: translation rewrite: old wording was broken or differed from EN
-- fr sections.relatedReading.items.2: HumanEval+ promise removed
-- fr sections.relatedReading.items.5: translation rewrite: old wording was broken or differed from EN
-- ja dateModified: date of this refresh
-- ja last_full_refresh: date of this refresh
-- ja next_refresh_due: six months after this refresh
-- ja seoTitle: 63 characters, over the 48-58 budget; shortened
-- ja intro: named Continue.dev, which shipped its final release in June 2026; now Cline or Aider
-- ja metaDescription: shortened to the description budget; "zero network calls" dropped from meta
+- fr sections.offlineStack.snippetBlocks.1.text: translation of the plain-terms box rewritten
+- fr sections.offlineStack.rows.0.Remplacement Hors Ligne: named discontinued Continue.dev
+- fr sections.offlineStack.rows.0.Taille du Cache: 18 GB was wrong (19 GB)
+- fr sections.offlineStack.rows.1.Remplacement Hors Ligne: reworded with the current offline docs tools
+- fr sections.offlineStack.rows.1.Taille du Cache: 3-5 GB had no source
+- fr sections.offlineStack.rows.2.Remplacement Hors Ligne: reworded to the Kiwix offline file
+- fr sections.offlineStack.rows.2.Taille du Cache: 8 GB was wrong (about 107 GB)
+- fr sections.offlineStack.callouts.0.text: recommended Continue.dev
+- fr sections.flightTest.content.0: adds that Continue.dev has since shipped its final release; the test account is unchanged
+- fr sections.flightTest.content.1: machine translation of the prompting tip rewritten; same link
+- fr sections.flightTest.items.0: broken translation of hour 1 rewritten; same events and figures
+- fr sections.flightTest.items.1: broken translation of hour 3 rewritten; same events and figures
+- fr sections.flightTest.items.2: broken translation of hour 5 rewritten; same events and figures
+- fr sections.flightTest.items.3: broken translation of hour 6 rewritten; same events and figures
+- fr sections.flightTest.items.4: model cutoff "October 2025" is not published; flight account kept
+- fr sections.flightTest.items.6: broken translation of hour 13 rewritten; 17 commits unchanged
+- fr sections.flightTest.items.7: translation of the net result rewritten; same figures
+- fr sections.flightTest.callouts.0.text: translation of the rehearsal tip rewritten
+- fr sections.preFlightChecklist.content: translation of the checklist lead rewritten
+- fr sections.preFlightChecklist.numberedItems.0: used a ":7b" tag that does not exist for qwen3-coder
+- fr sections.preFlightChecklist.numberedItems.1: Continue.dev config steps for a discontinued tool; now Cline or Aider
+- fr sections.preFlightChecklist.numberedItems.2: translation of the cache step rewritten
+- fr sections.preFlightChecklist.numberedItems.3: translation of the trial-install step rewritten
+- fr sections.preFlightChecklist.numberedItems.5: unverified DevDocs menu path replaced
+- fr sections.preFlightChecklist.numberedItems.6: translation of the Docker step rewritten
+- fr sections.preFlightChecklist.numberedItems.8: translation of the disconnect test rewritten
+- fr sections.preFlightChecklist.numberedItems.9: translation of the charging step rewritten
+- fr sections.hardware.title: claimed one laptop "wins" without source
+- fr sections.hardware.content: "most powerful machine" superlative without source
+- fr sections.hardware.items.0: 18 GB and unsourced 5-10 s model swap time
+- fr sections.hardware.items.1: Chromium/sandbox example simplified; fit statement kept
+- fr sections.hardware.items.2: 6-8 h battery and 3x efficiency claims had no source
+- fr sections.hardware.items.3: "no fan noise, runs passively" is false under load
+- fr sections.hardware.items.4: unsourced Razer Blade speed and 2 h battery figures
+- fr sections.hardware.callouts.0.text: reworded; unsourced quality percentage (where present) removed
+- fr sections.modelChoice.content: "three options in August 2026" month snapshot and stale count
+- fr sections.modelChoice.items.0: 18 GB, 32K context and "best in class" unsupported; 19 GB and 256K verified
+- fr sections.modelChoice.items.1: 7B entry reworded; keeps the 16 GB / 8 GB VRAM guidance
+- fr sections.modelChoice.items.2: DeepSeek-V3 as a 25 GB laptop model is wrong (404 GB)
+- fr sections.modelChoice.items.3: left out the Mistral Non-Production License
+- fr sections.modelChoice.items.4: said the skipped models fail "obviously"; hedged to "tend to struggle"
+- fr sections.modelChoice.items.5: promised per-language HumanEval+ scores not verified on the linked page
+- fr sections.dependencyCache.content: translation of the section lead rewritten
+- fr sections.dependencyCache.items.2: "builds offline forever" absolute; cargo steps restated
+- fr sections.dependencyCache.items.3: translation of the go item rewritten; same commands
+- fr sections.dependencyCache.items.4: translation of the pnpm/yarn item rewritten
+- fr sections.dependencyCache.callouts.0.text: translation of the cache tip rewritten
+- fr sections.offlineDocs.title: heading retranslated
+- fr sections.offlineDocs.content: "about 95% of what you would search" unsourced
+- fr sections.offlineDocs.items.0: unsourced size and language count; "works forever" absolute
+- fr sections.offlineDocs.items.1: unsourced 5 GB; Zeal platforms corrected
+- fr sections.offlineDocs.items.2: 8 GB torrent dump figure wrong; replaced by the Kiwix file
+- fr sections.offlineDocs.items.4: unverified library list simplified
+- fr sections.offlineDocs.callouts.0.text: translation of the dump-quality note rewritten
+- fr sections.localSearch.content: "as fast as Google" comparison removed
+- fr sections.localSearch.items.0: unsourced 10-50x speed figure
+- fr sections.localSearch.items.3: unsourced 2 min to 200 ms figures
+- fr sections.localSearch.items.4: needed Elasticsearch over the old dump; now Kiwix search
+- fr sections.localSearch.items.5: built on Continue.dev Cmd+L and an unsourced 1-2 s
+- fr sections.ide.content: reworded; "AI tooling" framing kept in current terms
+- fr sections.ide.items.0: recommended Continue.dev; stated Cursor/Copilot behaviour without current facts
+- fr sections.ide.items.1: unsourced 30-day licence ping and Continue.dev JetBrains parity
+- fr sections.ide.items.2: "by design, no telemetry" absolute removed
+- fr sections.ide.items.3: "by design" absolute removed; pairing advice kept
+- fr sections.ide.items.4: told readers to install Continue.dev inside Cursor; product since renamed
+- fr sections.ide.callouts.0.text: preferred Continue.dev over Cline; maintenance caveat for Aider added
+- fr sections.whatBreaks.title: heading retranslated
+- fr sections.whatBreaks.content: "genuinely robust, five things" count and overclaim
+- fr sections.whatBreaks.items.0: translation rewritten (old text garbled "stretch goals")
+- fr sections.whatBreaks.items.1: invented cutoff and release dates for Qwen3-Coder
+- fr sections.whatBreaks.items.2: translation of the OAuth item rewritten; same advice
+- fr sections.whatBreaks.items.4: translation of the asset item rewritten; same advice
+- fr sections.whatBreaks.items.5: unsourced 80-90% accuracy figure
+- fr sections.updates.content: translation of the section lead rewritten
+- fr sections.updates.items.0: "ollama tag" is not an Ollama command; "ollama cp" is
+- fr sections.updates.items.2: claimed DevDocs auto-updates by default with an unverified menu path
+- fr sections.updates.items.3: claimed quarterly Stack Exchange dumps; Kiwix rebuilds irregularly
+- fr sections.updates.items.4: cadence tied to the quarterly-dump claim
+- fr sections.updates.callouts.0.text: named Devdocs routine and "no degradation" promise
+- fr sections.teamCache.content: translation of the section lead rewritten
+- fr sections.teamCache.items.0: reworded; registry command kept
+- fr sections.teamCache.items.1: pointed at Continue.dev config; adds that Ollama has no authentication
+- fr sections.teamCache.items.2: translation of the shared-docs item rewritten
+- fr sections.teamCache.items.3: translation of the Git item rewritten
+- fr sections.teamCache.items.5: unsourced "250 GB a month" and 60-to-5-minute business case
+- fr sections.commonMistakes.items.0: translation of mistake 1 rewritten
+- fr sections.commonMistakes.items.1: translation of mistake 2 rewritten
+- fr sections.commonMistakes.items.2: told readers to install Continue.dev inside Cursor
+- fr sections.commonMistakes.items.3: translation of mistake 4 rewritten
+- fr sections.commonMistakes.items.4: training cutoff and "last 6 months" framing
+- fr sections.commonMistakes.items.5: translation of mistake 6 rewritten
+- fr sections.commonMistakes.items.6: translation of mistake 7 rewritten
+- fr sections.sources.items.0: generic Ollama library link replaced by the tags page
+- fr sections.sources.items.1: Continue.dev docs (discontinued) replaced by the model card
+- fr sections.sources.items.2: Aider homepage replaced by the Ollama FAQ
+- fr sections.sources.items.3: list reordered; DevDocs repository still cited further down
+- fr sections.sources.items.4: Stack Exchange archive source replaced; Kiwix files now cited
+- fr sections.faq.faqs.0.a: 18 / 3 / 5 / 8 GB breakdown wrong
+- fr sections.faq.faqs.2.a: translation of the Git answer rewritten; same advice
+- fr sections.faq.faqs.3.a: recommended Continue.dev; unsourced 30-day licence figure
+- fr sections.faq.faqs.4.a: translation of the clone answer rewritten; same commands
+- fr sections.faq.faqs.5.a: "easiest platform" superlative and long unverified detail
+- fr sections.faq.faqs.6.q: question retranslated
+- fr sections.faq.faqs.6.a: "monthly refresh is typical" unsupported; adds copying the models folder
+- fr sections.faq.faqs.7.a: translation of the team-cache answer rewritten
+- fr sections.faq.faqs.8.a: anecdotal 400-800 ms in-flight latency without source
+- fr sections.faq.faqs.9.a: claimed local is faster than cloud with unsourced Copilot latency
+- fr sections.relatedReading.items.0: translation of the link note rewritten; same link
+- fr sections.relatedReading.items.1: translation of the link note rewritten; same link
+- fr sections.relatedReading.items.2: promised HumanEval+ scores not verified
+- fr sections.relatedReading.items.5: translation of the link note rewritten; same link
+- ja dateModified: old date 2026-11-06 replaced by the refresh date
+- ja last_full_refresh: old 2026-08-27 replaced by the refresh date
+- ja next_refresh_due: moved to six months after this refresh
+- ja seoTitle: rewritten for the current title budget and wording
+- ja intro: named Continue.dev (final release June 2026) and a "training cutoff" Qwen does not publish
+- ja metaDescription: old stack wording and "zero network" claim; rewritten to the budget
 - ja twitterDescription: listed discontinued Continue.dev
-- ja current_models_mentioned.2: reordered to match the body
-- ja current_models_mentioned.3: reordered to match the body
+- ja current_models_mentioned.2: list reordered to match the body
+- ja current_models_mentioned.3: list reordered to match the body
 - ja current_models_mentioned.4: nomic-embed-text is not discussed in the body
-- ja current_hardware_mentioned.0: replaced "Apple M5" with the chips Apple offers with 64 GB (M5 Pro, M5 Max)
-- ja current_hardware_mentioned.1: replaced "Apple M5" with the chips Apple offers with 64 GB (M5 Pro, M5 Max)
-- ja current_hardware_mentioned.2: M4 36 GB laptop no longer discussed as a current option
-- ja current_hardware_mentioned.4: RTX 4070 Laptop not discussed in the body
-- ja audience: translation rewrite: old wording was broken or differed from EN
-- ja readTime: translation rewrite: old wording was broken or differed from EN
-- ja leadAnswerBlock: 18 GB corrected to 19 GB (Ollama tag page); lead shortened to 25-50 words
-- ja quickAnswerTop.ja.question: translation rewrite: old wording was broken or differed from EN
-- ja quickAnswerTop.ja.answer: removed autocomplete and "without any network calls" blanket claims; testing sentence kept
-- ja quickAnswerTop.ja.bullets.0: Continue.dev replaced by maintained Cline/Aider
-- ja quickAnswerTop.ja.bullets.1: 18 GB, 5 GB docs and 8 GB dump figures were wrong; Kiwix file is about 107 GB
-- ja quickAnswerTop.ja.bullets.2: names the chips that actually offer 64 GB
-- ja quickAnswerTop.ja.bullets.3: "cutoff" not published by Qwen; reworded to training data
-- ja quickAnswerTop.ja.bullets.4: Devdocs sync wording replaced by concrete preparation steps
+- ja current_hardware_mentioned.0: "Apple M5" does not say which chip offers 64 GB (M5 Pro/Max)
+- ja current_hardware_mentioned.1: same list, chip named exactly
+- ja current_hardware_mentioned.2: M4 36 GB no longer discussed as a current option
+- ja current_hardware_mentioned.4: RTX 4070 Laptop 8 GB is not discussed in the body
+- ja audience: machine-translation wording, rewritten with the same meaning
+- ja readTime: unit wording corrected
+- ja leadAnswerBlock: said 18 GB and a 16 GB VRAM floor for a 19 GB model, unsourced doc sizes, too long
+- ja quickAnswerTop.ja.question: translation of the question smoothed
+- ja quickAnswerTop.ja.answer: named no maintained tool; claimed autocomplete with no network calls and Google-speed search; flight-test sentence kept
+- ja quickAnswerTop.ja.bullets.0: recommended discontinued Continue.dev
+- ja quickAnswerTop.ja.bullets.1: 18 GB / 5 GB docs / 8 GB dump figures wrong (Kiwix file about 107 GB)
+- ja quickAnswerTop.ja.bullets.2: "M series" and no-paging claim; 64 GB chips now named
+- ja quickAnswerTop.ja.bullets.3: spoke of a training cutoff; replaced by what really breaks, in training-data wording
+- ja quickAnswerTop.ja.bullets.4: Devdocs "sync" wording replaced by concrete steps
 - ja quickAnswerTop.ja.updatedDate: date of this refresh
-- ja toc.0.label: translation rewrite: old wording was broken or differed from EN
-- ja toc.1.label: translation rewrite: old wording was broken or differed from EN
-- ja toc.2.label: translation rewrite: old wording was broken or differed from EN
-- ja toc.3.label: translation rewrite: old wording was broken or differed from EN
-- ja toc.5.label: heading claimed M5 superiority without source
-- ja toc.6.label: translation rewrite: old wording was broken or differed from EN
-- ja toc.7.label: translation rewrite: old wording was broken or differed from EN
-- ja toc.11.label: translation rewrite: old wording was broken or differed from EN
-- ja toc.12.label: translation rewrite: old wording was broken or differed from EN
-- ja toc.17.label: translation rewrite: old wording was broken or differed from EN
-- ja gammaEmbedUrl: slide deck repeated wrong sizes and discontinued tool; deck removed
-- ja gammaDescription: described the removed slide deck
-- ja sections.tldr.items.0: translation rewrite: old wording was broken or differed from EN
-- ja sections.tldr.items.1: wrong sizes (18 GB, 3 GB, 8 GB) corrected
+- ja toc.0.label: literal translation of the label
+- ja toc.1.label: literal translation of "Quick Facts"
+- ja toc.2.label: label aligned with the section heading
+- ja toc.3.label: label translation corrected
+- ja toc.5.label: heading claimed M5 memory "wins" without a source
+- ja toc.6.label: ungrammatical label corrected
+- ja toc.7.label: label aligned with the section heading
+- ja toc.11.label: label aligned with the new heading
+- ja toc.12.label: ungrammatical label corrected
+- ja toc.17.label: label aligned with the section heading
+- ja gammaEmbedUrl: deck restored at the same address in this run
+- ja gammaDescription: restored with 8 mistakes, correct models and no "6-step" count
+- ja sections.tldr.items.0: translation of the five-components line rewritten
+- ja sections.tldr.items.1: 18 / 3 / 8 GB sizes were wrong
 - ja sections.tldr.items.2: 16 GB VRAM cannot hold a 19 GB model; floor is 24 GB
-- ja sections.tldr.items.3: "no telemetry" was false for Cline; Continue.dev is final and unmaintained
-- ja sections.tldr.items.4: training-cutoff wording replaced by training data
-- ja sections.tldr.items.5: translation rewrite: old wording was broken or differed from EN
-- ja sections.quickFacts.title: translation rewrite: old wording was broken or differed from EN
-- ja sections.quickFacts.items.0: Continue.dev replaced by Cline
-- ja sections.quickFacts.items.1: dump size corrected to about 107 GB
-- ja sections.quickFacts.items.2: names M5 Pro / M5 Max, the chips with 64 GB
-- ja sections.quickFacts.items.3: "identical quality" claim reworded to identical behaviour
-- ja sections.quickFacts.items.4: unsupported comparison with Copilot round trip removed; measured figure kept
-- ja sections.quickFacts.items.5: Continue.dev removed, Codestral non-commercial licence caveat added
-- ja sections.quickFacts.items.6: translation rewrite: old wording was broken or differed from EN
-- ja sections.offlineStack.title: translation rewrite: old wording was broken or differed from EN
-- ja sections.offlineStack.content: translation rewrite: old wording was broken or differed from EN
+- ja sections.tldr.items.3: claimed no telemetry; Cline sends telemetry by default and Continue.dev is final
+- ja sections.tldr.items.4: training cutoff wording; Qwen publishes none
+- ja sections.tldr.items.5: translation of the flight-test summary rewritten; same results
+- ja sections.quickFacts.title: literal translation of the heading
+- ja sections.quickFacts.items.0: listed Continue.dev and an unnamed 7B
+- ja sections.quickFacts.items.1: left out that the Stack Overflow archive adds about 107 GB
+- ja sections.quickFacts.items.2: named an M5 64 GB without the Pro/Max chip
+- ja sections.quickFacts.items.3: claimed identical online and offline quality, unsupported
+- ja sections.quickFacts.items.4: unsourced comparison with a Copilot round trip; measured figure kept
+- ja sections.quickFacts.items.5: "all open source" was wrong: Codestral is non-commercial
+- ja sections.quickFacts.items.6: update line retranslated; "stays current" wording corrected to stays unchanged
+- ja sections.offlineStack.title: heading retranslated
+- ja sections.offlineStack.content: translation of the section lead rewritten
 - ja sections.offlineStack.snippetBlocks.0.text: tool wording aligned with the new stack
-- ja sections.offlineStack.snippetBlocks.1.text: translation rewrite: old wording was broken or differed from EN
-- ja sections.offlineStack.rows.0.オフライン置換: Continue.dev replaced by Cline
-- ja sections.offlineStack.rows.0.キャッシュサイズ: 19 GB per Ollama
-- ja sections.offlineStack.rows.1.オフライン置換: spelling DevDocs
-- ja sections.offlineStack.rows.1.キャッシュサイズ: 3-5 GB figure had no source
-- ja sections.offlineStack.rows.2.オフライン置換: Internet Archive torrent dump replaced by the Kiwix ZIM file
-- ja sections.offlineStack.rows.2.キャッシュサイズ: 8 GB was wrong; Kiwix lists about 107 GB
-- ja sections.offlineStack.callouts.0.text: Continue.dev replaced by Cline
-- ja sections.flightTest.title: translation rewrite: old wording was broken or differed from EN
-- ja sections.flightTest.content.0: kept narrative; added note that Continue.dev has since shipped its final release
-- ja sections.flightTest.content.1: translation rewrite: old wording was broken or differed from EN
-- ja sections.flightTest.items.0: translation rewrite: old wording was broken or differed from EN
-- ja sections.flightTest.items.1: translation rewrite: old wording was broken or differed from EN
-- ja sections.flightTest.items.2: translation rewrite: old wording was broken or differed from EN
-- ja sections.flightTest.items.3: translation rewrite: old wording was broken or differed from EN
-- ja sections.flightTest.items.4: October 2025 training cutoff has no source; replaced by publication date of the model
-- ja sections.flightTest.items.5: translation rewrite: old wording was broken or differed from EN
-- ja sections.flightTest.items.6: translation rewrite: old wording was broken or differed from EN
-- ja sections.flightTest.items.7: translation rewrite: old wording was broken or differed from EN
-- ja sections.flightTest.callouts.0.text: translation rewrite: old wording was broken or differed from EN
-- ja sections.preFlightChecklist.title: translation rewrite: old wording was broken or differed from EN
-- ja sections.preFlightChecklist.content: translation rewrite: old wording was broken or differed from EN
-- ja sections.preFlightChecklist.numberedItems.0: translation rewrite: old wording was broken or differed from EN
-- ja sections.preFlightChecklist.numberedItems.1: Continue.dev setup replaced by Cline/Aider; config.json path outdated
-- ja sections.preFlightChecklist.numberedItems.2: translation rewrite: old wording was broken or differed from EN
-- ja sections.preFlightChecklist.numberedItems.3: translation rewrite: old wording was broken or differed from EN
-- ja sections.preFlightChecklist.numberedItems.4: translation rewrite: old wording was broken or differed from EN
-- ja sections.preFlightChecklist.numberedItems.5: Devdocs menu path and size unverified; reworded
-- ja sections.preFlightChecklist.numberedItems.6: translation rewrite: old wording was broken or differed from EN
-- ja sections.preFlightChecklist.numberedItems.7: translation rewrite: old wording was broken or differed from EN
-- ja sections.preFlightChecklist.numberedItems.8: translation rewrite: old wording was broken or differed from EN
-- ja sections.preFlightChecklist.numberedItems.9: translation rewrite: old wording was broken or differed from EN
-- ja sections.preFlightChecklist.callouts.0.text: translation rewrite: old wording was broken or differed from EN
-- ja sections.hardware.title: "Why M5 wins" claim unsupported
-- ja sections.hardware.content: "strongest single machine" superlative unsupported; 64 GB chip options stated
-- ja sections.hardware.items.0: 18 GB corrected; simplified
-- ja sections.hardware.items.1: wording aligned; same 4-6 GB headroom
-- ja sections.hardware.items.2: 6-8 hour battery figure had no source
-- ja sections.hardware.items.3: "runs passively, no fan noise" claim unsupported
-- ja sections.hardware.items.4: unsourced throughput comparison replaced by the VRAM limit
-- ja sections.hardware.items.5: translation rewrite: old wording was broken or differed from EN
-- ja sections.hardware.callouts.0.text: figures aligned with 19 GB model and 7B fallback
-- ja sections.modelChoice.title: translation rewrite: old wording was broken or differed from EN
-- ja sections.modelChoice.content: dated August 2026 ranking claim removed
-- ja sections.modelChoice.items.0: best-in-class claim and 32K context wrong or unsupported; 256K per Ollama
-- ja sections.modelChoice.items.1: quality gap wording without benchmark reworded
-- ja sections.modelChoice.items.2: DeepSeek-V3 is 404 GB, not a laptop choice
-- ja sections.modelChoice.items.3: speed claim unsupported; licence caveat added
-- ja sections.modelChoice.items.4: translation rewrite: old wording was broken or differed from EN
-- ja sections.modelChoice.items.5: HumanEval+ per language promise not verifiable on the target page
-- ja sections.dependencyCache.title: translation rewrite: old wording was broken or differed from EN
-- ja sections.dependencyCache.content: translation rewrite: old wording was broken or differed from EN
-- ja sections.dependencyCache.items.0: translation rewrite: old wording was broken or differed from EN
-- ja sections.dependencyCache.items.1: translation rewrite: old wording was broken or differed from EN
-- ja sections.dependencyCache.items.2: cargo vendor prints the snippet rather than writing it
-- ja sections.dependencyCache.items.3: translation rewrite: old wording was broken or differed from EN
-- ja sections.dependencyCache.items.4: translation rewrite: old wording was broken or differed from EN
-- ja sections.dependencyCache.items.5: translation rewrite: old wording was broken or differed from EN
-- ja sections.dependencyCache.callouts.0.text: translation rewrite: old wording was broken or differed from EN
-- ja sections.offlineDocs.title: translation rewrite: old wording was broken or differed from EN
-- ja sections.offlineDocs.content: 95% coverage figure unsupported
-- ja sections.offlineDocs.items.0: 150 languages and 3 GB figures unverified
-- ja sections.offlineDocs.items.1: Zeal is not the macOS option and 5 GB unverified
-- ja sections.offlineDocs.items.2: 8 GB torrent dump figure wrong; Kiwix ZIM about 107 GB
-- ja sections.offlineDocs.items.3: translation rewrite: old wording was broken or differed from EN
-- ja sections.offlineDocs.items.4: broad knowledge claim softened
-- ja sections.offlineDocs.callouts.0.text: translation rewrite: old wording was broken or differed from EN
-- ja sections.localSearch.content: "as fast as Google" comparison unsupported
-- ja sections.localSearch.items.0: 10-50x speed figure unsupported
-- ja sections.localSearch.items.1: translation rewrite: old wording was broken or differed from EN
-- ja sections.localSearch.items.2: translation rewrite: old wording was broken or differed from EN
-- ja sections.localSearch.items.3: minutes-to-200 ms figures unsupported
-- ja sections.localSearch.items.4: Elasticsearch indexing advice replaced by Kiwix built-in search
-- ja sections.localSearch.items.5: relied on Continue.dev shortcut; now any editor assistant, check the answer
-- ja sections.ide.title: translation rewrite: old wording was broken or differed from EN
-- ja sections.ide.content: heading claim aligned with licence activation
-- ja sections.ide.items.0: Continue.dev recommendation outdated; GitHub Copilot limits added
-- ja sections.ide.items.1: 30-day licence ping claim unverified; offline activation codes
-- ja sections.ide.items.2: "no telemetry, no licence checks" absolute removed
-- ja sections.ide.items.3: absolute "by design" removed
-- ja sections.ide.items.4: Cursor renamed Grok Build; Continue workaround outdated
-- ja sections.ide.items.5: translation rewrite: old wording was broken or differed from EN
-- ja sections.ide.callouts.0.text: advice to prefer Continue.dev outdated; Aider maintenance caveat added
-- ja sections.whatBreaks.title: translation rewrite: old wording was broken or differed from EN
-- ja sections.whatBreaks.content: count "five things" no longer matched the list
-- ja sections.whatBreaks.items.0: translation rewrite: old wording was broken or differed from EN
-- ja sections.whatBreaks.items.1: October 2025 cutoff and August 2026 release had no source
-- ja sections.whatBreaks.items.2: translation rewrite: old wording was broken or differed from EN
-- ja sections.whatBreaks.items.3: translation rewrite: old wording was broken or differed from EN
-- ja sections.whatBreaks.items.4: translation rewrite: old wording was broken or differed from EN
-- ja sections.whatBreaks.items.5: shortened; advice to verify kept
-- ja sections.updates.title: translation rewrite: old wording was broken or differed from EN
-- ja sections.updates.content: translation rewrite: old wording was broken or differed from EN
-- ja sections.updates.items.0: "ollama tag" does not exist; ollama cp is the command
-- ja sections.updates.items.1: translation rewrite: old wording was broken or differed from EN
-- ja sections.updates.items.2: Devdocs default and menu path unverified; check the setting advice kept
-- ja sections.updates.items.3: quarterly Internet Archive schedule no longer the source used
-- ja sections.updates.items.4: cadence aligned with the new sources
-- ja sections.updates.callouts.0.text: Devdocs/ollama wording simplified, same monthly routine
-- ja sections.teamCache.title: translation rewrite: old wording was broken or differed from EN
-- ja sections.teamCache.content: translation rewrite: old wording was broken or differed from EN
-- ja sections.teamCache.items.0: broken markdown link inside a command fixed
-- ja sections.teamCache.items.1: Continue.dev config replaced; no-authentication safety note added
-- ja sections.teamCache.items.2: translation rewrite: old wording was broken or differed from EN
-- ja sections.teamCache.items.3: translation rewrite: old wording was broken or differed from EN
-- ja sections.teamCache.items.4: translation rewrite: old wording was broken or differed from EN
-- ja sections.teamCache.items.5: 250 GB per month saving had no basis
-- ja sections.commonMistakes.title: translation rewrite: old wording was broken or differed from EN
-- ja sections.commonMistakes.items.0: translation rewrite: old wording was broken or differed from EN
-- ja sections.commonMistakes.items.1: translation rewrite: old wording was broken or differed from EN
-- ja sections.commonMistakes.items.2: Cursor renamed; unsupported "silently falls back" detail removed
-- ja sections.commonMistakes.items.3: translation rewrite: old wording was broken or differed from EN
-- ja sections.commonMistakes.items.4: "6 months" cutoff rule had no basis
-- ja sections.commonMistakes.items.5: translation rewrite: old wording was broken or differed from EN
-- ja sections.commonMistakes.items.6: translation rewrite: old wording was broken or differed from EN
-- ja sections.sources.items.0: source list replaced by primary pages that carry the figures used
-- ja sections.sources.items.1: source list replaced by primary pages that carry the figures used
-- ja sections.sources.items.2: source list replaced by primary pages that carry the figures used
-- ja sections.sources.items.3: source list replaced by primary pages that carry the figures used
-- ja sections.sources.items.4: source list replaced by primary pages that carry the figures used
-- ja sections.faq.faqs.0.q: translation rewrite: old wording was broken or differed from EN
-- ja sections.faq.faqs.0.a: sizes and dump figures corrected
-- ja sections.faq.faqs.1.q: translation rewrite: old wording was broken or differed from EN
-- ja sections.faq.faqs.1.a: translation rewrite: old wording was broken or differed from EN
-- ja sections.faq.faqs.2.q: translation rewrite: old wording was broken or differed from EN
-- ja sections.faq.faqs.2.a: translation rewrite: old wording was broken or differed from EN
-- ja sections.faq.faqs.3.q: translation rewrite: old wording was broken or differed from EN
-- ja sections.faq.faqs.3.a: Continue.dev and licence-server claims outdated
-- ja sections.faq.faqs.4.q: translation rewrite: old wording was broken or differed from EN
-- ja sections.faq.faqs.4.a: translation rewrite: old wording was broken or differed from EN
-- ja sections.faq.faqs.5.q: translation rewrite: old wording was broken or differed from EN
-- ja sections.faq.faqs.5.a: Continue Linux build claim outdated; "easiest platform" superlative removed
-- ja sections.faq.faqs.6.q: translation rewrite: old wording was broken or differed from EN
-- ja sections.faq.faqs.6.a: reworded; adds copying the models folder
-- ja sections.faq.faqs.7.q: translation rewrite: old wording was broken or differed from EN
-- ja sections.faq.faqs.7.a: translation rewrite: old wording was broken or differed from EN
-- ja sections.faq.faqs.8.q: translation rewrite: old wording was broken or differed from EN
-- ja sections.faq.faqs.8.a: anecdote without source removed
-- ja sections.faq.faqs.9.q: translation rewrite: old wording was broken or differed from EN
-- ja sections.faq.faqs.9.a: "local is faster than cloud" blanket claim unsupported
-- ja sections.relatedReading.title: translation rewrite: old wording was broken or differed from EN
-- ja sections.relatedReading.items.0: translation rewrite: old wording was broken or differed from EN
-- ja sections.relatedReading.items.1: translation rewrite: old wording was broken or differed from EN
-- ja sections.relatedReading.items.2: HumanEval+ promise removed
-- ja sections.relatedReading.items.3: translation rewrite: old wording was broken or differed from EN
-- ja sections.relatedReading.items.4: translation rewrite: old wording was broken or differed from EN
-- ja sections.relatedReading.items.5: translation rewrite: old wording was broken or differed from EN
-- ja sections.relatedReading.items.6: translation rewrite: old wording was broken or differed from EN
-- zh dateModified: date of this refresh
-- zh last_full_refresh: date of this refresh
-- zh next_refresh_due: six months after this refresh
-- zh seoTitle: 63 characters, over the 48-58 budget; shortened
-- zh intro: named Continue.dev, which shipped its final release in June 2026; now Cline or Aider
-- zh metaDescription: shortened to the description budget; "zero network calls" dropped from meta
+- ja sections.offlineStack.snippetBlocks.1.text: translation of the plain-terms box rewritten
+- ja sections.offlineStack.rows.0.オフライン置換: named discontinued Continue.dev
+- ja sections.offlineStack.rows.0.キャッシュサイズ: 18 GB was wrong (19 GB)
+- ja sections.offlineStack.rows.1.オフライン置換: reworded with the current offline docs tools
+- ja sections.offlineStack.rows.1.キャッシュサイズ: 3-5 GB had no source
+- ja sections.offlineStack.rows.2.オフライン置換: reworded to the Kiwix offline file
+- ja sections.offlineStack.rows.2.キャッシュサイズ: 8 GB was wrong (about 107 GB)
+- ja sections.offlineStack.callouts.0.text: recommended Continue.dev
+- ja sections.flightTest.title: literal translation of the heading rewritten
+- ja sections.flightTest.content.0: adds that Continue.dev has since shipped its final release; the test account is unchanged
+- ja sections.flightTest.content.1: machine translation of the prompting tip rewritten; same link
+- ja sections.flightTest.items.0: broken translation of hour 1 rewritten; same events and figures
+- ja sections.flightTest.items.1: broken translation of hour 3 rewritten; same events and figures
+- ja sections.flightTest.items.2: garbled hour 5 (contained Cyrillic letters); same events and figures
+- ja sections.flightTest.items.3: broken translation of hour 6 rewritten; same events and figures
+- ja sections.flightTest.items.4: model cutoff "October 2025" is not published; flight account kept
+- ja sections.flightTest.items.5: translation of hour 11 rewritten; 423 tests and 4.7 s unchanged
+- ja sections.flightTest.items.6: broken translation of hour 13 rewritten; 17 commits unchanged
+- ja sections.flightTest.items.7: translation of the net result rewritten; same figures
+- ja sections.flightTest.callouts.0.text: translation of the rehearsal tip rewritten
+- ja sections.preFlightChecklist.title: heading retranslated
+- ja sections.preFlightChecklist.content: translation of the checklist lead rewritten
+- ja sections.preFlightChecklist.numberedItems.0: used a ":7b" tag that does not exist for qwen3-coder
+- ja sections.preFlightChecklist.numberedItems.1: Continue.dev config steps for a discontinued tool; now Cline or Aider
+- ja sections.preFlightChecklist.numberedItems.2: translation of the cache step rewritten
+- ja sections.preFlightChecklist.numberedItems.3: translation of the trial-install step rewritten
+- ja sections.preFlightChecklist.numberedItems.4: translation of the clone step rewritten
+- ja sections.preFlightChecklist.numberedItems.5: unverified DevDocs menu path replaced
+- ja sections.preFlightChecklist.numberedItems.6: translation of the Docker step rewritten
+- ja sections.preFlightChecklist.numberedItems.7: translation of the test-run step rewritten
+- ja sections.preFlightChecklist.numberedItems.8: translation of the disconnect test rewritten
+- ja sections.preFlightChecklist.numberedItems.9: translation of the charging step rewritten
+- ja sections.preFlightChecklist.callouts.0.text: translation of the script tip rewritten
+- ja sections.hardware.title: claimed one laptop "wins" without source
+- ja sections.hardware.content: "most powerful machine" superlative without source
+- ja sections.hardware.items.0: 18 GB and unsourced 5-10 s model swap time
+- ja sections.hardware.items.1: Chromium/sandbox example simplified; fit statement kept
+- ja sections.hardware.items.2: 6-8 h battery and 3x efficiency claims had no source
+- ja sections.hardware.items.3: "no fan noise, runs passively" is false under load
+- ja sections.hardware.items.4: unsourced Razer Blade speed and 2 h battery figures
+- ja sections.hardware.items.5: translation of the laptop-guide pointer rewritten; same link
+- ja sections.hardware.callouts.0.text: claimed the 7B reaches 80-85% of 30B quality, unsourced
+- ja sections.modelChoice.title: heading retranslated
+- ja sections.modelChoice.content: "three options in August 2026" month snapshot and stale count
+- ja sections.modelChoice.items.0: 18 GB, 32K context and "best in class" unsupported; 19 GB and 256K verified
+- ja sections.modelChoice.items.1: unsourced "80-85% of 30B quality"
+- ja sections.modelChoice.items.2: DeepSeek-V3 as a 25 GB laptop model is wrong (404 GB)
+- ja sections.modelChoice.items.3: left out the Mistral Non-Production License
+- ja sections.modelChoice.items.4: said the skipped models fail "obviously"; hedged to "tend to struggle"
+- ja sections.modelChoice.items.5: promised per-language HumanEval+ scores not verified on the linked page
+- ja sections.dependencyCache.title: heading retranslated
+- ja sections.dependencyCache.content: translation of the section lead rewritten
+- ja sections.dependencyCache.items.0: translation of the npm item rewritten; same commands
+- ja sections.dependencyCache.items.1: translation of the pip item rewritten; same commands
+- ja sections.dependencyCache.items.2: "builds offline forever" absolute; cargo steps restated
+- ja sections.dependencyCache.items.3: translation of the go item rewritten; same commands
+- ja sections.dependencyCache.items.4: translation of the pnpm/yarn item rewritten
+- ja sections.dependencyCache.items.5: translation of the system-package item rewritten
+- ja sections.dependencyCache.callouts.0.text: translation of the cache tip rewritten
+- ja sections.offlineDocs.title: heading retranslated
+- ja sections.offlineDocs.content: "about 95% of what you would search" unsourced
+- ja sections.offlineDocs.items.0: unsourced size and language count; "works forever" absolute
+- ja sections.offlineDocs.items.1: unsourced 5 GB; Zeal platforms corrected
+- ja sections.offlineDocs.items.2: 8 GB torrent dump figure wrong; replaced by the Kiwix file
+- ja sections.offlineDocs.items.3: translation of the project-docs item rewritten
+- ja sections.offlineDocs.items.4: unverified library list simplified
+- ja sections.offlineDocs.callouts.0.text: translation of the dump-quality note rewritten
+- ja sections.localSearch.content: "as fast as Google" comparison removed
+- ja sections.localSearch.items.0: unsourced 10-50x speed figure
+- ja sections.localSearch.items.1: broken translation of the rga item rewritten
+- ja sections.localSearch.items.2: translation of use case 1 rewritten
+- ja sections.localSearch.items.3: unsourced 2 min to 200 ms figures
+- ja sections.localSearch.items.4: needed Elasticsearch over the old dump; now Kiwix search
+- ja sections.localSearch.items.5: built on Continue.dev Cmd+L and an unsourced 1-2 s
+- ja sections.ide.title: heading retranslated
+- ja sections.ide.content: reworded; "AI tooling" framing kept in current terms
+- ja sections.ide.items.0: recommended Continue.dev; stated Cursor/Copilot behaviour without current facts
+- ja sections.ide.items.1: unsourced 30-day licence ping and Continue.dev JetBrains parity
+- ja sections.ide.items.2: "by design, no telemetry" absolute removed
+- ja sections.ide.items.3: "by design" absolute removed; pairing advice kept
+- ja sections.ide.items.4: told readers to install Continue.dev inside Cursor; product since renamed
+- ja sections.ide.items.5: translation of the comparison pointer rewritten; same link
+- ja sections.ide.callouts.0.text: preferred Continue.dev over Cline; maintenance caveat for Aider added
+- ja sections.whatBreaks.title: heading retranslated
+- ja sections.whatBreaks.content: "genuinely robust, five things" count and overclaim
+- ja sections.whatBreaks.items.0: translation rewritten (old text garbled "stretch goals")
+- ja sections.whatBreaks.items.1: invented cutoff and release dates for Qwen3-Coder
+- ja sections.whatBreaks.items.2: translation of the OAuth item rewritten; same advice
+- ja sections.whatBreaks.items.3: translation of the remote-test item rewritten; same advice
+- ja sections.whatBreaks.items.4: translation of the asset item rewritten; same advice
+- ja sections.whatBreaks.items.5: unsourced 80-90% accuracy figure
+- ja sections.updates.title: heading retranslated
+- ja sections.updates.content: translation of the section lead rewritten
+- ja sections.updates.items.0: "ollama tag" is not an Ollama command; "ollama cp" is
+- ja sections.updates.items.1: translation of the package-update item rewritten
+- ja sections.updates.items.2: claimed DevDocs auto-updates by default with an unverified menu path
+- ja sections.updates.items.3: claimed quarterly Stack Exchange dumps; Kiwix rebuilds irregularly
+- ja sections.updates.items.4: cadence tied to the quarterly-dump claim
+- ja sections.updates.callouts.0.text: named Devdocs routine and "no degradation" promise
+- ja sections.teamCache.title: heading retranslated
+- ja sections.teamCache.content: translation of the section lead rewritten
+- ja sections.teamCache.items.0: reworded; registry command kept
+- ja sections.teamCache.items.1: pointed at Continue.dev config; adds that Ollama has no authentication
+- ja sections.teamCache.items.2: translation of the shared-docs item rewritten
+- ja sections.teamCache.items.3: translation of the Git item rewritten
+- ja sections.teamCache.items.4: translation of the container item rewritten
+- ja sections.teamCache.items.5: unsourced "250 GB a month" and 60-to-5-minute business case
+- ja sections.commonMistakes.title: heading retranslated
+- ja sections.commonMistakes.items.0: translation of mistake 1 rewritten
+- ja sections.commonMistakes.items.1: translation of mistake 2 rewritten
+- ja sections.commonMistakes.items.2: told readers to install Continue.dev inside Cursor
+- ja sections.commonMistakes.items.3: translation of mistake 4 rewritten
+- ja sections.commonMistakes.items.4: training cutoff and "last 6 months" framing
+- ja sections.commonMistakes.items.5: translation of mistake 6 rewritten
+- ja sections.commonMistakes.items.6: translation of mistake 7 rewritten
+- ja sections.sources.items.0: generic Ollama library link replaced by the tags page
+- ja sections.sources.items.1: Continue.dev docs (discontinued) replaced by the model card
+- ja sections.sources.items.2: Aider homepage replaced by the Ollama FAQ
+- ja sections.sources.items.3: list reordered; DevDocs repository still cited further down
+- ja sections.sources.items.4: Stack Exchange archive source replaced; Kiwix files now cited
+- ja sections.faq.faqs.0.q: question retranslated
+- ja sections.faq.faqs.0.a: 18 / 3 / 5 / 8 GB breakdown wrong
+- ja sections.faq.faqs.1.q: question retranslated
+- ja sections.faq.faqs.1.a: translation of the npm answer rewritten; same advice
+- ja sections.faq.faqs.2.q: question retranslated
+- ja sections.faq.faqs.2.a: translation of the Git answer rewritten; same advice
+- ja sections.faq.faqs.3.q: question retranslated
+- ja sections.faq.faqs.3.a: recommended Continue.dev; unsourced 30-day licence figure
+- ja sections.faq.faqs.4.q: question retranslated
+- ja sections.faq.faqs.4.a: translation of the clone answer rewritten; same commands
+- ja sections.faq.faqs.5.q: question retranslated
+- ja sections.faq.faqs.5.a: "easiest platform" superlative and long unverified detail
+- ja sections.faq.faqs.6.q: question retranslated
+- ja sections.faq.faqs.6.a: "monthly refresh is typical" unsupported; adds copying the models folder
+- ja sections.faq.faqs.7.q: question retranslated
+- ja sections.faq.faqs.7.a: translation of the team-cache answer rewritten
+- ja sections.faq.faqs.8.q: question retranslated
+- ja sections.faq.faqs.8.a: anecdotal 400-800 ms in-flight latency without source
+- ja sections.faq.faqs.9.q: question retranslated
+- ja sections.faq.faqs.9.a: claimed local is faster than cloud with unsourced Copilot latency
+- ja sections.relatedReading.title: heading retranslated
+- ja sections.relatedReading.items.0: translation of the link note rewritten; same link
+- ja sections.relatedReading.items.1: translation of the link note rewritten; same link
+- ja sections.relatedReading.items.2: promised HumanEval+ scores not verified
+- ja sections.relatedReading.items.3: translation of the link note rewritten; same link
+- ja sections.relatedReading.items.4: translation of the link note rewritten; same link
+- ja sections.relatedReading.items.5: translation of the link note rewritten; same link
+- ja sections.relatedReading.items.6: translation of the link note rewritten; same link
+- zh dateModified: old date 2026-11-06 replaced by the refresh date
+- zh last_full_refresh: old 2026-08-27 replaced by the refresh date
+- zh next_refresh_due: moved to six months after this refresh
+- zh seoTitle: rewritten for the current title budget and wording
+- zh intro: named Continue.dev (final release June 2026) and a "training cutoff" Qwen does not publish
+- zh metaDescription: old stack wording and "zero network" claim; rewritten to the budget
 - zh twitterDescription: listed discontinued Continue.dev
-- zh current_models_mentioned.2: reordered to match the body
-- zh current_models_mentioned.3: reordered to match the body
+- zh current_models_mentioned.2: list reordered to match the body
+- zh current_models_mentioned.3: list reordered to match the body
 - zh current_models_mentioned.4: nomic-embed-text is not discussed in the body
-- zh current_hardware_mentioned.0: replaced "Apple M5" with the chips Apple offers with 64 GB (M5 Pro, M5 Max)
-- zh current_hardware_mentioned.1: replaced "Apple M5" with the chips Apple offers with 64 GB (M5 Pro, M5 Max)
-- zh current_hardware_mentioned.2: M4 36 GB laptop no longer discussed as a current option
-- zh current_hardware_mentioned.4: RTX 4070 Laptop not discussed in the body
-- zh audience: translation rewrite: old wording was broken or differed from EN
-- zh readTime: translation rewrite: old wording was broken or differed from EN
-- zh leadAnswerBlock: 18 GB corrected to 19 GB (Ollama tag page); lead shortened to 25-50 words
-- zh quickAnswerTop.zh.question: translation rewrite: old wording was broken or differed from EN
-- zh quickAnswerTop.zh.answer: removed autocomplete and "without any network calls" blanket claims; testing sentence kept
-- zh quickAnswerTop.zh.bullets.0: Continue.dev replaced by maintained Cline/Aider
-- zh quickAnswerTop.zh.bullets.1: 18 GB, 5 GB docs and 8 GB dump figures were wrong; Kiwix file is about 107 GB
-- zh quickAnswerTop.zh.bullets.2: names the chips that actually offer 64 GB
-- zh quickAnswerTop.zh.bullets.3: "cutoff" not published by Qwen; reworded to training data
-- zh quickAnswerTop.zh.bullets.4: Devdocs sync wording replaced by concrete preparation steps
+- zh current_hardware_mentioned.0: "Apple M5" does not say which chip offers 64 GB (M5 Pro/Max)
+- zh current_hardware_mentioned.1: same list, chip named exactly
+- zh current_hardware_mentioned.2: M4 36 GB no longer discussed as a current option
+- zh current_hardware_mentioned.4: RTX 4070 Laptop 8 GB is not discussed in the body
+- zh audience: machine-translation wording, rewritten with the same meaning
+- zh readTime: unit wording corrected
+- zh leadAnswerBlock: said 18 GB and a 16 GB VRAM floor for a 19 GB model, unsourced doc sizes, too long
+- zh quickAnswerTop.zh.question: translation of the question smoothed
+- zh quickAnswerTop.zh.answer: named no maintained tool; claimed autocomplete with no network calls and Google-speed search; flight-test sentence kept
+- zh quickAnswerTop.zh.bullets.0: recommended discontinued Continue.dev
+- zh quickAnswerTop.zh.bullets.1: 18 GB / 5 GB docs / 8 GB dump figures wrong (Kiwix file about 107 GB)
+- zh quickAnswerTop.zh.bullets.2: "M series" and no-paging claim; 64 GB chips now named
+- zh quickAnswerTop.zh.bullets.3: spoke of a training cutoff; replaced by what really breaks, in training-data wording
+- zh quickAnswerTop.zh.bullets.4: Devdocs "sync" wording replaced by concrete steps
 - zh quickAnswerTop.zh.updatedDate: date of this refresh
-- zh toc.4.label: translation rewrite: old wording was broken or differed from EN
-- zh toc.5.label: heading claimed M5 superiority without source
-- zh gammaEmbedUrl: slide deck repeated wrong sizes and discontinued tool; deck removed
-- zh gammaDescription: described the removed slide deck
-- zh sections.tldr.items.0: translation rewrite: old wording was broken or differed from EN
-- zh sections.tldr.items.1: wrong sizes (18 GB, 3 GB, 8 GB) corrected
+- zh toc.4.label: label aligned with the section heading
+- zh toc.5.label: heading claimed M5 memory "wins" without a source
+- zh gammaEmbedUrl: deck restored at the same address in this run
+- zh gammaDescription: restored with 8 mistakes, correct models and no "6-step" count
+- zh sections.tldr.items.0: translation of the five-components line rewritten
+- zh sections.tldr.items.1: 18 / 3 / 8 GB sizes were wrong
 - zh sections.tldr.items.2: 16 GB VRAM cannot hold a 19 GB model; floor is 24 GB
-- zh sections.tldr.items.3: "no telemetry" was false for Cline; Continue.dev is final and unmaintained
-- zh sections.tldr.items.4: training-cutoff wording replaced by training data
-- zh sections.tldr.items.5: translation rewrite: old wording was broken or differed from EN
-- zh sections.quickFacts.items.0: Continue.dev replaced by Cline
-- zh sections.quickFacts.items.1: dump size corrected to about 107 GB
-- zh sections.quickFacts.items.2: names M5 Pro / M5 Max, the chips with 64 GB
-- zh sections.quickFacts.items.3: "identical quality" claim reworded to identical behaviour
-- zh sections.quickFacts.items.4: unsupported comparison with Copilot round trip removed; measured figure kept
-- zh sections.quickFacts.items.5: Continue.dev removed, Codestral non-commercial licence caveat added
-- zh sections.quickFacts.items.6: translation rewrite: old wording was broken or differed from EN
-- zh sections.offlineStack.content: translation rewrite: old wording was broken or differed from EN
+- zh sections.tldr.items.3: claimed no telemetry; Cline sends telemetry by default and Continue.dev is final
+- zh sections.tldr.items.4: training cutoff wording; Qwen publishes none
+- zh sections.tldr.items.5: translation of the flight-test summary rewritten; same results
+- zh sections.quickFacts.items.0: listed Continue.dev and an unnamed 7B
+- zh sections.quickFacts.items.1: left out that the Stack Overflow archive adds about 107 GB
+- zh sections.quickFacts.items.2: named an M5 64 GB without the Pro/Max chip
+- zh sections.quickFacts.items.3: claimed identical online and offline quality, unsupported
+- zh sections.quickFacts.items.4: unsourced comparison with a Copilot round trip; measured figure kept
+- zh sections.quickFacts.items.5: "all open source" was wrong: Codestral is non-commercial
+- zh sections.quickFacts.items.6: update line retranslated; "stays current" wording corrected to stays unchanged
+- zh sections.offlineStack.content: translation of the section lead rewritten
 - zh sections.offlineStack.snippetBlocks.0.text: tool wording aligned with the new stack
-- zh sections.offlineStack.snippetBlocks.1.text: translation rewrite: old wording was broken or differed from EN
-- zh sections.offlineStack.rows.0.离线替换: Continue.dev replaced by Cline
-- zh sections.offlineStack.rows.0.缓存大小: 19 GB per Ollama
-- zh sections.offlineStack.rows.1.离线替换: spelling DevDocs
-- zh sections.offlineStack.rows.1.缓存大小: 3-5 GB figure had no source
-- zh sections.offlineStack.rows.2.离线替换: Internet Archive torrent dump replaced by the Kiwix ZIM file
-- zh sections.offlineStack.rows.2.缓存大小: 8 GB was wrong; Kiwix lists about 107 GB
-- zh sections.offlineStack.callouts.0.text: Continue.dev replaced by Cline
-- zh sections.flightTest.title: translation rewrite: old wording was broken or differed from EN
-- zh sections.flightTest.content.0: kept narrative; added note that Continue.dev has since shipped its final release
-- zh sections.flightTest.content.1: translation rewrite: old wording was broken or differed from EN
-- zh sections.flightTest.items.0: translation rewrite: old wording was broken or differed from EN
-- zh sections.flightTest.items.1: translation rewrite: old wording was broken or differed from EN
-- zh sections.flightTest.items.2: translation rewrite: old wording was broken or differed from EN
-- zh sections.flightTest.items.3: translation rewrite: old wording was broken or differed from EN
-- zh sections.flightTest.items.4: October 2025 training cutoff has no source; replaced by publication date of the model
-- zh sections.flightTest.items.5: translation rewrite: old wording was broken or differed from EN
-- zh sections.flightTest.items.6: translation rewrite: old wording was broken or differed from EN
-- zh sections.flightTest.items.7: translation rewrite: old wording was broken or differed from EN
-- zh sections.flightTest.callouts.0.text: translation rewrite: old wording was broken or differed from EN
-- zh sections.preFlightChecklist.title: translation rewrite: old wording was broken or differed from EN
-- zh sections.preFlightChecklist.content: translation rewrite: old wording was broken or differed from EN
-- zh sections.preFlightChecklist.numberedItems.0: translation rewrite: old wording was broken or differed from EN
-- zh sections.preFlightChecklist.numberedItems.1: Continue.dev setup replaced by Cline/Aider; config.json path outdated
-- zh sections.preFlightChecklist.numberedItems.2: translation rewrite: old wording was broken or differed from EN
-- zh sections.preFlightChecklist.numberedItems.3: translation rewrite: old wording was broken or differed from EN
-- zh sections.preFlightChecklist.numberedItems.4: translation rewrite: old wording was broken or differed from EN
-- zh sections.preFlightChecklist.numberedItems.5: Devdocs menu path and size unverified; reworded
-- zh sections.preFlightChecklist.numberedItems.6: translation rewrite: old wording was broken or differed from EN
-- zh sections.preFlightChecklist.numberedItems.7: translation rewrite: old wording was broken or differed from EN
-- zh sections.preFlightChecklist.numberedItems.8: translation rewrite: old wording was broken or differed from EN
-- zh sections.preFlightChecklist.numberedItems.9: translation rewrite: old wording was broken or differed from EN
-- zh sections.preFlightChecklist.callouts.0.text: translation rewrite: old wording was broken or differed from EN
-- zh sections.hardware.title: "Why M5 wins" claim unsupported
-- zh sections.hardware.content: "strongest single machine" superlative unsupported; 64 GB chip options stated
-- zh sections.hardware.items.0: 18 GB corrected; simplified
-- zh sections.hardware.items.1: wording aligned; same 4-6 GB headroom
-- zh sections.hardware.items.2: 6-8 hour battery figure had no source
-- zh sections.hardware.items.3: "runs passively, no fan noise" claim unsupported
-- zh sections.hardware.items.4: unsourced throughput comparison replaced by the VRAM limit
-- zh sections.hardware.items.5: translation rewrite: old wording was broken or differed from EN
-- zh sections.hardware.callouts.0.text: figures aligned with 19 GB model and 7B fallback
-- zh sections.modelChoice.title: translation rewrite: old wording was broken or differed from EN
-- zh sections.modelChoice.content: dated August 2026 ranking claim removed
-- zh sections.modelChoice.items.0: best-in-class claim and 32K context wrong or unsupported; 256K per Ollama
-- zh sections.modelChoice.items.1: quality gap wording without benchmark reworded
-- zh sections.modelChoice.items.2: DeepSeek-V3 is 404 GB, not a laptop choice
-- zh sections.modelChoice.items.3: speed claim unsupported; licence caveat added
-- zh sections.modelChoice.items.4: translation rewrite: old wording was broken or differed from EN
-- zh sections.modelChoice.items.5: HumanEval+ per language promise not verifiable on the target page
-- zh sections.dependencyCache.title: translation rewrite: old wording was broken or differed from EN
-- zh sections.dependencyCache.content: translation rewrite: old wording was broken or differed from EN
-- zh sections.dependencyCache.items.0: translation rewrite: old wording was broken or differed from EN
-- zh sections.dependencyCache.items.1: translation rewrite: old wording was broken or differed from EN
-- zh sections.dependencyCache.items.2: cargo vendor prints the snippet rather than writing it
-- zh sections.dependencyCache.items.3: translation rewrite: old wording was broken or differed from EN
-- zh sections.dependencyCache.items.4: translation rewrite: old wording was broken or differed from EN
-- zh sections.dependencyCache.items.5: translation rewrite: old wording was broken or differed from EN
-- zh sections.dependencyCache.callouts.0.text: translation rewrite: old wording was broken or differed from EN
-- zh sections.offlineDocs.title: translation rewrite: old wording was broken or differed from EN
-- zh sections.offlineDocs.content: 95% coverage figure unsupported
-- zh sections.offlineDocs.items.0: 150 languages and 3 GB figures unverified
-- zh sections.offlineDocs.items.1: Zeal is not the macOS option and 5 GB unverified
-- zh sections.offlineDocs.items.2: 8 GB torrent dump figure wrong; Kiwix ZIM about 107 GB
-- zh sections.offlineDocs.items.3: translation rewrite: old wording was broken or differed from EN
-- zh sections.offlineDocs.items.4: broad knowledge claim softened
-- zh sections.offlineDocs.callouts.0.text: translation rewrite: old wording was broken or differed from EN
-- zh sections.localSearch.content: "as fast as Google" comparison unsupported
-- zh sections.localSearch.items.0: 10-50x speed figure unsupported
-- zh sections.localSearch.items.1: translation rewrite: old wording was broken or differed from EN
-- zh sections.localSearch.items.2: translation rewrite: old wording was broken or differed from EN
-- zh sections.localSearch.items.3: minutes-to-200 ms figures unsupported
-- zh sections.localSearch.items.4: Elasticsearch indexing advice replaced by Kiwix built-in search
-- zh sections.localSearch.items.5: relied on Continue.dev shortcut; now any editor assistant, check the answer
-- zh sections.ide.title: translation rewrite: old wording was broken or differed from EN
-- zh sections.ide.content: heading claim aligned with licence activation
-- zh sections.ide.items.0: Continue.dev recommendation outdated; GitHub Copilot limits added
-- zh sections.ide.items.1: 30-day licence ping claim unverified; offline activation codes
-- zh sections.ide.items.2: "no telemetry, no licence checks" absolute removed
-- zh sections.ide.items.3: absolute "by design" removed
-- zh sections.ide.items.4: Cursor renamed Grok Build; Continue workaround outdated
-- zh sections.ide.items.5: translation rewrite: old wording was broken or differed from EN
-- zh sections.ide.callouts.0.text: advice to prefer Continue.dev outdated; Aider maintenance caveat added
-- zh sections.whatBreaks.title: translation rewrite: old wording was broken or differed from EN
-- zh sections.whatBreaks.content: count "five things" no longer matched the list
-- zh sections.whatBreaks.items.0: translation rewrite: old wording was broken or differed from EN
-- zh sections.whatBreaks.items.1: October 2025 cutoff and August 2026 release had no source
-- zh sections.whatBreaks.items.2: translation rewrite: old wording was broken or differed from EN
-- zh sections.whatBreaks.items.3: translation rewrite: old wording was broken or differed from EN
-- zh sections.whatBreaks.items.4: translation rewrite: old wording was broken or differed from EN
-- zh sections.whatBreaks.items.5: shortened; advice to verify kept
-- zh sections.updates.content: translation rewrite: old wording was broken or differed from EN
-- zh sections.updates.items.0: "ollama tag" does not exist; ollama cp is the command
-- zh sections.updates.items.1: translation rewrite: old wording was broken or differed from EN
-- zh sections.updates.items.2: Devdocs default and menu path unverified; check the setting advice kept
-- zh sections.updates.items.3: quarterly Internet Archive schedule no longer the source used
-- zh sections.updates.items.4: cadence aligned with the new sources
-- zh sections.teamCache.content: translation rewrite: old wording was broken or differed from EN
-- zh sections.teamCache.items.0: broken markdown link inside a command fixed
-- zh sections.teamCache.items.1: Continue.dev config replaced; no-authentication safety note added
-- zh sections.teamCache.items.2: translation rewrite: old wording was broken or differed from EN
-- zh sections.teamCache.items.3: translation rewrite: old wording was broken or differed from EN
-- zh sections.teamCache.items.4: translation rewrite: old wording was broken or differed from EN
-- zh sections.teamCache.items.5: 250 GB per month saving had no basis
-- zh sections.commonMistakes.title: translation rewrite: old wording was broken or differed from EN
-- zh sections.commonMistakes.items.0: translation rewrite: old wording was broken or differed from EN
-- zh sections.commonMistakes.items.1: translation rewrite: old wording was broken or differed from EN
-- zh sections.commonMistakes.items.2: Cursor renamed; unsupported "silently falls back" detail removed
-- zh sections.commonMistakes.items.3: translation rewrite: old wording was broken or differed from EN
-- zh sections.commonMistakes.items.4: "6 months" cutoff rule had no basis
-- zh sections.commonMistakes.items.5: translation rewrite: old wording was broken or differed from EN
-- zh sections.commonMistakes.items.6: translation rewrite: old wording was broken or differed from EN
-- zh sections.sources.items.0: source list replaced by primary pages that carry the figures used
-- zh sections.sources.items.1: source list replaced by primary pages that carry the figures used
-- zh sections.sources.items.2: source list replaced by primary pages that carry the figures used
-- zh sections.sources.items.3: source list replaced by primary pages that carry the figures used
-- zh sections.sources.items.4: source list replaced by primary pages that carry the figures used
-- zh sections.faq.faqs.0.q: translation rewrite: old wording was broken or differed from EN
-- zh sections.faq.faqs.0.a: sizes and dump figures corrected
-- zh sections.faq.faqs.1.q: translation rewrite: old wording was broken or differed from EN
-- zh sections.faq.faqs.1.a: translation rewrite: old wording was broken or differed from EN
-- zh sections.faq.faqs.2.q: translation rewrite: old wording was broken or differed from EN
-- zh sections.faq.faqs.2.a: translation rewrite: old wording was broken or differed from EN
-- zh sections.faq.faqs.3.q: translation rewrite: old wording was broken or differed from EN
-- zh sections.faq.faqs.3.a: Continue.dev and licence-server claims outdated
-- zh sections.faq.faqs.4.q: translation rewrite: old wording was broken or differed from EN
-- zh sections.faq.faqs.4.a: translation rewrite: old wording was broken or differed from EN
-- zh sections.faq.faqs.5.q: translation rewrite: old wording was broken or differed from EN
-- zh sections.faq.faqs.5.a: Continue Linux build claim outdated; "easiest platform" superlative removed
-- zh sections.faq.faqs.6.q: translation rewrite: old wording was broken or differed from EN
-- zh sections.faq.faqs.6.a: reworded; adds copying the models folder
-- zh sections.faq.faqs.7.q: translation rewrite: old wording was broken or differed from EN
-- zh sections.faq.faqs.7.a: translation rewrite: old wording was broken or differed from EN
-- zh sections.faq.faqs.8.q: translation rewrite: old wording was broken or differed from EN
-- zh sections.faq.faqs.8.a: anecdote without source removed
-- zh sections.faq.faqs.9.q: translation rewrite: old wording was broken or differed from EN
-- zh sections.faq.faqs.9.a: "local is faster than cloud" blanket claim unsupported
-- zh sections.relatedReading.items.0: translation rewrite: old wording was broken or differed from EN
-- zh sections.relatedReading.items.1: translation rewrite: old wording was broken or differed from EN
-- zh sections.relatedReading.items.2: HumanEval+ promise removed
-- zh sections.relatedReading.items.3: translation rewrite: old wording was broken or differed from EN
-- zh sections.relatedReading.items.4: translation rewrite: old wording was broken or differed from EN
-- zh sections.relatedReading.items.5: translation rewrite: old wording was broken or differed from EN
-- zh sections.relatedReading.items.6: translation rewrite: old wording was broken or differed from EN
-- ar dateModified: date of this refresh
-- ar last_full_refresh: date of this refresh
-- ar next_refresh_due: six months after this refresh
-- ar seoTitle: 63 characters, over the 48-58 budget; shortened
-- ar intro: named Continue.dev, which shipped its final release in June 2026; now Cline or Aider
-- ar metaDescription: shortened to the description budget; "zero network calls" dropped from meta
+- zh sections.offlineStack.snippetBlocks.1.text: translation of the plain-terms box rewritten
+- zh sections.offlineStack.rows.0.离线替换: named discontinued Continue.dev
+- zh sections.offlineStack.rows.0.缓存大小: 18 GB was wrong (19 GB)
+- zh sections.offlineStack.rows.1.离线替换: reworded with the current offline docs tools
+- zh sections.offlineStack.rows.1.缓存大小: 3-5 GB had no source
+- zh sections.offlineStack.rows.2.离线替换: reworded to the Kiwix offline file
+- zh sections.offlineStack.rows.2.缓存大小: 8 GB was wrong (about 107 GB)
+- zh sections.offlineStack.callouts.0.text: recommended Continue.dev
+- zh sections.flightTest.title: literal translation of the heading rewritten
+- zh sections.flightTest.content.0: adds that Continue.dev has since shipped its final release; the test account is unchanged
+- zh sections.flightTest.content.1: machine translation of the prompting tip rewritten; same link
+- zh sections.flightTest.items.0: broken translation of hour 1 rewritten; same events and figures
+- zh sections.flightTest.items.1: broken translation of hour 3 rewritten; same events and figures
+- zh sections.flightTest.items.2: broken translation of hour 5 rewritten; same events and figures
+- zh sections.flightTest.items.3: broken translation of hour 6 rewritten; same events and figures
+- zh sections.flightTest.items.4: model cutoff "October 2025" is not published; flight account kept
+- zh sections.flightTest.items.5: translation of hour 11 rewritten; 423 tests and 4.7 s unchanged
+- zh sections.flightTest.items.6: broken translation of hour 13 rewritten; 17 commits unchanged
+- zh sections.flightTest.items.7: translation of the net result rewritten; same figures
+- zh sections.flightTest.callouts.0.text: translation of the rehearsal tip rewritten
+- zh sections.preFlightChecklist.title: heading retranslated
+- zh sections.preFlightChecklist.content: translation of the checklist lead rewritten
+- zh sections.preFlightChecklist.numberedItems.0: used a ":7b" tag that does not exist for qwen3-coder
+- zh sections.preFlightChecklist.numberedItems.1: Continue.dev config steps for a discontinued tool; now Cline or Aider
+- zh sections.preFlightChecklist.numberedItems.2: translation of the cache step rewritten
+- zh sections.preFlightChecklist.numberedItems.3: translation of the trial-install step rewritten
+- zh sections.preFlightChecklist.numberedItems.4: translation of the clone step rewritten
+- zh sections.preFlightChecklist.numberedItems.5: unverified DevDocs menu path replaced
+- zh sections.preFlightChecklist.numberedItems.6: translation of the Docker step rewritten
+- zh sections.preFlightChecklist.numberedItems.7: translation of the test-run step rewritten
+- zh sections.preFlightChecklist.numberedItems.8: translation of the disconnect test rewritten
+- zh sections.preFlightChecklist.numberedItems.9: translation of the charging step rewritten
+- zh sections.preFlightChecklist.callouts.0.text: translation of the script tip rewritten
+- zh sections.hardware.title: claimed one laptop "wins" without source
+- zh sections.hardware.content: "most powerful machine" superlative without source
+- zh sections.hardware.items.0: 18 GB and unsourced 5-10 s model swap time
+- zh sections.hardware.items.1: Chromium/sandbox example simplified; fit statement kept
+- zh sections.hardware.items.2: 6-8 h battery and 3x efficiency claims had no source
+- zh sections.hardware.items.3: "no fan noise, runs passively" is false under load
+- zh sections.hardware.items.4: unsourced Razer Blade speed and 2 h battery figures
+- zh sections.hardware.items.5: translation of the laptop-guide pointer rewritten; same link
+- zh sections.hardware.callouts.0.text: claimed the 7B reaches 80-85% of 30B quality, unsourced
+- zh sections.modelChoice.title: heading retranslated
+- zh sections.modelChoice.content: "three options in August 2026" month snapshot and stale count
+- zh sections.modelChoice.items.0: 18 GB, 32K context and "best in class" unsupported; 19 GB and 256K verified
+- zh sections.modelChoice.items.1: unsourced "80-85% of 30B quality"
+- zh sections.modelChoice.items.2: DeepSeek-V3 as a 25 GB laptop model is wrong (404 GB)
+- zh sections.modelChoice.items.3: left out the Mistral Non-Production License
+- zh sections.modelChoice.items.4: said the skipped models fail "obviously"; hedged to "tend to struggle"
+- zh sections.modelChoice.items.5: promised per-language HumanEval+ scores not verified on the linked page
+- zh sections.dependencyCache.title: heading retranslated
+- zh sections.dependencyCache.content: translation of the section lead rewritten
+- zh sections.dependencyCache.items.0: translation of the npm item rewritten; same commands
+- zh sections.dependencyCache.items.1: translation of the pip item rewritten; same commands
+- zh sections.dependencyCache.items.2: "builds offline forever" absolute; cargo steps restated
+- zh sections.dependencyCache.items.3: translation of the go item rewritten; same commands
+- zh sections.dependencyCache.items.4: translation of the pnpm/yarn item rewritten
+- zh sections.dependencyCache.items.5: translation of the system-package item rewritten
+- zh sections.dependencyCache.callouts.0.text: translation of the cache tip rewritten
+- zh sections.offlineDocs.title: heading retranslated
+- zh sections.offlineDocs.content: "about 95% of what you would search" unsourced
+- zh sections.offlineDocs.items.0: unsourced size and language count; "works forever" absolute
+- zh sections.offlineDocs.items.1: unsourced 5 GB; Zeal platforms corrected
+- zh sections.offlineDocs.items.2: 8 GB torrent dump figure wrong; replaced by the Kiwix file
+- zh sections.offlineDocs.items.3: translation of the project-docs item rewritten
+- zh sections.offlineDocs.items.4: unverified library list simplified
+- zh sections.offlineDocs.callouts.0.text: translation of the dump-quality note rewritten
+- zh sections.localSearch.content: "as fast as Google" comparison removed
+- zh sections.localSearch.items.0: unsourced 10-50x speed figure
+- zh sections.localSearch.items.1: broken translation of the rga item rewritten
+- zh sections.localSearch.items.2: translation of use case 1 rewritten
+- zh sections.localSearch.items.3: unsourced 2 min to 200 ms figures
+- zh sections.localSearch.items.4: needed Elasticsearch over the old dump; now Kiwix search
+- zh sections.localSearch.items.5: built on Continue.dev Cmd+L and an unsourced 1-2 s
+- zh sections.ide.title: heading retranslated
+- zh sections.ide.content: reworded; "AI tooling" framing kept in current terms
+- zh sections.ide.items.0: recommended Continue.dev; stated Cursor/Copilot behaviour without current facts
+- zh sections.ide.items.1: unsourced 30-day licence ping and Continue.dev JetBrains parity
+- zh sections.ide.items.2: "by design, no telemetry" absolute removed
+- zh sections.ide.items.3: "by design" absolute removed; pairing advice kept
+- zh sections.ide.items.4: told readers to install Continue.dev inside Cursor; product since renamed
+- zh sections.ide.items.5: translation of the comparison pointer rewritten; same link
+- zh sections.ide.callouts.0.text: preferred Continue.dev over Cline; maintenance caveat for Aider added
+- zh sections.whatBreaks.title: heading retranslated
+- zh sections.whatBreaks.content: "genuinely robust, five things" count and overclaim
+- zh sections.whatBreaks.items.0: translation rewritten (old text garbled "stretch goals")
+- zh sections.whatBreaks.items.1: invented cutoff and release dates for Qwen3-Coder
+- zh sections.whatBreaks.items.2: translation of the OAuth item rewritten; same advice
+- zh sections.whatBreaks.items.3: translation of the remote-test item rewritten; same advice
+- zh sections.whatBreaks.items.4: translation of the asset item rewritten; same advice
+- zh sections.whatBreaks.items.5: unsourced 80-90% accuracy figure
+- zh sections.updates.content: translation of the section lead rewritten
+- zh sections.updates.items.0: "ollama tag" is not an Ollama command; "ollama cp" is
+- zh sections.updates.items.1: translation of the package-update item rewritten
+- zh sections.updates.items.2: claimed DevDocs auto-updates by default with an unverified menu path
+- zh sections.updates.items.3: claimed quarterly Stack Exchange dumps; Kiwix rebuilds irregularly
+- zh sections.updates.items.4: cadence tied to the quarterly-dump claim
+- zh sections.teamCache.content: translation of the section lead rewritten
+- zh sections.teamCache.items.0: reworded; registry command kept
+- zh sections.teamCache.items.1: pointed at Continue.dev config; adds that Ollama has no authentication
+- zh sections.teamCache.items.2: translation of the shared-docs item rewritten
+- zh sections.teamCache.items.3: translation of the Git item rewritten
+- zh sections.teamCache.items.4: translation of the container item rewritten
+- zh sections.teamCache.items.5: unsourced "250 GB a month" and 60-to-5-minute business case
+- zh sections.commonMistakes.title: heading retranslated
+- zh sections.commonMistakes.items.0: old line said "within less than 24 hours" (wrong meaning)
+- zh sections.commonMistakes.items.1: translation of mistake 2 rewritten
+- zh sections.commonMistakes.items.2: told readers to install Continue.dev inside Cursor
+- zh sections.commonMistakes.items.3: translation of mistake 4 rewritten
+- zh sections.commonMistakes.items.4: training cutoff and "last 6 months" framing
+- zh sections.commonMistakes.items.5: translation of mistake 6 rewritten
+- zh sections.commonMistakes.items.6: translation of mistake 7 rewritten
+- zh sections.sources.items.0: generic Ollama library link replaced by the tags page
+- zh sections.sources.items.1: Continue.dev docs (discontinued) replaced by the model card
+- zh sections.sources.items.2: Aider homepage replaced by the Ollama FAQ
+- zh sections.sources.items.3: list reordered; DevDocs repository still cited further down
+- zh sections.sources.items.4: Stack Exchange archive source replaced; Kiwix files now cited
+- zh sections.faq.faqs.0.q: question retranslated
+- zh sections.faq.faqs.0.a: 18 / 3 / 5 / 8 GB breakdown wrong
+- zh sections.faq.faqs.1.q: question retranslated
+- zh sections.faq.faqs.1.a: translation of the npm answer rewritten; same advice
+- zh sections.faq.faqs.2.q: question retranslated
+- zh sections.faq.faqs.2.a: translation of the Git answer rewritten; same advice
+- zh sections.faq.faqs.3.q: question retranslated
+- zh sections.faq.faqs.3.a: recommended Continue.dev; unsourced 30-day licence figure
+- zh sections.faq.faqs.4.q: question retranslated
+- zh sections.faq.faqs.4.a: translation of the clone answer rewritten; same commands
+- zh sections.faq.faqs.5.q: question retranslated
+- zh sections.faq.faqs.5.a: "easiest platform" superlative and long unverified detail
+- zh sections.faq.faqs.6.q: question retranslated
+- zh sections.faq.faqs.6.a: "monthly refresh is typical" unsupported; adds copying the models folder
+- zh sections.faq.faqs.7.q: question retranslated
+- zh sections.faq.faqs.7.a: translation of the team-cache answer rewritten
+- zh sections.faq.faqs.8.q: question retranslated
+- zh sections.faq.faqs.8.a: anecdotal 400-800 ms in-flight latency without source
+- zh sections.faq.faqs.9.q: question retranslated
+- zh sections.faq.faqs.9.a: claimed local is faster than cloud with unsourced Copilot latency
+- zh sections.relatedReading.items.0: translation of the link note rewritten; same link
+- zh sections.relatedReading.items.1: translation of the link note rewritten; same link
+- zh sections.relatedReading.items.2: promised HumanEval+ scores not verified
+- zh sections.relatedReading.items.3: translation of the link note rewritten; same link
+- zh sections.relatedReading.items.4: translation of the link note rewritten; same link
+- zh sections.relatedReading.items.5: translation of the link note rewritten; same link
+- zh sections.relatedReading.items.6: translation of the link note rewritten; same link
+- ar dateModified: old date 2026-11-06 replaced by the refresh date
+- ar last_full_refresh: old 2026-08-27 replaced by the refresh date
+- ar next_refresh_due: moved to six months after this refresh
+- ar seoTitle: rewritten for the current title budget and wording
+- ar intro: named Continue.dev (final release June 2026) and a "training cutoff" Qwen does not publish
+- ar metaDescription: named Continue.dev and 18-era sizes; rewritten
 - ar twitterDescription: listed discontinued Continue.dev
-- ar current_models_mentioned.2: reordered to match the body
-- ar current_models_mentioned.3: reordered to match the body
+- ar current_models_mentioned.2: list reordered to match the body
+- ar current_models_mentioned.3: list reordered to match the body
 - ar current_models_mentioned.4: nomic-embed-text is not discussed in the body
-- ar current_hardware_mentioned.0: replaced "Apple M5" with the chips Apple offers with 64 GB (M5 Pro, M5 Max)
-- ar current_hardware_mentioned.1: replaced "Apple M5" with the chips Apple offers with 64 GB (M5 Pro, M5 Max)
-- ar current_hardware_mentioned.2: M4 36 GB laptop no longer discussed as a current option
-- ar current_hardware_mentioned.4: RTX 4070 Laptop not discussed in the body
-- ar leadAnswerBlock: 18 GB corrected to 19 GB (Ollama tag page); lead shortened to 25-50 words
-- ar quickAnswerTop.ar.answer: removed autocomplete and "without any network calls" blanket claims; testing sentence kept
-- ar quickAnswerTop.ar.bullets.0: Continue.dev replaced by maintained Cline/Aider
-- ar quickAnswerTop.ar.bullets.1: 18 GB, 5 GB docs and 8 GB dump figures were wrong; Kiwix file is about 107 GB
-- ar quickAnswerTop.ar.bullets.2: names the chips that actually offer 64 GB
-- ar quickAnswerTop.ar.bullets.3: "cutoff" not published by Qwen; reworded to training data
-- ar quickAnswerTop.ar.bullets.4: Devdocs sync wording replaced by concrete preparation steps
+- ar current_hardware_mentioned.0: "Apple M5" does not say which chip offers 64 GB (M5 Pro/Max)
+- ar current_hardware_mentioned.1: same list, chip named exactly
+- ar current_hardware_mentioned.2: M4 36 GB no longer discussed as a current option
+- ar current_hardware_mentioned.4: RTX 4070 Laptop 8 GB is not discussed in the body
+- ar leadAnswerBlock: said 18 GB and a 16 GB VRAM floor for a 19 GB model, unsourced doc sizes, too long
+- ar quickAnswerTop.ar.answer: named no maintained tool; claimed autocomplete with no network calls and Google-speed search; flight-test sentence kept
+- ar quickAnswerTop.ar.bullets.0: recommended discontinued Continue.dev
+- ar quickAnswerTop.ar.bullets.1: 18 GB / 5 GB docs / 8 GB dump figures wrong (Kiwix file about 107 GB)
+- ar quickAnswerTop.ar.bullets.2: "M series" and no-paging claim; 64 GB chips now named
+- ar quickAnswerTop.ar.bullets.3: spoke of a training cutoff; replaced by what really breaks, in training-data wording
+- ar quickAnswerTop.ar.bullets.4: Devdocs "sync" wording replaced by concrete steps
 - ar quickAnswerTop.ar.updatedDate: date of this refresh
-- ar toc.5.label: heading claimed M5 superiority without source
-- ar gammaEmbedUrl: slide deck repeated wrong sizes and discontinued tool; deck removed
-- ar gammaDescription: described the removed slide deck
-- ar sections.tldr.items.1: wrong sizes (18 GB, 3 GB, 8 GB) corrected
+- ar toc.5.label: heading claimed M5 memory "wins" without a source
+- ar gammaEmbedUrl: deck restored at the same address in this run
+- ar gammaDescription: restored with 8 mistakes, correct models and no "6-step" count
+- ar sections.tldr.items.1: 18 / 3 / 8 GB sizes were wrong
 - ar sections.tldr.items.2: 16 GB VRAM cannot hold a 19 GB model; floor is 24 GB
-- ar sections.tldr.items.3: "no telemetry" was false for Cline; Continue.dev is final and unmaintained
-- ar sections.tldr.items.4: training-cutoff wording replaced by training data
-- ar sections.quickFacts.items.0: Continue.dev replaced by Cline
-- ar sections.quickFacts.items.1: dump size corrected to about 107 GB
-- ar sections.quickFacts.items.2: names M5 Pro / M5 Max, the chips with 64 GB
-- ar sections.quickFacts.items.3: "identical quality" claim reworded to identical behaviour
-- ar sections.quickFacts.items.4: unsupported comparison with Copilot round trip removed; measured figure kept
-- ar sections.quickFacts.items.5: Continue.dev removed, Codestral non-commercial licence caveat added
+- ar sections.tldr.items.3: claimed no telemetry; Cline sends telemetry by default and Continue.dev is final
+- ar sections.tldr.items.4: training cutoff wording; Qwen publishes none
+- ar sections.quickFacts.items.0: listed Continue.dev and an unnamed 7B
+- ar sections.quickFacts.items.1: left out that the Stack Overflow archive adds about 107 GB
+- ar sections.quickFacts.items.2: named an M5 64 GB without the Pro/Max chip
+- ar sections.quickFacts.items.3: claimed identical online and offline quality, unsupported
+- ar sections.quickFacts.items.4: unsourced comparison with a Copilot round trip; measured figure kept
+- ar sections.quickFacts.items.5: "all open source" was wrong: Codestral is non-commercial
 - ar sections.offlineStack.snippetBlocks.0.text: tool wording aligned with the new stack
-- ar sections.offlineStack.rows.0.البديل غير المتصل: Continue.dev replaced by Cline
-- ar sections.offlineStack.rows.0.حجم التخزين المؤقت: 19 GB per Ollama
-- ar sections.offlineStack.rows.1.البديل غير المتصل: spelling DevDocs
-- ar sections.offlineStack.rows.1.حجم التخزين المؤقت: 3-5 GB figure had no source
-- ar sections.offlineStack.rows.2.البديل غير المتصل: Internet Archive torrent dump replaced by the Kiwix ZIM file
-- ar sections.offlineStack.rows.2.حجم التخزين المؤقت: 8 GB was wrong; Kiwix lists about 107 GB
-- ar sections.offlineStack.callouts.0.text: Continue.dev replaced by Cline
-- ar sections.offlineStack.image: diagram contained wrong or nonexistent figures and was in English/Spanish only; removed
-- ar sections.offlineStack.imageCaption: caption of the removed diagram, repeating its wrong figures
-- ar sections.flightTest.content.0: kept narrative; added note that Continue.dev has since shipped its final release
-- ar sections.flightTest.items.4: October 2025 training cutoff has no source; replaced by publication date of the model
-- ar sections.preFlightChecklist.numberedItems.1: Continue.dev setup replaced by Cline/Aider; config.json path outdated
-- ar sections.preFlightChecklist.numberedItems.5: Devdocs menu path and size unverified; reworded
-- ar sections.preFlightChecklist.image: diagram contained wrong or nonexistent figures and was in English/Spanish only; removed
-- ar sections.preFlightChecklist.imageCaption: caption of the removed diagram, repeating its wrong figures
-- ar sections.hardware.title: "Why M5 wins" claim unsupported
-- ar sections.hardware.content: "strongest single machine" superlative unsupported; 64 GB chip options stated
-- ar sections.hardware.items.0: 18 GB corrected; simplified
-- ar sections.hardware.items.1: wording aligned; same 4-6 GB headroom
-- ar sections.hardware.items.2: 6-8 hour battery figure had no source
-- ar sections.hardware.items.3: "runs passively, no fan noise" claim unsupported
-- ar sections.hardware.items.4: unsourced throughput comparison replaced by the VRAM limit
-- ar sections.hardware.callouts.0.text: figures aligned with 19 GB model and 7B fallback
-- ar sections.hardware.image: diagram contained wrong or nonexistent figures and was in English/Spanish only; removed
-- ar sections.hardware.imageCaption: caption of the removed diagram, repeating its wrong figures
-- ar sections.modelChoice.content: dated August 2026 ranking claim removed
-- ar sections.modelChoice.items.0: best-in-class claim and 32K context wrong or unsupported; 256K per Ollama
-- ar sections.modelChoice.items.1: quality gap wording without benchmark reworded
-- ar sections.modelChoice.items.2: DeepSeek-V3 is 404 GB, not a laptop choice
-- ar sections.modelChoice.items.3: speed claim unsupported; licence caveat added
-- ar sections.modelChoice.items.5: HumanEval+ per language promise not verifiable on the target page
-- ar sections.modelChoice.image: diagram contained wrong or nonexistent figures and was in English/Spanish only; removed
-- ar sections.modelChoice.imageCaption: caption of the removed diagram, repeating its wrong figures
-- ar sections.dependencyCache.items.2: cargo vendor prints the snippet rather than writing it
-- ar sections.offlineDocs.content: 95% coverage figure unsupported
-- ar sections.offlineDocs.items.0: 150 languages and 3 GB figures unverified
-- ar sections.offlineDocs.items.1: Zeal is not the macOS option and 5 GB unverified
-- ar sections.offlineDocs.items.2: 8 GB torrent dump figure wrong; Kiwix ZIM about 107 GB
-- ar sections.offlineDocs.items.4: broad knowledge claim softened
-- ar sections.localSearch.content: "as fast as Google" comparison unsupported
-- ar sections.localSearch.items.0: 10-50x speed figure unsupported
-- ar sections.localSearch.items.3: minutes-to-200 ms figures unsupported
-- ar sections.localSearch.items.4: Elasticsearch indexing advice replaced by Kiwix built-in search
-- ar sections.localSearch.items.5: relied on Continue.dev shortcut; now any editor assistant, check the answer
-- ar sections.ide.content: heading claim aligned with licence activation
-- ar sections.ide.items.0: Continue.dev recommendation outdated; GitHub Copilot limits added
-- ar sections.ide.items.1: 30-day licence ping claim unverified; offline activation codes
-- ar sections.ide.items.2: "no telemetry, no licence checks" absolute removed
-- ar sections.ide.items.3: absolute "by design" removed
-- ar sections.ide.items.4: Cursor renamed Grok Build; Continue workaround outdated
-- ar sections.ide.callouts.0.text: advice to prefer Continue.dev outdated; Aider maintenance caveat added
-- ar sections.whatBreaks.content: count "five things" no longer matched the list
-- ar sections.whatBreaks.items.1: October 2025 cutoff and August 2026 release had no source
-- ar sections.whatBreaks.items.5: shortened; advice to verify kept
-- ar sections.whatBreaks.image: diagram contained wrong or nonexistent figures and was in English/Spanish only; removed
-- ar sections.whatBreaks.imageCaption: caption of the removed diagram, repeating its wrong figures
-- ar sections.updates.items.0: "ollama tag" does not exist; ollama cp is the command
-- ar sections.updates.items.2: Devdocs default and menu path unverified; check the setting advice kept
-- ar sections.updates.items.3: quarterly Internet Archive schedule no longer the source used
-- ar sections.updates.items.4: cadence aligned with the new sources
-- ar sections.updates.callouts.0.text: Devdocs/ollama wording simplified, same monthly routine
-- ar sections.teamCache.items.0: broken markdown link inside a command fixed
-- ar sections.teamCache.items.1: Continue.dev config replaced; no-authentication safety note added
-- ar sections.teamCache.items.5: 250 GB per month saving had no basis
-- ar sections.commonMistakes.items.2: Cursor renamed; unsupported "silently falls back" detail removed
-- ar sections.commonMistakes.items.4: "6 months" cutoff rule had no basis
-- ar sections.sources.items.0: source list replaced by primary pages that carry the figures used
-- ar sections.sources.items.1: source list replaced by primary pages that carry the figures used
-- ar sections.sources.items.2: source list replaced by primary pages that carry the figures used
-- ar sections.sources.items.3: source list replaced by primary pages that carry the figures used
-- ar sections.sources.items.4: source list replaced by primary pages that carry the figures used
-- ar sections.faq.faqs.0.a: sizes and dump figures corrected
-- ar sections.faq.faqs.3.a: Continue.dev and licence-server claims outdated
-- ar sections.faq.faqs.5.a: Continue Linux build claim outdated; "easiest platform" superlative removed
-- ar sections.faq.faqs.6.a: reworded; adds copying the models folder
-- ar sections.faq.faqs.8.a: anecdote without source removed
-- ar sections.faq.faqs.9.a: "local is faster than cloud" blanket claim unsupported
-- ar sections.relatedReading.items.2: HumanEval+ promise removed
-- ko dateModified: date of this refresh
-- ko last_full_refresh: date of this refresh
-- ko next_refresh_due: six months after this refresh
-- ko seoTitle: 63 characters, over the 48-58 budget; shortened
-- ko intro: named Continue.dev, which shipped its final release in June 2026; now Cline or Aider
-- ko metaDescription: shortened to the description budget; "zero network calls" dropped from meta
+- ar sections.offlineStack.rows.0.البديل غير المتصل: named discontinued Continue.dev
+- ar sections.offlineStack.rows.0.حجم التخزين المؤقت: 18 GB was wrong (19 GB)
+- ar sections.offlineStack.rows.1.البديل غير المتصل: reworded with the current offline docs tools
+- ar sections.offlineStack.rows.1.حجم التخزين المؤقت: 3-5 GB had no source
+- ar sections.offlineStack.rows.2.البديل غير المتصل: reworded to the Kiwix offline file
+- ar sections.offlineStack.rows.2.حجم التخزين المؤقت: 8 GB was wrong (about 107 GB)
+- ar sections.offlineStack.callouts.0.text: recommended Continue.dev
+- ar sections.offlineStack.image: ar used the English diagram with 18 GB and Continue.dev; removed
+- ar sections.offlineStack.imageCaption: caption of the removed diagram with the same wrong figures
+- ar sections.flightTest.content.0: adds that Continue.dev has since shipped its final release; the test account is unchanged
+- ar sections.flightTest.items.4: model cutoff "October 2025" is not published; flight account kept
+- ar sections.preFlightChecklist.numberedItems.1: Continue.dev config steps for a discontinued tool; now Cline or Aider
+- ar sections.preFlightChecklist.numberedItems.5: unverified DevDocs menu path replaced
+- ar sections.preFlightChecklist.image: diagram showed the old checklist and 3-5 GB; removed
+- ar sections.preFlightChecklist.imageCaption: caption of the removed checklist diagram
+- ar sections.hardware.title: claimed one laptop "wins" without source
+- ar sections.hardware.content: "most powerful machine" superlative without source
+- ar sections.hardware.items.0: 18 GB and unsourced 5-10 s model swap time
+- ar sections.hardware.items.1: Chromium/sandbox example simplified; fit statement kept
+- ar sections.hardware.items.2: 6-8 h battery and 3x efficiency claims had no source
+- ar sections.hardware.items.3: "no fan noise, runs passively" is false under load
+- ar sections.hardware.items.4: unsourced Razer Blade speed and 2 h battery figures
+- ar sections.hardware.callouts.0.text: reworded; unsourced quality percentage (where present) removed
+- ar sections.hardware.image: diagram showed unsourced tok/s and battery hours; removed
+- ar sections.hardware.imageCaption: caption with unsourced 35-50 tok/s, 6-8 h and 2 h figures
+- ar sections.modelChoice.content: "three options in August 2026" month snapshot and stale count
+- ar sections.modelChoice.items.0: 18 GB, 32K context and "best in class" unsupported; 19 GB and 256K verified
+- ar sections.modelChoice.items.1: 7B entry reworded; keeps the 16 GB / 8 GB VRAM guidance
+- ar sections.modelChoice.items.2: DeepSeek-V3 as a 25 GB laptop model is wrong (404 GB)
+- ar sections.modelChoice.items.3: left out the Mistral Non-Production License
+- ar sections.modelChoice.items.5: promised per-language HumanEval+ scores not verified on the linked page
+- ar sections.modelChoice.image: diagram showed a 25 GB DeepSeek-V3 (Ollama lists 404 GB); removed
+- ar sections.modelChoice.imageCaption: caption repeated the 18 GB and 25 GB errors
+- ar sections.dependencyCache.items.2: "builds offline forever" absolute; cargo steps restated
+- ar sections.offlineDocs.content: "about 95% of what you would search" unsourced
+- ar sections.offlineDocs.items.0: unsourced size and language count; "works forever" absolute
+- ar sections.offlineDocs.items.1: unsourced 5 GB; Zeal platforms corrected
+- ar sections.offlineDocs.items.2: 8 GB torrent dump figure wrong; replaced by the Kiwix file
+- ar sections.offlineDocs.items.4: unverified library list simplified
+- ar sections.localSearch.content: "as fast as Google" comparison removed
+- ar sections.localSearch.items.0: unsourced 10-50x speed figure
+- ar sections.localSearch.items.3: unsourced 2 min to 200 ms figures
+- ar sections.localSearch.items.4: needed Elasticsearch over the old dump; now Kiwix search
+- ar sections.localSearch.items.5: built on Continue.dev Cmd+L and an unsourced 1-2 s
+- ar sections.ide.content: reworded; "AI tooling" framing kept in current terms
+- ar sections.ide.items.0: recommended Continue.dev; stated Cursor/Copilot behaviour without current facts
+- ar sections.ide.items.1: unsourced 30-day licence ping and Continue.dev JetBrains parity
+- ar sections.ide.items.2: "by design, no telemetry" absolute removed
+- ar sections.ide.items.3: "by design" absolute removed; pairing advice kept
+- ar sections.ide.items.4: told readers to install Continue.dev inside Cursor; product since renamed
+- ar sections.ide.callouts.0.text: preferred Continue.dev over Cline; maintenance caveat for Aider added
+- ar sections.whatBreaks.content: "genuinely robust, five things" count and overclaim
+- ar sections.whatBreaks.items.1: invented cutoff and release dates for Qwen3-Coder
+- ar sections.whatBreaks.items.5: unsourced 80-90% accuracy figure
+- ar sections.whatBreaks.image: diagram repeated the "cutoff" framing; removed
+- ar sections.whatBreaks.imageCaption: caption of the removed diagram
+- ar sections.updates.items.0: "ollama tag" is not an Ollama command; "ollama cp" is
+- ar sections.updates.items.2: claimed DevDocs auto-updates by default with an unverified menu path
+- ar sections.updates.items.3: claimed quarterly Stack Exchange dumps; Kiwix rebuilds irregularly
+- ar sections.updates.items.4: cadence tied to the quarterly-dump claim
+- ar sections.updates.callouts.0.text: named Devdocs routine and "no degradation" promise
+- ar sections.teamCache.items.0: registry command was mangled into a markdown link
+- ar sections.teamCache.items.1: pointed at Continue.dev config; adds that Ollama has no authentication
+- ar sections.teamCache.items.5: unsourced "250 GB a month" and 60-to-5-minute business case
+- ar sections.commonMistakes.items.2: told readers to install Continue.dev inside Cursor
+- ar sections.commonMistakes.items.4: training cutoff and "last 6 months" framing
+- ar sections.sources.items.0: generic Ollama library link replaced by the tags page
+- ar sections.sources.items.1: Continue.dev docs (discontinued) replaced by the model card
+- ar sections.sources.items.2: Aider homepage replaced by the Ollama FAQ
+- ar sections.sources.items.3: list reordered; DevDocs repository still cited further down
+- ar sections.sources.items.4: Stack Exchange archive source replaced; Kiwix files now cited
+- ar sections.faq.faqs.0.a: 18 / 3 / 5 / 8 GB breakdown wrong
+- ar sections.faq.faqs.3.a: recommended Continue.dev; unsourced 30-day licence figure
+- ar sections.faq.faqs.5.a: "easiest platform" superlative and long unverified detail
+- ar sections.faq.faqs.6.a: "monthly refresh is typical" unsupported; adds copying the models folder
+- ar sections.faq.faqs.8.a: anecdotal 400-800 ms in-flight latency without source
+- ar sections.faq.faqs.9.a: claimed local is faster than cloud with unsourced Copilot latency
+- ar sections.relatedReading.items.2: promised HumanEval+ scores not verified
+- ko dateModified: old date 2026-11-06 replaced by the refresh date
+- ko last_full_refresh: old 2026-08-27 replaced by the refresh date
+- ko next_refresh_due: moved to six months after this refresh
+- ko seoTitle: rewritten for the current title budget and wording
+- ko intro: named Continue.dev (final release June 2026) and a "training cutoff" Qwen does not publish
+- ko metaDescription: claimed network "completely blocked"; rewritten
 - ko twitterDescription: listed discontinued Continue.dev
-- ko current_models_mentioned.2: reordered to match the body
-- ko current_models_mentioned.3: reordered to match the body
+- ko current_models_mentioned.2: list reordered to match the body
+- ko current_models_mentioned.3: list reordered to match the body
 - ko current_models_mentioned.4: nomic-embed-text is not discussed in the body
-- ko current_hardware_mentioned.0: replaced "Apple M5" with the chips Apple offers with 64 GB (M5 Pro, M5 Max)
-- ko current_hardware_mentioned.1: replaced "Apple M5" with the chips Apple offers with 64 GB (M5 Pro, M5 Max)
-- ko current_hardware_mentioned.2: M4 36 GB laptop no longer discussed as a current option
-- ko current_hardware_mentioned.4: RTX 4070 Laptop not discussed in the body
-- ko leadAnswerBlock: 18 GB corrected to 19 GB (Ollama tag page); lead shortened to 25-50 words
-- ko quickAnswerTop.ko.answer: removed autocomplete and "without any network calls" blanket claims; testing sentence kept
-- ko quickAnswerTop.ko.bullets.0: Continue.dev replaced by maintained Cline/Aider
-- ko quickAnswerTop.ko.bullets.1: 18 GB, 5 GB docs and 8 GB dump figures were wrong; Kiwix file is about 107 GB
-- ko quickAnswerTop.ko.bullets.2: names the chips that actually offer 64 GB
-- ko quickAnswerTop.ko.bullets.3: "cutoff" not published by Qwen; reworded to training data
-- ko quickAnswerTop.ko.bullets.4: Devdocs sync wording replaced by concrete preparation steps
+- ko current_hardware_mentioned.0: "Apple M5" does not say which chip offers 64 GB (M5 Pro/Max)
+- ko current_hardware_mentioned.1: same list, chip named exactly
+- ko current_hardware_mentioned.2: M4 36 GB no longer discussed as a current option
+- ko current_hardware_mentioned.4: RTX 4070 Laptop 8 GB is not discussed in the body
+- ko leadAnswerBlock: said 18 GB and a 16 GB VRAM floor for a 19 GB model, unsourced doc sizes, too long
+- ko quickAnswerTop.ko.answer: named no maintained tool; claimed autocomplete with no network calls and Google-speed search; flight-test sentence kept
+- ko quickAnswerTop.ko.bullets.0: recommended discontinued Continue.dev
+- ko quickAnswerTop.ko.bullets.1: 18 GB / 5 GB docs / 8 GB dump figures wrong (Kiwix file about 107 GB)
+- ko quickAnswerTop.ko.bullets.2: "M series" and no-paging claim; 64 GB chips now named
+- ko quickAnswerTop.ko.bullets.3: spoke of a training cutoff; replaced by what really breaks, in training-data wording
+- ko quickAnswerTop.ko.bullets.4: Devdocs "sync" wording replaced by concrete steps
 - ko quickAnswerTop.ko.updatedDate: date of this refresh
-- ko toc.5.label: heading claimed M5 superiority without source
-- ko gammaEmbedUrl: slide deck repeated wrong sizes and discontinued tool; deck removed
-- ko gammaDescription: described the removed slide deck
-- ko sections.tldr.items.1: wrong sizes (18 GB, 3 GB, 8 GB) corrected
+- ko toc.5.label: heading claimed M5 memory "wins" without a source
+- ko gammaEmbedUrl: deck restored at the same address in this run
+- ko gammaDescription: restored with 8 mistakes, correct models and no "6-step" count
+- ko sections.tldr.items.1: 18 / 3 / 8 GB sizes were wrong
 - ko sections.tldr.items.2: 16 GB VRAM cannot hold a 19 GB model; floor is 24 GB
-- ko sections.tldr.items.3: "no telemetry" was false for Cline; Continue.dev is final and unmaintained
-- ko sections.tldr.items.4: training-cutoff wording replaced by training data
-- ko sections.quickFacts.items.0: Continue.dev replaced by Cline
-- ko sections.quickFacts.items.1: dump size corrected to about 107 GB
-- ko sections.quickFacts.items.2: names M5 Pro / M5 Max, the chips with 64 GB
-- ko sections.quickFacts.items.3: "identical quality" claim reworded to identical behaviour
-- ko sections.quickFacts.items.4: unsupported comparison with Copilot round trip removed; measured figure kept
-- ko sections.quickFacts.items.5: Continue.dev removed, Codestral non-commercial licence caveat added
+- ko sections.tldr.items.3: claimed no telemetry; Cline sends telemetry by default and Continue.dev is final
+- ko sections.tldr.items.4: training cutoff wording; Qwen publishes none
+- ko sections.quickFacts.items.0: listed Continue.dev and an unnamed 7B
+- ko sections.quickFacts.items.1: left out that the Stack Overflow archive adds about 107 GB
+- ko sections.quickFacts.items.2: named an M5 64 GB without the Pro/Max chip
+- ko sections.quickFacts.items.3: claimed identical online and offline quality, unsupported
+- ko sections.quickFacts.items.4: unsourced comparison with a Copilot round trip; measured figure kept
+- ko sections.quickFacts.items.5: "all open source" was wrong: Codestral is non-commercial
 - ko sections.offlineStack.snippetBlocks.0.text: tool wording aligned with the new stack
-- ko sections.offlineStack.rows.0.오프라인 대안: Continue.dev replaced by Cline
-- ko sections.offlineStack.rows.0.캐시 크기: 19 GB per Ollama
-- ko sections.offlineStack.rows.1.오프라인 대안: spelling DevDocs
-- ko sections.offlineStack.rows.1.캐시 크기: 3-5 GB figure had no source
-- ko sections.offlineStack.rows.2.오프라인 대안: Internet Archive torrent dump replaced by the Kiwix ZIM file
-- ko sections.offlineStack.rows.2.캐시 크기: 8 GB was wrong; Kiwix lists about 107 GB
-- ko sections.offlineStack.callouts.0.text: Continue.dev replaced by Cline
-- ko sections.offlineStack.image: diagram contained wrong or nonexistent figures and was in English/Spanish only; removed
-- ko sections.offlineStack.imageCaption: caption of the removed diagram, repeating its wrong figures
-- ko sections.flightTest.content.0: kept narrative; added note that Continue.dev has since shipped its final release
-- ko sections.flightTest.items.4: October 2025 training cutoff has no source; replaced by publication date of the model
-- ko sections.preFlightChecklist.numberedItems.1: Continue.dev setup replaced by Cline/Aider; config.json path outdated
-- ko sections.preFlightChecklist.numberedItems.5: Devdocs menu path and size unverified; reworded
-- ko sections.preFlightChecklist.image: diagram contained wrong or nonexistent figures and was in English/Spanish only; removed
-- ko sections.preFlightChecklist.imageCaption: caption of the removed diagram, repeating its wrong figures
-- ko sections.hardware.title: "Why M5 wins" claim unsupported
-- ko sections.hardware.content: "strongest single machine" superlative unsupported; 64 GB chip options stated
-- ko sections.hardware.items.0: 18 GB corrected; simplified
-- ko sections.hardware.items.1: wording aligned; same 4-6 GB headroom
-- ko sections.hardware.items.2: 6-8 hour battery figure had no source
-- ko sections.hardware.items.3: "runs passively, no fan noise" claim unsupported
-- ko sections.hardware.items.4: unsourced throughput comparison replaced by the VRAM limit
-- ko sections.hardware.callouts.0.text: figures aligned with 19 GB model and 7B fallback
-- ko sections.hardware.image: diagram contained wrong or nonexistent figures and was in English/Spanish only; removed
-- ko sections.hardware.imageCaption: caption of the removed diagram, repeating its wrong figures
-- ko sections.modelChoice.content: dated August 2026 ranking claim removed
-- ko sections.modelChoice.items.0: best-in-class claim and 32K context wrong or unsupported; 256K per Ollama
-- ko sections.modelChoice.items.1: quality gap wording without benchmark reworded
-- ko sections.modelChoice.items.2: DeepSeek-V3 is 404 GB, not a laptop choice
-- ko sections.modelChoice.items.3: speed claim unsupported; licence caveat added
-- ko sections.modelChoice.items.5: HumanEval+ per language promise not verifiable on the target page
-- ko sections.modelChoice.image: diagram contained wrong or nonexistent figures and was in English/Spanish only; removed
-- ko sections.modelChoice.imageCaption: caption of the removed diagram, repeating its wrong figures
-- ko sections.dependencyCache.items.2: cargo vendor prints the snippet rather than writing it
-- ko sections.offlineDocs.content: 95% coverage figure unsupported
-- ko sections.offlineDocs.items.0: 150 languages and 3 GB figures unverified
-- ko sections.offlineDocs.items.1: Zeal is not the macOS option and 5 GB unverified
-- ko sections.offlineDocs.items.2: 8 GB torrent dump figure wrong; Kiwix ZIM about 107 GB
-- ko sections.offlineDocs.items.4: broad knowledge claim softened
-- ko sections.localSearch.content: "as fast as Google" comparison unsupported
-- ko sections.localSearch.items.0: 10-50x speed figure unsupported
-- ko sections.localSearch.items.3: minutes-to-200 ms figures unsupported
-- ko sections.localSearch.items.4: Elasticsearch indexing advice replaced by Kiwix built-in search
-- ko sections.localSearch.items.5: relied on Continue.dev shortcut; now any editor assistant, check the answer
-- ko sections.ide.content: heading claim aligned with licence activation
-- ko sections.ide.items.0: Continue.dev recommendation outdated; GitHub Copilot limits added
-- ko sections.ide.items.1: 30-day licence ping claim unverified; offline activation codes
-- ko sections.ide.items.2: "no telemetry, no licence checks" absolute removed
-- ko sections.ide.items.3: absolute "by design" removed
-- ko sections.ide.items.4: Cursor renamed Grok Build; Continue workaround outdated
-- ko sections.ide.callouts.0.text: advice to prefer Continue.dev outdated; Aider maintenance caveat added
-- ko sections.whatBreaks.content: count "five things" no longer matched the list
-- ko sections.whatBreaks.items.1: October 2025 cutoff and August 2026 release had no source
-- ko sections.whatBreaks.items.5: shortened; advice to verify kept
-- ko sections.whatBreaks.image: diagram contained wrong or nonexistent figures and was in English/Spanish only; removed
-- ko sections.whatBreaks.imageCaption: caption of the removed diagram, repeating its wrong figures
-- ko sections.updates.items.0: "ollama tag" does not exist; ollama cp is the command
-- ko sections.updates.items.2: Devdocs default and menu path unverified; check the setting advice kept
-- ko sections.updates.items.3: quarterly Internet Archive schedule no longer the source used
-- ko sections.updates.items.4: cadence aligned with the new sources
-- ko sections.updates.callouts.0.text: Devdocs/ollama wording simplified, same monthly routine
-- ko sections.teamCache.items.0: broken markdown link inside a command fixed
-- ko sections.teamCache.items.1: Continue.dev config replaced; no-authentication safety note added
-- ko sections.teamCache.items.5: 250 GB per month saving had no basis
-- ko sections.commonMistakes.items.2: Cursor renamed; unsupported "silently falls back" detail removed
-- ko sections.commonMistakes.items.4: "6 months" cutoff rule had no basis
-- ko sections.sources.items.0: source list replaced by primary pages that carry the figures used
-- ko sections.sources.items.1: source list replaced by primary pages that carry the figures used
-- ko sections.sources.items.2: source list replaced by primary pages that carry the figures used
-- ko sections.sources.items.3: source list replaced by primary pages that carry the figures used
-- ko sections.sources.items.4: source list replaced by primary pages that carry the figures used
-- ko sections.faq.faqs.0.a: sizes and dump figures corrected
-- ko sections.faq.faqs.3.a: Continue.dev and licence-server claims outdated
-- ko sections.faq.faqs.5.a: Continue Linux build claim outdated; "easiest platform" superlative removed
-- ko sections.faq.faqs.6.a: reworded; adds copying the models folder
-- ko sections.faq.faqs.8.a: anecdote without source removed
-- ko sections.faq.faqs.9.a: "local is faster than cloud" blanket claim unsupported
-- ko sections.relatedReading.items.2: HumanEval+ promise removed
-- ko schema.@context: hand-written schema with non-canonical author, stale description and broken URLs; the page generates JSON-LD
-- ko schema.@type: hand-written schema with non-canonical author, stale description and broken URLs; the page generates JSON-LD
-- ko schema.headline: hand-written schema with non-canonical author, stale description and broken URLs; the page generates JSON-LD
-- ko schema.description: hand-written schema with non-canonical author, stale description and broken URLs; the page generates JSON-LD
-- ko schema.url: hand-written schema with non-canonical author, stale description and broken URLs; the page generates JSON-LD
-- ko schema.inLanguage: hand-written schema with non-canonical author, stale description and broken URLs; the page generates JSON-LD
-- ko schema.datePublished: hand-written schema with non-canonical author, stale description and broken URLs; the page generates JSON-LD
-- ko schema.dateModified: hand-written schema with non-canonical author, stale description and broken URLs; the page generates JSON-LD
-- ko schema.author.@type: hand-written schema with non-canonical author, stale description and broken URLs; the page generates JSON-LD
-- ko schema.author.name: hand-written schema with non-canonical author, stale description and broken URLs; the page generates JSON-LD
-- ko schema.author.sameAs: hand-written schema with non-canonical author, stale description and broken URLs; the page generates JSON-LD
-- ko schema.publisher.@type: hand-written schema with non-canonical author, stale description and broken URLs; the page generates JSON-LD
-- ko schema.publisher.name: hand-written schema with non-canonical author, stale description and broken URLs; the page generates JSON-LD
-- ko schema.publisher.url: hand-written schema with non-canonical author, stale description and broken URLs; the page generates JSON-LD
-- ko schema.proficiencyLevel: hand-written schema with non-canonical author, stale description and broken URLs; the page generates JSON-LD
-- ko breadcrumbSchema.@context: hand-written schema with non-canonical author, stale description and broken URLs; the page generates JSON-LD
-- ko breadcrumbSchema.@type: hand-written schema with non-canonical author, stale description and broken URLs; the page generates JSON-LD
-- ko breadcrumbSchema.itemListElement.0.@type: hand-written schema with non-canonical author, stale description and broken URLs; the page generates JSON-LD
-- ko breadcrumbSchema.itemListElement.0.position: hand-written schema with non-canonical author, stale description and broken URLs; the page generates JSON-LD
-- ko breadcrumbSchema.itemListElement.0.name: hand-written schema with non-canonical author, stale description and broken URLs; the page generates JSON-LD
-- ko breadcrumbSchema.itemListElement.0.item: hand-written schema with non-canonical author, stale description and broken URLs; the page generates JSON-LD
-- ko breadcrumbSchema.itemListElement.1.@type: hand-written schema with non-canonical author, stale description and broken URLs; the page generates JSON-LD
-- ko breadcrumbSchema.itemListElement.1.position: hand-written schema with non-canonical author, stale description and broken URLs; the page generates JSON-LD
-- ko breadcrumbSchema.itemListElement.1.name: hand-written schema with non-canonical author, stale description and broken URLs; the page generates JSON-LD
-- ko breadcrumbSchema.itemListElement.1.item: hand-written schema with non-canonical author, stale description and broken URLs; the page generates JSON-LD
-- ko breadcrumbSchema.itemListElement.2.@type: hand-written schema with non-canonical author, stale description and broken URLs; the page generates JSON-LD
-- ko breadcrumbSchema.itemListElement.2.position: hand-written schema with non-canonical author, stale description and broken URLs; the page generates JSON-LD
-- ko breadcrumbSchema.itemListElement.2.name: hand-written schema with non-canonical author, stale description and broken URLs; the page generates JSON-LD
-- ko breadcrumbSchema.itemListElement.2.item: hand-written schema with non-canonical author, stale description and broken URLs; the page generates JSON-LD
+- ko sections.offlineStack.rows.0.오프라인 대안: named discontinued Continue.dev
+- ko sections.offlineStack.rows.0.캐시 크기: 18 GB was wrong (19 GB)
+- ko sections.offlineStack.rows.1.오프라인 대안: reworded with the current offline docs tools
+- ko sections.offlineStack.rows.1.캐시 크기: 3-5 GB had no source
+- ko sections.offlineStack.rows.2.오프라인 대안: reworded to the Kiwix offline file
+- ko sections.offlineStack.rows.2.캐시 크기: 8 GB was wrong (about 107 GB)
+- ko sections.offlineStack.callouts.0.text: recommended Continue.dev
+- ko sections.offlineStack.image: ko used the Spanish diagram with wrong figures; removed
+- ko sections.offlineStack.imageCaption: caption of the removed diagram with the same wrong figures
+- ko sections.flightTest.content.0: adds that Continue.dev has since shipped its final release; the test account is unchanged
+- ko sections.flightTest.items.4: model cutoff "October 2025" is not published; flight account kept
+- ko sections.preFlightChecklist.numberedItems.1: Continue.dev config steps for a discontinued tool; now Cline or Aider
+- ko sections.preFlightChecklist.numberedItems.5: unverified DevDocs menu path replaced
+- ko sections.preFlightChecklist.image: diagram showed the old checklist and 3-5 GB; removed
+- ko sections.preFlightChecklist.imageCaption: caption of the removed checklist diagram
+- ko sections.hardware.title: claimed one laptop "wins" without source
+- ko sections.hardware.content: "most powerful machine" superlative without source
+- ko sections.hardware.items.0: 18 GB and unsourced 5-10 s model swap time
+- ko sections.hardware.items.1: Chromium/sandbox example simplified; fit statement kept
+- ko sections.hardware.items.2: 6-8 h battery and 3x efficiency claims had no source
+- ko sections.hardware.items.3: "no fan noise, runs passively" is false under load
+- ko sections.hardware.items.4: unsourced Razer Blade speed and 2 h battery figures
+- ko sections.hardware.callouts.0.text: reworded; unsourced quality percentage (where present) removed
+- ko sections.hardware.image: diagram showed unsourced tok/s and battery hours; removed
+- ko sections.hardware.imageCaption: caption with unsourced 35-50 tok/s, 6-8 h and 2 h figures
+- ko sections.modelChoice.content: "three options in August 2026" month snapshot and stale count
+- ko sections.modelChoice.items.0: 18 GB, 32K context and "best in class" unsupported; 19 GB and 256K verified
+- ko sections.modelChoice.items.1: 7B entry reworded; keeps the 16 GB / 8 GB VRAM guidance
+- ko sections.modelChoice.items.2: DeepSeek-V3 as a 25 GB laptop model is wrong (404 GB)
+- ko sections.modelChoice.items.3: left out the Mistral Non-Production License
+- ko sections.modelChoice.items.5: promised per-language HumanEval+ scores not verified on the linked page
+- ko sections.modelChoice.image: diagram showed a 25 GB DeepSeek-V3 (Ollama lists 404 GB); removed
+- ko sections.modelChoice.imageCaption: caption repeated the 18 GB and 25 GB errors
+- ko sections.dependencyCache.items.2: "builds offline forever" absolute; cargo steps restated
+- ko sections.offlineDocs.content: "about 95% of what you would search" unsourced
+- ko sections.offlineDocs.items.0: unsourced size and language count; "works forever" absolute
+- ko sections.offlineDocs.items.1: unsourced 5 GB; Zeal platforms corrected
+- ko sections.offlineDocs.items.2: 8 GB torrent dump figure wrong; replaced by the Kiwix file
+- ko sections.offlineDocs.items.4: unverified library list simplified
+- ko sections.localSearch.content: "as fast as Google" comparison removed
+- ko sections.localSearch.items.0: unsourced 10-50x speed figure
+- ko sections.localSearch.items.3: unsourced 2 min to 200 ms figures
+- ko sections.localSearch.items.4: needed Elasticsearch over the old dump; now Kiwix search
+- ko sections.localSearch.items.5: built on Continue.dev Cmd+L and an unsourced 1-2 s
+- ko sections.ide.content: reworded; "AI tooling" framing kept in current terms
+- ko sections.ide.items.0: recommended Continue.dev; stated Cursor/Copilot behaviour without current facts
+- ko sections.ide.items.1: unsourced 30-day licence ping and Continue.dev JetBrains parity
+- ko sections.ide.items.2: "by design, no telemetry" absolute removed
+- ko sections.ide.items.3: "by design" absolute removed; pairing advice kept
+- ko sections.ide.items.4: told readers to install Continue.dev inside Cursor; product since renamed
+- ko sections.ide.callouts.0.text: preferred Continue.dev over Cline; maintenance caveat for Aider added
+- ko sections.whatBreaks.content: "genuinely robust, five things" count and overclaim
+- ko sections.whatBreaks.items.1: invented cutoff and release dates for Qwen3-Coder
+- ko sections.whatBreaks.items.5: unsourced 80-90% accuracy figure
+- ko sections.whatBreaks.image: diagram repeated the "cutoff" framing; removed
+- ko sections.whatBreaks.imageCaption: caption of the removed diagram
+- ko sections.updates.items.0: "ollama tag" is not an Ollama command and the old-version claim followed from it
+- ko sections.updates.items.2: claimed DevDocs auto-updates by default with an unverified menu path
+- ko sections.updates.items.3: claimed quarterly Stack Exchange dumps; Kiwix rebuilds irregularly
+- ko sections.updates.items.4: cadence tied to the quarterly-dump claim
+- ko sections.updates.callouts.0.text: named Devdocs routine and "no degradation" promise
+- ko sections.teamCache.items.0: registry command was mangled into a markdown link
+- ko sections.teamCache.items.1: pointed at Continue.dev config; adds that Ollama has no authentication
+- ko sections.teamCache.items.5: unsourced "250 GB a month" and 60-to-5-minute business case
+- ko sections.commonMistakes.items.2: told readers to install Continue.dev inside Cursor
+- ko sections.commonMistakes.items.4: training cutoff and "last 6 months" framing
+- ko sections.sources.items.0: generic Ollama library link replaced by the tags page
+- ko sections.sources.items.1: Continue.dev docs (discontinued) replaced by the model card
+- ko sections.sources.items.2: Aider homepage replaced by the Ollama FAQ
+- ko sections.sources.items.3: list reordered; DevDocs repository still cited further down
+- ko sections.sources.items.4: Stack Exchange archive source replaced; Kiwix files now cited
+- ko sections.faq.faqs.0.a: 18 / 3 / 5 / 8 GB breakdown wrong
+- ko sections.faq.faqs.3.a: recommended Continue.dev; unsourced 30-day licence figure
+- ko sections.faq.faqs.5.a: "easiest platform" superlative and long unverified detail
+- ko sections.faq.faqs.6.a: "monthly refresh is typical" unsupported; adds copying the models folder
+- ko sections.faq.faqs.8.a: anecdotal 400-800 ms in-flight latency without source
+- ko sections.faq.faqs.9.a: claimed local is faster than cloud with unsourced Copilot latency
+- ko sections.relatedReading.items.2: promised HumanEval+ scores not verified
+- ko schema.@context: field of the hand-written TechArticle block (old title, old claims); the page generates this markup itself
+- ko schema.@type: field of the hand-written TechArticle block (old title, old claims); the page generates this markup itself
+- ko schema.headline: field of the hand-written TechArticle block (old title, old claims); the page generates this markup itself
+- ko schema.description: field of the hand-written TechArticle block (old title, old claims); the page generates this markup itself
+- ko schema.url: field of the hand-written TechArticle block (old title, old claims); the page generates this markup itself
+- ko schema.inLanguage: field of the hand-written TechArticle block (old title, old claims); the page generates this markup itself
+- ko schema.datePublished: field of the hand-written TechArticle block (old title, old claims); the page generates this markup itself
+- ko schema.dateModified: field of the hand-written TechArticle block (old title, old claims); the page generates this markup itself
+- ko schema.author.@type: field of the hand-written TechArticle block (old title, old claims); the page generates this markup itself
+- ko schema.author.name: field of the hand-written TechArticle block (old title, old claims); the page generates this markup itself
+- ko schema.author.sameAs: field of the hand-written TechArticle block (old title, old claims); the page generates this markup itself
+- ko schema.publisher.@type: field of the hand-written TechArticle block (old title, old claims); the page generates this markup itself
+- ko schema.publisher.name: field of the hand-written TechArticle block (old title, old claims); the page generates this markup itself
+- ko schema.publisher.url: field of the hand-written TechArticle block (old title, old claims); the page generates this markup itself
+- ko schema.proficiencyLevel: field of the hand-written TechArticle block (old title, old claims); the page generates this markup itself
+- ko breadcrumbSchema.@context: field of the hand-written BreadcrumbList; the page generates breadcrumbs itself
+- ko breadcrumbSchema.@type: field of the hand-written BreadcrumbList; the page generates breadcrumbs itself
+- ko breadcrumbSchema.itemListElement.0.@type: field of the hand-written BreadcrumbList; the page generates breadcrumbs itself
+- ko breadcrumbSchema.itemListElement.0.position: field of the hand-written BreadcrumbList; the page generates breadcrumbs itself
+- ko breadcrumbSchema.itemListElement.0.name: field of the hand-written BreadcrumbList; the page generates breadcrumbs itself
+- ko breadcrumbSchema.itemListElement.0.item: field of the hand-written BreadcrumbList; the page generates breadcrumbs itself
+- ko breadcrumbSchema.itemListElement.1.@type: field of the hand-written BreadcrumbList; the page generates breadcrumbs itself
+- ko breadcrumbSchema.itemListElement.1.position: field of the hand-written BreadcrumbList; the page generates breadcrumbs itself
+- ko breadcrumbSchema.itemListElement.1.name: field of the hand-written BreadcrumbList; the page generates breadcrumbs itself
+- ko breadcrumbSchema.itemListElement.1.item: field of the hand-written BreadcrumbList; the page generates breadcrumbs itself
+- ko breadcrumbSchema.itemListElement.2.@type: field of the hand-written BreadcrumbList; the page generates breadcrumbs itself
+- ko breadcrumbSchema.itemListElement.2.position: field of the hand-written BreadcrumbList; the page generates breadcrumbs itself
+- ko breadcrumbSchema.itemListElement.2.name: field of the hand-written BreadcrumbList; the page generates breadcrumbs itself
+- ko breadcrumbSchema.itemListElement.2.item: field of the hand-written BreadcrumbList; the page generates breadcrumbs itself
 - [en,es,pt,de,fr,ja,zh,ar,ko] preFlightChecklist step 1, `:7b` replaced by `qwen2.5-coder:7b`: verified-wrong fact (the qwen3-coder library has only 30b and 480b tags, so the short tag named a model that does not exist).
 - [en,es,pt,de,fr,ja,zh,ar,ko] modelChoice "Skip" item, "Both fail in obvious ways" reworded to "Both tend to struggle": risk fix (R3, unsourced fact-shaped negative about two named models).
 - [en,es,pt,de,fr,ja,zh,ar,ko] preFlightChecklist step 1, added "use the name you pulled" on 16 GB machines: the verify command names the 30B model, which the fallback path does not download.
 
 - updates section, ar and ko: removed the old first `callouts` array. It was a duplicate property, overridden at runtime by the new array (dead code, TS1117); rendered text is unchanged.
+
+- Slide deck: restored at its old address with all five deck languages (en, de, fr, ja, zh) regenerated from the refreshed article text; correct sizes and tools. es, pt, ar, ko see the English deck, as before.
+- The 10 deleted SVGs are referenced only by this article (old image fields), its image-dimensions entries, generated content metadata and reports/image-localization-gaps.csv; no other page uses them, so none restored.
+- Deck also: closing slide tail about online or offline workflows removed (unverified offline claim); article links now use locale path prefixes instead of ?lang=; print page setup and a small-height layout rule added.

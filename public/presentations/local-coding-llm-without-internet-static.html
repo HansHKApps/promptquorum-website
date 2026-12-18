@@ -1,0 +1,1378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Local Coding LLM Without Internet: Fully Offline Dev Setup (2026) | PromptQuorum</title>
+  <meta name="description" content="A fully offline coding setup in 2026 fits in roughly 60 GB on disk and survives a 14-hour flight without a single network call." />
+  <meta property="og:title" content="Local Coding LLM Without Internet: Fully Offline Dev Setup (2026) — PromptQuorum" />
+  <meta property="og:description" content="Offline coding stack tested on a 14-hour flight. Local LLM, cached npm/pip, Devdocs, ripgrep — ~60 GB on disk, zero network calls." />
+  <meta property="og:type" content="website" />
+  <link rel="canonical" href="https://www.promptquorum.com/power-local-llm/local-coding-llm-without-internet" />
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: #f5f5f5;
+      color: #1c1b1f;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+
+    .presentation-container {
+      display: flex;
+      flex-direction: column;
+      height: 100vh;
+      max-width: 1280px;
+      margin: 0 auto;
+      width: 100%;
+    }
+
+    .header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 24px;
+      background: #fff;
+      border-bottom: 1px solid #e0e0e0;
+      flex-shrink: 0;
+      gap: 16px;
+    }
+
+    .header-left {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+    }
+
+    .header-left img {
+      height: 28px;
+      flex-shrink: 0;
+    }
+
+    #header-title {
+      font-size: 13px;
+      color: #49454f;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      max-width: 500px;
+    }
+
+    .header-links {
+      display: flex;
+      gap: 16px;
+      flex-shrink: 0;
+    }
+
+    .header-links a {
+      font-size: 13px;
+      color: #6750a4;
+      text-decoration: none;
+    }
+
+    .header-links a:hover { text-decoration: underline; }
+
+    .content-area {
+      flex: 1;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .slide {
+      display: none;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 36px 56px;
+      height: 100%;
+      width: 100%;
+      background: #fff;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .slide.active { display: flex; }
+
+    .slide h1 {
+      font-size: clamp(22px, 3vw, 36px);
+      font-weight: 700;
+      color: #1c1b1f;
+      line-height: 1.2;
+      margin-bottom: 20px;
+    }
+
+    .slide h2 {
+      font-size: clamp(20px, 2.8vw, 32px);
+      font-weight: 700;
+      color: #1c1b1f;
+      margin-bottom: 20px;
+      line-height: 1.2;
+    }
+
+    .slide p {
+      font-size: clamp(14px, 1.6vw, 18px);
+      color: #49454f;
+      line-height: 1.55;
+      max-width: 820px;
+    }
+
+    .slide ul {
+      text-align: left;
+      max-width: 820px;
+      width: 100%;
+      margin-top: 12px;
+    }
+
+    .slide ul li {
+      font-size: clamp(13px, 1.4vw, 16px);
+      color: #1c1b1f;
+      line-height: 1.5;
+      margin-bottom: 10px;
+      list-style: disc;
+      margin-left: 20px;
+    }
+
+    .slide ol {
+      text-align: left;
+      max-width: 820px;
+      width: 100%;
+      margin-top: 12px;
+    }
+
+    .slide ol li {
+      font-size: clamp(13px, 1.4vw, 16px);
+      color: #1c1b1f;
+      line-height: 1.5;
+      margin-bottom: 10px;
+      margin-left: 20px;
+    }
+
+    .slide table {
+      border-collapse: collapse;
+      width: 100%;
+      max-width: 900px;
+      margin-top: 12px;
+      font-size: clamp(11px, 1.2vw, 14px);
+    }
+
+    .slide table th {
+      background: #6750a4;
+      color: #fff;
+      padding: 8px 12px;
+      text-align: left;
+      font-weight: 600;
+    }
+
+    .slide table td {
+      padding: 7px 12px;
+      border-bottom: 1px solid #e0e0e0;
+      text-align: left;
+      vertical-align: top;
+    }
+
+    .slide table tr:nth-child(even) td { background: #f8f4ff; }
+
+    .logo {
+      width: 100px;
+      margin-bottom: 20px;
+    }
+
+    .controls {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 20px;
+      padding: 12px 24px;
+      background: #fff;
+      border-top: 1px solid #e0e0e0;
+      flex-shrink: 0;
+    }
+
+    .controls button {
+      padding: 8px 20px;
+      border: 1px solid #6750a4;
+      border-radius: 20px;
+      background: transparent;
+      color: #6750a4;
+      font-size: 14px;
+      cursor: pointer;
+      transition: background 0.15s;
+    }
+
+    .controls button:hover:not(:disabled) { background: #f0ebff; }
+    .controls button:disabled { opacity: 0.35; cursor: default; }
+
+    .slide-counter { font-size: 14px; color: #79747e; min-width: 60px; text-align: center; }
+
+    @media print {
+      body { height: auto; overflow: visible; }
+      .presentation-container { max-width: 100%; height: auto; }
+      .header { display: none; }
+      .controls { display: none; }
+      .content-area { overflow: visible; height: auto; }
+      .slide { display: flex !important; height: 100vh; page-break-after: always; break-after: page; }
+    }
+    @page { size: landscape; margin: 0; }
+    @media screen and (max-height: 560px) { .slide { padding: 14px 32px; } .slide h2 { margin-bottom: 8px; } .slide ul li, .slide ol li { font-size: 12px; line-height: 1.4; margin-bottom: 3px; } }
+  </style>
+</head>
+<body>
+  <div class="presentation-container">
+    <div class="header">
+      <div class="header-left">
+        <img src="/logo.svg" alt="PromptQuorum" />
+        <span id="header-title">Local Coding LLM Without Internet (2026)</span>
+      </div>
+      <div class="header-links">
+        <a id="back-link" href="https://www.promptquorum.com/power-local-llm/local-coding-llm-without-internet" target="_blank" rel="noopener">← Back to Article</a>
+        <a href="https://www.promptquorum.com" target="_blank" rel="noopener">PromptQuorum.com</a>
+      </div>
+    </div>
+
+    <div class="content-area" id="slides-container"></div>
+
+    <div class="controls">
+      <button id="prevBtn" onclick="changeSlide(-1)">← Prev</button>
+      <span class="slide-counter"><span id="currentSlide">1</span> / <span id="totalSlides">14</span></span>
+      <button id="nextBtn" onclick="changeSlide(1)">Next →</button>
+    </div>
+  </div>
+
+  <script>
+    const BASE_URL = 'https://www.promptquorum.com/power-local-llm/local-coding-llm-without-internet';
+
+    const CONTENT = {
+      en: {
+        "title": "Local Coding LLM Without Internet: Fully Offline Dev Setup (2026)",
+        "slides": [
+          {
+            "type": "title",
+            "h1": "Local Coding LLM Without Internet: Fully Offline Dev Setup (2026)",
+            "subtitle": "A fully offline coding setup in 2026 fits in roughly 60 GB on disk and survives a 14-hour flight without a single network call.",
+            "link": "https://www.promptquorum.com/power-local-llm/local-coding-llm-without-internet"
+          },
+          {
+            "type": "list",
+            "h2": "Key Takeaways",
+            "items": [
+              "<strong>Five components make a coding setup truly offline:</strong> local LLM, editor harness, package cache, docs mirror, local search. Skip any one of them and you will hit a \"needs internet\" wall within an hour of real work.",
+              "<strong>Disk budget: roughly 50–80 GB.</strong> Qwen3-Coder 30B Q4_K_M is about 19 GB in Ollama, documentation takes a few GB, and the rest is package caches sized to the languages and projects you touch. A Stack Overflow archive comes on top: the English Kiwix file is about 107 GB.",
+              "<strong>Hardware floor:</strong> 32 GB unified memory (Apple Silicon) or 24 GB VRAM (discrete GPU) for the 30B model, 16 GB unified memory for the 7B fallback. Comfortable choice: a MacBook Pro with M5 Pro or M5 Max and 64 GB."
+            ]
+          },
+          {
+            "type": "list",
+            "h2": "Key Takeaways (2/2)",
+            "items": [
+              "<strong>Cline and Aider both work against a local Ollama or llama.cpp endpoint.</strong> Cline sends usage telemetry by default, so turn it off; Aider collects analytics only if you opt in. Continue.dev, used in the flight test below, shipped its final 2.0.0 release in June 2026 and is no longer maintained.",
+              "<strong>The two things that genuinely break:</strong> installing brand-new third-party packages (no cache hit, no fallback) and asking the model about APIs newer than its training data. Prepare for both by caching packages and cloning library source before you leave.",
+              "<strong>The 14-hour flight test passed:</strong> shipped a real feature, fixed two bugs, ran a full test suite, all without a single network call. The setup is genuine, not theoretical."
+            ]
+          },
+          {
+            "type": "table",
+            "h2": "The Offline Stack",
+            "columns": [
+              "Component",
+              "Online tool",
+              "Offline replacement",
+              "Cache size"
+            ],
+            "rows": [
+              [
+                "AI code completion",
+                "GitHub Copilot, Cursor Tab",
+                "Cline or Aider + Ollama + Qwen3-Coder 30B",
+                "~19 GB (model only)"
+              ],
+              [
+                "Official documentation",
+                "MDN, ReadTheDocs, official sites",
+                "DevDocs (web app) or Zeal (desktop)",
+                "A few GB"
+              ],
+              [
+                "Stack Overflow",
+                "stackoverflow.com",
+                "Stack Overflow ZIM file read with Kiwix",
+                "~107 GB (English)"
+              ],
+              [
+                "npm packages",
+                "registry.npmjs.org",
+                "Verdaccio with <code>npm install --prefer-offline</code> warmed cache",
+                "Project-dependent (~2–10 GB typical)"
+              ],
+              [
+                "Python packages",
+                "PyPI",
+                "devpi or local wheels via <code>pip download</code>",
+                "Project-dependent (~1–5 GB typical)"
+              ],
+              [
+                "Code search",
+                "GitHub search, Sourcegraph",
+                "ripgrep (<code>rg</code>) for code, rga for PDFs and archives",
+                "~10 MB (binaries only)"
+              ]
+            ]
+          },
+          {
+            "type": "numbered",
+            "h2": "Pre-Flight Checklist: Numbered Steps",
+            "items": [
+              "Pull the local LLM. <code>ollama pull qwen3-coder:30b</code> (or <code>qwen2.5-coder:7b</code> if you are on a 16 GB machine).",
+              "Install and configure your editor tool.",
+              "Warm the package cache for your project.",
+              "Run a sample install of any optional dependencies you might need.",
+              "Pre-clone the repos you might reference.",
+              "Download your documentation.",
+              "Pre-pull any Docker images you might use.",
+              "Run the test suite once on the project.",
+              "Disconnect for 30 minutes and re-test.",
+              "Charge everything.",
+              "Stop background calls. Set <code>OLLAMA_NO_CLOUD=1</code> and restart Ollama, turn off telemetry and automatic updates in your editor tools, then check with a firewall or network monitor if nothing should leave the machine."
+            ]
+          },
+          {
+            "type": "list",
+            "h2": "Hardware: A 64 GB MacBook Pro Leaves the Most Headroom",
+            "items": [
+              "<strong>Unified memory means the model is not split between VRAM and system RAM.</strong> When you load Qwen3-Coder 30B Q4_K_M (about 19 GB), it stays in one pool that the rest of your tools also use.",
+              "<strong>The 30B model fits in 32 GB with roughly 4–6 GB left for context; 64 GB leaves headroom for everything else.</strong> With 64 GB you can keep the model loaded next to a few Docker containers, VS Code, a browser tab with DevDocs and a terminal multiplexer.",
+              "<strong>Plan for battery drain.</strong> Apple's published battery figures are for video and web browsing, not for sustained local AI inference.",
+              "<strong>Discrete-GPU laptops are limited by VRAM.</strong> A 16 GB card such as the RTX 4090 Laptop GPU cannot hold a 19 GB model entirely, so part of it spills into slower system RAM."
+            ]
+          },
+          {
+            "type": "list",
+            "h2": "Picking the Right Local Model for Offline Work",
+            "items": [
+              "<strong>Qwen3-Coder 30B Q4_K_M (about 19 GB in Ollama): the recommended default.</strong> An Apache 2.0 open-weight coding model with tool calling and a 256K context window. It needs about 24 GB of available memory (VRAM on a discrete GPU; on Apple Silicon a 32 GB Mac, because macOS keeps about 8 GB).",
+              "<strong>Qwen2.5-Coder 7B Q4_K_M (about 5 GB): the lightweight fallback.</strong> Runs on a 16 GB Mac (about 8 GB left after macOS) or 8 GB VRAM.",
+              "<strong>DeepSeek-V3 is not a laptop model.</strong> It is a very large mixture-of-experts model; Ollama lists the default build at 404 GB. Do not plan a travel setup around it.",
+              "<strong>Codestral 22B (about 13 GB): a fill-in-the-middle autocomplete model, with a licence catch.</strong> Its Mistral Non-Production License allows research and testing, not commercial work. Check the licence before using it on a paid project."
+            ]
+          },
+          {
+            "type": "list",
+            "h2": "Caching Dependencies: npm, pip, cargo, go",
+            "items": [
+              "<strong>npm (Node.js):</strong> install Verdaccio (<code>npm install -g verdaccio</code>), point npm at it (<code>npm config set registry http://localhost:4873/</code>), run <code>npm install</code> once on each project. Verdaccio caches every package locally; subsequent installs work offline.",
+              "<strong>pip (Python):</strong> the simplest pattern is <code>pip download -r requirements.txt -d ~/wheelhouse</code>, then install with <code>pip install --no-index --find-links ~/wheelhouse -r requirements.txt</code>. For multi-project use, devpi is the more powerful option — same shape as Verdaccio for Python.",
+              "<strong>cargo (Rust):</strong> <code>cargo vendor</code> writes every dependency into a <code>vendor/</code> directory in the project and prints a config snippet to add to <code>.cargo/config.toml</code>. With both committed, the project builds without the registry.",
+              "<strong>go (Go):</strong> the simplest pattern is <code>go mod vendor</code> per project (Go writes a <code>vendor/</code> directory like Cargo). For global caching, run a local Athens proxy and set <code>GOPROXY=http://localhost:3000</code>."
+            ]
+          },
+          {
+            "type": "list",
+            "h2": "Offline Documentation: Devdocs, Zeal, and the Stack Overflow Dump",
+            "items": [
+              "<strong>DevDocs (web app).</strong> A documentation browser for many languages and frameworks, run by freeCodeCamp.",
+              "<strong>Zeal (desktop app).</strong> A native offline documentation browser for Windows and Linux that uses Dash docsets.",
+              "<strong>Stack Overflow archive.</strong> Kiwix publishes ready-made ZIM files that open as a browsable offline site.",
+              "<strong>The model itself counts as docs for things in its training data.</strong> Qwen3-Coder 30B handles common standard libraries and major frameworks well, and asking it is often quicker than searching."
+            ]
+          },
+          {
+            "type": "list",
+            "h2": "Local Search Without Google",
+            "items": [
+              "<strong>ripgrep (<code>rg</code>): fast text search for code.</strong> A much faster alternative to <code>grep -r</code> on large repositories that respects <code>.gitignore</code> by default.",
+              "<strong>rga (<code>ripgrep-all</code>) — ripgrep for PDFs, archives, and other binary formats.</strong> Searches inside PDFs, zip files, gzipped logs, SQLite databases, and Office documents transparently.",
+              "<strong>Use case 1 — \"I need an example of how to use this API.\"</strong> Pre-clone a few repositories that use it; <code>rg \"api_function_name\" ~/code/examples</code> returns every actual call site in a fraction of a second. Better than docs for usage patterns.",
+              "<strong>For questions about your own codebase, ask the editor assistant.</strong> A tool such as Cline can read the project files and point you to the place where, for example, the sign-in flow is handled."
+            ]
+          },
+          {
+            "type": "list",
+            "h2": "Which IDE Works Fully Offline",
+            "items": [
+              "<strong>VS Code works offline; AI features depend on the extension and the model.</strong> Cline and other extensions can use a local Ollama endpoint.",
+              "<strong>JetBrains IDEs (IntelliJ, PyCharm, GoLand, WebStorm) can be used offline once activated.</strong> JetBrains offers offline activation codes; check your licence type before you travel.",
+              "<strong>Vim and Neovim work offline.</strong> Pair them with Aider in a side terminal pane, or use a Neovim plugin such as <code>llm.nvim</code> pointed at a local Ollama.",
+              "<strong>Cursor (renamed Grok Build in late 2026) is not a good offline choice.</strong> Its Tab completion runs on the vendor's own models in the cloud, and its documentation lists only cloud providers for your own API keys."
+            ]
+          },
+          {
+            "type": "numbered",
+            "h2": "Common Mistakes Setting Up an Offline Coding Stack",
+            "items": [
+              "Mistake 1: forgetting to test the setup offline before the trip.",
+              "Mistake 2: caching only the packages you currently use, not the ones you might need.",
+              "Mistake 3: assuming Cursor (now Grok Build) Tab completion works offline.",
+              "Mistake 4: using a model under 7B for serious coding work.",
+              "Mistake 5: trusting the model on libraries newer than its training data.",
+              "Mistake 6: skipping the package cache and assuming <code>npm install</code> is fast enough at the airport lounge.",
+              "Mistake 7: forgetting Docker images.",
+              "Mistake 8: leaving the context window at its default."
+            ]
+          },
+          {
+            "type": "faq",
+            "h2": "Frequently Asked Questions",
+            "faqs": [
+              {
+                "q": "How big is the full offline coding setup?",
+                "a": "Roughly 50–80 GB on disk depending on coverage: Qwen3-Coder 30B Q4_K_M is about 19 GB, documentation takes a few GB and the rest is package caches per project (npm, pip, cargo, go). A full English Stack Overflow archive adds about 107 GB."
+              },
+              {
+                "q": "Can I install new npm packages while offline?",
+                "a": "Only if they are already in your local Verdaccio cache or pnpm store. The standard pre-flight pattern is to run <code>npm install</code> for the project at home, plus <code>npm install</code> for any optional dependencies you might want, before you lose connectivity."
+              },
+              {
+                "q": "Does GitHub work offline?",
+                "a": "Git itself works fully offline — <code>git commit</code>, <code>git branch</code>, <code>git rebase</code>, <code>git log</code> all run locally. What does not work is <code>git pull</code>, <code>git push</code>, <code>git fetch</code>, or any web UI."
+              },
+              {
+                "q": "Is offline coding faster than online?",
+                "a": "It depends on your hardware and model. Local inference has no network round trip and behaves the same whatever your connection does; a cloud service can be faster on a good link with large models."
+              }
+            ]
+          },
+          {
+            "type": "cta",
+            "h2": "Dispatch Code Reviews Across Multiple AI Models",
+            "body": "PromptQuorum sends your code to multiple AI models simultaneously and synthesizes their feedback.",
+            "cta": "Try PromptQuorum Free",
+            "href": "https://www.promptquorum.com"
+          }
+        ]
+      },
+      de: {
+        "title": "Offline-Entwicklungsumgebung ohne Internet: Vollständig lokal codieren (2026)",
+        "slides": [
+          {
+            "type": "title",
+            "h1": "Offline-Entwicklungsumgebung ohne Internet: Vollständig lokal codieren (2026)",
+            "subtitle": "Eine vollständig offline nutzbare Entwicklungsumgebung passt 2026 auf etwa 60 GB Festplatte und übersteht einen 14-Stunden-Flug ohne einen einzigen Netzwerkaufruf.",
+            "link": "https://www.promptquorum.com/power-local-llm/local-coding-llm-without-internet"
+          },
+          {
+            "type": "list",
+            "h2": "Wichtigste Erkenntnisse",
+            "items": [
+              "<strong>Fünf Bausteine machen eine Entwicklungsumgebung wirklich offline:</strong> lokales LLM, Editor-Anbindung, Paketcache, Dokumentationsspiegel und lokale Suche. Fehlt einer, stoßen Sie bei echter Arbeit innerhalb einer Stunde auf die Meldung „Internet erforderlich\".",
+              "<strong>Speicherbedarf: etwa 50–80 GB.</strong> Qwen3-Coder 30B Q4_K_M belegt in Ollama etwa 19 GB, die Dokumentation wenige GB, der Rest sind Paketcaches je nach Sprachen und Projekten. Ein Stack-Overflow-Archiv kommt obendrauf: Die englische Kiwix-Datei ist etwa 107 GB groß.",
+              "<strong>Hardware-Minimum:</strong> 32 GB Unified Memory (Apple Silicon) oder 24 GB VRAM (dedizierte GPU) für das 30B-Modell, 16 GB Unified Memory für den 7B-Ersatz. Komfortable Wahl: ein MacBook Pro mit M5 Pro oder M5 Max und 64 GB."
+            ]
+          },
+          {
+            "type": "list",
+            "h2": "Wichtigste Erkenntnisse (2/2)",
+            "items": [
+              "<strong>Cline und Aider arbeiten beide mit einem lokalen Ollama- oder llama.cpp-Endpunkt.</strong> Cline sendet standardmäßig Nutzungstelemetrie, schalten Sie sie ab; Aider erhebt Analysedaten nur mit Ihrer Zustimmung. Continue.dev, im Flugtest unten verwendet, erschien im Juni 2026 in der letzten Version 2.0.0 und wird nicht mehr gepflegt.",
+              "<strong>Die zwei Dinge, die wirklich scheitern:</strong> neue Drittanbieter-Pakete installieren (kein Cache-Treffer, kein Ausweg) und das Modell nach APIs fragen, die neuer als seine Trainingsdaten sind. Beidem beugen Sie vor, indem Sie vor der Abreise Pakete puffern und den Quellcode der Bibliotheken klonen.",
+              "<strong>Der 14-Stunden-Flugtest wurde bestanden:</strong> ein echtes Feature ausgeliefert, zwei Bugs behoben, die vollständige Test-Suite ausgeführt, alles ohne einen einzigen Netzwerkaufruf. Das Setup ist praxistauglich, nicht theoretisch."
+            ]
+          },
+          {
+            "type": "table",
+            "h2": "Der Offline-Stack",
+            "columns": [
+              "Komponente",
+              "Online-Tool",
+              "Offline-Ersatz",
+              "Cache-Größe"
+            ],
+            "rows": [
+              [
+                "KI-Code-Vervollständigung",
+                "GitHub Copilot, Cursor Tab",
+                "Cline oder Aider + Ollama + Qwen3-Coder 30B",
+                "~19 GB (nur Modell)"
+              ],
+              [
+                "Offizielle Dokumentation",
+                "MDN, ReadTheDocs, offizielle Seiten",
+                "DevDocs (Web-App) oder Zeal (Desktop)",
+                "Wenige GB"
+              ],
+              [
+                "Stack Overflow",
+                "stackoverflow.com",
+                "Stack-Overflow-ZIM-Datei, gelesen mit Kiwix",
+                "~107 GB (Englisch)"
+              ],
+              [
+                "npm-Pakete",
+                "registry.npmjs.org",
+                "Verdaccio mit <code>npm install --prefer-offline</code> gewärmtem Cache",
+                "Projektabhängig (~2–10 GB typisch)"
+              ],
+              [
+                "Python-Pakete",
+                "PyPI",
+                "devpi oder lokale Wheels via <code>pip download</code>",
+                "Projektabhängig (~1–5 GB typisch)"
+              ],
+              [
+                "Code-Suche",
+                "GitHub-Suche, Sourcegraph",
+                "ripgrep (<code>rg</code>) für Code, rga für PDFs und Archive",
+                "~10 MB (nur Binärdateien)"
+              ]
+            ]
+          },
+          {
+            "type": "numbered",
+            "h2": "Pre-Flight-Checkliste: Nummerierte Schritte",
+            "items": [
+              "Laden Sie das lokale LLM. <code>ollama pull qwen3-coder:30b</code> (oder <code>qwen2.5-coder:7b</code> auf einem Rechner mit 16 GB).",
+              "Installieren und konfigurieren Sie Ihr Editor-Werkzeug.",
+              "Füllen Sie den Paketcache für Ihr Projekt.",
+              "Installieren Sie probeweise optionale Abhängigkeiten, die Sie brauchen könnten.",
+              "Klonen Sie vorab die Repos, in denen Sie nachschlagen könnten.",
+              "Laden Sie die Dokumentation herunter.",
+              "Laden Sie Docker-Images vorab, die Sie brauchen könnten: <code>docker pull node:20-alpine</code>, <code>docker pull postgres:16</code> usw.",
+              "Führen Sie die Test-Suite des Projekts einmal aus.",
+              "Trennen Sie 30 Minuten lang die Verbindung und testen Sie erneut.",
+              "Laden Sie alles auf.",
+              "Unterbinden Sie Hintergrundaufrufe. Setzen Sie <code>OLLAMA_NO_CLOUD=1</code> und starten Sie Ollama neu, schalten Sie Telemetrie und automatische Updates in Ihren Editor-Werkzeugen ab und prüfen Sie mit Firewall oder Netzwerkmonitor, wenn nichts den Rechner verlassen soll."
+            ]
+          },
+          {
+            "type": "list",
+            "h2": "Hardware: Ein MacBook Pro mit 64 GB lässt den meisten Spielraum",
+            "items": [
+              "<strong>Mit Unified Memory ist das Modell nicht auf VRAM und System-RAM verteilt.</strong> Qwen3-Coder 30B Q4_K_M (etwa 19 GB) bleibt in einem Speicher, den auch Ihre anderen Werkzeuge nutzen.",
+              "<strong>Das 30B-Modell passt in 32 GB, mit etwa 4–6 GB für Kontext; 64 GB lassen Spielraum für alles andere.</strong> Mit 64 GB bleibt das Modell neben einigen Docker-Containern, VS Code, einem Browser-Tab mit DevDocs und einem Terminal-Multiplexer geladen.",
+              "<strong>Rechnen Sie mit Akkuverbrauch.</strong> Die von Apple veröffentlichten Akkuwerte gelten für Video und Websurfen, nicht für dauerhafte lokale KI-Inferenz.",
+              "<strong>Laptops mit dedizierter GPU sind durch den VRAM begrenzt.</strong> Eine 16-GB-Karte wie die RTX 4090 Laptop GPU fasst ein 19-GB-Modell nicht vollständig, ein Teil wandert also in den langsameren System-RAM."
+            ]
+          },
+          {
+            "type": "list",
+            "h2": "Wahl des richtigen lokalen Modells für Offline-Arbeit",
+            "items": [
+              "<strong>Qwen3-Coder 30B Q4_K_M (etwa 19 GB in Ollama): der empfohlene Standard.</strong> Ein Coding-Modell mit offenen Gewichten (Apache 2.0), Tool Calling und 256K Kontextfenster. Es braucht etwa 24 GB verfügbaren Speicher (VRAM bei dedizierter GPU; bei Apple Silicon einen Mac mit 32 GB, weil macOS etwa 8 GB belegt).",
+              "<strong>Qwen2.5-Coder 7B Q4_K_M (etwa 5 GB): die leichte Alternative.</strong> Läuft auf einem Mac mit 16 GB (etwa 8 GB bleiben nach macOS) oder mit 8 GB VRAM.",
+              "<strong>DeepSeek-V3 ist kein Laptop-Modell.</strong> Es ist ein sehr großes Mixture-of-Experts-Modell; Ollama gibt für den Standard-Build 404 GB an. Planen Sie kein Reise-Setup damit.",
+              "<strong>Codestral 22B (etwa 13 GB): ein Fill-in-the-Middle-Autocomplete-Modell, mit einem Lizenzhaken.</strong> Die Mistral Non-Production License erlaubt Forschung und Tests, keine kommerzielle Arbeit. Prüfen Sie die Lizenz vor dem Einsatz in einem bezahlten Projekt."
+            ]
+          },
+          {
+            "type": "list",
+            "h2": "Caching von Abhängigkeiten: npm, pip, cargo, go",
+            "items": [
+              "<strong>npm (Node.js):</strong> Installieren Sie Verdaccio (<code>npm install -g verdaccio</code>), richten Sie npm darauf aus (<code>npm config set registry http://localhost:4873/</code>) und führen Sie in jedem Projekt einmal <code>npm install</code> aus. Verdaccio speichert jedes Paket lokal; spätere Installationen funktionieren offline.",
+              "<strong>pip (Python):</strong> das einfachste Muster ist <code>pip download -r requirements.txt -d ~/wheelhouse</code>, dann Installieren mit <code>pip install --no-index --find-links ~/wheelhouse -r requirements.txt</code>. Für Multi-Projekt-Nutzung ist devpi die leistungsstärkere Option – gleiche Form wie Verdaccio für Python.",
+              "<strong>cargo (Rust):</strong> <code>cargo vendor</code> schreibt alle Abhängigkeiten in ein <code>vendor/</code>-Verzeichnis im Projekt und gibt einen Konfigurationsausschnitt aus, den Sie in <code>.cargo/config.toml</code> eintragen. Sind beide eingecheckt, baut das Projekt ohne das Register.",
+              "<strong>go (Go):</strong> Am einfachsten ist <code>go mod vendor</code> pro Projekt (Go legt wie Cargo ein <code>vendor/</code>-Verzeichnis an). Für einen globalen Cache betreiben Sie einen lokalen Athens-Proxy und setzen <code>GOPROXY=http://localhost:3000</code>."
+            ]
+          },
+          {
+            "type": "list",
+            "h2": "Offline-Dokumentation: Devdocs, Zeal und Stack Overflow Dump",
+            "items": [
+              "<strong>DevDocs (Web-App).</strong> Ein Dokumentationsbrowser für viele Sprachen und Frameworks, betrieben von freeCodeCamp.",
+              "<strong>Zeal (Desktop-App).</strong> Ein nativer Offline-Dokumentationsbrowser für Windows und Linux, der Dash-Docsets nutzt.",
+              "<strong>Stack-Overflow-Archiv.</strong> Kiwix veröffentlicht fertige ZIM-Dateien, die sich offline wie eine Website durchsuchen lassen.",
+              "<strong>Das Modell selbst zählt als Dokumentation für das, was in seinen Trainingsdaten steckt.</strong> Qwen3-Coder 30B kennt gängige Standardbibliotheken und große Frameworks gut, und Nachfragen geht oft schneller als Suchen."
+            ]
+          },
+          {
+            "type": "list",
+            "h2": "Lokale Suche ohne Google",
+            "items": [
+              "<strong>ripgrep (<code>rg</code>): schnelle Textsuche im Code.</strong> Eine deutlich schnellere Alternative zu <code>grep -r</code> in großen Repositorys, die <code>.gitignore</code> standardmäßig beachtet.",
+              "<strong>rga (<code>ripgrep-all</code>) – ripgrep für PDFs, Archive und andere Binärformate.</strong> Durchsucht PDFs, Zip-Dateien, gzippte Logs, SQLite-Datenbanken und Office-Dokumente transparent.",
+              "<strong>Anwendungsfall 1 – „Ich brauche ein Beispiel für diese API.\"</strong> Klonen Sie vorab einige Repositorys, die sie nutzen; <code>rg \"api_function_name\" ~/code/examples</code> findet jede echte Aufrufstelle in Sekundenbruchteilen. Für Nutzungsmuster besser als die Dokumentation.",
+              "<strong>Für Fragen zum eigenen Code fragen Sie den Editor-Assistenten.</strong> Ein Werkzeug wie Cline kann die Projektdateien lesen und zeigen, wo zum Beispiel der Anmeldeablauf behandelt wird."
+            ]
+          },
+          {
+            "type": "list",
+            "h2": "Welche IDE funktioniert vollständig offline",
+            "items": [
+              "<strong>VS Code funktioniert offline; die KI-Funktionen hängen von Erweiterung und Modell ab.</strong> Cline und andere Erweiterungen können einen lokalen Ollama-Endpunkt nutzen.",
+              "<strong>JetBrains-IDEs (IntelliJ, PyCharm, GoLand, WebStorm) lassen sich nach der Aktivierung offline nutzen.</strong> JetBrains bietet Offline-Aktivierungscodes; prüfen Sie vor der Reise Ihren Lizenztyp.",
+              "<strong>Vim und Neovim funktionieren offline.</strong> Kombinieren Sie sie mit Aider in einem seitlichen Terminalbereich oder nutzen Sie ein Neovim-Plugin wie <code>llm.nvim</code> mit lokalem Ollama.",
+              "<strong>Cursor (Ende 2026 in Grok Build umbenannt) ist offline keine gute Wahl.</strong> Die Tab-Vervollständigung läuft auf den Cloud-Modellen des Anbieters, und die Dokumentation nennt für eigene API-Schlüssel nur Cloud-Anbieter."
+            ]
+          },
+          {
+            "type": "numbered",
+            "h2": "Häufige Fehler beim Einrichten eines Offline-Coding-Stacks",
+            "items": [
+              "Fehler 1: das Offline-Setup vor der Reise nicht testen.",
+              "Fehler 2: nur die Pakete cachen, die Sie gerade nutzen, nicht die, die Sie brauchen könnten.",
+              "Fehler 3: annehmen, dass die Tab-Vervollständigung von Cursor (jetzt Grok Build) offline funktioniert.",
+              "Fehler 4: für ernsthafte Programmierarbeit ein Modell unter 7B nutzen.",
+              "Fehler 5: dem Modell bei Bibliotheken vertrauen, die neuer als seine Trainingsdaten sind.",
+              "Fehler 6: auf den Paketcache verzichten und hoffen, <code>npm install</code> reiche in der Lounge.",
+              "Fehler 7: Docker-Images vergessen.",
+              "Fehler 8: das Kontextfenster auf dem Standard lassen."
+            ]
+          },
+          {
+            "type": "faq",
+            "h2": "Häufig gestellte Fragen",
+            "faqs": [
+              {
+                "q": "Wie groß ist das vollständige Offline-Coding-Setup?",
+                "a": "Je nach Abdeckung etwa 50–80 GB: Qwen3-Coder 30B Q4_K_M belegt etwa 19 GB, die Dokumentation wenige GB, der Rest sind Paketcaches je Projekt (npm, pip, cargo, go). Ein vollständiges englisches Stack-Overflow-Archiv kommt mit etwa 107 GB hinzu."
+              },
+              {
+                "q": "Kann ich offline neue npm-Pakete installieren?",
+                "a": "Nur, wenn sie bereits im lokalen Verdaccio-Cache oder pnpm-Store sind. Das Standard-Pre-Flight-Muster ist, <code>npm install</code> für das Projekt zu Hause auszuführen, plus <code>npm install</code> für alle optionalen Abhängigkeiten, die Sie möglicherweise möchten, bevor Sie die Konnektivität verlieren."
+              },
+              {
+                "q": "Funktioniert GitHub offline?",
+                "a": "Git selbst funktioniert vollständig offline: <code>git commit</code>, <code>git branch</code>, <code>git rebase</code> und <code>git log</code> laufen lokal. Nicht möglich sind <code>git pull</code>, <code>git push</code>, <code>git fetch</code> und Weboberflächen."
+              },
+              {
+                "q": "Ist Offline-Programmieren schneller als online?",
+                "a": "Das hängt von Hardware und Modell ab. Lokale Inferenz hat keinen Netzwerkumweg und verhält sich unabhängig von der Verbindung gleich; ein Cloud-Dienst kann bei guter Leitung mit großen Modellen schneller sein."
+              }
+            ]
+          },
+          {
+            "type": "cta",
+            "h2": "KI-Modelle parallel für Code-Reviews einsetzen",
+            "body": "PromptQuorum sendet Ihren Code gleichzeitig an mehrere KI-Modelle und fasst deren Feedback zusammen.",
+            "cta": "PromptQuorum kostenlos testen",
+            "href": "https://www.promptquorum.com"
+          }
+        ]
+      },
+      fr: {
+        "title": "Environnement de Développement Hors Ligne Sans Internet : Codage Entièrement Local (2026)",
+        "slides": [
+          {
+            "type": "title",
+            "h1": "Environnement de Développement Hors Ligne Sans Internet : Codage Entièrement Local (2026)",
+            "subtitle": "Un environnement de développement entièrement hors ligne tient en 2026 sur environ 60 Go de disque et survit à un vol de 14 heures sans un seul appel réseau.",
+            "link": "https://www.promptquorum.com/power-local-llm/local-coding-llm-without-internet"
+          },
+          {
+            "type": "list",
+            "h2": "Points clés",
+            "items": [
+              "<strong>Cinq composants rendent une configuration de codage vraiment hors ligne :</strong> LLM local, intégration d'éditeur, cache de paquets, miroir de documentation, recherche locale. Ignorez-en un et vous heurterez un mur « a besoin d'Internet » dans l'heure d'un vrai travail.",
+              "<strong>Encombrement disque : environ 50 à 80 Go.</strong> Qwen3-Coder 30B Q4_K_M occupe environ 19 Go dans Ollama, la documentation quelques Go, le reste étant des caches de paquets selon les langages et projets utilisés. Une archive Stack Overflow s'ajoute : le fichier Kiwix en anglais fait environ 107 Go.",
+              "<strong>Matériel minimum :</strong> 32 Go de mémoire unifiée (Apple Silicon) ou 24 Go de VRAM (GPU dédié) pour le modèle 30B, 16 Go de mémoire unifiée pour le 7B de secours. Choix confortable : un MacBook Pro M5 Pro ou M5 Max avec 64 Go."
+            ]
+          },
+          {
+            "type": "list",
+            "h2": "Points clés (2/2)",
+            "items": [
+              "<strong>Cline et Aider fonctionnent tous deux avec un point de terminaison Ollama ou llama.cpp local.</strong> Cline envoie par défaut une télémétrie d'usage, désactivez-la ; Aider ne collecte des statistiques qu'avec votre accord. Continue.dev, utilisé lors du test en vol ci-dessous, a publié sa dernière version 2.0.0 en juin 2026 et n'est plus maintenu.",
+              "<strong>Les deux choses qui échouent vraiment :</strong> installer de nouveaux paquets tiers (absents du cache, sans repli) et interroger le modèle sur des API plus récentes que ses données. Préparez les deux en mettant les paquets en cache et en clonant le code des bibliothèques avant de partir.",
+              "<strong>Le test du vol de 14 heures a réussi :</strong> une vraie fonctionnalité livrée, deux bugs corrigés, une suite de tests complète exécutée, tout sans un seul appel réseau. La configuration est réelle, pas théorique."
+            ]
+          },
+          {
+            "type": "table",
+            "h2": "La Pile Hors Ligne",
+            "columns": [
+              "Composant",
+              "Outil En Ligne",
+              "Remplacement Hors Ligne",
+              "Taille du Cache"
+            ],
+            "rows": [
+              [
+                "Achèvement de Code IA",
+                "GitHub Copilot, Cursor Tab",
+                "Cline ou Aider + Ollama + Qwen3-Coder 30B",
+                "~19 Go (modèle seul)"
+              ],
+              [
+                "Documentation Officielle",
+                "MDN, ReadTheDocs, Sites Officiels",
+                "DevDocs (application web) ou Zeal (bureau)",
+                "Quelques Go"
+              ],
+              [
+                "Stack Overflow",
+                "stackoverflow.com",
+                "Fichier ZIM Stack Overflow lu avec Kiwix",
+                "~107 Go (anglais)"
+              ],
+              [
+                "Paquets npm",
+                "registry.npmjs.org",
+                "Verdaccio avec cache réchauffé <code>npm install --prefer-offline</code>",
+                "Dépendant du projet (~2–10 Go typique)"
+              ],
+              [
+                "Paquets Python",
+                "PyPI",
+                "devpi ou roues locales via <code>pip download</code>",
+                "Dépendant du projet (~1–5 Go typique)"
+              ],
+              [
+                "Recherche de Code",
+                "Recherche GitHub, Sourcegraph",
+                "ripgrep (<code>rg</code>) pour le code, rga pour les PDF et les archives",
+                "~10 Mo (binaires seulement)"
+              ]
+            ]
+          },
+          {
+            "type": "numbered",
+            "h2": "Liste de Contrôle Pré-Vol : Étapes Numérotées",
+            "items": [
+              "Téléchargez le LLM local avec <code>ollama pull qwen3-coder:30b</code> (ou <code>qwen2.5-coder:7b</code> sur une machine de 16 Go). Vérifiez avec <code>ollama run qwen3-coder:30b \"say hi\"</code> : la réponse doit arriver en quelques secondes (avec 16 Go, utilisez le nom du modèle téléchargé).",
+              "Installez et configurez votre outil d'éditeur.",
+              "Remplissez le cache de paquets du projet.",
+              "Installez à titre d'essai les dépendances optionnelles dont vous pourriez avoir besoin.",
+              "Clonez d'avance les dépôts que vous pourriez référencer.",
+              "Téléchargez la documentation.",
+              "Téléchargez à l'avance les images Docker utiles : <code>docker pull node:20-alpine</code>, <code>docker pull postgres:16</code>, etc.",
+              "Exécutez la suite de tests une fois sur le projet.",
+              "Déconnectez-vous 30 minutes et retestez.",
+              "Chargez tout.",
+              "Coupez les appels en arrière-plan. Définissez <code>OLLAMA_NO_CLOUD=1</code> et redémarrez Ollama, désactivez la télémétrie et les mises à jour automatiques dans vos outils d'éditeur, et si rien ne doit quitter la machine, vérifiez avec un pare-feu ou un moniteur réseau."
+            ]
+          },
+          {
+            "type": "list",
+            "h2": "Matériel : un MacBook Pro 64 Go laisse le plus de marge",
+            "items": [
+              "<strong>La mémoire unifiée évite de répartir le modèle entre VRAM et RAM système.</strong> Qwen3-Coder 30B Q4_K_M (environ 19 Go) reste dans un espace que vos autres outils utilisent aussi.",
+              "<strong>Le modèle 30B tient dans 32 Go avec environ 4 à 6 Go pour le contexte ; 64 Go laissent de la marge pour le reste.</strong> Avec 64 Go, le modèle reste chargé à côté de quelques conteneurs Docker, de VS Code, d'un onglet DevDocs et d'un multiplexeur de terminal.",
+              "<strong>Prévoyez la consommation de batterie.</strong> Les chiffres d'autonomie publiés par Apple concernent la vidéo et la navigation web, pas l'inférence d'IA locale en continu.",
+              "<strong>Les portables à GPU dédié sont limités par la VRAM.</strong> Une carte de 16 Go comme la RTX 4090 Laptop GPU ne peut pas contenir entièrement un modèle de 19 Go : une partie passe dans la RAM système, plus lente."
+            ]
+          },
+          {
+            "type": "list",
+            "h2": "Choisir le Bon Modèle Local pour le Travail Hors Ligne",
+            "items": [
+              "<strong>Qwen3-Coder 30B Q4_K_M (environ 19 Go dans Ollama) : le choix par défaut recommandé.</strong> Un modèle de code à poids ouverts (Apache 2.0) avec appel d'outils et fenêtre de contexte de 256K. Il faut environ 24 Go de mémoire disponible (VRAM sur GPU dédié ; sur Apple Silicon, un Mac de 32 Go, car macOS en réserve environ 8).",
+              "<strong>Qwen2.5-Coder 7B Q4_K_M (environ 5 Go) : l'alternative légère.</strong> Tourne sur un Mac de 16 Go (environ 8 Go restent après macOS) ou avec 8 Go de VRAM.",
+              "<strong>DeepSeek-V3 n'est pas un modèle pour portable.</strong> C'est un très grand modèle mixture-of-experts ; Ollama indique 404 Go pour la version par défaut. Ne bâtissez pas un poste de voyage autour.",
+              "<strong>Codestral 22B (environ 13 Go) : un modèle de complétion fill-in-the-middle, avec une réserve de licence.</strong> La Mistral Non-Production License autorise la recherche et les tests, pas le travail commercial. Vérifiez la licence avant de l'utiliser sur un projet rémunéré."
+            ]
+          },
+          {
+            "type": "list",
+            "h2": "Mise en Cache des Dépendances : npm, pip, cargo, go",
+            "items": [
+              "<strong>npm (Node.js) :</strong> installez Verdaccio (<code>npm install -g verdaccio</code>), pointez npm dessus (<code>npm config set registry http://localhost:4873/</code>), exécutez <code>npm install</code> une fois sur chaque projet. Verdaccio met en cache chaque paquet localement ; les installations suivantes fonctionnent hors ligne.",
+              "<strong>pip (Python) :</strong> le motif le plus simple est <code>pip download -r requirements.txt -d ~/wheelhouse</code>, puis installer avec <code>pip install --no-index --find-links ~/wheelhouse -r requirements.txt</code>. Pour l'utilisation multi-projets, devpi est l'option la plus puissante – même forme que Verdaccio pour Python.",
+              "<strong>cargo (Rust) :</strong> <code>cargo vendor</code> écrit toutes les dépendances dans un répertoire <code>vendor/</code> du projet et affiche un extrait de configuration à ajouter dans <code>.cargo/config.toml</code>. Les deux étant versionnés, le projet se compile sans le registre.",
+              "<strong>go (Go) :</strong> le plus simple est <code>go mod vendor</code> par projet (Go crée un répertoire <code>vendor/</code> comme Cargo). Pour un cache global, lancez un proxy Athens local et définissez <code>GOPROXY=http://localhost:3000</code>."
+            ]
+          },
+          {
+            "type": "list",
+            "h2": "Documentation hors ligne : DevDocs, Zeal et l'archive Stack Overflow",
+            "items": [
+              "<strong>DevDocs (application web).</strong> Un navigateur de documentation pour de nombreux langages et frameworks, géré par freeCodeCamp.",
+              "<strong>Zeal (application de bureau).</strong> Un navigateur de documentation hors ligne natif pour Windows et Linux, qui utilise les docsets Dash.",
+              "<strong>Archive Stack Overflow.</strong> Kiwix publie des fichiers ZIM prêts à l'emploi qui s'ouvrent comme un site consultable hors ligne.",
+              "<strong>Le modèle lui-même sert de documentation pour ce qui figure dans ses données.</strong> Qwen3-Coder 30B maîtrise bien les bibliothèques standard courantes et les grands frameworks, et l'interroger va souvent plus vite que chercher."
+            ]
+          },
+          {
+            "type": "list",
+            "h2": "Recherche Locale Sans Google",
+            "items": [
+              "<strong>ripgrep (<code>rg</code>) : recherche de texte rapide dans le code.</strong> Une alternative bien plus rapide que <code>grep -r</code> sur les gros dépôts, qui respecte <code>.gitignore</code> par défaut.",
+              "<strong>rga (<code>ripgrep-all</code>) – ripgrep pour les PDFs, archives et autres formats binaires.</strong> Recherche à l'intérieur des PDFs, fichiers zip, logs gzippés, bases de données SQLite et documents Office de manière transparente.",
+              "<strong>Cas d'utilisation 1 – « J'ai besoin d'un exemple de comment utiliser cette API. »</strong> Clonez quelques dépôts d'avance qui l'utilisent ; <code>rg \"api_function_name\" ~/code/examples</code> retourne chaque site d'appel réel en une fraction de seconde.",
+              "<strong>Pour les questions sur votre propre code, interrogez l'assistant de l'éditeur.</strong> Un outil comme Cline peut lire les fichiers du projet et indiquer où, par exemple, le flux de connexion est géré."
+            ]
+          },
+          {
+            "type": "list",
+            "h2": "Quel IDE Fonctionne Entièrement Hors Ligne",
+            "items": [
+              "<strong>VS Code fonctionne hors ligne ; les fonctions d'IA dépendent de l'extension et du modèle.</strong> Cline et d'autres extensions peuvent utiliser un point de terminaison Ollama local.",
+              "<strong>Les IDE JetBrains (IntelliJ, PyCharm, GoLand, WebStorm) peuvent s'utiliser hors ligne une fois activés.</strong> JetBrains propose des codes d'activation hors ligne ; vérifiez votre type de licence avant de voyager.",
+              "<strong>Vim et Neovim fonctionnent hors ligne.</strong> Associez-les à Aider dans un volet de terminal latéral, ou utilisez un plugin Neovim comme <code>llm.nvim</code> pointé vers un Ollama local.",
+              "<strong>Cursor (renommé Grok Build fin 2026) n'est pas un bon choix hors ligne.</strong> La complétion Tab tourne sur les modèles cloud de l'éditeur, et la documentation ne cite que des fournisseurs cloud pour vos propres clés d'API."
+            ]
+          },
+          {
+            "type": "numbered",
+            "h2": "Erreurs Courantes lors de la Configuration d'une Pile de Codage Hors Ligne",
+            "items": [
+              "Erreur 1 : ne pas tester la configuration hors ligne avant le voyage.",
+              "Erreur 2 : ne mettre en cache que les paquets actuels, pas ceux dont vous pourriez avoir besoin.",
+              "Erreur 3 : croire que la complétion Tab de Cursor (devenu Grok Build) marche hors ligne.",
+              "Erreur 4 : utiliser un modèle de moins de 7B pour du code sérieux.",
+              "Erreur 5 : faire confiance au modèle sur des bibliothèques plus récentes que ses données.",
+              "Erreur 6 : se passer du cache de paquets en comptant sur <code>npm install</code> au salon de l'aéroport.",
+              "Erreur 7 : oublier les images Docker.",
+              "Erreur 8 : laisser la fenêtre de contexte par défaut."
+            ]
+          },
+          {
+            "type": "faq",
+            "h2": "Questions fréquemment posées",
+            "faqs": [
+              {
+                "q": "Quelle est la taille complète de la configuration de codage hors ligne ?",
+                "a": "Environ 50 à 80 Go de disque selon la couverture : Qwen3-Coder 30B Q4_K_M pèse environ 19 Go, la documentation quelques Go, le reste étant des caches de paquets par projet (npm, pip, cargo, go). Une archive Stack Overflow complète en anglais ajoute environ 107 Go."
+              },
+              {
+                "q": "Puis-je installer de nouveaux paquets npm hors ligne ?",
+                "a": "Seulement s'ils sont déjà en cache Verdaccio local ou pnpm store. Le motif pré-vol standard est d'exécuter <code>npm install</code> pour le projet à la maison, plus <code>npm install</code> pour toute dépendance optionnelle que vous pourriez vouloir, avant de perdre la connectivité."
+              },
+              {
+                "q": "GitHub fonctionne-t-il hors ligne ?",
+                "a": "Git fonctionne entièrement hors ligne : <code>git commit</code>, <code>git branch</code>, <code>git rebase</code> et <code>git log</code> s'exécutent en local. Ne fonctionnent pas : <code>git pull</code>, <code>git push</code>, <code>git fetch</code> et les interfaces web."
+              },
+              {
+                "q": "Le codage hors ligne est-il plus rapide que le codage en ligne ?",
+                "a": "Cela dépend de votre matériel et du modèle. L'inférence locale n'a pas d'aller-retour réseau et se comporte pareil quelle que soit la connexion ; un service cloud peut être plus rapide sur une bonne liaison avec de grands modèles."
+              }
+            ]
+          },
+          {
+            "type": "cta",
+            "h2": "Distribuez les Revues de Code sur Plusieurs Modèles IA",
+            "body": "PromptQuorum envoie votre code à plusieurs modèles IA simultanément et synthétise leur retour.",
+            "cta": "Essayer PromptQuorum gratuitement",
+            "href": "https://www.promptquorum.com"
+          }
+        ]
+      },
+      ja: {
+        "title": "インターネットなしのオフラインコーディング環境：完全ローカル開発セットアップ (2026)",
+        "slides": [
+          {
+            "type": "title",
+            "h1": "インターネットなしのオフラインコーディング環境：完全ローカル開発セットアップ (2026)",
+            "subtitle": "2026年の完全オフラインなコーディング環境は約60 GBのディスクに収まり、ネットワーク通信を一度も行わずに14時間のフライトを乗り切れます。",
+            "link": "https://www.promptquorum.com/power-local-llm/local-coding-llm-without-internet"
+          },
+          {
+            "type": "list",
+            "h2": "要点",
+            "items": [
+              "<strong>コーディング環境を本当にオフラインにするのは5つの要素です。</strong>ローカルLLM、エディタ連携、パッケージキャッシュ、ドキュメントのミラー、ローカル検索。1つでも欠けると、実作業を始めて1時間以内に「インターネットが必要」という壁にぶつかります。",
+              "<strong>ディスク使用量:約50〜80 GB。</strong>Qwen3-Coder 30B Q4_K_MはOllamaで約19 GB、ドキュメントは数GB、残りは利用する言語とプロジェクトに応じたパッケージキャッシュです。Stack Overflowのアーカイブは追加分で、英語版Kiwixファイルは約107 GBです。",
+              "<strong>最低ハードウェア:</strong> 30Bモデルには32 GBのユニファイドメモリ(Apple Silicon)または24 GBのVRAM(専用GPU)、予備の7Bには16 GBのユニファイドメモリが必要です。余裕を持つなら64 GBのM5 ProまたはM5 Max搭載MacBook Proです。"
+            ]
+          },
+          {
+            "type": "list",
+            "h2": "要点 (2)",
+            "items": [
+              "<strong>ClineとAiderはどちらもローカルのOllamaまたはllama.cppエンドポイントで動作します。</strong>Clineは既定で利用状況のテレメトリーを送信するためオフにしてください。Aiderは同意した場合のみ分析データを収集します。",
+              "<strong>実際に失敗する2つ:</strong> 新しいサードパーティ製パッケージのインストール(キャッシュになく代替手段もない)と、学習データより新しいAPIをモデルに尋ねることです。出発前にパッケージをキャッシュし、ライブラリのソースをクローンして両方に備えます。",
+              "<strong>14時間のフライト検証は成功しました。</strong>実際の機能を1つ出荷し、バグを2件修正し、テストスイート全体を実行しました。"
+            ]
+          },
+          {
+            "type": "table",
+            "h2": "オフライン構成",
+            "columns": [
+              "コンポーネント",
+              "オンラインツール",
+              "オフライン置換",
+              "キャッシュサイズ"
+            ],
+            "rows": [
+              [
+                "AIコード補完",
+                "GitHub Copilot, Cursor Tab",
+                "ClineまたはAider + Ollama + Qwen3-Coder 30B",
+                "約19 GB(モデルのみ)"
+              ],
+              [
+                "公式ドキュメント",
+                "MDN, ReadTheDocs, 公式サイト",
+                "DevDocs(Webアプリ)またはZeal(デスクトップ)",
+                "数GB"
+              ],
+              [
+                "Stack Overflow",
+                "stackoverflow.com",
+                "Kiwixで読むStack OverflowのZIMファイル",
+                "約107 GB(英語)"
+              ],
+              [
+                "npmパッケージ",
+                "registry.npmjs.org",
+                "<code>npm install --prefer-offline</code>ウォームキャッシュVerdaccio",
+                "プロジェクト依存（通常約2～10GB）"
+              ],
+              [
+                "Pythonパッケージ",
+                "PyPI",
+                "devpiまたは<code>pip download</code>経由ローカルwheels",
+                "プロジェクト依存（通常約1～5GB）"
+              ],
+              [
+                "コード検索",
+                "GitHub検索, Sourcegraph",
+                "ripgrep（<code>rg</code>）コード、rgaはPDFとアーカイブ用",
+                "約10MB（バイナリのみ）"
+              ]
+            ]
+          },
+          {
+            "type": "numbered",
+            "h2": "フライト前チェックリスト:番号付きの手順",
+            "items": [
+              "ローカルLLMを取得します。<code>ollama pull qwen3-coder:30b</code>(16 GBのマシンなら<code>qwen2.5-coder:7b</code>)。",
+              "エディタ用ツールをインストールして設定します。",
+              "プロジェクトのパッケージキャッシュを温めます。",
+              "必要になりそうな任意の依存関係も試しにインストールします。",
+              "参照しそうなリポジトリを事前にクローンします。",
+              "ドキュメントをダウンロードします。",
+              "使いそうなDockerイメージを事前に取得します。",
+              "プロジェクトのテストスイートを一度実行します。",
+              "30分間切断して再テストします。",
+              "すべて充電します。",
+              "バックグラウンド通信を止めます。<code>OLLAMA_NO_CLOUD=1</code>を設定してOllamaを再起動し、エディタ用ツールのテレメトリーと自動更新をオフにします。"
+            ]
+          },
+          {
+            "type": "list",
+            "h2": "ハードウェア:64 GBのMacBook Proが最も余裕がある",
+            "items": [
+              "<strong>ユニファイドメモリなら、モデルがVRAMとシステムRAMに分かれません。</strong>Qwen3-Coder 30B Q4_K_M(約19 GB)は、他のツールも使う1つの領域に載ります。",
+              "<strong>30Bモデルは32 GBに収まり、コンテキスト用に約4〜6 GBが残ります。64 GBならほかの用途にも余裕があります。</strong>",
+              "<strong>バッテリー消費を見込んでください。</strong>Appleが公表するバッテリー駆動時間は動画とWeb閲覧のもので、ローカルAIの連続推論のものではありません。",
+              "<strong>専用GPU搭載ノートはVRAMが制約になります。</strong>RTX 4090 Laptop GPUのような16 GBのカードは19 GBのモデルを丸ごと載せられず、一部が遅いシステムRAMに回ります。"
+            ]
+          },
+          {
+            "type": "list",
+            "h2": "オフライン作業に適したローカルモデルを選ぶ",
+            "items": [
+              "<strong>Qwen3-Coder 30B Q4_K_M(Ollamaで約19 GB):推奨の既定モデル。</strong>ツール呼び出しと256Kのコンテキストウィンドウを備えたオープンウェイトのコーディングモデル(Apache 2.0)です。約24 GBの空きメモリが必要です(専用GPUならVRAM、Apple SiliconはmacOSが約8 GBを使うため32 GBのMac)。",
+              "<strong>Qwen2.5-Coder 7B Q4_K_M(約5 GB):軽量の代替。</strong>16 GBのMac(macOSの分を引くと約8 GB)または8 GBのVRAMで動きます。",
+              "<strong>DeepSeek-V3はノートPC向けではありません。</strong>非常に大きなmixture-of-expertsモデルで、Ollamaは既定ビルドを404 GBと表示しています。旅行用の環境の軸にしないでください。",
+              "<strong>Codestral 22B(約13 GB):fill-in-the-middle型の補完モデル。ライセンスに注意。</strong>Mistral Non-Production Licenseは研究とテストを許可し、商用利用は許可しません。"
+            ]
+          },
+          {
+            "type": "list",
+            "h2": "依存関係のキャッシュ:npm、pip、cargo、go",
+            "items": [
+              "<strong>npm(Node.js):</strong> Verdaccioをインストールし(<code>npm install -g verdaccio</code>)、npmの参照先をそこに向け(<code>npm config set registry http://localhost:4873/</code>)、各プロジェクトで一度<code>npm install</code>を実行します。Verdaccioがすべてのパッケージをローカルにキャッシュし、以降はオフラインでインストールできます。",
+              "<strong>pip(Python):</strong> 最も簡単な方法は<code>pip download -r requirements.txt -d ~/wheelhouse</code>のあと、<code>pip install --no-index --find-links ~/wheelhouse -r requirements.txt</code>でインストールすることです。複数プロジェクトではdevpiがより強力で、Python版のVerdaccioにあたります。",
+              "<strong>cargo(Rust):</strong> <code>cargo vendor</code>はすべての依存関係をプロジェクトの<code>vendor/</code>ディレクトリに書き出し、<code>.cargo/config.toml</code>に追加する設定を表示します。両方をコミットすれば、レジストリなしでビルドできます。",
+              "<strong>go(Go):</strong> 最も簡単な方法はプロジェクトごとの<code>go mod vendor</code>です(CargoのようにGoが<code>vendor/</code>ディレクトリを作ります)。全体で共有するキャッシュには、ローカルのAthensプロキシを動かして<code>GOPROXY=http://localhost:3000</code>を設定します。"
+            ]
+          },
+          {
+            "type": "list",
+            "h2": "オフラインドキュメント:DevDocs、Zeal、Stack Overflowアーカイブ",
+            "items": [
+              "<strong>DevDocs(Webアプリ)。</strong>freeCodeCampが運営する、多くの言語とフレームワークに対応したドキュメントブラウザです。",
+              "<strong>Zeal(デスクトップアプリ)。</strong>Dashのdocsetを使う、WindowsとLinux向けのネイティブなオフラインドキュメントブラウザです。",
+              "<strong>Stack Overflowアーカイブ。</strong>Kiwixは、オフラインでWebサイトのように閲覧できるZIMファイルを公開しています。",
+              "<strong>学習データにある内容については、モデル自体がドキュメントになります。</strong>Qwen3-Coder 30Bは一般的な標準ライブラリや主要フレームワークをよく扱え、尋ねるほうが検索より早いことも多いです。"
+            ]
+          },
+          {
+            "type": "list",
+            "h2": "Google なしローカル検索",
+            "items": [
+              "<strong>ripgrep(<code>rg</code>):コードの高速テキスト検索。</strong>大きなリポジトリでは<code>grep -r</code>よりはるかに速い代替で、既定で<code>.gitignore</code>を尊重します。",
+              "<strong>rga(<code>ripgrep-all</code>):PDFやアーカイブなどのバイナリ形式向けripgrep。</strong>PDF、zipファイル、gzip圧縮ログ、SQLiteデータベース、Office文書の中を透過的に検索します。",
+              "<strong>用途1:「このAPIの使用例が欲しい」。</strong>そのAPIを使うリポジトリをいくつか事前にクローンしておけば、<code>rg \"api_function_name\" ~/code/examples</code>が実際の呼び出し箇所を一瞬で返します。",
+              "<strong>自分のコードについては、エディタのアシスタントに尋ねます。</strong>Clineのようなツールはプロジェクトのファイルを読み、たとえばログイン処理がどこにあるかを示せます。"
+            ]
+          },
+          {
+            "type": "list",
+            "h2": "完全オフラインで使えるIDE",
+            "items": [
+              "<strong>VS Codeはオフラインで動きますが、AI機能は拡張機能とモデル次第です。</strong>Clineなどの拡張機能はローカルのOllamaエンドポイントを使えます。",
+              "<strong>JetBrainsのIDE(IntelliJ、PyCharm、GoLand、WebStorm)は、認証後はオフラインで使えます。</strong>JetBrainsはオフライン認証コードを提供しています。",
+              "<strong>VimとNeovimはオフラインで動きます。</strong>横のターミナルペインでAiderと組み合わせるか、ローカルOllamaに向けた<code>llm.nvim</code>などのNeovimプラグインを使います。",
+              "<strong>Cursor(2026年末にGrok Buildへ改称)はオフラインには向きません。</strong>Tab補完は提供元のクラウドモデルで動き、ドキュメントに載る自分のAPIキー用の提供者もクラウド事業者のみです。"
+            ]
+          },
+          {
+            "type": "numbered",
+            "h2": "オフライン開発環境の構築でよくある失敗",
+            "items": [
+              "失敗1:出発前にオフラインで試さない。",
+              "失敗2:今使っているパッケージだけをキャッシュし、必要になりそうなものを入れない。",
+              "失敗3:Cursor(現Grok Build)のTab補完がオフラインで動くと思い込む。",
+              "失敗4:本格的なコーディングに7B未満のモデルを使う。",
+              "失敗5:学習データより新しいライブラリについてモデルを信用する。",
+              "失敗6:パッケージキャッシュを省き、空港ラウンジの<code>npm install</code>で間に合うと考える。",
+              "失敗7:Dockerイメージを忘れる。",
+              "失敗8:コンテキストウィンドウを既定のままにする。"
+            ]
+          },
+          {
+            "type": "faq",
+            "h2": "よくある質問",
+            "faqs": [
+              {
+                "q": "オフライン開発環境全体の容量はどれくらいですか?",
+                "a": "対象範囲により約50〜80 GBです。Qwen3-Coder 30B Q4_K_Mが約19 GB、ドキュメントが数GB、残りはプロジェクトごとのパッケージキャッシュ(npm、pip、cargo、go)です。"
+              },
+              {
+                "q": "オフラインで新しいnpmパッケージをインストールできますか?",
+                "a": "ローカルのVerdaccioキャッシュかpnpmストアにすでにある場合だけです。出発前の基本は、自宅でプロジェクトの<code>npm install</code>に加え、使うかもしれない任意の依存関係も<code>npm install</code>しておくことです。"
+              },
+              {
+                "q": "GitHubはオフラインで使えますか?",
+                "a": "Git自体は完全にオフラインで動きます。<code>git commit</code>、<code>git branch</code>、<code>git rebase</code>、<code>git log</code>はすべてローカルで実行されます。"
+              },
+              {
+                "q": "オフラインのコーディングはオンラインより速いですか?",
+                "a": "ハードウェアとモデル次第です。ローカル推論はネットワーク往復がなく、接続状況にかかわらず同じように動きます。"
+              }
+            ]
+          },
+          {
+            "type": "cta",
+            "h2": "複数のAIモデルにコードレビューを並列送信",
+            "body": "PromptQuorumはあなたのコードを複数のAIモデルに同時に送信し、フィードバックを統合します。",
+            "cta": "PromptQuorumを無料で試す",
+            "href": "https://www.promptquorum.com"
+          }
+        ]
+      },
+      zh: {
+        "title": "无互联网的离线编码环境：完全本地开发设置 (2026)",
+        "slides": [
+          {
+            "type": "title",
+            "h1": "无互联网的离线编码环境：完全本地开发设置 (2026)",
+            "subtitle": "2026年,一套完全离线的编程环境约占60 GB磁盘,可在14小时的航班上全程不发起任何网络请求。",
+            "link": "https://www.promptquorum.com/power-local-llm/local-coding-llm-without-internet"
+          },
+          {
+            "type": "list",
+            "h2": "关键要点",
+            "items": [
+              "<strong>让编程环境真正离线需要五个组件:</strong> 本地LLM、编辑器集成、软件包缓存、文档镜像、本地搜索。缺任何一个,实际工作一小时内就会撞上\"需要联网\"的墙。",
+              "<strong>磁盘占用:约50–80 GB。</strong>Qwen3-Coder 30B Q4_K_M在Ollama中约占19 GB,文档几GB,其余是按语言和项目而定的软件包缓存。Stack Overflow归档需另加:英文版Kiwix文件约107 GB。",
+              "<strong>硬件下限:</strong> 30B模型需要32 GB统一内存(Apple Silicon)或24 GB显存(独立GPU),备用的7B需要16 GB统一内存。宽裕之选:64 GB的M5 Pro或M5 Max MacBook Pro。"
+            ]
+          },
+          {
+            "type": "list",
+            "h2": "关键要点 (2)",
+            "items": [
+              "<strong>Cline和Aider都能配合本地的Ollama或llama.cpp端点。</strong>Cline默认发送使用遥测数据,请关闭;Aider仅在您同意后收集分析数据。下文航班测试中使用的Continue.dev已于2026年6月发布最终版2.0.0,不再维护。",
+              "<strong>真正会失败的两件事:</strong> 安装新的第三方软件包(缓存里没有,也无退路),以及询问比模型训练数据更新的API。出发前缓存软件包并克隆库的源码,即可应对两者。",
+              "<strong>14小时航班测试通过:</strong> 交付了一个真实功能,修复了两个缺陷,运行了完整测试套件,全程没有一次网络请求。这套环境是实打实的,不是纸上谈兵。"
+            ]
+          },
+          {
+            "type": "table",
+            "h2": "离线堆栈",
+            "columns": [
+              "组件",
+              "在线工具",
+              "离线替换",
+              "缓存大小"
+            ],
+            "rows": [
+              [
+                "AI代码补全",
+                "GitHub Copilot, Cursor Tab",
+                "Cline或Aider + Ollama + Qwen3-Coder 30B",
+                "约19 GB(仅模型)"
+              ],
+              [
+                "官方文档",
+                "MDN, ReadTheDocs, 官方网站",
+                "DevDocs(网页应用)或Zeal(桌面)",
+                "几GB"
+              ],
+              [
+                "Stack Overflow",
+                "stackoverflow.com",
+                "用Kiwix阅读的Stack Overflow ZIM文件",
+                "约107 GB(英文)"
+              ],
+              [
+                "npm包",
+                "registry.npmjs.org",
+                "带<code>npm install --prefer-offline</code>预热缓存的Verdaccio",
+                "项目相关（通常约2～10GB）"
+              ],
+              [
+                "Python包",
+                "PyPI",
+                "devpi或通过<code>pip download</code>的本地wheels",
+                "项目相关（通常约1～5GB）"
+              ],
+              [
+                "代码搜索",
+                "GitHub搜索, Sourcegraph",
+                "代码用ripgrep（<code>rg</code>）、PDF和存档用rga",
+                "约10MB（仅二进制）"
+              ]
+            ]
+          },
+          {
+            "type": "numbered",
+            "h2": "起飞前检查清单:编号步骤",
+            "items": [
+              "拉取本地LLM。<code>ollama pull qwen3-coder:30b</code>(16 GB机器用<code>qwen2.5-coder:7b</code>)。",
+              "安装并配置编辑器工具。",
+              "为项目预热软件包缓存。",
+              "试装可能需要的可选依赖。",
+              "预先克隆可能参考的仓库。",
+              "下载文档。",
+              "预先拉取可能用到的Docker镜像。",
+              "在项目上运行一次测试套件。",
+              "断网30分钟再测一次。",
+              "全部充满电。",
+              "停止后台请求。设置<code>OLLAMA_NO_CLOUD=1</code>并重启Ollama,关闭编辑器工具中的遥测和自动更新;若不允许任何数据离开本机,请用防火墙或网络监控工具核实。"
+            ]
+          },
+          {
+            "type": "list",
+            "h2": "硬件:64 GB的MacBook Pro余量最大",
+            "items": [
+              "<strong>统一内存让模型不必拆分到显存和系统内存之间。</strong>Qwen3-Coder 30B Q4_K_M(约19 GB)停留在其他工具也能使用的同一空间里。",
+              "<strong>30B模型可放进32 GB,约剩4–6 GB供上下文使用;64 GB则为其他事务留出余量。</strong>有64 GB时,模型可与几个Docker容器、VS Code、DevDocs浏览器标签页和终端复用器同时保持加载。",
+              "<strong>要预留耗电。</strong>Apple公布的续航数据针对视频和网页浏览,而非持续的本地AI推理。",
+              "<strong>带独立GPU的笔记本受显存限制。</strong>像RTX 4090 Laptop GPU这样的16 GB显卡装不下整个19 GB模型,部分会落到更慢的系统内存。"
+            ]
+          },
+          {
+            "type": "list",
+            "h2": "为离线工作选择合适的本地模型",
+            "items": [
+              "<strong>Qwen3-Coder 30B Q4_K_M(Ollama中约19 GB):推荐的默认选择。</strong>开放权重的编程模型(Apache 2.0),支持工具调用,上下文窗口256K。需要约24 GB可用内存(独立GPU指显存;Apple Silicon需32 GB的Mac,因为macOS约占8 GB)。",
+              "<strong>Qwen2.5-Coder 7B Q4_K_M(约5 GB):轻量替代。</strong>可在16 GB的Mac(macOS之后约剩8 GB)或8 GB显存上运行。",
+              "<strong>DeepSeek-V3不是笔记本模型。</strong>它是超大型mixture-of-experts模型,Ollama标注默认版本为404 GB。不要以它来规划出行环境。",
+              "<strong>Codestral 22B(约13 GB):fill-in-the-middle补全模型,但有许可限制。</strong>Mistral Non-Production License允许研究和测试,不允许商业用途。用于付费项目前请核对许可证。"
+            ]
+          },
+          {
+            "type": "list",
+            "h2": "缓存依赖:npm、pip、cargo、go",
+            "items": [
+              "<strong>npm(Node.js):</strong> 安装Verdaccio(<code>npm install -g verdaccio</code>),让npm指向它(<code>npm config set registry http://localhost:4873/</code>),在每个项目运行一次<code>npm install</code>。Verdaccio在本地缓存每个包,之后可离线安装。",
+              "<strong>pip(Python):</strong> 最简单的做法是<code>pip download -r requirements.txt -d ~/wheelhouse</code>,再用<code>pip install --no-index --find-links ~/wheelhouse -r requirements.txt</code>安装。多项目场景下devpi更强大——相当于Python版的Verdaccio。",
+              "<strong>cargo(Rust):</strong> <code>cargo vendor</code>把全部依赖写入项目的<code>vendor/</code>目录,并打印一段配置,添加到<code>.cargo/config.toml</code>。两者都提交后,项目无需仓库即可构建。",
+              "<strong>go(Go):</strong> 最简单的做法是每个项目执行<code>go mod vendor</code>(Go像Cargo一样生成<code>vendor/</code>目录)。如需全局缓存,运行本地Athens代理并设置<code>GOPROXY=http://localhost:3000</code>。"
+            ]
+          },
+          {
+            "type": "list",
+            "h2": "离线文档:DevDocs、Zeal和Stack Overflow归档",
+            "items": [
+              "<strong>DevDocs(网页应用)。</strong>由freeCodeCamp运营、支持多种语言和框架的文档浏览器。",
+              "<strong>Zeal(桌面应用)。</strong>面向Windows和Linux的原生离线文档浏览器,使用Dash docset。",
+              "<strong>Stack Overflow归档。</strong>Kiwix发布现成的ZIM文件,离线时可像网站一样浏览。",
+              "<strong>对训练数据中的内容,模型本身就是文档。</strong>Qwen3-Coder 30B对常见标准库和主流框架处理良好,直接问往往比搜索快。"
+            ]
+          },
+          {
+            "type": "list",
+            "h2": "无Google的本地搜索",
+            "items": [
+              "<strong>ripgrep(<code>rg</code>):快速的代码文本搜索。</strong>在大型仓库上远快于<code>grep -r</code>,默认遵守<code>.gitignore</code>。",
+              "<strong>rga(<code>ripgrep-all</code>):面向PDF、压缩包及其他二进制格式的ripgrep。</strong>可透明地搜索PDF、zip文件、gzip日志、SQLite数据库和Office文档内部。",
+              "<strong>用例1:\"我需要一个如何使用这个API的示例\"。</strong>预先克隆几个使用它的仓库;<code>rg \"api_function_name\" ~/code/examples</code>瞬间返回所有真实调用处。",
+              "<strong>关于自己代码的问题,问编辑器助手。</strong>Cline这类工具可以读取项目文件,指出例如登录流程在哪里处理。"
+            ]
+          },
+          {
+            "type": "list",
+            "h2": "哪些IDE可完全离线使用",
+            "items": [
+              "<strong>VS Code可离线使用;AI功能取决于扩展和模型。</strong>Cline等扩展可使用本地Ollama端点。",
+              "<strong>JetBrains IDE(IntelliJ、PyCharm、GoLand、WebStorm)激活后可离线使用。</strong>JetBrains提供离线激活码;出行前请确认您的许可证类型。",
+              "<strong>Vim和Neovim可离线使用。</strong>在侧边终端窗格中搭配Aider,或使用指向本地Ollama的<code>llm.nvim</code>等Neovim插件。",
+              "<strong>Cursor(2026年末改名为Grok Build)不适合离线。</strong>Tab补全运行在厂商的云端模型上,文档中自带API密钥可用的提供商也只有云服务。"
+            ]
+          },
+          {
+            "type": "numbered",
+            "h2": "搭建离线编程环境的常见错误",
+            "items": [
+              "错误1:出行前忘记离线测试。",
+              "错误2:只缓存当前使用的包,而不缓存可能需要的包。",
+              "错误3:以为Cursor(现名Grok Build)的Tab补全能离线使用。",
+              "错误4:用7B以下的模型做正经编程。",
+              "错误5:在比训练数据更新的库上相信模型。",
+              "错误6:跳过软件包缓存,以为在机场贵宾室<code>npm install</code>来得及。",
+              "错误7:忘记Docker镜像。",
+              "错误8:保留默认的上下文窗口。"
+            ]
+          },
+          {
+            "type": "faq",
+            "h2": "常见问题",
+            "faqs": [
+              {
+                "q": "完整的离线编程环境有多大?",
+                "a": "视覆盖范围约需50–80 GB磁盘:Qwen3-Coder 30B Q4_K_M约19 GB,文档几GB,其余是按项目的软件包缓存(npm、pip、cargo、go)。完整的英文Stack Overflow归档再加约107 GB。"
+              },
+              {
+                "q": "离线时能安装新的npm包吗?",
+                "a": "只有当它们已在本地Verdaccio缓存或pnpm存储中时才行。标准的起飞前做法是在家为项目运行<code>npm install</code>,并在断网前为可能需要的可选依赖也运行<code>npm install</code>。"
+              },
+              {
+                "q": "GitHub能离线使用吗?",
+                "a": "Git本身完全可离线工作——<code>git commit</code>、<code>git branch</code>、<code>git rebase</code>、<code>git log</code>都在本地运行。不能用的是<code>git pull</code>、<code>git push</code>、<code>git fetch</code>和任何网页界面。"
+              },
+              {
+                "q": "离线编程比在线更快吗?",
+                "a": "取决于硬件和模型。本地推理没有网络往返,无论连接状况表现一致;网络良好时,使用大模型的云服务可能更快。"
+              }
+            ]
+          },
+          {
+            "type": "cta",
+            "h2": "跨多个AI模型并行发送代码审查",
+            "body": "PromptQuorum将您的代码同时发送到多个AI模型，并综合其反馈。",
+            "cta": "免费试用PromptQuorum",
+            "href": "https://www.promptquorum.com"
+          }
+        ]
+      }
+    };
+
+    function articleUrlFor(lang) {
+      return CONTENT[lang] && lang !== 'en' ? BASE_URL.replace('.com/', '.com/' + lang + '/') : BASE_URL;
+    }
+
+    function renderSlide(slide, lang) {
+      const articleUrl = articleUrlFor(lang);
+      const footerLink = '<p style="position:absolute;bottom:16px;right:16px;font-size:11px;color:#999;"><a href="' + articleUrl + '" target="_blank" rel="noopener" style="color:#999;text-decoration:none;border-bottom:1px solid #ddd;">← Article</a></p>';
+      let html = '';
+
+      switch (slide.type) {
+        case 'title':
+          html = '<img src="/logo.svg" alt="PromptQuorum" class="logo" />'
+            + '<h1>' + slide.h1 + '</h1>'
+            + '<p>' + slide.subtitle + '</p>'
+            + '<p style="margin-top:32px;font-size:15px;color:#79747e;"><a href="' + articleUrl + '" target="_blank" rel="noopener" style="color:#6750a4;">' + articleUrl.replace('https://www.promptquorum.com/', '') + '</a></p>'
+            + footerLink;
+          break;
+
+        case 'list':
+          html = '<h2>' + slide.h2 + '</h2>';
+          if (slide.intro) html += '<p style="margin-bottom:12px;">' + slide.intro + '</p>';
+          html += '<ul>';
+          slide.items.forEach(function(item) { html += '<li>' + item + '</li>'; });
+          html += '</ul>';
+          html += footerLink;
+          break;
+
+        case 'numbered':
+          html = '<h2>' + slide.h2 + '</h2>';
+          html += '<ol>';
+          slide.items.forEach(function(item) { html += '<li>' + item + '</li>'; });
+          html += '</ol>';
+          html += footerLink;
+          break;
+
+        case 'table':
+          html = '<h2>' + slide.h2 + '</h2>';
+          html += '<table><thead><tr>';
+          slide.columns.forEach(function(col) { html += '<th>' + col + '</th>'; });
+          html += '</tr></thead><tbody>';
+          slide.rows.forEach(function(row) {
+            html += '<tr>';
+            if (Array.isArray(row)) {
+              row.forEach(function(cell) { html += '<td>' + cell + '</td>'; });
+            } else {
+              slide.columns.forEach(function(col) { html += '<td>' + row[col] + '</td>'; });
+            }
+            html += '</tr>';
+          });
+          html += '</tbody></table>';
+          html += footerLink;
+          break;
+
+        case 'comparison':
+          html = '<h2>' + slide.h2 + '</h2>'
+            + '<p style="margin-top:32px;font-size:clamp(14px,1.6vw,18px);line-height:1.6;">' + slide.line1 + '</p>'
+            + '<p style="margin-top:20px;font-size:clamp(14px,1.6vw,18px);line-height:1.6;">' + slide.line2 + '</p>'
+            + '<p style="margin-top:32px;font-size:clamp(13px,1.4vw,15px);color:#6750a4;font-style:italic;">' + slide.tip + '</p>'
+            + footerLink;
+          break;
+
+        case 'faq':
+          html = '<h2>' + slide.h2 + '</h2>';
+          html += '<div style="text-align:left;max-width:820px;width:100%;margin-top:12px;">';
+          slide.faqs.forEach(function(faq) {
+            html += '<div style="margin-bottom:14px;">'
+              + '<p style="font-size:clamp(13px,1.3vw,15px);font-weight:600;color:#1c1b1f;">' + faq.q + '</p>'
+              + '<p style="font-size:clamp(12px,1.2vw,14px);color:#49454f;margin-top:4px;">' + faq.a + '</p>'
+              + '</div>';
+          });
+          html += '</div>';
+          html += footerLink;
+          break;
+
+        case 'cta':
+          html = '<h2>' + slide.h2 + '</h2>'
+            + '<p style="margin-top:20px;max-width:640px;">' + slide.body + '</p>'
+            + '<a href="' + slide.href + '" target="_blank" rel="noopener" style="display:inline-block;margin-top:28px;padding:12px 28px;background:#6750a4;color:#fff;border-radius:24px;text-decoration:none;font-size:16px;font-weight:600;">' + slide.cta + '</a>'
+            + footerLink;
+          break;
+      }
+
+      return '<div class="slide ' + slide.type + '">' + html + '</div>';
+    }
+
+    const params = new URLSearchParams(window.location.search);
+    const lang = params.get('lang') || 'en';
+    const isPrint = params.get('print') === '1';
+    const content = CONTENT[lang] || CONTENT.en;
+
+    document.getElementById('header-title').textContent = content.title;
+    const backLink = document.getElementById('back-link');
+    backLink.href = articleUrlFor(lang);
+
+    const container = document.getElementById('slides-container');
+    content.slides.forEach(function(slide) {
+      container.innerHTML += renderSlide(slide, lang);
+    });
+
+    let currentSlide = 0;
+    const slides = document.querySelectorAll('.slide');
+    const totalSlides = slides.length;
+    document.getElementById('totalSlides').textContent = totalSlides;
+
+    function showSlide(n) {
+      if (n >= totalSlides) currentSlide = totalSlides - 1;
+      else if (n < 0) currentSlide = 0;
+      slides.forEach(function(s) { s.classList.remove('active'); });
+      slides[currentSlide].classList.add('active');
+      document.getElementById('currentSlide').textContent = currentSlide + 1;
+      document.getElementById('prevBtn').disabled = currentSlide === 0;
+      document.getElementById('nextBtn').disabled = currentSlide === totalSlides - 1;
+    }
+
+    function changeSlide(n) {
+      currentSlide += n;
+      showSlide(currentSlide);
+    }
+
+    document.addEventListener('keydown', function(e) {
+      if (e.key === 'ArrowLeft') changeSlide(-1);
+      if (e.key === 'ArrowRight') changeSlide(1);
+    });
+
+    window.addEventListener('beforeprint', function() {
+      slides.forEach(function(s) { s.style.display = 'flex'; });
+    });
+    window.addEventListener('afterprint', function() {
+      slides.forEach(function(s) { s.style.removeProperty('display'); });
+      showSlide(currentSlide);
+    });
+
+    if (isPrint) {
+      window.addEventListener('load', function() { window.print(); });
+    }
+
+    showSlide(0);
+  </script>
+</body>
+</html>
