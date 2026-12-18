@@ -109340,5 +109340,90 @@
       "period": "28 days to 2026-12-18 (en)"
     },
     "deployedAt": null
+  },
+  {
+    "id": "c2a55ee0-2bb6-4399-a13a-3af86ff2c395",
+    "slug": "/balcony-solar/balcony-solar-not-producing-power-fixes",
+    "date": "2026-12-18T12:58:25.963Z",
+    "fields": [
+      {
+        "field": "en.metaDescription",
+        "old": "Balcony solar not producing power? Step-by-step fixes in the order to check them: connection, shade, inverter status, outlet, grid shutdowns and limits.",
+        "new": "Balcony solar not producing power? Safe fixes in order: cables, shade, inverter light codes, socket and breaker, grid shutdowns, power limits and app."
+      },
+      {
+        "field": "de.title",
+        "old": "Balkonkraftwerk erzeugt keinen Strom? Häufige Ursachen und Lösungen",
+        "new": "Balkonkraftwerk liefert keinen Strom? Probleme und Lösungen"
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "Balkonkraftwerk funktioniert nicht? Anleitung zur Diagnose",
+        "new": "Balkonkraftwerk funktioniert nicht mehr? Ursachen & Hilfe"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Balkonkraftwerk erzeugt keinen Strom? Lösungen in der richtigen Prüfreihenfolge: Verbindung, Schatten, Wechselrichter, Steckdose, Netzabschaltung.",
+        "new": "Balkonkraftwerk liefert keinen Strom? Sicher prüfen: Kabel, Schatten, Wechselrichter-LED, Steckdose, Sicherung, Netzabschaltung, Drosselung und App."
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "¿Tu energía solar de balcón no genera energía? Soluciones paso a paso, en orden: conexión, sombra, inversor, toma, cortes de red y límites de potencia.",
+        "new": "¿Tu solar de balcón no produce? Revisa con seguridad: cables, sombras, luces del inversor, enchufe e interruptor, cortes de red, límites y la app."
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Energia solar de varanda não está gerando? Soluções passo a passo na ordem certa: conexão, sombra, status do inversor, tomada, quedas da rede e limites.",
+        "new": "Solar de varanda sem gerar? Verifique com segurança: cabos, sombra, luzes do inversor, tomada e disjuntor, queda da rede, limites de potência e app."
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "الطاقة الشمسية للشرفة لا تولّد طاقة؟ حلول خطوة بخطوة بترتيب الفحص: الاتصال، الظل، حالة الـ inverter، المقبس، انقطاعات الشبكة وحدود الإنتاج.",
+        "new": "منظومة الشرفة لا تنتج الكهرباء؟ افحص بأمان وبالترتيب: الكابلات والظل وأضواء العاكس والمقبس والقاطع وانقطاع الشبكة وتحديد القدرة والتطبيق."
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "バルコニー太陽光発電が発電しない時のトラブル対処ガイド",
+        "new": "ベランダ太陽光が発電しない原因と不具合の対処法まとめ"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "バルコニー太陽光発電が発電しない場合の対処法を、確認すべき順に解説します。接続、日陰、インバーターの状態、コンセント、停電時の自動停止や出力制限まで確認できます。",
+        "new": "ベランダ太陽光が発電しない原因と不具合の対処法。配線、日陰、インバーターのランプ表示、コンセントとブレーカー、系統停止、出力制限、アプリを安全に順番に確認する方法と、電気工事士に依頼すべきケースを解説します。"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "阳台光伏不发电？这份分步指南按实际检查顺序，逐一排查连接、遮挡、逆变器状态、插座，以及电网关断与功率限制等常见原因，帮你尽快找到问题所在。",
+        "new": "阳台光伏不发电？按顺序安全排查：线缆、遮挡、逆变器指示灯、插座与断路器、电网停机、功率限制和 App，并说明各类指示灯的含义，以及哪些情况需要联系持证电工处理。"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Le solaire de balcon ne produit plus d\\'électricité ? Solutions pas à pas, dans l\\'ordre : connexion, ombrage, onduleur, prise, coupures réseau et limites.",
+        "new": "Solaire de balcon sans production ? Vérifiez en sécurité : câbles, ombre, voyants de l\\'onduleur, prise, disjoncteur, coupure réseau, limites et appli."
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "베란다 태양광 작동 안 됨 문제 해결 가이드",
+        "new": "베란다 태양광 발전 안 됨? 원인과 안전한 문제 해결 가이드"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "베란다 태양광이 발전하지 않나요? 연결, 그늘, 인버터 상태, 콘센트, 계통 정전 차단과 출력 제한까지 확인할 순서대로 안내합니다.",
+        "new": "베란다 태양광이 발전하지 않습니까? 케이블, 그늘, 인버터 표시등, 콘센트와 차단기, 계통 정지, 출력 제한, 앱을 안전하게 순서대로 확인하고 전기 기술자를 불러야 하는 경우를 안내합니다."
+      }
+    ],
+    "reason": "Full refresh: electrical safety section, inverter light codes, verified manuals, 9 locales",
+    "queries": [
+      "balkonkraftwerk funktioniert nicht mehr",
+      "balkonkraftwerk liefert keinen strom"
+    ],
+    "baseline": {
+      "position": 6.43,
+      "impressions": 663,
+      "clicks": 9,
+      "ctr": 0.013574660633484163,
+      "period": "28 days to 2026-12-18 (de)"
+    },
+    "deployedAt": null
   }
 ]
