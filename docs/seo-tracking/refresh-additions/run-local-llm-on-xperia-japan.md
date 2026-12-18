@@ -1,0 +1,989 @@
+# run-local-llm-on-xperia-japan
+
+## 2026-12-18 removed or replaced lines (one per line; number, locale, start of old text, reason)
+
+- 1 [en] "Local LLM on Xperia Japan 2026 | Prompt Bites | PromptQuorum" - Old seoTitle with "Japan" and site-name filler; replaced by a title naming the RAM question, within the length budget.
+- 2 [en] "Xperia 1 VIII (16 GB) and Xperia 1 VI (12 GB) handle Phi-4 Q" - Old meta description: claimed Phi-4 Q4 runs on 12 GB phones and capped 6 GB at TinyLlama; Phi-4 Q4 is a 9.05 GB file and the caps were unsupported.
+- 3 [en] "Yes. The Xperia 1 VIII (16 GB RAM, Snapdragon 8 Elite Gen 5," - Old lead: claimed Phi-4 Q4 and Qwen3-8B Q4 run together on the 1 VIII (about 14 GB of files) and required MLC Chat; unsupported.
+- 4 [en] "Yes — the Xperia 1 VIII (16 GB RAM, Snapdragon 8 Elite Gen 5" - Old quick answer: same two-models-at-once and MLC Chat claims; replaced by the RAM-tier answer.
+- 5 [en] "Xperia 1 VIII: 16 GB RAM — runs Phi-4 Q4, Rinna 3.6B, Qwen3-" - Old bullet for 1 VIII: asserts 16 GB only (Sony lists 12 GB and 16 GB versions) and three large models; replaced.
+- 6 [en] "Xperia 1 VI: 12 GB RAM — runs Phi-4 Q4, Rinna 3.6B, Qwen3-4B" - Old RAM bullet: model lists were unsupported per device; replaced by RAM-tier bullets labelled as estimates.
+- 7 [en] "Xperia 5 V: 8 GB RAM — runs Rinna 3.6B and Gemma 2B Q4" - Old RAM bullet: model lists were unsupported per device; replaced by RAM-tier bullets labelled as estimates.
+- 8 [en] "Xperia 10 VI: 6 GB RAM — TinyLlama and Gemma 2B only" - Old RAM bullet: model lists were unsupported per device; replaced by RAM-tier bullets labelled as estimates.
+- 9 [en] "Sony does not include Galaxy AI-style features — local LLM v" - Claim that Sony offers no Galaxy AI style features; Sony lists Xperia Intelligence on its AI page, so the claim was wrong.
+- 10 [en,de] "Kann man auf einem Xperia ein lokales LLM ausführen?" - Still present unchanged in the file.
+- 11 [en] "Ja — das Xperia 1 VI (12 GB RAM, Snapdragon 8 Gen 3) kann Ri" - Line from the unused de/fr/ja/zh sub-keys inside the EN quickAnswerTop (never rendered for those locales); dead stale copy removed, or the same text kept in the locale block.
+- 12 [en,de] "Xperia 1 VI: 12 GB RAM — läuft Phi-4 Q4, Rinna 3.6B, Qwen3-4" - Line from the unused de/fr/ja/zh sub-keys inside the EN quickAnswerTop (never rendered for those locales); dead stale copy removed, or the same text kept in the locale block.
+- 13 [en,de] "Xperia 5 V: 8 GB RAM — läuft Rinna 3.6B und Gemma 2B Q4" - Line from the unused de/fr/ja/zh sub-keys inside the EN quickAnswerTop (never rendered for those locales); dead stale copy removed, or the same text kept in the locale block.
+- 14 [en,de] "Xperia 10 VI: 6 GB RAM — nur TinyLlama und Gemma 2B" - Line from the unused de/fr/ja/zh sub-keys inside the EN quickAnswerTop (never rendered for those locales); dead stale copy removed, or the same text kept in the locale block.
+- 15 [en,de] "Sony enthält keine Galaxy-AI-ähnlichen Funktionen — lokale L" - Line from the unused de/fr/ja/zh sub-keys inside the EN quickAnswerTop (never rendered for those locales); dead stale copy removed, or the same text kept in the locale block.
+- 16 [en,fr] "Peut-on exécuter un LLM local sur un Xperia ?" - Still present unchanged in the file.
+- 17 [en] "Oui — le Xperia 1 VI (12 Go de RAM, Snapdragon 8 Gen 3) exéc" - Line from the unused de/fr/ja/zh sub-keys inside the EN quickAnswerTop (never rendered for those locales); dead stale copy removed, or the same text kept in the locale block.
+- 18 [en,fr] "Xperia 1 VI : 12 Go de RAM — exécute Phi-4 Q4, Rinna 3.6B, Q" - Line from the unused de/fr/ja/zh sub-keys inside the EN quickAnswerTop (never rendered for those locales); dead stale copy removed, or the same text kept in the locale block.
+- 19 [en,fr] "Xperia 5 V : 8 Go de RAM — exécute Rinna 3.6B et Gemma 2B Q4" - Line from the unused de/fr/ja/zh sub-keys inside the EN quickAnswerTop (never rendered for those locales); dead stale copy removed, or the same text kept in the locale block.
+- 20 [en,fr] "Xperia 10 VI : 6 Go de RAM — TinyLlama et Gemma 2B uniquemen" - Line from the unused de/fr/ja/zh sub-keys inside the EN quickAnswerTop (never rendered for those locales); dead stale copy removed, or the same text kept in the locale block.
+- 21 [en,fr] "Sony n\'inclut pas de fonctionnalités type Galaxy AI — un LL" - Line from the unused de/fr/ja/zh sub-keys inside the EN quickAnswerTop (never rendered for those locales); dead stale copy removed, or the same text kept in the locale block.
+- 22 [en] "はい — Xperia 1 VI（12 GB RAM、Snapdragon 8 Gen 3）はMLC Chat経由でRi" - Line from the unused de/fr/ja/zh sub-keys inside the EN quickAnswerTop (never rendered for those locales); dead stale copy removed, or the same text kept in the locale block.
+- 23 [en,ja] "Xperia 1 VI：12 GB RAM — Phi-4 Q4、Rinna 3.6B、Qwen3-4Bが動作" - Line from the unused de/fr/ja/zh sub-keys inside the EN quickAnswerTop (never rendered for those locales); dead stale copy removed, or the same text kept in the locale block.
+- 24 [en,ja] "Xperia 5 V：8 GB RAM — Rinna 3.6BとGemma 2B Q4に対応" - Line from the unused de/fr/ja/zh sub-keys inside the EN quickAnswerTop (never rendered for those locales); dead stale copy removed, or the same text kept in the locale block.
+- 25 [en,ja] "Xperia 10 VI：6 GB RAM — TinyLlamaとGemma 2Bのみ" - Line from the unused de/fr/ja/zh sub-keys inside the EN quickAnswerTop (never rendered for those locales); dead stale copy removed, or the same text kept in the locale block.
+- 26 [en,ja] "SonyはGalaxy AIのような機能を搭載していない — MLC Chat経由のローカルLLMがその代替となる" - Line from the unused de/fr/ja/zh sub-keys inside the EN quickAnswerTop (never rendered for those locales); dead stale copy removed, or the same text kept in the locale block.
+- 27 [en] "可以——Xperia 1 VI（12 GB内存，Snapdragon 8 Gen 3）可通过MLC Chat运行Rinn" - Line from the unused de/fr/ja/zh sub-keys inside the EN quickAnswerTop (never rendered for those locales); dead stale copy removed, or the same text kept in the locale block.
+- 28 [en,zh] "Xperia 1 VI：12 GB内存——可运行Phi-4 Q4、Rinna 3.6B、Qwen3-4B" - Line from the unused de/fr/ja/zh sub-keys inside the EN quickAnswerTop (never rendered for those locales); dead stale copy removed, or the same text kept in the locale block.
+- 29 [en,zh] "Xperia 5 V：8 GB内存——可运行Rinna 3.6B和Gemma 2B Q4" - Line from the unused de/fr/ja/zh sub-keys inside the EN quickAnswerTop (never rendered for those locales); dead stale copy removed, or the same text kept in the locale block.
+- 30 [en,zh] "Xperia 10 VI：6 GB内存——仅限TinyLlama和Gemma 2B" - Line from the unused de/fr/ja/zh sub-keys inside the EN quickAnswerTop (never rendered for those locales); dead stale copy removed, or the same text kept in the locale block.
+- 31 [en,zh] "Sony不包含Galaxy AI类功能——通过MLC Chat运行本地LLM填补了这一空缺" - Line from the unused de/fr/ja/zh sub-keys inside the EN quickAnswerTop (never rendered for those locales); dead stale copy removed, or the same text kept in the locale block.
+- 32 [en] "Xperia 1 VIII (16 GB RAM, Snapdragon 8 Elite Gen 5, released" - Takeaway: 1 VIII "top pick" for two models at once; unsupported.
+- 33 [en] "Xperia 1 VI (12 GB RAM, Snapdragon 8 Gen 3) remains capable " - Takeaway: 1 VI 7B+ with Phi-4 Q4 (9.05 GB file) on 12 GB; unsupported.
+- 34 [en] "Xperia 5 V (8 GB RAM) handles 3B models including Rinna 3.6B" - Takeaway: 5 V runs 3B models "without issues"; untested assurance, replaced by estimate.
+- 35 [en] "Xperia 10 VI (6 GB RAM) is limited to sub-2B models — TinyLl" - Takeaway: hard ceiling of TinyLlama/Gemma 2B on 10 VI; TinyLlama is English-only and the ceiling was unsupported.
+- 36 [en] "Sony does not ship on-device AI features on any current mode" - Takeaway: Sony ships no on-device AI, and MLC Chat from Google Play; both wrong (MLC Chat is not on Google Play).
+- 37 [en] "Battery drain is approximately 15% per hour with screen on d" - Takeaway: 15 percent per hour battery figure had no source; replaced by qualitative heat and battery advice.
+- 38 [en] "Xperia Model Compatibility" - Old table section heading; replaced by "Xperia RAM and Chip by Model".
+- 39 [en] "<strong>Four current Xperia models support local LLM inferen" - Intro: "four current models" was wrong (also 10 VIII, 10 VII, 1 VII) and claimed no Sony on-device AI and absolute offline privacy.
+- 40 [en] "The Xperia 1 VIII, released June 2026 with a Snapdragon 8 El" - Device paragraph: unsupported "comfortable headroom", "run reliably" and crash predictions; specs now from Sony and model sizes from Hugging Face.
+- 41 [en] "Use Xperia 1 VIII or Xperia 1 VI for 7B+ models; use Xperia " - One-sentence snippet: 7B+ advice on 12 GB phones unsupported; replaced by RAM-tier sentence.
+- 42 [en] "For app setup instructions, see our <a href="/prompt-bites/b" - Internal link sentence; rewritten, same target kept in the locale version.
+- 43 [en] "The Xperia 1 VIII (16 GB RAM, Snapdragon 8 Elite Gen 5) is t" - Old one-sentence snippet: two models at once on 1 VIII; unsupported.
+- 44 [en] "A local LLM is an AI model that runs directly on the phone\'" - Plain-terms snippet: said no internet is needed at all and required MLC Chat; downloads need internet.
+- 45 [en,de,fr,pt,es,ko] "Phi-4 Q4, Rinna 3.6B, Qwen3-4B, Qwen3-8B Q4" - Table cell listing Phi-4 Q4 and Qwen3-8B on 1 VIII; replaced by one starting model per row.
+- 46 [en,de,ja,pt,es,zh,ar,ko] "12 GB / Snapdragon 8 Gen 3" - Table cell "12 GB / Snapdragon 8 Gen 3"; new cell carries 12 or 16 GB per Sony.
+- 47 [en,de,fr,pt,es,ko] "Phi-4 Q4, Rinna 3.6B, Qwen3-4B" - Table cell listing Phi-4 Q4 on 12 GB; unsupported.
+- 48 [en] "TinyLlama 1.1B, Gemma 2B only" - Table cell limiting 10 VI to TinyLlama and Gemma 2B; replaced.
+- 49 [en] "<strong>Installing a local LLM on an Xperia takes three step" - Setup intro: "under 30 minutes" and "no special settings" unsupported.
+- 50 [en] "Step 1: Install MLC Chat or PocketPal AI from Google Play (G" - Step 1: said MLC Chat is on Google Play and claimed speed comparison; MLC Chat is an APK, comparison unsupported.
+- 51 [en] "Step 2: Download your model over Wi-Fi. Model download sizes" - Step 2: model size list (Phi-4 about 8 GB was wrong, 9.05 GB) and RAM claims; sizes now in the verified table. Wi-Fi advice kept.
+- 52 [en] "Step 3: Switch your keyboard to Japanese input. Gboard with " - Step 3 keyboard: kept as step 4; dropped the claim that the model always replies in Japanese.
+- 53 [en] "Battery note: expect approximately 15% battery drain per hou" - Battery note: unsourced 15 percent figure and AI-core throttling claim; heat, battery and airplane-mode advice kept qualitatively.
+- 54 [en] "Sony Xperia AI Agent (currently in beta) connects to cloud A" - Privacy paragraph: claimed an "Xperia AI Agent" beta not found on any Sony page and that nothing ever leaves the device; replaced by the Sony AI page, developer privacy statement and APPI note.
+- 55 [en] "Should I get the Xperia 1 VIII or the Xperia 1 VI for local " - Old FAQ question (1 VIII versus 1 VI); replaced by "Which Xperia is best" covering all 16 GB and 12 GB models.
+- 56 [en] "The Xperia 1 VIII (16 GB RAM, Snapdragon 8 Elite Gen 5, rele" - Old answer: advised the 1 VIII for running Phi-4 and Qwen3-8B together; unsupported. The "no need to upgrade from 12 GB" point is kept.
+- 57 [en] "Does local LLM work on the Xperia 10 VI?" - Old FAQ question on the 10 VI; replaced by one covering 10 VI and 10 V.
+- 58 [en] "TinyLlama 1.1B and Gemma 2B Q4 only. The Xperia 10 VI has 6 " - Old answer: "TinyLlama and Gemma only" and certain crashes; replaced by a hedged 1-2B recommendation.
+- 59 [en] "How much storage does a model need on Xperia?" - Old storage question; reworded to the model-size question.
+- 60 [en] "Rinna 3.6B Q4 requires approximately 2 GB of storage. Phi-4 " - Old answer: Phi-4 "about 8 GB" was wrong (9.05 GB) and 64/128 GB advice was unsupported; replaced by verified file sizes.
+- 61 [en] "How much battery does running an LLM drain on Xperia?" - Old battery question; replaced by the heat and drain question.
+- 62 [en] "Approximately 15% battery per hour with screen on during con" - Old answer: 15 percent per hour and 2-4 percent airplane-mode saving had no source; qualitative advice kept.
+- 63 [en] "Does it work offline on Xperia?" - Old offline question; reworded.
+- 64 [en] "Yes — fully offline after the initial model download. MLC Ch" - Old answer: "fully offline" and "no data leaves your phone" absolute wording; replaced by what works offline and what uses the network.
+- 65 [en] "What is the difference between Sony Xperia AI Agent and a lo" - FAQ question about a Sony "Xperia AI Agent", a product not found on any Sony page; removed.
+- 66 [en] "Sony Xperia AI Agent (beta) routes requests through cloud AI" - FAQ answer describing the unverified "Xperia AI Agent" and absolute "data never leaves" privacy wording; removed.
+- 67 [de] "LLM auf Xperia Japan 2026 | Prompt Bites | PromptQuorum" - Old seoTitle with "Japan" and site-name filler; replaced by a title naming the RAM question, within the length budget.
+- 68 [de] "Xperia 1 VIII (16 GB) und Xperia 1 VI (12 GB): Phi-4 Q4 + Ri" - Old meta description: claimed Phi-4 Q4 runs on 12 GB phones and capped 6 GB at TinyLlama; Phi-4 Q4 is a 9.05 GB file and the caps were unsupported.
+- 69 [de] "Ja. Das Xperia 1 VIII (16 GB RAM, Snapdragon 8 Elite Gen 5, " - Old lead: claimed Phi-4 Q4 and Qwen3-8B Q4 run together on the 1 VIII (about 14 GB of files) and required MLC Chat; unsupported.
+- 70 [de] "Ja — das Xperia 1 VIII (16 GB RAM, Snapdragon 8 Elite Gen 5)" - Old quick answer: same two-models-at-once and MLC Chat claims; replaced by the RAM-tier answer.
+- 71 [de] "Xperia 1 VIII: 16 GB RAM — läuft Phi-4 Q4, Rinna 3.6B, Qwen3" - Old bullet for 1 VIII: asserts 16 GB only (Sony lists 12 GB and 16 GB versions) and three large models; replaced.
+- 72 [en,de] "Xperia 1 VI: 12 GB RAM — läuft Phi-4 Q4, Rinna 3.6B, Qwen3-4" - Old RAM bullet: model lists were unsupported per device; replaced by RAM-tier bullets labelled as estimates.
+- 73 [en,de] "Xperia 5 V: 8 GB RAM — läuft Rinna 3.6B und Gemma 2B Q4" - Old RAM bullet: model lists were unsupported per device; replaced by RAM-tier bullets labelled as estimates.
+- 74 [en,de] "Xperia 10 VI: 6 GB RAM — nur TinyLlama und Gemma 2B" - Old RAM bullet: model lists were unsupported per device; replaced by RAM-tier bullets labelled as estimates.
+- 75 [en,de] "Sony enthält keine Galaxy-AI-ähnlichen Funktionen — lokale L" - Claim that Sony offers no Galaxy AI style features; Sony lists Xperia Intelligence on its AI page, so the claim was wrong.
+- 76 [de] "Das Xperia 1 VIII (16 GB RAM, Snapdragon 8 Elite Gen 5, seit" - Takeaway: 1 VIII "top pick" for two models at once; unsupported.
+- 77 [de] "Das Xperia 1 VI (12 GB RAM, Snapdragon 8 Gen 3) bleibt fähig" - Takeaway: 1 VI 7B+ with Phi-4 Q4 (9.05 GB file) on 12 GB; unsupported.
+- 78 [de] "Das Xperia 5 V (8 GB RAM) unterstützt 3B-Modelle wie Rinna 3" - Takeaway: 5 V runs 3B models "without issues"; untested assurance, replaced by estimate.
+- 79 [de] "Das Xperia 10 VI (6 GB RAM) ist auf Sub-2B-Modelle beschränk" - Takeaway: hard ceiling of TinyLlama/Gemma 2B on 10 VI; TinyLlama is English-only and the ceiling was unsupported.
+- 80 [de] "Sony liefert bei keinem aktuellen Modell On-Device-KI-Funkti" - Takeaway: Sony ships no on-device AI, and MLC Chat from Google Play; both wrong (MLC Chat is not on Google Play).
+- 81 [de] "Akkuverbrauch liegt bei etwa 15 % pro Stunde bei aktiviertem" - Takeaway: 15 percent per hour battery figure had no source; replaced by qualitative heat and battery advice.
+- 82 [de] "Kompatibilität nach Xperia-Modell" - Old table section heading; replaced by "Xperia RAM and Chip by Model".
+- 83 [de] "<strong>Vier aktuelle Xperia-Modelle unterstützen lokale LLM" - Intro: "four current models" was wrong (also 10 VIII, 10 VII, 1 VII) and claimed no Sony on-device AI and absolute offline privacy.
+- 84 [de] "Das Xperia 1 VIII, seit Juni 2026 erhältlich mit Snapdragon " - Device paragraph: unsupported "comfortable headroom", "run reliably" and crash predictions; specs now from Sony and model sizes from Hugging Face.
+- 85 [de] "Xperia 1 VIII oder Xperia 1 VI für 7B+-Modelle verwenden; Xp" - One-sentence snippet: 7B+ advice on 12 GB phones unsupported; replaced by RAM-tier sentence.
+- 86 [de] "Anleitungen zur App-Einrichtung finden Sie in unserem <a hre" - Internal link sentence; rewritten, same target kept in the locale version.
+- 87 [de] "Das Xperia 1 VIII (16 GB RAM, Snapdragon 8 Elite Gen 5) ist " - Old one-sentence snippet: two models at once on 1 VIII; unsupported.
+- 88 [de] "Ein lokales LLM ist ein KI-Modell, das direkt auf dem Chip d" - Plain-terms snippet: said no internet is needed at all and required MLC Chat; downloads need internet.
+- 89 [en,de,fr,pt,es,ko] "Phi-4 Q4, Rinna 3.6B, Qwen3-4B, Qwen3-8B Q4" - Table cell listing Phi-4 Q4 and Qwen3-8B on 1 VIII; replaced by one starting model per row.
+- 90 [en,de,ja,pt,es,zh,ar,ko] "12 GB / Snapdragon 8 Gen 3" - Table cell "12 GB / Snapdragon 8 Gen 3"; new cell carries 12 or 16 GB per Sony.
+- 91 [en,de,fr,pt,es,ko] "Phi-4 Q4, Rinna 3.6B, Qwen3-4B" - Table cell listing Phi-4 Q4 on 12 GB; unsupported.
+- 92 [de] "TinyLlama 1.1B, Gemma 2B nur" - Table cell limiting 10 VI to TinyLlama and Gemma 2B; replaced.
+- 93 [de] "Einrichtung in 3 Schritten" - Old setup heading; replaced by the PocketPal four-step heading.
+- 94 [de] "<strong>Die Installation eines lokalen LLM auf einem Xperia " - Setup intro: "under 30 minutes" and "no special settings" unsupported.
+- 95 [de] "Schritt 1: MLC Chat oder PocketPal AI aus dem Google Play St" - Step 1: said MLC Chat is on Google Play and claimed speed comparison; MLC Chat is an APK, comparison unsupported.
+- 96 [de] "Schritt 2: Modell über WLAN herunterladen. TinyLlama 1.1B Q4" - Step 2: model size list (Phi-4 about 8 GB was wrong, 9.05 GB) and RAM claims; sizes now in the verified table. Wi-Fi advice kept.
+- 97 [de] "Schritt 3: Tastatur auf japanische Eingabe umstellen. Gboard" - Step 3 keyboard: kept as step 4; dropped the claim that the model always replies in Japanese.
+- 98 [de] "Akkuhinweis: Beim Xperia 1 VI oder Xperia 1 VIII ist mit ca." - Battery note: unsourced 15 percent figure and AI-core throttling claim; heat, battery and airplane-mode advice kept qualitatively.
+- 99 [de] "Xperia 1 VIII oder Xperia 1 VI für lokale LLMs?" - Old FAQ question (1 VIII versus 1 VI); replaced by "Which Xperia is best" covering all 16 GB and 12 GB models.
+- 100 [de] "Das Xperia 1 VIII (16 GB RAM, Snapdragon 8 Elite Gen 5, seit" - Old answer: advised the 1 VIII for running Phi-4 and Qwen3-8B together; unsupported. The "no need to upgrade from 12 GB" point is kept.
+- 101 [de] "Funktioniert ein lokales LLM auf dem Xperia 10 VI?" - Old FAQ question on the 10 VI; replaced by one covering 10 VI and 10 V.
+- 102 [de] "Nur TinyLlama 1.1B und Gemma 2B Q4. Das Xperia 10 VI hat 6 G" - Old answer: "TinyLlama and Gemma only" and certain crashes; replaced by a hedged 1-2B recommendation.
+- 103 [de] "Wie viel Speicherplatz benötigt ein Modell auf dem Xperia?" - Old storage question; reworded to the model-size question.
+- 104 [de] "Rinna 3.6B Q4 benötigt ca. 2 GB Speicher. Phi-4 Q4 ca. 8 GB." - Old answer: Phi-4 "about 8 GB" was wrong (9.05 GB) and 64/128 GB advice was unsupported; replaced by verified file sizes.
+- 105 [de] "Wie viel Akku verbraucht ein LLM auf dem Xperia?" - Old battery question; replaced by the heat and drain question.
+- 106 [de] "Etwa 15 % Akku pro Stunde bei aktiviertem Bildschirm und kon" - Old answer: 15 percent per hour and 2-4 percent airplane-mode saving had no source; qualitative advice kept.
+- 107 [de] "Funktioniert es offline auf dem Xperia?" - Old offline question; reworded.
+- 108 [de] "Ja — vollständig offline nach dem ersten Modell-Download. ML" - Old answer: "fully offline" and "no data leaves your phone" absolute wording; replaced by what works offline and what uses the network.
+- 109 [de] "Was ist der Unterschied zwischen Sony Xperia AI Agent und ei" - FAQ question about a Sony "Xperia AI Agent", a product not found on any Sony page; removed.
+- 110 [de] "Sony Xperia AI Agent (Beta) leitet Anfragen über Cloud-KI-Se" - FAQ answer describing the unverified "Xperia AI Agent" and absolute "data never leaves" privacy wording; removed.
+- 111 [fr] "LLM sur Xperia Japon 2026 | Prompt Bites | PromptQuorum" - Old seoTitle with "Japan" and site-name filler; replaced by a title naming the RAM question, within the length budget.
+- 112 [fr] "Xperia 1 VIII (16 Go) et Xperia 1 VI (12 Go) : Phi-4 Q4, Rin" - Old meta description: claimed Phi-4 Q4 runs on 12 GB phones and capped 6 GB at TinyLlama; Phi-4 Q4 is a 9.05 GB file and the caps were unsupported.
+- 113 [fr] "Oui. Le Xperia 1 VIII (16 Go de RAM, Snapdragon 8 Elite Gen " - Old lead: claimed Phi-4 Q4 and Qwen3-8B Q4 run together on the 1 VIII (about 14 GB of files) and required MLC Chat; unsupported.
+- 114 [fr] "Oui — le Xperia 1 VIII (16 Go de RAM, Snapdragon 8 Elite Gen" - Old quick answer: same two-models-at-once and MLC Chat claims; replaced by the RAM-tier answer.
+- 115 [fr] "Xperia 1 VIII : 16 Go de RAM — exécute Phi-4 Q4, Rinna 3.6B," - Old bullet for 1 VIII: asserts 16 GB only (Sony lists 12 GB and 16 GB versions) and three large models; replaced.
+- 116 [en,fr] "Xperia 1 VI : 12 Go de RAM — exécute Phi-4 Q4, Rinna 3.6B, Q" - Old RAM bullet: model lists were unsupported per device; replaced by RAM-tier bullets labelled as estimates.
+- 117 [en,fr] "Xperia 5 V : 8 Go de RAM — exécute Rinna 3.6B et Gemma 2B Q4" - Old RAM bullet: model lists were unsupported per device; replaced by RAM-tier bullets labelled as estimates.
+- 118 [en,fr] "Xperia 10 VI : 6 Go de RAM — TinyLlama et Gemma 2B uniquemen" - Old RAM bullet: model lists were unsupported per device; replaced by RAM-tier bullets labelled as estimates.
+- 119 [en,fr] "Sony n\'inclut pas de fonctionnalités type Galaxy AI — un LL" - Claim that Sony offers no Galaxy AI style features; Sony lists Xperia Intelligence on its AI page, so the claim was wrong.
+- 120 [fr] "Le Xperia 1 VIII (16 Go de RAM, Snapdragon 8 Elite Gen 5, di" - Takeaway: 1 VIII "top pick" for two models at once; unsupported.
+- 121 [fr] "Le Xperia 1 VI (12 Go de RAM, Snapdragon 8 Gen 3) reste capa" - Takeaway: 1 VI 7B+ with Phi-4 Q4 (9.05 GB file) on 12 GB; unsupported.
+- 122 [fr] "Le Xperia 5 V (8 Go de RAM) gère les modèles 3B dont Rinna 3" - Takeaway: 5 V runs 3B models "without issues"; untested assurance, replaced by estimate.
+- 123 [fr] "Le Xperia 10 VI (6 Go de RAM) est limité aux modèles sub-2B " - Takeaway: hard ceiling of TinyLlama/Gemma 2B on 10 VI; TinyLlama is English-only and the ceiling was unsupported.
+- 124 [fr] "Sony ne fournit de fonctionnalités IA embarquées sur aucun m" - Takeaway: Sony ships no on-device AI, and MLC Chat from Google Play; both wrong (MLC Chat is not on Google Play).
+- 125 [fr] "La consommation de batterie est d\'environ 15 % par heure éc" - Takeaway: 15 percent per hour battery figure had no source; replaced by qualitative heat and battery advice.
+- 126 [fr] "Compatibilité par modèle Xperia" - Old table section heading; replaced by "Xperia RAM and Chip by Model".
+- 127 [fr] "<strong>Quatre modèles Xperia actuels prennent en charge l\'" - Intro: "four current models" was wrong (also 10 VIII, 10 VII, 1 VII) and claimed no Sony on-device AI and absolute offline privacy.
+- 128 [fr] "Le Xperia 1 VIII, disponible depuis juin 2026 avec un SoC Sn" - Device paragraph: unsupported "comfortable headroom", "run reliably" and crash predictions; specs now from Sony and model sizes from Hugging Face.
+- 129 [fr] "Utilisez le Xperia 1 VIII ou le Xperia 1 VI pour les modèles" - One-sentence snippet: 7B+ advice on 12 GB phones unsupported; replaced by RAM-tier sentence.
+- 130 [fr] "Pour les instructions d\'installation des applications, cons" - Internal link sentence; rewritten, same target kept in the locale version.
+- 131 [fr] "Le Xperia 1 VIII (16 Go de RAM, Snapdragon 8 Elite Gen 5) es" - Old one-sentence snippet: two models at once on 1 VIII; unsupported.
+- 132 [fr] "Un LLM local est un modèle d\'IA qui s\'exécute directement " - Plain-terms snippet: said no internet is needed at all and required MLC Chat; downloads need internet.
+- 133 [en,de,fr,pt,es,ko] "Phi-4 Q4, Rinna 3.6B, Qwen3-4B, Qwen3-8B Q4" - Table cell listing Phi-4 Q4 and Qwen3-8B on 1 VIII; replaced by one starting model per row.
+- 134 [fr] "12 Go / Snapdragon 8 Gen 3" - Table cell "12 GB / Snapdragon 8 Gen 3"; new cell carries 12 or 16 GB per Sony.
+- 135 [en,de,fr,pt,es,ko] "Phi-4 Q4, Rinna 3.6B, Qwen3-4B" - Table cell listing Phi-4 Q4 on 12 GB; unsupported.
+- 136 [fr] "TinyLlama 1.1B, Gemma 2B uniquement" - Table cell limiting 10 VI to TinyLlama and Gemma 2B; replaced.
+- 137 [fr] "Guide d\'installation en 3 étapes" - Old setup heading; replaced by the PocketPal four-step heading.
+- 138 [fr] "<strong>L\'installation d\'un LLM local sur un Xperia prend " - Setup intro: "under 30 minutes" and "no special settings" unsupported.
+- 139 [fr] "Étape 1 : Installer MLC Chat ou PocketPal AI depuis Google P" - Step 1: said MLC Chat is on Google Play and claimed speed comparison; MLC Chat is an APK, comparison unsupported.
+- 140 [fr] "Étape 2 : Télécharger votre modèle en Wi-Fi. TinyLlama 1.1B " - Step 2: model size list (Phi-4 about 8 GB was wrong, 9.05 GB) and RAM claims; sizes now in the verified table. Wi-Fi advice kept.
+- 141 [fr] "Étape 3 : Basculer le clavier en saisie japonaise. Gboard av" - Step 3 keyboard: kept as step 4; dropped the claim that the model always replies in Japanese.
+- 142 [fr] "Note batterie : attendez-vous à environ 15 % de consommation" - Battery note: unsourced 15 percent figure and AI-core throttling claim; heat, battery and airplane-mode advice kept qualitatively.
+- 143 [fr] "Xperia 1 VIII ou Xperia 1 VI pour les LLM locaux ?" - Old FAQ question (1 VIII versus 1 VI); replaced by "Which Xperia is best" covering all 16 GB and 12 GB models.
+- 144 [fr] "Le Xperia 1 VIII (16 Go de RAM, Snapdragon 8 Elite Gen 5, di" - Old answer: advised the 1 VIII for running Phi-4 and Qwen3-8B together; unsupported. The "no need to upgrade from 12 GB" point is kept.
+- 145 [fr] "Un LLM local fonctionne-t-il sur le Xperia 10 VI ?" - Old FAQ question on the 10 VI; replaced by one covering 10 VI and 10 V.
+- 146 [fr] "TinyLlama 1.1B et Gemma 2B Q4 uniquement. Le Xperia 10 VI a " - Old answer: "TinyLlama and Gemma only" and certain crashes; replaced by a hedged 1-2B recommendation.
+- 147 [fr] "Combien de stockage un modèle nécessite-t-il sur Xperia ?" - Old storage question; reworded to the model-size question.
+- 148 [fr] "Rinna 3.6B Q4 nécessite environ 2 Go de stockage. Phi-4 Q4 e" - Old answer: Phi-4 "about 8 GB" was wrong (9.05 GB) and 64/128 GB advice was unsupported; replaced by verified file sizes.
+- 149 [fr] "Combien de batterie consomme un LLM sur Xperia ?" - Old battery question; replaced by the heat and drain question.
+- 150 [fr] "Environ 15 % de batterie par heure écran allumé en inférence" - Old answer: 15 percent per hour and 2-4 percent airplane-mode saving had no source; qualitative advice kept.
+- 151 [fr] "Cela fonctionne-t-il hors ligne sur Xperia ?" - Old offline question; reworded.
+- 152 [fr] "Oui — entièrement hors ligne après le téléchargement initial" - Old answer: "fully offline" and "no data leaves your phone" absolute wording; replaced by what works offline and what uses the network.
+- 153 [fr] "Quelle est la différence entre Sony Xperia AI Agent et un LL" - FAQ question about a Sony "Xperia AI Agent", a product not found on any Sony page; removed.
+- 154 [fr] "Sony Xperia AI Agent (bêta) achemine les requêtes via des se" - FAQ answer describing the unverified "Xperia AI Agent" and absolute "data never leaves" privacy wording; removed.
+- 155 [ja] "Xperia ローカルLLM 日本 2026年版 | Prompt Bites | PromptQuorum" - Old seoTitle with "Japan" and site-name filler; replaced by a title naming the RAM question, within the length budget.
+- 156 [ja] "Xperia 1 VIII（16 GB RAM）とXperia 1 VI（12 GB）はMLC Chat経由でPhi-4" - Old meta description: claimed Phi-4 Q4 runs on 12 GB phones and capped 6 GB at TinyLlama; Phi-4 Q4 is a 9.05 GB file and the caps were unsupported.
+- 157 [ja] "はい。Xperia 1 VIII（16 GB RAM、Snapdragon 8 Elite Gen 5、2026年6月発" - Old lead: claimed Phi-4 Q4 and Qwen3-8B Q4 run together on the 1 VIII (about 14 GB of files) and required MLC Chat; unsupported.
+- 158 [ja] "はい — Xperia 1 VIII（16 GB RAM、Snapdragon 8 Elite Gen 5）はMLC C" - Old quick answer: same two-models-at-once and MLC Chat claims; replaced by the RAM-tier answer.
+- 159 [ja] "Xperia 1 VIII：16 GB RAM — Phi-4 Q4、Rinna 3.6B、Qwen3-8B Q4が動作" - Old bullet for 1 VIII: asserts 16 GB only (Sony lists 12 GB and 16 GB versions) and three large models; replaced.
+- 160 [en,ja] "Xperia 1 VI：12 GB RAM — Phi-4 Q4、Rinna 3.6B、Qwen3-4Bが動作" - Old RAM bullet: model lists were unsupported per device; replaced by RAM-tier bullets labelled as estimates.
+- 161 [en,ja] "Xperia 5 V：8 GB RAM — Rinna 3.6BとGemma 2B Q4に対応" - Old RAM bullet: model lists were unsupported per device; replaced by RAM-tier bullets labelled as estimates.
+- 162 [en,ja] "Xperia 10 VI：6 GB RAM — TinyLlamaとGemma 2Bのみ" - Old RAM bullet: model lists were unsupported per device; replaced by RAM-tier bullets labelled as estimates.
+- 163 [en,ja] "SonyはGalaxy AIのような機能を搭載していない — MLC Chat経由のローカルLLMがその代替となる" - Claim that Sony offers no Galaxy AI style features; Sony lists Xperia Intelligence on its AI page, so the claim was wrong.
+- 164 [ja] "Xperia 1 VIII（16 GB RAM、Snapdragon 8 Elite Gen 5、2026年6月発売）が" - Takeaway: 1 VIII "top pick" for two models at once; unsupported.
+- 165 [ja] "Xperia 1 VI（12 GB RAM、Snapdragon 8 Gen 3）は引き続き7B+モデルに対応 — Ph" - Takeaway: 1 VI 7B+ with Phi-4 Q4 (9.05 GB file) on 12 GB; unsupported.
+- 166 [ja] "Xperia 5 V（8 GB RAM）はRinna 3.6BやGemma 2B Q4を含む3Bモデルを問題なく処理でき" - Takeaway: 5 V runs 3B models "without issues"; untested assurance, replaced by estimate.
+- 167 [ja] "Xperia 10 VI（6 GB RAM）はSub-2Bモデルに限定 — TinyLlama 1.1BとGemma 2" - Takeaway: hard ceiling of TinyLlama/Gemma 2B on 10 VI; TinyLlama is English-only and the ceiling was unsupported.
+- 168 [ja] "Sonyはどの現行モデルにもOn-Device AI機能を提供していない — Google PlayストアのMLC Ch" - Takeaway: Sony ships no on-device AI, and MLC Chat from Google Play; both wrong (MLC Chat is not on Google Play).
+- 169 [ja] "Xperia 1 VI／VIIIでの画面点灯・連続推論時のバッテリー消耗は約15%/時間；機内モードで消耗を軽減できる" - Takeaway: 15 percent per hour battery figure had no source; replaced by qualitative heat and battery advice.
+- 170 [ja] "<strong>現行の4つのXperiaモデルがローカルLLM推論に対応しており、性能はRAMとチップセットによって完全" - Intro: "four current models" was wrong (also 10 VIII, 10 VII, 1 VII) and claimed no Sony on-device AI and absolute offline privacy.
+- 171 [ja] "Xperia 1 VIIIは2026年6月に発売され、Snapdragon 8 Elite Gen 5 SoCと最大16" - Device paragraph: unsupported "comfortable headroom", "run reliably" and crash predictions; specs now from Sony and model sizes from Hugging Face.
+- 172 [ja] "Xperia 1 VIIIまたはXperia 1 VIは7B+モデル、Xperia 5 Vは3Bモデル、Xperia 1" - One-sentence snippet: 7B+ advice on 12 GB phones unsupported; replaced by RAM-tier sentence.
+- 173 [ja] "アプリの設定手順については、<a href="/ja/prompt-bites/best-local-llm-apps-" - Internal link sentence; rewritten, same target kept in the locale version.
+- 174 [ja] "Xperia 1 VIII（16 GB RAM、Snapdragon 8 Elite Gen 5）は現行Xperiaの中" - Old one-sentence snippet: two models at once on 1 VIII; unsupported.
+- 175 [ja] "ローカルLLMとは、インターネット接続なしでスマートフォンのチップ上で直接動作するAIモデルのことです。Xperiaでは" - Plain-terms snippet: said no internet is needed at all and required MLC Chat; downloads need internet.
+- 176 [ja,zh] "Phi-4 Q4、Rinna 3.6B、Qwen3-4B、Qwen3-8B Q4" - Table cell listing Phi-4 Q4 and Qwen3-8B on 1 VIII; replaced by one starting model per row.
+- 177 [en,de,ja,pt,es,zh,ar,ko] "12 GB / Snapdragon 8 Gen 3" - Table cell "12 GB / Snapdragon 8 Gen 3"; new cell carries 12 or 16 GB per Sony.
+- 178 [ja,zh] "Phi-4 Q4、Rinna 3.6B、Qwen3-4B" - Table cell listing Phi-4 Q4 on 12 GB; unsupported.
+- 179 [ja] "TinyLlama 1.1B、Gemma 2Bのみ" - Table cell limiting 10 VI to TinyLlama and Gemma 2B; replaced.
+- 180 [ja] "<strong>XperiaへのローカルLLMインストールは3ステップで、モデルダウンロード時間を含めて30分未満で完了" - Setup intro: "under 30 minutes" and "no special settings" unsupported.
+- 181 [ja] "ステップ1：Google PlayストアからMLC ChatまたはPocketPal AIをインストールします。両アプリ" - Step 1: said MLC Chat is on Google Play and claimed speed comparison; MLC Chat is an APK, comparison unsupported.
+- 182 [ja] "ステップ2：Wi-Fiでモデルをダウンロードします。モデルサイズの目安：TinyLlama 1.1B Q4は約0.7 G" - Step 2: model size list (Phi-4 about 8 GB was wrong, 9.05 GB) and RAM claims; sizes now in the verified table. Wi-Fi advice kept.
+- 183 [ja] "ステップ3：キーボードを日本語入力に切り替えます。Gboard（日本語設定済み）またはATOK（日本のビジネスユーザーに" - Step 3 keyboard: kept as step 4; dropped the claim that the model always replies in Japanese.
+- 184 [ja] "バッテリーについて：Xperia 1 VIまたはXperia 1 VIIIでの画面点灯・連続推論時は約15%/時間のバッ" - Battery note: unsourced 15 percent figure and AI-core throttling claim; heat, battery and airplane-mode advice kept qualitatively.
+- 185 [ja] "ローカルLLM向けにXperia 1 VIIIとXperia 1 VIのどちらを選ぶべきですか？" - Old FAQ question (1 VIII versus 1 VI); replaced by "Which Xperia is best" covering all 16 GB and 12 GB models.
+- 186 [ja] "Phi-4 Q4とQwen3-8B Q4を同時に動かしたい場合や、マルチタスクの余裕が欲しい場合はXperia 1 VI" - Old answer: advised the 1 VIII for running Phi-4 and Qwen3-8B together; unsupported. The "no need to upgrade from 12 GB" point is kept.
+- 187 [ja] "Xperia 10 VIでローカルLLMは動きますか？" - Old FAQ question on the 10 VI; replaced by one covering 10 VI and 10 V.
+- 188 [ja] "TinyLlama 1.1BとGemma 2B Q4のみ動作します。Xperia 10 VIは6 GB RAMとSnap" - Old answer: "TinyLlama and Gemma only" and certain crashes; replaced by a hedged 1-2B recommendation.
+- 189 [ja] "Xperiaでモデルのストレージはどのくらい必要ですか？" - Old storage question; reworded to the model-size question.
+- 190 [ja] "Rinna 3.6B Q4は約2 GB、Phi-4 Q4は約8 GB、Qwen3-8B Q4は約5 GB、TinyLla" - Old answer: Phi-4 "about 8 GB" was wrong (9.05 GB) and 64/128 GB advice was unsupported; replaced by verified file sizes.
+- 191 [ja] "XperiaでLLMを動かすとバッテリーはどのくらい消耗しますか？" - Old battery question; replaced by the heat and drain question.
+- 192 [ja] "Xperia 1 VIでの画面点灯・フル性能・連続推論時は約15%/時間のバッテリー消耗です。Xperia 5 VでRi" - Old answer: 15 percent per hour and 2-4 percent airplane-mode saving had no source; qualitative advice kept.
+- 193 [ja] "はい — 最初のモデルダウンロード後は完全オフラインで動作します。MLC ChatとPocketPal AIは、モデルが" - Old offline question; reworded.
+- 194 [ja] "Sony Xperia AIエージェントとローカルLLMの違いは何ですか？" - FAQ question about a Sony "Xperia AI Agent", a product not found on any Sony page; removed.
+- 195 [ja] "Sony Xperia AIエージェント（ベータ版）はクラウドAIサーバー経由でリクエストを処理します — プロンプトと" - FAQ answer describing the unverified "Xperia AI Agent" and absolute "data never leaves" privacy wording; removed.
+- 196 [pt] "LLM local no Xperia Japão 2026 | Prompt Bites | PromptQuorum" - Old seoTitle with "Japan" and site-name filler; replaced by a title naming the RAM question, within the length budget.
+- 197 [pt] "Xperia 1 VIII (16 GB) e Xperia 1 VI (12 GB) executam Phi-4 Q" - Old meta description: claimed Phi-4 Q4 runs on 12 GB phones and capped 6 GB at TinyLlama; Phi-4 Q4 is a 9.05 GB file and the caps were unsupported.
+- 198 [pt] "Sim. O Xperia 1 VIII (16 GB de RAM, Snapdragon 8 Elite Gen 5" - Old lead: claimed Phi-4 Q4 and Qwen3-8B Q4 run together on the 1 VIII (about 14 GB of files) and required MLC Chat; unsupported.
+- 199 [pt] "Sim — o Xperia 1 VIII (16 GB RAM, Snapdragon 8 Elite Gen 5) " - Old quick answer: same two-models-at-once and MLC Chat claims; replaced by the RAM-tier answer.
+- 200 [pt] "Xperia 1 VIII: 16 GB RAM — executa Phi-4 Q4, Rinna 3.6B, Qwe" - Old bullet for 1 VIII: asserts 16 GB only (Sony lists 12 GB and 16 GB versions) and three large models; replaced.
+- 201 [pt] "Xperia 1 VI: 12 GB RAM — executa Phi-4 Q4, Rinna 3.6B, Qwen3" - Old RAM bullet: model lists were unsupported per device; replaced by RAM-tier bullets labelled as estimates.
+- 202 [pt] "Xperia 5 V: 8 GB RAM — executa Rinna 3.6B e Gemma 2B Q4" - Old RAM bullet: model lists were unsupported per device; replaced by RAM-tier bullets labelled as estimates.
+- 203 [pt] "Xperia 10 VI: 6 GB RAM — apenas TinyLlama e Gemma 2B" - Old RAM bullet: model lists were unsupported per device; replaced by RAM-tier bullets labelled as estimates.
+- 204 [pt] "Sony não inclui recursos no estilo Galaxy AI — um LLM local " - Claim that Sony offers no Galaxy AI style features; Sony lists Xperia Intelligence on its AI page, so the claim was wrong.
+- 205 [pt] "Xperia 1 VIII (16 GB de RAM, Snapdragon 8 Elite Gen 5, dispo" - Takeaway: 1 VIII "top pick" for two models at once; unsupported.
+- 206 [pt] "Xperia 1 VI (12 GB RAM, Snapdragon 8 Gen 3) continua capaz d" - Takeaway: 1 VI 7B+ with Phi-4 Q4 (9.05 GB file) on 12 GB; unsupported.
+- 207 [pt] "Xperia 5 V (8 GB RAM) gerencia modelos 3B incluindo Rinna 3." - Takeaway: 5 V runs 3B models "without issues"; untested assurance, replaced by estimate.
+- 208 [pt] "Xperia 10 VI (6 GB RAM) está limitado a modelos sub-2B — Tin" - Takeaway: hard ceiling of TinyLlama/Gemma 2B on 10 VI; TinyLlama is English-only and the ceiling was unsupported.
+- 209 [pt] "A Sony não inclui recursos de IA On-Device em nenhum modelo " - Takeaway: Sony ships no on-device AI, and MLC Chat from Google Play; both wrong (MLC Chat is not on Google Play).
+- 210 [pt] "O consumo de bateria é de aproximadamente 15% por hora com a" - Takeaway: 15 percent per hour battery figure had no source; replaced by qualitative heat and battery advice.
+- 211 [pt] "Compatibilidade por modelo Xperia" - Old table section heading; replaced by "Xperia RAM and Chip by Model".
+- 212 [pt] "<strong>Quatro modelos Xperia atuais suportam inferência LLM" - Intro: "four current models" was wrong (also 10 VIII, 10 VII, 1 VII) and claimed no Sony on-device AI and absolute offline privacy.
+- 213 [pt] "O Xperia 1 VIII, disponível desde junho de 2026 com SoC Snap" - Device paragraph: unsupported "comfortable headroom", "run reliably" and crash predictions; specs now from Sony and model sizes from Hugging Face.
+- 214 [pt] "Use Xperia 1 VIII ou Xperia 1 VI para modelos 7B+; Xperia 5 " - One-sentence snippet: 7B+ advice on 12 GB phones unsupported; replaced by RAM-tier sentence.
+- 215 [pt] "Para instruções de configuração de aplicativos, veja nosso <" - Internal link sentence; rewritten, same target kept in the locale version.
+- 216 [pt] "O Xperia 1 VIII (16 GB de RAM, Snapdragon 8 Elite Gen 5) é o" - Old one-sentence snippet: two models at once on 1 VIII; unsupported.
+- 217 [pt] "Um LLM local é um modelo de IA que roda diretamente no chip " - Plain-terms snippet: said no internet is needed at all and required MLC Chat; downloads need internet.
+- 218 [en,de,fr,pt,es,ko] "Phi-4 Q4, Rinna 3.6B, Qwen3-4B, Qwen3-8B Q4" - Table cell listing Phi-4 Q4 and Qwen3-8B on 1 VIII; replaced by one starting model per row.
+- 219 [en,de,ja,pt,es,zh,ar,ko] "12 GB / Snapdragon 8 Gen 3" - Table cell "12 GB / Snapdragon 8 Gen 3"; new cell carries 12 or 16 GB per Sony.
+- 220 [en,de,fr,pt,es,ko] "Phi-4 Q4, Rinna 3.6B, Qwen3-4B" - Table cell listing Phi-4 Q4 on 12 GB; unsupported.
+- 221 [pt] "TinyLlama 1.1B, apenas Gemma 2B" - Table cell limiting 10 VI to TinyLlama and Gemma 2B; replaced.
+- 222 [pt] "Guia de configuração em 3 passos" - Old setup heading; replaced by the PocketPal four-step heading.
+- 223 [pt] "<strong>Instalar um LLM local em um Xperia leva três passos " - Setup intro: "under 30 minutes" and "no special settings" unsupported.
+- 224 [pt] "Passo 1: Instale MLC Chat ou PocketPal AI do Google Play (Go" - Step 1: said MLC Chat is on Google Play and claimed speed comparison; MLC Chat is an APK, comparison unsupported.
+- 225 [pt] "Passo 2: Baixe seu modelo via Wi-Fi. Os tamanhos de download" - Step 2: model size list (Phi-4 about 8 GB was wrong, 9.05 GB) and RAM claims; sizes now in the verified table. Wi-Fi advice kept.
+- 226 [pt] "Passo 3: Mude o teclado para entrada em japonês. Gboard com " - Step 3 keyboard: kept as step 4; dropped the claim that the model always replies in Japanese.
+- 227 [pt] "Nota sobre bateria: espere aproximadamente 15% de consumo de" - Battery note: unsourced 15 percent figure and AI-core throttling claim; heat, battery and airplane-mode advice kept qualitatively.
+- 228 [pt] "Devo escolher o Xperia 1 VIII ou o Xperia 1 VI para LLMs loc" - Old FAQ question (1 VIII versus 1 VI); replaced by "Which Xperia is best" covering all 16 GB and 12 GB models.
+- 229 [pt] "O Xperia 1 VIII (16 GB de RAM, Snapdragon 8 Elite Gen 5, dis" - Old answer: advised the 1 VIII for running Phi-4 and Qwen3-8B together; unsupported. The "no need to upgrade from 12 GB" point is kept.
+- 230 [pt] "Um LLM local funciona no Xperia 10 VI?" - Old FAQ question on the 10 VI; replaced by one covering 10 VI and 10 V.
+- 231 [pt] "Apenas TinyLlama 1.1B e Gemma 2B Q4. O Xperia 10 VI tem 6 GB" - Old answer: "TinyLlama and Gemma only" and certain crashes; replaced by a hedged 1-2B recommendation.
+- 232 [pt] "Quanto armazenamento um modelo precisa no Xperia?" - Old storage question; reworded to the model-size question.
+- 233 [pt] "Rinna 3.6B Q4 requer aproximadamente 2 GB de armazenamento. " - Old answer: Phi-4 "about 8 GB" was wrong (9.05 GB) and 64/128 GB advice was unsupported; replaced by verified file sizes.
+- 234 [pt] "Quanto de bateria consome executar um LLM no Xperia?" - Old battery question; replaced by the heat and drain question.
+- 235 [pt] "Aproximadamente 15% de bateria por hora com a tela ligada du" - Old answer: 15 percent per hour and 2-4 percent airplane-mode saving had no source; qualitative advice kept.
+- 236 [pt] "Funciona offline no Xperia?" - Old offline question; reworded.
+- 237 [pt] "Sim — totalmente offline após o download inicial do modelo. " - Old answer: "fully offline" and "no data leaves your phone" absolute wording; replaced by what works offline and what uses the network.
+- 238 [pt] "Qual é a diferença entre Sony Xperia AI Agent e um LLM local" - FAQ question about a Sony "Xperia AI Agent", a product not found on any Sony page; removed.
+- 239 [pt] "Sony Xperia AI Agent (beta) encaminha solicitações por servi" - FAQ answer describing the unverified "Xperia AI Agent" and absolute "data never leaves" privacy wording; removed.
+- 240 [es] "LLM local en Xperia Japón 2026 | Prompt Bites | PromptQuorum" - Old seoTitle with "Japan" and site-name filler; replaced by a title naming the RAM question, within the length budget.
+- 241 [es] "El Xperia 1 VIII (16 GB) y el Xperia 1 VI (12 GB) ejecutan P" - Old meta description: claimed Phi-4 Q4 runs on 12 GB phones and capped 6 GB at TinyLlama; Phi-4 Q4 is a 9.05 GB file and the caps were unsupported.
+- 242 [es] "Sí. El Xperia 1 VIII (16 GB de RAM, Snapdragon 8 Elite Gen 5" - Old lead: claimed Phi-4 Q4 and Qwen3-8B Q4 run together on the 1 VIII (about 14 GB of files) and required MLC Chat; unsupported.
+- 243 [es] "Sí — el Xperia 1 VIII (16 GB RAM, Snapdragon 8 Elite Gen 5) " - Old quick answer: same two-models-at-once and MLC Chat claims; replaced by the RAM-tier answer.
+- 244 [es] "Xperia 1 VIII: 16 GB RAM — ejecuta Phi-4 Q4, Rinna 3.6B, Qwe" - Old bullet for 1 VIII: asserts 16 GB only (Sony lists 12 GB and 16 GB versions) and three large models; replaced.
+- 245 [es] "Xperia 1 VI: 12 GB RAM — ejecuta Phi-4 Q4, Rinna 3.6B, Qwen3" - Old RAM bullet: model lists were unsupported per device; replaced by RAM-tier bullets labelled as estimates.
+- 246 [es] "Xperia 5 V: 8 GB RAM — ejecuta Rinna 3.6B y Gemma 2B Q4" - Old RAM bullet: model lists were unsupported per device; replaced by RAM-tier bullets labelled as estimates.
+- 247 [es] "Xperia 10 VI: 6 GB RAM — solo TinyLlama y Gemma 2B" - Old RAM bullet: model lists were unsupported per device; replaced by RAM-tier bullets labelled as estimates.
+- 248 [es] "Sony no incluye funciones similares a Galaxy AI — un LLM loc" - Claim that Sony offers no Galaxy AI style features; Sony lists Xperia Intelligence on its AI page, so the claim was wrong.
+- 249 [es] "El Xperia 1 VIII (16 GB de RAM, Snapdragon 8 Elite Gen 5, di" - Takeaway: 1 VIII "top pick" for two models at once; unsupported.
+- 250 [es] "El Xperia 1 VI (12 GB RAM, Snapdragon 8 Gen 3) sigue siendo " - Takeaway: 1 VI 7B+ with Phi-4 Q4 (9.05 GB file) on 12 GB; unsupported.
+- 251 [es] "El Xperia 5 V (8 GB RAM) maneja modelos 3B como Rinna 3.6B y" - Takeaway: 5 V runs 3B models "without issues"; untested assurance, replaced by estimate.
+- 252 [es] "El Xperia 10 VI (6 GB RAM) está limitado a modelos sub-2B — " - Takeaway: hard ceiling of TinyLlama/Gemma 2B on 10 VI; TinyLlama is English-only and the ceiling was unsupported.
+- 253 [es] "Sony no incluye funciones de IA On-Device en ningún modelo a" - Takeaway: Sony ships no on-device AI, and MLC Chat from Google Play; both wrong (MLC Chat is not on Google Play).
+- 254 [es] "El consumo de batería es aproximadamente un 15% por hora con" - Takeaway: 15 percent per hour battery figure had no source; replaced by qualitative heat and battery advice.
+- 255 [es] "Compatibilidad por modelo Xperia" - Old table section heading; replaced by "Xperia RAM and Chip by Model".
+- 256 [es] "<strong>Cuatro modelos actuales de Xperia admiten inferencia" - Intro: "four current models" was wrong (also 10 VIII, 10 VII, 1 VII) and claimed no Sony on-device AI and absolute offline privacy.
+- 257 [es] "El Xperia 1 VIII, disponible desde junio de 2026 con SoC Sna" - Device paragraph: unsupported "comfortable headroom", "run reliably" and crash predictions; specs now from Sony and model sizes from Hugging Face.
+- 258 [es] "Usa el Xperia 1 VIII o el Xperia 1 VI para modelos 7B+; el X" - One-sentence snippet: 7B+ advice on 12 GB phones unsupported; replaced by RAM-tier sentence.
+- 259 [es] "Para instrucciones de configuración de aplicaciones, consult" - Internal link sentence; rewritten, same target kept in the locale version.
+- 260 [es] "El Xperia 1 VIII (16 GB de RAM, Snapdragon 8 Elite Gen 5) es" - Old one-sentence snippet: two models at once on 1 VIII; unsupported.
+- 261 [es] "Un LLM local es un modelo de IA que corre directamente en el" - Plain-terms snippet: said no internet is needed at all and required MLC Chat; downloads need internet.
+- 262 [en,de,fr,pt,es,ko] "Phi-4 Q4, Rinna 3.6B, Qwen3-4B, Qwen3-8B Q4" - Table cell listing Phi-4 Q4 and Qwen3-8B on 1 VIII; replaced by one starting model per row.
+- 263 [en,de,ja,pt,es,zh,ar,ko] "12 GB / Snapdragon 8 Gen 3" - Table cell "12 GB / Snapdragon 8 Gen 3"; new cell carries 12 or 16 GB per Sony.
+- 264 [en,de,fr,pt,es,ko] "Phi-4 Q4, Rinna 3.6B, Qwen3-4B" - Table cell listing Phi-4 Q4 on 12 GB; unsupported.
+- 265 [es] "TinyLlama 1.1B, solo Gemma 2B" - Table cell limiting 10 VI to TinyLlama and Gemma 2B; replaced.
+- 266 [es] "Guía de configuración en 3 pasos" - Old setup heading; replaced by the PocketPal four-step heading.
+- 267 [es] "<strong>Instalar un LLM local en un Xperia lleva tres pasos " - Setup intro: "under 30 minutes" and "no special settings" unsupported.
+- 268 [es] "Paso 1: Instala MLC Chat o PocketPal AI desde Google Play (G" - Step 1: said MLC Chat is on Google Play and claimed speed comparison; MLC Chat is an APK, comparison unsupported.
+- 269 [es] "Paso 2: Descarga tu modelo por Wi-Fi. Los tamaños de descarg" - Step 2: model size list (Phi-4 about 8 GB was wrong, 9.05 GB) and RAM claims; sizes now in the verified table. Wi-Fi advice kept.
+- 270 [es] "Paso 3: Cambia el teclado a entrada en japonés. Gboard con j" - Step 3 keyboard: kept as step 4; dropped the claim that the model always replies in Japanese.
+- 271 [es] "Nota sobre la batería: espera aproximadamente un 15% de cons" - Battery note: unsourced 15 percent figure and AI-core throttling claim; heat, battery and airplane-mode advice kept qualitatively.
+- 272 [es] "Respuestas rápidas sobre LLMs en Xperia" - Old Spanish FAQ heading; replaced.
+- 273 [es] "¿Xperia 1 VIII o Xperia 1 VI para LLMs locales?" - Old FAQ question (1 VIII versus 1 VI); replaced by "Which Xperia is best" covering all 16 GB and 12 GB models.
+- 274 [es] "El Xperia 1 VIII (16 GB de RAM, Snapdragon 8 Elite Gen 5, di" - Old answer: advised the 1 VIII for running Phi-4 and Qwen3-8B together; unsupported. The "no need to upgrade from 12 GB" point is kept.
+- 275 [es] "¿Funciona un LLM local en el Xperia 10 VI?" - Old FAQ question on the 10 VI; replaced by one covering 10 VI and 10 V.
+- 276 [es] "Solo TinyLlama 1.1B y Gemma 2B Q4. El Xperia 10 VI tiene 6 G" - Old answer: "TinyLlama and Gemma only" and certain crashes; replaced by a hedged 1-2B recommendation.
+- 277 [es] "¿Cuánto almacenamiento necesita un modelo en Xperia?" - Old storage question; reworded to the model-size question.
+- 278 [es] "Rinna 3.6B Q4 requiere aproximadamente 2 GB de almacenamient" - Old answer: Phi-4 "about 8 GB" was wrong (9.05 GB) and 64/128 GB advice was unsupported; replaced by verified file sizes.
+- 279 [es] "¿Cuánta batería consume ejecutar un LLM en Xperia?" - Old battery question; replaced by the heat and drain question.
+- 280 [es] "Aproximadamente un 15% de batería por hora con pantalla ence" - Old answer: 15 percent per hour and 2-4 percent airplane-mode saving had no source; qualitative advice kept.
+- 281 [es] "¿Funciona sin conexión en Xperia?" - Old offline question; reworded.
+- 282 [es] "Sí — completamente sin conexión tras la descarga inicial del" - Old answer: "fully offline" and "no data leaves your phone" absolute wording; replaced by what works offline and what uses the network.
+- 283 [es] "¿Cuál es la diferencia entre Sony Xperia AI Agent y un LLM l" - FAQ question about a Sony "Xperia AI Agent", a product not found on any Sony page; removed.
+- 284 [es] "Sony Xperia AI Agent (beta) enruta las solicitudes a través " - FAQ answer describing the unverified "Xperia AI Agent" and absolute "data never leaves" privacy wording; removed.
+- 285 [zh] "Xperia本地LLM日本2026 | Prompt Bites | PromptQuorum" - Old seoTitle with "Japan" and site-name filler; replaced by a title naming the RAM question, within the length budget.
+- 286 [zh] "可以——Xperia 1 VIII（16 GB内存）和Xperia 1 VI（12 GB）可通过MLC Chat运行Ph" - Old meta description: claimed Phi-4 Q4 runs on 12 GB phones and capped 6 GB at TinyLlama; Phi-4 Q4 is a 9.05 GB file and the caps were unsupported.
+- 287 [zh] "可以。Xperia 1 VIII（16 GB内存，Snapdragon 8 Elite Gen 5，2026年6月发布）" - Old lead: claimed Phi-4 Q4 and Qwen3-8B Q4 run together on the 1 VIII (about 14 GB of files) and required MLC Chat; unsupported.
+- 288 [zh] "可以——Xperia 1 VIII（16 GB内存，Snapdragon 8 Elite Gen 5）可通过MLC Ch" - Old quick answer: same two-models-at-once and MLC Chat claims; replaced by the RAM-tier answer.
+- 289 [zh] "Xperia 1 VIII：16 GB内存——可运行Phi-4 Q4、Rinna 3.6B、Qwen3-8B Q4" - Old bullet for 1 VIII: asserts 16 GB only (Sony lists 12 GB and 16 GB versions) and three large models; replaced.
+- 290 [en,zh] "Xperia 1 VI：12 GB内存——可运行Phi-4 Q4、Rinna 3.6B、Qwen3-4B" - Old RAM bullet: model lists were unsupported per device; replaced by RAM-tier bullets labelled as estimates.
+- 291 [en,zh] "Xperia 5 V：8 GB内存——可运行Rinna 3.6B和Gemma 2B Q4" - Old RAM bullet: model lists were unsupported per device; replaced by RAM-tier bullets labelled as estimates.
+- 292 [en,zh] "Xperia 10 VI：6 GB内存——仅限TinyLlama和Gemma 2B" - Old RAM bullet: model lists were unsupported per device; replaced by RAM-tier bullets labelled as estimates.
+- 293 [en,zh] "Sony不包含Galaxy AI类功能——通过MLC Chat运行本地LLM填补了这一空缺" - Claim that Sony offers no Galaxy AI style features; Sony lists Xperia Intelligence on its AI page, so the claim was wrong.
+- 294 [zh] "Xperia 1 VIII（16 GB内存，Snapdragon 8 Elite Gen 5，2026年6月发布）是新的" - Takeaway: 1 VIII "top pick" for two models at once; unsupported.
+- 295 [zh] "Xperia 1 VI（12 GB内存，Snapdragon 8 Gen 3）仍能可靠运行7B+模型——适合Phi-4 " - Takeaway: 1 VI 7B+ with Phi-4 Q4 (9.05 GB file) on 12 GB; unsupported.
+- 296 [zh] "Xperia 5 V（8 GB内存）可流畅处理3B模型，包括Rinna 3.6B和Gemma 2B Q4" - Takeaway: 5 V runs 3B models "without issues"; untested assurance, replaced by estimate.
+- 297 [zh] "Xperia 10 VI（6 GB内存）仅限Sub-2B模型——TinyLlama 1.1B和Gemma 2B是实际上限" - Takeaway: hard ceiling of TinyLlama/Gemma 2B on 10 VI; TinyLlama is English-only and the ceiling was unsupported.
+- 298 [zh] "Sony目前没有任何机型提供On-Device AI功能——Google Play上的MLC Chat或PocketPa" - Takeaway: Sony ships no on-device AI, and MLC Chat from Google Play; both wrong (MLC Chat is not on Google Play).
+- 299 [zh] "Xperia 1 VI/VIII屏幕开启持续推理时电池消耗约15%/小时；开启飞行模式可减少消耗" - Takeaway: 15 percent per hour battery figure had no source; replaced by qualitative heat and battery advice.
+- 300 [zh] "<strong>现行四款Xperia机型支持本地LLM推理，性能完全由内存和芯片组决定——全新Xperia 1 VIII" - Intro: "four current models" was wrong (also 10 VIII, 10 VII, 1 VII) and claimed no Sony on-device AI and absolute offline privacy.
+- 301 [zh] "Xperia 1 VIII于2026年6月发布，搭载Snapdragon 8 Elite Gen 5 SoC和最高16 " - Device paragraph: unsupported "comfortable headroom", "run reliably" and crash predictions; specs now from Sony and model sizes from Hugging Face.
+- 302 [zh] "7B+模型选Xperia 1 VIII或Xperia 1 VI；3B模型选Xperia 5 V；Xperia 10 VI" - One-sentence snippet: 7B+ advice on 12 GB phones unsupported; replaced by RAM-tier sentence.
+- 303 [zh] "应用安装说明，请参阅我们的<a href="/zh/prompt-bites/best-local-llm-apps-j" - Internal link sentence; rewritten, same target kept in the locale version.
+- 304 [zh] "Xperia 1 VIII（16 GB内存，Snapdragon 8 Elite Gen 5）是目前本地LLM性能最强的" - Old one-sentence snippet: two models at once on 1 VIII; unsupported.
+- 305 [zh] "本地LLM是一种直接在手机芯片上运行的AI模型，无需联网。在Xperia上，通过MLC Chat应用即可安装，无需Roo" - Plain-terms snippet: said no internet is needed at all and required MLC Chat; downloads need internet.
+- 306 [ja,zh] "Phi-4 Q4、Rinna 3.6B、Qwen3-4B、Qwen3-8B Q4" - Table cell listing Phi-4 Q4 and Qwen3-8B on 1 VIII; replaced by one starting model per row.
+- 307 [en,de,ja,pt,es,zh,ar,ko] "12 GB / Snapdragon 8 Gen 3" - Table cell "12 GB / Snapdragon 8 Gen 3"; new cell carries 12 or 16 GB per Sony.
+- 308 [ja,zh] "Phi-4 Q4、Rinna 3.6B、Qwen3-4B" - Table cell listing Phi-4 Q4 on 12 GB; unsupported.
+- 309 [zh] "TinyLlama 1.1B、Gemma 2B（仅限）" - Table cell limiting 10 VI to TinyLlama and Gemma 2B; replaced.
+- 310 [zh] "<strong>在Xperia上安装本地LLM只需三步，包含模型下载时间在内不超过30分钟。</strong> 整个过程" - Setup intro: "under 30 minutes" and "no special settings" unsupported.
+- 311 [zh] "第1步：从Google Play（Google Playストア）安装MLC Chat或PocketPal AI。两款应用" - Step 1: said MLC Chat is on Google Play and claimed speed comparison; MLC Chat is an APK, comparison unsupported.
+- 312 [zh] "第2步：通过Wi-Fi下载模型。模型大小参考：TinyLlama 1.1B Q4约0.7 GB，Rinna 3.6B Q" - Step 2: model size list (Phi-4 about 8 GB was wrong, 9.05 GB) and RAM claims; sizes now in the verified table. Wi-Fi advice kept.
+- 313 [zh] "第3步：将键盘切换为日语输入。启用了日语的Gboard或ATOK（在日本商务用户中广受欢迎）均可直接与MLC Chat和" - Step 3 keyboard: kept as step 4; dropped the claim that the model always replies in Japanese.
+- 314 [zh] "电池说明：Xperia 1 VI或Xperia 1 VIII在屏幕开启、全性能持续推理时预计每小时消耗约15%电量——更" - Battery note: unsourced 15 percent figure and AI-core throttling claim; heat, battery and airplane-mode advice kept qualitatively.
+- 315 [zh] "本地LLM应该选Xperia 1 VIII还是Xperia 1 VI？" - Old FAQ question (1 VIII versus 1 VI); replaced by "Which Xperia is best" covering all 16 GB and 12 GB models.
+- 316 [zh] "如果你想同时运行Phi-4 Q4和Qwen3-8B Q4，或者需要更多多任务余量，Xperia 1 VIII（16 GB" - Old answer: advised the 1 VIII for running Phi-4 and Qwen3-8B together; unsupported. The "no need to upgrade from 12 GB" point is kept.
+- 317 [zh] "仅限TinyLlama 1.1B和Gemma 2B Q4。Xperia 10 VI有6 GB内存和Snapdragon " - Old FAQ question on the 10 VI; replaced by one covering 10 VI and 10 V.
+- 318 [zh] "Rinna 3.6B Q4约需2 GB存储空间。Phi-4 Q4约需8 GB。Qwen3-8B Q4约需5 GB。Tin" - Old answer: "TinyLlama and Gemma only" and certain crashes; replaced by a hedged 1-2B recommendation.
+- 319 [zh] "Xperia 1 VI在屏幕开启、全性能持续推理时约每小时消耗15%电量。Xperia 5 V运行Rinna 3.6B时" - Old storage question; reworded to the model-size question.
+- 320 [zh] "可以——初始模型下载后完全离线运行。MLC Chat和PocketPal AI在模型存储于设备后，既不需要网络连接，也不" - Old answer: "fully offline" and "no data leaves your phone" absolute wording; replaced by what works offline and what uses the network.
+- 321 [zh] "Sony Xperia AI助手与本地LLM有什么区别？" - FAQ question about a Sony "Xperia AI Agent", a product not found on any Sony page; removed.
+- 322 [zh] "Sony Xperia AI助手（测试版）通过云端AI服务器处理请求——您的提示词和回复会经过Sony或第三方的基础设施" - FAQ answer describing the unverified "Xperia AI Agent" and absolute "data never leaves" privacy wording; removed.
+- 323 [ar] "⁨LLM⁩ محلي على ⁨Xperia⁩ باليابان ⁨2026⁩ | ⁨PromptQuorum⁩" - Old offline question; reworded.
+- 324 [ar] "⁨Xperia 1 VIII⁩ (⁨16 GB⁩) و⁨Xperia 1 VI⁩ (⁨12 GB⁩) يشغّلان ⁨" - Old answer: "fully offline" and "no data leaves your phone" absolute wording; replaced by what works offline and what uses the network.
+- 325 [ar] "نعم. أصبح Xperia 1 VIII (16 GB RAM، Snapdragon 8 Elite Gen 5" - Old lead: claimed Phi-4 Q4 and Qwen3-8B Q4 run together on the 1 VIII (about 14 GB of files) and required MLC Chat; unsupported.
+- 326 [ar] "نعم — Xperia 1 VIII (16 GB RAM، Snapdragon 8 Elite Gen 5) يش" - Old quick answer: same two-models-at-once and MLC Chat claims; replaced by the RAM-tier answer.
+- 327 [ar] "Xperia 1 VIII: 16 GB RAM — يشغّل Phi-4 Q4 وRinna 3.6B وQwen3" - Old bullet for 1 VIII: asserts 16 GB only (Sony lists 12 GB and 16 GB versions) and three large models; replaced.
+- 328 [ar] "Xperia 1 VI: 12 GB RAM — يشغّل Phi-4 Q4 وRinna 3.6B وQwen3-4" - Old RAM bullet: model lists were unsupported per device; replaced by RAM-tier bullets labelled as estimates.
+- 329 [ar] "Xperia 5 V: 8 GB RAM — يشغّل Rinna 3.6B وGemma 2B Q4" - Old RAM bullet: model lists were unsupported per device; replaced by RAM-tier bullets labelled as estimates.
+- 330 [ar] "Xperia 10 VI: 6 GB RAM — TinyLlama وGemma 2B فقط" - Old RAM bullet: model lists were unsupported per device; replaced by RAM-tier bullets labelled as estimates.
+- 331 [ar] "لا تتضمن Sony ميزات مشابهة لـ Galaxy AI — نموذج اللغة المحلي" - Claim that Sony offers no Galaxy AI style features; Sony lists Xperia Intelligence on its AI page, so the claim was wrong.
+- 332 [ar] "Xperia 1 VIII (16 GB RAM، Snapdragon 8 Elite Gen 5، متاح منذ" - Takeaway: 1 VIII "top pick" for two models at once; unsupported.
+- 333 [ar] "Xperia 1 VI (12 GB RAM، Snapdragon 8 Gen 3) لا يزال قادرًا ع" - Takeaway: 1 VI 7B+ with Phi-4 Q4 (9.05 GB file) on 12 GB; unsupported.
+- 334 [ar] "Xperia 5 V (8 GB RAM) يدير نماذج 3B بما فيها Rinna 3.6B وGem" - Takeaway: 5 V runs 3B models "without issues"; untested assurance, replaced by estimate.
+- 335 [ar] "Xperia 10 VI (6 GB RAM) مقتصر على النماذج دون 2B — TinyLlama" - Takeaway: hard ceiling of TinyLlama/Gemma 2B on 10 VI; TinyLlama is English-only and the ceiling was unsupported.
+- 336 [ar] "لا تتضمن Sony ميزات ذكاء اصطناعي على الجهاز في أي طراز حالي " - Takeaway: Sony ships no on-device AI, and MLC Chat from Google Play; both wrong (MLC Chat is not on Google Play).
+- 337 [ar] "يبلغ استهلاك البطارية حوالي 15% في الساعة مع الشاشة المضاءة " - Takeaway: 15 percent per hour battery figure had no source; replaced by qualitative heat and battery advice.
+- 338 [ar] "<strong>تدعم أربعة طرازات Xperia حالية استنتاج نماذج اللغة ا" - Intro: "four current models" was wrong (also 10 VIII, 10 VII, 1 VII) and claimed no Sony on-device AI and absolute offline privacy.
+- 339 [ar] "أُطلق Xperia 1 VIII في يونيو 2026 بمعالج Snapdragon 8 Elite " - Device paragraph: unsupported "comfortable headroom", "run reliably" and crash predictions; specs now from Sony and model sizes from Hugging Face.
+- 340 [ar] "استخدم Xperia 1 VIII أو Xperia 1 VI للنماذج 7B+؛ وXperia 5 V" - One-sentence snippet: 7B+ advice on 12 GB phones unsupported; replaced by RAM-tier sentence.
+- 341 [ar] "لتعليمات إعداد التطبيقات، راجع <a href="/ar/prompt-bites/bes" - Internal link sentence; rewritten, same target kept in the locale version.
+- 342 [ar] "Xperia 1 VIII (16 GB RAM، Snapdragon 8 Elite Gen 5) هو الأقد" - Old one-sentence snippet: two models at once on 1 VIII; unsupported.
+- 343 [ar] "نموذج اللغة المحلي هو نموذج ذكاء اصطناعي يعمل مباشرة على معا" - Plain-terms snippet: said no internet is needed at all and required MLC Chat; downloads need internet.
+- 344 [ar] "Phi-4 Q4، Rinna 3.6B، Qwen3-4B، Qwen3-8B Q4" - Table cell listing Phi-4 Q4 and Qwen3-8B on 1 VIII; replaced by one starting model per row.
+- 345 [en,de,ja,pt,es,zh,ar,ko] "12 GB / Snapdragon 8 Gen 3" - Table cell "12 GB / Snapdragon 8 Gen 3"; new cell carries 12 or 16 GB per Sony.
+- 346 [ar] "Phi-4 Q4، Rinna 3.6B، Qwen3-4B" - Table cell listing Phi-4 Q4 on 12 GB; unsupported.
+- 347 [ar] "TinyLlama 1.1B، Gemma 2B فقط" - Table cell limiting 10 VI to TinyLlama and Gemma 2B; replaced.
+- 348 [ar] "<strong>يستغرق تثبيت نموذج لغة محلي على Xperia ثلاث خطوات وأ" - Setup intro: "under 30 minutes" and "no special settings" unsupported.
+- 349 [ar] "الخطوة 1: ثبّت MLC Chat أو PocketPal AI من Google Play (Goog" - Step 1: said MLC Chat is on Google Play and claimed speed comparison; MLC Chat is an APK, comparison unsupported.
+- 350 [ar] "الخطوة 2: نزّل نموذجك عبر Wi-Fi. تتفاوت أحجام التنزيل: TinyL" - Step 2: model size list (Phi-4 about 8 GB was wrong, 9.05 GB) and RAM claims; sizes now in the verified table. Wi-Fi advice kept.
+- 351 [ar] "الخطوة 3: بدّل لوحة المفاتيح إلى الإدخال باليابانية. Gboard " - Step 3 keyboard: kept as step 4; dropped the claim that the model always replies in Japanese.
+- 352 [ar] "ملاحظة حول البطارية: يبلغ استهلاك البطارية حوالي 15% في السا" - Battery note: unsourced 15 percent figure and AI-core throttling claim; heat, battery and airplane-mode advice kept qualitatively.
+- 353 [ar] "هل أختار Xperia 1 VIII أم Xperia 1 VI لنماذج اللغة المحلية؟" - Old FAQ question (1 VIII versus 1 VI); replaced by "Which Xperia is best" covering all 16 GB and 12 GB models.
+- 354 [ar] "يُعد Xperia 1 VIII (16 GB RAM، Snapdragon 8 Elite Gen 5، متا" - Old answer: advised the 1 VIII for running Phi-4 and Qwen3-8B together; unsupported. The "no need to upgrade from 12 GB" point is kept.
+- 355 [ar] "هل يعمل نموذج اللغة المحلي على Xperia 10 VI؟" - Old FAQ question on the 10 VI; replaced by one covering 10 VI and 10 V.
+- 356 [ar] "فقط TinyLlama 1.1B و Gemma 2B Q4. يمتلك Xperia 10 VI ذاكرة R" - Old answer: "TinyLlama and Gemma only" and certain crashes; replaced by a hedged 1-2B recommendation.
+- 357 [ar] "كم مساحة تخزين يحتاجها النموذج على Xperia؟" - Old storage question; reworded to the model-size question.
+- 358 [ar] "يتطلب Rinna 3.6B Q4 تقريبًا 2 GB. يتطلب Phi-4 Q4 تقريبًا 8 G" - Old answer: Phi-4 "about 8 GB" was wrong (9.05 GB) and 64/128 GB advice was unsupported; replaced by verified file sizes.
+- 359 [ar] "كم يستهلك تشغيل نموذج لغة على Xperia من البطارية؟" - Old battery question; replaced by the heat and drain question.
+- 360 [ar] "حوالي 15% في الساعة مع الشاشة المضاءة أثناء الاستنتاج المستم" - Old answer: 15 percent per hour and 2-4 percent airplane-mode saving had no source; qualitative advice kept.
+- 361 [ar] "هل يعمل بدون إنترنت على Xperia؟" - Old offline question; reworded.
+- 362 [ar] "نعم — بالكامل بدون إنترنت بعد التنزيل الأولي للنموذج. لا يتط" - Old answer: "fully offline" and "no data leaves your phone" absolute wording; replaced by what works offline and what uses the network.
+- 363 [ar] "ما الفرق بين Sony Xperia AI Agent ونموذج اللغة المحلي؟" - FAQ question about a Sony "Xperia AI Agent", a product not found on any Sony page; removed.
+- 364 [ar] "يُوجّه Sony Xperia AI Agent (تجريبي) الطلبات عبر خوادم ذكاء " - FAQ answer describing the unverified "Xperia AI Agent" and absolute "data never leaves" privacy wording; removed.
+- 365 [ko] "Xperia 로컬 LLM 일본 2026 | Prompt Bites | PromptQuorum" - Old seoTitle with "Japan" and site-name filler; replaced by a title naming the RAM question, within the length budget.
+- 366 [ko] "Xperia 1 VIII (16 GB)와 Xperia 1 VI (12 GB)에서 MLC Chat으로 Phi-" - Old meta description: claimed Phi-4 Q4 runs on 12 GB phones and capped 6 GB at TinyLlama; Phi-4 Q4 is a 9.05 GB file and the caps were unsupported.
+- 367 [ko] "예. Xperia 1 VIII (16 GB RAM, Snapdragon 8 Elite Gen 5, 2026년" - Old lead: claimed Phi-4 Q4 and Qwen3-8B Q4 run together on the 1 VIII (about 14 GB of files) and required MLC Chat; unsupported.
+- 368 [ko] "예 — Xperia 1 VIII (16 GB RAM, Snapdragon 8 Elite Gen 5)는 MLC" - Old quick answer: same two-models-at-once and MLC Chat claims; replaced by the RAM-tier answer.
+- 369 [ko] "Xperia 1 VIII: 16 GB RAM — Phi-4 Q4, Rinna 3.6B, Qwen3-8B Q4" - Old bullet for 1 VIII: asserts 16 GB only (Sony lists 12 GB and 16 GB versions) and three large models; replaced.
+- 370 [ko] "Xperia 1 VI: 12 GB RAM — Phi-4 Q4, Rinna 3.6B, Qwen3-4B 실행 가" - Old RAM bullet: model lists were unsupported per device; replaced by RAM-tier bullets labelled as estimates.
+- 371 [ko] "Xperia 5 V: 8 GB RAM — Rinna 3.6B 및 Gemma 2B Q4 지원" - Old RAM bullet: model lists were unsupported per device; replaced by RAM-tier bullets labelled as estimates.
+- 372 [ko] "Xperia 10 VI: 6 GB RAM — TinyLlama와 Gemma 2B만 지원" - Old RAM bullet: model lists were unsupported per device; replaced by RAM-tier bullets labelled as estimates.
+- 373 [ko] "Sony는 Galaxy AI 유사 기능을 포함하지 않습니다 — MLC Chat을 통한 로컬 LLM이 그 공백" - Claim that Sony offers no Galaxy AI style features; Sony lists Xperia Intelligence on its AI page, so the claim was wrong.
+- 374 [ko] "Xperia 1 VIII (16 GB RAM, Snapdragon 8 Elite Gen 5, 2026년 6월" - Takeaway: 1 VIII "top pick" for two models at once; unsupported.
+- 375 [ko] "Xperia 1 VI (12 GB RAM, Snapdragon 8 Gen 3)는 여전히 7B+ 모델을 실행할" - Takeaway: 1 VI 7B+ with Phi-4 Q4 (9.05 GB file) on 12 GB; unsupported.
+- 376 [ko] "Xperia 5 V (8 GB RAM)는 Rinna 3.6B와 Gemma 2B Q4를 포함한 3B 모델을 문" - Takeaway: 5 V runs 3B models "without issues"; untested assurance, replaced by estimate.
+- 377 [ko] "Xperia 10 VI (6 GB RAM)는 Sub-2B 모델로 제한됩니다 — TinyLlama 1.1B와 " - Takeaway: hard ceiling of TinyLlama/Gemma 2B on 10 VI; TinyLlama is English-only and the ceiling was unsupported.
+- 378 [ko] "Sony는 현재 어떤 모델에도 On-Device AI 기능을 제공하지 않습니다 — Google Play의 M" - Takeaway: Sony ships no on-device AI, and MLC Chat from Google Play; both wrong (MLC Chat is not on Google Play).
+- 379 [ko] "Xperia 1 VI/VIII에서 화면 켠 상태로 연속 추론 시 배터리 소모는 시간당 약 15%입니다; 비행" - Takeaway: 15 percent per hour battery figure had no source; replaced by qualitative heat and battery advice.
+- 380 [ko] "<strong>현행 4개 Xperia 모델이 로컬 LLM 추론을 지원하며, 성능은 RAM과 칩셋에 의해 완전" - Intro: "four current models" was wrong (also 10 VIII, 10 VII, 1 VII) and claimed no Sony on-device AI and absolute offline privacy.
+- 381 [ko] "Xperia 1 VIII는 2026년 6월 출시되었으며, Snapdragon 8 Elite Gen 5 SoC" - Device paragraph: unsupported "comfortable headroom", "run reliably" and crash predictions; specs now from Sony and model sizes from Hugging Face.
+- 382 [ko] "Xperia 1 VIII 또는 Xperia 1 VI는 7B+ 모델에, Xperia 5 V는 3B 모델에, X" - One-sentence snippet: 7B+ advice on 12 GB phones unsupported; replaced by RAM-tier sentence.
+- 383 [ko] "앱 설정 안내는 <a href="/ko/prompt-bites/best-local-llm-apps-japan" - Internal link sentence; rewritten, same target kept in the locale version.
+- 384 [ko] "Xperia 1 VIII (16 GB RAM, Snapdragon 8 Elite Gen 5)는 현재 로컬 L" - Old one-sentence snippet: two models at once on 1 VIII; unsupported.
+- 385 [ko] "로컬 LLM이란 인터넷 연결 없이 스마트폰의 칩에서 직접 실행되는 AI 모델입니다. Xperia에서는 MLC" - Plain-terms snippet: said no internet is needed at all and required MLC Chat; downloads need internet.
+- 386 [en,de,fr,pt,es,ko] "Phi-4 Q4, Rinna 3.6B, Qwen3-4B, Qwen3-8B Q4" - Table cell listing Phi-4 Q4 and Qwen3-8B on 1 VIII; replaced by one starting model per row.
+- 387 [en,de,ja,pt,es,zh,ar,ko] "12 GB / Snapdragon 8 Gen 3" - Table cell "12 GB / Snapdragon 8 Gen 3"; new cell carries 12 or 16 GB per Sony.
+- 388 [en,de,fr,pt,es,ko] "Phi-4 Q4, Rinna 3.6B, Qwen3-4B" - Table cell listing Phi-4 Q4 on 12 GB; unsupported.
+- 389 [ko] "TinyLlama 1.1B, Gemma 2B만" - Table cell limiting 10 VI to TinyLlama and Gemma 2B; replaced.
+- 390 [ko] "<strong>Xperia에 로컬 LLM을 설치하는 데는 3단계가 필요하며, 모델 다운로드 시간을 포함해 3" - Setup intro: "under 30 minutes" and "no special settings" unsupported.
+- 391 [ko] "1단계: Google Play 스토어 (Google Playストア)에서 MLC Chat 또는 PocketPa" - Step 1: said MLC Chat is on Google Play and claimed speed comparison; MLC Chat is an APK, comparison unsupported.
+- 392 [ko] "2단계: Wi-Fi로 모델을 다운로드합니다. 다운로드 크기 기준: TinyLlama 1.1B Q4 약 0.7" - Step 2: model size list (Phi-4 about 8 GB was wrong, 9.05 GB) and RAM claims; sizes now in the verified table. Wi-Fi advice kept.
+- 393 [ko] "3단계: 키보드를 일본어 입력으로 전환합니다. 일본어가 활성화된 Gboard 또는 ATOK (일본에서 비즈니" - Step 3 keyboard: kept as step 4; dropped the claim that the model always replies in Japanese.
+- 394 [ko] "배터리 관련: Xperia 1 VI 또는 Xperia 1 VIII에서 화면 켠 상태로 연속 추론 시 시간당 " - Battery note: unsourced 15 percent figure and AI-core throttling claim; heat, battery and airplane-mode advice kept qualitatively.
+- 395 [ko] "로컬 LLM용으로 Xperia 1 VIII와 Xperia 1 VI 중 무엇을 선택해야 합니까?" - Old FAQ question (1 VIII versus 1 VI); replaced by "Which Xperia is best" covering all 16 GB and 12 GB models.
+- 396 [ko] "Phi-4 Q4와 Qwen3-8B Q4를 동시에 실행하고 싶거나 더 많은 멀티태스킹 여유가 필요하다면 Xpe" - Old answer: advised the 1 VIII for running Phi-4 and Qwen3-8B together; unsupported. The "no need to upgrade from 12 GB" point is kept.
+- 397 [ko] "Xperia 10 VI에서 로컬 LLM이 작동합니까?" - Old FAQ question on the 10 VI; replaced by one covering 10 VI and 10 V.
+- 398 [ko] "TinyLlama 1.1B와 Gemma 2B Q4만 작동합니다. Xperia 10 VI는 6 GB RAM과 " - Old answer: "TinyLlama and Gemma only" and certain crashes; replaced by a hedged 1-2B recommendation.
+- 399 [ko] "Xperia에서 모델이 필요한 저장 공간은 얼마입니까?" - Old storage question; reworded to the model-size question.
+- 400 [ko] "Rinna 3.6B Q4는 약 2 GB의 저장 공간이 필요합니다. Phi-4 Q4는 약 8 GB가 필요합니다" - Old answer: Phi-4 "about 8 GB" was wrong (9.05 GB) and 64/128 GB advice was unsupported; replaced by verified file sizes.
+- 401 [ko] "Xperia에서 LLM 실행 시 배터리가 얼마나 소모됩니까?" - Old battery question; replaced by the heat and drain question.
+- 402 [ko] "Xperia 1 VI에서 화면 켠 상태로 전체 성능으로 연속 추론 시 시간당 약 15%의 배터리가 소모됩니다" - Old answer: 15 percent per hour and 2-4 percent airplane-mode saving had no source; qualitative advice kept.
+- 403 [ko] "예 — 최초 모델 다운로드 후에는 완전 오프라인으로 동작합니다. MLC Chat과 PocketPal AI는 " - Old offline question; reworded.
+- 404 [ko] "Sony Xperia AI Agent와 로컬 LLM의 차이는 무엇입니까?" - FAQ question about a Sony "Xperia AI Agent", a product not found on any Sony page; removed.
+- 405 [ko] "Sony Xperia AI Agent (베타)는 클라우드 AI 서버를 통해 요청을 처리합니다 — 사용자의 프" - FAQ answer describing the unverified "Xperia AI Agent" and absolute "data never leaves" privacy wording; removed.
+- [code] Unused de/fr/ja/zh sub-keys inside the EN quickAnswerTop: never rendered for those locales; removed.
+- [code] Section body2 old prose (setup): rebuilt as numbered steps; MLC Chat, battery and privacy points moved to the alternatives and safety sections.
+
+## 2026-12-18 (vs HEAD)
+- Local LLM on Xperia (2026): Which Models Fit Your RAM
+- Run a local LLM on Xperia: RAM by 1, 5 and 10 series phone, which model files suit 6 to 16 GB, and how to set up PocketPal AI from Google Play.
+- Yes. RAM decides the model size: about 1–2B on 6 GB, 4B on 8 GB, and 8–9B on 12–16 GB. PocketPal AI from Google Play is a simple start.
+- Yes. RAM decides what fits: Xperia 1-series phones have 12 or 16 GB, the 5 V has 8 GB, and 10-series phones have 6 or 8 GB. PocketPal AI from Google Play loads model files on the phone without root.
+- 6 GB (10 VI, 10 V): start with a 1–2B model
+- 8 GB (10 VIII, 10 VII, 5 V): a 4B model
+- 12 or 16 GB (1 VIII, 1 VII, 1 VI, 1 V): 8–9B models
+- The RAM guidance is a PromptQuorum estimate, not a measurement
+- 6 GB (10 VI, 10 V): LFM2.5-1.2B-JP (0.73 GB)
+- 8 GB (10 VIII, 10 VII, 5 V): Qwen3.5 4B, about 3.0 GB
+- 12–16 GB (1 series): Llama-3-ELYZA-JP-8B or Qwen3.5 9B
+- PocketPal AI installs from Google Play; no root needed
+- Xperia RAM and Chip by Model
+- <strong>RAM decides which model fits; the chip mainly affects how fast it answers.</strong> The RAM and chip figures below come from [Sony Japan\'s Xperia spec comparison](https://www.sony.jp/xperia/xperia/compare/).
+- The Xperia 1 VIII, 1 VII, 1 VI and 1 V come with 12 GB, and some configurations have 16 GB (on SIM-free models). Check your order page or box, because the model name alone does not tell you which one you have.
+- Android and other apps use part of the RAM, so not all of it is free for a model. The Xperia 10 VIII also offers up to 6 GB of virtual RAM, which borrows storage; do not count it when choosing a model size.
+- For an app-by-app comparison, see the [Android LLM apps for Japan guide](/prompt-bites/best-local-llm-apps-japan-android).
+- An Xperia with 12 or 16 GB RAM can hold 8–9B models, an 8 GB Xperia suits 4B models, and a 6 GB Xperia should start with 1–2B models.
+- A local LLM is an AI model that runs on the phone\'s own chip. You need an internet connection to download the app and the model; chatting with a downloaded model does not need one.
+- 12 or 16 GB / Snapdragon 8 Elite Gen 5
+- 12 or 16 GB / Snapdragon 8 Elite
+- 12 or 16 GB / Snapdragon 8 Gen 3
+- 12 or 16 GB / Snapdragon 8 Gen 2
+- 8 GB / Snapdragon 6 Gen 3
+- 8 GB / Snapdragon 6 Gen 3
+- Which Model File to Download
+- <strong>Pick the file size first: a model has to fit in free RAM, not only in storage.</strong> Sizes are for 4-bit (Q4) GGUF files on Hugging Face; the RAM column is a PromptQuorum estimate, not a measurement.
+- LFM2.5-1.2B-JP and Llama-3-ELYZA-JP-8B come from their developers ([Liquid AI](https://huggingface.co/LiquidAI/LFM2.5-1.2B-JP-GGUF), [ELYZA](https://huggingface.co/elyza/Llama-3-ELYZA-JP-8B-GGUF)). The Qwen3.5 and Rinna files are community conversions, so check the model card and licence before use.
+- Phi-4 is a 14B model with a 9.05 GB Q4 file, so it is a poor fit for a phone; Phi-4-mini (2.49 GB) is the smaller sibling. TinyLlama 1.1B (0.67 GB) is an English model and not a good choice for Japanese.
+- Japanese; Llama 3 licence
+- Set Up PocketPal AI in Four Steps
+- <strong>PocketPal AI is an open-source (MIT) app that runs GGUF models on the phone and needs no root access.</strong> The latest release is 1.25.1 from December 2, 2026 ([GitHub releases](https://github.com/a-ghorbani/pocketpal-ai/releases)). Its store listing says to expect 6 GB of RAM or more for
+- 1. Install [PocketPal AI from Google Play](https://play.google.com/store/apps/details?id=com.pocketpalai&hl=en). Chat is free; an optional one-time purchase adds extra features.
+- 2. On Wi-Fi, open the model list and download a model, or add a GGUF file from Hugging Face. Keep several GB of storage free beyond the file size.
+- 3. Load the model and start chatting. If it fails to load or the app closes, close other apps or pick a smaller file.
+- 4. Type with your usual Japanese keyboard, such as Gboard or ATOK. Whether the answer is good Japanese depends on the model, not the keyboard.
+- Other options: [Google AI Edge Gallery](https://play.google.com/store/apps/details?id=com.google.ai.edge.gallery&hl=en) (Apache 2.0, Android 12 or later, release 1.0.25 of December 17, 2026) and MLC Chat, which is not on Google Play and is installed as an [APK linked from MLC\'s documentation](https
+- <strong>MLC Chat warning:</strong> the Android demo APK has had no new release since September 26, 2024, so it may be outdated. Check before relying on it. MLC describes it as built for the Samsung S23.
+- Battery, Heat, Privacy and Limits
+- <strong>Running a model on the phone works the chip hard, so expect faster battery drain and a warmer phone.</strong> Stop if Android shows a temperature warning, and do not run long sessions under bedding, in direct sun or while the phone is already hot from charging.
+- PocketPal\'s developer states that chats stay on the phone unless you turn on an online feature such as web search, a remote server or an online system voice. The app still uses the network for things like model downloads ([privacy note](https://github.com/a-ghorbani/pocketpal-ai#readme)). Read each
+- Processing on the phone avoids sending your prompt text to a cloud AI provider. Whether your use meets Japan\'s Act on the Protection of Personal Information (APPI) depends on your case; this is not legal advice.
+- Sony\'s [Xperia AI page](https://www.sony.jp/xperia/special/ai/) lists Xperia Intelligence (camera, display and audio) and Google AI such as Gemini, for which it says an internet connection is required. The page does not describe loading a model of your own.
+- Small models make mistakes and do not know current events unless an online search is turned on. Check important answers.
+- [Sony Japan: Xperia spec comparison](https://www.sony.jp/xperia/xperia/compare/)
+- [Sony Japan: Xperia AI features](https://www.sony.jp/xperia/special/ai/)
+- [PocketPal AI on GitHub](https://github.com/a-ghorbani/pocketpal-ai)
+- [Google AI Edge Gallery on GitHub](https://github.com/google-ai-edge/gallery)
+- [MLC Chat APK releases](https://github.com/mlc-ai/binary-mlc-llm-libs/releases)
+- [Phi-4 GGUF file sizes on Hugging Face](https://huggingface.co/bartowski/phi-4-GGUF)
+- [Qwen3.5 4B model card](https://huggingface.co/Qwen/Qwen3.5-4B)
+- [Rinna 3.6B GGUF conversion](https://huggingface.co/mmnga/rinna-japanese-gpt-neox-3.6b-instruction-ppo-gguf)
+- Which Xperia is best for a local LLM?
+- For model size, any 1-series phone with 16 GB RAM (1 VIII, 1 VII, 1 VI or 1 V) gives the most room, followed by the 12 GB versions. A newer chip answers faster, but it does not make a larger model fit. If you already own a 12 GB Xperia 1, you do not need to upgrade just to try local models.
+- Can an Xperia 10 VI or 10 V run a local LLM?
+- Yes, with small files. Both have 6 GB RAM, so start with a 1–2B model such as LFM2.5-1.2B-JP (0.73 GB). A 4B model may load but leaves little memory and can close the app.
+- What about older Xperia phones?
+- The same RAM rule applies. Sony lists 12 or 16 GB for the Xperia 1 IV, 8 GB for the 5 IV and 5 III, and 6 GB for the 10 IV. The Xperia Ace III has 4 GB, which is below the 6 GB PocketPal suggests. Older chips answer more slowly.
+- How much storage does a model need?
+- About the size of the file: from 0.73 GB for LFM2.5-1.2B-JP to 6.2 GB for Qwen3.5 9B, plus the app. Keep spare space and download over Wi-Fi.
+- Chatting with a downloaded model in PocketPal AI works without a connection, including in airplane mode (機内モード). Downloading the app and models needs the internet, and online features such as web search or a remote server do too.
+- Why does my Xperia get hot or drain quickly?
+- Text generation keeps the chip busy. Use a smaller model, keep sessions short, remove a thick case if the phone is warm and pause when Android warns about temperature.
+- Lokales LLM auf dem Xperia (2026): Modelle nach RAM
+- Lokales LLM auf dem Xperia: RAM der 1er-, 5er- und 10er-Modelle, passende Modelldateien für 6 bis 16 GB und PocketPal AI aus Google Play einrichten.
+- Xperia-Besitzer in Japan, die lokale LLMs ausführen möchten
+- /power-local-llm/run-ai-on-tablet-ipad-android
+- best-local-llm-apps-japan-android
+- best-ollama-models-4gb-vram
+- Ja. Der RAM bestimmt die Modellgröße: etwa 1–2B bei 6 GB, 4B bei 8 GB, 8–9B bei 12–16 GB. PocketPal AI (Google Play) ist ein guter Start.
+- Ja. Der RAM entscheidet, was passt: Die Xperia-1-Reihe hat 12 oder 16 GB, das 5 V 8 GB, die 10er-Reihe 6 oder 8 GB. PocketPal AI aus Google Play lädt Modelldateien auf dem Gerät, ohne Root.
+- 6 GB (10 VI, 10 V): mit einem 1–2B-Modell beginnen
+- 8 GB (10 VIII, 10 VII, 5 V): ein 4B-Modell
+- 12 oder 16 GB (1 VIII, 1 VII, 1 VI, 1 V): 8–9B-Modelle
+- Die RAM-Angaben sind eine Schätzung von PromptQuorum, keine Messung
+- 6 GB (10 VI, 10 V): LFM2.5-1.2B-JP (0,73 GB)
+- 8 GB (10 VIII, 10 VII, 5 V): Qwen3.5 4B, etwa 3,0 GB
+- 12–16 GB (1er-Reihe): Llama-3-ELYZA-JP-8B oder Qwen3.5 9B
+- PocketPal AI kommt aus Google Play; kein Root nötig
+- RAM und Chip nach Xperia-Modell
+- <strong>Der RAM bestimmt, welches Modell passt; der Chip beeinflusst vor allem, wie schnell es antwortet.</strong> Die Angaben zu RAM und Chip stammen aus dem [Xperia-Datenvergleich von Sony Japan](https://www.sony.jp/xperia/xperia/compare/).
+- Xperia 1 VIII, 1 VII, 1 VI und 1 V haben 12 GB, einige Varianten 16 GB (bei SIM-free-Modellen). Prüfen Sie Bestellseite oder Verpackung, denn der Modellname allein verrät nicht, welche Variante Sie haben.
+- Android und andere Apps belegen einen Teil des RAM, also steht nicht alles für ein Modell zur Verfügung. Das Xperia 10 VIII bietet zudem bis zu 6 GB virtuellen RAM, der Speicherplatz nutzt; rechnen Sie ihn bei der Modellgröße nicht mit.
+- Einen Vergleich der Apps finden Sie im [Leitfaden zu Android-LLM-Apps für Japan](/de/prompt-bites/best-local-llm-apps-japan-android).
+- Ein Xperia mit 12 oder 16 GB RAM fasst 8–9B-Modelle, ein Xperia mit 8 GB eignet sich für 4B-Modelle, und ein Xperia mit 6 GB sollte mit 1–2B-Modellen beginnen.
+- Ein lokales LLM ist ein KI-Modell, das auf dem eigenen Chip des Smartphones läuft. Zum Herunterladen von App und Modell braucht man Internet; zum Chatten mit einem geladenen Modell nicht.
+- 12 oder 16 GB / Snapdragon 8 Elite Gen 5
+- 12 oder 16 GB / Snapdragon 8 Elite
+- 12 oder 16 GB / Snapdragon 8 Gen 3
+- 12 oder 16 GB / Snapdragon 8 Gen 2
+- 8 GB / Snapdragon 6 Gen 3
+- 8 GB / Snapdragon 6 Gen 3
+- Welche Modelldatei Sie laden sollten
+- <strong>Wählen Sie zuerst die Dateigröße: Ein Modell muss in den freien RAM passen, nicht nur in den Speicher.</strong> Die Größen gelten für 4-Bit-GGUF-Dateien (Q4) auf Hugging Face; die RAM-Spalte ist eine Schätzung von PromptQuorum, keine Messung.
+- LFM2.5-1.2B-JP und Llama-3-ELYZA-JP-8B stammen von den Entwicklern ([Liquid AI](https://huggingface.co/LiquidAI/LFM2.5-1.2B-JP-GGUF), [ELYZA](https://huggingface.co/elyza/Llama-3-ELYZA-JP-8B-GGUF)). Die Dateien für Qwen3.5 und Rinna sind Community-Konvertierungen; prüfen Sie vorher Modellkarte und L
+- Phi-4 ist ein 14B-Modell mit einer 9,05 GB großen Q4-Datei und passt schlecht auf ein Smartphone; Phi-4-mini (2,49 GB) ist die kleinere Variante. TinyLlama 1.1B (0,67 GB) ist ein englisches Modell und für Japanisch keine gute Wahl.
+- Japanisch; Llama-3-Lizenz
+- PocketPal AI in vier Schritten einrichten
+- <strong>PocketPal AI ist eine Open-Source-App (MIT), die GGUF-Modelle auf dem Smartphone ausführt und keinen Root-Zugriff braucht.</strong> Die neueste Version ist 1.25.1 vom 2. Dezember 2026 ([GitHub-Releases](https://github.com/a-ghorbani/pocketpal-ai/releases)). Laut Store-Eintrag sollte man für 
+- 1. [PocketPal AI aus Google Play](https://play.google.com/store/apps/details?id=com.pocketpalai&hl=de) installieren. Der Chat ist kostenlos; ein optionaler Einmalkauf bringt Zusatzfunktionen.
+- 2. Im WLAN die Modellliste öffnen und ein Modell herunterladen oder eine GGUF-Datei von Hugging Face hinzufügen. Neben der Dateigröße mehrere GB Speicher frei halten.
+- 3. Modell laden und losschreiben. Lädt es nicht oder schließt sich die App, andere Apps beenden oder eine kleinere Datei wählen.
+- 4. Mit Ihrer gewohnten japanischen Tastatur tippen, etwa Gboard oder ATOK. Wie gut das Japanisch der Antwort ist, hängt vom Modell ab, nicht von der Tastatur.
+- Weitere Möglichkeiten: [Google AI Edge Gallery](https://play.google.com/store/apps/details?id=com.google.ai.edge.gallery&hl=de) (Apache 2.0, ab Android 12, Version 1.0.25 vom 17. Dezember 2026) und MLC Chat, das nicht in Google Play steht und als [APK aus der MLC-Dokumentation](https://llm.mlc.ai/do
+- <strong>Warnung zu MLC Chat:</strong> Für die Android-Demo-APK gab es seit dem 26. September 2024 kein neues Release, sie ist also möglicherweise veraltet. Prüfen Sie das, bevor Sie sich darauf verlassen. MLC beschreibt sie als für das Samsung S23 gebaut.
+- Akku, Wärme, Datenschutz und Grenzen
+- <strong>Ein Modell auf dem Smartphone fordert den Chip stark, daher entlädt sich der Akku schneller und das Gerät wird wärmer.</strong> Hören Sie auf, wenn Android eine Temperaturwarnung zeigt, und führen Sie keine langen Sitzungen unter Bettzeug, in praller Sonne oder bei vom Laden bereits heißem G
+- Laut dem Entwickler von PocketPal bleiben Chats auf dem Gerät, solange Sie keine Online-Funktion wie Websuche, einen Remote-Server oder eine Online-Systemstimme einschalten. Die App nutzt trotzdem das Netz, etwa für Modell-Downloads ([Datenschutzhinweis](https://github.com/a-ghorbani/pocketpal-ai#re
+- Die Verarbeitung auf dem Gerät vermeidet, dass Ihr Prompt-Text an einen Cloud-KI-Anbieter geschickt wird. Ob Ihre Nutzung dem japanischen Datenschutzgesetz APPI entspricht, hängt vom Einzelfall ab; dies ist keine Rechtsberatung.
+- Sonys [Xperia-KI-Seite](https://www.sony.jp/xperia/special/ai/) nennt Xperia Intelligence (Kamera, Display und Audio) sowie Google-KI wie Gemini, für die laut Sony eine Internetverbindung nötig ist. Das Laden eines eigenen Modells beschreibt die Seite nicht.
+- Kleine Modelle machen Fehler und kennen keine aktuellen Ereignisse, solange keine Online-Suche eingeschaltet ist. Prüfen Sie wichtige Antworten.
+- [Sony Japan: Xperia-Datenvergleich](https://www.sony.jp/xperia/xperia/compare/)
+- [Sony Japan: KI-Funktionen von Xperia](https://www.sony.jp/xperia/special/ai/)
+- [PocketPal AI auf GitHub](https://github.com/a-ghorbani/pocketpal-ai)
+- [Google AI Edge Gallery auf GitHub](https://github.com/google-ai-edge/gallery)
+- [MLC-Chat-APK-Releases](https://github.com/mlc-ai/binary-mlc-llm-libs/releases)
+- [Phi-4-GGUF-Dateigrößen auf Hugging Face](https://huggingface.co/bartowski/phi-4-GGUF)
+- [Modellkarte Qwen3.5 4B](https://huggingface.co/Qwen/Qwen3.5-4B)
+- [GGUF-Konvertierung von Rinna 3.6B](https://huggingface.co/mmnga/rinna-japanese-gpt-neox-3.6b-instruction-ppo-gguf)
+- Welches Xperia eignet sich am besten für ein lokales LLM?
+- Für die Modellgröße bietet jedes Gerät der 1er-Reihe mit 16 GB RAM (1 VIII, 1 VII, 1 VI oder 1 V) am meisten Platz, danach folgen die 12-GB-Versionen. Ein neuerer Chip antwortet schneller, lässt aber kein größeres Modell hineinpassen. Wer bereits ein Xperia 1 mit 12 GB hat, muss nicht allein zum Aus
+- Kann ein Xperia 10 VI oder 10 V ein lokales LLM ausführen?
+- Ja, mit kleinen Dateien. Beide haben 6 GB RAM, beginnen Sie also mit einem 1–2B-Modell wie LFM2.5-1.2B-JP (0,73 GB). Ein 4B-Modell lädt eventuell, lässt aber wenig Speicher und kann die App beenden.
+- Was ist mit älteren Xperia-Smartphones?
+- Dieselbe RAM-Regel gilt. Sony nennt 12 oder 16 GB für das Xperia 1 IV, 8 GB für 5 IV und 5 III und 6 GB für das 10 IV. Das Xperia Ace III hat 4 GB und liegt unter den 6 GB, die PocketPal empfiehlt. Ältere Chips antworten langsamer.
+- Wie viel Speicher braucht ein Modell?
+- Ungefähr die Dateigröße: von 0,73 GB bei LFM2.5-1.2B-JP bis 6,2 GB bei Qwen3.5 9B, dazu die App. Halten Sie Reserve frei und laden Sie im WLAN.
+- Das Chatten mit einem geladenen Modell in PocketPal AI funktioniert ohne Verbindung, auch im Flugmodus (機内モード). Zum Herunterladen von App und Modellen ist Internet nötig, ebenso für Online-Funktionen wie Websuche oder Remote-Server.
+- Warum wird mein Xperia heiß oder entlädt sich schnell?
+- Die Texterzeugung lastet den Chip aus. Nutzen Sie ein kleineres Modell, halten Sie Sitzungen kurz, nehmen Sie bei warmem Gerät eine dicke Hülle ab und pausieren Sie bei einer Temperaturwarnung von Android.
+- LLM local sur Xperia (2026) : le modèle selon la RAM
+- LLM local sur Xperia : la RAM des séries 1, 5 et 10, les fichiers de modèles adaptés à 6–16 Go et l\'installation de PocketPal AI depuis Google Play.
+- Propriétaires de Xperia au Japon souhaitant exécuter des LLM locaux
+- /power-local-llm/run-ai-on-tablet-ipad-android
+- best-local-llm-apps-japan-android
+- best-ollama-models-4gb-vram
+- Oui. La RAM décide de la taille : environ 1–2B avec 6 Go, 4B avec 8 Go, 8–9B avec 12–16 Go. PocketPal AI (Google Play) suffit pour débuter.
+- Oui. La RAM décide de ce qui tient : les Xperia 1 ont 12 ou 16 Go, le 5 V 8 Go, les Xperia 10 6 ou 8 Go. PocketPal AI, sur Google Play, charge des fichiers de modèles sur le téléphone, sans root.
+- 6 Go (10 VI, 10 V) : commencez par un modèle 1–2B
+- 8 Go (10 VIII, 10 VII, 5 V) : un modèle 4B
+- 12 ou 16 Go (1 VIII, 1 VII, 1 VI, 1 V) : modèles 8–9B
+- Ces repères de RAM sont une estimation de PromptQuorum, pas une mesure
+- 6 Go (10 VI, 10 V) : LFM2.5-1.2B-JP (0.73 Go)
+- 8 Go (10 VIII, 10 VII, 5 V) : Qwen3.5 4B, environ 3.0 Go
+- 12–16 Go (série 1) : Llama-3-ELYZA-JP-8B ou Qwen3.5 9B
+- PocketPal AI s\'installe depuis Google Play, sans root
+- RAM et puce selon le modèle Xperia
+- <strong>La RAM décide quel modèle tient ; la puce influe surtout sur la vitesse de réponse.</strong> Les données de RAM et de puce proviennent du [comparatif Xperia de Sony Japon](https://www.sony.jp/xperia/xperia/compare/).
+- Les Xperia 1 VIII, 1 VII, 1 VI et 1 V ont 12 Go, et certaines versions 16 Go (sur les modèles SIM-free). Vérifiez votre page de commande ou la boîte, car le nom du modèle ne suffit pas à savoir laquelle vous avez.
+- Android et les autres applications occupent une partie de la RAM : tout n\'est pas libre pour un modèle. Le Xperia 10 VIII propose aussi jusqu\'à 6 Go de RAM virtuelle, prise sur le stockage ; ne la comptez pas pour choisir la taille du modèle.
+- Pour comparer les applications, consultez le [guide des applications LLM Android pour le Japon](/fr/prompt-bites/best-local-llm-apps-japan-android).
+- Un Xperia de 12 ou 16 Go de RAM accueille des modèles 8–9B, un Xperia de 8 Go convient aux modèles 4B et un Xperia de 6 Go devrait commencer par des modèles 1–2B.
+- Un LLM local est un modèle d\'IA qui s\'exécute sur la puce du téléphone. Il faut internet pour télécharger l\'application et le modèle ; discuter avec un modèle téléchargé n\'en demande pas.
+- 12 ou 16 Go / Snapdragon 8 Elite Gen 5
+- 12 ou 16 Go / Snapdragon 8 Elite
+- 12 ou 16 Go / Snapdragon 8 Gen 3
+- 12 ou 16 Go / Snapdragon 8 Gen 2
+- 8 Go / Snapdragon 6 Gen 3
+- 8 Go / Snapdragon 6 Gen 3
+- Quel fichier de modèle télécharger
+- <strong>Choisissez d\'abord la taille du fichier : un modèle doit tenir dans la RAM libre, pas seulement dans le stockage.</strong> Les tailles concernent des fichiers GGUF 4 bits (Q4) sur Hugging Face ; la colonne RAM est une estimation de PromptQuorum, pas une mesure.
+- LFM2.5-1.2B-JP et Llama-3-ELYZA-JP-8B sont publiés par leurs développeurs ([Liquid AI](https://huggingface.co/LiquidAI/LFM2.5-1.2B-JP-GGUF), [ELYZA](https://huggingface.co/elyza/Llama-3-ELYZA-JP-8B-GGUF)). Les fichiers Qwen3.5 et Rinna sont des conversions communautaires : vérifiez la fiche du modèl
+- Phi-4 est un modèle 14B dont le fichier Q4 pèse 9.05 Go : il convient mal à un téléphone ; Phi-4-mini (2.49 Go) en est la version réduite. TinyLlama 1.1B (0.67 Go) est un modèle anglais, peu adapté au japonais.
+- Japonais ; licence LFM1.0
+- Japonais ; licence Llama 3
+- Installer PocketPal AI en quatre étapes
+- <strong>PocketPal AI est une application open source (MIT) qui exécute des modèles GGUF sur le téléphone, sans accès root.</strong> La dernière version est la 1.25.1 du 2 décembre 2026 ([versions sur GitHub](https://github.com/a-ghorbani/pocketpal-ai/releases)). Sa fiche sur le store indique de prév
+- 1. Installez [PocketPal AI depuis Google Play](https://play.google.com/store/apps/details?id=com.pocketpalai&hl=fr). La discussion est gratuite ; un achat unique facultatif ajoute des fonctions.
+- 2. En Wi-Fi, ouvrez la liste des modèles et téléchargez-en un, ou ajoutez un fichier GGUF depuis Hugging Face. Gardez plusieurs Go libres en plus de la taille du fichier.
+- 3. Chargez le modèle et commencez à discuter. S\'il ne se charge pas ou si l\'application se ferme, fermez les autres applications ou prenez un fichier plus petit.
+- 4. Saisissez avec votre clavier japonais habituel, par exemple Gboard ou ATOK. La qualité du japonais de la réponse dépend du modèle, pas du clavier.
+- Autres options : [Google AI Edge Gallery](https://play.google.com/store/apps/details?id=com.google.ai.edge.gallery&hl=fr) (Apache 2.0, Android 12 ou plus, version 1.0.25 du 17 décembre 2026) et MLC Chat, absent de Google Play et installé sous forme d\'[APK lié dans la documentation MLC](https://llm.
+- <strong>Avertissement sur MLC Chat :</strong> l\'APK de démonstration Android n\'a pas eu de nouvelle version depuis le 26 septembre 2024 et peut être dépassé. Vérifiez avant de vous y fier. MLC le décrit comme conçu pour le Samsung S23.
+- Batterie, chaleur, vie privée et limites
+- <strong>Exécuter un modèle sur le téléphone sollicite fortement la puce : la batterie se vide plus vite et l\'appareil chauffe.</strong> Arrêtez si Android affiche une alerte de température, et évitez les longues sessions sous une couette, en plein soleil ou quand le téléphone est déjà chaud à cause
+- Le développeur de PocketPal indique que les discussions restent sur le téléphone tant que vous n\'activez pas une fonction en ligne comme la recherche web, un serveur distant ou une voix système en ligne. L\'application utilise tout de même le réseau, par exemple pour télécharger des modèles ([note 
+- Le traitement sur le téléphone évite d\'envoyer le texte de vos requêtes à un fournisseur d\'IA dans le cloud. La conformité de votre usage à la loi japonaise sur la protection des informations personnelles (APPI) dépend de votre situation ; ceci n\'est pas un conseil juridique.
+- La [page IA de Xperia chez Sony](https://www.sony.jp/xperia/special/ai/) présente Xperia Intelligence (appareil photo, écran et audio) et l\'IA de Google comme Gemini, pour laquelle Sony précise qu\'une connexion internet est nécessaire. La page ne décrit pas le chargement d\'un modèle de votre choi
+- Les petits modèles se trompent et ignorent l\'actualité tant qu\'aucune recherche en ligne n\'est activée. Vérifiez les réponses importantes.
+- [Sony Japon : comparatif des Xperia](https://www.sony.jp/xperia/xperia/compare/)
+- [Sony Japon : fonctions IA de Xperia](https://www.sony.jp/xperia/special/ai/)
+- [PocketPal AI sur GitHub](https://github.com/a-ghorbani/pocketpal-ai)
+- [Google AI Edge Gallery sur GitHub](https://github.com/google-ai-edge/gallery)
+- [Versions de l\'APK MLC Chat](https://github.com/mlc-ai/binary-mlc-llm-libs/releases)
+- [Tailles des fichiers GGUF Phi-4 sur Hugging Face](https://huggingface.co/bartowski/phi-4-GGUF)
+- [Fiche du modèle Qwen3.5 4B](https://huggingface.co/Qwen/Qwen3.5-4B)
+- [Conversion GGUF de Rinna 3.6B](https://huggingface.co/mmnga/rinna-japanese-gpt-neox-3.6b-instruction-ppo-gguf)
+- Quel Xperia est le meilleur pour un LLM local ?
+- Pour la taille du modèle, tout Xperia 1 avec 16 Go de RAM (1 VIII, 1 VII, 1 VI ou 1 V) offre le plus de place, puis viennent les versions 12 Go. Une puce plus récente répond plus vite, mais ne fait pas tenir un modèle plus gros. Si vous avez déjà un Xperia 1 de 12 Go, inutile d\'en changer juste pou
+- Un Xperia 10 VI ou 10 V peut-il exécuter un LLM local ?
+- Oui, avec de petits fichiers. Les deux ont 6 Go de RAM : commencez par un modèle 1–2B comme LFM2.5-1.2B-JP (0.73 Go). Un modèle 4B peut se charger, mais laisse peu de mémoire et peut fermer l\'application.
+- Et les Xperia plus anciens ?
+- La même règle de RAM s\'applique. Sony indique 12 ou 16 Go pour le Xperia 1 IV, 8 Go pour les 5 IV et 5 III, et 6 Go pour le 10 IV. Le Xperia Ace III a 4 Go, sous les 6 Go suggérés par PocketPal. Les puces plus anciennes répondent plus lentement.
+- Combien de stockage faut-il pour un modèle ?
+- Environ la taille du fichier : de 0.73 Go pour LFM2.5-1.2B-JP à 6.2 Go pour Qwen3.5 9B, plus l\'application. Gardez de la marge et téléchargez en Wi-Fi.
+- Est-ce que cela fonctionne hors ligne ?
+- Discuter avec un modèle téléchargé dans PocketPal AI fonctionne sans connexion, y compris en mode avion (機内モード). Le téléchargement de l\'application et des modèles exige internet, comme les fonctions en ligne telles que la recherche web ou un serveur distant.
+- Pourquoi mon Xperia chauffe-t-il ou se décharge-t-il vite ?
+- La génération de texte occupe fortement la puce. Utilisez un modèle plus petit, faites des sessions courtes, retirez une coque épaisse si le téléphone est chaud et faites une pause en cas d\'alerte de température d\'Android.
+- XperiaでローカルLLM：RAM別の対応モデル【2026年】
+- XperiaでローカルLLMを動かす方法。1・5・10シリーズのRAM容量、6〜16 GBに合うモデルファイル、Google PlayからのPocketPal AI導入手順を解説します。
+- ローカルLLMを動かしたい日本のXperiaユーザー
+- /power-local-llm/run-ai-on-tablet-ipad-android
+- best-local-llm-apps-japan-android
+- best-ollama-models-4gb-vram
+- はい。モデルの大きさはRAMで決まり、目安は6 GBで1〜2B、8 GBで4B、12〜16 GBで8〜9Bです。Google PlayのPocketPal AIなら手軽に始められます。
+- はい。何が入るかはRAMで決まります。Xperia 1シリーズは12 GBか16 GB、5 Vは8 GB、10シリーズは6 GBか8 GBです。Google PlayのPocketPal AIは、root不要でモデルファイルを端末上に読み込みます。
+- 6 GB（10 VI、10 V）：1〜2Bモデルから始める
+- 8 GB（10 VIII、10 VII、5 V）：4Bモデル
+- 12 GB・16 GB（1 VIII、1 VII、1 VI、1 V）：8〜9Bモデル
+- RAMの目安はPromptQuorumによる推定で、実測ではありません
+- 6 GB（10 VI、10 V）：LFM2.5-1.2B-JP（0.73 GB）
+- 8 GB（10 VIII、10 VII、5 V）：Qwen3.5 4B（約3.0 GB）
+- 12〜16 GB（1シリーズ）：Llama-3-ELYZA-JP-8BかQwen3.5 9B
+- PocketPal AIはGoogle Playから導入でき、root不要
+- <strong>どのモデルが入るかはRAMで決まり、チップは主に応答の速さに影響します。</strong>RAMとチップの数値は[ソニーのXperia比較表](https://www.sony.jp/xperia/xperia/compare/)に基づきます。
+- Xperia 1 VIII、1 VII、1 VI、1 Vは12 GBで、構成によっては16 GBです（SIMフリーモデル）。機種名だけではどちらか分からないため、注文ページや箱で確認してください。
+- AndroidやほかのアプリもRAMを使うため、全部がモデルに使えるわけではありません。Xperia 10 VIIIはストレージを使う仮想RAM（最大6 GB）にも対応しますが、モデルの大きさを選ぶときは数に入れないでください。
+- アプリの比較は[日本向けAndroid LLMアプリガイド](/ja/prompt-bites/best-local-llm-apps-japan-android)をご覧ください。
+- RAMが12 GBか16 GBのXperiaは8〜9Bモデル、8 GBのXperiaは4Bモデル、6 GBのXperiaは1〜2Bモデルから始めるのが目安です。
+- ローカルLLMとは、スマートフォン自体のチップで動くAIモデルです。アプリとモデルのダウンロードにはインターネットが必要ですが、ダウンロード済みのモデルとの会話には不要です。
+- 12か16 GB / Snapdragon 8 Elite Gen 5
+- 12か16 GB / Snapdragon 8 Elite
+- 12か16 GB / Snapdragon 8 Gen 3
+- 12か16 GB / Snapdragon 8 Gen 2
+- 8 GB / Snapdragon 6 Gen 3
+- 8 GB / Snapdragon 6 Gen 3
+- <strong>最初にファイルサイズで選びます。モデルはストレージだけでなく、空きRAMにも収まる必要があります。</strong>サイズはHugging FaceにあるGGUFの4ビット（Q4）ファイルの値で、RAM欄はPromptQuorumの推定です（実測ではありません）。
+- LFM2.5-1.2B-JPとLlama-3-ELYZA-JP-8Bは開発元が公開しています（[Liquid AI](https://huggingface.co/LiquidAI/LFM2.5-1.2B-JP-GGUF)、[ELYZA](https://huggingface.co/elyza/Llama-3-ELYZA-JP-8B-GGUF)）。Qwen3.5とRinnaのファイルは有志による変換版なので、使う前にモデルカードとライセンスを確認してください。
+- Phi-4は14Bモデルで、Q4ファイルが9.05 GBあり、スマートフォンには向きません。小型版はPhi-4-mini（2.49 GB）です。TinyLlama 1.1B（0.67 GB）は英語モデルで、日本語には向きません。
+- <strong>PocketPal AIは、GGUFモデルを端末上で動かすオープンソース（MIT）アプリで、root権限は不要です。</strong>最新版は2026年12月2日公開の1.25.1です（[GitHubリリース](https://github.com/a-ghorbani/pocketpal-ai/releases)）。ストアの説明では、小さいモデルでもRAM 6 GB以上が目安とされています。
+- 1. [Google PlayでPocketPal AI](https://play.google.com/store/apps/details?id=com.pocketpalai&hl=ja)をインストールします。チャットは無料で、任意の買い切り課金で機能が追加されます。
+- 2. Wi-Fi接続でモデル一覧を開き、モデルをダウンロードするか、Hugging FaceのGGUFファイルを追加します。ファイルサイズに加えて数GBの空きを残してください。
+- 3. モデルを読み込んで会話を始めます。読み込めない、またはアプリが落ちる場合は、他のアプリを閉じるか小さいファイルを選びます。
+- 4. GboardやATOKなど、普段の日本語キーボードで入力します。回答の日本語の質はキーボードではなくモデルで決まります。
+- ほかの選択肢：[Google AI Edge Gallery](https://play.google.com/store/apps/details?id=com.google.ai.edge.gallery&hl=ja)（Apache 2.0、Android 12以降、2026年12月17日の1.0.25）と、Google Playにはなく[MLCのドキュメントにあるAPK](https://llm.mlc.ai/docs/deploy/android.html)で入れるMLC Chatがあります。[MLC Chatレビュー](/ja/power-local-llm/mlc-chat-rev
+- <strong>MLC Chatに関する注意：</strong>Android版デモAPKは2024年9月26日以降新しいリリースがなく、内容が古くなっている可能性があります。利用前に確認してください。MLCはこのAPKをSamsung S23向けにビルドしたものと説明しています。
+- <strong>端末上でモデルを動かすとチップに大きな負荷がかかり、バッテリーの減りが速くなり本体も温かくなります。</strong>Androidが温度の警告を出したら中止してください。布団の中、直射日光の下、充電ですでに熱い状態での長時間利用は避けてください。
+- PocketPalの開発者は、Web検索、リモートサーバー、オンラインのシステム音声などのオンライン機能をオンにしない限り、会話は端末内にとどまると説明しています。ただし、モデルのダウンロードなどではアプリがネットワークを使います（[プライバシーの説明](https://github.com/a-ghorbani/pocketpal-ai#readme)）。機密性の高い内容を入力する前に、各アプリの設定と説明を確認してください。
+- 端末内で処理すれば、入力した文章をクラウドAI事業者に送らずに済みます。個人情報保護法（APPI）に適合するかどうかは利用状況によって異なります。これは法的助言ではありません。
+- ソニーの[XperiaのAI紹介ページ](https://www.sony.jp/xperia/special/ai/)は、Xperia Intelligence（カメラ・画質・音質）と、GeminiなどのGoogle AIを紹介しており、Geminiにはインターネット接続が必要としています。自分で選んだモデルを読み込む方法は記載されていません。
+- 小さいモデルは間違えることがあり、オンライン検索をオンにしない限り最新の出来事は知りません。重要な回答は確認してください。
+- [ソニー：Xperia仕様比較](https://www.sony.jp/xperia/xperia/compare/)
+- [ソニー：XperiaのAI機能](https://www.sony.jp/xperia/special/ai/)
+- [GitHubのPocketPal AI](https://github.com/a-ghorbani/pocketpal-ai)
+- [GitHubのGoogle AI Edge Gallery](https://github.com/google-ai-edge/gallery)
+- [MLC Chat APKのリリース](https://github.com/mlc-ai/binary-mlc-llm-libs/releases)
+- [Hugging FaceのPhi-4 GGUFファイルサイズ](https://huggingface.co/bartowski/phi-4-GGUF)
+- [Qwen3.5 4Bのモデルカード](https://huggingface.co/Qwen/Qwen3.5-4B)
+- [Rinna 3.6BのGGUF変換版](https://huggingface.co/mmnga/rinna-japanese-gpt-neox-3.6b-instruction-ppo-gguf)
+- モデルの大きさで見ると、RAM 16 GBの1シリーズ（1 VIII、1 VII、1 VI、1 V）が最も余裕があり、次が12 GB版です。新しいチップは応答が速くなりますが、より大きなモデルが入るようになるわけではありません。12 GBのXperia 1をすでに持っていれば、ローカルモデルを試すためだけに買い替える必要はありません。
+- Xperia 10 VIや10 VでローカルLLMは動きますか？
+- 小さいファイルなら動きます。どちらもRAM 6 GBなので、LFM2.5-1.2B-JP（0.73 GB）のような1〜2Bモデルから始めてください。4Bモデルは読み込めても空きメモリが少なく、アプリが落ちることがあります。
+- 同じRAMの考え方が当てはまります。ソニーの仕様では、Xperia 1 IVは12 GBか16 GB、5 IVと5 IIIは8 GB、10 IVは6 GBです。Xperia Ace IIIは4 GBで、PocketPalが目安とする6 GBに届きません。古いチップは応答が遅くなります。
+- おおむねファイルサイズ分です。LFM2.5-1.2B-JPは0.73 GB、Qwen3.5 9Bは6.2 GBで、これにアプリ本体が加わります。余裕を残し、Wi-Fiでダウンロードしてください。
+- PocketPal AIでは、ダウンロード済みのモデルとの会話は機内モードでも使えます。アプリとモデルのダウンロードや、Web検索・リモートサーバーなどのオンライン機能にはインターネットが必要です。
+- Xperiaが熱くなる、電池の減りが速いのはなぜですか？
+- 文章の生成はチップを使い続けるためです。小さいモデルを使い、短時間で区切り、熱いときは厚いケースを外し、Androidの温度警告が出たら休ませてください。
+- LLM local no Xperia (2026): que modelo cabe na sua RAM
+- LLM local no Xperia: a RAM das linhas 1, 5 e 10, quais arquivos de modelo servem de 6 a 16 GB e como configurar o PocketPal AI pelo Google Play.
+- Donos de Xperia no Japão que querem rodar LLMs locais
+- /power-local-llm/run-ai-on-tablet-ipad-android
+- best-local-llm-apps-japan-android
+- best-ollama-models-4gb-vram
+- Sim. A RAM define o tamanho: cerca de 1–2B com 6 GB, 4B com 8 GB e 8–9B com 12–16 GB. O PocketPal AI, no Google Play, é um bom começo.
+- Sim. A RAM define o que cabe: os Xperia 1 têm 12 ou 16 GB, o 5 V tem 8 GB e os Xperia 10 têm 6 ou 8 GB. O PocketPal AI, no Google Play, carrega arquivos de modelos no celular, sem root.
+- 6 GB (10 VI, 10 V): comece com um modelo 1–2B
+- 8 GB (10 VIII, 10 VII, 5 V): um modelo 4B
+- 12 ou 16 GB (1 VIII, 1 VII, 1 VI, 1 V): modelos 8–9B
+- A orientação de RAM é uma estimativa da PromptQuorum, não uma medição
+- 6 GB (10 VI, 10 V): LFM2.5-1.2B-JP (0.73 GB)
+- 8 GB (10 VIII, 10 VII, 5 V): Qwen3.5 4B, cerca de 3.0 GB
+- 12–16 GB (linha 1): Llama-3-ELYZA-JP-8B ou Qwen3.5 9B
+- O PocketPal AI é instalado pelo Google Play, sem root
+- RAM e chip por modelo Xperia
+- <strong>A RAM define qual modelo cabe; o chip afeta principalmente a velocidade da resposta.</strong> Os dados de RAM e chip vêm do [comparador de Xperia da Sony Japão](https://www.sony.jp/xperia/xperia/compare/).
+- Os Xperia 1 VIII, 1 VII, 1 VI e 1 V vêm com 12 GB, e algumas versões com 16 GB (nos modelos SIM-free). Confira a página do pedido ou a caixa, porque o nome do modelo não basta para saber qual você tem.
+- O Android e outros aplicativos usam parte da RAM, então nem toda ela fica livre para um modelo. O Xperia 10 VIII também oferece até 6 GB de RAM virtual, que usa armazenamento; não a conte ao escolher o tamanho do modelo.
+- Para comparar os aplicativos, veja o [guia de aplicativos LLM Android para o Japão](/pt/prompt-bites/best-local-llm-apps-japan-android).
+- Um Xperia com 12 ou 16 GB de RAM comporta modelos 8–9B, um com 8 GB combina com modelos 4B e um com 6 GB deve começar com modelos 1–2B.
+- Um LLM local é um modelo de IA que roda no chip do próprio celular. É preciso internet para baixar o aplicativo e o modelo; conversar com um modelo já baixado não precisa.
+- 12 ou 16 GB / Snapdragon 8 Elite Gen 5
+- 12 ou 16 GB / Snapdragon 8 Elite
+- 12 ou 16 GB / Snapdragon 8 Gen 3
+- 12 ou 16 GB / Snapdragon 8 Gen 2
+- 8 GB / Snapdragon 6 Gen 3
+- 8 GB / Snapdragon 6 Gen 3
+- Qual arquivo de modelo baixar
+- <strong>Escolha primeiro o tamanho do arquivo: o modelo precisa caber na RAM livre, não só no armazenamento.</strong> Os tamanhos são de arquivos GGUF de 4 bits (Q4) no Hugging Face; a coluna de RAM é uma estimativa da PromptQuorum, não uma medição.
+- O LFM2.5-1.2B-JP e o Llama-3-ELYZA-JP-8B são publicados pelos próprios desenvolvedores ([Liquid AI](https://huggingface.co/LiquidAI/LFM2.5-1.2B-JP-GGUF), [ELYZA](https://huggingface.co/elyza/Llama-3-ELYZA-JP-8B-GGUF)). Os arquivos de Qwen3.5 e Rinna são conversões da comunidade: confira o cartão do 
+- O Phi-4 é um modelo 14B com um arquivo Q4 de 9.05 GB, pouco adequado para um celular; o Phi-4-mini (2.49 GB) é a versão menor. O TinyLlama 1.1B (0.67 GB) é um modelo em inglês e não é boa escolha para japonês.
+- Configure o PocketPal AI em quatro passos
+- <strong>O PocketPal AI é um aplicativo de código aberto (MIT) que roda modelos GGUF no celular e não exige acesso root.</strong> A versão mais recente é a 1.25.1, de 2 de dezembro de 2026 ([versões no GitHub](https://github.com/a-ghorbani/pocketpal-ai/releases)). A página na loja recomenda 6 GB de R
+- 1. Instale o [PocketPal AI pelo Google Play](https://play.google.com/store/apps/details?id=com.pocketpalai&hl=pt_BR). O chat é gratuito; uma compra única opcional adiciona recursos.
+- 2. No Wi-Fi, abra a lista de modelos e baixe um, ou adicione um arquivo GGUF do Hugging Face. Deixe vários GB livres além do tamanho do arquivo.
+- 3. Carregue o modelo e comece a conversar. Se ele não carregar ou o aplicativo fechar, feche outros aplicativos ou escolha um arquivo menor.
+- 4. Digite com seu teclado japonês habitual, como Gboard ou ATOK. A qualidade do japonês na resposta depende do modelo, não do teclado.
+- Outras opções: [Google AI Edge Gallery](https://play.google.com/store/apps/details?id=com.google.ai.edge.gallery&hl=pt_BR) (Apache 2.0, Android 12 ou superior, versão 1.0.25 de 17 de dezembro de 2026) e o MLC Chat, que não está no Google Play e é instalado como [APK indicado na documentação da MLC](
+- <strong>Aviso sobre o MLC Chat:</strong> o APK de demonstração para Android não recebe versão nova desde 26 de setembro de 2024, então pode estar desatualizado. Verifique antes de depender dele. A MLC o descreve como compilado para o Samsung S23.
+- Bateria, calor, privacidade e limites
+- <strong>Rodar um modelo no celular exige muito do chip, então a bateria acaba mais rápido e o aparelho esquenta.</strong> Pare se o Android mostrar um alerta de temperatura e evite sessões longas sob cobertas, sob sol direto ou com o celular já quente por causa da recarga.
+- O desenvolvedor do PocketPal informa que as conversas ficam no celular, a menos que você ative um recurso on-line, como busca na web, servidor remoto ou voz de sistema on-line. O aplicativo ainda usa a rede, por exemplo para baixar modelos ([nota de privacidade](https://github.com/a-ghorbani/pocketp
+- Processar no celular evita enviar o texto dos seus prompts a um provedor de IA na nuvem. Se o seu uso atende à lei japonesa de proteção de informações pessoais (APPI) depende do caso; isto não é aconselhamento jurídico.
+- A [página de IA do Xperia da Sony](https://www.sony.jp/xperia/special/ai/) cita o Xperia Intelligence (câmera, tela e áudio) e a IA do Google, como o Gemini, para o qual a Sony informa ser necessária conexão com a internet. A página não descreve como carregar um modelo próprio.
+- Modelos pequenos erram e não conhecem acontecimentos atuais sem uma busca on-line ativada. Confira respostas importantes.
+- [Sony Japão: comparador de Xperia](https://www.sony.jp/xperia/xperia/compare/)
+- [Sony Japão: recursos de IA do Xperia](https://www.sony.jp/xperia/special/ai/)
+- [PocketPal AI no GitHub](https://github.com/a-ghorbani/pocketpal-ai)
+- [Google AI Edge Gallery no GitHub](https://github.com/google-ai-edge/gallery)
+- [Versões do APK do MLC Chat](https://github.com/mlc-ai/binary-mlc-llm-libs/releases)
+- [Tamanhos dos arquivos GGUF do Phi-4 no Hugging Face](https://huggingface.co/bartowski/phi-4-GGUF)
+- [Cartão do modelo Qwen3.5 4B](https://huggingface.co/Qwen/Qwen3.5-4B)
+- [Conversão GGUF do Rinna 3.6B](https://huggingface.co/mmnga/rinna-japanese-gpt-neox-3.6b-instruction-ppo-gguf)
+- Qual Xperia é melhor para um LLM local?
+- Para o tamanho do modelo, qualquer Xperia 1 com 16 GB de RAM (1 VIII, 1 VII, 1 VI ou 1 V) dá mais folga, seguido das versões de 12 GB. Um chip mais novo responde mais rápido, mas não faz um modelo maior caber. Se você já tem um Xperia 1 de 12 GB, não precisa trocar só para testar modelos locais.
+- Um Xperia 10 VI ou 10 V roda um LLM local?
+- Sim, com arquivos pequenos. Os dois têm 6 GB de RAM, então comece com um modelo 1–2B como o LFM2.5-1.2B-JP (0.73 GB). Um modelo 4B pode carregar, mas deixa pouca memória e pode fechar o aplicativo.
+- E os Xperia mais antigos?
+- Vale a mesma regra de RAM. A Sony informa 12 ou 16 GB para o Xperia 1 IV, 8 GB para o 5 IV e o 5 III e 6 GB para o 10 IV. O Xperia Ace III tem 4 GB, abaixo dos 6 GB sugeridos pelo PocketPal. Chips antigos respondem mais devagar.
+- Quanto armazenamento um modelo exige?
+- Aproximadamente o tamanho do arquivo: de 0.73 GB no LFM2.5-1.2B-JP a 6.2 GB no Qwen3.5 9B, mais o aplicativo. Deixe folga e baixe pelo Wi-Fi.
+- Conversar com um modelo baixado no PocketPal AI funciona sem conexão, inclusive no modo avião (機内モード). Baixar o aplicativo e os modelos exige internet, assim como recursos on-line como busca na web ou servidor remoto.
+- Por que meu Xperia esquenta ou descarrega rápido?
+- Gerar texto mantém o chip ocupado. Use um modelo menor, faça sessões curtas, tire uma capa grossa se o celular estiver quente e pause quando o Android avisar sobre a temperatura.
+- LLM local en Xperia (2026): qué modelo cabe en tu RAM
+- LLM local en Xperia: la RAM de las series 1, 5 y 10, qué archivos de modelo convienen de 6 a 16 GB y cómo configurar PocketPal AI desde Google Play.
+- Propietarios de Xperia en Japón que quieren ejecutar LLM locales
+- /power-local-llm/run-ai-on-tablet-ipad-android
+- best-local-llm-apps-japan-android
+- best-ollama-models-4gb-vram
+- Sí. La RAM decide el tamaño: en torno a 1–2B con 6 GB, 4B con 8 GB y 8–9B con 12–16 GB. PocketPal AI, en Google Play, es un buen comienzo.
+- Sí. La RAM decide qué cabe: los Xperia 1 tienen 12 o 16 GB, el 5 V 8 GB y los Xperia 10 6 u 8 GB. PocketPal AI, en Google Play, carga archivos de modelos en el teléfono, sin root.
+- 6 GB (10 VI, 10 V): empieza con un modelo 1–2B
+- 8 GB (10 VIII, 10 VII, 5 V): un modelo 4B
+- 12 o 16 GB (1 VIII, 1 VII, 1 VI, 1 V): modelos 8–9B
+- La guía de RAM es una estimación de PromptQuorum, no una medición
+- 6 GB (10 VI, 10 V): LFM2.5-1.2B-JP (0.73 GB)
+- 8 GB (10 VIII, 10 VII, 5 V): Qwen3.5 4B, unos 3.0 GB
+- 12–16 GB (serie 1): Llama-3-ELYZA-JP-8B o Qwen3.5 9B
+- PocketPal AI se instala desde Google Play, sin root
+- RAM y chip según el modelo Xperia
+- <strong>La RAM decide qué modelo cabe; el chip influye sobre todo en la velocidad de respuesta.</strong> Los datos de RAM y chip proceden del [comparador de Xperia de Sony Japón](https://www.sony.jp/xperia/xperia/compare/).
+- Los Xperia 1 VIII, 1 VII, 1 VI y 1 V tienen 12 GB, y algunas versiones 16 GB (en los modelos SIM-free). Revisa la página de tu pedido o la caja, porque el nombre del modelo no basta para saber cuál tienes.
+- Android y otras aplicaciones usan parte de la RAM, así que no toda queda libre para un modelo. El Xperia 10 VIII ofrece además hasta 6 GB de RAM virtual, que toma almacenamiento; no la cuentes al elegir el tamaño del modelo.
+- Para comparar aplicaciones, consulta la [guía de aplicaciones LLM para Android en Japón](/es/prompt-bites/best-local-llm-apps-japan-android).
+- Un Xperia con 12 o 16 GB de RAM admite modelos 8–9B, uno con 8 GB encaja con modelos 4B y uno con 6 GB debería empezar con modelos 1–2B.
+- Un LLM local es un modelo de IA que se ejecuta en el chip del propio teléfono. Necesitas internet para descargar la aplicación y el modelo; chatear con un modelo ya descargado no lo necesita.
+- 12 o 16 GB / Snapdragon 8 Elite Gen 5
+- 12 o 16 GB / Snapdragon 8 Elite
+- 12 o 16 GB / Snapdragon 8 Gen 3
+- 12 o 16 GB / Snapdragon 8 Gen 2
+- 8 GB / Snapdragon 6 Gen 3
+- 8 GB / Snapdragon 6 Gen 3
+- Qué archivo de modelo descargar
+- <strong>Elige primero el tamaño del archivo: un modelo debe caber en la RAM libre, no solo en el almacenamiento.</strong> Los tamaños son de archivos GGUF de 4 bits (Q4) en Hugging Face; la columna de RAM es una estimación de PromptQuorum, no una medición.
+- LFM2.5-1.2B-JP y Llama-3-ELYZA-JP-8B los publican sus desarrolladores ([Liquid AI](https://huggingface.co/LiquidAI/LFM2.5-1.2B-JP-GGUF), [ELYZA](https://huggingface.co/elyza/Llama-3-ELYZA-JP-8B-GGUF)). Los archivos de Qwen3.5 y Rinna son conversiones de la comunidad: revisa la ficha del modelo y la 
+- Phi-4 es un modelo 14B con un archivo Q4 de 9.05 GB, poco adecuado para un teléfono; Phi-4-mini (2.49 GB) es su versión pequeña. TinyLlama 1.1B (0.67 GB) es un modelo en inglés y no es buena opción para japonés.
+- Japonés; licencia Llama 3
+- Configura PocketPal AI en cuatro pasos
+- <strong>PocketPal AI es una aplicación de código abierto (MIT) que ejecuta modelos GGUF en el teléfono y no requiere acceso root.</strong> La última versión es la 1.25.1, del 2 de diciembre de 2026 ([versiones en GitHub](https://github.com/a-ghorbani/pocketpal-ai/releases)). Su ficha en la tienda in
+- 1. Instala [PocketPal AI desde Google Play](https://play.google.com/store/apps/details?id=com.pocketpalai&hl=es). Chatear es gratis; una compra única opcional añade funciones.
+- 2. Con Wi-Fi, abre la lista de modelos y descarga uno, o añade un archivo GGUF desde Hugging Face. Deja varios GB libres además del tamaño del archivo.
+- 3. Carga el modelo y empieza a chatear. Si no carga o la aplicación se cierra, cierra otras aplicaciones o elige un archivo más pequeño.
+- 4. Escribe con tu teclado japonés habitual, como Gboard o ATOK. Que la respuesta tenga buen japonés depende del modelo, no del teclado.
+- Otras opciones: [Google AI Edge Gallery](https://play.google.com/store/apps/details?id=com.google.ai.edge.gallery&hl=es) (Apache 2.0, Android 12 o posterior, versión 1.0.25 del 17 de diciembre de 2026) y MLC Chat, que no está en Google Play y se instala como [APK enlazado en la documentación de MLC]
+- <strong>Aviso sobre MLC Chat:</strong> el APK de demostración para Android no tiene una versión nueva desde el 26 de septiembre de 2024, así que puede estar desactualizado. Compruébalo antes de depender de él. MLC indica que está compilado para el Samsung S23.
+- Batería, calor, privacidad y límites
+- <strong>Ejecutar un modelo en el teléfono exige mucho al chip, así que la batería se gasta antes y el aparato se calienta.</strong> Para si Android muestra un aviso de temperatura y evita sesiones largas bajo ropa de cama, al sol directo o con el teléfono ya caliente por la carga.
+- El desarrollador de PocketPal indica que los chats se quedan en el teléfono salvo que actives una función en línea, como la búsqueda web, un servidor remoto o una voz del sistema en línea. La aplicación usa la red igualmente, por ejemplo para descargar modelos ([nota de privacidad](https://github.co
+- Procesar en el teléfono evita enviar el texto de tus consultas a un proveedor de IA en la nube. Que tu uso cumpla la ley japonesa de protección de la información personal (APPI) depende de tu caso; esto no es asesoramiento legal.
+- La [página de IA de Xperia de Sony](https://www.sony.jp/xperia/special/ai/) menciona Xperia Intelligence (cámara, pantalla y audio) e IA de Google como Gemini, para la que Sony indica que se necesita conexión a internet. La página no describe cómo cargar un modelo propio.
+- Los modelos pequeños cometen errores y no conocen la actualidad si no hay una búsqueda en línea activada. Verifica las respuestas importantes.
+- [Sony Japón: comparador de Xperia](https://www.sony.jp/xperia/xperia/compare/)
+- [Sony Japón: funciones de IA de Xperia](https://www.sony.jp/xperia/special/ai/)
+- [PocketPal AI en GitHub](https://github.com/a-ghorbani/pocketpal-ai)
+- [Google AI Edge Gallery en GitHub](https://github.com/google-ai-edge/gallery)
+- [Versiones del APK de MLC Chat](https://github.com/mlc-ai/binary-mlc-llm-libs/releases)
+- [Tamaños de archivos GGUF de Phi-4 en Hugging Face](https://huggingface.co/bartowski/phi-4-GGUF)
+- [Ficha del modelo Qwen3.5 4B](https://huggingface.co/Qwen/Qwen3.5-4B)
+- [Conversión GGUF de Rinna 3.6B](https://huggingface.co/mmnga/rinna-japanese-gpt-neox-3.6b-instruction-ppo-gguf)
+- Respuestas rápidas sobre LLM en Xperia
+- ¿Qué Xperia es mejor para un LLM local?
+- Para el tamaño del modelo, cualquier Xperia 1 con 16 GB de RAM (1 VIII, 1 VII, 1 VI o 1 V) da más margen, y después vienen las versiones de 12 GB. Un chip más nuevo responde más rápido, pero no hace que quepa un modelo mayor. Si ya tienes un Xperia 1 de 12 GB, no necesitas cambiarlo solo para probar
+- ¿Puede un Xperia 10 VI o 10 V ejecutar un LLM local?
+- Sí, con archivos pequeños. Ambos tienen 6 GB de RAM, así que empieza con un modelo 1–2B como LFM2.5-1.2B-JP (0.73 GB). Un modelo 4B puede cargar, pero deja poca memoria y puede cerrar la aplicación.
+- ¿Y los Xperia más antiguos?
+- Se aplica la misma regla de RAM. Sony indica 12 o 16 GB para el Xperia 1 IV, 8 GB para el 5 IV y el 5 III y 6 GB para el 10 IV. El Xperia Ace III tiene 4 GB, por debajo de los 6 GB que sugiere PocketPal. Los chips antiguos responden más despacio.
+- ¿Cuánto almacenamiento necesita un modelo?
+- Aproximadamente el tamaño del archivo: de 0.73 GB para LFM2.5-1.2B-JP a 6.2 GB para Qwen3.5 9B, más la aplicación. Deja margen y descarga por Wi-Fi.
+- Chatear con un modelo descargado en PocketPal AI funciona sin conexión, también en modo avión (機内モード). Descargar la aplicación y los modelos requiere internet, igual que las funciones en línea como la búsqueda web o un servidor remoto.
+- ¿Por qué mi Xperia se calienta o se descarga rápido?
+- Generar texto mantiene ocupado el chip. Usa un modelo más pequeño, haz sesiones cortas, quita una funda gruesa si el teléfono está caliente y haz una pausa si Android avisa de la temperatura.
+- Xperia本地LLM（2026）：按内存选择可用模型
+- 在Xperia上运行本地LLM：1、5、10系列的内存容量，6至16 GB适合哪些模型文件，以及如何从Google Play安装并设置PocketPal AI。
+- /power-local-llm/run-ai-on-tablet-ipad-android
+- best-local-llm-apps-japan-android
+- best-ollama-models-4gb-vram
+- 可以。模型大小由内存决定：6 GB约1–2B，8 GB约4B，12–16 GB约8–9B。用Google Play上的PocketPal AI即可轻松上手。
+- 可以。能装下多大的模型取决于内存：Xperia 1系列为12或16 GB，5 V为8 GB，10系列为6或8 GB。Google Play上的PocketPal AI无需Root即可在手机上加载模型文件。
+- 6 GB（10 VI、10 V）：从1–2B模型开始
+- 8 GB（10 VIII、10 VII、5 V）：4B模型
+- 12或16 GB（1 VIII、1 VII、1 VI、1 V）：8–9B模型
+- 内存建议是PromptQuorum的估算，并非实测
+- 6 GB（10 VI、10 V）：LFM2.5-1.2B-JP（0.73 GB）
+- 8 GB（10 VIII、10 VII、5 V）：Qwen3.5 4B（约3.0 GB）
+- 12–16 GB（1系列）：Llama-3-ELYZA-JP-8B或Qwen3.5 9B
+- PocketPal AI可从Google Play安装，无需Root
+- <strong>能装下哪个模型由内存决定，芯片主要影响回答速度。</strong>内存和芯片数据来自[索尼日本的Xperia规格对比页](https://www.sony.jp/xperia/xperia/compare/)。
+- Xperia 1 VIII、1 VII、1 VI和1 V配备12 GB内存，部分配置为16 GB（SIM-free版）。仅凭机型名无法判断，请查看订单页面或包装盒。
+- Android和其他应用会占用一部分内存，因此并非全部可供模型使用。Xperia 10 VIII还提供最多6 GB占用存储空间的虚拟内存；选择模型大小时不要把它算进去。
+- 应用之间的比较请参阅[日本Android LLM应用指南](/zh/prompt-bites/best-local-llm-apps-japan-android)。
+- 内存12或16 GB的Xperia可容纳8–9B模型，8 GB的适合4B模型，6 GB的建议从1–2B模型开始。
+- 本地LLM是在手机自身芯片上运行的AI模型。下载应用和模型需要联网；与已下载的模型对话则不需要。
+- 12或16 GB / Snapdragon 8 Elite Gen 5
+- 12或16 GB / Snapdragon 8 Elite
+- 12或16 GB / Snapdragon 8 Gen 3
+- 12或16 GB / Snapdragon 8 Gen 2
+- 8 GB / Snapdragon 6 Gen 3
+- 8 GB / Snapdragon 6 Gen 3
+- <strong>先看文件大小：模型不仅要放得进存储，还要放得进可用内存。</strong>大小指Hugging Face上的4位（Q4）GGUF文件；内存一栏是PromptQuorum的估算，并非实测。
+- LFM2.5-1.2B-JP和Llama-3-ELYZA-JP-8B由开发方发布（[Liquid AI](https://huggingface.co/LiquidAI/LFM2.5-1.2B-JP-GGUF)、[ELYZA](https://huggingface.co/elyza/Llama-3-ELYZA-JP-8B-GGUF)）。Qwen3.5和Rinna的文件是社区转换版，使用前请查看模型卡和许可证。
+- Phi-4是14B模型，Q4文件为9.05 GB，不适合手机；较小的版本是Phi-4-mini（2.49 GB）。TinyLlama 1.1B（0.67 GB）是英语模型，不适合日语。
+- <strong>PocketPal AI是在手机上运行GGUF模型的开源（MIT）应用，无需Root权限。</strong>最新版本为2026年12月2日发布的1.25.1（[GitHub版本页](https://github.com/a-ghorbani/pocketpal-ai/releases)）。其商店说明称，较小的模型也应有6 GB或以上内存。
+- 1. 从[Google Play安装PocketPal AI](https://play.google.com/store/apps/details?id=com.pocketpalai&hl=zh_CN)。聊天免费，可选的一次性购买会增加功能。
+- 2. 连接Wi-Fi，打开模型列表下载模型，或添加Hugging Face上的GGUF文件。除文件大小外，请再预留数GB空间。
+- 3. 加载模型并开始对话。如果加载失败或应用闪退，请关闭其他应用或换用更小的文件。
+- 4. 用平时的日语键盘输入，例如Gboard或ATOK。回答的日语质量取决于模型，而不是键盘。
+- 其他选择：[Google AI Edge Gallery](https://play.google.com/store/apps/details?id=com.google.ai.edge.gallery&hl=zh_CN)（Apache 2.0，Android 12及以上，2026年12月17日的1.0.25版），以及未上架Google Play、需通过[MLC文档中的APK](https://llm.mlc.ai/docs/deploy/android.html)安装的MLC Chat。参见[MLC Chat评测](/zh/power-local-llm/mlc-chat-review)和
+- <strong>MLC Chat提醒：</strong>Android演示版APK自2024年9月26日起没有新版本，可能已经过时。依赖它之前请先核实。MLC说明该APK是为Samsung S23构建的。
+- <strong>在手机上运行模型会让芯片高负荷工作，耗电更快，机身也会变热。</strong>如果Android显示温度警告，请停止使用；不要在被子里、阳光直射下或手机因充电已经发烫时长时间运行。
+- PocketPal开发者表示，除非开启联网功能（如网页搜索、远程服务器或在线系统语音），对话会保留在手机上。应用仍会联网，例如下载模型（[隐私说明](https://github.com/a-ghorbani/pocketpal-ai#readme)）。输入敏感内容前，请查看各应用的设置和隐私说明。
+- 在手机上处理可避免把提示词发送给云端AI服务商。您的使用是否符合日本《个人信息保护法》（APPI）要视具体情况而定；本文不构成法律建议。
+- 索尼的[Xperia AI介绍页](https://www.sony.jp/xperia/special/ai/)介绍了Xperia Intelligence（相机、画质和音质）以及Gemini等Google AI，并说明Gemini需要联网。该页面没有介绍如何加载自选模型。
+- 小模型会出错，未开启在线搜索时也不了解最新事件。重要的回答请自行核实。
+- [索尼日本：Xperia规格对比](https://www.sony.jp/xperia/xperia/compare/)
+- [索尼日本：Xperia的AI功能](https://www.sony.jp/xperia/special/ai/)
+- [GitHub上的PocketPal AI](https://github.com/a-ghorbani/pocketpal-ai)
+- [GitHub上的Google AI Edge Gallery](https://github.com/google-ai-edge/gallery)
+- [MLC Chat APK版本](https://github.com/mlc-ai/binary-mlc-llm-libs/releases)
+- [Hugging Face上的Phi-4 GGUF文件大小](https://huggingface.co/bartowski/phi-4-GGUF)
+- [Qwen3.5 4B模型卡](https://huggingface.co/Qwen/Qwen3.5-4B)
+- [Rinna 3.6B的GGUF转换版](https://huggingface.co/mmnga/rinna-japanese-gpt-neox-3.6b-instruction-ppo-gguf)
+- 就模型大小而言，内存16 GB的1系列（1 VIII、1 VII、1 VI或1 V）余量最大，其次是12 GB版本。更新的芯片回答更快，但不会让更大的模型装得下。如果您已有12 GB的Xperia 1，不必仅为试用本地模型而换机。
+- Xperia 10 VI或10 V能运行本地LLM吗？
+- 可以，但要用小文件。两款都是6 GB内存，建议从LFM2.5-1.2B-JP（0.73 GB）这类1–2B模型开始。4B模型可能能加载，但剩余内存很少，应用可能闪退。
+- 内存规则相同。索尼标注Xperia 1 IV为12或16 GB，5 IV和5 III为8 GB，10 IV为6 GB。Xperia Ace III为4 GB，低于PocketPal建议的6 GB。旧芯片回答更慢。
+- 大致等于文件大小：LFM2.5-1.2B-JP为0.73 GB，Qwen3.5 9B为6.2 GB，另加应用本身。请预留余量并用Wi-Fi下载。
+- 在PocketPal AI中与已下载的模型对话无需联网，飞行模式（機内モード）下也可以。下载应用和模型，以及网页搜索或远程服务器等联网功能，需要网络。
+- 生成文字会让芯片持续工作。请使用更小的模型，缩短每次使用时间，手机发热时取下厚保护壳，Android发出温度警告时暂停。
+- هل يستطيع هاتف Xperia تشغيل نموذج لغة محلي؟
+- نموذج لغة محلي على Xperia (2026): ما يناسب ذاكرتك
+- تشغيل نموذج لغة محلي على Xperia: ذاكرة هواتف السلاسل 1 و5 و10، وملفات النماذج المناسبة من 6 إلى 16 GB، وإعداد PocketPal AI من Google Play.
+- مستخدمو Xperia في اليابان الراغبون في تشغيل نماذج لغة محلية
+- /power-local-llm/run-ai-on-tablet-ipad-android
+- best-local-llm-apps-japan-android
+- best-ollama-models-4gb-vram
+- نعم. الذاكرة تحدد حجم النموذج: نحو 1–2B مع 6 GB، و4B مع 8 GB، و8–9B مع 12–16 GB. تطبيق PocketPal AI من Google Play بداية سهلة.
+- هل يستطيع هاتف Xperia تشغيل نموذج لغة محلي؟
+- نعم. الذاكرة تحدد ما يمكن تحميله: هواتف Xperia 1 فيها 12 أو 16 GB، وXperia 5 V فيه 8 GB، وهواتف Xperia 10 فيها 6 أو 8 GB. يحمّل تطبيق PocketPal AI من Google Play ملفات النماذج على الهاتف دون صلاحيات root.
+- 6 GB (10 VI، 10 V): ابدأ بنموذج 1–2B
+- 8 GB (10 VIII، 10 VII، 5 V): نموذج 4B
+- 12 أو 16 GB (1 VIII، 1 VII، 1 VI، 1 V): نماذج 8–9B
+- إرشاد الذاكرة تقدير من PromptQuorum وليس قياسًا
+- 6 GB (10 VI، 10 V): LFM2.5-1.2B-JP (0.73 GB)
+- 8 GB (10 VIII، 10 VII، 5 V): Qwen3.5 4B، نحو 3.0 GB
+- 12–16 GB (السلسلة 1): Llama-3-ELYZA-JP-8B أو Qwen3.5 9B
+- يُثبَّت PocketPal AI من Google Play دون root
+- الذاكرة والمعالج حسب طراز Xperia
+- <strong>الذاكرة تحدد النموذج الذي يمكن تحميله، أما المعالج فيؤثر أساسًا في سرعة الرد.</strong> بيانات الذاكرة والمعالج مأخوذة من [صفحة مقارنة مواصفات Xperia لدى Sony اليابان](https://www.sony.jp/xperia/xperia/compare/).
+- تأتي هواتف Xperia 1 VIII و1 VII و1 VI و1 V بذاكرة 12 GB، وبعض التكوينات بذاكرة 16 GB (في نسخ SIM-free). راجع صفحة الطلب أو العلبة، لأن اسم الطراز وحده لا يبيّن أي نسخة لديك.
+- يستخدم Android والتطبيقات الأخرى جزءًا من الذاكرة، فلا تكون كلها متاحة للنموذج. يوفر Xperia 10 VIII أيضًا ذاكرة افتراضية تصل إلى 6 GB تقتطع من التخزين؛ لا تحتسبها عند اختيار حجم النموذج.
+- لمقارنة التطبيقات راجع [دليل تطبيقات نماذج اللغة على Android لليابان](/ar/prompt-bites/best-local-llm-apps-japan-android).
+- يتسع Xperia بذاكرة 12 أو 16 GB لنماذج 8–9B، ويناسب هاتف 8 GB نماذج 4B، ويحسن أن يبدأ هاتف 6 GB بنماذج 1–2B.
+- نموذج اللغة المحلي نموذج ذكاء اصطناعي يعمل على معالج الهاتف نفسه. تحتاج إلى الإنترنت لتنزيل التطبيق والنموذج، أما الدردشة مع نموذج منزَّل فلا تحتاج إليه.
+- 12 أو 16 GB / Snapdragon 8 Elite Gen 5
+- 12 أو 16 GB / Snapdragon 8 Elite
+- 12 أو 16 GB / Snapdragon 8 Gen 3
+- 12 أو 16 GB / Snapdragon 8 Gen 2
+- 8 GB / Snapdragon 6 Gen 3
+- 8 GB / Snapdragon 6 Gen 3
+- <strong>اختر حجم الملف أولًا: يجب أن يتسع النموذج في الذاكرة المتاحة، لا في التخزين فقط.</strong> الأحجام لملفات GGUF بدقة 4 بت (Q4) على Hugging Face، وعمود الذاكرة تقدير من PromptQuorum وليس قياسًا.
+- ينشر المطورون LFM2.5-1.2B-JP وLlama-3-ELYZA-JP-8B بأنفسهم ([Liquid AI](https://huggingface.co/LiquidAI/LFM2.5-1.2B-JP-GGUF)، [ELYZA](https://huggingface.co/elyza/Llama-3-ELYZA-JP-8B-GGUF)). أما ملفات Qwen3.5 وRinna فهي تحويلات من المجتمع، فراجع بطاقة النموذج والترخيص قبل الاستخدام.
+- Phi-4 نموذج بحجم 14B وملفه بدقة Q4 يبلغ 9.05 GB، ولذلك لا يناسب الهاتف؛ نسخته الأصغر هي Phi-4-mini (2.49 GB). أما TinyLlama 1.1B (0.67 GB) فنموذج إنجليزي ولا يصلح للغة اليابانية.
+- إعداد PocketPal AI في أربع خطوات
+- <strong>PocketPal AI تطبيق مفتوح المصدر (MIT) يشغّل نماذج GGUF على الهاتف ولا يحتاج إلى صلاحيات root.</strong> أحدث إصدار هو 1.25.1 بتاريخ 2 ديسمبر 2026 ([إصدارات GitHub](https://github.com/a-ghorbani/pocketpal-ai/releases)). يذكر وصف المتجر أن النماذج الصغيرة تحتاج إلى ذاكرة 6 GB أو أكثر.
+- 1. ثبّت [PocketPal AI من Google Play](https://play.google.com/store/apps/details?id=com.pocketpalai&hl=ar). الدردشة مجانية، وتضيف عملية شراء اختيارية لمرة واحدة ميزات أخرى.
+- 2. عبر Wi-Fi افتح قائمة النماذج ونزّل نموذجًا، أو أضف ملف GGUF من Hugging Face. اترك عدة GB خالية فوق حجم الملف.
+- 3. حمّل النموذج وابدأ الدردشة. إذا تعذر التحميل أو أُغلق التطبيق، فأغلق التطبيقات الأخرى أو اختر ملفًا أصغر.
+- 4. اكتب بلوحة المفاتيح اليابانية المعتادة لديك، مثل Gboard أو ATOK. جودة اللغة اليابانية في الرد تعتمد على النموذج لا على لوحة المفاتيح.
+- خيارات أخرى: [Google AI Edge Gallery](https://play.google.com/store/apps/details?id=com.google.ai.edge.gallery&hl=ar) (ترخيص Apache 2.0، Android 12 أو أحدث، الإصدار 1.0.25 بتاريخ 17 ديسمبر 2026)، وتطبيق MLC Chat غير المتوفر على Google Play والذي يُثبَّت من [ملف APK المذكور في وثائق MLC](https://llm.
+- <strong>تنبيه بشأن MLC Chat:</strong> لم يصدر إصدار جديد من ملف APK التجريبي لنظام Android منذ 26 سبتمبر 2024، وقد يكون قديمًا. تحقق قبل الاعتماد عليه. تصفه MLC بأنه مبني لهاتف Samsung S23.
+- البطارية والحرارة والخصوصية والحدود
+- <strong>تشغيل نموذج على الهاتف يُجهد المعالج، فتنفد البطارية أسرع ويسخن الجهاز.</strong> توقف إذا أظهر Android تحذيرًا من الحرارة، وتجنب الجلسات الطويلة تحت الأغطية أو تحت الشمس المباشرة أو حين يكون الهاتف ساخنًا أصلًا بسبب الشحن.
+- يقول مطور PocketPal إن المحادثات تبقى على الهاتف ما لم تُفعّل ميزة عبر الإنترنت مثل البحث على الويب أو خادم بعيد أو صوت نظام عبر الإنترنت. ومع ذلك يستخدم التطبيق الشبكة، مثلًا لتنزيل النماذج ([ملاحظة الخصوصية](https://github.com/a-ghorbani/pocketpal-ai#readme)). راجع إعدادات كل تطبيق وملاحظة الخصوصي
+- المعالجة على الهاتف تجنّبك إرسال نص طلباتك إلى مزوّد ذكاء اصطناعي سحابي. أما توافق استخدامك مع قانون حماية المعلومات الشخصية الياباني (APPI) فيتوقف على حالتك، وهذه ليست استشارة قانونية.
+- تعرض [صفحة الذكاء الاصطناعي في Xperia لدى Sony](https://www.sony.jp/xperia/special/ai/) ميزات Xperia Intelligence (الكاميرا والشاشة والصوت) وذكاء Google الاصطناعي مثل Gemini الذي تذكر Sony أنه يتطلب اتصالًا بالإنترنت. ولا تصف الصفحة طريقة لتحميل نموذج من اختيارك.
+- النماذج الصغيرة تخطئ ولا تعرف الأحداث الجارية ما لم يُفعَّل البحث عبر الإنترنت. تحقق من الإجابات المهمة.
+- [Sony اليابان: مقارنة مواصفات Xperia](https://www.sony.jp/xperia/xperia/compare/)
+- [Sony اليابان: ميزات الذكاء الاصطناعي في Xperia](https://www.sony.jp/xperia/special/ai/)
+- [PocketPal AI على GitHub](https://github.com/a-ghorbani/pocketpal-ai)
+- [Google AI Edge Gallery على GitHub](https://github.com/google-ai-edge/gallery)
+- [إصدارات ملف APK لتطبيق MLC Chat](https://github.com/mlc-ai/binary-mlc-llm-libs/releases)
+- [أحجام ملفات Phi-4 GGUF على Hugging Face](https://huggingface.co/bartowski/phi-4-GGUF)
+- [بطاقة نموذج Qwen3.5 4B](https://huggingface.co/Qwen/Qwen3.5-4B)
+- [تحويل GGUF لنموذج Rinna 3.6B](https://huggingface.co/mmnga/rinna-japanese-gpt-neox-3.6b-instruction-ppo-gguf)
+- ما أفضل هاتف Xperia لتشغيل نموذج لغة محلي؟
+- من حيث حجم النموذج، تمنحك هواتف السلسلة 1 بذاكرة 16 GB (1 VIII أو 1 VII أو 1 VI أو 1 V) أكبر هامش، ثم نسخ 12 GB. المعالج الأحدث يرد أسرع، لكنه لا يجعل نموذجًا أكبر يتسع. إذا كان لديك Xperia 1 بذاكرة 12 GB فلا حاجة لتغييره لمجرد تجربة النماذج المحلية.
+- هل يستطيع Xperia 10 VI أو 10 V تشغيل نموذج لغة محلي؟
+- نعم، بملفات صغيرة. ذاكرة كل منهما 6 GB، فابدأ بنموذج 1–2B مثل LFM2.5-1.2B-JP (0.73 GB). قد يُحمَّل نموذج 4B لكنه يترك ذاكرة قليلة وقد يُغلق التطبيق.
+- ماذا عن هواتف Xperia الأقدم؟
+- تنطبق قاعدة الذاكرة نفسها. تذكر Sony أن ذاكرة Xperia 1 IV هي 12 أو 16 GB، و5 IV و5 III هي 8 GB، و10 IV هي 6 GB. أما Xperia Ace III فذاكرته 4 GB، أقل من 6 GB التي يقترحها PocketPal. المعالجات الأقدم ترد ببطء أكبر.
+- كم من مساحة التخزين يحتاج النموذج؟
+- بحجم الملف تقريبًا: من 0.73 GB لنموذج LFM2.5-1.2B-JP إلى 6.2 GB لنموذج Qwen3.5 9B، إضافة إلى التطبيق. اترك هامشًا ونزّل عبر Wi-Fi.
+- الدردشة مع نموذج منزَّل في PocketPal AI تعمل دون اتصال، وكذلك في وضع الطيران (機内モード). أما تنزيل التطبيق والنماذج والميزات عبر الإنترنت مثل البحث على الويب أو الخادم البعيد فتحتاج إلى الإنترنت.
+- لماذا يسخن هاتفي Xperia أو تنفد بطاريته بسرعة؟
+- توليد النص يُبقي المعالج مشغولًا. استخدم نموذجًا أصغر، واجعل الجلسات قصيرة، وانزع الغطاء السميك إذا كان الهاتف دافئًا، وتوقف عند تحذير Android من الحرارة.
+- Xperia 로컬 LLM(2026): RAM별로 쓸 수 있는 모델
+- Xperia에서 로컬 LLM 실행하기: 1·5·10 시리즈의 RAM 용량, 6~16 GB에 맞는 모델 파일, Google Play의 PocketPal AI 설정 방법을 안내합니다.
+- 로컬 LLM을 실행하려는 일본의 Xperia 사용자
+- /power-local-llm/run-ai-on-tablet-ipad-android
+- best-local-llm-apps-japan-android
+- best-ollama-models-4gb-vram
+- 예. 모델 크기는 RAM이 정합니다. 6 GB는 약 1–2B, 8 GB는 4B, 12–16 GB는 8–9B입니다. Google Play의 PocketPal AI로 쉽게 시작할 수 있습니다.
+- 예. 무엇이 들어가는지는 RAM에 달려 있습니다. Xperia 1 시리즈는 12 또는 16 GB, 5 V는 8 GB, 10 시리즈는 6 또는 8 GB입니다. Google Play의 PocketPal AI는 root 없이 휴대전화에서 모델 파일을 불러옵니다.
+- 6 GB(10 VI, 10 V): 1–2B 모델부터 시작합니다
+- 8 GB(10 VIII, 10 VII, 5 V): 4B 모델
+- 12 또는 16 GB(1 VIII, 1 VII, 1 VI, 1 V): 8–9B 모델
+- RAM 기준은 PromptQuorum의 추정치이며 측정값이 아닙니다
+- 6 GB(10 VI, 10 V): LFM2.5-1.2B-JP(0.73 GB)
+- 8 GB(10 VIII, 10 VII, 5 V): Qwen3.5 4B(약 3.0 GB)
+- 12–16 GB(1 시리즈): Llama-3-ELYZA-JP-8B 또는 Qwen3.5 9B
+- PocketPal AI는 Google Play에서 설치하며 root가 필요 없습니다
+- <strong>어떤 모델이 들어가는지는 RAM이 정하고, 칩은 주로 응답 속도에 영향을 줍니다.</strong> RAM과 칩 정보는 [Sony Japan의 Xperia 사양 비교](https://www.sony.jp/xperia/xperia/compare/)를 기준으로 합니다.
+- Xperia 1 VIII, 1 VII, 1 VI, 1 V는 12 GB이며 일부 구성은 16 GB입니다(SIM-free 모델). 모델명만으로는 알 수 없으므로 주문 페이지나 상자를 확인하십시오.
+- Android와 다른 앱이 RAM의 일부를 사용하므로 전부를 모델에 쓸 수는 없습니다. Xperia 10 VIII는 저장 공간을 쓰는 가상 RAM(최대 6 GB)도 제공하지만, 모델 크기를 고를 때는 포함하지 마십시오.
+- 앱 비교는 [일본용 Android LLM 앱 가이드](/ko/prompt-bites/best-local-llm-apps-japan-android)를 참조하십시오.
+- RAM이 12 또는 16 GB인 Xperia는 8–9B 모델을, 8 GB는 4B 모델을 담을 수 있으며, 6 GB는 1–2B 모델부터 시작하는 것이 좋습니다.
+- 로컬 LLM은 휴대전화의 자체 칩에서 실행되는 AI 모델입니다. 앱과 모델을 내려받을 때는 인터넷이 필요하지만, 내려받은 모델과 대화할 때는 필요하지 않습니다.
+- 12 또는 16 GB / Snapdragon 8 Elite Gen 5
+- 12 또는 16 GB / Snapdragon 8 Elite
+- 12 또는 16 GB / Snapdragon 8 Gen 3
+- 12 또는 16 GB / Snapdragon 8 Gen 2
+- 8 GB / Snapdragon 6 Gen 3
+- 8 GB / Snapdragon 6 Gen 3
+- <strong>먼저 파일 크기로 고르십시오. 모델은 저장 공간뿐 아니라 여유 RAM에도 들어가야 합니다.</strong> 크기는 Hugging Face의 4비트(Q4) GGUF 파일 기준이며, RAM 열은 PromptQuorum의 추정치로 측정값이 아닙니다.
+- LFM2.5-1.2B-JP와 Llama-3-ELYZA-JP-8B는 개발사가 배포합니다([Liquid AI](https://huggingface.co/LiquidAI/LFM2.5-1.2B-JP-GGUF), [ELYZA](https://huggingface.co/elyza/Llama-3-ELYZA-JP-8B-GGUF)). Qwen3.5와 Rinna 파일은 커뮤니티 변환본이므로 사용 전에 모델 카드와 라이선스를 확인하십시오.
+- Phi-4는 Q4 파일이 9.05 GB인 14B 모델이라 휴대전화에는 맞지 않습니다. 작은 버전은 Phi-4-mini(2.49 GB)입니다. TinyLlama 1.1B(0.67 GB)는 영어 모델이라 일본어에는 적합하지 않습니다.
+- <strong>PocketPal AI는 휴대전화에서 GGUF 모델을 실행하는 오픈 소스(MIT) 앱으로 root 권한이 필요 없습니다.</strong> 최신 버전은 2026년 12월 2일의 1.25.1입니다([GitHub 릴리스](https://github.com/a-ghorbani/pocketpal-ai/releases)). 스토어 설명에 따르면 작은 모델에도 RAM 6 GB 이상이 권장됩니다.
+- 1. [Google Play에서 PocketPal AI](https://play.google.com/store/apps/details?id=com.pocketpalai&hl=ko)를 설치합니다. 채팅은 무료이며 선택형 일회성 구매로 기능이 추가됩니다.
+- 2. Wi-Fi에 연결한 뒤 모델 목록에서 내려받거나 Hugging Face의 GGUF 파일을 추가합니다. 파일 크기 외에 수 GB의 여유 공간을 남겨 두십시오.
+- 3. 모델을 불러와 대화를 시작합니다. 불러오지 못하거나 앱이 종료되면 다른 앱을 닫거나 더 작은 파일을 고르십시오.
+- 4. Gboard나 ATOK 같은 평소의 일본어 키보드로 입력합니다. 답변의 일본어 품질은 키보드가 아니라 모델에 달려 있습니다.
+- 다른 선택지: [Google AI Edge Gallery](https://play.google.com/store/apps/details?id=com.google.ai.edge.gallery&hl=ko)(Apache 2.0, Android 12 이상, 2026년 12월 17일의 1.0.25)와, Google Play에 없고 [MLC 문서의 APK](https://llm.mlc.ai/docs/deploy/android.html)로 설치하는 MLC Chat이 있습니다. [MLC Chat 리뷰](/ko/power-local-llm/mlc-
+- <strong>MLC Chat 주의:</strong> Android 데모 APK는 2024년 9월 26일 이후 새 릴리스가 없어 오래된 버전일 수 있습니다. 의존하기 전에 확인하십시오. MLC는 이 APK가 Samsung S23용으로 빌드되었다고 설명합니다.
+- <strong>휴대전화에서 모델을 실행하면 칩에 큰 부하가 걸려 배터리가 빨리 닳고 기기가 따뜻해집니다.</strong> Android가 온도 경고를 표시하면 중단하고, 이불 속이나 직사광선 아래, 충전으로 이미 뜨거운 상태에서는 오래 실행하지 마십시오.
+- PocketPal 개발자는 웹 검색, 원격 서버, 온라인 시스템 음성 같은 온라인 기능을 켜지 않는 한 대화가 휴대전화에 남는다고 밝힙니다. 다만 모델 다운로드 등에는 앱이 네트워크를 사용합니다([개인정보 안내](https://github.com/a-ghorbani/pocketpal-ai#readme)). 민감한 내용을 입력하기 전에 각 앱의 설정과 안내를 확인하십시오.
+- 휴대전화에서 처리하면 프롬프트 내용을 클라우드 AI 사업자에게 보내지 않아도 됩니다. 일본 개인정보 보호법(APPI)을 충족하는지는 상황에 따라 다르며, 이는 법률 자문이 아닙니다.
+- Sony의 [Xperia AI 소개 페이지](https://www.sony.jp/xperia/special/ai/)는 Xperia Intelligence(카메라, 화질, 음질)와 Gemini 같은 Google AI를 소개하며, Gemini에는 인터넷 연결이 필요하다고 안내합니다. 원하는 모델을 직접 불러오는 방법은 설명하지 않습니다.
+- 작은 모델은 틀릴 수 있고, 온라인 검색을 켜지 않으면 최신 사건을 알지 못합니다. 중요한 답변은 확인하십시오.
+- [Sony Japan: Xperia 사양 비교](https://www.sony.jp/xperia/xperia/compare/)
+- [Sony Japan: Xperia AI 기능](https://www.sony.jp/xperia/special/ai/)
+- [GitHub의 PocketPal AI](https://github.com/a-ghorbani/pocketpal-ai)
+- [GitHub의 Google AI Edge Gallery](https://github.com/google-ai-edge/gallery)
+- [MLC Chat APK 릴리스](https://github.com/mlc-ai/binary-mlc-llm-libs/releases)
+- [Hugging Face의 Phi-4 GGUF 파일 크기](https://huggingface.co/bartowski/phi-4-GGUF)
+- [Qwen3.5 4B 모델 카드](https://huggingface.co/Qwen/Qwen3.5-4B)
+- [Rinna 3.6B GGUF 변환본](https://huggingface.co/mmnga/rinna-japanese-gpt-neox-3.6b-instruction-ppo-gguf)
+- 로컬 LLM에 가장 좋은 Xperia는 무엇입니까?
+- 모델 크기 기준으로는 RAM 16 GB인 1 시리즈(1 VIII, 1 VII, 1 VI, 1 V)가 가장 여유 있고, 그다음이 12 GB 버전입니다. 새 칩은 답변이 빠르지만 더 큰 모델이 들어가게 하지는 않습니다. 이미 12 GB Xperia 1이 있다면 로컬 모델을 시험하려고 교체할 필요는 없습니다.
+- Xperia 10 VI나 10 V에서 로컬 LLM을 실행할 수 있습니까?
+- 작은 파일이면 가능합니다. 둘 다 RAM 6 GB이므로 LFM2.5-1.2B-JP(0.73 GB) 같은 1–2B 모델부터 시작하십시오. 4B 모델은 불러와질 수 있지만 여유 메모리가 적어 앱이 종료될 수 있습니다.
+- 같은 RAM 기준이 적용됩니다. Sony 사양상 Xperia 1 IV는 12 또는 16 GB, 5 IV와 5 III는 8 GB, 10 IV는 6 GB입니다. Xperia Ace III는 4 GB로 PocketPal이 권장하는 6 GB에 못 미칩니다. 오래된 칩은 답변이 느립니다.
+- 대략 파일 크기만큼입니다. LFM2.5-1.2B-JP는 0.73 GB, Qwen3.5 9B는 6.2 GB이며 앱 용량이 더해집니다. 여유를 두고 Wi-Fi로 내려받으십시오.
+- PocketPal AI에서 내려받은 모델과의 대화는 비행기 모드(機内モード)에서도 작동합니다. 앱과 모델 다운로드, 웹 검색이나 원격 서버 같은 온라인 기능에는 인터넷이 필요합니다.
+- Xperia가 뜨거워지거나 배터리가 빨리 닳는 이유는 무엇입니까?
+- 텍스트 생성이 칩을 계속 사용하기 때문입니다. 더 작은 모델을 쓰고, 짧게 나눠 사용하고, 뜨거우면 두꺼운 케이스를 벗기며, Android 온도 경고가 뜨면 잠시 멈추십시오.
