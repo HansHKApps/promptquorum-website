@@ -148,7 +148,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             'Feature': 'Web search',
-            'ChatGPT Free': 'Included',
+            'ChatGPT Free': 'Included (usage limits apply)',
             'Ollama + Open WebUI': 'Needs a search provider; queries leave your machine',
           },
           {
@@ -181,7 +181,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             Model: 'gpt-oss 120B',
             'Ollama tag': 'gpt-oss:120b',
             Download: '65 GB',
-            Notes: 'Needs one 80 GB GPU, Apache 2.0',
+            Notes: 'Fits on one 80 GB GPU, Apache 2.0',
           },
           {
             Model: 'Qwen3.8 27B',
@@ -236,6 +236,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Groq free plan — Hosted Open Models',
         content: [
           'Groq serves open models such as gpt-oss-120b, gpt-oss-20b and Qwen3.8 27B through an OpenAI-compatible API. It is an API, not a chat app, so pair it with Open WebUI or Jan. Prompts are processed in the cloud, and the free plan is rate-limited — check the limits in your Groq console before relying on it.',
+          'Groq lists Qwen3.8 27B as a preview model: it is meant for evaluation and can be discontinued at short notice.',
         ],
       },
       activity: {
@@ -542,7 +543,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             'Funktion': 'Websuche',
-            'ChatGPT Free': 'Enthalten',
+            'ChatGPT Free': 'Enthalten (mit Nutzungslimits)',
             'Ollama + Open WebUI': 'Braucht einen Suchanbieter; Anfragen verlassen den Rechner',
           },
           {
@@ -575,7 +576,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             Modell: 'gpt-oss 120B',
             'Ollama-Tag': 'gpt-oss:120b',
             Download: '65 GB',
-            Hinweise: 'Braucht eine 80-GB-GPU, Apache 2.0',
+            Hinweise: 'Passt auf eine 80-GB-GPU, Apache 2.0',
           },
           {
             Modell: 'Qwen3.8 27B',
@@ -630,6 +631,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Groq-Gratis-Tarif — gehostete offene Modelle',
         content: [
           'Groq stellt offene Modelle wie gpt-oss-120b, gpt-oss-20b und Qwen3.8 27B über eine OpenAI-kompatible API bereit. Es ist eine API, keine Chat-App; kombiniere sie mit Open WebUI oder Jan. Prompts werden in der Cloud verarbeitet, und der Gratis-Tarif ist ratenbegrenzt — prüfe die Limits in deiner Groq-Konsole, bevor du dich darauf verlässt.',
+          'Groq führt Qwen3.8 27B als Preview-Modell: Es ist zum Testen gedacht und kann kurzfristig eingestellt werden.',
         ],
       },
       activity: {
@@ -898,8 +900,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             'Fonction': 'Recherche web',
-            'ChatGPT Free': 'Incluse',
-            'Ollama + Open WebUI': 'Fournisseur de recherche requis ; les requêtes sortent',
+            'ChatGPT Free': 'Incluse (limites d’usage)',
+            'Ollama + Open WebUI': 'Recherche tierce requise ; requêtes hors de la machine',
           },
           {
             'Fonction': 'Destination des prompts',
@@ -931,7 +933,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             'Modèle': 'gpt-oss 120B',
             'Tag Ollama': 'gpt-oss:120b',
             'Téléchargement': '65 GB',
-            Remarques: 'Exige un GPU de 80 Go, Apache 2.0',
+            Remarques: 'Tient sur un GPU de 80 Go, Apache 2.0',
           },
           {
             'Modèle': 'Qwen3.8 27B',
@@ -986,6 +988,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Offre gratuite Groq — modèles ouverts hébergés',
         content: [
           'Groq sert des modèles ouverts comme gpt-oss-120b, gpt-oss-20b et Qwen3.8 27B via une API compatible OpenAI. C’est une API, pas une application de chat : associez-la à Open WebUI ou Jan. Les prompts sont traités dans le cloud et l’offre gratuite est limitée en débit — vérifiez les limites dans votre console Groq avant de vous y fier.',
+          'Groq classe Qwen3.8 27B parmi les modèles en préversion : destiné à l’évaluation, il peut être retiré à bref délai.',
         ],
       },
       activity: {
@@ -1254,7 +1257,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             '機能': 'Web検索',
-            'ChatGPT Free': '利用可能',
+            'ChatGPT Free': '利用可能（利用上限あり）',
             'Ollama + Open WebUI': '検索プロバイダーが必要。検索内容は外部に送信される',
           },
           {
@@ -1287,7 +1290,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             'モデル': 'gpt-oss 120B',
             'Ollamaタグ': 'gpt-oss:120b',
             'ダウンロード': '65 GB',
-            '備考': '80GBのGPU1枚が必要、Apache 2.0',
+            '備考': '80GBのGPU1枚に収まる、Apache 2.0',
           },
           {
             'モデル': 'Qwen3.8 27B',
@@ -1342,6 +1345,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Groq無料プラン — ホスト型オープンモデル',
         content: [
           'Groqはgpt-oss-120b、gpt-oss-20bやQwen3.8 27BなどのオープンモデルをOpenAI互換APIで提供します。これはAPIでありチャットアプリではないため、Open WebUIやJanと組み合わせます。プロンプトはクラウドで処理され、無料プランにはレート制限があります。頼る前にGroqコンソールで制限を確認してください。',
+          'GroqはQwen3.8 27Bをプレビューモデルに分類しています。評価用であり、短い予告期間で提供終了になる可能性があります。',
         ],
       },
       activity: {
@@ -1610,8 +1614,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             'Función': 'Búsqueda web',
-            'ChatGPT Free': 'Incluida',
-            'Ollama + Open WebUI': 'Requiere proveedor de búsqueda; las consultas salen',
+            'ChatGPT Free': 'Incluida (con límites de uso)',
+            'Ollama + Open WebUI': 'Requiere buscador externo; las consultas salen del equipo',
           },
           {
             'Función': 'Adónde van los prompts',
@@ -1643,7 +1647,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             Modelo: 'gpt-oss 120B',
             'Etiqueta Ollama': 'gpt-oss:120b',
             Descarga: '65 GB',
-            Notas: 'Requiere una GPU de 80 GB, Apache 2.0',
+            Notas: 'Cabe en una GPU de 80 GB, Apache 2.0',
           },
           {
             Modelo: 'Qwen3.8 27B',
@@ -1698,6 +1702,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Plan gratuito de Groq — modelos abiertos alojados',
         content: [
           'Groq sirve modelos abiertos como gpt-oss-120b, gpt-oss-20b y Qwen3.8 27B mediante una API compatible con OpenAI. Es una API, no una app de chat, así que combínala con Open WebUI o Jan. Los prompts se procesan en la nube y el plan gratuito tiene límites de uso: revisa los límites en tu consola de Groq antes de depender de él.',
+          'Groq clasifica Qwen3.8 27B como modelo en vista previa: está pensado para evaluación y puede retirarse con poco aviso.',
         ],
       },
       activity: {
@@ -1841,7 +1846,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     educationalLevel: 'Beginner',
     affiliateDisclosure: false,
     publishDate: '2026-05-26',
-    leadAnswerBlock: '**对于2026年ChatGPT Plus的免费本地替代方案，我们首选Ollama + Open WebUI：它可在你自己的硬件上运行gpt-oss、Qwen3.8等开放模型，日常任务可以替代每月20美元的订阅。**',
+    leadAnswerBlock: '**对于2026年ChatGPT Plus的免费本地替代方案，我们首选Ollama + Open WebUI：gpt-oss、Qwen3.8等开放模型在你自己的硬件上运行，无需订阅。**',
     quickAnswerTop: {
       zh: {
         question: 'ChatGPT Plus最好的免费替代是什么？',
@@ -1871,7 +1876,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       tldr: {
         isTldr: true,
         items: [
-          'Ollama + Open WebUI：最佳本地ChatGPT Plus替代，完全免费',
+          'Ollama + Open WebUI：免费、本地运行',
           'Jan：新手最友好的一键桌面应用',
           'LM Studio：最适合探索和比较模型（免费，但不是开源）',
           'Groq免费计划：通过API使用托管开放模型，有速率限制，不是聊天应用',
@@ -1966,7 +1971,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             '功能': '联网搜索',
-            'ChatGPT Free': '包含',
+            'ChatGPT Free': '包含（受用量限制）',
             'Ollama + Open WebUI': '需要配置搜索服务，查询内容会离开本机',
           },
           {
@@ -1999,7 +2004,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             '模型': 'gpt-oss 120B',
             'Ollama标签': 'gpt-oss:120b',
             '下载大小': '65 GB',
-            '备注': '需要一块80 GB显卡，Apache 2.0',
+            '备注': '可装入一块80 GB显卡，Apache 2.0',
           },
           {
             '模型': 'Qwen3.8 27B',
@@ -2054,6 +2059,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Groq免费计划 —— 托管开放模型',
         content: [
           'Groq通过OpenAI兼容的API提供gpt-oss-120b、gpt-oss-20b和Qwen3.8 27B等开放模型。它是API而不是聊天应用，需要搭配Open WebUI或Jan使用。提示词在云端处理，免费计划有速率限制，依赖之前请先在Groq控制台查看限额。',
+          'Groq将Qwen3.8 27B列为预览模型：仅供评估使用，可能在短时间通知后下线。',
         ],
       },
       activity: {
@@ -2322,7 +2328,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             'Recurso': 'Busca na web',
-            'ChatGPT Free': 'Incluída',
+            'ChatGPT Free': 'Incluída (com limites de uso)',
             'Ollama + Open WebUI': 'Exige um provedor de busca; as consultas saem da máquina',
           },
           {
@@ -2355,7 +2361,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             Modelo: 'gpt-oss 120B',
             'Tag do Ollama': 'gpt-oss:120b',
             Download: '65 GB',
-            'Observações': 'Exige uma GPU de 80 GB, Apache 2.0',
+            'Observações': 'Cabe em uma GPU de 80 GB, Apache 2.0',
           },
           {
             Modelo: 'Qwen3.8 27B',
@@ -2410,6 +2416,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Plano gratuito da Groq — modelos abertos hospedados',
         content: [
           'A Groq serve modelos abertos como gpt-oss-120b, gpt-oss-20b e Qwen3.8 27B por uma API compatível com a OpenAI. É uma API, não um app de chat, então combine com Open WebUI ou Jan. Os prompts são processados na nuvem e o plano gratuito tem limites de uso: confira os limites no seu console da Groq antes de depender dele.',
+          'A Groq lista o Qwen3.8 27B como modelo em prévia: ele serve para avaliação e pode ser descontinuado com pouco aviso.',
         ],
       },
       activity: {
@@ -2678,7 +2685,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             'الميزة': 'البحث في الويب',
-            'ChatGPT Free': 'متاح',
+            'ChatGPT Free': 'متاح (ضمن حدود الاستخدام)',
             'Ollama + Open WebUI': 'يحتاج مزود بحث؛ وتغادر الاستعلامات جهازك',
           },
           {
@@ -2711,7 +2718,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             'النموذج': 'gpt-oss 120B',
             'وسم Ollama': 'gpt-oss:120b',
             'التنزيل': '65 GB',
-            'ملاحظات': 'يحتاج معالج رسوميات 80 GB، ترخيص Apache 2.0',
+            'ملاحظات': 'يتسع له معالج رسوميات واحد بسعة 80 GB، ترخيص Apache 2.0',
           },
           {
             'النموذج': 'Qwen3.8 27B',
@@ -2766,6 +2773,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'خطة Groq المجانية — نماذج مفتوحة مستضافة',
         content: [
           'تقدم Groq نماذج مفتوحة مثل gpt-oss-120b وgpt-oss-20b وQwen3.8 27B عبر واجهة API متوافقة مع OpenAI. هي واجهة API وليست تطبيق محادثة، لذا استخدمها مع Open WebUI أو Jan. تُعالج الموجهات في السحابة، والخطة المجانية محدودة المعدل، فتحقق من الحدود في لوحة Groq قبل الاعتماد عليها.',
+          'تصنّف Groq نموذج Qwen3.8 27B نموذجاً تجريبياً: هو مخصص للتقييم وقد يُوقَف خلال مهلة قصيرة.',
         ],
       },
       activity: {
@@ -2909,7 +2917,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     educationalLevel: 'Beginner',
     affiliateDisclosure: false,
     publishDate: '2026-05-26',
-    leadAnswerBlock: '**2026년 ChatGPT Plus의 무료 로컬 대안으로 저희가 고른 것은 Ollama + Open WebUI입니다. gpt-oss, Qwen3.8 같은 오픈 모델을 내 하드웨어에서 실행해 일상 작업에서는 월 20달러 구독을 대체할 수 있습니다.**',
+    leadAnswerBlock: '**2026년 ChatGPT Plus의 무료 로컬 대안으로 저희가 고른 것은 Ollama + Open WebUI입니다. gpt-oss, Qwen3.8 같은 오픈 모델이 내 하드웨어에서 실행되며 구독이 필요 없습니다.**',
     quickAnswerTop: {
       ko: {
         question: 'ChatGPT Plus의 최고 무료 대안은 무엇입니까?',
@@ -2939,7 +2947,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       tldr: {
         isTldr: true,
         items: [
-          'Ollama + Open WebUI: 완전 무료, 최고의 로컬 ChatGPT Plus 대체제',
+          'Ollama + Open WebUI: 무료, 로컬 실행',
           'Jan: 초보자를 위한 가장 쉬운 원클릭 데스크톱 앱',
           'LM Studio: 모델 탐색 및 비교에 최적 (무료이지만 오픈소스는 아님)',
           'Groq 무료 플랜: API로 쓰는 호스팅 오픈 모델, 속도 제한 있음, 채팅 앱은 아님',
@@ -3034,7 +3042,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             '기능': '웹 검색',
-            'ChatGPT Free': '포함',
+            'ChatGPT Free': '포함(사용 한도 적용)',
             'Ollama + Open WebUI': '검색 제공자 설정 필요, 검색어는 외부로 전송됨',
           },
           {
@@ -3067,7 +3075,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             '모델': 'gpt-oss 120B',
             'Ollama 태그': 'gpt-oss:120b',
             '다운로드': '65 GB',
-            '비고': '80GB GPU 한 장 필요, Apache 2.0',
+            '비고': '80GB GPU 한 장에 적재 가능, Apache 2.0',
           },
           {
             '모델': 'Qwen3.8 27B',
@@ -3122,6 +3130,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Groq 무료 플랜 — 호스팅된 오픈 모델',
         content: [
           'Groq는 gpt-oss-120b, gpt-oss-20b, Qwen3.8 27B 같은 오픈 모델을 OpenAI 호환 API로 제공합니다. 채팅 앱이 아닌 API이므로 Open WebUI나 Jan과 함께 쓰십시오. 프롬프트는 클라우드에서 처리되며 무료 플랜에는 속도 제한이 있으니, 의존하기 전에 Groq 콘솔에서 한도를 확인하십시오.',
+          'Groq는 Qwen3.8 27B를 프리뷰 모델로 분류합니다. 평가용이며 짧은 예고 후 중단될 수 있습니다.',
         ],
       },
       activity: {
