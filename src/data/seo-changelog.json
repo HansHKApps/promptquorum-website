@@ -620,7 +620,7 @@
     "baseline": {
       "impressions": 21738,
       "clicks": 1,
-      "ctr": 4.600239212439047e-05,
+      "ctr": 0.00004600239212439047,
       "period": "last 90 days"
     }
   },
@@ -111101,6 +111101,156 @@
       "clicks": 131,
       "ctr": 1.36,
       "period": "28d"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "1161136b-d3e2-4342-a137-813c5f398616",
+    "slug": "/balcony-solar/eu-800w-balcony-solar-standard-2027",
+    "date": "2026-12-18T18:20:05.855Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "The 800W Balcony Solar Standard: EU Harmonization Explained (2027)",
+        "new": "800 W Balcony Solar in the EU: Country Rules (2027)"
+      }
+    ],
+    "reason": "title over length budget; fact fix on Netherlands",
+    "queries": [
+      "balkonzonnepanelen",
+      "balkonkraftwerk 2027 änderungen"
+    ],
+    "baseline": {
+      "position": 7.7,
+      "impressions": 348,
+      "clicks": 5,
+      "ctr": 0.014367816091954023,
+      "period": "28d to 2026-12-18"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "4f441b4e-cb3a-40c3-a648-c4747a17b264",
+    "slug": "/balcony-solar/eu-800w-balcony-solar-standard-2027",
+    "date": "2026-12-18T18:20:05.985Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "France, Austria, Belgium and the Netherlands already allow 800W balcony solar. Germany joined in December 2025; Greece's 2026 decision allows 800 W but bars grid export.",
+        "new": "France, Austria and Belgium already allow 800 W balcony solar. Germany joined in December 2025; Greece allows 800 W from 2026 but bars grid export."
+      }
+    ],
+    "reason": "description over budget; fact fix",
+    "queries": [
+      "balkonzonnepanelen",
+      "balkonkraftwerk 2027 änderungen"
+    ],
+    "baseline": {
+      "position": 7.7,
+      "impressions": 348,
+      "clicks": 5,
+      "ctr": 0.014367816091954023,
+      "period": "28d to 2026-12-18"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "f50919b9-bf03-471b-a92b-e33a1a0ecc65",
+    "slug": "/balcony-solar/home-assistant-balcony-solar-no-cloud",
+    "date": "2026-12-18T18:20:06.112Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Keep balcony solar monitoring local: which hardware exposes a local API, how to integrate with Home Assistant, and why cloud-bound inverters are a privacy and reliability risk.",
+        "new": "Keep balcony solar monitoring local: which hardware exposes a local API, how to connect it to Home Assistant, and the risks of cloud-bound inverters."
+      }
+    ],
+    "reason": "description over length budget",
+    "queries": [
+      "balkonkraftwerk home assistant",
+      "conow home assistant"
+    ],
+    "baseline": {
+      "position": 22.6,
+      "impressions": 140,
+      "clicks": 1,
+      "ctr": 0.007142857142857143,
+      "period": "28d to 2026-12-18"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "ba00d874-5c3c-47fb-99b0-9daae4a7cf87",
+    "slug": "/balcony-solar/connect-balcony-solar-home-assistant-local",
+    "date": "2026-12-18T18:20:06.238Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Balcony Solar Home Assistant Local Integration: Modbus TCP, MQTT & Local API by Brand",
+        "new": "Balcony Solar to Home Assistant: Local Setup by Brand"
+      }
+    ],
+    "reason": "title over length budget",
+    "queries": [
+      "zendure mqtt home assistant",
+      "hoymiles homeassistant"
+    ],
+    "baseline": {
+      "position": 18.53,
+      "impressions": 356,
+      "clicks": 1,
+      "ctr": 0.0028089887640449437,
+      "period": "28d to 2026-12-18"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "aa644976-fb56-42ca-bb34-7dbf8317ca0e",
+    "slug": "/balcony-solar/connect-balcony-solar-home-assistant-local",
+    "date": "2026-12-18T18:20:06.366Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Connect balcony solar to Home Assistant without cloud: verified Modbus TCP, MQTT, and local API paths for Anker SOLIX, Hoymiles, Zendure, Marstek, Growatt, Deye, Victron, Sungrow, Kostal, and EcoFlow.",
+        "new": "Connect balcony solar to Home Assistant without cloud: verified Modbus TCP, MQTT and local API paths for Anker SOLIX, Hoymiles, Zendure, Victron and more."
+      }
+    ],
+    "reason": "description over length budget",
+    "queries": [
+      "zendure mqtt home assistant",
+      "hoymiles homeassistant"
+    ],
+    "baseline": {
+      "position": 18.53,
+      "impressions": 356,
+      "clicks": 1,
+      "ctr": 0.0028089887640449437,
+      "period": "28d to 2026-12-18"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "fe07cf4d-6a48-47fa-9f67-e22389d3867c",
+    "slug": "/balcony-solar/how-to-install-balcony-solar",
+    "date": "2026-12-18T18:20:06.493Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "How to install balcony solar step by step, with the electrical safety warnings and what-not-to-do guidance placed before you start, not as an afterthought.",
+        "new": "How to install balcony solar step by step, with the electrical safety warnings and the list of what not to do placed before you start, not at the end."
+      }
+    ],
+    "reason": "description over length budget",
+    "queries": [
+      "balcony solar installation",
+      "how to install balcony"
+    ],
+    "baseline": {
+      "position": 12.75,
+      "impressions": 109,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-18"
     },
     "deployedAt": null
   }
