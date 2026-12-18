@@ -878,7 +878,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     heroImage: '/images/local-ai-trend-2027-ai-nas-home-server-overview-hero-pt.webp',
     title: 'IA local 2027 #7: o NAS como memória',
     seoTitle: 'NAS 2027 para IA local: Synology, QNAP, UGREEN, Asustor',
-    metaDescription: 'NAS e IA local rumo a 2027: o que Synology, QNAP, UGREEN e Asustor vendem, testam em beta ou anunciaram, seus dados e os preços da memória.',
+    metaDescription: 'NAS e IA local rumo a 2027: o que Synology, QNAP, UGREEN e Asustor vendem, testam em beta ou anunciaram, seus dados e também os preços da memória.',
     publishDate: '2026-07-16',
     dateModified: '2026-12-18',
     freshness_tier: 'semi_annual',
