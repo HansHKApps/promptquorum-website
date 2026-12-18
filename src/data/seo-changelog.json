@@ -110522,5 +110522,114 @@
       "period": "28d"
     },
     "deployedAt": null
+  },
+  {
+    "id": "4e633dab-07d8-4d5b-a8cf-423ec6c9035c",
+    "slug": "/balcony-solar/balcony-solar-battery-storage-standard-2027",
+    "date": "2026-12-18T15:07:49.765Z",
+    "fields": [
+      {
+        "field": "en.seoTitle",
+        "old": "Balcony Solar Batteries 2027: Rules, Prices, Payoff",
+        "new": "Balcony Solar Batteries 2027: New EEG Rules, Prices"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "The German plug-in standard excludes storage, registration rules are in flux and prices fall. What is verified about balcony batteries, and when storage pays.",
+        "new": "Germany\\'s EEG 2027 adds battery storage to the plug-in solar definition, but the safety standard still excludes it. Rules, prices and when a battery pays."
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "بطاريات الشرفة الشمسية 2027: القواعد والأسعار والجدوى",
+        "new": "بطاريات الشرفة الشمسية 2027: قواعد جديدة وأسعار"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "بطاريات الشرفة الشمسية 2027: المعيار الألماني للأجهزة القابلة للتوصيل يستثني التخزين، وقواعد التسجيل تتغير، والأسعار تنخفض. ما الذي تأكد ومتى يجدي التخزين.",
+        "new": "يضم قانون EEG 2027 الألماني البطارية إلى تعريف المنظومة القابلة للتوصيل بالمقبس، لكن معيار السلامة يستثنيها بعد. القواعد والأسعار ومتى يجدي التخزين."
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "Balkonkraftwerk-Speicher 2027: Regeln, Preise, Nutzen",
+        "new": "Balkonkraftwerk 2027: Neue Regelung für Speicher"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Batteriespeicher für Balkonkraftwerke: Die Norm schließt Speicher aus, der EEG-2027-Entwurf ist nicht beschlossen, Speicher kosten ca. 300–1.000 €.",
+        "new": "Neue Regelung 2027: Das EEG nimmt Speicher in die Steckersolar-Definition auf, die Norm schließt sie noch aus. Änderungen, Preise und wann es sich lohnt."
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "Baterías solar de balcón 2027: reglas, precios, utilidad",
+        "new": "Batería de balcón 2027: nuevas reglas y sus precios"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "La norma plug-in alemana excluye el almacenamiento, el registro cambia y los precios bajan. Qué está verificado sobre baterías de balcón y cuándo compensan.",
+        "new": "Alemania incluye la batería en la definición del solar enchufable desde la EEG 2027, pero la norma de seguridad aún la excluye. Reglas, precios y utilidad."
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Batteries solaire de balcon 2027 : règles, prix, intérêt",
+        "new": "Batterie solaire de balcon 2027 : règles et prix"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "La norme plug-in allemande exclut le stockage, les règles d\\'enregistrement évoluent, les prix baissent. Ce qui est vérifié et quand une batterie rapporte.",
+        "new": "L\\'EEG 2027 allemande intègre la batterie à la définition du solaire enfichable, mais la norme de sécurité l\\'exclut encore. Règles, prix et rentabilité."
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "バルコニーソーラー蓄電池2027：規則・価格・採算",
+        "new": "バルコニーソーラー蓄電池2027：新ルールと価格"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "バルコニーソーラー蓄電池2027：ドイツのプラグイン規格は蓄電池を対象外とし、登録ルールは流動的で、価格は下落中。確認済みの事実と採算の条件を整理します。",
+        "new": "ドイツのEEG 2027は蓄電池をプラグイン式ソーラーの定義に加えましたが、安全規格はまだ対象外です。新ルール、登録、価格、蓄電池が元を取れる条件を整理します。"
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "발코니 태양광 배터리 2027: 규정·가격·수익성",
+        "new": "발코니 태양광 배터리 2027: 새 규정과 가격 총정리"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "발코니 태양광 배터리 2027: 독일 플러그인 표준은 저장장치를 제외하고, 등록 규정은 변동 중이며 가격은 하락합니다. 확인된 사실과 수익성 조건을 정리합니다.",
+        "new": "독일 EEG 2027은 배터리를 플러그인 태양광 정의에 포함했지만 안전 표준은 아직 저장장치를 제외합니다. 새 규정, 등록, 가격, 배터리가 이득이 되는 조건을 정리합니다."
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "Baterias solar de varanda 2027: regras, preços, retorno",
+        "new": "Bateria solar de varanda 2027: regras e preços"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Baterias de varanda em 2027: a norma plug-in alemã exclui armazenamento, o registro muda e os preços caem. O que está verificado e quando armazenar compensa.",
+        "new": "A EEG 2027 alemã inclui a bateria na definição do solar plug-in, mas a norma de segurança ainda a exclui. Veja regras, preços e quando a bateria compensa."
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "2027年阳台光伏电池：德国规则、价格与何时划算",
+        "new": "2027年阳台光伏电池：德国新规、价格与何时划算"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "德国插拔式光伏标准不含储能，登记规则仍在变动，入门价格下降。梳理阳台电池哪些信息已核实、储能何时划算，以及电价套利研究的适用范围。",
+        "new": "德国EEG 2027把电池储能纳入插拔式光伏的定义，但安全标准仍未涵盖储能。本文梳理新规则、登记要求、电池价格，以及储能在什么情况下划算。"
+      }
+    ],
+    "reason": "full refresh: EEG 2027 passed, court cases attributed, ADAC view, grid conditions, hero wording",
+    "queries": [
+      "balkonkraftwerk speicher 2027, balkonkraftwerk regeln 2027"
+    ],
+    "baseline": {
+      "position": 8.36,
+      "impressions": 900,
+      "clicks": 7,
+      "ctr": 0.0077777777777777776,
+      "period": "28d"
+    },
+    "deployedAt": null
   }
 ]
