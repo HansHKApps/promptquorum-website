@@ -690,7 +690,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Keine Verbindung.** Prüfen Sie, ob das Telefon die Server-Adresse erreicht, etwa im selben WLAN, und ob die URL den richtigen Port enthält.",
           "**Leere Modellliste.** Prüfen Sie das Token und ob in Ollama mindestens ein Modell heruntergeladen ist.",
           "**Keine Schaltflächen für Websuche oder Bilder.** Sie erscheinen nur, wenn die App auf den Orchestrator zeigt und dieser die Funktionen anbietet; ein reiner Ollama-Server liefert nur Chat.",
-          "**Ollama auf einem anderen Rechner.** Standardmäßig lauscht Ollama nur auf 127.0.0.1, Port 11434. Damit das Telefon sich verbinden kann, setzen Sie OLLAMA_HOST auf 0.0.0.0:11434 und starten Ollama neu, wie es die [Ollama-FAQ](https://docs.ollama.com/faq) beschreibt."
+          "**Ollama auf einem anderen Rechner.** Standardmäßig lauscht Ollama nur auf 127.0.0.1, Port 11434. Damit das Telefon sich verbinden kann, setzen Sie OLLAMA_HOST auf 0.0.0.0:11434 und starten Ollama neu, wie es die [Ollama-FAQ](https://docs.ollama.com/faq) beschreibt.",
+          "**Zugriff auf das lokale Netzwerk abgelehnt.** iOS fragt um Erlaubnis, wenn eine App erstmals Geräte im lokalen Netz sucht. Prüfen Sie unter Einstellungen > Datenschutz & Sicherheit > [Lokales Netzwerk](https://support.apple.com/de-de/102229), ob Phantasm eingeschaltet ist.",
+          "**Von unterwegs verbinden.** Die lokale Ollama-API verlangt [keine Anmeldung](https://docs.ollama.com/api/authentication); geben Sie Port 11434 deshalb nicht am Router ins Internet frei. Beim privaten VPN Tailscale ist der [Personal-Tarif kostenlos](https://tailscale.com/pricing) (geprüft am 18. Dezember 2026), und [Tailscale Serve](https://tailscale.com/kb/1242/tailscale-serve) stellt eine HTTPS-Adresse bereit, die nur in Ihrem eigenen Tailnet erreichbar ist. Die [Info.plist](https://github.com/benthecarman/phantasm/blob/master/ios/App/Info.plist) der App nimmt nur das lokale Netzwerk von der HTTPS-Pflicht aus; planen Sie für unterwegs daher eine HTTPS-Adresse ein. PromptQuorum hat diesen Aufbau nicht getestet."
         ],
         "callouts": [
           {
@@ -815,6 +817,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "Kostet Phantasm etwas?",
             "a": "Der App Store führt die App als kostenlos und nennt keine In-App-Käufe. Die README bezeichnet Konten, Abrechnung und Cloud-Sync als zurückgestellte Premium-Ebene, das kann sich also ändern. Server und Modelle laufen auf Ihrer eigenen Hardware."
+          },
+          {
+            "q": "Welche Alternative zu Phantasm gibt es im deutschen App Store?",
+            "a": "Am 18. Dezember 2026 lieferte Apples Abfrage für Deutschland und Österreich Einträge für [LM Mini](https://apps.apple.com/de/app/lm-mini/id6751125309), [Enchanted](https://apps.apple.com/de/app/enchanted-developers-only/id6474268307) und [Reins](https://apps.apple.com/de/app/id6739738501), alle als kostenloser Download. In-App-Käufe und Pflegestand unterscheiden sich; Enchanted wurde dort zuletzt am 19. August 2025 aktualisiert. Die Angabe zur Verfügbarkeit stützt sich allein auf diese Apple-Abfrage."
           }
         ]
       },
@@ -834,7 +840,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Phantasm auf GitHub](https://github.com/benthecarman/phantasm) — README, Commits, Tags und Dateiliste.",
           "[Apple-iTunes-Abfrage, deutscher Store](https://itunes.apple.com/lookup?id=6785720059&country=de) — Verfügbarkeit je Store, für andere Länder wiederholt.",
           "[Cargo.toml des Orchestrators](https://github.com/benthecarman/phantasm/blob/master/orchestrator/Cargo.toml) — Paketversion und angegebene Lizenz.",
-          "[Ollama-FAQ](https://docs.ollama.com/faq) — Standardadresse, Port und OLLAMA_HOST."
+          "[Ollama-FAQ](https://docs.ollama.com/faq) — Standardadresse, Port und OLLAMA_HOST.",
+          "[Apple-Support: lokales Netzwerk](https://support.apple.com/de-de/102229) — Berechtigung in den Einstellungen.",
+          "[Ollama-Dokumentation zur Anmeldung](https://docs.ollama.com/api/authentication) — lokale API ohne Authentifizierung.",
+          "[Tailscale Serve](https://tailscale.com/kb/1242/tailscale-serve) und [Tarife](https://tailscale.com/pricing) — HTTPS im eigenen Tailnet, abgerufen am 18. Dezember 2026.",
+          "[Info.plist der iOS-App](https://github.com/benthecarman/phantasm/blob/master/ios/App/Info.plist) — Ausnahme nur für das lokale Netzwerk."
         ]
       },
       "relatedReading": {
@@ -1950,7 +1960,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**接続できない。** 同じWi-Fiネットワークなどでサーバーのアドレスに到達できるか、URLのポート番号が正しいかを確認します。",
           "**モデル一覧が空。** トークンと、Ollamaにモデルが1つ以上ダウンロードされているかを確認します。",
           "**Web検索や画像のボタンがない。** アプリがオーケストレーターを指し、その機能が提供されている場合にのみ表示されます。Ollama単体では通常のチャットだけです。",
-          "**別のパソコンのOllama。** Ollamaは初期設定では127.0.0.1のポート11434でのみ待ち受けます。スマートフォンから接続するには、[OllamaのFAQ](https://docs.ollama.com/faq)のとおりOLLAMA_HOSTを0.0.0.0:11434に設定して再起動します。"
+          "**別のパソコンのOllama。** Ollamaは初期設定では127.0.0.1のポート11434でのみ待ち受けます。スマートフォンから接続するには、[OllamaのFAQ](https://docs.ollama.com/faq)のとおりOLLAMA_HOSTを0.0.0.0:11434に設定して再起動します。",
+          "**ローカルネットワークの許可を拒否した。** アプリがローカルネットワーク上の機器を初めて探すとき、iOSが許可を求めます。「設定」＞「プライバシーとセキュリティ」＞[「ローカルネットワーク」](https://support.apple.com/ja-jp/102229)でPhantasmがオンか確認します。",
+          "**外出先から接続する。** OllamaのローカルAPIには[認証がない](https://docs.ollama.com/api/authentication)ため、ルーターでポート11434をインターネットに開放しないでください。プライベートVPNのTailscaleは[個人向けプランが無料](https://tailscale.com/pricing)で（2026年12月18日確認）、[Tailscale Serve](https://tailscale.com/kb/1242/tailscale-serve)を使うと自分のtailnet内だけで使えるHTTPSアドレスを用意できます。アプリの[Info.plist](https://github.com/benthecarman/phantasm/blob/master/ios/App/Info.plist)で平文HTTPの例外があるのはローカルネットワークだけなので、外部からはHTTPSのアドレスを用意するのが無難です。PromptQuorumはこの構成を検証していません。"
         ],
         "callouts": [
           {
@@ -2094,7 +2106,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[GitHubのPhantasm](https://github.com/benthecarman/phantasm) — README、コミット、タグ、ファイル一覧。",
           "[AppleのiTunes検索（ドイツのストア）](https://itunes.apple.com/lookup?id=6785720059&country=de) — ストアごとの掲載状況。他の国でも同じ方法で確認。",
           "[オーケストレーターのCargo.toml](https://github.com/benthecarman/phantasm/blob/master/orchestrator/Cargo.toml) — パッケージのバージョンと記載されたライセンス。",
-          "[OllamaのFAQ](https://docs.ollama.com/faq) — 初期のアドレス、ポート、OLLAMA_HOST。"
+          "[OllamaのFAQ](https://docs.ollama.com/faq) — 初期のアドレス、ポート、OLLAMA_HOST。",
+          "[Appleサポート：ローカルネットワーク](https://support.apple.com/ja-jp/102229) — 設定の許可項目。",
+          "[Ollamaの認証ドキュメント](https://docs.ollama.com/api/authentication) — ローカルAPIは認証なし。",
+          "[Tailscale Serve](https://tailscale.com/kb/1242/tailscale-serve)と[料金プラン](https://tailscale.com/pricing) — 自分のtailnet内のHTTPS。2026年12月18日確認。",
+          "[iOSアプリのInfo.plist](https://github.com/benthecarman/phantasm/blob/master/ios/App/Info.plist) — ローカルネットワークのみの例外。"
         ]
       },
       "relatedReading": {
@@ -3630,7 +3646,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**연결할 수 없습니다.** 같은 Wi-Fi 네트워크처럼 휴대폰이 서버 주소에 접속할 수 있는지, URL의 포트가 맞는지 확인합니다.",
           "**모델 목록이 비어 있습니다.** 토큰과 함께 Ollama에 모델이 하나 이상 내려받아져 있는지 확인합니다.",
           "**웹 검색이나 이미지 버튼이 없습니다.** 앱이 오케스트레이터를 가리키고 해당 기능이 제공될 때만 나타납니다. Ollama 서버만으로는 일반 채팅만 됩니다.",
-          "**다른 컴퓨터의 Ollama.** Ollama는 기본적으로 127.0.0.1의 11434 포트에서만 수신합니다. 휴대폰에서 접속하려면 [Ollama FAQ](https://docs.ollama.com/faq)의 설명대로 OLLAMA_HOST를 0.0.0.0:11434로 설정하고 다시 시작합니다."
+          "**다른 컴퓨터의 Ollama.** Ollama는 기본적으로 127.0.0.1의 11434 포트에서만 수신합니다. 휴대폰에서 접속하려면 [Ollama FAQ](https://docs.ollama.com/faq)의 설명대로 OLLAMA_HOST를 0.0.0.0:11434로 설정하고 다시 시작합니다.",
+          "**로컬 네트워크 권한을 거부했습니다.** 앱이 로컬 네트워크의 기기를 처음 찾을 때 iOS가 권한을 묻습니다. 설정 > 개인정보 보호 및 보안 > [로컬 네트워크](https://support.apple.com/ko-kr/102229)에서 Phantasm이 켜져 있는지 확인합니다.",
+          "**집 밖에서 접속하기.** Ollama의 로컬 API에는 [인증이 없으므로](https://docs.ollama.com/api/authentication) 공유기에서 11434 포트를 인터넷에 열지 마십시오. 사설 VPN인 Tailscale은 [개인용 플랜이 무료](https://tailscale.com/pricing)이며(2026년 12월 18일 확인), [Tailscale Serve](https://tailscale.com/kb/1242/tailscale-serve)로 자신의 tailnet 안에서만 접속되는 HTTPS 주소를 만들 수 있습니다. 앱의 [Info.plist](https://github.com/benthecarman/phantasm/blob/master/ios/App/Info.plist)는 평문 HTTP 예외를 로컬 네트워크에만 두므로, 외부에서는 HTTPS 주소를 준비하는 편이 안전합니다. PromptQuorum은 이 구성을 테스트하지 않았습니다."
         ],
         "callouts": [
           {
@@ -3774,7 +3792,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[GitHub의 Phantasm](https://github.com/benthecarman/phantasm) — README, 커밋, 태그, 파일 목록.",
           "[Apple iTunes 조회(독일 스토어)](https://itunes.apple.com/lookup?id=6785720059&country=de) — 스토어별 등록 여부. 다른 국가도 같은 방식으로 확인.",
           "[오케스트레이터 Cargo.toml](https://github.com/benthecarman/phantasm/blob/master/orchestrator/Cargo.toml) — 패키지 버전과 표기된 라이선스.",
-          "[Ollama FAQ](https://docs.ollama.com/faq) — 기본 주소, 포트, OLLAMA_HOST."
+          "[Ollama FAQ](https://docs.ollama.com/faq) — 기본 주소, 포트, OLLAMA_HOST.",
+          "[Apple 지원: 로컬 네트워크](https://support.apple.com/ko-kr/102229) — 설정의 권한 항목.",
+          "[Ollama 인증 문서](https://docs.ollama.com/api/authentication) — 로컬 API는 인증 없음.",
+          "[Tailscale Serve](https://tailscale.com/kb/1242/tailscale-serve)와 [요금제](https://tailscale.com/pricing) — 자신의 tailnet 안의 HTTPS. 2026년 12월 18일 확인.",
+          "[iOS 앱 Info.plist](https://github.com/benthecarman/phantasm/blob/master/ios/App/Info.plist) — 로컬 네트워크에만 둔 예외."
         ]
       },
       "relatedReading": {
