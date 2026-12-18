@@ -343,3 +343,8 @@ Every removed line was replaced in place by an updated line in the same field; n
 - DE body wording "Dieser Test" and "Geprüfte Version": now "Diese Rezension" and "Betrachtete Version" for the same reason.
 - DE/FR intro and privacy wording "Test": now Rezension / Avis. FAQ 2 answer now scoped to the chat agent with the Assist API (Sentinel reads all entities). Automation PIN sentence hedged as the maker's intent. A source link was added for the Home Assistant security fix.
 - Note: copy-overlap run excluded the two saved copies of the project's own repository page (primary source); their only matches were the shared thread URL.
+
+### Second pass after independent review (2026-12-18)
+- "LangGraph" was dropped from the meta, Twitter and schema descriptions to fit version and GPU information within budget; LangGraph stays in the intro and overview.
+- PIN prompt languages now include Simplified Chinese (agent/pin_messages.py, changelog 3.45.0).
+- Leads state again that a running Home Assistant is needed; memory rights, Assist API scope, README 2026.12 note and a consent/recording-law sentence added.

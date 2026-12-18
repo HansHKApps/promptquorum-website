@@ -28,7 +28,7 @@ export const app: ToolRecord = {
   license: 'MIT',
   price: 'free', // software is free; cloud providers bill you directly
   hardware: { ramGb: null, vramGb: null, cpuOnly: null, variesByModel: true }, // docs recommend Ollama models (gpt-oss, qwen3:8b, qwen3-vl:8b) but give no minimum RAM/VRAM
-  stars: 391, // github.com/goruck/home-generative-agent, GitHub API 2026-11-01
+  stars: 391, // github.com/goruck/home-generative-agent, GitHub API 2026-12-18
   addedDate: '2026-11-01',
   status: 'listed',
   uses: ['agent', 'chat'],

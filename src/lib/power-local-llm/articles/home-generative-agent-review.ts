@@ -46,13 +46,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "current_hardware_mentioned": [
       "GPU"
     ],
-    "leadAnswerBlock": "**Home Generative Agent (version 3.46.2, released on 10 December 2026) is a free, MIT-licensed Home Assistant integration that adds an LLM agent to Assist, using local Ollama or cloud models.** It needs PostgreSQL with pgvector and a model provider.",
+    "leadAnswerBlock": "**Home Generative Agent (version 3.46.2, released on 10 December 2026) is a free, MIT-licensed Home Assistant integration that adds an LLM agent to Assist, using local Ollama or cloud models.** It needs a running Home Assistant, PostgreSQL with pgvector and a model provider.",
     "quickAnswerTop": {
       "en": {
         "question": "Can Home Generative Agent run fully locally?",
         "answer": "Yes, according to the README: with Ollama or an OpenAI-compatible server on your own network as the model provider, no data has to leave your home. OpenAI, Gemini and Anthropic are the cloud alternatives.",
         "bullets": [
-          "The chat agent reads the devices you expose to Assist; the Sentinel safety rules read every entity.",
+          "With the Assist API, the chat agent reads the devices you expose to Assist; the Sentinel safety rules read every entity.",
           "It can write and register Home Assistant automations from a chat request.",
           "Camera analysis needs a vision model, and face recognition also needs an external face service.",
           "Home Assistant 2026.8.0 or newer is required."
@@ -212,7 +212,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Item": "Home Assistant",
-            "What the sources say": "2026.8.0 is the minimum (from HGA 3.43.3); the README lists 2026.9 and 2026.10 as supported. Home Assistant 2026.12.2 fixes critical vulnerabilities ([announcement](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/)), so run that version or newer"
+            "What the sources say": "2026.8.0 is the minimum (from HGA 3.43.3); the README lists 2026.9 and 2026.10 as supported. Home Assistant 2026.12.2 fixes critical vulnerabilities ([announcement](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/)), so run that version or newer; the README does not yet list 2026.12"
           },
           {
             "Item": "Database",
@@ -277,18 +277,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Automations.** Writes and registers automations from chat; entity IDs and service calls are checked against Home Assistant first, and an optional Critical Action PIN is meant to hold back automations that unlock doors or open a garage. Since 3.46.0 a delayed command also asks for that PIN.",
           "**Cameras.** Describes camera images and runs motion-triggered analysis; the README names Axis, Ring via ring-mqtt, Reolink and UniFi Protect, plus any camera that exposes a motion entity.",
           "**Sentinel.** Rule-based anomaly detection and a security audit of the Home Assistant setup, with phone alerts and optional language-model triage.",
-          "**Memory and tools.** Long-term semantic memory in pgvector, which since 3.46.0 you can list, edit and delete per person, plus extra tools such as web search through MCP servers or a Home Assistant LLM API.",
+          "**Memory and tools.** Long-term semantic memory in pgvector, where since 3.46.0 each person can have their own memories listed and forgotten and an administrator can edit them, plus extra tools such as web search through MCP servers or a Home Assistant LLM API.",
           "**Voice.** Its own speech-to-text and text-to-speech providers for Assist pipelines, using OpenAI or a local server.",
           "**Speaker recognition.** Since 3.46.0, voice satellites that recognise the speaker can give each voice its own conversation history."
         ],
-        "note": "The documentation lists interface languages English, Czech, Turkish and Simplified Chinese, with partial Russian; the Critical Action PIN prompts exist in English and Czech. All features are the maker's description."
+        "note": "The documentation lists interface languages English, Czech, Turkish and Simplified Chinese, with partial Russian; the Critical Action PIN prompts exist in English, Czech and Simplified Chinese. All features are the maker's description."
       },
       "privacy": {
         "id": "privacy",
         "title": "Data Flow and Privacy",
         "content": [
           "**Where your data goes depends on the model provider you choose: the README says Home Generative Agent can run fully locally with Ollama or an OpenAI-compatible server, with cloud providers as the alternative.**",
-          "With a cloud provider, your prompts and the camera images you ask it to analyse reach that provider under its own policy. The README adds that Sentinel and the audit tool redact MAC and IP addresses and client hostnames before anything is shown to a language model. Face recognition uses a separate face service, whose storage this review did not examine.",
+          "With a cloud provider, your prompts and the camera images you ask it to analyse reach that provider under its own policy. The README adds that Sentinel and the audit tool redact MAC and IP addresses and client hostnames before anything is shown to a language model. Face recognition uses a separate face service, whose storage this review did not examine. Before using camera, face or speaker recognition, get the consent of the people concerned and check the recording laws where you live.",
           "Which entities the model can reach depends on your settings. With the Assist API it gets the entities you exposed, while Sentinel rules read all of them. You can also select Home Assistant's admin-only API (Home Assistant 2026.11 or newer), which the [configuration guide](https://github.com/goruck/home-generative-agent/blob/main/docs/configuration.md) says can act on any entity, exposed or not, for administrator users."
         ],
         "callouts": [
@@ -522,13 +522,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "current_hardware_mentioned": [
       "GPU"
     ],
-    "leadAnswerBlock": "**Home Generative Agent (Version 3.46.2, veröffentlicht am 10. Dezember 2026) ist eine kostenlose, MIT-lizenzierte Home-Assistant-Integration, die Assist um einen LLM-Agenten erweitert und mit einem lokalen Ollama-Server oder Cloud-Modellen arbeitet.** Nötig sind PostgreSQL mit pgvector und ein Modellanbieter.",
+    "leadAnswerBlock": "**Home Generative Agent (Version 3.46.2, veröffentlicht am 10. Dezember 2026) ist eine kostenlose, MIT-lizenzierte Home-Assistant-Integration, die Assist um einen LLM-Agenten erweitert und mit einem lokalen Ollama-Server oder Cloud-Modellen arbeitet.** Nötig sind ein laufendes Home Assistant, PostgreSQL mit pgvector und ein Modellanbieter.",
     "quickAnswerTop": {
       "de": {
         "question": "Kann Home Generative Agent komplett lokal laufen?",
         "answer": "Ja, laut README: Mit Ollama oder einem OpenAI-kompatiblen Server in Ihrem eigenen Netzwerk als Modellanbieter muss keine Information Ihr Zuhause verlassen. OpenAI, Gemini und Anthropic sind die Cloud-Alternativen.",
         "bullets": [
-          "Der Chat-Agent liest die für Assist freigegebenen Geräte; die Sentinel-Sicherheitsregeln lesen alle Entitäten.",
+          "Über die Assist-API liest der Chat-Agent die für Assist freigegebenen Geräte; die Sentinel-Sicherheitsregeln lesen alle Entitäten.",
           "Er kann Home-Assistant-Automatisierungen aus einer Chat-Anfrage schreiben und registrieren.",
           "Die Kameraanalyse braucht ein Vision-Modell, die Gesichtserkennung zusätzlich einen externen Face-Dienst.",
           "Erforderlich ist Home Assistant 2026.8.0 oder neuer."
@@ -688,7 +688,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Punkt": "Home Assistant",
-            "Was die Quellen sagen": "2026.8.0 ist das Minimum (ab HGA 3.43.3); laut README werden 2026.9 und 2026.10 unterstützt. Home Assistant 2026.12.2 schließt kritische Sicherheitslücken ([Ankündigung](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/)), nutzen Sie diese oder eine neuere Version"
+            "Was die Quellen sagen": "2026.8.0 ist das Minimum (ab HGA 3.43.3); laut README werden 2026.9 und 2026.10 unterstützt. Home Assistant 2026.12.2 schließt kritische Sicherheitslücken ([Ankündigung](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/)), nutzen Sie diese oder eine neuere Version; das README führt 2026.12 noch nicht auf"
           },
           {
             "Punkt": "Datenbank",
@@ -753,18 +753,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Automatisierungen.** Schreibt und registriert Automatisierungen aus dem Chat; Entitäts-IDs und Dienstaufrufe werden zuvor gegen Home Assistant geprüft, und eine optionale Critical-Action-PIN hält Automatisierungen zurück, die eine Tür entriegeln oder ein Garagentor öffnen würden. Seit 3.46.0 verlangt auch ein zeitverzögerter Befehl diese PIN.",
           "**Kameras.** Beschreibt Kamerabilder und führt bewegungsgesteuerte Analysen aus; das README nennt Axis, Ring über ring-mqtt, Reolink und UniFi Protect sowie jede Kamera mit einer Bewegungs-Entität.",
           "**Sentinel.** Regelbasierte Anomalieerkennung und ein Sicherheits-Audit der Home-Assistant-Installation, mit Handy-Warnungen und optionaler Triage durch das Sprachmodell.",
-          "**Gedächtnis und Werkzeuge.** Semantisches Langzeitgedächtnis in pgvector, das sich seit 3.46.0 je Person auflisten, bearbeiten und löschen lässt, sowie zusätzliche Werkzeuge wie Websuche über MCP-Server oder eine Home-Assistant-LLM-API.",
+          "**Gedächtnis und Werkzeuge.** Semantisches Langzeitgedächtnis in pgvector, aus dem sich seit 3.46.0 jede Person ihre eigenen Einträge auflisten und vergessen lassen kann und das Administratoren bearbeiten können, sowie zusätzliche Werkzeuge wie Websuche über MCP-Server oder eine Home-Assistant-LLM-API.",
           "**Sprache.** Eigene Speech-to-Text- und Text-to-Speech-Anbieter für Assist-Pipelines, mit OpenAI oder einem lokalen Server.",
           "**Sprechererkennung.** Seit 3.46.0 können Sprachsatelliten, die die sprechende Person erkennen, jeder Stimme einen eigenen Gesprächsverlauf geben."
         ],
-        "note": "Die Dokumentation nennt die Oberflächensprachen Englisch, Tschechisch, Türkisch und vereinfachtes Chinesisch sowie teilweise Russisch; die PIN-Abfragen gibt es auf Englisch und Tschechisch. Alle Funktionen sind die Darstellung des Entwicklers."
+        "note": "Die Dokumentation nennt die Oberflächensprachen Englisch, Tschechisch, Türkisch und vereinfachtes Chinesisch sowie teilweise Russisch; die PIN-Abfragen gibt es auf Englisch, Tschechisch und vereinfachtem Chinesisch. Alle Funktionen sind die Darstellung des Entwicklers."
       },
       "privacy": {
         "id": "privacy",
         "title": "Datenfluss und Datenschutz",
         "content": [
           "**Wohin Ihre Daten gehen, hängt vom gewählten Modellanbieter ab: Laut README kann Home Generative Agent mit Ollama oder einem OpenAI-kompatiblen Server komplett lokal laufen, Cloud-Anbieter sind die Alternative.**",
-          "Bei einem Cloud-Anbieter gelangen Ihre Prompts und die Kamerabilder, die Sie analysieren lassen, nach dessen eigenen Richtlinien zu diesem Anbieter. Das README ergänzt, dass Sentinel und das Audit-Werkzeug MAC- und IP-Adressen sowie Client-Hostnamen schwärzen, bevor einem Sprachmodell etwas gezeigt wird. Die Gesichtserkennung nutzt einen separaten Face-Dienst, dessen Speicherung diese Rezension nicht untersucht hat.",
+          "Bei einem Cloud-Anbieter gelangen Ihre Prompts und die Kamerabilder, die Sie analysieren lassen, nach dessen eigenen Richtlinien zu diesem Anbieter. Das README ergänzt, dass Sentinel und das Audit-Werkzeug MAC- und IP-Adressen sowie Client-Hostnamen schwärzen, bevor einem Sprachmodell etwas gezeigt wird. Die Gesichtserkennung nutzt einen separaten Face-Dienst, dessen Speicherung diese Rezension nicht untersucht hat. Holen Sie vor dem Einsatz von Kameraanalyse, Gesichts- oder Sprechererkennung die Einwilligung der Betroffenen ein und prüfen Sie das an Ihrem Wohnort geltende Aufzeichnungsrecht.",
           "Welche Entitäten das Modell erreicht, hängt von Ihren Einstellungen ab. Über die Assist-API erhält es die freigegebenen Entitäten, die Sentinel-Regeln lesen dagegen alle. Sie können zusätzlich die nur für Administratoren gedachte Home-Assistant-API wählen (ab Home Assistant 2026.11), die laut [Konfigurationsanleitung](https://github.com/goruck/home-generative-agent/blob/main/docs/configuration.md) bei Administratoren auf jede Entität zugreifen kann, ob freigegeben oder nicht."
         ],
         "callouts": [
@@ -855,7 +855,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Sollte ich eine ältere Installation aktualisieren?",
-            "a": "Das Änderungsprotokoll nennt Gründe: 3.46.0 verlangt bei aktivierter PIN diese vor zeitverzögerten Befehlen, und 3.46.2 hält die Sprachausgabe über OpenAI am Laufen, nachdem OpenAI seine Sprachmodelle am 6. Januar 2027 abschaltet. Lesen Sie vorher das [Änderungsprotokoll](https://github.com/goruck/home-generative-agent/blob/main/CHANGELOG.md)."
+            "a": "Das Änderungsprotokoll nennt Gründe: 3.46.0 verlangt bei aktivierter PIN diese vor zeitverzögerten Befehlen, und 3.46.2 hält die Sprachausgabe über OpenAI am Laufen, auch nachdem OpenAI seine Sprachmodelle am 6. Januar 2027 abgeschaltet hat. Lesen Sie vorher das [Änderungsprotokoll](https://github.com/goruck/home-generative-agent/blob/main/CHANGELOG.md)."
           }
         ]
       },
@@ -926,13 +926,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "current_hardware_mentioned": [
       "GPU"
     ],
-    "leadAnswerBlock": "**Home Generative Agent (versión 3.46.2, publicada el 10 de diciembre de 2026) es una integración gratuita (MIT) que añade un agente LLM a Assist de Home Assistant, con Ollama local o modelos en la nube.** Requiere PostgreSQL con pgvector y un proveedor de modelos.",
+    "leadAnswerBlock": "**Home Generative Agent (versión 3.46.2, publicada el 10 de diciembre de 2026) es una integración gratuita (MIT) que añade un agente LLM a Assist de Home Assistant, con Ollama local o modelos en la nube.** Requiere un Home Assistant en marcha, PostgreSQL con pgvector y un proveedor de modelos.",
     "quickAnswerTop": {
       "es": {
         "question": "¿Puede Home Generative Agent funcionar totalmente en local?",
         "answer": "Sí, según el README: con Ollama o un servidor compatible con OpenAI en tu propia red como proveedor de modelos, no hace falta que ningún dato salga de tu casa. OpenAI, Gemini y Anthropic son las alternativas en la nube.",
         "bullets": [
-          "El agente de chat lee los dispositivos expuestos a Assist; las reglas de seguridad de Sentinel leen todas las entidades.",
+          "Con la API de Assist, el agente de chat lee los dispositivos expuestos a Assist; las reglas de seguridad de Sentinel leen todas las entidades.",
           "Puede escribir y registrar automatizaciones de Home Assistant a partir de una petición en el chat.",
           "El análisis de cámaras necesita un modelo de visión, y el reconocimiento facial requiere además un servicio de caras externo.",
           "Se necesita Home Assistant 2026.8.0 o posterior."
@@ -1092,7 +1092,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Elemento": "Home Assistant",
-            "Qué dicen las fuentes": "2026.8.0 es el mínimo (desde HGA 3.43.3); el README indica 2026.9 y 2026.10 como compatibles. Home Assistant 2026.12.2 corrige vulnerabilidades críticas ([anuncio](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/)): usa esa versión o una posterior"
+            "Qué dicen las fuentes": "2026.8.0 es el mínimo (desde HGA 3.43.3); el README indica 2026.9 y 2026.10 como compatibles. Home Assistant 2026.12.2 corrige vulnerabilidades críticas ([anuncio](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/)): usa esa versión o una posterior; el README todavía no incluye 2026.12"
           },
           {
             "Elemento": "Base de datos",
@@ -1157,18 +1157,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Automatizaciones.** Escribe y registra automatizaciones desde el chat; los ID de entidad y las llamadas a servicios se comprueban antes contra Home Assistant, y un PIN opcional de acciones críticas retiene las automatizaciones que desbloquearían una puerta o abrirían un garaje. Desde la 3.46.0, una orden diferida también pide ese PIN.",
           "**Cámaras.** Describe imágenes de cámaras y ejecuta análisis activados por movimiento; el README nombra Axis, Ring mediante ring-mqtt, Reolink y UniFi Protect, además de cualquier cámara que exponga una entidad de movimiento.",
           "**Sentinel.** Detección de anomalías basada en reglas y una auditoría de seguridad de la instalación de Home Assistant, con alertas al móvil y triaje opcional con el modelo de lenguaje.",
-          "**Memoria y herramientas.** Memoria semántica a largo plazo en pgvector, que desde la 3.46.0 se puede listar, editar y borrar por persona, y herramientas adicionales como la búsqueda web mediante servidores MCP o una API LLM de Home Assistant.",
+          "**Memoria y herramientas.** Memoria semántica a largo plazo en pgvector, en la que desde la 3.46.0 cada persona puede listar y hacer olvidar sus propios recuerdos y un administrador puede editarlos, y herramientas adicionales como la búsqueda web mediante servidores MCP o una API LLM de Home Assistant.",
           "**Voz.** Proveedores propios de voz a texto y de texto a voz para pipelines de Assist, con OpenAI o un servidor local.",
           "**Reconocimiento de hablante.** Desde la 3.46.0, los satélites de voz que reconocen quién habla pueden dar a cada voz su propio historial."
         ],
-        "note": "La documentación enumera los idiomas de interfaz inglés, checo, turco y chino simplificado, con ruso parcial; las peticiones de PIN existen en inglés y checo. Todas las funciones son la descripción del desarrollador."
+        "note": "La documentación enumera los idiomas de interfaz inglés, checo, turco y chino simplificado, con ruso parcial; las peticiones de PIN existen en inglés, checo y chino simplificado. Todas las funciones son la descripción del desarrollador."
       },
       "privacy": {
         "id": "privacy",
         "title": "Flujo de datos y privacidad",
         "content": [
           "**Adónde van tus datos depende del proveedor de modelos que elijas: el README dice que Home Generative Agent puede funcionar totalmente en local con Ollama o un servidor compatible con OpenAI, y que los proveedores en la nube son la alternativa.**",
-          "Con un proveedor en la nube, tus prompts y las imágenes de cámara que le pidas analizar llegan a ese proveedor bajo su propia política. El README añade que Sentinel y la herramienta de auditoría ocultan las direcciones MAC e IP y los nombres de host de los clientes antes de mostrar nada a un modelo de lenguaje. El reconocimiento facial usa un servicio de caras aparte, cuyo almacenamiento esta reseña no examinó.",
+          "Con un proveedor en la nube, tus prompts y las imágenes de cámara que le pidas analizar llegan a ese proveedor bajo su propia política. El README añade que Sentinel y la herramienta de auditoría ocultan las direcciones MAC e IP y los nombres de host de los clientes antes de mostrar nada a un modelo de lenguaje. El reconocimiento facial usa un servicio de caras aparte, cuyo almacenamiento esta reseña no examinó. Antes de usar el análisis de cámaras o el reconocimiento de caras o de voces, obtén el consentimiento de las personas afectadas y comprueba las leyes de grabación de tu lugar de residencia.",
           "Las entidades que alcanza el modelo dependen de tu configuración. Con la API de Assist recibe las entidades expuestas, mientras que las reglas de Sentinel leen todas. También puedes elegir la API de Home Assistant solo para administradores (Home Assistant 2026.11 o posterior), que según la [guía de configuración](https://github.com/goruck/home-generative-agent/blob/main/docs/configuration.md) puede actuar para un administrador sobre cualquier entidad, expuesta o no."
         ],
         "callouts": [
@@ -1259,7 +1259,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "¿Debo actualizar una instalación antigua?",
-            "a": "El registro de cambios da motivos: la 3.46.0 pide el PIN, si está activado, antes de las órdenes diferidas, y la 3.46.2 mantiene la voz de OpenAI cuando OpenAI apague sus modelos de voz el 6 de enero de 2027. Lee el [registro de cambios](https://github.com/goruck/home-generative-agent/blob/main/CHANGELOG.md) antes de actualizar."
+            "a": "El registro de cambios da motivos: la 3.46.0 pide el PIN, si está activado, antes de las órdenes diferidas, y la 3.46.2 mantiene la voz de OpenAI también después de que OpenAI apague sus modelos de voz el 6 de enero de 2027. Lee el [registro de cambios](https://github.com/goruck/home-generative-agent/blob/main/CHANGELOG.md) antes de actualizar."
           }
         ]
       },
@@ -1330,13 +1330,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "current_hardware_mentioned": [
       "GPU"
     ],
-    "leadAnswerBlock": "**Home Generative Agent (version 3.46.2, publiée le 10 décembre 2026) est une intégration Home Assistant gratuite (MIT) qui ajoute un agent LLM à Assist, avec Ollama en local ou des modèles cloud.** Il faut PostgreSQL avec pgvector et un fournisseur de modèles.",
+    "leadAnswerBlock": "**Home Generative Agent (version 3.46.2, publiée le 10 décembre 2026) est une intégration Home Assistant gratuite (MIT) qui ajoute un agent LLM à Assist, avec Ollama en local ou des modèles cloud.** Il faut un Home Assistant en marche, PostgreSQL avec pgvector et un fournisseur de modèles.",
     "quickAnswerTop": {
       "fr": {
         "question": "Home Generative Agent peut-il fonctionner entièrement en local ?",
         "answer": "Oui, selon le README : avec Ollama ou un serveur compatible OpenAI sur votre propre réseau comme fournisseur de modèles, aucune donnée n’a besoin de quitter votre domicile. OpenAI, Gemini et Anthropic sont les alternatives cloud.",
         "bullets": [
-          "L’agent de chat lit les appareils exposés à Assist ; les règles de sécurité Sentinel lisent toutes les entités.",
+          "Avec l’API Assist, l’agent de chat lit les appareils exposés à Assist ; les règles de sécurité Sentinel lisent toutes les entités.",
           "Il peut écrire et enregistrer des automatisations Home Assistant à partir d’une demande dans le chat.",
           "L’analyse des caméras exige un modèle de vision, et la reconnaissance faciale un service de visages externe en plus.",
           "Home Assistant 2026.8.0 ou plus récent est requis."
@@ -1496,7 +1496,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Élément": "Home Assistant",
-            "Ce que disent les sources": "2026.8.0 est le minimum (à partir de HGA 3.43.3) ; le README indique 2026.9 et 2026.10 comme prises en charge. Home Assistant 2026.12.2 corrige des failles critiques ([annonce](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/)) : utilisez cette version ou une plus récente"
+            "Ce que disent les sources": "2026.8.0 est le minimum (à partir de HGA 3.43.3) ; le README indique 2026.9 et 2026.10 comme prises en charge. Home Assistant 2026.12.2 corrige des failles critiques ([annonce](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/)) : utilisez cette version ou une plus récente ; le README ne mentionne pas encore 2026.12"
           },
           {
             "Élément": "Base de données",
@@ -1561,18 +1561,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Automatisations.** Écrit et enregistre des automatisations depuis le chat ; les identifiants d’entités et les appels de service sont d’abord vérifiés auprès de Home Assistant, et un code PIN facultatif pour les actions critiques retient les automatisations qui déverrouilleraient une porte ou ouvriraient un garage. Depuis la 3.46.0, une commande différée demande aussi ce code.",
           "**Caméras.** Décrit des images de caméras et lance des analyses déclenchées par le mouvement ; le README cite Axis, Ring via ring-mqtt, Reolink et UniFi Protect, ainsi que toute caméra exposant une entité de mouvement.",
           "**Sentinel.** Détection d’anomalies par règles et audit de sécurité de l’installation Home Assistant, avec alertes sur téléphone et triage facultatif par le modèle de langage.",
-          "**Mémoire et outils.** Mémoire sémantique à long terme dans pgvector, que l’on peut depuis la 3.46.0 lister, modifier et effacer par personne, et outils supplémentaires comme la recherche web via des serveurs MCP ou une API LLM de Home Assistant.",
+          "**Mémoire et outils.** Mémoire sémantique à long terme dans pgvector, où depuis la 3.46.0 chacun peut faire lister et oublier ses propres souvenirs et un administrateur peut les modifier, et outils supplémentaires comme la recherche web via des serveurs MCP ou une API LLM de Home Assistant.",
           "**Voix.** Ses propres fournisseurs de reconnaissance et de synthèse vocales pour les pipelines Assist, avec OpenAI ou un serveur local.",
           "**Reconnaissance du locuteur.** Depuis la 3.46.0, les satellites vocaux qui reconnaissent la personne qui parle peuvent donner à chaque voix son propre historique."
         ],
-        "note": "La documentation indique les langues d’interface anglais, tchèque, turc et chinois simplifié, et le russe en partie ; les demandes de code PIN existent en anglais et en tchèque. Toutes les fonctions sont la description du développeur."
+        "note": "La documentation indique les langues d’interface anglais, tchèque, turc et chinois simplifié, et le russe en partie ; les demandes de code PIN existent en anglais, en tchèque et en chinois simplifié. Toutes les fonctions sont la description du développeur."
       },
       "privacy": {
         "id": "privacy",
         "title": "Flux de données et vie privée",
         "content": [
           "**La destination de vos données dépend du fournisseur de modèles choisi : selon le README, Home Generative Agent peut fonctionner entièrement en local avec Ollama ou un serveur compatible OpenAI, les fournisseurs cloud étant l’alternative.**",
-          "Avec un fournisseur cloud, vos prompts et les images de caméras que vous lui demandez d’analyser lui parviennent selon sa propre politique. Le README ajoute que Sentinel et l’outil d’audit masquent les adresses MAC et IP et les noms d’hôte des clients avant de montrer quoi que ce soit à un modèle de langage. La reconnaissance faciale utilise un service de visages distinct, dont cet avis n’a pas examiné le stockage.",
+          "Avec un fournisseur cloud, vos prompts et les images de caméras que vous lui demandez d’analyser lui parviennent selon sa propre politique. Le README ajoute que Sentinel et l’outil d’audit masquent les adresses MAC et IP et les noms d’hôte des clients avant de montrer quoi que ce soit à un modèle de langage. La reconnaissance faciale utilise un service de visages distinct, dont cet avis n’a pas examiné le stockage. Avant d’utiliser l’analyse de caméras ou la reconnaissance des visages ou des voix, obtenez le consentement des personnes concernées et vérifiez le droit de l’enregistrement applicable chez vous.",
           "Les entités que le modèle peut atteindre dépendent de vos réglages. Avec l’API Assist, il reçoit les entités exposées, tandis que les règles Sentinel les lisent toutes. Vous pouvez aussi choisir l’API Home Assistant réservée aux administrateurs (Home Assistant 2026.11 ou plus récent), qui, selon le [guide de configuration](https://github.com/goruck/home-generative-agent/blob/main/docs/configuration.md), peut agir pour un administrateur sur n’importe quelle entité, exposée ou non."
         ],
         "callouts": [
@@ -1740,7 +1740,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "question": "Home Generative Agentは完全にローカルで動かせますか？",
         "answer": "READMEによれば可能です。モデルプロバイダーに自宅ネットワーク内のOllamaやOpenAI互換サーバーを使えば、データが家の外へ出る必要はありません。クラウドの選択肢はOpenAI、Gemini、Anthropicです。",
         "bullets": [
-          "チャットのエージェントが読むのはAssistに公開した機器で、Sentinelの安全ルールはすべてのエンティティを読みます。",
+          "AssistのAPIでは、チャットのエージェントが読むのはAssistに公開した機器で、Sentinelの安全ルールはすべてのエンティティを読みます。",
           "チャットでの依頼からHome Assistantのオートメーションを作成して登録できます。",
           "カメラ解析にはビジョンモデルが必要で、顔認識にはさらに外部の顔サービスが必要です。",
           "Home Assistant 2026.8.0以降が必要です。"
@@ -1900,7 +1900,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "項目": "Home Assistant",
-            "情報源の記載": "最小は2026.8.0（HGA 3.43.3以降）。READMEは2026.9と2026.10を対応としています。Home Assistant 2026.12.2は重大な脆弱性を修正しているため（[発表](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/)）、この版以降を使ってください"
+            "情報源の記載": "最小は2026.8.0（HGA 3.43.3以降）。READMEは2026.9と2026.10を対応としています。Home Assistant 2026.12.2は重大な脆弱性を修正しているため（[発表](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/)）、この版以降を使ってください。なおREADMEにはまだ2026.12の記載がありません"
           },
           {
             "項目": "データベース",
@@ -1965,18 +1965,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**オートメーション。** チャットからオートメーションを作成して登録します。エンティティIDとサービス呼び出しは事前にHome Assistantで検証され、任意のCritical Action PINを有効にすると、ドアの解錠やガレージの開放につながるオートメーションは保留されます。3.46.0以降は、時間差で実行する命令にもこのPINが必要です。",
           "**カメラ。** カメラ画像を説明し、動体検知をきっかけにした解析を行います。READMEにはAxis、ring-mqtt経由のRing、Reolink、UniFi Protectのほか、動体検知エンティティを公開する任意のカメラが挙げられています。",
           "**Sentinel。** ルールベースの異常検知とHome Assistant環境のセキュリティ監査。スマートフォンへの通知と、任意の言語モデルによるトリアージがあります。",
-          "**記憶とツール。** pgvectorによる長期の意味記憶（3.46.0以降は人ごとに一覧・編集・削除が可能）と、MCPサーバーやHome AssistantのLLM API経由のウェブ検索などの追加ツール。",
+          "**記憶とツール。** pgvectorによる長期の意味記憶（3.46.0以降、本人は自分の記憶を一覧表示して忘れさせることができ、編集は管理者が行えます）と、MCPサーバーやHome AssistantのLLM API経由のウェブ検索などの追加ツール。",
           "**音声。** Assistパイプライン向けの独自の音声認識・音声合成プロバイダー。OpenAIまたはローカルサーバーを使います。",
           "**話者認識。** 3.46.0以降、話者を認識する音声サテライトでは、声ごとに会話履歴を分けられます。"
         ],
-        "note": "ドキュメントには英語、チェコ語、トルコ語、簡体字中国語のインターフェース言語と、一部対応のロシア語が記載されています。PINの確認文は英語とチェコ語のみです。すべての機能は開発者の説明です。"
+        "note": "ドキュメントには英語、チェコ語、トルコ語、簡体字中国語のインターフェース言語と、一部対応のロシア語が記載されています。PINの確認文は英語、チェコ語、簡体字中国語にあります。すべての機能は開発者の説明です。"
       },
       "privacy": {
         "id": "privacy",
         "title": "データの流れとプライバシー",
         "content": [
           "**データの行き先は選んだモデルプロバイダー次第です。READMEによれば、Home Generative AgentはOllamaやOpenAI互換サーバーで完全にローカル動作でき、クラウドプロバイダーは代替の選択肢です。**",
-          "クラウドプロバイダーを使うと、プロンプトと解析を依頼したカメラ画像は、そのプロバイダーのポリシーのもとで先方に届きます。READMEによれば、Sentinelと監査ツールは、言語モデルに何かを見せる前にMACアドレス、IPアドレス、クライアントのホスト名を伏せます。顔認識は別の顔サービスを使いますが、その保存内容はこのレビューでは調べていません。",
+          "クラウドプロバイダーを使うと、プロンプトと解析を依頼したカメラ画像は、そのプロバイダーのポリシーのもとで先方に届きます。READMEによれば、Sentinelと監査ツールは、言語モデルに何かを見せる前にMACアドレス、IPアドレス、クライアントのホスト名を伏せます。顔認識は別の顔サービスを使いますが、その保存内容はこのレビューでは調べていません。カメラ解析、顔認識、話者認識を使う前に、対象となる人の同意を得て、お住まいの地域の録画・録音に関する法律を確認してください。",
           "モデルが触れられるエンティティは設定次第です。AssistのAPIでは公開したエンティティだけが渡りますが、Sentinelのルールはすべてを読みます。管理者専用のHome Assistant API（Home Assistant 2026.11以降）を選ぶこともでき、[設定ガイド](https://github.com/goruck/home-generative-agent/blob/main/docs/configuration.md)によれば、管理者の操作では公開の有無にかかわらずどのエンティティも操作できます。"
         ],
         "callouts": [
@@ -2138,13 +2138,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "current_hardware_mentioned": [
       "GPU"
     ],
-    "leadAnswerBlock": "**O Home Generative Agent (versão 3.46.2, lançada em 10 de dezembro de 2026) é uma integração gratuita (MIT) do Home Assistant que adiciona um agente LLM ao Assist, com Ollama local ou modelos na nuvem.** Requer PostgreSQL com pgvector e um provedor de modelos.",
+    "leadAnswerBlock": "**O Home Generative Agent (versão 3.46.2, lançada em 10 de dezembro de 2026) é uma integração gratuita (MIT) do Home Assistant que adiciona um agente LLM ao Assist, com Ollama local ou modelos na nuvem.** Requer um Home Assistant em execução, PostgreSQL com pgvector e um provedor de modelos.",
     "quickAnswerTop": {
       "pt": {
         "question": "O Home Generative Agent pode rodar totalmente localmente?",
         "answer": "Sim, segundo o README: com Ollama ou um servidor compatível com OpenAI na sua própria rede como provedor de modelos, nenhum dado precisa sair da sua casa. OpenAI, Gemini e Anthropic são as alternativas na nuvem.",
         "bullets": [
-          "O agente de chat lê os dispositivos expostos ao Assist; as regras de segurança do Sentinel leem todas as entidades.",
+          "Com a API do Assist, o agente de chat lê os dispositivos expostos ao Assist; as regras de segurança do Sentinel leem todas as entidades.",
           "Ele pode escrever e registrar automações do Home Assistant a partir de um pedido no chat.",
           "A análise de câmeras exige um modelo de visão, e o reconhecimento facial exige ainda um serviço de rostos externo.",
           "É necessário o Home Assistant 2026.8.0 ou mais recente."
@@ -2304,7 +2304,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Item": "Home Assistant",
-            "O que as fontes dizem": "2026.8.0 é o mínimo (a partir do HGA 3.43.3); o README cita 2026.9 e 2026.10 como compatíveis. O Home Assistant 2026.12.2 corrige vulnerabilidades críticas ([anúncio](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/)): use essa versão ou uma mais nova"
+            "O que as fontes dizem": "2026.8.0 é o mínimo (a partir do HGA 3.43.3); o README cita 2026.9 e 2026.10 como compatíveis. O Home Assistant 2026.12.2 corrige vulnerabilidades críticas ([anúncio](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/)): use essa versão ou uma mais nova; o README ainda não lista a 2026.12"
           },
           {
             "Item": "Banco de dados",
@@ -2369,18 +2369,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Automações.** Escreve e registra automações a partir do chat; IDs de entidades e chamadas de serviço são verificados antes no Home Assistant, e um PIN opcional de ações críticas retém automações que destrancariam uma porta ou abririam uma garagem. Desde a 3.46.0, um comando adiado também pede esse PIN.",
           "**Câmeras.** Descreve imagens de câmeras e executa análises acionadas por movimento; o README cita Axis, Ring via ring-mqtt, Reolink e UniFi Protect, além de qualquer câmera que exponha uma entidade de movimento.",
           "**Sentinel.** Detecção de anomalias baseada em regras e uma auditoria de segurança da instalação do Home Assistant, com alertas no celular e triagem opcional pelo modelo de linguagem.",
-          "**Memória e ferramentas.** Memória semântica de longo prazo no pgvector, que desde a 3.46.0 pode ser listada, editada e apagada por pessoa, e ferramentas extras como busca na web por servidores MCP ou por uma API LLM do Home Assistant.",
+          "**Memória e ferramentas.** Memória semântica de longo prazo no pgvector, na qual desde a 3.46.0 cada pessoa pode listar e mandar esquecer as próprias lembranças e um administrador pode editá-las, e ferramentas extras como busca na web por servidores MCP ou por uma API LLM do Home Assistant.",
           "**Voz.** Provedores próprios de voz para texto e de texto para voz para pipelines do Assist, com a OpenAI ou um servidor local.",
           "**Reconhecimento de quem fala.** Desde a 3.46.0, satélites de voz que reconhecem a pessoa podem dar a cada voz o próprio histórico de conversa."
         ],
-        "note": "A documentação lista os idiomas de interface inglês, tcheco, turco e chinês simplificado, com russo parcial; os pedidos de PIN existem em inglês e tcheco. Todos os recursos são a descrição do desenvolvedor."
+        "note": "A documentação lista os idiomas de interface inglês, tcheco, turco e chinês simplificado, com russo parcial; os pedidos de PIN existem em inglês, tcheco e chinês simplificado. Todos os recursos são a descrição do desenvolvedor."
       },
       "privacy": {
         "id": "privacy",
         "title": "Fluxo de dados e privacidade",
         "content": [
           "**Para onde vão seus dados depende do provedor de modelos que você escolher: o README diz que o Home Generative Agent pode rodar totalmente localmente com Ollama ou um servidor compatível com OpenAI, tendo os provedores na nuvem como alternativa.**",
-          "Com um provedor na nuvem, seus prompts e as imagens de câmeras que você pede para analisar chegam a esse provedor sob a política dele. O README acrescenta que o Sentinel e a ferramenta de auditoria ocultam endereços MAC e IP e nomes de host de clientes antes de mostrar algo a um modelo de linguagem. O reconhecimento facial usa um serviço de rostos separado, cujo armazenamento esta análise não examinou.",
+          "Com um provedor na nuvem, seus prompts e as imagens de câmeras que você pede para analisar chegam a esse provedor sob a política dele. O README acrescenta que o Sentinel e a ferramenta de auditoria ocultam endereços MAC e IP e nomes de host de clientes antes de mostrar algo a um modelo de linguagem. O reconhecimento facial usa um serviço de rostos separado, cujo armazenamento esta análise não examinou. Antes de usar análise de câmeras ou reconhecimento de rostos ou de voz, obtenha o consentimento das pessoas envolvidas e verifique as leis de gravação do lugar onde você mora.",
           "As entidades que o modelo alcança dependem das suas configurações. Com a API do Assist ele recebe as entidades expostas, enquanto as regras do Sentinel leem todas. Você também pode escolher a API do Home Assistant exclusiva para administradores (Home Assistant 2026.11 ou mais novo), que, segundo o [guia de configuração](https://github.com/goruck/home-generative-agent/blob/main/docs/configuration.md), pode agir para um administrador em qualquer entidade, exposta ou não."
         ],
         "callouts": [
@@ -2548,7 +2548,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "question": "هل يمكن تشغيل Home Generative Agent محليًا بالكامل؟",
         "answer": "نعم، بحسب ملف README: عند استخدام Ollama أو خادم متوافق مع OpenAI على شبكتك الخاصة كمزوّد للنماذج، لا تحتاج أي بيانات إلى مغادرة منزلك. وبدائل السحابة هي OpenAI وGemini وAnthropic.",
         "bullets": [
-          "يقرأ وكيل المحادثة الأجهزة المتاحة لـ Assist، أما قواعد الأمان في Sentinel فتقرأ كل الكيانات.",
+          "عبر واجهة Assist يقرأ وكيل المحادثة الأجهزة المتاحة لـ Assist، أما قواعد الأمان في Sentinel فتقرأ كل الكيانات.",
           "يستطيع كتابة أتمتة Home Assistant وتسجيلها انطلاقًا من طلب في المحادثة.",
           "يحتاج تحليل الكاميرات إلى نموذج رؤية، ويحتاج التعرف على الوجوه أيضًا إلى خدمة وجوه خارجية.",
           "يلزم Home Assistant بالإصدار 2026.8.0 أو أحدث."
@@ -2708,7 +2708,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "البند": "Home Assistant",
-            "ما تقوله المصادر": "الحد الأدنى 2026.8.0 (من HGA 3.43.3)؛ ويذكر README أن 2026.9 و2026.10 مدعومان. يعالج Home Assistant 2026.12.2 ثغرات حرجة ([الإعلان](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/))، فاستخدم هذا الإصدار أو أحدث"
+            "ما تقوله المصادر": "الحد الأدنى 2026.8.0 (من HGA 3.43.3)؛ ويذكر README أن 2026.9 و2026.10 مدعومان. يعالج Home Assistant 2026.12.2 ثغرات حرجة ([الإعلان](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/))، فاستخدم هذا الإصدار أو أحدث؛ ولا يذكر README الإصدار 2026.12 بعد"
           },
           {
             "البند": "قاعدة البيانات",
@@ -2773,18 +2773,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**الأتمتة.** يكتب الأتمتة ويسجلها من المحادثة؛ وتُفحص معرّفات الكيانات واستدعاءات الخدمات أولًا مقابل Home Assistant، ويحتجز رمز PIN اختياري للإجراءات الحرجة الأتمتة التي تفتح بابًا أو مرآبًا. ومنذ 3.46.0 يطلب الأمر المؤجَّل هذا الرمز أيضًا.",
           "**الكاميرات.** يصف صور الكاميرات وينفذ تحليلًا يبدأ عند رصد حركة؛ ويذكر README كاميرات Axis وRing عبر ring-mqtt وReolink وUniFi Protect، وأي كاميرا تتيح كيان حركة.",
           "**Sentinel.** كشف شذوذ قائم على القواعد وتدقيق أمني لإعداد Home Assistant، مع تنبيهات على الهاتف وفرز اختياري بنموذج اللغة.",
-          "**الذاكرة والأدوات.** ذاكرة دلالية طويلة الأمد في pgvector يمكن منذ 3.46.0 عرضها وتعديلها وحذفها لكل شخص، وأدوات إضافية مثل البحث على الويب عبر خوادم MCP أو واجهة LLM API في Home Assistant.",
+          "**الذاكرة والأدوات.** ذاكرة دلالية طويلة الأمد في pgvector يستطيع فيها كل شخص منذ 3.46.0 عرض ذكرياته وطلب نسيانها، ويستطيع المسؤول تعديلها، وأدوات إضافية مثل البحث على الويب عبر خوادم MCP أو واجهة LLM API في Home Assistant.",
           "**الصوت.** مزوّدان خاصان بتحويل الكلام إلى نص والنص إلى كلام لمسارات Assist، باستخدام OpenAI أو خادم محلي.",
           "**التعرف على المتحدث.** منذ 3.46.0 تستطيع الأجهزة الصوتية التي تتعرف على المتحدث أن تمنح كل صوت سجل محادثة خاصًا به."
         ],
-        "note": "تسرد الوثائق لغات الواجهة: الإنجليزية والتشيكية والتركية والصينية المبسطة، والروسية جزئيًا؛ أما طلبات رمز PIN فمتاحة بالإنجليزية والتشيكية. وكل المزايا هي وصف المطوّر."
+        "note": "تسرد الوثائق لغات الواجهة: الإنجليزية والتشيكية والتركية والصينية المبسطة، والروسية جزئيًا؛ أما طلبات رمز PIN فمتاحة بالإنجليزية والتشيكية والصينية المبسطة. وكل المزايا هي وصف المطوّر."
       },
       "privacy": {
         "id": "privacy",
         "title": "تدفق البيانات والخصوصية",
         "content": [
           "**وجهة بياناتك تتوقف على مزوّد النماذج الذي تختاره: يقول README إن Home Generative Agent يمكن أن يعمل محليًا بالكامل مع Ollama أو خادم متوافق مع OpenAI، وإن المزودين السحابيين هم البديل.**",
-          "عند استخدام مزوّد سحابي، تصل طلباتك وصور الكاميرات التي تطلب تحليلها إلى ذلك المزوّد وفق سياسته الخاصة. ويضيف README أن Sentinel وأداة التدقيق تحجبان عناوين MAC وIP وأسماء مضيفي العملاء قبل عرض أي شيء على نموذج لغة. ويستخدم التعرف على الوجوه خدمة وجوه منفصلة لم تفحص هذه المراجعة طريقة تخزينها.",
+          "عند استخدام مزوّد سحابي، تصل طلباتك وصور الكاميرات التي تطلب تحليلها إلى ذلك المزوّد وفق سياسته الخاصة. ويضيف README أن Sentinel وأداة التدقيق تحجبان عناوين MAC وIP وأسماء مضيفي العملاء قبل عرض أي شيء على نموذج لغة. ويستخدم التعرف على الوجوه خدمة وجوه منفصلة لم تفحص هذه المراجعة طريقة تخزينها. قبل استخدام تحليل الكاميرات أو التعرف على الوجوه أو المتحدثين، احصل على موافقة الأشخاص المعنيين وتحقق من قوانين التسجيل في مكان إقامتك.",
           "الكيانات التي يصل إليها النموذج تتوقف على إعداداتك. فعبر واجهة Assist يحصل على الكيانات المتاحة، بينما تقرأ قواعد Sentinel جميعها. ويمكنك أيضًا اختيار واجهة Home Assistant المخصصة للمسؤولين (Home Assistant 2026.11 أو أحدث)، التي يذكر [دليل الإعداد](https://github.com/goruck/home-generative-agent/blob/main/docs/configuration.md) أنها تستطيع للمسؤول تنفيذ الإجراءات على أي كيان، متاحًا كان أم لا."
         ],
         "callouts": [
@@ -2952,7 +2952,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "question": "Home Generative Agent 可以完全在本地运行吗？",
         "answer": "根据 README，可以：如果把你自己网络中的 Ollama 或 OpenAI 兼容服务器作为模型服务商，就无需让任何数据离开家里。云端的替代选择是 OpenAI、Gemini 和 Anthropic。",
         "bullets": [
-          "聊天智能体读取你开放给 Assist 的设备；Sentinel 安全规则则读取所有实体。",
+          "使用 Assist API 时，聊天智能体读取你开放给 Assist 的设备；Sentinel 安全规则则读取所有实体。",
           "它可以根据聊天中的请求编写并注册 Home Assistant 自动化。",
           "摄像头分析需要视觉模型，人脸识别还需要外部人脸服务。",
           "需要 Home Assistant 2026.8.0 或更高版本。"
@@ -3112,7 +3112,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "项目": "Home Assistant",
-            "资料所述": "最低 2026.8.0（自 HGA 3.43.3 起）；README 将 2026.9 和 2026.10 列为受支持。Home Assistant 2026.12.2 修复了严重漏洞（[公告](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/)），请使用该版本或更新版本"
+            "资料所述": "最低 2026.8.0（自 HGA 3.43.3 起）；README 将 2026.9 和 2026.10 列为受支持。Home Assistant 2026.12.2 修复了严重漏洞（[公告](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/)），请使用该版本或更新版本；README 尚未列出 2026.12"
           },
           {
             "项目": "数据库",
@@ -3177,18 +3177,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**自动化。** 通过聊天编写并注册自动化；实体 ID 和服务调用会先与 Home Assistant 核对，可选的关键操作 PIN 会拦下会解锁门或打开车库的自动化。自 3.46.0 起，延时执行的指令同样需要该 PIN。",
           "**摄像头。** 描述摄像头画面并执行由移动触发的分析；README 提到 Axis、通过 ring-mqtt 接入的 Ring、Reolink、UniFi Protect，以及任何提供移动实体的摄像头。",
           "**Sentinel。** 基于规则的异常检测，以及对 Home Assistant 环境的安全审计，带手机提醒和可选的语言模型分诊。",
-          "**记忆与工具。** pgvector 中的长期语义记忆（自 3.46.0 起可按人员查看、编辑和删除），并可通过 MCP 服务器或 Home Assistant LLM API 添加网页搜索等额外工具。",
+          "**记忆与工具。** pgvector 中的长期语义记忆（自 3.46.0 起，个人可以列出并让智能体忘记自己的记忆，编辑由管理员完成），并可通过 MCP 服务器或 Home Assistant LLM API 添加网页搜索等额外工具。",
           "**语音。** 为 Assist 管道提供自己的语音转文字和文字转语音服务，使用 OpenAI 或本地服务器。",
           "**说话人识别。** 自 3.46.0 起，能识别说话人的语音终端可为每个声音保留单独的对话记录。"
         ],
-        "note": "文档列出的界面语言有英语、捷克语、土耳其语和简体中文，俄语仅部分支持；PIN 提示只有英语和捷克语。所有功能均为开发者的说法。"
+        "note": "文档列出的界面语言有英语、捷克语、土耳其语和简体中文，俄语仅部分支持；PIN 提示提供英语、捷克语和简体中文。所有功能均为开发者的说法。"
       },
       "privacy": {
         "id": "privacy",
         "title": "数据流向与隐私",
         "content": [
           "**数据流向取决于你选择的模型服务商：README 称 Home Generative Agent 可搭配 Ollama 或 OpenAI 兼容服务器完全在本地运行，云端服务商则是另一种选择。**",
-          "使用云端服务商时，你的提示词以及你要求分析的摄像头画面会按该服务商自己的政策送达对方。README 补充说，Sentinel 和审计工具在向语言模型展示任何内容之前，会隐去 MAC 地址、IP 地址和客户端主机名。人脸识别使用单独的人脸服务，其存储方式本评测没有检查。",
+          "使用云端服务商时，你的提示词以及你要求分析的摄像头画面会按该服务商自己的政策送达对方。README 补充说，Sentinel 和审计工具在向语言模型展示任何内容之前，会隐去 MAC 地址、IP 地址和客户端主机名。人脸识别使用单独的人脸服务，其存储方式本评测没有检查。使用摄像头分析、人脸识别或说话人识别之前，请征得相关人员同意，并了解你所在地区的录音录像法律。",
           "模型能接触哪些实体取决于你的设置。使用 Assist API 时，它只拿到已开放的实体，而 Sentinel 规则会读取全部实体。你也可以选择仅限管理员的 Home Assistant API（需 Home Assistant 2026.11 或更新版本），[配置指南](https://github.com/goruck/home-generative-agent/blob/main/docs/configuration.md)称其在管理员会话中可操作任何实体，无论是否开放。"
         ],
         "callouts": [
@@ -3271,7 +3271,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "它和 Home Assistant 自带的 Ollama 集成有什么区别？",
-            "a": "Home Assistant 自带的 [Ollama 集成](https://www.home-assistant.io/integrations/ollama)同样可以把本地模型用作对话代理来控制已开放的实体。Home Generative Agent 是更大的组合，包含编写自动化、摄像头分析、独立的记忆数据库和 Sentinel 检查，部署步骤也更多。"
+            "a": "Home Assistant 自带的 [Ollama 集成](https://www.home-assistant.io/integrations/ollama)同样可以把本地模型用作对话智能体来控制已开放的实体。Home Generative Agent 是更大的组合，包含编写自动化、摄像头分析、独立的记忆数据库和 Sentinel 检查，部署步骤也更多。"
           },
           {
             "q": "我能删除智能体记住的关于我的内容吗？",
@@ -3356,7 +3356,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "question": "Home Generative Agent를 완전히 로컬에서 실행할 수 있습니까?",
         "answer": "README에 따르면 가능합니다. 모델 제공자로 사용자 네트워크 안의 Ollama나 OpenAI 호환 서버를 쓰면 어떤 데이터도 집 밖으로 나갈 필요가 없습니다. 클라우드 대안은 OpenAI, Gemini, Anthropic입니다.",
         "bullets": [
-          "채팅 에이전트는 Assist에 공개한 기기를 읽고, Sentinel 안전 규칙은 모든 엔티티를 읽습니다.",
+          "Assist API에서는 채팅 에이전트가 Assist에 공개한 기기를 읽고, Sentinel 안전 규칙은 모든 엔티티를 읽습니다.",
           "채팅 요청으로 Home Assistant 자동화를 작성하고 등록할 수 있습니다.",
           "카메라 분석에는 비전 모델이 필요하고, 얼굴 인식에는 외부 얼굴 서비스도 필요합니다.",
           "Home Assistant 2026.8.0 이상이 필요합니다."
@@ -3516,7 +3516,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "항목": "Home Assistant",
-            "자료의 설명": "최소 2026.8.0(HGA 3.43.3부터)이며, README는 2026.9와 2026.10을 지원으로 명시합니다. Home Assistant 2026.12.2는 심각한 취약점을 수정했으므로([공지](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/)) 해당 버전 이상을 사용하세요"
+            "자료의 설명": "최소 2026.8.0(HGA 3.43.3부터)이며, README는 2026.9와 2026.10을 지원으로 명시합니다. Home Assistant 2026.12.2는 심각한 취약점을 수정했으므로([공지](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/)) 해당 버전 이상을 사용하세요. 다만 README에는 아직 2026.12가 명시되어 있지 않습니다"
           },
           {
             "항목": "데이터베이스",
@@ -3581,19 +3581,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**자동화.** 채팅으로 자동화를 작성하고 등록합니다. 엔티티 ID와 서비스 호출은 먼저 Home Assistant에서 검증되며, 선택 사항인 Critical Action PIN을 켜면 문을 열거나 차고 문을 여는 자동화는 보류됩니다. 3.46.0부터는 지연 실행 명령에도 이 PIN이 필요합니다.",
           "**카메라.** 카메라 이미지를 설명하고 움직임 감지로 시작되는 분석을 수행합니다. README에는 Axis, ring-mqtt를 통한 Ring, Reolink, UniFi Protect와 움직임 엔티티를 제공하는 모든 카메라가 언급됩니다.",
           "**Sentinel.** 규칙 기반 이상 탐지와 Home Assistant 환경의 보안 감사를 제공하며, 휴대폰 알림과 선택적 언어 모델 분류가 있습니다.",
-          "**기억과 도구.** pgvector의 장기 의미 기억(3.46.0부터 사람별로 조회, 편집, 삭제 가능), 그리고 MCP 서버나 Home Assistant LLM API를 통한 웹 검색 같은 추가 도구.",
+          "**기억과 도구.** pgvector의 장기 의미 기억(3.46.0부터 본인은 자신의 기억을 조회하고 잊게 할 수 있으며, 편집은 관리자가 합니다), 그리고 MCP 서버나 Home Assistant LLM API를 통한 웹 검색 같은 추가 도구.",
           "**음성.** Assist 파이프라인용 자체 음성 인식·음성 합성 제공자로, OpenAI 또는 로컬 서버를 사용합니다.",
           "**화자 인식.** 3.46.0부터 말하는 사람을 인식하는 음성 위성 장치는 목소리마다 별도의 대화 기록을 둘 수 있습니다."
         ],
-        "note": "문서에는 영어, 체코어, 튀르키예어, 중국어 간체 인터페이스 언어와 일부 지원되는 러시아어가 나열되어 있으며, PIN 확인 문구는 영어와 체코어만 있습니다. 모든 기능은 개발자의 설명입니다."
+        "note": "문서에는 영어, 체코어, 튀르키예어, 중국어 간체 인터페이스 언어와 일부 지원되는 러시아어가 나열되어 있으며, PIN 확인 문구는 영어, 체코어, 중국어 간체로 제공됩니다. 모든 기능은 개발자의 설명입니다."
       },
       "privacy": {
         "id": "privacy",
         "title": "데이터 흐름과 개인정보",
         "content": [
           "**데이터가 어디로 가는지는 선택한 모델 제공자에 달려 있습니다. README에 따르면 Home Generative Agent는 Ollama나 OpenAI 호환 서버로 완전히 로컬에서 실행할 수 있고, 클라우드 제공자는 대안입니다.**",
-          "클라우드 제공자를 쓰면 프롬프트와 분석을 요청한 카메라 이미지가 해당 제공자의 정책에 따라 그쪽으로 전달됩니다. README는 Sentinel과 감사 도구가 언어 모델에 무엇인가를 보여 주기 전에 MAC 주소, IP 주소, 클라이언트 호스트 이름을 가린다고 덧붙입니다. 얼굴 인식은 별도의 얼굴 서비스를 사용하며, 그 저장 방식은 이 리뷰에서 살펴보지 않았습니다.",
-          "모델이 접근하는 엔티티는 설정에 따라 다릅니다. Assist API에서는 공개한 엔티티만 받지만 Sentinel 규칙은 모두 읽습니다. 관리자 전용 Home Assistant API(Home Assistant 2026.11 이상)도 선택할 수 있으며, [설정 가이드](https://github.com/goruck/home-generative-agent/blob/main/docs/configuration.md)에 따르면 관리자에게는 공개 여부와 상관없이 모든 엔티티를 조작할 수 있습니다."
+          "클라우드 제공자를 쓰면 프롬프트와 분석을 요청한 카메라 이미지가 해당 제공자의 정책에 따라 그쪽으로 전달됩니다. README는 Sentinel과 감사 도구가 언어 모델에 무엇인가를 보여 주기 전에 MAC 주소, IP 주소, 클라이언트 호스트 이름을 가린다고 덧붙입니다. 얼굴 인식은 별도의 얼굴 서비스를 사용하며, 그 저장 방식은 이 리뷰에서 살펴보지 않았습니다. 카메라 분석, 얼굴 인식, 화자 인식을 사용하기 전에 당사자의 동의를 받고 거주 지역의 녹음·녹화 관련 법률을 확인하세요.",
+          "모델이 접근하는 엔티티는 설정에 따라 다릅니다. Assist API에서는 공개한 엔티티만 받지만 Sentinel 규칙은 모두 읽습니다. 관리자 전용 Home Assistant API(Home Assistant 2026.11 이상)도 선택할 수 있으며, [설정 가이드](https://github.com/goruck/home-generative-agent/blob/main/docs/configuration.md)에 따르면 이 API는 관리자가 사용할 때 공개 여부와 상관없이 모든 엔티티를 조작할 수 있습니다."
         ],
         "callouts": [
           {
