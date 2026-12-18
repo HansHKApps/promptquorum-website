@@ -108300,5 +108300,50 @@
       "period": "28 days to 2026-12-18 (de)"
     },
     "deployedAt": null
+  },
+  {
+    "id": "6d3ccf9e-c3d2-4381-9904-0d09e66c1a75",
+    "slug": "/balcony-solar/balcony-solar-france",
+    "date": "2026-12-18T10:21:47.636Z",
+    "fields": [
+      {
+        "field": "de.seoTitle",
+        "old": "Balkonkraftwerk Frankreich 2026: Enedis-Anmeldung & Regeln",
+        "new": "Balkonkraftwerk in Frankreich erlaubt? Regeln 2026"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Balkonkraftwerk in Frankreich: Enedis verlangt die Anmeldung bei jeder Leistung, die NF C 15-100 schränkt Steckdosen ein. Was gesichert ist und was nicht.",
+        "new": "Balkonkraftwerk in Frankreich erlaubt? Enedis verlangt die Anmeldung, doch die Norm NF C 15-100 beschränkt die Steckdose. Was belegt ist und was nicht."
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Solaire de balcon en France : Enedis impose la déclaration à toute puissance, mais la NF C 15-100 restreint la prise standard. Le confirmé et le non confirmé.",
+        "new": "Solaire de balcon en France : Enedis impose la déclaration à toute puissance, mais la NF C 15-100 restreint la prise standard. Confirmé ou non ?"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "法国阳台光伏2026：Enedis申报与规定",
+        "new": "法国阳台光伏2026：Enedis申报与相关规定"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "法国阳台光伏：Enedis要求无论功率大小都须申报，但修订后的NF C 15-100限制接入普通插座。哪些已确认，哪些未确认。",
+        "new": "法国阳台光伏：Enedis要求无论功率大小都须申报，但修订后的NF C 15-100限制接入普通插座。哪些已确认，哪些未确认，附官方来源链接。"
+      }
+    ],
+    "reason": "Full refresh: France rules, standard number, DE meta targets erlaubt",
+    "queries": [
+      "balkonkraftwerk frankreich",
+      "balkonkraftwerk frankreich erlaubt"
+    ],
+    "baseline": {
+      "position": 5.98,
+      "impressions": 337,
+      "clicks": 12,
+      "ctr": 0.03560830860534125,
+      "period": "21 Nov to 18 Dec 2026 (de)"
+    },
+    "deployedAt": null
   }
 ]
