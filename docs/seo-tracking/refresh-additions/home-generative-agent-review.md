@@ -1,0 +1,350 @@
+
+## 2026-12-18 (vs origin/main)
+- Home Generative Agent review: free MIT agent for Home Assistant with local AI via Ollama or cloud models. Version 3.46.2, setup, privacy, GPU needs.
+- Home Generative Agent review: an open-source agent for Home Assistant that controls entities, writes automations and analyses cameras, with local AI via Ollama or cloud models. Version 3.46.2, GPU needs and what the sources leave open.
+- **Home Generative Agent (version 3.46.2, released on 10 December 2026) is a free, MIT-licensed Home Assistant integration that adds an LLM agent to Assist, using local Ollama or cloud models.** It needs PostgreSQL with pgvector and a model provider.
+- The chat agent reads the devices you expose to Assist; the Sentinel safety rules read every entity.
+- Maintenance: the latest stable release, version 3.46.2, is from 10 December 2026 and the last commit on the main branch is from 18 December 2026, so no stale-project warning applies.
+- Local hardware: the newer installation guide reports about 26 GB of GPU memory for its full local model set.
+- This review is based on the GitHub repository, its documentation and changelog and the Home Assistant Community thread, as read on 18 December 2026. PromptQuorum has not installed, run or benchmarked Home Generative Agent, so reliability, speed and the quality of the automations it writes are not as
+- It is a Home Assistant custom integration installed through HACS, not a standalone app. Its Sentinel engine watches for security and safety issues with fixed rules, and the README says the language model only advises there and never switches anything; this is the maker's description and was not chec
+- Version reviewed: 3.46.2, released on 10 December 2026 per GitHub Releases; a pre-release, 3.47.0-beta.5, also exists and was not reviewed. The Home Assistant steps happen in its web interface, but pulling Ollama models uses a terminal, and the whole chain of services takes more effort than a single
+- 2026.8.0 is the minimum (from HGA 3.43.3); the README lists 2026.9 and 2026.10 as supported. Home Assistant 2026.12.2 fixes critical vulnerabilities ([announcement](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/)), so run that version or newer
+- The 3.46.2 guide lists gpt-oss, qwen3:8b and qwen3-vl:8b without a minimum. The newer guide on the main branch (3.47 betas) defaults to qwen3.8 and qwen3.5:9b and reports about 26 GB of GPU memory
+- **Automations.** Writes and registers automations from chat; entity IDs and service calls are checked against Home Assistant first, and an optional Critical Action PIN is meant to hold back automations that unlock doors or open a garage. Since 3.46.0 a delayed command also asks for that PIN.
+- **Memory and tools.** Long-term semantic memory in pgvector, which since 3.46.0 you can list, edit and delete per person, plus extra tools such as web search through MCP servers or a Home Assistant LLM API.
+- **Speaker recognition.** Since 3.46.0, voice satellites that recognise the speaker can give each voice its own conversation history.
+- The documentation lists interface languages English, Czech, Turkish and Simplified Chinese, with partial Russian; the Critical Action PIN prompts exist in English and Czech. All features are the maker's description.
+- Which entities the model can reach depends on your settings. With the Assist API it gets the entities you exposed, while Sentinel rules read all of them. You can also select Home Assistant's admin-only API (Home Assistant 2026.11 or newer), which the [configuration guide](https://github.com/goruck/h
+- **Local-model quality.** The newer installation guide reports a short eight-turn trial in which smaller local chat models got devices wrong; PromptQuorum has not reproduced it.
+- With the Assist API, the chat agent only sees entities exposed to Assist and finds them by name and area, so the README advises exposing the entity and giving it a clear name and area.
+- What GPU do I need to run Home Generative Agent locally?
+- The newer installation guide on the main branch reports about 26 GB of GPU memory for its default set of qwen3.8, qwen3.5:9b and mxbai-embed-large. With less than 24 GB (8 GB or more) it suggests a cloud model for chat and the other two models locally. These figures are the maker's.
+- How does it differ from Home Assistant's Ollama integration?
+- Home Assistant's own [Ollama integration](https://www.home-assistant.io/integrations/ollama) can also run a local model as a conversation agent that controls exposed entities. Home Generative Agent is a larger bundle with automation writing, camera analysis, its own memory database and Sentinel chec
+- Can I delete what the agent remembers about me?
+- Yes, per the documentation for 3.46.0 and newer: ask the agent to forget something, or let an administrator use the memory dashboard card to search, edit and delete entries. The memory needs the PostgreSQL database.
+- Should I update an older installation?
+- The changelog gives reasons to: with the optional PIN enabled, 3.46.0 asks for it before delayed commands, and 3.46.2 keeps OpenAI text-to-speech working after OpenAI shuts its speech models down on 6 January 2027. Read the [changelog](https://github.com/goruck/home-generative-agent/blob/main/CHANGE
+- Home Generative Agent is a free, MIT-licensed way to give an existing Home Assistant a tool-using AI agent that can run against a local Ollama server or a cloud model, and it is actively maintained. Against that, setup spans several services, a fully local model set needs a large GPU according to th
+- [Home Generative Agent on GitHub](https://github.com/goruck/home-generative-agent) — README, MIT licence and commit history, accessed 18 December 2026.
+- [Installation guide](https://github.com/goruck/home-generative-agent/blob/main/docs/installation.md) — HACS and manual install, Ollama models and GPU memory tiers, accessed 18 December 2026.
+- [Configuration guide](https://github.com/goruck/home-generative-agent/blob/main/docs/configuration.md) — model providers, LLM APIs, speech, memory and options, accessed 18 December 2026.
+- [Home Generative Agent releases](https://github.com/goruck/home-generative-agent/releases) — version 3.46.2 of 10 December 2026 and its file list, accessed 18 December 2026.
+- [Home Assistant Community thread](https://community.home-assistant.io/t/a-generative-agent-integration-based-on-langchain-and-langgraph/864923) — the project's announcement and user discussion, accessed 18 December 2026.
+- [Changelog](https://github.com/goruck/home-generative-agent/blob/main/CHANGELOG.md) — changes in 3.45.0 to 3.46.2, accessed 18 December 2026.
+- [Home Assistant Ollama integration](https://www.home-assistant.io/integrations/ollama) — the built-in route to a local model, accessed 18 December 2026.
+- [Home Assistant Ollama Integration](/smart-home/home-assistant-ollama-integration) — connect a local model to Home Assistant without an extra agent.
+- Home Generative Agent review: an open-source agent for Home Assistant that controls entities, writes automations and analyses cameras, with local AI via Ollama or cloud models. Version 3.46.2, GPU needs and what the sources leave open.
+- Home Generative Agent: KI-Agent für Home Assistant
+- Home Generative Agent: KI-Agent für Home Assistant
+- Home Generative Agent (HGA) ist eine kostenlose, MIT-lizenzierte Custom-Integration für Home Assistant, die der Assist-Oberfläche einen KI-Agenten mit Werkzeugen hinzufügt. Er basiert auf LangGraph, steuert die Geräte, die Sie für ihn freigeben, schreibt Automatisierungen aus Anfragen in Alltagsspra
+- Home Generative Agent: kostenloser KI-Agent (MIT) für Home Assistant, lokale KI mit Ollama oder Cloud. Version 3.46.2, Einrichtung, GPU, Datenschutz.
+- Home Generative Agent: ein quelloffener Agent für Home Assistant, der Entitäten steuert, Automatisierungen schreibt und Kameras analysiert, mit lokaler KI über Ollama oder Cloud-Modellen. Version 3.46.2, GPU-Bedarf und was die Quellen offenlassen.
+- Home Generative Agent Rezension
+- home generative agent rezension
+- **Home Generative Agent (Version 3.46.2, veröffentlicht am 10. Dezember 2026) ist eine kostenlose, MIT-lizenzierte Home-Assistant-Integration, die Assist um einen LLM-Agenten erweitert und mit einem lokalen Ollama-Server oder Cloud-Modellen arbeitet.** Nötig sind PostgreSQL mit pgvector und ein Mode
+- Der Chat-Agent liest die für Assist freigegebenen Geräte; die Sentinel-Sicherheitsregeln lesen alle Entitäten.
+- Pflege: Die aktuelle stabile Version 3.46.2 stammt vom 10. Dezember 2026, der letzte Commit im Hauptzweig ist vom 18. Dezember 2026; eine Warnung vor einem veralteten Projekt entfällt daher.
+- Lokale Hardware: Die neuere Installationsanleitung nennt rund 26 GB GPU-Speicher für ihren vollständigen lokalen Modellsatz.
+- Diese Rezension stützt sich auf das GitHub-Repository, seine Dokumentation und das Änderungsprotokoll sowie den Home-Assistant-Community-Thread, abgerufen am 18. Dezember 2026. PromptQuorum hat Home Generative Agent weder installiert noch ausgeführt oder gemessen; Zuverlässigkeit, Geschwindigkeit un
+- Es ist eine Custom-Integration für Home Assistant, die über HACS installiert wird, keine eigenständige App. Die Sentinel-Engine überwacht mit festen Regeln Sicherheitsprobleme, und laut README berät das Sprachmodell dort nur und schaltet nie etwas; das ist die Darstellung des Entwicklers und wurde n
+- Betrachtete Version: 3.46.2, laut GitHub Releases am 10. Dezember 2026 veröffentlicht; eine Vorabversion, 3.47.0-beta.5, existiert ebenfalls und wurde nicht betrachtet. Die Home-Assistant-Schritte erfolgen in dessen Weboberfläche, doch das Laden von Ollama-Modellen läuft im Terminal, und die gesamte
+- 2026.8.0 ist das Minimum (ab HGA 3.43.3); laut README werden 2026.9 und 2026.10 unterstützt. Home Assistant 2026.12.2 schließt kritische Sicherheitslücken ([Ankündigung](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/)), nutzen Sie diese oder eine 
+- Die Anleitung zu 3.46.2 nennt gpt-oss, qwen3:8b und qwen3-vl:8b ohne Mindestwert. Die neuere Anleitung im Hauptzweig (3.47-Betas) setzt auf qwen3.8 und qwen3.5:9b und nennt rund 26 GB GPU-Speicher
+- **Automatisierungen.** Schreibt und registriert Automatisierungen aus dem Chat; Entitäts-IDs und Dienstaufrufe werden zuvor gegen Home Assistant geprüft, und eine optionale Critical-Action-PIN hält Automatisierungen zurück, die eine Tür entriegeln oder ein Garagentor öffnen würden. Seit 3.46.0 verla
+- **Gedächtnis und Werkzeuge.** Semantisches Langzeitgedächtnis in pgvector, das sich seit 3.46.0 je Person auflisten, bearbeiten und löschen lässt, sowie zusätzliche Werkzeuge wie Websuche über MCP-Server oder eine Home-Assistant-LLM-API.
+- **Sprechererkennung.** Seit 3.46.0 können Sprachsatelliten, die die sprechende Person erkennen, jeder Stimme einen eigenen Gesprächsverlauf geben.
+- Die Dokumentation nennt die Oberflächensprachen Englisch, Tschechisch, Türkisch und vereinfachtes Chinesisch sowie teilweise Russisch; die PIN-Abfragen gibt es auf Englisch und Tschechisch. Alle Funktionen sind die Darstellung des Entwicklers.
+- Bei einem Cloud-Anbieter gelangen Ihre Prompts und die Kamerabilder, die Sie analysieren lassen, nach dessen eigenen Richtlinien zu diesem Anbieter. Das README ergänzt, dass Sentinel und das Audit-Werkzeug MAC- und IP-Adressen sowie Client-Hostnamen schwärzen, bevor einem Sprachmodell etwas gezeigt 
+- Welche Entitäten das Modell erreicht, hängt von Ihren Einstellungen ab. Über die Assist-API erhält es die freigegebenen Entitäten, die Sentinel-Regeln lesen dagegen alle. Sie können zusätzlich die nur für Administratoren gedachte Home-Assistant-API wählen (ab Home Assistant 2026.11), die laut [Konfi
+- **Qualität lokaler Modelle.** Die neuere Installationsanleitung berichtet von einem kurzen Versuch mit acht Gesprächsschritten, in dem kleinere lokale Chat-Modelle Geräte falsch erfassten; PromptQuorum hat das nicht nachvollzogen.
+- Über die Assist-API sieht der Chat-Agent nur freigegebene Entitäten und findet sie über Name und Bereich; das README rät daher, die Entität freizugeben und ihr einen klaren Namen und Bereich zu geben.
+- Welche GPU brauche ich, um Home Generative Agent lokal zu betreiben?
+- Die neuere Installationsanleitung im Hauptzweig nennt rund 26 GB GPU-Speicher für den Standardsatz aus qwen3.8, qwen3.5:9b und mxbai-embed-large. Bei weniger als 24 GB (ab 8 GB) rät sie zu einem Cloud-Modell für den Chat, die beiden anderen Modelle bleiben lokal. Die Zahlen stammen vom Entwickler.
+- Was unterscheidet ihn von der Ollama-Integration von Home Assistant?
+- Auch die hauseigene [Ollama-Integration](https://www.home-assistant.io/integrations/ollama) kann ein lokales Modell als Konversationsagenten betreiben, der freigegebene Entitäten steuert. Home Generative Agent ist ein größeres Paket mit Automatisierungen aus dem Chat, Kameraanalyse, eigener Gedächtn
+- Kann ich löschen, was der Agent sich über mich merkt?
+- Ja, laut Dokumentation ab 3.46.0: Bitten Sie den Agenten, etwas zu vergessen, oder ein Administrator sucht, bearbeitet und löscht Einträge über die Gedächtnis-Karte im Dashboard. Das Gedächtnis benötigt die PostgreSQL-Datenbank.
+- Sollte ich eine ältere Installation aktualisieren?
+- Das Änderungsprotokoll nennt Gründe: 3.46.0 verlangt bei aktivierter PIN diese vor zeitverzögerten Befehlen, und 3.46.2 hält die Sprachausgabe über OpenAI am Laufen, nachdem OpenAI seine Sprachmodelle am 6. Januar 2027 abschaltet. Lesen Sie vorher das [Änderungsprotokoll](https://github.com/goruck/h
+- Home Generative Agent ist ein kostenloser, MIT-lizenzierter Weg, einem bestehenden Home Assistant einen KI-Agenten mit Werkzeugen zu geben, der mit einem lokalen Ollama-Server oder einem Cloud-Modell läuft, und er wird aktiv gepflegt. Dagegen erstreckt sich die Einrichtung über mehrere Dienste, ein 
+- [Home Generative Agent auf GitHub](https://github.com/goruck/home-generative-agent) — README, MIT-Lizenz und Commit-Verlauf, abgerufen am 18. Dezember 2026.
+- [Installationsanleitung](https://github.com/goruck/home-generative-agent/blob/main/docs/installation.md) — HACS- und manuelle Installation, Ollama-Modelle und GPU-Speicherstufen, abgerufen am 18. Dezember 2026.
+- [Konfigurationsanleitung](https://github.com/goruck/home-generative-agent/blob/main/docs/configuration.md) — Modellanbieter, LLM-APIs, Sprache, Gedächtnis und Optionen, abgerufen am 18. Dezember 2026.
+- [Releases von Home Generative Agent](https://github.com/goruck/home-generative-agent/releases) — Version 3.46.2 vom 10. Dezember 2026 und ihre Dateiliste, abgerufen am 18. Dezember 2026.
+- [Home-Assistant-Community-Thread](https://community.home-assistant.io/t/a-generative-agent-integration-based-on-langchain-and-langgraph/864923) — Ankündigung des Projekts und Diskussion der Nutzer, abgerufen am 18. Dezember 2026.
+- [Änderungsprotokoll](https://github.com/goruck/home-generative-agent/blob/main/CHANGELOG.md) — Änderungen von 3.45.0 bis 3.46.2, abgerufen am 18. Dezember 2026.
+- [Ollama-Integration von Home Assistant](https://www.home-assistant.io/integrations/ollama) — der eingebaute Weg zu einem lokalen Modell, abgerufen am 18. Dezember 2026.
+- [Home-Assistant-Assist-Rezension](/de/power-local-llm/home-assistant-assist-review) — die integrierte Sprach- und Konversations-Pipeline.
+- [Home Assistant mit Ollama verbinden](/de/smart-home/home-assistant-ollama-integration) — ein lokales Modell ohne zusätzlichen Agenten an Home Assistant anbinden.
+- [nanobot-Rezension](/de/power-local-llm/nanobot-review) — ein selbst gehostetes Framework für persönliche KI-Agenten mit Gedächtnis und MCP-Werkzeugen.
+- [PicoClaw-Rezension](/de/power-local-llm/picoclaw-review) — ein kleiner Open-Source-Agent für günstige Boards.
+- Reseña de Home Generative Agent: agente gratis (MIT) para Home Assistant con IA local en Ollama o la nube. Versión 3.46.2, instalación, GPU y privacidad.
+- Reseña de Home Generative Agent: un agente de código abierto para Home Assistant que controla entidades, escribe automatizaciones y analiza cámaras, con IA local mediante Ollama o modelos en la nube. Versión 3.46.2, GPU necesaria y puntos abiertos.
+- **Home Generative Agent (versión 3.46.2, publicada el 10 de diciembre de 2026) es una integración gratuita (MIT) que añade un agente LLM a Assist de Home Assistant, con Ollama local o modelos en la nube.** Requiere PostgreSQL con pgvector y un proveedor de modelos.
+- El agente de chat lee los dispositivos expuestos a Assist; las reglas de seguridad de Sentinel leen todas las entidades.
+- Mantenimiento: la última versión estable, la 3.46.2, es del 10 de diciembre de 2026 y la rama principal se actualizó el 18 de diciembre de 2026, así que no se aplica ninguna advertencia de proyecto abandonado.
+- Hardware local: la guía de instalación más reciente indica unos 26 GB de memoria de GPU para su conjunto completo de modelos locales.
+- Esta reseña se basa en el repositorio de GitHub, su documentación y su registro de cambios, y el hilo de la comunidad de Home Assistant, consultados el 18 de diciembre de 2026. PromptQuorum no ha instalado, ejecutado ni medido Home Generative Agent, así que no se evalúan la fiabilidad, la velocidad 
+- Es una integración personalizada de Home Assistant que se instala con HACS, no una app independiente. Su motor Sentinel vigila problemas de seguridad con reglas fijas, y el README dice que allí el modelo de lenguaje solo aconseja y nunca acciona nada; es la descripción del desarrollador y no se ha c
+- Versión revisada: 3.46.2, publicada el 10 de diciembre de 2026 según GitHub Releases; también existe una versión preliminar, la 3.47.0-beta.5, que no se revisó. Los pasos de Home Assistant se hacen en su interfaz web, pero descargar modelos de Ollama requiere un terminal, y toda la cadena de servici
+- 2026.8.0 es el mínimo (desde HGA 3.43.3); el README indica 2026.9 y 2026.10 como compatibles. Home Assistant 2026.12.2 corrige vulnerabilidades críticas ([anuncio](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/)): usa esa versión o una posterior
+- La guía de la 3.46.2 cita gpt-oss, qwen3:8b y qwen3-vl:8b sin mínimo. La guía más reciente de la rama principal (betas 3.47) usa qwen3.8 y qwen3.5:9b e indica unos 26 GB de memoria de GPU
+- **Automatizaciones.** Escribe y registra automatizaciones desde el chat; los ID de entidad y las llamadas a servicios se comprueban antes contra Home Assistant, y un PIN opcional de acciones críticas retiene las automatizaciones que desbloquearían una puerta o abrirían un garaje. Desde la 3.46.0, un
+- **Memoria y herramientas.** Memoria semántica a largo plazo en pgvector, que desde la 3.46.0 se puede listar, editar y borrar por persona, y herramientas adicionales como la búsqueda web mediante servidores MCP o una API LLM de Home Assistant.
+- **Reconocimiento de hablante.** Desde la 3.46.0, los satélites de voz que reconocen quién habla pueden dar a cada voz su propio historial.
+- La documentación enumera los idiomas de interfaz inglés, checo, turco y chino simplificado, con ruso parcial; las peticiones de PIN existen en inglés y checo. Todas las funciones son la descripción del desarrollador.
+- Las entidades que alcanza el modelo dependen de tu configuración. Con la API de Assist recibe las entidades expuestas, mientras que las reglas de Sentinel leen todas. También puedes elegir la API de Home Assistant solo para administradores (Home Assistant 2026.11 o posterior), que según la [guía de 
+- **Calidad de los modelos locales.** La guía de instalación más reciente relata una prueba breve de ocho turnos en la que los modelos de chat locales más pequeños se equivocaban con los dispositivos; PromptQuorum no la ha reproducido.
+- Con la API de Assist, el agente de chat solo ve las entidades expuestas y las encuentra por nombre y área, así que el README aconseja exponer la entidad y darle un nombre y un área claros.
+- ¿Qué GPU necesito para ejecutar Home Generative Agent en local?
+- La guía de instalación más reciente de la rama principal indica unos 26 GB de memoria de GPU para el conjunto por defecto: qwen3.8, qwen3.5:9b y mxbai-embed-large. Con menos de 24 GB (8 GB o más) aconseja un modelo en la nube para el chat y los otros dos en local. Son cifras del desarrollador.
+- ¿En qué se diferencia de la integración de Ollama de Home Assistant?
+- La [integración de Ollama](https://www.home-assistant.io/integrations/ollama) de Home Assistant también puede usar un modelo local como agente de conversación que controla las entidades expuestas. Home Generative Agent es un paquete mayor, con creación de automatizaciones, análisis de cámaras, su pr
+- ¿Puedo borrar lo que el agente recuerda de mí?
+- Sí, según la documentación desde la 3.46.0: pide al agente que olvide algo, o deja que un administrador busque, edite y borre entradas con la tarjeta de memoria del panel. La memoria necesita la base de datos PostgreSQL.
+- ¿Debo actualizar una instalación antigua?
+- El registro de cambios da motivos: la 3.46.0 pide el PIN, si está activado, antes de las órdenes diferidas, y la 3.46.2 mantiene la voz de OpenAI cuando OpenAI apague sus modelos de voz el 6 de enero de 2027. Lee el [registro de cambios](https://github.com/goruck/home-generative-agent/blob/main/CHAN
+- Home Generative Agent es una forma gratuita y con licencia MIT de dar a un Home Assistant existente un agente de IA con herramientas que puede funcionar con un servidor Ollama local o un modelo en la nube, y se mantiene de forma activa. En contra, la instalación abarca varios servicios, un conjunto 
+- [Home Generative Agent en GitHub](https://github.com/goruck/home-generative-agent) — README, licencia MIT e historial de commits, consultados el 18 de diciembre de 2026.
+- [Guía de instalación](https://github.com/goruck/home-generative-agent/blob/main/docs/installation.md) — instalación con HACS y manual, modelos de Ollama y niveles de memoria de GPU, consultada el 18 de diciembre de 2026.
+- [Guía de configuración](https://github.com/goruck/home-generative-agent/blob/main/docs/configuration.md) — proveedores de modelos, API LLM, voz, memoria y opciones, consultada el 18 de diciembre de 2026.
+- [Releases de Home Generative Agent](https://github.com/goruck/home-generative-agent/releases) — versión 3.46.2 del 10 de diciembre de 2026 y su lista de archivos, consultadas el 18 de diciembre de 2026.
+- [Hilo de la comunidad de Home Assistant](https://community.home-assistant.io/t/a-generative-agent-integration-based-on-langchain-and-langgraph/864923) — anuncio del proyecto y debate de los usuarios, consultado el 18 de diciembre de 2026.
+- [Registro de cambios](https://github.com/goruck/home-generative-agent/blob/main/CHANGELOG.md) — cambios de la 3.45.0 a la 3.46.2, consultado el 18 de diciembre de 2026.
+- [Integración de Ollama de Home Assistant](https://www.home-assistant.io/integrations/ollama) — la vía integrada hacia un modelo local, consultada el 18 de diciembre de 2026.
+- [Conectar Ollama con Home Assistant](/es/smart-home/home-assistant-ollama-integration) — enlazar un modelo local con Home Assistant sin un agente adicional.
+- Avis Home Generative Agent : agent IA pour Home Assistant
+- Home Generative Agent : avis sur l’agent IA pour HA
+- Home Generative Agent (HGA) est une intégration personnalisée de Home Assistant, gratuite et sous licence MIT, qui ajoute à l’interface de conversation Assist un agent IA doté d’outils. Construit sur LangGraph, il peut piloter les appareils que vous lui exposez, écrire des automatisations à partir d
+- Avis Home Generative Agent : agent gratuit (MIT) pour Home Assistant, IA locale via Ollama ou cloud. Version 3.46.2, installation, GPU, vie privée.
+- Avis Home Generative Agent : un agent open source pour Home Assistant qui pilote des entités, écrit des automatisations et analyse des caméras, avec une IA locale via Ollama ou des modèles cloud. Version 3.46.2, GPU nécessaire et points ouverts.
+- avis Home Generative Agent
+- avis home generative agent
+- **Home Generative Agent (version 3.46.2, publiée le 10 décembre 2026) est une intégration Home Assistant gratuite (MIT) qui ajoute un agent LLM à Assist, avec Ollama en local ou des modèles cloud.** Il faut PostgreSQL avec pgvector et un fournisseur de modèles.
+- L’agent de chat lit les appareils exposés à Assist ; les règles de sécurité Sentinel lisent toutes les entités.
+- Maintenance : la dernière version stable, la 3.46.2, date du 10 décembre 2026 et la branche principale a été mise à jour le 18 décembre 2026 ; aucun avertissement de projet abandonné ne s’applique.
+- Matériel local : le guide d’installation plus récent indique environ 26 Go de mémoire GPU pour son jeu complet de modèles locaux.
+- Cet avis s’appuie sur le dépôt GitHub, sa documentation et son journal des modifications, ainsi que sur le fil de la communauté Home Assistant, consultés le 18 décembre 2026. PromptQuorum n’a ni installé, ni exécuté, ni mesuré Home Generative Agent ; la fiabilité, la vitesse et la qualité des automa
+- C’est une intégration personnalisée de Home Assistant installée via HACS, pas une application autonome. Son moteur Sentinel surveille les problèmes de sécurité avec des règles fixes, et le README indique que le modèle de langage y conseille seulement et n’actionne jamais rien ; c’est la description 
+- Version examinée : 3.46.2, publiée le 10 décembre 2026 selon GitHub Releases ; une préversion, la 3.47.0-beta.5, existe aussi et n’a pas été examinée. Les étapes côté Home Assistant se font dans son interface web, mais le téléchargement des modèles Ollama passe par un terminal, et l’ensemble de la c
+- 2026.8.0 est le minimum (à partir de HGA 3.43.3) ; le README indique 2026.9 et 2026.10 comme prises en charge. Home Assistant 2026.12.2 corrige des failles critiques ([annonce](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/)) : utilisez cette vers
+- Le guide de la 3.46.2 cite gpt-oss, qwen3:8b et qwen3-vl:8b sans minimum. Le guide plus récent de la branche principale (bêtas 3.47) passe à qwen3.8 et qwen3.5:9b et indique environ 26 Go de mémoire GPU
+- **Automatisations.** Écrit et enregistre des automatisations depuis le chat ; les identifiants d’entités et les appels de service sont d’abord vérifiés auprès de Home Assistant, et un code PIN facultatif pour les actions critiques retient les automatisations qui déverrouilleraient une porte ou ouvri
+- **Mémoire et outils.** Mémoire sémantique à long terme dans pgvector, que l’on peut depuis la 3.46.0 lister, modifier et effacer par personne, et outils supplémentaires comme la recherche web via des serveurs MCP ou une API LLM de Home Assistant.
+- **Reconnaissance du locuteur.** Depuis la 3.46.0, les satellites vocaux qui reconnaissent la personne qui parle peuvent donner à chaque voix son propre historique.
+- La documentation indique les langues d’interface anglais, tchèque, turc et chinois simplifié, et le russe en partie ; les demandes de code PIN existent en anglais et en tchèque. Toutes les fonctions sont la description du développeur.
+- Avec un fournisseur cloud, vos prompts et les images de caméras que vous lui demandez d’analyser lui parviennent selon sa propre politique. Le README ajoute que Sentinel et l’outil d’audit masquent les adresses MAC et IP et les noms d’hôte des clients avant de montrer quoi que ce soit à un modèle de
+- Les entités que le modèle peut atteindre dépendent de vos réglages. Avec l’API Assist, il reçoit les entités exposées, tandis que les règles Sentinel les lisent toutes. Vous pouvez aussi choisir l’API Home Assistant réservée aux administrateurs (Home Assistant 2026.11 ou plus récent), qui, selon le 
+- **Qualité des modèles locaux.** Le guide d’installation plus récent rapporte un court essai en huit échanges où les petits modèles de chat locaux se trompaient sur les appareils ; PromptQuorum ne l’a pas reproduit.
+- Avec l’API Assist, l’agent de chat ne voit que les entités exposées et les trouve par nom et par pièce ; le README conseille donc d’exposer l’entité et de lui donner un nom et une pièce clairs.
+- Quel GPU faut-il pour faire tourner Home Generative Agent en local ?
+- Le guide d’installation plus récent de la branche principale indique environ 26 Go de mémoire GPU pour le jeu par défaut : qwen3.8, qwen3.5:9b et mxbai-embed-large. Avec moins de 24 Go (8 Go ou plus), il conseille un modèle cloud pour le chat et les deux autres en local. Ces chiffres sont ceux du dé
+- En quoi diffère-t-il de l’intégration Ollama de Home Assistant ?
+- L’[intégration Ollama](https://www.home-assistant.io/integrations/ollama) de Home Assistant peut aussi utiliser un modèle local comme agent de conversation qui pilote les entités exposées. Home Generative Agent est un ensemble plus large, avec écriture d’automatisations, analyse de caméras, sa propr
+- Puis-je effacer ce que l’agent retient sur moi ?
+- Oui, d’après la documentation à partir de la 3.46.0 : demandez à l’agent d’oublier un élément, ou laissez un administrateur chercher, modifier et supprimer les entrées avec la carte mémoire du tableau de bord. La mémoire nécessite la base PostgreSQL.
+- Faut-il mettre à jour une installation ancienne ?
+- Le journal des modifications donne des raisons : la 3.46.0 demande le code PIN, s’il est activé, avant les commandes différées, et la 3.46.2 maintient la synthèse vocale OpenAI après l’arrêt de ses modèles vocaux le 6 janvier 2027. Lisez le [journal des modifications](https://github.com/goruck/home-
+- Home Generative Agent est un moyen gratuit, sous licence MIT, de doter un Home Assistant existant d’un agent IA à outils pouvant fonctionner avec un serveur Ollama local ou un modèle cloud, et il est activement maintenu. En revanche, l’installation mobilise plusieurs services, un jeu de modèles enti
+- [Home Generative Agent sur GitHub](https://github.com/goruck/home-generative-agent) — README, licence MIT et historique des commits, consultés le 18 décembre 2026.
+- [Guide d’installation](https://github.com/goruck/home-generative-agent/blob/main/docs/installation.md) — installation via HACS et manuelle, modèles Ollama et paliers de mémoire GPU, consulté le 18 décembre 2026.
+- [Guide de configuration](https://github.com/goruck/home-generative-agent/blob/main/docs/configuration.md) — fournisseurs de modèles, API LLM, voix, mémoire et options, consulté le 18 décembre 2026.
+- [Releases de Home Generative Agent](https://github.com/goruck/home-generative-agent/releases) — version 3.46.2 du 10 décembre 2026 et sa liste de fichiers, consultées le 18 décembre 2026.
+- [Fil de la communauté Home Assistant](https://community.home-assistant.io/t/a-generative-agent-integration-based-on-langchain-and-langgraph/864923) — annonce du projet et discussion des utilisateurs, consulté le 18 décembre 2026.
+- [Journal des modifications](https://github.com/goruck/home-generative-agent/blob/main/CHANGELOG.md) — changements de la 3.45.0 à la 3.46.2, consulté le 18 décembre 2026.
+- [Intégration Ollama de Home Assistant](https://www.home-assistant.io/integrations/ollama) — la voie intégrée vers un modèle local, consultée le 18 décembre 2026.
+- [Avis Home Assistant Assist](/fr/power-local-llm/home-assistant-assist-review) — le pipeline vocal et conversationnel intégré.
+- [Connecter Ollama à Home Assistant](/fr/smart-home/home-assistant-ollama-integration) — relier un modèle local à Home Assistant sans agent supplémentaire.
+- [Avis nanobot](/fr/power-local-llm/nanobot-review) — un framework auto-hébergé d’agents IA personnels avec mémoire et outils MCP.
+- [Avis PicoClaw](/fr/power-local-llm/picoclaw-review) — un petit agent open source pour cartes bon marché.
+- Home Generative Agentレビュー
+- Home Generative Agentレビュー：Home Assistant向け無料MITエージェント。OllamaのローカルAIかクラウド対応。バージョン3.46.2、必要GPU、プライバシー。
+- Home Generative Agentレビュー：エンティティの操作、オートメーション作成、カメラ解析を行うHome Assistant向けオープンソースエージェント。OllamaによるローカルAIかクラウドモデルに対応。バージョン3.46.2、必要GPU、未確認の点。
+- **Home Generative Agent（バージョン3.46.2、2026年12月10日公開）は、AssistにLLMエージェントを追加する無料のMITライセンスのHome Assistantインテグレーションで、ローカルのOllamaサーバーやクラウドモデルで動作します。** 稼働中のHome Assistant、pgvector付きのPostgreSQLデータベース、少なくとも1つのモデルプロバイダーが必要です。
+- チャットのエージェントが読むのはAssistに公開した機器で、Sentinelの安全ルールはすべてのエンティティを読みます。
+- メンテナンス：最新の安定版3.46.2は2026年12月10日のもので、メインブランチは2026年12月18日に更新されているため、放置プロジェクトの警告は該当しません。
+- ローカル環境：新しいインストールガイドは、ローカルモデル一式に約26 GBのGPUメモリが必要と記載しています。
+- このレビューは、2026年12月18日に確認したGitHubリポジトリ、そのドキュメントと変更履歴、Home Assistantコミュニティのスレッドに基づいています。PromptQuorumはHome Generative Agentをインストール・実行・計測していないため、信頼性、速度、作成されるオートメーションの品質は評価していません。
+- HACSでインストールするHome Assistantのカスタムインテグレーションであり、単体のアプリではありません。Sentinelエンジンは固定ルールでセキュリティ上の問題を監視し、READMEによれば言語モデルは助言するだけで何も操作しないとのことですが、これは開発者の説明であり確認していません。このレビューのバージョン表記はGitHub Releasesに従っています。
+- 確認したバージョン：3.46.2（GitHub Releasesによると2026年12月10日公開）。プレリリース版3.47.0-beta.5も存在しますが、確認していません。Home Assistant側の手順はウェブ画面で行えますが、Ollamaのモデル取得にはターミナルを使い、サービスを連携させる全体の手間は単一のインストールより大きくなります。
+- 最小は2026.8.0（HGA 3.43.3以降）。READMEは2026.9と2026.10を対応としています。Home Assistant 2026.12.2は重大な脆弱性を修正しているため（[発表](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/)）、この版以降を使ってください
+- 3.46.2のガイドはgpt-oss、qwen3:8b、qwen3-vl:8bを挙げ、最小値は示していません。メインブランチの新しいガイド（3.47ベータ）はqwen3.8とqwen3.5:9bを既定とし、約26 GBのGPUメモリと記載しています
+- **オートメーション。** チャットからオートメーションを作成して登録します。エンティティIDとサービス呼び出しは事前にHome Assistantで検証され、任意のCritical Action PINを有効にすると、ドアの解錠やガレージの開放につながるオートメーションは保留されます。3.46.0以降は、時間差で実行する命令にもこのPINが必要です。
+- **記憶とツール。** pgvectorによる長期の意味記憶（3.46.0以降は人ごとに一覧・編集・削除が可能）と、MCPサーバーやHome AssistantのLLM API経由のウェブ検索などの追加ツール。
+- **話者認識。** 3.46.0以降、話者を認識する音声サテライトでは、声ごとに会話履歴を分けられます。
+- ドキュメントには英語、チェコ語、トルコ語、簡体字中国語のインターフェース言語と、一部対応のロシア語が記載されています。PINの確認文は英語とチェコ語のみです。すべての機能は開発者の説明です。
+- モデルが触れられるエンティティは設定次第です。AssistのAPIでは公開したエンティティだけが渡りますが、Sentinelのルールはすべてを読みます。管理者専用のHome Assistant API（Home Assistant 2026.11以降）を選ぶこともでき、[設定ガイド](https://github.com/goruck/home-generative-agent/blob/main/docs/configuration.md)によれば、管理者の操作では公開の有無にかかわらずどのエンティティも操作できます。
+- **ローカルモデルの品質。** 新しいインストールガイドは、小型のローカルチャットモデルが機器を誤認した8回のやり取りの短い試行を報告していますが、PromptQuorumは再現していません。
+- AssistのAPIでは、チャットのエージェントは公開されたエンティティだけを、名前とエリアで探します。READMEは、エンティティを公開し、分かりやすい名前とエリアを付けるよう勧めています。
+- Home Generative Agentをローカルで動かすにはどのGPUが必要ですか？
+- メインブランチの新しいインストールガイドは、既定のqwen3.8、qwen3.5:9b、mxbai-embed-largeで約26 GBのGPUメモリと記載しています。24 GB未満（8 GB以上）の場合は、チャットにクラウドモデルを使い、残り2つをローカルで動かす案を示しています。これは開発者の数値です。
+- Home AssistantのOllamaインテグレーションとの違いは何ですか？
+- Home Assistant標準の[Ollamaインテグレーション](https://www.home-assistant.io/integrations/ollama)でも、ローカルモデルを会話エージェントにして公開エンティティを操作できます。Home Generative Agentはオートメーション作成、カメラ解析、専用の記憶データベース、Sentinelの点検を含むより大きな構成で、導入の手間も増えます。
+- はい。3.46.0以降のドキュメントによれば、エージェントに忘れるよう頼むか、管理者がダッシュボードの記憶カードで検索・編集・削除できます。記憶にはPostgreSQLデータベースが必要です。
+- 変更履歴には理由があります。PINを有効にしている場合、3.46.0では時間差の命令の前にPINを求めるようになり、3.46.2ではOpenAIが2027年1月6日に音声モデルを停止した後も音声合成が動きます。更新前に[変更履歴](https://github.com/goruck/home-generative-agent/blob/main/CHANGELOG.md)を確認してください。
+- Home Generative Agentは、既存のHome Assistantに、ローカルのOllamaサーバーやクラウドモデルで動くツール利用型のAIエージェントを無料のMITライセンスで加える手段で、活発にメンテナンスされています。一方で、導入は複数のサービスにまたがり、完全ローカルのモデル一式には新しいガイドによると大きなGPUが必要で、多くの機能は顔サービスのような任意の部品に依存し、PromptQuorumは信頼性、プライバシー面の挙動、ローカルモデルの品質を検証していません。HACSとモデルサーバーに慣れたHome Assistantユーザーに向いています。鍵やセキュリティ関連の
+- [GitHubのHome Generative Agent](https://github.com/goruck/home-generative-agent) — README、MITライセンス、コミット履歴。2026年12月18日確認。
+- [インストールガイド](https://github.com/goruck/home-generative-agent/blob/main/docs/installation.md) — HACSと手動のインストール、Ollamaモデル、GPUメモリの目安。2026年12月18日確認。
+- [設定ガイド](https://github.com/goruck/home-generative-agent/blob/main/docs/configuration.md) — モデルプロバイダー、LLM API、音声、記憶、オプション。2026年12月18日確認。
+- [Home Generative Agentのリリース](https://github.com/goruck/home-generative-agent/releases) — 2026年12月10日のバージョン3.46.2とファイル一覧。2026年12月18日確認。
+- [Home Assistantコミュニティのスレッド](https://community.home-assistant.io/t/a-generative-agent-integration-based-on-langchain-and-langgraph/864923) — プロジェクトの告知とユーザーの議論。2026年12月18日確認。
+- [変更履歴](https://github.com/goruck/home-generative-agent/blob/main/CHANGELOG.md) — 3.45.0から3.46.2までの変更。2026年12月18日確認。
+- [Home AssistantのOllamaインテグレーション](https://www.home-assistant.io/integrations/ollama) — ローカルモデルを使う標準の方法。2026年12月18日確認。
+- [Home AssistantとOllamaの連携](/ja/smart-home/home-assistant-ollama-integration) — 追加のエージェントなしでローカルモデルをHome Assistantに接続します。
+- Análise do Home Generative Agent: agente grátis (MIT) para Home Assistant com IA local no Ollama ou nuvem. Versão 3.46.2, instalação, GPU e privacidade.
+- Análise do Home Generative Agent: um agente de código aberto para o Home Assistant que controla entidades, escreve automações e analisa câmeras, com IA local via Ollama ou modelos na nuvem. Versão 3.46.2, GPU necessária e pontos em aberto.
+- **O Home Generative Agent (versão 3.46.2, lançada em 10 de dezembro de 2026) é uma integração gratuita (MIT) do Home Assistant que adiciona um agente LLM ao Assist, com Ollama local ou modelos na nuvem.** Requer PostgreSQL com pgvector e um provedor de modelos.
+- O agente de chat lê os dispositivos expostos ao Assist; as regras de segurança do Sentinel leem todas as entidades.
+- Manutenção: a última versão estável, a 3.46.2, é de 10 de dezembro de 2026 e o ramo principal foi atualizado em 18 de dezembro de 2026, então não se aplica nenhum aviso de projeto abandonado.
+- Hardware local: o guia de instalação mais novo informa cerca de 26 GB de memória de GPU para o conjunto completo de modelos locais.
+- Esta análise se baseia no repositório do GitHub, na documentação, no registro de alterações e no tópico da comunidade do Home Assistant, consultados em 18 de dezembro de 2026. A PromptQuorum não instalou, executou nem mediu o Home Generative Agent, então confiabilidade, velocidade e qualidade das au
+- É uma integração personalizada do Home Assistant instalada pelo HACS, não um app independente. O mecanismo Sentinel vigia problemas de segurança com regras fixas, e o README diz que ali o modelo de linguagem apenas aconselha e nunca aciona nada; essa é a descrição do desenvolvedor e não foi verifica
+- Versão analisada: 3.46.2, lançada em 10 de dezembro de 2026 segundo as GitHub Releases; também existe uma pré-versão, a 3.47.0-beta.5, que não foi analisada. As etapas do Home Assistant são feitas na interface web dele, mas baixar modelos do Ollama exige um terminal, e toda a cadeia de serviços dá m
+- 2026.8.0 é o mínimo (a partir do HGA 3.43.3); o README cita 2026.9 e 2026.10 como compatíveis. O Home Assistant 2026.12.2 corrige vulnerabilidades críticas ([anúncio](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/)): use essa versão ou uma mais no
+- O guia da 3.46.2 cita gpt-oss, qwen3:8b e qwen3-vl:8b sem mínimo. O guia mais novo do ramo principal (betas 3.47) usa qwen3.8 e qwen3.5:9b e informa cerca de 26 GB de memória de GPU
+- **Automações.** Escreve e registra automações a partir do chat; IDs de entidades e chamadas de serviço são verificados antes no Home Assistant, e um PIN opcional de ações críticas retém automações que destrancariam uma porta ou abririam uma garagem. Desde a 3.46.0, um comando adiado também pede esse
+- **Memória e ferramentas.** Memória semântica de longo prazo no pgvector, que desde a 3.46.0 pode ser listada, editada e apagada por pessoa, e ferramentas extras como busca na web por servidores MCP ou por uma API LLM do Home Assistant.
+- **Reconhecimento de quem fala.** Desde a 3.46.0, satélites de voz que reconhecem a pessoa podem dar a cada voz o próprio histórico de conversa.
+- A documentação lista os idiomas de interface inglês, tcheco, turco e chinês simplificado, com russo parcial; os pedidos de PIN existem em inglês e tcheco. Todos os recursos são a descrição do desenvolvedor.
+- As entidades que o modelo alcança dependem das suas configurações. Com a API do Assist ele recebe as entidades expostas, enquanto as regras do Sentinel leem todas. Você também pode escolher a API do Home Assistant exclusiva para administradores (Home Assistant 2026.11 ou mais novo), que, segundo o [
+- **Qualidade dos modelos locais.** O guia de instalação mais novo relata um teste curto de oito turnos em que modelos de chat locais menores erravam com os dispositivos; a PromptQuorum não o reproduziu.
+- Com a API do Assist, o agente de chat só enxerga as entidades expostas e as encontra por nome e área, então o README recomenda expor a entidade e dar a ela um nome e uma área claros.
+- Que GPU preciso para rodar o Home Generative Agent localmente?
+- O guia de instalação mais novo do ramo principal informa cerca de 26 GB de memória de GPU para o conjunto padrão: qwen3.8, qwen3.5:9b e mxbai-embed-large. Com menos de 24 GB (8 GB ou mais), ele sugere um modelo na nuvem para o chat e os outros dois localmente. São números do desenvolvedor.
+- Em que ele difere da integração Ollama do Home Assistant?
+- A [integração Ollama](https://www.home-assistant.io/integrations/ollama) do próprio Home Assistant também roda um modelo local como agente de conversa que controla as entidades expostas. O Home Generative Agent é um pacote maior, com criação de automações, análise de câmeras, banco de memória própri
+- Posso apagar o que o agente lembra sobre mim?
+- Sim, segundo a documentação a partir da 3.46.0: peça ao agente para esquecer algo, ou um administrador pode buscar, editar e apagar entradas pelo cartão de memória do painel. A memória precisa do banco PostgreSQL.
+- Devo atualizar uma instalação antiga?
+- O registro de alterações dá motivos: a 3.46.0 pede o PIN, se estiver ativado, antes de comandos adiados, e a 3.46.2 mantém a voz da OpenAI depois que a OpenAI desligar seus modelos de voz em 6 de janeiro de 2027. Leia o [registro de alterações](https://github.com/goruck/home-generative-agent/blob/ma
+- O Home Generative Agent é um jeito gratuito e com licença MIT de dar a um Home Assistant existente um agente de IA com ferramentas, que pode rodar com um servidor Ollama local ou um modelo na nuvem, e ele é mantido ativamente. Em contrapartida, a instalação envolve vários serviços, um conjunto de mo
+- [Home Generative Agent no GitHub](https://github.com/goruck/home-generative-agent) — README, licença MIT e histórico de commits, consultados em 18 de dezembro de 2026.
+- [Guia de instalação](https://github.com/goruck/home-generative-agent/blob/main/docs/installation.md) — instalação pelo HACS e manual, modelos do Ollama e faixas de memória de GPU, consultado em 18 de dezembro de 2026.
+- [Guia de configuração](https://github.com/goruck/home-generative-agent/blob/main/docs/configuration.md) — provedores de modelos, APIs LLM, voz, memória e opções, consultado em 18 de dezembro de 2026.
+- [Releases do Home Generative Agent](https://github.com/goruck/home-generative-agent/releases) — versão 3.46.2 de 10 de dezembro de 2026 e sua lista de arquivos, consultadas em 18 de dezembro de 2026.
+- [Tópico da comunidade do Home Assistant](https://community.home-assistant.io/t/a-generative-agent-integration-based-on-langchain-and-langgraph/864923) — anúncio do projeto e discussão dos usuários, consultado em 18 de dezembro de 2026.
+- [Registro de alterações](https://github.com/goruck/home-generative-agent/blob/main/CHANGELOG.md) — mudanças da 3.45.0 à 3.46.2, consultado em 18 de dezembro de 2026.
+- [Integração Ollama do Home Assistant](https://www.home-assistant.io/integrations/ollama) — o caminho nativo para um modelo local, consultada em 18 de dezembro de 2026.
+- [Conectar o Ollama ao Home Assistant](/pt/smart-home/home-assistant-ollama-integration) — ligar um modelo local ao Home Assistant sem um agente extra.
+- مراجعة Home Generative Agent: وكيل مجاني بترخيص MIT لـ Home Assistant مع ذكاء اصطناعي محلي عبر Ollama أو السحابة. الإصدار 3.46.2 وGPU والخصوصية.
+- مراجعة Home Generative Agent: وكيل مفتوح المصدر لـ Home Assistant يتحكم بالكيانات ويكتب الأتمتة ويحلل الكاميرات، مع ذكاء اصطناعي محلي عبر Ollama أو نماذج سحابية. الإصدار 3.46.2 ومتطلبات GPU وما تتركه المصادر مفتوحًا.
+- **Home Generative Agent (الإصدار 3.46.2، صدر في 10 ديسمبر 2026) تكامل مجاني لـ Home Assistant بترخيص MIT يضيف وكيل LLM إلى Assist ويعمل مع خادم Ollama محلي أو مع نماذج سحابية.** ويحتاج إلى Home Assistant قيد التشغيل وقاعدة بيانات PostgreSQL مع pgvector ومزوّد نماذج واحد على الأقل.
+- يقرأ وكيل المحادثة الأجهزة المتاحة لـ Assist، أما قواعد الأمان في Sentinel فتقرأ كل الكيانات.
+- الصيانة: أحدث إصدار مستقر هو 3.46.2 بتاريخ 10 ديسمبر 2026، وجرى تحديث الفرع الرئيسي في 18 ديسمبر 2026، لذا لا ينطبق تحذير المشروع المتوقف.
+- العتاد المحلي: يذكر دليل التثبيت الأحدث نحو 26 GB من ذاكرة GPU لمجموعة نماذجه المحلية الكاملة.
+- تستند هذه المراجعة إلى مستودع GitHub ووثائقه وسجل التغييرات وموضوع مجتمع Home Assistant، وقد جرى الاطلاع عليها في 18 ديسمبر 2026. لم تقم PromptQuorum بتثبيت Home Generative Agent أو تشغيله أو قياس أدائه، ولذلك لم يُقيَّم مدى الاعتمادية ولا السرعة ولا جودة الأتمتة التي يكتبها.
+- هو تكامل مخصّص لـ Home Assistant يُثبَّت عبر HACS، وليس تطبيقًا مستقلًا. يراقب محرك Sentinel المشكلات الأمنية بقواعد ثابتة، ويذكر README أن نموذج اللغة هناك يقدّم النصح فقط ولا يشغّل أي شيء؛ وهذا وصف المطوّر ولم يُتحقق منه. أرقام الإصدارات في هذه المراجعة تتبع GitHub Releases.
+- الإصدار الذي جرت مراجعته: 3.46.2، صدر في 10 ديسمبر 2026 بحسب GitHub Releases؛ ويوجد أيضًا إصدار تجريبي هو 3.47.0-beta.5 لم تتم مراجعته. تتم خطوات Home Assistant في واجهته على الويب، لكن تنزيل نماذج Ollama يستخدم الطرفية، وتتطلب سلسلة الخدمات كاملة جهدًا أكبر من تثبيت واحد.
+- الحد الأدنى 2026.8.0 (من HGA 3.43.3)؛ ويذكر README أن 2026.9 و2026.10 مدعومان. يعالج Home Assistant 2026.12.2 ثغرات حرجة ([الإعلان](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/))، فاستخدم هذا الإصدار أو أحدث
+- يذكر دليل الإصدار 3.46.2 النماذج gpt-oss وqwen3:8b وqwen3-vl:8b دون حد أدنى. أما الدليل الأحدث في الفرع الرئيسي (إصدارات 3.47 التجريبية) فيعتمد qwen3.8 وqwen3.5:9b ويذكر نحو 26 GB من ذاكرة GPU
+- **الأتمتة.** يكتب الأتمتة ويسجلها من المحادثة؛ وتُفحص معرّفات الكيانات واستدعاءات الخدمات أولًا مقابل Home Assistant، ويحتجز رمز PIN اختياري للإجراءات الحرجة الأتمتة التي تفتح بابًا أو مرآبًا. ومنذ 3.46.0 يطلب الأمر المؤجَّل هذا الرمز أيضًا.
+- **الذاكرة والأدوات.** ذاكرة دلالية طويلة الأمد في pgvector يمكن منذ 3.46.0 عرضها وتعديلها وحذفها لكل شخص، وأدوات إضافية مثل البحث على الويب عبر خوادم MCP أو واجهة LLM API في Home Assistant.
+- **التعرف على المتحدث.** منذ 3.46.0 تستطيع الأجهزة الصوتية التي تتعرف على المتحدث أن تمنح كل صوت سجل محادثة خاصًا به.
+- تسرد الوثائق لغات الواجهة: الإنجليزية والتشيكية والتركية والصينية المبسطة، والروسية جزئيًا؛ أما طلبات رمز PIN فمتاحة بالإنجليزية والتشيكية. وكل المزايا هي وصف المطوّر.
+- الكيانات التي يصل إليها النموذج تتوقف على إعداداتك. فعبر واجهة Assist يحصل على الكيانات المتاحة، بينما تقرأ قواعد Sentinel جميعها. ويمكنك أيضًا اختيار واجهة Home Assistant المخصصة للمسؤولين (Home Assistant 2026.11 أو أحدث)، التي يذكر [دليل الإعداد](https://github.com/goruck/home-generative-agent/blo
+- **جودة النماذج المحلية.** يذكر دليل التثبيت الأحدث تجربة قصيرة من ثماني جولات أخطأت فيها نماذج المحادثة المحلية الأصغر في شأن الأجهزة؛ ولم تُعِد PromptQuorum هذه التجربة.
+- عبر واجهة Assist لا يرى وكيل المحادثة إلا الكيانات المتاحة ويجدها بالاسم والمنطقة، لذلك ينصح README بإتاحة الكيان ومنحه اسمًا ومنطقة واضحين.
+- ما وحدة GPU اللازمة لتشغيل Home Generative Agent محليًا؟
+- يذكر دليل التثبيت الأحدث في الفرع الرئيسي نحو 26 GB من ذاكرة GPU للمجموعة الافتراضية: qwen3.8 وqwen3.5:9b وmxbai-embed-large. ومع أقل من 24 GB (8 GB أو أكثر) يقترح نموذجًا سحابيًا للمحادثة وتشغيل النموذجين الآخرين محليًا. هذه أرقام المطوّر.
+- ما الفرق بينه وبين تكامل Ollama في Home Assistant؟
+- يستطيع [تكامل Ollama](https://www.home-assistant.io/integrations/ollama) المدمج في Home Assistant أيضًا تشغيل نموذج محلي كوكيل محادثة يتحكم بالكيانات المتاحة. أما Home Generative Agent فحزمة أكبر تشمل كتابة الأتمتة وتحليل الكاميرات وقاعدة ذاكرة خاصة وفحوص Sentinel، ويتطلب إعدادًا أكثر.
+- هل يمكنني حذف ما يتذكره الوكيل عني؟
+- نعم، بحسب الوثائق منذ 3.46.0: اطلب من الوكيل أن ينسى شيئًا، أو يقوم مسؤول بالبحث في المدخلات وتعديلها وحذفها من بطاقة الذاكرة في لوحة التحكم. وتحتاج الذاكرة إلى قاعدة PostgreSQL.
+- هل ينبغي تحديث تثبيت قديم؟
+- يورد سجل التغييرات أسبابًا: يطلب 3.46.0 رمز PIN، إن كان مفعّلًا، قبل الأوامر المؤجلة، ويُبقي 3.46.2 تحويل النص إلى كلام عبر OpenAI يعمل بعد إيقاف OpenAI نماذجها الصوتية في 6 يناير 2027. اقرأ [سجل التغييرات](https://github.com/goruck/home-generative-agent/blob/main/CHANGELOG.md) قبل التحديث.
+- Home Generative Agent طريقة مجانية بترخيص MIT لمنح Home Assistant قائم وكيل ذكاء اصطناعي يستخدم الأدوات ويمكن تشغيله مع خادم Ollama محلي أو نموذج سحابي، وهو مصان بنشاط. في المقابل يمتد الإعداد عبر عدة خدمات، وتحتاج مجموعة نماذج محلية بالكامل إلى GPU كبيرة بحسب الدليل الأحدث، وتعتمد مزايا كثيرة على م
+- [Home Generative Agent على GitHub](https://github.com/goruck/home-generative-agent) — README وترخيص MIT وسجل الإيداعات، جرى الاطلاع عليها في 18 ديسمبر 2026.
+- [دليل التثبيت](https://github.com/goruck/home-generative-agent/blob/main/docs/installation.md) — التثبيت عبر HACS واليدوي ونماذج Ollama ومستويات ذاكرة GPU، جرى الاطلاع عليه في 18 ديسمبر 2026.
+- [دليل الإعداد](https://github.com/goruck/home-generative-agent/blob/main/docs/configuration.md) — مزودو النماذج وواجهات LLM والصوت والذاكرة والخيارات، جرى الاطلاع عليه في 18 ديسمبر 2026.
+- [إصدارات Home Generative Agent](https://github.com/goruck/home-generative-agent/releases) — الإصدار 3.46.2 بتاريخ 10 ديسمبر 2026 وقائمة ملفاته، جرى الاطلاع عليها في 18 ديسمبر 2026.
+- [موضوع مجتمع Home Assistant](https://community.home-assistant.io/t/a-generative-agent-integration-based-on-langchain-and-langgraph/864923) — إعلان المشروع ونقاش المستخدمين، جرى الاطلاع عليه في 18 ديسمبر 2026.
+- [سجل التغييرات](https://github.com/goruck/home-generative-agent/blob/main/CHANGELOG.md) — التغييرات من 3.45.0 إلى 3.46.2، جرى الاطلاع عليه في 18 ديسمبر 2026.
+- [تكامل Ollama في Home Assistant](https://www.home-assistant.io/integrations/ollama) — الطريق المدمج إلى نموذج محلي، جرى الاطلاع عليه في 18 ديسمبر 2026.
+- [ربط Ollama مع Home Assistant](/ar/smart-home/home-assistant-ollama-integration) — وصل نموذج محلي بـ Home Assistant دون وكيل إضافي.
+- Home Generative Agent 评测：面向 Home Assistant 的免费 MIT 智能体，支持 Ollama 本地 AI 或云端模型。版本 3.46.2、安装、显存需求与隐私。
+- Home Generative Agent 评测：面向 Home Assistant 的开源智能体，可控制实体、编写自动化、分析摄像头，支持 Ollama 本地 AI 或云端模型。版本 3.46.2、显存需求与资料未说明之处。
+- **Home Generative Agent（版本 3.46.2，2026 年 12 月 10 日发布）是一个免费的 MIT 许可 Home Assistant 集成，为 Assist 增加 LLM 智能体，可搭配本地 Ollama 服务器或云端模型使用。** 它需要正在运行的 Home Assistant、带 pgvector 的 PostgreSQL 数据库，以及至少一个模型服务商。
+- 聊天智能体读取你开放给 Assist 的设备；Sentinel 安全规则则读取所有实体。
+- 维护情况：最新稳定版 3.46.2 发布于 2026 年 12 月 10 日，主分支在 2026 年 12 月 18 日更新过，因此不适用项目停更警告。
+- 本地硬件：较新的安装指南称，完整的本地模型组合约需 26 GB 显存。
+- 本评测依据 2026 年 12 月 18 日查阅的 GitHub 仓库、其文档与更新日志和 Home Assistant 社区帖子。PromptQuorum 没有安装、运行或测试过 Home Generative Agent，因此未评估其可靠性、速度以及它所写自动化的质量。
+- 它是通过 HACS 安装的 Home Assistant 自定义集成，不是独立应用。其 Sentinel 引擎用固定规则监控安全问题，README 称语言模型在那里只提供建议、从不执行操作；这是开发者的说法，未经核实。本评测的版本号以 GitHub Releases 为准。
+- 评测版本：3.46.2，据 GitHub Releases 于 2026 年 12 月 10 日发布；另有预发布版 3.47.0-beta.5，未评测。Home Assistant 中的步骤在其网页界面完成，但拉取 Ollama 模型需要使用终端，整条服务链的投入也高于单一安装。
+- 最低 2026.8.0（自 HGA 3.43.3 起）；README 将 2026.9 和 2026.10 列为受支持。Home Assistant 2026.12.2 修复了严重漏洞（[公告](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/)），请使用该版本或更新版本
+- 3.46.2 的指南列出 gpt-oss、qwen3:8b、qwen3-vl:8b，未给出最低要求。主分支上较新的指南（3.47 测试版）默认使用 qwen3.8 和 qwen3.5:9b，称约需 26 GB 显存
+- **自动化。** 通过聊天编写并注册自动化；实体 ID 和服务调用会先与 Home Assistant 核对，可选的关键操作 PIN 会拦下会解锁门或打开车库的自动化。自 3.46.0 起，延时执行的指令同样需要该 PIN。
+- **记忆与工具。** pgvector 中的长期语义记忆（自 3.46.0 起可按人员查看、编辑和删除），并可通过 MCP 服务器或 Home Assistant LLM API 添加网页搜索等额外工具。
+- **说话人识别。** 自 3.46.0 起，能识别说话人的语音终端可为每个声音保留单独的对话记录。
+- 文档列出的界面语言有英语、捷克语、土耳其语和简体中文，俄语仅部分支持；PIN 提示只有英语和捷克语。所有功能均为开发者的说法。
+- 模型能接触哪些实体取决于你的设置。使用 Assist API 时，它只拿到已开放的实体，而 Sentinel 规则会读取全部实体。你也可以选择仅限管理员的 Home Assistant API（需 Home Assistant 2026.11 或更新版本），[配置指南](https://github.com/goruck/home-generative-agent/blob/main/docs/configuration.md)称其在管理员会话中可操作任何实体，无论是否开放。
+- **本地模型质量。** 较新的安装指南记录了一次仅八轮对话的小试验，较小的本地聊天模型会弄错设备；PromptQuorum 未复现该试验。
+- 使用 Assist API 时，聊天智能体只能看到已开放的实体，并按名称和区域查找，因此 README 建议开放该实体，并给它起一个清晰的名称和区域。
+- 在本地运行 Home Generative Agent 需要什么显卡？
+- 主分支上较新的安装指南称，默认组合 qwen3.8、qwen3.5:9b 和 mxbai-embed-large 约需 26 GB 显存。显存不足 24 GB（8 GB 以上）时，它建议聊天用云端模型，其余两个模型留在本地。这些是开发者给出的数字。
+- 它和 Home Assistant 自带的 Ollama 集成有什么区别？
+- Home Assistant 自带的 [Ollama 集成](https://www.home-assistant.io/integrations/ollama)同样可以把本地模型用作对话代理来控制已开放的实体。Home Generative Agent 是更大的组合，包含编写自动化、摄像头分析、独立的记忆数据库和 Sentinel 检查，部署步骤也更多。
+- 可以。据 3.46.0 及以后版本的文档：让智能体忘记某件事，或由管理员在仪表盘的记忆卡片中搜索、编辑和删除条目。记忆功能需要 PostgreSQL 数据库。
+- 更新日志给出了理由：启用 PIN 后，3.46.0 在执行延时指令前要求输入它，3.46.2 使 OpenAI 语音合成在 OpenAI 于 2027 年 1 月 6 日停用其语音模型后仍可使用。更新前请阅读[更新日志](https://github.com/goruck/home-generative-agent/blob/main/CHANGELOG.md)。
+- Home Generative Agent 以免费的 MIT 许可证，为现有的 Home Assistant 增加一个会调用工具的 AI 智能体，可搭配本地 Ollama 服务器或云端模型，并且仍在积极维护。不过，部署涉及多个服务，按较新的指南，完全本地的模型组合需要大显存显卡，许多功能依赖人脸服务之类的可选组件，PromptQuorum 也没有测试可靠性、隐私表现或本地模型质量。它适合熟悉 HACS 和模型服务器的 Home Assistant 用户；若用于门锁或安全相关的自动化，请自行检查每一个生成的自动化。
+- [GitHub 上的 Home Generative Agent](https://github.com/goruck/home-generative-agent) — README、MIT 许可证和提交历史，2026 年 12 月 18 日查阅。
+- [安装指南](https://github.com/goruck/home-generative-agent/blob/main/docs/installation.md) — HACS 与手动安装、Ollama 模型和显存分级，2026 年 12 月 18 日查阅。
+- [配置指南](https://github.com/goruck/home-generative-agent/blob/main/docs/configuration.md) — 模型服务商、LLM API、语音、记忆和选项，2026 年 12 月 18 日查阅。
+- [Home Generative Agent 发布页](https://github.com/goruck/home-generative-agent/releases) — 2026 年 12 月 10 日的 3.46.2 版及其文件列表，2026 年 12 月 18 日查阅。
+- [Home Assistant 社区帖子](https://community.home-assistant.io/t/a-generative-agent-integration-based-on-langchain-and-langgraph/864923) — 项目公告和用户讨论，2026 年 12 月 18 日查阅。
+- [更新日志](https://github.com/goruck/home-generative-agent/blob/main/CHANGELOG.md) — 3.45.0 至 3.46.2 的变更，2026 年 12 月 18 日查阅。
+- [Home Assistant 的 Ollama 集成](https://www.home-assistant.io/integrations/ollama) — 接入本地模型的内置方式，2026 年 12 月 18 日查阅。
+- [Home Assistant 接入 Ollama](/zh/smart-home/home-assistant-ollama-integration) — 无需额外智能体即可把本地模型接入 Home Assistant。
+- Home Generative Agent 리뷰: Home Assistant용 무료 MIT 에이전트, Ollama 로컬 AI 또는 클라우드. 버전 3.46.2, 설치, GPU 요구량, 개인정보.
+- Home Generative Agent 리뷰: 엔티티 제어, 자동화 작성, 카메라 분석을 하는 Home Assistant용 오픈소스 에이전트. Ollama 로컬 AI 또는 클라우드 모델 지원. 버전 3.46.2, GPU 요구량, 확인되지 않은 점.
+- **Home Generative Agent(버전 3.46.2, 2026년 12월 10일 공개)는 Assist에 LLM 에이전트를 추가하는 무료 MIT 라이선스 Home Assistant 통합이며, 로컬 Ollama 서버나 클라우드 모델과 함께 동작합니다.** 실행 중인 Home Assistant, pgvector가 있는 PostgreSQL 데이터베이스, 그리고 하나 이상의 모델 제공자가 필요합니다.
+- 채팅 에이전트는 Assist에 공개한 기기를 읽고, Sentinel 안전 규칙은 모든 엔티티를 읽습니다.
+- 유지보수: 최신 안정 버전 3.46.2는 2026년 12월 10일에 나왔고 메인 브랜치는 2026년 12월 18일에 업데이트되어, 방치된 프로젝트 경고는 해당되지 않습니다.
+- 로컬 하드웨어: 최신 설치 가이드는 전체 로컬 모델 구성에 약 26 GB의 GPU 메모리가 필요하다고 밝힙니다.
+- 이 리뷰는 2026년 12월 18일에 확인한 GitHub 저장소, 문서와 변경 기록, Home Assistant 커뮤니티 스레드를 바탕으로 합니다. PromptQuorum은 Home Generative Agent를 설치·실행·측정하지 않았으므로 신뢰성, 속도, 작성되는 자동화의 품질은 평가하지 않았습니다.
+- HACS로 설치하는 Home Assistant 커스텀 통합이며 독립 실행형 앱이 아닙니다. Sentinel 엔진은 고정 규칙으로 보안 문제를 감시하며, README는 그 부분에서 언어 모델이 조언만 할 뿐 아무것도 작동시키지 않는다고 밝히지만, 이는 개발자의 설명이며 확인하지 않았습니다. 이 리뷰의 버전 번호는 GitHub Releases를 따릅니다.
+- 검토한 버전: 3.46.2, GitHub Releases에 따르면 2026년 12월 10일 공개. 사전 릴리스인 3.47.0-beta.5도 있으나 검토하지 않았습니다. Home Assistant 쪽 단계는 웹 인터페이스에서 진행하지만 Ollama 모델을 받을 때는 터미널을 쓰며, 서비스 전체를 연결하는 데는 단일 설치보다 많은 노력이 듭니다.
+- 최소 2026.8.0(HGA 3.43.3부터)이며, README는 2026.9와 2026.10을 지원으로 명시합니다. Home Assistant 2026.12.2는 심각한 취약점을 수정했으므로([공지](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/)) 해당 버전 이상을 사용하세요
+- 3.46.2 가이드는 최소 사양 없이 gpt-oss, qwen3:8b, qwen3-vl:8b를 나열합니다. 메인 브랜치의 최신 가이드(3.47 베타)는 qwen3.8과 qwen3.5:9b를 기본값으로 하며 약 26 GB의 GPU 메모리를 제시합니다
+- **자동화.** 채팅으로 자동화를 작성하고 등록합니다. 엔티티 ID와 서비스 호출은 먼저 Home Assistant에서 검증되며, 선택 사항인 Critical Action PIN을 켜면 문을 열거나 차고 문을 여는 자동화는 보류됩니다. 3.46.0부터는 지연 실행 명령에도 이 PIN이 필요합니다.
+- **기억과 도구.** pgvector의 장기 의미 기억(3.46.0부터 사람별로 조회, 편집, 삭제 가능), 그리고 MCP 서버나 Home Assistant LLM API를 통한 웹 검색 같은 추가 도구.
+- **화자 인식.** 3.46.0부터 말하는 사람을 인식하는 음성 위성 장치는 목소리마다 별도의 대화 기록을 둘 수 있습니다.
+- 문서에는 영어, 체코어, 튀르키예어, 중국어 간체 인터페이스 언어와 일부 지원되는 러시아어가 나열되어 있으며, PIN 확인 문구는 영어와 체코어만 있습니다. 모든 기능은 개발자의 설명입니다.
+- 모델이 접근하는 엔티티는 설정에 따라 다릅니다. Assist API에서는 공개한 엔티티만 받지만 Sentinel 규칙은 모두 읽습니다. 관리자 전용 Home Assistant API(Home Assistant 2026.11 이상)도 선택할 수 있으며, [설정 가이드](https://github.com/goruck/home-generative-agent/blob/main/docs/configuration.md)에 따르면 관리자에게는 공개 여부와 상관없이 모든 엔티티를 조작할 수 있습니다.
+- **로컬 모델 품질.** 최신 설치 가이드는 작은 로컬 채팅 모델이 기기를 잘못 파악한 8차례 대화의 짧은 시험을 보고하지만, PromptQuorum은 이를 재현하지 않았습니다.
+- Assist API에서는 채팅 에이전트가 공개된 엔티티만 이름과 영역으로 찾습니다. 그래서 README는 엔티티를 공개하고 분명한 이름과 영역을 지정하라고 권합니다.
+- Home Generative Agent를 로컬에서 돌리려면 어떤 GPU가 필요합니까?
+- 메인 브랜치의 최신 설치 가이드는 기본 구성인 qwen3.8, qwen3.5:9b, mxbai-embed-large에 약 26 GB의 GPU 메모리를 제시합니다. 24 GB 미만(8 GB 이상)이면 채팅에는 클라우드 모델을 쓰고 나머지 두 모델은 로컬에서 실행하라고 권합니다. 개발자가 제시한 수치입니다.
+- Home Assistant의 Ollama 통합과 무엇이 다릅니까?
+- Home Assistant 자체 [Ollama 통합](https://www.home-assistant.io/integrations/ollama)도 로컬 모델을 대화 에이전트로 써서 공개된 엔티티를 제어할 수 있습니다. Home Generative Agent는 자동화 작성, 카메라 분석, 전용 기억 데이터베이스, Sentinel 점검까지 묶은 더 큰 구성이며 설치 과정이 더 많습니다.
+- 에이전트가 저에 대해 기억한 내용을 삭제할 수 있습니까?
+- 예. 3.46.0 이상 문서에 따르면 에이전트에게 잊어 달라고 하거나, 관리자가 대시보드의 기억 카드에서 항목을 검색, 편집, 삭제할 수 있습니다. 기억 기능에는 PostgreSQL 데이터베이스가 필요합니다.
+- 변경 기록에 이유가 있습니다. PIN을 켠 경우 3.46.0은 지연 실행 명령 전에 PIN을 요구하고, 3.46.2는 OpenAI가 2027년 1월 6일 음성 모델을 종료한 뒤에도 OpenAI 음성 합성이 동작하게 합니다. 업데이트 전에 [변경 기록](https://github.com/goruck/home-generative-agent/blob/main/CHANGELOG.md)을 읽으세요.
+- Home Generative Agent는 기존 Home Assistant에, 로컬 Ollama 서버나 클라우드 모델로 동작하는 도구 사용형 AI 에이전트를 무료 MIT 라이선스로 더하는 방법이며, 활발히 유지보수되고 있습니다. 반면 설치는 여러 서비스에 걸쳐 있고, 최신 가이드에 따르면 완전 로컬 모델 구성에는 큰 GPU가 필요하며, 많은 기능이 얼굴 서비스 같은 선택 구성 요소에 의존하고, PromptQuorum은 신뢰성, 개인정보 동작, 로컬 모델 품질을 테스트하지 않았습니다. HACS와 모델 서버에 익숙한 Home Assist
+- [GitHub의 Home Generative Agent](https://github.com/goruck/home-generative-agent) — README, MIT 라이선스, 커밋 기록. 2026년 12월 18일 확인.
+- [설치 가이드](https://github.com/goruck/home-generative-agent/blob/main/docs/installation.md) — HACS 및 수동 설치, Ollama 모델, GPU 메모리 구간. 2026년 12월 18일 확인.
+- [설정 가이드](https://github.com/goruck/home-generative-agent/blob/main/docs/configuration.md) — 모델 제공자, LLM API, 음성, 기억, 옵션. 2026년 12월 18일 확인.
+- [Home Generative Agent 릴리스](https://github.com/goruck/home-generative-agent/releases) — 2026년 12월 10일의 버전 3.46.2와 파일 목록. 2026년 12월 18일 확인.
+- [Home Assistant 커뮤니티 스레드](https://community.home-assistant.io/t/a-generative-agent-integration-based-on-langchain-and-langgraph/864923) — 프로젝트 공지와 사용자 토론. 2026년 12월 18일 확인.
+- [변경 기록](https://github.com/goruck/home-generative-agent/blob/main/CHANGELOG.md) — 3.45.0부터 3.46.2까지의 변경. 2026년 12월 18일 확인.
+- [Home Assistant의 Ollama 통합](https://www.home-assistant.io/integrations/ollama) — 로컬 모델을 연결하는 기본 방법. 2026년 12월 18일 확인.
+- [Home Assistant에 Ollama 연결하기](/ko/smart-home/home-assistant-ollama-integration) — 추가 에이전트 없이 로컬 모델을 Home Assistant에 연결합니다.
+
+### Justification for removed or replaced lines (2026-12-18)
+Every removed line was replaced in place by an updated line in the same field; no section, FAQ, table row, list item or internal link was dropped. Groups:
+- Version 3.44.10 (23 October 2026) and pre-release 3.45.0-beta.5: superseded by stable 3.46.2 (10 December 2026) and pre-release 3.47.0-beta.5 (GitHub Releases) in lead, TL;DR, getIt note, sources.
+- "Checked 1 November 2026": replaced by the 18 December 2026 re-check in sources, callout and maintenance bullet.
+- "Agent only sees exposed entities": incomplete; the README says Sentinel rules read every entity, and the configuration guide documents an admin-only API.
+- Community thread "still names an older version": the thread page could not be re-read today, so the unverified sentence was removed.
+- Requirements rows, Automations, Memory, language note, local-model quality bullet, verdict: rewritten to add 3.46.x changes, GPU memory figures from the newer guide, and "partial Russian" per the documentation.
+- Meta description, Twitter description, schema description: rewritten with version number and GPU need.
+- DE and FR titles, seoTitles, keyword terms, sibling-review link labels and "Test" wording: "Test" implied hands-on testing that did not happen; changed to Rezension / Avis.
+- DE body wording "Dieser Test" and "Geprüfte Version": now "Diese Rezension" and "Betrachtete Version" for the same reason.
+- DE/FR intro and privacy wording "Test": now Rezension / Avis. FAQ 2 answer now scoped to the chat agent with the Assist API (Sentinel reads all entities). Automation PIN sentence hedged as the maker's intent. A source link was added for the Home Assistant security fix.
+- Note: copy-overlap run excluded the two saved copies of the project's own repository page (primary source); their only matches were the shared thread URL.
+
+### Second pass after independent review (2026-12-18)
+- "LangGraph" was dropped from the meta, Twitter and schema descriptions to fit version and GPU information within budget; LangGraph stays in the intro and overview.
+- PIN prompt languages now include Simplified Chinese (agent/pin_messages.py, changelog 3.45.0).
+- Leads state again that a running Home Assistant is needed; memory rights, Assist API scope, README 2026.12 note and a consent/recording-law sentence added.
