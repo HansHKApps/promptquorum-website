@@ -461,3 +461,20 @@ Balcony-system FAQ answer (the last sentence said plug-in systems feed in little
 27. EN. 28. AR. 29. DE. 30. ES. 31. FR. 32. JA. 33. KO. 34. PT. 35. ZH.
 
 Also added, without removing text: the "tariffs do not become unreasonable" condition on the negative-compensation sentence in all 9 locales.
+
+## 2026-12-18 (vs origin/main)
+- https://consument.acm.nl/elektriciteit-en-gas/duurzame-energie/teruglevering-van-elektriciteit
+- ACM ConsuWijzer — Energie opwekken en terugleveren
+- Verbraucherinformation des Regulierers zur Anmeldung der Einspeisung und zum Zähler (geprüft am 18. Dezember 2026)
+- Wen muss ich vor dem Einspeisen informieren, und welchen Stromzähler brauche ich?
+- Laut der Verbraucherseite der ACM informieren Sie zuerst Ihren Stromversorger: Möglicherweise erhalten Sie einen anderen Vertrag, und Sie können eine Anpassung Ihres Abschlags verlangen. Danach melden Sie die Einspeisung über Energieleveren.nl beim Netzbetreiber an, was auch Ihr Installateur überneh
+- https://consument.acm.nl/elektriciteit-en-gas/duurzame-energie/teruglevering-van-elektriciteit
+- ACM ConsuWijzer — Energie opwekken en terugleveren
+- 送電の届け出とメーター要件に関する規制当局の消費者向け案内（2026年12月18日確認）
+- 送電を始める前に、どこへ連絡し、どのメーターが必要ですか？
+- ACMの消費者向け案内では、まず小売事業者に連絡するよう勧めています。別の契約になる可能性があり、毎月の前払い額の見直しも依頼できます。次にEnergieleveren.nlで送配電事業者に登録します。施工業者による代行も可能です。2026年からは、送電するにはスマートメーターまたはデジタルメーターが必要で、デジタルメーターの場合は検針値を自分で連絡します（2026年12月18日確認）。この案内は発電設備全般を対象としており、プラグイン式システムを区別していません。
+- https://consument.acm.nl/elektriciteit-en-gas/duurzame-energie/teruglevering-van-elektriciteit
+- ACM ConsuWijzer — Energie opwekken en terugleveren
+- 역송 신고 절차와 계량기 요건에 관한 규제 기관의 소비자 안내(2026년 12월 18일 확인)
+- 역송을 시작하기 전에 누구에게 알려야 하며 어떤 계량기가 필요합니까?
+- ACM의 소비자 안내에 따르면 먼저 전력 공급사에 알리십시오. 다른 계약이 적용될 수 있고, 월 분할 납부액 조정도 요청할 수 있습니다. 그다음 Energieleveren.nl을 통해 전력망 운영사에 등록하며, 설치업체가 대신할 수 있습니다. 2026년부터는 역송하려면 스마트 계량기나 디지털 계량기가 있어야 하며, 디지털 계량기는 검침값을 직접 알려야 합니다(2026년 12월 18일 확인). 이 안내는 일반적인 태양광 발전에 관한 것이며 플러그인 시스템을 따로 구분하지 않습니다.
