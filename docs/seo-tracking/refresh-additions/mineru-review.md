@@ -493,3 +493,11 @@ Competitor titles that imply hands-on testing (実測, 검증, review by testing
 ## Query coverage (local build, 2026-12-18, 27 queries, 8 locales; ar has no queries)
 
 Gaps left, all on queries too thin to drive a change: en "mineru llm", "mineru vs docling"; de "mineru macos"; ko "mineru 유료야"; zh "mineru marker docling 对比 pdf解析". Weak (B): en github/local/ocr, fr license, ja python.
+
+## Review fixes (2026-12-18): removed or replaced text, all 9 locales
+- [all 9] "no MCP server, use Docling's docling-mcp" (quickAnswer, FAQ, EN JSON-LD, comparison FAQ sentence) -- misleading: OpenDataLab ships mineru-open-mcp in MinerU-Ecosystem (cloud API)
+- [all 9] lead clause "or use the desktop client" -- sat next to "parses locally" without the data-handling caveat
+- [de, fr, es, pt, ar, zh] "2-3x faster" wording -- changelog says about 2-3x CPU speed
+- [8 non-EN] opendatalab.com "project website" description -- it is the organisation's data platform
+- [zh] demo link moved to the /zh/ demo
+- [all 9, local-pdf-parsers-compared] MinerU last update 2026-11-13 -- stale; number-only check, no verdict depends on it

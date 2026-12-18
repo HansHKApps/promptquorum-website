@@ -6,8 +6,8 @@
 // hqCountry CN from the OpenDataLab privacy policy linked by mineru.net (operator in Shanghai, data stored in China). Notes below dated 2026-11 are history.
 // WHAT: source-available document parser by OpenDataLab; PDF, DOCX, PPTX, XLSX, images, EPUB, HTML/MHTML, RTF, OFD,
 // ODT/ODS/ODP, CSV/TSV in; Markdown / HTML / LaTeX / DOCX / EPUB / PDF / Structured Content among the README's export targets (each CLI/API exposes a subset) out; cross-page table merging, bounding boxes, OCR.
-// MCP: MinerU has an "agent skill" system but no explicit MCP protocol; mcp omitted from compare.
-// MAKER: OpenDataLab (the org's contact domain is pjlab.org.cn; the affiliation with Shanghai AI Laboratory is unconfirmed). No primary-source privacy policy with country confirmed at time of review — hqCountry left unset.
+// MCP (2026-12-18): official server mineru-open-mcp in github.com/opendatalab/MinerU-Ecosystem; uses the MinerU cloud API (not local). Omitted from compare.
+// MAKER: OpenDataLab (the org's contact domain is pjlab.org.cn; the affiliation with Shanghai AI Laboratory is unconfirmed). hqCountry CN set 2026-12-18 (see hqCountrySource).
 // LICENSE: MinerU Open Source License (LICENSE.md, re-read 2026-11-16): "licensed under Apache License 2.0 and subject to the additional terms below".
 // Separate commercial licence required if you and your affiliates exceed 100 million MAU or USD 20 million total monthly revenue;
 // online services built on MinerU must clearly indicate MinerU is used; non-compliance terminates the licence. Not plain Apache-2.0.
@@ -16,8 +16,7 @@
 // HARDWARE: no RAM/VRAM figure in README; GPU auto-detected (Intel/AMD/NVIDIA/Apple Silicon), ~2–3× CPU speed; GPU optional.
 // PLATFORMS: Python 3.11–3.14, x86_64 and arm64; mac/linux/win via PyPI; README 2026-11-15.
 // RELEASES: tag 'mineru-4.2.2-released' → version v4.2.2, published 2026-11-13; repo pushed 2026-11-13.
-// HQ FLAG: hqCountry unset — maintainer org opendatalab (the org's contact domain is pjlab.org.cn; the affiliation with Shanghai AI Laboratory is unconfirmed), but no primary-source privacy policy URL
-// confirmed with country statement at time of review; left unset per owner rule 2026-11-15.
+// HQ FLAG: CN since 2026-12-18; the OpenDataLab privacy policy linked from mineru.net names a Shanghai operator (see hqCountrySource).
 // compare (added 2026-11-15, segment 'document-parsing' in compare-schema.ts), every value read 2026-11-15 from README:
 //   inputFormats  'PDF, DOCX, PPTX, XLSX, HTML, EPUB, images'
 //   outputFormats 'Markdown', 'HTML', 'LaTeX', 'DOCX', 'EPUB'
@@ -42,7 +41,8 @@ export const app: ToolRecord = {
   price: 'free', // free below the licence thresholds; no paid tier
   hardware: { ramGb: 2, vramGb: null, cpuOnly: false }, // README 2026-12-18 minimum RAM for the basic ONNX tier; GPU optional
   hqCountry: 'CN', // OpenDataLab privacy policy linked from mineru.net, read 2026-12-18
-  stars: 83699, // github.com/opendatalab/MinerU, GitHub API 2026-11-15
+  hqCountrySource: 'https://webpub.shlab.tech/dps/opendatalab-web/odl_v5.1690/privacy.html',
+  stars: 85396, // github.com/opendatalab/MinerU, GitHub API 2026-12-18
   addedDate: '2026-11-15',
   status: 'listed',
   uses: ['build', 'docs'],
