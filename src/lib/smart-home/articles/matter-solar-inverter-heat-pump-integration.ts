@@ -367,6 +367,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Macht Matter 1.6 Wärmepumpen leichter automatisierbar?', a: 'Nicht direkt. Matter 1.6 bringt Thermostat Suggestions, womit ein Thermostat Vorschläge eines Smart-Home-Ökosystems gegen Ihre Präferenzen abwägt, bevor er handelt, und ein Produkt muss das umsetzen.' },
           { q: 'Welche Smart-Home-Plattformen unterstützen Matter-Energiegeräte?', a: 'Das ist unterschiedlich. Homey meldete die Matter-1.5-Zertifizierung mit Unterstützung für E-Auto-Ladegeräte, Wärmepumpen und Solarmodule. Home Assistant dokumentiert unter den Energiegeräten eine Boost-Aktion für Warmwasserbereiter. Die Alexa-Liste unterstützter Matter-Kategorien nennt keine Kategorie für Solar, Speicher oder Wallbox. Prüfen Sie die aktuelle Liste Ihrer Plattform.' },
           { q: 'Welche Wechselrichter arbeiten heute mit Smart Metern, Wärmepumpen und Energiemanagementsystemen zusammen?', a: 'Außerhalb von Matter hängt das vom Ökosystem des Herstellers und seinen Schnittstellen ab. SMA gibt zum Beispiel an, kompatible Wärmepumpen in seine Heimenergielösung einzubinden. Fragen Sie jeden Hersteller, welche Zähler und Wärmepumpen unterstützt werden und ob es eine lokale API gibt.' },
+          { q: 'Wie nutze ich heute PV-Überschuss mit der Wärmepumpe, wenn Matter noch fehlt?', a: 'Prüfen Sie, ob Ihre Wärmepumpe das Label SG Ready des Bundesverbands Wärmepumpe (BWP) trägt. Es kennzeichnet Wärmepumpen, die über eine definierte Schnittstelle angesteuert werden können; laut BWP lässt sich diese auch nutzen, um möglichst viel Solarstrom selbst zu verbrauchen. SG Ready ist nicht Matter, und Ihr Energiemanager muss zur Schnittstelle Ihres Modells passen. Manche Systeme verwenden stattdessen EEBUS: Der Energie-Hub-Anbieter Hosenso sagte Ende 2025, Wärmepumpenhersteller in Deutschland bevorzugten noch andere Protokolle wie EEBUS. Modell in der BWP-Datenbank prüfen und den Anschluss vom Fachbetrieb ausführen lassen.' },
         ],
       },
       sources: {
@@ -381,6 +382,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Matter-Dokumentation von Home Assistant](https://www.home-assistant.io/integrations/matter/), [Alexa-Matter-Kategorien](https://developer.amazon.com/en-US/docs/alexa/smarthome/matter-support.html) und [Matter Alpha zu Homey](https://www.matteralpha.com/news/homey-matter-1-5-upgrade-ev-chargers-heat-pumps-solar) (englisch)',
           '[Matter-Testgeräte im Quellcode von Home Assistant](https://github.com/home-assistant/core/tree/dev/tests/components/matter/fixtures/nodes)',
           '[SMA Home Energy Solution](https://www.sma.de/sma-home-energy-solution)',
+          '[BWP: SG Ready-Label und Modelldatenbank](https://www.waermepumpe.de/normen-technik/sg-ready/) (abgerufen am 18. Dezember 2026)',
         ],
       },
       relatedReading: {
@@ -755,6 +757,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Matter 1.6でヒートポンプの自動化は楽になりますか？', a: '直接は変わりません。Matter 1.6のThermostat Suggestionsは、スマートホームのエコシステムからの提案を、サーモスタットがユーザーの好みと照らして判断する仕組みで、製品側の実装が必要です。' },
           { q: 'Matterのエネルギー機器に対応するスマートホーム基盤はどれですか？', a: '対応はさまざまです。HomeyはEV充電器、ヒートポンプ、太陽光パネルに対応したMatter 1.5認証を発表しました。Home Assistantはエネルギー機器として給湯器のブースト操作を文書化しています。AlexaのMatter対応カテゴリー一覧に太陽光、蓄電池、EV充電器はありません。お使いの基盤の最新一覧を確認してください。' },
           { q: 'スマートメーター、ヒートポンプ、エネルギー管理システムと今日連携できるインバーターは？', a: 'Matter以外では、メーカーのエコシステムとインターフェースによります。たとえばSMAは、対応ヒートポンプを自社の家庭向けエネルギーソリューションに組み込むと説明しています。対応するメーターとヒートポンプ、ローカルAPIの有無を各メーカーに確認してください。' },
+          { q: 'MatterとECHONET Liteはつながりますか？', a: 'ブリッジを作るための技術文書はありますが、太陽光や蓄電池の対応製品があるという意味ではありません。エコーネットコンソーシアムは2024年6月に「Matter ECHONET Liteブリッジ適用事例 第1版」を公開しており、適用例は照明とエアコンです。2025年3月の同団体の資料は、太陽光や蓄電池を含むMatter 1.4向けの第2版を2025年度上期に策定する予定としていましたが、2026年12月18日に規格書ページを確認した時点で掲載されていたのは第1版のみでした。日本の太陽光発電や蓄電池では、ECHONET Lite AIF認証を取得した機器とHEMSコントローラの組み合わせも確認してください。' },
+          { q: 'パナソニックのAiSEG3はMatterに対応しています。太陽光もMatterで操作できますか？', a: 'パナソニックが2025年10月に発表した内容は、2026年1月21日のバージョンアップで、Matter接続によりAiSEG3とスマートスピーカーを直接つなげられるようになるというものです。この発表には、Matterの太陽光や蓄電池のデバイスタイプに対応するとは書かれていません。AiSEG3と太陽光、蓄電池、エコキュートの連携条件は、同社の対応機器情報で確認してください。' },
         ],
       },
       sources: {
@@ -769,6 +773,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Home AssistantのMatterドキュメント](https://www.home-assistant.io/integrations/matter/)、[AlexaのMatterカテゴリー](https://developer.amazon.com/en-US/docs/alexa/smarthome/matter-support.html)、[Homeyに関するMatter Alpha](https://www.matteralpha.com/news/homey-matter-1-5-upgrade-ev-chargers-heat-pumps-solar)（英語）',
           '[Home AssistantのソースコードにあるMatterテスト用機器](https://github.com/home-assistant/core/tree/dev/tests/components/matter/fixtures/nodes)',
           '[SMA Home Energy Solution（英語）](https://www.sma.de/en/sma-home-energy-solution)',
+          '[エコーネットコンソーシアム：規格書・仕様書（Matter ECHONET Liteブリッジ適用事例）](https://echonet.jp/spec_g/)（2026年12月18日確認）と[2025年3月の連携技術検討の資料](https://echonet.jp/wp/wp-content/uploads/pdf/General/Download/2025_symposium/Symposium2025_6_Murakami.pdf)',
+          '[ECHONET Lite AIF認証製品の一覧](https://echonet.jp/product/aif/)（2026年12月18日確認）',
+          '[パナソニック：AiSEG3の2026年1月バージョンアップ](https://news.panasonic.com/jp/topics/206429)（2025年10月3日発表）',
         ],
       },
       relatedReading: {
@@ -1725,6 +1732,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Matter 1.6은 히트펌프 자동화를 쉽게 해주나요?', a: '직접적으로는 아닙니다. 1.6의 Thermostat Suggestions는 온도조절기가 스마트홈 생태계의 제안을 사용자 선호와 비교한 뒤 동작하게 하며, 제품이 구현해야 합니다.' },
           { q: '어떤 스마트홈 플랫폼이 Matter 에너지 기기를 지원하나요?', a: '플랫폼마다 다릅니다. Homey는 전기차 충전기, 히트펌프, 태양광 패널을 지원하는 Matter 1.5 인증을 발표했습니다. Home Assistant는 에너지 기기 중 온수기 부스트 동작을 문서화합니다. Alexa의 Matter 지원 범주 목록에는 태양광, 배터리, 충전기가 없습니다. 사용하는 플랫폼의 최신 목록을 확인하십시오.' },
           { q: '스마트 미터, 히트펌프, 에너지 관리 시스템과 지금 연동되는 인버터는 무엇인가요?', a: 'Matter 밖에서는 제조사 생태계와 인터페이스에 달려 있습니다. 예를 들어 SMA는 호환 히트펌프를 자사 가정용 에너지 솔루션에 연동한다고 밝힙니다. 지원하는 미터와 히트펌프, 로컬 API 유무를 제조사마다 확인하십시오.' },
+          { q: '삼성 SmartThings는 Matter 태양광·배터리·히트펌프 기기를 지원하나요?', a: '삼성전자는 2025년 4월 9일 글로벌 뉴스룸에서 SmartThings가 Matter 1.4 지원을 확대한다고 발표하면서 온수기, 히트펌프, 태양광 발전 기기, 배터리 저장장치를 포함한 에너지 관리 기기를 언급했습니다. 이는 플랫폼 쪽의 지원 발표이며, 해당 유형으로 인증되어 국내에서 판매되는 제품이 있다는 뜻은 아닙니다. 삼성 브랜드 난방 기기라도 Matter 히트펌프 기기 유형으로 인증되었는지는 모델별로 확인하고, 앱에서 어떤 값이 보이는지도 확인하십시오.' },
         ],
       },
       sources: {
@@ -1739,6 +1747,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Home Assistant Matter 문서](https://www.home-assistant.io/integrations/matter/), [Alexa Matter 범주](https://developer.amazon.com/en-US/docs/alexa/smarthome/matter-support.html), [Homey 관련 Matter Alpha](https://www.matteralpha.com/news/homey-matter-1-5-upgrade-ev-chargers-heat-pumps-solar) (영어)',
           '[Home Assistant 소스 코드의 Matter 테스트 기기](https://github.com/home-assistant/core/tree/dev/tests/components/matter/fixtures/nodes)',
           '[SMA Home Energy Solution (영어)](https://www.sma.de/en/sma-home-energy-solution)',
+          '[Samsung Newsroom: SmartThings 업데이트와 Matter 1.4 지원](https://news.samsung.com/global/samsung-announces-latest-smartthings-update) (2025년 4월 9일, 영어)',
         ],
       },
       relatedReading: {
