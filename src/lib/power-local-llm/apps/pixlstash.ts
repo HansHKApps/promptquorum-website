@@ -1,7 +1,8 @@
 // Local AI App Directory — PixlStash (layer: image library manager with local AI tagging, face and semantic search)
 // Added 2026-10-17 on Hans's request (link from localhosted.com; no maker contact). Facts verified on 2026-10-17 against
 // pixlstash.dev (home, install, features, ai, whatsnew, privacy pages) and the GitHub repo/Releases API
-// (pikselkroken/pixlstash). Not hands-on tested by PromptQuorum. The AI models are image tagging/captioning/embedding
+// (pikselkroken/pixlstash). Re-verified 2026-12-18 (v2.1.0, README, privacy policies, release notes).
+// Not hands-on tested by PromptQuorum. The AI models are image tagging/captioning/embedding
 // models (WD14, Florence-2, JoyCaption, OpenCLIP, InsightFace), not chat LLMs — hence the vision-ocr + local-search categories.
 
 import type { ToolRecord } from './types'
@@ -15,10 +16,10 @@ export const app: ToolRecord = {
   platforms: ['mac', 'win', 'linux'], // desktop app: Windows x64, macOS Apple Silicon only, Linux x86_64 (.AppImage/.deb); pip/Docker/source on all three
   worksWith: ['ComfyUI'], // two-way ComfyUI integration (site features + comfyui pages)
   engine: 'builtin', // ships and downloads its own models (PyTorch/ONNX backends chosen on first run)
-  license: 'GPL-3.0', // GitHub API license.spdx_id, 2026-10-17; the website does not state a licence
-  price: 'free', // no pricing on the site; GPL-3.0 source and free release downloads — verified 2026-10-17
+  license: 'GPL-3.0', // GitHub API license.spdx_id, 2026-12-18; pixlstash.dev says frontend MIT, backend GPLv3
+  price: 'free', // no pricing on the site; open source and free release downloads — verified 2026-12-18
   hardware: { ramGb: null, vramGb: null, cpuOnly: true }, // site publishes no RAM/VRAM figure; desktop app includes a CPU runtime ("every model works offline on first launch"); NVIDIA CUDA optional, AMD ROCm experimental
-  stars: 89, // github.com/pikselkroken/pixlstash, GitHub API 2026-10-17
+  stars: 167, // github.com/pikselkroken/pixlstash, GitHub API 2026-12-18
   addedDate: '2026-10-17',
   status: 'listed',
   uses: ['image'],
@@ -28,7 +29,7 @@ export const app: ToolRecord = {
     web: 'https://pixlstash.dev/',
   },
   installEffort: 'installer',
-  installEvidence: 'GitHub Releases v1.11.5 (2026-10-08) assets PixlStash-desktop-1.11.5-win-x64.exe, -mac-arm64.dmg, -linux-x86_64.AppImage, -linux-amd64.deb; linked from pixlstash.dev/install.html — checked 2026-10-17',
+  installEvidence: 'GitHub Releases v2.1.0 (2026-12-17) assets PixlStash-desktop-2.1.0-win-x64.exe, -mac-arm64.dmg, -linux-x86_64.AppImage, -linux-amd64.deb; linked from pixlstash.dev/install.html — checked 2026-12-18',
   tagline: {
     en: 'Self-hosted image library manager with local AI tagging, captioning, face and semantic search, and ComfyUI integration',
     de: 'Selbst gehosteter Bildbibliotheks-Manager mit lokaler KI-Verschlagwortung, Beschriftung, Gesichts- und semantischer Suche und ComfyUI-Anbindung',
@@ -42,13 +43,13 @@ export const app: ToolRecord = {
   },
   reviewSlug: 'pixlstash-review', // dedicated PromptQuorum review
   pqReview: {
-    date: '2026-10-17', // v1.11.5 = latest stable GitHub release on that date (published 2026-10-08); v1.12.0 release candidates exist but are pre-releases
-    version: '1.11.5',
+    date: '2026-12-18', // v2.1.0 = latest stable GitHub release on that date (published 2026-12-17)
+    version: '2.1.0',
     versionSourceUrl: 'https://github.com/pikselkroken/pixlstash/releases/latest',
   },
   // Comparison attributes: each value taken from the project's own site/README on 2026-10-17; a missing key = not stated there, never false.
-  compare: { apiServer: true }, // repo description: "serve data to other tools (like ComfyUI) with a REST API"; the site documents only per-library API tokens
-  lastVerifiedDate: '2026-10-17',
-  lastUpstreamUpdate: '2026-10-17', // GitHub API pushed_at 2026-10-17; newest tags are v1.12.0rc2 (2026-10-16, pre-release) and stable v1.11.5 (2026-10-08), read 2026-10-17
+  compare: { apiServer: true, ocr: true }, // README 2026-12-18: "A REST API"; "Text in documents, receipts and screenshots is read too" (Florence-2 per pixlstash.dev/ai.html)
+  lastVerifiedDate: '2026-12-18',
+  lastUpstreamUpdate: '2026-12-18', // GitHub API pushed_at 2026-12-18; newest stable release v2.1.0 (2026-12-17), read 2026-12-18
   lastUpstreamUpdateSource: 'https://github.com/pikselkroken/pixlstash',
 }
