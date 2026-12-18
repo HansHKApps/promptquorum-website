@@ -51,6 +51,22 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "deepseek-r1-vs-distills-explained-2026",
+        "title": "DeepSeek-R1 vs Distills 2026: What You Actually Lose",
+        "url": "/power-local-llm/deepseek-r1-vs-distills-explained-2026",
+        "dateModified": "2026-12-18",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "gpt-researcher-review",
+        "title": "GPT Researcher Review: Research Reports with a Local LLM",
+        "url": "/power-local-llm/gpt-researcher-review",
+        "dateModified": "2026-12-18",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "home-assistant-assist-review",
         "title": "Home Assistant Assist Review: Local Voice Control and LLM Agents",
         "url": "/power-local-llm/home-assistant-assist-review",
@@ -64,25 +80,9 @@
         "url": "/power-local-llm/home-generative-agent-review",
         "dateModified": "2026-12-18",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "llama-cpp-explained",
-        "title": "llama.cpp: What It Is, How to Install, First Command",
-        "url": "/power-local-llm/llama-cpp-explained",
-        "dateModified": "2026-12-18",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "llm-vision-review",
-        "title": "LLM Vision Review: Camera Analysis for Home Assistant With Vision LLMs",
-        "url": "/power-local-llm/llm-vision-review",
-        "dateModified": "2026-12-18",
-        "tier": "about"
       }
     ],
-    "totalCount": 424,
+    "totalCount": 425,
     "capped": true
   },
   "llama.cpp": {
@@ -254,7 +254,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 119,
+    "totalCount": 120,
     "capped": true
   },
   "LocalAI": {
@@ -948,7 +948,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 209,
+    "totalCount": 210,
     "capped": true
   },
   "Atomic Chat": {
@@ -4420,7 +4420,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 43,
+    "totalCount": 44,
     "capped": true
   },
   "CrewAI": {
@@ -12719,6 +12719,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "gpt-researcher-review",
+        "title": "GPT Researcher Review: Research Reports with a Local LLM",
+        "url": "/power-local-llm/gpt-researcher-review",
+        "dateModified": "2026-12-18",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "msty-review",
         "title": "Msty Review: Local + Cloud Chat in One Desktop App",
         "url": "/power-local-llm/msty-review",
@@ -12748,17 +12756,9 @@
         "url": "/power-local-llm/off-grid-ai-review",
         "dateModified": "2026-12-04",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "blorple-review",
-        "title": "Blorple Review (formerly PocketLLM Lite): Local-First AI Chat App for Android",
-        "url": "/power-local-llm/blorple-review",
-        "dateModified": "2026-12-02",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 11,
+    "totalCount": 12,
     "capped": true
   },
   "Linkwarden": {
@@ -17675,6 +17675,20 @@
       }
     ],
     "totalCount": 2,
+    "capped": false
+  },
+  "GPT Researcher": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "gpt-researcher-review",
+        "title": "GPT Researcher Review: Research Reports with a Local LLM",
+        "url": "/power-local-llm/gpt-researcher-review",
+        "dateModified": "2026-12-18",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
     "capped": false
   },
   "Fish Speech": {

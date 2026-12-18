@@ -2059,6 +2059,11 @@
     "urlSlug": "llm-radar-review",
     "url": "/power-local-llm/llm-radar-review"
   },
+  "gpt-researcher": {
+    "cluster": "power-local-llm",
+    "urlSlug": "gpt-researcher-review",
+    "url": "/power-local-llm/gpt-researcher-review"
+  },
   "fish-speech": {
     "cluster": "power-local-llm",
     "urlSlug": "fish-speech-review",
