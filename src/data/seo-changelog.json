@@ -110913,5 +110913,159 @@
       "period": "28d"
     },
     "deployedAt": null
+  },
+  {
+    "id": "ca6e6c35-27cb-404d-aa94-dceaf8d13543",
+    "slug": "/power-local-llm/openclient-review",
+    "date": "2026-12-18T16:13:40.967Z",
+    "fields": [
+      {
+        "field": "en.title",
+        "old": "OpenClient Review: Free Apple Chat App for Ollama and LiteLLM",
+        "new": "OpenClient Review: Free Open-Source Chat App for iPhone and Mac"
+      },
+      {
+        "field": "en.seoTitle",
+        "old": "OpenClient Review: Free Chat App for Ollama and LiteLLM",
+        "new": "OpenClient Review: Open-Source iOS Chat App for Ollama"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "OpenClient review: a free, AGPL-licensed iPhone, iPad and Mac chat app for your own Ollama, LiteLLM or OpenAI-compatible server. Features, privacy, limits.",
+        "new": "OpenClient review: a free, open-source iPhone, iPad and Mac chat app for on-device models or your own Ollama or LM Studio server. Privacy and limits."
+      },
+      {
+        "field": "de.title",
+        "old": "OpenClient-Rezension: Kostenlose Apple-Chat-App für Ollama und LiteLLM",
+        "new": "OpenClient-Rezension: kostenlose Open-Source-Chat-App für iPhone und Mac"
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "OpenClient-Rezension: Chat-App für Ollama und LiteLLM",
+        "new": "OpenClient-Rezension: Open-Source-Chat für iOS und Ollama"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "OpenClient-Rezension: kostenlose AGPL-Chat-App für iPhone, iPad und Mac, die Ihren eigenen Ollama-, LiteLLM- oder OpenAI-kompatiblen Server nutzt.",
+        "new": "OpenClient-Rezension: kostenlose Open-Source-Chat-App für iPhone, iPad und Mac, mit Modellen auf dem Gerät oder eigenem Ollama- oder LM-Studio-Server."
+      },
+      {
+        "field": "es.title",
+        "old": "Análisis de OpenClient: app de chat gratuita de Apple para Ollama y LiteLLM",
+        "new": "Análisis de OpenClient: app de chat open source para iPhone y Mac"
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "Análisis de OpenClient: chat para Ollama y LiteLLM",
+        "new": "Análisis de OpenClient: chat open source para iOS y Ollama"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Análisis de OpenClient: app de chat gratuita con licencia AGPL para iPhone, iPad y Mac que usa tu propio servidor Ollama, LiteLLM o compatible con OpenAI.",
+        "new": "OpenClient: app de chat gratuita y de código abierto para iPhone, iPad y Mac, con modelos en el dispositivo o tu servidor Ollama o LM Studio."
+      },
+      {
+        "field": "fr.title",
+        "old": "Avis OpenClient : appli de chat Apple gratuite pour Ollama et LiteLLM",
+        "new": "Avis OpenClient : chat open source gratuit pour iPhone et Mac"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Avis OpenClient : chat gratuit pour Ollama et LiteLLM",
+        "new": "Avis OpenClient : chat open source pour iOS et Ollama"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Avis OpenClient : appli de chat gratuite sous licence AGPL pour iPhone, iPad et Mac, qui utilise votre serveur Ollama, LiteLLM ou compatible OpenAI.",
+        "new": "OpenClient : app de chat gratuite et open source pour iPhone, iPad et Mac, avec modèles sur l’appareil ou votre serveur Ollama ou LM Studio."
+      },
+      {
+        "field": "ja.title",
+        "old": "OpenClientレビュー:OllamaとLiteLLM向けの無料Appleチャットアプリ",
+        "new": "OpenClientレビュー：iPhoneとMacの無料オープンソースチャットアプリ"
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "OpenClientレビュー:Ollama・LiteLLM対応",
+        "new": "OpenClientレビュー：iOS向けOSSチャット"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "OpenClientレビュー:自分のOllama・LiteLLM・OpenAI互換サーバーにつなぐ、AGPLライセンスの無料iPhone/iPad/Mac用チャットアプリ。機能、プライバシー、制限。",
+        "new": "OpenClientレビュー：端末上のモデルでも、自分のOllamaやLM Studioサーバーでも使える無料のiPhone・iPad・Mac用OSSチャットアプリ。"
+      },
+      {
+        "field": "pt.title",
+        "old": "Análise do OpenClient: app de chat gratuito da Apple para Ollama e LiteLLM",
+        "new": "Análise do OpenClient: app de chat open source para iPhone e Mac"
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "Análise do OpenClient: chat para Ollama e LiteLLM",
+        "new": "Análise do OpenClient: chat open source para iOS e Ollama"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Análise do OpenClient: app de chat gratuito sob licença AGPL para iPhone, iPad e Mac que usa o seu servidor Ollama, LiteLLM ou compatível com OpenAI.",
+        "new": "OpenClient: app de chat grátis e de código aberto para iPhone, iPad e Mac, com modelos no aparelho ou no seu servidor Ollama ou LM Studio. Veja limites."
+      },
+      {
+        "field": "ar.title",
+        "old": "مراجعة OpenClient: تطبيق دردشة مجاني من Apple لـ Ollama وLiteLLM",
+        "new": "مراجعة OpenClient: تطبيق دردشة مجاني ومفتوح المصدر لـ iPhone وأجهزة Mac"
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "مراجعة OpenClient: دردشة مجانية لـ Ollama وLiteLLM",
+        "new": "مراجعة OpenClient: دردشة مفتوحة المصدر لـ iOS وOllama"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "مراجعة OpenClient: تطبيق دردشة مجاني بترخيص AGPL لأجهزة iPhone وiPad وMac يستخدم خادم Ollama أو LiteLLM أو خادمًا متوافقًا مع OpenAI تديره بنفسك.",
+        "new": "مراجعة OpenClient: تطبيق دردشة مجاني ومفتوح المصدر لـ iPhone وiPad وMac بنماذج على الجهاز أو عبر خادم Ollama أو LM Studio الخاص بك."
+      },
+      {
+        "field": "zh.title",
+        "old": "OpenClient 评测：适用于 Ollama 和 LiteLLM 的免费 Apple 聊天应用",
+        "new": "OpenClient 评测：iPhone 和 Mac 上的免费开源聊天应用"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "OpenClient评测：Ollama与LiteLLM聊天应用",
+        "new": "OpenClient 评测：iOS 开源聊天应用"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "OpenClient 评测：采用 AGPL 许可证的免费 iPhone、iPad 和 Mac 聊天应用，连接你自己的 Ollama、LiteLLM 或兼容 OpenAI 的服务器。功能、隐私与局限。",
+        "new": "OpenClient 评测：免费开源的 iPhone、iPad、Mac 聊天应用，可用设备端模型，或连接你自己的 Ollama、LM Studio 服务器。了解隐私与局限。"
+      },
+      {
+        "field": "ko.title",
+        "old": "OpenClient 리뷰: Ollama·LiteLLM용 무료 Apple 채팅 앱",
+        "new": "OpenClient 리뷰: iPhone과 Mac용 무료 오픈소스 채팅 앱"
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "OpenClient 리뷰: Ollama·LiteLLM용 무료 채팅 앱",
+        "new": "OpenClient 리뷰: iOS용 오픈소스 Ollama 채팅 앱"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "OpenClient 리뷰: 직접 운영하는 Ollama, LiteLLM, OpenAI 호환 서버에 연결하는 AGPL 라이선스 무료 iPhone·iPad·Mac 채팅 앱. 기능, 개인정보, 한계.",
+        "new": "OpenClient 리뷰: 기기 내 모델이나 직접 운영하는 Ollama·LM Studio 서버를 쓰는 iPhone·iPad·Mac용 무료 오픈소스 채팅 앱. 개인정보와 한계 정리."
+      }
+    ],
+    "reason": "full refresh: v1.8.0 runs on-device models, LM Studio, privacy and prices",
+    "queries": [
+      "openclient, openclient github"
+    ],
+    "baseline": {
+      "position": 9.56,
+      "impressions": 435,
+      "clicks": 6,
+      "ctr": 0.013793103448275862,
+      "period": "28d"
+    },
+    "deployedAt": null
   }
 ]
