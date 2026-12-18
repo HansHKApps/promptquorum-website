@@ -389,16 +389,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "sources",
         "title": "Sources",
         "items": [
-          "[LLM Vision website](https://llmvision.org) — features, providers, privacy and install notes, accessed 18 December 2026.",
-          "[Glimpse-v1 page](https://llmvision.org/glimpse/) — model description and availability, accessed 18 December 2026.",
-          "[LLM Vision on GitHub](https://github.com/valentinfrlch/ha-llmvision) — README, licence, manifest and commits, accessed 18 December 2026.",
-          "[GitHub release v1.7.2](https://github.com/valentinfrlch/ha-llmvision/releases/tag/v1.7.2) — release of 3 September 2026, accessed 18 December 2026.",
-          "[Privacy policy](https://github.com/valentinfrlch/ha-llmvision/blob/main/PRIVACY.md) — telemetry and data handling, effective 15 February 2026, accessed 18 December 2026.",
-          "[LLM Vision documentation](https://llm-vision.gitbook.io/getting-started) — blueprint, providers, settings and model recommendations, accessed 18 December 2026.",
-          "[Glimpse-v1 model card](https://huggingface.co/llmvision/glimpse-v1) — licence, intended use and limitations, accessed 18 December 2026.",
-          "[Glimpse-v1 in the Ollama library](https://ollama.com/llmvision/glimpse-v1) — download sizes and known limitations, accessed 18 December 2026.",
-          "[GitHub pre-release v1.7.3-beta.1](https://github.com/valentinfrlch/ha-llmvision/releases/tag/v1.7.3-beta.1) — pre-release of 6 November 2026, accessed 18 December 2026.",
-          "[Frigate documentation: review summaries](https://docs.frigate.video/configuration/genai/genai_review/) and [Frigate on GitHub](https://github.com/blakeblackshear/frigate) — built-in generative AI and MIT licence, accessed 18 December 2026."
+          "[LLM Vision website](https://llmvision.org) — features, providers, privacy and install notes.",
+          "[Glimpse-v1 page](https://llmvision.org/glimpse/) — model description and availability.",
+          "[LLM Vision on GitHub](https://github.com/valentinfrlch/ha-llmvision) — README, licence, manifest and commits.",
+          "[GitHub release v1.7.2](https://github.com/valentinfrlch/ha-llmvision/releases/tag/v1.7.2) — release of 3 September 2026.",
+          "[Privacy policy](https://github.com/valentinfrlch/ha-llmvision/blob/main/PRIVACY.md) — telemetry and data handling, effective 15 February 2026.",
+          "[LLM Vision documentation](https://llm-vision.gitbook.io/getting-started) — blueprint, providers, settings and model recommendations.",
+          "[Glimpse-v1 model card](https://huggingface.co/llmvision/glimpse-v1) — licence, intended use and limitations.",
+          "[Glimpse-v1 in the Ollama library](https://ollama.com/llmvision/glimpse-v1) — download sizes and known limitations.",
+          "[GitHub pre-release v1.7.3-beta.1](https://github.com/valentinfrlch/ha-llmvision/releases/tag/v1.7.3-beta.1) — pre-release of 6 November 2026.",
+          "[Frigate documentation: review summaries](https://docs.frigate.video/configuration/genai/genai_review/) and [Frigate on GitHub](https://github.com/blakeblackshear/frigate) — built-in generative AI and MIT licence."
         ]
       },
       "relatedReading": {
@@ -867,16 +867,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "sources",
         "title": "Quellen",
         "items": [
-          "[Website von LLM Vision](https://llmvision.org) — Funktionen, Anbieter, Datenschutz und Installationshinweise, geprüft am 18. Dezember 2026.",
-          "[Seite zu Glimpse-v1](https://llmvision.org/glimpse/) — Modellbeschreibung und Verfügbarkeit, geprüft am 18. Dezember 2026.",
-          "[LLM Vision auf GitHub](https://github.com/valentinfrlch/ha-llmvision) — README, Lizenz, Manifest und Commits, geprüft am 18. Dezember 2026.",
-          "[GitHub-Release v1.7.2](https://github.com/valentinfrlch/ha-llmvision/releases/tag/v1.7.2) — Release vom 3. September 2026, geprüft am 18. Dezember 2026.",
-          "[Datenschutzerklärung](https://github.com/valentinfrlch/ha-llmvision/blob/main/PRIVACY.md) — Telemetrie und Datenverarbeitung, gültig ab 15. Februar 2026, geprüft am 18. Dezember 2026.",
-          "[Dokumentation zu LLM Vision](https://llm-vision.gitbook.io/getting-started) — Blueprint, Anbieter, Einstellungen und Modellempfehlungen, geprüft am 18. Dezember 2026.",
-          "[Modellkarte Glimpse-v1](https://huggingface.co/llmvision/glimpse-v1) — Lizenz, Einsatzzweck und Grenzen, geprüft am 18. Dezember 2026.",
-          "[Glimpse-v1 in der Ollama Library](https://ollama.com/llmvision/glimpse-v1) — Downloadgrößen und bekannte Grenzen, geprüft am 18. Dezember 2026.",
-          "[GitHub-Vorabversion v1.7.3-beta.1](https://github.com/valentinfrlch/ha-llmvision/releases/tag/v1.7.3-beta.1) — Vorabversion vom 6. November 2026, geprüft am 18. Dezember 2026.",
-          "[Frigate-Dokumentation: Review Summaries](https://docs.frigate.video/configuration/genai/genai_review/) und [Frigate auf GitHub](https://github.com/blakeblackshear/frigate) — integrierte generative KI und MIT-Lizenz, geprüft am 18. Dezember 2026."
+          "[Website von LLM Vision](https://llmvision.org) — Funktionen, Anbieter, Datenschutz und Installationshinweise.",
+          "[Seite zu Glimpse-v1](https://llmvision.org/glimpse/) — Modellbeschreibung und Verfügbarkeit.",
+          "[LLM Vision auf GitHub](https://github.com/valentinfrlch/ha-llmvision) — README, Lizenz, Manifest und Commits.",
+          "[GitHub-Release v1.7.2](https://github.com/valentinfrlch/ha-llmvision/releases/tag/v1.7.2) — Release vom 3. September 2026.",
+          "[Datenschutzerklärung](https://github.com/valentinfrlch/ha-llmvision/blob/main/PRIVACY.md) — Telemetrie und Datenverarbeitung, gültig ab 15. Februar 2026.",
+          "[Dokumentation zu LLM Vision](https://llm-vision.gitbook.io/getting-started) — Blueprint, Anbieter, Einstellungen und Modellempfehlungen.",
+          "[Modellkarte Glimpse-v1](https://huggingface.co/llmvision/glimpse-v1) — Lizenz, Einsatzzweck und Grenzen.",
+          "[Glimpse-v1 in der Ollama Library](https://ollama.com/llmvision/glimpse-v1) — Downloadgrößen und bekannte Grenzen.",
+          "[GitHub-Vorabversion v1.7.3-beta.1](https://github.com/valentinfrlch/ha-llmvision/releases/tag/v1.7.3-beta.1) — Vorabversion vom 6. November 2026.",
+          "[Frigate-Dokumentation: Review Summaries](https://docs.frigate.video/configuration/genai/genai_review/) und [Frigate auf GitHub](https://github.com/blakeblackshear/frigate) — integrierte generative KI und MIT-Lizenz."
         ]
       },
       "relatedReading": {
@@ -1273,16 +1273,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "sources",
         "title": "Fuentes",
         "items": [
-          "[Sitio web de LLM Vision](https://llmvision.org) — funciones, proveedores, privacidad y notas de instalación, consultado el 18 de diciembre de 2026.",
-          "[Página de Glimpse-v1](https://llmvision.org/glimpse/) — descripción del modelo y disponibilidad, consultada el 18 de diciembre de 2026.",
-          "[LLM Vision en GitHub](https://github.com/valentinfrlch/ha-llmvision) — README, licencia, manifiesto y commits, consultados el 18 de diciembre de 2026.",
-          "[Versión v1.7.2 en GitHub](https://github.com/valentinfrlch/ha-llmvision/releases/tag/v1.7.2) — versión del 3 de septiembre de 2026, consultada el 18 de diciembre de 2026.",
-          "[Política de privacidad](https://github.com/valentinfrlch/ha-llmvision/blob/main/PRIVACY.md) — telemetría y tratamiento de datos, vigente desde el 15 de febrero de 2026, consultada el 18 de diciembre de 2026.",
-          "[Documentación de LLM Vision](https://llm-vision.gitbook.io/getting-started) — blueprint, proveedores, ajustes y modelos recomendados, consultada el 18 de diciembre de 2026.",
-          "[Ficha del modelo Glimpse-v1](https://huggingface.co/llmvision/glimpse-v1) — licencia, uso previsto y limitaciones, consultada el 18 de diciembre de 2026.",
-          "[Glimpse-v1 en la biblioteca de Ollama](https://ollama.com/llmvision/glimpse-v1) — tamaños de descarga y limitaciones conocidas, consultada el 18 de diciembre de 2026.",
-          "[Versión preliminar v1.7.3-beta.1 en GitHub](https://github.com/valentinfrlch/ha-llmvision/releases/tag/v1.7.3-beta.1) — versión preliminar del 6 de noviembre de 2026, consultada el 18 de diciembre de 2026.",
-          "[Documentación de Frigate: review summaries](https://docs.frigate.video/configuration/genai/genai_review/) y [Frigate en GitHub](https://github.com/blakeblackshear/frigate) — IA generativa integrada y licencia MIT, consultadas el 18 de diciembre de 2026."
+          "[Sitio web de LLM Vision](https://llmvision.org) — funciones, proveedores, privacidad y notas de instalación.",
+          "[Página de Glimpse-v1](https://llmvision.org/glimpse/) — descripción del modelo y disponibilidad.",
+          "[LLM Vision en GitHub](https://github.com/valentinfrlch/ha-llmvision) — README, licencia, manifiesto y commits.",
+          "[Versión v1.7.2 en GitHub](https://github.com/valentinfrlch/ha-llmvision/releases/tag/v1.7.2) — versión del 3 de septiembre de 2026.",
+          "[Política de privacidad](https://github.com/valentinfrlch/ha-llmvision/blob/main/PRIVACY.md) — telemetría y tratamiento de datos, vigente desde el 15 de febrero de 2026.",
+          "[Documentación de LLM Vision](https://llm-vision.gitbook.io/getting-started) — blueprint, proveedores, ajustes y modelos recomendados.",
+          "[Ficha del modelo Glimpse-v1](https://huggingface.co/llmvision/glimpse-v1) — licencia, uso previsto y limitaciones.",
+          "[Glimpse-v1 en la biblioteca de Ollama](https://ollama.com/llmvision/glimpse-v1) — tamaños de descarga y limitaciones conocidas.",
+          "[Versión preliminar v1.7.3-beta.1 en GitHub](https://github.com/valentinfrlch/ha-llmvision/releases/tag/v1.7.3-beta.1) — versión preliminar del 6 de noviembre de 2026.",
+          "[Documentación de Frigate: review summaries](https://docs.frigate.video/configuration/genai/genai_review/) y [Frigate en GitHub](https://github.com/blakeblackshear/frigate) — IA generativa integrada y licencia MIT."
         ]
       },
       "relatedReading": {
@@ -1679,16 +1679,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "sources",
         "title": "Sources",
         "items": [
-          "[Site web de LLM Vision](https://llmvision.org) — fonctions, fournisseurs, confidentialité et notes d’installation, consulté le 18 décembre 2026.",
-          "[Page de Glimpse-v1](https://llmvision.org/glimpse/) — description du modèle et disponibilité, consultée le 18 décembre 2026.",
-          "[LLM Vision sur GitHub](https://github.com/valentinfrlch/ha-llmvision) — README, licence, manifeste et commits, consultés le 18 décembre 2026.",
-          "[Version GitHub v1.7.2](https://github.com/valentinfrlch/ha-llmvision/releases/tag/v1.7.2) — version du 3 septembre 2026, consultée le 18 décembre 2026.",
-          "[Politique de confidentialité](https://github.com/valentinfrlch/ha-llmvision/blob/main/PRIVACY.md) — télémétrie et traitement des données, en vigueur depuis le 15 février 2026, consultée le 18 décembre 2026.",
-          "[Documentation de LLM Vision](https://llm-vision.gitbook.io/getting-started) — blueprint, fournisseurs, réglages et modèles recommandés, consultée le 18 décembre 2026.",
-          "[Fiche modèle de Glimpse-v1](https://huggingface.co/llmvision/glimpse-v1) — licence, usage prévu et limites, consultée le 18 décembre 2026.",
-          "[Glimpse-v1 dans la bibliothèque Ollama](https://ollama.com/llmvision/glimpse-v1) — tailles de téléchargement et limites connues, consultée le 18 décembre 2026.",
-          "[Préversion GitHub v1.7.3-beta.1](https://github.com/valentinfrlch/ha-llmvision/releases/tag/v1.7.3-beta.1) — préversion du 6 novembre 2026, consultée le 18 décembre 2026.",
-          "[Documentation Frigate : review summaries](https://docs.frigate.video/configuration/genai/genai_review/) et [Frigate sur GitHub](https://github.com/blakeblackshear/frigate) — IA générative intégrée et licence MIT, consultées le 18 décembre 2026."
+          "[Site web de LLM Vision](https://llmvision.org) — fonctions, fournisseurs, confidentialité et notes d’installation.",
+          "[Page de Glimpse-v1](https://llmvision.org/glimpse/) — description du modèle et disponibilité.",
+          "[LLM Vision sur GitHub](https://github.com/valentinfrlch/ha-llmvision) — README, licence, manifeste et commits.",
+          "[Version GitHub v1.7.2](https://github.com/valentinfrlch/ha-llmvision/releases/tag/v1.7.2) — version du 3 septembre 2026.",
+          "[Politique de confidentialité](https://github.com/valentinfrlch/ha-llmvision/blob/main/PRIVACY.md) — télémétrie et traitement des données, en vigueur depuis le 15 février 2026.",
+          "[Documentation de LLM Vision](https://llm-vision.gitbook.io/getting-started) — blueprint, fournisseurs, réglages et modèles recommandés.",
+          "[Fiche modèle de Glimpse-v1](https://huggingface.co/llmvision/glimpse-v1) — licence, usage prévu et limites.",
+          "[Glimpse-v1 dans la bibliothèque Ollama](https://ollama.com/llmvision/glimpse-v1) — tailles de téléchargement et limites connues.",
+          "[Préversion GitHub v1.7.3-beta.1](https://github.com/valentinfrlch/ha-llmvision/releases/tag/v1.7.3-beta.1) — préversion du 6 novembre 2026.",
+          "[Documentation Frigate : review summaries](https://docs.frigate.video/configuration/genai/genai_review/) et [Frigate sur GitHub](https://github.com/blakeblackshear/frigate) — IA générative intégrée et licence MIT."
         ]
       },
       "relatedReading": {
@@ -2085,16 +2085,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "sources",
         "title": "出典",
         "items": [
-          "[LLM Visionの公式サイト](https://llmvision.org) — 機能、プロバイダー、プライバシー、インストールの案内。2026年12月18日確認。",
-          "[Glimpse-v1のページ](https://llmvision.org/glimpse/) — モデルの説明と提供状況。2026年12月18日確認。",
-          "[GitHubのLLM Vision](https://github.com/valentinfrlch/ha-llmvision) — README、ライセンス、マニフェスト、コミット。2026年12月18日確認。",
-          "[GitHubリリースv1.7.2](https://github.com/valentinfrlch/ha-llmvision/releases/tag/v1.7.2) — 2026年9月3日のリリース。2026年12月18日確認。",
-          "[プライバシーポリシー](https://github.com/valentinfrlch/ha-llmvision/blob/main/PRIVACY.md) — テレメトリとデータの扱い。2026年2月15日施行、2026年12月18日確認。",
-          "[LLM Visionのドキュメント](https://llm-vision.gitbook.io/getting-started) — ブループリント、プロバイダー、設定、推奨モデル。2026年12月18日確認。",
-          "[Glimpse-v1のモデルカード](https://huggingface.co/llmvision/glimpse-v1) — ライセンス、想定用途、制限事項。2026年12月18日確認。",
-          "[OllamaライブラリのGlimpse-v1](https://ollama.com/llmvision/glimpse-v1) — ダウンロードサイズと既知の制限。2026年12月18日確認。",
-          "[GitHubプレリリースv1.7.3-beta.1](https://github.com/valentinfrlch/ha-llmvision/releases/tag/v1.7.3-beta.1) — 2026年11月6日のプレリリース。2026年12月18日確認。",
-          "[Frigateドキュメント：review summaries](https://docs.frigate.video/configuration/genai/genai_review/)と[GitHubのFrigate](https://github.com/blakeblackshear/frigate) — 内蔵の生成AIとMITライセンス。2026年12月18日確認。"
+          "[LLM Visionの公式サイト](https://llmvision.org) — 機能、プロバイダー、プライバシー、インストールの案内。",
+          "[Glimpse-v1のページ](https://llmvision.org/glimpse/) — モデルの説明と提供状況。",
+          "[GitHubのLLM Vision](https://github.com/valentinfrlch/ha-llmvision) — README、ライセンス、マニフェスト、コミット。",
+          "[GitHubリリースv1.7.2](https://github.com/valentinfrlch/ha-llmvision/releases/tag/v1.7.2) — 2026年9月3日のリリース。",
+          "[プライバシーポリシー](https://github.com/valentinfrlch/ha-llmvision/blob/main/PRIVACY.md) — テレメトリとデータの扱い。2026年2月15日施行。",
+          "[LLM Visionのドキュメント](https://llm-vision.gitbook.io/getting-started) — ブループリント、プロバイダー、設定、推奨モデル。",
+          "[Glimpse-v1のモデルカード](https://huggingface.co/llmvision/glimpse-v1) — ライセンス、想定用途、制限事項。",
+          "[OllamaライブラリのGlimpse-v1](https://ollama.com/llmvision/glimpse-v1) — ダウンロードサイズと既知の制限。",
+          "[GitHubプレリリースv1.7.3-beta.1](https://github.com/valentinfrlch/ha-llmvision/releases/tag/v1.7.3-beta.1) — 2026年11月6日のプレリリース。",
+          "[Frigateドキュメント：review summaries](https://docs.frigate.video/configuration/genai/genai_review/)と[GitHubのFrigate](https://github.com/blakeblackshear/frigate) — 内蔵の生成AIとMITライセンス。"
         ]
       },
       "relatedReading": {
@@ -2491,16 +2491,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "sources",
         "title": "Fontes",
         "items": [
-          "[Site do LLM Vision](https://llmvision.org) — recursos, provedores, privacidade e notas de instalação, consultado em 18 de dezembro de 2026.",
-          "[Página do Glimpse-v1](https://llmvision.org/glimpse/) — descrição do modelo e disponibilidade, consultada em 18 de dezembro de 2026.",
-          "[LLM Vision no GitHub](https://github.com/valentinfrlch/ha-llmvision) — README, licença, manifesto e commits, consultados em 18 de dezembro de 2026.",
-          "[Versão v1.7.2 no GitHub](https://github.com/valentinfrlch/ha-llmvision/releases/tag/v1.7.2) — versão de 3 de setembro de 2026, consultada em 18 de dezembro de 2026.",
-          "[Política de privacidade](https://github.com/valentinfrlch/ha-llmvision/blob/main/PRIVACY.md) — telemetria e tratamento de dados, em vigor desde 15 de fevereiro de 2026, consultada em 18 de dezembro de 2026.",
-          "[Documentação do LLM Vision](https://llm-vision.gitbook.io/getting-started) — blueprint, provedores, configurações e modelos recomendados, consultada em 18 de dezembro de 2026.",
-          "[Cartão do modelo Glimpse-v1](https://huggingface.co/llmvision/glimpse-v1) — licença, uso previsto e limitações, consultado em 18 de dezembro de 2026.",
-          "[Glimpse-v1 na biblioteca do Ollama](https://ollama.com/llmvision/glimpse-v1) — tamanhos de download e limitações conhecidas, consultada em 18 de dezembro de 2026.",
-          "[Pré-versão v1.7.3-beta.1 no GitHub](https://github.com/valentinfrlch/ha-llmvision/releases/tag/v1.7.3-beta.1) — pré-versão de 6 de novembro de 2026, consultada em 18 de dezembro de 2026.",
-          "[Documentação do Frigate: review summaries](https://docs.frigate.video/configuration/genai/genai_review/) e [Frigate no GitHub](https://github.com/blakeblackshear/frigate) — IA generativa integrada e licença MIT, consultadas em 18 de dezembro de 2026."
+          "[Site do LLM Vision](https://llmvision.org) — recursos, provedores, privacidade e notas de instalação.",
+          "[Página do Glimpse-v1](https://llmvision.org/glimpse/) — descrição do modelo e disponibilidade.",
+          "[LLM Vision no GitHub](https://github.com/valentinfrlch/ha-llmvision) — README, licença, manifesto e commits.",
+          "[Versão v1.7.2 no GitHub](https://github.com/valentinfrlch/ha-llmvision/releases/tag/v1.7.2) — versão de 3 de setembro de 2026.",
+          "[Política de privacidade](https://github.com/valentinfrlch/ha-llmvision/blob/main/PRIVACY.md) — telemetria e tratamento de dados, em vigor desde 15 de fevereiro de 2026.",
+          "[Documentação do LLM Vision](https://llm-vision.gitbook.io/getting-started) — blueprint, provedores, configurações e modelos recomendados.",
+          "[Cartão do modelo Glimpse-v1](https://huggingface.co/llmvision/glimpse-v1) — licença, uso previsto e limitações.",
+          "[Glimpse-v1 na biblioteca do Ollama](https://ollama.com/llmvision/glimpse-v1) — tamanhos de download e limitações conhecidas.",
+          "[Pré-versão v1.7.3-beta.1 no GitHub](https://github.com/valentinfrlch/ha-llmvision/releases/tag/v1.7.3-beta.1) — pré-versão de 6 de novembro de 2026.",
+          "[Documentação do Frigate: review summaries](https://docs.frigate.video/configuration/genai/genai_review/) e [Frigate no GitHub](https://github.com/blakeblackshear/frigate) — IA generativa integrada e licença MIT."
         ]
       },
       "relatedReading": {
@@ -2897,16 +2897,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "sources",
         "title": "المصادر",
         "items": [
-          "[موقع LLM Vision](https://llmvision.org) — الميزات والمزوّدون والخصوصية وملاحظات التثبيت، جرى الاطلاع عليه في 18 ديسمبر 2026.",
-          "[صفحة Glimpse-v1](https://llmvision.org/glimpse/) — وصف النموذج وتوفره، جرى الاطلاع عليها في 18 ديسمبر 2026.",
-          "[LLM Vision على GitHub](https://github.com/valentinfrlch/ha-llmvision) — README والترخيص وملف manifest وسجل التعديلات، جرى الاطلاع عليها في 18 ديسمبر 2026.",
-          "[إصدار GitHub v1.7.2](https://github.com/valentinfrlch/ha-llmvision/releases/tag/v1.7.2) — إصدار 3 سبتمبر 2026، جرى الاطلاع عليه في 18 ديسمبر 2026.",
-          "[سياسة الخصوصية](https://github.com/valentinfrlch/ha-llmvision/blob/main/PRIVACY.md) — القياس عن بُعد ومعالجة البيانات، سارية من 15 فبراير 2026، جرى الاطلاع عليها في 18 ديسمبر 2026.",
-          "[توثيق LLM Vision](https://llm-vision.gitbook.io/getting-started) — المخطط والمزوّدون والإعدادات والنماذج الموصى بها، جرى الاطلاع عليه في 18 ديسمبر 2026.",
-          "[بطاقة نموذج Glimpse-v1](https://huggingface.co/llmvision/glimpse-v1) — الترخيص والاستخدام المقصود والقيود، جرى الاطلاع عليها في 18 ديسمبر 2026.",
-          "[Glimpse-v1 في مكتبة Ollama](https://ollama.com/llmvision/glimpse-v1) — أحجام التنزيل والقيود المعروفة، جرى الاطلاع عليها في 18 ديسمبر 2026.",
-          "[إصدار GitHub التمهيدي v1.7.3-beta.1](https://github.com/valentinfrlch/ha-llmvision/releases/tag/v1.7.3-beta.1) — إصدار تمهيدي بتاريخ 6 نوفمبر 2026، جرى الاطلاع عليه في 18 ديسمبر 2026.",
-          "[توثيق Frigate: review summaries](https://docs.frigate.video/configuration/genai/genai_review/) و[Frigate على GitHub](https://github.com/blakeblackshear/frigate) — الذكاء الاصطناعي التوليدي المدمج وترخيص MIT، جرى الاطلاع عليهما في 18 ديسمبر 2026."
+          "[موقع LLM Vision](https://llmvision.org) — الميزات والمزوّدون والخصوصية وملاحظات التثبيت.",
+          "[صفحة Glimpse-v1](https://llmvision.org/glimpse/) — وصف النموذج وتوفره.",
+          "[LLM Vision على GitHub](https://github.com/valentinfrlch/ha-llmvision) — README والترخيص وملف manifest وسجل التعديلات.",
+          "[إصدار GitHub v1.7.2](https://github.com/valentinfrlch/ha-llmvision/releases/tag/v1.7.2) — إصدار 3 سبتمبر 2026.",
+          "[سياسة الخصوصية](https://github.com/valentinfrlch/ha-llmvision/blob/main/PRIVACY.md) — القياس عن بُعد ومعالجة البيانات، سارية من 15 فبراير 2026.",
+          "[توثيق LLM Vision](https://llm-vision.gitbook.io/getting-started) — المخطط والمزوّدون والإعدادات والنماذج الموصى بها.",
+          "[بطاقة نموذج Glimpse-v1](https://huggingface.co/llmvision/glimpse-v1) — الترخيص والاستخدام المقصود والقيود.",
+          "[Glimpse-v1 في مكتبة Ollama](https://ollama.com/llmvision/glimpse-v1) — أحجام التنزيل والقيود المعروفة.",
+          "[إصدار GitHub التمهيدي v1.7.3-beta.1](https://github.com/valentinfrlch/ha-llmvision/releases/tag/v1.7.3-beta.1) — إصدار تمهيدي بتاريخ 6 نوفمبر 2026.",
+          "[توثيق Frigate: review summaries](https://docs.frigate.video/configuration/genai/genai_review/) و[Frigate على GitHub](https://github.com/blakeblackshear/frigate) — الذكاء الاصطناعي التوليدي المدمج وترخيص MIT."
         ]
       },
       "relatedReading": {
@@ -3709,16 +3709,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "sources",
         "title": "출처",
         "items": [
-          "[LLM Vision 웹사이트](https://llmvision.org) — 기능, 제공업체, 개인정보, 설치 안내. 2026년 12월 18일 확인.",
-          "[Glimpse-v1 페이지](https://llmvision.org/glimpse/) — 모델 설명과 제공 여부. 2026년 12월 18일 확인.",
-          "[GitHub의 LLM Vision](https://github.com/valentinfrlch/ha-llmvision) — README, 라이선스, 매니페스트, 커밋. 2026년 12월 18일 확인.",
-          "[GitHub 릴리스 v1.7.2](https://github.com/valentinfrlch/ha-llmvision/releases/tag/v1.7.2) — 2026년 9월 3일 릴리스. 2026년 12월 18일 확인.",
-          "[개인정보 처리방침](https://github.com/valentinfrlch/ha-llmvision/blob/main/PRIVACY.md) — 텔레메트리와 데이터 처리. 2026년 2월 15일 시행, 2026년 12월 18일 확인.",
-          "[LLM Vision 문서](https://llm-vision.gitbook.io/getting-started) — 블루프린트, 제공업체, 설정, 권장 모델. 2026년 12월 18일 확인.",
-          "[Glimpse-v1 모델 카드](https://huggingface.co/llmvision/glimpse-v1) — 라이선스, 용도, 한계. 2026년 12월 18일 확인.",
-          "[Ollama 라이브러리의 Glimpse-v1](https://ollama.com/llmvision/glimpse-v1) — 다운로드 크기와 알려진 한계. 2026년 12월 18일 확인.",
-          "[GitHub 사전 릴리스 v1.7.3-beta.1](https://github.com/valentinfrlch/ha-llmvision/releases/tag/v1.7.3-beta.1) — 2026년 11월 6일 사전 릴리스. 2026년 12월 18일 확인.",
-          "[Frigate 문서: review summaries](https://docs.frigate.video/configuration/genai/genai_review/)와 [GitHub의 Frigate](https://github.com/blakeblackshear/frigate) — 내장 생성형 AI와 MIT 라이선스. 2026년 12월 18일 확인."
+          "[LLM Vision 웹사이트](https://llmvision.org) — 기능, 제공업체, 개인정보, 설치 안내.",
+          "[Glimpse-v1 페이지](https://llmvision.org/glimpse/) — 모델 설명과 제공 여부.",
+          "[GitHub의 LLM Vision](https://github.com/valentinfrlch/ha-llmvision) — README, 라이선스, 매니페스트, 커밋.",
+          "[GitHub 릴리스 v1.7.2](https://github.com/valentinfrlch/ha-llmvision/releases/tag/v1.7.2) — 2026년 9월 3일 릴리스.",
+          "[개인정보 처리방침](https://github.com/valentinfrlch/ha-llmvision/blob/main/PRIVACY.md) — 텔레메트리와 데이터 처리. 2026년 2월 15일 시행.",
+          "[LLM Vision 문서](https://llm-vision.gitbook.io/getting-started) — 블루프린트, 제공업체, 설정, 권장 모델.",
+          "[Glimpse-v1 모델 카드](https://huggingface.co/llmvision/glimpse-v1) — 라이선스, 용도, 한계.",
+          "[Ollama 라이브러리의 Glimpse-v1](https://ollama.com/llmvision/glimpse-v1) — 다운로드 크기와 알려진 한계.",
+          "[GitHub 사전 릴리스 v1.7.3-beta.1](https://github.com/valentinfrlch/ha-llmvision/releases/tag/v1.7.3-beta.1) — 2026년 11월 6일 사전 릴리스.",
+          "[Frigate 문서: review summaries](https://docs.frigate.video/configuration/genai/genai_review/)와 [GitHub의 Frigate](https://github.com/blakeblackshear/frigate) — 내장 생성형 AI와 MIT 라이선스."
         ]
       },
       "relatedReading": {

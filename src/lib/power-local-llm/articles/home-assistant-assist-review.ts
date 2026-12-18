@@ -610,7 +610,7 @@ anchor: 'home-assistant-link',
           {
             type: 'note',
             text:
-              'Diese Rezension stützt sich auf die Dokumentation und Versionshinweise von Home Assistant, die GitHub-Release-Seite und die Seiten von Nabu Casa, geprüft am 18. Dezember 2026. PromptQuorum hat die Pipeline weder installiert noch gemessen; Erkennungsqualität, Latenz und Zuverlässigkeit der LLMs werden daher nicht bewertet.',
+              'Diese Rezension stützt sich auf die Dokumentation und Versionshinweise von Home Assistant, die GitHub-Release-Seite und die Seiten von Nabu Casa. PromptQuorum hat die Pipeline weder installiert noch gemessen; Erkennungsqualität, Latenz und Zuverlässigkeit der LLMs werden daher nicht bewertet.',
           },
         ],
       },
@@ -1066,7 +1066,7 @@ anchor: 'home-assistant-link',
           {
             type: 'note',
             text:
-              'Esta reseña se basa en la documentación y las notas de versión de Home Assistant, la página de lanzamientos de GitHub y las páginas de Nabu Casa, consultadas el 18 de diciembre de 2026. PromptQuorum no ha instalado ni cronometrado la canalización, por lo que no se valoran la calidad del reconocimiento, la latencia ni la fiabilidad del LLM.',
+              'Esta reseña se basa en la documentación y las notas de versión de Home Assistant, la página de lanzamientos de GitHub y las páginas de Nabu Casa. PromptQuorum no ha instalado ni cronometrado la canalización, por lo que no se valoran la calidad del reconocimiento, la latencia ni la fiabilidad del LLM.',
           },
         ],
       },
@@ -1523,7 +1523,7 @@ anchor: 'home-assistant-link',
           {
             type: 'note',
             text:
-              'Cet avis s’appuie sur la documentation et les notes de version de Home Assistant, la page des versions GitHub et les pages de Nabu Casa, consultées le 18 décembre 2026. PromptQuorum n’a ni installé ni chronométré le pipeline : la qualité de reconnaissance, la latence et la fiabilité du LLM ne sont donc pas évaluées.',
+              'Cet avis s’appuie sur la documentation et les notes de version de Home Assistant, la page des versions GitHub et les pages de Nabu Casa. PromptQuorum n’a ni installé ni chronométré le pipeline : la qualité de reconnaissance, la latence et la fiabilité du LLM ne sont donc pas évaluées.',
           },
         ],
       },
@@ -1978,7 +1978,7 @@ anchor: 'home-assistant-link',
           {
             type: 'note',
             text:
-              '本稿はHome Assistantのドキュメントとリリースノート、GitHubのリリースページ、Nabu Casaのページ（2026年12月18日確認）に基づきます。PromptQuorumはパイプラインのインストールも計測もしていないため、認識品質、遅延、LLMの信頼性は評価していません。',
+              '本稿はHome Assistantのドキュメントとリリースノート、GitHubのリリースページ、Nabu Casaのページに基づきます。PromptQuorumはパイプラインのインストールも計測もしていないため、認識品質、遅延、LLMの信頼性は評価していません。',
           },
         ],
       },
@@ -2413,7 +2413,7 @@ anchor: 'home-assistant-link',
           {
             type: 'note',
             text:
-              'Esta análise se baseia na documentação e nas notas de versão do Home Assistant, na página de lançamentos do GitHub e nas páginas da Nabu Casa, consultadas em 18 de dezembro de 2026. A PromptQuorum não instalou nem cronometrou o pipeline, portanto a qualidade do reconhecimento, a latência e a confiabilidade do LLM não são avaliadas.',
+              'Esta análise se baseia na documentação e nas notas de versão do Home Assistant, na página de lançamentos do GitHub e nas páginas da Nabu Casa. A PromptQuorum não instalou nem cronometrou o pipeline, portanto a qualidade do reconhecimento, a latência e a confiabilidade do LLM não são avaliadas.',
           },
         ],
       },

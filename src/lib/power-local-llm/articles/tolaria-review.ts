@@ -139,7 +139,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'This review is based on the website, documentation and GitHub repository, checked on 18 December 2026. PromptQuorum has not installed or benchmarked the app, so speed, stability and AI results are not assessed.',
+            text: 'This review is based on the website, documentation and GitHub repository. PromptQuorum has not installed or benchmarked the app, so speed, stability and AI results are not assessed.',
           },
         ],
       },
@@ -334,7 +334,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Key difference': 'Self-hosted notes with RAG search through a configured LLM provider; Tolaria is a desktop app on local files',
           },
         ],
-        note: 'SiYuan and Blinko are in the PromptQuorum directory. Obsidian\'s pricing page lists Sync from 4 US dollars per user and month, billed annually (checked 18 December 2026). Confirm each app\'s current price, license and platforms with its maker.',
+        note: 'SiYuan and Blinko are in the PromptQuorum directory. Obsidian\'s pricing page lists Sync from 4 US dollars per user and month, billed annually. Confirm each app\'s current price, license and platforms with its maker.',
       },
       faq: {
         id: 'faq',
@@ -383,12 +383,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Sources',
         items: [
-          '[Tolaria website](https://tolaria.md) — feature overview, AI paths, license and links, checked 18 December 2026.',
-          '[Tolaria download page](https://tolaria.md/download/) — platforms and Windows signing note, checked 18 December 2026.',
+          '[Tolaria website](https://tolaria.md) — feature overview, AI paths, license and links.',
+          '[Tolaria download page](https://tolaria.md/download/) — platforms and Windows signing note.',
           '[Tolaria on GitHub](https://github.com/refactoringhq/tolaria) — README, documentation, release channels and telemetry design note; latest commit on 18 December 2026.',
-          '[Stable release v2026-12-04](https://github.com/refactoringhq/tolaria/releases/tag/v2026-12-04) — installer files and release date, checked 18 December 2026.',
-          '[Tolaria privacy policy](https://tolaria.md/privacy) — Android app only, last updated 15 December 2026, checked 18 December 2026.',
-          '[Obsidian pricing](https://obsidian.md/pricing) and [license overview](https://obsidian.md/license) — used for the comparison, checked 18 December 2026.',
+          '[Stable release v2026-12-04](https://github.com/refactoringhq/tolaria/releases/tag/v2026-12-04) — installer files and release date.',
+          '[Tolaria privacy policy](https://tolaria.md/privacy) — Android app only, last updated 15 December 2026.',
+          '[Obsidian pricing](https://obsidian.md/pricing) and [license overview](https://obsidian.md/license) — used for the comparison.',
         ],
       },
       relatedReading: {
@@ -605,7 +605,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'Diese Rezension basiert auf Website, Dokumentation und GitHub-Repository, geprüft am 18. Dezember 2026. PromptQuorum hat die App weder installiert noch gemessen; Geschwindigkeit, Stabilität und KI-Ergebnisse werden daher nicht bewertet.',
+            text: 'Diese Rezension basiert auf Website, Dokumentation und GitHub-Repository. PromptQuorum hat die App weder installiert noch gemessen; Geschwindigkeit, Stabilität und KI-Ergebnisse werden daher nicht bewertet.',
           },
         ],
       },
@@ -800,7 +800,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Wichtigster Unterschied': 'Selbst gehostete Notizen mit RAG-Suche über einen eingerichteten LLM-Anbieter; Tolaria ist eine Desktop-App auf lokalen Dateien',
           },
         ],
-        note: 'SiYuan und Blinko stehen im PromptQuorum-Verzeichnis. Laut Preisseite kostet Obsidian Sync ab 4 US-Dollar je Nutzer und Monat bei jährlicher Abrechnung (geprüft am 18. Dezember 2026). Prüfen Sie Preis, Lizenz und Plattformen jeder App beim Hersteller.',
+        note: 'SiYuan und Blinko stehen im PromptQuorum-Verzeichnis. Laut Preisseite kostet Obsidian Sync ab 4 US-Dollar je Nutzer und Monat bei jährlicher Abrechnung. Prüfen Sie Preis, Lizenz und Plattformen jeder App beim Hersteller.',
       },
       faq: {
         id: 'faq',
@@ -849,12 +849,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Quellen',
         items: [
-          '[Website von Tolaria](https://tolaria.md) — Funktionsüberblick, KI-Wege, Lizenz und Links, geprüft am 18. Dezember 2026.',
-          '[Download-Seite von Tolaria](https://tolaria.md/download/) — Plattformen und Hinweis zur Windows-Signatur, geprüft am 18. Dezember 2026.',
+          '[Website von Tolaria](https://tolaria.md) — Funktionsüberblick, KI-Wege, Lizenz und Links.',
+          '[Download-Seite von Tolaria](https://tolaria.md/download/) — Plattformen und Hinweis zur Windows-Signatur.',
           '[Tolaria auf GitHub](https://github.com/refactoringhq/tolaria) — README, Dokumentation, Release-Kanäle und Telemetrie-Entwurfsnotiz; letzter Commit am 18. Dezember 2026.',
-          '[Stable-Release v2026-12-04](https://github.com/refactoringhq/tolaria/releases/tag/v2026-12-04) — Installationsdateien und Veröffentlichungsdatum, geprüft am 18. Dezember 2026.',
-          '[Datenschutzerklärung von Tolaria](https://tolaria.md/privacy) — nur Android-App, zuletzt aktualisiert am 15. Dezember 2026, geprüft am 18. Dezember 2026.',
-          '[Obsidian-Preise](https://obsidian.md/de/pricing) und [Lizenzübersicht](https://obsidian.md/de/license) — für den Vergleich genutzt, geprüft am 18. Dezember 2026.',
+          '[Stable-Release v2026-12-04](https://github.com/refactoringhq/tolaria/releases/tag/v2026-12-04) — Installationsdateien und Veröffentlichungsdatum.',
+          '[Datenschutzerklärung von Tolaria](https://tolaria.md/privacy) — nur Android-App, zuletzt aktualisiert am 15. Dezember 2026.',
+          '[Obsidian-Preise](https://obsidian.md/de/pricing) und [Lizenzübersicht](https://obsidian.md/de/license) — für den Vergleich genutzt.',
         ],
       },
       relatedReading: {
@@ -996,7 +996,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'Esta reseña se basa en el sitio web, la documentación y el repositorio de GitHub, consultados el 18 de diciembre de 2026. PromptQuorum no ha instalado ni medido la aplicación, así que no se evalúan la velocidad, la estabilidad ni los resultados de la IA.',
+            text: 'Esta reseña se basa en el sitio web, la documentación y el repositorio de GitHub. PromptQuorum no ha instalado ni medido la aplicación, así que no se evalúan la velocidad, la estabilidad ni los resultados de la IA.',
           },
         ],
       },
@@ -1191,7 +1191,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Diferencia clave': 'Notas autoalojadas con búsqueda RAG mediante un proveedor de LLM configurado; Tolaria es una app de escritorio sobre archivos locales',
           },
         ],
-        note: 'SiYuan y Blinko están en el directorio de PromptQuorum. La página de precios de Obsidian indica Sync desde 4 dólares estadounidenses por usuario y mes con facturación anual (consultado el 18 de diciembre de 2026). Confirma precio, licencia y plataformas de cada app con su creador.',
+        note: 'SiYuan y Blinko están en el directorio de PromptQuorum. La página de precios de Obsidian indica Sync desde 4 dólares estadounidenses por usuario y mes con facturación anual. Confirma precio, licencia y plataformas de cada app con su creador.',
       },
       faq: {
         id: 'faq',
@@ -1240,12 +1240,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Fuentes',
         items: [
-          '[Sitio web de Tolaria](https://tolaria.md) — resumen de funciones, vías de IA, licencia y enlaces, consultado el 18 de diciembre de 2026.',
-          '[Página de descarga de Tolaria](https://tolaria.md/download/) — plataformas y nota sobre la firma de Windows, consultada el 18 de diciembre de 2026.',
+          '[Sitio web de Tolaria](https://tolaria.md) — resumen de funciones, vías de IA, licencia y enlaces.',
+          '[Página de descarga de Tolaria](https://tolaria.md/download/) — plataformas y nota sobre la firma de Windows.',
           '[Tolaria en GitHub](https://github.com/refactoringhq/tolaria) — README, documentación, canales de publicación y nota de diseño sobre telemetría; último commit el 18 de diciembre de 2026.',
-          '[Versión estable v2026-12-04](https://github.com/refactoringhq/tolaria/releases/tag/v2026-12-04) — archivos de instalación y fecha de publicación, consultada el 18 de diciembre de 2026.',
-          '[Política de privacidad de Tolaria](https://tolaria.md/privacy) — solo la app de Android, actualizada por última vez el 15 de diciembre de 2026, consultada el 18 de diciembre de 2026.',
-          '[Precios de Obsidian](https://obsidian.md/es/pricing) y [resumen de licencias](https://obsidian.md/es/license) — usados para la comparación, consultados el 18 de diciembre de 2026.',
+          '[Versión estable v2026-12-04](https://github.com/refactoringhq/tolaria/releases/tag/v2026-12-04) — archivos de instalación y fecha de publicación.',
+          '[Política de privacidad de Tolaria](https://tolaria.md/privacy) — solo la app de Android, actualizada por última vez el 15 de diciembre de 2026.',
+          '[Precios de Obsidian](https://obsidian.md/es/pricing) y [resumen de licencias](https://obsidian.md/es/license) — usados para la comparación.',
         ],
       },
       relatedReading: {
@@ -1387,7 +1387,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'Cet avis s’appuie sur le site, la documentation et le dépôt GitHub, consultés le 18 décembre 2026. PromptQuorum n’a ni installé ni mesuré l’application : rapidité, stabilité et résultats de l’IA ne sont pas évalués.',
+            text: 'Cet avis s’appuie sur le site, la documentation et le dépôt GitHub. PromptQuorum n’a ni installé ni mesuré l’application : rapidité, stabilité et résultats de l’IA ne sont pas évalués.',
           },
         ],
       },
@@ -1582,7 +1582,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Différence clé': 'Notes auto-hébergées avec recherche RAG via un fournisseur de LLM configuré ; Tolaria est une application de bureau sur fichiers locaux',
           },
         ],
-        note: 'SiYuan et Blinko figurent dans l’annuaire PromptQuorum. La page de tarifs d’Obsidian indique Sync à partir de 4 dollars américains par utilisateur et par mois, facturé à l’année (consultée le 18 décembre 2026). Vérifiez le prix, la licence et les plateformes de chaque application auprès de son éditeur.',
+        note: 'SiYuan et Blinko figurent dans l’annuaire PromptQuorum. La page de tarifs d’Obsidian indique Sync à partir de 4 dollars américains par utilisateur et par mois, facturé à l’année. Vérifiez le prix, la licence et les plateformes de chaque application auprès de son éditeur.',
       },
       faq: {
         id: 'faq',
@@ -1631,12 +1631,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Sources',
         items: [
-          '[Site de Tolaria](https://tolaria.md) — aperçu des fonctions, voies d’IA, licence et liens, consulté le 18 décembre 2026.',
-          '[Page de téléchargement de Tolaria](https://tolaria.md/download/) — plateformes et remarque sur la signature Windows, consultée le 18 décembre 2026.',
+          '[Site de Tolaria](https://tolaria.md) — aperçu des fonctions, voies d’IA, licence et liens.',
+          '[Page de téléchargement de Tolaria](https://tolaria.md/download/) — plateformes et remarque sur la signature Windows.',
           '[Tolaria sur GitHub](https://github.com/refactoringhq/tolaria) — README, documentation, canaux de publication et note de conception sur la télémétrie ; dernier commit le 18 décembre 2026.',
-          '[Version stable v2026-12-04](https://github.com/refactoringhq/tolaria/releases/tag/v2026-12-04) — fichiers d’installation et date de publication, consultée le 18 décembre 2026.',
-          '[Politique de confidentialité de Tolaria](https://tolaria.md/privacy) — application Android seulement, mise à jour le 15 décembre 2026, consultée le 18 décembre 2026.',
-          '[Tarifs d’Obsidian](https://obsidian.md/fr/pricing) et [aperçu des licences](https://obsidian.md/fr/license) — utilisés pour la comparaison, consultés le 18 décembre 2026.',
+          '[Version stable v2026-12-04](https://github.com/refactoringhq/tolaria/releases/tag/v2026-12-04) — fichiers d’installation et date de publication.',
+          '[Politique de confidentialité de Tolaria](https://tolaria.md/privacy) — application Android seulement, mise à jour le 15 décembre 2026.',
+          '[Tarifs d’Obsidian](https://obsidian.md/fr/pricing) et [aperçu des licences](https://obsidian.md/fr/license) — utilisés pour la comparaison.',
         ],
       },
       relatedReading: {
@@ -1973,7 +1973,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '主な違い': '設定したLLM提供元を介したRAG検索付きのセルフホスト型ノート。Tolariaはローカルファイル上のデスクトップアプリ',
           },
         ],
-        note: 'SiYuanとBlinkoはPromptQuorumのディレクトリに掲載されています。Obsidianの料金ページでは、Syncは年払いで1ユーザー月額4米ドルからです（2026年12月18日確認）。各アプリの価格、ライセンス、対応プラットフォームは開発元で確認してください。',
+        note: 'SiYuanとBlinkoはPromptQuorumのディレクトリに掲載されています。Obsidianの料金ページでは、Syncは年払いで1ユーザー月額4米ドルからです。各アプリの価格、ライセンス、対応プラットフォームは開発元で確認してください。',
       },
       faq: {
         id: 'faq',
@@ -2022,12 +2022,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: '情報源',
         items: [
-          '[Tolaria公式サイト](https://tolaria.md) — 機能概要、AIの利用経路、ライセンス、リンク。2026年12月18日に確認。',
-          '[Tolariaダウンロードページ](https://tolaria.md/download/) — 対応プラットフォームとWindows署名に関する注記。2026年12月18日に確認。',
+          '[Tolaria公式サイト](https://tolaria.md) — 機能概要、AIの利用経路、ライセンス、リンク。',
+          '[Tolariaダウンロードページ](https://tolaria.md/download/) — 対応プラットフォームとWindows署名に関する注記。',
           '[GitHubのTolaria](https://github.com/refactoringhq/tolaria) — README、ドキュメント、リリースチャンネル、テレメトリの設計メモ。最新コミットは2026年12月18日。',
-          '[安定版リリース v2026-12-04](https://github.com/refactoringhq/tolaria/releases/tag/v2026-12-04) — インストーラーのファイルとリリース日。2026年12月18日に確認。',
-          '[Tolariaプライバシーポリシー](https://tolaria.md/privacy) — Androidアプリのみ対象、最終更新2026年12月15日。2026年12月18日に確認。',
-          '[Obsidianの料金](https://obsidian.md/ja/pricing)と[ライセンス概要](https://obsidian.md/ja/license) — 比較に使用。2026年12月18日に確認。',
+          '[安定版リリース v2026-12-04](https://github.com/refactoringhq/tolaria/releases/tag/v2026-12-04) — インストーラーのファイルとリリース日。',
+          '[Tolariaプライバシーポリシー](https://tolaria.md/privacy) — Androidアプリのみ対象、最終更新2026年12月15日。',
+          '[Obsidianの料金](https://obsidian.md/ja/pricing)と[ライセンス概要](https://obsidian.md/ja/license) — 比較に使用。',
         ],
       },
       relatedReading: {
@@ -2169,7 +2169,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'Esta análise se baseia no site, na documentação e no repositório do GitHub, consultados em 18 de dezembro de 2026. A PromptQuorum não instalou nem mediu o aplicativo, então velocidade, estabilidade e resultados da IA não são avaliados.',
+            text: 'Esta análise se baseia no site, na documentação e no repositório do GitHub. A PromptQuorum não instalou nem mediu o aplicativo, então velocidade, estabilidade e resultados da IA não são avaliados.',
           },
         ],
       },
@@ -2364,7 +2364,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Diferença principal': 'Notas auto-hospedadas com busca RAG por um provedor de LLM configurado; o Tolaria é um app de desktop sobre arquivos locais',
           },
         ],
-        note: 'SiYuan e Blinko estão no diretório da PromptQuorum. A página de preços do Obsidian informa o Sync a partir de 4 dólares americanos por usuário por mês, com cobrança anual (consultado em 18 de dezembro de 2026). Confirme preço, licença e plataformas de cada app com o fabricante.',
+        note: 'SiYuan e Blinko estão no diretório da PromptQuorum. A página de preços do Obsidian informa o Sync a partir de 4 dólares americanos por usuário por mês, com cobrança anual. Confirme preço, licença e plataformas de cada app com o fabricante.',
       },
       faq: {
         id: 'faq',
@@ -2413,12 +2413,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Fontes',
         items: [
-          '[Site do Tolaria](https://tolaria.md) — visão geral dos recursos, caminhos de IA, licença e links, consultado em 18 de dezembro de 2026.',
-          '[Página de download do Tolaria](https://tolaria.md/download/) — plataformas e nota sobre a assinatura do Windows, consultada em 18 de dezembro de 2026.',
+          '[Site do Tolaria](https://tolaria.md) — visão geral dos recursos, caminhos de IA, licença e links.',
+          '[Página de download do Tolaria](https://tolaria.md/download/) — plataformas e nota sobre a assinatura do Windows.',
           '[Tolaria no GitHub](https://github.com/refactoringhq/tolaria) — README, documentação, canais de lançamento e nota de projeto sobre telemetria; último commit em 18 de dezembro de 2026.',
-          '[Versão estável v2026-12-04](https://github.com/refactoringhq/tolaria/releases/tag/v2026-12-04) — arquivos de instalação e data de lançamento, consultada em 18 de dezembro de 2026.',
-          '[Política de privacidade do Tolaria](https://tolaria.md/privacy) — apenas o app Android, atualizada pela última vez em 15 de dezembro de 2026, consultada em 18 de dezembro de 2026.',
-          '[Preços do Obsidian](https://obsidian.md/pricing) e [visão geral das licenças](https://obsidian.md/license) (em inglês) — usados na comparação, consultados em 18 de dezembro de 2026.',
+          '[Versão estável v2026-12-04](https://github.com/refactoringhq/tolaria/releases/tag/v2026-12-04) — arquivos de instalação e data de lançamento.',
+          '[Política de privacidade do Tolaria](https://tolaria.md/privacy) — apenas o app Android, atualizada pela última vez em 15 de dezembro de 2026.',
+          '[Preços do Obsidian](https://obsidian.md/pricing) e [visão geral das licenças](https://obsidian.md/license) (em inglês) — usados na comparação.',
         ],
       },
       relatedReading: {
@@ -2755,7 +2755,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'الفرق الأبرز': 'ملاحظات مستضافة ذاتيًا مع بحث RAG عبر مزوّد LLM مضبوط؛ أما Tolaria فتطبيق سطح مكتب على ملفات محلية',
           },
         ],
-        note: 'SiYuan وBlinko موجودان في دليل PromptQuorum. وتذكر صفحة أسعار Obsidian أن Sync يبدأ من 4 دولارات أمريكية للمستخدم شهريًا بفوترة سنوية (جرى الاطلاع في 18 ديسمبر 2026). تأكد من سعر كل تطبيق وترخيصه ومنصاته لدى الجهة المطوّرة.',
+        note: 'SiYuan وBlinko موجودان في دليل PromptQuorum. وتذكر صفحة أسعار Obsidian أن Sync يبدأ من 4 دولارات أمريكية للمستخدم شهريًا بفوترة سنوية. تأكد من سعر كل تطبيق وترخيصه ومنصاته لدى الجهة المطوّرة.',
       },
       faq: {
         id: 'faq',
@@ -2804,12 +2804,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'المصادر',
         items: [
-          '[موقع Tolaria](https://tolaria.md) — نظرة عامة على الميزات ومسارات الذكاء الاصطناعي والترخيص والروابط، جرى الاطلاع عليه في 18 ديسمبر 2026.',
-          '[صفحة تنزيل Tolaria](https://tolaria.md/download/) — المنصات وملاحظة توقيع Windows، جرى الاطلاع عليها في 18 ديسمبر 2026.',
+          '[موقع Tolaria](https://tolaria.md) — نظرة عامة على الميزات ومسارات الذكاء الاصطناعي والترخيص والروابط.',
+          '[صفحة تنزيل Tolaria](https://tolaria.md/download/) — المنصات وملاحظة توقيع Windows.',
           '[Tolaria على GitHub](https://github.com/refactoringhq/tolaria) — README والوثائق وقنوات الإصدار ومذكرة تصميم القياس عن بُعد؛ آخر commit في 18 ديسمبر 2026.',
-          '[الإصدار المستقر v2026-12-04](https://github.com/refactoringhq/tolaria/releases/tag/v2026-12-04) — ملفات التثبيت وتاريخ الإصدار، جرى الاطلاع عليها في 18 ديسمبر 2026.',
-          '[سياسة خصوصية Tolaria](https://tolaria.md/privacy) — تطبيق Android فقط، آخر تحديث 15 ديسمبر 2026، جرى الاطلاع عليها في 18 ديسمبر 2026.',
-          '[أسعار Obsidian](https://obsidian.md/ar/pricing) و[نظرة عامة على الترخيص](https://obsidian.md/ar/license) — استُخدمت للمقارنة، جرى الاطلاع عليها في 18 ديسمبر 2026.',
+          '[الإصدار المستقر v2026-12-04](https://github.com/refactoringhq/tolaria/releases/tag/v2026-12-04) — ملفات التثبيت وتاريخ الإصدار.',
+          '[سياسة خصوصية Tolaria](https://tolaria.md/privacy) — تطبيق Android فقط، آخر تحديث 15 ديسمبر 2026.',
+          '[أسعار Obsidian](https://obsidian.md/ar/pricing) و[نظرة عامة على الترخيص](https://obsidian.md/ar/license) — استُخدمت للمقارنة.',
         ],
       },
       relatedReading: {
@@ -3537,7 +3537,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '핵심 차이점': '설정한 LLM 제공업체를 통한 RAG 검색이 있는 셀프 호스팅 노트. Tolaria는 로컬 파일 기반 데스크톱 앱',
           },
         ],
-        note: 'SiYuan과 Blinko는 PromptQuorum 디렉터리에 있습니다. Obsidian 요금 페이지에 따르면 Sync는 연간 결제 시 사용자당 월 4미국달러부터입니다(2026년 12월 18일 확인). 각 앱의 가격, 라이선스, 플랫폼은 개발사에서 확인하십시오.',
+        note: 'SiYuan과 Blinko는 PromptQuorum 디렉터리에 있습니다. Obsidian 요금 페이지에 따르면 Sync는 연간 결제 시 사용자당 월 4미국달러부터입니다. 각 앱의 가격, 라이선스, 플랫폼은 개발사에서 확인하십시오.',
       },
       faq: {
         id: 'faq',
@@ -3586,12 +3586,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: '출처',
         items: [
-          '[Tolaria 웹사이트](https://tolaria.md) — 기능 개요, AI 사용 경로, 라이선스와 링크. 2026년 12월 18일 확인.',
-          '[Tolaria 다운로드 페이지](https://tolaria.md/download/) — 플랫폼과 Windows 서명 관련 안내. 2026년 12월 18일 확인.',
+          '[Tolaria 웹사이트](https://tolaria.md) — 기능 개요, AI 사용 경로, 라이선스와 링크.',
+          '[Tolaria 다운로드 페이지](https://tolaria.md/download/) — 플랫폼과 Windows 서명 관련 안내.',
           '[GitHub의 Tolaria](https://github.com/refactoringhq/tolaria) — README, 문서, 릴리스 채널, 텔레메트리 설계 메모. 최신 커밋은 2026년 12월 18일.',
-          '[안정 릴리스 v2026-12-04](https://github.com/refactoringhq/tolaria/releases/tag/v2026-12-04) — 설치 파일과 릴리스 날짜. 2026년 12월 18일 확인.',
-          '[Tolaria 개인정보 처리방침](https://tolaria.md/privacy) — Android 앱 전용, 2026년 12월 15일 최종 업데이트. 2026년 12월 18일 확인.',
-          '[Obsidian 요금](https://obsidian.md/ko/pricing)과 [라이선스 개요](https://obsidian.md/ko/license) — 비교에 사용. 2026년 12월 18일 확인.',
+          '[안정 릴리스 v2026-12-04](https://github.com/refactoringhq/tolaria/releases/tag/v2026-12-04) — 설치 파일과 릴리스 날짜.',
+          '[Tolaria 개인정보 처리방침](https://tolaria.md/privacy) — Android 앱 전용, 2026년 12월 15일 최종 업데이트.',
+          '[Obsidian 요금](https://obsidian.md/ko/pricing)과 [라이선스 개요](https://obsidian.md/ko/license) — 비교에 사용.',
         ],
       },
       relatedReading: {

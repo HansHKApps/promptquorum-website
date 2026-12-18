@@ -477,7 +477,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Link": "[Unterstützte Retriever](https://docs.gptr.dev/docs/gpt-researcher/search-engines)"
           }
         ],
-        "note": "Erforderlich ist Python 3.12 oder neuer. Ein Desktop-Installer war nicht zu finden, ebenso keine Datenschutzerklärung auf gptr.dev (Stand 18. Dezember 2026)."
+        "note": "Erforderlich ist Python 3.12 oder neuer. Ein Desktop-Installer war nicht zu finden, ebenso keine Datenschutzerklärung auf gptr.dev."
       },
       "atAGlance": {
         "id": "at-a-glance",

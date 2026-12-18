@@ -95,7 +95,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'This review is based on the official website, its privacy policy and terms, the public GitHub repositories and the Google Play listing, checked on 18 December 2026. It involved no hands-on use, traffic analysis or benchmarking.',
+            text: 'This review is based on the official website, its privacy policy and terms, the public GitHub repositories and the Google Play listing. It involved no hands-on use, traffic analysis or benchmarking.',
           },
         ],
       },
@@ -337,12 +337,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Sources',
         items: [
-          '[Obscurify.ai website](https://obscurify.ai) and [About page](https://obscurify.ai/about) — product description, operator and launch date, guest limits, checked 18 December 2026.',
-          '[Obscurify.ai pricing](https://obscurify.ai/pricing) — plans and billing, checked 18 December 2026.',
+          '[Obscurify.ai website](https://obscurify.ai) and [About page](https://obscurify.ai/about) — product description, operator and launch date, guest limits.',
+          '[Obscurify.ai pricing](https://obscurify.ai/pricing) — plans and billing.',
           '[Privacy policy](https://obscurify.ai/privacy) and [Terms of Service](https://obscurify.ai/terms) — data, retention, providers, payments and eligibility; both updated 11 December 2026.',
-          '[Encrypted Mode page](https://obscurify.ai/end-to-end-encrypted-ai-chat) and [Local Mode tutorial](https://obscurify.ai/tutorials/local_mode) — how the two modes work and their limits, checked 18 December 2026.',
-          '[Obscurify-ai on GitHub](https://github.com/Obscurify-ai) — source code, licences, releases and READMEs, checked 18 December 2026.',
-          '[Google Play listing](https://play.google.com/store/apps/details?id=ai.obscurify.play) and [Android page](https://obscurify.ai/android) — app availability and update date, checked 18 December 2026.',
+          '[Encrypted Mode page](https://obscurify.ai/end-to-end-encrypted-ai-chat) and [Local Mode tutorial](https://obscurify.ai/tutorials/local_mode) — how the two modes work and their limits.',
+          '[Obscurify-ai on GitHub](https://github.com/Obscurify-ai) — source code, licences, releases and READMEs.',
+          '[Google Play listing](https://play.google.com/store/apps/details?id=ai.obscurify.play) and [Android page](https://obscurify.ai/android) — app availability and update date.',
         ],
       },
       relatedReading: {
@@ -441,7 +441,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'Diese Rezension beruht auf der offiziellen Website, der Datenschutzerklärung und den Nutzungsbedingungen, den öffentlichen GitHub-Repositories und dem Google-Play-Eintrag, geprüft am 18. Dezember 2026. Sie umfasste keine praktische Nutzung, Datenverkehrsanalyse oder Benchmarks.',
+            text: 'Diese Rezension beruht auf der offiziellen Website, der Datenschutzerklärung und den Nutzungsbedingungen, den öffentlichen GitHub-Repositories und dem Google-Play-Eintrag. Sie umfasste keine praktische Nutzung, Datenverkehrsanalyse oder Benchmarks.',
           },
         ],
       },
@@ -683,12 +683,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Quellen',
         items: [
-          '[Obscurify.ai-Website](https://obscurify.ai) und [Seite „About“](https://obscurify.ai/about) — Produktbeschreibung, Betreiber und Startdatum, Gast-Limits, geprüft am 18. Dezember 2026.',
-          '[Obscurify.ai-Preise](https://obscurify.ai/pricing) — Tarife und Abrechnung, geprüft am 18. Dezember 2026.',
+          '[Obscurify.ai-Website](https://obscurify.ai) und [Seite „About“](https://obscurify.ai/about) — Produktbeschreibung, Betreiber und Startdatum, Gast-Limits.',
+          '[Obscurify.ai-Preise](https://obscurify.ai/pricing) — Tarife und Abrechnung.',
           '[Datenschutzerklärung](https://obscurify.ai/privacy) und [Nutzungsbedingungen](https://obscurify.ai/terms) — Daten, Speicherdauer, Anbieter, Zahlungen und Zulassung; beide aktualisiert am 11. Dezember 2026.',
-          '[Seite zum verschlüsselten Modus](https://obscurify.ai/end-to-end-encrypted-ai-chat) und [Anleitung zum lokalen Modus](https://obscurify.ai/tutorials/local_mode) — Funktionsweise und Grenzen beider Modi, geprüft am 18. Dezember 2026.',
-          '[Obscurify-ai auf GitHub](https://github.com/Obscurify-ai) — Quellcode, Lizenzen, Releases und READMEs, geprüft am 18. Dezember 2026.',
-          '[Google-Play-Eintrag](https://play.google.com/store/apps/details?id=ai.obscurify.play) und [Android-Seite](https://obscurify.ai/android) — Verfügbarkeit der App und Aktualisierungsdatum, geprüft am 18. Dezember 2026.',
+          '[Seite zum verschlüsselten Modus](https://obscurify.ai/end-to-end-encrypted-ai-chat) und [Anleitung zum lokalen Modus](https://obscurify.ai/tutorials/local_mode) — Funktionsweise und Grenzen beider Modi.',
+          '[Obscurify-ai auf GitHub](https://github.com/Obscurify-ai) — Quellcode, Lizenzen, Releases und READMEs.',
+          '[Google-Play-Eintrag](https://play.google.com/store/apps/details?id=ai.obscurify.play) und [Android-Seite](https://obscurify.ai/android) — Verfügbarkeit der App und Aktualisierungsdatum.',
         ],
       },
       relatedReading: {
@@ -787,7 +787,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'Esta reseña se basa en el sitio oficial, su política de privacidad y términos, los repositorios públicos de GitHub y la ficha de Google Play, revisados el 18 de diciembre de 2026. No incluyó uso práctico, análisis de tráfico ni pruebas de rendimiento.',
+            text: 'Esta reseña se basa en el sitio oficial, su política de privacidad y términos, los repositorios públicos de GitHub y la ficha de Google Play. No incluyó uso práctico, análisis de tráfico ni pruebas de rendimiento.',
           },
         ],
       },
@@ -1029,12 +1029,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Fuentes',
         items: [
-          '[Sitio de Obscurify.ai](https://obscurify.ai) y [página About](https://obscurify.ai/about) — descripción del producto, operador y fecha de lanzamiento, límites de invitado, revisados el 18 de diciembre de 2026.',
-          '[Precios de Obscurify.ai](https://obscurify.ai/pricing) — planes y facturación, revisados el 18 de diciembre de 2026.',
+          '[Sitio de Obscurify.ai](https://obscurify.ai) y [página About](https://obscurify.ai/about) — descripción del producto, operador y fecha de lanzamiento, límites de invitado.',
+          '[Precios de Obscurify.ai](https://obscurify.ai/pricing) — planes y facturación.',
           '[Política de privacidad](https://obscurify.ai/privacy) y [términos del servicio](https://obscurify.ai/terms) — datos, retención, proveedores, pagos y requisitos; ambos actualizados el 11 de diciembre de 2026.',
-          '[Página del modo cifrado](https://obscurify.ai/end-to-end-encrypted-ai-chat) y [tutorial del modo local](https://obscurify.ai/tutorials/local_mode) — funcionamiento y límites de ambos modos, revisados el 18 de diciembre de 2026.',
-          '[Obscurify-ai en GitHub](https://github.com/Obscurify-ai) — código fuente, licencias, versiones y README, revisados el 18 de diciembre de 2026.',
-          '[Ficha de Google Play](https://play.google.com/store/apps/details?id=ai.obscurify.play) y [página de Android](https://obscurify.ai/android) — disponibilidad de la app y fecha de actualización, revisadas el 18 de diciembre de 2026.',
+          '[Página del modo cifrado](https://obscurify.ai/end-to-end-encrypted-ai-chat) y [tutorial del modo local](https://obscurify.ai/tutorials/local_mode) — funcionamiento y límites de ambos modos.',
+          '[Obscurify-ai en GitHub](https://github.com/Obscurify-ai) — código fuente, licencias, versiones y README.',
+          '[Ficha de Google Play](https://play.google.com/store/apps/details?id=ai.obscurify.play) y [página de Android](https://obscurify.ai/android) — disponibilidad de la app y fecha de actualización.',
         ],
       },
       relatedReading: {
@@ -1133,7 +1133,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'Cet avis repose sur le site officiel, sa politique de confidentialité et ses conditions, les dépôts GitHub publics et la fiche Google Play, vérifiés le 18 décembre 2026. Il n\'implique aucun usage pratique, analyse de trafic ni benchmark.',
+            text: 'Cet avis repose sur le site officiel, sa politique de confidentialité et ses conditions, les dépôts GitHub publics et la fiche Google Play. Il n\'implique aucun usage pratique, analyse de trafic ni benchmark.',
           },
         ],
       },
@@ -1375,12 +1375,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Sources',
         items: [
-          '[Site d\'Obscurify.ai](https://obscurify.ai) et [page About](https://obscurify.ai/about) — description du produit, exploitant et date de lancement, limites invité, vérifiés le 18 décembre 2026.',
-          '[Tarifs d\'Obscurify.ai](https://obscurify.ai/pricing) — offres et facturation, vérifiés le 18 décembre 2026.',
+          '[Site d\'Obscurify.ai](https://obscurify.ai) et [page About](https://obscurify.ai/about) — description du produit, exploitant et date de lancement, limites invité.',
+          '[Tarifs d\'Obscurify.ai](https://obscurify.ai/pricing) — offres et facturation.',
           '[Politique de confidentialité](https://obscurify.ai/privacy) et [conditions d\'utilisation](https://obscurify.ai/terms) — données, conservation, fournisseurs, paiements et éligibilité ; mises à jour le 11 décembre 2026.',
-          '[Page du mode chiffré](https://obscurify.ai/end-to-end-encrypted-ai-chat) et [tutoriel du mode local](https://obscurify.ai/tutorials/local_mode) — fonctionnement et limites des deux modes, vérifiés le 18 décembre 2026.',
-          '[Obscurify-ai sur GitHub](https://github.com/Obscurify-ai) — code source, licences, versions et README, vérifiés le 18 décembre 2026.',
-          '[Fiche Google Play](https://play.google.com/store/apps/details?id=ai.obscurify.play) et [page Android](https://obscurify.ai/android) — disponibilité de l\'application et date de mise à jour, vérifiées le 18 décembre 2026.',
+          '[Page du mode chiffré](https://obscurify.ai/end-to-end-encrypted-ai-chat) et [tutoriel du mode local](https://obscurify.ai/tutorials/local_mode) — fonctionnement et limites des deux modes.',
+          '[Obscurify-ai sur GitHub](https://github.com/Obscurify-ai) — code source, licences, versions et README.',
+          '[Fiche Google Play](https://play.google.com/store/apps/details?id=ai.obscurify.play) et [page Android](https://obscurify.ai/android) — disponibilité de l\'application et date de mise à jour.',
         ],
       },
       relatedReading: {
@@ -1721,12 +1721,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: '出典',
         items: [
-          '[Obscurify.ai公式サイト](https://obscurify.ai)と[Aboutページ](https://obscurify.ai/about) — 製品説明、運営者、開始時期、ゲストの制限。2026年12月18日確認。',
-          '[Obscurify.aiの料金](https://obscurify.ai/pricing) — プラン、請求。2026年12月18日確認。',
+          '[Obscurify.ai公式サイト](https://obscurify.ai)と[Aboutページ](https://obscurify.ai/about) — 製品説明、運営者、開始時期、ゲストの制限。',
+          '[Obscurify.aiの料金](https://obscurify.ai/pricing) — プラン、請求。',
           '[プライバシーポリシー](https://obscurify.ai/privacy)と[利用規約](https://obscurify.ai/terms) — データ、保存期間、提供元、支払い、利用資格。いずれも2026年12月11日更新。',
-          '[暗号化モードのページ](https://obscurify.ai/end-to-end-encrypted-ai-chat)と[ローカルモードのチュートリアル](https://obscurify.ai/tutorials/local_mode) — 両モードの仕組みと制限。2026年12月18日確認。',
-          '[GitHubのObscurify-ai](https://github.com/Obscurify-ai) — ソースコード、ライセンス、リリース、README。2026年12月18日確認。',
-          '[Google Playの掲載ページ](https://play.google.com/store/apps/details?id=ai.obscurify.play)と[Androidのページ](https://obscurify.ai/android) — アプリの提供状況と更新日。2026年12月18日確認。',
+          '[暗号化モードのページ](https://obscurify.ai/end-to-end-encrypted-ai-chat)と[ローカルモードのチュートリアル](https://obscurify.ai/tutorials/local_mode) — 両モードの仕組みと制限。',
+          '[GitHubのObscurify-ai](https://github.com/Obscurify-ai) — ソースコード、ライセンス、リリース、README。',
+          '[Google Playの掲載ページ](https://play.google.com/store/apps/details?id=ai.obscurify.play)と[Androidのページ](https://obscurify.ai/android) — アプリの提供状況と更新日。',
         ],
       },
       relatedReading: {
@@ -1825,7 +1825,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'Esta análise se baseia no site oficial, na política de privacidade e nos termos, nos repositórios públicos do GitHub e na página do Google Play, conferidos em 18 de dezembro de 2026. Não houve uso prático, análise de tráfego nem benchmarks.',
+            text: 'Esta análise se baseia no site oficial, na política de privacidade e nos termos, nos repositórios públicos do GitHub e na página do Google Play. Não houve uso prático, análise de tráfego nem benchmarks.',
           },
         ],
       },
@@ -2067,12 +2067,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Fontes',
         items: [
-          '[Site do Obscurify.ai](https://obscurify.ai) e [página About](https://obscurify.ai/about) — descrição do produto, operadora e data de lançamento, limites de visitante, conferidos em 18 de dezembro de 2026.',
-          '[Preços do Obscurify.ai](https://obscurify.ai/pricing) — planos e cobrança, conferidos em 18 de dezembro de 2026.',
+          '[Site do Obscurify.ai](https://obscurify.ai) e [página About](https://obscurify.ai/about) — descrição do produto, operadora e data de lançamento, limites de visitante.',
+          '[Preços do Obscurify.ai](https://obscurify.ai/pricing) — planos e cobrança.',
           '[Política de privacidade](https://obscurify.ai/privacy) e [termos de serviço](https://obscurify.ai/terms) — dados, retenção, provedores, pagamentos e elegibilidade; ambos atualizados em 11 de dezembro de 2026.',
-          '[Página do modo criptografado](https://obscurify.ai/end-to-end-encrypted-ai-chat) e [tutorial do modo local](https://obscurify.ai/tutorials/local_mode) — funcionamento e limites dos dois modos, conferidos em 18 de dezembro de 2026.',
-          '[Obscurify-ai no GitHub](https://github.com/Obscurify-ai) — código-fonte, licenças, versões e READMEs, conferidos em 18 de dezembro de 2026.',
-          '[Página no Google Play](https://play.google.com/store/apps/details?id=ai.obscurify.play) e [página do Android](https://obscurify.ai/android) — disponibilidade do app e data de atualização, conferidas em 18 de dezembro de 2026.',
+          '[Página do modo criptografado](https://obscurify.ai/end-to-end-encrypted-ai-chat) e [tutorial do modo local](https://obscurify.ai/tutorials/local_mode) — funcionamento e limites dos dois modos.',
+          '[Obscurify-ai no GitHub](https://github.com/Obscurify-ai) — código-fonte, licenças, versões e READMEs.',
+          '[Página no Google Play](https://play.google.com/store/apps/details?id=ai.obscurify.play) e [página do Android](https://obscurify.ai/android) — disponibilidade do app e data de atualização.',
         ],
       },
       relatedReading: {
@@ -2413,12 +2413,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'المصادر',
         items: [
-          '[موقع Obscurify.ai](https://obscurify.ai) و[صفحة About](https://obscurify.ai/about) — وصف المنتج والمشغّل وتاريخ الإطلاق وحدود الضيف، تم التحقق في 18 ديسمبر 2026.',
-          '[أسعار Obscurify.ai](https://obscurify.ai/pricing) — الخطط والفوترة، تم التحقق في 18 ديسمبر 2026.',
+          '[موقع Obscurify.ai](https://obscurify.ai) و[صفحة About](https://obscurify.ai/about) — وصف المنتج والمشغّل وتاريخ الإطلاق وحدود الضيف.',
+          '[أسعار Obscurify.ai](https://obscurify.ai/pricing) — الخطط والفوترة.',
           '[سياسة الخصوصية](https://obscurify.ai/privacy) و[شروط الخدمة](https://obscurify.ai/terms) — البيانات ومدة الاحتفاظ والمزوّدون والمدفوعات والأهلية؛ كلتاهما محدَّثة في 11 ديسمبر 2026.',
-          '[صفحة الوضع المشفر](https://obscurify.ai/end-to-end-encrypted-ai-chat) و[درس الوضع المحلي](https://obscurify.ai/tutorials/local_mode) — آلية الوضعين وحدودهما، تم التحقق في 18 ديسمبر 2026.',
-          '[Obscurify-ai على GitHub](https://github.com/Obscurify-ai) — الشيفرة المصدرية والتراخيص والإصدارات وملفات README، تم التحقق في 18 ديسمبر 2026.',
-          '[صفحة Google Play](https://play.google.com/store/apps/details?id=ai.obscurify.play) و[صفحة Android](https://obscurify.ai/android) — توفر التطبيق وتاريخ التحديث، تم التحقق في 18 ديسمبر 2026.',
+          '[صفحة الوضع المشفر](https://obscurify.ai/end-to-end-encrypted-ai-chat) و[درس الوضع المحلي](https://obscurify.ai/tutorials/local_mode) — آلية الوضعين وحدودهما.',
+          '[Obscurify-ai على GitHub](https://github.com/Obscurify-ai) — الشيفرة المصدرية والتراخيص والإصدارات وملفات README.',
+          '[صفحة Google Play](https://play.google.com/store/apps/details?id=ai.obscurify.play) و[صفحة Android](https://obscurify.ai/android) — توفر التطبيق وتاريخ التحديث.',
         ],
       },
       relatedReading: {
@@ -3105,12 +3105,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: '출처',
         items: [
-          '[Obscurify.ai 웹사이트](https://obscurify.ai)와 [About 페이지](https://obscurify.ai/about) — 제품 설명, 운영사, 출시 시점, 게스트 제한. 2026년 12월 18일 확인.',
-          '[Obscurify.ai 요금](https://obscurify.ai/pricing) — 요금제, 청구. 2026년 12월 18일 확인.',
+          '[Obscurify.ai 웹사이트](https://obscurify.ai)와 [About 페이지](https://obscurify.ai/about) — 제품 설명, 운영사, 출시 시점, 게스트 제한.',
+          '[Obscurify.ai 요금](https://obscurify.ai/pricing) — 요금제, 청구.',
           '[개인정보 처리방침](https://obscurify.ai/privacy)과 [이용약관](https://obscurify.ai/terms) — 데이터, 보관 기간, 제공업체, 결제, 이용 자격. 모두 2026년 12월 11일 갱신.',
-          '[암호화 모드 페이지](https://obscurify.ai/end-to-end-encrypted-ai-chat)와 [로컬 모드 튜토리얼](https://obscurify.ai/tutorials/local_mode) — 두 모드의 작동 방식과 한계. 2026년 12월 18일 확인.',
-          '[GitHub의 Obscurify-ai](https://github.com/Obscurify-ai) — 소스 코드, 라이선스, 릴리스, README. 2026년 12월 18일 확인.',
-          '[Google Play 등록 페이지](https://play.google.com/store/apps/details?id=ai.obscurify.play)와 [Android 페이지](https://obscurify.ai/android) — 앱 제공 여부와 업데이트 날짜. 2026년 12월 18일 확인.',
+          '[암호화 모드 페이지](https://obscurify.ai/end-to-end-encrypted-ai-chat)와 [로컬 모드 튜토리얼](https://obscurify.ai/tutorials/local_mode) — 두 모드의 작동 방식과 한계.',
+          '[GitHub의 Obscurify-ai](https://github.com/Obscurify-ai) — 소스 코드, 라이선스, 릴리스, README.',
+          '[Google Play 등록 페이지](https://play.google.com/store/apps/details?id=ai.obscurify.play)와 [Android 페이지](https://obscurify.ai/android) — 앱 제공 여부와 업데이트 날짜.',
         ],
       },
       relatedReading: {

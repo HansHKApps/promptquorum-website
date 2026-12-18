@@ -152,7 +152,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "This review is based on picoclaw.io, the GitHub repository and the documentation site, checked on 18 December 2026. PromptQuorum has not installed, run or benchmarked PicoClaw, so speed, memory use and answer quality are not assessed."
+            "text": "This review is based on picoclaw.io, the GitHub repository and the documentation site. PromptQuorum has not installed, run or benchmarked PicoClaw, so speed, memory use and answer quality are not assessed."
           }
         ]
       },
@@ -421,14 +421,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "sources",
         "title": "Sources",
         "items": [
-          "[PicoClaw website](https://picoclaw.io) — product overview, FAQ, hardware figures and footer links, checked 18 December 2026.",
-          "[PicoClaw download page](https://picoclaw.io/download) — download sources and the onboarding command, checked 18 December 2026.",
-          "[PicoClaw on GitHub](https://github.com/sipeed/picoclaw) — README, MIT licence, security notice and commit history, checked 18 December 2026.",
-          "[PicoClaw releases](https://github.com/sipeed/picoclaw/releases) — version 0.3.1 of 3 July 2026 and its file list, checked 18 December 2026.",
-          "[PicoClaw documentation](https://docs.picoclaw.io) — chat channels, Android installation and configuration guides, checked 18 December 2026.",
-          "[National Vulnerability Database](https://nvd.nist.gov/vuln/detail/CVE-2026-36045) — the CVE records named above, checked 18 December 2026.",
+          "[PicoClaw website](https://picoclaw.io) — product overview, FAQ, hardware figures and footer links.",
+          "[PicoClaw download page](https://picoclaw.io/download) — download sources and the onboarding command.",
+          "[PicoClaw on GitHub](https://github.com/sipeed/picoclaw) — README, MIT licence, security notice and commit history.",
+          "[PicoClaw releases](https://github.com/sipeed/picoclaw/releases) — version 0.3.1 of 3 July 2026 and its file list.",
+          "[PicoClaw documentation](https://docs.picoclaw.io) — chat channels, Android installation and configuration guides.",
+          "[National Vulnerability Database](https://nvd.nist.gov/vuln/detail/CVE-2026-36045) — the CVE records named above.",
           "[Pull request 3500](https://github.com/sipeed/picoclaw/pull/3500) — report that the command filter can still be bypassed, open when checked on 18 December 2026.",
-          "[agent.go in PicoClaw 0.3.1](https://github.com/sipeed/picoclaw/blob/v0.3.1/pkg/agent/agent.go) — the reload code for approval hooks, checked 18 December 2026."
+          "[agent.go in PicoClaw 0.3.1](https://github.com/sipeed/picoclaw/blob/v0.3.1/pkg/agent/agent.go) — the reload code for approval hooks."
         ]
       },
       "relatedReading": {
@@ -658,7 +658,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Diese Rezension stützt sich auf picoclaw.io, das GitHub-Repository und die Dokumentationsseite, geprüft am 18. Dezember 2026. PromptQuorum hat PicoClaw weder installiert noch ausgeführt oder gemessen; Geschwindigkeit, Speicherbedarf und Antwortqualität werden daher nicht bewertet."
+            "text": "Diese Rezension stützt sich auf picoclaw.io, das GitHub-Repository und die Dokumentationsseite. PromptQuorum hat PicoClaw weder installiert noch ausgeführt oder gemessen; Geschwindigkeit, Speicherbedarf und Antwortqualität werden daher nicht bewertet."
           }
         ]
       },
@@ -927,14 +927,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "sources",
         "title": "Quellen",
         "items": [
-          "[PicoClaw-Website](https://picoclaw.io) — Produktübersicht, FAQ, Hardwareangaben und Fußzeilenlinks, geprüft am 18. Dezember 2026.",
-          "[PicoClaw-Download-Seite](https://picoclaw.io/download) — Bezugsquellen und Onboarding-Befehl, geprüft am 18. Dezember 2026.",
-          "[PicoClaw auf GitHub](https://github.com/sipeed/picoclaw) — README, MIT-Lizenz, Sicherheitshinweis und Commit-Verlauf, geprüft am 18. Dezember 2026.",
-          "[PicoClaw-Releases](https://github.com/sipeed/picoclaw/releases) — Version 0.3.1 vom 3. Juli 2026 und ihre Dateiliste, geprüft am 18. Dezember 2026.",
-          "[PicoClaw-Dokumentation](https://docs.picoclaw.io) — Chat-Kanäle, Android-Installation und Konfigurationsanleitungen, geprüft am 18. Dezember 2026.",
-          "[National Vulnerability Database](https://nvd.nist.gov/vuln/detail/CVE-2026-36045) — die oben genannten CVE-Einträge, geprüft am 18. Dezember 2026.",
+          "[PicoClaw-Website](https://picoclaw.io) — Produktübersicht, FAQ, Hardwareangaben und Fußzeilenlinks.",
+          "[PicoClaw-Download-Seite](https://picoclaw.io/download) — Bezugsquellen und Onboarding-Befehl.",
+          "[PicoClaw auf GitHub](https://github.com/sipeed/picoclaw) — README, MIT-Lizenz, Sicherheitshinweis und Commit-Verlauf.",
+          "[PicoClaw-Releases](https://github.com/sipeed/picoclaw/releases) — Version 0.3.1 vom 3. Juli 2026 und ihre Dateiliste.",
+          "[PicoClaw-Dokumentation](https://docs.picoclaw.io) — Chat-Kanäle, Android-Installation und Konfigurationsanleitungen.",
+          "[National Vulnerability Database](https://nvd.nist.gov/vuln/detail/CVE-2026-36045) — die oben genannten CVE-Einträge.",
           "[Pull Request 3500](https://github.com/sipeed/picoclaw/pull/3500) — Meldung, dass sich der Befehlsfilter weiterhin umgehen lässt, bei der Prüfung am 18. Dezember 2026 offen.",
-          "[agent.go in PicoClaw 0.3.1](https://github.com/sipeed/picoclaw/blob/v0.3.1/pkg/agent/agent.go) — der Code zum Neuladen der Freigabe-Hooks, geprüft am 18. Dezember 2026."
+          "[agent.go in PicoClaw 0.3.1](https://github.com/sipeed/picoclaw/blob/v0.3.1/pkg/agent/agent.go) — der Code zum Neuladen der Freigabe-Hooks."
         ]
       },
       "relatedReading": {
@@ -1091,7 +1091,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Esta reseña se basa en picoclaw.io, el repositorio de GitHub y el sitio de documentación, comprobados el 18 de diciembre de 2026. PromptQuorum no ha instalado, ejecutado ni medido PicoClaw, así que no se evalúan la velocidad, el uso de memoria ni la calidad de las respuestas."
+            "text": "Esta reseña se basa en picoclaw.io, el repositorio de GitHub y el sitio de documentación. PromptQuorum no ha instalado, ejecutado ni medido PicoClaw, así que no se evalúan la velocidad, el uso de memoria ni la calidad de las respuestas."
           }
         ]
       },
@@ -1360,14 +1360,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "sources",
         "title": "Fuentes",
         "items": [
-          "[Sitio web de PicoClaw](https://picoclaw.io) — resumen del producto, preguntas frecuentes, cifras de hardware y enlaces del pie, comprobado el 18 de diciembre de 2026.",
-          "[Página de descargas de PicoClaw](https://picoclaw.io/download) — fuentes de descarga y comando de onboarding, comprobada el 18 de diciembre de 2026.",
-          "[PicoClaw en GitHub](https://github.com/sipeed/picoclaw) — README, licencia MIT, aviso de seguridad e historial de commits, comprobado el 18 de diciembre de 2026.",
-          "[Versiones de PicoClaw](https://github.com/sipeed/picoclaw/releases) — versión 0.3.1 del 3 de julio de 2026 y su lista de archivos, comprobado el 18 de diciembre de 2026.",
-          "[Documentación de PicoClaw](https://docs.picoclaw.io) — canales de chat, instalación en Android y guías de configuración, comprobada el 18 de diciembre de 2026.",
-          "[National Vulnerability Database](https://nvd.nist.gov/vuln/detail/CVE-2026-36045) — las entradas CVE citadas arriba, comprobado el 18 de diciembre de 2026.",
+          "[Sitio web de PicoClaw](https://picoclaw.io) — resumen del producto, preguntas frecuentes, cifras de hardware y enlaces del pie.",
+          "[Página de descargas de PicoClaw](https://picoclaw.io/download) — fuentes de descarga y comando de onboarding.",
+          "[PicoClaw en GitHub](https://github.com/sipeed/picoclaw) — README, licencia MIT, aviso de seguridad e historial de commits.",
+          "[Versiones de PicoClaw](https://github.com/sipeed/picoclaw/releases) — versión 0.3.1 del 3 de julio de 2026 y su lista de archivos.",
+          "[Documentación de PicoClaw](https://docs.picoclaw.io) — canales de chat, instalación en Android y guías de configuración.",
+          "[National Vulnerability Database](https://nvd.nist.gov/vuln/detail/CVE-2026-36045) — las entradas CVE citadas arriba.",
           "[Pull request 3500](https://github.com/sipeed/picoclaw/pull/3500) — aviso de que el filtro de comandos aún puede saltarse, abierto al comprobarlo el 18 de diciembre de 2026.",
-          "[agent.go en PicoClaw 0.3.1](https://github.com/sipeed/picoclaw/blob/v0.3.1/pkg/agent/agent.go) — el código de recarga de los hooks de aprobación, comprobado el 18 de diciembre de 2026."
+          "[agent.go en PicoClaw 0.3.1](https://github.com/sipeed/picoclaw/blob/v0.3.1/pkg/agent/agent.go) — el código de recarga de los hooks de aprobación."
         ]
       },
       "relatedReading": {
@@ -1524,7 +1524,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Cet avis s’appuie sur picoclaw.io, le dépôt GitHub et le site de documentation, consultés le 18 décembre 2026. PromptQuorum n’a ni installé, ni exécuté, ni mesuré PicoClaw : la vitesse, la consommation de mémoire et la qualité des réponses ne sont donc pas évaluées."
+            "text": "Cet avis s’appuie sur picoclaw.io, le dépôt GitHub et le site de documentation. PromptQuorum n’a ni installé, ni exécuté, ni mesuré PicoClaw : la vitesse, la consommation de mémoire et la qualité des réponses ne sont donc pas évaluées."
           }
         ]
       },
@@ -1793,14 +1793,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "sources",
         "title": "Sources",
         "items": [
-          "[Site de PicoClaw](https://picoclaw.io) — présentation du produit, FAQ, chiffres matériels et liens de pied de page, consulté le 18 décembre 2026.",
-          "[Page de téléchargement de PicoClaw](https://picoclaw.io/download) — sources de téléchargement et commande d’onboarding, consultée le 18 décembre 2026.",
-          "[PicoClaw sur GitHub](https://github.com/sipeed/picoclaw) — README, licence MIT, avis de sécurité et historique des commits, consulté le 18 décembre 2026.",
-          "[Versions de PicoClaw](https://github.com/sipeed/picoclaw/releases) — version 0.3.1 du 3 juillet 2026 et sa liste de fichiers, consulté le 18 décembre 2026.",
-          "[Documentation de PicoClaw](https://docs.picoclaw.io) — canaux de chat, installation Android et guides de configuration, consultée le 18 décembre 2026.",
-          "[National Vulnerability Database](https://nvd.nist.gov/vuln/detail/CVE-2026-36045) — les entrées CVE citées ci-dessus, consulté le 18 décembre 2026.",
+          "[Site de PicoClaw](https://picoclaw.io) — présentation du produit, FAQ, chiffres matériels et liens de pied de page.",
+          "[Page de téléchargement de PicoClaw](https://picoclaw.io/download) — sources de téléchargement et commande d’onboarding.",
+          "[PicoClaw sur GitHub](https://github.com/sipeed/picoclaw) — README, licence MIT, avis de sécurité et historique des commits.",
+          "[Versions de PicoClaw](https://github.com/sipeed/picoclaw/releases) — version 0.3.1 du 3 juillet 2026 et sa liste de fichiers.",
+          "[Documentation de PicoClaw](https://docs.picoclaw.io) — canaux de chat, installation Android et guides de configuration.",
+          "[National Vulnerability Database](https://nvd.nist.gov/vuln/detail/CVE-2026-36045) — les entrées CVE citées ci-dessus.",
           "[Pull request 3500](https://github.com/sipeed/picoclaw/pull/3500) — signalement d’un contournement encore possible du filtre de commandes, ouverte lors de la consultation le 18 décembre 2026.",
-          "[agent.go dans PicoClaw 0.3.1](https://github.com/sipeed/picoclaw/blob/v0.3.1/pkg/agent/agent.go) — le code de rechargement des hooks d’approbation, consulté le 18 décembre 2026."
+          "[agent.go dans PicoClaw 0.3.1](https://github.com/sipeed/picoclaw/blob/v0.3.1/pkg/agent/agent.go) — le code de rechargement des hooks d’approbation."
         ]
       },
       "relatedReading": {
@@ -2226,14 +2226,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "sources",
         "title": "情報源",
         "items": [
-          "[PicoClaw公式サイト](https://picoclaw.io) — 製品概要、FAQ、ハードウェアの数値、フッターのリンク。2026年12月18日確認。",
-          "[PicoClawのダウンロードページ](https://picoclaw.io/download) — ダウンロード元とオンボーディングのコマンド。2026年12月18日確認。",
-          "[GitHubのPicoClaw](https://github.com/sipeed/picoclaw) — README、MITライセンス、セキュリティに関する注意、コミット履歴。2026年12月18日確認。",
-          "[PicoClawのリリース](https://github.com/sipeed/picoclaw/releases) — 2026年7月3日のバージョン0.3.1とファイル一覧。2026年12月18日確認。",
-          "[PicoClawのドキュメント](https://docs.picoclaw.io) — チャットチャンネル、Androidへのインストール、設定ガイド。2026年12月18日確認。",
-          "[National Vulnerability Database](https://nvd.nist.gov/vuln/detail/CVE-2026-36045) — 上記のCVE項目。2026年12月18日確認。",
+          "[PicoClaw公式サイト](https://picoclaw.io) — 製品概要、FAQ、ハードウェアの数値、フッターのリンク。",
+          "[PicoClawのダウンロードページ](https://picoclaw.io/download) — ダウンロード元とオンボーディングのコマンド。",
+          "[GitHubのPicoClaw](https://github.com/sipeed/picoclaw) — README、MITライセンス、セキュリティに関する注意、コミット履歴。",
+          "[PicoClawのリリース](https://github.com/sipeed/picoclaw/releases) — 2026年7月3日のバージョン0.3.1とファイル一覧。",
+          "[PicoClawのドキュメント](https://docs.picoclaw.io) — チャットチャンネル、Androidへのインストール、設定ガイド。",
+          "[National Vulnerability Database](https://nvd.nist.gov/vuln/detail/CVE-2026-36045) — 上記のCVE項目。",
           "[プルリクエスト3500](https://github.com/sipeed/picoclaw/pull/3500) — コマンドフィルターがまだ回避できるという報告。2026年12月18日の確認時点で未マージ。",
-          "[PicoClaw 0.3.1のagent.go](https://github.com/sipeed/picoclaw/blob/v0.3.1/pkg/agent/agent.go) — 承認フックの再読み込みコード。2026年12月18日確認。"
+          "[PicoClaw 0.3.1のagent.go](https://github.com/sipeed/picoclaw/blob/v0.3.1/pkg/agent/agent.go) — 承認フックの再読み込みコード。"
         ]
       },
       "relatedReading": {
@@ -2391,7 +2391,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Esta análise se baseia no picoclaw.io, no repositório do GitHub e no site de documentação, consultados em 18 de dezembro de 2026. A PromptQuorum não instalou, executou nem mediu o PicoClaw, portanto velocidade, uso de memória e qualidade das respostas não são avaliados."
+            "text": "Esta análise se baseia no picoclaw.io, no repositório do GitHub e no site de documentação. A PromptQuorum não instalou, executou nem mediu o PicoClaw, portanto velocidade, uso de memória e qualidade das respostas não são avaliados."
           }
         ]
       },
@@ -2660,14 +2660,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "sources",
         "title": "Fontes",
         "items": [
-          "[Site do PicoClaw](https://picoclaw.io) — visão geral do produto, FAQ, números de hardware e links do rodapé, consultado em 18 de dezembro de 2026.",
-          "[Página de download do PicoClaw](https://picoclaw.io/download) — fontes de download e comando de onboarding, consultada em 18 de dezembro de 2026.",
-          "[PicoClaw no GitHub](https://github.com/sipeed/picoclaw) — README, licença MIT, aviso de segurança e histórico de commits, consultado em 18 de dezembro de 2026.",
-          "[Versões do PicoClaw](https://github.com/sipeed/picoclaw/releases) — versão 0.3.1 de 3 de julho de 2026 e sua lista de arquivos, consultado em 18 de dezembro de 2026.",
-          "[Documentação do PicoClaw](https://docs.picoclaw.io) — canais de chat, instalação no Android e guias de configuração, consultada em 18 de dezembro de 2026.",
-          "[National Vulnerability Database](https://nvd.nist.gov/vuln/detail/CVE-2026-36045) — os registros CVE citados acima, consultado em 18 de dezembro de 2026.",
+          "[Site do PicoClaw](https://picoclaw.io) — visão geral do produto, FAQ, números de hardware e links do rodapé.",
+          "[Página de download do PicoClaw](https://picoclaw.io/download) — fontes de download e comando de onboarding.",
+          "[PicoClaw no GitHub](https://github.com/sipeed/picoclaw) — README, licença MIT, aviso de segurança e histórico de commits.",
+          "[Versões do PicoClaw](https://github.com/sipeed/picoclaw/releases) — versão 0.3.1 de 3 de julho de 2026 e sua lista de arquivos.",
+          "[Documentação do PicoClaw](https://docs.picoclaw.io) — canais de chat, instalação no Android e guias de configuração.",
+          "[National Vulnerability Database](https://nvd.nist.gov/vuln/detail/CVE-2026-36045) — os registros CVE citados acima.",
           "[Pull request 3500](https://github.com/sipeed/picoclaw/pull/3500) — relato de que o filtro de comandos ainda pode ser contornado, aberto na consulta de 18 de dezembro de 2026.",
-          "[agent.go no PicoClaw 0.3.1](https://github.com/sipeed/picoclaw/blob/v0.3.1/pkg/agent/agent.go) — o código de recarga dos hooks de aprovação, consultado em 18 de dezembro de 2026."
+          "[agent.go no PicoClaw 0.3.1](https://github.com/sipeed/picoclaw/blob/v0.3.1/pkg/agent/agent.go) — o código de recarga dos hooks de aprovação."
         ]
       },
       "relatedReading": {
@@ -3960,14 +3960,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "sources",
         "title": "출처",
         "items": [
-          "[PicoClaw 웹사이트](https://picoclaw.io) — 제품 개요, FAQ, 하드웨어 수치, 푸터 링크. 2026년 12월 18일 확인.",
-          "[PicoClaw 다운로드 페이지](https://picoclaw.io/download) — 다운로드 출처와 온보딩 명령. 2026년 12월 18일 확인.",
-          "[GitHub의 PicoClaw](https://github.com/sipeed/picoclaw) — README, MIT 라이선스, 보안 안내, 커밋 기록. 2026년 12월 18일 확인.",
-          "[PicoClaw 릴리스](https://github.com/sipeed/picoclaw/releases) — 2026년 7월 3일의 버전 0.3.1과 파일 목록. 2026년 12월 18일 확인.",
-          "[PicoClaw 문서](https://docs.picoclaw.io) — 채팅 채널, Android 설치, 설정 가이드. 2026년 12월 18일 확인.",
-          "[National Vulnerability Database](https://nvd.nist.gov/vuln/detail/CVE-2026-36045) — 위에서 언급한 CVE 항목. 2026년 12월 18일 확인.",
+          "[PicoClaw 웹사이트](https://picoclaw.io) — 제품 개요, FAQ, 하드웨어 수치, 푸터 링크.",
+          "[PicoClaw 다운로드 페이지](https://picoclaw.io/download) — 다운로드 출처와 온보딩 명령.",
+          "[GitHub의 PicoClaw](https://github.com/sipeed/picoclaw) — README, MIT 라이선스, 보안 안내, 커밋 기록.",
+          "[PicoClaw 릴리스](https://github.com/sipeed/picoclaw/releases) — 2026년 7월 3일의 버전 0.3.1과 파일 목록.",
+          "[PicoClaw 문서](https://docs.picoclaw.io) — 채팅 채널, Android 설치, 설정 가이드.",
+          "[National Vulnerability Database](https://nvd.nist.gov/vuln/detail/CVE-2026-36045) — 위에서 언급한 CVE 항목.",
           "[풀 리퀘스트 3500](https://github.com/sipeed/picoclaw/pull/3500) — 명령 필터를 여전히 우회할 수 있다는 보고. 2026년 12월 18일 확인 시점에 열려 있음.",
-          "[PicoClaw 0.3.1의 agent.go](https://github.com/sipeed/picoclaw/blob/v0.3.1/pkg/agent/agent.go) — 승인 훅 다시 불러오기 코드. 2026년 12월 18일 확인."
+          "[PicoClaw 0.3.1의 agent.go](https://github.com/sipeed/picoclaw/blob/v0.3.1/pkg/agent/agent.go) — 승인 훅 다시 불러오기 코드."
         ]
       },
       "relatedReading": {

@@ -332,8 +332,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Sources',
         items: [
-          '[Castmates on the App Store](https://apps.apple.com/us/app/castmates-ai-characters/id6785844694) — price, version history, requirements, age rating and privacy label, read on 18 December 2026.',
-          '[Castmates website](https://get-castmates.com) — features, pricing, on-device claims and FAQ, read on 18 December 2026.',
+          '[Castmates on the App Store](https://apps.apple.com/us/app/castmates-ai-characters/id6785844694) — price, version history, requirements, age rating and privacy label.',
+          '[Castmates website](https://get-castmates.com) — features, pricing, on-device claims and FAQ.',
           '[Castmates privacy policy](https://get-castmates.com/privacy) — data handling, analytics and model hosting, dated 10 October 2026.',
           '[Castmates content and safety page](https://get-castmates.com/age-suitability) — age gating, Mature mode and content filter (dated 30 June 2026).',
           'Developer message to PromptQuorum, 26 October 2026 — updated character and scenario counts, the on-device speech recognition and voice engines, and the card import details; not independently verified.',
@@ -479,7 +479,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'Diese Rezension stützt sich auf den App-Store-Eintrag, die Website des Entwicklers sowie dessen Datenschutz- und Inhaltsseiten, geprüft am 18. Dezember 2026. PromptQuorum hat die App weder installiert noch getestet oder gemessen.',
+            text: 'Diese Rezension stützt sich auf den App-Store-Eintrag, die Website des Entwicklers sowie dessen Datenschutz- und Inhaltsseiten. PromptQuorum hat die App weder installiert noch getestet oder gemessen.',
           },
         ],
       },
@@ -511,7 +511,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pricing',
         title: 'Preise',
         content: [
-          '**Castmates ist kostenlos ladbar, und Pro wird als Monats- oder Jahresabo oder als einmaliger Lifetime-Kauf verkauft.** Die Preise stammen aus dem deutschen App Store (Stand 18. Dezember 2026) und unterscheiden sich je nach Storefront. Abos verlängern sich, bis Sie im App Store kündigen.',
+          '**Castmates ist kostenlos ladbar, und Pro wird als Monats- oder Jahresabo oder als einmaliger Lifetime-Kauf verkauft.** Die Preise stammen aus dem deutschen App Store und unterscheiden sich je nach Storefront. Abos verlängern sich, bis Sie im App Store kündigen.',
         ],
         columns: ['Tarif', 'Enthalten', 'Preis (DE-Store)'],
         rows: [
@@ -703,8 +703,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Quellen',
         items: [
-          '[Castmates im App Store](https://apps.apple.com/us/app/castmates-ai-characters/id6785844694) — Preis, Versionshistorie, Anforderungen, Altersfreigabe und Datenschutzlabel, geprüft am 18. Dezember 2026.',
-          '[Castmates-Website](https://get-castmates.com) — Funktionen, Preise, Angaben zur Ausführung auf dem Gerät und FAQ, geprüft am 18. Dezember 2026.',
+          '[Castmates im App Store](https://apps.apple.com/us/app/castmates-ai-characters/id6785844694) — Preis, Versionshistorie, Anforderungen, Altersfreigabe und Datenschutzlabel.',
+          '[Castmates-Website](https://get-castmates.com) — Funktionen, Preise, Angaben zur Ausführung auf dem Gerät und FAQ.',
           '[Castmates-Datenschutzerklärung](https://get-castmates.com/privacy) — Datenverarbeitung, Analysen und Modell-Hosting, zuletzt aktualisiert am 10. Oktober 2026.',
           '[Castmates-Seite zu Inhalten und Sicherheit](https://get-castmates.com/age-suitability) — Altersprüfung, Mature-Modus und Inhaltsfilter. Stand 30. Juni 2026.',
           'Nachricht des Entwicklers an PromptQuorum, 26. Oktober 2026 — aktualisierte Charakter- und Szenarienzahlen, die Spracherkennungs- und Stimm-Engines auf dem Gerät und Details zum Kartenimport; nicht unabhängig verifiziert.',
@@ -818,7 +818,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'Esta reseña se basa en la ficha del App Store, el sitio web del desarrollador y sus páginas de privacidad y contenido, comprobados el 18 de diciembre de 2026. PromptQuorum no ha instalado, probado ni medido la app.',
+            text: 'Esta reseña se basa en la ficha del App Store, el sitio web del desarrollador y sus páginas de privacidad y contenido. PromptQuorum no ha instalado, probado ni medido la app.',
           },
         ],
       },
@@ -1042,8 +1042,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Fuentes',
         items: [
-          '[Castmates en el App Store](https://apps.apple.com/us/app/castmates-ai-characters/id6785844694) — precio, historial de versiones, requisitos, clasificación por edad y etiqueta de privacidad, comprobados el 18 de diciembre de 2026.',
-          '[Sitio web de Castmates](https://get-castmates.com) — funciones, precios, afirmaciones sobre el funcionamiento en el dispositivo y preguntas frecuentes, comprobados el 18 de diciembre de 2026.',
+          '[Castmates en el App Store](https://apps.apple.com/us/app/castmates-ai-characters/id6785844694) — precio, historial de versiones, requisitos, clasificación por edad y etiqueta de privacidad.',
+          '[Sitio web de Castmates](https://get-castmates.com) — funciones, precios, afirmaciones sobre el funcionamiento en el dispositivo y preguntas frecuentes.',
           '[Política de privacidad de Castmates](https://get-castmates.com/privacy) — tratamiento de datos, analítica y alojamiento del modelo, actualizada por última vez el 10 de octubre de 2026.',
           '[Página de contenido y seguridad de Castmates](https://get-castmates.com/age-suitability) — verificación de edad, modo Mature y filtro de contenido. Actualizada el 30 de junio de 2026.',
           'Mensaje del desarrollador a PromptQuorum, 26 de octubre de 2026 — recuentos actualizados de personajes y escenarios, los motores de reconocimiento y voz en el dispositivo y los detalles de la importación de tarjetas; no verificado de forma independiente.',
@@ -1157,7 +1157,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'Ce test repose sur la fiche App Store, le site du développeur et ses pages de confidentialité et de contenu, vérifiés le 18 décembre 2026. PromptQuorum n\'a ni installé, ni testé, ni mesuré l\'appli.',
+            text: 'Ce test repose sur la fiche App Store, le site du développeur et ses pages de confidentialité et de contenu. PromptQuorum n\'a ni installé, ni testé, ni mesuré l\'appli.',
           },
         ],
       },
@@ -1381,8 +1381,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Sources',
         items: [
-          '[Castmates sur l\'App Store](https://apps.apple.com/us/app/castmates-ai-characters/id6785844694) — prix, historique des versions, prérequis, classification d\'âge et étiquette de confidentialité, vérifiés le 18 décembre 2026.',
-          '[Site web de Castmates](https://get-castmates.com) — fonctions, tarifs, affirmations sur le fonctionnement sur l\'appareil et FAQ, vérifiés le 18 décembre 2026.',
+          '[Castmates sur l\'App Store](https://apps.apple.com/us/app/castmates-ai-characters/id6785844694) — prix, historique des versions, prérequis, classification d\'âge et étiquette de confidentialité.',
+          '[Site web de Castmates](https://get-castmates.com) — fonctions, tarifs, affirmations sur le fonctionnement sur l\'appareil et FAQ.',
           '[Politique de confidentialité de Castmates](https://get-castmates.com/privacy) — traitement des données, analyses et hébergement du modèle, mise à jour le 10 octobre 2026.',
           '[Page contenu et sécurité de Castmates](https://get-castmates.com/age-suitability) — vérification d\'âge, mode Mature et filtre de contenu. Mise à jour le 30 juin 2026.',
           'Message du développeur à PromptQuorum, 26 octobre 2026 — nombres de personnages et de scénarios mis à jour, moteurs de reconnaissance et de voix sur l\'appareil et détails de l\'import de cartes ; non vérifié de manière indépendante.',
@@ -1720,8 +1720,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: '情報源',
         items: [
-          '[App StoreのCastmates](https://apps.apple.com/us/app/castmates-ai-characters/id6785844694) — 価格、バージョン履歴、要件、年齢区分、プライバシーラベル。2026年12月18日確認。',
-          '[Castmates公式サイト](https://get-castmates.com) — 機能、料金、端末上での動作に関する主張、FAQ。2026年12月18日確認。',
+          '[App StoreのCastmates](https://apps.apple.com/us/app/castmates-ai-characters/id6785844694) — 価格、バージョン履歴、要件、年齢区分、プライバシーラベル。',
+          '[Castmates公式サイト](https://get-castmates.com) — 機能、料金、端末上での動作に関する主張、FAQ。',
           '[Castmatesプライバシーポリシー](https://get-castmates.com/privacy) — データの扱い、分析、モデルのホスティング。2026年10月10日更新。',
           '[Castmatesのコンテンツと安全のページ](https://get-castmates.com/age-suitability) — 年齢確認、Matureモード、コンテンツフィルター。2026年6月30日更新。',
           '開発者からPromptQuorumへのメッセージ（2026年10月26日）— 更新されたキャラクター数とシナリオ数、端末上の音声認識・音声エンジン、カードのインポートの詳細。独立した検証はしていません。',
@@ -1835,7 +1835,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'Esta análise se baseia na página da App Store, no site do desenvolvedor e em suas páginas de privacidade e conteúdo, verificados em 18 de dezembro de 2026. A PromptQuorum não instalou, testou nem mediu o app.',
+            text: 'Esta análise se baseia na página da App Store, no site do desenvolvedor e em suas páginas de privacidade e conteúdo. A PromptQuorum não instalou, testou nem mediu o app.',
           },
         ],
       },
@@ -2059,8 +2059,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Fontes',
         items: [
-          '[Castmates na App Store](https://apps.apple.com/us/app/castmates-ai-characters/id6785844694) — preço, histórico de versões, requisitos, classificação etária e rótulo de privacidade, verificados em 18 de dezembro de 2026.',
-          '[Site do Castmates](https://get-castmates.com) — recursos, preços, afirmações sobre o funcionamento no aparelho e FAQ, verificados em 18 de dezembro de 2026.',
+          '[Castmates na App Store](https://apps.apple.com/us/app/castmates-ai-characters/id6785844694) — preço, histórico de versões, requisitos, classificação etária e rótulo de privacidade.',
+          '[Site do Castmates](https://get-castmates.com) — recursos, preços, afirmações sobre o funcionamento no aparelho e FAQ.',
           '[Política de privacidade do Castmates](https://get-castmates.com/privacy) — tratamento de dados, análises e hospedagem do modelo, atualizada em 10 de outubro de 2026.',
           '[Página de conteúdo e segurança do Castmates](https://get-castmates.com/age-suitability) — verificação de idade, modo Mature e filtro de conteúdo. Atualizada em 30 de junho de 2026.',
           'Mensagem do desenvolvedor à PromptQuorum, 26 de outubro de 2026 — contagens atualizadas de personagens e cenários, os mecanismos de reconhecimento e voz no aparelho e os detalhes da importação de cartões; não verificado de forma independente.',
@@ -2398,8 +2398,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'المصادر',
         items: [
-          '[Castmates على App Store](https://apps.apple.com/us/app/castmates-ai-characters/id6785844694) — السعر وسجل الإصدارات والمتطلبات والتصنيف العمري وبطاقة الخصوصية، جرى التحقق منها في 18 ديسمبر 2026.',
-          '[موقع Castmates](https://get-castmates.com) — الميزات والأسعار وادعاءات التشغيل على الجهاز والأسئلة الشائعة، جرى التحقق منها في 18 ديسمبر 2026.',
+          '[Castmates على App Store](https://apps.apple.com/us/app/castmates-ai-characters/id6785844694) — السعر وسجل الإصدارات والمتطلبات والتصنيف العمري وبطاقة الخصوصية.',
+          '[موقع Castmates](https://get-castmates.com) — الميزات والأسعار وادعاءات التشغيل على الجهاز والأسئلة الشائعة.',
           '[سياسة خصوصية Castmates](https://get-castmates.com/privacy) — معالجة البيانات والتحليلات واستضافة النموذج، محدّثة في 10 أكتوبر 2026.',
           '[صفحة المحتوى والأمان في Castmates](https://get-castmates.com/age-suitability) — التحقق من العمر ووضع Mature ومرشّح المحتوى. محدّثة في 30 يونيو 2026.',
           'رسالة من المطوّر إلى PromptQuorum، 26 أكتوبر 2026 — أعداد الشخصيات والسيناريوهات المحدّثة، ومحرّكا التعرف على الكلام والصوت على الجهاز، وتفاصيل استيراد البطاقات؛ لم يجرِ التحقق منها بصورة مستقلة.',
@@ -3076,8 +3076,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: '출처',
         items: [
-          '[App Store의 Castmates](https://apps.apple.com/us/app/castmates-ai-characters/id6785844694) — 가격, 버전 기록, 요구 사항, 연령 등급, 개인정보 라벨. 2026년 12월 18일 확인.',
-          '[Castmates 웹사이트](https://get-castmates.com) — 기능, 가격, 기기 내 실행 주장, FAQ. 2026년 12월 18일 확인.',
+          '[App Store의 Castmates](https://apps.apple.com/us/app/castmates-ai-characters/id6785844694) — 가격, 버전 기록, 요구 사항, 연령 등급, 개인정보 라벨.',
+          '[Castmates 웹사이트](https://get-castmates.com) — 기능, 가격, 기기 내 실행 주장, FAQ.',
           '[Castmates 개인정보 처리방침](https://get-castmates.com/privacy) — 데이터 처리, 분석, 모델 호스팅. 2026년 10월 10일 업데이트.',
           '[Castmates 콘텐츠 및 안전 페이지](https://get-castmates.com/age-suitability) — 연령 확인, Mature 모드, 콘텐츠 필터. 2026년 6월 30일 업데이트.',
           '개발자가 PromptQuorum에 보낸 메시지(2026년 10월 26일) — 갱신된 캐릭터·시나리오 수, 기기 내 음성 인식·음성 엔진, 카드 가져오기 세부 사항. 독립적으로 검증되지 않음.',

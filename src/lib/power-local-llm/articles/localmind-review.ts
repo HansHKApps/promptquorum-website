@@ -108,7 +108,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'This review is based on the Google Play and App Store listings, the privacy policy, the developer site, and the public GitHub repository (README, license, releases, and release notes), checked on 18 December 2026. PromptQuorum has not tested or benchmarked the app.',
+            text: 'This review is based on the Google Play and App Store listings, the privacy policy, the developer site, and the public GitHub repository (README, license, releases, and release notes). PromptQuorum has not tested or benchmarked the app.',
           },
         ],
       },
@@ -382,7 +382,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Sources',
         items: [
-          '[LocalMind on Google Play](https://play.google.com/store/apps/details?id=pro.momin.localmind) — description, developer link, download count, rating, Data safety section, and update date, checked 18 December 2026.',
+          '[LocalMind on Google Play](https://play.google.com/store/apps/details?id=pro.momin.localmind) — description, developer link, download count, rating, Data safety section, and update date.',
           '[LocalMind on the App Store](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480) — description, version, release notes, requirements, ratings, and privacy label.',
           '[LocalMind on GitHub](https://github.com/abdulmominsakib/localmind) — README, MIT license, releases, release notes, and build file.',
           '[Privacy Policy for LocalMind](https://momin.pro/privacy-policy-localmind) — data-handling and storage statements, effective 1 April 2026.',
@@ -532,7 +532,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'Diese Rezension stützt sich auf die Einträge bei Google Play und im App Store, die Datenschutzerklärung, die Entwickler-Website und das öffentliche GitHub-Repository (README, Lizenz, Releases und Release Notes), geprüft am 18. Dezember 2026. PromptQuorum hat die App weder getestet noch Benchmarks durchgeführt.',
+            text: 'Diese Rezension stützt sich auf die Einträge bei Google Play und im App Store, die Datenschutzerklärung, die Entwickler-Website und das öffentliche GitHub-Repository (README, Lizenz, Releases und Release Notes). PromptQuorum hat die App weder getestet noch Benchmarks durchgeführt.',
           },
         ],
       },
@@ -806,7 +806,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Quellen',
         items: [
-          '[LocalMind bei Google Play](https://play.google.com/store/apps/details?id=pro.momin.localmind) — Beschreibung, Entwicklerlink, Download-Zahl, Bewertung, Bereich „Datensicherheit“ und Update-Datum, geprüft am 18. Dezember 2026.',
+          '[LocalMind bei Google Play](https://play.google.com/store/apps/details?id=pro.momin.localmind) — Beschreibung, Entwicklerlink, Download-Zahl, Bewertung, Bereich „Datensicherheit“ und Update-Datum.',
           '[LocalMind im App Store](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480) — Beschreibung, Version, Release Notes, Voraussetzungen, Bewertungen und Datenschutzlabel.',
           '[LocalMind auf GitHub](https://github.com/abdulmominsakib/localmind) — README, MIT-Lizenz, Releases, Release Notes und Build-Datei.',
           '[Datenschutzerklärung für LocalMind](https://momin.pro/privacy-policy-localmind) — Aussagen zu Datenverarbeitung und Speicherung, gültig seit 1. April 2026.',
@@ -924,7 +924,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'Este análisis se basa en las fichas de Google Play y de la App Store, la política de privacidad, el sitio del desarrollador y el repositorio público de GitHub (README, licencia, versiones y notas de versión), consultados el 18 de diciembre de 2026. PromptQuorum no ha probado ni medido el rendimiento de la app.',
+            text: 'Este análisis se basa en las fichas de Google Play y de la App Store, la política de privacidad, el sitio del desarrollador y el repositorio público de GitHub (README, licencia, versiones y notas de versión). PromptQuorum no ha probado ni medido el rendimiento de la app.',
           },
         ],
       },
@@ -1198,7 +1198,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Fuentes',
         items: [
-          '[LocalMind en Google Play](https://play.google.com/store/apps/details?id=pro.momin.localmind) — descripción, enlace del desarrollador, número de descargas, valoración, sección de seguridad de los datos y fecha de actualización, consultados el 18 de diciembre de 2026.',
+          '[LocalMind en Google Play](https://play.google.com/store/apps/details?id=pro.momin.localmind) — descripción, enlace del desarrollador, número de descargas, valoración, sección de seguridad de los datos y fecha de actualización.',
           '[LocalMind en la App Store](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480) — descripción, versión, notas de versión, requisitos, valoraciones y etiqueta de privacidad.',
           '[LocalMind en GitHub](https://github.com/abdulmominsakib/localmind) — README, licencia MIT, publicaciones, notas de versión y archivo de compilación.',
           '[Política de privacidad de LocalMind](https://momin.pro/privacy-policy-localmind) — declaraciones sobre tratamiento y almacenamiento de datos, en vigor desde el 1 de abril de 2026.',
@@ -1316,7 +1316,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'Cet avis se fonde sur les fiches Google Play et App Store, la politique de confidentialité, le site du développeur et le dépôt GitHub public (README, licence, versions et notes de version), consultés le 18 décembre 2026. PromptQuorum n\'a ni testé ni évalué l\'application.',
+            text: 'Cet avis se fonde sur les fiches Google Play et App Store, la politique de confidentialité, le site du développeur et le dépôt GitHub public (README, licence, versions et notes de version). PromptQuorum n\'a ni testé ni évalué l\'application.',
           },
         ],
       },
@@ -1590,7 +1590,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Sources',
         items: [
-          '[LocalMind sur Google Play](https://play.google.com/store/apps/details?id=pro.momin.localmind) — description, lien développeur, nombre de téléchargements, note, section Sécurité des données et date de mise à jour, consultés le 18 décembre 2026.',
+          '[LocalMind sur Google Play](https://play.google.com/store/apps/details?id=pro.momin.localmind) — description, lien développeur, nombre de téléchargements, note, section Sécurité des données et date de mise à jour.',
           '[LocalMind sur l\'App Store](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480) — description, version, notes de version, configuration requise, notes des utilisateurs et étiquette de confidentialité.',
           '[LocalMind sur GitHub](https://github.com/abdulmominsakib/localmind) — README, licence MIT, versions, notes de version et fichier de compilation.',
           '[Politique de confidentialité de LocalMind](https://momin.pro/privacy-policy-localmind) — déclarations sur le traitement et le stockage des données, en vigueur depuis le 1er avril 2026.',
@@ -1661,7 +1661,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Google Play](https://play.google.com/store/apps/details?id=pro.momin.localmind)と[App Store](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480)で無料配布。APKとソースコードは[GitHub](https://github.com/abdulmominsakib/localmind)にあります。',
           'バックエンド：端末上のGGUF・LiteRTモデル、Ollama、LM Studio、OpenRouter、Requesty、Standard Compute、OpenAI互換サーバー。',
           'チャット機能：推論の表示、音声、ファイルと写真の添付、ドキュメントライブラリ、メモリ、ペルソナ、任意のウェブ検索、MCPツール。',
-          `ストアの数値（2026年12月18日確認）：Google Playは10K+ダウンロード、506件のレビューで星4.6、米国App Storeは27件の評価で星4.4、GitHubスターは${st.ja('localmind')}。`,
+          `ストアの数値：Google Playは10K+ダウンロード、506件のレビューで星4.6、米国App Storeは27件の評価で星4.4、GitHubスターは${st.ja('localmind')}。`,
         ],
         updatedDate: '2026-12',
       },
@@ -1816,7 +1816,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '備考': 'llama.cppサーバー、vLLM、LocalAI、Janなど',
           },
         ],
-        note: '出典：READMEの「Supported Backends」表（2026年12月18日確認）。MLXと内蔵システムモデルへの対応は1.8.2のリリースノートに、2つのシステムモデル名はアプリのソースコードに基づきます。READMEは端末上モデルの例としてGemma、Qwen、DeepSeek R1を挙げていますが、完全な一覧は見つかりませんでした。',
+        note: '出典：READMEの「Supported Backends」表。MLXと内蔵システムモデルへの対応は1.8.2のリリースノートに、2つのシステムモデル名はアプリのソースコードに基づきます。READMEは端末上モデルの例としてGemma、Qwen、DeepSeek R1を挙げていますが、完全な一覧は見つかりませんでした。',
       },
       features: {
         id: 'key-features',
@@ -1982,7 +1982,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: '出典',
         items: [
-          '[Google PlayのLocalMind](https://play.google.com/store/apps/details?id=pro.momin.localmind) — 説明文、開発者リンク、ダウンロード数、評価、データセーフティ、更新日。2026年12月18日確認。',
+          '[Google PlayのLocalMind](https://play.google.com/store/apps/details?id=pro.momin.localmind) — 説明文、開発者リンク、ダウンロード数、評価、データセーフティ、更新日。',
           '[App StoreのLocalMind](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480) — 説明、バージョン、リリースノート、動作要件、評価、プライバシーラベル。',
           '[GitHubのLocalMind](https://github.com/abdulmominsakib/localmind) — README、MITライセンス、リリース、リリースノート、ビルドファイル。',
           '[LocalMindのプライバシーポリシー](https://momin.pro/privacy-policy-localmind) — データの取り扱いと保存に関する記載。2026年4月1日施行。',
@@ -2100,7 +2100,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'Esta análise se baseia nas fichas do Google Play e da App Store, na política de privacidade, no site do desenvolvedor e no repositório público do GitHub (README, licença, versões e notas de versão), consultados em 18 de dezembro de 2026. A PromptQuorum não testou nem mediu o desempenho do app.',
+            text: 'Esta análise se baseia nas fichas do Google Play e da App Store, na política de privacidade, no site do desenvolvedor e no repositório público do GitHub (README, licença, versões e notas de versão). A PromptQuorum não testou nem mediu o desempenho do app.',
           },
         ],
       },
@@ -2374,7 +2374,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Fontes',
         items: [
-          '[LocalMind no Google Play](https://play.google.com/store/apps/details?id=pro.momin.localmind) — descrição, link do desenvolvedor, número de downloads, avaliação, seção de segurança dos dados e data de atualização, consultados em 18 de dezembro de 2026.',
+          '[LocalMind no Google Play](https://play.google.com/store/apps/details?id=pro.momin.localmind) — descrição, link do desenvolvedor, número de downloads, avaliação, seção de segurança dos dados e data de atualização.',
           '[LocalMind na App Store](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480) — descrição, versão, notas de versão, requisitos, classificações e rótulo de privacidade.',
           '[LocalMind no GitHub](https://github.com/abdulmominsakib/localmind) — README, licença MIT, lançamentos, notas de versão e arquivo de build.',
           '[Política de privacidade do LocalMind](https://momin.pro/privacy-policy-localmind) — declarações sobre tratamento e armazenamento de dados, em vigor desde 1º de abril de 2026.',
@@ -3229,7 +3229,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Google Play](https://play.google.com/store/apps/details?id=pro.momin.localmind)와 [App Store](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480)에서 무료. APK와 소스 코드는 [GitHub](https://github.com/abdulmominsakib/localmind)에 있습니다.',
           '백엔드: 기기 내 GGUF·LiteRT 모델, Ollama, LM Studio, OpenRouter, Requesty, Standard Compute, OpenAI 호환 서버를 지원합니다.',
           '채팅 기능: 추론 표시, 음성, 파일·사진 첨부, 문서 라이브러리, 메모리, 페르소나, 선택적 웹 검색, MCP 도구를 제공합니다.',
-          `스토어 지표(2026년 12월 18일 확인): Google Play 다운로드 10K+, 리뷰 506개에 별점 4.6, 미국 App Store 평가 27개에 별점 4.4, GitHub 스타 ${st.ko('localmind')}개입니다.`,
+          `스토어 지표: Google Play 다운로드 10K+, 리뷰 506개에 별점 4.6, 미국 App Store 평가 27개에 별점 4.4, GitHub 스타 ${st.ko('localmind')}개입니다.`,
         ],
         updatedDate: '2026-12',
       },
@@ -3384,7 +3384,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '비고': 'llama.cpp 서버, vLLM, LocalAI, Jan 등',
           },
         ],
-        note: '출처: README의 "Supported Backends" 표(2026년 12월 18일 확인). MLX와 내장 시스템 모델 지원은 1.8.2 릴리스 노트에, 두 시스템 모델의 이름은 앱 소스 코드에 근거합니다. README는 기기 내 모델의 예로 Gemma, Qwen, DeepSeek R1을 들며, 전체 모델 목록은 찾지 못했습니다.',
+        note: '출처: README의 "Supported Backends" 표. MLX와 내장 시스템 모델 지원은 1.8.2 릴리스 노트에, 두 시스템 모델의 이름은 앱 소스 코드에 근거합니다. README는 기기 내 모델의 예로 Gemma, Qwen, DeepSeek R1을 들며, 전체 모델 목록은 찾지 못했습니다.',
       },
       features: {
         id: 'key-features',
@@ -3550,7 +3550,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: '출처',
         items: [
-          '[Google Play의 LocalMind](https://play.google.com/store/apps/details?id=pro.momin.localmind) — 설명, 개발자 링크, 다운로드 수, 평점, 데이터 보안 항목, 업데이트 날짜. 2026년 12월 18일 확인.',
+          '[Google Play의 LocalMind](https://play.google.com/store/apps/details?id=pro.momin.localmind) — 설명, 개발자 링크, 다운로드 수, 평점, 데이터 보안 항목, 업데이트 날짜.',
           '[App Store의 LocalMind](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480) — 설명, 버전, 릴리스 노트, 요구 사항, 평점, 개인정보 라벨.',
           '[GitHub의 LocalMind](https://github.com/abdulmominsakib/localmind) — README, MIT 라이선스, 릴리스, 릴리스 노트, 빌드 파일.',
           '[LocalMind 개인정보 처리방침](https://momin.pro/privacy-policy-localmind) — 데이터 처리와 저장에 관한 설명. 2026년 4월 1일부터 시행.',

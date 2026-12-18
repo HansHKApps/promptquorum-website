@@ -320,9 +320,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Sources',
         items: [
-          '[Logseq on GitHub](https://github.com/logseq/logseq) — README, licence and repository activity, read 18 December 2026.',
+          '[Logseq on GitHub](https://github.com/logseq/logseq) — README, licence and repository activity.',
           '[Logseq 2.0.2 release](https://github.com/logseq/logseq/releases/tag/2.0.2) — release notes, installer files and publication date.',
-          '[Logseq website](https://logseq.com) — product claims and download page, read 18 December 2026.',
+          '[Logseq website](https://logseq.com) — product claims and download page.',
           '[Logseq privacy policy](https://logseq.com/privacy-policy) — data collected, dated 28 July 2023.',
           '[Logseq DB version docs](https://github.com/logseq/docs/blob/master/db-version.md) — MCP server, Sync, Publish, plugins, importer and CLI.',
           '[Logseq on the App Store](https://apps.apple.com/us/app/logseq/id1601013908) — older iOS listing with its version and release date.',
@@ -540,7 +540,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'Diese Rezension stützt sich auf die Website, das Repository, die Dokumentation und die Datenschutzerklärung des Projekts, geprüft am 18. Dezember 2026. PromptQuorum hat Logseq weder installiert noch geladen; Stabilität und der MCP-Ablauf sind daher nicht bewertet.',
+            text: 'Diese Rezension stützt sich auf die Website, das Repository, die Dokumentation und die Datenschutzerklärung des Projekts. PromptQuorum hat Logseq weder installiert noch geladen; Stabilität und der MCP-Ablauf sind daher nicht bewertet.',
           },
         ],
       },
@@ -728,9 +728,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Quellen',
         items: [
-          '[Logseq auf GitHub](https://github.com/logseq/logseq) — README, Lizenz und Repository-Aktivität, geprüft am 18. Dezember 2026.',
+          '[Logseq auf GitHub](https://github.com/logseq/logseq) — README, Lizenz und Repository-Aktivität.',
           '[Logseq-Release 2.0.2](https://github.com/logseq/logseq/releases/tag/2.0.2) — Release-Notes, Installer-Dateien und Veröffentlichungsdatum.',
-          '[Logseq-Website](https://logseq.com) — Produktaussagen und Download-Seite, geprüft am 18. Dezember 2026.',
+          '[Logseq-Website](https://logseq.com) — Produktaussagen und Download-Seite.',
           '[Logseq-Datenschutzerklärung](https://logseq.com/privacy-policy) — erhobene Daten, zuletzt aktualisiert am 28. Juli 2023.',
           '[Logseq-Dokumentation zur DB-Version](https://github.com/logseq/docs/blob/master/db-version.md) — MCP-Server, Sync, Publish, Plugins, Importer und CLI.',
           '[Logseq im App Store](https://apps.apple.com/de/app/logseq/id1601013908) — älterer iOS-Eintrag mit Version und Veröffentlichungsdatum.',
@@ -876,7 +876,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'Esta reseña se basa en el sitio web, el repositorio, la documentación y la política de privacidad del proyecto, consultados el 18 de diciembre de 2026. PromptQuorum no ha instalado ni cargado Logseq, así que la estabilidad y el flujo con MCP no se evalúan.',
+            text: 'Esta reseña se basa en el sitio web, el repositorio, la documentación y la política de privacidad del proyecto. PromptQuorum no ha instalado ni cargado Logseq, así que la estabilidad y el flujo con MCP no se evalúan.',
           },
         ],
       },
@@ -1064,7 +1064,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Fuentes',
         items: [
-          '[Logseq en GitHub](https://github.com/logseq/logseq) — README, licencia y actividad del repositorio, consultados el 18 de diciembre de 2026.',
+          '[Logseq en GitHub](https://github.com/logseq/logseq) — README, licencia y actividad del repositorio.',
           '[Versión 2.0.2 de Logseq](https://github.com/logseq/logseq/releases/tag/2.0.2) — notas de la versión, archivos de instalación y fecha de publicación.',
           '[Sitio web de Logseq](https://logseq.com) — afirmaciones del producto y página de descarga, consultados el 24 de octubre de 2026.',
           '[Política de privacidad de Logseq](https://logseq.com/privacy-policy) — datos recopilados, actualizada por última vez el 28 de julio de 2023.',
@@ -1211,7 +1211,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'Ce test s’appuie sur le site, le dépôt, la documentation et la politique de confidentialité du projet, consultés le 18 décembre 2026. PromptQuorum n’a ni installé ni chargé Logseq ; la stabilité et le fonctionnement avec MCP ne sont donc pas évalués.',
+            text: 'Ce test s’appuie sur le site, le dépôt, la documentation et la politique de confidentialité du projet. PromptQuorum n’a ni installé ni chargé Logseq ; la stabilité et le fonctionnement avec MCP ne sont donc pas évalués.',
           },
         ],
       },
@@ -1399,7 +1399,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Sources',
         items: [
-          '[Logseq sur GitHub](https://github.com/logseq/logseq) — README, licence et activité du dépôt, consultés le 18 décembre 2026.',
+          '[Logseq sur GitHub](https://github.com/logseq/logseq) — README, licence et activité du dépôt.',
           '[Version 2.0.2 de Logseq](https://github.com/logseq/logseq/releases/tag/2.0.2) — notes de version, fichiers d’installation et date de publication.',
           '[Site web de Logseq](https://logseq.com) — affirmations sur le produit et page de téléchargement, consultés le 24 octobre 2026.',
           '[Politique de confidentialité de Logseq](https://logseq.com/privacy-policy) — données collectées, mise à jour pour la dernière fois le 28 juillet 2023.',
@@ -1737,7 +1737,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[GitHub上のLogseq](https://github.com/logseq/logseq) — README、ライセンス、リポジトリの動き（2026年10月24日確認）。',
           '[Logseq 2.0.2リリース](https://github.com/logseq/logseq/releases/tag/2.0.2) — リリースノート、インストーラーファイル、公開日。',
-          '[Logseq公式サイト](https://logseq.com) — 製品の説明とダウンロードページ（2026年12月18日確認）。',
+          '[Logseq公式サイト](https://logseq.com) — 製品の説明とダウンロードページ。',
           '[Logseqのプライバシーポリシー](https://logseq.com/privacy-policy) — 収集されるデータ（2023年7月28日更新）。',
           '[LogseqのDB版ドキュメント](https://github.com/logseq/docs/blob/master/db-version.md) — MCPサーバー、Sync、Publish、プラグイン、インポーター、CLI。',
           '[App StoreのLogseq](https://apps.apple.com/jp/app/logseq/id1601013908) — バージョンと公開日が分かる古いiOS掲載。',
@@ -1881,7 +1881,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'Esta análise se baseia no site, no repositório, na documentação e na política de privacidade do projeto, consultados em 18 de dezembro de 2026. A PromptQuorum não instalou nem carregou o Logseq, então a estabilidade e o fluxo com MCP não são avaliados.',
+            text: 'Esta análise se baseia no site, no repositório, na documentação e na política de privacidade do projeto. A PromptQuorum não instalou nem carregou o Logseq, então a estabilidade e o fluxo com MCP não são avaliados.',
           },
         ],
       },
@@ -2069,7 +2069,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Fontes',
         items: [
-          '[Logseq no GitHub](https://github.com/logseq/logseq) — README, licença e atividade do repositório, consultados em 18 de dezembro de 2026.',
+          '[Logseq no GitHub](https://github.com/logseq/logseq) — README, licença e atividade do repositório.',
           '[Versão 2.0.2 do Logseq](https://github.com/logseq/logseq/releases/tag/2.0.2) — notas da versão, arquivos de instalação e data de publicação.',
           '[Site do Logseq](https://logseq.com) — afirmações sobre o produto e página de download, consultados em 24 de outubro de 2026.',
           '[Política de privacidade do Logseq](https://logseq.com/privacy-policy) — dados coletados, atualizada pela última vez em 28 de julho de 2023.',
@@ -3076,7 +3076,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[GitHub의 Logseq](https://github.com/logseq/logseq) — README, 라이선스, 저장소 활동. 2026년 10월 24일 확인.',
           '[Logseq 2.0.2 릴리스](https://github.com/logseq/logseq/releases/tag/2.0.2) — 릴리스 노트, 설치 파일, 공개일.',
-          '[Logseq 웹사이트](https://logseq.com) — 제품 설명과 다운로드 페이지. 2026년 12월 18일 확인.',
+          '[Logseq 웹사이트](https://logseq.com) — 제품 설명과 다운로드 페이지.',
           '[Logseq 개인정보 처리방침](https://logseq.com/privacy-policy) — 수집 데이터. 2023년 7월 28일 마지막 갱신.',
           '[Logseq DB 버전 문서](https://github.com/logseq/docs/blob/master/db-version.md) — MCP 서버, Sync, Publish, 플러그인, 가져오기 도구, CLI.',
           '[App Store의 Logseq](https://apps.apple.com/kr/app/logseq/id1601013908) — 버전과 공개일이 표시된 이전 iOS 항목.',

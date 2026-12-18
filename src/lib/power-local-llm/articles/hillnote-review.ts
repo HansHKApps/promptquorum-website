@@ -148,7 +148,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "This review is based on hillnote.com, its privacy policy, terms and documentation, the GitHub releases and the store listings, read on 18 December 2026. PromptQuorum has not installed, run or benchmarked the app, so speed, note quality and answer quality are not assessed."
+            "text": "This review is based on hillnote.com, its privacy policy, terms and documentation, the GitHub releases and the store listings. PromptQuorum has not installed, run or benchmarked the app, so speed, note quality and answer quality are not assessed."
           }
         ]
       },
@@ -388,17 +388,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "sources",
         "title": "Sources",
         "items": [
-          "[Hillnote download page](https://hillnote.com/download) — platforms and download links, accessed 18 December 2026.",
-          "[Hillnote desktop page](https://hillnote.com/desktop) — supported desktop systems, accessed 18 December 2026.",
-          "[Hillnote pricing](https://hillnote.com/pricing) — plans, credits and cancellation, accessed 18 December 2026.",
-          "[Hillnote privacy policy](https://hillnote.com/privacy) — analytics, sync and AI data flow, accessed 18 December 2026.",
-          "[Hillnote terms of service](https://hillnote.com/terms) — licence of the app, accessed 18 December 2026.",
-          "[Hillnote documentation](https://hillnote.com/docs/privacy-and-your-data) — privacy, dictation and local AI, accessed 18 December 2026.",
-          "[Hillnote security page](https://hillnote.com/security) — encryption and sync statements, accessed 18 December 2026.",
-          "[About Hillnote](https://hillnote.com/about) and [Colloqi](https://colloqi.com), [Colloqi privacy page](https://colloqi.com/privacy) — maker and location, accessed 18 December 2026.",
-          "[Hillnote on GitHub](https://github.com/Rajathbail/hillnote) — README, releases and assets, accessed 18 December 2026.",
-          "[Hillnote on the App Store](https://apps.apple.com/app/hillnote/id6754959344) — description, version history and requirements, accessed 18 December 2026.",
-          "[Hillnote on Google Play](https://play.google.com/store/apps/details?id=com.hilltask.mobile.android) — listing and update date, accessed 18 December 2026."
+          "[Hillnote download page](https://hillnote.com/download) — platforms and download links.",
+          "[Hillnote desktop page](https://hillnote.com/desktop) — supported desktop systems.",
+          "[Hillnote pricing](https://hillnote.com/pricing) — plans, credits and cancellation.",
+          "[Hillnote privacy policy](https://hillnote.com/privacy) — analytics, sync and AI data flow.",
+          "[Hillnote terms of service](https://hillnote.com/terms) — licence of the app.",
+          "[Hillnote documentation](https://hillnote.com/docs/privacy-and-your-data) — privacy, dictation and local AI.",
+          "[Hillnote security page](https://hillnote.com/security) — encryption and sync statements.",
+          "[About Hillnote](https://hillnote.com/about) and [Colloqi](https://colloqi.com), [Colloqi privacy page](https://colloqi.com/privacy) — maker and location.",
+          "[Hillnote on GitHub](https://github.com/Rajathbail/hillnote) — README, releases and assets.",
+          "[Hillnote on the App Store](https://apps.apple.com/app/hillnote/id6754959344) — description, version history and requirements.",
+          "[Hillnote on Google Play](https://play.google.com/store/apps/details?id=com.hilltask.mobile.android) — listing and update date."
         ]
       },
       "relatedReading": {
@@ -618,7 +618,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Diese Rezension stützt sich auf hillnote.com samt Datenschutzerklärung, Nutzungsbedingungen und Dokumentation, die GitHub-Releases und die Store-Einträge, geprüft am 18. Dezember 2026. PromptQuorum hat die App weder installiert noch ausgeführt oder gemessen; Geschwindigkeit, Notizqualität und Antwortqualität werden daher nicht bewertet."
+            "text": "Diese Rezension stützt sich auf hillnote.com samt Datenschutzerklärung, Nutzungsbedingungen und Dokumentation, die GitHub-Releases und die Store-Einträge. PromptQuorum hat die App weder installiert noch ausgeführt oder gemessen; Geschwindigkeit, Notizqualität und Antwortqualität werden daher nicht bewertet."
           }
         ]
       },
@@ -858,17 +858,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "sources",
         "title": "Quellen",
         "items": [
-          "[Hillnote-Download-Seite](https://hillnote.com/download) — Plattformen und Download-Links, geprüft am 18. Dezember 2026.",
-          "[Hillnote-Desktop-Seite](https://hillnote.com/desktop) — unterstützte Desktop-Systeme, geprüft am 18. Dezember 2026.",
-          "[Hillnote-Preise](https://hillnote.com/pricing) — Tarife, Guthaben und Kündigung, geprüft am 18. Dezember 2026.",
-          "[Hillnote-Datenschutzerklärung](https://hillnote.com/privacy) — Analyse, Sync und KI-Datenfluss, geprüft am 18. Dezember 2026.",
-          "[Hillnote-Nutzungsbedingungen](https://hillnote.com/terms) — Lizenz der App, geprüft am 18. Dezember 2026.",
-          "[Hillnote-Dokumentation](https://hillnote.com/docs/privacy-and-your-data) — Datenschutz, Diktat und lokale KI, geprüft am 18. Dezember 2026.",
-          "[Hillnote-Sicherheitsseite](https://hillnote.com/security) — Angaben zu Verschlüsselung und Sync, geprüft am 18. Dezember 2026.",
-          "[Über Hillnote](https://hillnote.com/about) und [Colloqi](https://colloqi.com), [Datenschutzseite von Colloqi](https://colloqi.com/privacy) — Entwickler und Standort, geprüft am 18. Dezember 2026.",
-          "[Hillnote auf GitHub](https://github.com/Rajathbail/hillnote) — README, Releases und Dateien, geprüft am 18. Dezember 2026.",
-          "[Hillnote im App Store](https://apps.apple.com/app/hillnote/id6754959344) — Beschreibung, Versionsverlauf und Anforderungen, geprüft am 18. Dezember 2026.",
-          "[Hillnote bei Google Play](https://play.google.com/store/apps/details?id=com.hilltask.mobile.android) — Eintrag und Aktualisierungsdatum, geprüft am 18. Dezember 2026."
+          "[Hillnote-Download-Seite](https://hillnote.com/download) — Plattformen und Download-Links.",
+          "[Hillnote-Desktop-Seite](https://hillnote.com/desktop) — unterstützte Desktop-Systeme.",
+          "[Hillnote-Preise](https://hillnote.com/pricing) — Tarife, Guthaben und Kündigung.",
+          "[Hillnote-Datenschutzerklärung](https://hillnote.com/privacy) — Analyse, Sync und KI-Datenfluss.",
+          "[Hillnote-Nutzungsbedingungen](https://hillnote.com/terms) — Lizenz der App.",
+          "[Hillnote-Dokumentation](https://hillnote.com/docs/privacy-and-your-data) — Datenschutz, Diktat und lokale KI.",
+          "[Hillnote-Sicherheitsseite](https://hillnote.com/security) — Angaben zu Verschlüsselung und Sync.",
+          "[Über Hillnote](https://hillnote.com/about) und [Colloqi](https://colloqi.com), [Datenschutzseite von Colloqi](https://colloqi.com/privacy) — Entwickler und Standort.",
+          "[Hillnote auf GitHub](https://github.com/Rajathbail/hillnote) — README, Releases und Dateien.",
+          "[Hillnote im App Store](https://apps.apple.com/app/hillnote/id6754959344) — Beschreibung, Versionsverlauf und Anforderungen.",
+          "[Hillnote bei Google Play](https://play.google.com/store/apps/details?id=com.hilltask.mobile.android) — Eintrag und Aktualisierungsdatum."
         ]
       },
       "relatedReading": {
@@ -1020,7 +1020,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Esta reseña se basa en hillnote.com, su política de privacidad, sus condiciones y su documentación, las versiones de GitHub y las fichas de las tiendas, consultadas el 18 de diciembre de 2026. PromptQuorum no ha instalado, ejecutado ni medido la app, así que no se evalúan la velocidad ni la calidad de las notas o las respuestas."
+            "text": "Esta reseña se basa en hillnote.com, su política de privacidad, sus condiciones y su documentación, las versiones de GitHub y las fichas de las tiendas. PromptQuorum no ha instalado, ejecutado ni medido la app, así que no se evalúan la velocidad ni la calidad de las notas o las respuestas."
           }
         ]
       },
@@ -1260,17 +1260,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "sources",
         "title": "Fuentes",
         "items": [
-          "[Página de descarga de Hillnote](https://hillnote.com/download) — plataformas y enlaces de descarga, consultado el 18 de diciembre de 2026.",
-          "[Página de escritorio de Hillnote](https://hillnote.com/desktop) — sistemas de escritorio compatibles, consultado el 18 de diciembre de 2026.",
-          "[Precios de Hillnote](https://hillnote.com/pricing) — planes, créditos y cancelación, consultado el 18 de diciembre de 2026.",
-          "[Política de privacidad de Hillnote](https://hillnote.com/privacy) — analíticas, sincronización y flujo de datos de la IA, consultado el 18 de diciembre de 2026.",
-          "[Condiciones de servicio de Hillnote](https://hillnote.com/terms) — licencia de la app, consultado el 18 de diciembre de 2026.",
-          "[Documentación de Hillnote](https://hillnote.com/docs/privacy-and-your-data) — privacidad, dictado e IA local, consultado el 18 de diciembre de 2026.",
-          "[Página de seguridad de Hillnote](https://hillnote.com/security) — declaraciones sobre cifrado y sincronización, consultado el 18 de diciembre de 2026.",
-          "[Acerca de Hillnote](https://hillnote.com/about) y [Colloqi](https://colloqi.com), [privacidad de Colloqi](https://colloqi.com/privacy) — creador y ubicación, consultado el 18 de diciembre de 2026.",
-          "[Hillnote en GitHub](https://github.com/Rajathbail/hillnote) — README, versiones y archivos, consultado el 18 de diciembre de 2026.",
-          "[Hillnote en la App Store](https://apps.apple.com/app/hillnote/id6754959344) — descripción, historial de versiones y requisitos, consultado el 18 de diciembre de 2026.",
-          "[Hillnote en Google Play](https://play.google.com/store/apps/details?id=com.hilltask.mobile.android) — ficha y fecha de actualización, consultado el 18 de diciembre de 2026."
+          "[Página de descarga de Hillnote](https://hillnote.com/download) — plataformas y enlaces de descarga.",
+          "[Página de escritorio de Hillnote](https://hillnote.com/desktop) — sistemas de escritorio compatibles.",
+          "[Precios de Hillnote](https://hillnote.com/pricing) — planes, créditos y cancelación.",
+          "[Política de privacidad de Hillnote](https://hillnote.com/privacy) — analíticas, sincronización y flujo de datos de la IA.",
+          "[Condiciones de servicio de Hillnote](https://hillnote.com/terms) — licencia de la app.",
+          "[Documentación de Hillnote](https://hillnote.com/docs/privacy-and-your-data) — privacidad, dictado e IA local.",
+          "[Página de seguridad de Hillnote](https://hillnote.com/security) — declaraciones sobre cifrado y sincronización.",
+          "[Acerca de Hillnote](https://hillnote.com/about) y [Colloqi](https://colloqi.com), [privacidad de Colloqi](https://colloqi.com/privacy) — creador y ubicación.",
+          "[Hillnote en GitHub](https://github.com/Rajathbail/hillnote) — README, versiones y archivos.",
+          "[Hillnote en la App Store](https://apps.apple.com/app/hillnote/id6754959344) — descripción, historial de versiones y requisitos.",
+          "[Hillnote en Google Play](https://play.google.com/store/apps/details?id=com.hilltask.mobile.android) — ficha y fecha de actualización."
         ]
       },
       "relatedReading": {
@@ -1422,7 +1422,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Ce test s’appuie sur hillnote.com, sa politique de confidentialité, ses conditions et sa documentation, les versions GitHub et les fiches des boutiques, consultées le 18 décembre 2026. PromptQuorum n’a ni installé, ni exécuté, ni mesuré l’appli : la vitesse, la qualité des notes et celle des réponses ne sont donc pas évaluées."
+            "text": "Ce test s’appuie sur hillnote.com, sa politique de confidentialité, ses conditions et sa documentation, les versions GitHub et les fiches des boutiques. PromptQuorum n’a ni installé, ni exécuté, ni mesuré l’appli : la vitesse, la qualité des notes et celle des réponses ne sont donc pas évaluées."
           }
         ]
       },
@@ -1662,17 +1662,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "sources",
         "title": "Sources",
         "items": [
-          "[Page de téléchargement de Hillnote](https://hillnote.com/download) — plateformes et liens de téléchargement, consulté le 18 décembre 2026.",
-          "[Page bureau de Hillnote](https://hillnote.com/desktop) — systèmes pris en charge, consulté le 18 décembre 2026.",
-          "[Tarifs de Hillnote](https://hillnote.com/pricing) — offres, crédits et résiliation, consulté le 18 décembre 2026.",
-          "[Politique de confidentialité de Hillnote](https://hillnote.com/privacy) — statistiques, synchro et flux de données de l’IA, consulté le 18 décembre 2026.",
-          "[Conditions d’utilisation de Hillnote](https://hillnote.com/terms) — licence de l’appli, consulté le 18 décembre 2026.",
-          "[Documentation de Hillnote](https://hillnote.com/docs/privacy-and-your-data) — confidentialité, dictée et IA locale, consulté le 18 décembre 2026.",
-          "[Page sécurité de Hillnote](https://hillnote.com/security) — déclarations sur le chiffrement et la synchro, consulté le 18 décembre 2026.",
-          "[À propos de Hillnote](https://hillnote.com/about) et [Colloqi](https://colloqi.com), [confidentialité de Colloqi](https://colloqi.com/privacy) — créateur et localisation, consulté le 18 décembre 2026.",
-          "[Hillnote sur GitHub](https://github.com/Rajathbail/hillnote) — README, versions et fichiers, consulté le 18 décembre 2026.",
-          "[Hillnote sur l’App Store](https://apps.apple.com/app/hillnote/id6754959344) — description, historique des versions et configuration requise, consulté le 18 décembre 2026.",
-          "[Hillnote sur Google Play](https://play.google.com/store/apps/details?id=com.hilltask.mobile.android) — fiche et date de mise à jour, consulté le 18 décembre 2026."
+          "[Page de téléchargement de Hillnote](https://hillnote.com/download) — plateformes et liens de téléchargement.",
+          "[Page bureau de Hillnote](https://hillnote.com/desktop) — systèmes pris en charge.",
+          "[Tarifs de Hillnote](https://hillnote.com/pricing) — offres, crédits et résiliation.",
+          "[Politique de confidentialité de Hillnote](https://hillnote.com/privacy) — statistiques, synchro et flux de données de l’IA.",
+          "[Conditions d’utilisation de Hillnote](https://hillnote.com/terms) — licence de l’appli.",
+          "[Documentation de Hillnote](https://hillnote.com/docs/privacy-and-your-data) — confidentialité, dictée et IA locale.",
+          "[Page sécurité de Hillnote](https://hillnote.com/security) — déclarations sur le chiffrement et la synchro.",
+          "[À propos de Hillnote](https://hillnote.com/about) et [Colloqi](https://colloqi.com), [confidentialité de Colloqi](https://colloqi.com/privacy) — créateur et localisation.",
+          "[Hillnote sur GitHub](https://github.com/Rajathbail/hillnote) — README, versions et fichiers.",
+          "[Hillnote sur l’App Store](https://apps.apple.com/app/hillnote/id6754959344) — description, historique des versions et configuration requise.",
+          "[Hillnote sur Google Play](https://play.google.com/store/apps/details?id=com.hilltask.mobile.android) — fiche et date de mise à jour."
         ]
       },
       "relatedReading": {
@@ -2064,17 +2064,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "sources",
         "title": "情報源",
         "items": [
-          "[Hillnoteのダウンロードページ](https://hillnote.com/download) — 対応プラットフォームとダウンロードリンク。2026年12月18日確認。",
-          "[Hillnoteのデスクトップページ](https://hillnote.com/desktop) — 対応するデスクトップ環境。2026年12月18日確認。",
-          "[Hillnoteの料金ページ](https://hillnote.com/pricing) — プラン、クレジット、解約。2026年12月18日確認。",
-          "[Hillnoteのプライバシーポリシー](https://hillnote.com/privacy) — 利用状況データ、同期、AIのデータの流れ。2026年12月18日確認。",
-          "[Hillnoteの利用規約](https://hillnote.com/terms) — アプリのライセンス。2026年12月18日確認。",
-          "[Hillnoteのドキュメント](https://hillnote.com/docs/privacy-and-your-data) — プライバシー、音声入力、端末内AI。2026年12月18日確認。",
-          "[Hillnoteのセキュリティページ](https://hillnote.com/security) — 暗号化と同期に関する記述。2026年12月18日確認。",
-          "[Hillnoteについて](https://hillnote.com/about)と[Colloqi](https://colloqi.com)、[Colloqiのプライバシーページ](https://colloqi.com/privacy) — 開発元と所在地。2026年12月18日確認。",
-          "[GitHubのHillnote](https://github.com/Rajathbail/hillnote) — README、リリース、配布ファイル。2026年12月18日確認。",
-          "[App StoreのHillnote](https://apps.apple.com/app/hillnote/id6754959344) — 説明、バージョン履歴、動作要件。2026年12月18日確認。",
-          "[Google PlayのHillnote](https://play.google.com/store/apps/details?id=com.hilltask.mobile.android) — 掲載情報と更新日。2026年12月18日確認。"
+          "[Hillnoteのダウンロードページ](https://hillnote.com/download) — 対応プラットフォームとダウンロードリンク。",
+          "[Hillnoteのデスクトップページ](https://hillnote.com/desktop) — 対応するデスクトップ環境。",
+          "[Hillnoteの料金ページ](https://hillnote.com/pricing) — プラン、クレジット、解約。",
+          "[Hillnoteのプライバシーポリシー](https://hillnote.com/privacy) — 利用状況データ、同期、AIのデータの流れ。",
+          "[Hillnoteの利用規約](https://hillnote.com/terms) — アプリのライセンス。",
+          "[Hillnoteのドキュメント](https://hillnote.com/docs/privacy-and-your-data) — プライバシー、音声入力、端末内AI。",
+          "[Hillnoteのセキュリティページ](https://hillnote.com/security) — 暗号化と同期に関する記述。",
+          "[Hillnoteについて](https://hillnote.com/about)と[Colloqi](https://colloqi.com)、[Colloqiのプライバシーページ](https://colloqi.com/privacy) — 開発元と所在地。",
+          "[GitHubのHillnote](https://github.com/Rajathbail/hillnote) — README、リリース、配布ファイル。",
+          "[App StoreのHillnote](https://apps.apple.com/app/hillnote/id6754959344) — 説明、バージョン履歴、動作要件。",
+          "[Google PlayのHillnote](https://play.google.com/store/apps/details?id=com.hilltask.mobile.android) — 掲載情報と更新日。"
         ]
       },
       "relatedReading": {
@@ -2226,7 +2226,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Esta análise se baseia em hillnote.com, na política de privacidade, nos termos e na documentação, nas versões do GitHub e nas páginas das lojas, consultadas em 18 de dezembro de 2026. A PromptQuorum não instalou, executou nem mediu o app, então velocidade, qualidade das notas e qualidade das respostas não são avaliadas."
+            "text": "Esta análise se baseia em hillnote.com, na política de privacidade, nos termos e na documentação, nas versões do GitHub e nas páginas das lojas. A PromptQuorum não instalou, executou nem mediu o app, então velocidade, qualidade das notas e qualidade das respostas não são avaliadas."
           }
         ]
       },
@@ -2466,17 +2466,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "sources",
         "title": "Fontes",
         "items": [
-          "[Página de download do Hillnote](https://hillnote.com/download) — plataformas e links de download, consultado em 18 de dezembro de 2026.",
-          "[Página de computador do Hillnote](https://hillnote.com/desktop) — sistemas compatíveis, consultado em 18 de dezembro de 2026.",
-          "[Preços do Hillnote](https://hillnote.com/pricing) — planos, créditos e cancelamento, consultado em 18 de dezembro de 2026.",
-          "[Política de privacidade do Hillnote](https://hillnote.com/privacy) — análises, sincronização e fluxo de dados da IA, consultado em 18 de dezembro de 2026.",
-          "[Termos de serviço do Hillnote](https://hillnote.com/terms) — licença do app, consultado em 18 de dezembro de 2026.",
-          "[Documentação do Hillnote](https://hillnote.com/docs/privacy-and-your-data) — privacidade, ditado e IA local, consultado em 18 de dezembro de 2026.",
-          "[Página de segurança do Hillnote](https://hillnote.com/security) — declarações sobre criptografia e sincronização, consultado em 18 de dezembro de 2026.",
-          "[Sobre o Hillnote](https://hillnote.com/about) e [Colloqi](https://colloqi.com), [privacidade da Colloqi](https://colloqi.com/privacy) — criador e localização, consultado em 18 de dezembro de 2026.",
-          "[Hillnote no GitHub](https://github.com/Rajathbail/hillnote) — README, versões e arquivos, consultado em 18 de dezembro de 2026.",
-          "[Hillnote na App Store](https://apps.apple.com/app/hillnote/id6754959344) — descrição, histórico de versões e requisitos, consultado em 18 de dezembro de 2026.",
-          "[Hillnote no Google Play](https://play.google.com/store/apps/details?id=com.hilltask.mobile.android) — página e data de atualização, consultado em 18 de dezembro de 2026."
+          "[Página de download do Hillnote](https://hillnote.com/download) — plataformas e links de download.",
+          "[Página de computador do Hillnote](https://hillnote.com/desktop) — sistemas compatíveis.",
+          "[Preços do Hillnote](https://hillnote.com/pricing) — planos, créditos e cancelamento.",
+          "[Política de privacidade do Hillnote](https://hillnote.com/privacy) — análises, sincronização e fluxo de dados da IA.",
+          "[Termos de serviço do Hillnote](https://hillnote.com/terms) — licença do app.",
+          "[Documentação do Hillnote](https://hillnote.com/docs/privacy-and-your-data) — privacidade, ditado e IA local.",
+          "[Página de segurança do Hillnote](https://hillnote.com/security) — declarações sobre criptografia e sincronização.",
+          "[Sobre o Hillnote](https://hillnote.com/about) e [Colloqi](https://colloqi.com), [privacidade da Colloqi](https://colloqi.com/privacy) — criador e localização.",
+          "[Hillnote no GitHub](https://github.com/Rajathbail/hillnote) — README, versões e arquivos.",
+          "[Hillnote na App Store](https://apps.apple.com/app/hillnote/id6754959344) — descrição, histórico de versões e requisitos.",
+          "[Hillnote no Google Play](https://play.google.com/store/apps/details?id=com.hilltask.mobile.android) — página e data de atualização."
         ]
       },
       "relatedReading": {
@@ -3672,17 +3672,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "sources",
         "title": "출처",
         "items": [
-          "[Hillnote 다운로드 페이지](https://hillnote.com/download) — 지원 플랫폼과 다운로드 링크, 2026년 12월 18일 확인.",
-          "[Hillnote 데스크톱 페이지](https://hillnote.com/desktop) — 지원하는 데스크톱 시스템, 2026년 12월 18일 확인.",
-          "[Hillnote 요금 페이지](https://hillnote.com/pricing) — 플랜, 크레딧, 해지, 2026년 12월 18일 확인.",
-          "[Hillnote 개인정보 처리방침](https://hillnote.com/privacy) — 사용 통계, 동기화, AI 데이터 흐름, 2026년 12월 18일 확인.",
-          "[Hillnote 이용약관](https://hillnote.com/terms) — 앱 라이선스, 2026년 12월 18일 확인.",
-          "[Hillnote 문서](https://hillnote.com/docs/privacy-and-your-data) — 개인정보, 받아쓰기, 로컬 AI, 2026년 12월 18일 확인.",
-          "[Hillnote 보안 페이지](https://hillnote.com/security) — 암호화와 동기화에 관한 설명, 2026년 12월 18일 확인.",
-          "[Hillnote 소개](https://hillnote.com/about)와 [Colloqi](https://colloqi.com), [Colloqi 개인정보 페이지](https://colloqi.com/privacy) — 개발사와 소재지, 2026년 12월 18일 확인.",
-          "[GitHub의 Hillnote](https://github.com/Rajathbail/hillnote) — README, 릴리스, 배포 파일, 2026년 12월 18일 확인.",
-          "[App Store의 Hillnote](https://apps.apple.com/app/hillnote/id6754959344) — 설명, 버전 기록, 요구 사항, 2026년 12월 18일 확인.",
-          "[Google Play의 Hillnote](https://play.google.com/store/apps/details?id=com.hilltask.mobile.android) — 스토어 정보와 업데이트 날짜, 2026년 12월 18일 확인."
+          "[Hillnote 다운로드 페이지](https://hillnote.com/download) — 지원 플랫폼과 다운로드 링크.",
+          "[Hillnote 데스크톱 페이지](https://hillnote.com/desktop) — 지원하는 데스크톱 시스템.",
+          "[Hillnote 요금 페이지](https://hillnote.com/pricing) — 플랜, 크레딧, 해지.",
+          "[Hillnote 개인정보 처리방침](https://hillnote.com/privacy) — 사용 통계, 동기화, AI 데이터 흐름.",
+          "[Hillnote 이용약관](https://hillnote.com/terms) — 앱 라이선스.",
+          "[Hillnote 문서](https://hillnote.com/docs/privacy-and-your-data) — 개인정보, 받아쓰기, 로컬 AI.",
+          "[Hillnote 보안 페이지](https://hillnote.com/security) — 암호화와 동기화에 관한 설명.",
+          "[Hillnote 소개](https://hillnote.com/about)와 [Colloqi](https://colloqi.com), [Colloqi 개인정보 페이지](https://colloqi.com/privacy) — 개발사와 소재지.",
+          "[GitHub의 Hillnote](https://github.com/Rajathbail/hillnote) — README, 릴리스, 배포 파일.",
+          "[App Store의 Hillnote](https://apps.apple.com/app/hillnote/id6754959344) — 설명, 버전 기록, 요구 사항.",
+          "[Google Play의 Hillnote](https://play.google.com/store/apps/details?id=com.hilltask.mobile.android) — 스토어 정보와 업데이트 날짜."
         ]
       },
       "relatedReading": {

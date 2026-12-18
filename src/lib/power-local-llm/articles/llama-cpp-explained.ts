@@ -26,7 +26,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'llama-server setup',
       '[github.com/ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp)',
     ],
-    leadAnswerBlock: '**llama.cpp is a free, MIT-licensed C/C++ program that runs LLMs on your CPU or GPU: install with `curl -LsSf https://llama.app/install.sh | sh` (Linux, macOS) or `irm https://llama.app/install.ps1 | iex` (Windows), then run `llama cli -hf ggml-org/Qwen3.5-0.8B-GGUF`.** Source: [project README](https://github.com/ggml-org/llama.cpp#quick-start), read 2026-12-18. Defined GGUF; commonly reported to power Ollama.',
+    leadAnswerBlock: '**llama.cpp is a free, MIT-licensed C/C++ program that runs LLMs on your CPU or GPU: install with `curl -LsSf https://llama.app/install.sh | sh` (Linux, macOS) or `irm https://llama.app/install.ps1 | iex` (Windows), then run `llama cli -hf ggml-org/Qwen3.5-0.8B-GGUF`.** Source: [project README](https://github.com/ggml-org/llama.cpp#quick-start). Defined GGUF; commonly reported to power Ollama.',
     quickAnswerTop: {
       en: {
         question: 'What is llama.cpp and how does it work?',
@@ -414,7 +414,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'llama-server einrichten',
       '[github.com/ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp)',
     ],
-    leadAnswerBlock: '**llama.cpp ist ein kostenloses, MIT-lizenziertes C/C++-Programm, das LLMs auf Ihrer CPU oder GPU ausführt: Installation mit `curl -LsSf https://llama.app/install.sh | sh` (Linux, macOS) oder `irm https://llama.app/install.ps1 | iex` (Windows), Start mit `llama cli -hf ggml-org/Qwen3.5-0.8B-GGUF`.** [README des Projekts](https://github.com/ggml-org/llama.cpp#quick-start), gelesen am 2026-12-18. Prägte GGUF; treibt Berichten zufolge Ollama an.',
+    leadAnswerBlock: '**llama.cpp ist ein kostenloses, MIT-lizenziertes C/C++-Programm, das LLMs auf Ihrer CPU oder GPU ausführt: Installation mit `curl -LsSf https://llama.app/install.sh | sh` (Linux, macOS) oder `irm https://llama.app/install.ps1 | iex` (Windows), Start mit `llama cli -hf ggml-org/Qwen3.5-0.8B-GGUF`.** [README des Projekts](https://github.com/ggml-org/llama.cpp#quick-start). Prägte GGUF; treibt Berichten zufolge Ollama an.',
     quickAnswerTop: {
       de: {
         question: 'Was ist llama.cpp und wie funktioniert es?',
@@ -802,7 +802,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'installer llama-server',
       '[github.com/ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp)',
     ],
-    leadAnswerBlock: '**llama.cpp est un programme C/C++ gratuit (licence MIT) qui exécute des LLM sur CPU ou GPU : installation avec `curl -LsSf https://llama.app/install.sh | sh` (Linux, macOS) ou `irm https://llama.app/install.ps1 | iex` (Windows), démarrage avec `llama cli -hf ggml-org/Qwen3.5-0.8B-GGUF`.** [README](https://github.com/ggml-org/llama.cpp#quick-start), consulté le 2026-12-18. A défini GGUF et ferait tourner Ollama.',
+    leadAnswerBlock: '**llama.cpp est un programme C/C++ gratuit (licence MIT) qui exécute des LLM sur CPU ou GPU : installation avec `curl -LsSf https://llama.app/install.sh | sh` (Linux, macOS) ou `irm https://llama.app/install.ps1 | iex` (Windows), démarrage avec `llama cli -hf ggml-org/Qwen3.5-0.8B-GGUF`.** [README](https://github.com/ggml-org/llama.cpp#quick-start). A défini GGUF et ferait tourner Ollama.',
     quickAnswerTop: {
       fr: {
         question: 'Qu\'est-ce que llama.cpp et comment ça marche ?',
@@ -1966,7 +1966,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'configurar llama-server',
       '[github.com/ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp)',
     ],
-    leadAnswerBlock: '**llama.cpp es un programa C/C++ gratuito (licencia MIT) que ejecuta LLM en tu CPU o GPU: instálalo con `curl -LsSf https://llama.app/install.sh | sh` (Linux, macOS) o `irm https://llama.app/install.ps1 | iex` (Windows) y empieza con `llama cli -hf ggml-org/Qwen3.5-0.8B-GGUF`.** [README](https://github.com/ggml-org/llama.cpp#quick-start), consultado el 2026-12-18. Definió GGUF y, según informes, impulsa Ollama.',
+    leadAnswerBlock: '**llama.cpp es un programa C/C++ gratuito (licencia MIT) que ejecuta LLM en tu CPU o GPU: instálalo con `curl -LsSf https://llama.app/install.sh | sh` (Linux, macOS) o `irm https://llama.app/install.ps1 | iex` (Windows) y empieza con `llama cli -hf ggml-org/Qwen3.5-0.8B-GGUF`.** [README](https://github.com/ggml-org/llama.cpp#quick-start). Definió GGUF y, según informes, impulsa Ollama.',
     quickAnswerTop: {
       es: {
         question: '¿Qué es llama.cpp y cómo funciona?',
@@ -2354,7 +2354,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'configurar llama-server',
       '[github.com/ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp)',
     ],
-    leadAnswerBlock: '**llama.cpp é um programa C/C++ gratuito (licença MIT) que executa LLMs em CPU ou GPU: instale com `curl -LsSf https://llama.app/install.sh | sh` (Linux, macOS) ou `irm https://llama.app/install.ps1 | iex` (Windows) e comece com `llama cli -hf ggml-org/Qwen3.5-0.8B-GGUF`.** [README](https://github.com/ggml-org/llama.cpp#quick-start), lido em 2026-12-18. Definiu GGUF e, segundo relatos, move o Ollama.',
+    leadAnswerBlock: '**llama.cpp é um programa C/C++ gratuito (licença MIT) que executa LLMs em CPU ou GPU: instale com `curl -LsSf https://llama.app/install.sh | sh` (Linux, macOS) ou `irm https://llama.app/install.ps1 | iex` (Windows) e comece com `llama cli -hf ggml-org/Qwen3.5-0.8B-GGUF`.** [README](https://github.com/ggml-org/llama.cpp#quick-start). Definiu GGUF e, segundo relatos, move o Ollama.',
     quickAnswerTop: {
       pt: {
         question: 'O que é o llama.cpp e como ele funciona?',
