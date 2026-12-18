@@ -4,14 +4,20 @@
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { starsFor } from '@/lib/power-local-llm/app-facts'
+
+const st = {
+  en: starsFor('en'), de: starsFor('de'), fr: starsFor('fr'), ja: starsFor('ja'), zh: starsFor('zh'),
+  es: starsFor('es'), pt: starsFor('pt'), ar: starsFor('ar'), ko: starsFor('ko'),
+}
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-17',
-    dateModified: '2026-10-17',
-    next_refresh_due: '2027-04-17',
+    dateModified: '2026-12-18',
+    next_refresh_due: '2027-06-18',
     theme: 'Image & Video Generation',
     heroImage: '/images/pixlstash-review-hero-en.webp',
     title: 'PixlStash Review: Self-Hosted Image Library Manager with Local AI Tagging',
@@ -24,7 +30,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'PixlStash review: a free, GPL-3.0 desktop and server app that tags, captions and searches image libraries with local AI models. Install options, privacy, limits and alternatives.',
     audience:
       'Creators and AI-image users with large picture libraries who want local tagging, search and duplicate cleanup — covers install, features, models, privacy, limits and alternatives.',
-    readTime: '9 min read',
+    readTime: '11 min read',
     educationalLevel: 'Intermediate',
     affiliateDisclosure: false,
     primaryTerm: 'PixlStash review',
@@ -40,7 +46,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_hardware_mentioned: ['NVIDIA CUDA', 'AMD ROCm', 'Apple silicon', 'CPU'],
     leadAnswerBlock:
-      '**PixlStash is a free, GPL-3.0 image library manager that runs as a desktop app or a headless server and uses local AI models to tag, caption, score and search your pictures.** Its site says no model sends anything to an API and no account is needed. This review covers version 1.11.5 and is based on the public site, privacy policy and repository, not on hands-on testing.',
+      '**PixlStash is a free, GPL-licensed image library manager for Windows, macOS and Linux that tags, captions and searches pictures with local AI models.** Version 2.1.0 adds a generation studio that uses ComfyUI. This review rests on the website and repository, not on hands-on testing.',
     quickAnswerTop: {
       en: {
         question: 'Is PixlStash worth trying for organizing a large image library with local AI?',
@@ -49,11 +55,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           'Desktop installers for Windows, macOS and Linux, plus a Windows server installer, Docker and pip.',
           'Four taggers (PixlStash Tagger, WD14, Florence-2, JoyCaption) selectable per request.',
-          'Semantic search, face search, duplicate queue and a calibrated quality score.',
+          'Semantic and face search, text search inside pictures, a duplicate queue, LoRA training and, new in 2.1, a Studio that generates people, outfits, places and props through ComfyUI.',
           'Two-way ComfyUI integration and a pixlstash-cli command line.',
           'Update check and install telemetry are both off by default, per the privacy policy.',
         ],
-        updatedDate: '2026-10-17',
+        updatedDate: '2026-12-18',
       },
     },
     toc: [
@@ -90,11 +96,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Version reviewed: 1.11.5, released 8 October 2026; the repository itself was last updated on 17 October 2026, so no stale-project warning applies.',
+          'Version reviewed: 2.1.0, released 17 December 2026; the repository last received a push on 18 December 2026, so no stale-project warning applies.',
           'License and price: GPL-3.0 per the GitHub repository; the site lists no pricing.',
           'Platforms: Windows x64, macOS on Apple Silicon only, and Linux x86_64 as desktop apps.',
-          'Standout features: semantic and face search, tag review queue, duplicate queue, ComfyUI nodes.',
-          'Maturity: a young project that publishes no file-format list and no library-size limits.',
+          'Standout features: semantic and face search, text search in pictures, tag review queue, duplicate queue, ComfyUI integration and LoRA training.',
+          'Maturity: a young project, with a repository dating from October 2025, that publishes no list of supported file formats and no library-size limits.',
         ],
       },
       getItPixlstash: {
@@ -105,17 +111,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['Platform', 'Get It'],
         rows: [
-          { 'Platform': 'Windows desktop app', 'Get It': '[PixlStash-desktop-1.11.5-win-x64.exe](https://github.com/pikselkroken/pixlstash/releases/latest)' },
-          { 'Platform': 'macOS desktop app', 'Get It': '[PixlStash-desktop-1.11.5-mac-arm64.dmg](https://github.com/pikselkroken/pixlstash/releases/latest)' },
+          { 'Platform': 'Windows desktop app', 'Get It': '[PixlStash-desktop-2.1.0-win-x64.exe](https://github.com/pikselkroken/pixlstash/releases/latest)' },
+          { 'Platform': 'macOS desktop app', 'Get It': '[PixlStash-desktop-2.1.0-mac-arm64.dmg](https://github.com/pikselkroken/pixlstash/releases/latest)' },
           { 'Platform': 'Linux desktop app', 'Get It': '[AppImage or .deb](https://github.com/pikselkroken/pixlstash/releases/latest)' },
-          { 'Platform': 'Windows server installer', 'Get It': '[pixlstash-server-1.11.5-windows-x64.exe](https://github.com/pikselkroken/pixlstash/releases/latest)' },
+          { 'Platform': 'Windows server installer', 'Get It': '[pixlstash-server-2.1.0-windows-x64.exe](https://github.com/pikselkroken/pixlstash/releases/latest)' },
           { 'Platform': 'Docker', 'Get It': '[ghcr.io/pikselkroken/pixlstash:latest](https://pixlstash.dev/install.html)' },
-          { 'Platform': 'pip (Python 3.10+)', 'Get It': '[pip install pixlstash](https://pixlstash.dev/install.html)' },
+          { 'Platform': 'pip (Python 3.11+)', 'Get It': '[pip install pixlstash](https://pixlstash.dev/install.html)' },
           { 'Platform': 'Website', 'Get It': '[pixlstash.dev](https://pixlstash.dev/)' },
           { 'Platform': 'Privacy policy', 'Get It': '[PixlStash privacy policy](https://pixlstash.dev/privacy.html)' },
           { 'Platform': 'Source code', 'Get It': '[github.com/pikselkroken/pixlstash](https://github.com/pikselkroken/pixlstash)' },
         ],
-        note: 'The macOS app does not run on Intel Macs. On Linux the AppImage may need libfuse2 on newer distributions. The Windows installer is signed, yet SmartScreen can still warn on first run; the install page explains how to confirm the publisher.',
+        note: 'Desktop downloads are roughly 400 to 690 MB, per the release notes. The macOS app does not run on Intel Macs; the developer says pip or Docker work there. On Linux the AppImage may need libfuse2 on newer distributions. The Windows installer is signed, yet SmartScreen can still warn on first run; the install page explains how to confirm the publisher.',
       },
       atAGlance: {
         id: 'at-a-glance',
@@ -124,11 +130,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'Attribute': 'Platform', 'PixlStash': 'Windows, macOS, Linux' },
           { 'Attribute': 'Price', 'PixlStash': 'Free (no pricing listed)' },
-          { 'Attribute': 'License', 'PixlStash': 'GPL-3.0 (per GitHub)' },
+          { 'Attribute': 'License', 'PixlStash': 'GPL-3.0 backend, MIT frontend (per site)' },
           { 'Attribute': 'Runs', 'PixlStash': 'Locally; models download on first start' },
-          { 'Attribute': 'Reads text in images (OCR)', 'PixlStash': 'Not stated on the site' },
+          { 'Attribute': 'Reads text in images (OCR)', 'PixlStash': 'Yes, read with Florence-2 (per site)' },
           { 'Attribute': 'Multiple images per prompt', 'PixlStash': 'Not stated on the site' },
-          { 'Attribute': 'Local API', 'PixlStash': 'REST API; endpoints not documented on site' },
+          { 'Attribute': 'Local API', 'PixlStash': 'REST API, plus an MCP server for AI agents' },
         ],
         note: 'Attributes follow the vision comparison used in the Local LLM Software Directory. A missing statement on the site means unknown, not unsupported.',
       },
@@ -136,9 +142,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'what-is-pixlstash',
         title: 'What PixlStash Is',
         content: [
-          '**PixlStash is an image library manager, not a chat app or an image generator.** The repository describes it as a tool for finding things in "an image library that\'s gotten out of hand": it imports and tags images automatically, searches by content or face, and serves data to other tools such as ComfyUI over a REST API.',
-          'Version 1.11 reads folders you already have and builds projects, people and sets from their names without copying, moving or renaming anything. You can run it as a desktop app or headless on a server with a browser interface.',
-          'This review draws on the website, its install, feature, AI and privacy pages, and the GitHub repository. It involved no hands-on testing, so speed, tagging accuracy and stability are not rated here.',
+          '**PixlStash is an image library manager that can also drive image generation through ComfyUI; it is not a chat app.** The repository README describes it as a library for photographers and creators, with search, tagging and scoring for big sets of pictures.',
+          'It can read folders you already have and build projects, people and sets from their names without copying, moving or renaming anything. You can run it as a desktop app or as a headless server with a browser interface.',
+          'This review draws on the website, its install, feature, AI, privacy and release-note pages, and the GitHub repository. It involved no hands-on testing, so speed, tagging accuracy and stability are not rated here.',
         ],
       },
       howToGetStarted: {
@@ -154,7 +160,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Let the first run fetch a backend',
-            whyItMatters: 'The app detects your hardware and downloads a matching NVIDIA, experimental AMD or CPU backend once; the install page puts it at a few hundred MB to a few GB.',
+            whyItMatters: 'The app detects your hardware and downloads a matching NVIDIA, experimental AMD or CPU backend once; the install page puts it at a few hundred MB to a few GB. NVIDIA cards need driver 580 or newer.',
           },
           {
             title: 'Add a library in Settings',
@@ -162,7 +168,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Back up before upgrading',
-            whyItMatters: 'The 1.11 release notes say it adds database columns, so copy the library folder while PixlStash is stopped.',
+            whyItMatters: 'Version 2.1 updates the library database when you open it. The release notes say Settings › Libraries can return a library to 2.0.4, removing whatever the new features made. Copy the library folder while PixlStash is stopped before you upgrade.',
           },
         ],
       },
@@ -170,34 +176,39 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'features',
         title: 'Features',
         content: [
-          '**The core idea is to review and search a large library quickly.** Everything below comes from the features page.',
+          '**The core idea is to review, search and reuse a large library quickly.** Everything below comes from the features page, the README and the release notes.',
         ],
         items: [
           '**Import in place.** Existing folders become projects, sets and people; imports run in the background and resume if interrupted.',
-          '**Tagging and captions.** Four taggers (PixlStash Tagger, WD14, Florence-2, JoyCaption) are chosen per request, and a label review queue ranks the tags the models most likely got wrong.',
+          '**Tagging and captions.** Four taggers (PixlStash Tagger, WD14, Florence-2, JoyCaption) are chosen per request, a label review queue puts the doubtful tags first, and detected objects can be exported as COCO or Ideogram JSON.',
           '**Search.** Describe a picture in words, find visually similar pictures, or search by an uploaded face; set operations combine characters and sets.',
           '**Scoring.** A smart score sorts large sets by what is worth reviewing and applies a penalty for malformed anatomy and render defects.',
           '**Duplicates.** A queue compares candidates, stacks them and sends extras to a scrapheap that restores deleted pictures.',
           '**Sharing and safety.** Read-only share links with revocable tokens, undo and redo, and daily, weekly and monthly metadata snapshots.',
           '**Integrations.** Two-way ComfyUI workflows, custom Python plugins and the pixlstash-cli command line for backups.',
+          '**Text in pictures.** Documents, receipts and screenshots are read in the background, and searches match their text.',
+          '**Workflows and recipes.** ComfyUI workflows become a library of cards, each picture keeps its prompt, models, settings and seed, and a paint tool in the Edit tab redraws only the area you mark.',
+          '**LoRA training.** Train a LoRA from a person or a picture set with your own AI-toolkit install and GPU.',
+          '**Studio (new in 2.1).** Generate people, locations, props and wardrobe from several angles through ComfyUI; combining them into scenes is still a preview.',
         ],
       },
       modelsHardware: {
         id: 'models-hardware',
         title: 'AI Models and Hardware',
         content: [
-          '**All models run on your machine, and the weights download on first start.** The AI page names OpenCLIP ViT-B-32 for semantic search, InsightFace SCRFD-10G with the buffalo_l pack for faces, and Florence-2 for captions and segmentation.',
-          'The default taggers are the PixlStash Tagger, described as a wd-convnext-tagger-v3 finetune, plus WD14 and JoyCaption. Moondream2 installs as a plugin through pixlstash-cli.',
-          'The desktop app includes a CPU runtime, so every model works offline on first launch. NVIDIA CUDA acceleration is an optional download, AMD ROCm support is experimental and desktop-only, and the site publishes no RAM or VRAM requirement.',
+          '**The label and search models run on your machine, and their weights download on first start.** The AI page names OpenCLIP ViT-B-32 for semantic search, InsightFace SCRFD-10G with the buffalo_l pack for faces, and Florence-2 for captions, segmentation and reading text.',
+          'Tagger choices are the PixlStash Tagger, described as a wd-convnext-tagger-v3 finetune, plus WD14, Florence-2 and JoyCaption. Moondream2 installs as a plugin through pixlstash-cli.',
+          'The desktop app includes a CPU runtime. The AI page says its models work offline on first launch, while the README says model weights are downloaded on first start, so plan for internet access then. LoRA training needs a GPU. NVIDIA CUDA acceleration is an optional download, Apple Silicon Macs use their own GPU, AMD ROCm support is experimental, and the site publishes no RAM or VRAM requirement.',
+          'Studio pictures and workflows need a ComfyUI, on the same machine or another one. The built-in MiniMax H3 Image text-to-image workflow loads local model files. Workflows you add yourself can use whatever nodes ComfyUI offers, including paid cloud nodes, which fall outside the local-only description.',
         ],
       },
       privacy: {
         id: 'privacy',
         title: 'Privacy, License and Cost',
         content: [
-          '**The privacy policy, last updated 3 August 2026, says your library never reaches the developer.** It states there is no account, no cloud sync and no central server, and that sharing is optional and revocable. The update check and an anonymous install ID are both off by default; if enabled, they send a version, an install type or a random ID, never library content.',
+          '**The privacy policy says your library never reaches the developer.** It states there is no account, no cloud sync and no central server, and that the update check and an anonymous install ID are both off until you enable them. If you turn them on, they send version and install details or a random ID, never library content. Nothing is shared by default, and shares can be revoked. The [copy on the website](https://pixlstash.dev/privacy.html) is dated 3 August 2026; the newer [copy in the repository](https://github.com/pikselkroken/pixlstash/blob/main/PRIVACY.md), dated 28 October 2026, also describes an optional Civitai lookup that sends the SHA-256 fingerprint of model files you select.',
           'Model weights come from services such as Hugging Face and, for GPU add-ons, from PyPI and the PyTorch index, so the first run needs internet access. The AI page also mentions a captioner for OpenAI-compatible vision APIs; any remote endpoint you configure falls outside the local-only claim.',
-          'Face grouping creates face embeddings of the people in your pictures. They stay on your machine per the site, but whether that is permitted for pictures of other people or for commercial use is your responsibility; the site offers the AuraFace pack for commercial use and gives no licence terms for the other models. The code is GPL-3.0 per GitHub, while the site only calls the project open source. This review did not inspect network traffic, so these statements are the developer\'s own.',
+          'Face grouping creates face embeddings of the people in your pictures. They stay on your machine per the developer, but whether that is permitted for pictures of other people is your responsibility. This is not legal advice. The README says the default buffalo_l recognition weights are licensed for non-commercial research only and offers the Apache 2.0 AuraFace pack for commercial use. AuraFace keeps the same SCRFD-10G face detector, so check the InsightFace terms for that too. The site states MIT for the frontend and GPLv3 for the backend; GitHub reports GPL-3.0. This review did not inspect network traffic.',
         ],
       },
       tradeOffs: {
@@ -229,7 +240,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'Benefit': 'Open source',
             'What it means in real use': 'GPL-3.0 code you can inspect.',
-            'Limitation / caveat': 'Young project with few stars; the site names no license.',
+            'Limitation / caveat': `Young project, ${st.en('pixlstash')} GitHub stars; face-model licences differ from the code licence.`,
           },
         ],
       },
@@ -238,7 +249,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'PixlStash vs. Alternatives',
         content: [
-          'The directory holds no other image-library manager, so these are tools that cover part of the same job: vision models that caption pictures, a self-hosted tagging app and the generator PixlStash connects to.',
+          'Immich and PhotoPrism, also in the directory, are self-hosted photo libraries that overlap with PixlStash. The other rows cover part of the same job: vision models that caption pictures, a bookmarking app and the generator PixlStash connects to.',
         ],
         columns: ['App', 'Platforms', 'Price and license', 'Role', 'Key difference'],
         rows: [
@@ -250,6 +261,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Key difference': 'Ready-made tagging, face search and duplicate review',
           },
           {
+            'App': '[Immich](/power-local-llm/immich-review)',
+            'Platforms': 'Server (Docker), iOS, Android, web',
+            'Price and license': 'Free, AGPL-3.0',
+            'Role': 'Photo and video library',
+            'Key difference': 'Phone backup apps, which PixlStash does not have',
+          },
+          {
+            'App': '[PhotoPrism](/power-local-llm/photoprism-review)',
+            'Platforms': 'Server (Docker), browser',
+            'Price and license': 'Free Community, paid tiers, AGPL-3.0',
+            'Role': 'Photo library',
+            'Key difference': 'Web library for personal photo collections',
+          },
+          {
             'App': '[Ollama Vision Models](/power-local-llm/ollama-vision-models-review)',
             'Platforms': 'Windows, macOS, Linux',
             'Price and license': 'Free, per-model licenses',
@@ -259,7 +284,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'App': '[LLaVA](/power-local-llm/llava-review)',
             'Platforms': 'Windows, macOS, Linux',
-            'Price and license': 'Free, Apache 2.0',
+            'Price and license': 'Free; code Apache 2.0, model weights vary',
             'Role': 'Vision-language model',
             'Key difference': 'A model library for developers, not an app',
           },
@@ -287,16 +312,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**AI-image creators with thousands of outputs.** Tagging, scoring and duplicate review target exactly that pile.',
           '**ComfyUI users.** The two-way integration sends results back tagged.',
           '**Anyone who wants cloud-free photo search.** Semantic and face search run on your machine.',
+          '**People building LoRA datasets.** Scoring, review queues, caption export and training sit in one app.',
         ],
       },
       whoShouldNotUse: {
         id: 'who-should-not-use',
         title: 'Who Should Not Use PixlStash',
         items: [
-          '**Intel Mac owners.** The macOS app is Apple Silicon only.',
-          '**Teams that need multi-user access.** The site does not describe multi-user support.',
+          '**Intel Mac owners who want the desktop app.** It is Apple Silicon only; pip or Docker run the server instead.',
+          '**Teams that need several user accounts.** The README describes an owner account plus read-only share links.',
           '**Anyone who needs proven scale.** No library-size or performance figures are published.',
-          '**Commercial users who have not checked model licences.** Only the face packs come with licence guidance.',
+          '**Commercial users who have not checked model licences.** The default face weights are for non-commercial research only, and other models carry their own terms.',
+          '**People who want automatic phone backup.** PixlStash has no mobile apps; its README points to Immich for that.',
         ],
       },
       faq: {
@@ -305,7 +332,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Does PixlStash need a GPU?',
-            a: 'No. The desktop app includes a CPU runtime; NVIDIA CUDA and experimental AMD acceleration are optional downloads.',
+            a: 'No. The desktop app includes a CPU runtime; NVIDIA CUDA and experimental AMD acceleration are optional downloads. Training a LoRA does need a GPU.',
           },
           {
             q: 'Does PixlStash move or change my files?',
@@ -313,15 +340,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Can I run it on a server instead of a desktop?',
-            a: 'Yes. A Windows server installer, a Docker image and a pip package serve the browser interface on port 9537.',
+            a: 'Yes. A Windows server installer (Python 3.11 or newer), a Docker image and a pip package serve the browser interface on port 9537.',
           },
           {
-            q: 'Which version are the v1.12 release candidates?',
-            a: 'They are pre-releases on GitHub. This review covers the latest stable release, 1.11.5.',
+            q: 'What changed since version 1.11?',
+            a: 'Versions 1.12 and 1.13 added a ComfyUI workflow library and painted inpainting, 2.0 added LoRA training and three workspaces, and 2.1 added the Studio plus 333 fixes, according to the release notes.',
           },
           {
             q: 'Is there a live demo?',
-            a: 'Yes, the site links a [live demo](https://demo.pixlstash.dev/).',
+            a: 'Yes, the [features page](https://pixlstash.dev/features.html) links a hosted demo. Do not upload private pictures to a shared demo.',
+          },
+          {
+            q: 'Can PixlStash search text inside pictures?',
+            a: 'Yes, per the developer: Florence-2 reads documents, receipts and screenshots in the background and searches match that text.',
+          },
+          {
+            q: 'Is PixlStash an alternative to Immich?',
+            a: 'Only partly. The developer says Immich suits a home photo server with phone backup, while PixlStash focuses on tagging, scoring, dataset work and ComfyUI.',
+          },
+          {
+            q: 'Can I use PixlStash for commercial work?',
+            a: 'The code is open source, but the README says the default face-recognition weights are for non-commercial research only. Switch to the AuraFace pack and check the licence of every other model you use. AuraFace still uses the SCRFD-10G face detector, so check the InsightFace terms for it too.',
           },
         ],
       },
@@ -329,8 +368,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Verdict',
         content: [
-          'PixlStash is a promising fit for creators who need to tame a large image library with local AI: it installs like a normal app, reads existing folders in place and keeps its models on your machine.',
-          'The caveats are maturity and transparency: no file-format list, no scale figures, a site that names no license, and 89 GitHub stars. Try it on a copy of a folder before pointing it at an irreplaceable archive, and back up first.',
+          'PixlStash is a promising fit for creators who need to tame a large image library with local AI: it installs like a normal app, reads existing folders in place and, since 2.0, also trains LoRAs from that library.',
+          'The caveats are maturity and pace: no file-format list, no scale figures, and big changes in a few weeks. Try it on a copy of a folder before pointing it at an irreplaceable archive, back up first, and check the face-model licence if money is involved.',
         ],
       },
       sources: {
@@ -341,9 +380,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[PixlStash install page](https://pixlstash.dev/install.html) — installers, Docker, pip, system requirements.',
           '[PixlStash features page](https://pixlstash.dev/features.html) — import, tagging, search, duplicates, sharing, ComfyUI.',
           '[PixlStash AI page](https://pixlstash.dev/ai.html) — models, hardware and downloads.',
-          '[PixlStash what\'s new](https://pixlstash.dev/whatsnew.html) — version 1.11 changes and version history.',
+          '[PixlStash what\'s new](https://pixlstash.dev/whatsnew.html) — version 2.1 changes and version history.',
           '[PixlStash privacy policy](https://pixlstash.dev/privacy.html) — data handling, update check and install ID.',
-          '[PixlStash on GitHub](https://github.com/pikselkroken/pixlstash) — GPL-3.0 license, release assets and star count.',
+          '[PixlStash on GitHub](https://github.com/pikselkroken/pixlstash) — license, README and star count.',
+          '[PixlStash releases](https://github.com/pikselkroken/pixlstash/releases) — version 2.1.0, download files and release notes.',
+          '[PixlStash privacy policy in the repository](https://github.com/pikselkroken/pixlstash/blob/main/PRIVACY.md) — newer copy dated 28 October 2026.',
         ],
       },
       relatedReading: {
@@ -354,6 +395,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Ollama Vision Models Review](/power-local-llm/ollama-vision-models-review) — running vision models locally for captions and descriptions.',
           '[LLaVA Review](/power-local-llm/llava-review) — an open vision-language model for image understanding.',
           '[Karakeep Review](/power-local-llm/karakeep-review) — self-hosted AI tagging and search for bookmarks and notes.',
+          '[Immich Review](/power-local-llm/immich-review) — self-hosted photo and video library with phone backup.',
           '[The Complete Local LLM Software Directory](/directory) — a broader directory of local AI tools across platforms.',
         ],
       },
@@ -363,8 +405,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-17',
-    dateModified: '2026-10-17',
-    next_refresh_due: '2027-04-17',
+    dateModified: '2026-12-18',
+    next_refresh_due: '2027-06-18',
     theme: 'Image & Video Generation',
     heroImage: '/images/pixlstash-review-hero-de.webp',
     title: 'PixlStash Rezension: Selbst gehosteter Bildbibliotheks-Manager mit lokaler KI-Verschlagwortung',
@@ -377,7 +419,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'PixlStash Rezension: eine kostenlose Desktop- und Server-App unter GPL-3.0, die Bildbibliotheken mit lokalen KI-Modellen verschlagwortet, beschriftet und durchsucht. Installation, Datenschutz, Grenzen und Alternativen.',
     audience:
       'Kreative und Nutzer KI-generierter Bilder mit großen Bildbibliotheken, die lokale Verschlagwortung, Suche und Duplikatbereinigung wünschen — behandelt Installation, Funktionen, Modelle, Datenschutz, Grenzen und Alternativen.',
-    readTime: '9 Min. Lesezeit',
+    readTime: '11 Min. Lesezeit',
     educationalLevel: 'Intermediate',
     affiliateDisclosure: false,
     primaryTerm: 'PixlStash Rezension',
@@ -393,7 +435,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_hardware_mentioned: ['NVIDIA CUDA', 'AMD ROCm', 'Apple silicon', 'CPU'],
     leadAnswerBlock:
-      '**PixlStash ist ein kostenloser Bildbibliotheks-Manager unter GPL-3.0, der als Desktop-App oder als Server ohne Oberfläche läuft und Bilder mit lokalen KI-Modellen verschlagwortet, beschriftet, bewertet und durchsuchbar macht.** Laut Website sendet kein Modell etwas an eine API, und ein Konto ist nicht nötig. Diese Rezension behandelt Version 1.11.5 und beruht auf der öffentlichen Website, der Datenschutzerklärung und dem Repository, nicht auf praktischen Tests.',
+      '**PixlStash ist ein kostenloser Bildbibliotheks-Manager unter GPL-Lizenz für Windows, macOS und Linux, der Bilder mit lokalen KI-Modellen verschlagwortet, beschriftet und durchsucht.** Version 2.1.0 ergänzt ein Studio zur Bilderzeugung über ComfyUI. Grundlage sind Website und Repository, keine praktischen Tests.',
     quickAnswerTop: {
       de: {
         question: 'Lohnt sich PixlStash, um eine große Bildbibliothek mit lokaler KI zu ordnen?',
@@ -402,11 +444,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           'Desktop-Installer für Windows, macOS und Linux sowie ein Windows-Server-Installer, Docker und pip.',
           'Vier Tagger (PixlStash Tagger, WD14, Florence-2, JoyCaption), pro Anfrage wählbar.',
-          'Semantische Suche, Gesichtssuche, Duplikat-Warteschlange und ein kalibrierter Qualitätswert.',
+          'Semantische Suche, Gesichtssuche, Textsuche in Bildern, Duplikat-Warteschlange, LoRA-Training und, neu in 2.1, ein Studio, das über ComfyUI Personen, Kleidung, Orte und Requisiten erzeugt.',
           'Zweiseitige ComfyUI-Anbindung und die Kommandozeile pixlstash-cli.',
           'Update-Prüfung und Installations-Telemetrie sind laut Datenschutzerklärung standardmäßig deaktiviert.',
         ],
-        updatedDate: '2026-10-17',
+        updatedDate: '2026-12-18',
       },
     },
     toc: [
@@ -443,11 +485,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Getestete Version: 1.11.5, veröffentlicht am 8. Oktober 2026; das Repository selbst wurde zuletzt am 17. Oktober 2026 aktualisiert, daher gilt keine Warnung vor einem veralteten Projekt.',
+          'Geprüfte Version: 2.1.0, veröffentlicht am 17. Dezember 2026; das Repository wurde zuletzt am 18. Dezember 2026 aktualisiert, daher gilt keine Warnung vor einem veralteten Projekt.',
           'Lizenz und Preis: GPL-3.0 laut GitHub-Repository; die Website nennt keine Preise.',
           'Plattformen: Windows x64, macOS nur mit Apple Silicon und Linux x86_64 als Desktop-Apps.',
-          'Besondere Funktionen: semantische Suche und Gesichtssuche, Tag-Prüfwarteschlange, Duplikat-Warteschlange, ComfyUI-Knoten.',
-          'Reife: ein junges Projekt, das weder eine Liste unterstützter Dateiformate noch Grenzen der Bibliotheksgröße veröffentlicht.',
+          'Besondere Funktionen: semantische Suche und Gesichtssuche, Textsuche in Bildern, Tag-Prüfwarteschlange, Duplikat-Warteschlange, ComfyUI-Anbindung und LoRA-Training.',
+          'Reife: ein junges Projekt (Repository seit Oktober 2025), das weder eine Liste unterstützter Dateiformate noch Grenzen der Bibliotheksgröße veröffentlicht.',
         ],
       },
       getItPixlstash: {
@@ -458,17 +500,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['Plattform', 'Download'],
         rows: [
-          { 'Plattform': 'Windows-Desktop-App', 'Download': '[PixlStash-desktop-1.11.5-win-x64.exe](https://github.com/pikselkroken/pixlstash/releases/latest)' },
-          { 'Plattform': 'macOS-Desktop-App', 'Download': '[PixlStash-desktop-1.11.5-mac-arm64.dmg](https://github.com/pikselkroken/pixlstash/releases/latest)' },
+          { 'Plattform': 'Windows-Desktop-App', 'Download': '[PixlStash-desktop-2.1.0-win-x64.exe](https://github.com/pikselkroken/pixlstash/releases/latest)' },
+          { 'Plattform': 'macOS-Desktop-App', 'Download': '[PixlStash-desktop-2.1.0-mac-arm64.dmg](https://github.com/pikselkroken/pixlstash/releases/latest)' },
           { 'Plattform': 'Linux-Desktop-App', 'Download': '[AppImage oder .deb](https://github.com/pikselkroken/pixlstash/releases/latest)' },
-          { 'Plattform': 'Windows-Server-Installer', 'Download': '[pixlstash-server-1.11.5-windows-x64.exe](https://github.com/pikselkroken/pixlstash/releases/latest)' },
+          { 'Plattform': 'Windows-Server-Installer', 'Download': '[pixlstash-server-2.1.0-windows-x64.exe](https://github.com/pikselkroken/pixlstash/releases/latest)' },
           { 'Plattform': 'Docker', 'Download': '[ghcr.io/pikselkroken/pixlstash:latest](https://pixlstash.dev/install.html)' },
-          { 'Plattform': 'pip (Python 3.10+)', 'Download': '[pip install pixlstash](https://pixlstash.dev/install.html)' },
+          { 'Plattform': 'pip (Python 3.11+)', 'Download': '[pip install pixlstash](https://pixlstash.dev/install.html)' },
           { 'Plattform': 'Website', 'Download': '[pixlstash.dev](https://pixlstash.dev/)' },
           { 'Plattform': 'Datenschutzerklärung', 'Download': '[Datenschutzerklärung von PixlStash](https://pixlstash.dev/privacy.html)' },
           { 'Plattform': 'Quellcode', 'Download': '[github.com/pikselkroken/pixlstash](https://github.com/pikselkroken/pixlstash)' },
         ],
-        note: 'Die macOS-App läuft nicht auf Intel-Macs. Unter Linux benötigt das AppImage auf neueren Distributionen möglicherweise libfuse2. Der Windows-Installer ist signiert, dennoch kann SmartScreen beim ersten Start warnen; die Installationsseite erklärt, wie Sie den Herausgeber bestätigen.',
+        note: 'Die Desktop-Downloads sind laut Release Notes etwa 400 bis 690 MB groß. Die macOS-App läuft nicht auf Intel-Macs; dort funktionieren laut Entwickler pip oder Docker. Unter Linux benötigt das AppImage auf neueren Distributionen möglicherweise libfuse2. Der Windows-Installer ist signiert, dennoch kann SmartScreen beim ersten Start warnen; die Installationsseite erklärt, wie Sie den Herausgeber bestätigen.',
       },
       atAGlance: {
         id: 'at-a-glance',
@@ -477,11 +519,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'Merkmal': 'Plattform', 'PixlStash': 'Windows, macOS, Linux' },
           { 'Merkmal': 'Preis', 'PixlStash': 'Kostenlos (kein Preis angegeben)' },
-          { 'Merkmal': 'Lizenz', 'PixlStash': 'GPL-3.0 (laut GitHub)' },
+          { 'Merkmal': 'Lizenz', 'PixlStash': 'Backend GPL-3.0, Frontend MIT (laut Website)' },
           { 'Merkmal': 'Ausführung', 'PixlStash': 'Lokal; Modelle laden beim ersten Start' },
-          { 'Merkmal': 'Liest Text in Bildern (OCR)', 'PixlStash': 'Auf der Website nicht angegeben' },
+          { 'Merkmal': 'Liest Text in Bildern (OCR)', 'PixlStash': 'Ja, mit Florence-2 (laut Website)' },
           { 'Merkmal': 'Mehrere Bilder pro Prompt', 'PixlStash': 'Auf der Website nicht angegeben' },
-          { 'Merkmal': 'Lokale API', 'PixlStash': 'REST-API; Endpunkte nicht dokumentiert' },
+          { 'Merkmal': 'Lokale API', 'PixlStash': 'REST-API und MCP-Server für KI-Agenten' },
         ],
         note: 'Die Merkmale folgen dem Vision-Vergleich im Verzeichnis lokaler LLM-Software. Eine fehlende Angabe auf der Website bedeutet „unbekannt“, nicht „nicht unterstützt“.',
       },
@@ -489,9 +531,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'what-is-pixlstash',
         title: 'Was PixlStash ist',
         content: [
-          '**PixlStash ist ein Manager für Bildbibliotheken, keine Chat-App und kein Bildgenerator.** Das Repository beschreibt ihn als Werkzeug, um in „einer Bildbibliothek, die außer Kontrolle geraten ist“ Dinge wiederzufinden: Er importiert und verschlagwortet Bilder automatisch, sucht nach Inhalt oder Gesicht und stellt Daten über eine REST-API anderen Werkzeugen wie ComfyUI bereit.',
-          'Version 1.11 liest vorhandene Ordner und erstellt aus deren Namen Projekte, Personen und Sets, ohne etwas zu kopieren, zu verschieben oder umzubenennen. Sie können das Tool als Desktop-App oder ohne Oberfläche auf einem Server mit Browser-Oberfläche betreiben.',
-          'Diese Rezension stützt sich auf die Website mit ihren Seiten zu Installation, Funktionen, KI und Datenschutz sowie auf das GitHub-Repository. Praktische Tests gab es nicht, daher werden Geschwindigkeit, Genauigkeit der Verschlagwortung und Stabilität hier nicht bewertet.',
+          '**PixlStash ist ein Manager für Bildbibliotheken, der über ComfyUI auch Bilder erzeugen kann; eine Chat-App ist er nicht.** Die README des Repositorys beschreibt ihn als Bildbibliothek für Fotografen und Kreative, die große Sammlungen durchsucht, verschlagwortet, bewertet und ordnet.',
+          'Das Tool kann vorhandene Ordner lesen und aus deren Namen Projekte, Personen und Sets erstellen, ohne etwas zu kopieren, zu verschieben oder umzubenennen. Sie können es als Desktop-App oder als Server ohne Desktop-Fenster mit Browser-Oberfläche betreiben.',
+          'Diese Rezension stützt sich auf die Website mit ihren Seiten zu Installation, Funktionen, KI, Datenschutz und Neuerungen sowie auf das GitHub-Repository. Praktische Tests gab es nicht, daher werden Geschwindigkeit, Genauigkeit der Verschlagwortung und Stabilität hier nicht bewertet.',
         ],
       },
       howToGetStarted: {
@@ -507,7 +549,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Beim ersten Start ein Backend laden lassen',
-            whyItMatters: 'Die App erkennt Ihre Hardware und lädt einmalig ein passendes NVIDIA-, experimentelles AMD- oder CPU-Backend herunter; die Installationsseite beziffert das auf einige hundert MB bis einige GB.',
+            whyItMatters: 'Die App erkennt Ihre Hardware und lädt einmalig ein passendes NVIDIA-, experimentelles AMD- oder CPU-Backend; laut Installationsseite sind das einige hundert MB bis einige GB. NVIDIA-Karten benötigen Treiber 580 oder neuer.',
           },
           {
             title: 'In den Einstellungen eine Bibliothek hinzufügen',
@@ -515,7 +557,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Vor Updates sichern',
-            whyItMatters: 'Laut den Hinweisen zu Version 1.11 kommen Datenbankspalten hinzu; kopieren Sie den Bibliotheksordner, während PixlStash beendet ist.',
+            whyItMatters: 'Version 2.1 aktualisiert die Bibliotheksdatenbank beim Öffnen. Laut Release Notes kann eine Bibliothek unter Einstellungen › Bibliotheken auf 2.0.4 zurückgesetzt werden; dabei entfällt, was mit den neuen Funktionen erstellt wurde. Kopieren Sie vor dem Update den Bibliotheksordner, während PixlStash beendet ist.',
           },
         ],
       },
@@ -523,34 +565,39 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'features',
         title: 'Funktionen',
         content: [
-          '**Kernidee ist, eine große Bibliothek schnell zu prüfen und zu durchsuchen.** Alles Folgende stammt von der Funktionsseite.',
+          '**Im Kern geht es darum, eine große Bibliothek schnell zu prüfen, zu durchsuchen und weiterzuverwenden.** Alles Folgende stammt von der Funktionsseite, aus der README und aus den Release Notes.',
         ],
         items: [
           '**Import am Ort.** Vorhandene Ordner werden zu Projekten, Sets und Personen; Importe laufen im Hintergrund und werden nach einer Unterbrechung fortgesetzt.',
-          '**Verschlagwortung und Beschriftung.** Vier Tagger (PixlStash Tagger, WD14, Florence-2, JoyCaption) werden pro Anfrage gewählt, und eine Prüfwarteschlange ordnet die Tags, bei denen die Modelle am wahrscheinlichsten falschliegen.',
+          '**Verschlagwortung und Beschriftung.** Vier Tagger (PixlStash Tagger, WD14, Florence-2, JoyCaption) werden pro Anfrage gewählt, eine Prüfwarteschlange ordnet die wahrscheinlich falschen Tags, und erkannte Objekte lassen sich als COCO- oder Ideogram-JSON exportieren.',
           '**Suche.** Beschreiben Sie ein Bild in Worten, finden Sie ähnliche Bilder oder suchen Sie mit einem hochgeladenen Gesicht; Mengenoperationen verknüpfen Figuren und Sets.',
           '**Bewertung.** Ein Smart-Score sortiert große Mengen danach, was sich zu prüfen lohnt, und zieht Punkte für verformte Anatomie und Renderfehler ab.',
           '**Duplikate.** Eine Warteschlange vergleicht Kandidaten, stapelt sie und schiebt Überzählige in einen Schrotthaufen, der gelöschte Bilder wiederherstellt.',
           '**Teilen und Sicherheit.** Schreibgeschützte Freigabelinks mit widerrufbaren Tokens, Rückgängig und Wiederholen sowie tägliche, wöchentliche und monatliche Metadaten-Snapshots.',
           '**Integrationen.** Zweiseitige ComfyUI-Workflows, eigene Python-Plugins und die Kommandozeile pixlstash-cli für Backups.',
+          '**Text in Bildern.** Dokumente, Belege und Screenshots werden im Hintergrund gelesen, und die Suche findet ihren Text.',
+          '**Workflows und Rezepte.** ComfyUI-Workflows werden zu einer Kartenbibliothek, jedes Bild behält Prompt, Modelle, Einstellungen und Seed, und ein Malwerkzeug im Bearbeiten-Tab zeichnet nur den markierten Bereich neu.',
+          '**LoRA-Training.** Trainieren Sie mit Ihrer eigenen AI-toolkit-Installation und GPU ein LoRA aus einer Person oder einem Bilderset.',
+          '**Studio (neu in 2.1).** Erzeugt über ComfyUI Personen, Orte, Requisiten und Kleidung aus mehreren Blickwinkeln; das Zusammensetzen zu Szenen ist noch eine Vorschau.',
         ],
       },
       modelsHardware: {
         id: 'models-hardware',
         title: 'KI-Modelle und Hardware',
         content: [
-          '**Alle Modelle laufen auf Ihrem Rechner, und die Gewichte werden beim ersten Start geladen.** Die KI-Seite nennt OpenCLIP ViT-B-32 für die semantische Suche, InsightFace SCRFD-10G mit dem Paket buffalo_l für Gesichter und Florence-2 für Beschriftungen und Segmentierung.',
-          'Standard-Tagger sind der PixlStash Tagger, beschrieben als Finetune von wd-convnext-tagger-v3, sowie WD14 und JoyCaption. Moondream2 wird über pixlstash-cli als Plugin installiert.',
-          'Die Desktop-App enthält eine CPU-Laufzeit, sodass jedes Modell beim ersten Start offline funktioniert. NVIDIA-CUDA-Beschleunigung ist ein optionaler Download, die AMD-ROCm-Unterstützung ist experimentell und nur in der Desktop-App verfügbar, und die Website nennt keine RAM- oder VRAM-Anforderung.',
+          '**Die Modelle für Beschriftung und Suche laufen auf Ihrem Rechner, ihre Gewichte werden beim ersten Start geladen.** Die KI-Seite nennt OpenCLIP ViT-B-32 für die semantische Suche, InsightFace SCRFD-10G mit dem Paket buffalo_l für Gesichter und Florence-2 für Beschriftungen, Segmentierung und Texterkennung.',
+          'Zur Wahl stehen der PixlStash Tagger, beschrieben als Finetune von wd-convnext-tagger-v3, sowie WD14, Florence-2 und JoyCaption. Moondream2 wird als Plugin über pixlstash-cli installiert.',
+          'Die Desktop-App bringt eine CPU-Laufzeit mit. Laut KI-Seite arbeiten ihre Modelle ab dem ersten Start offline, laut README werden die Modellgewichte beim ersten Start geladen; planen Sie dafür einen Internetzugang ein. Das LoRA-Training braucht eine GPU. NVIDIA-CUDA-Beschleunigung ist ein optionaler Download, Macs mit Apple Silicon nutzen ihre eigene GPU, die AMD-ROCm-Unterstützung ist experimentell, und die Website nennt keine RAM- oder VRAM-Anforderung.',
+          'Studio-Bilder und Workflows benötigen ein ComfyUI, auf demselben oder einem anderen Rechner. Der mitgelieferte Text-zu-Bild-Workflow MiniMax H3 Image lädt lokale Modelldateien. Selbst hinzugefügte Workflows können alle Knoten von ComfyUI nutzen, auch kostenpflichtige Cloud-Knoten; diese fallen nicht unter die Beschreibung „nur lokal“.',
         ],
       },
       privacy: {
         id: 'privacy',
         title: 'Datenschutz, Lizenz und Kosten',
         content: [
-          '**Laut Datenschutzerklärung (zuletzt aktualisiert am 3. August 2026) erreicht Ihre Bibliothek den Entwickler nie.** Sie nennt kein Konto, keine Cloud-Synchronisierung und keinen zentralen Server und beschreibt das Teilen als optional und widerrufbar. Die Update-Prüfung und eine anonyme Installations-ID sind standardmäßig beide deaktiviert; falls aktiviert, senden sie eine Version, einen Installationstyp oder eine zufällige ID, niemals Bibliotheksinhalte.',
+          '**Laut Datenschutzerklärung erreicht Ihre Bibliothek den Entwickler nie.** Es gibt demnach weder Konto noch Cloud-Synchronisation noch zentralen Server, und Update-Prüfung sowie anonyme Installations-ID sind bis zur Aktivierung ausgeschaltet. Sind sie aktiviert, senden sie Versions- und Installationsangaben oder eine zufällige ID, nie Bibliotheksinhalte. Standardmäßig wird nichts geteilt, und Freigaben lassen sich widerrufen. Die [Fassung auf der Website](https://pixlstash.dev/privacy.html) trägt den 3. August 2026; die neuere [Fassung im Repository](https://github.com/pikselkroken/pixlstash/blob/main/PRIVACY.md) vom 28. Oktober 2026 beschreibt zusätzlich eine optionale Civitai-Abfrage, die den SHA-256-Fingerabdruck ausgewählter Modelldateien sendet.',
           'Modellgewichte stammen von Diensten wie Hugging Face und, bei GPU-Erweiterungen, von PyPI und dem PyTorch-Index, daher braucht der erste Start einen Internetzugang. Die KI-Seite erwähnt außerdem einen Beschrifter für OpenAI-kompatible Vision-APIs; ein von Ihnen konfigurierter Remote-Endpunkt fällt nicht unter die Aussage „nur lokal“.',
-          'Die Gesichtsgruppierung erzeugt Gesichts-Embeddings der Personen auf Ihren Bildern. Laut Website bleiben sie auf Ihrem Rechner, doch ob das für Bilder anderer Personen oder für kommerzielle Nutzung zulässig ist, liegt in Ihrer Verantwortung; die Website bietet das Paket AuraFace für kommerzielle Nutzung an und nennt für die übrigen Modelle keine Lizenzbedingungen. Der Code steht laut GitHub unter GPL-3.0, während die Website das Projekt nur als Open Source bezeichnet. Diese Rezension hat den Netzwerkverkehr nicht geprüft, daher sind diese Angaben die des Entwicklers.',
+          'Die Gesichtsgruppierung erzeugt Gesichts-Embeddings der Personen in Ihren Bildern. Sie bleiben laut Entwickler auf Ihrem Rechner; ob das bei Bildern anderer Personen zulässig ist, liegt in Ihrer Verantwortung. Dies ist keine Rechtsberatung. Laut README sind die Standard-Erkennungsgewichte buffalo_l nur für nichtkommerzielle Forschung lizenziert; für kommerzielle Nutzung gibt es das Paket AuraFace unter Apache 2.0. AuraFace nutzt denselben Gesichtsdetektor SCRFD-10G; prüfen Sie dafür ebenfalls die Bedingungen von InsightFace. Die Website nennt MIT für das Frontend und GPLv3 für das Backend; GitHub meldet GPL-3.0. Der Netzwerkverkehr wurde für diese Rezension nicht untersucht.',
         ],
       },
       tradeOffs: {
@@ -582,7 +629,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'Vorteil': 'Open Source',
             'Bedeutung im Alltag': 'GPL-3.0-Code zum Einsehen.',
-            'Einschränkung / Hinweis': 'Junges Projekt mit wenigen Sternen; die Website nennt keine Lizenz.',
+            'Einschränkung / Hinweis': `Junges Projekt mit ${st.de('pixlstash')} GitHub-Sternen; Lizenzen der Gesichtsmodelle weichen von der Codelizenz ab.`,
           },
         ],
       },
@@ -591,7 +638,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'PixlStash im Vergleich zu Alternativen',
         content: [
-          'Das Verzeichnis enthält keinen weiteren Manager für Bildbibliotheken; die folgenden Werkzeuge decken daher nur einen Teil derselben Aufgabe ab: Vision-Modelle, die Bilder beschriften, eine selbst gehostete Verschlagwortungs-App und der Generator, mit dem sich PixlStash verbindet.',
+          'Immich und PhotoPrism, ebenfalls im Verzeichnis, sind selbst gehostete Fotobibliotheken, die sich mit PixlStash überschneiden. Die übrigen Zeilen decken einen Teil derselben Aufgabe ab: Vision-Modelle zum Beschriften, eine Lesezeichen-App und der Generator, an den PixlStash angebunden ist.',
         ],
         columns: ['App', 'Plattformen', 'Preis und Lizenz', 'Rolle', 'Wichtigster Unterschied'],
         rows: [
@@ -603,6 +650,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Wichtigster Unterschied': 'Fertige Verschlagwortung, Gesichtssuche und Duplikatprüfung',
           },
           {
+            'App': '[Immich](/de/power-local-llm/immich-review)',
+            'Plattformen': 'Server (Docker), iOS, Android, Web',
+            'Preis und Lizenz': 'Kostenlos, AGPL-3.0',
+            'Rolle': 'Foto- und Videobibliothek',
+            'Wichtigster Unterschied': 'Apps für die Smartphone-Sicherung, die PixlStash nicht hat',
+          },
+          {
+            'App': '[PhotoPrism](/de/power-local-llm/photoprism-review)',
+            'Plattformen': 'Server (Docker), Browser',
+            'Preis und Lizenz': 'Community kostenlos, Bezahlstufen, AGPL-3.0',
+            'Rolle': 'Fotobibliothek',
+            'Wichtigster Unterschied': 'Web-Bibliothek für private Fotosammlungen',
+          },
+          {
             'App': '[Ollama Vision Models](/de/power-local-llm/ollama-vision-models-review)',
             'Plattformen': 'Windows, macOS, Linux',
             'Preis und Lizenz': 'Kostenlos, Lizenz je Modell',
@@ -612,7 +673,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'App': '[LLaVA](/de/power-local-llm/llava-review)',
             'Plattformen': 'Windows, macOS, Linux',
-            'Preis und Lizenz': 'Kostenlos, Apache 2.0',
+            'Preis und Lizenz': 'Kostenlos; Code Apache 2.0, Modellgewichte je nach Basis',
             'Rolle': 'Vision-Sprachmodell',
             'Wichtigster Unterschied': 'Eine Modellbibliothek für Entwickler, keine App',
           },
@@ -640,16 +701,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Ersteller von KI-Bildern mit Tausenden Ergebnissen.** Verschlagwortung, Bewertung und Duplikatprüfung zielen genau auf diesen Stapel.',
           '**ComfyUI-Nutzer.** Die zweiseitige Anbindung schickt Ergebnisse verschlagwortet zurück.',
           '**Alle, die eine Fotosuche ohne Cloud wünschen.** Semantische und Gesichtssuche laufen auf Ihrem Rechner.',
+          '**Wer LoRA-Datensätze aufbaut.** Bewertung, Prüfwarteschlangen, Export von Beschriftungen und Training stecken in einer App.',
         ],
       },
       whoShouldNotUse: {
         id: 'who-should-not-use',
         title: 'Für wen PixlStash nicht geeignet ist',
         items: [
-          '**Besitzer von Intel-Macs.** Die macOS-App gibt es nur für Apple Silicon.',
-          '**Teams, die Mehrbenutzerzugriff brauchen.** Die Website beschreibt keine Mehrbenutzerunterstützung.',
+          '**Besitzer von Intel-Macs, die die Desktop-App wollen.** Sie gibt es nur für Apple Silicon; pip oder Docker betreiben stattdessen den Server.',
+          '**Teams, die mehrere Benutzerkonten brauchen.** Die README beschreibt ein Eigentümerkonto und schreibgeschützte Freigabelinks.',
           '**Alle, die nachgewiesene Skalierbarkeit brauchen.** Zu Bibliotheksgröße und Leistung gibt es keine Angaben.',
-          '**Kommerzielle Nutzer, die die Modelllizenzen nicht geprüft haben.** Nur für die Gesichtspakete gibt es Lizenzhinweise.',
+          '**Kommerzielle Nutzer, die die Modelllizenzen nicht geprüft haben.** Die Standard-Gesichtsgewichte sind nur für nichtkommerzielle Forschung bestimmt, andere Modelle haben eigene Bedingungen.',
+          '**Wer eine automatische Smartphone-Sicherung möchte.** PixlStash hat keine Mobil-Apps; die README verweist dafür auf Immich.',
         ],
       },
       faq: {
@@ -658,7 +721,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Benötigt PixlStash eine GPU?',
-            a: 'Nein. Die Desktop-App enthält eine CPU-Laufzeit; NVIDIA-CUDA und die experimentelle AMD-Beschleunigung sind optionale Downloads.',
+            a: 'Nein. Die Desktop-App enthält eine CPU-Laufzeit; NVIDIA CUDA und die experimentelle AMD-Beschleunigung sind optionale Downloads. Für das LoRA-Training ist eine GPU nötig.',
           },
           {
             q: 'Verschiebt oder verändert PixlStash meine Dateien?',
@@ -666,15 +729,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Kann ich es auf einem Server statt auf einem Desktop betreiben?',
-            a: 'Ja. Ein Windows-Server-Installer, ein Docker-Image und ein pip-Paket stellen die Browser-Oberfläche auf Port 9537 bereit.',
+            a: 'Ja. Ein Windows-Server-Installer (Python 3.11 oder neuer), ein Docker-Image und ein pip-Paket stellen die Browser-Oberfläche auf Port 9537 bereit.',
           },
           {
-            q: 'Was sind die Release-Kandidaten von Version 1.12?',
-            a: 'Es sind Vorabversionen auf GitHub. Diese Rezension behandelt die aktuelle stabile Version 1.11.5.',
+            q: 'Was hat sich seit Version 1.11 geändert?',
+            a: 'Laut Release Notes brachten 1.12 und 1.13 eine Bibliothek für ComfyUI-Workflows und Inpainting per Pinsel, 2.0 LoRA-Training und drei Arbeitsbereiche und 2.1 das Studio sowie 333 Fehlerbehebungen.',
           },
           {
             q: 'Gibt es eine Live-Demo?',
-            a: 'Ja, die Website verlinkt eine [Live-Demo](https://demo.pixlstash.dev/).',
+            a: 'Ja, die [Funktionsseite](https://pixlstash.dev/features.html) verlinkt eine gehostete Demo. Laden Sie keine privaten Bilder in eine gemeinsam genutzte Demo hoch.',
+          },
+          {
+            q: 'Kann PixlStash Text in Bildern durchsuchen?',
+            a: 'Ja, laut Entwickler: Florence-2 liest Dokumente, Belege und Screenshots im Hintergrund, und die Suche findet diesen Text.',
+          },
+          {
+            q: 'Ist PixlStash eine Alternative zu Immich?',
+            a: 'Nur teilweise. Laut Entwickler eignet sich Immich als privater Fotoserver mit Smartphone-Sicherung, während PixlStash auf Verschlagwortung, Bewertung, Datensätze und ComfyUI setzt.',
+          },
+          {
+            q: 'Kann ich PixlStash kommerziell nutzen?',
+            a: 'Der Code ist quelloffen, doch laut README sind die Standard-Gewichte der Gesichtserkennung nur für nichtkommerzielle Forschung bestimmt. Wechseln Sie zum Paket AuraFace und prüfen Sie die Lizenz jedes weiteren genutzten Modells. AuraFace nutzt weiterhin den Gesichtsdetektor SCRFD-10G; prüfen Sie dafür ebenfalls die Bedingungen von InsightFace.',
           },
         ],
       },
@@ -682,8 +757,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Fazit',
         content: [
-          'PixlStash ist ein vielversprechender Kandidat für Kreative, die eine große Bildbibliothek mit lokaler KI bändigen wollen: Es installiert sich wie eine normale App, liest vorhandene Ordner am Ort und behält seine Modelle auf Ihrem Rechner.',
-          'Die Vorbehalte betreffen Reife und Transparenz: keine Liste der Dateiformate, keine Angaben zur Skalierung, eine Website ohne Lizenzangabe und 89 GitHub-Sterne. Probieren Sie es zuerst an einer Kopie eines Ordners aus, bevor Sie es auf ein unersetzliches Archiv loslassen, und sichern Sie vorher.',
+          'PixlStash passt gut zu Kreativen, die eine große Bildbibliothek mit lokaler KI bändigen müssen: Es wird wie eine normale App installiert, liest vorhandene Ordner an Ort und Stelle und trainiert seit 2.0 auch LoRAs aus dieser Bibliothek.',
+          'Die Vorbehalte betreffen Reife und Tempo: keine Liste der Dateiformate, keine Angaben zur Skalierung und große Änderungen innerhalb weniger Wochen. Testen Sie es an einer Ordnerkopie, bevor Sie ein unersetzliches Archiv anbinden, sichern Sie vorher und prüfen Sie bei kommerzieller Nutzung die Lizenz des Gesichtsmodells.',
         ],
       },
       sources: {
@@ -694,9 +769,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[PixlStash-Installationsseite](https://pixlstash.dev/install.html) — Installer, Docker, pip, Systemanforderungen.',
           '[PixlStash-Funktionsseite](https://pixlstash.dev/features.html) — Import, Verschlagwortung, Suche, Duplikate, Teilen, ComfyUI.',
           '[PixlStash-KI-Seite](https://pixlstash.dev/ai.html) — Modelle, Hardware und Downloads.',
-          '[Neuerungen bei PixlStash](https://pixlstash.dev/whatsnew.html) — Änderungen in Version 1.11 und Versionsverlauf.',
+          '[Neues bei PixlStash](https://pixlstash.dev/whatsnew.html) — Änderungen in Version 2.1 und Versionsgeschichte.',
           '[PixlStash-Datenschutzerklärung](https://pixlstash.dev/privacy.html) — Datenverarbeitung, Update-Prüfung und Installations-ID.',
-          '[PixlStash auf GitHub](https://github.com/pikselkroken/pixlstash) — GPL-3.0-Lizenz, Release-Dateien und Sternzahl.',
+          '[PixlStash auf GitHub](https://github.com/pikselkroken/pixlstash) — Lizenz, README und Anzahl der Sterne.',
+          '[Releases von PixlStash](https://github.com/pikselkroken/pixlstash/releases) — Version 2.1.0, Download-Dateien und Release Notes.',
+          '[Datenschutzerklärung im Repository](https://github.com/pikselkroken/pixlstash/blob/main/PRIVACY.md) — neuere Fassung vom 28. Oktober 2026.',
         ],
       },
       relatedReading: {
@@ -707,6 +784,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Ollama Vision Models Rezension](/de/power-local-llm/ollama-vision-models-review) — Vision-Modelle lokal für Beschriftungen und Beschreibungen nutzen.',
           '[LLaVA Rezension](/de/power-local-llm/llava-review) — ein offenes Vision-Sprachmodell für Bildverständnis.',
           '[Karakeep Rezension](/de/power-local-llm/karakeep-review) — selbst gehostete KI-Verschlagwortung und Suche für Lesezeichen und Notizen.',
+          '[Immich Rezension](/de/power-local-llm/immich-review) — selbst gehostete Foto- und Videobibliothek mit Smartphone-Sicherung.',
           '[Das vollständige Verzeichnis lokaler LLM-Software](/de/directory) — ein breiteres Verzeichnis lokaler KI-Werkzeuge für alle Plattformen.',
         ],
       },
@@ -716,26 +794,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-17',
-    dateModified: '2026-10-17',
-    next_refresh_due: '2027-04-17',
+    dateModified: '2026-12-18',
+    next_refresh_due: '2027-06-18',
     theme: 'Image & Video Generation',
     heroImage: '/images/pixlstash-review-hero-fr.webp',
-    title: 'Test de PixlStash : gestionnaire de bibliothèque d’images auto-hébergé avec étiquetage IA local',
-    seoTitle: 'Test de PixlStash : bibliothèque d’images avec IA locale',
+    title: 'Analyse de PixlStash : gestionnaire de bibliothèque d’images auto-hébergé avec étiquetage IA local',
+    seoTitle: 'Analyse de PixlStash : photothèque avec IA locale',
     intro:
-      'PixlStash est un gestionnaire de bibliothèque d’images auto-hébergé qui étiquette, légende et indexe vos images avec des modèles d’IA exécutés sur votre propre machine, puis vous laisse les rechercher par contenu ou par visage. Ce test décrit ce que documentent son site, sa page d’installation, sa politique de confidentialité et son dépôt GitHub, ce qu’ils omettent et comment l’outil se compare aux autres outils de l’annuaire.',
+      'PixlStash est un gestionnaire de bibliothèque d’images auto-hébergé qui étiquette, légende et indexe vos images avec des modèles d’IA exécutés sur votre propre machine, puis vous laisse les rechercher par contenu ou par visage. Cette analyse décrit ce que documentent son site, sa page d’installation, sa politique de confidentialité et son dépôt GitHub, ce qu’ils omettent et comment l’outil se compare aux autres outils de l’annuaire.',
     metaDescription:
-      'Test de PixlStash : gestionnaire d’images GPL-3.0 pour Windows, macOS et Linux avec étiquetage IA local, recherche par visage et intégration ComfyUI.',
+      'Analyse de PixlStash : gestionnaire d’images GPL-3.0 pour Windows, macOS et Linux avec étiquetage IA local, recherche par visage et intégration ComfyUI.',
     twitterDescription:
-      'Test de PixlStash : une application de bureau et serveur gratuite sous GPL-3.0 qui étiquette, légende et recherche des bibliothèques d’images avec des modèles d’IA locaux. Installation, confidentialité, limites et alternatives.',
+      'Analyse de PixlStash : une application de bureau et serveur gratuite sous GPL-3.0 qui étiquette, légende et recherche des bibliothèques d’images avec des modèles d’IA locaux. Installation, confidentialité, limites et alternatives.',
     audience:
       'Créateurs et utilisateurs d’images générées par IA ayant de grandes bibliothèques, qui veulent un étiquetage, une recherche et un nettoyage des doublons en local — couvre l’installation, les fonctions, les modèles, la confidentialité, les limites et les alternatives.',
-    readTime: '9 min de lecture',
+    readTime: '11 min de lecture',
     educationalLevel: 'Intermediate',
     affiliateDisclosure: false,
-    primaryTerm: 'Test de PixlStash',
+    primaryTerm: 'Analyse de PixlStash',
     targetKeywords: [
-      'test pixlstash',
+      'analyse pixlstash',
       'pixlstash',
       'gestionnaire de bibliothèque d’images auto-hébergé',
       'étiquetage d’images par ia en local',
@@ -746,7 +824,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_hardware_mentioned: ['NVIDIA CUDA', 'AMD ROCm', 'Apple silicon', 'CPU'],
     leadAnswerBlock:
-      '**PixlStash est un gestionnaire de bibliothèque d’images gratuit sous GPL-3.0, qui fonctionne en application de bureau ou en serveur sans interface et utilise des modèles d’IA locaux pour étiqueter, légender, noter et rechercher vos images.** Selon son site, aucun modèle n’envoie quoi que ce soit à une API et aucun compte n’est nécessaire. Ce test porte sur la version 1.11.5 et s’appuie sur le site public, la politique de confidentialité et le dépôt, pas sur des essais pratiques.',
+      '**PixlStash est un gestionnaire d’images gratuit sous licence GPL pour Windows, macOS et Linux, qui étiquette, légende et recherche vos images avec des modèles d’IA locaux.** La version 2.1.0 ajoute un studio de génération via ComfyUI. Cette analyse repose sur le site et le dépôt, pas sur des essais pratiques.',
     quickAnswerTop: {
       fr: {
         question: 'PixlStash vaut-il le coup pour organiser une grande bibliothèque d’images avec une IA locale ?',
@@ -755,11 +833,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           'Installeurs de bureau pour Windows, macOS et Linux, plus un installeur serveur Windows, Docker et pip.',
           'Quatre outils d’étiquetage (PixlStash Tagger, WD14, Florence-2, JoyCaption), au choix pour chaque requête.',
-          'Recherche sémantique, recherche par visage, file des doublons et score de qualité calibré.',
+          'Recherche sémantique et par visage, recherche de texte dans les images, file des doublons, entraînement de LoRA et, nouveauté de la 2.1, un Studio qui génère personnes, tenues, lieux et accessoires via ComfyUI.',
           'Intégration ComfyUI dans les deux sens et ligne de commande pixlstash-cli.',
           'La vérification des mises à jour et la télémétrie d’installation sont désactivées par défaut, selon la politique de confidentialité.',
         ],
-        updatedDate: '2026-10-17',
+        updatedDate: '2026-12-18',
       },
     },
     toc: [
@@ -796,11 +874,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Version testée : 1.11.5, publiée le 8 octobre 2026 ; le dépôt lui-même a été mis à jour pour la dernière fois le 17 octobre 2026, donc aucun avertissement de projet abandonné ne s’applique.',
+          'Version examinée : 2.1.0, publiée le 17 décembre 2026 ; le dépôt a été mis à jour pour la dernière fois le 18 décembre 2026, donc aucun avertissement de projet abandonné ne s’applique.',
           'Licence et prix : GPL-3.0 selon le dépôt GitHub ; le site n’indique aucun tarif.',
           'Plateformes : Windows x64, macOS sur Apple Silicon uniquement et Linux x86_64 en applications de bureau.',
-          'Points forts : recherche sémantique et par visage, file de révision des étiquettes, file des doublons, nœuds ComfyUI.',
-          'Maturité : un projet jeune qui ne publie ni liste de formats de fichiers ni limites de taille de bibliothèque.',
+          'Points forts : recherche sémantique et par visage, texte dans les images, file de révision des étiquettes, file des doublons, intégration ComfyUI et entraînement de LoRA.',
+          'Maturité : un projet jeune, avec un dépôt qui date d’octobre 2025, qui ne publie ni liste de formats de fichiers ni limites de taille de bibliothèque.',
         ],
       },
       getItPixlstash: {
@@ -811,17 +889,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['Plateforme', 'Téléchargement'],
         rows: [
-          { 'Plateforme': 'Application Windows', 'Téléchargement': '[PixlStash-desktop-1.11.5-win-x64.exe](https://github.com/pikselkroken/pixlstash/releases/latest)' },
-          { 'Plateforme': 'Application macOS', 'Téléchargement': '[PixlStash-desktop-1.11.5-mac-arm64.dmg](https://github.com/pikselkroken/pixlstash/releases/latest)' },
+          { 'Plateforme': 'Application Windows', 'Téléchargement': '[PixlStash-desktop-2.1.0-win-x64.exe](https://github.com/pikselkroken/pixlstash/releases/latest)' },
+          { 'Plateforme': 'Application macOS', 'Téléchargement': '[PixlStash-desktop-2.1.0-mac-arm64.dmg](https://github.com/pikselkroken/pixlstash/releases/latest)' },
           { 'Plateforme': 'Application Linux', 'Téléchargement': '[AppImage ou .deb](https://github.com/pikselkroken/pixlstash/releases/latest)' },
-          { 'Plateforme': 'Installeur serveur Windows', 'Téléchargement': '[pixlstash-server-1.11.5-windows-x64.exe](https://github.com/pikselkroken/pixlstash/releases/latest)' },
+          { 'Plateforme': 'Installeur serveur Windows', 'Téléchargement': '[pixlstash-server-2.1.0-windows-x64.exe](https://github.com/pikselkroken/pixlstash/releases/latest)' },
           { 'Plateforme': 'Docker', 'Téléchargement': '[ghcr.io/pikselkroken/pixlstash:latest](https://pixlstash.dev/install.html)' },
-          { 'Plateforme': 'pip (Python 3.10+)', 'Téléchargement': '[pip install pixlstash](https://pixlstash.dev/install.html)' },
+          { 'Plateforme': 'pip (Python 3.11+)', 'Téléchargement': '[pip install pixlstash](https://pixlstash.dev/install.html)' },
           { 'Plateforme': 'Site web', 'Téléchargement': '[pixlstash.dev](https://pixlstash.dev/)' },
           { 'Plateforme': 'Politique de confidentialité', 'Téléchargement': '[Politique de confidentialité de PixlStash](https://pixlstash.dev/privacy.html)' },
           { 'Plateforme': 'Code source', 'Téléchargement': '[github.com/pikselkroken/pixlstash](https://github.com/pikselkroken/pixlstash)' },
         ],
-        note: 'L’application macOS ne fonctionne pas sur les Mac Intel. Sous Linux, l’AppImage peut nécessiter libfuse2 sur les distributions récentes. L’installeur Windows est signé, mais SmartScreen peut quand même avertir au premier lancement ; la page d’installation explique comment confirmer l’éditeur.',
+        note: 'Les téléchargements de bureau pèsent environ 400 à 690 Mo selon les notes de version. L’application macOS ne fonctionne pas sur les Mac Intel ; selon le développeur, pip ou Docker y fonctionnent. Sous Linux, l’AppImage peut nécessiter libfuse2 sur les distributions récentes. L’installeur Windows est signé, mais SmartScreen peut quand même avertir au premier lancement ; la page d’installation explique comment confirmer l’éditeur.',
       },
       atAGlance: {
         id: 'at-a-glance',
@@ -830,11 +908,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'Attribut': 'Plateforme', 'PixlStash': 'Windows, macOS, Linux' },
           { 'Attribut': 'Prix', 'PixlStash': 'Gratuit (aucun tarif indiqué)' },
-          { 'Attribut': 'Licence', 'PixlStash': 'GPL-3.0 (selon GitHub)' },
+          { 'Attribut': 'Licence', 'PixlStash': 'Backend GPL-3.0, interface MIT (selon le site)' },
           { 'Attribut': 'Exécution', 'PixlStash': 'En local ; modèles téléchargés au premier lancement' },
-          { 'Attribut': 'Lit le texte des images (OCR)', 'PixlStash': 'Non précisé sur le site' },
+          { 'Attribut': 'Lit le texte des images (OCR)', 'PixlStash': 'Oui, avec Florence-2 (selon le site)' },
           { 'Attribut': 'Plusieurs images par prompt', 'PixlStash': 'Non précisé sur le site' },
-          { 'Attribut': 'API locale', 'PixlStash': 'API REST ; points d’accès non documentés' },
+          { 'Attribut': 'API locale', 'PixlStash': 'API REST et serveur MCP pour agents IA' },
         ],
         note: 'Les attributs suivent la comparaison « vision » de l’annuaire des logiciels de LLM locaux. L’absence d’indication sur le site signifie « inconnu », pas « non pris en charge ».',
       },
@@ -842,9 +920,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'what-is-pixlstash',
         title: 'Ce qu’est PixlStash',
         content: [
-          '**PixlStash est un gestionnaire de bibliothèque d’images, pas une application de chat ni un générateur d’images.** Le dépôt le décrit comme un outil pour retrouver des choses dans « une bibliothèque d’images qui a échappé à tout contrôle » : il importe et étiquette automatiquement les images, cherche par contenu ou par visage et fournit des données à d’autres outils comme ComfyUI via une API REST.',
-          'La version 1.11 lit les dossiers que vous avez déjà et crée projets, personnes et ensembles à partir de leurs noms, sans rien copier, déplacer ni renommer. Vous pouvez l’exécuter en application de bureau ou sans interface sur un serveur, avec une interface dans le navigateur.',
-          'Ce test s’appuie sur le site web, ses pages d’installation, de fonctionnalités, d’IA et de confidentialité, et sur le dépôt GitHub. Il n’y a pas eu d’essais pratiques : la vitesse, la précision de l’étiquetage et la stabilité ne sont donc pas évaluées ici.',
+          '**PixlStash est un gestionnaire de bibliothèque d’images qui peut aussi générer des images via ComfyUI ; ce n’est pas une application de chat.** Le README du dépôt le décrit comme une bibliothèque d’images pour photographes et créateurs, qui recherche, étiquette, note et organise de grandes collections.',
+          'Il peut lire vos dossiers existants et créer projets, personnes et ensembles à partir de leurs noms, sans rien copier, déplacer ni renommer. Vous pouvez l’exécuter en application de bureau ou en serveur sans fenêtre de bureau, avec une interface dans le navigateur.',
+          'Cette analyse s’appuie sur le site web, ses pages d’installation, de fonctionnalités, d’IA, de confidentialité et de nouveautés, et sur le dépôt GitHub. Il n’y a pas eu d’essais pratiques : la vitesse, la précision de l’étiquetage et la stabilité ne sont donc pas évaluées ici.',
         ],
       },
       howToGetStarted: {
@@ -860,7 +938,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Laisser le premier lancement récupérer un backend',
-            whyItMatters: 'L’application détecte votre matériel et télécharge une fois un backend NVIDIA, AMD expérimental ou CPU adapté ; la page d’installation l’estime de quelques centaines de Mo à quelques Go.',
+            whyItMatters: 'L’application détecte votre matériel et télécharge une fois un backend NVIDIA, AMD expérimental ou CPU adapté ; la page d’installation l’estime de quelques centaines de Mo à quelques Go. Les cartes NVIDIA exigent le pilote 580 ou plus récent.',
           },
           {
             title: 'Ajouter une bibliothèque dans les réglages',
@@ -868,7 +946,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Sauvegarder avant de mettre à jour',
-            whyItMatters: 'Selon les notes de la version 1.11, des colonnes sont ajoutées à la base de données ; copiez le dossier de la bibliothèque pendant que PixlStash est arrêté.',
+            whyItMatters: 'La version 2.1 met à jour la base de données de la bibliothèque à l’ouverture. Selon les notes de version, Réglages › Bibliothèques permet de revenir à la 2.0.4, en supprimant ce que les nouvelles fonctions ont créé. Copiez le dossier de la bibliothèque, PixlStash arrêté, avant la mise à jour.',
           },
         ],
       },
@@ -876,34 +954,39 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'features',
         title: 'Fonctionnalités',
         content: [
-          '**L’idée centrale est de passer en revue et de rechercher rapidement une grande bibliothèque.** Tout ce qui suit provient de la page des fonctionnalités.',
+          '**L’idée centrale est de passer en revue, de rechercher et de réutiliser rapidement une grande bibliothèque.** Tout ce qui suit provient de la page des fonctionnalités, du README et des notes de version.',
         ],
         items: [
           '**Import sur place.** Les dossiers existants deviennent projets, ensembles et personnes ; les imports tournent en arrière-plan et reprennent après une interruption.',
-          '**Étiquetage et légendes.** Quatre outils (PixlStash Tagger, WD14, Florence-2, JoyCaption) se choisissent par requête, et une file de révision classe les étiquettes où les modèles se trompent le plus probablement.',
+          '**Étiquetage et légendes.** Quatre outils (PixlStash Tagger, WD14, Florence-2, JoyCaption) se choisissent par requête, une file de révision classe les étiquettes les plus douteuses et les objets détectés s’exportent en JSON COCO ou Ideogram.',
           '**Recherche.** Décrivez une image avec des mots, trouvez des images visuellement proches ou cherchez avec un visage importé ; des opérations d’ensembles combinent personnages et ensembles.',
           '**Notation.** Un score intelligent trie les grands ensembles selon ce qui mérite d’être revu et applique une pénalité pour l’anatomie déformée et les défauts de rendu.',
           '**Doublons.** Une file compare les candidats, les regroupe et envoie les copies en trop dans une corbeille qui restaure les images supprimées.',
           '**Partage et sécurité.** Liens de partage en lecture seule avec jetons révocables, annuler et rétablir, et instantanés de métadonnées quotidiens, hebdomadaires et mensuels.',
           '**Intégrations.** Workflows ComfyUI dans les deux sens, plugins Python personnalisés et ligne de commande pixlstash-cli pour les sauvegardes.',
+          '**Texte dans les images.** Documents, reçus et captures d’écran sont lus en arrière-plan, et la recherche trouve leur texte.',
+          '**Workflows et recettes.** Les workflows ComfyUI deviennent une bibliothèque de cartes, chaque image conserve prompt, modèles, réglages et graine, et un outil de peinture dans l’onglet d’édition ne redessine que la zone marquée.',
+          '**Entraînement de LoRA.** Entraînez un LoRA à partir d’une personne ou d’un ensemble d’images avec votre propre installation d’AI-toolkit et votre GPU.',
+          '**Studio (nouveau en 2.1).** Génère via ComfyUI des personnes, lieux, accessoires et tenues sous plusieurs angles ; leur assemblage en scènes reste un aperçu.',
         ],
       },
       modelsHardware: {
         id: 'models-hardware',
         title: 'Modèles d’IA et matériel',
         content: [
-          '**Tous les modèles s’exécutent sur votre machine, et les poids sont téléchargés au premier lancement.** La page IA cite OpenCLIP ViT-B-32 pour la recherche sémantique, InsightFace SCRFD-10G avec le pack buffalo_l pour les visages et Florence-2 pour les légendes et la segmentation.',
-          'Les outils d’étiquetage par défaut sont le PixlStash Tagger, décrit comme un finetune de wd-convnext-tagger-v3, ainsi que WD14 et JoyCaption. Moondream2 s’installe comme plugin via pixlstash-cli.',
-          'L’application de bureau inclut un runtime CPU, de sorte que tous les modèles fonctionnent hors ligne dès le premier lancement. L’accélération NVIDIA CUDA est un téléchargement optionnel, la prise en charge d’AMD ROCm est expérimentale et réservée à l’application de bureau, et le site ne publie aucune exigence de RAM ou de VRAM.',
+          '**Les modèles d’étiquetage et de recherche s’exécutent sur votre machine, et leurs poids sont téléchargés au premier lancement.** La page IA cite OpenCLIP ViT-B-32 pour la recherche sémantique, InsightFace SCRFD-10G avec le pack buffalo_l pour les visages et Florence-2 pour les légendes, la segmentation et la lecture de texte.',
+          'Au choix : le PixlStash Tagger, décrit comme un finetune de wd-convnext-tagger-v3, ainsi que WD14, Florence-2 et JoyCaption. Moondream2 s’installe comme plugin via pixlstash-cli.',
+          'L’application de bureau inclut un runtime CPU. Selon la page IA, ses modèles fonctionnent hors ligne dès le premier lancement, alors que le README indique que les poids sont téléchargés au premier démarrage : prévoyez alors un accès à Internet. L’entraînement de LoRA exige un GPU. L’accélération NVIDIA CUDA est un téléchargement optionnel, les Mac Apple Silicon utilisent leur GPU, la prise en charge d’AMD ROCm est expérimentale et le site ne publie aucune exigence de RAM ou de VRAM.',
+          'Les images du Studio et les workflows nécessitent un ComfyUI, sur la même machine ou une autre. Le workflow texte-vers-image MiniMax H3 Image fourni charge des fichiers de modèle locaux. Vos propres workflows peuvent utiliser tous les nœuds de ComfyUI, y compris des nœuds cloud payants, qui ne relèvent pas de la description « uniquement local ».',
         ],
       },
       privacy: {
         id: 'privacy',
         title: 'Confidentialité, licence et coût',
         content: [
-          '**Selon la politique de confidentialité (dernière mise à jour le 3 août 2026), votre bibliothèque n’atteint jamais le développeur.** Elle indique qu’il n’y a ni compte, ni synchronisation cloud, ni serveur central, et que le partage est optionnel et révocable. La vérification des mises à jour et un identifiant d’installation anonyme sont tous deux désactivés par défaut ; une fois activés, ils envoient une version, un type d’installation ou un identifiant aléatoire, jamais le contenu de la bibliothèque.',
+          '**Selon la politique de confidentialité, votre bibliothèque n’atteint jamais le développeur.** Elle indique qu’il n’y a ni compte, ni synchronisation cloud, ni serveur central, et que la vérification des mises à jour et l’identifiant d’installation anonyme restent désactivés tant que vous ne les activez pas. Une fois activés, ils envoient des informations de version et d’installation ou un identifiant aléatoire, jamais le contenu de la bibliothèque. Rien n’est partagé par défaut et les partages sont révocables. La [version du site](https://pixlstash.dev/privacy.html) date du 3 août 2026 ; la [version plus récente du dépôt](https://github.com/pikselkroken/pixlstash/blob/main/PRIVACY.md), datée du 28 octobre 2026, décrit aussi une recherche Civitai optionnelle qui envoie l’empreinte SHA-256 des fichiers de modèle sélectionnés.',
           'Les poids des modèles viennent de services tels que Hugging Face et, pour les extensions GPU, de PyPI et de l’index PyTorch ; le premier lancement exige donc un accès à Internet. La page IA mentionne aussi un outil de légendage pour des API de vision compatibles OpenAI ; tout point d’accès distant que vous configurez sort de l’affirmation « uniquement local ».',
-          'Le regroupement des visages crée des embeddings faciaux des personnes présentes sur vos images. Ils restent sur votre machine d’après le site, mais savoir si c’est permis pour des images d’autres personnes ou pour un usage commercial relève de votre responsabilité ; le site propose le pack AuraFace pour l’usage commercial et ne donne aucune condition de licence pour les autres modèles. Le code est sous GPL-3.0 selon GitHub, alors que le site se contente de parler de projet open source. Ce test n’a pas inspecté le trafic réseau : ces affirmations sont celles du développeur.',
+          'Le regroupement des visages crée des embeddings faciaux des personnes présentes sur vos images. Selon le développeur, ils restent sur votre machine, mais la licéité de ce traitement pour des images d’autres personnes relève de votre responsabilité. Ceci ne constitue pas un conseil juridique. Le README indique que les poids de reconnaissance buffalo_l par défaut sont réservés à la recherche non commerciale et propose le pack AuraFace sous Apache 2.0 pour l’usage commercial. AuraFace conserve le même détecteur de visages SCRFD-10G : vérifiez aussi les conditions d’InsightFace pour celui-ci. Le site annonce MIT pour l’interface et GPLv3 pour le backend ; GitHub indique GPL-3.0. Cette analyse n’a pas inspecté le trafic réseau.',
         ],
       },
       tradeOffs: {
@@ -935,7 +1018,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'Avantage': 'Open source',
             'En pratique': 'Code GPL-3.0 que vous pouvez inspecter.',
-            'Limite / réserve': 'Projet jeune avec peu d’étoiles ; le site ne cite aucune licence.',
+            'Limite / réserve': `Projet jeune, ${st.fr('pixlstash')} étoiles GitHub ; la licence des modèles de visage diffère de celle du code.`,
           },
         ],
       },
@@ -944,7 +1027,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'PixlStash face aux alternatives',
         content: [
-          'L’annuaire ne contient aucun autre gestionnaire de bibliothèque d’images ; les outils suivants ne couvrent donc qu’une partie de la même tâche : des modèles de vision qui légendent les images, une application d’étiquetage auto-hébergée et le générateur auquel PixlStash se connecte.',
+          'Immich et PhotoPrism, aussi présents dans l’annuaire, sont des photothèques auto-hébergées qui recoupent PixlStash. Les autres lignes couvrent une partie de la même tâche : des modèles de vision qui légendent, une application de signets et le générateur auquel PixlStash se connecte.',
         ],
         columns: ['Application', 'Plateformes', 'Prix et licence', 'Rôle', 'Différence principale'],
         rows: [
@@ -956,6 +1039,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Différence principale': 'Étiquetage, recherche par visage et revue des doublons prêts à l’emploi',
           },
           {
+            'Application': '[Immich](/fr/power-local-llm/immich-review)',
+            'Plateformes': 'Serveur (Docker), iOS, Android, web',
+            'Prix et licence': 'Gratuit, AGPL-3.0',
+            'Rôle': 'Photos et vidéos',
+            'Différence principale': 'Applications de sauvegarde du téléphone, absentes de PixlStash',
+          },
+          {
+            'Application': '[PhotoPrism](/fr/power-local-llm/photoprism-review)',
+            'Plateformes': 'Serveur (Docker), navigateur',
+            'Prix et licence': 'Community gratuite, offres payantes, AGPL-3.0',
+            'Rôle': 'Photothèque',
+            'Différence principale': 'Photothèque web pour collections personnelles',
+          },
+          {
             'Application': '[Ollama Vision Models](/fr/power-local-llm/ollama-vision-models-review)',
             'Plateformes': 'Windows, macOS, Linux',
             'Prix et licence': 'Gratuit, licence par modèle',
@@ -965,7 +1062,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'Application': '[LLaVA](/fr/power-local-llm/llava-review)',
             'Plateformes': 'Windows, macOS, Linux',
-            'Prix et licence': 'Gratuit, Apache 2.0',
+            'Prix et licence': 'Gratuit ; code Apache 2.0, poids selon le modèle',
             'Rôle': 'Modèle vision-langage',
             'Différence principale': 'Une bibliothèque de modèles pour développeurs, pas une application',
           },
@@ -993,16 +1090,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Les créateurs d’images IA avec des milliers de productions.** L’étiquetage, la notation et la revue des doublons visent exactement cette pile.',
           '**Les utilisateurs de ComfyUI.** L’intégration dans les deux sens renvoie les résultats déjà étiquetés.',
           '**Ceux qui veulent une recherche de photos sans cloud.** Les recherches sémantique et par visage s’exécutent sur votre machine.',
+          '**Ceux qui constituent des jeux de données LoRA.** Notation, files de révision, export des légendes et entraînement réunis dans une seule application.',
         ],
       },
       whoShouldNotUse: {
         id: 'who-should-not-use',
         title: 'Pour qui PixlStash ne convient pas',
         items: [
-          '**Les propriétaires de Mac Intel.** L’application macOS n’existe que pour Apple Silicon.',
-          '**Les équipes qui ont besoin d’un accès multi-utilisateur.** Le site ne décrit pas de prise en charge multi-utilisateur.',
+          '**Les propriétaires de Mac Intel qui veulent l’application de bureau.** Elle n’existe que pour Apple Silicon ; pip ou Docker font tourner le serveur.',
+          '**Les équipes qui ont besoin de plusieurs comptes.** Le README décrit un compte propriétaire et des liens de partage en lecture seule.',
           '**Ceux qui ont besoin d’une montée en charge prouvée.** Aucun chiffre de taille de bibliothèque ou de performance n’est publié.',
-          '**Les utilisateurs commerciaux qui n’ont pas vérifié les licences des modèles.** Seuls les packs de visages s’accompagnent d’indications de licence.',
+          '**Les utilisateurs commerciaux qui n’ont pas vérifié les licences des modèles.** Les poids de visage par défaut sont réservés à la recherche non commerciale, et les autres modèles ont leurs propres conditions.',
+          '**Ceux qui veulent une sauvegarde automatique du téléphone.** PixlStash n’a pas d’application mobile ; son README renvoie vers Immich.',
         ],
       },
       faq: {
@@ -1011,7 +1110,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'PixlStash a-t-il besoin d’un GPU ?',
-            a: 'Non. L’application de bureau inclut un runtime CPU ; NVIDIA CUDA et l’accélération AMD expérimentale sont des téléchargements optionnels.',
+            a: 'Non. L’application de bureau inclut un runtime CPU ; NVIDIA CUDA et l’accélération AMD expérimentale sont optionnels. L’entraînement d’un LoRA exige un GPU.',
           },
           {
             q: 'PixlStash déplace-t-il ou modifie-t-il mes fichiers ?',
@@ -1019,15 +1118,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Puis-je l’exécuter sur un serveur plutôt que sur un poste de bureau ?',
-            a: 'Oui. Un installeur serveur Windows, une image Docker et un paquet pip servent l’interface du navigateur sur le port 9537.',
+            a: 'Oui. Un installeur serveur Windows (Python 3.11 ou plus récent), une image Docker et un paquet pip servent l’interface du navigateur sur le port 9537.',
           },
           {
-            q: 'Que sont les versions candidates de la 1.12 ?',
-            a: 'Ce sont des préversions sur GitHub. Ce test porte sur la dernière version stable, la 1.11.5.',
+            q: 'Qu’est-ce qui a changé depuis la version 1.11 ?',
+            a: 'Selon les notes de version, les 1.12 et 1.13 ont ajouté une bibliothèque de workflows ComfyUI et la retouche au pinceau, la 2.0 l’entraînement de LoRA et trois espaces de travail, et la 2.1 le Studio ainsi que 333 corrections.',
           },
           {
             q: 'Existe-t-il une démo en ligne ?',
-            a: 'Oui, le site renvoie vers une [démo en ligne](https://demo.pixlstash.dev/).',
+            a: 'Oui, la [page des fonctionnalités](https://pixlstash.dev/features.html) renvoie vers une démo hébergée. N’envoyez pas d’images privées sur une démo partagée.',
+          },
+          {
+            q: 'PixlStash peut-il chercher du texte dans les images ?',
+            a: 'Oui, selon le développeur : Florence-2 lit documents, reçus et captures d’écran en arrière-plan, et la recherche trouve ce texte.',
+          },
+          {
+            q: 'PixlStash remplace-t-il Immich ?',
+            a: 'En partie seulement. Selon le développeur, Immich convient comme serveur photo familial avec sauvegarde du téléphone, tandis que PixlStash vise l’étiquetage, la notation, les jeux de données et ComfyUI.',
+          },
+          {
+            q: 'Puis-je utiliser PixlStash à des fins commerciales ?',
+            a: 'Le code est open source, mais le README indique que les poids de reconnaissance faciale par défaut sont réservés à la recherche non commerciale. Passez au pack AuraFace et vérifiez la licence de chaque autre modèle utilisé. AuraFace utilise toujours le détecteur de visages SCRFD-10G : vérifiez aussi les conditions d’InsightFace pour celui-ci.',
           },
         ],
       },
@@ -1035,8 +1146,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Verdict',
         content: [
-          'PixlStash est un choix prometteur pour les créateurs qui veulent dompter une grande bibliothèque d’images avec une IA locale : il s’installe comme une application classique, lit les dossiers existants sur place et garde ses modèles sur votre machine.',
-          'Les réserves tiennent à la maturité et à la transparence : pas de liste de formats de fichiers, pas de chiffres de montée en charge, un site qui ne cite aucune licence et 89 étoiles GitHub. Essayez-le d’abord sur une copie d’un dossier avant de le lancer sur une archive irremplaçable, et sauvegardez au préalable.',
+          'PixlStash est un choix prometteur pour les créateurs qui veulent dompter une grande bibliothèque d’images avec une IA locale : il s’installe comme une application classique, lit les dossiers sur place et, depuis la 2.0, entraîne aussi des LoRA à partir de cette bibliothèque.',
+          'Les réserves tiennent à la maturité et au rythme : pas de liste de formats, pas de chiffres de montée en charge et de gros changements en quelques semaines. Essayez-le sur une copie d’un dossier avant une archive irremplaçable, sauvegardez au préalable et vérifiez la licence du modèle de visage en cas d’usage commercial.',
         ],
       },
       sources: {
@@ -1047,9 +1158,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Page d’installation de PixlStash](https://pixlstash.dev/install.html) — installeurs, Docker, pip, configuration requise.',
           '[Page des fonctionnalités de PixlStash](https://pixlstash.dev/features.html) — import, étiquetage, recherche, doublons, partage, ComfyUI.',
           '[Page IA de PixlStash](https://pixlstash.dev/ai.html) — modèles, matériel et téléchargements.',
-          '[Nouveautés de PixlStash](https://pixlstash.dev/whatsnew.html) — changements de la version 1.11 et historique des versions.',
+          '[Nouveautés de PixlStash](https://pixlstash.dev/whatsnew.html) — changements de la version 2.1 et historique des versions.',
           '[Politique de confidentialité de PixlStash](https://pixlstash.dev/privacy.html) — traitement des données, vérification des mises à jour et identifiant d’installation.',
-          '[PixlStash sur GitHub](https://github.com/pikselkroken/pixlstash) — licence GPL-3.0, fichiers de version et nombre d’étoiles.',
+          '[PixlStash sur GitHub](https://github.com/pikselkroken/pixlstash) — licence, README et nombre d’étoiles.',
+          '[Versions de PixlStash](https://github.com/pikselkroken/pixlstash/releases) — version 2.1.0, fichiers à télécharger et notes de version.',
+          '[Politique de confidentialité dans le dépôt](https://github.com/pikselkroken/pixlstash/blob/main/PRIVACY.md) — version plus récente du 28 octobre 2026.',
         ],
       },
       relatedReading: {
@@ -1060,6 +1173,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Test d’Ollama Vision Models](/fr/power-local-llm/ollama-vision-models-review) — exécuter des modèles de vision en local pour légender et décrire.',
           '[Test de LLaVA](/fr/power-local-llm/llava-review) — un modèle vision-langage ouvert pour la compréhension d’images.',
           '[Test de Karakeep](/fr/power-local-llm/karakeep-review) — étiquetage et recherche IA auto-hébergés pour signets et notes.',
+          '[Test d’Immich](/fr/power-local-llm/immich-review) — photothèque auto-hébergée avec sauvegarde du téléphone.',
           '[L’annuaire complet des logiciels de LLM locaux](/fr/directory) — un annuaire plus large d’outils d’IA locale pour toutes les plateformes.',
         ],
       },
@@ -1069,8 +1183,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-17',
-    dateModified: '2026-10-17',
-    next_refresh_due: '2027-04-17',
+    dateModified: '2026-12-18',
+    next_refresh_due: '2027-06-18',
     theme: 'Image & Video Generation',
     heroImage: '/images/pixlstash-review-hero-ja.webp',
     title: 'PixlStashレビュー：ローカルAIでタグ付けするセルフホスト型画像ライブラリ管理ツール',
@@ -1083,7 +1197,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'PixlStashレビュー：ローカルAIモデルで画像ライブラリにタグ付け・キャプション生成・検索を行う、GPL-3.0の無料デスクトップ／サーバーアプリ。導入方法、プライバシー、制限、代替ツール。',
     audience:
       '大量の画像を抱え、ローカルでのタグ付け・検索・重複整理を求めるクリエイターやAI画像ユーザー向け。導入、機能、モデル、プライバシー、制限、代替ツールを扱います。',
-    readTime: '9分で読める',
+    readTime: '11分で読める',
     educationalLevel: 'Intermediate',
     affiliateDisclosure: false,
     primaryTerm: 'PixlStashレビュー',
@@ -1099,7 +1213,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_hardware_mentioned: ['NVIDIA CUDA', 'AMD ROCm', 'Apple silicon', 'CPU'],
     leadAnswerBlock:
-      '**PixlStashは、デスクトップアプリまたはヘッドレスサーバーとして動作する無料のGPL-3.0画像ライブラリ管理ツールで、ローカルAIモデルを使って画像のタグ付け、キャプション生成、スコア付け、検索を行います。**公式サイトによれば、どのモデルもAPIに何も送信せず、アカウントも不要です。このレビューはバージョン1.11.5が対象で、公開されているサイト、プライバシーポリシー、リポジトリに基づいており、実機での検証は行っていません。',
+      '**PixlStashは、ローカルAIモデルで画像のタグ付け、キャプション生成、検索を行う、Windows・macOS・Linux向けの無料GPLライセンス画像ライブラリ管理ツールです。**バージョン2.1.0ではComfyUIを使う生成スタジオが加わりました。本レビューは公式サイトとリポジトリに基づき、実機テストはしていません。',
     quickAnswerTop: {
       ja: {
         question: '大量の画像ライブラリをローカルAIで整理するのにPixlStashは試す価値がありますか？',
@@ -1108,11 +1222,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           'Windows・macOS・Linux向けデスクトップインストーラーに加え、Windowsサーバーインストーラー、Docker、pipに対応。',
           '4種類のタガー（PixlStash Tagger、WD14、Florence-2、JoyCaption）をリクエストごとに選択可能。',
-          'セマンティック検索、顔検索、重複キュー、補正済みの品質スコア。',
+          'セマンティック検索、顔検索、画像内テキスト検索、重複キュー、LoRA学習に加え、2.1ではComfyUI経由で人物・衣装・場所・小道具を生成するStudioが追加されました。',
           'ComfyUIとの双方向連携とpixlstash-cliコマンドライン。',
           'プライバシーポリシーによると、更新確認とインストールのテレメトリーはどちらも初期状態でオフ。',
         ],
-        updatedDate: '2026-10-17',
+        updatedDate: '2026-12-18',
       },
     },
     toc: [
@@ -1149,11 +1263,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          '確認したバージョン：1.11.5（2026年10月8日公開）。リポジトリ自体は2026年10月17日に更新されているため、放置プロジェクトの警告は該当しません。',
+          '確認したバージョン：2.1.0（2026年12月17日公開）。リポジトリは2026年12月18日に更新されているため、放置プロジェクトの警告は該当しません。',
           'ライセンスと価格：GitHubリポジトリによるとGPL-3.0。公式サイトに価格の記載はありません。',
           '対応環境：デスクトップアプリはWindows x64、macOSはApple Siliconのみ、Linux x86_64。',
-          '主な機能：セマンティック検索と顔検索、タグ確認キュー、重複キュー、ComfyUIノード。',
-          '成熟度：新しいプロジェクトで、対応ファイル形式の一覧もライブラリ規模の上限も公開されていません。',
+          '主な特長：セマンティック検索と顔検索、画像内テキスト検索、タグ確認キュー、重複キュー、ComfyUI連携、LoRA学習。',
+          '成熟度：リポジトリが2025年10月開始の若いプロジェクトで、対応ファイル形式の一覧やライブラリ規模の上限は公開されていません。',
         ],
       },
       getItPixlstash: {
@@ -1164,17 +1278,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['プラットフォーム', '入手先'],
         rows: [
-          { 'プラットフォーム': 'Windowsデスクトップアプリ', '入手先': '[PixlStash-desktop-1.11.5-win-x64.exe](https://github.com/pikselkroken/pixlstash/releases/latest)' },
-          { 'プラットフォーム': 'macOSデスクトップアプリ', '入手先': '[PixlStash-desktop-1.11.5-mac-arm64.dmg](https://github.com/pikselkroken/pixlstash/releases/latest)' },
+          { 'プラットフォーム': 'Windowsデスクトップアプリ', '入手先': '[PixlStash-desktop-2.1.0-win-x64.exe](https://github.com/pikselkroken/pixlstash/releases/latest)' },
+          { 'プラットフォーム': 'macOSデスクトップアプリ', '入手先': '[PixlStash-desktop-2.1.0-mac-arm64.dmg](https://github.com/pikselkroken/pixlstash/releases/latest)' },
           { 'プラットフォーム': 'Linuxデスクトップアプリ', '入手先': '[AppImageまたは.deb](https://github.com/pikselkroken/pixlstash/releases/latest)' },
-          { 'プラットフォーム': 'Windowsサーバーインストーラー', '入手先': '[pixlstash-server-1.11.5-windows-x64.exe](https://github.com/pikselkroken/pixlstash/releases/latest)' },
+          { 'プラットフォーム': 'Windowsサーバーインストーラー', '入手先': '[pixlstash-server-2.1.0-windows-x64.exe](https://github.com/pikselkroken/pixlstash/releases/latest)' },
           { 'プラットフォーム': 'Docker', '入手先': '[ghcr.io/pikselkroken/pixlstash:latest](https://pixlstash.dev/install.html)' },
-          { 'プラットフォーム': 'pip（Python 3.10以上）', '入手先': '[pip install pixlstash](https://pixlstash.dev/install.html)' },
+          { 'プラットフォーム': 'pip（Python 3.11以上）', '入手先': '[pip install pixlstash](https://pixlstash.dev/install.html)' },
           { 'プラットフォーム': '公式サイト', '入手先': '[pixlstash.dev](https://pixlstash.dev/)' },
           { 'プラットフォーム': 'プライバシーポリシー', '入手先': '[PixlStashのプライバシーポリシー](https://pixlstash.dev/privacy.html)' },
           { 'プラットフォーム': 'ソースコード', '入手先': '[github.com/pikselkroken/pixlstash](https://github.com/pikselkroken/pixlstash)' },
         ],
-        note: 'macOS版はIntel Macでは動作しません。Linuxでは、新しいディストリビューションでAppImageにlibfuse2が必要になる場合があります。Windowsのインストーラーは署名されていますが、初回起動時にSmartScreenが警告を出すことがあります。発行元の確認方法はインストールページに記載されています。',
+        note: 'リリースノートによると、デスクトップ版のダウンロードは約400〜690 MBです。macOS版はIntel Macでは動作しませんが、開発者によればpipまたはDockerで利用できます。Linuxでは新しいディストリビューションでAppImageにlibfuse2が必要な場合があります。Windowsインストーラーは署名済みですが、初回起動時にSmartScreenが警告することがあり、発行元の確認方法はインストールページに説明があります。',
       },
       atAGlance: {
         id: 'at-a-glance',
@@ -1183,11 +1297,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { '項目': '対応プラットフォーム', 'PixlStash': 'Windows、macOS、Linux' },
           { '項目': '価格', 'PixlStash': '無料（価格の記載なし）' },
-          { '項目': 'ライセンス', 'PixlStash': 'GPL-3.0（GitHubによる）' },
+          { '項目': 'ライセンス', 'PixlStash': 'バックエンドGPL-3.0、フロントエンドMIT（公式サイトによる）' },
           { '項目': '実行場所', 'PixlStash': 'ローカル。モデルは初回起動時にダウンロード' },
-          { '項目': '画像内の文字認識（OCR）', 'PixlStash': 'サイトに記載なし' },
+          { '項目': '画像内の文字認識（OCR）', 'PixlStash': '対応、Florence-2を使用（公式サイトによる）' },
           { '項目': '1回のプロンプトで複数画像', 'PixlStash': 'サイトに記載なし' },
-          { '項目': 'ローカルAPI', 'PixlStash': 'REST API。エンドポイントは未公開' },
+          { '項目': 'ローカルAPI', 'PixlStash': 'REST APIとAIエージェント向けMCPサーバー' },
         ],
         note: 'この項目は、ローカルLLMソフトウェアディレクトリで使っているビジョン比較に沿っています。サイトに記載がないことは「不明」を意味し、「非対応」ではありません。',
       },
@@ -1195,9 +1309,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'what-is-pixlstash',
         title: 'PixlStashとは',
         content: [
-          '**PixlStashは画像ライブラリ管理ツールであり、チャットアプリでも画像生成ツールでもありません。**リポジトリでは、「手に負えなくなった画像ライブラリ」から目的の画像を探すためのツールと説明されています。画像を自動で取り込んでタグ付けし、内容や顔で検索し、REST API経由でComfyUIなど他のツールにデータを提供します。',
-          'バージョン1.11は、すでにあるフォルダーを読み取り、その名前からプロジェクト、人物、セットを作成します。ファイルのコピー、移動、名前変更は行いません。デスクトップアプリとして、またはブラウザー画面を備えたサーバーでヘッドレス運用できます。',
-          'このレビューは、公式サイトのインストール・機能・AI・プライバシーの各ページとGitHubリポジトリに基づいています。実機での検証は行っていないため、速度、タグ付けの精度、安定性は評価していません。',
+          '**PixlStashは、ComfyUI経由で画像生成も行える画像ライブラリ管理ツールで、チャットアプリではありません。**リポジトリのREADMEは、大量の画像を検索、タグ付け、スコア付け、整理する写真家・クリエイター向けの画像ライブラリと説明しています。',
+          'すでにあるフォルダーを読み取り、その名前からプロジェクト、人物、セットを作成でき、ファイルのコピー、移動、名前変更は行いません。デスクトップアプリとして、またはブラウザー画面を備えたサーバーでヘッドレス運用できます。',
+          '本レビューは、公式サイトのインストール、機能、AI、プライバシー、新機能の各ページと、GitHubリポジトリに基づいています。実機テストは行っていないため、速度、タグ付け精度、安定性は評価していません。',
         ],
       },
       howToGetStarted: {
@@ -1213,7 +1327,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: '初回起動でバックエンドを取得する',
-            whyItMatters: 'アプリがハードウェアを検出し、NVIDIA、実験的なAMD、CPUのうち合うバックエンドを一度だけダウンロードします。インストールページでは数百MBから数GBとされています。',
+            whyItMatters: 'アプリがハードウェアを検出し、対応するNVIDIA、実験的なAMD、またはCPU用のバックエンドを一度だけダウンロードします。インストールページによると数百MBから数GBです。NVIDIAカードにはドライバー580以降が必要です。',
           },
           {
             title: '設定でライブラリを追加する',
@@ -1221,7 +1335,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: '更新前にバックアップする',
-            whyItMatters: '1.11のリリースノートによると、データベースに列が追加されます。PixlStashを停止した状態でライブラリフォルダーをコピーしてください。',
+            whyItMatters: '2.1はライブラリを開くとデータベースを更新します。リリースノートによると、設定›ライブラリから2.0.4に戻せますが、新機能で作成したものは削除されます。更新前にPixlStashを停止してライブラリフォルダーをコピーしてください。',
           },
         ],
       },
@@ -1229,34 +1343,39 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'features',
         title: '機能',
         content: [
-          '**中心となる考え方は、大量のライブラリを素早く確認して検索できるようにすることです。**以下はすべて機能ページの記載に基づきます。',
+          '**中心にあるのは、大きなライブラリをすばやく確認、検索、再利用することです。**以下はすべて機能ページ、README、リリースノートに基づきます。',
         ],
         items: [
           '**その場で取り込み。**既存のフォルダーがプロジェクト、セット、人物になります。取り込みはバックグラウンドで動き、中断しても再開します。',
-          '**タグ付けとキャプション。**4種類のタガー（PixlStash Tagger、WD14、Florence-2、JoyCaption）をリクエストごとに選べます。確認キューでは、モデルが間違えやすいタグが順に並びます。',
+          '**タグ付けとキャプション。**4つのタガー（PixlStash Tagger、WD14、Florence-2、JoyCaption）をリクエストごとに選び、確認キューが誤りの可能性が高いタグを順に示します。検出した物体はCOCOまたはIdeogram形式のJSONで書き出せます。',
           '**検索。**画像を言葉で説明する、見た目が近い画像を探す、アップロードした顔で探す、といった検索ができます。集合演算でキャラクターやセットを組み合わせられます。',
           '**スコア付け。**スマートスコアが、確認する価値の高い順に大量の画像を並べ替え、崩れた人体や描画の不具合にはペナルティを付けます。',
           '**重複。**キューで候補を比較してスタックにまとめ、余分なものは削除した画像を戻せるごみ箱に送ります。',
           '**共有と安全性。**失効できるトークン付きの読み取り専用共有リンク、元に戻す・やり直す、日次・週次・月次のメタデータスナップショット。',
           '**連携。**ComfyUIとの双方向ワークフロー、独自のPythonプラグイン、バックアップ用のpixlstash-cliコマンドライン。',
+          '**画像内テキスト。**文書、レシート、スクリーンショットをバックグラウンドで読み取り、検索でその文字にも一致します。',
+          '**ワークフローとレシピ。**ComfyUIのワークフローがカードのライブラリになり、各画像はプロンプト、モデル、設定、シードを保持します。編集タブの描画ツールで指定した範囲だけを描き直せます。',
+          '**LoRA学習。**自分のAI-toolkit環境とGPUを使い、人物や画像セットからLoRAを学習できます。',
+          '**Studio（2.1の新機能）。**ComfyUI経由で人物、場所、小道具、衣装を複数の角度から生成します。それらを組み合わせるシーン機能はまだプレビューです。',
         ],
       },
       modelsHardware: {
         id: 'models-hardware',
         title: 'AIモデルとハードウェア',
         content: [
-          '**すべてのモデルは自分のマシンで動作し、重みは初回起動時にダウンロードされます。**AIページには、セマンティック検索にOpenCLIP ViT-B-32、顔にbuffalo_lパックのInsightFace SCRFD-10G、キャプションとセグメンテーションにFlorence-2が挙げられています。',
-          '標準のタガーは、wd-convnext-tagger-v3のファインチューンとされるPixlStash Taggerに加え、WD14とJoyCaptionです。Moondream2はpixlstash-cli経由でプラグインとしてインストールします。',
-          'デスクトップアプリにはCPUランタイムが含まれるため、すべてのモデルが初回起動からオフラインで動きます。NVIDIA CUDAの高速化は任意のダウンロードで、AMD ROCmへの対応は実験的でデスクトップアプリのみです。公式サイトにRAMやVRAMの要件は載っていません。',
+          '**タグ付けと検索のモデルはお使いのマシンで動作し、重みは初回起動時にダウンロードされます。**AIページには、セマンティック検索にOpenCLIP ViT-B-32、顔にbuffalo_lパックのInsightFace SCRFD-10G、キャプション・セグメンテーション・文字読み取りにFlorence-2と記載されています。',
+          'タガーはwd-convnext-tagger-v3のファインチューンと説明されているPixlStash Taggerのほか、WD14、Florence-2、JoyCaptionから選べます。Moondream2はpixlstash-cliでプラグインとして追加できます。',
+          'デスクトップアプリにはCPUランタイムが含まれます。AIページはモデルが初回起動からオフラインで動くとしていますが、READMEは重みを初回起動時にダウンロードすると述べているため、そのときはインターネット接続を用意してください。LoRA学習にはGPUが必要です。NVIDIA CUDA高速化は任意のダウンロード、Apple Silicon Macは自身のGPUを使用し、AMD ROCm対応は実験的です。RAMやVRAMの要件は公開されていません。',
+          'Studioの画像生成とワークフローには、同じマシンまたは別のマシンのComfyUIが必要です。同梱のMiniMax H3 Image（テキストから画像）ワークフローはローカルのモデルファイルを読み込みます。自分で追加するワークフローは有料のクラウドノードを含むComfyUIのあらゆるノードを使えるため、その場合は「ローカルのみ」の説明の対象外です。',
         ],
       },
       privacy: {
         id: 'privacy',
         title: 'プライバシー、ライセンス、費用',
         content: [
-          '**プライバシーポリシー（2026年8月3日更新）によると、ライブラリが開発者に届くことはありません。**アカウント、クラウド同期、中央サーバーはなく、共有は任意で取り消せるとされています。更新確認と匿名のインストールIDはどちらも初期状態でオフです。有効にした場合に送られるのは、バージョン、インストール種別、ランダムなIDで、ライブラリの内容は含まれません。',
+          '**プライバシーポリシーによると、ライブラリが開発者に届くことはありません。**アカウント、クラウド同期、中央サーバーはなく、更新確認と匿名のインストールIDは有効にするまでオフとされています。有効にすると送られるのはバージョンやインストールの情報、またはランダムなIDで、ライブラリの内容は送られません。初期状態では何も共有されず、共有は取り消せます。[公式サイト版](https://pixlstash.dev/privacy.html)は2026年8月3日付です。より新しい[リポジトリ版](https://github.com/pikselkroken/pixlstash/blob/main/PRIVACY.md)（2026年10月28日付）には、選択したモデルファイルのSHA-256フィンガープリントを送る任意のCivitai照会も記載されています。',
           'モデルの重みはHugging Faceなどのサービスから、GPUアドオンはPyPIとPyTorchのインデックスから取得されるため、初回起動にはインターネット接続が必要です。AIページにはOpenAI互換のビジョンAPI向けキャプション機能も記載されています。ユーザーが設定したリモートのエンドポイントは「ローカルのみ」という説明の対象外です。',
-          '顔のグルーピングでは、画像に写る人物の顔埋め込みが作成されます。サイトによればそれらは手元のマシンに残りますが、他人が写った画像や商用利用で許されるかどうかは利用者の責任です。サイトは商用利用向けにAuraFaceパックを案内していますが、他のモデルのライセンス条件は示していません。コードはGitHubによればGPL-3.0ですが、サイトは単にオープンソースと述べるのみです。このレビューではネットワーク通信を検査していないため、これらは開発者自身の説明です。',
+          '顔のグループ化は、画像に写る人物の顔の埋め込みを作成します。開発者によればそれはお使いのマシンに残りますが、他人の画像で行ってよいかは利用者の責任です。これは法的助言ではありません。READMEによると、標準の認識モデルbuffalo_lの重みは非商用の研究に限ってライセンスされており、商用にはApache 2.0のAuraFaceパックが用意されています。AuraFaceも同じ顔検出器SCRFD-10Gを使うため、その部分のInsightFaceの利用条件も確認してください。公式サイトはフロントエンドをMIT、バックエンドをGPLv3と記載し、GitHubはGPL-3.0と表示します。本レビューでは通信内容を調べていません。',
         ],
       },
       tradeOffs: {
@@ -1288,7 +1407,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'メリット': 'オープンソース',
             '実際の使い勝手': 'GPL-3.0のコードを確認できる。',
-            '制限・注意点': 'スターが少ない新しいプロジェクト。サイトにライセンス記載なし。',
+            '制限・注意点': `若いプロジェクト（GitHubスター${st.ja('pixlstash')}）。顔モデルのライセンスはコードのライセンスと異なる。`,
           },
         ],
       },
@@ -1297,7 +1416,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'PixlStashと代替ツールの比較',
         content: [
-          'ディレクトリには他の画像ライブラリ管理ツールがないため、ここでは同じ作業の一部をカバーするツールを挙げます。画像にキャプションを付けるビジョンモデル、セルフホスト型のタグ付けアプリ、PixlStashが連携する画像生成ツールです。',
+          '同じくディレクトリに掲載されているImmichとPhotoPrismは、PixlStashと重なる部分があるセルフホスト型の写真ライブラリです。その他の行は同じ作業の一部を担うもので、キャプションを付けるビジョンモデル、ブックマークアプリ、PixlStashが接続する生成ツールです。',
         ],
         columns: ['アプリ', '対応環境', '価格とライセンス', '役割', '主な違い'],
         rows: [
@@ -1309,6 +1428,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '主な違い': 'タグ付け、顔検索、重複確認がそのまま使える',
           },
           {
+            'アプリ': '[Immich](/ja/power-local-llm/immich-review)',
+            '対応環境': 'サーバー（Docker）、iOS、Android、Web',
+            '価格とライセンス': '無料、AGPL-3.0',
+            '役割': '写真・動画ライブラリ',
+            '主な違い': 'PixlStashにはないスマホのバックアップアプリ',
+          },
+          {
+            'アプリ': '[PhotoPrism](/ja/power-local-llm/photoprism-review)',
+            '対応環境': 'サーバー（Docker）、ブラウザー',
+            '価格とライセンス': 'Community版は無料、有料プランあり、AGPL-3.0',
+            '役割': '写真ライブラリ',
+            '主な違い': '個人の写真コレクション向けWebライブラリ',
+          },
+          {
             'アプリ': '[Ollama Vision Models](/ja/power-local-llm/ollama-vision-models-review)',
             '対応環境': 'Windows、macOS、Linux',
             '価格とライセンス': '無料、モデルごとのライセンス',
@@ -1318,7 +1451,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'アプリ': '[LLaVA](/ja/power-local-llm/llava-review)',
             '対応環境': 'Windows、macOS、Linux',
-            '価格とライセンス': '無料、Apache 2.0',
+            '価格とライセンス': '無料。コードはApache 2.0、重みはモデルごとに異なる',
             '役割': '視覚言語モデル',
             '主な違い': '開発者向けのモデルライブラリで、アプリではない',
           },
@@ -1346,16 +1479,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**数千枚のAI生成画像を持つクリエイター。**タグ付け、スコア付け、重複確認はまさにその山を対象にしています。',
           '**ComfyUIユーザー。**双方向連携により、結果がタグ付きで戻ってきます。',
           '**クラウドを使わない写真検索を求める人。**セマンティック検索と顔検索は手元のマシンで動きます。',
+          '**LoRA用データセットを作る人。**スコア付け、確認キュー、キャプション書き出し、学習が1つのアプリにまとまっています。',
         ],
       },
       whoShouldNotUse: {
         id: 'who-should-not-use',
         title: 'PixlStashが向いていない人',
         items: [
-          '**Intel Macをお使いの人。**macOS版はApple Siliconのみです。',
-          '**複数ユーザーでのアクセスが必要なチーム。**サイトにマルチユーザー対応の説明はありません。',
+          '**デスクトップアプリを使いたいIntel Macの所有者。**アプリはApple Siliconのみで、代わりにpipかDockerでサーバーを動かします。',
+          '**複数のユーザーアカウントが必要なチーム。**READMEが説明するのは所有者アカウントと読み取り専用の共有リンクです。',
           '**実績のあるスケールが必要な人。**ライブラリ規模や性能の数値は公開されていません。',
-          '**モデルのライセンスを確認していない商用ユーザー。**ライセンスの案内があるのは顔パックだけです。',
+          '**モデルのライセンスを確認していない商用利用者。**標準の顔モデルの重みは非商用研究用で、他のモデルにもそれぞれの条件があります。',
+          '**スマホの自動バックアップが欲しい人。**PixlStashにモバイルアプリはなく、READMEはその用途にImmichを挙げています。',
         ],
       },
       faq: {
@@ -1364,7 +1499,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'PixlStashにGPUは必要ですか？',
-            a: 'いいえ。デスクトップアプリにはCPUランタイムが含まれています。NVIDIA CUDAと実験的なAMD高速化は任意のダウンロードです。',
+            a: 'いいえ。デスクトップアプリにはCPUランタイムが含まれ、NVIDIA CUDAと実験的なAMD高速化は任意のダウンロードです。LoRA学習にはGPUが必要です。',
           },
           {
             q: 'PixlStashはファイルを移動したり変更したりしますか？',
@@ -1372,15 +1507,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'デスクトップではなくサーバーで動かせますか？',
-            a: 'はい。Windowsサーバーインストーラー、Dockerイメージ、pipパッケージのいずれでも、ポート9537でブラウザー画面を提供します。',
+            a: 'はい。Windowsサーバーインストーラー（Python 3.11以降）、Dockerイメージ、pipパッケージが、ポート9537でブラウザー画面を提供します。',
           },
           {
-            q: 'v1.12のリリース候補とは何ですか？',
-            a: 'GitHub上のプレリリースです。このレビューは最新の安定版1.11.5が対象です。',
+            q: 'バージョン1.11から何が変わりましたか？',
+            a: 'リリースノートによると、1.12と1.13でComfyUIワークフローのライブラリとペイント式の部分描き直し、2.0でLoRA学習と3つのワークスペース、2.1でStudioと333件の修正が加わりました。',
           },
           {
             q: 'ライブデモはありますか？',
-            a: 'はい。サイトから[ライブデモ](https://demo.pixlstash.dev/)にリンクされています。',
+            a: 'はい。[機能ページ](https://pixlstash.dev/features.html)からホストされたデモにアクセスできます。共有デモにはプライベートな画像をアップロードしないでください。',
+          },
+          {
+            q: '画像内の文字を検索できますか？',
+            a: 'はい、開発者によると可能です。Florence-2が文書、レシート、スクリーンショットをバックグラウンドで読み取り、検索でその文字に一致します。',
+          },
+          {
+            q: 'PixlStashはImmichの代わりになりますか？',
+            a: '一部だけです。開発者によると、Immichはスマホのバックアップを備えた家庭用写真サーバーに向き、PixlStashはタグ付け、スコア付け、データセット作成、ComfyUIに重点を置いています。',
+          },
+          {
+            q: 'PixlStashを商用利用できますか？',
+            a: 'コードはオープンソースですが、READMEによると標準の顔認識の重みは非商用研究用です。AuraFaceパックに切り替え、使用する他のモデルのライセンスも確認してください。AuraFaceも顔検出器SCRFD-10Gを使うため、InsightFaceの利用条件も確認してください。',
           },
         ],
       },
@@ -1388,8 +1535,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '総評',
         content: [
-          'PixlStashは、大量の画像ライブラリをローカルAIで整理したいクリエイターに有望な選択肢です。通常のアプリのようにインストールでき、既存のフォルダーをその場で読み取り、モデルを手元のマシンに置いたままにします。',
-          '注意点は成熟度と透明性です。ファイル形式の一覧もスケールの数値もなく、サイトにライセンスの記載がなく、GitHubのスターは89です。かけがえのないアーカイブに使う前に、まずフォルダーのコピーで試し、事前にバックアップを取ってください。',
+          'PixlStashは、ローカルAIで大きな画像ライブラリを整理したいクリエイターに有望な選択肢です。普通のアプリのようにインストールでき、既存のフォルダーをそのまま読み取り、2.0以降はそのライブラリからLoRAも学習できます。',
+          '注意点は成熟度と変化の速さです。対応形式の一覧や規模の数値がなく、数週間で大きく変わっています。かけがえのないアーカイブに使う前にフォルダーのコピーで試し、先にバックアップを取り、商用なら顔モデルのライセンスを確認してください。',
         ],
       },
       sources: {
@@ -1400,9 +1547,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[PixlStashのインストールページ](https://pixlstash.dev/install.html) — インストーラー、Docker、pip、動作環境。',
           '[PixlStashの機能ページ](https://pixlstash.dev/features.html) — 取り込み、タグ付け、検索、重複、共有、ComfyUI。',
           '[PixlStashのAIページ](https://pixlstash.dev/ai.html) — モデル、ハードウェア、ダウンロード。',
-          '[PixlStashの新機能](https://pixlstash.dev/whatsnew.html) — バージョン1.11の変更点とバージョン履歴。',
+          '[PixlStashの新機能](https://pixlstash.dev/whatsnew.html) — バージョン2.1の変更点とバージョン履歴。',
           '[PixlStashのプライバシーポリシー](https://pixlstash.dev/privacy.html) — データの扱い、更新確認、インストールID。',
-          '[GitHubのPixlStash](https://github.com/pikselkroken/pixlstash) — GPL-3.0ライセンス、リリースファイル、スター数。',
+          '[GitHubのPixlStash](https://github.com/pikselkroken/pixlstash) — ライセンス、README、スター数。',
+          '[PixlStashのリリース](https://github.com/pikselkroken/pixlstash/releases) — バージョン2.1.0、配布ファイル、リリースノート。',
+          '[リポジトリ版プライバシーポリシー](https://github.com/pikselkroken/pixlstash/blob/main/PRIVACY.md) — 2026年10月28日付の新しい版。',
         ],
       },
       relatedReading: {
@@ -1413,6 +1562,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Ollama Vision Modelsレビュー](/ja/power-local-llm/ollama-vision-models-review) — ビジョンモデルをローカルで動かしてキャプションや説明を作る。',
           '[LLaVAレビュー](/ja/power-local-llm/llava-review) — 画像理解のためのオープンな視覚言語モデル。',
           '[Karakeepレビュー](/ja/power-local-llm/karakeep-review) — ブックマークとメモ向けのセルフホスト型AIタグ付けと検索。',
+          '[Immichレビュー](/ja/power-local-llm/immich-review) — スマホのバックアップに対応するセルフホスト型の写真・動画ライブラリ。',
           '[ローカルLLMソフトウェア完全ディレクトリ](/ja/directory) — 全プラットフォームのローカルAIツールを集めた幅広いディレクトリ。',
         ],
       },
@@ -1422,8 +1572,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-17',
-    dateModified: '2026-10-17',
-    next_refresh_due: '2027-04-17',
+    dateModified: '2026-12-18',
+    next_refresh_due: '2027-06-18',
     theme: 'Image & Video Generation',
     heroImage: '/images/pixlstash-review-hero-zh.webp',
     title: 'PixlStash评测：支持本地AI打标签的自托管图像库管理工具',
@@ -1436,7 +1586,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'PixlStash评测：一款免费的GPL-3.0桌面与服务器应用，用本地AI模型为图像库打标签、生成描述并搜索。涵盖安装方式、隐私、限制和替代工具。',
     audience:
       '拥有大量图片、希望在本地完成打标签、搜索和重复项清理的创作者与AI绘图用户——涵盖安装、功能、模型、隐私、限制和替代工具。',
-    readTime: '阅读约9分钟',
+    readTime: '阅读约11分钟',
     educationalLevel: 'Intermediate',
     affiliateDisclosure: false,
     primaryTerm: 'PixlStash评测',
@@ -1452,7 +1602,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_hardware_mentioned: ['NVIDIA CUDA', 'AMD ROCm', 'Apple silicon', 'CPU'],
     leadAnswerBlock:
-      '**PixlStash是一款免费的GPL-3.0图像库管理工具，可作为桌面应用或无界面服务器运行，用本地AI模型为图片打标签、生成描述、评分和搜索。**官网称没有任何模型会向API发送数据，也无需账号。本评测针对1.11.5版本，依据的是公开的官网、隐私政策和代码仓库，并非实际上手测试。',
+      '**PixlStash是一款采用GPL许可的免费图像库管理工具，支持Windows、macOS和Linux，用本地AI模型为图片打标签、生成描述和搜索。**2.1.0版新增了通过ComfyUI工作的生成工作室。本评测依据官网和代码仓库，并非实际上手测试。',
     quickAnswerTop: {
       zh: {
         question: '想用本地AI整理大型图像库，PixlStash值得一试吗？',
@@ -1461,11 +1611,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           '提供Windows、macOS和Linux桌面安装包，另有Windows服务器安装包、Docker和pip。',
           '四种打标签工具（PixlStash Tagger、WD14、Florence-2、JoyCaption），每次请求可单独选择。',
-          '语义搜索、人脸搜索、重复项队列和经过校准的质量评分。',
+          '语义搜索、人脸搜索、图片内文字搜索、重复项队列、LoRA训练，以及2.1新增的Studio（通过ComfyUI生成人物、服装、场景和道具）。',
           '与ComfyUI双向集成，并提供pixlstash-cli命令行。',
           '据隐私政策，更新检查和安装遥测默认均为关闭。',
         ],
-        updatedDate: '2026-10-17',
+        updatedDate: '2026-12-18',
       },
     },
     toc: [
@@ -1502,11 +1652,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          '评测版本：1.11.5，发布于2026年10月8日；仓库本身最近一次更新在2026年10月17日，因此不适用项目停更警告。',
+          '评测版本：2.1.0，发布于2026年12月17日；仓库最近一次更新在2026年12月18日，因此不适用项目停更警告。',
           '许可证与价格：据GitHub仓库为GPL-3.0；官网未列出价格。',
           '平台：桌面应用支持Windows x64、仅限Apple Silicon的macOS，以及Linux x86_64。',
-          '突出功能：语义搜索与人脸搜索、标签审核队列、重复项队列、ComfyUI节点。',
-          '成熟度：项目较新，既没有公布支持的文件格式列表，也没有公布图像库规模上限。',
+          '主要特色：语义与人脸搜索、图片文字搜索、标签复核队列、重复项队列、ComfyUI集成和LoRA训练。',
+          '成熟度：项目较新（仓库始于2025年10月），未公布支持的文件格式列表和图像库规模上限。',
         ],
       },
       getItPixlstash: {
@@ -1517,17 +1667,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['平台', '获取方式'],
         rows: [
-          { '平台': 'Windows桌面应用', '获取方式': '[PixlStash-desktop-1.11.5-win-x64.exe](https://github.com/pikselkroken/pixlstash/releases/latest)' },
-          { '平台': 'macOS桌面应用', '获取方式': '[PixlStash-desktop-1.11.5-mac-arm64.dmg](https://github.com/pikselkroken/pixlstash/releases/latest)' },
+          { '平台': 'Windows桌面应用', '获取方式': '[PixlStash-desktop-2.1.0-win-x64.exe](https://github.com/pikselkroken/pixlstash/releases/latest)' },
+          { '平台': 'macOS桌面应用', '获取方式': '[PixlStash-desktop-2.1.0-mac-arm64.dmg](https://github.com/pikselkroken/pixlstash/releases/latest)' },
           { '平台': 'Linux桌面应用', '获取方式': '[AppImage或.deb](https://github.com/pikselkroken/pixlstash/releases/latest)' },
-          { '平台': 'Windows服务器安装包', '获取方式': '[pixlstash-server-1.11.5-windows-x64.exe](https://github.com/pikselkroken/pixlstash/releases/latest)' },
+          { '平台': 'Windows服务器安装包', '获取方式': '[pixlstash-server-2.1.0-windows-x64.exe](https://github.com/pikselkroken/pixlstash/releases/latest)' },
           { '平台': 'Docker', '获取方式': '[ghcr.io/pikselkroken/pixlstash:latest](https://pixlstash.dev/install.html)' },
-          { '平台': 'pip（Python 3.10+）', '获取方式': '[pip install pixlstash](https://pixlstash.dev/install.html)' },
+          { '平台': 'pip（Python 3.11+）', '获取方式': '[pip install pixlstash](https://pixlstash.dev/install.html)' },
           { '平台': '官网', '获取方式': '[pixlstash.dev](https://pixlstash.dev/)' },
           { '平台': '隐私政策', '获取方式': '[PixlStash隐私政策](https://pixlstash.dev/privacy.html)' },
           { '平台': '源代码', '获取方式': '[github.com/pikselkroken/pixlstash](https://github.com/pikselkroken/pixlstash)' },
         ],
-        note: 'macOS应用无法在Intel Mac上运行。在较新的Linux发行版上，AppImage可能需要libfuse2。Windows安装包已签名，但首次运行时SmartScreen仍可能提示；安装页说明了如何确认发布者。',
+        note: '据发布说明，桌面版下载约400至690 MB。macOS应用无法在Intel Mac上运行；开发者称可改用pip或Docker。在较新的Linux发行版上，AppImage可能需要libfuse2。Windows安装包已签名，但首次运行时SmartScreen仍可能提示；安装页面说明了如何确认发布者。',
       },
       atAGlance: {
         id: 'at-a-glance',
@@ -1536,11 +1686,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { '属性': '平台', 'PixlStash': 'Windows、macOS、Linux' },
           { '属性': '价格', 'PixlStash': '免费（未列出价格）' },
-          { '属性': '许可证', 'PixlStash': 'GPL-3.0（据GitHub）' },
+          { '属性': '许可证', 'PixlStash': '后端GPL-3.0，前端MIT（据官网）' },
           { '属性': '运行方式', 'PixlStash': '本地运行；模型在首次启动时下载' },
-          { '属性': '识别图片中的文字（OCR）', 'PixlStash': '官网未说明' },
+          { '属性': '识别图片中的文字（OCR）', 'PixlStash': '支持，使用Florence-2（据官网）' },
           { '属性': '单次提示词多张图片', 'PixlStash': '官网未说明' },
-          { '属性': '本地API', 'PixlStash': 'REST API；端点未公开文档' },
+          { '属性': '本地API', 'PixlStash': 'REST API，另有面向AI智能体的MCP服务器' },
         ],
         note: '这些属性沿用本地LLM软件目录中的视觉类对比。官网未提及表示“未知”，而不是“不支持”。',
       },
@@ -1548,9 +1698,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'what-is-pixlstash',
         title: 'PixlStash是什么',
         content: [
-          '**PixlStash是图像库管理工具，不是聊天应用，也不是图像生成器。**仓库将其描述为在“已经失控的图像库”中找东西的工具：它自动导入并给图片打标签，按内容或人脸搜索，并通过REST API向ComfyUI等其他工具提供数据。',
-          '1.11版会读取你已有的文件夹，并根据文件夹名称创建项目、人物和集合，不会复制、移动或重命名任何文件。你可以把它作为桌面应用使用，也可以在服务器上无界面运行并通过浏览器访问。',
-          '本评测依据官网的安装、功能、AI和隐私页面以及GitHub仓库。我们没有实际上手测试，因此这里不评价速度、打标签的准确度和稳定性。',
+          '**PixlStash是图像库管理工具，也可以通过ComfyUI生成图片；它不是聊天应用。**仓库README称它是面向摄影师和创作者的图像库，用于搜索、打标签、评分和整理大量图片。',
+          '它可以读取你已有的文件夹，根据文件夹名称创建项目、人物和集合，不复制、移动或重命名任何文件。可作为桌面应用运行，也可作为带浏览器界面的无界面服务器运行。',
+          '本评测依据官网的安装、功能、AI、隐私和更新说明页面以及GitHub仓库。未进行实际测试，因此不对速度、打标签准确度和稳定性评分。',
         ],
       },
       howToGetStarted: {
@@ -1566,7 +1716,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: '让首次运行获取后端',
-            whyItMatters: '应用会检测你的硬件，并一次性下载匹配的NVIDIA、实验性AMD或CPU后端；安装页给出的大小是几百MB到几GB。',
+            whyItMatters: '应用会检测硬件，并一次性下载匹配的NVIDIA、实验性AMD或CPU后端；安装页面称大小从几百MB到几GB。NVIDIA显卡需要580或更新的驱动。',
           },
           {
             title: '在设置中添加图像库',
@@ -1574,7 +1724,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: '升级前先备份',
-            whyItMatters: '1.11的发布说明提到它会给数据库新增列，请在PixlStash停止运行时复制图像库文件夹。',
+            whyItMatters: '2.1版打开图像库时会升级数据库。发布说明称可在“设置›图像库”中退回2.0.4，但用新功能创建的内容会被删除。升级前请在PixlStash停止时复制图像库文件夹。',
           },
         ],
       },
@@ -1582,34 +1732,39 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'features',
         title: '功能',
         content: [
-          '**核心思路是快速审阅和搜索大型图像库。**以下内容均来自功能页。',
+          '**核心思路是快速复核、搜索和再利用大型图像库。**以下内容均来自功能页面、README和发布说明。',
         ],
         items: [
           '**原地导入。**现有文件夹会变成项目、集合和人物；导入在后台运行，中断后可继续。',
-          '**打标签与描述。**四种打标签工具（PixlStash Tagger、WD14、Florence-2、JoyCaption）按请求选择，审核队列会把模型最可能出错的标签排在前面。',
+          '**标签与描述。**可按请求选择四种打标器（PixlStash Tagger、WD14、Florence-2、JoyCaption）；复核队列按出错可能性排列标签；检测到的物体可导出为COCO或Ideogram JSON。',
           '**搜索。**用文字描述画面、查找外观相似的图片，或用上传的人脸搜索；集合运算可组合角色和集合。',
           '**评分。**智能评分按值得审阅的程度对大量图片排序，并对畸形人体和渲染缺陷扣分。',
           '**重复项。**队列会比较候选项、将其合并为堆叠，并把多余的图片放入可恢复已删除图片的回收区。',
           '**分享与安全。**带可撤销令牌的只读分享链接、撤销与重做，以及每日、每周、每月的元数据快照。',
           '**集成。**与ComfyUI的双向工作流、自定义Python插件，以及用于备份的pixlstash-cli命令行。',
+          '**图片内文字。**文档、收据和截图会在后台识别，搜索时会匹配其中的文字。',
+          '**工作流与配方。**ComfyUI工作流以卡片库呈现，每张图片保留提示词、模型、参数和种子；编辑标签页中的涂抹工具只重绘你标记的区域。',
+          '**LoRA训练。**用你自己的AI-toolkit和GPU，从某个人物或图片集合训练LoRA。',
+          '**Studio（2.1新增）。**通过ComfyUI从多个角度生成人物、场景、道具和服装；将它们组合成场景的功能仍为预览版。',
         ],
       },
       modelsHardware: {
         id: 'models-hardware',
         title: 'AI模型与硬件',
         content: [
-          '**所有模型都在你的电脑上运行，权重在首次启动时下载。**AI页面列出：语义搜索用OpenCLIP ViT-B-32，人脸用InsightFace SCRFD-10G配buffalo_l包，描述与分割用Florence-2。',
-          '默认的打标签工具是PixlStash Tagger（据称是wd-convnext-tagger-v3的微调版），另有WD14和JoyCaption。Moondream2可通过pixlstash-cli作为插件安装。',
-          '桌面应用内置CPU运行时，因此所有模型从首次启动起即可离线运行。NVIDIA CUDA加速是可选下载，AMD ROCm支持属于实验性质且仅限桌面应用，官网没有公布RAM或VRAM要求。',
+          '**打标与搜索模型在你的机器上运行，权重在首次启动时下载。**AI页面列出：语义搜索用OpenCLIP ViT-B-32，人脸用InsightFace SCRFD-10G配buffalo_l模型包，描述、分割和文字识别用Florence-2。',
+          '可选打标器包括PixlStash Tagger（据称是wd-convnext-tagger-v3的微调版本）、WD14、Florence-2和JoyCaption。Moondream2可通过pixlstash-cli以插件形式安装。',
+          '桌面应用自带CPU运行时。AI页面称其模型首次启动即可离线运行，而README称模型权重在首次启动时下载，因此届时请准备网络连接。LoRA训练需要GPU。NVIDIA CUDA加速为可选下载，Apple Silicon Mac使用自身GPU，AMD ROCm支持为实验性质，官网未公布内存或显存要求。',
+          'Studio出图和工作流需要本机或另一台机器上的ComfyUI。内置的MiniMax H3 Image文生图工作流加载本地模型文件。你自行添加的工作流可以使用ComfyUI的任何节点，包括收费的云端节点，这些不在“仅本地”说明范围内。',
         ],
       },
       privacy: {
         id: 'privacy',
         title: '隐私、许可证与费用',
         content: [
-          '**据隐私政策（2026年8月3日更新），你的图像库永远不会到达开发者手中。**政策称没有账号、云同步和中央服务器，分享是可选且可撤销的。更新检查和匿名安装ID默认均为关闭；开启后只会发送版本、安装类型或随机ID，绝不包含图像库内容。',
+          '**据隐私政策，你的图像库永远不会到达开发者手中。**政策称没有账号、云同步和中央服务器，更新检查和匿名安装ID在你启用前均为关闭。启用后发送的只是版本和安装信息或随机ID，绝不包含图像库内容。默认不分享任何内容，分享链接可以撤销。[官网版本](https://pixlstash.dev/privacy.html)日期为2026年8月3日；更新的[仓库版本](https://github.com/pikselkroken/pixlstash/blob/main/PRIVACY.md)（2026年10月28日）还说明了一项可选的Civitai查询，会发送你所选模型文件的SHA-256指纹。',
           '模型权重来自Hugging Face等服务，GPU附加组件则来自PyPI和PyTorch索引，因此首次运行需要联网。AI页面还提到一个面向OpenAI兼容视觉API的描述工具；你配置的任何远程端点都不在“仅限本地”的说法之内。',
-          '人脸分组会为图片中的人物生成人脸嵌入。据官网，这些数据保留在你的电脑上，但对他人的照片或商业用途是否允许，需要你自行负责；官网为商业用途提供AuraFace包，对其余模型没有给出许可条款。据GitHub，代码采用GPL-3.0，而官网只称其为开源。本评测没有检查网络流量，因此这些说法均来自开发者本人。',
+          '人脸分组会为图片中的人物生成人脸嵌入。开发者称它们保留在你的机器上，但对他人照片这样做是否合法由你负责。本文不构成法律意见。README称默认的buffalo_l识别权重仅授权用于非商业研究，商业用途可改用Apache 2.0许可的AuraFace模型包。AuraFace仍使用同一个SCRFD-10G人脸检测器，因此也请核实InsightFace对它的使用条款。官网称前端为MIT、后端为GPLv3；GitHub显示GPL-3.0。本评测未检查网络流量。',
         ],
       },
       tradeOffs: {
@@ -1641,7 +1796,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             '优势': '开源',
             '实际使用中的意义': 'GPL-3.0代码可供检查。',
-            '限制 / 注意事项': '项目较新、星标不多；官网未写明许可证。',
+            '限制 / 注意事项': `项目较新，GitHub星标${st.zh('pixlstash')}；人脸模型许可与代码许可不同。`,
           },
         ],
       },
@@ -1650,7 +1805,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'PixlStash与替代工具对比',
         content: [
-          '目录中没有其他图像库管理工具，所以下面列出的是只覆盖同一任务一部分的工具：给图片生成描述的视觉模型、自托管的打标签应用，以及PixlStash所连接的图像生成器。',
+          '同在目录中的Immich和PhotoPrism是与PixlStash有重叠的自托管照片库。其他几行只覆盖同一工作的一部分：生成描述的视觉模型、书签应用，以及PixlStash所连接的生成器。',
         ],
         columns: ['应用', '平台', '价格与许可证', '角色', '主要区别'],
         rows: [
@@ -1662,6 +1817,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '主要区别': '开箱即用的打标签、人脸搜索和重复项审核',
           },
           {
+            '应用': '[Immich](/zh/power-local-llm/immich-review)',
+            '平台': '服务器（Docker）、iOS、Android、网页',
+            '价格与许可证': '免费，AGPL-3.0',
+            '角色': '照片与视频库',
+            '主要区别': '提供手机备份应用，PixlStash没有',
+          },
+          {
+            '应用': '[PhotoPrism](/zh/power-local-llm/photoprism-review)',
+            '平台': '服务器（Docker）、浏览器',
+            '价格与许可证': '社区版免费，另有付费档，AGPL-3.0',
+            '角色': '照片库',
+            '主要区别': '面向个人照片收藏的网页图库',
+          },
+          {
             '应用': '[Ollama Vision Models](/zh/power-local-llm/ollama-vision-models-review)',
             '平台': 'Windows、macOS、Linux',
             '价格与许可证': '免费，按模型授权',
@@ -1671,7 +1840,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             '应用': '[LLaVA](/zh/power-local-llm/llava-review)',
             '平台': 'Windows、macOS、Linux',
-            '价格与许可证': '免费，Apache 2.0',
+            '价格与许可证': '免费；代码Apache 2.0，模型权重许可各异',
             '角色': '视觉语言模型',
             '主要区别': '面向开发者的模型库，不是应用',
           },
@@ -1699,16 +1868,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**拥有数千张成品的AI绘图创作者。**打标签、评分和重复项审核针对的正是这堆图片。',
           '**ComfyUI用户。**双向集成会把结果带着标签送回来。',
           '**想要不依赖云的照片搜索的人。**语义搜索和人脸搜索都在你的电脑上运行。',
+          '**制作LoRA数据集的人。**评分、复核队列、描述导出和训练集中在一个应用里。',
         ],
       },
       whoShouldNotUse: {
         id: 'who-should-not-use',
         title: '不适合使用PixlStash的人',
         items: [
-          '**Intel Mac用户。**macOS应用仅支持Apple Silicon。',
-          '**需要多用户访问的团队。**官网没有描述多用户支持。',
+          '**想用桌面应用的Intel Mac用户。**应用仅支持Apple Silicon，可改用pip或Docker运行服务器。',
+          '**需要多个用户账号的团队。**README描述的是一个所有者账号加只读分享链接。',
           '**需要经过验证的规模能力的人。**没有公布图像库规模或性能数据。',
-          '**尚未核对模型许可证的商业用户。**只有人脸包附带许可说明。',
+          '**未核实模型许可的商业用户。**默认人脸权重仅限非商业研究，其他模型各有条款。',
+          '**想要手机自动备份的人。**PixlStash没有移动应用，其README建议这类需求使用Immich。',
         ],
       },
       faq: {
@@ -1717,7 +1888,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'PixlStash需要GPU吗？',
-            a: '不需要。桌面应用内置CPU运行时；NVIDIA CUDA和实验性的AMD加速是可选下载。',
+            a: '不需要。桌面应用自带CPU运行时；NVIDIA CUDA和实验性AMD加速是可选下载。训练LoRA需要GPU。',
           },
           {
             q: 'PixlStash会移动或修改我的文件吗？',
@@ -1725,15 +1896,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '可以在服务器上而不是桌面上运行吗？',
-            a: '可以。Windows服务器安装包、Docker镜像和pip包都会在9537端口提供浏览器界面。',
+            a: '可以。Windows服务器安装包（Python 3.11或更新）、Docker镜像和pip包会在9537端口提供浏览器界面。',
           },
           {
-            q: 'v1.12的候选版本是什么？',
-            a: '它们是GitHub上的预发布版本。本评测针对最新稳定版1.11.5。',
+            q: '相比1.11版有哪些变化？',
+            a: '据发布说明，1.12和1.13加入了ComfyUI工作流库和涂抹式局部重绘，2.0加入LoRA训练和三个工作区，2.1加入Studio并修复333处问题。',
           },
           {
             q: '有在线演示吗？',
-            a: '有，官网提供了[在线演示](https://demo.pixlstash.dev/)链接。',
+            a: '有，[功能页面](https://pixlstash.dev/features.html)提供托管演示的链接。请勿向公共演示上传私人图片。',
+          },
+          {
+            q: '能搜索图片里的文字吗？',
+            a: '能，据开发者介绍：Florence-2会在后台识别文档、收据和截图，搜索时匹配这些文字。',
+          },
+          {
+            q: 'PixlStash能替代Immich吗？',
+            a: '只能部分替代。开发者认为Immich适合带手机备份的家庭照片服务器，而PixlStash侧重打标签、评分、数据集制作和ComfyUI。',
+          },
+          {
+            q: '可以将PixlStash用于商业工作吗？',
+            a: '代码是开源的，但README称默认的人脸识别权重仅限非商业研究。请改用AuraFace模型包，并核实你使用的其他每个模型的许可。AuraFace仍使用SCRFD-10G人脸检测器，因此也请核实InsightFace的使用条款。',
           },
         ],
       },
@@ -1741,8 +1924,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '结论',
         content: [
-          '对于需要用本地AI管理大型图像库的创作者，PixlStash是一个有前景的选择：它像普通应用一样安装，原地读取现有文件夹，并把模型保留在你的电脑上。',
-          '需要留意的是成熟度和透明度：没有文件格式列表，没有规模数据，官网未写明许可证，GitHub星标为89。在把它指向无法替代的档案之前，先在文件夹副本上试用，并提前备份。',
+          '对需要用本地AI整理大型图像库的创作者来说，PixlStash很有潜力：它像普通应用一样安装，原地读取现有文件夹，并且从2.0起还能用该图像库训练LoRA。',
+          '需要注意的是成熟度和变化速度：没有格式列表，没有规模数据，几周内改动很大。在用于无法替代的存档前，先用文件夹副本试用并做好备份；如涉及商业用途，请核实人脸模型许可。',
         ],
       },
       sources: {
@@ -1753,9 +1936,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[PixlStash安装页](https://pixlstash.dev/install.html) — 安装包、Docker、pip、系统要求。',
           '[PixlStash功能页](https://pixlstash.dev/features.html) — 导入、打标签、搜索、重复项、分享、ComfyUI。',
           '[PixlStash AI页面](https://pixlstash.dev/ai.html) — 模型、硬件和下载。',
-          '[PixlStash新功能](https://pixlstash.dev/whatsnew.html) — 1.11版变更和版本历史。',
+          '[PixlStash新功能](https://pixlstash.dev/whatsnew.html) — 2.1版变更和版本历史。',
           '[PixlStash隐私政策](https://pixlstash.dev/privacy.html) — 数据处理、更新检查和安装ID。',
-          '[PixlStash的GitHub仓库](https://github.com/pikselkroken/pixlstash) — GPL-3.0许可证、发布文件和星标数。',
+          '[GitHub上的PixlStash](https://github.com/pikselkroken/pixlstash) — 许可证、README和星标数。',
+          '[PixlStash发布页](https://github.com/pikselkroken/pixlstash/releases) — 2.1.0版、下载文件和发布说明。',
+          '[仓库中的隐私政策](https://github.com/pikselkroken/pixlstash/blob/main/PRIVACY.md) — 2026年10月28日的较新版本。',
         ],
       },
       relatedReading: {
@@ -1766,6 +1951,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Ollama Vision Models评测](/zh/power-local-llm/ollama-vision-models-review) — 在本地运行视觉模型来生成描述。',
           '[LLaVA评测](/zh/power-local-llm/llava-review) — 用于图像理解的开放视觉语言模型。',
           '[Karakeep评测](/zh/power-local-llm/karakeep-review) — 面向书签和笔记的自托管AI标签与搜索。',
+          '[Immich评测](/zh/power-local-llm/immich-review) — 支持手机备份的自托管照片与视频库。',
           '[本地LLM软件完整目录](/zh/directory) — 涵盖各平台本地AI工具的更广泛目录。',
         ],
       },
@@ -1775,8 +1961,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-17',
-    dateModified: '2026-10-17',
-    next_refresh_due: '2027-04-17',
+    dateModified: '2026-12-18',
+    next_refresh_due: '2027-06-18',
     theme: 'Image & Video Generation',
     heroImage: '/images/pixlstash-review-hero-es.webp',
     title: 'Reseña de PixlStash: gestor de bibliotecas de imágenes autoalojado con etiquetado de IA local',
@@ -1789,7 +1975,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Reseña de PixlStash: una app gratuita de escritorio y servidor bajo GPL-3.0 que etiqueta, describe y busca en bibliotecas de imágenes con modelos de IA locales. Instalación, privacidad, límites y alternativas.',
     audience:
       'Creadores y usuarios de imágenes generadas con IA con grandes bibliotecas que quieren etiquetado, búsqueda y limpieza de duplicados en local — cubre instalación, funciones, modelos, privacidad, límites y alternativas.',
-    readTime: '9 min de lectura',
+    readTime: '11 min de lectura',
     educationalLevel: 'Intermediate',
     affiliateDisclosure: false,
     primaryTerm: 'Reseña de PixlStash',
@@ -1805,7 +1991,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_hardware_mentioned: ['NVIDIA CUDA', 'AMD ROCm', 'Apple silicon', 'CPU'],
     leadAnswerBlock:
-      '**PixlStash es un gestor gratuito de bibliotecas de imágenes bajo GPL-3.0 que se ejecuta como app de escritorio o como servidor sin interfaz y usa modelos de IA locales para etiquetar, describir, puntuar y buscar tus imágenes.** Según su sitio, ningún modelo envía nada a una API y no hace falta cuenta. Esta reseña cubre la versión 1.11.5 y se basa en el sitio público, la política de privacidad y el repositorio, no en pruebas prácticas.',
+      '**PixlStash es un gestor gratuito de bibliotecas de imágenes con licencia GPL para Windows, macOS y Linux que etiqueta, describe y busca fotos con modelos de IA local.** La versión 2.1.0 añade un estudio de generación mediante ComfyUI. Reseña basada en la web y el repositorio, sin pruebas prácticas.',
     quickAnswerTop: {
       es: {
         question: '¿Vale la pena probar PixlStash para organizar una biblioteca grande de imágenes con IA local?',
@@ -1814,11 +2000,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           'Instaladores de escritorio para Windows, macOS y Linux, además de un instalador de servidor para Windows, Docker y pip.',
           'Cuatro etiquetadores (PixlStash Tagger, WD14, Florence-2, JoyCaption), seleccionables en cada solicitud.',
-          'Búsqueda semántica, búsqueda facial, cola de duplicados y una puntuación de calidad calibrada.',
+          'Búsqueda semántica y facial, búsqueda de texto en imágenes, cola de duplicados, entrenamiento de LoRA y, como novedad de la 2.1, un Studio que genera personas, ropa, lugares y objetos con ComfyUI.',
           'Integración con ComfyUI en ambos sentidos y la línea de comandos pixlstash-cli.',
           'La comprobación de actualizaciones y la telemetría de instalación están desactivadas por defecto, según la política de privacidad.',
         ],
-        updatedDate: '2026-10-17',
+        updatedDate: '2026-12-18',
       },
     },
     toc: [
@@ -1855,11 +2041,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Versión analizada: 1.11.5, publicada el 8 de octubre de 2026; el propio repositorio se actualizó por última vez el 17 de octubre de 2026, así que no se aplica ninguna advertencia de proyecto abandonado.',
+          'Versión analizada: 2.1.0, publicada el 17 de diciembre de 2026; el repositorio se actualizó por última vez el 18 de diciembre de 2026, por lo que no procede ningún aviso de proyecto abandonado.',
           'Licencia y precio: GPL-3.0 según el repositorio de GitHub; el sitio no indica precios.',
           'Plataformas: Windows x64, macOS solo con Apple Silicon y Linux x86_64 como apps de escritorio.',
-          'Funciones destacadas: búsqueda semántica y facial, cola de revisión de etiquetas, cola de duplicados, nodos de ComfyUI.',
-          'Madurez: un proyecto joven que no publica una lista de formatos de archivo ni límites de tamaño de biblioteca.',
+          'Funciones destacadas: búsqueda semántica y facial, texto en imágenes, cola de revisión de etiquetas, cola de duplicados, integración con ComfyUI y entrenamiento de LoRA.',
+          'Madurez: un proyecto joven, con un repositorio de octubre de 2025, que no publica lista de formatos de archivo ni límites de tamaño de biblioteca.',
         ],
       },
       getItPixlstash: {
@@ -1870,17 +2056,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['Plataforma', 'Descarga'],
         rows: [
-          { 'Plataforma': 'App de escritorio para Windows', 'Descarga': '[PixlStash-desktop-1.11.5-win-x64.exe](https://github.com/pikselkroken/pixlstash/releases/latest)' },
-          { 'Plataforma': 'App de escritorio para macOS', 'Descarga': '[PixlStash-desktop-1.11.5-mac-arm64.dmg](https://github.com/pikselkroken/pixlstash/releases/latest)' },
+          { 'Plataforma': 'App de escritorio para Windows', 'Descarga': '[PixlStash-desktop-2.1.0-win-x64.exe](https://github.com/pikselkroken/pixlstash/releases/latest)' },
+          { 'Plataforma': 'App de escritorio para macOS', 'Descarga': '[PixlStash-desktop-2.1.0-mac-arm64.dmg](https://github.com/pikselkroken/pixlstash/releases/latest)' },
           { 'Plataforma': 'App de escritorio para Linux', 'Descarga': '[AppImage o .deb](https://github.com/pikselkroken/pixlstash/releases/latest)' },
-          { 'Plataforma': 'Instalador de servidor para Windows', 'Descarga': '[pixlstash-server-1.11.5-windows-x64.exe](https://github.com/pikselkroken/pixlstash/releases/latest)' },
+          { 'Plataforma': 'Instalador de servidor para Windows', 'Descarga': '[pixlstash-server-2.1.0-windows-x64.exe](https://github.com/pikselkroken/pixlstash/releases/latest)' },
           { 'Plataforma': 'Docker', 'Descarga': '[ghcr.io/pikselkroken/pixlstash:latest](https://pixlstash.dev/install.html)' },
-          { 'Plataforma': 'pip (Python 3.10+)', 'Descarga': '[pip install pixlstash](https://pixlstash.dev/install.html)' },
+          { 'Plataforma': 'pip (Python 3.11+)', 'Descarga': '[pip install pixlstash](https://pixlstash.dev/install.html)' },
           { 'Plataforma': 'Sitio web', 'Descarga': '[pixlstash.dev](https://pixlstash.dev/)' },
           { 'Plataforma': 'Política de privacidad', 'Descarga': '[Política de privacidad de PixlStash](https://pixlstash.dev/privacy.html)' },
           { 'Plataforma': 'Código fuente', 'Descarga': '[github.com/pikselkroken/pixlstash](https://github.com/pikselkroken/pixlstash)' },
         ],
-        note: 'La app de macOS no funciona en Mac con Intel. En Linux, el AppImage puede necesitar libfuse2 en distribuciones recientes. El instalador de Windows está firmado, pero SmartScreen aún puede avisar en el primer arranque; la página de instalación explica cómo confirmar el editor.',
+        note: 'Las descargas de escritorio ocupan entre unos 400 y 690 MB, según las notas de versión. La app de macOS no funciona en Mac con Intel; según el desarrollador, pip o Docker sí. En Linux, el AppImage puede requerir libfuse2 en distribuciones recientes. El instalador de Windows está firmado, pero SmartScreen puede avisar en el primer inicio; la página de instalación explica cómo confirmar el editor.',
       },
       atAGlance: {
         id: 'at-a-glance',
@@ -1889,11 +2075,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'Atributo': 'Plataforma', 'PixlStash': 'Windows, macOS, Linux' },
           { 'Atributo': 'Precio', 'PixlStash': 'Gratis (sin precio indicado)' },
-          { 'Atributo': 'Licencia', 'PixlStash': 'GPL-3.0 (según GitHub)' },
+          { 'Atributo': 'Licencia', 'PixlStash': 'Backend GPL-3.0, interfaz MIT (según la web)' },
           { 'Atributo': 'Ejecución', 'PixlStash': 'En local; los modelos se descargan al primer inicio' },
-          { 'Atributo': 'Lee texto en imágenes (OCR)', 'PixlStash': 'No indicado en el sitio' },
+          { 'Atributo': 'Lee texto en imágenes (OCR)', 'PixlStash': 'Sí, con Florence-2 (según la web)' },
           { 'Atributo': 'Varias imágenes por prompt', 'PixlStash': 'No indicado en el sitio' },
-          { 'Atributo': 'API local', 'PixlStash': 'API REST; endpoints sin documentar' },
+          { 'Atributo': 'API local', 'PixlStash': 'API REST y servidor MCP para agentes de IA' },
         ],
         note: 'Los atributos siguen la comparación de visión del directorio de software de LLM locales. Que falte una indicación en el sitio significa «desconocido», no «no compatible».',
       },
@@ -1901,9 +2087,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'what-is-pixlstash',
         title: 'Qué es PixlStash',
         content: [
-          '**PixlStash es un gestor de bibliotecas de imágenes, no una app de chat ni un generador de imágenes.** El repositorio lo describe como una herramienta para encontrar cosas en «una biblioteca de imágenes que se ha ido de las manos»: importa y etiqueta imágenes automáticamente, busca por contenido o por rostro y ofrece datos a otras herramientas como ComfyUI mediante una API REST.',
-          'La versión 1.11 lee las carpetas que ya tienes y crea proyectos, personas y conjuntos a partir de sus nombres, sin copiar, mover ni renombrar nada. Puedes usarlo como app de escritorio o sin interfaz en un servidor, con una interfaz en el navegador.',
-          'Esta reseña se basa en el sitio web, sus páginas de instalación, funciones, IA y privacidad, y el repositorio de GitHub. No hubo pruebas prácticas, así que aquí no se valoran la velocidad, la precisión del etiquetado ni la estabilidad.',
+          '**PixlStash es un gestor de bibliotecas de imágenes que también puede generar imágenes con ComfyUI; no es una app de chat.** El README del repositorio lo describe como una biblioteca de imágenes para fotógrafos y creadores que busca, etiqueta, puntúa y organiza grandes colecciones.',
+          'Puede leer las carpetas que ya tienes y crear proyectos, personas y conjuntos a partir de sus nombres, sin copiar, mover ni renombrar nada. Puedes usarlo como app de escritorio o como servidor sin interfaz con acceso desde el navegador.',
+          'Esta reseña se basa en la web, sus páginas de instalación, funciones, IA, privacidad y novedades, y en el repositorio de GitHub. No hubo pruebas prácticas, así que aquí no se valoran la velocidad, la precisión del etiquetado ni la estabilidad.',
         ],
       },
       howToGetStarted: {
@@ -1919,7 +2105,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Deja que el primer inicio descargue un backend',
-            whyItMatters: 'La app detecta tu hardware y descarga una sola vez un backend adecuado de NVIDIA, AMD experimental o CPU; la página de instalación lo sitúa entre unos cientos de MB y unos pocos GB.',
+            whyItMatters: 'La app detecta tu hardware y descarga una sola vez un backend NVIDIA, AMD experimental o CPU; la página de instalación lo sitúa entre unos cientos de MB y varios GB. Las tarjetas NVIDIA necesitan el controlador 580 o posterior.',
           },
           {
             title: 'Añade una biblioteca en Ajustes',
@@ -1927,7 +2113,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Haz una copia antes de actualizar',
-            whyItMatters: 'Las notas de la versión 1.11 indican que añade columnas a la base de datos, así que copia la carpeta de la biblioteca con PixlStash detenido.',
+            whyItMatters: 'La versión 2.1 actualiza la base de datos de la biblioteca al abrirla. Según las notas, en Ajustes › Bibliotecas se puede volver a la 2.0.4, eliminando lo creado con las funciones nuevas. Copia la carpeta de la biblioteca con PixlStash detenido antes de actualizar.',
           },
         ],
       },
@@ -1935,34 +2121,39 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'features',
         title: 'Funciones',
         content: [
-          '**La idea central es revisar y buscar rápidamente en una biblioteca grande.** Todo lo siguiente procede de la página de funciones.',
+          '**La idea central es revisar, buscar y reutilizar rápidamente una biblioteca grande.** Todo lo siguiente procede de la página de funciones, el README y las notas de versión.',
         ],
         items: [
           '**Importación en el sitio.** Las carpetas existentes se convierten en proyectos, conjuntos y personas; las importaciones se ejecutan en segundo plano y se reanudan si se interrumpen.',
-          '**Etiquetado y descripciones.** Cuatro etiquetadores (PixlStash Tagger, WD14, Florence-2, JoyCaption) se eligen en cada solicitud, y una cola de revisión ordena las etiquetas en las que los modelos probablemente se equivocan.',
+          '**Etiquetas y descripciones.** Cuatro etiquetadores (PixlStash Tagger, WD14, Florence-2, JoyCaption) se eligen en cada petición, una cola de revisión ordena las etiquetas más dudosas y los objetos detectados se exportan como JSON de COCO o Ideogram.',
           '**Búsqueda.** Describe una imagen con palabras, encuentra imágenes visualmente parecidas o busca con un rostro subido; las operaciones de conjuntos combinan personajes y conjuntos.',
           '**Puntuación.** Una puntuación inteligente ordena los conjuntos grandes según lo que merece revisarse y aplica una penalización por anatomía deformada y fallos de renderizado.',
           '**Duplicados.** Una cola compara candidatos, los agrupa y envía las copias sobrantes a una papelera que restaura las imágenes borradas.',
           '**Compartir y seguridad.** Enlaces de solo lectura con tokens revocables, deshacer y rehacer, e instantáneas de metadatos diarias, semanales y mensuales.',
           '**Integraciones.** Flujos de ComfyUI en ambos sentidos, plugins de Python personalizados y la línea de comandos pixlstash-cli para copias de seguridad.',
+          '**Texto en imágenes.** Documentos, recibos y capturas se leen en segundo plano y la búsqueda encuentra su texto.',
+          '**Flujos y recetas.** Los flujos de ComfyUI forman una biblioteca de tarjetas, cada imagen conserva prompt, modelos, ajustes y semilla, y una herramienta de pintura en la pestaña de edición redibuja solo la zona marcada.',
+          '**Entrenamiento de LoRA.** Entrena un LoRA a partir de una persona o un conjunto de imágenes con tu propia instalación de AI-toolkit y tu GPU.',
+          '**Studio (nuevo en la 2.1).** Genera con ComfyUI personas, lugares, objetos y ropa desde varios ángulos; combinarlos en escenas sigue en vista previa.',
         ],
       },
       modelsHardware: {
         id: 'models-hardware',
         title: 'Modelos de IA y hardware',
         content: [
-          '**Todos los modelos se ejecutan en tu equipo y los pesos se descargan en el primer inicio.** La página de IA nombra OpenCLIP ViT-B-32 para la búsqueda semántica, InsightFace SCRFD-10G con el paquete buffalo_l para los rostros y Florence-2 para descripciones y segmentación.',
-          'Los etiquetadores por defecto son PixlStash Tagger, descrito como un finetune de wd-convnext-tagger-v3, además de WD14 y JoyCaption. Moondream2 se instala como plugin mediante pixlstash-cli.',
-          'La app de escritorio incluye un runtime de CPU, de modo que todos los modelos funcionan sin conexión desde el primer inicio. La aceleración NVIDIA CUDA es una descarga opcional, la compatibilidad con AMD ROCm es experimental y solo está en la app de escritorio, y el sitio no publica ningún requisito de RAM ni de VRAM.',
+          '**Los modelos de etiquetado y búsqueda se ejecutan en tu equipo y sus pesos se descargan en el primer inicio.** La página de IA cita OpenCLIP ViT-B-32 para la búsqueda semántica, InsightFace SCRFD-10G con el paquete buffalo_l para caras y Florence-2 para descripciones, segmentación y lectura de texto.',
+          'Se puede elegir entre PixlStash Tagger, descrito como un ajuste fino de wd-convnext-tagger-v3, WD14, Florence-2 y JoyCaption. Moondream2 se instala como complemento con pixlstash-cli.',
+          'La app de escritorio incluye un entorno de CPU. La página de IA dice que sus modelos funcionan sin conexión desde el primer inicio, pero el README indica que los pesos se descargan en ese primer arranque, así que ten Internet disponible. El entrenamiento de LoRA requiere GPU. La aceleración NVIDIA CUDA es una descarga opcional, los Mac con Apple Silicon usan su GPU, el soporte de AMD ROCm es experimental y la web no publica requisitos de RAM ni de VRAM.',
+          'Las imágenes del Studio y los flujos necesitan un ComfyUI, en el mismo equipo o en otro. El flujo de texto a imagen MiniMax H3 Image incluido carga archivos de modelo locales. Los flujos que añadas pueden usar cualquier nodo de ComfyUI, incluidos nodos de nube de pago, que quedan fuera de la descripción de «solo local».',
         ],
       },
       privacy: {
         id: 'privacy',
         title: 'Privacidad, licencia y coste',
         content: [
-          '**Según la política de privacidad (última actualización: 3 de agosto de 2026), tu biblioteca nunca llega al desarrollador.** Indica que no hay cuenta, ni sincronización en la nube, ni servidor central, y que compartir es opcional y revocable. La comprobación de actualizaciones y un ID de instalación anónimo están ambos desactivados por defecto; si se activan, envían una versión, un tipo de instalación o un ID aleatorio, nunca contenido de la biblioteca.',
+          '**Según la política de privacidad, tu biblioteca nunca llega al desarrollador.** Indica que no hay cuenta, sincronización en la nube ni servidor central, y que la comprobación de actualizaciones y el identificador de instalación anónimo están desactivados hasta que los actives. Si los activas, envían datos de versión e instalación o un ID aleatorio, nunca el contenido de la biblioteca. Por defecto no se comparte nada y los enlaces compartidos se pueden revocar. La [copia de la web](https://pixlstash.dev/privacy.html) es del 3 de agosto de 2026; la [copia más reciente del repositorio](https://github.com/pikselkroken/pixlstash/blob/main/PRIVACY.md), del 28 de octubre de 2026, describe además una consulta opcional a Civitai que envía la huella SHA-256 de los archivos de modelo que elijas.',
           'Los pesos de los modelos proceden de servicios como Hugging Face y, en los complementos de GPU, de PyPI y del índice de PyTorch, por lo que el primer inicio necesita acceso a internet. La página de IA menciona también un generador de descripciones para APIs de visión compatibles con OpenAI; cualquier endpoint remoto que configures queda fuera de la afirmación «solo local».',
-          'La agrupación de rostros crea embeddings faciales de las personas que aparecen en tus imágenes. Según el sitio permanecen en tu equipo, pero si eso está permitido para imágenes de otras personas o para uso comercial es responsabilidad tuya; el sitio ofrece el paquete AuraFace para uso comercial y no da condiciones de licencia para los demás modelos. El código está bajo GPL-3.0 según GitHub, mientras que el sitio solo habla de código abierto. Esta reseña no inspeccionó el tráfico de red, así que estas afirmaciones son las del desarrollador.',
+          'La agrupación de caras crea representaciones faciales de las personas de tus fotos. Según el desarrollador permanecen en tu equipo, pero es responsabilidad tuya que sea lícito hacerlo con fotos de otras personas. Esto no es asesoramiento jurídico. El README indica que los pesos de reconocimiento buffalo_l predeterminados solo están licenciados para investigación no comercial y ofrece el paquete AuraFace, bajo Apache 2.0, para uso comercial. AuraFace usa el mismo detector facial SCRFD-10G, así que revisa también las condiciones de InsightFace para él. La web declara MIT para la interfaz y GPLv3 para el backend; GitHub muestra GPL-3.0. Esta reseña no inspeccionó el tráfico de red.',
         ],
       },
       tradeOffs: {
@@ -1994,7 +2185,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'Ventaja': 'Código abierto',
             'Qué significa en el uso real': 'Código GPL-3.0 que puedes inspeccionar.',
-            'Limitación / salvedad': 'Proyecto joven con pocas estrellas; el sitio no cita licencia.',
+            'Limitación / salvedad': `Proyecto joven, ${st.es('pixlstash')} estrellas en GitHub; la licencia de los modelos faciales difiere de la del código.`,
           },
         ],
       },
@@ -2003,7 +2194,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'PixlStash frente a las alternativas',
         content: [
-          'El directorio no incluye otro gestor de bibliotecas de imágenes, así que estas herramientas cubren solo parte de la misma tarea: modelos de visión que describen imágenes, una app de etiquetado autoalojada y el generador al que se conecta PixlStash.',
+          'Immich y PhotoPrism, también en el directorio, son bibliotecas de fotos autoalojadas que se solapan con PixlStash. Las demás filas cubren parte de la misma tarea: modelos de visión que describen imágenes, una app de marcadores y el generador al que se conecta PixlStash.',
         ],
         columns: ['App', 'Plataformas', 'Precio y licencia', 'Función', 'Diferencia clave'],
         rows: [
@@ -2015,6 +2206,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Diferencia clave': 'Etiquetado, búsqueda facial y revisión de duplicados listos para usar',
           },
           {
+            'App': '[Immich](/es/power-local-llm/immich-review)',
+            'Plataformas': 'Servidor (Docker), iOS, Android, web',
+            'Precio y licencia': 'Gratis, AGPL-3.0',
+            'Función': 'Fotos y vídeos',
+            'Diferencia clave': 'Apps de copia de seguridad del móvil, que PixlStash no tiene',
+          },
+          {
+            'App': '[PhotoPrism](/es/power-local-llm/photoprism-review)',
+            'Plataformas': 'Servidor (Docker), navegador',
+            'Precio y licencia': 'Community gratis, planes de pago, AGPL-3.0',
+            'Función': 'Biblioteca de fotos',
+            'Diferencia clave': 'Biblioteca web para colecciones personales',
+          },
+          {
             'App': '[Ollama Vision Models](/es/power-local-llm/ollama-vision-models-review)',
             'Plataformas': 'Windows, macOS, Linux',
             'Precio y licencia': 'Gratis, licencia por modelo',
@@ -2024,7 +2229,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'App': '[LLaVA](/es/power-local-llm/llava-review)',
             'Plataformas': 'Windows, macOS, Linux',
-            'Precio y licencia': 'Gratis, Apache 2.0',
+            'Precio y licencia': 'Gratis; código Apache 2.0, pesos según el modelo',
             'Función': 'Modelo de visión y lenguaje',
             'Diferencia clave': 'Una biblioteca de modelos para desarrolladores, no una app',
           },
@@ -2052,16 +2257,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Creadores de imágenes con IA con miles de resultados.** El etiquetado, la puntuación y la revisión de duplicados apuntan justo a ese montón.',
           '**Usuarios de ComfyUI.** La integración en ambos sentidos devuelve los resultados ya etiquetados.',
           '**Quien quiera buscar fotos sin la nube.** La búsqueda semántica y facial se ejecuta en tu equipo.',
+          '**Quienes preparan conjuntos de datos para LoRA.** Puntuación, colas de revisión, exportación de descripciones y entrenamiento en una sola app.',
         ],
       },
       whoShouldNotUse: {
         id: 'who-should-not-use',
         title: 'Para quién no es PixlStash',
         items: [
-          '**Propietarios de Mac con Intel.** La app de macOS es solo para Apple Silicon.',
-          '**Equipos que necesitan acceso multiusuario.** El sitio no describe compatibilidad multiusuario.',
+          '**Usuarios de Mac con Intel que quieran la app de escritorio.** Solo existe para Apple Silicon; pip o Docker ejecutan el servidor.',
+          '**Equipos que necesiten varias cuentas de usuario.** El README describe una cuenta de propietario y enlaces compartidos de solo lectura.',
           '**Quien necesite escalabilidad demostrada.** No se publican cifras de tamaño de biblioteca ni de rendimiento.',
-          '**Usuarios comerciales que no hayan revisado las licencias de los modelos.** Solo los paquetes de rostros incluyen orientación de licencia.',
+          '**Usuarios comerciales que no hayan revisado las licencias de los modelos.** Los pesos faciales predeterminados son solo para investigación no comercial y otros modelos tienen sus propias condiciones.',
+          '**Quienes quieran copia de seguridad automática del móvil.** PixlStash no tiene apps móviles; su README remite a Immich.',
         ],
       },
       faq: {
@@ -2070,7 +2277,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: '¿PixlStash necesita una GPU?',
-            a: 'No. La app de escritorio incluye un runtime de CPU; NVIDIA CUDA y la aceleración experimental de AMD son descargas opcionales.',
+            a: 'No. La app de escritorio incluye un entorno de CPU; NVIDIA CUDA y la aceleración AMD experimental son descargas opcionales. Entrenar un LoRA sí requiere GPU.',
           },
           {
             q: '¿PixlStash mueve o cambia mis archivos?',
@@ -2078,15 +2285,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Puedo ejecutarlo en un servidor en lugar de en un escritorio?',
-            a: 'Sí. Un instalador de servidor para Windows, una imagen de Docker y un paquete pip sirven la interfaz del navegador en el puerto 9537.',
+            a: 'Sí. Un instalador de servidor para Windows (Python 3.11 o posterior), una imagen de Docker y un paquete pip sirven la interfaz web en el puerto 9537.',
           },
           {
-            q: '¿Qué son las versiones candidatas de la 1.12?',
-            a: 'Son versiones preliminares en GitHub. Esta reseña cubre la última versión estable, la 1.11.5.',
+            q: '¿Qué ha cambiado desde la versión 1.11?',
+            a: 'Según las notas de versión, la 1.12 y la 1.13 añadieron una biblioteca de flujos de ComfyUI y el repintado por zonas, la 2.0 el entrenamiento de LoRA y tres espacios de trabajo, y la 2.1 el Studio y 333 correcciones.',
           },
           {
             q: '¿Hay una demostración en vivo?',
-            a: 'Sí, el sitio enlaza una [demostración en vivo](https://demo.pixlstash.dev/).',
+            a: 'Sí, la [página de funciones](https://pixlstash.dev/features.html) enlaza una demo alojada. No subas fotos privadas a una demo compartida.',
+          },
+          {
+            q: '¿Puede PixlStash buscar texto dentro de las imágenes?',
+            a: 'Sí, según el desarrollador: Florence-2 lee documentos, recibos y capturas en segundo plano y la búsqueda encuentra ese texto.',
+          },
+          {
+            q: '¿Es PixlStash una alternativa a Immich?',
+            a: 'Solo en parte. Según el desarrollador, Immich encaja como servidor de fotos doméstico con copia del móvil, mientras que PixlStash se centra en etiquetado, puntuación, conjuntos de datos y ComfyUI.',
+          },
+          {
+            q: '¿Puedo usar PixlStash en trabajos comerciales?',
+            a: 'El código es abierto, pero el README indica que los pesos de reconocimiento facial predeterminados son solo para investigación no comercial. Cambia al paquete AuraFace y revisa la licencia de cada modelo que uses. AuraFace sigue usando el detector facial SCRFD-10G, así que revisa también las condiciones de InsightFace.',
           },
         ],
       },
@@ -2094,8 +2313,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Veredicto',
         content: [
-          'PixlStash es una opción prometedora para creadores que necesitan domar una gran biblioteca de imágenes con IA local: se instala como una app normal, lee las carpetas existentes en el sitio y mantiene sus modelos en tu equipo.',
-          'Las salvedades son la madurez y la transparencia: no hay lista de formatos de archivo ni cifras de escala, el sitio no cita ninguna licencia y el repositorio tiene 89 estrellas en GitHub. Pruébalo primero con una copia de una carpeta antes de apuntarlo a un archivo irremplazable, y haz una copia de seguridad antes.',
+          'PixlStash es una opción prometedora para creadores que necesitan domar una gran biblioteca de imágenes con IA local: se instala como una app normal, lee las carpetas donde están y, desde la 2.0, también entrena LoRA a partir de esa biblioteca.',
+          'Las reservas son la madurez y el ritmo: no hay lista de formatos ni cifras de escala, y ha cambiado mucho en pocas semanas. Pruébalo con una copia de una carpeta antes de apuntarlo a un archivo irreemplazable, haz copia de seguridad y revisa la licencia del modelo facial si hay dinero de por medio.',
         ],
       },
       sources: {
@@ -2106,9 +2325,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Página de instalación de PixlStash](https://pixlstash.dev/install.html) — instaladores, Docker, pip, requisitos del sistema.',
           '[Página de funciones de PixlStash](https://pixlstash.dev/features.html) — importación, etiquetado, búsqueda, duplicados, compartir, ComfyUI.',
           '[Página de IA de PixlStash](https://pixlstash.dev/ai.html) — modelos, hardware y descargas.',
-          '[Novedades de PixlStash](https://pixlstash.dev/whatsnew.html) — cambios de la versión 1.11 e historial de versiones.',
+          '[Novedades de PixlStash](https://pixlstash.dev/whatsnew.html) — cambios de la versión 2.1 e historial de versiones.',
           '[Política de privacidad de PixlStash](https://pixlstash.dev/privacy.html) — tratamiento de datos, comprobación de actualizaciones e ID de instalación.',
-          '[PixlStash en GitHub](https://github.com/pikselkroken/pixlstash) — licencia GPL-3.0, archivos de versión y número de estrellas.',
+          '[PixlStash en GitHub](https://github.com/pikselkroken/pixlstash) — licencia, README y número de estrellas.',
+          '[Versiones de PixlStash](https://github.com/pikselkroken/pixlstash/releases) — versión 2.1.0, archivos de descarga y notas.',
+          '[Política de privacidad en el repositorio](https://github.com/pikselkroken/pixlstash/blob/main/PRIVACY.md) — copia más reciente del 28 de octubre de 2026.',
         ],
       },
       relatedReading: {
@@ -2119,6 +2340,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Reseña de Ollama Vision Models](/es/power-local-llm/ollama-vision-models-review) — ejecutar modelos de visión en local para descripciones y explicaciones.',
           '[Reseña de LLaVA](/es/power-local-llm/llava-review) — un modelo abierto de visión y lenguaje para entender imágenes.',
           '[Reseña de Karakeep](/es/power-local-llm/karakeep-review) — etiquetado y búsqueda con IA autoalojados para marcadores y notas.',
+          '[Reseña de Immich](/es/power-local-llm/immich-review) — biblioteca autoalojada de fotos y vídeos con copia del móvil.',
           '[El directorio completo de software de LLM locales](/es/directory) — un directorio más amplio de herramientas de IA local para todas las plataformas.',
         ],
       },
@@ -2128,8 +2350,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-17',
-    dateModified: '2026-10-17',
-    next_refresh_due: '2027-04-17',
+    dateModified: '2026-12-18',
+    next_refresh_due: '2027-06-18',
     theme: 'Image & Video Generation',
     heroImage: '/images/pixlstash-review-hero-pt.webp',
     title: 'Análise do PixlStash: gerenciador de biblioteca de imagens auto-hospedado com marcação por IA local',
@@ -2142,7 +2364,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Análise do PixlStash: um app gratuito de desktop e servidor sob GPL-3.0 que marca, legenda e pesquisa bibliotecas de imagens com modelos de IA locais. Instalação, privacidade, limites e alternativas.',
     audience:
       'Criadores e usuários de imagens geradas por IA com grandes bibliotecas que querem marcação, busca e limpeza de duplicatas locais — cobre instalação, recursos, modelos, privacidade, limites e alternativas.',
-    readTime: '9 min de leitura',
+    readTime: '11 min de leitura',
     educationalLevel: 'Intermediate',
     affiliateDisclosure: false,
     primaryTerm: 'Análise do PixlStash',
@@ -2158,7 +2380,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_hardware_mentioned: ['NVIDIA CUDA', 'AMD ROCm', 'Apple silicon', 'CPU'],
     leadAnswerBlock:
-      '**O PixlStash é um gerenciador gratuito de biblioteca de imagens sob GPL-3.0 que roda como app de desktop ou como servidor sem interface e usa modelos de IA locais para marcar, legendar, pontuar e pesquisar suas imagens.** Segundo o site, nenhum modelo envia nada para uma API e não é preciso conta. Esta análise cobre a versão 1.11.5 e se baseia no site público, na política de privacidade e no repositório, não em testes práticos.',
+      '**O PixlStash é um gerenciador gratuito de biblioteca de imagens, sob licença GPL, para Windows, macOS e Linux, que marca, descreve e busca fotos com modelos de IA local.** A versão 2.1.0 adiciona um estúdio de geração via ComfyUI. Análise baseada no site e no repositório, sem testes práticos.',
     quickAnswerTop: {
       pt: {
         question: 'Vale a pena experimentar o PixlStash para organizar uma grande biblioteca de imagens com IA local?',
@@ -2167,11 +2389,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           'Instaladores de desktop para Windows, macOS e Linux, além de um instalador de servidor para Windows, Docker e pip.',
           'Quatro marcadores (PixlStash Tagger, WD14, Florence-2, JoyCaption), selecionáveis a cada solicitação.',
-          'Busca semântica, busca facial, fila de duplicatas e uma pontuação de qualidade calibrada.',
+          'Busca semântica e facial, busca de texto em imagens, fila de duplicatas, treino de LoRA e, novidade da 2.1, um Studio que gera pessoas, roupas, locais e objetos pelo ComfyUI.',
           'Integração com o ComfyUI nos dois sentidos e a linha de comando pixlstash-cli.',
           'A verificação de atualizações e a telemetria de instalação vêm desativadas por padrão, segundo a política de privacidade.',
         ],
-        updatedDate: '2026-10-17',
+        updatedDate: '2026-12-18',
       },
     },
     toc: [
@@ -2208,11 +2430,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Versão analisada: 1.11.5, lançada em 8 de outubro de 2026; o próprio repositório foi atualizado pela última vez em 17 de outubro de 2026, portanto nenhum aviso de projeto abandonado se aplica.',
+          'Versão analisada: 2.1.0, lançada em 17 de dezembro de 2026; o repositório foi atualizado pela última vez em 18 de dezembro de 2026, então não se aplica aviso de projeto abandonado.',
           'Licença e preço: GPL-3.0 segundo o repositório do GitHub; o site não lista preços.',
           'Plataformas: Windows x64, macOS apenas com Apple Silicon e Linux x86_64 como apps de desktop.',
-          'Recursos de destaque: busca semântica e facial, fila de revisão de tags, fila de duplicatas, nós do ComfyUI.',
-          'Maturidade: um projeto jovem que não publica lista de formatos de arquivo nem limites de tamanho de biblioteca.',
+          'Destaques: busca semântica e facial, texto em imagens, fila de revisão de marcações, fila de duplicatas, integração com ComfyUI e treino de LoRA.',
+          'Maturidade: um projeto jovem, com repositório de outubro de 2025, que não publica lista de formatos de arquivo nem limites de tamanho de biblioteca.',
         ],
       },
       getItPixlstash: {
@@ -2223,17 +2445,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['Plataforma', 'Download'],
         rows: [
-          { 'Plataforma': 'App de desktop para Windows', 'Download': '[PixlStash-desktop-1.11.5-win-x64.exe](https://github.com/pikselkroken/pixlstash/releases/latest)' },
-          { 'Plataforma': 'App de desktop para macOS', 'Download': '[PixlStash-desktop-1.11.5-mac-arm64.dmg](https://github.com/pikselkroken/pixlstash/releases/latest)' },
+          { 'Plataforma': 'App de desktop para Windows', 'Download': '[PixlStash-desktop-2.1.0-win-x64.exe](https://github.com/pikselkroken/pixlstash/releases/latest)' },
+          { 'Plataforma': 'App de desktop para macOS', 'Download': '[PixlStash-desktop-2.1.0-mac-arm64.dmg](https://github.com/pikselkroken/pixlstash/releases/latest)' },
           { 'Plataforma': 'App de desktop para Linux', 'Download': '[AppImage ou .deb](https://github.com/pikselkroken/pixlstash/releases/latest)' },
-          { 'Plataforma': 'Instalador de servidor para Windows', 'Download': '[pixlstash-server-1.11.5-windows-x64.exe](https://github.com/pikselkroken/pixlstash/releases/latest)' },
+          { 'Plataforma': 'Instalador de servidor para Windows', 'Download': '[pixlstash-server-2.1.0-windows-x64.exe](https://github.com/pikselkroken/pixlstash/releases/latest)' },
           { 'Plataforma': 'Docker', 'Download': '[ghcr.io/pikselkroken/pixlstash:latest](https://pixlstash.dev/install.html)' },
-          { 'Plataforma': 'pip (Python 3.10+)', 'Download': '[pip install pixlstash](https://pixlstash.dev/install.html)' },
+          { 'Plataforma': 'pip (Python 3.11+)', 'Download': '[pip install pixlstash](https://pixlstash.dev/install.html)' },
           { 'Plataforma': 'Site', 'Download': '[pixlstash.dev](https://pixlstash.dev/)' },
           { 'Plataforma': 'Política de privacidade', 'Download': '[Política de privacidade do PixlStash](https://pixlstash.dev/privacy.html)' },
           { 'Plataforma': 'Código-fonte', 'Download': '[github.com/pikselkroken/pixlstash](https://github.com/pikselkroken/pixlstash)' },
         ],
-        note: 'O app para macOS não roda em Macs com Intel. No Linux, o AppImage pode precisar do libfuse2 em distribuições mais novas. O instalador do Windows é assinado, mas o SmartScreen ainda pode avisar na primeira execução; a página de instalação explica como confirmar o editor.',
+        note: 'Os downloads para desktop têm cerca de 400 a 690 MB, segundo as notas de versão. O app de macOS não roda em Macs Intel; segundo o desenvolvedor, pip ou Docker funcionam neles. No Linux, o AppImage pode precisar de libfuse2 em distribuições recentes. O instalador do Windows é assinado, mas o SmartScreen ainda pode alertar na primeira execução; a página de instalação explica como confirmar o editor.',
       },
       atAGlance: {
         id: 'at-a-glance',
@@ -2242,11 +2464,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'Atributo': 'Plataforma', 'PixlStash': 'Windows, macOS, Linux' },
           { 'Atributo': 'Preço', 'PixlStash': 'Grátis (sem preço listado)' },
-          { 'Atributo': 'Licença', 'PixlStash': 'GPL-3.0 (segundo o GitHub)' },
+          { 'Atributo': 'Licença', 'PixlStash': 'Backend GPL-3.0, interface MIT (segundo o site)' },
           { 'Atributo': 'Execução', 'PixlStash': 'Local; modelos baixados na primeira execução' },
-          { 'Atributo': 'Lê texto em imagens (OCR)', 'PixlStash': 'Não informado no site' },
+          { 'Atributo': 'Lê texto em imagens (OCR)', 'PixlStash': 'Sim, com Florence-2 (segundo o site)' },
           { 'Atributo': 'Várias imagens por prompt', 'PixlStash': 'Não informado no site' },
-          { 'Atributo': 'API local', 'PixlStash': 'API REST; endpoints não documentados' },
+          { 'Atributo': 'API local', 'PixlStash': 'API REST e servidor MCP para agentes de IA' },
         ],
         note: 'Os atributos seguem a comparação de visão usada no diretório de software de LLM local. Uma informação ausente no site significa «desconhecido», não «sem suporte».',
       },
@@ -2254,9 +2476,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'what-is-pixlstash',
         title: 'O que é o PixlStash',
         content: [
-          '**O PixlStash é um gerenciador de biblioteca de imagens, não um app de chat nem um gerador de imagens.** O repositório o descreve como uma ferramenta para encontrar coisas em «uma biblioteca de imagens que saiu do controle»: ele importa e marca imagens automaticamente, pesquisa por conteúdo ou rosto e fornece dados a outras ferramentas, como o ComfyUI, por meio de uma API REST.',
-          'A versão 1.11 lê as pastas que você já tem e cria projetos, pessoas e conjuntos a partir dos nomes delas, sem copiar, mover nem renomear nada. Você pode executá-lo como app de desktop ou sem interface em um servidor, com uma interface no navegador.',
-          'Esta análise se baseia no site, em suas páginas de instalação, recursos, IA e privacidade, e no repositório do GitHub. Não houve testes práticos, portanto velocidade, precisão da marcação e estabilidade não são avaliadas aqui.',
+          '**O PixlStash é um gerenciador de biblioteca de imagens que também pode gerar imagens pelo ComfyUI; não é um app de chat.** O README do repositório o descreve como uma biblioteca de imagens para fotógrafos e criadores, que busca, marca, pontua e organiza grandes coleções.',
+          'Ele pode ler as pastas que você já tem e criar projetos, pessoas e conjuntos a partir dos nomes, sem copiar, mover nem renomear nada. Dá para usá-lo como app de desktop ou como servidor sem interface, acessado pelo navegador.',
+          'Esta análise se baseia no site, nas páginas de instalação, recursos, IA, privacidade e novidades, e no repositório do GitHub. Não houve testes práticos; portanto, velocidade, precisão da marcação e estabilidade não são avaliadas aqui.',
         ],
       },
       howToGetStarted: {
@@ -2272,7 +2494,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Deixe a primeira execução baixar um backend',
-            whyItMatters: 'O app detecta seu hardware e baixa uma única vez um backend adequado de NVIDIA, AMD experimental ou CPU; a página de instalação estima de algumas centenas de MB a alguns GB.',
+            whyItMatters: 'O app detecta seu hardware e baixa uma única vez um backend NVIDIA, AMD experimental ou CPU; a página de instalação estima de algumas centenas de MB a alguns GB. Placas NVIDIA exigem o driver 580 ou mais recente.',
           },
           {
             title: 'Adicione uma biblioteca nas configurações',
@@ -2280,7 +2502,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Faça backup antes de atualizar',
-            whyItMatters: 'As notas da versão 1.11 dizem que ela adiciona colunas ao banco de dados; copie a pasta da biblioteca com o PixlStash fechado.',
+            whyItMatters: 'A versão 2.1 atualiza o banco de dados da biblioteca ao abri-la. Segundo as notas, Configurações › Bibliotecas permite voltar à 2.0.4, removendo o que foi criado com os recursos novos. Copie a pasta da biblioteca com o PixlStash parado antes de atualizar.',
           },
         ],
       },
@@ -2288,34 +2510,39 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'features',
         title: 'Recursos',
         content: [
-          '**A ideia central é revisar e pesquisar uma biblioteca grande com rapidez.** Tudo o que segue vem da página de recursos.',
+          '**A ideia central é revisar, buscar e reaproveitar rapidamente uma biblioteca grande.** Tudo a seguir vem da página de recursos, do README e das notas de versão.',
         ],
         items: [
           '**Importação no local.** As pastas existentes viram projetos, conjuntos e pessoas; as importações rodam em segundo plano e continuam se forem interrompidas.',
-          '**Marcação e legendas.** Quatro marcadores (PixlStash Tagger, WD14, Florence-2, JoyCaption) são escolhidos a cada solicitação, e uma fila de revisão ordena as tags em que os modelos mais provavelmente erraram.',
+          '**Marcações e legendas.** Quatro marcadores (PixlStash Tagger, WD14, Florence-2, JoyCaption) são escolhidos a cada pedido, uma fila de revisão ordena as marcações mais duvidosas e os objetos detectados podem ser exportados em JSON COCO ou Ideogram.',
           '**Busca.** Descreva uma imagem com palavras, encontre imagens visualmente semelhantes ou pesquise com um rosto enviado; operações de conjuntos combinam personagens e conjuntos.',
           '**Pontuação.** Uma pontuação inteligente ordena grandes conjuntos pelo que vale revisar e aplica penalidade para anatomia deformada e defeitos de renderização.',
           '**Duplicatas.** Uma fila compara candidatas, as agrupa e envia as cópias extras a uma lixeira que restaura imagens excluídas.',
           '**Compartilhamento e segurança.** Links somente leitura com tokens revogáveis, desfazer e refazer, e instantâneos de metadados diários, semanais e mensais.',
           '**Integrações.** Fluxos do ComfyUI nos dois sentidos, plugins Python personalizados e a linha de comando pixlstash-cli para backups.',
+          '**Texto nas imagens.** Documentos, recibos e capturas de tela são lidos em segundo plano, e a busca encontra o texto.',
+          '**Fluxos e receitas.** Os fluxos do ComfyUI viram uma biblioteca de cartões, cada imagem guarda prompt, modelos, ajustes e seed, e uma ferramenta de pintura na aba de edição redesenha só a área marcada.',
+          '**Treino de LoRA.** Treine um LoRA a partir de uma pessoa ou de um conjunto de imagens com sua própria instalação do AI-toolkit e sua GPU.',
+          '**Studio (novo na 2.1).** Gera pelo ComfyUI pessoas, locais, objetos e roupas de vários ângulos; combiná-los em cenas ainda é prévia.',
         ],
       },
       modelsHardware: {
         id: 'models-hardware',
         title: 'Modelos de IA e hardware',
         content: [
-          '**Todos os modelos rodam no seu computador, e os pesos são baixados na primeira execução.** A página de IA cita o OpenCLIP ViT-B-32 para a busca semântica, o InsightFace SCRFD-10G com o pacote buffalo_l para rostos e o Florence-2 para legendas e segmentação.',
-          'Os marcadores padrão são o PixlStash Tagger, descrito como um finetune do wd-convnext-tagger-v3, além de WD14 e JoyCaption. O Moondream2 é instalado como plugin pelo pixlstash-cli.',
-          'O app de desktop inclui um runtime de CPU, então todos os modelos funcionam offline desde a primeira execução. A aceleração NVIDIA CUDA é um download opcional, o suporte a AMD ROCm é experimental e existe só no app de desktop, e o site não publica requisito de RAM nem de VRAM.',
+          '**Os modelos de marcação e busca rodam na sua máquina, e os pesos são baixados na primeira execução.** A página de IA cita OpenCLIP ViT-B-32 para busca semântica, InsightFace SCRFD-10G com o pacote buffalo_l para rostos e Florence-2 para legendas, segmentação e leitura de texto.',
+          'As opções são o PixlStash Tagger, descrito como um fine-tuning do wd-convnext-tagger-v3, além de WD14, Florence-2 e JoyCaption. O Moondream2 é instalado como plugin pelo pixlstash-cli.',
+          'O app de desktop inclui um ambiente de CPU. A página de IA diz que os modelos funcionam offline desde a primeira execução, mas o README informa que os pesos são baixados nesse primeiro início, então tenha acesso à internet. O treino de LoRA precisa de GPU. A aceleração NVIDIA CUDA é um download opcional, Macs com Apple Silicon usam a própria GPU, o suporte a AMD ROCm é experimental e o site não publica requisitos de RAM ou VRAM.',
+          'As imagens do Studio e os fluxos precisam de um ComfyUI, na mesma máquina ou em outra. O fluxo de texto para imagem MiniMax H3 Image incluído carrega arquivos de modelo locais. Fluxos que você adicionar podem usar qualquer nó do ComfyUI, inclusive nós pagos na nuvem, que ficam fora da descrição “somente local”.',
         ],
       },
       privacy: {
         id: 'privacy',
         title: 'Privacidade, licença e custo',
         content: [
-          '**Segundo a política de privacidade (atualizada em 3 de agosto de 2026), sua biblioteca nunca chega ao desenvolvedor.** Ela afirma que não há conta, sincronização na nuvem nem servidor central, e que o compartilhamento é opcional e revogável. A verificação de atualizações e um ID de instalação anônimo vêm ambos desativados por padrão; se ativados, enviam uma versão, um tipo de instalação ou um ID aleatório, nunca o conteúdo da biblioteca.',
+          '**Segundo a política de privacidade, sua biblioteca nunca chega ao desenvolvedor.** Ela afirma que não há conta, sincronização na nuvem nem servidor central, e que a verificação de atualizações e o ID anônimo de instalação ficam desligados até você ativá-los. Se ativados, enviam dados de versão e instalação ou um ID aleatório, nunca o conteúdo da biblioteca. Nada é compartilhado por padrão, e os compartilhamentos podem ser revogados. A [versão do site](https://pixlstash.dev/privacy.html) é de 3 de agosto de 2026; a [versão mais nova do repositório](https://github.com/pikselkroken/pixlstash/blob/main/PRIVACY.md), de 28 de outubro de 2026, descreve também uma consulta opcional ao Civitai que envia a impressão SHA-256 dos arquivos de modelo que você escolher.',
           'Os pesos dos modelos vêm de serviços como o Hugging Face e, nos complementos de GPU, do PyPI e do índice do PyTorch, por isso a primeira execução precisa de acesso à internet. A página de IA também menciona um legendador para APIs de visão compatíveis com a OpenAI; qualquer endpoint remoto que você configurar fica fora da afirmação «somente local».',
-          'O agrupamento de rostos cria embeddings faciais das pessoas nas suas imagens. Segundo o site, eles ficam no seu computador, mas saber se isso é permitido para imagens de outras pessoas ou para uso comercial é responsabilidade sua; o site oferece o pacote AuraFace para uso comercial e não dá termos de licença para os demais modelos. O código está sob GPL-3.0 segundo o GitHub, enquanto o site apenas o chama de código aberto. Esta análise não inspecionou o tráfego de rede, portanto essas afirmações são as do desenvolvedor.',
+          'O agrupamento de rostos cria representações faciais das pessoas nas suas fotos. Segundo o desenvolvedor, elas ficam na sua máquina, mas cabe a você avaliar se isso é permitido com fotos de outras pessoas. Isto não é aconselhamento jurídico. O README informa que os pesos de reconhecimento buffalo_l padrão são licenciados apenas para pesquisa não comercial e oferece o pacote AuraFace, sob Apache 2.0, para uso comercial. O AuraFace usa o mesmo detector de rostos SCRFD-10G; verifique também os termos da InsightFace para ele. O site declara MIT para a interface e GPLv3 para o backend; o GitHub mostra GPL-3.0. Esta análise não inspecionou o tráfego de rede.',
         ],
       },
       tradeOffs: {
@@ -2347,7 +2574,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'Vantagem': 'Código aberto',
             'O que significa no uso real': 'Código GPL-3.0 que você pode inspecionar.',
-            'Limitação / ressalva': 'Projeto jovem com poucas estrelas; o site não cita licença.',
+            'Limitação / ressalva': `Projeto jovem, ${st.pt('pixlstash')} estrelas no GitHub; a licença dos modelos de rosto difere da licença do código.`,
           },
         ],
       },
@@ -2356,7 +2583,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'PixlStash e as alternativas',
         content: [
-          'O diretório não tem outro gerenciador de biblioteca de imagens, então estas ferramentas cobrem só parte da mesma tarefa: modelos de visão que legendam imagens, um app de marcação auto-hospedado e o gerador ao qual o PixlStash se conecta.',
+          'Immich e PhotoPrism, também no diretório, são bibliotecas de fotos auto-hospedadas que se sobrepõem ao PixlStash. As demais linhas cobrem parte da mesma tarefa: modelos de visão que legendam imagens, um app de favoritos e o gerador ao qual o PixlStash se conecta.',
         ],
         columns: ['App', 'Plataformas', 'Preço e licença', 'Papel', 'Diferença principal'],
         rows: [
@@ -2368,6 +2595,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Diferença principal': 'Marcação, busca facial e revisão de duplicatas prontas para uso',
           },
           {
+            'App': '[Immich](/pt/power-local-llm/immich-review)',
+            'Plataformas': 'Servidor (Docker), iOS, Android, web',
+            'Preço e licença': 'Grátis, AGPL-3.0',
+            'Papel': 'Fotos e vídeos',
+            'Diferença principal': 'Apps de backup do celular, que o PixlStash não tem',
+          },
+          {
+            'App': '[PhotoPrism](/pt/power-local-llm/photoprism-review)',
+            'Plataformas': 'Servidor (Docker), navegador',
+            'Preço e licença': 'Community grátis, planos pagos, AGPL-3.0',
+            'Papel': 'Biblioteca de fotos',
+            'Diferença principal': 'Biblioteca web para coleções pessoais',
+          },
+          {
             'App': '[Ollama Vision Models](/pt/power-local-llm/ollama-vision-models-review)',
             'Plataformas': 'Windows, macOS, Linux',
             'Preço e licença': 'Grátis, licença por modelo',
@@ -2377,7 +2618,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'App': '[LLaVA](/pt/power-local-llm/llava-review)',
             'Plataformas': 'Windows, macOS, Linux',
-            'Preço e licença': 'Grátis, Apache 2.0',
+            'Preço e licença': 'Grátis; código Apache 2.0, pesos variam por modelo',
             'Papel': 'Modelo de visão e linguagem',
             'Diferença principal': 'Uma biblioteca de modelos para desenvolvedores, não um app',
           },
@@ -2405,16 +2646,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Criadores de imagens com IA com milhares de resultados.** Marcação, pontuação e revisão de duplicatas miram exatamente essa pilha.',
           '**Usuários do ComfyUI.** A integração nos dois sentidos devolve os resultados já marcados.',
           '**Quem quer buscar fotos sem nuvem.** A busca semântica e facial roda no seu computador.',
+          '**Quem monta conjuntos de dados para LoRA.** Pontuação, filas de revisão, exportação de legendas e treino em um só app.',
         ],
       },
       whoShouldNotUse: {
         id: 'who-should-not-use',
         title: 'Para quem o PixlStash não serve',
         items: [
-          '**Donos de Mac com Intel.** O app para macOS é só para Apple Silicon.',
-          '**Equipes que precisam de acesso multiusuário.** O site não descreve suporte multiusuário.',
+          '**Donos de Mac Intel que querem o app de desktop.** Ele é só para Apple Silicon; pip ou Docker rodam o servidor.',
+          '**Equipes que precisam de várias contas de usuário.** O README descreve uma conta de proprietário e links de compartilhamento somente leitura.',
           '**Quem precisa de escala comprovada.** Não há números de tamanho de biblioteca nem de desempenho.',
-          '**Usuários comerciais que não conferiram as licenças dos modelos.** Só os pacotes de rostos trazem orientação de licença.',
+          '**Usuários comerciais que não verificaram as licenças dos modelos.** Os pesos faciais padrão são apenas para pesquisa não comercial, e outros modelos têm seus próprios termos.',
+          '**Quem quer backup automático do celular.** O PixlStash não tem apps móveis; o README indica o Immich para isso.',
         ],
       },
       faq: {
@@ -2423,7 +2666,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'O PixlStash precisa de uma GPU?',
-            a: 'Não. O app de desktop inclui um runtime de CPU; NVIDIA CUDA e a aceleração AMD experimental são downloads opcionais.',
+            a: 'Não. O app de desktop inclui um ambiente de CPU; NVIDIA CUDA e a aceleração AMD experimental são downloads opcionais. Treinar um LoRA exige GPU.',
           },
           {
             q: 'O PixlStash move ou altera meus arquivos?',
@@ -2431,15 +2674,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Posso rodá-lo em um servidor em vez de em um desktop?',
-            a: 'Sim. Um instalador de servidor para Windows, uma imagem Docker e um pacote pip servem a interface do navegador na porta 9537.',
+            a: 'Sim. Um instalador de servidor para Windows (Python 3.11 ou mais recente), uma imagem Docker e um pacote pip servem a interface web na porta 9537.',
           },
           {
-            q: 'O que são as versões candidatas da 1.12?',
-            a: 'São pré-lançamentos no GitHub. Esta análise cobre a versão estável mais recente, a 1.11.5.',
+            q: 'O que mudou desde a versão 1.11?',
+            a: 'Segundo as notas de versão, a 1.12 e a 1.13 trouxeram uma biblioteca de fluxos do ComfyUI e o retoque por área pintada, a 2.0 o treino de LoRA e três espaços de trabalho, e a 2.1 o Studio e 333 correções.',
           },
           {
             q: 'Existe uma demonstração ao vivo?',
-            a: 'Sim, o site linka uma [demonstração ao vivo](https://demo.pixlstash.dev/).',
+            a: 'Sim, a [página de recursos](https://pixlstash.dev/features.html) traz o link de uma demonstração hospedada. Não envie fotos privadas para uma demonstração compartilhada.',
+          },
+          {
+            q: 'O PixlStash busca texto dentro das imagens?',
+            a: 'Sim, segundo o desenvolvedor: o Florence-2 lê documentos, recibos e capturas de tela em segundo plano, e a busca encontra esse texto.',
+          },
+          {
+            q: 'O PixlStash substitui o Immich?',
+            a: 'Só em parte. Segundo o desenvolvedor, o Immich serve como servidor de fotos doméstico com backup do celular, enquanto o PixlStash foca em marcação, pontuação, conjuntos de dados e ComfyUI.',
+          },
+          {
+            q: 'Posso usar o PixlStash em trabalhos comerciais?',
+            a: 'O código é aberto, mas o README informa que os pesos padrão de reconhecimento facial são apenas para pesquisa não comercial. Mude para o pacote AuraFace e verifique a licença de cada modelo que usar. O AuraFace continua usando o detector de rostos SCRFD-10G; verifique também os termos da InsightFace.',
           },
         ],
       },
@@ -2447,8 +2702,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Veredito',
         content: [
-          'O PixlStash é uma opção promissora para criadores que precisam domar uma grande biblioteca de imagens com IA local: instala-se como um app comum, lê as pastas existentes no local e mantém seus modelos no seu computador.',
-          'As ressalvas são maturidade e transparência: sem lista de formatos de arquivo, sem números de escala, um site que não cita licença e 89 estrelas no GitHub. Experimente primeiro com uma cópia de uma pasta antes de apontá-lo para um acervo insubstituível, e faça backup antes.',
+          'O PixlStash é uma opção promissora para criadores que precisam domar uma grande biblioteca de imagens com IA local: instala como um app comum, lê as pastas onde elas estão e, desde a 2.0, também treina LoRAs a partir dessa biblioteca.',
+          'As ressalvas são maturidade e ritmo: não há lista de formatos nem números de escala, e muita coisa mudou em poucas semanas. Teste com uma cópia de uma pasta antes de apontar para um acervo insubstituível, faça backup antes e verifique a licença do modelo facial se houver uso comercial.',
         ],
       },
       sources: {
@@ -2459,9 +2714,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Página de instalação do PixlStash](https://pixlstash.dev/install.html) — instaladores, Docker, pip, requisitos do sistema.',
           '[Página de recursos do PixlStash](https://pixlstash.dev/features.html) — importação, marcação, busca, duplicatas, compartilhamento, ComfyUI.',
           '[Página de IA do PixlStash](https://pixlstash.dev/ai.html) — modelos, hardware e downloads.',
-          '[Novidades do PixlStash](https://pixlstash.dev/whatsnew.html) — mudanças da versão 1.11 e histórico de versões.',
+          '[Novidades do PixlStash](https://pixlstash.dev/whatsnew.html) — mudanças da versão 2.1 e histórico de versões.',
           '[Política de privacidade do PixlStash](https://pixlstash.dev/privacy.html) — tratamento de dados, verificação de atualizações e ID de instalação.',
-          '[PixlStash no GitHub](https://github.com/pikselkroken/pixlstash) — licença GPL-3.0, arquivos de versão e número de estrelas.',
+          '[PixlStash no GitHub](https://github.com/pikselkroken/pixlstash) — licença, README e número de estrelas.',
+          '[Versões do PixlStash](https://github.com/pikselkroken/pixlstash/releases) — versão 2.1.0, arquivos para download e notas.',
+          '[Política de privacidade no repositório](https://github.com/pikselkroken/pixlstash/blob/main/PRIVACY.md) — versão mais nova, de 28 de outubro de 2026.',
         ],
       },
       relatedReading: {
@@ -2472,6 +2729,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Análise do Ollama Vision Models](/pt/power-local-llm/ollama-vision-models-review) — rodar modelos de visão localmente para legendas e descrições.',
           '[Análise do LLaVA](/pt/power-local-llm/llava-review) — um modelo aberto de visão e linguagem para entender imagens.',
           '[Análise do Karakeep](/pt/power-local-llm/karakeep-review) — marcação e busca com IA auto-hospedadas para favoritos e notas.',
+          '[Análise do Immich](/pt/power-local-llm/immich-review) — biblioteca auto-hospedada de fotos e vídeos com backup do celular.',
           '[O diretório completo de software de LLM local](/pt/directory) — um diretório mais amplo de ferramentas de IA local para todas as plataformas.',
         ],
       },
@@ -2481,21 +2739,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-17',
-    dateModified: '2026-10-17',
-    next_refresh_due: '2027-04-17',
+    dateModified: '2026-12-18',
+    next_refresh_due: '2027-06-18',
     theme: 'Image & Video Generation',
     heroImage: '/images/pixlstash-review-hero-ar.webp',
     title: 'مراجعة PixlStash: مدير مكتبة صور مستضاف ذاتيًا مع وسم بالذكاء الاصطناعي المحلي',
     seoTitle: 'مراجعة PixlStash: مدير مكتبة صور بذكاء اصطناعي محلي',
     intro:
-      'PixlStash مدير مكتبة صور مستضاف ذاتيًا، يضع الوسوم على صورك ويكتب لها أوصافًا ويفهرسها بنماذج ذكاء اصطناعي تعمل على جهازك، ثم يتيح لك البحث عنها بالمحتوى أو بالوجه. تغطي هذه المراجعة ما توثّقه الواجهة الرسمية وصفحة التثبيت وسياسة الخصوصية ومستودع GitHub، وما تتركه دون ذكر، وكيف يقارن بالأدوات الأخرى في الدليل.',
+      'PixlStash مدير مكتبة صور مستضاف ذاتيًا، يضع الوسوم على صورك ويكتب لها أوصافًا ويفهرسها بنماذج ذكاء اصطناعي تعمل على جهازك، ثم يتيح لك البحث عنها بالمحتوى أو بالوجه. تغطي هذه المراجعة ما يوثّقه الموقع الرسمي وصفحة التثبيت وسياسة الخصوصية ومستودع GitHub، وما تتركه دون ذكر، وكيف يقارن بالأدوات الأخرى في الدليل.',
     metaDescription:
       'مراجعة PixlStash: مدير صور مجاني بترخيص GPL-3.0 لأنظمة Windows وmacOS وLinux مع وسم بالذكاء الاصطناعي المحلي وبحث بالوجه وبحث دلالي وتكامل مع ComfyUI.',
     twitterDescription:
       'مراجعة PixlStash: تطبيق مجاني لسطح المكتب والخادم بترخيص GPL-3.0 يضع الوسوم على مكتبات الصور ويصفها ويبحث فيها بنماذج ذكاء اصطناعي محلية. التثبيت والخصوصية والقيود والبدائل.',
     audience:
       'المبدعون ومستخدمو الصور المولّدة بالذكاء الاصطناعي ممن لديهم مكتبات صور كبيرة ويريدون وسمًا وبحثًا وتنظيفًا للتكرارات محليًا — يغطي التثبيت والميزات والنماذج والخصوصية والقيود والبدائل.',
-    readTime: '9 دقائق للقراءة',
+    readTime: '11 دقيقة للقراءة',
     educationalLevel: 'Intermediate',
     affiliateDisclosure: false,
     primaryTerm: 'مراجعة PixlStash',
@@ -2511,7 +2769,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_hardware_mentioned: ['NVIDIA CUDA', 'AMD ROCm', 'Apple silicon', 'CPU'],
     leadAnswerBlock:
-      '**PixlStash مدير مكتبة صور مجاني بترخيص GPL-3.0 يعمل كتطبيق لسطح المكتب أو كخادم دون واجهة، ويستخدم نماذج ذكاء اصطناعي محلية لوسم صورك ووصفها وتقييمها والبحث فيها.** يقول موقعه إن أي نموذج لا يرسل شيئًا إلى واجهة برمجية وإنه لا يحتاج إلى حساب. تتناول هذه المراجعة الإصدار 1.11.5 وتعتمد على الموقع العام وسياسة الخصوصية والمستودع، لا على اختبار عملي.',
+      '**PixlStash مدير مكتبة صور مجاني بترخيص GPL لأنظمة Windows وmacOS وLinux، يوسم الصور ويصفها ويبحث فيها بنماذج ذكاء اصطناعي محلي.** يضيف الإصدار 2.1.0 استوديو توليد عبر ComfyUI. تستند هذه المراجعة إلى الموقع والمستودع، لا إلى اختبار عملي.',
     quickAnswerTop: {
       ar: {
         question: 'هل يستحق PixlStash التجربة لتنظيم مكتبة صور كبيرة بذكاء اصطناعي محلي؟',
@@ -2520,11 +2778,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           'مثبّتات لسطح المكتب على Windows وmacOS وLinux، إضافة إلى مثبّت خادم لنظام Windows وDocker وpip.',
           'أربع أدوات وسم (PixlStash Tagger وWD14 وFlorence-2 وJoyCaption) يمكن اختيارها لكل طلب.',
-          'بحث دلالي وبحث بالوجه وطابور تكرارات ودرجة جودة معايَرة.',
+          'بحث دلالي وبالوجوه، وبحث في النص داخل الصور، وقائمة للمكررات، وتدريب LoRA، والجديد في 2.1 هو Studio الذي يولّد أشخاصًا وملابس وأماكن وأغراضًا عبر ComfyUI.',
           'تكامل ثنائي الاتجاه مع ComfyUI وأداة سطر الأوامر pixlstash-cli.',
           'فحص التحديثات والقياس عن بُعد للتثبيت معطّلان افتراضيًا بحسب سياسة الخصوصية.',
         ],
-        updatedDate: '2026-10-17',
+        updatedDate: '2026-12-18',
       },
     },
     toc: [
@@ -2557,15 +2815,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: 'plain-terms',
-            text: 'تخيّله مديرَ صور مصممًا لمن لديهم أكوامًا ضخمة من الصور المولّدة بالذكاء الاصطناعي أو صور المراجع: يضع عليها وسومًا ويجد التكرارات ويتيح لك البحث بوصف الصورة أو بعرض وجه.',
+            text: 'تخيّله مديرَ صور مصممًا لمن لديهم أكوامٌ ضخمة من الصور المولّدة بالذكاء الاصطناعي أو صور المراجع: يضع عليها وسومًا ويجد التكرارات ويتيح لك البحث بوصف الصورة أو بعرض وجه.',
           },
         ],
         items: [
-          'الإصدار الذي رُوجع: 1.11.5 الصادر في 8 أكتوبر 2026؛ وقد حُدّث المستودع نفسه آخر مرة في 17 أكتوبر 2026، لذا لا ينطبق تحذير المشروع المتوقف.',
+          'الإصدار الذي رُوجع: 2.1.0 الصادر في 17 ديسمبر 2026؛ وقد حُدّث المستودع آخر مرة في 18 ديسمبر 2026، لذا لا ينطبق تحذير المشروع المتوقف.',
           'الترخيص والسعر: GPL-3.0 بحسب مستودع GitHub؛ ولا يعرض الموقع أي أسعار.',
           'المنصات: Windows x64 وmacOS على Apple Silicon فقط وLinux x86_64 كتطبيقات لسطح المكتب.',
-          'أبرز الميزات: البحث الدلالي والبحث بالوجه وطابور مراجعة الوسوم وطابور التكرارات وعُقد ComfyUI.',
-          'النضج: مشروع حديث لا ينشر قائمة بصيغ الملفات المدعومة ولا حدودًا لحجم المكتبة.',
+          'أبرز الميزات: البحث الدلالي وبالوجوه، والبحث في نص الصور، وقائمة مراجعة الوسوم، وقائمة المكررات، وتكامل ComfyUI، وتدريب LoRA.',
+          'النضج: مشروع حديث يعود مستودعه إلى أكتوبر 2025، ولا ينشر قائمة بصيغ الملفات المدعومة ولا حدودًا لحجم المكتبة.',
         ],
       },
       getItPixlstash: {
@@ -2576,17 +2834,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['المنصة', 'التنزيل'],
         rows: [
-          { 'المنصة': 'تطبيق Windows لسطح المكتب', 'التنزيل': '[PixlStash-desktop-1.11.5-win-x64.exe](https://github.com/pikselkroken/pixlstash/releases/latest)' },
-          { 'المنصة': 'تطبيق macOS لسطح المكتب', 'التنزيل': '[PixlStash-desktop-1.11.5-mac-arm64.dmg](https://github.com/pikselkroken/pixlstash/releases/latest)' },
+          { 'المنصة': 'تطبيق Windows لسطح المكتب', 'التنزيل': '[PixlStash-desktop-2.1.0-win-x64.exe](https://github.com/pikselkroken/pixlstash/releases/latest)' },
+          { 'المنصة': 'تطبيق macOS لسطح المكتب', 'التنزيل': '[PixlStash-desktop-2.1.0-mac-arm64.dmg](https://github.com/pikselkroken/pixlstash/releases/latest)' },
           { 'المنصة': 'تطبيق Linux لسطح المكتب', 'التنزيل': '[AppImage أو .deb](https://github.com/pikselkroken/pixlstash/releases/latest)' },
-          { 'المنصة': 'مثبّت الخادم لنظام Windows', 'التنزيل': '[pixlstash-server-1.11.5-windows-x64.exe](https://github.com/pikselkroken/pixlstash/releases/latest)' },
+          { 'المنصة': 'مثبّت الخادم لنظام Windows', 'التنزيل': '[pixlstash-server-2.1.0-windows-x64.exe](https://github.com/pikselkroken/pixlstash/releases/latest)' },
           { 'المنصة': 'Docker', 'التنزيل': '[ghcr.io/pikselkroken/pixlstash:latest](https://pixlstash.dev/install.html)' },
-          { 'المنصة': 'pip (Python 3.10+)', 'التنزيل': '[pip install pixlstash](https://pixlstash.dev/install.html)' },
+          { 'المنصة': 'pip (Python 3.11+)', 'التنزيل': '[pip install pixlstash](https://pixlstash.dev/install.html)' },
           { 'المنصة': 'الموقع الرسمي', 'التنزيل': '[pixlstash.dev](https://pixlstash.dev/)' },
           { 'المنصة': 'سياسة الخصوصية', 'التنزيل': '[سياسة خصوصية PixlStash](https://pixlstash.dev/privacy.html)' },
           { 'المنصة': 'الشيفرة المصدرية', 'التنزيل': '[github.com/pikselkroken/pixlstash](https://github.com/pikselkroken/pixlstash)' },
         ],
-        note: 'لا يعمل تطبيق macOS على أجهزة Mac ذات معالج Intel. وفي Linux قد يحتاج AppImage إلى libfuse2 في التوزيعات الأحدث. مثبّت Windows موقَّع، ومع ذلك قد يحذّر SmartScreen عند التشغيل الأول؛ وتشرح صفحة التثبيت كيفية التحقق من الناشر.',
+        note: 'بحسب ملاحظات الإصدار، يبلغ حجم تنزيلات سطح المكتب نحو 400 إلى 690 MB. لا يعمل تطبيق macOS على أجهزة Intel Mac؛ ويقول المطوّر إن pip أو Docker يعملان عليها. قد يحتاج ملف AppImage إلى libfuse2 في توزيعات Linux الحديثة. مثبّت Windows موقّع، ومع ذلك قد يحذّر SmartScreen عند التشغيل الأول؛ وتشرح صفحة التثبيت كيفية التحقق من الناشر.',
       },
       atAGlance: {
         id: 'at-a-glance',
@@ -2595,11 +2853,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'الخاصية': 'المنصة', 'PixlStash': 'Windows وmacOS وLinux' },
           { 'الخاصية': 'السعر', 'PixlStash': 'مجاني (لا سعر معلن)' },
-          { 'الخاصية': 'الترخيص', 'PixlStash': 'GPL-3.0 (بحسب GitHub)' },
+          { 'الخاصية': 'الترخيص', 'PixlStash': 'الخلفية GPL-3.0 والواجهة MIT (بحسب الموقع)' },
           { 'الخاصية': 'التشغيل', 'PixlStash': 'محلي؛ تُنزَّل النماذج عند التشغيل الأول' },
-          { 'الخاصية': 'قراءة النص في الصور (OCR)', 'PixlStash': 'غير مذكور في الموقع' },
+          { 'الخاصية': 'قراءة النص في الصور (OCR)', 'PixlStash': 'نعم، عبر Florence-2 (بحسب الموقع)' },
           { 'الخاصية': 'عدة صور في الطلب الواحد', 'PixlStash': 'غير مذكور في الموقع' },
-          { 'الخاصية': 'واجهة API محلية', 'PixlStash': 'REST API؛ نقاط الوصول غير موثقة' },
+          { 'الخاصية': 'واجهة API محلية', 'PixlStash': 'واجهة REST وخادم MCP لوكلاء الذكاء الاصطناعي' },
         ],
         note: 'تتبع الخصائص مقارنة الرؤية الحاسوبية المستخدمة في دليل برمجيات LLM المحلية. غياب الذكر في الموقع يعني «غير معروف» لا «غير مدعوم».',
       },
@@ -2607,9 +2865,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'what-is-pixlstash',
         title: 'ما هو PixlStash',
         content: [
-          '**PixlStash مدير مكتبة صور، وليس تطبيق دردشة ولا مولّد صور.** يصفه المستودع بأنه أداة للعثور على الأشياء في «مكتبة صور خرجت عن السيطرة»: يستورد الصور ويضع عليها وسومًا تلقائيًا، ويبحث بالمحتوى أو بالوجه، ويقدّم البيانات إلى أدوات أخرى مثل ComfyUI عبر واجهة REST API.',
-          'يقرأ الإصدار 1.11 المجلدات التي لديك بالفعل وينشئ منها مشاريع وأشخاصًا ومجموعات من أسمائها، دون نسخ أو نقل أو إعادة تسمية أي شيء. يمكنك تشغيله كتطبيق لسطح المكتب أو دون واجهة على خادم مع واجهة في المتصفح.',
-          'تعتمد هذه المراجعة على الموقع وصفحاته للتثبيت والميزات والذكاء الاصطناعي والخصوصية، وعلى مستودع GitHub. لم يُجرَ اختبار عملي، لذا لا تُقيَّم هنا السرعة ودقة الوسم والاستقرار.',
+          '**PixlStash مدير لمكتبة الصور يمكنه أيضًا توليد الصور عبر ComfyUI، وليس تطبيق محادثة.** يصفه ملف README في المستودع بأنه مكتبة صور للمصورين والمبدعين تبحث في المجموعات الكبيرة وتوسمها وتقيّمها وتنظمها.',
+          'يستطيع قراءة المجلدات التي لديك وإنشاء مشاريع وأشخاص ومجموعات من أسمائها دون نسخ أو نقل أو إعادة تسمية أي شيء. ويمكنك تشغيله كتطبيق سطح مكتب أو كخادم دون واجهة يُستخدم عبر المتصفح.',
+          'تستند هذه المراجعة إلى الموقع وصفحات التثبيت والميزات والذكاء الاصطناعي والخصوصية والجديد، وإلى مستودع GitHub. ولم تتضمن اختبارًا عمليًا، لذا لا تُقيَّم هنا السرعة ودقة الوسم والاستقرار.',
         ],
       },
       howToGetStarted: {
@@ -2625,7 +2883,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'دع التشغيل الأول يجلب واجهة خلفية',
-            whyItMatters: 'يكتشف التطبيق عتادك وينزّل مرة واحدة واجهة خلفية مناسبة لـ NVIDIA أو AMD التجريبية أو CPU؛ وتقدّر صفحة التثبيت حجمها بين بضع مئات من MB وبضعة GB.',
+            whyItMatters: 'يكتشف التطبيق عتادك وينزّل مرة واحدة واجهة خلفية مناسبة لـ NVIDIA أو AMD التجريبية أو المعالج؛ وتقدّر صفحة التثبيت حجمها من بضع مئات MB إلى بضعة GB. تحتاج بطاقات NVIDIA إلى التعريف 580 أو أحدث.',
           },
           {
             title: 'أضف مكتبة من الإعدادات',
@@ -2633,7 +2891,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'انسخ احتياطيًا قبل الترقية',
-            whyItMatters: 'تذكر ملاحظات الإصدار 1.11 أنه يضيف أعمدة إلى قاعدة البيانات، فانسخ مجلد المكتبة والتطبيق متوقف.',
+            whyItMatters: 'يحدّث الإصدار 2.1 قاعدة بيانات المكتبة عند فتحها. وتقول ملاحظات الإصدار إنه يمكن من الإعدادات › المكتبات العودة إلى 2.0.4 مع حذف ما أُنشئ بالميزات الجديدة. انسخ مجلد المكتبة والتطبيق متوقف قبل الترقية.',
           },
         ],
       },
@@ -2641,34 +2899,39 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'features',
         title: 'الميزات',
         content: [
-          '**الفكرة الأساسية هي مراجعة مكتبة كبيرة والبحث فيها بسرعة.** كل ما يلي مأخوذ من صفحة الميزات.',
+          '**الفكرة الأساسية هي مراجعة مكتبة كبيرة والبحث فيها وإعادة استخدامها بسرعة.** كل ما يلي مأخوذ من صفحة الميزات وملف README وملاحظات الإصدار.',
         ],
         items: [
           '**الاستيراد في مكانه.** تتحول المجلدات الحالية إلى مشاريع ومجموعات وأشخاص؛ وتعمل الاستيرادات في الخلفية وتُستأنف إذا انقطعت.',
-          '**الوسم والأوصاف.** تُختار أربع أدوات وسم (PixlStash Tagger وWD14 وFlorence-2 وJoyCaption) لكل طلب، ويرتّب طابور المراجعة الوسوم التي يرجَّح أن النماذج أخطأت فيها.',
+          '**الوسوم والأوصاف.** تُختار إحدى أربع أدوات وسم (PixlStash Tagger وWD14 وFlorence-2 وJoyCaption) لكل طلب، وترتّب قائمة المراجعة الوسوم المرجّح خطؤها، ويمكن تصدير الأجسام المكتشفة بصيغة JSON لـ COCO أو Ideogram.',
           '**البحث.** صِف صورة بالكلمات، أو ابحث عن صور مشابهة بصريًا، أو ابحث بوجه مرفوع؛ وتجمع عمليات المجموعات بين الشخصيات والمجموعات.',
           '**التقييم.** ترتّب الدرجة الذكية المجموعات الكبيرة بحسب ما يستحق المراجعة وتخصم نقاطًا عن التشوه التشريحي وعيوب التوليد.',
           '**التكرارات.** يقارن طابور المرشحين ويجمعها في أكوام ويرسل النسخ الزائدة إلى سلة تستعيد الصور المحذوفة.',
           '**المشاركة والأمان.** روابط مشاركة للقراءة فقط برموز قابلة للإلغاء، والتراجع والإعادة، ولقطات بيانات وصفية يومية وأسبوعية وشهرية.',
           '**التكاملات.** سير عمل ثنائي الاتجاه مع ComfyUI، وإضافات Python مخصصة، وأداة سطر الأوامر pixlstash-cli للنسخ الاحتياطي.',
+          '**النص داخل الصور.** تُقرأ المستندات والإيصالات ولقطات الشاشة في الخلفية، ويطابق البحث نصها.',
+          '**سير العمل والوصفات.** تتحول مسارات ComfyUI إلى مكتبة بطاقات، وتحتفظ كل صورة بالموجّه والنماذج والإعدادات والبذرة، وتعيد أداة رسم في تبويب التحرير رسم المنطقة المحددة فقط.',
+          '**تدريب LoRA.** درّب LoRA من شخص أو مجموعة صور باستخدام تثبيت AI-toolkit لديك وبطاقة الرسوميات.',
+          '**Studio (جديد في 2.1).** يولّد عبر ComfyUI أشخاصًا وأماكن وأغراضًا وملابس من عدة زوايا؛ ولا يزال دمجها في مشاهد ميزة تجريبية.',
         ],
       },
       modelsHardware: {
         id: 'models-hardware',
         title: 'نماذج الذكاء الاصطناعي والعتاد',
         content: [
-          '**تعمل جميع النماذج على جهازك، وتُنزَّل الأوزان عند التشغيل الأول.** تذكر صفحة الذكاء الاصطناعي OpenCLIP ViT-B-32 للبحث الدلالي، وInsightFace SCRFD-10G مع حزمة buffalo_l للوجوه، وFlorence-2 للأوصاف والتجزئة.',
-          'أدوات الوسم الافتراضية هي PixlStash Tagger الموصوف بأنه ضبط دقيق لـ wd-convnext-tagger-v3، إضافة إلى WD14 وJoyCaption. ويُثبَّت Moondream2 كإضافة عبر pixlstash-cli.',
-          'يتضمن تطبيق سطح المكتب بيئة تشغيل على CPU، فتعمل جميع النماذج دون اتصال منذ التشغيل الأول. تسريع NVIDIA CUDA تنزيل اختياري، ودعم AMD ROCm تجريبي ومتاح في تطبيق سطح المكتب فقط، ولا ينشر الموقع أي متطلبات لـ RAM أو VRAM.',
+          '**تعمل نماذج الوسم والبحث على جهازك، وتُنزَّل أوزانها عند التشغيل الأول.** تذكر صفحة الذكاء الاصطناعي OpenCLIP ViT-B-32 للبحث الدلالي، وInsightFace SCRFD-10G مع حزمة buffalo_l للوجوه، وFlorence-2 للأوصاف والتجزئة وقراءة النص.',
+          'الخيارات هي PixlStash Tagger، الموصوف بأنه ضبط دقيق لنموذج wd-convnext-tagger-v3، إضافةً إلى WD14 وFlorence-2 وJoyCaption. ويُثبَّت Moondream2 كإضافة عبر pixlstash-cli.',
+          'يتضمن تطبيق سطح المكتب بيئة تشغيل للمعالج. تقول صفحة الذكاء الاصطناعي إن نماذجه تعمل دون اتصال من أول تشغيل، بينما يذكر ملف README أن أوزان النماذج تُنزَّل عند التشغيل الأول، فوفّر اتصالًا بالإنترنت حينها. ويحتاج تدريب LoRA إلى بطاقة رسوميات. تسريع NVIDIA CUDA تنزيل اختياري، وتستخدم أجهزة Apple Silicon بطاقتها، ودعم AMD ROCm تجريبي، ولا ينشر الموقع متطلبات للذاكرة RAM أو VRAM.',
+          'تحتاج صور Studio ومسارات العمل إلى ComfyUI على الجهاز نفسه أو على جهاز آخر. ويحمّل مسار تحويل النص إلى صورة المرفق MiniMax H3 Image ملفات نماذج محلية. أما المسارات التي تضيفها فيمكنها استخدام أي عقدة في ComfyUI، بما فيها العقد السحابية المدفوعة، وهي خارج وصف «محلي فقط».',
         ],
       },
       privacy: {
         id: 'privacy',
         title: 'الخصوصية والترخيص والتكلفة',
         content: [
-          '**بحسب سياسة الخصوصية (آخر تحديث في 3 أغسطس 2026) لا تصل مكتبتك إلى المطوّر أبدًا.** تذكر السياسة أنه لا يوجد حساب ولا مزامنة سحابية ولا خادم مركزي، وأن المشاركة اختيارية وقابلة للإلغاء. فحص التحديثات ومعرّف التثبيت المجهول كلاهما معطّل افتراضيًا؛ وإذا فُعّلا أرسلا إصدارًا أو نوع تثبيت أو معرّفًا عشوائيًا، ولا يرسلان محتوى المكتبة أبدًا.',
+          '**بحسب سياسة الخصوصية لا تصل مكتبتك إلى المطوّر أبدًا.** إذ تذكر أنه لا حساب ولا مزامنة سحابية ولا خادم مركزي، وأن التحقق من التحديثات ومعرّف التثبيت المجهول معطّلان إلى أن تفعّلهما. وإذا فعّلتهما أرسلا بيانات الإصدار والتثبيت أو معرّفًا عشوائيًا، لا محتوى المكتبة أبدًا. ولا يُشارك شيء افتراضيًا، ويمكن إلغاء المشاركات. تحمل [نسخة الموقع](https://pixlstash.dev/privacy.html) تاريخ 3 أغسطس 2026، أما [النسخة الأحدث في المستودع](https://github.com/pikselkroken/pixlstash/blob/main/PRIVACY.md) بتاريخ 28 أكتوبر 2026 فتصف أيضًا استعلامًا اختياريًا من Civitai يرسل بصمة SHA-256 لملفات النماذج التي تختارها.',
           'تأتي أوزان النماذج من خدمات مثل Hugging Face، ومن PyPI وفهرس PyTorch لإضافات وحدة معالجة الرسوم، لذا يحتاج التشغيل الأول إلى اتصال بالإنترنت. وتذكر صفحة الذكاء الاصطناعي أيضًا أداة وصف لواجهات رؤية متوافقة مع OpenAI؛ وأي نقطة وصول بعيدة تهيئها تقع خارج ادعاء «محلي فقط».',
-          'يُنشئ تجميع الوجوه تضمينات وجهية للأشخاص في صورك. يقول الموقع إنها تبقى على جهازك، لكن كون ذلك مسموحًا لصور أشخاص آخرين أو للاستخدام التجاري مسؤوليتك أنت؛ ويقدّم الموقع حزمة AuraFace للاستخدام التجاري ولا يعطي شروط ترخيص للنماذج الأخرى. الشيفرة بترخيص GPL-3.0 بحسب GitHub، بينما يكتفي الموقع بوصف المشروع بأنه مفتوح المصدر. لم تفحص هذه المراجعة حركة الشبكة، لذا فهذه العبارات من كلام المطوّر نفسه.',
+          'ينشئ تجميع الوجوه تمثيلات رقمية لوجوه الأشخاص في صورك. ويقول المطوّر إنها تبقى على جهازك، لكن مشروعية ذلك مع صور الآخرين مسؤوليتك. وهذا ليس استشارة قانونية. يذكر ملف README أن أوزان التعرف الافتراضية buffalo_l مرخّصة للبحث غير التجاري فقط، ويوفر حزمة AuraFace بترخيص Apache 2.0 للاستخدام التجاري. وتستخدم AuraFace كاشف الوجوه SCRFD-10G نفسه، فتحقق من شروط InsightFace الخاصة به أيضًا. يذكر الموقع MIT للواجهة وGPLv3 للخلفية، ويعرض GitHub ترخيص GPL-3.0. لم تفحص هذه المراجعة حركة الشبكة.',
         ],
       },
       tradeOffs: {
@@ -2700,7 +2963,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'الميزة': 'مفتوح المصدر',
             'ما تعنيه في الاستخدام الفعلي': 'شيفرة GPL-3.0 يمكنك فحصها.',
-            'القيد / تنبيه': 'مشروع حديث بنجوم قليلة؛ ولا يذكر الموقع ترخيصًا.',
+            'القيد / تنبيه': `مشروع حديث بعدد ${st.ar('pixlstash')} من نجوم GitHub؛ وترخيص نماذج الوجوه يختلف عن ترخيص الشيفرة.`,
           },
         ],
       },
@@ -2709,7 +2972,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'PixlStash مقابل البدائل',
         content: [
-          'لا يضم الدليل مدير مكتبة صور آخر، لذا فالأدوات التالية تغطي جزءًا فقط من المهمة نفسها: نماذج رؤية تصف الصور، وتطبيق وسم مستضاف ذاتيًا، والمولّد الذي يتصل به PixlStash.',
+          'Immich وPhotoPrism، الواردان أيضًا في الدليل، مكتبتا صور مستضافتان ذاتيًا تتقاطعان مع PixlStash. أما بقية الصفوف فتغطي جزءًا من المهمة نفسها: نماذج رؤية تصف الصور، وتطبيق للإشارات المرجعية، والمولّد الذي يتصل به PixlStash.',
         ],
         columns: ['التطبيق', 'المنصات', 'السعر والترخيص', 'الدور', 'الفرق الأهم'],
         rows: [
@@ -2721,6 +2984,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'الفرق الأهم': 'وسم وبحث بالوجه ومراجعة تكرارات جاهزة',
           },
           {
+            'التطبيق': '[Immich](/ar/power-local-llm/immich-review)',
+            'المنصات': 'خادم (Docker) وiOS وAndroid والويب',
+            'السعر والترخيص': 'مجاني، AGPL-3.0',
+            'الدور': 'مكتبة صور وفيديو',
+            'الفرق الأهم': 'تطبيقات للنسخ الاحتياطي من الهاتف لا يوفرها PixlStash',
+          },
+          {
+            'التطبيق': '[PhotoPrism](/ar/power-local-llm/photoprism-review)',
+            'المنصات': 'خادم (Docker) والمتصفح',
+            'السعر والترخيص': 'نسخة Community مجانية وخطط مدفوعة، AGPL-3.0',
+            'الدور': 'مكتبة صور',
+            'الفرق الأهم': 'مكتبة ويب لمجموعات الصور الشخصية',
+          },
+          {
             'التطبيق': '[Ollama Vision Models](/ar/power-local-llm/ollama-vision-models-review)',
             'المنصات': 'Windows وmacOS وLinux',
             'السعر والترخيص': 'مجاني، ترخيص لكل نموذج',
@@ -2730,7 +3007,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'التطبيق': '[LLaVA](/ar/power-local-llm/llava-review)',
             'المنصات': 'Windows وmacOS وLinux',
-            'السعر والترخيص': 'مجاني، Apache 2.0',
+            'السعر والترخيص': 'مجاني؛ الشيفرة Apache 2.0 وتراخيص الأوزان تختلف',
             'الدور': 'نموذج رؤية ولغة',
             'الفرق الأهم': 'مكتبة نماذج للمطورين، وليس تطبيقًا',
           },
@@ -2758,16 +3035,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**مبدعو الصور بالذكاء الاصطناعي ممن لديهم آلاف المخرجات.** يستهدف الوسم والتقييم ومراجعة التكرارات هذا الكوم تحديدًا.',
           '**مستخدمو ComfyUI.** يعيد التكامل ثنائي الاتجاه النتائج موسومة.',
           '**من يريد بحثًا في الصور دون سحابة.** يعمل البحث الدلالي والبحث بالوجه على جهازك.',
+          '**من يبني مجموعات بيانات لـ LoRA.** التقييم وقوائم المراجعة وتصدير الأوصاف والتدريب في تطبيق واحد.',
         ],
       },
       whoShouldNotUse: {
         id: 'who-should-not-use',
         title: 'لمن لا يناسب PixlStash',
         items: [
-          '**مالكو أجهزة Mac ذات معالج Intel.** تطبيق macOS مخصص لـ Apple Silicon فقط.',
-          '**الفرق التي تحتاج إلى وصول متعدد المستخدمين.** لا يصف الموقع دعم تعدد المستخدمين.',
+          '**مالكو Intel Mac الذين يريدون تطبيق سطح المكتب.** فهو متاح لـ Apple Silicon فقط؛ ويمكن تشغيل الخادم عبر pip أو Docker.',
+          '**الفرق التي تحتاج إلى عدة حسابات مستخدمين.** يصف ملف README حساب مالك وروابط مشاركة للقراءة فقط.',
           '**من يحتاج إلى قابلية توسع مثبتة.** لا تُنشر أرقام لحجم المكتبة أو الأداء.',
-          '**المستخدمون التجاريون الذين لم يراجعوا تراخيص النماذج.** حزم الوجوه وحدها مرفقة بإرشاد للترخيص.',
+          '**المستخدمون التجاريون الذين لم يتحققوا من تراخيص النماذج.** أوزان الوجوه الافتراضية للبحث غير التجاري فقط، ولكل نموذج آخر شروطه.',
+          '**من يريد نسخًا احتياطيًا تلقائيًا من الهاتف.** لا توجد تطبيقات جوال لـ PixlStash، ويحيل ملف README في ذلك إلى Immich.',
         ],
       },
       faq: {
@@ -2776,7 +3055,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'هل يحتاج PixlStash إلى وحدة معالجة رسوم؟',
-            a: 'لا. يتضمن تطبيق سطح المكتب بيئة تشغيل على CPU؛ أما NVIDIA CUDA وتسريع AMD التجريبي فتنزيلان اختياريان.',
+            a: 'لا. يتضمن تطبيق سطح المكتب بيئة تشغيل للمعالج؛ وتسريع NVIDIA CUDA وتسريع AMD التجريبي تنزيلان اختياريان. أما تدريب LoRA فيحتاج إلى بطاقة رسوميات.',
           },
           {
             q: 'هل ينقل PixlStash ملفاتي أو يغيّرها؟',
@@ -2784,15 +3063,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'هل يمكنني تشغيله على خادم بدل سطح المكتب؟',
-            a: 'نعم. يقدّم مثبّت خادم Windows وصورة Docker وحزمة pip واجهة المتصفح على المنفذ 9537.',
+            a: 'نعم. يقدّم مثبّت خادم Windows ‏(Python 3.11 أو أحدث) وصورة Docker وحزمة pip واجهة المتصفح على المنفذ 9537.',
           },
           {
-            q: 'ما هي النسخ المرشحة للإصدار 1.12؟',
-            a: 'هي إصدارات تمهيدية على GitHub. وتغطي هذه المراجعة أحدث إصدار مستقر، وهو 1.11.5.',
+            q: 'ما الذي تغيّر منذ الإصدار 1.11؟',
+            a: 'بحسب ملاحظات الإصدار، أضاف 1.12 و1.13 مكتبة لمسارات ComfyUI وإعادة رسم المناطق المحددة، وأضاف 2.0 تدريب LoRA وثلاث مساحات عمل، وأضاف 2.1 ميزة Studio مع 333 إصلاحًا.',
           },
           {
             q: 'هل يوجد عرض تجريبي مباشر؟',
-            a: 'نعم، يربط الموقع بـ[عرض تجريبي مباشر](https://demo.pixlstash.dev/).',
+            a: 'نعم، تتضمن [صفحة الميزات](https://pixlstash.dev/features.html) رابطًا لعرض تجريبي مستضاف. لا ترفع صورًا خاصة إلى عرض مشترك.',
+          },
+          {
+            q: 'هل يبحث PixlStash في النص داخل الصور؟',
+            a: 'نعم، بحسب المطوّر: يقرأ Florence-2 المستندات والإيصالات ولقطات الشاشة في الخلفية، ويطابق البحث ذلك النص.',
+          },
+          {
+            q: 'هل PixlStash بديل عن Immich؟',
+            a: 'جزئيًا فقط. يرى المطوّر أن Immich مناسب كخادم صور منزلي مع نسخ احتياطي من الهاتف، بينما يركز PixlStash على الوسم والتقييم ومجموعات البيانات وComfyUI.',
+          },
+          {
+            q: 'هل يمكن استخدام PixlStash في أعمال تجارية؟',
+            a: 'الشيفرة مفتوحة المصدر، لكن ملف README يذكر أن أوزان التعرف على الوجوه الافتراضية للبحث غير التجاري فقط. انتقل إلى حزمة AuraFace وتحقق من ترخيص كل نموذج آخر تستخدمه. ولا تزال AuraFace تستخدم كاشف الوجوه SCRFD-10G، فتحقق من شروط InsightFace الخاصة به أيضًا.',
           },
         ],
       },
@@ -2800,8 +3091,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'الخلاصة',
         content: [
-          'PixlStash خيار واعد للمبدعين الذين يحتاجون إلى ترويض مكتبة صور كبيرة بذكاء اصطناعي محلي: يُثبَّت كأي تطبيق عادي، ويقرأ المجلدات الحالية في مكانها، ويُبقي نماذجه على جهازك.',
-          'التحفظات تتعلق بالنضج والشفافية: لا قائمة بصيغ الملفات ولا أرقام لقابلية التوسع، والموقع لا يذكر ترخيصًا، و89 نجمة على GitHub. جرّبه أولًا على نسخة من مجلد قبل توجيهه إلى أرشيف لا يعوَّض، وانسخ احتياطيًا قبل ذلك.',
+          'يبدو PixlStash خيارًا واعدًا للمبدعين الذين يحتاجون إلى ترتيب مكتبة صور كبيرة بذكاء اصطناعي محلي: يُثبَّت كأي تطبيق عادي، ويقرأ المجلدات في مكانها، ويدرّب منذ 2.0 نماذج LoRA من هذه المكتبة أيضًا.',
+          'التحفظات هي النضج وسرعة التغيير: لا قائمة بالصيغ ولا أرقام عن قابلية التوسع، وتغييرات كبيرة خلال أسابيع قليلة. جرّبه على نسخة من مجلد قبل توجيهه إلى أرشيف لا يمكن تعويضه، وخذ نسخة احتياطية أولًا، وتحقق من ترخيص نموذج الوجوه في الاستخدام التجاري.',
         ],
       },
       sources: {
@@ -2812,9 +3103,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[صفحة تثبيت PixlStash](https://pixlstash.dev/install.html) — المثبّتات وDocker وpip ومتطلبات النظام.',
           '[صفحة ميزات PixlStash](https://pixlstash.dev/features.html) — الاستيراد والوسم والبحث والتكرارات والمشاركة وComfyUI.',
           '[صفحة الذكاء الاصطناعي في PixlStash](https://pixlstash.dev/ai.html) — النماذج والعتاد والتنزيلات.',
-          '[جديد PixlStash](https://pixlstash.dev/whatsnew.html) — تغييرات الإصدار 1.11 وسجل الإصدارات.',
+          '[جديد PixlStash](https://pixlstash.dev/whatsnew.html) — تغييرات الإصدار 2.1 وسجل الإصدارات.',
           '[سياسة خصوصية PixlStash](https://pixlstash.dev/privacy.html) — معالجة البيانات وفحص التحديثات ومعرّف التثبيت.',
-          '[PixlStash على GitHub](https://github.com/pikselkroken/pixlstash) — ترخيص GPL-3.0 وملفات الإصدار وعدد النجوم.',
+          '[PixlStash على GitHub](https://github.com/pikselkroken/pixlstash) — الترخيص وملف README وعدد النجوم.',
+          '[إصدارات PixlStash](https://github.com/pikselkroken/pixlstash/releases) — الإصدار 2.1.0 وملفات التنزيل وملاحظات الإصدار.',
+          '[سياسة الخصوصية في المستودع](https://github.com/pikselkroken/pixlstash/blob/main/PRIVACY.md) — النسخة الأحدث بتاريخ 28 أكتوبر 2026.',
         ],
       },
       relatedReading: {
@@ -2825,6 +3118,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[مراجعة Ollama Vision Models](/ar/power-local-llm/ollama-vision-models-review) — تشغيل نماذج الرؤية محليًا لإنشاء الأوصاف والشروحات.',
           '[مراجعة LLaVA](/ar/power-local-llm/llava-review) — نموذج رؤية ولغة مفتوح لفهم الصور.',
           '[مراجعة Karakeep](/ar/power-local-llm/karakeep-review) — وسم وبحث بالذكاء الاصطناعي مستضافان ذاتيًا للإشارات المرجعية والملاحظات.',
+          '[مراجعة Immich](/ar/power-local-llm/immich-review) — مكتبة صور وفيديو مستضافة ذاتيًا مع نسخ احتياطي من الهاتف.',
           '[الدليل الكامل لبرمجيات LLM المحلية](/ar/directory) — دليل أوسع لأدوات الذكاء الاصطناعي المحلية على جميع المنصات.',
         ],
       },
@@ -2834,8 +3128,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-17',
-    dateModified: '2026-10-17',
-    next_refresh_due: '2027-04-17',
+    dateModified: '2026-12-18',
+    next_refresh_due: '2027-06-18',
     theme: 'Image & Video Generation',
     heroImage: '/images/pixlstash-review-hero-ko.webp',
     title: 'PixlStash 리뷰: 로컬 AI로 태깅하는 셀프호스팅 이미지 라이브러리 관리 도구',
@@ -2848,7 +3142,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'PixlStash 리뷰: 로컬 AI 모델로 이미지 라이브러리를 태깅하고 캡션을 생성하며 검색하는 GPL-3.0 무료 데스크톱·서버 앱. 설치 방법, 개인정보, 한계, 대안을 다룹니다.',
     audience:
       '대량의 이미지를 보유하고 로컬에서 태깅, 검색, 중복 정리를 원하는 크리에이터와 AI 이미지 사용자를 위한 글로, 설치, 기능, 모델, 개인정보, 한계, 대안을 다룹니다.',
-    readTime: '9분 읽기',
+    readTime: '11분 읽기',
     educationalLevel: 'Intermediate',
     affiliateDisclosure: false,
     primaryTerm: 'PixlStash 리뷰',
@@ -2864,7 +3158,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_hardware_mentioned: ['NVIDIA CUDA', 'AMD ROCm', 'Apple silicon', 'CPU'],
     leadAnswerBlock:
-      '**PixlStash는 데스크톱 앱 또는 헤드리스 서버로 실행되는 무료 GPL-3.0 이미지 라이브러리 관리 도구로, 로컬 AI 모델을 사용해 이미지를 태깅하고 캡션을 생성하며 점수를 매기고 검색합니다.** 공식 사이트에 따르면 어떤 모델도 API로 데이터를 보내지 않으며 계정도 필요하지 않습니다. 이 리뷰는 버전 1.11.5를 대상으로 하며, 공개된 사이트, 개인정보 처리방침, 저장소를 근거로 했고 직접 사용해 테스트한 것은 아닙니다.',
+      '**PixlStash는 로컬 AI 모델로 이미지를 태깅하고 캡션을 생성하며 검색하는, Windows·macOS·Linux용 무료 GPL 라이선스 이미지 라이브러리 관리 도구입니다.** 2.1.0 버전에는 ComfyUI를 사용하는 생성 스튜디오가 추가되었습니다. 이 리뷰는 공식 사이트와 저장소에 근거하며 실사용 테스트는 하지 않았습니다.',
     quickAnswerTop: {
       ko: {
         question: '대규모 이미지 라이브러리를 로컬 AI로 정리하는 데 PixlStash를 써 볼 만한가요?',
@@ -2873,11 +3167,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           'Windows·macOS·Linux 데스크톱 설치 프로그램과 함께 Windows 서버 설치 프로그램, Docker, pip를 제공합니다.',
           '네 가지 태거(PixlStash Tagger, WD14, Florence-2, JoyCaption)를 요청마다 선택할 수 있습니다.',
-          '시맨틱 검색, 얼굴 검색, 중복 대기열, 보정된 품질 점수를 제공합니다.',
+          '시맨틱 검색, 얼굴 검색, 이미지 속 텍스트 검색, 중복 대기열, LoRA 학습, 그리고 2.1에서 새로 추가된 Studio(ComfyUI로 인물·의상·장소·소품 생성)를 제공합니다.',
           'ComfyUI와의 양방향 연동과 pixlstash-cli 명령줄을 지원합니다.',
           '개인정보 처리방침에 따르면 업데이트 확인과 설치 텔레메트리는 모두 기본값이 꺼짐입니다.',
         ],
-        updatedDate: '2026-10-17',
+        updatedDate: '2026-12-18',
       },
     },
     toc: [
@@ -2914,11 +3208,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          '검토한 버전: 2026년 10월 8일에 공개된 1.11.5. 저장소 자체는 2026년 10월 17일에 마지막으로 업데이트되었으므로 방치된 프로젝트 경고는 해당되지 않습니다.',
+          '검토한 버전: 2026년 12월 17일에 공개된 2.1.0. 저장소는 2026년 12월 18일에 마지막으로 업데이트되었으므로 방치된 프로젝트 경고는 해당되지 않습니다.',
           '라이선스와 가격: GitHub 저장소 기준 GPL-3.0이며, 공식 사이트에는 가격이 표기되어 있지 않습니다.',
           '플랫폼: 데스크톱 앱은 Windows x64, Apple Silicon 전용 macOS, Linux x86_64를 지원합니다.',
-          '주요 기능: 시맨틱 검색과 얼굴 검색, 태그 검토 대기열, 중복 대기열, ComfyUI 노드.',
-          '성숙도: 신생 프로젝트로, 지원 파일 형식 목록도 라이브러리 규모 한도도 공개하지 않습니다.',
+          '주요 기능: 시맨틱·얼굴 검색, 이미지 속 텍스트 검색, 태그 검토 대기열, 중복 대기열, ComfyUI 연동, LoRA 학습.',
+          '성숙도: 저장소가 2025년 10월에 시작된 신생 프로젝트로, 지원 파일 형식 목록과 라이브러리 규모 한도를 공개하지 않습니다.',
         ],
       },
       getItPixlstash: {
@@ -2929,17 +3223,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['플랫폼', '받기'],
         rows: [
-          { '플랫폼': 'Windows 데스크톱 앱', '받기': '[PixlStash-desktop-1.11.5-win-x64.exe](https://github.com/pikselkroken/pixlstash/releases/latest)' },
-          { '플랫폼': 'macOS 데스크톱 앱', '받기': '[PixlStash-desktop-1.11.5-mac-arm64.dmg](https://github.com/pikselkroken/pixlstash/releases/latest)' },
+          { '플랫폼': 'Windows 데스크톱 앱', '받기': '[PixlStash-desktop-2.1.0-win-x64.exe](https://github.com/pikselkroken/pixlstash/releases/latest)' },
+          { '플랫폼': 'macOS 데스크톱 앱', '받기': '[PixlStash-desktop-2.1.0-mac-arm64.dmg](https://github.com/pikselkroken/pixlstash/releases/latest)' },
           { '플랫폼': 'Linux 데스크톱 앱', '받기': '[AppImage 또는 .deb](https://github.com/pikselkroken/pixlstash/releases/latest)' },
-          { '플랫폼': 'Windows 서버 설치 프로그램', '받기': '[pixlstash-server-1.11.5-windows-x64.exe](https://github.com/pikselkroken/pixlstash/releases/latest)' },
+          { '플랫폼': 'Windows 서버 설치 프로그램', '받기': '[pixlstash-server-2.1.0-windows-x64.exe](https://github.com/pikselkroken/pixlstash/releases/latest)' },
           { '플랫폼': 'Docker', '받기': '[ghcr.io/pikselkroken/pixlstash:latest](https://pixlstash.dev/install.html)' },
-          { '플랫폼': 'pip (Python 3.10 이상)', '받기': '[pip install pixlstash](https://pixlstash.dev/install.html)' },
+          { '플랫폼': 'pip (Python 3.11 이상)', '받기': '[pip install pixlstash](https://pixlstash.dev/install.html)' },
           { '플랫폼': '공식 사이트', '받기': '[pixlstash.dev](https://pixlstash.dev/)' },
           { '플랫폼': '개인정보 처리방침', '받기': '[PixlStash 개인정보 처리방침](https://pixlstash.dev/privacy.html)' },
           { '플랫폼': '소스 코드', '받기': '[github.com/pikselkroken/pixlstash](https://github.com/pikselkroken/pixlstash)' },
         ],
-        note: 'macOS 앱은 Intel Mac에서 실행되지 않습니다. Linux에서는 최신 배포판에서 AppImage에 libfuse2가 필요할 수 있습니다. Windows 설치 프로그램은 서명되어 있지만 첫 실행 시 SmartScreen이 경고할 수 있으며, 게시자를 확인하는 방법은 설치 페이지에 설명되어 있습니다.',
+        note: '릴리스 노트에 따르면 데스크톱 다운로드 크기는 약 400~690 MB입니다. macOS 앱은 Intel Mac에서 실행되지 않으며, 개발자는 pip나 Docker를 사용할 수 있다고 안내합니다. 최신 Linux 배포판에서는 AppImage에 libfuse2가 필요할 수 있습니다. Windows 설치 프로그램은 서명되어 있지만 첫 실행 시 SmartScreen이 경고할 수 있으며, 게시자 확인 방법은 설치 페이지에 설명되어 있습니다.',
       },
       atAGlance: {
         id: 'at-a-glance',
@@ -2948,11 +3242,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { '항목': '플랫폼', 'PixlStash': 'Windows, macOS, Linux' },
           { '항목': '가격', 'PixlStash': '무료 (가격 표기 없음)' },
-          { '항목': '라이선스', 'PixlStash': 'GPL-3.0 (GitHub 기준)' },
+          { '항목': '라이선스', 'PixlStash': '백엔드 GPL-3.0, 프런트엔드 MIT (공식 사이트 기준)' },
           { '항목': '실행 위치', 'PixlStash': '로컬. 모델은 첫 실행 시 다운로드' },
-          { '항목': '이미지 속 글자 인식(OCR)', 'PixlStash': '사이트에 명시 없음' },
+          { '항목': '이미지 속 글자 인식(OCR)', 'PixlStash': '지원, Florence-2 사용 (공식 사이트 기준)' },
           { '항목': '프롬프트당 여러 이미지', 'PixlStash': '사이트에 명시 없음' },
-          { '항목': '로컬 API', 'PixlStash': 'REST API. 엔드포인트 문서는 없음' },
+          { '항목': '로컬 API', 'PixlStash': 'REST API와 AI 에이전트용 MCP 서버' },
         ],
         note: '이 항목은 로컬 LLM 소프트웨어 디렉터리에서 쓰는 비전 비교를 따릅니다. 사이트에 언급이 없다는 것은 “알 수 없음”이지 “지원하지 않음”이 아닙니다.',
       },
@@ -2960,9 +3254,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'what-is-pixlstash',
         title: 'PixlStash란',
         content: [
-          '**PixlStash는 이미지 라이브러리 관리 도구이며 채팅 앱도, 이미지 생성기도 아닙니다.** 저장소는 이를 “감당할 수 없게 불어난 이미지 라이브러리”에서 원하는 것을 찾도록 돕는 도구로 설명합니다. 이미지를 자동으로 가져와 태깅하고, 내용이나 얼굴로 검색하며, REST API를 통해 ComfyUI 같은 다른 도구에 데이터를 제공합니다.',
-          '버전 1.11은 이미 가진 폴더를 읽고 그 이름으로 프로젝트, 인물, 세트를 만들며 어떤 것도 복사, 이동, 이름 변경하지 않습니다. 데스크톱 앱으로 쓰거나 브라우저 화면이 있는 서버에서 헤드리스로 실행할 수 있습니다.',
-          '이 리뷰는 공식 사이트의 설치, 기능, AI, 개인정보 페이지와 GitHub 저장소를 근거로 합니다. 직접 사용해 테스트하지 않았으므로 속도, 태깅 정확도, 안정성은 평가하지 않습니다.',
+          '**PixlStash는 ComfyUI로 이미지도 생성할 수 있는 이미지 라이브러리 관리 도구이며 채팅 앱이 아닙니다.** 저장소 README는 대량의 사진을 검색, 태깅, 평가, 정리하는 사진가와 창작자용 이미지 라이브러리라고 설명합니다.',
+          '이미 가진 폴더를 읽고 그 이름으로 프로젝트, 인물, 세트를 만들 수 있으며 어떤 것도 복사, 이동, 이름 변경하지 않습니다. 데스크톱 앱으로 쓰거나 브라우저로 접속하는 헤드리스 서버로 실행할 수 있습니다.',
+          '이 리뷰는 공식 사이트의 설치, 기능, AI, 개인정보, 새 소식 페이지와 GitHub 저장소에 근거합니다. 실사용 테스트를 하지 않았으므로 속도, 태깅 정확도, 안정성은 평가하지 않습니다.',
         ],
       },
       howToGetStarted: {
@@ -2978,7 +3272,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: '첫 실행에서 백엔드 받기',
-            whyItMatters: '앱이 하드웨어를 감지해 맞는 NVIDIA, 실험적 AMD, CPU 백엔드를 한 번 내려받습니다. 설치 페이지는 그 크기를 수백 MB에서 수 GB로 안내합니다.',
+            whyItMatters: '앱이 하드웨어를 감지해 맞는 NVIDIA, 실험적 AMD 또는 CPU 백엔드를 한 번 내려받습니다. 설치 페이지는 수백 MB에서 수 GB라고 안내합니다. NVIDIA 그래픽카드는 드라이버 580 이상이 필요합니다.',
           },
           {
             title: '설정에서 라이브러리 추가하기',
@@ -2986,7 +3280,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: '업데이트 전에 백업하기',
-            whyItMatters: '1.11 릴리스 노트에 따르면 데이터베이스에 열이 추가되므로, PixlStash를 종료한 상태에서 라이브러리 폴더를 복사하십시오.',
+            whyItMatters: '2.1은 라이브러리를 열 때 데이터베이스를 업데이트합니다. 릴리스 노트에 따르면 설정 › 라이브러리에서 2.0.4로 되돌릴 수 있지만 새 기능으로 만든 항목은 삭제됩니다. 업데이트 전에 PixlStash를 종료한 상태에서 라이브러리 폴더를 복사하십시오.',
           },
         ],
       },
@@ -2994,34 +3288,39 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'features',
         title: '기능',
         content: [
-          '**핵심 아이디어는 큰 라이브러리를 빠르게 검토하고 검색하는 것입니다.** 아래 내용은 모두 기능 페이지에서 가져왔습니다.',
+          '**핵심은 큰 라이브러리를 빠르게 검토하고 검색해 다시 활용하는 것입니다.** 아래 내용은 모두 기능 페이지, README, 릴리스 노트에 근거합니다.',
         ],
         items: [
           '**제자리 가져오기.** 기존 폴더가 프로젝트, 세트, 인물이 되며, 가져오기는 백그라운드에서 실행되고 중단되면 이어서 진행됩니다.',
-          '**태깅과 캡션.** 네 가지 태거(PixlStash Tagger, WD14, Florence-2, JoyCaption)를 요청마다 고르며, 검토 대기열은 모델이 틀릴 가능성이 가장 높은 태그를 순서대로 보여 줍니다.',
+          '**태깅과 캡션.** 네 가지 태거(PixlStash Tagger, WD14, Florence-2, JoyCaption)를 요청마다 선택하고, 검토 대기열이 틀렸을 가능성이 높은 태그를 순서대로 보여 주며, 감지한 객체는 COCO 또는 Ideogram JSON으로 내보낼 수 있습니다.',
           '**검색.** 이미지를 말로 설명하거나, 시각적으로 비슷한 이미지를 찾거나, 업로드한 얼굴로 검색할 수 있고, 집합 연산으로 캐릭터와 세트를 조합할 수 있습니다.',
           '**점수.** 스마트 점수는 검토할 가치가 있는 순서로 큰 세트를 정렬하며, 비정상적인 신체 형태와 렌더링 결함에는 감점을 적용합니다.',
           '**중복.** 대기열이 후보를 비교해 스택으로 묶고, 남는 사본은 삭제한 이미지를 복원할 수 있는 휴지통으로 보냅니다.',
           '**공유와 안전.** 폐기할 수 있는 토큰이 있는 읽기 전용 공유 링크, 실행 취소와 다시 실행, 일·주·월 단위 메타데이터 스냅숏을 제공합니다.',
           '**연동.** ComfyUI와의 양방향 워크플로, 사용자 정의 Python 플러그인, 백업용 pixlstash-cli 명령줄.',
+          '**이미지 속 텍스트.** 문서, 영수증, 스크린샷을 백그라운드에서 읽어 검색에 그 글자도 일치시킵니다.',
+          '**워크플로와 레시피.** ComfyUI 워크플로가 카드 라이브러리가 되고, 각 이미지는 프롬프트, 모델, 설정, 시드를 보관하며, 편집 탭의 페인트 도구로 표시한 영역만 다시 그립니다.',
+          '**LoRA 학습.** 직접 설치한 AI-toolkit과 GPU로 인물이나 이미지 세트에서 LoRA를 학습합니다.',
+          '**Studio(2.1 신규).** ComfyUI로 인물, 장소, 소품, 의상을 여러 각도에서 생성합니다. 이를 장면으로 합치는 기능은 아직 미리보기입니다.',
         ],
       },
       modelsHardware: {
         id: 'models-hardware',
         title: 'AI 모델과 하드웨어',
         content: [
-          '**모든 모델은 사용자의 컴퓨터에서 실행되며 가중치는 첫 실행 때 내려받습니다.** AI 페이지는 시맨틱 검색에 OpenCLIP ViT-B-32, 얼굴에 buffalo_l 팩을 쓰는 InsightFace SCRFD-10G, 캡션과 세그멘테이션에 Florence-2를 언급합니다.',
-          '기본 태거는 wd-convnext-tagger-v3의 파인튜닝으로 설명되는 PixlStash Tagger와 WD14, JoyCaption입니다. Moondream2는 pixlstash-cli로 플러그인으로 설치합니다.',
-          '데스크톱 앱에는 CPU 런타임이 포함되어 있어 모든 모델이 첫 실행부터 오프라인으로 동작합니다. NVIDIA CUDA 가속은 선택적 다운로드이고, AMD ROCm 지원은 실험적이며 데스크톱 앱에서만 제공되고, 공식 사이트는 RAM이나 VRAM 요구 사항을 공개하지 않습니다.',
+          '**태깅·검색 모델은 사용자의 컴퓨터에서 실행되며 가중치는 첫 실행 때 내려받습니다.** AI 페이지는 시맨틱 검색에 OpenCLIP ViT-B-32, 얼굴에 buffalo_l 팩의 InsightFace SCRFD-10G, 캡션·분할·글자 읽기에 Florence-2를 명시합니다.',
+          '태거는 wd-convnext-tagger-v3의 파인튜닝으로 설명되는 PixlStash Tagger와 WD14, Florence-2, JoyCaption 중에서 고를 수 있습니다. Moondream2는 pixlstash-cli로 플러그인 설치합니다.',
+          '데스크톱 앱에는 CPU 런타임이 포함되어 있습니다. AI 페이지는 모델이 첫 실행부터 오프라인으로 작동한다고 하지만 README는 가중치를 첫 실행 때 내려받는다고 하므로, 그때는 인터넷 연결을 준비하십시오. LoRA 학습에는 GPU가 필요합니다. NVIDIA CUDA 가속은 선택 다운로드이고, Apple Silicon Mac은 자체 GPU를 사용하며, AMD ROCm 지원은 실험적이고, RAM이나 VRAM 요구 사항은 공개되어 있지 않습니다.',
+          'Studio 이미지와 워크플로에는 같은 컴퓨터나 다른 컴퓨터의 ComfyUI가 필요합니다. 기본 제공되는 MiniMax H3 Image 텍스트-이미지 워크플로는 로컬 모델 파일을 불러옵니다. 직접 추가한 워크플로는 유료 클라우드 노드를 포함해 ComfyUI의 모든 노드를 쓸 수 있으며, 이 경우는 “로컬 전용” 설명에 해당하지 않습니다.',
         ],
       },
       privacy: {
         id: 'privacy',
         title: '개인정보, 라이선스, 비용',
         content: [
-          '**개인정보 처리방침(2026년 8월 3일 업데이트)에 따르면 사용자의 라이브러리는 개발자에게 전달되지 않습니다.** 계정, 클라우드 동기화, 중앙 서버가 없고, 공유는 선택 사항이며 철회할 수 있다고 밝힙니다. 업데이트 확인과 익명 설치 ID는 모두 기본값이 꺼짐이며, 켜면 버전, 설치 유형 또는 무작위 ID가 전송되지만 라이브러리 내용은 전송되지 않습니다.',
+          '**개인정보 처리방침에 따르면 사용자의 라이브러리는 개발자에게 전달되지 않습니다.** 계정, 클라우드 동기화, 중앙 서버가 없고, 업데이트 확인과 익명 설치 ID는 직접 켜기 전까지 꺼져 있다고 밝힙니다. 켜면 버전·설치 정보 또는 무작위 ID만 전송되며 라이브러리 내용은 전송되지 않습니다. 기본적으로 아무것도 공유되지 않고, 공유는 철회할 수 있습니다. [사이트 게시본](https://pixlstash.dev/privacy.html)은 2026년 8월 3일자이며, 더 최신인 [저장소 게시본](https://github.com/pikselkroken/pixlstash/blob/main/PRIVACY.md)(2026년 10월 28일자)에는 선택한 모델 파일의 SHA-256 지문을 보내는 선택적 Civitai 조회도 설명되어 있습니다.',
           '모델 가중치는 Hugging Face 같은 서비스에서, GPU 추가 구성 요소는 PyPI와 PyTorch 인덱스에서 받아 오므로 첫 실행에는 인터넷 연결이 필요합니다. AI 페이지는 OpenAI 호환 비전 API용 캡션 기능도 언급하며, 사용자가 설정한 원격 엔드포인트는 “로컬 전용”이라는 설명의 범위 밖입니다.',
-          '얼굴 그룹화는 이미지 속 인물의 얼굴 임베딩을 만듭니다. 사이트에 따르면 이 데이터는 사용자의 컴퓨터에 남지만, 다른 사람의 이미지나 상업적 용도로 허용되는지는 사용자의 책임입니다. 사이트는 상업적 사용을 위해 AuraFace 팩을 제공하며 나머지 모델의 라이선스 조건은 밝히지 않습니다. GitHub 기준으로 코드는 GPL-3.0이지만 사이트는 오픈소스라고만 말합니다. 이 리뷰는 네트워크 트래픽을 점검하지 않았으므로 이 내용은 개발자 자신의 설명입니다.',
+          '얼굴 묶기 기능은 사진 속 인물의 얼굴 임베딩을 만듭니다. 개발자에 따르면 임베딩은 사용자의 컴퓨터에 남지만, 다른 사람의 사진에 이를 적용해도 되는지는 사용자의 책임입니다. 이는 법률 자문이 아닙니다. README는 기본 인식 가중치 buffalo_l이 비상업 연구용으로만 허가된다고 밝히며, 상업용으로는 Apache 2.0의 AuraFace 팩을 제공합니다. AuraFace도 같은 SCRFD-10G 얼굴 검출기를 사용하므로, 이에 대한 InsightFace 이용 조건도 확인하십시오. 공식 사이트는 프런트엔드 MIT, 백엔드 GPLv3로 안내하고 GitHub는 GPL-3.0으로 표시합니다. 이 리뷰는 네트워크 트래픽을 조사하지 않았습니다.',
         ],
       },
       tradeOffs: {
@@ -3053,7 +3352,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             '장점': '오픈소스',
             '실제 사용에서의 의미': '직접 살펴볼 수 있는 GPL-3.0 코드입니다.',
-            '한계 / 유의 사항': '별이 적은 신생 프로젝트이며 사이트에 라이선스 표기가 없습니다.',
+            '한계 / 유의 사항': `신생 프로젝트(GitHub 스타 ${st.ko('pixlstash')}개). 얼굴 모델 라이선스가 코드 라이선스와 다릅니다.`,
           },
         ],
       },
@@ -3062,7 +3361,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'PixlStash와 대안 비교',
         content: [
-          '디렉터리에는 다른 이미지 라이브러리 관리 도구가 없으므로, 여기서는 같은 작업의 일부만 다루는 도구를 소개합니다. 이미지에 캡션을 붙이는 비전 모델, 셀프호스팅 태깅 앱, PixlStash가 연결되는 이미지 생성기입니다.',
+          '디렉터리에 함께 있는 Immich와 PhotoPrism은 PixlStash와 겹치는 부분이 있는 셀프호스팅 사진 라이브러리입니다. 나머지 행은 같은 작업의 일부를 담당하는 캡션용 비전 모델, 북마크 앱, 그리고 PixlStash가 연결되는 생성기입니다.',
         ],
         columns: ['앱', '플랫폼', '가격과 라이선스', '역할', '핵심 차이'],
         rows: [
@@ -3074,6 +3373,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '핵심 차이': '태깅, 얼굴 검색, 중복 검토를 바로 사용 가능',
           },
           {
+            '앱': '[Immich](/ko/power-local-llm/immich-review)',
+            '플랫폼': '서버(Docker), iOS, Android, 웹',
+            '가격과 라이선스': '무료, AGPL-3.0',
+            '역할': '사진·동영상 라이브러리',
+            '핵심 차이': 'PixlStash에는 없는 휴대폰 백업 앱',
+          },
+          {
+            '앱': '[PhotoPrism](/ko/power-local-llm/photoprism-review)',
+            '플랫폼': '서버(Docker), 브라우저',
+            '가격과 라이선스': 'Community 무료, 유료 등급, AGPL-3.0',
+            '역할': '사진 라이브러리',
+            '핵심 차이': '개인 사진 모음을 위한 웹 라이브러리',
+          },
+          {
             '앱': '[Ollama Vision Models](/ko/power-local-llm/ollama-vision-models-review)',
             '플랫폼': 'Windows, macOS, Linux',
             '가격과 라이선스': '무료, 모델별 라이선스',
@@ -3083,7 +3396,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             '앱': '[LLaVA](/ko/power-local-llm/llava-review)',
             '플랫폼': 'Windows, macOS, Linux',
-            '가격과 라이선스': '무료, Apache 2.0',
+            '가격과 라이선스': '무료. 코드는 Apache 2.0, 가중치는 모델별 상이',
             '역할': '비전-언어 모델',
             '핵심 차이': '개발자용 모델 라이브러리이며 앱이 아님',
           },
@@ -3111,16 +3424,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**결과물이 수천 장인 AI 이미지 크리에이터.** 태깅, 점수, 중복 검토가 바로 그 이미지 더미를 겨냥합니다.',
           '**ComfyUI 사용자.** 양방향 연동으로 결과가 태그와 함께 돌아옵니다.',
           '**클라우드 없는 사진 검색을 원하는 사용자.** 시맨틱 검색과 얼굴 검색이 사용자의 컴퓨터에서 실행됩니다.',
+          '**LoRA 데이터셋을 만드는 사용자.** 평가, 검토 대기열, 캡션 내보내기, 학습이 한 앱에 있습니다.',
         ],
       },
       whoShouldNotUse: {
         id: 'who-should-not-use',
         title: 'PixlStash가 적합하지 않은 사용자',
         items: [
-          '**Intel Mac 사용자.** macOS 앱은 Apple Silicon 전용입니다.',
-          '**다중 사용자 접근이 필요한 팀.** 사이트는 다중 사용자 지원을 설명하지 않습니다.',
+          '**데스크톱 앱을 원하는 Intel Mac 사용자.** 앱은 Apple Silicon 전용이며, 대신 pip나 Docker로 서버를 실행합니다.',
+          '**여러 사용자 계정이 필요한 팀.** README는 소유자 계정과 읽기 전용 공유 링크를 설명합니다.',
           '**검증된 확장성이 필요한 사용자.** 라이브러리 규모나 성능 수치가 공개되어 있지 않습니다.',
-          '**모델 라이선스를 확인하지 않은 상업적 사용자.** 라이선스 안내가 있는 것은 얼굴 팩뿐입니다.',
+          '**모델 라이선스를 확인하지 않은 상업 사용자.** 기본 얼굴 가중치는 비상업 연구용이며, 다른 모델에도 각각의 조건이 있습니다.',
+          '**휴대폰 자동 백업을 원하는 사용자.** PixlStash에는 모바일 앱이 없고, README는 이 용도로 Immich를 안내합니다.',
         ],
       },
       faq: {
@@ -3129,7 +3444,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'PixlStash에 GPU가 필요한가요?',
-            a: '아니요. 데스크톱 앱에는 CPU 런타임이 포함되어 있으며, NVIDIA CUDA와 실험적 AMD 가속은 선택적 다운로드입니다.',
+            a: '아닙니다. 데스크톱 앱에 CPU 런타임이 포함되어 있고, NVIDIA CUDA와 실험적 AMD 가속은 선택 다운로드입니다. LoRA 학습에는 GPU가 필요합니다.',
           },
           {
             q: 'PixlStash가 내 파일을 이동하거나 바꾸나요?',
@@ -3137,15 +3452,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '데스크톱이 아닌 서버에서 실행할 수 있나요?',
-            a: '네. Windows 서버 설치 프로그램, Docker 이미지, pip 패키지 모두 9537 포트에서 브라우저 화면을 제공합니다.',
+            a: '가능합니다. Windows 서버 설치 프로그램(Python 3.11 이상), Docker 이미지, pip 패키지가 9537 포트에서 브라우저 화면을 제공합니다.',
           },
           {
-            q: 'v1.12 릴리스 후보는 무엇인가요?',
-            a: 'GitHub의 사전 릴리스입니다. 이 리뷰는 최신 안정 버전인 1.11.5를 대상으로 합니다.',
+            q: '1.11 버전 이후 무엇이 바뀌었습니까?',
+            a: '릴리스 노트에 따르면 1.12와 1.13에서 ComfyUI 워크플로 라이브러리와 칠해서 다시 그리는 인페인팅, 2.0에서 LoRA 학습과 세 가지 작업 공간, 2.1에서 Studio와 333건의 수정이 추가되었습니다.',
           },
           {
             q: '라이브 데모가 있나요?',
-            a: '네, 사이트에서 [라이브 데모](https://demo.pixlstash.dev/)로 연결됩니다.',
+            a: '있습니다. [기능 페이지](https://pixlstash.dev/features.html)에서 호스팅 데모로 연결됩니다. 공용 데모에는 개인 사진을 올리지 마십시오.',
+          },
+          {
+            q: '이미지 속 글자를 검색할 수 있습니까?',
+            a: '개발자에 따르면 가능합니다. Florence-2가 문서, 영수증, 스크린샷을 백그라운드에서 읽고 검색에서 그 글자를 찾습니다.',
+          },
+          {
+            q: 'PixlStash는 Immich를 대체합니까?',
+            a: '일부만 대체합니다. 개발자는 Immich가 휴대폰 백업이 있는 가정용 사진 서버에 적합하고, PixlStash는 태깅, 평가, 데이터셋 작업, ComfyUI에 중점을 둔다고 설명합니다.',
+          },
+          {
+            q: 'PixlStash를 상업적으로 사용할 수 있습니까?',
+            a: '코드는 오픈 소스이지만 README에 따르면 기본 얼굴 인식 가중치는 비상업 연구용입니다. AuraFace 팩으로 바꾸고 사용하는 다른 모델의 라이선스도 확인하십시오. AuraFace도 SCRFD-10G 얼굴 검출기를 사용하므로 InsightFace 이용 조건도 확인하십시오.',
           },
         ],
       },
@@ -3153,8 +3480,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '결론',
         content: [
-          'PixlStash는 큰 이미지 라이브러리를 로컬 AI로 다스리려는 크리에이터에게 유망한 선택지입니다. 일반 앱처럼 설치되고, 기존 폴더를 제자리에서 읽으며, 모델을 사용자의 컴퓨터에 둡니다.',
-          '유의할 점은 성숙도와 투명성입니다. 파일 형식 목록과 규모 수치가 없고, 사이트에 라이선스 표기가 없으며, GitHub 별은 89개입니다. 대체할 수 없는 아카이브에 쓰기 전에 먼저 폴더 사본으로 시험하고 미리 백업하십시오.',
+          'PixlStash는 로컬 AI로 큰 이미지 라이브러리를 정리해야 하는 창작자에게 유망한 선택입니다. 일반 앱처럼 설치하고, 기존 폴더를 그대로 읽으며, 2.0부터는 그 라이브러리로 LoRA도 학습합니다.',
+          '유의할 점은 성숙도와 변화 속도입니다. 파일 형식 목록과 규모 수치가 없고 몇 주 사이에 크게 바뀌었습니다. 대체할 수 없는 보관함에 연결하기 전에 폴더 사본으로 시험하고, 먼저 백업하며, 상업적 용도라면 얼굴 모델 라이선스를 확인하십시오.',
         ],
       },
       sources: {
@@ -3165,9 +3492,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[PixlStash 설치 페이지](https://pixlstash.dev/install.html) — 설치 프로그램, Docker, pip, 시스템 요구 사항.',
           '[PixlStash 기능 페이지](https://pixlstash.dev/features.html) — 가져오기, 태깅, 검색, 중복, 공유, ComfyUI.',
           '[PixlStash AI 페이지](https://pixlstash.dev/ai.html) — 모델, 하드웨어, 다운로드.',
-          '[PixlStash 새 소식](https://pixlstash.dev/whatsnew.html) — 버전 1.11 변경 사항과 버전 기록.',
+          '[PixlStash 새 소식](https://pixlstash.dev/whatsnew.html) — 버전 2.1 변경 사항과 버전 기록.',
           '[PixlStash 개인정보 처리방침](https://pixlstash.dev/privacy.html) — 데이터 처리, 업데이트 확인, 설치 ID.',
-          '[GitHub의 PixlStash](https://github.com/pikselkroken/pixlstash) — GPL-3.0 라이선스, 릴리스 파일, 별 개수.',
+          '[GitHub의 PixlStash](https://github.com/pikselkroken/pixlstash) — 라이선스, README, 스타 수.',
+          '[PixlStash 릴리스](https://github.com/pikselkroken/pixlstash/releases) — 버전 2.1.0, 다운로드 파일, 릴리스 노트.',
+          '[저장소의 개인정보 처리방침](https://github.com/pikselkroken/pixlstash/blob/main/PRIVACY.md) — 2026년 10월 28일자 최신본.',
         ],
       },
       relatedReading: {
@@ -3178,6 +3507,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Ollama Vision Models 리뷰](/ko/power-local-llm/ollama-vision-models-review) — 비전 모델을 로컬에서 실행해 캡션과 설명 만들기.',
           '[LLaVA 리뷰](/ko/power-local-llm/llava-review) — 이미지 이해를 위한 개방형 비전-언어 모델.',
           '[Karakeep 리뷰](/ko/power-local-llm/karakeep-review) — 북마크와 메모를 위한 셀프호스팅 AI 태깅과 검색.',
+          '[Immich 리뷰](/ko/power-local-llm/immich-review) — 휴대폰 백업을 지원하는 셀프호스팅 사진·동영상 라이브러리.',
           '[로컬 LLM 소프트웨어 전체 디렉터리](/ko/directory) — 모든 플랫폼의 로컬 AI 도구를 모은 더 넓은 디렉터리.',
         ],
       },
