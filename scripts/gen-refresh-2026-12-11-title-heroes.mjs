@@ -23,6 +23,8 @@ const ALL = [
   ['best-windows-laptop-local-llm-under-1500', 'best-windows-laptop-local-llm-under-1500-overview-hero', 'prompt-bites'],
   ['best-vpn-for-ai-development-china-2026', 'best-vpn-for-ai-development-china-2026-overview-hero', 'prompt-bites'],
   ['best-vpn-downloading-ai-models', 'best-vpn-downloading-ai-models-overview-hero', 'prompt-bites'],
+  // 2026-12-18 refresh: old hero carried an unsupported Groq speed claim.
+  ['best-open-source-alternatives-to-chatgpt-plus', 'best-open-source-alternatives-to-chatgpt-plus-overview-hero', 'prompt-bites'],
 ]
 // Optional slugs as arguments limit the run.
 const PAGES = process.argv.length > 2 ? ALL.filter(([s]) => process.argv.includes(s)) : ALL
@@ -53,7 +55,7 @@ const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, 
 
 const html = (lang, title) => `<!doctype html><html lang="${lang}" dir="${lang === 'ar' ? 'rtl' : 'ltr'}"><head><meta charset="utf-8"><style>
 *{box-sizing:border-box;margin:0;padding:0}
-body{width:1200px;height:675px;overflow:hidden;background:#674ea7;color:#fff;font-family:${FONTS[lang] ? FONTS[lang] + ', ' : ''}"Helvetica Neue",Arial,sans-serif;word-break:${lang === 'ko' ? 'keep-all' : 'normal'}}
+body{width:1200px;height:675px;overflow:hidden;background:#674ea7;color:#fff;font-family:${FONTS[lang] ? FONTS[lang] + ', ' : ''}"Helvetica Neue",Arial,sans-serif;word-break:${lang === 'ko' ? 'keep-all' : lang === 'ja' ? 'auto-phrase' : 'normal'}}
 main{height:100%;display:flex;flex-direction:column;justify-content:center;padding:60px 80px}
 h1{font-size:68px;font-weight:700;line-height:1.3;text-wrap:balance}
 footer{position:absolute;bottom:36px;inset-inline-end:80px;font-size:22px;color:#ece8f6}

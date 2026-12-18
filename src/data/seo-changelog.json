@@ -107818,5 +107818,290 @@
       "period": "all locales 28d 2026-11-21 to 2026-12-18"
     },
     "deployedAt": null
+  },
+  {
+    "id": "b60e6b8d-1cf6-433a-a64e-6592ee99b487",
+    "slug": "/smart-home/matter-1-6-explained",
+    "date": "2026-12-18T09:48:46.842Z",
+    "fields": [
+      {
+        "field": "en.title",
+        "old": "Matter 1.6 & 1.6.1 Explained: Release Date, Features (2026)",
+        "new": "Matter 1.6 & 1.6.1: Release Date, Features, 1.7 Status (2026)"
+      },
+      {
+        "field": "en.seoTitle",
+        "old": "Matter 1.6 & 1.6.1 Explained (2026)",
+        "new": "Matter 1.6 & 1.6.1 Release Date, 1.7 Status (2026)"
+      },
+      {
+        "field": "de.title",
+        "old": "Matter 1.6 & 1.6.1 erklärt: Release-Datum, Neuerungen (2026)",
+        "new": "Matter 1.6 & 1.6.1: Release-Datum, Neuerungen, Stand zu 1.7 (2026)"
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "Matter 1.6 & 1.6.1 erklärt (2026)",
+        "new": "Matter 1.6 & 1.6.1 Release-Datum, Stand zu 1.7 (2026)"
+      },
+      {
+        "field": "fr.title",
+        "old": "Matter 1.6 et 1.6.1 expliqués : date de sortie, nouveautés (2026)",
+        "new": "Matter 1.6 et 1.6.1 : date de sortie, nouveautés et état de la 1.7 (2026)"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Matter 1.6 et 1.6.1 expliqués (2026)",
+        "new": "Matter 1.6 et 1.6.1 : date de sortie, et la 1.7 ? (2026)"
+      },
+      {
+        "field": "ja.title",
+        "old": "Matter 1.6と1.6.1を解説：リリース日と新機能（2026）",
+        "new": "Matter 1.6と1.6.1を解説：リリース日、新機能、1.7の状況（2026）"
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "Matter 1.6と1.6.1を解説（2026）",
+        "new": "Matter 1.6のリリース日と1.7の状況（2026）"
+      },
+      {
+        "field": "zh.title",
+        "old": "Matter 1.6 与 1.6.1 详解：发布日期与新功能（2026）",
+        "new": "Matter 1.6 与 1.6.1 详解：发布日期、新功能与 1.7 进展（2026）"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "Matter 1.6 与 1.6.1 详解（2026）",
+        "new": "Matter 1.6 发布日期与 1.7 进展（2026）"
+      },
+      {
+        "field": "es.title",
+        "old": "Matter 1.6 y 1.6.1 explicados: fecha de lanzamiento y novedades (2026)",
+        "new": "Matter 1.6 y 1.6.1: fecha de lanzamiento, novedades y estado de 1.7 (2026)"
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "Matter 1.6 y 1.6.1 explicados (2026)",
+        "new": "Matter 1.6 y 1.6.1: fecha de lanzamiento y 1.7 (2026)"
+      },
+      {
+        "field": "pt.title",
+        "old": "Matter 1.6 e 1.6.1 explicados: data de lançamento e novidades (2026)",
+        "new": "Matter 1.6 e 1.6.1: data de lançamento, novidades e status da 1.7 (2026)"
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "Matter 1.6 e 1.6.1 explicados (2026)",
+        "new": "Matter 1.6 e 1.6.1: data de lançamento e a 1.7 (2026)"
+      },
+      {
+        "field": "ar.title",
+        "old": "شرح Matter 1.6 و1.6.1: تاريخ الإصدار والميزات (⁨2026⁩)",
+        "new": "شرح Matter 1.6 و1.6.1: تاريخ الإصدار والميزات ووضع Matter 1.7 (⁨2026⁩)"
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "شرح Matter 1.6 و1.6.1 (⁨2026⁩)",
+        "new": "Matter 1.6 و1.6.1: تاريخ الإصدار ووضع 1.7 (⁨2026⁩)"
+      },
+      {
+        "field": "ko.title",
+        "old": "Matter 1.6과 1.6.1 해설: 출시일과 새 기능 (2026)",
+        "new": "Matter 1.6과 1.6.1 해설: 출시일, 새 기능, 1.7 현황 (2026)"
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "Matter 1.6과 1.6.1 해설 (2026)",
+        "new": "Matter 1.6·1.6.1 출시일과 1.7 현황 (2026)"
+      }
+    ],
+    "reason": "Full refresh: retargeted titles and metas to Matter 1.7 queries",
+    "queries": [
+      "matter 1.7",
+      "matter 1.6",
+      "latest matter version",
+      "matter 1.6 release date",
+      "matter specification 1.6"
+    ],
+    "baseline": {
+      "position": 7.5,
+      "impressions": 3400,
+      "clicks": 20,
+      "ctr": 0.0058823529411764705,
+      "period": "all locales 28d 2026-11-21 to 2026-12-18"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "04b2347a-dea7-4ed1-ba27-2d9c82c3f2e9",
+    "slug": "/smart-home/matter-1-6-explained",
+    "date": "2026-12-18T09:50:25.629Z",
+    "fields": [
+      {
+        "field": "en.metaDescription",
+        "old": "Matter 1.6 released June 17, 2026; 1.6.1 is the latest. Release date, NFC setup, Joint Fabric, Groupcast, and Home Assistant support explained.",
+        "new": "Matter 1.6.1 is the latest version; 1.7 is still a draft. 1.6 release date, NFC setup, Joint Fabric, Groupcast and Home Assistant support explained."
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Matter 1.6 erschien am 17. Juni 2026, 1.6.1 ist die neueste Version. Release-Datum, NFC-Setup, Joint Fabric, Groupcast und Home-Assistant-Support erklärt.",
+        "new": "Matter 1.6.1 ist die neueste Version, 1.7 noch ein Entwurf. Release-Datum, NFC-Einrichtung, Joint Fabric, Groupcast und Home-Assistant-Support erklärt."
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Matter 1.6 est sorti le 17 juin 2026, 1.6.1 est la dernière version. Date de sortie, NFC, Joint Fabric, Groupcast et prise en charge par Home Assistant.",
+        "new": "Matter 1.6.1 est la dernière version, la 1.7 reste un brouillon. Date de sortie, configuration NFC, Joint Fabric, Groupcast et support Home Assistant."
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "Matter 1.6は2026年6月17日にリリース、最新は1.6.1。リリース日、NFCセットアップ、Joint Fabric、Groupcast、Home Assistantの対応状況を解説。",
+        "new": "最新版はMatter 1.6.1で、1.7はまだ草案です。1.6のリリース日、NFCセットアップ、Joint Fabric、Groupcast、Home Assistant対応を解説します。"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "Matter 1.6 于 2026 年 6 月 17 日发布，最新版本为 1.6.1。详解发布日期、NFC 配网、Joint Fabric、Groupcast 及 Home Assistant 支持情况。",
+        "new": "Matter 1.6.1 是最新版本，1.7 仍是草案。本文说明 1.6 的发布日期、NFC 设置、Joint Fabric、Groupcast，以及 Home Assistant 的支持情况和版本历史。"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Matter 1.6 salió el 17 de junio de 2026 y 1.6.1 es la última versión. Fecha, configuración NFC, Joint Fabric, Groupcast y soporte en Home Assistant.",
+        "new": "Matter 1.6.1 es la última versión; la 1.7 aún es un borrador. Fecha de lanzamiento, configuración NFC, Joint Fabric, Groupcast y soporte en Home Assistant."
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Matter 1.6 foi lançado em 17 de junho de 2026 e 1.6.1 é a versão mais recente. Data, configuração por NFC, Joint Fabric, Groupcast e Home Assistant.",
+        "new": "O Matter 1.6.1 é a versão mais recente; a 1.7 ainda é rascunho. Data de lançamento, configuração NFC, Joint Fabric, Groupcast e suporte no Home Assistant."
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "صدر Matter 1.6 في 17 يونيو 2026 وأحدث نسخة هي 1.6.1. شرح تاريخ الإصدار وإعداد NFC وJoint Fabric وGroupcast ودعم Home Assistant.",
+        "new": "أحدث إصدار هو Matter 1.6.1 أما 1.7 فلا يزال مسودة. شرح تاريخ الإصدار وإعداد NFC وJoint Fabric وGroupcast ودعم Home Assistant."
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "Matter 1.6은 2026년 6월 17일 출시, 최신은 1.6.1입니다. 출시일, NFC 설정, Joint Fabric, Groupcast, Home Assistant 지원 현황을 설명합니다.",
+        "new": "최신 버전은 Matter 1.6.1이며 1.7은 아직 초안입니다. 1.6 출시일, NFC 설정, Joint Fabric, Groupcast, Home Assistant 지원을 설명합니다."
+      }
+    ],
+    "reason": "Full refresh: meta description (missed in the first log entry)",
+    "queries": [
+      "matter 1.7",
+      "matter 1.6",
+      "latest matter version"
+    ],
+    "baseline": {
+      "position": 7.5,
+      "impressions": 3400,
+      "clicks": 20,
+      "ctr": 0.0058823529411764705,
+      "period": "28d 2026-11-21 to 2026-12-18"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "d7b6a898-3238-479e-849d-fbecf807c7e2",
+    "slug": "/power-local-llm/home-assistant-assist-review",
+    "date": "2026-12-18T09:50:25.792Z",
+    "fields": [
+      {
+        "field": "fr.metaDescription",
+        "old": "Avis Home Assistant Assist : l’assistant vocal intégré tourne en local avec Whisper et Piper et gère les agents LLM Ollama. Basé sur la documentation.",
+        "new": "Avis Home Assistant Assist : commande vocale locale avec Whisper et Piper, agents Ollama et prix de Home Assistant Cloud, devenu Link. Sans test."
+      }
+    ],
+    "reason": "Full refresh: meta description (missed in the first log entry)",
+    "queries": [
+      "home assistant cloud prix"
+    ],
+    "baseline": {
+      "position": 8.6,
+      "impressions": 353,
+      "clicks": 9,
+      "ctr": 0.025495750708215296,
+      "period": "28d 2026-11-21 to 2026-12-18"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "f668c86d-b3e9-40f8-b472-429acaf5e685",
+    "slug": "/prompt-bites/best-open-source-alternatives-to-chatgpt-plus",
+    "date": "2026-12-18T10:07:19.931Z",
+    "fields": [
+      {
+        "field": "en.metaDescription",
+        "old": "Free language models like ChatGPT Plus: run gpt-oss or Qwen3.6 locally with Ollama + Open WebUI, Jan or LM Studio. Compare 5 options, no subscription.",
+        "new": "Free language models like ChatGPT Plus: run gpt-oss or Qwen3.8 locally with Ollama + Open WebUI, Jan or LM Studio. Compare 5 options, no subscription."
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "Kostenlose Open-Source-Alternativen zu ChatGPT Plus 2026",
+        "new": "ChatGPT Plus Alternative: kostenlos und lokal (2026)"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Kostenlose Sprachmodelle wie ChatGPT Plus: gpt-oss oder Qwen3.6 lokal mit Ollama + Open WebUI, Jan oder LM Studio. 5 Optionen im Vergleich, ohne Abo.",
+        "new": "ChatGPT Plus Alternative, kostenlos und lokal: gpt-oss oder Qwen3.8 mit Ollama + Open WebUI, Jan oder LM Studio – und was du ohne Plus aufgibst."
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Modèles de langage gratuits comme ChatGPT Plus : gpt-oss ou Qwen3.6 en local avec Ollama + Open WebUI, Jan ou LM Studio. 5 options comparées, sans abonnement.",
+        "new": "Modèles gratuits comme ChatGPT Plus : gpt-oss ou Qwen3.8 en local avec Ollama + Open WebUI, Jan ou LM Studio. 5 options comparées, sans abonnement."
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "ChatGPT Plusのような無料の言語モデル。gpt-ossやQwen3.6をOllama+Open WebUI、Jan、LM Studioでローカル実行。5つの代替を比較、月額不要。",
+        "new": "ChatGPT Plusのような無料の言語モデル。gpt-ossやQwen3.8をOllama+Open WebUI、Jan、LM Studioでローカル実行。5つの代替を比較、月額不要。"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Modelos de lenguaje gratis como ChatGPT Plus: gpt-oss o Qwen3.6 en local con Ollama + Open WebUI, Jan o LM Studio. Compara 5 opciones, sin suscripción.",
+        "new": "Modelos de lenguaje gratis como ChatGPT Plus: gpt-oss o Qwen3.8 en local con Ollama + Open WebUI, Jan o LM Studio. Compara 5 opciones, sin suscripción."
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "类似ChatGPT Plus的免费语言模型：用Ollama+Open WebUI、Jan或LM Studio在本地运行gpt-oss和Qwen3.6。对比5种方案，无需订阅。",
+        "new": "类似ChatGPT Plus的免费语言模型：用Ollama+Open WebUI、Jan或LM Studio在本地运行gpt-oss和Qwen3.8。对比5种方案，无需订阅。"
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "Melhores Alternativas Gratuitas Open Source ao ChatGPT Plus 2026",
+        "new": "Alternativas gratuitas e open source ao ChatGPT Plus 2026"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Modelos de linguagem gratuitos como o ChatGPT Plus: rode gpt-oss ou Qwen3.6 localmente com Ollama + Open WebUI, Jan ou LM Studio. Compare 5 opções, sem assinatura.",
+        "new": "Modelos gratuitos como o ChatGPT Plus: rode gpt-oss ou Qwen3.8 localmente com Ollama + Open WebUI, Jan ou LM Studio. 5 opções comparadas, sem assinatura."
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "أفضل بدائل مجانية لـ⁨ChatGPT Plus 2026⁩ | ⁨PromptQuorum⁩",
+        "new": "أفضل بدائل مجانية ومحلية لـ⁨ChatGPT Plus 2026⁩"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "نماذج لغوية مجانية مثل ⁨ChatGPT Plus⁩: شغّل ⁨gpt-oss⁩ أو ⁨Qwen3.6⁩ محلياً عبر ⁨Ollama + Open WebUI⁩ أو ⁨Jan⁩ أو ⁨LM Studio⁩. قارن ⁨5⁩ خيارات بلا اشتراك.",
+        "new": "نماذج مجانية مثل ⁨ChatGPT Plus⁩: شغّل ⁨gpt-oss⁩ أو ⁨Qwen3.8⁩ محلياً عبر ⁨Ollama + Open WebUI⁩ أو ⁨Jan⁩ أو ⁨LM Studio⁩. قارن ⁨5⁩ خيارات بلا اشتراك."
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "ChatGPT Plus 같은 무료 언어 모델: Ollama+Open WebUI, Jan, LM Studio로 gpt-oss와 Qwen3.6을 로컬에서 실행하세요. 5가지 대안 비교, 구독 불필요.",
+        "new": "ChatGPT Plus 같은 무료 언어 모델: Ollama+Open WebUI, Jan, LM Studio로 gpt-oss와 Qwen3.8을 로컬에서 실행하세요. 5가지 대안 비교, 구독 불필요."
+      }
+    ],
+    "reason": "Full refresh: current models and prices, German query match in title and meta",
+    "queries": [
+      "chatgpt plus alternative",
+      "chatgpt plus alternative kostenlos",
+      "alternative zu chatgpt plus",
+      "chatgpt alternative lokal"
+    ],
+    "baseline": {
+      "position": 7.1,
+      "impressions": 457,
+      "clicks": 5,
+      "ctr": 0.010940919037199124,
+      "period": "90 days to 2026-12-18 (de)"
+    },
+    "deployedAt": null
   }
 ]
