@@ -491,7 +491,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: 'مشترو ومستأجرو الطاقة الشمسية للشرفة في ألمانيا الراغبون في تأكيد المتطلبات القانونية الحالية',
     primaryTerm: 'قواعد Balkonkraftwerk',
     targetKeywords: ['قواعد Balkonkraftwerk 2026', 'Balkonkraftwerk 800 واط', 'تسجيل Marktstammdatenregister', 'تسجيل Balkonkraftwerk'],
-فهو يشمل الأجهزة غير المزوّدة بتخزين فقط.',
+    leadAnswerBlock: '**تسمح ألمانيا بالطاقة الشمسية للشرفة (Balkonkraftwerk) حتى خرج تيار متردد للعاكس بقدرة 800 واط، مع تسجيل واحد فقط في Marktstammdatenregister (MaStR) — دون الحاجة إلى إخطار منفصل لمشغل الشبكة — وهو أمر مؤكد بالرجوع إلى النص القانوني الأساسي § 8 EEG 2023.** دخل معيار سلامة أحدث، وهو DIN VDE V 0126-95، حيز التنفيذ في 1 ديسمبر 2025، مضيفًا متطلبات التركيب والموصلات فوق حدود القدرة القائمة؛ فهو يشمل الأجهزة غير المزوّدة بتخزين فقط.',
     quickAnswerTop: {
       ar: {
         question: 'ما هي القواعد الحالية لـ Balkonkraftwerk في ألمانيا؟',
