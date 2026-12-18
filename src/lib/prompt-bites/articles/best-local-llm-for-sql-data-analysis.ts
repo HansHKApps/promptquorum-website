@@ -257,6 +257,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           'Prüfen Sie, welche Kontextlänge Ihre Laufzeitumgebung tatsächlich verwendet. Die [Ollama-Dokumentation](https://docs.ollama.com/context-length) nennt als Standard 4k unter 24 GiB VRAM, 32k von 24 bis 48 GiB und 256k ab 48 GiB. Ein großes Schema kann den Standard auf einer kleineren GPU also überschreiten. Erhöhen lässt er sich in den App-Einstellungen oder mit der Variable OLLAMA_CONTEXT_LENGTH, und die Spalte CONTEXT des Befehls ollama ps zeigt den aktiven Wert. Ein längerer Kontext braucht mehr Speicher; siehe [wie viel VRAM ein lokales LLM benötigt](/de/prompt-bites/how-much-vram-for-local-llm).',
           'Als Modellkandidaten eignen sich die [14B-Coding-Modelle](/de/prompt-bites/best-14b-models-coding), [Qwen Coder und DeepSeek Coder](/de/prompt-bites/qwen-coder-vs-deepseek-coder) oder die ausführlichere [Liste lokaler Coding-Modelle](/de/local-llms/best-local-llms-for-coding).',
+          'Das Schema müssen Sie nicht abtippen. Bei SQLite gibt der Befehl [.schema](https://www.sqlite.org/cli.html) der sqlite3-Shell die CREATE-Anweisungen aus, zum Beispiel mit sqlite3 shop.db .schema. Bei PostgreSQL exportiert [pg_dump mit --schema-only](https://www.postgresql.org/docs/current/app-pgdump.html) die Objektdefinitionen ohne Daten, und mit -t grenzen Sie den Export auf einzelne Tabellen ein. Kürzen Sie die Ausgabe auf die Tabellen, die für Ihre Fragen relevant sind.',
         ],
       },
       dataAnalysis: {
@@ -274,6 +275,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '<strong>Eine Abfrage, die ohne Fehlermeldung läuft, kann trotzdem ein falsches Ergebnis liefern, prüfen Sie also beides.</strong> Geben Sie dem Modell nur eine schreibgeschützte Verbindung: SQLite öffnet eine Datei mit [mode=ro in der URI](https://www.sqlite.org/uri.html) (URI-Dateinamen müssen aktiviert sein), und in PostgreSQL können Sie eine Rolle verwenden, die auf den benötigten Tabellen [nur das Recht SELECT](https://www.postgresql.org/docs/current/sql-grant.html) hat.',
           'Schlägt eine Abfrage fehl, geben Sie dem Modell die Fehlermeldung der Datenbank zurück und bitten um eine korrigierte Version. Brechen Sie nach wenigen Versuchen ab und ergänzen Sie stattdessen die Schema-Hinweise, denn wiederholte Fehler deuten meist auf fehlende Informationen im Prompt hin.',
           'Legen Sie einen kleinen Testsatz mit 10 bis 20 Fragen aus Ihrer eigenen Datenbank und geprüften Ergebnissen an und führen Sie ihn erneut aus, sobald Sie Modell, Quantisierung oder Prompt ändern. Öffentliche Text-to-SQL-Benchmarks wie [BIRD](https://bird-bench.github.io/) und [Spider 2.0](https://spider2-sql.github.io/) helfen bei der Vorauswahl, ihre Werte sagen aber nicht, wie ein Modell mit Ihrem Schema zurechtkommt.',
+          'Bei DuckDB braucht es eine zusätzliche Sperre, weil SQL-Anweisungen mit COPY oder read_csv Dateien lesen und schreiben können. Führen Sie nach dem Laden der Daten SET enable_external_access = false; aus und fixieren Sie die Einstellung anschließend mit SET lock_configuration = true;. Laut der [DuckDB-Dokumentation zur Absicherung](https://duckdb.org/docs/stable/operations_manual/securing_duckdb/overview) können ATTACH, COPY, read_csv und ähnliche Funktionen danach nicht mehr auf externe Dateien zugreifen.',
         ],
       },
       whoShouldUse: {
@@ -593,6 +595,28 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'モデルに渡すのはスキーマ、列の型、数行のサンプルだけにします。生成されたコードはサンドボックスまたは読み取り専用接続で実行し、全件を実行する前に小さなサンプルで結果を確認してください。SQLもデータ分析もコード生成タスクなので、同じコード特化モデルが両方に向いています。',
         ],
       },
+      analysisPrompt: {
+        id: 'analysis-prompt',
+        content: [
+          '<strong>データ分析用のプロンプトでは、列の意味、知りたいこと、出力の形を先に決めて伝えます。</strong>次の雛形の角括弧を自分のデータに置き換えて使ってください。',
+        ],
+        codeBlock: `あなたはデータ分析の担当者です。次の表を分析するpandasのコードを書いてください。
+
+# データ
+ファイル: [sales.csv]
+列と型: [order_date: 日付, region: 文字列, amount: 整数(円・税込)]
+サンプル行(値はダミー):
+[2000-01-05, 東京, 12000]
+
+# 知りたいこと
+[地域ごとの月次売上と、前月からの増減率]
+
+# 条件
+- 数値を自分で計算せず、計算するコードを書く
+- 欠損値と重複行の件数を最初に表示する
+- 列の意味が不明な場合は、コードを書く前に質問する
+- 出力: 地域、月、売上、増減率の表`,
+      },
       checkResults: {
         id: 'check-results',
         title: '生成されたクエリは信頼する前に検証する',
@@ -600,6 +624,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '<strong>エラーなく実行できるクエリでも、結果が誤っていることがあります。両方を確認してください。</strong>モデルには読み取り専用の接続だけを渡します。SQLiteは[URIにmode=roを指定](https://www.sqlite.org/uri.html)してファイルを開けます（URI形式のファイル名を有効にする必要があります）。PostgreSQLでは、必要なテーブルに対して[SELECT権限だけを付与した](https://www.postgresql.org/docs/current/sql-grant.html)ロールを使えます。',
           'クエリが失敗したら、データベースのエラーメッセージをそのままモデルに返して修正を依頼します。数回で直らなければ打ち切り、スキーマの補足を見直してください。失敗が続く場合は、プロンプトに情報が足りないことがほとんどです。',
           '自分のデータベースに関する質問を10〜20件と、確認済みの正解を用意しておき、モデル、量子化、プロンプトを変えるたびに再実行します。[BIRD](https://bird-bench.github.io/)や[Spider 2.0](https://spider2-sql.github.io/)などの公開Text-to-SQLベンチマークは候補の絞り込みに役立ちますが、そのスコアから自分のスキーマでの性能は分かりません。',
+          'DuckDBを使う場合は、もう一段の制限が必要です。SQL文からCOPYやread_csvでファイルを読み書きできるためです。データを読み込んだ後に SET enable_external_access = false; を実行し、続けて SET lock_configuration = true; で設定を固定してください。[DuckDBのセキュリティに関するドキュメント](https://duckdb.org/docs/stable/operations_manual/securing_duckdb/overview)によると、外部アクセスを無効にするとATTACH、COPY、read_csvなどは外部のファイルにアクセスできなくなります。',
         ],
       },
       whoShouldUse: {
@@ -649,6 +674,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           {
             q: 'LLMでローカルにデータ分析するには、どんなハードウェアが必要ですか？',
             a: 'モデルの重みとコンテキストの両方が収まる必要があり、GPUのVRAMかMacのユニファイドメモリに載せるのが理想です。スキーマが大きいほど長いコンテキストとメモリが必要になるため、モデルファイルだけでなく、現実的に最も大きいプロンプトを基準に選んでください。',
+          },
+          {
+            q: 'アンケートの自由記述もローカルLLMで分析できますか？',
+            a: 'できます。表全体を一度に渡さず、スクリプトで1行ずつモデルに送り、あらかじめ決めたカテゴリ（例：価格、品質、サポート、その他）のどれかを返させて、件数の集計はpandasで行います。Ollamaでは[構造化出力](https://docs.ollama.com/capabilities/structured-outputs)でJSONスキーマを指定し、応答の形をそろえられます。分類は誤ることがあるので、一部の行を人が確認してください。',
           },
         ],
       },
@@ -1415,6 +1444,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '<strong>오류 없이 실행되는 쿼리도 틀린 결과를 반환할 수 있으므로 두 가지를 모두 확인하십시오.</strong> 모델에는 읽기 전용 연결만 제공합니다. SQLite는 [URI에 mode=ro를 지정](https://www.sqlite.org/uri.html)해 파일을 열 수 있고(URI 파일 이름 기능을 활성화해야 합니다), PostgreSQL에서는 필요한 테이블에 [SELECT 권한만 부여한](https://www.postgresql.org/docs/current/sql-grant.html) 역할을 사용할 수 있습니다.',
           '쿼리가 실패하면 데이터베이스의 오류 메시지를 모델에 붙여 넣고 수정본을 요청하십시오. 몇 번 시도해도 해결되지 않으면 중단하고 스키마 설명을 보완하십시오. 실패가 반복되면 대개 프롬프트에 정보가 빠져 있기 때문입니다.',
           '자신의 데이터베이스에서 뽑은 10~20개의 질문과 검증한 정답으로 작은 테스트 세트를 만들고, 모델, 양자화, 프롬프트를 바꿀 때마다 다시 실행하십시오. [BIRD](https://bird-bench.github.io/)와 [Spider 2.0](https://spider2-sql.github.io/) 같은 공개 Text-to-SQL 벤치마크는 후보를 추리는 데 도움이 되지만, 그 점수로는 모델이 내 스키마를 어떻게 처리하는지 알 수 없습니다.',
+          'DuckDB를 사용한다면 제한이 한 단계 더 필요합니다. SQL 문으로 COPY나 read_csv를 실행해 파일을 읽고 쓸 수 있기 때문입니다. 데이터를 불러온 뒤 SET enable_external_access = false; 를 실행하고, 이어서 SET lock_configuration = true; 로 설정을 잠그십시오. [DuckDB 보안 문서](https://duckdb.org/docs/stable/operations_manual/securing_duckdb/overview)에 따르면 외부 접근을 끄면 ATTACH, COPY, read_csv 등이 외부 파일에 접근할 수 없게 됩니다.',
         ],
       },
       whoShouldUse: {
