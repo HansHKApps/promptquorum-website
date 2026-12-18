@@ -1,0 +1,960 @@
+
+## 2026-12-18 (vs 6732a6af755ca59e1ac93abdadc303f23f281753)
+- Hillnote is a notes workspace for Mac, Windows, iPhone, iPad and Android that stores your work as plain Markdown files on your own device and adds AI on top: local models through a built-in Ollama engine and Apple Intelligence, optional cloud models and optional sync. The App Store lists Rajath Bail
+- **Hillnote is a Markdown notes workspace for Mac, Windows, iPhone, iPad and Android that keeps files on your own disk and adds local AI and optional cloud models.** The apps send anonymous usage analytics by default, which you can switch off.
+- Per the maker, no: notes are plain Markdown files in a folder you choose, editing and local AI work offline without sign-up, and sync is off until you turn it on. Cloud models, sync, publishing and anonymous analytics use the internet.
+- Maintenance: desktop version 0.46.0 was released on 15 December 2026, the Android app was updated on 12 December and the iPhone app on 13 December 2026, so no stale-project warning applies.
+- Cost: a free plan plus paid Plus, Pro and Team plans; the figures are in the Get It table.
+- AI: a built-in Ollama engine on desktop, Apple Intelligence or other on-device AI on phones, downloadable models on iPhone, and optional cloud models.
+- Licence: the terms call the core app proprietary; the GitHub repository holds only a README and release downloads.
+- Maker: Hillnote says it is built by Colloqi, a small software company in Bengaluru, India; the App Store seller is listed as Rajath Bail.
+- This review is based on hillnote.com, its privacy policy, terms and documentation, the GitHub releases and the store listings, read on 18 December 2026. PromptQuorum has not installed, run or benchmarked the app, so speed, note quality and answer quality are not assessed.
+- **Hillnote is a workspace app for writing, planning and collecting ideas, built on plain Markdown files that stay on your device.** The App Store lists it as \"HillNote\" in the Productivity category from the seller Rajath Bail, and the first iPhone release dates from 16 June 2026; the site and the 
+- [Hillnote on the App Store](https://apps.apple.com/app/hillnote/id6754959344), free download
+- Free $0; Plus $20/year; Pro $200/year or $20/month; Team $1,000/year (20 members)
+- Not published; [the GitHub repository](https://github.com/Rajathbail/hillnote) holds a README only
+- Version reviewed: desktop 0.46.0 (15 December 2026, GitHub). The App Store lists 0.33.86 (13 December 2026) and Google Play 0.33.86 (12 December 2026); phone and desktop use separate version numbers, and the latest Mac download is an Apple-silicon build. The website quotes prices in US dollars only,
+- **The maker's [desktop page](https://hillnote.com/desktop) names Apple-silicon and Intel Macs and Windows 10/11; the App Store asks for iOS or iPadOS 16.0 or later.**
+- macOS (Apple silicon and Intel, per the maker) or Windows 10/11
+- Downloads need iOS 26; Gemma 4 E2B is for 8 GB iPhones; an in-app check tests the phone
+- Ollama is built in (a running system Ollama is used instead); Apple Intelligence where available
+- Not needed for local use, per the maker; premium models and sync need sign-in
+- No RAM, VRAM or disk figures are given for local models on the desktop; each model tile shows its disk size.
+- The maker's docs say a short first-run setup takes about two minutes; you pick a language, a setup, a theme and whether to use local AI, and the app then creates your first workspace.
+- Use a local model through the built-in Ollama engine or Apple Intelligence (setup offers a Gemma 4 download), let Auto mode use cloud models once you sign in, or add your own API key on a paid plan.
+- **Every item below comes from the maker's site, documentation, release notes or store listings; none has been independently tested.**
+- **Local and cloud AI.** The built-in Ollama engine runs models from Ollama and Hugging Face on the desktop; premium models from OpenAI, Anthropic, Google and xAI are optional, and Auto mode mixes both.
+- **New in 0.46.0.** A Board view, spreadsheet-style formulas, forms for synced workspaces, slash commands and Settings › Global switches that turn off all AI, only cloud AI, sign-in and cloud, or all internet access, per the [release notes](https://github.com/Rajathbail/hillnote/releases/latest).
+- Per the [docs](https://hillnote.com/docs/local-models), local models and Apple Intelligence work offline, and local AI is not available in the web app at app.hillnote.com.
+- **Your documents stay on your disk while sync is off, but the apps send anonymous usage analytics by default.** The [privacy policy](https://hillnote.com/privacy) (dated 16 December 2026) says the desktop app and web app send usage events to Google Analytics and the phone apps to Google Analytics fo
+- With sync on, the policy lists your email address for sign-in, an optional display name, sync and activity metadata, collaboration roles, channel messages, published content and billing status. Synced workspaces are stored on AWS. The service can read synced notes that have no password, which is wha
+- Premium AI use is optional: queries and content go to the model provider's servers and may be used for model training under that provider's policy. According to the [documentation](https://hillnote.com/docs/privacy-and-your-data), dictation with the Auto engine sends Whisper recordings over ten minu
+- These are the maker's declarations, not audit results, and PromptQuorum has not inspected network traffic. The [security page](https://hillnote.com/security) says nothing leaves the device until you turn on sync, which reads narrower than the analytics section of the privacy policy, so go by the pol
+- **Licence.** The core app is proprietary, so its source cannot be inspected.
+- **Mobile versus desktop.** The phone apps and the desktop app use separate version numbers, and the sources give no full feature-by-feature comparison.
+- **Intel Mac and Linux.** The maker names Intel Macs and Linux in places, but the latest release has no file for either.
+- **Company.** Colloqi is named as the maker, but the pages checked give no registered legal entity or postal address.
+- The maker's desktop page lists Intel Macs and the download page title mentions Linux, but the 0.46.0 release holds only an Apple-silicon Mac build and a Windows installer. No Intel Mac or Linux file was found.
+- On the desktop, the built-in Ollama engine takes models from the Ollama library and Hugging Face, and setup offers Gemma 4. On iPhone, the App Store version history lists downloadable Gemma 3, Qwen3 and Gemma 4 E2B models.
+- The README says \"Currently: v0.40.9\", but the latest release is 0.46.0, so the README is out of date; this review uses the release.
+- Can I cancel a paid Hillnote plan?
+- The pricing page says you can cancel at any time, keep access until the end of the billing period and then return to Free; your local files stay on your disk.
+- Hillnote offers plain Markdown notes on your own disk, local AI, optional cloud models and sync, and it shipped six releases between 16 November and 15 December 2026. Against that, the core app is proprietary, usage analytics are on by default, the latest release has no Intel Mac or Linux file, and 
+- [Hillnote download page](https://hillnote.com/download) — platforms and download links, accessed 18 December 2026.
+- [Hillnote desktop page](https://hillnote.com/desktop) — supported desktop systems, accessed 18 December 2026.
+- [Hillnote pricing](https://hillnote.com/pricing) — plans, credits and cancellation, accessed 18 December 2026.
+- [Hillnote privacy policy](https://hillnote.com/privacy) — analytics, sync and AI data flow, accessed 18 December 2026.
+- [Hillnote terms of service](https://hillnote.com/terms) — licence of the app, accessed 18 December 2026.
+- [Hillnote documentation](https://hillnote.com/docs/privacy-and-your-data) — privacy, dictation and local AI, accessed 18 December 2026.
+- [Hillnote security page](https://hillnote.com/security) — encryption and sync statements, accessed 18 December 2026.
+- [About Hillnote](https://hillnote.com/about) and [Colloqi](https://colloqi.com) — maker and location, accessed 18 December 2026.
+- [Hillnote on GitHub](https://github.com/Rajathbail/hillnote) — README, releases and assets, accessed 18 December 2026.
+- [Hillnote on the App Store](https://apps.apple.com/app/hillnote/id6754959344) — description, version history and requirements, accessed 18 December 2026.
+- [Hillnote on Google Play](https://play.google.com/store/apps/details?id=com.hilltask.mobile.android) — listing and update date, accessed 18 December 2026.
+- Hillnote review: a local-first Markdown notes workspace for Mac, Windows, iPhone and Android with local AI through Ollama and Apple Intelligence, optional cloud models and sync. Plans, requirements, privacy, analytics and what the sources leave unconfirmed.
+- Hillnote ist ein Notiz-Workspace für Mac, Windows, iPhone, iPad und Android, der Ihre Arbeit als einfache Markdown-Dateien auf Ihrem eigenen Gerät ablegt und KI darüberlegt: lokale Modelle über eine eingebaute Ollama-Engine und Apple Intelligence, optionale Cloud-Modelle und optionale Synchronisieru
+- **Hillnote ist ein Markdown-Notiz-Workspace für Mac, Windows, iPhone, iPad und Android, der Dateien auf Ihrer Festplatte hält und lokale KI sowie optionale Cloud-Modelle ergänzt.** Die Apps senden standardmäßig anonyme Nutzungsanalysen, die Sie abschalten können.
+- Laut Hersteller nein: Notizen sind einfache Markdown-Dateien in einem Ordner Ihrer Wahl, Bearbeiten und lokale KI funktionieren offline ohne Registrierung, und die Synchronisierung ist aus, bis Sie sie einschalten. Cloud-Modelle, Sync, Veröffentlichen und anonyme Analysen nutzen das Internet.
+- Pflege: Die Desktop-Version 0.46.0 erschien am 15. Dezember 2026, die Android-App wurde am 12. und die iPhone-App am 13. Dezember 2026 aktualisiert; eine Warnung vor veralteten Projekten entfällt.
+- Kosten: ein Gratis-Tarif plus die kostenpflichtigen Tarife Plus, Pro und Team; die Beträge stehen in der Tabelle „Bezugsquelle“.
+- KI: eine eingebaute Ollama-Engine auf dem Desktop, Apple Intelligence oder andere KI auf dem Gerät auf Handys, herunterladbare Modelle auf dem iPhone sowie optionale Cloud-Modelle.
+- Lizenz: Die Nutzungsbedingungen nennen die Kern-App proprietär; das GitHub-Repository enthält nur eine README und Release-Downloads.
+- Hersteller: Hillnote nennt Colloqi als Entwickler, ein kleines Softwareunternehmen in Bengaluru, Indien; als App-Store-Verkäufer ist Rajath Bail eingetragen.
+- Diese Rezension stützt sich auf hillnote.com samt Datenschutzerklärung, Nutzungsbedingungen und Dokumentation, die GitHub-Releases und die Store-Einträge, geprüft am 18. Dezember 2026. PromptQuorum hat die App weder installiert noch ausgeführt oder gemessen; Geschwindigkeit, Notizqualität und Antwor
+- **Hillnote ist eine Workspace-App zum Schreiben, Planen und Sammeln von Ideen auf Basis einfacher Markdown-Dateien, die auf Ihrem Gerät bleiben.** Der App Store führt sie als „HillNote“ in der Kategorie Produktivität vom Verkäufer Rajath Bail; die erste iPhone-Version stammt vom 16. Juni 2026. Websi
+- [Hillnote im App Store](https://apps.apple.com/app/hillnote/id6754959344), kostenloser Download
+- Free 0 $; Plus 20 $/Jahr; Pro 200 $/Jahr oder 20 $/Monat; Team 1.000 $/Jahr (20 Personen)
+- Nicht veröffentlicht; [das GitHub-Repository](https://github.com/Rajathbail/hillnote) enthält nur eine README
+- Geprüfte Version: Desktop 0.46.0 (15. Dezember 2026, GitHub). Der App Store nennt 0.33.86 (13. Dezember 2026), Google Play 0.33.86 (12. Dezember 2026); Handy und Desktop nutzen getrennte Versionsnummern, und der neueste Mac-Download ist ein Build für Apple Silicon. Die Website nennt Preise nur in US
+- **Die [Desktop-Seite](https://hillnote.com/desktop) des Herstellers nennt Macs mit Apple Silicon und Intel sowie Windows 10/11; der App Store verlangt iOS oder iPadOS 16.0 oder neuer.**
+- macOS (Apple Silicon und Intel laut Hersteller) oder Windows 10/11
+- Downloads brauchen iOS 26; Gemma 4 E2B für iPhones mit 8 GB; ein In-App-Test prüft das Gerät
+- Ollama ist eingebaut (ein laufendes System-Ollama wird stattdessen genutzt); Apple Intelligence, wo verfügbar
+- Laut Hersteller für lokale Nutzung nicht nötig; Premium-Modelle und Sync brauchen eine Anmeldung
+- Für lokale Modelle auf dem Desktop werden keine Angaben zu RAM, VRAM oder Speicherplatz gemacht; jede Modellkachel zeigt ihre Größe.
+- Ersteinrichtung durchlaufen
+- Laut Dokumentation des Herstellers dauert die kurze Ersteinrichtung etwa zwei Minuten: Sie wählen Sprache, Setup, Design und ob Sie lokale KI nutzen, dann legt die App Ihren ersten Workspace an.
+- Nutzen Sie ein lokales Modell über die eingebaute Ollama-Engine oder Apple Intelligence (die Einrichtung bietet den Download von Gemma 4 an), lassen Sie nach der Anmeldung den Auto-Modus Cloud-Modelle nutzen, oder tragen Sie bei einem bezahlten Tarif einen eigenen API-Schlüssel ein.
+- **Alle folgenden Punkte stammen von der Website des Herstellers, der Dokumentation, den Release-Notizen oder den Store-Einträgen; keiner wurde unabhängig getestet.**
+- **Lokale und Cloud-KI.** Die eingebaute Ollama-Engine führt auf dem Desktop Modelle von Ollama und Hugging Face aus; Premium-Modelle von OpenAI, Anthropic, Google und xAI sind optional, und der Auto-Modus mischt beides.
+- **Neu in 0.46.0.** Eine Board-Ansicht, Formeln wie in einer Tabellenkalkulation, Formulare für synchronisierte Workspaces, Slash-Befehle und unter Settings › Global switches Schalter, die die gesamte KI, nur die Cloud-KI, Anmeldung und Cloud oder den gesamten Internetzugriff abschalten, laut den [Re
+- Laut [Dokumentation](https://hillnote.com/docs/local-models) laufen lokale Modelle und Apple Intelligence offline, und die Web-App unter app.hillnote.com hat keine lokale KI.
+- **Ihre Dokumente bleiben bei ausgeschaltetem Sync auf Ihrer Festplatte, die Apps senden aber standardmäßig anonyme Nutzungsanalysen.** Laut [Datenschutzerklärung](https://hillnote.com/privacy) (Stand 16. Dezember 2026) schicken Desktop- und Web-App Nutzungsereignisse an Google Analytics und die Hand
+- Bei eingeschaltetem Sync nennt die Erklärung Ihre E-Mail-Adresse zur Anmeldung, einen optionalen Anzeigenamen, Sync- und Aktivitätsmetadaten, Rollen bei der Zusammenarbeit, Channel-Nachrichten, veröffentlichte Inhalte und den Abrechnungsstatus. Synchronisierte Workspaces liegen bei AWS. Notizen ohne
+- Die Nutzung von Premium-KI ist optional: Anfragen und Inhalte gehen an die Server des Modellanbieters und können nach dessen Richtlinien zum Training verwendet werden. Laut [Dokumentation](https://hillnote.com/docs/privacy-and-your-data) schickt das Diktat mit der Auto-Engine Whisper-Aufnahmen über 
+- Das sind Erklärungen des Herstellers, keine Prüfergebnisse, und PromptQuorum hat den Netzwerkverkehr nicht untersucht. Die [Sicherheitsseite](https://hillnote.com/security) sagt, nichts verlasse das Gerät, bis Sie Sync einschalten; das ist enger formuliert als der Analyse-Abschnitt der Datenschutzer
+- **Lizenz.** Die Kern-App ist proprietär, ihr Quellcode lässt sich also nicht einsehen.
+- **Handy gegenüber Desktop.** Handy-Apps und Desktop-App nutzen getrennte Versionsnummern, und die Quellen bieten keinen vollständigen Funktionsvergleich.
+- **Intel-Mac und Linux.** Der Hersteller nennt Intel-Macs und Linux an manchen Stellen, das neueste Release enthält aber für beide keine Datei.
+- **Unternehmen.** Colloqi wird als Entwickler genannt, die geprüften Seiten nennen aber keine eingetragene Rechtsform und keine Postanschrift.
+- Die Desktop-Seite des Herstellers nennt Intel-Macs und der Titel der Download-Seite erwähnt Linux, das Release 0.46.0 enthält aber nur einen Mac-Build für Apple Silicon und einen Windows-Installer. Eine Datei für Intel-Macs oder Linux wurde nicht gefunden.
+- Auf dem Desktop nimmt die eingebaute Ollama-Engine Modelle aus der Ollama-Bibliothek und von Hugging Face, und die Einrichtung bietet Gemma 4 an. Für das iPhone nennt der Versionsverlauf im App Store herunterladbare Modelle Gemma 3, Qwen3 und Gemma 4 E2B.
+- Die README sagt „Currently: v0.40.9“, das neueste Release ist aber 0.46.0; die README ist also veraltet, diese Rezension nutzt das Release.
+- Kann ich einen bezahlten Hillnote-Tarif kündigen?
+- Laut Preisseite können Sie jederzeit kündigen, behalten den Zugang bis zum Ende des Abrechnungszeitraums und wechseln dann zu Free; Ihre lokalen Dateien bleiben auf Ihrer Festplatte.
+- Hillnote bietet einfache Markdown-Notizen auf Ihrer eigenen Festplatte, lokale KI, optionale Cloud-Modelle und Sync und hat zwischen dem 16. November und dem 15. Dezember 2026 sechs Releases veröffentlicht. Dagegen ist die Kern-App proprietär, die Nutzungsanalyse ist standardmäßig an, das neueste Re
+- [Hillnote-Download-Seite](https://hillnote.com/download) — Plattformen und Download-Links, geprüft am 18. Dezember 2026.
+- [Hillnote-Desktop-Seite](https://hillnote.com/desktop) — unterstützte Desktop-Systeme, geprüft am 18. Dezember 2026.
+- [Hillnote-Preise](https://hillnote.com/pricing) — Tarife, Guthaben und Kündigung, geprüft am 18. Dezember 2026.
+- [Hillnote-Datenschutzerklärung](https://hillnote.com/privacy) — Analyse, Sync und KI-Datenfluss, geprüft am 18. Dezember 2026.
+- [Hillnote-Nutzungsbedingungen](https://hillnote.com/terms) — Lizenz der App, geprüft am 18. Dezember 2026.
+- [Hillnote-Dokumentation](https://hillnote.com/docs/privacy-and-your-data) — Datenschutz, Diktat und lokale KI, geprüft am 18. Dezember 2026.
+- [Hillnote-Sicherheitsseite](https://hillnote.com/security) — Angaben zu Verschlüsselung und Sync, geprüft am 18. Dezember 2026.
+- [Über Hillnote](https://hillnote.com/about) und [Colloqi](https://colloqi.com) — Entwickler und Standort, geprüft am 18. Dezember 2026.
+- [Hillnote auf GitHub](https://github.com/Rajathbail/hillnote) — README, Releases und Dateien, geprüft am 18. Dezember 2026.
+- [Hillnote im App Store](https://apps.apple.com/app/hillnote/id6754959344) — Beschreibung, Versionsverlauf und Anforderungen, geprüft am 18. Dezember 2026.
+- [Hillnote bei Google Play](https://play.google.com/store/apps/details?id=com.hilltask.mobile.android) — Eintrag und Aktualisierungsdatum, geprüft am 18. Dezember 2026.
+- Hillnote es un espacio de notas para Mac, Windows, iPhone, iPad y Android que guarda tu trabajo como archivos Markdown simples en tu propio dispositivo y le suma IA: modelos locales mediante un motor Ollama integrado y Apple Intelligence, modelos en la nube opcionales y sincronización opcional. La A
+- **Hillnote es un espacio de notas Markdown para Mac, Windows, iPhone, iPad y Android que guarda los archivos en tu disco y añade IA local y modelos en la nube opcionales.** Las apps envían analíticas anónimas de uso por defecto, que puedes desactivar.
+- Según el creador, no: las notas son archivos Markdown simples en una carpeta que eliges, la edición y la IA local funcionan sin conexión y sin registro, y la sincronización está desactivada hasta que la activas. Los modelos en la nube, la sincronización, la publicación y las analíticas anónimas usan
+- Mantenimiento: la versión de escritorio 0.46.0 salió el 15 de diciembre de 2026, la app de Android se actualizó el 12 y la de iPhone el 13 de diciembre de 2026, así que no se aplica ninguna advertencia de proyecto abandonado.
+- Coste: un plan gratuito y los planes de pago Plus, Pro y Team; las cifras están en la tabla «Cómo conseguirla».
+- IA: un motor Ollama integrado en escritorio, Apple Intelligence u otra IA en el dispositivo en el móvil, modelos descargables en iPhone, y modelos en la nube opcionales.
+- Licencia: las condiciones califican la app principal de propietaria; el repositorio de GitHub solo contiene un README y descargas de versiones.
+- Creador: Hillnote dice que la desarrolla Colloqi, una pequeña empresa de software de Bengaluru (India); como vendedor en la App Store figura Rajath Bail.
+- Esta reseña se basa en hillnote.com, su política de privacidad, sus condiciones y su documentación, las versiones de GitHub y las fichas de las tiendas, consultadas el 18 de diciembre de 2026. PromptQuorum no ha instalado, ejecutado ni medido la app, así que no se evalúan la velocidad ni la calidad 
+- **Hillnote es una app de espacio de trabajo para escribir, planificar y reunir ideas, basada en archivos Markdown simples que se quedan en tu dispositivo.** La App Store la lista como «HillNote» en la categoría Productividad, del vendedor Rajath Bail, y la primera versión para iPhone es del 16 de ju
+- [Hillnote en la App Store](https://apps.apple.com/app/hillnote/id6754959344), descarga gratuita
+- Free $0; Plus $20/año; Pro $200/año o $20/mes; Team $1.000/año (20 miembros)
+- No publicado; [el repositorio de GitHub](https://github.com/Rajathbail/hillnote) solo contiene un README
+- Versión revisada: escritorio 0.46.0 (15 de diciembre de 2026, GitHub). La App Store indica 0.33.86 (13 de diciembre de 2026) y Google Play 0.33.86 (12 de diciembre de 2026); móvil y escritorio usan números de versión distintos, y la descarga de Mac más reciente es una versión para Apple silicon. El 
+- **La [página de escritorio](https://hillnote.com/desktop) del creador menciona Mac con Apple silicon e Intel y Windows 10/11; la App Store pide iOS o iPadOS 16.0 o posterior.**
+- macOS (Apple silicon e Intel, según el creador) o Windows 10/11
+- Las descargas requieren iOS 26; Gemma 4 E2B es para iPhone de 8 GB; la app comprueba el móvil
+- Ollama viene integrado (si hay un Ollama del sistema en marcha, se usa ese); Apple Intelligence donde exista
+- No hace falta para uso local, según el creador; los modelos premium y la sincronización piden sesión
+- No se indican cifras de RAM, VRAM ni espacio en disco para los modelos locales en escritorio; cada ficha de modelo muestra su tamaño.
+- Completa la configuración inicial
+- Según la documentación del creador, la breve configuración inicial dura unos dos minutos: eliges idioma, un perfil, un tema y si quieres usar IA local, y después la app crea tu primer espacio de trabajo.
+- Usa un modelo local con el motor Ollama integrado o Apple Intelligence (la configuración ofrece descargar Gemma 4), deja que el modo Auto use modelos en la nube cuando inicies sesión, o añade tu propia clave de API en un plan de pago.
+- **Cada punto siguiente procede del sitio del creador, su documentación, las notas de versión o las fichas de las tiendas; ninguno se ha probado de forma independiente.**
+- **IA local y en la nube.** El motor Ollama integrado ejecuta en el escritorio modelos de Ollama y Hugging Face; los modelos premium de OpenAI, Anthropic, Google y xAI son opcionales, y el modo Auto combina ambos.
+- **Novedades de la 0.46.0.** Una vista de tablero, fórmulas como en una hoja de cálculo, formularios para espacios sincronizados, comandos con barra y los interruptores de Settings › Global switches, que apagan toda la IA, solo la IA en la nube, el inicio de sesión y la nube, o todo el acceso a inter
+- Según la [documentación](https://hillnote.com/docs/local-models), los modelos locales y Apple Intelligence funcionan sin conexión, y la IA local no está disponible en la app web de app.hillnote.com.
+- **Tus documentos se quedan en tu disco con la sincronización desactivada, pero las apps envían analíticas anónimas de uso por defecto.** La [política de privacidad](https://hillnote.com/privacy) (actualizada el 16 de diciembre de 2026) dice que la app de escritorio y la web envían eventos de uso a G
+- Con la sincronización activada, la política enumera tu correo para iniciar sesión, un nombre visible opcional, metadatos de sincronización y actividad, roles de colaboración, mensajes de canal, contenido publicado y estado de facturación. Los espacios sincronizados se almacenan en AWS. El servicio p
+- El uso de IA premium es opcional: las consultas y el contenido van a los servidores del proveedor del modelo y pueden usarse para entrenar modelos según la política de ese proveedor. Según la [documentación](https://hillnote.com/docs/privacy-and-your-data), el dictado con el motor Auto envía a la nu
+- Son declaraciones del creador, no resultados de una auditoría, y PromptQuorum no ha inspeccionado el tráfico de red. La [página de seguridad](https://hillnote.com/security) dice que nada sale del dispositivo hasta que activas la sincronización, lo que suena más estrecho que el apartado de analíticas
+- **Licencia.** La app principal es propietaria, por lo que su código no se puede inspeccionar.
+- **Móvil frente a escritorio.** Las apps móviles y la de escritorio usan números de versión distintos, y las fuentes no ofrecen una comparación completa de funciones.
+- **Mac con Intel y Linux.** El creador menciona en algunos sitios los Mac con Intel y Linux, pero la última versión no incluye archivo para ninguno.
+- **Empresa.** Se nombra a Colloqi como creador, pero las páginas consultadas no dan una entidad legal registrada ni una dirección postal.
+- La página de escritorio del creador incluye los Mac con Intel y el título de la página de descarga menciona Linux, pero la versión 0.46.0 solo contiene una versión de Mac para Apple silicon y un instalador de Windows. No se encontró ningún archivo para Mac con Intel ni para Linux.
+- En escritorio, el motor Ollama integrado admite modelos de la biblioteca de Ollama y de Hugging Face, y la configuración ofrece Gemma 4. En iPhone, el historial de versiones de la App Store menciona modelos descargables Gemma 3, Qwen3 y Gemma 4 E2B.
+- El README dice «Currently: v0.40.9», pero la última versión es la 0.46.0, así que el README está desactualizado; esta reseña usa la versión publicada.
+- ¿Puedo cancelar un plan de pago de Hillnote?
+- La página de precios dice que puedes cancelar cuando quieras, conservar el acceso hasta el final del periodo de facturación y volver después a Free; tus archivos locales se quedan en tu disco.
+- Hillnote ofrece notas Markdown simples en tu propio disco, IA local, modelos en la nube y sincronización opcionales, y publicó seis versiones entre el 16 de noviembre y el 15 de diciembre de 2026. En contra, la app principal es propietaria, las analíticas de uso están activadas por defecto, la últim
+- [Página de descarga de Hillnote](https://hillnote.com/download) — plataformas y enlaces de descarga, consultado el 18 de diciembre de 2026.
+- [Página de escritorio de Hillnote](https://hillnote.com/desktop) — sistemas de escritorio compatibles, consultado el 18 de diciembre de 2026.
+- [Precios de Hillnote](https://hillnote.com/pricing) — planes, créditos y cancelación, consultado el 18 de diciembre de 2026.
+- [Política de privacidad de Hillnote](https://hillnote.com/privacy) — analíticas, sincronización y flujo de datos de la IA, consultado el 18 de diciembre de 2026.
+- [Condiciones de servicio de Hillnote](https://hillnote.com/terms) — licencia de la app, consultado el 18 de diciembre de 2026.
+- [Documentación de Hillnote](https://hillnote.com/docs/privacy-and-your-data) — privacidad, dictado e IA local, consultado el 18 de diciembre de 2026.
+- [Página de seguridad de Hillnote](https://hillnote.com/security) — declaraciones sobre cifrado y sincronización, consultado el 18 de diciembre de 2026.
+- [Acerca de Hillnote](https://hillnote.com/about) y [Colloqi](https://colloqi.com) — creador y ubicación, consultado el 18 de diciembre de 2026.
+- [Hillnote en GitHub](https://github.com/Rajathbail/hillnote) — README, versiones y archivos, consultado el 18 de diciembre de 2026.
+- [Hillnote en la App Store](https://apps.apple.com/app/hillnote/id6754959344) — descripción, historial de versiones y requisitos, consultado el 18 de diciembre de 2026.
+- [Hillnote en Google Play](https://play.google.com/store/apps/details?id=com.hilltask.mobile.android) — ficha y fecha de actualización, consultado el 18 de diciembre de 2026.
+- Hillnote est un espace de notes pour Mac, Windows, iPhone, iPad et Android qui conserve votre travail sous forme de simples fichiers Markdown sur votre propre appareil et y ajoute de l’IA : modèles locaux via un moteur Ollama intégré et Apple Intelligence, modèles cloud en option et synchronisation 
+- **Hillnote est un espace de notes Markdown pour Mac, Windows, iPhone, iPad et Android qui garde les fichiers sur votre disque et ajoute de l’IA locale et des modèles cloud en option.** Les applis envoient par défaut des statistiques d’usage anonymes, désactivables.
+- Selon le créateur, non : les notes sont de simples fichiers Markdown dans un dossier de votre choix, l’édition et l’IA locale fonctionnent hors ligne sans inscription, et la synchro est désactivée tant que vous ne l’activez pas. Les modèles cloud, la synchro, la publication et les statistiques anony
+- Maintenance : la version bureau 0.46.0 est sortie le 15 décembre 2026, l’appli Android a été mise à jour le 12 et l’appli iPhone le 13 décembre 2026 ; aucun avertissement de projet délaissé ne s’applique.
+- Coût : une offre gratuite et les offres payantes Plus, Pro et Team ; les montants figurent dans le tableau « Où l’obtenir ».
+- IA : un moteur Ollama intégré sur ordinateur, Apple Intelligence ou une autre IA sur l’appareil sur mobile, des modèles à télécharger sur iPhone, plus des modèles cloud en option.
+- Licence : les conditions qualifient l’appli principale de propriétaire ; le dépôt GitHub ne contient qu’un README et des téléchargements de versions.
+- Créateur : Hillnote indique être développé par Colloqi, une petite société de logiciels de Bengaluru, en Inde ; le vendeur indiqué sur l’App Store est Rajath Bail.
+- Ce test s’appuie sur hillnote.com, sa politique de confidentialité, ses conditions et sa documentation, les versions GitHub et les fiches des boutiques, consultées le 18 décembre 2026. PromptQuorum n’a ni installé, ni exécuté, ni mesuré l’appli : la vitesse, la qualité des notes et celle des réponse
+- **Hillnote est une appli d’espace de travail pour écrire, planifier et rassembler des idées, fondée sur de simples fichiers Markdown qui restent sur votre appareil.** L’App Store la présente comme « HillNote » dans la catégorie Productivité, du vendeur Rajath Bail ; la première version iPhone date d
+- [Hillnote sur l’App Store](https://apps.apple.com/app/hillnote/id6754959344), téléchargement gratuit
+- Free 0 $ ; Plus 20 $/an ; Pro 200 $/an ou 20 $/mois ; Team 1 000 $/an (20 membres)
+- Non publié ; [le dépôt GitHub](https://github.com/Rajathbail/hillnote) ne contient qu’un README
+- Version testée : bureau 0.46.0 (15 décembre 2026, GitHub). L’App Store indique 0.33.86 (13 décembre 2026) et Google Play 0.33.86 (12 décembre 2026) ; mobile et bureau ont des numéros de version distincts, et le dernier téléchargement Mac est une version Apple silicon. Le site donne les prix en dolla
+- **La [page bureau](https://hillnote.com/desktop) du créateur cite les Mac Apple silicon et Intel ainsi que Windows 10/11 ; l’App Store demande iOS ou iPadOS 16.0 ou plus récent.**
+- macOS (Apple silicon et Intel, selon le créateur) ou Windows 10/11
+- Téléchargements sous iOS 26 ; Gemma 4 E2B vise les iPhone 8 Go ; un test intégré évalue l’appareil
+- Ollama est intégré (un Ollama système déjà lancé est utilisé à sa place) ; Apple Intelligence si disponible
+- Inutile en usage local selon le créateur ; les modèles premium et la synchro demandent une connexion
+- Aucun chiffre de RAM, de VRAM ou d’espace disque n’est donné pour les modèles locaux sur ordinateur ; chaque vignette de modèle affiche sa taille.
+- Faire la configuration initiale
+- D’après la documentation du créateur, la courte configuration initiale prend environ deux minutes : vous choisissez la langue, un profil, un thème et l’usage ou non d’une IA locale, puis l’appli crée votre premier espace de travail.
+- Utilisez un modèle local via le moteur Ollama intégré ou Apple Intelligence (la configuration propose de télécharger Gemma 4), laissez le mode Auto recourir aux modèles cloud une fois connecté, ou ajoutez votre propre clé API avec une offre payante.
+- **Chaque point ci-dessous vient du site du créateur, de la documentation, des notes de version ou des fiches des boutiques ; aucun n’a été testé de façon indépendante.**
+- **IA locale et cloud.** Le moteur Ollama intégré exécute sur ordinateur des modèles d’Ollama et de Hugging Face ; les modèles premium d’OpenAI, Anthropic, Google et xAI sont en option, et le mode Auto combine les deux.
+- **Nouveautés de la 0.46.0.** Une vue tableau Kanban, des formules de type tableur, des formulaires pour les espaces synchronisés, des commandes slash et, dans Settings › Global switches, des interrupteurs qui coupent toute l’IA, seulement l’IA cloud, la connexion et le cloud, ou tout accès internet,
+- D’après la [documentation](https://hillnote.com/docs/local-models), les modèles locaux et Apple Intelligence fonctionnent hors ligne, et l’IA locale n’existe pas dans l’appli web app.hillnote.com.
+- **Vos documents restent sur votre disque tant que la synchro est désactivée, mais les applis envoient par défaut des statistiques d’usage anonymes.** La [politique de confidentialité](https://hillnote.com/privacy) (mise à jour le 16 décembre 2026) indique que l’appli de bureau et l’appli web envoien
+- Avec la synchro, la politique cite votre adresse e-mail pour la connexion, un nom d’affichage facultatif, des métadonnées de synchro et d’activité, les rôles de collaboration, les messages de canal, les contenus publiés et l’état de facturation. Les espaces synchronisés sont stockés sur AWS. Les not
+- L’usage de l’IA premium est facultatif : requêtes et contenus partent vers les serveurs du fournisseur du modèle et peuvent servir à entraîner des modèles selon la politique de ce fournisseur. D’après la [documentation](https://hillnote.com/docs/privacy-and-your-data), la dictée avec le moteur Auto 
+- Ce sont des déclarations du créateur, pas des résultats d’audit, et PromptQuorum n’a pas inspecté le trafic réseau. La [page sécurité](https://hillnote.com/security) affirme que rien ne quitte l’appareil avant l’activation de la synchro, ce qui est plus restrictif que la section statistiques de la p
+- **Licence.** L’appli principale est propriétaire : son code source ne peut pas être inspecté.
+- **Mobile et ordinateur.** Les applis mobiles et l’appli de bureau ont des numéros de version distincts, et les sources ne proposent pas de comparaison complète des fonctions.
+- **Mac Intel et Linux.** Le créateur cite par endroits les Mac Intel et Linux, mais la dernière version ne contient de fichier pour aucun des deux.
+- **Société.** Colloqi est nommé comme créateur, mais les pages consultées ne donnent ni entité juridique immatriculée ni adresse postale.
+- La page bureau du créateur cite les Mac Intel et le titre de la page de téléchargement mentionne Linux, mais la version 0.46.0 ne contient qu’une version Mac Apple silicon et un installeur Windows. Aucun fichier pour Mac Intel ou Linux n’a été trouvé.
+- Sur ordinateur, le moteur Ollama intégré accepte des modèles de la bibliothèque Ollama et de Hugging Face, et la configuration propose Gemma 4. Sur iPhone, l’historique des versions de l’App Store cite les modèles téléchargeables Gemma 3, Qwen3 et Gemma 4 E2B.
+- Le README indique « Currently: v0.40.9 » alors que la dernière version est la 0.46.0 : il est donc périmé, et ce test s’appuie sur la version publiée.
+- Puis-je résilier une offre payante Hillnote ?
+- La page des tarifs indique que vous pouvez résilier à tout moment, garder l’accès jusqu’à la fin de la période facturée puis revenir à Free ; vos fichiers locaux restent sur votre disque.
+- Hillnote propose de simples notes Markdown sur votre propre disque, une IA locale, des modèles cloud et une synchro en option, et a publié six versions entre le 16 novembre et le 15 décembre 2026. En contrepartie, l’appli principale est propriétaire, les statistiques d’usage sont activées par défaut
+- [Page de téléchargement de Hillnote](https://hillnote.com/download) — plateformes et liens de téléchargement, consulté le 18 décembre 2026.
+- [Page bureau de Hillnote](https://hillnote.com/desktop) — systèmes pris en charge, consulté le 18 décembre 2026.
+- [Tarifs de Hillnote](https://hillnote.com/pricing) — offres, crédits et résiliation, consulté le 18 décembre 2026.
+- [Politique de confidentialité de Hillnote](https://hillnote.com/privacy) — statistiques, synchro et flux de données de l’IA, consulté le 18 décembre 2026.
+- [Conditions d’utilisation de Hillnote](https://hillnote.com/terms) — licence de l’appli, consulté le 18 décembre 2026.
+- [Documentation de Hillnote](https://hillnote.com/docs/privacy-and-your-data) — confidentialité, dictée et IA locale, consulté le 18 décembre 2026.
+- [Page sécurité de Hillnote](https://hillnote.com/security) — déclarations sur le chiffrement et la synchro, consulté le 18 décembre 2026.
+- [À propos de Hillnote](https://hillnote.com/about) et [Colloqi](https://colloqi.com) — créateur et localisation, consulté le 18 décembre 2026.
+- [Hillnote sur GitHub](https://github.com/Rajathbail/hillnote) — README, versions et fichiers, consulté le 18 décembre 2026.
+- [Hillnote sur l’App Store](https://apps.apple.com/app/hillnote/id6754959344) — description, historique des versions et configuration requise, consulté le 18 décembre 2026.
+- [Hillnote sur Google Play](https://play.google.com/store/apps/details?id=com.hilltask.mobile.android) — fiche et date de mise à jour, consulté le 18 décembre 2026.
+- Hillnoteは、Mac、Windows、iPhone、iPad、Android向けのノート環境です。作業内容を自分の端末上のMarkdownファイルとして保存し、その上にAIを重ねます。内蔵OllamaエンジンとApple Intelligenceによる端末内モデル、任意のクラウドモデル、任意の同期に対応します。App Storeの販売元はRajath Bailです。このレビューは[ダウンロードページ](https://hillnote.com/download)、[料金ページ](https://hillnote.com/pricing)、プライバシーポリシー、利用規約、ドキュメント、[G
+- **HillnoteはMac、Windows、iPhone、iPad、Android向けのMarkdownノート環境で、ファイルを自分のディスクに保存し、端末内AIと任意のクラウドモデルを加えます。**アプリは初期状態で匿名の利用状況データを送信しますが、オフにできます。
+- 開発者の説明では不要です。ノートは自分で選んだフォルダ内の通常のMarkdownファイルで、編集と端末内AIはサインアップなしでオフラインで使え、同期はオンにするまでオフです。クラウドモデル、同期、公開、匿名の利用状況送信はインターネットを使います。
+- メンテナンス：デスクトップ版0.46.0は2026年12月15日に公開され、Android版は2026年12月12日、iPhone版は12月13日に更新されたため、更新停止の警告は付きません。
+- 費用：無料プランと、有料のPlus、Pro、Teamプラン。金額は「入手方法」の表にあります。
+- AI：デスクトップは内蔵Ollamaエンジン、スマートフォンはApple Intelligenceなどの端末内AI、ダウンロード型モデルはiPhone。クラウドモデルは任意です。
+- ライセンス：利用規約は本体アプリをプロプライエタリとしており、GitHubリポジトリにはREADMEとリリースのダウンロードしかありません。
+- 開発元：Hillnoteは、インド・ベンガルールの小規模ソフトウェア会社Colloqiが開発していると説明しています。App Storeの販売元はRajath Bailです。
+- このレビューは、2026年12月18日に確認したhillnote.com（プライバシーポリシー、利用規約、ドキュメントを含む）、GitHubのリリース、各ストアの掲載情報に基づきます。PromptQuorumはアプリをインストール・実行・計測していないため、速度、ノートの品質、回答品質は評価していません。
+- **Hillnoteは、端末内に残る通常のMarkdownファイルを土台に、書く、計画する、アイデアを集めるためのワークスペースアプリです。**App Storeでは「HillNote」の名で「仕事効率化」カテゴリに載り、販売元はRajath Bailです。iPhone版の初回リリースは2026年6月16日で、サイトとアプリでは「Hillnote」と表記されています。[会社紹介ページ](https://hillnote.com/about)は、[Colloqi](https://colloqi.com)が開発していると記載しています。
+- [App StoreのHillnote](https://apps.apple.com/app/hillnote/id6754959344)、無料ダウンロード
+- Free $0、Plus 年$20、Pro 年$200または月$20、Team 年$1,000（20人まで）
+- 非公開。[GitHubリポジトリ](https://github.com/Rajathbail/hillnote)にはREADMEのみ
+- 確認したバージョン：デスクトップ版0.46.0（2026年12月15日、GitHub）。App Storeは0.33.86（2026年12月13日）、Google Playは0.33.86（2026年12月12日）と表示しており、スマートフォン版とデスクトップ版は別のバージョン番号を使い、最新のMac版ダウンロードはApple silicon向けです。サイトの価格は米ドル表記のみで、各国ストアのアプリ内課金価格は確認していません。
+- **開発者の[デスクトップページ](https://hillnote.com/desktop)はApple siliconとIntelのMac、Windows 10/11を挙げており、App StoreはiOSまたはiPadOS 16.0以降を要件としています。**
+- macOS（開発者によるとApple siliconとIntel）またはWindows 10/11
+- ダウンロードはiOS 26以降。Gemma 4 E2Bはメモリ8GBのiPhone向け。アプリ内で確認可能
+- Ollamaを内蔵（起動中のシステムのOllamaがあればそれを使用）。対応環境ではApple Intelligence
+- 開発者によるとローカル利用では不要。プレミアムモデルと同期はサインインが必要
+- デスクトップの端末内モデルについて、RAM、VRAM、ディスク容量の数値は示されていません。各モデルのタイルにはディスクサイズが表示されます。
+- 開発者のドキュメントによると、初回の短いセットアップは約2分です。言語、用途に合った構成、テーマ、端末内AIを使うかを選ぶと、アプリが最初のワークスペースを作成します。
+- 内蔵OllamaエンジンまたはApple Intelligenceの端末内モデルを使う（初期設定でGemma 4のダウンロードを提案）、サインイン後にAutoモードでクラウドモデルを使う、有料プランで自分のAPIキーを追加する、のいずれかを選びます。
+- **以下の項目はすべて、開発者の公式サイト、ドキュメント、リリースノート、各ストアの掲載情報に基づくもので、独立した検証は行っていません。**
+- **端末内AIとクラウドAI。**内蔵OllamaエンジンがデスクトップでOllamaとHugging Faceのモデルを実行します。OpenAI、Anthropic、Google、xAIのプレミアムモデルは任意で、Autoモードは両方を使い分けます。
+- **0.46.0の新機能。**ボード表示、表計算のような数式、同期済みワークスペース向けのフォーム、スラッシュコマンド、そしてSettings › Global switchesのスイッチ（すべてのAI、クラウドAIのみ、サインインとクラウド、すべてのインターネット接続をオフ）。[リリースノート](https://github.com/Rajathbail/hillnote/releases/latest)に基づきます。
+- [ドキュメント](https://hillnote.com/docs/local-models)によると、端末内モデルとApple Intelligenceはオフラインで動作し、Web版app.hillnote.comには端末内AIがありません。
+- **同期がオフの間、文書はディスク上に残りますが、アプリは初期状態で匿名の利用状況データを送信します。**[プライバシーポリシー](https://hillnote.com/privacy)（2026年12月16日更新）によると、デスクトップ版とWeb版は利用イベントをGoogle Analyticsに、スマートフォン版はGoogle Analytics for Firebaseに送り、GoogleはIPアドレスから市区町村レベルのおおよその位置を推定します。スマートフォン版はFirebase Crashlyticsでクラッシュレポートも送信します。ポリシーによると、ノート、タイトル、検索語、
+- 同期をオンにすると、ポリシーはサインイン用のメールアドレス、任意の表示名、同期とアクティビティのメタデータ、共同編集の役割、チャンネルのメッセージ、公開コンテンツ、課金状況を挙げています。同期したワークスペースはAWSに保存されます。パスワードのないノートはサービス側から読めるため、検索、AI、ルーティン、公開が可能になります。パスワード保護したノートは端末上で暗号化され、鍵はHillnoteのサーバーに届かないとポリシーは述べています。チャンネルのメッセージはエンドツーエンド暗号化されません。
+- プレミアムAIの利用は任意で、クエリと内容はモデル提供元のサーバーに送られ、提供元のポリシーに従ってモデルの学習に使われる場合があります。[ドキュメント](https://hillnote.com/docs/privacy-and-your-data)によると、Autoエンジンの音声入力では、サインイン中は10分を超えるWhisperの録音がクラウドに送られ、音声アシスタントはクラウドで動作します。サイトの解析CookieはEU、EEA、英国、スイスでは同意するまでオフで、その他の地域ではオンです。ポリシーに広告SDKの記載はありません。
+- これらは開発者の申告であり、監査結果ではありません。PromptQuorumはネットワーク通信を検査していません。[セキュリティページ](https://hillnote.com/security)は同期をオンにするまで何も端末外に出ないとしていますが、これはプライバシーポリシーの利用状況データの項目より狭い書き方なので、ポリシーを基準にしてください。準拠法はインド法で、紛争はバンガロールの裁判所で扱われます。
+- **ライセンス。**本体アプリはプロプライエタリで、ソースコードは確認できません。
+- **スマートフォン版とデスクトップ版。**両者は別のバージョン番号を使っており、機能ごとの完全な比較は情報源にありません。
+- **Intel MacとLinux。**開発者はIntel MacやLinuxに触れている箇所がありますが、最新リリースにはどちらのファイルもありません。
+- **運営会社。**開発元としてColloqiが挙げられていますが、確認したページには登記上の法人名や所在地の記載がありません。
+- 開発者のデスクトップページはIntel Macを挙げ、ダウンロードページのタイトルはLinuxに触れていますが、0.46.0のリリースにはApple silicon向けMac版とWindowsインストーラーしかありません。Intel MacやLinux向けのファイルは見つかりませんでした。
+- デスクトップでは、内蔵OllamaエンジンがOllamaライブラリとHugging Faceのモデルを扱い、初期設定でGemma 4を提案します。iPhoneでは、App Storeのバージョン履歴にダウンロード可能なGemma 3、Qwen3、Gemma 4 E2Bが挙げられています。
+- READMEは「Currently: v0.40.9」としていますが、最新リリースは0.46.0です。READMEは古く、このレビューはリリースを基にしています。
+- 料金ページによると、いつでも解約でき、請求期間の終わりまで利用でき、その後はFreeに戻ります。ローカルのファイルはディスクに残ります。
+- Hillnoteは、自分のディスク上の通常のMarkdownノート、端末内AI、任意のクラウドモデルと同期を備え、2026年11月16日から12月15日の間に6回リリースされています。一方で、本体アプリはプロプライエタリで、利用状況の送信は初期状態でオン、最新リリースにはIntel MacやLinux向けのファイルがなく、速度と回答品質は未検証です。Markdownファイルに任意のAIを組み合わせたく、無料プランから始められる方に向きます。監査済みのプライバシー保証が必要な方は、ポリシーを証拠ではなく申告として読んでください。
+- [Hillnoteのダウンロードページ](https://hillnote.com/download) — 対応プラットフォームとダウンロードリンク。2026年12月18日確認。
+- [Hillnoteのデスクトップページ](https://hillnote.com/desktop) — 対応するデスクトップ環境。2026年12月18日確認。
+- [Hillnoteの料金ページ](https://hillnote.com/pricing) — プラン、クレジット、解約。2026年12月18日確認。
+- [Hillnoteのプライバシーポリシー](https://hillnote.com/privacy) — 利用状況データ、同期、AIのデータの流れ。2026年12月18日確認。
+- [Hillnoteの利用規約](https://hillnote.com/terms) — アプリのライセンス。2026年12月18日確認。
+- [Hillnoteのドキュメント](https://hillnote.com/docs/privacy-and-your-data) — プライバシー、音声入力、端末内AI。2026年12月18日確認。
+- [Hillnoteのセキュリティページ](https://hillnote.com/security) — 暗号化と同期に関する記述。2026年12月18日確認。
+- [Hillnoteについて](https://hillnote.com/about)と[Colloqi](https://colloqi.com) — 開発元と所在地。2026年12月18日確認。
+- [GitHubのHillnote](https://github.com/Rajathbail/hillnote) — README、リリース、配布ファイル。2026年12月18日確認。
+- [App StoreのHillnote](https://apps.apple.com/app/hillnote/id6754959344) — 説明、バージョン履歴、動作要件。2026年12月18日確認。
+- [Google PlayのHillnote](https://play.google.com/store/apps/details?id=com.hilltask.mobile.android) — 掲載情報と更新日。2026年12月18日確認。
+- O Hillnote é um espaço de notas para Mac, Windows, iPhone, iPad e Android que guarda o seu trabalho como arquivos Markdown simples no seu próprio aparelho e acrescenta IA: modelos locais por um motor Ollama embutido e pelo Apple Intelligence, modelos na nuvem opcionais e sincronização opcional. A Ap
+- **O Hillnote é um espaço de notas Markdown para Mac, Windows, iPhone, iPad e Android que mantém os arquivos no seu disco e acrescenta IA local e modelos na nuvem opcionais.** Os apps enviam análises de uso anônimas por padrão, que você pode desligar.
+- Segundo o criador, não: as notas são arquivos Markdown simples em uma pasta que você escolhe, a edição e a IA local funcionam offline e sem cadastro, e a sincronização fica desligada até você ativar. Modelos na nuvem, sincronização, publicação e análises anônimas usam a internet.
+- Manutenção: a versão para computador 0.46.0 saiu em 15 de dezembro de 2026, o app Android foi atualizado em 12 e o de iPhone em 13 de dezembro de 2026, então não se aplica aviso de projeto parado.
+- Custo: um plano grátis e os planos pagos Plus, Pro e Team; os valores estão na tabela «Onde obter».
+- IA: um motor Ollama embutido no computador, Apple Intelligence ou outra IA no aparelho no celular, modelos para baixar no iPhone, e modelos na nuvem opcionais.
+- Licença: os termos chamam o app principal de proprietário; o repositório do GitHub contém só um README e downloads de versões.
+- Criador: o Hillnote diz ser feito pela Colloqi, uma pequena empresa de software de Bengaluru, na Índia; o vendedor que consta na App Store é Rajath Bail.
+- Esta análise se baseia em hillnote.com, na política de privacidade, nos termos e na documentação, nas versões do GitHub e nas páginas das lojas, consultadas em 18 de dezembro de 2026. A PromptQuorum não instalou, executou nem mediu o app, então velocidade, qualidade das notas e qualidade das respost
+- **O Hillnote é um app de espaço de trabalho para escrever, planejar e reunir ideias, baseado em arquivos Markdown simples que ficam no seu aparelho.** A App Store o lista como «HillNote» na categoria Produtividade, do vendedor Rajath Bail, e a primeira versão para iPhone é de 16 de junho de 2026; o 
+- [Hillnote na App Store](https://apps.apple.com/app/hillnote/id6754959344), download grátis
+- Free $0; Plus $20/ano; Pro $200/ano ou $20/mês; Team $1.000/ano (20 membros)
+- Não publicado; [o repositório do GitHub](https://github.com/Rajathbail/hillnote) contém só um README
+- Versão analisada: computador 0.46.0 (15 de dezembro de 2026, GitHub). A App Store indica 0.33.86 (13 de dezembro de 2026) e o Google Play 0.33.86 (12 de dezembro de 2026); celular e computador usam números de versão separados, e o download mais recente para Mac é uma versão para Apple silicon. O sit
+- **A [página de computador](https://hillnote.com/desktop) do criador cita Macs com Apple silicon e Intel e Windows 10/11; a App Store pede iOS ou iPadOS 16.0 ou posterior.**
+- macOS (Apple silicon e Intel, segundo o criador) ou Windows 10/11
+- Downloads exigem iOS 26; Gemma 4 E2B é para iPhones de 8 GB; um teste no app avalia o celular
+- O Ollama vem embutido (um Ollama do sistema em execução é usado no lugar); Apple Intelligence se houver
+- Desnecessária para uso local, segundo o criador; modelos premium e sincronização exigem login
+- Não há números de RAM, VRAM ou espaço em disco para os modelos locais no computador; cada cartão de modelo mostra o tamanho em disco.
+- Faça a configuração inicial
+- Segundo a documentação do criador, a breve configuração inicial leva cerca de dois minutos: você escolhe o idioma, um perfil, um tema e se quer usar IA local, e então o app cria seu primeiro espaço de trabalho.
+- Use um modelo local pelo motor Ollama embutido ou pelo Apple Intelligence (a configuração oferece baixar o Gemma 4), deixe o modo Auto usar modelos na nuvem depois do login, ou adicione sua própria chave de API em um plano pago.
+- **Cada item abaixo vem do site do criador, da documentação, das notas de versão ou das páginas das lojas; nenhum foi testado de forma independente.**
+- **IA local e na nuvem.** O motor Ollama embutido executa no computador modelos do Ollama e do Hugging Face; modelos premium da OpenAI, Anthropic, Google e xAI são opcionais, e o modo Auto combina os dois.
+- **Novidades da 0.46.0.** Uma visão em quadro, fórmulas como em planilhas, formulários para espaços sincronizados, comandos de barra e chaves em Settings › Global switches que desligam toda a IA, só a IA na nuvem, o login e a nuvem, ou todo o acesso à internet, segundo as [notas de versão](https://gi
+- Segundo a [documentação](https://hillnote.com/docs/local-models), modelos locais e Apple Intelligence funcionam offline, e a IA local não está disponível no app web em app.hillnote.com.
+- **Seus documentos ficam no seu disco com a sincronização desligada, mas os apps enviam análises de uso anônimas por padrão.** A [política de privacidade](https://hillnote.com/privacy) (atualizada em 16 de dezembro de 2026) diz que o app de computador e o web enviam eventos de uso ao Google Analytics
+- Com a sincronização ligada, a política lista seu e-mail para o login, um nome de exibição opcional, metadados de sincronização e atividade, papéis de colaboração, mensagens de canal, conteúdo publicado e status de cobrança. Os espaços sincronizados ficam na AWS. Notas sem senha podem ser lidas pelo 
+- O uso de IA premium é opcional: consultas e conteúdo vão para os servidores do provedor do modelo e podem ser usados para treinar modelos conforme a política desse provedor. Segundo a [documentação](https://hillnote.com/docs/privacy-and-your-data), o ditado com o motor Auto envia para a nuvem gravaç
+- São declarações do criador, não resultados de auditoria, e a PromptQuorum não inspecionou o tráfego de rede. A [página de segurança](https://hillnote.com/security) diz que nada sai do aparelho até você ligar a sincronização, o que é mais restrito do que a seção de análises da política; guie-se pela 
+- **Licença.** O app principal é proprietário, então o código-fonte não pode ser inspecionado.
+- **Celular versus computador.** Os apps de celular e o app de computador usam números de versão separados, e as fontes não trazem uma comparação completa de recursos.
+- **Mac com Intel e Linux.** O criador cita em alguns pontos Macs com Intel e Linux, mas a versão mais recente não traz arquivo para nenhum dos dois.
+- **Empresa.** A Colloqi é apontada como criadora, mas as páginas consultadas não informam uma pessoa jurídica registrada nem um endereço postal.
+- A página de computador do criador cita Macs com Intel e o título da página de download menciona Linux, mas a versão 0.46.0 traz só uma versão de Mac para Apple silicon e um instalador do Windows. Nenhum arquivo para Mac com Intel ou Linux foi encontrado.
+- No computador, o motor Ollama embutido aceita modelos da biblioteca do Ollama e do Hugging Face, e a configuração oferece o Gemma 4. No iPhone, o histórico de versões da App Store cita modelos para baixar: Gemma 3, Qwen3 e Gemma 4 E2B.
+- O README diz «Currently: v0.40.9», mas a versão mais recente é a 0.46.0, então o README está desatualizado; esta análise usa a versão publicada.
+- Posso cancelar um plano pago do Hillnote?
+- A página de preços diz que você pode cancelar quando quiser, mantém o acesso até o fim do período de cobrança e depois volta ao Free; seus arquivos locais ficam no seu disco.
+- O Hillnote oferece notas Markdown simples no seu próprio disco, IA local, modelos na nuvem e sincronização opcionais, e lançou seis versões entre 16 de novembro e 15 de dezembro de 2026. Em contrapartida, o app principal é proprietário, as análises de uso vêm ligadas por padrão, a versão mais recent
+- [Página de download do Hillnote](https://hillnote.com/download) — plataformas e links de download, consultado em 18 de dezembro de 2026.
+- [Página de computador do Hillnote](https://hillnote.com/desktop) — sistemas compatíveis, consultado em 18 de dezembro de 2026.
+- [Preços do Hillnote](https://hillnote.com/pricing) — planos, créditos e cancelamento, consultado em 18 de dezembro de 2026.
+- [Política de privacidade do Hillnote](https://hillnote.com/privacy) — análises, sincronização e fluxo de dados da IA, consultado em 18 de dezembro de 2026.
+- [Termos de serviço do Hillnote](https://hillnote.com/terms) — licença do app, consultado em 18 de dezembro de 2026.
+- [Documentação do Hillnote](https://hillnote.com/docs/privacy-and-your-data) — privacidade, ditado e IA local, consultado em 18 de dezembro de 2026.
+- [Página de segurança do Hillnote](https://hillnote.com/security) — declarações sobre criptografia e sincronização, consultado em 18 de dezembro de 2026.
+- [Sobre o Hillnote](https://hillnote.com/about) e [Colloqi](https://colloqi.com) — criador e localização, consultado em 18 de dezembro de 2026.
+- [Hillnote no GitHub](https://github.com/Rajathbail/hillnote) — README, versões e arquivos, consultado em 18 de dezembro de 2026.
+- [Hillnote na App Store](https://apps.apple.com/app/hillnote/id6754959344) — descrição, histórico de versões e requisitos, consultado em 18 de dezembro de 2026.
+- [Hillnote no Google Play](https://play.google.com/store/apps/details?id=com.hilltask.mobile.android) — página e data de atualização, consultado em 18 de dezembro de 2026.
+- Hillnote مساحة عمل للملاحظات على أجهزة Mac وWindows وiPhone وiPad وAndroid، تحفظ عملك في ملفات Markdown بسيطة على جهازك وتضيف فوقها ذكاءً اصطناعيًا: نماذج محلية عبر محرك Ollama مدمج وApple Intelligence، ونماذج سحابية اختيارية، ومزامنة اختيارية. تذكر App Store أن البائع هو Rajath Bail. تستند هذه المر
+- **Hillnote مساحة عمل لملاحظات Markdown على Mac وWindows وiPhone وiPad وAndroid، تحفظ الملفات على قرصك وتضيف ذكاءً اصطناعيًا محليًا ونماذج سحابية اختيارية.** ترسل التطبيقات تحليلات استخدام مجهولة افتراضيًا ويمكنك إيقافها.
+- بحسب المطوّر، لا: الملاحظات ملفات Markdown بسيطة في مجلد تختاره، ويعمل التحرير والذكاء الاصطناعي المحلي دون اتصال وبلا تسجيل، والمزامنة متوقفة إلى أن تفعّلها. أما النماذج السحابية والمزامنة والنشر والتحليلات المجهولة فتستخدم الإنترنت.
+- الصيانة: صدر إصدار سطح المكتب 0.46.0 في 15 ديسمبر 2026، وحُدّث تطبيق Android في 12 ديسمبر وتطبيق iPhone في 13 ديسمبر 2026، فلا ينطبق تحذير المشروع المتوقف.
+- التكلفة: خطة مجانية وخطط Plus وPro وTeam المدفوعة؛ والمبالغ في جدول «كيف تحصل عليه».
+- الذكاء الاصطناعي: محرك Ollama مدمج على سطح المكتب، وApple Intelligence أو ذكاء اصطناعي آخر على الجهاز في الهواتف، ونماذج قابلة للتنزيل على iPhone، ونماذج سحابية اختيارية.
+- الترخيص: تصف الشروط التطبيق الأساسي بأنه مملوك؛ ولا يحتوي مستودع GitHub إلا على ملف README وملفات تنزيل الإصدارات.
+- المطوّر: يقول Hillnote إن Colloqi، وهي شركة برمجيات صغيرة في بنغالورو بالهند، هي التي تطوّره؛ والبائع المذكور في App Store هو Rajath Bail.
+- تستند هذه المراجعة إلى hillnote.com وسياسة الخصوصية والشروط والوثائق وإصدارات GitHub وصفحات المتاجر، وقد روجعت في 18 ديسمبر 2026. لم تثبّت PromptQuorum التطبيق ولم تشغّله ولم تقِس أداءه، لذلك لا تُقيَّم السرعة ولا جودة الملاحظات ولا جودة الإجابات.
+- **Hillnote تطبيق مساحة عمل للكتابة والتخطيط وجمع الأفكار، مبني على ملفات Markdown بسيطة تبقى على جهازك.** تدرجه App Store باسم «HillNote» في فئة الإنتاجية من البائع Rajath Bail، وكان أول إصدار له على iPhone في 16 يونيو 2026؛ ويكتب الموقع والتطبيقات الاسم «Hillnote». وتقول [صفحة «من نحن»](https://hil
+- [Hillnote على App Store](https://apps.apple.com/app/hillnote/id6754959344)، تنزيل مجاني
+- Free بسعر $0؛ Plus $20 سنويًا؛ Pro $200 سنويًا أو $20 شهريًا؛ Team $1,000 سنويًا (20 عضوًا)
+- غير منشورة؛ [مستودع GitHub](https://github.com/Rajathbail/hillnote) فيه ملف README فقط
+- الإصدار الذي روجع: سطح المكتب 0.46.0 (15 ديسمبر 2026، GitHub). تذكر App Store الإصدار 0.33.86 (13 ديسمبر 2026) وGoogle Play الإصدار 0.33.86 (12 ديسمبر 2026)؛ فالهاتف وسطح المكتب يستخدمان أرقام إصدارات منفصلة، وأحدث تنزيل لـ Mac مخصص لـ Apple silicon. يذكر الموقع الأسعار بالدولار الأمريكي فقط، ولم تُ
+- **تذكر [صفحة سطح المكتب](https://hillnote.com/desktop) للمطوّر أجهزة Mac بمعالجات Apple silicon وIntel ونظام Windows 10/11؛ وتشترط App Store نظام iOS أو iPadOS 16.0 أو أحدث.**
+- macOS (Apple silicon وIntel بحسب المطوّر) أو Windows 10/11
+- التنزيل يتطلب iOS 26؛ وGemma 4 E2B لهواتف iPhone بذاكرة 8 GB؛ ويفحص التطبيق الجهاز
+- Ollama مدمج (ويُستخدم Ollama النظام إن كان يعمل)؛ وApple Intelligence حيث يتوفر
+- غير لازم للاستخدام المحلي بحسب المطوّر؛ والنماذج المتقدمة والمزامنة تتطلب تسجيل الدخول
+- لا تُذكر أرقام للذاكرة أو VRAM أو مساحة القرص للنماذج المحلية على سطح المكتب؛ وتعرض بطاقة كل نموذج حجمه على القرص.
+- بحسب وثائق المطوّر، يستغرق الإعداد الأول القصير نحو دقيقتين: تختار اللغة والإعداد المناسب لعملك والمظهر وما إذا كنت ستستخدم ذكاءً اصطناعيًا محليًا، ثم ينشئ التطبيق مساحة عملك الأولى.
+- استخدم نموذجًا محليًا عبر محرك Ollama المدمج أو Apple Intelligence (يعرض الإعداد تنزيل Gemma 4)، أو دع وضع Auto يستخدم النماذج السحابية بعد تسجيل الدخول، أو أضف مفتاح API الخاص بك في خطة مدفوعة.
+- **كل بند أدناه مأخوذ من موقع المطوّر أو وثائقه أو ملاحظات الإصدار أو صفحات المتاجر؛ ولم يُختبر أي منها بشكل مستقل.**
+- **ذكاء اصطناعي محلي وسحابي.** يشغّل محرك Ollama المدمج على سطح المكتب نماذج من Ollama وHugging Face؛ أما النماذج المتقدمة من OpenAI وAnthropic وGoogle وxAI فاختيارية، ويجمع وضع Auto بين النوعين.
+- **الجديد في 0.46.0.** عرض لوحة، ومعادلات على غرار جداول البيانات، ونماذج إدخال لمساحات العمل المتزامنة، وأوامر بالشرطة المائلة، ومفاتيح في Settings › Global switches توقف كل الذكاء الاصطناعي، أو السحابي فقط، أو تسجيل الدخول والسحابة، أو كل الوصول إلى الإنترنت، بحسب [ملاحظات الإصدار](https://github.c
+- بحسب [الوثائق](https://hillnote.com/docs/local-models)، تعمل النماذج المحلية وApple Intelligence دون اتصال، ولا يتوفر الذكاء الاصطناعي المحلي في تطبيق الويب app.hillnote.com.
+- **تبقى مستنداتك على قرصك ما دامت المزامنة متوقفة، لكن التطبيقات ترسل تحليلات استخدام مجهولة افتراضيًا.** تقول [سياسة الخصوصية](https://hillnote.com/privacy) (المحدّثة في 16 ديسمبر 2026) إن تطبيق سطح المكتب وتطبيق الويب يرسلان أحداث الاستخدام إلى Google Analytics وتطبيقي الهاتف إلى Google Analytics f
+- عند تفعيل المزامنة تذكر السياسة بريدك الإلكتروني لتسجيل الدخول، واسم عرض اختياريًا، وبيانات وصفية للمزامنة والنشاط، وأدوار التعاون، ورسائل القنوات، والمحتوى المنشور، وحالة الفوترة. تُخزَّن مساحات العمل المتزامنة على AWS. يمكن للخدمة قراءة الملاحظات غير المحمية بكلمة مرور، وهذا ما يتيح البحث والذكاء 
+- استخدام الذكاء الاصطناعي المتقدم اختياري: تذهب الاستعلامات والمحتوى إلى خوادم مزوّد النموذج، وقد تُستخدم في تدريب النماذج وفق سياسة ذلك المزوّد. وبحسب [الوثائق](https://hillnote.com/docs/privacy-and-your-data)، يرسل الإملاء بمحرك Auto تسجيلات Whisper التي تتجاوز عشر دقائق إلى السحابة إذا كنت مسجّل ا
+- هذه إقرارات من المطوّر وليست نتائج تدقيق، ولم تفحص PromptQuorum حركة الشبكة. تقول [صفحة الأمان](https://hillnote.com/security) إن لا شيء يغادر الجهاز قبل تفعيل المزامنة، وهي صيغة أضيق من قسم التحليلات في سياسة الخصوصية، لذا اعتمد على السياسة. وتخضع السياسة للقانون الهندي، وتُنظر النزاعات أمام محاكم 
+- **الترخيص.** التطبيق الأساسي مملوك، فلا يمكن فحص شيفرته المصدرية.
+- **الهاتف مقابل سطح المكتب.** يستخدم تطبيقا الهاتف وسطح المكتب أرقام إصدارات منفصلة، ولا تقدّم المصادر مقارنة كاملة بين الميزات.
+- **أجهزة Mac بمعالج Intel وLinux.** يذكر المطوّر في بعض المواضع Mac بمعالج Intel وLinux، لكن أحدث إصدار لا يتضمن ملفًا لأي منهما.
+- **الشركة.** تُذكر Colloqi بوصفها المطوّر، لكن الصفحات التي روجعت لا تذكر كيانًا قانونيًا مسجّلًا ولا عنوانًا بريديًا.
+- تذكر صفحة سطح المكتب للمطوّر أجهزة Mac بمعالج Intel، ويذكر عنوان صفحة التنزيل Linux، لكن الإصدار 0.46.0 لا يتضمن إلا نسخة Mac لـ Apple silicon ومثبّت Windows. لم يُعثر على ملف لـ Mac بمعالج Intel أو لـ Linux.
+- على سطح المكتب يقبل محرك Ollama المدمج نماذج من مكتبة Ollama ومن Hugging Face، ويعرض الإعداد Gemma 4. وعلى iPhone يذكر سجل الإصدارات في App Store نماذج قابلة للتنزيل هي Gemma 3 وQwen3 وGemma 4 E2B.
+- يقول README «Currently: v0.40.9» بينما أحدث إصدار هو 0.46.0، فملف README قديم؛ وتعتمد هذه المراجعة على الإصدار المنشور.
+- هل يمكنني إلغاء خطة Hillnote المدفوعة؟
+- تقول صفحة الأسعار إنه يمكنك الإلغاء في أي وقت، مع بقاء الوصول حتى نهاية فترة الفوترة ثم العودة إلى Free؛ وتبقى ملفاتك المحلية على قرصك.
+- يقدّم Hillnote ملاحظات Markdown بسيطة على قرصك الخاص، وذكاءً اصطناعيًا محليًا، ونماذج سحابية ومزامنة اختيارية، وقد أصدر ستة إصدارات بين 16 نوفمبر و15 ديسمبر 2026. في المقابل، التطبيق الأساسي مملوك، وتحليلات الاستخدام مفعّلة افتراضيًا، ولا يتضمن أحدث إصدار ملفًا لـ Mac بمعالج Intel أو لـ Linux، والسر
+- [صفحة تنزيل Hillnote](https://hillnote.com/download) — المنصات وروابط التنزيل، روجعت في 18 ديسمبر 2026.
+- [صفحة سطح المكتب لـ Hillnote](https://hillnote.com/desktop) — أنظمة سطح المكتب المدعومة، روجعت في 18 ديسمبر 2026.
+- [أسعار Hillnote](https://hillnote.com/pricing) — الخطط والأرصدة والإلغاء، روجعت في 18 ديسمبر 2026.
+- [سياسة خصوصية Hillnote](https://hillnote.com/privacy) — التحليلات والمزامنة وتدفق بيانات الذكاء الاصطناعي، روجعت في 18 ديسمبر 2026.
+- [شروط خدمة Hillnote](https://hillnote.com/terms) — ترخيص التطبيق، روجعت في 18 ديسمبر 2026.
+- [وثائق Hillnote](https://hillnote.com/docs/privacy-and-your-data) — الخصوصية والإملاء والذكاء الاصطناعي المحلي، روجعت في 18 ديسمبر 2026.
+- [صفحة أمان Hillnote](https://hillnote.com/security) — ما تقوله عن التشفير والمزامنة، روجعت في 18 ديسمبر 2026.
+- [من نحن في Hillnote](https://hillnote.com/about) و[Colloqi](https://colloqi.com) — المطوّر والموقع الجغرافي، روجعت في 18 ديسمبر 2026.
+- [Hillnote على GitHub](https://github.com/Rajathbail/hillnote) — README والإصدارات والملفات، روجعت في 18 ديسمبر 2026.
+- [Hillnote على App Store](https://apps.apple.com/app/hillnote/id6754959344) — الوصف وسجل الإصدارات والمتطلبات، روجعت في 18 ديسمبر 2026.
+- [Hillnote على Google Play](https://play.google.com/store/apps/details?id=com.hilltask.mobile.android) — الصفحة وتاريخ التحديث، روجعت في 18 ديسمبر 2026.
+- Hillnote 是面向 Mac、Windows、iPhone、iPad 和 Android 的笔记工作区，把你的内容保存为自己设备上的普通 Markdown 文件，并在其上叠加 AI：通过内置的 Ollama 引擎和 Apple Intelligence 运行本地模型，云端模型和同步均为可选。App Store 列出的卖家是 Rajath Bail。本评测基于[下载页面](https://hillnote.com/download)、[定价页面](https://hillnote.com/pricing)、隐私政策、服务条款、官方文档、[GitHub 发布版本](https://github
+- **Hillnote 是面向 Mac、Windows、iPhone、iPad 和 Android 的 Markdown 笔记工作区，把文件保存在你自己的磁盘上，并提供本地 AI 与可选的云端模型。**应用默认发送匿名使用数据，可以关闭。
+- 据开发者所述不需要：笔记是你所选文件夹里的普通 Markdown 文件，编辑和本地 AI 无需注册即可离线使用，同步在你开启之前保持关闭。云端模型、同步、发布和匿名数据统计需要联网。
+- 维护情况：桌面版 0.46.0 于 2026 年 12 月 15 日发布，Android 应用于 2026 年 12 月 12 日、iPhone 应用于 12 月 13 日更新，因此不适用停更警告。
+- 费用：一个免费版，以及付费的 Plus、Pro 和 Team 套餐；具体金额见“获取方式”表。
+- AI：桌面端内置 Ollama 引擎，手机端使用 Apple Intelligence 或其他端侧 AI，iPhone 上可下载模型，云端模型可选。
+- 许可证：服务条款称核心应用为专有软件；GitHub 仓库只有 README 和发布下载文件。
+- 开发者：Hillnote 称由印度班加罗尔的小型软件公司 Colloqi 开发；App Store 列出的卖家是 Rajath Bail。
+- 本评测基于 hillnote.com 及其隐私政策、服务条款和文档、GitHub 发布版本和各应用商店页面，核查于 2026 年 12 月 18 日。PromptQuorum 没有安装、运行或测试该应用，因此不评估速度、笔记质量和回答质量。
+- **Hillnote 是一款用于写作、规划和收集想法的工作区应用，基于保存在你设备上的普通 Markdown 文件。**App Store 以“HillNote”之名将其列在效率类别，卖家为 Rajath Bail，iPhone 版首次发布于 2026 年 6 月 16 日；网站和应用中的写法是“Hillnote”。[关于页面](https://hillnote.com/about)称它由 [Colloqi](https://colloqi.com) 开发。
+- [App Store 上的 Hillnote](https://apps.apple.com/app/hillnote/id6754959344)，免费下载
+- Free $0；Plus $20/年；Pro $200/年或 $20/月；Team $1,000/年（含 20 人）
+- 未公开；[GitHub 仓库](https://github.com/Rajathbail/hillnote)只有 README
+- 核查的版本：桌面版 0.46.0（2026 年 12 月 15 日，GitHub）。App Store 显示 0.33.86（2026 年 12 月 13 日），Google Play 显示 0.33.86（2026 年 12 月 12 日）；手机版与桌面版使用各自的版本号，最新的 Mac 下载文件是 Apple silicon 版本。网站只以美元标价，各地区商店的应用内购买价格未核查。
+- **开发者的[桌面版页面](https://hillnote.com/desktop)列出了搭载 Apple silicon 和 Intel 的 Mac 以及 Windows 10/11；App Store 要求 iOS 或 iPadOS 16.0 或更高版本。**
+- macOS（据开发者所述支持 Apple silicon 和 Intel）或 Windows 10/11
+- 下载需要 iOS 26；Gemma 4 E2B 面向 8 GB 内存的 iPhone；应用内可检测手机
+- 内置 Ollama（若系统中的 Ollama 正在运行则改用它）；可用时支持 Apple Intelligence
+- 据开发者所述本地使用无需账号；高级模型和同步需要登录
+- 资料没有给出桌面端本地模型所需的内存、显存或磁盘空间数字；每个模型卡片会显示其占用空间。
+- 据开发者文档，首次启动的简短设置约需两分钟：选择语言、适合你工作的配置、主题，以及是否使用本地 AI，然后应用会创建你的第一个工作区。
+- 使用内置 Ollama 引擎或 Apple Intelligence 的本地模型（首次设置会提供下载 Gemma 4），登录后让 Auto 模式使用云端模型，或在付费套餐中添加自己的 API 密钥。
+- **以下每一项都来自开发者网站、文档、发布说明或应用商店页面；均未经过独立测试。**
+- **本地与云端 AI。**内置 Ollama 引擎在桌面端运行来自 Ollama 和 Hugging Face 的模型；OpenAI、Anthropic、Google 和 xAI 的高级模型为可选项，Auto 模式会混合使用两者。
+- **0.46.0 新增内容。**看板视图、类似电子表格的公式、用于同步工作区的表单、斜杠命令，以及 Settings › Global switches 中的开关，可关闭全部 AI、仅云端 AI、登录与云服务，或全部网络访问，依据[发布说明](https://github.com/Rajathbail/hillnote/releases/latest)。
+- 据[文档](https://hillnote.com/docs/local-models)，本地模型和 Apple Intelligence 可离线运行，网页版 app.hillnote.com 不提供本地 AI。
+- **同步关闭时，文档保留在你的磁盘上，但应用默认发送匿名使用数据。**[隐私政策](https://hillnote.com/privacy)（2026 年 12 月 16 日更新）称，桌面应用和网页应用向 Google Analytics 发送使用事件，手机应用发送到 Google Analytics for Firebase，Google 会根据 IP 地址推算城市级别的大致位置；手机应用还通过 Firebase Crashlytics 发送崩溃报告。政策称其中不包含笔记、标题、搜索词、给 AI 的提示词和电子邮件地址。桌面端可在 Settings › Advanced 中、手机端可在 S
+- 开启同步后，政策列出的数据包括用于登录的邮箱、可选的显示名称、同步和活动元数据、协作角色、频道消息、已发布内容和计费状态。同步的工作区存储在 AWS。没有设密码的笔记可被服务读取，搜索、AI、例行任务和发布因此得以实现；设了密码的笔记在你的设备上加密，政策称密钥不会到达 Hillnote 的服务器。频道消息没有端到端加密。
+- 使用高级 AI 是可选的：查询和内容会发送到模型提供方的服务器，并可能按该提供方的政策用于模型训练。据[文档](https://hillnote.com/docs/privacy-and-your-data)，使用 Auto 引擎听写时，若已登录，超过十分钟的 Whisper 录音会发送到云端，语音助手在云端运行。网站的分析 Cookie 在欧盟、欧洲经济区、英国和瑞士须经同意才会启用，其他地区默认开启；政策未提及广告 SDK。
+- 这些是开发者的声明，不是审计结果，PromptQuorum 没有检查网络流量。[安全页面](https://hillnote.com/security)称在开启同步之前没有任何内容离开设备，这一表述比隐私政策的使用数据部分更窄，应以政策为准。政策适用印度法律，争议由班加罗尔的法院处理。
+- **许可证。**核心应用是专有软件，无法查看源代码。
+- **手机版与桌面版。**两者使用各自的版本号，资料没有提供完整的逐项功能对比。
+- **Intel Mac 与 Linux。**开发者在个别页面提到 Intel Mac 和 Linux，但最新发布版本中两者都没有对应文件。
+- **公司主体。**资料称开发方为 Colloqi，但核查过的页面没有给出注册的法律实体或邮寄地址。
+- 开发者的桌面版页面列出了 Intel Mac，下载页面的标题提到 Linux，但 0.46.0 版本只包含 Apple silicon 版 Mac 和 Windows 安装程序。没有找到 Intel Mac 或 Linux 的文件。
+- 桌面端内置的 Ollama 引擎可使用 Ollama 模型库和 Hugging Face 的模型，首次设置会提供 Gemma 4。iPhone 端，App Store 的版本历史列出可下载的 Gemma 3、Qwen3 和 Gemma 4 E2B。
+- README 写着“Currently: v0.40.9”，但最新发布版本是 0.46.0，所以 README 已过时；本评测以发布版本为准。
+- 定价页面称可以随时取消，在当前计费周期结束前仍可使用，之后恢复为 Free；本地文件仍保留在你的磁盘上。
+- Hillnote 提供保存在你自己磁盘上的普通 Markdown 笔记、本地 AI，以及可选的云端模型和同步，并在 2026 年 11 月 16 日至 12 月 15 日之间发布了六个版本。另一方面，核心应用是专有软件，使用数据统计默认开启，最新版本没有 Intel Mac 或 Linux 文件，速度和回答质量未经测试。适合想要带可选 AI 的 Markdown 文件、并愿意从免费版开始的人；需要经过审计的隐私保证的人，应把政策当作声明而不是证明。
+- [Hillnote 下载页面](https://hillnote.com/download) — 支持的平台和下载链接，核查于 2026 年 12 月 18 日。
+- [Hillnote 桌面版页面](https://hillnote.com/desktop) — 支持的桌面系统，核查于 2026 年 12 月 18 日。
+- [Hillnote 定价页面](https://hillnote.com/pricing) — 套餐、点数和取消方式，核查于 2026 年 12 月 18 日。
+- [Hillnote 隐私政策](https://hillnote.com/privacy) — 使用数据、同步和 AI 数据流向，核查于 2026 年 12 月 18 日。
+- [Hillnote 服务条款](https://hillnote.com/terms) — 应用的许可方式，核查于 2026 年 12 月 18 日。
+- [Hillnote 文档](https://hillnote.com/docs/privacy-and-your-data) — 隐私、听写和本地 AI，核查于 2026 年 12 月 18 日。
+- [Hillnote 安全页面](https://hillnote.com/security) — 关于加密和同步的表述，核查于 2026 年 12 月 18 日。
+- [关于 Hillnote](https://hillnote.com/about) 与 [Colloqi](https://colloqi.com) — 开发者及所在地，核查于 2026 年 12 月 18 日。
+- [GitHub 上的 Hillnote](https://github.com/Rajathbail/hillnote) — README、发布版本和文件，核查于 2026 年 12 月 18 日。
+- [App Store 上的 Hillnote](https://apps.apple.com/app/hillnote/id6754959344) — 描述、版本历史和系统要求，核查于 2026 年 12 月 18 日。
+- [Google Play 上的 Hillnote](https://play.google.com/store/apps/details?id=com.hilltask.mobile.android) — 应用页面和更新日期，核查于 2026 年 12 月 18 日。
+- Hillnote는 Mac, Windows, iPhone, iPad, Android용 노트 작업 공간으로, 작업 내용을 사용자 기기의 일반 Markdown 파일로 저장하고 그 위에 AI를 얹습니다. 내장 Ollama 엔진과 Apple Intelligence를 통한 기기 내 모델, 선택형 클라우드 모델, 선택형 동기화를 지원합니다. App Store에 표시된 판매자는 Rajath Bail입니다. 이 리뷰는 [다운로드 페이지](https://hillnote.com/download), [요금 페이지](https://hillnote.com/
+- **Hillnote는 Mac, Windows, iPhone, iPad, Android용 Markdown 노트 작업 공간으로, 파일을 내 디스크에 보관하고 로컬 AI와 선택형 클라우드 모델을 더합니다.** 앱은 기본적으로 익명 사용 통계를 보내며 끌 수 있습니다.
+- 개발자에 따르면 필요하지 않습니다. 노트는 사용자가 고른 폴더의 일반 Markdown 파일이고, 편집과 로컬 AI는 가입 없이 오프라인에서 작동하며, 동기화는 켜기 전까지 꺼져 있습니다. 클라우드 모델, 동기화, 게시, 익명 통계는 인터넷을 사용합니다.
+- 유지보수: 데스크톱 버전 0.46.0은 2026년 12월 15일에 출시되었고, Android 앱은 12월 12일, iPhone 앱은 2026년 12월 13일에 업데이트되어 업데이트 중단 경고는 해당되지 않습니다.
+- 비용: 무료 플랜과 유료 Plus, Pro, Team 플랜이며, 금액은 「설치 방법」 표에 있습니다.
+- AI: 데스크톱은 내장 Ollama 엔진, 휴대폰은 Apple Intelligence 등 기기 내 AI, 내려받는 모델은 iPhone, 클라우드 모델은 선택 사항입니다.
+- 라이선스: 이용약관은 핵심 앱을 독점 소프트웨어라고 밝히며, GitHub 저장소에는 README와 릴리스 다운로드만 있습니다.
+- 개발자: Hillnote는 인도 벵갈루루의 소규모 소프트웨어 회사 Colloqi가 만든다고 밝힙니다. App Store 판매자는 Rajath Bail입니다.
+- 이 리뷰는 2026년 12월 18일에 확인한 hillnote.com(개인정보 처리방침, 이용약관, 문서 포함), GitHub 릴리스, 각 스토어 정보를 바탕으로 합니다. PromptQuorum은 앱을 설치·실행·측정하지 않았으므로 속도, 노트 품질, 답변 품질은 평가하지 않습니다.
+- **Hillnote는 기기에 남는 일반 Markdown 파일을 기반으로 글쓰기, 계획, 아이디어 수집을 하는 작업 공간 앱입니다.** App Store에는 「HillNote」라는 이름으로 생산성 카테고리에 판매자 Rajath Bail 명의로 올라 있으며, iPhone 앱의 첫 출시일은 2026년 6월 16일입니다. 사이트와 앱에서는 「Hillnote」로 표기합니다. [소개 페이지](https://hillnote.com/about)는 [Colloqi](https://colloqi.com)가 만든다고 밝힙니다.
+- [App Store의 Hillnote](https://apps.apple.com/app/hillnote/id6754959344), 무료 다운로드
+- Free $0, Plus 연 $20, Pro 연 $200 또는 월 $20, Team 연 $1,000(20명 포함)
+- 공개되지 않음. [GitHub 저장소](https://github.com/Rajathbail/hillnote)에는 README만 있음
+- 확인한 버전: 데스크톱 0.46.0(2026년 12월 15일, GitHub). App Store는 0.33.86(2026년 12월 13일), Google Play는 0.33.86(2026년 12월 12일)으로 표시하며, 휴대폰과 데스크톱은 별도의 버전 번호를 쓰고 최신 Mac 다운로드는 Apple silicon용입니다. 사이트는 미국 달러로만 가격을 표시하며, 각 나라 스토어의 앱 내 구입 가격은 확인하지 않았습니다.
+- **개발자의 [데스크톱 페이지](https://hillnote.com/desktop)는 Apple silicon과 Intel Mac, Windows 10/11을 언급하며, App Store는 iOS 또는 iPadOS 16.0 이상을 요구합니다.**
+- macOS(개발자에 따르면 Apple silicon과 Intel) 또는 Windows 10/11
+- 내려받기는 iOS 26 이상. Gemma 4 E2B는 8GB iPhone용. 앱에서 기기 점검 가능
+- Ollama 내장(실행 중인 시스템 Ollama가 있으면 그것을 사용). 지원 시 Apple Intelligence
+- 개발자에 따르면 로컬 사용에는 불필요. 프리미엄 모델과 동기화는 로그인 필요
+- 데스크톱 로컬 모델에 필요한 RAM, VRAM, 디스크 용량 수치는 제시되어 있지 않습니다. 각 모델 카드에 디스크 크기가 표시됩니다.
+- 개발자 문서에 따르면 첫 실행 설정은 약 2분이 걸립니다. 언어, 작업에 맞는 구성, 테마, 로컬 AI 사용 여부를 고르면 앱이 첫 작업 공간을 만듭니다.
+- 내장 Ollama 엔진이나 Apple Intelligence의 로컬 모델을 쓰거나(초기 설정에서 Gemma 4 내려받기를 제안), 로그인 후 Auto 모드가 클라우드 모델을 쓰게 하거나, 유료 플랜에서 자신의 API 키를 추가합니다.
+- **아래 항목은 모두 개발자 사이트, 문서, 릴리스 노트, 스토어 정보에서 가져왔으며 독립적으로 테스트하지 않았습니다.**
+- **로컬 AI와 클라우드 AI.** 내장 Ollama 엔진이 데스크톱에서 Ollama와 Hugging Face의 모델을 실행합니다. OpenAI, Anthropic, Google, xAI의 프리미엄 모델은 선택 사항이며, Auto 모드는 둘을 섞어 씁니다.
+- **0.46.0의 새 기능.** 보드 보기, 스프레드시트식 수식, 동기화된 작업 공간용 양식, 슬래시 명령, 그리고 Settings › Global switches의 스위치(모든 AI, 클라우드 AI만, 로그인과 클라우드, 모든 인터넷 접속 끄기). [릴리스 노트](https://github.com/Rajathbail/hillnote/releases/latest) 기준입니다.
+- [문서](https://hillnote.com/docs/local-models)에 따르면 로컬 모델과 Apple Intelligence는 오프라인에서 작동하며, 웹 앱 app.hillnote.com에는 로컬 AI가 없습니다.
+- **동기화가 꺼져 있으면 문서는 내 디스크에 남지만, 앱은 기본적으로 익명 사용 통계를 보냅니다.** [개인정보 처리방침](https://hillnote.com/privacy)(2026년 12월 16일 갱신)에 따르면 데스크톱 앱과 웹 앱은 사용 이벤트를 Google Analytics로, 휴대폰 앱은 Google Analytics for Firebase로 보내며, Google은 IP 주소에서 도시 수준의 대략적인 위치를 추정합니다. 휴대폰 앱은 Firebase Crashlytics를 통해 충돌 보고서도 보냅니다. 정책은 노트, 제목
+- 동기화를 켜면 정책은 로그인용 이메일 주소, 선택적 표시 이름, 동기화·활동 메타데이터, 협업 역할, 채널 메시지, 게시된 콘텐츠, 결제 상태를 다룬다고 나열합니다. 동기화된 작업 공간은 AWS에 저장됩니다. 비밀번호가 없는 노트는 서비스가 읽을 수 있으며, 이 덕분에 검색, AI, 루틴, 게시가 가능합니다. 비밀번호로 보호한 노트는 기기에서 암호화되고 키가 Hillnote 서버에 도달하지 않는다고 정책은 밝힙니다. 채널 메시지는 종단 간 암호화되지 않습니다.
+- 프리미엄 AI 사용은 선택 사항입니다. 질의와 내용은 모델 제공자의 서버로 전송되며, 해당 제공자의 정책에 따라 모델 학습에 사용될 수 있습니다. [문서](https://hillnote.com/docs/privacy-and-your-data)에 따르면 Auto 엔진 받아쓰기는 로그인 상태에서 10분이 넘는 Whisper 녹음을 클라우드로 보내고, 음성 도우미는 클라우드에서 실행됩니다. 웹사이트의 분석 쿠키는 EU, EEA, 영국, 스위스에서는 동의 전까지 꺼져 있고 그 밖의 지역에서는 켜져 있습니다. 정책에 광고 SDK는 언급되지 
+- 이는 개발자의 선언일 뿐 감사 결과가 아니며, PromptQuorum은 네트워크 트래픽을 검사하지 않았습니다. [보안 페이지](https://hillnote.com/security)는 동기화를 켜기 전에는 아무것도 기기를 떠나지 않는다고 하지만, 이는 개인정보 처리방침의 사용 통계 항목보다 좁은 표현이므로 정책을 기준으로 삼으십시오. 정책은 인도 법을 준거법으로 하며 분쟁은 방갈로르 법원에서 다룹니다.
+- **라이선스.** 핵심 앱은 독점 소프트웨어여서 소스 코드를 확인할 수 없습니다.
+- **휴대폰과 데스크톱.** 휴대폰 앱과 데스크톱 앱은 별도의 버전 번호를 쓰며, 출처에는 기능별 전체 비교가 없습니다.
+- **Intel Mac과 Linux.** 개발자는 일부 페이지에서 Intel Mac과 Linux를 언급하지만, 최신 릴리스에는 둘 다 해당 파일이 없습니다.
+- **회사.** 개발사로 Colloqi가 언급되지만, 확인한 페이지에는 등록된 법인명이나 우편 주소가 없습니다.
+- 개발자의 데스크톱 페이지는 Intel Mac을 언급하고 다운로드 페이지 제목에는 Linux가 나오지만, 0.46.0 릴리스에는 Apple silicon용 Mac 빌드와 Windows 설치 프로그램만 있습니다. Intel Mac이나 Linux용 파일은 찾지 못했습니다.
+- 데스크톱에서는 내장 Ollama 엔진이 Ollama 라이브러리와 Hugging Face의 모델을 사용하며, 초기 설정에서 Gemma 4를 제안합니다. iPhone에서는 App Store 버전 기록에 내려받을 수 있는 Gemma 3, Qwen3, Gemma 4 E2B가 나옵니다.
+- README에는 「Currently: v0.40.9」라고 적혀 있지만 최신 릴리스는 0.46.0입니다. README가 오래되어, 이 리뷰는 릴리스를 기준으로 합니다.
+- Hillnote 유료 플랜을 해지할 수 있습니까?
+- 요금 페이지에 따르면 언제든 해지할 수 있고, 청구 기간이 끝날 때까지 이용한 뒤 Free로 돌아갑니다. 로컬 파일은 디스크에 그대로 남습니다.
+- Hillnote는 내 디스크에 저장되는 일반 Markdown 노트, 로컬 AI, 선택형 클라우드 모델과 동기화를 제공하며, 2026년 11월 16일부터 12월 15일 사이에 여섯 번 릴리스되었습니다. 반면 핵심 앱은 독점 소프트웨어이고, 사용 통계는 기본으로 켜져 있으며, 최신 릴리스에는 Intel Mac이나 Linux용 파일이 없고, 속도와 답변 품질은 테스트하지 않았습니다. 선택형 AI가 있는 Markdown 파일을 원하고 무료 플랜으로 시작할 수 있는 분께 맞습니다. 감사를 거친 개인정보 보장이 필요하다면 정책을 증거가 아니라
+- [Hillnote 다운로드 페이지](https://hillnote.com/download) — 지원 플랫폼과 다운로드 링크, 2026년 12월 18일 확인.
+- [Hillnote 데스크톱 페이지](https://hillnote.com/desktop) — 지원하는 데스크톱 시스템, 2026년 12월 18일 확인.
+- [Hillnote 요금 페이지](https://hillnote.com/pricing) — 플랜, 크레딧, 해지, 2026년 12월 18일 확인.
+- [Hillnote 개인정보 처리방침](https://hillnote.com/privacy) — 사용 통계, 동기화, AI 데이터 흐름, 2026년 12월 18일 확인.
+- [Hillnote 이용약관](https://hillnote.com/terms) — 앱 라이선스, 2026년 12월 18일 확인.
+- [Hillnote 문서](https://hillnote.com/docs/privacy-and-your-data) — 개인정보, 받아쓰기, 로컬 AI, 2026년 12월 18일 확인.
+- [Hillnote 보안 페이지](https://hillnote.com/security) — 암호화와 동기화에 관한 설명, 2026년 12월 18일 확인.
+- [Hillnote 소개](https://hillnote.com/about)와 [Colloqi](https://colloqi.com) — 개발사와 소재지, 2026년 12월 18일 확인.
+- [GitHub의 Hillnote](https://github.com/Rajathbail/hillnote) — README, 릴리스, 배포 파일, 2026년 12월 18일 확인.
+- [App Store의 Hillnote](https://apps.apple.com/app/hillnote/id6754959344) — 설명, 버전 기록, 요구 사항, 2026년 12월 18일 확인.
+- [Google Play의 Hillnote](https://play.google.com/store/apps/details?id=com.hilltask.mobile.android) — 스토어 정보와 업데이트 날짜, 2026년 12월 18일 확인.
+
+## Removed or replaced lines, 2026-12-18 (base 6732a6af7), one per line
+
+- en `next_refresh_due`: "2027-05-01" -> Six months from this refresh.
+- en `intro`: "Hillnote is a notes workspace for Mac, Windows, iPhone, iPad and Andro" -> Outdated: did not say Ollama is built in, carried the 1 November check date and a shorter source list; terms and documentation added as sources.
+- en `leadAnswerBlock`: "**Hillnote (desktop version 0.43.15, released on 30 October 2026) is a" -> Old version 0.43.15 is outdated (0.46.0 released); lead also had to meet 25-50 words and name default-on analytics. Version now in TL;DR and Get It note, plans in Get It table.
+- en `quickAnswerTop.en.answer`: "Per the maker, no: notes are plain Markdown files in a folder you choo" -> Incomplete: anonymous analytics (on by default) use the internet and were not named (privacy policy dated 16 December 2026).
+- en `quickAnswerTop.en.updatedDate`: "2026-11" -> Refresh date.
+- en `sections.tldr.items[0]`: "Maintenance: desktop version 0.43.15 was released on 30 October 2026 a" -> Outdated version and app dates (0.46.0 of 15 December, stores 12/13 December).
+- en `sections.tldr.items[1]`: "Cost: a free plan plus two paid yearly plans; the figures are in the G" -> Outdated: pricing page now also lists a Team plan and monthly billing for Pro.
+- en `sections.tldr.items[2]`: "AI: local models through Ollama and Apple Intelligence, a built-in off" -> Outdated: desktop has Ollama built in; phones are not limited to one iPhone built-in model.
+- en `sections.tldr.items[3]`: "Source: no licence is stated and the GitHub repository holds only a RE" -> False now: the terms state the core app is proprietary.
+- en `sections.tldr.items[4]`: "Maker: an individual developer listed as the App Store seller; the sit" -> Outdated: the about page and colloqi.com name Colloqi (Bengaluru) as maker.
+- en `sections.tldr.callouts[0].text`: "This review is based on hillnote.com, its privacy policy, the GitHub r" -> Check date and source list updated.
+- en `sections.overview.content[0]`: "**Hillnote is a workspace app for writing, planning and collecting ide" -> Kept in substance; one sentence added naming Colloqi.
+- en `sections.getIt.rows[2].How to get it`: "[Hillnote on the App Store](https://apps.apple.com/app/hillnote/id6754" -> "with in-app purchases" not supported by the current App Store page or iTunes data; now "free download".
+- en `sections.getIt.rows[4].How to get it`: "Free $0; Plus $20 per year; Pro $200 per year (US dollars on the maker" -> Outdated plan list (Team plan, Pro monthly price).
+- en `sections.getIt.rows[8].How to get it`: "No source code found; [the GitHub repository](https://github.com/Rajat" -> Source is not merely "not found": terms call the app proprietary.
+- en `sections.getIt.note`: "Version reviewed: desktop 0.43.15 (30 October 2026, GitHub). The App S" -> Outdated versions and dates.
+- en `sections.requirements.content[0]`: "**The App Store lists iOS or iPadOS 16.0 as the minimum; the sources n" -> False now: the desktop page names Apple silicon and Intel Macs and Windows 10/11.
+- en `sections.requirements.rows[0].What the sources say`: "Mac: Apple-silicon .dmg or .zip; Windows: Setup .exe" -> Desktop systems now stated by the maker; file types remain in the Get It table.
+- en `sections.requirements.rows[2].What the sources say`: "Gemma 3 or Qwen3 downloads need iOS 26 or later; an in-app check tests" -> Added Gemma 4 E2B and its 8 GB target (App Store version history).
+- en `sections.requirements.rows[3].What the sources say`: "A local Ollama install or Apple Intelligence, per the pricing page" -> False now: Ollama is built in, no separate install needed.
+- en `sections.requirements.rows[4].What the sources say`: "Not needed for local use, per the maker; sync collects an email addres" -> Added that premium models also need sign-in (docs).
+- en `sections.requirements.note`: "No RAM, VRAM or disk figures are given for local models on the desktop" -> Kept; added that model tiles show disk size (docs).
+- en `sections.gettingStarted.numberedItems[1].title`: "Open the onboarding workspace" -> Outdated: docs now describe a short first-run setup that then creates the first workspace, not an onboarding workspace to work through.
+- en `sections.gettingStarted.numberedItems[1].whyItMatters`: "The maker's docs say the app creates an onboarding workspace that take" -> Outdated: docs now describe a short first-run setup that then creates the first workspace, not an onboarding workspace to work through.
+- en `sections.gettingStarted.numberedItems[2].whyItMatters`: "Use a local model through Ollama or Apple Intelligence, let the automa" -> Outdated: built-in Ollama, Gemma 4 offer, Auto mode after sign-in, own keys on paid plans.
+- en `sections.features.content[0]`: "**Every item below comes from the maker's site, the store listings or " -> Source list for the features changed (documentation and release notes; the privacy policy no longer backs a feature line).
+- en `sections.features.items[1]`: "**Local and cloud AI.** Inline edits and quick tasks use Ollama or App" -> Outdated: built-in Ollama with Ollama and Hugging Face models; premium providers named.
+- en `sections.features.note`: "The sources do not say which AI features work fully offline beyond the" -> False now: the docs do say what works offline.
+- en `sections.privacy.content[0]`: "**The privacy policy says local data is not collected: documents, edit" -> False: said nothing is collected while sync is off; the apps send analytics by default and phones send crash reports.
+- en `sections.privacy.content[1]`: "Synced workspaces are stored on AWS. Notes without a password are read" -> Outdated: website analytics consent and crash-log consent claims no longer match the policy; channel messages added; AI text moved to its own paragraph.
+- en `sections.privacy.callouts[0].text`: "These are the maker's declarations, not audit results, and the app's s" -> "Source code not published" moved to licence line; added conflict between security page and privacy policy; "no postal address" moved to the Company item.
+- en `sections.whoShouldNotUse.items[1]`: "**Licence and source.** No licence is stated, and the GitHub repositor" -> False now: a licence status is stated (proprietary).
+- en `sections.whoShouldNotUse.items[2]`: "**Mobile versus desktop.** The phone apps and the desktop app use sepa" -> Reworded to what the sources actually give.
+- en `sections.whoShouldNotUse.items[3]`: "**Offline scope.** Which AI features work with no internet beyond the " -> Outdated: offline scope is now documented (features note); replaced by the Intel Mac and Linux gap.
+- en `sections.whoShouldNotUse.items[4]`: "**Company.** The relationship to the Colloqi link in the site footer, " -> Outdated: the Colloqi relationship is now explained.
+- en `sections.faq.faqs[0].a`: "The download page title mentions Linux, but it links only to the GitHu" -> Outdated: desktop page now lists Intel Macs; release is 0.46.0.
+- en `sections.faq.faqs[1].a`: "The pricing page names Ollama and Apple Intelligence for inline edits " -> Outdated: built-in Ollama, Hugging Face, Gemma 4.
+- en `sections.faq.faqs[3].a`: "The README says "Currently: v0.40.9", but the latest release is 0.43.1" -> Latest release number changed.
+- en `sections.verdict.content`: "Hillnote offers plain Markdown notes on your own disk, local AI throug" -> Outdated release count, licence and company statements.
+- en `sections.sources.items[0]`: "[Hillnote download page](https://hillnote.com/download) — platforms an" -> Check date updated to 18 December 2026 and description matched to what the page now supports.
+- en `sections.sources.items[1]`: "[Hillnote pricing](https://hillnote.com/pricing) — plans, credits and " -> Check date updated to 18 December 2026 and description matched to what the page now supports.
+- en `sections.sources.items[2]`: "[Hillnote privacy policy](https://hillnote.com/privacy) — data collect" -> Check date updated to 18 December 2026 and description matched to what the page now supports.
+- en `sections.sources.items[3]`: "[Hillnote security page](https://hillnote.com/security) — encryption a" -> Check date updated to 18 December 2026 and description matched to what the page now supports.
+- en `sections.sources.items[4]`: "[Hillnote on GitHub](https://github.com/Rajathbail/hillnote) — README," -> Check date updated to 18 December 2026 and description matched to what the page now supports.
+- en `sections.sources.items[5]`: "[Hillnote on the App Store](https://apps.apple.com/app/hillnote/id6754" -> Check date updated to 18 December 2026 and description matched to what the page now supports.
+- en `sections.sources.items[6]`: "[Hillnote on Google Play](https://play.google.com/store/apps/details?i" -> Check date updated to 18 December 2026 and description matched to what the page now supports.
+- en `schema.description`: "Hillnote review: a local-first Markdown notes workspace for Mac, Windo" -> Now also names analytics.
+- en `schema.author.@type`: "Person" -> Inline author object replaced by authorPerson() (author gate).
+- en `schema.author.name`: "Hans Kuepper" -> Inline author object replaced by authorPerson() (author gate).
+- en `schema.author.sameAs`: "https://www.linkedin.com/in/hanskuepper/" -> Inline author object replaced by authorPerson() (author gate).
+- de `next_refresh_due`: "2027-05-01" -> Six months from this refresh.
+- de `intro`: "Hillnote ist ein Notiz-Workspace für Mac, Windows, iPhone, iPad und An" -> Outdated: did not say Ollama is built in, carried the 1 November check date and a shorter source list; terms and documentation added as sources.
+- de `leadAnswerBlock`: "**Hillnote (Desktop-Version 0.43.15, veröffentlicht am 30. Oktober 202" -> Old version 0.43.15 is outdated (0.46.0 released); lead also had to meet 25-50 words and name default-on analytics. Version now in TL;DR and Get It note, plans in Get It table.
+- de `quickAnswerTop.de.answer`: "Laut Hersteller nein: Notizen sind einfache Markdown-Dateien in einem " -> Incomplete: anonymous analytics (on by default) use the internet and were not named (privacy policy dated 16 December 2026).
+- de `quickAnswerTop.de.updatedDate`: "2026-11" -> Refresh date.
+- de `sections.tldr.items[0]`: "Pflege: Die Desktop-Version 0.43.15 erschien am 30. Oktober 2026, die " -> Outdated version and app dates (0.46.0 of 15 December, stores 12/13 December).
+- de `sections.tldr.items[1]`: "Kosten: ein Gratis-Tarif plus zwei kostenpflichtige Jahrestarife; die " -> Outdated: pricing page now also lists a Team plan and monthly billing for Pro.
+- de `sections.tldr.items[2]`: "KI: lokale Modelle über Ollama und Apple Intelligence, ein eingebautes" -> Outdated: desktop has Ollama built in; phones are not limited to one iPhone built-in model.
+- de `sections.tldr.items[3]`: "Quellcode: Es ist keine Lizenz angegeben, und das GitHub-Repository en" -> False now: the terms state the core app is proprietary.
+- de `sections.tldr.items[4]`: "Hersteller: ein einzelner Entwickler als App-Store-Verkäufer; die Fußz" -> Outdated: the about page and colloqi.com name Colloqi (Bengaluru) as maker.
+- de `sections.tldr.callouts[0].text`: "Diese Rezension stützt sich auf hillnote.com, die Datenschutzerklärung" -> Check date and source list updated.
+- de `sections.overview.content[0]`: "**Hillnote ist eine Workspace-App zum Schreiben, Planen und Sammeln vo" -> Kept in substance; one sentence added naming Colloqi.
+- de `sections.getIt.rows[2].Bezug`: "[Hillnote im App Store](https://apps.apple.com/app/hillnote/id67549593" -> "with in-app purchases" not supported by the current App Store page or iTunes data; now "free download".
+- de `sections.getIt.rows[4].Bezug`: "Free 0 $; Plus 20 $ pro Jahr; Pro 200 $ pro Jahr (US-Dollar auf der He" -> Outdated plan list (Team plan, Pro monthly price).
+- de `sections.getIt.rows[8].Bezug`: "Kein Quellcode gefunden; [das GitHub-Repository](https://github.com/Ra" -> Source is not merely "not found": terms call the app proprietary.
+- de `sections.getIt.note`: "Geprüfte Version: Desktop 0.43.15 (30. Oktober 2026, GitHub). Der App " -> Outdated versions and dates.
+- de `sections.requirements.content[0]`: "**Der App Store nennt iOS oder iPadOS 16.0 als Minimum; für Mac und Wi" -> False now: the desktop page names Apple silicon and Intel Macs and Windows 10/11.
+- de `sections.requirements.rows[0].Was die Quellen sagen`: "Mac: .dmg oder .zip für Apple Silicon; Windows: Setup-.exe" -> Desktop systems now stated by the maker; file types remain in the Get It table.
+- de `sections.requirements.rows[2].Was die Quellen sagen`: "Downloads von Gemma 3 oder Qwen3 brauchen iOS 26 oder neuer; ein In-Ap" -> Added Gemma 4 E2B and its 8 GB target (App Store version history).
+- de `sections.requirements.rows[3].Was die Quellen sagen`: "Eine lokale Ollama-Installation oder Apple Intelligence laut Preisseit" -> False now: Ollama is built in, no separate install needed.
+- de `sections.requirements.rows[4].Was die Quellen sagen`: "Laut Hersteller für die lokale Nutzung nicht nötig; Sync erfasst eine " -> Added that premium models also need sign-in (docs).
+- de `sections.requirements.note`: "Für lokale Modelle auf dem Desktop werden keine Angaben zu RAM, VRAM o" -> Kept; added that model tiles show disk size (docs).
+- de `sections.gettingStarted.numberedItems[1].title`: "Onboarding-Workspace öffnen" -> Outdated: docs now describe a short first-run setup that then creates the first workspace, not an onboarding workspace to work through.
+- de `sections.gettingStarted.numberedItems[1].whyItMatters`: "Laut Dokumentation des Herstellers legt die App einen Onboarding-Works" -> Outdated: docs now describe a short first-run setup that then creates the first workspace, not an onboarding workspace to work through.
+- de `sections.gettingStarted.numberedItems[2].whyItMatters`: "Nutzen Sie ein lokales Modell über Ollama oder Apple Intelligence, las" -> Outdated: built-in Ollama, Gemma 4 offer, Auto mode after sign-in, own keys on paid plans.
+- de `sections.features.content[0]`: "**Alle folgenden Punkte stammen von der Website des Herstellers, den S" -> Source list for the features changed (documentation and release notes; the privacy policy no longer backs a feature line).
+- de `sections.features.items[1]`: "**Lokale und Cloud-KI.** Direkte Änderungen und schnelle Aufgaben nutz" -> Outdated: built-in Ollama with Ollama and Hugging Face models; premium providers named.
+- de `sections.features.note`: "Die Quellen sagen nicht, welche KI-Funktionen über den lokalen Modellp" -> False now: the docs do say what works offline.
+- de `sections.privacy.content[0]`: "**Die Datenschutzerklärung sagt, lokale Daten würden nicht erhoben: Do" -> False: said nothing is collected while sync is off; the apps send analytics by default and phones send crash reports.
+- de `sections.privacy.content[1]`: "Synchronisierte Workspaces liegen bei AWS. Notizen ohne Passwort kann " -> Outdated: website analytics consent and crash-log consent claims no longer match the policy; channel messages added; AI text moved to its own paragraph.
+- de `sections.privacy.callouts[0].text`: "Das sind Erklärungen des Herstellers, keine Prüfergebnisse, und der Qu" -> "Source code not published" moved to licence line; added conflict between security page and privacy policy; "no postal address" moved to the Company item.
+- de `sections.whoShouldNotUse.items[1]`: "**Lizenz und Quellcode.** Es ist keine Lizenz angegeben, und das GitHu" -> False now: a licence status is stated (proprietary).
+- de `sections.whoShouldNotUse.items[2]`: "**Handy gegenüber Desktop.** Handy-Apps und Desktop-App nutzen getrenn" -> Reworded to what the sources actually give.
+- de `sections.whoShouldNotUse.items[3]`: "**Offline-Umfang.** Welche KI-Funktionen über den lokalen Modellpfad h" -> Outdated: offline scope is now documented (features note); replaced by the Intel Mac and Linux gap.
+- de `sections.whoShouldNotUse.items[4]`: "**Unternehmen.** Die Beziehung zum Colloqi-Link in der Fußzeile der We" -> Outdated: the Colloqi relationship is now explained.
+- de `sections.faq.faqs[0].a`: "Der Titel der Download-Seite erwähnt Linux, verlinkt aber nur auf das " -> Outdated: desktop page now lists Intel Macs; release is 0.46.0.
+- de `sections.faq.faqs[1].a`: "Die Preisseite nennt Ollama und Apple Intelligence für direkte Änderun" -> Outdated: built-in Ollama, Hugging Face, Gemma 4.
+- de `sections.faq.faqs[3].a`: "Die README sagt „Currently: v0.40.9“, das neueste Release ist aber 0.4" -> Latest release number changed.
+- de `sections.verdict.content`: "Hillnote bietet einfache Markdown-Notizen auf Ihrer eigenen Festplatte" -> Outdated release count, licence and company statements.
+- de `sections.sources.items[0]`: "[Hillnote-Download-Seite](https://hillnote.com/download) — Plattformen" -> Check date updated to 18 December 2026 and description matched to what the page now supports.
+- de `sections.sources.items[1]`: "[Hillnote-Preise](https://hillnote.com/pricing) — Tarife, Guthaben und" -> Check date updated to 18 December 2026 and description matched to what the page now supports.
+- de `sections.sources.items[2]`: "[Hillnote-Datenschutzerklärung](https://hillnote.com/privacy) — Datene" -> Check date updated to 18 December 2026 and description matched to what the page now supports.
+- de `sections.sources.items[3]`: "[Hillnote-Sicherheitsseite](https://hillnote.com/security) — Verschlüs" -> Check date updated to 18 December 2026 and description matched to what the page now supports.
+- de `sections.sources.items[4]`: "[Hillnote auf GitHub](https://github.com/Rajathbail/hillnote) — README" -> Check date updated to 18 December 2026 and description matched to what the page now supports.
+- de `sections.sources.items[5]`: "[Hillnote im App Store](https://apps.apple.com/app/hillnote/id67549593" -> Check date updated to 18 December 2026 and description matched to what the page now supports.
+- de `sections.sources.items[6]`: "[Hillnote bei Google Play](https://play.google.com/store/apps/details?" -> Check date updated to 18 December 2026 and description matched to what the page now supports.
+- es `next_refresh_due`: "2027-05-01" -> Six months from this refresh.
+- es `intro`: "Hillnote es un espacio de notas para Mac, Windows, iPhone, iPad y Andr" -> Outdated: did not say Ollama is built in, carried the 1 November check date and a shorter source list; terms and documentation added as sources.
+- es `leadAnswerBlock`: "**Hillnote (versión de escritorio 0.43.15, publicada el 30 de octubre " -> Old version 0.43.15 is outdated (0.46.0 released); lead also had to meet 25-50 words and name default-on analytics. Version now in TL;DR and Get It note, plans in Get It table.
+- es `quickAnswerTop.es.answer`: "Según el creador, no: las notas son archivos Markdown simples en una c" -> Incomplete: anonymous analytics (on by default) use the internet and were not named (privacy policy dated 16 December 2026).
+- es `quickAnswerTop.es.updatedDate`: "2026-11" -> Refresh date.
+- es `sections.tldr.items[0]`: "Mantenimiento: la versión de escritorio 0.43.15 salió el 30 de octubre" -> Outdated version and app dates (0.46.0 of 15 December, stores 12/13 December).
+- es `sections.tldr.items[1]`: "Coste: un plan gratuito y dos planes anuales de pago; las cifras están" -> Outdated: pricing page now also lists a Team plan and monthly billing for Pro.
+- es `sections.tldr.items[2]`: "IA: modelos locales mediante Ollama y Apple Intelligence, un modelo si" -> Outdated: desktop has Ollama built in; phones are not limited to one iPhone built-in model.
+- es `sections.tldr.items[3]`: "Código: no se indica licencia y el repositorio de GitHub solo contiene" -> False now: the terms state the core app is proprietary.
+- es `sections.tldr.items[4]`: "Creador: un desarrollador individual figura como vendedor en la App St" -> Outdated: the about page and colloqi.com name Colloqi (Bengaluru) as maker.
+- es `sections.tldr.callouts[0].text`: "Esta reseña se basa en hillnote.com, su política de privacidad, las ve" -> Check date and source list updated.
+- es `sections.overview.content[0]`: "**Hillnote es una app de espacio de trabajo para escribir, planificar " -> Kept in substance; one sentence added naming Colloqi.
+- es `sections.getIt.rows[2].Cómo conseguirla`: "[Hillnote en la App Store](https://apps.apple.com/app/hillnote/id67549" -> "with in-app purchases" not supported by the current App Store page or iTunes data; now "free download".
+- es `sections.getIt.rows[4].Cómo conseguirla`: "Free $0; Plus $20 al año; Pro $200 al año (dólares estadounidenses en " -> Outdated plan list (Team plan, Pro monthly price).
+- es `sections.getIt.rows[8].Cómo conseguirla`: "No se encontró código fuente; [el repositorio de GitHub](https://githu" -> Source is not merely "not found": terms call the app proprietary.
+- es `sections.getIt.note`: "Versión revisada: escritorio 0.43.15 (30 de octubre de 2026, GitHub). " -> Outdated versions and dates.
+- es `sections.requirements.content[0]`: "**La App Store indica iOS o iPadOS 16.0 como mínimo; las fuentes no me" -> False now: the desktop page names Apple silicon and Intel Macs and Windows 10/11.
+- es `sections.requirements.rows[0].Qué dicen las fuentes`: "Mac: .dmg o .zip para Apple silicon; Windows: instalador .exe" -> Desktop systems now stated by the maker; file types remain in the Get It table.
+- es `sections.requirements.rows[2].Qué dicen las fuentes`: "Las descargas de Gemma 3 o Qwen3 requieren iOS 26 o posterior; una pru" -> Added Gemma 4 E2B and its 8 GB target (App Store version history).
+- es `sections.requirements.rows[3].Qué dicen las fuentes`: "Una instalación local de Ollama o Apple Intelligence, según la página " -> False now: Ollama is built in, no separate install needed.
+- es `sections.requirements.rows[4].Qué dicen las fuentes`: "No hace falta para el uso local, según el creador; la sincronización r" -> Added that premium models also need sign-in (docs).
+- es `sections.requirements.note`: "No se indican cifras de RAM, VRAM ni espacio en disco para los modelos" -> Kept; added that model tiles show disk size (docs).
+- es `sections.gettingStarted.numberedItems[1].title`: "Abre el espacio de bienvenida" -> Outdated: docs now describe a short first-run setup that then creates the first workspace, not an onboarding workspace to work through.
+- es `sections.gettingStarted.numberedItems[1].whyItMatters`: "Según la documentación del creador, la app crea un espacio de bienveni" -> Outdated: docs now describe a short first-run setup that then creates the first workspace, not an onboarding workspace to work through.
+- es `sections.gettingStarted.numberedItems[2].whyItMatters`: "Usa un modelo local mediante Ollama o Apple Intelligence, deja que el " -> Outdated: built-in Ollama, Gemma 4 offer, Auto mode after sign-in, own keys on paid plans.
+- es `sections.features.content[0]`: "**Cada punto siguiente procede del sitio del creador, las fichas de la" -> Source list for the features changed (documentation and release notes; the privacy policy no longer backs a feature line).
+- es `sections.features.items[1]`: "**IA local y en la nube.** Las ediciones en línea y las tareas rápidas" -> Outdated: built-in Ollama with Ollama and Hugging Face models; premium providers named.
+- es `sections.features.note`: "Las fuentes no dicen qué funciones de IA funcionan totalmente sin cone" -> False now: the docs do say what works offline.
+- es `sections.privacy.content[0]`: "**La política de privacidad dice que los datos locales no se recopilan" -> False: said nothing is collected while sync is off; the apps send analytics by default and phones send crash reports.
+- es `sections.privacy.content[1]`: "Los espacios sincronizados se almacenan en AWS. El servicio puede leer" -> Outdated: website analytics consent and crash-log consent claims no longer match the policy; channel messages added; AI text moved to its own paragraph.
+- es `sections.privacy.callouts[0].text`: "Son declaraciones del creador, no resultados de una auditoría, y el có" -> "Source code not published" moved to licence line; added conflict between security page and privacy policy; "no postal address" moved to the Company item.
+- es `sections.whoShouldNotUse.items[1]`: "**Licencia y código.** No se indica licencia, y el repositorio de GitH" -> False now: a licence status is stated (proprietary).
+- es `sections.whoShouldNotUse.items[2]`: "**Móvil frente a escritorio.** Las apps móviles y la de escritorio usa" -> Reworded to what the sources actually give.
+- es `sections.whoShouldNotUse.items[3]`: "**Alcance sin conexión.** No se documenta qué funciones de IA funciona" -> Outdated: offline scope is now documented (features note); replaced by the Intel Mac and Linux gap.
+- es `sections.whoShouldNotUse.items[4]`: "**Empresa.** La relación con el enlace a Colloqi del pie del sitio y l" -> Outdated: the Colloqi relationship is now explained.
+- es `sections.faq.faqs[0].a`: "El título de la página de descarga menciona Linux, pero solo enlaza co" -> Outdated: desktop page now lists Intel Macs; release is 0.46.0.
+- es `sections.faq.faqs[1].a`: "La página de precios nombra Ollama y Apple Intelligence para ediciones" -> Outdated: built-in Ollama, Hugging Face, Gemma 4.
+- es `sections.faq.faqs[3].a`: "El README dice «Currently: v0.40.9», pero la última versión es la 0.43" -> Latest release number changed.
+- es `sections.verdict.content`: "Hillnote ofrece notas Markdown simples en tu propio disco, IA local me" -> Outdated release count, licence and company statements.
+- es `sections.sources.items[0]`: "[Página de descarga de Hillnote](https://hillnote.com/download) — plat" -> Check date updated to 18 December 2026 and description matched to what the page now supports.
+- es `sections.sources.items[1]`: "[Precios de Hillnote](https://hillnote.com/pricing) — planes, créditos" -> Check date updated to 18 December 2026 and description matched to what the page now supports.
+- es `sections.sources.items[2]`: "[Política de privacidad de Hillnote](https://hillnote.com/privacy) — r" -> Check date updated to 18 December 2026 and description matched to what the page now supports.
+- es `sections.sources.items[3]`: "[Página de seguridad de Hillnote](https://hillnote.com/security) — cif" -> Check date updated to 18 December 2026 and description matched to what the page now supports.
+- es `sections.sources.items[4]`: "[Hillnote en GitHub](https://github.com/Rajathbail/hillnote) — README," -> Check date updated to 18 December 2026 and description matched to what the page now supports.
+- es `sections.sources.items[5]`: "[Hillnote en la App Store](https://apps.apple.com/app/hillnote/id67549" -> Check date updated to 18 December 2026 and description matched to what the page now supports.
+- es `sections.sources.items[6]`: "[Hillnote en Google Play](https://play.google.com/store/apps/details?i" -> Check date updated to 18 December 2026 and description matched to what the page now supports.
+- fr `next_refresh_due`: "2027-05-01" -> Six months from this refresh.
+- fr `intro`: "Hillnote est un espace de notes pour Mac, Windows, iPhone, iPad et And" -> Outdated: did not say Ollama is built in, carried the 1 November check date and a shorter source list; terms and documentation added as sources.
+- fr `leadAnswerBlock`: "**Hillnote (version bureau 0.43.15, publiée le 30 octobre 2026) est un" -> Old version 0.43.15 is outdated (0.46.0 released); lead also had to meet 25-50 words and name default-on analytics. Version now in TL;DR and Get It note, plans in Get It table.
+- fr `quickAnswerTop.fr.answer`: "Selon le créateur, non : les notes sont de simples fichiers Markdown d" -> Incomplete: anonymous analytics (on by default) use the internet and were not named (privacy policy dated 16 December 2026).
+- fr `quickAnswerTop.fr.updatedDate`: "2026-11" -> Refresh date.
+- fr `sections.tldr.items[0]`: "Maintenance : la version bureau 0.43.15 est sortie le 30 octobre 2026 " -> Outdated version and app dates (0.46.0 of 15 December, stores 12/13 December).
+- fr `sections.tldr.items[1]`: "Coût : une offre gratuite et deux offres annuelles payantes ; les mont" -> Outdated: pricing page now also lists a Team plan and monthly billing for Pro.
+- fr `sections.tldr.items[2]`: "IA : modèles locaux via Ollama et Apple Intelligence, un modèle hors l" -> Outdated: desktop has Ollama built in; phones are not limited to one iPhone built-in model.
+- fr `sections.tldr.items[3]`: "Code source : aucune licence n’est indiquée et le dépôt GitHub ne cont" -> False now: the terms state the core app is proprietary.
+- fr `sections.tldr.items[4]`: "Créateur : un développeur individuel indiqué comme vendeur sur l’App S" -> Outdated: the about page and colloqi.com name Colloqi (Bengaluru) as maker.
+- fr `sections.tldr.callouts[0].text`: "Ce test s’appuie sur hillnote.com, sa politique de confidentialité, le" -> Check date and source list updated.
+- fr `sections.overview.content[0]`: "**Hillnote est une appli d’espace de travail pour écrire, planifier et" -> Kept in substance; one sentence added naming Colloqi.
+- fr `sections.getIt.rows[2].Comment l’obtenir`: "[Hillnote sur l’App Store](https://apps.apple.com/app/hillnote/id67549" -> "with in-app purchases" not supported by the current App Store page or iTunes data; now "free download".
+- fr `sections.getIt.rows[4].Comment l’obtenir`: "Free 0 $ ; Plus 20 $ par an ; Pro 200 $ par an (dollars US sur le site" -> Outdated plan list (Team plan, Pro monthly price).
+- fr `sections.getIt.rows[8].Comment l’obtenir`: "Aucun code source trouvé ; [le dépôt GitHub](https://github.com/Rajath" -> Source is not merely "not found": terms call the app proprietary.
+- fr `sections.getIt.note`: "Version testée : bureau 0.43.15 (30 octobre 2026, GitHub). L’App Store" -> Outdated versions and dates.
+- fr `sections.requirements.content[0]`: "**L’App Store indique iOS ou iPadOS 16.0 au minimum ; les sources ne d" -> False now: the desktop page names Apple silicon and Intel Macs and Windows 10/11.
+- fr `sections.requirements.rows[0].Ce que disent les sources`: "Mac : .dmg ou .zip pour Apple silicon ; Windows : installeur .exe" -> Desktop systems now stated by the maker; file types remain in the Get It table.
+- fr `sections.requirements.rows[2].Ce que disent les sources`: "Les téléchargements de Gemma 3 ou Qwen3 demandent iOS 26 ou plus ; un " -> Added Gemma 4 E2B and its 8 GB target (App Store version history).
+- fr `sections.requirements.rows[3].Ce que disent les sources`: "Une installation locale d’Ollama ou Apple Intelligence, selon la page " -> False now: Ollama is built in, no separate install needed.
+- fr `sections.requirements.rows[4].Ce que disent les sources`: "Inutile en usage local selon le créateur ; la synchro collecte une adr" -> Added that premium models also need sign-in (docs).
+- fr `sections.requirements.note`: "Aucun chiffre de RAM, de VRAM ou d’espace disque n’est donné pour les " -> Kept; added that model tiles show disk size (docs).
+- fr `sections.gettingStarted.numberedItems[1].title`: "Ouvrir l’espace de bienvenue" -> Outdated: docs now describe a short first-run setup that then creates the first workspace, not an onboarding workspace to work through.
+- fr `sections.gettingStarted.numberedItems[1].whyItMatters`: "D’après la documentation du créateur, l’appli crée un espace de bienve" -> Outdated: docs now describe a short first-run setup that then creates the first workspace, not an onboarding workspace to work through.
+- fr `sections.gettingStarted.numberedItems[2].whyItMatters`: "Utilisez un modèle local via Ollama ou Apple Intelligence, laissez le " -> Outdated: built-in Ollama, Gemma 4 offer, Auto mode after sign-in, own keys on paid plans.
+- fr `sections.features.content[0]`: "**Chaque point ci-dessous vient du site du créateur, des fiches des bo" -> Source list for the features changed (documentation and release notes; the privacy policy no longer backs a feature line).
+- fr `sections.features.items[1]`: "**IA locale et cloud.** Les retouches en ligne et les tâches rapides u" -> Outdated: built-in Ollama with Ollama and Hugging Face models; premium providers named.
+- fr `sections.features.note`: "Les sources ne disent pas quelles fonctions d’IA marchent entièrement " -> False now: the docs do say what works offline.
+- fr `sections.privacy.content[0]`: "**La politique de confidentialité indique que les données locales ne s" -> False: said nothing is collected while sync is off; the apps send analytics by default and phones send crash reports.
+- fr `sections.privacy.content[1]`: "Les espaces de travail synchronisés sont stockés sur AWS. Les notes sa" -> Outdated: website analytics consent and crash-log consent claims no longer match the policy; channel messages added; AI text moved to its own paragraph.
+- fr `sections.privacy.callouts[0].text`: "Ce sont des déclarations du créateur, pas des résultats d’audit, et le" -> "Source code not published" moved to licence line; added conflict between security page and privacy policy; "no postal address" moved to the Company item.
+- fr `sections.whoShouldNotUse.items[1]`: "**Licence et code source.** Aucune licence n’est indiquée, et le dépôt" -> False now: a licence status is stated (proprietary).
+- fr `sections.whoShouldNotUse.items[2]`: "**Mobile et ordinateur.** Les applis mobiles et l’appli de bureau ont " -> Reworded to what the sources actually give.
+- fr `sections.whoShouldNotUse.items[3]`: "**Étendue hors ligne.** Les fonctions d’IA qui marchent sans internet " -> Outdated: offline scope is now documented (features note); replaced by the Intel Mac and Linux gap.
+- fr `sections.whoShouldNotUse.items[4]`: "**Société.** Le lien avec Colloqi dans le pied de page du site et l’en" -> Outdated: the Colloqi relationship is now explained.
+- fr `sections.faq.faqs[0].a`: "Le titre de la page de téléchargement mentionne Linux, mais elle ne re" -> Outdated: desktop page now lists Intel Macs; release is 0.46.0.
+- fr `sections.faq.faqs[1].a`: "La page des tarifs cite Ollama et Apple Intelligence pour les retouche" -> Outdated: built-in Ollama, Hugging Face, Gemma 4.
+- fr `sections.faq.faqs[3].a`: "Le README indique « Currently: v0.40.9 » alors que la dernière version" -> Latest release number changed.
+- fr `sections.verdict.content`: "Hillnote propose de simples notes Markdown sur votre propre disque, un" -> Outdated release count, licence and company statements.
+- fr `sections.sources.items[0]`: "[Page de téléchargement de Hillnote](https://hillnote.com/download) — " -> Check date updated to 18 December 2026 and description matched to what the page now supports.
+- fr `sections.sources.items[1]`: "[Tarifs de Hillnote](https://hillnote.com/pricing) — offres, crédits e" -> Check date updated to 18 December 2026 and description matched to what the page now supports.
+- fr `sections.sources.items[2]`: "[Politique de confidentialité de Hillnote](https://hillnote.com/privac" -> Check date updated to 18 December 2026 and description matched to what the page now supports.
+- fr `sections.sources.items[3]`: "[Page sécurité de Hillnote](https://hillnote.com/security) — chiffreme" -> Check date updated to 18 December 2026 and description matched to what the page now supports.
+- fr `sections.sources.items[4]`: "[Hillnote sur GitHub](https://github.com/Rajathbail/hillnote) — README" -> Check date updated to 18 December 2026 and description matched to what the page now supports.
+- fr `sections.sources.items[5]`: "[Hillnote sur l’App Store](https://apps.apple.com/app/hillnote/id67549" -> Check date updated to 18 December 2026 and description matched to what the page now supports.
+- fr `sections.sources.items[6]`: "[Hillnote sur Google Play](https://play.google.com/store/apps/details?" -> Check date updated to 18 December 2026 and description matched to what the page now supports.
+- ja `next_refresh_due`: "2027-05-01" -> Six months from this refresh.
+- ja `intro`: "Hillnoteは、Mac、Windows、iPhone、iPad、Android向けのノート環境です。作業内容を自分の端末上のMarkdo" -> Outdated: did not say Ollama is built in, carried the 1 November check date and a shorter source list; terms and documentation added as sources.
+- ja `leadAnswerBlock`: "**Hillnote（デスクトップ版0.43.15、2026年10月30日公開）は、Mac、Windows、iPhone、iPad、Andr" -> Old version 0.43.15 is outdated (0.46.0 released); lead also had to meet 25-50 words and name default-on analytics. Version now in TL;DR and Get It note, plans in Get It table.
+- ja `quickAnswerTop.ja.answer`: "開発者の説明では不要です。ノートは自分で選んだフォルダ内の通常のMarkdownファイルで、アプリはオフラインで動作し、サインアップも要りま" -> Incomplete: anonymous analytics (on by default) use the internet and were not named (privacy policy dated 16 December 2026).
+- ja `quickAnswerTop.ja.updatedDate`: "2026-11" -> Refresh date.
+- ja `sections.tldr.items[0]`: "メンテナンス：デスクトップ版0.43.15は2026年10月30日に公開され、iPhone版とAndroid版は2026年10月29日に更新" -> Outdated version and app dates (0.46.0 of 15 December, stores 12/13 December).
+- ja `sections.tldr.items[1]`: "費用：無料プランと2つの有料年額プラン。金額は「入手方法」の表にあります。" -> Outdated: pricing page now also lists a Team plan and monthly billing for Pro.
+- ja `sections.tldr.items[2]`: "AI：OllamaとApple Intelligenceによる端末内モデル、iPhoneの内蔵オフラインモデル、任意のクラウドモデル。" -> Outdated: desktop has Ollama built in; phones are not limited to one iPhone built-in model.
+- ja `sections.tldr.items[3]`: "ソース：ライセンスの記載はなく、GitHubリポジトリにはREADMEとリリースのダウンロードしかありません。" -> False now: the terms state the core app is proprietary.
+- ja `sections.tldr.items[4]`: "開発元：App Storeの販売元は個人開発者で、サイトのフッターはColloqiという会社へリンクしていますが、関係は説明されていません。" -> Outdated: the about page and colloqi.com name Colloqi (Bengaluru) as maker.
+- ja `sections.tldr.callouts[0].text`: "このレビューは、2026年11月1日に確認したhillnote.com、プライバシーポリシー、GitHubのリリース、各ストアの掲載情報に基" -> Check date and source list updated.
+- ja `sections.overview.content[0]`: "**Hillnoteは、端末内に残る通常のMarkdownファイルを土台に、書く、計画する、アイデアを集めるためのワークスペースアプリです。" -> Kept in substance; one sentence added naming Colloqi.
+- ja `sections.getIt.rows[2].入手方法`: "[App StoreのHillnote](https://apps.apple.com/app/hillnote/id6754959344)" -> "with in-app purchases" not supported by the current App Store page or iTunes data; now "free download".
+- ja `sections.getIt.rows[4].入手方法`: "Free $0、Plus 年$20、Pro 年$200（開発者サイトの米ドル表記）" -> Outdated plan list (Team plan, Pro monthly price).
+- ja `sections.getIt.rows[8].入手方法`: "未確認。[GitHubリポジトリ](https://github.com/Rajathbail/hillnote)にはREADMEのみ" -> Source is not merely "not found": terms call the app proprietary.
+- ja `sections.getIt.note`: "確認したバージョン：デスクトップ版0.43.15（2026年10月30日、GitHub）。App Storeは0.33.46（2026年10" -> Outdated versions and dates.
+- ja `sections.requirements.content[0]`: "**App Storeの最低要件はiOSまたはiPadOS 16.0です。MacとWindowsの最低バージョンは情報源に記載がありません。" -> False now: the desktop page names Apple silicon and Intel Macs and Windows 10/11.
+- ja `sections.requirements.rows[0].情報源の記載`: "Mac：Apple silicon用の.dmgまたは.zip、Windows：セットアップ.exe" -> Desktop systems now stated by the maker; file types remain in the Get It table.
+- ja `sections.requirements.rows[2].情報源の記載`: "Gemma 3またはQwen3のダウンロードにはiOS 26以降が必要で、アプリ内の確認でメモリ、容量、速度を調べます" -> Added Gemma 4 E2B and its 8 GB target (App Store version history).
+- ja `sections.requirements.rows[3].情報源の記載`: "料金ページによると、ローカルのOllamaまたはApple Intelligence" -> False now: Ollama is built in, no separate install needed.
+- ja `sections.requirements.rows[4].情報源の記載`: "開発者によるとローカル利用では不要。同期ではサインイン用にメールアドレスを取得" -> Added that premium models also need sign-in (docs).
+- ja `sections.requirements.note`: "デスクトップの端末内モデルについて、RAM、VRAM、ディスク容量の数値は示されていません。" -> Kept; added that model tiles show disk size (docs).
+- ja `sections.gettingStarted.numberedItems[1].title`: "オンボーディング用ワークスペースを開く" -> Outdated: docs now describe a short first-run setup that then creates the first workspace, not an onboarding workspace to work through.
+- ja `sections.gettingStarted.numberedItems[1].whyItMatters`: "開発者のドキュメントによると、アプリは約2分で一通り確認できるオンボーディング用ワークスペースを作成します。" -> Outdated: docs now describe a short first-run setup that then creates the first workspace, not an onboarding workspace to work through.
+- ja `sections.gettingStarted.numberedItems[2].whyItMatters`: "OllamaまたはApple Intelligenceの端末内モデルを使う、自動モードに難しい作業をクラウドモデルへ任せる、PlusとPro" -> Outdated: built-in Ollama, Gemma 4 offer, Auto mode after sign-in, own keys on paid plans.
+- ja `sections.features.content[0]`: "**以下の項目はすべて、開発者の公式サイト、各ストアの掲載情報、プライバシーポリシーに基づくもので、独立した検証は行っていません。**" -> Source list for the features changed (documentation and release notes; the privacy policy no longer backs a feature line).
+- ja `sections.features.items[1]`: "**端末内AIとクラウドAI。**インライン編集や簡単な作業は端末上のOllamaまたはApple Intelligenceが担当し、自動モ" -> Outdated: built-in Ollama with Ollama and Hugging Face models; premium providers named.
+- ja `sections.features.note`: "端末内モデルの利用経路以外で、どのAI機能が完全にオフラインで動くかは情報源に記載がありません。" -> False now: the docs do say what works offline.
+- ja `sections.privacy.content[0]`: "**プライバシーポリシーは、ローカルのデータは収集しないとしています。文書、編集履歴、設定は、データを送信する機能をオンにするまでディスク上" -> False: said nothing is collected while sync is off; the apps send analytics by default and phones send crash reports.
+- ja `sections.privacy.content[1]`: "同期したワークスペースはAWSに保存されます。パスワードのないノートはサービス側から読めるため、検索、AI、ルーティン、公開が可能になります" -> Outdated: website analytics consent and crash-log consent claims no longer match the policy; channel messages added; AI text moved to its own paragraph.
+- ja `sections.privacy.callouts[0].text`: "これらは開発者の申告であり、監査結果ではありません。アプリのソースコードも公開されていません。PromptQuorumはネットワーク通信を検" -> "Source code not published" moved to licence line; added conflict between security page and privacy policy; "no postal address" moved to the Company item.
+- ja `sections.whoShouldNotUse.items[1]`: "**ライセンスとソース。**ライセンスの記載はなく、GitHubリポジトリにはREADMEとリリースのダウンロードのみで、ソースコードはあり" -> False now: a licence status is stated (proprietary).
+- ja `sections.whoShouldNotUse.items[2]`: "**スマートフォン版とデスクトップ版。**両者は別のバージョン番号を使っており、機能が一致するかは情報源に記載がありません。" -> Reworded to what the sources actually give.
+- ja `sections.whoShouldNotUse.items[3]`: "**オフラインの範囲。**端末内モデルの経路以外で、インターネットなしに動くAI機能は文書化されていません。" -> Outdated: offline scope is now documented (features note); replaced by the Intel Mac and Linux gap.
+- ja `sections.whoShouldNotUse.items[4]`: "**運営会社。**サイトのフッターにあるColloqiへのリンクとの関係や、アプリの背後にある法人は説明されていません。" -> Outdated: the Colloqi relationship is now explained.
+- ja `sections.faq.faqs[0].a`: "ダウンロードページのタイトルにはLinuxの記載がありますが、リンク先はGitHubのリリース（Apple silicon向けMac版とWi" -> Outdated: desktop page now lists Intel Macs; release is 0.46.0.
+- ja `sections.faq.faqs[1].a`: "料金ページはインライン編集と簡単な作業にOllamaとApple Intelligenceを挙げています。App Storeのリリースノート" -> Outdated: built-in Ollama, Hugging Face, Gemma 4.
+- ja `sections.faq.faqs[3].a`: "READMEは「Currently: v0.40.9」としていますが、最新リリースは0.43.15です。READMEは古く、このレビューはリ" -> Latest release number changed.
+- ja `sections.verdict.content`: "Hillnoteは、自分のディスク上の通常のMarkdownノート、OllamaとApple Intelligenceによる端末内AI、任意" -> Outdated release count, licence and company statements.
+- ja `sections.sources.items[0]`: "[Hillnoteのダウンロードページ](https://hillnote.com/download) — 対応プラットフォームとダウンロー" -> Check date updated to 18 December 2026 and description matched to what the page now supports.
+- ja `sections.sources.items[1]`: "[Hillnoteの料金ページ](https://hillnote.com/pricing) — プラン、クレジット、端末内AIの実行環境。" -> Check date updated to 18 December 2026 and description matched to what the page now supports.
+- ja `sections.sources.items[2]`: "[Hillnoteのプライバシーポリシー](https://hillnote.com/privacy) — データ収集、同期、AIのデータの" -> Check date updated to 18 December 2026 and description matched to what the page now supports.
+- ja `sections.sources.items[3]`: "[Hillnoteのセキュリティページ](https://hillnote.com/security) — 暗号化と同期の初期設定。2026" -> Check date updated to 18 December 2026 and description matched to what the page now supports.
+- ja `sections.sources.items[4]`: "[GitHubのHillnote](https://github.com/Rajathbail/hillnote) — README、リリー" -> Check date updated to 18 December 2026 and description matched to what the page now supports.
+- ja `sections.sources.items[5]`: "[App StoreのHillnote](https://apps.apple.com/app/hillnote/id6754959344)" -> Check date updated to 18 December 2026 and description matched to what the page now supports.
+- ja `sections.sources.items[6]`: "[Google PlayのHillnote](https://play.google.com/store/apps/details?id=c" -> Check date updated to 18 December 2026 and description matched to what the page now supports.
+- pt `next_refresh_due`: "2027-05-01" -> Six months from this refresh.
+- pt `intro`: "O Hillnote é um espaço de notas para Mac, Windows, iPhone, iPad e Andr" -> Outdated: did not say Ollama is built in, carried the 1 November check date and a shorter source list; terms and documentation added as sources.
+- pt `leadAnswerBlock`: "**O Hillnote (versão para computador 0.43.15, lançada em 30 de outubro" -> Old version 0.43.15 is outdated (0.46.0 released); lead also had to meet 25-50 words and name default-on analytics. Version now in TL;DR and Get It note, plans in Get It table.
+- pt `quickAnswerTop.pt.answer`: "Segundo o criador, não: as notas são arquivos Markdown simples em uma " -> Incomplete: anonymous analytics (on by default) use the internet and were not named (privacy policy dated 16 December 2026).
+- pt `quickAnswerTop.pt.updatedDate`: "2026-11" -> Refresh date.
+- pt `sections.tldr.items[0]`: "Manutenção: a versão para computador 0.43.15 saiu em 30 de outubro de " -> Outdated version and app dates (0.46.0 of 15 December, stores 12/13 December).
+- pt `sections.tldr.items[1]`: "Custo: um plano grátis e dois planos anuais pagos; os valores estão na" -> Outdated: pricing page now also lists a Team plan and monthly billing for Pro.
+- pt `sections.tldr.items[2]`: "IA: modelos locais via Ollama e Apple Intelligence, um modelo offline " -> Outdated: desktop has Ollama built in; phones are not limited to one iPhone built-in model.
+- pt `sections.tldr.items[3]`: "Código: nenhuma licença é indicada e o repositório do GitHub contém só" -> False now: the terms state the core app is proprietary.
+- pt `sections.tldr.items[4]`: "Criador: um desenvolvedor individual consta como vendedor na App Store" -> Outdated: the about page and colloqi.com name Colloqi (Bengaluru) as maker.
+- pt `sections.tldr.callouts[0].text`: "Esta análise se baseia em hillnote.com, na política de privacidade, na" -> Check date and source list updated.
+- pt `sections.overview.content[0]`: "**O Hillnote é um app de espaço de trabalho para escrever, planejar e " -> Kept in substance; one sentence added naming Colloqi.
+- pt `sections.getIt.rows[2].Como obter`: "[Hillnote na App Store](https://apps.apple.com/app/hillnote/id67549593" -> "with in-app purchases" not supported by the current App Store page or iTunes data; now "free download".
+- pt `sections.getIt.rows[4].Como obter`: "Free $0; Plus $20 por ano; Pro $200 por ano (dólares americanos no sit" -> Outdated plan list (Team plan, Pro monthly price).
+- pt `sections.getIt.rows[8].Como obter`: "Código-fonte não encontrado; [o repositório do GitHub](https://github." -> Source is not merely "not found": terms call the app proprietary.
+- pt `sections.getIt.note`: "Versão analisada: computador 0.43.15 (30 de outubro de 2026, GitHub). " -> Outdated versions and dates.
+- pt `sections.requirements.content[0]`: "**A App Store indica iOS ou iPadOS 16.0 como mínimo; as fontes não cit" -> False now: the desktop page names Apple silicon and Intel Macs and Windows 10/11.
+- pt `sections.requirements.rows[0].O que as fontes dizem`: "Mac: .dmg ou .zip para Apple silicon; Windows: instalador .exe" -> Desktop systems now stated by the maker; file types remain in the Get It table.
+- pt `sections.requirements.rows[2].O que as fontes dizem`: "Os downloads de Gemma 3 ou Qwen3 exigem iOS 26 ou posterior; um teste " -> Added Gemma 4 E2B and its 8 GB target (App Store version history).
+- pt `sections.requirements.rows[3].O que as fontes dizem`: "Uma instalação local do Ollama ou o Apple Intelligence, segundo a pági" -> False now: Ollama is built in, no separate install needed.
+- pt `sections.requirements.rows[4].O que as fontes dizem`: "Desnecessária para uso local, segundo o criador; a sincronização colet" -> Added that premium models also need sign-in (docs).
+- pt `sections.requirements.note`: "Não há números de RAM, VRAM ou espaço em disco para os modelos locais " -> Kept; added that model tiles show disk size (docs).
+- pt `sections.gettingStarted.numberedItems[1].title`: "Abra o espaço de boas-vindas" -> Outdated: docs now describe a short first-run setup that then creates the first workspace, not an onboarding workspace to work through.
+- pt `sections.gettingStarted.numberedItems[1].whyItMatters`: "Segundo a documentação do criador, o app cria um espaço de boas-vindas" -> Outdated: docs now describe a short first-run setup that then creates the first workspace, not an onboarding workspace to work through.
+- pt `sections.gettingStarted.numberedItems[2].whyItMatters`: "Use um modelo local via Ollama ou Apple Intelligence, deixe o modo aut" -> Outdated: built-in Ollama, Gemma 4 offer, Auto mode after sign-in, own keys on paid plans.
+- pt `sections.features.content[0]`: "**Cada item abaixo vem do site do criador, das páginas das lojas ou da" -> Source list for the features changed (documentation and release notes; the privacy policy no longer backs a feature line).
+- pt `sections.features.items[1]`: "**IA local e na nuvem.** Edições em linha e tarefas rápidas usam Ollam" -> Outdated: built-in Ollama with Ollama and Hugging Face models; premium providers named.
+- pt `sections.features.note`: "As fontes não dizem quais funções de IA funcionam totalmente offline a" -> False now: the docs do say what works offline.
+- pt `sections.privacy.content[0]`: "**A política de privacidade diz que os dados locais não são coletados:" -> False: said nothing is collected while sync is off; the apps send analytics by default and phones send crash reports.
+- pt `sections.privacy.content[1]`: "Os espaços sincronizados ficam na AWS. Notas sem senha podem ser lidas" -> Outdated: website analytics consent and crash-log consent claims no longer match the policy; channel messages added; AI text moved to its own paragraph.
+- pt `sections.privacy.callouts[0].text`: "São declarações do criador, não resultados de auditoria, e o código-fo" -> "Source code not published" moved to licence line; added conflict between security page and privacy policy; "no postal address" moved to the Company item.
+- pt `sections.whoShouldNotUse.items[1]`: "**Licença e código.** Nenhuma licença é indicada, e o repositório do G" -> False now: a licence status is stated (proprietary).
+- pt `sections.whoShouldNotUse.items[2]`: "**Celular versus computador.** Os apps de celular e o app de computado" -> Reworded to what the sources actually give.
+- pt `sections.whoShouldNotUse.items[3]`: "**Alcance offline.** Não está documentado quais funções de IA funciona" -> Outdated: offline scope is now documented (features note); replaced by the Intel Mac and Linux gap.
+- pt `sections.whoShouldNotUse.items[4]`: "**Empresa.** A relação com o link da Colloqi no rodapé do site e a ent" -> Outdated: the Colloqi relationship is now explained.
+- pt `sections.faq.faqs[0].a`: "O título da página de download menciona Linux, mas ela só leva à versã" -> Outdated: desktop page now lists Intel Macs; release is 0.46.0.
+- pt `sections.faq.faqs[1].a`: "A página de preços cita Ollama e Apple Intelligence para edições em li" -> Outdated: built-in Ollama, Hugging Face, Gemma 4.
+- pt `sections.faq.faqs[3].a`: "O README diz «Currently: v0.40.9», mas a versão mais recente é a 0.43." -> Latest release number changed.
+- pt `sections.verdict.content`: "O Hillnote oferece notas Markdown simples no seu próprio disco, IA loc" -> Outdated release count, licence and company statements.
+- pt `sections.sources.items[0]`: "[Página de download do Hillnote](https://hillnote.com/download) — plat" -> Check date updated to 18 December 2026 and description matched to what the page now supports.
+- pt `sections.sources.items[1]`: "[Preços do Hillnote](https://hillnote.com/pricing) — planos, créditos " -> Check date updated to 18 December 2026 and description matched to what the page now supports.
+- pt `sections.sources.items[2]`: "[Política de privacidade do Hillnote](https://hillnote.com/privacy) — " -> Check date updated to 18 December 2026 and description matched to what the page now supports.
+- pt `sections.sources.items[3]`: "[Página de segurança do Hillnote](https://hillnote.com/security) — cri" -> Check date updated to 18 December 2026 and description matched to what the page now supports.
+- pt `sections.sources.items[4]`: "[Hillnote no GitHub](https://github.com/Rajathbail/hillnote) — README," -> Check date updated to 18 December 2026 and description matched to what the page now supports.
+- pt `sections.sources.items[5]`: "[Hillnote na App Store](https://apps.apple.com/app/hillnote/id67549593" -> Check date updated to 18 December 2026 and description matched to what the page now supports.
+- pt `sections.sources.items[6]`: "[Hillnote no Google Play](https://play.google.com/store/apps/details?i" -> Check date updated to 18 December 2026 and description matched to what the page now supports.
+- ar `next_refresh_due`: "2027-05-01" -> Six months from this refresh.
+- ar `intro`: "Hillnote مساحة عمل للملاحظات على أجهزة Mac وWindows وiPhone وiPad وAnd" -> Outdated: did not say Ollama is built in, carried the 1 November check date and a shorter source list; terms and documentation added as sources.
+- ar `leadAnswerBlock`: "**Hillnote (إصدار سطح المكتب 0.43.15، صدر في 30 أكتوبر 2026) مساحة عمل" -> Old version 0.43.15 is outdated (0.46.0 released); lead also had to meet 25-50 words and name default-on analytics. Version now in TL;DR and Get It note, plans in Get It table.
+- ar `quickAnswerTop.ar.answer`: "بحسب المطوّر، لا: الملاحظات ملفات Markdown بسيطة في مجلد تختاره، ويعمل" -> Incomplete: anonymous analytics (on by default) use the internet and were not named (privacy policy dated 16 December 2026).
+- ar `quickAnswerTop.ar.updatedDate`: "2026-11" -> Refresh date.
+- ar `sections.tldr.items[0]`: "الصيانة: صدر إصدار سطح المكتب 0.43.15 في 30 أكتوبر 2026، وحُدّث تطبيقا" -> Outdated version and app dates (0.46.0 of 15 December, stores 12/13 December).
+- ar `sections.tldr.items[1]`: "التكلفة: خطة مجانية وخطتان سنويتان مدفوعتان؛ والمبالغ في جدول «كيف تحص" -> Outdated: pricing page now also lists a Team plan and monthly billing for Pro.
+- ar `sections.tldr.items[2]`: "الذكاء الاصطناعي: نماذج محلية عبر Ollama وApple Intelligence، ونموذج م" -> Outdated: desktop has Ollama built in; phones are not limited to one iPhone built-in model.
+- ar `sections.tldr.items[3]`: "الشيفرة: لم يُذكر ترخيص، ولا يحتوي مستودع GitHub إلا على ملف README وم" -> False now: the terms state the core app is proprietary.
+- ar `sections.tldr.items[4]`: "المطوّر: مطوّر فرد مذكور بائعًا في App Store؛ ويربط تذييل الموقع بشركة" -> Outdated: the about page and colloqi.com name Colloqi (Bengaluru) as maker.
+- ar `sections.tldr.callouts[0].text`: "تستند هذه المراجعة إلى hillnote.com وسياسة الخصوصية وإصدارات GitHub وص" -> Check date and source list updated.
+- ar `sections.overview.content[0]`: "**Hillnote تطبيق مساحة عمل للكتابة والتخطيط وجمع الأفكار، مبني على ملف" -> Kept in substance; one sentence added naming Colloqi.
+- ar `sections.getIt.rows[2].مصدر الحصول عليه`: "[Hillnote على App Store](https://apps.apple.com/app/hillnote/id6754959" -> "with in-app purchases" not supported by the current App Store page or iTunes data; now "free download".
+- ar `sections.getIt.rows[4].مصدر الحصول عليه`: "Free بسعر $0؛ Plus بسعر $20 سنويًا؛ Pro بسعر $200 سنويًا (بالدولار الأ" -> Outdated plan list (Team plan, Pro monthly price).
+- ar `sections.getIt.rows[8].مصدر الحصول عليه`: "لم يُعثر عليها؛ [مستودع GitHub](https://github.com/Rajathbail/hillnote" -> Source is not merely "not found": terms call the app proprietary.
+- ar `sections.getIt.note`: "الإصدار الذي روجع: سطح المكتب 0.43.15 (30 أكتوبر 2026، GitHub). تذكر A" -> Outdated versions and dates.
+- ar `sections.requirements.content[0]`: "**تذكر App Store أن الحد الأدنى هو iOS أو iPadOS 16.0؛ ولا تذكر المصاد" -> False now: the desktop page names Apple silicon and Intel Macs and Windows 10/11.
+- ar `sections.requirements.rows[0].ما تقوله المصادر`: "Mac: ملف .dmg أو .zip لـ Apple silicon؛ Windows: مثبّت .exe" -> Desktop systems now stated by the maker; file types remain in the Get It table.
+- ar `sections.requirements.rows[2].ما تقوله المصادر`: "يتطلب تنزيل Gemma 3 أو Qwen3 نظام iOS 26 أو أحدث؛ ويفحص اختبار داخل ال" -> Added Gemma 4 E2B and its 8 GB target (App Store version history).
+- ar `sections.requirements.rows[3].ما تقوله المصادر`: "تثبيت محلي لـ Ollama أو Apple Intelligence، بحسب صفحة الأسعار" -> False now: Ollama is built in, no separate install needed.
+- ar `sections.requirements.rows[4].ما تقوله المصادر`: "غير لازم للاستخدام المحلي بحسب المطوّر؛ وتجمع المزامنة عنوان بريد إلكت" -> Added that premium models also need sign-in (docs).
+- ar `sections.requirements.note`: "لا تُذكر أرقام للذاكرة أو VRAM أو مساحة القرص للنماذج المحلية على سطح " -> Kept; added that model tiles show disk size (docs).
+- ar `sections.gettingStarted.numberedItems[1].title`: "افتح مساحة التهيئة" -> Outdated: docs now describe a short first-run setup that then creates the first workspace, not an onboarding workspace to work through.
+- ar `sections.gettingStarted.numberedItems[1].whyItMatters`: "بحسب وثائق المطوّر، ينشئ التطبيق مساحة عمل للتهيئة يستغرق إكمالها نحو " -> Outdated: docs now describe a short first-run setup that then creates the first workspace, not an onboarding workspace to work through.
+- ar `sections.gettingStarted.numberedItems[2].whyItMatters`: "استخدم نموذجًا محليًا عبر Ollama أو Apple Intelligence، أو دع الوضع ال" -> Outdated: built-in Ollama, Gemma 4 offer, Auto mode after sign-in, own keys on paid plans.
+- ar `sections.features.content[0]`: "**كل بند أدناه مأخوذ من موقع المطوّر أو صفحات المتاجر أو سياسة الخصوصي" -> Source list for the features changed (documentation and release notes; the privacy policy no longer backs a feature line).
+- ar `sections.features.items[1]`: "**ذكاء اصطناعي محلي وسحابي.** تستخدم التعديلات المضمّنة والمهام السريع" -> Outdated: built-in Ollama with Ollama and Hugging Face models; premium providers named.
+- ar `sections.features.note`: "لا تذكر المصادر أي ميزات ذكاء اصطناعي تعمل دون اتصال تمامًا خارج مسار " -> False now: the docs do say what works offline.
+- ar `sections.privacy.content[0]`: "**تقول سياسة الخصوصية إن البيانات المحلية لا تُجمع: تبقى المستندات وسج" -> False: said nothing is collected while sync is off; the apps send analytics by default and phones send crash reports.
+- ar `sections.privacy.content[1]`: "تُخزَّن مساحات العمل المتزامنة على AWS. يمكن للخدمة قراءة الملاحظات غي" -> Outdated: website analytics consent and crash-log consent claims no longer match the policy; channel messages added; AI text moved to its own paragraph.
+- ar `sections.privacy.callouts[0].text`: "هذه إقرارات من المطوّر وليست نتائج تدقيق، والشيفرة المصدرية للتطبيق غي" -> "Source code not published" moved to licence line; added conflict between security page and privacy policy; "no postal address" moved to the Company item.
+- ar `sections.whoShouldNotUse.items[1]`: "**الترخيص والشيفرة.** لم يُذكر ترخيص، ويحتوي مستودع GitHub على README " -> False now: a licence status is stated (proprietary).
+- ar `sections.whoShouldNotUse.items[2]`: "**الهاتف مقابل سطح المكتب.** يستخدم تطبيقا الهاتف وسطح المكتب أرقام إص" -> Reworded to what the sources actually give.
+- ar `sections.whoShouldNotUse.items[3]`: "**نطاق العمل دون اتصال.** لا يوجد توثيق لأي ميزات ذكاء اصطناعي تعمل دو" -> Outdated: offline scope is now documented (features note); replaced by the Intel Mac and Linux gap.
+- ar `sections.whoShouldNotUse.items[4]`: "**الشركة.** لم تُشرح العلاقة برابط Colloqi في تذييل الموقع ولا الجهة ا" -> Outdated: the Colloqi relationship is now explained.
+- ar `sections.faq.faqs[0].a`: "يذكر عنوان صفحة التنزيل Linux، لكنها لا تربط إلا بإصدار GitHub (نسخة M" -> Outdated: desktop page now lists Intel Macs; release is 0.46.0.
+- ar `sections.faq.faqs[1].a`: "تذكر صفحة الأسعار Ollama وApple Intelligence للتعديلات المضمّنة والمها" -> Outdated: built-in Ollama, Hugging Face, Gemma 4.
+- ar `sections.faq.faqs[3].a`: "يقول README «Currently: v0.40.9» بينما أحدث إصدار هو 0.43.15، فملف REA" -> Latest release number changed.
+- ar `sections.verdict.content`: "يقدّم Hillnote ملاحظات Markdown بسيطة على قرصك الخاص، وذكاءً اصطناعيًا" -> Outdated release count, licence and company statements.
+- ar `sections.sources.items[0]`: "[صفحة تنزيل Hillnote](https://hillnote.com/download) — المنصات وروابط " -> Check date updated to 18 December 2026 and description matched to what the page now supports.
+- ar `sections.sources.items[1]`: "[أسعار Hillnote](https://hillnote.com/pricing) — الخطط والأرصدة وبيئات" -> Check date updated to 18 December 2026 and description matched to what the page now supports.
+- ar `sections.sources.items[2]`: "[سياسة خصوصية Hillnote](https://hillnote.com/privacy) — جمع البيانات و" -> Check date updated to 18 December 2026 and description matched to what the page now supports.
+- ar `sections.sources.items[3]`: "[صفحة أمان Hillnote](https://hillnote.com/security) — التشفير والإعداد" -> Check date updated to 18 December 2026 and description matched to what the page now supports.
+- ar `sections.sources.items[4]`: "[Hillnote على GitHub](https://github.com/Rajathbail/hillnote) — README" -> Check date updated to 18 December 2026 and description matched to what the page now supports.
+- ar `sections.sources.items[5]`: "[Hillnote على App Store](https://apps.apple.com/app/hillnote/id6754959" -> Check date updated to 18 December 2026 and description matched to what the page now supports.
+- ar `sections.sources.items[6]`: "[Hillnote على Google Play](https://play.google.com/store/apps/details?" -> Check date updated to 18 December 2026 and description matched to what the page now supports.
+- zh `next_refresh_due`: "2027-05-01" -> Six months from this refresh.
+- zh `intro`: "Hillnote 是面向 Mac、Windows、iPhone、iPad 和 Android 的笔记工作区，把你的内容保存为自己设备上的普通" -> Outdated: did not say Ollama is built in, carried the 1 November check date and a shorter source list; terms and documentation added as sources.
+- zh `leadAnswerBlock`: "**Hillnote（桌面版 0.43.15，2026 年 10 月 30 日发布）是面向 Mac、Windows、iPhone、iPad " -> Old version 0.43.15 is outdated (0.46.0 released); lead also had to meet 25-50 words and name default-on analytics. Version now in TL;DR and Get It note, plans in Get It table.
+- zh `quickAnswerTop.zh.answer`: "据开发者所述不需要：笔记是你所选文件夹里的普通 Markdown 文件，应用可离线使用且无需注册，同步默认关闭。需要联网的是云端模型、同步和" -> Incomplete: anonymous analytics (on by default) use the internet and were not named (privacy policy dated 16 December 2026).
+- zh `quickAnswerTop.zh.updatedDate`: "2026-11" -> Refresh date.
+- zh `sections.tldr.items[0]`: "维护情况：桌面版 0.43.15 于 2026 年 10 月 30 日发布，iPhone 和 Android 应用于 2026 年 10 月" -> Outdated version and app dates (0.46.0 of 15 December, stores 12/13 December).
+- zh `sections.tldr.items[1]`: "费用：一个免费版加两个付费年度套餐；具体金额见“获取方式”表。" -> Outdated: pricing page now also lists a Team plan and monthly billing for Pro.
+- zh `sections.tldr.items[2]`: "AI：通过 Ollama 和 Apple Intelligence 运行本地模型，iPhone 上有内置离线模型，云端模型可选。" -> Outdated: desktop has Ollama built in; phones are not limited to one iPhone built-in model.
+- zh `sections.tldr.items[3]`: "源代码：未标明许可证，GitHub 仓库只有 README 和发布下载文件。" -> False now: the terms state the core app is proprietary.
+- zh `sections.tldr.items[4]`: "开发者：App Store 列出的卖家是个人开发者；网站页脚链接到一家名为 Colloqi 的公司，但没有说明两者的关系。" -> Outdated: the about page and colloqi.com name Colloqi (Bengaluru) as maker.
+- zh `sections.tldr.callouts[0].text`: "本评测基于 hillnote.com、其隐私政策、GitHub 发布版本和各应用商店页面，核查于 2026 年 11 月 1 日。Promp" -> Check date and source list updated.
+- zh `sections.overview.content[0]`: "**Hillnote 是一款用于写作、规划和收集想法的工作区应用，基于保存在你设备上的普通 Markdown 文件。**App Store " -> Kept in substance; one sentence added naming Colloqi.
+- zh `sections.getIt.rows[2].获取方式`: "[App Store 上的 Hillnote](https://apps.apple.com/app/hillnote/id67549593" -> "with in-app purchases" not supported by the current App Store page or iTunes data; now "free download".
+- zh `sections.getIt.rows[4].获取方式`: "Free $0；Plus $20/年；Pro $200/年（开发者网站以美元标价）" -> Outdated plan list (Team plan, Pro monthly price).
+- zh `sections.getIt.rows[8].获取方式`: "未找到；[GitHub 仓库](https://github.com/Rajathbail/hillnote)只有 README" -> Source is not merely "not found": terms call the app proprietary.
+- zh `sections.getIt.note`: "核查的版本：桌面版 0.43.15（2026 年 10 月 30 日，GitHub）。App Store 显示 0.33.46（2026 年" -> Outdated versions and dates.
+- zh `sections.requirements.content[0]`: "**App Store 标明的最低系统是 iOS 或 iPadOS 16.0；资料没有给出 Mac 和 Windows 的最低版本。**" -> False now: the desktop page names Apple silicon and Intel Macs and Windows 10/11.
+- zh `sections.requirements.rows[0].资料中的说法`: "Mac：Apple silicon 版 .dmg 或 .zip；Windows：安装程序 .exe" -> Desktop systems now stated by the maker; file types remain in the Get It table.
+- zh `sections.requirements.rows[2].资料中的说法`: "下载 Gemma 3 或 Qwen3 需要 iOS 26 或更高版本；应用内检测会评估内存、存储和速度" -> Added Gemma 4 E2B and its 8 GB target (App Store version history).
+- zh `sections.requirements.rows[3].资料中的说法`: "据定价页面，需本地安装的 Ollama 或使用 Apple Intelligence" -> False now: Ollama is built in, no separate install needed.
+- zh `sections.requirements.rows[4].资料中的说法`: "据开发者所述本地使用无需账号；同步会收集用于登录的邮箱" -> Added that premium models also need sign-in (docs).
+- zh `sections.requirements.note`: "资料没有给出桌面端本地模型所需的内存、显存或磁盘空间数字。" -> Kept; added that model tiles show disk size (docs).
+- zh `sections.gettingStarted.numberedItems[1].title`: "打开引导工作区" -> Outdated: docs now describe a short first-run setup that then creates the first workspace, not an onboarding workspace to work through.
+- zh `sections.gettingStarted.numberedItems[1].whyItMatters`: "据开发者文档，应用会创建一个引导工作区，大约两分钟即可走完。" -> Outdated: docs now describe a short first-run setup that then creates the first workspace, not an onboarding workspace to work through.
+- zh `sections.gettingStarted.numberedItems[2].whyItMatters`: "可以用 Ollama 或 Apple Intelligence 的本地模型，让自动模式把较难的任务交给云端模型，或在 Plus 和 Pro " -> Outdated: built-in Ollama, Gemma 4 offer, Auto mode after sign-in, own keys on paid plans.
+- zh `sections.features.content[0]`: "**以下每一项都来自开发者网站、应用商店页面或隐私政策；均未经过独立测试。**" -> Source list for the features changed (documentation and release notes; the privacy policy no longer backs a feature line).
+- zh `sections.features.items[1]`: "**本地与云端 AI。**行内编辑和快速任务在设备上使用 Ollama 或 Apple Intelligence；自动模式会把较难的任务交给" -> Outdated: built-in Ollama with Ollama and Hugging Face models; premium providers named.
+- zh `sections.features.note`: "除本地模型这条路径之外，资料没有说明哪些 AI 功能可以完全离线运行。" -> False now: the docs do say what works offline.
+- zh `sections.privacy.content[0]`: "**隐私政策称不会收集本地数据：文档、编辑历史和设置会一直留在你的磁盘上，直到你开启会发送它们的功能。**政策明确表示，同步关闭时 Hill" -> False: said nothing is collected while sync is off; the apps send analytics by default and phones send crash reports.
+- zh `sections.privacy.content[1]`: "同步的工作区存储在 AWS。没有设密码的笔记可被服务读取，搜索、AI、例行任务和发布因此得以实现；设了密码的笔记在你的设备上加密，政策称密钥" -> Outdated: website analytics consent and crash-log consent claims no longer match the policy; channel messages added; AI text moved to its own paragraph.
+- zh `sections.privacy.callouts[0].text`: "这些是开发者的声明，不是审计结果，应用的源代码也未公开。PromptQuorum 没有检查网络流量。政策未给出邮寄地址，适用印度法律，争议由" -> "Source code not published" moved to licence line; added conflict between security page and privacy policy; "no postal address" moved to the Company item.
+- zh `sections.whoShouldNotUse.items[1]`: "**许可证与源代码。**未标明许可证，GitHub 仓库只有 README 和发布下载文件，没有源代码。" -> False now: a licence status is stated (proprietary).
+- zh `sections.whoShouldNotUse.items[2]`: "**手机版与桌面版。**两者使用各自的版本号，资料没有说明功能是否一致。" -> Reworded to what the sources actually give.
+- zh `sections.whoShouldNotUse.items[3]`: "**离线范围。**除本地模型这条路径外，哪些 AI 功能无需联网没有文档说明。" -> Outdated: offline scope is now documented (features note); replaced by the Intel Mac and Linux gap.
+- zh `sections.whoShouldNotUse.items[4]`: "**公司主体。**网站页脚中 Colloqi 链接的关系，以及应用背后的法律实体，均未说明。" -> Outdated: the Colloqi relationship is now explained.
+- zh `sections.faq.faqs[0].a`: "下载页面的标题提到了 Linux，但页面只链接到 GitHub 发布版本（Apple silicon 版 Mac 和 Windows 安装程" -> Outdated: desktop page now lists Intel Macs; release is 0.46.0.
+- zh `sections.faq.faqs[1].a`: "定价页面指出行内编辑和快速任务使用 Ollama 和 Apple Intelligence。App Store 更新说明另有 iPhone " -> Outdated: built-in Ollama, Hugging Face, Gemma 4.
+- zh `sections.faq.faqs[3].a`: "README 写着“Currently: v0.40.9”，但最新发布版本是 0.43.15，所以 README 已过时；本评测以发布版本为" -> Latest release number changed.
+- zh `sections.verdict.content`: "Hillnote 提供保存在你自己磁盘上的普通 Markdown 笔记、通过 Ollama 和 Apple Intelligence 的本地" -> Outdated release count, licence and company statements.
+- zh `sections.sources.items[0]`: "[Hillnote 下载页面](https://hillnote.com/download) — 支持的平台和下载链接，核查于 2026 年" -> Check date updated to 18 December 2026 and description matched to what the page now supports.
+- zh `sections.sources.items[1]`: "[Hillnote 定价页面](https://hillnote.com/pricing) — 套餐、点数和本地 AI 运行环境，核查于 2" -> Check date updated to 18 December 2026 and description matched to what the page now supports.
+- zh `sections.sources.items[2]`: "[Hillnote 隐私政策](https://hillnote.com/privacy) — 数据收集、同步和 AI 数据流向，核查于 2" -> Check date updated to 18 December 2026 and description matched to what the page now supports.
+- zh `sections.sources.items[3]`: "[Hillnote 安全页面](https://hillnote.com/security) — 加密与同步默认设置，核查于 2026 年 " -> Check date updated to 18 December 2026 and description matched to what the page now supports.
+- zh `sections.sources.items[4]`: "[GitHub 上的 Hillnote](https://github.com/Rajathbail/hillnote) — README、" -> Check date updated to 18 December 2026 and description matched to what the page now supports.
+- zh `sections.sources.items[5]`: "[App Store 上的 Hillnote](https://apps.apple.com/app/hillnote/id67549593" -> Check date updated to 18 December 2026 and description matched to what the page now supports.
+- zh `sections.sources.items[6]`: "[Google Play 上的 Hillnote](https://play.google.com/store/apps/details?i" -> Check date updated to 18 December 2026 and description matched to what the page now supports.
+- ko `next_refresh_due`: "2027-05-01" -> Six months from this refresh.
+- ko `intro`: "Hillnote는 Mac, Windows, iPhone, iPad, Android용 노트 작업 공간으로, 작업 내용을 사용자 " -> Outdated: did not say Ollama is built in, carried the 1 November check date and a shorter source list; terms and documentation added as sources.
+- ko `leadAnswerBlock`: "**Hillnote(데스크톱 버전 0.43.15, 2026년 10월 30일 출시)는 Mac, Windows, iPhone, i" -> Old version 0.43.15 is outdated (0.46.0 released); lead also had to meet 25-50 words and name default-on analytics. Version now in TL;DR and Get It note, plans in Get It table.
+- ko `quickAnswerTop.ko.answer`: "개발자에 따르면 필요하지 않습니다. 노트는 사용자가 고른 폴더의 일반 Markdown 파일이고, 앱은 오프라인에서 작동하며 가" -> Incomplete: anonymous analytics (on by default) use the internet and were not named (privacy policy dated 16 December 2026).
+- ko `quickAnswerTop.ko.updatedDate`: "2026-11" -> Refresh date.
+- ko `sections.tldr.items[0]`: "유지보수: 데스크톱 버전 0.43.15는 2026년 10월 30일에, iPhone과 Android 앱은 2026년 10월 29" -> Outdated version and app dates (0.46.0 of 15 December, stores 12/13 December).
+- ko `sections.tldr.items[1]`: "비용: 무료 플랜과 유료 연간 플랜 두 가지이며, 금액은 「설치 방법」 표에 있습니다." -> Outdated: pricing page now also lists a Team plan and monthly billing for Pro.
+- ko `sections.tldr.items[2]`: "AI: Ollama와 Apple Intelligence 기반 로컬 모델, iPhone 내장 오프라인 모델, 선택형 클라우드 모" -> Outdated: desktop has Ollama built in; phones are not limited to one iPhone built-in model.
+- ko `sections.tldr.items[3]`: "소스: 라이선스가 명시되어 있지 않고, GitHub 저장소에는 README와 릴리스 다운로드만 있습니다." -> False now: the terms state the core app is proprietary.
+- ko `sections.tldr.items[4]`: "개발자: App Store 판매자는 개인 개발자이며, 사이트 하단은 Colloqi라는 회사로 연결되지만 관계는 설명되어 있지 " -> Outdated: the about page and colloqi.com name Colloqi (Bengaluru) as maker.
+- ko `sections.tldr.callouts[0].text`: "이 리뷰는 2026년 11월 1일에 확인한 hillnote.com, 개인정보 처리방침, GitHub 릴리스, 각 스토어 정보를" -> Check date and source list updated.
+- ko `sections.overview.content[0]`: "**Hillnote는 기기에 남는 일반 Markdown 파일을 기반으로 글쓰기, 계획, 아이디어 수집을 하는 작업 공간 앱입니" -> Kept in substance; one sentence added naming Colloqi.
+- ko `sections.getIt.rows[2].입수 방법`: "[App Store의 Hillnote](https://apps.apple.com/app/hillnote/id6754959344" -> "with in-app purchases" not supported by the current App Store page or iTunes data; now "free download".
+- ko `sections.getIt.rows[4].입수 방법`: "Free $0, Plus 연 $20, Pro 연 $200(개발자 사이트의 미국 달러 표기)" -> Outdated plan list (Team plan, Pro monthly price).
+- ko `sections.getIt.rows[8].입수 방법`: "찾지 못함. [GitHub 저장소](https://github.com/Rajathbail/hillnote)에는 README만 " -> Source is not merely "not found": terms call the app proprietary.
+- ko `sections.getIt.note`: "확인한 버전: 데스크톱 0.43.15(2026년 10월 30일, GitHub). App Store는 0.33.46(2026년 " -> Outdated versions and dates.
+- ko `sections.requirements.content[0]`: "**App Store의 최소 요구 사양은 iOS 또는 iPadOS 16.0이며, Mac과 Windows의 최소 버전은 출처에 " -> False now: the desktop page names Apple silicon and Intel Macs and Windows 10/11.
+- ko `sections.requirements.rows[0].출처의 기재 내용`: "Mac: Apple silicon용 .dmg 또는 .zip, Windows: 설치 프로그램 .exe" -> Desktop systems now stated by the maker; file types remain in the Get It table.
+- ko `sections.requirements.rows[2].출처의 기재 내용`: "Gemma 3 또는 Qwen3 다운로드에는 iOS 26 이상이 필요하며, 앱 내 점검이 메모리·저장 공간·속도를 확인" -> Added Gemma 4 E2B and its 8 GB target (App Store version history).
+- ko `sections.requirements.rows[3].출처의 기재 내용`: "요금 페이지 기준 로컬 Ollama 설치 또는 Apple Intelligence" -> False now: Ollama is built in, no separate install needed.
+- ko `sections.requirements.rows[4].출처의 기재 내용`: "개발자에 따르면 로컬 사용에는 불필요, 동기화는 로그인용 이메일을 수집" -> Added that premium models also need sign-in (docs).
+- ko `sections.requirements.note`: "데스크톱 로컬 모델에 필요한 RAM, VRAM, 디스크 용량 수치는 제시되어 있지 않습니다." -> Kept; added that model tiles show disk size (docs).
+- ko `sections.gettingStarted.numberedItems[1].title`: "시작용 작업 공간 열기" -> Outdated: docs now describe a short first-run setup that then creates the first workspace, not an onboarding workspace to work through.
+- ko `sections.gettingStarted.numberedItems[1].whyItMatters`: "개발자 문서에 따르면 앱은 약 2분이면 살펴볼 수 있는 시작용 작업 공간을 만듭니다." -> Outdated: docs now describe a short first-run setup that then creates the first workspace, not an onboarding workspace to work through.
+- ko `sections.gettingStarted.numberedItems[2].whyItMatters`: "Ollama나 Apple Intelligence의 로컬 모델을 쓰거나, 자동 모드가 어려운 작업을 클라우드 모델에 넘기게 하거" -> Outdated: built-in Ollama, Gemma 4 offer, Auto mode after sign-in, own keys on paid plans.
+- ko `sections.features.content[0]`: "**아래 항목은 모두 개발자 사이트, 스토어 정보, 개인정보 처리방침에서 가져왔으며 독립적으로 테스트하지 않았습니다.**" -> Source list for the features changed (documentation and release notes; the privacy policy no longer backs a feature line).
+- ko `sections.features.items[1]`: "**로컬 AI와 클라우드 AI.** 인라인 편집과 빠른 작업은 기기의 Ollama 또는 Apple Intelligence가 처" -> Outdated: built-in Ollama with Ollama and Hugging Face models; premium providers named.
+- ko `sections.features.note`: "로컬 모델 경로 외에 어떤 AI 기능이 완전히 오프라인으로 작동하는지는 출처에 나와 있지 않습니다." -> False now: the docs do say what works offline.
+- ko `sections.privacy.content[0]`: "**개인정보 처리방침은 로컬 데이터를 수집하지 않는다고 밝힙니다. 문서, 편집 기록, 설정은 데이터를 전송하는 기능을 켜기 전" -> False: said nothing is collected while sync is off; the apps send analytics by default and phones send crash reports.
+- ko `sections.privacy.content[1]`: "동기화된 작업 공간은 AWS에 저장됩니다. 비밀번호가 없는 노트는 서비스가 읽을 수 있으며, 이 덕분에 검색, AI, 루틴, " -> Outdated: website analytics consent and crash-log consent claims no longer match the policy; channel messages added; AI text moved to its own paragraph.
+- ko `sections.privacy.callouts[0].text`: "이는 개발자의 선언일 뿐 감사 결과가 아니며, 앱의 소스 코드도 공개되어 있지 않습니다. PromptQuorum은 네트워크 트" -> "Source code not published" moved to licence line; added conflict between security page and privacy policy; "no postal address" moved to the Company item.
+- ko `sections.whoShouldNotUse.items[1]`: "**라이선스와 소스.** 라이선스가 명시되어 있지 않고, GitHub 저장소에는 README와 릴리스 다운로드만 있으며 소스 " -> False now: a licence status is stated (proprietary).
+- ko `sections.whoShouldNotUse.items[2]`: "**휴대폰과 데스크톱.** 휴대폰 앱과 데스크톱 앱은 별도의 버전 번호를 쓰며, 기능이 같은지는 출처에 나와 있지 않습니다." -> Reworded to what the sources actually give.
+- ko `sections.whoShouldNotUse.items[3]`: "**오프라인 범위.** 로컬 모델 경로 외에 인터넷 없이 작동하는 AI 기능은 문서화되어 있지 않습니다." -> Outdated: offline scope is now documented (features note); replaced by the Intel Mac and Linux gap.
+- ko `sections.whoShouldNotUse.items[4]`: "**회사.** 사이트 하단의 Colloqi 링크와의 관계, 그리고 앱 뒤의 법인은 설명되어 있지 않습니다." -> Outdated: the Colloqi relationship is now explained.
+- ko `sections.faq.faqs[0].a`: "다운로드 페이지 제목에는 Linux가 언급되지만, 링크는 GitHub 릴리스(Apple silicon용 Mac 빌드와 Wind" -> Outdated: desktop page now lists Intel Macs; release is 0.46.0.
+- ko `sections.faq.faqs[1].a`: "요금 페이지는 인라인 편집과 빠른 작업에 Ollama와 Apple Intelligence를 언급합니다. App Store 업데" -> Outdated: built-in Ollama, Hugging Face, Gemma 4.
+- ko `sections.faq.faqs[3].a`: "README에는 「Currently: v0.40.9」라고 적혀 있지만 최신 릴리스는 0.43.15입니다. README가 오래되" -> Latest release number changed.
+- ko `sections.verdict.content`: "Hillnote는 내 디스크에 저장되는 일반 Markdown 노트, Ollama와 Apple Intelligence 기반 로컬" -> Outdated release count, licence and company statements.
+- ko `sections.sources.items[0]`: "[Hillnote 다운로드 페이지](https://hillnote.com/download) — 지원 플랫폼과 다운로드 링크, " -> Check date updated to 18 December 2026 and description matched to what the page now supports.
+- ko `sections.sources.items[1]`: "[Hillnote 요금 페이지](https://hillnote.com/pricing) — 플랜, 크레딧, 로컬 AI 실행 환경" -> Check date updated to 18 December 2026 and description matched to what the page now supports.
+- ko `sections.sources.items[2]`: "[Hillnote 개인정보 처리방침](https://hillnote.com/privacy) — 데이터 수집, 동기화, AI 데" -> Check date updated to 18 December 2026 and description matched to what the page now supports.
+- ko `sections.sources.items[3]`: "[Hillnote 보안 페이지](https://hillnote.com/security) — 암호화와 동기화 기본 설정, 202" -> Check date updated to 18 December 2026 and description matched to what the page now supports.
+- ko `sections.sources.items[4]`: "[GitHub의 Hillnote](https://github.com/Rajathbail/hillnote) — README, 릴" -> Check date updated to 18 December 2026 and description matched to what the page now supports.
+- ko `sections.sources.items[5]`: "[App Store의 Hillnote](https://apps.apple.com/app/hillnote/id6754959344" -> Check date updated to 18 December 2026 and description matched to what the page now supports.
+- ko `sections.sources.items[6]`: "[Google Play의 Hillnote](https://play.google.com/store/apps/details?id=" -> Check date updated to 18 December 2026 and description matched to what the page now supports.
+
+## Review fixes (independent review of d6efe63b7), 2026-12-18
+Risk fixes and verified-wrong facts in all 9 locales: A1 legal entity (colloqi.com/privacy), B1 location clause (hillnote.com/privacy section 2), B2 FR "Version testee", D1 security-page comparison, D2 FR battery, D3 AR wording, D4 restored the built-in iPhone model (App Store notes 0.33.50). Lines added by these fixes:
+
++          "AI: a built-in Ollama engine on desktop, Apple Intelligence or other on-device AI on phones, built-in and downloadable models on iPhone, and optional cloud models.",
++          "**Your documents stay on your disk while sync is off, but the apps send anonymous usage analytics by default.** The [privacy policy](https://hillnote.com/privacy) (dated 16 December 2026) says the desktop app and web app send usage events to Google Analytics and the phone apps to Google Analytics for Firebase; for the phone apps, Google derives an approximate city-level location from the IP address, while the desktop app sends the country set in the system's region settings; the phone apps also send crash reports through Firebase Crashlytics. Notes, titles, search queries, AI prompts and email addresses are not included, the policy says. You can switch analytics off in Settings › Advanced on desktop and Settings → Share anonymous usage analytics on the phone; the policy says you can object to analytics and crash reports by switching analytics off, but does not state outright that the switch stops crash reports.",
++            "text": "These are the maker's declarations, not audit results, and PromptQuorum has not inspected network traffic. The [security page](https://hillnote.com/security) says nothing leaves the device until you turn on sync; it does not mention the usage analytics the policy describes, so go by the policy. The policy is governed by Indian law, with disputes before the courts in Bangalore."
++          "**Company.** Colloqi's [privacy page](https://colloqi.com/privacy) names Colloqi Consulting (OPC) Private Limited, Bengaluru, as responsible for Hillnote; we did not check a company register."
++            "a": "On the desktop, the built-in Ollama engine takes models from the Ollama library and Hugging Face, and setup offers Gemma 4. On iPhone, the App Store version history lists a built-in model plus downloadable Gemma 3, Qwen3 and Gemma 4 E2B models."
++          "[About Hillnote](https://hillnote.com/about) and [Colloqi](https://colloqi.com), [Colloqi privacy page](https://colloqi.com/privacy) — maker and location, accessed 18 December 2026.",
++          "KI: eine eingebaute Ollama-Engine auf dem Desktop, Apple Intelligence oder andere KI auf dem Gerät auf Handys, ein integriertes und herunterladbare Modelle auf dem iPhone sowie optionale Cloud-Modelle.",
++          "**Ihre Dokumente bleiben bei ausgeschaltetem Sync auf Ihrer Festplatte, die Apps senden aber standardmäßig anonyme Nutzungsanalysen.** Laut [Datenschutzerklärung](https://hillnote.com/privacy) (Stand 16. Dezember 2026) schicken Desktop- und Web-App Nutzungsereignisse an Google Analytics und die Handy-Apps an Google Analytics for Firebase; bei den Handy-Apps leitet Google aus der IP-Adresse einen ungefähren Standort auf Stadtebene ab, die Desktop-App sendet das in den Regionseinstellungen gewählte Land; die Handy-Apps senden außerdem Absturzberichte über Firebase Crashlytics. Notizen, Titel, Suchanfragen, KI-Prompts und E-Mail-Adressen sind laut Erklärung nicht enthalten. Abschalten lässt sich die Analyse am Desktop unter Settings › Advanced und am Handy unter Settings → Share anonymous usage analytics; laut Erklärung können Sie Analyse und Absturzberichten widersprechen, indem Sie die Analyse abschalten, sie sagt aber nicht ausdrücklich, dass der Schalter die Absturzberichte stoppt.",
++            "text": "Das sind Erklärungen des Herstellers, keine Prüfergebnisse, und PromptQuorum hat den Netzwerkverkehr nicht untersucht. Die [Sicherheitsseite](https://hillnote.com/security) sagt, nichts verlasse das Gerät, bis Sie Sync einschalten; die in der Datenschutzerklärung beschriebene Nutzungsanalyse erwähnt sie nicht, also gilt die Erklärung. Sie unterliegt indischem Recht, Streitigkeiten gehören vor die Gerichte in Bangalore."
++          "**Unternehmen.** Die [Datenschutzseite von Colloqi](https://colloqi.com/privacy) nennt die Colloqi Consulting (OPC) Private Limited, Bengaluru, als Verantwortliche für Hillnote; ein Handelsregister haben wir nicht geprüft."
++            "a": "Auf dem Desktop nimmt die eingebaute Ollama-Engine Modelle aus der Ollama-Bibliothek und von Hugging Face, und die Einrichtung bietet Gemma 4 an. Für das iPhone nennt der Versionsverlauf im App Store ein integriertes Modell sowie die herunterladbaren Modelle Gemma 3, Qwen3 und Gemma 4 E2B."
++          "[Über Hillnote](https://hillnote.com/about) und [Colloqi](https://colloqi.com), [Datenschutzseite von Colloqi](https://colloqi.com/privacy) — Entwickler und Standort, geprüft am 18. Dezember 2026.",
++          "IA: un motor Ollama integrado en escritorio, Apple Intelligence u otra IA en el dispositivo en el móvil, un modelo integrado y modelos descargables en iPhone, y modelos en la nube opcionales.",
++          "**Tus documentos se quedan en tu disco con la sincronización desactivada, pero las apps envían analíticas anónimas de uso por defecto.** La [política de privacidad](https://hillnote.com/privacy) (actualizada el 16 de diciembre de 2026) dice que la app de escritorio y la web envían eventos de uso a Google Analytics y las apps móviles a Google Analytics for Firebase; en las apps móviles, Google deduce de la IP una ubicación aproximada a nivel de ciudad, y la app de escritorio envía el país configurado en el sistema; las apps móviles también envían informes de fallos mediante Firebase Crashlytics. Según la política, no se incluyen notas, títulos, búsquedas, instrucciones a la IA ni direcciones de correo. Puedes desactivar las analíticas en Settings › Advanced en escritorio y en Settings → Share anonymous usage analytics en el móvil; según la política, puedes oponerte a las analíticas y a los informes de fallos desactivando las analíticas, pero no dice expresamente que el interruptor detenga los informes de fallos.",
++            "text": "Son declaraciones del creador, no resultados de una auditoría, y PromptQuorum no ha inspeccionado el tráfico de red. La [página de seguridad](https://hillnote.com/security) dice que nada sale del dispositivo hasta que activas la sincronización; no menciona las analíticas que describe la política, así que guíate por la política. Se rige por la ley india, con los litigios ante los tribunales de Bangalore."
++          "**Empresa.** La [página de privacidad de Colloqi](https://colloqi.com/privacy) nombra a Colloqi Consulting (OPC) Private Limited, de Bengaluru, como responsable de Hillnote; no consultamos ningún registro mercantil."
++            "a": "En escritorio, el motor Ollama integrado admite modelos de la biblioteca de Ollama y de Hugging Face, y la configuración ofrece Gemma 4. En iPhone, el historial de versiones de la App Store menciona un modelo integrado y los modelos descargables Gemma 3, Qwen3 y Gemma 4 E2B."
++          "[Acerca de Hillnote](https://hillnote.com/about) y [Colloqi](https://colloqi.com), [privacidad de Colloqi](https://colloqi.com/privacy) — creador y ubicación, consultado el 18 de diciembre de 2026.",
++          "IA : un moteur Ollama intégré sur ordinateur, Apple Intelligence ou une autre IA sur l’appareil sur mobile, un modèle intégré et des modèles à télécharger sur iPhone, plus des modèles cloud en option.",
++        "note": "Version analysée : bureau 0.46.0 (15 décembre 2026, GitHub). L’App Store indique 0.33.86 (13 décembre 2026) et Google Play 0.33.86 (12 décembre 2026) ; mobile et bureau ont des numéros de version distincts, et le dernier téléchargement Mac est une version Apple silicon. Le site donne les prix en dollars US uniquement ; les prix intégrés des différentes boutiques n’ont pas été vérifiés."
++          "**Vos documents restent sur votre disque tant que la synchro est désactivée, mais les applis envoient par défaut des statistiques d’usage anonymes.** La [politique de confidentialité](https://hillnote.com/privacy) (mise à jour le 16 décembre 2026) indique que l’appli de bureau et l’appli web envoient des événements d’usage à Google Analytics et les applis mobiles à Google Analytics for Firebase ; pour les applis mobiles, Google déduit de l’adresse IP une position approximative à l’échelle de la ville, tandis que l’appli de bureau envoie le pays réglé dans le système ; les applis mobiles envoient aussi des rapports de plantage via Firebase Crashlytics. Selon la politique, les notes, titres, recherches, requêtes à l’IA et adresses e-mail n’y figurent pas. Vous pouvez couper ces statistiques dans Settings › Advanced sur ordinateur et dans Settings → Share anonymous usage analytics sur mobile ; selon la politique, vous pouvez vous opposer aux statistiques et aux rapports de plantage en coupant les statistiques, mais elle ne dit pas expressément que l’interrupteur arrête les rapports de plantage.",
++            "text": "Ce sont des déclarations du créateur, pas des résultats d’audit, et PromptQuorum n’a pas inspecté le trafic réseau. La [page sécurité](https://hillnote.com/security) affirme que rien ne quitte l’appareil avant l’activation de la synchro, sans mentionner les statistiques décrites dans la politique : fiez-vous à la politique. Elle relève du droit indien, les litiges étant portés devant les tribunaux de Bangalore."
++          "**Performances.** Vitesse, consommation de mémoire, consommation de la batterie et qualité des réponses des modèles locaux n’ont pas été testées.",
++          "**Société.** La [page de confidentialité de Colloqi](https://colloqi.com/privacy) désigne Colloqi Consulting (OPC) Private Limited, à Bengaluru, comme responsable de Hillnote ; nous n’avons consulté aucun registre des sociétés."
++            "a": "Sur ordinateur, le moteur Ollama intégré accepte des modèles de la bibliothèque Ollama et de Hugging Face, et la configuration propose Gemma 4. Sur iPhone, l’historique des versions de l’App Store cite un modèle intégré et les modèles téléchargeables Gemma 3, Qwen3 et Gemma 4 E2B."
++          "[À propos de Hillnote](https://hillnote.com/about) et [Colloqi](https://colloqi.com), [confidentialité de Colloqi](https://colloqi.com/privacy) — créateur et localisation, consulté le 18 décembre 2026.",
++          "AI：デスクトップは内蔵Ollamaエンジン、スマートフォンはApple Intelligenceなどの端末内AI、内蔵モデルとダウンロード型モデルはiPhone。クラウドモデルは任意です。",
++          "**同期がオフの間、文書はディスク上に残りますが、アプリは初期状態で匿名の利用状況データを送信します。**[プライバシーポリシー](https://hillnote.com/privacy)（2026年12月16日更新）によると、デスクトップ版とWeb版は利用イベントをGoogle Analyticsに、スマートフォン版はGoogle Analytics for Firebaseに送ります。IPアドレスからの市区町村レベルの位置推定はスマートフォン版についての記載で、デスクトップ版はシステムの地域設定の国を送ります。スマートフォン版はFirebase Crashlyticsでクラッシュレポートも送信します。ポリシーによると、ノート、タイトル、検索語、AIへの指示、メールアドレスは含まれません。利用状況の送信はデスクトップではSettings › Advanced、スマートフォンではSettings → Share anonymous usage analyticsでオフにできます。ポリシーは利用状況の送信をオフにすることで利用状況データとクラッシュレポートの処理に異議を唱えられるとしていますが、このスイッチでクラッシュレポートが止まるとは明記していません。",
++            "text": "これらは開発者の申告であり、監査結果ではありません。PromptQuorumはネットワーク通信を検査していません。[セキュリティページ](https://hillnote.com/security)は同期をオンにするまで何も端末外に出ないとしていますが、ポリシーにある利用状況データには触れていないため、ポリシーを基準にしてください。準拠法はインド法で、紛争はバンガロールの裁判所で扱われます。"
++          "**運営会社。**[Colloqiのプライバシーページ](https://colloqi.com/privacy)は、ベンガルールのColloqi Consulting (OPC) Private LimitedをHillnoteの責任主体としています。会社登記簿は確認していません。"
++            "a": "デスクトップでは、内蔵OllamaエンジンがOllamaライブラリとHugging Faceのモデルを扱い、初期設定でGemma 4を提案します。iPhoneでは、App Storeのバージョン履歴に内蔵モデルと、ダウンロード可能なGemma 3、Qwen3、Gemma 4 E2Bが挙げられています。"
++          "[Hillnoteについて](https://hillnote.com/about)と[Colloqi](https://colloqi.com)、[Colloqiのプライバシーページ](https://colloqi.com/privacy) — 開発元と所在地。2026年12月18日確認。",
++          "IA: um motor Ollama embutido no computador, Apple Intelligence ou outra IA no aparelho no celular, um modelo embutido e modelos para baixar no iPhone, e modelos na nuvem opcionais.",
++          "**Seus documentos ficam no seu disco com a sincronização desligada, mas os apps enviam análises de uso anônimas por padrão.** A [política de privacidade](https://hillnote.com/privacy) (atualizada em 16 de dezembro de 2026) diz que o app de computador e o web enviam eventos de uso ao Google Analytics e os apps de celular ao Google Analytics for Firebase; nos apps de celular, o Google deduz do IP uma localização aproximada no nível da cidade, e o app de computador envia o país definido no sistema; os apps de celular também enviam relatórios de falhas pelo Firebase Crashlytics. Segundo a política, notas, títulos, buscas, comandos para a IA e endereços de e-mail não são incluídos. Você pode desligar as análises em Settings › Advanced no computador e em Settings → Share anonymous usage analytics no celular; segundo a política, você pode se opor às análises e aos relatórios de falhas desligando as análises, mas ela não diz expressamente que a chave interrompe os relatórios de falhas.",
++            "text": "São declarações do criador, não resultados de auditoria, e a PromptQuorum não inspecionou o tráfego de rede. A [página de segurança](https://hillnote.com/security) diz que nada sai do aparelho até você ligar a sincronização, sem mencionar as análises descritas na política; guie-se pela política. Ela é regida pela lei indiana, com disputas levadas aos tribunais de Bangalore."
++          "**Empresa.** A [página de privacidade da Colloqi](https://colloqi.com/privacy) aponta a Colloqi Consulting (OPC) Private Limited, de Bengaluru, como responsável pelo Hillnote; não consultamos registro de empresas."
++            "a": "No computador, o motor Ollama embutido aceita modelos da biblioteca do Ollama e do Hugging Face, e a configuração oferece o Gemma 4. No iPhone, o histórico de versões da App Store cita um modelo embutido e modelos para baixar: Gemma 3, Qwen3 e Gemma 4 E2B."
++          "[Sobre o Hillnote](https://hillnote.com/about) e [Colloqi](https://colloqi.com), [privacidade da Colloqi](https://colloqi.com/privacy) — criador e localização, consultado em 18 de dezembro de 2026.",
++          "الذكاء الاصطناعي: محرك Ollama مدمج على سطح المكتب، وApple Intelligence أو ذكاء اصطناعي آخر على الجهاز في الهواتف، ونموذج مدمج ونماذج قابلة للتنزيل على iPhone، ونماذج سحابية اختيارية.",
++          "يصفه المطوّر بأنه مصنوع لصنّاع المنتجات والكتّاب والفرق الصغيرة: محرر Markdown، وملاحظات سريعة، ودردشة مدمجة تقرأ ملفاتك وتعدّلها، وأدوات HTML صغيرة يمكن تثبيتها كأدوات مصغّرة، ومستوى مزامنة مجاني بين الهاتف وسطح المكتب."
++          "**تبقى مستنداتك على قرصك ما دامت المزامنة متوقفة، لكن التطبيقات ترسل تحليلات استخدام مجهولة افتراضيًا.** تقول [سياسة الخصوصية](https://hillnote.com/privacy) (المحدّثة في 16 ديسمبر 2026) إن تطبيق سطح المكتب وتطبيق الويب يرسلان أحداث الاستخدام إلى Google Analytics وتطبيقي الهاتف إلى Google Analytics for Firebase؛ وفي تطبيقي الهاتف تستنتج Google من عنوان IP موقعًا تقريبيًا على مستوى المدينة، بينما يرسل تطبيق سطح المكتب البلد المحدد في إعدادات النظام؛ كما يرسل تطبيقا الهاتف تقارير الأعطال عبر Firebase Crashlytics. وتقول السياسة إن الملاحظات والعناوين وعبارات البحث وأوامر الذكاء الاصطناعي وعناوين البريد الإلكتروني غير مشمولة. يمكنك إيقاف التحليلات من Settings › Advanced على سطح المكتب ومن Settings → Share anonymous usage analytics على الهاتف؛ وتقول السياسة إنه يمكنك الاعتراض على التحليلات وتقارير الأعطال بإيقاف التحليلات، لكنها لا تنص صراحةً على أن المفتاح يوقف تقارير الأعطال.",
++            "text": "هذه إقرارات من المطوّر وليست نتائج تدقيق، ولم تفحص PromptQuorum حركة الشبكة. تقول [صفحة الأمان](https://hillnote.com/security) إن لا شيء يغادر الجهاز قبل تفعيل المزامنة، ولا تذكر تحليلات الاستخدام الواردة في السياسة، لذا اعتمد على السياسة. وتخضع السياسة للقانون الهندي، وتُنظر النزاعات أمام محاكم بنغالور."
++          "**الشركة.** تذكر [صفحة الخصوصية لدى Colloqi](https://colloqi.com/privacy) أن Colloqi Consulting (OPC) Private Limited في بنغالورو هي المسؤولة عن Hillnote؛ ولم نراجع سجل الشركات."
++            "a": "على سطح المكتب يقبل محرك Ollama المدمج نماذج من مكتبة Ollama ومن Hugging Face، ويعرض الإعداد Gemma 4. وعلى iPhone يذكر سجل الإصدارات في App Store نموذجًا مدمجًا ونماذج قابلة للتنزيل هي Gemma 3 وQwen3 وGemma 4 E2B."
++          "[من نحن في Hillnote](https://hillnote.com/about) و[Colloqi](https://colloqi.com)، [صفحة الخصوصية لدى Colloqi](https://colloqi.com/privacy) — المطوّر والموقع الجغرافي، روجعت في 18 ديسمبر 2026.",
++          "AI：桌面端内置 Ollama 引擎，手机端使用 Apple Intelligence 或其他端侧 AI，iPhone 上有内置模型和可下载模型，云端模型可选。",
++          "**同步关闭时，文档保留在你的磁盘上，但应用默认发送匿名使用数据。**[隐私政策](https://hillnote.com/privacy)（2026 年 12 月 16 日更新）称，桌面应用和网页应用向 Google Analytics 发送使用事件，手机应用发送到 Google Analytics for Firebase；Google 根据 IP 地址推算城市级位置仅针对手机应用，桌面应用发送的是系统区域设置中的国家；手机应用还通过 Firebase Crashlytics 发送崩溃报告。政策称其中不包含笔记、标题、搜索词、给 AI 的提示词和电子邮件地址。桌面端可在 Settings › Advanced 中、手机端可在 Settings → Share anonymous usage analytics 中关闭统计；政策称你可以通过关闭统计来反对使用数据和崩溃报告的处理，但没有明确写明该开关会停止崩溃报告。",
++            "text": "这些是开发者的声明，不是审计结果，PromptQuorum 没有检查网络流量。[安全页面](https://hillnote.com/security)称在开启同步之前没有任何内容离开设备，但未提及政策所述的使用数据统计，应以政策为准。政策适用印度法律，争议由班加罗尔的法院处理。"
++          "**公司主体。**[Colloqi 的隐私页面](https://colloqi.com/privacy)载明，班加罗尔的 Colloqi Consulting (OPC) Private Limited 对 Hillnote 负责；我们没有查询公司登记信息。"
++            "a": "桌面端内置的 Ollama 引擎可使用 Ollama 模型库和 Hugging Face 的模型，首次设置会提供 Gemma 4。iPhone 端，App Store 的版本历史列出一个内置模型以及可下载的 Gemma 3、Qwen3 和 Gemma 4 E2B。"
++          "[关于 Hillnote](https://hillnote.com/about) 与 [Colloqi](https://colloqi.com)、[Colloqi 隐私页面](https://colloqi.com/privacy) — 开发者及所在地，核查于 2026 年 12 月 18 日。",
++          "AI: 데스크톱은 내장 Ollama 엔진, 휴대폰은 Apple Intelligence 등 기기 내 AI, 내장 모델과 내려받는 모델은 iPhone, 클라우드 모델은 선택 사항입니다.",
++          "**동기화가 꺼져 있으면 문서는 내 디스크에 남지만, 앱은 기본적으로 익명 사용 통계를 보냅니다.** [개인정보 처리방침](https://hillnote.com/privacy)(2026년 12월 16일 갱신)에 따르면 데스크톱 앱과 웹 앱은 사용 이벤트를 Google Analytics로, 휴대폰 앱은 Google Analytics for Firebase로 보냅니다. IP 주소로 도시 수준 위치를 추정하는 것은 휴대폰 앱에 해당하며, 데스크톱 앱은 시스템 지역 설정의 국가를 보냅니다. 휴대폰 앱은 Firebase Crashlytics를 통해 충돌 보고서도 보냅니다. 정책은 노트, 제목, 검색어, AI 프롬프트, 이메일 주소는 포함되지 않는다고 밝힙니다. 통계는 데스크톱에서는 Settings › Advanced, 휴대폰에서는 Settings → Share anonymous usage analytics에서 끌 수 있습니다. 정책은 통계를 끄는 방법으로 통계와 충돌 보고서 처리에 반대할 수 있다고 하지만, 이 스위치가 충돌 보고서를 중지한다고 명시하지는 않습니다.",
++            "text": "이는 개발자의 선언일 뿐 감사 결과가 아니며, PromptQuorum은 네트워크 트래픽을 검사하지 않았습니다. [보안 페이지](https://hillnote.com/security)는 동기화를 켜기 전에는 아무것도 기기를 떠나지 않는다고 하지만 정책에 적힌 사용 통계는 언급하지 않으므로 정책을 기준으로 삼으십시오. 정책은 인도 법을 준거법으로 하며 분쟁은 방갈로르 법원에서 다룹니다."
++          "**회사.** [Colloqi 개인정보 페이지](https://colloqi.com/privacy)는 벵갈루루의 Colloqi Consulting (OPC) Private Limited를 Hillnote의 책임 주체로 밝힙니다. 법인 등기는 확인하지 않았습니다."
++            "a": "데스크톱에서는 내장 Ollama 엔진이 Ollama 라이브러리와 Hugging Face의 모델을 사용하며, 초기 설정에서 Gemma 4를 제안합니다. iPhone에서는 App Store 버전 기록에 내장 모델과, 내려받을 수 있는 Gemma 3, Qwen3, Gemma 4 E2B가 나옵니다."
++          "[Hillnote 소개](https://hillnote.com/about)와 [Colloqi](https://colloqi.com), [Colloqi 개인정보 페이지](https://colloqi.com/privacy) — 개발사와 소재지, 2026년 12월 18일 확인.",
+
+## Team monthly price added to the Plans row, 2026-12-18
+
+hillnote.com/pricing: Team $100 a month or $1,000 a year, 20 members, then $5 a member a month. The old row gave the yearly price only.
+
+            "How to get it": "Free $0; Plus $20/year; Pro $200/year or $20/month; Team $100/month or $1,000/year (20 members, then $5 per member a month)"
+            "Bezug": "Free 0 $; Plus 20 $/Jahr; Pro 200 $/Jahr oder 20 $/Monat; Team 100 $/Monat oder 1.000 $/Jahr (20 Personen, danach 5 $ pro Person und Monat)"
+            "Cómo conseguirla": "Free $0; Plus $20/año; Pro $200/año o $20/mes; Team $100/mes o $1.000/año (20 miembros, después $5 por miembro al mes)"
+            "Comment l’obtenir": "Free 0 $ ; Plus 20 $/an ; Pro 200 $/an ou 20 $/mois ; Team 100 $/mois ou 1 000 $/an (20 membres, puis 5 $ par membre et par mois)"
+            "入手方法": "Free $0、Plus 年$20、Pro 年$200または月$20、Team 月$100または年$1,000（20人込み、追加は1人あたり月$5）"
+            "Como obter": "Free $0; Plus $20/ano; Pro $200/ano ou $20/mês; Team $100/mês ou $1.000/ano (20 membros, depois $5 por membro por mês)"
+            "مصدر الحصول عليه": "Free بسعر $0؛ Plus $20 سنويًا؛ Pro $200 سنويًا أو $20 شهريًا؛ Team $100 شهريًا أو $1,000 سنويًا (20 عضوًا، ثم $5 لكل عضو شهريًا)"
+            "获取方式": "Free $0；Plus $20/年；Pro $200/年或 $20/月；Team $100/月或 $1,000/年（含 20 人，超出部分每人每月 $5）"
+            "입수 방법": "Free $0, Plus 연 $20, Pro 연 $200 또는 월 $20, Team 월 $100 또는 연 $1,000(20명 포함, 추가 인원은 1인당 월 $5)"
