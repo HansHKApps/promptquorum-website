@@ -110052,5 +110052,106 @@
       "period": "28 days to 2026-12-18 (ko)"
     },
     "deployedAt": null
+  },
+  {
+    "id": "8c1d59e1-6533-461b-ac21-fb743d906084",
+    "slug": "/prompt-bites/jan-vs-lm-studio",
+    "date": "2026-12-18T14:19:08.986Z",
+    "fields": [
+      {
+        "field": "en.seoTitle",
+        "old": "Jan vs LM Studio 2026: Which to Use? | PromptQuorum",
+        "new": "Jan vs LM Studio 2026: Which Local AI App to Use?"
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "Jan vs LM Studio 2026: Was wählen? | PromptQuorum",
+        "new": "Jan vs LM Studio 2026: Welche lokale KI-App passt?"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Jan (Apache 2.0, MCP) vs LM Studio (ausgefeilte Oberfläche, Modellshop): beide kostenlos, offline, für Mac, Windows und Linux. Anpassung: Jan, Komfort: LM Studio.",
+        "new": "Jan (Apache 2.0, MCP) oder LM Studio (ausgefeilte Oberfläche, Modellshop): beide kostenlos, offline, für Mac, Windows und Linux. Was passt zu Ihnen?"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Jan ou LM Studio 2026 : que choisir ? | PromptQuorum",
+        "new": "Jan ou LM Studio 2026 : quelle app d’IA locale choisir ?"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Jan (Apache 2.0, MCP) vs LM Studio (interface soignée, boutique de modèles) : gratuits, hors ligne, sur Mac, Windows et Linux. Jan pour personnaliser, LM Studio pour la facilité.",
+        "new": "Jan (Apache 2.0, MCP) ou LM Studio (interface soignée, boutique de modèles) : gratuits, hors ligne, sur Mac, Windows et Linux. Lequel choisir ?"
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "Jan vs LM Studio 2026：どちらを選ぶ？ | PromptQuorum",
+        "new": "Jan vs LM Studio 2026：どちらを選ぶ？"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "Jan vs LM Studio 2026：该选哪个？ | PromptQuorum",
+        "new": "Jan vs LM Studio 2026：该选哪个？"
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "Jan vs LM Studio 2026: qual usar? | PromptQuorum",
+        "new": "Jan vs LM Studio 2026: qual app de IA local usar?"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Jan (Apache 2.0, MCP) vs LM Studio (interface refinada, loja de modelos): ambos gratuitos, offline, em Mac, Windows e Linux. Jan para personalizar, LM Studio pela facilidade.",
+        "new": "Jan (Apache 2.0, MCP) ou LM Studio (interface refinada, loja de modelos): ambos gratuitos e offline em Mac, Windows e Linux. Veja qual escolher."
+      },
+      {
+        "field": "es.title",
+        "old": "¿Jan vs LM Studio: Cuál es mejor?",
+        "new": "Jan vs LM Studio: ¿cuál es mejor?"
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "Jan vs LM Studio 2026: ¿cuál usar? | PromptQuorum",
+        "new": "Jan vs LM Studio 2026: ¿qué app de IA local usar?"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Jan (Apache 2.0, MCP) vs LM Studio (interfaz pulida, tienda de modelos): ambos gratis, sin conexión, en Mac, Windows y Linux. Jan para personalizar, LM Studio por su facilidad.",
+        "new": "Jan (Apache 2.0, MCP) o LM Studio (interfaz pulida, tienda de modelos): ambos gratis y sin conexión en Mac, Windows y Linux. Descubre cuál elegir."
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "Jan مقابل LM Studio 2026: أيهما تختار؟ | PromptQuorum",
+        "new": "Jan مقابل LM Studio 2026: أي تطبيق ذكاء اصطناعي محلي؟"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "⁨Jan⁩ (⁨Apache 2.0⁩ مع ⁨MCP⁩) مقابل ⁨LM Studio⁩ (واجهة مصقولة ومتجر نماذج): كلاهما مجاني ويعمل دون إنترنت على ⁨Mac⁩ و⁨Windows⁩ و⁨Linux⁩. ⁨Jan⁩ للتخصيص و⁨LM Studio⁩ للسهولة.",
+        "new": "مقارنة Jan (ترخيص Apache 2.0 مع MCP) وLM Studio (واجهة مصقولة ومتجر نماذج): كلاهما مجاني ويعمل دون إنترنت على Mac وWindows وLinux."
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "Jan vs LM Studio 2026: 무엇을 선택할까? | PromptQuorum",
+        "new": "Jan vs LM Studio 2026: 무엇을 선택할까?"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "Jan(Apache 2.0, MCP)과 LM Studio(세련된 UI, 모델 스토어) 비교: 둘 다 무료·오프라인, Mac/Windows/Linux 지원. 커스터마이징은 Jan, 편의성은 LM Studio.",
+        "new": "Jan(Apache 2.0, MCP)과 LM Studio(세련된 UI, 모델 스토어) 비교: 둘 다 무료·오프라인, Mac/Windows/Linux 지원. 무엇을 고를까요?"
+      }
+    ],
+    "reason": "Full refresh: current releases, API formats, requirements, privacy, 9 locales",
+    "queries": [
+      "jan vs lm studio",
+      "lm studio vs jan",
+      "lmstudio vs jan"
+    ],
+    "baseline": {
+      "position": 7.05,
+      "impressions": 373,
+      "clicks": 7,
+      "ctr": 0.01876675603217158,
+      "period": "28 days to 2026-12-18 (en)"
+    },
+    "deployedAt": null
   }
 ]
