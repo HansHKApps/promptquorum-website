@@ -19,15 +19,15 @@ const article = mod.exports.article
 const stripMd = (s) => s.replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').replace(/\*\*([^*]+)\*\*/g, '$1').replace(/\s+/g, ' ').trim()
 
 const L = {
-  en: { hl: ['Small AI agent in Go', 'Works with Ollama and vLLM', 'Free, MIT licence'], price: 'Price', priceV: 'Free', lic: 'License', licV: 'MIT', plat: 'Platforms', platV: 'Linux, Mac, Win, Android', footer: 'PromptQuorum Guide' },
-  de: { hl: ['Kleiner KI-Agent in Go', 'Läuft mit Ollama und vLLM', 'Gratis, MIT-Lizenz'], price: 'Preis', priceV: 'Gratis', lic: 'Lizenz', licV: 'MIT', plat: 'Plattformen', platV: 'Linux, Mac, Win, Android', footer: 'PromptQuorum-Leitfaden' },
-  fr: { hl: ['Petit agent IA en Go', 'Compatible Ollama et vLLM', 'Gratuit, licence MIT'], price: 'Prix', priceV: 'Gratuit', lic: 'Licence', licV: 'MIT', plat: 'Plateformes', platV: 'Linux, Mac, Win, Android', footer: 'Guide PromptQuorum' },
-  es: { hl: ['Pequeño agente de IA en Go', 'Funciona con Ollama y vLLM', 'Gratis, licencia MIT'], price: 'Precio', priceV: 'Gratis', lic: 'Licencia', licV: 'MIT', plat: 'Plataformas', platV: 'Linux, Mac, Win, Android', footer: 'Guía de PromptQuorum' },
-  ja: { hl: ['Go製の小型AIエージェント', 'OllamaとvLLMに対応', '無料、MITライセンス'], price: '価格', priceV: '無料', lic: 'ライセンス', licV: 'MIT', plat: '対応プラットフォーム', platV: 'Linux、Mac、Win、Android', footer: 'PromptQuorumガイド' },
-  zh: { hl: ['Go 编写的小型 AI 智能体', '支持 Ollama 和 vLLM', '免费，MIT 许可'], price: '价格', priceV: '免费', lic: '许可证', licV: 'MIT', plat: '支持平台', platV: 'Linux、Mac、Win、Android', footer: 'PromptQuorum 指南' },
-  pt: { hl: ['Pequeno agente de IA em Go', 'Funciona com Ollama e vLLM', 'Grátis, licença MIT'], price: 'Preço', priceV: 'Grátis', lic: 'Licença', licV: 'MIT', plat: 'Plataformas', platV: 'Linux, Mac, Win, Android', footer: 'Guia PromptQuorum' },
-  ar: { hl: ['وكيل ذكاء اصطناعي صغير بلغة Go', 'يعمل مع Ollama وvLLM', 'مجاني، ترخيص MIT'], price: 'السعر', priceV: 'مجاني', lic: 'الترخيص', licV: 'MIT', plat: 'المنصات', platV: 'Linux وMac وWin وAndroid', footer: 'دليل PromptQuorum' },
-  ko: { hl: ['Go로 만든 소형 AI 에이전트', 'Ollama·vLLM 지원', '무료, MIT 라이선스'], price: '가격', priceV: '무료', lic: '라이선스', licV: 'MIT', plat: '플랫폼', platV: 'Linux, Mac, Win, Android', footer: 'PromptQuorum 가이드' },
+  en: { hl: ['Go agent for local AI', 'Works with Ollama and vLLM', 'Free, MIT licence'], price: 'Price', priceV: 'Free', lic: 'License', licV: 'MIT', plat: 'Platforms', platV: 'Linux, Mac, Win, Android', footer: 'PromptQuorum Guide' },
+  de: { hl: ['Go-Agent für lokale KI', 'Läuft mit Ollama und vLLM', 'Gratis, MIT-Lizenz'], price: 'Preis', priceV: 'Gratis', lic: 'Lizenz', licV: 'MIT', plat: 'Plattformen', platV: 'Linux, Mac, Win, Android', footer: 'PromptQuorum-Leitfaden' },
+  fr: { hl: ['Agent Go pour l’IA locale', 'Compatible Ollama et vLLM', 'Gratuit, licence MIT'], price: 'Prix', priceV: 'Gratuit', lic: 'Licence', licV: 'MIT', plat: 'Plateformes', platV: 'Linux, Mac, Win, Android', footer: 'Guide PromptQuorum' },
+  es: { hl: ['Agente en Go para IA local', 'Funciona con Ollama y vLLM', 'Gratis, licencia MIT'], price: 'Precio', priceV: 'Gratis', lic: 'Licencia', licV: 'MIT', plat: 'Plataformas', platV: 'Linux, Mac, Win, Android', footer: 'Guía de PromptQuorum' },
+  ja: { hl: ['ローカルAI向けGoエージェント', 'OllamaとvLLMに対応', '無料、MITライセンス'], price: '価格', priceV: '無料', lic: 'ライセンス', licV: 'MIT', plat: '対応プラットフォーム', platV: 'Linux、Mac、Win、Android', footer: 'PromptQuorumガイド' },
+  zh: { hl: ['本地 AI 的 Go 智能体', '支持 Ollama 和 vLLM', '免费，MIT 许可'], price: '价格', priceV: '免费', lic: '许可证', licV: 'MIT', plat: '支持平台', platV: 'Linux、Mac、Win、Android', footer: 'PromptQuorum 指南' },
+  pt: { hl: ['Agente em Go para IA local', 'Funciona com Ollama e vLLM', 'Grátis, licença MIT'], price: 'Preço', priceV: 'Grátis', lic: 'Licença', licV: 'MIT', plat: 'Plataformas', platV: 'Linux, Mac, Win, Android', footer: 'Guia PromptQuorum' },
+  ar: { hl: ['للذكاء الاصطناعي المحلي', 'يدعم Ollama وكذلك vLLM', 'مجاني، ترخيص MIT'], price: 'السعر', priceV: 'مجاني', lic: 'الترخيص', licV: 'MIT', plat: 'المنصات', platV: 'Linux وMac وWin وAndroid', footer: 'دليل PromptQuorum' },
+  ko: { hl: ['로컬 AI용 Go 에이전트', 'Ollama·vLLM 지원', '무료, MIT 라이선스'], price: '가격', priceV: '무료', lic: '라이선스', licV: 'MIT', plat: '플랫폼', platV: 'Linux, Mac, Win, Android', footer: 'PromptQuorum 가이드' },
 }
 
 let generated = 0
