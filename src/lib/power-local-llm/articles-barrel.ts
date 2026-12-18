@@ -78,6 +78,7 @@ import { article as a_vanta_client_review } from './articles/vanta-client-review
 import { article as a_diffusionbear_review } from './articles/diffusionbear-review'
 import { article as a_phosphene_review } from './articles/phosphene-review'
 import { article as a_llm_radar_review } from './articles/llm-radar-review'
+import { article as a_mtplx_review } from './articles/mtplx-review'
 import { article as a_amical_review } from './articles/amical-review'
 import { article as a_argos_translate_review } from './articles/argos-translate-review'
 import { article as a_linguister_review } from './articles/linguister-review'
@@ -902,6 +903,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'diffusionbear-review':                          a_diffusionbear_review,
   'phosphene-review':                              a_phosphene_review,
   'llm-radar-review':                              a_llm_radar_review,
+  'mtplx-review':                              a_mtplx_review,
   'amical-review':                                 a_amical_review,
   'argos-translate-review':                        a_argos_translate_review,
   'linguister-review':                             a_linguister_review,
