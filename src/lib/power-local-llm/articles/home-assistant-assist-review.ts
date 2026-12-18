@@ -2,8 +2,9 @@
 // Slug: home-assistant-assist-review
 // Companion to: piper-tts-review, whisper-cpp-review, ollama-review, local-llm-voice-audio-compared
 // Sources: home-assistant.io documentation (voice_control, local/cloud assistant guides, Ollama, OpenAI Conversation, Wyoming,
-// Voice Preview Edition, installation, privacy policy), nabucasa.com/pricing and the GitHub release 2026.10.3 (home-assistant/core),
-// all checked 2026-10-24 — no hands-on testing. Prices are as listed on the vendor pages (USD/EUR as stated), never converted.
+// Voice Preview Edition, installation, privacy policy), nabucasa.com/pricing and the GitHub releases of home-assistant/core,
+// first checked 2026-10-24, re-checked 2026-12-18 (release 2026.12.2, 2026.12 release notes, Voice support, LLM integration,
+// Nabu Casa pricing and privacy pages) — no hands-on testing. Prices are as listed on the vendor pages, never converted.
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
@@ -13,8 +14,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-24',
-    dateModified: '2026-10-24',
-    next_refresh_due: '2027-04-24',
+    dateModified: '2026-12-18',
+    next_refresh_due: '2027-06-18',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/home-assistant-assist-review-hero-en.webp',
     title: 'Home Assistant Assist Review: Local Voice Control and LLM Agents',
@@ -39,6 +40,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'offline voice control smart home',
       'home assistant voice preview edition',
       'home assistant llm voice assistant',
+'home assistant cloud price',
     ],
     current_models_mentioned: ['Whisper', 'Piper', 'Ollama'],
     current_hardware_mentioned: [
@@ -48,19 +50,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Voice Preview Edition',
     ],
     leadAnswerBlock:
-      '**Assist (part of Home Assistant Core 2026.10.3, released on 23 October 2026) is the voice assistant inside the Home Assistant smart-home platform, and it can run fully on your own hardware.** It is not a standalone app: the full local pipeline needs Home Assistant OS, and an LLM agent is an optional, partly experimental add-on. Every statement here comes from the project documentation, not from testing.',
+      '**Assist, the voice assistant built into Home Assistant (version 2026.12.2, released 10 December 2026), can run fully on your own hardware.** The full local pipeline needs Home Assistant OS, and an AI agent is optional. This review rests on documentation, not testing.',
     quickAnswerTop: {
       en: {
         question: 'Can Assist run completely offline?',
         answer:
-          'According to the documentation, yes: speech recognition, speech output and wake word detection can all run on your own hardware, and the local guide says "Your spoken commands never leave your home." Home Assistant Cloud and cloud LLMs are optional alternatives.',
+          'According to the documentation, yes: speech recognition, speech output and wake word detection can all run on your own hardware, and the local guide says "Your spoken commands never leave your home." Home Assistant Link (formerly Home Assistant Cloud) and cloud LLMs are optional alternatives.',
         bullets: [
           'Built-in sentences control devices and areas without any LLM.',
           'Speech-to-Phrase is the fast, limited local recognizer; Whisper is the open-ended one.',
           'The Wyoming protocol connects recognizers, voices and wake word engines, including ones on another machine.',
           'Ollama and OpenAI can act as conversation agents on top of this.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -92,6 +94,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         label: 'Data Flow and Privacy',
         anchor: 'privacy',
       },
+{
+label: 'Home Assistant Link (Cloud)',
+anchor: 'home-assistant-link',
+},
       {
         label: 'Who Should Use It',
         anchor: 'who-should-use',
@@ -139,17 +145,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Maintenance: the repository was last pushed to on 24 October 2026, so no stale-project warning applies.',
-          'License: Apache-2.0 open source, free to run; only Home Assistant Cloud and some voice hardware cost money.',
+          'Maintenance: version 2026.12.2 was released on 10 December 2026 and the repository was pushed to on 18 December 2026, so no stale-project warning applies.',
+          'License: Apache-2.0 open source, free to run; only Home Assistant Link and some voice hardware cost money.',
           'History: Assist was introduced in Home Assistant 2023.2; the Ollama integration followed in 2024.4.',
           'Scope: a voice layer inside a larger platform, so you run (or already run) a Home Assistant server.',
-          'LLM control of the home is experimental and works only with models that support tools.',
+          'LLM control of the home runs through the "Device control" tool set and works only with models that support tools.',
+'Home Assistant Cloud is now called Home Assistant Link: same service, new name, per the 2026.12 release notes.',
+'Security: update to 2026.12.2 or later, which fixes critical vulnerabilities the project announced on 11 December 2026.',
         ],
         callouts: [
           {
             type: 'note',
             text:
-              'This review is based on the Home Assistant documentation, the GitHub release page and the Nabu Casa pages, checked on 24 October 2026. PromptQuorum has not installed or timed the pipeline, so recognition quality, latency and LLM reliability are not assessed.',
+              'This review is based on the Home Assistant documentation and release notes, the GitHub release page and the Nabu Casa pages as they stood on 18 December 2026. PromptQuorum has not installed or timed the pipeline, so recognition quality, latency and LLM reliability are not assessed.',
           },
         ],
       },
@@ -187,9 +195,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'How to get it': '[Voice Preview Edition](https://www.home-assistant.io/voice-pe/): $69 excl. tax or €59 incl. tax (MSRP)',
           },
           {
-            Option: 'Home Assistant Cloud',
-            'How to get it': '[Nabu Casa](https://www.nabucasa.com/pricing/): €7.50/month or €75/year excl. tax; 31-day trial',
-          },
+Option: 'Home Assistant Link',
+'How to get it': '[Nabu Casa](https://www.nabucasa.com/pricing/): $6.50/month or $65/year excl. tax; 31-day trial',
+},
           {
             Option: 'Website',
             'How to get it': '[home-assistant.io/voice_control](https://www.home-assistant.io/voice_control/)',
@@ -204,7 +212,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         note:
-          'Version reviewed: Home Assistant Core 2026.10.3, released on 23 October 2026 per GitHub. Prices are as listed on the Voice Preview Edition and Nabu Casa pages on 24 October 2026; the Nabu Casa page also offers other currencies that were not checked.',
+          'Version reviewed: Home Assistant Core 2026.12.2, released on 10 December 2026 per GitHub; last upstream push 18 December 2026. It fixes [critical vulnerabilities](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/), so update. Prices are as listed on 18 December 2026; in euros the Nabu Casa page shows €7.50/month or €75/year with tax included.',
       },
       requirements: {
         id: 'requirements',
@@ -230,16 +238,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Item: 'LLM agent',
-            'What the sources say': 'An Ollama server reachable over the network; only models that support tools can control the home',
+            'What the sources say': 'An Ollama server on the network; only models that support tools can use "Device control"',
           },
           {
             Item: 'Exposed entities',
-            'What the sources say': 'Fewer than 25 recommended for Ollama; context window defaults to 8k in Home Assistant, 2k in Ollama',
+            'What the sources say': 'Expose only what you need; Ollama context window defaults to 8192 tokens, minimum 2048',
           },
           {
             Item: 'Wake word',
             'What the sources say':
-              'Voice Preview Edition: on-device "Okay Nabu", "Hey Jarvis" or "Hey Mycroft"; openWakeWord is listed for Wyoming',
+              'Voice Preview Edition: on-device "Okay Nabu", "Hey Jarvis" or "Hey Mycroft"; openWakeWord runs over Wyoming',
           },
         ],
         note: 'Quality varies by language, so check the language table for each option before you buy hardware.',
@@ -263,7 +271,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             title: 'Create a voice assistant',
             whyItMatters:
-              'Under Settings, Voice assistants, choose the speech engines and the conversation agent: the built-in one or an LLM such as Ollama.',
+              'Under Settings, Voice assistants, choose the speech engines and the conversation agent: the built-in one or an LLM such as Ollama. With "Prefer handling commands locally" turned on, the built-in agent tries each command first.',
           },
           {
             title: 'Add a microphone',
@@ -281,9 +289,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Built-in and custom sentences.** Community-contributed sentences handle commands such as turning on a light; you can add your own under custom_sentences and handle them with intent_script, or start automations with sentence triggers.',
           '**Wyoming services.** The Wyoming Protocol integration connects Speech-to-Phrase, Whisper, Piper and openWakeWord, and can point to a service on another device on your network, which helps for heavy engines such as Whisper.',
-          '**LLM conversation agents.** Ollama and OpenAI can answer through the Assist API and, with control enabled, act on the entities you expose.',
+          '**LLM conversation agents.** Ollama and OpenAI agents understand more freely worded requests; with the "Device control" tool set they can read and control the entities you expose.',
           '**Voice hardware.** Besides the Voice Preview Edition, the voice page lists ESPHome ESP32 satellites (a $13 build), an experimental Linux-Voice-Assistant for x64 or ARM64 systems, and an analog phone setup.',
           '**Tuning.** Fine-tuning options for Whisper and Piper are documented on each app\'s page.',
+'**Local commands first.** "Prefer handling commands locally" sends only the commands the built-in agent does not understand to the AI agent.',
+'**Next-generation voice (preview).** New in 2026.12 under Labs: a [Voice support](https://www.home-assistant.io/integrations/voice_support/) app on your own hardware double-checks the wake word, removes the wake sound and detects when you stop speaking. It verifies "Okay Nabu", "Hey Jarvis" and "Hey Mycroft"; the Voice Preview Edition needs beta firmware. Home Assistant talks to the app over unencrypted HTTP, so the documentation says to keep it on a trusted network.',
+'**Voice timers.** Since 2026.12, timers on ESPHome voice satellites appear in Home Assistant, where you can add time, pause or cancel them.',
         ],
         note: 'Per the voice page, scripts can be exposed to LLMs and AI personalities can be configured.',
       },
@@ -291,8 +302,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'Data Flow and Privacy',
         content: [
-          '**With Home Assistant Cloud, only the audio is sent to Nabu Casa for speech-to-text and text-to-speech, while the actions themselves still run on your own Home Assistant, per the documentation.** An Ollama agent talks to a server you host, and the Ollama page adds no privacy statement. The OpenAI integration is a cloud service that works only with the official OpenAI endpoint, and the entities you expose are what the model can control or report on.',
-          'The Home Assistant privacy policy, last updated on 27 August 2026, says nothing is sent to Analytics unless you opt in, and it does not mention voice data. It states that Home Assistant Cloud is a separate commercial service under its provider\'s own privacy policy, which PromptQuorum did not review.',
+          '**With Home Assistant Link, only the audio goes to the cloud, where it is turned into text and the spoken reply is generated, while the actions themselves still run on your own Home Assistant, per the documentation.** An Ollama agent talks to a server you host, and the Ollama page adds no privacy statement. The OpenAI integration is a cloud service that works only with the official OpenAI endpoint. With only "Device control", a model reaches just the exposed entities; the separate "Home Assistant" tool set, for administrators, reaches everything and [acts without asking](https://www.home-assistant.io/integrations/llm/).',
+          '[Nabu Casa\'s privacy page](https://www.nabucasa.com/privacy/) says its speech services rely on Microsoft Azure, that Nabu Casa does not proxy the requests or have access to your audio and text, and that privacy for them ultimately depends on Azure\'s policies. Home Assistant\'s own privacy policy says nothing is sent to Analytics unless you opt in, and that commercial services such as Link fall under the provider\'s policy.',
         ],
         callouts: [
           {
@@ -302,13 +313,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+homeAssistantLink: {
+id: 'home-assistant-link',
+title: 'Home Assistant Link, Formerly Cloud: Price and What It Adds',
+content: [
+'**Home Assistant Link is Nabu Casa\'s optional subscription: $6.50 billed monthly or $65 billed yearly, before tax (€7.50 / €75 with tax), starting with a 31-day trial.** Assist does not require it.',
+],
+items: [
+'**Voice processing.** Link can transcribe what you say and speak the replies for Assist, so a low-powered machine does not have to.',
+'**Other benefits.** Remote access, off-site backups, Alexa and Google Home voice control, and better camera and music streaming, per the [pricing page](https://www.nabucasa.com/pricing/).',
+'**Security note.** Nabu Casa [disabled Link remote access](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/) for versions 2026.12.1 and older; it works again on 2026.12.2.',
+],
+note: 'The name changed with [Home Assistant 2026.12](https://www.home-assistant.io/blog/2026/12/02/release-202612/). Version 2026.11 and older may still show the Cloud name.',
+},
       whoShouldUse: {
         id: 'who-should-use',
         title: 'Who Should Use It',
         items: [
           '**Existing Home Assistant users** who want voice control without sending audio to a cloud service.',
           '**Tinkerers with a spare server or Raspberry Pi** who accept choosing and tuning speech engines per language.',
-          '**People already running Ollama** who want to try an LLM agent on their home entities and accept its experimental status.',
+          '**People already running Ollama** who want to try an LLM agent on their home entities and accept that smaller models make more mistakes.',
         ],
       },
       whoShouldNotUse: {
@@ -318,7 +342,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Recognition quality and speed.** The timings above are the documentation\'s; PromptQuorum measured nothing.',
           '**LLM reliability.** The documentation warns that smaller models make more mistakes with control enabled; how often is untested here.',
           '**Hardware sizing.** No minimum RAM or CPU is stated for Whisper or for Ollama models, and no model is recommended.',
-          '**Cloud data handling.** The Nabu Casa privacy policy and retention terms were not reviewed.',
+          '**Privacy claims.** The Nabu Casa and Microsoft Azure statements about voice data were read, not audited.',
         ],
       },
       vsAlternatives: {
@@ -356,7 +380,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             q: 'Do I need an LLM to use Assist?',
             a:
-              'No. The built-in sentence matching handles device commands without one; an LLM agent is optional, and the Ollama page calls its control of Home Assistant experimental.',
+              'No. The built-in sentence matching handles device commands without one; an LLM agent is optional and needs a model that supports tools before it can control devices.',
           },
           {
             q: 'What can Speech-to-Phrase not do?',
@@ -366,30 +390,42 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             q: 'Does Ollama work with sentence triggers?',
             a:
-              'No, the Ollama page says the integration does not work with sentence triggers. For small models it suggests two Ollama integrations on the same model, one without control for conversation and one with control for commands.',
+              'Yes. Home Assistant checks your sentence triggers first, and a matching trigger answers without involving the Ollama agent. For small models that chat poorly with tools selected, the Ollama page suggests a second agent on the same model without tools.',
           },
           {
             q: 'Will Assist work in my language?',
             a:
-              'Language support is rated separately for local processing and for Home Assistant Cloud on a four-step scale from Not supported to Fully supported, so check the table for your language and engine first.',
+              'Language support is rated separately for local processing and for Home Assistant Link on a four-step scale from Not supported to Fully supported, so check the table for your language and engine first.',
           },
           {
             q: 'Can a phone listen for a wake word?',
             a:
-              'The voice page says Android phones can use wake word detection, with "Hey Jarvis" and "Hey Nabu" as examples, and it does not describe the feature for iPhone.',
+              'Yes on Android, as an experimental feature: detection runs on the phone, with "Hey Jarvis" or "Hey Nabu" as examples, and costs battery. For iPhone, the documentation describes triggering an Assist shortcut with iOS Voice Control instead.',
           },
           {
             q: 'Is the OpenAI integration free?',
             a:
               'No. The documentation calls it a paid service that needs an API key and advises monitoring costs and setting usage limits.',
           },
+{
+q: 'How much does Home Assistant Cloud (Home Assistant Link) cost?',
+a: 'Nabu Casa lists a monthly plan at $6.50 and a yearly plan at $65, both before tax (€7.50 and €75 with tax included), after a 31-day trial. Home Assistant itself and local Assist are free.',
+},
+{
+q: 'Which speech-to-text option gives the best voice recognition?',
+a: 'The documentation publishes no accuracy ranking. It offers Speech-to-Phrase for fast home control with a fixed set of commands, Whisper for open-ended speech on powerful hardware, and Link for processing without extra hardware. Quality depends on your language.',
+},
+{
+q: 'What is next-generation voice?',
+a: 'A preview in Home Assistant Labs since 2026.12 that double-checks the wake word with a larger model on your own hardware and lets you say the wake word and command in one go.',
+},
         ],
       },
       verdict: {
         id: 'verdict',
         title: 'Verdict',
         content:
-          'Assist is an actively developed way to add voice control to a Home Assistant system, with an offline route described in the documentation plus optional cloud and LLM routes. Against that, it needs a Home Assistant installation, the full local pipeline needs Home Assistant OS, Whisper is slower on small boards per the documentation, and LLM control is experimental. It suits existing Home Assistant users who want voice that stays in the house and are willing to tune it; anyone who wants a standalone voice assistant should look at the alternatives above.',
+          'Assist is an actively developed way to add voice control to a Home Assistant system, with an offline route described in the documentation plus optional cloud and LLM routes. Against that, it needs a Home Assistant installation, the full local pipeline needs Home Assistant OS, Whisper is slower on small boards per the documentation, and LLM control depends on a model that handles tools well. It suits existing Home Assistant users who want voice that stays in the house and are willing to tune it; anyone who wants a standalone voice assistant should look at the alternatives above.',
       },
       sources: {
         id: 'sources',
@@ -397,15 +433,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Assist voice control](https://www.home-assistant.io/voice_control/) — overview, supported devices and languages.',
           '[Local voice assistant guide](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/) — Speech-to-Phrase, Whisper, Piper and timings.',
-          '[Home Assistant Cloud voice setup](https://www.home-assistant.io/voice_control/voice_remote_cloud_assistant/) — what is sent to the cloud.',
+          '[Home Assistant Link voice setup](https://www.home-assistant.io/voice_control/voice_remote_cloud_assistant/) — what is sent to the cloud.',
           '[Ollama integration](https://www.home-assistant.io/integrations/ollama/) — requirements, tools support and caveats.',
           '[OpenAI Conversation integration](https://www.home-assistant.io/integrations/openai_conversation/) — cloud service and paid API.',
           '[Wyoming Protocol integration](https://www.home-assistant.io/integrations/wyoming/) — supported voice services and setup.',
           '[Voice Preview Edition](https://www.home-assistant.io/voice-pe/) — price, wake words and local processing.',
           '[Installation](https://www.home-assistant.io/installation/) — Home Assistant OS and Container.',
-          '[Nabu Casa pricing](https://www.nabucasa.com/pricing/) — Home Assistant Cloud price and trial.',
+          '[Nabu Casa pricing](https://www.nabucasa.com/pricing/) — Home Assistant Link price, benefits and trial.',
           '[Home Assistant privacy policy](https://www.home-assistant.io/privacy/) — analytics and cloud scope.',
-          '[Home Assistant Core 2026.10.3](https://github.com/home-assistant/core/releases/tag/2026.10.3) — release date and license.',
+          '[Home Assistant Core 2026.12.2](https://github.com/home-assistant/core/releases/tag/2026.12.2) — release date and license.',
+'[Home Assistant 2026.12 release notes](https://www.home-assistant.io/blog/2026/12/02/release-202612/) — Link rename, next-generation voice, voice timers.',
+'[Voice support integration](https://www.home-assistant.io/integrations/voice_support/) — next-generation voice preview.',
+'[LLM integration](https://www.home-assistant.io/integrations/llm/) — tool sets for conversation agents.',
+'[Critical security update 2026.12.2](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/) — affected versions and remote access.',
+'[Nabu Casa privacy](https://www.nabucasa.com/privacy/) — voice data handling.',
         ],
       },
       relatedReading: {
@@ -417,89 +458,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Ollama Review](/power-local-llm/ollama-review) — the local LLM server the Ollama integration connects to.',
           '[Voice and Audio Tools Compared](/power-local-llm/local-llm-voice-audio-compared) — the category comparison this review belongs to.',
           '[Local LLM Software Directory](/directory) — the full catalogue of local AI tools.',
+'[Home Generative Agent Review](/power-local-llm/home-generative-agent-review) — an AI agent add-on for Home Assistant.',
+'[OpenVoiceOS Review](/power-local-llm/openvoiceos-review) — a standalone open-source voice platform.',
         ],
       },
-    },
-    schema: {
-      '@context': 'https://schema.org',
-      '@type': 'TechArticle',
-      headline: 'Home Assistant Assist Review: Local Voice Control and LLM Agents',
-      description:
-        'Home Assistant Assist review: the voice assistant built into Home Assistant, with a documented fully local pipeline (Whisper, Piper, Wyoming) and Ollama LLM agents. Requirements, privacy and what the documentation leaves unconfirmed.',
-      url: 'https://www.promptquorum.com/power-local-llm/home-assistant-assist-review',
-      inLanguage: 'en',
-      datePublished: '2026-10-24',
-      dateModified: '2026-10-24',
-      author: {
-        '@type': 'Person',
-        name: 'Hans Kuepper',
-        sameAs: 'https://www.linkedin.com/in/hanskuepper/',
-      },
-      publisher: {
-        '@type': 'Organization',
-        name: 'PromptQuorum',
-        url: 'https://www.promptquorum.com',
-      },
-      educationalLevel: 'Beginner',
-      proficiencyLevel: 'Beginner',
-      audience: {
-        '@type': 'Audience',
-        audienceType: 'Home Assistant users evaluating a local voice assistant and LLM agents',
-      },
-      about: [
-        {
-          '@type': 'Thing',
-          name: 'Home Assistant Assist',
-        },
-        {
-          '@type': 'Thing',
-          name: 'Local voice assistant',
-        },
-        {
-          '@type': 'Thing',
-          name: 'Wyoming protocol',
-        },
-        {
-          '@type': 'Thing',
-          name: 'Smart home',
-        },
-      ],
-      mainEntityOfPage: {
-        '@type': 'WebPage',
-        '@id': 'https://www.promptquorum.com/power-local-llm/home-assistant-assist-review',
-      },
-    },
-    breadcrumbSchema: {
-      '@context': 'https://schema.org',
-      '@type': 'BreadcrumbList',
-      itemListElement: [
-        {
-          '@type': 'ListItem',
-          position: 1,
-          name: 'Home',
-          item: 'https://www.promptquorum.com',
-        },
-        {
-          '@type': 'ListItem',
-          position: 2,
-          name: 'Power Local LLM',
-          item: 'https://www.promptquorum.com/power-local-llm',
-        },
-        {
-          '@type': 'ListItem',
-          position: 3,
-          name: 'Home Assistant Assist Review',
-          item: 'https://www.promptquorum.com/power-local-llm/home-assistant-assist-review',
-        },
-      ],
     },
   },
   de: {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-24',
-    dateModified: '2026-10-24',
-    next_refresh_due: '2027-04-24',
+    dateModified: '2026-12-18',
+    next_refresh_due: '2027-06-18',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/home-assistant-assist-review-hero-de.webp',
     title: 'Home-Assistant-Assist-Rezension: lokale Sprachsteuerung und LLM-Agenten',
@@ -533,19 +503,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Voice Preview Edition',
     ],
     leadAnswerBlock:
-      '**Assist (Teil von Home Assistant Core 2026.10.3, veröffentlicht am 23. Oktober 2026) ist der Sprachassistent der Smart-Home-Plattform Home Assistant und kann vollständig auf Ihrer eigenen Hardware laufen.** Es ist keine eigenständige App: Die komplette lokale Pipeline setzt Home Assistant OS voraus, und ein LLM-Agent ist eine optionale, teils experimentelle Ergänzung. Jede Aussage hier stammt aus der Projektdokumentation, nicht aus Tests.',
+      '**Assist, der in Home Assistant eingebaute Sprachassistent (Version 2026.12.2 vom 10. Dezember 2026), kann vollständig auf Ihrer eigenen Hardware laufen.** Die komplette lokale Pipeline setzt Home Assistant OS voraus, ein KI-Agent ist optional. Diese Rezension stützt sich auf die Dokumentation, nicht auf Tests.',
     quickAnswerTop: {
       de: {
         question: 'Kann Assist komplett offline laufen?',
         answer:
-          'Laut Dokumentation ja: Spracherkennung, Sprachausgabe und Wake-Word-Erkennung können auf Ihrer eigenen Hardware laufen, und die Anleitung für lokale Nutzung schreibt: „Your spoken commands never leave your home.“ Home Assistant Cloud und Cloud-LLMs sind optionale Alternativen.',
+          'Laut Dokumentation ja: Spracherkennung, Sprachausgabe und Wake-Word-Erkennung können auf Ihrer eigenen Hardware laufen, und die Anleitung für lokale Nutzung schreibt: „Your spoken commands never leave your home.“ Home Assistant Link (früher Home Assistant Cloud) und Cloud-LLMs sind optionale Alternativen.',
         bullets: [
           'Eingebaute Sätze steuern Geräte und Bereiche ganz ohne LLM.',
           'Speech-to-Phrase ist die schnelle, begrenzte lokale Erkennung; Whisper ist die offene.',
           'Das Wyoming-Protokoll verbindet Erkennung, Stimmen und Wake-Word-Engines, auch auf einem anderen Rechner.',
           'Ollama und OpenAI können darauf aufbauend als Konversationsagenten dienen.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -577,6 +547,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         label: 'Datenfluss und Datenschutz',
         anchor: 'privacy',
       },
+{
+label: 'Home Assistant Link (Cloud)',
+anchor: 'home-assistant-link',
+},
       {
         label: 'Für wen sich die App eignet',
         anchor: 'who-should-use',
@@ -624,17 +598,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Pflege: Im Repository wurde zuletzt am 24. Oktober 2026 gepusht; ein Hinweis auf ein verwaistes Projekt entfällt.',
-          'Lizenz: Open Source unter Apache-2.0, kostenlos nutzbar; nur Home Assistant Cloud und einige Sprach-Hardware kosten Geld.',
+          'Pflege: Version 2026.12.2 erschien am 10. Dezember 2026, der letzte Push im Repository war am 18. Dezember 2026; ein Hinweis auf ein verwaistes Projekt entfällt.',
+          'Lizenz: Open Source unter Apache-2.0, kostenlos nutzbar; nur Home Assistant Link und einige Sprach-Hardware kosten Geld.',
           'Geschichte: Assist kam mit Home Assistant 2023.2, die Ollama-Integration folgte mit 2024.4.',
           'Umfang: eine Sprachschicht innerhalb einer größeren Plattform, Sie betreiben also einen Home-Assistant-Server (oder tun es bereits).',
-          'Die LLM-Steuerung des Hauses ist experimentell und funktioniert nur mit Modellen, die Tools unterstützen.',
+          'Die LLM-Steuerung des Hauses läuft über das Werkzeugset „Device control“ und funktioniert nur mit Modellen, die Tools unterstützen.',
+'Home Assistant Cloud heißt jetzt Home Assistant Link: derselbe Dienst unter neuem Namen, laut den Versionshinweisen zu 2026.12.',
+'Sicherheit: Aktualisieren Sie auf 2026.12.2 oder neuer; die Version behebt kritische Schwachstellen, die das Projekt am 11. Dezember 2026 bekanntgab.',
         ],
         callouts: [
           {
             type: 'note',
             text:
-              'Diese Rezension stützt sich auf die Dokumentation von Home Assistant, die GitHub-Release-Seite und die Seiten von Nabu Casa, geprüft am 24. Oktober 2026. PromptQuorum hat die Pipeline weder installiert noch gemessen; Erkennungsqualität, Latenz und Zuverlässigkeit der LLMs werden daher nicht bewertet.',
+              'Diese Rezension stützt sich auf die Dokumentation und Versionshinweise von Home Assistant, die GitHub-Release-Seite und die Seiten von Nabu Casa, geprüft am 18. Dezember 2026. PromptQuorum hat die Pipeline weder installiert noch gemessen; Erkennungsqualität, Latenz und Zuverlässigkeit der LLMs werden daher nicht bewertet.',
           },
         ],
       },
@@ -673,9 +649,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Bezug: '[Voice Preview Edition](https://www.home-assistant.io/voice-pe/): UVP 69 $ ohne Steuer oder 59 € inkl. Steuer',
           },
           {
-            Option: 'Home Assistant Cloud',
-            Bezug: '[Nabu Casa](https://www.nabucasa.com/pricing/): 7,50 €/Monat oder 75 €/Jahr ohne Steuer; 31 Tage Test',
-          },
+Option: 'Home Assistant Link',
+Bezug: '[Nabu Casa](https://www.nabucasa.com/pricing/): 7,50 €/Monat oder 75 €/Jahr inkl. Steuer; 31 Tage Test',
+},
           {
             Option: 'Website',
             Bezug: '[home-assistant.io/voice_control](https://www.home-assistant.io/voice_control/)',
@@ -690,7 +666,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         note:
-          'Geprüfte Version: Home Assistant Core 2026.10.3, laut GitHub am 23. Oktober 2026 veröffentlicht. Die Preise entsprechen den Angaben auf den Seiten zur Voice Preview Edition und von Nabu Casa am 24. Oktober 2026; die Nabu-Casa-Seite bietet weitere Währungen an, die nicht geprüft wurden.',
+          'Geprüfte Version: Home Assistant Core 2026.12.2, laut GitHub am 10. Dezember 2026 veröffentlicht; letzter Push im Projekt am 18. Dezember 2026. Sie behebt [kritische Schwachstellen](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/), also aktualisieren Sie. Preise wie am 18. Dezember 2026 gelistet; die Nabu-Casa-Seite bietet weitere Währungen an.',
       },
       requirements: {
         id: 'requirements',
@@ -716,16 +692,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Punkt: 'LLM-Agent',
-            'Angaben der Quellen': 'Ein Ollama-Server im Netzwerk; nur Modelle mit Tool-Unterstützung können das Haus steuern',
+            'Angaben der Quellen': 'Ein Ollama-Server im Netzwerk; nur Modelle mit Tool-Unterstützung können „Device control“ nutzen',
           },
           {
             Punkt: 'Freigegebene Entitäten',
-            'Angaben der Quellen': 'Für Ollama weniger als 25 empfohlen; Kontextfenster standardmäßig 8k in Home Assistant, 2k in Ollama',
+            'Angaben der Quellen': 'Nur Nötiges freigeben; Ollama-Kontextfenster standardmäßig 8192 Token, mindestens 2048',
           },
           {
             Punkt: 'Wake Word',
             'Angaben der Quellen':
-              'Voice Preview Edition: „Okay Nabu“, „Hey Jarvis“ oder „Hey Mycroft“ auf dem Gerät; openWakeWord ist für Wyoming aufgeführt',
+              'Voice Preview Edition: „Okay Nabu“, „Hey Jarvis“ oder „Hey Mycroft“ auf dem Gerät; openWakeWord läuft über Wyoming',
           },
         ],
         note:
@@ -751,7 +727,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             title: 'Sprachassistenten anlegen',
             whyItMatters:
-              'Wählen Sie unter Einstellungen, Sprachassistenten die Sprach-Engines und den Konversationsagenten: den eingebauten oder ein LLM wie Ollama.',
+              'Wählen Sie unter Einstellungen, Sprachassistenten die Sprach-Engines und den Konversationsagenten: den eingebauten oder ein LLM wie Ollama. Ist „Befehle bevorzugt lokal verarbeiten“ aktiv, versucht zuerst der eingebaute Agent jeden Befehl.',
           },
           {
             title: 'Mikrofon ergänzen',
@@ -769,9 +745,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Eingebaute und eigene Sätze.** Von der Community beigetragene Sätze verarbeiten Befehle wie das Einschalten eines Lichts; eigene Sätze fügen Sie unter custom_sentences hinzu und verarbeiten sie mit intent_script, oder Sie starten Automatisierungen per Sentence-Trigger.',
           '**Wyoming-Dienste.** Die Wyoming-Protocol-Integration verbindet Speech-to-Phrase, Whisper, Piper und openWakeWord und kann auf einen Dienst auf einem anderen Gerät im Netzwerk verweisen, was bei aufwendigen Engines wie Whisper hilft.',
-          '**LLM-Konversationsagenten.** Ollama und OpenAI können über die Assist-API antworten und bei aktivierter Steuerung auf die von Ihnen freigegebenen Entitäten zugreifen.',
+          '**LLM-Konversationsagenten.** Ollama- und OpenAI-Agenten verstehen freier formulierte Anfragen; mit dem Werkzeugset „Device control“ können sie die freigegebenen Entitäten abfragen und steuern.',
           '**Sprach-Hardware.** Neben der Voice Preview Edition nennt die Sprachseite ESPHome-ESP32-Satelliten (ein Eigenbau für 13 $), ein experimentelles Linux-Voice-Assistant für x64- oder ARM64-Systeme und einen analogen Telefonaufbau.',
           '**Feinabstimmung.** Optionen zur Feinabstimmung von Whisper und Piper sind auf der Seite der jeweiligen App dokumentiert.',
+'**Lokale Befehle zuerst.** Mit der bevorzugt lokalen Verarbeitung gehen nur die Befehle an den KI-Agenten, die der eingebaute Agent nicht versteht.',
+'**Sprachsteuerung der nächsten Generation (Vorschau).** Neu in 2026.12 unter Labs: Eine [Voice-Support](https://www.home-assistant.io/integrations/voice_support/)-App auf Ihrer Hardware prüft das Wake Word ein zweites Mal, der Signalton entfällt, und sie erkennt, wann Sie fertig gesprochen haben. Sie verifiziert „Okay Nabu“, „Hey Jarvis“ und „Hey Mycroft“; die Voice Preview Edition braucht Beta-Firmware. Home Assistant spricht unverschlüsselt per HTTP mit der App, daher gehört sie laut Dokumentation in ein vertrauenswürdiges Netz.',
+'**Sprach-Timer.** Seit 2026.12 erscheinen Timer von ESPHome-Sprachsatelliten in Home Assistant und lassen sich dort verlängern, pausieren oder abbrechen.',
         ],
         note: 'Laut Sprachseite lassen sich Skripte für LLMs freigeben und KI-Persönlichkeiten konfigurieren.',
       },
@@ -779,8 +758,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'Datenfluss und Datenschutz',
         content: [
-          '**Bei Home Assistant Cloud wird laut Dokumentation nur das Audio zur Spracherkennung und Sprachausgabe an Nabu Casa gesendet, während die Aktionen selbst weiter auf Ihrem eigenen Home Assistant laufen.** Ein Ollama-Agent spricht mit einem Server, den Sie selbst betreiben, und die Ollama-Seite enthält keine Datenschutzaussage. Die OpenAI-Integration ist ein Cloud-Dienst, der nur mit dem offiziellen OpenAI-Endpunkt funktioniert; die freigegebenen Entitäten sind das, was das Modell steuern oder abfragen kann.',
-          'Die Datenschutzerklärung von Home Assistant, zuletzt am 27. August 2026 aktualisiert, besagt, dass nichts an Analytics gesendet wird, solange Sie nicht zustimmen, und erwähnt keine Sprachdaten. Sie nennt Home Assistant Cloud einen eigenständigen kommerziellen Dienst, für den die Datenschutzerklärung des Anbieters gilt; PromptQuorum hat diese nicht geprüft.',
+          '**Bei Home Assistant Link wird laut Dokumentation nur das Audio zur Spracherkennung und Sprachausgabe in die Cloud gesendet, während die Aktionen weiter auf Ihrem eigenen Home Assistant laufen.** Ein Ollama-Agent spricht mit einem Server, den Sie selbst betreiben, und die Ollama-Seite enthält keine Datenschutzaussage. Die OpenAI-Integration ist ein Cloud-Dienst, der nur mit dem offiziellen OpenAI-Endpunkt funktioniert. Mit „Device control“ allein erreicht ein Modell nur die freigegebenen Entitäten; das separate Werkzeugset „Home Assistant“ für Administratoren erreicht alles und [handelt ohne Rückfrage](https://www.home-assistant.io/integrations/llm/).',
+          'Die [Datenschutzseite von Nabu Casa](https://www.nabucasa.com/privacy/) gibt an, dass die Sprachdienste auf Microsoft Azure beruhen, Nabu Casa die Anfragen nicht selbst weiterleitet und keinen Zugriff auf Audio und Text hat und der Datenschutz dafür letztlich von den Azure-Richtlinien abhängt. Laut der Datenschutzerklärung von Home Assistant wird nichts an Analytics gesendet, solange Sie nicht zustimmen; für kommerzielle Dienste wie Link gilt die Erklärung des Anbieters.',
         ],
         callouts: [
           {
@@ -790,13 +769,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+homeAssistantLink: {
+id: 'home-assistant-link',
+title: 'Home Assistant Link (früher Cloud): Preis und Zusatzfunktionen',
+content: [
+'**Home Assistant Link ist das optionale Abo von Nabu Casa für 7,50 € im Monat oder 75 € im Jahr inklusive Steuer, mit 31 Tagen Testzeit.** Assist setzt es nicht voraus.',
+],
+items: [
+'**Sprachverarbeitung.** Spracherkennung und Sprachausgabe für Assist, damit ein schwacher Rechner sie nicht selbst leisten muss.',
+'**Weitere Leistungen.** Fernzugriff, externe Backups, Sprachsteuerung per Alexa und Google Home sowie besseres Kamera- und Musik-Streaming, laut [Preisseite](https://www.nabucasa.com/pricing/).',
+'**Sicherheitshinweis.** Nabu Casa hat den [Link-Fernzugriff abgeschaltet](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/) für Versionen bis 2026.12.1; mit 2026.12.2 funktioniert er wieder.',
+],
+note: 'Der Name wechselte mit [Home Assistant 2026.12](https://www.home-assistant.io/blog/2026/12/02/release-202612/). Version 2026.11 und älter zeigen unter Umständen noch den Namen Cloud.',
+},
       whoShouldUse: {
         id: 'who-should-use',
         title: 'Für wen sich die App eignet',
         items: [
           '**Bestehende Home-Assistant-Nutzer**, die Sprachsteuerung ohne Audio-Upload in eine Cloud wünschen.',
           '**Bastler mit einem freien Server oder Raspberry Pi**, die Sprach-Engines je Sprache auswählen und abstimmen möchten.',
-          '**Wer bereits Ollama betreibt** und einen LLM-Agenten an den eigenen Hausentitäten ausprobieren will, trotz des experimentellen Status.',
+          '**Wer bereits Ollama betreibt** und einen LLM-Agenten an den eigenen Hausentitäten ausprobieren will, und in Kauf nehmen, dass kleinere Modelle mehr Fehler machen.',
         ],
       },
       whoShouldNotUse: {
@@ -806,7 +798,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Erkennungsqualität und Tempo.** Die obigen Zeiten stammen aus der Dokumentation; PromptQuorum hat nichts gemessen.',
           '**Zuverlässigkeit der LLMs.** Die Dokumentation warnt, dass kleinere Modelle bei aktivierter Steuerung mehr Fehler machen; wie oft, wurde hier nicht getestet.',
           '**Hardware-Dimensionierung.** Für Whisper oder Ollama-Modelle ist weder ein Mindest-RAM noch eine Mindest-CPU genannt, und kein Modell wird empfohlen.',
-          '**Umgang mit Cloud-Daten.** Die Datenschutzerklärung und die Aufbewahrungsfristen von Nabu Casa wurden nicht geprüft.',
+          '**Datenschutzaussagen.** Die Angaben von Nabu Casa und Microsoft Azure zu Sprachdaten wurden gelesen, nicht geprüft.',
         ],
       },
       vsAlternatives: {
@@ -844,7 +836,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             q: 'Brauche ich ein LLM, um Assist zu nutzen?',
             a:
-              'Nein. Die eingebaute Satzerkennung verarbeitet Gerätebefehle auch ohne; ein LLM-Agent ist optional, und die Ollama-Seite nennt dessen Steuerung von Home Assistant experimentell.',
+              'Nein. Die eingebaute Satzerkennung verarbeitet Gerätebefehle auch ohne; ein LLM-Agent ist optional und braucht ein Modell mit Tool-Unterstützung, um Geräte zu steuern.',
           },
           {
             q: 'Was kann Speech-to-Phrase nicht?',
@@ -854,30 +846,42 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             q: 'Funktioniert Ollama mit Sentence-Triggern?',
             a:
-              'Nein, laut Ollama-Seite funktioniert die Integration nicht mit Sentence-Triggern. Für kleine Modelle wird empfohlen, zwei Ollama-Integrationen mit demselben Modell anzulegen: eine ohne Steuerung für Gespräche und eine mit Steuerung für Befehle.',
+              'Ja. Home Assistant prüft zuerst Ihre Sentence-Trigger; passt einer, antwortet er, ohne den Ollama-Agenten einzubeziehen. Für kleine Modelle, die mit Werkzeugen schlecht plaudern, empfiehlt die Ollama-Seite einen zweiten Agenten mit demselben Modell ohne Werkzeuge.',
           },
           {
             q: 'Funktioniert Assist in meiner Sprache?',
             a:
-              'Die Sprachunterstützung wird für lokale Verarbeitung und für Home Assistant Cloud getrennt auf einer vierstufigen Skala von „Nicht unterstützt“ bis „Vollständig unterstützt“ bewertet; prüfen Sie zuerst die Tabelle für Ihre Sprache und Engine.',
+              'Die Sprachunterstützung wird für lokale Verarbeitung und für Home Assistant Link getrennt auf einer vierstufigen Skala von „Nicht unterstützt“ bis „Vollständig unterstützt“ bewertet; prüfen Sie zuerst die Tabelle für Ihre Sprache und Engine.',
           },
           {
             q: 'Kann ein Smartphone auf ein Wake Word hören?',
             a:
-              'Laut Sprachseite können Android-Telefone Wake-Word-Erkennung nutzen, Beispiele sind „Hey Jarvis“ und „Hey Nabu“; für das iPhone beschreibt sie die Funktion nicht.',
+              'Unter Android ja, als experimentelle Funktion: Die Erkennung läuft auf dem Telefon, Beispiele sind „Hey Jarvis“ und „Hey Nabu“, und sie kostet Akku. Fürs iPhone beschreibt die Dokumentation stattdessen, per iOS-Sprachsteuerung einen Assist-Kurzbefehl auszulösen.',
           },
           {
             q: 'Ist die OpenAI-Integration kostenlos?',
             a:
               'Nein. Die Dokumentation nennt sie einen kostenpflichtigen Dienst, der einen API-Schlüssel braucht, und rät dazu, die Kosten zu beobachten und Nutzungslimits zu setzen.',
           },
+{
+q: 'Was kostet Home Assistant Cloud (Home Assistant Link)?',
+a: 'Nabu Casa nennt 7,50 € im Monat oder 75 € im Jahr inklusive Steuer, nach 31 Tagen Testzeit. Home Assistant selbst und das lokale Assist sind kostenlos.',
+},
+{
+q: 'Welche Spracherkennung liefert die besten Ergebnisse?',
+a: 'Die Dokumentation veröffentlicht keine Genauigkeitsrangliste. Speech-to-Phrase eignet sich für schnelle Haussteuerung mit festem Befehlssatz, Whisper für freie Sprache auf starker Hardware, Link für Verarbeitung ohne zusätzliche Hardware. Die Qualität hängt von der Sprache ab.',
+},
+{
+q: 'Was ist die Sprachsteuerung der nächsten Generation?',
+a: 'Eine Vorschau in Home Assistant Labs seit 2026.12, die das Wake Word mit einem größeren Modell auf Ihrer Hardware gegenprüft und Wake Word und Befehl in einem Zug erlaubt.',
+},
         ],
       },
       verdict: {
         id: 'verdict',
         title: 'Fazit',
         content:
-          'Assist ist ein aktiv weiterentwickelter Weg, ein Home-Assistant-System um Sprachsteuerung zu ergänzen, mit dokumentierter vollständig lokaler Route sowie optionalen Cloud- und LLM-Routen. Dem stehen gegenüber: Es braucht eine Home-Assistant-Installation, die komplette lokale Pipeline setzt Home Assistant OS voraus, Whisper ist laut Dokumentation auf kleinen Boards langsamer, und die LLM-Steuerung ist experimentell. Es eignet sich für bestehende Home-Assistant-Nutzer, die Sprache im Haus halten und bereit sind, sie abzustimmen; wer einen eigenständigen Sprachassistenten sucht, sollte sich die Alternativen oben ansehen.',
+          'Assist ist ein aktiv weiterentwickelter Weg, ein Home-Assistant-System um Sprachsteuerung zu ergänzen, mit dokumentierter vollständig lokaler Route sowie optionalen Cloud- und LLM-Routen. Dem stehen gegenüber: Es braucht eine Home-Assistant-Installation, die komplette lokale Pipeline setzt Home Assistant OS voraus, Whisper ist laut Dokumentation auf kleinen Boards langsamer, und die LLM-Steuerung hängt von einem Modell ab, das gut mit Werkzeugen umgeht. Es eignet sich für bestehende Home-Assistant-Nutzer, die Sprache im Haus halten und bereit sind, sie abzustimmen; wer einen eigenständigen Sprachassistenten sucht, sollte sich die Alternativen oben ansehen.',
       },
       sources: {
         id: 'sources',
@@ -885,15 +889,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Assist-Sprachsteuerung](https://www.home-assistant.io/voice_control/) — Überblick, unterstützte Geräte und Sprachen.',
           '[Anleitung für den lokalen Sprachassistenten](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/) — Speech-to-Phrase, Whisper, Piper und Zeitangaben.',
-          '[Sprach-Einrichtung mit Home Assistant Cloud](https://www.home-assistant.io/voice_control/voice_remote_cloud_assistant/) — was an die Cloud gesendet wird.',
+          '[Sprach-Einrichtung mit Home Assistant Link](https://www.home-assistant.io/voice_control/voice_remote_cloud_assistant/) — was an die Cloud gesendet wird.',
           '[Ollama-Integration](https://www.home-assistant.io/integrations/ollama/) — Voraussetzungen, Tool-Unterstützung und Einschränkungen.',
           '[OpenAI-Conversation-Integration](https://www.home-assistant.io/integrations/openai_conversation/) — Cloud-Dienst und kostenpflichtige API.',
           '[Wyoming-Protocol-Integration](https://www.home-assistant.io/integrations/wyoming/) — unterstützte Sprachdienste und Einrichtung.',
           '[Voice Preview Edition](https://www.home-assistant.io/voice-pe/) — Preis, Wake Words und lokale Verarbeitung.',
           '[Installation](https://www.home-assistant.io/installation/) — Home Assistant OS und Container.',
-          '[Preise von Nabu Casa](https://www.nabucasa.com/pricing/) — Preis und Testzeitraum von Home Assistant Cloud.',
+          '[Preise von Nabu Casa](https://www.nabucasa.com/pricing/) — Preis, Leistungen und Testzeitraum von Home Assistant Link.',
           '[Datenschutzerklärung von Home Assistant](https://www.home-assistant.io/privacy/) — Analytics und Geltungsbereich der Cloud.',
-          '[Home Assistant Core 2026.10.3](https://github.com/home-assistant/core/releases/tag/2026.10.3) — Veröffentlichungsdatum und Lizenz.',
+          '[Home Assistant Core 2026.12.2](https://github.com/home-assistant/core/releases/tag/2026.12.2) — Veröffentlichungsdatum und Lizenz.',
+'[Versionshinweise Home Assistant 2026.12](https://www.home-assistant.io/blog/2026/12/02/release-202612/) — Umbenennung in Link, neue Sprachsteuerung, Sprach-Timer.',
+'[Voice-Support-Integration](https://www.home-assistant.io/integrations/voice_support/) — Vorschau der neuen Sprachsteuerung.',
+'[LLM-Integration](https://www.home-assistant.io/integrations/llm/) — Werkzeugsets für Konversationsagenten.',
+'[Kritisches Sicherheitsupdate 2026.12.2](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/) — betroffene Versionen und Fernzugriff.',
+'[Datenschutz bei Nabu Casa](https://www.nabucasa.com/privacy/) — Umgang mit Sprachdaten.',
         ],
       },
       relatedReading: {
@@ -905,6 +914,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Ollama-Rezension](/de/power-local-llm/ollama-review) — der lokale LLM-Server, mit dem sich die Ollama-Integration verbindet.',
           '[Sprach- und Audio-Werkzeuge im Vergleich](/de/power-local-llm/local-llm-voice-audio-compared) — der Kategorievergleich, zu dem diese Rezension gehört.',
           '[Verzeichnis lokaler LLM-Software](/de/directory) — der vollständige Katalog lokaler KI-Werkzeuge.',
+'[Home Generative Agent im Test](/de/power-local-llm/home-generative-agent-review) — ein KI-Agent als Ergänzung für Home Assistant.',
+'[OpenVoiceOS im Test](/de/power-local-llm/openvoiceos-review) — eine eigenständige Open-Source-Sprachplattform.',
         ],
       },
     },
@@ -913,8 +924,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-24',
-    dateModified: '2026-10-24',
-    next_refresh_due: '2027-04-24',
+    dateModified: '2026-12-18',
+    next_refresh_due: '2027-06-18',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/home-assistant-assist-review-hero-es.webp',
     title: 'Reseña de Home Assistant Assist: control por voz local y agentes LLM',
@@ -948,19 +959,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Voice Preview Edition',
     ],
     leadAnswerBlock:
-      '**Assist (parte de Home Assistant Core 2026.10.3, publicado el 23 de octubre de 2026) es el asistente de voz de la plataforma de hogar inteligente Home Assistant y puede funcionar por completo en tu propio hardware.** No es una app independiente: la canalización local completa necesita Home Assistant OS, y un agente LLM es un complemento opcional y en parte experimental. Todo lo que aparece aquí procede de la documentación del proyecto, no de pruebas.',
+      '**Assist, el asistente de voz integrado en Home Assistant (versión 2026.12.2, del 10 de diciembre de 2026), puede funcionar por completo en tu propio hardware.** La canalización local completa necesita Home Assistant OS y el agente de IA es opcional. Esta reseña se basa en la documentación, no en pruebas.',
     quickAnswerTop: {
       es: {
         question: '¿Puede Assist funcionar totalmente sin conexión?',
         answer:
-          'Según la documentación, sí: el reconocimiento de voz, la salida de voz y la detección de la palabra de activación pueden ejecutarse en tu propio hardware, y la guía local dice «Your spoken commands never leave your home.». Home Assistant Cloud y los LLM en la nube son alternativas opcionales.',
+          'Según la documentación, sí: el reconocimiento de voz, la voz de salida y la detección de la palabra de activación pueden ejecutarse en tu propio hardware, y la guía local dice: "Your spoken commands never leave your home." Home Assistant Link (antes Home Assistant Cloud) y los LLM en la nube son alternativas opcionales.',
         bullets: [
           'Las frases integradas controlan dispositivos y zonas sin ningún LLM.',
           'Speech-to-Phrase es el reconocimiento local rápido pero limitado; Whisper es el abierto.',
           'El protocolo Wyoming conecta reconocimiento, voces y motores de palabra de activación, también en otra máquina.',
           'Ollama y OpenAI pueden actuar como agentes de conversación encima de todo esto.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -992,6 +1003,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         label: 'Flujo de datos y privacidad',
         anchor: 'privacy',
       },
+{
+label: 'Home Assistant Link (Cloud)',
+anchor: 'home-assistant-link',
+},
       {
         label: 'Para quién es',
         anchor: 'who-should-use',
@@ -1039,17 +1054,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Mantenimiento: el repositorio recibió su último push el 24 de octubre de 2026, así que no se aplica ninguna advertencia de proyecto abandonado.',
-          'Licencia: código abierto Apache-2.0, gratis de ejecutar; solo Home Assistant Cloud y algún hardware de voz cuestan dinero.',
+          'Mantenimiento: la versión 2026.12.2 salió el 10 de diciembre de 2026 y el repositorio recibió cambios el 18 de diciembre de 2026, así que no procede ningún aviso de proyecto abandonado.',
+          'Licencia: código abierto Apache-2.0, gratis de ejecutar; solo Home Assistant Link y algún hardware de voz cuestan dinero.',
           'Historia: Assist se introdujo en Home Assistant 2023.2; la integración con Ollama llegó con 2024.4.',
           'Alcance: una capa de voz dentro de una plataforma mayor, así que necesitas (o ya tienes) un servidor Home Assistant.',
-          'El control de la casa mediante LLM es experimental y solo funciona con modelos compatibles con herramientas.',
+          'El control del hogar con un LLM usa el conjunto de herramientas "Device control" y solo funciona con modelos que admiten herramientas.',
+'Home Assistant Cloud ahora se llama Home Assistant Link: el mismo servicio con otro nombre, según las notas de la versión 2026.12.',
+'Seguridad: actualiza a 2026.12.2 o posterior, que corrige vulnerabilidades críticas anunciadas por el proyecto el 11 de diciembre de 2026.',
         ],
         callouts: [
           {
             type: 'note',
             text:
-              'Esta reseña se basa en la documentación de Home Assistant, la página de versiones de GitHub y las páginas de Nabu Casa, consultadas el 24 de octubre de 2026. PromptQuorum no ha instalado ni cronometrado la canalización, por lo que no se evalúan la calidad del reconocimiento, la latencia ni la fiabilidad de los LLM.',
+              'Esta reseña se basa en la documentación y las notas de versión de Home Assistant, la página de lanzamientos de GitHub y las páginas de Nabu Casa, consultadas el 18 de diciembre de 2026. PromptQuorum no ha instalado ni cronometrado la canalización, por lo que no se valoran la calidad del reconocimiento, la latencia ni la fiabilidad del LLM.',
           },
         ],
       },
@@ -1089,9 +1106,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
               '[Voice Preview Edition](https://www.home-assistant.io/voice-pe/): 69 $ sin impuestos o 59 € con impuestos (PVP recomendado)',
           },
           {
-            'Opción': 'Home Assistant Cloud',
-            'Cómo conseguirlo': '[Nabu Casa](https://www.nabucasa.com/pricing/): 7,50 €/mes o 75 €/año sin impuestos; 31 días de prueba',
-          },
+'Opción': 'Home Assistant Link',
+'Cómo conseguirlo': '[Nabu Casa](https://www.nabucasa.com/pricing/): 7,50 €/mes o 75 €/año con impuestos; 31 días de prueba',
+},
           {
             'Opción': 'Sitio web',
             'Cómo conseguirlo': '[home-assistant.io/voice_control](https://www.home-assistant.io/voice_control/)',
@@ -1106,7 +1123,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         note:
-          'Versión revisada: Home Assistant Core 2026.10.3, publicada el 23 de octubre de 2026 según GitHub. Los precios son los que figuran en las páginas de Voice Preview Edition y de Nabu Casa el 24 de octubre de 2026; la página de Nabu Casa ofrece otras monedas que no se comprobaron.',
+          'Versión analizada: Home Assistant Core 2026.12.2, publicada el 10 de diciembre de 2026 según GitHub; último envío de código el 18 de diciembre de 2026. Corrige [vulnerabilidades críticas](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/), así que actualiza. Precios publicados a 18 de diciembre de 2026; la página de Nabu Casa ofrece otras divisas.',
       },
       requirements: {
         id: 'requirements',
@@ -1132,16 +1149,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Elemento: 'Agente LLM',
-            'Qué dicen las fuentes': 'Un servidor Ollama accesible por red; solo los modelos compatibles con herramientas pueden controlar la casa',
+            'Qué dicen las fuentes': 'Un servidor Ollama en la red; solo los modelos que admiten herramientas usan "Device control"',
           },
           {
             Elemento: 'Entidades expuestas',
-            'Qué dicen las fuentes': 'Se recomiendan menos de 25 para Ollama; ventana de contexto de 8k por defecto en Home Assistant, 2k en Ollama',
+            'Qué dicen las fuentes': 'Expón solo lo necesario; la ventana de contexto de Ollama es de 8192 tokens por defecto, mínimo 2048',
           },
           {
             Elemento: 'Palabra de activación',
             'Qué dicen las fuentes':
-              'Voice Preview Edition: «Okay Nabu», «Hey Jarvis» o «Hey Mycroft» en el dispositivo; openWakeWord figura para Wyoming',
+              'Voice Preview Edition: "Okay Nabu", "Hey Jarvis" o "Hey Mycroft" en el dispositivo; openWakeWord funciona por Wyoming',
           },
         ],
         note:
@@ -1166,7 +1183,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             title: 'Crea un asistente de voz',
             whyItMatters:
-              'En Ajustes, Asistentes de voz, elige los motores de voz y el agente de conversación: el integrado o un LLM como Ollama.',
+              'En Ajustes, Asistentes de voz, elige los motores de voz y el agente de conversación: el integrado o un LLM como Ollama. Con la preferencia por procesar las órdenes localmente activada, el agente integrado prueba primero cada orden.',
           },
           {
             title: 'Añade un micrófono',
@@ -1184,9 +1201,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Frases integradas y personalizadas.** Frases aportadas por la comunidad gestionan órdenes como encender una luz; puedes añadir las tuyas en custom_sentences y tratarlas con intent_script, o iniciar automatizaciones con disparadores de frase (sentence triggers).',
           '**Servicios Wyoming.** La integración Wyoming Protocol conecta Speech-to-Phrase, Whisper, Piper y openWakeWord, y puede apuntar a un servicio en otro dispositivo de tu red, lo que ayuda con motores pesados como Whisper.',
-          '**Agentes de conversación LLM.** Ollama y OpenAI pueden responder a través de la API de Assist y, con el control activado, actuar sobre las entidades que expongas.',
+          '**Agentes de conversación LLM.** Los agentes de Ollama y OpenAI entienden peticiones formuladas con más libertad; con el conjunto "Device control" pueden consultar y controlar las entidades que expongas.',
           '**Hardware de voz.** Además de la Voice Preview Edition, la página de voz menciona satélites ESPHome ESP32 (un montaje de 13 $), un Linux-Voice-Assistant experimental para sistemas x64 o ARM64 y un montaje con teléfono analógico.',
           '**Ajustes.** Las opciones de ajuste fino de Whisper y Piper están documentadas en la página de cada app.',
+'**Primero las órdenes locales.** Con el procesamiento local preferente, solo llegan al agente de IA las órdenes que el agente integrado no entiende.',
+'**Voz de nueva generación (vista previa).** Novedad de 2026.12 en Labs: una app [Voice support](https://www.home-assistant.io/integrations/voice_support/) en tu hardware vuelve a comprobar la palabra de activación, elimina el sonido de aviso y detecta cuándo terminas de hablar. Verifica "Okay Nabu", "Hey Jarvis" y "Hey Mycroft"; la Voice Preview Edition necesita firmware beta. Home Assistant se comunica con la app por HTTP sin cifrar, así que la documentación pide mantenerla en una red de confianza.',
+'**Temporizadores por voz.** Desde 2026.12, los temporizadores de los satélites de voz ESPHome aparecen en Home Assistant, donde puedes ampliarlos, pausarlos o cancelarlos.',
         ],
         note: 'Según la página de voz, se pueden exponer scripts a los LLM y configurar personalidades de IA.',
       },
@@ -1194,8 +1214,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'Flujo de datos y privacidad',
         content: [
-          '**Con Home Assistant Cloud, solo el audio se envía a Nabu Casa para el reconocimiento y la síntesis de voz, mientras que las acciones se siguen ejecutando en tu propio Home Assistant, según la documentación.** Un agente Ollama habla con un servidor que alojas tú, y la página de Ollama no añade ninguna declaración de privacidad. La integración de OpenAI es un servicio en la nube que solo funciona con el punto de acceso oficial de OpenAI; las entidades que expones son las que el modelo puede controlar o consultar.',
-          'La política de privacidad de Home Assistant, actualizada el 27 de agosto de 2026, afirma que no se envía nada a Analytics salvo que lo aceptes, y no menciona datos de voz. Indica que Home Assistant Cloud es un servicio comercial independiente sujeto a la política de privacidad de su proveedor, que PromptQuorum no revisó.',
+          '**Con Home Assistant Link solo se envía el audio a la nube para la transcripción y la síntesis de voz, mientras que las acciones siguen ejecutándose en tu propio Home Assistant, según la documentación.** Un agente de Ollama habla con un servidor que alojas tú, y la página de Ollama no añade ninguna declaración de privacidad. La integración de OpenAI es un servicio en la nube que solo funciona con el endpoint oficial de OpenAI. Solo con "Device control", el modelo llega únicamente a las entidades expuestas; el conjunto aparte "Home Assistant", para administradores, llega a todo y [actúa sin preguntar](https://www.home-assistant.io/integrations/llm/).',
+          'La [página de privacidad de Nabu Casa](https://www.nabucasa.com/privacy/) indica que sus servicios de voz se apoyan en Microsoft Azure, que Nabu Casa no actúa de intermediario ni tiene acceso a tu audio y texto, y que la privacidad de esos servicios depende en último término de las políticas de Azure. La política de privacidad de Home Assistant señala que no se envía nada a Analytics si no lo autorizas, y que los servicios comerciales como Link se rigen por la política del proveedor.',
         ],
         callouts: [
           {
@@ -1205,13 +1225,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+homeAssistantLink: {
+id: 'home-assistant-link',
+title: 'Home Assistant Link, antes Cloud: precio y qué añade',
+content: [
+'**Home Assistant Link es la suscripción opcional de Nabu Casa, a 7,50 € al mes o 75 € al año con impuestos, con 31 días de prueba.** Assist no la necesita.',
+],
+items: [
+'**Procesamiento de voz.** Transcripción y síntesis para Assist, para que un equipo modesto no tenga que ejecutarlas.',
+'**Otras ventajas.** Acceso remoto, copias de seguridad externas, control por voz con Alexa y Google Home y mejor transmisión de cámaras y música, según la [página de precios](https://www.nabucasa.com/pricing/).',
+'**Nota de seguridad.** Nabu Casa [desactivó el acceso remoto de Link](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/) en las versiones 2026.12.1 y anteriores; vuelve a funcionar con 2026.12.2.',
+],
+note: 'El nombre cambió con [Home Assistant 2026.12](https://www.home-assistant.io/blog/2026/12/02/release-202612/). La versión 2026.11 y anteriores pueden seguir mostrando el nombre Cloud.',
+},
       whoShouldUse: {
         id: 'who-should-use',
         title: 'Para quién es',
         items: [
           '**Usuarios actuales de Home Assistant** que quieren control por voz sin enviar audio a un servicio en la nube.',
           '**Aficionados con un servidor o una Raspberry Pi libres** que aceptan elegir y ajustar los motores de voz idioma por idioma.',
-          '**Quienes ya usan Ollama** y quieren probar un agente LLM sobre las entidades de su casa, aceptando su estado experimental.',
+          '**Quienes ya usan Ollama** y quieren probar un agente LLM sobre las entidades de su casa, aceptando que los modelos pequeños se equivocan más.',
         ],
       },
       whoShouldNotUse: {
@@ -1221,7 +1254,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Calidad y velocidad de reconocimiento.** Los tiempos anteriores son los de la documentación; PromptQuorum no midió nada.',
           '**Fiabilidad de los LLM.** La documentación advierte de que los modelos pequeños cometen más errores con el control activado; con qué frecuencia no se ha probado aquí.',
           '**Dimensionamiento del hardware.** No se indica RAM ni CPU mínimas para Whisper ni para los modelos de Ollama, y no se recomienda ningún modelo.',
-          '**Tratamiento de datos en la nube.** La política de privacidad y los plazos de conservación de Nabu Casa no se revisaron.',
+          '**Declaraciones de privacidad.** Lo que dicen Nabu Casa y Microsoft Azure sobre los datos de voz se ha leído, no auditado.',
         ],
       },
       vsAlternatives: {
@@ -1259,7 +1292,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             q: '¿Necesito un LLM para usar Assist?',
             a:
-              'No. El reconocimiento de frases integrado gestiona las órdenes de dispositivos sin él; un agente LLM es opcional, y la página de Ollama califica de experimental su control de Home Assistant.',
+              'No. El reconocimiento de frases integrado gestiona las órdenes de dispositivos sin él; el agente LLM es opcional y necesita un modelo que admita herramientas para controlar dispositivos.',
           },
           {
             q: '¿Qué no puede hacer Speech-to-Phrase?',
@@ -1269,30 +1302,42 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             q: '¿Funciona Ollama con los disparadores de frase?',
             a:
-              'No, la página de Ollama indica que la integración no funciona con disparadores de frase. Para modelos pequeños sugiere dos integraciones de Ollama con el mismo modelo: una sin control para conversar y otra con control para órdenes.',
+              'Sí. Home Assistant comprueba primero tus activadores por frase, y si uno coincide responde sin intervenir el agente de Ollama. Para modelos pequeños que conversan peor con herramientas, la página de Ollama sugiere un segundo agente con el mismo modelo y sin herramientas.',
           },
           {
             q: '¿Funcionará Assist en mi idioma?',
             a:
-              'La compatibilidad de idiomas se califica por separado para el procesamiento local y para Home Assistant Cloud, en una escala de cuatro niveles desde «No compatible» hasta «Totalmente compatible»; consulta primero la tabla para tu idioma y motor.',
+              'La compatibilidad de idiomas se califica por separado para el procesamiento local y para Home Assistant Link, en una escala de cuatro niveles desde «No compatible» hasta «Totalmente compatible»; consulta primero la tabla para tu idioma y motor.',
           },
           {
             q: '¿Puede un teléfono escuchar una palabra de activación?',
             a:
-              'La página de voz dice que los teléfonos Android pueden usar la detección de palabra de activación, con «Hey Jarvis» y «Hey Nabu» como ejemplos, y no describe la función para iPhone.',
+              'En Android sí, como función experimental: la detección se hace en el teléfono, con "Hey Jarvis" o "Hey Nabu" como ejemplos, y gasta batería. Para iPhone, la documentación describe lanzar un atajo de Assist con Control por voz de iOS.',
           },
           {
             q: '¿Es gratuita la integración de OpenAI?',
             a:
               'No. La documentación la describe como un servicio de pago que requiere una clave de API y aconseja vigilar los costes y fijar límites de uso.',
           },
+{
+q: '¿Cuánto cuesta Home Assistant Cloud (Home Assistant Link)?',
+a: 'Nabu Casa indica 7,50 € al mes o 75 € al año con impuestos, tras 31 días de prueba. Home Assistant y Assist en local son gratuitos.',
+},
+{
+q: '¿Qué opción de transcripción reconoce mejor la voz?',
+a: 'La documentación no publica una clasificación de precisión. Ofrece Speech-to-Phrase para control rápido con un conjunto fijo de órdenes, Whisper para habla libre en hardware potente y Link para procesar sin hardware adicional. La calidad depende de tu idioma.',
+},
+{
+q: '¿Qué es la voz de nueva generación?',
+a: 'Una vista previa en Home Assistant Labs desde 2026.12 que verifica la palabra de activación con un modelo mayor en tu hardware y permite decir la palabra y la orden seguidas.',
+},
         ],
       },
       verdict: {
         id: 'verdict',
         title: 'Veredicto',
         content:
-          'Assist es una forma de desarrollo activo de añadir control por voz a un sistema Home Assistant, con una ruta totalmente local documentada y rutas opcionales en la nube y con LLM. A cambio, necesita una instalación de Home Assistant, la canalización local completa requiere Home Assistant OS, Whisper es más lento en placas pequeñas según la documentación y el control con LLM es experimental. Encaja con usuarios de Home Assistant que quieren que la voz se quede en casa y están dispuestos a ajustarla; quien busque un asistente de voz independiente debería mirar las alternativas de arriba.',
+          'Assist es una vía en desarrollo activo para añadir control por voz a un sistema Home Assistant, con una ruta sin conexión descrita en la documentación más rutas opcionales en la nube y con LLM. En contra: exige una instalación de Home Assistant, la canalización local completa necesita Home Assistant OS, Whisper es más lento en placas pequeñas según la documentación y el control con LLM depende de un modelo que maneje bien las herramientas. Encaja con usuarios de Home Assistant que quieren que la voz se quede en casa y están dispuestos a ajustarla; quien busque un asistente de voz independiente debería mirar las alternativas anteriores.',
       },
       sources: {
         id: 'sources',
@@ -1300,15 +1345,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Control por voz de Assist](https://www.home-assistant.io/voice_control/) — visión general, dispositivos e idiomas compatibles.',
           '[Guía del asistente de voz local](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/) — Speech-to-Phrase, Whisper, Piper y tiempos.',
-          '[Configuración de voz con Home Assistant Cloud](https://www.home-assistant.io/voice_control/voice_remote_cloud_assistant/) — qué se envía a la nube.',
+          '[Configuración de voz con Home Assistant Link](https://www.home-assistant.io/voice_control/voice_remote_cloud_assistant/) — qué se envía a la nube.',
           '[Integración de Ollama](https://www.home-assistant.io/integrations/ollama/) — requisitos, compatibilidad con herramientas y limitaciones.',
           '[Integración OpenAI Conversation](https://www.home-assistant.io/integrations/openai_conversation/) — servicio en la nube y API de pago.',
           '[Integración Wyoming Protocol](https://www.home-assistant.io/integrations/wyoming/) — servicios de voz compatibles y configuración.',
           '[Voice Preview Edition](https://www.home-assistant.io/voice-pe/) — precio, palabras de activación y procesamiento local.',
           '[Instalación](https://www.home-assistant.io/installation/) — Home Assistant OS y contenedor.',
-          '[Precios de Nabu Casa](https://www.nabucasa.com/pricing/) — precio y prueba de Home Assistant Cloud.',
+          '[Precios de Nabu Casa](https://www.nabucasa.com/pricing/) — precio, ventajas y prueba de Home Assistant Link.',
           '[Política de privacidad de Home Assistant](https://www.home-assistant.io/privacy/) — analítica y alcance de la nube.',
-          '[Home Assistant Core 2026.10.3](https://github.com/home-assistant/core/releases/tag/2026.10.3) — fecha de publicación y licencia.',
+          '[Home Assistant Core 2026.12.2](https://github.com/home-assistant/core/releases/tag/2026.12.2) — fecha de lanzamiento y licencia.',
+'[Notas de la versión Home Assistant 2026.12](https://www.home-assistant.io/blog/2026/12/02/release-202612/) — cambio a Link, nueva voz y temporizadores.',
+'[Integración Voice support](https://www.home-assistant.io/integrations/voice_support/) — vista previa de la voz de nueva generación.',
+'[Integración LLM](https://www.home-assistant.io/integrations/llm/) — conjuntos de herramientas para agentes.',
+'[Actualización crítica de seguridad 2026.12.2](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/) — versiones afectadas y acceso remoto.',
+'[Privacidad de Nabu Casa](https://www.nabucasa.com/privacy/) — tratamiento de los datos de voz.',
         ],
       },
       relatedReading: {
@@ -1320,6 +1370,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Reseña de Ollama](/es/power-local-llm/ollama-review) — el servidor LLM local al que se conecta la integración de Ollama.',
           '[Herramientas de voz y audio comparadas](/es/power-local-llm/local-llm-voice-audio-compared) — la comparativa de categoría a la que pertenece esta reseña.',
           '[Directorio de software LLM local](/es/directory) — el catálogo completo de herramientas de IA local.',
+'[Reseña de Home Generative Agent](/es/power-local-llm/home-generative-agent-review) — un agente de IA que se añade a Home Assistant.',
+'[Reseña de OpenVoiceOS](/es/power-local-llm/openvoiceos-review) — una plataforma de voz independiente y de código abierto.',
         ],
       },
     },
@@ -1328,8 +1380,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-24',
-    dateModified: '2026-10-24',
-    next_refresh_due: '2027-04-24',
+    dateModified: '2026-12-18',
+    next_refresh_due: '2027-06-18',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/home-assistant-assist-review-hero-fr.webp',
     title: 'Avis Home Assistant Assist : commande vocale locale et agents LLM',
@@ -1337,7 +1389,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'Assist est l’assistant vocal intégré à [Home Assistant](https://www.home-assistant.io/voice_control/), le logiciel domotique open source. Il peut fonctionner entièrement sur votre propre matériel : Whisper ou Speech-to-Phrase assurent la reconnaissance vocale et Piper la synthèse, reliés par le protocole Wyoming. Il peut aussi transmettre les demandes à un LLM, par exemple servi par Ollama. Cet avis ne couvre que ce pipeline vocal et LLM, pas Home Assistant dans son ensemble, et s’appuie sur la documentation du projet plutôt que sur des tests pratiques.',
     metaDescription:
-      'Avis Home Assistant Assist : l’assistant vocal intégré tourne en local avec Whisper et Piper et gère les agents LLM Ollama. Basé sur la documentation.',
+      'Avis Home Assistant Assist : commande vocale locale avec Whisper et Piper, agents Ollama et prix de Home Assistant Cloud, devenu Link. Sans test.',
     twitterDescription:
       'Avis Home Assistant Assist : commande vocale locale avec Whisper, Piper et Wyoming, plus agents LLM Ollama. Ce que la documentation confirme et ce qu’elle laisse ouvert.',
     audience:
@@ -1354,6 +1406,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'commande vocale hors ligne maison connectée',
       'home assistant voice preview edition',
       'assistant vocal llm home assistant',
+'home assistant cloud prix',
     ],
     current_models_mentioned: ['Whisper', 'Piper', 'Ollama'],
     current_hardware_mentioned: [
@@ -1363,19 +1416,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Voice Preview Edition',
     ],
     leadAnswerBlock:
-      '**Assist (intégré à Home Assistant Core 2026.10.3, publié le 23 octobre 2026) est l’assistant vocal de la plateforme domotique Home Assistant, et il peut fonctionner entièrement sur votre propre matériel.** Ce n’est pas une application autonome : le pipeline local complet exige Home Assistant OS, et un agent LLM est un module complémentaire facultatif, en partie expérimental. Chaque affirmation ici provient de la documentation du projet, pas de tests.',
+      '**Assist, l’assistant vocal intégré à Home Assistant (version 2026.12.2 du 10 décembre 2026), peut fonctionner entièrement sur votre propre matériel.** Le pipeline local complet exige Home Assistant OS et l’agent d’IA est facultatif. Cet avis repose sur la documentation, pas sur des tests.',
     quickAnswerTop: {
       fr: {
         question: 'Assist peut-il fonctionner entièrement hors ligne ?',
         answer:
-          'Selon la documentation, oui : la reconnaissance vocale, la synthèse vocale et la détection du mot d’activation peuvent toutes tourner sur votre propre matériel, et le guide local indique « Your spoken commands never leave your home. » Home Assistant Cloud et les LLM cloud sont des alternatives facultatives.',
+          'Selon la documentation, oui : la reconnaissance vocale, la synthèse vocale et la détection du mot d’activation peuvent s’exécuter sur votre matériel, et le guide local indique : « Your spoken commands never leave your home. » Home Assistant Link (ex-Home Assistant Cloud) et les LLM cloud sont des alternatives facultatives.',
         bullets: [
           'Les phrases intégrées commandent appareils et pièces sans aucun LLM.',
           'Speech-to-Phrase est la reconnaissance locale rapide mais limitée ; Whisper est l’option ouverte.',
           'Le protocole Wyoming relie reconnaissance, voix et moteurs de mot d’activation, y compris sur une autre machine.',
           'Ollama et OpenAI peuvent servir d’agents conversationnels par-dessus.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1407,6 +1460,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         label: 'Flux de données et confidentialité',
         anchor: 'privacy',
       },
+{
+label: 'Home Assistant Link (Cloud)',
+anchor: 'home-assistant-link',
+},
       {
         label: 'À qui elle s’adresse',
         anchor: 'who-should-use',
@@ -1454,17 +1511,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Maintenance : le dépôt a reçu son dernier push le 24 octobre 2026, donc aucun avertissement de projet délaissé ne s’applique.',
-          'Licence : open source Apache-2.0, gratuit à exécuter ; seuls Home Assistant Cloud et certains appareils vocaux sont payants.',
+          'Maintenance : la version 2026.12.2 est sortie le 10 décembre 2026 et le dépôt a reçu des envois le 18 décembre 2026 ; aucun avertissement de projet abandonné ne s’impose.',
+          'Licence : open source Apache-2.0, gratuit à exécuter ; seuls Home Assistant Link et certains appareils vocaux sont payants.',
           'Historique : Assist est apparu avec Home Assistant 2023.2 ; l’intégration Ollama a suivi avec 2024.4.',
           'Périmètre : une couche vocale dans une plateforme plus vaste, donc vous exploitez (ou exploitez déjà) un serveur Home Assistant.',
-          'Le pilotage de la maison par LLM est expérimental et ne fonctionne qu’avec des modèles compatibles avec les outils.',
+          'Le pilotage de la maison par un LLM passe par le jeu d’outils « Device control » et ne fonctionne qu’avec des modèles gérant les outils.',
+'Home Assistant Cloud s’appelle désormais Home Assistant Link : même service, nouveau nom, selon les notes de la version 2026.12.',
+'Sécurité : passez à la version 2026.12.2 ou ultérieure, qui corrige des vulnérabilités critiques annoncées par le projet le 11 décembre 2026.',
         ],
         callouts: [
           {
             type: 'note',
             text:
-              'Cet avis repose sur la documentation de Home Assistant, la page de version GitHub et les pages de Nabu Casa, consultées le 24 octobre 2026. PromptQuorum n’a ni installé ni chronométré le pipeline ; la qualité de reconnaissance, la latence et la fiabilité des LLM ne sont donc pas évaluées.',
+              'Cet avis s’appuie sur la documentation et les notes de version de Home Assistant, la page des versions GitHub et les pages de Nabu Casa, consultées le 18 décembre 2026. PromptQuorum n’a ni installé ni chronométré le pipeline : la qualité de reconnaissance, la latence et la fiabilité du LLM ne sont donc pas évaluées.',
           },
         ],
       },
@@ -1503,9 +1562,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
               '[Voice Preview Edition](https://www.home-assistant.io/voice-pe/) : 69 $ hors taxes ou 59 € TTC (prix conseillé)',
           },
           {
-            Option: 'Home Assistant Cloud',
-            'Comment l’obtenir': '[Nabu Casa](https://www.nabucasa.com/pricing/) : 7,50 €/mois ou 75 €/an hors taxes ; essai de 31 jours',
-          },
+Option: 'Home Assistant Link',
+'Comment l’obtenir': '[Nabu Casa](https://www.nabucasa.com/pricing/) : 7,50 €/mois ou 75 €/an TTC ; essai de 31 jours',
+},
           {
             Option: 'Site web',
             'Comment l’obtenir': '[home-assistant.io/voice_control](https://www.home-assistant.io/voice_control/)',
@@ -1520,7 +1579,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         note:
-          'Version examinée : Home Assistant Core 2026.10.3, publiée le 23 octobre 2026 selon GitHub. Les prix sont ceux affichés sur les pages Voice Preview Edition et Nabu Casa le 24 octobre 2026 ; la page Nabu Casa propose d’autres devises qui n’ont pas été vérifiées.',
+          'Version examinée : Home Assistant Core 2026.12.2, publiée le 10 décembre 2026 selon GitHub ; dernier envoi de code le 18 décembre 2026. Elle corrige des [vulnérabilités critiques](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/), mettez donc à jour. Prix affichés au 18 décembre 2026 ; la page de Nabu Casa propose d’autres devises.',
       },
       requirements: {
         id: 'requirements',
@@ -1547,17 +1606,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'Élément': 'Agent LLM',
             'Ce que disent les sources':
-              'Un serveur Ollama accessible sur le réseau ; seuls les modèles compatibles avec les outils peuvent piloter la maison',
+              'Un serveur Ollama sur le réseau ; seuls les modèles gérant les outils utilisent « Device control »',
           },
           {
             'Élément': 'Entités exposées',
             'Ce que disent les sources':
-              'Moins de 25 recommandées pour Ollama ; fenêtre de contexte par défaut de 8k dans Home Assistant, 2k dans Ollama',
+              'N’exposez que le nécessaire ; contexte Ollama de 8192 jetons par défaut, minimum 2048',
           },
           {
             'Élément': 'Mot d’activation',
             'Ce que disent les sources':
-              'Voice Preview Edition : « Okay Nabu », « Hey Jarvis » ou « Hey Mycroft » sur l’appareil ; openWakeWord est listé pour Wyoming',
+              'Voice Preview Edition : « Okay Nabu », « Hey Jarvis » ou « Hey Mycroft » sur l’appareil ; openWakeWord passe par Wyoming',
           },
         ],
         note:
@@ -1583,7 +1642,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             title: 'Créer un assistant vocal',
             whyItMatters:
-              'Dans Paramètres, Assistants vocaux, choisissez les moteurs vocaux et l’agent conversationnel : celui intégré ou un LLM comme Ollama.',
+              'Dans Paramètres, Assistants vocaux, choisissez les moteurs vocaux et l’agent de conversation : celui intégré ou un LLM comme Ollama. Avec la préférence pour le traitement local des commandes, l’agent intégré essaie d’abord chaque commande.',
           },
           {
             title: 'Ajouter un micro',
@@ -1601,9 +1660,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Phrases intégrées et personnalisées.** Des phrases fournies par la communauté gèrent des commandes comme allumer une lumière ; vous pouvez ajouter les vôtres dans custom_sentences et les traiter avec intent_script, ou lancer des automatisations avec des déclencheurs de phrase (sentence triggers).',
           '**Services Wyoming.** L’intégration Wyoming Protocol relie Speech-to-Phrase, Whisper, Piper et openWakeWord, et peut pointer vers un service sur un autre appareil du réseau, ce qui aide pour les moteurs lourds comme Whisper.',
-          '**Agents conversationnels LLM.** Ollama et OpenAI peuvent répondre via l’API Assist et, si le contrôle est activé, agir sur les entités que vous exposez.',
+          '**Agents de conversation LLM.** Les agents Ollama et OpenAI comprennent des demandes formulées plus librement ; avec le jeu « Device control », ils peuvent lire et piloter les entités que vous exposez.',
           '**Matériel vocal.** Outre la Voice Preview Edition, la page vocale cite des satellites ESPHome ESP32 (un montage à 13 $), un Linux-Voice-Assistant expérimental pour systèmes x64 ou ARM64 et un montage téléphonique analogique.',
           '**Réglages.** Les options de réglage fin de Whisper et de Piper sont documentées sur la page de chaque application.',
+'**Commandes locales d’abord.** Avec la préférence locale, seules les commandes que l’agent intégré ne comprend pas sont transmises à l’agent d’IA.',
+'**Voix nouvelle génération (aperçu).** Nouveauté 2026.12 dans Labs : une application [Voice support](https://www.home-assistant.io/integrations/voice_support/) sur votre matériel revérifie le mot d’activation, supprime le signal sonore et détecte la fin de votre phrase. Elle vérifie « Okay Nabu », « Hey Jarvis » et « Hey Mycroft » ; la Voice Preview Edition exige un micrologiciel bêta. Home Assistant échange avec l’application en HTTP non chiffré : la documentation demande de la garder sur un réseau de confiance.',
+'**Minuteurs vocaux.** Depuis 2026.12, les minuteurs des satellites vocaux ESPHome apparaissent dans Home Assistant, où vous pouvez les prolonger, les suspendre ou les annuler.',
         ],
         note:
           'Selon la page vocale, des scripts peuvent être exposés aux LLM et des personnalités d’IA peuvent être configurées.',
@@ -1612,8 +1674,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'Flux de données et confidentialité',
         content: [
-          '**Avec Home Assistant Cloud, seul l’audio est envoyé à Nabu Casa pour la reconnaissance et la synthèse vocales, tandis que les actions elles-mêmes s’exécutent toujours sur votre propre Home Assistant, selon la documentation.** Un agent Ollama dialogue avec un serveur que vous hébergez, et la page Ollama n’ajoute aucune déclaration de confidentialité. L’intégration OpenAI est un service cloud qui ne fonctionne qu’avec le point d’accès officiel d’OpenAI ; les entités exposées sont celles que le modèle peut piloter ou consulter.',
-          'La politique de confidentialité de Home Assistant, mise à jour le 27 août 2026, indique que rien n’est envoyé à Analytics sans votre accord et ne mentionne pas les données vocales. Elle précise que Home Assistant Cloud est un service commercial distinct, régi par la politique de confidentialité de son fournisseur, que PromptQuorum n’a pas examinée.',
+          '**Avec Home Assistant Link, seul l’audio est envoyé au cloud pour la transcription et la synthèse vocale, tandis que les actions continuent de s’exécuter sur votre propre Home Assistant, selon la documentation.** Un agent Ollama dialogue avec un serveur que vous hébergez, et la page Ollama n’ajoute aucune déclaration de confidentialité. L’intégration OpenAI est un service cloud qui ne fonctionne qu’avec le point d’accès officiel d’OpenAI. Avec le seul jeu « Device control », un modèle n’atteint que les entités exposées ; le jeu distinct « Home Assistant », réservé aux administrateurs, atteint tout et [agit sans demander](https://www.home-assistant.io/integrations/llm/).',
+          'La [page confidentialité de Nabu Casa](https://www.nabucasa.com/privacy/) indique que ses services vocaux reposent sur Microsoft Azure, que Nabu Casa ne relaie pas les requêtes et n’a pas accès à votre audio ni à vos textes, et que la confidentialité de ces services dépend en dernier ressort des règles d’Azure. La politique de confidentialité de Home Assistant précise que rien n’est envoyé à Analytics sans votre accord et que les services commerciaux comme Link relèvent de la politique de leur fournisseur.',
         ],
         callouts: [
           {
@@ -1623,13 +1685,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+homeAssistantLink: {
+id: 'home-assistant-link',
+title: 'Home Assistant Cloud, devenu Link : prix et contenu de l’abonnement',
+content: [
+'**Home Assistant Link est l’abonnement facultatif de Nabu Casa, à 7,50 € par mois ou 75 € par an TTC, avec un essai de 31 jours.** Assist n’en a pas besoin.',
+],
+items: [
+'**Traitement vocal.** Transcription et synthèse pour Assist, afin qu’une machine modeste n’ait pas à les exécuter.',
+'**Autres avantages.** Accès à distance, sauvegardes externes, commande vocale via Alexa et Google Home, meilleure diffusion des caméras et de la musique, selon la [page tarifaire](https://www.nabucasa.com/pricing/).',
+'**Note de sécurité.** Nabu Casa a [désactivé l’accès à distance Link](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/) pour les versions 2026.12.1 et antérieures ; il refonctionne avec la 2026.12.2.',
+],
+note: 'Le nom a changé avec [Home Assistant 2026.12](https://www.home-assistant.io/blog/2026/12/02/release-202612/). Les versions 2026.11 et antérieures peuvent encore afficher le nom Cloud.',
+},
       whoShouldUse: {
         id: 'who-should-use',
         title: 'À qui elle s’adresse',
         items: [
           '**Les utilisateurs actuels de Home Assistant** qui veulent une commande vocale sans envoyer d’audio vers un service cloud.',
           '**Les bricoleurs disposant d’un serveur ou d’un Raspberry Pi libre** et prêts à choisir et régler les moteurs vocaux langue par langue.',
-          '**Ceux qui font déjà tourner Ollama** et veulent essayer un agent LLM sur les entités de leur maison, malgré son statut expérimental.',
+          '**Ceux qui font déjà tourner Ollama** et veulent essayer un agent LLM sur les entités de leur maison, en acceptant que les petits modèles se trompent davantage.',
         ],
       },
       whoShouldNotUse: {
@@ -1639,7 +1714,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Qualité et vitesse de reconnaissance.** Les durées ci-dessus viennent de la documentation ; PromptQuorum n’a rien mesuré.',
           '**Fiabilité des LLM.** La documentation avertit que les petits modèles font davantage d’erreurs lorsque le contrôle est activé ; leur fréquence n’a pas été testée ici.',
           '**Dimensionnement du matériel.** Aucune RAM ni aucun processeur minimal n’est indiqué pour Whisper ou les modèles Ollama, et aucun modèle n’est recommandé.',
-          '**Traitement des données dans le cloud.** La politique de confidentialité et les durées de conservation de Nabu Casa n’ont pas été examinées.',
+          '**Déclarations de confidentialité.** Les affirmations de Nabu Casa et de Microsoft Azure sur les données vocales ont été lues, pas auditées.',
         ],
       },
       vsAlternatives: {
@@ -1677,7 +1752,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             q: 'Faut-il un LLM pour utiliser Assist ?',
             a:
-              'Non. La reconnaissance de phrases intégrée traite les commandes d’appareils sans LLM ; un agent LLM est facultatif, et la page Ollama qualifie d’expérimental son pilotage de Home Assistant.',
+              'Non. La reconnaissance de phrases intégrée gère les commandes d’appareils sans LLM ; l’agent LLM est facultatif et a besoin d’un modèle gérant les outils pour piloter des appareils.',
           },
           {
             q: 'Que ne sait pas faire Speech-to-Phrase ?',
@@ -1687,30 +1762,42 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             q: 'Ollama fonctionne-t-il avec les déclencheurs de phrase ?',
             a:
-              'Non, la page Ollama indique que l’intégration ne fonctionne pas avec les déclencheurs de phrase. Pour les petits modèles, elle suggère deux intégrations Ollama avec le même modèle : l’une sans contrôle pour la conversation, l’autre avec contrôle pour les commandes.',
+              'Oui. Home Assistant vérifie d’abord vos déclencheurs de phrase ; si l’un correspond, il répond sans solliciter l’agent Ollama. Pour les petits modèles qui conversent mal avec des outils, la page Ollama suggère un second agent avec le même modèle, sans outils.',
           },
           {
             q: 'Assist fonctionnera-t-il dans ma langue ?',
             a:
-              'La prise en charge des langues est évaluée séparément pour le traitement local et pour Home Assistant Cloud, sur une échelle à quatre niveaux allant de « Non pris en charge » à « Entièrement pris en charge » ; consultez d’abord le tableau pour votre langue et votre moteur.',
+              'La prise en charge des langues est évaluée séparément pour le traitement local et pour Home Assistant Link, sur une échelle à quatre niveaux allant de « Non pris en charge » à « Entièrement pris en charge » ; consultez d’abord le tableau pour votre langue et votre moteur.',
           },
           {
             q: 'Un téléphone peut-il écouter un mot d’activation ?',
             a:
-              'La page vocale indique que les téléphones Android peuvent détecter un mot d’activation, avec « Hey Jarvis » et « Hey Nabu » en exemples, et ne décrit pas cette fonction pour l’iPhone.',
+              'Sur Android oui, en fonction expérimentale : la détection se fait sur le téléphone, avec « Hey Jarvis » ou « Hey Nabu » en exemples, et consomme de la batterie. Pour l’iPhone, la documentation décrit le déclenchement d’un raccourci Assist avec le Contrôle vocal d’iOS.',
           },
           {
             q: 'L’intégration OpenAI est-elle gratuite ?',
             a:
               'Non. La documentation la décrit comme un service payant qui exige une clé d’API et conseille de surveiller les coûts et de fixer des limites d’utilisation.',
           },
+{
+q: 'Quel est le prix de Home Assistant Cloud (Home Assistant Link) ?',
+a: 'Nabu Casa affiche 7,50 € par mois ou 75 € par an TTC, après un essai de 31 jours. Home Assistant et Assist en local sont gratuits.',
+},
+{
+q: 'Quelle option de transcription reconnaît le mieux la voix ?',
+a: 'La documentation ne publie aucun classement de précision. Elle propose Speech-to-Phrase pour un pilotage rapide avec un jeu de commandes fixe, Whisper pour la parole libre sur du matériel puissant et Link pour un traitement sans matériel supplémentaire. La qualité dépend de votre langue.',
+},
+{
+q: 'Qu’est-ce que la voix nouvelle génération ?',
+a: 'Un aperçu dans Home Assistant Labs depuis 2026.12 qui revérifie le mot d’activation avec un modèle plus grand sur votre matériel et permet d’enchaîner mot d’activation et commande.',
+},
         ],
       },
       verdict: {
         id: 'verdict',
         title: 'Verdict',
         content:
-          'Assist est une façon activement développée d’ajouter la commande vocale à un système Home Assistant, avec une voie entièrement locale documentée et des voies cloud et LLM facultatives. En contrepartie, il faut une installation Home Assistant, le pipeline local complet exige Home Assistant OS, Whisper est plus lent sur les petites cartes selon la documentation et le pilotage par LLM est expérimental. Il convient aux utilisateurs de Home Assistant qui veulent garder la voix à la maison et acceptent de la régler ; qui cherche un assistant vocal autonome regardera plutôt les alternatives ci-dessus.',
+          'Assist est une voie activement développée pour ajouter la commande vocale à un système Home Assistant, avec un parcours hors ligne décrit dans la documentation et des parcours cloud et LLM facultatifs. En contrepartie, il faut une installation Home Assistant, le pipeline local complet exige Home Assistant OS, Whisper est plus lent sur les petites cartes selon la documentation et le pilotage par LLM dépend d’un modèle qui manie bien les outils. Il convient aux utilisateurs de Home Assistant qui veulent garder la voix à domicile et acceptent de la régler ; qui cherche un assistant vocal autonome regardera les alternatives ci-dessus.',
       },
       sources: {
         id: 'sources',
@@ -1718,15 +1805,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Commande vocale Assist](https://www.home-assistant.io/voice_control/) — présentation, appareils et langues pris en charge.',
           '[Guide de l’assistant vocal local](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/) — Speech-to-Phrase, Whisper, Piper et durées.',
-          '[Configuration vocale avec Home Assistant Cloud](https://www.home-assistant.io/voice_control/voice_remote_cloud_assistant/) — ce qui est envoyé au cloud.',
+          '[Configuration vocale avec Home Assistant Link](https://www.home-assistant.io/voice_control/voice_remote_cloud_assistant/) — ce qui est envoyé au cloud.',
           '[Intégration Ollama](https://www.home-assistant.io/integrations/ollama/) — prérequis, prise en charge des outils et limites.',
           '[Intégration OpenAI Conversation](https://www.home-assistant.io/integrations/openai_conversation/) — service cloud et API payante.',
           '[Intégration Wyoming Protocol](https://www.home-assistant.io/integrations/wyoming/) — services vocaux pris en charge et configuration.',
           '[Voice Preview Edition](https://www.home-assistant.io/voice-pe/) — prix, mots d’activation et traitement local.',
           '[Installation](https://www.home-assistant.io/installation/) — Home Assistant OS et Container.',
-          '[Tarifs Nabu Casa](https://www.nabucasa.com/pricing/) — prix et essai de Home Assistant Cloud.',
+          '[Tarifs de Nabu Casa](https://www.nabucasa.com/pricing/) — prix, avantages et essai de Home Assistant Link.',
           '[Politique de confidentialité de Home Assistant](https://www.home-assistant.io/privacy/) — analytique et périmètre du cloud.',
-          '[Home Assistant Core 2026.10.3](https://github.com/home-assistant/core/releases/tag/2026.10.3) — date de publication et licence.',
+          '[Home Assistant Core 2026.12.2](https://github.com/home-assistant/core/releases/tag/2026.12.2) — date de sortie et licence.',
+'[Notes de version Home Assistant 2026.12](https://www.home-assistant.io/blog/2026/12/02/release-202612/) — passage à Link, nouvelle voix, minuteurs.',
+'[Intégration Voice support](https://www.home-assistant.io/integrations/voice_support/) — aperçu de la voix nouvelle génération.',
+'[Intégration LLM](https://www.home-assistant.io/integrations/llm/) — jeux d’outils pour les agents.',
+'[Mise à jour de sécurité critique 2026.12.2](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/) — versions concernées et accès à distance.',
+'[Confidentialité chez Nabu Casa](https://www.nabucasa.com/privacy/) — traitement des données vocales.',
         ],
       },
       relatedReading: {
@@ -1738,6 +1830,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Avis Ollama](/fr/power-local-llm/ollama-review) — le serveur LLM local auquel se connecte l’intégration Ollama.',
           '[Outils vocaux et audio comparés](/fr/power-local-llm/local-llm-voice-audio-compared) — la comparaison de catégorie à laquelle appartient cet avis.',
           '[Répertoire des logiciels LLM locaux](/fr/directory) — le catalogue complet des outils d’IA locale.',
+'[Avis sur Home Generative Agent](/fr/power-local-llm/home-generative-agent-review) — un agent d’IA à ajouter à Home Assistant.',
+'[Avis sur OpenVoiceOS](/fr/power-local-llm/openvoiceos-review) — une plateforme vocale open source autonome.',
         ],
       },
     },
@@ -1746,15 +1840,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-24',
-    dateModified: '2026-10-24',
-    next_refresh_due: '2027-04-24',
+    dateModified: '2026-12-18',
+    next_refresh_due: '2027-06-18',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/home-assistant-assist-review-hero-ja.webp',
     title: 'Home Assistant Assist レビュー：ローカル音声操作とLLMエージェント',
     seoTitle: 'Home Assistant Assistレビュー：ローカル音声',
     intro:
       'Assistは、オープンソースのスマートホームソフト[Home Assistant](https://www.home-assistant.io/voice_control/)に組み込まれた音声アシスタントです。音声認識にWhisperまたはSpeech-to-Phrase、音声出力にPiperを使い、Wyomingプロトコルで接続して、すべて自分のハードウェア上で動かせます。Ollamaなどが提供するLLMへ依頼を渡すこともできます。本レビューが扱うのはこの音声・LLMパイプラインだけで、Home Assistant全体ではありません。実機での検証ではなく、プロジェクトのドキュメントに基づいています。',
-    metaDescription: 'Home Assistant Assistのレビュー。WhisperとPiperでローカル動作し、OllamaのLLMエージェントも使える内蔵音声アシスタントを解説。ドキュメントに基づく内容です。',
+    metaDescription: 'Home Assistant Assistをドキュメントから検証。WhisperとPiperによるローカル音声操作、Ollama連携、Home Assistant Cloud（現Link）の料金を整理します。',
     twitterDescription: 'Home Assistant Assistのレビュー。Whisper・Piper・Wyomingによるローカル音声操作とOllama LLMエージェント。ドキュメントで確認できたことと未確認の点。',
     audience: '家の中で完結する音声操作を求めるHome Assistantユーザーやスマートホーム自作派で、ドキュメントが確認していること、実験的な部分、クラウド版の費用を知りたい方。',
     readTime: '6分で読める',
@@ -1769,6 +1863,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'オフライン音声操作 スマートホーム',
       'home assistant voice preview edition',
       'home assistant llm 音声アシスタント',
+'home assistant cloud 料金',
     ],
     current_models_mentioned: ['Whisper', 'Piper', 'Ollama'],
     current_hardware_mentioned: [
@@ -1778,19 +1873,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Voice Preview Edition',
     ],
     leadAnswerBlock:
-      '**Assist（2026年10月23日公開のHome Assistant Core 2026.10.3に含まれる）は、スマートホーム基盤Home Assistantの音声アシスタントで、すべて自分のハードウェア上で動かせます。** 単体のアプリではありません。ローカル構成を完全に組むにはHome Assistant OSが必要で、LLMエージェントは任意の、一部実験的な追加機能です。本稿の記述はすべてプロジェクトのドキュメントに基づき、テスト結果ではありません。',
+      '**Home Assistant内蔵の音声アシスタントAssist（バージョン2026.12.2、2026年12月10日公開）は、すべて自分のハードウェア上で動かせます。** ローカル構成を完全に組むにはHome Assistant OSが必要で、AIエージェントは任意です。本稿はテストではなくドキュメントに基づきます。',
     quickAnswerTop: {
       ja: {
         question: 'Assistは完全にオフラインで動きますか？',
         answer:
-          'ドキュメントによれば可能です。音声認識、音声出力、ウェイクワード検出のすべてを自分のハードウェアで動かせ、ローカル向けガイドには「Your spoken commands never leave your home.」とあります。Home Assistant CloudやクラウドLLMは任意の代替手段です。',
+          'ドキュメントによれば可能です。音声認識、読み上げ、ウェイクワード検出はすべて自分のハードウェアで実行でき、ローカル構成のガイドには「Your spoken commands never leave your home.」とあります。Home Assistant Link（旧Home Assistant Cloud）やクラウドLLMは任意の選択肢です。',
         bullets: [
           '内蔵のフレーズだけで、LLMなしに機器やエリアを操作できます。',
           'Speech-to-Phraseは高速だが対応が限られるローカル認識、Whisperは自由に聞き取る方式です。',
           'Wyomingプロトコルが認識・音声・ウェイクワードの各エンジンを、別のマシン上のものも含めて接続します。',
           'その上でOllamaやOpenAIを会話エージェントとして使えます。',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1822,6 +1917,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         label: 'データの流れとプライバシー',
         anchor: 'privacy',
       },
+{
+label: 'Home Assistant Link（Cloud）',
+anchor: 'home-assistant-link',
+},
       {
         label: '向いている人',
         anchor: 'who-should-use',
@@ -1867,17 +1966,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          '保守状況：リポジトリへの最新のプッシュは2026年10月24日で、放置プロジェクトの警告は該当しません。',
-          'ライセンス：Apache-2.0のオープンソースで、利用は無料。有料なのはHome Assistant Cloudと一部の音声ハードウェアのみです。',
+          '保守状況：2026.12.2は2026年12月10日に公開され、リポジトリは2026年12月18日にも更新されているため、放置プロジェクトの警告は該当しません。',
+          'ライセンス：Apache-2.0のオープンソースで、利用は無料。有料なのはHome Assistant Linkと一部の音声ハードウェアのみです。',
           '経緯：AssistはHome Assistant 2023.2で導入され、Ollama連携は2024.4で続きました。',
           '位置づけ：大きなプラットフォームの中の音声レイヤーであり、Home Assistantサーバーを運用している（またはこれから運用する）ことが前提です。',
-          'LLMによる家の操作は実験的で、ツール対応のモデルでしか動きません。',
+          'LLMによる家の操作は「Device control」ツールセットを通じて行い、ツールに対応するモデルでのみ動作します。',
+'Home Assistant Cloudは「Home Assistant Link」に改称されました。2026.12のリリースノートによれば、サービス内容は同じです。',
+'セキュリティ：2026年12月11日に公表された重大な脆弱性を修正する2026.12.2以降へ更新してください。',
         ],
         callouts: [
           {
             type: 'note',
             text:
-              '本レビューは、2026年10月24日に確認したHome Assistantのドキュメント、GitHubのリリースページ、Nabu Casaのページに基づいています。PromptQuorumはパイプラインを導入も計測もしておらず、認識精度、遅延、LLMの信頼性は評価していません。',
+              '本稿はHome Assistantのドキュメントとリリースノート、GitHubのリリースページ、Nabu Casaのページ（2026年12月18日確認）に基づきます。PromptQuorumはパイプラインのインストールも計測もしていないため、認識品質、遅延、LLMの信頼性は評価していません。',
           },
         ],
       },
@@ -1915,9 +2016,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '入手方法': '[Voice Preview Edition](https://www.home-assistant.io/voice-pe/)：希望小売価格 税別69ドル、または税込59ユーロ',
           },
           {
-            '項目': 'Home Assistant Cloud',
-            '入手方法': '[Nabu Casa](https://www.nabucasa.com/pricing/)：税別で月額7.50ユーロ、または年額75ユーロ。31日間のお試し',
-          },
+'項目': 'Home Assistant Link',
+'入手方法': '[Nabu Casa](https://www.nabucasa.com/pricing/)：月$6.50または年$65（税別）、31日間の試用あり',
+},
           {
             '項目': 'ウェブサイト',
             '入手方法': '[home-assistant.io/voice_control](https://www.home-assistant.io/voice_control/)',
@@ -1932,7 +2033,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         note:
-          '確認したバージョン：Home Assistant Core 2026.10.3（GitHubによれば2026年10月23日公開）。価格は2026年10月24日時点のVoice Preview EditionおよびNabu Casaのページの表記で、Nabu Casaのページが提示する他の通貨は確認していません。',
+          '確認バージョン：Home Assistant Core 2026.12.2（GitHubによると2026年12月10日公開）、最終プッシュは2026年12月18日。[重大な脆弱性](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/)の修正を含むので更新してください。料金は2026年12月18日時点の掲載値で、Nabu Casaのページでは他の通貨も選べます。',
       },
       requirements: {
         id: 'requirements',
@@ -1955,15 +2056,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '項目': 'LLMエージェント',
-            '情報源の記載': 'ネットワーク経由で接続できるOllamaサーバー。家を操作できるのはツール対応モデルのみ',
+            '情報源の記載': 'ネットワーク上のOllamaサーバー。「Device control」はツール対応モデルのみ利用可能',
           },
           {
             '項目': '公開するエンティティ',
-            '情報源の記載': 'Ollamaでは25未満を推奨。コンテキストウィンドウの既定はHome Assistantが8k、Ollamaが2k',
+            '情報源の記載': '公開は必要最小限に。Ollamaのコンテキスト長は既定8192トークン、最小2048',
           },
           {
             '項目': 'ウェイクワード',
-            '情報源の記載': 'Voice Preview Edition：「Okay Nabu」「Hey Jarvis」「Hey Mycroft」を機器上で検出。Wyoming向けにはopenWakeWordも記載',
+            '情報源の記載': 'Voice Preview Edition：本体で「Okay Nabu」「Hey Jarvis」「Hey Mycroft」を検出。openWakeWordはWyoming経由',
           },
         ],
         note: '品質は言語によって異なるため、ハードウェアを買う前に各オプションの言語対応表を確認してください。',
@@ -1983,7 +2084,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: '音声アシスタントを作る',
-            whyItMatters: '設定の音声アシスタントで、音声エンジンと会話エージェント（内蔵のもの、またはOllamaなどのLLM）を選びます。',
+            whyItMatters: '「設定」の「音声アシスタント」で、音声エンジンと会話エージェント（内蔵またはOllamaなどのLLM）を選びます。「コマンドをローカルで優先的に処理する」を有効にすると、内蔵エージェントが先に各コマンドを処理します。',
           },
           {
             title: 'マイクを用意する',
@@ -1998,9 +2099,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**内蔵・カスタムのフレーズ。** コミュニティ提供のフレーズが「照明をつける」などのコマンドを処理します。custom_sentencesに独自のフレーズを追加してintent_scriptで処理したり、文トリガー（sentence trigger）でオートメーションを起動したりできます。',
           '**Wyomingサービス。** Wyoming Protocol連携はSpeech-to-Phrase、Whisper、Piper、openWakeWordを接続し、ネットワーク上の別の機器にあるサービスも指定できるため、Whisperのような重いエンジンに役立ちます。',
-          '**LLM会話エージェント。** OllamaとOpenAIはAssist APIを通じて応答でき、制御を有効にすると、公開したエンティティに対して操作を行えます。',
+          '**LLM会話エージェント。** OllamaとOpenAIのエージェントは、より自由な言い回しを理解します。「Device control」ツールセットを使うと、公開したエンティティの状態確認と操作ができます。',
           '**音声ハードウェア。** 音声ページには、Voice Preview Editionのほか、ESPHomeのESP32サテライト（13ドルで自作する構成）、x64またはARM64向けの実験的なLinux-Voice-Assistant、アナログ電話を使う構成が挙げられています。',
           '**チューニング。** WhisperとPiperの微調整オプションは、各アプリのドキュメントページに記載されています。',
+'**ローカル処理を優先。** 優先設定を有効にすると、内蔵エージェントが理解できないコマンドだけがAIエージェントに渡ります。',
+'**次世代音声（プレビュー）。** 2026.12でLabsに追加されました。自分のハードウェアで動く[Voice support](https://www.home-assistant.io/integrations/voice_support/)アプリがウェイクワードを再確認し、起動音をなくし、話し終わりを検出します。確認できるのは「Okay Nabu」「Hey Jarvis」「Hey Mycroft」で、Voice Preview Editionはベータ版ファームウェアが必要です。Home Assistantとアプリは暗号化なしのHTTPで通信するため、信頼できるネットワークで使うようドキュメントは求めています。',
+'**音声タイマー。** 2026.12から、ESPHome音声サテライトのタイマーがHome Assistantに表示され、延長、一時停止、取り消しができます。',
         ],
         note: '音声ページによれば、スクリプトをLLMに公開したり、AIの人格を設定したりできます。',
       },
@@ -2008,8 +2112,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'データの流れとプライバシー',
         content: [
-          '**ドキュメントによれば、Home Assistant Cloudでは音声認識と音声合成のために音声データだけがNabu Casaに送られ、操作そのものは引き続き自分のHome Assistant上で実行されます。** Ollamaエージェントは自分でホストするサーバーと通信し、Ollamaのページにはプライバシーに関する記述がありません。OpenAI連携はクラウドサービスで、OpenAI公式のエンドポイントでのみ動作し、公開したエンティティがモデルの操作・照会の対象になります。',
-          '2026年8月27日更新のHome Assistantのプライバシーポリシーは、オプトインしない限りAnalyticsには何も送られないとし、音声データには触れていません。また、Home Assistant Cloudは提供元自身のプライバシーポリシーに従う別の商用サービスだとしており、PromptQuorumはそのポリシーを確認していません。',
+          '**ドキュメントによれば、Home Assistant Linkでは音声認識と読み上げのために音声だけがクラウドへ送られ、実際の操作は自分のHome Assistant上で実行されます。** Ollamaエージェントは自分で運用するサーバーと通信し、Ollamaのページに追加のプライバシー説明はありません。OpenAI統合は公式のOpenAIエンドポイントのみで動くクラウドサービスです。「Device control」だけならモデルが触れるのは公開したエンティティに限られますが、管理者向けの別のツールセット「Home Assistant」はすべてに届き、[確認なしで実行します](https://www.home-assistant.io/integrations/llm/)。',
+          '[Nabu Casaのプライバシーページ](https://www.nabucasa.com/privacy/)によれば、音声サービスはMicrosoft Azureを利用し、Nabu Casaはリクエストを中継せず、音声やテキストにもアクセスできず、その扱いは最終的にAzureのポリシーに依存します。Home Assistantのプライバシーポリシーは、同意しない限りAnalyticsには何も送らず、Linkのような商用サービスは提供事業者のポリシーに従うとしています。',
         ],
         callouts: [
           {
@@ -2018,13 +2122,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+homeAssistantLink: {
+id: 'home-assistant-link',
+title: 'Home Assistant Cloud（現Link）の料金とできること',
+content: [
+'**Home Assistant LinkはNabu Casaの任意の定期購読で、料金は税別で月$6.50または年$65、31日間の試用があります。** Assistの利用に必須ではありません。',
+],
+items: [
+'**音声処理。** Assist向けの音声認識と読み上げを担うので、非力なマシンで実行せずに済みます。',
+'**その他の特典。** [料金ページ](https://www.nabucasa.com/pricing/)によれば、リモートアクセス、オフサイトバックアップ、AlexaとGoogle Homeでの音声操作、カメラと音楽配信の改善があります。',
+'**セキュリティ上の注意。** Nabu Casaは2026.12.1以前の[Linkのリモートアクセスを停止しました](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/)。2026.12.2では再び利用できます。',
+],
+note: '名称は[Home Assistant 2026.12](https://www.home-assistant.io/blog/2026/12/02/release-202612/)で変わりました。2026.11以前ではCloudの名称が表示される場合があります。',
+},
       whoShouldUse: {
         id: 'who-should-use',
         title: '向いている人',
         items: [
           '**既存のHome Assistantユーザー**で、音声をクラウドに送らずに音声操作したい方。',
           '**余ったサーバーやRaspberry Piを持つ自作派**で、言語ごとに音声エンジンを選んで調整することを厭わない方。',
-          '**すでにOllamaを動かしている方**で、実験的な位置づけを理解したうえで、自宅のエンティティにLLMエージェントを試したい方。',
+          '**すでにOllamaを動かしている方**で、小さいモデルほど誤りが増えることを理解したうえで、自宅のエンティティにLLMエージェントを試したい方。',
         ],
       },
       whoShouldNotUse: {
@@ -2034,7 +2151,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**認識の品質と速度。** 上記の所要時間はドキュメントの値で、PromptQuorumは何も計測していません。',
           '**LLMの信頼性。** 制御を有効にすると小さいモデルは誤りが増えるとドキュメントは警告していますが、その頻度はここでは検証していません。',
           '**ハードウェアの目安。** WhisperやOllamaのモデルに必要な最小RAMやCPUは示されておらず、推奨モデルもありません。',
-          '**クラウドでのデータ取り扱い。** Nabu Casaのプライバシーポリシーと保持期間は確認していません。',
+          '**プライバシーの説明。** 音声データに関するNabu CasaとMicrosoft Azureの説明は読んだだけで、監査していません。',
         ],
       },
       vsAlternatives: {
@@ -2071,7 +2188,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Assistを使うのにLLMは必要ですか？',
-            a: 'いいえ。内蔵のフレーズ認識がLLMなしで機器のコマンドを処理します。LLMエージェントは任意で、Ollamaのページはそのホーム操作を実験的としています。',
+            a: 'いいえ。内蔵の文章認識がLLMなしで機器のコマンドを処理します。LLMエージェントは任意で、機器を操作するにはツール対応モデルが必要です。',
           },
           {
             q: 'Speech-to-Phraseにできないことは？',
@@ -2079,27 +2196,39 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Ollamaは文トリガーと併用できますか？',
-            a: 'いいえ。Ollamaのページによれば、この連携は文トリガーに対応していません。小さなモデル向けには、同じモデルで2つのOllama連携を作り、会話用は制御なし、コマンド用は制御ありにする方法が示されています。',
+            a: 'はい。Home Assistantは先に文章トリガーを確認し、一致すればOllamaエージェントを使わずに応答します。ツールを選ぶと会話が苦手になる小型モデルには、同じモデルでツールなしの2つ目のエージェントをOllamaのページは勧めています。',
           },
           {
             q: '自分の言語でAssistは動きますか？',
-            a: '言語対応は、ローカル処理とHome Assistant Cloudで別々に、「非対応」から「完全対応」までの4段階で評価されています。まず自分の言語とエンジンの表を確認してください。',
+            a: '言語対応は、ローカル処理とHome Assistant Linkで別々に、「非対応」から「完全対応」までの4段階で評価されています。まず自分の言語とエンジンの表を確認してください。',
           },
           {
             q: 'スマートフォンでウェイクワードを待ち受けられますか？',
-            a: '音声ページによれば、Androidスマートフォンはウェイクワード検出を使え、例として「Hey Jarvis」と「Hey Nabu」が挙げられています。iPhoneについてはこの機能の説明がありません。',
+            a: 'Androidでは実験的機能として可能です。検出はスマートフォン上で行われ、例は「Hey Jarvis」と「Hey Nabu」で、電池を消費します。iPhoneについては、iOSの「音声コントロール」でAssistのショートカットを起動する方法が説明されています。',
           },
           {
             q: 'OpenAI連携は無料ですか？',
             a: 'いいえ。ドキュメントは有料サービスでAPIキーが必要だとし、コストの監視と利用上限の設定を勧めています。',
           },
+{
+q: 'Home Assistant Cloud（Home Assistant Link）の料金はいくらですか？',
+a: 'Nabu Casaの掲載価格は税別で月$6.50または年$65で、31日間の試用後に課金されます。Home Assistant本体とローカルのAssistは無料です。',
+},
+{
+q: '音声認識が最も正確な方式はどれですか？',
+a: 'ドキュメントに精度の順位はありません。決まったコマンドで高速に家を操作するならSpeech-to-Phrase、高性能なハードウェアで自由な発話ならWhisper、追加ハードなしならLinkが選択肢です。品質は言語によって異なります。',
+},
+{
+q: '次世代音声とは何ですか？',
+a: '2026.12からHome Assistant Labsで試せるプレビュー機能です。自分のハードウェア上の大きなモデルでウェイクワードを再確認し、ウェイクワードと命令を続けて言えます。',
+},
         ],
       },
       verdict: {
         id: 'verdict',
         title: '総評',
         content:
-          'Assistは、Home Assistantに音声操作を加える、活発に開発されている手段であり、ドキュメント化された完全ローカルの経路と、任意のクラウド・LLM経路があります。一方で、Home Assistantの環境が必要で、完全なローカル構成にはHome Assistant OSが必要です。ドキュメントによれば小型ボードではWhisperが遅く、LLMによる制御は実験的です。音声を家の中にとどめ、調整にも付き合える既存ユーザー向けです。単体の音声アシスタントを探す方は、上記の代替ツールを検討してください。',
+          'Assistは、Home Assistant環境に音声操作を加える、開発が活発な手段です。ドキュメントにはオフラインの構成が示され、クラウドやLLMの経路は任意です。一方で、Home Assistantの導入が必要で、完全なローカル構成にはHome Assistant OSが要り、ドキュメントによれば小型ボードではWhisperが遅く、LLM操作はツールをうまく扱えるモデル次第です。音声を家の中にとどめたい既存のHome Assistantユーザーで、調整をいとわない人に向きます。単体の音声アシスタントを探す人は上の代替候補を見てください。',
       },
       sources: {
         id: 'sources',
@@ -2107,15 +2236,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Assist音声操作](https://www.home-assistant.io/voice_control/) — 概要、対応機器と言語.',
           '[ローカル音声アシスタントのガイド](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/) — Speech-to-Phrase、Whisper、Piperと所要時間.',
-          '[Home Assistant Cloudでの音声設定](https://www.home-assistant.io/voice_control/voice_remote_cloud_assistant/) — クラウドに送られるデータ.',
+          '[Home Assistant Linkでの音声設定](https://www.home-assistant.io/voice_control/voice_remote_cloud_assistant/) — クラウドに送られる内容。',
           '[Ollama連携](https://www.home-assistant.io/integrations/ollama/) — 要件、ツール対応、制約.',
           '[OpenAI Conversation連携](https://www.home-assistant.io/integrations/openai_conversation/) — クラウドサービスと有料API.',
           '[Wyoming Protocol連携](https://www.home-assistant.io/integrations/wyoming/) — 対応する音声サービスと設定.',
           '[Voice Preview Edition](https://www.home-assistant.io/voice-pe/) — 価格、ウェイクワード、ローカル処理.',
           '[インストール](https://www.home-assistant.io/installation/) — Home Assistant OSとコンテナ.',
-          '[Nabu Casaの料金](https://www.nabucasa.com/pricing/) — Home Assistant Cloudの価格とお試し期間.',
+          '[Nabu Casaの料金](https://www.nabucasa.com/pricing/) — Home Assistant Linkの価格、特典、試用。',
           '[Home Assistantのプライバシーポリシー](https://www.home-assistant.io/privacy/) — アナリティクスとクラウドの適用範囲.',
-          '[Home Assistant Core 2026.10.3](https://github.com/home-assistant/core/releases/tag/2026.10.3) — 公開日とライセンス.',
+          '[Home Assistant Core 2026.12.2](https://github.com/home-assistant/core/releases/tag/2026.12.2) — 公開日とライセンス。',
+'[Home Assistant 2026.12リリースノート](https://www.home-assistant.io/blog/2026/12/02/release-202612/) — Linkへの改称、次世代音声、音声タイマー。',
+'[Voice support統合](https://www.home-assistant.io/integrations/voice_support/) — 次世代音声のプレビュー。',
+'[LLM統合](https://www.home-assistant.io/integrations/llm/) — 会話エージェントのツールセット。',
+'[2026.12.2の重大なセキュリティ更新](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/) — 対象バージョンとリモートアクセス。',
+'[Nabu Casaのプライバシー](https://www.nabucasa.com/privacy/) — 音声データの扱い。',
         ],
       },
       relatedReading: {
@@ -2127,6 +2261,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Ollama レビュー](/ja/power-local-llm/ollama-review) — Ollama連携が接続するローカルLLMサーバー。',
           '[音声・オーディオツール比較](/ja/power-local-llm/local-llm-voice-audio-compared) — 本レビューが属するカテゴリ比較。',
           '[ローカルLLMソフトウェアディレクトリ](/ja/directory) — ローカルAIツールの全カタログ。',
+'[Home Generative Agentレビュー](/ja/power-local-llm/home-generative-agent-review) — Home Assistantに追加するAIエージェント。',
+'[OpenVoiceOSレビュー](/ja/power-local-llm/openvoiceos-review) — 単体で使えるオープンソースの音声基盤。',
         ],
       },
     },
@@ -2135,8 +2271,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-24',
-    dateModified: '2026-10-24',
-    next_refresh_due: '2027-04-24',
+    dateModified: '2026-12-18',
+    next_refresh_due: '2027-06-18',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/home-assistant-assist-review-hero-pt.webp',
     title: 'Análise do Home Assistant Assist: controle por voz local e agentes LLM',
@@ -2170,19 +2306,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Voice Preview Edition',
     ],
     leadAnswerBlock:
-      '**O Assist (parte do Home Assistant Core 2026.10.3, lançado em 23 de outubro de 2026) é o assistente de voz da plataforma de casa inteligente Home Assistant e pode rodar totalmente no seu próprio hardware.** Não é um app independente: o pipeline local completo exige o Home Assistant OS, e um agente LLM é um complemento opcional e em parte experimental. Cada afirmação aqui vem da documentação do projeto, não de testes.',
+      '**O Assist, assistente de voz integrado ao Home Assistant (versão 2026.12.2, de 10 de dezembro de 2026), pode rodar totalmente no seu próprio hardware.** O pipeline local completo exige o Home Assistant OS, e o agente de IA é opcional. Esta análise se baseia na documentação, não em testes.',
     quickAnswerTop: {
       pt: {
         question: 'O Assist pode rodar totalmente offline?',
         answer:
-          'Segundo a documentação, sim: reconhecimento de voz, saída de voz e detecção da palavra de ativação podem rodar no seu próprio hardware, e o guia local diz «Your spoken commands never leave your home.». O Home Assistant Cloud e os LLMs em nuvem são alternativas opcionais.',
+          'Segundo a documentação, sim: o reconhecimento de fala, a voz de saída e a detecção da palavra de ativação podem rodar no seu hardware, e o guia local diz: "Your spoken commands never leave your home." O Home Assistant Link (antes Home Assistant Cloud) e os LLMs na nuvem são alternativas opcionais.',
         bullets: [
           'Frases integradas controlam dispositivos e ambientes sem nenhum LLM.',
           'O Speech-to-Phrase é o reconhecimento local rápido, porém limitado; o Whisper é o aberto.',
           'O protocolo Wyoming conecta reconhecimento, vozes e motores de palavra de ativação, inclusive em outra máquina.',
           'Ollama e OpenAI podem atuar como agentes de conversa por cima disso.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -2214,6 +2350,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         label: 'Fluxo de dados e privacidade',
         anchor: 'privacy',
       },
+{
+label: 'Home Assistant Link (Cloud)',
+anchor: 'home-assistant-link',
+},
       {
         label: 'Para quem serve',
         anchor: 'who-should-use',
@@ -2261,17 +2401,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Manutenção: o repositório recebeu o último push em 24 de outubro de 2026, então nenhum aviso de projeto abandonado se aplica.',
-          'Licença: código aberto Apache-2.0, gratuito para executar; só o Home Assistant Cloud e alguns equipamentos de voz custam dinheiro.',
+          'Manutenção: a versão 2026.12.2 saiu em 10 de dezembro de 2026 e o repositório recebeu envios em 18 de dezembro de 2026, então não se aplica aviso de projeto parado.',
+          'Licença: código aberto Apache-2.0, gratuito para executar; só o Home Assistant Link e alguns equipamentos de voz custam dinheiro.',
           'Histórico: o Assist foi lançado no Home Assistant 2023.2; a integração com o Ollama veio na 2024.4.',
           'Escopo: uma camada de voz dentro de uma plataforma maior, então você roda (ou já roda) um servidor Home Assistant.',
-          'O controle da casa por LLM é experimental e só funciona com modelos que oferecem suporte a ferramentas.',
+          'O controle da casa por LLM usa o conjunto de ferramentas "Device control" e só funciona com modelos que suportam ferramentas.',
+'O Home Assistant Cloud agora se chama Home Assistant Link: o mesmo serviço com novo nome, segundo as notas da versão 2026.12.',
+'Segurança: atualize para a 2026.12.2 ou posterior, que corrige vulnerabilidades críticas anunciadas pelo projeto em 11 de dezembro de 2026.',
         ],
         callouts: [
           {
             type: 'note',
             text:
-              'Esta análise se baseia na documentação do Home Assistant, na página de versões do GitHub e nas páginas da Nabu Casa, consultadas em 24 de outubro de 2026. A PromptQuorum não instalou nem cronometrou o pipeline, portanto qualidade de reconhecimento, latência e confiabilidade dos LLMs não são avaliadas.',
+              'Esta análise se baseia na documentação e nas notas de versão do Home Assistant, na página de lançamentos do GitHub e nas páginas da Nabu Casa, consultadas em 18 de dezembro de 2026. A PromptQuorum não instalou nem cronometrou o pipeline, portanto a qualidade do reconhecimento, a latência e a confiabilidade do LLM não são avaliadas.',
           },
         ],
       },
@@ -2310,9 +2452,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
               '[Voice Preview Edition](https://www.home-assistant.io/voice-pe/): US$ 69 sem impostos ou € 59 com impostos (preço sugerido)',
           },
           {
-            'Opção': 'Home Assistant Cloud',
-            'Onde obter': '[Nabu Casa](https://www.nabucasa.com/pricing/): € 7,50/mês ou € 75/ano sem impostos; teste de 31 dias',
-          },
+'Opção': 'Home Assistant Link',
+'Onde obter': '[Nabu Casa](https://www.nabucasa.com/pricing/): US$ 6,50/mês ou US$ 65/ano sem impostos; 31 dias de teste',
+},
           {
             'Opção': 'Site',
             'Onde obter': '[home-assistant.io/voice_control](https://www.home-assistant.io/voice_control/)',
@@ -2327,7 +2469,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         note:
-          'Versão analisada: Home Assistant Core 2026.10.3, lançada em 23 de outubro de 2026 segundo o GitHub. Os preços são os exibidos nas páginas da Voice Preview Edition e da Nabu Casa em 24 de outubro de 2026; a página da Nabu Casa oferece outras moedas que não foram verificadas.',
+          'Versão analisada: Home Assistant Core 2026.12.2, lançada em 10 de dezembro de 2026 segundo o GitHub; último envio de código em 18 de dezembro de 2026. Ela corrige [vulnerabilidades críticas](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/), então atualize. Preços publicados em 18 de dezembro de 2026; a página da Nabu Casa oferece outras moedas.',
       },
       requirements: {
         id: 'requirements',
@@ -2353,16 +2495,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Item: 'Agente LLM',
-            'O que dizem as fontes': 'Um servidor Ollama acessível pela rede; só modelos com suporte a ferramentas podem controlar a casa',
+            'O que dizem as fontes': 'Um servidor Ollama na rede; só modelos com suporte a ferramentas usam "Device control"',
           },
           {
             Item: 'Entidades expostas',
-            'O que dizem as fontes': 'Menos de 25 recomendadas para o Ollama; janela de contexto padrão de 8k no Home Assistant, 2k no Ollama',
+            'O que dizem as fontes': 'Exponha só o necessário; contexto do Ollama padrão de 8192 tokens, mínimo 2048',
           },
           {
             Item: 'Palavra de ativação',
             'O que dizem as fontes':
-              'Voice Preview Edition: «Okay Nabu», «Hey Jarvis» ou «Hey Mycroft» no dispositivo; openWakeWord consta para o Wyoming',
+              'Voice Preview Edition: "Okay Nabu", "Hey Jarvis" ou "Hey Mycroft" no aparelho; openWakeWord funciona via Wyoming',
           },
         ],
         note: 'A qualidade varia conforme o idioma; consulte a tabela de idiomas de cada opção antes de comprar hardware.',
@@ -2386,7 +2528,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             title: 'Crie um assistente de voz',
             whyItMatters:
-              'Em Configurações, Assistentes de voz, escolha os motores de voz e o agente de conversa: o integrado ou um LLM como o Ollama.',
+              'Em Configurações, Assistentes de voz, escolha os motores de fala e o agente de conversa: o integrado ou um LLM como o Ollama. Com a preferência por tratar comandos localmente ativada, o agente integrado tenta primeiro cada comando.',
           },
           {
             title: 'Adicione um microfone',
@@ -2404,9 +2546,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Frases integradas e personalizadas.** Frases contribuídas pela comunidade tratam comandos como acender uma luz; você pode adicionar as suas em custom_sentences e tratá-las com intent_script, ou iniciar automações com gatilhos de frase (sentence triggers).',
           '**Serviços Wyoming.** A integração Wyoming Protocol conecta Speech-to-Phrase, Whisper, Piper e openWakeWord e pode apontar para um serviço em outro dispositivo da sua rede, o que ajuda com motores pesados como o Whisper.',
-          '**Agentes de conversa LLM.** Ollama e OpenAI podem responder pela API do Assist e, com o controle ativado, agir sobre as entidades que você expõe.',
+          '**Agentes de conversa com LLM.** Os agentes do Ollama e da OpenAI entendem pedidos formulados com mais liberdade; com o conjunto "Device control", podem consultar e controlar as entidades que você expõe.',
           '**Hardware de voz.** Além da Voice Preview Edition, a página de voz cita satélites ESPHome ESP32 (uma montagem de US$ 13), um Linux-Voice-Assistant experimental para sistemas x64 ou ARM64 e uma montagem com telefone analógico.',
           '**Ajustes.** As opções de ajuste fino do Whisper e do Piper estão documentadas na página de cada app.',
+'**Comandos locais primeiro.** Com o tratamento local preferencial, só vão para o agente de IA os comandos que o agente integrado não entende.',
+'**Voz de nova geração (prévia).** Novidade da 2026.12 no Labs: um app [Voice support](https://www.home-assistant.io/integrations/voice_support/) no seu hardware confere de novo a palavra de ativação, elimina o som de aviso e percebe quando você terminou de falar. Ele verifica "Okay Nabu", "Hey Jarvis" e "Hey Mycroft"; a Voice Preview Edition exige firmware beta. O Home Assistant fala com o app por HTTP sem criptografia, por isso a documentação pede uma rede confiável.',
+'**Temporizadores por voz.** Desde a 2026.12, os temporizadores dos satélites de voz ESPHome aparecem no Home Assistant, onde dá para aumentar, pausar ou cancelar.',
         ],
         note: 'Segundo a página de voz, scripts podem ser expostos a LLMs e personalidades de IA podem ser configuradas.',
       },
@@ -2414,8 +2559,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'Fluxo de dados e privacidade',
         content: [
-          '**Com o Home Assistant Cloud, apenas o áudio é enviado à Nabu Casa para reconhecimento e síntese de voz, enquanto as ações em si continuam rodando no seu próprio Home Assistant, segundo a documentação.** Um agente Ollama conversa com um servidor que você hospeda, e a página do Ollama não traz declaração de privacidade. A integração com a OpenAI é um serviço em nuvem que só funciona com o endpoint oficial da OpenAI; as entidades que você expõe são o que o modelo pode controlar ou consultar.',
-          'A política de privacidade do Home Assistant, atualizada em 27 de agosto de 2026, diz que nada é enviado ao Analytics sem a sua adesão e não menciona dados de voz. Ela afirma que o Home Assistant Cloud é um serviço comercial separado, regido pela política de privacidade do seu provedor, que a PromptQuorum não analisou.',
+          '**Com o Home Assistant Link, só o áudio é enviado à nuvem para transcrição e síntese de voz, enquanto as ações continuam rodando no seu próprio Home Assistant, segundo a documentação.** Um agente do Ollama conversa com um servidor hospedado por você, e a página do Ollama não traz declaração de privacidade. A integração da OpenAI é um serviço na nuvem que funciona apenas com o endpoint oficial da OpenAI. Só com "Device control", o modelo alcança apenas as entidades expostas; o conjunto separado "Home Assistant", para administradores, alcança tudo e [age sem perguntar](https://www.home-assistant.io/integrations/llm/).',
+          'A [página de privacidade da Nabu Casa](https://www.nabucasa.com/privacy/) informa que os serviços de voz usam o Microsoft Azure, que a Nabu Casa não intermedeia as solicitações nem tem acesso ao seu áudio e texto, e que a privacidade desses serviços depende, em última instância, das políticas do Azure. A política de privacidade do Home Assistant diz que nada vai para o Analytics sem o seu consentimento e que serviços comerciais como o Link seguem a política do fornecedor.',
         ],
         callouts: [
           {
@@ -2425,13 +2570,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+homeAssistantLink: {
+id: 'home-assistant-link',
+title: 'Home Assistant Link, antes Cloud: preço e o que acrescenta',
+content: [
+'**O Home Assistant Link é a assinatura opcional da Nabu Casa, por US$ 6,50 ao mês ou US$ 65 ao ano sem impostos, com 31 dias de teste.** O Assist não depende dele.',
+],
+items: [
+'**Processamento de voz.** Transcrição e síntese para o Assist, para que uma máquina modesta não precise executá-las.',
+'**Outros benefícios.** Acesso remoto, backups externos, controle por voz com Alexa e Google Home e melhor transmissão de câmeras e música, segundo a [página de preços](https://www.nabucasa.com/pricing/).',
+'**Nota de segurança.** A Nabu Casa [desativou o acesso remoto do Link](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/) nas versões 2026.12.1 e anteriores; ele volta a funcionar na 2026.12.2.',
+],
+note: 'O nome mudou com o [Home Assistant 2026.12](https://www.home-assistant.io/blog/2026/12/02/release-202612/). A versão 2026.11 e anteriores ainda podem mostrar o nome Cloud.',
+},
       whoShouldUse: {
         id: 'who-should-use',
         title: 'Para quem serve',
         items: [
           '**Usuários atuais do Home Assistant** que querem controle por voz sem enviar áudio para um serviço em nuvem.',
           '**Entusiastas com um servidor ou Raspberry Pi sobrando** que aceitam escolher e ajustar os motores de voz idioma por idioma.',
-          '**Quem já roda o Ollama** e quer testar um agente LLM nas entidades da casa, aceitando o status experimental.',
+          '**Quem já roda o Ollama** e quer testar um agente LLM nas entidades da casa, aceitando que modelos menores erram mais.',
         ],
       },
       whoShouldNotUse: {
@@ -2441,7 +2599,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Qualidade e velocidade de reconhecimento.** Os tempos acima são os da documentação; a PromptQuorum não mediu nada.',
           '**Confiabilidade dos LLMs.** A documentação avisa que modelos menores cometem mais erros com o controle ativado; com que frequência não foi testado aqui.',
           '**Dimensionamento do hardware.** Não há RAM nem CPU mínimas indicadas para o Whisper ou para modelos do Ollama, e nenhum modelo é recomendado.',
-          '**Tratamento de dados na nuvem.** A política de privacidade e os prazos de retenção da Nabu Casa não foram analisados.',
+          '**Declarações de privacidade.** O que a Nabu Casa e o Microsoft Azure afirmam sobre dados de voz foi lido, não auditado.',
         ],
       },
       vsAlternatives: {
@@ -2479,7 +2637,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             q: 'Preciso de um LLM para usar o Assist?',
             a:
-              'Não. O reconhecimento de frases integrado trata comandos de dispositivos sem LLM; um agente LLM é opcional, e a página do Ollama chama de experimental o controle do Home Assistant por ele.',
+              'Não. O reconhecimento de frases integrado trata comandos de dispositivos sem ele; o agente LLM é opcional e precisa de um modelo com suporte a ferramentas para controlar dispositivos.',
           },
           {
             q: 'O que o Speech-to-Phrase não faz?',
@@ -2489,30 +2647,42 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             q: 'O Ollama funciona com gatilhos de frase?',
             a:
-              'Não, a página do Ollama diz que a integração não funciona com gatilhos de frase. Para modelos pequenos, sugere duas integrações do Ollama com o mesmo modelo: uma sem controle para conversar e outra com controle para comandos.',
+              'Sim. O Home Assistant confere primeiro os seus gatilhos de frase e, se um corresponder, ele responde sem acionar o agente do Ollama. Para modelos pequenos que conversam mal com ferramentas, a página do Ollama sugere um segundo agente com o mesmo modelo, sem ferramentas.',
           },
           {
             q: 'O Assist vai funcionar no meu idioma?',
             a:
-              'O suporte a idiomas é avaliado separadamente para o processamento local e para o Home Assistant Cloud, em uma escala de quatro níveis de «Sem suporte» a «Totalmente suportado»; consulte primeiro a tabela do seu idioma e motor.',
+              'O suporte a idiomas é avaliado separadamente para o processamento local e para o Home Assistant Link, em uma escala de quatro níveis de «Sem suporte» a «Totalmente suportado»; consulte primeiro a tabela do seu idioma e motor.',
           },
           {
             q: 'Um celular pode ouvir uma palavra de ativação?',
             a:
-              'A página de voz diz que celulares Android podem usar detecção de palavra de ativação, com «Hey Jarvis» e «Hey Nabu» como exemplos, e não descreve o recurso para iPhone.',
+              'No Android sim, como recurso experimental: a detecção acontece no telefone, com "Hey Jarvis" ou "Hey Nabu" como exemplos, e consome bateria. No iPhone, a documentação descreve acionar um atalho do Assist com o Controle por Voz do iOS.',
           },
           {
             q: 'A integração com a OpenAI é gratuita?',
             a:
               'Não. A documentação a descreve como um serviço pago que exige uma chave de API e recomenda acompanhar os custos e definir limites de uso.',
           },
+{
+q: 'Quanto custa o Home Assistant Cloud (Home Assistant Link)?',
+a: 'A Nabu Casa informa US$ 6,50 ao mês ou US$ 65 ao ano sem impostos, após 31 dias de teste. O Home Assistant e o Assist local são gratuitos.',
+},
+{
+q: 'Qual opção de transcrição reconhece melhor a voz?',
+a: 'A documentação não publica um ranking de precisão. Ela oferece o Speech-to-Phrase para controle rápido com um conjunto fixo de comandos, o Whisper para fala livre em hardware potente e o Link para processar sem hardware extra. A qualidade depende do idioma.',
+},
+{
+q: 'O que é a voz de nova geração?',
+a: 'Uma prévia no Home Assistant Labs desde a 2026.12 que confere a palavra de ativação com um modelo maior no seu hardware e permite dizer a palavra e o comando de uma vez.',
+},
         ],
       },
       verdict: {
         id: 'verdict',
         title: 'Veredicto',
         content:
-          'O Assist é um caminho em desenvolvimento ativo para adicionar controle por voz a um sistema Home Assistant, com uma rota totalmente local documentada e rotas opcionais de nuvem e LLM. Em contrapartida, exige uma instalação do Home Assistant, o pipeline local completo requer o Home Assistant OS, o Whisper é mais lento em placas pequenas segundo a documentação e o controle por LLM é experimental. Serve para usuários do Home Assistant que querem a voz dentro de casa e aceitam ajustá-la; quem busca um assistente de voz independente deve olhar as alternativas acima.',
+          'O Assist é um caminho em desenvolvimento ativo para adicionar controle por voz a um sistema Home Assistant, com uma rota offline descrita na documentação e rotas opcionais na nuvem e com LLM. Em contrapartida, exige uma instalação do Home Assistant, o pipeline local completo precisa do Home Assistant OS, o Whisper é mais lento em placas pequenas segundo a documentação e o controle por LLM depende de um modelo que lide bem com ferramentas. Serve a quem já usa o Home Assistant, quer que a voz fique em casa e aceita ajustá-la; quem busca um assistente de voz independente deve olhar as alternativas acima.',
       },
       sources: {
         id: 'sources',
@@ -2520,15 +2690,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Controle por voz do Assist](https://www.home-assistant.io/voice_control/) — visão geral, dispositivos e idiomas suportados.',
           '[Guia do assistente de voz local](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/) — Speech-to-Phrase, Whisper, Piper e tempos.',
-          '[Configuração de voz com o Home Assistant Cloud](https://www.home-assistant.io/voice_control/voice_remote_cloud_assistant/) — o que é enviado à nuvem.',
+          '[Configuração de voz com o Home Assistant Link](https://www.home-assistant.io/voice_control/voice_remote_cloud_assistant/) — o que é enviado à nuvem.',
           '[Integração com o Ollama](https://www.home-assistant.io/integrations/ollama/) — requisitos, suporte a ferramentas e limitações.',
           '[Integração OpenAI Conversation](https://www.home-assistant.io/integrations/openai_conversation/) — serviço em nuvem e API paga.',
           '[Integração Wyoming Protocol](https://www.home-assistant.io/integrations/wyoming/) — serviços de voz suportados e configuração.',
           '[Voice Preview Edition](https://www.home-assistant.io/voice-pe/) — preço, palavras de ativação e processamento local.',
           '[Instalação](https://www.home-assistant.io/installation/) — Home Assistant OS e contêiner.',
-          '[Preços da Nabu Casa](https://www.nabucasa.com/pricing/) — preço e teste do Home Assistant Cloud.',
+          '[Preços da Nabu Casa](https://www.nabucasa.com/pricing/) — preço, benefícios e teste do Home Assistant Link.',
           '[Política de privacidade do Home Assistant](https://www.home-assistant.io/privacy/) — analytics e alcance da nuvem.',
-          '[Home Assistant Core 2026.10.3](https://github.com/home-assistant/core/releases/tag/2026.10.3) — data de lançamento e licença.',
+          '[Home Assistant Core 2026.12.2](https://github.com/home-assistant/core/releases/tag/2026.12.2) — data de lançamento e licença.',
+'[Notas da versão Home Assistant 2026.12](https://www.home-assistant.io/blog/2026/12/02/release-202612/) — mudança para Link, nova voz e temporizadores.',
+'[Integração Voice support](https://www.home-assistant.io/integrations/voice_support/) — prévia da voz de nova geração.',
+'[Integração LLM](https://www.home-assistant.io/integrations/llm/) — conjuntos de ferramentas para agentes.',
+'[Atualização crítica de segurança 2026.12.2](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/) — versões afetadas e acesso remoto.',
+'[Privacidade na Nabu Casa](https://www.nabucasa.com/privacy/) — tratamento dos dados de voz.',
         ],
       },
       relatedReading: {
@@ -2540,6 +2715,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Análise do Ollama](/pt/power-local-llm/ollama-review) — o servidor LLM local ao qual a integração com o Ollama se conecta.',
           '[Ferramentas de voz e áudio comparadas](/pt/power-local-llm/local-llm-voice-audio-compared) — a comparação de categoria à qual esta análise pertence.',
           '[Diretório de software LLM local](/pt/directory) — o catálogo completo de ferramentas de IA local.',
+'[Análise do Home Generative Agent](/pt/power-local-llm/home-generative-agent-review) — um agente de IA para acrescentar ao Home Assistant.',
+'[Análise do OpenVoiceOS](/pt/power-local-llm/openvoiceos-review) — uma plataforma de voz independente e de código aberto.',
         ],
       },
     },
@@ -2548,8 +2725,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-24',
-    dateModified: '2026-10-24',
-    next_refresh_due: '2027-04-24',
+    dateModified: '2026-12-18',
+    next_refresh_due: '2027-06-18',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/home-assistant-assist-review-hero-ar.webp',
     title: 'مراجعة Home Assistant Assist: تحكم صوتي محلي ووكلاء LLM',
@@ -2583,19 +2760,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Voice Preview Edition',
     ],
     leadAnswerBlock:
-      '**Assist (ضمن Home Assistant Core 2026.10.3 الصادر في 23 أكتوبر 2026) هو المساعد الصوتي في منصة المنزل الذكي Home Assistant، ويمكنه العمل بالكامل على جهازك الخاص.** وهو ليس تطبيقًا مستقلًا: فخط المعالجة المحلي الكامل يتطلب Home Assistant OS، ووكيل LLM إضافة اختيارية وتجريبية جزئيًا. كل عبارة هنا مصدرها وثائق المشروع لا الاختبار.',
+      '**يمكن لمساعد Assist الصوتي المدمج في Home Assistant (الإصدار 2026.12.2 الصادر في 10 ديسمبر 2026) العمل بالكامل على جهازك.** يتطلب المسار المحلي الكامل Home Assistant OS، ووكيل الذكاء الاصطناعي اختياري. تستند هذه المراجعة إلى الوثائق لا إلى الاختبار.',
     quickAnswerTop: {
       ar: {
         question: 'هل يعمل Assist دون اتصال بالإنترنت تمامًا؟',
         answer:
-          'بحسب الوثائق نعم: يمكن تشغيل التعرف على الكلام وإخراج الصوت واكتشاف كلمة التنبيه على جهازك الخاص، ويقول الدليل المحلي: "Your spoken commands never leave your home." أما Home Assistant Cloud ونماذج LLM السحابية فهي بدائل اختيارية.',
+          'بحسب الوثائق، نعم: يمكن تشغيل التعرف على الكلام وإخراج الصوت واكتشاف كلمة التنبيه على جهازك، ويقول الدليل المحلي: "Your spoken commands never leave your home." أما Home Assistant Link (المعروف سابقًا باسم Home Assistant Cloud) ونماذج LLM السحابية فبدائل اختيارية.',
         bullets: [
           'تتحكم الجمل المدمجة في الأجهزة والمناطق دون أي LLM.',
           'Speech-to-Phrase تعرّف محلي سريع لكنه محدود، أما Whisper فمفتوح.',
           'يربط بروتوكول Wyoming محركات التعرف والأصوات وكلمة التنبيه، حتى على جهاز آخر.',
           'يمكن لـ Ollama وOpenAI العمل كوكلاء محادثة فوق ذلك.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -2627,6 +2804,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         label: 'تدفق البيانات والخصوصية',
         anchor: 'privacy',
       },
+{
+label: 'Home Assistant Link (Cloud)',
+anchor: 'home-assistant-link',
+},
       {
         label: 'لمن يناسب',
         anchor: 'who-should-use',
@@ -2674,17 +2855,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'الصيانة: آخر دفع إلى المستودع كان في 24 أكتوبر 2026، فلا ينطبق تحذير المشروع المهمل.',
-          'الرخصة: مفتوح المصدر بترخيص Apache-2.0 ومجاني التشغيل؛ يكلّف فقط Home Assistant Cloud وبعض أجهزة الصوت.',
+          'الصيانة: صدر الإصدار 2026.12.2 في 10 ديسمبر 2026 وتلقى المستودع تحديثات في 18 ديسمبر 2026، لذلك لا ينطبق تحذير المشروع المهمل.',
+          'الرخصة: مفتوح المصدر بترخيص Apache-2.0 ومجاني التشغيل؛ يكلّف فقط Home Assistant Link وبعض أجهزة الصوت.',
           'التاريخ: أُدخل Assist في Home Assistant 2023.2، وتبعه تكامل Ollama في 2024.4.',
           'النطاق: طبقة صوتية داخل منصة أكبر، فأنت تشغّل (أو تشغّل بالفعل) خادم Home Assistant.',
-          'التحكم في المنزل عبر LLM تجريبي ولا يعمل إلا مع النماذج التي تدعم الأدوات.',
+          'يجري التحكم في المنزل عبر LLM من خلال مجموعة الأدوات "Device control" ولا يعمل إلا مع النماذج التي تدعم الأدوات.',
+'أصبح اسم Home Assistant Cloud الآن Home Assistant Link: الخدمة نفسها باسم جديد، وفق ملاحظات الإصدار 2026.12.',
+'الأمان: حدّث إلى 2026.12.2 أو أحدث، إذ يعالج ثغرات حرجة أعلنها المشروع في 11 ديسمبر 2026.',
         ],
         callouts: [
           {
             type: 'note',
             text:
-              'تستند هذه المراجعة إلى وثائق Home Assistant وصفحة إصدارات GitHub وصفحات Nabu Casa، وقد روجعت في 24 أكتوبر 2026. لم تثبّت PromptQuorum خط المعالجة ولم تقِس زمنه، لذا لا تُقيَّم جودة التعرف ولا زمن الاستجابة ولا موثوقية LLM.',
+              'تستند هذه المراجعة إلى وثائق Home Assistant وملاحظات الإصدار وصفحة الإصدارات على GitHub وصفحات Nabu Casa، وقد اطُّلع عليها في 18 ديسمبر 2026. لم يثبّت PromptQuorum المسار ولم يقس زمنه، لذا لا تُقيَّم جودة التعرف ولا زمن الاستجابة ولا موثوقية LLM.',
           },
         ],
       },
@@ -2724,9 +2907,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
               '[Voice Preview Edition](https://www.home-assistant.io/voice-pe/): السعر الموصى به 69 دولارًا دون ضريبة أو 59 يورو شاملة الضريبة',
           },
           {
-            'الخيار': 'Home Assistant Cloud',
-            'مصدر الحصول عليه': '[Nabu Casa](https://www.nabucasa.com/pricing/): 7.50 يورو شهريًا أو 75 يورو سنويًا دون ضريبة؛ تجربة 31 يومًا',
-          },
+'الخيار': 'Home Assistant Link',
+'مصدر الحصول عليه': '[Nabu Casa](https://www.nabucasa.com/pricing/): ‏$6.50 شهريًا أو $65 سنويًا دون ضريبة؛ تجربة 31 يومًا',
+},
           {
             'الخيار': 'الموقع',
             'مصدر الحصول عليه': '[home-assistant.io/voice_control](https://www.home-assistant.io/voice_control/)',
@@ -2741,7 +2924,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         note:
-          'الإصدار المراجَع: Home Assistant Core 2026.10.3، صدر في 23 أكتوبر 2026 بحسب GitHub. الأسعار كما وردت في صفحتي Voice Preview Edition وNabu Casa في 24 أكتوبر 2026؛ وتعرض صفحة Nabu Casa عملات أخرى لم تُفحص.',
+          'الإصدار المُراجَع: Home Assistant Core 2026.12.2، صدر في 10 ديسمبر 2026 بحسب GitHub، وآخر دفعة للشيفرة في 18 ديسمبر 2026. وهو يعالج [ثغرات حرجة](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/) فحدّث نظامك. الأسعار كما هي معروضة في 18 ديسمبر 2026، وتعرض صفحة Nabu Casa عملات أخرى.',
       },
       requirements: {
         id: 'requirements',
@@ -2766,15 +2949,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'البند': 'وكيل LLM',
-            'ما تقوله المصادر': 'خادم Ollama يمكن الوصول إليه عبر الشبكة؛ لا يتحكم في المنزل إلا النماذج التي تدعم الأدوات',
+            'ما تقوله المصادر': 'خادم Ollama على الشبكة؛ النماذج الداعمة للأدوات فقط تستخدم "Device control"',
           },
           {
             'البند': 'الكيانات المكشوفة',
-            'ما تقوله المصادر': 'يوصى بأقل من 25 مع Ollama؛ نافذة السياق الافتراضية 8k في Home Assistant و2k في Ollama',
+            'ما تقوله المصادر': 'اكشف الضروري فقط؛ نافذة سياق Ollama افتراضيًا 8192 رمزًا وأدناها 2048',
           },
           {
             'البند': 'كلمة التنبيه',
-            'ما تقوله المصادر': 'Voice Preview Edition: "Okay Nabu" أو "Hey Jarvis" أو "Hey Mycroft" على الجهاز؛ وopenWakeWord مذكور لـ Wyoming',
+            'ما تقوله المصادر': 'Voice Preview Edition: ‏"Okay Nabu" و"Hey Jarvis" و"Hey Mycroft" على الجهاز؛ وopenWakeWord عبر Wyoming',
           },
         ],
         note: 'تختلف الجودة باختلاف اللغة، فراجع جدول اللغات لكل خيار قبل شراء العتاد.',
@@ -2795,7 +2978,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'أنشئ مساعدًا صوتيًا',
-            whyItMatters: 'من الإعدادات ثم المساعدات الصوتية، اختر محركات الصوت ووكيل المحادثة: المدمج أو LLM مثل Ollama.',
+            whyItMatters: 'من الإعدادات ثم المساعدات الصوتية، اختر محركات الكلام ووكيل المحادثة: المدمج أو نموذج LLM مثل Ollama. وعند تفعيل تفضيل معالجة الأوامر محليًا يحاول الوكيل المدمج تنفيذ كل أمر أولًا.',
           },
           {
             title: 'أضف ميكروفونًا',
@@ -2812,9 +2995,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**جمل مدمجة ومخصصة.** تعالج جمل أسهم بها المجتمع أوامر مثل تشغيل ضوء؛ ويمكنك إضافة جملك في custom_sentences ومعالجتها عبر intent_script، أو تشغيل الأتمتة بمحفزات الجمل (sentence triggers).',
           '**خدمات Wyoming.** يربط تكامل Wyoming Protocol بين Speech-to-Phrase وWhisper وPiper وopenWakeWord، ويمكنه الإشارة إلى خدمة على جهاز آخر في شبكتك، وهو ما يفيد مع المحركات الثقيلة مثل Whisper.',
-          '**وكلاء محادثة LLM.** يمكن لـ Ollama وOpenAI الرد عبر واجهة Assist API، وعند تفعيل التحكم يعملان على الكيانات التي تكشفها.',
+          '**وكلاء المحادثة المعتمدون على LLM.** يفهم وكيلا Ollama وOpenAI طلبات بصياغة أكثر حرية، ومع مجموعة "Device control" يمكنهما قراءة الكيانات التي تكشفها والتحكم فيها.',
           '**عتاد الصوت.** إضافة إلى Voice Preview Edition، تذكر صفحة الصوت أقمار ESPHome ESP32 (تجميعة بـ 13 دولارًا) وLinux-Voice-Assistant التجريبي لأنظمة x64 أو ARM64 وإعدادًا بهاتف تناظري.',
           '**الضبط.** خيارات الضبط الدقيق لـ Whisper وPiper موثقة في صفحة كل تطبيق.',
+'**الأوامر المحلية أولًا.** مع تفضيل المعالجة المحلية لا يصل إلى وكيل الذكاء الاصطناعي إلا ما لا يفهمه الوكيل المدمج.',
+'**الجيل الجديد من الصوت (معاينة).** جديد في 2026.12 ضمن Labs: تطبيق [Voice support](https://www.home-assistant.io/integrations/voice_support/) على جهازك يتحقق من كلمة التنبيه مرة ثانية ويلغي نغمة التنبيه ويكتشف متى تنتهي من الكلام. يتحقق من "Okay Nabu" و"Hey Jarvis" و"Hey Mycroft"، ويحتاج Voice Preview Edition إلى برنامج ثابت تجريبي. يتواصل Home Assistant مع التطبيق عبر HTTP غير مشفر، لذا تطلب الوثائق إبقاءه في شبكة موثوقة.',
+'**مؤقتات صوتية.** منذ 2026.12 تظهر مؤقتات أجهزة ESPHome الصوتية في Home Assistant، حيث يمكنك تمديدها أو إيقافها مؤقتًا أو إلغاؤها.',
         ],
         note: 'بحسب صفحة الصوت، يمكن كشف النصوص البرمجية لنماذج LLM وإعداد شخصيات الذكاء الاصطناعي.',
       },
@@ -2822,8 +3008,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'تدفق البيانات والخصوصية',
         content: [
-          '**مع Home Assistant Cloud، لا يُرسل إلى Nabu Casa سوى الصوت لتحويل الكلام إلى نص والنص إلى كلام، بينما تُنفَّذ الإجراءات نفسها على Home Assistant الخاص بك، بحسب الوثائق.** يتحدث وكيل Ollama إلى خادم تستضيفه بنفسك، ولا تضيف صفحة Ollama أي بيان عن الخصوصية. أما تكامل OpenAI فهو خدمة سحابية لا تعمل إلا مع نقطة OpenAI الرسمية، والكيانات التي تكشفها هي ما يستطيع النموذج التحكم فيه أو الاستعلام عنه.',
-          'تنص سياسة خصوصية Home Assistant، المحدَّثة في 27 أغسطس 2026، على أنه لا يُرسل شيء إلى Analytics ما لم توافق، ولا تذكر بيانات الصوت. وتصف Home Assistant Cloud بأنها خدمة تجارية منفصلة تخضع لسياسة خصوصية مزوّدها، وهي سياسة لم تراجعها PromptQuorum.',
+          '**بحسب الوثائق، لا يُرسَل مع Home Assistant Link إلى السحابة سوى الصوت لتحويله إلى نص وتوليد الكلام، بينما تظل الإجراءات منفَّذة على Home Assistant لديك.** يتصل وكيل Ollama بخادم تستضيفه أنت، ولا تضيف صفحة Ollama بيان خصوصية. أما تكامل OpenAI فخدمة سحابية لا تعمل إلا مع نقطة النهاية الرسمية. ومع "Device control" وحدها لا يصل النموذج إلا إلى الكيانات المكشوفة، أما مجموعة "Home Assistant" المنفصلة المخصصة للمسؤولين فتصل إلى كل شيء و[تتصرف دون استئذان](https://www.home-assistant.io/integrations/llm/).',
+          'تذكر [صفحة الخصوصية لدى Nabu Casa](https://www.nabucasa.com/privacy/) أن خدمات الصوت تعتمد على Microsoft Azure، وأن Nabu Casa لا تمرّر الطلبات عبرها ولا تطّلع على صوتك أو نصك، وأن خصوصية هذه الخدمات مرهونة في النهاية بسياسات Azure. وتنص سياسة خصوصية Home Assistant على أنه لا يُرسَل شيء إلى Analytics دون موافقتك، وأن الخدمات التجارية مثل Link تخضع لسياسة مقدمها.',
         ],
         callouts: [
           {
@@ -2832,13 +3018,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+homeAssistantLink: {
+id: 'home-assistant-link',
+title: 'خدمة Home Assistant Link (سابقًا Cloud): السعر والمزايا',
+content: [
+'**Home Assistant Link اشتراك اختياري من Nabu Casa بسعر $6.50 شهريًا أو $65 سنويًا دون ضريبة، مع تجربة مدتها 31 يومًا.** ولا يشترط Assist وجوده.',
+],
+items: [
+'**معالجة الصوت.** تحويل الكلام إلى نص وتوليد الكلام لمساعد Assist، فلا يضطر جهاز ضعيف إلى تشغيلهما.',
+'**مزايا أخرى.** الوصول عن بُعد، ونسخ احتياطية خارج المنزل، والتحكم الصوتي عبر Alexa وGoogle Home، وبث أفضل للكاميرات والموسيقى، بحسب [صفحة الأسعار](https://www.nabucasa.com/pricing/).',
+'**ملاحظة أمنية.** [عطّلت Nabu Casa الوصول عن بُعد عبر Link](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/) للإصدارات 2026.12.1 وما قبلها، ويعود العمل مع 2026.12.2.',
+],
+note: 'تغيّر الاسم مع [Home Assistant 2026.12](https://www.home-assistant.io/blog/2026/12/02/release-202612/). وقد يظهر اسم Cloud في الإصدار 2026.11 وما قبله.',
+},
       whoShouldUse: {
         id: 'who-should-use',
         title: 'لمن يناسب',
         items: [
           '**مستخدمو Home Assistant الحاليون** الذين يريدون تحكمًا صوتيًا دون إرسال الصوت إلى خدمة سحابية.',
           '**الهواة الذين لديهم خادم أو Raspberry Pi فائض** ويقبلون اختيار محركات الصوت وضبطها لكل لغة.',
-          '**من يشغّل Ollama بالفعل** ويريد تجربة وكيل LLM على كيانات منزله مع قبول وضعه التجريبي.',
+          '**من يشغّل Ollama بالفعل** ويريد تجربة وكيل LLM على كيانات منزله مع تقبّل أن النماذج الأصغر ترتكب أخطاء أكثر.',
         ],
       },
       whoShouldNotUse: {
@@ -2848,7 +3047,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**جودة التعرف وسرعته.** الأزمنة أعلاه من الوثائق؛ ولم تقس PromptQuorum شيئًا.',
           '**موثوقية LLM.** تحذر الوثائق من أن النماذج الأصغر ترتكب أخطاء أكثر عند تفعيل التحكم؛ أما مدى تكرار ذلك فلم يُختبر هنا.',
           '**تحديد حجم العتاد.** لا يُذكر حد أدنى للذاكرة أو المعالج لـ Whisper أو لنماذج Ollama، ولا يُوصى بأي نموذج.',
-          '**التعامل مع البيانات السحابية.** لم تُراجع سياسة خصوصية Nabu Casa ولا مدد الاحتفاظ.',
+          '**بيانات الخصوصية.** قُرئت تصريحات Nabu Casa وMicrosoft Azure عن بيانات الصوت ولم تُدقَّق.',
         ],
       },
       vsAlternatives: {
@@ -2886,7 +3085,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             q: 'هل أحتاج إلى LLM لاستخدام Assist؟',
             a:
-              'لا. تعالج مطابقة الجمل المدمجة أوامر الأجهزة بدونه؛ ووكيل LLM اختياري، وتصف صفحة Ollama تحكمه في Home Assistant بأنه تجريبي.',
+              'لا. تعالج مطابقة الجمل المدمجة أوامر الأجهزة دونه، ووكيل LLM اختياري ويحتاج إلى نموذج يدعم الأدوات كي يتحكم في الأجهزة.',
           },
           {
             q: 'ما الذي لا يستطيع Speech-to-Phrase فعله؟',
@@ -2896,29 +3095,41 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             q: 'هل يعمل Ollama مع محفزات الجمل؟',
             a:
-              'لا، تقول صفحة Ollama إن التكامل لا يعمل مع محفزات الجمل. وللنماذج الصغيرة تقترح تكاملين لـ Ollama بالنموذج نفسه: أحدهما بلا تحكم للمحادثة والآخر مع تحكم للأوامر.',
+              'نعم. يفحص Home Assistant محفزات الجمل أولًا، وإذا تطابق أحدها أجاب دون إشراك وكيل Ollama. وللنماذج الصغيرة التي تضعف محادثتها مع الأدوات تقترح صفحة Ollama وكيلًا ثانيًا بالنموذج نفسه دون أدوات.',
           },
           {
             q: 'هل سيعمل Assist بلغتي؟',
             a:
-              'يُقيَّم دعم اللغات بشكل منفصل للمعالجة المحلية ولـ Home Assistant Cloud على مقياس من أربع درجات من "غير مدعومة" إلى "مدعومة بالكامل"؛ فراجع أولًا الجدول الخاص بلغتك ومحركك.',
+              'يُقيَّم دعم اللغات بشكل منفصل للمعالجة المحلية ولـ Home Assistant Link على مقياس من أربع درجات من "غير مدعومة" إلى "مدعومة بالكامل"؛ فراجع أولًا الجدول الخاص بلغتك ومحركك.',
           },
           {
             q: 'هل يستطيع الهاتف الاستماع إلى كلمة تنبيه؟',
             a:
-              'تقول صفحة الصوت إن هواتف Android يمكنها استخدام اكتشاف كلمة التنبيه، مع "Hey Jarvis" و"Hey Nabu" مثالين، ولا تصف الميزة لهاتف iPhone.',
+              'على Android نعم، بوصفها ميزة تجريبية: يجري الاكتشاف على الهاتف، ومن الأمثلة "Hey Jarvis" و"Hey Nabu"، وتستهلك البطارية. أما على iPhone فتصف الوثائق تشغيل اختصار Assist عبر ميزة التحكم بالصوت في iOS.',
           },
           {
             q: 'هل تكامل OpenAI مجاني؟',
             a: 'لا. تصفه الوثائق بأنه خدمة مدفوعة تتطلب مفتاح API، وتنصح بمراقبة التكاليف وتحديد حدود للاستخدام.',
           },
+{
+q: 'كم سعر Home Assistant Cloud (أي Home Assistant Link)؟',
+a: 'تعرض Nabu Casa سعر $6.50 شهريًا أو $65 سنويًا دون ضريبة بعد تجربة 31 يومًا. أما Home Assistant وAssist المحلي فمجانيان.',
+},
+{
+q: 'أي خيار لتحويل الكلام إلى نص يتعرف على الصوت أفضل؟',
+a: 'لا تنشر الوثائق ترتيبًا للدقة. فهي تقدم Speech-to-Phrase للتحكم السريع بمجموعة أوامر ثابتة، وWhisper للكلام الحر على عتاد قوي، وLink للمعالجة دون عتاد إضافي. وتتوقف الجودة على لغتك.',
+},
+{
+q: 'ما الجيل الجديد من الصوت؟',
+a: 'معاينة في Home Assistant Labs منذ 2026.12 تتحقق من كلمة التنبيه بنموذج أكبر على جهازك، وتتيح قول كلمة التنبيه والأمر دفعة واحدة.',
+},
         ],
       },
       verdict: {
         id: 'verdict',
         title: 'الخلاصة',
         content:
-          'Assist طريقة نشطة التطوير لإضافة التحكم الصوتي إلى نظام Home Assistant، مع مسار محلي كامل موثق ومسارين اختياريين للسحابة وLLM. في المقابل يحتاج إلى تثبيت Home Assistant، ويتطلب خطه المحلي الكامل Home Assistant OS، ويبطؤ Whisper على اللوحات الصغيرة بحسب الوثائق، والتحكم عبر LLM تجريبي. يناسب مستخدمي Home Assistant الحاليين الذين يريدون إبقاء الصوت داخل المنزل ولا يمانعون ضبطه؛ ومن يريد مساعدًا صوتيًا مستقلًا فعليه النظر في البدائل أعلاه.',
+          'يمثل Assist طريقة يجري تطويرها بنشاط لإضافة التحكم الصوتي إلى نظام Home Assistant، مع مسار دون اتصال تصفه الوثائق ومسارات سحابية وLLM اختيارية. في المقابل يحتاج إلى تثبيت Home Assistant، ويتطلب المسار المحلي الكامل Home Assistant OS، وWhisper أبطأ على اللوحات الصغيرة بحسب الوثائق، ويتوقف التحكم عبر LLM على نموذج يحسن استخدام الأدوات. وهو يناسب مستخدمي Home Assistant الذين يريدون بقاء الصوت داخل المنزل ولا يمانعون ضبطه، أما من يريد مساعدًا صوتيًا مستقلًا فلينظر في البدائل أعلاه.',
       },
       sources: {
         id: 'sources',
@@ -2926,15 +3137,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[التحكم الصوتي في Assist](https://www.home-assistant.io/voice_control/) — نظرة عامة والأجهزة واللغات المدعومة.',
           '[دليل المساعد الصوتي المحلي](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/) — Speech-to-Phrase وWhisper وPiper والأزمنة.',
-          '[إعداد الصوت مع Home Assistant Cloud](https://www.home-assistant.io/voice_control/voice_remote_cloud_assistant/) — ما يُرسل إلى السحابة.',
+          '[إعداد الصوت مع Home Assistant Link](https://www.home-assistant.io/voice_control/voice_remote_cloud_assistant/) — ما الذي يُرسل إلى السحابة.',
           '[تكامل Ollama](https://www.home-assistant.io/integrations/ollama/) — المتطلبات ودعم الأدوات والقيود.',
           '[تكامل OpenAI Conversation](https://www.home-assistant.io/integrations/openai_conversation/) — خدمة سحابية وواجهة API مدفوعة.',
           '[تكامل Wyoming Protocol](https://www.home-assistant.io/integrations/wyoming/) — خدمات الصوت المدعومة والإعداد.',
           '[Voice Preview Edition](https://www.home-assistant.io/voice-pe/) — السعر وكلمات التنبيه والمعالجة المحلية.',
           '[التثبيت](https://www.home-assistant.io/installation/) — Home Assistant OS والحاوية.',
-          '[أسعار Nabu Casa](https://www.nabucasa.com/pricing/) — سعر Home Assistant Cloud والتجربة.',
+          '[أسعار Nabu Casa](https://www.nabucasa.com/pricing/) — سعر Home Assistant Link ومزاياه وتجربته.',
           '[سياسة خصوصية Home Assistant](https://www.home-assistant.io/privacy/) — التحليلات ونطاق السحابة.',
-          '[Home Assistant Core 2026.10.3](https://github.com/home-assistant/core/releases/tag/2026.10.3) — تاريخ الإصدار والرخصة.',
+          '[Home Assistant Core 2026.12.2](https://github.com/home-assistant/core/releases/tag/2026.12.2) — تاريخ الإصدار والرخصة.',
+'[ملاحظات إصدار Home Assistant 2026.12](https://www.home-assistant.io/blog/2026/12/02/release-202612/) — التسمية Link والصوت الجديد والمؤقتات.',
+'[تكامل Voice support](https://www.home-assistant.io/integrations/voice_support/) — معاينة الجيل الجديد من الصوت.',
+'[تكامل LLM](https://www.home-assistant.io/integrations/llm/) — مجموعات أدوات الوكلاء.',
+'[تحديث أمني حرج 2026.12.2](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/) — الإصدارات المتأثرة والوصول عن بُعد.',
+'[خصوصية Nabu Casa](https://www.nabucasa.com/privacy/) — التعامل مع بيانات الصوت.',
         ],
       },
       relatedReading: {
@@ -2946,6 +3162,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[مراجعة Ollama](/ar/power-local-llm/ollama-review) — خادم LLM المحلي الذي يتصل به تكامل Ollama.',
           '[مقارنة أدوات الصوت والأوديو](/ar/power-local-llm/local-llm-voice-audio-compared) — المقارنة الفئوية التي تنتمي إليها هذه المراجعة.',
           '[دليل برمجيات LLM المحلية](/ar/directory) — الفهرس الكامل لأدوات الذكاء الاصطناعي المحلية.',
+'[مراجعة Home Generative Agent](/ar/power-local-llm/home-generative-agent-review) — وكيل ذكاء اصطناعي يضاف إلى Home Assistant.',
+'[مراجعة OpenVoiceOS](/ar/power-local-llm/openvoiceos-review) — منصة صوتية مستقلة مفتوحة المصدر.',
         ],
       },
     },
@@ -2954,8 +3172,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-24',
-    dateModified: '2026-10-24',
-    next_refresh_due: '2027-04-24',
+    dateModified: '2026-12-18',
+    next_refresh_due: '2027-06-18',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/home-assistant-assist-review-hero-zh.webp',
     title: 'Home Assistant Assist 评测：本地语音控制与 LLM 智能体',
@@ -2986,19 +3204,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Voice Preview Edition',
     ],
     leadAnswerBlock:
-      '**Assist（包含在 2026 年 10 月 23 日发布的 Home Assistant Core 2026.10.3 中）是智能家居平台 Home Assistant 的语音助手，可以完全运行在你自己的硬件上。** 它不是独立应用：完整的本地流水线需要 Home Assistant OS，LLM 智能体则是可选且部分处于实验阶段的附加功能。本文所有表述均来自项目文档，而非测试结果。',
+      '**Assist 是 Home Assistant 内置的语音助手（2026.12.2 版，2026 年 12 月 10 日发布），可以完全运行在你自己的硬件上。** 完整的本地流水线需要 Home Assistant OS，AI 智能体是可选项。本评测基于文档，而非实测。',
     quickAnswerTop: {
       zh: {
         question: 'Assist 可以完全离线运行吗？',
         answer:
-          '按文档所述可以：语音识别、语音输出和唤醒词检测都能在你自己的硬件上运行，本地指南写道“Your spoken commands never leave your home.”。Home Assistant Cloud 和云端 LLM 是可选的替代方案。',
+          '文档的说法是可以：语音识别、语音合成和唤醒词检测都能在你自己的硬件上运行，本地指南写道：“Your spoken commands never leave your home.”。Home Assistant Link（原 Home Assistant Cloud）和云端 LLM 是可选方案。',
         bullets: [
           '内置语句无需任何 LLM 即可控制设备和区域。',
           'Speech-to-Phrase 是速度快但范围有限的本地识别，Whisper 则是开放式识别。',
           'Wyoming 协议把识别、语音和唤醒词引擎连接起来，也包括位于另一台机器上的引擎。',
           'Ollama 和 OpenAI 可在此基础上充当对话智能体。',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -3030,6 +3248,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         label: '数据流向与隐私',
         anchor: 'privacy',
       },
+{
+label: 'Home Assistant Link（Cloud）',
+anchor: 'home-assistant-link',
+},
       {
         label: '适合哪些人',
         anchor: 'who-should-use',
@@ -3075,17 +3297,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          '维护情况：仓库最近一次推送是在 2026 年 10 月 24 日，因此不适用“项目停更”警告。',
-          '许可证：Apache-2.0 开源，可免费运行；只有 Home Assistant Cloud 和部分语音硬件需要付费。',
+          '维护情况：2026.12.2 于 2026 年 12 月 10 日发布，代码仓库在 2026 年 12 月 18 日仍有推送，因此无需停更警告。',
+          '许可证：Apache-2.0 开源，可免费运行；只有 Home Assistant Link 和部分语音硬件需要付费。',
           '历史：Assist 随 Home Assistant 2023.2 推出，Ollama 集成在 2024.4 加入。',
           '范围：它是更大平台中的语音层，因此你需要运行（或已在运行）Home Assistant 服务器。',
-          '用 LLM 控制家居属于实验性功能，只适用于支持工具调用的模型。',
+          '用 LLM 控制家居要通过 “Device control” 工具集，且只支持具备工具调用能力的模型。',
+'Home Assistant Cloud 现已更名为 Home Assistant Link：据 2026.12 版本说明，服务不变，只改名称。',
+'安全：请升级到 2026.12.2 或更高版本，它修复了项目于 2026 年 12 月 11 日公告的严重漏洞。',
         ],
         callouts: [
           {
             type: 'note',
             text:
-              '本文依据 2026 年 10 月 24 日查阅的 Home Assistant 文档、GitHub 发布页和 Nabu Casa 页面。PromptQuorum 没有安装或计时该流水线，因此不评估识别质量、延迟和 LLM 的可靠性。',
+              '本评测依据 Home Assistant 文档和版本说明、GitHub 发布页以及 Nabu Casa 页面，查阅日期为 2026 年 12 月 18 日。PromptQuorum 未安装也未计时测试该流水线，因此不评价识别质量、延迟和 LLM 可靠性。',
           },
         ],
       },
@@ -3121,9 +3345,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '获取方式': '[Voice Preview Edition](https://www.home-assistant.io/voice-pe/)：建议零售价 $69（不含税）或 €59（含税）',
           },
           {
-            '选项': 'Home Assistant Cloud',
-            '获取方式': '[Nabu Casa](https://www.nabucasa.com/pricing/)：€7.50/月或 €75/年（不含税）；31 天试用',
-          },
+'选项': 'Home Assistant Link',
+'获取方式': '[Nabu Casa](https://www.nabucasa.com/pricing/)：每月 $6.50 或每年 $65（不含税）；试用 31 天',
+},
           {
             '选项': '官方网站',
             '获取方式': '[home-assistant.io/voice_control](https://www.home-assistant.io/voice_control/)',
@@ -3138,7 +3362,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         note:
-          '评测版本：Home Assistant Core 2026.10.3，据 GitHub 于 2026 年 10 月 23 日发布。价格为 2026 年 10 月 24 日 Voice Preview Edition 和 Nabu Casa 页面所列；Nabu Casa 页面还提供其他货币，未核对。',
+          '评测版本：Home Assistant Core 2026.12.2，据 GitHub 于 2026 年 12 月 10 日发布；项目最近一次代码推送为 2026 年 12 月 18 日。该版本修复了[严重漏洞](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/)，请升级。价格为 2026 年 12 月 18 日页面所列；Nabu Casa 页面还提供其他币种。',
       },
       requirements: {
         id: 'requirements',
@@ -3161,15 +3385,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '项目': 'LLM 智能体',
-            '来源说明': '需要网络可达的 Ollama 服务器；只有支持工具调用的模型才能控制家居',
+            '来源说明': '网络中的 Ollama 服务器；只有支持工具的模型能使用 “Device control”',
           },
           {
             '项目': '开放的实体',
-            '来源说明': 'Ollama 建议少于 25 个；上下文窗口默认值在 Home Assistant 中为 8k，在 Ollama 中为 2k',
+            '来源说明': '只公开必要实体；Ollama 上下文窗口默认 8192 token，最小 2048',
           },
           {
             '项目': '唤醒词',
-            '来源说明': 'Voice Preview Edition：设备端检测“Okay Nabu”“Hey Jarvis”或“Hey Mycroft”；Wyoming 另列有 openWakeWord',
+            '来源说明': 'Voice Preview Edition：设备端识别 “Okay Nabu”、“Hey Jarvis”、“Hey Mycroft”；openWakeWord 经 Wyoming 运行',
           },
         ],
         note: '质量因语言而异，购买硬件前请先查看各选项的语言支持表。',
@@ -3189,7 +3413,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: '创建语音助手',
-            whyItMatters: '在“设置”的“语音助手”中选择语音引擎和对话智能体：内置的，或 Ollama 等 LLM。',
+            whyItMatters: '在“设置”的“语音助手”中选择语音引擎和对话代理：内置代理或 Ollama 等 LLM。开启“优先在本地处理命令”后，内置代理会先尝试处理每条命令。',
           },
           {
             title: '准备麦克风',
@@ -3204,9 +3428,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**内置与自定义语句。** 社区贡献的语句可处理“开灯”之类的指令；你可以在 custom_sentences 下添加自己的语句并用 intent_script 处理，也可用语句触发器（sentence trigger）启动自动化。',
           '**Wyoming 服务。** Wyoming Protocol 集成连接 Speech-to-Phrase、Whisper、Piper 和 openWakeWord，还可指向网络中另一台设备上的服务，这对 Whisper 这类吃资源的引擎很有帮助。',
-          '**LLM 对话智能体。** Ollama 和 OpenAI 可通过 Assist API 作答，并在启用控制后对你开放的实体执行操作。',
+          '**LLM 对话代理。** Ollama 和 OpenAI 代理能理解表达更自由的请求；启用 “Device control” 工具集后，可查询和控制你公开的实体。',
           '**语音硬件。** 除 Voice Preview Edition 外，语音页面还列出 ESPHome ESP32 卫星设备（一种 13 美元的自制方案）、面向 x64 或 ARM64 系统的实验性 Linux-Voice-Assistant，以及模拟电话方案。',
           '**调优。** Whisper 和 Piper 的微调选项记录在各自应用的文档页面中。',
+'**本地命令优先。** 开启本地优先后，只有内置代理听不懂的命令才交给 AI 代理。',
+'**下一代语音（预览）。** 2026.12 在 Labs 中新增：运行在你硬件上的 [Voice support](https://www.home-assistant.io/integrations/voice_support/) 应用会二次核验唤醒词、取消提示音，并判断你何时说完。可核验 “Okay Nabu”、“Hey Jarvis” 和 “Hey Mycroft”；Voice Preview Edition 需要测试版固件。Home Assistant 与该应用之间是未加密的 HTTP 通信，文档要求放在可信网络中。',
+'**语音定时器。** 自 2026.12 起，ESPHome 语音终端的定时器会显示在 Home Assistant 中，可加时、暂停或取消。',
         ],
         note: '据语音页面，脚本可以开放给 LLM，也可以配置 AI 个性。',
       },
@@ -3214,8 +3441,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: '数据流向与隐私',
         content: [
-          '**据文档所述，使用 Home Assistant Cloud 时，只有音频会发送到 Nabu Casa 做语音转文字和文字转语音，而具体操作仍在你自己的 Home Assistant 上执行。** Ollama 智能体与你自己托管的服务器通信，Ollama 页面没有给出隐私声明。OpenAI 集成是云服务，只能用于 OpenAI 官方端点；你开放的实体就是模型可以控制或查询的对象。',
-          'Home Assistant 隐私政策最近更新于 2026 年 8 月 27 日，称除非你选择加入，否则不会向 Analytics 发送任何数据，并且未提及语音数据。它指出 Home Assistant Cloud 是独立的商业服务，适用其提供方自己的隐私政策，PromptQuorum 没有审阅该政策。',
+          '**据文档，使用 Home Assistant Link 时只有音频会发送到云端做语音识别和合成，实际操作仍在你自己的 Home Assistant 上执行。** Ollama 代理连接的是你自建的服务器，Ollama 页面没有另外的隐私声明。OpenAI 集成是云服务，只支持 OpenAI 官方接口。仅启用 “Device control” 时，模型只能触及公开的实体；面向管理员的另一个 “Home Assistant” 工具集可触及全部内容，并且[执行前不会询问](https://www.home-assistant.io/integrations/llm/)。',
+          '[Nabu Casa 隐私页面](https://www.nabucasa.com/privacy/)称其语音服务依托 Microsoft Azure，Nabu Casa 不代理这些请求，也无法访问你的音频和文本，相关隐私最终取决于 Azure 的政策。Home Assistant 隐私政策称，未经你同意不会向 Analytics 发送任何数据，Link 这类商业服务适用提供方自己的政策。',
         ],
         callouts: [
           {
@@ -3224,13 +3451,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+homeAssistantLink: {
+id: 'home-assistant-link',
+title: 'Home Assistant Link（原 Cloud）：价格与功能',
+content: [
+'**Home Assistant Link 是 Nabu Casa 的可选订阅，不含税每月 $6.50 或每年 $65，可试用 31 天。** 使用 Assist 并不需要它。',
+],
+items: [
+'**语音处理。** 为 Assist 提供语音识别和合成，性能较弱的设备就不必自己运行。',
+'**其他权益。** 据[价格页面](https://www.nabucasa.com/pricing/)，包括远程访问、异地备份、Alexa 与 Google Home 语音控制，以及更好的摄像头和音乐串流。',
+'**安全提示。** Nabu Casa 对 2026.12.1 及更早版本[停用了 Link 远程访问](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/)；升级到 2026.12.2 后恢复。',
+],
+note: '名称随 [Home Assistant 2026.12](https://www.home-assistant.io/blog/2026/12/02/release-202612/) 变更。2026.11 及更早版本可能仍显示 Cloud 名称。',
+},
       whoShouldUse: {
         id: 'who-should-use',
         title: '适合哪些人',
         items: [
           '**现有的 Home Assistant 用户**，希望语音控制而不把音频发送到云服务。',
           '**有闲置服务器或 Raspberry Pi 的折腾党**，愿意按语言挑选并调校语音引擎。',
-          '**已经在运行 Ollama 的用户**，想在自家实体上试用 LLM 智能体，并接受其实验性质。',
+          '**已经在运行 Ollama 的用户**，想在自家实体上试用 LLM 智能体，并接受小模型更容易出错。',
         ],
       },
       whoShouldNotUse: {
@@ -3240,7 +3480,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**识别质量与速度。** 上文的耗时来自文档，PromptQuorum 没有测量任何数据。',
           '**LLM 的可靠性。** 文档警告启用控制后较小的模型更容易出错，但出错频率在此未经测试。',
           '**硬件规格。** 文档没有给出运行 Whisper 或 Ollama 模型所需的最低内存或 CPU，也没有推荐具体模型。',
-          '**云端数据处理。** 未审阅 Nabu Casa 的隐私政策和数据保留条款。',
+          '**隐私声明。** Nabu Casa 与 Microsoft Azure 关于语音数据的说明只是查阅过，未经审计。',
         ],
       },
       vsAlternatives: {
@@ -3276,7 +3516,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: '使用 Assist 需要 LLM 吗？',
-            a: '不需要。内置的语句匹配无需 LLM 就能处理设备指令；LLM 智能体是可选的，Ollama 页面称其控制 Home Assistant 的功能属于实验性质。',
+            a: '不需要。内置的语句匹配无需 LLM 即可处理设备命令；LLM 代理是可选的，要控制设备还需支持工具调用的模型。',
           },
           {
             q: 'Speech-to-Phrase 有哪些做不到的事？',
@@ -3284,27 +3524,39 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Ollama 能和语句触发器一起用吗？',
-            a: '不能，Ollama 页面说明该集成不支持语句触发器。对于小模型，它建议用同一模型建立两个 Ollama 集成：一个不带控制用于对话，一个带控制用于指令。',
+            a: '能。Home Assistant 会先检查你的语句触发器，匹配时直接应答，不经过 Ollama 代理。对于启用工具后闲聊变差的小模型，Ollama 页面建议用同一模型另建一个不带工具的代理。',
           },
           {
             q: 'Assist 支持我的语言吗？',
-            a: '语言支持分别针对本地处理和 Home Assistant Cloud 评级，分“不支持”到“完全支持”四档；请先查看你的语言与引擎对应的表格。',
+            a: '语言支持分别针对本地处理和 Home Assistant Link 评级，分“不支持”到“完全支持”四档；请先查看你的语言与引擎对应的表格。',
           },
           {
             q: '手机能监听唤醒词吗？',
-            a: '语音页面称 Android 手机可使用唤醒词检测，示例为“Hey Jarvis”和“Hey Nabu”，并未描述 iPhone 上的该功能。',
+            a: 'Android 上可以，但属于实验功能：检测在手机上完成，例如 “Hey Jarvis” 和 “Hey Nabu”，会增加耗电。iPhone 方面，文档介绍的是用 iOS“语音控制”触发 Assist 快捷指令。',
           },
           {
             q: 'OpenAI 集成是免费的吗？',
             a: '不是。文档称它是需要 API 密钥的付费服务，并建议关注费用、设置用量上限。',
           },
+{
+q: 'Home Assistant Cloud（Home Assistant Link）多少钱？',
+a: 'Nabu Casa 标价为不含税每月 $6.50 或每年 $65，先试用 31 天。Home Assistant 本身和本地 Assist 免费。',
+},
+{
+q: '哪种语音识别方案识别效果最好？',
+a: '文档没有公布准确率排名。固定命令、追求速度可用 Speech-to-Phrase；硬件强、需要自由表达用 Whisper；不想添硬件可用 Link。效果因语言而异。',
+},
+{
+q: '什么是下一代语音？',
+a: '自 2026.12 起在 Home Assistant Labs 提供的预览功能：用你硬件上的更大模型复核唤醒词，并支持把唤醒词和命令一口气说完。',
+},
         ],
       },
       verdict: {
         id: 'verdict',
         title: '结论',
         content:
-          'Assist 是为 Home Assistant 系统添加语音控制的一种持续活跃开发的方式，既有文档完备的纯本地路线，也有可选的云端和 LLM 路线。代价是需要先有 Home Assistant 安装，完整的本地流水线要求 Home Assistant OS，据文档，Whisper 在小型开发板上较慢，LLM 控制仍属实验性。它适合希望语音留在家中、并愿意调校的现有 Home Assistant 用户；如果你想要独立的语音助手，请看上面的替代方案。',
+          'Assist 是为 Home Assistant 系统增加语音控制的一条持续活跃开发的路径，文档给出了离线方案，云端和 LLM 路线为可选。代价是：需要先部署 Home Assistant，完整本地流水线要求 Home Assistant OS，据文档 Whisper 在小型开发板上较慢，LLM 控制效果取决于模型能否用好工具。适合希望语音数据留在家中、愿意动手调校的现有 Home Assistant 用户；想要独立语音助手的人应看看上面的替代品。',
       },
       sources: {
         id: 'sources',
@@ -3312,15 +3564,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Assist 语音控制](https://www.home-assistant.io/voice_control/) — 概览、支持的设备和语言.',
           '[本地语音助手指南](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/) — Speech-to-Phrase、Whisper、Piper 与耗时.',
-          '[Home Assistant Cloud 语音设置](https://www.home-assistant.io/voice_control/voice_remote_cloud_assistant/) — 哪些数据会发送到云端.',
+          '[使用 Home Assistant Link 设置语音](https://www.home-assistant.io/voice_control/voice_remote_cloud_assistant/) — 哪些内容发送到云端。',
           '[Ollama 集成](https://www.home-assistant.io/integrations/ollama/) — 要求、工具支持与限制.',
           '[OpenAI Conversation 集成](https://www.home-assistant.io/integrations/openai_conversation/) — 云服务与付费 API.',
           '[Wyoming Protocol 集成](https://www.home-assistant.io/integrations/wyoming/) — 支持的语音服务与设置.',
           '[Voice Preview Edition](https://www.home-assistant.io/voice-pe/) — 价格、唤醒词与本地处理.',
           '[安装](https://www.home-assistant.io/installation/) — Home Assistant OS 与容器.',
-          '[Nabu Casa 定价](https://www.nabucasa.com/pricing/) — Home Assistant Cloud 价格与试用.',
+          '[Nabu Casa 价格](https://www.nabucasa.com/pricing/) — Home Assistant Link 的价格、权益与试用。',
           '[Home Assistant 隐私政策](https://www.home-assistant.io/privacy/) — 分析数据与云服务适用范围.',
-          '[Home Assistant Core 2026.10.3](https://github.com/home-assistant/core/releases/tag/2026.10.3) — 发布日期与许可证.',
+          '[Home Assistant Core 2026.12.2](https://github.com/home-assistant/core/releases/tag/2026.12.2) — 发布日期与许可证。',
+'[Home Assistant 2026.12 版本说明](https://www.home-assistant.io/blog/2026/12/02/release-202612/) — 更名为 Link、下一代语音、语音定时器。',
+'[Voice support 集成](https://www.home-assistant.io/integrations/voice_support/) — 下一代语音预览。',
+'[LLM 集成](https://www.home-assistant.io/integrations/llm/) — 对话代理的工具集。',
+'[2026.12.2 重要安全更新](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/) — 受影响版本与远程访问。',
+'[Nabu Casa 隐私说明](https://www.nabucasa.com/privacy/) — 语音数据处理。',
         ],
       },
       relatedReading: {
@@ -3332,6 +3589,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Ollama 评测](/zh/power-local-llm/ollama-review) — Ollama 集成所连接的本地 LLM 服务器。',
           '[语音与音频工具对比](/zh/power-local-llm/local-llm-voice-audio-compared) — 本文所属的类别对比。',
           '[本地 LLM 软件目录](/zh/directory) — 本地 AI 工具的完整目录。',
+'[Home Generative Agent 评测](/zh/power-local-llm/home-generative-agent-review) — 可为 Home Assistant 添加的 AI 代理。',
+'[OpenVoiceOS 评测](/zh/power-local-llm/openvoiceos-review) — 独立运行的开源语音平台。',
         ],
       },
     },
@@ -3340,8 +3599,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-24',
-    dateModified: '2026-10-24',
-    next_refresh_due: '2027-04-24',
+    dateModified: '2026-12-18',
+    next_refresh_due: '2027-06-18',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/home-assistant-assist-review-hero-ko.webp',
     title: 'Home Assistant Assist 리뷰: 로컬 음성 제어와 LLM 에이전트',
@@ -3372,19 +3631,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Voice Preview Edition',
     ],
     leadAnswerBlock:
-      '**Assist(2026년 10월 23일 출시된 Home Assistant Core 2026.10.3에 포함)는 스마트홈 플랫폼 Home Assistant의 음성 비서이며, 모든 것을 내 하드웨어에서 실행할 수 있습니다.** 독립 실행형 앱이 아닙니다. 완전한 로컬 파이프라인에는 Home Assistant OS가 필요하고, LLM 에이전트는 선택 사항이자 일부는 실험 단계인 추가 기능입니다. 여기의 모든 서술은 테스트가 아니라 프로젝트 문서에서 나온 것입니다.',
+      '**Home Assistant에 내장된 음성 비서 Assist(버전 2026.12.2, 2026년 12월 10일 출시)는 모든 것을 내 하드웨어에서 실행할 수 있습니다.** 완전한 로컬 파이프라인에는 Home Assistant OS가 필요하고 AI 에이전트는 선택 사항입니다. 이 리뷰는 테스트가 아닌 문서를 근거로 합니다.',
     quickAnswerTop: {
       ko: {
         question: 'Assist는 완전히 오프라인으로 동작하나요?',
         answer:
-          '문서에 따르면 그렇습니다. 음성 인식, 음성 출력, 웨이크 워드 감지를 모두 내 하드웨어에서 실행할 수 있으며, 로컬 가이드에는 "Your spoken commands never leave your home."라고 적혀 있습니다. Home Assistant Cloud와 클라우드 LLM은 선택 가능한 대안입니다.',
+          '문서에 따르면 가능합니다. 음성 인식, 음성 출력, 호출어 감지를 모두 내 하드웨어에서 실행할 수 있으며 로컬 가이드는 "Your spoken commands never leave your home."이라고 설명합니다. Home Assistant Link(이전 Home Assistant Cloud)와 클라우드 LLM은 선택 가능한 대안입니다.',
         bullets: [
           '내장 문장만으로 LLM 없이 기기와 구역을 제어합니다.',
           'Speech-to-Phrase는 빠르지만 범위가 제한된 로컬 인식이고, Whisper는 개방형 인식입니다.',
           'Wyoming 프로토콜이 인식·음성·웨이크 워드 엔진을 다른 컴퓨터에 있는 것까지 포함해 연결합니다.',
           '그 위에서 Ollama와 OpenAI를 대화 에이전트로 쓸 수 있습니다.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -3416,6 +3675,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         label: '데이터 흐름과 개인정보',
         anchor: 'privacy',
       },
+{
+label: 'Home Assistant Link(Cloud)',
+anchor: 'home-assistant-link',
+},
       {
         label: '이런 분께 적합합니다',
         anchor: 'who-should-use',
@@ -3461,17 +3724,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          '유지 관리: 저장소의 마지막 푸시는 2026년 10월 24일이어서 방치된 프로젝트 경고는 해당하지 않습니다.',
-          '라이선스: Apache-2.0 오픈소스로 무료로 실행할 수 있으며, 비용이 드는 것은 Home Assistant Cloud와 일부 음성 하드웨어뿐입니다.',
+          '유지 관리: 2026.12.2가 2026년 12월 10일에 출시되었고 저장소에는 2026년 12월 18일에도 푸시가 있었으므로 방치 프로젝트 경고는 해당하지 않습니다.',
+          '라이선스: Apache-2.0 오픈소스로 무료로 실행할 수 있으며, 비용이 드는 것은 Home Assistant Link와 일부 음성 하드웨어뿐입니다.',
           '이력: Assist는 Home Assistant 2023.2에서 도입되었고, Ollama 연동은 2024.4에서 이어졌습니다.',
           '범위: 더 큰 플랫폼 안의 음성 계층이므로 Home Assistant 서버를 운영하고 있거나 운영해야 합니다.',
-          'LLM으로 집을 제어하는 기능은 실험적이며 도구를 지원하는 모델에서만 동작합니다.',
+          'LLM을 통한 가정 제어는 "Device control" 도구 세트를 사용하며 도구를 지원하는 모델에서만 작동합니다.',
+'Home Assistant Cloud는 이제 Home Assistant Link입니다. 2026.12 릴리스 노트에 따르면 같은 서비스의 새 이름입니다.',
+'보안: 2026년 12월 11일 공지된 치명적 취약점을 수정한 2026.12.2 이상으로 업데이트하십시오.',
         ],
         callouts: [
           {
             type: 'note',
             text:
-              '이 리뷰는 2026년 10월 24일에 확인한 Home Assistant 문서, GitHub 릴리스 페이지, Nabu Casa 페이지를 근거로 합니다. PromptQuorum은 이 파이프라인을 설치하거나 시간을 측정하지 않았으므로 인식 품질, 지연 시간, LLM 신뢰도는 평가하지 않습니다.',
+              '이 리뷰는 Home Assistant 문서와 릴리스 노트, GitHub 릴리스 페이지, Nabu Casa 페이지를 2026년 12월 18일에 확인하여 작성했습니다. PromptQuorum은 파이프라인을 설치하거나 시간을 측정하지 않았으므로 인식 품질, 지연 시간, LLM 신뢰성은 평가하지 않습니다.',
           },
         ],
       },
@@ -3509,9 +3774,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '입수 방법': '[Voice Preview Edition](https://www.home-assistant.io/voice-pe/): 권장 소비자가 세금 별도 69달러 또는 세금 포함 59유로',
           },
           {
-            '옵션': 'Home Assistant Cloud',
-            '입수 방법': '[Nabu Casa](https://www.nabucasa.com/pricing/): 세금 별도 월 7.50유로 또는 연 75유로, 31일 체험',
-          },
+'옵션': 'Home Assistant Link',
+'입수 방법': '[Nabu Casa](https://www.nabucasa.com/pricing/): 월 $6.50 또는 연 $65(세금 별도), 31일 체험',
+},
           {
             '옵션': '웹사이트',
             '입수 방법': '[home-assistant.io/voice_control](https://www.home-assistant.io/voice_control/)',
@@ -3526,7 +3791,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         note:
-          '검토한 버전: Home Assistant Core 2026.10.3, GitHub 기준 2026년 10월 23일 출시. 가격은 2026년 10월 24일 기준 Voice Preview Edition 및 Nabu Casa 페이지의 표기이며, Nabu Casa 페이지가 제공하는 다른 통화는 확인하지 않았습니다.',
+          '검토 버전: Home Assistant Core 2026.12.2, GitHub 기준 2026년 12월 10일 출시, 마지막 코드 푸시는 2026년 12월 18일입니다. [치명적 취약점](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/)을 수정하므로 업데이트하십시오. 가격은 2026년 12월 18일 게시 기준이며 Nabu Casa 페이지에서는 다른 통화도 선택할 수 있습니다.',
       },
       requirements: {
         id: 'requirements',
@@ -3549,15 +3814,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '항목': 'LLM 에이전트',
-            '출처의 설명': '네트워크로 접근 가능한 Ollama 서버. 도구를 지원하는 모델만 집을 제어 가능',
+            '출처의 설명': '네트워크의 Ollama 서버. 도구 지원 모델만 "Device control" 사용 가능',
           },
           {
             '항목': '노출 엔티티',
-            '출처의 설명': 'Ollama는 25개 미만 권장. 컨텍스트 창 기본값은 Home Assistant 8k, Ollama 2k',
+            '출처의 설명': '필요한 것만 노출. Ollama 컨텍스트 창 기본 8192토큰, 최소 2048',
           },
           {
             '항목': '웨이크 워드',
-            '출처의 설명': 'Voice Preview Edition: 기기에서 "Okay Nabu", "Hey Jarvis", "Hey Mycroft" 감지. Wyoming용으로 openWakeWord도 명시',
+            '출처의 설명': 'Voice Preview Edition: 기기에서 "Okay Nabu", "Hey Jarvis", "Hey Mycroft" 감지. openWakeWord는 Wyoming으로 연동',
           },
         ],
         note: '품질은 언어마다 다르므로 하드웨어를 구입하기 전에 각 옵션의 언어 지원표를 확인하세요.',
@@ -3577,7 +3842,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: '음성 비서 만들기',
-            whyItMatters: '설정의 음성 비서에서 음성 엔진과 대화 에이전트(내장 또는 Ollama 같은 LLM)를 고릅니다.',
+            whyItMatters: '설정의 음성 비서에서 음성 엔진과 대화 에이전트(내장 에이전트 또는 Ollama 같은 LLM)를 선택합니다. "명령을 로컬에서 우선 처리"를 켜면 내장 에이전트가 각 명령을 먼저 시도합니다.',
           },
           {
             title: '마이크 추가',
@@ -3594,9 +3859,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**내장 및 사용자 지정 문장.** 커뮤니티가 기여한 문장이 조명 켜기 같은 명령을 처리하며, custom_sentences에 직접 문장을 추가해 intent_script로 처리하거나 문장 트리거(sentence trigger)로 자동화를 시작할 수 있습니다.',
           '**Wyoming 서비스.** Wyoming Protocol 연동은 Speech-to-Phrase, Whisper, Piper, openWakeWord를 연결하고 네트워크의 다른 기기에 있는 서비스를 가리킬 수도 있어 Whisper처럼 무거운 엔진에 도움이 됩니다.',
-          '**LLM 대화 에이전트.** Ollama와 OpenAI는 Assist API를 통해 응답할 수 있고, 제어를 켜면 노출한 엔티티에 대해 동작할 수 있습니다.',
+          '**LLM 대화 에이전트.** Ollama와 OpenAI 에이전트는 더 자유로운 표현을 이해하며, "Device control" 도구 세트를 켜면 노출한 엔터티를 조회하고 제어할 수 있습니다.',
           '**음성 하드웨어.** 음성 페이지에는 Voice Preview Edition 외에 ESPHome ESP32 위성 기기(13달러짜리 자작 구성), x64 또는 ARM64 시스템용 실험적 Linux-Voice-Assistant, 아날로그 전화 구성이 소개되어 있습니다.',
           '**튜닝.** Whisper와 Piper의 미세 조정 옵션은 각 앱의 문서 페이지에 있습니다.',
+'**로컬 명령 우선.** 로컬 우선 처리를 켜면 내장 에이전트가 이해하지 못하는 명령만 AI 에이전트로 전달됩니다.',
+'**차세대 음성(미리보기).** 2026.12에 Labs에 추가되었습니다. 내 하드웨어의 [Voice support](https://www.home-assistant.io/integrations/voice_support/) 앱이 호출어를 다시 확인하고, 알림음을 없애며, 말이 끝난 시점을 감지합니다. "Okay Nabu", "Hey Jarvis", "Hey Mycroft"를 확인하며 Voice Preview Edition에는 베타 펌웨어가 필요합니다. Home Assistant와 앱은 암호화되지 않은 HTTP로 통신하므로 문서는 신뢰할 수 있는 네트워크에 두라고 안내합니다.',
+'**음성 타이머.** 2026.12부터 ESPHome 음성 위성의 타이머가 Home Assistant에 표시되어 시간 추가, 일시 정지, 취소가 가능합니다.',
         ],
         note: '음성 페이지에 따르면 스크립트를 LLM에 노출하고 AI 성격을 설정할 수 있습니다.',
       },
@@ -3604,8 +3872,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: '데이터 흐름과 개인정보',
         content: [
-          '**문서에 따르면 Home Assistant Cloud를 쓸 때 음성 인식과 음성 합성을 위해 오디오만 Nabu Casa로 전송되고, 실제 동작은 계속 내 Home Assistant에서 실행됩니다.** Ollama 에이전트는 직접 호스팅하는 서버와 통신하며 Ollama 페이지에는 개인정보 관련 설명이 없습니다. OpenAI 연동은 OpenAI 공식 엔드포인트에서만 동작하는 클라우드 서비스이며, 노출한 엔티티가 모델이 제어하거나 조회할 수 있는 대상입니다.',
-          '2026년 8월 27일에 업데이트된 Home Assistant 개인정보 처리방침은 동의하지 않는 한 Analytics로 아무것도 전송되지 않는다고 하며 음성 데이터는 언급하지 않습니다. 또한 Home Assistant Cloud는 제공업체 자체의 개인정보 처리방침을 따르는 별도의 상용 서비스라고 밝히며, PromptQuorum은 그 방침을 검토하지 않았습니다.',
+          '**문서에 따르면 Home Assistant Link를 쓰면 음성 인식과 음성 합성을 위해 오디오만 클라우드로 전송되고 실제 동작은 내 Home Assistant에서 실행됩니다.** Ollama 에이전트는 직접 운영하는 서버와 통신하며 Ollama 페이지에는 별도의 개인정보 설명이 없습니다. OpenAI 통합은 공식 OpenAI 엔드포인트에서만 작동하는 클라우드 서비스입니다. "Device control"만 켜면 모델은 노출한 엔터티에만 접근하지만, 관리자용 별도 도구 세트 "Home Assistant"는 전체에 접근하며 [묻지 않고 실행합니다](https://www.home-assistant.io/integrations/llm/).',
+          '[Nabu Casa 개인정보 페이지](https://www.nabucasa.com/privacy/)는 음성 서비스가 Microsoft Azure를 사용하고, Nabu Casa는 요청을 중계하지 않으며 오디오와 텍스트에 접근할 수 없고, 해당 서비스의 개인정보 보호는 결국 Azure 정책에 달려 있다고 설명합니다. Home Assistant 개인정보 처리방침은 동의하지 않으면 Analytics로 아무것도 보내지 않으며 Link 같은 상용 서비스는 제공자의 정책을 따른다고 밝힙니다.',
         ],
         callouts: [
           {
@@ -3614,13 +3882,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+homeAssistantLink: {
+id: 'home-assistant-link',
+title: 'Home Assistant Link(구 Cloud): 가격과 추가 기능',
+content: [
+'**Home Assistant Link는 Nabu Casa의 선택형 구독으로, 세금 별도 월 $6.50 또는 연 $65이며 31일 체험이 있습니다.** Assist에 필수는 아닙니다.',
+],
+items: [
+'**음성 처리.** Assist의 음성 인식과 합성을 맡아 성능이 낮은 기기에서 실행하지 않아도 됩니다.',
+'**기타 혜택.** [가격 페이지](https://www.nabucasa.com/pricing/)에 따르면 원격 접속, 외부 백업, Alexa와 Google Home 음성 제어, 향상된 카메라 및 음악 스트리밍이 포함됩니다.',
+'**보안 참고.** Nabu Casa는 2026.12.1 이하 버전의 [Link 원격 접속을 차단했습니다](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/). 2026.12.2에서는 다시 작동합니다.',
+],
+note: '이름은 [Home Assistant 2026.12](https://www.home-assistant.io/blog/2026/12/02/release-202612/)에서 바뀌었습니다. 2026.11 이하 버전에는 Cloud 이름이 표시될 수 있습니다.',
+},
       whoShouldUse: {
         id: 'who-should-use',
         title: '이런 분께 적합합니다',
         items: [
           '**기존 Home Assistant 사용자**로, 오디오를 클라우드 서비스로 보내지 않고 음성으로 제어하고 싶은 분.',
           '**남는 서버나 Raspberry Pi가 있는 제작자**로, 언어별로 음성 엔진을 고르고 조정할 의향이 있는 분.',
-          '**이미 Ollama를 운영 중인 분**으로, 실험 단계라는 점을 감수하고 집 안 엔티티에 LLM 에이전트를 시험해 보려는 분.',
+          '**이미 Ollama를 운영 중인 분**으로, 작은 모델일수록 실수가 많다는 점을 감수하고 집 안 엔티티에 LLM 에이전트를 시험해 보려는 분.',
         ],
       },
       whoShouldNotUse: {
@@ -3630,7 +3911,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**인식 품질과 속도.** 위의 소요 시간은 문서의 수치이며 PromptQuorum은 아무것도 측정하지 않았습니다.',
           '**LLM 신뢰도.** 제어를 켜면 작은 모델이 더 많이 실수한다고 문서가 경고하지만, 그 빈도는 여기서 테스트하지 않았습니다.',
           '**하드웨어 사양.** Whisper나 Ollama 모델에 필요한 최소 RAM이나 CPU가 제시되지 않았고 권장 모델도 없습니다.',
-          '**클라우드 데이터 처리.** Nabu Casa의 개인정보 처리방침과 보관 조건은 검토하지 않았습니다.',
+          '**개인정보 관련 설명.** 음성 데이터에 관한 Nabu Casa와 Microsoft Azure의 설명은 읽었을 뿐 감사하지 않았습니다.',
         ],
       },
       vsAlternatives: {
@@ -3666,7 +3947,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Assist를 쓰려면 LLM이 필요한가요?',
-            a: '아니요. 내장 문장 매칭이 LLM 없이 기기 명령을 처리합니다. LLM 에이전트는 선택 사항이며, Ollama 페이지는 Home Assistant 제어 기능을 실험적이라고 설명합니다.',
+            a: '아닙니다. 내장 문장 인식이 LLM 없이 기기 명령을 처리합니다. LLM 에이전트는 선택 사항이며 기기를 제어하려면 도구를 지원하는 모델이 필요합니다.',
           },
           {
             q: 'Speech-to-Phrase가 못 하는 것은 무엇인가요?',
@@ -3675,27 +3956,39 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             q: 'Ollama는 문장 트리거와 함께 쓸 수 있나요?',
             a:
-              '아니요. Ollama 페이지에 따르면 이 연동은 문장 트리거와 함께 동작하지 않습니다. 작은 모델의 경우 같은 모델로 Ollama 연동을 두 개 만들어, 하나는 제어 없이 대화용으로, 다른 하나는 제어를 켜서 명령용으로 쓰도록 제안합니다.',
+              '네. Home Assistant는 문장 트리거를 먼저 확인하며, 일치하면 Ollama 에이전트를 거치지 않고 응답합니다. 도구를 켜면 대화가 서툰 소형 모델에는 같은 모델로 도구 없는 두 번째 에이전트를 만들 것을 Ollama 페이지가 권합니다.',
           },
           {
             q: 'Assist가 내 언어에서 동작하나요?',
-            a: '언어 지원은 로컬 처리와 Home Assistant Cloud를 각각 따로 "지원 안 함"부터 "완전 지원"까지 4단계로 평가합니다. 먼저 내 언어와 엔진에 해당하는 표를 확인하세요.',
+            a: '언어 지원은 로컬 처리와 Home Assistant Link를 각각 따로 "지원 안 함"부터 "완전 지원"까지 4단계로 평가합니다. 먼저 내 언어와 엔진에 해당하는 표를 확인하세요.',
           },
           {
             q: '스마트폰이 웨이크 워드를 들을 수 있나요?',
-            a: '음성 페이지에 따르면 Android 폰은 웨이크 워드 감지를 사용할 수 있고 예로 "Hey Jarvis"와 "Hey Nabu"가 나오지만, iPhone에 대해서는 이 기능을 설명하지 않습니다.',
+            a: 'Android에서는 실험 기능으로 가능합니다. 감지는 휴대전화에서 이루어지며 "Hey Jarvis", "Hey Nabu"가 예시이고 배터리를 소모합니다. iPhone은 문서에서 iOS 음성 명령(Voice Control)으로 Assist 단축어를 실행하는 방법을 설명합니다.',
           },
           {
             q: 'OpenAI 연동은 무료인가요?',
             a: '아니요. 문서는 API 키가 필요한 유료 서비스라고 설명하며 비용을 모니터링하고 사용량 한도를 설정하라고 권합니다.',
           },
+{
+q: 'Home Assistant Cloud(Home Assistant Link) 가격은 얼마입니까?',
+a: 'Nabu Casa는 31일 체험 후 세금 별도 월 $6.50 또는 연 $65로 안내합니다. Home Assistant와 로컬 Assist는 무료입니다.',
+},
+{
+q: '어떤 음성 인식 방식이 가장 잘 알아듣습니까?',
+a: '문서는 정확도 순위를 공개하지 않습니다. 정해진 명령으로 빠르게 제어하려면 Speech-to-Phrase, 강력한 하드웨어에서 자유로운 발화는 Whisper, 추가 하드웨어 없이는 Link를 선택합니다. 품질은 언어에 따라 다릅니다.',
+},
+{
+q: '차세대 음성이란 무엇입니까?',
+a: '2026.12부터 Home Assistant Labs에서 제공하는 미리보기로, 내 하드웨어의 더 큰 모델로 호출어를 다시 확인하며 호출어와 명령을 한 번에 말할 수 있습니다.',
+},
         ],
       },
       verdict: {
         id: 'verdict',
         title: '결론',
         content:
-          'Assist는 Home Assistant 시스템에 음성 제어를 더하는, 활발히 개발되는 방법으로, 문서화된 완전 로컬 경로와 선택 가능한 클라우드·LLM 경로를 갖추고 있습니다. 반면 Home Assistant 설치가 필요하고, 완전한 로컬 파이프라인에는 Home Assistant OS가 필요하며, 문서에 따르면 작은 보드에서는 Whisper가 느리고, LLM 제어는 실험적입니다. 음성을 집 안에 두고 조정할 의향이 있는 기존 Home Assistant 사용자에게 맞고, 독립형 음성 비서를 찾는다면 위의 대안을 살펴보세요.',
+          'Assist는 Home Assistant 시스템에 음성 제어를 더하는, 활발히 개발 중인 방법입니다. 문서에는 오프라인 구성이 설명되어 있고 클라우드와 LLM 경로는 선택 사항입니다. 반면 Home Assistant 설치가 필요하고 완전한 로컬 파이프라인에는 Home Assistant OS가 있어야 하며, 문서에 따르면 소형 보드에서는 Whisper가 느리고 LLM 제어는 도구를 잘 다루는 모델에 달려 있습니다. 음성을 집 안에 두고 싶고 조정을 감수할 기존 Home Assistant 사용자에게 적합합니다. 독립형 음성 비서를 원한다면 위의 대안을 살펴보십시오.',
       },
       sources: {
         id: 'sources',
@@ -3703,15 +3996,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Assist 음성 제어](https://www.home-assistant.io/voice_control/) — 개요, 지원 기기 및 언어.',
           '[로컬 음성 비서 가이드](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/) — Speech-to-Phrase, Whisper, Piper 및 소요 시간.',
-          '[Home Assistant Cloud 음성 설정](https://www.home-assistant.io/voice_control/voice_remote_cloud_assistant/) — 클라우드로 전송되는 데이터.',
+          '[Home Assistant Link 음성 설정](https://www.home-assistant.io/voice_control/voice_remote_cloud_assistant/) — 클라우드로 전송되는 내용.',
           '[Ollama 연동](https://www.home-assistant.io/integrations/ollama/) — 요구 사항, 도구 지원, 제약.',
           '[OpenAI Conversation 연동](https://www.home-assistant.io/integrations/openai_conversation/) — 클라우드 서비스와 유료 API.',
           '[Wyoming Protocol 연동](https://www.home-assistant.io/integrations/wyoming/) — 지원 음성 서비스와 설정.',
           '[Voice Preview Edition](https://www.home-assistant.io/voice-pe/) — 가격, 웨이크 워드, 로컬 처리.',
           '[설치](https://www.home-assistant.io/installation/) — Home Assistant OS와 컨테이너.',
-          '[Nabu Casa 요금](https://www.nabucasa.com/pricing/) — Home Assistant Cloud 가격과 체험.',
+          '[Nabu Casa 가격](https://www.nabucasa.com/pricing/) — Home Assistant Link 가격, 혜택, 체험.',
           '[Home Assistant 개인정보 처리방침](https://www.home-assistant.io/privacy/) — 분석 데이터와 클라우드 적용 범위.',
-          '[Home Assistant Core 2026.10.3](https://github.com/home-assistant/core/releases/tag/2026.10.3) — 출시일과 라이선스.',
+          '[Home Assistant Core 2026.12.2](https://github.com/home-assistant/core/releases/tag/2026.12.2) — 출시일과 라이선스.',
+'[Home Assistant 2026.12 릴리스 노트](https://www.home-assistant.io/blog/2026/12/02/release-202612/) — Link 개명, 차세대 음성, 음성 타이머.',
+'[Voice support 통합](https://www.home-assistant.io/integrations/voice_support/) — 차세대 음성 미리보기.',
+'[LLM 통합](https://www.home-assistant.io/integrations/llm/) — 대화 에이전트 도구 세트.',
+'[2026.12.2 긴급 보안 업데이트](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/) — 영향 버전과 원격 접속.',
+'[Nabu Casa 개인정보](https://www.nabucasa.com/privacy/) — 음성 데이터 처리.',
         ],
       },
       relatedReading: {
@@ -3723,6 +4021,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Ollama 리뷰](/ko/power-local-llm/ollama-review) — Ollama 연동이 접속하는 로컬 LLM 서버.',
           '[음성·오디오 도구 비교](/ko/power-local-llm/local-llm-voice-audio-compared) — 이 리뷰가 속한 카테고리 비교.',
           '[로컬 LLM 소프트웨어 디렉터리](/ko/directory) — 로컬 AI 도구의 전체 목록.',
+'[Home Generative Agent 리뷰](/ko/power-local-llm/home-generative-agent-review) — Home Assistant에 추가하는 AI 에이전트.',
+'[OpenVoiceOS 리뷰](/ko/power-local-llm/openvoiceos-review) — 독립형 오픈소스 음성 플랫폼.',
         ],
       },
     },

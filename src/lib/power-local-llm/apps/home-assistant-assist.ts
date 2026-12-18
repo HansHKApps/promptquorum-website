@@ -6,7 +6,9 @@
 // (home-assistant/core: license Apache-2.0, latest release 2026.10.3 published 2026-10-23, last push 2026-10-24; HAOS images such as
 // haos_green / haos_rpi4-64 / haos_generic-x86-64 / haos_ova are Release assets of home-assistant/operating-system).
 // Prices (as listed, never converted): Voice Preview Edition MSRP $69 excl. tax or EUR 59 incl. tax; Home Assistant Cloud EUR 7.50/month
-// or EUR 75/year excl. tax, 31-day trial (the Nabu Casa page also offers USD/CAD/GBP selectors; not checked).
+// or EUR 75/year tax included, 31-day trial (the Nabu Casa page also offers USD/CAD/GBP selectors; not checked).
+// Re-verified 2026-12-18: release 2026.12.2 (published 2026-12-10), repo pushed 2026-12-18; Home Assistant Cloud renamed Home Assistant Link
+// (2026.12): USD 6.50/month or 65/year excl. tax, EUR 7.50 / 75 with tax included (nabucasa.com/pricing price data).
 // No hands-on test. Install effort: Home Assistant OS is flashed or imported as an image (no terminal needed), then Whisper/Piper are
 // added as apps in the UI; Container installs have no apps. Rated terminal-setup because the local voice pipeline is a multi-step,
 // multi-service setup on dedicated hardware or a VM, not a double-click install.
@@ -25,7 +27,7 @@ export const app: ToolRecord = {
   license: 'Apache-2.0',
   price: 'free', // software is free; Home Assistant Cloud, the OpenAI API and the Voice Preview Edition hardware are optional paid extras
   hardware: { ramGb: null, vramGb: null, cpuOnly: null, variesByModel: true }, // docs give timings (Whisper ~8 s on Raspberry Pi 4, <1 s on Intel NUC) but no minimum RAM/VRAM
-  stars: 91694, // github.com/home-assistant/core, GitHub API 2026-10-24
+  stars: 92996, // github.com/home-assistant/core, GitHub API 2026-10-24
   addedDate: '2026-10-24',
   status: 'listed',
   uses: ['audio', 'agent'],
@@ -54,12 +56,12 @@ export const app: ToolRecord = {
   // a missing key = not stated there, never false (barge-in and telephony are not described for Assist).
   compare: { fullyLocal: true, customLlm: true },
   pqReview: {
-    date: '2026-10-24',
-    version: '2026.10.3',
-    versionSourceUrl: 'https://github.com/home-assistant/core/releases/tag/2026.10.3',
+    date: '2026-12-18',
+    version: '2026.12.2',
+    versionSourceUrl: 'https://github.com/home-assistant/core/releases/tag/2026.12.2',
   },
-  verdict: 'Best for existing Home Assistant users who want voice control that can stay in the house; limited by the need for a Home Assistant install (Home Assistant OS for the full local pipeline), Whisper being slower on small boards per the docs, experimental LLM control and timings and quality PromptQuorum could not test.',
-  lastVerifiedDate: '2026-10-24',
-  lastUpstreamUpdate: '2026-10-24', // GitHub API: repo pushed_at 2026-10-24 (latest release 2026.10.3 on 2026-10-23), read 2026-10-24
+  verdict: 'Best for existing Home Assistant users who want voice control that can stay in the house; limited by the need for a Home Assistant install (Home Assistant OS for the full local pipeline), Whisper being slower on small boards per the docs, LLM control that depends on a tool-capable model and timings and quality PromptQuorum could not test.',
+  lastVerifiedDate: '2026-12-18',
+  lastUpstreamUpdate: '2026-12-18', // GitHub API: repo pushed_at 2026-12-18 (latest release 2026.12.2 on 2026-12-10), read 2026-12-18
   lastUpstreamUpdateSource: 'https://github.com/home-assistant/core',
 }
