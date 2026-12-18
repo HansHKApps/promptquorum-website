@@ -1,0 +1,446 @@
+
+## 2026-12-18 (vs origin/main)
+- Amical is a free, MIT-licensed dictation app for Mac and Windows: you hold a shortcut, speak, and it types the text into whatever app has the cursor, running a Whisper or Parakeet speech model on your own computer. This review covers what the maker's website, documentation and GitHub repository say,
+- Amical review: free MIT-licensed dictation for Mac and Windows that runs Whisper or Parakeet on your PC, offline after a model download. Not tested.
+- Amical review: free open-source push-to-talk dictation for Mac and Windows with local Whisper or Parakeet. Price, privacy, limits and alternatives.
+- **Amical is a free, MIT-licensed dictation app for Mac and Windows that runs Whisper or Parakeet speech models on your computer and, per its documentation, works offline after a model download.** Version 1.14.2 is dated 11 December 2026. Not hands-on tested.
+- For the desktop app, yes by default: the documentation says transcription runs locally with Whisper or Parakeet, or in the cloud if you sign in, and that it works offline once a local model is set up. Amical Cloud dictation sends more than audio: the version 1.14.2 source code also sends your custom
+- Seven local speech models: six Whisper variants from Tiny (about 78 MB) to Large v3 (about 3.1 GB), plus Parakeet v3 (about 640 MB, 25 European languages).
+- Mac (local models need macOS 15 or newer) and Windows only; the README says Linux is not supported.
+- The documentation says telemetry is off until you choose during setup, and signing in turns it on.
+- Amical is a free, open-source dictation app for Mac and Windows that, per its documentation, runs Whisper or Parakeet on your own computer and works offline after a model download.
+- Local claim: speech recognition runs on the device with Whisper or Parakeet; cloud speech, cloud formatting, sign-in, model downloads and telemetry use the internet.
+- Maintenance: the newest version, 1.14.2, is dated 11 December 2026 and the last push to the repository 14 December 2026, so the project is actively developed.
+- Gaps: no Linux version, local models need macOS 15 or newer, and the AI-formatting pass is marked Alpha.
+- **Amical installs like any desktop app, so no terminal is needed.** Download the installer for your system from the official site or the GitHub release page; a speech model is downloaded inside the app during first-run setup.
+- On your computer with Whisper or Parakeet; optional cloud when signed in
+- 99 per the README, 100+ per the website (not verified)
+- Meetings marked coming soon; dictation is push-to-talk or hands-free
+- The code lives under the GitHub organization amicalhq. The app has a built-in notes window; meeting transcription and voice commands are marked coming soon, and MCP integrations and custom prompts are planned. This review covers dictation.
+- Download the .dmg for Mac or the .exe for Windows from the GitHub release page, or run brew install --cask amical on a Mac.
+- Onboarding offers Cloud (sign-in, no setup) or Local (a Whisper or Parakeet model on your machine, offline) and recommends one based on your hardware.
+- Set the push-to-talk shortcut, click into any text field, hold it, speak and let go; a press shorter than 500 ms is treated as a slip and discarded. The defaults are Fn on a Mac and Ctrl+Win on Windows; adding Space starts and stops hands-free recording.
+- **Context-aware formatting.** An optional AI pass, marked Alpha, shapes output to the active app. Since version 1.14.0 it can run on a built-in local model (Gemma 4 E2B, about 2.8 GB download); Ollama, an OpenAI-compatible server, an OpenRouter key or Amical Cloud also work.
+- **Languages.** 99 languages with Whisper per the README and 25 European languages with Parakeet v3, with automatic language detection; version 1.13.0 added regional variants, which apply to cloud dictation only, and Cantonese.
+- **Personalization.** Custom vocabulary (Amical Cloud dictation can also learn words from your corrections), snippets, a transcription history and per-app presets with polishing and tone settings (Beta); editable custom prompts are marked coming soon.
+- **Notes.** A built-in notes window that you can dictate or type into, with Markdown formatting.
+- **Draft (Alpha).** Speak an instruction, review the generated text, then insert it. The 1.14.0 release added running Draft on a language model; the documentation page still describes it as Amical Cloud only.
+- **Amical runs seven speech models on your computer.** Six are Whisper variants: Tiny (about 78 MB), Base (about 148 MB), Small (about 488 MB), Medium (about 1.5 GB), Large v3 (about 3.1 GB) and Large v3 Turbo (about 1.5 GB). The seventh is Parakeet v3 (about 640 MB) for 25 European languages, with p
+- The README says local speech models need macOS 15 or later on a Mac; it runs them with whisper.cpp, using Metal on macOS and Vulkan on Windows. No RAM or GPU requirement is stated for the speech models, so pick a model that fits your machine. For formatting, you can download Gemma 4 E2B (about 2.8 G
+- **The documentation says Amical can run entirely on your machine, with no data leaving the computer and no account required.** Transcripts, notes, vocabulary and audio files are stored in the app-data folder. Per the documentation, recorded audio is kept by default until you delete it or set a reten
+- Telemetry is a separate matter. Per the documentation, anonymous telemetry covers app launches, errors and performance, is off until you choose during setup, is turned on by signing in and can be switched off under Settings, Advanced. The Report flag on a history entry, available for cloud transcrip
+- Whisper or Parakeet locally
+- Mac and Windows only; local models need macOS 15 or newer.
+- Small models for older machines, larger ones for accuracy, Parakeet v3 for speed.
+- Large v3 needs about 3.1 GB of disk; Parakeet v3 covers European languages only.
+- Marked Alpha; the built-in local model is another download of about 2.8 GB.
+- Version 1.14.2 shipped on 11 December 2026.
+- Meeting transcription, voice commands and custom prompts are not shipped yet.
+- Open source; local Whisper or Parakeet plus optional cloud
+- **People who avoid cloud dictation.** A local Whisper or Parakeet model keeps speech recognition on the computer, per the documentation.
+- **Mac users on macOS 14 or older.** Local models need macOS 15 or newer.
+- **People who sign in and want no telemetry.** Signing in turns it on, per the documentation; switch it off under Settings, Advanced.
+- The FAQ says yes, once you have downloaded a local speech model; the first-run setup needs a connection for that download. Cloud models need a connection. PromptQuorum did not test it offline.
+- Audio is sent only if you choose the cloud model or cloud formatting, per the FAQ, which says nothing else is sent. The version 1.14.2 source code shows that Amical Cloud requests also include custom vocabulary, the previous transcription, the active app’s name, ID and URL, and the text around the c
+- For the Alpha formatting pass, yes: since version 1.14.0 you can download the built-in Gemma 4 E2B model, or connect Ollama, any OpenAI-compatible local server or OpenRouter, which is hosted. For speech, you pick a shipped Whisper variant, Parakeet v3 or the cloud model; bringing your own speech pro
+- How do I download Amical for Windows or Mac?
+- Get the .exe (x64 or arm64) or the .dmg (Apple Silicon or Intel) from the [GitHub release page](https://github.com/amicalhq/amical/releases/latest), or run `brew install --cask amical` on a Mac. The speech model is downloaded inside the app.
+- Is there an Amical app for iPhone or Android?
+- Yes, the maker offers both, and they need an Amical account sign-in. This review and its local-use statements cover the desktop app only.
+- Amical is a good fit if you want free, open-source push-to-talk dictation on a Mac or Windows PC where, per the documentation, Whisper or Parakeet runs on your own computer. It has an MIT license, a free local tier and a release dated 11 December 2026.
+- The caveats are scope and verifiability: no Linux version, macOS 15 for local models, telemetry that signing in switches on, an Alpha formatting pass, and privacy claims that PromptQuorum could not check. Try the free local tier before deciding on Premium.
+- [GitHub Releases](https://github.com/amicalhq/amical/releases) — installer assets, the notes for version 1.14.0 and the release date of version 1.14.2.
+- Amical ist eine kostenlose, MIT-lizenzierte Diktier-App für Mac und Windows: Sie halten ein Tastenkürzel gedrückt, sprechen, und die App tippt den Text in die App, in der gerade der Cursor steht. Dabei läuft ein Whisper- oder Parakeet-Sprachmodell auf Ihrem eigenen Computer. Diese Rezension fasst zu
+- Amical Rezension: kostenloses, MIT-lizenziertes Diktat für Mac und Windows, Whisper oder Parakeet lokal, offline nach Modell-Download. Nicht getestet.
+- Amical Rezension: kostenloses Open-Source-Diktat per Tastenkürzel für Mac und Windows mit lokalem Whisper oder Parakeet. Preis, Datenschutz, Grenzen und Alternativen.
+- **Amical ist eine kostenlose, MIT-lizenzierte Diktier-App für Mac und Windows, die Whisper- oder Parakeet-Sprachmodelle auf Ihrem Computer ausführt und laut Dokumentation nach dem Modell-Download offline funktioniert.** Version 1.14.2 stammt vom 11. Dezember 2026. Nicht selbst getestet.
+- Für die Desktop-App ja, standardmäßig: Laut Dokumentation läuft die Transkription lokal mit Whisper oder Parakeet oder, wenn Sie sich anmelden, in der Cloud, und sie funktioniert offline, sobald ein lokales Modell eingerichtet ist. Das Diktat über Amical Cloud überträgt mehr als Audio: Laut Quellcod
+- Sieben lokale Sprachmodelle: sechs Whisper-Varianten von Tiny (etwa 78 MB) bis Large v3 (etwa 3,1 GB) sowie Parakeet v3 (etwa 640 MB, 25 europäische Sprachen).
+- Nur Mac (lokale Modelle brauchen macOS 15 oder neuer) und Windows; laut README wird Linux nicht unterstützt.
+- Laut Dokumentation ist die Telemetrie aus, bis Sie bei der Einrichtung wählen; eine Anmeldung schaltet sie ein.
+- Amical ist eine kostenlose Open-Source-Diktier-App für Mac und Windows, die laut Dokumentation Whisper oder Parakeet auf Ihrem eigenen Computer ausführt und nach dem Modell-Download offline funktioniert.
+- Lokale Aussage: Die Spracherkennung läuft mit Whisper oder Parakeet auf dem Gerät; Cloud-Spracherkennung, Cloud-Formatierung, Anmeldung, Modell-Downloads und Telemetrie nutzen das Internet.
+- Pflege: Version 1.14.2 erschien am 11. Dezember 2026 und das Repository wurde am 14. Dezember 2026 aktualisiert, das Projekt wird also aktiv entwickelt.
+- Lücken: keine Version für Linux, lokale Modelle brauchen macOS 15 oder neuer, und der KI-Formatierungsschritt ist als Alpha gekennzeichnet.
+- **Amical wird wie jede Desktop-App installiert, ein Terminal ist nicht nötig.** Laden Sie das Installationsprogramm für Ihr System von der offiziellen Website oder der GitHub-Release-Seite herunter; ein Sprachmodell wird bei der Ersteinrichtung in der App heruntergeladen.
+- Auf Ihrem Computer mit Whisper oder Parakeet; optionale Cloud bei Anmeldung
+- 99 laut README, 100+ laut Website (nicht geprüft)
+- Meetings als „bald verfügbar“ geführt; Diktat per Halten oder freihändig
+- Der Code liegt unter der GitHub-Organisation amicalhq. Die App hat ein eingebautes Notizfenster; Meeting-Transkription und Sprachbefehle sind als bald verfügbar gekennzeichnet, MCP-Integrationen und eigene Prompts sind geplant. Diese Rezension behandelt das Diktat.
+- Laden Sie auf der GitHub-Release-Seite die .dmg für Mac oder die .exe für Windows herunter oder führen Sie auf dem Mac brew install --cask amical aus.
+- Die Einrichtung bietet Cloud (Anmeldung, keine weitere Einrichtung) oder Lokal (ein Whisper- oder Parakeet-Modell auf Ihrem Rechner, offline) an und empfiehlt eine Variante passend zu Ihrer Hardware.
+- Legen Sie das Diktier-Kürzel fest, klicken Sie in ein beliebiges Textfeld, halten Sie das Kürzel gedrückt, sprechen Sie und lassen Sie los; ein Druck unter 500 ms gilt als Versehen und wird verworfen. Voreingestellt sind Fn auf dem Mac und Strg+Win unter Windows; zusammen mit der Leertaste starten u
+- **Kontextbezogene Formatierung.** Ein optionaler KI-Schritt, als Alpha gekennzeichnet, passt die Ausgabe an die aktive App an. Seit Version 1.14.0 kann er auf einem eingebauten lokalen Modell laufen (Gemma 4 E2B, etwa 2,8 GB Download); auch Ollama, ein OpenAI-kompatibler Server, ein OpenRouter-Schlü
+- **Sprachen.** Laut README 99 Sprachen mit Whisper und 25 europäische Sprachen mit Parakeet v3, mit automatischer Spracherkennung; Version 1.13.0 ergänzte regionale Varianten, die nur beim Cloud-Diktat greifen, sowie Kantonesisch.
+- **Anpassung.** Eigenes Vokabular (beim Diktat über Amical Cloud auch aus Ihren Korrekturen gelernte Wörter), Textbausteine, ein Transkriptionsverlauf und Vorlagen je App mit Einstellungen für Glättung und Ton (Beta); frei editierbare Prompts sind als bald verfügbar gekennzeichnet.
+- **Notizen.** Ein eingebautes Notizfenster zum Diktieren oder Tippen, mit Markdown-Formatierung.
+- **Draft (Alpha).** Anweisung sprechen, den erzeugten Text prüfen, dann einfügen. Version 1.14.0 ergänzte, dass Draft auf einem Sprachmodell laufen kann; die Dokumentationsseite beschreibt die Funktion noch als reine Amical-Cloud-Funktion.
+- **Amical führt sieben Sprachmodelle auf Ihrem Computer aus.** Sechs sind Whisper-Varianten: Tiny (etwa 78 MB), Base (etwa 148 MB), Small (etwa 488 MB), Medium (etwa 1,5 GB), Large v3 (etwa 3,1 GB) und Large v3 Turbo (etwa 1,5 GB). Das siebte ist Parakeet v3 (etwa 640 MB) für 25 europäische Sprachen,
+- Laut README brauchen lokale Sprachmodelle auf dem Mac macOS 15 oder neuer; ausgeführt werden sie mit whisper.cpp, unter macOS über Metal und unter Windows über Vulkan. Für die Sprachmodelle werden keine Anforderungen an RAM oder GPU genannt; wählen Sie also ein Modell, das zu Ihrem Rechner passt. Fü
+- **Laut Dokumentation kann Amical vollständig auf Ihrem Rechner laufen, ohne dass Daten den Computer verlassen und ohne Konto.** Transkripte, Notizen, Vokabular und Audiodateien liegen im App-Datenordner. Laut Dokumentation werden Audioaufnahmen standardmäßig behalten, bis Sie sie löschen oder eine A
+- Die Telemetrie ist ein eigenes Thema. Laut Dokumentation umfasst die anonyme Telemetrie App-Starts, Fehler und Leistungsdaten, ist aus, bis Sie bei der Einrichtung wählen, wird durch eine Anmeldung eingeschaltet und lässt sich unter Einstellungen, Erweitert ausschalten. Die Melden-Flagge bei einem V
+- Whisper oder Parakeet lokal
+- Nur Mac und Windows; lokale Modelle brauchen macOS 15 oder neuer.
+- Kleine Modelle für ältere Rechner, größere für mehr Genauigkeit, Parakeet v3 für Tempo.
+- Large v3 braucht etwa 3,1 GB Speicherplatz; Parakeet v3 deckt nur europäische Sprachen ab.
+- Als Alpha gekennzeichnet; das eingebaute lokale Modell ist ein weiterer Download von etwa 2,8 GB.
+- Version 1.14.2 erschien am 11. Dezember 2026.
+- Meeting-Transkription, Sprachbefehle und eigene Prompts sind noch nicht verfügbar.
+- Quelloffen; lokales Whisper oder Parakeet plus optionale Cloud
+- **Menschen, die Cloud-Diktat meiden.** Ein lokales Whisper- oder Parakeet-Modell hält die Spracherkennung laut Dokumentation auf dem Computer.
+- **Mac-Nutzer mit macOS 14 oder älter.** Lokale Modelle brauchen macOS 15 oder neuer.
+- **Wer sich anmeldet und keine Telemetrie will.** Laut Dokumentation schaltet die Anmeldung sie ein; ausschalten lässt sie sich unter Einstellungen, Erweitert.
+- Laut FAQ ja, sobald Sie ein lokales Sprachmodell heruntergeladen haben; für diesen Download braucht die Ersteinrichtung eine Verbindung. Cloud-Modelle brauchen eine Verbindung. PromptQuorum hat es nicht offline getestet.
+- Audio wird laut FAQ nur gesendet, wenn Sie das Cloud-Modell oder die Cloud-Formatierung wählen; sonst werde nichts übertragen. Der Quellcode der Version 1.14.2 zeigt, dass Anfragen an Amical Cloud auch Ihr eigenes Vokabular, die vorherige Transkription, Name, Kennung und URL der aktiven App und den 
+- Für den Alpha-Formatierungsschritt ja: Seit Version 1.14.0 können Sie das eingebaute Modell Gemma 4 E2B herunterladen oder Ollama, einen beliebigen OpenAI-kompatiblen lokalen Server oder den gehosteten Dienst OpenRouter verbinden. Für die Spracherkennung wählen Sie eine mitgelieferte Whisper-Variant
+- Wo lade ich Amical für Windows oder Mac herunter?
+- Die .exe (x64 oder arm64) oder die .dmg (Apple Silicon oder Intel) gibt es auf der [GitHub-Release-Seite](https://github.com/amicalhq/amical/releases/latest); auf dem Mac geht auch `brew install --cask amical`. Das Sprachmodell wird in der App heruntergeladen.
+- Gibt es eine Amical App für iPhone oder Android?
+- Ja, der Hersteller bietet beide an; sie erfordern die Anmeldung mit einem Amical-Konto. Diese Rezension und ihre Angaben zur lokalen Nutzung betreffen nur die Desktop-App.
+- Amical passt, wenn Sie auf einem Mac oder Windows-PC kostenlos und quelloffen per Tastenkürzel diktieren möchten, wobei laut Dokumentation Whisper oder Parakeet auf Ihrem eigenen Computer läuft. Es gibt eine MIT-Lizenz, einen kostenlosen lokalen Tarif und ein Release vom 11. Dezember 2026.
+- Die Einschränkungen betreffen Umfang und Überprüfbarkeit: keine Version für Linux, macOS 15 für lokale Modelle, eine durch die Anmeldung eingeschaltete Telemetrie, ein Formatierungsschritt im Alpha-Stadium und Datenschutzaussagen, die PromptQuorum nicht prüfen konnte. Probieren Sie den kostenlosen l
+- [GitHub Releases](https://github.com/amicalhq/amical/releases) — Installationsdateien, Versionshinweise zu 1.14.0 und Veröffentlichungsdatum von Version 1.14.2.
+- Amical est une application de dictée gratuite, sous licence MIT, pour Mac et Windows : vous maintenez un raccourci, vous parlez, et elle saisit le texte dans l'application où se trouve le curseur, en exécutant un modèle vocal Whisper ou Parakeet sur votre propre ordinateur. Ce test résume ce que dis
+- Test d\'Amical : dictée MIT gratuite pour Mac et Windows, avec Whisper ou Parakeet en local, hors ligne après téléchargement d\'un modèle. Non testée.
+- Test d\'Amical : dictée par raccourci libre et gratuite pour Mac et Windows avec Whisper ou Parakeet en local. Prix, confidentialité, limites et alternatives.
+- **Amical est une application de dictée gratuite sous licence MIT pour Mac et Windows, qui exécute les modèles vocaux Whisper ou Parakeet sur votre ordinateur et, selon sa documentation, fonctionne hors ligne après leur téléchargement.** La version 1.14.2 date du 11 décembre 2026. Non testée par nous
+- Pour l\'application de bureau, oui par défaut : la documentation indique que la transcription s\'exécute localement avec Whisper ou Parakeet, ou dans le cloud si vous vous connectez, et qu\'elle fonctionne hors ligne une fois un modèle local installé. La dictée via Amical Cloud envoie plus que l’aud
+- Sept modèles vocaux locaux : six variantes de Whisper, de Tiny (environ 78 Mo) à Large v3 (environ 3,1 Go), plus Parakeet v3 (environ 640 Mo, 25 langues européennes).
+- Mac (les modèles locaux exigent macOS 15 ou ultérieur) et Windows uniquement ; le README indique que Linux n\'est pas pris en charge.
+- La documentation indique que la télémétrie est désactivée tant que vous n\'avez pas choisi lors de la configuration, et que la connexion à un compte l\'active.
+- Amical est une application de dictée libre et gratuite pour Mac et Windows qui, selon sa documentation, exécute Whisper ou Parakeet sur votre propre ordinateur et fonctionne hors ligne après le téléchargement d\'un modèle.
+- Affirmation locale : la reconnaissance vocale s\'exécute sur l\'appareil avec Whisper ou Parakeet ; la reconnaissance et la mise en forme dans le cloud, la connexion, les téléchargements de modèles et la télémétrie utilisent Internet.
+- Maintenance : la version 1.14.2 est sortie le 11 décembre 2026 et le dépôt a été mis à jour le 14 décembre 2026, le projet est donc développé activement.
+- Lacunes : pas de version Linux, les modèles locaux exigent macOS 15 ou ultérieur, et la passe de mise en forme par IA est marquée Alpha.
+- **Amical s\'installe comme n\'importe quelle application de bureau, aucun terminal n\'est nécessaire.** Téléchargez l\'installateur de votre système sur le site officiel ou sur la page des versions GitHub ; un modèle vocal est téléchargé depuis l\'application lors de la configuration initiale.
+- Sur votre PC avec Whisper ou Parakeet ; cloud en option si connecté
+- 99 selon le README, plus de 100 selon le site (non vérifié)
+- Réunions annoncées « bientôt » ; dictée par raccourci ou mains libres
+- Le code est hébergé par l\'organisation GitHub amicalhq. L\'application comporte une fenêtre de notes ; la transcription de réunions et les commandes vocales sont annoncées comme à venir, et les intégrations MCP et les prompts personnalisés sont prévus. Ce test porte sur la dictée.
+- Téléchargez le .dmg pour Mac ou le .exe pour Windows depuis la page des versions GitHub, ou exécutez brew install --cask amical sur un Mac.
+- L\'intégration propose Cloud (connexion, aucune configuration) ou Local (un modèle Whisper ou Parakeet sur votre machine, hors ligne) et en recommande un selon votre matériel.
+- Définissez le raccourci de dictée, cliquez dans n\'importe quel champ de texte, maintenez-le, parlez puis relâchez ; un appui de moins de 500 ms est considéré comme une erreur et ignoré. Par défaut, la touche est Fn sur Mac et Ctrl+Win sur Windows ; avec la barre d\'espace, vous lancez et arrêtez l\
+- **Mise en forme contextuelle.** Une passe d\'IA optionnelle, marquée Alpha, adapte le résultat à l\'application active. Depuis la version 1.14.0, elle peut s\'exécuter sur un modèle local intégré (Gemma 4 E2B, téléchargement d\'environ 2,8 Go) ; Ollama, un serveur compatible OpenAI, une clé OpenRout
+- **Langues.** 99 langues avec Whisper selon le README et 25 langues européennes avec Parakeet v3, avec détection automatique ; la version 1.13.0 a ajouté des variantes régionales, valables uniquement pour la dictée cloud, et le cantonais.
+- **Personnalisation.** Un vocabulaire personnalisé (avec la dictée Amical Cloud, des mots peuvent aussi être appris de vos corrections), des extraits de texte, un historique des transcriptions et des préréglages par application avec réglages de polissage et de ton (Bêta) ; les prompts modifiables son
+- **Notes.** Une fenêtre de notes intégrée, à dicter ou à saisir, avec mise en forme Markdown.
+- **Draft (Alpha).** Dictez une instruction, relisez le texte généré, puis insérez-le. La version 1.14.0 permet d\'exécuter Draft sur un modèle de langage ; la page de documentation le décrit encore comme réservé à Amical Cloud.
+- **Amical exécute sept modèles vocaux sur votre ordinateur.** Six sont des variantes de Whisper : Tiny (environ 78 Mo), Base (environ 148 Mo), Small (environ 488 Mo), Medium (environ 1,5 Go), Large v3 (environ 3,1 Go) et Large v3 Turbo (environ 1,5 Go). Le septième est Parakeet v3 (environ 640 Mo), p
+- Le README indique que les modèles vocaux locaux exigent macOS 15 ou ultérieur sur Mac ; ils tournent avec whisper.cpp, via Metal sur macOS et Vulkan sur Windows. Aucune exigence de RAM ou de GPU n’est précisée pour les modèles vocaux : choisissez un modèle adapté à votre machine. Pour la mise en for
+- **La documentation indique qu\'Amical peut fonctionner entièrement sur votre machine, sans aucune donnée qui quitte l\'ordinateur et sans compte.** Les transcriptions, notes, vocabulaire et fichiers audio sont stockés dans le dossier de données de l\'application. Selon la documentation, l\'audio enr
+- La télémétrie est un sujet distinct. Selon la documentation, la télémétrie anonyme couvre les lancements, les erreurs et les performances, reste désactivée tant que vous n\'avez pas choisi lors de la configuration, est activée par la connexion à un compte et peut être désactivée dans Paramètres, Ava
+- Whisper ou Parakeet en local
+- Mac et Windows uniquement ; les modèles locaux exigent macOS 15 ou ultérieur.
+- Petits modèles pour les machines anciennes, grands pour la précision, Parakeet v3 pour la vitesse.
+- Large v3 occupe environ 3,1 Go de disque ; Parakeet v3 ne couvre que des langues européennes.
+- Marquée Alpha ; le modèle local intégré est un téléchargement supplémentaire d\'environ 2,8 Go.
+- La version 1.14.2 est sortie le 11 décembre 2026.
+- La transcription de réunions, les commandes vocales et les prompts personnalisés ne sont pas encore livrés.
+- Libre ; Whisper ou Parakeet en local, plus cloud optionnel
+- **Personnes qui évitent la dictée cloud.** Un modèle Whisper ou Parakeet local garde la reconnaissance vocale sur l\'ordinateur, selon la documentation.
+- **Utilisateurs de Mac sous macOS 14 ou antérieur.** Les modèles locaux exigent macOS 15 ou ultérieur.
+- **Ceux qui se connectent et ne veulent aucune télémétrie.** Selon la documentation, la connexion l\'active ; désactivez-la dans Paramètres, Avancé.
+- La FAQ répond oui, une fois un modèle vocal local téléchargé ; la configuration initiale exige une connexion pour ce téléchargement. Les modèles cloud exigent une connexion. PromptQuorum ne l\'a pas testée hors ligne.
+- L’audio n’est envoyé que si vous choisissez le modèle cloud ou la mise en forme cloud, selon la FAQ, qui indique que rien d’autre n’est transmis. Le code source de la version 1.14.2 montre que les requêtes vers Amical Cloud contiennent aussi le vocabulaire personnalisé, la transcription précédente, 
+- Pour la passe de mise en forme Alpha, oui : depuis la version 1.14.0, vous pouvez télécharger le modèle intégré Gemma 4 E2B ou connecter Ollama, un serveur local compatible OpenAI ou OpenRouter, qui est un service hébergé. Pour la reconnaissance vocale, vous choisissez une variante de Whisper fourni
+- Comment télécharger Amical pour Windows ou Mac ?
+- Récupérez le fichier .exe (x64 ou arm64) ou .dmg (Apple Silicon ou Intel) sur la [page des versions GitHub](https://github.com/amicalhq/amical/releases/latest), ou lancez `brew install --cask amical` sur Mac. Le modèle vocal se télécharge depuis l\'application.
+- Existe-t-il une application Amical pour iPhone ou Android ?
+- Oui, l\'éditeur propose les deux, avec connexion obligatoire à un compte Amical. Ce test et ses indications sur l\'usage local ne concernent que l\'application de bureau.
+- Amical convient si vous voulez une dictée par raccourci libre et gratuite sur un Mac ou un PC Windows où, selon la documentation, Whisper ou Parakeet s\'exécute sur votre propre ordinateur. Elle offre une licence MIT, une offre locale gratuite et une version datée du 11 décembre 2026.
+- Les réserves tiennent à la portée et à la vérifiabilité : pas de version Linux, macOS 15 pour les modèles locaux, une télémétrie activée par la connexion à un compte, une passe de mise en forme Alpha et des affirmations de confidentialité que PromptQuorum n\'a pas pu vérifier. Essayez l\'offre local
+- [Versions GitHub](https://github.com/amicalhq/amical/releases) — fichiers d\'installation, notes de la version 1.14.0 et date de publication de la version 1.14.2.
+- Amical レビュー：Mac・Windows向け無料音声入力
+- Amicalは、Mac・Windows向けの無料でMITライセンスの音声入力アプリです。ショートカットを押したまま話すと、お使いのコンピューター上でWhisperまたはParakeetの音声モデルを実行し、カーソルのあるアプリにテキストを入力します。このレビューでは、開発元の公式サイト、ドキュメント、GitHubリポジトリが示している点、ローカル処理が終わりオプションのクラウドが始まる境界、ディレクトリ内の他の音声入力ツールとの比較をまとめます。
+- Amical（アミカル）のレビュー：Mac・Windows向け無料音声入力アプリ。ダウンロード方法、ローカルモデル、料金、プライバシーを解説。実機検証なし。
+- Amicalのレビュー：Mac・Windows向けの無料オープンソースのプッシュトゥトーク音声入力アプリ。ローカルのWhisper・Parakeet、価格、プライバシー、制限、代替ツールを解説します。
+- **Amical（アミカル）は、Mac・Windows向けの無料のMITライセンス音声入力アプリで、WhisperまたはParakeetの音声モデルをお使いのPC上で実行し、ドキュメントによるとモデル取得後はオフラインで動作します。** バージョン1.14.2は2026年12月11日公開です。実機検証はしていません。
+- デスクトップアプリは、既定ではそうです。ドキュメントによると、文字起こしはWhisperまたはParakeetによりローカルで実行され、サインインした場合はクラウドで実行されます。ローカルモデルを設定すればオフラインで動作します。Amical Cloudでの音声入力では、音声以外も送信されます。バージョン1.14.2のソースコードでは、カスタム辞書、直前の文字起こし、使用中のアプリの名前・ID・URL、選択中のテキストを含むカーソル周辺の文章も送られます。コードは公開されていますが、PromptQuorumはネットワーク通信を調べていないため、プライバシーに関する主張は開発元自身によるものです
+- ローカル音声モデルは7種類：Tiny（約78MB）からLarge v3（約3.1GB）までのWhisper 6種類と、Parakeet v3（約640MB、欧州の25言語）です。
+- 対応はMac（ローカルモデルにはmacOS 15以降が必要）とWindowsのみです。READMEにはLinuxは非対応とあります。
+- ドキュメントによると、テレメトリーはセットアップで選ぶまではオフで、サインインするとオンになります。
+- Amicalは、ドキュメントによると、お使いのコンピューター上でWhisperまたはParakeetを実行し、モデルのダウンロード後はオフラインで動作する、Mac・Windows向けの無料のオープンソース音声入力アプリです。
+- ローカルの主張：音声認識はWhisperまたはParakeetにより端末内で実行されます。クラウド音声認識、クラウドでの整形、サインイン、モデルのダウンロード、テレメトリーにはインターネットが使われます。
+- メンテナンス：バージョン1.14.2が2026年12月11日にリリースされ、リポジトリは2026年12月14日に更新されており、プロジェクトは活発に開発されています。
+- 不足点：Linux版はなく、ローカルモデルにはmacOS 15以降が必要で、AIによる整形はAlpha版と表示されています。
+- **Amicalはほかのデスクトップアプリと同じようにインストールでき、ターミナルは不要です。** 公式サイトまたはGitHubのリリースページからお使いのシステム用のインストーラーをダウンロードします。音声モデルは、初回セットアップ中にアプリ内で取得されます。
+- お使いのPC上でWhisperまたはParakeet。サインイン時はクラウドも選択可
+- READMEでは99、公式サイトでは100以上（未検証）
+- 会議向けは「近日公開」。音声入力は押して話すかハンズフリー
+- コードはGitHubのorganizationであるamicalhqにあります。アプリにはノート画面が組み込まれています。会議の文字起こしと音声コマンドは「近日公開」とされ、MCP連携とカスタムプロンプトは計画中です。このレビューは音声入力を扱います。
+- GitHubのリリースページからMac用の.dmgまたはWindows用の.exeをダウンロードするか、Macではbrew install --cask amicalを実行します。
+- オンボーディングでは、クラウド（サインインのみで設定不要）かローカル（お使いのマシン上のWhisperまたはParakeetモデル、オフライン対応）を選べ、ハードウェアに応じてどちらかが推奨されます。
+- プッシュトゥトークのショートカットを設定し、任意のテキスト欄をクリックして、押したまま話して離します。500ミリ秒より短い押下は誤操作とみなされ、破棄されます。既定のキーはMacがFn、WindowsがCtrl+Winです。スペースキーを加えると、ハンズフリー録音の開始と停止ができます。
+- **コンテキストに応じた整形。** Alpha版と表示されているオプションのAI処理が、出力をアクティブなアプリに合わせて整えます。バージョン1.14.0以降は内蔵のローカルモデル（Gemma 4 E2B、ダウンロード約2.8GB）で実行でき、Ollama、OpenAI互換サーバー、OpenRouterのキー、Amical Cloudも利用できます。
+- **言語。** READMEによるとWhisperで99言語、Parakeet v3で欧州の25言語に対応し、言語を自動検出します。バージョン1.13.0で地域ごとのバリエーション（クラウドでの音声入力のみ有効）と広東語が追加されました。
+- **カスタマイズ。** カスタム辞書（Amical Cloudでの音声入力では、修正内容からの学習にも対応）、スニペット、文字起こしの履歴に加え、アプリごとの仕上げ度合いと口調のプリセット（Beta）があります。自由に編集できるカスタムプロンプトは「近日公開」です。
+- **ノート。** 音声でもキーボードでも入力できる内蔵のノート画面で、Markdown形式の整形に対応します。
+- **Draft（Alpha）。** 指示を話し、生成された文章を確認してから挿入します。バージョン1.14.0で言語モデル上でもDraftを実行できるようになりました。ドキュメントのページは、まだAmical Cloud専用と説明しています。
+- **Amicalは、7種類の音声モデルをお使いのPC上で実行します。** 6種類はWhisperで、Tiny（約78MB）、Base（約148MB）、Small（約488MB）、Medium（約1.5GB）、Large v3（約3.1GB）、Large v3 Turbo（約1.5GB）です。7つ目は欧州の25言語向けで句読点も付くParakeet v3（約640MB）です。
+- READMEによると、Macでローカル音声モデルを使うにはmacOS 15以降が必要です。実行にはwhisper.cppを使い、macOSではMetal、WindowsではVulkanを利用します。音声モデルのRAMやGPUの要件は記載されていないため、お使いのマシンに合ったモデルを選んでください。整形には、アプリ内でGemma 4 E2B（約2.8GB、使用中は約3GBのメモリが必要）をダウンロードするか、Ollama、OpenAI互換サーバー、またはホスト型サービスのOpenRouterに接続します。設定画面には、各音声モデルの速度と精度の評価が表示されます。速度や精度の数値は、ここでは再
+- **ドキュメントには、Amicalはお使いのマシン上だけで動作でき、データがコンピューターの外に出ることも、アカウントも不要だと記載されています。** 文字起こし結果、ノート、語彙、音声ファイルはアプリのデータフォルダーに保存されます。ドキュメントによると、録音した音声は、削除するか保存期間を設定するまで、既定で保持されます。開発元のFAQには、クラウド音声認識、クラウドでの整形、サインインではそのリクエストの音声が送信され、それ以外は送信されないと書かれています。しかしバージョン1.14.2のソースコードを見ると、Amical Cloudへの音声入力リクエストには、カスタム辞書、直前の文字起
+- テレメトリーは別の話です。ドキュメントによると、匿名のテレメトリーはアプリの起動、エラー、パフォーマンスを対象とし、セットアップで選ぶまではオフで、サインインするとオンになり、設定の詳細設定からオフにできます。履歴のReportフラグは、テレメトリーがオンのときにクラウドの文字起こしで使え、押すとその音声と文字起こし結果も送信されます。モバイル版のプライバシーポリシーには、製品分析と広告効果測定が挙げられています。コードは公開されており、PromptQuorumはネットワーク通信を調べていないため、これらの記述は開発元自身によるものです。
+- MacとWindowsのみで、ローカルモデルにはmacOS 15以降が必要です。
+- 古いマシン向けの小型モデル、精度重視の大型モデル、速さのParakeet v3を選べます。
+- Large v3は約3.1GBのディスクが必要です。Parakeet v3は欧州の言語のみです。
+- Alpha版と表示され、内蔵ローカルモデルには約2.8GBの追加ダウンロードが必要です。
+- バージョン1.14.2が2026年12月11日に公開されました。
+- 会議の文字起こし、音声コマンド、カスタムプロンプトはまだ提供されていません。
+- オープンソース。ローカルのWhisperまたはParakeetとオプションのクラウド
+- **クラウドの音声入力を避けたい人。** ドキュメントによると、ローカルのWhisperまたはParakeetなら音声認識はコンピューター上にとどまります。
+- **macOS 14以前のMacユーザー。** ローカルモデルにはmacOS 15以降が必要です。
+- **サインインしつつテレメトリーを送りたくない人。** ドキュメントによるとサインインでオンになるため、設定の詳細設定でオフにしてください。
+- FAQによると、ローカルの音声モデルをダウンロードしたあとは使えます。そのダウンロードのため、初回セットアップには接続が必要です。クラウドモデルには接続が必要です。PromptQuorumはオフラインでの動作を検証していません。
+- FAQによると、音声が送信されるのはクラウドモデルまたはクラウドでの整形を選んだ場合のみで、ほかには何も送信されないとされています。一方、バージョン1.14.2のソースコードでは、Amical Cloudへのリクエストにカスタム辞書、直前の文字起こし、使用中のアプリの名前・ID・URL、選択中のテキストを含むカーソル周辺の文章も含まれます。PromptQuorumはネットワーク通信を調べていません。
+- Alpha版の整形処理では、使えます。バージョン1.14.0以降は内蔵のGemma 4 E2Bをダウンロードするか、Ollama、OpenAI互換のローカルサーバー、またはホスト型のOpenRouterに接続できます。音声認識は、同梱のWhisperバリアント、Parakeet v3、クラウドモデルから選ぶ形で、独自の音声認識プロバイダーを持ち込むことには対応していません。
+- Amicalのダウンロード方法は？（Windows・Mac）
+- [GitHubのリリースページ](https://github.com/amicalhq/amical/releases/latest)から、Windowsは.exe（x64またはarm64）、Macは.dmg（Apple SiliconまたはIntel）を入手します。Macでは`brew install --cask amical`も使えます。音声モデルはアプリ内でダウンロードします。
+- AmicalにiPhone版やAndroid版はありますか？
+- あります。開発元が両方を提供しており、Amicalアカウントでのサインインが必要です。このレビューとローカル利用に関する記述は、デスクトップ版のみが対象です。
+- MacまたはWindows PCで、ドキュメントによるとWhisperまたはParakeetが自分のコンピューター上で動く、無料のオープンソースのプッシュトゥトーク音声入力を使いたい方にAmicalは向いています。MITライセンス、無料のローカル版、2026年12月11日付のリリースがあります。
+- 注意点は対応範囲と検証可能性です。Linux版がなく、ローカルモデルにはmacOS 15が必要で、サインインするとテレメトリーがオンになり、整形処理はAlpha版であり、プライバシーの主張はPromptQuorumでは確認できませんでした。Premiumを検討する前に、無料のローカル版をお試しください。
+- [GitHubリリース](https://github.com/amicalhq/amical/releases) — インストーラーのアセット、バージョン1.14.0のリリースノート、バージョン1.14.2のリリース日。
+- Amical是一款适用于Mac和Windows的免费听写应用，采用MIT许可证：按住快捷键说话，它就把文字输入到光标所在的任意应用中，并在你自己的电脑上运行Whisper或Parakeet语音模型。本评测梳理其官网、文档和GitHub仓库记载的内容、本地运行与可选云端之间的界线，以及它与目录中其他听写工具的对比。
+- Amical评测：适用于Mac和Windows的免费MIT开源听写应用，在你的电脑上运行Whisper或Parakeet，下载模型后可离线使用。价格、隐私与限制，未经实测。
+- Amical评测：适用于Mac和Windows的免费开源按键听写工具，本地运行Whisper或Parakeet。价格、隐私、限制与替代方案。
+- **Amical是一款适用于Mac和Windows的免费MIT开源听写应用，在你的电脑上运行Whisper或Parakeet语音模型，据其文档称，下载模型后即可离线使用。** 版本1.14.2发布于2026年12月11日。本站未实测。
+- 就桌面应用而言，默认是：文档称转录用Whisper或Parakeet在本地运行，登录后也可使用云端，并且设置好本地模型后可离线使用。通过Amical Cloud听写时发送的不只是音频：版本1.14.2的源代码还会发送自定义词汇、之前的转录文字、当前应用的名称、ID和网址，以及光标前后的文字（包括选中的文字）。代码是开源的，但PromptQuorum没有检查网络流量，因此隐私说法仍出自开发者自己。
+- 七个本地语音模型：从Tiny（约78 MB）到Large v3（约3.1 GB）的六种Whisper版本，以及Parakeet v3（约640 MB，支持25种欧洲语言）。
+- 仅支持Mac（本地模型需要macOS 15或更高版本）和Windows；README称不支持Linux。
+- 文档称，在设置流程中做出选择之前遥测处于关闭状态，登录账号会将其开启。
+- Amical是一款适用于Mac和Windows的免费开源听写应用，据其文档称，它在你自己的电脑上运行Whisper或Parakeet，下载模型后可离线使用。
+- 本地说法：语音识别在设备上用Whisper或Parakeet运行；云端语音、云端格式化、登录、模型下载和遥测会使用互联网。
+- 维护状态：版本1.14.2于2026年12月11日发布，仓库于2026年12月14日更新，说明项目仍在积极开发。
+- 不足：没有Linux版本，本地模型需要macOS 15或更高版本，AI格式化功能标注为Alpha。
+- **Amical的安装方式与其他桌面应用相同，无需使用终端。** 从官网或GitHub发布页面下载适合你系统的安装包；语音模型在首次运行设置时于应用内下载。
+- 在你的电脑上用Whisper或Parakeet运行；登录后可选云端
+- 代码托管在GitHub组织amicalhq下。应用内置笔记窗口；会议转录和语音命令标注为即将推出，MCP集成和自定义提示词尚在计划中。本评测涵盖听写功能。
+- 从GitHub发布页面下载Mac版的.dmg或Windows版的.exe，或在Mac上运行brew install --cask amical。
+- 引导流程提供云端（登录即可，无需设置）或本地（在你的电脑上运行Whisper或Parakeet模型，可离线），并根据你的硬件推荐其中一种。
+- 设定按键说话的快捷键，点进任意文本框，按住快捷键，说话，然后松开；短于500毫秒的按压会被视为误触并丢弃。默认快捷键在Mac上是Fn，在Windows上是Ctrl+Win；加按空格键可开始和停止免提录音。
+- **上下文感知格式化。** 可选的AI处理（标注为Alpha）会按当前应用调整输出。自版本1.14.0起，它可以在内置的本地模型（Gemma 4 E2B，下载约2.8 GB）上运行；Ollama、兼容OpenAI的服务器、OpenRouter密钥或Amical Cloud也可以。
+- **语言。** README称Whisper支持99种语言，Parakeet v3支持25种欧洲语言，并可自动检测语言；版本1.13.0新增了地区变体（仅适用于云端听写）和粤语。
+- **个性化。** 自定义词汇（使用Amical Cloud听写时还能从你的修改中学习词语）、文本片段、转录历史，以及按应用设置润色程度和语气的预设（Beta）；可编辑的自定义提示词标注为即将推出。
+- **笔记。** 内置笔记窗口，可听写或打字输入，支持Markdown格式。
+- **Draft（Alpha）。** 说出指令、检查生成的文字，然后插入。版本1.14.0支持在语言模型上运行Draft；文档页面仍称其仅限Amical Cloud。
+- **Amical在你的电脑上运行七个语音模型。** 其中六个是Whisper版本：Tiny（约78 MB）、Base（约148 MB）、Small（约488 MB）、Medium（约1.5 GB）、Large v3（约3.1 GB）和Large v3 Turbo（约1.5 GB）。第七个是Parakeet v3（约640 MB），支持25种欧洲语言并自动加标点。
+- README称，在Mac上本地语音模型需要macOS 15或更高版本；模型通过whisper.cpp运行，macOS上使用Metal，Windows上使用Vulkan。语音模型没有说明内存或GPU要求，因此请选择适合你电脑的模型。用于格式化时，你可以在应用内下载Gemma 4 E2B（约2.8 GB，运行时约需3 GB内存），或连接Ollama、兼容OpenAI的服务器或托管服务OpenRouter。设置页面会显示每个语音模型的速度和准确度评分。这里没有复现任何速度或准确度数据。
+- **文档称，Amical可以完全在你的电脑上运行，没有数据离开电脑，也无需账号。** 转录、笔记、词汇和音频文件存放在应用数据文件夹中。文档称，录音默认一直保留，直到你删除或设定保留期限。开发者的常见问题称，云端语音、云端格式化和登录只会发送该次请求的音频，不会发送其他内容。但版本1.14.2的源代码显示的内容更多：发往Amical Cloud的听写请求还包含自定义词汇、之前的转录文字、当前应用的名称、包标识符和网址（如可获取），以及光标前后的文字（包括选中的文字）。为本地模型或使用自有密钥的服务（如OpenRouter）生成的格式化提示词同样包含词汇和光标前后的文字。
+- 遥测则是另一回事。文档称，匿名遥测涵盖应用启动、错误和性能，在设置流程中做出选择之前处于关闭状态，登录账号会将其开启，可在“设置”“高级”中关闭。历史记录中的“报告”标记在遥测开启时可用于云端转录，点击后还会发送该条音频和转写文字。移动端隐私政策列出了产品分析和广告效果衡量。代码是开源的，PromptQuorum没有检查网络流量，因此这些说法出自开发者自己。
+- 仅限Mac和Windows；本地模型需要macOS 15或更高版本。
+- 小模型适合旧电脑，大模型提高准确度，Parakeet v3侧重速度。
+- Large v3约需3.1 GB磁盘空间；Parakeet v3仅支持欧洲语言。
+- 标注为Alpha；内置本地模型还需额外下载约2.8 GB。
+- 开源；本地Whisper或Parakeet加可选云端
+- **回避云端听写的人。** 据文档称，本地的Whisper或Parakeet让语音识别保留在电脑上。
+- **使用macOS 14或更早版本的Mac用户。** 本地模型需要macOS 15或更高版本。
+- **要登录账号又不想启用遥测的人。** 文档称登录会开启遥测，需在“设置”“高级”中关闭。
+- 常见问题称可以，前提是已下载本地语音模型；首次运行设置需要联网下载。云端模型需要联网。PromptQuorum没有在离线状态下测试。
+- 据常见问题，只有在你选择云端模型或云端格式化时才会发送音频，并称不会发送其他内容。但版本1.14.2的源代码显示，发往Amical Cloud的请求还包含自定义词汇、之前的转录文字、当前应用的名称、ID和网址，以及光标前后的文字（包括选中的文字）。PromptQuorum没有检查网络流量。
+- 对于Alpha阶段的格式化处理，可以：自版本1.14.0起可下载内置的Gemma 4 E2B模型，或连接Ollama、任何兼容OpenAI的本地服务器，或托管服务OpenRouter。语音方面，你选择内置的Whisper版本、Parakeet v3或云端模型；不支持自带语音服务提供方。
+- 在[GitHub发布页面](https://github.com/amicalhq/amical/releases/latest)下载.exe（x64或arm64）或.dmg（Apple Silicon或Intel），Mac也可运行`brew install --cask amical`。语音模型在应用内下载。
+- Amical有iPhone或Android应用吗？
+- 有，开发者两者都提供，使用时需要登录Amical账号。本评测及其本地使用说明仅针对桌面应用。
+- 如果你想在Mac或Windows电脑上使用免费开源的按键听写，并且据文档称Whisper或Parakeet在你自己的电脑上运行，Amical是个合适的选择。它采用MIT许可证，提供免费的本地方案，最近一个版本发布于2026年12月11日。
+- 需要注意的是适用范围和可验证性：没有Linux版本、本地模型需要macOS 15、登录账号会开启遥测、格式化处理仍为Alpha，而且PromptQuorum无法核实隐私说法。在决定是否购买Premium之前，请先试用免费的本地方案。
+- [GitHub Releases](https://github.com/amicalhq/amical/releases) — 安装包文件、版本1.14.0的发布说明和版本1.14.2的发布日期。
+- Amical es una app de dictado gratuita con licencia MIT para Mac y Windows: mantienes pulsado un atajo, hablas y la app escribe el texto en la aplicación que tenga el cursor, con un modelo de voz Whisper o Parakeet ejecutándose en tu propio ordenador. Esta reseña resume lo que dicen la web, la docume
+- Reseña de Amical: dictado MIT gratuito para Mac y Windows, con Whisper o Parakeet en tu PC y sin conexión tras descargar un modelo. No probada.
+- Reseña de Amical: dictado por atajo gratuito y de código abierto para Mac y Windows con Whisper o Parakeet en local. Precio, privacidad, límites y alternativas.
+- **Amical es una app de dictado gratuita con licencia MIT para Mac y Windows que ejecuta modelos de voz Whisper o Parakeet en tu ordenador y, según su documentación, funciona sin conexión tras descargar un modelo.** La versión 1.14.2 es del 11 de diciembre de 2026. No la hemos probado.
+- En la app de escritorio, sí por defecto: la documentación dice que la transcripción se ejecuta en local con Whisper o Parakeet, o en la nube si inicias sesión, y que funciona sin conexión una vez configurado un modelo local. El dictado con Amical Cloud envía más que audio: según el código fuente de 
+- Siete modelos de voz locales: seis variantes de Whisper, de Tiny (unos 78 MB) a Large v3 (unos 3,1 GB), y Parakeet v3 (unos 640 MB, 25 idiomas europeos).
+- Solo Mac (los modelos locales necesitan macOS 15 o posterior) y Windows; el README dice que Linux no es compatible.
+- La documentación dice que la telemetría está desactivada hasta que eliges durante la configuración, y que iniciar sesión la activa.
+- Amical es una app de dictado gratuita y de código abierto para Mac y Windows que, según su documentación, ejecuta Whisper o Parakeet en tu propio ordenador y funciona sin conexión tras descargar un modelo.
+- Afirmación de uso local: el reconocimiento de voz se ejecuta en el dispositivo con Whisper o Parakeet; el reconocimiento y el formato en la nube, el inicio de sesión, las descargas de modelos y la telemetría usan internet.
+- Mantenimiento: la versión 1.14.2 salió el 11 de diciembre de 2026 y el repositorio se actualizó el 14 de diciembre de 2026, así que el proyecto se desarrolla de forma activa.
+- Carencias: sin versión para Linux, los modelos locales necesitan macOS 15 o posterior y el paso de formato con IA está marcado como Alpha.
+- **Amical se instala como cualquier app de escritorio, no hace falta terminal.** Descarga el instalador para tu sistema desde la web oficial o desde la página de versiones de GitHub; un modelo de voz se descarga dentro de la app durante la configuración inicial.
+- En tu ordenador con Whisper o Parakeet; nube opcional al iniciar sesión
+- 99 según el README, más de 100 según la web (no verificado)
+- Reuniones anunciadas como próximas; dictado por atajo o manos libres
+- El código está en la organización de GitHub amicalhq. La app incluye una ventana de notas; la transcripción de reuniones y los comandos de voz figuran como próximos, y las integraciones MCP y los prompts personalizados están previstos. Esta reseña cubre el dictado.
+- Descarga el .dmg para Mac o el .exe para Windows desde la página de versiones de GitHub, o ejecuta brew install --cask amical en un Mac.
+- La configuración inicial ofrece Nube (inicio de sesión, sin ajustes) o Local (un modelo Whisper o Parakeet en tu equipo, sin conexión) y recomienda una según tu hardware.
+- Define el atajo de pulsar para hablar, haz clic en cualquier campo de texto, mantenlo pulsado, habla y suéltalo; una pulsación de menos de 500 ms se considera un despiste y se descarta. Por defecto son Fn en Mac y Ctrl+Win en Windows; añadiendo la barra espaciadora se inicia y detiene la grabación m
+- **Formato según el contexto.** Un paso opcional de IA, marcado como Alpha, adapta el resultado a la app activa. Desde la versión 1.14.0 puede ejecutarse en un modelo local integrado (Gemma 4 E2B, descarga de unos 2,8 GB); también valen Ollama, un servidor compatible con OpenAI, una clave de OpenRout
+- **Idiomas.** Según el README, 99 idiomas con Whisper y 25 idiomas europeos con Parakeet v3, con detección automática; la versión 1.13.0 añadió variantes regionales, válidas solo para el dictado en la nube, y cantonés.
+- **Personalización.** Vocabulario personalizado (con el dictado de Amical Cloud también aprende palabras de tus correcciones), fragmentos de texto, historial de transcripciones y ajustes por app de pulido y tono (Beta); los prompts editables figuran como próximos.
+- **Notas.** Una ventana de notas integrada en la que puedes dictar o escribir, con formato Markdown.
+- **Draft (Alpha).** Dicta una instrucción, revisa el texto generado e insértalo. La versión 1.14.0 permite ejecutar Draft en un modelo de lenguaje; la página de documentación aún lo describe como exclusivo de Amical Cloud.
+- **Amical ejecuta siete modelos de voz en tu ordenador.** Seis son variantes de Whisper: Tiny (unos 78 MB), Base (unos 148 MB), Small (unos 488 MB), Medium (unos 1,5 GB), Large v3 (unos 3,1 GB) y Large v3 Turbo (unos 1,5 GB). El séptimo es Parakeet v3 (unos 640 MB), para 25 idiomas europeos, con punt
+- El README dice que los modelos de voz locales requieren macOS 15 o posterior en un Mac; se ejecutan con whisper.cpp, mediante Metal en macOS y Vulkan en Windows. No se indica ningún requisito de RAM ni de GPU para los modelos de voz, así que elige un modelo que se ajuste a tu equipo. Para el formato
+- **La documentación dice que Amical puede ejecutarse por completo en tu equipo, sin que salgan datos del ordenador y sin necesidad de cuenta.** Las transcripciones, las notas, el vocabulario y los archivos de audio se guardan en la carpeta de datos de la app. Según la documentación, el audio grabado 
+- La telemetría es un asunto aparte. Según la documentación, la telemetría anónima cubre los inicios de la app, los errores y el rendimiento, está desactivada hasta que eliges durante la configuración, se activa al iniciar sesión y se puede desactivar en Ajustes, Avanzado. La bandera de Informar de un
+- Whisper o Parakeet en local
+- Solo Mac y Windows; los modelos locales necesitan macOS 15 o posterior.
+- Modelos pequeños para equipos antiguos, grandes para precisión y Parakeet v3 para rapidez.
+- Large v3 ocupa unos 3,1 GB de disco; Parakeet v3 solo cubre idiomas europeos.
+- Marcado como Alpha; el modelo local integrado es otra descarga de unos 2,8 GB.
+- La versión 1.14.2 salió el 11 de diciembre de 2026.
+- La transcripción de reuniones, los comandos de voz y los prompts personalizados aún no están disponibles.
+- Código abierto; Whisper o Parakeet en local, más nube opcional
+- **Personas que evitan el dictado en la nube.** Un modelo Whisper o Parakeet local mantiene el reconocimiento de voz en el ordenador, según la documentación.
+- **Usuarios de Mac con macOS 14 o anterior.** Los modelos locales necesitan macOS 15 o posterior.
+- **Quien inicie sesión y no quiera telemetría.** Según la documentación, iniciar sesión la activa; desactívala en Ajustes, Avanzado.
+- Las preguntas frecuentes dicen que sí, una vez descargado un modelo de voz local; la configuración inicial necesita conexión para esa descarga. Los modelos en la nube necesitan conexión. PromptQuorum no la probó sin conexión.
+- El audio solo se envía si eliges el modelo en la nube o el formato en la nube, según las preguntas frecuentes, que dicen que no se envía nada más. El código fuente de la versión 1.14.2 muestra que las solicitudes a Amical Cloud incluyen también el vocabulario personalizado, la transcripción anterior
+- Para el paso de formato en Alpha, sí: desde la versión 1.14.0 puedes descargar el modelo integrado Gemma 4 E2B o conectar Ollama, cualquier servidor local compatible con OpenAI u OpenRouter, que es un servicio alojado. Para la voz, eliges una variante de Whisper incluida, Parakeet v3 o el modelo en 
+- ¿Cómo descargo Amical para Windows o Mac?
+- Consigue el .exe (x64 o arm64) o el .dmg (Apple Silicon o Intel) en la [página de versiones de GitHub](https://github.com/amicalhq/amical/releases/latest), o ejecuta `brew install --cask amical` en un Mac. El modelo de voz se descarga dentro de la app.
+- ¿Hay una app de Amical para iPhone o Android?
+- Sí, el fabricante ofrece ambas y requieren iniciar sesión con una cuenta de Amical. Esta reseña y sus indicaciones sobre el uso local se refieren solo a la app de escritorio.
+- Amical encaja si quieres dictado por atajo gratuito y de código abierto en un Mac o PC con Windows donde, según la documentación, Whisper o Parakeet se ejecuta en tu propio ordenador. Tiene licencia MIT, un nivel local gratuito y una versión del 11 de diciembre de 2026.
+- Las advertencias son el alcance y la verificabilidad: sin versión para Linux, macOS 15 para los modelos locales, telemetría que se activa al iniciar sesión, un paso de formato en Alpha y afirmaciones de privacidad que PromptQuorum no pudo comprobar. Prueba el nivel local gratuito antes de decidirte 
+- [Versiones de GitHub](https://github.com/amicalhq/amical/releases) — archivos del instalador, notas de la versión 1.14.0 y fecha de lanzamiento de la versión 1.14.2.
+- O Amical é um app de ditado gratuito, com licença MIT, para Mac e Windows: você segura um atalho, fala, e ele digita o texto no app em que estiver o cursor, executando um modelo de fala Whisper ou Parakeet no seu próprio computador. Esta análise resume o que o site, a documentação e o repositório do
+- Análise do Amical: ditado MIT gratuito para Mac e Windows que roda Whisper ou Parakeet no seu PC e funciona offline após baixar um modelo. Não testado.
+- Análise do Amical: ditado por atalho, gratuito e de código aberto, para Mac e Windows com Whisper ou Parakeet local. Preço, privacidade, limites e alternativas.
+- **O Amical é um app de ditado gratuito (licença MIT) para Mac e Windows que executa modelos de fala Whisper ou Parakeet no seu computador e, segundo a documentação, funciona offline após baixar um modelo.** A versão 1.14.2 é de 11 de dezembro de 2026. Não testado.
+- No app de desktop, sim, por padrão: a documentação diz que a transcrição roda localmente com o Whisper ou o Parakeet, ou na nuvem se você fizer login, e que funciona offline depois que um modelo local é configurado. O ditado pelo Amical Cloud envia mais do que áudio: segundo o código-fonte da versão
+- Sete modelos de fala locais: seis variantes do Whisper, do Tiny (cerca de 78 MB) ao Large v3 (cerca de 3.1 GB), mais o Parakeet v3 (cerca de 640 MB, 25 idiomas europeus).
+- Apenas Mac (os modelos locais exigem macOS 15 ou mais recente) e Windows; o README diz que o Linux não é compatível.
+- A documentação diz que a telemetria fica desativada até você escolher na configuração inicial, e que fazer login a ativa.
+- O Amical é um app de ditado gratuito e de código aberto para Mac e Windows que, segundo a documentação, executa o Whisper ou o Parakeet no seu próprio computador e funciona offline após o download de um modelo.
+- Afirmação de uso local: o reconhecimento de fala roda no aparelho com o Whisper ou o Parakeet; fala na nuvem, formatação na nuvem, login, downloads de modelos e telemetria usam a internet.
+- Manutenção: a versão 1.14.2 foi lançada em 11 de dezembro de 2026 e o repositório foi atualizado em 14 de dezembro de 2026, então o projeto recebe desenvolvimento ativo.
+- Lacunas: sem versão para Linux, os modelos locais exigem macOS 15 ou mais recente, e a etapa de formatação com IA está marcada como Alpha.
+- **O Amical é instalado como qualquer app de desktop, sem precisar de terminal.** Baixe o instalador do seu sistema no site oficial ou na página de versões do GitHub; um modelo de fala é baixado dentro do app, na configuração inicial.
+- No seu computador com Whisper ou Parakeet; nuvem opcional com login
+- 99 segundo o README, 100+ segundo o site (não verificado)
+- Reuniões marcadas como em breve; ditado por atalho ou mãos livres
+- O código fica na organização do GitHub amicalhq. O app tem uma janela de notas integrada; a transcrição de reuniões e os comandos de voz constam como em breve, e as integrações MCP e os prompts personalizados estão planejados. Esta análise cobre o ditado.
+- Baixe o .dmg para Mac ou o .exe para Windows na página de versões do GitHub, ou execute brew install --cask amical em um Mac.
+- A configuração inicial oferece Nuvem (login, sem configuração) ou Local (um modelo Whisper ou Parakeet na sua máquina, offline) e recomenda uma das duas conforme o seu hardware.
+- Defina o atalho de pressionar para falar, clique em qualquer campo de texto, segure o atalho, fale e solte; um toque com menos de 500 ms é tratado como engano e descartado. O padrão é Fn no Mac e Ctrl+Win no Windows; com a barra de espaço, você inicia e encerra a gravação em modo mãos livres.
+- **Formatação com base no contexto.** Uma etapa opcional de IA, marcada como Alpha, adapta o resultado ao app ativo. Desde a versão 1.14.0 ela pode rodar em um modelo local integrado (Gemma 4 E2B, download de cerca de 2.8 GB); Ollama, um servidor compatível com a OpenAI, uma chave do OpenRouter ou o 
+- **Idiomas.** Segundo o README, 99 idiomas com o Whisper e 25 idiomas europeus com o Parakeet v3, com detecção automática; a versão 1.13.0 adicionou variantes regionais, válidas apenas no ditado na nuvem, e o cantonês.
+- **Personalização.** Vocabulário personalizado (no ditado pelo Amical Cloud, também aprende palavras com suas correções), atalhos de texto, histórico de transcrições e predefinições por app de polimento e tom (Beta); os prompts editáveis constam como em breve.
+- **Notas.** Uma janela de notas integrada, para ditar ou digitar, com formatação Markdown.
+- **Draft (Alpha).** Fale uma instrução, revise o texto gerado e insira. A versão 1.14.0 permite rodar o Draft em um modelo de linguagem; a página da documentação ainda o descreve como exclusivo do Amical Cloud.
+- **O Amical executa sete modelos de fala no seu computador.** Seis são variantes do Whisper: Tiny (cerca de 78 MB), Base (cerca de 148 MB), Small (cerca de 488 MB), Medium (cerca de 1.5 GB), Large v3 (cerca de 3.1 GB) e Large v3 Turbo (cerca de 1.5 GB). O sétimo é o Parakeet v3 (cerca de 640 MB), par
+- O README diz que os modelos de fala locais exigem macOS 15 ou mais recente em um Mac; eles rodam com o whisper.cpp, usando Metal no macOS e Vulkan no Windows. Nenhum requisito de RAM ou de GPU é informado para os modelos de fala, então escolha um modelo que caiba na sua máquina. Para a formatação, v
+- **A documentação diz que o Amical pode rodar inteiramente na sua máquina, sem que nenhum dado saia do computador e sem exigir conta.** Transcrições, notas, vocabulário e arquivos de áudio ficam armazenados na pasta de dados do app. Segundo a documentação, o áudio gravado é mantido por padrão até voc
+- A telemetria é um assunto à parte. Segundo a documentação, a telemetria anônima cobre aberturas do app, erros e desempenho, fica desativada até você escolher na configuração inicial, é ativada pelo login e pode ser desativada em Configurações, Avançado. O sinalizador Reportar de um item do histórico
+- Whisper ou Parakeet local
+- Apenas Mac e Windows; os modelos locais exigem macOS 15 ou mais recente.
+- Modelos pequenos para máquinas antigas, grandes para precisão e Parakeet v3 para velocidade.
+- O Large v3 exige cerca de 3.1 GB de disco; o Parakeet v3 só cobre idiomas europeus.
+- Marcada como Alpha; o modelo local integrado é mais um download de cerca de 2.8 GB.
+- A versão 1.14.2 foi lançada em 11 de dezembro de 2026.
+- Transcrição de reuniões, comandos de voz e prompts personalizados ainda não foram lançados.
+- Código aberto; Whisper ou Parakeet local, mais nuvem opcional
+- **Quem evita o ditado na nuvem.** Um modelo Whisper ou Parakeet local mantém o reconhecimento de fala no computador, segundo a documentação.
+- **Usuários de Mac com macOS 14 ou anterior.** Os modelos locais exigem macOS 15 ou mais recente.
+- **Quem faz login e não quer telemetria.** Segundo a documentação, o login a ativa; desative em Configurações, Avançado.
+- O FAQ diz que sim, depois que você baixa um modelo de fala local; a configuração inicial precisa de conexão para esse download. Os modelos da nuvem precisam de conexão. O PromptQuorum não testou o app offline.
+- O áudio só é enviado se você escolher o modelo na nuvem ou a formatação na nuvem, segundo o FAQ, que diz que nada mais é enviado. O código-fonte da versão 1.14.2 mostra que as solicitações ao Amical Cloud também incluem o vocabulário personalizado, a transcrição anterior, o nome, o identificador e a
+- Na etapa de formatação Alpha, sim: desde a versão 1.14.0 você pode baixar o modelo integrado Gemma 4 E2B ou conectar o Ollama, qualquer servidor local compatível com a OpenAI ou o OpenRouter, que é um serviço hospedado. Para a fala, você escolhe uma variante do Whisper incluída, o Parakeet v3 ou o m
+- Como baixar o Amical para Windows ou Mac?
+- Baixe o .exe (x64 ou arm64) ou o .dmg (Apple Silicon ou Intel) na [página de versões do GitHub](https://github.com/amicalhq/amical/releases/latest), ou execute `brew install --cask amical` no Mac. O modelo de fala é baixado dentro do app.
+- Existe um app do Amical para iPhone ou Android?
+- Sim, o fabricante oferece os dois, e eles exigem login com uma conta Amical. Esta análise e as informações sobre uso local valem apenas para o app de desktop.
+- O Amical serve bem se você quer ditado por atalho, gratuito e de código aberto, em um Mac ou PC com Windows em que, segundo a documentação, o Whisper ou o Parakeet roda no seu próprio computador. Ele tem licença MIT, um nível local gratuito e uma versão de 11 de dezembro de 2026.
+- As ressalvas são o alcance e a verificabilidade: sem versão para Linux, macOS 15 para os modelos locais, telemetria ativada pelo login, uma etapa de formatação em Alpha e afirmações de privacidade que o PromptQuorum não pôde verificar. Experimente o nível local gratuito antes de decidir pelo Premium
+- [Versões no GitHub](https://github.com/amicalhq/amical/releases) — arquivos do instalador, notas da versão 1.14.0 e data de lançamento da versão 1.14.2.
+- Amical تطبيق إملاء مجاني برخصة MIT لأجهزة Mac وWindows: تضغط على اختصار وتتحدث، فيكتب النص في أي تطبيق يوجد فيه المؤشر، مشغّلًا نموذج كلام Whisper أو Parakeet على حاسوبك. تلخّص هذه المراجعة ما يذكره موقع المطوّر ووثائقه ومستودع GitHub، وأين ينتهي المسار المحلي وتبدأ السحابة الاختيارية، وكيف يقارن Am
+- مراجعة Amical: إملاء مجاني MIT لـ Mac وWindows يشغّل Whisper أو Parakeet على حاسوبك ويعمل دون اتصال بعد تنزيل نموذج بحسب مطوّره. لم نختبره.
+- مراجعة Amical: إملاء مجاني ومفتوح المصدر بالضغط والتحدث لأجهزة Mac وWindows مع Whisper أو Parakeet محليًا. السعر والخصوصية والحدود والبدائل.
+- **Amical تطبيق إملاء مجاني برخصة MIT لأجهزة Mac وWindows، يشغّل نماذج الكلام Whisper أو Parakeet على حاسوبك، ويعمل دون اتصال بعد تنزيل نموذج بحسب وثائقه.** صدر الإصدار 1.14.2 في 11 ديسمبر 2026. لم نختبره عمليًا.
+- بالنسبة إلى تطبيق سطح المكتب نعم افتراضيًا: تقول الوثائق إن التحويل يجري محليًا بنموذج Whisper أو Parakeet، أو في السحابة إذا سجّلت الدخول، وإنه يعمل دون اتصال بعد إعداد نموذج محلي. أما الإملاء عبر Amical Cloud فيرسل أكثر من الصوت: تُظهر الشيفرة المصدرية للإصدار 1.14.2 أنه يرسل أيضًا قاموسك المخصص و
+- سبعة نماذج كلام محلية: ستة إصدارات من Whisper من Tiny (نحو 78 MB) إلى Large v3 (نحو 3.1 GB)، إضافة إلى Parakeet v3 (نحو 640 MB، لـ 25 لغة أوروبية).
+- Mac (تتطلب النماذج المحلية macOS 15 أو أحدث) وWindows فقط؛ ويقول ملف README إن Linux غير مدعوم.
+- تقول الوثائق إن القياس عن بُعد (telemetry) متوقف إلى أن تختار أثناء الإعداد، وإن تسجيل الدخول يشغّله.
+- Amical تطبيق إملاء مجاني ومفتوح المصدر لأجهزة Mac وWindows يشغّل Whisper أو Parakeet على حاسوبك ويعمل دون اتصال بعد تنزيل نموذج، بحسب وثائقه.
+- الادعاء المحلي: يعمل التعرف على الكلام على الجهاز بنموذج Whisper أو Parakeet؛ أما الكلام السحابي والتنسيق السحابي وتسجيل الدخول وتنزيل النماذج والقياس عن بُعد فتستخدم الإنترنت.
+- الصيانة: صدر الإصدار 1.14.2 في 11 ديسمبر 2026 وحُدّث المستودع في 14 ديسمبر 2026، فالمشروع يُطوَّر بنشاط.
+- الثغرات: لا نسخة لنظام Linux، وتتطلب النماذج المحلية macOS 15 أو أحدث، ومرحلة التنسيق بالذكاء الاصطناعي موسومة بأنها Alpha.
+- **يُثبَّت Amical مثل أي تطبيق مكتبي، ولا حاجة إلى الطرفية.** نزّل المثبّت المناسب لنظامك من الموقع الرسمي أو من صفحة الإصدارات على GitHub؛ ويُنزَّل نموذج كلام من داخل التطبيق أثناء الإعداد الأول.
+- على حاسوبك بنموذج Whisper أو Parakeet؛ سحابة اختيارية عند تسجيل الدخول
+- 99 بحسب README وأكثر من 100 بحسب الموقع (لم يُتحقق)
+- الاجتماعات «قريبًا»؛ والإملاء بالضغط أو دون استخدام اليدين
+- توجد الشيفرة ضمن منظمة GitHub باسم amicalhq. ويتضمن التطبيق نافذة ملاحظات مدمجة؛ أما تفريغ الاجتماعات والأوامر الصوتية فمعلَّمة بأنها قريبًا، وتكاملات MCP والموجّهات المخصصة مخطط لها. وتغطي هذه المراجعة الإملاء.
+- نزّل ملف .dmg لـ Mac أو ملف .exe لـ Windows من صفحة الإصدارات على GitHub، أو شغّل brew install --cask amical على Mac.
+- تعرض شاشة الإعداد الأول خيار السحابة (تسجيل دخول دون إعداد) أو المحلي (نموذج Whisper أو Parakeet على جهازك، دون اتصال)، وتوصي بأحدهما بحسب عتادك.
+- حدّد اختصار الضغط والتحدث، وانقر داخل أي حقل نصي، واضغط عليه، وتحدث ثم اتركه؛ والضغطة الأقصر من 500 ms تُعدّ زلّة وتُهمَل. الاختصار الافتراضي هو Fn على Mac وCtrl+Win على Windows؛ وبإضافة مفتاح المسافة تبدأ التسجيل دون استخدام اليدين وتوقفه.
+- **تنسيق واعٍ بالسياق.** مرحلة اختيارية بالذكاء الاصطناعي، موسومة بأنها Alpha، تشكّل المخرجات بحسب التطبيق النشط. ومنذ الإصدار 1.14.0 يمكن تشغيلها على نموذج محلي مدمج (Gemma 4 E2B، تنزيل بنحو 2.8 GB)؛ ويعمل أيضًا Ollama أو خادم متوافق مع OpenAI أو مفتاح OpenRouter أو Amical Cloud.
+- **اللغات.** بحسب README: 99 لغة مع Whisper و25 لغة أوروبية مع Parakeet v3، مع كشف تلقائي للغة؛ وأضاف الإصدار 1.13.0 متغيرات إقليمية تسري على الإملاء السحابي فقط، واللغة الكانتونية.
+- **التخصيص.** قاموس مخصص (ومع الإملاء عبر Amical Cloud يتعلّم أيضًا كلمات من تصحيحاتك) واختصارات نصية وسجل للتفريغ وإعدادات جاهزة لكل تطبيق للصقل والنبرة (Beta)؛ أما الموجّهات القابلة للتعديل فمعلَّمة بأنها قريبًا.
+- **الملاحظات.** نافذة ملاحظات مدمجة يمكنك الإملاء أو الكتابة فيها، مع تنسيق Markdown.
+- **Draft (Alpha).** أملِ تعليمة وراجع النص المولَّد ثم أدرجه. أضاف الإصدار 1.14.0 تشغيل Draft على نموذج لغوي؛ وما زالت صفحة الوثائق تصفه بأنه خاص بـ Amical Cloud.
+- **يشغّل Amical سبعة نماذج كلام على حاسوبك.** ستة منها إصدارات Whisper: Tiny (نحو 78 MB) وBase (نحو 148 MB) وSmall (نحو 488 MB) وMedium (نحو 1.5 GB) وLarge v3 (نحو 3.1 GB) وLarge v3 Turbo (نحو 1.5 GB). والسابع هو Parakeet v3 (نحو 640 MB) لـ 25 لغة أوروبية، مع علامات الترقيم.
+- يقول ملف README إن نماذج الكلام المحلية تتطلب macOS 15 أو أحدث على Mac؛ وهي تعمل عبر whisper.cpp باستخدام Metal على macOS وVulkan على Windows. ولم يُذكر لنماذج الكلام أي متطلب للذاكرة أو لبطاقة الرسوميات، لذا اختر نموذجًا يناسب جهازك. وللتنسيق يمكنك تنزيل Gemma 4 E2B (نحو 2.8 GB) من داخل التطبيق، وي
+- **تقول الوثائق إن Amical يمكنه العمل بالكامل على جهازك، دون خروج أي بيانات من الحاسوب ودون حاجة إلى حساب.** وتُخزَّن النصوص المحوّلة والملاحظات والمفردات وملفات الصوت في مجلد بيانات التطبيق. وبحسب الوثائق يُحتفظ بالصوت المسجَّل افتراضيًا إلى أن تحذفه أو تحدد مدة للاحتفاظ. تقول الأسئلة الشائعة للمطوّ
+- القياس عن بُعد مسألة منفصلة. بحسب الوثائق يشمل القياس المجهول تشغيل التطبيق والأخطاء والأداء، وهو متوقف إلى أن تختار أثناء الإعداد، ويشغّله تسجيل الدخول، ويمكن إيقافه من الإعدادات ثم متقدم. وعلامة الإبلاغ في إدخال بالسجل، المتاحة للتفريغ السحابي عند تشغيل القياس، ترسل أيضًا ذلك الصوت والنص المحوّل. 
+- Whisper أو Parakeet محليًا
+- Mac وWindows فقط؛ وتتطلب النماذج المحلية macOS 15 أو أحدث.
+- نماذج صغيرة للأجهزة الأقدم، وكبيرة للدقة، وParakeet v3 للسرعة.
+- يحتاج Large v3 إلى نحو 3.1 GB من القرص؛ ويغطي Parakeet v3 اللغات الأوروبية فقط.
+- موسوم بأنه Alpha؛ والنموذج المحلي المدمج تنزيل إضافي بنحو 2.8 GB.
+- صدر الإصدار 1.14.2 في 11 ديسمبر 2026.
+- لم يصدر بعد تفريغ الاجتماعات ولا الأوامر الصوتية ولا الموجّهات المخصصة.
+- مفتوح المصدر؛ Whisper أو Parakeet محلي مع سحابة اختيارية
+- **من يتجنبون الإملاء السحابي.** يبقى التعرف على الكلام على الحاسوب بنموذج Whisper أو Parakeet المحلي، بحسب الوثائق.
+- **مستخدمو Mac على macOS 14 أو أقدم.** تتطلب النماذج المحلية macOS 15 أو أحدث.
+- **من يسجّلون الدخول ولا يريدون قياسًا عن بُعد.** بحسب الوثائق يشغّله تسجيل الدخول؛ أوقفه من الإعدادات ثم متقدم.
+- تقول الأسئلة الشائعة نعم، بعد تنزيل نموذج كلام محلي؛ ويحتاج الإعداد الأول إلى اتصال لذلك التنزيل. وتحتاج النماذج السحابية إلى اتصال. ولم تختبره PromptQuorum دون اتصال.
+- لا يُرسل الصوت إلا إذا اخترت النموذج السحابي أو التنسيق السحابي، بحسب الأسئلة الشائعة التي تقول إنه لا يُرسل شيء آخر. لكن الشيفرة المصدرية للإصدار 1.14.2 تُظهر أن الطلبات إلى Amical Cloud تتضمن أيضًا القاموس المخصص والنص المحوّل السابق واسم التطبيق النشط ومعرّفه وعنوان URL، والنص المحيط بالمؤشر بما 
+- بالنسبة إلى مرحلة التنسيق Alpha نعم: منذ الإصدار 1.14.0 يمكنك تنزيل النموذج المدمج Gemma 4 E2B، أو ربط Ollama أو أي خادم محلي متوافق مع OpenAI أو OpenRouter وهي خدمة مستضافة. أما الكلام فتختار له إصدار Whisper المرفق أو Parakeet v3 أو النموذج السحابي؛ واستخدام مزوّد كلام خاص بك غير مدعوم.
+- كيف أنزّل Amical على Windows أو Mac؟
+- نزّل ملف .exe (x64 أو arm64) أو .dmg (Apple Silicon أو Intel) من [صفحة الإصدارات على GitHub](https://github.com/amicalhq/amical/releases/latest)، أو شغّل `brew install --cask amical` على Mac. ويُنزَّل نموذج الكلام من داخل التطبيق.
+- هل يوجد تطبيق Amical لأجهزة iPhone أو Android؟
+- نعم، يقدّم المطوّر كليهما، ويتطلبان تسجيل الدخول بحساب Amical. تخص هذه المراجعة وما تذكره عن الاستخدام المحلي تطبيق سطح المكتب فقط.
+- يناسب Amical من يريد إملاءً مجانيًا ومفتوح المصدر بالضغط والتحدث على Mac أو Windows يعمل فيه Whisper أو Parakeet على حاسوبه، بحسب الوثائق. وله رخصة MIT وطبقة محلية مجانية وإصدار مؤرخ في 11 ديسمبر 2026.
+- التحفظات تخص النطاق وإمكانية التحقق: لا نسخة لنظام Linux، وmacOS 15 للنماذج المحلية، وقياس عن بُعد يشغّله تسجيل الدخول، ومرحلة تنسيق Alpha، وادعاءات خصوصية لم تتمكن PromptQuorum من فحصها. جرّب الطبقة المحلية المجانية قبل أن تقرر بشأن Premium.
+- [إصدارات GitHub](https://github.com/amicalhq/amical/releases) — ملفات المثبّت وملاحظات الإصدار 1.14.0 وتاريخ إصدار النسخة 1.14.2.
+- Amical은 Mac과 Windows용 무료 MIT 라이선스 받아쓰기 앱입니다. 단축키를 누른 채 말하면 커서가 있는 앱에 텍스트를 입력해 주며, Whisper 또는 Parakeet 음성 모델을 사용자의 컴퓨터에서 실행합니다. 이 리뷰는 개발사의 웹사이트, 문서, GitHub 저장소가 밝히는 내용, 로컬 방식이 끝나고 선택형 클라우드가 시작되는 지점, 그리고 디렉터리의 다른 받아쓰기 도구와의 비교를 정리합니다.
+- Amical 리뷰: PC에서 Whisper·Parakeet을 실행하는 Mac·Windows용 무료 MIT 받아쓰기 앱. 모델 다운로드 후 오프라인 작동. 직접 테스트하지 않았습니다.
+- Amical 리뷰: 로컬 Whisper·Parakeet을 쓰는 Mac·Windows용 무료 오픈 소스 단축키 받아쓰기 앱. 가격, 개인정보 보호, 한계, 대안을 정리했습니다.
+- **Amical은 Whisper 또는 Parakeet 음성 모델을 내 컴퓨터에서 실행하는 Mac·Windows용 무료 MIT 라이선스 받아쓰기 앱이며, 문서에 따르면 모델을 내려받은 뒤에는 오프라인으로 작동합니다.** 버전 1.14.2는 2026년 12월 11일에 나왔습니다. 직접 테스트하지는 않았습니다.
+- 데스크톱 앱은 기본적으로 그렇습니다. 문서에 따르면 전사는 Whisper 또는 Parakeet으로 로컬에서 실행되거나, 로그인하면 클라우드에서 실행되며, 로컬 모델을 설정하고 나면 오프라인으로 작동합니다. Amical Cloud 받아쓰기는 오디오만 보내지 않습니다. 버전 1.14.2 소스 코드를 보면 사용자 사전, 이전 전사문, 활성 앱의 이름·ID·URL, 그리고 선택한 텍스트를 포함한 커서 주변 글도 함께 보냅니다. 코드는 공개되어 있지만 PromptQuorum은 네트워크 트래픽을 확인하지 않았으므로, 개인정보 보호 주장은 개발
+- 로컬 음성 모델은 7종입니다. Tiny(약 78 MB)부터 Large v3(약 3.1 GB)까지의 Whisper 변형 6종과 Parakeet v3(약 640 MB, 유럽 언어 25개)입니다.
+- Mac(로컬 모델은 macOS 15 이상 필요)과 Windows 전용이며, README에는 Linux를 지원하지 않는다고 적혀 있습니다.
+- 문서에 따르면 원격 측정은 설정 과정에서 선택하기 전까지 꺼져 있으며, 로그인하면 켜집니다.
+- Amical은 문서에 따르면 사용자의 컴퓨터에서 Whisper 또는 Parakeet을 실행하고 모델을 내려받은 뒤에는 오프라인으로 작동하는 Mac·Windows용 무료 오픈 소스 받아쓰기 앱입니다.
+- 로컬 주장: 음성 인식은 기기에서 Whisper 또는 Parakeet으로 실행되며, 클라우드 음성 인식, 클라우드 서식 정리, 로그인, 모델 다운로드, 원격 측정에는 인터넷이 사용됩니다.
+- 유지보수: 버전 1.14.2가 2026년 12월 11일에 출시되었고 저장소는 2026년 12월 14일에 업데이트되어 프로젝트가 활발히 개발되고 있습니다.
+- 공백: Linux 버전이 없고, 로컬 모델은 macOS 15 이상이 필요하며, AI 서식 정리 단계는 Alpha로 표시되어 있습니다.
+- **Amical은 다른 데스크톱 앱처럼 설치하므로 터미널이 필요 없습니다.** 공식 사이트나 GitHub 릴리스 페이지에서 사용 중인 시스템용 설치 파일을 내려받으면 되고, 음성 모델은 첫 실행 설정 중에 앱 안에서 내려받습니다.
+- 컴퓨터에서 Whisper 또는 Parakeet으로 실행, 로그인 시 선택형 클라우드
+- README 기준 99개, 웹사이트 기준 100개 이상(검증하지 않음)
+- 회의 기능은 출시 예정, 받아쓰기는 누르고 말하기 또는 핸즈프리
+- 코드는 GitHub 조직 amicalhq 아래에 있습니다. 앱에는 메모 창이 내장되어 있습니다. 회의 전사와 음성 명령은 출시 예정으로 표시되어 있고, MCP 연동과 사용자 지정 프롬프트는 계획 중입니다. 이 리뷰는 받아쓰기를 다룹니다.
+- GitHub 릴리스 페이지에서 Mac용 .dmg 또는 Windows용 .exe를 내려받거나, Mac에서는 brew install --cask amical을 실행합니다.
+- 온보딩에서 Cloud(로그인, 설정 불필요) 또는 Local(내 컴퓨터의 Whisper 또는 Parakeet 모델, 오프라인)을 고를 수 있으며, 하드웨어에 따라 하나를 추천합니다.
+- 단축키를 지정하고, 아무 텍스트 입력란을 클릭한 뒤, 누른 채 말하고 놓습니다. 500 ms보다 짧게 누르면 실수로 보고 버려집니다. 기본 단축키는 Mac에서 Fn, Windows에서 Ctrl+Win이며, 스페이스바를 함께 누르면 핸즈프리 녹음을 시작하고 멈춥니다.
+- **맥락 인식 서식 정리.** Alpha로 표시된 선택형 AI 단계가 출력을 활성 앱에 맞게 다듬습니다. 버전 1.14.0부터는 내장 로컬 모델(Gemma 4 E2B, 약 2.8 GB 다운로드)에서 실행할 수 있으며, Ollama, OpenAI 호환 서버, OpenRouter 키, Amical Cloud도 사용할 수 있습니다.
+- **언어.** README에 따르면 Whisper로 99개 언어, Parakeet v3로 유럽 언어 25개를 지원하고 언어를 자동 감지하며, 버전 1.13.0에서 지역별 변형(클라우드 받아쓰기에만 적용)과 광둥어가 추가되었습니다.
+- **개인화.** 사용자 사전(Amical Cloud 받아쓰기에서는 수정 내용에서 단어를 학습), 텍스트 단축 입력, 전사 기록, 앱별 다듬기 정도와 어조 설정(Beta)을 제공합니다. 직접 편집하는 사용자 지정 프롬프트는 출시 예정입니다.
+- **메모.** 받아쓰거나 직접 입력할 수 있는 내장 메모 창이며 Markdown 서식을 지원합니다.
+- **Draft(Alpha).** 지시를 말하고 생성된 글을 확인한 뒤 삽입합니다. 버전 1.14.0에서 언어 모델로도 Draft를 실행할 수 있게 되었으며, 문서 페이지는 아직 Amical Cloud 전용이라고 설명합니다.
+- **Amical은 7종의 음성 모델을 내 컴퓨터에서 실행합니다.** 6종은 Whisper 변형으로 Tiny(약 78 MB), Base(약 148 MB), Small(약 488 MB), Medium(약 1.5 GB), Large v3(약 3.1 GB), Large v3 Turbo(약 1.5 GB)입니다. 일곱 번째는 유럽 언어 25개용이며 문장 부호를 붙이는 Parakeet v3(약 640 MB)입니다.
+- README에 따르면 Mac에서 로컬 음성 모델을 쓰려면 macOS 15 이상이 필요합니다. 모델은 whisper.cpp로 실행되며 macOS에서는 Metal, Windows에서는 Vulkan을 사용합니다. 음성 모델의 RAM이나 GPU 요구 사항은 명시되어 있지 않으므로 컴퓨터에 맞는 모델을 고르십시오. 서식 정리용으로는 앱에서 Gemma 4 E2B(약 2.8 GB, 사용 중 약 3 GB 메모리 필요)를 내려받거나 Ollama, OpenAI 호환 서버, 호스팅 서비스인 OpenRouter를 연결할 수 있습니다. 설정 화면에는 음성
+- **문서에 따르면 Amical은 데이터가 컴퓨터 밖으로 나가지 않고 계정 없이도 전적으로 내 컴퓨터에서 실행할 수 있습니다.** 전사본, 메모, 어휘, 오디오 파일은 앱 데이터 폴더에 저장됩니다. 문서에 따르면 녹음된 오디오는 삭제하거나 보관 기간을 정하기 전까지 기본적으로 보관됩니다. 개발사 FAQ는 클라우드 음성 인식, 클라우드 서식 정리, 로그인이 해당 요청의 오디오만 전송하고 그 밖의 것은 보내지 않는다고 설명합니다. 그러나 버전 1.14.2 소스 코드에는 더 많은 내용이 있습니다. Amical Cloud로 보내는 받아쓰기 
+- 원격 측정은 별개의 문제입니다. 문서에 따르면 익명 원격 측정은 앱 실행, 오류, 성능을 대상으로 하며, 설정 과정에서 선택하기 전까지 꺼져 있고, 로그인하면 켜지며, 설정의 고급 항목에서 끌 수 있습니다. 기록 항목의 신고 플래그는 원격 측정이 켜져 있을 때 클라우드 전사본에서 쓸 수 있으며, 누르면 해당 오디오와 전사본도 전송됩니다. 모바일 개인정보 처리방침에는 제품 분석과 광고 측정이 나열되어 있습니다. 코드는 공개되어 있지만 PromptQuorum은 네트워크 트래픽을 조사하지 않았으므로, 이런 진술은 개발사 자체의 설명입니다
+- 로컬에서 실행되는 Whisper·Parakeet
+- Mac과 Windows 전용이며, 로컬 모델은 macOS 15 이상이 필요합니다.
+- 오래된 컴퓨터에는 작은 모델, 정확도에는 큰 모델, 속도에는 Parakeet v3를 씁니다.
+- Large v3는 디스크 약 3.1 GB가 필요하며, Parakeet v3는 유럽 언어만 지원합니다.
+- Alpha로 표시되어 있으며, 내장 로컬 모델은 약 2.8 GB를 추가로 내려받아야 합니다.
+- 버전 1.14.2가 2026년 12월 11일에 출시되었습니다.
+- 회의 전사, 음성 명령, 사용자 지정 프롬프트는 아직 제공되지 않습니다.
+- 오픈 소스, 로컬 Whisper 또는 Parakeet과 선택형 클라우드
+- **클라우드 받아쓰기를 피하려는 사람.** 문서에 따르면 로컬 Whisper 또는 Parakeet은 음성 인식을 컴퓨터 안에 둡니다.
+- **macOS 14 이하를 쓰는 Mac 사용자.** 로컬 모델은 macOS 15 이상이 필요합니다.
+- **로그인하면서 원격 측정을 원하지 않는 사람.** 문서에 따르면 로그인하면 켜지므로 설정의 고급 항목에서 끄십시오.
+- FAQ에는 로컬 음성 모델을 내려받고 나면 그렇다고 적혀 있습니다. 첫 실행 설정에서는 다운로드를 위해 연결이 필요합니다. 클라우드 모델은 연결이 필요합니다. PromptQuorum은 오프라인에서 테스트하지 않았습니다.
+- FAQ에 따르면 클라우드 모델이나 클라우드 서식 정리를 선택한 경우에만 오디오가 전송되며 그 밖의 것은 보내지 않습니다. 그러나 버전 1.14.2 소스 코드를 보면 Amical Cloud 요청에는 사용자 사전, 이전 전사문, 활성 앱의 이름·ID·URL, 선택한 텍스트를 포함한 커서 주변 글도 포함됩니다. PromptQuorum은 네트워크 트래픽을 확인하지 않았습니다.
+- Alpha 서식 정리 단계에서는 가능합니다. 버전 1.14.0부터 내장 Gemma 4 E2B 모델을 내려받거나 Ollama, OpenAI 호환 로컬 서버, 호스팅 서비스인 OpenRouter를 연결할 수 있습니다. 음성 인식은 제공되는 Whisper 변형, Parakeet v3, 클라우드 모델 중에서 고르며, 자신의 음성 인식 제공자를 가져오는 것은 지원되지 않습니다.
+- Windows나 Mac용 Amical은 어떻게 내려받습니까?
+- [GitHub 릴리스 페이지](https://github.com/amicalhq/amical/releases/latest)에서 .exe(x64 또는 arm64)나 .dmg(Apple Silicon 또는 Intel)를 받거나, Mac에서는 `brew install --cask amical`을 실행합니다. 음성 모델은 앱 안에서 내려받습니다.
+- iPhone이나 Android용 Amical 앱이 있습니까?
+- 있습니다. 개발사가 둘 다 제공하며 Amical 계정 로그인이 필요합니다. 이 리뷰와 로컬 사용에 관한 설명은 데스크톱 앱에만 해당합니다.
+- 문서에 따르면 Whisper 또는 Parakeet이 사용자의 컴퓨터에서 실행되는 Mac이나 Windows PC에서 무료 오픈 소스 단축키 받아쓰기를 원한다면 Amical이 잘 맞습니다. MIT 라이선스, 무료 로컬 티어, 2026년 12월 11일 릴리스가 있습니다.
+- 주의할 점은 범위와 검증 가능성입니다. Linux 버전이 없고, 로컬 모델은 macOS 15가 필요하며, 로그인하면 원격 측정이 켜지고, 서식 정리 단계는 Alpha이며, PromptQuorum이 확인하지 못한 개인정보 보호 주장이 있습니다. Premium을 결정하기 전에 무료 로컬 티어를 먼저 사용해 보십시오.
+- [GitHub Releases](https://github.com/amicalhq/amical/releases) — 설치 파일, 버전 1.14.0 릴리스 노트, 버전 1.14.2의 출시일.

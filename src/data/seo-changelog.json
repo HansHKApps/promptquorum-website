@@ -107511,5 +107511,215 @@
       "period": "fr+ja 28d 2026-11-21 to 2026-12-18"
     },
     "deployedAt": null
+  },
+  {
+    "id": "8a2146f4-5c69-4391-9c7c-bae2da9b05a6",
+    "slug": "/power-local-llm/amical-review",
+    "date": "2026-12-18T09:12:02.227Z",
+    "fields": [
+      {
+        "field": "en.metaDescription",
+        "old": "Amical review: free MIT-licensed dictation for Mac and Windows that runs Whisper on your PC and works offline after a model download. Not tested.",
+        "new": "Amical review: free MIT-licensed dictation for Mac and Windows that runs Whisper or Parakeet on your PC, offline after a model download. Not tested."
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Amical Rezension: kostenloses, MIT-lizenziertes Diktat für Mac und Windows, Whisper läuft auf Ihrem PC, offline nach Modell-Download. Nicht getestet.",
+        "new": "Amical Rezension: kostenloses, MIT-lizenziertes Diktat für Mac und Windows, Whisper oder Parakeet lokal, offline nach Modell-Download. Nicht getestet."
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Test d'Amical : dictée gratuite sous licence MIT pour Mac et Windows, avec Whisper sur votre PC, hors ligne après téléchargement d'un modèle. Non testée.",
+        "new": "Test d\\'Amical : dictée MIT gratuite pour Mac et Windows, avec Whisper ou Parakeet en local, hors ligne après téléchargement d\\'un modèle. Non testée."
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "Amical レビュー：無料のオープンソース音声入力アプリ",
+        "new": "Amical レビュー：Mac・Windows向け無料音声入力"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "Amicalのレビュー：Mac・Windows向けの無料MITライセンス音声入力アプリ。PC上でWhisperを実行し、モデル取得後はオフラインでも動作。実機検証なし。",
+        "new": "Amical（アミカル）のレビュー：Mac・Windows向け無料音声入力アプリ。ダウンロード方法、ローカルモデル、料金、プライバシーを解説。実機検証なし。"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "Amical评测：适用于Mac和Windows的免费MIT开源听写应用，在你的电脑上运行Whisper，下载模型后可离线使用。价格、隐私与限制，未经实测。",
+        "new": "Amical评测：适用于Mac和Windows的免费MIT开源听写应用，在你的电脑上运行Whisper或Parakeet，下载模型后可离线使用。价格、隐私与限制，未经实测。"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Reseña de Amical: dictado gratuito con licencia MIT para Mac y Windows, con Whisper en tu PC y sin conexión tras descargar un modelo. No probada.",
+        "new": "Reseña de Amical: dictado MIT gratuito para Mac y Windows, con Whisper o Parakeet en tu PC y sin conexión tras descargar un modelo. No probada."
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Análise do Amical: ditado gratuito com licença MIT para Mac e Windows que roda o Whisper no seu PC e funciona offline após baixar um modelo. Não testado.",
+        "new": "Análise do Amical: ditado MIT gratuito para Mac e Windows que roda Whisper ou Parakeet no seu PC e funciona offline após baixar um modelo. Não testado."
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "مراجعة Amical: إملاء مجاني برخصة MIT لأجهزة Mac وWindows يشغّل Whisper على حاسوبك ويعمل دون اتصال بعد تنزيل نموذج بحسب مطوّره. لم تختبره PromptQuorum.",
+        "new": "مراجعة Amical: إملاء مجاني MIT لـ Mac وWindows يشغّل Whisper أو Parakeet على حاسوبك ويعمل دون اتصال بعد تنزيل نموذج بحسب مطوّره. لم نختبره."
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "Amical 리뷰: PC에서 Whisper를 실행하는 Mac·Windows용 무료 MIT 받아쓰기 앱. 모델 다운로드 후 오프라인 작동. 직접 테스트하지 않았습니다.",
+        "new": "Amical 리뷰: PC에서 Whisper·Parakeet을 실행하는 Mac·Windows용 무료 MIT 받아쓰기 앱. 모델 다운로드 후 오프라인 작동. 직접 테스트하지 않았습니다."
+      }
+    ],
+    "reason": "Full refresh: meta descriptions updated (Parakeet, ja download query) and cloud data facts",
+    "queries": [
+      "amical",
+      "amical ダウンロード",
+      "amical windows",
+      "amical app"
+    ],
+    "baseline": {
+      "position": 8.1,
+      "impressions": 1360,
+      "clicks": 21,
+      "ctr": 0.015441176470588236,
+      "period": "en+de+ja 28d 2026-11-21 to 2026-12-18"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "e13ca787-49af-457f-ae8c-7cd85d9a7b33",
+    "slug": "/power-local-llm/logseq-review",
+    "date": "2026-12-18T09:19:41.853Z",
+    "fields": [
+      {
+        "field": "en.seoTitle",
+        "old": "Logseq Review: Local-First Notes and an Optional AI Server",
+        "new": "Logseq Review: Local-First Notes and a Local MCP Server"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "Logseq review: open-source notes app that keeps data on your device, with an optional MCP server for AI tools. Install, pricing, privacy, untested points.",
+        "new": "Logseq review: open-source notes kept on your device, with a local MCP server for local models via LM Studio. Version 2.0.4, price, privacy."
+      },
+      {
+        "field": "de.title",
+        "old": "Logseq-Rezension: Quelloffener Outliner mit lokalen Notizen",
+        "new": "Logseq-Rezension: Vorteile fürs Wissensmanagement"
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "Logseq-Rezension: Lokale Notizen und optionaler KI-Server",
+        "new": "Logseq-Rezension: Vorteile fürs Wissensmanagement"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Logseq-Rezension: quelloffene Notiz-App mit Daten auf Ihrem Gerät und optionalem MCP-Server für KI-Werkzeuge. Installation, Preis, Datenschutz.",
+        "new": "Logseq-Rezension: Vorteile fürs Wissensmanagement, lokale Notizen als persönliches Wiki, lokaler MCP-Server, Version 2.0.4, Preis und Unterschiede zu Roam."
+      },
+      {
+        "field": "es.title",
+        "old": "Reseña de Logseq: esquema de código abierto y notas locales",
+        "new": "Qué es Logseq: reseña del outliner de notas en local"
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "Reseña de Logseq: notas locales y servidor de IA opcional",
+        "new": "Qué es Logseq: reseña, notas en local y servidor MCP"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Reseña de Logseq: app de notas de código abierto con datos en tu dispositivo y servidor MCP opcional para herramientas de IA. Instalación y precio.",
+        "new": "Qué es Logseq: notas de código abierto guardadas en tu dispositivo, con servidor MCP local para modelos locales vía LM Studio. Versión y precio."
+      },
+      {
+        "field": "fr.title",
+        "old": "Test de Logseq : outliner open source et notes locales",
+        "new": "Logseq : présentation de l’outliner open source à notes locales"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Test de Logseq : notes locales et serveur IA optionnel",
+        "new": "Logseq : présentation de l’outliner open source local"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Test de Logseq : application de notes open source qui garde les données sur votre appareil, avec serveur MCP optionnel pour outils d’IA. Prix.",
+        "new": "Présentation de Logseq : notes open source gardées sur votre appareil, serveur MCP local pour modèles locaux via LM Studio. Version 2.0.4, prix, limites."
+      },
+      {
+        "field": "ja.title",
+        "old": "Logseqレビュー：ローカル保存のオープンソース・アウトライナー",
+        "new": "Logseqとは？ローカル保存ノートと同期をレビュー"
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "Logseqレビュー：ローカル保存ノートと任意のAIサーバー",
+        "new": "Logseqとは？ローカル保存ノートと同期をレビュー"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "Logseqレビュー：データを端末に置くオープンソースのノートアプリ。AIツール向けの任意MCPサーバーを備えます。導入方法、料金、プライバシー、未検証の点を解説します。",
+        "new": "Logseqとは何かを解説：端末にノートを保存するオープンソースのアウトライナー。同期とセルフホスト、ローカルLLM向けMCPサーバー、最新版2.0.4、料金を確認。"
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "Análise do Logseq: notas locais e servidor de IA opcional",
+        "new": "Análise do Logseq: notas locais e servidor MCP local"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Análise do Logseq: app de notas de código aberto com dados no seu dispositivo e servidor MCP opcional para ferramentas de IA. Instalação e preço.",
+        "new": "Análise do Logseq: notas de código aberto guardadas no seu dispositivo, servidor MCP local para modelos locais via LM Studio. Versão e preço."
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "مراجعة Logseq: ملاحظات محلية وخادم ذكاء اصطناعي اختياري",
+        "new": "مراجعة Logseq: ملاحظات محلية وخادم MCP محلي"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "مراجعة Logseq: تطبيق ملاحظات مفتوح المصدر يبقي البيانات على جهازك مع خادم MCP اختياري لأدوات الذكاء الاصطناعي. طريقة التثبيت والسعر والخصوصية.",
+        "new": "مراجعة Logseq: ملاحظات مفتوحة المصدر تبقى على جهازك، مع خادم MCP محلي للنماذج المحلية عبر LM Studio. الإصدار 2.0.4 والسعر والخصوصية."
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "Logseq 评测：本地优先笔记应用与可选的 AI 服务器",
+        "new": "Logseq 评测：本地优先笔记应用与本地 MCP 服务器"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "Logseq 评测：把数据留在设备上的开源笔记应用，可选 MCP 服务器连接 AI 工具。安装方式、价格、隐私，以及来源未能确认的内容一并说明，PromptQuorum 未实测。",
+        "new": "Logseq 评测：笔记保存在设备上的开源大纲应用，本地 MCP 服务器可接入 LM Studio 等本地模型。说明最新版 2.0.4、价格、隐私与同步，PromptQuorum 未实测。"
+      },
+      {
+        "field": "ko.title",
+        "old": "Logseq 리뷰: 로컬 저장 오픈소스 아웃라이너",
+        "new": "Logseq 리뷰: 로컬 노트, 동기화, 로컬 MCP 서버"
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "Logseq 리뷰: 로컬 우선 노트와 선택형 AI 서버",
+        "new": "Logseq 리뷰: 로컬 노트, 동기화, 로컬 MCP 서버"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "Logseq 리뷰: 데이터를 기기에 두는 오픈소스 노트 앱, AI 도구용 선택형 MCP 서버 제공. 설치 방법, 가격, 개인정보, 미확인 사항을 정리했습니다.",
+        "new": "Logseq 리뷰: 노트를 기기에 저장하는 오픈소스 아웃라이너. 사용법의 기본, 동기화와 셀프 호스팅, 로컬 MCP 서버, 최신 버전 2.0.4와 가격을 정리했습니다."
+      }
+    ],
+    "reason": "Full refresh: titles and metas from GSC queries (Logseq 2.0)",
+    "queries": [
+      "logseq portable windows",
+      "logseq review",
+      "logseq mcp",
+      "logseq vorteile",
+      "logseq 후기"
+    ],
+    "baseline": {
+      "position": 11.9,
+      "impressions": 2122,
+      "clicks": 19,
+      "ctr": 0.008953817153628653,
+      "period": "all locales 28d 2026-11-21 to 2026-12-18"
+    },
+    "deployedAt": null
   }
 ]
