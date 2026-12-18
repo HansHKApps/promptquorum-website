@@ -1698,6 +1698,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'CastmatesとCast Matesのどちらが正しい表記ですか？',
             a: '公式サイトによると1語のCastmatesです。会話相手となるキャラクターの「キャスト」に由来し、その一人ひとりがcastmateです。',
           },
+          {
+            q: '日本語で、端末内で動くキャラクターチャットアプリはありますか？',
+            a: '[キャラチャ](https://apps.apple.com/jp/app/id6723862749)（開発者表示名Atsushi Fujimoto）は、日本のApp Storeの掲載情報によると日本語と英語に対応する無料アプリで、開発者はAIが端末内で動作し、チャット内容を外部サーバーに送信しないと説明しています。公式キャラクター16種類のほか、自分のキャラクターも作れます。一方、最終更新は2025年1月15日（バージョン1.1.0）で3か月以上更新がなく、保守されていない可能性があります。App Storeのプライバシー欄では、位置情報やIDなどが他社のアプリやサイトをまたぐトラッキングとサードパーティ広告に使われる場合があると開発者が申告しています（Apple未検証、2026年12月18日確認）。PromptQuorumはこのアプリをテストしていません。',
+          },
         ],
       },
       fromTheMaker: {
@@ -1724,6 +1728,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Castmates公式サイト](https://get-castmates.com) — 機能、料金、端末上での動作に関する主張、FAQ。',
           '[Castmatesプライバシーポリシー](https://get-castmates.com/privacy) — データの扱い、分析、モデルのホスティング。2026年10月10日更新。',
           '[Castmatesのコンテンツと安全のページ](https://get-castmates.com/age-suitability) — 年齢確認、Matureモード、コンテンツフィルター。2026年6月30日更新。',
+          '[App Storeのキャラチャ](https://apps.apple.com/jp/app/id6723862749) — 対応言語、端末内動作の説明、更新日、プライバシー欄。2026年12月18日確認。',
           '開発者からPromptQuorumへのメッセージ（2026年10月26日）— 更新されたキャラクター数とシナリオ数、端末上の音声認識・音声エンジン、カードのインポートの詳細。独立した検証はしていません。',
         ],
       },
@@ -2869,6 +2874,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '받는 방법',
         content: [
           '**Castmates는 App Store에서 설치하며 Android 빌드, 데스크톱 빌드, 소스 코드는 제공되지 않습니다.** 아래 링크는 페이지와 개발자 사이트가 사용하는 것입니다.',
+          '**한국 App Store에서는 2026년 12월 18일 확인 시 Castmates 페이지가 조회되지 않았습니다.** 같은 날 미국, 일본, 독일 스토어에서는 조회됐습니다. 이유는 확인하지 못했으므로, 설치 전에 사용 중인 스토어에서 검색되는지 확인하십시오.',
         ],
         columns: ['플랫폼', '받는 곳'],
         rows: [
@@ -3054,6 +3060,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Castmates와 Cast Mates 중 어느 표기가 맞나요?',
             a: '웹사이트에 따르면 한 단어인 Castmates입니다. 대화 상대가 되는 캐릭터 출연진을 뜻하며, 각 캐릭터가 castmate입니다.',
           },
+          {
+            q: '한국 App Store에서 Castmates를 받을 수 있나요?',
+            a: '2026년 12월 18일 확인 시에는 받을 수 없었습니다. 한국 스토어에서는 앱 페이지가 조회되지 않았고, 미국·일본·독일 스토어에서는 조회됐습니다. 이유와 향후 출시 여부는 확인하지 못했습니다.',
+          },
+          {
+            q: '제타(zeta) 같은 앱인가요?',
+            a: '캐릭터와 이야기를 주고받는다는 점은 비슷하지만 차이가 있습니다. [제타의 한국 App Store 페이지](https://apps.apple.com/kr/app/id1619030760)는 개발사를 Scatter Lab, Inc.로 표시하며 한국어를 지원하고, 앱 내 구입이 있는 무료 앱입니다. 페이지 설명에는 기기에서 실행되거나 오프라인으로 작동한다는 내용이 없고, 개인정보 라벨(Apple 미검증)에는 신원에 연결될 수 있는 데이터로 사용자 콘텐츠가 올라 있습니다. Castmates는 개발자에 따르면 대화를 기기에서 생성하지만 한국어 지원이 확인되지 않습니다. PromptQuorum은 두 앱을 테스트하지 않았습니다.',
+          },
         ],
       },
       fromTheMaker: {
@@ -3080,6 +3094,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Castmates 웹사이트](https://get-castmates.com) — 기능, 가격, 기기 내 실행 주장, FAQ.',
           '[Castmates 개인정보 처리방침](https://get-castmates.com/privacy) — 데이터 처리, 분석, 모델 호스팅. 2026년 10월 10일 업데이트.',
           '[Castmates 콘텐츠 및 안전 페이지](https://get-castmates.com/age-suitability) — 연령 확인, Mature 모드, 콘텐츠 필터. 2026년 6월 30일 업데이트.',
+          '[App Store의 제타(zeta)](https://apps.apple.com/kr/app/id1619030760) — 개발사, 지원 언어, 앱 설명, 개인정보 라벨. 2026년 12월 18일 확인.',
           '개발자가 PromptQuorum에 보낸 메시지(2026년 10월 26일) — 갱신된 캐릭터·시나리오 수, 기기 내 음성 인식·음성 엔진, 카드 가져오기 세부 사항. 독립적으로 검증되지 않음.',
         ],
       },
