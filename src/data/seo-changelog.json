@@ -107232,5 +107232,58 @@
       "period": "28d 2026-11-21 to 2026-12-18"
     },
     "deployedAt": null
+  },
+  {
+    "id": "38957417-f074-4487-8321-adeebe7544a5",
+    "slug": "/power-local-llm/llama-cpp-explained",
+    "date": "2026-12-18T08:26:18.484Z",
+    "fields": [
+      {
+        "field": "ja.seoTitle",
+        "old": "llama.cpp とは？導入手順と最初のコマンド",
+        "new": "llama.cpp とは？使い方と導入手順・最初のコマンド"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "llama.cppはLLMをローカルで動かす無料のC/C++エンジン（MIT）。ワンライナーで導入し、llama cli -hf で対話、llama serve でAPIサーバーを起動できます。",
+        "new": "llama.cppはLLMをローカルで動かす無料のC/C++エンジン（MIT）。使い方は、ワンライナーで導入し、llama cli -hfで対話、llama serveでAPIサーバーを起動します。"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "llama.cpp是什么？安装方法与第一条运行命令",
+        "new": "llama.cpp是什么？下载安装方法与第一条运行命令"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "llama.cpp是在本地运行LLM的免费C/C++引擎（MIT）。一条命令安装，再用llama cli -hf对话，或用llama serve启动API服务器。",
+        "new": "llama.cpp是在本地运行LLM的免费C/C++引擎（MIT）。下载并一条命令安装，再用llama cli -hf对话，或用llama serve启动API服务器。"
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "llama.cpp란? 설치 방법과 첫 실행 명령어 정리",
+        "new": "llama.cpp란? 사용법과 설치 방법, 첫 실행 명령어"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "llama.cpp는 LLM을 로컬에서 실행하는 무료 C/C++ 엔진(MIT)입니다. 한 줄 명령으로 설치하고 llama cli -hf로 대화하거나 llama serve로 서버를 시작합니다.",
+        "new": "llama.cpp 사용법: LLM을 로컬에서 실행하는 무료 C/C++ 엔진(MIT). 윈도우·맥·리눅스에 한 줄로 설치하고 llama cli -hf로 대화합니다."
+      }
+    ],
+    "reason": "Full refresh: ja/zh/ko title and meta adapted to GSC queries (usage, download, Windows install)",
+    "queries": [
+      "llama.cpp 使い方",
+      "llama.cpp是什么",
+      "llama.cpp 下载",
+      "llama.cpp 사용법",
+      "llama.cpp 윈도우 설치"
+    ],
+    "baseline": {
+      "position": 6,
+      "impressions": 4504,
+      "clicks": 72,
+      "ctr": 0.015985790408525755,
+      "period": "ja+zh+ko 28d 2026-11-21 to 2026-12-18"
+    },
+    "deployedAt": null
   }
 ]
