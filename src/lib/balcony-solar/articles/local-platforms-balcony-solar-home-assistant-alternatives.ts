@@ -224,7 +224,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         tableFormat: true,
         callouts: [
-          { type: 'note', text: 'All "Runs locally" entries are Yes — that is the shared premise of every platform in this list. The local interfaces described here do not need a vendor cloud; some integrations, such as vehicle data in EVCC, do use one. Internet access is still needed for installation and updates, Solar Assistant needs it once to activate its licence, and optional remote access or cloud features go through external servers. The difference lies in what each platform does with the data once it arrives.' },
+          { type: 'note', text: 'All "Runs locally" entries are Yes — that is the shared premise of every platform in this list. The local interfaces described here do not need a vendor cloud; some integrations, such as vehicle data in EVCC, do use one. Internet access is still needed for installation and updates, Solar Assistant needs it once to activate its licence, and optional remote access or cloud features go through external servers. The difference lies in what each platform does with the data once it arrives. Setup difficulty is our own editorial estimate, not a measurement.' },
         ],
       },
       scenarios: {
@@ -608,7 +608,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         tableFormat: true,
         callouts: [
-          { type: 'note', text: 'Alle „Läuft lokal“-Einträge sind Ja — das ist die gemeinsame Grundlage aller Plattformen in dieser Liste. Die hier beschriebenen lokalen Schnittstellen brauchen keine Hersteller-Cloud; manche Integrationen, etwa Fahrzeugdaten in EVCC, nutzen aber eine. Für Installation und Updates ist trotzdem Internet nötig, Solar Assistant braucht es einmalig zur Lizenzaktivierung, und optionaler Fernzugriff oder Cloud-Funktionen laufen über externe Server. Der Unterschied liegt darin, was jede Plattform mit den Daten macht, sobald sie ankommen.' },
+          { type: 'note', text: 'Alle „Läuft lokal“-Einträge sind Ja — das ist die gemeinsame Grundlage aller Plattformen in dieser Liste. Die hier beschriebenen lokalen Schnittstellen brauchen keine Hersteller-Cloud; manche Integrationen, etwa Fahrzeugdaten in EVCC, nutzen aber eine. Für Installation und Updates ist trotzdem Internet nötig, Solar Assistant braucht es einmalig zur Lizenzaktivierung, und optionaler Fernzugriff oder Cloud-Funktionen laufen über externe Server. Der Unterschied liegt darin, was jede Plattform mit den Daten macht, sobald sie ankommen. Der Einrichtungsaufwand ist unsere redaktionelle Einschätzung, kein Messwert.' },
         ],
       },
       scenarios: {
@@ -991,7 +991,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         tableFormat: true,
         callouts: [
-          { type: 'note', text: 'جميع إدخالات "يعمل محلياً" هي نعم — هذا هو الأساس المشترك لكل منصة في هذه القائمة. الواجهات المحلية الموصوفة هنا لا تحتاج إلى سحابة الشركة المصنّعة، لكن بعض التكاملات، مثل بيانات السيارة في EVCC، تستخدمها. لكن الإنترنت لازم للتثبيت والتحديثات، ويحتاجه Solar Assistant مرة واحدة لتفعيل الترخيص، والوصول عن بُعد أو الميزات السحابية الاختيارية تمر عبر خوادم خارجية. الفارق يكمن فيما تفعله كل منصة بالبيانات بمجرد وصولها.' },
+          { type: 'note', text: 'جميع إدخالات "يعمل محلياً" هي نعم — هذا هو الأساس المشترك لكل منصة في هذه القائمة. الواجهات المحلية الموصوفة هنا لا تحتاج إلى سحابة الشركة المصنّعة، لكن بعض التكاملات، مثل بيانات السيارة في EVCC، تستخدمها. لكن الإنترنت لازم للتثبيت والتحديثات، ويحتاجه Solar Assistant مرة واحدة لتفعيل الترخيص، والوصول عن بُعد أو الميزات السحابية الاختيارية تمر عبر خوادم خارجية. الفارق يكمن فيما تفعله كل منصة بالبيانات بمجرد وصولها. صعوبة الإعداد تقدير تحريري من جانبنا وليست قياسًا.' },
         ],
       },
       scenarios: {
@@ -1379,7 +1379,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         tableFormat: true,
         callouts: [
-          { type: 'note', text: 'Todos los registros "Funciona localmente" son Sí — esa es la premisa compartida de todas las plataformas de esta lista. Las interfaces locales descritas aquí no necesitan la nube del fabricante; algunas integraciones, como los datos del vehículo en EVCC, sí la usan. Aun así se necesita internet para la instalación y las actualizaciones, Solar Assistant lo necesita una vez para activar la licencia, y el acceso remoto o las funciones en la nube opcionales pasan por servidores externos. La diferencia está en lo que cada plataforma hace con los datos una vez que llegan.' },
+          { type: 'note', text: 'Todos los registros "Funciona localmente" son Sí — esa es la premisa compartida de todas las plataformas de esta lista. Las interfaces locales descritas aquí no necesitan la nube del fabricante; algunas integraciones, como los datos del vehículo en EVCC, sí la usan. Aun así se necesita internet para la instalación y las actualizaciones, Solar Assistant lo necesita una vez para activar la licencia, y el acceso remoto o las funciones en la nube opcionales pasan por servidores externos. La diferencia está en lo que cada plataforma hace con los datos una vez que llegan. La dificultad de configuración es una estimación editorial nuestra, no una medición.' },
         ],
       },
       scenarios: {
@@ -1763,7 +1763,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         tableFormat: true,
         callouts: [
-          { type: 'note', text: 'Toutes les entrées "Fonctionne localement" sont Oui — c\'est la prémisse partagée par toutes les plateformes de cette liste. Les interfaces locales décrites ici ne nécessitent pas le cloud du fabricant ; certaines intégrations, comme les données du véhicule dans EVCC, en utilisent toutefois un. Internet reste nécessaire pour l\'installation et les mises à jour, Solar Assistant en a besoin une fois pour activer sa licence, et l\'accès à distance ou les fonctions cloud facultatifs passent par des serveurs externes. La différence réside dans ce que chaque plateforme fait des données une fois qu\'elles arrivent.' },
+          { type: 'note', text: 'Toutes les entrées "Fonctionne localement" sont Oui — c\'est la prémisse partagée par toutes les plateformes de cette liste. Les interfaces locales décrites ici ne nécessitent pas le cloud du fabricant ; certaines intégrations, comme les données du véhicule dans EVCC, en utilisent toutefois un. Internet reste nécessaire pour l\'installation et les mises à jour, Solar Assistant en a besoin une fois pour activer sa licence, et l\'accès à distance ou les fonctions cloud facultatifs passent par des serveurs externes. La différence réside dans ce que chaque plateforme fait des données une fois qu\'elles arrivent. La difficulté d’installation est une estimation éditoriale de notre part, pas une mesure.' },
         ],
       },
       scenarios: {
@@ -2147,7 +2147,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         tableFormat: true,
         callouts: [
-          { type: 'note', text: '「ローカル動作」の欄はすべて「はい」です — これはリスト内すべてのプラットフォームの共通前提です。ここで扱うローカル接続にメーカーのクラウドは不要ですが、EVCCの車両データなど一部の連携はクラウドを使います。ただし導入と更新にはインターネットが必要で、Solar Assistantはライセンス認証に一度だけ接続を要し、任意のリモートアクセスやクラウド機能は外部サーバーを経由します。違いはデータが届いた後で各プラットフォームが何をするかにあります。' },
+          { type: 'note', text: '「ローカル動作」の欄はすべて「はい」です — これはリスト内すべてのプラットフォームの共通前提です。ここで扱うローカル接続にメーカーのクラウドは不要ですが、EVCCの車両データなど一部の連携はクラウドを使います。ただし導入と更新にはインターネットが必要で、Solar Assistantはライセンス認証に一度だけ接続を要し、任意のリモートアクセスやクラウド機能は外部サーバーを経由します。違いはデータが届いた後で各プラットフォームが何をするかにあります。設定の難易度は当サイトの編集上の目安であり、測定値ではありません。' },
         ],
       },
       scenarios: {
@@ -2535,7 +2535,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         tableFormat: true,
         callouts: [
-          { type: 'note', text: '모든 "로컬 실행" 항목은 예 — 이것이 이 목록의 모든 플랫폼의 공통 전제입니다. 여기서 설명하는 로컬 인터페이스에는 제조사 클라우드가 필요 없지만, EVCC의 차량 데이터처럼 일부 연동은 클라우드를 사용합니다. 다만 설치와 업데이트에는 인터넷이 필요하고, Solar Assistant는 라이선스 활성화에 한 번 인터넷이 필요하며, 선택 사항인 원격 접속이나 클라우드 기능은 외부 서버를 거칩니다. 차이점은 데이터가 도착한 후 각 플랫폼이 그것으로 무엇을 하느냐입니다.' },
+          { type: 'note', text: '모든 "로컬 실행" 항목은 예 — 이것이 이 목록의 모든 플랫폼의 공통 전제입니다. 여기서 설명하는 로컬 인터페이스에는 제조사 클라우드가 필요 없지만, EVCC의 차량 데이터처럼 일부 연동은 클라우드를 사용합니다. 다만 설치와 업데이트에는 인터넷이 필요하고, Solar Assistant는 라이선스 활성화에 한 번 인터넷이 필요하며, 선택 사항인 원격 접속이나 클라우드 기능은 외부 서버를 거칩니다. 차이점은 데이터가 도착한 후 각 플랫폼이 그것으로 무엇을 하느냐입니다. 설정 난이도는 측정값이 아니라 당사 편집부의 추정입니다.' },
         ],
       },
       scenarios: {
@@ -2918,7 +2918,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         tableFormat: true,
         callouts: [
-          { type: 'note', text: 'Todas as entradas "Executa localmente" são Sim — essa é a premissa compartilhada de todas as plataformas desta lista. As interfaces locais descritas aqui não precisam da nuvem do fabricante; algumas integrações, como os dados do veículo no EVCC, usam uma. Ainda assim, é preciso internet para instalação e atualizações, o Solar Assistant precisa dela uma vez para ativar a licença, e o acesso remoto ou os recursos em nuvem opcionais passam por servidores externos. A diferença está no que cada plataforma faz com os dados quando eles chegam.' },
+          { type: 'note', text: 'Todas as entradas "Executa localmente" são Sim — essa é a premissa compartilhada de todas as plataformas desta lista. As interfaces locais descritas aqui não precisam da nuvem do fabricante; algumas integrações, como os dados do veículo no EVCC, usam uma. Ainda assim, é preciso internet para instalação e atualizações, o Solar Assistant precisa dela uma vez para ativar a licença, e o acesso remoto ou os recursos em nuvem opcionais passam por servidores externos. A diferença está no que cada plataforma faz com os dados quando eles chegam. A dificuldade de configuração é uma estimativa editorial nossa, não uma medição.' },
         ],
       },
       scenarios: {
@@ -3307,7 +3307,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         tableFormat: true,
         callouts: [
-          { type: 'note', text: '所有"本地运行"条目均为"是"——这是本列表中所有平台的共同前提。本文所述的本地接口无需厂商云；但部分集成（例如 EVCC 读取车辆数据）会使用厂商云。不过安装和更新仍需联网，Solar Assistant需要联网一次以激活许可证，可选的远程访问或云功能会经过外部服务器。区别在于每个平台在数据到达后对其的处理方式。' },
+          { type: 'note', text: '所有"本地运行"条目均为"是"——这是本列表中所有平台的共同前提。本文所述的本地接口无需厂商云；但部分集成（例如 EVCC 读取车辆数据）会使用厂商云。不过安装和更新仍需联网，Solar Assistant需要联网一次以激活许可证，可选的远程访问或云功能会经过外部服务器。区别在于每个平台在数据到达后对其的处理方式。设置难度是本站的编辑判断，并非实测数据。' },
         ],
       },
       scenarios: {
