@@ -70,6 +70,6 @@ export const app: ToolRecord = {
     versionSourceUrl: 'https://github.com/Unstructured-IO/unstructured/releases/tag/0.27.37',
   },
   lastVerifiedDate: '2026-11-17',
-  lastUpstreamUpdate: '2026-11-17', // GitHub API: pushed_at 2026-11-17T19:54Z (latest release 0.27.37 on 2026-11-06), read 2026-11-17
+  lastUpstreamUpdate: '2026-12-18', // GitHub API pushed_at, read 2026-12-18
   lastUpstreamUpdateSource: 'https://github.com/Unstructured-IO/unstructured',
 }

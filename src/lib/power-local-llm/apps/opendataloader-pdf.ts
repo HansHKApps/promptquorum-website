@@ -82,6 +82,6 @@ export const app: ToolRecord = {
   },
   compare: { inputFormats: 'PDF', outputFormats: ['JSON', 'Markdown', 'HTML', 'Text'], tableExtraction: true, boundingBoxes: true, languageBindings: 3 }, // verified 2026-11-15 against the raw README, see header
   lastVerifiedDate: '2026-11-15',
-  lastUpstreamUpdate: '2026-11-14', // GitHub API: pushed_at 2026-11-14T21:11Z (latest release v2.5.22 on 2026-11-12), read 2026-11-15
+  lastUpstreamUpdate: '2026-12-17', // GitHub API pushed_at, read 2026-12-18
   lastUpstreamUpdateSource: 'https://github.com/opendataloader-project/opendataloader-pdf',
 }

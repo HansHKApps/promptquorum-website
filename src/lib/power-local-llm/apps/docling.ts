@@ -62,11 +62,11 @@ export const app: ToolRecord = {
   reviewSlug: 'docling-review',
   pqReview: {
     date: '2026-11-15',
-    version: 'v2.150.1',
-    versionSourceUrl: 'https://github.com/docling-project/docling/releases/tag/v2.150.1',
+    version: 'v2.159.1',
+    versionSourceUrl: 'https://github.com/docling-project/docling/releases/tag/v2.159.1',
   },
   compare: { inputFormats: 'PDF, DOCX, PPTX, XLSX, HTML, EPUB, images', outputFormats: ['Markdown', 'JSON', 'HTML', 'DocLang', 'DocTags'], ocr: true, tableExtraction: true, boundingBoxes: true, languageBindings: 1, mcp: true }, // verified 2026-11-15 from README and docling-project.github.io/docling, see header
   lastVerifiedDate: '2026-11-15',
-  lastUpstreamUpdate: '2026-11-15', // GitHub API: pushed_at 2026-11-15 (latest release v2.150.1 on 2026-11-14), read 2026-11-15
+  lastUpstreamUpdate: '2026-12-18', // GitHub API: pushed_at 2026-12-18 (latest release v2.159.1 on 2026-12-16), read 2026-12-18
   lastUpstreamUpdateSource: 'https://github.com/docling-project/docling',
 }
