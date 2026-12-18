@@ -5,7 +5,7 @@
 - According to the documentation, yes: speech recognition, speech output and wake word detection can all run on your own hardware, and the local guide says "Your spoken commands never leave your home." Home Assistant Link (formerly Home Assistant Cloud) and cloud LLMs are optional alternatives.
 - Home Assistant Link (Cloud)
 - Maintenance: version 2026.12.2 was released on 10 December 2026 and the repository was pushed to on 18 December 2026, so no stale-project warning applies.
-- License: Apache-2.0 open source, free to run; only Home Assistant Link and some voice hardware cost money.
+- License: Apache-2.0 open source, free to run; only Home Assistant Link, paid cloud LLM APIs and some voice hardware cost money.
 - LLM control of the home runs through the "Device control" tool set and works only with models that support tools.
 - Home Assistant Cloud is now called Home Assistant Link: same service, new name, per the 2026.12 release notes.
 - Security: update to 2026.12.2 or later, which fixes critical vulnerabilities the project announced on 11 December 2026.
@@ -55,7 +55,7 @@
 - Laut Dokumentation ja: Spracherkennung, Sprachausgabe und Wake-Word-Erkennung können auf Ihrer eigenen Hardware laufen, und die Anleitung für lokale Nutzung schreibt: „Your spoken commands never leave your home.“ Home Assistant Link (früher Home Assistant Cloud) und Cloud-LLMs sind optionale Alterna
 - Home Assistant Link (Cloud)
 - Pflege: Version 2026.12.2 erschien am 10. Dezember 2026, der letzte Push im Repository war am 18. Dezember 2026; ein Hinweis auf ein verwaistes Projekt entfällt.
-- Lizenz: Open Source unter Apache-2.0, kostenlos nutzbar; nur Home Assistant Link und einige Sprach-Hardware kosten Geld.
+- Lizenz: Open Source unter Apache-2.0, kostenlos nutzbar; Geld kosten nur Home Assistant Link, kostenpflichtige Cloud-LLM-APIs und manche Sprach-Hardware.
 - Die LLM-Steuerung des Hauses läuft über das Werkzeugset „Device control“ und funktioniert nur mit Modellen, die Tools unterstützen.
 - Home Assistant Cloud heißt jetzt Home Assistant Link: derselbe Dienst unter neuem Namen, laut den Versionshinweisen zu 2026.12.
 - Sicherheit: Aktualisieren Sie auf 2026.12.2 oder neuer; die Version behebt kritische Schwachstellen, die das Projekt am 11. Dezember 2026 bekanntgab.
@@ -78,7 +78,7 @@
 - **Weitere Leistungen.** Fernzugriff, externe Backups, Sprachsteuerung per Alexa und Google Home sowie besseres Kamera- und Musik-Streaming, laut [Preisseite](https://www.nabucasa.com/pricing/).
 - **Sicherheitshinweis.** Nabu Casa hat den [Link-Fernzugriff abgeschaltet](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/) für Versionen bis 2026.12.1; mit 2026.12.2 funktioniert er wieder.
 - Der Name wechselte mit [Home Assistant 2026.12](https://www.home-assistant.io/blog/2026/12/02/release-202612/). Version 2026.11 und älter zeigen unter Umständen noch den Namen Cloud.
-- **Wer bereits Ollama betreibt** und einen LLM-Agenten an den eigenen Hausentitäten ausprobieren will, und in Kauf nehmen, dass kleinere Modelle mehr Fehler machen.
+- **Wer bereits Ollama betreibt**, einen LLM-Agenten an den eigenen Hausentitäten ausprobieren will und in Kauf nimmt, dass kleinere Modelle mehr Fehler machen.
 - **Datenschutzaussagen.** Die Angaben von Nabu Casa und Microsoft Azure zu Sprachdaten wurden gelesen, nicht geprüft.
 - Nein. Die eingebaute Satzerkennung verarbeitet Gerätebefehle auch ohne; ein LLM-Agent ist optional und braucht ein Modell mit Tool-Unterstützung, um Geräte zu steuern.
 - Ja. Home Assistant prüft zuerst Ihre Sentence-Trigger; passt einer, antwortet er, ohne den Ollama-Agenten einzubeziehen. Für kleine Modelle, die mit Werkzeugen schlecht plaudern, empfiehlt die Ollama-Seite einen zweiten Agenten mit demselben Modell ohne Werkzeuge.
@@ -105,7 +105,7 @@
 - Según la documentación, sí: el reconocimiento de voz, la voz de salida y la detección de la palabra de activación pueden ejecutarse en tu propio hardware, y la guía local dice: "Your spoken commands never leave your home." Home Assistant Link (antes Home Assistant Cloud) y los LLM en la nube son alt
 - Home Assistant Link (Cloud)
 - Mantenimiento: la versión 2026.12.2 salió el 10 de diciembre de 2026 y el repositorio recibió cambios el 18 de diciembre de 2026, así que no procede ningún aviso de proyecto abandonado.
-- Licencia: código abierto Apache-2.0, gratis de ejecutar; solo Home Assistant Link y algún hardware de voz cuestan dinero.
+- Licencia: código abierto Apache-2.0, gratis de ejecutar; solo Home Assistant Link, las API de LLM de pago en la nube y algún hardware de voz cuestan dinero.
 - El control del hogar con un LLM usa el conjunto de herramientas "Device control" y solo funciona con modelos que admiten herramientas.
 - Home Assistant Cloud ahora se llama Home Assistant Link: el mismo servicio con otro nombre, según las notas de la versión 2026.12.
 - Seguridad: actualiza a 2026.12.2 o posterior, que corrige vulnerabilidades críticas anunciadas por el proyecto el 11 de diciembre de 2026.
@@ -157,7 +157,7 @@
 - Selon la documentation, oui : la reconnaissance vocale, la synthèse vocale et la détection du mot d’activation peuvent s’exécuter sur votre matériel, et le guide local indique : « Your spoken commands never leave your home. » Home Assistant Link (ex-Home Assistant Cloud) et les LLM cloud sont des al
 - Home Assistant Link (Cloud)
 - Maintenance : la version 2026.12.2 est sortie le 10 décembre 2026 et le dépôt a reçu des envois le 18 décembre 2026 ; aucun avertissement de projet abandonné ne s’impose.
-- Licence : open source Apache-2.0, gratuit à exécuter ; seuls Home Assistant Link et certains appareils vocaux sont payants.
+- Licence : open source Apache-2.0, gratuit à exécuter ; seuls Home Assistant Link, les API LLM cloud payantes et certains appareils vocaux sont payants.
 - Le pilotage de la maison par un LLM passe par le jeu d’outils « Device control » et ne fonctionne qu’avec des modèles gérant les outils.
 - Home Assistant Cloud s’appelle désormais Home Assistant Link : même service, nouveau nom, selon les notes de la version 2026.12.
 - Sécurité : passez à la version 2026.12.2 ou ultérieure, qui corrige des vulnérabilités critiques annoncées par le projet le 11 décembre 2026.
@@ -208,7 +208,7 @@
 - ドキュメントによれば可能です。音声認識、読み上げ、ウェイクワード検出はすべて自分のハードウェアで実行でき、ローカル構成のガイドには「Your spoken commands never leave your home.」とあります。Home Assistant Link（旧Home Assistant Cloud）やクラウドLLMは任意の選択肢です。
 - Home Assistant Link（Cloud）
 - 保守状況：2026.12.2は2026年12月10日に公開され、リポジトリは2026年12月18日にも更新されているため、放置プロジェクトの警告は該当しません。
-- ライセンス：Apache-2.0のオープンソースで、利用は無料。有料なのはHome Assistant Linkと一部の音声ハードウェアのみです。
+- ライセンス：Apache-2.0のオープンソースで、利用は無料。有料なのはHome Assistant Link、有料のクラウドLLM API、一部の音声ハードウェアのみです。
 - LLMによる家の操作は「Device control」ツールセットを通じて行い、ツールに対応するモデルでのみ動作します。
 - Home Assistant Cloudは「Home Assistant Link」に改称されました。2026.12のリリースノートによれば、サービス内容は同じです。
 - セキュリティ：2026年12月11日に公表された重大な脆弱性を修正する2026.12.2以降へ更新してください。
@@ -221,7 +221,7 @@
 - 「設定」の「音声アシスタント」で、音声エンジンと会話エージェント（内蔵またはOllamaなどのLLM）を選びます。「コマンドをローカルで優先的に処理する」を有効にすると、内蔵エージェントが先に各コマンドを処理します。
 - **LLM会話エージェント。** OllamaとOpenAIのエージェントは、より自由な言い回しを理解します。「Device control」ツールセットを使うと、公開したエンティティの状態確認と操作ができます。
 - **ローカル処理を優先。** 優先設定を有効にすると、内蔵エージェントが理解できないコマンドだけがAIエージェントに渡ります。
-- **次世代音声（プレビュー）。** 2026.12でLabsに追加されました。自分のハードウェアで動く[Voice support](https://www.home-assistant.io/integrations/voice_support/)アプリがウェイクワードを再確認し、起動音をなくし、話し終わりを検出します。確認できるのは「Okay Nabu」「Hey Jarvis」「Hey Mycroft」で、Voice Preview Editionはベータ版ファームウェアが必要です。Home Assistantとアプリは暗号化なしのHTTPで通信するため、信頼できるネットワークで使うようド
+- **次世代音声（プレビュー）。** 2026.12でLabsに追加されました。自分のハードウェアで動く[Voice support](https://www.home-assistant.io/integrations/voice_support/)アプリがウェイクワードを再確認し、起動音をなくし、話し終わりを検出します。確認できるのは「Okay Nabu」「Hey Jarvis」「Hey Mycroft」で、Voice Preview Editionはベータ版ファームウェアが必要です。Home Assistantとアプリは暗号化なしのHTTPで通信し、サテライトのマイク音声もこの通信に含まれ
 - **音声タイマー。** 2026.12から、ESPHome音声サテライトのタイマーがHome Assistantに表示され、延長、一時停止、取り消しができます。
 - **ドキュメントによれば、Home Assistant Linkでは音声認識と読み上げのために音声だけがクラウドへ送られ、実際の操作は自分のHome Assistant上で実行されます。** Ollamaエージェントは自分で運用するサーバーと通信し、Ollamaのページに追加のプライバシー説明はありません。OpenAI統合は公式のOpenAIエンドポイントのみで動くクラウドサービスです。「Device control」だけならモデルが触れるのは公開したエンティティに限られますが、管理者向けの別のツールセット「Home Assistant」はすべてに届き、[確認なしで実行します](https:/
 - [Nabu Casaのプライバシーページ](https://www.nabucasa.com/privacy/)によれば、音声サービスはMicrosoft Azureを利用し、Nabu Casaはリクエストを中継せず、音声やテキストにもアクセスできず、その扱いは最終的にAzureのポリシーに依存します。Home Assistantのプライバシーポリシーは、同意しない限りAnalyticsには何も送らず、Linkのような商用サービスは提供事業者のポリシーに従うとしています。
@@ -256,7 +256,7 @@
 - Segundo a documentação, sim: o reconhecimento de fala, a voz de saída e a detecção da palavra de ativação podem rodar no seu hardware, e o guia local diz: "Your spoken commands never leave your home." O Home Assistant Link (antes Home Assistant Cloud) e os LLMs na nuvem são alternativas opcionais.
 - Home Assistant Link (Cloud)
 - Manutenção: a versão 2026.12.2 saiu em 10 de dezembro de 2026 e o repositório recebeu envios em 18 de dezembro de 2026, então não se aplica aviso de projeto parado.
-- Licença: código aberto Apache-2.0, gratuito para executar; só o Home Assistant Link e alguns equipamentos de voz custam dinheiro.
+- Licença: código aberto Apache-2.0, gratuito para executar; só o Home Assistant Link, APIs pagas de LLM na nuvem e alguns equipamentos de voz custam dinheiro.
 - O controle da casa por LLM usa o conjunto de ferramentas "Device control" e só funciona com modelos que suportam ferramentas.
 - O Home Assistant Cloud agora se chama Home Assistant Link: o mesmo serviço com novo nome, segundo as notas da versão 2026.12.
 - Segurança: atualize para a 2026.12.2 ou posterior, que corrige vulnerabilidades críticas anunciadas pelo projeto em 11 de dezembro de 2026.
@@ -306,7 +306,7 @@
 - بحسب الوثائق، نعم: يمكن تشغيل التعرف على الكلام وإخراج الصوت واكتشاف كلمة التنبيه على جهازك، ويقول الدليل المحلي: "Your spoken commands never leave your home." أما Home Assistant Link (المعروف سابقًا باسم Home Assistant Cloud) ونماذج LLM السحابية فبدائل اختيارية.
 - Home Assistant Link (Cloud)
 - الصيانة: صدر الإصدار 2026.12.2 في 10 ديسمبر 2026 وتلقى المستودع تحديثات في 18 ديسمبر 2026، لذلك لا ينطبق تحذير المشروع المهمل.
-- الرخصة: مفتوح المصدر بترخيص Apache-2.0 ومجاني التشغيل؛ يكلّف فقط Home Assistant Link وبعض أجهزة الصوت.
+- الرخصة: مفتوح المصدر بترخيص Apache-2.0 ومجاني التشغيل؛ يكلّف فقط Home Assistant Link وواجهات LLM السحابية المدفوعة وبعض أجهزة الصوت.
 - يجري التحكم في المنزل عبر LLM من خلال مجموعة الأدوات "Device control" ولا يعمل إلا مع النماذج التي تدعم الأدوات.
 - أصبح اسم Home Assistant Cloud الآن Home Assistant Link: الخدمة نفسها باسم جديد، وفق ملاحظات الإصدار 2026.12.
 - الأمان: حدّث إلى 2026.12.2 أو أحدث، إذ يعالج ثغرات حرجة أعلنها المشروع في 11 ديسمبر 2026.
@@ -356,7 +356,7 @@
 - 文档的说法是可以：语音识别、语音合成和唤醒词检测都能在你自己的硬件上运行，本地指南写道：“Your spoken commands never leave your home.”。Home Assistant Link（原 Home Assistant Cloud）和云端 LLM 是可选方案。
 - Home Assistant Link（Cloud）
 - 维护情况：2026.12.2 于 2026 年 12 月 10 日发布，代码仓库在 2026 年 12 月 18 日仍有推送，因此无需停更警告。
-- 许可证：Apache-2.0 开源，可免费运行；只有 Home Assistant Link 和部分语音硬件需要付费。
+- 许可证：Apache-2.0 开源，可免费运行；只有 Home Assistant Link、付费的云端 LLM API 和部分语音硬件需要付费。
 - 用 LLM 控制家居要通过 “Device control” 工具集，且只支持具备工具调用能力的模型。
 - Home Assistant Cloud 现已更名为 Home Assistant Link：据 2026.12 版本说明，服务不变，只改名称。
 - 安全：请升级到 2026.12.2 或更高版本，它修复了项目于 2026 年 12 月 11 日公告的严重漏洞。
@@ -369,7 +369,7 @@
 - 在“设置”的“语音助手”中选择语音引擎和对话代理：内置代理或 Ollama 等 LLM。开启“优先在本地处理命令”后，内置代理会先尝试处理每条命令。
 - **LLM 对话代理。** Ollama 和 OpenAI 代理能理解表达更自由的请求；启用 “Device control” 工具集后，可查询和控制你公开的实体。
 - **本地命令优先。** 开启本地优先后，只有内置代理听不懂的命令才交给 AI 代理。
-- **下一代语音（预览）。** 2026.12 在 Labs 中新增：运行在你硬件上的 [Voice support](https://www.home-assistant.io/integrations/voice_support/) 应用会二次核验唤醒词、取消提示音，并判断你何时说完。可核验 “Okay Nabu”、“Hey Jarvis” 和 “Hey Mycroft”；Voice Preview Edition 需要测试版固件。Home Assistant 与该应用之间是未加密的 HTTP 通信，文档要求放在可信网络中。
+- **下一代语音（预览）。** 2026.12 在 Labs 中新增：运行在你硬件上的 [Voice support](https://www.home-assistant.io/integrations/voice_support/) 应用会二次核验唤醒词、取消提示音，并判断你何时说完。可核验 “Okay Nabu”、“Hey Jarvis” 和 “Hey Mycroft”；Voice Preview Edition 需要测试版固件。Home Assistant 与该应用之间是未加密的 HTTP 通信，其中包括语音终端麦克风采集的音频，文档要求放在可信网络中。
 - **语音定时器。** 自 2026.12 起，ESPHome 语音终端的定时器会显示在 Home Assistant 中，可加时、暂停或取消。
 - **据文档，使用 Home Assistant Link 时只有音频会发送到云端做语音识别和合成，实际操作仍在你自己的 Home Assistant 上执行。** Ollama 代理连接的是你自建的服务器，Ollama 页面没有另外的隐私声明。OpenAI 集成是云服务，只支持 OpenAI 官方接口。仅启用 “Device control” 时，模型只能触及公开的实体；面向管理员的另一个 “Home Assistant” 工具集可触及全部内容，并且[执行前不会询问](https://www.home-assistant.io/integrations/llm/)。
 - [Nabu Casa 隐私页面](https://www.nabucasa.com/privacy/)称其语音服务依托 Microsoft Azure，Nabu Casa 不代理这些请求，也无法访问你的音频和文本，相关隐私最终取决于 Azure 的政策。Home Assistant 隐私政策称，未经你同意不会向 Analytics 发送任何数据，Link 这类商业服务适用提供方自己的政策。
@@ -404,7 +404,7 @@
 - 문서에 따르면 가능합니다. 음성 인식, 음성 출력, 호출어 감지를 모두 내 하드웨어에서 실행할 수 있으며 로컬 가이드는 "Your spoken commands never leave your home."이라고 설명합니다. Home Assistant Link(이전 Home Assistant Cloud)와 클라우드 LLM은 선택 가능한 대안입니다.
 - Home Assistant Link(Cloud)
 - 유지 관리: 2026.12.2가 2026년 12월 10일에 출시되었고 저장소에는 2026년 12월 18일에도 푸시가 있었으므로 방치 프로젝트 경고는 해당하지 않습니다.
-- 라이선스: Apache-2.0 오픈소스로 무료로 실행할 수 있으며, 비용이 드는 것은 Home Assistant Link와 일부 음성 하드웨어뿐입니다.
+- 라이선스: Apache-2.0 오픈소스로 무료로 실행할 수 있으며, 비용이 드는 것은 Home Assistant Link, 유료 클라우드 LLM API, 일부 음성 하드웨어뿐입니다.
 - LLM을 통한 가정 제어는 "Device control" 도구 세트를 사용하며 도구를 지원하는 모델에서만 작동합니다.
 - Home Assistant Cloud는 이제 Home Assistant Link입니다. 2026.12 릴리스 노트에 따르면 같은 서비스의 새 이름입니다.
 - 보안: 2026년 12월 11일 공지된 치명적 취약점을 수정한 2026.12.2 이상으로 업데이트하십시오.
@@ -417,7 +417,7 @@
 - 설정의 음성 비서에서 음성 엔진과 대화 에이전트(내장 에이전트 또는 Ollama 같은 LLM)를 선택합니다. "명령을 로컬에서 우선 처리"를 켜면 내장 에이전트가 각 명령을 먼저 시도합니다.
 - **LLM 대화 에이전트.** Ollama와 OpenAI 에이전트는 더 자유로운 표현을 이해하며, "Device control" 도구 세트를 켜면 노출한 엔터티를 조회하고 제어할 수 있습니다.
 - **로컬 명령 우선.** 로컬 우선 처리를 켜면 내장 에이전트가 이해하지 못하는 명령만 AI 에이전트로 전달됩니다.
-- **차세대 음성(미리보기).** 2026.12에 Labs에 추가되었습니다. 내 하드웨어의 [Voice support](https://www.home-assistant.io/integrations/voice_support/) 앱이 호출어를 다시 확인하고, 알림음을 없애며, 말이 끝난 시점을 감지합니다. "Okay Nabu", "Hey Jarvis", "Hey Mycroft"를 확인하며 Voice Preview Edition에는 베타 펌웨어가 필요합니다. Home Assistant와 앱은 암호화되지 않은 HTTP로 통신하므로 문서는 신
+- **차세대 음성(미리보기).** 2026.12에 Labs에 추가되었습니다. 내 하드웨어의 [Voice support](https://www.home-assistant.io/integrations/voice_support/) 앱이 호출어를 다시 확인하고, 알림음을 없애며, 말이 끝난 시점을 감지합니다. "Okay Nabu", "Hey Jarvis", "Hey Mycroft"를 확인하며 Voice Preview Edition에는 베타 펌웨어가 필요합니다. Home Assistant와 앱은 위성 기기 마이크의 음성까지 암호화되지 않은 H
 - **음성 타이머.** 2026.12부터 ESPHome 음성 위성의 타이머가 Home Assistant에 표시되어 시간 추가, 일시 정지, 취소가 가능합니다.
 - **문서에 따르면 Home Assistant Link를 쓰면 음성 인식과 음성 합성을 위해 오디오만 클라우드로 전송되고 실제 동작은 내 Home Assistant에서 실행됩니다.** Ollama 에이전트는 직접 운영하는 서버와 통신하며 Ollama 페이지에는 별도의 개인정보 설명이 없습니다. OpenAI 통합은 공식 OpenAI 엔드포인트에서만 작동하는 클라우드 서비스입니다. "Device control"만 켜면 모델은 노출한 엔터티에만 접근하지만, 관리자용 별도 도구 세트 "Home Assistant"는 전체에 접근하며 [묻지 않
 - [Nabu Casa 개인정보 페이지](https://www.nabucasa.com/privacy/)는 음성 서비스가 Microsoft Azure를 사용하고, Nabu Casa는 요청을 중계하지 않으며 오디오와 텍스트에 접근할 수 없고, 해당 서비스의 개인정보 보호는 결국 Azure 정책에 달려 있다고 설명합니다. Home Assistant 개인정보 처리방침은 동의하지 않으면 Analytics로 아무것도 보내지 않으며 Link 같은 상용 서비스는 제공자의 정책을 따른다고 밝힙니다.

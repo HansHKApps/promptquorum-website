@@ -27,7 +27,7 @@ export const app: ToolRecord = {
   license: 'Apache-2.0',
   price: 'free', // software is free; Home Assistant Cloud, the OpenAI API and the Voice Preview Edition hardware are optional paid extras
   hardware: { ramGb: null, vramGb: null, cpuOnly: null, variesByModel: true }, // docs give timings (Whisper ~8 s on Raspberry Pi 4, <1 s on Intel NUC) but no minimum RAM/VRAM
-  stars: 92996, // github.com/home-assistant/core, GitHub API 2026-10-24
+  stars: 92996, // github.com/home-assistant/core, GitHub API 2026-12-18
   addedDate: '2026-10-24',
   status: 'listed',
   uses: ['audio', 'agent'],
