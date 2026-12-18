@@ -26,7 +26,7 @@ const L = {
   ja: { hl: ['ローカルAI向けGoエージェント', 'OllamaとvLLMに対応', '無料、MITライセンス'], price: '価格', priceV: '無料', lic: 'ライセンス', licV: 'MIT', plat: '対応プラットフォーム', platV: 'Linux、Mac、Win、Android', footer: 'PromptQuorumガイド' },
   zh: { hl: ['本地 AI 的 Go 智能体', '支持 Ollama 和 vLLM', '免费，MIT 许可'], price: '价格', priceV: '免费', lic: '许可证', licV: 'MIT', plat: '支持平台', platV: 'Linux、Mac、Win、Android', footer: 'PromptQuorum 指南' },
   pt: { hl: ['Agente em Go para IA local', 'Funciona com Ollama e vLLM', 'Grátis, licença MIT'], price: 'Preço', priceV: 'Grátis', lic: 'Licença', licV: 'MIT', plat: 'Plataformas', platV: 'Linux, Mac, Win, Android', footer: 'Guia PromptQuorum' },
-  ar: { hl: ['للذكاء الاصطناعي المحلي', 'يدعم Ollama وكذلك vLLM', 'مجاني، ترخيص MIT'], price: 'السعر', priceV: 'مجاني', lic: 'الترخيص', licV: 'MIT', plat: 'المنصات', platV: 'Linux وMac وWin وAndroid', footer: 'دليل PromptQuorum' },
+  ar: { hl: ['وكيل Go للذكاء الاصطناعي المحلي', 'يدعم Ollama وكذلك vLLM', 'مجاني، ترخيص MIT'], price: 'السعر', priceV: 'مجاني', lic: 'الترخيص', licV: 'MIT', plat: 'المنصات', platV: 'Linux وMac وWin وAndroid', footer: 'دليل PromptQuorum' },
   ko: { hl: ['로컬 AI용 Go 에이전트', 'Ollama·vLLM 지원', '무료, MIT 라이선스'], price: '가격', priceV: '무료', lic: '라이선스', licV: 'MIT', plat: '플랫폼', platV: 'Linux, Mac, Win, Android', footer: 'PromptQuorum 가이드' },
 }
 
@@ -38,7 +38,8 @@ for (const lang of Object.keys(L)) {
   const t = L[lang]
   const spec = {
     lang,
-    title: stripMd(article[lang].title),
+    // ja: forced line break before エージェント so the headline does not split that word
+    title: lang === 'ja' ? stripMd(article[lang].title).replace('エージェント', '\nエージェント') : stripMd(article[lang].title),
     highlights: t.hl,
     facts: [
       { label: t.price, value: t.priceV },

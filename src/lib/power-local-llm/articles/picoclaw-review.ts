@@ -309,7 +309,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "These are the maker's statements, not audit results. The README warns of possible unresolved security issues, and PromptQuorum has not inspected network traffic or the code."
+            "text": "These are the maker's statements, not audit results. The README warns of possible unresolved security issues, and PromptQuorum has not inspected network traffic or audited the code."
           }
         ]
       },
@@ -320,8 +320,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**The US National Vulnerability Database lists more than a dozen PicoClaw entries published between April and July 2026 for version 0.2.9 and earlier; this review has not checked which are fixed in 0.3.1.**"
         ],
         "items": [
-          "**Reported flaws** include command injection in the web launcher ([CVE-2026-6987](https://nvd.nist.gov/vuln/detail/CVE-2026-6987), up to 0.2.4), server-side request forgery in the web fetch tool ([CVE-2026-15317](https://nvd.nist.gov/vuln/detail/CVE-2026-15317), up to 0.2.9) and improper access control in the launcher ([CVE-2026-15319](https://nvd.nist.gov/vuln/detail/CVE-2026-15319), up to 0.2.9).",
+          "**Reported flaws** include command injection in the web launcher ([CVE-2026-6987](https://nvd.nist.gov/vuln/detail/CVE-2026-6987), up to 0.2.4), server-side request forgery in the web fetch tool ([CVE-2026-15317](https://nvd.nist.gov/vuln/detail/CVE-2026-15317), up to 0.2.9) and improper access control in the launcher ([CVE-2026-15319](https://nvd.nist.gov/vuln/detail/CVE-2026-15319), up to 0.2.9). The fix named for [CVE-2026-16081](https://nvd.nist.gov/vuln/detail/CVE-2026-16081) (cross-site request forgery in the launcher) is in the main branch but not in release 0.3.1.",
           "**Command filter.** [CVE-2026-36045](https://nvd.nist.gov/vuln/detail/CVE-2026-36045) is recorded for version 0.1.2 and earlier, but an [open pull request](https://github.com/sipeed/picoclaw/pull/3500) dated 14 December 2026 says the filter on the command tool can still be bypassed in the current code.",
+          "**Approval hooks.** [CVE-2026-138106](https://nvd.nist.gov/vuln/detail/CVE-2026-138106), published on 29 November 2026, says a failed configuration reload can leave tools running without the approval hook. The record names versions up to 0.5.3, which the Sipeed repository has not released; the fix it links is in a separate repository. In the source code we read, release 0.3.1 and the main branch only log a warning if hooks fail to load again after a reload. If you use approval hooks, restart PicoClaw after changing them and check the log.",
           "**Workspace limit.** By default, file and command access is restricted to the agent's workspace folder, per the [configuration guide](https://github.com/sipeed/picoclaw/blob/main/docs/guides/configuration.md); leave that setting on.",
           "**Chat access.** Put your own user ID into each channel's allow_from list; in the current code an empty list lets anyone who can message the bot use it.",
           "**Network access.** Keep the WebUI on the device itself unless you need more: the launcher's -public flag and the Android app's Public Mode open it to your network."
@@ -426,7 +427,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[PicoClaw releases](https://github.com/sipeed/picoclaw/releases) — version 0.3.1 of 3 July 2026 and its file list, checked 18 December 2026.",
           "[PicoClaw documentation](https://docs.picoclaw.io) — chat channels, Android installation and configuration guides, checked 18 December 2026.",
           "[National Vulnerability Database](https://nvd.nist.gov/vuln/detail/CVE-2026-36045) — the CVE records named above, checked 18 December 2026.",
-          "[Pull request 3500](https://github.com/sipeed/picoclaw/pull/3500) — report that the command filter can still be bypassed, open when checked on 18 December 2026."
+          "[Pull request 3500](https://github.com/sipeed/picoclaw/pull/3500) — report that the command filter can still be bypassed, open when checked on 18 December 2026.",
+          "[agent.go in PicoClaw 0.3.1](https://github.com/sipeed/picoclaw/blob/v0.3.1/pkg/agent/agent.go) — the reload code for approval hooks, checked 18 December 2026."
         ]
       },
       "relatedReading": {
@@ -813,7 +815,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Das sind Aussagen des Herstellers, keine Prüfergebnisse. Das README warnt vor möglichen ungelösten Sicherheitsproblemen, und PromptQuorum hat weder den Netzwerkverkehr noch den Code untersucht."
+            "text": "Das sind Aussagen des Herstellers, keine Prüfergebnisse. Das README warnt vor möglichen ungelösten Sicherheitsproblemen, und PromptQuorum hat weder den Netzwerkverkehr untersucht noch den Code auditiert."
           }
         ]
       },
@@ -824,8 +826,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Die US National Vulnerability Database führt mehr als ein Dutzend PicoClaw-Einträge, die zwischen April und Juli 2026 für Version 0.2.9 und älter veröffentlicht wurden; welche in 0.3.1 behoben sind, wurde für diese Rezension nicht geprüft.**"
         ],
         "items": [
-          "**Gemeldete Schwachstellen** sind unter anderem Command Injection im Web-Launcher ([CVE-2026-6987](https://nvd.nist.gov/vuln/detail/CVE-2026-6987), bis 0.2.4), Server-Side Request Forgery im Web-Fetch-Werkzeug ([CVE-2026-15317](https://nvd.nist.gov/vuln/detail/CVE-2026-15317), bis 0.2.9) und fehlerhafte Zugriffskontrolle im Launcher ([CVE-2026-15319](https://nvd.nist.gov/vuln/detail/CVE-2026-15319), bis 0.2.9).",
+          "**Gemeldete Schwachstellen** sind unter anderem Command Injection im Web-Launcher ([CVE-2026-6987](https://nvd.nist.gov/vuln/detail/CVE-2026-6987), bis 0.2.4), Server-Side Request Forgery im Web-Fetch-Werkzeug ([CVE-2026-15317](https://nvd.nist.gov/vuln/detail/CVE-2026-15317), bis 0.2.9) und fehlerhafte Zugriffskontrolle im Launcher ([CVE-2026-15319](https://nvd.nist.gov/vuln/detail/CVE-2026-15319), bis 0.2.9). Die für [CVE-2026-16081](https://nvd.nist.gov/vuln/detail/CVE-2026-16081) (Cross-Site Request Forgery im Launcher) genannte Korrektur ist im Hauptzweig, aber nicht im Release 0.3.1 enthalten.",
           "**Befehlsfilter.** [CVE-2026-36045](https://nvd.nist.gov/vuln/detail/CVE-2026-36045) ist für Version 0.1.2 und älter erfasst, doch ein [offener Pull Request](https://github.com/sipeed/picoclaw/pull/3500) vom 14. Dezember 2026 gibt an, dass sich der Filter des Befehlswerkzeugs im aktuellen Code weiterhin umgehen lässt.",
+          "**Freigabe-Hooks.** [CVE-2026-138106](https://nvd.nist.gov/vuln/detail/CVE-2026-138106), veröffentlicht am 29. November 2026, besagt, dass nach einem fehlgeschlagenen Neuladen der Konfiguration Werkzeuge ohne Freigabe-Hook laufen können. Der Eintrag nennt Versionen bis 0.5.3, die im Sipeed-Repository nicht erschienen sind; die verlinkte Korrektur liegt in einem separaten Repository. Im von uns gelesenen Quellcode schreiben das Release 0.3.1 und der Hauptzweig nur eine Warnung ins Protokoll, wenn Hooks nach einem Neuladen nicht erneut geladen werden. Wenn Sie Freigabe-Hooks nutzen, starten Sie PicoClaw nach Änderungen neu und prüfen Sie das Protokoll.",
           "**Arbeitsbereich.** Datei- und Befehlszugriffe sind laut [Konfigurationsanleitung](https://github.com/sipeed/picoclaw/blob/main/docs/guides/configuration.md) standardmäßig auf den Arbeitsordner des Agenten beschränkt; lassen Sie diese Einstellung aktiv.",
           "**Chat-Zugriff.** Tragen Sie in die Liste allow_from jedes Kanals Ihre eigene Nutzer-ID ein; im aktuellen Code darf bei leerer Liste jeder, der dem Bot schreiben kann, ihn nutzen.",
           "**Netzwerkzugriff.** Belassen Sie die WebUI auf dem Gerät selbst, wenn Sie nicht mehr brauchen: Die Launcher-Option -public und der Public Mode der Android-App öffnen sie für Ihr Netzwerk."
@@ -930,7 +933,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[PicoClaw-Releases](https://github.com/sipeed/picoclaw/releases) — Version 0.3.1 vom 3. Juli 2026 und ihre Dateiliste, geprüft am 18. Dezember 2026.",
           "[PicoClaw-Dokumentation](https://docs.picoclaw.io) — Chat-Kanäle, Android-Installation und Konfigurationsanleitungen, geprüft am 18. Dezember 2026.",
           "[National Vulnerability Database](https://nvd.nist.gov/vuln/detail/CVE-2026-36045) — die oben genannten CVE-Einträge, geprüft am 18. Dezember 2026.",
-          "[Pull Request 3500](https://github.com/sipeed/picoclaw/pull/3500) — Meldung, dass sich der Befehlsfilter weiterhin umgehen lässt, bei der Prüfung am 18. Dezember 2026 offen."
+          "[Pull Request 3500](https://github.com/sipeed/picoclaw/pull/3500) — Meldung, dass sich der Befehlsfilter weiterhin umgehen lässt, bei der Prüfung am 18. Dezember 2026 offen.",
+          "[agent.go in PicoClaw 0.3.1](https://github.com/sipeed/picoclaw/blob/v0.3.1/pkg/agent/agent.go) — der Code zum Neuladen der Freigabe-Hooks, geprüft am 18. Dezember 2026."
         ]
       },
       "relatedReading": {
@@ -1244,7 +1248,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Son declaraciones del creador, no resultados de una auditoría. El README advierte de posibles problemas de seguridad sin resolver, y PromptQuorum no ha inspeccionado el tráfico de red ni el código."
+            "text": "Son declaraciones del creador, no resultados de una auditoría. El README advierte de posibles problemas de seguridad sin resolver, y PromptQuorum no ha inspeccionado el tráfico de red ni auditado el código."
           }
         ]
       },
@@ -1255,8 +1259,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**La National Vulnerability Database de EE. UU. recoge más de una docena de entradas sobre PicoClaw publicadas entre abril y julio de 2026 para la versión 0.2.9 y anteriores; para esta reseña no se ha comprobado cuáles están corregidas en la 0.3.1.**"
         ],
         "items": [
-          "**Fallos comunicados:** entre ellos, inyección de comandos en el lanzador web ([CVE-2026-6987](https://nvd.nist.gov/vuln/detail/CVE-2026-6987), hasta 0.2.4), falsificación de peticiones del lado del servidor en la herramienta de descarga web ([CVE-2026-15317](https://nvd.nist.gov/vuln/detail/CVE-2026-15317), hasta 0.2.9) y control de acceso incorrecto en el lanzador ([CVE-2026-15319](https://nvd.nist.gov/vuln/detail/CVE-2026-15319), hasta 0.2.9).",
+          "**Fallos comunicados:** entre ellos, inyección de comandos en el lanzador web ([CVE-2026-6987](https://nvd.nist.gov/vuln/detail/CVE-2026-6987), hasta 0.2.4), falsificación de peticiones del lado del servidor en la herramienta de descarga web ([CVE-2026-15317](https://nvd.nist.gov/vuln/detail/CVE-2026-15317), hasta 0.2.9) y control de acceso incorrecto en el lanzador ([CVE-2026-15319](https://nvd.nist.gov/vuln/detail/CVE-2026-15319), hasta 0.2.9). La corrección indicada para [CVE-2026-16081](https://nvd.nist.gov/vuln/detail/CVE-2026-16081) (falsificación de petición entre sitios en el lanzador) está en la rama principal, pero no en la versión 0.3.1.",
           "**Filtro de comandos.** [CVE-2026-36045](https://nvd.nist.gov/vuln/detail/CVE-2026-36045) figura para la versión 0.1.2 y anteriores, pero un [pull request abierto](https://github.com/sipeed/picoclaw/pull/3500) del 14 de diciembre de 2026 afirma que el filtro de la herramienta de comandos aún puede saltarse en el código actual.",
+          "**Hooks de aprobación.** [CVE-2026-138106](https://nvd.nist.gov/vuln/detail/CVE-2026-138106), publicada el 29 de noviembre de 2026, indica que una recarga de configuración fallida puede dejar las herramientas funcionando sin el hook de aprobación. El registro cita versiones hasta la 0.5.3, que el repositorio de Sipeed no ha publicado; la corrección enlazada está en otro repositorio. En el código fuente que leímos, la versión 0.3.1 y la rama principal solo registran una advertencia si los hooks no vuelven a cargarse tras una recarga. Si usas hooks de aprobación, reinicia PicoClaw tras cambiarlos y revisa el registro de eventos.",
           "**Límite al espacio de trabajo.** Según la [guía de configuración](https://github.com/sipeed/picoclaw/blob/main/docs/guides/configuration.md), de forma predeterminada el acceso a archivos y comandos se limita a la carpeta de trabajo del agente; deja ese ajuste activado.",
           "**Acceso al chat.** Pon tu propio ID de usuario en la lista allow_from de cada canal; en el código actual, una lista vacía permite que lo use cualquiera que pueda escribir al bot.",
           "**Acceso desde la red.** Deja la WebUI solo en el propio dispositivo si no necesitas más: la opción -public del lanzador y el Public Mode de la app de Android la abren a tu red."
@@ -1361,7 +1366,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Versiones de PicoClaw](https://github.com/sipeed/picoclaw/releases) — versión 0.3.1 del 3 de julio de 2026 y su lista de archivos, comprobado el 18 de diciembre de 2026.",
           "[Documentación de PicoClaw](https://docs.picoclaw.io) — canales de chat, instalación en Android y guías de configuración, comprobada el 18 de diciembre de 2026.",
           "[National Vulnerability Database](https://nvd.nist.gov/vuln/detail/CVE-2026-36045) — las entradas CVE citadas arriba, comprobado el 18 de diciembre de 2026.",
-          "[Pull request 3500](https://github.com/sipeed/picoclaw/pull/3500) — aviso de que el filtro de comandos aún puede saltarse, abierto al comprobarlo el 18 de diciembre de 2026."
+          "[Pull request 3500](https://github.com/sipeed/picoclaw/pull/3500) — aviso de que el filtro de comandos aún puede saltarse, abierto al comprobarlo el 18 de diciembre de 2026.",
+          "[agent.go en PicoClaw 0.3.1](https://github.com/sipeed/picoclaw/blob/v0.3.1/pkg/agent/agent.go) — el código de recarga de los hooks de aprobación, comprobado el 18 de diciembre de 2026."
         ]
       },
       "relatedReading": {
@@ -1509,7 +1515,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Maintenance : la version 0.3.1 (3 juillet 2026) est la dernière version stable, et la branche principale a été mise à jour pour la dernière fois le 19 août 2026, il y a plus de trois mois. Des pull requests de la communauté étaient encore ouvertes en décembre 2026.",
+          "Maintenance : la version 0.3.1 (3 juillet 2026) est la dernière version stable, et la branche principale a été mise à jour pour la dernière fois le 19 août 2026, il y a plus de trois mois. Des contributeurs ouvraient encore des pull requests en décembre 2026.",
           "Modèle : aucun n’est fourni ; Ollama, vLLM et de nombreux fournisseurs cloud sont pris en charge.",
           "Coût : le logiciel est gratuit sous licence MIT et vous ne payez que votre propre fournisseur de modèle, selon la FAQ du site.",
           "Maturité : le README parle d’un logiciel à un stade précoce et déconseille l’usage en production avant la version 1.0.",
@@ -1675,7 +1681,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Ce sont des déclarations de l’éditeur, non des résultats d’audit. Le README avertit de possibles problèmes de sécurité non résolus, et PromptQuorum n’a inspecté ni le trafic réseau ni le code."
+            "text": "Ce sont des déclarations de l’éditeur, non des résultats d’audit. Le README avertit de possibles problèmes de sécurité non résolus, et PromptQuorum n’a ni inspecté le trafic réseau ni audité le code."
           }
         ]
       },
@@ -1686,8 +1692,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**La National Vulnerability Database américaine recense plus d’une douzaine d’entrées PicoClaw publiées entre avril et juillet 2026 pour la version 0.2.9 et les précédentes ; les correctifs présents dans la 0.3.1 n’ont pas été vérifiés pour cet avis.**"
         ],
         "items": [
-          "**Failles signalées :** notamment une injection de commandes dans le lanceur web ([CVE-2026-6987](https://nvd.nist.gov/vuln/detail/CVE-2026-6987), jusqu’à 0.2.4), une falsification de requêtes côté serveur dans l’outil de récupération web ([CVE-2026-15317](https://nvd.nist.gov/vuln/detail/CVE-2026-15317), jusqu’à 0.2.9) et un contrôle d’accès défaillant dans le lanceur ([CVE-2026-15319](https://nvd.nist.gov/vuln/detail/CVE-2026-15319), jusqu’à 0.2.9).",
+          "**Failles signalées :** notamment une injection de commandes dans le lanceur web ([CVE-2026-6987](https://nvd.nist.gov/vuln/detail/CVE-2026-6987), jusqu’à 0.2.4), une falsification de requêtes côté serveur dans l’outil de récupération web ([CVE-2026-15317](https://nvd.nist.gov/vuln/detail/CVE-2026-15317), jusqu’à 0.2.9) et un contrôle d’accès défaillant dans le lanceur ([CVE-2026-15319](https://nvd.nist.gov/vuln/detail/CVE-2026-15319), jusqu’à 0.2.9). Le correctif indiqué pour [CVE-2026-16081](https://nvd.nist.gov/vuln/detail/CVE-2026-16081) (falsification de requête intersite dans le lanceur) figure dans la branche principale, mais pas dans la version 0.3.1.",
           "**Filtre de commandes.** [CVE-2026-36045](https://nvd.nist.gov/vuln/detail/CVE-2026-36045) est enregistrée pour la version 0.1.2 et les précédentes, mais une [pull request ouverte](https://github.com/sipeed/picoclaw/pull/3500) datée du 14 décembre 2026 indique que le filtre de l’outil de commandes peut encore être contourné dans le code actuel.",
+          "**Hooks d’approbation.** [CVE-2026-138106](https://nvd.nist.gov/vuln/detail/CVE-2026-138106), publiée le 29 novembre 2026, indique qu’après un rechargement de configuration raté, des outils peuvent s’exécuter sans le hook d’approbation. La fiche cite les versions jusqu’à 0.5.3, que le dépôt de Sipeed n’a pas publiées ; le correctif lié se trouve dans un dépôt distinct. Dans le code source que nous avons lu, la version 0.3.1 et la branche principale se contentent de consigner un avertissement si les hooks ne se rechargent pas. Si vous utilisez ces hooks, redémarrez PicoClaw après les avoir modifiés et consultez le journal.",
           "**Limite à l’espace de travail.** Selon le [guide de configuration](https://github.com/sipeed/picoclaw/blob/main/docs/guides/configuration.md), l’accès aux fichiers et aux commandes est par défaut limité au dossier de travail de l’agent ; laissez ce réglage activé.",
           "**Accès par le chat.** Inscrivez votre propre identifiant dans la liste allow_from de chaque canal ; dans le code actuel, une liste vide permet à toute personne pouvant écrire au bot de l’utiliser.",
           "**Accès réseau.** Gardez la WebUI sur l’appareil seul si vous n’avez pas besoin de plus : l’option -public du lanceur et le Public Mode de l’application Android l’ouvrent à votre réseau."
@@ -1792,7 +1799,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Versions de PicoClaw](https://github.com/sipeed/picoclaw/releases) — version 0.3.1 du 3 juillet 2026 et sa liste de fichiers, consulté le 18 décembre 2026.",
           "[Documentation de PicoClaw](https://docs.picoclaw.io) — canaux de chat, installation Android et guides de configuration, consultée le 18 décembre 2026.",
           "[National Vulnerability Database](https://nvd.nist.gov/vuln/detail/CVE-2026-36045) — les entrées CVE citées ci-dessus, consulté le 18 décembre 2026.",
-          "[Pull request 3500](https://github.com/sipeed/picoclaw/pull/3500) — signalement d’un contournement encore possible du filtre de commandes, ouverte lors de la consultation le 18 décembre 2026."
+          "[Pull request 3500](https://github.com/sipeed/picoclaw/pull/3500) — signalement d’un contournement encore possible du filtre de commandes, ouverte lors de la consultation le 18 décembre 2026.",
+          "[agent.go dans PicoClaw 0.3.1](https://github.com/sipeed/picoclaw/blob/v0.3.1/pkg/agent/agent.go) — le code de rechargement des hooks d’approbation, consulté le 18 décembre 2026."
         ]
       },
       "relatedReading": {
@@ -2106,7 +2114,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "これらは開発元の主張であり、監査結果ではありません。READMEは未解決のセキュリティ問題がある可能性を警告しており、PromptQuorumはネットワーク通信もコードも検査していません。"
+            "text": "これらは開発元の主張であり、監査結果ではありません。READMEは未解決のセキュリティ問題がある可能性を警告しており、PromptQuorumはネットワーク通信の検査もコードの監査も行っていません。"
           }
         ]
       },
@@ -2117,8 +2125,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**米国のNational Vulnerability Databaseには、バージョン0.2.9以前を対象に2026年4月から7月に公開されたPicoClawの項目が十数件以上あります。0.3.1でどれが修正されたかは、このレビューでは確認していません。**"
         ],
         "items": [
-          "**報告された欠陥**には、Webランチャーのコマンドインジェクション（[CVE-2026-6987](https://nvd.nist.gov/vuln/detail/CVE-2026-6987)、0.2.4以前）、Web取得ツールのサーバーサイドリクエストフォージェリ（[CVE-2026-15317](https://nvd.nist.gov/vuln/detail/CVE-2026-15317)、0.2.9以前）、ランチャーの不適切なアクセス制御（[CVE-2026-15319](https://nvd.nist.gov/vuln/detail/CVE-2026-15319)、0.2.9以前）があります。",
+          "**報告された欠陥**には、Webランチャーのコマンドインジェクション（[CVE-2026-6987](https://nvd.nist.gov/vuln/detail/CVE-2026-6987)、0.2.4以前）、Web取得ツールのサーバーサイドリクエストフォージェリ（[CVE-2026-15317](https://nvd.nist.gov/vuln/detail/CVE-2026-15317)、0.2.9以前）、ランチャーの不適切なアクセス制御（[CVE-2026-15319](https://nvd.nist.gov/vuln/detail/CVE-2026-15319)、0.2.9以前）があります。[CVE-2026-16081](https://nvd.nist.gov/vuln/detail/CVE-2026-16081)（ランチャーのクロスサイトリクエストフォージェリ）の修正はメインブランチにありますが、0.3.1には含まれていません。",
           "**コマンドフィルター。** [CVE-2026-36045](https://nvd.nist.gov/vuln/detail/CVE-2026-36045)はバージョン0.1.2以前として登録されていますが、2026年12月14日付の[未マージのプルリクエスト](https://github.com/sipeed/picoclaw/pull/3500)は、現在のコードでもコマンド実行ツールのフィルターを回避できると述べています。",
+          "**承認フック。** 2026年11月29日公開の[CVE-2026-138106](https://nvd.nist.gov/vuln/detail/CVE-2026-138106)は、設定の再読み込みに失敗すると、承認フックなしでツールが実行される可能性があるとしています。記録にある0.5.3以前というバージョンはSipeedのリポジトリでは公開されておらず、リンクされた修正は別のリポジトリにあります。当サイトが読んだソースコードでは、0.3.1とメインブランチは、再読み込み後にフックを読み込めなくても警告をログに残すだけです。承認フックを使う場合は、変更後にPicoClawを再起動してログを確認してください。",
           "**作業領域の制限。** [設定ガイド](https://github.com/sipeed/picoclaw/blob/main/docs/guides/configuration.md)によれば、ファイルとコマンドのアクセスは初期設定でエージェントの作業フォルダー内に限定されます。この設定は有効のままにしてください。",
           "**チャットからの利用。** 各チャンネルのallow_fromに自分のユーザーIDを入れてください。現在のコードでは、リストが空だとボットにメッセージを送れる人は誰でも使えます。",
           "**ネットワーク公開。** 必要がなければWebUIは端末内だけで使ってください。ランチャーの-publicオプションやAndroidアプリのPublic Modeは、ネットワークに公開します。"
@@ -2223,7 +2232,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[PicoClawのリリース](https://github.com/sipeed/picoclaw/releases) — 2026年7月3日のバージョン0.3.1とファイル一覧。2026年12月18日確認。",
           "[PicoClawのドキュメント](https://docs.picoclaw.io) — チャットチャンネル、Androidへのインストール、設定ガイド。2026年12月18日確認。",
           "[National Vulnerability Database](https://nvd.nist.gov/vuln/detail/CVE-2026-36045) — 上記のCVE項目。2026年12月18日確認。",
-          "[プルリクエスト3500](https://github.com/sipeed/picoclaw/pull/3500) — コマンドフィルターがまだ回避できるという報告。2026年12月18日の確認時点で未マージ。"
+          "[プルリクエスト3500](https://github.com/sipeed/picoclaw/pull/3500) — コマンドフィルターがまだ回避できるという報告。2026年12月18日の確認時点で未マージ。",
+          "[PicoClaw 0.3.1のagent.go](https://github.com/sipeed/picoclaw/blob/v0.3.1/pkg/agent/agent.go) — 承認フックの再読み込みコード。2026年12月18日確認。"
         ]
       },
       "relatedReading": {
@@ -2538,7 +2548,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Essas são declarações do criador, não resultados de auditoria. O README alerta para possíveis problemas de segurança não resolvidos, e a PromptQuorum não inspecionou o tráfego de rede nem o código."
+            "text": "Essas são declarações do criador, não resultados de auditoria. O README alerta para possíveis problemas de segurança não resolvidos, e a PromptQuorum não inspecionou o tráfego de rede nem auditou o código."
           }
         ]
       },
@@ -2549,8 +2559,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**A National Vulnerability Database dos EUA lista mais de uma dúzia de registros do PicoClaw publicados entre abril e julho de 2026 para a versão 0.2.9 e anteriores; para esta análise não se verificou quais foram corrigidos na 0.3.1.**"
         ],
         "items": [
-          "**Falhas relatadas** incluem injeção de comandos no inicializador web ([CVE-2026-6987](https://nvd.nist.gov/vuln/detail/CVE-2026-6987), até 0.2.4), falsificação de requisições no lado do servidor na ferramenta de busca de páginas ([CVE-2026-15317](https://nvd.nist.gov/vuln/detail/CVE-2026-15317), até 0.2.9) e controle de acesso inadequado no inicializador ([CVE-2026-15319](https://nvd.nist.gov/vuln/detail/CVE-2026-15319), até 0.2.9).",
+          "**Falhas relatadas** incluem injeção de comandos no inicializador web ([CVE-2026-6987](https://nvd.nist.gov/vuln/detail/CVE-2026-6987), até 0.2.4), falsificação de requisições no lado do servidor na ferramenta de busca de páginas ([CVE-2026-15317](https://nvd.nist.gov/vuln/detail/CVE-2026-15317), até 0.2.9) e controle de acesso inadequado no inicializador ([CVE-2026-15319](https://nvd.nist.gov/vuln/detail/CVE-2026-15319), até 0.2.9). A correção indicada para o [CVE-2026-16081](https://nvd.nist.gov/vuln/detail/CVE-2026-16081) (falsificação de requisição entre sites no inicializador) está na branch principal, mas não na versão 0.3.1.",
           "**Filtro de comandos.** O [CVE-2026-36045](https://nvd.nist.gov/vuln/detail/CVE-2026-36045) está registrado para a versão 0.1.2 e anteriores, mas um [pull request aberto](https://github.com/sipeed/picoclaw/pull/3500) de 14 de dezembro de 2026 afirma que o filtro da ferramenta de comandos ainda pode ser contornado no código atual.",
+          "**Hooks de aprovação.** O [CVE-2026-138106](https://nvd.nist.gov/vuln/detail/CVE-2026-138106), publicado em 29 de novembro de 2026, informa que uma falha ao recarregar a configuração pode deixar ferramentas rodando sem o hook de aprovação. O registro cita versões até 0.5.3, que o repositório da Sipeed não lançou; a correção indicada está em outro repositório. No código-fonte que lemos, a versão 0.3.1 e a branch principal apenas registram um aviso se os hooks não forem carregados de novo após a recarga. Se você usa hooks de aprovação, reinicie o PicoClaw após alterá-los e confira o log.",
           "**Limite ao espaço de trabalho.** Segundo o [guia de configuração](https://github.com/sipeed/picoclaw/blob/main/docs/guides/configuration.md), por padrão o acesso a arquivos e comandos fica restrito à pasta de trabalho do agente; mantenha essa opção ligada.",
           "**Acesso pelo chat.** Coloque o seu próprio ID de usuário na lista allow_from de cada canal; no código atual, uma lista vazia permite que qualquer pessoa que consiga escrever ao bot o use.",
           "**Acesso pela rede.** Mantenha a WebUI só no próprio aparelho se não precisar de mais: a opção -public do inicializador e o Public Mode do app Android a abrem para a sua rede."
@@ -2655,7 +2666,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Versões do PicoClaw](https://github.com/sipeed/picoclaw/releases) — versão 0.3.1 de 3 de julho de 2026 e sua lista de arquivos, consultado em 18 de dezembro de 2026.",
           "[Documentação do PicoClaw](https://docs.picoclaw.io) — canais de chat, instalação no Android e guias de configuração, consultada em 18 de dezembro de 2026.",
           "[National Vulnerability Database](https://nvd.nist.gov/vuln/detail/CVE-2026-36045) — os registros CVE citados acima, consultado em 18 de dezembro de 2026.",
-          "[Pull request 3500](https://github.com/sipeed/picoclaw/pull/3500) — relato de que o filtro de comandos ainda pode ser contornado, aberto na consulta de 18 de dezembro de 2026."
+          "[Pull request 3500](https://github.com/sipeed/picoclaw/pull/3500) — relato de que o filtro de comandos ainda pode ser contornado, aberto na consulta de 18 de dezembro de 2026.",
+          "[agent.go no PicoClaw 0.3.1](https://github.com/sipeed/picoclaw/blob/v0.3.1/pkg/agent/agent.go) — o código de recarga dos hooks de aprovação, consultado em 18 de dezembro de 2026."
         ]
       },
       "relatedReading": {
@@ -2969,7 +2981,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "هذه أقوال الجهة المطوِّرة لا نتائج تدقيق. يحذّر README من احتمال وجود مشكلات أمنية لم تُحل، ولم تفحص PromptQuorum حركة الشبكة ولا الشيفرة."
+            "text": "هذه أقوال الجهة المطوِّرة لا نتائج تدقيق. يحذّر README من احتمال وجود مشكلات أمنية لم تُحل، ولم تفحص PromptQuorum حركة الشبكة ولم تدقّق الشيفرة."
           }
         ]
       },
@@ -2980,8 +2992,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**تدرج قاعدة بيانات الثغرات الوطنية الأمريكية (NVD) أكثر من اثني عشر سجلًّا عن PicoClaw نُشرت بين أبريل ويوليو 2026 للإصدار 0.2.9 وما قبله؛ ولم يُتحقَّق في هذه المراجعة مما أُصلح منها في 0.3.1.**"
         ],
         "items": [
-          "**من العيوب المبلَّغ عنها:** حقن الأوامر في مشغّل الويب ([CVE-2026-6987](https://nvd.nist.gov/vuln/detail/CVE-2026-6987)، حتى 0.2.4)، وتزوير الطلبات من جهة الخادم في أداة جلب صفحات الويب ([CVE-2026-15317](https://nvd.nist.gov/vuln/detail/CVE-2026-15317)، حتى 0.2.9)، وضعف التحكم في الوصول في المشغّل ([CVE-2026-15319](https://nvd.nist.gov/vuln/detail/CVE-2026-15319)، حتى 0.2.9).",
+          "**من العيوب المبلَّغ عنها:** حقن الأوامر في مشغّل الويب ([CVE-2026-6987](https://nvd.nist.gov/vuln/detail/CVE-2026-6987)، حتى 0.2.4)، وتزوير الطلبات من جهة الخادم في أداة جلب صفحات الويب ([CVE-2026-15317](https://nvd.nist.gov/vuln/detail/CVE-2026-15317)، حتى 0.2.9)، وضعف التحكم في الوصول في المشغّل ([CVE-2026-15319](https://nvd.nist.gov/vuln/detail/CVE-2026-15319)، حتى 0.2.9). الإصلاح المذكور للسجل [CVE-2026-16081](https://nvd.nist.gov/vuln/detail/CVE-2026-16081) (تزوير الطلبات عبر المواقع في المشغّل) موجود في الفرع الرئيسي لكنه غير موجود في الإصدار 0.3.1.",
           "**مرشّح الأوامر.** السجل [CVE-2026-36045](https://nvd.nist.gov/vuln/detail/CVE-2026-36045) مقيَّد للإصدار 0.1.2 وما قبله، لكن [طلب سحب مفتوحًا](https://github.com/sipeed/picoclaw/pull/3500) مؤرّخًا في 14 ديسمبر 2026 يقول إن مرشّح أداة الأوامر لا يزال قابلًا للتجاوز في الشيفرة الحالية.",
+          "**خطافات الموافقة.** يذكر السجل [CVE-2026-138106](https://nvd.nist.gov/vuln/detail/CVE-2026-138106)، المنشور في 29 نوفمبر 2026، أن فشل إعادة تحميل الإعدادات قد يترك الأدوات تعمل دون خطاف الموافقة. ويحدد السجل الإصدارات حتى 0.5.3، وهي أرقام لم يُصدرها مستودع Sipeed؛ والإصلاح المرتبط به موجود في مستودع منفصل. وفي الشيفرة المصدرية التي قرأناها، يكتفي الإصدار 0.3.1 والفرع الرئيسي بتسجيل تحذير إذا تعذر تحميل الخطافات مجددًا بعد إعادة التحميل. إذا كنت تستخدم خطافات الموافقة فأعد تشغيل PicoClaw بعد تغييرها وراجع السجل.",
           "**حدود مساحة العمل.** وفق [دليل الإعدادات](https://github.com/sipeed/picoclaw/blob/main/docs/guides/configuration.md)، يقتصر الوصول إلى الملفات والأوامر افتراضيًا على مجلد عمل الوكيل؛ فأبقِ هذا الإعداد مفعّلًا.",
           "**الوصول عبر الدردشة.** أضف معرّف المستخدم الخاص بك إلى قائمة allow_from في كل قناة؛ ففي الشيفرة الحالية تتيح القائمة الفارغة استخدامه لكل من يستطيع مراسلة البوت.",
           "**الوصول عبر الشبكة.** أبقِ WebUI على الجهاز نفسه ما لم تحتج إلى أكثر: فالخيار -public في المشغّل ووضع Public Mode في تطبيق Android يفتحانها على شبكتك."
@@ -3086,7 +3099,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[إصدارات PicoClaw](https://github.com/sipeed/picoclaw/releases) — الإصدار 0.3.1 بتاريخ 3 يوليو 2026 وقائمة ملفاته، روجعت في 18 ديسمبر 2026.",
           "[وثائق PicoClaw](https://docs.picoclaw.io) — قنوات الدردشة والتثبيت على Android وأدلة الإعداد، روجعت في 18 ديسمبر 2026.",
           "[قاعدة بيانات الثغرات الوطنية](https://nvd.nist.gov/vuln/detail/CVE-2026-36045) — سجلات CVE المذكورة أعلاه، روجعت في 18 ديسمبر 2026.",
-          "[طلب السحب 3500](https://github.com/sipeed/picoclaw/pull/3500) — بلاغ بأن مرشّح الأوامر لا يزال قابلًا للتجاوز، وكان مفتوحًا عند المراجعة في 18 ديسمبر 2026."
+          "[طلب السحب 3500](https://github.com/sipeed/picoclaw/pull/3500) — بلاغ بأن مرشّح الأوامر لا يزال قابلًا للتجاوز، وكان مفتوحًا عند المراجعة في 18 ديسمبر 2026.",
+          "[ملف agent.go في PicoClaw 0.3.1](https://github.com/sipeed/picoclaw/blob/v0.3.1/pkg/agent/agent.go) — شيفرة إعادة تحميل خطافات الموافقة، روجع في 18 ديسمبر 2026."
         ]
       },
       "relatedReading": {
@@ -3400,7 +3414,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "这些是开发者的说法，不是审计结果。README 警告可能存在尚未解决的安全问题，PromptQuorum 也没有检查网络流量或代码。"
+            "text": "这些是开发者的说法，不是审计结果。README 警告可能存在尚未解决的安全问题，PromptQuorum 也没有检查网络流量，也没有审计代码。"
           }
         ]
       },
@@ -3411,8 +3425,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**美国国家漏洞数据库（NVD）中有十多条 2026 年 4 月至 7 月发布的 PicoClaw 条目，涉及 0.2.9 及更早版本；本文未核查其中哪些已在 0.3.1 中修复。**"
         ],
         "items": [
-          "**已报告的缺陷**包括：Web 启动器中的命令注入（[CVE-2026-6987](https://nvd.nist.gov/vuln/detail/CVE-2026-6987)，0.2.4 及以下）、网页抓取工具中的服务器端请求伪造（[CVE-2026-15317](https://nvd.nist.gov/vuln/detail/CVE-2026-15317)，0.2.9 及以下），以及启动器中的访问控制缺陷（[CVE-2026-15319](https://nvd.nist.gov/vuln/detail/CVE-2026-15319)，0.2.9 及以下）。",
+          "**已报告的缺陷**包括：Web 启动器中的命令注入（[CVE-2026-6987](https://nvd.nist.gov/vuln/detail/CVE-2026-6987)，0.2.4 及以下）、网页抓取工具中的服务器端请求伪造（[CVE-2026-15317](https://nvd.nist.gov/vuln/detail/CVE-2026-15317)，0.2.9 及以下），以及启动器中的访问控制缺陷（[CVE-2026-15319](https://nvd.nist.gov/vuln/detail/CVE-2026-15319)，0.2.9 及以下）。[CVE-2026-16081](https://nvd.nist.gov/vuln/detail/CVE-2026-16081)（启动器中的跨站请求伪造）的修复已进入主分支，但未包含在 0.3.1 版中。",
           "**命令过滤器。** [CVE-2026-36045](https://nvd.nist.gov/vuln/detail/CVE-2026-36045) 记录的受影响版本为 0.1.2 及更早，但 2026 年 12 月 14 日的一个[尚未合并的拉取请求](https://github.com/sipeed/picoclaw/pull/3500)称，当前代码中命令执行工具的过滤器仍可被绕过。",
+          "**审批钩子。** 2026 年 11 月 29 日发布的 [CVE-2026-138106](https://nvd.nist.gov/vuln/detail/CVE-2026-138106) 指出，配置重新加载失败后，工具可能在没有审批钩子的情况下运行。该记录写的是 0.5.3 及更早版本，而 Sipeed 仓库并未发布过这些版本；记录链接的修复位于另一个仓库。在我们阅读的源代码中，0.3.1 版和主分支在重新加载后若钩子无法再次加载，只会记录一条警告。如果你使用审批钩子，请在修改后重启 PicoClaw 并检查日志。",
           "**工作区限制。** 据[配置指南](https://github.com/sipeed/picoclaw/blob/main/docs/guides/configuration.md)，默认情况下文件和命令访问仅限于智能体的工作区文件夹；请保持该设置开启。",
           "**聊天访问。** 在每个渠道的 allow_from 列表中填入你自己的用户 ID；按当前代码，列表为空时，任何能给机器人发消息的人都可以使用它。",
           "**网络访问。** 若无必要，让 WebUI 只在本机使用：启动器的 -public 参数和 Android 应用的 Public Mode 会把它开放到你的网络。"
@@ -3517,7 +3532,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[PicoClaw 发布页](https://github.com/sipeed/picoclaw/releases) — 2026 年 7 月 3 日的 0.3.1 版及其文件列表，核查于 2026 年 12 月 18 日。",
           "[PicoClaw 文档](https://docs.picoclaw.io) — 聊天渠道、Android 安装和配置指南，核查于 2026 年 12 月 18 日。",
           "[美国国家漏洞数据库](https://nvd.nist.gov/vuln/detail/CVE-2026-36045) — 上述 CVE 条目，核查于 2026 年 12 月 18 日。",
-          "[拉取请求 3500](https://github.com/sipeed/picoclaw/pull/3500) — 称命令过滤器仍可被绕过的报告，2026 年 12 月 18 日 核查时尚未合并。"
+          "[拉取请求 3500](https://github.com/sipeed/picoclaw/pull/3500) — 称命令过滤器仍可被绕过的报告，2026 年 12 月 18 日 核查时尚未合并。",
+          "[PicoClaw 0.3.1 中的 agent.go](https://github.com/sipeed/picoclaw/blob/v0.3.1/pkg/agent/agent.go) — 审批钩子的重新加载代码，核查于 2026 年 12 月 18 日。"
         ]
       },
       "relatedReading": {
@@ -3832,7 +3848,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "이는 개발사의 주장이지 감사 결과가 아닙니다. README는 해결되지 않은 보안 문제가 있을 수 있다고 경고하며, PromptQuorum은 네트워크 트래픽이나 코드를 검사하지 않았습니다."
+            "text": "이는 개발사의 주장이지 감사 결과가 아닙니다. README는 해결되지 않은 보안 문제가 있을 수 있다고 경고하며, PromptQuorum은 네트워크 트래픽을 검사하거나 코드를 감사하지 않았습니다."
           }
         ]
       },
@@ -3843,8 +3859,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**미국 국립 취약점 데이터베이스(NVD)에는 버전 0.2.9 이하를 대상으로 2026년 4월부터 7월 사이에 공개된 PicoClaw 항목이 열두 건 넘게 있습니다. 이 가운데 0.3.1에서 수정된 것이 무엇인지는 이 리뷰에서 확인하지 않았습니다.**"
         ],
         "items": [
-          "**보고된 결함**에는 웹 런처의 명령 주입([CVE-2026-6987](https://nvd.nist.gov/vuln/detail/CVE-2026-6987), 0.2.4 이하), 웹 가져오기 도구의 서버 측 요청 위조([CVE-2026-15317](https://nvd.nist.gov/vuln/detail/CVE-2026-15317), 0.2.9 이하), 런처의 부적절한 접근 제어([CVE-2026-15319](https://nvd.nist.gov/vuln/detail/CVE-2026-15319), 0.2.9 이하)가 있습니다.",
+          "**보고된 결함**에는 웹 런처의 명령 주입([CVE-2026-6987](https://nvd.nist.gov/vuln/detail/CVE-2026-6987), 0.2.4 이하), 웹 가져오기 도구의 서버 측 요청 위조([CVE-2026-15317](https://nvd.nist.gov/vuln/detail/CVE-2026-15317), 0.2.9 이하), 런처의 부적절한 접근 제어([CVE-2026-15319](https://nvd.nist.gov/vuln/detail/CVE-2026-15319), 0.2.9 이하)가 있습니다. [CVE-2026-16081](https://nvd.nist.gov/vuln/detail/CVE-2026-16081)(런처의 사이트 간 요청 위조) 수정은 메인 브랜치에 있지만 0.3.1 릴리스에는 없습니다.",
           "**명령 필터.** [CVE-2026-36045](https://nvd.nist.gov/vuln/detail/CVE-2026-36045)는 버전 0.1.2 이하로 등록되어 있지만, 2026년 12월 14일자 [열려 있는 풀 리퀘스트](https://github.com/sipeed/picoclaw/pull/3500)는 현재 코드에서도 명령 도구의 필터를 우회할 수 있다고 밝힙니다.",
+          "**승인 훅.** 2026년 11월 29일 공개된 [CVE-2026-138106](https://nvd.nist.gov/vuln/detail/CVE-2026-138106)은 설정 다시 불러오기가 실패하면 승인 훅 없이 도구가 실행될 수 있다고 설명합니다. 이 기록은 0.5.3 이하 버전을 명시하지만 Sipeed 저장소에는 그런 버전이 출시된 적이 없으며, 링크된 수정은 별도 저장소에 있습니다. 저희가 읽은 소스 코드에서 0.3.1과 메인 브랜치는 다시 불러온 뒤 훅이 로드되지 않아도 경고만 기록합니다. 승인 훅을 쓴다면 변경 후 PicoClaw를 다시 시작하고 로그를 확인하세요.",
           "**작업 공간 제한.** [설정 가이드](https://github.com/sipeed/picoclaw/blob/main/docs/guides/configuration.md)에 따르면 파일과 명령 접근은 기본적으로 에이전트의 작업 폴더로 제한됩니다. 이 설정은 켜 두세요.",
           "**채팅 접근.** 각 채널의 allow_from 목록에 본인의 사용자 ID를 넣으세요. 현재 코드에서는 목록이 비어 있으면 봇에게 메시지를 보낼 수 있는 누구나 사용할 수 있습니다.",
           "**네트워크 접근.** 꼭 필요하지 않다면 WebUI는 기기 안에서만 쓰세요. 런처의 -public 옵션과 Android 앱의 Public Mode는 네트워크에 개방합니다."
@@ -3949,7 +3966,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[PicoClaw 릴리스](https://github.com/sipeed/picoclaw/releases) — 2026년 7월 3일의 버전 0.3.1과 파일 목록. 2026년 12월 18일 확인.",
           "[PicoClaw 문서](https://docs.picoclaw.io) — 채팅 채널, Android 설치, 설정 가이드. 2026년 12월 18일 확인.",
           "[National Vulnerability Database](https://nvd.nist.gov/vuln/detail/CVE-2026-36045) — 위에서 언급한 CVE 항목. 2026년 12월 18일 확인.",
-          "[풀 리퀘스트 3500](https://github.com/sipeed/picoclaw/pull/3500) — 명령 필터를 여전히 우회할 수 있다는 보고. 2026년 12월 18일 확인 시점에 열려 있음."
+          "[풀 리퀘스트 3500](https://github.com/sipeed/picoclaw/pull/3500) — 명령 필터를 여전히 우회할 수 있다는 보고. 2026년 12월 18일 확인 시점에 열려 있음.",
+          "[PicoClaw 0.3.1의 agent.go](https://github.com/sipeed/picoclaw/blob/v0.3.1/pkg/agent/agent.go) — 승인 훅 다시 불러오기 코드. 2026년 12월 18일 확인."
         ]
       },
       "relatedReading": {
