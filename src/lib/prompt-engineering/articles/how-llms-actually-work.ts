@@ -1791,6 +1791,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             { q: "1億トークンのコンテキストウィンドウとはどういう意味ですか？", a: "1回のリクエストで1億トークンを読み込めるという意味です。2024年8月にこの規模の研究モデルLTM-2-miniを発表したMagicは、約1,000万行のコード、または小説約750冊分としています。GPT-6.3 Astra、Claude Opus 5.5、Gemini 4 Carbonは約100万トークンで、およそ100分の1です。ウィンドウの大きさは入る量を示すもので、すべての部分を確実に活用できることは示しません。" },
             { q: "トークンは回答の品質や長さにどう影響しますか？", a: "入力と回答はコンテキストウィンドウを共有し、出力長にもモデルごとの上限があります。GPT-6.3 AstraとClaude Opus 5.5は128,000トークンです。最大トークン数を低く設定すると、回答が文の途中で切れることがあります。入力が長いほど費用がかかり応答も遅くなり、ウィンドウが埋まるにつれて精度が下がることもあるため、すべてではなく必要な内容を送ってください。" },
             { q: "トークンはベクトルですか？", a: "そのままではベクトルではありません。トークンはテキストの断片で、トークナイザーが整数IDを割り当てます。モデル内部では各IDに対応する埋め込み（数値のベクトル）が参照され、Transformer層はそのベクトルを処理します。つまりトークンはベクトルで表現されます。" },
+            { q: "LLMの推論（inference）とは何ですか？学習や「推論モデル」とはどう違いますか？", a: "推論（inference）とは、学習済みのモデルが新しい入力を受け取り、出力を生成する実行段階のことです。学習では予測の正誤に応じてモデルの重みを調整し、推論ではそうしてできたモデルを使います。日本語の「推論」はreasoningを指すこともあります。OpenAIのガイドによると、推論モデル（reasoning model）は回答の前に内部の推論トークンを使います。このトークンはAPIからは見えませんが、コンテキストウィンドウを消費し、出力トークンとして課金されます。" },
           ],
         },
 
@@ -1816,6 +1817,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
             "[OpenAI. GPT-6.3 Astra](https://developers.openai.com/api/docs/models/gpt-6.3-astra) — GPT-6.3 Astraのコンテキストと出力の上限",
             "[Google. Gemini 4 Carbon](https://aistudio.google.com/docs/models/gemini-4-carbon) — Gemini 4 Carbonのコンテキストと出力の上限",
             "[Ollama. Context Length](https://docs.ollama.com/context-length) — ローカルAIの既定コンテキスト長",
+            "[NVIDIA. Deep Learning Training vs. Inference](https://blogs.nvidia.com/blog/difference-deep-learning-training-inference-ai/) — 学習と推論（inference）の違い",
+            "[OpenAI. Reasoning models](https://developers.openai.com/api/docs/guides/reasoning) — 推論トークンがコンテキストウィンドウと料金に与える影響",
           ],
         },
       },
@@ -2690,6 +2693,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             { q: "1억 토큰 컨텍스트 윈도우는 무슨 뜻인가요?", a: "한 번의 요청에서 1억 토큰을 읽을 수 있다는 뜻입니다. 2024년 8월 이 크기의 연구 모델 LTM-2-mini를 발표한 Magic은 약 1,000만 줄의 코드 또는 소설 약 750권 분량이라고 설명합니다. GPT-6.3 Astra, Claude Opus 5.5, Gemini 4 Carbon은 약 100만 토큰으로 대략 100분의 1입니다. 윈도우 크기는 얼마나 담을 수 있는지를 말할 뿐, 모든 부분을 안정적으로 활용한다는 뜻은 아닙니다." },
             { q: "토큰은 답변의 품질과 길이에 어떤 영향을 주나요?", a: "입력과 답변은 컨텍스트 윈도우를 함께 쓰며, 모델마다 출력 길이 상한도 있습니다. GPT-6.3 Astra와 Claude Opus 5.5는 128,000 토큰입니다. 최대 토큰 수를 낮게 잡으면 답변이 문장 중간에서 끊길 수 있습니다. 입력이 길수록 비용이 늘고 응답이 느려지며 윈도우가 찰수록 정확도가 떨어질 수 있으므로, 전부가 아니라 관련 있는 내용을 보내십시오." },
             { q: "토큰은 벡터인가요?", a: "그 자체로는 아닙니다. 토큰은 텍스트 조각이며 토크나이저가 정수 ID를 부여합니다. 모델 안에서는 각 ID에 해당하는 임베딩, 즉 숫자 벡터를 찾아 트랜스포머 층이 그 벡터를 처리합니다. 다시 말해 토큰은 벡터로 표현됩니다." },
+            { q: "LLM 추론(inference)이란 무엇이며, 학습이나 '추론 모델'과 어떻게 다른가요?", a: "추론(inference)은 학습을 마친 모델이 새 입력을 받아 출력을 생성하는 실행 단계입니다. 학습 단계에서는 예측이 맞는지에 따라 모델의 가중치를 조정하고, 추론 단계에서는 그렇게 만든 모델을 사용합니다. 우리말의 '추론'은 reasoning을 뜻할 때도 있습니다. OpenAI의 안내에 따르면 추론 모델(reasoning model)은 답하기 전에 내부 추론 토큰을 사용하며, 이 토큰은 API에서 보이지 않아도 컨텍스트 윈도우를 차지하고 출력 토큰으로 과금됩니다." },
           ],
         },
         sources: {
@@ -2714,6 +2718,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
             "[OpenAI. GPT-6.3 Astra](https://developers.openai.com/api/docs/models/gpt-6.3-astra) — GPT-6.3 Astra의 컨텍스트 및 출력 한도",
             "[Google. Gemini 4 Carbon](https://aistudio.google.com/docs/models/gemini-4-carbon) — Gemini 4 Carbon의 컨텍스트 및 출력 한도",
             "[Ollama. Context Length](https://docs.ollama.com/context-length) — 로컬 AI의 기본 컨텍스트 길이",
+            "[NVIDIA. Deep Learning Training vs. Inference](https://blogs.nvidia.com/blog/difference-deep-learning-training-inference-ai/) — 학습과 추론(inference)의 차이",
+            "[OpenAI. Reasoning models](https://developers.openai.com/api/docs/guides/reasoning) — 추론 토큰이 컨텍스트 윈도우와 요금에 미치는 영향",
           ],
         },
       },

@@ -1536,3 +1536,13 @@ Base commit 070a684de. Line numbers refer to the old file. Reasons were assigned
 - `cta: 'Essayez PromptQuorum Gratuit',`
 - `cta: 'PromptQuorum無料試用',`
 - `cta: '试用PromptQuorum免费',`
+
+## 2026-12-18 (vs origin/main)
+- LLMの推論（inference）とは何ですか？学習や「推論モデル」とはどう違いますか？
+- 推論（inference）とは、学習済みのモデルが新しい入力を受け取り、出力を生成する実行段階のことです。学習では予測の正誤に応じてモデルの重みを調整し、推論ではそうしてできたモデルを使います。日本語の「推論」はreasoningを指すこともあります。OpenAIのガイドによると、推論モデル（reasoning model）は回答の前に内部の推論トークンを使います。このトークンはAPIからは見えませんが、コンテキストウィンドウを消費し、出力トークンとして課金されます。
+- [NVIDIA. Deep Learning Training vs. Inference](https://blogs.nvidia.com/blog/difference-deep-learning-training-inference-ai/) — 学習と推論（inference）の違い
+- [OpenAI. Reasoning models](https://developers.openai.com/api/docs/guides/reasoning) — 推論トークンがコンテキストウィンドウと料金に与える影響
+- LLM 추론(inference)이란 무엇이며, 학습이나 '추론 모델'과 어떻게 다른가요?
+- 추론(inference)은 학습을 마친 모델이 새 입력을 받아 출력을 생성하는 실행 단계입니다. 학습 단계에서는 예측이 맞는지에 따라 모델의 가중치를 조정하고, 추론 단계에서는 그렇게 만든 모델을 사용합니다. 우리말의 '추론'은 reasoning을 뜻할 때도 있습니다. OpenAI의 안내에 따르면 추론 모델(reasoning model)은 답하기 전에 내부 추론 토큰을 사용하며, 이 토큰은 API에서 보이지 않아도 컨텍스트 윈도우를 차지하고 출력 토큰으로 과금됩니다.
+- [NVIDIA. Deep Learning Training vs. Inference](https://blogs.nvidia.com/blog/difference-deep-learning-training-inference-ai/) — 학습과 추론(inference)의 차이
+- [OpenAI. Reasoning models](https://developers.openai.com/api/docs/guides/reasoning) — 추론 토큰이 컨텍스트 윈도우와 요금에 미치는 영향
