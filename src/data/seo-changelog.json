@@ -620,7 +620,7 @@
     "baseline": {
       "impressions": 21738,
       "clicks": 1,
-      "ctr": 0.00004600239212439047,
+      "ctr": 4.600239212439047e-05,
       "period": "last 90 days"
     }
   },
@@ -111064,6 +111064,42 @@
       "impressions": 435,
       "clicks": 6,
       "ctr": 0.013793103448275862,
+      "period": "28d"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "0fa7317b-5e80-42ce-9910-e881bdb04c46",
+    "slug": "/power-local-llm/best-laptop-for-local-llm",
+    "date": "2026-12-18T16:14:37.889Z",
+    "fields": [
+      {
+        "field": "ja.metaDescription",
+        "old": "ローカルLLM向けノートPCのおすすめ：MacBook Pro M5 Pro/Max、ThinkPad、ASUS ROG、Framework 16。必要なRAM・VRAM・unified memoryを購入スタイル別に比較します。",
+        "new": "ローカルLLM向けノートPCのおすすめ：MacBook Pro M5 Pro/Max、ThinkPad、ASUS ROG、Framework 16。RAM・VRAM・unified memoryを購入スタイル別に比較。"
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "ローカルLLM向けノートPCおすすめ2026：MacとThinkPad",
+        "new": "ローカルLLMノートPCおすすめ：Mac・ThinkPad"
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "로컬 LLM 노트북 추천 2026: MacBook부터 ThinkPad까지",
+        "new": "로컬 LLM 노트북 추천 2026: MacBook·ThinkPad"
+      }
+    ],
+    "reason": "full refresh: ja and ko metadata (backfill of the page 1 log entry)",
+    "queries": [
+      "local laptop 2026",
+      "best laptop to run llm locally",
+      "local llm laptop"
+    ],
+    "baseline": {
+      "position": 5.99,
+      "impressions": 9627,
+      "clicks": 131,
+      "ctr": 1.36,
       "period": "28d"
     },
     "deployedAt": null
