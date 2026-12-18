@@ -107721,5 +107721,102 @@
       "period": "all locales 28d 2026-11-21 to 2026-12-18"
     },
     "deployedAt": null
+  },
+  {
+    "id": "b2eccff2-030e-4dae-85b8-ccebd3976b6f",
+    "slug": "/power-local-llm/marker-review",
+    "date": "2026-12-18T09:40:51.683Z",
+    "fields": [
+      {
+        "field": "en.seoTitle",
+        "old": "Marker Review: PDF-to-Markdown Converter with OCR",
+        "new": "Marker PDF to Markdown Review: Install, Modes, OCR"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "Marker review: PDF-to-Markdown converter with Surya OCR and table extraction. Code is Apache-2.0; model weights have a separate licence. Python 3.10+.",
+        "new": "Marker (marker-pdf) turns PDFs into Markdown: pip install, four modes, local viewer, Python use. Code is Apache-2.0; model weights have their own licence."
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "Marker Review: PDF-zu-Markdown-Konverter mit Surya OCR",
+        "new": "Marker: PDF zu Markdown, Installation, Modi und OCR"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Marker Rezension: PDF-zu-Markdown-Konverter mit Surya-OCR und Tabellenextraktion. Code Apache-2.0, Modellgewichte mit eigener Lizenz. Python 3.10+.",
+        "new": "Marker (marker-pdf) wandelt PDF in Markdown um: pip install, vier Modi, lokaler Viewer, Python. Code Apache-2.0, Modellgewichte mit eigener Lizenz."
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Avis Marker\\u00a0: convertisseur PDF vers Markdown avec OCR",
+        "new": "Marker PDF vers Markdown : installation, modes, OCR"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Avis Marker\\u00a0: convertisseur PDF vers Markdown avec OCR Surya et extraction de tableaux. Code Apache-2.0, poids du modèle sous licence distincte.",
+        "new": "Marker (marker-pdf) convertit les PDF en Markdown : pip install, quatre modes, visionneuse locale, Python. Code Apache-2.0, poids sous licence distincte."
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "Markerレビュー：PDF→Markdown変換ツール",
+        "new": "Marker PDF→Markdown変換：導入とモード、OCR"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "Markerレビュー：Surya OCRと表抽出に対応したPDF→Markdown変換ツール。コードはApache-2.0、モデルの重みは別ライセンス。Python 3.10+。",
+        "new": "Marker（marker-pdf）はPDFをMarkdownに変換するツール。pip install、4つのモード、ローカルビューア、Python利用を解説。コードはApache-2.0、モデルの重みは別ライセンス。"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "Marker 评测：支持 Surya OCR 和表格提取的 PDF 转 Markdown 工具。代码为 Apache-2.0，模型权重使用单独许可证。Python 3.10+。",
+        "new": "Marker 评测：支持 OCR 和表格提取的 PDF 转 Markdown 工具。代码为 Apache-2.0，模型权重使用单独许可证。Python 3.10+。"
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "Reseña Marker: conversor de PDF a Markdown con OCR",
+        "new": "Marker: PDF a Markdown, instalación, modos y OCR"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Reseña de Marker: conversor de PDF a Markdown con OCR Surya y extracción de tablas. Código Apache-2.0; los pesos del modelo tienen otra licencia.",
+        "new": "Qué es Marker (marker-pdf): convierte PDF a Markdown con pip install, cuatro modos, visor local y Python. Código Apache-2.0; pesos con otra licencia."
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Avaliação do Marker: conversor de PDF para Markdown com OCR Surya e extração de tabelas. Código Apache-2.0; os pesos do modelo têm outra licença.",
+        "new": "Avaliação do Marker: conversor de PDF para Markdown com OCR e extração de tabelas. Código Apache-2.0; os pesos do modelo têm outra licença."
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "مراجعة Marker: محوّل PDF إلى Markdown مع OCR Surya واستخراج الجداول. الكود بترخيص Apache-2.0 وأوزان النموذج بترخيص مستقل. Python 3.10+.",
+        "new": "مراجعة Marker: محوّل PDF إلى Markdown مع OCR واستخراج الجداول. الكود بترخيص Apache-2.0 وأوزان النموذج بترخيص مستقل. Python 3.10+."
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "Marker 리뷰: OCR 지원 PDF→Markdown 변환기",
+        "new": "Marker PDF→Markdown 사용법: 설치·모드·OCR"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "Marker 리뷰: Surya OCR·표 추출 지원 PDF→Markdown 변환기. 코드는 Apache-2.0, 모델 가중치는 별도 라이선스입니다. Python 3.10+.",
+        "new": "Marker(marker-pdf) 사용법: PDF를 Markdown으로 변환하는 설치, 네 가지 모드, 로컬 뷰어, Python 활용. 코드는 Apache-2.0, 모델 가중치는 별도 라이선스."
+      }
+    ],
+    "reason": "Full refresh: titles and metas from GSC queries (Marker 2.x)",
+    "queries": [
+      "marker github",
+      "marker pdf to markdown",
+      "marker-pdf",
+      "marker ocr"
+    ],
+    "baseline": {
+      "position": 8.6,
+      "impressions": 3048,
+      "clicks": 25,
+      "ctr": 0.008202099737532808,
+      "period": "all locales 28d 2026-11-21 to 2026-12-18"
+    },
+    "deployedAt": null
   }
 ]
