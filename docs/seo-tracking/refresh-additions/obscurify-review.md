@@ -1,0 +1,751 @@
+
+## 2026-12-18 (vs 449d4911d)
+- Obscurify.ai is an AI chat service at [obscurify.ai](https://obscurify.ai) that calls itself "your VPN for AI": an account is a random 20-character code instead of an email address, and the site lists more than 300 cloud models. A Local Mode runs small open models inside the browser. This review ref
+- Is Obscurify.ai safe to use? Review of its free guest chat, paid plans, Android app, browser Local Mode and what the privacy policy says is logged.
+- Obscurify.ai review: anonymous AI chat on the web and Android. Who runs it, what it costs, what the privacy policy says is logged, and what stays unverified.
+- People who want to use cloud AI models without an email or phone number, and who need to know what the sources confirm, what is only the operator\'s claim and what is unknown.
+- **Obscurify.ai is an anonymous AI chat for the web and Android, run by the US company CryptoTalks LLC, that asks for no email or phone number.** Guests chat free, but cloud prompts still reach model providers, and some of those may keep them.
+- Is Obscurify.ai safe to use, and is it free?
+- Guest chat is free with limits. According to the privacy policy, readable prompts and replies are not stored, but the model provider receives the text. Neither was independently tested.
+- Guests get one model, DeepSeek V4 Flash, and 30 messages an hour.
+- For sensitive text, pick a model labelled ZDR (zero data retention) or use Local Mode.
+- The terms exclude the United Kingdom and users under 18.
+- Safety, Privacy and Data Flow
+- Obscurify.ai is a hosted AI chat that sells access to cloud models without asking who you are, with a browser mode that runs small open models on your own device.
+- You chat as a guest or create a 20-character code, add prepaid credit and pick a model. The model still has to read your prompt, so the route you choose matters.
+- Reach: the site lists more than 300 models, including frontier and uncensored ones, behind one account.
+- Operator: CryptoTalks LLC, a US company named in the privacy policy and terms.
+- Privacy limit: web server logs keep IP address and browser details for 30 days; private sessions are logged without them.
+- Code: the web client, Android app and voucher library are public; the code running the live server is not.
+- Platforms: any browser, a Tor onion service, a Google Play app and a GitHub APK (0.8.78, updated 16 December 2026).
+- This review is based on the official website, its privacy policy and terms, the public GitHub repositories and the Google Play listing, checked on 18 December 2026. It involved no hands-on use, traffic analysis or benchmarking.
+- **According to its website, Obscurify.ai sits between you and the model providers, removes identifying details such as your IP address from each request and forwards it under its own credentials.** You need no email, phone number, username or password. The account is a random 20-character code that 
+- Local Mode runs small open GGUF models in the browser through llama.cpp compiled to WebAssembly, on the CPU. The site\'s tutorial puts the ceiling at about 3 billion parameters, text only, and reports about 4 tokens per second with Qwen 2.5 0.5B and about 1 with Llama 3.2 3B; these are the operator\
+- **The site says it is operated by CryptoTalks LLC in the United States and launched as CryptoTalks in November 2023.** The maker told PromptQuorum it was renamed Obscurify.ai in July 2025 and has been listed on Monerica since March 2024; PromptQuorum did not verify those two dates or check the compa
+- **The web version needs no installation: open the website and chat as a guest.** For Android there is a Google Play app and an APK on GitHub, for Android 7 or newer.
+- [obscurify.ai](https://obscurify.ai) (guest chat)
+- [Google Play](https://play.google.com/store/apps/details?id=ai.obscurify.play) (no in-app payments)
+- [GitHub Releases](https://github.com/Obscurify-ai/obscurify-android/releases) (sideload)
+- [Obscurify-ai on GitHub](https://github.com/Obscurify-ai)
+- [obscurify.ai](https://obscurify.ai) (also on Tor)
+- [obscurify.ai/privacy](https://obscurify.ai/privacy)
+- Version reviewed: Android 0.8.78, released on GitHub on 16 December 2026; Google Play shows an update the same day. The web app carries no version number. The GitHub APK does not update itself and needs permission to install from your browser. The Google Play version has no uncensored models.
+- **Guest chat is free; paid use runs on a prepaid balance, billed per token or through a monthly plan.** Prices are in US dollars.
+- DeepSeek V4 Flash, 30 messages an hour
+- Billing per token, no monthly fee
+- Frontier models, $29 credits, up to $7 a week
+- Uncensored too, $50 credits, up to $12 a week
+- Coding agents, $390 credits, up to $90 a week
+- $720 credits, up to $170 a week
+- Pro also costs $390 a year. According to the pricing page and terms, plans renew monthly from your balance, deposits are non-refundable, and credit does not expire while the account is used; an account with no sign-in and no spending for five years may be closed and its credit forfeited. Pay by card
+- **Cloud chat is the main product.** The items below come from the website, its changelog and the GitHub READMEs.
+- **Chat.** Streaming answers, web search, collapsible reasoning and attachments; documents are read on your device and sent as text.
+- **Chat history.** Stored in your browser or on your phone. The site also offers encrypted sync between devices, but its own pages differ on which accounts or plans get it.
+- **Private sessions.** In signed-in web and Android chat, each conversation is paid with blind-signed vouchers (RFC 9474), which the site says stops it from linking chats to an account. API requests are tied to your account unless you run the open-source proxy.
+- **Encrypted Mode.** For 18 open models running in Intel TDX hardware enclaves, prompts are encrypted on your device so that the Obscurify.ai server cannot read them, according to the site. Images are not supported.
+- **API.** OpenAI- and Anthropic-compatible; the pricing page says it works on every plan. The site also offers image generation.
+- **Tor.** The site offers an onion service. The GitHub version of the Android app has Tor built in; the Google Play version does not.
+- Model counts, benchmarks and tutorials on the site are the operator\'s own; none were tested here.
+- Safety, Privacy and Data Flow
+- **According to the privacy policy (updated 11 December 2026), readable chat prompts and replies are not saved on its servers.** Conversations are held in memory for up to 1 hour and then deleted. Synced copies are encrypted with a key the operator says it never receives.
+- **The biggest limit is the model provider.** Obscurify.ai removes metadata such as your IP address before forwarding, but the provider still gets the text. For models without the ZDR label, its policy may allow it to keep or train on what it receives, and the label itself rests on providers\' publis
+- **Signed-in use leaves records.** The policy lists billing records (user ID, cost, token count, model name and time) and a login cookie that lasts 30 days. It also describes ad-click reporting to Google or Meta, which it says is switched off today.
+- Not in readable form; up to 1 hour in memory
+- IP, browser, page and time, for 30 days
+- The model provider behind the route
+- Top-ups yes; blind vouchers not to the payment
+- Adults; not offered in the United Kingdom
+- The code running the live server is not published and PromptQuorum has not audited any traffic, so statements about storage and logging are the operator\'s claims. For a serious threat model, verify them or use a model on your own hardware.
+- Obscurify.ai\'s media relations team reviewed the October 2026 version of this article and corrected the service name and its history. The article has been rewritten since then, and that review does not cover the new text.
+- Tony Davis, founder of Obscurify.ai, shared the following in October 2026. It is presented as his own words, not as PromptQuorum\'s independent editorial assessment; the statements about storage and payments are the operator\'s claims, which PromptQuorum has not verified:
+- The current privacy policy adds a limit to the payment statement: by default a top-up is recorded against your account, and only the blind voucher option cannot be traced to its payment. New accounts use a 20-character code.
+- **People who will not give an email or phone number to an AI service.** A saved code is enough.
+- **Users who want cloud models, encrypted open models and a small local option in one tool.**
+- **Developers who want one endpoint for many models.**
+- **The live server.** The clients and the voucher library are public; the code that handles requests on obscurify.ai is not.
+- **Privacy in practice.** The no-storage, unlinkability and encryption claims were not tested; timing, your network address and what you type can still identify you.
+- **The address.** The privacy policy and terms give a Baltimore, Maryland address, while the About page gives a Washington, DC one.
+- **The model count.** The figure of more than 300 comes from the site.
+- **Hands-on quality.** Speed, answer quality, Local Mode and the apps were not tested.
+- Freemium / LobeHub licence
+- Free / Open WebUI License
+- Is Obscurify.ai safe to use?
+- It asks for no identity and says it stores no readable chats, but the model provider receives your prompt and the live server code is not public. For sensitive text, choose a ZDR or encrypted model, or one on your own device.
+- Is Obscurify.ai free or limited?
+- Both: guest chat is free but limited to one model and an hourly message cap; other models are paid from a prepaid balance.
+- Choose the blind voucher option when adding credit. The policy also recommends Tor or a VPN and letting the voucher wait before redeeming it.
+- Partly. The web client and Android app are GPL-3.0 and the unlinkable-inference library is MIT or Apache 2.0, but the code running the obscurify.ai server is not published.
+- Only Local Mode, after the model file has downloaded from Hugging Face, which sees your IP address and the file you chose. Cloud chat needs a connection.
+- Obscurify.ai is a hosted AI chat built around not knowing who you are. It names its operator and publishes its client code, but the live server code is unpublished, web server logs keep IP addresses for 30 days and the model provider still reads cloud prompts. It suits readers who want cloud models 
+- [Obscurify.ai website](https://obscurify.ai) and [About page](https://obscurify.ai/about) — product description, operator and launch date, checked 18 December 2026.
+- [Obscurify.ai pricing](https://obscurify.ai/pricing) — guest limits, plans and billing, checked 18 December 2026.
+- [Privacy policy](https://obscurify.ai/privacy) and [Terms of Service](https://obscurify.ai/terms) — data, retention, providers, payments and eligibility; both updated 11 December 2026.
+- [Encrypted Mode page](https://obscurify.ai/end-to-end-encrypted-ai-chat) and [Local Mode tutorial](https://obscurify.ai/tutorials/local_mode) — how the two modes work and their limits, checked 18 December 2026.
+- [Obscurify-ai on GitHub](https://github.com/Obscurify-ai) — source code, licences, releases and READMEs, checked 18 December 2026.
+- [Google Play listing](https://play.google.com/store/apps/details?id=ai.obscurify.play) and [Android page](https://obscurify.ai/android) — app availability and update date, checked 18 December 2026.
+- Obscurify.ai ist ein KI-Chat-Dienst unter [obscurify.ai](https://obscurify.ai), der sich selbst als „VPN für KI“ bezeichnet: Als Konto dient ein zufälliger Code aus 20 Zeichen statt einer E-Mail-Adresse, und die Website nennt mehr als 300 Cloud-Modelle. Ein lokaler Modus führt kleine offene Modelle 
+- Ist Obscurify.ai sicher? Rezension zu kostenlosem Gast-Chat, Bezahltarifen, Android-App, lokalem Modus und dem, was laut Datenschutz protokolliert wird.
+- Obscurify.ai-Rezension: anonymer KI-Chat im Web und auf Android. Wer ihn betreibt, was er kostet, was laut Datenschutzerklärung protokolliert wird und was ungeprüft bleibt.
+- Menschen, die Cloud-KI-Modelle ohne E-Mail-Adresse oder Telefonnummer nutzen möchten und wissen müssen, was die Quellen bestätigen, was nur der Betreiber behauptet und was unbekannt ist.
+- **Obscurify.ai ist ein anonymer KI-Chat für Web und Android, betrieben von der US-Firma CryptoTalks LLC, der weder E-Mail noch Telefonnummer verlangt.** Gäste chatten kostenlos, doch Cloud-Eingaben erreichen die Modellanbieter, und manche davon dürfen sie speichern.
+- Ist Obscurify.ai sicher, und ist es kostenlos?
+- Der Gast-Chat ist kostenlos, aber begrenzt. Laut Datenschutzerklärung werden lesbare Eingaben und Antworten nicht gespeichert, doch der Modellanbieter erhält den Text. Beides wurde nicht unabhängig getestet.
+- Gäste erhalten ein Modell, DeepSeek V4 Flash, und 30 Nachrichten pro Stunde.
+- Wählen Sie für sensible Texte ein Modell mit dem Label ZDR (Zero Data Retention) oder den lokalen Modus.
+- Die Nutzungsbedingungen schließen das Vereinigte Königreich und Personen unter 18 Jahren aus.
+- Sicherheit, Datenschutz und Datenfluss
+- Obscurify.ai ist ein gehosteter KI-Chat, der Zugang zu Cloud-Modellen verkauft, ohne zu fragen, wer Sie sind, und per Browser-Modus kleine offene Modelle auf Ihrem eigenen Gerät ausführt.
+- Sie chatten als Gast oder erzeugen einen Code aus 20 Zeichen, laden Guthaben auf und wählen ein Modell. Das Modell muss Ihre Eingabe trotzdem lesen, deshalb kommt es auf den gewählten Weg an.
+- Reichweite: Die Website nennt mehr als 300 Modelle, darunter Frontier- und unzensierte Modelle, hinter einem Konto.
+- Betreiber: CryptoTalks LLC, eine US-Firma, die in Datenschutzerklärung und Nutzungsbedingungen genannt wird.
+- Datenschutzgrenze: Webserver-Logs speichern IP-Adresse und Browserangaben 30 Tage; private Sitzungen werden ohne sie protokolliert.
+- Code: Web-Client, Android-App und die Gutschein-Bibliothek sind öffentlich; der Code des laufenden Servers nicht.
+- Plattformen: jeder Browser, ein Tor-Onion-Dienst, eine App bei Google Play und eine APK auf GitHub (0.8.78, aktualisiert am 16. Dezember 2026).
+- Diese Rezension beruht auf der offiziellen Website, der Datenschutzerklärung und den Nutzungsbedingungen, den öffentlichen GitHub-Repositories und dem Google-Play-Eintrag, geprüft am 18. Dezember 2026. Sie umfasste keine praktische Nutzung, Datenverkehrsanalyse oder Benchmarks.
+- **Laut seiner Website sitzt Obscurify.ai zwischen Ihnen und den Modellanbietern, entfernt identifizierende Angaben wie Ihre IP-Adresse aus jeder Anfrage und leitet sie unter eigenen Zugangsdaten weiter.** Sie brauchen keine E-Mail-Adresse, Telefonnummer, keinen Benutzernamen und kein Passwort. Das K
+- Der lokale Modus führt kleine offene GGUF-Modelle über llama.cpp, kompiliert zu WebAssembly, auf der CPU im Browser aus. Die Anleitung der Website nennt als Obergrenze etwa 3 Milliarden Parameter, nur Text, und etwa 4 Token pro Sekunde mit Qwen 2.5 0.5B sowie etwa 1 mit Llama 3.2 3B; das sind Angabe
+- **Die Website gibt an, von der CryptoTalks LLC in den USA betrieben zu werden und im November 2023 als CryptoTalks gestartet zu sein.** Laut Anbieter wurde der Dienst im Juli 2025 in Obscurify.ai umbenannt und ist seit März 2024 auf Monerica gelistet; diese beiden Daten hat PromptQuorum nicht überpr
+- **Für die Webversion ist nichts zu installieren: Öffnen Sie die Website und chatten Sie als Gast.** Für Android gibt es eine App bei Google Play und eine APK auf GitHub, ab Android 7.
+- [obscurify.ai](https://obscurify.ai) (Gast-Chat)
+- [Google Play](https://play.google.com/store/apps/details?id=ai.obscurify.play) (keine In-App-Zahlung)
+- [GitHub Releases](https://github.com/Obscurify-ai/obscurify-android/releases) (Sideloading)
+- [Obscurify-ai auf GitHub](https://github.com/Obscurify-ai)
+- [obscurify.ai](https://obscurify.ai) (auch über Tor)
+- [obscurify.ai/privacy](https://obscurify.ai/privacy)
+- Geprüfte Version: Android 0.8.78, am 16. Dezember 2026 auf GitHub veröffentlicht; Google Play zeigt eine Aktualisierung am selben Tag. Die Web-App trägt keine Versionsnummer. Die APK von GitHub aktualisiert sich nicht selbst und braucht die Erlaubnis, aus Ihrem Browser zu installieren. Die Google-Pl
+- **Der Gast-Chat ist kostenlos; bezahlte Nutzung läuft über ein Prepaid-Guthaben, abgerechnet pro Token oder über einen Monatstarif.** Die Preise gelten in US-Dollar.
+- DeepSeek V4 Flash, 30 Nachrichten pro Stunde
+- Abrechnung pro Token, keine Grundgebühr
+- Frontier, 29 $ Guthaben, bis 7 $ pro Woche
+- Auch unzensiert, 50 $, bis 12 $ pro Woche
+- Coding-Agenten, 390 $, bis 90 $ pro Woche
+- 720 $ Guthaben, bis 170 $ pro Woche
+- Pro kostet auch 390 $ im Jahr. Laut Preisseite und Nutzungsbedingungen verlängern sich Tarife monatlich aus Ihrem Guthaben, Einzahlungen sind nicht erstattungsfähig, und Guthaben verfällt nicht, solange das Konto genutzt wird; ein Konto ohne Anmeldung und Ausgaben über fünf Jahre kann geschlossen we
+- **Der Cloud-Chat ist das Hauptprodukt.** Die folgenden Punkte stammen von der Website, ihrem Änderungsprotokoll und den GitHub-READMEs.
+- **Chat.** Streaming-Antworten, Websuche, einklappbare Denkschritte und Anhänge; Dokumente werden auf Ihrem Gerät gelesen und als Text gesendet.
+- **Chatverlauf.** Er liegt in Ihrem Browser oder auf Ihrem Telefon. Die Website bietet auch eine verschlüsselte Synchronisierung zwischen Geräten an, doch ihre Seiten widersprechen sich, welche Konten oder Tarife sie erhalten.
+- **Private Sitzungen.** Im angemeldeten Web- und Android-Chat wird jede Unterhaltung mit blind signierten Gutscheinen (RFC 9474) bezahlt; laut Website kann sie Chats so keinem Konto zuordnen. API-Anfragen sind an Ihr Konto gebunden, solange Sie nicht den quelloffenen Proxy nutzen.
+- **Verschlüsselter Modus.** Bei 18 offenen Modellen in Intel-TDX-Hardware-Enklaven werden Eingaben auf Ihrem Gerät verschlüsselt, sodass der Server von Obscurify.ai sie laut Website nicht lesen kann. Bilder werden nicht unterstützt.
+- **API.** OpenAI- und Anthropic-kompatibel; laut Preisseite in jedem Tarif nutzbar. Die Website bietet auch Bildgenerierung an.
+- **Tor.** Die Website bietet einen Onion-Dienst. Die GitHub-Version der Android-App hat Tor eingebaut, die Google-Play-Version nicht.
+- Modellzahlen, Benchmarks und Anleitungen auf der Website stammen vom Betreiber; keine davon wurde hier getestet.
+- Sicherheit, Datenschutz und Datenfluss
+- **Laut Datenschutzerklärung (Stand 11. Dezember 2026) werden lesbare Chat-Eingaben und Antworten nicht auf den Servern gespeichert.** Unterhaltungen bleiben bis zu 1 Stunde im Arbeitsspeicher und werden dann gelöscht. Synchronisierte Kopien sind mit einem Schlüssel verschlüsselt, den der Betreiber n
+- **Die größte Grenze ist der Modellanbieter.** Obscurify.ai entfernt vor der Weiterleitung Metadaten wie Ihre IP-Adresse, doch den Text erhält der Anbieter trotzdem. Bei Modellen ohne ZDR-Label darf er ihn laut seiner Richtlinie womöglich speichern oder zum Training nutzen, und das Label selbst beruh
+- **Angemeldete Nutzung hinterlässt Datensätze.** Die Erklärung nennt Abrechnungsdaten (Nutzer-ID, Kosten, Tokenzahl, Modellname und Zeitpunkt) sowie ein Login-Cookie mit 30 Tagen Laufzeit. Sie beschreibt außerdem eine Meldung von Anzeigenklicks an Google oder Meta, die laut Erklärung derzeit abgescha
+- Werden Chats gespeichert?
+- Nicht lesbar; bis 1 Stunde im Arbeitsspeicher
+- IP, Browser, Seite und Zeit, 30 Tage
+- Der Modellanbieter hinter der Route
+- Ist eine Zahlung nachverfolgbar?
+- Aufladungen ja; Blind-Gutscheine nicht
+- Erwachsene; nicht im Vereinigten Königreich
+- Der Code des laufenden Servers ist nicht veröffentlicht, und PromptQuorum hat keinen Datenverkehr geprüft; Aussagen zu Speicherung und Protokollierung sind daher Angaben des Betreibers. Bei einem ernsthaften Bedrohungsmodell sollten Sie sie überprüfen oder ein Modell auf eigener Hardware nutzen.
+- Das Medienteam von Obscurify.ai hat die Fassung dieses Artikels vom Oktober 2026 geprüft und den Dienstnamen sowie die Historie korrigiert. Der Artikel wurde seitdem neu geschrieben; diese Prüfung umfasst den neuen Text nicht.
+- Tony Davis, Gründer von Obscurify.ai, hat im Oktober 2026 Folgendes mitgeteilt. Es wird als seine eigenen Worte wiedergegeben, nicht als unabhängige redaktionelle Einschätzung von PromptQuorum; die Aussagen zu Speicherung und Zahlungen sind Angaben des Betreibers, die PromptQuorum nicht überprüft ha
+- Die aktuelle Datenschutzerklärung schränkt die Aussage zu Zahlungen ein: Standardmäßig wird eine Aufladung Ihrem Konto zugeordnet, und nur die Option mit Blind-Gutschein lässt sich nicht zur Zahlung zurückverfolgen. Neue Konten verwenden einen Code aus 20 Zeichen.
+- **Menschen, die KI-Diensten weder E-Mail-Adresse noch Telefonnummer geben wollen.** Ein gesicherter Code genügt.
+- **Nutzer, die Cloud-Modelle, verschlüsselte offene Modelle und eine kleine lokale Option in einem Werkzeug wollen.**
+- **Entwickler, die einen Endpunkt für viele Modelle wünschen.**
+- **Den laufenden Server.** Die Clients und die Gutschein-Bibliothek sind öffentlich; der Code, der Anfragen auf obscurify.ai verarbeitet, ist es nicht.
+- **Datenschutz in der Praxis.** Die Angaben zu Nichtspeicherung, Unverknüpfbarkeit und Verschlüsselung wurden nicht getestet; Zeitmuster, Ihre Netzwerkadresse und Ihre Eingaben können Sie weiterhin identifizieren.
+- **Die Adresse.** Datenschutzerklärung und Nutzungsbedingungen nennen eine Anschrift in Baltimore, Maryland, die About-Seite eine in Washington, DC.
+- **Die Modellzahl.** Die Angabe von mehr als 300 stammt von der Website.
+- **Qualität in der Praxis.** Geschwindigkeit, Antwortqualität, lokaler Modus und die Apps wurden nicht getestet.
+- Freemium / LobeHub-Lizenz
+- Kostenlos / Open WebUI License
+- Der Dienst verlangt keine Identität und speichert laut eigener Angabe keine lesbaren Chats, aber der Modellanbieter erhält Ihre Eingabe, und der Code des Servers ist nicht öffentlich. Wählen Sie für sensible Texte ein ZDR- oder verschlüsseltes Modell oder eines auf Ihrem eigenen Gerät.
+- Ist Obscurify.ai kostenlos oder eingeschränkt?
+- Beides: Der Gast-Chat ist kostenlos, aber auf ein Modell und eine stündliche Nachrichtenzahl begrenzt; andere Modelle werden aus einem Prepaid-Guthaben bezahlt.
+- Wählen Sie beim Aufladen die Option Blind-Gutschein. Die Erklärung empfiehlt außerdem Tor oder ein VPN und den Gutschein vor dem Einlösen warten zu lassen.
+- Teilweise. Web-Client und Android-App stehen unter GPL-3.0 und die Bibliothek unlinkable-inference unter MIT oder Apache 2.0, der Code des Servers von obscurify.ai ist aber nicht veröffentlicht.
+- Nur der lokale Modus, nachdem die Modelldatei von Hugging Face geladen wurde; Hugging Face sieht dabei Ihre IP-Adresse und die gewählte Datei. Der Cloud-Chat braucht eine Verbindung.
+- Obscurify.ai ist ein gehosteter KI-Chat, der darauf ausgelegt ist, nicht zu wissen, wer Sie sind. Er nennt seinen Betreiber und veröffentlicht den Client-Code, doch der Code des laufenden Servers ist nicht veröffentlicht, Webserver-Logs speichern IP-Adressen 30 Tage, und der Modellanbieter liest Clo
+- [Obscurify.ai-Website](https://obscurify.ai) und [Seite „About“](https://obscurify.ai/about) — Produktbeschreibung, Betreiber und Startdatum, geprüft am 18. Dezember 2026.
+- [Obscurify.ai-Preise](https://obscurify.ai/pricing) — Gast-Limits, Tarife und Abrechnung, geprüft am 18. Dezember 2026.
+- [Datenschutzerklärung](https://obscurify.ai/privacy) und [Nutzungsbedingungen](https://obscurify.ai/terms) — Daten, Speicherdauer, Anbieter, Zahlungen und Zulassung; beide aktualisiert am 11. Dezember 2026.
+- [Seite zum verschlüsselten Modus](https://obscurify.ai/end-to-end-encrypted-ai-chat) und [Anleitung zum lokalen Modus](https://obscurify.ai/tutorials/local_mode) — Funktionsweise und Grenzen beider Modi, geprüft am 18. Dezember 2026.
+- [Obscurify-ai auf GitHub](https://github.com/Obscurify-ai) — Quellcode, Lizenzen, Releases und READMEs, geprüft am 18. Dezember 2026.
+- [Google-Play-Eintrag](https://play.google.com/store/apps/details?id=ai.obscurify.play) und [Android-Seite](https://obscurify.ai/android) — Verfügbarkeit der App und Aktualisierungsdatum, geprüft am 18. Dezember 2026.
+- Obscurify.ai es un servicio de chat con IA en [obscurify.ai](https://obscurify.ai) que se define como «tu VPN para la IA»: la cuenta es un código aleatorio de 20 caracteres en lugar de un correo electrónico, y el sitio enumera más de 300 modelos en la nube. Un modo local ejecuta modelos abiertos peq
+- ¿Es seguro Obscurify.ai? Reseña del chat de invitado gratis, los planes de pago, la app Android, el modo local y lo que se registra según su política.
+- Reseña de Obscurify.ai: chat de IA anónimo en la web y Android. Quién lo opera, cuánto cuesta, qué dice registrar la política de privacidad y qué queda sin verificar.
+- Personas que quieren usar modelos de IA en la nube sin correo ni teléfono y necesitan saber qué confirman las fuentes, qué es solo afirmación del operador y qué se desconoce.
+- **Obscurify.ai es un chat de IA anónimo para web y Android, operado por la empresa estadounidense CryptoTalks LLC, que no pide correo ni teléfono.** Los invitados chatean gratis, pero las consultas en la nube llegan a los proveedores de modelos, y algunos pueden conservarlas.
+- ¿Es seguro Obscurify.ai y es gratis?
+- El chat de invitado es gratuito pero limitado. Según la política de privacidad, las consultas y respuestas legibles no se guardan, pero el proveedor del modelo recibe el texto. Ninguna de las dos cosas se probó de forma independiente.
+- Los invitados tienen un solo modelo, DeepSeek V4 Flash, y 30 mensajes por hora.
+- Para texto sensible, elige un modelo con la etiqueta ZDR (sin retención de datos) o el modo local.
+- Los términos excluyen el Reino Unido y a los menores de 18 años.
+- Seguridad, privacidad y flujo de datos
+- Obscurify.ai es un chat de IA alojado que vende acceso a modelos en la nube sin preguntar quién eres, con un modo de navegador que ejecuta modelos abiertos pequeños en tu propio dispositivo.
+- Chateas como invitado o creas un código de 20 caracteres, añades saldo prepago y eliges un modelo. El modelo igualmente tiene que leer tu consulta, así que importa la vía que elijas.
+- Alcance: el sitio enumera más de 300 modelos, incluidos modelos punteros y sin censura, tras una sola cuenta.
+- Operador: CryptoTalks LLC, una empresa estadounidense nombrada en la política de privacidad y los términos.
+- Límite de privacidad: los registros del servidor web guardan la IP y datos del navegador 30 días; las sesiones privadas se registran sin ellos.
+- Código: el cliente web, la app Android y la biblioteca de vales son públicos; el código del servidor en producción no.
+- Plataformas: cualquier navegador, un servicio onion de Tor, una app en Google Play y un APK en GitHub (0.8.78, actualizado el 16 de diciembre de 2026).
+- Esta reseña se basa en el sitio oficial, su política de privacidad y términos, los repositorios públicos de GitHub y la ficha de Google Play, revisados el 18 de diciembre de 2026. No incluyó uso práctico, análisis de tráfico ni pruebas de rendimiento.
+- **Según su sitio web, Obscurify.ai se sitúa entre tú y los proveedores de modelos, elimina de cada petición datos identificativos como tu dirección IP y la reenvía con sus propias credenciales.** No necesitas correo, teléfono, nombre de usuario ni contraseña. La cuenta es un código aleatorio de 20 c
+- El modo local ejecuta modelos GGUF abiertos pequeños en el navegador mediante llama.cpp compilado a WebAssembly, en la CPU. El tutorial del sitio sitúa el techo en unos 3000 millones de parámetros, solo texto, e indica unos 4 tokens por segundo con Qwen 2.5 0.5B y alrededor de 1 con Llama 3.2 3B; so
+- **El sitio afirma que lo opera CryptoTalks LLC en Estados Unidos y que se lanzó como CryptoTalks en noviembre de 2023.** El creador indicó a PromptQuorum que pasó a llamarse Obscurify.ai en julio de 2025 y figura en Monerica desde marzo de 2024; PromptQuorum no verificó esas dos fechas ni la empresa
+- **La versión web no requiere instalación: abre el sitio y chatea como invitado.** Para Android hay una app en Google Play y un APK en GitHub, desde Android 7.
+- [obscurify.ai](https://obscurify.ai) (chat de invitado)
+- [Google Play](https://play.google.com/store/apps/details?id=ai.obscurify.play) (sin pagos en la app)
+- [GitHub Releases](https://github.com/Obscurify-ai/obscurify-android/releases) (instalación manual)
+- [Obscurify-ai en GitHub](https://github.com/Obscurify-ai)
+- [obscurify.ai](https://obscurify.ai) (también en Tor)
+- [obscurify.ai/privacy](https://obscurify.ai/privacy)
+- Versión revisada: Android 0.8.78, publicada en GitHub el 16 de diciembre de 2026; Google Play muestra una actualización ese mismo día. La app web no tiene número de versión. El APK de GitHub no se actualiza solo y requiere permitir la instalación desde tu navegador. La versión de Google Play no tien
+- **El chat de invitado es gratis; el uso de pago funciona con saldo prepago, facturado por token o mediante un plan mensual.** Los precios están en dólares estadounidenses.
+- DeepSeek V4 Flash, 30 mensajes por hora
+- Cobro por token, sin cuota mensual
+- Modelos punteros, 29 $, máx. 7 $/semana
+- También sin censura, 50 $, máx. 12 $/semana
+- Agentes de código, 390 $, máx. 90 $/semana
+- 720 $ de saldo, máx. 170 $/semana
+- Pro cuesta también 390 $ al año. Según la página de precios y los términos, los planes se renuevan cada mes con tu saldo, los depósitos no son reembolsables y el saldo no caduca mientras la cuenta se use; una cuenta sin inicios de sesión ni gasto durante cinco años puede cerrarse y perderse el saldo
+- **El chat en la nube es el producto principal.** Los puntos siguientes proceden del sitio, su registro de cambios y los README de GitHub.
+- **Chat.** Respuestas en streaming, búsqueda web, razonamiento plegable y adjuntos; los documentos se leen en tu dispositivo y se envían como texto.
+- **Historial.** Se guarda en tu navegador o en tu teléfono. El sitio ofrece además sincronización cifrada entre dispositivos, pero sus propias páginas difieren sobre qué cuentas o planes la incluyen.
+- **Sesiones privadas.** En el chat web y Android con sesión iniciada, cada conversación se paga con vales de firma ciega (RFC 9474), lo que según el sitio le impide vincular los chats a una cuenta. Las peticiones por API quedan ligadas a tu cuenta salvo que uses el proxy de código abierto.
+- **Modo cifrado.** Para 18 modelos abiertos que se ejecutan en enclaves de hardware Intel TDX, las consultas se cifran en tu dispositivo para que el servidor de Obscurify.ai no pueda leerlas, según el sitio. No admite imágenes.
+- **API.** Compatible con OpenAI y Anthropic; la página de precios dice que funciona en todos los planes. El sitio ofrece además generación de imágenes.
+- **Tor.** El sitio ofrece un servicio onion. La versión de GitHub de la app Android lleva Tor integrado; la de Google Play, no.
+- Las cifras de modelos, las pruebas y los tutoriales del sitio son del operador; aquí no se comprobó ninguno.
+- Seguridad, privacidad y flujo de datos
+- **Según la política de privacidad (actualizada el 11 de diciembre de 2026), las consultas y respuestas de chat legibles no se guardan en sus servidores.** Las conversaciones se mantienen en memoria hasta 1 hora y luego se eliminan. Las copias sincronizadas se cifran con una clave que el operador dic
+- **El mayor límite es el proveedor del modelo.** Obscurify.ai elimina metadatos como tu dirección IP antes de reenviar, pero el proveedor recibe igualmente el texto. En los modelos sin etiqueta ZDR, su política puede permitirle conservarlo o usarlo para entrenar, y la propia etiqueta se basa en las p
+- **El uso con sesión iniciada deja registros.** La política enumera datos de facturación (ID de usuario, coste, número de tokens, nombre del modelo y fecha) y una cookie de inicio de sesión que dura 30 días. También describe el envío de clics en anuncios a Google o Meta, que según dice está desactiva
+- No legibles; hasta 1 hora en memoria
+- IP, navegador, página y hora, 30 días
+- El proveedor del modelo elegido
+- ¿Se puede rastrear un pago?
+- Recarga sí; vale ciego no llega al pago
+- Adultos; no se ofrece en el Reino Unido
+- El código del servidor en producción no está publicado y PromptQuorum no auditó ningún tráfico, así que lo dicho sobre almacenamiento y registros son afirmaciones del operador. Con un modelo de amenazas serio, verifícalas o usa un modelo en tu propio hardware.
+- El equipo de relaciones con los medios de Obscurify.ai revisó la versión de octubre de 2026 de este artículo y corrigió el nombre del servicio y su historia. El artículo se ha reescrito desde entonces y esa revisión no cubre el texto nuevo.
+- Tony Davis, fundador de Obscurify.ai, compartió lo siguiente en octubre de 2026. Se presenta como sus propias palabras, no como una valoración editorial independiente de PromptQuorum; las afirmaciones sobre almacenamiento y pagos son del operador y PromptQuorum no las ha verificado:
+- La política de privacidad actual pone un límite a la afirmación sobre pagos: por defecto, una recarga queda registrada en tu cuenta, y solo la opción de vale ciego no puede rastrearse hasta su pago. Las cuentas nuevas usan un código de 20 caracteres.
+- **Personas que no quieren dar un correo o un teléfono a un servicio de IA.** Basta con un código bien guardado.
+- **Usuarios que quieren modelos en la nube, modelos abiertos cifrados y una pequeña opción local en una sola herramienta.**
+- **Desarrolladores que quieren un punto de acceso para muchos modelos.**
+- **El servidor en producción.** Los clientes y la biblioteca de vales son públicos; el código que gestiona las peticiones en obscurify.ai no lo es.
+- **La privacidad en la práctica.** No se probaron las afirmaciones de no almacenamiento, no vinculación y cifrado; los tiempos, tu dirección de red y lo que escribes aún pueden identificarte.
+- **La dirección.** La política de privacidad y los términos dan una dirección en Baltimore (Maryland), mientras que la página About da una en Washington, DC.
+- **El número de modelos.** La cifra de más de 300 procede del sitio.
+- **La calidad de uso.** No se probaron la velocidad, la calidad de las respuestas, el modo local ni las apps.
+- Freemium / licencia LobeHub
+- Gratis / Open WebUI License
+- ¿Es seguro usar Obscurify.ai?
+- No pide identidad y afirma no guardar chats legibles, pero el proveedor del modelo recibe tu consulta y el código del servidor no es público. Para texto sensible, elige un modelo ZDR o cifrado, o uno en tu propio dispositivo.
+- ¿Obscurify.ai es gratis o limitado?
+- Las dos cosas: el chat de invitado es gratis pero se limita a un modelo y a un tope de mensajes por hora; los demás modelos se pagan con saldo prepago.
+- Elige la opción de vale ciego al añadir saldo. La política recomienda además Tor o una VPN y dejar que el vale espere antes de canjearlo.
+- ¿Obscurify.ai es de código abierto?
+- En parte. El cliente web y la app Android son GPL-3.0 y la biblioteca unlinkable-inference es MIT o Apache 2.0, pero el código del servidor de obscurify.ai no está publicado.
+- ¿Obscurify.ai funciona sin conexión?
+- Solo el modo local, tras descargar el archivo del modelo desde Hugging Face, que ve tu dirección IP y el archivo elegido. El chat en la nube necesita conexión.
+- Obscurify.ai es un chat de IA alojado diseñado para no saber quién eres. Nombra a su operador y publica el código de sus clientes, pero el código del servidor en producción no está publicado, los registros web guardan las IP 30 días y el proveedor del modelo sigue leyendo las consultas en la nube. E
+- [Sitio de Obscurify.ai](https://obscurify.ai) y [página About](https://obscurify.ai/about) — descripción del producto, operador y fecha de lanzamiento, revisados el 18 de diciembre de 2026.
+- [Precios de Obscurify.ai](https://obscurify.ai/pricing) — límites de invitado, planes y facturación, revisados el 18 de diciembre de 2026.
+- [Política de privacidad](https://obscurify.ai/privacy) y [términos del servicio](https://obscurify.ai/terms) — datos, retención, proveedores, pagos y requisitos; ambos actualizados el 11 de diciembre de 2026.
+- [Página del modo cifrado](https://obscurify.ai/end-to-end-encrypted-ai-chat) y [tutorial del modo local](https://obscurify.ai/tutorials/local_mode) — funcionamiento y límites de ambos modos, revisados el 18 de diciembre de 2026.
+- [Obscurify-ai en GitHub](https://github.com/Obscurify-ai) — código fuente, licencias, versiones y README, revisados el 18 de diciembre de 2026.
+- [Ficha de Google Play](https://play.google.com/store/apps/details?id=ai.obscurify.play) y [página de Android](https://obscurify.ai/android) — disponibilidad de la app y fecha de actualización, revisadas el 18 de diciembre de 2026.
+- Obscurify.ai est un service de chat IA sur [obscurify.ai](https://obscurify.ai) qui se présente comme « votre VPN pour l\'IA » : le compte est un code aléatoire de 20 caractères au lieu d\'une adresse e-mail, et le site recense plus de 300 modèles cloud. Un mode local exécute de petits modèles ouver
+- Obscurify.ai est-il sûr ? Avis sur le chat invité gratuit, les offres payantes, l\'application Android, le mode local et les données journalisées.
+- Avis sur Obscurify.ai : chat IA anonyme sur le web et Android. Qui l\'exploite, son coût, ce que la politique de confidentialité dit journaliser et ce qui reste non vérifié.
+- Les personnes qui veulent utiliser des modèles d\'IA cloud sans e-mail ni numéro de téléphone et qui doivent savoir ce que les sources confirment, ce que seul l\'exploitant affirme et ce qui reste inconnu.
+- **Obscurify.ai est un chat IA anonyme pour le web et Android, exploité par la société américaine CryptoTalks LLC, qui ne demande ni e-mail ni téléphone.** Les invités discutent gratuitement, mais les requêtes cloud parviennent aux fournisseurs de modèles, et certains peuvent les conserver.
+- Obscurify.ai est-il sûr, et est-il gratuit ?
+- Le chat invité est gratuit mais limité. Selon la politique de confidentialité, les requêtes et réponses lisibles ne sont pas stockées, mais le fournisseur du modèle reçoit le texte. Ni l\'un ni l\'autre n\'a été testé de manière indépendante.
+- Les invités disposent d\'un seul modèle, DeepSeek V4 Flash, et de 30 messages par heure.
+- Pour un texte sensible, choisissez un modèle étiqueté ZDR (zéro conservation des données) ou le mode local.
+- Les conditions excluent le Royaume-Uni et les moins de 18 ans.
+- Sécurité, confidentialité et flux de données
+- Obscurify.ai est un chat IA hébergé qui vend l\'accès à des modèles cloud sans demander qui vous êtes, avec un mode navigateur qui exécute de petits modèles ouverts sur votre propre appareil.
+- Vous discutez en invité ou créez un code de 20 caractères, ajoutez un crédit prépayé et choisissez un modèle. Le modèle doit quand même lire votre requête : le parcours choisi compte donc.
+- Portée : le site recense plus de 300 modèles, dont des modèles de pointe et non censurés, derrière un seul compte.
+- Exploitant : CryptoTalks LLC, société américaine nommée dans la politique de confidentialité et les conditions.
+- Limite de confidentialité : les journaux du serveur web conservent l\'adresse IP et les informations du navigateur 30 jours ; les sessions privées sont journalisées sans elles.
+- Code : le client web, l\'application Android et la bibliothèque de bons sont publics ; le code du serveur en production ne l\'est pas.
+- Plateformes : tout navigateur, un service onion Tor, une application sur Google Play et un APK sur GitHub (0.8.78, mis à jour le 16 décembre 2026).
+- Cet avis repose sur le site officiel, sa politique de confidentialité et ses conditions, les dépôts GitHub publics et la fiche Google Play, vérifiés le 18 décembre 2026. Il n\'implique aucun usage pratique, analyse de trafic ni benchmark.
+- **Selon son site, Obscurify.ai s\'intercale entre vous et les fournisseurs de modèles, retire de chaque requête les éléments identifiants comme votre adresse IP et la transmet avec ses propres identifiants.** Vous n\'avez besoin ni d\'e-mail, ni de numéro de téléphone, ni de nom d\'utilisateur, ni d
+- Le mode local exécute de petits modèles GGUF ouverts dans le navigateur via llama.cpp compilé en WebAssembly, sur le processeur. Le tutoriel du site fixe le plafond à environ 3 milliards de paramètres, en texte seul, et annonce environ 4 tokens par seconde avec Qwen 2.5 0.5B et environ 1 avec Llama 
+- **Le site indique être exploité par CryptoTalks LLC aux États-Unis et avoir été lancé sous le nom CryptoTalks en novembre 2023.** Le créateur a indiqué à PromptQuorum qu\'il a été renommé Obscurify.ai en juillet 2025 et qu\'il figure sur Monerica depuis mars 2024 ; PromptQuorum n\'a pas vérifié ces 
+- **La version web ne nécessite aucune installation : ouvrez le site et discutez en invité.** Pour Android, il existe une application sur Google Play et un APK sur GitHub, à partir d\'Android 7.
+- [obscurify.ai](https://obscurify.ai) (chat invité)
+- [Google Play](https://play.google.com/store/apps/details?id=ai.obscurify.play) (sans paiement intégré)
+- [GitHub Releases](https://github.com/Obscurify-ai/obscurify-android/releases) (installation manuelle)
+- [Obscurify-ai sur GitHub](https://github.com/Obscurify-ai)
+- [obscurify.ai](https://obscurify.ai) (aussi via Tor)
+- [obscurify.ai/privacy](https://obscurify.ai/privacy)
+- Version examinée : Android 0.8.78, publiée sur GitHub le 16 décembre 2026 ; Google Play affiche une mise à jour le même jour. L\'application web n\'a pas de numéro de version. L\'APK de GitHub ne se met pas à jour seul et exige d\'autoriser l\'installation depuis votre navigateur. La version Google 
+- **Le chat invité est gratuit ; l\'usage payant repose sur un solde prépayé, facturé au token ou par abonnement mensuel.** Les prix sont en dollars américains.
+- DeepSeek V4 Flash, 30 messages par heure
+- Facturation au token, sans frais mensuels
+- Modèles de pointe, 29 $, max. 7 $/semaine
+- Non censurés aussi, 50 $, max. 12 $/semaine
+- Agents de code, 390 $, max. 90 $/semaine
+- 720 $ de crédit, max. 170 $/semaine
+- Pro coûte aussi 390 $ par an. Selon la page des tarifs et les conditions, les offres se renouvellent chaque mois sur votre solde, les dépôts ne sont pas remboursables et le crédit n\'expire pas tant que le compte est utilisé ; un compte sans connexion ni dépense pendant cinq ans peut être fermé et s
+- **Le chat cloud est le produit principal.** Les éléments suivants proviennent du site, de son journal des modifications et des README GitHub.
+- **Chat.** Réponses en continu, recherche web, raisonnement repliable et pièces jointes ; les documents sont lus sur votre appareil et envoyés sous forme de texte.
+- **Historique.** Il est conservé dans votre navigateur ou sur votre téléphone. Le site propose aussi une synchronisation chiffrée entre appareils, mais ses propres pages divergent sur les comptes ou offres qui en bénéficient.
+- **Sessions privées.** Dans le chat web et Android avec un compte connecté, chaque conversation est payée avec des bons à signature aveugle (RFC 9474), ce qui, selon le site, l\'empêche de relier les chats à un compte. Les requêtes API sont rattachées à votre compte, sauf avec le proxy open source.
+- **Mode chiffré.** Pour 18 modèles ouverts exécutés dans des enclaves matérielles Intel TDX, les requêtes sont chiffrées sur votre appareil afin que le serveur d\'Obscurify.ai ne puisse pas les lire, selon le site. Les images ne sont pas prises en charge.
+- **API.** Compatible OpenAI et Anthropic ; la page des tarifs indique qu\'elle fonctionne avec toutes les offres. Le site propose aussi la génération d\'images.
+- **Tor.** Le site propose un service onion. La version GitHub de l\'application Android intègre Tor, pas la version Google Play.
+- Les nombres de modèles, benchmarks et tutoriels du site sont ceux de l\'exploitant ; aucun n\'a été testé ici.
+- Sécurité, confidentialité et flux de données
+- **Selon la politique de confidentialité (mise à jour le 11 décembre 2026), les requêtes et réponses de chat lisibles ne sont pas enregistrées sur ses serveurs.** Les conversations sont gardées en mémoire jusqu\'à 1 heure, puis supprimées. Les copies synchronisées sont chiffrées avec une clé que l\'e
+- **La principale limite est le fournisseur du modèle.** Obscurify.ai retire les métadonnées comme votre adresse IP avant la transmission, mais le fournisseur reçoit quand même le texte. Pour les modèles sans étiquette ZDR, sa politique peut lui permettre de le conserver ou de l\'utiliser pour l\'entr
+- **L\'usage avec un compte connecté laisse des traces.** La politique mentionne des données de facturation (identifiant utilisateur, coût, nombre de tokens, nom du modèle et horodatage) et un cookie de connexion de 30 jours. Elle décrit aussi un signalement des clics publicitaires à Google ou Meta, d
+- Ce que disent les sources
+- Les chats sont-ils stockés ?
+- Ce que disent les sources
+- Pas en clair ; jusqu\'à 1 heure en mémoire
+- Ce que disent les sources
+- IP, navigateur, page et heure, 30 jours
+- Ce que disent les sources
+- Le fournisseur du modèle utilisé
+- Un paiement est-il traçable ?
+- Ce que disent les sources
+- Recharge : oui ; bon aveugle : non
+- Ce que disent les sources
+- Les adultes ; pas au Royaume-Uni
+- Le code du serveur en production n\'est pas publié et PromptQuorum n\'a audité aucun trafic : les déclarations sur le stockage et la journalisation sont donc celles de l\'exploitant. Pour un modèle de menace sérieux, vérifiez-les ou utilisez un modèle sur votre propre matériel.
+- L\'équipe relations médias d\'Obscurify.ai a relu la version d\'octobre 2026 de cet article et a corrigé le nom du service et son historique. L\'article a été réécrit depuis, et cette relecture ne couvre pas le nouveau texte.
+- Tony Davis, fondateur d\'Obscurify.ai, a communiqué ce qui suit en octobre 2026. Ce sont ses propres mots, et non une évaluation éditoriale indépendante de PromptQuorum ; les affirmations sur le stockage et les paiements sont celles de l\'exploitant, que PromptQuorum n\'a pas vérifiées :
+- La politique de confidentialité actuelle limite l\'affirmation sur les paiements : par défaut, une recharge est enregistrée sur votre compte, et seule l\'option du bon aveugle ne peut pas être reliée à son paiement. Les nouveaux comptes utilisent un code de 20 caractères.
+- **Les personnes qui refusent de donner un e-mail ou un numéro de téléphone à un service d\'IA.** Un code bien conservé suffit.
+- **Les utilisateurs qui veulent des modèles cloud, des modèles ouverts chiffrés et une petite option locale dans un seul outil.**
+- **Les développeurs qui veulent un point d\'accès pour de nombreux modèles.**
+- **Le serveur en production.** Les clients et la bibliothèque de bons sont publics ; le code qui traite les requêtes sur obscurify.ai ne l\'est pas.
+- **La confidentialité en pratique.** Les affirmations de non-stockage, de non-corrélation et de chiffrement n\'ont pas été testées ; le moment des envois, votre adresse réseau et ce que vous tapez peuvent encore vous identifier.
+- **L\'adresse.** La politique de confidentialité et les conditions indiquent une adresse à Baltimore (Maryland), la page About une adresse à Washington, DC.
+- **Le nombre de modèles.** Le chiffre de plus de 300 vient du site.
+- **La qualité à l\'usage.** La vitesse, la qualité des réponses, le mode local et les applications n\'ont pas été testés.
+- Freemium / licence LobeHub
+- Gratuit / Open WebUI License
+- Obscurify.ai est-il sûr ?
+- Il ne demande aucune identité et dit ne stocker aucun chat lisible, mais le fournisseur du modèle reçoit votre requête et le code du serveur n\'est pas public. Pour un texte sensible, choisissez un modèle ZDR ou chiffré, ou un modèle sur votre propre appareil.
+- Obscurify.ai est-il gratuit ou limité ?
+- Les deux : le chat invité est gratuit mais limité à un modèle et à un nombre de messages par heure ; les autres modèles sont payés sur un solde prépayé.
+- Choisissez l\'option du bon aveugle au moment de recharger. La politique recommande aussi Tor ou un VPN et de laisser le bon attendre avant de l\'utiliser.
+- En partie. Le client web et l\'application Android sont sous GPL-3.0 et la bibliothèque unlinkable-inference sous MIT ou Apache 2.0, mais le code du serveur d\'obscurify.ai n\'est pas publié.
+- Seul le mode local, après le téléchargement du fichier du modèle depuis Hugging Face, qui voit alors votre adresse IP et le fichier choisi. Le chat cloud exige une connexion.
+- Obscurify.ai est un chat IA hébergé conçu pour ne pas savoir qui vous êtes. Il nomme son exploitant et publie le code de ses clients, mais le code du serveur en production n\'est pas publié, les journaux web conservent les adresses IP 30 jours et le fournisseur du modèle lit toujours les requêtes cl
+- [Site d\'Obscurify.ai](https://obscurify.ai) et [page About](https://obscurify.ai/about) — description du produit, exploitant et date de lancement, vérifiés le 18 décembre 2026.
+- [Tarifs d\'Obscurify.ai](https://obscurify.ai/pricing) — limites invité, offres et facturation, vérifiés le 18 décembre 2026.
+- [Politique de confidentialité](https://obscurify.ai/privacy) et [conditions d\'utilisation](https://obscurify.ai/terms) — données, conservation, fournisseurs, paiements et éligibilité ; mises à jour le 11 décembre 2026.
+- [Page du mode chiffré](https://obscurify.ai/end-to-end-encrypted-ai-chat) et [tutoriel du mode local](https://obscurify.ai/tutorials/local_mode) — fonctionnement et limites des deux modes, vérifiés le 18 décembre 2026.
+- [Obscurify-ai sur GitHub](https://github.com/Obscurify-ai) — code source, licences, versions et README, vérifiés le 18 décembre 2026.
+- [Fiche Google Play](https://play.google.com/store/apps/details?id=ai.obscurify.play) et [page Android](https://obscurify.ai/android) — disponibilité de l\'application et date de mise à jour, vérifiées le 18 décembre 2026.
+- Obscurify.aiレビュー：匿名AIチャットの安全性
+- Obscurify.aiは[obscurify.ai](https://obscurify.ai)で提供されているAIチャットサービスで、自らを「AIのためのVPN」と称しています。アカウントはメールアドレスではなくランダムな20文字のコードで、サイトには300以上のクラウドモデルが掲載されています。ローカルモードでは、小型のオープンモデルをブラウザ内で実行します。本レビューは、ウェブサイト、法的文書、GitHubの公開コード、Google Playの掲載情報を2026年12月18日に確認した内容です。PromptQuorumは実際の使用テストを行っていません。
+- Obscurify.aiは安全か。無料のゲストチャット、有料プラン、Androidアプリ、ローカルモード、プライバシーポリシーが記録すると述べる内容を解説します。
+- Obscurify.aiレビュー：ウェブとAndroidで使える匿名AIチャット。運営者、料金、ポリシーが記録すると述べる内容、未検証の点をまとめました。
+- メールアドレスや電話番号を使わずにクラウドのAIモデルを利用したい方で、情報源で確認できること、運営者の主張にすぎないこと、不明なことを知りたい方。
+- **Obscurify.aiは、米国のCryptoTalks LLCが運営するウェブとAndroid向けの匿名AIチャットで、メールも電話番号も求めません。** ゲストは無料で使えますが、クラウドへの入力はモデル提供元に届き、保存できる提供元もあります。
+- Obscurify.aiは安全ですか。無料で使えますか。
+- ゲストチャットは無料ですが制限があります。プライバシーポリシーによれば、読める形の入力と回答は保存されませんが、モデル提供元はテキストを受け取ります。いずれも独立した検証はされていません。
+- ゲストが使えるモデルはDeepSeek V4 Flashのみで、1時間に30メッセージまでです。
+- 機密性の高い内容には、ZDR（データ保持ゼロ）ラベルのモデルかローカルモードを選んでください。
+- Obscurify.aiは、身元を尋ねずにクラウドモデルの利用権を販売するホスト型AIチャットで、小型のオープンモデルを自分の端末で動かすブラウザモードも備えています。
+- ゲストとして使うか20文字のコードを作り、前払い残高を入れてモデルを選びます。モデルは入力内容を読む必要があるため、どの経路を選ぶかが重要です。
+- 対応範囲：サイトには、最先端モデルや検閲なしモデルを含む300以上のモデルが、1つのアカウントで使えると記載されています。
+- 運営者：プライバシーポリシーと利用規約に記載されている米国企業CryptoTalks LLCです。
+- プライバシーの限界：ウェブサーバーのログはIPアドレスとブラウザ情報を30日間保持します。プライベートセッションはこれらを除いて記録されます。
+- コード：ウェブクライアント、Androidアプリ、バウチャーライブラリは公開されていますが、稼働中のサーバーのコードは非公開です。
+- 対応環境：任意のブラウザ、TorのOnionサービス、Google Playのアプリ、GitHubのAPK（0.8.78、2026年12月16日更新）。
+- 本レビューは公式サイト、プライバシーポリシーと利用規約、GitHubの公開リポジトリ、Google Playの掲載情報を2026年12月18日に確認した内容に基づきます。実際の使用、通信解析、ベンチマークは行っていません。
+- **公式サイトによると、Obscurify.aiは利用者とモデル提供元の間に入り、各リクエストからIPアドレスなどの識別情報を取り除いて、自社の認証情報で転送します。** メールアドレス、電話番号、ユーザー名、パスワードは不要です。アカウントはランダムな20文字のコードで、サービス側はスクランブル化したコピーしか持たず復元できないため、利用者自身が保管する必要があります（以前のアカウントは16桁の番号です）。
+- ローカルモードは、WebAssemblyにコンパイルしたllama.cppを使い、小型のオープンGGUFモデルをブラウザ内のCPUで実行します。サイトのチュートリアルでは上限は約30億パラメータ、テキストのみで、Qwen 2.5 0.5Bで毎秒約4トークン、Llama 3.2 3Bで毎秒約1トークンとされています。これらは運営者の数値です。チュートリアルによると、チャット中にタブから外へ出るネットワークリクエストはありません。
+- **サイトによると、米国のCryptoTalks LLCが運営しており、2023年11月にCryptoTalksとして開始しました。** 開発元はPromptQuorumに、2025年7月にObscurify.aiへ改称し、2024年3月からMonericaに掲載されていると伝えています。この2つの日付と会社の登記はPromptQuorumでは確認していません。GitHubのリポジトリはより新しく、最初のものは2026年10月21日付です。なお「Obscurify」だけでは、無関係のSpotify統計アプリも存在します。
+- **ウェブ版はインストール不要で、サイトを開けばゲストとしてチャットできます。** Android向けにはGoogle Playのアプリと、GitHubのAPKがあり、Android 7以降に対応します。
+- [obscurify.ai](https://obscurify.ai)（ゲストチャット）
+- [Google Play](https://play.google.com/store/apps/details?id=ai.obscurify.play)（アプリ内決済なし）
+- [GitHub Releases](https://github.com/Obscurify-ai/obscurify-android/releases)（手動インストール）
+- [GitHubのObscurify-ai](https://github.com/Obscurify-ai)
+- [obscurify.ai](https://obscurify.ai)（Torにも対応）
+- [obscurify.ai/privacy](https://obscurify.ai/privacy)
+- 確認したバージョン：Android版0.8.78、2026年12月16日にGitHubで公開。Google Playでも同日の更新が表示されています。ウェブ版にはバージョン番号がありません。GitHubのAPKは自動更新されず、ブラウザからのインストールを許可する必要があります。Google Play版には検閲なしモデルがありません。
+- **ゲストチャットは無料で、有料利用は前払い残高からトークン単位、または月額プランで支払います。** 価格は米ドルです。
+- DeepSeek V4 Flash、1時間30メッセージ
+- Proは年額$390でも利用できます。料金ページと利用規約によると、プランは残高から毎月更新され、入金は返金されず、アカウントを利用している限り残高は失効しません。5年間サインインも支出もないアカウントは閉鎖され、残高が失われる場合があります。支払いはカード、Monero、Bitcoin、Lightning、USDT、USDC、ETHに対応します。
+- **中心となる製品はクラウドチャットです。** 以下の項目は公式サイト、変更履歴、GitHubのREADMEによるものです。
+- **チャット。** ストリーミング回答、ウェブ検索、折りたためる推論表示、添付ファイル。文書は端末上で読み取り、テキストとして送信します。
+- **チャット履歴。** ブラウザまたはスマートフォンに保存されます。サイトは端末間の暗号化同期も提供していますが、どのアカウントやプランが対象かはページによって異なります。
+- **プライベートセッション。** サインインしたウェブ版とAndroid版のチャットでは、会話ごとにブラインド署名バウチャー（RFC 9474）で支払います。サイトによると、これによりチャットをアカウントに結び付けられなくなります。APIリクエストは、オープンソースのプロキシを使わない限りアカウントに紐付きます。
+- **暗号化モード。** Intel TDXのハードウェアエンクレーブで動く18のオープンモデルでは、入力が端末上で暗号化され、サイトによるとObscurify.aiのサーバーは内容を読めません。画像には対応していません。
+- **API。** OpenAIとAnthropicの両形式に対応し、料金ページではすべてのプランで使えるとされています。サイトは画像生成も提供しています。
+- **Tor。** サイトはOnionサービスを提供しています。AndroidアプリのGitHub版にはTorが内蔵されていますが、Google Play版にはありません。
+- サイトに掲載されているモデル数、ベンチマーク、チュートリアルは運営者によるもので、本レビューでは検証していません。
+- **プライバシーポリシー（2026年12月11日更新）によると、読める形のチャットの入力と回答はサーバーに保存されません。** 会話は最大1時間メモリに保持された後、削除されます。同期されたコピーは、運営者が受け取ることはないとする鍵で暗号化されます。
+- **最大の限界はモデル提供元です。** Obscurify.aiは転送前にIPアドレスなどのメタデータを取り除きますが、提供元はテキストを受け取ります。ZDRラベルのないモデルでは、提供元の方針により保存や学習への利用が認められる場合があります。ラベル自体も、個別に交渉した契約ではなく、提供元の公開方針に基づくものです。ポリシーでは第三者の解析や広告のトラッカーはないとし、健康情報などの機密データを入力しないよう求めています。
+- **サインインして使うと記録が残ります。** ポリシーには、請求記録（ユーザーID、料金、トークン数、モデル名、日時）と30日間有効のログインCookieが記載されています。GoogleやMetaへの広告クリックの報告についても説明していますが、現在は停止しているとしています。
+- 稼働中のサーバーのコードは公開されておらず、PromptQuorumは通信の監査もしていません。保存や記録に関する記述は運営者の主張です。深刻な脅威を想定する場合は、ご自身で検証するか、手元のハードウェアでモデルを動かしてください。
+- Obscurify.aiのメディア担当チームは、本記事の2026年10月版を確認し、サービス名と沿革を訂正しました。その後、記事は書き直されており、この確認は新しい本文を対象としていません。
+- Obscurify.ai創業者のTony Davis氏は2026年10月に次のように述べました。これは同氏自身の言葉であり、PromptQuorumの独立した編集評価ではありません。保存と支払いに関する記述は運営者の主張で、PromptQuorumは検証していません。
+- 現在のプライバシーポリシーは、支払いに関する発言に条件を加えています。標準では入金はアカウントに記録され、支払いと結び付けられないのはブラインドバウチャーを選んだ場合のみです。新しいアカウントは20文字のコードを使います。
+- **AIサービスにメールアドレスや電話番号を渡したくない人。** 保管したコードだけで使えます。
+- **クラウドモデル、暗号化されたオープンモデル、小規模なローカル実行を1つのツールで使いたい人。**
+- **多数のモデルを1つのエンドポイントで使いたい開発者。**
+- **稼働中のサーバー。** クライアントとバウチャーライブラリは公開されていますが、obscurify.aiでリクエストを処理するコードは非公開です。
+- **実際のプライバシー保護。** 不保存、非連結、暗号化の主張は検証していません。送信のタイミング、ネットワークアドレス、入力内容から身元が特定される可能性は残ります。
+- **所在地。** プライバシーポリシーと利用規約はメリーランド州ボルチモアの住所を、AboutページはワシントンDCの住所を記載しています。
+- **モデル数。** 300以上という数字はサイトによるものです。
+- **実際の使い心地。** 速度、回答品質、ローカルモード、アプリは検証していません。
+- 身元を求めず、読める形のチャットは保存しないとしていますが、モデル提供元は入力を受け取り、サーバーのコードは非公開です。機密性の高い内容には、ZDRや暗号化対応のモデル、または自分の端末上のモデルを選んでください。
+- Obscurify.aiは無料ですか、制限がありますか。
+- 両方です。ゲストチャットは無料ですが、モデルは1つで1時間あたりの上限があります。ほかのモデルは前払い残高から支払います。
+- 残高を追加するときにブラインドバウチャーを選んでください。ポリシーはTorやVPNの利用と、バウチャーを時間を置いてから適用することも推奨しています。
+- 一部がオープンソースです。ウェブクライアントとAndroidアプリはGPL-3.0、unlinkable-inferenceライブラリはMITまたはApache 2.0ですが、obscurify.aiのサーバーのコードは公開されていません。
+- 使えるのはローカルモードのみで、Hugging Faceからモデルファイルをダウンロードした後です。その際Hugging FaceにはIPアドレスと選んだファイルが分かります。クラウドチャットには接続が必要です。
+- Obscurify.aiは、利用者が誰かを知らないことを前提にしたホスト型AIチャットです。運営者を明示し、クライアントのコードを公開していますが、稼働中のサーバーのコードは非公開で、ウェブサーバーのログはIPアドレスを30日間保持し、クラウドへの入力はモデル提供元が読みます。メールなしでクラウドモデルを使い、その信頼を受け入れられる人に向いています。検証できる構成が必要な場合は、[LibreChat](/ja/power-local-llm/librechat-review)や[Open WebUI](/ja/local-llms/open-webui-review)などのセルフホスト型と比
+- [Obscurify.ai公式サイト](https://obscurify.ai)と[Aboutページ](https://obscurify.ai/about) — 製品説明、運営者、開始時期。2026年12月18日確認。
+- [Obscurify.aiの料金](https://obscurify.ai/pricing) — ゲストの制限、プラン、請求。2026年12月18日確認。
+- [プライバシーポリシー](https://obscurify.ai/privacy)と[利用規約](https://obscurify.ai/terms) — データ、保存期間、提供元、支払い、利用資格。いずれも2026年12月11日更新。
+- [暗号化モードのページ](https://obscurify.ai/end-to-end-encrypted-ai-chat)と[ローカルモードのチュートリアル](https://obscurify.ai/tutorials/local_mode) — 両モードの仕組みと制限。2026年12月18日確認。
+- [GitHubのObscurify-ai](https://github.com/Obscurify-ai) — ソースコード、ライセンス、リリース、README。2026年12月18日確認。
+- [Google Playの掲載ページ](https://play.google.com/store/apps/details?id=ai.obscurify.play)と[Androidのページ](https://obscurify.ai/android) — アプリの提供状況と更新日。2026年12月18日確認。
+- A Obscurify.ai é um serviço de chat com IA em [obscurify.ai](https://obscurify.ai) que se apresenta como "sua VPN para IA": a conta é um código aleatório de 20 caracteres em vez de um e-mail, e o site lista mais de 300 modelos na nuvem. Um modo local roda pequenos modelos abertos dentro do navegador
+- A Obscurify.ai é segura? Análise do chat grátis para visitantes, planos pagos, app Android, modo local e o que a política de privacidade diz registrar.
+- Análise da Obscurify.ai: chat de IA anônimo na web e no Android. Quem opera, quanto custa, o que a política de privacidade diz registrar e o que continua sem verificação.
+- Pessoas que querem usar modelos de IA na nuvem sem e-mail nem telefone e precisam saber o que as fontes confirmam, o que é só afirmação da operadora e o que é desconhecido.
+- **A Obscurify.ai é um chat de IA anônimo para web e Android, operado pela empresa americana CryptoTalks LLC, que não pede e-mail nem telefone.** Visitantes conversam de graça, mas os prompts na nuvem chegam aos provedores de modelos, e alguns podem guardá-los.
+- A Obscurify.ai é segura e é grátis?
+- O chat de visitante é gratuito, mas limitado. Segundo a política de privacidade, prompts e respostas legíveis não são armazenados, porém o provedor do modelo recebe o texto. Nada disso foi testado de forma independente.
+- Visitantes têm um único modelo, o DeepSeek V4 Flash, e 30 mensagens por hora.
+- Para texto sensível, escolha um modelo com o rótulo ZDR (sem retenção de dados) ou o modo local.
+- Os termos excluem o Reino Unido e menores de 18 anos.
+- Segurança, privacidade e fluxo de dados
+- A Obscurify.ai é um chat de IA hospedado que vende acesso a modelos na nuvem sem perguntar quem você é, com um modo no navegador que roda pequenos modelos abertos no seu próprio aparelho.
+- Você conversa como visitante ou cria um código de 20 caracteres, coloca saldo pré-pago e escolhe um modelo. O modelo ainda precisa ler o seu prompt, então o caminho escolhido importa.
+- Alcance: o site lista mais de 300 modelos, incluindo modelos de ponta e sem censura, em uma só conta.
+- Operadora: CryptoTalks LLC, empresa americana citada na política de privacidade e nos termos.
+- Limite de privacidade: os logs do servidor web guardam IP e dados do navegador por 30 dias; sessões privadas são registradas sem eles.
+- Código: o cliente web, o app Android e a biblioteca de vouchers são públicos; o código do servidor em produção não.
+- Plataformas: qualquer navegador, um serviço onion no Tor, um app no Google Play e um APK no GitHub (0.8.78, atualizado em 16 de dezembro de 2026).
+- Esta análise se baseia no site oficial, na política de privacidade e nos termos, nos repositórios públicos do GitHub e na página do Google Play, conferidos em 18 de dezembro de 2026. Não houve uso prático, análise de tráfego nem benchmarks.
+- **Segundo o site, a Obscurify.ai fica entre você e os provedores de modelos, remove de cada requisição dados identificadores como o seu endereço IP e a encaminha com as próprias credenciais.** Você não precisa de e-mail, telefone, nome de usuário nem senha. A conta é um código aleatório de 20 caract
+- O modo local roda pequenos modelos GGUF abertos no navegador com o llama.cpp compilado para WebAssembly, na CPU. O tutorial do site coloca o teto em cerca de 3 bilhões de parâmetros, só texto, e informa cerca de 4 tokens por segundo com o Qwen 2.5 0.5B e cerca de 1 com o Llama 3.2 3B; são números da
+- **O site afirma ser operado pela CryptoTalks LLC nos Estados Unidos e ter sido lançado como CryptoTalks em novembro de 2023.** O criador informou ao PromptQuorum que o nome mudou para Obscurify.ai em julho de 2025 e que o serviço está listado no Monerica desde março de 2024; o PromptQuorum não verif
+- **A versão web não exige instalação: abra o site e converse como visitante.** Para Android há um app no Google Play e um APK no GitHub, a partir do Android 7.
+- [obscurify.ai](https://obscurify.ai) (chat de visitante)
+- [Google Play](https://play.google.com/store/apps/details?id=ai.obscurify.play) (sem pagamento no app)
+- [GitHub Releases](https://github.com/Obscurify-ai/obscurify-android/releases) (instalação manual)
+- [Obscurify-ai no GitHub](https://github.com/Obscurify-ai)
+- [obscurify.ai](https://obscurify.ai) (também no Tor)
+- [obscurify.ai/privacy](https://obscurify.ai/privacy)
+- Versão analisada: Android 0.8.78, publicada no GitHub em 16 de dezembro de 2026; o Google Play mostra uma atualização no mesmo dia. O app web não tem número de versão. O APK do GitHub não se atualiza sozinho e exige permitir a instalação pelo navegador. A versão do Google Play não tem modelos sem ce
+- **O chat de visitante é grátis; o uso pago funciona com saldo pré-pago, cobrado por token ou por plano mensal.** Os preços são em dólares americanos.
+- DeepSeek V4 Flash, 30 mensagens por hora
+- Cobrança por token, sem mensalidade
+- Modelos de ponta, US$ 29, até US$ 7/semana
+- Também sem censura, US$ 50, até US$ 12/semana
+- Agentes de código, US$ 390, até US$ 90/semana
+- US$ 720 de saldo, até US$ 170/semana
+- O Pro também custa US$ 390 por ano. Segundo a página de preços e os termos, os planos se renovam todo mês a partir do saldo, depósitos não são reembolsáveis e o saldo não expira enquanto a conta for usada; uma conta sem login e sem gasto por cinco anos pode ser encerrada e perder o saldo. Paga-se co
+- **O chat na nuvem é o produto principal.** Os itens abaixo vêm do site, do registro de mudanças e dos READMEs no GitHub.
+- **Chat.** Respostas em streaming, busca na web, raciocínio recolhível e anexos; documentos são lidos no seu aparelho e enviados como texto.
+- **Histórico.** Fica no navegador ou no celular. O site também oferece sincronização criptografada entre aparelhos, mas as próprias páginas divergem sobre quais contas ou planos a incluem.
+- **Sessões privadas.** No chat web e Android com login, cada conversa é paga com vouchers de assinatura cega (RFC 9474), o que, segundo o site, o impede de ligar os chats a uma conta. Requisições via API ficam ligadas à sua conta, a menos que você use o proxy de código aberto.
+- **Modo criptografado.** Para 18 modelos abertos executados em enclaves de hardware Intel TDX, os prompts são criptografados no seu aparelho para que o servidor da Obscurify.ai não consiga lê-los, segundo o site. Não há suporte a imagens.
+- **API.** Compatível com OpenAI e Anthropic; a página de preços diz que funciona em todos os planos. O site também oferece geração de imagens.
+- **Tor.** O site oferece um serviço onion. A versão do app Android no GitHub traz o Tor integrado; a do Google Play, não.
+- Contagens de modelos, benchmarks e tutoriais do site são da própria operadora; nada disso foi testado aqui.
+- Segurança, privacidade e fluxo de dados
+- **Segundo a política de privacidade (atualizada em 11 de dezembro de 2026), prompts e respostas legíveis não são salvos nos servidores.** As conversas ficam na memória por até 1 hora e depois são apagadas. As cópias sincronizadas são criptografadas com uma chave que a operadora diz nunca receber.
+- **O maior limite é o provedor do modelo.** A Obscurify.ai remove metadados como o seu endereço IP antes de encaminhar, mas o provedor recebe o texto mesmo assim. Em modelos sem o rótulo ZDR, a política dele pode permitir que guarde o conteúdo ou o use em treinamento, e o próprio rótulo se apoia nas 
+- **O uso com login deixa registros.** A política lista dados de cobrança (ID do usuário, custo, número de tokens, nome do modelo e horário) e um cookie de login que dura 30 dias. Ela também descreve o envio de cliques em anúncios ao Google ou à Meta, que diz estar desligado hoje.
+- Não de forma legível; até 1 hora na memória
+- IP, navegador, página e hora, por 30 dias
+- O provedor do modelo escolhido
+- O pagamento é rastreável?
+- Recarga sim; voucher cego, não ao pagamento
+- Adultos; não é oferecido no Reino Unido
+- O código do servidor em produção não é publicado e o PromptQuorum não auditou nenhum tráfego; o que se diz sobre armazenamento e registro são afirmações da operadora. Com um modelo de ameaça sério, verifique-as ou use um modelo no seu próprio hardware.
+- A equipe de relações com a mídia da Obscurify.ai revisou a versão de outubro de 2026 deste artigo e corrigiu o nome do serviço e o histórico. O artigo foi reescrito desde então, e essa revisão não cobre o novo texto.
+- Tony Davis, fundador da Obscurify.ai, compartilhou o seguinte em outubro de 2026. São as palavras dele, não uma avaliação editorial independente do PromptQuorum; as afirmações sobre armazenamento e pagamentos são da operadora e o PromptQuorum não as verificou:
+- A política de privacidade atual limita a afirmação sobre pagamentos: por padrão, uma recarga é registrada na sua conta, e somente a opção de voucher cego não pode ser rastreada até o pagamento. Contas novas usam um código de 20 caracteres.
+- **Pessoas que não querem informar e-mail ou telefone a um serviço de IA.** Um código bem guardado basta.
+- **Quem quer modelos na nuvem, modelos abertos criptografados e uma pequena opção local em uma só ferramenta.**
+- **Desenvolvedores que querem um único endpoint para muitos modelos.**
+- **O servidor em produção.** Os clientes e a biblioteca de vouchers são públicos; o código que trata as requisições em obscurify.ai não é.
+- **A privacidade na prática.** As afirmações de não armazenamento, não vinculação e criptografia não foram testadas; horários, seu endereço de rede e o que você digita ainda podem identificá-lo.
+- **O endereço.** A política de privacidade e os termos informam um endereço em Baltimore, Maryland, e a página About, um em Washington, DC.
+- **A quantidade de modelos.** O número de mais de 300 vem do site.
+- **A qualidade no uso.** Velocidade, qualidade das respostas, modo local e os apps não foram testados.
+- Freemium / licença LobeHub
+- Grátis / Open WebUI License
+- Ela não pede identidade e diz não guardar chats legíveis, mas o provedor do modelo recebe o seu prompt e o código do servidor não é público. Para texto sensível, escolha um modelo ZDR ou criptografado, ou um no seu próprio aparelho.
+- A Obscurify.ai é grátis ou limitada?
+- As duas coisas: o chat de visitante é grátis, mas limitado a um modelo e a uma cota de mensagens por hora; os demais modelos são pagos com saldo pré-pago.
+- Como pago sem ligar o pagamento à minha conta?
+- Escolha a opção de voucher cego ao adicionar saldo. A política também recomenda Tor ou uma VPN e deixar o voucher esperar antes de resgatá-lo.
+- A Obscurify.ai é de código aberto?
+- Em parte. O cliente web e o app Android são GPL-3.0 e a biblioteca unlinkable-inference é MIT ou Apache 2.0, mas o código do servidor de obscurify.ai não é publicado.
+- A Obscurify.ai funciona offline?
+- Só o modo local, depois de baixar o arquivo do modelo do Hugging Face, que vê o seu IP e o arquivo escolhido. O chat na nuvem precisa de conexão.
+- A Obscurify.ai é um chat de IA hospedado criado para não saber quem você é. Ela nomeia a operadora e publica o código dos clientes, mas o código do servidor em produção não é publicado, os logs web guardam os IPs por 30 dias e o provedor do modelo continua lendo os prompts na nuvem. Serve para quem 
+- [Site da Obscurify.ai](https://obscurify.ai) e [página About](https://obscurify.ai/about) — descrição do produto, operadora e data de lançamento, conferidos em 18 de dezembro de 2026.
+- [Preços da Obscurify.ai](https://obscurify.ai/pricing) — limites de visitante, planos e cobrança, conferidos em 18 de dezembro de 2026.
+- [Política de privacidade](https://obscurify.ai/privacy) e [termos de serviço](https://obscurify.ai/terms) — dados, retenção, provedores, pagamentos e elegibilidade; ambos atualizados em 11 de dezembro de 2026.
+- [Página do modo criptografado](https://obscurify.ai/end-to-end-encrypted-ai-chat) e [tutorial do modo local](https://obscurify.ai/tutorials/local_mode) — funcionamento e limites dos dois modos, conferidos em 18 de dezembro de 2026.
+- [Obscurify-ai no GitHub](https://github.com/Obscurify-ai) — código-fonte, licenças, versões e READMEs, conferidos em 18 de dezembro de 2026.
+- [Página no Google Play](https://play.google.com/store/apps/details?id=ai.obscurify.play) e [página do Android](https://obscurify.ai/android) — disponibilidade do app e data de atualização, conferidas em 18 de dezembro de 2026.
+- مراجعة Obscurify.ai: دردشة مجهولة مع وضع محلي
+- ‏Obscurify.ai خدمة دردشة بالذكاء الاصطناعي على [obscurify.ai](https://obscurify.ai) تصف نفسها بأنها «شبكة VPN للذكاء الاصطناعي»: الحساب رمز عشوائي من 20 خانة بدلًا من البريد الإلكتروني، ويذكر الموقع أكثر من 300 نموذج سحابي. ويشغّل الوضع المحلي نماذج مفتوحة صغيرة داخل المتصفح. تعكس هذه المراجعة الموق
+- هل Obscurify.ai آمن؟ مراجعة للدردشة المجانية للضيوف والخطط المدفوعة وتطبيق Android والوضع المحلي وما تقول سياسة الخصوصية إنه يُسجَّل.
+- مراجعة Obscurify.ai: دردشة ذكاء اصطناعي مجهولة على الويب وAndroid. من يشغّلها، وكم تكلف، وما تقول سياسة الخصوصية إنه يُسجَّل، وما لم يُتحقق منه.
+- من يريد استخدام نماذج الذكاء الاصطناعي السحابية دون بريد إلكتروني أو رقم هاتف، ويحتاج إلى معرفة ما تؤكده المصادر وما هو مجرد ادعاء من المشغّل وما هو مجهول.
+- **‏Obscurify.ai دردشة ذكاء اصطناعي مجهولة الهوية على الويب وAndroid، تديرها الشركة الأمريكية CryptoTalks LLC، ولا تطلب بريدًا ولا رقم هاتف.** يدردش الضيوف مجانًا، لكن المطالبات السحابية تصل إلى مزوّدي النماذج، وقد يحتفظ بعضهم بها.
+- هل Obscurify.ai آمن للاستخدام، وهل هو مجاني؟
+- دردشة الضيف مجانية لكنها محدودة. وفق سياسة الخصوصية لا تُخزَّن المطالبات والردود المقروءة، لكن مزوّد النموذج يستلم النص. ولم يُختبر أيٌّ من ذلك بصورة مستقلة.
+- يحصل الضيف على نموذج واحد هو DeepSeek V4 Flash و30 رسالة في الساعة.
+- للنصوص الحساسة اختر نموذجًا يحمل علامة ZDR (عدم الاحتفاظ بالبيانات) أو استخدم الوضع المحلي.
+- تستثني الشروط المملكة المتحدة ومن هم دون 18 عامًا.
+- الأمان والخصوصية ومسار البيانات
+- ‏Obscurify.ai دردشة ذكاء اصطناعي مستضافة تبيع الوصول إلى النماذج السحابية دون أن تسأل من أنت، مع وضع في المتصفح يشغّل نماذج مفتوحة صغيرة على جهازك.
+- تدردش بصفة ضيف أو تنشئ رمزًا من 20 خانة، وتضيف رصيدًا مدفوعًا مسبقًا وتختار نموذجًا. ولا بد أن يقرأ النموذج مطالبتك، لذلك يهم المسار الذي تختاره.
+- النطاق: يذكر الموقع أكثر من 300 نموذج، منها نماذج متقدمة وغير مقيّدة، خلف حساب واحد.
+- المشغّل: CryptoTalks LLC، شركة أمريكية مذكورة في سياسة الخصوصية وشروط الخدمة.
+- حدود الخصوصية: تحتفظ سجلات خادم الويب بعنوان IP وبيانات المتصفح 30 يومًا؛ وتُسجَّل الجلسات الخاصة دونها.
+- الشيفرة: عميل الويب وتطبيق Android ومكتبة القسائم منشورة؛ أما شيفرة الخادم العامل فغير منشورة.
+- المنصات: أي متصفح، وخدمة onion عبر Tor، وتطبيق على Google Play، وملف APK على GitHub (الإصدار 0.8.78، حُدّث في 16 ديسمبر 2026).
+- تستند هذه المراجعة إلى الموقع الرسمي وسياسة الخصوصية وشروط الخدمة ومستودعات GitHub العامة وصفحة Google Play، وقد جرى التحقق منها في 18 ديسمبر 2026. ولم تشمل استخدامًا عمليًا أو تحليلًا لحركة البيانات أو اختبارات أداء.
+- **وفق موقعها، تقف Obscurify.ai بينك وبين مزوّدي النماذج، وتزيل من كل طلب البيانات المعرِّفة مثل عنوان IP ثم تمرره ببيانات اعتمادها الخاصة.** لا تحتاج إلى بريد إلكتروني أو رقم هاتف أو اسم مستخدم أو كلمة مرور. الحساب رمز عشوائي من 20 خانة يجب أن تحفظه، لأن الخدمة لا تحتفظ إلا بنسخة مجزّأة (hash) ولا ت
+- يشغّل الوضع المحلي نماذج GGUF مفتوحة صغيرة في المتصفح عبر llama.cpp المترجَم إلى WebAssembly، على المعالج المركزي. ويحدد درس الموقع السقف بنحو 3 مليارات معامل، للنص فقط، ويذكر نحو 4 رموز في الثانية مع Qwen 2.5 0.5B ونحو رمز واحد مع Llama 3.2 3B؛ وهذه أرقام المشغّل. وبحسب الدرس، لا يغادر أي طلب شبكي 
+- **يقول الموقع إن الخدمة تديرها CryptoTalks LLC في الولايات المتحدة وإنها أُطلقت باسم CryptoTalks في نوفمبر 2023.** وأبلغ المطوّر PromptQuorum أنها أُعيدت تسميتها إلى Obscurify.ai في يوليو 2025 وأنها مدرجة على Monerica منذ مارس 2024؛ ولم تتحقق PromptQuorum من هذين التاريخين ولا من الشركة في سجل رسمي.
+- **لا تحتاج نسخة الويب إلى تثبيت: افتح الموقع وادردش بصفة ضيف.** ولنظام Android تطبيق على Google Play وملف APK على GitHub، بدءًا من Android 7.
+- [obscurify.ai](https://obscurify.ai) (دردشة الضيف)
+- [Google Play](https://play.google.com/store/apps/details?id=ai.obscurify.play) (دون دفع داخل التطبيق)
+- [GitHub Releases](https://github.com/Obscurify-ai/obscurify-android/releases) (تثبيت يدوي)
+- [Obscurify-ai على GitHub](https://github.com/Obscurify-ai)
+- [obscurify.ai](https://obscurify.ai) (متاح عبر Tor أيضًا)
+- [obscurify.ai/privacy](https://obscurify.ai/privacy)
+- الإصدار المراجَع: Android 0.8.78، نُشر على GitHub في 16 ديسمبر 2026؛ وتُظهر Google Play تحديثًا في اليوم نفسه. لا يحمل تطبيق الويب رقم إصدار. لا يحدّث ملف APK من GitHub نفسه ويتطلب السماح بالتثبيت من المتصفح. ولا تتضمن نسخة Google Play نماذج غير مقيّدة.
+- **دردشة الضيف مجانية؛ والاستخدام المدفوع يعمل برصيد مسبق، يُحاسَب لكل رمز أو عبر خطة شهرية.** الأسعار بالدولار الأمريكي.
+- DeepSeek V4 Flash، 30 رسالة في الساعة
+- محاسبة لكل رمز، دون رسوم شهرية
+- نماذج متقدمة، رصيد 29$، حتى 7$ أسبوعيًا
+- وغير المقيّدة، رصيد 50$، حتى 12$ أسبوعيًا
+- وكلاء البرمجة، 390$، حتى 90$ أسبوعيًا
+- رصيد 720$، حتى 170$ أسبوعيًا
+- تتوفر Pro أيضًا بسعر 390$ سنويًا. وفق صفحة الأسعار وشروط الخدمة، تتجدد الخطط شهريًا من رصيدك، ولا تُسترد الإيداعات، ولا ينتهي الرصيد ما دام الحساب مستخدمًا؛ وقد يُغلق حساب لم يُسجَّل الدخول إليه ولم يُنفق منه طوال خمس سنوات ويسقط رصيده. يمكن الدفع بالبطاقة أو Monero أو Bitcoin أو Lightning أو USDT أ
+- **الدردشة السحابية هي المنتج الرئيسي.** العناصر التالية مأخوذة من الموقع وسجل التغييرات وملفات README على GitHub.
+- **الدردشة.** ردود متدفقة، وبحث في الويب، وعرض قابل للطي للتفكير، ومرفقات؛ وتُقرأ المستندات على جهازك وتُرسل كنص.
+- **سجل المحادثات.** يُحفظ في متصفحك أو هاتفك. ويقدم الموقع أيضًا مزامنة مشفرة بين الأجهزة، لكن صفحاته تختلف في تحديد الحسابات أو الخطط التي تشملها.
+- **الجلسات الخاصة.** في دردشة الويب وAndroid بعد تسجيل الدخول، تُدفع كل محادثة بقسائم موقّعة توقيعًا أعمى (RFC 9474)، ويقول الموقع إن ذلك يمنعه من ربط المحادثات بحساب. أما طلبات API فترتبط بحسابك ما لم تشغّل الوكيل مفتوح المصدر.
+- **الوضع المشفر.** في 18 نموذجًا مفتوحًا تعمل داخل جيوب عتادية من Intel TDX، تُشفَّر المطالبات على جهازك بحيث لا يستطيع خادم Obscurify.ai قراءتها بحسب الموقع. ولا يدعم الصور.
+- **API.** متوافقة مع OpenAI وAnthropic؛ وتذكر صفحة الأسعار أنها تعمل في كل الخطط. ويقدم الموقع أيضًا توليد الصور.
+- **Tor.** يقدم الموقع خدمة onion. وتتضمن نسخة GitHub من تطبيق Android شبكة Tor مدمجة، أما نسخة Google Play فلا.
+- أعداد النماذج واختبارات الأداء والدروس في الموقع من إعداد المشغّل؛ ولم يُختبر أي منها هنا.
+- الأمان والخصوصية ومسار البيانات
+- **وفق سياسة الخصوصية (المحدَّثة في 11 ديسمبر 2026)، لا تُحفظ مطالبات الدردشة وردودها المقروءة على خوادمها.** تبقى المحادثات في الذاكرة حتى ساعة واحدة ثم تُحذف. وتُشفَّر النسخ المتزامنة بمفتاح يقول المشغّل إنه لا يتلقاه أبدًا.
+- **أكبر قيد هو مزوّد النموذج.** تزيل Obscurify.ai البيانات الوصفية مثل عنوان IP قبل التمرير، لكن المزوّد يستلم النص مع ذلك. وفي النماذج التي لا تحمل علامة ZDR قد تسمح سياسته بالاحتفاظ بما يستلمه أو التدرب عليه، كما تستند العلامة نفسها إلى سياسات المزوّدين المنشورة لا إلى اتفاقيات متفاوض عليها على حدة
+- **الاستخدام بعد تسجيل الدخول يترك سجلات.** تذكر السياسة سجلات الفوترة (معرّف المستخدم والتكلفة وعدد الرموز واسم النموذج والوقت) وملف تعريف ارتباط لتسجيل الدخول مدته 30 يومًا. وتصف كذلك إبلاغ Google أو Meta بنقرات الإعلانات، وتقول إنه متوقف حاليًا.
+- ليس بشكل مقروء؛ حتى ساعة في الذاكرة
+- IP والمتصفح والصفحة والوقت لمدة 30 يومًا
+- مزوّد النموذج خلف المسار المختار
+- الشحن العادي نعم؛ القسيمة العمياء لا
+- البالغون؛ غير متاح في المملكة المتحدة
+- شيفرة الخادم العامل غير منشورة ولم تدقق PromptQuorum أي حركة بيانات، لذا فإن ما يُقال عن التخزين والتسجيل هو ادعاءات المشغّل. إن كان نموذج التهديد لديك جديًا فتحقق منها أو استخدم نموذجًا على عتادك الخاص.
+- راجع فريق العلاقات الإعلامية في Obscurify.ai نسخة أكتوبر 2026 من هذا المقال وصحّح اسم الخدمة وتاريخها. وقد أُعيدت كتابة المقال منذ ذلك الحين، ولا تشمل تلك المراجعة النص الجديد.
+- شارك Tony Davis، مؤسس Obscurify.ai، ما يلي في أكتوبر 2026. وهو معروض بكلماته هو، لا بوصفه تقييمًا تحريريًا مستقلًا من PromptQuorum؛ وما ورد عن التخزين والمدفوعات ادعاءات المشغّل التي لم تتحقق منها PromptQuorum:
+- تضيف سياسة الخصوصية الحالية قيدًا على ما قيل عن الدفع: يُسجَّل الشحن افتراضيًا على حسابك، ولا يتعذر تتبع الدفعة إلا عند اختيار القسيمة العمياء. وتستخدم الحسابات الجديدة رمزًا من 20 خانة.
+- **من لا يريد تقديم بريد إلكتروني أو رقم هاتف لخدمة ذكاء اصطناعي.** يكفي رمز محفوظ.
+- **من يريد نماذج سحابية ونماذج مفتوحة مشفرة وخيارًا محليًا صغيرًا في أداة واحدة.**
+- **المطورون الذين يريدون نقطة وصول واحدة لنماذج كثيرة.**
+- **الخادم العامل.** العملاء ومكتبة القسائم منشورة؛ أما الشيفرة التي تعالج الطلبات على obscurify.ai فغير منشورة.
+- **الخصوصية عمليًا.** لم تُختبر ادعاءات عدم التخزين وعدم الربط والتشفير؛ وقد تظل التوقيتات وعنوان شبكتك وما تكتبه تكشف هويتك.
+- **العنوان.** تذكر سياسة الخصوصية والشروط عنوانًا في بالتيمور بولاية ماريلاند، بينما تذكر صفحة About عنوانًا في واشنطن العاصمة.
+- **عدد النماذج.** رقم «أكثر من 300» مصدره الموقع.
+- **الجودة عمليًا.** لم تُختبر السرعة ولا جودة الإجابات ولا الوضع المحلي ولا التطبيقات.
+- مجانًا / Open WebUI License
+- هل استخدام Obscurify.ai آمن؟
+- لا يطلب هوية ويقول إنه لا يخزن محادثات مقروءة، لكن مزوّد النموذج يستلم مطالبتك وشيفرة الخادم غير منشورة. للنصوص الحساسة اختر نموذج ZDR أو نموذجًا مشفرًا، أو نموذجًا على جهازك.
+- هل Obscurify.ai مجاني أم محدود؟
+- الأمران معًا: دردشة الضيف مجانية لكنها تقتصر على نموذج واحد وعدد رسائل في الساعة؛ أما النماذج الأخرى فتُدفع من رصيد مسبق.
+- اختر القسيمة العمياء عند إضافة الرصيد. وتوصي السياسة أيضًا باستخدام Tor أو VPN وترك القسيمة تنتظر قبل استرداد قيمتها.
+- جزئيًا. عميل الويب وتطبيق Android برخصة GPL-3.0 ومكتبة unlinkable-inference برخصة MIT أو Apache 2.0، لكن شيفرة خادم obscurify.ai غير منشورة.
+- هل يعمل Obscurify.ai دون اتصال؟
+- الوضع المحلي فقط، بعد تنزيل ملف النموذج من Hugging Face الذي يرى عنوان IP والملف الذي اخترته. أما الدردشة السحابية فتحتاج إلى اتصال.
+- ‏Obscurify.ai دردشة ذكاء اصطناعي مستضافة صُممت على ألا تعرف من أنت. تسمّي مشغّلها وتنشر شيفرة عملائها، لكن شيفرة الخادم العامل غير منشورة، وتحتفظ سجلات الويب بعناوين IP لمدة 30 يومًا، ويظل مزوّد النموذج يقرأ المطالبات السحابية. تناسب من يريد نماذج سحابية دون بريد إلكتروني ويقبل هذه الثقة؛ ومن يحتاج 
+- [موقع Obscurify.ai](https://obscurify.ai) و[صفحة About](https://obscurify.ai/about) — وصف المنتج والمشغّل وتاريخ الإطلاق، تم التحقق في 18 ديسمبر 2026.
+- [أسعار Obscurify.ai](https://obscurify.ai/pricing) — حدود الضيف والخطط والفوترة، تم التحقق في 18 ديسمبر 2026.
+- [سياسة الخصوصية](https://obscurify.ai/privacy) و[شروط الخدمة](https://obscurify.ai/terms) — البيانات ومدة الاحتفاظ والمزوّدون والمدفوعات والأهلية؛ كلتاهما محدَّثة في 11 ديسمبر 2026.
+- [صفحة الوضع المشفر](https://obscurify.ai/end-to-end-encrypted-ai-chat) و[درس الوضع المحلي](https://obscurify.ai/tutorials/local_mode) — آلية الوضعين وحدودهما، تم التحقق في 18 ديسمبر 2026.
+- [Obscurify-ai على GitHub](https://github.com/Obscurify-ai) — الشيفرة المصدرية والتراخيص والإصدارات وملفات README، تم التحقق في 18 ديسمبر 2026.
+- [صفحة Google Play](https://play.google.com/store/apps/details?id=ai.obscurify.play) و[صفحة Android](https://obscurify.ai/android) — توفر التطبيق وتاريخ التحديث، تم التحقق في 18 ديسمبر 2026.
+- Obscurify.ai 评测：匿名 AI 聊天安全吗
+- Obscurify.ai 是一项位于 [obscurify.ai](https://obscurify.ai) 的 AI 聊天服务，自称“你的 AI VPN”：账户是一串随机的 20 位代码，而不是邮箱地址，网站列出 300 多个云端模型。本地模式可在浏览器中运行小型开源模型。本评测反映的是网站、法律文件、GitHub 公开代码和 Google Play 页面的内容，核对日期为 2026年12月18日；PromptQuorum 未对该服务进行实际测试。
+- Obscurify.ai 安全吗？本评测介绍其免费访客聊天、付费套餐、安卓应用、浏览器本地模式，以及隐私政策称会记录哪些内容，并指出哪些说法尚未经过核实。
+- Obscurify.ai 评测：网页和安卓上的匿名 AI 聊天。运营方是谁、价格多少、隐私政策称记录什么，以及哪些内容未经核实。
+- 希望不提供邮箱或手机号即可使用云端 AI 模型，并需要分清哪些有来源佐证、哪些只是运营方说法、哪些未知的人。
+- **Obscurify.ai 是面向网页和安卓的匿名 AI 聊天服务，由美国公司 CryptoTalks LLC 运营，不要求邮箱或手机号。** 访客可免费聊天，但发往云端的提示词仍会到达模型提供商，其中一些可能会保存。
+- 访客聊天免费但有限制。根据隐私政策，可读的提示词和回复不会被存储，但模型提供商会收到文本。以上两点均未经独立测试。
+- 访客只能使用 DeepSeek V4 Flash 一个模型，每小时 30 条消息。
+- 处理敏感内容时，请选择带 ZDR（零数据保留）标签的模型或使用本地模式。
+- Obscurify.ai 是一项托管式 AI 聊天服务，出售云端模型的使用权而不过问你的身份，并提供在自己设备上运行小型开源模型的浏览器模式。
+- 你可以以访客身份聊天，或创建一串 20 位代码，充值预付余额并选择模型。模型仍需读取你的提示词，所以选哪条通道很重要。
+- 覆盖范围：网站称一个账户可使用 300 多个模型，包括前沿模型和无审查模型。
+- 运营方：隐私政策和服务条款中载明的美国公司 CryptoTalks LLC。
+- 隐私局限：网页服务器日志保留 IP 地址和浏览器信息 30 天；私密会话记录时不含这些信息。
+- 代码：网页客户端、安卓应用和代金券库已公开；线上服务器运行的代码未公开。
+- 平台：任意浏览器、Tor 洋葱服务、Google Play 应用以及 GitHub 上的 APK（0.8.78，2026年12月16日更新）。
+- 本评测基于官方网站、隐私政策与服务条款、GitHub 公开仓库和 Google Play 页面，核对日期为 2026年12月18日。未进行实际使用、流量分析或基准测试。
+- **据其网站介绍，Obscurify.ai 位于你与模型提供商之间，从每个请求中去除 IP 地址等识别信息，再以自身凭证转发。** 无需邮箱、手机号、用户名或密码。账户是一串随机的 20 位代码，服务只保存其打乱后的副本且无法找回，因此你必须自行保存（早期账户使用 16 位数字）。
+- 本地模式通过编译为 WebAssembly 的 llama.cpp，在浏览器中用 CPU 运行小型开源 GGUF 模型。网站教程称上限约为 30 亿参数，仅支持文本，并给出 Qwen 2.5 0.5B 约每秒 4 个 token、Llama 3.2 3B 约每秒 1 个 token 的数据；这些是运营方的数字。教程称，聊天期间没有任何网络请求离开该标签页。
+- **网站称其由美国的 CryptoTalks LLC 运营，并于 2023 年 11 月以 CryptoTalks 之名上线。** 开发方告诉 PromptQuorum，该服务于 2025 年 7 月更名为 Obscurify.ai，并自 2024 年 3 月起列于 Monerica；PromptQuorum 未核实这两个日期，也未在登记机关查验该公司。GitHub 仓库更新近：最早的创建于 2026年10月21日。单独的“Obscurify”还指一款与之无关的 Spotify 统计应用。
+- **网页版无需安装：打开网站即可以访客身份聊天。** 安卓端有 Google Play 应用和 GitHub 上的 APK，支持 Android 7 及以上。
+- [obscurify.ai](https://obscurify.ai)（访客聊天）
+- [Google Play](https://play.google.com/store/apps/details?id=ai.obscurify.play)（无应用内支付）
+- [GitHub Releases](https://github.com/Obscurify-ai/obscurify-android/releases)（手动安装）
+- [GitHub 上的 Obscurify-ai](https://github.com/Obscurify-ai)
+- [obscurify.ai](https://obscurify.ai)（也可经 Tor 访问）
+- [obscurify.ai/privacy](https://obscurify.ai/privacy)
+- 评测版本：安卓 0.8.78，2026年12月16日发布于 GitHub；Google Play 显示同日更新。网页版没有版本号。GitHub 上的 APK 不会自动更新，且需要允许从浏览器安装应用。Google Play 版不提供无审查模型。
+- **访客聊天免费；付费使用从预付余额中扣款，按 token 计费或订阅月度套餐。** 价格以美元计。
+- DeepSeek V4 Flash，每小时 30 条消息
+- Pro 也可按每年 $390 订阅。根据价格页面和服务条款，套餐每月从余额续订，充值不予退款，账户在使用期间余额不过期；连续五年未登录且无消费的账户可能被关闭，余额作废。支持银行卡、Monero、Bitcoin、Lightning、USDT、USDC 或 ETH 支付。
+- **云端聊天是主要产品。** 以下内容来自网站、更新日志和 GitHub 的 README。
+- **聊天。** 流式回答、网页搜索、可折叠的推理过程和附件；文档在你的设备上读取后以文本形式发送。
+- **聊天记录。** 保存在浏览器或手机中。网站还提供跨设备加密同步，但其各页面对哪些账户或套餐可用说法不一。
+- **私密会话。** 在登录状态下的网页版和安卓版聊天中，每段对话用盲签名代金券（RFC 9474）支付，网站称这使其无法把聊天与账户关联。除非使用开源代理，API 请求会与你的账户绑定。
+- **加密模式。** 对运行在 Intel TDX 硬件安全区中的 18 个开源模型，提示词在你的设备上加密，网站称 Obscurify.ai 的服务器无法读取。不支持图片。
+- **API。** 兼容 OpenAI 和 Anthropic；价格页面称所有套餐均可使用。网站还提供图像生成功能。
+- **Tor。** 网站提供洋葱服务。安卓应用的 GitHub 版内置 Tor，Google Play 版没有。
+- 网站上的模型数量、基准测试和教程均出自运营方，本评测未做任何测试。
+- **根据隐私政策（2026年12月11日更新），可读的聊天提示词和回复不会保存在其服务器上。** 对话在内存中最多保留 1 小时后删除。同步副本使用运营方声称从不接收的密钥加密。
+- **最大的局限在于模型提供商。** Obscurify.ai 在转发前去除 IP 地址等元数据，但提供商仍会收到文本。对于没有 ZDR 标签的模型，其政策可能允许保存或用于训练；而该标签本身依据的是提供商公开的政策，并非另行谈判的协议。隐私政策称没有第三方分析或广告跟踪器，并要求不要在提示词中输入健康等敏感数据。
+- **登录使用会留下记录。** 隐私政策列出计费记录（用户 ID、费用、token 数量、模型名称和时间）以及有效期 30 天的登录 Cookie。政策还说明了向 Google 或 Meta 上报广告点击的做法，并称目前处于关闭状态。
+- 线上服务器运行的代码未公开，PromptQuorum 也未审查任何流量，因此有关存储和日志的说法均为运营方声明。如果你的威胁模型较严格，请自行核实，或在自己的硬件上运行模型。
+- Obscurify.ai 的媒体关系团队审阅过本文 2026 年 10 月的版本，并更正了服务名称及其历史。此后本文已经重写，该次审阅不涵盖新内容。
+- Obscurify.ai 创始人 Tony Davis 于 2026 年 10 月分享了以下内容。这是他本人的话，并非 PromptQuorum 的独立编辑评价；其中关于存储和支付的说法是运营方声明，PromptQuorum 未予核实：
+- 现行隐私政策对支付说法增加了限定：默认情况下，充值会记录在你的账户上，只有选择盲代金券才无法追溯到具体付款。新账户使用 20 位代码。
+- **不愿向 AI 服务提供邮箱或手机号的人。** 保存好代码即可。
+- **希望在一个工具中使用云端模型、加密开源模型和小型本地选项的用户。**
+- **线上服务器。** 客户端和代金券库是公开的，obscurify.ai 处理请求的代码没有公开。
+- **实际隐私效果。** 不存储、不可关联和加密的说法未经测试；时间特征、网络地址和你输入的内容仍可能暴露身份。
+- **地址。** 隐私政策和服务条款给出马里兰州巴尔的摩的地址，About 页面给出的是华盛顿特区的地址。
+- **模型数量。** “300 多个”这一数字来自网站。
+- **实际使用质量。** 速度、回答质量、本地模式和应用均未测试。
+- 它不要求身份信息，并称不保存可读的聊天内容，但模型提供商会收到你的提示词，服务器代码也未公开。处理敏感内容时，请选择 ZDR 或加密模型，或在自己设备上运行的模型。
+- 两者兼有：访客聊天免费，但只限一个模型且有每小时消息上限；其他模型从预付余额中扣费。
+- 充值时选择盲代金券选项。隐私政策还建议使用 Tor 或 VPN，并让代金券等待一段时间后再兑换。
+- 部分开源。网页客户端和安卓应用采用 GPL-3.0，unlinkable-inference 库采用 MIT 或 Apache 2.0，但 obscurify.ai 服务器代码未公开。
+- 只有本地模式可以，前提是已从 Hugging Face 下载模型文件，而 Hugging Face 会看到你的 IP 地址和所选文件。云端聊天需要联网。
+- Obscurify.ai 是一项以“不知道你是谁”为设计核心的托管式 AI 聊天服务。它公开了运营方和客户端代码，但线上服务器代码未公开，网页服务器日志保留 IP 地址 30 天，云端提示词仍由模型提供商读取。它适合想不用邮箱使用云端模型并接受这种信任前提的读者；需要可验证方案的人，应比较 [LibreChat](/zh/power-local-llm/librechat-review) 或 [Open WebUI](/zh/local-llms/open-webui-review) 等自托管选项。
+- [Obscurify.ai 官网](https://obscurify.ai) 和 [About 页面](https://obscurify.ai/about) — 产品介绍、运营方和上线时间，2026年12月18日核对。
+- [Obscurify.ai 价格页面](https://obscurify.ai/pricing) — 访客限制、套餐和计费，2026年12月18日核对。
+- [隐私政策](https://obscurify.ai/privacy) 和 [服务条款](https://obscurify.ai/terms) — 数据、保留期限、提供商、支付和使用资格；均于 2026年12月11日更新。
+- [加密模式页面](https://obscurify.ai/end-to-end-encrypted-ai-chat) 和 [本地模式教程](https://obscurify.ai/tutorials/local_mode) — 两种模式的原理与限制，2026年12月18日核对。
+- [GitHub 上的 Obscurify-ai](https://github.com/Obscurify-ai) — 源代码、许可证、版本和 README，2026年12月18日核对。
+- [Google Play 页面](https://play.google.com/store/apps/details?id=ai.obscurify.play) 和 [安卓页面](https://obscurify.ai/android) — 应用上架情况和更新日期，2026年12月18日核对。
+- Obscurify.ai는 [obscurify.ai](https://obscurify.ai)에서 제공하는 AI 채팅 서비스로, 스스로를 "AI를 위한 VPN"이라고 소개합니다. 계정은 이메일 주소 대신 무작위 20자리 코드이며, 사이트에는 300개가 넘는 클라우드 모델이 올라 있습니다. 로컬 모드는 작은 오픈 모델을 브라우저 안에서 실행합니다. 이 리뷰는 웹사이트, 법적 고지, GitHub 공개 코드, Google Play 등록 정보를 2026년 12월 18일에 확인한 내용이며, PromptQuorum은 서비스를 직접 테스트하지 않았
+- Obscurify.ai는 안전할까요? 무료 게스트 채팅, 유료 요금제, Android 앱, 브라우저 로컬 모드, 개인정보 처리방침이 기록한다는 내용을 정리합니다.
+- Obscurify.ai 리뷰: 웹과 Android의 익명 AI 채팅. 운영사, 요금, 처리방침이 기록한다는 내용, 확인되지 않은 점을 정리했습니다.
+- 이메일이나 전화번호 없이 클라우드 AI 모델을 쓰고 싶고, 출처로 확인되는 것, 운영사의 주장일 뿐인 것, 알 수 없는 것을 구분해야 하는 분.
+- **Obscurify.ai는 미국 회사 CryptoTalks LLC가 운영하는 웹·Android용 익명 AI 채팅으로, 이메일이나 전화번호를 요구하지 않습니다.** 게스트는 무료로 쓸 수 있지만 클라우드 프롬프트는 모델 제공업체에 전달되며, 일부 업체는 이를 보관할 수 있습니다.
+- Obscurify.ai는 안전한가요, 그리고 무료인가요?
+- 게스트 채팅은 무료이지만 제한이 있습니다. 개인정보 처리방침에 따르면 읽을 수 있는 형태의 프롬프트와 답변은 저장되지 않지만, 모델 제공업체는 텍스트를 받습니다. 두 가지 모두 독립적으로 검증되지 않았습니다.
+- 게스트는 DeepSeek V4 Flash 한 가지 모델을 시간당 30개 메시지까지 쓸 수 있습니다.
+- 민감한 내용은 ZDR(데이터 미보관) 표시가 있는 모델이나 로컬 모드를 선택하십시오.
+- 이용약관은 영국과 18세 미만을 대상에서 제외합니다.
+- Obscurify.ai는 신원을 묻지 않고 클라우드 모델 이용권을 판매하는 호스팅 AI 채팅이며, 작은 오픈 모델을 내 기기에서 실행하는 브라우저 모드를 갖추고 있습니다.
+- 게스트로 채팅하거나 20자리 코드를 만든 뒤 선불 잔액을 충전하고 모델을 고릅니다. 모델은 프롬프트를 읽어야 하므로 어떤 경로를 고르는지가 중요합니다.
+- 범위: 사이트에는 최신 모델과 무검열 모델을 포함한 300개 이상의 모델을 계정 하나로 쓸 수 있다고 되어 있습니다.
+- 운영사: 개인정보 처리방침과 이용약관에 명시된 미국 회사 CryptoTalks LLC입니다.
+- 개인정보 한계: 웹 서버 로그는 IP 주소와 브라우저 정보를 30일간 보관합니다. 비공개 세션은 이 정보 없이 기록됩니다.
+- 코드: 웹 클라이언트, Android 앱, 바우처 라이브러리는 공개되어 있지만 운영 중인 서버의 코드는 비공개입니다.
+- 지원 환경: 모든 브라우저, Tor 어니언 서비스, Google Play 앱, GitHub의 APK(0.8.78, 2026년 12월 16일 업데이트).
+- 이 리뷰는 공식 웹사이트, 개인정보 처리방침과 이용약관, GitHub 공개 저장소, Google Play 등록 정보를 2026년 12월 18일에 확인한 내용에 근거합니다. 직접 사용, 트래픽 분석, 벤치마크는 하지 않았습니다.
+- **웹사이트에 따르면 Obscurify.ai는 사용자와 모델 제공업체 사이에 위치해, 각 요청에서 IP 주소 같은 식별 정보를 제거한 뒤 자체 인증 정보로 전달합니다.** 이메일, 전화번호, 사용자 이름, 비밀번호가 필요 없습니다. 계정은 무작위 20자리 코드이며, 서비스는 뒤섞인 사본만 보관해 복구할 수 없으므로 직접 저장해야 합니다(이전 계정은 16자리 숫자를 씁니다).
+- 로컬 모드는 WebAssembly로 컴파일한 llama.cpp를 이용해 작은 오픈 GGUF 모델을 브라우저에서 CPU로 실행합니다. 사이트 튜토리얼은 상한을 약 30억 파라미터, 텍스트 전용으로 안내하며, Qwen 2.5 0.5B에서 초당 약 4토큰, Llama 3.2 3B에서 약 1토큰이라고 밝힙니다. 이는 운영사의 수치입니다. 튜토리얼에 따르면 채팅하는 동안 탭 밖으로 나가는 네트워크 요청은 없습니다.
+- **사이트는 미국의 CryptoTalks LLC가 운영하며 2023년 11월 CryptoTalks라는 이름으로 출시했다고 밝힙니다.** 개발사는 2025년 7월 Obscurify.ai로 이름을 바꿨고 2024년 3월부터 Monerica에 등재되어 있다고 PromptQuorum에 알렸습니다. PromptQuorum은 이 두 날짜와 회사 등기를 확인하지 않았습니다. GitHub 저장소는 더 최근의 것으로, 첫 저장소는 2026년 10월 21일에 만들어졌습니다. "Obscurify"라는 이름만 쓰는 무관한 Spotify 통계 앱도 있습니
+- **웹 버전은 설치가 필요 없습니다. 웹사이트를 열고 게스트로 채팅하면 됩니다.** Android용으로는 Google Play 앱과 GitHub의 APK가 있으며 Android 7 이상을 지원합니다.
+- [obscurify.ai](https://obscurify.ai)(게스트 채팅)
+- [Google Play](https://play.google.com/store/apps/details?id=ai.obscurify.play)(인앱 결제 없음)
+- [GitHub Releases](https://github.com/Obscurify-ai/obscurify-android/releases)(수동 설치)
+- [GitHub의 Obscurify-ai](https://github.com/Obscurify-ai)
+- [obscurify.ai](https://obscurify.ai)(Tor 접속 가능)
+- [obscurify.ai/privacy](https://obscurify.ai/privacy)
+- 검토 버전: Android 0.8.78, 2026년 12월 16일 GitHub에 공개. Google Play에도 같은 날 업데이트가 표시됩니다. 웹 앱에는 버전 번호가 없습니다. GitHub의 APK는 자동으로 업데이트되지 않으며 브라우저에서의 설치를 허용해야 합니다. Google Play 버전에는 무검열 모델이 없습니다.
+- **게스트 채팅은 무료이며, 유료 이용은 선불 잔액에서 토큰 단위로 또는 월 요금제로 결제합니다.** 가격은 미국 달러입니다.
+- DeepSeek V4 Flash, 시간당 30개 메시지
+- Pro는 연 $390로도 결제할 수 있습니다. 요금 페이지와 이용약관에 따르면 요금제는 잔액에서 매월 갱신되고, 입금액은 환불되지 않으며, 계정을 사용하는 동안 크레딧은 만료되지 않습니다. 5년간 로그인과 사용이 없는 계정은 폐쇄되고 크레딧이 소멸할 수 있습니다. 카드, Monero, Bitcoin, Lightning, USDT, USDC, ETH로 결제합니다.
+- **핵심 제품은 클라우드 채팅입니다.** 아래 항목은 웹사이트, 변경 기록, GitHub README에서 가져왔습니다.
+- **채팅.** 스트리밍 답변, 웹 검색, 접을 수 있는 추론 표시, 첨부 파일. 문서는 기기에서 읽어 텍스트로 전송합니다.
+- **채팅 기록.** 브라우저나 휴대전화에 저장됩니다. 사이트는 기기 간 암호화 동기화도 제공하지만, 어떤 계정이나 요금제에 해당하는지는 페이지마다 설명이 다릅니다.
+- **비공개 세션.** 로그인한 웹·Android 채팅에서는 대화마다 블라인드 서명 바우처(RFC 9474)로 결제하며, 사이트에 따르면 이 때문에 채팅을 계정과 연결할 수 없습니다. API 요청은 오픈소스 프록시를 쓰지 않으면 계정에 연결됩니다.
+- **암호화 모드.** Intel TDX 하드웨어 엔클레이브에서 실행되는 18개 오픈 모델은 프롬프트가 기기에서 암호화되어, 사이트에 따르면 Obscurify.ai 서버가 읽을 수 없습니다. 이미지는 지원하지 않습니다.
+- **API.** OpenAI 및 Anthropic과 호환되며, 요금 페이지는 모든 요금제에서 사용할 수 있다고 안내합니다. 사이트는 이미지 생성도 제공합니다.
+- **Tor.** 사이트는 어니언 서비스를 제공합니다. Android 앱의 GitHub 버전에는 Tor가 내장되어 있고 Google Play 버전에는 없습니다.
+- 사이트의 모델 수, 벤치마크, 튜토리얼은 운영사가 작성한 것이며 여기서는 어느 것도 테스트하지 않았습니다.
+- **개인정보 처리방침(2026년 12월 11일 갱신)에 따르면 읽을 수 있는 형태의 채팅 프롬프트와 답변은 서버에 저장되지 않습니다.** 대화는 최대 1시간 동안 메모리에 보관된 뒤 삭제됩니다. 동기화 사본은 운영사가 받지 않는다고 밝힌 키로 암호화됩니다.
+- **가장 큰 한계는 모델 제공업체입니다.** Obscurify.ai는 전달 전에 IP 주소 같은 메타데이터를 제거하지만, 제공업체는 텍스트를 그대로 받습니다. ZDR 표시가 없는 모델은 제공업체 정책상 보관하거나 학습에 사용할 수 있으며, 표시 자체도 별도로 협상한 계약이 아니라 제공업체의 공개 정책에 근거합니다. 처리방침은 제3자 분석·광고 추적기가 없다고 밝히며, 건강 정보 등 민감한 데이터를 입력하지 말라고 요청합니다.
+- **로그인해 사용하면 기록이 남습니다.** 처리방침은 청구 기록(사용자 ID, 비용, 토큰 수, 모델 이름, 시각)과 30일간 유지되는 로그인 쿠키를 열거합니다. Google이나 Meta에 광고 클릭을 보고하는 기능도 설명하며, 현재는 꺼져 있다고 밝힙니다.
+- 읽을 수 있게는 저장 안 함. 메모리 최대 1시간
+- 운영 중인 서버의 코드는 공개되지 않았고 PromptQuorum은 트래픽을 감사하지 않았으므로, 저장과 기록에 관한 설명은 운영사의 주장입니다. 위협 수준을 높게 잡아야 한다면 직접 검증하거나 자신의 하드웨어에서 모델을 실행하십시오.
+- Obscurify.ai의 홍보 담당 팀은 이 글의 2026년 10월 판을 검토해 서비스 이름과 연혁을 바로잡았습니다. 이후 글을 새로 썼으며, 그 검토는 새 본문을 포함하지 않습니다.
+- Obscurify.ai 창립자 Tony Davis는 2026년 10월에 다음 내용을 전했습니다. 이는 그의 말 그대로이며 PromptQuorum의 독립적인 편집 평가가 아닙니다. 저장과 결제에 관한 내용은 운영사의 주장으로, PromptQuorum은 확인하지 않았습니다.
+- 현재 개인정보 처리방침은 결제에 관한 설명에 단서를 둡니다. 기본적으로 충전 내역은 계정에 기록되며, 블라인드 바우처를 선택한 경우에만 결제와 연결할 수 없습니다. 새 계정은 20자리 코드를 사용합니다.
+- **AI 서비스에 이메일이나 전화번호를 주고 싶지 않은 사람.** 저장해 둔 코드만 있으면 됩니다.
+- **클라우드 모델, 암호화된 오픈 모델, 소형 로컬 옵션을 한 도구에서 쓰려는 사용자.**
+- **여러 모델을 하나의 엔드포인트로 쓰려는 개발자.**
+- **운영 중인 서버.** 클라이언트와 바우처 라이브러리는 공개되어 있지만 obscurify.ai에서 요청을 처리하는 코드는 비공개입니다.
+- **실제 개인정보 보호.** 미저장, 연결 불가, 암호화 주장은 테스트하지 않았습니다. 전송 시점, 네트워크 주소, 입력한 내용으로 여전히 신원이 드러날 수 있습니다.
+- **주소.** 개인정보 처리방침과 이용약관은 메릴랜드주 볼티모어 주소를, About 페이지는 워싱턴 DC 주소를 안내합니다.
+- **모델 수.** 300개 이상이라는 수치는 사이트의 것입니다.
+- **실사용 품질.** 속도, 답변 품질, 로컬 모드, 앱은 테스트하지 않았습니다.
+- 프리미엄(Freemium) / LobeHub 라이선스
+- Obscurify.ai는 안전하게 쓸 수 있나요?
+- 신원을 요구하지 않고 읽을 수 있는 채팅은 저장하지 않는다고 밝히지만, 모델 제공업체는 프롬프트를 받으며 서버 코드는 비공개입니다. 민감한 내용은 ZDR 또는 암호화 모델이나 내 기기의 모델을 선택하십시오.
+- Obscurify.ai는 무료인가요, 제한이 있나요?
+- 둘 다입니다. 게스트 채팅은 무료지만 모델 하나와 시간당 메시지 수로 제한되며, 다른 모델은 선불 잔액에서 결제합니다.
+- 결제를 계정과 연결하지 않으려면 어떻게 하나요?
+- 크레딧을 추가할 때 블라인드 바우처 옵션을 선택하십시오. 처리방침은 Tor나 VPN을 쓰고 바우처를 잠시 두었다가 사용하는 것도 권장합니다.
+- 일부만 그렇습니다. 웹 클라이언트와 Android 앱은 GPL-3.0, unlinkable-inference 라이브러리는 MIT 또는 Apache 2.0이지만 obscurify.ai 서버 코드는 공개되지 않았습니다.
+- Obscurify.ai는 오프라인에서 작동하나요?
+- Hugging Face에서 모델 파일을 내려받은 뒤의 로컬 모드만 가능합니다. 이때 Hugging Face는 IP 주소와 선택한 파일을 알 수 있습니다. 클라우드 채팅에는 연결이 필요합니다.
+- Obscurify.ai는 사용자가 누구인지 알지 않도록 설계한 호스팅 AI 채팅입니다. 운영사를 밝히고 클라이언트 코드를 공개하지만, 운영 중인 서버 코드는 비공개이고 웹 서버 로그는 IP 주소를 30일간 보관하며 클라우드 프롬프트는 여전히 모델 제공업체가 읽습니다. 이메일 없이 클라우드 모델을 쓰고 이러한 신뢰를 받아들일 수 있는 분께 맞습니다. 검증 가능한 구성이 필요하다면 [LibreChat](/ko/power-local-llm/librechat-review)이나 [Open WebUI](/ko/local-llms/open-we
+- [Obscurify.ai 웹사이트](https://obscurify.ai)와 [About 페이지](https://obscurify.ai/about) — 제품 설명, 운영사, 출시 시점. 2026년 12월 18일 확인.
+- [Obscurify.ai 요금](https://obscurify.ai/pricing) — 게스트 제한, 요금제, 청구. 2026년 12월 18일 확인.
+- [개인정보 처리방침](https://obscurify.ai/privacy)과 [이용약관](https://obscurify.ai/terms) — 데이터, 보관 기간, 제공업체, 결제, 이용 자격. 모두 2026년 12월 11일 갱신.
+- [암호화 모드 페이지](https://obscurify.ai/end-to-end-encrypted-ai-chat)와 [로컬 모드 튜토리얼](https://obscurify.ai/tutorials/local_mode) — 두 모드의 작동 방식과 한계. 2026년 12월 18일 확인.
+- [GitHub의 Obscurify-ai](https://github.com/Obscurify-ai) — 소스 코드, 라이선스, 릴리스, README. 2026년 12월 18일 확인.
+- [Google Play 등록 페이지](https://play.google.com/store/apps/details?id=ai.obscurify.play)와 [Android 페이지](https://obscurify.ai/android) — 앱 제공 여부와 업데이트 날짜. 2026년 12월 18일 확인.
+
+## Removed or replaced lines: justification (2026-12-18, vs 449d4911d)
+
+The integrity script reports every replaced line as a removal. All listed lines were read. The page was rewritten because the
+product changed: operator now named, new account codes, new plans, Google Play app, new legal pages (11 December 2026).
+Line numbers follow the script's list (EN #1-73). DE (#74-137), ES (#138-203), FR (#204-267), JA (#268-331), PT (#332-398),
+AR (#399-464), ZH (#465-524) and KO (#525-590) are the translations of the same EN lines (title/seoTitle lines included) and are
+justified by the matching EN entry below; each was replaced by the new translation of the same slot.
+
+| EN line(s) | What it said | Why it was replaced | Where the content lives now |
+|---|---|---|---|
+| 1-4 | Intro, meta, twitter, audience: "200+", random account number | Outdated: 300+, 20-character code, operator named | Same fields |
+| 5 | Lead: "operator is not named", "no logs" | False now: CryptoTalks LLC is named; "No Logs" wording dropped | Lead answer block |
+| 6-10 | Quick answer and bullets | Guest model, ZDR choice and UK/18+ limits are what a reader needs first | Quick answer; payments in pricing and FAQ |
+| 11-16 | Snippets and key takeaways: 16-digit number, 200+, APK 0.4.1, "no operator named" | All outdated | Snippets and key takeaways |
+| 17 | Method note dated 23 October | New check date and sources | Callout |
+| 18-20 | "What is" paragraphs: 16-digit number, history, Spotify namesake | 16 digits now only for old accounts; history and namesake kept, shortened | What is Obscurify.ai |
+| 21-27 | Get It rows: no Play listing, policy of 22 October, version 0.4.1 | A Google Play app now exists; newer policy and version | Get It table and note |
+| 28-33 | Plans Casual $20, Pro $45, token caps, five-year expiry of deposits | Those plans and rules no longer appear on the pricing page or terms | Pricing table and note |
+| 34-40 | Feature list: images, local mode, blind vouchers, API on Pro only, Tor, tutorials | API now on every plan; private sessions and Encrypted Mode are new | Features; Local Mode in "What is"; payments in pricing, FAQ, safety table; image generation kept in the API item |
+| 41-43 | Privacy: no guest cookies, OpenRouter and NanoGPT, 30-day IP | The current policy no longer names those providers | Safety section: table, billing records, login cookie, 30-day logs |
+| 44-45 | Maker introduction and media review note | Review applied to the October text only; wording says so now | From the maker |
+| 46-53 | Who should / should not use: unnamed operator, server unpublished, 200+ | Operator now named; server point, untested points and count kept | Who should use / What we could not verify |
+| 54-58 | FAQ answers | Guest access now in Quick answer; safety and free/limited questions match search queries | FAQ (payment, open source, offline kept) |
+| 59 | Verdict: operator unnamed | Outdated | Verdict |
+| 60-64 | Sources dated 23 October | Re-checked; terms, Android, Encrypted Mode, Local Mode, Play added | Sources |
+| 65-73 | Hand-written JSON-LD (schema, breadcrumbSchema) with non-www URLs and an inline author object | Fails the URL and author gate; the renderer builds TechArticle and BreadcrumbList with www URLs and authorPerson() | page-helpers.tsx (checked in rendered HTML) |
+
+Deliberately not carried over: the "uncensored output is your responsibility" sentence and the coding-setup tutorial mention.
