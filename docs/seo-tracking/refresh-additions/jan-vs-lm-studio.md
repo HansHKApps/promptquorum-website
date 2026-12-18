@@ -3,6 +3,10 @@
 - Jan vs LM Studio 2026: Which Local AI App to Use?
 - Pick Jan for open code, LM Studio for ease. Both are free, run local models offline after download, and support Apple Silicon Macs, Windows and Linux.
 - Both are free, work offline after model download and run on Mac, Windows and Linux (Macs need Apple Silicon)
+- Beide sind kostenlos, arbeiten nach dem Modell-Download offline und laufen unter Mac, Windows und Linux (Macs benötigen Apple Silicon)
+- Les deux sont gratuits, fonctionnent hors ligne une fois le modèle téléchargé et tournent sous Mac, Windows et Linux (Mac Apple Silicon requis)
+- 両方とも無料で、モデルのダウンロード後はオフライン動作し、Mac・Windows・Linuxに対応（MacはApple Siliconが必要）
+- 两者均免费，下载模型后可离线运行，支持 Mac、Windows 和 Linux（Mac 需要 Apple Silicon）
 - Jan is open source (Apache 2.0); LM Studio is closed-source, free at home and work
 - Both run on Windows, macOS and Linux; on a Mac, local models need Apple Silicon in both apps (Jan stopped running local models on Intel Macs in version 0.8.5)
 - Latest releases: Jan 0.8.8 (28 October 2026) and LM Studio 0.4.31 (9 December 2026)
@@ -15,11 +19,11 @@
 - Mac (Apple Silicon) / Windows / Linux (x64, ARM64)
 - NVIDIA (CUDA), AMD and Intel (Vulkan), Metal
 - NVIDIA, AMD (Vulkan, ROCm), Apple Metal
-- OpenAI-compatible, port 1337
+- OpenAI and Anthropic style, port 1337
 - OpenAI and Anthropic style, port 1234
 - Hardware and Platform Requirements Differ
 - <strong>Both apps need an Apple Silicon Mac for local models, and both run on Windows on x64 and ARM64.</strong> The oldest supported macOS is 13.6 for Jan and 14 for LM Studio. On x64 Windows, both need a CPU with AVX2.
-- Jan\'s documentation gives rough memory guidance for Macs: 8 GB for models of about 3 billion parameters, 16 GB for about 7B and 32 GB for about 13B. LM Studio recommends at least 16 GB of RAM and, on Windows, at least 4 GB of dedicated VRAM.
+- Jan\'s documentation gives rough memory guidance for Macs: 8 GB for models of about 3 billion parameters, 16 GB for about 7B and 32 GB for about 13B. LM Studio recommends at least 16 GB of RAM and, on Windows, at least 4 GB of dedicated VRAM. For Windows and Linux, Jan\'s documentation lists at leas
 - For Linux, Jan offers Flathub, .deb and AppImage packages for x64. LM Studio offers an AppImage for x64 and ARM64 and requires Ubuntu 20.04 or newer. LM Studio also has llmster, a background service without a graphical interface, and the lms command-line tool.
 - Both Work Offline, With Different Network Calls
 - <strong>Chats with local models stay on your computer in both apps, but neither is free of network traffic.</strong> Model downloads and update checks use the internet.
@@ -53,7 +57,7 @@
 - Do Jan and LM Studio work fully offline?
 - Yes, for chatting with local models once a model is downloaded. You need the internet to download models and check for updates, and cloud models or web search always send data to a service.
 - Which has the better local API?
-- It depends on your client. Jan\'s local server speaks the OpenAI format (default port 1337), and you can set an API key. On port 1234, LM Studio accepts requests in both the OpenAI and the Anthropic format; it does not require authentication unless you turn it on.
+- Both accept requests in the OpenAI and the Anthropic format. Jan uses port 1337 by default and lets you set an API key. LM Studio uses port 1234 and does not require authentication unless you turn it on.
 - Jan vs LM Studio 2026: Welche lokale KI-App passt?
 - Jan (Apache 2.0, MCP) oder LM Studio (ausgefeilte Oberfläche, Modellshop): beide kostenlos, offline, für Mac, Windows und Linux. Was passt zu Ihnen?
 - Jan für offenen Code, LM Studio für Komfort. Beide sind kostenlos, führen lokale Modelle nach dem Download offline aus und unterstützen Apple-Silicon-Macs, Windows und Linux.
@@ -72,11 +76,11 @@
 - NVIDIA (CUDA), AMD und Intel (Vulkan), Metal
 - NVIDIA, AMD (Vulkan, ROCm), Apple Metal
 - Experimentell (macOS 14+)
-- OpenAI-kompatibel, Port 1337
+- OpenAI- und Anthropic-Stil, Port 1337
 - OpenAI- und Anthropic-Stil, Port 1234
 - Hardware- und Plattformanforderungen unterscheiden sich
 - <strong>Beide Apps benötigen für lokale Modelle einen Mac mit Apple Silicon und laufen unter Windows auf x64 und ARM64.</strong> Jan benötigt macOS 13.6 oder neuer, LM Studio macOS 14 oder neuer. Unter Windows auf x64 benötigen beide eine CPU mit AVX2.
-- Die Jan-Dokumentation nennt für Macs grobe Richtwerte zum Arbeitsspeicher: 8 GB für Modelle mit etwa 3 Milliarden Parametern, 16 GB für etwa 7B und 32 GB für etwa 13B. LM Studio empfiehlt mindestens 16 GB RAM und unter Windows mindestens 4 GB dedizierten VRAM.
+- Die Jan-Dokumentation nennt für Macs grobe Richtwerte zum Arbeitsspeicher: 8 GB für Modelle mit etwa 3 Milliarden Parametern, 16 GB für etwa 7B und 32 GB für etwa 13B. LM Studio empfiehlt mindestens 16 GB RAM und unter Windows mindestens 4 GB dedizierten VRAM. Für Windows und Linux nennt die Jan-Dok
 - Für Linux bietet Jan Flathub-, .deb- und AppImage-Pakete für x64. LM Studio bietet ein AppImage für x64 und ARM64 und setzt Ubuntu 20.04 oder neuer voraus. LM Studio hat außerdem llmster, einen Hintergrunddienst ohne grafische Oberfläche, und das Kommandozeilenwerkzeug lms.
 - Beide arbeiten offline, mit unterschiedlichen Netzwerkzugriffen
 - <strong>Chats mit lokalen Modellen bleiben in beiden Apps auf Ihrem Rechner, aber keine der beiden kommt ganz ohne Netzwerkverkehr aus.</strong> Modell-Downloads und Update-Prüfungen nutzen das Internet.
@@ -110,7 +114,7 @@
 - Arbeiten Jan und LM Studio vollständig offline?
 - Ja, beim Chatten mit lokalen Modellen, sobald ein Modell heruntergeladen ist. Für Modell-Downloads und Update-Prüfungen benötigen Sie das Internet, und Cloud-Modelle oder die Websuche senden immer Daten an einen Dienst.
 - Welche App hat die bessere lokale API?
-- Das hängt von Ihrem Client ab. Jan stellt eine OpenAI-kompatible API auf Port 1337 mit optionalem API-Schlüssel bereit. LM Studio bietet OpenAI-kompatible und Anthropic-kompatible Endpunkte auf Port 1234, die Authentifizierung ist standardmäßig deaktiviert.
+- Beide nehmen Anfragen im OpenAI- und im Anthropic-Format an. Jan nutzt standardmäßig Port 1337, ein API-Schlüssel ist optional. LM Studio nutzt Port 1234, die Authentifizierung ist standardmäßig deaktiviert.
 - Jan ou LM Studio 2026 : quelle app d’IA locale choisir ?
 - Jan (Apache 2.0, MCP) ou LM Studio (interface soignée, boutique de modèles) : gratuits, hors ligne, sur Mac, Windows et Linux. Lequel choisir ?
 - Jan pour un code ouvert, LM Studio pour la simplicité. Gratuits, ils exécutent des modèles locaux hors ligne après téléchargement, sur Mac Apple Silicon, Windows et Linux.
@@ -127,11 +131,11 @@
 - Mac (Apple Silicon) / Windows / Linux (x64, ARM64)
 - NVIDIA (CUDA), AMD et Intel (Vulkan), Metal
 - NVIDIA, AMD (Vulkan, ROCm), Apple Metal
-- Compatible OpenAI, port 1337
+- Style OpenAI et Anthropic, port 1337
 - Style OpenAI et Anthropic, port 1234
 - Les exigences matérielles et système diffèrent
 - <strong>Les deux applications exigent un Mac Apple Silicon pour les modèles locaux et tournent sous Windows en x64 et ARM64.</strong> Jan demande macOS 13.6 ou plus récent, LM Studio macOS 14 ou plus récent. Sous Windows x64, les deux requièrent un processeur avec AVX2.
-- La documentation de Jan donne des repères de mémoire pour les Mac : 8 Go pour des modèles d\'environ 3 milliards de paramètres, 16 Go pour environ 7B et 32 Go pour environ 13B. LM Studio recommande au moins 16 Go de RAM et, sous Windows, au moins 4 Go de VRAM dédiée.
+- La documentation de Jan donne des repères de mémoire pour les Mac : 8 Go pour des modèles d\'environ 3 milliards de paramètres, 16 Go pour environ 7B et 32 Go pour environ 13B. LM Studio recommande au moins 16 Go de RAM et, sous Windows, au moins 4 Go de VRAM dédiée. Pour Windows et Linux, la docume
 - Sous Linux, Jan propose des paquets Flathub, .deb et AppImage pour x64. LM Studio propose une AppImage pour x64 et ARM64 et exige Ubuntu 20.04 ou plus récent. LM Studio dispose aussi de llmster, un service en arrière-plan sans interface graphique, et de l\'outil en ligne de commande lms.
 - Les deux fonctionnent hors ligne, avec des appels réseau différents
 - <strong>Les conversations avec des modèles locaux restent sur votre ordinateur dans les deux applications, mais aucune n\'est exempte de trafic réseau.</strong> Le téléchargement de modèles et la vérification des mises à jour utilisent Internet.
@@ -165,7 +169,7 @@
 - Jan et LM Studio fonctionnent-ils entièrement hors ligne ?
 - Oui, pour discuter avec des modèles locaux une fois le modèle téléchargé. Il faut Internet pour télécharger des modèles et vérifier les mises à jour, et les modèles cloud ou la recherche web envoient toujours des données à un service.
 - Quelle application a la meilleure API locale ?
-- Cela dépend de votre client. Jan expose une API compatible OpenAI sur le port 1337 avec une clé API facultative. LM Studio expose des points de terminaison compatibles OpenAI et Anthropic sur le port 1234, et l\'authentification est désactivée par défaut.
+- Les deux acceptent les requêtes aux formats OpenAI et Anthropic. Jan utilise par défaut le port 1337, avec une clé API facultative. LM Studio utilise le port 1234, et l\'authentification est désactivée par défaut.
 - Jan vs LM Studio 2026：どちらを選ぶ？
 - コードを変えたいならJan、手軽さならLM Studio。どちらも無料で、Apple Silicon搭載Mac、Windows、Linuxで動き、モデルのダウンロード後はオフラインで使えます。
 - 両方とも無料で、モデルのダウンロード後はオフライン動作し、Mac・Windows・Linuxに対応（MacはApple Siliconが必要）
@@ -181,9 +185,10 @@
 - Mac（Apple Silicon）/ Windows / Linux（x64、ARM64）
 - NVIDIA（CUDA）、AMDとIntel（Vulkan）、Metal
 - NVIDIA、AMD（Vulkan、ROCm）、Apple Metal
+- OpenAI・Anthropic形式、ポート1337
 - OpenAI・Anthropic形式、ポート1234
 - <strong>どちらもローカルモデルの実行にはApple Silicon搭載Macが必要で、Windowsではx64とARM64に対応します。</strong>JanはmacOS 13.6以降、LM StudioはmacOS 14以降が必要です。x64版Windowsでは、どちらもAVX2対応CPUが必要です。
-- JanのドキュメントはMac向けにおおよそのメモリの目安を示しています。約30億パラメータのモデルには8GB、約7Bには16GB、約13Bには32GBです。LM Studioは16GB以上のRAMと、Windowsでは4GB以上の専用VRAMを推奨しています。
+- JanのドキュメントはMac向けにおおよそのメモリの目安を示しています。約30億パラメータのモデルには8GB、約7Bには16GB、約13Bには32GBです。LM Studioは16GB以上のRAMと、Windowsでは4GB以上の専用VRAMを推奨しています。WindowsとLinuxについて、Janのドキュメントは8GB以上のRAM（推奨16GB）と、GPUアクセラレーションには6GBのVRAMを挙げています。
 - LinuxではJanがx64向けにFlathub、.deb、AppImageを提供します。LM Studioはx64とARM64向けのAppImageを提供し、Ubuntu 20.04以降が必要です。LM Studioには、GUIなしで動くバックグラウンドサービスのllmsterと、コマンドラインツールのlmsもあります。
 - どちらもオフラインで使えますが、通信の内容は異なります
 - <strong>ローカルモデルとのチャットはどちらのアプリでもコンピューター内にとどまりますが、通信がまったく発生しないわけではありません。</strong>モデルのダウンロードと更新確認にはインターネットを使います。
@@ -216,7 +221,7 @@
 - どちらのアプリも特定の形式や入手元に縛られません。LM Studioはワンクリックでダウンロードできる組み込みのモデル検索を備え、Janはアプリ内でHugging Faceからモデルをダウンロードします。どちらもGGUFモデルを実行できるため、同じGGUFファイルが両方で使えます。
 - JanとLM Studioは完全にオフラインで使えますか？
 - はい、モデルをダウンロードした後のローカルモデルとのチャットはオフラインで使えます。モデルのダウンロードと更新確認にはインターネットが必要で、クラウドモデルやウェブ検索は常にサービスへデータを送ります。
-- 使うクライアントによります。Janはポート1337でOpenAI互換APIを提供し、APIキーは任意です。LM Studioはポート1234でOpenAI互換とAnthropic互換のエンドポイントを提供し、認証は初期状態でオフです。
+- どちらもOpenAI形式とAnthropic形式のリクエストを受け付けます。Janの既定ポートは1337で、APIキーは任意です。LM Studioはポート1234を使い、認証は初期状態でオフです。
 - Jan vs LM Studio 2026：该选哪个？
 - 想改代码选 Jan，图省事选 LM Studio。两者都免费，可在 Apple Silicon Mac、Windows 和 Linux 上运行本地模型，下载模型后可离线使用。
 - 两者均免费，下载模型后可离线运行，支持 Mac、Windows 和 Linux（Mac 需要 Apple Silicon）
@@ -231,9 +236,10 @@
 - Mac（Apple Silicon）/ Windows / Linux（x64、ARM64）
 - NVIDIA（CUDA）、AMD 和 Intel（Vulkan）、Metal
 - NVIDIA、AMD（Vulkan、ROCm）、Apple Metal
+- OpenAI 与 Anthropic 格式，端口 1337
 - OpenAI 与 Anthropic 格式，端口 1234
 - <strong>两款应用运行本地模型都需要 Apple Silicon Mac，在 Windows 上都支持 x64 和 ARM64。</strong>Jan 需要 macOS 13.6 或更高版本，LM Studio 需要 macOS 14 或更高版本。在 x64 版 Windows 上，两者都需要支持 AVX2 的 CPU。
-- Jan 的文档给出了 Mac 的大致内存参考：约 30 亿参数的模型需要 8 GB，约 7B 需要 16 GB，约 13B 需要 32 GB。LM Studio 建议至少 16 GB 内存，在 Windows 上建议至少 4 GB 专用显存。
+- Jan 的文档给出了 Mac 的大致内存参考：约 30 亿参数的模型需要 8 GB，约 7B 需要 16 GB，约 13B 需要 32 GB。LM Studio 建议至少 16 GB 内存，在 Windows 上建议至少 4 GB 专用显存。对于 Windows 和 Linux，Jan 文档列出至少 8 GB 内存（建议 16 GB），GPU 加速需要 6 GB 显存。
 - 在 Linux 上，Jan 为 x64 提供 Flathub、.deb 和 AppImage 安装包。LM Studio 为 x64 和 ARM64 提供 AppImage，需要 Ubuntu 20.04 或更高版本。LM Studio 还提供 llmster（无图形界面的后台服务）和命令行工具 lms。
 - <strong>在两款应用中，与本地模型的对话都保存在您的电脑上，但二者并非完全没有网络流量。</strong>下载模型和检查更新需要联网。
 - Jan 只有在您同意后才发送使用统计：数据关联到随机 ID，由位于欧盟的 PostHog 处理，Jan 称不会追踪聊天和输入内容。如果您连接了云端模型服务商，您的消息会发送给该服务商。
@@ -265,7 +271,7 @@
 - 两款应用都不会把您锁定在某种格式或来源上。LM Studio 内置模型搜索和一键下载，Jan 在应用内从 Hugging Face 下载模型。两者都能运行 GGUF 模型，因此同一 GGUF 文件在两个应用中都可使用。
 - Jan 和 LM Studio 能完全离线使用吗？
 - 能，下载模型后与本地模型聊天可以离线进行。下载模型和检查更新需要联网，云端模型或网页搜索则始终会向服务发送数据。
-- 取决于您的客户端。Jan 在 1337 端口提供兼容 OpenAI 的 API，API 密钥可选。LM Studio 在 1234 端口提供兼容 OpenAI 和 Anthropic 的接口，默认不启用身份验证。
+- 两者都接受 OpenAI 和 Anthropic 格式的请求。Jan 默认使用 1337 端口，API 密钥可选。LM Studio 使用 1234 端口，默认不启用身份验证。
 - Jan vs LM Studio 2026: qual app de IA local usar?
 - Jan (Apache 2.0, MCP) ou LM Studio (interface refinada, loja de modelos): ambos gratuitos e offline em Mac, Windows e Linux. Veja qual escolher.
 - Escolha Jan pelo código aberto e LM Studio pela facilidade. Ambos são grátis, rodam modelos locais offline após o download em Macs Apple Silicon, Windows e Linux.
@@ -284,11 +290,11 @@
 - Mac (Apple Silicon) / Windows / Linux (x64, ARM64)
 - NVIDIA (CUDA), AMD e Intel (Vulkan), Metal
 - NVIDIA, AMD (Vulkan, ROCm), Apple Metal
-- Compatível com OpenAI, porta 1337
+- Estilo OpenAI e Anthropic, porta 1337
 - Estilo OpenAI e Anthropic, porta 1234
 - Os requisitos de hardware e plataforma diferem
 - <strong>Os dois apps exigem um Mac Apple Silicon para modelos locais e rodam no Windows em x64 e ARM64.</strong> O Jan precisa do macOS 13.6 ou mais recente, e o LM Studio, do macOS 14 ou mais recente. No Windows x64, ambos precisam de uma CPU com AVX2.
-- A documentação do Jan dá uma orientação aproximada de memória para Macs: 8 GB para modelos de cerca de 3 bilhões de parâmetros, 16 GB para cerca de 7B e 32 GB para cerca de 13B. O LM Studio recomenda pelo menos 16 GB de RAM e, no Windows, pelo menos 4 GB de VRAM dedicada.
+- A documentação do Jan dá uma orientação aproximada de memória para Macs: 8 GB para modelos de cerca de 3 bilhões de parâmetros, 16 GB para cerca de 7B e 32 GB para cerca de 13B. O LM Studio recomenda pelo menos 16 GB de RAM e, no Windows, pelo menos 4 GB de VRAM dedicada. Para Windows e Linux, a doc
 - No Linux, o Jan oferece pacotes Flathub, .deb e AppImage para x64. O LM Studio oferece um AppImage para x64 e ARM64 e exige Ubuntu 20.04 ou mais recente. O LM Studio também tem o llmster, um serviço em segundo plano sem interface gráfica, e a ferramenta de linha de comando lms.
 - Os dois funcionam offline, com acessos de rede diferentes
 - <strong>As conversas com modelos locais ficam no seu computador nos dois apps, mas nenhum deles está livre de tráfego de rede.</strong> Downloads de modelos e verificações de atualização usam a internet.
@@ -322,7 +328,7 @@
 - O Jan e o LM Studio funcionam totalmente offline?
 - Sim, para conversar com modelos locais depois de baixar um modelo. É preciso internet para baixar modelos e verificar atualizações, e modelos em nuvem ou a busca na web sempre enviam dados a um serviço.
 - Qual tem a melhor API local?
-- Depende do seu cliente. O Jan oferece uma API compatível com OpenAI na porta 1337, com chave de API opcional. O LM Studio oferece endpoints compatíveis com OpenAI e Anthropic na porta 1234, com autenticação desativada por padrão.
+- Os dois aceitam solicitações nos formatos OpenAI e Anthropic. O Jan usa por padrão a porta 1337, com chave de API opcional. O LM Studio usa a porta 1234, com autenticação desativada por padrão.
 - Jan vs LM Studio 2026: ¿qué app de IA local usar?
 - Jan (Apache 2.0, MCP) o LM Studio (interfaz pulida, tienda de modelos): ambos gratis y sin conexión en Mac, Windows y Linux. Descubre cuál elegir.
 - Elige Jan por el código abierto y LM Studio por facilidad. Ambas son gratis y ejecutan modelos locales sin conexión tras la descarga en Macs con Apple Silicon, Windows y Linux.
@@ -341,11 +347,11 @@
 - Mac (Apple Silicon) / Windows / Linux (x64, ARM64)
 - NVIDIA (CUDA), AMD e Intel (Vulkan), Metal
 - NVIDIA, AMD (Vulkan, ROCm), Apple Metal
-- Compatible con OpenAI, puerto 1337
+- Estilo OpenAI y Anthropic, puerto 1337
 - Estilo OpenAI y Anthropic, puerto 1234
 - Los requisitos de hardware y plataforma son distintos
 - <strong>Las dos apps requieren un Mac con Apple Silicon para modelos locales y funcionan en Windows en x64 y ARM64.</strong> Jan necesita macOS 13.6 o posterior y LM Studio, macOS 14 o posterior. En Windows x64, ambas necesitan una CPU con AVX2.
-- La documentación de Jan ofrece una guía aproximada de memoria para Mac: 8 GB para modelos de unos 3.000 millones de parámetros, 16 GB para unos 7B y 32 GB para unos 13B. LM Studio recomienda al menos 16 GB de RAM y, en Windows, al menos 4 GB de VRAM dedicada.
+- La documentación de Jan ofrece una guía aproximada de memoria para Mac: 8 GB para modelos de unos 3.000 millones de parámetros, 16 GB para unos 7B y 32 GB para unos 13B. LM Studio recomienda al menos 16 GB de RAM y, en Windows, al menos 4 GB de VRAM dedicada. Para Windows y Linux, la documentación d
 - En Linux, Jan ofrece paquetes Flathub, .deb y AppImage para x64. LM Studio ofrece un AppImage para x64 y ARM64 y requiere Ubuntu 20.04 o posterior. LM Studio tiene además llmster, un servicio en segundo plano sin interfaz gráfica, y la herramienta de línea de comandos lms.
 - Ambas funcionan sin conexión, con accesos de red distintos
 - <strong>Las conversaciones con modelos locales se quedan en tu ordenador en las dos apps, pero ninguna está libre de tráfico de red.</strong> Las descargas de modelos y la comprobación de actualizaciones usan internet.
@@ -379,7 +385,7 @@
 - ¿Jan y LM Studio funcionan totalmente sin conexión?
 - Sí, para chatear con modelos locales una vez descargado un modelo. Necesitas internet para descargar modelos y comprobar actualizaciones, y los modelos en la nube o la búsqueda web siempre envían datos a un servicio.
 - ¿Cuál tiene la mejor API local?
-- Depende de tu cliente. Jan ofrece una API compatible con OpenAI en el puerto 1337, con clave de API opcional. LM Studio ofrece endpoints compatibles con OpenAI y Anthropic en el puerto 1234, con la autenticación desactivada por defecto.
+- Ambas aceptan solicitudes en los formatos OpenAI y Anthropic. Jan usa por defecto el puerto 1337, con clave de API opcional. LM Studio usa el puerto 1234, con la autenticación desactivada por defecto.
 - Jan مقابل LM Studio 2026: أي تطبيق ذكاء اصطناعي محلي؟
 - مقارنة Jan (ترخيص Apache 2.0 مع MCP) وLM Studio (واجهة مصقولة ومتجر نماذج): كلاهما مجاني ويعمل دون إنترنت على Mac وWindows وLinux.
 - اختر Jan للكود المفتوح وLM Studio للسهولة. كلاهما مجاني، ويشغّل النماذج المحلية دون اتصال بعد التنزيل على أجهزة Mac بمعالج Apple Silicon وعلى Windows وLinux.
@@ -390,16 +396,17 @@
 - اختر Jan إذا أردت كوداً مفتوح المصدر بترخيص Apache 2.0، واختر LM Studio إذا أردت تطبيقاً مغلق المصدر مصقولاً مع بحث وتنزيل للنماذج مدمجين.
 - يشغّل التطبيقان نموذج ذكاء اصطناعي على حاسوبك. في Jan يستطيع أي شخص قراءة الكود وتعديله. ولا ينشر LM Studio كود التطبيق، لكن العثور على النماذج وتنزيلها فيه سهل جداً.
 - يدعم Jan خوادم MCP (Model Context Protocol) وإضافات مضمّنة، ويتصل بمزوّدي النماذج السحابية بمفاتيح API الخاصة بك، فيتنقل تطبيق واحد بين النماذج المحلية والنماذج الرائدة. أما ميزة Cowork التي تنجز مهاماً باستخدام الملفات والأوامر فهي معاينة تتوفر فقط في إصدارات nightly من Jan وليست في الإصدارات المست
+- للمطورين الراغبين في البناء فوق التطبيق، يمثل الكود المفتوح لـ Jan ميزة مهمة. أما لغيرهم، فيعتمد الاختيار على سير العمل الأنسب لاستخدامك اليومي.
 - <strong>استخدم Jan إذا أردت تطبيقاً مفتوح المصدر يمكنك تعديله، مع MCP والإضافات ومرونة Vulkan وAMD. استخدم LM Studio إذا أردت واجهة مصقولة مع متجر نماذج مدمج ولا تحتاج إلى تخصيص.</strong> أحدث الإصدارات: Jan 0.8.8 (28 أكتوبر 2026) وLM Studio 0.4.31 (9 ديسمبر 2026).
 - Mac (Apple Silicon)، Windows، Linux (x64)
 - Mac (Apple Silicon)، Windows، Linux (x64 وARM64)
 - NVIDIA (CUDA) وAMD وIntel (Vulkan) وMetal
 - NVIDIA وAMD (Vulkan وROCm) وApple Metal
-- متوافقة مع OpenAI، المنفذ 1337
+- بصيغتي OpenAI وAnthropic، المنفذ 1337
 - بصيغتي OpenAI وAnthropic، المنفذ 1234
 - متطلبات العتاد والمنصات مختلفة
 - <strong>يحتاج التطبيقان إلى Mac بمعالج Apple Silicon لتشغيل النماذج المحلية، ويعملان على Windows بمعالجات x64 وARM64.</strong> يتطلب Jan نظام macOS 13.6 أو أحدث، ويتطلب LM Studio نظام macOS 14 أو أحدث. وعلى Windows x64 يحتاج كلاهما إلى معالج يدعم AVX2.
-- تقدّم وثائق Jan إرشادات تقريبية للذاكرة على Mac: 8 جيجابايت لنماذج بنحو 3 مليارات معامل، و16 جيجابايت لنحو 7B، و32 جيجابايت لنحو 13B. ويوصي LM Studio بـ 16 جيجابايت من الذاكرة على الأقل، وبـ 4 جيجابايت من VRAM المخصصة على الأقل على Windows.
+- تقدّم وثائق Jan إرشادات تقريبية للذاكرة على Mac: 8 جيجابايت لنماذج بنحو 3 مليارات معامل، و16 جيجابايت لنحو 7B، و32 جيجابايت لنحو 13B. ويوصي LM Studio بـ 16 جيجابايت من الذاكرة على الأقل، وبـ 4 جيجابايت من VRAM المخصصة على الأقل على Windows. بالنسبة إلى Windows وLinux تذكر وثائق Jan ذاكرة لا تقل عن 8
 - على Linux يوفر Jan حزم Flathub و‎.deb‎ وAppImage لمعالجات x64. ويوفر LM Studio حزمة AppImage لمعالجات x64 وARM64 ويتطلب Ubuntu 20.04 أو أحدث. ولدى LM Studio أيضاً llmster، وهي خدمة تعمل في الخلفية دون واجهة رسومية، وأداة سطر الأوامر lms.
 - كلاهما يعمل دون اتصال، مع اتصالات شبكة مختلفة
 - <strong>تبقى المحادثات مع النماذج المحلية على حاسوبك في التطبيقين، لكن أياً منهما لا يخلو من اتصالات الشبكة.</strong> يستخدم تنزيل النماذج وفحص التحديثات الإنترنت.
@@ -433,7 +440,7 @@
 - هل يعمل Jan وLM Studio دون اتصال بالكامل؟
 - نعم، في الدردشة مع النماذج المحلية بعد تنزيل النموذج. تحتاج إلى الإنترنت لتنزيل النماذج وفحص التحديثات، والنماذج السحابية أو البحث على الويب ترسل البيانات دائماً إلى خدمة.
 - أيهما يوفر واجهة API محلية أفضل؟
-- يعتمد ذلك على برنامجك العميل. يقدّم Jan واجهة API متوافقة مع OpenAI على المنفذ 1337 مع مفتاح API اختياري. ويقدّم LM Studio نقاط وصول متوافقة مع OpenAI وAnthropic على المنفذ 1234، والمصادقة معطّلة افتراضياً.
+- يقبل التطبيقان الطلبات بصيغتي OpenAI وAnthropic. يستخدم Jan المنفذ 1337 افتراضياً مع مفتاح API اختياري. ويستخدم LM Studio المنفذ 1234، والمصادقة معطّلة افتراضياً.
 - Jan vs LM Studio 2026: 무엇을 선택할까?
 - Jan(Apache 2.0, MCP)과 LM Studio(세련된 UI, 모델 스토어) 비교: 둘 다 무료·오프라인, Mac/Windows/Linux 지원. 무엇을 고를까요?
 - 코드를 바꾸려면 Jan, 편의성은 LM Studio를 선택하십시오. 둘 다 무료이고 Apple Silicon Mac, Windows, Linux에서 로컬 모델을 실행하며 다운로드 후에는 오프라인으로 작동합니다.
@@ -441,16 +448,17 @@
 - 둘 다 Windows, macOS, Linux에서 실행됩니다. Mac에서는 두 앱 모두 로컬 모델에 Apple Silicon이 필요합니다(Jan은 0.8.5 버전부터 Intel Mac에서 로컬 모델을 실행하지 않습니다)
 - 최신 버전: Jan 0.8.8(2026년 10월 28일), LM Studio 0.4.31(2026년 12월 9일)
 - 모델을 내려받으면 두 앱 모두 오프라인으로 채팅할 수 있습니다. 다운로드와 업데이트 확인에는 인터넷을 사용하며, 클라우드 모델은 입력 내용을 제공업체로 보냅니다
-- Jan을 사용하면 소스 코드를 수정하고 MCP 서버로 도구를 추가할 수 있습니다. LM Studio는 앱 안에서 바로 수백 개의 GGUF 모델을 검색하고 다운로드할 수 있습니다.
+- Jan을 사용하면 소스 코드를 수정하고 MCP 서버로 도구를 추가할 수 있습니다. LM Studio는 앱 안에서 바로 GGUF 모델을 검색하고 다운로드할 수 있습니다.
 - Jan은 MCP(Model Context Protocol) 서버와 기본 포함 확장 기능을 지원하고, 사용자의 API 키로 클라우드 모델 제공업체에 연결되므로 하나의 앱에서 로컬 모델과 최신 모델을 오갈 수 있습니다. 파일과 명령을 사용해 작업을 처리하는 Cowork 기능은 미리 보기이며, 안정 버전이 아닌 Jan의 nightly 빌드에만 포함됩니다. LM Studio는 버전 0.3.17부터 MCP 호스트로 동작합니다.
 - <strong>수정할 수 있는 오픈 소스 앱이 필요하고 MCP, 확장 기능, Vulkan 또는 AMD 유연성을 원한다면 Jan을 사용하십시오. 세련된 UI와 내장 모델 스토어를 원하고 커스터마이징이 필요 없다면 LM Studio를 사용하십시오.</strong> 최신 릴리스: Jan 0.8.8(2026년 10월 28일), LM Studio 0.4.31(2026년 12월 9일).
 - Mac(Apple Silicon), Windows, Linux(x64)
 - Mac(Apple Silicon), Windows, Linux(x64, ARM64)
 - NVIDIA(CUDA), AMD·Intel(Vulkan), Metal
 - NVIDIA, AMD(Vulkan, ROCm), Apple Metal
+- OpenAI·Anthropic 형식, 포트 1337
 - OpenAI·Anthropic 형식, 포트 1234
 - <strong>두 앱 모두 로컬 모델에는 Apple Silicon Mac이 필요하며, Windows에서는 x64와 ARM64를 지원합니다.</strong> Jan은 macOS 13.6 이상, LM Studio는 macOS 14 이상이 필요합니다. x64 Windows에서는 두 앱 모두 AVX2를 지원하는 CPU가 필요합니다.
-- Jan 문서는 Mac용 대략적인 메모리 기준을 안내합니다. 약 30억 매개변수 모델에는 8GB, 약 7B에는 16GB, 약 13B에는 32GB입니다. LM Studio는 최소 16GB RAM을, Windows에서는 최소 4GB 전용 VRAM을 권장합니다.
+- Jan 문서는 Mac용 대략적인 메모리 기준을 안내합니다. 약 30억 매개변수 모델에는 8GB, 약 7B에는 16GB, 약 13B에는 32GB입니다. LM Studio는 최소 16GB RAM을, Windows에서는 최소 4GB 전용 VRAM을 권장합니다. Windows와 Linux의 경우 Jan 문서는 최소 8GB RAM(16GB 권장)과 GPU 가속용 6GB VRAM을 안내합니다.
 - Linux에서 Jan은 x64용 Flathub, .deb, AppImage 패키지를 제공합니다. LM Studio는 x64와 ARM64용 AppImage를 제공하며 Ubuntu 20.04 이상이 필요합니다. LM Studio에는 그래픽 인터페이스 없이 동작하는 백그라운드 서비스 llmster와 명령줄 도구 lms도 있습니다.
 - 두 앱 모두 오프라인으로 작동하지만 네트워크 호출은 다릅니다
 - <strong>로컬 모델과의 대화는 두 앱 모두에서 사용자의 컴퓨터에 남지만, 어느 쪽도 네트워크 트래픽이 전혀 없는 것은 아닙니다.</strong> 모델 다운로드와 업데이트 확인에는 인터넷을 사용합니다.
@@ -480,137 +488,142 @@
 - 어느 앱도 특정 형식이나 출처에 묶어 두지 않습니다. LM Studio는 원클릭 다운로드가 가능한 내장 모델 검색을 제공하고, Jan은 앱 안에서 Hugging Face의 모델을 내려받습니다. 둘 다 GGUF 모델을 실행하므로 같은 GGUF 파일을 두 앱에서 모두 사용할 수 있습니다.
 - Jan과 LM Studio는 완전히 오프라인으로 작동합니까?
 - 예, 모델을 내려받은 뒤 로컬 모델과 채팅할 때는 그렇습니다. 모델 다운로드와 업데이트 확인에는 인터넷이 필요하며, 클라우드 모델이나 웹 검색은 항상 서비스로 데이터를 보냅니다.
-- 사용하는 클라이언트에 따라 다릅니다. Jan은 포트 1337에서 OpenAI 호환 API를 제공하며 API 키는 선택 사항입니다. LM Studio는 포트 1234에서 OpenAI 호환 및 Anthropic 호환 엔드포인트를 제공하며 인증은 기본적으로 꺼져 있습니다.
+- 두 앱 모두 OpenAI 형식과 Anthropic 형식의 요청을 받습니다. Jan은 기본 포트 1337을 사용하며 API 키는 선택 사항입니다. LM Studio는 포트 1234를 사용하며 인증은 기본적으로 꺼져 있습니다.
 
 ## Removed or replaced lines (2026-12-18), one justification per line
 
 1. "Jan vs LM Studio 2026: Which to Use? | PromptQuorum" -- EN: search title was below the 4.8 gate minimum length (33-38 characters); lengthened to ask which local AI app to use, still a question, no testing claim.
 2. "Both are free, work offline and run on Mac, Windows and Linux" -- EN: quick-answer bullet said "work offline" without condition; now says offline after the model download and that Macs need Apple Silicon.
-3. "Jan is open source under the Apache 2.0 license; LM Studio is closed-source but free to us..." -- EN: key takeaway shortened so it sits on the first mobile screen (Rule 36); licence, open or closed source and free-at-work facts are all kept.
-4. "Both run on Windows, macOS and Linux; LM Studio on Mac requires Apple Silicon (no Intel Ma..." -- EN: key takeaway implied only LM Studio excludes Intel Macs; Jan documentation says local models do not run on Intel Macs since 0.8.5.
-5. "Jan supports MCP (Model Context Protocol) servers, extensions and plugins, and connects to..." -- EN: dropped "extensions and plugins" as a user plugin feature (docs show bundled extensions only) and the "Agents and Cowork preview"; Cowork ships only in Jan nightly builds.
-6. "<strong>Use Jan if you want an open-source app you can modify, with MCP, extensions and Vu..." -- EN: only the version sentence at the end changed (Jan 0.8.6 to 0.8.8, LM Studio 0.4.26 to 0.4.31); the recommendation before it is unchanged.
-7. "NVIDIA / AMD / Vulkan / Metal" -- EN: GPU cell made precise: Jan uses CUDA for NVIDIA and Vulkan for AMD and Intel, Metal on Mac.
-8. "NVIDIA / AMD / Apple Metal" -- EN: GPU cell now names the AMD runtimes (Vulkan, ROCm).
-9. "Yes. Jan is open source under the Apache 2.0 license and free to download and use; the ful..." -- EN: same answer; the markdown link showed as raw brackets because FAQ answers render as HTML, now a real link.
-10. "Yes. LM Studio is free for personal and work use, with no license form needed (see [lmstud..." -- EN: same answer with a real link instead of raw markdown, plus the app-terms limit (personal and internal business use).
-11. "Yes. Jan lists NVIDIA, AMD, Vulkan and Metal GPU support. LM Studio supports AMD GPUs thro..." -- EN: "Jan lists ... GPU support" replaced by how each app drives AMD GPUs; Vulkan and ROCm statements kept.
-12. "Jan ([jan.ai](https://jan.ai)) is an open-source desktop app from Menlo Research that runs..." -- EN: same answer; raw markdown link converted to a real link.
-13. "Bionic is a separate LM Studio agent app for Mac and Windows that uses open models for cod..." -- EN: said Mac and Windows only; LM Studio serves Linux installers too. Added closed source status and dated plan prices.
-14. "LM Studio offers a built-in store for browsing and one-click downloads. Jan downloads mode..." -- EN: the question asks which library is larger and nothing substantiates "larger"; answer now says what each offers and that GGUF files work in both.
-15. "Jan vs LM Studio 2026: Was wählen? | PromptQuorum" -- DE: search title was below the 4.8 gate minimum length (33-38 characters); lengthened to ask which local AI app to use, still a question, no testing claim.
-16. "Jan (Apache 2.0, MCP) vs LM Studio (ausgefeilte Oberfläche, Modellshop): beide kostenlos, ..." -- DE: meta description rewritten to fit the locale length budget; same facts (licence, free, offline, three systems, choice question).
-17. "Beide sind kostenlos, arbeiten offline und laufen unter Mac, Windows und Linux" -- DE: quick-answer bullet said "work offline" without condition; now says offline after the model download and that Macs need Apple Silicon.
-18. "Jan ist Open Source unter der Apache-2.0-Lizenz; LM Studio ist Closed Source, aber privat ..." -- DE: key takeaway shortened so it sits on the first mobile screen (Rule 36); licence, open or closed source and free-at-work facts are all kept.
-19. "Beide laufen unter Windows, macOS und Linux; LM Studio benötigt auf dem Mac Apple Silicon ..." -- DE: key takeaway implied only LM Studio excludes Intel Macs; Jan documentation says local models do not run on Intel Macs since 0.8.5.
-20. "Jan unterstützt MCP-Server (Model Context Protocol), Erweiterungen und Plugins und verbind..." -- DE: dropped "extensions and plugins" as a user plugin feature (docs show bundled extensions only) and the "Agents and Cowork preview"; Cowork ships only in Jan nightly builds.
-21. "<strong>Nutzen Sie Jan, wenn Sie eine Open-Source-App wünschen, die Sie anpassen können, m..." -- DE: only the version sentence at the end changed (Jan 0.8.6 to 0.8.8, LM Studio 0.4.26 to 0.4.31); the recommendation before it is unchanged.
-22. "NVIDIA / AMD / Vulkan / Metal" -- DE: GPU cell made precise: Jan uses CUDA for NVIDIA and Vulkan for AMD and Intel, Metal on Mac.
-23. "NVIDIA / AMD / Apple Metal" -- DE: GPU cell now names the AMD runtimes (Vulkan, ROCm).
-24. "Ja. Jan ist Open Source unter der Apache-2.0-Lizenz und kostenlos herunterzuladen und zu n..." -- DE: same answer; the markdown link showed as raw brackets because FAQ answers render as HTML, now a real link.
-25. "Ja. LM Studio ist für private und berufliche Nutzung kostenlos, ein Lizenzformular ist nic..." -- DE: same answer with a real link instead of raw markdown, plus the app-terms limit (personal and internal business use).
-26. "Ja. Jan nennt Unterstützung für NVIDIA-, AMD-, Vulkan- und Metal-GPUs. LM Studio unterstüt..." -- DE: "Jan lists ... GPU support" replaced by how each app drives AMD GPUs; Vulkan and ROCm statements kept.
-27. "Jan ([jan.ai](https://jan.ai)) ist eine Open-Source-Desktop-App von Menlo Research, die LL..." -- DE: same answer; raw markdown link converted to a real link.
-28. "Bionic ist eine eigenständige Agent-App von LM Studio für Mac und Windows, die offene Mode..." -- DE: said Mac and Windows only; LM Studio serves Linux installers too. Added closed source status and dated plan prices.
-29. "LM Studio bietet einen integrierten Shop zum Durchsuchen und für Ein-Klick-Downloads. Jan ..." -- DE: the question asks which library is larger and nothing substantiates "larger"; answer now says what each offers and that GGUF files work in both.
-30. "Jan ou LM Studio 2026 : que choisir ? | PromptQuorum" -- FR: search title was below the 4.8 gate minimum length (33-38 characters); lengthened to ask which local AI app to use, still a question, no testing claim.
-31. "Jan (Apache 2.0, MCP) vs LM Studio (interface soignée, boutique de modèles) : gratuits, ho..." -- FR: meta description rewritten to fit the locale length budget; same facts (licence, free, offline, three systems, choice question).
-32. "Les deux sont gratuits, fonctionnent hors ligne et tournent sous Mac, Windows et Linux" -- FR: quick-answer bullet said "work offline" without condition; now says offline after the model download and that Macs need Apple Silicon.
-33. "Jan est open source sous licence Apache 2.0 ; LM Studio est à code fermé mais gratuit, à l..." -- FR: key takeaway shortened so it sits on the first mobile screen (Rule 36); licence, open or closed source and free-at-work facts are all kept.
-34. "Les deux fonctionnent sous Windows, macOS et Linux ; LM Studio sur Mac exige Apple Silicon..." -- FR: key takeaway implied only LM Studio excludes Intel Macs; Jan documentation says local models do not run on Intel Macs since 0.8.5.
-35. "Jan prend en charge les serveurs MCP (Model Context Protocol), les extensions et les plugi..." -- FR: dropped "extensions and plugins" as a user plugin feature (docs show bundled extensions only) and the "Agents and Cowork preview"; Cowork ships only in Jan nightly builds.
-36. "<strong>Utilisez Jan si vous voulez une application open source modifiable, avec MCP, exte..." -- FR: only the version sentence at the end changed (Jan 0.8.6 to 0.8.8, LM Studio 0.4.26 to 0.4.31); the recommendation before it is unchanged.
-37. "NVIDIA / AMD / Vulkan / Metal" -- FR: GPU cell made precise: Jan uses CUDA for NVIDIA and Vulkan for AMD and Intel, Metal on Mac.
-38. "NVIDIA / AMD / Apple Metal" -- FR: GPU cell now names the AMD runtimes (Vulkan, ROCm).
-39. "Oui. Jan est open source sous licence Apache 2.0 et gratuit à télécharger et à utiliser ; ..." -- FR: same answer; the markdown link showed as raw brackets because FAQ answers render as HTML, now a real link.
-40. "Oui. LM Studio est gratuit pour un usage personnel et professionnel, sans formulaire de li..." -- FR: same answer with a real link instead of raw markdown, plus the app-terms limit (personal and internal business use).
-41. "Oui. Jan indique prendre en charge les GPU NVIDIA, AMD, Vulkan et Metal. LM Studio prend e..." -- FR: "Jan lists ... GPU support" replaced by how each app drives AMD GPUs; Vulkan and ROCm statements kept.
-42. "Jan ([jan.ai](https://jan.ai)) est une application de bureau open source de Menlo Research..." -- FR: same answer; raw markdown link converted to a real link.
-43. "Bionic est une application d\'agent distincte de LM Studio, pour Mac et Windows, qui utili..." -- FR: said Mac and Windows only; LM Studio serves Linux installers too. Added closed source status and dated plan prices.
-44. "LM Studio propose une boutique intégrée pour parcourir et télécharger en un clic. Jan télé..." -- FR: the question asks which library is larger and nothing substantiates "larger"; answer now says what each offers and that GGUF files work in both.
-45. "Jan vs LM Studio 2026：どちらを選ぶ？ | PromptQuorum" -- JA: search title was over the locale budget with the site suffix; suffix dropped, wording unchanged.
-46. "両方とも無料でオフライン動作し、Mac・Windows・Linuxに対応" -- JA: quick-answer bullet said "work offline" without condition; now says offline after the model download and that Macs need Apple Silicon.
-47. "JanはApache 2.0ライセンスのオープンソース。LM Studioはクローズドソースですが、個人利用も業務利用も無料です" -- JA: key takeaway shortened so it sits on the first mobile screen (Rule 36); licence, open or closed source and free-at-work facts are all kept.
-48. "どちらもWindows、macOS、Linuxで動作します。MacではLM StudioにApple Siliconが必要です（Intel Macは非対応）" -- JA: key takeaway implied only LM Studio excludes Intel Macs; Jan documentation says local models do not run on Intel Macs since 0.8.5.
-49. "JanはMCP（Model Context Protocol）サーバー、拡張機能、プラグインに対応し、クラウドモデルプロバイダーにも接続できるため、1つのアプリでローカルモデルと最..." -- JA: dropped "extensions and plugins" as a user plugin feature (docs show bundled extensions only) and the "Agents and Cowork preview"; Cowork ships only in Jan nightly builds.
-50. "<strong>改変できるオープンソースのアプリが欲しく、MCP・拡張機能・VulkanやAMDの柔軟性を求めるならJanを使用してください。洗練されたUIと組み込みモデルストアを..." -- JA: only the version sentence at the end changed (Jan 0.8.6 to 0.8.8, LM Studio 0.4.26 to 0.4.31); the recommendation before it is unchanged.
-51. "NVIDIA / AMD / Vulkan / Metal" -- JA: GPU cell made precise: Jan uses CUDA for NVIDIA and Vulkan for AMD and Intel, Metal on Mac.
-52. "NVIDIA / AMD / Apple Metal" -- JA: GPU cell now names the AMD runtimes (Vulkan, ROCm).
-53. "はい。JanはApache 2.0ライセンスのオープンソースで、無料でダウンロード・使用できます。完全なソースコードは[github.com/janhq/jan](https://..." -- JA: same answer; the markdown link showed as raw brackets because FAQ answers render as HTML, now a real link.
-54. "はい。LM Studioは個人利用でも業務利用でも無料で、ライセンスフォームは不要です（[lmstudio.ai/blog/free-for-work](https://lmstu..." -- JA: same answer with a real link instead of raw markdown, plus the app-terms limit (personal and internal business use).
-55. "はい。JanはNVIDIA、AMD、Vulkan、MetalのGPUに対応しています。LM Studioはllama.cppのVulkanランタイムとLinuxのROCm経由でAM..." -- JA: "Jan lists ... GPU support" replaced by how each app drives AMD GPUs; Vulkan and ROCm statements kept.
-56. "Jan（[jan.ai](https://jan.ai)）はMenlo Researchが開発するオープンソースのデスクトップアプリで、LLMをローカルかつオフラインで実行します。..." -- JA: same answer; raw markdown link converted to a real link.
-57. "BionicはLM Studioの独立したエージェントアプリ（Mac・Windows対応）で、オープンモデルをコーディング、リサーチ、ファイル作業に活用します。ローカルモデルはLM..." -- JA: said Mac and Windows only; LM Studio serves Linux installers too. Added closed source status and dated plan prices.
-58. "LM Studioは閲覧とワンクリックダウンロードができる組み込みストアを備えています。Janはアプリ内でHugging Faceからモデルをダウンロードします。どちらもGGUFモ..." -- JA: the question asks which library is larger and nothing substantiates "larger"; answer now says what each offers and that GGUF files work in both.
-59. "Jan vs LM Studio 2026：该选哪个？ | PromptQuorum" -- ZH: search title was over the locale budget with the site suffix; suffix dropped, wording unchanged.
-60. "两者均免费、可离线运行，支持 Mac、Windows 和 Linux" -- ZH: quick-answer bullet said "work offline" without condition; now says offline after the model download and that Macs need Apple Silicon.
-61. "两者都支持 Windows、macOS 和 Linux；LM Studio 在 Mac 上需要 Apple Silicon（不支持 Intel Mac）" -- ZH: key takeaway implied only LM Studio excludes Intel Macs; Jan documentation says local models do not run on Intel Macs since 0.8.5.
-62. "Jan 支持 MCP（Model Context Protocol）服务器、扩展和插件，并可连接云端模型提供商，一个应用即可在本地模型与前沿模型之间切换。其预览版 Agents 与..." -- ZH: dropped "extensions and plugins" as a user plugin feature (docs show bundled extensions only) and the "Agents and Cowork preview"; Cowork ships only in Jan nightly builds.
-63. "<strong>如果您想要可修改的开源应用，并需要 MCP、扩展以及 Vulkan 或 AMD 的灵活性，请使用 Jan。如果您想要精致的界面和内置模型商店，且无需自定义，请使用 ..." -- ZH: only the version sentence at the end changed (Jan 0.8.6 to 0.8.8, LM Studio 0.4.26 to 0.4.31); the recommendation before it is unchanged.
-64. "NVIDIA / AMD / Vulkan / Metal" -- ZH: GPU cell made precise: Jan uses CUDA for NVIDIA and Vulkan for AMD and Intel, Metal on Mac.
-65. "NVIDIA / AMD / Apple Metal" -- ZH: GPU cell now names the AMD runtimes (Vulkan, ROCm).
-66. "是的。Jan 采用 Apache 2.0 许可证开源，可免费下载和使用；完整源代码在 GitHub 上：[github.com/janhq/jan](https://github...." -- ZH: same answer; the markdown link showed as raw brackets because FAQ answers render as HTML, now a real link.
-67. "可以。LM Studio 个人和工作使用均免费，无需填写许可表单（见 [lmstudio.ai/blog/free-for-work](https://lmstudio.ai/bl..." -- ZH: same answer with a real link instead of raw markdown, plus the app-terms limit (personal and internal business use).
-68. "能。Jan 标明支持 NVIDIA、AMD、Vulkan 和 Metal GPU。LM Studio 通过其 llama.cpp Vulkan 运行时支持 AMD GPU，在 Li..." -- ZH: "Jan lists ... GPU support" replaced by how each app drives AMD GPUs; Vulkan and ROCm statements kept.
-69. "Jan（[jan.ai](https://jan.ai)）是 Menlo Research 推出的开源桌面应用，可在本地离线运行 LLM。它内置兼容 OpenAI 的本地 API ..." -- ZH: same answer; raw markdown link converted to a real link.
-70. "Bionic 是 LM Studio 推出的独立智能体应用（支持 Mac 和 Windows），用开源模型处理编程、研究和文件工作。它通过 LM Studio 运行时运行本地模型，..." -- ZH: said Mac and Windows only; LM Studio serves Linux installers too. Added closed source status and dated plan prices.
-71. "LM Studio 内置商店，可浏览并一键下载。Jan 在应用内从 Hugging Face 下载模型。两者都能运行 GGUF 模型，因此同一模型文件在两个应用中都可使用。" -- ZH: the question asks which library is larger and nothing substantiates "larger"; answer now says what each offers and that GGUF files work in both.
-72. "Jan vs LM Studio 2026: qual usar? | PromptQuorum" -- PT: search title was below the 4.8 gate minimum length (33-38 characters); lengthened to ask which local AI app to use, still a question, no testing claim.
-73. "Jan (Apache 2.0, MCP) vs LM Studio (interface refinada, loja de modelos): ambos gratuitos,..." -- PT: meta description rewritten to fit the locale length budget; same facts (licence, free, offline, three systems, choice question).
-74. "Ambos são gratuitos, funcionam offline e rodam em Mac, Windows e Linux" -- PT: quick-answer bullet said "work offline" without condition; now says offline after the model download and that Macs need Apple Silicon.
-75. "Jan é código aberto sob a licença Apache 2.0; LM Studio é de código fechado, mas gratuito ..." -- PT: key takeaway shortened so it sits on the first mobile screen (Rule 36); licence, open or closed source and free-at-work facts are all kept.
-76. "Ambos rodam em Windows, macOS e Linux; o LM Studio no Mac exige Apple Silicon (sem Macs In..." -- PT: key takeaway implied only LM Studio excludes Intel Macs; Jan documentation says local models do not run on Intel Macs since 0.8.5.
-77. "Jan oferece suporte a servidores MCP (Model Context Protocol), extensões e plugins, e cone..." -- PT: dropped "extensions and plugins" as a user plugin feature (docs show bundled extensions only) and the "Agents and Cowork preview"; Cowork ships only in Jan nightly builds.
-78. "<strong>Use Jan se quiser um app de código aberto que você possa modificar, com MCP, exten..." -- PT: only the version sentence at the end changed (Jan 0.8.6 to 0.8.8, LM Studio 0.4.26 to 0.4.31); the recommendation before it is unchanged.
-79. "NVIDIA / AMD / Vulkan / Metal" -- PT: GPU cell made precise: Jan uses CUDA for NVIDIA and Vulkan for AMD and Intel, Metal on Mac.
-80. "NVIDIA / AMD / Apple Metal" -- PT: GPU cell now names the AMD runtimes (Vulkan, ROCm).
-81. "Sim. O Jan é código aberto sob a licença Apache 2.0 e gratuito para baixar e usar; o códig..." -- PT: same answer; the markdown link showed as raw brackets because FAQ answers render as HTML, now a real link.
-82. "Sim. O LM Studio é gratuito para uso pessoal e profissional, sem formulário de licença (ve..." -- PT: same answer with a real link instead of raw markdown, plus the app-terms limit (personal and internal business use).
-83. "Sim. O Jan indica suporte a GPUs NVIDIA, AMD, Vulkan e Metal. O LM Studio oferece suporte ..." -- PT: "Jan lists ... GPU support" replaced by how each app drives AMD GPUs; Vulkan and ROCm statements kept.
-84. "O Jan ([jan.ai](https://jan.ai)) é um app desktop de código aberto da Menlo Research que e..." -- PT: same answer; raw markdown link converted to a real link.
-85. "O Bionic é um app de agente separado do LM Studio, para Mac e Windows, que usa modelos abe..." -- PT: said Mac and Windows only; LM Studio serves Linux installers too. Added closed source status and dated plan prices.
-86. "O LM Studio oferece uma loja integrada para navegar e baixar em um clique. O Jan baixa mod..." -- PT: the question asks which library is larger and nothing substantiates "larger"; answer now says what each offers and that GGUF files work in both.
-87. "Jan vs LM Studio 2026: ¿cuál usar? | PromptQuorum" -- ES: search title was below the 4.8 gate minimum length (33-38 characters); lengthened to ask which local AI app to use, still a question, no testing claim.
-88. "Jan (Apache 2.0, MCP) vs LM Studio (interfaz pulida, tienda de modelos): ambos gratis, sin..." -- ES: meta description rewritten to fit the locale length budget; same facts (licence, free, offline, three systems, choice question).
-89. "Ambos son gratuitos, funcionan sin conexión y corren en Mac, Windows y Linux" -- ES: quick-answer bullet said "work offline" without condition; now says offline after the model download and that Macs need Apple Silicon.
-90. "Jan es de código abierto con licencia Apache 2.0; LM Studio es de código cerrado, pero gra..." -- ES: key takeaway shortened so it sits on the first mobile screen (Rule 36); licence, open or closed source and free-at-work facts are all kept.
-91. "Ambos funcionan en Windows, macOS y Linux; LM Studio en Mac requiere Apple Silicon (sin Ma..." -- ES: key takeaway implied only LM Studio excludes Intel Macs; Jan documentation says local models do not run on Intel Macs since 0.8.5.
-92. "Jan admite servidores MCP (Model Context Protocol), extensiones y plugins, y se conecta a ..." -- ES: dropped "extensions and plugins" as a user plugin feature (docs show bundled extensions only) and the "Agents and Cowork preview"; Cowork ships only in Jan nightly builds.
-93. "<strong>Usa Jan si quieres una app de código abierto que puedas modificar, con MCP, extens..." -- ES: only the version sentence at the end changed (Jan 0.8.6 to 0.8.8, LM Studio 0.4.26 to 0.4.31); the recommendation before it is unchanged.
-94. "NVIDIA / AMD / Vulkan / Metal" -- ES: GPU cell made precise: Jan uses CUDA for NVIDIA and Vulkan for AMD and Intel, Metal on Mac.
-95. "NVIDIA / AMD / Apple Metal" -- ES: GPU cell now names the AMD runtimes (Vulkan, ROCm).
-96. "Sí. Jan es de código abierto con licencia Apache 2.0 y gratis para descargar y usar; el có..." -- ES: same answer; the markdown link showed as raw brackets because FAQ answers render as HTML, now a real link.
-97. "Sí. LM Studio es gratis para uso personal y profesional, sin formulario de licencia (ver [..." -- ES: same answer with a real link instead of raw markdown, plus the app-terms limit (personal and internal business use).
-98. "Sí. Jan indica soporte para GPU NVIDIA, AMD, Vulkan y Metal. LM Studio admite GPU AMD medi..." -- ES: "Jan lists ... GPU support" replaced by how each app drives AMD GPUs; Vulkan and ROCm statements kept.
-99. "Jan ([jan.ai](https://jan.ai)) es una app de escritorio de código abierto de Menlo Researc..." -- ES: same answer; raw markdown link converted to a real link.
-100. "Bionic es una app de agente independiente de LM Studio, para Mac y Windows, que usa modelo..." -- ES: said Mac and Windows only; LM Studio serves Linux installers too. Added closed source status and dated plan prices.
-101. "LM Studio ofrece una tienda integrada para explorar y descargar en un clic. Jan descarga m..." -- ES: the question asks which library is larger and nothing substantiates "larger"; answer now says what each offers and that GGUF files work in both.
-102. "Jan مقابل LM Studio 2026: أيهما تختار؟ | PromptQuorum" -- AR: search title was below the 4.8 gate minimum length (33-38 characters); lengthened to ask which local AI app to use, still a question, no testing claim.
-103. "⁨Jan⁩ (⁨Apache 2.0⁩ مع ⁨MCP⁩) مقابل ⁨LM Studio⁩ (واجهة مصقولة ومتجر نماذج): كلاهما مجاني و..." -- AR: meta description rewritten to fit the locale length budget; same facts (licence, free, offline, three systems, choice question).
-104. "كلاهما مجاني ويعمل دون اتصال على Mac وWindows وLinux" -- AR: quick-answer bullet said "work offline" without condition; now says offline after the model download and that Macs need Apple Silicon.
-105. "كلاهما يعمل على Windows وmacOS وLinux؛ يتطلب LM Studio على Mac معالج Apple Silicon (لا يدع..." -- AR: key takeaway implied only LM Studio excludes Intel Macs; Jan documentation says local models do not run on Intel Macs since 0.8.5.
-106. "يدعم Jan خوادم MCP (Model Context Protocol) والإضافات، ويتصل بمزوّدي النماذج السحابية، فيت..." -- AR: dropped "extensions and plugins" as a user plugin feature (docs show bundled extensions only) and the "Agents and Cowork preview"; Cowork ships only in Jan nightly builds.
-107. "<strong>استخدم Jan إذا أردت تطبيقاً مفتوح المصدر يمكنك تعديله، مع MCP والإضافات ومرونة Vul..." -- AR: only the version sentence at the end changed (Jan 0.8.6 to 0.8.8, LM Studio 0.4.26 to 0.4.31); the recommendation before it is unchanged.
-108. "NVIDIA / AMD / Vulkan / Metal" -- AR: GPU cell made precise: Jan uses CUDA for NVIDIA and Vulkan for AMD and Intel, Metal on Mac.
-109. "NVIDIA / AMD / Apple Metal" -- AR: GPU cell now names the AMD runtimes (Vulkan, ROCm).
-110. "نعم. Jan مفتوح المصدر بترخيص Apache 2.0 ومجاني للتنزيل والاستخدام؛ الكود المصدري الكامل عل..." -- AR: same answer; the markdown link showed as raw brackets because FAQ answers render as HTML, now a real link.
-111. "نعم. LM Studio مجاني للاستخدام الشخصي والمهني دون نموذج ترخيص (انظر [lmstudio.ai/blog/free..." -- AR: same answer with a real link instead of raw markdown, plus the app-terms limit (personal and internal business use).
-112. "نعم. يذكر Jan دعم وحدات NVIDIA وAMD وVulkan وMetal. ويدعم LM Studio وحدات AMD عبر بيئة lla..." -- AR: "Jan lists ... GPU support" replaced by how each app drives AMD GPUs; Vulkan and ROCm statements kept.
-113. "Jan ([jan.ai](https://jan.ai)) تطبيق سطح مكتب مفتوح المصدر من Menlo Research يشغّل نماذج L..." -- AR: same answer; raw markdown link converted to a real link.
-114. "Bionic تطبيق وكيل مستقل من LM Studio لأنظمة Mac وWindows، يستخدم النماذج المفتوحة في البرم..." -- AR: said Mac and Windows only; LM Studio serves Linux installers too. Added closed source status and dated plan prices.
-115. "يوفر LM Studio متجراً مدمجاً للتصفح والتنزيل بنقرة واحدة. أما Jan فينزّل النماذج من Huggin..." -- AR: the question asks which library is larger and nothing substantiates "larger"; answer now says what each offers and that GGUF files work in both.
-116. "Jan vs LM Studio 2026: 무엇을 선택할까? | PromptQuorum" -- KO: search title was over the locale budget with the site suffix; suffix dropped, wording unchanged.
-117. "Jan(Apache 2.0, MCP)과 LM Studio(세련된 UI, 모델 스토어) 비교: 둘 다 무료·오프라인, Mac/Windows/Linux 지원. 커스터..." -- KO: meta description rewritten to fit the locale length budget; same facts (licence, free, offline, three systems, choice question).
-118. "둘 다 무료이며 오프라인으로 작동하고 Mac, Windows, Linux에서 실행됩니다" -- KO: quick-answer bullet said "work offline" without condition; now says offline after the model download and that Macs need Apple Silicon.
-119. "둘 다 Windows, macOS, Linux에서 실행됩니다. Mac에서 LM Studio는 Apple Silicon이 필요합니다(Intel Mac 미지원)" -- KO: key takeaway implied only LM Studio excludes Intel Macs; Jan documentation says local models do not run on Intel Macs since 0.8.5.
-120. "Jan을 사용하면 소스 코드를 수정하고 확장 기능으로 기능을 추가할 수 있습니다. LM Studio는 앱 안에서 바로 수백 개의 GGUF 모델을 검색하고 다운로드..." -- KO: KO plain-terms box said tools are added with extensions; MCP servers is what Jan documents for adding tools.
-121. "Jan은 MCP(Model Context Protocol) 서버, 확장 기능, 플러그인을 지원하고 클라우드 모델 제공업체에도 연결되므로, 하나의 앱에서 로컬 모델..." -- KO: dropped "extensions and plugins" as a user plugin feature (docs show bundled extensions only) and the "Agents and Cowork preview"; Cowork ships only in Jan nightly builds.
-122. "<strong>수정할 수 있는 오픈 소스 앱이 필요하고 MCP, 확장 기능, Vulkan 또는 AMD 유연성을 원한다면 Jan을 사용하십시오. 세련된 UI와 내장..." -- KO: only the version sentence at the end changed (Jan 0.8.6 to 0.8.8, LM Studio 0.4.26 to 0.4.31); the recommendation before it is unchanged.
-123. "NVIDIA / AMD / Vulkan / Metal" -- KO: GPU cell made precise: Jan uses CUDA for NVIDIA and Vulkan for AMD and Intel, Metal on Mac.
-124. "NVIDIA / AMD / Apple Metal" -- KO: GPU cell now names the AMD runtimes (Vulkan, ROCm).
-125. "예. Jan은 Apache 2.0 라이선스 오픈 소스이며 무료로 내려받아 사용할 수 있습니다. 전체 소스 코드는 GitHub의 [github.com/janhq/j..." -- KO: same answer; the markdown link showed as raw brackets because FAQ answers render as HTML, now a real link.
-126. "예. LM Studio는 개인과 업무 모두 무료이며 라이선스 신청서도 필요하지 않습니다([lmstudio.ai/blog/free-for-work](https://..." -- KO: same answer with a real link instead of raw markdown, plus the app-terms limit (personal and internal business use).
-127. "예. Jan은 NVIDIA, AMD, Vulkan, Metal GPU 지원을 명시합니다. LM Studio는 llama.cpp Vulkan 런타임을 통해, 그리고..." -- KO: "Jan lists ... GPU support" replaced by how each app drives AMD GPUs; Vulkan and ROCm statements kept.
-128. "Jan([jan.ai](https://jan.ai))은 Menlo Research가 만든 오픈 소스 데스크톱 앱으로, LLM을 로컬에서 오프라인으로 실행합니다. ..." -- KO: same answer; raw markdown link converted to a real link.
-129. "Bionic은 LM Studio의 별도 에이전트 앱(Mac, Windows)으로, 오픈 모델을 코딩, 리서치, 파일 작업에 활용합니다. 로컬 모델은 LM Stud..." -- KO: said Mac and Windows only; LM Studio serves Linux installers too. Added closed source status and dated plan prices.
-130. "LM Studio는 탐색과 원클릭 다운로드가 가능한 내장 스토어를 제공합니다. Jan은 앱 안에서 Hugging Face의 모델을 내려받습니다. 둘 다 GGUF ..." -- KO: the question asks which library is larger and nothing substantiates "larger"; answer now says what each offers and that GGUF files work in both.
+3. "Beide sind kostenlos, arbeiten offline und laufen unter Mac, Windows und Linux" -- DE: quick-answer bullet said "work offline" without condition; now says offline after the model download and that Macs need Apple Silicon.
+4. "Les deux sont gratuits, fonctionnent hors ligne et tournent sous Mac, Windows et Linux" -- FR: quick-answer bullet said "work offline" without condition; now says offline after the model download and that Macs need Apple Silicon.
+5. "両方とも無料でオフライン動作し、Mac・Windows・Linuxに対応" -- JA: quick-answer bullet said "work offline" without condition; now says offline after the model download and that Macs need Apple Silicon.
+6. "两者均免费、可离线运行，支持 Mac、Windows 和 Linux" -- ZH: quick-answer bullet said "work offline" without condition; now says offline after the model download and that Macs need Apple Silicon.
+7. "Jan is open source under the Apache 2.0 license; LM Studio is closed-source but free to us..." -- EN: key takeaway shortened so it sits on the first mobile screen (Rule 36); licence, open or closed source and free-at-work facts are all kept.
+8. "Both run on Windows, macOS and Linux; LM Studio on Mac requires Apple Silicon (no Intel Ma..." -- EN: key takeaway implied only LM Studio excludes Intel Macs; Jan documentation says local models do not run on Intel Macs since 0.8.5.
+9. "Jan supports MCP (Model Context Protocol) servers, extensions and plugins, and connects to..." -- EN: dropped "extensions and plugins" as a user plugin feature (docs show bundled extensions only) and the "Agents and Cowork preview"; Cowork ships only in Jan nightly builds.
+10. "<strong>Use Jan if you want an open-source app you can modify, with MCP, extensions and Vu..." -- EN: only the version sentence at the end changed (Jan 0.8.6 to 0.8.8, LM Studio 0.4.26 to 0.4.31); the recommendation before it is unchanged.
+11. "NVIDIA / AMD / Vulkan / Metal" -- EN: GPU cell made precise: Jan uses CUDA for NVIDIA and Vulkan for AMD and Intel, Metal on Mac.
+12. "NVIDIA / AMD / Apple Metal" -- EN: GPU cell now names the AMD runtimes (Vulkan, ROCm).
+13. "Yes. Jan is open source under the Apache 2.0 license and free to download and use; the ful..." -- EN: same answer; the markdown link showed as raw brackets because FAQ answers render as HTML, now a real link.
+14. "Yes. LM Studio is free for personal and work use, with no license form needed (see [lmstud..." -- EN: same answer with a real link instead of raw markdown, plus the app-terms limit (personal and internal business use).
+15. "Yes. Jan lists NVIDIA, AMD, Vulkan and Metal GPU support. LM Studio supports AMD GPUs thro..." -- EN: "Jan lists ... GPU support" replaced by how each app drives AMD GPUs; Vulkan and ROCm statements kept.
+16. "Jan ([jan.ai](https://jan.ai)) is an open-source desktop app from Menlo Research that runs..." -- EN: same answer; raw markdown link converted to a real link.
+17. "Bionic is a separate LM Studio agent app for Mac and Windows that uses open models for cod..." -- EN: said Mac and Windows only; LM Studio serves Linux installers too. Added closed source status and dated plan prices.
+18. "LM Studio offers a built-in store for browsing and one-click downloads. Jan downloads mode..." -- EN: the question asks which library is larger and nothing substantiates "larger"; answer now says what each offers and that GGUF files work in both.
+19. "Jan vs LM Studio 2026: Was wählen? | PromptQuorum" -- DE: search title was below the 4.8 gate minimum length (33-38 characters); lengthened to ask which local AI app to use, still a question, no testing claim.
+20. "Jan (Apache 2.0, MCP) vs LM Studio (ausgefeilte Oberfläche, Modellshop): beide kostenlos, ..." -- DE: meta description rewritten to fit the locale length budget; same facts (licence, free, offline, three systems, choice question).
+21. "Beide sind kostenlos, arbeiten offline und laufen unter Mac, Windows und Linux" -- nested quick-answer copy inside the EN block: replaced with the third bullet of its own locale block (offline after model download, Macs need Apple Silicon).
+22. "Jan ist Open Source unter der Apache-2.0-Lizenz; LM Studio ist Closed Source, aber privat ..." -- DE: key takeaway shortened so it sits on the first mobile screen (Rule 36); licence, open or closed source and free-at-work facts are all kept.
+23. "Beide laufen unter Windows, macOS und Linux; LM Studio benötigt auf dem Mac Apple Silicon ..." -- DE: key takeaway implied only LM Studio excludes Intel Macs; Jan documentation says local models do not run on Intel Macs since 0.8.5.
+24. "Jan unterstützt MCP-Server (Model Context Protocol), Erweiterungen und Plugins und verbind..." -- DE: dropped "extensions and plugins" as a user plugin feature (docs show bundled extensions only) and the "Agents and Cowork preview"; Cowork ships only in Jan nightly builds.
+25. "<strong>Nutzen Sie Jan, wenn Sie eine Open-Source-App wünschen, die Sie anpassen können, m..." -- DE: only the version sentence at the end changed (Jan 0.8.6 to 0.8.8, LM Studio 0.4.26 to 0.4.31); the recommendation before it is unchanged.
+26. "NVIDIA / AMD / Vulkan / Metal" -- DE: GPU cell made precise: Jan uses CUDA for NVIDIA and Vulkan for AMD and Intel, Metal on Mac.
+27. "NVIDIA / AMD / Apple Metal" -- DE: GPU cell now names the AMD runtimes (Vulkan, ROCm).
+28. "Ja. Jan ist Open Source unter der Apache-2.0-Lizenz und kostenlos herunterzuladen und zu n..." -- DE: same answer; the markdown link showed as raw brackets because FAQ answers render as HTML, now a real link.
+29. "Ja. LM Studio ist für private und berufliche Nutzung kostenlos, ein Lizenzformular ist nic..." -- DE: same answer with a real link instead of raw markdown, plus the app-terms limit (personal and internal business use).
+30. "Ja. Jan nennt Unterstützung für NVIDIA-, AMD-, Vulkan- und Metal-GPUs. LM Studio unterstüt..." -- DE: "Jan lists ... GPU support" replaced by how each app drives AMD GPUs; Vulkan and ROCm statements kept.
+31. "Jan ([jan.ai](https://jan.ai)) ist eine Open-Source-Desktop-App von Menlo Research, die LL..." -- DE: same answer; raw markdown link converted to a real link.
+32. "Bionic ist eine eigenständige Agent-App von LM Studio für Mac und Windows, die offene Mode..." -- DE: said Mac and Windows only; LM Studio serves Linux installers too. Added closed source status and dated plan prices.
+33. "LM Studio bietet einen integrierten Shop zum Durchsuchen und für Ein-Klick-Downloads. Jan ..." -- DE: the question asks which library is larger and nothing substantiates "larger"; answer now says what each offers and that GGUF files work in both.
+34. "Jan ou LM Studio 2026 : que choisir ? | PromptQuorum" -- FR: search title was below the 4.8 gate minimum length (33-38 characters); lengthened to ask which local AI app to use, still a question, no testing claim.
+35. "Jan (Apache 2.0, MCP) vs LM Studio (interface soignée, boutique de modèles) : gratuits, ho..." -- FR: meta description rewritten to fit the locale length budget; same facts (licence, free, offline, three systems, choice question).
+36. "Les deux sont gratuits, fonctionnent hors ligne et tournent sous Mac, Windows et Linux" -- nested quick-answer copy inside the EN block: replaced with the third bullet of its own locale block (offline after model download, Macs need Apple Silicon).
+37. "Jan est open source sous licence Apache 2.0 ; LM Studio est à code fermé mais gratuit, à l..." -- FR: key takeaway shortened so it sits on the first mobile screen (Rule 36); licence, open or closed source and free-at-work facts are all kept.
+38. "Les deux fonctionnent sous Windows, macOS et Linux ; LM Studio sur Mac exige Apple Silicon..." -- FR: key takeaway implied only LM Studio excludes Intel Macs; Jan documentation says local models do not run on Intel Macs since 0.8.5.
+39. "Jan prend en charge les serveurs MCP (Model Context Protocol), les extensions et les plugi..." -- FR: dropped "extensions and plugins" as a user plugin feature (docs show bundled extensions only) and the "Agents and Cowork preview"; Cowork ships only in Jan nightly builds.
+40. "<strong>Utilisez Jan si vous voulez une application open source modifiable, avec MCP, exte..." -- FR: only the version sentence at the end changed (Jan 0.8.6 to 0.8.8, LM Studio 0.4.26 to 0.4.31); the recommendation before it is unchanged.
+41. "NVIDIA / AMD / Vulkan / Metal" -- FR: GPU cell made precise: Jan uses CUDA for NVIDIA and Vulkan for AMD and Intel, Metal on Mac.
+42. "NVIDIA / AMD / Apple Metal" -- FR: GPU cell now names the AMD runtimes (Vulkan, ROCm).
+43. "Oui. Jan est open source sous licence Apache 2.0 et gratuit à télécharger et à utiliser ; ..." -- FR: same answer; the markdown link showed as raw brackets because FAQ answers render as HTML, now a real link.
+44. "Oui. LM Studio est gratuit pour un usage personnel et professionnel, sans formulaire de li..." -- FR: same answer with a real link instead of raw markdown, plus the app-terms limit (personal and internal business use).
+45. "Oui. Jan indique prendre en charge les GPU NVIDIA, AMD, Vulkan et Metal. LM Studio prend e..." -- FR: "Jan lists ... GPU support" replaced by how each app drives AMD GPUs; Vulkan and ROCm statements kept.
+46. "Jan ([jan.ai](https://jan.ai)) est une application de bureau open source de Menlo Research..." -- FR: same answer; raw markdown link converted to a real link.
+47. "Bionic est une application d\'agent distincte de LM Studio, pour Mac et Windows, qui utili..." -- FR: said Mac and Windows only; LM Studio serves Linux installers too. Added closed source status and dated plan prices.
+48. "LM Studio propose une boutique intégrée pour parcourir et télécharger en un clic. Jan télé..." -- FR: the question asks which library is larger and nothing substantiates "larger"; answer now says what each offers and that GGUF files work in both.
+49. "Jan vs LM Studio 2026：どちらを選ぶ？ | PromptQuorum" -- JA: search title was over the locale budget with the site suffix; suffix dropped, wording unchanged.
+50. "両方とも無料でオフライン動作し、Mac・Windows・Linuxに対応" -- nested quick-answer copy inside the EN block: replaced with the third bullet of its own locale block (offline after model download, Macs need Apple Silicon).
+51. "JanはApache 2.0ライセンスのオープンソース。LM Studioはクローズドソースですが、個人利用も業務利用も無料です" -- JA: key takeaway shortened so it sits on the first mobile screen (Rule 36); licence, open or closed source and free-at-work facts are all kept.
+52. "どちらもWindows、macOS、Linuxで動作します。MacではLM StudioにApple Siliconが必要です（Intel Macは非対応）" -- JA: key takeaway implied only LM Studio excludes Intel Macs; Jan documentation says local models do not run on Intel Macs since 0.8.5.
+53. "JanはMCP（Model Context Protocol）サーバー、拡張機能、プラグインに対応し、クラウドモデルプロバイダーにも接続できるため、1つのアプリでローカルモデルと最..." -- JA: dropped "extensions and plugins" as a user plugin feature (docs show bundled extensions only) and the "Agents and Cowork preview"; Cowork ships only in Jan nightly builds.
+54. "<strong>改変できるオープンソースのアプリが欲しく、MCP・拡張機能・VulkanやAMDの柔軟性を求めるならJanを使用してください。洗練されたUIと組み込みモデルストアを..." -- JA: only the version sentence at the end changed (Jan 0.8.6 to 0.8.8, LM Studio 0.4.26 to 0.4.31); the recommendation before it is unchanged.
+55. "NVIDIA / AMD / Vulkan / Metal" -- JA: GPU cell made precise: Jan uses CUDA for NVIDIA and Vulkan for AMD and Intel, Metal on Mac.
+56. "NVIDIA / AMD / Apple Metal" -- JA: GPU cell now names the AMD runtimes (Vulkan, ROCm).
+57. "はい。JanはApache 2.0ライセンスのオープンソースで、無料でダウンロード・使用できます。完全なソースコードは[github.com/janhq/jan](https://..." -- JA: same answer; the markdown link showed as raw brackets because FAQ answers render as HTML, now a real link.
+58. "はい。LM Studioは個人利用でも業務利用でも無料で、ライセンスフォームは不要です（[lmstudio.ai/blog/free-for-work](https://lmstu..." -- JA: same answer with a real link instead of raw markdown, plus the app-terms limit (personal and internal business use).
+59. "はい。JanはNVIDIA、AMD、Vulkan、MetalのGPUに対応しています。LM Studioはllama.cppのVulkanランタイムとLinuxのROCm経由でAM..." -- JA: "Jan lists ... GPU support" replaced by how each app drives AMD GPUs; Vulkan and ROCm statements kept.
+60. "Jan（[jan.ai](https://jan.ai)）はMenlo Researchが開発するオープンソースのデスクトップアプリで、LLMをローカルかつオフラインで実行します。..." -- JA: same answer; raw markdown link converted to a real link.
+61. "BionicはLM Studioの独立したエージェントアプリ（Mac・Windows対応）で、オープンモデルをコーディング、リサーチ、ファイル作業に活用します。ローカルモデルはLM..." -- JA: said Mac and Windows only; LM Studio serves Linux installers too. Added closed source status and dated plan prices.
+62. "LM Studioは閲覧とワンクリックダウンロードができる組み込みストアを備えています。Janはアプリ内でHugging Faceからモデルをダウンロードします。どちらもGGUFモ..." -- JA: the question asks which library is larger and nothing substantiates "larger"; answer now says what each offers and that GGUF files work in both.
+63. "Jan vs LM Studio 2026：该选哪个？ | PromptQuorum" -- ZH: search title was over the locale budget with the site suffix; suffix dropped, wording unchanged.
+64. "两者均免费、可离线运行，支持 Mac、Windows 和 Linux" -- nested quick-answer copy inside the EN block: replaced with the third bullet of its own locale block (offline after model download, Macs need Apple Silicon).
+65. "两者都支持 Windows、macOS 和 Linux；LM Studio 在 Mac 上需要 Apple Silicon（不支持 Intel Mac）" -- ZH: key takeaway implied only LM Studio excludes Intel Macs; Jan documentation says local models do not run on Intel Macs since 0.8.5.
+66. "Jan 支持 MCP（Model Context Protocol）服务器、扩展和插件，并可连接云端模型提供商，一个应用即可在本地模型与前沿模型之间切换。其预览版 Agents 与..." -- ZH: dropped "extensions and plugins" as a user plugin feature (docs show bundled extensions only) and the "Agents and Cowork preview"; Cowork ships only in Jan nightly builds.
+67. "<strong>如果您想要可修改的开源应用，并需要 MCP、扩展以及 Vulkan 或 AMD 的灵活性，请使用 Jan。如果您想要精致的界面和内置模型商店，且无需自定义，请使用 ..." -- ZH: only the version sentence at the end changed (Jan 0.8.6 to 0.8.8, LM Studio 0.4.26 to 0.4.31); the recommendation before it is unchanged.
+68. "NVIDIA / AMD / Vulkan / Metal" -- ZH: GPU cell made precise: Jan uses CUDA for NVIDIA and Vulkan for AMD and Intel, Metal on Mac.
+69. "NVIDIA / AMD / Apple Metal" -- ZH: GPU cell now names the AMD runtimes (Vulkan, ROCm).
+70. "是的。Jan 采用 Apache 2.0 许可证开源，可免费下载和使用；完整源代码在 GitHub 上：[github.com/janhq/jan](https://github...." -- ZH: same answer; the markdown link showed as raw brackets because FAQ answers render as HTML, now a real link.
+71. "可以。LM Studio 个人和工作使用均免费，无需填写许可表单（见 [lmstudio.ai/blog/free-for-work](https://lmstudio.ai/bl..." -- ZH: same answer with a real link instead of raw markdown, plus the app-terms limit (personal and internal business use).
+72. "能。Jan 标明支持 NVIDIA、AMD、Vulkan 和 Metal GPU。LM Studio 通过其 llama.cpp Vulkan 运行时支持 AMD GPU，在 Li..." -- ZH: "Jan lists ... GPU support" replaced by how each app drives AMD GPUs; Vulkan and ROCm statements kept.
+73. "Jan（[jan.ai](https://jan.ai)）是 Menlo Research 推出的开源桌面应用，可在本地离线运行 LLM。它内置兼容 OpenAI 的本地 API ..." -- ZH: same answer; raw markdown link converted to a real link.
+74. "Bionic 是 LM Studio 推出的独立智能体应用（支持 Mac 和 Windows），用开源模型处理编程、研究和文件工作。它通过 LM Studio 运行时运行本地模型，..." -- ZH: said Mac and Windows only; LM Studio serves Linux installers too. Added closed source status and dated plan prices.
+75. "LM Studio 内置商店，可浏览并一键下载。Jan 在应用内从 Hugging Face 下载模型。两者都能运行 GGUF 模型，因此同一模型文件在两个应用中都可使用。" -- ZH: the question asks which library is larger and nothing substantiates "larger"; answer now says what each offers and that GGUF files work in both.
+76. "Jan vs LM Studio 2026: qual usar? | PromptQuorum" -- PT: search title was below the 4.8 gate minimum length (33-38 characters); lengthened to ask which local AI app to use, still a question, no testing claim.
+77. "Jan (Apache 2.0, MCP) vs LM Studio (interface refinada, loja de modelos): ambos gratuitos,..." -- PT: meta description rewritten to fit the locale length budget; same facts (licence, free, offline, three systems, choice question).
+78. "Ambos são gratuitos, funcionam offline e rodam em Mac, Windows e Linux" -- PT: quick-answer bullet said "work offline" without condition; now says offline after the model download and that Macs need Apple Silicon.
+79. "Jan é código aberto sob a licença Apache 2.0; LM Studio é de código fechado, mas gratuito ..." -- PT: key takeaway shortened so it sits on the first mobile screen (Rule 36); licence, open or closed source and free-at-work facts are all kept.
+80. "Ambos rodam em Windows, macOS e Linux; o LM Studio no Mac exige Apple Silicon (sem Macs In..." -- PT: key takeaway implied only LM Studio excludes Intel Macs; Jan documentation says local models do not run on Intel Macs since 0.8.5.
+81. "Jan oferece suporte a servidores MCP (Model Context Protocol), extensões e plugins, e cone..." -- PT: dropped "extensions and plugins" as a user plugin feature (docs show bundled extensions only) and the "Agents and Cowork preview"; Cowork ships only in Jan nightly builds.
+82. "<strong>Use Jan se quiser um app de código aberto que você possa modificar, com MCP, exten..." -- PT: only the version sentence at the end changed (Jan 0.8.6 to 0.8.8, LM Studio 0.4.26 to 0.4.31); the recommendation before it is unchanged.
+83. "NVIDIA / AMD / Vulkan / Metal" -- PT: GPU cell made precise: Jan uses CUDA for NVIDIA and Vulkan for AMD and Intel, Metal on Mac.
+84. "NVIDIA / AMD / Apple Metal" -- PT: GPU cell now names the AMD runtimes (Vulkan, ROCm).
+85. "Sim. O Jan é código aberto sob a licença Apache 2.0 e gratuito para baixar e usar; o códig..." -- PT: same answer; the markdown link showed as raw brackets because FAQ answers render as HTML, now a real link.
+86. "Sim. O LM Studio é gratuito para uso pessoal e profissional, sem formulário de licença (ve..." -- PT: same answer with a real link instead of raw markdown, plus the app-terms limit (personal and internal business use).
+87. "Sim. O Jan indica suporte a GPUs NVIDIA, AMD, Vulkan e Metal. O LM Studio oferece suporte ..." -- PT: "Jan lists ... GPU support" replaced by how each app drives AMD GPUs; Vulkan and ROCm statements kept.
+88. "O Jan ([jan.ai](https://jan.ai)) é um app desktop de código aberto da Menlo Research que e..." -- PT: same answer; raw markdown link converted to a real link.
+89. "O Bionic é um app de agente separado do LM Studio, para Mac e Windows, que usa modelos abe..." -- PT: said Mac and Windows only; LM Studio serves Linux installers too. Added closed source status and dated plan prices.
+90. "O LM Studio oferece uma loja integrada para navegar e baixar em um clique. O Jan baixa mod..." -- PT: the question asks which library is larger and nothing substantiates "larger"; answer now says what each offers and that GGUF files work in both.
+91. "Jan vs LM Studio 2026: ¿cuál usar? | PromptQuorum" -- ES: search title was below the 4.8 gate minimum length (33-38 characters); lengthened to ask which local AI app to use, still a question, no testing claim.
+92. "Jan (Apache 2.0, MCP) vs LM Studio (interfaz pulida, tienda de modelos): ambos gratis, sin..." -- ES: meta description rewritten to fit the locale length budget; same facts (licence, free, offline, three systems, choice question).
+93. "Ambos son gratuitos, funcionan sin conexión y corren en Mac, Windows y Linux" -- ES: quick-answer bullet said "work offline" without condition; now says offline after the model download and that Macs need Apple Silicon.
+94. "Jan es de código abierto con licencia Apache 2.0; LM Studio es de código cerrado, pero gra..." -- ES: key takeaway shortened so it sits on the first mobile screen (Rule 36); licence, open or closed source and free-at-work facts are all kept.
+95. "Ambos funcionan en Windows, macOS y Linux; LM Studio en Mac requiere Apple Silicon (sin Ma..." -- ES: key takeaway implied only LM Studio excludes Intel Macs; Jan documentation says local models do not run on Intel Macs since 0.8.5.
+96. "Jan admite servidores MCP (Model Context Protocol), extensiones y plugins, y se conecta a ..." -- ES: dropped "extensions and plugins" as a user plugin feature (docs show bundled extensions only) and the "Agents and Cowork preview"; Cowork ships only in Jan nightly builds.
+97. "<strong>Usa Jan si quieres una app de código abierto que puedas modificar, con MCP, extens..." -- ES: only the version sentence at the end changed (Jan 0.8.6 to 0.8.8, LM Studio 0.4.26 to 0.4.31); the recommendation before it is unchanged.
+98. "NVIDIA / AMD / Vulkan / Metal" -- ES: GPU cell made precise: Jan uses CUDA for NVIDIA and Vulkan for AMD and Intel, Metal on Mac.
+99. "NVIDIA / AMD / Apple Metal" -- ES: GPU cell now names the AMD runtimes (Vulkan, ROCm).
+100. "Sí. Jan es de código abierto con licencia Apache 2.0 y gratis para descargar y usar; el có..." -- ES: same answer; the markdown link showed as raw brackets because FAQ answers render as HTML, now a real link.
+101. "Sí. LM Studio es gratis para uso personal y profesional, sin formulario de licencia (ver [..." -- ES: same answer with a real link instead of raw markdown, plus the app-terms limit (personal and internal business use).
+102. "Sí. Jan indica soporte para GPU NVIDIA, AMD, Vulkan y Metal. LM Studio admite GPU AMD medi..." -- ES: "Jan lists ... GPU support" replaced by how each app drives AMD GPUs; Vulkan and ROCm statements kept.
+103. "Jan ([jan.ai](https://jan.ai)) es una app de escritorio de código abierto de Menlo Researc..." -- ES: same answer; raw markdown link converted to a real link.
+104. "Bionic es una app de agente independiente de LM Studio, para Mac y Windows, que usa modelo..." -- ES: said Mac and Windows only; LM Studio serves Linux installers too. Added closed source status and dated plan prices.
+105. "LM Studio ofrece una tienda integrada para explorar y descargar en un clic. Jan descarga m..." -- ES: the question asks which library is larger and nothing substantiates "larger"; answer now says what each offers and that GGUF files work in both.
+106. "Jan مقابل LM Studio 2026: أيهما تختار؟ | PromptQuorum" -- AR: search title was below the 4.8 gate minimum length (33-38 characters); lengthened to ask which local AI app to use, still a question, no testing claim.
+107. "⁨Jan⁩ (⁨Apache 2.0⁩ مع ⁨MCP⁩) مقابل ⁨LM Studio⁩ (واجهة مصقولة ومتجر نماذج): كلاهما مجاني و..." -- AR: meta description rewritten to fit the locale length budget; same facts (licence, free, offline, three systems, choice question).
+108. "كلاهما مجاني ويعمل دون اتصال على Mac وWindows وLinux" -- AR: quick-answer bullet said "work offline" without condition; now says offline after the model download and that Macs need Apple Silicon.
+109. "كلاهما يعمل على Windows وmacOS وLinux؛ يتطلب LM Studio على Mac معالج Apple Silicon (لا يدع..." -- AR: key takeaway implied only LM Studio excludes Intel Macs; Jan documentation says local models do not run on Intel Macs since 0.8.5.
+110. "يدعم Jan خوادم MCP (Model Context Protocol) والإضافات، ويتصل بمزوّدي النماذج السحابية، فيت..." -- AR: dropped "extensions and plugins" as a user plugin feature (docs show bundled extensions only) and the "Agents and Cowork preview"; Cowork ships only in Jan nightly builds.
+111. "للمطورين الراغبين في البناء فوق التطبيق، يمثل الكود المفتوح لـ Jan ميزة مهمة. أما للجميع، ..." -- AR: translation error fixed, "for everyone" corrected to "for everyone else" as in EN.
+112. "<strong>استخدم Jan إذا أردت تطبيقاً مفتوح المصدر يمكنك تعديله، مع MCP والإضافات ومرونة Vul..." -- AR: only the version sentence at the end changed (Jan 0.8.6 to 0.8.8, LM Studio 0.4.26 to 0.4.31); the recommendation before it is unchanged.
+113. "NVIDIA / AMD / Vulkan / Metal" -- AR: GPU cell made precise: Jan uses CUDA for NVIDIA and Vulkan for AMD and Intel, Metal on Mac.
+114. "NVIDIA / AMD / Apple Metal" -- AR: GPU cell now names the AMD runtimes (Vulkan, ROCm).
+115. "نعم. Jan مفتوح المصدر بترخيص Apache 2.0 ومجاني للتنزيل والاستخدام؛ الكود المصدري الكامل عل..." -- AR: same answer; the markdown link showed as raw brackets because FAQ answers render as HTML, now a real link.
+116. "نعم. LM Studio مجاني للاستخدام الشخصي والمهني دون نموذج ترخيص (انظر [lmstudio.ai/blog/free..." -- AR: same answer with a real link instead of raw markdown, plus the app-terms limit (personal and internal business use).
+117. "نعم. يذكر Jan دعم وحدات NVIDIA وAMD وVulkan وMetal. ويدعم LM Studio وحدات AMD عبر بيئة lla..." -- AR: "Jan lists ... GPU support" replaced by how each app drives AMD GPUs; Vulkan and ROCm statements kept.
+118. "Jan ([jan.ai](https://jan.ai)) تطبيق سطح مكتب مفتوح المصدر من Menlo Research يشغّل نماذج L..." -- AR: same answer; raw markdown link converted to a real link.
+119. "Bionic تطبيق وكيل مستقل من LM Studio لأنظمة Mac وWindows، يستخدم النماذج المفتوحة في البرم..." -- AR: said Mac and Windows only; LM Studio serves Linux installers too. Added closed source status and dated plan prices.
+120. "يوفر LM Studio متجراً مدمجاً للتصفح والتنزيل بنقرة واحدة. أما Jan فينزّل النماذج من Huggin..." -- AR: the question asks which library is larger and nothing substantiates "larger"; answer now says what each offers and that GGUF files work in both.
+121. "Jan vs LM Studio 2026: 무엇을 선택할까? | PromptQuorum" -- KO: search title was over the locale budget with the site suffix; suffix dropped, wording unchanged.
+122. "Jan(Apache 2.0, MCP)과 LM Studio(세련된 UI, 모델 스토어) 비교: 둘 다 무료·오프라인, Mac/Windows/Linux 지원. 커스터..." -- KO: meta description rewritten to fit the locale length budget; same facts (licence, free, offline, three systems, choice question).
+123. "둘 다 무료이며 오프라인으로 작동하고 Mac, Windows, Linux에서 실행됩니다" -- KO: quick-answer bullet said "work offline" without condition; now says offline after the model download and that Macs need Apple Silicon.
+124. "둘 다 Windows, macOS, Linux에서 실행됩니다. Mac에서 LM Studio는 Apple Silicon이 필요합니다(Intel Mac 미지원)" -- KO: key takeaway implied only LM Studio excludes Intel Macs; Jan documentation says local models do not run on Intel Macs since 0.8.5.
+125. "Jan을 사용하면 소스 코드를 수정하고 확장 기능으로 기능을 추가할 수 있습니다. LM Studio는 앱 안에서 바로 수백 개의 GGUF 모델을 검색하고 다운로드..." -- KO: KO plain-terms box said tools are added with extensions (MCP servers is what Jan documents) and gave an unsourced "hundreds of" GGUF models that EN never said.
+126. "Jan은 MCP(Model Context Protocol) 서버, 확장 기능, 플러그인을 지원하고 클라우드 모델 제공업체에도 연결되므로, 하나의 앱에서 로컬 모델..." -- KO: dropped "extensions and plugins" as a user plugin feature (docs show bundled extensions only) and the "Agents and Cowork preview"; Cowork ships only in Jan nightly builds.
+127. "<strong>수정할 수 있는 오픈 소스 앱이 필요하고 MCP, 확장 기능, Vulkan 또는 AMD 유연성을 원한다면 Jan을 사용하십시오. 세련된 UI와 내장..." -- KO: only the version sentence at the end changed (Jan 0.8.6 to 0.8.8, LM Studio 0.4.26 to 0.4.31); the recommendation before it is unchanged.
+128. "NVIDIA / AMD / Vulkan / Metal" -- KO: GPU cell made precise: Jan uses CUDA for NVIDIA and Vulkan for AMD and Intel, Metal on Mac.
+129. "NVIDIA / AMD / Apple Metal" -- KO: GPU cell now names the AMD runtimes (Vulkan, ROCm).
+130. "예. Jan은 Apache 2.0 라이선스 오픈 소스이며 무료로 내려받아 사용할 수 있습니다. 전체 소스 코드는 GitHub의 [github.com/janhq/j..." -- KO: same answer; the markdown link showed as raw brackets because FAQ answers render as HTML, now a real link.
+131. "예. LM Studio는 개인과 업무 모두 무료이며 라이선스 신청서도 필요하지 않습니다([lmstudio.ai/blog/free-for-work](https://..." -- KO: same answer with a real link instead of raw markdown, plus the app-terms limit (personal and internal business use).
+132. "예. Jan은 NVIDIA, AMD, Vulkan, Metal GPU 지원을 명시합니다. LM Studio는 llama.cpp Vulkan 런타임을 통해, 그리고..." -- KO: "Jan lists ... GPU support" replaced by how each app drives AMD GPUs; Vulkan and ROCm statements kept.
+133. "Jan([jan.ai](https://jan.ai))은 Menlo Research가 만든 오픈 소스 데스크톱 앱으로, LLM을 로컬에서 오프라인으로 실행합니다. ..." -- KO: same answer; raw markdown link converted to a real link.
+134. "Bionic은 LM Studio의 별도 에이전트 앱(Mac, Windows)으로, 오픈 모델을 코딩, 리서치, 파일 작업에 활용합니다. 로컬 모델은 LM Stud..." -- KO: said Mac and Windows only; LM Studio serves Linux installers too. Added closed source status and dated plan prices.
+135. "LM Studio는 탐색과 원클릭 다운로드가 가능한 내장 스토어를 제공합니다. Jan은 앱 안에서 Hugging Face의 모델을 내려받습니다. 둘 다 GGUF ..." -- KO: the question asks which library is larger and nothing substantiates "larger"; answer now says what each offers and that GGUF files work in both.
