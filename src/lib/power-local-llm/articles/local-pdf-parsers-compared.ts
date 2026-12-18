@@ -1154,7 +1154,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'RAG & Document Chat',
     heroImage: '/images/local-pdf-parsers-compared-hero-es.webp',
     title: `Analizadores de PDF locales comparados (2026): Docling, Marker, MinerU, OpenDataLoader PDF y más`,
-    seoTitle: `Analizadores de PDF locales 2026: comparativa de OCRAnalizadores de PDF locales 2026: comparativa de OCR`,
+    seoTitle: `Analizadores de PDF locales 2026: comparativa de OCR`,
     intro: `Las herramientas que convierten PDF y documentos de oficina en texto que un modelo de lenguaje puede usar no son todas el mismo tipo de producto: algunas son bibliotecas de análisis, otras son editores de PDF o SDK comerciales. Esta guía compara ${PP_TOTAL} herramientas en una sola tabla, generada con los mismos datos que la reseña de PromptQuorum de cada una: formatos de entrada y salida, OCR, extracción de tablas, cajas delimitadoras, lenguajes compatibles y MCP, tal como cada proyecto los documenta. PromptQuorum no ha probado ni medido ninguna de ellas.`,
     metaDescription: `Compara ${PP_TOTAL} analizadores de PDF locales: Docling, Marker, MinerU, OpenDataLoader PDF y más. Formatos, OCR, tablas y licencias según su documentación.`,
     twitterDescription: `Analizadores de PDF locales comparados: formatos de entrada y salida, OCR, extracción de tablas, cajas delimitadoras, MCP y licencias, según la documentación de cada proyecto.`,
