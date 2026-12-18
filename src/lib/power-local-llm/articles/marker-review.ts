@@ -355,6 +355,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Eignet sich Marker für Mittelstandsunternehmen?', a: 'Für mittelständische Unternehmen kann der lokale Betrieb sinnvoll sein: Bei lokalem Betrieb ohne --use_llm werden Dokumente standardmäßig auf dem eigenen System verarbeitet, und es fallen keine API-Gebühren an. Prüfen Sie vorab die Lizenz der Modellgewichte: Oberhalb von 5 Mio. USD Vorjahresumsatz oder Gesamtfinanzierung ist eine kommerzielle Lizenz von Datalab nötig. Unabhängig vom Umsatz ist jede Nutzung untersagt, wenn Ihr Unternehmen ein mit Datalab oder verbundenen Unternehmen konkurrierendes Produkt anbietet. Python 3.10+ muss in der IT-Infrastruktur vorhanden sein.' },
           { q: 'Wie unterscheidet sich Marker von Unstructured?', a: 'Marker erzeugt sauberes Markdown mit Layout-Erhalt und nutzt je nach Modus Indra-ONNX- oder Surya-Modelle für die OCR. Unstructured gibt JSON-Elemente aus und unterstützt ein breiteres Formatspektrum (inkl. E-Mails), benötigt aber typischerweise Tesseract und Poppler für lokale OCR und PDF-Verarbeitung.' },
           { q: 'Wie wandle ich ein PDF mit marker_single in MD um?', a: 'Führen Sie `marker_single bericht.pdf --output_format markdown --output_dir ausgabe/` aus. Der Befehl schreibt eine .md-Datei samt extrahierter Bilder; mit `--mode fast` läuft er ohne Modellserver auf der CPU, `--page_range` begrenzt die Seiten.' },
+          { q: 'Verarbeitet Marker deutschsprachige PDFs?', a: `Laut README konvertiert Marker Dateien in allen Sprachen. Im Modus \`fast\` (Standard auf CPU) kommt Indra OCR zum Einsatz, das laut eigener README Sprachen mit lateinischer Schrift unterstützt und Deutsch nicht zu den Sprachen mit Diakritika-Problemen zählt; \`balanced\` und \`vllm\` nutzen das Modell Surya 2.5. Die Optionsliste der aktuellen README enthält kein \`--langs\` zur Sprachwahl, ältere Anleitungen mit dieser Option sollten Sie daher nicht übernehmen. Kommt der Text eines PDFs fehlerhaft heraus, erzwingt \`--force_ocr\` die Texterkennung auf allen Seiten. Im internen Benchmark des Entwicklers über 91 Sprachen erreicht Surya 2.5 bei Deutsch eine Erfolgsquote von 91,6 %, bei Englisch 90,3 % (geprüft am ${formatDisplayDate('2026-12-18', 'de')}). Das ist eine Messung des Herstellers und gilt nicht für den Modus \`fast\`. PromptQuorum hat dies nicht getestet; prüfen Sie zuerst einige Seiten Ihrer eigenen Dokumente.` },
         ],
       },
       sources: {
@@ -365,6 +366,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `[pypi.org/project/marker-pdf](https://pypi.org/project/marker-pdf/): Paketversionen und Abhängigkeiten, gelesen am ${formatDisplayDate('2026-12-18', 'de')}.`,
           `[datalab.to/pricing](https://www.datalab.to/pricing): Tarife der gehosteten API, gelesen am ${formatDisplayDate('2026-12-18', 'de')}.`,
           `[datalab.to/terms/privacy](https://www.datalab.to/terms/privacy): Datenschutzerklärung, gelesen am ${formatDisplayDate('2026-12-18', 'de')}.`,
+          `[Surya-Benchmarks](https://github.com/datalab-to/surya/blob/master/docs/benchmarks.md) und [Indra OCR](https://github.com/datalab-to/indra-ocr): Werte je Sprache und unterstützte Sprachen (abgerufen am ${formatDisplayDate('2026-12-18', 'de')}).`,
         ],
       },
     },
@@ -649,6 +651,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Markerは完全にローカルで動きますか？', a: 'ローカル変換では、モデルの重みをダウンロードした後、文書は自分のマシンで処理されます。クラウドプロバイダーを指定した`--use_llm`、Datalab API、公開Playgroundを使う場合は内容が外部に送られます。' },
           { q: '現在のバージョンは何ですか？', a: `v2.2.1です。変更履歴の日付は${formatDisplayDate('2026-11-27', 'ja')}、GitHubリリースは${formatDisplayDate('2026-12-07', 'ja')}です。アップストリームの最終更新は${formatDisplayDate('2026-12-17', 'ja')}（${formatDisplayDate('2026-12-18', 'ja')}確認）。` },
           { q: 'marker_singleでPDFをMDに変換するには？', a: '`marker_single report.pdf --output_format markdown --output_dir out/`を実行します。.mdファイルと抽出画像が書き出されます。`--mode fast`はモデルサーバーなしでCPUで動作し、`--page_range`でページを限定できます。' },
+          { q: 'Markerは日本語のPDFに対応していますか？', a: `READMEでは、あらゆる言語のファイルを変換できるとされています。\`balanced\`モード（CUDA GPUの既定）は、日中韓などラテン文字以外のページをSurya 2.5モデルに送ります。CPUの\`fast\`モードはIndra OCRを使い、IndraのREADMEは対応言語に日本語を挙げています。現在のREADMEのオプション一覧に言語指定の\`--langs\`はないため、これを使う古い手順はそのまま使わないでください。PDFの文字が化ける場合は、\`--force_ocr\`で全ページをOCRします。開発元の91言語の社内ベンチマークでは、Surya 2.5の合格率は日本語80.5%、英語90.3%です（${formatDisplayDate('2026-12-18', 'ja')}確認）。開発元自身の測定値で、\`fast\`モードの結果ではありません。縦書きについては、IndraのREADMEが、中国語と日本語の縦書きページは90度回転して読むと説明しています。PromptQuorumは検証していないため、実際の文書の数ページで先に確認してください。` },
         ],
       },
       sources: { id: 'sources', title: '情報源', items: [
@@ -656,6 +659,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `[pypi.org/project/marker-pdf](https://pypi.org/project/marker-pdf/)：パッケージのバージョンと依存関係（${formatDisplayDate('2026-12-18', 'ja')}参照）。`,
           `[datalab.to/pricing](https://www.datalab.to/pricing)：ホスト型APIの料金（${formatDisplayDate('2026-12-18', 'ja')}参照）。`,
           `[datalab.to/terms/privacy](https://www.datalab.to/terms/privacy)：プライバシーポリシー（${formatDisplayDate('2026-12-18', 'ja')}参照）。`,
+          `[Suryaのベンチマーク](https://github.com/datalab-to/surya/blob/master/docs/benchmarks.md)と[Indra OCR](https://github.com/datalab-to/indra-ocr)：言語別の数値と対応言語（${formatDisplayDate('2026-12-18', 'ja')}参照）。`,
         ] },
     },
   },
@@ -1229,6 +1233,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Marker는 완전히 로컬에서 동작하나요?', a: '로컬 변환은 모델 가중치를 내려받은 뒤 사용자의 컴퓨터에서 문서를 처리합니다. 클라우드 제공업체를 지정한 `--use_llm`, Datalab API, 공개 Playground를 사용하면 내용이 외부로 나갈 수 있습니다.' },
           { q: '현재 버전은 무엇인가요?', a: `v2.2.1입니다. 변경 기록의 날짜는 ${formatDisplayDate('2026-11-27', 'ko')}, GitHub 릴리스는 ${formatDisplayDate('2026-12-07', 'ko')}입니다. 업스트림 마지막 업데이트: ${formatDisplayDate('2026-12-17', 'ko')}(${formatDisplayDate('2026-12-18', 'ko')} 확인).` },
           { q: 'marker_single로 PDF를 MD로 변환하려면?', a: '`marker_single report.pdf --output_format markdown --output_dir out/`를 실행합니다. .md 파일과 추출된 이미지가 저장됩니다. `--mode fast`는 모델 서버 없이 CPU에서 동작하고, `--page_range`로 페이지를 제한합니다.' },
+          { q: 'Marker는 한국어 PDF를 지원하나요?', a: `README에 따르면 모든 언어의 파일을 변환합니다. \`balanced\` 모드(CUDA GPU 기본)는 한중일을 비롯한 비라틴 문자 페이지를 Surya 2.5 모델로 보냅니다. CPU의 \`fast\` 모드는 Indra OCR을 사용하며, Indra의 README에는 지원 언어에 한국어가 포함되어 있습니다. 현재 README의 옵션 목록에는 언어를 지정하는 \`--langs\`가 없으므로, 이 옵션을 쓰는 예전 안내는 그대로 따르지 마세요. PDF의 텍스트가 깨져 나오면 \`--force_ocr\`로 전체 페이지에 OCR을 적용합니다. 개발사의 91개 언어 내부 벤치마크에서 Surya 2.5의 통과율은 한국어 77.9%, 영어 90.3%입니다(${formatDisplayDate('2026-12-18', 'ko')} 확인). 이는 개발사 자체 측정치이며 \`fast\` 모드의 결과가 아닙니다. PromptQuorum은 테스트하지 않았으므로 실제 문서 몇 페이지로 먼저 확인하세요.` },
         ],
       },
       sources: { id: 'sources', title: '출처', items: [
@@ -1236,6 +1241,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `[pypi.org/project/marker-pdf](https://pypi.org/project/marker-pdf/): 패키지 버전과 의존성(${formatDisplayDate('2026-12-18', 'ko')} 조회).`,
           `[datalab.to/pricing](https://www.datalab.to/pricing): 호스팅 API 요금(${formatDisplayDate('2026-12-18', 'ko')} 조회).`,
           `[datalab.to/terms/privacy](https://www.datalab.to/terms/privacy): 개인정보 처리방침(${formatDisplayDate('2026-12-18', 'ko')} 조회).`,
+          `[Surya 벤치마크](https://github.com/datalab-to/surya/blob/master/docs/benchmarks.md) 및 [Indra OCR](https://github.com/datalab-to/indra-ocr): 언어별 수치와 지원 언어(${formatDisplayDate('2026-12-18', 'ko')} 조회).`,
         ] },
     },
   },
