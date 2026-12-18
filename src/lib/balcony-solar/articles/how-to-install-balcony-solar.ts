@@ -12,9 +12,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'How to Install Balcony Solar: A Safety-First Step-by-Step Guide',
     seoTitle: 'How to Install Balcony Solar Safely: Step-by-Step',
     intro: 'Balcony solar is designed for self-installation, but "plug-in" doesn\'t mean "no risk." This guide covers the mounting and electrical steps in order, with the safety warnings placed where they matter — before you start, not buried at the end.',
-    metaDescription: 'How to install balcony solar step by step, with the electrical safety warnings and what-not-to-do guidance placed before you start, not as an afterthought.',
+    metaDescription: 'How to install balcony solar step by step, with the electrical safety warnings and the list of what not to do placed before you start, not at the end.',
     publishDate: '2026-07-02',
-    dateModified: '2026-11-20',
+    dateModified: '2026-12-18',
     readTime: '10 min read',
     educationalLevel: 'Intermediate',
     audience: 'First-time balcony solar buyers preparing to self-install their system',
@@ -32,7 +32,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Never open, modify, or attempt to repair the micro-inverter yourself',
           'If anything about the outlet, wiring, or mounting surface seems abnormal, stop and consult a licensed electrician',
         ],
-        updatedDate: '2026-11-20',
+        updatedDate: '2026-12-18',
       },
     },
     toc: [
@@ -122,7 +122,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'troubleshooting',
         title: 'Troubleshooting',
         content: [
-          '**If your system isn\'t producing power after installation, the fault is almost always one of three things: a loose connection, insufficient sunlight reaching the panel, or an outlet issue — not a defective unit.** See the [dedicated troubleshooting guide](/balcony-solar/balcony-solar-not-producing-power-fixes) for a full diagnostic walkthrough.',
+          '**If your system isn\'t producing power after installation, check the simple causes first — a loose connection, too little sunlight on the panel, or an outlet or breaker problem — before assuming the unit is defective.** See the [dedicated troubleshooting guide](/balcony-solar/balcony-solar-not-producing-power-fixes) for a full diagnostic walkthrough.',
         ],
       },
       faqSection: {
@@ -148,7 +148,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       headline: 'How to Install Balcony Solar: A Safety-First Step-by-Step Guide',
       description: 'How to install balcony solar step by step, with the electrical safety warnings and what-not-to-do guidance placed before you start, not as an afterthought.',
       datePublished: '2026-07-02',
-      dateModified: '2026-11-20',
+      dateModified: '2026-12-18',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       url: 'https://www.promptquorum.com/balcony-solar/how-to-install-balcony-solar',
       speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro'] },
@@ -174,9 +174,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Balcony Solar Foundations',
     heroImage: '/images/how-to-install-balcony-solar-overview-hero-es.webp',
     title: 'Cómo instalar energía solar de balcón: guía de seguridad paso a paso',
-    seoTitle: 'Cómo instalar energía solar de balcón de forma segura: paso a paso',
+    seoTitle: 'Cómo instalar solar de balcón con seguridad, paso a paso',
     intro: 'La energía solar de balcón está diseñada para que la instales tú mismo, pero que sea "enchufar y listo" no significa "sin riesgo". Esta guía cubre los pasos de montaje y conexión eléctrica en orden, con las advertencias de seguridad colocadas donde realmente importan: antes de empezar, no al final.',
-    metaDescription: 'Cómo instalar energía solar de balcón paso a paso, con las advertencias de seguridad eléctrica y las indicaciones de qué NO hacer explicadas antes de empezar, no como una nota al final.',
+    metaDescription: 'Cómo instalar solar de balcón paso a paso, con las advertencias de seguridad eléctrica y lo que no debes hacer explicados antes de empezar.',
     readTime: '10 min de lectura',
     educationalLevel: 'Intermediate',
     audience: 'Compradores primerizos de energía solar de balcón que se preparan para instalar el sistema por su cuenta',
@@ -194,7 +194,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Nunca abras, modifiques ni intentes reparar el microinversor tú mismo',
           'Si algo en la toma, el cableado o la superficie de montaje parece anómalo, detente y consulta a un electricista con licencia',
         ],
-        updatedDate: '2026-11-20',
+        updatedDate: '2026-12-18',
       },
     },
     toc: [
@@ -284,7 +284,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'troubleshooting',
         title: 'Solución de problemas',
         content: [
-          '**Si tu sistema no genera energía después de la instalación, la causa casi siempre es una de tres: una conexión suelta, luz solar insuficiente sobre el panel, o un problema con la toma — no una unidad defectuosa.** Consulta la [guía de solución de problemas dedicada](/es/balcony-solar/balcony-solar-not-producing-power-fixes) para un recorrido de diagnóstico completo.',
+          '**Si tu sistema no genera energía después de la instalación, revisa primero las causas sencillas (una conexión suelta, poca luz solar sobre el panel o un problema en la toma o el disyuntor) antes de dar el equipo por defectuoso.** Consulta la [guía de solución de problemas dedicada](/es/balcony-solar/balcony-solar-not-producing-power-fixes) para un recorrido de diagnóstico completo.',
         ],
       },
       faqSection: {
@@ -310,7 +310,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       headline: 'Cómo instalar energía solar de balcón: guía de seguridad paso a paso',
       description: 'Cómo instalar energía solar de balcón paso a paso, con las advertencias de seguridad eléctrica y las indicaciones de qué NO hacer explicadas antes de empezar, no como una nota al final.',
       datePublished: '2026-07-02',
-      dateModified: '2026-11-20',
+      dateModified: '2026-12-18',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       url: 'https://www.promptquorum.com/es/balcony-solar/how-to-install-balcony-solar',
       inLanguage: 'es',
@@ -338,9 +338,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Balcony Solar Foundations',
     heroImage: '/images/how-to-install-balcony-solar-overview-hero-pt.webp',
     title: 'Como instalar energia solar de varanda: guia de segurança passo a passo',
-    seoTitle: 'Como instalar energia solar de varanda com segurança: passo a passo',
+    seoTitle: 'Como instalar solar de varanda com segurança: passos',
     intro: 'A energia solar de varanda foi criada para você mesmo instalar, mas "plugar e usar" não significa "sem risco nenhum". Este guia mostra as etapas de montagem e ligação elétrica em ordem, com os avisos de segurança colocados onde realmente importam: antes de você começar, não escondidos no final.',
-    metaDescription: 'Como instalar energia solar de varanda passo a passo, com os avisos de segurança elétrica e as orientações do que NÃO fazer apresentados antes de você começar, não como nota de rodapé.',
+    metaDescription: 'Como instalar solar de varanda passo a passo, com os avisos de segurança elétrica e o que não fazer explicados antes de você começar o trabalho.',
     readTime: '10 min de leitura',
     educationalLevel: 'Intermediate',
     audience: 'Compradores de primeira viagem de energia solar de varanda que estão se preparando para instalar o sistema sozinhos',
@@ -358,7 +358,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Nunca abra, modifique ou tente consertar o microinversor você mesmo',
           'Se algo na tomada, na fiação ou na superfície de montagem parecer fora do normal, pare e procure um eletricista licenciado',
         ],
-        updatedDate: '2026-11-20',
+        updatedDate: '2026-12-18',
       },
     },
     toc: [
@@ -448,7 +448,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'troubleshooting',
         title: 'Solução de problemas',
         content: [
-          '**Se o seu sistema não estiver produzindo energia depois da instalação, a causa quase sempre é uma destas três: uma conexão solta, luz solar insuficiente chegando ao painel, ou um problema na tomada — não uma unidade com defeito.** Veja o [guia de solução de problemas dedicado](/pt/balcony-solar/balcony-solar-not-producing-power-fixes) para um passo a passo completo de diagnóstico.',
+          '**Se o seu sistema não produzir energia depois da instalação, verifique primeiro as causas simples — uma conexão solta, pouca luz solar no painel ou um problema na tomada ou no disjuntor — antes de supor que o aparelho está com defeito.** Veja o [guia de solução de problemas dedicado](/pt/balcony-solar/balcony-solar-not-producing-power-fixes) para um passo a passo completo de diagnóstico.',
         ],
       },
       faqSection: {
@@ -474,7 +474,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       headline: 'Como instalar energia solar de varanda: guia de segurança passo a passo',
       description: 'Como instalar energia solar de varanda passo a passo, com os avisos de segurança elétrica e as orientações do que NÃO fazer apresentados antes de você começar, não como nota de rodapé.',
       datePublished: '2026-07-02',
-      dateModified: '2026-11-20',
+      dateModified: '2026-12-18',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       url: 'https://www.promptquorum.com/pt/balcony-solar/how-to-install-balcony-solar',
       inLanguage: 'pt-BR',
@@ -522,7 +522,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'يُمنع منعًا باتًا فتح الـ micro-inverter أو تعديله أو محاولة إصلاحه بنفسك',
           'إذا بدا أي شيء في المقبس أو الأسلاك أو سطح التثبيت غير طبيعي، توقف واستشر كهربائيًا مرخصًا',
         ],
-        updatedDate: '2026-11-20',
+        updatedDate: '2026-12-18',
       },
     },
     toc: [
@@ -612,7 +612,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'troubleshooting',
         title: 'استكشاف الأخطاء وإصلاحها',
         content: [
-          '**إذا لم يكن نظامك يولّد الطاقة بعد التركيب، فالسبب يكاد يكون دائمًا واحدًا من ثلاثة: اتصال غير محكم، أو ضوء شمس غير كافٍ يصل إلى اللوح، أو مشكلة في المقبس — وليس وحدة معطوبة.** راجع [دليل استكشاف الأخطاء وإصلاحها المخصص](/ar/balcony-solar/balcony-solar-not-producing-power-fixes) للحصول على شرح تشخيصي كامل.',
+          '**إذا لم يكن نظامك يولّد الطاقة بعد التركيب، فافحص الأسباب البسيطة أولًا: اتصال غير محكم، أو ضوء شمس غير كافٍ على اللوح، أو مشكلة في المقبس أو القاطع، قبل افتراض أن الجهاز معطوب.** راجع [دليل استكشاف الأخطاء وإصلاحها المخصص](/ar/balcony-solar/balcony-solar-not-producing-power-fixes) للحصول على شرح تشخيصي كامل.',
         ],
       },
       faqSection: {
@@ -638,7 +638,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       headline: 'كيفية تركيب الطاقة الشمسية للشرفة: دليل خطوة بخطوة يركز على السلامة',
       description: 'كيفية تركيب الطاقة الشمسية للشرفة خطوة بخطوة، مع تحذيرات السلامة الكهربائية وإرشادات ما يجب عدم فعله موضوعة قبل البدء، وليست فكرة لاحقة.',
       datePublished: '2026-07-02',
-      dateModified: '2026-11-20',
+      dateModified: '2026-12-18',
       author: { '@type': 'Organization', name: 'PromptQuorum' },
       url: 'https://www.promptquorum.com/ar/balcony-solar/how-to-install-balcony-solar',
       inLanguage: 'ar',
@@ -667,7 +667,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Balkonkraftwerk installieren: Sicherheits-Schritt-für-Schritt-Anleitung',
     seoTitle: 'Balkonkraftwerk sicher installieren: Schritt für Schritt',
     intro: 'Ein Balkonkraftwerk ist zur Selbstinstallation vorgesehen – aber „einfach einstecken" bedeutet nicht „kein Risiko". Diese Anleitung erklärt die Montage- und Elektroschritte in der richtigen Reihenfolge. Die Sicherheitshinweise stehen dort, wo sie wirklich wichtig sind: vor dem Beginn, nicht am Ende versteckt.',
-    metaDescription: 'Balkonkraftwerk Schritt für Schritt installieren – mit Sicherheitshinweisen zur Elektrik und Verbotsliste, die vor dem Start erklärt werden, nicht als Nachgedanke.',
+    metaDescription: 'Balkonkraftwerk Schritt für Schritt installieren, mit Hinweisen zur Elektrosicherheit und einer Verbotsliste, die vor dem Start erklärt werden.',
     readTime: '10 Min. Lesezeit',
     educationalLevel: 'Intermediate',
     audience: 'Erstkäufer eines Balkonkraftwerks, die das System selbst installieren möchten',
@@ -675,7 +675,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     targetKeywords: ['Balkonkraftwerk installieren', 'Balkonkraftwerk Installationsschritte', 'Balkonkraftwerk sicher installieren', 'Balkonkraftwerk elektrische Sicherheit'],
     leadAnswerBlock: '**Ein Balkonkraftwerk zu installieren bedeutet, das Solarmodul sicher zu befestigen, es mit dem Mikrowechselrichter zu verbinden und den Mikrowechselrichter in eine dedizierte Steckdose – empfohlen: Wieland RST20i3 – einzustecken. Klären Sie aber vor dem Kauf die Legalität und die Anmeldepflicht in Ihrer Region, und stecken Sie das System niemals in eine Steckdose, die bereits mit anderen Verbrauchern geteilt wird, oder in eine Steckerleiste bzw. ein Verlängerungskabel.** Die Montage ist der einfache Teil; der Elektroanschluss ist der Punkt, an dem Fehler echte Sicherheitsfolgen haben.',
     publishDate: '2026-07-02',
-    dateModified: '2026-11-20',
+    dateModified: '2026-12-18',
     quickAnswerTop: {
       de: {
         question: 'Ist es sicher, ein Balkonkraftwerk selbst zu installieren?',
@@ -687,7 +687,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Den Mikrowechselrichter niemals selbst öffnen, modifizieren oder versuchen zu reparieren',
           'Wenn irgendetwas an der Steckdose, der Verkabelung oder der Montagefläche ungewöhnlich erscheint, die Arbeit einstellen und einen Elektrofachmann hinzuziehen',
         ],
-        updatedDate: '2026-11-20',
+        updatedDate: '2026-12-18',
       },
     },
     toc: [
@@ -777,7 +777,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'troubleshooting',
         title: 'Fehlersuche',
         content: [
-          '**Wenn Ihr System nach der Installation keinen Strom erzeugt, liegt die Ursache fast immer an einem von drei Dingen: einer losen Verbindung, unzureichender Sonneneinstrahlung auf das Modul oder einem Steckdosenproblem – nicht an einem defekten Gerät.** Den vollständigen Diagnose-Leitfaden finden Sie im [dedizierten Fehlersuche-Guide](/de/balcony-solar/balcony-solar-not-producing-power-fixes).',
+          '**Wenn Ihr System nach der Installation keinen Strom erzeugt, prüfen Sie zuerst die einfachen Ursachen – eine lose Verbindung, zu wenig Sonne auf dem Modul oder ein Problem mit Steckdose oder Sicherung –, bevor Sie von einem Defekt ausgehen.** Den vollständigen Diagnose-Leitfaden finden Sie im [dedizierten Fehlersuche-Guide](/de/balcony-solar/balcony-solar-not-producing-power-fixes).',
         ],
       },
       faqSection: {
@@ -803,7 +803,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       headline: 'Balkonkraftwerk installieren: Sicherheits-Schritt-für-Schritt-Anleitung',
       description: 'Balkonkraftwerk Schritt für Schritt installieren – mit Sicherheitshinweisen zur Elektrik und Verbotsliste, die vor dem Start erklärt werden, nicht als Nachgedanke.',
       datePublished: '2026-07-02',
-      dateModified: '2026-11-20',
+      dateModified: '2026-12-18',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       url: 'https://www.promptquorum.com/de/balcony-solar/how-to-install-balcony-solar',
       inLanguage: 'de',
@@ -851,7 +851,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'マイクロインバーターを自分で開けたり、改造したり、修理しようとしたりしない',
           'コンセント、配線、設置面のいずれかに異常が見られる場合は、作業を中止し、有資格の電気技師に相談する',
         ],
-        updatedDate: '2026-11-20',
+        updatedDate: '2026-12-18',
       },
     },
     toc: [
@@ -941,7 +941,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'troubleshooting',
         title: 'トラブルシューティング',
         content: [
-          '**設置後にシステムが発電しない場合、原因はほぼ常に次の3つのいずれかです:接続の緩み、パネルへの日照不足、またはコンセントの問題であり、ユニットの故障ではありません。** 完全な診断手順については、[専用のトラブルシューティングガイド](/ja/balcony-solar/balcony-solar-not-producing-power-fixes)をご覧ください。',
+          '**設置後に発電しない場合は、故障と判断する前に、まず接続の緩み、パネルへの日照不足、コンセントやブレーカーの問題といった単純な原因を確認してください。** 完全な診断手順については、[専用のトラブルシューティングガイド](/ja/balcony-solar/balcony-solar-not-producing-power-fixes)をご覧ください。',
         ],
       },
       faqSection: {
@@ -967,7 +967,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       headline: 'バルコニーソーラーの設置方法:安全第一のステップバイステップガイド',
       description: 'バルコニーソーラーの設置手順をステップバイステップで解説。電気安全に関する注意点と「やってはいけないこと」は後付けではなく、始める前に説明します。',
       datePublished: '2026-07-02',
-      dateModified: '2026-11-20',
+      dateModified: '2026-12-18',
       author: { '@type': 'Organization', name: 'PromptQuorum' },
       url: 'https://www.promptquorum.com/ja/balcony-solar/how-to-install-balcony-solar',
       inLanguage: 'ja',
@@ -1015,7 +1015,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '切勿自行打开、改装或尝试维修微型逆变器',
           '如果插座、线路或安装表面出现任何异常,请立即停止并咨询持证电工',
         ],
-        updatedDate: '2026-11-20',
+        updatedDate: '2026-12-18',
       },
     },
     toc: [
@@ -1105,7 +1105,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'troubleshooting',
         title: '故障排除',
         content: [
-          '**如果安装后系统没有发电,原因几乎总是以下三种之一:连接松动、面板日照不足,或插座问题——而不是部件本身有缺陷。** 完整的诊断步骤请参阅[专门的故障排除指南](/zh/balcony-solar/balcony-solar-not-producing-power-fixes)。',
+          '**如果安装后系统没有发电，请先检查简单原因——连接松动、面板日照不足，或插座、断路器问题——再判断部件是否有缺陷。** 完整的诊断步骤请参阅[专门的故障排除指南](/zh/balcony-solar/balcony-solar-not-producing-power-fixes)。',
         ],
       },
       faqSection: {
@@ -1131,7 +1131,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       headline: '如何安装阳台光伏:安全优先的分步指南',
       description: '如何分步安装阳台光伏系统,电气安全警告和禁止事项在开始前就已说明,而不是事后补充。',
       datePublished: '2026-07-02',
-      dateModified: '2026-11-20',
+      dateModified: '2026-12-18',
       author: { '@type': 'Organization', name: 'PromptQuorum' },
       url: 'https://www.promptquorum.com/zh/balcony-solar/how-to-install-balcony-solar',
       inLanguage: 'zh',
@@ -1159,9 +1159,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Balcony Solar Foundations',
     heroImage: '/images/how-to-install-balcony-solar-overview-hero-fr.webp',
     title: 'Comment installer un panneau solaire de balcon : guide de sécurité étape par étape',
-    seoTitle: 'Installer un panneau solaire de balcon en toute sécurité : étape par étape',
+    seoTitle: 'Installer un panneau solaire de balcon sans danger',
     intro: 'Le solaire de balcon est conçu pour être installé soi-même, mais « brancher et utiliser » ne veut pas dire « sans risque ». Ce guide présente les étapes de montage et de raccordement électrique dans l\'ordre, avec les avertissements de sécurité placés là où ils comptent vraiment — avant de commencer, et non enfouis à la fin.',
-    metaDescription: 'Comment installer un panneau solaire de balcon étape par étape, avec les avertissements de sécurité électrique et les précautions à prendre présentés avant de commencer, pas comme un ajout de dernière minute.',
+    metaDescription: 'Installez un panneau solaire de balcon étape par étape : les avertissements électriques et les erreurs à éviter sont expliqués avant de commencer.',
     readTime: '10 min de lecture',
     educationalLevel: 'Intermediate',
     audience: 'Acheteurs de solaire de balcon novices qui se préparent à installer leur système eux-mêmes',
@@ -1179,7 +1179,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'N\'ouvrez, ne modifiez et n\'essayez jamais de réparer le micro-onduleur vous-même',
           'Si quelque chose semble anormal au niveau de la prise, du câblage ou de la surface de fixation, arrêtez-vous et consultez un électricien agréé',
         ],
-        updatedDate: '2026-11-20',
+        updatedDate: '2026-12-18',
       },
     },
     toc: [
@@ -1269,7 +1269,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'troubleshooting',
         title: 'Dépannage',
         content: [
-          '**Si votre système ne produit pas d\'électricité après l\'installation, la cause est presque toujours l\'une de ces trois : une connexion desserrée, un ensoleillement insuffisant du panneau, ou un problème de prise — pas une unité défectueuse.** Consultez le [guide de dépannage dédié](/fr/balcony-solar/balcony-solar-not-producing-power-fixes) pour un diagnostic complet.',
+          '**Si votre système ne produit pas d\'électricité après l\'installation, vérifiez d\'abord les causes simples (connexion desserrée, panneau trop peu ensoleillé, problème de prise ou de disjoncteur) avant de conclure à un appareil défectueux.** Consultez le [guide de dépannage dédié](/fr/balcony-solar/balcony-solar-not-producing-power-fixes) pour un diagnostic complet.',
         ],
       },
       faqSection: {
@@ -1295,7 +1295,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       headline: 'Comment installer un panneau solaire de balcon : guide de sécurité étape par étape',
       description: 'Comment installer un panneau solaire de balcon étape par étape, avec les avertissements de sécurité électrique et les précautions à prendre présentés avant de commencer, pas comme un ajout de dernière minute.',
       datePublished: '2026-07-02',
-      dateModified: '2026-11-20',
+      dateModified: '2026-12-18',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       url: 'https://www.promptquorum.com/fr/balcony-solar/how-to-install-balcony-solar',
       inLanguage: 'fr',
@@ -1343,7 +1343,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '마이크로인버터를 직접 열거나 개조하거나 수리하려고 하지 마세요',
           '콘센트, 배선, 거치 표면 중 어느 하나라도 이상해 보이면 즉시 작업을 중단하고 자격을 갖춘 전기 기술자에게 문의하세요',
         ],
-        updatedDate: '2026-11-20',
+        updatedDate: '2026-12-18',
       },
     },
     toc: [
@@ -1433,7 +1433,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'troubleshooting',
         title: '문제 해결',
         content: [
-          '**설치 후 시스템이 전력을 생산하지 않는다면, 원인은 거의 항상 다음 세 가지 중 하나입니다: 연결 불량, 패널에 도달하는 일조량 부족, 또는 콘센트 문제 — 부품 결함이 아닙니다.** 전체 진단 절차는 [전용 문제 해결 가이드](/ko/balcony-solar/balcony-solar-not-producing-power-fixes)를 참고하세요.',
+          '**설치 후 시스템이 전력을 생산하지 않는다면, 제품 결함으로 판단하기 전에 연결 불량, 패널의 일조량 부족, 콘센트나 차단기 문제 같은 단순한 원인부터 확인하세요.** 전체 진단 절차는 [전용 문제 해결 가이드](/ko/balcony-solar/balcony-solar-not-producing-power-fixes)를 참고하세요.',
         ],
       },
       faqSection: {
@@ -1459,7 +1459,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       headline: '발코니 태양광 설치 방법: 안전 우선 단계별 가이드',
       description: '발코니 태양광을 단계별로 설치하는 방법. 전기 안전 경고와 하지 말아야 할 사항을 나중에 덧붙이지 않고 시작하기 전에 안내합니다.',
       datePublished: '2026-07-02',
-      dateModified: '2026-11-20',
+      dateModified: '2026-12-18',
       author: { '@type': 'Organization', name: 'PromptQuorum' },
       url: 'https://www.promptquorum.com/ko/balcony-solar/how-to-install-balcony-solar',
       inLanguage: 'ko',
