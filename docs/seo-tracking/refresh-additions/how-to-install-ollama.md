@@ -635,3 +635,17 @@
 - **[Ollama 문서: 빠른 시작, macOS, Windows, Linux, 컨텍스트 길이, FAQ](https://docs.ollama.com/quickstart)** -- 공식 설치 방법, 파일 위치, 제거 방법, 기본 컨텍스트 길이
 - **[설치 스크립트: install.ps1과 install.sh](https://ollama.com/install.sh)** -- 한 줄 설치 명령어 뒤에 있는 스크립트([install.ps1](https://ollama.com/install.ps1))
 - **[Homebrew: ollama formula와 ollama-app cask](https://formulae.brew.sh/formula/ollama)** -- 패키지 이름, 서비스 명령어, macOS 요구 사항([cask](https://formulae.brew.sh/cask/ollama-app))
+
+## 2026-12-18 (vs origin/main)
+- Wie schalte ich die Cloud-Funktionen von Ollama ab?
+- Laut der [Ollama-FAQ](https://docs.ollama.com/faq) tragen Sie in `~/.ollama/server.json` den Eintrag `"disable_ollama_cloud": true` ein oder setzen die Umgebungsvariable `OLLAMA_NO_CLOUD=1` und starten Ollama neu. Im Log erscheint dann `Ollama cloud disabled: true`. Cloud-Modelle und die Websuche vo
+- Ollama のクラウド機能を無効にするにはどうすればよいですか？
+- [Ollama の FAQ](https://docs.ollama.com/faq) によると、`~/.ollama/server.json` に `"disable_ollama_cloud": true` を記述するか、環境変数 `OLLAMA_NO_CLOUD=1` を設定して Ollama を再起動します。ログには `Ollama cloud disabled: true` と表示されます。無効化すると Ollama のクラウドモデルと Web 検索は使えなくなり、ダウンロード済みのローカルモデルは引き続き手元のコンピューターで動きます。
+- 社内プロキシ環境でモデルをダウンロードするにはどうすればよいですか？
+- [Ollama の FAQ](https://docs.ollama.com/faq) では、環境変数 `HTTPS_PROXY` にプロキシのアドレスを指定し、プロキシの証明書をシステム証明書としてインストールするよう案内しています。モデルの取得は HTTPS だけを使うため、`HTTP_PROXY` は設定しないでください。クライアントとサーバー間の接続が途切れる原因になることがあります。環境変数の設定後は Ollama を再起動してください。社内ネットワークの設定は管理者の方針に従ってください。
+- Ollama의 클라우드 기능은 어떻게 끕니까?
+- 방법은 두 가지이며 [Ollama FAQ](https://docs.ollama.com/faq)에 안내되어 있습니다. 설정 파일 `~/.ollama/server.json`에서 `"disable_ollama_cloud"` 값을 `true`로 지정하거나, `OLLAMA_NO_CLOUD` 환경 변수를 `1`로 둡니다. 어느 쪽이든 Ollama를 다시 시작해야 적용되며, 적용되면 로그에 `Ollama cloud disabled: true`가 표시됩니다. 끄고 나면 Ollama의 클라우드 모델과 웹 검색은 쓸 수 없으며, 내려받은 로컬 모델은
+- 컴퓨터를 켤 때 Ollama가 자동으로 실행되지 않게 하려면 어떻게 합니까?
+- Windows와 macOS용 Ollama는 설치할 때 로그인 시작 항목으로 등록됩니다. Windows에서는 작업 관리자의 시작 앱 탭에서 `ollama`를 찾아 사용 안 함을 선택하십시오. macOS에서는 설정에서 "로그인 항목"을 검색한 뒤 백그라운드에서 허용 목록의 Ollama를 끄십시오. [Ollama FAQ](https://docs.ollama.com/faq)에 따르면 이 설정은 앱을 삭제하지 않는 한 업데이트 후에도 유지됩니다.
+- Ollama에서 한국어 모델 EXAONE을 실행할 수 있습니까?
+- 예. LG AI연구원이 공개한 영어·한국어 모델 EXAONE 3.5가 [Ollama 라이브러리](https://ollama.com/library/exaone3.5)에 있으며, `ollama run exaone3.5:2.4b`(약 1.6 GB) 또는 `ollama run exaone3.5:7.8b`(약 4.8 GB)로 실행합니다. 주의: [EXAONE 라이선스(1.1 - NC)](https://huggingface.co/LGAI-EXAONE/EXAONE-3.5-7.8B-Instruct/blob/main/LICENSE)는 연구 목적 사
