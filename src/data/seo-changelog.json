@@ -108554,5 +108554,40 @@
       "period": "es+de+ja+ko 28d 2026-11-21 to 2026-12-18"
     },
     "deployedAt": null
+  },
+  {
+    "id": "0039716b-dfb3-4e59-b84f-973a72949152",
+    "slug": "/power-local-llm/pixlstash-review",
+    "date": "2026-12-18T11:21:48.727Z",
+    "fields": [
+      {
+        "field": "fr.title",
+        "old": "Test de PixlStash : gestionnaire de bibliothèque d’images auto-hébergé avec étiquetage IA local",
+        "new": "Analyse de PixlStash : gestionnaire de bibliothèque d’images auto-hébergé avec étiquetage IA local"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Test de PixlStash : bibliothèque d’images avec IA locale",
+        "new": "Analyse de PixlStash : photothèque avec IA locale"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Test de PixlStash : gestionnaire d’images GPL-3.0 pour Windows, macOS et Linux avec étiquetage IA local, recherche par visage et intégration ComfyUI.",
+        "new": "Analyse de PixlStash : gestionnaire d’images GPL-3.0 pour Windows, macOS et Linux avec étiquetage IA local, recherche par visage et intégration ComfyUI."
+      }
+    ],
+    "reason": "Full refresh: v2.1.0, licence and privacy corrections",
+    "queries": [
+      "pixlstash",
+      "comfyui tagger"
+    ],
+    "baseline": {
+      "position": 12.44,
+      "impressions": 301,
+      "clicks": 9,
+      "ctr": 0.029900332225913623,
+      "period": "21 Nov to 18 Dec 2026 (en)"
+    },
+    "deployedAt": null
   }
 ]
