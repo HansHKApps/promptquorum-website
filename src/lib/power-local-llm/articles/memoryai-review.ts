@@ -110,7 +110,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'What Is MemoryAI?',
         content: [
           '**MemoryAI is a mobile chat app that runs open-weight language models on the phone instead of calling a cloud AI service.** No model ships inside the app: it picks a first one to suit the phone\'s memory, and you can switch to another or import a compatible GGUF file from Hugging Face. The first run needs a network connection. Two inference engines are offered, llama.cpp for GGUF models and Google\'s LiteRT (MediaPipe) for models in LiteRT format. The developer says LiteRT is not limited to Gemma: it also runs Qwen 2.5 1.5B, DeepSeek R1 Distill 1.5B and Phi-4 Mini.',
-          'The App Store listing is titled "MemoryAI: Offline Private AI" in the US, Japanese and Korean storefronts, "MemoryAI: Private Offline-KI" in Germany and "MemoryAI: Chat IA Offline" in Brazil and Spain; the Google Play package is com.ts.memoryai. Its "Agent Memory" is a feature of this app, not a separate product.',
+          'The App Store listing is titled "MemoryAI: Offline Private AI" in the US, Japanese and Korean storefronts, "MemoryAI: Private Offline-KI" in Germany and "MemoryAI: Chat IA Offline" in Brazil and Spain; the Google Play package is com.ts.memoryai. Its "Agent Memory" is a feature of this app, not a separate product. It is also not the other products that use the name, such as ABMR Holdings’ "MemoryAI" meeting recorder on the App Store, "Memory AI - Assistant & Chat" from Sizze Inc. or the MemoryAI server for coding assistants on GitHub.',
         ],
       },
       getIt: {
@@ -317,18 +317,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Where do I report a problem?',
             a: 'In the developer\'s public [feedback repository](https://github.com/alessandrofacchini/memoryai-feedback/issues) on GitHub, or by the support email on the Google Play listing.',
           },
-          {
-            q: 'Does anything leave my phone?',
-            a: 'Yes. Usage statistics and crash reports without chat content are sent, plus model downloads and update checks. Web search, backup, a model on your computer and notifications send more only after you turn them on.',
-          },
-          {
-            q: 'Which model does MemoryAI pick for my phone?',
-            a: 'Per the developer\'s [model page](https://alessandrofacchini.github.io/memoryai/models/), Gemma 4 E2B on Android phones reporting more than 8.5 GB of RAM and iPhones with 6 GB or more, Qwen 2.5 1.5B or Qwen3 0.6B on smaller Android phones, and Qwen3.5 0.8B on other iPhones.',
-          },
-          {
-            q: 'Does voice input work offline?',
-            a: 'On iPhone the manual says dictation is recognized on the phone. On Android it uses the system speech recognition, which may work online.',
-          },
         ],
       },
       verdict: {
@@ -495,7 +483,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Was ist MemoryAI?',
         content: [
           '**MemoryAI ist eine mobile Chat-App, die Open-Weight-Sprachmodelle auf dem Telefon ausführt, statt einen Cloud-KI-Dienst aufzurufen.** In der App steckt kein Modell: Sie wählt ein erstes passend zum Arbeitsspeicher des Telefons, und Sie können wechseln oder eine kompatible GGUF-Datei von Hugging Face importieren. Der erste Start braucht eine Netzwerkverbindung. Angeboten werden zwei Inferenz-Engines, llama.cpp für GGUF-Modelle und Googles LiteRT (MediaPipe) für Modelle im LiteRT-Format. Laut Entwickler ist LiteRT nicht auf Gemma beschränkt: Es führt auch Qwen 2.5 1.5B, DeepSeek R1 Distill 1.5B und Phi-4 Mini aus.',
-          'Der App-Store-Eintrag heißt in den Stores für die USA, Japan und Korea „MemoryAI: Offline Private AI“, in Deutschland „MemoryAI: Private Offline-KI“ und in Brasilien und Spanien „MemoryAI: Chat IA Offline“; das Google-Play-Paket lautet com.ts.memoryai. Der „Agent Memory“ (Agentengedächtnis) ist eine Funktion dieser App, kein eigenes Produkt.',
+          'Der App-Store-Eintrag heißt in den Stores für die USA, Japan und Korea „MemoryAI: Offline Private AI“, in Deutschland „MemoryAI: Private Offline-KI“ und in Brasilien und Spanien „MemoryAI: Chat IA Offline“; das Google-Play-Paket lautet com.ts.memoryai. Der „Agent Memory“ (Agentengedächtnis) ist eine Funktion dieser App, kein eigenes Produkt. Ebenso wenig ist sie mit anderen Produkten dieses Namens zu verwechseln, etwa dem Meeting-Rekorder „MemoryAI“ von ABMR Holdings im App Store, „Memory AI - Assistant & Chat“ von Sizze Inc. oder dem MemoryAI-Server für Programmierassistenten auf GitHub.',
         ],
       },
       getIt: {
@@ -702,18 +690,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Wo melde ich ein Problem?',
             a: 'Im öffentlichen [Feedback-Repository](https://github.com/alessandrofacchini/memoryai-feedback/issues) des Entwicklers auf GitHub oder über die Support-E-Mail im Google-Play-Eintrag.',
           },
-          {
-            q: 'Verlässt etwas mein Telefon?',
-            a: 'Ja. Nutzungsstatistiken und Absturzberichte ohne Chat-Inhalte werden gesendet, außerdem Modell-Downloads und Update-Prüfungen. Websuche, Backup, ein Modell auf dem eigenen Computer und Benachrichtigungen senden mehr erst, wenn Sie sie einschalten.',
-          },
-          {
-            q: 'Welches Modell wählt MemoryAI für mein Telefon?',
-            a: 'Laut der [Modellseite](https://alessandrofacchini.github.io/memoryai/models/) des Entwicklers Gemma 4 E2B auf Android-Telefonen mit mehr als 8,5 GB gemeldetem RAM und iPhones ab 6 GB, Qwen 2.5 1.5B oder Qwen3 0.6B auf kleineren Android-Telefonen und Qwen3.5 0.8B auf den übrigen iPhones.',
-          },
-          {
-            q: 'Funktioniert die Spracheingabe offline?',
-            a: 'Auf dem iPhone wird das Diktat laut Handbuch auf dem Telefon erkannt. Unter Android nutzt es die Spracherkennung des Systems, die online arbeiten kann.',
-          },
         ],
       },
       verdict: {
@@ -848,7 +824,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '¿Qué es MemoryAI?',
         content: [
           '**MemoryAI es una app de chat móvil que ejecuta modelos de lenguaje de pesos abiertos en el teléfono en lugar de llamar a un servicio de IA en la nube.** La app no trae ningún modelo dentro: elige uno inicial según la memoria del teléfono, y puedes cambiarlo o importar un archivo GGUF compatible de Hugging Face. El primer arranque necesita conexión. Ofrece dos motores de inferencia, llama.cpp para modelos GGUF y LiteRT (MediaPipe) de Google para modelos en formato LiteRT. El desarrollador dice que LiteRT no se limita a Gemma: también ejecuta Qwen 2.5 1.5B, DeepSeek R1 Distill 1.5B y Phi-4 Mini.',
-          'La ficha de la App Store se titula «MemoryAI: Offline Private AI» en las tiendas de EE. UU., Japón y Corea, «MemoryAI: Private Offline-KI» en Alemania y «MemoryAI: Chat IA Offline» en Brasil y España; el paquete de Google Play es com.ts.memoryai. Su «Agent Memory» es una función de esta app, no un producto aparte.',
+          'La ficha de la App Store se titula «MemoryAI: Offline Private AI» en las tiendas de EE. UU., Japón y Corea, «MemoryAI: Private Offline-KI» en Alemania y «MemoryAI: Chat IA Offline» en Brasil y España; el paquete de Google Play es com.ts.memoryai. Su «Agent Memory» es una función de esta app, no un producto aparte. Tampoco es ninguno de los otros productos que usan el nombre, como la grabadora de reuniones «MemoryAI» de ABMR Holdings en la App Store, «Memory AI - Assistant & Chat» de Sizze Inc. o el servidor MemoryAI para asistentes de programación en GitHub.',
         ],
       },
       getIt: {
@@ -1055,18 +1031,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: '¿Dónde informo de un problema?',
             a: 'En el [repositorio público de comentarios](https://github.com/alessandrofacchini/memoryai-feedback/issues) del desarrollador en GitHub, o por el correo de soporte que aparece en la ficha de Google Play.',
           },
-          {
-            q: '¿Sale algo de mi teléfono?',
-            a: 'Sí. Se envían estadísticas de uso e informes de fallos sin contenido de los chats, además de descargas de modelos y comprobaciones de actualizaciones. La búsqueda web, la copia de seguridad, un modelo en tu ordenador y las notificaciones solo envían más si los activas.',
-          },
-          {
-            q: '¿Qué modelo elige MemoryAI para mi teléfono?',
-            a: 'Según la [página de modelos](https://alessandrofacchini.github.io/memoryai/models/) del desarrollador, Gemma 4 E2B en los Android con más de 8.5 GB de RAM declarada y en iPhone con 6 GB o más, Qwen 2.5 1.5B o Qwen3 0.6B en Android más pequeños y Qwen3.5 0.8B en los demás iPhone.',
-          },
-          {
-            q: '¿Funciona la entrada de voz sin conexión?',
-            a: 'En iPhone, según el manual, el dictado se reconoce en el teléfono. En Android usa el reconocimiento de voz del sistema, que puede funcionar en línea.',
-          },
         ],
       },
       verdict: {
@@ -1201,7 +1165,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Qu\'est-ce que MemoryAI ?',
         content: [
           '**MemoryAI est une application de chat mobile qui exécute des modèles de langage à poids ouverts sur le téléphone au lieu d’appeler un service d’IA dans le cloud.** Aucun modèle n’est fourni dans l’application : elle en choisit un premier selon la mémoire du téléphone, et vous pouvez en changer ou importer un fichier GGUF compatible depuis Hugging Face. Le premier lancement nécessite une connexion. Deux moteurs d’inférence sont proposés, llama.cpp pour les modèles GGUF et LiteRT (MediaPipe) de Google pour les modèles au format LiteRT. Le développeur indique que LiteRT ne se limite pas à Gemma : il exécute aussi Qwen 2.5 1.5B, DeepSeek R1 Distill 1.5B et Phi-4 Mini.',
-          'La fiche App Store s’intitule « MemoryAI: Offline Private AI » dans les boutiques américaine, japonaise et coréenne, « MemoryAI: Private Offline-KI » en Allemagne et « MemoryAI: Chat IA Offline » au Brésil et en Espagne ; le paquet Google Play est com.ts.memoryai. Son « Agent Memory » est une fonction de cette application, pas un produit distinct.',
+          'La fiche App Store s’intitule « MemoryAI: Offline Private AI » dans les boutiques américaine, japonaise et coréenne, « MemoryAI: Private Offline-KI » en Allemagne et « MemoryAI: Chat IA Offline » au Brésil et en Espagne ; le paquet Google Play est com.ts.memoryai. Son « Agent Memory » est une fonction de cette application, pas un produit distinct. Ce n’est pas non plus l’un des autres produits portant ce nom, comme l’enregistreur de réunions « MemoryAI » d’ABMR Holdings sur l’App Store, « Memory AI - Assistant & Chat » de Sizze Inc. ou le serveur MemoryAI pour assistants de code sur GitHub.',
         ],
       },
       getIt: {
@@ -1408,18 +1372,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Où signaler un problème ?',
             a: 'Dans le [dépôt de retours](https://github.com/alessandrofacchini/memoryai-feedback/issues) public du développeur sur GitHub, ou à l\'adresse e-mail de support indiquée sur la fiche Google Play.',
           },
-          {
-            q: 'Est-ce que quelque chose quitte mon téléphone ?',
-            a: 'Oui. Des statistiques d’usage et des rapports de plantage sans contenu de chat sont envoyés, ainsi que les téléchargements de modèles et les vérifications de mise à jour. La recherche web, la sauvegarde, un modèle sur votre ordinateur et les notifications n’envoient davantage qu’après activation.',
-          },
-          {
-            q: 'Quel modèle MemoryAI choisit-il pour mon téléphone ?',
-            a: 'Selon la [page des modèles](https://alessandrofacchini.github.io/memoryai/models/) du développeur : Gemma 4 E2B sur les Android déclarant plus de 8.5 Go de RAM et les iPhone de 6 Go ou plus, Qwen 2.5 1.5B ou Qwen3 0.6B sur les Android plus modestes, et Qwen3.5 0.8B sur les autres iPhone.',
-          },
-          {
-            q: 'La saisie vocale fonctionne-t-elle hors ligne ?',
-            a: 'Sur iPhone, selon le manuel, la dictée est reconnue sur le téléphone. Sous Android, elle utilise la reconnaissance vocale du système, qui peut fonctionner en ligne.',
-          },
         ],
       },
       verdict: {
@@ -1554,7 +1506,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'MemoryAIとは?',
         content: [
           '**MemoryAIは、クラウドのAIサービスを呼び出さず、オープンウェイトの言語モデルを端末上で実行するモバイルチャットアプリです。** モデルはアプリに同梱されていません。端末のメモリに合わせて最初の1つが自動で選ばれ、別のモデルへの切り替えや、Hugging Faceの対応GGUFファイルの取り込みもできます。初回起動にはネット接続が必要です。推論エンジンは2つで、GGUFモデル用のllama.cppと、LiteRT形式のモデル用のGoogleのLiteRT(MediaPipe)があります。開発者によれば、LiteRTはGemma専用ではなく、Qwen 2.5 1.5B、DeepSeek R1 Distill 1.5B、Phi-4 Miniも動作します。',
-          'App Storeの名称は、米国・日本・韓国では「MemoryAI: Offline Private AI」、ドイツでは「MemoryAI: Private Offline-KI」、ブラジルとスペインでは「MemoryAI: Chat IA Offline」です。Google Playのパッケージ名はcom.ts.memoryaiです。「Agent Memory」はこのアプリの一機能で、別の製品ではありません。',
+          'App Storeの名称は、米国・日本・韓国では「MemoryAI: Offline Private AI」、ドイツでは「MemoryAI: Private Offline-KI」、ブラジルとスペインでは「MemoryAI: Chat IA Offline」です。Google Playのパッケージ名はcom.ts.memoryaiです。「Agent Memory」はこのアプリの一機能で、別の製品ではありません。同じ名前の別の製品、たとえばApp StoreにあるABMR Holdingsの会議録音アプリ「MemoryAI」、Sizze Inc.の「Memory AI - Assistant & Chat」、GitHubにあるコーディング支援向けのMemoryAIサーバーとも異なります。',
         ],
       },
       getIt: {
@@ -1761,18 +1713,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: '問題はどこに報告すればよいですか?',
             a: 'GitHubにある開発者の公開[フィードバック用リポジトリ](https://github.com/alessandrofacchini/memoryai-feedback/issues)か、Google Playの掲載情報にあるサポート用メールアドレスに報告してください。',
           },
-          {
-            q: '端末の外に何か送られますか?',
-            a: 'はい。会話内容を含まない利用統計とクラッシュレポート、モデルのダウンロードと更新確認があります。Web検索、バックアップ、パソコンのモデル、通知は、有効にした場合にのみ追加の送信が発生します。',
-          },
-          {
-            q: 'MemoryAIは私の端末にどのモデルを選びますか?',
-            a: '開発者の[モデルページ](https://alessandrofacchini.github.io/memoryai/models/)によれば、RAMが8.5 GBを超えるAndroid端末と6 GB以上のiPhoneはGemma 4 E2B、より小さいAndroidはQwen 2.5 1.5BまたはQwen3 0.6B、その他のiPhoneはQwen3.5 0.8Bです。',
-          },
-          {
-            q: '音声入力はオフラインで使えますか?',
-            a: 'マニュアルによれば、iPhoneでは端末上で認識されます。Androidはシステムの音声認識を使うため、オンラインで処理される場合があります。',
-          },
         ],
       },
       verdict: {
@@ -1907,7 +1847,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'O que é o MemoryAI?',
         content: [
           '**O MemoryAI é um app de chat para celular que executa modelos de linguagem de pesos abertos no próprio aparelho em vez de chamar um serviço de IA na nuvem.** Nenhum modelo vem dentro do app: ele escolhe um primeiro conforme a memória do celular, e você pode trocar ou importar um arquivo GGUF compatível do Hugging Face. A primeira execução precisa de conexão. Há dois motores de inferência, llama.cpp para modelos GGUF e LiteRT (MediaPipe) do Google para modelos no formato LiteRT. O desenvolvedor diz que o LiteRT não se limita ao Gemma: também roda Qwen 2.5 1.5B, DeepSeek R1 Distill 1.5B e Phi-4 Mini.',
-          'A ficha na App Store se chama "MemoryAI: Offline Private AI" nas lojas dos EUA, Japão e Coreia, "MemoryAI: Private Offline-KI" na Alemanha e "MemoryAI: Chat IA Offline" no Brasil e na Espanha; o pacote no Google Play é com.ts.memoryai. O "Agent Memory" é um recurso deste app, não um produto separado.',
+          'A ficha na App Store se chama "MemoryAI: Offline Private AI" nas lojas dos EUA, Japão e Coreia, "MemoryAI: Private Offline-KI" na Alemanha e "MemoryAI: Chat IA Offline" no Brasil e na Espanha; o pacote no Google Play é com.ts.memoryai. O "Agent Memory" é um recurso deste app, não um produto separado. Também não é nenhum dos outros produtos que usam o nome, como o gravador de reuniões "MemoryAI" da ABMR Holdings na App Store, o "Memory AI - Assistant & Chat" da Sizze Inc. ou o servidor MemoryAI para assistentes de programação no GitHub.',
         ],
       },
       getIt: {
@@ -2114,18 +2054,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Onde relato um problema?',
             a: 'No [repositório de feedback](https://github.com/alessandrofacchini/memoryai-feedback/issues) público do desenvolvedor no GitHub, ou pelo e-mail de suporte que consta na ficha do Google Play.',
           },
-          {
-            q: 'Alguma coisa sai do meu celular?',
-            a: 'Sim. São enviados estatísticas de uso e relatórios de falhas sem o conteúdo das conversas, além de downloads de modelos e verificações de atualização. Busca na web, backup, um modelo no seu computador e notificações só enviam mais depois de ativados.',
-          },
-          {
-            q: 'Qual modelo o MemoryAI escolhe para o meu celular?',
-            a: 'Segundo a [página de modelos](https://alessandrofacchini.github.io/memoryai/models/) do desenvolvedor, Gemma 4 E2B em Androids com mais de 8.5 GB de RAM informada e iPhones com 6 GB ou mais, Qwen 2.5 1.5B ou Qwen3 0.6B em Androids menores e Qwen3.5 0.8B nos demais iPhones.',
-          },
-          {
-            q: 'A entrada de voz funciona offline?',
-            a: 'No iPhone, segundo o manual, o ditado é reconhecido no aparelho. No Android ele usa o reconhecimento de voz do sistema, que pode funcionar online.',
-          },
         ],
       },
       verdict: {
@@ -2260,7 +2188,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'ما هو MemoryAI؟',
         content: [
           '**MemoryAI تطبيق دردشة للهاتف يشغّل نماذج لغوية مفتوحة الأوزان على الجهاز بدلاً من استدعاء خدمة ذكاء اصطناعي سحابية.** لا يأتي أي نموذج داخل التطبيق: يختار نموذجاً أول يناسب ذاكرة الهاتف، ويمكنك التبديل أو استيراد ملف GGUF متوافق من Hugging Face. يحتاج التشغيل الأول إلى اتصال. وهناك محرّكا استدلال، llama.cpp لنماذج GGUF وLiteRT (MediaPipe) من Google للنماذج بصيغة LiteRT. ويقول المطوّر إن LiteRT لا يقتصر على Gemma، بل يشغّل أيضاً Qwen 2.5 1.5B وDeepSeek R1 Distill 1.5B وPhi-4 Mini.',
-          'عنوان صفحة App Store هو «MemoryAI: Offline Private AI» في متاجر الولايات المتحدة واليابان وكوريا، و«MemoryAI: Private Offline-KI» في ألمانيا، و«MemoryAI: Chat IA Offline» في البرازيل وإسبانيا؛ واسم الحزمة على Google Play هو com.ts.memoryai. أما «Agent Memory» فهي ميزة في هذا التطبيق وليست منتجاً منفصلاً.',
+          'عنوان صفحة App Store هو «MemoryAI: Offline Private AI» في متاجر الولايات المتحدة واليابان وكوريا، و«MemoryAI: Private Offline-KI» في ألمانيا، و«MemoryAI: Chat IA Offline» في البرازيل وإسبانيا؛ واسم الحزمة على Google Play هو com.ts.memoryai. أما «Agent Memory» فهي ميزة في هذا التطبيق وليست منتجاً منفصلاً. وهو أيضاً ليس أياً من المنتجات الأخرى التي تحمل الاسم نفسه، مثل مسجّل الاجتماعات «MemoryAI» من ABMR Holdings على App Store، وتطبيق «Memory AI - Assistant & Chat» من Sizze Inc.، وخادم MemoryAI لمساعدي البرمجة على GitHub.',
         ],
       },
       getIt: {
@@ -2467,18 +2395,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'أين أبلّغ عن مشكلة؟',
             a: 'في [مستودع الملاحظات](https://github.com/alessandrofacchini/memoryai-feedback/issues) العام للمطوّر على GitHub، أو عبر البريد الإلكتروني للدعم المذكور في صفحة Google Play.',
           },
-          {
-            q: 'هل يغادر هاتفي أي شيء؟',
-            a: 'نعم. تُرسل إحصاءات استخدام وتقارير أعطال دون محتوى المحادثات، إضافة إلى تنزيل النماذج والتحقق من التحديثات. أما بحث الويب والنسخ الاحتياطي ونموذج حاسوبك والإشعارات فلا ترسل المزيد إلا بعد تفعيلها.',
-          },
-          {
-            q: 'أي نموذج يختاره MemoryAI لهاتفي؟',
-            a: 'بحسب [صفحة النماذج](https://alessandrofacchini.github.io/memoryai/models/) لدى المطوّر: Gemma 4 E2B على هواتف أندرويد بأكثر من 8.5 غيغابايت من الذاكرة المُبلَغة وأجهزة iPhone بسعة 6 غيغابايت أو أكثر، وQwen 2.5 1.5B أو Qwen3 0.6B على الهواتف الأصغر، وQwen3.5 0.8B على بقية أجهزة iPhone.',
-          },
-          {
-            q: 'هل يعمل الإدخال الصوتي دون اتصال؟',
-            a: 'على iPhone يقول الدليل إن الإملاء يُتعرَّف عليه على الهاتف. وعلى أندرويد يستخدم التعرف على الكلام في النظام، وقد يعمل عبر الإنترنت.',
-          },
         ],
       },
       verdict: {
@@ -2613,7 +2529,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'MemoryAI 是什么?',
         content: [
           '**MemoryAI 是一款在手机上运行开放权重语言模型的移动聊天应用,而不是调用云端 AI 服务。** 应用内不附带模型:它会按手机内存选择首个模型,你也可以切换,或从 Hugging Face 导入兼容的 GGUF 文件。首次运行需要联网。提供两个推理引擎:用于 GGUF 模型的 llama.cpp,以及用于 LiteRT 格式模型的 Google LiteRT(MediaPipe)。开发者称 LiteRT 不限于 Gemma,还可运行 Qwen 2.5 1.5B、DeepSeek R1 Distill 1.5B 和 Phi-4 Mini。',
-          'App Store 页面在美国、日本和韩国区名为“MemoryAI: Offline Private AI”,在德国名为“MemoryAI: Private Offline-KI”,在巴西和西班牙名为“MemoryAI: Chat IA Offline”;Google Play 包名为 com.ts.memoryai。“Agent Memory”是这款应用的功能,不是单独的产品。',
+          'App Store 页面在美国、日本和韩国区名为“MemoryAI: Offline Private AI”,在德国名为“MemoryAI: Private Offline-KI”,在巴西和西班牙名为“MemoryAI: Chat IA Offline”;Google Play 包名为 com.ts.memoryai。“Agent Memory”是这款应用的功能,不是单独的产品。它也不是其他使用该名称的产品,例如 App Store 上 ABMR Holdings 的会议记录应用“MemoryAI”、Sizze Inc. 的“Memory AI - Assistant & Chat”,或 GitHub 上面向编程助手的 MemoryAI 服务器。',
         ],
       },
       getIt: {
@@ -2820,18 +2736,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: '在哪里报告问题?',
             a: '可在开发者位于 GitHub 的公开[反馈代码仓库](https://github.com/alessandrofacchini/memoryai-feedback/issues)中提交,或通过 Google Play 页面上的支持邮箱联系。',
           },
-          {
-            q: '有数据会离开我的手机吗?',
-            a: '有。不含聊天内容的使用统计和崩溃报告会被发送,另有模型下载和更新检查。网页搜索、备份、电脑上的模型和通知只有开启后才会发送更多数据。',
-          },
-          {
-            q: 'MemoryAI 会为我的手机选择哪个模型?',
-            a: '开发者的[模型页面](https://alessandrofacchini.github.io/memoryai/models/)显示:报告内存超过 8.5 GB 的 Android 手机和 6 GB 及以上的 iPhone 使用 Gemma 4 E2B,较小的 Android 手机使用 Qwen 2.5 1.5B 或 Qwen3 0.6B,其他 iPhone 使用 Qwen3.5 0.8B。',
-          },
-          {
-            q: '语音输入可以离线使用吗?',
-            a: '手册称 iPhone 上的听写在手机本地识别。Android 使用系统语音识别,可能联网。',
-          },
         ],
       },
       verdict: {
@@ -2966,7 +2870,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'MemoryAI란 무엇인가?',
         content: [
           '**MemoryAI는 클라우드 AI 서비스를 호출하지 않고 오픈 웨이트 언어 모델을 휴대폰에서 실행하는 모바일 채팅 앱입니다.** 앱에는 모델이 들어 있지 않습니다. 휴대폰 메모리에 맞춰 첫 모델을 골라 주며, 다른 모델로 바꾸거나 Hugging Face의 호환 GGUF 파일을 가져올 수 있습니다. 첫 실행에는 네트워크 연결이 필요합니다. 추론 엔진은 GGUF 모델용 llama.cpp와 LiteRT 형식 모델용 Google LiteRT(MediaPipe) 두 가지입니다. 개발자에 따르면 LiteRT는 Gemma에 한정되지 않고 Qwen 2.5 1.5B, DeepSeek R1 Distill 1.5B, Phi-4 Mini도 실행합니다.',
-          'App Store 게재명은 미국·일본·한국에서 "MemoryAI: Offline Private AI", 독일에서 "MemoryAI: Private Offline-KI", 브라질과 스페인에서 "MemoryAI: Chat IA Offline"이며, Google Play 패키지는 com.ts.memoryai입니다. "Agent Memory"는 이 앱의 기능이며 별도 제품이 아닙니다.',
+          'App Store 게재명은 미국·일본·한국에서 "MemoryAI: Offline Private AI", 독일에서 "MemoryAI: Private Offline-KI", 브라질과 스페인에서 "MemoryAI: Chat IA Offline"이며, Google Play 패키지는 com.ts.memoryai입니다. "Agent Memory"는 이 앱의 기능이며 별도 제품이 아닙니다. 같은 이름을 쓰는 다른 제품, 예를 들어 App Store에 있는 ABMR Holdings의 회의 녹음 앱 "MemoryAI", Sizze Inc.의 "Memory AI - Assistant & Chat", GitHub의 코딩 도우미용 MemoryAI 서버와도 다릅니다.',
         ],
       },
       getIt: {
@@ -3172,18 +3076,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             q: '문제는 어디에 신고하나요?',
             a: 'GitHub에 있는 개발자의 공개 [피드백 저장소](https://github.com/alessandrofacchini/memoryai-feedback/issues)나 Google Play 게재 정보에 있는 지원 이메일로 신고하시면 됩니다.',
-          },
-          {
-            q: '휴대폰 밖으로 나가는 것이 있습니까?',
-            a: '있습니다. 채팅 내용이 없는 사용 통계와 오류 보고서, 모델 다운로드, 업데이트 확인이 전송됩니다. 웹 검색, 백업, 컴퓨터의 모델, 알림은 켠 경우에만 더 많은 데이터를 보냅니다.',
-          },
-          {
-            q: 'MemoryAI는 내 휴대폰에 어떤 모델을 고릅니까?',
-            a: '개발자의 [모델 페이지](https://alessandrofacchini.github.io/memoryai/models/)에 따르면 RAM이 8.5 GB를 넘는 Android 폰과 6 GB 이상 iPhone은 Gemma 4 E2B, 더 작은 Android는 Qwen 2.5 1.5B 또는 Qwen3 0.6B, 그 밖의 iPhone은 Qwen3.5 0.8B입니다.',
-          },
-          {
-            q: '음성 입력은 오프라인에서 작동합니까?',
-            a: '설명서에 따르면 iPhone 받아쓰기는 휴대폰에서 인식합니다. Android는 시스템 음성 인식을 사용해 온라인으로 처리될 수 있습니다.',
           },
         ],
       },
