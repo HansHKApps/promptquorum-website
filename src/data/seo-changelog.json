@@ -109425,5 +109425,42 @@
       "period": "28 days to 2026-12-18 (de)"
     },
     "deployedAt": null
+  },
+  {
+    "id": "197bb0e6-3dce-44e2-b312-9f20f7baeec2",
+    "slug": "/power-local-llm/localmind-review",
+    "date": "2026-12-18T12:59:29.419Z",
+    "fields": [
+      {
+        "field": "en.metaDescription",
+        "old": "LocalMind review: free MIT-licensed Android and iPhone chat app for on-device models, Ollama, LM Studio and OpenRouter. Backends, privacy, limits.",
+        "new": "LocalMind app review: free MIT-licensed Android and iPhone chat for on-device models, Ollama and LM Studio. Code on GitHub, privacy, limits."
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "LocalMindレビュー:無料Android/iPhone LLMチャット",
+        "new": "LocalMindレビュー:無料Android/iPhone版"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "LocalMind 评测：免费 Android/iPhone 大模型聊天应用",
+        "new": "LocalMind 评测：免费 Android/iPhone应用"
+      }
+    ],
+    "reason": "Full refresh: current versions, privacy wording, backends, 9 locales",
+    "queries": [
+      "localmind",
+      "localmind app",
+      "localmind github",
+      "localmind android"
+    ],
+    "baseline": {
+      "position": 9.16,
+      "impressions": 542,
+      "clicks": 4,
+      "ctr": 0.007380073800738007,
+      "period": "28 days to 2026-12-18 (en)"
+    },
+    "deployedAt": null
   }
 ]
