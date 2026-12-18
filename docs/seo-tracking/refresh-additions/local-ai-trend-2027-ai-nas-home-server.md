@@ -26,7 +26,7 @@
 - Lokale KI 2027 #7: NAS als KI-Gedächtnis
 - NAS 2027 für lokale KI: Synology, QNAP, UGREEN, Asustor
 - NAS 2027 und lokale KI: was Synology, QNAP, UGREEN und Asustor verkaufen, als Beta testen oder angekündigt haben, samt Datenschutz und Speicherpreisen.
-- <strong>Teilweise: NAS erhalten lokale KI, doch eine ständig aktive private KI-Gedächtnisschicht ist noch kein Standard. UGREEN, QNAP, Synology und Asustor liefern, testen oder kündigen Funktionen an.</strong>
+- <strong>Teilweise: NAS erhalten lokale KI, doch eine stabile, ständig aktive private KI-Gedächtnisschicht ist noch kein Standard. UGREEN, QNAP, Synology und Asustor liefern, testen oder kündigen Funktionen an.</strong>
 - Teilweise. 2026 hat UGREEN begonnen, NAS-Modelle mit lokalem KI-Assistenten zu verkaufen, QNAP hat einen GPU-fähigen Edge-AI-Storage-Server angekündigt (30. April 2026), Synology hat KI auf dem Gerät in der Beta und Asustor hat optionale lokale KI für den Flashstor Gen3 angekündigt (Computex 2026). 
 - 2026 ausgeliefert oder angekündigt: UGREEN iDX6011-Serie (lokaler Assistent), QNAP QAI-h1290FX (GPU-Server), Synology AI Console 2.1 und AI Runtime 1.0 (Beta), Asustor Flashstor Gen3 (optionale lokale KI)
 - Die ständige Hintergrund-Indexierung ist noch nicht ausgereift: Synologys KI-Suche ist Beta und braucht ein Modell mit GPU, und auch QNAP kennzeichnet seine Qsirch-RAG-Suche als Beta
@@ -50,7 +50,7 @@
 - IA locale 2027 #7 : le NAS, mémoire IA
 - NAS 2027 et IA locale : Synology, QNAP, UGREEN, Asustor
 - NAS 2027 et IA locale : ce que Synology, QNAP, UGREEN et Asustor vendent, testent en bêta ou ont annoncé, vos données et les prix de la mémoire.
-- <strong>En partie : les NAS gagnent une IA locale, mais une mémoire IA privée toujours active n\'est pas courante. UGREEN, QNAP, Synology et Asustor vendent, testent ou annoncent des fonctions.</strong>
+- <strong>En partie : les NAS gagnent une IA locale, mais une mémoire IA privée stable et toujours active n'est pas courante. UGREEN, QNAP, Synology et Asustor vendent, testent ou annoncent des fonctions.</strong>
 - En partie. En 2026, UGREEN a commencé à vendre des NAS avec un assistant IA local, QNAP a annoncé un serveur de stockage Edge AI compatible GPU (30 avril 2026), Synology propose une IA sur l\'appareil en bêta et Asustor a annoncé une IA locale optionnelle pour le Flashstor Gen3 (Computex 2026). L\'i
 - Lancé ou annoncé en 2026 : série UGREEN iDX6011 (assistant local), QNAP QAI-h1290FX (serveur GPU), Synology AI Console 2.1 et AI Runtime 1.0 (bêta), Asustor Flashstor Gen3 (IA locale optionnelle)
 - L\'indexation permanente en arrière-plan n\'est pas encore acquise : la recherche IA de Synology est en bêta et exige un modèle avec GPU, et QNAP présente aussi sa recherche RAG Qsirch comme une bêta
@@ -73,7 +73,7 @@
 - Dans les documents Synology que nous avons consultés, nous n\'avons trouvé aucune gamme DiskStation 2027 annoncée. Les nouveautés 2026 comprennent la série neo+. La <a href="https://geekculture.co/synology-expands-storage-video-surveillance-data-protection-lineup-amid-leap-to-agentic-ai/">couverture
 - ローカルAI 2027 #7：NASはAI記憶層へ
 - ローカルAI向けNASの2027年に向けた現状。UGREEN、Synology、QNAP、Asustorの販売中・ベータ・発表済みの機能と、端末に残るデータ、メモリ価格の影響を整理。
-- <strong>一部は実現しています。NASにローカルAIは載り始めましたが、常時稼働のプライベートAI記憶層はまだ一般的ではありません。UGREEN、QNAP、Synology、Asustorが機能を販売・テスト・発表しています。</strong>
+- <strong>一部は実現しています。NASにローカルAIは載り始めましたが、安定して常時稼働するプライベートAI記憶層はまだ一般的ではありません。UGREEN、QNAP、Synology、Asustorが機能を販売・テスト・発表しています。</strong>
 - 一部は実現しています。2026年、UGREENはローカルAIアシスタント搭載のNASを販売開始し、QNAPはGPU対応のEdge AIストレージサーバーを発表し(2026年4月30日)、Synologyはデバイス上のAIをベータ提供し、AsustorはFlashstor Gen3向けのオプションのローカルAIを発表しました(Computex 2026)。常時のバックグラウンド・インデックス作成はまだ限定的かベータで、メモリ価格の上昇がNASの仕様を下げ、価格を押し上げています。現在のハードウェアの選び方はPromptQuorumのNAS購入ガイドをご覧ください。
 - 2026年に投入・発表されたもの:UGREEN iDX6011シリーズ(ローカルアシスタント)、QNAP QAI-h1290FX(GPUサーバー)、Synology AI Console 2.1とAI Runtime 1.0(ベータ)、Asustor Flashstor Gen3(オプションのローカルAI)
 - 常時のバックグラウンド・インデックス作成はまだ固まっていません。SynologyのAI検索はベータでGPU搭載モデルが必要で、QNAPもQsirch RAG検索をベータと表示しています
@@ -94,7 +94,7 @@
 - 確認したSynologyの資料では、発表済みの2027年版DiskStationのラインアップは見つかりませんでした。2026年の新製品にはneo+シリーズがあります。<a href="https://geekculture.co/synology-expands-storage-video-surveillance-data-protection-lineup-amid-leap-to-agentic-ai/">Geek CultureのComputex 2026報道</a>は、DVA 3000を2027年第1四半期としています。これは監視向けの映像解析アプライアンスで、汎用NASではありま
 - 本地AI NAS 2027：Synology、QNAP最新进展
 - 面向2027年的本地AI NAS现状：UGREEN、Synology、QNAP和Asustor已发售、测试中和已宣布的功能，哪些数据留在设备上，以及内存价格上涨对硬件的影响。
-- <strong>部分成真：NAS正在加入本地AI，但常驻运行的私有AI记忆层尚未普及。UGREEN、QNAP、Synology和Asustor正在销售、测试或发布相关功能。</strong>
+- <strong>部分成真：NAS正在加入本地AI，但稳定且常驻运行的私有AI记忆层尚未普及。UGREEN、QNAP、Synology和Asustor正在销售、测试或发布相关功能。</strong>
 - 部分成真。2026年，UGREEN开始销售带本地AI助手的NAS，QNAP发布了支持GPU的Edge AI存储服务器(2026年4月30日)，Synology的设备端AI处于测试阶段，Asustor宣布为Flashstor Gen3提供可选的本地AI(Computex 2026)。持续的后台索引仍然有限或处于测试阶段，内存价格上涨则在压低NAS配置、抬高价格。当前的硬件选择请参阅PromptQuorum的NAS选购指南。
 - 2026年已推出或发布:UGREEN iDX6011系列(本地助手)、QNAP QAI-h1290FX(GPU服务器)、Synology AI Console 2.1和AI Runtime 1.0(测试版)、Asustor Flashstor Gen3(可选本地AI)
 - 全天候后台索引尚未成熟：Synology的AI搜索仍是测试版且需要GPU型号，QNAP也将其Qsirch RAG搜索标注为测试版
@@ -114,7 +114,7 @@
 - IA local 2027 #7: el NAS como memoria
 - NAS 2027 para IA local: Synology, QNAP, UGREEN, Asustor
 - NAS e IA local de cara a 2027: qué venden, prueban en beta o han anunciado Synology, QNAP, UGREEN y Asustor, tus datos y el precio de la memoria.
-- <strong>En parte: los NAS incorporan IA local, pero una memoria de IA privada siempre activa aún no es habitual. UGREEN, QNAP, Synology y Asustor venden, prueban o anuncian funciones.</strong>
+- <strong>En parte: los NAS incorporan IA local, pero una memoria de IA privada estable y siempre activa aún no es habitual. UGREEN, QNAP, Synology y Asustor venden, prueban o anuncian funciones.</strong>
 - En parte. En 2026 UGREEN empezó a vender NAS con un asistente de IA local, QNAP anunció un servidor de almacenamiento Edge AI compatible con GPU (30 de abril de 2026), Synology tiene IA en el equipo en beta y Asustor anunció IA local opcional para el Flashstor Gen3 (Computex 2026). La indexación con
 - Lanzado o anunciado en 2026: serie UGREEN iDX6011 (asistente local), QNAP QAI-h1290FX (servidor con GPU), Synology AI Console 2.1 y AI Runtime 1.0 (beta), Asustor Flashstor Gen3 (IA local opcional)
 - La indexación continua en segundo plano aún no está resuelta: la búsqueda con IA de Synology está en beta y requiere un modelo con GPU, y QNAP también marca su búsqueda RAG Qsirch como beta
@@ -137,7 +137,7 @@
 - IA local 2027 #7: o NAS como memória
 - NAS 2027 para IA local: Synology, QNAP, UGREEN, Asustor
 - NAS e IA local rumo a 2027: o que Synology, QNAP, UGREEN e Asustor vendem, testam em beta ou anunciaram, seus dados e os preços da memória.
-- <strong>Em parte: os NAS estão ganhando IA local, mas uma memória de IA privada sempre ativa ainda não é comum. UGREEN, QNAP, Synology e Asustor vendem, testam ou anunciam recursos.</strong>
+- <strong>Em parte: os NAS estão ganhando IA local, mas uma memória de IA privada estável e sempre ativa ainda não é comum. UGREEN, QNAP, Synology e Asustor vendem, testam ou anunciam recursos.</strong>
 - Em parte. Em 2026 a UGREEN passou a vender NAS com um assistente de IA local, a QNAP anunciou um servidor de armazenamento Edge AI compatível com GPU (30 de abril de 2026), a Synology tem IA no equipamento em beta e a Asustor anunciou IA local opcional para o Flashstor Gen3 (Computex 2026). A indexa
 - Lançado ou anunciado em 2026: série UGREEN iDX6011 (assistente local), QNAP QAI-h1290FX (servidor com GPU), Synology AI Console 2.1 e AI Runtime 1.0 (beta), Asustor Flashstor Gen3 (IA local opcional)
 - A indexação contínua em segundo plano ainda não está resolvida: a busca com IA da Synology está em beta e exige um modelo com GPU, e a QNAP também marca sua busca RAG Qsirch como beta
@@ -160,7 +160,7 @@
 - الذكاء الاصطناعي المحلي 2027: ذاكرة NAS
 - NAS للذكاء الاصطناعي المحلي 2027: Synology وQNAP
 - أين تقف أجهزة NAS للذكاء الاصطناعي المحلي قبيل 2027: ما تبيعه أو تختبره أو أعلنته UGREEN وSynology وQNAP وAsustor، ومصير بياناتك وأسعار الذاكرة.
-- <strong>جزئياً: تكتسب أجهزة NAS ذكاءً اصطناعياً محلياً، لكن ذاكرة خاصة تعمل دائماً ليست شائعة بعد. تبيع UGREEN وQNAP وSynology وAsustor ميزات أو تختبرها أو تعلنها.</strong>
+- <strong>جزئياً: تكتسب أجهزة NAS ذكاءً اصطناعياً محلياً، لكن ذاكرة ذكاء اصطناعي خاصة ومستقرة تعمل دائماً ليست شائعة بعد. تبيع UGREEN وQNAP وSynology وAsustor ميزات أو تختبرها أو تعلنها.</strong>
 - جزئياً. في 2026 بدأت UGREEN بيع أجهزة NAS مع مساعد ذكاء اصطناعي محلي، وأعلنت QNAP خادم تخزين Edge AI يدعم GPU (30 أبريل 2026)، وتقدّم Synology الذكاء الاصطناعي على الجهاز بصيغة تجريبية، وأعلنت Asustor ذكاءً محلياً اختيارياً لـ Flashstor Gen3 (Computex 2026). ما تزال الفهرسة المستمرة في الخلفية محدود
 - ما أُطلق أو أُعلن في 2026: سلسلة UGREEN iDX6011 (مساعد محلي)، وQNAP QAI-h1290FX (خادم GPU)، وSynology AI Console 2.1 وAI Runtime 1.0 (تجريبي)، وAsustor Flashstor Gen3 (ذكاء اصطناعي محلي اختياري)
 - الفهرسة المستمرة في الخلفية لم تستقر بعد: بحث الذكاء الاصطناعي من Synology تجريبي ويتطلب طرازاً مزوداً بـ GPU، كما تصنّف QNAP بحث Qsirch RAG لديها بأنه تجريبي
@@ -183,7 +183,7 @@
 - 로컬 AI 2027 #7: NAS AI 메모리
 - 로컬 AI NAS 2027: Synology·QNAP 현황
 - 2027년을 앞둔 로컬 AI NAS 현황: UGREEN, Synology, QNAP, Asustor의 판매·베타·발표 기능과 기기에 남는 데이터, 메모리 가격의 영향을 정리합니다.
-- <strong>부분적으로 실현됐습니다. NAS에 로컬 AI가 들어오고 있지만 상시 작동하는 프라이빗 AI 기억 계층은 아직 보편적이지 않습니다. UGREEN, QNAP, Synology, Asustor가 기능을 판매·테스트·발표했습니다.</strong>
+- <strong>부분적으로 실현됐습니다. NAS 기기에 로컬 AI가 들어오고 있지만, 안정적이고 상시 작동하는 프라이빗 AI 기억 계층은 아직 보편적이지 않습니다. UGREEN, QNAP, Synology, Asustor가 관련 기능을 판매하거나 테스트하거나 발표했습니다.</strong>
 - 부분적으로 실현됐습니다. 2026년에 UGREEN은 로컬 AI 어시스턴트를 갖춘 NAS를 판매하기 시작했고, QNAP은 GPU를 지원하는 Edge AI 스토리지 서버를 발표했으며(2026년 4월 30일), Synology는 기기 내 AI를 베타로 제공하고, Asustor는 Flashstor Gen3용 선택형 로컬 AI를 발표했습니다(Computex 2026). 지속적인 백그라운드 인덱싱은 아직 제한적이거나 베타이며, 메모리 가격 상승이 NAS 사양은 낮추고 가격은 올리고 있습니다. 현재 하드웨어 선택은 PromptQuorum의 NA
 - 2026년에 출시·발표된 것: UGREEN iDX6011 시리즈(로컬 어시스턴트), QNAP QAI-h1290FX(GPU 서버), Synology AI Console 2.1 및 AI Runtime 1.0(베타), Asustor Flashstor Gen3(선택형 로컬 AI)
 - 상시 백그라운드 인덱싱은 아직 자리 잡지 않았습니다. Synology의 AI 검색은 베타이며 GPU 모델이 필요하고, QNAP도 Qsirch RAG 검색을 베타로 표시합니다
