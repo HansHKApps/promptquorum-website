@@ -20,13 +20,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: 'Balcony solar owners troubleshooting a system that has stopped producing power',
     primaryTerm: 'balcony solar not producing power',
     targetKeywords: ['balcony solar not producing power', 'balcony solar not working', 'balcony solar troubleshooting', 'solar panel no output fix'],
-    leadAnswerBlock: '**If your balcony solar system stops producing power, check the cable connections, sunlight and shading, the inverter status, the socket and breaker, grid shutdowns or power limits, and the app. Safety first: unplug the inverter from the socket before touching any connector.**',
+    leadAnswerBlock: '**If your balcony solar system stops producing power, check the cable connections, sunlight and shading, the inverter status, the socket and breaker, grid shutdowns or power limits, and the app. Safety first: unplug the inverter and only look at connectors; never pull them apart.**',
     quickAnswerTop: {
       en: {
         question: 'Why is my balcony solar system not producing power?',
         answer: 'Check these in order. First, unplug the inverter from the socket, then look for a loose or damaged panel-to-inverter connection. Second, check whether shading, weather or time of day explains low or zero output. Third, read the inverter\'s status light or app. Fourth, confirm the socket works and the breaker has not tripped. Check these simple causes before assuming the unit is defective.',
         bullets: [
-          'Check the panel-to-inverter connection first — loose or damaged cabling is a common, easily fixed cause',
+          'Check the panel-to-inverter connection first — loose or damaged cabling is a common cause',
           'Confirm the panel actually has adequate sunlight — shading, weather, and season all affect output significantly',
           'Check your inverter\'s status light or app/dashboard for an error code before assuming hardware failure',
           'Confirm the outlet is working and hasn\'t tripped a breaker — an outlet issue looks identical to a system fault from the panel\'s perspective',
@@ -56,13 +56,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           'Work through the simple causes in order: connections, sunlight and shading, inverter status, socket and breaker. Check them before assuming the unit is defective.',
-          'Loose or damaged panel-to-inverter cabling is a common, easily fixed cause of zero output.',
+          'Loose or damaged panel-to-inverter cabling is a common cause of zero output.',
           'Shading, weather, season, and time of day all significantly affect output and are frequently mistaken for a fault.',
           'An outlet issue (tripped breaker, dead outlet) looks identical to a system fault from the panel\'s perspective — always check this specifically.',
           'A monitoring or app-side glitch can make a genuinely working system appear to be producing zero power — don\'t assume the hardware is at fault based on the app alone.',
           'Inverters are designed to shut off within seconds when the grid fails and to wait before restarting, and a zero-feed-in or power-limit setting can hold output down on purpose — neither is a fault.',
           'If you\'ve worked through all common causes and the system still isn\'t producing power, contact the manufacturer\'s support before attempting any repair yourself.',
-          'Unplug the inverter from the socket before touching any connector, never pull DC connectors apart under load, do not take risks on a balcony or roof, and call an electrician for anything on the household wiring.',
+          'Unplug the inverter, wait at least five minutes and only look at the connectors: never pull DC connectors apart yourself, take no risks on a balcony or roof, and call an electrician for anything on the household wiring.',
         ],
       },
       safetyFirst: {
@@ -73,7 +73,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Mains side: unplug the inverter from the socket first. Do not open the inverter, the socket or the fuse box.',
-          'DC side: never pull panel connectors apart while current is flowing. APsystems and Hoymiles manuals say to disconnect AC power before touching the DC connectors.',
+          'DC side: look, do not pull. The panel stays live while light reaches it, even with the AC plug out. The Hoymiles manual says never to disconnect a DC connector while the panels are in the sun; leave disconnecting to a qualified installer.',
           'Residual voltage: Hoymiles warns that its microinverter can still hold dangerous voltage after disconnection and tells maintenance staff to wait at least five minutes.',
           'Balcony and roof: do not lean over a railing, stand on a chair or climb onto a roof to reach a panel or inverter. If you cannot reach it from a secure position, get a professional.',
           'Weather: do not handle plugs or cables when they are wet or during a thunderstorm.',
@@ -84,7 +84,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Check the Connection First',
         content: [
           '**Confirm the cabling between your panel and micro-inverter is fully seated and undamaged; a loose connector is one of the first things to rule out when a system produces nothing.** A connector can be left not fully latched at installation or be damaged by weather or pulling on the cable.',
-          '**Before you unplug, re-seat, or inspect any panel connector, unplug the micro-inverter from the AC outlet first — never pull DC connectors apart while the panel is in sunlight and the system is live.** Separating DC connectors under load can cause arcing that damages the plug and can injure you. Follow the manufacturer\'s manual, and stop and contact support if a connector is melted, discoloured, or wet.',
+          '**Unplug the AC plug, wait at least five minutes, then only look at the DC connectors. Do not pull them apart: the panel stays live while light reaches it.** If one is loose, melted, discoloured or wet, call a qualified installer or the manufacturer.',
           'Hoymiles reserves this kind of maintenance for authorised personnel. If your manual does the same, or you are unsure, leave the DC side to a qualified installer.',
         ],
       },
@@ -115,6 +115,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Meaning': 'Serious fault', 'Hoymiles HMS-2WB': 'Solid red: hardware fault', 'APsystems EZ1': 'Solid red: ground fault' },
           { 'Meaning': 'One input abnormal', 'Hoymiles HMS-2WB': 'Green flash, 2 s gap', 'APsystems EZ1': 'Not listed in manual' },
           { 'Meaning': 'Light stays off', 'Hoymiles HMS-2WB': 'Check the DC connection', 'APsystems EZ1': 'Not listed in manual' },
+          { 'Meaning': 'Electronics or firmware fault', 'Hoymiles HMS-2WB': 'Red 0.5 s, or red/green alternating', 'APsystems EZ1': 'Not listed in manual' },
         ],
         callouts: [
           { type: 'tip', text: 'A flashing green light means the inverter itself reports that it is producing. If your app or meter still shows nothing, check the app connection, the power-limit setting and how much electricity your home is using right now.' },
@@ -124,6 +125,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'outlet-check',
         title: 'Check the Outlet Itself',
         content: [
+          'If the socket or plug is hot, discoloured, wet or smells burnt, do not use it; call an electrician. Unplug the inverter before you reset a breaker or test the socket.',
           '**Confirm the outlet your micro-inverter is plugged into is actually working and hasn\'t tripped a breaker — from the panel\'s perspective, a dead outlet looks identical to an inverter fault.** Test the outlet with another device if you\'re unsure, rather than assuming the solar hardware is the problem.',
           'Look at the fuse box without opening any covers. If a breaker or residual-current device (RCD) has tripped, you can reset it once, but only if nothing is hot, wet, damaged or smells burnt. If it trips again, leave it off, keep the inverter unplugged and call an electrician.',
           'Plug the inverter straight into a suitable wall socket, not into a multi-socket strip. Germany\'s consumer advice organisation Verbraucherzentrale calls multi-socket strips dangerous for plug-in solar and says the standard does not permit them.',
@@ -137,14 +139,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'If only the app is blank, check that the inverter or gateway is still on your Wi-Fi, especially after a router swap or password change, then restart the app and reconnect the device as the manual describes.',
         ],
         callouts: [
-          { type: 'tip', text: 'If you can physically observe your panel\'s indicator light showing normal operation while the app shows an error or zero output, the issue is very likely monitoring-side, not the actual power system.' },
+          { type: 'tip', text: 'If you can physically observe your inverter\'s indicator light showing normal operation while the app shows an error or zero output, the issue is very likely monitoring-side, not the actual power system.' },
         ],
       },
       gridLimits: {
         id: 'grid-and-limits',
         title: 'Grid Outages and Power Limiting Are Normal Shutdowns',
         content: [
-          '**A micro-inverter that stops during a power outage, or whenever grid voltage or frequency drifts outside its allowed range, is working as designed: this is a safety function, not a fault.** Grid-tied inverters must switch off within seconds when the grid drops, so they never feed power into a line that utility workers believe is dead. When the grid returns, they wait before reconnecting. The delay depends on the model and your country\'s grid rules; under the US standard IEEE 1547, for example, the default reconnect delay is 300 seconds. Zero output right after an outage or a reset is therefore not yet a reason to worry.',
+          '**A micro-inverter that stops during a power outage, or whenever grid voltage or frequency drifts outside its allowed range, is working as designed: this is a safety function, not a fault.** Grid-tied inverters must switch off within seconds when the grid drops, so they never feed power into a line that utility workers believe is dead. When the grid returns, they wait before reconnecting. The delay depends on the model and your country\'s grid rules; under the US standard IEEE 1547, for example, the default reconnect delay is 300 seconds. That is a US value; elsewhere other grid rules apply, so go by your inverter manual. Zero output right after an outage or a reset is therefore not yet a reason to worry.',
           'Output can also be held down on purpose. If your system uses zero-feed-in or power limiting (through a smart meter, a measuring plug, or an app setting), the inverter throttles itself to roughly what the household is using at that moment, so low output on a sunny day can simply mean low household demand. Check this setting in the app and the manufacturer\'s manual before assuming something is broken.',
         ],
         callouts: [
@@ -164,7 +166,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Frequently Asked Questions',
         faqs: [
           { q: 'My balcony solar panel suddenly stopped producing power — what\'s the most likely cause?', a: 'A loose or damaged connection between panel and micro-inverter, or a change in sunlight or shading, are two common causes. Check them before assuming a hardware defect.' },
-          { q: 'Is a dead outlet a common cause of balcony solar issues?', a: 'Yes — from the panel\'s perspective, a dead outlet or tripped breaker looks identical to an inverter fault. Always test the outlet directly with another device.' },
+          { q: 'Is a dead outlet a common cause of balcony solar issues?', a: 'Yes — from the panel\'s perspective, a dead outlet or tripped breaker looks identical to an inverter fault. If the socket or plug is hot, discoloured, wet or smells burnt, do not use it; call an electrician. Otherwise unplug the inverter, then test the socket with another device.' },
           { q: 'My app shows zero production but the panel looks fine — what\'s wrong?', a: 'This is likely a monitoring-side issue, not an actual power problem — cloud-dependent apps can show incorrect data during a vendor outage even though the hardware is working normally.' },
           { q: 'Can weather affect my balcony solar output significantly?', a: 'Yes — cloud cover, season, and time of day all meaningfully affect output, and low output during poor weather is normal, not a fault.' },
           { q: 'Should I open my micro-inverter to check for a problem myself?', a: 'No — treat it as a sealed, non-serviceable unit. Opening or modifying it yourself is a safety risk and will likely void your warranty.' },
@@ -172,7 +174,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Does local monitoring help with troubleshooting?', a: 'It can. If Home Assistant talks to your inverter locally, it can stay available during a vendor cloud outage and help you tell a monitoring problem from a real power problem.' },
           { q: 'When should I contact the manufacturer instead of troubleshooting further?', a: 'After you\'ve checked the connection, ruled out shading/weather, confirmed the inverter status, and verified the outlet works — if the system still isn\'t producing power at that point, contact support rather than attempting a repair yourself.' },
           { q: 'Why did my balcony solar stop during a power outage?', a: 'Grid-tied micro-inverters are designed to shut down within seconds when the grid fails, so they cannot feed power into a line that utility workers may believe is dead. This is a safety function, not a fault — the system restarts by itself once the grid is back and the inverter\'s reconnection delay has passed.' },
-          { q: 'How long does a micro-inverter take to restart after a power cut?', a: 'It depends on the model and your country\'s grid rules; under the US standard IEEE 1547 the default reconnect delay is 300 seconds. Check the manufacturer\'s manual. If output stays at zero well beyond the stated time, work through the connection, socket and status checks above.' },
+          { q: 'How long does a micro-inverter take to restart after a power cut?', a: 'It depends on the model and your country\'s grid rules; under the US standard IEEE 1547 the default reconnect delay is 300 seconds. That is a US value; elsewhere other grid rules apply, so go by your inverter manual. If output stays at zero well beyond the stated time, work through the connection, socket and status checks above.' },
           { q: 'Why is my output well below the panel\'s rated wattage?', a: 'Panels rarely deliver their rated power outside ideal test conditions: angle, temperature, cloud and haze all reduce output, and many systems also cap output at the inverter\'s limit or at household demand when zero-feed-in is active. Low but non-zero output on a bright day is usually normal; zero output is what points to a fault.' },
           { q: 'My inverter light blinks green but the app shows no power. What now?', a: 'On the Hoymiles HMS-2WB and APsystems EZ1, a flashing green light means the inverter is producing. Check the app and Wi-Fi connection, any zero-feed-in or power-limit setting, and your household\'s current demand. Other models may use the light differently.' },
           { q: 'What does a red light on a micro-inverter mean?', a: 'It depends on the model. In the Hoymiles HMS-2WB manual, red flashing with a 1-second gap means an AC grid failure and solid red a hardware failure. In the APsystems EZ1 manual, slow red flashing means protection mode or no grid and solid red a ground fault.' },
@@ -224,10 +226,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       name: 'How to Troubleshoot Balcony Solar Not Producing Power',
       step: [
         { '@type': 'HowToStep', name: 'Make it safe first', text: 'Unplug the inverter from the socket, work only from a secure position and leave household wiring to an electrician.' },
-        { '@type': 'HowToStep', name: 'Check the panel-to-inverter connection', text: 'With the inverter unplugged, confirm the cabling is fully seated and undamaged without pulling DC connectors apart under load.' },
+        { '@type': 'HowToStep', name: 'Check the panel-to-inverter connection', text: 'With the inverter unplugged for at least five minutes, only look at the cabling and connectors. Do not pull DC connectors apart.' },
         { '@type': 'HowToStep', name: 'Rule out sunlight and shading', text: 'Check time of day, season, weather, and any new shading sources.' },
         { '@type': 'HowToStep', name: 'Check the inverter status', text: 'Look for a status light or app/dashboard error code.' },
-        { '@type': 'HowToStep', name: 'Check the outlet', text: 'Test whether the outlet is working and hasn\'t tripped a breaker.' },
+        { '@type': 'HowToStep', name: 'Check the outlet', text: 'If nothing is hot, discoloured, wet or smells burnt, unplug the inverter and test whether the outlet is working and hasn\'t tripped a breaker.' },
         { '@type': 'HowToStep', name: 'Allow for grid shutdowns and power limits', text: 'After an outage or grid fluctuation, wait out the inverter\'s restart delay and check for a zero-feed-in or power-limit setting.' },
         { '@type': 'HowToStep', name: 'Contact support if unresolved', text: 'Never open the micro-inverter yourself — contact the manufacturer.' },
       ],
@@ -247,13 +249,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: 'Besitzer von Balkonkraftwerken, die ein System diagnostizieren, das aufgehört hat, Strom zu erzeugen',
     primaryTerm: 'Balkonkraftwerk',
     targetKeywords: ['Balkonkraftwerk erzeugt keinen Strom', 'Balkonkraftwerk funktioniert nicht', 'Balkonkraftwerk Fehlersuche', 'Solaranlage kein Ertrag Lösung'],
-    leadAnswerBlock: '**Liefert Ihr Balkonkraftwerk keinen Strom, prüfen Sie Kabelverbindungen, Sonne und Schatten, den Wechselrichter-Status, Steckdose und Sicherung, Netzabschaltung oder Drosselung und die App. Sicherheit zuerst: Ziehen Sie den Wechselrichter aus der Steckdose, bevor Sie einen Stecker anfassen.**',
+    leadAnswerBlock: '**Liefert Ihr Balkonkraftwerk keinen Strom, prüfen Sie Kabelverbindungen, Sonne und Schatten, den Wechselrichter-Status, Steckdose und Sicherung, Netzabschaltung oder Drosselung und die App. Sicherheit zuerst: Wechselrichter ausstecken, Stecker nur ansehen und DC-Stecker nie trennen.**',
     quickAnswerTop: {
       de: {
         question: 'Warum erzeugt mein Balkonkraftwerk keinen Strom?',
         answer: 'Prüfen Sie der Reihe nach. Erstens: Ziehen Sie den Wechselrichter aus der Steckdose und suchen Sie nach einer losen oder beschädigten Verbindung zwischen Modul und Wechselrichter. Zweitens: Erklären Verschattung, Wetter oder Tageszeit den niedrigen oder fehlenden Ertrag? Drittens: Lesen Sie die Status-LED oder die App des Wechselrichters ab. Viertens: Funktioniert die Steckdose und ist die Sicherung eingeschaltet? Prüfen Sie diese einfachen Ursachen, bevor Sie von einem Gerätedefekt ausgehen.',
         bullets: [
-          'Prüfen Sie zuerst die Verbindung zwischen Modul und Wechselrichter — lose oder beschädigte Kabel sind eine häufige, leicht behebbare Ursache',
+          'Prüfen Sie zuerst die Verbindung zwischen Modul und Wechselrichter — lose oder beschädigte Kabel sind eine häufige Ursache',
           'Vergewissern Sie sich, dass das Modul ausreichend Sonnenlicht erhält — Beschattung, Wetter und Jahreszeit beeinflussen die Leistung erheblich',
           'Kontrollieren Sie die Status-LED oder App/Dashboard des Wechselrichters auf einen Fehlercode, bevor Sie von einem Hardwarefehler ausgehen',
           'Prüfen Sie, ob die Steckdose funktioniert und kein Sicherungsautomat ausgelöst hat — aus Sicht des Moduls sieht ein Steckdosenproblem identisch aus wie ein Systemfehler',
@@ -283,13 +285,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           'Gehen Sie die einfachen Ursachen der Reihe nach durch: Verbindungen, Sonne und Schatten, Wechselrichter-Status, Steckdose und Sicherung. Prüfen Sie diese, bevor Sie von einem Gerätedefekt ausgehen.',
-          'Lose oder beschädigte Kabel zwischen Modul und Wechselrichter sind eine häufige, leicht behebbare Ursache für null Ertrag.',
+          'Lose oder beschädigte Kabel zwischen Modul und Wechselrichter sind eine häufige Ursache für null Ertrag.',
           'Beschattung, Wetter, Jahreszeit und Tageszeit beeinflussen die Leistung erheblich und werden häufig mit einem Defekt verwechselt.',
           'Ein Steckdosenproblem (ausgelöster Sicherungsautomat, defekte Steckdose) sieht aus Sicht des Moduls identisch aus wie ein Systemdefekt — prüfen Sie dies immer gezielt.',
           'Ein Monitoring- oder App-Fehler kann dazu führen, dass ein tatsächlich funktionierendes System scheinbar null Strom erzeugt — gehen Sie nicht allein aufgrund der App-Anzeige von einem Hardwarefehler aus.',
           'Wechselrichter sind so ausgelegt, dass sie sich bei einem Netzausfall innerhalb von Sekunden abschalten und vor dem Neustart warten; eine Nulleinspeisung oder Leistungsbegrenzung kann die Leistung zudem gewollt niedrig halten — beides ist kein Defekt.',
           'Wenn Sie alle häufigen Ursachen geprüft haben und das System immer noch keinen Strom erzeugt, wenden Sie sich an den Support des Herstellers, bevor Sie selbst eine Reparatur versuchen.',
-          'Ziehen Sie den Wechselrichter aus der Steckdose, bevor Sie einen Stecker anfassen, trennen Sie DC-Stecker nie unter Last, gehen Sie auf Balkon oder Dach kein Risiko ein und rufen Sie für alles an der Hausinstallation eine Elektrofachkraft.',
+          'Ziehen Sie den Netzstecker, warten Sie mindestens fünf Minuten und sehen Sie sich die Stecker nur an: Trennen Sie DC-Stecker nie selbst, gehen Sie auf Balkon oder Dach kein Risiko ein und rufen Sie für alles an der Hausinstallation eine Elektrofachkraft.',
         ],
       },
       safetyFirst: {
@@ -300,7 +302,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Netzseite: Ziehen Sie zuerst den Wechselrichter aus der Steckdose. Öffnen Sie weder Wechselrichter noch Steckdose oder Sicherungskasten.',
-          'DC-Seite: Trennen Sie Modulstecker nie, solange Strom fließt. Die Anleitungen von APsystems und Hoymiles verlangen, vor dem Arbeiten an den DC-Steckern die AC-Seite zu trennen.',
+          'DC-Seite: ansehen, nicht ziehen. Solange Licht auf das Modul fällt, steht es unter Spannung, auch bei gezogenem Netzstecker. Die Anleitung von Hoymiles sagt, DC-Stecker nie zu trennen, solange die Module in der Sonne sind; überlassen Sie das Trennen einem Fachbetrieb.',
           'Restspannung: Hoymiles warnt, dass der Mikrowechselrichter nach dem Trennen noch gefährliche Spannung führen kann, und schreibt Wartungspersonal mindestens fünf Minuten Wartezeit vor.',
           'Balkon und Dach: Beugen Sie sich nicht über das Geländer, steigen Sie nicht auf einen Stuhl oder aufs Dach, um Modul oder Wechselrichter zu erreichen. Ist es nicht von einem sicheren Platz aus erreichbar, holen Sie einen Fachbetrieb.',
           'Wetter: Fassen Sie Stecker und Kabel nicht an, wenn sie nass sind oder während eines Gewitters.',
@@ -311,7 +313,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Zuerst die Verbindung prüfen',
         content: [
           '**Vergewissern Sie sich, dass das Kabel zwischen Modul und Mikrowechselrichter vollständig eingesteckt und unbeschädigt ist; ein loser Stecker gehört zu den ersten Dingen, die Sie ausschließen sollten, wenn die Anlage nichts liefert.** Ein Stecker kann bei der Montage nicht ganz eingerastet sein oder durch Witterung oder Zug am Kabel Schaden nehmen.',
-          '**Bevor Sie einen Modulstecker lösen, neu stecken oder prüfen, ziehen Sie zuerst den Mikrowechselrichter aus der Steckdose — trennen Sie DC-Steckverbinder niemals, solange das Modul im Sonnenlicht liegt und das System unter Spannung steht.** Das Trennen von DC-Steckverbindern unter Last kann Lichtbögen verursachen, die den Stecker beschädigen und Sie verletzen können. Befolgen Sie die Anleitung des Herstellers und wenden Sie sich an den Support, wenn ein Stecker geschmolzen, verfärbt oder nass ist.',
+          '**Ziehen Sie den Netzstecker, warten Sie mindestens fünf Minuten und sehen Sie sich die DC-Stecker nur an. Trennen Sie sie nicht: Solange Licht auf das Modul fällt, steht es unter Spannung.** Ist ein Stecker lose, geschmolzen, verfärbt oder nass, rufen Sie einen Fachbetrieb oder den Hersteller.',
           'Hoymiles behält solche Wartungsarbeiten autorisiertem Personal vor. Steht das auch in Ihrer Anleitung oder sind Sie unsicher, überlassen Sie die DC-Seite einem qualifizierten Installateur.',
         ],
       },
@@ -342,6 +344,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Bedeutung': 'Schwerer Fehler', 'Hoymiles HMS-2WB': 'Dauerrot: Hardwarefehler', 'APsystems EZ1': 'Dauerrot: Erdschluss' },
           { 'Bedeutung': 'Ein Eingang auffällig', 'Hoymiles HMS-2WB': 'Blinkt grün, 2 s Abstand', 'APsystems EZ1': 'Nicht in Anleitung' },
           { 'Bedeutung': 'LED bleibt aus', 'Hoymiles HMS-2WB': 'DC-Verbindung prüfen', 'APsystems EZ1': 'Nicht in Anleitung' },
+          { 'Bedeutung': 'Steuerung oder Firmware', 'Hoymiles HMS-2WB': 'Rot 0,5 s oder Rot/Grün im Wechsel', 'APsystems EZ1': 'Nicht in Anleitung' },
         ],
         callouts: [
           { type: 'tip', text: 'Blinkt die LED grün, meldet der Wechselrichter selbst, dass er erzeugt. Zeigen App oder Zähler trotzdem nichts, prüfen Sie die App-Verbindung, die Leistungsbegrenzung und wie viel Strom Ihr Haushalt gerade verbraucht.' },
@@ -351,6 +354,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'outlet-check',
         title: 'Die Steckdose prüfen',
         content: [
+          'Ist Steckdose oder Stecker heiß, verfärbt, nass oder riecht es verbrannt, nicht benutzen, sondern eine Elektrofachkraft rufen. Ziehen Sie den Wechselrichter aus, bevor Sie die Sicherung einschalten oder die Steckdose testen.',
           '**Vergewissern Sie sich, dass die Steckdose, in die Ihr Mikrowechselrichter eingesteckt ist, tatsächlich funktioniert und kein Sicherungsautomat ausgelöst hat — aus Sicht des Moduls sieht eine defekte Steckdose identisch aus wie ein Wechselrichterausfall.** Testen Sie die Steckdose mit einem anderen Gerät, wenn Sie unsicher sind, anstatt davon auszugehen, dass die Solaranlage das Problem ist.',
           'Schauen Sie in den Sicherungskasten, ohne Abdeckungen zu öffnen. Hat ein Sicherungsautomat oder FI-Schutzschalter (RCD) ausgelöst, können Sie ihn einmal wieder einschalten, aber nur, wenn nichts heiß, nass oder beschädigt ist oder verbrannt riecht. Löst er erneut aus, lassen Sie ihn aus, lassen Sie den Wechselrichter ausgesteckt und rufen Sie eine Elektrofachkraft.',
           'Stecken Sie den Wechselrichter direkt in eine geeignete Wandsteckdose, nicht in eine Mehrfachsteckdose. Die Verbraucherzentrale nennt Mehrfachsteckdosen bei Steckersolar gefährlich und laut Norm nicht gestattet.',
@@ -364,14 +368,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Bleibt nur die App leer, prüfen Sie, ob Wechselrichter oder Gateway noch im WLAN sind, besonders nach einem Routertausch oder Passwortwechsel. Starten Sie dann die App neu und verbinden Sie das Gerät wie in der Anleitung beschrieben erneut.',
         ],
         callouts: [
-          { type: 'tip', text: 'Wenn Sie sehen können, dass die Kontrollleuchte Ihres Moduls normalen Betrieb anzeigt, während die App einen Fehler oder null Ertrag meldet, liegt das Problem sehr wahrscheinlich am Monitoring und nicht am eigentlichen Stromsystem.' },
+          { type: 'tip', text: 'Wenn Sie sehen können, dass die Kontrollleuchte Ihres Wechselrichters normalen Betrieb anzeigt, während die App einen Fehler oder null Ertrag meldet, liegt das Problem sehr wahrscheinlich am Monitoring und nicht am eigentlichen Stromsystem.' },
         ],
       },
       gridLimits: {
         id: 'grid-and-limits',
         title: 'Netzausfälle und Leistungsbegrenzung sind normale Abschaltungen',
         content: [
-          '**Ein Mikrowechselrichter, der bei einem Stromausfall oder bei Netzspannung oder Netzfrequenz außerhalb des zulässigen Bereichs abschaltet, arbeitet wie vorgesehen: Das ist eine Sicherheitsfunktion, kein Fehler.** Netzgekoppelte Wechselrichter müssen sich innerhalb von Sekunden abschalten, wenn das Netz ausfällt, damit sie keinen Strom in eine Leitung einspeisen, die Netzmonteure für spannungsfrei halten. Kehrt das Netz zurück, warten sie vor dem Wiederzuschalten. Die Verzögerung hängt vom Modell und von den Netzregeln Ihres Landes ab; nach der US-Norm IEEE 1547 beträgt sie zum Beispiel standardmäßig 300 Sekunden. Null Ertrag direkt nach einem Stromausfall oder Neustart ist daher noch kein Grund zur Sorge.',
+          '**Ein Mikrowechselrichter, der bei einem Stromausfall oder bei Netzspannung oder Netzfrequenz außerhalb des zulässigen Bereichs abschaltet, arbeitet wie vorgesehen: Das ist eine Sicherheitsfunktion, kein Fehler.** Netzgekoppelte Wechselrichter müssen sich innerhalb von Sekunden abschalten, wenn das Netz ausfällt, damit sie keinen Strom in eine Leitung einspeisen, die Netzmonteure für spannungsfrei halten. Kehrt das Netz zurück, warten sie vor dem Wiederzuschalten. Die Verzögerung hängt vom Modell und von den Netzregeln Ihres Landes ab; nach der US-Norm IEEE 1547 beträgt sie zum Beispiel standardmäßig 300 Sekunden. Das ist ein US-Wert; außerhalb der USA gelten andere Netzregeln, maßgeblich ist Ihre Anleitung. Null Ertrag direkt nach einem Stromausfall oder Neustart ist daher noch kein Grund zur Sorge.',
           'Auch die Leistung kann absichtlich begrenzt sein. Nutzt Ihr System Nulleinspeisung oder eine Leistungsbegrenzung (über einen Smart Meter, eine Messsteckdose oder eine App-Einstellung), regelt der Wechselrichter sich ungefähr auf den momentanen Verbrauch im Haushalt herunter. Ein niedriger Ertrag an einem sonnigen Tag kann also schlicht bedeuten, dass gerade wenig Strom verbraucht wird. Prüfen Sie diese Einstellung in der App und in der Anleitung des Herstellers, bevor Sie von einem Defekt ausgehen.',
         ],
         callouts: [
@@ -391,7 +395,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Häufige Fragen',
         faqs: [
           { q: 'Mein Balkonkraftwerk hat plötzlich aufgehört, Strom zu erzeugen — was ist die wahrscheinlichste Ursache?', a: 'Eine lose oder beschädigte Verbindung zwischen Modul und Mikrowechselrichter oder eine Veränderung von Sonne oder Schatten sind zwei häufige Ursachen. Prüfen Sie diese, bevor Sie von einem Hardwaredefekt ausgehen.' },
-          { q: 'Ist eine defekte Steckdose eine häufige Ursache für Probleme beim Balkonkraftwerk?', a: 'Ja — aus Sicht des Moduls sieht eine defekte Steckdose oder ein ausgelöster Sicherungsautomat identisch aus wie ein Wechselrichterausfall. Testen Sie die Steckdose immer direkt mit einem anderen Gerät.' },
+          { q: 'Ist eine defekte Steckdose eine häufige Ursache für Probleme beim Balkonkraftwerk?', a: 'Ja — aus Sicht des Moduls sieht eine defekte Steckdose oder ein ausgelöster Sicherungsautomat identisch aus wie ein Wechselrichterausfall. Ist Steckdose oder Stecker heiß, verfärbt, nass oder riecht es verbrannt, nicht benutzen, sondern eine Elektrofachkraft rufen. Sonst ziehen Sie den Wechselrichter aus und testen die Steckdose mit einem anderen Gerät.' },
           { q: 'Meine App zeigt null Ertrag an, aber das Modul sieht in Ordnung aus — was stimmt nicht?', a: 'Das ist wahrscheinlich ein Monitoring-Problem, kein tatsächliches Erzeugungsproblem — Cloud-abhängige Apps können während eines Hersteller-Ausfalls fehlerhafte Daten anzeigen, auch wenn die Hardware normal funktioniert.' },
           { q: 'Kann das Wetter die Einspeisung meines Balkonkraftwerks wesentlich beeinflussen?', a: 'Ja — Bewölkung, Jahreszeit und Tageszeit beeinflussen die Einspeisung erheblich, und eine geringe Einspeisung bei schlechtem Wetter ist normal und kein Defekt.' },
           { q: 'Sollte ich meinen Mikrowechselrichter selbst öffnen, um ein Problem zu prüfen?', a: 'Nein — behandeln Sie ihn als versiegeltes, nicht wartbares Gerät. Das Öffnen oder Modifizieren ist ein Sicherheitsrisiko und macht die Garantie wahrscheinlich ungültig.' },
@@ -399,7 +403,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Hilft lokales Monitoring bei der Fehlersuche?', a: 'Das kann es. Spricht Home Assistant lokal mit Ihrem Wechselrichter, kann die Anzeige bei einem Cloud-Ausfall des Herstellers verfügbar bleiben und Ihnen helfen, ein Monitoring-Problem von einem echten Erzeugungsproblem zu unterscheiden.' },
           { q: 'Wann sollte ich den Hersteller kontaktieren, anstatt selbst weiter zu suchen?', a: 'Nachdem Sie die Verbindung geprüft, Beschattung/Wetter ausgeschlossen, den Wechselrichter-Status kontrolliert und die Steckdose geprüft haben — wenn das System zu diesem Zeitpunkt immer noch keinen Strom erzeugt, wenden Sie sich an den Support, anstatt selbst eine Reparatur zu versuchen.' },
           { q: 'Warum hat sich mein Balkonkraftwerk bei einem Stromausfall abgeschaltet?', a: 'Netzgekoppelte Mikrowechselrichter sind so ausgelegt, dass sie sich bei einem Netzausfall innerhalb von Sekunden abschalten, damit sie keinen Strom in eine Leitung einspeisen, die Netzbetreiber möglicherweise für spannungsfrei halten. Das ist eine Sicherheitsfunktion, kein Fehler — das System startet von selbst wieder, sobald das Netz zurück ist und die Wiederzuschaltverzögerung des Wechselrichters abgelaufen ist.' },
-          { q: 'Wie lange braucht ein Mikrowechselrichter nach einem Stromausfall für den Neustart?', a: 'Das hängt vom Modell und von den Netzregeln Ihres Landes ab; nach der US-Norm IEEE 1547 beträgt die Wiederzuschaltverzögerung standardmäßig 300 Sekunden. Sehen Sie in der Anleitung des Herstellers nach. Bleibt der Ertrag deutlich länger als angegeben bei null, gehen Sie die Prüfungen zu Verbindung, Steckdose und Status oben durch.' },
+          { q: 'Wie lange braucht ein Mikrowechselrichter nach einem Stromausfall für den Neustart?', a: 'Das hängt vom Modell und von den Netzregeln Ihres Landes ab; nach der US-Norm IEEE 1547 beträgt die Wiederzuschaltverzögerung standardmäßig 300 Sekunden. Das ist ein US-Wert; außerhalb der USA gelten andere Netzregeln, maßgeblich ist Ihre Anleitung. Bleibt der Ertrag deutlich länger als angegeben bei null, gehen Sie die Prüfungen zu Verbindung, Steckdose und Status oben durch.' },
           { q: 'Warum liegt mein Ertrag deutlich unter der Nennleistung des Moduls?', a: 'Module erreichen ihre Nennleistung außerhalb idealer Testbedingungen nur selten: Neigungswinkel, Temperatur, Bewölkung und Dunst verringern den Ertrag, und viele Systeme begrenzen die Leistung zusätzlich auf das Limit des Wechselrichters oder bei aktiver Nulleinspeisung auf den Verbrauch im Haushalt. Ein niedriger, aber nicht verschwindender Ertrag an einem hellen Tag ist meist normal; auf einen Defekt deutet erst ein Ertrag von null hin.' },
           { q: 'Die Wechselrichter-LED blinkt grün, aber es kommt kein Strom an. Was tun?', a: 'Beim Hoymiles HMS-2WB und beim APsystems EZ1 bedeutet grünes Blinken, dass der Wechselrichter erzeugt. Prüfen Sie App und WLAN-Verbindung, eine eingestellte Nulleinspeisung oder Leistungsbegrenzung und den aktuellen Verbrauch im Haushalt. Andere Modelle können die LED anders nutzen.' },
           { q: 'Was bedeutet ein rotes Licht am Mikrowechselrichter?', a: 'Das hängt vom Modell ab. Laut Anleitung des Hoymiles HMS-2WB steht rotes Blinken mit 1 Sekunde Abstand für einen AC-Netzfehler und Dauerrot für einen Hardwarefehler. Laut Anleitung des APsystems EZ1 steht langsames rotes Blinken für Schutzmodus oder fehlendes Netz und Dauerrot für einen Erdschluss.' },
@@ -453,10 +457,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       inLanguage: 'de',
       step: [
         { '@type': 'HowToStep', name: 'Zuerst für Sicherheit sorgen', text: 'Ziehen Sie den Wechselrichter aus der Steckdose, arbeiten Sie nur von einem sicheren Platz aus und überlassen Sie die Hausinstallation einer Elektrofachkraft.' },
-        { '@type': 'HowToStep', name: 'Verbindung zwischen Modul und Wechselrichter prüfen', text: 'Prüfen Sie bei ausgestecktem Wechselrichter, ob das Kabel vollständig eingesteckt und unbeschädigt ist, ohne DC-Stecker unter Last zu trennen.' },
+        { '@type': 'HowToStep', name: 'Verbindung zwischen Modul und Wechselrichter prüfen', text: 'Sehen Sie sich Kabel und Stecker nur an, nachdem der Wechselrichter mindestens fünf Minuten ausgesteckt ist. Trennen Sie keine DC-Stecker.' },
         { '@type': 'HowToStep', name: 'Sonneneinstrahlung und Beschattung ausschließen', text: 'Prüfen Sie Tageszeit, Jahreszeit, Wetter und neue Beschattungsquellen.' },
         { '@type': 'HowToStep', name: 'Wechselrichter-Status prüfen', text: 'Achten Sie auf eine Status-LED oder einen Fehlercode in der App/im Dashboard.' },
-        { '@type': 'HowToStep', name: 'Steckdose prüfen', text: 'Testen Sie, ob die Steckdose funktioniert und kein Sicherungsautomat ausgelöst hat.' },
+        { '@type': 'HowToStep', name: 'Steckdose prüfen', text: 'Ist nichts heiß, verfärbt, nass oder riecht verbrannt, ziehen Sie den Wechselrichter aus und testen Sie, ob die Steckdose funktioniert und kein Sicherungsautomat ausgelöst hat.' },
         { '@type': 'HowToStep', name: 'Netzabschaltungen und Leistungsbegrenzung berücksichtigen', text: 'Warten Sie nach einem Stromausfall oder Netzschwankungen die Wiederanlaufzeit des Wechselrichters ab und prüfen Sie, ob eine Nulleinspeisung oder Leistungsbegrenzung eingestellt ist.' },
         { '@type': 'HowToStep', name: 'Support kontaktieren, falls ungelöst', text: 'Öffnen Sie den Mikrowechselrichter niemals selbst — wenden Sie sich an den Hersteller.' },
       ],
@@ -476,13 +480,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: 'Propietarios de energía solar de balcón que están solucionando un sistema que ha dejado de generar energía',
     primaryTerm: 'la energía solar de balcón no genera energía',
     targetKeywords: ['energía solar de balcón no genera energía', 'energía solar de balcón no funciona', 'solución de problemas energía solar de balcón', 'panel solar sin producción solución'],
-    leadAnswerBlock: '**Si tu sistema solar de balcón deja de producir, revisa los cables, el sol y las sombras, el estado del inversor, el enchufe y el interruptor, los cortes de red o límites de potencia y la app. Antes de tocar un conector, desenchufa el inversor.**',
+    leadAnswerBlock: '**Si tu sistema solar de balcón deja de producir, revisa los cables, el sol y las sombras, el estado del inversor, el enchufe y el interruptor, los cortes de red o límites de potencia y la app. Desenchufa el inversor y solo mira los conectores; no los separes.**',
     quickAnswerTop: {
       es: {
         question: '¿Por qué mi sistema de energía solar de balcón no genera energía?',
         answer: 'Revisa en este orden. Primero, desenchufa el inversor y busca una conexión floja o dañada entre el panel y el inversor. Segundo, comprueba si la sombra, el tiempo o la hora explican la producción baja o nula. Tercero, mira la luz de estado o la app del inversor. Cuarto, confirma que el enchufe funciona y que el interruptor no ha saltado. Descarta estas causas sencillas antes de dar por averiado el equipo.',
         bullets: [
-          'Revisa primero la conexión entre el panel y el inversor — un cableado suelto o dañado es una causa común y fácil de solucionar',
+          'Revisa primero la conexión entre el panel y el inversor — un cableado suelto o dañado es una causa común',
           'Confirma que el panel realmente reciba suficiente luz solar — la sombra, el clima y la estación del año afectan significativamente la producción',
           'Revisa la luz de estado o la app/panel de control del inversor en busca de un código de error antes de asumir un fallo de hardware',
           'Confirma que la toma de corriente funciona y no ha disparado un interruptor — un problema de toma se ve idéntico a una avería del sistema desde la perspectiva del panel',
@@ -512,13 +516,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           'Revisa las causas sencillas en orden: conexiones, sol y sombras, estado del inversor, enchufe e interruptor. Descártalas antes de dar por averiado el equipo.',
-          'Un cableado suelto o dañado entre el panel y el inversor es una causa común y fácil de solucionar de producción cero.',
+          'Un cableado suelto o dañado entre el panel y el inversor es una causa común de producción cero.',
           'La sombra, el clima, la estación del año y la hora del día afectan significativamente la producción y a menudo se confunden con una avería.',
           'Un problema de toma de corriente (interruptor disparado, toma muerta) se ve idéntico a una avería del sistema desde la perspectiva del panel — revísalo siempre específicamente.',
           'Un fallo de monitoreo o de la app puede hacer que un sistema que realmente funciona parezca estar generando cero energía — no asumas que el hardware falla basándote solo en la app.',
           'Los inversores están diseñados para apagarse en cuestión de segundos cuando falla la red y para esperar antes de reiniciarse, y un ajuste de inyección cero o de límite de potencia puede mantener la producción baja a propósito — ninguna de las dos situaciones es una avería.',
           'Si ya revisaste todas las causas comunes y el sistema sigue sin generar energía, contacta con el soporte del fabricante antes de intentar repararlo tú mismo.',
-          'Desenchufa el inversor antes de tocar un conector, no separes nunca los conectores de CC bajo carga, no te arriesgues en el balcón o el tejado y llama a un electricista para todo lo que sea de la instalación de casa.',
+          'Desenchufa el inversor, espera al menos cinco minutos y limítate a mirar los conectores: no separes nunca tú los conectores de CC, no te arriesgues en el balcón o el tejado y llama a un electricista para todo lo que sea de la instalación de casa.',
         ],
       },
       safetyFirst: {
@@ -529,7 +533,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Lado de red: desenchufa primero el inversor. No abras el inversor, el enchufe ni el cuadro eléctrico.',
-          'Lado de CC: no separes nunca los conectores del panel mientras circule corriente. Los manuales de APsystems y Hoymiles indican desconectar la CA antes de tocar los conectores de CC.',
+          'Lado de CC: mirar, no tirar. El panel tiene tensión mientras reciba luz, también con la clavija de CA desenchufada. El manual de Hoymiles indica no desconectar nunca un conector de CC con los paneles al sol; deja la desconexión a un instalador cualificado.',
           'Tensión residual: Hoymiles advierte que su microinversor puede conservar tensión peligrosa después de desconectarlo e indica al personal de mantenimiento que espere al menos cinco minutos.',
           'Balcón y tejado: no te asomes sobre la barandilla, no te subas a una silla ni al tejado para alcanzar el panel o el inversor. Si no llegas desde una posición segura, llama a un profesional.',
           'Meteorología: no manipules enchufes ni cables mojados ni durante una tormenta.',
@@ -540,7 +544,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Revisa la conexión primero',
         content: [
           '**Comprueba que el cableado entre el panel y el microinversor esté bien encajado y sin daños; un conector flojo es de lo primero que hay que descartar cuando el sistema no produce nada.** Un conector puede quedar sin encajar del todo al instalarlo o dañarse por el clima o por tirones del cable.',
-          '**Antes de desenchufar, reencajar o inspeccionar cualquier conector del panel, desenchufa primero el microinversor de la toma de corriente (CA) — nunca separes los conectores de CC mientras el panel está al sol y el sistema está activo.** Separar conectores de CC bajo carga puede provocar un arco eléctrico que dañe el conector y que puede lesionarte. Sigue el manual del fabricante, y detente y contacta con soporte si un conector está derretido, decolorado o mojado.',
+          '**Desenchufa la clavija de CA, espera al menos cinco minutos y limítate a mirar los conectores de CC. No los separes: el panel tiene tensión mientras reciba luz.** Si alguno está flojo, fundido, descolorido o mojado, llama a un instalador cualificado o al fabricante.',
           'Hoymiles reserva este tipo de mantenimiento a personal autorizado. Si tu manual dice lo mismo, o tienes dudas, deja el lado de CC a un instalador cualificado.',
         ],
       },
@@ -571,6 +575,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Significado': 'Fallo grave', 'Hoymiles HMS-2WB': 'Rojo fijo: fallo de hardware', 'APsystems EZ1': 'Rojo fijo: fallo a tierra' },
           { 'Significado': 'Una entrada anómala', 'Hoymiles HMS-2WB': 'Verde, pausa de 2 s', 'APsystems EZ1': 'No figura en el manual' },
           { 'Significado': 'La luz no se enciende', 'Hoymiles HMS-2WB': 'Revisa la conexión de CC', 'APsystems EZ1': 'No figura en el manual' },
+          { 'Significado': 'Control o firmware', 'Hoymiles HMS-2WB': 'Rojo 0,5 s o rojo/verde alterno', 'APsystems EZ1': 'No figura en el manual' },
         ],
         callouts: [
           { type: 'tip', text: 'Una luz verde parpadeante significa que el propio inversor indica que está produciendo. Si la app o el contador siguen sin mostrar nada, revisa la conexión de la app, el límite de potencia y cuánta electricidad está usando tu casa en ese momento.' },
@@ -580,6 +585,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'outlet-check',
         title: 'Revisa la toma de corriente',
         content: [
+          'Si la toma o la clavija está caliente, descolorida, mojada o huele a quemado, no la uses y llama a un electricista. Desenchufa el inversor antes de rearmar el interruptor o probar la toma.',
           '**Confirma que la toma en la que está enchufado tu microinversor realmente funciona y no ha disparado un interruptor — desde la perspectiva del panel, una toma muerta se ve idéntica a una avería del inversor.** Prueba la toma con otro dispositivo si tienes dudas, en lugar de asumir que el problema es el hardware solar.',
           'Mira el cuadro eléctrico sin abrir ninguna tapa. Si ha saltado un magnetotérmico o el diferencial (RCD), puedes rearmarlo una vez, pero solo si nada está caliente, mojado o dañado ni huele a quemado. Si vuelve a saltar, déjalo bajado, mantén el inversor desenchufado y llama a un electricista.',
           'Enchufa el inversor directamente a una toma de pared adecuada, no a una regleta. La organización alemana de consumidores Verbraucherzentrale considera peligrosas las regletas con solar enchufable y señala que la norma no las permite.',
@@ -593,14 +599,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Si solo la app aparece vacía, comprueba que el inversor o la pasarela sigan en tu wifi, sobre todo después de cambiar el router o la contraseña, y luego reinicia la app y vuelve a vincular el equipo como indique el manual.',
         ],
         callouts: [
-          { type: 'tip', text: 'Si puedes observar físicamente que la luz indicadora de tu panel muestra un funcionamiento normal mientras la app muestra un error o cero producción, es muy probable que el problema esté en el monitoreo, no en el sistema de energía real.' },
+          { type: 'tip', text: 'Si puedes observar físicamente que la luz indicadora del inversor muestra un funcionamiento normal mientras la app muestra un error o cero producción, es muy probable que el problema esté en el monitoreo, no en el sistema de energía real.' },
         ],
       },
       gridLimits: {
         id: 'grid-and-limits',
         title: 'Los cortes de red y el límite de potencia son apagados normales',
         content: [
-          '**Un microinversor que se detiene durante un corte de luz, o cuando la tensión o la frecuencia de la red se salen del rango permitido, funciona como está previsto: es una función de seguridad, no una avería.** Los inversores conectados a red deben apagarse en segundos cuando la red cae, para no inyectar energía en una línea que los operarios creen sin tensión. Cuando vuelve la red, esperan antes de reconectarse. La espera depende del modelo y de las normas de red de tu país; según la norma estadounidense IEEE 1547, por ejemplo, el valor por defecto es de 300 segundos. Por eso, una producción nula justo después de un corte o un reinicio todavía no es motivo de preocupación.',
+          '**Un microinversor que se detiene durante un corte de luz, o cuando la tensión o la frecuencia de la red se salen del rango permitido, funciona como está previsto: es una función de seguridad, no una avería.** Los inversores conectados a red deben apagarse en segundos cuando la red cae, para no inyectar energía en una línea que los operarios creen sin tensión. Cuando vuelve la red, esperan antes de reconectarse. La espera depende del modelo y de las normas de red de tu país; según la norma estadounidense IEEE 1547, por ejemplo, el valor por defecto es de 300 segundos. Es un valor de EE. UU.; en otros países rigen otras normas, guíate por tu manual. Por eso, una producción nula justo después de un corte o un reinicio todavía no es motivo de preocupación.',
           'La producción también puede mantenerse baja a propósito. Si tu sistema usa inyección cero o limitación de potencia (mediante un medidor inteligente, un enchufe de medición o un ajuste en la app), el inversor se limita a aproximadamente lo que el hogar consume en ese momento, así que una producción baja en un día soleado puede significar simplemente un consumo bajo en casa. Revisa este ajuste en la app y en el manual del fabricante antes de asumir que algo está roto.',
         ],
         callouts: [
@@ -620,7 +626,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Preguntas frecuentes',
         faqs: [
           { q: '¿Mi panel de energía solar de balcón dejó de generar energía de repente — cuál es la causa más probable?', a: 'Una conexión floja o dañada entre el panel y el microinversor, o un cambio de sol o de sombra, son dos causas frecuentes. Revísalas antes de suponer un defecto del equipo.' },
-          { q: '¿Una toma muerta es una causa común de problemas en la energía solar de balcón?', a: 'Sí — desde la perspectiva del panel, una toma muerta o un interruptor disparado se ve idéntico a una avería del inversor. Prueba siempre la toma directamente con otro dispositivo.' },
+          { q: '¿Una toma muerta es una causa común de problemas en la energía solar de balcón?', a: 'Sí — desde la perspectiva del panel, una toma muerta o un interruptor disparado se ve idéntico a una avería del inversor. Si la toma o la clavija está caliente, descolorida, mojada o huele a quemado, no la uses y llama a un electricista. Si no, desenchufa el inversor y prueba la toma con otro dispositivo.' },
           { q: 'Mi app muestra cero producción pero el panel se ve bien — ¿qué está pasando?', a: 'Es probable que sea un problema de monitoreo, no un problema real de energía — las apps que dependen de la nube pueden mostrar datos incorrectos durante una caída del servicio del fabricante, aunque el hardware funcione con normalidad.' },
           { q: '¿El clima puede afectar significativamente la producción de mi energía solar de balcón?', a: 'Sí — la nubosidad, la estación del año y la hora del día afectan de forma significativa la producción, y una producción baja durante mal clima es normal, no una avería.' },
           { q: '¿Debería abrir mi microinversor para revisar un problema yo mismo?', a: 'No — trátalo como una unidad sellada y no reparable. Abrirlo o modificarlo tú mismo es un riesgo de seguridad y probablemente anulará tu garantía.' },
@@ -628,9 +634,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: '¿El monitoreo local ayuda a solucionar problemas?', a: 'Puede ayudar. Si Home Assistant se comunica con tu inversor en local, puede seguir disponible durante una caída de la nube del fabricante y ayudarte a distinguir un problema de monitorización de un problema real de producción.' },
           { q: '¿Cuándo debería contactar al fabricante en lugar de seguir solucionando el problema por mi cuenta?', a: 'Después de haber revisado la conexión, descartado la sombra/el clima, confirmado el estado del inversor y verificado que la toma funciona — si en ese punto el sistema sigue sin generar energía, contacta con soporte en lugar de intentar una reparación tú mismo.' },
           { q: '¿Por qué mi energía solar de balcón se detuvo durante un corte de luz?', a: 'Los microinversores conectados a la red están diseñados para apagarse en cuestión de segundos cuando la red falla, de modo que no puedan inyectar energía en una línea que el personal de la compañía eléctrica podría creer sin tensión. Es una función de seguridad, no una avería: el sistema se reinicia por sí solo cuando la red vuelve y ha pasado el tiempo de espera de reconexión del inversor.' },
-          { q: '¿Cuánto tarda un microinversor en reiniciarse después de un corte de luz?', a: 'Depende del modelo y de las normas de red de tu país; según la norma estadounidense IEEE 1547, la espera de reconexión por defecto es de 300 segundos. Consulta el manual del fabricante. Si la producción sigue en cero bastante más tiempo del indicado, repasa las comprobaciones de conexión, enchufe y estado.' },
+          { q: '¿Cuánto tarda un microinversor en reiniciarse después de un corte de luz?', a: 'Depende del modelo y de las normas de red de tu país; según la norma estadounidense IEEE 1547, la espera de reconexión por defecto es de 300 segundos. Es un valor de EE. UU.; en otros países rigen otras normas, guíate por tu manual. Si la producción sigue en cero bastante más tiempo del indicado, repasa las comprobaciones de conexión, enchufe y estado.' },
           { q: '¿Por qué mi producción está muy por debajo de la potencia nominal del panel?', a: 'Los paneles rara vez entregan su potencia nominal fuera de las condiciones ideales de prueba: el ángulo, la temperatura, las nubes y la calima reducen la producción, y muchos sistemas además limitan la salida al máximo del inversor o al consumo del hogar cuando la inyección cero está activa. Una producción baja pero distinta de cero en un día despejado suele ser normal; lo que apunta a una avería es la producción cero.' },
-          { q: 'La luz del inversor parpadea en verde, pero la app no muestra producción. ¿Qué hago?', a: 'En el Hoymiles HMS-2WB y el APsystems EZ1, la luz verde parpadeante significa que el inversor está produciendo. Revisa la app y la conexión wifi, un posible ajuste de vertido cero o límite de potencia y el consumo actual de tu casa. Otros modelos pueden usar la luz de otra forma.' },
+          { q: 'La luz del inversor parpadea en verde, pero la app no muestra producción. ¿Qué hago?', a: 'En el Hoymiles HMS-2WB y el APsystems EZ1, la luz verde parpadeante significa que el inversor está produciendo. Revisa la app y la conexión wifi, un posible ajuste de inyección cero o límite de potencia y el consumo actual de tu casa. Otros modelos pueden usar la luz de otra forma.' },
           { q: '¿Qué significa una luz roja en un microinversor?', a: 'Depende del modelo. En el manual del Hoymiles HMS-2WB, el rojo parpadeante con pausa de 1 segundo indica un fallo de la red de CA y el rojo fijo un fallo de hardware. En el manual del APsystems EZ1, el rojo parpadeante lento indica modo de protección o falta de red y el rojo fijo un fallo a tierra.' },
           { q: '¿Puedo desenchufar y volver a enchufar el sistema para reiniciarlo?', a: 'Puedes desenchufar la clavija de CA, esperar unos minutos y volver a enchufarla si la clavija, el cable y la toma están secos y sin daños. Después cuenta con la espera de rearranque. No separes conectores de CC para reiniciar y para si el fallo vuelve.' },
           { q: '¿Cuándo necesito un electricista para la solar de balcón?', a: 'Llámalo si un magnetotérmico o el diferencial vuelve a saltar, si una toma o un enchufe está caliente o descolorido, si hay un cable de red dañado o si hay que tocar la instalación fija. Para fallos del propio inversor, contacta con el fabricante o un instalador autorizado.' },
@@ -682,10 +688,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       inLanguage: 'es',
       step: [
         { '@type': 'HowToStep', name: 'Primero, la seguridad', text: 'Desenchufa el inversor, trabaja solo desde una posición segura y deja la instalación de casa a un electricista.' },
-        { '@type': 'HowToStep', name: 'Revisa la conexión entre el panel y el inversor', text: 'Con el inversor desenchufado, comprueba que el cableado esté bien encajado y sin daños, sin separar conectores de CC bajo carga.' },
+        { '@type': 'HowToStep', name: 'Revisa la conexión entre el panel y el inversor', text: 'Con el inversor desenchufado al menos cinco minutos, limítate a mirar el cableado y los conectores. No separes los conectores de CC.' },
         { '@type': 'HowToStep', name: 'Descarta la luz solar y la sombra', text: 'Revisa la hora del día, la estación, el clima y cualquier nueva fuente de sombra.' },
         { '@type': 'HowToStep', name: 'Revisa el estado del inversor', text: 'Busca una luz de estado o un código de error en la app/panel de control.' },
-        { '@type': 'HowToStep', name: 'Revisa la toma de corriente', text: 'Comprueba si la toma funciona y no ha disparado un interruptor.' },
+        { '@type': 'HowToStep', name: 'Revisa la toma de corriente', text: 'Si nada está caliente, descolorido, mojado ni huele a quemado, desenchufa el inversor y comprueba si la toma funciona y no ha disparado un interruptor.' },
         { '@type': 'HowToStep', name: 'Ten en cuenta los apagados de red y los límites de potencia', text: 'Tras un corte de luz o una fluctuación de la red, espera el tiempo de reinicio del inversor y revisa si hay un ajuste de inyección cero o de límite de potencia.' },
         { '@type': 'HowToStep', name: 'Contacta con soporte si no se resuelve', text: 'Nunca abras el microinversor tú mismo — contacta con el fabricante.' },
       ],
@@ -705,13 +711,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: 'Proprietários de energia solar de varanda solucionando um sistema que parou de gerar energia',
     primaryTerm: 'energia solar de varanda não está gerando energia',
     targetKeywords: ['energia solar de varanda não está gerando energia', 'energia solar de varanda não funciona', 'solução de problemas energia solar de varanda', 'painel solar sem produção solução'],
-    leadAnswerBlock: '**Se o seu sistema solar de varanda parar de gerar, verifique os cabos, o sol e as sombras, o status do inversor, a tomada e o disjuntor, quedas da rede ou limites de potência e o app. Antes de tocar em um conector, tire o inversor da tomada.**',
+    leadAnswerBlock: '**Se o seu sistema solar de varanda parar de gerar, verifique os cabos, o sol e as sombras, o status do inversor, a tomada e o disjuntor, quedas da rede ou limites de potência e o app. Tire o inversor da tomada e só olhe os conectores; não os separe.**',
     quickAnswerTop: {
       pt: {
         question: 'Por que meu sistema de energia solar de varanda não está gerando energia?',
         answer: 'Verifique nesta ordem. Primeiro, tire o inversor da tomada e procure uma conexão frouxa ou danificada entre o painel e o inversor. Segundo, veja se sombra, clima ou horário explicam a geração baixa ou nula. Terceiro, confira a luz de status ou o app do inversor. Quarto, confirme que a tomada funciona e que o disjuntor não desarmou. Descarte essas causas simples antes de concluir que o equipamento está com defeito.',
         bullets: [
-          'Verifique primeiro a conexão entre o painel e o inversor — cabos soltos ou danificados são uma causa comum e fácil de resolver',
+          'Verifique primeiro a conexão entre o painel e o inversor — cabos soltos ou danificados são uma causa comum',
           'Confirme que o painel realmente recebe luz solar adequada — sombra, clima e estação do ano afetam significativamente a produção',
           'Verifique a luz de status ou o app/painel do seu inversor em busca de um código de erro antes de presumir falha de hardware',
           'Confirme que a tomada está funcionando e não desarmou o disjuntor — um problema na tomada parece idêntico a uma falha do sistema do ponto de vista do painel',
@@ -741,13 +747,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           'Passe pelas causas simples em ordem: conexões, sol e sombras, status do inversor, tomada e disjuntor. Descarte-as antes de concluir que o equipamento está com defeito.',
-          'Cabos soltos ou danificados entre o painel e o microinversor são uma causa comum e fácil de resolver de produção zero.',
+          'Cabos soltos ou danificados entre o painel e o microinversor são uma causa comum de produção zero.',
           'Sombra, clima, estação do ano e horário do dia afetam significativamente a produção e costumam ser confundidos com um defeito.',
           'Um problema na tomada (disjuntor desarmado, tomada sem energia) parece idêntico a uma falha do sistema do ponto de vista do painel — sempre verifique isso especificamente.',
           'Uma falha de monitoramento ou do app pode fazer um sistema que realmente está funcionando parecer estar gerando zero energia — não presuma que o hardware está com defeito só com base no app.',
           'Os inversores são projetados para desligar em segundos quando a rede falha e para esperar antes de religar, e uma configuração de injeção zero ou de limite de potência pode manter a saída baixa de propósito — nenhum dos dois é defeito.',
           'Se você já percorreu todas as causas comuns e o sistema ainda não está gerando energia, contate o suporte do fabricante antes de tentar qualquer reparo sozinho.',
-          'Tire o inversor da tomada antes de tocar em um conector, nunca separe conectores de CC com carga, não se arrisque na varanda ou no telhado e chame um eletricista para tudo o que envolva a instalação da casa.',
+          'Tire o inversor da tomada, espere pelo menos cinco minutos e apenas olhe os conectores: nunca separe conectores CC por conta própria, não se arrisque na varanda ou no telhado e chame um eletricista para tudo o que envolva a instalação da casa.',
         ],
       },
       safetyFirst: {
@@ -758,7 +764,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Lado da rede: primeiro tire o inversor da tomada. Não abra o inversor, a tomada nem o quadro de disjuntores.',
-          'Lado CC: nunca separe os conectores do painel enquanto houver corrente. Os manuais da APsystems e da Hoymiles mandam desligar o lado CA antes de mexer nos conectores CC.',
+          'Lado CC: olhe, não puxe. O painel continua energizado enquanto receber luz, mesmo com o plugue CA fora da tomada. O manual da Hoymiles manda nunca desconectar um conector CC com os painéis no sol; deixe a desconexão para um instalador qualificado.',
           'Tensão residual: a Hoymiles alerta que o microinversor pode manter tensão perigosa depois de desconectado e orienta a equipe de manutenção a esperar pelo menos cinco minutos.',
           'Varanda e telhado: não se debruce sobre o guarda-corpo, não suba em cadeira nem no telhado para alcançar o painel ou o inversor. Se não der para alcançar de um lugar seguro, chame um profissional.',
           'Clima: não manuseie plugues ou cabos molhados nem durante uma tempestade.',
@@ -769,7 +775,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Verifique a conexão primeiro',
         content: [
           '**Confirme que o cabeamento entre o painel e o microinversor está bem encaixado e sem danos; um conector frouxo é uma das primeiras coisas a descartar quando o sistema não gera nada.** Um conector pode ficar mal travado na instalação ou ser danificado pelo tempo ou por puxões no cabo.',
-          '**Antes de desconectar, reencaixar ou inspecionar qualquer conector do painel, desligue primeiro o microinversor da tomada (lado AC) — nunca separe os conectores DC com o painel exposto ao sol e o sistema ativo.** Separar conectores DC sob carga pode causar arco elétrico, que danifica o plugue e pode ferir você. Siga o manual do fabricante e pare e contate o suporte se algum conector estiver derretido, descolorido ou molhado.',
+          '**Tire o plugue da tomada, espere pelo menos cinco minutos e apenas olhe os conectores CC. Não os separe: o painel continua energizado enquanto receber luz.** Se algum estiver frouxo, derretido, descolorido ou molhado, chame um instalador qualificado ou o fabricante.',
           'A Hoymiles reserva esse tipo de manutenção a pessoal autorizado. Se o seu manual disser o mesmo, ou em caso de dúvida, deixe o lado CC para um instalador qualificado.',
         ],
       },
@@ -800,6 +806,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Significado': 'Falha grave', 'Hoymiles HMS-2WB': 'Vermelho fixo: falha do aparelho', 'APsystems EZ1': 'Vermelho fixo: falha de aterramento' },
           { 'Significado': 'Uma entrada anormal', 'Hoymiles HMS-2WB': 'Verde, intervalo de 2 s', 'APsystems EZ1': 'Não consta no manual' },
           { 'Significado': 'Luz não acende', 'Hoymiles HMS-2WB': 'Verificar a conexão CC', 'APsystems EZ1': 'Não consta no manual' },
+          { 'Significado': 'Controle ou firmware', 'Hoymiles HMS-2WB': 'Vermelho 0,5 s ou vermelho/verde alternado', 'APsystems EZ1': 'Não consta no manual' },
         ],
         callouts: [
           { type: 'tip', text: 'Uma luz verde piscando significa que o próprio inversor informa que está gerando. Se o app ou o medidor continuarem sem mostrar nada, verifique a conexão do app, o limite de potência e quanta energia a casa está usando naquele momento.' },
@@ -809,6 +816,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'outlet-check',
         title: 'Verifique a própria tomada',
         content: [
+          'Se a tomada ou o plugue estiver quente, descolorido, molhado ou com cheiro de queimado, não use e chame um eletricista. Tire o inversor da tomada antes de religar o disjuntor ou testar a tomada.',
           '**Confirme que a tomada em que o seu microinversor está ligado realmente funciona e não desarmou o disjuntor — do ponto de vista do painel, uma tomada sem energia parece idêntica a uma falha no inversor.** Teste a tomada com outro aparelho se tiver dúvida, em vez de presumir que o problema é o hardware solar.',
           'Olhe o quadro de disjuntores sem abrir nenhuma tampa. Se um disjuntor ou o dispositivo DR (RCD) desarmou, você pode religá-lo uma vez, mas somente se nada estiver quente, molhado, danificado ou com cheiro de queimado. Se desarmar de novo, deixe desligado, mantenha o inversor fora da tomada e chame um eletricista.',
           'Ligue o inversor direto em uma tomada de parede adequada, não em extensão com várias saídas (filtro de linha ou benjamim). A organização alemã de consumidores Verbraucherzentrale considera essas extensões perigosas com solar plugável e informa que a norma não as permite.',
@@ -822,14 +830,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Se só o app estiver vazio, confira se o inversor ou o gateway continua no seu Wi-Fi, principalmente depois de trocar o roteador ou a senha, e então reinicie o app e reconecte o aparelho como o manual descreve.',
         ],
         callouts: [
-          { type: 'tip', text: 'Se você consegue observar fisicamente a luz indicadora do seu painel mostrando funcionamento normal enquanto o app mostra erro ou zero produção, é muito provável que o problema esteja no monitoramento, não no sistema de energia em si.' },
+          { type: 'tip', text: 'Se você consegue observar fisicamente a luz indicadora do inversor mostrando funcionamento normal enquanto o app mostra erro ou zero produção, é muito provável que o problema esteja no monitoramento, não no sistema de energia em si.' },
         ],
       },
       gridLimits: {
         id: 'grid-and-limits',
         title: 'Quedas da rede e limite de potência são desligamentos normais',
         content: [
-          '**Um microinversor que para durante uma queda de energia, ou quando a tensão ou a frequência da rede sai da faixa permitida, está funcionando como projetado: é uma função de segurança, não um defeito.** Inversores conectados à rede precisam desligar em segundos quando a rede cai, para não injetar energia em uma linha que os eletricistas da concessionária acreditam estar desenergizada. Quando a rede volta, eles esperam antes de reconectar. A espera depende do modelo e das regras de rede do seu país; pela norma americana IEEE 1547, por exemplo, o padrão é de 300 segundos. Por isso, geração zero logo depois de uma queda ou de um reinício ainda não é motivo de preocupação.',
+          '**Um microinversor que para durante uma queda de energia, ou quando a tensão ou a frequência da rede sai da faixa permitida, está funcionando como projetado: é uma função de segurança, não um defeito.** Inversores conectados à rede precisam desligar em segundos quando a rede cai, para não injetar energia em uma linha que os eletricistas da concessionária acreditam estar desenergizada. Quando a rede volta, eles esperam antes de reconectar. A espera depende do modelo e das regras de rede do seu país; pela norma americana IEEE 1547, por exemplo, o padrão é de 300 segundos. É um valor dos EUA; em outros países valem outras regras, siga o seu manual. Por isso, geração zero logo depois de uma queda ou de um reinício ainda não é motivo de preocupação.',
           'A saída também pode ser limitada de propósito. Se o seu sistema usa injeção zero ou limite de potência (por meio de um medidor inteligente, de uma tomada medidora ou de uma configuração no app), o inversor se ajusta a aproximadamente o que a casa está consumindo naquele momento, então uma produção baixa num dia de sol pode significar apenas baixo consumo na casa. Verifique essa configuração no app e no manual do fabricante antes de presumir que algo está quebrado.',
         ],
         callouts: [
@@ -849,7 +857,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Perguntas frequentes',
         faqs: [
           { q: 'Meu painel de energia solar de varanda parou de gerar energia de repente — qual é a causa mais provável?', a: 'Uma conexão frouxa ou danificada entre o painel e o microinversor, ou uma mudança de sol ou sombra, são duas causas comuns. Verifique-as antes de supor um defeito no equipamento.' },
-          { q: 'Uma tomada sem energia é uma causa comum de problemas em energia solar de varanda?', a: 'Sim — do ponto de vista do painel, uma tomada sem energia ou um disjuntor desarmado parecem idênticos a uma falha do inversor. Sempre teste a tomada diretamente com outro aparelho.' },
+          { q: 'Uma tomada sem energia é uma causa comum de problemas em energia solar de varanda?', a: 'Sim — do ponto de vista do painel, uma tomada sem energia ou um disjuntor desarmado parecem idênticos a uma falha do inversor. Se a tomada ou o plugue estiver quente, descolorido, molhado ou com cheiro de queimado, não use e chame um eletricista. Caso contrário, tire o inversor da tomada e teste-a com outro aparelho.' },
           { q: 'Meu app mostra produção zero, mas o painel parece estar bem — o que está errado?', a: 'Provavelmente é um problema de monitoramento, não um problema real de energia — apps dependentes da nuvem podem mostrar dados incorretos durante uma queda do fabricante, mesmo com o hardware funcionando normalmente.' },
           { q: 'O clima pode afetar significativamente a produção da minha energia solar de varanda?', a: 'Sim — nebulosidade, estação do ano e horário do dia afetam bastante a produção, e produção baixa durante clima ruim é normal, não um defeito.' },
           { q: 'Devo abrir meu microinversor para verificar um problema sozinho?', a: 'Não — trate-o como uma unidade lacrada e não reparável. Abri-lo ou modificá-lo por conta própria é um risco de segurança e provavelmente vai anular sua garantia.' },
@@ -857,7 +865,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'O monitoramento local ajuda na solução de problemas?', a: 'Pode ajudar. Se o Home Assistant se comunica localmente com o seu inversor, ele pode continuar disponível durante uma queda da nuvem do fabricante e ajudar a separar um problema de monitoramento de um problema real de geração.' },
           { q: 'Quando devo contatar o fabricante em vez de continuar solucionando o problema sozinho?', a: 'Depois de verificar a conexão, descartar sombra/clima, confirmar o status do inversor e conferir que a tomada funciona — se nesse ponto o sistema ainda não estiver gerando energia, contate o suporte em vez de tentar um reparo sozinho.' },
           { q: 'Por que minha energia solar de varanda parou durante uma queda de energia?', a: 'Microinversores conectados à rede são projetados para desligar em segundos quando a rede falha, para não injetar energia numa linha que os técnicos da concessionária podem acreditar estar desenergizada. É uma função de segurança, não um defeito — o sistema reinicia sozinho quando a rede volta e o atraso de reconexão do inversor termina.' },
-          { q: 'Quanto tempo um microinversor leva para reiniciar depois de uma queda de energia?', a: 'Depende do modelo e das regras de rede do seu país; pela norma americana IEEE 1547, a espera padrão para reconectar é de 300 segundos. Consulte o manual do fabricante. Se a geração continuar zerada bem além do tempo informado, refaça as verificações de conexão, tomada e status.' },
+          { q: 'Quanto tempo um microinversor leva para reiniciar depois de uma queda de energia?', a: 'Depende do modelo e das regras de rede do seu país; pela norma americana IEEE 1547, a espera padrão para reconectar é de 300 segundos. É um valor dos EUA; em outros países valem outras regras, siga o seu manual. Se a geração continuar zerada bem além do tempo informado, refaça as verificações de conexão, tomada e status.' },
           { q: 'Por que minha produção está bem abaixo da potência nominal do painel?', a: 'Os painéis raramente entregam a potência nominal fora das condições ideais de teste: ângulo, temperatura, nuvens e neblina reduzem a produção, e muitos sistemas também limitam a saída ao máximo do inversor ou ao consumo da casa quando a injeção zero está ativa. Uma produção baixa, mas diferente de zero, num dia claro costuma ser normal; é a produção zero que aponta para um defeito.' },
           { q: 'A luz do inversor pisca em verde, mas o app não mostra geração. E agora?', a: 'No Hoymiles HMS-2WB e no APsystems EZ1, a luz verde piscando significa que o inversor está gerando. Verifique o app e o Wi-Fi, um possível ajuste de injeção zero ou limite de potência e o consumo atual da casa. Outros modelos podem usar a luz de outra forma.' },
           { q: 'O que significa uma luz vermelha em um microinversor?', a: 'Depende do modelo. No manual do Hoymiles HMS-2WB, o vermelho piscando com intervalo de 1 segundo indica falha da rede CA e o vermelho fixo, falha do aparelho. No manual do APsystems EZ1, o vermelho piscando devagar indica modo de proteção ou falta de rede e o vermelho fixo, falha de aterramento.' },
@@ -911,10 +919,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       inLanguage: 'pt-BR',
       step: [
         { '@type': 'HowToStep', name: 'Primeiro, a segurança', text: 'Tire o inversor da tomada, trabalhe apenas de um lugar seguro e deixe a instalação da casa para um eletricista.' },
-        { '@type': 'HowToStep', name: 'Verifique a conexão entre o painel e o inversor', text: 'Com o inversor fora da tomada, confirme que o cabeamento está bem encaixado e sem danos, sem separar conectores CC com carga.' },
+        { '@type': 'HowToStep', name: 'Verifique a conexão entre o painel e o inversor', text: 'Com o inversor fora da tomada há pelo menos cinco minutos, apenas olhe o cabeamento e os conectores. Não separe conectores CC.' },
         { '@type': 'HowToStep', name: 'Descarte luz solar e sombra', text: 'Verifique o horário do dia, a estação, o clima e qualquer nova fonte de sombra.' },
         { '@type': 'HowToStep', name: 'Verifique o status do inversor', text: 'Procure uma luz de status ou um código de erro no app/painel.' },
-        { '@type': 'HowToStep', name: 'Verifique a tomada', text: 'Teste se a tomada está funcionando e não desarmou o disjuntor.' },
+        { '@type': 'HowToStep', name: 'Verifique a tomada', text: 'Se nada estiver quente, descolorido, molhado ou com cheiro de queimado, tire o inversor da tomada e teste se a tomada está funcionando e não desarmou o disjuntor.' },
         { '@type': 'HowToStep', name: 'Considere os desligamentos da rede e os limites de potência', text: 'Depois de uma queda de energia ou oscilação da rede, aguarde o atraso de reinício do inversor e verifique se há uma configuração de injeção zero ou de limite de potência.' },
         { '@type': 'HowToStep', name: 'Contate o suporte se não for resolvido', text: 'Nunca abra o microinversor sozinho — contate o fabricante.' },
       ],
@@ -934,17 +942,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: 'مالكو أنظمة الطاقة الشمسية للشرفة الذين يستكشفون أعطال نظام توقف عن توليد الطاقة',
     primaryTerm: 'الطاقة الشمسية للشرفة لا تولّد طاقة',
     targetKeywords: ['الطاقة الشمسية للشرفة لا تولّد طاقة', 'الطاقة الشمسية للشرفة لا تعمل', 'استكشاف أخطاء الطاقة الشمسية للشرفة', 'حل مشكلة عدم إنتاج اللوح الشمسي'],
-    leadAnswerBlock: '**إذا توقفت منظومة الشرفة عن الإنتاج، فافحص توصيلات الكابلات، وضوء الشمس والظل، وحالة العاكس، والمقبس والقاطع، وإيقاف الشبكة أو تحديد القدرة، ثم التطبيق. السلامة أولًا: افصل قابس العاكس قبل لمس أي موصل.**',
+    leadAnswerBlock: '**إذا توقفت منظومة الشرفة عن الإنتاج، فافحص توصيلات الكابلات، وضوء الشمس والظل، وحالة العاكس، والمقبس والقاطع، وإيقاف الشبكة أو تحديد القدرة، ثم التطبيق. السلامة أولًا: انزع قابس العاكس واكتفِ بالنظر إلى الموصلات ولا تفصلها.**',
     quickAnswerTop: {
       ar: {
         question: 'لماذا لا يولّد نظام الطاقة الشمسية للشرفة لدي طاقة؟',
         answer: 'افحص بالترتيب. أولًا: افصل قابس العاكس ثم ابحث عن توصيلة مرتخية أو تالفة بين اللوح والعاكس. ثانيًا: تحقق مما إذا كان الظل أو الطقس أو وقت اليوم يفسر انخفاض الإنتاج أو انعدامه. ثالثًا: اقرأ ضوء حالة العاكس أو التطبيق. رابعًا: تأكد من أن المقبس يعمل وأن القاطع لم يفصل. استبعد هذه الأسباب البسيطة قبل افتراض وجود عطل في الجهاز.',
         bullets: [
-          'راجع اتصال اللوح بالـ inverter أولًا — الكابلات المفكوكة أو التالفة سبب شائع وسهل الإصلاح',
+          'راجع اتصال اللوح بالعاكس أولًا — الكابلات المفكوكة أو التالفة سبب شائع',
           'تأكد من أن اللوح يحصل فعليًا على ضوء شمس كافٍ — الظل والطقس والموسم تؤثر جميعها بشكل كبير على الإنتاج',
-          'تحقق من مؤشر حالة الـ inverter أو التطبيق/لوحة التحكم بحثًا عن رمز خطأ قبل افتراض فشل الأجهزة',
+          'تحقق من مؤشر حالة العاكس أو التطبيق/لوحة التحكم بحثًا عن رمز خطأ قبل افتراض فشل الأجهزة',
           'تأكد من أن المقبس يعمل ولم يُسقِط قاطع الدائرة — مشكلة المقبس تبدو مطابقة تمامًا لعطل النظام من منظور اللوح',
-          'قد يجعل خلل في الـ firmware أو مشكلة في مراقبة التطبيق نظامًا يعمل بشكل صحيح يبدو وكأنه يولّد صفر طاقة رغم أنه ليس كذلك',
+          'قد يجعل خلل في البرنامج الثابت أو مشكلة في مراقبة التطبيق نظامًا يعمل بشكل صحيح يبدو وكأنه يولّد صفر طاقة رغم أنه ليس كذلك',
           'عند انقطاع الكهرباء أو خروج جهد الشبكة عن النطاق المسموح يتوقف العاكس عمدًا؛ وتعتمد مهلة إعادة التشغيل على الطراز وقواعد الشبكة في بلدك',
         ],
         updatedDate: '2026-12-18',
@@ -955,7 +963,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'السلامة أولًا', anchor: '#safety-first' },
       { label: 'راجع الاتصال أولًا', anchor: '#check-connection' },
       { label: 'استبعد ضوء الشمس والظل', anchor: '#sunlight-shading' },
-      { label: 'تحقق من حالة الـ inverter', anchor: '#inverter-status' },
+      { label: 'تحقق من حالة العاكس', anchor: '#inverter-status' },
       { label: 'تحقق من المقبس نفسه', anchor: '#outlet-check' },
       { label: 'عندما تكون المشكلة في المراقبة، لا في الطاقة', anchor: '#monitoring-vs-power' },
       { label: 'انقطاعات الشبكة وتحديد الإنتاج', anchor: '#grid-and-limits' },
@@ -970,13 +978,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           'راجع الأسباب البسيطة بالترتيب: التوصيلات، وضوء الشمس والظل، وحالة العاكس، والمقبس والقاطع. استبعدها قبل افتراض وجود عطل في الجهاز.',
-          'الكابلات المفكوكة أو التالفة بين اللوح والـ inverter سبب شائع وسهل الإصلاح لانعدام الإنتاج.',
+          'الكابلات المفكوكة أو التالفة بين اللوح والعاكس سبب شائع لانعدام الإنتاج.',
           'الظل والطقس والموسم ووقت اليوم تؤثر جميعها بشكل كبير على الإنتاج، وغالبًا ما يُخلط بينها وبين العطل.',
           'مشكلة المقبس (قاطع دائرة ساقط، مقبس معطل) تبدو مطابقة تمامًا لعطل النظام من منظور اللوح — تحقق من هذا دائمًا على وجه التحديد.',
           'قد يجعل خلل في المراقبة أو التطبيق نظامًا يعمل فعليًا بشكل صحيح يبدو وكأنه يولّد صفر طاقة — لا تفترض أن الأجهزة معطوبة بناءً على التطبيق وحده.',
-          'صُمّمت أجهزة الـ inverter لتتوقف خلال ثوانٍ عند فقدان الشبكة ولتنتظر قبل إعادة التشغيل، وقد يؤدي إعداد عدم التغذية العكسية أو تحديد الطاقة إلى خفض الإنتاج عمدًا — وكلاهما ليس عطلًا.',
+          'صُمّمت العواكس لتتوقف خلال ثوانٍ عند فقدان الشبكة ولتنتظر قبل إعادة التشغيل، وقد يؤدي إعداد عدم التغذية العكسية أو تحديد الطاقة إلى خفض الإنتاج عمدًا — وكلاهما ليس عطلًا.',
           'إذا راجعت جميع الأسباب الشائعة ولا يزال النظام لا يولّد طاقة، تواصل مع دعم الشركة المصنِّعة قبل محاولة أي إصلاح بنفسك.',
-          'افصل قابس العاكس قبل لمس أي موصل، ولا تفصل موصلات التيار المستمر تحت الحمل أبدًا، ولا تخاطر على الشرفة أو السطح، واستعن بفني كهرباء في كل ما يخص تمديدات المنزل.',
+          'انزع قابس العاكس وانتظر خمس دقائق على الأقل واكتفِ بالنظر إلى الموصلات: لا تفصل موصلات التيار المستمر بنفسك أبدًا، ولا تخاطر على الشرفة أو السطح، واستعن بفني كهرباء في كل ما يخص تمديدات المنزل.',
         ],
       },
       safetyFirst: {
@@ -987,7 +995,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'جهة الشبكة: افصل قابس العاكس أولًا. لا تفتح العاكس أو المقبس أو لوحة القواطع.',
-          'جهة التيار المستمر: لا تفصل موصلات اللوح أبدًا أثناء مرور التيار. تنص أدلة APsystems وHoymiles على فصل التيار المتردد قبل لمس موصلات التيار المستمر.',
+          'جهة التيار المستمر: انظر ولا تسحب. يبقى اللوح تحت الجهد ما دام الضوء يصل إليه، حتى مع نزع قابس التيار المتردد. ينص دليل Hoymiles على عدم فصل موصل التيار المستمر أبدًا والألواح تحت الشمس؛ فاترك الفصل لفني تركيب مؤهل.',
           'الجهد المتبقي: تحذر Hoymiles من أن عاكسها المصغر قد يحتفظ بجهد خطير بعد فصله، وتطلب من فنيي الصيانة الانتظار خمس دقائق على الأقل.',
           'الشرفة والسطح: لا تمِل فوق الدرابزين ولا تقف على كرسي ولا تصعد إلى السطح للوصول إلى اللوح أو العاكس. إذا تعذر الوصول من موضع آمن فاستعن بمختص.',
           'الطقس: لا تلمس القوابس أو الكابلات وهي مبللة أو أثناء العواصف الرعدية.',
@@ -998,7 +1006,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'راجع الاتصال أولًا',
         content: [
           '**تأكد من أن الكابلات بين اللوح والعاكس المصغر مثبتة تمامًا وسليمة؛ فالموصل المرتخي من أول ما ينبغي استبعاده عندما لا تنتج المنظومة شيئًا.** قد لا ينغلق الموصل تمامًا عند التركيب، أو يتلف بفعل الطقس أو شد الكابل.',
-          '**قبل أن تفصل أي موصل في اللوح أو تعيد تثبيته أو تفحصه، افصل الـ micro-inverter عن مقبس التيار المتردد (AC) أولًا — ولا تفصل موصلات التيار المستمر (DC) أبدًا بينما اللوح معرّض للشمس والنظام يعمل.** فصل موصلات DC تحت الحمل قد يتسبب في شرارة كهربائية تتلف القابس وقد تُلحق بك إصابة. اتبع دليل الشركة المصنِّعة، وتوقف وتواصل مع الدعم إذا كان الموصل منصهرًا أو متغيّر اللون أو مبتلًا.',
+          '**انزع قابس التيار المتردد وانتظر خمس دقائق على الأقل، ثم اكتفِ بالنظر إلى موصلات التيار المستمر. لا تفصلها، فاللوح يبقى تحت الجهد ما دام الضوء يصل إليه.** إذا كان أحدها مرتخيًا أو منصهرًا أو متغير اللون أو مبتلًا، فاتصل بفني تركيب مؤهل أو بالشركة المصنعة.',
           'تقصر Hoymiles هذا النوع من الصيانة على الأشخاص المخولين. إذا كان دليلك ينص على الشيء نفسه أو كنت غير متأكد، فاترك جهة التيار المستمر لفني تركيب مؤهل.',
         ],
       },
@@ -1017,9 +1025,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       inverterStatus: {
         id: 'inverter-status',
-        title: 'تحقق من حالة الـ inverter',
+        title: 'تحقق من حالة العاكس',
         content: [
-          '**تحتوي معظم أجهزة الـ micro-inverter على مؤشر حالة أو تطبيق/لوحة تحكم يُبلغ عن حالات الخطأ — تحقق من هذا قبل افتراض فشل صامت.** إذا كنت قد أعددت مراقبة محلية عبر Home Assistant، تحقق منها مباشرة بدلًا من الاعتماد فقط على تطبيق الشركة المصنِّعة، لأن [المراقبة المحلية قد تكون أكثر موثوقية أثناء انقطاع خدمة السحابة لدى الشركة المصنِّعة](/ar/balcony-solar/home-assistant-balcony-solar-no-cloud).',
+          '**تحتوي معظم العواكس المصغرة على مؤشر حالة أو تطبيق/لوحة تحكم يُبلغ عن حالات الخطأ — تحقق من هذا قبل افتراض فشل صامت.** إذا كنت قد أعددت مراقبة محلية عبر Home Assistant، تحقق منها مباشرة بدلًا من الاعتماد فقط على تطبيق الشركة المصنِّعة، لأن [المراقبة المحلية قد تكون أكثر موثوقية أثناء انقطاع خدمة السحابة لدى الشركة المصنِّعة](/ar/balcony-solar/home-assistant-balcony-solar-no-cloud).',
           'تختلف الألوان وسرعة الوميض من طراز إلى آخر، لذا ينطبق الجدول التالي على الطرازين المذكورين فقط، وفي غيرهما راجع دليلك. في طراز Hoymiles HMS-2WB يستمد العاكس المصغر طاقته من جهة اللوح، فإذا بقي الضوء مطفأً فافحص جهة التيار المستمر؛ وانطفاؤه في الظلام أمر متوقع.',
         ],
         columns: ['المعنى', 'Hoymiles HMS-2WB', 'APsystems EZ1'],
@@ -1029,6 +1037,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'المعنى': 'خلل خطير', 'Hoymiles HMS-2WB': 'أحمر ثابت: عطل في العتاد', 'APsystems EZ1': 'أحمر ثابت: تسرب أرضي' },
           { 'المعنى': 'أحد المداخل غير طبيعي', 'Hoymiles HMS-2WB': 'وميض أخضر كل 2 ثانية', 'APsystems EZ1': 'غير مذكور في الدليل' },
           { 'المعنى': 'الضوء مطفأ', 'Hoymiles HMS-2WB': 'افحص توصيلة التيار المستمر', 'APsystems EZ1': 'غير مذكور في الدليل' },
+          { 'المعنى': 'خلل في وحدة التحكم أو البرنامج الثابت', 'Hoymiles HMS-2WB': 'أحمر كل 0.5 ثانية أو أحمر وأخضر بالتناوب', 'APsystems EZ1': 'غير مذكور في الدليل' },
         ],
         callouts: [
           { type: 'tip', text: 'الوميض الأخضر يعني أن العاكس نفسه يشير إلى أنه ينتج. إذا ظل التطبيق أو العداد لا يعرض شيئًا، فافحص اتصال التطبيق وإعداد تحديد القدرة ومقدار الكهرباء التي يستهلكها منزلك في تلك اللحظة.' },
@@ -1038,7 +1047,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'outlet-check',
         title: 'تحقق من المقبس نفسه',
         content: [
-          '**تأكد من أن المقبس الذي يتصل به الـ micro-inverter لديك يعمل فعليًا ولم يُسقِط قاطع الدائرة — فمن منظور اللوح، يبدو المقبس المعطل مطابقًا تمامًا لعطل الـ inverter.** اختبر المقبس بجهاز آخر إذا لم تكن متأكدًا، بدلًا من افتراض أن المشكلة في الأجهزة الشمسية.',
+          'إذا كان المقبس أو القابس ساخنًا أو متغير اللون أو مبتلًا أو تنبعث منه رائحة احتراق، فلا تستخدمه واتصل بفني كهرباء. انزع قابس العاكس قبل إعادة تشغيل القاطع أو اختبار المقبس.',
+          '**تأكد من أن المقبس الذي يتصل به العاكس المصغر لديك يعمل فعليًا ولم يُسقِط قاطع الدائرة — فمن منظور اللوح، يبدو المقبس المعطل مطابقًا تمامًا لعطل العاكس.** اختبر المقبس بجهاز آخر إذا لم تكن متأكدًا، بدلًا من افتراض أن المشكلة في الأجهزة الشمسية.',
           'انظر إلى لوحة القواطع من دون فتح أي غطاء. إذا فصل قاطع أو جهاز الحماية من تسرب التيار (RCD)، يمكنك إعادة تشغيله مرة واحدة، بشرط ألا يكون هناك ما هو ساخن أو مبتل أو تالف أو تنبعث منه رائحة احتراق. إذا فصل مجددًا فاتركه مفصولًا وأبقِ قابس العاكس منزوعًا واتصل بفني كهرباء.',
           'صِل العاكس مباشرة بمقبس جداري مناسب، لا بمشترك متعدد المقابس. ترى هيئة إرشاد المستهلك الألمانية Verbraucherzentrale أن المشتركات خطرة مع الطاقة الشمسية الموصولة بالمقبس وأن المعيار لا يسمح بها.',
         ],
@@ -1051,15 +1061,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'إذا كان التطبيق وحده فارغًا، فتأكد من أن العاكس أو البوابة ما زالا متصلين بشبكة Wi-Fi، خصوصًا بعد تغيير الموجه أو كلمة المرور، ثم أعد تشغيل التطبيق وأعد ربط الجهاز كما يصف الدليل.',
         ],
         callouts: [
-          { type: 'tip', text: 'إذا كان بإمكانك ملاحظة مؤشر اللوح فعليًا يُظهر تشغيلًا طبيعيًا بينما يُظهر التطبيق خطأً أو صفر إنتاج، فمن المرجح جدًا أن تكون المشكلة في المراقبة، وليس في نظام الطاقة الفعلي.' },
+          { type: 'tip', text: 'إذا كان بإمكانك ملاحظة مؤشر العاكس فعليًا يُظهر تشغيلًا طبيعيًا بينما يُظهر التطبيق خطأً أو صفر إنتاج، فمن المرجح جدًا أن تكون المشكلة في المراقبة، وليس في نظام الطاقة الفعلي.' },
         ],
       },
       gridLimits: {
         id: 'grid-and-limits',
         title: 'انقطاعات الشبكة وتحديد الإنتاج حالات إيقاف طبيعية',
         content: [
-          '**العاكس المصغر الذي يتوقف أثناء انقطاع الكهرباء، أو عند خروج جهد الشبكة أو ترددها عن النطاق المسموح، يعمل كما صُمم: هذه وظيفة أمان وليست عطلًا.** يجب أن تنطفئ العواكس المتصلة بالشبكة خلال ثوانٍ عند انقطاع الشبكة، حتى لا تضخ كهرباء في خط يظن عمال شركة الكهرباء أنه بلا جهد. وعند عودة الشبكة تنتظر قبل إعادة الاتصال. وتعتمد مهلة الانتظار على الطراز وقواعد الشبكة في بلدك؛ فمثلًا تبلغ مهلة إعادة الاتصال وفق المعيار الأمريكي IEEE 1547 ما مقداره 300 ثانية افتراضيًا. لذلك فإن انعدام الإنتاج مباشرة بعد انقطاع أو إعادة تشغيل ليس سببًا للقلق بعد.',
-          'وقد يُخفَّض الإنتاج عمدًا أيضًا. إذا كان نظامك يستخدم عدم التغذية العكسية أو تحديد الطاقة (عبر عدّاد ذكي أو مقبس قياس أو إعداد في التطبيق)، فإن الـ inverter يقيّد نفسه تقريبًا إلى ما يستهلكه المنزل في تلك اللحظة، وعليه فقد يعني الإنتاج المنخفض في يوم مشمس أن استهلاك المنزل منخفض ببساطة. تحقق من هذا الإعداد في التطبيق وفي دليل الشركة المصنِّعة قبل افتراض أن هناك عطلًا.',
+          '**العاكس المصغر الذي يتوقف أثناء انقطاع الكهرباء، أو عند خروج جهد الشبكة أو ترددها عن النطاق المسموح، يعمل كما صُمم: هذه وظيفة أمان وليست عطلًا.** يجب أن تنطفئ العواكس المتصلة بالشبكة خلال ثوانٍ عند انقطاع الشبكة، حتى لا تضخ كهرباء في خط يظن عمال شركة الكهرباء أنه بلا جهد. وعند عودة الشبكة تنتظر قبل إعادة الاتصال. وتعتمد مهلة الانتظار على الطراز وقواعد الشبكة في بلدك؛ فمثلًا تبلغ مهلة إعادة الاتصال وفق المعيار الأمريكي IEEE 1547 ما مقداره 300 ثانية افتراضيًا. هذه قيمة أمريكية، وتسري في البلدان الأخرى قواعد مختلفة، فاعتمد على دليل جهازك. لذلك فإن انعدام الإنتاج مباشرة بعد انقطاع أو إعادة تشغيل ليس سببًا للقلق بعد.',
+          'وقد يُخفَّض الإنتاج عمدًا أيضًا. إذا كان نظامك يستخدم عدم التغذية العكسية أو تحديد الطاقة (عبر عدّاد ذكي أو مقبس قياس أو إعداد في التطبيق)، فإن العاكس يقيّد نفسه تقريبًا إلى ما يستهلكه المنزل في تلك اللحظة، وعليه فقد يعني الإنتاج المنخفض في يوم مشمس أن استهلاك المنزل منخفض ببساطة. تحقق من هذا الإعداد في التطبيق وفي دليل الشركة المصنِّعة قبل افتراض أن هناك عطلًا.',
         ],
         callouts: [
           { type: 'tip', text: 'إذا عاد الإنتاج من تلقاء نفسه خلال مهلة إعادة التشغيل المذكورة في الدليل ولم يتغيّر شيء آخر، فلا يوجد ما يستدعي الإصلاح. أما إذا بقي صفرًا لوقت أطول بكثير، فتابع خطوات الاتصال والمقبس والدعم.' },
@@ -1069,7 +1079,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'contact-support',
         title: 'متى تتواصل مع الدعم',
         content: [
-          '**إذا تأكدت من الاتصال، واستبعدت الظل والطقس، وتحققت من حالة الـ inverter، وتأكدت من أن المقبس يعمل — ولا يزال النظام لا يولّد طاقة — تواصل مع دعم الشركة المصنِّعة بدلًا من محاولة فتح الوحدة أو إصلاحها بنفسك.** لا تفتح الـ micro-inverter أبدًا؛ تعامل معه كوحدة مغلقة غير قابلة للصيانة وفقًا لـ[دليل سلامة التركيب](/ar/balcony-solar/how-to-install-balcony-solar).',
+          '**إذا تأكدت من الاتصال، واستبعدت الظل والطقس، وتحققت من حالة العاكس، وتأكدت من أن المقبس يعمل — ولا يزال النظام لا يولّد طاقة — تواصل مع دعم الشركة المصنِّعة بدلًا من محاولة فتح الوحدة أو إصلاحها بنفسك.** لا تفتح العاكس المصغر أبدًا؛ تعامل معه كوحدة مغلقة غير قابلة للصيانة وفقًا لـ[دليل سلامة التركيب](/ar/balcony-solar/how-to-install-balcony-solar).',
           'اتصل بفني كهرباء، لا بالشركة المصنعة فقط، إذا فصل القاطع أو جهاز الحماية من التسرب مجددًا، أو كان القابس أو المقبس ساخنًا أو منصهرًا أو متغير اللون أو تنبعث منه رائحة احتراق، أو كان كابل الكهرباء تالفًا، أو لزم العمل على التمديدات الثابتة في المنزل. انزع القابس فقط إذا أمكنك ذلك دون لمس أجزاء تالفة، وإلا فافصل الدائرة من لوحة القواطع.',
         ],
       },
@@ -1078,16 +1088,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'الأسئلة الشائعة',
         faqs: [
           { q: 'توقف لوح الطاقة الشمسية للشرفة لدي فجأة عن توليد الطاقة — ما السبب الأكثر احتمالًا؟', a: 'التوصيلة المرتخية أو التالفة بين اللوح والعاكس المصغر، أو تغير ضوء الشمس أو الظل، سببان شائعان. تحقق منهما قبل افتراض وجود عيب في الجهاز.' },
-          { q: 'هل المقبس المعطل سبب شائع لمشكلات الطاقة الشمسية للشرفة؟', a: 'نعم — من منظور اللوح، يبدو المقبس المعطل أو قاطع الدائرة الساقط مطابقًا تمامًا لعطل الـ inverter. اختبر المقبس دائمًا مباشرة بجهاز آخر.' },
+          { q: 'هل المقبس المعطل سبب شائع لمشكلات الطاقة الشمسية للشرفة؟', a: 'نعم — من منظور اللوح، يبدو المقبس المعطل أو قاطع الدائرة الساقط مطابقًا تمامًا لعطل العاكس. إذا كان المقبس أو القابس ساخنًا أو متغير اللون أو مبتلًا أو تنبعث منه رائحة احتراق، فلا تستخدمه واتصل بفني كهرباء. وإلا فانزع قابس العاكس ثم اختبر المقبس بجهاز آخر.' },
           { q: 'يُظهر تطبيقي إنتاجًا صفريًا لكن اللوح يبدو سليمًا — ما الخطأ؟', a: 'من المرجح أن تكون هذه مشكلة في المراقبة، وليست مشكلة طاقة فعلية — يمكن للتطبيقات المعتمدة على السحابة أن تُظهر بيانات غير صحيحة أثناء انقطاع خدمة الشركة المصنِّعة حتى لو كانت الأجهزة تعمل بشكل طبيعي.' },
           { q: 'هل يمكن أن يؤثر الطقس بشكل كبير على إنتاج الطاقة الشمسية للشرفة لدي؟', a: 'نعم — الغيوم والموسم ووقت اليوم تؤثر جميعها بشكل ملموس على الإنتاج، والإنتاج المنخفض أثناء الطقس السيئ أمر طبيعي، وليس عطلًا.' },
-          { q: 'هل يجب أن أفتح الـ micro-inverter للتحقق من مشكلة بنفسي؟', a: 'لا — تعامل معه كوحدة مغلقة غير قابلة للصيانة. فتحه أو تعديله بنفسك يمثل خطرًا على السلامة، ومن المرجح أن يُبطل الضمان.' },
+          { q: 'هل يجب أن أفتح العاكس المصغر للتحقق من مشكلة بنفسي؟', a: 'لا — تعامل معه كوحدة مغلقة غير قابلة للصيانة. فتحه أو تعديله بنفسك يمثل خطرًا على السلامة، ومن المرجح أن يُبطل الضمان.' },
           { q: 'كيف أعرف ما إذا كانت المشكلة هي الظل بدلًا من عطل في الأجهزة؟', a: 'تحقق مما إذا كان هناك شيء جديد (غصن شجرة، سيارة متوقفة، هيكل قريب) يُلقي بظله على اللوح، ولاحظ ما إذا كان الإنتاج يتماشى مع زاوية الشمس على مدار اليوم بدلًا من أن يكون صفرًا باستمرار بغض النظر عن الظروف.' },
           { q: 'هل تساعد المراقبة المحلية في استكشاف الأخطاء وإصلاحها؟', a: 'قد تساعد. إذا كان Home Assistant يتصل بالعاكس محليًا، فقد يبقى متاحًا أثناء تعطل سحابة الشركة المصنعة ويساعدك على التمييز بين مشكلة المراقبة ومشكلة الإنتاج الفعلية.' },
-          { q: 'متى يجب أن أتواصل مع الشركة المصنِّعة بدلًا من مواصلة استكشاف الأخطاء بنفسي؟', a: 'بعد أن تتحقق من الاتصال، وتستبعد الظل/الطقس، وتؤكد حالة الـ inverter، وتتحقق من أن المقبس يعمل — إذا كان النظام عند تلك النقطة لا يزال لا يولّد طاقة، تواصل مع الدعم بدلًا من محاولة إصلاح بنفسك.' },
-          { q: 'لماذا توقفت الطاقة الشمسية للشرفة لدي أثناء انقطاع الكهرباء؟', a: 'صُمّمت أجهزة micro-inverter المرتبطة بالشبكة لتتوقف خلال ثوانٍ عند سقوط الشبكة، حتى لا تضخ طاقة في خط قد يعتقد عمّال شركة الكهرباء أنه مفصول. هذه وظيفة أمان وليست عطلًا — يعيد النظام التشغيل من تلقاء نفسه بعد عودة الشبكة ومرور مهلة إعادة الاتصال الخاصة بالـ inverter.' },
-          { q: 'كم يستغرق الـ micro-inverter ليعيد التشغيل بعد انقطاع الكهرباء؟', a: 'يعتمد ذلك على الطراز وقواعد الشبكة في بلدك؛ ووفق المعيار الأمريكي IEEE 1547 تبلغ مهلة إعادة الاتصال الافتراضية 300 ثانية. راجع دليل الشركة المصنعة. إذا بقي الإنتاج صفرًا مدة أطول بكثير من المذكورة، فنفّذ فحوص التوصيل والمقبس والحالة أعلاه.' },
-          { q: 'لماذا إنتاجي أقل بكثير من قدرة اللوح المعلنة؟', a: 'نادرًا ما تقدّم الألواح قدرتها المعلنة خارج ظروف الاختبار المثالية: فالزاوية ودرجة الحرارة والغيوم والضباب كلها تقلل الإنتاج، كما تحدّ كثير من الأنظمة الإنتاج عند حد الـ inverter أو عند استهلاك المنزل حين يكون عدم التغذية العكسية مفعّلًا. الإنتاج المنخفض غير الصفري في يوم مشمس يكون عادةً طبيعيًا؛ أما الإنتاج الصفري فهو ما يشير إلى عطل.' },
+          { q: 'متى يجب أن أتواصل مع الشركة المصنِّعة بدلًا من مواصلة استكشاف الأخطاء بنفسي؟', a: 'بعد أن تتحقق من الاتصال، وتستبعد الظل/الطقس، وتؤكد حالة العاكس، وتتحقق من أن المقبس يعمل — إذا كان النظام عند تلك النقطة لا يزال لا يولّد طاقة، تواصل مع الدعم بدلًا من محاولة إصلاح بنفسك.' },
+          { q: 'لماذا توقفت الطاقة الشمسية للشرفة لدي أثناء انقطاع الكهرباء؟', a: 'صُمّمت العواكس المصغرة المرتبطة بالشبكة لتتوقف خلال ثوانٍ عند سقوط الشبكة، حتى لا تضخ طاقة في خط قد يعتقد عمّال شركة الكهرباء أنه مفصول. هذه وظيفة أمان وليست عطلًا — يعيد النظام التشغيل من تلقاء نفسه بعد عودة الشبكة ومرور مهلة إعادة الاتصال الخاصة بالعاكس.' },
+          { q: 'كم يستغرق العاكس المصغر ليعيد التشغيل بعد انقطاع الكهرباء؟', a: 'يعتمد ذلك على الطراز وقواعد الشبكة في بلدك؛ ووفق المعيار الأمريكي IEEE 1547 تبلغ مهلة إعادة الاتصال الافتراضية 300 ثانية. هذه قيمة أمريكية، وتسري في البلدان الأخرى قواعد مختلفة، فاعتمد على دليل جهازك. إذا بقي الإنتاج صفرًا مدة أطول بكثير من المذكورة، فنفّذ فحوص التوصيل والمقبس والحالة أعلاه.' },
+          { q: 'لماذا إنتاجي أقل بكثير من قدرة اللوح المعلنة؟', a: 'نادرًا ما تقدّم الألواح قدرتها المعلنة خارج ظروف الاختبار المثالية: فالزاوية ودرجة الحرارة والغيوم والضباب كلها تقلل الإنتاج، كما تحدّ كثير من الأنظمة الإنتاج عند حد العاكس أو عند استهلاك المنزل حين يكون عدم التغذية العكسية مفعّلًا. الإنتاج المنخفض غير الصفري في يوم مشمس يكون عادةً طبيعيًا؛ أما الإنتاج الصفري فهو ما يشير إلى عطل.' },
           { q: 'ضوء العاكس يومض بالأخضر لكن لا يظهر أي إنتاج. ماذا أفعل؟', a: 'في طرازي Hoymiles HMS-2WB وAPsystems EZ1 يعني الوميض الأخضر أن العاكس ينتج. افحص التطبيق واتصال Wi-Fi، وأي إعداد لمنع التصدير أو تحديد القدرة، واستهلاك منزلك الحالي. قد تستخدم طرازات أخرى الضوء بطريقة مختلفة.' },
           { q: 'ماذا يعني الضوء الأحمر في العاكس المصغر؟', a: 'يعتمد على الطراز. في دليل Hoymiles HMS-2WB يعني الوميض الأحمر بفاصل ثانية واحدة خللًا في شبكة التيار المتردد، والأحمر الثابت عطلًا في العتاد. وفي دليل APsystems EZ1 يعني الوميض الأحمر البطيء وضع الحماية أو غياب الشبكة، والأحمر الثابت تسربًا أرضيًا.' },
           { q: 'هل يمكنني نزع القابس وإعادته لإعادة تشغيل المنظومة؟', a: 'يمكنك نزع قابس التيار المتردد والانتظار بضع دقائق ثم إعادته إذا كان القابس والكابل والمقبس جافة وسليمة. ثم احسب مهلة إعادة التشغيل. لا تفصل موصلات التيار المستمر لإعادة التشغيل، وتوقف إذا عاد الخلل.' },
@@ -1131,7 +1141,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       educationalLevel: 'Beginner',
       proficiencyLevel: 'Beginner',
       audience: { '@type': 'Audience', audienceType: 'مالكو أنظمة الطاقة الشمسية للشرفة الذين يستكشفون أعطال نظام توقف عن توليد الطاقة' },
-      about: ['استكشاف أخطاء الطاقة الشمسية للشرفة', 'تشخيص الـ micro-inverter', 'مشكلات إنتاج الألواح الشمسية'],
+      about: ['استكشاف أخطاء الطاقة الشمسية للشرفة', 'تشخيص العاكس المصغر', 'مشكلات إنتاج الألواح الشمسية'],
     },
     howToSchema: {
       '@context': 'https://schema.org',
@@ -1140,12 +1150,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       inLanguage: 'ar',
       step: [
         { '@type': 'HowToStep', name: 'أمّن المكان أولًا', text: 'افصل قابس العاكس، واعمل من موضع آمن فقط، واترك تمديدات المنزل لفني كهرباء.' },
-        { '@type': 'HowToStep', name: 'راجع اتصال اللوح بالـ inverter', text: 'وقابس العاكس منزوع، تأكد من أن الكابلات مثبتة تمامًا وسليمة، دون فصل موصلات التيار المستمر تحت الحمل.' },
+        { '@type': 'HowToStep', name: 'راجع اتصال اللوح بالعاكس', text: 'بعد نزع قابس العاكس بخمس دقائق على الأقل، اكتفِ بالنظر إلى الكابلات والموصلات. لا تفصل موصلات التيار المستمر.' },
         { '@type': 'HowToStep', name: 'استبعد ضوء الشمس والظل', text: 'تحقق من وقت اليوم والموسم والطقس وأي مصادر ظل جديدة.' },
-        { '@type': 'HowToStep', name: 'تحقق من حالة الـ inverter', text: 'ابحث عن مؤشر حالة أو رمز خطأ في التطبيق/لوحة التحكم.' },
-        { '@type': 'HowToStep', name: 'تحقق من المقبس', text: 'اختبر ما إذا كان المقبس يعمل ولم يُسقِط قاطع الدائرة.' },
-        { '@type': 'HowToStep', name: 'راعِ حالات الإيقاف بسبب الشبكة وحدود الإنتاج', text: 'بعد انقطاع الكهرباء أو تذبذب الشبكة، انتظر مهلة إعادة تشغيل الـ inverter وتحقق من وجود إعداد عدم التغذية العكسية أو تحديد الطاقة.' },
-        { '@type': 'HowToStep', name: 'تواصل مع الدعم إذا لم تُحل المشكلة', text: 'لا تفتح الـ micro-inverter أبدًا بنفسك — تواصل مع الشركة المصنِّعة.' },
+        { '@type': 'HowToStep', name: 'تحقق من حالة العاكس', text: 'ابحث عن مؤشر حالة أو رمز خطأ في التطبيق/لوحة التحكم.' },
+        { '@type': 'HowToStep', name: 'تحقق من المقبس', text: 'إذا لم يكن هناك ما هو ساخن أو متغير اللون أو مبتل أو تنبعث منه رائحة احتراق، فانزع قابس العاكس واختبر ما إذا كان المقبس يعمل ولم يُسقِط قاطع الدائرة.' },
+        { '@type': 'HowToStep', name: 'راعِ حالات الإيقاف بسبب الشبكة وحدود الإنتاج', text: 'بعد انقطاع الكهرباء أو تذبذب الشبكة، انتظر مهلة إعادة تشغيل العاكس وتحقق من وجود إعداد عدم التغذية العكسية أو تحديد الطاقة.' },
+        { '@type': 'HowToStep', name: 'تواصل مع الدعم إذا لم تُحل المشكلة', text: 'لا تفتح العاكس المصغر أبدًا بنفسك — تواصل مع الشركة المصنِّعة.' },
       ],
     },
   },
@@ -1163,13 +1173,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: '発電が停止したシステムのトラブルシューティングを行うバルコニー太陽光発電の所有者',
     primaryTerm: 'バルコニー太陽光発電 発電しない',
     targetKeywords: ['バルコニー太陽光発電 発電しない', 'バルコニー太陽光発電 動かない', 'バルコニー太陽光発電 トラブルシューティング', 'ソーラーパネル 出力なし 対処法'],
-    leadAnswerBlock: '**ベランダ太陽光が発電しないときは、配線の接続、日射と日陰、インバーターの状態、コンセントとブレーカー、系統停止や出力制限、アプリの順に確認してください。コネクタに触れる前に、インバーターの電源プラグを抜きます。**',
+    leadAnswerBlock: '**ベランダ太陽光が発電しないときは、配線の接続、日射と日陰、インバーターの状態、コンセントとブレーカー、系統停止や出力制限、アプリの順に確認してください。インバーターの電源プラグを抜き、コネクタは見るだけにして外さないでください。**',
     quickAnswerTop: {
       ja: {
         question: 'バルコニー太陽光発電システムが発電しないのはなぜですか？',
         answer: '次の順に確認します。まずインバーターの電源プラグを抜き、パネルとインバーターの接続に緩みや損傷がないかを調べます。次に、日陰、天候、時間帯で発電量の低下やゼロが説明できるかを確認します。続いてインバーターのランプやアプリの表示を読みます。最後に、コンセントが使えるか、ブレーカーが落ちていないかを確認します。機器の故障と判断する前に、これらの簡単な原因を除外してください。',
         bullets: [
-          'まずパネルとインバーター間の接続を確認する — 緩んだり損傷したりした配線はよくある、簡単に修正できる原因です',
+          'まずパネルとインバーター間の接続を確認する — 緩んだり損傷したりした配線はよくある原因です',
           'パネルが実際に十分な日射を受けているかを確認する — 日陰、天候、季節はいずれも出力に大きく影響します',
           'ハードウェア故障と判断する前に、インバーターのステータスランプやアプリ/ダッシュボードでエラーコードを確認する',
           'コンセントが機能しており、ブレーカーが落ちていないかを確認する — コンセントの問題は、パネル側から見るとシステム故障と全く同じに見えます',
@@ -1199,13 +1209,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           '簡単な原因を順番に確認します。接続、日射と日陰、インバーターの状態、コンセントとブレーカーです。機器の故障と判断する前に、これらを除外してください。',
-          'パネルとインバーター間の配線の緩みや損傷は、発電ゼロのよくある、簡単に修正できる原因です。',
+          'パネルとインバーター間の配線の緩みや損傷は、発電ゼロのよくある原因です。',
           '日陰、天候、季節、時間帯はいずれも出力に大きく影響し、故障と誤解されがちです。',
           'コンセントの問題（ブレーカーの落下、コンセント自体の故障）は、パネル側から見るとシステム故障と全く同じに見えるため、必ず個別に確認してください。',
           '監視やアプリ側の不具合により、実際は正常に動作しているシステムが発電ゼロのように見えることがあります — アプリの表示だけでハードウェアの故障だと決めつけないでください。',
           'インバーターは、系統が停止すると数秒以内に停止し、その後しばらく待ってから再起動するよう設計されています。また、ゼロフィードインや出力制限の設定によって、出力が意図的に抑えられることもあります — どちらも故障ではありません。',
           'よくある原因をすべて確認しても発電が回復しない場合は、自分で修理を試みる前にメーカーのサポートに連絡してください。',
-          'コネクタに触れる前にインバーターの電源プラグを抜き、通電中の直流コネクタは絶対に外さないでください。ベランダや屋根で無理をせず、屋内配線に関わることは電気工事士に依頼してください。',
+          'インバーターの電源プラグを抜いて5分以上待ち、コネクタは目で確認するだけにしてください。直流コネクタを自分で外さず、ベランダや屋根で無理をせず、屋内配線に関わることは電気工事士に依頼してください。',
         ],
       },
       safetyFirst: {
@@ -1216,7 +1226,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '交流側：まずインバーターの電源プラグを抜きます。インバーター、コンセント、分電盤は開けないでください。',
-          '直流側：電流が流れている状態でパネルのコネクタを外さないでください。APsystemsとHoymilesの説明書は、直流コネクタに触れる前に交流側を切り離すよう指示しています。',
+          '直流側：見るだけで、引き抜かないでください。交流プラグを抜いていても、光が当たる間はパネルに電圧があります。Hoymilesの説明書は、パネルに日が当たっている状態で直流コネクタを外さないよう指示しています。取り外しは有資格の施工業者に任せてください。',
           '残留電圧：Hoymilesは、切り離した後もマイクロインバーターに危険な電圧が残る場合があると警告し、保守作業者には少なくとも5分待つよう指示しています。',
           'ベランダと屋根：パネルやインバーターに手を伸ばすために、手すりから身を乗り出したり、椅子や屋根に上ったりしないでください。安全な位置から届かない場合は専門業者に依頼してください。',
           '天候：プラグやケーブルが濡れているときや、雷雨の間は触らないでください。',
@@ -1227,7 +1237,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'まず接続を確認する',
         content: [
           '**パネルとマイクロインバーターの間の配線がしっかり差し込まれ、損傷していないかを確認してください。まったく発電しないときは、コネクタの緩みを最初に除外すべき項目の一つです。** 設置時にコネクタが完全にロックされていなかったり、風雨やケーブルの引っ張りで傷んだりすることがあります。',
-          '**パネルのコネクタを抜き差ししたり点検したりする前に、まずマイクロインバーターをAC側のコンセントから抜いてください — パネルに日が当たり、システムが通電している状態で、DCコネクタを絶対に引き抜かないでください。** 負荷がかかった状態でDCコネクタを外すとアーク放電が起き、プラグが損傷したり、けがをしたりするおそれがあります。メーカーの取扱説明書に従い、コネクタが溶けている、変色している、濡れている場合は作業を中止してサポートに連絡してください。',
+          '**電源プラグを抜いて5分以上待ち、直流コネクタは目で確認するだけにしてください。光が当たる間はパネルに電圧があるため、外さないでください。** 緩み、溶け、変色、濡れがある場合は、有資格の施工業者かメーカーに連絡してください。',
           'Hoymilesは、この種の保守作業を認定された作業者に限定しています。お使いの説明書も同様の場合や、判断に迷う場合は、直流側は有資格の施工業者に任せてください。',
         ],
       },
@@ -1258,6 +1268,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '意味': '重大な異常', 'Hoymiles HMS-2WB': '赤の点灯：ハードウェア故障', 'APsystems EZ1': '赤の点灯：地絡' },
           { '意味': '片方の入力が異常', 'Hoymiles HMS-2WB': '緑が2秒間隔で点滅', 'APsystems EZ1': '説明書に記載なし' },
           { '意味': 'ランプが点かない', 'Hoymiles HMS-2WB': '直流側の接続を確認', 'APsystems EZ1': '説明書に記載なし' },
+          { '意味': '制御部・ファームウェア異常', 'Hoymiles HMS-2WB': '赤0.5秒間隔、または赤緑交互', 'APsystems EZ1': '説明書に記載なし' },
         ],
         callouts: [
           { type: 'tip', text: '緑の点滅は、インバーター自身が発電中と示している状態です。それでもアプリやメーターに何も表示されない場合は、アプリの接続、出力制限の設定、その時点の家庭の電力使用量を確認してください。' },
@@ -1267,6 +1278,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'outlet-check',
         title: 'コンセント自体を確認する',
         content: [
+          'コンセントやプラグが熱い、変色、濡れている、焦げ臭い場合は使わず、電気工事士に連絡してください。ブレーカーを入れ直す前やコンセントを試す前に、インバーターを抜いてください。',
           '**マイクロインバーターが接続されているコンセントが実際に機能しており、ブレーカーが落ちていないかを確認してください。パネル側から見ると、機能していないコンセントはインバーターの故障と全く同じに見えます。** 不安な場合は、太陽光ハードウェアが原因だと決めつける前に、別の機器でコンセントをテストしてください。',
           '分電盤はカバーを開けずに確認します。ブレーカーや漏電遮断器（RCD）が落ちていた場合、熱を持つ、濡れている、傷んでいる、焦げ臭いといった異常がない場合に限り、一度だけ入れ直してください。再び落ちる場合は切ったままにし、インバーターのプラグを抜いた状態で電気工事士に連絡してください。',
           'インバーターはテーブルタップではなく、適した壁のコンセントに直接差してください。ドイツの消費者団体Verbraucherzentraleは、プラグ式太陽光でのテーブルタップ使用は危険で、規格でも認められていないとしています。',
@@ -1280,14 +1292,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'アプリだけが空白の場合は、インバーターやゲートウェイがWi-Fiに接続されたままかを確認してください。特にルーターの交換やパスワード変更の後は要注意です。その後アプリを再起動し、説明書の手順で機器を再接続します。',
         ],
         callouts: [
-          { type: 'tip', text: 'パネルのインジケーターランプが正常な動作を示しているのを物理的に確認できるのに、アプリがエラーやゼロ出力を表示している場合、問題は実際の発電システムではなく、監視側にある可能性が非常に高いです。' },
+          { type: 'tip', text: 'インバーターのインジケーターランプが正常な動作を示しているのを物理的に確認できるのに、アプリがエラーやゼロ出力を表示している場合、問題は実際の発電システムではなく、監視側にある可能性が非常に高いです。' },
         ],
       },
       gridLimits: {
         id: 'grid-and-limits',
         title: '停電や出力制限による停止は通常の動作です',
         content: [
-          '**停電中や、系統の電圧・周波数が許容範囲を外れたときにマイクロインバーターが停止するのは、設計どおりの動作です。故障ではなく安全機能です。** 系統連系インバーターは、系統が落ちたら数秒以内に停止しなければなりません。作業員が停電していると考える電線に電気を流さないためです。系統が復旧しても、再接続の前に待機します。待ち時間は機種と国の系統規定によって異なり、たとえば米国の規格IEEE 1547では再接続の遅延は初期設定で300秒です。そのため、停電やリセットの直後に発電量がゼロでも、まだ心配する必要はありません。',
+          '**停電中や、系統の電圧・周波数が許容範囲を外れたときにマイクロインバーターが停止するのは、設計どおりの動作です。故障ではなく安全機能です。** 系統連系インバーターは、系統が落ちたら数秒以内に停止しなければなりません。作業員が停電していると考える電線に電気を流さないためです。系統が復旧しても、再接続の前に待機します。待ち時間は機種と国の系統規定によって異なり、たとえば米国の規格IEEE 1547では再接続の遅延は初期設定で300秒です。これは米国の値です。他の国では規定が異なるため、説明書に従ってください。そのため、停電やリセットの直後に発電量がゼロでも、まだ心配する必要はありません。',
           '出力が意図的に抑えられている場合もあります。ゼロフィードインや出力制限を使っている場合（スマートメーター、計測プラグ、アプリの設定などによる）、インバーターはその時点の家庭の消費電力程度まで出力を絞ります。そのため、晴れていても出力が低いのは、単に家庭の消費電力が少ないだけかもしれません。何か壊れていると考える前に、アプリの設定とメーカーの取扱説明書でこの設定を確認してください。',
         ],
         callouts: [
@@ -1307,7 +1319,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'よくある質問',
         faqs: [
           { q: 'バルコニー太陽光発電パネルが突然発電しなくなりました。最も可能性の高い原因は何ですか？', a: 'パネルとマイクロインバーターの接続の緩みや損傷、または日射や日陰の変化は、よくある二つの原因です。機器の故障を疑う前に確認してください。' },
-          { q: 'コンセントの故障はバルコニー太陽光発電の問題のよくある原因ですか？', a: 'はい — パネル側から見ると、機能していないコンセントやブレーカーの落下は、インバーターの故障と全く同じに見えます。必ず別の機器でコンセントを直接テストしてください。' },
+          { q: 'コンセントの故障はバルコニー太陽光発電の問題のよくある原因ですか？', a: 'はい — パネル側から見ると、機能していないコンセントやブレーカーの落下は、インバーターの故障と全く同じに見えます。コンセントやプラグが熱い、変色、濡れている、焦げ臭い場合は使わず、電気工事士に連絡してください。問題がなければインバーターを抜いてから、別の機器でコンセントを試してください。' },
           { q: 'アプリではゼロ発電と表示されていますが、パネルは問題なさそうです。何が起きていますか？', a: 'これは監視側の問題である可能性が高く、実際の発電の問題ではありません。クラウド依存型のアプリは、ハードウェアが正常に動作していても、メーカーのクラウド障害時に誤ったデータを表示することがあります。' },
           { q: '天候はバルコニー太陽光発電の出力に大きく影響しますか？', a: 'はい — 雲量、季節、時間帯はいずれも出力に大きく影響し、悪天候時の出力低下は正常であり、故障ではありません。' },
           { q: '自分でマイクロインバーターを開けて問題を確認すべきですか？', a: 'いいえ — 密閉された修理不可のユニットとして扱ってください。自分で開けたり改造したりすることは安全上のリスクであり、保証が無効になる可能性が高いです。' },
@@ -1315,7 +1327,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'ローカル監視はトラブルシューティングに役立ちますか？', a: '役立つことがあります。Home Assistantがインバーターとローカルで通信している場合、メーカーのクラウド障害中も利用できることがあり、監視の問題と実際の発電の問題を見分けやすくなります。' },
           { q: 'どの時点でトラブルシューティングを続けるのではなくメーカーに連絡すべきですか？', a: '接続を確認し、日陰/天候の可能性を除外し、インバーターの状態を確認し、コンセントが機能していることを確認した後で、その時点でもシステムが発電しない場合は、自分で修理を試みるのではなくサポートに連絡してください。' },
           { q: '停電中にバルコニー太陽光発電が止まったのはなぜですか？', a: '系統連系マイクロインバーターは、系統が停止すると数秒以内に停止するよう設計されています。電力会社の作業員が無電圧だと考えている電線に電力を流さないためです。これは安全機能であり、故障ではありません。系統が復旧し、インバーターの再接続待機時間が過ぎると、システムは自動的に再起動します。' },
-          { q: '停電後、マイクロインバーターが再起動するまでどのくらいかかりますか？', a: '機種と国の系統規定によって異なります。米国の規格IEEE 1547では再接続の遅延は初期設定で300秒です。メーカーの説明書を確認してください。記載の時間を大きく超えても発電量がゼロのままなら、上の接続、コンセント、状態の確認を行ってください。' },
+          { q: '停電後、マイクロインバーターが再起動するまでどのくらいかかりますか？', a: '機種と国の系統規定によって異なります。米国の規格IEEE 1547では再接続の遅延は初期設定で300秒です。これは米国の値です。他の国では規定が異なるため、説明書に従ってください。記載の時間を大きく超えても発電量がゼロのままなら、上の接続、コンセント、状態の確認を行ってください。' },
           { q: '出力がパネルの定格出力を大きく下回るのはなぜですか？', a: 'パネルは、理想的な試験条件を外れると、定格どおりの電力をほとんど出せません。角度、温度、雲、もやなどによって出力は下がります。また、多くのシステムでは出力がインバーターの上限で頭打ちになるほか、ゼロフィードインが有効な場合は家庭の消費電力に合わせて抑えられます。晴れた日に出力が低くてもゼロでなければ、通常は正常です。故障を疑うべきなのは、出力がゼロの場合です。' },
           { q: 'インバーターのランプは緑に点滅しているのに、発電が表示されません。どうすればよいですか？', a: 'Hoymiles HMS-2WBとAPsystems EZ1では、緑の点滅はインバーターが発電中であることを示します。アプリとWi-Fiの接続、逆潮流ゼロや出力制限の設定、家庭の現在の使用量を確認してください。ほかの機種ではランプの意味が異なる場合があります。' },
           { q: 'マイクロインバーターの赤いランプは何を意味しますか？', a: '機種によって異なります。Hoymiles HMS-2WBの説明書では、1秒間隔の赤の点滅は交流系統の異常、赤の点灯はハードウェア故障です。APsystems EZ1の説明書では、ゆっくりした赤の点滅は保護状態または系統なし、赤の点灯は地絡を示します。' },
@@ -1369,10 +1381,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       inLanguage: 'ja',
       step: [
         { '@type': 'HowToStep', name: 'まず安全を確保する', text: 'インバーターの電源プラグを抜き、安全な位置でのみ作業し、屋内配線は電気工事士に任せます。' },
-        { '@type': 'HowToStep', name: 'パネルとインバーター間の接続を確認する', text: 'インバーターのプラグを抜いた状態で、配線がしっかり差し込まれ損傷がないかを確認します。通電中の直流コネクタは外さないでください。' },
+        { '@type': 'HowToStep', name: 'パネルとインバーター間の接続を確認する', text: 'インバーターのプラグを抜いて5分以上たってから、配線とコネクタを目で確認するだけにします。直流コネクタは外さないでください。' },
         { '@type': 'HowToStep', name: '日射と日陰の可能性を除外する', text: '時間帯、季節、天候、新たな日陰の原因を確認してください。' },
         { '@type': 'HowToStep', name: '太陽光発電の不具合はインバーターの状態で確認する', text: 'ステータスランプやアプリ/ダッシュボードのエラーコードを確認してください。' },
-        { '@type': 'HowToStep', name: 'コンセントを確認する', text: 'コンセントが機能しており、ブレーカーが落ちていないかをテストしてください。' },
+        { '@type': 'HowToStep', name: 'コンセントを確認する', text: '熱、変色、濡れ、焦げ臭さがないことを確認し、インバーターを抜いてから、コンセントが機能しブレーカーが落ちていないかをテストしてください。' },
         { '@type': 'HowToStep', name: '停電時の停止と出力制限を考慮する', text: '停電や系統の変動があった後は、インバーターの再起動待機時間が過ぎるまで待ち、ゼロフィードインや出力制限の設定がないか確認してください。' },
         { '@type': 'HowToStep', name: '解決しない場合はサポートに連絡する', text: 'マイクロインバーターを自分で開けないでください — メーカーに連絡してください。' },
       ],
@@ -1392,13 +1404,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: '正在排查系统停止发电问题的阳台光伏用户',
     primaryTerm: '阳台光伏不发电',
     targetKeywords: ['阳台光伏不发电', '阳台光伏不工作', '阳台光伏故障排查', '太阳能板无输出解决方法'],
-    leadAnswerBlock: '**阳台光伏不发电时，请依次检查线缆连接、日照与遮挡、逆变器状态、插座与断路器、电网停机或功率限制，以及 App。安全第一：触碰任何接头之前，先把逆变器插头从插座上拔下。**',
+    leadAnswerBlock: '**阳台光伏不发电时，请依次检查线缆连接、日照与遮挡、逆变器状态、插座与断路器、电网停机或功率限制，以及 App。安全第一：拔下逆变器插头，接头只做目视检查，切勿拔开。**',
     quickAnswerTop: {
       zh: {
         question: '为什么我的阳台光伏系统不发电？',
         answer: '请按顺序检查。第一，拔下逆变器插头，查看面板与逆变器之间是否有松动或损坏的连接。第二，看遮挡、天气或时间段能否解释发电量偏低或为零。第三，查看逆变器指示灯或 App。第四，确认插座能用、断路器没有跳闸。在认定设备故障之前，先排除这些简单原因。',
         bullets: [
-          '首先检查面板与逆变器的连接 — 松动或损坏的线缆是常见且容易修复的原因',
+          '首先检查面板与逆变器的连接 — 松动或损坏的线缆是常见原因',
           '确认面板实际获得了足够的光照 — 遮挡、天气和季节都会显著影响输出',
           '在认定硬件故障之前，先检查逆变器的状态指示灯或应用/仪表盘是否有错误代码',
           '确认插座正常工作且断路器未跳闸 — 从面板的角度看，插座问题与系统故障完全相同',
@@ -1428,13 +1440,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           '按顺序排查简单原因：连接、日照与遮挡、逆变器状态、插座与断路器。在认定设备故障之前先排除它们。',
-          '面板与逆变器之间的线缆松动或损坏，是发电为零的常见且容易修复的原因。',
+          '面板与逆变器之间的线缆松动或损坏，是发电为零的常见原因。',
           '遮挡、天气、季节和时间段都会显著影响输出，常被误认为是故障。',
           '插座问题（断路器跳闸、插座失效）从面板的角度看与系统故障完全相同 — 务必专门检查这一点。',
           '监控或应用端的故障可能会让一个实际正常工作的系统看起来发电为零 — 不要仅凭应用显示就断定硬件出了问题。',
           '逆变器按设计会在电网故障时数秒内关断，并在恢复前等待一段时间，而零馈网或功率限制设置也可能有意压低输出 — 这两种情况都不是故障。',
           '如果你已经排查了所有常见原因，系统仍不发电，请在自行尝试维修前联系厂商客服。',
-          '触碰接头前先拔下逆变器插头，切勿带载拔开直流接头，不要在阳台或屋顶冒险，凡涉及户内线路的问题请找电工。',
+          '拔下逆变器插头，等待至少五分钟，接头只做目视检查：切勿自行拔开直流接头，不要在阳台或屋顶冒险，凡涉及户内线路的问题请找电工。',
         ],
       },
       safetyFirst: {
@@ -1445,7 +1457,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '交流侧：先把逆变器插头从插座上拔下。不要打开逆变器、插座或配电箱。',
-          '直流侧：有电流时切勿拔开面板接头。APsystems 和 Hoymiles 的说明书要求在触碰直流接头之前先断开交流电。',
+          '直流侧：只看，不拔。只要有光照，面板就带电，即使交流插头已经拔下。Hoymiles 说明书要求，组件处于阳光下时切勿断开直流接头；断开操作请交给有资质的安装人员。',
           '残余电压：Hoymiles 警告，其微型逆变器断开后仍可能带有危险电压，并要求维护人员至少等待五分钟。',
           '阳台和屋顶：不要探出栏杆、站在椅子上或爬上屋顶去够面板或逆变器。如果无法在稳妥的位置够到，请找专业人员。',
           '天气：插头或线缆潮湿时以及雷雨期间，不要操作。',
@@ -1456,7 +1468,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '先检查连接',
         content: [
           '**确认面板与微型逆变器之间的线缆插接到位且无损坏；系统完全不发电时，接头松动是应当最先排除的项目之一。** 接头可能在安装时没有完全锁紧，也可能因风吹日晒或线缆受拉而损坏。',
-          '**在拔下、重新插接或检查任何面板接头之前，请先从交流插座上拔下微型逆变器 — 面板受光照且系统带电时，切勿拔开直流接头。** 带载分离直流接头可能产生电弧，损坏插头，也可能伤到你。请遵循厂商手册；如果接头出现熔化、变色或进水，请立即停止操作并联系客服。',
+          '**拔下交流插头，等待至少五分钟，直流接头只做目视检查。不要拔开：只要有光照，面板就带电。** 如发现松动、熔化、变色或进水，请联系有资质的安装人员或厂商。',
           'Hoymiles 将这类维护工作限定给经授权的人员。如果您的说明书也这样规定，或您拿不准，请把直流侧交给有资质的安装人员。',
         ],
       },
@@ -1487,6 +1499,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '含义': '严重故障', 'Hoymiles HMS-2WB': '红灯常亮：硬件故障', 'APsystems EZ1': '红灯常亮：接地故障' },
           { '含义': '一路输入异常', 'Hoymiles HMS-2WB': '绿灯闪烁，间隔 2 秒', 'APsystems EZ1': '说明书未列出' },
           { '含义': '指示灯不亮', 'Hoymiles HMS-2WB': '检查直流侧连接', 'APsystems EZ1': '说明书未列出' },
+          { '含义': '控制单元或固件故障', 'Hoymiles HMS-2WB': '红灯间隔0.5秒或红绿交替', 'APsystems EZ1': '说明书未列出' },
         ],
         callouts: [
           { type: 'tip', text: '绿灯闪烁表示逆变器自身显示正在发电。如果 App 或电表仍无显示，请检查 App 连接、功率限制设置，以及家中当下的用电量。' },
@@ -1496,6 +1509,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'outlet-check',
         title: '检查插座本身',
         content: [
+          '如果插座或插头发热、变色、潮湿或有焦糊味，请勿使用并联系电工。合闸或测试插座前，先拔下逆变器。',
           '**确认微型逆变器所连接的插座实际正常工作，且断路器未跳闸 — 从面板的角度看，失效的插座与逆变器故障完全相同。** 如果不确定，用另一个设备测试插座，而不要直接断定是光伏硬件的问题。',
           '查看配电箱时不要打开任何盖板。如果断路器或剩余电流保护器（RCD）跳闸，只有在没有发热、进水、损坏或焦糊味的情况下，才可以合闸一次。如果再次跳闸，就保持断开，让逆变器保持拔下状态，并联系电工。',
           '请把逆变器直接插在合适的墙壁插座上，不要插在插线板上。德国消费者咨询机构 Verbraucherzentrale 认为插电式光伏使用插线板很危险，且标准不允许。',
@@ -1509,14 +1523,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '如果只有 App 是空白的，请确认逆变器或网关仍连接着您的 Wi-Fi，尤其是在更换路由器或修改密码之后，然后重启 App，按说明书重新连接设备。',
         ],
         callouts: [
-          { type: 'tip', text: '如果你能亲眼看到面板的指示灯显示正常运行，而应用却显示错误或零输出，那么问题很可能出在监控端，而不是实际的发电系统。' },
+          { type: 'tip', text: '如果你能亲眼看到逆变器的指示灯显示正常运行，而应用却显示错误或零输出，那么问题很可能出在监控端，而不是实际的发电系统。' },
         ],
       },
       gridLimits: {
         id: 'grid-and-limits',
         title: '电网停电与功率限制属于正常关断',
         content: [
-          '**停电期间，或电网电压、频率超出允许范围时微型逆变器停机，是按设计工作：这是安全功能，不是故障。** 并网逆变器必须在电网断电后数秒内关闭，以免向电力工人认为已无电的线路送电。电网恢复后，它们会等待一段时间再重新并网。等待时间取决于型号和所在国家的电网规定；例如按美国标准 IEEE 1547，重新并网延时默认为 300 秒。因此，停电或复位之后立刻没有发电，还不必担心。',
+          '**停电期间，或电网电压、频率超出允许范围时微型逆变器停机，是按设计工作：这是安全功能，不是故障。** 并网逆变器必须在电网断电后数秒内关闭，以免向电力工人认为已无电的线路送电。电网恢复后，它们会等待一段时间再重新并网。等待时间取决于型号和所在国家的电网规定；例如按美国标准 IEEE 1547，重新并网延时默认为 300 秒。这是美国数值，其他国家适用不同的电网规定，请以说明书为准。因此，停电或复位之后立刻没有发电，还不必担心。',
           '输出也可能被有意压低。如果你的系统使用了零馈网或功率限制（通过智能电表、计量插座或应用设置），逆变器会把自身输出调节到大致等于家中当时的用电量，因此晴天输出偏低，可能只是家中用电需求较低。在认定设备出了问题之前，请先在应用和厂商手册中查看这项设置。',
         ],
         callouts: [
@@ -1536,7 +1550,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '常见问题',
         faqs: [
           { q: '我的阳台光伏面板突然停止发电了 — 最可能的原因是什么？', a: '面板与微型逆变器之间连接松动或损坏，或者日照、遮挡发生变化，是两种常见原因。在怀疑硬件缺陷之前请先检查。' },
-          { q: '插座失效是阳台光伏问题的常见原因吗？', a: '是的 — 从面板的角度看，插座失效或断路器跳闸与逆变器故障完全相同。务必用另一个设备直接测试插座。' },
+          { q: '插座失效是阳台光伏问题的常见原因吗？', a: '是的 — 从面板的角度看，插座失效或断路器跳闸与逆变器故障完全相同。如果插座或插头发热、变色、潮湿或有焦糊味，请勿使用并联系电工。否则请先拔下逆变器，再用其他设备测试插座。' },
           { q: '我的应用显示发电为零，但面板看起来没问题 — 出了什么问题？', a: '这很可能是监控端的问题，而不是真正的发电问题 — 云依赖型应用在厂商云服务中断期间可能显示错误数据，即使硬件本身运行正常。' },
           { q: '天气会显著影响我的阳台光伏输出吗？', a: '会 — 云量、季节和时间段都会显著影响输出，恶劣天气下输出偏低属于正常现象，而不是故障。' },
           { q: '我应该自己打开微型逆变器检查问题吗？', a: '不应该 — 应将其视为密封、不可自行维修的单元。自行打开或改装存在安全风险，也很可能使保修失效。' },
@@ -1544,7 +1558,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: '本地监控对故障排查有帮助吗？', a: '可能有帮助。如果 Home Assistant 在本地与逆变器通信，即使厂商云服务中断也可能仍可使用，有助于区分监控问题和真正的发电问题。' },
           { q: '什么时候应该联系厂商，而不是继续自行排查？', a: '在你检查了连接、排除了遮挡/天气因素、确认了逆变器状态、验证了插座正常工作之后 — 如果此时系统仍不发电，请联系客服，而不要尝试自行维修。' },
           { q: '为什么停电时我的阳台光伏停止工作了？', a: '并网微型逆变器按设计会在电网故障时数秒内关断，因此不会向电力检修人员可能认为已断电的线路送电。这是一项安全功能，而不是故障 — 电网恢复且逆变器的重新并网延迟结束后，系统会自动重新启动。' },
-          { q: '断电后微型逆变器需要多久才能重新启动？', a: '取决于型号和所在国家的电网规定；按美国标准 IEEE 1547，重新并网延时默认为 300 秒。请查阅厂商说明书。如果远超标明时间仍无发电，请按上面的步骤检查连接、插座和状态。' },
+          { q: '断电后微型逆变器需要多久才能重新启动？', a: '取决于型号和所在国家的电网规定；按美国标准 IEEE 1547，重新并网延时默认为 300 秒。这是美国数值，其他国家适用不同的电网规定，请以说明书为准。如果远超标明时间仍无发电，请按上面的步骤检查连接、插座和状态。' },
           { q: '为什么我的输出远低于面板的额定功率？', a: '面板在理想测试条件之外很少能达到额定功率：角度、温度、云层和雾霾都会降低输出，许多系统还会受逆变器上限限制，或在零馈网开启时被限制在家中用电需求的水平。晴天输出偏低但不为零，通常属于正常现象；输出为零才更可能是故障。' },
           { q: '逆变器绿灯在闪，但没有显示发电，怎么办？', a: '在 Hoymiles HMS-2WB 和 APsystems EZ1 上，绿灯闪烁表示逆变器正在发电。请检查 App 和 Wi-Fi 连接、零馈网或功率限制设置，以及家中当前用电量。其他型号的指示灯含义可能不同。' },
           { q: '微型逆变器亮红灯是什么意思？', a: '取决于型号。按 Hoymiles HMS-2WB 说明书，间隔 1 秒的红灯闪烁表示交流电网故障，红灯常亮表示硬件故障。按 APsystems EZ1 说明书，红灯慢闪表示保护状态或未接电网，红灯常亮表示接地故障。' },
@@ -1598,10 +1612,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       inLanguage: 'zh',
       step: [
         { '@type': 'HowToStep', name: '先确保安全', text: '拔下逆变器插头，只在稳妥的位置操作，户内线路交给电工处理。' },
-        { '@type': 'HowToStep', name: '检查面板与逆变器的连接', text: '在逆变器插头拔下的状态下，确认线缆插接到位且无损坏，切勿带载拔开直流接头。' },
+        { '@type': 'HowToStep', name: '检查面板与逆变器的连接', text: '逆变器插头拔下至少五分钟后，只目视检查线缆和接头。不要拔开直流接头。' },
         { '@type': 'HowToStep', name: '排除光照与遮挡因素', text: '检查时间段、季节、天气以及任何新出现的遮挡源。' },
         { '@type': 'HowToStep', name: '检查逆变器状态', text: '查看状态指示灯或应用/仪表盘中的错误代码。' },
-        { '@type': 'HowToStep', name: '检查插座', text: '测试插座是否正常工作，断路器是否跳闸。' },
+        { '@type': 'HowToStep', name: '检查插座', text: '在没有发热、变色、潮湿或焦糊味的情况下，先拔下逆变器，再测试插座是否正常工作、断路器是否跳闸。' },
         { '@type': 'HowToStep', name: '留意电网关断与功率限制', text: '停电或电网波动后，请等待逆变器的重启延迟结束，并检查是否开启了零馈网或功率限制设置。' },
         { '@type': 'HowToStep', name: '问题未解决时联系客服', text: '切勿自行打开微型逆变器 — 请联系厂商。' },
       ],
@@ -1621,13 +1635,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: 'Propriétaires de solaire de balcon dépannant un système qui a cessé de produire de l\'électricité',
     primaryTerm: 'le solaire de balcon ne produit pas d\'électricité',
     targetKeywords: ['le solaire de balcon ne produit pas d\'électricité', 'le solaire de balcon ne fonctionne pas', 'dépannage solaire de balcon', 'panneau solaire sans production solution'],
-    leadAnswerBlock: '**Si votre solaire de balcon ne produit plus, vérifiez les câbles, l\'ensoleillement et l\'ombre, l\'état de l\'onduleur, la prise et le disjoncteur, les coupures réseau ou limites de puissance, puis l\'application. Avant de toucher un connecteur, débranchez l\'onduleur.**',
+    leadAnswerBlock: '**Si votre solaire de balcon ne produit plus, vérifiez les câbles, l\'ensoleillement et l\'ombre, l\'état de l\'onduleur, la prise et le disjoncteur, les coupures réseau ou limites de puissance, puis l\'application. Débranchez l\'onduleur, regardez seulement les connecteurs et ne les séparez pas.**',
     quickAnswerTop: {
       fr: {
         question: 'Pourquoi mon système solaire de balcon ne produit-il pas d\'électricité ?',
         answer: 'Vérifiez dans l\'ordre. D\'abord, débranchez l\'onduleur et cherchez une connexion desserrée ou abîmée entre le panneau et l\'onduleur. Ensuite, voyez si l\'ombre, la météo ou l\'heure expliquent la production faible ou nulle. Puis lisez le voyant ou l\'application de l\'onduleur. Enfin, vérifiez que la prise fonctionne et que le disjoncteur n\'a pas sauté. Écartez ces causes simples avant de conclure à un appareil défectueux.',
         bullets: [
-          'Vérifiez d\'abord la connexion entre le panneau et l\'onduleur — un câblage desserré ou endommagé est une cause courante et facile à corriger',
+          'Vérifiez d\'abord la connexion entre le panneau et l\'onduleur — un câblage desserré ou endommagé est une cause courante',
           'Confirmez que le panneau reçoit réellement un ensoleillement adéquat — l\'ombrage, la météo et la saison affectent tous significativement la production',
           'Vérifiez le voyant d\'état ou l\'application/tableau de bord de votre onduleur pour un code d\'erreur avant de supposer une panne matérielle',
           'Confirmez que la prise fonctionne et n\'a pas fait sauter un disjoncteur — un problème de prise a l\'air identique à une panne du système du point de vue du panneau',
@@ -1657,13 +1671,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           'Passez en revue les causes simples dans l\'ordre : connexions, soleil et ombre, état de l\'onduleur, prise et disjoncteur. Écartez-les avant de conclure à un appareil défectueux.',
-          'Un câblage desserré ou endommagé entre le panneau et l\'onduleur est une cause courante et facile à corriger d\'une production nulle.',
+          'Un câblage desserré ou endommagé entre le panneau et l\'onduleur est une cause courante d\'une production nulle.',
           'L\'ombrage, la météo, la saison et le moment de la journée affectent tous significativement la production et sont fréquemment confondus avec une panne.',
           'Un problème de prise (disjoncteur déclenché, prise morte) a l\'air identique à une panne du système du point de vue du panneau — vérifiez toujours ce point spécifiquement.',
           'Un bug de surveillance ou côté application peut faire qu\'un système réellement fonctionnel semble produire zéro électricité — ne supposez pas que le matériel est en cause sur la seule base de l\'application.',
           'Les onduleurs sont conçus pour s\'arrêter en quelques secondes en cas de panne du réseau et pour attendre avant de redémarrer, et un réglage d\'injection zéro ou de limitation de puissance peut volontairement brider la production — ce n\'est dans aucun cas une panne.',
           'Si vous avez passé en revue toutes les causes courantes et que le système ne produit toujours pas d\'électricité, contactez le support du fabricant avant de tenter une réparation vous-même.',
-          'Débranchez l\'onduleur avant de toucher un connecteur, ne séparez jamais les connecteurs CC en charge, ne prenez aucun risque sur un balcon ou un toit et appelez un électricien pour tout ce qui touche à l\'installation de la maison.',
+          'Débranchez l\'onduleur, attendez au moins cinq minutes et contentez-vous de regarder les connecteurs : ne séparez jamais vous-même les connecteurs CC, ne prenez aucun risque sur un balcon ou un toit et appelez un électricien pour tout ce qui touche à l\'installation de la maison.',
         ],
       },
       safetyFirst: {
@@ -1674,7 +1688,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Côté secteur : débranchez d\'abord l\'onduleur. N\'ouvrez ni l\'onduleur, ni la prise, ni le tableau électrique.',
-          'Côté CC : ne séparez jamais les connecteurs du panneau quand le courant passe. Les manuels APsystems et Hoymiles demandent de couper le courant alternatif avant de toucher aux connecteurs CC.',
+          'Côté CC : regarder, ne pas tirer. Le panneau reste sous tension tant qu\'il reçoit de la lumière, même fiche secteur débranchée. Le manuel Hoymiles demande de ne jamais débrancher un connecteur CC quand les panneaux sont au soleil ; laissez cette opération à un installateur qualifié.',
           'Tension résiduelle : Hoymiles avertit que son micro-onduleur peut garder une tension dangereuse après débranchement et demande au personnel de maintenance d\'attendre au moins cinq minutes.',
           'Balcon et toit : ne vous penchez pas par-dessus la rambarde, ne montez ni sur une chaise ni sur un toit pour atteindre le panneau ou l\'onduleur. Si vous n\'y accédez pas depuis une position sûre, faites appel à un professionnel.',
           'Météo : ne manipulez pas de prises ou de câbles mouillés, ni pendant un orage.',
@@ -1685,7 +1699,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Vérifiez d\'abord la connexion',
         content: [
           '**Vérifiez que le câblage entre le panneau et le micro-onduleur est bien enfoncé et intact ; un connecteur desserré fait partie des premières causes à écarter quand l\'installation ne produit rien.** Un connecteur peut être mal verrouillé à la pose ou être abîmé par les intempéries ou une traction sur le câble.',
-          '**Avant de débrancher, de ré-enclencher ou d\'inspecter un connecteur du panneau, débranchez d\'abord le micro-onduleur de la prise secteur — ne séparez jamais les connecteurs DC tant que le panneau est exposé au soleil et que le système est sous tension.** Séparer des connecteurs DC en charge peut provoquer un arc électrique qui endommage la fiche et peut vous blesser. Suivez le manuel du fabricant, et arrêtez-vous et contactez le support si un connecteur est fondu, décoloré ou humide.',
+          '**Débranchez la fiche secteur, attendez au moins cinq minutes et contentez-vous de regarder les connecteurs CC. Ne les séparez pas : le panneau reste sous tension tant qu\'il reçoit de la lumière.** Si l\'un est desserré, fondu, décoloré ou humide, appelez un installateur qualifié ou le fabricant.',
           'Hoymiles réserve ce type de maintenance au personnel autorisé. Si votre manuel dit la même chose, ou en cas de doute, confiez le côté CC à un installateur qualifié.',
         ],
       },
@@ -1716,6 +1730,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Signification': 'Défaut grave', 'Hoymiles HMS-2WB': 'Rouge fixe : défaut matériel', 'APsystems EZ1': 'Rouge fixe : défaut de terre' },
           { 'Signification': 'Une entrée anormale', 'Hoymiles HMS-2WB': 'Vert, intervalle 2 s', 'APsystems EZ1': 'Absent du manuel' },
           { 'Signification': 'Voyant éteint', 'Hoymiles HMS-2WB': 'Vérifier la liaison CC', 'APsystems EZ1': 'Absent du manuel' },
+          { 'Signification': 'Commande ou firmware', 'Hoymiles HMS-2WB': 'Rouge 0,5 s ou rouge/vert en alternance', 'APsystems EZ1': 'Absent du manuel' },
         ],
         callouts: [
           { type: 'tip', text: 'Un voyant vert clignotant signifie que l\'onduleur indique lui-même qu\'il produit. Si l\'application ou le compteur n\'affiche toujours rien, vérifiez la connexion de l\'application, la limitation de puissance et la consommation actuelle de votre logement.' },
@@ -1725,6 +1740,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'outlet-check',
         title: 'Vérifiez la prise elle-même',
         content: [
+          'Si la prise ou la fiche est chaude, décolorée, mouillée ou sent le brûlé, ne l\'utilisez pas et appelez un électricien. Débranchez l\'onduleur avant de réarmer le disjoncteur ou de tester la prise.',
           '**Confirmez que la prise dans laquelle votre micro-onduleur est branché fonctionne réellement et n\'a pas fait sauter un disjoncteur — du point de vue du panneau, une prise morte a l\'air identique à une panne de l\'onduleur.** Testez la prise avec un autre appareil si vous avez un doute, plutôt que de supposer que le matériel solaire est en cause.',
           'Regardez le tableau électrique sans ouvrir de capot. Si un disjoncteur ou un interrupteur différentiel a sauté, vous pouvez le réarmer une fois, mais seulement si rien n\'est chaud, mouillé, abîmé ou ne sent le brûlé. S\'il saute à nouveau, laissez-le coupé, gardez l\'onduleur débranché et appelez un électricien.',
           'Branchez l\'onduleur directement sur une prise murale adaptée, pas sur une multiprise. L\'association allemande de consommateurs Verbraucherzentrale juge les multiprises dangereuses avec le solaire enfichable et indique que la norme ne les autorise pas.',
@@ -1738,14 +1754,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Si seule l\'application reste vide, vérifiez que l\'onduleur ou la passerelle est toujours sur votre Wi-Fi, surtout après un changement de box ou de mot de passe, puis relancez l\'application et reconnectez l\'appareil comme l\'indique le manuel.',
         ],
         callouts: [
-          { type: 'tip', text: 'Si vous pouvez observer physiquement le voyant indicateur de votre panneau montrant un fonctionnement normal alors que l\'application affiche une erreur ou une production nulle, le problème est très probablement du côté de la surveillance, et non du système de production réel.' },
+          { type: 'tip', text: 'Si vous pouvez observer physiquement le voyant indicateur de votre onduleur montrant un fonctionnement normal alors que l\'application affiche une erreur ou une production nulle, le problème est très probablement du côté de la surveillance, et non du système de production réel.' },
         ],
       },
       gridLimits: {
         id: 'grid-and-limits',
         title: 'Les coupures du réseau et la limitation de puissance sont des arrêts normaux',
         content: [
-          '**Un micro-onduleur qui s\'arrête lors d\'une coupure de courant, ou quand la tension ou la fréquence du réseau sort de la plage autorisée, fonctionne comme prévu : c\'est une fonction de sécurité, pas une panne.** Les onduleurs raccordés au réseau doivent s\'arrêter en quelques secondes quand le réseau tombe, pour ne pas injecter de courant dans une ligne que les agents croient hors tension. Au retour du réseau, ils attendent avant de se reconnecter. Ce délai dépend du modèle et des règles de réseau de votre pays ; selon la norme américaine IEEE 1547, par exemple, il est par défaut de 300 secondes. Une production nulle juste après une coupure ou un redémarrage n\'est donc pas encore inquiétante.',
+          '**Un micro-onduleur qui s\'arrête lors d\'une coupure de courant, ou quand la tension ou la fréquence du réseau sort de la plage autorisée, fonctionne comme prévu : c\'est une fonction de sécurité, pas une panne.** Les onduleurs raccordés au réseau doivent s\'arrêter en quelques secondes quand le réseau tombe, pour ne pas injecter de courant dans une ligne que les agents croient hors tension. Au retour du réseau, ils attendent avant de se reconnecter. Ce délai dépend du modèle et des règles de réseau de votre pays ; selon la norme américaine IEEE 1547, par exemple, il est par défaut de 300 secondes. C\'est une valeur américaine ; ailleurs d\'autres règles s\'appliquent, fiez-vous à votre manuel. Une production nulle juste après une coupure ou un redémarrage n\'est donc pas encore inquiétante.',
           'La production peut aussi être bridée volontairement. Si votre système utilise l\'injection zéro ou la limitation de puissance (via un compteur intelligent, une prise de mesure ou un réglage dans l\'application), l\'onduleur s\'ajuste à peu près à ce que le foyer consomme à cet instant ; une production faible par temps ensoleillé peut donc simplement traduire une faible consommation du foyer. Vérifiez ce réglage dans l\'application et dans le manuel du fabricant avant de supposer qu\'un élément est défectueux.',
         ],
         callouts: [
@@ -1765,7 +1781,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Questions fréquentes',
         faqs: [
           { q: 'Mon panneau solaire de balcon a soudainement cessé de produire de l\'électricité — quelle est la cause la plus probable ?', a: 'Une connexion desserrée ou abîmée entre le panneau et le micro-onduleur, ou un changement d\'ensoleillement ou d\'ombre, sont deux causes fréquentes. Vérifiez-les avant de supposer un défaut matériel.' },
-          { q: 'Une prise morte est-elle une cause courante de problèmes solaires de balcon ?', a: 'Oui — du point de vue du panneau, une prise morte ou un disjoncteur déclenché a l\'air identique à une panne de l\'onduleur. Testez toujours la prise directement avec un autre appareil.' },
+          { q: 'Une prise morte est-elle une cause courante de problèmes solaires de balcon ?', a: 'Oui — du point de vue du panneau, une prise morte ou un disjoncteur déclenché a l\'air identique à une panne de l\'onduleur. Si la prise ou la fiche est chaude, décolorée, mouillée ou sent le brûlé, ne l\'utilisez pas et appelez un électricien. Sinon, débranchez l\'onduleur puis testez la prise avec un autre appareil.' },
           { q: 'Mon application affiche une production nulle mais le panneau semble en bon état — qu\'est-ce qui ne va pas ?', a: 'C\'est probablement un problème côté surveillance, pas un véritable problème de production — les applications dépendantes du cloud peuvent afficher des données incorrectes pendant une panne du fabricant, même si le matériel fonctionne normalement.' },
           { q: 'La météo peut-elle affecter significativement la production de mon solaire de balcon ?', a: 'Oui — la couverture nuageuse, la saison et le moment de la journée affectent tous sensiblement la production, et une production faible par mauvais temps est normale, pas une panne.' },
           { q: 'Devrais-je ouvrir mon micro-onduleur pour vérifier un problème moi-même ?', a: 'Non — traitez-le comme une unité scellée et non réparable. L\'ouvrir ou le modifier vous-même est un risque pour la sécurité et annulera probablement votre garantie.' },
@@ -1773,7 +1789,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'La surveillance locale aide-t-elle au dépannage ?', a: 'C\'est possible. Si Home Assistant communique localement avec votre onduleur, il peut rester disponible pendant une panne du cloud du fabricant et vous aider à distinguer un problème de suivi d\'un vrai problème de production.' },
           { q: 'Quand devrais-je contacter le fabricant plutôt que de continuer à dépanner moi-même ?', a: 'Après avoir vérifié la connexion, écarté l\'ombrage/la météo, confirmé l\'état de l\'onduleur et vérifié que la prise fonctionne — si le système ne produit toujours pas d\'électricité à ce stade, contactez le support plutôt que de tenter une réparation vous-même.' },
           { q: 'Pourquoi mon solaire de balcon s\'est-il arrêté pendant une coupure de courant ?', a: 'Les micro-onduleurs raccordés au réseau sont conçus pour s\'arrêter en quelques secondes en cas de panne du réseau, afin de ne pas injecter d\'électricité dans une ligne que les techniciens peuvent croire hors tension. Il s\'agit d\'une fonction de sécurité, pas d\'une panne — le système redémarre de lui-même une fois le réseau rétabli et le délai de reconnexion de l\'onduleur écoulé.' },
-          { q: 'Combien de temps un micro-onduleur met-il à redémarrer après une coupure de courant ?', a: 'Cela dépend du modèle et des règles de réseau de votre pays ; selon la norme américaine IEEE 1547, le délai de reconnexion par défaut est de 300 secondes. Consultez le manuel du fabricant. Si la production reste nulle bien au-delà du délai indiqué, reprenez les vérifications de connexion, de prise et d\'état.' },
+          { q: 'Combien de temps un micro-onduleur met-il à redémarrer après une coupure de courant ?', a: 'Cela dépend du modèle et des règles de réseau de votre pays ; selon la norme américaine IEEE 1547, le délai de reconnexion par défaut est de 300 secondes. C\'est une valeur américaine ; ailleurs d\'autres règles s\'appliquent, fiez-vous à votre manuel. Si la production reste nulle bien au-delà du délai indiqué, reprenez les vérifications de connexion, de prise et d\'état.' },
           { q: 'Pourquoi ma production est-elle nettement inférieure à la puissance nominale du panneau ?', a: 'Les panneaux fournissent rarement leur puissance nominale en dehors des conditions d\'essai idéales : l\'inclinaison, la température, les nuages et la brume réduisent tous la production, et de nombreux systèmes plafonnent aussi la production à la limite de l\'onduleur ou à la consommation du foyer lorsque l\'injection zéro est active. Une production faible mais non nulle par temps clair est généralement normale ; c\'est une production nulle qui indique une panne.' },
           { q: 'Le voyant de l\'onduleur clignote en vert mais aucune production ne s\'affiche. Que faire ?', a: 'Sur le Hoymiles HMS-2WB et l\'APsystems EZ1, un voyant vert clignotant signifie que l\'onduleur produit. Vérifiez l\'application et le Wi-Fi, un éventuel réglage d\'injection zéro ou de limitation de puissance et la consommation actuelle du logement. D\'autres modèles peuvent utiliser le voyant autrement.' },
           { q: 'Que signifie un voyant rouge sur un micro-onduleur ?', a: 'Cela dépend du modèle. D\'après le manuel du Hoymiles HMS-2WB, un rouge clignotant à 1 seconde d\'intervalle signale un défaut du réseau CA et un rouge fixe une panne matérielle. D\'après celui de l\'APsystems EZ1, un rouge clignotant lent signale le mode protection ou l\'absence de réseau et un rouge fixe un défaut de terre.' },
@@ -1827,10 +1843,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       inLanguage: 'fr',
       step: [
         { '@type': 'HowToStep', name: 'D\'abord, sécuriser', text: 'Débranchez l\'onduleur, travaillez uniquement depuis une position sûre et laissez l\'installation de la maison à un électricien.' },
-        { '@type': 'HowToStep', name: 'Vérifiez la connexion entre le panneau et l\'onduleur', text: 'Onduleur débranché, vérifiez que le câblage est bien enfoncé et intact, sans séparer les connecteurs CC en charge.' },
+        { '@type': 'HowToStep', name: 'Vérifiez la connexion entre le panneau et l\'onduleur', text: 'Onduleur débranché depuis au moins cinq minutes, contentez-vous de regarder le câblage et les connecteurs. Ne séparez pas les connecteurs CC.' },
         { '@type': 'HowToStep', name: 'Écartez l\'ensoleillement et l\'ombrage', text: 'Vérifiez le moment de la journée, la saison, la météo et toute nouvelle source d\'ombrage.' },
         { '@type': 'HowToStep', name: 'Vérifiez l\'état de l\'onduleur', text: 'Recherchez un voyant d\'état ou un code d\'erreur dans l\'application/tableau de bord.' },
-        { '@type': 'HowToStep', name: 'Vérifiez la prise', text: 'Testez si la prise fonctionne et n\'a pas fait sauter un disjoncteur.' },
+        { '@type': 'HowToStep', name: 'Vérifiez la prise', text: 'Si rien n\'est chaud, décoloré, mouillé ou ne sent le brûlé, débranchez l\'onduleur et testez si la prise fonctionne et n\'a pas fait sauter un disjoncteur.' },
         { '@type': 'HowToStep', name: 'Tenir compte des arrêts du réseau et des limites de puissance', text: 'Après une coupure ou une fluctuation du réseau, attendez le délai de redémarrage de l\'onduleur et vérifiez s\'il existe un réglage d\'injection zéro ou de limitation de puissance.' },
         { '@type': 'HowToStep', name: 'Contactez le support si le problème persiste', text: 'N\'ouvrez jamais le micro-onduleur vous-même — contactez le fabricant.' },
       ],
@@ -1850,13 +1866,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: '발전이 멈춘 시스템을 문제 해결 중인 베란다 태양광 소유자',
     primaryTerm: '베란다 태양광 발전 안됨',
     targetKeywords: ['베란다 태양광 발전 안됨', '베란다 태양광 작동 안함', '베란다 태양광 문제 해결', '태양광 패널 출력 없음 해결법'],
-    leadAnswerBlock: '**베란다 태양광이 발전을 멈추면 케이블 연결, 햇빛과 그늘, 인버터 상태, 콘센트와 차단기, 계통 정지나 출력 제한, 앱을 차례로 확인하십시오. 커넥터를 만지기 전에 반드시 인버터 플러그를 콘센트에서 뽑으십시오.**',
+    leadAnswerBlock: '**베란다 태양광이 발전을 멈추면 케이블 연결, 햇빛과 그늘, 인버터 상태, 콘센트와 차단기, 계통 정지나 출력 제한, 앱을 차례로 확인하십시오. 인버터 플러그를 뽑고 커넥터는 눈으로만 확인하며 분리하지 마십시오.**',
     quickAnswerTop: {
       ko: {
         question: '왜 제 베란다 태양광 시스템이 발전하지 않나요?',
         answer: '다음 순서로 확인하십시오. 첫째, 인버터 플러그를 뽑은 뒤 패널과 인버터 사이에 헐겁거나 손상된 연결이 없는지 살핍니다. 둘째, 그늘, 날씨, 시간대가 낮거나 없는 발전량을 설명하는지 확인합니다. 셋째, 인버터의 상태 표시등이나 앱을 확인합니다. 넷째, 콘센트가 작동하고 차단기가 내려가지 않았는지 확인합니다. 장치 고장으로 판단하기 전에 이러한 간단한 원인부터 배제하십시오.',
         bullets: [
-          '패널-인버터 연결을 먼저 확인하세요 — 느슨하거나 손상된 배선은 흔하고 쉽게 고칠 수 있는 원인입니다',
+          '패널-인버터 연결을 먼저 확인하세요 — 느슨하거나 손상된 배선은 흔한 원인입니다',
           '패널이 실제로 충분한 햇빛을 받고 있는지 확인하세요 — 그늘, 날씨, 계절 모두 출력에 상당한 영향을 미칩니다',
           '하드웨어 고장으로 단정하기 전에 인버터의 상태 표시등이나 앱/대시보드에서 오류 코드를 확인하세요',
           '콘센트가 작동하는지, 차단기가 내려가지 않았는지 확인하세요 — 패널 입장에서는 콘센트 문제가 시스템 고장과 완전히 동일하게 보입니다',
@@ -1886,13 +1902,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           '간단한 원인을 순서대로 확인하십시오: 연결, 햇빛과 그늘, 인버터 상태, 콘센트와 차단기. 장치 고장으로 판단하기 전에 이를 먼저 배제하십시오.',
-          '패널과 인버터 사이의 느슨하거나 손상된 배선은 발전량 0의 흔하고 쉽게 고칠 수 있는 원인입니다.',
+          '패널과 인버터 사이의 느슨하거나 손상된 배선은 발전량 0의 흔한 원인입니다.',
           '그늘, 날씨, 계절, 시간대는 모두 출력에 상당한 영향을 미치며 흔히 고장으로 오해받습니다.',
           '콘센트 문제(차단기 내려감, 콘센트 고장)는 패널 입장에서 시스템 고장과 완전히 동일하게 보이므로 항상 별도로 확인하세요.',
           '모니터링이나 앱 측 오류로 인해 실제로 정상 작동하는 시스템이 발전량 0으로 보일 수 있습니다 — 앱만 보고 하드웨어 결함이라고 단정하지 마세요.',
           '인버터는 계통에 문제가 생기면 몇 초 안에 정지하고 재가동 전에 일정 시간 대기하도록 설계되어 있으며, 제로 피드인이나 출력 제한 설정으로 출력이 의도적으로 낮아질 수도 있습니다 — 둘 다 고장이 아닙니다.',
           '흔한 원인을 모두 확인했는데도 시스템이 여전히 발전하지 않는다면, 직접 수리를 시도하기 전에 제조사 고객 지원팀에 문의하세요.',
-          '커넥터를 만지기 전에 인버터 플러그를 뽑고, 전류가 흐르는 DC 커넥터는 절대 분리하지 마십시오. 베란다나 지붕에서 무리하지 말고, 실내 배선과 관련된 일은 전기 기술자에게 맡기십시오.',
+          '인버터 플러그를 뽑고 5분 이상 기다린 뒤 커넥터는 눈으로만 확인하십시오. DC 커넥터를 직접 분리하지 말고, 베란다나 지붕에서 무리하지 말며, 실내 배선과 관련된 일은 전기 기술자에게 맡기십시오.',
         ],
       },
       safetyFirst: {
@@ -1903,7 +1919,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'AC 쪽: 먼저 인버터 플러그를 콘센트에서 뽑으십시오. 인버터, 콘센트, 분전반은 열지 마십시오.',
-          'DC 쪽: 전류가 흐르는 동안에는 패널 커넥터를 절대 분리하지 마십시오. APsystems와 Hoymiles 설명서는 DC 커넥터를 만지기 전에 AC 전원을 차단하도록 안내합니다.',
+          'DC 쪽: 보기만 하고 당기지 마십시오. AC 플러그를 뽑아도 빛이 닿는 동안 패널에는 전압이 있습니다. Hoymiles 설명서는 패널이 햇빛을 받는 상태에서는 DC 커넥터를 절대 분리하지 말라고 안내합니다. 분리는 자격을 갖춘 설치업체에 맡기십시오.',
           '잔류 전압: Hoymiles는 분리한 뒤에도 마이크로인버터에 위험한 전압이 남을 수 있다고 경고하며, 유지보수 작업자에게 최소 5분을 기다리도록 안내합니다.',
           '베란다와 지붕: 패널이나 인버터에 손을 뻗기 위해 난간 너머로 몸을 내밀거나 의자나 지붕에 올라가지 마십시오. 안전한 위치에서 닿지 않으면 전문가에게 맡기십시오.',
           '날씨: 플러그나 케이블이 젖었거나 뇌우가 치는 동안에는 만지지 마십시오.',
@@ -1914,7 +1930,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '먼저 연결을 확인하세요',
         content: [
           '**패널과 마이크로인버터 사이의 배선이 완전히 결합되어 있고 손상되지 않았는지 확인하십시오. 시스템이 전혀 발전하지 않을 때 헐거운 커넥터는 가장 먼저 배제해야 할 항목 중 하나입니다.** 커넥터는 설치할 때 완전히 잠기지 않았거나, 비바람이나 케이블이 당겨지면서 손상될 수 있습니다.',
-          '**패널 커넥터를 분리하거나 다시 끼우거나 점검하기 전에, 먼저 마이크로인버터를 AC 콘센트에서 뽑으세요 — 패널에 햇빛이 비치고 시스템이 작동 중일 때는 DC 커넥터를 절대 분리하지 마세요.** 부하가 걸린 상태에서 DC 커넥터를 분리하면 아크가 발생해 플러그가 손상되고 부상을 입을 수 있습니다. 제조사 설명서를 따르시고, 커넥터가 녹았거나 변색되었거나 젖어 있다면 작업을 멈추고 고객 지원팀에 문의하세요.',
+          '**AC 플러그를 뽑고 5분 이상 기다린 뒤 DC 커넥터는 눈으로만 확인하십시오. 빛이 닿는 동안 패널에는 전압이 있으므로 분리하지 마십시오.** 헐겁거나 녹았거나 변색되었거나 젖어 있으면 자격을 갖춘 설치업체나 제조사에 연락하십시오.',
           'Hoymiles는 이런 유지보수 작업을 공인된 인력에게만 허용합니다. 사용 중인 설명서도 같거나 판단이 어렵다면 DC 쪽은 자격을 갖춘 설치업체에 맡기십시오.',
         ],
       },
@@ -1945,6 +1961,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '의미': '심각한 이상', 'Hoymiles HMS-2WB': '적색 점등: 하드웨어 고장', 'APsystems EZ1': '적색 점등: 지락' },
           { '의미': '한쪽 입력 이상', 'Hoymiles HMS-2WB': '녹색 점멸, 2초 간격', 'APsystems EZ1': '설명서에 없음' },
           { '의미': '표시등 꺼짐', 'Hoymiles HMS-2WB': 'DC 연결 확인', 'APsystems EZ1': '설명서에 없음' },
+          { '의미': '제어부 또는 펌웨어 이상', 'Hoymiles HMS-2WB': '적색 0.5초 간격 또는 적색/녹색 교대', 'APsystems EZ1': '설명서에 없음' },
         ],
         callouts: [
           { type: 'tip', text: '녹색 점멸은 인버터 스스로 발전 중이라고 알리는 상태입니다. 그래도 앱이나 계량기에 아무것도 표시되지 않으면 앱 연결, 출력 제한 설정, 현재 가정의 전력 사용량을 확인하십시오.' },
@@ -1954,6 +1971,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'outlet-check',
         title: '콘센트 자체를 확인하세요',
         content: [
+          '콘센트나 플러그가 뜨겁거나 변색되었거나 젖었거나 탄 냄새가 나면 사용하지 말고 전기 기술자를 부르십시오. 차단기를 올리거나 콘센트를 시험하기 전에 인버터를 뽑으십시오.',
           '**마이크로인버터가 연결된 콘센트가 실제로 작동하는지, 차단기가 내려가지 않았는지 확인하세요 — 패널 입장에서는 고장 난 콘센트가 인버터 고장과 완전히 동일하게 보입니다.** 확신이 서지 않는다면 태양광 하드웨어가 문제라고 단정하지 말고 다른 기기로 콘센트를 테스트해 보세요.',
           '덮개를 열지 말고 분전반을 확인하십시오. 차단기나 누전차단기(RCD)가 내려갔다면, 뜨겁거나 젖었거나 손상되었거나 탄 냄새가 나는 곳이 없을 때에 한해 한 번만 다시 올릴 수 있습니다. 또 내려가면 내린 상태로 두고 인버터 플러그를 뽑은 채 전기 기술자에게 연락하십시오.',
           '인버터는 멀티탭이 아니라 적합한 벽면 콘센트에 직접 꽂으십시오. 독일 소비자 상담 기관 Verbraucherzentrale는 플러그인 태양광에 멀티탭을 쓰는 것은 위험하며 표준상 허용되지 않는다고 밝힙니다.',
@@ -1967,14 +1985,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '앱만 비어 있다면, 특히 공유기를 바꾸거나 비밀번호를 변경한 뒤에는 인버터나 게이트웨이가 Wi-Fi에 계속 연결되어 있는지 확인한 다음, 앱을 다시 시작하고 설명서대로 기기를 다시 연결하십시오.',
         ],
         callouts: [
-          { type: 'tip', text: '패널의 표시등이 정상 작동을 보여주는 것을 직접 눈으로 확인할 수 있는데 앱에서는 오류나 발전량 0을 표시한다면, 문제는 실제 발전 시스템이 아니라 모니터링 쪽에 있을 가능성이 매우 높습니다.' },
+          { type: 'tip', text: '인버터의 표시등이 정상 작동을 보여주는 것을 직접 눈으로 확인할 수 있는데 앱에서는 오류나 발전량 0을 표시한다면, 문제는 실제 발전 시스템이 아니라 모니터링 쪽에 있을 가능성이 매우 높습니다.' },
         ],
       },
       gridLimits: {
         id: 'grid-and-limits',
         title: '계통 정전과 출력 제한은 정상적인 정지입니다',
         content: [
-          '**정전 중이거나 계통 전압 또는 주파수가 허용 범위를 벗어났을 때 마이크로인버터가 정지하는 것은 설계된 대로 작동하는 것입니다. 고장이 아니라 안전 기능입니다.** 계통 연계형 인버터는 계통이 끊기면 몇 초 안에 정지해야 하며, 전력 회사 작업자가 전기가 끊겼다고 판단한 선로에 전력을 보내지 않기 위한 것입니다. 계통이 복구되면 재연결 전에 대기합니다. 대기 시간은 모델과 해당 국가의 계통 규정에 따라 다르며, 예를 들어 미국 표준 IEEE 1547에서는 재연결 지연의 기본값이 300초입니다. 따라서 정전이나 재설정 직후에 발전량이 0이어도 아직 걱정할 이유는 아닙니다.',
+          '**정전 중이거나 계통 전압 또는 주파수가 허용 범위를 벗어났을 때 마이크로인버터가 정지하는 것은 설계된 대로 작동하는 것입니다. 고장이 아니라 안전 기능입니다.** 계통 연계형 인버터는 계통이 끊기면 몇 초 안에 정지해야 하며, 전력 회사 작업자가 전기가 끊겼다고 판단한 선로에 전력을 보내지 않기 위한 것입니다. 계통이 복구되면 재연결 전에 대기합니다. 대기 시간은 모델과 해당 국가의 계통 규정에 따라 다르며, 예를 들어 미국 표준 IEEE 1547에서는 재연결 지연의 기본값이 300초입니다. 이는 미국 기준이며 다른 국가에는 다른 규정이 적용되므로 설명서를 따르십시오. 따라서 정전이나 재설정 직후에 발전량이 0이어도 아직 걱정할 이유는 아닙니다.',
           '출력이 의도적으로 낮게 유지되는 경우도 있습니다. 시스템이 제로 피드인 또는 출력 제한(스마트 미터, 측정 플러그, 앱 설정 등을 통해)을 사용한다면, 인버터는 그 순간 가정에서 사용하는 전력량 정도로 스스로 출력을 조절합니다. 따라서 맑은 날에 출력이 낮은 것은 단순히 가정의 전력 사용량이 적기 때문일 수 있습니다. 무언가 고장 났다고 단정하기 전에 앱의 해당 설정과 제조사 설명서를 확인하세요.',
         ],
         callouts: [
@@ -1994,7 +2012,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '자주 묻는 질문',
         faqs: [
           { q: '베란다 태양광 패널이 갑자기 발전을 멈췄어요 — 가장 가능성이 높은 원인은 무엇인가요?', a: '패널과 마이크로인버터 사이의 연결이 헐겁거나 손상된 경우, 또는 햇빛이나 그늘의 변화가 흔한 두 가지 원인입니다. 하드웨어 결함을 의심하기 전에 확인하십시오.' },
-          { q: '콘센트 고장이 베란다 태양광 문제의 흔한 원인인가요?', a: '네 — 패널 입장에서는 콘센트 고장이나 차단기 내려감이 인버터 고장과 완전히 동일하게 보입니다. 항상 다른 기기로 콘센트를 직접 테스트하세요.' },
+          { q: '콘센트 고장이 베란다 태양광 문제의 흔한 원인인가요?', a: '네 — 패널 입장에서는 콘센트 고장이나 차단기 내려감이 인버터 고장과 완전히 동일하게 보입니다. 콘센트나 플러그가 뜨겁거나 변색되었거나 젖었거나 탄 냄새가 나면 사용하지 말고 전기 기술자를 부르십시오. 그렇지 않으면 인버터를 뽑은 뒤 다른 기기로 콘센트를 테스트하십시오.' },
           { q: '앱에서는 발전량이 0으로 나오는데 패널은 멀쩡해 보여요 — 무엇이 잘못됐나요?', a: '실제 발전 문제가 아니라 모니터링 쪽 문제일 가능성이 높습니다 — 클라우드 의존형 앱은 제조사 클라우드 장애 중 하드웨어가 정상 작동하더라도 잘못된 데이터를 표시할 수 있습니다.' },
           { q: '날씨가 제 베란다 태양광 출력에 상당한 영향을 미칠 수 있나요?', a: '네 — 구름, 계절, 시간대 모두 출력에 상당한 영향을 미치며, 악천후 시 출력이 낮은 것은 정상이지 고장이 아닙니다.' },
           { q: '문제를 직접 확인하기 위해 마이크로인버터를 직접 열어봐야 하나요?', a: '아니요 — 밀봉되어 자가 수리가 불가능한 유닛으로 취급하세요. 직접 열거나 개조하는 것은 안전 위험이며, 보증을 무효화할 가능성이 높습니다.' },
@@ -2002,7 +2020,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: '로컬 모니터링이 문제 해결에 도움이 되나요?', a: '도움이 될 수 있습니다. Home Assistant가 인버터와 로컬로 통신한다면 제조사 클라우드 장애 중에도 사용할 수 있어, 모니터링 문제와 실제 발전 문제를 구분하는 데 도움이 됩니다.' },
           { q: '언제 직접 문제 해결을 계속하는 대신 제조사에 연락해야 하나요?', a: '연결을 확인하고, 그늘/날씨를 배제하고, 인버터 상태를 확인하고, 콘센트가 작동하는지 확인한 후 — 그 시점에도 시스템이 여전히 발전하지 않는다면 직접 수리를 시도하지 말고 고객 지원팀에 문의하세요.' },
           { q: '정전이 발생하자 베란다 태양광이 멈춘 이유는 무엇인가요?', a: '계통 연계형 마이크로인버터는 계통이 끊기면 몇 초 안에 정지하도록 설계되어 있어, 전력 회사 작업자가 전기가 끊겼다고 판단할 수 있는 선로로 전력을 보내지 않습니다. 이는 고장이 아니라 안전 기능이며, 계통이 복구되고 인버터의 재연결 대기 시간이 지나면 시스템이 저절로 다시 시작됩니다.' },
-          { q: '정전 후 마이크로인버터가 다시 시작되기까지 얼마나 걸리나요?', a: '모델과 해당 국가의 계통 규정에 따라 다르며, 미국 표준 IEEE 1547에서는 재연결 지연의 기본값이 300초입니다. 제조사 설명서를 확인하십시오. 명시된 시간을 훨씬 넘겨도 발전량이 0이면 위의 연결, 콘센트, 상태 확인을 진행하십시오.' },
+          { q: '정전 후 마이크로인버터가 다시 시작되기까지 얼마나 걸리나요?', a: '모델과 해당 국가의 계통 규정에 따라 다르며, 미국 표준 IEEE 1547에서는 재연결 지연의 기본값이 300초입니다. 이는 미국 기준이며 다른 국가에는 다른 규정이 적용되므로 설명서를 따르십시오. 명시된 시간을 훨씬 넘겨도 발전량이 0이면 위의 연결, 콘센트, 상태 확인을 진행하십시오.' },
           { q: '출력이 패널의 정격 와트수보다 훨씬 낮은 이유는 무엇인가요?', a: '패널은 이상적인 시험 조건이 아니면 정격 출력을 내는 경우가 드뭅니다. 각도, 온도, 구름, 연무가 모두 출력을 낮추며, 제로 피드인이 켜져 있으면 인버터의 한도나 가정의 전력 수요에 맞춰 출력이 제한되는 시스템도 많습니다. 밝은 날 출력이 낮더라도 0이 아니라면 대개 정상이며, 고장을 의심해야 하는 것은 발전량이 0일 때입니다.' },
           { q: '인버터 표시등은 녹색으로 깜박이는데 발전량이 표시되지 않습니다. 어떻게 해야 합니까?', a: 'Hoymiles HMS-2WB와 APsystems EZ1에서 녹색 점멸은 인버터가 발전 중이라는 뜻입니다. 앱과 Wi-Fi 연결, 제로 피드인이나 출력 제한 설정, 현재 가정의 사용량을 확인하십시오. 다른 모델은 표시등의 의미가 다를 수 있습니다.' },
           { q: '마이크로인버터의 빨간 불은 무엇을 뜻합니까?', a: '모델에 따라 다릅니다. Hoymiles HMS-2WB 설명서에서 1초 간격의 적색 점멸은 AC 계통 이상, 적색 점등은 하드웨어 고장입니다. APsystems EZ1 설명서에서 느린 적색 점멸은 보호 상태 또는 계통 없음, 적색 점등은 지락을 뜻합니다.' },
@@ -2056,10 +2074,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       inLanguage: 'ko',
       step: [
         { '@type': 'HowToStep', name: '먼저 안전 확보', text: '인버터 플러그를 뽑고 안전한 위치에서만 작업하며 실내 배선은 전기 기술자에게 맡기십시오.' },
-        { '@type': 'HowToStep', name: '패널-인버터 연결 확인', text: '인버터 플러그를 뽑은 상태에서 배선이 완전히 결합되어 있고 손상이 없는지 확인하십시오. 전류가 흐르는 DC 커넥터는 분리하지 마십시오.' },
+        { '@type': 'HowToStep', name: '패널-인버터 연결 확인', text: '인버터 플러그를 뽑고 5분 이상 지난 뒤 배선과 커넥터를 눈으로만 확인하십시오. DC 커넥터는 분리하지 마십시오.' },
         { '@type': 'HowToStep', name: '햇빛과 그늘 문제 배제', text: '시간대, 계절, 날씨, 새로운 그늘 원인을 확인하세요.' },
         { '@type': 'HowToStep', name: '인버터 상태 확인', text: '상태 표시등이나 앱/대시보드의 오류 코드를 확인하세요.' },
-        { '@type': 'HowToStep', name: '콘센트 확인', text: '콘센트가 작동하는지, 차단기가 내려가지 않았는지 테스트하세요.' },
+        { '@type': 'HowToStep', name: '콘센트 확인', text: '뜨겁거나 변색, 젖음, 탄 냄새가 없으면 인버터를 뽑은 뒤 콘센트가 작동하는지, 차단기가 내려가지 않았는지 테스트하세요.' },
         { '@type': 'HowToStep', name: '계통 정지와 출력 제한 고려하기', text: '정전이나 계통 변동 후에는 인버터의 재가동 대기 시간을 기다리고, 제로 피드인 또는 출력 제한 설정이 있는지 확인하세요.' },
         { '@type': 'HowToStep', name: '해결되지 않으면 고객 지원팀에 문의', text: '마이크로인버터를 직접 열지 마세요 — 제조사에 문의하세요.' },
       ],
