@@ -59,6 +59,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "docsgpt-review",
+        "title": "DocsGPT Review: Self-Hosted Document AI and Agents",
+        "url": "/power-local-llm/docsgpt-review",
+        "dateModified": "2026-12-18",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "frigate-review",
         "title": "Frigate Review: Local NVR with AI Object Detection",
         "url": "/power-local-llm/frigate-review",
@@ -72,17 +80,9 @@
         "url": "/power-local-llm/gpt-researcher-review",
         "dateModified": "2026-12-18",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "home-assistant-assist-review",
-        "title": "Home Assistant Assist Review: Local Voice Control and LLM Agents",
-        "url": "/power-local-llm/home-assistant-assist-review",
-        "dateModified": "2026-12-18",
-        "tier": "about"
       }
     ],
-    "totalCount": 426,
+    "totalCount": 427,
     "capped": true
   },
   "llama.cpp": {
@@ -14656,6 +14656,14 @@
         "tier": "about"
       },
       {
+        "cluster": "power-local-llm",
+        "slug": "docsgpt-review",
+        "title": "DocsGPT Review: Self-Hosted Document AI and Agents",
+        "url": "/power-local-llm/docsgpt-review",
+        "dateModified": "2026-12-18",
+        "tier": "mentioned"
+      },
+      {
         "cluster": "local-llms",
         "slug": "corporate-rag-local-llms",
         "title": "Corporate RAG With Local LLMs: Document Q&A for Organizations",
@@ -14678,17 +14686,9 @@
         "url": "/power-local-llm/maxkb-review",
         "dateModified": "2026-12-13",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "txtai-embedded-vector-database-review",
-        "title": "txtai Review: The Embedded Vector Database That Skips the Server",
-        "url": "/power-local-llm/txtai-embedded-vector-database-review",
-        "dateModified": "2026-12-13",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 12,
+    "totalCount": 13,
     "capped": true
   },
   "Mission Control": {
@@ -15156,7 +15156,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 29,
+    "totalCount": 30,
     "capped": true
   },
   "Rapid-MLX": {
@@ -17672,6 +17672,28 @@
         "url": "/power-local-llm/best-local-llm-apps-mac",
         "dateModified": "2026-12-17",
         "tier": "mentioned"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "DocsGPT": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "docsgpt-review",
+        "title": "DocsGPT Review: Self-Hosted Document AI and Agents",
+        "url": "/power-local-llm/docsgpt-review",
+        "dateModified": "2026-12-18",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-knowledge-retrieval-compared",
+        "title": "Local Knowledge & Retrieval Tools Compared (2026): RAG, Document Chat, Vector Databases, Notes and Search",
+        "url": "/power-local-llm/local-llm-knowledge-retrieval-compared",
+        "dateModified": "2026-11-20",
+        "tier": "about"
       }
     ],
     "totalCount": 2,
