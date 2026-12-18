@@ -1,0 +1,1071 @@
+
+## 2026-12-18 (vs origin/main)
+- **llama.cpp is a free, MIT-licensed C/C++ program that runs LLMs on your CPU or GPU: install with `curl -LsSf https://llama.app/install.sh | sh` (Linux, macOS) or `irm https://llama.app/install.ps1 | iex` (Windows), then run `llama cli -hf ggml-org/Qwen3.5-0.8B-GGUF`.** Source: [project README](http
+- Ships frequent build-numbered tags (e.g. b12377); the latest formal release is v1.2.0 (2026-12-16), listed on the [GitHub releases page](https://github.com/ggml-org/llama.cpp/releases)
+- How llama.cpp Runs a Prompt
+- how-llama-cpp-runs-a-prompt
+- Converting and Quantizing Your Own Model
+- Installing with a Package Manager
+- install-llama-cpp-package-manager
+- llama.cpp is a free, MIT-licensed C/C++ inference engine created by Georgi Gerganov that runs LLMs locally on CPU or GPU, defined the GGUF model format, and serves as the inference backend several local-AI tools — including Ollama, as commonly reported for most platforms — build on top of.
+- No graphical installer for the engine itself — used via command line, a built-in web UI, or language bindings (the separate Llama desktop app is covered below)
+- On 2026-02-20, ggml.ai (the founding team of llama.cpp) announced that it is joining Hugging Face; according to the [announcement](https://github.com/ggml-org/llama.cpp/discussions/19759), the ggml-org projects remain open and community driven
+- Since v1.0.0 (2026-11-13) the llama.cpp and ggml libraries use semantic versioning, so a major-version bump marks a breaking API or ABI change, per the [project announcement](https://huggingface.co/blog/ggml-org/llama-cpp-v1)
+- llama.cpp is a low-level engine and command-line toolset, not a consumer chat app — the engine itself has no graphical installer. The team offers a separate [Llama desktop app](https://llama.app) (see below), and apps like LM Studio and Ollama exist partly to put a friendlier interface in front of e
+- how-llama-cpp-runs-a-prompt
+- How Does llama.cpp Run a Prompt?
+- llama.cpp loads a GGUF file, turns your prompt into tokens, processes the whole prompt in one pass to fill the KV cache, and then generates the answer one token at a time.
+- Load: the GGUF file supplies the weights, the tokenizer and the metadata, so for a text model a single GGUF file is usually enough to start.
+- Prompt processing (prefill): the prompt tokens are processed as a batch and their attention keys and values are stored in the KV cache.
+- Generation (decode): each new token is sampled from the model output and appended, reusing the cached keys and values instead of recomputing the whole prompt.
+- GPU offload: `-ngl` (`--n-gpu-layers`) sets how many layers are kept in VRAM. The server documentation lists a number, `auto` or `all` as values, with `auto` as the default, so layers that do not fit stay on the CPU.
+- Context size: `-c` (`--ctx-size`) sets the prompt context. The server documentation lists a default of 0, which means the size is loaded from the model. A larger context needs more KV-cache memory.
+- KV-cache precision: `-ctk` and `-ctv` choose the cache type (the multi-GPU guide lists f16 as the default and q8_0 among the other options) to reduce cache memory.
+- Speculative decoding with a separate draft model is listed among the server\'s features, for setups that want faster generation from a larger model.
+- Some older guides show `-ngl 99` or a fixed `-c 4096`. The current server documentation lists `auto` as the default for `-ngl` and a context size loaded from the model by default, so run `--help` on your build before copying older flags. This article did not measure how any of these settings change 
+- For Moore Threads GPUs, with the MUSA SDK installed, as described in the build guide.
+- GPU acceleration through OpenCL on recent Adreno GPUs, used mainly on Android and Windows on Arm devices.
+- Optimized matrix-multiplication primitives for AMD EPYC CPUs, documented in the build guide as a CPU-side accelerator.
+- How Does llama.cpp Use More Than One GPU?
+- llama.cpp can spread one model across several GPUs with the `--split-mode` (`-sm`) option, which the [multi-GPU guide](https://github.com/ggml-org/llama.cpp/blob/master/docs/multi-gpu.md) documents in four modes.
+- Uses a single GPU only; pick it with `--main-gpu`.
+- Pipeline parallelism: each GPU holds a contiguous slice of layers. The guide describes it as the default and most compatible multi-GPU choice.
+- Marked deprecated in the guide and superseded by the tensor mode where that can be used.
+- Marked experimental: splits weights and KV cache across GPUs, aimed at faster token generation. The guide expects good performance mainly with several NVIDIA GPUs on the CUDA backend.
+- `--tensor-split` (`-ts`) sets how much of the model each GPU gets, and `--list-devices` prints the GPUs llama.cpp can see. This article did not measure multi-GPU speed-ups; the guide itself says the result depends on the split mode and on the interconnect speed compared with a single GPU.
+- How Do You Convert a Model to GGUF and Quantize It?
+- Many popular models already have GGUF files on Hugging Face, so conversion is only needed for a model published in another format, such as a Hugging Face safetensors checkpoint. The repository\'s [quantize guide](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md) describes t
+- Convert: the `convert_hf_to_gguf.py` script in the repository writes a GGUF file from a Hugging Face model, for example with `--outtype bf16`. The guide notes that `--outtype auto` also works well when the model is distributed in 16-bit format.
+- Quantize: `llama-quantize` takes the high-precision GGUF and writes the quantized file, for example `llama-quantize model-bf16.gguf model-Q4_K_M.gguf Q4_K_M`.
+- Importance matrix: the `--imatrix` option lets the quantizer use an importance matrix file, which the guide says can reduce accuracy loss.
+- No local setup: the guide also points to the GGUF-my-repo space on Hugging Face for building quants without installing anything.
+- Quantization can introduce accuracy loss, which the guide says is usually measured as perplexity or Kullback-Leibler divergence. This article did not measure that loss for any format, so compare outputs from two quantizations on your own prompts.
+- An Anthropic Messages API-compatible route and a reranking endpoint, both listed in the server documentation\'s feature list
+- Continuous batching, parallel decoding for several users, schema-constrained JSON output and function calling (tool use), per the same feature list
+- A router mode that can serve several models and unload the least recently used ones when memory runs short (`--models-max` defaults to 4, per the documentation)
+- Llama Chat, the built-in chat app served by the binary; the v1.2.0 release notes list MCP as a built-in extension, tool permission modes and Hugging Face sign-in among its changes
+- **The shortest documented install is the README\'s one-line installer, and the first command is `llama cli -hf ggml-org/Qwen3.5-0.8B-GGUF`.** Docker, prebuilt release binaries and a CMake build from source are the other routes the project documents.
+- install-llama-cpp-package-manager
+- Which Package Managers Install llama.cpp?
+- Besides the one-line installer, the project\'s [install guide](https://github.com/ggml-org/llama.cpp/blob/master/docs/install.md) lists pre-built packages for five channels.
+- `winget install llama.cpp`
+- `conda install -c conda-forge llama.cpp`
+- `sudo port install llama.cpp`
+- `nix profile install nixpkgs#llama-cpp`
+- According to the install guide, the Homebrew and Winget packages are updated automatically with new llama.cpp releases, and the conda-forge builds cover CUDA and Vulkan (Windows, Linux) and Apple Metal (macOS). Check the installed version with the `--version` flag.
+- Ollama is one of the most widely used ways people run local LLMs without touching a build system, and it is commonly reported — in community and third-party technical write-ups — to use llama.cpp as its underlying inference engine on most platforms. Ollama\'s own [README](https://github.com/ollama/o
+- What Is the Llama Desktop App?
+- Llama is a free desktop app for macOS and Windows from the team behind llama.cpp and Hugging Face. The [llama.app](https://llama.app) site describes it as a small menu-bar (Mac) or system-tray (Windows) app that runs open models with llama.cpp, with a built-in chat and an OpenAI-compatible API on lo
+- Aimed at readers who want llama.cpp without a terminal: the site says the app picks quantization, context size and other settings for the machine, while every llama.cpp setting stays editable in a plain-text file
+- Models are stored in the Hugging Face cache, so the app and llama.cpp can share the same downloaded files, according to the site
+- On Linux the site points to the command-line installer instead of an app
+- This section summarizes the vendor\'s own description; the app was not benchmarked here. For a hands-on review see the [Llama app review](/power-local-llm/llama-app-review).
+- You want model management in a ready-made app and no terminal at all — Ollama, LM Studio or the Llama desktop app fit that need better
+- A short path to a running local model without a build step, for people who do not need engine-level configuration.
+- llama.cpp has no point-and-click installer with a setup wizard. Install it with the one-line installer or a package manager, build it from source with CMake, or download a pre-built release binary from GitHub, then run it from a command line or its own built-in web UI.
+- Mistake 4: Copying old command names and flags
+- Some older guides use separate `llama-cli` and `llama-server` binaries and an explicit `-ngl 99`. The current README shows `llama cli` and `llama serve`, the server documentation still lists `llama-server`, and `-ngl` defaults to `auto`. Check `--help` on the build you installed before copying a com
+- Mistake 5: Loading a model file that is not GGUF
+- llama.cpp runs GGUF files. A Hugging Face checkpoint in another format, such as safetensors, has to be converted with `convert_hf_to_gguf.py` first, or you can pull a ready-made GGUF repository directly with `-hf`.
+- Mistake 6: Setting a context size larger than memory allows
+- A larger `-c` value needs more KV-cache memory on top of the model weights. If loading fails or the system starts swapping, lower the context size, choose a smaller quantization, or reduce the layers sent to the GPU with `-ngl`.
+- Run `curl -LsSf https://llama.app/install.sh | sh` on Linux or macOS or `irm https://llama.app/install.ps1 | iex` in Windows PowerShell, then `llama cli -hf ggml-org/Qwen3.5-0.8B-GGUF` to download a small model from Hugging Face and chat in the terminal; `llama serve -hf ggml-org/Qwen3.5-0.8B-GGUF` 
+- Ollama is commonly reported, in community and third-party technical write-ups, to use llama.cpp as its inference engine on most platforms, adding its own model registry, CLI, and Modelfile system on top. Ollama\'s own README lists llama.cpp under supported backends.
+- llama-server includes a built-in browser-based web UI, but the engine itself has no graphical installer. The team also offers the separate Llama desktop app for macOS and Windows. Several third-party apps, including Ollama-compatible and OpenAI-API-compatible front ends, can connect to llama-server 
+- How do I install llama.cpp with Homebrew (brew install llama.cpp) or winget?
+- Run `brew install llama.cpp` on macOS or Linux, or `winget install llama.cpp` on Windows. The project\'s install guide also lists conda-forge, MacPorts and Nix, and says the Homebrew and Winget packages are updated automatically with new releases.
+- What is the latest llama.cpp release?
+- The latest formal release on the GitHub releases page is v1.2.0, published on 2026-12-16. Version 1.0.0 (2026-11-13) introduced semantic versioning for the llama.cpp and ggml libraries, so a major-version bump now signals a breaking API or ABI change.
+- What do the b-numbered llama.cpp tags mean?
+- Tags such as b12377 are build numbers. The README labels the b-tagged releases "Nightly" and the v-tagged releases (for example v1.2.0) "Release". Use a v-tagged release for a stable reference and a b-tag when you need one specific build.
+- What is the default port of llama serve?
+- The server documentation lists 9931 as the default for `--port`; set `--port` to change it. The OpenAI-compatible endpoints sit under `/v1` on that port.
+- What are the most useful llama.cpp parameters?
+- `-hf <user>/<model>[:quant]` pulls a model from Hugging Face, `-m` loads a local GGUF file, `-c` sets the context size, `-ngl` sets how many layers go to the GPU and `--port` sets the server port. Run the binary with `--help` for the full list that matches your build.
+- How do I convert my own model to GGUF?
+- Run the repository\'s `convert_hf_to_gguf.py` script on a Hugging Face model, then run `llama-quantize` on the result, for example `llama-quantize model-bf16.gguf model-Q4_K_M.gguf Q4_K_M`. The quantize guide also points to the GGUF-my-repo space on Hugging Face for people who do not want to set thi
+- Can llama.cpp use more than one GPU?
+- Yes. `--split-mode` (`-sm`) selects `none`, `layer` (the default), `row` (deprecated) or `tensor` (experimental), and `--tensor-split` sets each GPU\'s share, according to the project\'s multi-GPU guide.
+- Is llama.cpp now part of Hugging Face?
+- The ggml.ai team that founded llama.cpp announced on 2026-02-20 that it is joining Hugging Face. According to that announcement, the ggml-org projects remain open and community driven, and the team keeps maintaining ggml and llama.cpp full-time. The repository is still MIT-licensed.
+- Can I use llama.cpp from Python?
+- Yes, through third-party bindings. [llama-cpp-python](https://github.com/abetlen/llama-cpp-python) is a separate MIT-licensed project that wraps the library and follows its own version numbers. Alternatively, `llama serve` exposes an OpenAI-compatible API that the standard OpenAI Python client can c
+- How do I build ggml-org/llama.cpp from source with git clone, for CPU or CUDA?
+- Clone the repository with `git clone https://github.com/ggml-org/llama.cpp`, then run `cmake -B build` and `cmake --build build --config Release` inside it. The build guide lists the options for CUDA, Vulkan, HIP and other backends, and says Metal is enabled by default on macOS. On Windows and Linux
+- https://github.com/ggml-org/llama.cpp/blob/master/docs/install.md
+- llama.cpp — Install Pre-Built Version
+- The project guide listing Homebrew, Winget, conda-forge, MacPorts and Nix packages with their commands.
+- https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md
+- llama.cpp — HTTP Server Documentation
+- Feature list, command-line arguments and defaults (port, GPU layers, context size, router mode) for the built-in server.
+- https://github.com/ggml-org/llama.cpp/blob/master/docs/multi-gpu.md
+- llama.cpp — Multi-GPU Guide
+- Split modes, flags and recipes for running one model across several GPUs.
+- https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md
+- llama.cpp — Quantize Guide
+- Two-phase workflow for converting a model to GGUF and quantizing it with llama-quantize.
+- https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md
+- CMake build instructions and the documented backends, including MUSA, OpenCL and ZenDNN.
+- https://github.com/ggml-org/llama.cpp/releases/tag/v1.2.0
+- llama.cpp v1.2.0 — Release Notes
+- Release notes of the latest formal release, published 2026-12-16.
+- https://huggingface.co/blog/ggml-org/llama-cpp-v1
+- llama.cpp v1.0.0 — Announcement
+- Hugging Face blog post by the project team on semantic versioning, distribution channels and the Llama desktop apps.
+- https://github.com/ggml-org/llama.cpp/discussions/19759
+- ggml.ai joins Hugging Face — Announcement
+- Announcement by the project team that ggml.ai is joining Hugging Face, with the stated commitments for the open-source projects.
+- Llama — Desktop App by the llama.cpp Team
+- Vendor page for the Llama menu-bar and system-tray app and the command-line installer.
+- [Llama App Review](/power-local-llm/llama-app-review) — the desktop app from the llama.cpp team and Hugging Face that wraps llama.cpp with a menu-bar or system-tray interface, for readers who want the engine without a terminal.
+- **llama.cpp ist ein kostenloses, MIT-lizenziertes C/C++-Programm, das LLMs auf Ihrer CPU oder GPU ausführt: Installation mit `curl -LsSf https://llama.app/install.sh | sh` (Linux, macOS) oder `irm https://llama.app/install.ps1 | iex` (Windows), Start mit `llama cli -hf ggml-org/Qwen3.5-0.8B-GGUF`.**
+- Veröffentlicht häufig build-nummerierte Tags (z. B. b12377); das neueste formale Release ist v1.2.0 (2026-12-16) und steht auf der [GitHub-Release-Seite](https://github.com/ggml-org/llama.cpp/releases)
+- So führt llama.cpp einen Prompt aus
+- how-llama-cpp-runs-a-prompt
+- Eigenes Modell konvertieren und quantisieren
+- Installation per Paketmanager
+- install-llama-cpp-package-manager
+- llama.cpp ist eine kostenlose, MIT-lizenzierte C/C++-Inferenz-Engine von Georgi Gerganov, die LLMs lokal auf CPU oder GPU ausführt, das GGUF-Modellformat definierte und als Inferenz-Backend dient, auf dem mehrere lokale KI-Tools — darunter, wie häufig berichtet, Ollama auf den meisten Plattformen — 
+- Statt einer Klick-App ist llama.cpp der eigentliche Engine-Code, der eine Modelldatei lädt und Text erzeugt — Ollama (Berichten zufolge) und mehrere andere lokale KI-Apps führen llama.cpp im Hintergrund aus und legen eine freundlichere Oberfläche darüber.
+- Kein grafischer Installer für die Engine selbst — Nutzung über Kommandozeile, eingebaute Web-UI oder Sprachanbindungen (die separate Desktop-App Llama folgt weiter unten)
+- Am 2026-02-20 gab ggml.ai (das Gründerteam von llama.cpp) bekannt, dass es zu Hugging Face wechselt; laut [Ankündigung](https://github.com/ggml-org/llama.cpp/discussions/19759) bleiben die ggml-org-Projekte offen und community-getrieben
+- Seit v1.0.0 (2026-11-13) verwenden die Bibliotheken llama.cpp und ggml semantische Versionierung; ein Major-Sprung kennzeichnet daher eine inkompatible Änderung der API oder ABI, laut [Projektankündigung](https://huggingface.co/blog/ggml-org/llama-cpp-v1)
+- llama.cpp ist eine Low-Level-Engine mit Kommandozeilen-Werkzeugen, keine Consumer-Chat-App — die Engine selbst hat keinen grafischen Installer. Das Team bietet eine separate [Desktop-App Llama](https://llama.app) an (siehe unten), und Apps wie LM Studio und Ollama existieren teilweise genau deshalb,
+- how-llama-cpp-runs-a-prompt
+- Wie führt llama.cpp einen Prompt aus?
+- llama.cpp lädt eine GGUF-Datei, wandelt Ihren Prompt in Tokens um, verarbeitet den gesamten Prompt in einem Durchgang, um den KV-Cache zu füllen, und erzeugt die Antwort dann Token für Token.
+- Laden: Die GGUF-Datei liefert Gewichte, Tokenizer und Metadaten, sodass für ein Textmodell meist eine einzige GGUF-Datei zum Start genügt.
+- Prompt-Verarbeitung (Prefill): Die Prompt-Tokens werden als Batch verarbeitet, und ihre Attention-Keys und -Values landen im KV-Cache.
+- Generierung (Decode): Jedes neue Token wird aus der Modellausgabe gezogen und angehängt; dabei werden die gecachten Keys und Values wiederverwendet, statt den ganzen Prompt neu zu berechnen.
+- GPU-Offload: `-ngl` (`--n-gpu-layers`) legt fest, wie viele Schichten im VRAM liegen. Die Server-Dokumentation nennt eine Zahl, `auto` oder `all` als Werte, mit `auto` als Standard; Schichten, die nicht passen, bleiben auf der CPU.
+- Kontextgröße: `-c` (`--ctx-size`) legt den Prompt-Kontext fest. Die Server-Dokumentation nennt den Standardwert 0, der bedeutet, dass die Größe aus dem Modell geladen wird. Ein größerer Kontext braucht mehr KV-Cache-Speicher.
+- KV-Cache-Präzision: `-ctk` und `-ctv` wählen den Cache-Typ (der Multi-GPU-Leitfaden nennt f16 als Standard und q8_0 als eine der Alternativen), um Cache-Speicher zu sparen.
+- Speculative Decoding mit einem separaten Draft-Modell wird in der Feature-Liste des Servers genannt, für Setups, die ein größeres Modell schneller generieren lassen wollen.
+- Manche ältere Anleitungen zeigen `-ngl 99` oder ein festes `-c 4096`. Die aktuelle Server-Dokumentation nennt `auto` als Standard für `-ngl` und standardmäßig eine aus dem Modell geladene Kontextgröße; führen Sie daher `--help` für Ihren Build aus, bevor Sie ältere Parameter übernehmen. In diesem Ar
+- Für GPUs von Moore Threads mit installiertem MUSA SDK, wie im Build-Leitfaden beschrieben.
+- GPU-Beschleunigung über OpenCL auf aktuellen Adreno-GPUs, vor allem auf Android- und Windows-on-Arm-Geräten genutzt.
+- Optimierte Matrixmultiplikations-Primitive für AMD-EPYC-CPUs, im Build-Leitfaden als CPU-seitiger Beschleuniger dokumentiert.
+- Wie nutzt llama.cpp mehr als eine GPU?
+- llama.cpp kann ein Modell mit der Option `--split-mode` (`-sm`) auf mehrere GPUs verteilen; der [Multi-GPU-Leitfaden](https://github.com/ggml-org/llama.cpp/blob/master/docs/multi-gpu.md) dokumentiert vier Modi.
+- Nutzt nur eine einzelne GPU; wählen Sie sie mit `--main-gpu`.
+- Pipeline-Parallelität: Jede GPU hält eine zusammenhängende Gruppe von Schichten. Der Leitfaden beschreibt dies als Standard und kompatibelste Multi-GPU-Wahl.
+- Im Leitfaden als veraltet (deprecated) markiert und, wo möglich, durch den Tensor-Modus ersetzt.
+- Als experimentell markiert: verteilt Gewichte und KV-Cache auf die GPUs, mit dem Ziel schnellerer Token-Generierung. Der Leitfaden erwartet gute Leistung vor allem mit mehreren NVIDIA-GPUs im CUDA-Backend.
+- `--tensor-split` (`-ts`) legt fest, wie viel vom Modell jede GPU erhält, und `--list-devices` listet die GPUs auf, die llama.cpp sieht. In diesem Artikel wurden keine Multi-GPU-Beschleunigungen gemessen; laut Leitfaden hängt das Ergebnis vom Split-Modus und von der Interconnect-Geschwindigkeit im Ve
+- Wie konvertieren und quantisieren Sie ein Modell nach GGUF?
+- Für viele beliebte Modelle gibt es bereits GGUF-Dateien auf Hugging Face; eine Konvertierung ist nur nötig, wenn ein Modell in einem anderen Format vorliegt, etwa als Hugging-Face-safetensors-Checkpoint. Der [Quantisierungs-Leitfaden](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/
+- Konvertieren: Das Skript `convert_hf_to_gguf.py` im Repository schreibt aus einem Hugging-Face-Modell eine GGUF-Datei, zum Beispiel mit `--outtype bf16`. Laut Leitfaden funktioniert `--outtype auto` ebenfalls gut, wenn das Modell im 16-Bit-Format vorliegt.
+- Quantisieren: `llama-quantize` nimmt die hochpräzise GGUF-Datei und schreibt die quantisierte Datei, zum Beispiel `llama-quantize model-bf16.gguf model-Q4_K_M.gguf Q4_K_M`.
+- Importance-Matrix: Mit `--imatrix` kann der Quantisierer eine Importance-Matrix-Datei nutzen, die laut Leitfaden den Genauigkeitsverlust verringern kann.
+- Ohne lokale Einrichtung: Der Leitfaden verweist außerdem auf den Space GGUF-my-repo bei Hugging Face, um Quants ohne Installation zu erzeugen.
+- Quantisierung kann Genauigkeit kosten; laut Leitfaden wird dieser Verlust meist als Perplexity oder Kullback-Leibler-Divergenz gemessen. In diesem Artikel wurde der Verlust für kein Format gemessen; vergleichen Sie daher die Ausgaben zweier Quantisierungen mit Ihren eigenen Prompts.
+- Eine zur Anthropic Messages API kompatible Route und ein Reranking-Endpunkt, beide in der Feature-Liste der Server-Dokumentation aufgeführt
+- Continuous Batching, paralleles Decoding für mehrere Nutzer, schemabeschränkte JSON-Ausgabe und Function Calling (Tool-Nutzung), laut derselben Feature-Liste
+- Ein Router-Modus, der mehrere Modelle bereitstellen und die am längsten ungenutzten entladen kann, wenn der Speicher knapp wird (`--models-max` ist laut Dokumentation standardmäßig 4)
+- Llama Chat, die vom Binary ausgelieferte eingebaute Chat-App; die Release Notes zu v1.2.0 nennen unter den Änderungen MCP als eingebaute Erweiterung, Berechtigungsmodi für Tools und die Anmeldung bei Hugging Face
+- **Der kürzeste dokumentierte Weg ist der Einzeiler-Installer aus der README, und der erste Befehl lautet `llama cli -hf ggml-org/Qwen3.5-0.8B-GGUF`.** Docker, vorkompilierte Release-Binärdateien und ein CMake-Build aus dem Quellcode sind die weiteren Wege, die das Projekt dokumentiert.
+- install-llama-cpp-package-manager
+- Welche Paketmanager installieren llama.cpp?
+- Neben dem Einzeiler-Installer listet die [Installationsanleitung](https://github.com/ggml-org/llama.cpp/blob/master/docs/install.md) des Projekts vorgefertigte Pakete für fünf Kanäle auf.
+- `winget install llama.cpp`
+- `conda install -c conda-forge llama.cpp`
+- `sudo port install llama.cpp`
+- `nix profile install nixpkgs#llama-cpp`
+- Laut Installationsanleitung werden die Pakete für Homebrew und Winget automatisch mit neuen llama.cpp-Releases aktualisiert; die conda-forge-Builds decken CUDA und Vulkan (Windows, Linux) sowie Apple Metal (macOS) ab. Prüfen Sie die installierte Version mit dem Flag `--version`.
+- Ollama ist eine der am weitesten verbreiteten Arten, lokale LLMs auszuführen, ohne ein Build-System anzufassen, und wird in Community- und Drittanbieter-Fachbeiträgen häufig als auf llama.cpp basierend beschrieben, als Inferenz-Engine auf den meisten Plattformen. Ollamas eigene [README](https://gith
+- Was ist die Desktop-App Llama?
+- Llama ist eine kostenlose Desktop-App für macOS und Windows vom Team hinter llama.cpp und Hugging Face. Die Seite [llama.app](https://llama.app) beschreibt sie als kleine Menüleisten- (Mac) bzw. Infobereich-App (Windows), die offene Modelle mit llama.cpp ausführt, mit eingebautem Chat und einer Open
+- Gedacht für alle, die llama.cpp ohne Terminal nutzen möchten: Laut Website wählt die App Quantisierung, Kontextgröße und weitere Einstellungen passend zum Rechner, während sich jede llama.cpp-Einstellung weiterhin in einer Textdatei ändern lässt
+- Modelle liegen laut Website im Hugging-Face-Cache, sodass die App und llama.cpp dieselben heruntergeladenen Dateien teilen können
+- Unter Linux verweist die Website statt auf eine App auf den Kommandozeilen-Installer
+- Dieser Abschnitt fasst die Eigenbeschreibung des Anbieters zusammen; die App wurde hier nicht gebenchmarkt. Einen praxisnahen Test finden Sie im [Llama-App-Review](/de/power-local-llm/llama-app-review).
+- Sie Modellverwaltung in einer fertigen App und gar kein Terminal wollen — Ollama, LM Studio oder die Desktop-App Llama passen besser zu diesem Bedarf
+- Ein kurzer Weg zu einem laufenden lokalen Modell ohne Build-Schritt, für alle ohne Bedarf an Engine-Konfiguration.
+- llama.cpp hat keinen Klick-Installer mit Setup-Assistent. Sie installieren es mit dem Einzeiler oder einem Paketmanager, bauen es mit CMake aus dem Quellcode oder laden eine vorgefertigte Release-Binärdatei von GitHub herunter und führen es dann über Kommandozeile oder die eigene eingebaute Web-UI a
+- Fehler 4: Alte Befehlsnamen und Parameter übernehmen
+- Manche ältere Anleitungen nutzen getrennte Binaries `llama-cli` und `llama-server` sowie ein explizites `-ngl 99`. Die aktuelle README zeigt `llama cli` und `llama serve`, die Server-Dokumentation nennt weiterhin `llama-server`, und `-ngl` steht standardmäßig auf `auto`. Prüfen Sie `--help` Ihres in
+- Fehler 5: Eine Modelldatei laden, die kein GGUF ist
+- llama.cpp führt GGUF-Dateien aus. Ein Hugging-Face-Checkpoint in einem anderen Format, etwa safetensors, muss zuerst mit `convert_hf_to_gguf.py` konvertiert werden; alternativ laden Sie mit `-hf` direkt ein fertiges GGUF-Repository.
+- Fehler 6: Eine Kontextgröße über dem verfügbaren Speicher wählen
+- Ein größerer `-c`-Wert braucht zusätzlich zu den Modellgewichten mehr KV-Cache-Speicher. Schlägt das Laden fehl oder beginnt das System zu swappen, verkleinern Sie die Kontextgröße, wählen eine kleinere Quantisierung oder reduzieren mit `-ngl` die auf die GPU ausgelagerten Schichten.
+- Führen Sie unter Linux oder macOS `curl -LsSf https://llama.app/install.sh | sh` oder in der Windows-PowerShell `irm https://llama.app/install.ps1 | iex` aus und starten Sie dann `llama cli -hf ggml-org/Qwen3.5-0.8B-GGUF`, um ein kleines Modell von Hugging Face zu laden und im Terminal zu chatten; `
+- Ollama wird in Community- und Drittanbieter-Fachbeiträgen häufig als auf llama.cpp basierend beschrieben, als Inferenz-Engine auf den meisten Plattformen, ergänzt um eine eigene Modell-Registry, CLI und ein Modelfile-System. Ollamas eigene README führt llama.cpp unter den unterstützten Backends auf.
+- llama-server enthält eine eingebaute browserbasierte Web-UI, die Engine selbst hat jedoch keinen grafischen Installer. Das Team bietet außerdem die separate Desktop-App Llama für macOS und Windows an. Mehrere Drittanbieter-Apps, darunter Ollama-kompatible und OpenAI-API-kompatible Frontends, können 
+- Wie installiere ich llama.cpp mit Homebrew (brew install llama.cpp) oder winget?
+- Führen Sie unter macOS oder Linux `brew install llama.cpp` aus, unter Windows `winget install llama.cpp`. Die Installationsanleitung des Projekts nennt außerdem conda-forge, MacPorts und Nix und besagt, dass die Pakete für Homebrew und Winget automatisch mit neuen Releases aktualisiert werden.
+- Was ist das neueste llama.cpp-Release?
+- Das neueste formale Release auf der GitHub-Release-Seite ist v1.2.0, veröffentlicht am 2026-12-16. Version 1.0.0 (2026-11-13) führte semantische Versionierung für die Bibliotheken llama.cpp und ggml ein; ein Major-Sprung signalisiert daher eine inkompatible Änderung der API oder ABI.
+- Was bedeuten die Tags mit b-Nummer bei llama.cpp?
+- Tags wie b12377 sind Build-Nummern. Die README bezeichnet die mit b getaggten Releases als „Nightly“ und die mit v getaggten Releases (zum Beispiel v1.2.0) als „Release“. Nutzen Sie ein v-Release als stabile Referenz und ein b-Tag, wenn Sie einen bestimmten Build benötigen.
+- Welcher Standard-Port gilt für llama serve?
+- Die Server-Dokumentation nennt 9931 als Standardwert für `--port`; mit `--port` ändern Sie ihn. Die OpenAI-kompatiblen Endpunkte liegen auf diesem Port unter `/v1`.
+- Welche llama.cpp-Parameter sind am wichtigsten?
+- `-hf <user>/<model>[:quant]` lädt ein Modell von Hugging Face, `-m` lädt eine lokale GGUF-Datei, `-c` legt die Kontextgröße fest, `-ngl` bestimmt, wie viele Schichten auf die GPU gehen, und `--port` setzt den Server-Port. Mit `--help` erhalten Sie die vollständige Liste passend zu Ihrem Build.
+- Wie konvertiere ich mein eigenes Modell nach GGUF?
+- Führen Sie das Skript `convert_hf_to_gguf.py` des Repositorys auf einem Hugging-Face-Modell aus und anschließend `llama-quantize` auf das Ergebnis, zum Beispiel `llama-quantize model-bf16.gguf model-Q4_K_M.gguf Q4_K_M`. Der Quantisierungs-Leitfaden verweist zudem auf den Space GGUF-my-repo bei Huggi
+- Kann llama.cpp mehr als eine GPU nutzen?
+- Ja. Laut Multi-GPU-Leitfaden des Projekts wählt `--split-mode` (`-sm`) zwischen `none`, `layer` (Standard), `row` (veraltet) und `tensor` (experimentell), und `--tensor-split` legt den Anteil jeder GPU fest.
+- Gehört llama.cpp jetzt zu Hugging Face?
+- Das ggml.ai-Team, das llama.cpp gegründet hat, gab am 2026-02-20 bekannt, dass es zu Hugging Face wechselt. Laut dieser Ankündigung bleiben die ggml-org-Projekte offen und community-getrieben, und das Team pflegt ggml und llama.cpp weiterhin in Vollzeit. Das Repository steht weiterhin unter der MIT-
+- Kann ich llama.cpp aus Python nutzen?
+- Ja, über Bindings von Drittanbietern. [llama-cpp-python](https://github.com/abetlen/llama-cpp-python) ist ein separates, MIT-lizenziertes Projekt, das die Bibliothek einbindet und eigene Versionsnummern verwendet. Alternativ stellt `llama serve` eine OpenAI-kompatible API bereit, die der Standard-Op
+- Wie baue ich ggml-org/llama.cpp mit git clone aus dem Quellcode, für CPU oder CUDA?
+- Klonen Sie das Repository mit `git clone https://github.com/ggml-org/llama.cpp` und führen Sie darin `cmake -B build` und `cmake --build build --config Release` aus. Der Build-Leitfaden listet die Optionen für CUDA, Vulkan, HIP und weitere Backends und nennt Metal unter macOS als standardmäßig aktiv
+- https://github.com/ggml-org/llama.cpp/blob/master/docs/install.md
+- llama.cpp — Vorgefertigte Version installieren
+- Die Projektanleitung mit Paketen für Homebrew, Winget, conda-forge, MacPorts und Nix samt Befehlen.
+- https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md
+- llama.cpp — HTTP-Server-Dokumentation
+- Feature-Liste, Kommandozeilenargumente und Standardwerte (Port, GPU-Schichten, Kontextgröße, Router-Modus) des eingebauten Servers.
+- https://github.com/ggml-org/llama.cpp/blob/master/docs/multi-gpu.md
+- llama.cpp — Multi-GPU-Leitfaden
+- Split-Modi, Parameter und Rezepte, um ein Modell auf mehreren GPUs auszuführen.
+- https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md
+- llama.cpp — Quantisierungs-Leitfaden
+- Zweiphasiger Ablauf, um ein Modell nach GGUF zu konvertieren und mit llama-quantize zu quantisieren.
+- https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md
+- llama.cpp — Build-Leitfaden
+- CMake-Build-Anleitung und dokumentierte Backends, darunter MUSA, OpenCL und ZenDNN.
+- https://github.com/ggml-org/llama.cpp/releases/tag/v1.2.0
+- llama.cpp v1.2.0 — Release Notes
+- Release Notes des neuesten formalen Releases, veröffentlicht am 2026-12-16.
+- https://huggingface.co/blog/ggml-org/llama-cpp-v1
+- llama.cpp v1.0.0 — Ankündigung
+- Blogbeitrag des Projektteams bei Hugging Face zu semantischer Versionierung, Vertriebskanälen und den Llama-Desktop-Apps.
+- https://github.com/ggml-org/llama.cpp/discussions/19759
+- ggml.ai wechselt zu Hugging Face — Ankündigung
+- Ankündigung des Projektteams, dass ggml.ai zu Hugging Face wechselt, mit den genannten Zusagen für die Open-Source-Projekte.
+- Llama — Desktop-App vom llama.cpp-Team
+- Anbieterseite zur Menüleisten- und Infobereich-App Llama sowie zum Kommandozeilen-Installer.
+- [Llama-App-Review](/de/power-local-llm/llama-app-review) — die Desktop-App vom llama.cpp-Team und Hugging Face, die llama.cpp mit einer Menüleisten- oder Infobereich-Oberfläche umhüllt, für alle, die die Engine ohne Terminal nutzen möchten.
+- **llama.cpp est un programme C/C++ gratuit (licence MIT) qui exécute des LLM sur CPU ou GPU : installation avec `curl -LsSf https://llama.app/install.sh | sh` (Linux, macOS) ou `irm https://llama.app/install.ps1 | iex` (Windows), démarrage avec `llama cli -hf ggml-org/Qwen3.5-0.8B-GGUF`.** [README](
+- Publie fréquemment des tags numérotés par build (par ex. b12377) ; la dernière version formelle est la v1.2.0 (2026-12-16), listée sur la [page des releases GitHub](https://github.com/ggml-org/llama.cpp/releases)
+- Comment llama.cpp exécute un prompt
+- how-llama-cpp-runs-a-prompt
+- Convertir et quantifier son propre modèle
+- Installer avec un gestionnaire de paquets
+- install-llama-cpp-package-manager
+- L\'application de bureau Llama
+- llama.cpp est un moteur d\'inférence C/C++ gratuit sous licence MIT créé par Georgi Gerganov, qui exécute des LLM localement sur CPU ou GPU, a défini le format de modèle GGUF, et sert de moteur d\'inférence à plusieurs outils d\'IA locale — dont, selon ce qui est généralement rapporté, Ollama sur la
+- Plutôt qu\'une application clé en main, llama.cpp est le code moteur lui-même, qui charge un fichier de modèle et génère du texte — Ollama (selon ce qui est généralement rapporté) et plusieurs autres applications d\'IA locale exécutent llama.cpp en coulisses et ajoutent une interface plus conviviale
+- Pas d\'installateur graphique pour le moteur lui-même — utilisation via ligne de commande, interface web intégrée ou bindings de langage (l\'application de bureau Llama, distincte, est présentée plus bas)
+- Le 2026-02-20, ggml.ai (l\'équipe fondatrice de llama.cpp) a annoncé rejoindre Hugging Face ; selon l\'[annonce](https://github.com/ggml-org/llama.cpp/discussions/19759), les projets ggml-org restent ouverts et pilotés par la communauté
+- Depuis la v1.0.0 (2026-11-13), les bibliothèques llama.cpp et ggml suivent le versionnage sémantique : un changement de version majeure signale donc une rupture d\'API ou d\'ABI, selon l\'[annonce du projet](https://huggingface.co/blog/ggml-org/llama-cpp-v1)
+- llama.cpp est un moteur bas niveau et un ensemble d\'outils en ligne de commande, pas une application de chat grand public — le moteur lui-même n\'a pas d\'installateur graphique. L\'équipe propose une [application de bureau Llama](https://llama.app) distincte (voir plus bas), et des applications co
+- how-llama-cpp-runs-a-prompt
+- Comment llama.cpp exécute-t-il un prompt ?
+- llama.cpp charge un fichier GGUF, convertit votre prompt en tokens, traite le prompt entier en une seule passe pour remplir le cache KV, puis génère la réponse token par token.
+- Chargement : le fichier GGUF fournit les poids, le tokenizer et les métadonnées, pour un modèle textuel, un seul fichier GGUF suffit donc généralement pour démarrer.
+- Traitement du prompt (prefill) : les tokens du prompt sont traités en lot et leurs clés et valeurs d\'attention sont stockées dans le cache KV.
+- Génération (decode) : chaque nouveau token est échantillonné à partir de la sortie du modèle puis ajouté, en réutilisant les clés et valeurs en cache au lieu de recalculer tout le prompt.
+- Délestage GPU : `-ngl` (`--n-gpu-layers`) indique combien de couches restent en VRAM. La documentation du serveur indique un nombre, `auto` ou `all` comme valeurs, avec `auto` par défaut ; les couches qui ne tiennent pas restent sur le CPU.
+- Taille du contexte : `-c` (`--ctx-size`) fixe le contexte du prompt. La documentation du serveur indique une valeur par défaut de 0, c\'est-à-dire que la taille est lue dans le modèle. Un contexte plus grand demande plus de mémoire de cache KV.
+- Précision du cache KV : `-ctk` et `-ctv` choisissent le type de cache (le guide multi-GPU indique f16 par défaut et q8_0 parmi les autres options) pour réduire la mémoire du cache.
+- Le décodage spéculatif avec un modèle brouillon séparé figure parmi les fonctionnalités du serveur, pour accélérer la génération d\'un modèle plus grand.
+- Certains anciens guides montrent `-ngl 99` ou un `-c 4096` fixe. La documentation actuelle du serveur indique `auto` par défaut pour `-ngl` et, par défaut, une taille de contexte lue dans le modèle ; lancez donc `--help` sur votre build avant de recopier d\'anciens paramètres. Cet article n\'a pas m
+- Pour les GPU Moore Threads, avec le SDK MUSA installé, comme décrit dans le guide de compilation.
+- Accélération GPU via OpenCL sur les GPU Adreno récents, surtout utilisée sur Android et sur les appareils Windows sur Arm.
+- Primitives de multiplication matricielle optimisées pour les CPU AMD EPYC, documentées dans le guide de compilation comme accélérateur côté CPU.
+- Comment llama.cpp utilise-t-il plusieurs GPU ?
+- llama.cpp peut répartir un modèle sur plusieurs GPU grâce à l\'option `--split-mode` (`-sm`), que le [guide multi-GPU](https://github.com/ggml-org/llama.cpp/blob/master/docs/multi-gpu.md) documente en quatre modes.
+- N\'utilise qu\'un seul GPU ; choisissez-le avec `--main-gpu`.
+- Parallélisme en pipeline : chaque GPU porte une tranche contiguë de couches. Le guide le décrit comme le choix multi-GPU par défaut et le plus compatible.
+- Marqué comme obsolète (deprecated) dans le guide et remplacé par le mode tensor lorsque celui-ci est utilisable.
+- Marqué comme expérimental : répartit les poids et le cache KV entre les GPU, pour une génération de tokens plus rapide. Le guide attend de bonnes performances surtout avec plusieurs GPU NVIDIA sur le backend CUDA.
+- `--tensor-split` (`-ts`) fixe la part du modèle confiée à chaque GPU, et `--list-devices` affiche les GPU que llama.cpp voit. Cet article n\'a pas mesuré de gain multi-GPU ; selon le guide, le résultat dépend du mode de répartition et de la vitesse d\'interconnexion par rapport à un GPU seul.
+- Comment convertir un modèle en GGUF et le quantifier ?
+- De nombreux modèles populaires ont déjà des fichiers GGUF sur Hugging Face ; la conversion n\'est utile que pour un modèle publié dans un autre format, comme un checkpoint safetensors de Hugging Face. Le [guide de quantification](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/READM
+- Conversion : le script `convert_hf_to_gguf.py` du dépôt écrit un fichier GGUF à partir d\'un modèle Hugging Face, par exemple avec `--outtype bf16`. Le guide précise que `--outtype auto` fonctionne aussi bien lorsque le modèle est distribué en 16 bits.
+- Quantification : `llama-quantize` prend le GGUF haute précision et écrit le fichier quantifié, par exemple `llama-quantize model-bf16.gguf model-Q4_K_M.gguf Q4_K_M`.
+- Matrice d\'importance : l\'option `--imatrix` permet au quantificateur d\'utiliser un fichier de matrice d\'importance qui, selon le guide, peut réduire la perte de précision.
+- Sans installation locale : le guide renvoie aussi vers le space GGUF-my-repo sur Hugging Face pour produire des quants sans rien installer.
+- La quantification peut entraîner une perte de précision que le guide dit mesurer généralement par la perplexité ou la divergence de Kullback-Leibler. Cet article n\'a mesuré cette perte pour aucun format : comparez donc les sorties de deux quantifications sur vos propres prompts.
+- Une route compatible avec l\'API Anthropic Messages et un point de terminaison de reranking, tous deux listés dans les fonctionnalités de la documentation du serveur
+- Le batching continu, le décodage parallèle pour plusieurs utilisateurs, la sortie JSON contrainte par schéma et l\'appel de fonctions (tool use), selon la même liste de fonctionnalités
+- Un mode routeur capable de servir plusieurs modèles et de décharger les moins récemment utilisés quand la mémoire manque (`--models-max` vaut 4 par défaut, selon la documentation)
+- Llama Chat, l\'application de chat intégrée servie par le binaire ; les notes de version de la v1.2.0 citent parmi ses changements MCP comme extension intégrée, des modes d\'autorisation des outils et la connexion à Hugging Face
+- **L\'installation documentée la plus courte est la commande unique du README, et la première commande est `llama cli -hf ggml-org/Qwen3.5-0.8B-GGUF`.** Docker, les binaires précompilés et une compilation CMake depuis les sources sont les autres voies documentées par le projet.
+- install-llama-cpp-package-manager
+- Quels gestionnaires de paquets installent llama.cpp ?
+- Outre l\'installateur en une ligne, le [guide d\'installation](https://github.com/ggml-org/llama.cpp/blob/master/docs/install.md) du projet répertorie des paquets précompilés pour cinq canaux.
+- `winget install llama.cpp`
+- `conda install -c conda-forge llama.cpp`
+- `sudo port install llama.cpp`
+- `nix profile install nixpkgs#llama-cpp`
+- Selon le guide d\'installation, les paquets Homebrew et Winget sont mis à jour automatiquement à chaque nouvelle version de llama.cpp, et les builds conda-forge couvrent CUDA et Vulkan (Windows, Linux) ainsi qu\'Apple Metal (macOS). Vérifiez la version installée avec l\'option `--version`.
+- Ollama est l\'une des façons les plus répandues d\'exécuter des LLM locaux sans toucher à un système de compilation, et il est fréquemment décrit — dans des articles techniques communautaires et tiers — comme utilisant llama.cpp comme moteur d\'inférence sous-jacent sur la plupart des plateformes. L
+- Qu\'est-ce que l\'application de bureau Llama ?
+- Llama est une application de bureau gratuite pour macOS et Windows, conçue par l\'équipe derrière llama.cpp et Hugging Face. Le site [llama.app](https://llama.app) la décrit comme une petite application de barre de menus (Mac) ou de zone de notification (Windows) qui exécute des modèles ouverts avec
+- Destinée à ceux qui veulent llama.cpp sans terminal : selon le site, l\'application choisit la quantification, la taille de contexte et d\'autres réglages adaptés à la machine, tandis que chaque réglage de llama.cpp reste modifiable dans un fichier texte
+- D\'après le site, les modèles sont stockés dans le cache Hugging Face, de sorte que l\'application et llama.cpp peuvent partager les mêmes fichiers téléchargés
+- Sous Linux, le site renvoie vers l\'installateur en ligne de commande plutôt que vers une application
+- Cette section résume la description du fournisseur lui-même ; l\'application n\'a pas été testée ici. Pour un test pratique, voir l\'[avis sur l\'application Llama](/fr/power-local-llm/llama-app-review).
+- Vous voulez gérer vos modèles dans une application prête à l\'emploi, sans aucun terminal — Ollama, LM Studio ou l\'application Llama répondent mieux à ce besoin
+- Un chemin court vers un modèle local opérationnel sans étape de compilation, pour qui n\'a pas besoin de configuration au niveau du moteur.
+- llama.cpp n\'a pas d\'installateur clé en main avec assistant de configuration. Installez-le avec la commande unique ou un gestionnaire de paquets, compilez-le avec CMake depuis les sources ou téléchargez un binaire précompilé depuis GitHub, puis exécutez-le en ligne de commande ou via sa propre int
+- Erreur 4 : recopier d\'anciens noms de commandes et de paramètres
+- Certains anciens guides utilisent des binaires séparés `llama-cli` et `llama-server` et un `-ngl 99` explicite. Le README actuel montre `llama cli` et `llama serve`, la documentation du serveur liste toujours `llama-server`, et `-ngl` vaut `auto` par défaut. Vérifiez `--help` sur le build installé a
+- Erreur 5 : charger un fichier de modèle qui n\'est pas au format GGUF
+- llama.cpp exécute des fichiers GGUF. Un checkpoint Hugging Face dans un autre format, comme safetensors, doit d\'abord être converti avec `convert_hf_to_gguf.py` ; vous pouvez aussi récupérer directement un dépôt GGUF prêt à l\'emploi avec `-hf`.
+- Erreur 6 : fixer une taille de contexte supérieure à la mémoire disponible
+- Une valeur de `-c` plus grande demande plus de mémoire de cache KV en plus des poids du modèle. Si le chargement échoue ou si le système se met à swapper, réduisez la taille du contexte, choisissez une quantification plus petite ou diminuez avec `-ngl` le nombre de couches envoyées au GPU.
+- Exécutez `curl -LsSf https://llama.app/install.sh | sh` sous Linux ou macOS, ou `irm https://llama.app/install.ps1 | iex` dans PowerShell sous Windows, puis `llama cli -hf ggml-org/Qwen3.5-0.8B-GGUF` pour télécharger un petit modèle depuis Hugging Face et discuter dans le terminal ; `llama serve -hf
+- Ollama est fréquemment décrit, dans des articles techniques communautaires et tiers, comme utilisant llama.cpp comme moteur d\'inférence sur la plupart des plateformes, en ajoutant son propre registre de modèles, sa CLI et son système Modelfile. Le README d\'Ollama mentionne llama.cpp parmi les back
+- llama-server inclut une interface web intégrée dans le navigateur, mais le moteur lui-même n\'a pas d\'installateur graphique. L\'équipe propose aussi l\'application de bureau Llama, distincte, pour macOS et Windows. Plusieurs applications tierces, dont des frontends compatibles Ollama et compatible
+- Comment installer llama.cpp avec Homebrew (brew install llama.cpp) ou winget ?
+- Lancez `brew install llama.cpp` sur macOS ou Linux, ou `winget install llama.cpp` sur Windows. Le guide d\'installation du projet répertorie aussi conda-forge, MacPorts et Nix, et indique que les paquets Homebrew et Winget sont mis à jour automatiquement à chaque nouvelle version.
+- Quelle est la dernière version de llama.cpp ?
+- La dernière version formelle sur la page des releases GitHub est la v1.2.0, publiée le 2026-12-16. La version 1.0.0 (2026-11-13) a introduit le versionnage sémantique pour les bibliothèques llama.cpp et ggml : un changement de version majeure signale désormais une rupture d\'API ou d\'ABI.
+- Que signifient les tags numérotés en b de llama.cpp ?
+- Les tags comme b12377 sont des numéros de build. Le README qualifie les versions taguées b de « Nightly » et celles taguées v (par exemple v1.2.0) de « Release ». Utilisez une version v comme référence stable et un tag b lorsque vous avez besoin d\'un build précis.
+- Quel est le port par défaut de llama serve ?
+- La documentation du serveur indique 9931 comme valeur par défaut de `--port` ; utilisez `--port` pour la changer. Les points de terminaison compatibles OpenAI se trouvent sur ce port sous `/v1`.
+- Quels sont les paramètres les plus utiles de llama.cpp ?
+- `-hf <user>/<model>[:quant]` récupère un modèle sur Hugging Face, `-m` charge un fichier GGUF local, `-c` fixe la taille du contexte, `-ngl` indique combien de couches vont sur le GPU et `--port` définit le port du serveur. Lancez le binaire avec `--help` pour obtenir la liste complète correspondant
+- Comment convertir mon propre modèle en GGUF ?
+- Exécutez le script `convert_hf_to_gguf.py` du dépôt sur un modèle Hugging Face, puis `llama-quantize` sur le résultat, par exemple `llama-quantize model-bf16.gguf model-Q4_K_M.gguf Q4_K_M`. Le guide de quantification renvoie aussi vers le space GGUF-my-repo sur Hugging Face pour ceux qui ne veulent 
+- llama.cpp peut-il utiliser plusieurs GPU ?
+- Oui. Selon le guide multi-GPU du projet, `--split-mode` (`-sm`) choisit entre `none`, `layer` (par défaut), `row` (obsolète) et `tensor` (expérimental), et `--tensor-split` fixe la part de chaque GPU.
+- llama.cpp fait-il désormais partie de Hugging Face ?
+- L\'équipe ggml.ai, fondatrice de llama.cpp, a annoncé le 2026-02-20 rejoindre Hugging Face. Selon cette annonce, les projets ggml-org restent ouverts et pilotés par la communauté, et l\'équipe continue de maintenir ggml et llama.cpp à plein temps. Le dépôt reste sous licence MIT.
+- Puis-je utiliser llama.cpp depuis Python ?
+- Oui, via des bindings tiers. [llama-cpp-python](https://github.com/abetlen/llama-cpp-python) est un projet distinct sous licence MIT qui enveloppe la bibliothèque et suit ses propres numéros de version. Vous pouvez aussi utiliser `llama serve`, qui expose une API compatible OpenAI appelable avec le 
+- Comment compiler ggml-org/llama.cpp avec git clone, pour CPU ou CUDA ?
+- Clonez le dépôt avec `git clone https://github.com/ggml-org/llama.cpp`, puis lancez `cmake -B build` et `cmake --build build --config Release` à l\'intérieur. Le guide de compilation liste les options pour CUDA, Vulkan, HIP et d\'autres backends, et précise que Metal est activé par défaut sur macOS.
+- https://github.com/ggml-org/llama.cpp/blob/master/docs/install.md
+- llama.cpp — Installer une version précompilée
+- Le guide du projet listant les paquets Homebrew, Winget, conda-forge, MacPorts et Nix avec leurs commandes.
+- https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md
+- llama.cpp — Documentation du serveur HTTP
+- Liste des fonctionnalités, arguments de ligne de commande et valeurs par défaut (port, couches GPU, taille de contexte, mode routeur) du serveur intégré.
+- https://github.com/ggml-org/llama.cpp/blob/master/docs/multi-gpu.md
+- llama.cpp — Guide multi-GPU
+- Modes de répartition, options et recettes pour exécuter un modèle sur plusieurs GPU.
+- https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md
+- llama.cpp — Guide de quantification
+- Procédure en deux phases pour convertir un modèle en GGUF et le quantifier avec llama-quantize.
+- https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md
+- llama.cpp — Guide de compilation
+- Instructions de compilation CMake et backends documentés, dont MUSA, OpenCL et ZenDNN.
+- https://github.com/ggml-org/llama.cpp/releases/tag/v1.2.0
+- llama.cpp v1.2.0 — Notes de version
+- Notes de version de la dernière version formelle, publiée le 2026-12-16.
+- https://huggingface.co/blog/ggml-org/llama-cpp-v1
+- llama.cpp v1.0.0 — Annonce
+- Article de blog de l\'équipe du projet sur Hugging Face concernant le versionnage sémantique, les canaux de distribution et les applications de bureau Llama.
+- https://github.com/ggml-org/llama.cpp/discussions/19759
+- ggml.ai rejoint Hugging Face — Annonce
+- Annonce de l\'équipe du projet : ggml.ai rejoint Hugging Face, avec les engagements indiqués pour les projets open source.
+- Llama — Application de bureau de l\'équipe llama.cpp
+- Page du fournisseur pour l\'application Llama (barre de menus et zone de notification) et l\'installateur en ligne de commande.
+- [llamafile expliqué](/fr/power-local-llm/llamafile-explained) — regroupe llama.cpp et un modèle dans un seul exécutable multiplateforme grâce à Cosmopolitan Libc, en échangeant les toutes dernières fonctions de llama.cpp contre une portabilité en un fichier, sans installation.
+- [vLLM expliqué](/fr/power-local-llm/vllm-explained) — le moteur de serving de production bâti autour de PagedAttention et du batching continu, destiné aux déploiements GPU à forte concurrence plutôt qu\'à un usage local individuel.
+- [LocalAI expliqué](/fr/power-local-llm/localai-explained) — un serveur auto-hébergé compatible avec l\'API OpenAI qui enveloppe llama.cpp et d\'autres backends pour ajouter des points de terminaison multimodaux (image, audio, embeddings).
+- [TensorRT-LLM expliqué](/fr/power-local-llm/tensorrt-llm-explained) — le moteur de NVIDIA, compilé à l\'avance et réservé au matériel NVIDIA, à comparer avec la souplesse matérielle de llama.cpp sur CPU, Apple Silicon et de nombreux GPU.
+- [SGLang expliqué](/fr/power-local-llm/sglang-explained) — un moteur de serving sur GPU bâti autour de la réutilisation de cache RadixAttention et de la sortie structurée au niveau du moteur, pensé pour la production plutôt que pour la machine unique et l\'edge.
+- [Avis sur l\'application Llama](/fr/power-local-llm/llama-app-review) — l\'application de bureau de l\'équipe llama.cpp et de Hugging Face, qui enveloppe llama.cpp dans une interface de barre de menus ou de zone de notification, pour ceux qui veulent le moteur sans terminal.
+- llama.cpp とは？使い方と導入手順・最初のコマンド
+- llama.cpp とは？使い方と導入手順・最初のコマンド
+- llama.cppはLLMをローカルで動かす無料のC/C++エンジン（MIT）。使い方は、ワンライナーで導入し、llama cli -hfで対話、llama serveでAPIサーバーを起動します。
+- **llama.cppは、大規模言語モデルを自分のCPUやGPUで動かす無料のMITライセンスC/C++プログラムです。LinuxとmacOSでは`curl -LsSf https://llama.app/install.sh | sh`、Windows PowerShellでは`irm https://llama.app/install.ps1 | iex`で導入し、`llama cli -hf ggml-org/Qwen3.5-0.8B-GGUF`から始めます。** コマンドは[プロジェクトのREADME](https://github.com/ggml-org/llama.cpp#qui
+- ビルド番号付きタグ（例：b12377）を頻繁に公開しており、最新の正式リリースはv1.2.0（2026-12-16）で、[GitHubのリリースページ](https://github.com/ggml-org/llama.cpp/releases)に掲載されています
+- how-llama-cpp-runs-a-prompt
+- install-llama-cpp-package-manager
+- llama.cppはGeorgi Gerganov氏が開発した無料・MITライセンスのC/C++推論エンジンで、CPUまたはGPUでLLMをローカル実行し、GGUFモデル形式を定義し、複数のローカルAIツールが基盤として利用する推論バックエンドです（Ollamaもほとんどのプラットフォームで利用していると報告されています）。
+- クリックで使えるアプリではなく、llama.cppはモデルファイルを読み込んでテキストを生成する実際のエンジンコードそのものです——Ollama（報告されている範囲では）や他の多くのローカルAIアプリは、内部でllama.cppを実行し、その上により使いやすいインターフェースを載せています。
+- エンジン本体にはグラフィカルなインストーラーがなく、コマンドライン、内蔵ウェブUI、各種言語バインディング経由で利用（別のデスクトップアプリLlamaは後述）
+- 2026-02-20、ggml.ai（llama.cppの創設チーム）がHugging Faceに合流すると発表しました。[発表](https://github.com/ggml-org/llama.cpp/discussions/19759)によると、ggml-orgのプロジェクトはオープンかつコミュニティ主導のままです
+- v1.0.0（2026-11-13）以降、llama.cppとggmlのライブラリはセマンティックバージョニングを採用しており、メジャーバージョンの更新はAPIまたはABIの互換性を損なう変更を示します（[プロジェクトの発表](https://huggingface.co/blog/ggml-org/llama-cpp-v1)より）
+- llama.cppは低レベルのエンジンとコマンドラインツール群であり、コンシューマー向けチャットアプリではありません——エンジン本体にはグラフィカルなインストーラーがありません。チームは別に[デスクトップアプリLlama](https://llama.app)を提供しており（後述）、LM StudioやOllamaのようなアプリは、部分的にはこうしたエンジンの前により使いやすいインターフェースを置くために存在しています。
+- how-llama-cpp-runs-a-prompt
+- llama.cppはプロンプトをどう実行しますか？
+- llama.cppはGGUFファイルを読み込み、プロンプトをトークンに変換し、プロンプト全体を一度に処理してKVキャッシュを満たしたあと、回答を1トークンずつ生成します。
+- 読み込み：GGUFファイルが重み、トークナイザー、メタデータを提供するため、テキストモデルなら通常はGGUFファイル1つで起動できます。
+- プロンプト処理（プリフィル）：プロンプトのトークンをバッチで処理し、そのアテンションのキーと値をKVキャッシュに保存します。
+- 生成（デコード）：モデルの出力から新しいトークンを1つずつサンプリングして追加します。プロンプト全体を再計算せず、キャッシュ済みのキーと値を再利用します。
+- GPUオフロード：`-ngl`（`--n-gpu-layers`）でVRAMに置くレイヤー数を指定します。サーバーのドキュメントでは数値、`auto`、`all`が値として挙げられ、既定は`auto`です。収まらないレイヤーはCPUに残ります。
+- コンテキストサイズ：`-c`（`--ctx-size`）でプロンプトのコンテキストを指定します。サーバーのドキュメントでは既定値が0で、サイズはモデルから読み込まれます。コンテキストを大きくするほどKVキャッシュのメモリが必要です。
+- KVキャッシュの精度：`-ctk`と`-ctv`でキャッシュの型を選びます（マルチGPUガイドでは既定がf16で、選択肢にq8_0が挙げられています）。キャッシュのメモリを減らすための設定です。
+- 別のドラフトモデルを使う投機的デコードは、サーバーの機能として挙げられています。大きなモデルの生成を速くしたい場合の構成です。
+- 古いガイドの中には`-ngl 99`や固定の`-c 4096`が出てくるものがあります。現在のサーバーのドキュメントでは、`-ngl`の既定は`auto`、コンテキストサイズの既定はモデルから読み込む設定です。古いパラメータをコピーする前に、お使いのビルドで`--help`を確認してください。この記事では、これらの設定による速度の変化は測定していません。
+- Moore ThreadsのGPU向け。ビルドガイドの説明どおりMUSA SDKのインストールが必要です。
+- 最近のAdreno GPUでOpenCLによるGPU高速化を行います。主にAndroidとWindows on Armの端末で使われます。
+- AMD EPYC CPU向けに最適化された行列積のプリミティブで、ビルドガイドではCPU側のアクセラレータとして記載されています。
+- llama.cppは複数のGPUをどう使いますか？
+- llama.cppは`--split-mode`（`-sm`）オプションで、1つのモデルを複数のGPUに分散できます。[マルチGPUガイド](https://github.com/ggml-org/llama.cpp/blob/master/docs/multi-gpu.md)には4つのモードが記載されています。
+- GPUを1枚だけ使います。`--main-gpu`で使うGPUを選びます。
+- パイプライン並列：各GPUが連続したレイヤーの一部を保持します。ガイドでは、既定で最も互換性の高いマルチGPUの選択肢とされています。
+- ガイドでは非推奨（deprecated）とされ、使える場合はtensorモードに置き換えられています。
+- 実験的とされています。重みとKVキャッシュをGPU間で分割し、トークン生成の高速化を狙います。ガイドでは、CUDAバックエンドで複数のNVIDIA GPUを使う場合に良好な性能を想定しています。
+- `--tensor-split`（`-ts`）で各GPUに割り当てるモデルの割合を指定し、`--list-devices`でllama.cppが認識しているGPUを表示できます。この記事ではマルチGPUによる高速化は測定していません。ガイド自身も、結果は分割モードと、単一GPUに対するGPU間接続の速度に左右されると述べています。
+- 人気のある多くのモデルはHugging FaceにすでにGGUFファイルがあるため、変換が必要なのはHugging Faceのsafetensorsチェックポイントなど、別の形式で公開されているモデルだけです。リポジトリの[量子化ガイド](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md)は2段階を示しています。元のモデルをGGUFに変換し、変換したファイルを量子化します。
+- 変換：リポジトリの`convert_hf_to_gguf.py`スクリプトが、Hugging FaceのモデルからGGUFファイルを書き出します（例：`--outtype bf16`）。ガイドによると、モデルが16ビット形式で配布されている場合は`--outtype auto`でも問題なく動作します。
+- 量子化：`llama-quantize`が高精度のGGUFを受け取り、量子化したファイルを書き出します（例：`llama-quantize model-bf16.gguf model-Q4_K_M.gguf Q4_K_M`）。
+- 重要度行列：`--imatrix`オプションで重要度行列ファイルを量子化に使えます。ガイドによると、精度の低下を抑えられる場合があります。
+- ローカル環境が不要な方法：ガイドは、何もインストールせずにquantを作れるHugging FaceのGGUF-my-repo Spaceも紹介しています。
+- 量子化は精度の低下を招くことがあり、ガイドによると通常はパープレキシティやカルバック・ライブラー情報量で測定されます。この記事ではどの形式についてもその低下を測定していません。2つの量子化の出力を、ご自身のプロンプトで比べてください。
+- Anthropic Messages API互換のルートとリランキング用エンドポイント（どちらもサーバーのドキュメントの機能一覧に記載）
+- 継続的バッチ処理、複数ユーザー向けの並列デコード、スキーマ制約付きのJSON出力、関数呼び出し（ツール利用）（同じ機能一覧より）
+- 複数のモデルを提供し、メモリが不足すると最も長く使われていないモデルをアンロードできるルーターモード（ドキュメントによると`--models-max`の既定は4）
+- バイナリが配信する内蔵チャットアプリLlama Chat。v1.2.0のリリースノートには、変更点としてMCPの内蔵拡張、ツールの権限モード、Hugging Faceへのサインインが挙げられています
+- install-llama-cpp-package-manager
+- どのパッケージマネージャーでllama.cppをインストールできますか？
+- ワンライナーのインストーラーのほかに、プロジェクトの[インストールガイド](https://github.com/ggml-org/llama.cpp/blob/master/docs/install.md)には5つの経路のビルド済みパッケージが記載されています。
+- `winget install llama.cpp`
+- `conda install -c conda-forge llama.cpp`
+- `sudo port install llama.cpp`
+- `nix profile install nixpkgs#llama-cpp`
+- インストールガイドによると、HomebrewとWingetのパッケージはllama.cppの新しいリリースに合わせて自動更新され、conda-forgeのビルドはCUDAとVulkan（Windows、Linux）およびApple Metal（macOS）に対応しています。導入したバージョンは`--version`フラグで確認できます。
+- Ollamaは、ビルドシステムに触れずにローカルLLMを実行する最も広く使われている方法の一つであり、コミュニティやサードパーティの技術記事では、ほとんどのプラットフォームでllama.cppを基盤の推論エンジンとして利用していると一般的に説明されています。Ollama自身の[README](https://github.com/ollama/ollama#supported-backends)も、対応バックエンドとしてllama.cppを挙げています。プラットフォームごとにどこまで当てはまるかはコミュニティの報告によるもので、本記事では検証していません。
+- Llamaは、llama.cppとHugging Faceのチームが提供する、macOSとWindows向けの無料デスクトップアプリです。[llama.app](https://llama.app)のサイトでは、llama.cppでオープンモデルを動かす小さなメニューバー（Mac）／システムトレイ（Windows）アプリとされ、チャット機能と、localhostのポート9931で動くOpenAI互換APIを備えています。
+- ターミナルを使わずにllama.cppを使いたい方向けです。サイトによると、アプリが量子化やコンテキストサイズなどをマシンに合わせて選び、llama.cppの各設定はテキストファイルで引き続き編集できます
+- サイトによると、モデルはHugging Faceのキャッシュに保存されるため、アプリとllama.cppで同じダウンロード済みファイルを共有できます
+- Linuxの場合、サイトはアプリではなくコマンドライン版のインストーラーを案内しています
+- このセクションはベンダー自身の説明を要約したもので、アプリのベンチマークは行っていません。実際に試したレビューは[Llamaアプリのレビュー](/ja/power-local-llm/llama-app-review)をご覧ください。
+- 出来合いのアプリでモデルを管理したく、ターミナルは一切使いたくない——Ollama、LM Studio、デスクトップアプリLlamaの方がこのニーズに合っています
+- エンジンレベルの設定が不要な人にとって、ビルド手順なしでローカルモデルを手早く動かす方法。
+- llama.cppにはセットアップウィザード付きのクリックだけのインストーラーはありません。ワンライナーかパッケージマネージャーで導入するか、CMakeでソースからビルドするか、GitHubからビルド済みリリースバイナリをダウンロードして、コマンドラインまたは自身の内蔵ウェブUIから実行します。
+- 間違い4：古いコマンド名やパラメータをそのままコピーする
+- 古いガイドでは、別々の`llama-cli`と`llama-server`のバイナリや、明示的な`-ngl 99`が使われていることがあります。現在のREADMEは`llama cli`と`llama serve`を示し、サーバーのドキュメントは今も`llama-server`を挙げ、`-ngl`の既定は`auto`です。コマンドをコピーする前に、導入したビルドで`--help`を確認してください。
+- 間違い5：GGUFではないモデルファイルを読み込もうとする
+- llama.cppが実行するのはGGUFファイルです。safetensorsなど別形式のHugging Faceチェックポイントは、先に`convert_hf_to_gguf.py`で変換する必要があります。または`-hf`で、用意済みのGGUFリポジトリを直接取得できます。
+- 間違い6：メモリに収まらない大きさのコンテキストサイズを指定する
+- `-c`の値を大きくすると、モデルの重みに加えてKVキャッシュのメモリが必要になります。読み込みに失敗する、またはシステムがスワップし始めた場合は、コンテキストサイズを小さくするか、より小さい量子化を選ぶか、`-ngl`でGPUに送るレイヤーを減らしてください。
+- LinuxやmacOSでは`curl -LsSf https://llama.app/install.sh | sh`、Windows PowerShellでは`irm https://llama.app/install.ps1 | iex`を実行し、続けて`llama cli -hf ggml-org/Qwen3.5-0.8B-GGUF`で小さなモデルをHugging Faceから取得してターミナルで対話します。代わりに`llama serve -hf ggml-org/Qwen3.5-0.8B-GGUF`を実行するとOpenAI互換サーバーが起動します。これは2026-12-18に確認した
+- コミュニティやサードパーティの技術記事では、Ollamaはほとんどのプラットフォームでllama.cppを推論エンジンとして利用し、その上に独自のモデルレジストリ、CLI、Modelfileシステムを追加していると一般的に説明されています。Ollama自身のREADMEも、対応バックエンドとしてllama.cppを挙げています。
+- llama-serverにはブラウザベースの内蔵ウェブUIが含まれていますが、エンジン本体にグラフィカルなインストーラーはありません。チームは別にmacOSとWindows向けのデスクトップアプリLlamaも提供しています。Ollama互換やOpenAI API互換のフロントエンドを含む複数のサードパーティアプリが、代わりにllama-serverに接続できます。
+- Homebrew (brew install llama.cpp)やwingetでllama.cppをインストールするには？
+- macOSまたはLinuxでは`brew install llama.cpp`、Windowsでは`winget install llama.cpp`を実行します。プロジェクトのインストールガイドにはconda-forge、MacPorts、Nixも載っており、HomebrewとWingetのパッケージは新しいリリースに合わせて自動更新されると書かれています。
+- GitHubのリリースページにある最新の正式リリースはv1.2.0で、2026-12-16に公開されました。バージョン1.0.0（2026-11-13）でllama.cppとggmlのライブラリにセマンティックバージョニングが導入され、メジャーバージョンの更新はAPIまたはABIの互換性を損なう変更を示します。
+- llama.cppのbから始まる番号付きタグは何を表しますか？
+- b12377のようなタグはビルド番号です。READMEでは、bタグのリリースを「Nightly」、vタグのリリース（例：v1.2.0）を「Release」としています。安定した基準にはvタグのリリースを、特定のビルドが必要な場合はbタグを使ってください。
+- サーバーのドキュメントでは`--port`の既定値は9931です。変更するには`--port`を指定します。OpenAI互換のエンドポイントは、このポートの`/v1`にあります。
+- `-hf <user>/<model>[:quant]`でHugging Faceからモデルを取得し、`-m`でローカルのGGUFファイルを読み込み、`-c`でコンテキストサイズ、`-ngl`でGPUに載せるレイヤー数、`--port`でサーバーのポートを指定します。お使いのビルドの全一覧は、バイナリに`--help`を付けて確認できます。
+- リポジトリの`convert_hf_to_gguf.py`スクリプトをHugging Faceのモデルに実行し、その結果に`llama-quantize`を実行します（例：`llama-quantize model-bf16.gguf model-Q4_K_M.gguf Q4_K_M`）。量子化ガイドは、自分で環境を整えたくない方向けにHugging FaceのGGUF-my-repo Spaceも紹介しています。
+- はい。プロジェクトのマルチGPUガイドによると、`--split-mode`（`-sm`）で`none`、`layer`（既定）、`row`（非推奨）、`tensor`（実験的）を選べ、`--tensor-split`で各GPUの割合を指定できます。
+- llama.cppはHugging Faceの一部になったのですか？
+- llama.cppを立ち上げたggml.aiのチームは、2026-02-20にHugging Faceへ合流すると発表しました。その発表によると、ggml-orgのプロジェクトはオープンかつコミュニティ主導のままで、チームは引き続きggmlとllama.cppをフルタイムで保守します。リポジトリは引き続きMITライセンスです。
+- はい、サードパーティのバインディングを使います。[llama-cpp-python](https://github.com/abetlen/llama-cpp-python)はライブラリをラップする別のMITライセンスのプロジェクトで、独自のバージョン番号を持ちます。または`llama serve`でOpenAI互換APIを公開し、標準のOpenAI Pythonクライアントから呼び出すこともできます。
+- git cloneでggml-org/llama.cppを取得し、CPUまたはCUDA向けにビルドするには？
+- `git clone https://github.com/ggml-org/llama.cpp`でリポジトリをクローンし、その中で`cmake -B build`と`cmake --build build --config Release`を実行します。ビルドガイドにはCUDA、Vulkan、HIPなどのバックエンド用オプションが載っており、macOSではMetalが既定で有効と記載されています。WindowsとLinuxでは、バックエンドを指定しないとCPU向けのビルドになります。NVIDIA GPUでは最初のコマンドに`-DGGML_CUDA=ON`を追加します。
+- https://github.com/ggml-org/llama.cpp/blob/master/docs/install.md
+- llama.cpp — ビルド済み版のインストール
+- Homebrew、Winget、conda-forge、MacPorts、Nixのパッケージとコマンドを載せたプロジェクトのガイド。
+- https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md
+- llama.cpp — HTTPサーバーのドキュメント
+- 内蔵サーバーの機能一覧、コマンドライン引数、既定値（ポート、GPUレイヤー、コンテキストサイズ、ルーターモード）。
+- https://github.com/ggml-org/llama.cpp/blob/master/docs/multi-gpu.md
+- 1つのモデルを複数のGPUで動かすための分割モード、フラグ、レシピ。
+- https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md
+- モデルをGGUFに変換してllama-quantizeで量子化する2段階の手順。
+- https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md
+- CMakeによるビルド手順と、MUSA、OpenCL、ZenDNNを含む記載済みのバックエンド。
+- https://github.com/ggml-org/llama.cpp/releases/tag/v1.2.0
+- llama.cpp v1.2.0 — リリースノート
+- 2026-12-16に公開された最新の正式リリースのリリースノート。
+- https://huggingface.co/blog/ggml-org/llama-cpp-v1
+- セマンティックバージョニング、配布経路、Llamaデスクトップアプリについて、プロジェクトチームがHugging Faceのブログに書いた記事。
+- https://github.com/ggml-org/llama.cpp/discussions/19759
+- ggml.aiがHugging Faceに合流 — 発表
+- ggml.aiがHugging Faceに合流することをプロジェクトチームが発表したもので、オープンソースプロジェクトについての表明が書かれています。
+- Llama — llama.cppチームのデスクトップアプリ
+- Llamaのメニューバー／システムトレイアプリとコマンドライン版インストーラーのベンダーページ。
+- [llamafile解説](/ja/power-local-llm/llamafile-explained) — llama.cpp本体とモデルをCosmopolitan Libcで1つのクロスプラットフォーム実行ファイルにまとめます。最新のllama.cpp機能より、インストール不要の単一ファイルという携帯性を優先します。
+- [vLLM解説](/ja/power-local-llm/vllm-explained) — PagedAttentionと継続的バッチ処理を軸にした本番向けサービングエンジン。個人のローカル利用ではなく、同時アクセスの多いGPU運用向けです。
+- [LocalAI解説](/ja/power-local-llm/localai-explained) — llama.cppなどのバックエンドを包み、画像・音声・埋め込みのエンドポイントを追加する、OpenAI API互換のセルフホスト型サーバーです。
+- [TensorRT-LLM解説](/ja/power-local-llm/tensorrt-llm-explained) — NVIDIA専用の事前コンパイル型エンジン。CPU、Apple Silicon、多様なGPUに対応するllama.cppの柔軟性と対照的です。
+- [SGLang解説](/ja/power-local-llm/sglang-explained) — RadixAttentionのキャッシュ再利用とエンジンレベルの構造化出力を軸にしたGPUサービングエンジン。単一マシンやエッジ重視のllama.cppとは違い、本番配信を目指しています。
+- [Llamaアプリのレビュー](/ja/power-local-llm/llama-app-review) — llama.cppチームとHugging Faceによるデスクトップアプリ。llama.cppをメニューバーやシステムトレイのインターフェースで包み、ターミナルなしでエンジンを使いたい方に向いています。
+- llama.cpp是什么？下载安装方法与第一条运行命令
+- llama.cpp是什么？下载安装方法与第一条运行命令
+- llama.cpp是在本地运行LLM的免费C/C++引擎（MIT）。下载并一条命令安装，再用llama cli -hf对话，或用llama serve启动API服务器。
+- **llama.cpp是一款免费的MIT许可C/C++程序，可在本地CPU或GPU上运行大语言模型：Linux和macOS用`curl -LsSf https://llama.app/install.sh | sh`安装，Windows PowerShell用`irm https://llama.app/install.ps1 | iex`安装，然后从`llama cli -hf ggml-org/Qwen3.5-0.8B-GGUF`开始。** 这些命令来自[项目README](https://github.com/ggml-org/llama.cpp#quick-start)（2026-12
+- 频繁发布带构建编号的标签（如 b12377）；最新的正式发行版为 v1.2.0（2026-12-16），见[GitHub发布页](https://github.com/ggml-org/llama.cpp/releases)
+- how-llama-cpp-runs-a-prompt
+- install-llama-cpp-package-manager
+- llama.cpp是Georgi Gerganov创建的免费、MIT许可的C/C++推理引擎，可在CPU或GPU上本地运行LLM，定义了GGUF模型格式，并作为多个本地AI工具所依赖的推理后端，据报道其中包括大多数平台上的Ollama。
+- 与点击式应用不同，llama.cpp是实际加载模型文件并生成文本的引擎代码本身——Ollama（据报道）和其他许多本地AI应用在底层运行llama.cpp，并在其上叠加更友好的界面。
+- 引擎本身没有图形安装程序——通过命令行、内置Web界面或各类语言绑定使用（独立的Llama桌面应用见下文）
+- 2026-02-20，ggml.ai（llama.cpp的创始团队）宣布加入Hugging Face；根据[公告](https://github.com/ggml-org/llama.cpp/discussions/19759)，ggml-org的项目仍保持开放并由社区驱动
+- 自v1.0.0（2026-11-13）起，llama.cpp和ggml库采用语义化版本，主版本号升级即表示API或ABI出现不兼容变更（据[项目公告](https://huggingface.co/blog/ggml-org/llama-cpp-v1)）
+- llama.cpp是一款底层引擎和命令行工具集，而非面向普通消费者的聊天应用——引擎本身没有图形安装程序。团队另外提供独立的[Llama桌面应用](https://llama.app)（见下文），而像LM Studio和Ollama这类应用的部分存在意义，正是在这类引擎之前放置一层更友好的界面。
+- how-llama-cpp-runs-a-prompt
+- llama.cpp先加载GGUF文件，把提示词转换为token，一次性处理整个提示词以填充KV缓存，然后逐个token生成回答。
+- 加载：GGUF文件提供权重、分词器和元数据，因此文本模型通常一个GGUF文件即可启动。
+- 提示词处理（prefill）：提示词的token以批处理方式处理，其注意力的key和value存入KV缓存。
+- 生成（decode）：每个新token从模型输出中采样并追加，复用缓存的key和value，而不是重新计算整个提示词。
+- GPU卸载：`-ngl`（`--n-gpu-layers`）设置放入显存的层数。服务器文档列出的取值有数字、`auto`和`all`，默认为`auto`；放不下的层留在CPU上。
+- 上下文长度：`-c`（`--ctx-size`）设置提示词上下文。服务器文档列出的默认值为0，表示从模型中读取长度。上下文越大，所需KV缓存内存越多。
+- KV缓存精度：`-ctk`和`-ctv`选择缓存类型（多GPU指南列出默认为f16，选项中包括q8_0），用于减少缓存内存。
+- 服务器功能列表中提到了配合独立草稿模型的推测解码，适合希望加快大模型生成速度的配置。
+- 有些旧教程会出现`-ngl 99`或固定的`-c 4096`。当前服务器文档将`-ngl`的默认值列为`auto`，上下文长度默认从模型读取；复制旧参数之前，请先在你的构建上运行`--help`。本文没有测量这些设置对速度的影响。
+- 面向摩尔线程（Moore Threads）GPU，需按构建指南安装MUSA SDK。
+- 通过OpenCL在较新的Adreno GPU上加速，主要用于Android和Windows on Arm设备。
+- 为AMD EPYC CPU优化的矩阵乘法原语，构建指南将其列为CPU侧加速器。
+- llama.cpp可以用`--split-mode`（`-sm`）选项把一个模型分散到多块GPU上，[多GPU指南](https://github.com/ggml-org/llama.cpp/blob/master/docs/multi-gpu.md)记载了四种模式。
+- 只使用一块GPU，用`--main-gpu`指定。
+- 流水线并行：每块GPU保存一段连续的层。指南称其为默认且兼容性最好的多GPU选择。
+- 指南中标记为已弃用（deprecated），在可以使用时由tensor模式取代。
+- 标记为实验性：把权重和KV缓存拆分到各GPU上，目标是更快的token生成。指南预期主要在CUDA后端使用多块NVIDIA GPU时表现良好。
+- `--tensor-split`（`-ts`）设置每块GPU分到的模型比例，`--list-devices`列出llama.cpp能识别的GPU。本文没有测量多GPU带来的提速；指南本身指出，结果取决于拆分模式以及GPU互连速度与单块GPU的对比。
+- 许多热门模型在Hugging Face上已有GGUF文件，只有以其他格式发布的模型（例如Hugging Face的safetensors检查点）才需要转换。仓库的[量化指南](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md)描述了两个阶段：先把原始模型转换为GGUF，再对转换后的文件做量化。
+- 转换：仓库中的`convert_hf_to_gguf.py`脚本可从Hugging Face模型生成GGUF文件，例如使用`--outtype bf16`。指南指出，当模型以16位格式发布时，`--outtype auto`同样适用。
+- 量化：`llama-quantize`读取高精度GGUF并写出量化后的文件，例如`llama-quantize model-bf16.gguf model-Q4_K_M.gguf Q4_K_M`。
+- 重要性矩阵：`--imatrix`选项让量化器使用重要性矩阵文件，指南称这可以减少精度损失。
+- 无需本地环境：指南还指向Hugging Face上的GGUF-my-repo space，无需安装任何东西即可生成量化文件。
+- 量化可能带来精度损失，指南称这种损失通常用困惑度（perplexity）或KL散度来衡量。本文没有测量任何格式的损失，请用自己的提示词对比两种量化的输出。
+- 与Anthropic Messages API兼容的路由和重排序（reranking）端点，均列在服务器文档的功能列表中
+- 连续批处理、面向多用户的并行解码、按模式约束的JSON输出和函数调用（工具使用），出自同一功能列表
+- 路由模式：可提供多个模型，并在内存不足时卸载最久未使用的模型（据文档，`--models-max`默认为4）
+- Llama Chat：由该二进制文件提供的内置聊天应用；v1.2.0的发布说明在其变更中列出了作为内置扩展的MCP、工具权限模式和Hugging Face登录
+- **README中记录的最简短安装方式是一行命令安装脚本，第一条命令是`llama cli -hf ggml-org/Qwen3.5-0.8B-GGUF`。** Docker、预编译发行版二进制文件以及从源码用CMake构建，是项目记录的其他方式。
+- install-llama-cpp-package-manager
+- 除了一行命令的安装脚本外，项目的[安装指南](https://github.com/ggml-org/llama.cpp/blob/master/docs/install.md)还列出了五种渠道的预编译包。
+- `winget install llama.cpp`
+- `conda install -c conda-forge llama.cpp`
+- `sudo port install llama.cpp`
+- `nix profile install nixpkgs#llama-cpp`
+- 根据安装指南，Homebrew和Winget的包会随llama.cpp新版本自动更新，conda-forge的构建覆盖CUDA和Vulkan（Windows、Linux）以及Apple Metal（macOS）。可用`--version`参数查看已安装的版本。
+- Ollama是无需接触构建系统即可运行本地LLM的最常用方式之一，社区和第三方技术文章普遍报告称，它在大多数平台上以llama.cpp作为底层推理引擎。Ollama自己的[README](https://github.com/ollama/ollama#supported-backends)也在支持的后端中列出了llama.cpp；各平台的具体适用范围来自社区报道，本文没有实测。
+- Llama是由llama.cpp和Hugging Face背后团队推出的免费桌面应用，支持macOS和Windows。[llama.app](https://llama.app)网站将其描述为一款小型菜单栏（Mac）或系统托盘（Windows）应用，用llama.cpp运行开放模型，内置聊天功能，并在localhost的9931端口提供与OpenAI兼容的API。
+- 面向想用llama.cpp但不想用终端的读者：网站称，应用会按机器情况选择量化、上下文长度等设置，而llama.cpp的每项设置仍可在一个纯文本文件中修改
+- 据网站称，模型保存在Hugging Face缓存中，因此应用与llama.cpp可共用同一批已下载的文件
+- 在Linux上，网站引导到命令行安装脚本，而不是桌面应用
+- 本节概述的是厂商自己的说明，本文没有对该应用做基准测试。实测评测见[Llama应用评测](/zh/power-local-llm/llama-app-review)。
+- 您希望在现成应用中管理模型，完全不用终端——Ollama、LM Studio或Llama桌面应用更适合这种需求
+- 对于不需要引擎级配置的用户，无需构建步骤即可快速运行本地模型。
+- llama.cpp没有带安装向导的点击式安装程序。您可以用一行命令脚本或包管理器安装，用CMake从源码构建，或从GitHub下载预构建的发布版二进制文件，然后通过命令行或其自带的内置Web界面运行。
+- 有些旧教程使用单独的`llama-cli`和`llama-server`二进制文件，以及显式的`-ngl 99`。当前README展示的是`llama cli`和`llama serve`，服务器文档仍列出`llama-server`，而`-ngl`默认为`auto`。复制命令之前，请先在已安装的构建上运行`--help`。
+- llama.cpp运行的是GGUF文件。safetensors等其他格式的Hugging Face检查点需要先用`convert_hf_to_gguf.py`转换，或者直接用`-hf`拉取现成的GGUF仓库。
+- `-c`取值越大，除模型权重外还需要更多KV缓存内存。如果加载失败或系统开始使用交换空间，请减小上下文长度、选择更小的量化，或用`-ngl`减少送入GPU的层数。
+- Linux或macOS运行`curl -LsSf https://llama.app/install.sh | sh`，Windows PowerShell运行`irm https://llama.app/install.ps1 | iex`，然后运行`llama cli -hf ggml-org/Qwen3.5-0.8B-GGUF`，从Hugging Face下载小模型并在终端对话；改运行`llama serve -hf ggml-org/Qwen3.5-0.8B-GGUF`则启动兼容OpenAI的服务器。这些是2026-12-18查看的项目README中的命令；Docker、预编译二进制文
+- 社区和第三方技术文章普遍报告称，Ollama在大多数平台上以llama.cpp作为推理引擎，并在其上添加了自有的模型注册表、命令行界面和Modelfile系统。Ollama自己的README在支持的后端中列出了llama.cpp。
+- llama-server内置了基于浏览器的Web界面，但引擎本身没有图形安装程序。团队另外提供适用于macOS和Windows的独立Llama桌面应用。包括兼容Ollama和兼容OpenAI API的前端在内的多款第三方应用，可以改为连接llama-server。
+- 如何用Homebrew (brew install llama.cpp)或winget安装llama.cpp？
+- 在macOS或Linux上运行`brew install llama.cpp`，在Windows上运行`winget install llama.cpp`。项目的安装指南还列出了conda-forge、MacPorts和Nix，并说明Homebrew和Winget的包会随新版本自动更新。
+- GitHub发布页上最新的正式版本是v1.2.0，发布于2026-12-16。1.0.0版（2026-11-13）为llama.cpp和ggml库引入了语义化版本，因此主版本号升级即表示API或ABI出现不兼容变更。
+- llama.cpp中以b开头的编号标签是什么意思？
+- b12377这样的标签是构建编号。README把带b标签的发布称为“Nightly”，把带v标签的发布（例如v1.2.0）称为“Release”。需要稳定参考时用v版本，需要某个具体构建时用b标签。
+- 服务器文档把`--port`的默认值列为9931，可用`--port`修改。与OpenAI兼容的端点位于该端口的`/v1`路径下。
+- `-hf <user>/<model>[:quant]`从Hugging Face拉取模型，`-m`加载本地GGUF文件，`-c`设置上下文长度，`-ngl`设置放到GPU的层数，`--port`设置服务器端口。用`--help`运行程序即可看到与你的构建相符的完整列表。
+- 对Hugging Face模型运行仓库中的`convert_hf_to_gguf.py`脚本，再对结果运行`llama-quantize`，例如`llama-quantize model-bf16.gguf model-Q4_K_M.gguf Q4_K_M`。量化指南还为不想自己配置的人指向了Hugging Face上的GGUF-my-repo space。
+- 可以。根据项目的多GPU指南，`--split-mode`（`-sm`）可选`none`、`layer`（默认）、`row`（已弃用）和`tensor`（实验性），`--tensor-split`设置每块GPU的份额。
+- llama.cpp现在属于Hugging Face了吗？
+- 创立llama.cpp的ggml.ai团队于2026-02-20宣布加入Hugging Face。根据该公告，ggml-org的项目仍保持开放并由社区驱动，团队继续全职维护ggml和llama.cpp。仓库仍采用MIT许可证。
+- 可以，通过第三方绑定。[llama-cpp-python](https://github.com/abetlen/llama-cpp-python)是一个独立的MIT许可项目，封装了该库，并使用自己的版本号。也可以用`llama serve`提供与OpenAI兼容的API，再用标准的OpenAI Python客户端调用。
+- 如何用git clone获取ggml-org/llama.cpp，并为CPU或CUDA构建？
+- 用`git clone https://github.com/ggml-org/llama.cpp`克隆仓库，然后在仓库内运行`cmake -B build`和`cmake --build build --config Release`。构建指南列出了CUDA、Vulkan、HIP等后端的选项，并说明macOS上默认启用Metal。在Windows和Linux上，不指定后端选项时构建面向CPU；使用NVIDIA GPU时，在第一条命令中加上`-DGGML_CUDA=ON`。
+- https://github.com/ggml-org/llama.cpp/blob/master/docs/install.md
+- 项目指南，列出Homebrew、Winget、conda-forge、MacPorts和Nix的包及对应命令。
+- https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md
+- 内置服务器的功能列表、命令行参数及默认值（端口、GPU层数、上下文长度、路由模式）。
+- https://github.com/ggml-org/llama.cpp/blob/master/docs/multi-gpu.md
+- 在多块GPU上运行单个模型的拆分模式、参数和示例。
+- https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md
+- 把模型转换为GGUF并用llama-quantize量化的两阶段流程。
+- https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md
+- CMake构建说明及已记载的后端，包括MUSA、OpenCL和ZenDNN。
+- https://github.com/ggml-org/llama.cpp/releases/tag/v1.2.0
+- 最新正式版本的发布说明，发布于2026-12-16。
+- https://huggingface.co/blog/ggml-org/llama-cpp-v1
+- 项目团队在Hugging Face博客上发布的文章，介绍语义化版本、分发渠道和Llama桌面应用。
+- https://github.com/ggml-org/llama.cpp/discussions/19759
+- ggml.ai加入Hugging Face — 公告
+- 项目团队关于ggml.ai加入Hugging Face的公告，并说明对开源项目的承诺。
+- Llama菜单栏和系统托盘应用及命令行安装脚本的厂商页面。
+- [llamafile详解](/zh/power-local-llm/llamafile-explained) — 用Cosmopolitan Libc把llama.cpp和模型打包成一个跨平台可执行文件，以放弃最新llama.cpp功能为代价，换取免安装的单文件便携性。
+- [vLLM详解](/zh/power-local-llm/vllm-explained) — 以PagedAttention和连续批处理为核心的生产级服务引擎，面向高并发GPU部署，而非单人本地使用。
+- [LocalAI详解](/zh/power-local-llm/localai-explained) — 自托管的OpenAI API兼容服务器，封装llama.cpp等后端，增加图像、音频、嵌入等多模态端点。
+- [TensorRT-LLM详解](/zh/power-local-llm/tensorrt-llm-explained) — NVIDIA的预编译、仅支持NVIDIA硬件的引擎，可与llama.cpp在CPU、Apple Silicon和多家GPU上的灵活性对照。
+- [SGLang详解](/zh/power-local-llm/sglang-explained) — 以RadixAttention缓存复用和引擎级结构化输出为核心的GPU服务引擎，面向生产部署，而非llama.cpp侧重的单机与边缘场景。
+- [Llama应用评测](/zh/power-local-llm/llama-app-review) — llama.cpp团队与Hugging Face推出的桌面应用，用菜单栏或系统托盘界面封装llama.cpp，适合想用引擎但不想用终端的读者。
+- **llama.cpp es un programa C/C++ gratuito (licencia MIT) que ejecuta LLM en tu CPU o GPU: instálalo con `curl -LsSf https://llama.app/install.sh | sh` (Linux, macOS) o `irm https://llama.app/install.ps1 | iex` (Windows) y empieza con `llama cli -hf ggml-org/Qwen3.5-0.8B-GGUF`.** [README](https://git
+- Publica con frecuencia etiquetas numeradas por build (p. ej. b12377); la última versión formal es la v1.2.0 (2026-12-16), listada en la [página de releases de GitHub](https://github.com/ggml-org/llama.cpp/releases)
+- Cómo ejecuta llama.cpp un prompt
+- how-llama-cpp-runs-a-prompt
+- Convertir y cuantizar tu propio modelo
+- Instalar con un gestor de paquetes
+- install-llama-cpp-package-manager
+- La app de escritorio Llama
+- llama.cpp es un motor de inferencia en C/C++ gratuito y con licencia MIT creado por Georgi Gerganov que ejecuta LLMs localmente en CPU o GPU, definió el formato de modelo GGUF, y sirve como backend de inferencia sobre el que se apoyan varias herramientas de IA local, incluida, según se informa habit
+- En lugar de una app de un clic, llama.cpp es el propio código del motor que carga un archivo de modelo y genera texto — Ollama (según se informa) y otras muchas apps de IA local ejecutan llama.cpp por debajo y añaden encima una interfaz más amigable.
+- Sin instalador gráfico para el propio motor — se usa por línea de comandos, la interfaz web integrada o bindings de lenguaje (la app de escritorio Llama, aparte, se trata más abajo)
+- El 2026-02-20, ggml.ai (el equipo fundador de llama.cpp) anunció que se une a Hugging Face; según el [anuncio](https://github.com/ggml-org/llama.cpp/discussions/19759), los proyectos de ggml-org siguen abiertos y dirigidos por la comunidad
+- Desde la v1.0.0 (2026-11-13), las bibliotecas llama.cpp y ggml usan versionado semántico, así que un salto de versión mayor indica un cambio incompatible de API o ABI, según el [anuncio del proyecto](https://huggingface.co/blog/ggml-org/llama-cpp-v1)
+- llama.cpp es un motor de bajo nivel y un conjunto de herramientas de línea de comandos, no una app de chat para el consumidor — el propio motor no tiene instalador gráfico. El equipo ofrece aparte la [app de escritorio Llama](https://llama.app) (ver más abajo), y apps como LM Studio y Ollama existen
+- how-llama-cpp-runs-a-prompt
+- ¿Cómo ejecuta llama.cpp un prompt?
+- llama.cpp carga un archivo GGUF, convierte tu prompt en tokens, procesa todo el prompt de una sola pasada para llenar la caché KV y luego genera la respuesta token a token.
+- Carga: el archivo GGUF aporta los pesos, el tokenizador y los metadatos, así que para un modelo de texto suele bastar un único archivo GGUF para empezar.
+- Procesamiento del prompt (prefill): los tokens del prompt se procesan por lotes y sus claves y valores de atención se guardan en la caché KV.
+- Generación (decode): cada token nuevo se muestrea a partir de la salida del modelo y se añade, reutilizando las claves y valores en caché en lugar de recalcular todo el prompt.
+- Descarga a la GPU: `-ngl` (`--n-gpu-layers`) indica cuántas capas se mantienen en VRAM. La documentación del servidor lista un número, `auto` o `all` como valores, con `auto` por defecto; las capas que no caben se quedan en la CPU.
+- Tamaño de contexto: `-c` (`--ctx-size`) fija el contexto del prompt. La documentación del servidor indica un valor por defecto de 0, que significa que el tamaño se lee del modelo. Un contexto mayor necesita más memoria de caché KV.
+- Precisión de la caché KV: `-ctk` y `-ctv` eligen el tipo de caché (la guía multi-GPU lista f16 por defecto y q8_0 entre las demás opciones) para reducir la memoria de la caché.
+- La decodificación especulativa con un modelo borrador aparte figura entre las funciones del servidor, para quien quiera generar más rápido con un modelo mayor.
+- Algunas guías antiguas muestran `-ngl 99` o un `-c 4096` fijo. La documentación actual del servidor lista `auto` como valor por defecto de `-ngl` y, por defecto, un tamaño de contexto leído del modelo; ejecuta `--help` en tu compilación antes de copiar parámetros antiguos. Este artículo no midió cóm
+- Para GPU de Moore Threads, con el SDK MUSA instalado, como describe la guía de compilación.
+- Aceleración por GPU mediante OpenCL en GPU Adreno recientes, usada sobre todo en Android y en dispositivos Windows sobre Arm.
+- Primitivas optimizadas de multiplicación de matrices para CPU AMD EPYC, documentadas en la guía de compilación como acelerador del lado de la CPU.
+- ¿Cómo usa llama.cpp más de una GPU?
+- llama.cpp puede repartir un modelo entre varias GPU con la opción `--split-mode` (`-sm`), que la [guía multi-GPU](https://github.com/ggml-org/llama.cpp/blob/master/docs/multi-gpu.md) documenta en cuatro modos.
+- Usa solo una GPU; elígela con `--main-gpu`.
+- Paralelismo en pipeline: cada GPU guarda un bloque contiguo de capas. La guía lo describe como la opción multi-GPU por defecto y la más compatible.
+- Marcado como obsoleto (deprecated) en la guía y sustituido por el modo tensor cuando este se puede usar.
+- Marcado como experimental: reparte pesos y caché KV entre las GPU, con el objetivo de generar tokens más rápido. La guía espera buen rendimiento sobre todo con varias GPU NVIDIA en el backend CUDA.
+- `--tensor-split` (`-ts`) fija qué parte del modelo recibe cada GPU y `--list-devices` muestra las GPU que llama.cpp ve. Este artículo no midió aceleraciones multi-GPU; según la guía, el resultado depende del modo de reparto y de la velocidad de interconexión frente a una sola GPU.
+- ¿Cómo conviertes y cuantizas un modelo a GGUF?
+- Muchos modelos populares ya tienen archivos GGUF en Hugging Face, así que solo hace falta convertir un modelo publicado en otro formato, como un checkpoint safetensors de Hugging Face. La [guía de cuantización](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md) del repositor
+- Convertir: el script `convert_hf_to_gguf.py` del repositorio escribe un archivo GGUF a partir de un modelo de Hugging Face, por ejemplo con `--outtype bf16`. La guía señala que `--outtype auto` también funciona bien cuando el modelo se distribuye en 16 bits.
+- Cuantizar: `llama-quantize` toma el GGUF de alta precisión y escribe el archivo cuantizado, por ejemplo `llama-quantize model-bf16.gguf model-Q4_K_M.gguf Q4_K_M`.
+- Matriz de importancia: la opción `--imatrix` permite al cuantizador usar un archivo de matriz de importancia que, según la guía, puede reducir la pérdida de precisión.
+- Sin instalación local: la guía también remite al space GGUF-my-repo de Hugging Face para crear cuantizaciones sin instalar nada.
+- La cuantización puede introducir pérdida de precisión, que según la guía suele medirse como perplejidad o divergencia de Kullback-Leibler. Este artículo no midió esa pérdida en ningún formato, así que compara las salidas de dos cuantizaciones con tus propios prompts.
+- Una ruta compatible con la API Anthropic Messages y un endpoint de reranking, ambos en la lista de funciones de la documentación del servidor
+- Batching continuo, decodificación en paralelo para varios usuarios, salida JSON restringida por esquema y llamadas a funciones (tool use), según la misma lista de funciones
+- Un modo router que puede servir varios modelos y descargar los usados hace más tiempo cuando falta memoria (`--models-max` es 4 por defecto, según la documentación)
+- Llama Chat, la app de chat integrada que sirve el binario; las notas de la versión v1.2.0 citan entre sus cambios MCP como extensión integrada, modos de permisos para herramientas y el inicio de sesión en Hugging Face
+- **La instalación documentada más corta es el comando de una línea del README, y el primer comando es `llama cli -hf ggml-org/Qwen3.5-0.8B-GGUF`.** Docker, los binarios precompilados y una compilación con CMake desde el código fuente son las otras vías que documenta el proyecto.
+- install-llama-cpp-package-manager
+- ¿Qué gestores de paquetes instalan llama.cpp?
+- Además del instalador de una línea, la [guía de instalación](https://github.com/ggml-org/llama.cpp/blob/master/docs/install.md) del proyecto lista paquetes precompilados para cinco canales.
+- `winget install llama.cpp`
+- `conda install -c conda-forge llama.cpp`
+- `sudo port install llama.cpp`
+- `nix profile install nixpkgs#llama-cpp`
+- Según la guía de instalación, los paquetes de Homebrew y Winget se actualizan automáticamente con cada nueva versión de llama.cpp, y las compilaciones de conda-forge cubren CUDA y Vulkan (Windows, Linux) y Apple Metal (macOS). Comprueba la versión instalada con la opción `--version`.
+- Ollama es una de las formas más usadas de ejecutar LLMs locales sin tocar un sistema de compilación, y numerosos artículos técnicos de la comunidad y de terceros afirman que usa llama.cpp como motor de inferencia subyacente en la mayoría de las plataformas. El propio [README](https://github.com/olla
+- ¿Qué es la app de escritorio Llama?
+- Llama es una app de escritorio gratuita para macOS y Windows del equipo detrás de llama.cpp y Hugging Face. El sitio [llama.app](https://llama.app) la describe como una pequeña app de barra de menús (Mac) o de bandeja del sistema (Windows) que ejecuta modelos abiertos con llama.cpp, con un chat inte
+- Pensada para quien quiere llama.cpp sin terminal: según el sitio, la app elige la cuantización, el tamaño de contexto y otros ajustes adecuados para el equipo, mientras que cada ajuste de llama.cpp sigue siendo editable en un archivo de texto
+- Según el sitio, los modelos se guardan en la caché de Hugging Face, de modo que la app y llama.cpp pueden compartir los mismos archivos descargados
+- En Linux el sitio remite al instalador de línea de comandos en lugar de a una app
+- Esta sección resume la descripción del propio proveedor; la app no se evaluó aquí con pruebas de rendimiento. Para una prueba práctica, consulta la [reseña de la app Llama](/es/power-local-llm/llama-app-review).
+- Quieres gestionar modelos en una app lista para usar y sin terminal — Ollama, LM Studio o la app Llama encajan mejor con esa necesidad
+- Un camino corto a un modelo local en funcionamiento sin paso de compilación, para quien no necesita configuración a nivel de motor.
+- llama.cpp no tiene un instalador de un clic con asistente de configuración. Instálalo con el comando de una línea o un gestor de paquetes, compílalo con CMake desde el código fuente o descarga un binario precompilado desde GitHub, y luego ejecútalo desde la línea de comandos o su propia interfaz web
+- Error 4: copiar nombres de comandos y parámetros antiguos
+- Algunas guías antiguas usan binarios separados `llama-cli` y `llama-server` y un `-ngl 99` explícito. El README actual muestra `llama cli` y `llama serve`, la documentación del servidor sigue listando `llama-server` y `-ngl` es `auto` por defecto. Revisa `--help` en la compilación que instalaste ant
+- Error 5: cargar un archivo de modelo que no es GGUF
+- llama.cpp ejecuta archivos GGUF. Un checkpoint de Hugging Face en otro formato, como safetensors, debe convertirse antes con `convert_hf_to_gguf.py`; también puedes descargar directamente un repositorio GGUF ya preparado con `-hf`.
+- Error 6: fijar un tamaño de contexto mayor que la memoria disponible
+- Un valor mayor de `-c` necesita más memoria de caché KV además de los pesos del modelo. Si la carga falla o el sistema empieza a usar swap, reduce el tamaño de contexto, elige una cuantización menor o baja con `-ngl` las capas enviadas a la GPU.
+- Ejecuta `curl -LsSf https://llama.app/install.sh | sh` en Linux o macOS, o `irm https://llama.app/install.ps1 | iex` en PowerShell de Windows, y luego `llama cli -hf ggml-org/Qwen3.5-0.8B-GGUF` para descargar un modelo pequeño de Hugging Face y chatear en la terminal; `llama serve -hf ggml-org/Qwen3
+- Numerosos artículos técnicos de la comunidad y de terceros afirman que Ollama usa llama.cpp como motor de inferencia en la mayoría de las plataformas, añadiendo por encima su propio registro de modelos, CLI y sistema Modelfile. El propio README de Ollama incluye llama.cpp entre los backends compatib
+- llama-server incluye una interfaz web integrada basada en navegador, pero el propio motor no tiene instalador gráfico. El equipo ofrece además, aparte, la app de escritorio Llama para macOS y Windows. Varias apps de terceros, incluidos frontends compatibles con Ollama y con la API de OpenAI, pueden 
+- ¿Cómo instalo llama.cpp con Homebrew (brew install llama.cpp) o winget?
+- Ejecuta `brew install llama.cpp` en macOS o Linux, o `winget install llama.cpp` en Windows. La guía de instalación del proyecto también lista conda-forge, MacPorts y Nix, e indica que los paquetes de Homebrew y Winget se actualizan automáticamente con cada nueva versión.
+- ¿Cuál es la última versión de llama.cpp?
+- La última versión formal en la página de releases de GitHub es la v1.2.0, publicada el 2026-12-16. La versión 1.0.0 (2026-11-13) introdujo el versionado semántico para las bibliotecas llama.cpp y ggml, así que un salto de versión mayor indica ahora un cambio incompatible de API o ABI.
+- ¿Qué significan las etiquetas con número b de llama.cpp?
+- Etiquetas como b12377 son números de compilación. El README llama «Nightly» a las versiones con etiqueta b y «Release» a las de etiqueta v (por ejemplo v1.2.0). Usa una versión v como referencia estable y una etiqueta b cuando necesites una compilación concreta.
+- ¿Cuál es el puerto por defecto de llama serve?
+- La documentación del servidor indica 9931 como valor por defecto de `--port`; usa `--port` para cambiarlo. Los endpoints compatibles con OpenAI están en ese puerto bajo `/v1`.
+- ¿Cuáles son los parámetros más útiles de llama.cpp?
+- `-hf <user>/<model>[:quant]` descarga un modelo de Hugging Face, `-m` carga un archivo GGUF local, `-c` fija el tamaño de contexto, `-ngl` indica cuántas capas van a la GPU y `--port` define el puerto del servidor. Ejecuta el binario con `--help` para ver la lista completa de tu compilación.
+- ¿Cómo convierto mi propio modelo a GGUF?
+- Ejecuta el script `convert_hf_to_gguf.py` del repositorio sobre un modelo de Hugging Face y después `llama-quantize` sobre el resultado, por ejemplo `llama-quantize model-bf16.gguf model-Q4_K_M.gguf Q4_K_M`. La guía de cuantización también remite al space GGUF-my-repo de Hugging Face para quien no q
+- ¿Puede llama.cpp usar más de una GPU?
+- Sí. Según la guía multi-GPU del proyecto, `--split-mode` (`-sm`) elige entre `none`, `layer` (por defecto), `row` (obsoleto) y `tensor` (experimental), y `--tensor-split` fija la parte de cada GPU.
+- ¿Forma llama.cpp ahora parte de Hugging Face?
+- El equipo de ggml.ai, fundador de llama.cpp, anunció el 2026-02-20 que se une a Hugging Face. Según ese anuncio, los proyectos de ggml-org siguen abiertos y dirigidos por la comunidad, y el equipo sigue manteniendo ggml y llama.cpp a tiempo completo. El repositorio continúa con licencia MIT.
+- ¿Puedo usar llama.cpp desde Python?
+- Sí, mediante bindings de terceros. [llama-cpp-python](https://github.com/abetlen/llama-cpp-python) es un proyecto aparte con licencia MIT que envuelve la biblioteca y usa sus propios números de versión. También puedes usar `llama serve`, que expone una API compatible con OpenAI a la que se puede lla
+- ¿Cómo compilo ggml-org/llama.cpp con git clone, para CPU o CUDA?
+- Clona el repositorio con `git clone https://github.com/ggml-org/llama.cpp` y ejecuta dentro `cmake -B build` y `cmake --build build --config Release`. La guía de compilación lista las opciones para CUDA, Vulkan, HIP y otros backends, e indica que Metal está activado por defecto en macOS. En Windows 
+- https://github.com/ggml-org/llama.cpp/blob/master/docs/install.md
+- llama.cpp — Instalar una versión precompilada
+- La guía del proyecto con paquetes de Homebrew, Winget, conda-forge, MacPorts y Nix y sus comandos.
+- https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md
+- llama.cpp — Documentación del servidor HTTP
+- Lista de funciones, argumentos de línea de comandos y valores por defecto (puerto, capas en GPU, tamaño de contexto, modo router) del servidor integrado.
+- https://github.com/ggml-org/llama.cpp/blob/master/docs/multi-gpu.md
+- llama.cpp — Guía multi-GPU
+- Modos de reparto, opciones y recetas para ejecutar un modelo en varias GPU.
+- https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md
+- llama.cpp — Guía de cuantización
+- Flujo en dos fases para convertir un modelo a GGUF y cuantizarlo con llama-quantize.
+- https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md
+- llama.cpp — Guía de compilación
+- Instrucciones de compilación con CMake y backends documentados, entre ellos MUSA, OpenCL y ZenDNN.
+- https://github.com/ggml-org/llama.cpp/releases/tag/v1.2.0
+- llama.cpp v1.2.0 — Notas de la versión
+- Notas de la última versión formal, publicada el 2026-12-16.
+- https://huggingface.co/blog/ggml-org/llama-cpp-v1
+- llama.cpp v1.0.0 — Anuncio
+- Entrada del blog de Hugging Face del equipo del proyecto sobre versionado semántico, canales de distribución y las apps de escritorio Llama.
+- https://github.com/ggml-org/llama.cpp/discussions/19759
+- ggml.ai se une a Hugging Face — Anuncio
+- Anuncio del equipo del proyecto de que ggml.ai se une a Hugging Face, con los compromisos indicados para los proyectos de código abierto.
+- Llama — App de escritorio del equipo de llama.cpp
+- Página del proveedor de la app Llama (barra de menús y bandeja del sistema) y del instalador de línea de comandos.
+- [llamafile explicado](/es/power-local-llm/llamafile-explained) — empaqueta llama.cpp y un modelo en un único ejecutable multiplataforma con Cosmopolitan Libc, a cambio de renunciar a las funciones más nuevas de llama.cpp por una portabilidad de un solo archivo sin instalación.
+- [vLLM explicado](/es/power-local-llm/vllm-explained) — el motor de servicio para producción basado en PagedAttention y batching continuo, pensado para despliegues en GPU de alta concurrencia y no para un único usuario local.
+- [LocalAI explicado](/es/power-local-llm/localai-explained) — un servidor autoalojado compatible con la API de OpenAI que envuelve llama.cpp y otros backends para añadir endpoints multimodales (imagen, audio, embeddings).
+- [TensorRT-LLM explicado](/es/power-local-llm/tensorrt-llm-explained) — el motor de NVIDIA, compilado de antemano y solo para NVIDIA, en contraste con la flexibilidad de hardware de llama.cpp en CPU, Apple Silicon y varios fabricantes de GPU.
+- [SGLang explicado](/es/power-local-llm/sglang-explained) — un motor de servicio en GPU basado en la reutilización de caché RadixAttention y la salida estructurada a nivel de motor, orientado a producción y no al equipo único o edge.
+- [Reseña de la app Llama](/es/power-local-llm/llama-app-review) — la app de escritorio del equipo de llama.cpp y Hugging Face, que envuelve llama.cpp en una interfaz de barra de menús o bandeja del sistema, para quien quiere el motor sin terminal.
+- **llama.cpp é um programa C/C++ gratuito (licença MIT) que executa LLMs em CPU ou GPU: instale com `curl -LsSf https://llama.app/install.sh | sh` (Linux, macOS) ou `irm https://llama.app/install.ps1 | iex` (Windows) e comece com `llama cli -hf ggml-org/Qwen3.5-0.8B-GGUF`.** [README](https://github.c
+- Publica com frequência tags numeradas por build (ex.: b12377); a versão formal mais recente é a v1.2.0 (2026-12-16), listada na [página de releases do GitHub](https://github.com/ggml-org/llama.cpp/releases)
+- Como o llama.cpp executa um prompt
+- how-llama-cpp-runs-a-prompt
+- Converter e quantizar seu próprio modelo
+- Instalar com um gerenciador de pacotes
+- install-llama-cpp-package-manager
+- O llama.cpp é um mecanismo de inferência C/C++ gratuito e com licença MIT criado por Georgi Gerganov, que executa LLMs localmente em CPU ou GPU, definiu o formato de modelo GGUF, e serve como backend de inferência sobre o qual várias ferramentas de IA local se apoiam, incluindo, segundo relatos comu
+- Em vez de um app de um clique, o llama.cpp é o próprio código do mecanismo que carrega um arquivo de modelo e gera texto — o Ollama (segundo relatos) e vários outros apps de IA local rodam o llama.cpp por baixo e colocam uma interface mais amigável por cima.
+- Sem instalador gráfico para o motor em si — usado via linha de comando, interface web embutida ou bindings de linguagem (o app de desktop Llama, separado, aparece mais abaixo)
+- Em 2026-02-20, a ggml.ai (a equipe fundadora do llama.cpp) anunciou que está se juntando à Hugging Face; segundo o [anúncio](https://github.com/ggml-org/llama.cpp/discussions/19759), os projetos da ggml-org continuam abertos e conduzidos pela comunidade
+- Desde a v1.0.0 (2026-11-13), as bibliotecas llama.cpp e ggml usam versionamento semântico, então um salto de versão maior indica uma mudança incompatível de API ou ABI, segundo o [anúncio do projeto](https://huggingface.co/blog/ggml-org/llama-cpp-v1)
+- O llama.cpp é um mecanismo de baixo nível e um conjunto de ferramentas de linha de comando, não um app de chat para o consumidor — o motor em si não tem instalador gráfico. A equipe oferece à parte o [app de desktop Llama](https://llama.app) (veja abaixo), e apps como LM Studio e Ollama existem em p
+- how-llama-cpp-runs-a-prompt
+- Como o llama.cpp executa um prompt?
+- O llama.cpp carrega um arquivo GGUF, converte o seu prompt em tokens, processa o prompt inteiro de uma só vez para preencher o cache KV e depois gera a resposta token por token.
+- Carga: o arquivo GGUF fornece os pesos, o tokenizador e os metadados, então, para um modelo de texto, um único arquivo GGUF costuma bastar para começar.
+- Processamento do prompt (prefill): os tokens do prompt são processados em lote e suas chaves e valores de atenção ficam guardados no cache KV.
+- Geração (decode): cada novo token é amostrado a partir da saída do modelo e acrescentado, reaproveitando as chaves e valores em cache em vez de recalcular o prompt inteiro.
+- Offload para a GPU: `-ngl` (`--n-gpu-layers`) define quantas camadas ficam na VRAM. A documentação do servidor lista um número, `auto` ou `all` como valores, com `auto` como padrão; as camadas que não cabem ficam na CPU.
+- Tamanho do contexto: `-c` (`--ctx-size`) define o contexto do prompt. A documentação do servidor lista o padrão 0, que significa que o tamanho é lido do modelo. Um contexto maior exige mais memória de cache KV.
+- Precisão do cache KV: `-ctk` e `-ctv` escolhem o tipo de cache (o guia multi-GPU lista f16 como padrão e q8_0 entre as outras opções) para reduzir a memória do cache.
+- A decodificação especulativa com um modelo rascunho separado consta entre os recursos do servidor, para quem quer gerar mais rápido com um modelo maior.
+- Alguns guias antigos mostram `-ngl 99` ou um `-c 4096` fixo. A documentação atual do servidor lista `auto` como padrão de `-ngl` e, por padrão, um tamanho de contexto lido do modelo; rode `--help` no seu build antes de copiar parâmetros antigos. Este artigo não mediu como essas configurações alteram
+- Para GPUs da Moore Threads, com o SDK MUSA instalado, como descreve o guia de compilação.
+- Aceleração por GPU via OpenCL em GPUs Adreno recentes, usada principalmente em Android e em dispositivos Windows em Arm.
+- Primitivas otimizadas de multiplicação de matrizes para CPUs AMD EPYC, documentadas no guia de compilação como acelerador do lado da CPU.
+- Como o llama.cpp usa mais de uma GPU?
+- O llama.cpp pode distribuir um modelo entre várias GPUs com a opção `--split-mode` (`-sm`), que o [guia multi-GPU](https://github.com/ggml-org/llama.cpp/blob/master/docs/multi-gpu.md) documenta em quatro modos.
+- Usa apenas uma GPU; escolha qual com `--main-gpu`.
+- Paralelismo em pipeline: cada GPU guarda uma fatia contígua de camadas. O guia o descreve como a escolha multi-GPU padrão e mais compatível.
+- Marcado como obsoleto (deprecated) no guia e substituído pelo modo tensor quando este pode ser usado.
+- Marcado como experimental: divide pesos e cache KV entre as GPUs, visando gerar tokens mais rápido. O guia espera bom desempenho principalmente com várias GPUs NVIDIA no backend CUDA.
+- `--tensor-split` (`-ts`) define quanto do modelo cada GPU recebe e `--list-devices` mostra as GPUs que o llama.cpp enxerga. Este artigo não mediu ganhos multi-GPU; segundo o guia, o resultado depende do modo de divisão e da velocidade de interconexão em comparação com uma única GPU.
+- Como converter um modelo para GGUF e quantizá-lo?
+- Muitos modelos populares já têm arquivos GGUF no Hugging Face, então a conversão só é necessária para um modelo publicado em outro formato, como um checkpoint safetensors do Hugging Face. O [guia de quantização](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md) do repositór
+- Converter: o script `convert_hf_to_gguf.py` do repositório gera um arquivo GGUF a partir de um modelo do Hugging Face, por exemplo com `--outtype bf16`. O guia observa que `--outtype auto` também funciona bem quando o modelo é distribuído em 16 bits.
+- Quantizar: `llama-quantize` pega o GGUF de alta precisão e grava o arquivo quantizado, por exemplo `llama-quantize model-bf16.gguf model-Q4_K_M.gguf Q4_K_M`.
+- Matriz de importância: a opção `--imatrix` permite que o quantizador use um arquivo de matriz de importância que, segundo o guia, pode reduzir a perda de precisão.
+- Sem instalação local: o guia também aponta para o space GGUF-my-repo no Hugging Face para criar quants sem instalar nada.
+- A quantização pode causar perda de precisão, que segundo o guia costuma ser medida como perplexidade ou divergência de Kullback-Leibler. Este artigo não mediu essa perda em nenhum formato, então compare as saídas de duas quantizações com os seus próprios prompts.
+- Uma rota compatível com a API Anthropic Messages e um endpoint de reranking, ambos na lista de recursos da documentação do servidor
+- Batching contínuo, decodificação paralela para vários usuários, saída JSON restrita por esquema e chamada de funções (tool use), segundo a mesma lista de recursos
+- Um modo roteador que pode servir vários modelos e descarregar os menos usados recentemente quando falta memória (`--models-max` é 4 por padrão, segundo a documentação)
+- O Llama Chat, o app de chat integrado servido pelo binário; as notas da versão v1.2.0 citam entre as mudanças o MCP como extensão integrada, modos de permissão de ferramentas e o login na Hugging Face
+- **A instalação documentada mais curta é o comando de uma linha do README, e o primeiro comando é `llama cli -hf ggml-org/Qwen3.5-0.8B-GGUF`.** Docker, binários pré-compilados e uma compilação com CMake a partir do código-fonte são os outros caminhos que o projeto documenta.
+- install-llama-cpp-package-manager
+- Quais gerenciadores de pacotes instalam o llama.cpp?
+- Além do instalador de uma linha, o [guia de instalação](https://github.com/ggml-org/llama.cpp/blob/master/docs/install.md) do projeto lista pacotes pré-compilados para cinco canais.
+- `winget install llama.cpp`
+- `conda install -c conda-forge llama.cpp`
+- `sudo port install llama.cpp`
+- `nix profile install nixpkgs#llama-cpp`
+- Segundo o guia de instalação, os pacotes do Homebrew e do Winget são atualizados automaticamente a cada nova versão do llama.cpp, e os builds do conda-forge cobrem CUDA e Vulkan (Windows, Linux) e Apple Metal (macOS). Confira a versão instalada com a opção `--version`.
+- O Ollama é uma das formas mais usadas de rodar LLMs locais sem mexer em um sistema de build, e diversos artigos técnicos de comunidade e de terceiros descrevem que ele usa o llama.cpp como mecanismo de inferência subjacente na maioria das plataformas. O próprio [README](https://github.com/ollama/oll
+- O que é o app de desktop Llama?
+- O Llama é um app de desktop gratuito para macOS e Windows, feito pela equipe por trás do llama.cpp e da Hugging Face. O site [llama.app](https://llama.app) o descreve como um pequeno app de barra de menus (Mac) ou de bandeja do sistema (Windows) que executa modelos abertos com o llama.cpp, com chat 
+- Voltado a quem quer o llama.cpp sem terminal: segundo o site, o app escolhe a quantização, o tamanho de contexto e outras configurações adequadas ao computador, enquanto cada configuração do llama.cpp continua editável em um arquivo de texto
+- Segundo o site, os modelos ficam no cache da Hugging Face, de modo que o app e o llama.cpp podem compartilhar os mesmos arquivos baixados
+- No Linux, o site aponta para o instalador de linha de comando em vez de um app
+- Esta seção resume a descrição do próprio fornecedor; o app não foi avaliado aqui com benchmarks. Para um teste prático, veja a [análise do app Llama](/pt/power-local-llm/llama-app-review).
+- Você quer gerenciar modelos em um app pronto e sem terminal — o Ollama, o LM Studio ou o app Llama atendem melhor a essa necessidade
+- Um caminho curto até um modelo local funcionando sem etapa de build, para quem não precisa de configuração no nível do mecanismo.
+- O llama.cpp não tem um instalador de um clique com assistente de configuração. Instale com o comando de uma linha ou um gerenciador de pacotes, compile com CMake a partir do código-fonte ou baixe um binário pré-compilado do GitHub, e depois execute-o pela linha de comando ou pela sua própria interfa
+- Erro 4: copiar nomes de comandos e parâmetros antigos
+- Alguns guias antigos usam binários separados `llama-cli` e `llama-server` e um `-ngl 99` explícito. O README atual mostra `llama cli` e `llama serve`, a documentação do servidor ainda lista `llama-server` e `-ngl` é `auto` por padrão. Confira `--help` no build que você instalou antes de copiar um co
+- Erro 5: carregar um arquivo de modelo que não é GGUF
+- O llama.cpp executa arquivos GGUF. Um checkpoint do Hugging Face em outro formato, como safetensors, precisa ser convertido antes com `convert_hf_to_gguf.py`; você também pode baixar diretamente um repositório GGUF pronto com `-hf`.
+- Erro 6: definir um tamanho de contexto maior do que a memória permite
+- Um valor maior de `-c` exige mais memória de cache KV além dos pesos do modelo. Se o carregamento falhar ou o sistema começar a usar swap, reduza o tamanho do contexto, escolha uma quantização menor ou diminua com `-ngl` as camadas enviadas à GPU.
+- Execute `curl -LsSf https://llama.app/install.sh | sh` no Linux ou macOS, ou `irm https://llama.app/install.ps1 | iex` no PowerShell do Windows, e depois `llama cli -hf ggml-org/Qwen3.5-0.8B-GGUF` para baixar um modelo pequeno do Hugging Face e conversar no terminal; `llama serve -hf ggml-org/Qwen3.
+- Diversos artigos técnicos de comunidade e de terceiros descrevem que o Ollama usa o llama.cpp como mecanismo de inferência na maioria das plataformas, adicionando por cima seu próprio registro de modelos, CLI e sistema Modelfile. O próprio README do Ollama lista o llama.cpp entre os backends suporta
+- O llama-server inclui uma interface web embutida baseada em navegador, mas o motor em si não tem instalador gráfico. A equipe oferece ainda, à parte, o app de desktop Llama para macOS e Windows. Vários apps de terceiros, incluindo front-ends compatíveis com Ollama e com a API da OpenAI, podem se con
+- Como instalar o llama.cpp com Homebrew (brew install llama.cpp) ou winget?
+- Execute `brew install llama.cpp` no macOS ou Linux, ou `winget install llama.cpp` no Windows. O guia de instalação do projeto também lista conda-forge, MacPorts e Nix e diz que os pacotes do Homebrew e do Winget são atualizados automaticamente a cada nova versão.
+- Qual é a versão mais recente do llama.cpp?
+- A versão formal mais recente na página de releases do GitHub é a v1.2.0, publicada em 2026-12-16. A versão 1.0.0 (2026-11-13) introduziu o versionamento semântico para as bibliotecas llama.cpp e ggml, então um salto de versão maior passa a indicar uma mudança incompatível de API ou ABI.
+- O que significam as tags com número b do llama.cpp?
+- Tags como b12377 são números de build. O README chama as versões com tag b de "Nightly" e as com tag v (por exemplo v1.2.0) de "Release". Use uma versão v como referência estável e uma tag b quando precisar de um build específico.
+- Qual é a porta padrão do llama serve?
+- A documentação do servidor lista 9931 como padrão de `--port`; use `--port` para mudar. Os endpoints compatíveis com a OpenAI ficam nessa porta em `/v1`.
+- Quais são os parâmetros mais úteis do llama.cpp?
+- `-hf <user>/<model>[:quant]` baixa um modelo do Hugging Face, `-m` carrega um arquivo GGUF local, `-c` define o tamanho do contexto, `-ngl` define quantas camadas vão para a GPU e `--port` define a porta do servidor. Rode o binário com `--help` para ver a lista completa do seu build.
+- Como converto meu próprio modelo para GGUF?
+- Rode o script `convert_hf_to_gguf.py` do repositório em um modelo do Hugging Face e depois `llama-quantize` no resultado, por exemplo `llama-quantize model-bf16.gguf model-Q4_K_M.gguf Q4_K_M`. O guia de quantização também aponta para o space GGUF-my-repo no Hugging Face para quem não quer configurar
+- O llama.cpp pode usar mais de uma GPU?
+- Sim. Segundo o guia multi-GPU do projeto, `--split-mode` (`-sm`) escolhe entre `none`, `layer` (padrão), `row` (obsoleto) e `tensor` (experimental), e `--tensor-split` define a parte de cada GPU.
+- O llama.cpp agora faz parte da Hugging Face?
+- A equipe da ggml.ai, fundadora do llama.cpp, anunciou em 2026-02-20 que está se juntando à Hugging Face. Segundo esse anúncio, os projetos da ggml-org continuam abertos e conduzidos pela comunidade, e a equipe segue mantendo o ggml e o llama.cpp em tempo integral. O repositório continua com licença 
+- Posso usar o llama.cpp a partir do Python?
+- Sim, por meio de bindings de terceiros. O [llama-cpp-python](https://github.com/abetlen/llama-cpp-python) é um projeto separado, com licença MIT, que envolve a biblioteca e usa seus próprios números de versão. Você também pode usar `llama serve`, que expõe uma API compatível com a OpenAI que o clien
+- Como compilo o ggml-org/llama.cpp com git clone, para CPU ou CUDA?
+- Clone o repositório com `git clone https://github.com/ggml-org/llama.cpp` e execute dentro dele `cmake -B build` e `cmake --build build --config Release`. O guia de compilação lista as opções para CUDA, Vulkan, HIP e outros backends e informa que o Metal vem ativado por padrão no macOS. No Windows e
+- https://github.com/ggml-org/llama.cpp/blob/master/docs/install.md
+- llama.cpp — Instalar uma versão pré-compilada
+- O guia do projeto com pacotes do Homebrew, Winget, conda-forge, MacPorts e Nix e seus comandos.
+- https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md
+- llama.cpp — Documentação do servidor HTTP
+- Lista de recursos, argumentos de linha de comando e padrões (porta, camadas na GPU, tamanho de contexto, modo roteador) do servidor integrado.
+- https://github.com/ggml-org/llama.cpp/blob/master/docs/multi-gpu.md
+- llama.cpp — Guia multi-GPU
+- Modos de divisão, opções e receitas para executar um modelo em várias GPUs.
+- https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md
+- llama.cpp — Guia de quantização
+- Fluxo em duas fases para converter um modelo para GGUF e quantizá-lo com llama-quantize.
+- https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md
+- llama.cpp — Guia de compilação
+- Instruções de compilação com CMake e backends documentados, incluindo MUSA, OpenCL e ZenDNN.
+- https://github.com/ggml-org/llama.cpp/releases/tag/v1.2.0
+- llama.cpp v1.2.0 — Notas da versão
+- Notas da versão formal mais recente, publicada em 2026-12-16.
+- https://huggingface.co/blog/ggml-org/llama-cpp-v1
+- llama.cpp v1.0.0 — Anúncio
+- Post do blog da Hugging Face pela equipe do projeto sobre versionamento semântico, canais de distribuição e os apps de desktop Llama.
+- https://github.com/ggml-org/llama.cpp/discussions/19759
+- ggml.ai se junta à Hugging Face — Anúncio
+- Anúncio da equipe do projeto de que a ggml.ai está se juntando à Hugging Face, com os compromissos declarados para os projetos de código aberto.
+- Llama — App de desktop da equipe do llama.cpp
+- Página do fornecedor sobre o app Llama (barra de menus e bandeja do sistema) e o instalador de linha de comando.
+- [llamafile explicado](/pt/power-local-llm/llamafile-explained) — empacota o llama.cpp e um modelo em um único executável multiplataforma com Cosmopolitan Libc, trocando os recursos mais novos do llama.cpp por portabilidade de um só arquivo, sem instalação.
+- [vLLM explicado](/pt/power-local-llm/vllm-explained) — o mecanismo de serving para produção baseado em PagedAttention e batching contínuo, voltado a implantações em GPU com alta concorrência e não ao uso local individual.
+- [LocalAI explicado](/pt/power-local-llm/localai-explained) — um servidor auto-hospedado compatível com a API da OpenAI que envolve o llama.cpp e outros backends para adicionar endpoints multimodais (imagem, áudio, embeddings).
+- [TensorRT-LLM explicado](/pt/power-local-llm/tensorrt-llm-explained) — o mecanismo da NVIDIA, compilado antecipadamente e exclusivo para NVIDIA, em contraste com a flexibilidade de hardware do llama.cpp em CPU, Apple Silicon e vários fabricantes de GPU.
+- [SGLang explicado](/pt/power-local-llm/sglang-explained) — um mecanismo de serving em GPU baseado na reutilização de cache RadixAttention e em saída estruturada no nível do mecanismo, voltado à produção e não à máquina única ou ao edge.
+- [Análise do app Llama](/pt/power-local-llm/llama-app-review) — o app de desktop da equipe do llama.cpp e da Hugging Face, que envolve o llama.cpp em uma interface de barra de menus ou bandeja do sistema, para quem quer o motor sem terminal.
+- **llama.cpp برنامج مجاني بلغة C/C++ ورخصة MIT يشغّل نماذج اللغة الكبيرة على المعالج أو بطاقة الرسوميات: ثبّته بالأمر `curl -LsSf https://llama.app/install.sh | sh` (Linux وmacOS) أو `irm https://llama.app/install.ps1 | iex` (Windows) ثم ابدأ بالأمر `llama cli -hf ggml-org/Qwen3.5-0.8B-GGUF`.** [READ
+- يصدر علامات مرقّمة حسب البناء بشكل متكرر (مثل b12377)، وأحدث إصدار رسمي هو v1.2.0 (2026-12-16) وهو مدرج في [صفحة إصدارات GitHub](https://github.com/ggml-org/llama.cpp/releases)
+- كيف ينفّذ llama.cpp المطالبة
+- how-llama-cpp-runs-a-prompt
+- استخدام عدة معالجات رسومية
+- install-llama-cpp-package-manager
+- llama.cpp محرك استدلال مجاني بلغة C/C++ مرخّص بموجب MIT أنشأه Georgi Gerganov، يشغّل النماذج اللغوية محليًا على وحدة المعالجة المركزية أو الرسوميات، وعرّف صيغة النماذج GGUF، ويُستخدم كخلفية استدلال تعتمد عليها أدوات عديدة للذكاء الاصطناعي المحلي، من بينها، وفق ما يُذكر عادةً، Ollama على معظم المنصات
+- بدلاً من تطبيق جاهز بضغطة زر، llama.cpp هو كود المحرك نفسه الذي يحمّل ملف النموذج ويولّد النص — يشغّل Ollama (وفق ما يُذكر) وتطبيقات أخرى كثيرة للذكاء الاصطناعي المحلي برنامج llama.cpp في الخلفية ويضيفون فوقه واجهة أكثر سهولة.
+- لا يوجد مثبّت رسومي للمحرك نفسه — يُستخدم عبر سطر الأوامر أو واجهة الويب المدمجة أو ربط اللغات البرمجية (ويرد أدناه تطبيق Llama المكتبي المنفصل)
+- في 2026-02-20 أعلن فريق ggml.ai (الفريق المؤسس لـ llama.cpp) انضمامه إلى Hugging Face؛ ووفق [الإعلان](https://github.com/ggml-org/llama.cpp/discussions/19759) تبقى مشاريع ggml-org مفتوحة وتقودها المجتمعات
+- منذ الإصدار v1.0.0 (2026-11-13) تعتمد مكتبتا llama.cpp وggml الترقيم الدلالي للإصدارات، فيدل رفع الرقم الرئيسي على تغيير غير متوافق في واجهة API أو ABI، وفق [إعلان المشروع](https://huggingface.co/blog/ggml-org/llama-cpp-v1)
+- llama.cpp محرك منخفض المستوى ومجموعة أدوات سطر أوامر، وليس تطبيق دردشة موجهًا للمستهلك — المحرك نفسه بلا مثبّت رسومي. يقدّم الفريق [تطبيق Llama المكتبي](https://llama.app) بشكل منفصل (انظر أدناه)، وتوجد تطبيقات مثل LM Studio وOllama جزئيًا لوضع واجهة أكثر سهولة أمام محركات مثل هذا.
+- how-llama-cpp-runs-a-prompt
+- كيف ينفّذ llama.cpp المطالبة؟
+- يحمّل llama.cpp ملف GGUF ويحوّل مطالبتك إلى رموز (tokens) ويعالج المطالبة كاملة في مرور واحد لملء ذاكرة KV المؤقتة، ثم يولّد الإجابة رمزًا بعد رمز.
+- التحميل: يوفّر ملف GGUF الأوزان والمُرمِّز والبيانات الوصفية، لذا يكفي عادةً ملف GGUF واحد لبدء تشغيل نموذج نصي.
+- معالجة المطالبة (prefill): تُعالَج رموز المطالبة دفعةً واحدة وتُخزَّن مفاتيح الانتباه وقيمه في ذاكرة KV المؤقتة.
+- التوليد (decode): يُؤخذ كل رمز جديد من مخرجات النموذج ويُضاف، مع إعادة استخدام المفاتيح والقيم المخزّنة بدل إعادة حساب المطالبة كاملة.
+- نقل الطبقات إلى GPU: يحدد `-ngl` (`--n-gpu-layers`) عدد الطبقات المحفوظة في VRAM. تذكر وثائق الخادم رقمًا أو `auto` أو `all` قيمًا ممكنة، والافتراضي `auto`؛ وتبقى الطبقات التي لا تتسع على المعالج.
+- حجم السياق: يحدد `-c` (`--ctx-size`) سياق المطالبة. تذكر وثائق الخادم القيمة الافتراضية 0، أي أن الحجم يُقرأ من النموذج. ويحتاج السياق الأكبر إلى ذاكرة KV أكثر.
+- دقة ذاكرة KV: يختار `-ctk` و`-ctv` نوع الذاكرة المؤقتة (يذكر دليل multi-GPU أن الافتراضي f16 وأن q8_0 من الخيارات الأخرى) لتقليل ذاكرتها.
+- يُذكر فك الترميز التخميني مع نموذج مسودة منفصل ضمن ميزات الخادم، للإعدادات التي تريد توليدًا أسرع من نموذج أكبر.
+- تعرض بعض الأدلة القديمة `-ngl 99` أو `-c 4096` ثابتًا. تذكر وثائق الخادم الحالية أن `auto` هو الافتراضي لـ `-ngl` وأن حجم السياق يُقرأ من النموذج افتراضيًا؛ لذا شغّل `--help` على بنائك قبل نسخ معاملات قديمة. لم تقِس هذه المقالة أثر هذه الإعدادات في السرعة.
+- لمعالجات Moore Threads الرسومية مع تثبيت MUSA SDK، كما يصف دليل البناء.
+- تسريع على معالجات Adreno الرسومية الحديثة عبر OpenCL، ويُستخدم غالبًا على أجهزة Android وWindows على Arm.
+- عمليات ضرب مصفوفات محسّنة لمعالجات AMD EPYC، ويوثقها دليل البناء بوصفها مسرّعًا من جهة المعالج.
+- كيف يستخدم llama.cpp أكثر من معالج رسومي واحد؟
+- يستطيع llama.cpp توزيع نموذج واحد على عدة معالجات رسومية بالخيار `--split-mode` (`-sm`)، وتوثّق [دليل multi-GPU](https://github.com/ggml-org/llama.cpp/blob/master/docs/multi-gpu.md) أربعة أوضاع.
+- يستخدم معالجًا رسوميًا واحدًا فقط؛ اختره بـ `--main-gpu`.
+- توازي خطّي: يحمل كل معالج رسومي شريحة متصلة من الطبقات. يصفه الدليل بأنه الخيار الافتراضي والأكثر توافقًا لعدة معالجات.
+- موسوم في الدليل بأنه مهجور (deprecated) وحلّ محله وضع tensor حيثما أمكن استخدامه.
+- موسوم بأنه تجريبي: يقسّم الأوزان وذاكرة KV بين المعالجات الرسومية بهدف توليد رموز أسرع. يتوقع الدليل أداءً جيدًا خصوصًا مع عدة معالجات NVIDIA على واجهة CUDA.
+- يحدد `--tensor-split` (`-ts`) حصة كل معالج رسومي من النموذج، ويعرض `--list-devices` المعالجات التي يراها llama.cpp. لم تقِس هذه المقالة تسريع تعدد المعالجات؛ ويذكر الدليل نفسه أن النتيجة تعتمد على وضع التقسيم وعلى سرعة الربط البيني مقارنةً بمعالج واحد.
+- كيف تحوّل نموذجًا إلى GGUF وتضغطه كميًا؟
+- لكثير من النماذج الشائعة ملفات GGUF جاهزة على Hugging Face، لذا لا يلزم التحويل إلا لنموذج منشور بصيغة أخرى، مثل نقطة تحقق safetensors من Hugging Face. ويصف [دليل الضغط الكمي](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md) في المستودع مرحلتين: تحويل النموذج الأصلي إلى GG
+- التحويل: يكتب السكربت `convert_hf_to_gguf.py` في المستودع ملف GGUF من نموذج Hugging Face، مثلًا مع `--outtype bf16`. يشير الدليل إلى أن `--outtype auto` يعمل جيدًا أيضًا حين يكون النموذج موزّعًا بصيغة 16 بت.
+- الضغط الكمي: يأخذ `llama-quantize` ملف GGUF عالي الدقة ويكتب الملف المضغوط، مثل `llama-quantize model-bf16.gguf model-Q4_K_M.gguf Q4_K_M`.
+- مصفوفة الأهمية: يتيح الخيار `--imatrix` للمضغِّط استخدام ملف مصفوفة أهمية، وهو ما يقول الدليل إنه قد يقلل فقدان الدقة.
+- دون إعداد محلي: يشير الدليل أيضًا إلى مساحة GGUF-my-repo على Hugging Face لإنشاء صيغ مضغوطة دون تثبيت أي شيء.
+- قد يسبب الضغط الكمي فقدانًا في الدقة، ويقول الدليل إنه يُقاس عادةً بالحيرة (perplexity) أو بتباعد كولباك-لايبلر. لم تقِس هذه المقالة هذا الفقدان لأي صيغة، فقارن مخرجات ضغطين كميين على مطالباتك أنت.
+- مسار متوافق مع Anthropic Messages API ونقطة نهاية لإعادة الترتيب (reranking)، وكلاهما في قائمة ميزات وثائق الخادم
+- تجميع مستمر للطلبات (continuous batching) وفك ترميز متوازٍ لعدة مستخدمين وإخراج JSON مقيّد بمخطط واستدعاء الدوال (tool use)، وفق قائمة الميزات نفسها
+- وضع موجِّه (router) يخدم عدة نماذج ويفرغ الأقدم استخدامًا عند نقص الذاكرة (القيمة الافتراضية لـ `--models-max` هي 4 وفق الوثائق)
+- Llama Chat، تطبيق الدردشة المدمج الذي يقدّمه الملف التنفيذي؛ وتذكر ملاحظات الإصدار v1.2.0 من تغييراته MCP بوصفه امتدادًا مدمجًا وأوضاع أذونات الأدوات وتسجيل الدخول إلى Hugging Face
+- **أقصر طريقة تثبيت موثّقة هي أمر README ذو السطر الواحد، وأول أمر هو `llama cli -hf ggml-org/Qwen3.5-0.8B-GGUF`.** أما Docker وملفات الإصدارات الجاهزة والبناء من المصدر بـ CMake فهي الطرق الأخرى التي يوثّقها المشروع.
+- install-llama-cpp-package-manager
+- ما مديرو الحزم الذين يثبّتون llama.cpp؟
+- إلى جانب المثبّت بسطر واحد، يسرد [دليل التثبيت](https://github.com/ggml-org/llama.cpp/blob/master/docs/install.md) للمشروع حزمًا مبنية مسبقًا لخمس قنوات.
+- `winget install llama.cpp`
+- `conda install -c conda-forge llama.cpp`
+- `sudo port install llama.cpp`
+- `nix profile install nixpkgs#llama-cpp`
+- وفق دليل التثبيت تُحدَّث حزمتا Homebrew وWinget تلقائيًا مع كل إصدار جديد من llama.cpp، وتغطي بنى conda-forge ‏CUDA وVulkan (Windows وLinux) وApple Metal (macOS). تحقق من الإصدار المثبّت بالخيار `--version`.
+- يُعد Ollama من أكثر الطرق شيوعًا لتشغيل النماذج اللغوية المحلية دون التعامل مع نظام بناء، وتصفه مقالات تقنية مجتمعية وطرف ثالث عادة بأنه يستخدم llama.cpp كمحرك استدلال أساسي على معظم المنصات. ويذكر ملف [README](https://github.com/ollama/ollama#supported-backends) الخاص بـ Ollama برنامج llama.cpp ضمن
+- Llama تطبيق مكتبي مجاني لنظامي macOS وWindows من الفريق الذي يقف وراء llama.cpp وHugging Face. يصفه موقع [llama.app](https://llama.app) بأنه تطبيق صغير في شريط القوائم (Mac) أو في منطقة الإشعارات (Windows) يشغّل نماذج مفتوحة عبر llama.cpp، مع دردشة مدمجة وواجهة API متوافقة مع OpenAI على localhost ال
+- موجّه لمن يريد llama.cpp دون طرفية: يقول الموقع إن التطبيق يختار التكميم وحجم السياق وغيرهما بما يناسب الجهاز، بينما يبقى كل إعداد في llama.cpp قابلًا للتعديل في ملف نصي
+- وفق الموقع تُخزَّن النماذج في ذاكرة Hugging Face المؤقتة، فيستطيع التطبيق وllama.cpp مشاركة الملفات المنزَّلة نفسها
+- على Linux يشير الموقع إلى المثبّت عبر سطر الأوامر بدل تطبيق
+- يلخّص هذا القسم وصف الجهة المطوِّرة نفسها؛ ولم يُختبر التطبيق هنا بمقاييس أداء. لتجربة عملية راجع [مراجعة تطبيق Llama](/ar/power-local-llm/llama-app-review).
+- تريد إدارة النماذج داخل تطبيق جاهز دون أي طرفية — يناسب Ollama أو LM Studio أو تطبيق Llama هذه الحاجة بشكل أفضل
+- طريق قصير لنموذج محلي يعمل دون خطوة بناء، لمن لا يحتاج إلى إعداد على مستوى المحرك.
+- ليس لدى llama.cpp مثبّت بضغطة زر مع معالج إعداد. ثبّته بأمر السطر الواحد أو بمدير حزم، أو ابنه باستخدام CMake من الكود المصدري، أو نزّل ملفًا تنفيذيًا جاهزًا من GitHub، ثم شغّله من سطر الأوامر أو واجهة الويب المدمجة الخاصة به.
+- الخطأ الرابع: نسخ أسماء أوامر ومعاملات قديمة
+- تستخدم بعض الأدلة القديمة ملفين تنفيذيين منفصلين `llama-cli` و`llama-server` مع `-ngl 99` صريح. يعرض README الحالي `llama cli` و`llama serve`، وما زالت وثائق الخادم تذكر `llama-server`، والقيمة الافتراضية لـ `-ngl` هي `auto`. افحص `--help` على البناء الذي ثبّتّه قبل نسخ أي أمر.
+- الخطأ الخامس: تحميل ملف نموذج ليس بصيغة GGUF
+- يشغّل llama.cpp ملفات GGUF. أما نقطة تحقق Hugging Face بصيغة أخرى مثل safetensors فيجب تحويلها أولًا بـ `convert_hf_to_gguf.py`، أو يمكنك سحب مستودع GGUF جاهز مباشرة بـ `-hf`.
+- الخطأ السادس: تحديد حجم سياق أكبر مما تسمح به الذاكرة
+- تحتاج قيمة `-c` الأكبر إلى ذاكرة KV أكثر فوق أوزان النموذج. إذا فشل التحميل أو بدأ النظام باستخدام الذاكرة الافتراضية على القرص، فقلّل حجم السياق أو اختر ضغطًا كميًا أصغر أو خفّض عدد الطبقات المرسلة إلى GPU بـ `-ngl`.
+- شغّل `curl -LsSf https://llama.app/install.sh | sh` على Linux أو macOS، أو `irm https://llama.app/install.ps1 | iex` في PowerShell على Windows، ثم `llama cli -hf ggml-org/Qwen3.5-0.8B-GGUF` لتنزيل نموذج صغير من Hugging Face والمحادثة في الطرفية؛ أما `llama serve -hf ggml-org/Qwen3.5-0.8B-GGUF` فيبدأ
+- تصفه مقالات تقنية مجتمعية وطرف ثالث عادة بأن Ollama يستخدم llama.cpp كمحرك استدلال على معظم المنصات، مضيفًا فوقه سجل نماذج وواجهة سطر أوامر ونظام Modelfile خاصًا به. ويذكر README الخاص بـ Ollama برنامج llama.cpp ضمن الخلفيات المدعومة.
+- يتضمن llama-server واجهة ويب مدمجة عبر المتصفح، لكن المحرك نفسه بلا مثبّت رسومي. ويقدّم الفريق أيضًا تطبيق Llama المكتبي المنفصل لنظامي macOS وWindows. يمكن لعدة تطبيقات طرف ثالث، منها واجهات أمامية متوافقة مع Ollama ومتوافقة مع واجهة OpenAI البرمجية، الاتصال بـllama-server بدلاً من ذلك.
+- كيف أثبّت llama.cpp عبر Homebrew (brew install llama.cpp) أو winget؟
+- شغّل `brew install llama.cpp` على macOS أو Linux، أو `winget install llama.cpp` على Windows. يسرد دليل التثبيت للمشروع أيضًا conda-forge وMacPorts وNix، ويذكر أن حزمتي Homebrew وWinget تُحدَّثان تلقائيًا مع كل إصدار جديد.
+- ما أحدث إصدار من llama.cpp؟
+- أحدث إصدار رسمي في صفحة إصدارات GitHub هو v1.2.0 المنشور في 2026-12-16. أدخل الإصدار 1.0.0 (2026-11-13) الترقيم الدلالي لمكتبتي llama.cpp وggml، فيدل رفع الرقم الرئيسي الآن على تغيير غير متوافق في API أو ABI.
+- ماذا تعني وسوم llama.cpp المرقّمة بالحرف b؟
+- وسوم مثل b12377 أرقام بناء. يسمّي README الإصدارات الموسومة بـ b «Nightly» والموسومة بـ v (مثل v1.2.0) «Release». استخدم إصدار v مرجعًا مستقرًا، ووسم b حين تحتاج بناءً محددًا.
+- ما المنفذ الافتراضي لـ llama serve؟
+- تذكر وثائق الخادم أن القيمة الافتراضية لـ `--port` هي 9931؛ ويمكن تغييرها بـ `--port`. تقع نقاط النهاية المتوافقة مع OpenAI على هذا المنفذ تحت `/v1`.
+- ما أكثر معاملات llama.cpp فائدة؟
+- يسحب `-hf <user>/<model>[:quant]` نموذجًا من Hugging Face، ويحمّل `-m` ملف GGUF محليًا، ويحدد `-c` حجم السياق، ويحدد `-ngl` عدد الطبقات المرسلة إلى GPU، ويضبط `--port` منفذ الخادم. شغّل الملف التنفيذي مع `--help` للحصول على القائمة الكاملة المطابقة لبنائك.
+- كيف أحوّل نموذجي إلى GGUF؟
+- شغّل سكربت `convert_hf_to_gguf.py` في المستودع على نموذج من Hugging Face ثم شغّل `llama-quantize` على الناتج، مثل `llama-quantize model-bf16.gguf model-Q4_K_M.gguf Q4_K_M`. ويشير دليل الضغط الكمي أيضًا إلى مساحة GGUF-my-repo على Hugging Face لمن لا يريد إعداد ذلك بنفسه.
+- هل يستطيع llama.cpp استخدام أكثر من معالج رسومي؟
+- نعم. وفق دليل multi-GPU للمشروع يختار `--split-mode` (`-sm`) بين `none` و`layer` (الافتراضي) و`row` (مهجور) و`tensor` (تجريبي)، ويحدد `--tensor-split` حصة كل معالج.
+- هل أصبح llama.cpp جزءًا من Hugging Face؟
+- أعلن فريق ggml.ai المؤسس لـ llama.cpp في 2026-02-20 انضمامه إلى Hugging Face. ووفق هذا الإعلان تبقى مشاريع ggml-org مفتوحة وتقودها المجتمعات، ويواصل الفريق صيانة ggml وllama.cpp بدوام كامل. ولا يزال المستودع بترخيص MIT.
+- هل يمكنني استخدام llama.cpp من Python؟
+- نعم، عبر روابط (bindings) من جهات خارجية. [llama-cpp-python](https://github.com/abetlen/llama-cpp-python) مشروع منفصل بترخيص MIT يغلّف المكتبة وله أرقام إصدار خاصة به. وبدلًا من ذلك يوفّر `llama serve` واجهة API متوافقة مع OpenAI يمكن لعميل OpenAI القياسي في Python استدعاؤها.
+- كيف أبني ggml-org/llama.cpp باستخدام git clone للمعالج أو CUDA؟
+- انسخ المستودع بالأمر `git clone https://github.com/ggml-org/llama.cpp` ثم شغّل داخله `cmake -B build` و`cmake --build build --config Release`. يسرد دليل البناء خيارات CUDA وVulkan وHIP وغيرها من الواجهات الخلفية، ويذكر أن Metal مفعّل افتراضيًا على macOS. على Windows وLinux يكون البناء دون خيار واجهة
+- https://github.com/ggml-org/llama.cpp/blob/master/docs/install.md
+- llama.cpp — تثبيت نسخة مبنية مسبقًا
+- دليل المشروع الذي يسرد حزم Homebrew وWinget وconda-forge وMacPorts وNix مع أوامرها.
+- https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md
+- llama.cpp — وثائق خادم HTTP
+- قائمة الميزات ومعاملات سطر الأوامر والقيم الافتراضية (المنفذ وطبقات GPU وحجم السياق ووضع الموجِّه) للخادم المدمج.
+- https://github.com/ggml-org/llama.cpp/blob/master/docs/multi-gpu.md
+- llama.cpp — دليل multi-GPU
+- أوضاع التقسيم والمعاملات والوصفات لتشغيل نموذج واحد على عدة معالجات رسومية.
+- https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md
+- llama.cpp — دليل الضغط الكمي
+- سير عمل من مرحلتين لتحويل نموذج إلى GGUF وضغطه كميًا بـ llama-quantize.
+- https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md
+- تعليمات البناء بـ CMake والواجهات الخلفية الموثّقة، ومنها MUSA وOpenCL وZenDNN.
+- https://github.com/ggml-org/llama.cpp/releases/tag/v1.2.0
+- llama.cpp v1.2.0 — ملاحظات الإصدار
+- ملاحظات أحدث إصدار رسمي، نُشر في 2026-12-16.
+- https://huggingface.co/blog/ggml-org/llama-cpp-v1
+- مقال من فريق المشروع على مدونة Hugging Face عن الترقيم الدلالي وقنوات التوزيع وتطبيقات Llama المكتبية.
+- https://github.com/ggml-org/llama.cpp/discussions/19759
+- انضمام ggml.ai إلى Hugging Face — إعلان
+- إعلان من فريق المشروع بانضمام ggml.ai إلى Hugging Face مع التعهدات المذكورة للمشاريع مفتوحة المصدر.
+- Llama — تطبيق مكتبي من فريق llama.cpp
+- صفحة الجهة المطوِّرة لتطبيق Llama (شريط القوائم ومنطقة الإشعارات) والمثبّت عبر سطر الأوامر.
+- [شرح llamafile](/ar/power-local-llm/llamafile-explained) — يحزم llama.cpp مع نموذج في ملف تنفيذي واحد متعدد المنصات عبر Cosmopolitan Libc، متنازلًا عن أحدث ميزات llama.cpp مقابل قابلية نقل بملف واحد دون تثبيت.
+- [شرح vLLM](/ar/power-local-llm/vllm-explained) — محرك الخدمة الإنتاجية القائم على PagedAttention والتجميع المستمر، لعمليات النشر على GPU ذات التزامن العالي لا للاستخدام المحلي الفردي.
+- [شرح LocalAI](/ar/power-local-llm/localai-explained) — خادم ذاتي الاستضافة متوافق مع واجهة OpenAI يغلّف llama.cpp وواجهات خلفية أخرى لإضافة نقاط نهاية متعددة الوسائط (الصور والصوت والتضمينات).
+- [شرح TensorRT-LLM](/ar/power-local-llm/tensorrt-llm-explained) — محرك NVIDIA المصرَّف مسبقًا والمقتصر على عتادها، على النقيض من مرونة llama.cpp مع المعالج وApple Silicon وعدة مصنّعين للرسوميات.
+- [شرح SGLang](/ar/power-local-llm/sglang-explained) — محرك خدمة على GPU قائم على إعادة استخدام ذاكرة RadixAttention والإخراج المنظَّم على مستوى المحرك، موجّه للإنتاج لا للجهاز الواحد أو الأطراف.
+- [مراجعة تطبيق Llama](/ar/power-local-llm/llama-app-review) — التطبيق المكتبي من فريق llama.cpp وHugging Face الذي يغلّف llama.cpp بواجهة في شريط القوائم أو منطقة الإشعارات، لمن يريد المحرك دون طرفية.
+- llama.cpp란? 사용법과 설치 방법, 첫 실행 명령어
+- llama.cpp란? 사용법과 설치 방법, 첫 실행 명령어
+- llama.cpp 사용법: LLM을 로컬에서 실행하는 무료 C/C++ 엔진(MIT). 윈도우·맥·리눅스에 한 줄로 설치하고 llama cli -hf로 대화합니다.
+- **llama.cpp는 LLM을 CPU·GPU에서 로컬로 실행하는 무료 MIT 라이선스 C/C++ 프로그램입니다. Linux와 macOS에서는 `curl -LsSf https://llama.app/install.sh | sh`, Windows PowerShell에서는 `irm https://llama.app/install.ps1 | iex`로 설치하고 `llama cli -hf ggml-org/Qwen3.5-0.8B-GGUF`로 시작합니다.** 명령어는 [프로젝트 README](https://github.com/ggml-org/ll
+- 빌드 번호가 매겨진 태그(예: b12377)를 자주 배포하며, 최신 정식 릴리스는 v1.2.0(2026-12-16)으로 [GitHub 릴리스 페이지](https://github.com/ggml-org/llama.cpp/releases)에 올라 있습니다
+- how-llama-cpp-runs-a-prompt
+- install-llama-cpp-package-manager
+- llama.cpp는 Georgi Gerganov가 만든 무료 MIT 라이선스 C/C++ 추론 엔진으로, CPU나 GPU에서 LLM을 로컬로 실행하고, GGUF 모델 형식을 정의했으며, 여러 로컬 AI 도구가 기반으로 삼는 추론 백엔드이며, Ollama도 대부분의 플랫폼에서 이를 쓰는 것으로 알려져 있습니다.
+- 클릭 한 번으로 쓰는 앱이 아니라, llama.cpp는 모델 파일을 불러와 텍스트를 생성하는 실제 엔진 코드 그 자체입니다 — (알려진 바로는) Ollama와 여러 다른 로컬 AI 앱은 내부적으로 llama.cpp를 실행하고 그 위에 더 사용하기 쉬운 인터페이스를 얹습니다.
+- 엔진 자체에는 그래픽 설치 프로그램이 없으며, 명령줄·내장 웹 UI·각종 언어 바인딩을 통해 사용(별도의 Llama 데스크톱 앱은 아래에서 다룸)
+- 2026-02-20에 ggml.ai(llama.cpp의 창립 팀)가 Hugging Face에 합류한다고 발표했습니다. [발표문](https://github.com/ggml-org/llama.cpp/discussions/19759)에 따르면 ggml-org 프로젝트는 계속 열려 있고 커뮤니티가 주도합니다
+- v1.0.0(2026-11-13)부터 llama.cpp와 ggml 라이브러리는 유의적 버전 관리를 사용하므로, 메이저 버전 상승은 API 또는 ABI의 호환되지 않는 변경을 뜻합니다([프로젝트 발표](https://huggingface.co/blog/ggml-org/llama-cpp-v1) 기준)
+- llama.cpp는 저수준 엔진이자 명령줄 도구 모음이지, 일반 소비자용 채팅 앱이 아닙니다 — 엔진 자체에는 그래픽 설치 프로그램이 없습니다. 팀은 별도의 [Llama 데스크톱 앱](https://llama.app)을 제공하며(아래 참고), LM Studio나 Ollama 같은 앱은 부분적으로 바로 이런 엔진 앞에 더 친절한 인터페이스를 두기 위해 존재합니다.
+- how-llama-cpp-runs-a-prompt
+- llama.cpp는 프롬프트를 어떻게 실행합니까?
+- llama.cpp는 GGUF 파일을 불러오고, 프롬프트를 토큰으로 바꾼 뒤, 프롬프트 전체를 한 번에 처리해 KV 캐시를 채우고, 이어서 답변을 토큰 하나씩 생성합니다.
+- 로드: GGUF 파일이 가중치, 토크나이저, 메타데이터를 제공하므로 텍스트 모델은 보통 GGUF 파일 하나로 시작할 수 있습니다.
+- 프롬프트 처리(prefill): 프롬프트 토큰을 배치로 처리하고, 그 어텐션 키와 값을 KV 캐시에 저장합니다.
+- 생성(decode): 모델 출력에서 새 토큰을 하나씩 샘플링해 이어 붙이며, 프롬프트 전체를 다시 계산하지 않고 캐시된 키와 값을 재사용합니다.
+- GPU 오프로드: `-ngl`(`--n-gpu-layers`)은 VRAM에 둘 레이어 수를 정합니다. 서버 문서는 숫자, `auto`, `all`을 값으로 제시하며 기본값은 `auto`입니다. 들어가지 않는 레이어는 CPU에 남습니다.
+- 컨텍스트 크기: `-c`(`--ctx-size`)는 프롬프트 컨텍스트를 정합니다. 서버 문서의 기본값은 0이며, 이는 크기를 모델에서 읽어 온다는 뜻입니다. 컨텍스트가 클수록 KV 캐시 메모리가 더 필요합니다.
+- KV 캐시 정밀도: `-ctk`와 `-ctv`로 캐시 유형을 고릅니다(멀티 GPU 가이드는 기본값이 f16이고 q8_0 등이 다른 선택지라고 안내합니다). 캐시 메모리를 줄이기 위한 설정입니다.
+- 별도의 드래프트 모델을 쓰는 추측 디코딩은 서버 기능으로 소개되며, 더 큰 모델의 생성 속도를 높이려는 구성에 쓰입니다.
+- 일부 오래된 가이드에는 `-ngl 99`나 고정된 `-c 4096`이 나옵니다. 현재 서버 문서는 `-ngl`의 기본값을 `auto`로, 컨텍스트 크기는 기본적으로 모델에서 읽어 오는 것으로 안내합니다. 예전 매개변수를 복사하기 전에 사용 중인 빌드에서 `--help`를 확인하십시오. 이 글은 이러한 설정이 속도에 미치는 영향을 측정하지 않았습니다.
+- Moore Threads GPU용이며, 빌드 가이드에 설명된 대로 MUSA SDK를 설치해야 합니다.
+- 최신 Adreno GPU에서 OpenCL로 가속하며, 주로 Android와 Windows on Arm 기기에서 쓰입니다.
+- AMD EPYC CPU에 최적화된 행렬 곱셈 프리미티브로, 빌드 가이드에서 CPU 측 가속기로 소개됩니다.
+- llama.cpp는 GPU를 여러 개 어떻게 사용합니까?
+- llama.cpp는 `--split-mode`(`-sm`) 옵션으로 모델 하나를 여러 GPU에 나누어 올릴 수 있으며, [멀티 GPU 가이드](https://github.com/ggml-org/llama.cpp/blob/master/docs/multi-gpu.md)는 네 가지 모드를 설명합니다.
+- GPU 하나만 사용합니다. `--main-gpu`로 지정합니다.
+- 파이프라인 병렬: 각 GPU가 연속된 레이어 구간을 맡습니다. 가이드는 이를 기본값이자 가장 호환성이 높은 멀티 GPU 선택지로 설명합니다.
+- 가이드에서 지원 중단 예정(deprecated)으로 표시되며, 사용할 수 있는 경우 tensor 모드로 대체됩니다.
+- 실험적으로 표시됩니다. 가중치와 KV 캐시를 GPU들에 나누어, 더 빠른 토큰 생성을 겨냥합니다. 가이드는 CUDA 백엔드에서 NVIDIA GPU 여러 개를 쓸 때 좋은 성능을 기대합니다.
+- `--tensor-split`(`-ts`)은 각 GPU가 맡을 모델 비율을 정하고, `--list-devices`는 llama.cpp가 인식한 GPU를 보여 줍니다. 이 글은 멀티 GPU로 인한 속도 향상을 측정하지 않았습니다. 가이드 자체도 결과가 분할 모드와, 단일 GPU 대비 GPU 간 연결 속도에 달려 있다고 밝힙니다.
+- 모델을 GGUF로 변환하고 양자화하려면 어떻게 합니까?
+- 인기 있는 여러 모델은 Hugging Face에 이미 GGUF 파일이 있으므로, 변환은 Hugging Face safetensors 체크포인트처럼 다른 형식으로 공개된 모델에만 필요합니다. 저장소의 [양자화 가이드](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md)는 두 단계를 설명합니다. 원본 모델을 GGUF로 변환한 다음, 변환된 파일을 양자화합니다.
+- 변환: 저장소의 `convert_hf_to_gguf.py` 스크립트가 Hugging Face 모델로 GGUF 파일을 만듭니다(예: `--outtype bf16`). 가이드는 모델이 16비트 형식으로 배포된 경우 `--outtype auto`도 잘 동작한다고 안내합니다.
+- 양자화: `llama-quantize`가 고정밀 GGUF를 받아 양자화된 파일을 만듭니다(예: `llama-quantize model-bf16.gguf model-Q4_K_M.gguf Q4_K_M`).
+- 중요도 행렬: `--imatrix` 옵션으로 양자화기가 중요도 행렬 파일을 사용할 수 있으며, 가이드에 따르면 정확도 손실을 줄일 수 있습니다.
+- 로컬 설정 없이: 가이드는 아무것도 설치하지 않고 quant를 만들 수 있는 Hugging Face의 GGUF-my-repo space도 소개합니다.
+- 양자화는 정확도 손실을 가져올 수 있으며, 가이드에 따르면 이 손실은 보통 퍼플렉시티나 쿨백-라이블러 발산으로 측정합니다. 이 글은 어떤 형식에 대해서도 이 손실을 측정하지 않았으므로, 두 양자화의 출력을 직접 쓰는 프롬프트로 비교해 보십시오.
+- Anthropic Messages API 호환 라우트와 리랭킹 엔드포인트(둘 다 서버 문서의 기능 목록에 있음)
+- 연속 배칭, 여러 사용자를 위한 병렬 디코딩, 스키마로 제한한 JSON 출력, 함수 호출(도구 사용)(같은 기능 목록 기준)
+- 여러 모델을 제공하고 메모리가 부족하면 가장 오래 쓰지 않은 모델을 내리는 라우터 모드(문서에 따르면 `--models-max` 기본값은 4)
+- 바이너리가 제공하는 내장 채팅 앱 Llama Chat. v1.2.0 릴리스 노트는 변경 사항으로 내장 확장으로서의 MCP, 도구 권한 모드, Hugging Face 로그인을 꼽습니다
+- **README에 문서화된 가장 간단한 설치 방법은 한 줄 설치 명령이며, 첫 명령어는 `llama cli -hf ggml-org/Qwen3.5-0.8B-GGUF`입니다.** Docker, 빌드된 릴리스 바이너리, 소스에서 CMake로 빌드하는 방법도 프로젝트가 문서화한 다른 경로입니다.
+- install-llama-cpp-package-manager
+- 어떤 패키지 관리자로 llama.cpp를 설치할 수 있습니까?
+- 한 줄 설치 스크립트 외에도 프로젝트의 [설치 가이드](https://github.com/ggml-org/llama.cpp/blob/master/docs/install.md)는 다섯 가지 경로의 사전 빌드 패키지를 안내합니다.
+- `winget install llama.cpp`
+- `conda install -c conda-forge llama.cpp`
+- `sudo port install llama.cpp`
+- `nix profile install nixpkgs#llama-cpp`
+- 설치 가이드에 따르면 Homebrew와 Winget 패키지는 llama.cpp 새 릴리스에 맞춰 자동으로 갱신되며, conda-forge 빌드는 CUDA와 Vulkan(Windows, Linux) 및 Apple Metal(macOS)을 지원합니다. 설치된 버전은 `--version` 플래그로 확인할 수 있습니다.
+- Ollama는 빌드 시스템을 건드리지 않고 로컬 LLM을 실행하는 가장 널리 쓰이는 방법 중 하나이며, 커뮤니티와 제3자 기술 자료에서는 대부분의 플랫폼에서 llama.cpp를 기본 추론 엔진으로 사용한다고 흔히 설명됩니다. Ollama의 [README](https://github.com/ollama/ollama#supported-backends)도 지원 백엔드에 llama.cpp를 명시하고 있습니다. 플랫폼별 적용 범위는 커뮤니티의 보고에 따른 것이며 이 글에서 직접 확인하지는 않았습니다.
+- Llama는 llama.cpp와 Hugging Face 뒤에 있는 팀이 만든 macOS 및 Windows용 무료 데스크톱 앱입니다. [llama.app](https://llama.app) 사이트는 이를 llama.cpp로 오픈 모델을 실행하는 작은 메뉴 막대(Mac) 또는 시스템 트레이(Windows) 앱으로 소개하며, 채팅 기능과 localhost 포트 9931의 OpenAI 호환 API를 제공합니다.
+- 터미널 없이 llama.cpp를 쓰고 싶은 사용자를 위한 앱입니다. 사이트에 따르면 앱이 양자화와 컨텍스트 크기 등을 기기에 맞게 정하고, llama.cpp의 모든 설정은 텍스트 파일에서 계속 수정할 수 있습니다
+- 사이트에 따르면 모델은 Hugging Face 캐시에 저장되므로, 앱과 llama.cpp가 내려받은 같은 파일을 공유할 수 있습니다
+- Linux에서는 사이트가 앱 대신 명령줄 설치 스크립트를 안내합니다
+- 이 섹션은 공급자 자신의 설명을 요약한 것이며, 이 앱은 여기서 벤치마크하지 않았습니다. 직접 써 본 리뷰는 [Llama 앱 리뷰](/ko/power-local-llm/llama-app-review)를 참고하십시오.
+- 완성된 앱에서 모델을 관리하고 터미널은 전혀 쓰고 싶지 않은 경우 — Ollama, LM Studio 또는 Llama 데스크톱 앱이 이 요구에 더 잘 맞습니다
+- 엔진 수준의 설정이 필요 없는 사람에게, 빌드 단계 없이 로컬 모델을 간편하게 빠르게 실행하는 방법.
+- llama.cpp에는 설정 마법사가 딸린 클릭식 설치 프로그램이 없습니다. 한 줄 설치 명령이나 패키지 관리자로 설치하거나, CMake로 소스에서 직접 빌드하거나, GitHub에서 사전 빌드된 릴리스 바이너리를 내려받은 다음, 명령줄이나 자체 내장 웹 UI로 실행합니다.
+- 실수 4: 오래된 명령어 이름과 매개변수를 그대로 복사하는 것
+- 오래된 가이드는 `llama-cli`와 `llama-server`를 별도 바이너리로 쓰고 `-ngl 99`를 명시하기도 합니다. 현재 README는 `llama cli`와 `llama serve`를 보여 주고, 서버 문서는 여전히 `llama-server`를 나열하며, `-ngl`의 기본값은 `auto`입니다. 명령어를 복사하기 전에 설치한 빌드에서 `--help`를 확인하십시오.
+- 실수 5: GGUF가 아닌 모델 파일을 불러오는 것
+- llama.cpp는 GGUF 파일을 실행합니다. safetensors 같은 다른 형식의 Hugging Face 체크포인트는 먼저 `convert_hf_to_gguf.py`로 변환해야 하며, 또는 `-hf`로 준비된 GGUF 저장소를 바로 내려받을 수 있습니다.
+- 실수 6: 메모리가 감당할 수 없는 컨텍스트 크기를 지정하는 것
+- `-c` 값이 클수록 모델 가중치에 더해 KV 캐시 메모리가 더 필요합니다. 로드에 실패하거나 시스템이 스왑을 쓰기 시작하면 컨텍스트 크기를 줄이거나, 더 작은 양자화를 고르거나, `-ngl`로 GPU에 보내는 레이어 수를 줄이십시오.
+- Linux나 macOS에서는 `curl -LsSf https://llama.app/install.sh | sh`, Windows PowerShell에서는 `irm https://llama.app/install.ps1 | iex`를 실행한 뒤 `llama cli -hf ggml-org/Qwen3.5-0.8B-GGUF`로 작은 모델을 Hugging Face에서 내려받아 터미널에서 대화합니다. 대신 `llama serve -hf ggml-org/Qwen3.5-0.8B-GGUF`를 실행하면 OpenAI 호환 서버가 시작됩니다. 2026-1
+- 커뮤니티와 제3자 기술 자료에서는 Ollama가 대부분의 플랫폼에서 llama.cpp를 추론 엔진으로 사용하며 그 위에 자체 모델 레지스트리, CLI, Modelfile 시스템을 추가한다고 흔히 설명합니다. Ollama의 README도 지원 백엔드에 llama.cpp를 명시합니다.
+- llama-server에는 브라우저 기반 내장 웹 UI가 포함되어 있지만, 엔진 자체에는 그래픽 설치 프로그램이 없습니다. 팀은 macOS와 Windows용 별도의 Llama 데스크톱 앱도 제공합니다. Ollama 호환 및 OpenAI API 호환 프런트엔드를 포함한 여러 서드파티 앱이 대신 llama-server에 연결할 수 있습니다.
+- Homebrew (brew install llama.cpp)나 winget으로 llama.cpp를 어떻게 설치합니까?
+- macOS나 Linux에서는 `brew install llama.cpp`, Windows에서는 `winget install llama.cpp`를 실행합니다. 프로젝트의 설치 가이드는 conda-forge, MacPorts, Nix도 안내하며, Homebrew와 Winget 패키지는 새 릴리스에 맞춰 자동으로 갱신된다고 설명합니다.
+- llama.cpp의 최신 릴리스는 무엇입니까?
+- GitHub 릴리스 페이지의 최신 정식 릴리스는 2026-12-16에 공개된 v1.2.0입니다. 1.0.0 버전(2026-11-13)에서 llama.cpp와 ggml 라이브러리에 유의적 버전 관리가 도입되어, 메이저 버전 상승은 이제 API 또는 ABI의 호환되지 않는 변경을 뜻합니다.
+- llama.cpp의 b로 시작하는 번호 태그는 무엇을 뜻합니까?
+- b12377 같은 태그는 빌드 번호입니다. README는 b 태그 릴리스를 "Nightly", v 태그 릴리스(예: v1.2.0)를 "Release"로 표시합니다. 안정적인 기준이 필요하면 v 릴리스를, 특정 빌드가 필요하면 b 태그를 사용하십시오.
+- llama serve의 기본 포트는 무엇입니까?
+- 서버 문서는 `--port`의 기본값을 9931로 안내하며, `--port`로 바꿀 수 있습니다. OpenAI 호환 엔드포인트는 이 포트의 `/v1` 아래에 있습니다.
+- llama.cpp에서 가장 유용한 매개변수는 무엇입니까?
+- `-hf <user>/<model>[:quant]`는 Hugging Face에서 모델을 내려받고, `-m`은 로컬 GGUF 파일을 불러오며, `-c`는 컨텍스트 크기, `-ngl`은 GPU로 보낼 레이어 수, `--port`는 서버 포트를 정합니다. 사용 중인 빌드의 전체 목록은 바이너리에 `--help`를 붙여 확인하십시오.
+- 내 모델을 GGUF로 변환하려면 어떻게 합니까?
+- 저장소의 `convert_hf_to_gguf.py` 스크립트를 Hugging Face 모델에 실행한 뒤, 결과에 `llama-quantize`를 실행합니다(예: `llama-quantize model-bf16.gguf model-Q4_K_M.gguf Q4_K_M`). 양자화 가이드는 직접 설정하고 싶지 않은 사용자를 위해 Hugging Face의 GGUF-my-repo space도 안내합니다.
+- llama.cpp는 GPU를 둘 이상 쓸 수 있습니까?
+- 예. 프로젝트의 멀티 GPU 가이드에 따르면 `--split-mode`(`-sm`)로 `none`, `layer`(기본값), `row`(지원 중단 예정), `tensor`(실험적)를 고를 수 있고, `--tensor-split`으로 각 GPU의 몫을 정합니다.
+- llama.cpp는 이제 Hugging Face의 일부입니까?
+- llama.cpp를 만든 ggml.ai 팀은 2026-02-20에 Hugging Face에 합류한다고 발표했습니다. 이 발표에 따르면 ggml-org 프로젝트는 계속 열려 있고 커뮤니티가 주도하며, 팀은 ggml과 llama.cpp를 계속 전담해 유지 관리합니다. 저장소는 여전히 MIT 라이선스입니다.
+- Python에서 llama.cpp를 쓸 수 있습니까?
+- 예, 서드파티 바인딩을 통해 가능합니다. [llama-cpp-python](https://github.com/abetlen/llama-cpp-python)은 라이브러리를 감싸는 별도의 MIT 라이선스 프로젝트이며 자체 버전 번호를 따릅니다. 또는 `llama serve`가 제공하는 OpenAI 호환 API를 표준 OpenAI Python 클라이언트로 호출할 수도 있습니다.
+- git clone으로 ggml-org/llama.cpp를 받아 CPU 또는 CUDA용으로 빌드하려면?
+- `git clone https://github.com/ggml-org/llama.cpp`로 저장소를 복제한 뒤, 그 안에서 `cmake -B build`와 `cmake --build build --config Release`를 실행합니다. 빌드 가이드는 CUDA, Vulkan, HIP 등 백엔드별 옵션을 안내하며, macOS에서는 Metal이 기본으로 켜져 있다고 설명합니다. Windows와 Linux에서는 백엔드 옵션을 지정하지 않으면 CPU용으로 빌드됩니다. NVIDIA GPU에서는 첫 번째 명령에 `-DGGML_CUDA=ON`
+- https://github.com/ggml-org/llama.cpp/blob/master/docs/install.md
+- Homebrew, Winget, conda-forge, MacPorts, Nix 패키지와 명령어를 정리한 프로젝트 가이드.
+- https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md
+- 내장 서버의 기능 목록, 명령줄 인자, 기본값(포트, GPU 레이어, 컨텍스트 크기, 라우터 모드).
+- https://github.com/ggml-org/llama.cpp/blob/master/docs/multi-gpu.md
+- 모델 하나를 여러 GPU에서 실행하기 위한 분할 모드, 플래그, 예시.
+- https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md
+- 모델을 GGUF로 변환하고 llama-quantize로 양자화하는 두 단계 절차.
+- https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md
+- CMake 빌드 방법과 MUSA, OpenCL, ZenDNN을 포함한 문서화된 백엔드.
+- https://github.com/ggml-org/llama.cpp/releases/tag/v1.2.0
+- llama.cpp v1.2.0 — 릴리스 노트
+- 2026-12-16에 공개된 최신 정식 릴리스의 릴리스 노트.
+- https://huggingface.co/blog/ggml-org/llama-cpp-v1
+- 유의적 버전 관리, 배포 경로, Llama 데스크톱 앱에 대해 프로젝트 팀이 Hugging Face 블로그에 쓴 글.
+- https://github.com/ggml-org/llama.cpp/discussions/19759
+- ggml.ai의 Hugging Face 합류 — 발표
+- ggml.ai가 Hugging Face에 합류한다는 프로젝트 팀의 발표와 오픈소스 프로젝트에 대한 약속.
+- Llama — llama.cpp 팀의 데스크톱 앱
+- Llama 메뉴 막대·시스템 트레이 앱과 명령줄 설치 스크립트에 대한 공급자 페이지.
+- [llamafile 해설](/ko/power-local-llm/llamafile-explained) — Cosmopolitan Libc로 llama.cpp와 모델을 하나의 크로스 플랫폼 실행 파일에 담습니다. 최신 llama.cpp 기능 대신 설치가 필요 없는 단일 파일 휴대성을 택합니다.
+- [vLLM 해설](/ko/power-local-llm/vllm-explained) — PagedAttention과 연속 배칭을 바탕으로 한 프로덕션 서빙 엔진으로, 개인의 로컬 사용보다 동시 접속이 많은 GPU 배포에 맞습니다.
+- [LocalAI 해설](/ko/power-local-llm/localai-explained) — llama.cpp 등 여러 백엔드를 감싸 이미지, 오디오, 임베딩 엔드포인트를 더하는 OpenAI API 호환 셀프 호스팅 서버입니다.
+- [TensorRT-LLM 해설](/ko/power-local-llm/tensorrt-llm-explained) — NVIDIA 하드웨어 전용의 사전 컴파일 엔진으로, CPU, Apple Silicon, 여러 GPU를 아우르는 llama.cpp의 유연성과 대비됩니다.
+- [SGLang 해설](/ko/power-local-llm/sglang-explained) — RadixAttention 캐시 재사용과 엔진 수준의 구조화 출력을 중심으로 한 GPU 서빙 엔진으로, 단일 머신과 엣지에 초점을 둔 llama.cpp와 달리 프로덕션을 겨냥합니다.
+- [Llama 앱 리뷰](/ko/power-local-llm/llama-app-review) — llama.cpp 팀과 Hugging Face가 만든 데스크톱 앱으로, llama.cpp를 메뉴 막대 또는 시스템 트레이 인터페이스로 감싸 터미널 없이 엔진을 쓰고 싶은 사용자에게 맞습니다.
