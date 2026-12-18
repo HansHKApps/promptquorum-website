@@ -100,7 +100,7 @@
       ]
     },
     "how-to-install-ollama": {
-      "dateModified": "2026-11-14",
+      "dateModified": "2026-12-18",
       "lastFactChecked": null,
       "publishDate": "2026-04-04",
       "hasSections": true,
@@ -288,7 +288,7 @@
       ]
     },
     "local-llm-security-privacy-checklist": {
-      "dateModified": "2026-11-15",
+      "dateModified": "2026-12-18",
       "lastFactChecked": null,
       "publishDate": "2026-04-04",
       "hasSections": true,
@@ -466,7 +466,7 @@
       ]
     },
     "best-local-llms-for-creative-writing": {
-      "dateModified": "2026-11-17",
+      "dateModified": "2026-12-18",
       "lastFactChecked": null,
       "publishDate": "2026-04-04",
       "hasSections": true,
@@ -2697,7 +2697,7 @@
       "images": []
     },
     "run-qwen-locally-guide-2026": {
-      "dateModified": "2026-11-15",
+      "dateModified": "2026-12-18",
       "lastFactChecked": null,
       "publishDate": "2026-05-16",
       "hasSections": true,
@@ -4054,7 +4054,7 @@
       "images": []
     },
     "how-llms-actually-work": {
-      "dateModified": "2026-10-19",
+      "dateModified": "2026-12-18",
       "lastFactChecked": null,
       "publishDate": "2026-03-30",
       "hasSections": true,
@@ -5589,7 +5589,7 @@
       ]
     },
     "best-laptop-for-local-llm": {
-      "dateModified": "2026-11-09",
+      "dateModified": "2026-12-18",
       "lastFactChecked": null,
       "publishDate": "2026-05-22",
       "hasSections": true,
@@ -6204,7 +6204,7 @@
       "images": [
         {
           "url": "/images/local-llm-software-directory-2026-layer-map-en.svg",
-          "title": "The 14 categories of the directory, covering 451 listed projects."
+          "title": "The 14 categories of the directory, covering 453 listed projects."
         },
         {
           "url": "/images/local-llm-software-directory-2026-runtimes-comparison-en.svg",
@@ -9874,7 +9874,7 @@
       "images": []
     },
     "llama-cpp-explained": {
-      "dateModified": "2026-11-14",
+      "dateModified": "2026-12-18",
       "lastFactChecked": null,
       "publishDate": "2026-09-05",
       "hasSections": true,
@@ -10738,7 +10738,7 @@
       "images": []
     },
     "pixlstash-review": {
-      "dateModified": "2026-10-17",
+      "dateModified": "2026-12-18",
       "lastFactChecked": null,
       "publishDate": "2026-10-17",
       "hasSections": true,
@@ -11115,8 +11115,44 @@
       ],
       "images": []
     },
+    "fish-speech-review": {
+      "dateModified": "2026-12-18",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-18",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "mtplx-review": {
+      "dateModified": "2026-12-18",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-18",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
     "amical-review": {
-      "dateModified": "2026-11-09",
+      "dateModified": "2026-12-18",
       "lastFactChecked": null,
       "publishDate": "2026-11-09",
       "hasSections": true,
@@ -11440,7 +11476,7 @@
       "images": []
     },
     "marker-review": {
-      "dateModified": "2026-11-17",
+      "dateModified": "2026-12-18",
       "lastFactChecked": null,
       "publishDate": "2026-11-15",
       "hasSections": true,
@@ -11566,7 +11602,7 @@
       "images": []
     },
     "memoryai-review": {
-      "dateModified": "2026-10-28",
+      "dateModified": "2026-12-18",
       "lastFactChecked": null,
       "publishDate": "2026-10-19",
       "hasSections": true,
@@ -11656,7 +11692,7 @@
       "images": []
     },
     "castmates-review": {
-      "dateModified": "2026-10-26",
+      "dateModified": "2026-12-18",
       "lastFactChecked": null,
       "publishDate": "2026-10-19",
       "hasSections": true,
@@ -11782,7 +11818,7 @@
       "images": []
     },
     "mylio-photos-review": {
-      "dateModified": "2026-10-30",
+      "dateModified": "2026-12-18",
       "lastFactChecked": null,
       "publishDate": "2026-10-30",
       "hasSections": true,
@@ -12250,7 +12286,7 @@
       "images": []
     },
     "phantasm-review": {
-      "dateModified": "2026-11-13",
+      "dateModified": "2026-12-18",
       "lastFactChecked": null,
       "publishDate": "2026-11-13",
       "hasSections": true,
@@ -12340,7 +12376,7 @@
       "images": []
     },
     "llm-vision-review": {
-      "dateModified": "2026-11-01",
+      "dateModified": "2026-12-18",
       "lastFactChecked": null,
       "publishDate": "2026-11-01",
       "hasSections": true,
@@ -12988,7 +13024,7 @@
       "images": []
     },
     "logseq-review": {
-      "dateModified": "2026-10-24",
+      "dateModified": "2026-12-18",
       "lastFactChecked": null,
       "publishDate": "2026-10-24",
       "hasSections": true,
@@ -13186,7 +13222,7 @@
       "images": []
     },
     "home-assistant-assist-review": {
-      "dateModified": "2026-10-24",
+      "dateModified": "2026-12-18",
       "lastFactChecked": null,
       "publishDate": "2026-10-24",
       "hasSections": true,
@@ -13204,7 +13240,7 @@
       "images": []
     },
     "home-generative-agent-review": {
-      "dateModified": "2026-11-01",
+      "dateModified": "2026-12-18",
       "lastFactChecked": null,
       "publishDate": "2026-11-01",
       "hasSections": true,
@@ -13582,7 +13618,7 @@
       "images": []
     },
     "obscurify-review": {
-      "dateModified": "2026-10-23",
+      "dateModified": "2026-12-18",
       "lastFactChecked": null,
       "publishDate": "2026-10-23",
       "hasSections": true,
@@ -14554,7 +14590,7 @@
       "images": []
     },
     "stable-diffusion-forge-review": {
-      "dateModified": "2026-11-14",
+      "dateModified": "2026-12-18",
       "lastFactChecked": null,
       "publishDate": "2026-09-19",
       "hasSections": true,
@@ -16996,7 +17032,7 @@
       "images": []
     },
     "bestOpenSourceAlternativesToChatgptPlus": {
-      "dateModified": "2026-11-06",
+      "dateModified": "2026-12-18",
       "lastFactChecked": null,
       "publishDate": "2026-05-26",
       "hasSections": true,
@@ -17545,7 +17581,7 @@
       "images": []
     },
     "bestLocalLlmForSqlDataAnalysis": {
-      "dateModified": "2026-10-17",
+      "dateModified": "2026-12-18",
       "lastFactChecked": null,
       "publishDate": "2026-07-14",
       "hasSections": true,
@@ -19001,7 +19037,7 @@
       "images": []
     },
     "matter-solar-inverter-heat-pump-integration": {
-      "dateModified": "2026-10-18",
+      "dateModified": "2026-12-18",
       "lastFactChecked": null,
       "publishDate": "2026-07-16",
       "hasSections": true,
@@ -19055,7 +19091,7 @@
       "images": []
     },
     "matter-1-6-explained": {
-      "dateModified": "2026-11-03",
+      "dateModified": "2026-12-18",
       "lastFactChecked": null,
       "publishDate": "2026-07-16",
       "hasSections": true,
@@ -19145,7 +19181,7 @@
       "images": []
     },
     "radar-presence-sensing-no-camera": {
-      "dateModified": "2026-10-18",
+      "dateModified": "2026-12-18",
       "lastFactChecked": null,
       "publishDate": "2026-07-16",
       "hasSections": true,
@@ -19633,8 +19669,8 @@
       "images": []
     },
     "balcony-solar-france": {
-      "dateModified": "2026-10-18",
-      "lastFactChecked": "2026-10-18",
+      "dateModified": "2026-12-18",
+      "lastFactChecked": "2026-12-18",
       "publishDate": "2026-10-18",
       "hasSections": true,
       "langs": [
@@ -19867,7 +19903,7 @@
       "images": []
     },
     "net-metering-rollback-balcony-solar-2027": {
-      "dateModified": "2026-10-31",
+      "dateModified": "2026-12-18",
       "lastFactChecked": null,
       "publishDate": "2026-07-18",
       "hasSections": true,
@@ -19957,7 +19993,7 @@
       "images": []
     },
     "balcony-solar-greece-status-2027": {
-      "dateModified": "2026-10-31",
+      "dateModified": "2026-12-18",
       "lastFactChecked": null,
       "publishDate": "2026-07-19",
       "hasSections": true,

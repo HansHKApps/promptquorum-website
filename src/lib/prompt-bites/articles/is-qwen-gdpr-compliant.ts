@@ -18,7 +18,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     educationalLevel: 'Intermediate',
     audience: 'DPOs, IT leads, and developers in GDPR-regulated organisations',
     parentArticle: '/local-llms/qwen-gdpr-privacy-manifesto-2026',
-    siblingBites: ['is-deepseek-gdpr-safe', 'can-local-llm-help-gdpr'],
+    siblingBites: ['is-deepseek-gdpr-safe', 'can-local-llm-help-gdpr', 'best-pii-redaction-tool-local-llm'],
     is_living_page: false,
     quickAnswerTop: {
       en: {
@@ -109,6 +109,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
   },
   de: {
     designSkin: 'hub',
+    siblingBites: ['is-deepseek-gdpr-safe', 'can-local-llm-help-gdpr', 'best-pii-redaction-tool-local-llm'],
     theme: 'Privacy & Security',
     heroImage: '/images/is-qwen-gdpr-compliant-overview-hero-de.webp',
     title: 'Ist Qwen DSGVO-konform?',
@@ -202,6 +203,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
   },
   fr: {
     designSkin: 'hub',
+    siblingBites: ['is-deepseek-gdpr-safe', 'can-local-llm-help-gdpr', 'best-pii-redaction-tool-local-llm'],
     theme: 'Privacy & Security',
     heroImage: '/images/is-qwen-gdpr-compliant-overview-hero-fr.webp',
     title: 'Qwen est-il conforme au RGPD ?',
@@ -295,6 +297,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
   },
   ja: {
     designSkin: 'hub',
+    siblingBites: ['is-deepseek-gdpr-safe', 'can-local-llm-help-gdpr', 'best-pii-redaction-tool-local-llm'],
     theme: 'Privacy & Security',
     heroImage: '/images/is-qwen-gdpr-compliant-overview-hero-ja.webp',
     title: 'QwenはGDPR準拠ですか？',
@@ -388,6 +391,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
   },
   zh: {
     designSkin: 'hub',
+    siblingBites: ['is-deepseek-gdpr-safe', 'can-local-llm-help-gdpr', 'best-pii-redaction-tool-local-llm'],
     theme: 'Privacy & Security',
     heroImage: '/images/is-qwen-gdpr-compliant-overview-hero-zh.webp',
     title: 'Qwen符合GDPR吗？',
@@ -481,6 +485,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
   },
   pt: {
     designSkin: 'hub',
+    siblingBites: ['is-deepseek-gdpr-safe', 'can-local-llm-help-gdpr', 'best-pii-redaction-tool-local-llm'],
     theme: 'Privacy & Security',
     heroImage: '/images/is-qwen-gdpr-compliant-overview-hero-pt.webp',
     title: 'O Qwen é compatível com o RGPD?',
@@ -574,6 +579,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
   },
   es: {
     designSkin: 'hub',
+    siblingBites: ['is-deepseek-gdpr-safe', 'can-local-llm-help-gdpr', 'best-pii-redaction-tool-local-llm'],
     theme: 'Privacy & Security',
     heroImage: '/images/is-qwen-gdpr-compliant-overview-hero-es.webp',
     title: '¿Es Qwen compatible con el RGPD?',
@@ -667,6 +673,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
   },
   ar: {
     designSkin: 'hub',
+    siblingBites: ['is-deepseek-gdpr-safe', 'can-local-llm-help-gdpr', 'best-pii-redaction-tool-local-llm'],
     theme: 'Privacy & Security',
     heroImage: '/images/is-qwen-gdpr-compliant-overview-hero-ar.webp',
     title: 'هل ⁨Qwen⁩ متوافق مع اللائحة الأوروبية لحماية البيانات ⁨GDPR⁩؟',
@@ -760,6 +767,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
   },
   ko: {
     designSkin: 'hub',
+    siblingBites: ['is-deepseek-gdpr-safe', 'can-local-llm-help-gdpr', 'best-pii-redaction-tool-local-llm'],
     theme: 'Privacy & Security',
     heroImage: '/images/is-qwen-gdpr-compliant-overview-hero-ko.webp',
     title: 'Qwen은 GDPR을 준수합니까?',
