@@ -241,6 +241,7 @@ export async function buildArticlePageElement(slug: string, lang: Lang) {
     },
   }
   const articleSchema = normalizeAuthor(articleSchemaBase)
+  Object.assign(articleSchema, (article as any).schemaExtras)
 
   if ((article as any).heroImage) {
     ;(articleSchema as any).image = {
