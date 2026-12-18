@@ -98,7 +98,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**The full DeepSeek-R1 is a 671-billion-parameter Mixture-of-Experts (MoE) model that activates roughly 37B parameters per token and needs about 376–404 GB of VRAM at Q4 — datacenter hardware only.** It is the model that generates the high-quality reasoning the distills are trained to imitate.',
           'MoE means the model routes each token through a small subset of "expert" sub-networks, so only ~37B of the 671B parameters fire per token. That keeps inference cheaper than a dense 671B model would be — but every one of the 671B parameters still has to be resident in memory, which is why it cannot fit on consumer hardware.',
-          'A 1.58-bit dynamic build of the full R1 from Unsloth (about 131 GB) exists and can technically run on a machine with 80 GB or more of combined VRAM and RAM, but [Unsloth\'s own write-up](https://unsloth.ai/blog/deepseekr1-dynamic) calls low-memory setups "very slow" and cites about 14 tokens per second for single-user inference on 2x H100 80 GB. It is a curiosity, not a practical home setup. For practical purposes, the full R1 lives in the cloud and the distills live on your machine.',
+          'Unsloth publishes a 1.58-bit dynamic build of the full R1 at about 131 GB and rates its accuracy "Fair" on its [model card](https://huggingface.co/unsloth/DeepSeek-R1-GGUF). That is still far beyond a single consumer GPU. For practical purposes, the full R1 lives in the cloud and the distills live on your machine.',
         ],
       },
       howDistillation: {
@@ -186,9 +186,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         decisionBlock: {
           title: 'Is a distill good enough?',
           localIf: [
-            'School and competition math, logic puzzles, step-by-step planning → a distill is plenty (32B for headroom, 14B for most)',
+            'Everyday math, logic puzzles, step-by-step planning → a distill is usually enough (32B for more headroom); for competition-level math, check the scores above first',
             'Private/offline reasoning where data cannot leave your machine → a local distill keeps the data on your machine and is a strong fit',
-            'Cost control vs a hosted API → a local distill removes per-token cost entirely',
+            'Cost control vs a hosted API → a local distill has no per-token API fee, though hardware and electricity still cost money',
           ],
           cloudIf: [
             'Frontier-difficulty research math or proofs at the edge of the field → the full hosted R1 is more reliable',
@@ -197,7 +197,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           ],
           quick: [
             'If unsure, run the 32B distill and only escalate to hosted R1 when it visibly struggles.',
-            'Bigger base beats bigger size at the small end — see R1-0528-Qwen3-8B below.',
+            'At the small end, compare the base model and not only the size — see R1-0528-Qwen3-8B below.',
           ],
         },
       },
@@ -226,8 +226,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Is a DeepSeek-R1 distill the same model as DeepSeek-R1, just smaller?', a: 'No. A distill is a different base model (Qwen2.5 or Llama 3.1/3.3) fine-tuned to imitate R1\'s reasoning on ~800K samples. It keeps R1\'s reasoning style but contains none of R1\'s parameters.' },
           { q: 'What exactly does distillation keep from the full R1?', a: 'The reasoning behavior: chain-of-thought, self-verification, and reflection. These are token-generation patterns that supervised fine-tuning transfers reliably, which is why a 7B distill reaches 55.5% on AIME 2024.' },
           { q: 'What does a distill lose versus the full 671B R1?', a: 'Raw capability, breadth of world knowledge, and reliability on the hardest problems. The smaller the distill, the larger the gap — though it stays small on common reasoning tasks.' },
-          { q: 'Why can\'t I run the full 671B DeepSeek-R1 at home?', a: 'It needs ~376–404 GB of VRAM at Q4 because all 671B parameters must be resident even though only ~37B activate per token. That is datacenter hardware. According to Unsloth, a 1.58-bit dynamic build exists but is very slow on consumer hardware — a curiosity, not a practical setup.' },
-          { q: 'Does the gap matter for everyday use?', a: 'Usually not. For school and competition math, logic, and multi-step planning, a 14B or 32B distill is plenty. The gap matters for frontier-difficulty problems or tasks needing broad, current knowledge.' },
+          { q: 'Why can\'t I run the full 671B DeepSeek-R1 at home?', a: 'It needs ~376–404 GB of VRAM at Q4 because all 671B parameters must be resident even though only ~37B activate per token. That is datacenter hardware. Unsloth\'s 1.58-bit dynamic build is smaller, at about 131 GB, but that is still far beyond a single consumer GPU.' },
+          { q: 'Does the gap matter for everyday use?', a: 'Usually not. For everyday math, logic and multi-step planning, a 14B or 32B distill is usually enough. The gap matters for competition-level or frontier problems (on AIME 2024 the 14B distill scores 69.7% and the full R1 79.8%) and for tasks needing broad, current knowledge.' },
           { q: 'Which distill is closest to the full R1?', a: 'The 70B distill is the largest of the six and the closest in raw capability, but it needs dual-GPU and scores below the 32B on AIME 2024 (70.0% vs 72.6%). The 32B is the strongest single-GPU option of the six on AIME 2024, and DeepSeek\'s model card reports that it outperforms OpenAI o1-mini across various benchmarks.' },
           { q: 'Why is R1-0528-Qwen3-8B better than the original 8B distill?', a: 'It uses a stronger Qwen3 8B base and reasoning from the updated R1-0528, and DeepSeek\'s model card reports 86.0% on AIME 2024, about 10 points above the base Qwen3 8B at the same size.' },
           { q: 'Is DeepSeek-V3 a distill of R1?', a: 'No. DeepSeek-V3 is a separate 671B MoE chat model, not a reasoning model and not a distill. R1 is the reasoning model; the distills imitate R1, not V3.' },
@@ -249,7 +249,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[deepseek-r1 tags (Ollama library)](https://ollama.com/library/deepseek-r1/tags) — Tag names and download sizes.',
           '[DeepSeek API change log](https://api-docs.deepseek.com/updates) — Release dates for V4, V4.1-Flash and the retirement notice for the old API names.',
           '[DeepSeek-V4.1-Flash model card](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash) — Architecture, parameter counts and license of the newest release.',
-          '[Unsloth: dynamic 1.58-bit DeepSeek-R1](https://unsloth.ai/blog/deepseekr1-dynamic) — Size and speed of the 1.58-bit build of the full model.',
+          '[Unsloth DeepSeek-R1-GGUF model card](https://huggingface.co/unsloth/DeepSeek-R1-GGUF) — Size and accuracy rating of the 1.58-bit build of the full model.',
         ],
       },
       relatedArticles: {
@@ -269,7 +269,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Published 2026-06-19. Next review due 2027-06-19 (annual freshness tier — evergreen explainer with year-anchored model facts).',
           'Covers the full 671B R1 versus the six official distills and DeepSeek-R1-0528-Qwen3-8B. Reasoning-internal comparison only; cross-model coding comparisons live in the coding guide.',
-          'Updated 2026-10-19: added the six-distill reference table and the current DeepSeek generation.',
+          'Updated 2026-10-19: added the six-distill reference table (base models, AIME 2024, Ollama tags), corrected the base-model list, clarified that the deepseek-r1:8b tag is R1-0528-Qwen3-8B, and noted its system-prompt exception.',
+          'Updated 2026-10-19 (generation check): stated that DeepSeek-V4 is the current generation and R1/V3 are previous-generation, that the R1 distills are separate open-weight releases still valid to run locally, and reworded the Llama 3 base-model references to Llama 3.1/3.3.',
           'Updated 2026-12-18: added DeepSeek\'s published scores for the full R1 and the distills, the DeepSeek-V4.1-Flash release, the Llama-8B Ollama tag, four questions and a source list.',
         ],
       },
@@ -371,7 +372,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Das vollständige DeepSeek-R1 ist ein Mixture-of-Experts-Modell (MoE) mit 671 Milliarden Parametern, das pro Token rund 37B Parameter aktiviert und bei Q4 etwa 376–404 GB VRAM benötigt — nur Rechenzentrums-Hardware.** Es ist das Modell, das das hochwertige Reasoning erzeugt, das die Distills nachahmen lernen.',
           'MoE bedeutet, dass das Modell jedes Token durch eine kleine Teilmenge von „Experten"-Subnetzen leitet, sodass pro Token nur ~37B der 671B-Parameter feuern. Das macht die Inferenz günstiger als bei einem dichten 671B-Modell — aber jeder der 671B-Parameter muss trotzdem im Speicher liegen, weshalb es nicht auf Consumer-Hardware passt.',
-          'Von Unsloth gibt es einen dynamischen 1,58-Bit-Build des vollständigen R1 (rund 131 GB), der technisch auf einem Rechner mit mindestens 80 GB kombiniertem VRAM und RAM laufen kann, doch [Unsloth selbst](https://unsloth.ai/blog/deepseekr1-dynamic) nennt Setups mit wenig Speicher „sehr langsam“ und gibt für einen einzelnen Nutzer etwa 14 Token pro Sekunde auf 2x H100 80 GB an. Das ist eine Kuriosität, kein praxistaugliches Heim-Setup. In der Praxis lebt das vollständige R1 in der Cloud und die Distills leben auf Ihrem Rechner.',
+          'Unsloth veröffentlicht einen dynamischen 1,58-Bit-Build des vollständigen R1 mit rund 131 GB und bewertet dessen Genauigkeit auf der [Modellkarte](https://huggingface.co/unsloth/DeepSeek-R1-GGUF) mit „Fair“. Das liegt immer noch weit jenseits einer einzelnen Consumer-GPU. In der Praxis lebt das vollständige R1 in der Cloud und die Distills leben auf Ihrem Rechner.',
         ],
       },
       howDistillation: {
@@ -459,9 +460,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         decisionBlock: {
           title: 'Reicht ein Distill aus?',
           localIf: [
-            'Schul- und Wettbewerbsmathematik, Logikrätsel, schrittweise Planung → ein Distill genügt vollauf (32B für Reserve, 14B für die meisten Fälle)',
+            'Alltagsmathematik, Logikrätsel, schrittweise Planung → ein Distill genügt meist (32B für mehr Reserve); bei Mathematik auf Wettbewerbsniveau zuerst die Werte oben prüfen',
             'Privates/Offline-Reasoning, bei dem Daten Ihre Maschine nicht verlassen dürfen → ein lokales Distill hält die Daten auf Ihrer Maschine und passt gut',
-            'Kostenkontrolle gegenüber einer gehosteten API → ein lokales Distill beseitigt die Kosten pro Token vollständig',
+            'Kostenkontrolle gegenüber einer gehosteten API → ein lokales Distill hat keine API-Gebühr pro Token, Hardware und Strom kosten aber weiterhin Geld',
           ],
           cloudIf: [
             'Forschungsmathematik oder Beweise am Rand des Fachgebiets → das vollständige gehostete R1 ist zuverlässiger',
@@ -470,7 +471,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           ],
           quick: [
             'Wenn Sie unsicher sind, führen Sie das 32B-Distill aus und eskalieren Sie nur dann zum gehosteten R1, wenn es sichtbar Mühe hat.',
-            'Eine größere Basis schlägt am kleinen Ende eine größere Modellgröße — siehe R1-0528-Qwen3-8B unten.',
+            'Am kleinen Ende vergleichen Sie das Basismodell und nicht nur die Größe — siehe R1-0528-Qwen3-8B unten.',
           ],
         },
       },
@@ -499,8 +500,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Ist ein DeepSeek-R1-Distill dasselbe Modell wie DeepSeek-R1, nur kleiner?', a: 'Nein. Ein Distill ist ein anderes Basismodell (Qwen2.5 oder Llama 3.1/3.3), das auf ~800K Beispielen feinabgestimmt wurde, um das Reasoning von R1 nachzuahmen. Es behält den Reasoning-Stil von R1, enthält aber keinen der Parameter von R1.' },
           { q: 'Was genau behält die Distillation vom vollständigen R1?', a: 'Das Reasoning-Verhalten: Chain-of-Thought, Selbstverifikation und Reflexion. Das sind Muster der Token-Generierung, die überwachtes Fine-Tuning zuverlässig überträgt — deshalb erreicht ein 7B-Distill 55,5 % bei AIME 2024.' },
           { q: 'Was verliert ein Distill gegenüber dem vollständigen 671B-R1?', a: 'Rohe Leistungsfähigkeit, Breite des Weltwissens und Zuverlässigkeit bei den schwierigsten Problemen. Je kleiner das Distill, desto größer die Lücke — auch wenn sie bei gängigen Reasoning-Aufgaben klein bleibt.' },
-          { q: 'Warum kann ich das vollständige 671B-DeepSeek-R1 nicht zu Hause ausführen?', a: 'Es benötigt bei Q4 ~376–404 GB VRAM, weil alle 671B-Parameter resident sein müssen, obwohl pro Token nur ~37B aktiviert werden. Das ist Rechenzentrums-Hardware. Laut Unsloth gibt es einen dynamischen 1,58-Bit-Build, der auf Consumer-Hardware aber sehr langsam ist — eine Kuriosität, kein praxistaugliches Setup.' },
-          { q: 'Zählt die Lücke im Alltag?', a: 'Meist nicht. Für Schul- und Wettbewerbsmathematik, Logik und mehrstufige Planung genügt ein 14B- oder 32B-Distill vollauf. Die Lücke zählt bei Problemen am Rand des Machbaren oder bei Aufgaben, die breites, aktuelles Wissen erfordern.' },
+          { q: 'Warum kann ich das vollständige 671B-DeepSeek-R1 nicht zu Hause ausführen?', a: 'Es benötigt bei Q4 ~376–404 GB VRAM, weil alle 671B-Parameter resident sein müssen, obwohl pro Token nur ~37B aktiviert werden. Das ist Rechenzentrums-Hardware. Der dynamische 1,58-Bit-Build von Unsloth ist mit rund 131 GB kleiner, liegt aber immer noch weit jenseits einer einzelnen Consumer-GPU.' },
+          { q: 'Zählt die Lücke im Alltag?', a: 'Meist nicht. Für Alltagsmathematik, Logik und mehrstufige Planung genügt meist ein 14B- oder 32B-Distill. Die Lücke zählt bei Problemen auf Wettbewerbs- oder Spitzenniveau (bei AIME 2024 erreicht das 14B-Distill 69,7 % und das volle R1 79,8 %) und bei Aufgaben, die breites, aktuelles Wissen erfordern.' },
           { q: 'Welches Distill ist dem vollständigen R1 am nächsten?', a: 'Das 70B-Distill ist das größte der sechs und in roher Leistungsfähigkeit am nächsten, benötigt aber Dual-GPU und liegt bei AIME 2024 unter dem 32B (70,0 % vs. 72,6 %). Das 32B ist unter den sechs die stärkste Single-GPU-Option bei AIME 2024, und laut Modellkarte von DeepSeek übertrifft es OpenAI o1-mini in verschiedenen Benchmarks.' },
           { q: 'Warum ist R1-0528-Qwen3-8B besser als das ursprüngliche 8B-Distill?', a: 'Es nutzt eine stärkere Qwen3-8B-Basis und Reasoning aus dem aktualisierten R1-0528, und DeepSeeks Modellkarte nennt 86,0 % bei AIME 2024, etwa 10 Punkte über dem Basis-Qwen3 8B bei gleicher Größe.' },
           { q: 'Ist DeepSeek-V3 ein Distill von R1?', a: 'Nein. DeepSeek-V3 ist ein eigenständiges 671B-MoE-Chat-Modell, kein Reasoning-Modell und kein Distill. R1 ist das Reasoning-Modell; die Distills ahmen R1 nach, nicht V3.' },
@@ -522,7 +523,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Tags von deepseek-r1 (Ollama-Bibliothek)](https://ollama.com/library/deepseek-r1/tags) — Tag-Namen und Downloadgrößen.',
           '[DeepSeek-API-Changelog](https://api-docs.deepseek.com/updates) — Veröffentlichungsdaten von V4 und V4.1-Flash sowie die Abschaltankündigung für die alten API-Namen.',
           '[Modellkarte DeepSeek-V4.1-Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash) — Architektur, Parameterzahlen und Lizenz der neuesten Veröffentlichung.',
-          '[Unsloth: dynamisches 1,58-Bit-DeepSeek-R1](https://unsloth.ai/blog/deepseekr1-dynamic) — Größe und Geschwindigkeit des 1,58-Bit-Builds des vollen Modells.',
+          '[Unsloth-Modellkarte DeepSeek-R1-GGUF](https://huggingface.co/unsloth/DeepSeek-R1-GGUF) — Größe und Genauigkeitsbewertung des 1,58-Bit-Builds des vollen Modells.',
         ],
       },
       relatedArticles: {
@@ -542,7 +543,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Veröffentlicht am 19.06.2026. Nächste Überprüfung fällig am 19.06.2027 (jährliche Freshness-Stufe — zeitloser Explainer mit jahresgebundenen Modellfakten).',
           'Behandelt das vollständige 671B-R1 gegenüber den sechs offiziellen Distills und DeepSeek-R1-0528-Qwen3-8B. Nur reasoning-interner Vergleich; modellübergreifende Coding-Vergleiche stehen im Coding-Leitfaden.',
-          'Aktualisiert am 19.10.2026: Referenztabelle der sechs Distills und die aktuelle DeepSeek-Generation ergänzt.',
+          'Aktualisiert am 19.10.2026: Referenztabelle der sechs Distills (Basismodelle, AIME 2024, Ollama-Tags) ergänzt, Liste der Basismodelle korrigiert, klargestellt, dass der Tag deepseek-r1:8b R1-0528-Qwen3-8B ist, und dessen System-Prompt-Ausnahme vermerkt.',
+          'Aktualisiert am 2026-10-19 (Generationsprüfung): DeepSeek-V4 als aktuelle Generation und R1/V3 als Vorgängergeneration kenntlich gemacht, die R1-Distillate als eigenständige, weiterhin lokal nutzbare Open-Weight-Veröffentlichungen eingeordnet und die Llama-3-Basismodell-Angaben zu Llama 3.1/3.3 präzisiert.',
           'Aktualisiert am 18.12.2026: DeepSeeks veröffentlichte Werte für das volle R1 und die Distillate, die Veröffentlichung DeepSeek-V4.1-Flash, den Ollama-Tag für Llama-8B, vier Fragen und eine Quellenliste ergänzt.',
         ],
       },
@@ -644,7 +646,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Le DeepSeek-R1 complet est un modèle Mixture-of-Experts (MoE) de 671 milliards de paramètres qui active environ 37B paramètres par token et nécessite environ 376–404 Go de VRAM en Q4 — matériel de datacenter uniquement.** C\'est le modèle qui génère le raisonnement de haute qualité que les distills apprennent à imiter.',
           'MoE signifie que le modèle achemine chaque token via un petit sous-ensemble de sous-réseaux « experts », de sorte que seuls ~37B des 671B paramètres s\'activent par token. Cela rend l\'inférence moins coûteuse qu\'un modèle 671B dense — mais chacun des 671B paramètres doit tout de même résider en mémoire, raison pour laquelle il ne tient pas sur du matériel grand public.',
-          'Unsloth propose un build dynamique en 1.58 bit du R1 complet (environ 131 Go), qui peut techniquement tourner sur une machine disposant d\'au moins 80 Go de VRAM et de RAM cumulées ; mais [Unsloth lui-même](https://unsloth.ai/blog/deepseekr1-dynamic) qualifie de « très lents » les montages à faible mémoire et cite environ 14 jetons par seconde pour un utilisateur unique sur 2x H100 80 Go. C\'est une curiosité, pas une configuration domestique réaliste. En pratique, le R1 complet vit dans le cloud et les distills vivent sur votre machine.',
+          'Unsloth publie un build dynamique en 1.58 bit du R1 complet d\'environ 131 Go et note sa précision « Fair » sur sa [fiche de modèle](https://huggingface.co/unsloth/DeepSeek-R1-GGUF). Cela reste très au-delà d\'un seul GPU grand public. En pratique, le R1 complet vit dans le cloud et les distills vivent sur votre machine.',
         ],
       },
       howDistillation: {
@@ -732,9 +734,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         decisionBlock: {
           title: 'Un distill suffit-il ?',
           localIf: [
-            'Maths scolaires et de compétition, énigmes de logique, planification pas à pas → un distill suffit largement (32B pour la marge, 14B pour la plupart)',
+            'Maths du quotidien, énigmes de logique, planification pas à pas → un distill suffit généralement (32B pour plus de marge) ; pour les maths de niveau compétition, consultez d\'abord les scores ci-dessus',
             'Raisonnement privé/hors ligne où les données ne peuvent pas quitter votre machine → un distill local garde les données sur votre machine et convient bien',
-            'Maîtrise des coûts face à une API hébergée → un distill local supprime entièrement le coût par token',
+            'Maîtrise des coûts face à une API hébergée → un distill local n\'a pas de frais d\'API par token, mais le matériel et l\'électricité coûtent toujours de l\'argent',
           ],
           cloudIf: [
             'Maths de recherche ou preuves à la pointe du domaine → le R1 complet hébergé est plus fiable',
@@ -743,7 +745,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           ],
           quick: [
             'En cas de doute, exécutez le distill 32B et n\'escaladez vers le R1 hébergé que lorsqu\'il peine visiblement.',
-            'Une meilleure base bat une plus grande taille du côté des petits modèles — voir R1-0528-Qwen3-8B ci-dessous.',
+            'Du côté des petits modèles, comparez le modèle de base et pas seulement la taille — voir R1-0528-Qwen3-8B ci-dessous.',
           ],
         },
       },
@@ -772,8 +774,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Un distill DeepSeek-R1 est-il le même modèle que DeepSeek-R1, juste plus petit ?', a: 'Non. Un distill est un modèle de base différent (Qwen2.5 ou Llama 3.1/3.3) affiné pour imiter le raisonnement de R1 sur ~800K échantillons. Il conserve le style de raisonnement de R1 mais ne contient aucun de ses paramètres.' },
           { q: 'Que conserve exactement la distillation du R1 complet ?', a: 'Le comportement de raisonnement : chaîne de raisonnement, auto-vérification et réflexion. Ce sont des schémas de génération de tokens que l\'affinage supervisé transfère de manière fiable, raison pour laquelle un distill 7B atteint 55.5 % sur AIME 2024.' },
           { q: 'Que perd un distill face au R1 671B complet ?', a: 'La capacité brute, l\'étendue du savoir général et la fiabilité sur les problèmes les plus difficiles. Plus le distill est petit, plus l\'écart est grand — même s\'il reste faible sur les tâches de raisonnement courantes.' },
-          { q: 'Pourquoi ne puis-je pas exécuter le DeepSeek-R1 671B complet chez moi ?', a: 'Il nécessite ~376–404 Go de VRAM en Q4 car les 671B paramètres doivent tous résider en mémoire même si seuls ~37B s\'activent par token. C\'est du matériel de datacenter. Selon Unsloth, un build dynamique en 1.58 bit existe, mais il est très lent sur du matériel grand public — une curiosité, pas une configuration pratique.' },
-          { q: 'L\'écart compte-t-il pour un usage quotidien ?', a: 'Généralement non. Pour les maths scolaires et de compétition, la logique et la planification multi-étapes, un distill 14B ou 32B suffit largement. L\'écart compte pour les problèmes à la limite du domaine ou les tâches exigeant un savoir large et à jour.' },
+          { q: 'Pourquoi ne puis-je pas exécuter le DeepSeek-R1 671B complet chez moi ?', a: 'Il nécessite ~376–404 Go de VRAM en Q4 car les 671B paramètres doivent tous résider en mémoire même si seuls ~37B s\'activent par token. C\'est du matériel de datacenter. Le build dynamique en 1.58 bit d\'Unsloth est plus petit, environ 131 Go, mais reste très au-delà d\'un seul GPU grand public.' },
+          { q: 'L\'écart compte-t-il pour un usage quotidien ?', a: 'Généralement non. Pour les maths du quotidien, la logique et la planification multi-étapes, un distill 14B ou 32B suffit généralement. L\'écart compte pour les problèmes de niveau compétition ou de pointe (sur AIME 2024, le distill 14B obtient 69.7 % et le R1 complet 79.8 %) et pour les tâches exigeant un savoir large et à jour.' },
           { q: 'Quel distill est le plus proche du R1 complet ?', a: 'Le distill 70B est le plus grand des six et le plus proche en capacité brute, mais il exige une configuration bi-GPU et obtient un score inférieur à celui du 32B sur AIME 2024 (70.0 % contre 72.6 %). Le 32B est l\'option mono-GPU la plus forte des six sur AIME 2024, et la fiche de modèle de DeepSeek indique qu\'il surpasse OpenAI o1-mini sur divers benchmarks.' },
           { q: 'Pourquoi R1-0528-Qwen3-8B est-il meilleur que le distill 8B d\'origine ?', a: 'Il utilise une base Qwen3 8B plus forte et le raisonnement du R1-0528 mis à jour, et la fiche de modèle de DeepSeek indique 86.0 % sur AIME 2024, environ 10 points au-dessus de la base Qwen3 8B à taille égale.' },
           { q: 'DeepSeek-V3 est-il un distill de R1 ?', a: 'Non. DeepSeek-V3 est un modèle de chat MoE 671B distinct, pas un modèle de raisonnement ni un distill. R1 est le modèle de raisonnement ; les distills imitent R1, pas V3.' },
@@ -795,7 +797,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Tags deepseek-r1 (bibliothèque Ollama)](https://ollama.com/library/deepseek-r1/tags) — Noms des tags et tailles de téléchargement.',
           '[Journal des modifications de l\'API DeepSeek](https://api-docs.deepseek.com/updates) — Dates de publication de V4 et V4.1-Flash et annonce de retrait des anciens noms d\'API.',
           '[Fiche de modèle DeepSeek-V4.1-Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash) — Architecture, nombre de paramètres et licence de la version la plus récente.',
-          '[Unsloth : DeepSeek-R1 dynamique en 1.58 bit](https://unsloth.ai/blog/deepseekr1-dynamic) — Taille et vitesse du build 1.58 bit du modèle complet.',
+          '[Fiche de modèle Unsloth DeepSeek-R1-GGUF](https://huggingface.co/unsloth/DeepSeek-R1-GGUF) — Taille et note de précision du build 1.58 bit du modèle complet.',
         ],
       },
       relatedArticles: {
@@ -815,7 +817,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Publié le 19/06/2026. Prochaine révision prévue le 19/06/2027 (palier de fraîcheur annuel — explication intemporelle avec des faits modèles ancrés sur l\'année).',
           'Couvre le R1 671B complet face aux six distills officiels et à DeepSeek-R1-0528-Qwen3-8B. Comparaison interne au raisonnement uniquement ; les comparaisons de code entre modèles figurent dans le guide de code.',
-          'Mis à jour le 19/10/2026 : ajout du tableau de référence des six distills et de la génération actuelle de DeepSeek.',
+          'Mis à jour le 19/10/2026 : ajout du tableau de référence des six distills (modèles de base, AIME 2024, tags Ollama), correction de la liste des modèles de base, précision que le tag deepseek-r1:8b correspond à R1-0528-Qwen3-8B et mention de son exception pour le prompt système.',
+          'Mis à jour le 2026-10-19 (contrôle de génération) : DeepSeek-V4 indiqué comme génération actuelle et R1/V3 comme génération précédente, distillations R1 présentées comme publications distinctes en poids ouverts toujours utilisables en local, et références aux modèles de base Llama 3 précisées en Llama 3.1/3.3.',
           'Mis à jour le 18/12/2026 : ajout des scores publiés par DeepSeek pour le R1 complet et les distills, de la version DeepSeek-V4.1-Flash, du tag Ollama du Llama-8B, de quatre questions et d\'une liste de sources.',
         ],
       },
@@ -917,7 +920,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**完全なDeepSeek-R1は6710億パラメータのMixture-of-Experts（MoE）モデルで、トークンあたり約37Bのパラメータを活性化し、Q4で約376–404 GBのVRAMを必要とします — データセンターのハードウェア専用です。** これは、蒸留版が模倣するよう学習する高品質な推論を生成するモデルです。',
           'MoEとは、モデルが各トークンを少数の「エキスパート」サブネットワークに振り分けることを意味し、671Bのうち約37Bのみがトークンあたり発火します。これにより推論は密な671Bモデルより安価になりますが、671Bのすべてのパラメータは依然としてメモリに常駐する必要があり、そのためコンシューマー向けハードウェアには収まりません。',
-          'Unslothによる完全版R1の1.58ビット動的ビルド（約131 GB）が存在し、VRAMとRAMの合計が80 GB以上あるマシンなら技術的には動作しますが、[Unsloth自身の解説](https://unsloth.ai/blog/deepseekr1-dynamic)はメモリの少ない環境を「非常に遅い」とし、シングルユーザー推論で2x H100 80 GBにて毎秒約14トークンとしています。実用的な自宅構成ではなく、好奇心の対象です。実用上、完全版R1はクラウドに、蒸留版はあなたのマシンに存在します。',
+          'Unslothは完全版R1の約131 GBの1.58ビット動的ビルドを公開しており、[モデルカード](https://huggingface.co/unsloth/DeepSeek-R1-GGUF)ではその精度を「Fair」と評価しています。それでもコンシューマー向けGPU 1枚をはるかに超えます。実用上、完全版R1はクラウドに、蒸留版はあなたのマシンに存在します。',
         ],
       },
       howDistillation: {
@@ -1005,9 +1008,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         decisionBlock: {
           title: '蒸留版で十分か？',
           localIf: [
-            '学校・競技の数学、論理パズル、段階的な計画 → 蒸留版で十分（余裕を見て32B、多くは14B）',
+            '日常的な数学、論理パズル、段階的な計画 → 蒸留版でたいてい十分（余裕を持たせるなら32B）。競技レベルの数学では、まず上のスコアを確認してください',
             'データがマシンから出てはならないプライベート/オフライン推論 → ローカルの蒸留版ならデータをマシン内にとどめられ、適した選択肢です',
-            'ホスト型APIに対するコスト管理 → ローカルの蒸留版はトークンあたりのコストを完全に取り除きます',
+            'ホスト型APIに対するコスト管理 → ローカルの蒸留版にはトークンあたりのAPI料金はありませんが、ハードウェアと電気代はかかります',
           ],
           cloudIf: [
             '分野の最先端での研究数学や証明 → 完全版のホスト型R1のほうが信頼できます',
@@ -1016,7 +1019,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           ],
           quick: [
             '迷ったら32B蒸留版を実行し、明らかに苦戦したときだけホスト版R1へエスカレーションしてください。',
-            '小型側では大きなサイズより大きなベースが勝ります — 下記のR1-0528-Qwen3-8Bを参照してください。',
+            '小型側ではサイズだけでなくベースモデルを比較してください — 下記のR1-0528-Qwen3-8Bを参照。',
           ],
         },
       },
@@ -1045,8 +1048,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'DeepSeek-R1蒸留版は、DeepSeek-R1の単に小さいだけの同じモデルですか？', a: 'いいえ。蒸留版は、R1の推論を約800Kのサンプルで模倣するようにファインチューニングされた別のベースモデル（Qwen2.5またはLlama 3.1/3.3）です。R1の推論スタイルは保持しますが、R1のパラメータは一切含みません。' },
           { q: '蒸留は完全版R1から正確に何を保持しますか？', a: '推論の振る舞いです：思考の連鎖、自己検証、再考。これらは教師ありファインチューニングが確実に移転するトークン生成パターンであり、だからこそ7B蒸留版はAIME 2024で55.5%に達します。' },
           { q: '蒸留版は完全な671B R1と比べて何を失いますか？', a: '生の能力、世界知識の広さ、最難問での信頼性です。蒸留版が小さいほどギャップは大きくなりますが、一般的な推論タスクでは小さいままです。' },
-          { q: 'なぜ完全な671BのDeepSeek-R1を自宅で動かせないのですか？', a: 'トークンあたり約37Bしか活性化しなくても671Bのパラメータすべてが常駐する必要があるため、Q4で約376–404 GBのVRAMが必要です。これはデータセンターのハードウェアです。Unslothによると1.58ビットの動的ビルドは存在しますが、コンシューマー向けハードウェアでは非常に遅く、好奇心の対象であり実用的ではありません。' },
-          { q: '日常使いでギャップは問題になりますか？', a: '通常はなりません。学校・競技の数学、論理、多段階の計画には14Bまたは32B蒸留版で十分です。ギャップが問題になるのは、フロンティア級の難易度の問題や、広範で最新の知識を要するタスクです。' },
+          { q: 'なぜ完全な671BのDeepSeek-R1を自宅で動かせないのですか？', a: 'トークンあたり約37Bしか活性化しなくても671Bのパラメータすべてが常駐する必要があるため、Q4で約376–404 GBのVRAMが必要です。これはデータセンターのハードウェアです。Unslothの1.58ビット動的ビルドは約131 GBと小さいものの、コンシューマー向けGPU 1枚をはるかに超えます。' },
+          { q: '日常使いでギャップは問題になりますか？', a: '通常はなりません。日常的な数学、論理、多段階の計画には14Bまたは32B蒸留版でたいてい十分です。ギャップが問題になるのは、競技レベルや最先端の問題（AIME 2024では14B蒸留版が69.7%、完全版R1が79.8%）と、広範で最新の知識を要するタスクです。' },
           { q: 'どの蒸留版が完全版R1に最も近いですか？', a: '70B蒸留版は6つの中で最大で生の能力に最も近いですが、デュアルGPUが必要で、AIME 2024では32Bを下回ります（70.0%対72.6%）。32Bは6つの中でAIME 2024で最も強いシングルGPU選択肢で、DeepSeekのモデルカードによればさまざまなベンチマークでOpenAI o1-miniを上回ります。' },
           { q: 'なぜR1-0528-Qwen3-8Bは元の8B蒸留版より優れているのですか？', a: 'より強いQwen3 8Bベースと更新版R1-0528の推論を用いるためです。DeepSeekのモデルカードではAIME 2024で86.0%と、同サイズのベースQwen3 8Bより約10ポイント上です。' },
           { q: 'DeepSeek-V3はR1の蒸留版ですか？', a: 'いいえ。DeepSeek-V3は別個の671B MoEチャットモデルであり、推論モデルでも蒸留版でもありません。R1が推論モデルであり、蒸留版はV3ではなくR1を模倣します。' },
@@ -1068,7 +1071,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[deepseek-r1のタグ一覧（Ollamaライブラリ）](https://ollama.com/library/deepseek-r1/tags) — タグ名とダウンロードサイズ。',
           '[DeepSeek APIの変更履歴](https://api-docs.deepseek.com/updates) — V4とV4.1-Flashの公開日、旧API名の終了告知。',
           '[DeepSeek-V4.1-Flashモデルカード](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash) — 最新リリースの構造、パラメータ数、ライセンス。',
-          '[Unsloth：1.58ビット動的版DeepSeek-R1](https://unsloth.ai/blog/deepseekr1-dynamic) — 完全版モデルの1.58ビットビルドのサイズと速度。',
+          '[Unsloth DeepSeek-R1-GGUFモデルカード](https://huggingface.co/unsloth/DeepSeek-R1-GGUF) — 完全版モデルの1.58ビットビルドのサイズと精度評価。',
         ],
       },
       relatedArticles: {
@@ -1088,7 +1091,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '2026-06-19公開。次回レビュー予定は2027-06-19（年次のフレッシュネス階層 — 年に紐づくモデル事実を含む不変の解説）。',
           '完全な671B R1と6つの公式蒸留版、およびDeepSeek-R1-0528-Qwen3-8Bを扱います。推論内部の比較のみで、モデル横断のコーディング比較はコーディングガイドにあります。',
-          '2026-10-19更新：6つの蒸留版の参照表と、DeepSeekの現行世代を追加しました。',
+          '2026-10-19更新：6つの蒸留版の参照表（ベースモデル、AIME 2024、Ollamaタグ）を追加し、ベースモデルの一覧を訂正し、deepseek-r1:8bタグがR1-0528-Qwen3-8Bであること、およびそのシステムプロンプトの例外を明記しました。',
+          '2026-10-19更新（世代チェック）：DeepSeek-V4が現行世代でR1/V3は前世代であること、R1の蒸留モデルは引き続きローカルで利用できる独立したオープンウェイトの公開物であることを明記し、ベースモデルのLlama 3の表記をLlama 3.1/3.3に改めました。',
           '2026-12-18更新：DeepSeekが公開した完全版R1と蒸留版のスコア、DeepSeek-V4.1-Flashの公開、Llama-8BのOllamaタグ、4つの質問、出典一覧を追加しました。',
         ],
       },
@@ -1190,7 +1194,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**完整的 DeepSeek-R1 是一个 6710 亿参数的混合专家（MoE）模型，每个 token 约激活 37B 参数，Q4 下需要约 376–404 GB 显存——仅限数据中心硬件。** 它正是生成那些高质量推理、供蒸馏版学习模仿的模型。',
           'MoE 意味着模型把每个 token 路由到一小部分 “专家” 子网络，因此 671B 参数中每个 token 只有约 37B 被激活。这让推理比稠密的 671B 模型更便宜——但 671B 中的每个参数仍必须常驻内存，这正是它无法装入消费级硬件的原因。',
-          'Unsloth 提供了完整 R1 的 1.58 位动态量化版本（约 131 GB），在显存与内存合计至少 80 GB 的机器上技术上可以运行，但 [Unsloth 自己的说明](https://unsloth.ai/blog/deepseekr1-dynamic)称低内存配置“非常慢”，并给出在 2x H100 80 GB 上单用户推理约每秒 14 个 token。它只是个新奇玩意儿，而非实用的家用配置。从实用角度看，完整 R1 在云端，蒸馏版在你的机器上。',
+          'Unsloth 发布了完整 R1 的 1.58 位动态量化版本，体积约 131 GB，并在[模型卡](https://huggingface.co/unsloth/DeepSeek-R1-GGUF)上将其精度评为“Fair”。这仍远超单张消费级 GPU。从实用角度看，完整 R1 在云端，蒸馏版在你的机器上。',
         ],
       },
       howDistillation: {
@@ -1278,9 +1282,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         decisionBlock: {
           title: '蒸馏版够用吗？',
           localIf: [
-            '中小学和竞赛数学、逻辑谜题、逐步规划 → 蒸馏版足够（要余量用 32B，多数情况 14B）',
+            '日常数学、逻辑谜题、逐步规划 → 蒸馏版通常够用（想要更多余量用 32B）；竞赛级数学请先查看上面的分数',
             '数据不能离开你机器的私密/离线推理 → 本地蒸馏版能把数据留在你的机器上，是很合适的选择',
-            '相对托管 API 的成本控制 → 本地蒸馏版彻底消除按 token 计费的成本',
+            '相对托管 API 的成本控制 → 本地蒸馏版没有按 token 收取的 API 费用，但硬件和电费仍要花钱',
           ],
           cloudIf: [
             '处于领域前沿的研究数学或证明 → 完整的托管 R1 更可靠',
@@ -1289,7 +1293,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           ],
           quick: [
             '拿不准就运行 32B 蒸馏版，只有当它明显吃力时才升级到托管 R1。',
-            '在小模型这一端，更大的基座胜过更大的尺寸——参见下文的 R1-0528-Qwen3-8B。',
+            '在小模型这一端，要比较基座模型，而不只是尺寸——参见下文的 R1-0528-Qwen3-8B。',
           ],
         },
       },
@@ -1318,8 +1322,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'DeepSeek-R1 蒸馏版和 DeepSeek-R1 是同一个模型、只是更小吗？', a: '不是。蒸馏版是另一个基座模型（Qwen2.5 或 Llama 3.1/3.3），在约 800K 样本上微调以模仿 R1 的推理。它保留 R1 的推理风格，但不含 R1 的任何参数。' },
           { q: '蒸馏究竟从完整 R1 保留了什么？', a: '推理行为：思维链、自我验证和反思。这些是监督微调能可靠迁移的 token 生成模式，这正是 7B 蒸馏版能在 AIME 2024 上达到 55.5% 的原因。' },
           { q: '蒸馏版相比完整 671B R1 失去了什么？', a: '原始能力、世界知识广度，以及在最难问题上的可靠性。蒸馏版越小差距越大——不过在常见推理任务上它仍然很小。' },
-          { q: '为什么我不能在家运行完整的 671B DeepSeek-R1？', a: '它在 Q4 下需要约 376–404 GB 显存，因为即便每个 token 只激活约 37B，全部 671B 参数也必须常驻内存。那是数据中心硬件。据 Unsloth 称，存在 1.58 位动态量化版本，但在消费级硬件上非常慢——只是新奇，不实用。' },
-          { q: '差距对日常使用重要吗？', a: '通常不重要。对中小学和竞赛数学、逻辑和多步规划，14B 或 32B 蒸馏版足够。差距重要的是前沿难度问题，或需要广博、最新知识的任务。' },
+          { q: '为什么我不能在家运行完整的 671B DeepSeek-R1？', a: '它在 Q4 下需要约 376–404 GB 显存，因为即便每个 token 只激活约 37B，全部 671B 参数也必须常驻内存。那是数据中心硬件。Unsloth 的 1.58 位动态量化版本更小，约 131 GB，但仍远超单张消费级 GPU。' },
+          { q: '差距对日常使用重要吗？', a: '通常不重要。对日常数学、逻辑和多步规划，14B 或 32B 蒸馏版通常够用。差距重要的是竞赛级或前沿问题（AIME 2024 上 14B 蒸馏版为 69.7%，完整 R1 为 79.8%），以及需要广博、最新知识的任务。' },
           { q: '哪个蒸馏版最接近完整 R1？', a: '70B 蒸馏版是六者中最大、原始能力最接近的，但需要双 GPU，并且在 AIME 2024 上低于 32B（70.0% 对 72.6%）。32B 是六者中在 AIME 2024 上最强的单 GPU 选择，DeepSeek 的模型卡称其在多项基准上优于 OpenAI o1-mini。' },
           { q: '为什么 R1-0528-Qwen3-8B 比最初的 8B 蒸馏版更好？', a: '它使用更强的 Qwen3 8B 基座和更新版 R1-0528 的推理，DeepSeek 的模型卡显示其 AIME 2024 为 86.0%——在同等尺寸下比基座 Qwen3 8B 高出约 10 分。' },
           { q: 'DeepSeek-V3 是 R1 的蒸馏版吗？', a: '不是。DeepSeek-V3 是一个独立的 671B MoE 对话模型，既不是推理模型，也不是蒸馏版。R1 才是推理模型；蒸馏版模仿的是 R1，而不是 V3。' },
@@ -1341,7 +1345,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[deepseek-r1 标签列表（Ollama 模型库）](https://ollama.com/library/deepseek-r1/tags) — 标签名称与下载大小。',
           '[DeepSeek API 更新日志](https://api-docs.deepseek.com/updates) — V4 与 V4.1-Flash 的发布日期及旧 API 名称的停用公告。',
           '[DeepSeek-V4.1-Flash 模型卡](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash) — 最新发布版本的架构、参数量与许可。',
-          '[Unsloth：1.58 位动态量化 DeepSeek-R1](https://unsloth.ai/blog/deepseekr1-dynamic) — 完整模型 1.58 位版本的体积与速度。',
+          '[Unsloth DeepSeek-R1-GGUF 模型卡](https://huggingface.co/unsloth/DeepSeek-R1-GGUF) — 完整模型 1.58 位版本的体积与精度评级。',
         ],
       },
       relatedArticles: {
@@ -1361,7 +1365,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '2026-06-19 发布。下次复查时间 2027-06-19（年度新鲜度档位——含按年份锚定的模型事实的长效解析）。',
           '涵盖完整 671B R1 对比六个官方蒸馏版及 DeepSeek-R1-0528-Qwen3-8B。仅做推理内部对比；跨模型的编码对比见编码指南。',
-          '2026-10-19 更新：新增六个蒸馏版参考表与 DeepSeek 当前一代信息。',
+          '2026-10-19 更新：新增六个蒸馏版参考表（基座模型、AIME 2024、Ollama 标签），更正基座模型列表，说明 deepseek-r1:8b 标签对应 R1-0528-Qwen3-8B，并注明其系统提示词例外。',
+          '2026-10-19 更新（世代核查）：注明 DeepSeek-V4 为当前一代、R1/V3 属于上一代，R1 蒸馏模型是仍可在本地运行的独立开放权重模型；并将基础模型中的 Llama 3 表述更正为 Llama 3.1/3.3。',
           '2026-12-18 更新：新增 DeepSeek 公布的完整 R1 与蒸馏版分数、DeepSeek-V4.1-Flash 发布信息、Llama-8B 的 Ollama 标签、四个问题以及来源列表。',
         ],
       },
@@ -1463,7 +1468,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**El DeepSeek-R1 completo es un modelo Mixture-of-Experts (MoE) de 671 mil millones de parámetros que activa unos 37B parámetros por token y necesita unos 376–404 GB de VRAM en Q4: solo hardware de centro de datos.** Es el modelo que genera el razonamiento de alta calidad que los distills aprenden a imitar.',
           'MoE significa que el modelo enruta cada token a través de un pequeño subconjunto de subredes "expertas", de modo que solo ~37B de los 671B parámetros se activan por token. Eso abarata la inferencia frente a un modelo denso de 671B, pero cada uno de los 671B parámetros debe seguir residiendo en memoria, por lo que no cabe en hardware de consumo.',
-          'Existe una versión dinámica de 1.58 bits del R1 completo de Unsloth (unos 131 GB) que técnicamente puede funcionar en un equipo con 80 GB o más entre VRAM y RAM, pero [el propio Unsloth](https://unsloth.ai/blog/deepseekr1-dynamic) califica de «muy lentas» las configuraciones con poca memoria y cita unos 14 tokens por segundo para un solo usuario con 2x H100 80 GB. Es una curiosidad, no una configuración doméstica práctica. En la práctica, el R1 completo vive en la nube y los distills viven en tu equipo.',
+          'Unsloth publica una versión dinámica de 1.58 bits del R1 completo de unos 131 GB y califica su precisión como «Fair» en su [ficha del modelo](https://huggingface.co/unsloth/DeepSeek-R1-GGUF). Sigue muy por encima de una sola GPU de consumo. En la práctica, el R1 completo vive en la nube y los distills viven en tu equipo.',
         ],
       },
       howDistillation: {
@@ -1551,9 +1556,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         decisionBlock: {
           title: '¿Es suficiente un distill?',
           localIf: [
-            'Matemáticas escolares y de competición, acertijos de lógica, planificación paso a paso → un distill sobra (32B para holgura, 14B para la mayoría)',
+            'Matemáticas cotidianas, acertijos de lógica, planificación paso a paso → un distill suele bastar (32B para más holgura); para matemáticas de nivel competición, revisa antes las puntuaciones de arriba',
             'Razonamiento privado/sin conexión donde los datos no pueden salir de tu equipo → un distill local mantiene los datos en tu equipo y encaja bien',
-            'Control de costes frente a una API alojada → un distill local elimina por completo el coste por token',
+            'Control de costes frente a una API alojada → un distill local no tiene tarifa de API por token, aunque el hardware y la electricidad siguen costando dinero',
           ],
           cloudIf: [
             'Matemáticas de investigación o demostraciones en la frontera del campo → el R1 completo alojado es más fiable',
@@ -1562,7 +1567,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           ],
           quick: [
             'Si dudas, ejecuta el distill de 32B y escala al R1 alojado solo cuando claramente le cueste.',
-            'Una base más grande gana a un tamaño más grande en el extremo pequeño: mira R1-0528-Qwen3-8B abajo.',
+            'En el extremo pequeño, compara el modelo base y no solo el tamaño: mira R1-0528-Qwen3-8B abajo.',
           ],
         },
       },
@@ -1591,8 +1596,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: '¿Es un distill de DeepSeek-R1 el mismo modelo que DeepSeek-R1, solo que más pequeño?', a: 'No. Un distill es un modelo base distinto (Qwen2.5 o Llama 3.1/3.3) ajustado para imitar el razonamiento de R1 con ~800K muestras. Conserva el estilo de razonamiento de R1 pero no contiene ninguno de sus parámetros.' },
           { q: '¿Qué conserva exactamente la destilación del R1 completo?', a: 'El comportamiento de razonamiento: cadena de pensamiento, autoverificación y reflexión. Son patrones de generación de tokens que el ajuste fino supervisado transfiere de forma fiable, por eso un distill de 7B alcanza 55.5% en AIME 2024.' },
           { q: '¿Qué pierde un distill frente al R1 671B completo?', a: 'Capacidad bruta, amplitud de conocimiento del mundo y fiabilidad en los problemas más difíciles. Cuanto más pequeño el distill, mayor la brecha, aunque sigue siendo pequeña en tareas de razonamiento comunes.' },
-          { q: '¿Por qué no puedo ejecutar el DeepSeek-R1 671B completo en casa?', a: 'Necesita ~376–404 GB de VRAM en Q4 porque los 671B parámetros deben residir todos en memoria aunque solo ~37B se activen por token. Eso es hardware de centro de datos. Según Unsloth existe una versión dinámica de 1.58 bits, pero es muy lenta en hardware de consumo: una curiosidad, no una configuración práctica.' },
-          { q: '¿Importa la brecha para el uso cotidiano?', a: 'Normalmente no. Para matemáticas escolares y de competición, lógica y planificación de varios pasos, un distill de 14B o 32B sobra. La brecha importa en problemas de dificultad de frontera o tareas que requieren conocimiento amplio y actual.' },
+          { q: '¿Por qué no puedo ejecutar el DeepSeek-R1 671B completo en casa?', a: 'Necesita ~376–404 GB de VRAM en Q4 porque los 671B parámetros deben residir todos en memoria aunque solo ~37B se activen por token. Eso es hardware de centro de datos. La versión dinámica de 1.58 bits de Unsloth es más pequeña, unos 131 GB, pero sigue muy por encima de una sola GPU de consumo.' },
+          { q: '¿Importa la brecha para el uso cotidiano?', a: 'Normalmente no. Para matemáticas cotidianas, lógica y planificación de varios pasos, un distill de 14B o 32B suele bastar. La brecha importa en problemas de nivel competición o de frontera (en AIME 2024 el distill de 14B logra 69.7% y el R1 completo 79.8%) y en tareas que requieren conocimiento amplio y actual.' },
           { q: '¿Qué distill está más cerca del R1 completo?', a: 'El distill de 70B es el mayor de los seis y el más cercano en capacidad bruta, pero necesita GPU dual y puntúa por debajo del de 32B en AIME 2024 (70.0% frente a 72.6%). El de 32B es la opción de una sola GPU más fuerte de los seis en AIME 2024, y la ficha del modelo de DeepSeek indica que supera a OpenAI o1-mini en varios benchmarks.' },
           { q: '¿Por qué R1-0528-Qwen3-8B es mejor que el distill 8B original?', a: 'Usa una base Qwen3 8B más fuerte y razonamiento del R1-0528 actualizado, y la ficha del modelo de DeepSeek indica 86.0% en AIME 2024: unos 10 puntos por encima del Qwen3 8B base con el mismo tamaño.' },
           { q: '¿Es DeepSeek-V3 un distill de R1?', a: 'No. DeepSeek-V3 es un modelo de chat MoE de 671B independiente, no un modelo de razonamiento ni un distill. R1 es el modelo de razonamiento; los distills imitan a R1, no a V3.' },
@@ -1614,7 +1619,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Etiquetas de deepseek-r1 (biblioteca de Ollama)](https://ollama.com/library/deepseek-r1/tags) — Nombres de etiquetas y tamaños de descarga.',
           '[Registro de cambios de la API de DeepSeek](https://api-docs.deepseek.com/updates) — Fechas de lanzamiento de V4 y V4.1-Flash y aviso de retirada de los antiguos nombres de API.',
           '[Ficha del modelo DeepSeek-V4.1-Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash) — Arquitectura, número de parámetros y licencia del lanzamiento más reciente.',
-          '[Unsloth: DeepSeek-R1 dinámico de 1.58 bits](https://unsloth.ai/blog/deepseekr1-dynamic) — Tamaño y velocidad de la versión de 1.58 bits del modelo completo.',
+          '[Ficha del modelo Unsloth DeepSeek-R1-GGUF](https://huggingface.co/unsloth/DeepSeek-R1-GGUF) — Tamaño y calificación de precisión de la versión de 1.58 bits del modelo completo.',
         ],
       },
       relatedArticles: {
@@ -1634,7 +1639,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Publicado el 19-06-2026. Próxima revisión prevista para el 19-06-2027 (nivel de frescura anual: explicación perdurable con datos de modelos anclados al año).',
           'Cubre el R1 671B completo frente a los seis distills oficiales y DeepSeek-R1-0528-Qwen3-8B. Solo comparación interna de razonamiento; las comparaciones de código entre modelos están en la guía de código.',
-          'Actualizado el 19-10-2026: se añadieron la tabla de referencia de los seis distills y la generación actual de DeepSeek.',
+          'Actualizado el 19-10-2026: se añadió la tabla de referencia de los seis distills (modelos base, AIME 2024, etiquetas de Ollama), se corrigió la lista de modelos base, se aclaró que la etiqueta deepseek-r1:8b es R1-0528-Qwen3-8B y se anotó su excepción de prompt de sistema.',
+          'Actualizado el 2026-10-19 (revisión de generación): se indica que DeepSeek-V4 es la generación actual y R1/V3 son de la generación anterior, que las destilaciones de R1 son lanzamientos de pesos abiertos independientes aún válidos para ejecutar en local, y se precisaron las referencias a los modelos base Llama 3 como Llama 3.1/3.3.',
           'Actualizado el 18-12-2026: se añadieron las puntuaciones publicadas por DeepSeek del R1 completo y los distills, el lanzamiento de DeepSeek-V4.1-Flash, la etiqueta de Ollama del Llama-8B, cuatro preguntas y una lista de fuentes.',
         ],
       },
@@ -1736,7 +1742,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**O DeepSeek-R1 completo é um modelo Mixture-of-Experts (MoE) de 671 bilhões de parâmetros que ativa cerca de 37B parâmetros por token e precisa de cerca de 376–404 GB de VRAM em Q4 — só hardware de data center.** É o modelo que gera o raciocínio de alta qualidade que os distills aprendem a imitar.',
           'MoE significa que o modelo roteia cada token por um pequeno subconjunto de sub-redes "especialistas", de modo que apenas ~37B dos 671B parâmetros são disparados por token. Isso torna a inferência mais barata do que num modelo denso de 671B — mas cada um dos 671B parâmetros ainda precisa estar residente na memória, e é por isso que ele não cabe em hardware de consumo.',
-          'Existe uma versão dinâmica de 1.58 bits do R1 completo, da Unsloth (cerca de 131 GB), que tecnicamente pode rodar em uma máquina com 80 GB ou mais somando VRAM e RAM, mas [a própria Unsloth](https://unsloth.ai/blog/deepseekr1-dynamic) chama de "muito lentas" as configurações com pouca memória e cita cerca de 14 tokens por segundo para um único usuário em 2x H100 80 GB. É uma curiosidade, não um setup doméstico prático. Na prática, o R1 completo mora na nuvem e os distills moram na sua máquina.',
+          'A Unsloth publica um build dinâmico de 1.58 bits do R1 completo com cerca de 131 GB e classifica a precisão como "Fair" no [cartão do modelo](https://huggingface.co/unsloth/DeepSeek-R1-GGUF). Isso ainda está muito além de uma única GPU de consumo. Na prática, o R1 completo mora na nuvem e os distills moram na sua máquina.',
         ],
       },
       howDistillation: {
@@ -1824,9 +1830,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         decisionBlock: {
           title: 'Um distill é bom o suficiente?',
           localIf: [
-            'Matemática escolar e de competição, quebra-cabeças de lógica, planejamento passo a passo → um distill basta de sobra (32B para folga, 14B para a maioria)',
+            'Matemática do dia a dia, quebra-cabeças de lógica, planejamento passo a passo → um distill costuma bastar (32B para mais folga); em matemática de nível de competição, confira antes as notas acima',
             'Raciocínio privado/offline em que os dados não podem sair da sua máquina → um distill local mantém os dados na sua máquina e se encaixa bem',
-            'Controle de custos diante de uma API hospedada → um distill local elimina por completo o custo por token',
+            'Controle de custos diante de uma API hospedada → um distill local não tem taxa de API por token, mas hardware e eletricidade continuam custando dinheiro',
           ],
           cloudIf: [
             'Matemática de pesquisa ou provas na fronteira da área → o R1 completo hospedado é mais confiável',
@@ -1835,7 +1841,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           ],
           quick: [
             'Na dúvida, rode o distill de 32B e só escale para o R1 hospedado quando ele claramente tiver dificuldade.',
-            'Uma base maior vence um tamanho maior na ponta pequena — veja o R1-0528-Qwen3-8B abaixo.',
+            'Na ponta pequena, compare o modelo base e não só o tamanho — veja o R1-0528-Qwen3-8B abaixo.',
           ],
         },
       },
@@ -1864,8 +1870,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Um distill do DeepSeek-R1 é o mesmo modelo que o DeepSeek-R1, só que menor?', a: 'Não. Um distill é um modelo base diferente (Qwen2.5 ou Llama 3.1/3.3) ajustado para imitar o raciocínio do R1 com ~800K amostras. Ele mantém o estilo de raciocínio do R1, mas não contém nenhum dos parâmetros do R1.' },
           { q: 'O que exatamente a destilação mantém do R1 completo?', a: 'O comportamento de raciocínio: cadeia de raciocínio, autoverificação e reflexão. São padrões de geração de tokens que o ajuste fino supervisionado transfere de forma confiável, por isso um distill de 7B chega a 55.5% no AIME 2024.' },
           { q: 'O que um distill perde em relação ao R1 671B completo?', a: 'Capacidade bruta, amplitude de conhecimento do mundo e confiabilidade nos problemas mais difíceis. Quanto menor o distill, maior a diferença — embora ela continue pequena em tarefas de raciocínio comuns.' },
-          { q: 'Por que não consigo rodar o DeepSeek-R1 671B completo em casa?', a: 'Ele precisa de ~376–404 GB de VRAM em Q4 porque todos os 671B parâmetros precisam estar residentes mesmo que só ~37B sejam ativados por token. Isso é hardware de data center. Segundo a Unsloth, existe um build dinâmico de 1.58 bits, mas ele é muito lento em hardware de consumo — uma curiosidade, não um setup prático.' },
-          { q: 'A diferença importa para o uso cotidiano?', a: 'Normalmente não. Para matemática escolar e de competição, lógica e planejamento em várias etapas, um distill de 14B ou 32B basta de sobra. A diferença importa em problemas de dificuldade de fronteira ou tarefas que exigem conhecimento amplo e atual.' },
+          { q: 'Por que não consigo rodar o DeepSeek-R1 671B completo em casa?', a: 'Ele precisa de ~376–404 GB de VRAM em Q4 porque todos os 671B parâmetros precisam estar residentes mesmo que só ~37B sejam ativados por token. Isso é hardware de data center. O build dinâmico de 1.58 bits da Unsloth é menor, cerca de 131 GB, mas ainda está muito além de uma única GPU de consumo.' },
+          { q: 'A diferença importa para o uso cotidiano?', a: 'Normalmente não. Para matemática do dia a dia, lógica e planejamento em várias etapas, um distill de 14B ou 32B costuma bastar. A diferença importa em problemas de nível de competição ou de fronteira (no AIME 2024 o distill de 14B marca 69.7% e o R1 completo 79.8%) e em tarefas que exigem conhecimento amplo e atual.' },
           { q: 'Qual distill é o mais próximo do R1 completo?', a: 'O distill de 70B é o maior dos seis e o mais próximo em capacidade bruta, mas precisa de GPU dupla e pontua abaixo do de 32B no AIME 2024 (70.0% contra 72.6%). O de 32B é a opção de GPU única mais forte dos seis no AIME 2024, e a ficha do modelo da DeepSeek informa que ele supera o OpenAI o1-mini em vários benchmarks.' },
           { q: 'Por que o R1-0528-Qwen3-8B é melhor que o distill 8B original?', a: 'Ele usa uma base Qwen3 8B mais forte e raciocínio do R1-0528 atualizado, e o cartão do modelo da DeepSeek aponta 86.0% no AIME 2024 — cerca de 10 pontos acima do Qwen3 8B base no mesmo tamanho.' },
           { q: 'O DeepSeek-V3 é um distill do R1?', a: 'Não. O DeepSeek-V3 é um modelo de chat MoE de 671B separado, não um modelo de raciocínio nem um distill. O R1 é o modelo de raciocínio; os distills imitam o R1, não o V3.' },
@@ -1887,7 +1893,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Tags do deepseek-r1 (biblioteca do Ollama)](https://ollama.com/library/deepseek-r1/tags) — Nomes das tags e tamanhos de download.',
           '[Changelog da API da DeepSeek](https://api-docs.deepseek.com/updates) — Datas de lançamento do V4 e do V4.1-Flash e o aviso de descontinuação dos nomes antigos de API.',
           '[Cartão do modelo DeepSeek-V4.1-Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash) — Arquitetura, contagem de parâmetros e licença do lançamento mais recente.',
-          '[Unsloth: DeepSeek-R1 dinâmico de 1.58 bits](https://unsloth.ai/blog/deepseekr1-dynamic) — Tamanho e velocidade da versão de 1.58 bits do modelo completo.',
+          '[Cartão do modelo Unsloth DeepSeek-R1-GGUF](https://huggingface.co/unsloth/DeepSeek-R1-GGUF) — Tamanho e classificação de precisão do build de 1.58 bits do modelo completo.',
         ],
       },
       relatedArticles: {
@@ -1907,7 +1913,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Publicado em 19/06/2026. Próxima revisão prevista para 19/06/2027 (nível de atualização anual — explicação duradoura com fatos de modelos ancorados ao ano).',
           'Cobre o R1 671B completo diante dos seis distills oficiais e do DeepSeek-R1-0528-Qwen3-8B. Apenas comparação interna de raciocínio; as comparações de código entre modelos estão no guia de código.',
-          'Atualizado em 19/10/2026: adicionadas a tabela de referência dos seis distills e a geração atual da DeepSeek.',
+          'Atualizado em 19/10/2026: adicionada a tabela de referência dos seis distills (modelos base, AIME 2024, tags do Ollama), corrigida a lista de modelos base, esclarecido que a tag deepseek-r1:8b é o R1-0528-Qwen3-8B e registrada a sua exceção de prompt de sistema.',
+          'Atualizado em 2026-10-19 (verificação de geração): indicado que o DeepSeek-V4 é a geração atual e R1/V3 são da geração anterior, que as destilações do R1 são lançamentos de pesos abertos independentes ainda válidos para rodar localmente, e as referências aos modelos base Llama 3 foram precisadas como Llama 3.1/3.3.',
           'Atualizado em 18/12/2026: adicionadas as notas publicadas pela DeepSeek para o R1 completo e os distills, o lançamento do DeepSeek-V4.1-Flash, a tag do Ollama do Llama-8B, quatro perguntas e uma lista de fontes.',
         ],
       },
@@ -2009,7 +2016,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**DeepSeek-R1 الكامل هو نموذج Mixture-of-Experts (MoE) بـ 671 مليار معامل، يفعّل نحو 37B معامل لكل token ويحتاج إلى نحو 376–404 GB من VRAM عند Q4 — عتاد مراكز البيانات فقط.** وهو النموذج الذي يولّد التفكير عالي الجودة الذي تتعلم النسخ المقطّرة محاكاته.',
           'MoE يعني أن النموذج يوجّه كل token عبر مجموعة فرعية صغيرة من الشبكات الفرعية "الخبيرة"، بحيث يُفعّل نحو 37B فقط من الـ 671B معامل لكل token. وهذا يجعل الاستدلال أرخص من نموذج كثيف بحجم 671B — لكن كل معامل من الـ 671B يجب أن يظل مقيمًا في الذاكرة، ولذلك لا يتسع لعتاد المستهلك.',
-          'يوجد بناء ديناميكي بدقة 1.58 بت من R1 الكامل من Unsloth (نحو 131 GB) يمكن تقنيًا تشغيله على جهاز مجموع VRAM وRAM فيه 80 GB أو أكثر، لكن [Unsloth نفسها](https://unsloth.ai/blog/deepseekr1-dynamic) تصف الإعدادات منخفضة الذاكرة بأنها «بطيئة جدًا» وتذكر نحو 14 token في الثانية لمستخدم واحد على 2x H100 80 GB. هو طُرفة وليس إعدادًا منزليًا عمليًا. عمليًا، يعيش R1 الكامل في السحابة وتعيش النسخ المقطّرة على جهازك.',
+          'تنشر Unsloth بناءً ديناميكيًا بدقة 1.58 بت من R1 الكامل بحجم نحو 131 GB، وتقيّم دقته بـ «Fair» في [بطاقة النموذج](https://huggingface.co/unsloth/DeepSeek-R1-GGUF). وهذا لا يزال أكبر بكثير من بطاقة GPU استهلاكية واحدة. عمليًا، يعيش R1 الكامل في السحابة وتعيش النسخ المقطّرة على جهازك.',
         ],
       },
       howDistillation: {
@@ -2097,9 +2104,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         decisionBlock: {
           title: 'هل تكفي النسخة المقطّرة؟',
           localIf: [
-            'رياضيات مدرسية وتنافسية، ألغاز منطقية، تخطيط خطوة بخطوة → النسخة المقطّرة تكفي وزيادة (32B لهامش أكبر، و14B لمعظم الحالات)',
+            'رياضيات يومية، ألغاز منطقية، تخطيط خطوة بخطوة → النسخة المقطّرة تكفي غالبًا (32B لهامش أكبر)؛ وفي رياضيات بمستوى المسابقات راجع النتائج أعلاه أولًا',
             'تفكير خاص/دون اتصال حيث لا يمكن للبيانات مغادرة جهازك → النسخة المقطّرة المحلية تُبقي البيانات على جهازك وهي خيار مناسب',
-            'ضبط التكلفة مقابل واجهة API مستضافة → النسخة المقطّرة المحلية تلغي تكلفة كل token تمامًا',
+            'ضبط التكلفة مقابل واجهة API مستضافة → النسخة المقطّرة المحلية ليس لها رسوم API لكل token، لكن العتاد والكهرباء يظلان مكلفين',
           ],
           cloudIf: [
             'رياضيات بحثية أو براهين عند حافة المجال → R1 الكامل المستضاف أكثر موثوقية',
@@ -2108,7 +2115,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           ],
           quick: [
             'إذا لم تكن متأكدًا، شغّل النسخة المقطّرة 32B ولا تصعّد إلى R1 المستضاف إلا عندما تتعثر بوضوح.',
-            'القاعدة الأكبر تتغلب على الحجم الأكبر عند الطرف الصغير — انظر R1-0528-Qwen3-8B أدناه.',
+            'عند الطرف الصغير، قارن النموذج الأساسي لا الحجم وحده — انظر R1-0528-Qwen3-8B أدناه.',
           ],
         },
       },
@@ -2137,8 +2144,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'هل النسخة المقطّرة من DeepSeek-R1 هي نفس نموذج DeepSeek-R1 لكن أصغر فقط؟', a: 'لا. النسخة المقطّرة نموذج قاعدة مختلف (Qwen2.5 أو Llama 3.1/3.3) تمت معايرته لمحاكاة تفكير R1 على نحو 800K عينة. يحتفظ بأسلوب تفكير R1 لكنه لا يحتوي على أي من معاملات R1.' },
           { q: 'ما الذي يحتفظ به التقطير بالضبط من R1 الكامل؟', a: 'سلوك التفكير: سلسلة التفكير والتحقق الذاتي والتأمل. وهي أنماط لتوليد الـ tokens تنقلها المعايرة المُشرف عليها بموثوقية، ولهذا تبلغ نسخة مقطّرة 7B نسبة 55.5% في AIME 2024.' },
           { q: 'ما الذي تخسره النسخة المقطّرة مقابل R1 الكامل 671B؟', a: 'القدرة الخام، واتساع المعرفة بالعالم، والموثوقية في أصعب المسائل. كلما صغرت النسخة المقطّرة كبرت الفجوة — مع أنها تبقى صغيرة في مهام التفكير الشائعة.' },
-          { q: 'لماذا لا أستطيع تشغيل DeepSeek-R1 الكامل 671B في المنزل؟', a: 'يحتاج إلى نحو 376–404 GB من VRAM عند Q4 لأن كل معاملات الـ 671B يجب أن تكون مقيمة رغم تفعيل نحو 37B فقط لكل token. هذا عتاد مراكز البيانات. وفق Unsloth يوجد بناء ديناميكي بدقة 1.58 بت، لكنه بطيء جدًا على عتاد المستهلك — طُرفة وليس إعدادًا عمليًا.' },
-          { q: 'هل تهمّ الفجوة للاستخدام اليومي؟', a: 'عادةً لا. للرياضيات المدرسية والتنافسية والمنطق والتخطيط متعدد الخطوات، تكفي نسخة مقطّرة 14B أو 32B وزيادة. تهمّ الفجوة في المسائل عند حدود الصعوبة القصوى أو المهام التي تتطلب معرفة واسعة وحديثة.' },
+          { q: 'لماذا لا أستطيع تشغيل DeepSeek-R1 الكامل 671B في المنزل؟', a: 'يحتاج إلى نحو 376–404 GB من VRAM عند Q4 لأن كل معاملات الـ 671B يجب أن تكون مقيمة رغم تفعيل نحو 37B فقط لكل token. هذا عتاد مراكز البيانات. بناء Unsloth الديناميكي بدقة 1.58 بت أصغر، نحو 131 GB، لكنه لا يزال أكبر بكثير من بطاقة GPU استهلاكية واحدة.' },
+          { q: 'هل تهمّ الفجوة للاستخدام اليومي؟', a: 'عادةً لا. للرياضيات اليومية والمنطق والتخطيط متعدد الخطوات، تكفي غالبًا نسخة مقطّرة 14B أو 32B. تهمّ الفجوة في مسائل مستوى المسابقات أو المستوى المتقدم (في AIME 2024 تحقق نسخة 14B المقطّرة 69.7% وR1 الكامل 79.8%) وفي المهام التي تتطلب معرفة واسعة وحديثة.' },
           { q: 'أي نسخة مقطّرة هي الأقرب إلى R1 الكامل؟', a: 'النسخة المقطّرة 70B هي الأكبر بين الست والأقرب في القدرة الخام، لكنها تحتاج إلى GPU مزدوجة وتحقق نتيجة أقل من 32B في AIME 2024 (70.0% مقابل 72.6%). والنسخة 32B هي أقوى خيار بـ GPU واحدة بين الست في AIME 2024، وتذكر بطاقة نموذج DeepSeek أنها تتفوق على OpenAI o1-mini في معايير متنوعة.' },
           { q: 'لماذا R1-0528-Qwen3-8B أفضل من النسخة المقطّرة 8B الأصلية؟', a: 'يستخدم قاعدة Qwen3 8B أقوى وتفكيرًا من R1-0528 المُحدَّث، وتذكر بطاقة نموذج DeepSeek أنه يحقق 86.0% في AIME 2024 — نحو 10 نقاط فوق قاعدة Qwen3 8B بالحجم نفسه.' },
           { q: 'هل DeepSeek-V3 نسخة مقطّرة من R1؟', a: 'لا. DeepSeek-V3 نموذج محادثة MoE منفصل بحجم 671B، وليس نموذج تفكير ولا نسخة مقطّرة. R1 هو نموذج التفكير؛ والنسخ المقطّرة تحاكي R1 لا V3.' },
@@ -2160,7 +2167,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[وسوم deepseek-r1 (مكتبة Ollama)](https://ollama.com/library/deepseek-r1/tags) — أسماء الوسوم وأحجام التنزيل.',
           '[سجل تغييرات واجهة API من DeepSeek](https://api-docs.deepseek.com/updates) — تواريخ إصدار V4 وV4.1-Flash وإشعار إيقاف أسماء API القديمة.',
           '[بطاقة نموذج DeepSeek-V4.1-Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash) — بنية أحدث إصدار وعدد معاملاته ورخصته.',
-          '[Unsloth: DeepSeek-R1 الديناميكي بدقة 1.58 بت](https://unsloth.ai/blog/deepseekr1-dynamic) — حجم وسرعة بناء 1.58 بت من النموذج الكامل.',
+          '[بطاقة نموذج Unsloth DeepSeek-R1-GGUF](https://huggingface.co/unsloth/DeepSeek-R1-GGUF) — حجم بناء 1.58 بت من النموذج الكامل وتقييم دقته.',
         ],
       },
       relatedArticles: {
@@ -2180,7 +2187,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'نُشر في 2026-06-19. المراجعة التالية مستحقة في 2027-06-19 (مستوى تحديث سنوي — شرح دائم مع حقائق نماذج مرتبطة بالسنة).',
           'يغطي R1 الكامل 671B مقابل النسخ المقطّرة الرسمية الست وDeepSeek-R1-0528-Qwen3-8B. مقارنة داخلية للتفكير فقط؛ مقارنات البرمجة بين النماذج موجودة في دليل البرمجة.',
-          'حُدّثت في 2026-10-19: أُضيف جدول مرجعي للنسخ المقطّرة الست والجيل الحالي من DeepSeek.',
+          'حُدّثت في 2026-10-19: أُضيف جدول مرجعي للنسخ المقطّرة الست (النماذج الأساسية وAIME 2024 ووسوم Ollama)، وصُحّحت قائمة النماذج الأساسية، وأُوضح أن الوسم deepseek-r1:8b هو R1-0528-Qwen3-8B، ودُوّن استثناؤه الخاص بمطالبة النظام.',
+          'تحديث 2026-10-19 (مراجعة الأجيال): توضيح أن DeepSeek-V4 هو الجيل الحالي وأن R1/V3 من الجيل السابق، وأن نسخ R1 المقطّرة إصدارات مفتوحة الأوزان مستقلة ما زالت صالحة للتشغيل محليًا، وتحديد إشارات النموذج الأساسي Llama 3 بأنها Llama 3.1/3.3.',
           'حُدّثت في 2026-12-18: أُضيفت نتائج DeepSeek المنشورة لـ R1 الكامل والنسخ المقطّرة، وإصدار DeepSeek-V4.1-Flash، ووسم Ollama لنسخة Llama-8B، وأربعة أسئلة وقائمة مصادر.',
         ],
       },
@@ -2282,7 +2290,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**완전한 DeepSeek-R1은 6710억 개의 파라미터를 가진 Mixture-of-Experts(MoE) 모델로, 토큰당 약 37B 파라미터를 활성화하며 Q4에서 약 376–404 GB의 VRAM이 필요합니다 — 데이터센터 하드웨어 전용입니다.** 이것이 바로 디스틸이 모방하도록 학습하는 고품질 추론을 생성하는 모델입니다.',
           'MoE는 모델이 각 토큰을 소수의 "전문가" 하위 네트워크로 라우팅하여 671B 파라미터 중 토큰당 약 37B만 발화함을 의미합니다. 이는 추론을 밀집된 671B 모델보다 저렴하게 만들지만, 671B 파라미터 각각은 여전히 메모리에 상주해야 하므로 소비자용 하드웨어에는 들어가지 않습니다.',
-          'Unsloth가 제공하는 완전한 R1의 1.58비트 동적 빌드(약 131 GB)가 존재하며 VRAM과 RAM을 합쳐 80 GB 이상인 머신에서는 기술적으로 실행할 수 있지만, [Unsloth의 자체 설명](https://unsloth.ai/blog/deepseekr1-dynamic)은 메모리가 적은 환경을 "매우 느리다"고 하고 2x H100 80 GB에서 단일 사용자 추론 기준 초당 약 14토큰이라고 밝힙니다. 실용적인 가정용 구성이 아니라 흥밋거리입니다. 실용적으로 완전한 R1은 클라우드에, 디스틸은 여러분의 머신에 있습니다.',
+          'Unsloth는 완전한 R1의 약 131 GB 1.58비트 동적 빌드를 공개하며 [모델 카드](https://huggingface.co/unsloth/DeepSeek-R1-GGUF)에서 그 정확도를 "Fair"로 평가합니다. 그래도 소비자용 GPU 한 장을 훨씬 넘어섭니다. 실용적으로 완전한 R1은 클라우드에, 디스틸은 여러분의 머신에 있습니다.',
         ],
       },
       howDistillation: {
@@ -2370,9 +2378,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         decisionBlock: {
           title: '디스틸로 충분한가?',
           localIf: [
-            '학교·경시 수학, 논리 퍼즐, 단계별 계획 → 디스틸로 충분합니다(여유를 위해 32B, 대부분은 14B)',
+            '일상 수학, 논리 퍼즐, 단계별 계획 → 대개 디스틸로 충분합니다(여유가 더 필요하면 32B). 경시 수준 수학은 먼저 위의 점수를 확인하십시오',
             '데이터가 머신을 떠날 수 없는 비공개/오프라인 추론 → 로컬 디스틸은 데이터를 머신 안에 두며 적합한 선택입니다',
-            '호스팅 API 대비 비용 통제 → 로컬 디스틸은 토큰당 비용을 완전히 없앱니다',
+            '호스팅 API 대비 비용 통제 → 로컬 디스틸은 토큰당 API 요금이 없지만 하드웨어와 전기 비용은 여전히 듭니다',
           ],
           cloudIf: [
             '분야 최전선의 연구 수학이나 증명 → 완전한 호스팅 R1이 더 안정적입니다',
@@ -2381,7 +2389,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           ],
           quick: [
             '확신이 없으면 32B 디스틸을 실행하고, 눈에 띄게 어려워할 때만 호스팅 R1으로 올리십시오.',
-            '소형 영역에서는 더 큰 크기보다 더 큰 베이스가 이깁니다 — 아래의 R1-0528-Qwen3-8B를 보십시오.',
+            '소형 영역에서는 크기만이 아니라 베이스 모델을 비교하십시오 — 아래의 R1-0528-Qwen3-8B를 보십시오.',
           ],
         },
       },
@@ -2410,8 +2418,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'DeepSeek-R1 디스틸은 DeepSeek-R1과 같은 모델인데 더 작기만 한 것입니까?', a: '아닙니다. 디스틸은 R1의 추론을 약 800K개의 샘플로 모방하도록 파인튜닝된 다른 베이스 모델(Qwen2.5 또는 Llama 3.1/3.3)입니다. R1의 추론 스타일은 유지하지만 R1의 파라미터는 전혀 포함하지 않습니다.' },
           { q: '증류는 완전한 R1에서 정확히 무엇을 유지합니까?', a: '추론 행동입니다: 사고의 연쇄, 자기 검증, 반성. 이들은 지도 파인튜닝이 안정적으로 이전하는 토큰 생성 패턴이며, 그래서 7B 디스틸이 AIME 2024에서 55.5%에 도달합니다.' },
           { q: '디스틸은 완전한 671B R1 대비 무엇을 잃습니까?', a: '원시 역량, 세계 지식의 폭, 가장 어려운 문제에서의 안정성입니다. 디스틸이 작을수록 격차가 커지지만, 일반적인 추론 작업에서는 작게 유지됩니다.' },
-          { q: '완전한 671B DeepSeek-R1을 집에서 실행할 수 없는 이유는?', a: '토큰당 약 37B만 활성화되더라도 671B 파라미터 전부가 상주해야 하므로 Q4에서 약 376–404 GB의 VRAM이 필요합니다. 이는 데이터센터 하드웨어입니다. Unsloth에 따르면 1.58비트 동적 빌드가 존재하지만 소비자용 하드웨어에서는 매우 느려 흥밋거리일 뿐 실용적이지 않습니다.' },
-          { q: '격차가 일상적인 사용에 중요합니까?', a: '대개 그렇지 않습니다. 학교·경시 수학, 논리, 다단계 계획에는 14B나 32B 디스틸로 충분합니다. 격차가 중요한 것은 프런티어 난이도 문제나 폭넓고 최신의 지식이 필요한 작업입니다.' },
+          { q: '완전한 671B DeepSeek-R1을 집에서 실행할 수 없는 이유는?', a: '토큰당 약 37B만 활성화되더라도 671B 파라미터 전부가 상주해야 하므로 Q4에서 약 376–404 GB의 VRAM이 필요합니다. 이는 데이터센터 하드웨어입니다. Unsloth의 1.58비트 동적 빌드는 약 131 GB로 더 작지만 여전히 소비자용 GPU 한 장을 훨씬 넘어섭니다.' },
+          { q: '격차가 일상적인 사용에 중요합니까?', a: '대개 그렇지 않습니다. 일상 수학, 논리, 다단계 계획에는 대개 14B나 32B 디스틸로 충분합니다. 격차가 중요한 것은 경시 수준이나 최전선 문제(AIME 2024에서 14B 디스틸은 69.7%, 완전 R1은 79.8%)와 폭넓고 최신의 지식이 필요한 작업입니다.' },
           { q: '어떤 디스틸이 완전한 R1에 가장 가깝습니까?', a: '70B 디스틸은 여섯 중 가장 크고 원시 역량에서 가장 가깝지만 듀얼 GPU가 필요하며 AIME 2024에서는 32B보다 낮습니다(70.0% 대 72.6%). 32B는 여섯 개 중 AIME 2024에서 가장 강한 단일 GPU 선택지이며, DeepSeek 모델 카드에 따르면 다양한 벤치마크에서 OpenAI o1-mini를 능가합니다.' },
           { q: 'R1-0528-Qwen3-8B가 원래 8B 디스틸보다 나은 이유는?', a: '더 강한 Qwen3 8B 베이스와 업데이트된 R1-0528의 추론을 사용하여 DeepSeek 모델 카드에 따르면 AIME 2024에서 86.0%입니다 — 같은 크기의 베이스 Qwen3 8B보다 약 10점 높습니다.' },
           { q: 'DeepSeek-V3는 R1의 디스틸입니까?', a: '아닙니다. DeepSeek-V3는 별도의 671B MoE 챗 모델이며, 추론 모델도 디스틸도 아닙니다. R1이 추론 모델이고, 디스틸은 V3가 아니라 R1을 모방합니다.' },
@@ -2433,7 +2441,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[deepseek-r1 태그 목록(Ollama 라이브러리)](https://ollama.com/library/deepseek-r1/tags) — 태그 이름과 다운로드 크기.',
           '[DeepSeek API 변경 로그](https://api-docs.deepseek.com/updates) — V4와 V4.1-Flash의 공개일 및 기존 API 이름 종료 공지.',
           '[DeepSeek-V4.1-Flash 모델 카드](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash) — 최신 공개 모델의 구조, 파라미터 수, 라이선스.',
-          '[Unsloth: 1.58비트 동적 DeepSeek-R1](https://unsloth.ai/blog/deepseekr1-dynamic) — 완전 모델의 1.58비트 빌드 크기와 속도.',
+          '[Unsloth DeepSeek-R1-GGUF 모델 카드](https://huggingface.co/unsloth/DeepSeek-R1-GGUF) — 완전 모델의 1.58비트 빌드 크기와 정확도 등급.',
         ],
       },
       relatedArticles: {
@@ -2453,7 +2461,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '2026-06-19 게시. 다음 검토 예정일 2027-06-19(연간 신선도 등급 — 연도에 고정된 모델 사실을 담은 지속형 설명).',
           '완전한 671B R1을 여섯 공식 디스틸 및 DeepSeek-R1-0528-Qwen3-8B와 비교합니다. 추론 내부 비교만 다루며, 모델 간 코딩 비교는 코딩 가이드에 있습니다.',
-          '2026-10-19 업데이트: 여섯 디스틸 참조 표와 DeepSeek의 현재 세대 정보를 추가했습니다.',
+          '2026-10-19 업데이트: 여섯 디스틸 참조 표(베이스 모델, AIME 2024, Ollama 태그)를 추가하고 베이스 모델 목록을 바로잡았으며, deepseek-r1:8b 태그가 R1-0528-Qwen3-8B임과 그 시스템 프롬프트 예외를 명시했습니다.',
+          '2026-10-19 업데이트(세대 점검): DeepSeek-V4가 현재 세대이고 R1/V3가 이전 세대임을, R1 증류 모델이 계속 로컬에서 쓸 수 있는 별도의 오픈 웨이트 공개물임을 명시했으며, 기반 모델의 Llama 3 표기를 Llama 3.1/3.3으로 구체화했습니다.',
           '2026-12-18 업데이트: DeepSeek가 공개한 완전 R1과 디스틸의 점수, DeepSeek-V4.1-Flash 공개, Llama-8B의 Ollama 태그, 네 가지 질문과 출처 목록을 추가했습니다.',
         ],
       },
