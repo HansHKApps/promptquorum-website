@@ -108810,5 +108810,76 @@
       "period": "21 Nov to 18 Dec 2026 (en)"
     },
     "deployedAt": null
+  },
+  {
+    "id": "d8911413-85c3-45b2-ba37-46de98a1561b",
+    "slug": "/balcony-solar/net-metering-rollback-balcony-solar-2027",
+    "date": "2026-12-18T11:44:34.855Z",
+    "fields": [
+      {
+        "field": "en.metaDescription",
+        "old": "Dutch net metering (saldering) ends January 1, 2027. Until 2030, feed-in pay must be at least 50% of the ex-tax power price. Impact on balcony solar.",
+        "new": "Dutch net metering ends January 1, 2027. Until 2030, feed-in pay is at least 50% of the ex-tax price, before possible fees. Impact on balcony solar."
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "ينتهي نظام saldering الهولندي في 1 يناير 2027. حتى 2030 يجب ألا يقل تعويض التصدير عن 50% من سعر الكهرباء دون ضرائب. الأثر على الطاقة الشمسية للشرفة.",
+        "new": "ينتهي saldering الهولندي في 1 يناير 2027. حتى 2030 لا يقل تعويض التصدير عن 50% من السعر دون ضرائب، قبل خصم أي رسوم. الأثر على طاقة الشرفة الشمسية."
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "Niederlande: Saldering endet 2027 – Balkonkraftwerk",
+        "new": "Einspeisevergütung Niederlande 2027: Balkonkraftwerk"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Die niederländische Saldering endet am 1. Januar 2027. Bis 2030 gilt eine Mindestvergütung von 50 % des Preises ohne Steuern. Folgen für Balkonkraftwerke.",
+        "new": "Einspeisevergütung Niederlande ab 2027: Saldering endet, bis 2030 mindestens 50 % des Preises ohne Steuern, Gebühren möglich. Mit Rechenbeispiel."
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "El saldering neerlandés termina el 1 de enero de 2027. Hasta 2030 se paga al menos el 50 % del precio sin impuestos. Qué implica para el solar de balcón.",
+        "new": "Fin del saldering neerlandés el 1 de enero de 2027. Hasta 2030, mínimo del 50 % del precio sin impuestos, antes de posibles cargos. Solar de balcón."
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Le saldering néerlandais prend fin le 1er janvier 2027. Jusqu\\'en 2030, au moins 50 % du prix hors taxes est garanti. Effets sur le solaire de balcon.",
+        "new": "Fin du saldering néerlandais le 1er janvier 2027. Jusqu\\'en 2030, au moins 50 % du prix hors taxes, avant frais éventuels. Effets sur le solaire de balcon."
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "オランダのサルデリングは2027年1月1日に終了。2030年まで、売電の対価は税抜き電気料金の50％以上。バルコニーソーラーへの影響を解説します。",
+        "new": "オランダのサルデリングは2027年1月1日に終了。2030年まで、売電の対価は税抜き電気料金の50％以上（手数料控除前）。バルコニーソーラーへの影響を解説します。"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "네덜란드 살더링이 2027년 1월 1일 종료됩니다. 2030년까지 역송 보상은 세전 전기요금의 50% 이상이어야 합니다. 발코니 태양광에 미치는 영향.",
+        "new": "네덜란드 살더링이 2027년 1월 1일 종료됩니다. 2030년까지 역송 보상은 세전 전기요금의 50% 이상(수수료 차감 전)이어야 합니다. 발코니 태양광에 미치는 영향."
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "O saldering holandês termina em 1º de janeiro de 2027. Até 2030, o pagamento mínimo é 50% do preço sem impostos. Efeitos no solar de varanda.",
+        "new": "Fim do saldering holandês em 1º de janeiro de 2027. Até 2030, mínimo de 50% do preço sem impostos, antes de possíveis taxas. Solar de varanda."
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "荷兰saldering制度将于2027年1月1日终止。到2030年，供电商支付的上网补偿不得低于不含能源税和增值税电价的50%。本文解读对阳台光伏的影响。",
+        "new": "荷兰saldering制度将于2027年1月1日终止。到2030年，供电商支付的上网补偿不得低于不含能源税和增值税电价的50%（扣除上网费用前）。本文解读对阳台光伏的影响。"
+      }
+    ],
+    "reason": "Full refresh: scope correction, payment per kWh section, DE feed-in title",
+    "queries": [
+      "einspeisevergütung niederlande",
+      "balkonkraftwerk niederlande",
+      "net metering netherlands"
+    ],
+    "baseline": {
+      "position": 8.8,
+      "impressions": 359,
+      "clicks": 3,
+      "ctr": 0.008356545961002786,
+      "period": "28 days to 2026-12-18 (de)"
+    },
+    "deployedAt": null
   }
 ]
