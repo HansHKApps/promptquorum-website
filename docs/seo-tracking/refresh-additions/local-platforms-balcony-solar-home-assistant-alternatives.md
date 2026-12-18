@@ -447,420 +447,539 @@
 - [欧盟将矛头指向光伏逆变器（pv magazine，英文）](https://www.pv-magazine.com/2026/12/10/eu-targets-solar-inverters-in-push-to-cut-high-risk-dependencies/)：DiversifyEU提案，2026年12月9日
 - [Home Assistant官网](https://www.home-assistant.io/)：集成数量，2026年12月18日
 
-## Removed or replaced lines, justified (2026-12-18)
+## Removed or replaced lines, justified
 
-- "Home Assistant lists 1,500+ integrations on home-assistant.io (checked 3 Nov 2026) and has a large community, ": Outdated figure and check date: home-assistant.io now states 1600+
-- "Home Assistant: 1,500+ integrations listed on its own site, large community, active control + automation — a c": Outdated figure and check date: home-assistant.io now states 1600+
-- "Home Assistant lists 1,500+ integrations on home-assistant.io (checked 3 Nov 2026) and has a large community —": Outdated figure and check date: home-assistant.io now states 1600+
-- "**Home Assistant** — Open source (Apache 2.0), local-first, Python-based. Latest release 2026.10.4 (24 Oct 202": Outdated release version/date updated to the 18 Dec 2026 primary source
-- "**openHAB** — Open source (EPL 2.0), local-first, Java-based. Latest stable release 5.2.3 (10 Oct 2026). The o": Outdated release version/date updated to the 18 Dec 2026 primary source
-- "**ioBroker** — Open source (MIT), local-first, Node.js-based. js-controller 7.2.5 (5 Oct 2026). It has a large": Wrong/outdated facts: new adapter and js-controller releases; OpenDTU adapter no longer stale, SMA now stale
-- "**Node-RED** — Open source (Apache 2.0), local-first, Node.js-based visual flow editor. Latest release 5.0.9 (": Outdated release version/date updated to the 18 Dec 2026 primary source
-- "**EVCC** — Open source (MIT), local-first, documentation in German and English. Latest release 0.318.2 (1 Nov ": Outdated release version/date updated to the 18 Dec 2026 primary source
-- "**Solar Assistant** — Commercial (proprietary licence): €59 one-time with lifetime updates and a 30-day free t": Outdated: new stable/beta releases, Docker install and paid Pro add-on added
-- "**Victron Venus OS / Cerbo GX** — Partly open source: Victron publishes some parts on GitHub and keeps others ": Outdated release; old warranty source URL no longer shows the statement, replaced by the venus wiki wording
-- "**Grafana + Telegraf + InfluxDB** — Open-source monitoring and analytics stack: Grafana 13.3.0 (27 Oct 2026, A": Outdated release version/date updated to the 18 Dec 2026 primary source
-- "**ESPHome (standalone)** — Open source (MIT for the Python code, GPLv3 for the C++ runtime), firmware for ESP3": Outdated release version/date updated to the 18 Dec 2026 primary source
-- "€59 one-time (30-day trial)
-": Outdated cost cell: optional Pro add-on added
-- "All "Runs locally" entries are Yes — that is the shared premise of every platform in this list. No external se": Risk fix: absolute "no external server" claim was wrong (activation, install, updates, optional remote access)
-- "**The platforms in this guide are software with no direct exposure to trade tariffs.** The hardware they conne": Updated: DiversifyEU proposal of 9 Dec 2026 added, check date moved to 18 Dec 2026
-- "No. openHAB, ioBroker, EVCC, Node-RED, Victron Venus OS, and Solar Assistant all connect to the same local pro": Outdated figure and check date: home-assistant.io now states 1600+
-- "The adapter registry lists Fronius 2.2.0 (7 Mar 2026), SMA Energy Meter 1.4.0 (11 Sep 2026), Modbus 9.2.2 (23 ": Outdated adapter versions/dates
-- "The free alternatives are general platforms: Home Assistant, openHAB and ioBroker can all build surplus-chargi": Wrong fact: "free alternatives are general platforms" omitted openWB
-- "All three are free, open source and run locally: Home Assistant (Apache 2.0, Python), ioBroker (MIT, Node.js) ": Outdated figure and check date: home-assistant.io now states 1600+
-- "https://support.nabucasa.com/hc/en-us/articles/25598677797021-Now-that-Home-Assistant-Yellow-is-no-longer-manu": Source link replaced: support page refuses automated access; Home Assistant blog post on the Yellow end of production is the project's own statement
-- "Nabu Casa: Home Assistant Yellow end of life
-": Source link replaced: support page refuses automated access; Home Assistant blog post on the Yellow end of production is the project's own statement
-- "Release 2026.10.4 (24 Oct 2026), Apache 2.0 licence
-": Outdated source description (release version/date)
-- "Stable release 5.2.3 (10 Oct 2026), EPL 2.0 licence
-": Outdated source description (release version/date)
-- "Release 7.2.5 (5 Oct 2026), MIT licence
-": Outdated source description (release version/date)
-- "Release v26.9.28 (28 Sep 2026), GPL-2.0 licence
-": Outdated source description (release version/date)
-- "Release 5.0.9 (21 Oct 2026), Apache 2.0 licence
-": Outdated source description (release version/date)
-- "Release 0.318.2 (1 Nov 2026), MIT licence
-": Outdated source description (release version/date)
-- "Stable release 25 Aug 2026, beta 27 Oct 2026
-": Outdated source description (release version/date)
-- "Release v3.85 (22 Oct 2026)
-": Outdated source description (release version/date)
-- "Release 13.3.0 (27 Oct 2026), AGPL-3.0 licence
-": Outdated source description (release version/date)
-- "Release 1.40.3 (2 Nov 2026), MIT licence
-": Outdated source description (release version/date)
-- "Release 3.12.2 (2 Nov 2026)
-": Outdated source description (release version/date)
-- "MIT for Python code, GPLv3 for the C++ runtime; release 2026.10.1 (27 Oct 2026)
-": Outdated source description (release version/date)
-- "Home Assistant listet auf home-assistant.io mehr als 1.500 Integrationen (geprüft am 3. November 2026) und hat": Outdated figure and check date: home-assistant.io now states 1600+
-- "Home Assistant: über 1.500 Integrationen auf der eigenen Website gelistet, große Community, aktive Steuerung u": Outdated figure and check date: home-assistant.io now states 1600+
-- "Home Assistant listet auf home-assistant.io mehr als 1.500 Integrationen (geprüft am 3. November 2026) und hat": Outdated figure and check date: home-assistant.io now states 1600+
-- "**Home Assistant** — Open Source (Apache 2.0), lokal ausgelegt, Python-basiert. Aktuelle Version 2026.10.4 (24": Outdated release version/date updated to the 18 Dec 2026 primary source
-- "**openHAB** — Open Source (EPL 2.0), lokal ausgelegt, Java-basiert. Aktuelle stabile Version 5.2.3 (10.10.2026": Outdated release version/date updated to the 18 Dec 2026 primary source
-- "**ioBroker** — Open Source (MIT), lokal ausgelegt, Node.js-basiert. js-controller 7.2.5 (5.10.2026). Es hat ei": Wrong/outdated facts: new adapter and js-controller releases; OpenDTU adapter no longer stale, SMA now stale
-- "**Node-RED** — Open Source (Apache 2.0), lokal ausgelegt, Node.js-basierter visueller Flow-Editor. Aktuelle Ve": Outdated release version/date updated to the 18 Dec 2026 primary source
-- "**EVCC** — Open Source (MIT), lokal ausgelegt, Dokumentation auf Deutsch und Englisch. Aktuelle Version 0.318.": Outdated release version/date updated to the 18 Dec 2026 primary source
-- "**Solar Assistant** — Kommerziell (proprietäre Lizenz): einmalig 59 € mit lebenslangen Updates und 30 Tagen ko": Outdated: new stable/beta releases, Docker install and paid Pro add-on added
-- "**Victron Venus OS / Cerbo GX** — Teilweise Open Source: Victron veröffentlicht einige Teile auf GitHub und hä": Outdated release; old warranty source URL no longer shows the statement, replaced by the venus wiki wording
-- "**Grafana + Telegraf + InfluxDB** — Open-Source-Stack für Monitoring und Analyse: Grafana 13.3.0 (27.10.2026, ": Outdated release version/date updated to the 18 Dec 2026 primary source
-- "**ESPHome (eigenständig)** — Open Source (MIT für den Python-Code, GPLv3 für die C++-Laufzeit), Firmware für E": Outdated release version/date updated to the 18 Dec 2026 primary source
-- "59 € einmalig (30 Tage testen)
-": Outdated cost cell: optional Pro add-on added
-- "Alle „Lokal"-Einträge sind Ja — das ist die gemeinsame Grundlage aller Plattformen in dieser Liste. Kein exter": Risk fix: absolute "no external server" claim was wrong (activation, install, updates, optional remote access)
-- "**Die Plattformen in diesem Leitfaden sind Software ohne direkte Zollexposition.** Die Hardware, mit der sie s": Updated: DiversifyEU proposal of 9 Dec 2026 added, check date moved to 18 Dec 2026
-- "Nein. openHAB, ioBroker, EVCC, Node-RED, Victron Venus OS und Solar Assistant verbinden sich alle über dieselb": Outdated figure and check date: home-assistant.io now states 1600+
-- "Die Adapter-Registry listet Fronius 2.2.0 (7.3.2026), SMA Energy Meter 1.4.0 (11.9.2026), Modbus 9.2.2 (23.10.": Outdated adapter versions/dates
-- "Die kostenlosen Alternativen sind allgemeine Plattformen: Home Assistant, openHAB und ioBroker können Überschu": Wrong fact: "free alternatives are general platforms" omitted openWB
-- "Alle drei sind kostenlos, Open Source und laufen lokal: Home Assistant (Apache 2.0, Python), ioBroker (MIT, No": Outdated figure and check date: home-assistant.io now states 1600+
-- "https://support.nabucasa.com/hc/en-us/articles/25598677797021-Now-that-Home-Assistant-Yellow-is-no-longer-manu": Source link replaced: support page refuses automated access; Home Assistant blog post on the Yellow end of production is the project's own statement
-- "Nabu Casa: Home Assistant Yellow end of life
-": Source link replaced: support page refuses automated access; Home Assistant blog post on the Yellow end of production is the project's own statement
-- "Version 2026.10.4 (24.10.2026), Apache-2.0-Lizenz
-": Outdated source description (release version/date)
-- "Stabile Version 5.2.3 (10.10.2026), EPL-2.0-Lizenz
-": Outdated source description (release version/date)
-- "Version 7.2.5 (5.10.2026), MIT-Lizenz
-": Outdated source description (release version/date)
-- "Version v26.9.28 (28.9.2026), GPL-2.0-Lizenz
-": Outdated source description (release version/date)
-- "Version 5.0.9 (21.10.2026), Apache-2.0-Lizenz
-": Outdated source description (release version/date)
-- "Version 0.318.2 (1.11.2026), MIT-Lizenz
-": Outdated source description (release version/date)
-- "Stabile Version vom 25.8.2026, Beta 27.10.2026
-": Outdated source description (release version/date)
-- "Version v3.85 (22.10.2026)
-": Outdated source description (release version/date)
-- "Version 13.3.0 (27.10.2026), AGPL-3.0-Lizenz
-": Outdated source description (release version/date)
-- "Version 1.40.3 (2.11.2026), MIT-Lizenz
-": Outdated source description (release version/date)
-- "Version 3.12.2 (2.11.2026)
-": Outdated source description (release version/date)
-- "MIT für Python-Code, GPLv3 für die C++-Laufzeit; Version 2026.10.1 (27.10.2026)
-": Outdated source description (release version/date)
-- "تعرض Home Assistant على موقعها home-assistant.io أكثر من 1500 تكامل (تم التحقق في 3 نوفمبر 2026) ولها مجتمع كب": Outdated figure and check date: home-assistant.io now states 1600+
-- "Home Assistant: أكثر من 1500 تكامل مدرجة على موقعها، مجتمع كبير، تحكم نشط وأتمتة — خيار افتراضي شائع
-": Outdated figure and check date: home-assistant.io now states 1600+
-- "تعرض Home Assistant على موقعها home-assistant.io أكثر من 1500 تكامل (تم التحقق في 3 نوفمبر 2026) ولها مجتمع كب": Outdated figure and check date: home-assistant.io now states 1600+
-- "**Home Assistant** — مفتوحة المصدر (Apache 2.0)، محلية أولاً، مبنية على Python. أحدث إصدار 2026.10.4 (24 أكتوب": Outdated release version/date updated to the 18 Dec 2026 primary source
-- "**openHAB** — مفتوحة المصدر (EPL 2.0)، محلية أولاً، مبنية على Java. أحدث إصدار مستقر 5.2.3 (10 أكتوبر 2026). ي": Outdated release version/date updated to the 18 Dec 2026 primary source
-- "**ioBroker** — مفتوحة المصدر (MIT)، محلية أولاً، مبنية على Node.js. js-controller 7.2.5 (5 أكتوبر 2026). لها م": Wrong/outdated facts: new adapter and js-controller releases; OpenDTU adapter no longer stale, SMA now stale
-- "**Node-RED** — مفتوحة المصدر (Apache 2.0)، محلية أولاً، محرر تدفقات مرئي مبني على Node.js. أحدث إصدار 5.0.9 (2": Outdated release version/date updated to the 18 Dec 2026 primary source
-- "**EVCC** — مفتوحة المصدر (MIT)، محلية أولاً، وثائقها بالألمانية والإنجليزية. أحدث إصدار 0.318.2 (1 نوفمبر 2026": Outdated release version/date updated to the 18 Dec 2026 primary source
-- "**Solar Assistant** — تجاري (ترخيص مملوك): دفعة واحدة 59 يورو مع تحديثات مدى الحياة وتجربة مجانية 30 يوماً للع": Outdated: new stable/beta releases, Docker install and paid Pro add-on added
-- "**Victron Venus OS / Cerbo GX** — مفتوح جزئياً: تنشر Victron بعض الأجزاء على GitHub وتبقي أخرى مغلقة. أحدث إصد": Outdated release; old warranty source URL no longer shows the statement, replaced by the venus wiki wording
-- "**Grafana + Telegraf + InfluxDB** — حزمة مفتوحة المصدر للمراقبة والتحليل: Grafana 13.3.0 (27 أكتوبر 2026، AGPL": Outdated release version/date updated to the 18 Dec 2026 primary source
-- "**ESPHome (مستقل)** — مفتوح المصدر (MIT لشيفرة Python وGPLv3 لوقت التشغيل بـ C++)، برنامج ثابت لمتحكمات ESP32 ": Outdated release version/date updated to the 18 Dec 2026 primary source
-- "59 يورو مرة (تجربة 30 يوماً)
-": Outdated cost cell: optional Pro add-on added
-- "جميع إدخالات "يعمل محلياً" هي نعم — هذا هو الأساس المشترك لكل منصة في هذه القائمة. لا يتطلب أيٌّ منها خادماً خ": Risk fix: absolute "no external server" claim was wrong (activation, install, updates, optional remote access)
-- "**المنصات في هذا الدليل برمجيات لا تتأثر مباشرة بالرسوم الجمركية.** أما العتاد الذي تتصل به فمسألة أخرى. ويقيّ": Updated: DiversifyEU proposal of 9 Dec 2026 added, check date moved to 18 Dec 2026
-- "لا. openHAB وioBroker وEVCC وNode-RED وVictron Venus OS وSolar Assistant تتصل جميعها بنفس البروتوكولات المحلية": Outdated figure and check date: home-assistant.io now states 1600+
-- "يسرد سجل المحوّلات Fronius 2.2.0 (7 مارس 2026) وSMA Energy Meter 1.4.0 (11 سبتمبر 2026) وModbus 9.2.2 (23 أكتو": Outdated adapter versions/dates
-- "البدائل المجانية منصات عامة: يمكن لـ Home Assistant وopenHAB وioBroker بناء منطق الشحن بالفائض عبر الأتمتة أو ": Wrong fact: "free alternatives are general platforms" omitted openWB
-- "الثلاثة مجانية ومفتوحة المصدر وتعمل محلياً: Home Assistant (Apache 2.0، Python) وioBroker (MIT، Node.js) وopen": Outdated figure and check date: home-assistant.io now states 1600+
-- "https://support.nabucasa.com/hc/en-us/articles/25598677797021-Now-that-Home-Assistant-Yellow-is-no-longer-manu": Source link replaced: support page refuses automated access; Home Assistant blog post on the Yellow end of production is the project's own statement
-- "Nabu Casa: Home Assistant Yellow end of life
-": Source link replaced: support page refuses automated access; Home Assistant blog post on the Yellow end of production is the project's own statement
-- "الإصدار 2026.10.4 (24 أكتوبر 2026)، ترخيص Apache 2.0
-": Outdated source description (release version/date)
-- "الإصدار المستقر 5.2.3 (10 أكتوبر 2026)، ترخيص EPL 2.0
-": Outdated source description (release version/date)
-- "الإصدار 7.2.5 (5 أكتوبر 2026)، ترخيص MIT
-": Outdated source description (release version/date)
-- "الإصدار v26.9.28 (28 سبتمبر 2026)، ترخيص GPL-2.0
-": Outdated source description (release version/date)
-- "الإصدار 5.0.9 (21 أكتوبر 2026)، ترخيص Apache 2.0
-": Outdated source description (release version/date)
-- "الإصدار 0.318.2 (1 نوفمبر 2026)، ترخيص MIT
-": Outdated source description (release version/date)
-- "إصدار مستقر بتاريخ 25 أغسطس 2026، تجريبي في 27 أكتوبر 2026
-": Outdated source description (release version/date)
-- "الإصدار v3.85 (22 أكتوبر 2026)
-": Outdated source description (release version/date)
-- "الإصدار 13.3.0 (27 أكتوبر 2026)، ترخيص AGPL-3.0
-": Outdated source description (release version/date)
-- "الإصدار 1.40.3 (2 نوفمبر 2026)، ترخيص MIT
-": Outdated source description (release version/date)
-- "الإصدار 3.12.2 (2 نوفمبر 2026)
-": Outdated source description (release version/date)
-- "MIT لشيفرة Python وGPLv3 لوقت التشغيل بـ C++؛ الإصدار 2026.10.1 (27 أكتوبر 2026)
-": Outdated source description (release version/date)
-- "Home Assistant lista más de 1.500 integraciones en home-assistant.io (consultado el 3 de noviembre de 2026) y ": Outdated figure and check date: home-assistant.io now states 1600+
-- "Home Assistant: más de 1.500 integraciones listadas en su propio sitio, comunidad grande, control activo + aut": Outdated figure and check date: home-assistant.io now states 1600+
-- "Home Assistant lista más de 1.500 integraciones en home-assistant.io (consultado el 3 de noviembre de 2026) y ": Outdated figure and check date: home-assistant.io now states 1600+
-- "**Home Assistant** — Código abierto (Apache 2.0), pensado para uso local, basado en Python. Última versión 202": Outdated release version/date updated to the 18 Dec 2026 primary source
-- "**openHAB** — Código abierto (EPL 2.0), pensado para uso local, basado en Java. Última versión estable 5.2.3 (": Outdated release version/date updated to the 18 Dec 2026 primary source
-- "**ioBroker** — Código abierto (MIT), pensado para uso local, basado en Node.js. js-controller 7.2.5 (5 oct 202": Wrong/outdated facts: new adapter and js-controller releases; OpenDTU adapter no longer stale, SMA now stale
-- "**Node-RED** — Código abierto (Apache 2.0), pensado para uso local, editor visual de flujos basado en Node.js.": Outdated release version/date updated to the 18 Dec 2026 primary source
-- "**EVCC** — Código abierto (MIT), pensado para uso local, documentación en alemán e inglés. Última versión 0.31": Outdated release version/date updated to the 18 Dec 2026 primary source
-- "**Solar Assistant** — Comercial (licencia propietaria): 59 € de pago único con actualizaciones de por vida y 3": Outdated: new stable/beta releases, Docker install and paid Pro add-on added
-- "**Victron Venus OS / Cerbo GX** — En parte de código abierto: Victron publica algunas partes en GitHub y manti": Outdated release; old warranty source URL no longer shows the statement, replaced by the venus wiki wording
-- "**Grafana + Telegraf + InfluxDB** — Pila de código abierto para monitoreo y análisis: Grafana 13.3.0 (27 oct 2": Outdated release version/date updated to the 18 Dec 2026 primary source
-- "**ESPHome (independiente)** — Código abierto (MIT para el código Python, GPLv3 para el runtime C++), firmware ": Outdated release version/date updated to the 18 Dec 2026 primary source
-- "59 € único (prueba 30 días)
-": Outdated cost cell: optional Pro add-on added
-- "Todos los registros "Funciona localmente" son Sí — esa es la premisa compartida de todas las plataformas de es": Risk fix: absolute "no external server" claim was wrong (activation, install, updates, optional remote access)
-- "**Las plataformas de esta guía son software sin exposición directa a aranceles.** El hardware al que se conect": Updated: DiversifyEU proposal of 9 Dec 2026 added, check date moved to 18 Dec 2026
-- "No. openHAB, ioBroker, EVCC, Node-RED, Victron Venus OS y Solar Assistant se conectan todos mediante los mismo": Outdated figure and check date: home-assistant.io now states 1600+
-- "El registro de adaptadores lista Fronius 2.2.0 (7 mar 2026), SMA Energy Meter 1.4.0 (11 sep 2026), Modbus 9.2.": Outdated adapter versions/dates
-- "Las alternativas gratuitas son plataformas generales: Home Assistant, openHAB e ioBroker pueden construir lógi": Wrong fact: "free alternatives are general platforms" omitted openWB
-- "Los tres son gratuitos, de código abierto y funcionan en local: Home Assistant (Apache 2.0, Python), ioBroker ": Outdated figure and check date: home-assistant.io now states 1600+
-- "https://support.nabucasa.com/hc/en-us/articles/25598677797021-Now-that-Home-Assistant-Yellow-is-no-longer-manu": Source link replaced: support page refuses automated access; Home Assistant blog post on the Yellow end of production is the project's own statement
-- "Nabu Casa: Home Assistant Yellow end of life
-": Source link replaced: support page refuses automated access; Home Assistant blog post on the Yellow end of production is the project's own statement
-- "Versión 2026.10.4 (24 oct 2026), licencia Apache 2.0
-": Outdated source description (release version/date)
-- "Versión estable 5.2.3 (10 oct 2026), licencia EPL 2.0
-": Outdated source description (release version/date)
-- "Versión 7.2.5 (5 oct 2026), licencia MIT
-": Outdated source description (release version/date)
-- "Versión v26.9.28 (28 sep 2026), licencia GPL-2.0
-": Outdated source description (release version/date)
-- "Versión 5.0.9 (21 oct 2026), licencia Apache 2.0
-": Outdated source description (release version/date)
-- "Versión 0.318.2 (1 nov 2026), licencia MIT
-": Outdated source description (release version/date)
-- "Versión estable del 25 ago 2026, beta del 27 oct 2026
-": Outdated source description (release version/date)
-- "Versión v3.85 (22 oct 2026)
-": Outdated source description (release version/date)
-- "Versión 13.3.0 (27 oct 2026), licencia AGPL-3.0
-": Outdated source description (release version/date)
-- "Versión 1.40.3 (2 nov 2026), licencia MIT
-": Outdated source description (release version/date)
-- "Versión 3.12.2 (2 nov 2026)
-": Outdated source description (release version/date)
-- "MIT para el código Python, GPLv3 para el runtime C++; versión 2026.10.1 (27 oct 2026)
-": Outdated source description (release version/date)
-- "Home Assistant liste plus de 1 500 intégrations sur home-assistant.io (consulté le 3 novembre 2026) et dispose": Outdated figure and check date: home-assistant.io now states 1600+
-- "Home Assistant : plus de 1 500 intégrations listées sur son propre site, grande communauté, contrôle actif et ": Outdated figure and check date: home-assistant.io now states 1600+
-- "Home Assistant liste plus de 1 500 intégrations sur home-assistant.io (consulté le 3 novembre 2026) et dispose": Outdated figure and check date: home-assistant.io now states 1600+
-- "**Home Assistant** — Open source (Apache 2.0), conçu pour le local, basé sur Python. Dernière version 2026.10.": Outdated release version/date updated to the 18 Dec 2026 primary source
-- "**openHAB** — Open source (EPL 2.0), conçu pour le local, basé sur Java. Dernière version stable 5.2.3 (10 oct": Outdated release version/date updated to the 18 Dec 2026 primary source
-- "**ioBroker** — Open source (MIT), conçu pour le local, basé sur Node.js. js-controller 7.2.5 (5 oct. 2026). Il": Wrong/outdated facts: new adapter and js-controller releases; OpenDTU adapter no longer stale, SMA now stale
-- "**Node-RED** — Open source (Apache 2.0), conçu pour le local, éditeur de flux visuel basé sur Node.js. Dernièr": Outdated release version/date updated to the 18 Dec 2026 primary source
-- "**EVCC** — Open source (MIT), conçu pour le local, documentation en allemand et en anglais. Dernière version 0": Outdated release version/date updated to the 18 Dec 2026 primary source
-- "**Solar Assistant** — Commercial (licence propriétaire) : 59 € en une fois avec mises à jour à vie et 30 jours": Outdated: new stable/beta releases, Docker install and paid Pro add-on added
-- "**Victron Venus OS / Cerbo GX** — En partie open source : Victron publie certaines parties sur GitHub et garde": Outdated release; old warranty source URL no longer shows the statement, replaced by the venus wiki wording
-- "**Grafana + Telegraf + InfluxDB** — Pile open source de suivi et d\'analyse : Grafana 13.3.0 (27 oct. 2026, AG": Outdated release version/date updated to the 18 Dec 2026 primary source
-- "**ESPHome (autonome)** — Open source (MIT pour le code Python, GPLv3 pour le runtime C++), firmware pour micro": Outdated release version/date updated to the 18 Dec 2026 primary source
-- "59 € une fois (essai 30 j)
-": Outdated cost cell: optional Pro add-on added
-- "Toutes les entrées "Fonctionne localement" sont Oui — c\'est la prémisse partagée par toutes les plateformes d": Risk fix: absolute "no external server" claim was wrong (activation, install, updates, optional remote access)
-- "**Les plateformes de ce guide sont des logiciels sans exposition directe aux droits de douane.** Le matériel a": Updated: DiversifyEU proposal of 9 Dec 2026 added, check date moved to 18 Dec 2026
-- "Non. openHAB, ioBroker, EVCC, Node-RED, Victron Venus OS et Solar Assistant se connectent tous via les mêmes p": Outdated figure and check date: home-assistant.io now states 1600+
-- "Le registre d\'adaptateurs liste Fronius 2.2.0 (7 mars 2026), SMA Energy Meter 1.4.0 (11 sept. 2026), Modbus 9": Outdated adapter versions/dates
-- "Les alternatives gratuites sont des plateformes générales : Home Assistant, openHAB et ioBroker peuvent constr": Wrong fact: "free alternatives are general platforms" omitted openWB
-- "Les trois sont gratuits, open source et fonctionnent en local : Home Assistant (Apache 2.0, Python), ioBroker ": Outdated figure and check date: home-assistant.io now states 1600+
-- "https://support.nabucasa.com/hc/en-us/articles/25598677797021-Now-that-Home-Assistant-Yellow-is-no-longer-manu": Source link replaced: support page refuses automated access; Home Assistant blog post on the Yellow end of production is the project's own statement
-- "Nabu Casa: Home Assistant Yellow end of life
-": Source link replaced: support page refuses automated access; Home Assistant blog post on the Yellow end of production is the project's own statement
-- "Version 2026.10.4 (24 oct. 2026), licence Apache 2.0
-": Outdated source description (release version/date)
-- "Version stable 5.2.3 (10 oct. 2026), licence EPL 2.0
-": Outdated source description (release version/date)
-- "Version 7.2.5 (5 oct. 2026), licence MIT
-": Outdated source description (release version/date)
-- "Version v26.9.28 (28 sept. 2026), licence GPL-2.0
-": Outdated source description (release version/date)
-- "Version 5.0.9 (21 oct. 2026), licence Apache 2.0
-": Outdated source description (release version/date)
-- "Version 0.318.2 (1 nov. 2026), licence MIT
-": Outdated source description (release version/date)
-- "Version stable du 25 août 2026, bêta du 27 oct. 2026
-": Outdated source description (release version/date)
-- "Version v3.85 (22 oct. 2026)
-": Outdated source description (release version/date)
-- "Version 13.3.0 (27 oct. 2026), licence AGPL-3.0
-": Outdated source description (release version/date)
-- "Version 1.40.3 (2 nov. 2026), licence MIT
-": Outdated source description (release version/date)
-- "Version 3.12.2 (2 nov. 2026)
-": Outdated source description (release version/date)
-- "MIT pour le code Python, GPLv3 pour le runtime C++ ; version 2026.10.1 (27 oct. 2026)
-": Outdated source description (release version/date)
-- "Home Assistantは公式サイトhome-assistant.ioで1,500以上のインテグレーションを掲載し（2026年11月3日確認）、コミュニティも大きいため、汎用的な自動化の定番になっています。余剰電力で": Outdated figure and check date: home-assistant.io now states 1600+
-- "Home Assistant：公式サイトに1,500以上のインテグレーション掲載、大きなコミュニティ、能動的制御と自動化 — 定番の選択肢
-": Outdated figure and check date: home-assistant.io now states 1600+
-- "Home Assistantはhome-assistant.ioで1,500以上のインテグレーションを掲載し（2026年11月3日確認）、コミュニティも大きい — 汎用自動化と太陽光モニタリングを求める人の定番の選択肢で": Outdated figure and check date: home-assistant.io now states 1600+
-- "**Home Assistant** — オープンソース（Apache 2.0）、ローカル重視、Pythonベース。最新リリースは2026.10.4（2026年10月24日）。Home Assistant Green、R": Outdated release version/date updated to the 18 Dec 2026 primary source
-- "**openHAB** — オープンソース（EPL 2.0）、ローカル重視、Javaベース。最新の安定版は5.2.3（2026年10月10日）。公式Modbusバインディングは、Modbus TCPとシリアル（RTU）で": Outdated release version/date updated to the 18 Dec 2026 primary source
-- "**ioBroker** — オープンソース（MIT）、ローカル重視、Node.jsベース。js-controller 7.2.5（2026年10月5日）。ドイツ語圏の大きなコミュニティがあります。アダプター：Modbu": Wrong/outdated facts: new adapter and js-controller releases; OpenDTU adapter no longer stale, SMA now stale
-- "**Node-RED** — オープンソース（Apache 2.0）、ローカル重視、Node.jsベースのビジュアルフローエディター。最新リリースは5.0.9（2026年10月21日）。MQTTとHTTPのノードは標準搭": Outdated release version/date updated to the 18 Dec 2026 primary source
-- "**EVCC** — オープンソース（MIT）、ローカル重視、ドキュメントはドイツ語と英語。最新リリースは0.318.2（2026年11月1日）。EV、ヒートポンプ、家庭用蓄電池をPV余剰で充電するための仕組みで、Fro": Outdated release version/date updated to the 18 Dec 2026 primary source
-- "**Solar Assistant** — 商用（独自ライセンス）：30kW未満のインバーターは買い切り€59、永久アップデート付き、30日間無料トライアルあり。30kW以上は€120追加です（[solar-assist": Outdated: new stable/beta releases, Docker install and paid Pro add-on added
-- "**Victron Venus OS / Cerbo GX** — 一部がオープンソース：Victronは一部をGitHubで公開し、それ以外は非公開です。Raspberry Pi 4向けの最新リリースはv3.85（20": Outdated release; old warranty source URL no longer shows the statement, replaced by the venus wiki wording
-- "**Grafana + Telegraf + InfluxDB** — オープンソースのモニタリング・分析スタック：Grafana 13.3.0（2026年10月27日、AGPL-3.0）、Telegraf 1.40.3": Outdated release version/date updated to the 18 Dec 2026 primary source
-- "**ESPHome（単体）** — オープンソース（PythonコードはMIT、C++ランタイムはGPLv3）、ESP32・ESP8266マイコン向けファームウェア。最新リリースは2026.10.1（2026年10月27": Outdated release version/date updated to the 18 Dec 2026 primary source
-- "「ローカル動作」の欄はすべて「はい」です — これはリスト内すべてのプラットフォームの共通前提です。いずれも外部サーバーは不要です。違いはデータが届いた後で各プラットフォームが何をするかにあります。
-": Risk fix: absolute "no external server" claim was wrong (activation, install, updates, optional remote access)
-- "**本ガイドのプラットフォームはソフトウェアであり、関税の直接の影響を受けません。** 接続先のハードウェアについては別の話です。EUは2026年5月1日から、高リスクと分類された供給元のインバーターを使うプロジェクトへ": Updated: DiversifyEU proposal of 9 Dec 2026 added, check date moved to 18 Dec 2026
-- "いいえ。openHAB、ioBroker、EVCC、Node-RED、Victron Venus OS、Solar Assistant はいずれも、ほとんどのバルコニー太陽光ハードウェアが公開している同じローカルプロトコ": Outdated figure and check date: home-assistant.io now states 1600+
-- "アダプターレジストリには、Fronius 2.2.0（2026年3月7日）、SMA Energy Meter 1.4.0（2026年9月11日）、Modbus 9.2.2（2026年10月23日）、Hoymilesインバ": Outdated adapter versions/dates
-- "無料の代替は汎用プラットフォームです。Home Assistant、openHAB、ioBrokerは、オートメーション、ルール、スクリプトで余剰充電のロジックを組めますが、そのロジックは自分で書いて保守する必要がありま": Wrong fact: "free alternatives are general platforms" omitted openWB
-- "3つとも無料のオープンソースで、ローカルで動作します。Home Assistant（Apache 2.0、Python）、ioBroker（MIT、Node.js）、openHAB（EPL 2.0、Java）です。Hom": Outdated figure and check date: home-assistant.io now states 1600+
-- "https://support.nabucasa.com/hc/en-us/articles/25598677797021-Now-that-Home-Assistant-Yellow-is-no-longer-manu": Source link replaced: support page refuses automated access; Home Assistant blog post on the Yellow end of production is the project's own statement
-- "Nabu Casa: Home Assistant Yellow end of life
-": Source link replaced: support page refuses automated access; Home Assistant blog post on the Yellow end of production is the project's own statement
-- "リリース2026.10.4（2026年10月24日）、Apache 2.0ライセンス
-": Outdated source description (release version/date)
-- "安定版5.2.3（2026年10月10日）、EPL 2.0ライセンス
-": Outdated source description (release version/date)
-- "リリース7.2.5（2026年10月5日）、MITライセンス
-": Outdated source description (release version/date)
-- "リリースv26.9.28（2026年9月28日）、GPL-2.0ライセンス
-": Outdated source description (release version/date)
-- "リリース5.0.9（2026年10月21日）、Apache 2.0ライセンス
-": Outdated source description (release version/date)
-- "リリース0.318.2（2026年11月1日）、MITライセンス
-": Outdated source description (release version/date)
-- "安定版2026年8月25日、ベータ版2026年10月27日
-": Outdated source description (release version/date)
-- "リリース13.3.0（2026年10月27日）、AGPL-3.0ライセンス
-": Outdated source description (release version/date)
-- "リリース1.40.3（2026年11月2日）、MITライセンス
-": Outdated source description (release version/date)
-- "PythonコードはMIT、C++ランタイムはGPLv3。リリース2026.10.1（2026年10月27日）
-": Outdated source description (release version/date)
-- "Home Assistant는 home-assistant.io에 1,500개 이상의 통합을 게시하고 있고(2026년 11월 3일 확인) 커뮤니티도 커서 범용 자동화의 일반적인 기본 선택지입니다. 태양": Outdated figure and check date: home-assistant.io now states 1600+
-- "Home Assistant: 공식 사이트에 1,500개 이상의 통합 게시, 큰 커뮤니티, 능동적 제어 및 자동화 — 일반적인 기본 선택지
-": Outdated figure and check date: home-assistant.io now states 1600+
-- "Home Assistant는 home-assistant.io에 1,500개 이상의 통합을 게시하고 있으며(2026년 11월 3일 확인) 커뮤니티도 큽니다 — 범용 자동화와 태양광 모니터링을 원하는 ": Outdated figure and check date: home-assistant.io now states 1600+
-- "**Home Assistant** — 오픈소스(Apache 2.0), 로컬 우선, Python 기반. 최신 릴리스 2026.10.4(2026년 10월 24일). Home Assistant Green": Outdated release version/date updated to the 18 Dec 2026 primary source
-- "**openHAB** — 오픈소스(EPL 2.0), 로컬 우선, Java 기반. 최신 안정 릴리스 5.2.3(2026년 10월 10일). 공식 Modbus 바인딩은 Modbus TCP와 시리얼(RT": Outdated release version/date updated to the 18 Dec 2026 primary source
-- "**ioBroker** — 오픈소스(MIT), 로컬 우선, Node.js 기반. js-controller 7.2.5(2026년 10월 5일). 독일어권 커뮤니티가 큽니다. 어댑터: Modbus 9.": Wrong/outdated facts: new adapter and js-controller releases; OpenDTU adapter no longer stale, SMA now stale
-- "**Node-RED** — 오픈소스(Apache 2.0), 로컬 우선, Node.js 기반 시각적 플로우 편집기. 최신 릴리스 5.0.9(2026년 10월 21일). MQTT와 HTTP 노드는 내장": Outdated release version/date updated to the 18 Dec 2026 primary source
-- "**EVCC** — 오픈소스(MIT), 로컬 우선, 문서는 독일어와 영어 제공. 최신 릴리스 0.318.2(2026년 11월 1일). 전기차, 히트펌프, 가정용 배터리를 태양광 잉여 전력으로 충전하": Outdated release version/date updated to the 18 Dec 2026 primary source
-- "**Solar Assistant** — 상용(독점 라이선스): 30 kW 미만 인버터는 1회 €59로 평생 업데이트와 30일 무료 체험이 포함되며, 30 kW 이상은 €120가 추가됩니다([sola": Outdated: new stable/beta releases, Docker install and paid Pro add-on added
-- "**Victron Venus OS / Cerbo GX** — 부분 오픈소스: Victron은 일부를 GitHub에 공개하고 나머지는 비공개로 둡니다. Raspberry Pi 4용 최신 릴리스 v3.": Outdated release; old warranty source URL no longer shows the statement, replaced by the venus wiki wording
-- "**Grafana + Telegraf + InfluxDB** — 오픈소스 모니터링·분석 스택: Grafana 13.3.0(2026년 10월 27일, AGPL-3.0), Telegraf 1.40.3(": Outdated release version/date updated to the 18 Dec 2026 primary source
-- "**ESPHome(단독)** — 오픈소스(Python 코드는 MIT, C++ 런타임은 GPLv3), ESP32와 ESP8266 마이크로컨트롤러용 펌웨어. 최신 릴리스 2026.10.1(2026년 1": Outdated release version/date updated to the 18 Dec 2026 primary source
-- "모든 "로컬 실행" 항목은 예 — 이것이 이 목록의 모든 플랫폼의 공통 전제입니다. 외부 서버는 어떤 플랫폼도 필요하지 않습니다. 차이점은 데이터가 도착한 후 각 플랫폼이 그것으로 무엇을 하느냐입니": Risk fix: absolute "no external server" claim was wrong (activation, install, updates, optional remote access)
-- "**이 가이드의 플랫폼은 관세의 직접적인 영향을 받지 않는 소프트웨어입니다.** 연결되는 하드웨어는 다릅니다. EU는 2026년 5월 1일부터 고위험으로 분류된 공급업체의 인버터를 쓰는 프로젝트에 ": Updated: DiversifyEU proposal of 9 Dec 2026 added, check date moved to 18 Dec 2026
-- "아닙니다. openHAB, ioBroker, EVCC, Node-RED, Victron Venus OS, Solar Assistant 모두 대부분의 발코니 태양광 하드웨어가 노출하는 동일한 로컬 프": Outdated figure and check date: home-assistant.io now states 1600+
-- "어댑터 레지스트리에는 Fronius 2.2.0(2026년 3월 7일), SMA Energy Meter 1.4.0(2026년 9월 11일), Modbus 9.2.2(2026년 10월 23일), Hoy": Outdated adapter versions/dates
-- "무료 대안은 범용 플랫폼입니다. Home Assistant, openHAB, ioBroker 모두 자동화, 규칙, 스크립트로 잉여 전력 충전 로직을 만들 수 있지만, 그 로직은 직접 작성하고 유지해": Wrong fact: "free alternatives are general platforms" omitted openWB
-- "셋 모두 무료 오픈소스이며 로컬에서 실행됩니다. Home Assistant(Apache 2.0, Python), ioBroker(MIT, Node.js), openHAB(EPL 2.0, Java)입": Outdated figure and check date: home-assistant.io now states 1600+
-- "https://support.nabucasa.com/hc/en-us/articles/25598677797021-Now-that-Home-Assistant-Yellow-is-no-longer-manu": Source link replaced: support page refuses automated access; Home Assistant blog post on the Yellow end of production is the project's own statement
-- "Nabu Casa: Home Assistant Yellow end of life
-": Source link replaced: support page refuses automated access; Home Assistant blog post on the Yellow end of production is the project's own statement
-- "릴리스 2026.10.4(2026년 10월 24일), Apache 2.0 라이선스
-": Outdated source description (release version/date)
-- "안정 릴리스 5.2.3(2026년 10월 10일), EPL 2.0 라이선스
-": Outdated source description (release version/date)
-- "릴리스 7.2.5(2026년 10월 5일), MIT 라이선스
-": Outdated source description (release version/date)
-- "릴리스 v26.9.28(2026년 9월 28일), GPL-2.0 라이선스
-": Outdated source description (release version/date)
-- "릴리스 5.0.9(2026년 10월 21일), Apache 2.0 라이선스
-": Outdated source description (release version/date)
-- "릴리스 0.318.2(2026년 11월 1일), MIT 라이선스
-": Outdated source description (release version/date)
-- "안정 릴리스 2026년 8월 25일, 베타 2026년 10월 27일
-": Outdated source description (release version/date)
-- "릴리스 13.3.0(2026년 10월 27일), AGPL-3.0 라이선스
-": Outdated source description (release version/date)
-- "릴리스 1.40.3(2026년 11월 2일), MIT 라이선스
-": Outdated source description (release version/date)
-- "Python 코드는 MIT, C++ 런타임은 GPLv3, 릴리스 2026.10.1(2026년 10월 27일)
-": Outdated source description (release version/date)
-- "O Home Assistant lista mais de 1.500 integrações em home-assistant.io (consultado em 3 de novembro de 2026) e ": Outdated figure and check date: home-assistant.io now states 1600+
-- "Home Assistant: mais de 1.500 integrações listadas no próprio site, grande comunidade, controle ativo e automa": Outdated figure and check date: home-assistant.io now states 1600+
-- "O Home Assistant lista mais de 1.500 integrações em home-assistant.io (consultado em 3 de novembro de 2026) e ": Outdated figure and check date: home-assistant.io now states 1600+
-- "**Home Assistant** — Código aberto (Apache 2.0), voltado ao uso local, baseado em Python. Versão mais recente ": Outdated release version/date updated to the 18 Dec 2026 primary source
-- "**openHAB** — Código aberto (EPL 2.0), voltado ao uso local, baseado em Java. Versão estável mais recente 5.2.": Outdated release version/date updated to the 18 Dec 2026 primary source
-- "**ioBroker** — Código aberto (MIT), voltado ao uso local, baseado em Node.js. js-controller 7.2.5 (5 out. 2026": Wrong/outdated facts: new adapter and js-controller releases; OpenDTU adapter no longer stale, SMA now stale
-- "**Node-RED** — Código aberto (Apache 2.0), voltado ao uso local, editor visual de fluxos baseado em Node.js. V": Outdated release version/date updated to the 18 Dec 2026 primary source
-- "**EVCC** — Código aberto (MIT), voltado ao uso local, documentação em alemão e inglês. Versão mais recente 0.3": Outdated release version/date updated to the 18 Dec 2026 primary source
-- "**Solar Assistant** — Comercial (licença proprietária): €59 em pagamento único com atualizações vitalícias e 3": Outdated: new stable/beta releases, Docker install and paid Pro add-on added
-- "**Victron Venus OS / Cerbo GX** — Parcialmente de código aberto: a Victron publica algumas partes no GitHub e ": Outdated release; old warranty source URL no longer shows the statement, replaced by the venus wiki wording
-- "**Grafana + Telegraf + InfluxDB** — Pilha de código aberto para monitoramento e análise: Grafana 13.3.0 (27 ou": Outdated release version/date updated to the 18 Dec 2026 primary source
-- "**ESPHome (independente)** — Código aberto (MIT para o código Python, GPLv3 para o runtime C++), firmware para": Outdated release version/date updated to the 18 Dec 2026 primary source
-- "€59 único (teste de 30 dias)
-": Outdated cost cell: optional Pro add-on added
-- "Todas as entradas "Executa localmente" são Sim — essa é a premissa compartilhada de todas as plataformas desta": Risk fix: absolute "no external server" claim was wrong (activation, install, updates, optional remote access)
-- "**As plataformas deste guia são software, sem exposição direta a tarifas comerciais.** O hardware a que se con": Updated: DiversifyEU proposal of 9 Dec 2026 added, check date moved to 18 Dec 2026
-- "Não. openHAB, ioBroker, EVCC, Node-RED, Victron Venus OS e Solar Assistant se conectam pelos mesmos protocolos": Outdated figure and check date: home-assistant.io now states 1600+
-- "O registro de adaptadores lista Fronius 2.2.0 (7 mar. 2026), SMA Energy Meter 1.4.0 (11 set. 2026), Modbus 9.2": Outdated adapter versions/dates
-- "As alternativas gratuitas são plataformas gerais: Home Assistant, openHAB e ioBroker podem montar a lógica de ": Wrong fact: "free alternatives are general platforms" omitted openWB
-- "Os três são gratuitos, de código aberto e rodam localmente: Home Assistant (Apache 2.0, Python), ioBroker (MIT": Outdated figure and check date: home-assistant.io now states 1600+
-- "https://support.nabucasa.com/hc/en-us/articles/25598677797021-Now-that-Home-Assistant-Yellow-is-no-longer-manu": Source link replaced: support page refuses automated access; Home Assistant blog post on the Yellow end of production is the project's own statement
-- "Nabu Casa: Home Assistant Yellow end of life
-": Source link replaced: support page refuses automated access; Home Assistant blog post on the Yellow end of production is the project's own statement
-- "Versão 2026.10.4 (24 out. 2026), licença Apache 2.0
-": Outdated source description (release version/date)
-- "Versão estável 5.2.3 (10 out. 2026), licença EPL 2.0
-": Outdated source description (release version/date)
-- "Versão 7.2.5 (5 out. 2026), licença MIT
-": Outdated source description (release version/date)
-- "Versão v26.9.28 (28 set. 2026), licença GPL-2.0
-": Outdated source description (release version/date)
-- "Versão 5.0.9 (21 out. 2026), licença Apache 2.0
-": Outdated source description (release version/date)
-- "Versão 0.318.2 (1 nov. 2026), licença MIT
-": Outdated source description (release version/date)
-- "Versão estável de 25 ago. 2026, beta de 27 out. 2026
-": Outdated source description (release version/date)
-- "Versão v3.85 (22 out. 2026)
-": Outdated source description (release version/date)
-- "Versão 13.3.0 (27 out. 2026), licença AGPL-3.0
-": Outdated source description (release version/date)
-- "Versão 1.40.3 (2 nov. 2026), licença MIT
-": Outdated source description (release version/date)
-- "Versão 3.12.2 (2 nov. 2026)
-": Outdated source description (release version/date)
-- "MIT para o código Python, GPLv3 para o runtime C++; versão 2026.10.1 (27 out. 2026)
-": Outdated source description (release version/date)
-- "Home Assistant在home-assistant.io上列出1500多个集成（2026年11月3日核实），社区也很大，因此是通用自动化的常见默认选择。若目标是用光伏余电给电动车充电，EVCC是专用选择。ioBr": Outdated figure and check date: home-assistant.io now states 1600+
-- "Home Assistant：官网列出1500多个集成、社区大、支持主动控制与自动化——常见的默认选择
-": Outdated figure and check date: home-assistant.io now states 1600+
-- "Home Assistant 在 home-assistant.io 上列出 1500 多个集成（2026年11月3日核实），社区也很大——适合希望将通用自动化与太阳能监控结合的用户，是常见的默认选择。
-": Outdated figure and check date: home-assistant.io now states 1600+
-- "**Home Assistant** — 开源（Apache 2.0），本地优先，基于Python。最新版本2026.10.4（2026年10月24日）。可运行在Home Assistant Green、Raspberr": Outdated release version/date updated to the 18 Dec 2026 primary source
-- "**openHAB** — 开源（EPL 2.0），本地优先，基于Java。最新稳定版5.2.3（2026年10月10日）。官方Modbus绑定可通过Modbus TCP和串口（RTU）读写，HTTP绑定可覆盖REST设": Outdated release version/date updated to the 18 Dec 2026 primary source
-- "**ioBroker** — 开源（MIT），本地优先，基于Node.js。js-controller 7.2.5（2026年10月5日）。拥有庞大的德语社区。适配器：Modbus 9.2.2（2026年10月23日）、": Wrong/outdated facts: new adapter and js-controller releases; OpenDTU adapter no longer stale, SMA now stale
-- "**Node-RED** — 开源（Apache 2.0），本地优先，基于Node.js的可视化流程编辑器。最新版本5.0.9（2026年10月21日）。MQTT和HTTP节点内置；Modbus TCP/RTU来自社区软": Outdated release version/date updated to the 18 Dec 2026 primary source
-- "**EVCC** — 开源（MIT），本地优先，文档提供德语和英语。最新版本0.318.2（2026年11月1日）。专为用光伏余电给电动车、热泵和家用电池充电而设计；支持数百种设备，包括Fronius、SMA、Sungr": Outdated release version/date updated to the 18 Dec 2026 primary source
-- "**Solar Assistant** — 商业软件（专有许可证）：30 kW以下逆变器一次性€59，含终身更新和30天免费试用；30 kW及以上需额外€120（[solar-assistant.io](https://": Outdated: new stable/beta releases, Docker install and paid Pro add-on added
-- "**Victron Venus OS / Cerbo GX** — 部分开源：Victron在GitHub上公开了一部分，其余不公开。Raspberry Pi 4的最新版本为v3.85（2026年10月22日）。随Cer": Outdated release; old warranty source URL no longer shows the statement, replaced by the venus wiki wording
-- "**Grafana + Telegraf + InfluxDB** — 开源监控与分析组合：Grafana 13.3.0（2026年10月27日，AGPL-3.0）、Telegraf 1.40.3（2026年11月2日，": Outdated release version/date updated to the 18 Dec 2026 primary source
-- "**ESPHome（独立使用）** — 开源（Python代码为MIT，C++运行时为GPLv3），适用于ESP32和ESP8266微控制器的固件。最新版本2026.10.1（2026年10月27日）。ESPHome不是": Outdated release version/date updated to the 18 Dec 2026 primary source
-- "所有"本地运行"条目均为"是"——这是本列表中所有平台的共同前提。它们均不需要外部服务器。区别在于每个平台在数据到达后对其的处理方式。
-": Risk fix: absolute "no external server" claim was wrong (activation, install, updates, optional remote access)
-- "**本指南中的平台是软件，不直接受关税影响。** 它们所连接的硬件则不同。自2026年5月1日起，欧盟限制对使用被列为高风险供应商逆变器的项目提供欧盟资金；这针对公共资助的项目，不涉及个人购买，也不涉及本指南提到的任何品": Updated: DiversifyEU proposal of 9 Dec 2026 added, check date moved to 18 Dec 2026
-- "不是。openHAB、ioBroker、EVCC、Node-RED、Victron Venus OS 和 Solar Assistant 均可通过大多数阳台光伏硬件暴露的相同本地协议（Modbus、MQTT）进行连接。H": Outdated figure and check date: home-assistant.io now states 1600+
-- "适配器注册表列有Fronius 2.2.0（2026年3月7日）、SMA Energy Meter 1.4.0（2026年9月11日）、Modbus 9.2.2（2026年10月23日），以及用于Hoymiles逆变器的": Outdated adapter versions/dates
-- "免费的替代方案是通用平台：Home Assistant、openHAB和ioBroker都可以用自动化、规则或脚本搭建余电充电逻辑，但这套逻辑需要您自己编写和维护。EVCC本身是免费软件；只有许多商用充电桩需要赞助令牌（": Wrong fact: "free alternatives are general platforms" omitted openWB
-- "三者都免费、开源并在本地运行：Home Assistant（Apache 2.0，Python）、ioBroker（MIT，Node.js）和openHAB（EPL 2.0，Java）。Home Assistant列出1": Risk fix: absolute "no external server" claim was wrong (activation, install, updates, optional remote access)
-- "https://support.nabucasa.com/hc/en-us/articles/25598677797021-Now-that-Home-Assistant-Yellow-is-no-longer-manu": Source link replaced: support page refuses automated access; Home Assistant blog post on the Yellow end of production is the project's own statement
-- "Nabu Casa: Home Assistant Yellow end of life
-": Source link replaced: support page refuses automated access; Home Assistant blog post on the Yellow end of production is the project's own statement
-- "版本2026.10.4（2026年10月24日），Apache 2.0许可证
-": Outdated source description (release version/date)
-- "稳定版5.2.3（2026年10月10日），EPL 2.0许可证
-": Outdated source description (release version/date)
-- "版本7.2.5（2026年10月5日），MIT许可证
-": Outdated source description (release version/date)
-- "版本v26.9.28（2026年9月28日），GPL-2.0许可证
-": Outdated source description (release version/date)
-- "版本5.0.9（2026年10月21日），Apache 2.0许可证
-": Outdated source description (release version/date)
-- "版本0.318.2（2026年11月1日），MIT许可证
-": Outdated source description (release version/date)
-- "稳定版2026年8月25日，测试版2026年10月27日
-": Outdated source description (release version/date)
-- "版本13.3.0（2026年10月27日），AGPL-3.0许可证
-": Outdated source description (release version/date)
-- "版本1.40.3（2026年11月2日），MIT许可证
-": Outdated source description (release version/date)
-- "Python代码为MIT，C++运行时为GPLv3；版本2026.10.1（2026年10月27日）
-": Outdated source description (release version/date)
+492 removed source lines against base 6e78ac3d5 (git diff, histogram), one entry per line; the number is the line in the base file.
+
+
+### English (53 lines)
+
+- en L11: Refresh metadata: next due date moved to 2027-06-18.
+- en L12: Refresh metadata: date of this full refresh.
+- en L24: Page dateModified follows the content change (2026-12-18).
+- en L43: Mandatory fact update: integration count 1,500+ to 1,600+ and new check date (home-assistant.io).
+- en L46: Outdated fact in the bullet: 1,500+ replaced by 1,600+.
+- en L53: Visible updated date follows the content change.
+- en L73: Risk fix: summary said platform choice never decides which devices can be reached; ready-made support differs, so the reader is told to check the model.
+- en L74: Outdated fact: integration count 1,500+ to 1,600+ with the new check date.
+- en L87: Risk fix: "choice does not change which devices you can reach" was false for ready-made support; now "mainly the tooling", with the difference stated.
+- en L92: Risk fix: implied every platform reaches every device; now conditional on platform support.
+- en L93: Wrong fact: not all devices connect over "the same wires"; now same kinds of connection, device support differs.
+- en L115: Mandatory fact update: release 2026.10.4 to 2026.12.2 and 1,500+ to 1,600+; risk fix: the Zendure example now applies only to a model that has a local API.
+- en L116: Outdated fact: stable release 5.2.3 replaced by 5.2.5 (18 Nov 2026).
+- en L117: Outdated facts: controller, Modbus, MQTT, OpenDTU adapter and device versions; wrong fact: the adapter staleness warning now names Fronius and SMA Energy Meter (OpenDTU adapter was released again) and states the repository activity.
+- en L118: Outdated fact: release 5.0.9 replaced by 5.0.12 (18 Dec 2026).
+- en L119: Wrong fact: documentation is not only German and English (docs.evcc.io lists more languages); outdated release 0.318.2 replaced by 0.321.1.
+- en L120: Outdated facts: stable and beta dates; added the Docker install route from the 1 Dec 2026 release and the paid Pro add-on, without which the licence statement was incomplete.
+- en L121: Outdated release v3.85 replaced by v3.86; wrong attribution: the Raspberry Pi wording now follows the Venus OS wiki (community effort, not to be raised with Victron service).
+- en L122: Outdated facts: Grafana, Telegraf and InfluxDB versions and dates.
+- en L123: Outdated fact: release 2026.10.1 replaced by 2026.12.1.
+- en L191: Incomplete price: the optional paid Pro add-on was missing next to the one-time licence.
+- en L227: Risk fix: "no external server required" was absolute; now limited to the local interfaces, with cloud integrations, internet for install, updates and licence activation named.
+- en L238: Risk fix: EVCC templates cover many brands, "most" was not verifiable.
+- en L239: Risk fix: claim that ioBroker adapters cover the same brands was unverified; reader is told to check for the own brand.
+- en L252: Wrong fact: cloud-only devices were said to be unreachable by any platform; some platforms offer cloud integrations.
+- en L265: Risk fix: the EU funding restriction is defined by supplier country, not brand (pv magazine); added the 9 Dec 2026 proposal; new check date.
+- en L275: Outdated count: 1,500+ replaced by 1,600+.
+- en L311: Outdated adapter versions; wrong implication: SMA Energy Meter is an energy meter, not an inverter adapter.
+- en L315: Wrong fact by omission: openWB is an open-source EV surplus-charging option; general platforms stay as the second sentence, licence caveat stated.
+- en L319: Risk fix: switching platforms can change which devices are supported; reader is told to check the model first.
+- en L323: Outdated count (1,600+); risk fix: device reach is not identical across platforms, reader is told to check device support.
+- en L330: Sources moved from the "links" field, which this cluster does not render, to visible list items.
+- en L331: Same source kept as a visible markdown item (the old "links" entry was not displayed): www.home-assistant.io/installation/.
+- en L332: Citation replaced: Home Assistant blog post on the Yellow end of life (project primary source) instead of the Nabu Casa support page; now visible.
+- en L333: Same source kept as a visible markdown item (the old "links" entry was not displayed): github.com/home-assistant/core/releases. Release/date in the description updated to the checked value.
+- en L334: Same source kept as a visible markdown item (the old "links" entry was not displayed): github.com/openhab/openhab-distro/releases. Release/date in the description updated to the checked value.
+- en L335: Same source kept as a visible markdown item (the old "links" entry was not displayed): www.openhab.org/addons/bindings/modbus/.
+- en L336: Same source kept as a visible markdown item (the old "links" entry was not displayed): github.com/ioBroker/ioBroker.js-controller/re. Release/date in the description updated to the checked value.
+- en L337: Same source kept as a visible markdown item (the old "links" entry was not displayed): www.npmjs.com/package/iobroker.fronius.
+- en L338: Same source kept as a visible markdown item (the old "links" entry was not displayed): github.com/tbnobody/OpenDTU/releases. Release/date in the description updated to the checked value.
+- en L339: Same source kept as a visible markdown item (the old "links" entry was not displayed): github.com/node-red/node-red/releases. Release/date in the description updated to the checked value.
+- en L340: Same source kept as a visible markdown item (the old "links" entry was not displayed): github.com/evcc-io/evcc/releases. Release/date in the description updated to the checked value.
+- en L341: Same source kept as a visible markdown item (the old "links" entry was not displayed): docs.evcc.io/en/sponsorship.
+- en L342: Same source kept as a visible markdown item (the old "links" entry was not displayed): solar-assistant.io/shop/products/software.
+- en L343: Same source kept as a visible markdown item (the old "links" entry was not displayed): solar-assistant.io/help/home-assistant/adjust.
+- en L344: Same source kept as a visible markdown item (the old "links" entry was not displayed): solar-assistant.io/help/updates/changelog. Release/date in the description updated to the checked value.
+- en L345: Same source kept as a visible markdown item (the old "links" entry was not displayed): updates.victronenergy.com/feeds/venus/release. Release/date in the description updated to the checked value.
+- en L346: Same source kept as a visible markdown item (the old "links" entry was not displayed): github.com/grafana/grafana/releases. Release/date in the description updated to the checked value.
+- en L347: Same source kept as a visible markdown item (the old "links" entry was not displayed): github.com/influxdata/telegraf/releases. Release/date in the description updated to the checked value.
+- en L348: Same source kept as a visible markdown item (the old "links" entry was not displayed): github.com/influxdata/influxdb/releases. Release/date in the description updated to the checked value.
+- en L349: Same source kept as a visible markdown item (the old "links" entry was not displayed): github.com/esphome/esphome/blob/dev/LICENSE. Release/date in the description updated to the checked value.
+- en L350: Same source kept as a visible markdown item (the old "links" entry was not displayed): www.pv-magazine.com/2026/05/04/eu-funding-ban.
+- en L360: Schema dateModified follows the content change (2026-12-18).
+
+### German (63 lines)
+
+- de L386: Refresh metadata: next due date moved to 2027-06-18.
+- de L394: Page dateModified follows the content change (2026-12-18).
+- de L412: Mandatory fact update: integration count 1,500+ to 1,600+ and new check date (home-assistant.io).
+- de L415: Outdated fact in the bullet: 1,500+ replaced by 1,600+.
+- de L422: Visible updated date follows the content change.
+- de L442: Risk fix: summary said platform choice never decides which devices can be reached; ready-made support differs, so the reader is told to check the model.
+- de L443: Outdated fact: integration count 1,500+ to 1,600+ with the new check date.
+- de L456: Risk fix: "choice does not change which devices you can reach" was false for ready-made support; now "mainly the tooling", with the difference stated.
+- de L461: Risk fix: implied every platform reaches every device; now conditional on platform support.
+- de L462: Wrong fact: not all devices connect over "the same wires"; now same kinds of connection, device support differs.
+- de L484: Mandatory fact update: release 2026.10.4 to 2026.12.2 and 1,500+ to 1,600+; risk fix: the Zendure example now applies only to a model that has a local API.
+- de L485: Outdated fact: stable release 5.2.3 replaced by 5.2.5 (18 Nov 2026).
+- de L486: Outdated facts: controller, Modbus, MQTT, OpenDTU adapter and device versions; wrong fact: the adapter staleness warning now names Fronius and SMA Energy Meter (OpenDTU adapter was released again) and states the repository activity.
+- de L487: Outdated fact: release 5.0.9 replaced by 5.0.12 (18 Dec 2026).
+- de L488: Wrong fact: documentation is not only German and English (docs.evcc.io lists more languages); outdated release 0.318.2 replaced by 0.321.1.
+- de L489: Outdated facts: stable and beta dates; added the Docker install route from the 1 Dec 2026 release and the paid Pro add-on, without which the licence statement was incomplete.
+- de L490: Outdated release v3.85 replaced by v3.86; wrong attribution: the Raspberry Pi wording now follows the Venus OS wiki (community effort, not to be raised with Victron service).
+- de L491: Outdated facts: Grafana, Telegraf and InfluxDB versions and dates.
+- de L492: Outdated fact: release 2026.10.1 replaced by 2026.12.1.
+- de L501: Risk fix: column label "local (no cloud)" was an absolute claim; renamed to "runs locally", as in English. Cell values unchanged.
+- de L506: Risk fix: column label "local (no cloud)" was an absolute claim; renamed to "runs locally", as in English. Cell values unchanged.
+- de L516: Risk fix: column label "local (no cloud)" was an absolute claim; renamed to "runs locally", as in English. Cell values unchanged.
+- de L526: Risk fix: column label "local (no cloud)" was an absolute claim; renamed to "runs locally", as in English. Cell values unchanged.
+- de L536: Risk fix: column label "local (no cloud)" was an absolute claim; renamed to "runs locally", as in English. Cell values unchanged.
+- de L546: Risk fix: column label "local (no cloud)" was an absolute claim; renamed to "runs locally", as in English. Cell values unchanged.
+- de L556: Risk fix: column label "local (no cloud)" was an absolute claim; renamed to "runs locally", as in English. Cell values unchanged.
+- de L560: Incomplete price: the optional paid Pro add-on was missing next to the one-time licence.
+- de L566: Risk fix: column label "local (no cloud)" was an absolute claim; renamed to "runs locally", as in English. Cell values unchanged.
+- de L576: Risk fix: column label "local (no cloud)" was an absolute claim; renamed to "runs locally", as in English. Cell values unchanged.
+- de L586: Risk fix: column label "local (no cloud)" was an absolute claim; renamed to "runs locally", as in English. Cell values unchanged.
+- de L596: Risk fix: "no external server required" was absolute; now limited to the local interfaces, with cloud integrations, internet for install, updates and licence activation named.
+- de L607: Risk fix: EVCC templates cover many brands, "most" was not verifiable.
+- de L608: Risk fix: claim that ioBroker adapters cover the same brands was unverified; reader is told to check for the own brand.
+- de L611: Internal link sentence added for the hardware side of this setup (German lacked it); existing text kept.
+- de L621: Wrong fact: cloud-only devices were said to be unreachable by any platform; some platforms offer cloud integrations.
+- de L634: Risk fix: the EU funding restriction is defined by supplier country, not brand (pv magazine); added the 9 Dec 2026 proposal; new check date.
+- de L644: Outdated count: 1,500+ replaced by 1,600+.
+- de L680: Outdated adapter versions; wrong implication: SMA Energy Meter is an energy meter, not an inverter adapter.
+- de L684: Wrong fact by omission: openWB is an open-source EV surplus-charging option; general platforms stay as the second sentence, licence caveat stated.
+- de L688: Risk fix: switching platforms can change which devices are supported; reader is told to check the model first.
+- de L692: Outdated count (1,600+); risk fix: device reach is not identical across platforms, reader is told to check device support.
+- de L699: Sources moved from the "links" field, which this cluster does not render, to visible list items.
+- de L700: Same source kept as a visible markdown item (the old "links" entry was not displayed): www.home-assistant.io/installation/.
+- de L701: Citation replaced: Home Assistant blog post on the Yellow end of life (project primary source) instead of the Nabu Casa support page; now visible.
+- de L702: Same source kept as a visible markdown item (the old "links" entry was not displayed): github.com/home-assistant/core/releases. Release/date in the description updated to the checked value.
+- de L703: Same source kept as a visible markdown item (the old "links" entry was not displayed): github.com/openhab/openhab-distro/releases. Release/date in the description updated to the checked value.
+- de L704: Same source kept as a visible markdown item (the old "links" entry was not displayed): www.openhab.org/addons/bindings/modbus/.
+- de L705: Same source kept as a visible markdown item (the old "links" entry was not displayed): github.com/ioBroker/ioBroker.js-controller/re. Release/date in the description updated to the checked value.
+- de L706: Same source kept as a visible markdown item (the old "links" entry was not displayed): www.npmjs.com/package/iobroker.fronius.
+- de L707: Same source kept as a visible markdown item (the old "links" entry was not displayed): github.com/tbnobody/OpenDTU/releases. Release/date in the description updated to the checked value.
+- de L708: Same source kept as a visible markdown item (the old "links" entry was not displayed): github.com/node-red/node-red/releases. Release/date in the description updated to the checked value.
+- de L709: Same source kept as a visible markdown item (the old "links" entry was not displayed): github.com/evcc-io/evcc/releases. Release/date in the description updated to the checked value.
+- de L710: Same source kept as a visible markdown item (the old "links" entry was not displayed): docs.evcc.io/en/sponsorship.
+- de L711: Same source kept as a visible markdown item (the old "links" entry was not displayed): solar-assistant.io/shop/products/software.
+- de L712: Same source kept as a visible markdown item (the old "links" entry was not displayed): solar-assistant.io/help/home-assistant/adjust.
+- de L713: Same source kept as a visible markdown item (the old "links" entry was not displayed): solar-assistant.io/help/updates/changelog. Release/date in the description updated to the checked value.
+- de L714: Same source kept as a visible markdown item (the old "links" entry was not displayed): updates.victronenergy.com/feeds/venus/release. Release/date in the description updated to the checked value.
+- de L715: Same source kept as a visible markdown item (the old "links" entry was not displayed): github.com/grafana/grafana/releases. Release/date in the description updated to the checked value.
+- de L716: Same source kept as a visible markdown item (the old "links" entry was not displayed): github.com/influxdata/telegraf/releases. Release/date in the description updated to the checked value.
+- de L717: Same source kept as a visible markdown item (the old "links" entry was not displayed): github.com/influxdata/influxdb/releases. Release/date in the description updated to the checked value.
+- de L718: Same source kept as a visible markdown item (the old "links" entry was not displayed): github.com/esphome/esphome/blob/dev/LICENSE. Release/date in the description updated to the checked value.
+- de L719: Same source kept as a visible markdown item (the old "links" entry was not displayed): www.pv-magazine.com/2026/05/04/eu-funding-ban.
+- de L729: Schema dateModified follows the content change (2026-12-18).
+
+### Arabic (54 lines)
+
+- ar L754: Refresh metadata: next due date moved to 2027-06-18.
+- ar L762: Page dateModified follows the content change (2026-12-18).
+- ar L780: Mandatory fact update: integration count 1,500+ to 1,600+ and new check date (home-assistant.io).
+- ar L783: Outdated fact in the bullet: 1,500+ replaced by 1,600+.
+- ar L784: Wrong fact: "most" commercial chargers needing a sponsor token is not supported; now "many".
+- ar L790: Visible updated date follows the content change.
+- ar L810: Risk fix: summary said platform choice never decides which devices can be reached; ready-made support differs, so the reader is told to check the model.
+- ar L811: Outdated fact: integration count 1,500+ to 1,600+ with the new check date.
+- ar L824: Risk fix: "choice does not change which devices you can reach" was false for ready-made support; now "mainly the tooling", with the difference stated.
+- ar L829: Risk fix: implied every platform reaches every device; now conditional on platform support.
+- ar L830: Wrong fact: not all devices connect over "the same wires"; now same kinds of connection, device support differs.
+- ar L852: Mandatory fact update: release 2026.10.4 to 2026.12.2 and 1,500+ to 1,600+; risk fix: the Zendure example now applies only to a model that has a local API.
+- ar L853: Outdated fact: stable release 5.2.3 replaced by 5.2.5 (18 Nov 2026).
+- ar L854: Outdated facts: controller, Modbus, MQTT, OpenDTU adapter and device versions; wrong fact: the adapter staleness warning now names Fronius and SMA Energy Meter (OpenDTU adapter was released again) and states the repository activity.
+- ar L855: Outdated fact: release 5.0.9 replaced by 5.0.12 (18 Dec 2026).
+- ar L856: Wrong fact: documentation is not only German and English (docs.evcc.io lists more languages); outdated release 0.318.2 replaced by 0.321.1.
+- ar L857: Outdated facts: stable and beta dates; added the Docker install route from the 1 Dec 2026 release and the paid Pro add-on, without which the licence statement was incomplete.
+- ar L858: Outdated release v3.85 replaced by v3.86; wrong attribution: the Raspberry Pi wording now follows the Venus OS wiki (community effort, not to be raised with Victron service).
+- ar L859: Outdated facts: Grafana, Telegraf and InfluxDB versions and dates.
+- ar L860: Outdated fact: release 2026.10.1 replaced by 2026.12.1.
+- ar L918: Wrong scope: the token applies to many commercial chargers, not an unnamed few or all.
+- ar L928: Incomplete price: the optional paid Pro add-on was missing next to the one-time licence.
+- ar L964: Risk fix: "no external server required" was absolute; now limited to the local interfaces, with cloud integrations, internet for install, updates and licence activation named.
+- ar L975: Risk fix: EVCC templates cover many brands, "most" was not verifiable.
+- ar L976: Risk fix: claim that ioBroker adapters cover the same brands was unverified; reader is told to check for the own brand.
+- ar L989: Wrong fact: cloud-only devices were said to be unreachable by any platform; some platforms offer cloud integrations.
+- ar L1002: Risk fix: the EU funding restriction is defined by supplier country, not brand (pv magazine); added the 9 Dec 2026 proposal; new check date.
+- ar L1012: Outdated count: 1,500+ replaced by 1,600+.
+- ar L1048: Outdated adapter versions; wrong implication: SMA Energy Meter is an energy meter, not an inverter adapter.
+- ar L1052: Wrong fact by omission: openWB is an open-source EV surplus-charging option; general platforms stay as the second sentence, licence caveat stated.
+- ar L1056: Risk fix: switching platforms can change which devices are supported; reader is told to check the model first.
+- ar L1060: Outdated count (1,600+); risk fix: device reach is not identical across platforms, reader is told to check device support.
+- ar L1067: Sources moved from the "links" field, which this cluster does not render, to visible list items.
+- ar L1068: Same source kept as a visible markdown item (the old "links" entry was not displayed): www.home-assistant.io/installation/.
+- ar L1069: Citation replaced: Home Assistant blog post on the Yellow end of life (project primary source) instead of the Nabu Casa support page; now visible.
+- ar L1070: Same source kept as a visible markdown item (the old "links" entry was not displayed): github.com/home-assistant/core/releases. Release/date in the description updated to the checked value.
+- ar L1071: Same source kept as a visible markdown item (the old "links" entry was not displayed): github.com/openhab/openhab-distro/releases. Release/date in the description updated to the checked value.
+- ar L1072: Same source kept as a visible markdown item (the old "links" entry was not displayed): www.openhab.org/addons/bindings/modbus/.
+- ar L1073: Same source kept as a visible markdown item (the old "links" entry was not displayed): github.com/ioBroker/ioBroker.js-controller/re. Release/date in the description updated to the checked value.
+- ar L1074: Same source kept as a visible markdown item (the old "links" entry was not displayed): www.npmjs.com/package/iobroker.fronius.
+- ar L1075: Same source kept as a visible markdown item (the old "links" entry was not displayed): github.com/tbnobody/OpenDTU/releases. Release/date in the description updated to the checked value.
+- ar L1076: Same source kept as a visible markdown item (the old "links" entry was not displayed): github.com/node-red/node-red/releases. Release/date in the description updated to the checked value.
+- ar L1077: Same source kept as a visible markdown item (the old "links" entry was not displayed): github.com/evcc-io/evcc/releases. Release/date in the description updated to the checked value.
+- ar L1078: Same source kept as a visible markdown item (the old "links" entry was not displayed): docs.evcc.io/en/sponsorship.
+- ar L1079: Same source kept as a visible markdown item (the old "links" entry was not displayed): solar-assistant.io/shop/products/software.
+- ar L1080: Same source kept as a visible markdown item (the old "links" entry was not displayed): solar-assistant.io/help/home-assistant/adjust.
+- ar L1081: Same source kept as a visible markdown item (the old "links" entry was not displayed): solar-assistant.io/help/updates/changelog. Release/date in the description updated to the checked value.
+- ar L1082: Same source kept as a visible markdown item (the old "links" entry was not displayed): updates.victronenergy.com/feeds/venus/release. Release/date in the description updated to the checked value.
+- ar L1083: Same source kept as a visible markdown item (the old "links" entry was not displayed): github.com/grafana/grafana/releases. Release/date in the description updated to the checked value.
+- ar L1084: Same source kept as a visible markdown item (the old "links" entry was not displayed): github.com/influxdata/telegraf/releases. Release/date in the description updated to the checked value.
+- ar L1085: Same source kept as a visible markdown item (the old "links" entry was not displayed): github.com/influxdata/influxdb/releases. Release/date in the description updated to the checked value.
+- ar L1086: Same source kept as a visible markdown item (the old "links" entry was not displayed): github.com/esphome/esphome/blob/dev/LICENSE. Release/date in the description updated to the checked value.
+- ar L1087: Same source kept as a visible markdown item (the old "links" entry was not displayed): www.pv-magazine.com/2026/05/04/eu-funding-ban.
+- ar L1097: Schema dateModified follows the content change (2026-12-18).
+
+### Spanish (54 lines)
+
+- es L1122: Refresh metadata: next due date moved to 2027-06-18.
+- es L1123: Refresh metadata: date of this full refresh.
+- es L1135: Page dateModified follows the content change (2026-12-18).
+- es L1153: Mandatory fact update: integration count 1,500+ to 1,600+ and new check date (home-assistant.io).
+- es L1156: Outdated fact in the bullet: 1,500+ replaced by 1,600+.
+- es L1163: Visible updated date follows the content change.
+- es L1183: Risk fix: summary said platform choice never decides which devices can be reached; ready-made support differs, so the reader is told to check the model.
+- es L1184: Outdated fact: integration count 1,500+ to 1,600+ with the new check date.
+- es L1197: Risk fix: "choice does not change which devices you can reach" was false for ready-made support; now "mainly the tooling", with the difference stated.
+- es L1202: Risk fix: implied every platform reaches every device; now conditional on platform support.
+- es L1203: Wrong fact: not all devices connect over "the same wires"; now same kinds of connection, device support differs.
+- es L1225: Mandatory fact update: release 2026.10.4 to 2026.12.2 and 1,500+ to 1,600+; risk fix: the Zendure example now applies only to a model that has a local API.
+- es L1226: Outdated fact: stable release 5.2.3 replaced by 5.2.5 (18 Nov 2026).
+- es L1227: Outdated facts: controller, Modbus, MQTT, OpenDTU adapter and device versions; wrong fact: the adapter staleness warning now names Fronius and SMA Energy Meter (OpenDTU adapter was released again) and states the repository activity.
+- es L1228: Outdated fact: release 5.0.9 replaced by 5.0.12 (18 Dec 2026).
+- es L1229: Wrong fact: documentation is not only German and English (docs.evcc.io lists more languages); outdated release 0.318.2 replaced by 0.321.1.
+- es L1230: Outdated facts: stable and beta dates; added the Docker install route from the 1 Dec 2026 release and the paid Pro add-on, without which the licence statement was incomplete.
+- es L1231: Outdated release v3.85 replaced by v3.86; wrong attribution: the Raspberry Pi wording now follows the Venus OS wiki (community effort, not to be raised with Victron service).
+- es L1232: Outdated facts: Grafana, Telegraf and InfluxDB versions and dates.
+- es L1233: Outdated fact: release 2026.10.1 replaced by 2026.12.1.
+- es L1291: Wrong scope: the token applies to many commercial chargers, not an unnamed few or all.
+- es L1301: Incomplete price: the optional paid Pro add-on was missing next to the one-time licence.
+- es L1337: Risk fix: "no external server required" was absolute; now limited to the local interfaces, with cloud integrations, internet for install, updates and licence activation named.
+- es L1348: Risk fix: EVCC templates cover many brands, "most" was not verifiable.
+- es L1349: Risk fix: claim that ioBroker adapters cover the same brands was unverified; reader is told to check for the own brand.
+- es L1362: Wrong fact: cloud-only devices were said to be unreachable by any platform; some platforms offer cloud integrations.
+- es L1375: Risk fix: the EU funding restriction is defined by supplier country, not brand (pv magazine); added the 9 Dec 2026 proposal; new check date.
+- es L1385: Outdated count: 1,500+ replaced by 1,600+.
+- es L1421: Outdated adapter versions; wrong implication: SMA Energy Meter is an energy meter, not an inverter adapter.
+- es L1425: Wrong fact by omission: openWB is an open-source EV surplus-charging option; general platforms stay as the second sentence, licence caveat stated.
+- es L1429: Risk fix: switching platforms can change which devices are supported; reader is told to check the model first.
+- es L1433: Outdated count (1,600+); risk fix: device reach is not identical across platforms, reader is told to check device support.
+- es L1440: Sources moved from the "links" field, which this cluster does not render, to visible list items.
+- es L1441: Same source kept as a visible markdown item (the old "links" entry was not displayed): www.home-assistant.io/installation/.
+- es L1442: Citation replaced: Home Assistant blog post on the Yellow end of life (project primary source) instead of the Nabu Casa support page; now visible.
+- es L1443: Same source kept as a visible markdown item (the old "links" entry was not displayed): github.com/home-assistant/core/releases. Release/date in the description updated to the checked value.
+- es L1444: Same source kept as a visible markdown item (the old "links" entry was not displayed): github.com/openhab/openhab-distro/releases. Release/date in the description updated to the checked value.
+- es L1445: Same source kept as a visible markdown item (the old "links" entry was not displayed): www.openhab.org/addons/bindings/modbus/.
+- es L1446: Same source kept as a visible markdown item (the old "links" entry was not displayed): github.com/ioBroker/ioBroker.js-controller/re. Release/date in the description updated to the checked value.
+- es L1447: Same source kept as a visible markdown item (the old "links" entry was not displayed): www.npmjs.com/package/iobroker.fronius.
+- es L1448: Same source kept as a visible markdown item (the old "links" entry was not displayed): github.com/tbnobody/OpenDTU/releases. Release/date in the description updated to the checked value.
+- es L1449: Same source kept as a visible markdown item (the old "links" entry was not displayed): github.com/node-red/node-red/releases. Release/date in the description updated to the checked value.
+- es L1450: Same source kept as a visible markdown item (the old "links" entry was not displayed): github.com/evcc-io/evcc/releases. Release/date in the description updated to the checked value.
+- es L1451: Same source kept as a visible markdown item (the old "links" entry was not displayed): docs.evcc.io/en/sponsorship.
+- es L1452: Same source kept as a visible markdown item (the old "links" entry was not displayed): solar-assistant.io/shop/products/software.
+- es L1453: Same source kept as a visible markdown item (the old "links" entry was not displayed): solar-assistant.io/help/home-assistant/adjust.
+- es L1454: Same source kept as a visible markdown item (the old "links" entry was not displayed): solar-assistant.io/help/updates/changelog. Release/date in the description updated to the checked value.
+- es L1455: Same source kept as a visible markdown item (the old "links" entry was not displayed): updates.victronenergy.com/feeds/venus/release. Release/date in the description updated to the checked value.
+- es L1456: Same source kept as a visible markdown item (the old "links" entry was not displayed): github.com/grafana/grafana/releases. Release/date in the description updated to the checked value.
+- es L1457: Same source kept as a visible markdown item (the old "links" entry was not displayed): github.com/influxdata/telegraf/releases. Release/date in the description updated to the checked value.
+- es L1458: Same source kept as a visible markdown item (the old "links" entry was not displayed): github.com/influxdata/influxdb/releases. Release/date in the description updated to the checked value.
+- es L1459: Same source kept as a visible markdown item (the old "links" entry was not displayed): github.com/esphome/esphome/blob/dev/LICENSE. Release/date in the description updated to the checked value.
+- es L1460: Same source kept as a visible markdown item (the old "links" entry was not displayed): www.pv-magazine.com/2026/05/04/eu-funding-ban.
+- es L1470: Schema dateModified follows the content change (2026-12-18).
+
+### French (53 lines)
+
+- fr L1496: Refresh metadata: next due date moved to 2027-06-18.
+- fr L1504: Page dateModified follows the content change (2026-12-18).
+- fr L1522: Mandatory fact update: integration count 1,500+ to 1,600+ and new check date (home-assistant.io).
+- fr L1525: Outdated fact in the bullet: 1,500+ replaced by 1,600+.
+- fr L1532: Visible updated date follows the content change.
+- fr L1552: Risk fix: summary said platform choice never decides which devices can be reached; ready-made support differs, so the reader is told to check the model.
+- fr L1553: Outdated fact: integration count 1,500+ to 1,600+ with the new check date.
+- fr L1566: Risk fix: "choice does not change which devices you can reach" was false for ready-made support; now "mainly the tooling", with the difference stated.
+- fr L1571: Risk fix: implied every platform reaches every device; now conditional on platform support.
+- fr L1572: Wrong fact: not all devices connect over "the same wires"; now same kinds of connection, device support differs.
+- fr L1594: Mandatory fact update: release 2026.10.4 to 2026.12.2 and 1,500+ to 1,600+; risk fix: the Zendure example now applies only to a model that has a local API.
+- fr L1595: Outdated fact: stable release 5.2.3 replaced by 5.2.5 (18 Nov 2026).
+- fr L1596: Outdated facts: controller, Modbus, MQTT, OpenDTU adapter and device versions; wrong fact: the adapter staleness warning now names Fronius and SMA Energy Meter (OpenDTU adapter was released again) and states the repository activity.
+- fr L1597: Outdated fact: release 5.0.9 replaced by 5.0.12 (18 Dec 2026).
+- fr L1598: Wrong fact: documentation is not only German and English (docs.evcc.io lists more languages); outdated release 0.318.2 replaced by 0.321.1.
+- fr L1599: Outdated facts: stable and beta dates; added the Docker install route from the 1 Dec 2026 release and the paid Pro add-on, without which the licence statement was incomplete.
+- fr L1600: Outdated release v3.85 replaced by v3.86; wrong attribution: the Raspberry Pi wording now follows the Venus OS wiki (community effort, not to be raised with Victron service).
+- fr L1601: Outdated facts: Grafana, Telegraf and InfluxDB versions and dates.
+- fr L1602: Outdated fact: release 2026.10.1 replaced by 2026.12.1.
+- fr L1660: Wrong scope: the token applies to many commercial chargers, not an unnamed few or all.
+- fr L1670: Incomplete price: the optional paid Pro add-on was missing next to the one-time licence.
+- fr L1706: Risk fix: "no external server required" was absolute; now limited to the local interfaces, with cloud integrations, internet for install, updates and licence activation named.
+- fr L1717: Risk fix: EVCC templates cover many brands, "most" was not verifiable.
+- fr L1718: Risk fix: claim that ioBroker adapters cover the same brands was unverified; reader is told to check for the own brand.
+- fr L1731: Wrong fact: cloud-only devices were said to be unreachable by any platform; some platforms offer cloud integrations.
+- fr L1744: Risk fix: the EU funding restriction is defined by supplier country, not brand (pv magazine); added the 9 Dec 2026 proposal; new check date.
+- fr L1754: Outdated count: 1,500+ replaced by 1,600+.
+- fr L1790: Outdated adapter versions; wrong implication: SMA Energy Meter is an energy meter, not an inverter adapter.
+- fr L1794: Wrong fact by omission: openWB is an open-source EV surplus-charging option; general platforms stay as the second sentence, licence caveat stated.
+- fr L1798: Risk fix: switching platforms can change which devices are supported; reader is told to check the model first.
+- fr L1802: Outdated count (1,600+); risk fix: device reach is not identical across platforms, reader is told to check device support.
+- fr L1809: Sources moved from the "links" field, which this cluster does not render, to visible list items.
+- fr L1810: Same source kept as a visible markdown item (the old "links" entry was not displayed): www.home-assistant.io/installation/.
+- fr L1811: Citation replaced: Home Assistant blog post on the Yellow end of life (project primary source) instead of the Nabu Casa support page; now visible.
+- fr L1812: Same source kept as a visible markdown item (the old "links" entry was not displayed): github.com/home-assistant/core/releases. Release/date in the description updated to the checked value.
+- fr L1813: Same source kept as a visible markdown item (the old "links" entry was not displayed): github.com/openhab/openhab-distro/releases. Release/date in the description updated to the checked value.
+- fr L1814: Same source kept as a visible markdown item (the old "links" entry was not displayed): www.openhab.org/addons/bindings/modbus/.
+- fr L1815: Same source kept as a visible markdown item (the old "links" entry was not displayed): github.com/ioBroker/ioBroker.js-controller/re. Release/date in the description updated to the checked value.
+- fr L1816: Same source kept as a visible markdown item (the old "links" entry was not displayed): www.npmjs.com/package/iobroker.fronius.
+- fr L1817: Same source kept as a visible markdown item (the old "links" entry was not displayed): github.com/tbnobody/OpenDTU/releases. Release/date in the description updated to the checked value.
+- fr L1818: Same source kept as a visible markdown item (the old "links" entry was not displayed): github.com/node-red/node-red/releases. Release/date in the description updated to the checked value.
+- fr L1819: Same source kept as a visible markdown item (the old "links" entry was not displayed): github.com/evcc-io/evcc/releases. Release/date in the description updated to the checked value.
+- fr L1820: Same source kept as a visible markdown item (the old "links" entry was not displayed): docs.evcc.io/en/sponsorship.
+- fr L1821: Same source kept as a visible markdown item (the old "links" entry was not displayed): solar-assistant.io/shop/products/software.
+- fr L1822: Same source kept as a visible markdown item (the old "links" entry was not displayed): solar-assistant.io/help/home-assistant/adjust.
+- fr L1823: Same source kept as a visible markdown item (the old "links" entry was not displayed): solar-assistant.io/help/updates/changelog. Release/date in the description updated to the checked value.
+- fr L1824: Same source kept as a visible markdown item (the old "links" entry was not displayed): updates.victronenergy.com/feeds/venus/release. Release/date in the description updated to the checked value.
+- fr L1825: Same source kept as a visible markdown item (the old "links" entry was not displayed): github.com/grafana/grafana/releases. Release/date in the description updated to the checked value.
+- fr L1826: Same source kept as a visible markdown item (the old "links" entry was not displayed): github.com/influxdata/telegraf/releases. Release/date in the description updated to the checked value.
+- fr L1827: Same source kept as a visible markdown item (the old "links" entry was not displayed): github.com/influxdata/influxdb/releases. Release/date in the description updated to the checked value.
+- fr L1828: Same source kept as a visible markdown item (the old "links" entry was not displayed): github.com/esphome/esphome/blob/dev/LICENSE. Release/date in the description updated to the checked value.
+- fr L1829: Same source kept as a visible markdown item (the old "links" entry was not displayed): www.pv-magazine.com/2026/05/04/eu-funding-ban.
+- fr L1839: Schema dateModified follows the content change (2026-12-18).
+
+### Japanese (53 lines)
+
+- ja L1865: Refresh metadata: next due date moved to 2027-06-18.
+- ja L1873: Page dateModified follows the content change (2026-12-18).
+- ja L1891: Mandatory fact update: integration count 1,500+ to 1,600+ and new check date (home-assistant.io).
+- ja L1894: Outdated fact in the bullet: 1,500+ replaced by 1,600+.
+- ja L1901: Visible updated date follows the content change.
+- ja L1921: Risk fix: summary said platform choice never decides which devices can be reached; ready-made support differs, so the reader is told to check the model.
+- ja L1922: Outdated fact: integration count 1,500+ to 1,600+ with the new check date.
+- ja L1935: Risk fix: "choice does not change which devices you can reach" was false for ready-made support; now "mainly the tooling", with the difference stated.
+- ja L1940: Risk fix: implied every platform reaches every device; now conditional on platform support.
+- ja L1941: Wrong fact: not all devices connect over "the same wires"; now same kinds of connection, device support differs.
+- ja L1963: Mandatory fact update: release 2026.10.4 to 2026.12.2 and 1,500+ to 1,600+; risk fix: the Zendure example now applies only to a model that has a local API.
+- ja L1964: Outdated fact: stable release 5.2.3 replaced by 5.2.5 (18 Nov 2026).
+- ja L1965: Outdated facts: controller, Modbus, MQTT, OpenDTU adapter and device versions; wrong fact: the adapter staleness warning now names Fronius and SMA Energy Meter (OpenDTU adapter was released again) and states the repository activity.
+- ja L1966: Outdated fact: release 5.0.9 replaced by 5.0.12 (18 Dec 2026).
+- ja L1967: Wrong fact: documentation is not only German and English (docs.evcc.io lists more languages); outdated release 0.318.2 replaced by 0.321.1.
+- ja L1968: Outdated facts: stable and beta dates; added the Docker install route from the 1 Dec 2026 release and the paid Pro add-on, without which the licence statement was incomplete.
+- ja L1969: Outdated release v3.85 replaced by v3.86; wrong attribution: the Raspberry Pi wording now follows the Venus OS wiki (community effort, not to be raised with Victron service).
+- ja L1970: Outdated facts: Grafana, Telegraf and InfluxDB versions and dates.
+- ja L1971: Outdated fact: release 2026.10.1 replaced by 2026.12.1.
+- ja L2029: Wrong scope: the token applies to many commercial chargers, not an unnamed few or all.
+- ja L2039: Incomplete price: the optional paid Pro add-on was missing next to the one-time licence.
+- ja L2075: Risk fix: "no external server required" was absolute; now limited to the local interfaces, with cloud integrations, internet for install, updates and licence activation named.
+- ja L2086: Risk fix: EVCC templates cover many brands, "most" was not verifiable.
+- ja L2087: Risk fix: claim that ioBroker adapters cover the same brands was unverified; reader is told to check for the own brand.
+- ja L2100: Wrong fact: cloud-only devices were said to be unreachable by any platform; some platforms offer cloud integrations.
+- ja L2113: Risk fix: the EU funding restriction is defined by supplier country, not brand (pv magazine); added the 9 Dec 2026 proposal; new check date.
+- ja L2123: Outdated count: 1,500+ replaced by 1,600+.
+- ja L2159: Outdated adapter versions; wrong implication: SMA Energy Meter is an energy meter, not an inverter adapter.
+- ja L2163: Wrong fact by omission: openWB is an open-source EV surplus-charging option; general platforms stay as the second sentence, licence caveat stated.
+- ja L2167: Risk fix: switching platforms can change which devices are supported; reader is told to check the model first.
+- ja L2171: Outdated count (1,600+); risk fix: device reach is not identical across platforms, reader is told to check device support.
+- ja L2178: Sources moved from the "links" field, which this cluster does not render, to visible list items.
+- ja L2179: Same source kept as a visible markdown item (the old "links" entry was not displayed): www.home-assistant.io/installation/.
+- ja L2180: Citation replaced: Home Assistant blog post on the Yellow end of life (project primary source) instead of the Nabu Casa support page; now visible.
+- ja L2181: Same source kept as a visible markdown item (the old "links" entry was not displayed): github.com/home-assistant/core/releases. Release/date in the description updated to the checked value.
+- ja L2182: Same source kept as a visible markdown item (the old "links" entry was not displayed): github.com/openhab/openhab-distro/releases. Release/date in the description updated to the checked value.
+- ja L2183: Same source kept as a visible markdown item (the old "links" entry was not displayed): www.openhab.org/addons/bindings/modbus/.
+- ja L2184: Same source kept as a visible markdown item (the old "links" entry was not displayed): github.com/ioBroker/ioBroker.js-controller/re. Release/date in the description updated to the checked value.
+- ja L2185: Same source kept as a visible markdown item (the old "links" entry was not displayed): www.npmjs.com/package/iobroker.fronius.
+- ja L2186: Same source kept as a visible markdown item (the old "links" entry was not displayed): github.com/tbnobody/OpenDTU/releases. Release/date in the description updated to the checked value.
+- ja L2187: Same source kept as a visible markdown item (the old "links" entry was not displayed): github.com/node-red/node-red/releases. Release/date in the description updated to the checked value.
+- ja L2188: Same source kept as a visible markdown item (the old "links" entry was not displayed): github.com/evcc-io/evcc/releases. Release/date in the description updated to the checked value.
+- ja L2189: Same source kept as a visible markdown item (the old "links" entry was not displayed): docs.evcc.io/en/sponsorship.
+- ja L2190: Same source kept as a visible markdown item (the old "links" entry was not displayed): solar-assistant.io/shop/products/software.
+- ja L2191: Same source kept as a visible markdown item (the old "links" entry was not displayed): solar-assistant.io/help/home-assistant/adjust.
+- ja L2192: Same source kept as a visible markdown item (the old "links" entry was not displayed): solar-assistant.io/help/updates/changelog. Release/date in the description updated to the checked value.
+- ja L2193: Same source kept as a visible markdown item (the old "links" entry was not displayed): updates.victronenergy.com/feeds/venus/release. Release/date in the description updated to the checked value.
+- ja L2194: Same source kept as a visible markdown item (the old "links" entry was not displayed): github.com/grafana/grafana/releases. Release/date in the description updated to the checked value.
+- ja L2195: Same source kept as a visible markdown item (the old "links" entry was not displayed): github.com/influxdata/telegraf/releases. Release/date in the description updated to the checked value.
+- ja L2196: Same source kept as a visible markdown item (the old "links" entry was not displayed): github.com/influxdata/influxdb/releases. Release/date in the description updated to the checked value.
+- ja L2197: Same source kept as a visible markdown item (the old "links" entry was not displayed): github.com/esphome/esphome/blob/dev/LICENSE. Release/date in the description updated to the checked value.
+- ja L2198: Same source kept as a visible markdown item (the old "links" entry was not displayed): www.pv-magazine.com/2026/05/04/eu-funding-ban.
+- ja L2208: Schema dateModified follows the content change (2026-12-18).
+
+### Korean (54 lines)
+
+- ko L2233: Refresh metadata: next due date moved to 2027-06-18.
+- ko L2234: Refresh metadata: date of this full refresh.
+- ko L2246: Page dateModified follows the content change (2026-12-18).
+- ko L2264: Mandatory fact update: integration count 1,500+ to 1,600+ and new check date (home-assistant.io).
+- ko L2267: Outdated fact in the bullet: 1,500+ replaced by 1,600+.
+- ko L2274: Visible updated date follows the content change.
+- ko L2294: Risk fix: summary said platform choice never decides which devices can be reached; ready-made support differs, so the reader is told to check the model.
+- ko L2295: Outdated fact: integration count 1,500+ to 1,600+ with the new check date.
+- ko L2308: Risk fix: "choice does not change which devices you can reach" was false for ready-made support; now "mainly the tooling", with the difference stated.
+- ko L2313: Risk fix: implied every platform reaches every device; now conditional on platform support.
+- ko L2314: Wrong fact: not all devices connect over "the same wires"; now same kinds of connection, device support differs.
+- ko L2336: Mandatory fact update: release 2026.10.4 to 2026.12.2 and 1,500+ to 1,600+; risk fix: the Zendure example now applies only to a model that has a local API.
+- ko L2337: Outdated fact: stable release 5.2.3 replaced by 5.2.5 (18 Nov 2026).
+- ko L2338: Outdated facts: controller, Modbus, MQTT, OpenDTU adapter and device versions; wrong fact: the adapter staleness warning now names Fronius and SMA Energy Meter (OpenDTU adapter was released again) and states the repository activity.
+- ko L2339: Outdated fact: release 5.0.9 replaced by 5.0.12 (18 Dec 2026).
+- ko L2340: Wrong fact: documentation is not only German and English (docs.evcc.io lists more languages); outdated release 0.318.2 replaced by 0.321.1.
+- ko L2341: Outdated facts: stable and beta dates; added the Docker install route from the 1 Dec 2026 release and the paid Pro add-on, without which the licence statement was incomplete.
+- ko L2342: Outdated release v3.85 replaced by v3.86; wrong attribution: the Raspberry Pi wording now follows the Venus OS wiki (community effort, not to be raised with Victron service).
+- ko L2343: Outdated facts: Grafana, Telegraf and InfluxDB versions and dates.
+- ko L2344: Outdated fact: release 2026.10.1 replaced by 2026.12.1.
+- ko L2402: Wrong scope: the token applies to many commercial chargers, not an unnamed few or all.
+- ko L2412: Incomplete price: the optional paid Pro add-on was missing next to the one-time licence.
+- ko L2448: Risk fix: "no external server required" was absolute; now limited to the local interfaces, with cloud integrations, internet for install, updates and licence activation named.
+- ko L2459: Risk fix: EVCC templates cover many brands, "most" was not verifiable.
+- ko L2460: Risk fix: claim that ioBroker adapters cover the same brands was unverified; reader is told to check for the own brand.
+- ko L2473: Wrong fact: cloud-only devices were said to be unreachable by any platform; some platforms offer cloud integrations.
+- ko L2486: Risk fix: the EU funding restriction is defined by supplier country, not brand (pv magazine); added the 9 Dec 2026 proposal; new check date.
+- ko L2496: Outdated count: 1,500+ replaced by 1,600+.
+- ko L2532: Outdated adapter versions; wrong implication: SMA Energy Meter is an energy meter, not an inverter adapter.
+- ko L2536: Wrong fact by omission: openWB is an open-source EV surplus-charging option; general platforms stay as the second sentence, licence caveat stated.
+- ko L2540: Risk fix: switching platforms can change which devices are supported; reader is told to check the model first.
+- ko L2544: Outdated count (1,600+); risk fix: device reach is not identical across platforms, reader is told to check device support.
+- ko L2551: Sources moved from the "links" field, which this cluster does not render, to visible list items.
+- ko L2552: Same source kept as a visible markdown item (the old "links" entry was not displayed): www.home-assistant.io/installation/.
+- ko L2553: Citation replaced: Home Assistant blog post on the Yellow end of life (project primary source) instead of the Nabu Casa support page; now visible.
+- ko L2554: Same source kept as a visible markdown item (the old "links" entry was not displayed): github.com/home-assistant/core/releases. Release/date in the description updated to the checked value.
+- ko L2555: Same source kept as a visible markdown item (the old "links" entry was not displayed): github.com/openhab/openhab-distro/releases. Release/date in the description updated to the checked value.
+- ko L2556: Same source kept as a visible markdown item (the old "links" entry was not displayed): www.openhab.org/addons/bindings/modbus/.
+- ko L2557: Same source kept as a visible markdown item (the old "links" entry was not displayed): github.com/ioBroker/ioBroker.js-controller/re. Release/date in the description updated to the checked value.
+- ko L2558: Same source kept as a visible markdown item (the old "links" entry was not displayed): www.npmjs.com/package/iobroker.fronius.
+- ko L2559: Same source kept as a visible markdown item (the old "links" entry was not displayed): github.com/tbnobody/OpenDTU/releases. Release/date in the description updated to the checked value.
+- ko L2560: Same source kept as a visible markdown item (the old "links" entry was not displayed): github.com/node-red/node-red/releases. Release/date in the description updated to the checked value.
+- ko L2561: Same source kept as a visible markdown item (the old "links" entry was not displayed): github.com/evcc-io/evcc/releases. Release/date in the description updated to the checked value.
+- ko L2562: Same source kept as a visible markdown item (the old "links" entry was not displayed): docs.evcc.io/en/sponsorship.
+- ko L2563: Same source kept as a visible markdown item (the old "links" entry was not displayed): solar-assistant.io/shop/products/software.
+- ko L2564: Same source kept as a visible markdown item (the old "links" entry was not displayed): solar-assistant.io/help/home-assistant/adjust.
+- ko L2565: Same source kept as a visible markdown item (the old "links" entry was not displayed): solar-assistant.io/help/updates/changelog. Release/date in the description updated to the checked value.
+- ko L2566: Same source kept as a visible markdown item (the old "links" entry was not displayed): updates.victronenergy.com/feeds/venus/release. Release/date in the description updated to the checked value.
+- ko L2567: Same source kept as a visible markdown item (the old "links" entry was not displayed): github.com/grafana/grafana/releases. Release/date in the description updated to the checked value.
+- ko L2568: Same source kept as a visible markdown item (the old "links" entry was not displayed): github.com/influxdata/telegraf/releases. Release/date in the description updated to the checked value.
+- ko L2569: Same source kept as a visible markdown item (the old "links" entry was not displayed): github.com/influxdata/influxdb/releases. Release/date in the description updated to the checked value.
+- ko L2570: Same source kept as a visible markdown item (the old "links" entry was not displayed): github.com/esphome/esphome/blob/dev/LICENSE. Release/date in the description updated to the checked value.
+- ko L2571: Same source kept as a visible markdown item (the old "links" entry was not displayed): www.pv-magazine.com/2026/05/04/eu-funding-ban.
+- ko L2581: Schema dateModified follows the content change (2026-12-18).
+
+### Portuguese (53 lines)
+
+- pt L2606: Refresh metadata: next due date moved to 2027-06-18.
+- pt L2614: Page dateModified follows the content change (2026-12-18).
+- pt L2632: Mandatory fact update: integration count 1,500+ to 1,600+ and new check date (home-assistant.io).
+- pt L2635: Outdated fact in the bullet: 1,500+ replaced by 1,600+.
+- pt L2642: Visible updated date follows the content change.
+- pt L2662: Risk fix: summary said platform choice never decides which devices can be reached; ready-made support differs, so the reader is told to check the model.
+- pt L2663: Outdated fact: integration count 1,500+ to 1,600+ with the new check date.
+- pt L2676: Risk fix: "choice does not change which devices you can reach" was false for ready-made support; now "mainly the tooling", with the difference stated.
+- pt L2681: Risk fix: implied every platform reaches every device; now conditional on platform support.
+- pt L2682: Wrong fact: not all devices connect over "the same wires"; now same kinds of connection, device support differs.
+- pt L2704: Mandatory fact update: release 2026.10.4 to 2026.12.2 and 1,500+ to 1,600+; risk fix: the Zendure example now applies only to a model that has a local API.
+- pt L2705: Outdated fact: stable release 5.2.3 replaced by 5.2.5 (18 Nov 2026).
+- pt L2706: Outdated facts: controller, Modbus, MQTT, OpenDTU adapter and device versions; wrong fact: the adapter staleness warning now names Fronius and SMA Energy Meter (OpenDTU adapter was released again) and states the repository activity.
+- pt L2707: Outdated fact: release 5.0.9 replaced by 5.0.12 (18 Dec 2026).
+- pt L2708: Wrong fact: documentation is not only German and English (docs.evcc.io lists more languages); outdated release 0.318.2 replaced by 0.321.1.
+- pt L2709: Outdated facts: stable and beta dates; added the Docker install route from the 1 Dec 2026 release and the paid Pro add-on, without which the licence statement was incomplete.
+- pt L2710: Outdated release v3.85 replaced by v3.86; wrong attribution: the Raspberry Pi wording now follows the Venus OS wiki (community effort, not to be raised with Victron service).
+- pt L2711: Outdated facts: Grafana, Telegraf and InfluxDB versions and dates.
+- pt L2712: Outdated fact: release 2026.10.1 replaced by 2026.12.1.
+- pt L2770: Wrong scope: the token applies to many commercial chargers, not an unnamed few or all.
+- pt L2780: Incomplete price: the optional paid Pro add-on was missing next to the one-time licence.
+- pt L2816: Risk fix: "no external server required" was absolute; now limited to the local interfaces, with cloud integrations, internet for install, updates and licence activation named.
+- pt L2827: Risk fix: EVCC templates cover many brands, "most" was not verifiable.
+- pt L2828: Risk fix: claim that ioBroker adapters cover the same brands was unverified; reader is told to check for the own brand.
+- pt L2841: Wrong fact: cloud-only devices were said to be unreachable by any platform; some platforms offer cloud integrations.
+- pt L2854: Risk fix: the EU funding restriction is defined by supplier country, not brand (pv magazine); added the 9 Dec 2026 proposal; new check date.
+- pt L2864: Outdated count: 1,500+ replaced by 1,600+.
+- pt L2900: Outdated adapter versions; wrong implication: SMA Energy Meter is an energy meter, not an inverter adapter.
+- pt L2904: Wrong fact by omission: openWB is an open-source EV surplus-charging option; general platforms stay as the second sentence, licence caveat stated.
+- pt L2908: Risk fix: switching platforms can change which devices are supported; reader is told to check the model first.
+- pt L2912: Outdated count (1,600+); risk fix: device reach is not identical across platforms, reader is told to check device support.
+- pt L2919: Sources moved from the "links" field, which this cluster does not render, to visible list items.
+- pt L2920: Same source kept as a visible markdown item (the old "links" entry was not displayed): www.home-assistant.io/installation/.
+- pt L2921: Citation replaced: Home Assistant blog post on the Yellow end of life (project primary source) instead of the Nabu Casa support page; now visible.
+- pt L2922: Same source kept as a visible markdown item (the old "links" entry was not displayed): github.com/home-assistant/core/releases. Release/date in the description updated to the checked value.
+- pt L2923: Same source kept as a visible markdown item (the old "links" entry was not displayed): github.com/openhab/openhab-distro/releases. Release/date in the description updated to the checked value.
+- pt L2924: Same source kept as a visible markdown item (the old "links" entry was not displayed): www.openhab.org/addons/bindings/modbus/.
+- pt L2925: Same source kept as a visible markdown item (the old "links" entry was not displayed): github.com/ioBroker/ioBroker.js-controller/re. Release/date in the description updated to the checked value.
+- pt L2926: Same source kept as a visible markdown item (the old "links" entry was not displayed): www.npmjs.com/package/iobroker.fronius.
+- pt L2927: Same source kept as a visible markdown item (the old "links" entry was not displayed): github.com/tbnobody/OpenDTU/releases. Release/date in the description updated to the checked value.
+- pt L2928: Same source kept as a visible markdown item (the old "links" entry was not displayed): github.com/node-red/node-red/releases. Release/date in the description updated to the checked value.
+- pt L2929: Same source kept as a visible markdown item (the old "links" entry was not displayed): github.com/evcc-io/evcc/releases. Release/date in the description updated to the checked value.
+- pt L2930: Same source kept as a visible markdown item (the old "links" entry was not displayed): docs.evcc.io/en/sponsorship.
+- pt L2931: Same source kept as a visible markdown item (the old "links" entry was not displayed): solar-assistant.io/shop/products/software.
+- pt L2932: Same source kept as a visible markdown item (the old "links" entry was not displayed): solar-assistant.io/help/home-assistant/adjust.
+- pt L2933: Same source kept as a visible markdown item (the old "links" entry was not displayed): solar-assistant.io/help/updates/changelog. Release/date in the description updated to the checked value.
+- pt L2934: Same source kept as a visible markdown item (the old "links" entry was not displayed): updates.victronenergy.com/feeds/venus/release. Release/date in the description updated to the checked value.
+- pt L2935: Same source kept as a visible markdown item (the old "links" entry was not displayed): github.com/grafana/grafana/releases. Release/date in the description updated to the checked value.
+- pt L2936: Same source kept as a visible markdown item (the old "links" entry was not displayed): github.com/influxdata/telegraf/releases. Release/date in the description updated to the checked value.
+- pt L2937: Same source kept as a visible markdown item (the old "links" entry was not displayed): github.com/influxdata/influxdb/releases. Release/date in the description updated to the checked value.
+- pt L2938: Same source kept as a visible markdown item (the old "links" entry was not displayed): github.com/esphome/esphome/blob/dev/LICENSE. Release/date in the description updated to the checked value.
+- pt L2939: Same source kept as a visible markdown item (the old "links" entry was not displayed): www.pv-magazine.com/2026/05/04/eu-funding-ban.
+- pt L2949: Schema dateModified follows the content change (2026-12-18).
+
+### Chinese (55 lines)
+
+- zh L2975: Refresh metadata: next due date moved to 2027-06-18.
+- zh L2976: Refresh metadata: date of this full refresh.
+- zh L2988: Page dateModified follows the content change (2026-12-18).
+- zh L3006: Mandatory fact update: integration count 1,500+ to 1,600+ and new check date (home-assistant.io).
+- zh L3009: Outdated fact in the bullet: 1,500+ replaced by 1,600+.
+- zh L3016: Visible updated date follows the content change.
+- zh L3036: Risk fix: summary said platform choice never decides which devices can be reached; ready-made support differs, so the reader is told to check the model.
+- zh L3037: Outdated fact: integration count 1,500+ to 1,600+ with the new check date.
+- zh L3050: Risk fix: "choice does not change which devices you can reach" was false for ready-made support; now "mainly the tooling", with the difference stated.
+- zh L3055: Risk fix: implied every platform reaches every device; now conditional on platform support.
+- zh L3056: Wrong fact: not all devices connect over "the same wires"; now same kinds of connection, device support differs.
+- zh L3078: Mandatory fact update: release 2026.10.4 to 2026.12.2 and 1,500+ to 1,600+; risk fix: the Zendure example now applies only to a model that has a local API.
+- zh L3079: Outdated fact: stable release 5.2.3 replaced by 5.2.5 (18 Nov 2026).
+- zh L3080: Outdated facts: controller, Modbus, MQTT, OpenDTU adapter and device versions; wrong fact: the adapter staleness warning now names Fronius and SMA Energy Meter (OpenDTU adapter was released again) and states the repository activity.
+- zh L3081: Outdated fact: release 5.0.9 replaced by 5.0.12 (18 Dec 2026).
+- zh L3082: Wrong fact: documentation is not only German and English (docs.evcc.io lists more languages); outdated release 0.318.2 replaced by 0.321.1.
+- zh L3083: Outdated facts: stable and beta dates; added the Docker install route from the 1 Dec 2026 release and the paid Pro add-on, without which the licence statement was incomplete.
+- zh L3084: Outdated release v3.85 replaced by v3.86; wrong attribution: the Raspberry Pi wording now follows the Venus OS wiki (community effort, not to be raised with Victron service).
+- zh L3085: Outdated facts: Grafana, Telegraf and InfluxDB versions and dates.
+- zh L3086: Outdated fact: release 2026.10.1 replaced by 2026.12.1.
+- zh L3144: Wrong scope: the token applies to many commercial chargers, not an unnamed few or all.
+- zh L3154: Incomplete price: the optional paid Pro add-on was missing next to the one-time licence.
+- zh L3190: Risk fix: "no external server required" was absolute; now limited to the local interfaces, with cloud integrations, internet for install, updates and licence activation named.
+- zh L3197: Translation parity: "official documentation" was stronger than English; now "project documentation".
+- zh L3201: Risk fix: EVCC templates cover many brands, "most" was not verifiable.
+- zh L3202: Risk fix: claim that ioBroker adapters cover the same brands was unverified; reader is told to check for the own brand.
+- zh L3215: Wrong fact: cloud-only devices were said to be unreachable by any platform; some platforms offer cloud integrations.
+- zh L3228: Risk fix: the EU funding restriction is defined by supplier country, not brand (pv magazine); added the 9 Dec 2026 proposal; new check date.
+- zh L3238: Outdated count: 1,500+ replaced by 1,600+.
+- zh L3274: Outdated adapter versions; wrong implication: SMA Energy Meter is an energy meter, not an inverter adapter.
+- zh L3278: Wrong fact by omission: openWB is an open-source EV surplus-charging option; general platforms stay as the second sentence, licence caveat stated.
+- zh L3282: Risk fix: switching platforms can change which devices are supported; reader is told to check the model first.
+- zh L3286: Outdated count (1,600+); risk fix: device reach is not identical across platforms, reader is told to check device support.
+- zh L3293: Sources moved from the "links" field, which this cluster does not render, to visible list items.
+- zh L3294: Same source kept as a visible markdown item (the old "links" entry was not displayed): www.home-assistant.io/installation/.
+- zh L3295: Citation replaced: Home Assistant blog post on the Yellow end of life (project primary source) instead of the Nabu Casa support page; now visible.
+- zh L3296: Same source kept as a visible markdown item (the old "links" entry was not displayed): github.com/home-assistant/core/releases. Release/date in the description updated to the checked value.
+- zh L3297: Same source kept as a visible markdown item (the old "links" entry was not displayed): github.com/openhab/openhab-distro/releases. Release/date in the description updated to the checked value.
+- zh L3298: Same source kept as a visible markdown item (the old "links" entry was not displayed): www.openhab.org/addons/bindings/modbus/.
+- zh L3299: Same source kept as a visible markdown item (the old "links" entry was not displayed): github.com/ioBroker/ioBroker.js-controller/re. Release/date in the description updated to the checked value.
+- zh L3300: Same source kept as a visible markdown item (the old "links" entry was not displayed): www.npmjs.com/package/iobroker.fronius.
+- zh L3301: Same source kept as a visible markdown item (the old "links" entry was not displayed): github.com/tbnobody/OpenDTU/releases. Release/date in the description updated to the checked value.
+- zh L3302: Same source kept as a visible markdown item (the old "links" entry was not displayed): github.com/node-red/node-red/releases. Release/date in the description updated to the checked value.
+- zh L3303: Same source kept as a visible markdown item (the old "links" entry was not displayed): github.com/evcc-io/evcc/releases. Release/date in the description updated to the checked value.
+- zh L3304: Same source kept as a visible markdown item (the old "links" entry was not displayed): docs.evcc.io/en/sponsorship.
+- zh L3305: Same source kept as a visible markdown item (the old "links" entry was not displayed): solar-assistant.io/shop/products/software.
+- zh L3306: Same source kept as a visible markdown item (the old "links" entry was not displayed): solar-assistant.io/help/home-assistant/adjust.
+- zh L3307: Same source kept as a visible markdown item (the old "links" entry was not displayed): solar-assistant.io/help/updates/changelog. Release/date in the description updated to the checked value.
+- zh L3308: Same source kept as a visible markdown item (the old "links" entry was not displayed): updates.victronenergy.com/feeds/venus/release. Release/date in the description updated to the checked value.
+- zh L3309: Same source kept as a visible markdown item (the old "links" entry was not displayed): github.com/grafana/grafana/releases. Release/date in the description updated to the checked value.
+- zh L3310: Same source kept as a visible markdown item (the old "links" entry was not displayed): github.com/influxdata/telegraf/releases. Release/date in the description updated to the checked value.
+- zh L3311: Same source kept as a visible markdown item (the old "links" entry was not displayed): github.com/influxdata/influxdb/releases. Release/date in the description updated to the checked value.
+- zh L3312: Same source kept as a visible markdown item (the old "links" entry was not displayed): github.com/esphome/esphome/blob/dev/LICENSE. Release/date in the description updated to the checked value.
+- zh L3313: Same source kept as a visible markdown item (the old "links" entry was not displayed): www.pv-magazine.com/2026/05/04/eu-funding-ban.
+- zh L3323: Schema dateModified follows the content change (2026-12-18).
+- en L299: FAQ answer replaced: the old sentence said several platforms can poll the same Modbus registers without conflict, which is wrong (docs.evcc.io modbusproxy: some devices allow a single Modbus TCP connection; RS-485 allows one master)
+- de L668: FAQ answer replaced: the old sentence said several platforms can poll the same Modbus registers without conflict, which is wrong (docs.evcc.io modbusproxy: some devices allow a single Modbus TCP connection; RS-485 allows one master)
+- ar L1036: FAQ answer replaced: the old sentence said several platforms can poll the same Modbus registers without conflict, which is wrong (docs.evcc.io modbusproxy: some devices allow a single Modbus TCP connection; RS-485 allows one master)
+- es L1409: FAQ answer replaced: the old sentence said several platforms can poll the same Modbus registers without conflict, which is wrong (docs.evcc.io modbusproxy: some devices allow a single Modbus TCP connection; RS-485 allows one master)
+- fr L1778: FAQ answer replaced: the old sentence said several platforms can poll the same Modbus registers without conflict, which is wrong (docs.evcc.io modbusproxy: some devices allow a single Modbus TCP connection; RS-485 allows one master)
+- ja L2147: FAQ answer replaced: the old sentence said several platforms can poll the same Modbus registers without conflict, which is wrong (docs.evcc.io modbusproxy: some devices allow a single Modbus TCP connection; RS-485 allows one master)
+- ko L2520: FAQ answer replaced: the old sentence said several platforms can poll the same Modbus registers without conflict, which is wrong (docs.evcc.io modbusproxy: some devices allow a single Modbus TCP connection; RS-485 allows one master)
+- pt L2888: FAQ answer replaced: the old sentence said several platforms can poll the same Modbus registers without conflict, which is wrong (docs.evcc.io modbusproxy: some devices allow a single Modbus TCP connection; RS-485 allows one master)
+- zh L3262: FAQ answer replaced: the old sentence said several platforms can poll the same Modbus registers without conflict, which is wrong (docs.evcc.io modbusproxy: some devices allow a single Modbus TCP connection; RS-485 allows one master)
+- de L610: removed the word "problemlos", a risk fix: the German line claimed trouble-free operation that the EN line does not (translation drift)
 
 ## Addendum: final risk pass (2026-12-18), lines replaced after the list above
 
@@ -874,3 +993,13 @@
 - AR pitfall line: added the missing "for the hardware-interface decision" (parity).
 - ZH scenario intro: removed "official", which EN does not say.
 - DE ESPHome scenario: added the missing companion-guide sentence (parity). FR: typo (space before full stop).
+
+## Risk gate after the independent review (2026-12-18, final file)
+
+Risk gate: PASS, 10/10 (own run; CRITICAL 0, HIGH 0). Refresh integrity: script FAIL on removed lines (375), accepted because each is justified above; copy overlap 0.
+
+All 9 locales read in full. That read found two more wrong statements (simultaneous Modbus polling; EVCC reading Victron over MQTT), fixed in all 9 locales after checking docs.evcc.io (modbusproxy) and the EVCC victron-energy meter template. After the edit the text dumps were diffed against the text just read; only those sentences and one German word changed, and each changed sentence was read.
+
+Remaining LOW notes, not changed: "only commercial option" (Victron also sells hardware; the page says partly open source / vendor hardware); unsourced but hedged remark on the openHAB learning curve; no explicit "not legal advice" line next to the EU funding note; ar and ko readers get the English FactsDisclaimer (site-level).
+
+DE query coverage: 5 queries, 4 grade A, 1 grade B ("evcc alternative kostenlos"), 0 gaps.
