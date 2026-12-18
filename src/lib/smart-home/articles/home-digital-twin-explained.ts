@@ -1,5 +1,6 @@
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { authorPerson } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
@@ -9,12 +10,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-18',
     theme: 'Advanced Local AI',
     heroImage: '/images/home-digital-twin-explained-overview-hero-en.webp',
-    title: 'Home Digital Twin Explained for Home Assistant Users',
-    seoTitle: 'Home Digital Twin Explained for Home Assistant Users',
+    title: 'Home Digital Twin Explained (2026)',
+    seoTitle: 'Home Digital Twin Explained (2026)',
     intro:
       'A home digital twin is a live, unified model of your home\'s state — every device, sensor reading, and occupancy signal combined into one representation an automation or local LLM can reason over, rather than checking each entity individually. This is an emerging pattern built on top of existing Home Assistant entities and sensor fusion, not an established off-the-shelf product category — this article scopes what\'s realistically achievable today versus what remains conceptual.',
     metaDescription:
-      'A home digital twin is a live model of your home\'s state. What Home Assistant already provides, where its limits are, and what to restrict first.',
+      'Home digital twin explained: a live, unified model of your home\'s state that automations and a local LLM can reason over, built on existing Home Assistant data.',
     twitterDescription:
       'What a "home digital twin" means for smart homes: a unified live state model, built on existing Home Assistant entities and sensor fusion.',
     readTime: '7 min read',
@@ -29,7 +30,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'llm home state model',
     ],
     leadAnswerBlock:
-      '**A home digital twin is a live, combined model of your home\'s state: entities, sensor readings and derived signals that an automation or local LLM can query together.** It is a pattern you build on Home Assistant, not a product you buy.',
+      '**A home digital twin is a live, combined model of your home\'s state: entities, sensor readings and derived signals that an automation or local LLM can query together.** It is a still-emerging pattern you build on Home Assistant, not a product you buy.',
     quickAnswerTop: {
       en: {
         question: 'What is a smart home digital twin?',
@@ -79,6 +80,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'The industrial usage of "digital twin" often implies a detailed simulation model; the home smart-home usage discussed here is simpler — a combined current-state snapshot, not a predictive simulation.',
           "This distinction matters: don't expect a home digital twin to simulate or predict future states the way an industrial digital twin might — today it's realistically a state-aggregation pattern.",
           'The value is in combining state, not visualizing it — though a dashboard visualization is a reasonable optional layer on top.',
+          "**A home digital twin is a live, unified representation of your home's state — combining every entity, sensor reading, and derived signal (like fused occupancy) into one model that automations or a local LLM can query and reason over together, instead of checking each entity separately.** This is an emerging pattern built on your existing Home Assistant setup, not a specific product you buy.",
         ],
       },
       buildsOnExisting: {
@@ -98,10 +100,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Home Assistant\'s official MCP Server integration (introduced in 2025.2) already provides part of the plumbing. It has two built-in sets of AI tools: Device control, which reads and controls only the entities you expose to voice assistants, and Home Assistant, which reads all entities, logs and history and can perform any action (administrators only).**',
         items: [
-          'With default settings, the main URL (/api/mcp) offers every set of AI tools and requires an administrator account. A client connected there is not limited to your Assist exposure list and can change things. Older installations may differ, so check Settings > System > AI.',
-          'To limit a client to exposed entities, connect it to the Device control URL (/api/mcp/assist). It can still control those devices. For read-only access, use the main URL with "Expose all AI tools" turned off, only Device control selected and "Read-only" turned on.',
+          'With default settings, the main URL (/api/mcp) offers every set of AI tools and requires an administrator account. A client connected there is not limited to your Assist exposure list and can change things. Older installations may differ, so check Settings > System > AI. Home Assistant\'s tools do not ask for confirmation themselves, so keep your client\'s approval prompts on.',
+          'To limit a client to exposed entities, connect it to the Device control URL (/api/mcp/assist). It can still control those devices. Sign the client in with a separate account without administrator rights: the URL alone is not a permission boundary, and an administrator sign-in can also use the other URLs. For read-only access, use the main URL with "Expose all AI tools" turned off, only Device control selected and "Read-only" turned on. For that account to use the main URL, also turn off "Require an administrator account" under Settings > System > AI > "Configure" next to "Main URL".',
           'When a URL exposes Device control, the server also offers homeassistant://assist/context-snapshot, a read-only snapshot of the current state of your exposed entities — the closest first-party equivalent to the unified state this article describes.',
-          'Review the [exposed entities](https://www.home-assistant.io/voice_control/voice_remote_expose_devices/) first: by default, Assist gets new entities of common kinds automatically, including garage doors and motion or presence sensors. Locks and alarm panels are not exposed automatically.',
+          'Review the [exposed entities](https://www.home-assistant.io/voice_control/voice_remote_expose_devices/) first: by default, Assist gets new entities of common kinds automatically, including garage doors and motion or presence sensors. Locks and alarm panels are not exposed automatically. Lock status sensors are.',
           'A cloud-hosted AI app needs your instance to be reachable from the internet, and what it reads is sent to that provider. To keep the data at home, run the AI model and the client on your own network.',
           "[Home Assistant MCP Server documentation](https://www.home-assistant.io/integrations/mcp_server/) — the source for the details above.",
         ],
@@ -114,7 +116,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'By default, the Recorder keeps the detailed history of your entities for 10 days and then purges it.',
           'Sensors with a state class of measurement, total or total_increasing also get long-term statistics: hourly values that are not purged automatically.',
-          'The context snapshot covers current state only. The History panel shows past values, and the Home Assistant tool set can read logs and history.',
+          'The context snapshot covers current state only. The History panel shows past values, and the Home Assistant tool set can read logs and history. Its history tool returns statistics, not individual changes such as a door opening.',
           'History can show when people were home and when doors opened, so treat it as sensitive: exclude entities you do not need from the Recorder and protect your backups.',
           '[History documentation](https://www.home-assistant.io/integrations/history/) and [Recorder documentation](https://www.home-assistant.io/integrations/recorder/) — the sources for this section.',
         ],
@@ -167,11 +169,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: 'Home Digital Twin Explained for Home Assistant Users',
-      description: 'A home digital twin is a live model of your home\'s state. What Home Assistant already provides, where its limits are, and what to restrict first.',
+      headline: 'Home Digital Twin Explained (2026)',
+      description: "Home digital twin explained: a live, unified model of your home's state that automations and a local LLM can reason over, built on existing Home Assistant data.",
       url: 'https://www.promptquorum.com/smart-home/home-digital-twin-explained',
       inLanguage: 'en',
-      author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
+      author: authorPerson(),
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-07-16',
       dateModified: '2026-12-18',
@@ -201,12 +203,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-18',
     theme: 'Advanced Local AI',
     heroImage: '/images/home-digital-twin-explained-overview-hero-de.webp',
-    title: 'Home Digital Twin erklärt: Was Home Assistant schon kann',
-    seoTitle: 'Home Digital Twin erklärt: Was Home Assistant schon kann',
+    title: 'Home Digital Twin erklärt (2026)',
+    seoTitle: 'Home Digital Twin erklärt (2026)',
     intro:
       'Ein Home Digital Twin ist ein live aktualisiertes, einheitliches Modell des Zustands deines Zuhauses — jedes Gerät, jeder Sensorwert und jedes Anwesenheitssignal wird zu einer einzigen Darstellung zusammengeführt, über die eine Automatisierung oder ein lokales LLM nachdenken kann, statt jede Entität einzeln zu prüfen. Dies ist ein aufkommendes Muster, das auf bestehenden Home-Assistant-Entitäten und Sensorfusion aufbaut, keine etablierte Produktkategorie von der Stange — dieser Artikel grenzt ab, was heute realistisch erreichbar ist, gegenüber dem, was noch konzeptionell bleibt.',
     metaDescription:
-      'Ein Home Digital Twin ist ein Live-Modell deines Zuhauses. Was Home Assistant schon mitbringt, wo Grenzen liegen und was du einschränken solltest.',
+      'Home Digital Twin erklärt: ein live aktualisiertes, einheitliches Modell des Zustands deines Zuhauses, über das Automatisierungen und ein lokales LLM nachdenken können, aufbauend auf bestehenden Home-Assistant-Daten.',
     twitterDescription:
       'Was ein "Home Digital Twin" für Smart Homes bedeutet: ein einheitliches Live-Zustandsmodell, aufbauend auf bestehenden Home-Assistant-Entitäten und Sensorfusion.',
     readTime: '7 Min. Lesezeit',
@@ -221,7 +223,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'llm hausstatusmodell',
     ],
     leadAnswerBlock:
-      '**Ein Home Digital Twin ist ein kombiniertes Live-Modell deines Zuhauses: Entitäten, Sensorwerte und abgeleitete Signale, die eine Automatisierung oder ein lokales LLM gemeinsam abfragen kann.** Du baust dieses Muster auf Home Assistant auf; es ist kein Produkt, das du kaufst.',
+      '**Ein Home Digital Twin ist ein kombiniertes Live-Modell deines Zuhauses: Entitäten, Sensorwerte und abgeleitete Signale, die eine Automatisierung oder ein lokales LLM gemeinsam abfragen kann.** Du baust dieses noch junge Muster auf Home Assistant auf; es ist kein Produkt, das du kaufst.',
     quickAnswerTop: {
       de: {
         question: 'Was ist ein Smart-Home-Digital-Twin?',
@@ -271,6 +273,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Die industrielle Verwendung von "Digital Twin" impliziert oft ein detailliertes Simulationsmodell; die hier besprochene Smart-Home-Verwendung ist einfacher — ein kombinierter Momentanzustand, keine vorausschauende Simulation.',
           'Diese Unterscheidung ist wichtig: Erwarte nicht, dass ein Home Digital Twin zukünftige Zustände simuliert oder vorhersagt, wie es ein industrieller Digital Twin könnte — heute ist es realistisch ein Muster zur Zustandsaggregation.',
           'Der Wert liegt in der Kombination von Zustand, nicht in seiner Visualisierung — obwohl eine Dashboard-Visualisierung eine sinnvolle optionale Schicht obendrauf ist.',
+          '**Ein Home Digital Twin ist eine live aktualisierte, einheitliche Darstellung des Zustands deines Zuhauses — sie kombiniert jede Entität, jeden Sensorwert und jedes abgeleitete Signal (wie eine fusionierte Anwesenheitserkennung) zu einem Modell, das Automatisierungen oder ein lokales LLM gemeinsam abfragen und darüber nachdenken können, statt jede Entität einzeln zu prüfen.** Dies ist ein aufkommendes Muster, das auf deinem bestehenden Home-Assistant-Setup aufbaut, kein konkretes Produkt, das du kaufst.',
         ],
       },
       buildsOnExisting: {
@@ -290,10 +293,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Die offizielle MCP-Server-Integration von Home Assistant (eingeführt in 2025.2) liefert bereits einen Teil der Infrastruktur. Sie hat zwei eingebaute Sätze von KI-Werkzeugen: „Device control“ liest und steuert nur die Entitäten, die du für Sprachassistenten freigibst, „Home Assistant“ liest alle Entitäten, Protokolle und den Verlauf und kann jede Aktion ausführen (nur Administratoren).**',
         items: [
-          'Mit den Standardeinstellungen bietet die Haupt-URL (/api/mcp) alle Werkzeugsätze an und verlangt ein Administratorkonto. Ein dort verbundener Client ist nicht auf deine Assist-Freigabeliste beschränkt und kann Dinge verändern. Ältere Installationen können abweichen, prüfe daher Einstellungen > System > KI.',
-          'Um einen Client auf freigegebene Entitäten zu beschränken, verbinde ihn mit der URL für Device control (/api/mcp/assist). Er kann diese Geräte weiterhin steuern. Für reinen Lesezugriff nutze die Haupt-URL mit deaktiviertem „Expose all AI tools“, nur Device control ausgewählt und aktiviertem „Read-only“.',
+          'Mit den Standardeinstellungen bietet die Haupt-URL (/api/mcp) alle Werkzeugsätze an und verlangt ein Administratorkonto. Ein dort verbundener Client ist nicht auf deine Assist-Freigabeliste beschränkt und kann Dinge verändern. Ältere Installationen können abweichen, prüfe daher Einstellungen > System > KI. Die Werkzeuge von Home Assistant fragen selbst nicht nach, lass also die Bestätigungsabfragen deines Clients aktiviert.',
+          'Um einen Client auf freigegebene Entitäten zu beschränken, verbinde ihn mit der URL für Device control (/api/mcp/assist). Er kann diese Geräte weiterhin steuern. Melde den Client mit einem eigenen Konto ohne Administratorrechte an: Die URL allein ist keine Berechtigungsgrenze, und eine Administrator-Anmeldung kann auch die anderen URLs nutzen. Für reinen Lesezugriff nutze die Haupt-URL mit deaktiviertem „Expose all AI tools“, nur Device control ausgewählt und aktiviertem „Read-only“. Damit dieses Konto die Haupt-URL nutzen kann, schalte außerdem „Require an administrator account“ unter Einstellungen > System > KI > „Configure“ neben „Main URL“ aus.',
           'Wenn eine URL Device control bereitstellt, bietet der Server außerdem homeassistant://assist/context-snapshot an, einen schreibgeschützten Schnappschuss des aktuellen Zustands deiner freigegebenen Entitäten — das nächstliegende Erstanbieter-Gegenstück zum einheitlichen Zustand, den dieser Artikel beschreibt.',
-          'Prüfe zuerst die [freigegebenen Entitäten](https://www.home-assistant.io/voice_control/voice_remote_expose_devices/): Standardmäßig bekommt Assist neue Entitäten gängiger Arten automatisch, darunter Garagentore sowie Bewegungs- und Anwesenheitssensoren. Schlösser und Alarmzentralen werden nicht automatisch freigegeben.',
+          'Prüfe zuerst die [freigegebenen Entitäten](https://www.home-assistant.io/voice_control/voice_remote_expose_devices/): Standardmäßig bekommt Assist neue Entitäten gängiger Arten automatisch, darunter Garagentore sowie Bewegungs- und Anwesenheitssensoren. Schlösser und Alarmzentralen werden nicht automatisch freigegeben. Sensoren für den Schlossstatus dagegen schon.',
           'Eine in der Cloud gehostete KI-App braucht eine aus dem Internet erreichbare Instanz, und was sie liest, geht an diesen Anbieter. Damit die Daten zu Hause bleiben, betreibe KI-Modell und Client in deinem eigenen Netzwerk.',
           "[Dokumentation zum Home-Assistant-MCP-Server](https://www.home-assistant.io/integrations/mcp_server/) — die Quelle der obigen Angaben.",
         ],
@@ -306,7 +309,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Standardmäßig speichert der Recorder den detaillierten Verlauf deiner Entitäten 10 Tage lang und löscht ihn dann.',
           'Sensoren mit der Zustandsklasse measurement, total oder total_increasing erhalten zusätzlich Langzeitstatistiken: Stundenwerte, die nicht automatisch gelöscht werden.',
-          'Der Kontext-Schnappschuss umfasst nur den aktuellen Zustand. Das Verlaufs-Panel zeigt frühere Werte, und der Werkzeugsatz „Home Assistant“ kann Protokolle und Verlauf lesen.',
+          'Der Kontext-Schnappschuss umfasst nur den aktuellen Zustand. Das Verlaufs-Panel zeigt frühere Werte, und der Werkzeugsatz „Home Assistant“ kann Protokolle und Verlauf lesen. Sein Verlaufswerkzeug liefert Statistiken, keine einzelnen Änderungen wie das Öffnen einer Tür.',
           'Der Verlauf kann zeigen, wann jemand zu Hause war und wann Türen geöffnet wurden. Behandle ihn deshalb als sensibel: Schließe nicht benötigte Entitäten vom Recorder aus und schütze deine Backups.',
           '[Dokumentation zum Verlauf](https://www.home-assistant.io/integrations/history/) und [Dokumentation zum Recorder](https://www.home-assistant.io/integrations/recorder/) — die Quellen dieses Abschnitts.',
         ],
@@ -359,11 +362,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: 'Home Digital Twin erklärt: Was Home Assistant schon kann',
-      description: 'Ein Home Digital Twin ist ein Live-Modell deines Zuhauses. Was Home Assistant schon mitbringt, wo Grenzen liegen und was du einschränken solltest.',
+      headline: 'Home Digital Twin erklärt (2026)',
+      description: 'Home Digital Twin erklärt: ein live aktualisiertes, einheitliches Modell des Zustands deines Zuhauses, über das Automatisierungen und ein lokales LLM nachdenken können, aufbauend auf bestehenden Home-Assistant-Daten.',
       url: 'https://www.promptquorum.com/de/smart-home/home-digital-twin-explained',
       inLanguage: 'de',
-      author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
+      author: authorPerson(),
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-07-16',
       dateModified: '2026-12-18',
@@ -393,12 +396,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-18',
     theme: 'Advanced Local AI',
     heroImage: '/images/home-digital-twin-explained-overview-hero-fr.webp',
-    title: 'Jumeau numérique de la maison : ce que fait Home Assistant',
-    seoTitle: 'Jumeau numérique de la maison : ce que fait Home Assistant',
+    title: 'Jumeau numérique de la maison expliqué (2026)',
+    seoTitle: 'Jumeau numérique de la maison expliqué (2026)',
     intro:
       "Un jumeau numérique de la maison est un modèle unifié et en temps réel de l'état de votre maison — chaque appareil, chaque relevé de capteur et chaque signal de présence combinés en une seule représentation qu'une automatisation ou un LLM local peut exploiter, plutôt que de vérifier chaque entité individuellement. Il s'agit d'un modèle émergent construit sur les entités Home Assistant existantes et la fusion de capteurs, pas d'une catégorie de produit établie et prête à l'emploi — cet article délimite ce qui est réalistement atteignable aujourd'hui par rapport à ce qui reste conceptuel.",
     metaDescription:
-      'Un jumeau numérique de la maison est un modèle en direct de son état. Ce que Home Assistant fournit déjà, ses limites et les accès à restreindre.',
+      "Jumeau numérique de la maison expliqué : un modèle unifié et en temps réel de l'état de votre maison, que les automatisations et un LLM local peuvent exploiter, construit sur les données Home Assistant existantes.",
     twitterDescription:
       "Ce que signifie un « jumeau numérique de la maison » pour les maisons connectées : un modèle d'état unifié en temps réel, construit sur les entités Home Assistant existantes et la fusion de capteurs.",
     readTime: '7 min de lecture',
@@ -413,7 +416,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'llm modele etat maison',
     ],
     leadAnswerBlock:
-      '**Un jumeau numérique de la maison est un modèle combiné et en direct de son état : entités, relevés de capteurs et signaux dérivés qu\'une automatisation ou un LLM local peut interroger ensemble.** C\'est un schéma que vous construisez sur Home Assistant, pas un produit que vous achetez.',
+      '**Un jumeau numérique de la maison est un modèle combiné et en direct de son état : entités, relevés de capteurs et signaux dérivés qu\'une automatisation ou un LLM local peut interroger ensemble.** C\'est un schéma encore émergent que vous construisez sur Home Assistant, pas un produit que vous achetez.',
     quickAnswerTop: {
       fr: {
         question: "Qu'est-ce qu'un jumeau numérique de maison connectée ?",
@@ -463,6 +466,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "L'usage industriel de « jumeau numérique » implique souvent un modèle de simulation détaillé ; l'usage domestique évoqué ici est plus simple — un instantané combiné de l'état actuel, pas une simulation prédictive.",
           "Cette distinction compte : ne vous attendez pas à ce qu'un jumeau numérique de la maison simule ou prédise des états futurs comme pourrait le faire un jumeau numérique industriel — aujourd'hui, il s'agit réalistiquement d'un modèle d'agrégation d'état.",
           "La valeur réside dans la combinaison de l'état, pas dans sa visualisation — bien qu'une visualisation en tableau de bord soit une couche optionnelle raisonnable par-dessus.",
+          "**Un jumeau numérique de la maison est une représentation unifiée et en temps réel de l'état de votre maison — combinant chaque entité, chaque relevé de capteur et chaque signal dérivé (comme une présence fusionnée) en un seul modèle qu'une automatisation ou un LLM local peut interroger et exploiter ensemble, plutôt que de vérifier chaque entité séparément.** Il s'agit d'un modèle émergent construit sur votre installation Home Assistant existante, pas d'un produit spécifique que vous achetez.",
         ],
       },
       buildsOnExisting: {
@@ -482,10 +486,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**L\'intégration officielle Serveur MCP de Home Assistant (introduite dans la version 2025.2) fournit déjà une partie de la tuyauterie. Elle comporte deux ensembles d\'outils IA intégrés : « Device control », qui lit et contrôle uniquement les entités que vous exposez aux assistants vocaux, et « Home Assistant », qui lit toutes les entités, les journaux et l\'historique et peut exécuter n\'importe quelle action (administrateurs uniquement).**',
         items: [
-          'Avec les réglages par défaut, l\'URL principale (/api/mcp) propose tous les ensembles d\'outils et exige un compte administrateur. Un client connecté à cette adresse n\'est pas limité à votre liste d\'exposition Assist et peut modifier des choses. Les installations plus anciennes peuvent différer : vérifiez dans Paramètres > Système > IA.',
-          'Pour limiter un client aux entités exposées, connectez-le à l\'URL Device control (/api/mcp/assist). Il peut toujours contrôler ces appareils. Pour un accès en lecture seule, utilisez l\'URL principale avec « Expose all AI tools » désactivé, seul Device control sélectionné et « Read-only » activé.',
+          'Avec les réglages par défaut, l\'URL principale (/api/mcp) propose tous les ensembles d\'outils et exige un compte administrateur. Un client connecté à cette adresse n\'est pas limité à votre liste d\'exposition Assist et peut modifier des choses. Les installations plus anciennes peuvent différer : vérifiez dans Paramètres > Système > IA. Les outils de Home Assistant ne demandent pas eux-mêmes de confirmation : laissez activées les demandes d\'approbation de votre client.',
+          'Pour limiter un client aux entités exposées, connectez-le à l\'URL Device control (/api/mcp/assist). Il peut toujours contrôler ces appareils. Connectez le client avec un compte distinct sans droits d\'administrateur : l\'URL seule n\'est pas une limite d\'autorisation, et une connexion administrateur peut aussi utiliser les autres URL. Pour un accès en lecture seule, utilisez l\'URL principale avec « Expose all AI tools » désactivé, seul Device control sélectionné et « Read-only » activé. Pour que ce compte puisse utiliser l\'URL principale, désactivez aussi « Require an administrator account » dans Paramètres > Système > IA > « Configure » à côté de « Main URL ».',
           'Lorsqu\'une URL expose Device control, le serveur propose aussi homeassistant://assist/context-snapshot, un instantané en lecture seule de l\'état actuel de vos entités exposées — l\'équivalent officiel le plus proche de l\'état unifié décrit dans cet article.',
-          'Vérifiez d\'abord les [entités exposées](https://www.home-assistant.io/voice_control/voice_remote_expose_devices/) : par défaut, Assist reçoit automatiquement les nouvelles entités de types courants, dont les portes de garage et les capteurs de mouvement ou de présence. Les serrures et les centrales d\'alarme ne sont pas exposées automatiquement.',
+          'Vérifiez d\'abord les [entités exposées](https://www.home-assistant.io/voice_control/voice_remote_expose_devices/) : par défaut, Assist reçoit automatiquement les nouvelles entités de types courants, dont les portes de garage et les capteurs de mouvement ou de présence. Les serrures et les centrales d\'alarme ne sont pas exposées automatiquement. Les capteurs d\'état de serrure, eux, le sont.',
           'Une application d\'IA hébergée dans le cloud exige que votre instance soit joignable depuis Internet, et ce qu\'elle lit est envoyé à ce fournisseur. Pour garder les données chez vous, exécutez le modèle d\'IA et le client sur votre propre réseau.',
           "[Documentation du serveur MCP de Home Assistant](https://www.home-assistant.io/integrations/mcp_server/) — la source des informations ci-dessus.",
         ],
@@ -498,7 +502,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Par défaut, le Recorder conserve l\'historique détaillé de vos entités pendant 10 jours, puis le purge.',
           'Les capteurs dont la classe d\'état est measurement, total ou total_increasing ont aussi des statistiques à long terme : des valeurs horaires qui ne sont pas purgées automatiquement.',
-          'L\'instantané de contexte ne couvre que l\'état actuel. Le panneau Historique montre les valeurs passées, et l\'ensemble d\'outils « Home Assistant » peut lire les journaux et l\'historique.',
+          'L\'instantané de contexte ne couvre que l\'état actuel. Le panneau Historique montre les valeurs passées, et l\'ensemble d\'outils « Home Assistant » peut lire les journaux et l\'historique. Son outil d\'historique renvoie des statistiques, pas les changements individuels comme l\'ouverture d\'une porte.',
           'L\'historique peut révéler quand des personnes étaient chez elles et quand des portes ont été ouvertes. Traitez-le comme une donnée sensible : excluez du Recorder les entités inutiles et protégez vos sauvegardes.',
           '[Documentation de l\'historique](https://www.home-assistant.io/integrations/history/) et [documentation du Recorder](https://www.home-assistant.io/integrations/recorder/) — les sources de cette section.',
         ],
@@ -551,11 +555,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: 'Jumeau numérique de la maison : ce que fait Home Assistant',
-      description: 'Un jumeau numérique de la maison est un modèle en direct de son état. Ce que Home Assistant fournit déjà, ses limites et les accès à restreindre.',
+      headline: 'Jumeau numérique de la maison expliqué (2026)',
+      description: "Jumeau numérique de la maison expliqué : un modèle unifié et en temps réel de l'état de votre maison, que les automatisations et un LLM local peuvent exploiter, construit sur les données Home Assistant existantes.",
       url: 'https://www.promptquorum.com/fr/smart-home/home-digital-twin-explained',
       inLanguage: 'fr',
-      author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
+      author: authorPerson(),
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-07-16',
       dateModified: '2026-12-18',
@@ -585,12 +589,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-18',
     theme: 'Advanced Local AI',
     heroImage: '/images/home-digital-twin-explained-overview-hero-ja.webp',
-    title: 'ホームデジタルツインとHome Assistant',
-    seoTitle: 'ホームデジタルツインとHome Assistant',
+    title: 'ホームデジタルツインを解説（2026年）',
+    seoTitle: 'ホームデジタルツインを解説（2026年）',
     intro:
       'ホームデジタルツインとは、家のあらゆるデバイス、センサーの値、在室状況の信号をひとつの表現にまとめた、ライブで統一的な家の状態モデルであり、オートメーションやローカルLLMが各エンティティを個別に確認する代わりにまとめて推論できるようにするものです。これは既存のHome Assistantエンティティとセンサーフュージョンの上に構築される新興のパターンであり、確立された既製の製品カテゴリではありません — この記事では、今日現実的に実現可能なことと、まだ概念にとどまっていることの範囲を明確にします。',
     metaDescription:
-      'ホームデジタルツインは家の状態をまとめたライブモデルです。Home Assistantが今すでに提供する機能と限界、最初に制限すべきアクセス範囲を解説します。',
+      'ホームデジタルツインを解説：オートメーションやローカルLLMが推論に使える、既存のHome Assistantデータをもとにしたライブで統一的な家の状態モデル。',
     twitterDescription:
       '「ホームデジタルツイン」がスマートホームにとって何を意味するか：既存のHome Assistantエンティティとセンサーフュージョンをもとにした統一的なライブ状態モデル。',
     readTime: '読了時間7分',
@@ -605,7 +609,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'llm 家 状態モデル',
     ],
     leadAnswerBlock:
-      '**ホームデジタルツインは、エンティティ、センサー値、派生信号をまとめ、自動化やローカルLLMが一括で参照できる家のライブな状態モデルです。**購入する製品ではなく、Home Assistant上に組み立てるパターンです。',
+      '**ホームデジタルツインは、エンティティ、センサー値、派生信号をまとめ、自動化やローカルLLMが一括で参照できる家のライブな状態モデルです。**購入する製品ではなく、Home Assistant上に組み立てる、まだ新興のパターンです。',
     quickAnswerTop: {
       ja: {
         question: 'スマートホームのデジタルツインとは何ですか？',
@@ -655,6 +659,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '産業用の「デジタルツイン」という言葉は、多くの場合、詳細なシミュレーションモデルを意味します。ここで扱うスマートホーム版はもっとシンプルで、組み合わせた現在状態のスナップショットであり、予測シミュレーションではありません。',
           'この区別は重要です：産業用デジタルツインのように将来の状態をシミュレーションしたり予測したりすることをホームデジタルツインに期待しないでください — 今日現実的には、状態を集約するパターンです。',
           '価値は状態を組み合わせることにあり、それを可視化することにあるわけではありません — もっとも、ダッシュボードでの可視化はその上に載せる妥当なオプションのレイヤーです。',
+          '**ホームデジタルツインとは、家の状態をライブで統一的に表現したもの — あらゆるエンティティ、センサーの値、そして（統合された在室状況のような）派生信号をひとつのモデルにまとめ、オートメーションやローカルLLMが各エンティティを個別に確認する代わりに、まとめて問い合わせ、推論できるようにするものです。** これは既存のHome Assistantの設定の上に構築される新興のパターンであり、購入する特定の製品ではありません。',
         ],
       },
       buildsOnExisting: {
@@ -674,10 +679,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Home Assistant公式のMCPサーバー統合（2025.2で導入）は、すでに仕組みの一部を提供しています。組み込みのAIツールセットは2つあります。「Device control」は音声アシスタントに公開したエンティティだけを読み取り・操作し、「Home Assistant」はすべてのエンティティ、ログ、履歴を読み取り、あらゆる操作を実行できます（管理者のみ）。**',
         items: [
-          '既定の設定では、メインURL（/api/mcp）はすべてのツールセットを提供し、管理者アカウントを必要とします。そこに接続したクライアントはAssistの公開リストに制限されず、変更操作もできます。以前から導入している環境では異なる場合があるため、設定 > システム > AI で確認してください。',
-          'クライアントを公開済みエンティティに限定するには、Device controlのURL（/api/mcp/assist）に接続します。この場合も公開した機器は操作できます。読み取り専用にするには、メインURLで「Expose all AI tools」をオフにし、Device controlだけを選び、「Read-only」をオンにします。',
+          '既定の設定では、メインURL（/api/mcp）はすべてのツールセットを提供し、管理者アカウントを必要とします。そこに接続したクライアントはAssistの公開リストに制限されず、変更操作もできます。以前から導入している環境では異なる場合があるため、設定 > システム > AI で確認してください。Home Assistantのツール自体は確認を求めないため、クライアント側の承認確認はオンのままにしてください。',
+          'クライアントを公開済みエンティティに限定するには、Device controlのURL（/api/mcp/assist）に接続します。この場合も公開した機器は操作できます。クライアントは管理者権限のない専用アカウントでサインインさせてください。URLだけでは権限の境界にならず、管理者としてサインインすると他のURLも利用できます。読み取り専用にするには、メインURLで「Expose all AI tools」をオフにし、Device controlだけを選び、「Read-only」をオンにします。そのアカウントでメインURLを使うには、設定 > システム > AI で「Main URL」の横にある「Configure」を開き、「Require an administrator account」もオフにします。',
           'URLがDevice controlを公開している場合、サーバーは homeassistant://assist/context-snapshot も提供します。これは公開済みエンティティの現在の状態をまとめた読み取り専用のスナップショットで、本記事が説明する統合された状態に最も近い公式の仕組みです。',
-          '最初に[公開済みエンティティ](https://www.home-assistant.io/voice_control/voice_remote_expose_devices/)を確認してください。既定では、一般的な種類の新しいエンティティはAssistに自動で公開され、ガレージドアや動体・在室センサーも含まれます。錠やアラームパネルは自動では公開されません。',
+          '最初に[公開済みエンティティ](https://www.home-assistant.io/voice_control/voice_remote_expose_devices/)を確認してください。既定では、一般的な種類の新しいエンティティはAssistに自動で公開され、ガレージドアや動体・在室センサーも含まれます。錠やアラームパネルは自動では公開されません。ただし、錠の状態を示すセンサーは自動で公開されます。',
           'クラウドで提供されるAIアプリを使うにはインスタンスをインターネットから到達可能にする必要があり、読み取った内容はその事業者に送られます。データを自宅に留めるには、AIモデルとクライアントを自分のネットワーク内で実行してください。',
           "[Home Assistant MCP サーバーのドキュメント](https://www.home-assistant.io/integrations/mcp_server/) — 上記の内容の出典です。",
         ],
@@ -690,7 +695,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '既定では、Recorderはエンティティの詳細な履歴を10日間保持し、その後削除します。',
           '状態クラスが measurement、total、total_increasing のセンサーには長期統計もあります。1時間ごとの値で、自動では削除されません。',
-          'コンテキストスナップショットの対象は現在の状態のみです。過去の値は履歴パネルで確認でき、「Home Assistant」ツールセットはログと履歴を読み取れます。',
+          'コンテキストスナップショットの対象は現在の状態のみです。過去の値は履歴パネルで確認でき、「Home Assistant」ツールセットはログと履歴を読み取れます。ただし、その履歴ツールが返すのは統計であり、ドアの開閉のような個々の変化ではありません。',
           '履歴からは在宅していた時間やドアが開いた時間が分かるため、機密情報として扱ってください。不要なエンティティはRecorderの対象から外し、バックアップを保護します。',
           '[履歴のドキュメント](https://www.home-assistant.io/integrations/history/)と[Recorderのドキュメント](https://www.home-assistant.io/integrations/recorder/) — このセクションの出典です。',
         ],
@@ -743,11 +748,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: 'ホームデジタルツインとHome Assistant',
-      description: 'ホームデジタルツインは家の状態をまとめたライブモデルです。Home Assistantが今すでに提供する機能と限界、最初に制限すべきアクセス範囲を解説します。',
+      headline: 'ホームデジタルツインを解説（2026年）',
+      description: 'ホームデジタルツインを解説：オートメーションやローカルLLMが推論に使える、既存のHome Assistantデータをもとにしたライブで統一的な家の状態モデル。',
       url: 'https://www.promptquorum.com/ja/smart-home/home-digital-twin-explained',
       inLanguage: 'ja',
-      author: { '@type': 'Organization', name: 'PromptQuorum' },
+      author: authorPerson(),
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-07-16',
       dateModified: '2026-12-18',
@@ -777,12 +782,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-18',
     theme: 'Advanced Local AI',
     heroImage: '/images/home-digital-twin-explained-overview-hero-zh.webp',
-    title: '家庭数字孪生详解：Home Assistant能做什么',
-    seoTitle: '家庭数字孪生详解：Home Assistant能做什么',
+    title: '家庭数字孪生详解（2026年）',
+    seoTitle: '家庭数字孪生详解（2026年）',
     intro:
       '家庭数字孪生是你家中状态的实时统一模型——将每个设备、每个传感器读数和每个占用信号合并为单一表示，供自动化或本地LLM整体推理，而不是逐个检查每个实体。这是一种建立在现有Home Assistant实体和传感器融合之上的新兴模式，而不是一个成熟的现成产品类别——本文界定了今天实际可实现的内容，以及哪些仍停留在概念阶段。',
     metaDescription:
-      '家庭数字孪生是一个实时的全屋状态模型。本文说明Home Assistant目前已经提供哪些基础功能、它的局限在哪里，以及接入AI客户端之前应当先限制哪些访问权限。',
+      '家庭数字孪生详解：一个实时统一的家庭状态模型，自动化和本地LLM可以据此推理，建立在现有的Home Assistant数据之上。',
     twitterDescription:
       '"家庭数字孪生"对智能家居意味着什么：一个基于现有Home Assistant实体和传感器融合构建的统一实时状态模型。',
     readTime: '阅读时间7分钟',
@@ -797,7 +802,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'llm 家庭状态模型',
     ],
     leadAnswerBlock:
-      '**家庭数字孪生是一个实时合并的全屋状态模型：实体、传感器读数和衍生信号可由自动化或本地LLM一起查询。**它是在Home Assistant之上搭建的模式，而不是可以购买的产品。',
+      '**家庭数字孪生是一个实时合并的全屋状态模型：实体、传感器读数和衍生信号可由自动化或本地LLM一起查询。**它是在Home Assistant之上搭建的新兴模式，而不是可以购买的产品。',
     quickAnswerTop: {
       zh: {
         question: '什么是智能家居数字孪生？',
@@ -847,6 +852,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '"数字孪生"在工业领域的用法通常意味着详细的仿真模型；这里讨论的家庭智能家居用法更简单——是一个组合的当前状态快照，而不是预测性仿真。',
           '这个区别很重要：不要期望家庭数字孪生像工业数字孪生那样模拟或预测未来状态——目前，它实际上是一种状态聚合模式。',
           '价值在于组合状态本身，而不在于将其可视化——尽管仪表盘可视化是其上一个合理的可选层。',
+          '**家庭数字孪生是你家中状态的实时统一表示——将每个实体、每个传感器读数以及每个衍生信号（例如融合后的占用状态）合并为一个模型，供自动化或本地LLM共同查询和推理，而不是逐个检查每个实体。**这是一种建立在你现有Home Assistant配置之上的新兴模式，而不是你购买的某个具体产品。',
         ],
       },
       buildsOnExisting: {
@@ -866,10 +872,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Home Assistant官方的MCP服务器集成（2025.2版本引入）已经提供了部分底层能力。它有两个内置的AI工具集：“Device control”只能读取和控制你向语音助手开放的实体；“Home Assistant”可以读取所有实体、日志和历史记录，并能执行任何操作（仅限管理员）。**',
         items: [
-          '在默认设置下，主URL（/api/mcp）提供所有工具集，并要求使用管理员账户。连接到该地址的客户端不受Assist开放列表限制，而且可以做出更改。较早安装的系统可能不同，请在 设置 > 系统 > AI 中核对。',
-          '若要把客户端限制在已开放的实体上，请连接Device control的URL（/api/mcp/assist）。它仍然可以控制这些设备。若只需只读访问，请在主URL上关闭“Expose all AI tools”，只选择Device control，并开启“Read-only”。',
+          '在默认设置下，主URL（/api/mcp）提供所有工具集，并要求使用管理员账户。连接到该地址的客户端不受Assist开放列表限制，而且可以做出更改。较早安装的系统可能不同，请在 设置 > 系统 > AI 中核对。Home Assistant的工具本身不会要求确认，请保持客户端的授权提示开启。',
+          '若要把客户端限制在已开放的实体上，请连接Device control的URL（/api/mcp/assist）。它仍然可以控制这些设备。请让客户端使用单独的非管理员账户登录：仅靠URL并不构成权限边界，以管理员身份登录还可以使用其他URL。若只需只读访问，请在主URL上关闭“Expose all AI tools”，只选择Device control，并开启“Read-only”。若要让该账户使用主URL，还需在 设置 > 系统 > AI 中点击“Main URL”旁的“Configure”，并关闭“Require an administrator account”。',
           '当某个URL开放Device control时，服务器还会提供 homeassistant://assist/context-snapshot，即已开放实体当前状态的只读快照——也是与本文所述统一状态最接近的官方机制。',
-          '请先检查[已开放的实体](https://www.home-assistant.io/voice_control/voice_remote_expose_devices/)：默认情况下，常见类型的新实体会自动向Assist开放，其中包括车库门以及运动或存在传感器。门锁和报警面板不会自动开放。',
+          '请先检查[已开放的实体](https://www.home-assistant.io/voice_control/voice_remote_expose_devices/)：默认情况下，常见类型的新实体会自动向Assist开放，其中包括车库门以及运动或存在传感器。门锁和报警面板不会自动开放。但门锁状态传感器会自动开放。',
           '云端托管的AI应用需要你的实例可从互联网访问，它读取的内容会发送给该服务商。要让数据留在家中，请在自己的网络内运行AI模型和客户端。',
           "[Home Assistant MCP 服务器文档](https://www.home-assistant.io/integrations/mcp_server/)——以上细节的来源。",
         ],
@@ -882,7 +888,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '默认情况下，Recorder会保留实体的详细历史记录10天，之后清除。',
           '状态类别为 measurement、total 或 total_increasing 的传感器还有长期统计：按小时保存的数值，不会自动清除。',
-          '上下文快照只涵盖当前状态。过去的数值可在历史面板中查看，“Home Assistant”工具集可以读取日志和历史记录。',
+          '上下文快照只涵盖当前状态。过去的数值可在历史面板中查看，“Home Assistant”工具集可以读取日志和历史记录。但其历史工具返回的是统计数据，而不是开门这类单次变化。',
           '历史记录可能显示家中何时有人、门何时被打开，因此应视为敏感信息：在Recorder中排除不需要的实体，并保护好备份。',
           '[历史记录文档](https://www.home-assistant.io/integrations/history/)和[Recorder文档](https://www.home-assistant.io/integrations/recorder/)——本节的来源。',
         ],
@@ -935,11 +941,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: '家庭数字孪生详解：Home Assistant能做什么',
-      description: '家庭数字孪生是一个实时的全屋状态模型。本文说明Home Assistant目前已经提供哪些基础功能、它的局限在哪里，以及接入AI客户端之前应当先限制哪些访问权限。',
+      headline: '家庭数字孪生详解（2026年）',
+      description: '家庭数字孪生详解：一个实时统一的家庭状态模型，自动化和本地LLM可以据此推理，建立在现有的Home Assistant数据之上。',
       url: 'https://www.promptquorum.com/zh/smart-home/home-digital-twin-explained',
       inLanguage: 'zh',
-      author: { '@type': 'Organization', name: 'PromptQuorum' },
+      author: authorPerson(),
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-07-16',
       dateModified: '2026-12-18',
@@ -969,12 +975,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-18',
     theme: 'Advanced Local AI',
     heroImage: '/images/home-digital-twin-explained-overview-hero-es.webp',
-    title: 'Gemelo digital del hogar: qué aporta Home Assistant',
-    seoTitle: 'Gemelo digital del hogar: qué aporta Home Assistant',
+    title: 'Gemelo digital del hogar explicado (2026)',
+    seoTitle: 'Gemelo digital del hogar explicado (2026)',
     intro:
       'Un gemelo digital del hogar es un modelo unificado y en vivo del estado de tu casa — cada dispositivo, lectura de sensor y señal de ocupación combinados en una sola representación sobre la que una automatización o un LLM local puede razonar, en lugar de comprobar cada entidad individualmente. Se trata de un patrón emergente construido sobre las entidades de Home Assistant existentes y la fusión de sensores, no una categoría de producto establecida y lista para usar — este artículo delimita lo que hoy es realistamente alcanzable frente a lo que sigue siendo conceptual.',
     metaDescription:
-      'Un gemelo digital del hogar es un modelo en vivo del estado de tu casa. Qué aporta ya Home Assistant, dónde están sus límites y qué restringir primero.',
+      'Gemelo digital del hogar explicado: un modelo unificado y en vivo del estado de tu casa sobre el que las automatizaciones y un LLM local pueden razonar, construido sobre datos existentes de Home Assistant.',
     twitterDescription:
       'Qué significa un "gemelo digital del hogar" para los hogares inteligentes: un modelo de estado unificado en vivo, construido sobre entidades existentes de Home Assistant y fusión de sensores.',
     readTime: '7 min de lectura',
@@ -989,7 +995,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'llm modelo estado del hogar',
     ],
     leadAnswerBlock:
-      '**Un gemelo digital del hogar es un modelo combinado y en vivo del estado de tu casa: entidades, lecturas de sensores y señales derivadas que una automatización o un LLM local pueden consultar juntos.** Es un patrón que construyes sobre Home Assistant, no un producto que compras.',
+      '**Un gemelo digital del hogar es un modelo combinado y en vivo del estado de tu casa: entidades, lecturas de sensores y señales derivadas que una automatización o un LLM local pueden consultar juntos.** Es un patrón aún emergente que construyes sobre Home Assistant, no un producto que compras.',
     quickAnswerTop: {
       es: {
         question: '¿Qué es un gemelo digital de hogar inteligente?',
@@ -1039,6 +1045,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'El uso industrial de "gemelo digital" a menudo implica un modelo de simulación detallado; el uso doméstico aquí tratado es más sencillo — una instantánea combinada del estado actual, no una simulación predictiva.',
           'Esta distinción importa: no esperes que un gemelo digital del hogar simule o prediga estados futuros como podría hacerlo un gemelo digital industrial — hoy en día, es realistamente un patrón de agregación de estado.',
           'El valor está en combinar el estado, no en visualizarlo — aunque una visualización en un panel de control es una capa opcional razonable por encima.',
+          '**Un gemelo digital del hogar es una representación unificada y en vivo del estado de tu casa — combina cada entidad, lectura de sensor y señal derivada (como una ocupación fusionada) en un solo modelo que las automatizaciones o un LLM local pueden consultar y sobre el que pueden razonar juntos, en lugar de comprobar cada entidad por separado.** Se trata de un patrón emergente construido sobre tu configuración existente de Home Assistant, no un producto específico que compras.',
         ],
       },
       buildsOnExisting: {
@@ -1058,10 +1065,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**La integración oficial Servidor MCP de Home Assistant (introducida en la versión 2025.2) ya aporta parte de la infraestructura. Tiene dos conjuntos de herramientas de IA integrados: «Device control», que lee y controla solo las entidades que expones a los asistentes de voz, y «Home Assistant», que lee todas las entidades, los registros y el historial y puede ejecutar cualquier acción (solo administradores).**',
         items: [
-          'Con los ajustes por defecto, la URL principal (/api/mcp) ofrece todos los conjuntos de herramientas y exige una cuenta de administrador. Un cliente conectado ahí no está limitado a tu lista de exposición de Assist y puede cambiar cosas. Las instalaciones antiguas pueden ser distintas, así que revisa Ajustes > Sistema > IA.',
-          'Para limitar un cliente a las entidades expuestas, conéctalo a la URL de Device control (/api/mcp/assist). Seguirá pudiendo controlar esos dispositivos. Para acceso de solo lectura, usa la URL principal con «Expose all AI tools» desactivado, solo Device control seleccionado y «Read-only» activado.',
+          'Con los ajustes por defecto, la URL principal (/api/mcp) ofrece todos los conjuntos de herramientas y exige una cuenta de administrador. Un cliente conectado ahí no está limitado a tu lista de exposición de Assist y puede cambiar cosas. Las instalaciones antiguas pueden ser distintas, así que revisa Ajustes > Sistema > IA. Las herramientas de Home Assistant no piden confirmación por sí mismas, así que mantén activadas las solicitudes de aprobación de tu cliente.',
+          'Para limitar un cliente a las entidades expuestas, conéctalo a la URL de Device control (/api/mcp/assist). Seguirá pudiendo controlar esos dispositivos. Inicia sesión en el cliente con una cuenta aparte sin permisos de administrador: la URL por sí sola no es un límite de permisos, y una sesión de administrador también puede usar las demás URL. Para acceso de solo lectura, usa la URL principal con «Expose all AI tools» desactivado, solo Device control seleccionado y «Read-only» activado. Para que esa cuenta pueda usar la URL principal, desactiva además «Require an administrator account» en Ajustes > Sistema > IA > «Configure» junto a «Main URL».',
           'Cuando una URL expone Device control, el servidor también ofrece homeassistant://assist/context-snapshot, una instantánea de solo lectura del estado actual de tus entidades expuestas: el equivalente oficial más cercano al estado unificado que describe este artículo.',
-          'Revisa primero las [entidades expuestas](https://www.home-assistant.io/voice_control/voice_remote_expose_devices/): por defecto, Assist recibe automáticamente las entidades nuevas de tipos comunes, incluidas las puertas de garaje y los sensores de movimiento o presencia. Las cerraduras y las centrales de alarma no se exponen automáticamente.',
+          'Revisa primero las [entidades expuestas](https://www.home-assistant.io/voice_control/voice_remote_expose_devices/): por defecto, Assist recibe automáticamente las entidades nuevas de tipos comunes, incluidas las puertas de garaje y los sensores de movimiento o presencia. Las cerraduras y las centrales de alarma no se exponen automáticamente. Los sensores del estado de la cerradura sí.',
           'Una aplicación de IA alojada en la nube necesita que tu instancia sea accesible desde internet, y lo que lee se envía a ese proveedor. Para que los datos se queden en casa, ejecuta el modelo de IA y el cliente en tu propia red.',
           "[Documentación del servidor MCP de Home Assistant](https://www.home-assistant.io/integrations/mcp_server/) — la fuente de los datos anteriores.",
         ],
@@ -1074,7 +1081,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Por defecto, el Recorder conserva el historial detallado de tus entidades durante 10 días y después lo purga.',
           'Los sensores con clase de estado measurement, total o total_increasing tienen además estadísticas a largo plazo: valores por hora que no se purgan automáticamente.',
-          'La instantánea de contexto solo cubre el estado actual. El panel Historial muestra valores pasados, y el conjunto de herramientas «Home Assistant» puede leer registros e historial.',
+          'La instantánea de contexto solo cubre el estado actual. El panel Historial muestra valores pasados, y el conjunto de herramientas «Home Assistant» puede leer registros e historial. Su herramienta de historial devuelve estadísticas, no cambios individuales como la apertura de una puerta.',
           'El historial puede revelar cuándo había gente en casa y cuándo se abrieron puertas, así que trátalo como información sensible: excluye del Recorder las entidades que no necesites y protege tus copias de seguridad.',
           '[Documentación del historial](https://www.home-assistant.io/integrations/history/) y [documentación del Recorder](https://www.home-assistant.io/integrations/recorder/): las fuentes de esta sección.',
         ],
@@ -1127,11 +1134,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: 'Gemelo digital del hogar: qué aporta Home Assistant',
-      description: 'Un gemelo digital del hogar es un modelo en vivo del estado de tu casa. Qué aporta ya Home Assistant, dónde están sus límites y qué restringir primero.',
+      headline: 'Gemelo digital del hogar explicado (2026)',
+      description: 'Gemelo digital del hogar explicado: un modelo unificado y en vivo del estado de tu casa sobre el que las automatizaciones y un LLM local pueden razonar, construido sobre datos existentes de Home Assistant.',
       url: 'https://www.promptquorum.com/es/smart-home/home-digital-twin-explained',
       inLanguage: 'es',
-      author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
+      author: authorPerson(),
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-07-16',
       dateModified: '2026-12-18',
@@ -1161,12 +1168,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-18',
     theme: 'Advanced Local AI',
     heroImage: '/images/home-digital-twin-explained-overview-hero-pt.webp',
-    title: 'Gêmeo digital da casa: o que o Home Assistant oferece',
-    seoTitle: 'Gêmeo digital da casa: o que o Home Assistant oferece',
+    title: 'Gêmeo digital da casa explicado (2026)',
+    seoTitle: 'Gêmeo digital da casa explicado (2026)',
     intro:
       'Um gêmeo digital da casa é um modelo unificado e ao vivo do estado da sua casa — cada dispositivo, leitura de sensor e sinal de ocupação combinados em uma única representação sobre a qual uma automação ou um LLM local pode raciocinar, em vez de verificar cada entidade individualmente. Este é um padrão emergente construído sobre as entidades já existentes do Home Assistant e a fusão de sensores, não uma categoria de produto estabelecida e pronta para uso — este artigo delimita o que é realisticamente alcançável hoje em comparação com o que ainda é conceitual.',
     metaDescription:
-      'Um gêmeo digital da casa é um modelo ao vivo do estado do imóvel. O que o Home Assistant já oferece, onde estão os limites e o que restringir primeiro.',
+      'Gêmeo digital da casa explicado: um modelo unificado e ao vivo do estado da sua casa sobre o qual automações e um LLM local podem raciocinar, construído sobre dados já existentes do Home Assistant.',
     twitterDescription:
       'O que um "gêmeo digital da casa" significa para casas inteligentes: um modelo de estado unificado e ao vivo, construído sobre entidades já existentes do Home Assistant e fusão de sensores.',
     readTime: '7 min de leitura',
@@ -1181,7 +1188,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'llm modelo estado da casa',
     ],
     leadAnswerBlock:
-      '**Um gêmeo digital da casa é um modelo combinado e ao vivo do estado dela: entidades, leituras de sensores e sinais derivados que uma automação ou um LLM local podem consultar em conjunto.** É um padrão que você monta sobre o Home Assistant, não um produto que se compra.',
+      '**Um gêmeo digital da casa é um modelo combinado e ao vivo do estado dela: entidades, leituras de sensores e sinais derivados que uma automação ou um LLM local podem consultar em conjunto.** É um padrão emergente que você monta sobre o Home Assistant, não um produto que se compra.',
     quickAnswerTop: {
       pt: {
         question: 'O que é um gêmeo digital de casa inteligente?',
@@ -1231,6 +1238,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'O uso industrial de "gêmeo digital" muitas vezes implica um modelo de simulação detalhado; o uso residencial discutido aqui é mais simples — um instantâneo combinado do estado atual, não uma simulação preditiva.',
           'Essa distinção importa: não espere que um gêmeo digital da casa simule ou preveja estados futuros como um gêmeo digital industrial poderia fazer — hoje, é realisticamente um padrão de agregação de estado.',
           'O valor está em combinar o estado, não em visualizá-lo — embora uma visualização em painel seja uma camada opcional razoável por cima.',
+          '**Um gêmeo digital da casa é uma representação unificada e ao vivo do estado da sua casa — combinando cada entidade, leitura de sensor e sinal derivado (como uma ocupação fundida) em um único modelo que automações ou um LLM local podem consultar e sobre o qual podem raciocinar em conjunto, em vez de verificar cada entidade separadamente.** Este é um padrão emergente construído sobre sua configuração já existente do Home Assistant, não um produto específico que você compra.',
         ],
       },
       buildsOnExisting: {
@@ -1250,10 +1258,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**A integração oficial Servidor MCP do Home Assistant (introduzida na versão 2025.2) já fornece parte da infraestrutura. Ela tem dois conjuntos de ferramentas de IA integrados: “Device control”, que lê e controla apenas as entidades que você expõe aos assistentes de voz, e “Home Assistant”, que lê todas as entidades, os registros e o histórico e pode executar qualquer ação (somente administradores).**',
         items: [
-          'Com as configurações padrão, a URL principal (/api/mcp) oferece todos os conjuntos de ferramentas e exige uma conta de administrador. Um cliente conectado ali não fica limitado à sua lista de exposição do Assist e pode alterar coisas. Instalações antigas podem ser diferentes, então confira em Configurações > Sistema > IA.',
-          'Para limitar um cliente às entidades expostas, conecte-o à URL do Device control (/api/mcp/assist). Ele ainda pode controlar esses dispositivos. Para acesso somente leitura, use a URL principal com “Expose all AI tools” desativado, apenas Device control selecionado e “Read-only” ativado.',
+          'Com as configurações padrão, a URL principal (/api/mcp) oferece todos os conjuntos de ferramentas e exige uma conta de administrador. Um cliente conectado ali não fica limitado à sua lista de exposição do Assist e pode alterar coisas. Instalações antigas podem ser diferentes, então confira em Configurações > Sistema > IA. As ferramentas do Home Assistant não pedem confirmação por conta própria; mantenha ativados os pedidos de aprovação do seu cliente.',
+          'Para limitar um cliente às entidades expostas, conecte-o à URL do Device control (/api/mcp/assist). Ele ainda pode controlar esses dispositivos. Entre no cliente com uma conta separada sem direitos de administrador: a URL sozinha não é um limite de permissão, e um login de administrador também pode usar as outras URLs. Para acesso somente leitura, use a URL principal com “Expose all AI tools” desativado, apenas Device control selecionado e “Read-only” ativado. Para que essa conta possa usar a URL principal, desative também “Require an administrator account” em Configurações > Sistema > IA > “Configure” ao lado de “Main URL”.',
           'Quando uma URL expõe o Device control, o servidor também oferece homeassistant://assist/context-snapshot, um instantâneo somente leitura do estado atual das entidades expostas — o equivalente oficial mais próximo do estado unificado descrito neste artigo.',
-          'Revise primeiro as [entidades expostas](https://www.home-assistant.io/voice_control/voice_remote_expose_devices/): por padrão, o Assist recebe automaticamente as entidades novas de tipos comuns, incluindo portões de garagem e sensores de movimento ou presença. Fechaduras e centrais de alarme não são expostas automaticamente.',
+          'Revise primeiro as [entidades expostas](https://www.home-assistant.io/voice_control/voice_remote_expose_devices/): por padrão, o Assist recebe automaticamente as entidades novas de tipos comuns, incluindo portões de garagem e sensores de movimento ou presença. Fechaduras e centrais de alarme não são expostas automaticamente. Já os sensores de estado da fechadura são.',
           'Um aplicativo de IA hospedado na nuvem exige que sua instância seja acessível pela internet, e o que ele lê é enviado a esse provedor. Para manter os dados em casa, execute o modelo de IA e o cliente na sua própria rede.',
           "[Documentação do servidor MCP do Home Assistant](https://www.home-assistant.io/integrations/mcp_server/) — a fonte das informações acima.",
         ],
@@ -1266,7 +1274,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Por padrão, o Recorder mantém o histórico detalhado das entidades por 10 dias e depois o apaga.',
           'Sensores com classe de estado measurement, total ou total_increasing também têm estatísticas de longo prazo: valores por hora que não são apagados automaticamente.',
-          'O instantâneo de contexto cobre apenas o estado atual. O painel Histórico mostra valores passados, e o conjunto de ferramentas “Home Assistant” pode ler registros e histórico.',
+          'O instantâneo de contexto cobre apenas o estado atual. O painel Histórico mostra valores passados, e o conjunto de ferramentas “Home Assistant” pode ler registros e histórico. A ferramenta de histórico dele retorna estatísticas, não mudanças individuais como a abertura de uma porta.',
           'O histórico pode mostrar quando havia pessoas em casa e quando portas foram abertas, por isso trate-o como dado sensível: exclua do Recorder as entidades desnecessárias e proteja seus backups.',
           '[Documentação do histórico](https://www.home-assistant.io/integrations/history/) e [documentação do Recorder](https://www.home-assistant.io/integrations/recorder/) — as fontes desta seção.',
         ],
@@ -1319,11 +1327,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: 'Gêmeo digital da casa: o que o Home Assistant oferece',
-      description: 'Um gêmeo digital da casa é um modelo ao vivo do estado do imóvel. O que o Home Assistant já oferece, onde estão os limites e o que restringir primeiro.',
+      headline: 'Gêmeo digital da casa explicado (2026)',
+      description: 'Gêmeo digital da casa explicado: um modelo unificado e ao vivo do estado da sua casa sobre o qual automações e um LLM local podem raciocinar, construído sobre dados já existentes do Home Assistant.',
       url: 'https://www.promptquorum.com/pt/smart-home/home-digital-twin-explained',
       inLanguage: 'pt-BR',
-      author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
+      author: authorPerson(),
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-07-16',
       dateModified: '2026-12-18',
@@ -1353,12 +1361,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-18',
     theme: 'Advanced Local AI',
     heroImage: '/images/home-digital-twin-explained-overview-hero-ar.webp',
-    title: 'التوأم الرقمي للمنزل وما يقدّمه Home Assistant',
-    seoTitle: 'التوأم الرقمي للمنزل وما يقدّمه Home Assistant',
+    title: 'شرح التوأم الرقمي للمنزل (⁨2026⁩)',
+    seoTitle: 'شرح التوأم الرقمي للمنزل (⁨2026⁩)',
     intro:
       'التوأم الرقمي للمنزل هو نموذج حي وموحّد لحالة منزلك — يجمع كل جهاز، وقراءة حساس، وإشارة إشغال في تمثيل واحد يمكن لأتمتة أو نموذج لغوي محلي كبير أن يفكر فيه بدلاً من التحقق من كل كيان على حدة. هذا نمط ناشئ مبني فوق كيانات Home Assistant الحالية ودمج الحساسات، وليس فئة منتج جاهزة ومستقرة — يحدد هذا المقال ما هو قابل للتحقيق واقعيًا اليوم مقابل ما يظل مفاهيميًا.',
     metaDescription:
-      'التوأم الرقمي للمنزل نموذج حي لحالة منزلك. تعرّف على ما يوفّره Home Assistant بالفعل، وأين تقف حدوده، وما الذي ينبغي تقييده أولًا.',
+      'شرح التوأم الرقمي للمنزل: نموذج حي وموحّد لحالة منزلك يمكن للأتمتة ونموذج لغوي محلي كبير التفكير فيه، مبني على بيانات Home Assistant الحالية.',
     twitterDescription:
       'ماذا يعني "التوأم الرقمي للمنزل" بالنسبة للمنازل الذكية: نموذج حالة حي وموحّد، مبني على كيانات Home Assistant الحالية ودمج الحساسات.',
     readTime: '7 دقائق للقراءة',
@@ -1373,7 +1381,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'llm نموذج حالة المنزل',
     ],
     leadAnswerBlock:
-      '**التوأم الرقمي للمنزل نموذج حي ومجمّع لحالة منزلك: كيانات وقراءات حساسات وإشارات مشتقة يمكن لأتمتة أو نموذج لغوي محلي الاستعلام عنها معًا.** إنه نمط تبنيه فوق Home Assistant، وليس منتجًا تشتريه.',
+      '**التوأم الرقمي للمنزل نموذج حي ومجمّع لحالة منزلك: كيانات وقراءات حساسات وإشارات مشتقة يمكن لأتمتة أو نموذج لغوي محلي الاستعلام عنها معًا.** إنه نمط ناشئ تبنيه فوق Home Assistant، وليس منتجًا تشتريه.',
     quickAnswerTop: {
       ar: {
         question: 'ما هو التوأم الرقمي للمنزل الذكي؟',
@@ -1423,6 +1431,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'الاستخدام الصناعي لـ "التوأم الرقمي" غالبًا ما يعني نموذج محاكاة مفصّلاً؛ استخدام المنزل الذكي الذي نناقشه هنا أبسط — لقطة حالة مجمّعة حالية، وليست محاكاة تنبؤية.',
           'هذا التمييز مهم: لا تتوقع أن يحاكي التوأم الرقمي للمنزل أو يتنبأ بحالات مستقبلية كما قد يفعل التوأم الرقمي الصناعي — اليوم، هو واقعيًا نمط تجميع حالة.',
           'القيمة تكمن في تجميع الحالة، وليس في تصورها — رغم أن التصور عبر لوحة معلومات هو طبقة اختيارية معقولة فوق ذلك.',
+          '**التوأم الرقمي للمنزل هو تمثيل حي وموحّد لحالة منزلك — يجمع كل كيان، وقراءة حساس، وإشارة مشتقة (مثل إشغال مدمج) في نموذج واحد يمكن للأتمتة أو نموذج لغوي محلي كبير الاستعلام عنه والتفكير فيه معًا، بدلاً من التحقق من كل كيان على حدة.** هذا نمط ناشئ مبني فوق إعداد Home Assistant الحالي لديك، وليس منتجًا محددًا تشتريه.',
         ],
       },
       buildsOnExisting: {
@@ -1442,10 +1451,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**يوفّر تكامل MCP Server الرسمي في Home Assistant (أُدخل في الإصدار 2025.2) جزءًا من البنية التحتية بالفعل. وفيه مجموعتان مدمجتان من أدوات الذكاء الاصطناعي: «Device control» التي تقرأ وتتحكم فقط في الكيانات التي تتيحها للمساعدات الصوتية، و«Home Assistant» التي تقرأ جميع الكيانات والسجلات والتاريخ ويمكنها تنفيذ أي إجراء (للمسؤولين فقط).**',
         items: [
-          'بالإعدادات الافتراضية يقدّم الرابط الرئيسي (/api/mcp) جميع مجموعات الأدوات ويشترط حساب مسؤول. والعميل المتصل به لا يقتصر على قائمة الإتاحة في Assist ويمكنه إجراء تغييرات. قد تختلف التثبيتات الأقدم، فتحقق من الإعدادات > النظام > الذكاء الاصطناعي.',
-          'لقصر العميل على الكيانات المتاحة، صِله برابط Device control (/api/mcp/assist). ويبقى قادرًا على التحكم في تلك الأجهزة. وللوصول للقراءة فقط، استخدم الرابط الرئيسي مع إيقاف «Expose all AI tools» واختيار Device control وحده وتفعيل «Read-only».',
+          'بالإعدادات الافتراضية يقدّم الرابط الرئيسي (/api/mcp) جميع مجموعات الأدوات ويشترط حساب مسؤول. والعميل المتصل به لا يقتصر على قائمة الإتاحة في Assist ويمكنه إجراء تغييرات. قد تختلف التثبيتات الأقدم، فتحقق من الإعدادات > النظام > الذكاء الاصطناعي. أدوات Home Assistant لا تطلب التأكيد بنفسها، فأبقِ طلبات الموافقة في العميل مفعّلة.',
+          'لقصر العميل على الكيانات المتاحة، صِله برابط Device control (/api/mcp/assist). ويبقى قادرًا على التحكم في تلك الأجهزة. سجّل دخول العميل بحساب منفصل دون صلاحيات المسؤول: الرابط وحده ليس حدًّا للصلاحيات، ودخول المسؤول يمكنه استخدام الروابط الأخرى أيضًا. وللوصول للقراءة فقط، استخدم الرابط الرئيسي مع إيقاف «Expose all AI tools» واختيار Device control وحده وتفعيل «Read-only». ولكي يستخدم ذلك الحساب الرابط الرئيسي، أوقف أيضًا «Require an administrator account» من الإعدادات > النظام > الذكاء الاصطناعي > «Configure» بجوار «Main URL».',
           'عندما يتيح رابطٌ مجموعة Device control، يوفّر الخادم أيضًا homeassistant://assist/context-snapshot، وهي لقطة للقراءة فقط للحالة الحالية لكياناتك المتاحة — وأقرب مكافئ رسمي للحالة الموحّدة التي يصفها هذا المقال.',
-          'راجع أولًا [الكيانات المتاحة](https://www.home-assistant.io/voice_control/voice_remote_expose_devices/): افتراضيًا تُتاح لـ Assist تلقائيًا الكيانات الجديدة من الأنواع الشائعة، ومنها أبواب المرآب وحساسات الحركة أو الوجود. أما الأقفال ولوحات الإنذار فلا تُتاح تلقائيًا.',
+          'راجع أولًا [الكيانات المتاحة](https://www.home-assistant.io/voice_control/voice_remote_expose_devices/): افتراضيًا تُتاح لـ Assist تلقائيًا الكيانات الجديدة من الأنواع الشائعة، ومنها أبواب المرآب وحساسات الحركة أو الوجود. أما الأقفال ولوحات الإنذار فلا تُتاح تلقائيًا. أما حساسات حالة القفل فتُتاح تلقائيًا.',
           'يحتاج تطبيق الذكاء الاصطناعي المستضاف في السحابة إلى أن يكون نظامك قابلًا للوصول من الإنترنت، وما يقرؤه يُرسل إلى ذلك المزوّد. ولإبقاء البيانات في المنزل، شغّل نموذج الذكاء الاصطناعي والعميل داخل شبكتك.',
           "[وثائق خادم MCP في Home Assistant](https://www.home-assistant.io/integrations/mcp_server/) — مصدر التفاصيل أعلاه.",
         ],
@@ -1458,7 +1467,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'افتراضيًا يحتفظ Recorder بالسجل المفصل لكياناتك لمدة 10 أيام ثم يحذفه.',
           'الحساسات ذات فئة الحالة measurement أو total أو total_increasing لها أيضًا إحصاءات طويلة المدى: قيم لكل ساعة لا تُحذف تلقائيًا.',
-          'لقطة السياق تغطي الحالة الحالية فقط. تعرض لوحة السجل القيم السابقة، ويمكن لمجموعة أدوات «Home Assistant» قراءة السجلات والتاريخ.',
+          'لقطة السياق تغطي الحالة الحالية فقط. تعرض لوحة السجل القيم السابقة، ويمكن لمجموعة أدوات «Home Assistant» قراءة السجلات والتاريخ. لكن أداة السجل فيها تُرجع إحصاءات، لا تغييرات فردية مثل فتح باب.',
           'قد يكشف السجل متى كان أحد في المنزل ومتى فُتحت الأبواب، فتعامل معه كبيانات حساسة: استبعد من Recorder الكيانات التي لا تحتاجها واحمِ نسخك الاحتياطية.',
           '[وثائق السجل](https://www.home-assistant.io/integrations/history/) و[وثائق Recorder](https://www.home-assistant.io/integrations/recorder/) — مصدرا هذا القسم.',
         ],
@@ -1511,11 +1520,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: 'التوأم الرقمي للمنزل وما يقدّمه Home Assistant',
-      description: 'التوأم الرقمي للمنزل نموذج حي لحالة منزلك. تعرّف على ما يوفّره Home Assistant بالفعل، وأين تقف حدوده، وما الذي ينبغي تقييده أولًا.',
+      headline: 'شرح التوأم الرقمي للمنزل (⁨2026⁩)',
+      description: 'شرح التوأم الرقمي للمنزل: نموذج حي وموحّد لحالة منزلك يمكن للأتمتة ونموذج لغوي محلي كبير التفكير فيه، مبني على بيانات Home Assistant الحالية.',
       url: 'https://www.promptquorum.com/ar/smart-home/home-digital-twin-explained',
       inLanguage: 'ar',
-      author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
+      author: authorPerson(),
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-07-16',
       dateModified: '2026-12-18',
@@ -1545,12 +1554,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-18',
     theme: 'Advanced Local AI',
     heroImage: '/images/home-digital-twin-explained-overview-hero-ko.webp',
-    title: '홈 디지털 트윈 해설: Home Assistant 활용',
-    seoTitle: '홈 디지털 트윈 해설: Home Assistant 활용',
+    title: '홈 디지털 트윈 해설 (2026년)',
+    seoTitle: '홈 디지털 트윈 해설 (2026년)',
     intro:
       '홈 디지털 트윈이란 집의 상태를 실시간으로 통합한 모델로, 모든 기기, 센서 값, 재실 신호를 하나의 표현으로 결합하여 자동화나 로컬 LLM이 각 엔티티를 개별적으로 확인하는 대신 한꺼번에 추론할 수 있게 해줍니다. 이는 기존 Home Assistant 엔티티와 센서 퓨전 위에 구축되는 신흥 패턴이지 확립된 기성 제품 카테고리가 아닙니다 — 이 글은 오늘날 현실적으로 달성 가능한 것과 여전히 개념적인 것의 범위를 구분합니다.',
     metaDescription:
-      '홈 디지털 트윈은 집 전체의 상태를 담은 실시간 모델입니다. Home Assistant가 이미 제공하는 기능과 한계, 그리고 먼저 제한해야 할 접근 범위를 설명합니다.',
+      '홈 디지털 트윈 해설: 자동화와 로컬 LLM이 추론에 활용할 수 있는, 기존 Home Assistant 데이터를 기반으로 한 실시간 통합 홈 상태 모델.',
     twitterDescription:
       '스마트홈에서 "홈 디지털 트윈"이 의미하는 바: 기존 Home Assistant 엔티티와 센서 퓨전을 기반으로 구축된 통합 실시간 상태 모델.',
     readTime: '읽는 시간 7분',
@@ -1565,7 +1574,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'llm 홈 상태 모델',
     ],
     leadAnswerBlock:
-      '**홈 디지털 트윈은 엔티티, 센서 값, 파생 신호를 결합해 자동화나 로컬 LLM이 함께 조회할 수 있게 만든 실시간 집 상태 모델입니다.** 구매하는 제품이 아니라 Home Assistant 위에 직접 구성하는 패턴입니다.',
+      '**홈 디지털 트윈은 엔티티, 센서 값, 파생 신호를 결합해 자동화나 로컬 LLM이 함께 조회할 수 있게 만든 실시간 집 상태 모델입니다.** 구매하는 제품이 아니라 Home Assistant 위에 직접 구성하는 신흥 패턴입니다.',
     quickAnswerTop: {
       ko: {
         question: '스마트홈 디지털 트윈이란 무엇인가요?',
@@ -1615,6 +1624,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '산업 분야에서 "디지털 트윈"이라는 용어는 흔히 상세한 시뮬레이션 모델을 의미합니다. 여기서 다루는 스마트홈 용법은 더 단순하며, 결합된 현재 상태의 스냅샷이지 예측 시뮬레이션이 아닙니다.',
           '이 구분은 중요합니다: 산업용 디지털 트윈이 할 수 있는 것처럼 홈 디지털 트윈이 미래 상태를 시뮬레이션하거나 예측할 것이라 기대하지 마세요 — 오늘날 현실적으로 이는 상태 집계 패턴입니다.',
           '가치는 상태를 시각화하는 것이 아니라 결합하는 데 있습니다 — 다만 대시보드 시각화는 그 위에 얹을 수 있는 합리적인 선택적 계층입니다.',
+          '**홈 디지털 트윈이란 집의 상태를 실시간으로 통합해서 표현한 것으로 — 모든 엔티티, 센서 값, 그리고 (융합된 재실 정보 같은) 파생 신호를 하나의 모델로 결합하여, 자동화나 로컬 LLM이 각 엔티티를 따로 확인하는 대신 함께 조회하고 추론할 수 있게 합니다.** 이는 기존의 Home Assistant 설정 위에 구축되는 신흥 패턴이지, 구매하는 특정 제품이 아닙니다.',
         ],
       },
       buildsOnExisting: {
@@ -1634,10 +1644,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Home Assistant의 공식 MCP 서버 통합(2025.2에서 도입)은 이미 기반 기능의 일부를 제공합니다. 기본 제공 AI 도구 세트는 두 가지입니다. "Device control"은 음성 어시스턴트에 노출한 엔티티만 읽고 제어하며, "Home Assistant"는 모든 엔티티, 로그, 기록을 읽고 어떤 동작이든 수행할 수 있습니다(관리자 전용).**',
         items: [
-          '기본 설정에서 메인 URL(/api/mcp)은 모든 도구 세트를 제공하며 관리자 계정이 필요합니다. 여기에 연결한 클라이언트는 Assist 노출 목록에 제한되지 않고 변경도 할 수 있습니다. 예전에 설치한 환경은 다를 수 있으니 설정 > 시스템 > AI에서 확인하세요.',
-          '클라이언트를 노출된 엔티티로 제한하려면 Device control URL(/api/mcp/assist)에 연결하세요. 이 경우에도 해당 기기는 제어할 수 있습니다. 읽기 전용으로 쓰려면 메인 URL에서 "Expose all AI tools"를 끄고 Device control만 선택한 뒤 "Read-only"를 켜세요.',
+          '기본 설정에서 메인 URL(/api/mcp)은 모든 도구 세트를 제공하며 관리자 계정이 필요합니다. 여기에 연결한 클라이언트는 Assist 노출 목록에 제한되지 않고 변경도 할 수 있습니다. 예전에 설치한 환경은 다를 수 있으니 설정 > 시스템 > AI에서 확인하세요. Home Assistant 도구 자체는 확인을 요청하지 않으므로 클라이언트의 승인 요청을 켜 두세요.',
+          '클라이언트를 노출된 엔티티로 제한하려면 Device control URL(/api/mcp/assist)에 연결하세요. 이 경우에도 해당 기기는 제어할 수 있습니다. 클라이언트는 관리자 권한이 없는 별도 계정으로 로그인하세요. URL만으로는 권한 경계가 되지 않으며, 관리자 로그인은 다른 URL도 사용할 수 있습니다. 읽기 전용으로 쓰려면 메인 URL에서 "Expose all AI tools"를 끄고 Device control만 선택한 뒤 "Read-only"를 켜세요. 그 계정이 메인 URL을 사용하려면 설정 > 시스템 > AI에서 "Main URL" 옆의 "Configure"를 열고 "Require an administrator account"도 꺼야 합니다.',
           'URL이 Device control을 노출하면 서버는 homeassistant://assist/context-snapshot 도 제공합니다. 노출된 엔티티의 현재 상태를 담은 읽기 전용 스냅샷으로, 이 글이 설명하는 통합 상태에 가장 가까운 공식 기능입니다.',
-          '먼저 [노출된 엔티티](https://www.home-assistant.io/voice_control/voice_remote_expose_devices/)를 점검하세요. 기본적으로 흔한 종류의 새 엔티티는 Assist에 자동으로 노출되며, 차고 문과 동작·재실 센서도 포함됩니다. 도어록과 경보 패널은 자동으로 노출되지 않습니다.',
+          '먼저 [노출된 엔티티](https://www.home-assistant.io/voice_control/voice_remote_expose_devices/)를 점검하세요. 기본적으로 흔한 종류의 새 엔티티는 Assist에 자동으로 노출되며, 차고 문과 동작·재실 센서도 포함됩니다. 도어록과 경보 패널은 자동으로 노출되지 않습니다. 다만 잠금 상태 센서는 자동으로 노출됩니다.',
           '클라우드에서 호스팅되는 AI 앱을 쓰려면 인스턴스가 인터넷에서 접근 가능해야 하며, 앱이 읽은 내용은 해당 업체로 전송됩니다. 데이터를 집 안에 두려면 AI 모델과 클라이언트를 자신의 네트워크에서 실행하세요.',
           "[Home Assistant MCP 서버 문서](https://www.home-assistant.io/integrations/mcp_server/) — 위 내용의 출처입니다.",
         ],
@@ -1650,7 +1660,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '기본적으로 Recorder는 엔티티의 상세 기록을 10일 동안 보관한 뒤 삭제합니다.',
           '상태 클래스가 measurement, total, total_increasing인 센서에는 장기 통계도 있습니다. 시간 단위 값이며 자동으로 삭제되지 않습니다.',
-          '컨텍스트 스냅샷은 현재 상태만 다룹니다. 과거 값은 기록 패널에서 볼 수 있고, "Home Assistant" 도구 세트는 로그와 기록을 읽을 수 있습니다.',
+          '컨텍스트 스냅샷은 현재 상태만 다룹니다. 과거 값은 기록 패널에서 볼 수 있고, "Home Assistant" 도구 세트는 로그와 기록을 읽을 수 있습니다. 다만 기록 도구는 통계를 반환하며, 문 열림 같은 개별 변화는 반환하지 않습니다.',
           '기록에는 사람이 집에 있던 시간과 문이 열린 시간이 드러날 수 있으므로 민감한 정보로 다루세요. 필요 없는 엔티티는 Recorder에서 제외하고 백업을 보호하세요.',
           '[기록 문서](https://www.home-assistant.io/integrations/history/)와 [Recorder 문서](https://www.home-assistant.io/integrations/recorder/) — 이 섹션의 출처입니다.',
         ],
@@ -1703,11 +1713,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: '홈 디지털 트윈 해설: Home Assistant 활용',
-      description: '홈 디지털 트윈은 집 전체의 상태를 담은 실시간 모델입니다. Home Assistant가 이미 제공하는 기능과 한계, 그리고 먼저 제한해야 할 접근 범위를 설명합니다.',
+      headline: '홈 디지털 트윈 해설 (2026년)',
+      description: '홈 디지털 트윈 해설: 자동화와 로컬 LLM이 추론에 활용할 수 있는, 기존 Home Assistant 데이터를 기반으로 한 실시간 통합 홈 상태 모델.',
       url: 'https://www.promptquorum.com/ko/smart-home/home-digital-twin-explained',
       inLanguage: 'ko',
-      author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
+      author: authorPerson(),
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-07-16',
       dateModified: '2026-12-18',
