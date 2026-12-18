@@ -646,3 +646,11 @@
 9. "Installation is permitted now" and "Some press coverage describes...": replaced. The Gazette conflicts with itself: Article 13a(3B) ties installation and notification to the portal start date, transitional Article 15(7) permits installation once the specification is posted. The page states the conflict and says to ask DEDDIE or wait for the portal.
 10. "Homes wired from 2024": replaced by "circuits wired from 2024" (the specification restricts circuits, not homes).
 11. Added: DEDDIE mounting and load warnings (specification section 4.2.3) and the section 4.6 extension-cable passage beside the no-extension-lead rule.
+
+## 2026-12-18 (vs origin/main)
+- Brauche ich in Griechenland eine Nulleinspeisung oder einen Richtungssensor?
+- In Artikel 13a der Ministerialentscheidung und in der DEDDIE-Spezifikation haben wir keine Pflicht zu einer Einspeisesperre gefunden (geprüft am 18. Dezember 2026). Die Entscheidung legt fest, dass eingespeiste Energie nicht vergütet wird. Abschnitt 4.6 der Spezifikation nennt, was die Einspeisung b
+- ギリシャでは逆潮流を止める装置（ゼロ輸出）が必要ですか？
+- 確認した閣僚決定第13a条とDEDDIE仕様書には、遮断装置を義務付ける記述は見当たりませんでした（2026年12月18日確認）。閣僚決定が定めるのは、系統に注入した電力は補償しないという点です。仕様書4.6節は、注入を抑える要因として、パネルの向きと損失、住宅のベース負荷、蓄電池の制御、そして使用する場合はマイクロインバーターと無線のみで通信する方向センサーを挙げています。ただしpv magazine（2026年9月15日）は、プラグイン式は系統に電力を注入できないと伝えています。接続前に施工者かDEDDIEに確認してください。
+- 그리스에서는 역송전 차단 장치(제로 피드인)를 설치해야 하나요?
+- 확인한 장관령 제13a조와 DEDDIE 사양서에는 차단 장치를 의무로 정한 문구가 없었습니다(2026년 12월 18일 확인). 장관령은 계통에 주입된 전력은 보상하지 않는다고만 정합니다. 사양서 4.6절은 주입을 줄이는 요인으로 패널 방향과 손실, 집의 기저부하, 배터리 관리, 그리고 사용하는 경우 마이크로인버터와 무선으로만 통신하는 방향 센서를 듭니다. 다만 pv magazine(2026년 9월 15일)은 플러그인 시스템이 계통에 전력을 주입할 수 없다고 보도했습니다. 연결 전에 설치자나 DEDDIE에 확인하십시오.
