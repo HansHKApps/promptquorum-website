@@ -108380,5 +108380,45 @@
       "period": "28 days to 2026-12-18 (en)"
     },
     "deployedAt": null
+  },
+  {
+    "id": "0196bbf3-ffa1-409d-9320-06a526f47233",
+    "slug": "/power-local-llm/phantasm-review",
+    "date": "2026-12-18T11:09:06.185Z",
+    "fields": [
+      {
+        "field": "de.metaDescription",
+        "old": "Phantasm-Rezension: kostenlose iPhone-Chat-App für Ihren Ollama-, vLLM- oder llama.cpp-Server. Laut Entwickler ohne Konto und Telemetrie. Ungetestet.",
+        "new": "Phantasm-Rezension: iPhone-Chat-App für eigene Ollama-, vLLM- und llama.cpp-Server. Am 18.12.2026 nicht im deutschen App Store gelistet. Ungetestet."
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Reseña de Phantasm: app de chat gratuita para iPhone y tu servidor Ollama, vLLM o llama.cpp. Según el desarrollador, sin cuenta ni telemetría. Sin probar.",
+        "new": "Reseña de Phantasm: app de iPhone para tu servidor Ollama, vLLM o llama.cpp. El 18/12/2026 no figuraba en la App Store de España. Sin probar."
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Test de Phantasm : appli de chat gratuite pour iPhone et votre serveur Ollama, vLLM ou llama.cpp. Selon l’éditeur, sans compte ni télémétrie. Non testée.",
+        "new": "Test de Phantasm : appli iPhone pour serveur Ollama, vLLM ou llama.cpp. Le 18/12/2026, elle n’était pas référencée dans l’App Store français."
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "Phantasm 评测：连接自建 Ollama、vLLM 或 llama.cpp 服务器的免费 iPhone 聊天应用，开发者称无账号、无遥测。尚未实测。",
+        "new": "Phantasm 评测：连接自建 Ollama、vLLM 或 llama.cpp 服务器的 iPhone 聊天应用。2026年12月18日中国大陆 App Store 未收录。尚未实测。"
+      }
+    ],
+    "reason": "Full refresh: stale warning, storefront availability, descriptions",
+    "queries": [
+      "phantasm ai",
+      "fantasm chat"
+    ],
+    "baseline": {
+      "position": 6.49,
+      "impressions": 404,
+      "clicks": 9,
+      "ctr": 0.022277227722772276,
+      "period": "21 Nov to 18 Dec 2026 (en)"
+    },
+    "deployedAt": null
   }
 ]
