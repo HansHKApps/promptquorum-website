@@ -22,7 +22,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'On-Device AI Translator Review: Offline LLM Translation for iPhone',
     seoTitle: 'On-Device AI Translator Review: Offline iPhone App',
     intro:
-      'On-Device AI Translator is an iPhone translation app from an individual developer listed on the App Store as Changwen Li (昌文 李). It translates with Apple\'s built-in translation or with language models that run on the phone, and it was first released on 1 March 2026. This review reflects its App Store listing, the developer\'s support page and its privacy policy.',
+      'On-Device AI Translator is an iPhone translation app from an individual developer listed on the App Store as Changwen Li (昌文 李). It was first released on 1 March 2026.',
     metaDescription:
       'On-Device AI Translator review: on-device translation on iPhone with local AI models Hy-MT2, TranslateGemma and Qwen. Licenses, plans and privacy.',
     twitterDescription:
@@ -200,7 +200,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Offline Translation Without This App',
         content: [
           '**Apple\'s Translate app can translate on the iPhone without any extra app, so try it before paying for model tiers.** Per [Apple\'s settings guide](https://support.apple.com/guide/iphone/change-your-translate-settings-iphddb6e7264/ios), download languages under Settings > Apps > Translate > Languages, then set On-Device Translation to Always; on Automatic, translations may be processed on Apple servers when a language is not downloaded.',
-          'On-Device AI Translator adds the Hy-MT2, TranslateGemma and Qwen models. Its listing mentions no camera or photo translation, while Apple\'s guide links to a camera feature in Translate. PromptQuorum has not compared the quality of the two.',
+          'On-Device AI Translator adds the Hy-MT2, TranslateGemma and Qwen models. PromptQuorum has not compared its translation quality with Apple\'s Translate app.',
         ],
       },
       whoShouldUse: {
@@ -208,7 +208,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Who Should Use It',
         items: [
           '**People who translate private text on an iPhone.** A local model keeps the text off a cloud service, per the developer.',
-          '**Travelers and others without reliable data.** Translation works offline once a model is downloaded.',
+          '**Travelers and others without reliable data.** Per the developer, an AI model translates without a connection after its download.',
           '**Users who want to replace the system translate sheet.** The app can be set as the default translation app.',
           '**Readers who want to compare models.** Hy-MT2, TranslateGemma and Qwen are offered side by side.',
         ],
@@ -220,7 +220,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Hands-on quality.** PromptQuorum did not run the app, so translation quality, speed, battery use and the voice features are not assessed, and no model benchmark is claimed.',
           '**Prices and free scope.** The listing text shows no price for Lifetime or Pro and does not say whether any AI model works without a purchase.',
           '**Source code and license.** The app is closed source; the developer\'s GitHub organization hosts only its website repositories.',
-          '**Data flows.** With no code to inspect, the privacy statements above are the account of the developer and its policy.',
           '**Track record.** Four US App Store ratings and an individual developer, with no company or support commitment named in the sources. One written US review dated 18 November 2026 reports bugs, no tablet interface and upgrade options that could not be bought; PromptQuorum has not checked these points.',
         ],
       },
@@ -275,11 +274,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Is On-Device AI Translator free?',
-            a: 'The download is free and System Translation needs no purchase. Per the description, Lifetime unlocks Hy-MT2 1.8B and the Qwen models, and Pro adds the large models. The App Store pages read showed no prices.',
+            a: 'The download is free and System Translation needs no purchase. Per the description, Lifetime unlocks Hy-MT2 1.8B and the Qwen models, and Pro adds the large models.',
           },
           {
             q: 'Can it handle voice conversations?',
-            a: 'Version 1.2 adds two-way voice conversations and continuous listening, per the release notes. The sources do not say whether speech recognition runs on the device.',
+            a: 'Yes, since version 1.2, per the release notes. The sources do not say whether speech recognition runs on the device.',
           },
           {
             q: 'Does it translate text from the camera or from photos?',
@@ -291,7 +290,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Verdict',
         content:
-          'On-Device AI Translator is an iPhone translation app that runs Hy-MT2, TranslateGemma or Qwen models on the device, covers 20 languages and can replace the system translate sheet, with Apple\'s built-in translation as a free fallback. It is also actively updated, with its latest App Store release on 19 October 2026. Against that, it is closed source, new, rated by only four people, tied to purchases whose prices the sources do not show, and described by a privacy policy older than the app. It suits readers who want a local translation model on an iPhone and accept a young, closed app; readers who want auditable code can compare [Private Mind](/power-local-llm/private-mind-review) or [PocketPal AI](/power-local-llm/pocketpal-ai-review).',
+          'On-Device AI Translator runs local translation models on the iPhone. It is also actively updated. Against that, it is closed source and young, with little public feedback and open questions on prices and the privacy policy. It suits readers who want a local translation model on an iPhone and accept a young, closed app; readers who want auditable code can compare [Private Mind](/power-local-llm/private-mind-review) or [PocketPal AI](/power-local-llm/pocketpal-ai-review).',
       },
       sources: {
         id: 'sources',
@@ -362,11 +361,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'On-Device AI Translator Rezension: Offline-KI-Übersetzung für das iPhone',
     seoTitle: 'On-Device AI Translator Rezension: Offline-App fürs iPhone',
     intro:
-      'On-Device AI Translator ist eine Übersetzungs-App für das iPhone von einem Einzelentwickler, der im App Store als Changwen Li (昌文 李) geführt wird. Sie übersetzt mit der integrierten Übersetzung von Apple oder mit Sprachmodellen, die auf dem Telefon laufen, und wurde am 1. März 2026 erstmals veröffentlicht. Diese Rezension gibt den App-Store-Eintrag, die Support-Seite des Entwicklers und seine Datenschutzerklärung wieder.',
+      'On-Device AI Translator ist eine Übersetzungs-App für das iPhone von einem Einzelentwickler, der im App Store als Changwen Li (昌文 李) geführt wird. Sie wurde am 1. März 2026 erstmals veröffentlicht.',
     metaDescription:
-      'On-Device AI Translator im Test: nicht quelloffene iPhone-App, die mit Hy-MT2, TranslateGemma und Qwen auf dem Gerät übersetzt. Bezahlpläne, Datenschutz.',
+      'On-Device AI Translator Rezension: nicht quelloffene iPhone-App, die mit Hy-MT2, TranslateGemma und Qwen auf dem Gerät übersetzt. Bezahlpläne, Datenschutz.',
     twitterDescription:
-      'On-Device AI Translator im Test: nicht quelloffene iPhone-Übersetzungs-App mit ladbaren Modellen auf dem Gerät, 20 Sprachen und Ersatz für das System-Übersetzungsmenü. Was Eintrag und Datenschutzerklärung sagen.',
+      'On-Device AI Translator Rezension: nicht quelloffene iPhone-Übersetzungs-App mit ladbaren Modellen auf dem Gerät, 20 Sprachen und Ersatz für das System-Übersetzungsmenü. Was Eintrag und Datenschutzerklärung sagen.',
     audience:
       'iPhone-Nutzer, die Texte von einem Modell auf dem Gerät statt von einem Cloud-Dienst übersetzen lassen möchten und wissen müssen, was kostenlos freigeschaltet ist, was nach außen gesendet wird und was die Quellen nicht bestätigen.',
     readTime: '6 Min. Lesezeit',
@@ -538,7 +537,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Offline übersetzen ohne diese App',
         content: [
           '**Die Apple-App „Übersetzen“ kann auf dem iPhone ohne Zusatz-App übersetzen, probieren Sie sie also, bevor Sie für Modelle bezahlen.** Laut [Apples Anleitung zu den Einstellungen](https://support.apple.com/de-de/guide/iphone/iphddb6e7264/ios) laden Sie Sprachen unter Einstellungen > Apps > Übersetzen > Sprachen und stellen dann „Auf dem Gerät übersetzen“ auf „Immer“; bei „Automatisch“ können Übersetzungen auf Apple-Servern verarbeitet werden, wenn eine Sprache nicht geladen ist.',
-          'On-Device AI Translator bringt zusätzlich die Modelle Hy-MT2, TranslateGemma und Qwen mit. Sein Eintrag nennt keine Kamera- oder Foto-Übersetzung, während Apples Anleitung auf eine Kamerafunktion in „Übersetzen“ verweist. PromptQuorum hat die Qualität beider nicht verglichen.',
+          'On-Device AI Translator bringt zusätzlich die Modelle Hy-MT2, TranslateGemma und Qwen mit. PromptQuorum hat die Übersetzungsqualität nicht mit Apples „Übersetzen“-App verglichen.',
         ],
       },
       whoShouldUse: {
@@ -546,7 +545,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Für wen sich die App eignet',
         items: [
           '**Menschen, die auf dem iPhone private Texte übersetzen.** Ein lokales Modell hält den Text laut Entwickler aus einem Cloud-Dienst heraus.',
-          '**Reisende und andere ohne verlässliche Datenverbindung.** Das Übersetzen funktioniert offline, sobald ein Modell geladen ist.',
+          '**Reisende und andere ohne verlässliche Datenverbindung.** Laut Entwickler übersetzt ein KI-Modell nach dem Download ohne Verbindung.',
           '**Nutzer, die das System-Übersetzungsmenü ersetzen möchten.** Die App lässt sich als Standard-Übersetzungs-App festlegen.',
           '**Leser, die Modelle vergleichen möchten.** Hy-MT2, TranslateGemma und Qwen werden nebeneinander angeboten.',
         ],
@@ -558,7 +557,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Qualität im Praxiseinsatz.** PromptQuorum hat die App nicht ausgeführt; Übersetzungsqualität, Geschwindigkeit, Akkuverbrauch und Sprachfunktionen sind daher nicht bewertet, und es wird kein Modell-Benchmark behauptet.',
           '**Preise und kostenloser Umfang.** Der Eintragstext nennt keinen Preis für Lifetime oder Pro und sagt nicht, ob ein KI-Modell ohne Kauf funktioniert.',
           '**Quellcode und Lizenz.** Die App ist nicht quelloffen; die GitHub-Organisation des Entwicklers enthält nur seine Website-Repositories.',
-          '**Datenflüsse.** Ohne Code zur Prüfung sind die obigen Datenschutzangaben die Darstellung des Entwicklers und seiner Erklärung.',
           '**Erfolgsbilanz.** Vier Bewertungen im US-App-Store und ein Einzelentwickler, ohne dass die Quellen ein Unternehmen oder eine Support-Zusage nennen. Eine schriftliche US-Rezension vom 18. November 2026 berichtet von Fehlern, fehlender Tablet-Oberfläche und Upgrade-Optionen, die sich nicht kaufen ließen; PromptQuorum hat diese Punkte nicht geprüft.',
         ],
       },
@@ -613,11 +611,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Ist On-Device AI Translator kostenlos?',
-            a: 'Der Download ist kostenlos und die Systemübersetzung braucht keinen Kauf. Laut Beschreibung schaltet Lifetime Hy-MT2 1.8B und die Qwen-Modelle frei, Pro ergänzt die großen Modelle. Die geprüften App-Store-Seiten zeigten keine Preise.',
+            a: 'Der Download ist kostenlos und die Systemübersetzung braucht keinen Kauf. Laut Beschreibung schaltet Lifetime Hy-MT2 1.8B und die Qwen-Modelle frei, Pro ergänzt die großen Modelle.',
           },
           {
             q: 'Kann die App Sprachkonversationen übersetzen?',
-            a: 'Version 1.2 ergänzt laut Versionshinweisen zweiseitige Sprachkonversationen und fortlaufendes Zuhören. Die Quellen sagen nicht, ob die Spracherkennung auf dem Gerät läuft.',
+            a: 'Ja, laut Versionshinweisen seit Version 1.2. Die Quellen sagen nicht, ob die Spracherkennung auf dem Gerät läuft.',
           },
           {
             q: 'Übersetzt sie Text aus Kamera oder Fotos?',
@@ -629,7 +627,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Fazit',
         content:
-          'On-Device AI Translator ist eine iPhone-Übersetzungs-App, die Hy-MT2-, TranslateGemma- oder Qwen-Modelle auf dem Gerät ausführt, 20 Sprachen abdeckt und das System-Übersetzungsmenü ersetzen kann, mit der integrierten Übersetzung von Apple als kostenloser Rückfalloption. Sie wird zudem aktiv aktualisiert, mit der letzten App-Store-Veröffentlichung am 19. Oktober 2026. Dagegen steht: Sie ist nicht quelloffen, neu, von nur vier Personen bewertet, an Käufe gebunden, deren Preise die Quellen nicht nennen, und durch eine Datenschutzerklärung beschrieben, die älter ist als die App. Sie eignet sich für Leser, die ein lokales Übersetzungsmodell auf dem iPhone wollen und eine junge, geschlossene App akzeptieren; wer prüfbaren Code möchte, kann [Private Mind](/de/power-local-llm/private-mind-review) oder [PocketPal AI](/de/power-local-llm/pocketpal-ai-review) vergleichen.',
+          'On-Device AI Translator führt lokale Übersetzungsmodelle auf dem iPhone aus. Die App wird zudem aktiv aktualisiert. Dagegen steht: Sie ist nicht quelloffen und jung, mit wenig öffentlichem Feedback und offenen Fragen zu Preisen und Datenschutzerklärung. Sie eignet sich für Leser, die ein lokales Übersetzungsmodell auf dem iPhone wollen und eine junge, geschlossene App akzeptieren; wer prüfbaren Code möchte, kann [Private Mind](/de/power-local-llm/private-mind-review) oder [PocketPal AI](/de/power-local-llm/pocketpal-ai-review) vergleichen.',
       },
       sources: {
         id: 'sources',
@@ -668,7 +666,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Análisis de On-Device AI Translator: traducción con IA sin conexión en iPhone',
     seoTitle: 'Análisis de On-Device AI Translator: app offline iPhone',
     intro:
-      'On-Device AI Translator es una app de traducción para iPhone de un desarrollador individual que figura en la App Store como Changwen Li (昌文 李). Traduce con la traducción integrada de Apple o con modelos de lenguaje que se ejecutan en el teléfono, y se publicó por primera vez el 1 de marzo de 2026. Este análisis refleja su ficha de la App Store, la página de soporte del desarrollador y su política de privacidad.',
+      'On-Device AI Translator es una app de traducción para iPhone de un desarrollador individual que figura en la App Store como Changwen Li (昌文 李). Se publicó por primera vez el 1 de marzo de 2026.',
     metaDescription:
       'Análisis de On-Device AI Translator: app de iPhone de código cerrado que traduce con Hy-MT2, TranslateGemma y Qwen en el dispositivo. Planes y privacidad.',
     twitterDescription:
@@ -844,7 +842,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Traducir sin conexión sin esta app',
         content: [
           '**La app Traducir de Apple puede traducir en el iPhone sin instalar nada más, así que pruébala antes de pagar por los modelos.** Según [la guía de ajustes de Apple](https://support.apple.com/es-es/guide/iphone/iphddb6e7264/ios), descarga idiomas en Ajustes > Apps > Traducir > Idiomas y configura la traducción local como «Siempre»; en «Automático», las traducciones pueden procesarse en los servidores de Apple si el idioma no está descargado.',
-          'On-Device AI Translator añade los modelos Hy-MT2, TranslateGemma y Qwen. Su ficha no menciona traducción con cámara o de fotos, mientras que la guía de Apple remite a una función de cámara en Traducir. PromptQuorum no ha comparado la calidad de ambas.',
+          'On-Device AI Translator añade los modelos Hy-MT2, TranslateGemma y Qwen. PromptQuorum no ha comparado su calidad de traducción con la de la app Traducir de Apple.',
         ],
       },
       whoShouldUse: {
@@ -852,7 +850,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Para quién es',
         items: [
           '**Personas que traducen texto privado en el iPhone.** Un modelo local mantiene el texto fuera de un servicio en la nube, según el desarrollador.',
-          '**Viajeros y quienes no tienen datos fiables.** La traducción funciona sin conexión una vez descargado un modelo.',
+          '**Viajeros y quienes no tienen datos fiables.** Según el desarrollador, un modelo de IA traduce sin conexión una vez descargado.',
           '**Usuarios que quieren sustituir la hoja de traducción del sistema.** La app se puede fijar como app de traducción predeterminada.',
           '**Lectores que quieren comparar modelos.** Hy-MT2, TranslateGemma y Qwen se ofrecen uno junto a otro.',
         ],
@@ -864,7 +862,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Calidad en el uso real.** PromptQuorum no ejecutó la app, así que no se evalúan la calidad de traducción, la velocidad, el consumo de batería ni las funciones de voz, y no se afirma ningún benchmark de modelos.',
           '**Precios y alcance gratuito.** El texto de la ficha no muestra precio para Lifetime ni Pro y no dice si algún modelo de IA funciona sin comprar.',
           '**Código fuente y licencia.** La app es de código cerrado; la organización de GitHub del desarrollador solo aloja los repositorios de su sitio web.',
-          '**Flujos de datos.** Sin código que inspeccionar, las declaraciones de privacidad anteriores son la versión del desarrollador y de su política.',
           '**Historial.** Cuatro valoraciones en la App Store de EE. UU. y un desarrollador individual, sin que las fuentes nombren una empresa ni un compromiso de soporte. Una reseña escrita de EE. UU. del 18 de noviembre de 2026 habla de fallos, falta de interfaz para tabletas y opciones de mejora que no se podían comprar; PromptQuorum no ha comprobado estos puntos.',
         ],
       },
@@ -919,11 +916,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿On-Device AI Translator es gratis?',
-            a: 'La descarga es gratuita y la traducción del sistema no requiere compra. Según la descripción, Lifetime desbloquea Hy-MT2 1.8B y los modelos Qwen, y Pro añade los modelos grandes. Las páginas de la App Store consultadas no mostraban precios.',
+            a: 'La descarga es gratuita y la traducción del sistema no requiere compra. Según la descripción, Lifetime desbloquea Hy-MT2 1.8B y los modelos Qwen, y Pro añade los modelos grandes.',
           },
           {
             q: '¿Puede traducir conversaciones de voz?',
-            a: 'La versión 1.2 añade conversaciones de voz bidireccionales y escucha continua, según las notas de versión. Las fuentes no dicen si el reconocimiento de voz se ejecuta en el dispositivo.',
+            a: 'Sí, desde la versión 1.2, según las notas de versión. Las fuentes no dicen si el reconocimiento de voz se ejecuta en el dispositivo.',
           },
           {
             q: '¿Traduce texto con la cámara o desde fotos?',
@@ -935,7 +932,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Veredicto',
         content:
-          'On-Device AI Translator es una app de traducción para iPhone que ejecuta modelos Hy-MT2, TranslateGemma o Qwen en el dispositivo, cubre 20 idiomas y puede sustituir la hoja de traducción del sistema, con la traducción integrada de Apple como alternativa gratuita. Además se actualiza activamente, con su última versión en la App Store el 19 de octubre de 2026. En contra: es de código cerrado, nueva, valorada por solo cuatro personas, ligada a compras cuyos precios las fuentes no muestran y descrita por una política de privacidad anterior a la app. Es adecuada para quienes quieren un modelo de traducción local en el iPhone y aceptan una app joven y cerrada; quien prefiera código auditable puede comparar [Private Mind](/es/power-local-llm/private-mind-review) o [PocketPal AI](/es/power-local-llm/pocketpal-ai-review).',
+          'On-Device AI Translator ejecuta modelos de traducción locales en el iPhone. Además se actualiza activamente. En contra: es de código cerrado y joven, con poca opinión pública y dudas abiertas sobre los precios y la política de privacidad. Es adecuada para quienes quieren un modelo de traducción local en el iPhone y aceptan una app joven y cerrada; quien prefiera código auditable puede comparar [Private Mind](/es/power-local-llm/private-mind-review) o [PocketPal AI](/es/power-local-llm/pocketpal-ai-review).',
       },
       sources: {
         id: 'sources',
@@ -974,7 +971,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Avis On-Device AI Translator : traduction IA hors ligne sur iPhone',
     seoTitle: 'Avis On-Device AI Translator : appli hors ligne iPhone',
     intro:
-      'On-Device AI Translator est une application de traduction pour iPhone, publiée par un développeur indépendant que l\'App Store nomme Changwen Li (昌文 李). Elle traduit avec la traduction intégrée d\'Apple ou avec des modèles de langage exécutés sur le téléphone, et a été publiée pour la première fois le 1er mars 2026. Cet avis reflète sa fiche App Store, la page d\'assistance du développeur et sa politique de confidentialité.',
+      'On-Device AI Translator est une application de traduction pour iPhone, publiée par un développeur indépendant que l\'App Store nomme Changwen Li (昌文 李). Elle a été publiée pour la première fois le 1er mars 2026.',
     metaDescription:
       'Avis On-Device AI Translator : appli iPhone fermée qui traduit avec Hy-MT2, TranslateGemma et Qwen sur l\'appareil. Formules payantes et confidentialité.',
     twitterDescription:
@@ -1150,7 +1147,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Traduire hors ligne sans cette application',
         content: [
           '**L\'app Traduire d\'Apple peut traduire sur l\'iPhone sans application supplémentaire : essayez-la avant de payer pour des modèles.** D\'après [le guide des réglages d\'Apple](https://support.apple.com/fr-fr/guide/iphone/iphddb6e7264/ios), téléchargez des langues dans Réglages > Apps > Traduire > Langues, puis réglez « Traduction sur l\'appareil » sur « Toujours » ; en mode « Automatique », les traductions peuvent être traitées sur les serveurs d\'Apple si une langue n\'est pas téléchargée.',
-          'On-Device AI Translator ajoute les modèles Hy-MT2, TranslateGemma et Qwen. Sa fiche ne mentionne ni traduction par l\'appareil photo ni traduction de photos, alors que le guide d\'Apple renvoie à une fonction caméra dans Traduire. PromptQuorum n\'a pas comparé la qualité des deux.',
+          'On-Device AI Translator ajoute les modèles Hy-MT2, TranslateGemma et Qwen. PromptQuorum n\'a pas comparé sa qualité de traduction à celle de l\'application Traduire d\'Apple.',
         ],
       },
       whoShouldUse: {
@@ -1158,7 +1155,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'À qui elle convient',
         items: [
           '**Les personnes qui traduisent des textes privés sur iPhone.** Un modèle local garde le texte hors d\'un service cloud, selon le développeur.',
-          '**Les voyageurs et ceux qui n\'ont pas de données fiables.** La traduction fonctionne hors ligne une fois un modèle téléchargé.',
+          '**Les voyageurs et ceux qui n\'ont pas de données fiables.** Selon le développeur, un modèle d\'IA traduit sans connexion après son téléchargement.',
           '**Les utilisateurs qui veulent remplacer la fenêtre de traduction du système.** L\'application peut être définie comme application de traduction par défaut.',
           '**Les lecteurs qui veulent comparer des modèles.** Hy-MT2, TranslateGemma et Qwen sont proposés côte à côte.',
         ],
@@ -1170,7 +1167,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Qualité à l\'usage.** PromptQuorum n\'a pas exécuté l\'application ; la qualité de traduction, la vitesse, la consommation de batterie et les fonctions vocales ne sont donc pas évaluées, et aucun benchmark de modèle n\'est revendiqué.',
           '**Prix et périmètre gratuit.** Le texte de la fiche n\'affiche aucun prix pour Lifetime ou Pro et ne dit pas si un modèle d\'IA fonctionne sans achat.',
           '**Code source et licence.** L\'application est à code fermé ; l\'organisation GitHub du développeur n\'héberge que les dépôts de ses sites web.',
-          '**Flux de données.** Sans code à inspecter, les déclarations de confidentialité ci-dessus sont le récit du développeur et de sa politique.',
           '**Historique.** Quatre notes sur l\'App Store américain et un développeur indépendant, sans qu\'aucune entreprise ni engagement de support ne soit cité dans les sources. Un avis écrit américain du 18 novembre 2026 signale des bugs, l\'absence d\'interface tablette et des options payantes impossibles à acheter ; PromptQuorum n\'a pas vérifié ces points.',
         ],
       },
@@ -1225,11 +1221,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'On-Device AI Translator est-elle gratuite ?',
-            a: 'Le téléchargement est gratuit et la traduction système ne demande aucun achat. Selon la description, Lifetime débloque Hy-MT2 1.8B et les modèles Qwen, et Pro ajoute les grands modèles. Les pages App Store consultées n\'affichaient aucun prix.',
+            a: 'Le téléchargement est gratuit et la traduction système ne demande aucun achat. Selon la description, Lifetime débloque Hy-MT2 1.8B et les modèles Qwen, et Pro ajoute les grands modèles.',
           },
           {
             q: 'Gère-t-elle les conversations vocales ?',
-            a: 'La version 1.2 ajoute des conversations vocales bidirectionnelles et l\'écoute continue, selon les notes de version. Les sources ne disent pas si la reconnaissance vocale s\'exécute sur l\'appareil.',
+            a: 'Oui, depuis la version 1.2, selon les notes de version. Les sources ne disent pas si la reconnaissance vocale s\'exécute sur l\'appareil.',
           },
           {
             q: 'Traduit-elle le texte de l\'appareil photo ou de photos ?',
@@ -1241,7 +1237,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Verdict',
         content:
-          'On-Device AI Translator est une application de traduction iPhone qui exécute des modèles Hy-MT2, TranslateGemma ou Qwen sur l\'appareil, couvre 20 langues et peut remplacer la fenêtre de traduction du système, avec la traduction intégrée d\'Apple comme solution gratuite de repli. Elle est aussi mise à jour activement, avec sa dernière version sur l\'App Store le 19 octobre 2026. En revanche, elle est à code fermé, récente, notée par seulement quatre personnes, liée à des achats dont les sources n\'indiquent pas les prix, et décrite par une politique de confidentialité plus ancienne que l\'application. Elle convient aux lecteurs qui veulent un modèle de traduction local sur iPhone et acceptent une application jeune et fermée ; ceux qui veulent un code auditable peuvent comparer [Private Mind](/fr/power-local-llm/private-mind-review) ou [PocketPal AI](/fr/power-local-llm/pocketpal-ai-review).',
+          'On-Device AI Translator exécute des modèles de traduction locaux sur l\'iPhone. Elle est aussi mise à jour activement. En revanche, elle est à code fermé et jeune, avec peu de retours publics et des questions ouvertes sur les prix et la politique de confidentialité. Elle convient aux lecteurs qui veulent un modèle de traduction local sur iPhone et acceptent une application jeune et fermée ; ceux qui veulent un code auditable peuvent comparer [Private Mind](/fr/power-local-llm/private-mind-review) ou [PocketPal AI](/fr/power-local-llm/pocketpal-ai-review).',
       },
       sources: {
         id: 'sources',
@@ -1280,7 +1276,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'On-Device AI Translatorレビュー：iPhoneで使うオフラインAI翻訳',
     seoTitle: 'On-Device AI Translatorレビュー',
     intro:
-      'On-Device AI Translatorは、App Storeで「Changwen Li（昌文 李）」と表示される個人開発者によるiPhone向け翻訳アプリです。Appleの標準翻訳か、端末上で動く言語モデルで翻訳し、最初のリリースは2026年3月1日でした。本レビューは、App Storeの掲載情報、開発者のサポートページ、プライバシーポリシーに基づいています。',
+      'On-Device AI Translatorは、App Storeで「Changwen Li（昌文 李）」と表示される個人開発者によるiPhone向け翻訳アプリです。最初のリリースは2026年3月1日でした。',
     metaDescription:
       'On-Device AI Translatorのレビュー。Hy-MT2、TranslateGemma、Qwenを端末内で動かして翻訳する、クローズドソースのiPhoneアプリ。料金プランとプライバシーを整理します。',
     twitterDescription:
@@ -1456,7 +1452,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'このアプリを使わないオフライン翻訳',
         content: [
           '**Appleの「翻訳」アプリは追加のアプリなしでiPhone上で翻訳できるので、モデルに課金する前に試してください。** [Appleの設定ガイド](https://support.apple.com/ja-jp/guide/iphone/iphddb6e7264/ios)によると、「設定」＞「アプリ」＞「翻訳」＞「言語」で言語をダウンロードし、「デバイス上で翻訳」を「常に共有」にします。「自動」の場合、言語がダウンロードされていなければ、翻訳はAppleのサーバで処理されることがあります。',
-          'On-Device AI Translatorでは、これに加えてHy-MT2・TranslateGemma・Qwenのモデルを使えます。掲載情報にはカメラ翻訳や写真翻訳の記載がありませんが、Appleのガイドは「翻訳」のカメラ機能を案内しています。PromptQuorumは両者の品質を比較していません。',
+          'On-Device AI Translatorでは、これに加えてHy-MT2・TranslateGemma・Qwenのモデルを使えます。PromptQuorumは、Appleの「翻訳」アプリとの翻訳品質の比較はしていません。',
         ],
       },
       whoShouldUse: {
@@ -1464,7 +1460,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '向いている人',
         items: [
           '**iPhoneで私的な文章を翻訳する人。** 開発者によれば、ローカルモデルならテキストがクラウドサービスに渡りません。',
-          '**旅行者や、通信環境が安定しない人。** モデルをダウンロードしたあとは、オフラインで翻訳できます。',
+          '**旅行者や、通信環境が安定しない人。** 開発者によれば、AIモデルはダウンロード後、通信なしで翻訳します。',
           '**システムの翻訳シートを置き換えたい人。** デフォルトの翻訳アプリに設定できます。',
           '**モデルを比べたい人。** Hy-MT2、TranslateGemma、Qwenが並んで提供されています。',
         ],
@@ -1476,7 +1472,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**実際の品質。** PromptQuorumはアプリを動かしていないため、翻訳品質、速度、電池消費、音声機能は評価しておらず、モデルのベンチマークも主張しません。',
           '**価格と無料の範囲。** 掲載情報のテキストにはLifetimeとProの価格がなく、購入なしで使えるAIモデルがあるかどうかも書かれていません。',
           '**ソースコードとライセンス。** アプリはクローズドソースで、開発者のGitHub組織にはウェブサイト用のリポジトリしかありません。',
-          '**データの流れ。** 確認できるコードがないため、上記のプライバシーに関する記述は、開発者とそのポリシーの説明にとどまります。',
           '**実績。** 米国のApp Storeの評価は4件で、開発者は個人です。企業やサポートの約束は情報源に記載がありません。2026年11月18日付の米国の文章レビュー1件は、不具合、タブレット向け画面がないこと、購入できないアップグレード項目を指摘しています。PromptQuorumはこれらを確認していません。',
         ],
       },
@@ -1531,11 +1526,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'On-Device AI Translatorは無料ですか？',
-            a: 'ダウンロードは無料で、システム翻訳に購入は不要です。説明文によれば、LifetimeでHy-MT2 1.8BとQwenモデルが解放され、Proで大型モデルが加わります。確認したApp Storeのページに価格は表示されていませんでした。',
+            a: 'ダウンロードは無料で、システム翻訳に購入は不要です。説明文によれば、LifetimeでHy-MT2 1.8BとQwenモデルが解放され、Proで大型モデルが加わります。',
           },
           {
             q: '音声会話に対応していますか？',
-            a: 'リリースノートによれば、バージョン1.2で双方向の音声会話と連続リスニングが加わりました。音声認識が端末上で実行されるかは、情報源に記載がありません。',
+            a: 'はい。リリースノートによれば、バージョン1.2から対応しています。音声認識が端末上で実行されるかは、情報源に記載がありません。',
           },
           {
             q: 'カメラや写真の文字は翻訳できますか？',
@@ -1547,7 +1542,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '結論',
         content:
-          'On-Device AI Translatorは、Hy-MT2、TranslateGemma、Qwenのモデルを端末上で動かし、20言語に対応し、システムの翻訳シートも置き換えられるiPhone向け翻訳アプリです。無料の代替手段として、Appleの標準翻訳も使えます。また、活発に更新されており、App Storeの最新リリースは2026年10月19日です。一方で、クローズドソースで新しく、評価は4件のみ、価格が情報源に示されていない課金に紐づき、プライバシーポリシーはアプリより古い日付です。iPhoneでローカルの翻訳モデルを使いたく、新しいクローズドなアプリを受け入れられる方に向いています。コードを確認できることを重視するなら、[Private Mind](/ja/power-local-llm/private-mind-review)や[PocketPal AI](/ja/power-local-llm/pocketpal-ai-review)と比べてみてください。',
+          'On-Device AI Translatorは、ローカルの翻訳モデルをiPhone上で動かすアプリです。活発に更新もされています。一方で、クローズドソースで新しいアプリであり、利用者の声は少なく、価格とプライバシーポリシーには未確認の点が残ります。iPhoneでローカルの翻訳モデルを使いたく、新しいクローズドなアプリを受け入れられる方に向いています。コードを確認できることを重視するなら、[Private Mind](/ja/power-local-llm/private-mind-review)や[PocketPal AI](/ja/power-local-llm/pocketpal-ai-review)と比べてみてください。',
       },
       sources: {
         id: 'sources',
@@ -1586,7 +1581,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Análise do On-Device AI Translator: tradução com IA offline no iPhone',
     seoTitle: 'Análise do On-Device AI Translator: app offline iPhone',
     intro:
-      'O On-Device AI Translator é um app de tradução para iPhone de um desenvolvedor individual que aparece na App Store como Changwen Li (昌文 李). Ele traduz com a tradução integrada da Apple ou com modelos de linguagem que rodam no celular, e foi lançado pela primeira vez em 1º de março de 2026. Esta análise reflete a página dele na App Store, a página de suporte do desenvolvedor e a política de privacidade.',
+      'O On-Device AI Translator é um app de tradução para iPhone de um desenvolvedor individual que aparece na App Store como Changwen Li (昌文 李). Ele foi lançado pela primeira vez em 1º de março de 2026.',
     metaDescription:
       'Análise do On-Device AI Translator: app de iPhone de código fechado que traduz com Hy-MT2, TranslateGemma e Qwen no aparelho. Planos e privacidade.',
     twitterDescription:
@@ -1762,7 +1757,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Tradução offline sem este app',
         content: [
           '**O app Traduzir da Apple consegue traduzir no iPhone sem nenhum app extra, então teste-o antes de pagar pelos modelos.** Segundo [o guia de ajustes da Apple](https://support.apple.com/pt-br/guide/iphone/iphddb6e7264/ios), baixe idiomas em Ajustes > Apps > Traduzir > Idiomas e defina Tradução no Dispositivo como Sempre; em Automático, as traduções poderão ser processadas nos servidores da Apple se o idioma não estiver baixado.',
-          'O On-Device AI Translator acrescenta os modelos Hy-MT2, TranslateGemma e Qwen. A página dele não menciona tradução pela câmera nem de fotos, enquanto o guia da Apple aponta um recurso de câmera no Traduzir. A PromptQuorum não comparou a qualidade dos dois.',
+          'O On-Device AI Translator acrescenta os modelos Hy-MT2, TranslateGemma e Qwen. A PromptQuorum não comparou a qualidade de tradução dele com a do app Traduzir da Apple.',
         ],
       },
       whoShouldUse: {
@@ -1770,7 +1765,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Para quem é indicado',
         items: [
           '**Pessoas que traduzem textos privados no iPhone.** Um modelo local mantém o texto fora de um serviço na nuvem, segundo o desenvolvedor.',
-          '**Viajantes e quem não tem dados confiáveis.** A tradução funciona offline depois que um modelo é baixado.',
+          '**Viajantes e quem não tem dados confiáveis.** Segundo o desenvolvedor, um modelo de IA traduz sem conexão depois do download.',
           '**Usuários que querem substituir a janela de tradução do sistema.** O app pode ser definido como app de tradução padrão.',
           '**Leitores que querem comparar modelos.** Hy-MT2, TranslateGemma e Qwen são oferecidos lado a lado.',
         ],
@@ -1782,7 +1777,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Qualidade no uso real.** A PromptQuorum não executou o app, então qualidade de tradução, velocidade, consumo de bateria e recursos de voz não são avaliados, e nenhum benchmark de modelo é afirmado.',
           '**Preços e escopo gratuito.** O texto da página da loja não mostra preço para Lifetime ou Pro e não diz se algum modelo de IA funciona sem compra.',
           '**Código-fonte e licença.** O app é de código fechado; a organização do desenvolvedor no GitHub só hospeda os repositórios de seus sites.',
-          '**Fluxos de dados.** Sem código para inspecionar, as declarações de privacidade acima são o relato do desenvolvedor e de sua política.',
           '**Histórico.** Quatro avaliações na App Store dos EUA e um desenvolvedor individual, sem que as fontes nomeiem uma empresa ou um compromisso de suporte. Uma avaliação escrita dos EUA, de 18 de novembro de 2026, relata falhas, falta de interface para tablet e opções de upgrade que não puderam ser compradas; a PromptQuorum não verificou esses pontos.',
         ],
       },
@@ -1837,11 +1831,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'O On-Device AI Translator é grátis?',
-            a: 'O download é gratuito e a tradução do sistema não exige compra. Segundo a descrição, o Lifetime libera o Hy-MT2 1.8B e os modelos Qwen, e o Pro acrescenta os modelos grandes. As páginas da App Store consultadas não mostravam preços.',
+            a: 'O download é gratuito e a tradução do sistema não exige compra. Segundo a descrição, o Lifetime libera o Hy-MT2 1.8B e os modelos Qwen, e o Pro acrescenta os modelos grandes.',
           },
           {
             q: 'Ele traduz conversas por voz?',
-            a: 'A versão 1.2 adiciona conversas por voz bidirecionais e escuta contínua, segundo as notas de versão. As fontes não dizem se o reconhecimento de fala roda no aparelho.',
+            a: 'Sim, desde a versão 1.2, segundo as notas de versão. As fontes não dizem se o reconhecimento de fala roda no aparelho.',
           },
           {
             q: 'Ele traduz texto da câmera ou de fotos?',
@@ -1853,7 +1847,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Veredito',
         content:
-          'O On-Device AI Translator é um app de tradução para iPhone que executa modelos Hy-MT2, TranslateGemma ou Qwen no aparelho, cobre 20 idiomas e pode substituir a janela de tradução do sistema, com a tradução integrada da Apple como alternativa gratuita. Ele também é atualizado ativamente, com a versão mais recente na App Store em 19 de outubro de 2026. Em contrapartida, é de código fechado, novo, avaliado por apenas quatro pessoas, preso a compras cujos preços as fontes não mostram e descrito por uma política de privacidade mais antiga que o app. Serve para leitores que querem um modelo de tradução local no iPhone e aceitam um app jovem e fechado; quem quer código auditável pode comparar o [Private Mind](/pt/power-local-llm/private-mind-review) ou o [PocketPal AI](/pt/power-local-llm/pocketpal-ai-review).',
+          'O On-Device AI Translator executa modelos de tradução locais no iPhone. Ele também é atualizado ativamente. Em contrapartida, é de código fechado e jovem, com pouco retorno público e dúvidas em aberto sobre os preços e a política de privacidade. Serve para leitores que querem um modelo de tradução local no iPhone e aceitam um app jovem e fechado; quem quer código auditável pode comparar o [Private Mind](/pt/power-local-llm/private-mind-review) ou o [PocketPal AI](/pt/power-local-llm/pocketpal-ai-review).',
       },
       sources: {
         id: 'sources',
@@ -1892,7 +1886,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'مراجعة On-Device AI Translator: ترجمة بالذكاء الاصطناعي دون اتصال على iPhone',
     seoTitle: 'مراجعة On-Device AI Translator: تطبيق ترجمة دون اتصال',
     intro:
-      'On-Device AI Translator تطبيق ترجمة لـ iPhone من مطوّر فردي يظهر في App Store باسم Changwen Li (昌文 李). يترجم بالترجمة المدمجة من Apple أو بنماذج لغوية تعمل على الهاتف، وصدر لأول مرة في 1 مارس 2026. تعكس هذه المراجعة صفحة التطبيق في App Store وصفحة الدعم لدى المطوّر وسياسة الخصوصية.',
+      'On-Device AI Translator تطبيق ترجمة لـ iPhone من مطوّر فردي يظهر في App Store باسم Changwen Li (昌文 李). وصدر لأول مرة في 1 مارس 2026.',
     metaDescription:
       'مراجعة On-Device AI Translator: تطبيق iPhone مغلق المصدر يترجم بنماذج Hy-MT2 وTranslateGemma وQwen على الجهاز. الخطط المدفوعة وسياسة الخصوصية.',
     twitterDescription:
@@ -2068,7 +2062,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'الترجمة دون اتصال من غير هذا التطبيق',
         content: [
           '**يستطيع تطبيق الترجمة من Apple الترجمة على iPhone دون أي تطبيق إضافي، فجرّبه قبل الدفع مقابل النماذج.** بحسب [دليل إعدادات Apple](https://support.apple.com/ar-ae/guide/iphone/iphddb6e7264/ios)، نزّل اللغات من الإعدادات > التطبيقات > الترجمة > اللغات، ثم اضبط نمط الترجمة على الجهاز على «دائمًا»؛ أما في «تلقائي» فقد تتم معالجة الترجمة على خوادم Apple إذا لم تكن اللغة منزَّلة.',
-          'يضيف On-Device AI Translator نماذج Hy-MT2 وTranslateGemma وQwen. ولا تذكر صفحته ترجمة بالكاميرا أو من الصور، بينما يشير دليل Apple إلى ميزة الكاميرا في تطبيق الترجمة. ولم تقارن PromptQuorum جودة الاثنين.',
+          'يضيف On-Device AI Translator نماذج Hy-MT2 وTranslateGemma وQwen. ولم تقارن PromptQuorum جودة ترجمته بتطبيق الترجمة من Apple.',
         ],
       },
       whoShouldUse: {
@@ -2076,7 +2070,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'لمن يناسب',
         items: [
           '**من يترجمون نصوصاً خاصة على iPhone.** يُبقي النموذج المحلي النص خارج الخدمات السحابية، بحسب المطوّر.',
-          '**المسافرون ومن لا تتوفر لهم بيانات موثوقة.** تعمل الترجمة دون اتصال بعد تنزيل نموذج.',
+          '**المسافرون ومن لا تتوفر لهم بيانات موثوقة.** بحسب المطوّر، يترجم نموذج الذكاء الاصطناعي دون اتصال بعد تنزيله.',
           '**من يريدون استبدال لوحة الترجمة في النظام.** يمكن تعيين التطبيق تطبيق الترجمة الافتراضي.',
           '**القرّاء الذين يريدون مقارنة النماذج.** يُعرض Hy-MT2 وTranslateGemma وQwen جنباً إلى جنب.',
         ],
@@ -2088,7 +2082,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**الجودة في الاستخدام الفعلي.** لم تشغّل PromptQuorum التطبيق، فلم تُقيَّم جودة الترجمة ولا السرعة ولا استهلاك البطارية ولا الميزات الصوتية، ولا يُدّعى أي اختبار معياري للنماذج.',
           '**الأسعار والنطاق المجاني.** لا يعرض نص صفحة المتجر سعراً لـ Lifetime أو Pro ولا يذكر هل يعمل أي نموذج ذكاء اصطناعي دون شراء.',
           '**الشيفرة المصدرية والترخيص.** التطبيق مغلق المصدر؛ ولا تضم منظمة المطوّر على GitHub سوى مستودعات مواقعه.',
-          '**تدفق البيانات.** لا شيفرة يمكن فحصها، فما سبق عن الخصوصية هو رواية المطوّر وسياسته.',
           '**السجل.** أربعة تقييمات في App Store الأمريكي ومطوّر فردي، دون أن تذكر المصادر شركة أو التزاماً بالدعم. وتذكر مراجعة مكتوبة أمريكية بتاريخ 18 نوفمبر 2026 أعطالاً وغياب واجهة للأجهزة اللوحية وخيارات ترقية تعذّر شراؤها؛ ولم تتحقق PromptQuorum من هذه النقاط.',
         ],
       },
@@ -2143,11 +2136,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'هل On-Device AI Translator مجاني؟',
-            a: 'التنزيل مجاني وترجمة النظام لا تحتاج إلى شراء. وبحسب الوصف يفتح Lifetime نموذج Hy-MT2 1.8B ونماذج Qwen، ويضيف Pro النماذج الكبيرة. ولم تعرض صفحات App Store التي قُرئت أي أسعار.',
+            a: 'التنزيل مجاني وترجمة النظام لا تحتاج إلى شراء. وبحسب الوصف يفتح Lifetime نموذج Hy-MT2 1.8B ونماذج Qwen، ويضيف Pro النماذج الكبيرة.',
           },
           {
             q: 'هل يترجم المحادثات الصوتية؟',
-            a: 'يضيف الإصدار 1.2 محادثات صوتية ثنائية الاتجاه واستماعاً متواصلاً بحسب ملاحظات الإصدار. ولا تذكر المصادر هل يعمل التعرّف على الكلام على الجهاز.',
+            a: 'نعم، منذ الإصدار 1.2 بحسب ملاحظات الإصدار. ولا تذكر المصادر هل يعمل التعرّف على الكلام على الجهاز.',
           },
           {
             q: 'هل يترجم النصوص من الكاميرا أو الصور؟',
@@ -2159,7 +2152,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'الخلاصة',
         content:
-          'On-Device AI Translator تطبيق ترجمة لـ iPhone يشغّل نماذج Hy-MT2 أو TranslateGemma أو Qwen على الجهاز، ويغطي 20 لغة، ويمكنه استبدال لوحة الترجمة في النظام، مع الترجمة المدمجة من Apple بديلاً مجانياً. كما يُحدَّث بنشاط، وكان آخر إصدار له في App Store في 19 أكتوبر 2026. في المقابل هو مغلق المصدر وجديد، ولم يقيّمه سوى أربعة أشخاص، ومرتبط بمشتريات لا تُظهر المصادر أسعارها، وتصفه سياسة خصوصية أقدم من التطبيق. يناسب القرّاء الذين يريدون نموذج ترجمة محلياً على iPhone ويقبلون تطبيقاً حديثاً ومغلقاً؛ ومن يريد شيفرة قابلة للتدقيق فبإمكانه مقارنة [Private Mind](/ar/power-local-llm/private-mind-review) أو [PocketPal AI](/ar/power-local-llm/pocketpal-ai-review).',
+          'يشغّل On-Device AI Translator نماذج ترجمة محلية على iPhone. كما يُحدَّث بنشاط. في المقابل هو مغلق المصدر وحديث العهد، والآراء العامة حوله قليلة، وتبقى أسئلة مفتوحة حول الأسعار وسياسة الخصوصية. يناسب القرّاء الذين يريدون نموذج ترجمة محلياً على iPhone ويقبلون تطبيقاً حديثاً ومغلقاً؛ ومن يريد شيفرة قابلة للتدقيق فبإمكانه مقارنة [Private Mind](/ar/power-local-llm/private-mind-review) أو [PocketPal AI](/ar/power-local-llm/pocketpal-ai-review).',
       },
       sources: {
         id: 'sources',
@@ -2198,7 +2191,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'On-Device AI Translator 评测：iPhone 上的离线 AI 翻译',
     seoTitle: 'On-Device AI Translator 评测:离线翻译',
     intro:
-      'On-Device AI Translator 是一款 iPhone 翻译应用,由在 App Store 中署名为 Changwen Li(昌文 李)的个人开发者提供。它使用 Apple 内置翻译或在手机上运行的语言模型进行翻译,首次发布于 2026 年 3 月 1 日。本评测基于 App Store 页面、开发者支持页面和隐私政策。',
+      'On-Device AI Translator 是一款 iPhone 翻译应用,由在 App Store 中署名为 Changwen Li(昌文 李)的个人开发者提供。该应用首次发布于 2026 年 3 月 1 日。',
     metaDescription:
       'On-Device AI Translator 评测:一款闭源 iPhone 应用,在设备上用 Hy-MT2、TranslateGemma 和 Qwen 翻译。付费方案与隐私一文读懂。',
     twitterDescription:
@@ -2374,7 +2367,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '不用本应用也能离线翻译',
         content: [
           '**Apple 自带的“翻译”App 无需额外应用即可在 iPhone 上翻译,付费解锁模型之前可以先试试。** 根据 [Apple 的设置指南](https://support.apple.com/zh-cn/guide/iphone/iphddb6e7264/ios),在“设置”>“App”>“翻译”>“语言”中下载语言,再将“设备端翻译”设为“始终”;若设为“自动”,语言未下载时翻译可能会在 Apple 服务器上处理。',
-          'On-Device AI Translator 另外提供 Hy-MT2、TranslateGemma 和 Qwen 模型。它的商店页面没有提到相机或照片翻译,而 Apple 指南指向“翻译”App 中的相机功能。PromptQuorum 没有比较两者的翻译质量。',
+          'On-Device AI Translator 另外提供 Hy-MT2、TranslateGemma 和 Qwen 模型。PromptQuorum 没有将它的翻译质量与 Apple 的“翻译”App 作比较。',
         ],
       },
       whoShouldUse: {
@@ -2382,7 +2375,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '适合哪些人使用',
         items: [
           '**在 iPhone 上翻译私密文本的人。** 据开发者称,本地模型让文本不经过云服务。',
-          '**旅行者和网络不稳定的人。** 下载模型后,翻译可离线进行。',
+          '**旅行者和网络不稳定的人。** 据开发者称,AI 模型下载后无需联网即可翻译。',
           '**想替换系统翻译面板的用户。** 该应用可设为默认翻译应用。',
           '**想对比模型的读者。** Hy-MT2、TranslateGemma 和 Qwen 并列提供。',
         ],
@@ -2394,7 +2387,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**实际质量。** PromptQuorum 没有运行该应用,因此翻译质量、速度、耗电和语音功能均未评估,也不宣称任何模型基准成绩。',
           '**价格与免费范围。** 商店页面文本没有给出 Lifetime 或 Pro 的价格,也没有说明不购买是否能使用任何 AI 模型。',
           '**源代码与许可证。** 应用为闭源;开发者的 GitHub 组织只托管其网站仓库。',
-          '**数据流向。** 没有可检查的代码,上述隐私说法只是开发者及其政策的一面之词。',
           '**使用记录。** 美国 App Store 只有 4 条评分,开发者是个人,来源中没有提到公司或支持承诺。一条日期为 2026 年 11 月 18 日的美国区文字评价称存在错误、没有平板界面,并且有无法购买的升级选项;PromptQuorum 未核实这些说法。',
         ],
       },
@@ -2449,11 +2441,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'On-Device AI Translator 是免费的吗?',
-            a: '下载免费,系统翻译无需购买。据描述,Lifetime 解锁 Hy-MT2 1.8B 和 Qwen 模型,Pro 再增加大型模型。所查看的 App Store 页面没有显示价格。',
+            a: '下载免费,系统翻译无需购买。据描述,Lifetime 解锁 Hy-MT2 1.8B 和 Qwen 模型,Pro 再增加大型模型。',
           },
           {
             q: '它支持语音对话翻译吗?',
-            a: '据更新说明,1.2 版新增双向语音对话和持续聆听。来源没有说明语音识别是否在设备上运行。',
+            a: '可以。据更新说明,自 1.2 版起支持。来源没有说明语音识别是否在设备上运行。',
           },
           {
             q: '它能翻译相机或照片中的文字吗?',
@@ -2465,7 +2457,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '结论',
         content:
-          'On-Device AI Translator 是一款 iPhone 翻译应用,在设备上运行 Hy-MT2、TranslateGemma 或 Qwen 模型,支持 20 种语言,并可替代系统翻译面板,同时把 Apple 内置翻译作为免费的备选。它还在持续积极更新,最近一次 App Store 发布是在 2026 年 10 月 19 日。不利的一面是:闭源、上线时间短、只有四人评分、绑定了来源未显示价格的购买项,且隐私政策的日期早于应用本身。它适合想在 iPhone 上用本地翻译模型、并能接受一款年轻闭源应用的读者;想要可审计代码的读者可以对比 [Private Mind](/zh/power-local-llm/private-mind-review) 或 [PocketPal AI](/zh/power-local-llm/pocketpal-ai-review)。',
+          'On-Device AI Translator 在 iPhone 上运行本地翻译模型。它还在持续积极更新。不利的一面是:闭源且上线时间短,公开反馈很少,价格和隐私政策方面仍有疑问。它适合想在 iPhone 上用本地翻译模型、并能接受一款年轻闭源应用的读者;想要可审计代码的读者可以对比 [Private Mind](/zh/power-local-llm/private-mind-review) 或 [PocketPal AI](/zh/power-local-llm/pocketpal-ai-review)。',
       },
       sources: {
         id: 'sources',
@@ -2504,7 +2496,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'On-Device AI Translator 리뷰: iPhone용 오프라인 AI 번역',
     seoTitle: 'On-Device AI Translator 리뷰: 오프라인 번역 앱',
     intro:
-      'On-Device AI Translator는 App Store에 Changwen Li(昌文 李)라는 이름으로 등록된 개인 개발자가 만든 iPhone용 번역 앱입니다. Apple의 기본 번역 또는 휴대폰에서 실행되는 언어 모델로 번역하며, 2026년 3월 1일에 처음 출시되었습니다. 이 리뷰는 App Store 목록, 개발자 지원 페이지, 개인정보 처리방침을 바탕으로 합니다.',
+      'On-Device AI Translator는 App Store에 Changwen Li(昌文 李)라는 이름으로 등록된 개인 개발자가 만든 iPhone용 번역 앱입니다. 2026년 3월 1일에 처음 출시되었습니다.',
     metaDescription:
       'On-Device AI Translator 리뷰. Hy-MT2, TranslateGemma, Qwen을 기기에서 실행해 번역하는 비공개 소스 iPhone 앱입니다. 요금제와 개인정보를 정리했습니다.',
     twitterDescription:
@@ -2680,7 +2672,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '이 앱 없이 오프라인으로 번역하기',
         content: [
           '**Apple의 번역 앱은 추가 앱 없이 iPhone에서 번역할 수 있으므로, 모델을 결제하기 전에 먼저 써 보시기 바랍니다.** [Apple 설정 안내](https://support.apple.com/ko-kr/guide/iphone/iphddb6e7264/ios)에 따르면 설정 > 앱 > 번역 > 언어에서 언어를 내려받은 뒤 오프라인 번역을 \'항상\'으로 설정합니다. \'자동\'에서는 언어를 내려받지 않은 경우 Apple 서버에서 번역이 처리될 수 있습니다.',
-          'On-Device AI Translator는 여기에 Hy-MT2, TranslateGemma, Qwen 모델을 더합니다. 앱 목록에는 카메라 번역이나 사진 번역이 언급되어 있지 않지만, Apple 안내는 번역 앱의 카메라 기능을 소개합니다. PromptQuorum은 두 앱의 품질을 비교하지 않았습니다.',
+          'On-Device AI Translator는 여기에 Hy-MT2, TranslateGemma, Qwen 모델을 더합니다. PromptQuorum은 Apple의 번역 앱과 번역 품질을 비교하지 않았습니다.',
         ],
       },
       whoShouldUse: {
@@ -2688,7 +2680,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '이런 분께 적합합니다',
         items: [
           '**iPhone에서 개인적인 글을 번역하는 분.** 개발자에 따르면 로컬 모델은 텍스트를 클라우드 서비스에 넘기지 않습니다.',
-          '**여행자와 데이터 환경이 불안정한 분.** 모델을 내려받은 뒤에는 오프라인으로 번역됩니다.',
+          '**여행자와 데이터 환경이 불안정한 분.** 개발자에 따르면 AI 모델은 내려받은 뒤 연결 없이 번역합니다.',
           '**시스템 번역 시트를 대체하고 싶은 분.** 기본 번역 앱으로 지정할 수 있습니다.',
           '**모델을 비교해 보고 싶은 분.** Hy-MT2, TranslateGemma, Qwen이 나란히 제공됩니다.',
         ],
@@ -2700,7 +2692,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**실제 품질.** PromptQuorum은 앱을 실행하지 않았으므로 번역 품질, 속도, 배터리 소모, 음성 기능은 평가하지 않았고 모델 벤치마크도 주장하지 않습니다.',
           '**가격과 무료 범위.** 앱 목록 텍스트에는 Lifetime과 Pro의 가격이 없고, 구매 없이 쓸 수 있는 AI 모델이 있는지도 나와 있지 않습니다.',
           '**소스 코드와 라이선스.** 앱은 비공개 소스이며, 개발자의 GitHub 조직에는 웹사이트 저장소만 있습니다.',
-          '**데이터 흐름.** 확인할 코드가 없으므로 위의 개인정보 설명은 개발자와 그 처리방침의 설명일 뿐입니다.',
           '**이용 실적.** 미국 App Store 평점은 4건이고 개발자는 개인이며, 출처에는 회사나 지원 약속이 언급되어 있지 않습니다. 2026년 11월 18일자 미국 서면 리뷰 한 건은 버그, 태블릿 화면 부재, 구매할 수 없는 업그레이드 항목을 보고합니다. PromptQuorum은 이 내용을 확인하지 않았습니다.',
         ],
       },
@@ -2755,11 +2746,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'On-Device AI Translator는 무료인가요?',
-            a: '다운로드는 무료이고 시스템 번역은 구매가 필요 없습니다. 설명문에 따르면 Lifetime은 Hy-MT2 1.8B와 Qwen 모델을 열고, Pro는 대형 모델을 추가합니다. 확인한 App Store 페이지에는 가격이 표시되지 않았습니다.',
+            a: '다운로드는 무료이고 시스템 번역은 구매가 필요 없습니다. 설명문에 따르면 Lifetime은 Hy-MT2 1.8B와 Qwen 모델을 열고, Pro는 대형 모델을 추가합니다.',
           },
           {
             q: '음성 대화도 번역하나요?',
-            a: '릴리스 노트에 따르면 버전 1.2에서 양방향 음성 대화와 연속 듣기가 추가되었습니다. 음성 인식이 기기에서 실행되는지는 출처에 나와 있지 않습니다.',
+            a: '네. 릴리스 노트에 따르면 버전 1.2부터 지원합니다. 음성 인식이 기기에서 실행되는지는 출처에 나와 있지 않습니다.',
           },
           {
             q: '카메라나 사진 속 글자도 번역하나요?',
@@ -2771,7 +2762,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '결론',
         content:
-          'On-Device AI Translator는 Hy-MT2, TranslateGemma, Qwen 모델을 기기에서 실행하고 20개 언어를 지원하며 시스템 번역 시트를 대체할 수 있는 iPhone 번역 앱으로, Apple의 기본 번역을 무료 대안으로 갖추고 있습니다. 또한 활발히 업데이트되고 있으며, 가장 최근 App Store 릴리스는 2026년 10월 19일입니다. 반면 비공개 소스이고 출시된 지 얼마 되지 않았으며, 평가는 네 건뿐이고, 가격이 출처에 나오지 않는 구매에 묶여 있으며, 개인정보 처리방침은 앱보다 날짜가 앞섭니다. iPhone에서 로컬 번역 모델을 쓰고 싶고 새롭고 폐쇄적인 앱을 받아들일 수 있는 독자에게 맞습니다. 검증 가능한 코드를 원한다면 [Private Mind](/ko/power-local-llm/private-mind-review)나 [PocketPal AI](/ko/power-local-llm/pocketpal-ai-review)와 비교해 보세요.',
+          'On-Device AI Translator는 로컬 번역 모델을 iPhone에서 실행합니다. 활발히 업데이트되고 있기도 합니다. 반면 비공개 소스의 새 앱이라 공개된 후기가 적고, 가격과 개인정보 처리방침에는 확인되지 않은 부분이 남아 있습니다. iPhone에서 로컬 번역 모델을 쓰고 싶고 새롭고 폐쇄적인 앱을 받아들일 수 있는 독자에게 맞습니다. 검증 가능한 코드를 원한다면 [Private Mind](/ko/power-local-llm/private-mind-review)나 [PocketPal AI](/ko/power-local-llm/pocketpal-ai-review)와 비교해 보세요.',
       },
       sources: {
         id: 'sources',
