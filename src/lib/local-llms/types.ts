@@ -99,6 +99,7 @@ export interface LLMArticle {
   comparisonTable?: { columns: string[]; rows: Array<{ [key: string]: string }> }
   sections: Record<string, LLMSection>
   schema?: Record<string, unknown>
+  schemaExtras?: Record<string, unknown> // merged into the auto-generated TechArticle (smart-home)
   supplementalSchema?: Record<string, unknown>
   howToSchema?: Record<string, unknown>
   faqSchema?: Record<string, unknown>

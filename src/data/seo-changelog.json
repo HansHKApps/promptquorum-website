@@ -110052,5 +110052,356 @@
       "period": "28 days to 2026-12-18 (ko)"
     },
     "deployedAt": null
+  },
+  {
+    "id": "8c1d59e1-6533-461b-ac21-fb743d906084",
+    "slug": "/prompt-bites/jan-vs-lm-studio",
+    "date": "2026-12-18T14:19:08.986Z",
+    "fields": [
+      {
+        "field": "en.seoTitle",
+        "old": "Jan vs LM Studio 2026: Which to Use? | PromptQuorum",
+        "new": "Jan vs LM Studio 2026: Which Local AI App to Use?"
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "Jan vs LM Studio 2026: Was wählen? | PromptQuorum",
+        "new": "Jan vs LM Studio 2026: Welche lokale KI-App passt?"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Jan (Apache 2.0, MCP) vs LM Studio (ausgefeilte Oberfläche, Modellshop): beide kostenlos, offline, für Mac, Windows und Linux. Anpassung: Jan, Komfort: LM Studio.",
+        "new": "Jan (Apache 2.0, MCP) oder LM Studio (ausgefeilte Oberfläche, Modellshop): beide kostenlos, offline, für Mac, Windows und Linux. Was passt zu Ihnen?"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Jan ou LM Studio 2026 : que choisir ? | PromptQuorum",
+        "new": "Jan ou LM Studio 2026 : quelle app d’IA locale choisir ?"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Jan (Apache 2.0, MCP) vs LM Studio (interface soignée, boutique de modèles) : gratuits, hors ligne, sur Mac, Windows et Linux. Jan pour personnaliser, LM Studio pour la facilité.",
+        "new": "Jan (Apache 2.0, MCP) ou LM Studio (interface soignée, boutique de modèles) : gratuits, hors ligne, sur Mac, Windows et Linux. Lequel choisir ?"
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "Jan vs LM Studio 2026：どちらを選ぶ？ | PromptQuorum",
+        "new": "Jan vs LM Studio 2026：どちらを選ぶ？"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "Jan vs LM Studio 2026：该选哪个？ | PromptQuorum",
+        "new": "Jan vs LM Studio 2026：该选哪个？"
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "Jan vs LM Studio 2026: qual usar? | PromptQuorum",
+        "new": "Jan vs LM Studio 2026: qual app de IA local usar?"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Jan (Apache 2.0, MCP) vs LM Studio (interface refinada, loja de modelos): ambos gratuitos, offline, em Mac, Windows e Linux. Jan para personalizar, LM Studio pela facilidade.",
+        "new": "Jan (Apache 2.0, MCP) ou LM Studio (interface refinada, loja de modelos): ambos gratuitos e offline em Mac, Windows e Linux. Veja qual escolher."
+      },
+      {
+        "field": "es.title",
+        "old": "¿Jan vs LM Studio: Cuál es mejor?",
+        "new": "Jan vs LM Studio: ¿cuál es mejor?"
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "Jan vs LM Studio 2026: ¿cuál usar? | PromptQuorum",
+        "new": "Jan vs LM Studio 2026: ¿qué app de IA local usar?"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Jan (Apache 2.0, MCP) vs LM Studio (interfaz pulida, tienda de modelos): ambos gratis, sin conexión, en Mac, Windows y Linux. Jan para personalizar, LM Studio por su facilidad.",
+        "new": "Jan (Apache 2.0, MCP) o LM Studio (interfaz pulida, tienda de modelos): ambos gratis y sin conexión en Mac, Windows y Linux. Descubre cuál elegir."
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "Jan مقابل LM Studio 2026: أيهما تختار؟ | PromptQuorum",
+        "new": "Jan مقابل LM Studio 2026: أي تطبيق ذكاء اصطناعي محلي؟"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "⁨Jan⁩ (⁨Apache 2.0⁩ مع ⁨MCP⁩) مقابل ⁨LM Studio⁩ (واجهة مصقولة ومتجر نماذج): كلاهما مجاني ويعمل دون إنترنت على ⁨Mac⁩ و⁨Windows⁩ و⁨Linux⁩. ⁨Jan⁩ للتخصيص و⁨LM Studio⁩ للسهولة.",
+        "new": "مقارنة Jan (ترخيص Apache 2.0 مع MCP) وLM Studio (واجهة مصقولة ومتجر نماذج): كلاهما مجاني ويعمل دون إنترنت على Mac وWindows وLinux."
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "Jan vs LM Studio 2026: 무엇을 선택할까? | PromptQuorum",
+        "new": "Jan vs LM Studio 2026: 무엇을 선택할까?"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "Jan(Apache 2.0, MCP)과 LM Studio(세련된 UI, 모델 스토어) 비교: 둘 다 무료·오프라인, Mac/Windows/Linux 지원. 커스터마이징은 Jan, 편의성은 LM Studio.",
+        "new": "Jan(Apache 2.0, MCP)과 LM Studio(세련된 UI, 모델 스토어) 비교: 둘 다 무료·오프라인, Mac/Windows/Linux 지원. 무엇을 고를까요?"
+      }
+    ],
+    "reason": "Full refresh: current releases, API formats, requirements, privacy, 9 locales",
+    "queries": [
+      "jan vs lm studio",
+      "lm studio vs jan",
+      "lmstudio vs jan"
+    ],
+    "baseline": {
+      "position": 7.05,
+      "impressions": 373,
+      "clicks": 7,
+      "ctr": 0.01876675603217158,
+      "period": "28 days to 2026-12-18 (en)"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "04f779c1-897c-449b-ab64-5e8d38a94d2e",
+    "slug": "/smart-home/local-small-language-models-smart-home",
+    "date": "2026-12-18T14:20:01.531Z",
+    "fields": [
+      {
+        "field": "en.seoTitle",
+        "old": "Small Language Models for Smart Home (2026)",
+        "new": "Small Language Models for Smart Home & Appliances (2026)"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "Why smart home voice and automation control favors small language models over large general-purpose LLMs — latency, on-device feasibility, and function-calling trade-offs.",
+        "new": "Which small local AI models can run smart home or appliance commands: Home Assistant tool support, public benchmark scores, model sizes and safety limits."
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "Kleine Sprachmodelle für Smart Home (2026)",
+        "new": "Kleine Sprachmodelle für Smart Home und Geräte (2026)"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Warum die Sprach- und Automatisierungssteuerung im Smart Home kleine Sprachmodelle gegenüber großen, universell einsetzbaren LLMs bevorzugt — Latenz, Machbarkeit auf dem Gerät und Function-Calling-Kompromisse.",
+        "new": "Welche kleinen lokalen KI-Modelle steuern Smart Home oder Geräte: Tool-Support in Home Assistant, öffentliche Benchmarkwerte, Modellgrößen, Sicherheit."
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Petits modèles de langage pour maison connectée (2026)",
+        "new": "Petits modèles de langage : maison connectée (2026)"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Pourquoi le contrôle vocal et l'automatisation de la maison connectée privilégient les petits modèles de langage par rapport aux grands LLM généralistes — latence, faisabilité sur l'appareil, et compromis liés à l'appel de fonctions.",
+        "new": "Quels petits modèles d\\'IA locale pour commander la maison ou un appareil : outils dans Home Assistant, résultats publics, taille des modèles, sécurité."
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "スマートホーム向け小規模言語モデル（2026年）",
+        "new": "スマートホーム・家電向け小規模言語モデル（2026年）"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "スマートホームの音声・自動化制御が大規模な汎用LLMより小規模言語モデルを優先する理由——レイテンシ、デバイス上での実現可能性、ファンクションコールのトレードオフ。",
+        "new": "家や家電を操作できる小型のローカルAIモデルはどれか。Home Assistantのツール対応、公開ベンチマークの結果、サイズの目安、安全上の注意をまとめて解説します。"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "智能家居小型语言模型（2026年）",
+        "new": "智能家居与家电的小型语言模型怎么选（2026年）"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "为什么智能家居语音和自动化控制偏好小型语言模型而非大型通用LLM——延迟、设备端可行性以及函数调用方面的权衡。",
+        "new": "哪些小型本地 AI 模型能控制智能家居或家电：Home Assistant 的工具支持要求、公开基准测试成绩、模型下载大小的参考数值，以及门锁、车库门和供暖等语音控制需要注意的安全事项。"
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "Modelos de lenguaje pequeños para hogar inteligente (2026)",
+        "new": "Modelos de lenguaje pequeños: hogar inteligente (2026)"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Por qué el control por voz y la automatización del hogar inteligente favorecen los modelos de lenguaje pequeños frente a los grandes LLM de propósito general — latencia, viabilidad en el dispositivo y compromisos de la llamada a funciones.",
+        "new": "Qué modelos pequeños de IA local controlan la casa o un electrodoméstico: herramientas en Home Assistant, resultados públicos, tamaños y seguridad."
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "Modelos de linguagem pequenos para casa inteligente (2026)",
+        "new": "Modelos de linguagem pequenos: casa inteligente (2026)"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Por que o controle por voz e a automação da casa inteligente favorecem modelos de linguagem pequenos em vez de LLMs grandes de propósito geral — latência, viabilidade no dispositivo e trade-offs de chamada de função.",
+        "new": "Quais modelos pequenos de IA local controlam a casa ou um aparelho: ferramentas no Home Assistant, resultados públicos, tamanhos e segurança."
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "نماذج اللغة الصغيرة للمنزل الذكي (⁨2026⁩)",
+        "new": "نماذج اللغة الصغيرة للمنزل الذكي والأجهزة (2026)"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "لماذا يفضّل التحكم الصوتي والأتمتة في المنزل الذكي نماذج اللغة الصغيرة على نماذج اللغة الكبيرة متعددة الأغراض — زمن الاستجابة، وقابلية التشغيل على الجهاز، ومقايضات استدعاء الوظائف.",
+        "new": "ما نماذج الذكاء الاصطناعي المحلي الصغيرة التي تتحكم بالمنزل أو الأجهزة: دعم الأدوات في Home Assistant، ونتائج معيارية عامة، وأحجام النماذج، والسلامة."
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "스마트홈용 소형 언어 모델 (2026년)",
+        "new": "스마트홈·가전용 소형 언어 모델 선택 (2026년)"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "스마트홈 음성 및 자동화 제어가 대형 범용 LLM보다 소형 언어 모델을 선호하는 이유—지연 시간, 온디바이스 실현 가능성, 함수 호출 트레이드오프.",
+        "new": "집이나 가전을 제어할 수 있는 소형 로컬 AI 모델은 무엇일까요. Home Assistant의 도구 지원 조건, 공개 벤치마크 점수, 모델 크기, 안전 주의점을 정리합니다."
+      }
+    ],
+    "reason": "Full refresh: benchmark table, safety and setup steps, 9 locales",
+    "queries": [
+      "small on-device models smart home appliance commands"
+    ],
+    "baseline": {
+      "position": 10.24,
+      "impressions": 243,
+      "clicks": 5,
+      "ctr": 0.0205761316872428,
+      "period": "28 days to 2026-12-18 (en)"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "98617e46-1dfc-420a-8a12-85520abf2592",
+    "slug": "/smart-home/home-digital-twin-explained",
+    "date": "2026-12-18T14:51:33.678Z",
+    "fields": [
+      {
+        "field": "en.title",
+        "old": "Home Digital Twin Explained (2026)",
+        "new": "Home Digital Twin (2026): What Home Assistant Provides"
+      },
+      {
+        "field": "en.seoTitle",
+        "old": "Home Digital Twin Explained (2026)",
+        "new": "Home Digital Twin (2026): What Home Assistant Provides"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "Home digital twin explained: a live, unified model of your home\\'s state that automations and a local LLM can reason over, built on existing Home Assistant data.",
+        "new": "A home digital twin is a live model of your home\\'s state. What Home Assistant already provides, where its limits are, and what to restrict first."
+      },
+      {
+        "field": "de.title",
+        "old": "Home Digital Twin erklärt (2026)",
+        "new": "Home Digital Twin (2026): Was Home Assistant schon kann"
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "Home Digital Twin erklärt (2026)",
+        "new": "Home Digital Twin (2026): Was Home Assistant schon kann"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Home Digital Twin erklärt: ein live aktualisiertes, einheitliches Modell des Zustands deines Zuhauses, über das Automatisierungen und ein lokales LLM nachdenken können, aufbauend auf bestehenden Home-Assistant-Daten.",
+        "new": "Ein Home Digital Twin ist ein Live-Modell deines Zuhauses. Was Home Assistant schon mitbringt, wo Grenzen liegen und was du einschränken solltest."
+      },
+      {
+        "field": "fr.title",
+        "old": "Jumeau numérique de la maison expliqué (2026)",
+        "new": "Jumeau numérique de la maison avec Home Assistant (2026)"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Jumeau numérique de la maison expliqué (2026)",
+        "new": "Jumeau numérique de la maison avec Home Assistant (2026)"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Jumeau numérique de la maison expliqué : un modèle unifié et en temps réel de l'état de votre maison, que les automatisations et un LLM local peuvent exploiter, construit sur les données Home Assistant existantes.",
+        "new": "Un jumeau numérique de la maison est un modèle en direct de son état. Ce que Home Assistant fournit déjà, ses limites et les accès à restreindre."
+      },
+      {
+        "field": "ja.title",
+        "old": "ホームデジタルツインを解説（2026年）",
+        "new": "ホームデジタルツインとHome Assistant（2026年）"
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "ホームデジタルツインを解説（2026年）",
+        "new": "ホームデジタルツインとHome Assistant（2026年）"
+      },
+      {
+        "field": "zh.title",
+        "old": "家庭数字孪生详解（2026年）",
+        "new": "家庭数字孪生：Home Assistant能做什么（2026年）"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "家庭数字孪生详解（2026年）",
+        "new": "家庭数字孪生：Home Assistant能做什么（2026年）"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "家庭数字孪生详解：一个实时统一的家庭状态模型，自动化和本地LLM可以据此推理，建立在现有的Home Assistant数据之上。",
+        "new": "家庭数字孪生是一个实时的全屋状态模型。本文说明Home Assistant目前已经提供哪些基础功能、它的局限在哪里，以及接入AI客户端之前应当先限制哪些访问权限。"
+      },
+      {
+        "field": "es.title",
+        "old": "Gemelo digital del hogar explicado (2026)",
+        "new": "Gemelo digital del hogar (2026) con Home Assistant"
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "Gemelo digital del hogar explicado (2026)",
+        "new": "Gemelo digital del hogar (2026) con Home Assistant"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Gemelo digital del hogar explicado: un modelo unificado y en vivo del estado de tu casa sobre el que las automatizaciones y un LLM local pueden razonar, construido sobre datos existentes de Home Assistant.",
+        "new": "Un gemelo digital del hogar es un modelo en vivo del estado de tu casa. Qué aporta ya Home Assistant, dónde están sus límites y qué restringir primero."
+      },
+      {
+        "field": "pt.title",
+        "old": "Gêmeo digital da casa explicado (2026)",
+        "new": "Gêmeo digital da casa (2026) com o Home Assistant"
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "Gêmeo digital da casa explicado (2026)",
+        "new": "Gêmeo digital da casa (2026) com o Home Assistant"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Gêmeo digital da casa explicado: um modelo unificado e ao vivo do estado da sua casa sobre o qual automações e um LLM local podem raciocinar, construído sobre dados já existentes do Home Assistant.",
+        "new": "Um gêmeo digital da casa é um modelo ao vivo do estado do imóvel. O que o Home Assistant já oferece, onde estão os limites e o que restringir primeiro."
+      },
+      {
+        "field": "ar.title",
+        "old": "شرح التوأم الرقمي للمنزل (⁨2026⁩)",
+        "new": "التوأم الرقمي للمنزل مع Home Assistant (⁨2026⁩)"
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "شرح التوأم الرقمي للمنزل (⁨2026⁩)",
+        "new": "التوأم الرقمي للمنزل مع Home Assistant (⁨2026⁩)"
+      },
+      {
+        "field": "ko.title",
+        "old": "홈 디지털 트윈 해설 (2026년)",
+        "new": "홈 디지털 트윈과 Home Assistant (2026년)"
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "홈 디지털 트윈 해설 (2026년)",
+        "new": "홈 디지털 트윈과 Home Assistant (2026년)"
+      }
+    ],
+    "reason": "Full refresh: MCP access safety, history, titles within budget, 9 locales",
+    "queries": [
+      "home digital twin",
+      "home assistant digital twin",
+      "digital twin smart home"
+    ],
+    "baseline": {
+      "position": 7.98,
+      "impressions": 245,
+      "clicks": 2,
+      "ctr": 0.00816326530612245,
+      "period": "28 days to 2026-12-18 (en)"
+    },
+    "deployedAt": null
   }
 ]
