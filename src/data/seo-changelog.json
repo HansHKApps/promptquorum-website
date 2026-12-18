@@ -109831,5 +109831,116 @@
       "period": "28 days to 2026-12-18 (ja)"
     },
     "deployedAt": null
+  },
+  {
+    "id": "7ffaccd0-d238-4291-aff6-89f6e8c45a66",
+    "slug": "/prompt-bites/convert-ollama-model-to-mlx",
+    "date": "2026-12-18T14:11:20.782Z",
+    "fields": [
+      {
+        "field": "en.seoTitle",
+        "old": "Convert Ollama Model to MLX 2026 | Prompt Bites | PromptQuorum",
+        "new": "Convert Ollama, GGUF or Safetensors to MLX (2026)"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "You cannot directly convert Ollama models to MLX. Instead, use Hugging Face weights + mlx-lm convert. Most popular models already have pre-converted MLX versions on Hugging Face.",
+        "new": "mlx-lm cannot convert Ollama or GGUF files directly. Get a ready model from mlx-community or convert Hugging Face safetensors with mlx_lm.convert."
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "Ollama-Modell zu MLX konvertieren 2026",
+        "new": "Ollama, GGUF, Safetensors zu MLX konvertieren 2026"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Ollama-Modelle lassen sich nicht direkt in MLX konvertieren. Nutzen Sie Hugging-Face-Gewichte + mlx-lm convert. Viele Modelle gibt es bereits vorkonvertiert.",
+        "new": "mlx-lm konvertiert Ollama- oder GGUF-Dateien nicht direkt. Laden Sie ein MLX-Modell von mlx-community oder wandeln Sie Safetensors mit mlx_lm.convert um."
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Convertir un modèle Ollama en MLX 2026 | Prompt Bites | PromptQuorum",
+        "new": "Convertir Ollama, GGUF ou safetensors en MLX (2026)"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Vous ne pouvez pas convertir directement les modèles Ollama en MLX. Utilisez plutôt les poids Hugging Face + mlx-lm convert. La plupart des modèles populaires disposent déjà de versions MLX pré-converties sur Hugging Face.",
+        "new": "mlx-lm ne convertit pas directement les fichiers Ollama ou GGUF. Prenez un modèle prêt sur mlx-community ou convertissez des safetensors Hugging Face."
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "OllamaモデルをMLXに変換 2026 | Prompt Bites | PromptQuorum",
+        "new": "Ollama・GGUFをMLXに変換する方法 2026"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "OllamaモデルをMLXに直接変換することはできません。代わりにHugging Faceの重みとmlx-lm convertを使用してください。Qwen 3をはじめ多くの人気モデルはHugging Faceにすでに事前変換済みMLXバージョンが存在します。",
+        "new": "mlx-lmはOllamaやGGUFのファイルを直接変換できません。mlx-communityの変換済みモデルを使うか、Hugging Faceのsafetensorsをmlx_lm.convertで変換します。"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "将 Ollama 模型转换为 MLX 2026 | Prompt Bites | PromptQuorum",
+        "new": "将 Ollama、GGUF 模型转换为 MLX（2026）"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "您无法直接将 Ollama 模型转换为 MLX 格式。请改用 Hugging Face 权重 + mlx-lm convert。大多数流行模型在 Hugging Face 上已有预转换的 MLX 版本。",
+        "new": "mlx-lm 无法直接转换 Ollama 或 GGUF 文件。可从 mlx-community 下载现成的 MLX 模型，或用 mlx_lm.convert 转换 safetensors 权重。"
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "Converter modelos do Ollama para MLX 2026 | PromptQuorum",
+        "new": "Converter Ollama, GGUF ou safetensors em MLX (2026)"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Você não pode converter modelos do Ollama para MLX diretamente. Use pesos do Hugging Face + mlx-lm convert. A maioria dos modelos populares já tem versão MLX pré-convertida.",
+        "new": "O mlx-lm não converte arquivos do Ollama ou GGUF diretamente. Use um modelo pronto da mlx-community ou converta safetensors do Hugging Face."
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "Convertir modelos de Ollama a MLX 2026 | PromptQuorum",
+        "new": "Convertir Ollama, GGUF o safetensors a MLX (2026)"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "No puedes convertir modelos de Ollama a MLX directamente. Usa pesos de Hugging Face + mlx-lm convert. La mayoría de modelos populares ya tienen versión MLX.",
+        "new": "mlx-lm no convierte directamente archivos de Ollama o GGUF. Usa un modelo listo de mlx-community o convierte safetensors de Hugging Face a MLX."
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "تحويل نماذج ⁨Ollama⁩ إلى ⁨MLX 2026⁩ | ⁨PromptQuorum⁩",
+        "new": "تحويل نماذج Ollama وGGUF إلى MLX على Mac (2026)"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "معظم نماذج ⁨Llama 3⁩ و⁨Qwen⁩ و⁨Mistral⁩ لها نسخ ⁨MLX⁩ جاهزة على ⁨Hugging Face⁩. لا يمكن تحويل نماذج ⁨Ollama⁩ مباشرةً؛ استخدم ⁨mlx-lm convert⁩.",
+        "new": "لا يحوّل mlx-lm ملفات Ollama أو GGUF مباشرةً. نزّل نموذج MLX جاهزًا من mlx-community أو حوّل أوزان safetensors من Hugging Face بالأمر mlx_lm.convert."
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "Ollama 모델 MLX 변환 2026 | PromptQuorum",
+        "new": "Ollama·GGUF 모델 MLX 변환 방법 (2026)"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "Ollama 모델을 MLX로 직접 변환할 수 없습니다. Hugging Face 가중치와 mlx-lm convert를 사용하십시오. 대부분의 인기 모델은 이미 MLX 버전이 존재합니다.",
+        "new": "mlx-lm은 Ollama·GGUF 파일을 직접 변환하지 못합니다. mlx-community 모델을 쓰거나 safetensors를 변환하십시오."
+      }
+    ],
+    "reason": "Full refresh: verified convert flags, GGUF route, Ollama MLX status, 9 locales",
+    "queries": [
+      "convert safetensors to mlx",
+      "ollama mlx models",
+      "convert gguf to mlx"
+    ],
+    "baseline": {
+      "position": 8.2,
+      "impressions": 800,
+      "clicks": 9,
+      "ctr": 0.01125,
+      "period": "28 days to 2026-12-18 (en)"
+    },
+    "deployedAt": null
   }
 ]
