@@ -109942,5 +109942,115 @@
       "period": "28 days to 2026-12-18 (en)"
     },
     "deployedAt": null
+  },
+  {
+    "id": "2da3a58c-b141-4929-a157-199b05f7ee46",
+    "slug": "/power-local-llm/local-coding-llm-without-internet",
+    "date": "2026-12-18T14:13:43.639Z",
+    "fields": [
+      {
+        "field": "en.seoTitle",
+        "old": "Local Coding LLM Without Internet: Fully Offline Dev Setup 2026",
+        "new": "Local Coding LLM Without Internet: Offline Setup 2026"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "Offline coding stack tested on a 14-hour flight. Local LLM, cached npm/pip, Devdocs, ripgrep — ~60 GB on disk, zero network calls. Pre-flight checklist included.",
+        "new": "Offline coding stack tested on a 14-hour flight: local LLM, cached npm and pip, DevDocs and ripgrep, about 60 GB on disk. Pre-flight checklist included."
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "LLM local para programar sin internet: setup offline 2026",
+        "new": "LLM local para programar sin internet: guía offline 2026"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Stack de programación offline probado en un vuelo de 14 horas: LLM local, npm/pip en caché, Devdocs y ripgrep. ~60 GB en disco, cero red. Con checklist previa.",
+        "new": "Stack de programación offline probado en un vuelo de 14 horas: LLM local, npm y pip en caché, DevDocs y ripgrep, unos 60 GB en disco. Con checklist."
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "LLM local para programar sem internet: setup offline 2026",
+        "new": "LLM local para programar sem internet: guia offline 2026"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Stack de programação offline testada em um voo de 14 horas: LLM local, npm/pip em cache, Devdocs e ripgrep. ~60 GB em disco, zero rede. Com checklist prévio.",
+        "new": "Stack de programação offline testada em um voo de 14 horas: LLM local, npm e pip em cache, DevDocs e ripgrep, cerca de 60 GB em disco. Com checklist."
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "Offline-Coding: Lokales LLM ohne Internet 2026",
+        "new": "Lokales Coding-LLM ohne Internet: Offline-Setup 2026"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Offline programmieren auf einem 14-Stunden-Flug getestet: lokales LLM, gepufferte npm/pip, DevDocs und ripgrep (~60 GB). Mit Pre-Flight-Checkliste.",
+        "new": "Offline-Coding auf einem 14-Stunden-Flug getestet: lokales LLM, gepuffertes npm und pip, DevDocs und ripgrep, etwa 60 GB Speicher. Mit Checkliste."
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Coder avec un LLM local sans internet 2026",
+        "new": "LLM de code local sans internet : guide hors ligne 2026"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Programmation hors ligne testée lors d\\'un vol de 14 heures. LLM local, npm/pip en cache, Devdocs, ripgrep – ~60 Go sur disque, zéro appels réseau. Liste de contrôle pré-vol incluse.",
+        "new": "Pile de code hors ligne testée sur un vol de 14 heures : LLM local, npm et pip en cache, DevDocs et ripgrep, environ 60 Go de disque. Avec checklist."
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "オフラインコーディング：インターネットなしのローカルLLM 2026",
+        "new": "ネット不要のローカルLLMコーディング環境 2026"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "14時間のフライトでテストされたオフラインコーディング。ローカルLLM、キャッシュされたnpm/pip、Devdocs、ripgrep – ディスク上約60GB、ゼロネットワーク呼び出し。フライト前チェックリスト付属。",
+        "new": "14時間のフライトで試したオフライン開発環境。ローカルLLM、npmとpipのキャッシュ、DevDocs、ripgrepで約60 GB。チェックリスト付き。"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "离线编码：无互联网的本地LLM 2026",
+        "new": "断网可用的本地LLM编程环境离线搭建指南 2026"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "在14小时飞行上测试离线编码。本地LLM、缓存npm/pip、Devdocs、ripgrep – 磁盘上约60GB、零网络调用。包括离飞前检查清单。",
+        "new": "在14小时航班上测试过的离线编程方案:本地LLM模型、npm与pip软件包缓存、DevDocs离线文档和ripgrep本地搜索,约占60 GB磁盘,附起飞前检查清单。"
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "⁨LLM⁩ برمجة محلي بدون إنترنت: إعداد ⁨offline⁩ كامل ⁨2026⁩",
+        "new": "LLM محلي للبرمجة بلا إنترنت: إعداد كامل 2026"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "إعداد برمجة دون إنترنت اختُبر على رحلة 14 ساعة: Qwen3-Coder 30B، وContinue.dev، وDevdocs، ونحو 60 غيغابايت على القرص. قائمة مراجعة ما قبل الرحلة.",
+        "new": "إعداد برمجة دون إنترنت اختُبر على رحلة 14 ساعة: نموذج محلي، وذاكرة npm وpip، وDevDocs وripgrep، ونحو 60 غيغابايت على القرص. مع قائمة مراجعة."
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "인터넷 없이 코딩하는 로컬 LLM: 오프라인 설정 2026",
+        "new": "로컬 LLM 코딩: 인터넷 없는 오프라인 설정 2026"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "14시간 비행으로 검증된 오프라인 코딩 스택: 로컬 LLM, npm/pip 캐시, Devdocs, ripgrep. 디스크 ~60 GB, 네트워크 완전 차단. 비행 전 체크리스트 포함.",
+        "new": "14시간 비행에서 검증한 오프라인 LLM 코딩 환경: 로컬 LLM, npm·pip 캐시, DevDocs, ripgrep, 디스크 약 60 GB. 비행 전 체크리스트 포함."
+      }
+    ],
+    "reason": "Full refresh: verified offline setup steps, current tools and models, 9 locales",
+    "queries": [
+      "로컬 llm 코딩",
+      "offline llm coding"
+    ],
+    "baseline": {
+      "position": 7.44,
+      "impressions": 255,
+      "clicks": 5,
+      "ctr": 0.0196078431372549,
+      "period": "28 days to 2026-12-18 (ko)"
+    },
+    "deployedAt": null
   }
 ]
