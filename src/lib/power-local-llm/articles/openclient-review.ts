@@ -1,10 +1,10 @@
 // OpenClient Review: Free Apple Chat App for Ollama and LiteLLM
 // Slug: openclient-review
 // Companion to: enchanted-review, msty-review, librechat-review-2026, best-local-llm-apps-iphone-2026
-// Sources: the maker's page and privacy policy (arturocarreterocalvo.com/openclient-llm, policy dated 2026-07-15), the GitHub repo
+// Sources: the maker's page and privacy policy (arturocarreterocalvo.com/openclient-llm, policy and terms dated 2026-12-14), the GitHub repo
 // artcc/openclient-llm (README, AGPL-3.0 licence field, Releases, contributors) and the App Store listing id6761379499 via the iTunes
-// lookup API (free in US/DE/FR/JP/ES/BR/KR storefronts), all read 2026-10-24. No hands-on use; the request came from the site owner and
-// no maker comment exists. Last upstream update 2026-10-23 (App Store v1.7.30) => no stale warning. 9 locales.
+// lookup API (free in US/DE/FR/JP/ES/BR/KR storefronts), first read 2026-10-24, re-read 2026-12-18. No hands-on use; the request came from the site owner and
+// no maker comment exists. Last upstream update 2026-12-18 (App Store v1.8.0) => no stale warning. 9 locales.
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
@@ -14,21 +14,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-24',
-    dateModified: '2026-10-24',
-    next_refresh_due: '2027-04-24',
+    dateModified: '2026-12-18',
+    next_refresh_due: '2027-06-18',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/openclient-review-hero-en.webp',
-    title: 'OpenClient Review: Free Apple Chat App for Ollama and LiteLLM',
-    seoTitle: 'OpenClient Review: Free Chat App for Ollama and LiteLLM',
+    title: 'OpenClient Review: Free Open-Source Chat App for iPhone and Mac',
+    seoTitle: 'OpenClient Review: Open-Source iOS Chat App for Ollama',
     intro:
-      'OpenClient is a free, open-source chat app for iPhone, iPad and Mac from Arturo Carretero Calvo, an independent developer. It contains no AI model of its own: you point it at an Ollama, LiteLLM or other OpenAI-compatible server that you run, and it chats with the models that server offers. This review reflects the maker\'s website and privacy policy, the GitHub repository and the App Store listing, as checked on 24 October 2026.',
+      'OpenClient is a free, open-source chat app for iPhone, iPad and Mac from Arturo Carretero Calvo, an independent developer. Since version 1.8.0 it can run models on a compatible Apple device (Apple Intelligence or a downloaded MLX model), and it can also connect to an Ollama, LiteLLM, LM Studio or other OpenAI-compatible server that you run. This review reflects the App Store listing, the GitHub repository and the maker\'s website, privacy policy and terms, accessed on 18 December 2026.',
     metaDescription:
-      'OpenClient review: a free, AGPL-licensed iPhone, iPad and Mac chat app for your own Ollama, LiteLLM or OpenAI-compatible server. Features, privacy, limits.',
+      'OpenClient review: a free, open-source iPhone, iPad and Mac chat app for on-device models or your own Ollama or LM Studio server. Privacy and limits.',
     twitterDescription:
-      'OpenClient review: a free, open-source Apple chat client that needs your own Ollama or LiteLLM server. What the sources confirm, how it handles data and what was not tested.',
+      'OpenClient review: a free, open-source Apple chat app that runs models on the device or connects to your own server. What the sources confirm and what was not tested.',
     audience:
-      'Apple users who run, or plan to run, their own Ollama or LiteLLM server and want to know what this native client does, what it needs and what the sources do not confirm.',
-    readTime: '6 min read',
+      'Apple users who want local AI on an iPhone, iPad or Mac, on the device or from their own server, and want to know what this app needs and what the sources do not confirm.',
+    readTime: '7 min read',
     educationalLevel: 'Beginner',
     affiliateDisclosure: false,
     primaryTerm: 'OpenClient review',
@@ -40,28 +40,37 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'native ollama app mac',
       'openai-compatible chat app iphone',
       'openclient vs enchanted',
+      'openclient github',
+      'ios chat app open source',
+      'ollama ios app',
+      'lm studio iphone client',
+      'offline ai chat iphone',
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: ['iPhone', 'iPad', 'Mac'],
     leadAnswerBlock:
-      '**OpenClient is a free, open-source chat app for iPhone, iPad and Mac that connects to an Ollama, LiteLLM or OpenAI-compatible server you run — it has no model of its own, so it does nothing without that server.**',
+      '**OpenClient is a free, open-source chat app for iPhone, iPad and Mac that answers either with a model on a compatible Apple device or through your own Ollama, LiteLLM, LM Studio or OpenAI-compatible server.**',
     quickAnswerTop: {
       en: {
         question: 'What do I need to use OpenClient?',
         answer:
-          'A server it can talk to and an Apple device running version 26 of the operating system. The app is free; the AI runs wherever your server runs. Speed and privacy of that setup were not tested here.',
+          'An Apple device on version 26.6 or later of its operating system, plus one of two things: hardware that supports Apple Intelligence or an MLX model, or a server you run. The app is free. Speed and answer quality were not tested here.',
         bullets: [
           'Free on the [App Store](https://apps.apple.com/us/app/id6761379499) for iPhone, iPad and Mac.',
-          'Works with Ollama, LiteLLM and other servers that follow the OpenAI-compatible API.',
-          'Requires iOS, iPadOS or macOS 26 or later.',
+          'Offline chat on compatible devices, using Apple Intelligence or a downloaded MLX model.',
+          'Or connect Ollama, LiteLLM, LM Studio or another OpenAI-compatible server.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
       { label: 'Quick Answer', anchor: 'quick-answer' },
       { label: 'What Is OpenClient?', anchor: 'what-is-openclient' },
       { label: 'Get It', anchor: 'get-it' },
+      {
+        label: 'Running Models on the Device',
+        anchor: 'on-device-models',
+      },
       { label: 'Features Confirmed by the Sources', anchor: 'key-features' },
       { label: 'Privacy and Network Use', anchor: 'privacy' },
       { label: 'Who Should Use It', anchor: 'who-should-use' },
@@ -80,43 +89,43 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'OpenClient is an open-source Apple-platform chat client that connects to the Ollama, LiteLLM or OpenAI-compatible server you operate instead of running a model itself.',
+            text: 'OpenClient is an open-source Apple-platform chat app that runs models on a compatible device or connects to a server you operate.',
           },
           {
             type: 'plain-terms',
-            text: 'You install it like any app, enter your server\'s address in Settings and chat with the models that server lists. What happens to your messages after that depends on your server and on any cloud provider it forwards to.',
+            text: 'You install it like any app, then either download a model in the Models screen or enter your server\'s address in Settings. An on-device reply is generated on your device; a server reply depends on your server and on any cloud provider it forwards to.',
           },
         ],
         items: [
           'Maker: Arturo Carretero Calvo, an independent developer; the repository dates from 29 March 2026 and the App Store release from 8 April 2026.',
           'License: GNU AGPL v3.0, with the full source public on GitHub.',
-          'Pace: the GitHub Releases page shows macOS builds on 2, 14 and 22 October 2026, so the project is actively updated.',
-          'Languages: the interface is available in ten languages, including English, German, French, Spanish, Portuguese (Portugal) and Japanese; no Chinese, Arabic or Korean interface is listed.',
+          'Pace: the App Store shows version 1.8.0 dated 18 December 2026, and GitHub lists a Mac build 1.8.5 dated 15 December 2026, so the project is actively updated.',
+          'Languages: ten interface languages, including English, German, French, Spanish, Italian, Portuguese (Portugal) and Japanese; no Chinese, Arabic or Korean interface is listed.',
         ],
       },
       overview: {
         id: 'what-is-openclient',
         title: 'What Is OpenClient?',
         content: [
-          '**OpenClient is a chat front end, not an AI engine: it sends your messages to the server whose address you enter and displays the replies.** The maker describes it as a private AI chat for Apple platforms built around "your server, your models, your choice", with support for LiteLLM proxies, Ollama and other servers that follow the OpenAI-compatible API.',
-          'The App Store title is "OpenClient: Private AI Chat" and the seller is Arturo Carretero Calvo, who also publishes the source code on GitHub.',
+          '**OpenClient is a chat app with two ways to get a reply: a model on your device, or a server whose address you enter.** The maker\'s site uses the line "Your AI, Your Way" and names Apple Intelligence and MLX for on-device use, and Ollama, LiteLLM and LM Studio for servers.',
+          'The App Store title is "OpenClient: Private AI Chat" and the seller is Arturo Carretero Calvo, who also publishes the source code on GitHub. An earlier App Store version, 1.7.30, listed server connections only, so older write-ups may describe it as a server-only client.',
         ],
       },
       getIt: {
         id: 'get-it',
         title: 'Get It',
         content: [
-          '**OpenClient installs like any Apple app — App Store or a signed Mac download, no terminal — but it needs a separate server to talk to.** Set up Ollama or a LiteLLM proxy first, then enter its address in the app\'s Settings.',
+          '**OpenClient installs like any Apple app: from the App Store or as a signed Mac download, without a terminal.** A server is optional on hardware that can run a model itself; otherwise set up Ollama, LM Studio or a LiteLLM proxy first and enter its address in the app\'s Settings.',
         ],
         columns: ['Platform', 'Where to get it'],
         rows: [
           {
             'Platform': 'iPhone and iPad',
-            'Where to get it': '[App Store](https://apps.apple.com/us/app/id6761379499) (free, iOS or iPadOS 26 or later)',
+            'Where to get it': '[App Store](https://apps.apple.com/us/app/id6761379499) (free, iOS or iPadOS 26.6 or later)',
           },
           {
             'Platform': 'Mac',
-            'Where to get it': '[App Store](https://apps.apple.com/us/app/id6761379499) or the signed [.dmg download](https://github.com/artcc/openclient-llm/releases) (macOS 26 or later)',
+            'Where to get it': '[App Store](https://apps.apple.com/us/app/id6761379499) or the signed [.dmg download](https://github.com/artcc/openclient-llm/releases) (macOS 26.6 or later)',
           },
           {
             'Platform': 'Beta',
@@ -128,14 +137,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'Platform': 'Privacy policy',
-            'Where to get it': '[Privacy policy](https://www.arturocarreterocalvo.com/openclient-llm/privacy.html) (dated 15 July 2026)',
+            'Where to get it': '[Privacy policy](https://www.arturocarreterocalvo.com/openclient-llm/privacy.html) (dated 14 December 2026)',
           },
           {
             'Platform': 'Source code',
             'Where to get it': '[GitHub](https://github.com/artcc/openclient-llm) (AGPL v3.0)',
           },
         ],
-        note: 'Version reviewed: 1.7.30, shown on the App Store as updated on 23 October 2026 (the matching GitHub release is dated 22 October). The App Store price is free in the storefronts checked; the privacy policy also mentions voluntary purchases through Apple.',
+        note: 'Version reviewed: 1.8.0, with an App Store release date of 18 December 2026 (GitHub lists a Mac build 1.8.5 dated 15 December). The app is free and no feature needs a purchase. Optional support in the US store, accessed 18 December 2026: tips of $2.99, $3.99 or $8.99, or a subscription at $2.99 per month or $8.99 per year.',
+      },
+      onDevice: {
+        id: 'on-device-models',
+        title: 'Running Models on the Device',
+        content: [
+          '**On a compatible iPhone, iPad or Mac, OpenClient can chat offline without any server.** The developer added this in version 1.8.0.',
+        ],
+        items: [
+          '**Two engines.** Apple Intelligence (Apple\'s built-in Foundation Models) or a downloaded MLX model on supported Apple silicon.',
+          '**Setup.** Open Models and look for On Device to check compatibility and download sizes; downloads can be paused, resumed and removed without losing chats.',
+          '**Choosing.** Pick an on-device model per chat or set one as the default; the app asks for confirmation before an on-device chat moves to a server model.',
+          '**Tools.** Compatible models can check the date and time and use memory offline; server tools are off by default in on-device chats.',
+        ],
+        note: 'Model downloads come from Hugging Face and each model has its own license. Which devices can run which model depends on memory and storage; no model was run for this review.',
       },
       features: {
         id: 'key-features',
@@ -150,6 +173,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Conversations.** History with search, pins and tags, branching from any message, a private session-only chat, JSON backup and export, and optional iCloud sync.',
           '**Apple integration.** Share Sheet, Shortcuts and Siri actions, a Control Center toggle, widgets and, on the Mac, a menu bar companion.',
           '**Memory and templates.** Notes you save yourself or let the model save, a user profile and reusable system-prompt templates.',
+          '**Organizing.** Folders, favorite messages, a gallery of attached images and documents, and drag and drop.',
         ],
         note: 'None of these was tested for this review, and several depend on what your server supports.',
       },
@@ -157,8 +181,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'Privacy and Network Use',
         content: [
-          '**According to the privacy policy, OpenClient has no developer-operated backend for conversations, analytics, telemetry or crash reports, and it sends your messages only to the server address you configure.** The server URL and API keys are kept in the device Keychain, and conversations stay on the device or, if you switch sync on, in your own iCloud account.',
-          'The policy names the exceptions: anything your server forwards to cloud model or search providers, Apple\'s speech recognition if you choose it for dictation (Apple does not guarantee it runs on the device), purchases handled by Apple, and the optional feedback board built on Votice, which may send a random persistent device identifier and technical data such as platform, language and app version. The policy is dated 15 July 2026.',
+          '**According to the privacy policy, OpenClient has no developer-operated backend for conversations, analytics, telemetry or crash reports.** On-device chats generate replies on the device; remote chats go to the server you configure. API keys and the server URL are kept in the device Keychain, and iCloud sync, if you switch it on, uses your own account.',
+          'The policy, dated 14 December 2026, names the outside services: Hugging Face for model downloads (it sees your IP address and the files), whatever your server forwards to, Apple\'s speech recognition if you choose it, iCloud, the Votice feedback board, and RevenueCat for optional purchases. When configured, RevenueCat is contacted at launch even if you never buy anything, with a pseudonymous ID and technical data. If you enable server tools in an on-device chat, conversation details, queries or images may be sent to your server. Apple does not guarantee that its speech recognition runs on the device, and the Votice board may send a random persistent device identifier with technical data.',
         ],
         callouts: [
           {
@@ -174,16 +198,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Apple users who already run Ollama or LiteLLM** and want a native iPhone, iPad and Mac front end.',
           '**People who want to read the source** of the chat app that handles their prompts.',
           '**LiteLLM users** who want MCP tools and cost data in a mobile client.',
+          '**People who want offline chat on a supported Apple device** and may add a home server later.',
         ],
       },
       whoShouldNotUse: {
         id: 'who-should-not-use',
         title: 'What We Could Not Verify',
         items: [
-          '**Hands-on quality.** Streaming speed, battery use, reliability on mobile networks and answer quality were not tested.',
+          '**Hands-on quality.** On-device speed and memory use, streaming, battery use, reliability on mobile networks and answer quality were not tested.',
           '**Server compatibility.** The README says basic chat needs only model listing and chat completions; whether a given server supports every feature was not checked.',
           '**Remote-access security.** How you expose and protect your server is outside the app and was not assessed.',
-          '**Long-term support.** GitHub lists a single contributor, and the sources state no roadmap or support commitment.',
+          '**Long-term support.** GitHub lists a single contributor; the README links a public roadmap but the sources state no support commitment.',
         ],
       },
       vsAlternatives: {
@@ -210,6 +235,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Price / license': 'Free / MIT',
             'Key difference': 'Self-hosted multi-model chat with team features',
           },
+          {
+            App: '[Reins](/power-local-llm/reins-review)',
+            Platforms: 'iOS, iPadOS, macOS',
+            'Price / license': 'Freemium / closed source',
+            'Key difference': 'Also offers on-device MLX; paid Pro tier',
+          },
         ],
         note: 'Competitor details change often; confirm each app\'s current price, license and platforms on its own listing.',
       },
@@ -229,22 +260,30 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'What address do I enter in Settings?',
             a: 'For LiteLLM, your proxy\'s address on port 4000. For Ollama directly, its address on port 11434 including the /v1 path, because the app appends API paths without adding or removing /v1.',
           },
+          {
+            q: 'Does OpenClient work without a server?',
+            a: 'Yes, on a compatible device: it uses Apple Intelligence or a downloaded MLX model. On other hardware you need a server.',
+          },
+          {
+            q: 'What does OpenClient cost?',
+            a: 'The app is free and all features are available without paying. Tips and monthly or annual support subscriptions are optional, and your model provider may charge for usage.',
+          },
         ],
       },
       verdict: {
         id: 'verdict',
         title: 'Verdict',
         content:
-          'OpenClient suits people who already operate an Ollama or LiteLLM server and want a free, open-source, native client for iPhone, iPad and Mac; it is the wrong choice for anyone hoping for an app that runs a model on the phone. The sources show a feature-rich, frequently updated project, but speed, reliability and the privacy claims were not tested here. Compare [Enchanted](/power-local-llm/enchanted-review) if you only use Ollama, or [Msty](/power-local-llm/msty-review) for a desktop app that covers local and cloud models.',
+          'OpenClient suits Apple users who want one free, open-source app for on-device chat and for their own Ollama, LM Studio or LiteLLM server. It needs version 26.6, and on-device use needs supported hardware. The sources show a feature-rich, frequently updated project, but speed, reliability and the privacy claims were not tested here. Compare [Enchanted](/power-local-llm/enchanted-review) if you only use Ollama, [Reins](/power-local-llm/reins-review) for another app with on-device models, or [Msty](/power-local-llm/msty-review) for a desktop app.',
       },
       sources: {
         id: 'sources',
         title: 'Sources',
         items: [
-          '[OpenClient on the App Store](https://apps.apple.com/us/app/id6761379499) — version, update date, price, supported devices and description, checked 24 October 2026.',
-          '[OpenClient website](https://www.arturocarreterocalvo.com/openclient-llm/) — the maker\'s product page: features, setup and download links.',
-          '[OpenClient privacy policy](https://www.arturocarreterocalvo.com/openclient-llm/privacy.html) — data handling, third-party services and permissions; revision dated 15 July 2026.',
-          '[artcc/openclient-llm on GitHub](https://github.com/artcc/openclient-llm) — README, AGPL v3.0 license, release history and contributor list, checked 24 October 2026.',
+          '[OpenClient on the App Store](https://apps.apple.com/us/app/id6761379499) — version, update date, price, support tiers, requirements and release notes, accessed 18 December 2026.',
+          '[OpenClient website](https://www.arturocarreterocalvo.com/openclient-llm/) — on-device models, supported servers and pricing statement.',
+          '[OpenClient privacy policy](https://www.arturocarreterocalvo.com/openclient-llm/privacy.html) and [terms of use](https://www.arturocarreterocalvo.com/openclient-llm/terms) — data handling, third-party services and purchases; both dated 14 December 2026.',
+          '[artcc/openclient-llm on GitHub](https://github.com/artcc/openclient-llm) — README, AGPL v3.0 license, releases, roadmap link and contributor list, accessed 18 December 2026.',
         ],
       },
       relatedReading: {
@@ -254,6 +293,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Enchanted Review](/power-local-llm/enchanted-review) — a minimal macOS and iOS client for Ollama.',
           '[Msty Review](/power-local-llm/msty-review) — a cross-platform chat app for local and cloud models.',
           '[LibreChat Review](/power-local-llm/librechat-review-2026) — a self-hosted multi-model chat interface.',
+          '[Reins Review](/power-local-llm/reins-review) — an iPhone, iPad and Mac app with server and on-device modes.',
           '[Best Local LLM Apps for iPhone in 2026](/power-local-llm/best-local-llm-apps-iphone-2026) — the broader iPhone roundup.',
           '[Local LLM Software Directory](/directory) — the full catalog, including OpenClient\'s entry.',
         ],
@@ -262,18 +302,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: 'OpenClient Review: Free Apple Chat App for Ollama and LiteLLM',
+      headline: 'OpenClient Review: Free Open-Source Chat App for iPhone and Mac',
       description:
-        'OpenClient review: a free, open-source Apple chat client that needs your own Ollama or LiteLLM server. What the sources confirm, how it handles data and what was not tested.',
+        'OpenClient review: a free, open-source Apple chat app that runs models on the device or connects to your own server. What the sources confirm and what was not tested.',
       url: 'https://www.promptquorum.com/power-local-llm/openclient-review',
       inLanguage: 'en',
       datePublished: '2026-10-24',
-      dateModified: '2026-10-24',
+      dateModified: '2026-12-18',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Beginner',
       proficiencyLevel: 'Beginner',
-      audience: { '@type': 'Audience', audienceType: 'Apple users who run their own Ollama or LiteLLM server' },
+      audience: { '@type': 'Audience', audienceType: 'Apple users who want local AI on the device or from their own server' },
       about: [
         { '@type': 'Thing', name: 'OpenClient' },
         { '@type': 'Thing', name: 'Ollama' },
@@ -295,21 +335,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-24',
-    dateModified: '2026-10-24',
-    next_refresh_due: '2027-04-24',
+    dateModified: '2026-12-18',
+    next_refresh_due: '2027-06-18',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/openclient-review-hero-de.webp',
-    title: 'OpenClient-Rezension: Kostenlose Apple-Chat-App für Ollama und LiteLLM',
-    seoTitle: 'OpenClient-Rezension: Chat-App für Ollama und LiteLLM',
+    title: 'OpenClient-Rezension: kostenlose Open-Source-Chat-App für iPhone und Mac',
+    seoTitle: 'OpenClient-Rezension: Open-Source-Chat für iOS und Ollama',
     intro:
-      'OpenClient ist eine kostenlose, quelloffene Chat-App für iPhone, iPad und Mac von Arturo Carretero Calvo, einem unabhängigen Entwickler. Sie enthält kein eigenes KI-Modell: Sie verbinden sie mit einem Ollama-, LiteLLM- oder anderen OpenAI-kompatiblen Server, den Sie selbst betreiben, und chatten mit den Modellen, die dieser Server anbietet. Diese Rezension gibt die Website und die Datenschutzerklärung des Entwicklers, das GitHub-Repository und den App-Store-Eintrag wieder, wie am 24. Oktober 2026 geprüft.',
+      'OpenClient ist eine kostenlose, quelloffene Chat-App für iPhone, iPad und Mac von Arturo Carretero Calvo, einem unabhängigen Entwickler. Seit Version 1.8.0 kann sie Modelle auf einem kompatiblen Apple-Gerät ausführen (Apple Intelligence oder ein heruntergeladenes MLX-Modell) und sich außerdem mit einem Ollama-, LiteLLM-, LM-Studio- oder anderen OpenAI-kompatiblen Server verbinden, den Sie selbst betreiben. Diese Rezension beruht auf dem App-Store-Eintrag, dem GitHub-Repository sowie der Website, Datenschutzerklärung und den Nutzungsbedingungen des Entwicklers, geprüft am 18. Dezember 2026.',
     metaDescription:
-      'OpenClient-Rezension: kostenlose AGPL-Chat-App für iPhone, iPad und Mac, die Ihren eigenen Ollama-, LiteLLM- oder OpenAI-kompatiblen Server nutzt.',
+      'OpenClient-Rezension: kostenlose Open-Source-Chat-App für iPhone, iPad und Mac, mit Modellen auf dem Gerät oder eigenem Ollama- oder LM-Studio-Server.',
     twitterDescription:
-      'OpenClient-Rezension: ein kostenloser, quelloffener Apple-Chat-Client, der einen eigenen Ollama- oder LiteLLM-Server braucht. Was die Quellen bestätigen, wie die App mit Daten umgeht und was nicht getestet wurde.',
+      'OpenClient-Rezension: kostenlose, quelloffene Apple-Chat-App mit Modellen auf dem Gerät oder eigenem Server. Was die Quellen belegen und was nicht getestet wurde.',
     audience:
-      'Apple-Nutzer, die einen eigenen Ollama- oder LiteLLM-Server betreiben oder planen und wissen möchten, was dieser native Client kann, was er voraussetzt und was die Quellen nicht bestätigen.',
-    readTime: '6 Min. Lesezeit',
+      'Apple-Nutzer, die lokale KI auf iPhone, iPad oder Mac wollen, auf dem Gerät oder vom eigenen Server, und wissen möchten, was die App benötigt und was die Quellen nicht belegen.',
+    readTime: '7 Min. Lesezeit',
     educationalLevel: 'Beginner',
     affiliateDisclosure: false,
     primaryTerm: 'OpenClient Rezension',
@@ -321,28 +361,40 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'native ollama app mac',
       'openai-kompatible chat app iphone',
       'openclient vs enchanted',
+      'openclient',
+      'open client app',
+      'openclient rezension app',
+      'openclient ios',
+      'ollama app iphone',
+      'lm studio iphone client',
+      'offline ki chat iphone',
+      'open source chat app ios',
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: ['iPhone', 'iPad', 'Mac'],
     leadAnswerBlock:
-      '**OpenClient ist eine kostenlose, quelloffene Chat-App für iPhone, iPad und Mac, die sich mit einem von Ihnen betriebenen Ollama-, LiteLLM- oder OpenAI-kompatiblen Server verbindet — sie hat kein eigenes Modell und funktioniert ohne diesen Server nicht.**',
+      '**OpenClient ist eine kostenlose, quelloffene Chat-App für iPhone, iPad und Mac, die entweder mit einem Modell auf einem kompatiblen Apple-Gerät oder über Ihren eigenen Ollama-, LiteLLM-, LM-Studio- oder OpenAI-kompatiblen Server antwortet.**',
     quickAnswerTop: {
       de: {
-        question: 'Was brauche ich, um OpenClient zu nutzen?',
+        question: 'Was brauche ich für OpenClient?',
         answer:
-          'Einen Server, mit dem die App sprechen kann, und ein Apple-Gerät mit Version 26 des Betriebssystems. Die App ist kostenlos; die KI läuft dort, wo Ihr Server läuft. Tempo und Datenschutz dieses Aufbaus wurden hier nicht getestet.',
+          'Ein Apple-Gerät mit Betriebssystemversion 26.6 oder neuer und dazu eines von beiden: Hardware, die Apple Intelligence oder ein MLX-Modell unterstützt, oder einen eigenen Server. Die App ist kostenlos. Tempo und Antwortqualität wurden hier nicht getestet.',
         bullets: [
-          'Kostenlos im [App Store](https://apps.apple.com/us/app/id6761379499) für iPhone, iPad und Mac.',
-          'Funktioniert mit Ollama, LiteLLM und anderen Servern, die der OpenAI-kompatiblen API folgen.',
-          'Setzt iOS, iPadOS oder macOS 26 oder neuer voraus.',
+          'Kostenlos im [App Store](https://apps.apple.com/de/app/id6761379499) für iPhone, iPad und Mac.',
+          'Offline-Chat auf kompatiblen Geräten mit Apple Intelligence oder einem heruntergeladenen MLX-Modell.',
+          'Oder Ollama, LiteLLM, LM Studio oder einen anderen OpenAI-kompatiblen Server verbinden.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
       { label: 'Kurzantwort', anchor: 'quick-answer' },
       { label: 'Was ist OpenClient?', anchor: 'what-is-openclient' },
       { label: 'Bezugsquelle', anchor: 'get-it' },
+      {
+        label: 'Modelle auf dem Gerät ausführen',
+        anchor: 'on-device-models',
+      },
       { label: 'Von den Quellen bestätigte Funktionen', anchor: 'key-features' },
       { label: 'Datenschutz und Netzwerknutzung', anchor: 'privacy' },
       { label: 'Für wen sich die App eignet', anchor: 'who-should-use' },
@@ -361,43 +413,43 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'OpenClient ist ein quelloffener Chat-Client für Apple-Plattformen, der sich mit dem von Ihnen betriebenen Ollama-, LiteLLM- oder OpenAI-kompatiblen Server verbindet, statt selbst ein Modell auszuführen.',
+            text: 'OpenClient ist eine quelloffene Chat-App für Apple-Plattformen, die Modelle auf einem kompatiblen Gerät ausführt oder sich mit einem von Ihnen betriebenen Server verbindet.',
           },
           {
             type: 'plain-terms',
-            text: 'Sie installieren die App wie jede andere, tragen die Adresse Ihres Servers in den Einstellungen ein und chatten mit den Modellen, die dieser Server auflistet. Was danach mit Ihren Nachrichten geschieht, hängt von Ihrem Server und von jedem Cloud-Anbieter ab, an den er weiterleitet.',
+            text: 'Sie installieren die App wie jede andere und laden dann entweder unter Models ein Modell herunter oder tragen in den Einstellungen die Adresse Ihres Servers ein. Antworten auf dem Gerät entstehen dort; bei Serverantworten kommt es auf Ihren Server und jeden Cloud-Anbieter an, an den er weiterleitet.',
           },
         ],
         items: [
           'Entwickler: Arturo Carretero Calvo, ein unabhängiger Entwickler; das Repository stammt vom 29. März 2026, die Veröffentlichung im App Store vom 8. April 2026.',
           'Lizenz: GNU AGPL v3.0, der vollständige Quellcode ist auf GitHub öffentlich.',
-          'Tempo: Die GitHub-Releases-Seite zeigt macOS-Builds vom 2., 14. und 22. Oktober 2026 — das Projekt wird aktiv aktualisiert.',
-          'Sprachen: Die Oberfläche gibt es in zehn Sprachen, darunter Englisch, Deutsch, Französisch, Spanisch, Portugiesisch (Portugal) und Japanisch; Chinesisch, Arabisch oder Koreanisch sind nicht aufgeführt.',
+          'Update-Rhythmus: Der App Store zeigt Version 1.8.0 vom 18. Dezember 2026, GitHub führt einen Mac-Build 1.8.5 vom 15. Dezember 2026; das Projekt wird also aktiv gepflegt.',
+          'Sprachen: zehn Oberflächensprachen, darunter Englisch, Deutsch, Französisch, Spanisch, Italienisch, Portugiesisch (Portugal) und Japanisch; Chinesisch, Arabisch und Koreanisch sind nicht aufgeführt.',
         ],
       },
       overview: {
         id: 'what-is-openclient',
         title: 'Was ist OpenClient?',
         content: [
-          '**OpenClient ist eine Chat-Oberfläche, keine KI-Engine: Die App sendet Ihre Nachrichten an den Server, dessen Adresse Sie eintragen, und zeigt die Antworten an.** Der Entwickler beschreibt sie als privaten KI-Chat für Apple-Plattformen nach dem Prinzip „your server, your models, your choice“, mit Unterstützung für LiteLLM-Proxys, Ollama und andere Server, die der OpenAI-kompatiblen API folgen.',
-          'Der Titel im App Store lautet „OpenClient: Private AI Chat“, Anbieter ist Arturo Carretero Calvo, der den Quellcode auch auf GitHub veröffentlicht.',
+          '**OpenClient ist eine Chat-App mit zwei Wegen zur Antwort: ein Modell auf Ihrem Gerät oder ein Server, dessen Adresse Sie eintragen.** Die Website des Entwicklers wirbt mit „Your AI, Your Way“ und nennt Apple Intelligence und MLX für das Gerät sowie Ollama, LiteLLM und LM Studio für Server.',
+          'Im App Store heißt die App „OpenClient: Private AI Chat“; Verkäufer ist Arturo Carretero Calvo, der auch den Quellcode auf GitHub veröffentlicht. Die frühere App-Store-Version 1.7.30 nannte nur Serververbindungen, ältere Beschreibungen stellen sie daher als reinen Server-Client dar.',
         ],
       },
       getIt: {
         id: 'get-it',
         title: 'Bezugsquelle',
         content: [
-          '**OpenClient wird wie jede Apple-App installiert — über den App Store oder einen signierten Mac-Download, ohne Terminal —, braucht aber einen separaten Server, mit dem es sprechen kann.** Richten Sie zuerst Ollama oder einen LiteLLM-Proxy ein und tragen Sie dessen Adresse dann in den Einstellungen der App ein.',
+          '**OpenClient wird wie jede Apple-App installiert: aus dem App Store oder als signierter Mac-Download, ohne Terminal.** Auf Hardware, die selbst ein Modell ausführen kann, ist ein Server optional; sonst richten Sie zuerst Ollama, LM Studio oder einen LiteLLM-Proxy ein und tragen dessen Adresse in den Einstellungen ein.',
         ],
         columns: ['Plattform', 'Bezugsquelle'],
         rows: [
           {
             'Plattform': 'iPhone und iPad',
-            'Bezugsquelle': '[App Store](https://apps.apple.com/us/app/id6761379499) (kostenlos, iOS oder iPadOS 26 oder neuer)',
+            'Bezugsquelle': '[App Store](https://apps.apple.com/de/app/id6761379499) (kostenlos, iOS oder iPadOS 26.6 oder neuer)',
           },
           {
             'Plattform': 'Mac',
-            'Bezugsquelle': '[App Store](https://apps.apple.com/us/app/id6761379499) oder signierter [.dmg-Download](https://github.com/artcc/openclient-llm/releases) (macOS 26 oder neuer)',
+            'Bezugsquelle': '[App Store](https://apps.apple.com/de/app/id6761379499) oder der signierte [.dmg-Download](https://github.com/artcc/openclient-llm/releases) (macOS 26.6 oder neuer)',
           },
           {
             'Plattform': 'Beta',
@@ -409,14 +461,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'Plattform': 'Datenschutzerklärung',
-            'Bezugsquelle': '[Datenschutzerklärung](https://www.arturocarreterocalvo.com/openclient-llm/privacy.html) (Stand 15. Juli 2026)',
+            'Bezugsquelle': '[Datenschutzerklärung](https://www.arturocarreterocalvo.com/openclient-llm/privacy.html) (Stand 14. Dezember 2026)',
           },
           {
             'Plattform': 'Quellcode',
             'Bezugsquelle': '[GitHub](https://github.com/artcc/openclient-llm) (AGPL v3.0)',
           },
         ],
-        note: 'Geprüfte Version: 1.7.30, im App Store als am 23. Oktober 2026 aktualisiert angezeigt (das passende GitHub-Release trägt das Datum 22. Oktober). Der App-Store-Preis ist in den geprüften Storefronts kostenlos; die Datenschutzerklärung erwähnt zudem freiwillige Käufe über Apple.',
+        note: 'Geprüfte Version: 1.8.0, laut App Store am 18. Dezember 2026 aktualisiert (GitHub führt einen Mac-Build 1.8.5 vom 15. Dezember). Die App ist kostenlos und keine Funktion erfordert einen Kauf. Freiwillige Unterstützung im deutschen Store, geprüft am 18. Dezember 2026: Trinkgelder von 2,99 €, 4,99 € oder 9,99 € oder ein Abo für 2,99 € pro Monat oder 9,99 € pro Jahr.',
+      },
+      onDevice: {
+        id: 'on-device-models',
+        title: 'Modelle auf dem Gerät ausführen',
+        content: [
+          '**Auf einem kompatiblen iPhone, iPad oder Mac kann OpenClient offline ohne Server chatten.** Der Entwickler hat das in Version 1.8.0 ergänzt.',
+        ],
+        items: [
+          '**Zwei Wege.** Apple Intelligence (die eingebauten Foundation Models von Apple) oder ein heruntergeladenes MLX-Modell auf unterstützten Apple-Chips.',
+          '**Einrichtung.** Unter Models den Bereich On Device öffnen, um Kompatibilität und Downloadgrößen zu sehen; Downloads lassen sich pausieren, fortsetzen und entfernen, ohne Chats zu verlieren.',
+          '**Auswahl.** Ein Gerätemodell je Chat wählen oder als Standard setzen; vor dem Wechsel eines Geräte-Chats auf ein Servermodell fragt die App nach.',
+          '**Werkzeuge.** Kompatible Modelle können offline Datum und Uhrzeit abfragen und das Gedächtnis nutzen; Server-Werkzeuge sind in Geräte-Chats standardmäßig aus.',
+        ],
+        note: 'Modelle werden von Hugging Face geladen und haben jeweils eigene Lizenzen. Welches Gerät welches Modell ausführen kann, hängt von Arbeitsspeicher und Speicherplatz ab; für diese Rezension wurde kein Modell ausgeführt.',
       },
       features: {
         id: 'key-features',
@@ -431,6 +497,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Unterhaltungen.** Verlauf mit Suche, Anheften und Tags, Verzweigen ab jeder Nachricht, ein privater Chat nur für die Sitzung, JSON-Backup und -Export sowie optionale iCloud-Synchronisierung.',
           '**Apple-Integration.** Share Sheet, Kurzbefehle und Siri-Aktionen, ein Schalter im Kontrollzentrum, Widgets und auf dem Mac ein Begleiter in der Menüleiste.',
           '**Gedächtnis und Vorlagen.** Notizen, die Sie selbst speichern oder vom Modell speichern lassen, ein Nutzerprofil und wiederverwendbare Systemprompt-Vorlagen.',
+          '**Organisation.** Ordner, favorisierte Nachrichten, eine Galerie angehängter Bilder und Dokumente sowie Drag-and-drop.',
         ],
         note: 'Keine dieser Funktionen wurde für diese Rezension getestet, und einige hängen davon ab, was Ihr Server unterstützt.',
       },
@@ -438,8 +505,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'Datenschutz und Netzwerknutzung',
         content: [
-          '**Laut Datenschutzerklärung hat OpenClient kein vom Entwickler betriebenes Backend für Unterhaltungen, Analysen, Telemetrie oder Absturzberichte und sendet Ihre Nachrichten nur an die Serveradresse, die Sie konfigurieren.** Server-URL und API-Schlüssel liegen im Schlüsselbund des Geräts, und Unterhaltungen bleiben auf dem Gerät oder, wenn Sie die Synchronisierung einschalten, in Ihrem eigenen iCloud-Konto.',
-          'Die Erklärung nennt die Ausnahmen: alles, was Ihr Server an Cloud-Modell- oder Suchanbieter weiterleitet; die Spracherkennung von Apple, wenn Sie sie fürs Diktat wählen (Apple garantiert nicht, dass sie auf dem Gerät läuft); über Apple abgewickelte Käufe; und das optionale Feedback-Board auf Basis von Votice, das eine zufällige dauerhafte Gerätekennung sowie technische Daten wie Plattform, Sprache und App-Version senden kann. Die Erklärung trägt das Datum 15. Juli 2026.',
+          '**Laut Datenschutzerklärung hat OpenClient kein vom Entwickler betriebenes Backend für Unterhaltungen, Analysen, Telemetrie oder Absturzberichte.** Geräte-Chats erzeugen Antworten auf dem Gerät; Remote-Chats gehen an den konfigurierten Server. API-Schlüssel und Server-URL liegen im Schlüsselbund des Geräts, und die iCloud-Synchronisierung nutzt, falls aktiviert, Ihr eigenes Konto.',
+          'Die Erklärung vom 14. Dezember 2026 nennt die externen Dienste: Hugging Face für Modell-Downloads (dort sind Ihre IP-Adresse und die Dateien sichtbar), alles, wohin Ihr Server weiterleitet, Apples Spracherkennung, falls Sie sie wählen, iCloud, das Feedback-Board von Votice und RevenueCat für freiwillige Käufe. Ist RevenueCat konfiguriert, wird es beim Start auch ohne Kauf kontaktiert, mit pseudonymer ID und technischen Daten. Aktivieren Sie in einem Geräte-Chat Server-Werkzeuge, können Gesprächsdetails, Suchanfragen oder Bilder an Ihren Server gesendet werden. Apple garantiert nicht, dass seine Spracherkennung auf dem Gerät läuft, und das Votice-Board kann eine zufällige dauerhafte Gerätekennung mit technischen Daten senden.',
         ],
         callouts: [
           {
@@ -455,16 +522,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Apple-Nutzer, die bereits Ollama oder LiteLLM betreiben** und eine native Oberfläche für iPhone, iPad und Mac wollen.',
           '**Menschen, die den Quellcode lesen möchten** der Chat-App, die ihre Prompts verarbeitet.',
           '**LiteLLM-Nutzer,** die MCP-Werkzeuge und Kostendaten in einem mobilen Client wünschen.',
+          '**Wer offline auf einem unterstützten Apple-Gerät chatten will** und vielleicht später einen Heimserver ergänzt.',
         ],
       },
       whoShouldNotUse: {
         id: 'who-should-not-use',
         title: 'Was wir nicht überprüfen konnten',
         items: [
-          '**Qualität im Praxiseinsatz.** Streaming-Tempo, Akkuverbrauch, Zuverlässigkeit in Mobilfunknetzen und Antwortqualität wurden nicht getestet.',
+          '**Praxisqualität.** Tempo und Speicherbedarf auf dem Gerät, Streaming, Akkuverbrauch, Zuverlässigkeit im Mobilfunk und Antwortqualität wurden nicht getestet.',
           '**Serverkompatibilität.** Laut README braucht ein einfacher Chat nur Modellliste und Chat-Completions; ob ein bestimmter Server jede Funktion unterstützt, wurde nicht geprüft.',
           '**Sicherheit beim Fernzugriff.** Wie Sie Ihren Server erreichbar machen und schützen, liegt außerhalb der App und wurde nicht bewertet.',
-          '**Langfristige Pflege.** GitHub führt einen einzigen Mitwirkenden, und die Quellen nennen weder eine Roadmap noch eine Support-Zusage.',
+          '**Langfristige Pflege.** GitHub führt einen einzigen Mitwirkenden; die README verlinkt eine öffentliche Roadmap, eine Support-Zusage nennen die Quellen aber nicht.',
         ],
       },
       vsAlternatives: {
@@ -491,6 +559,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Preis / Lizenz': 'Kostenlos / MIT',
             'Wesentlicher Unterschied': 'Selbst gehosteter Multi-Modell-Chat mit Teamfunktionen',
           },
+          {
+            App: '[Reins](/de/power-local-llm/reins-review)',
+            Plattformen: 'iOS, iPadOS, macOS',
+            'Preis / Lizenz': 'Freemium / proprietär',
+            'Wesentlicher Unterschied': 'Auch MLX auf dem Gerät; Pro-Stufe kostet',
+          },
         ],
         note: 'Details der Wettbewerber ändern sich häufig; prüfen Sie Preis, Lizenz und Plattformen jeder App im jeweiligen Eintrag.',
       },
@@ -510,22 +584,30 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Welche Adresse trage ich in den Einstellungen ein?',
             a: 'Bei LiteLLM die Adresse Ihres Proxys auf Port 4000. Bei Ollama direkt dessen Adresse auf Port 11434 samt Pfad /v1, weil die App API-Pfade anhängt, ohne /v1 hinzuzufügen oder zu entfernen.',
           },
+          {
+            q: 'Funktioniert OpenClient ohne Server?',
+            a: 'Ja, auf einem kompatiblen Gerät: Es nutzt Apple Intelligence oder ein heruntergeladenes MLX-Modell. Auf anderer Hardware brauchen Sie einen Server.',
+          },
+          {
+            q: 'Was kostet OpenClient?',
+            a: 'Die App ist kostenlos, alle Funktionen stehen ohne Zahlung bereit. Trinkgelder und monatliche oder jährliche Unterstützer-Abos sind freiwillig; Ihr Modellanbieter kann Nutzung berechnen.',
+          },
         ],
       },
       verdict: {
         id: 'verdict',
         title: 'Fazit',
         content:
-          'OpenClient eignet sich für Menschen, die bereits einen Ollama- oder LiteLLM-Server betreiben und einen kostenlosen, quelloffenen, nativen Client für iPhone, iPad und Mac wollen; für alle, die eine App erwarten, die ein Modell auf dem Telefon ausführt, ist es die falsche Wahl. Die Quellen zeigen ein funktionsreiches, häufig aktualisiertes Projekt, doch Tempo, Zuverlässigkeit und die Datenschutzangaben wurden hier nicht getestet. Vergleichen Sie [Enchanted](/de/power-local-llm/enchanted-review), wenn Sie nur Ollama nutzen, oder [Msty](/de/power-local-llm/msty-review) für eine Desktop-App, die lokale und Cloud-Modelle abdeckt.',
+          'OpenClient passt zu Apple-Nutzern, die eine kostenlose, quelloffene App für Chats auf dem Gerät und mit dem eigenen Ollama-, LM-Studio- oder LiteLLM-Server wollen. Sie braucht Version 26.6, und die Nutzung auf dem Gerät setzt unterstützte Hardware voraus. Die Quellen zeigen ein funktionsreiches, häufig aktualisiertes Projekt, doch Tempo, Zuverlässigkeit und die Datenschutzangaben wurden hier nicht getestet. Vergleichen Sie [Enchanted](/de/power-local-llm/enchanted-review), wenn Sie nur Ollama nutzen, [Reins](/de/power-local-llm/reins-review) als weitere App mit Gerätemodellen oder [Msty](/de/power-local-llm/msty-review) für eine Desktop-App.',
       },
       sources: {
         id: 'sources',
         title: 'Quellen',
         items: [
-          '[OpenClient im App Store](https://apps.apple.com/us/app/id6761379499) — Version, Update-Datum, Preis, unterstützte Geräte und Beschreibung, geprüft am 24. Oktober 2026.',
-          '[OpenClient-Website](https://www.arturocarreterocalvo.com/openclient-llm/) — die Produktseite des Entwicklers: Funktionen, Einrichtung und Download-Links.',
-          '[OpenClient-Datenschutzerklärung](https://www.arturocarreterocalvo.com/openclient-llm/privacy.html) — Datenverarbeitung, Drittanbieter-Dienste und Berechtigungen; Fassung vom 15. Juli 2026.',
-          '[artcc/openclient-llm bei GitHub](https://github.com/artcc/openclient-llm) — README, AGPL-v3.0-Lizenz, Release-Verlauf und Mitwirkendenliste, geprüft am 24. Oktober 2026.',
+          '[OpenClient im App Store](https://apps.apple.com/de/app/id6761379499) — Version, Aktualisierungsdatum, Preis, Unterstützungsstufen, Anforderungen und Versionshinweise, geprüft am 18. Dezember 2026.',
+          '[OpenClient-Website](https://www.arturocarreterocalvo.com/openclient-llm/) — Modelle auf dem Gerät, unterstützte Server und Preisangabe.',
+          '[Datenschutzerklärung](https://www.arturocarreterocalvo.com/openclient-llm/privacy.html) und [Nutzungsbedingungen](https://www.arturocarreterocalvo.com/openclient-llm/terms) — Datenverarbeitung, Drittdienste und Käufe; beide Stand 14. Dezember 2026.',
+          '[artcc/openclient-llm auf GitHub](https://github.com/artcc/openclient-llm) — README, Lizenz AGPL v3.0, Releases, Roadmap-Link und Mitwirkende, geprüft am 18. Dezember 2026.',
         ],
       },
       relatedReading: {
@@ -535,6 +617,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Enchanted-Rezension](/de/power-local-llm/enchanted-review) — ein minimaler macOS- und iOS-Client für Ollama.',
           '[Msty-Rezension](/de/power-local-llm/msty-review) — eine plattformübergreifende Chat-App für lokale und Cloud-Modelle.',
           '[LibreChat-Rezension](/de/power-local-llm/librechat-review-2026) — eine selbst gehostete Multi-Modell-Chat-Oberfläche.',
+          '[Reins-Rezension](/de/power-local-llm/reins-review) — App für iPhone, iPad und Mac mit Server- und Gerätemodus.',
           '[Die besten lokalen LLM-Apps für das iPhone 2026](/de/power-local-llm/best-local-llm-apps-iphone-2026) — der breitere iPhone-Überblick.',
           '[Verzeichnis lokaler LLM-Software](/de/directory) — der vollständige Katalog samt Eintrag zu OpenClient.',
         ],
@@ -545,21 +628,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-24',
-    dateModified: '2026-10-24',
-    next_refresh_due: '2027-04-24',
+    dateModified: '2026-12-18',
+    next_refresh_due: '2027-06-18',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/openclient-review-hero-es.webp',
-    title: 'Análisis de OpenClient: app de chat gratuita de Apple para Ollama y LiteLLM',
-    seoTitle: 'Análisis de OpenClient: chat para Ollama y LiteLLM',
+    title: 'Análisis de OpenClient: app de chat open source para iPhone y Mac',
+    seoTitle: 'Análisis de OpenClient: chat open source para iOS y Ollama',
     intro:
-      'OpenClient es una app de chat gratuita y de código abierto para iPhone, iPad y Mac de Arturo Carretero Calvo, un desarrollador independiente. No incluye ningún modelo de IA propio: la conectas a un servidor Ollama, LiteLLM u otro compatible con OpenAI que tú mismo ejecutas, y chatea con los modelos que ese servidor ofrece. Este análisis recoge el sitio web y la política de privacidad del desarrollador, el repositorio de GitHub y la ficha de la App Store, revisados el 24 de octubre de 2026.',
+      'OpenClient es una app de chat gratuita y de código abierto para iPhone, iPad y Mac de Arturo Carretero Calvo, un desarrollador independiente. Desde la versión 1.8.0 puede ejecutar modelos en un dispositivo Apple compatible (Apple Intelligence o un modelo MLX descargado) y también conectarse a un servidor Ollama, LiteLLM, LM Studio u otro compatible con OpenAI que tú administres. Este análisis se basa en la ficha de la App Store, el repositorio de GitHub y la web, la política de privacidad y los términos del desarrollador, consultados el 18 de diciembre de 2026.',
     metaDescription:
-      'Análisis de OpenClient: app de chat gratuita con licencia AGPL para iPhone, iPad y Mac que usa tu propio servidor Ollama, LiteLLM o compatible con OpenAI.',
+      'OpenClient: app de chat gratuita y de código abierto para iPhone, iPad y Mac, con modelos en el dispositivo o tu servidor Ollama o LM Studio.',
     twitterDescription:
-      'Análisis de OpenClient: un cliente de chat de Apple gratuito y de código abierto que necesita tu propio servidor Ollama o LiteLLM. Qué confirman las fuentes, cómo trata los datos y qué no se probó.',
+      'OpenClient: app de chat gratuita y de código abierto para Apple, con modelos en el dispositivo o tu propio servidor. Qué confirman las fuentes y qué no se probó.',
     audience:
-      'Usuarios de Apple que ejecutan, o piensan ejecutar, su propio servidor Ollama o LiteLLM y quieren saber qué hace este cliente nativo, qué necesita y qué no confirman las fuentes.',
-    readTime: '6 min de lectura',
+      'Usuarios de Apple que quieren IA local en iPhone, iPad o Mac, en el dispositivo o desde su propio servidor, y quieren saber qué necesita la app y qué no confirman las fuentes.',
+    readTime: '7 min de lectura',
     educationalLevel: 'Beginner',
     affiliateDisclosure: false,
     primaryTerm: 'análisis de OpenClient',
@@ -571,28 +654,39 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'app nativa ollama mac',
       'app de chat iphone compatible con openai',
       'openclient vs enchanted',
+      'openclient',
+      'openclient análisis',
+      'openclient ios',
+      'app ollama iphone',
+      'cliente lm studio iphone',
+      'chat ia sin conexión iphone',
+      'app de chat código abierto ios',
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: ['iPhone', 'iPad', 'Mac'],
     leadAnswerBlock:
-      '**OpenClient es una app de chat gratuita y de código abierto para iPhone, iPad y Mac que se conecta a un servidor Ollama, LiteLLM o compatible con OpenAI que tú ejecutas; no tiene modelo propio, así que sin ese servidor no hace nada.**',
+      '**OpenClient es una app de chat gratuita y de código abierto para iPhone, iPad y Mac que responde con un modelo en un dispositivo Apple compatible o a través de tu propio servidor Ollama, LiteLLM, LM Studio o compatible con OpenAI.**',
     quickAnswerTop: {
       es: {
         question: '¿Qué necesito para usar OpenClient?',
         answer:
-          'Un servidor con el que pueda comunicarse y un dispositivo Apple con la versión 26 del sistema operativo. La app es gratuita; la IA se ejecuta donde se ejecute tu servidor. La velocidad y la privacidad de esa configuración no se probaron aquí.',
+          'Un dispositivo Apple con la versión 26.6 o posterior del sistema y además una de dos cosas: hardware compatible con Apple Intelligence o con un modelo MLX, o un servidor propio. La app es gratuita. Aquí no se probó la velocidad ni la calidad de las respuestas.',
         bullets: [
-          'Gratis en la [App Store](https://apps.apple.com/us/app/id6761379499) para iPhone, iPad y Mac.',
-          'Funciona con Ollama, LiteLLM y otros servidores que siguen la API compatible con OpenAI.',
-          'Requiere iOS, iPadOS o macOS 26 o posterior.',
+          'Gratis en la [App Store](https://apps.apple.com/es/app/id6761379499) para iPhone, iPad y Mac.',
+          'Chat sin conexión en dispositivos compatibles, con Apple Intelligence o un modelo MLX descargado.',
+          'O conecta Ollama, LiteLLM, LM Studio u otro servidor compatible con OpenAI.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
       { label: 'Respuesta rápida', anchor: 'quick-answer' },
       { label: '¿Qué es OpenClient?', anchor: 'what-is-openclient' },
       { label: 'Cómo obtenerla', anchor: 'get-it' },
+      {
+        label: 'Ejecutar modelos en el dispositivo',
+        anchor: 'on-device-models',
+      },
       { label: 'Funciones confirmadas por las fuentes', anchor: 'key-features' },
       { label: 'Privacidad y uso de la red', anchor: 'privacy' },
       { label: 'Para quién es', anchor: 'who-should-use' },
@@ -611,43 +705,43 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'OpenClient es un cliente de chat de código abierto para plataformas Apple que se conecta al servidor Ollama, LiteLLM o compatible con OpenAI que tú gestionas, en lugar de ejecutar un modelo por sí mismo.',
+            text: 'OpenClient es una app de chat de código abierto para plataformas Apple que ejecuta modelos en un dispositivo compatible o se conecta a un servidor que tú gestionas.',
           },
           {
             type: 'plain-terms',
-            text: 'La instalas como cualquier app, escribes la dirección de tu servidor en Ajustes y chateas con los modelos que ese servidor lista. Lo que pase después con tus mensajes depende de tu servidor y de cualquier proveedor en la nube al que reenvíe.',
+            text: 'La instalas como cualquier app y después descargas un modelo en la pantalla Models o escribes la dirección de tu servidor en Ajustes. La respuesta en el dispositivo se genera allí; la del servidor depende de tu servidor y de cualquier proveedor en la nube al que reenvíe.',
           },
         ],
         items: [
           'Desarrollador: Arturo Carretero Calvo, un desarrollador independiente; el repositorio es del 29 de marzo de 2026 y la versión en la App Store, del 8 de abril de 2026.',
           'Licencia: GNU AGPL v3.0, con todo el código fuente público en GitHub.',
-          'Ritmo: la página de versiones de GitHub muestra compilaciones para macOS del 2, el 14 y el 22 de octubre de 2026, así que el proyecto se actualiza de forma activa.',
-          'Idiomas: la interfaz está disponible en diez idiomas, entre ellos inglés, alemán, francés, español, portugués (Portugal) y japonés; no figura interfaz en chino, árabe ni coreano.',
+          'Ritmo: la App Store muestra la versión 1.8.0 con fecha 18 de diciembre de 2026 y GitHub lista una compilación Mac 1.8.5 del 15 de diciembre de 2026, así que el proyecto se actualiza activamente.',
+          'Idiomas: diez idiomas de interfaz, entre ellos inglés, alemán, francés, español, italiano, portugués (Portugal) y japonés; no figuran chino, árabe ni coreano.',
         ],
       },
       overview: {
         id: 'what-is-openclient',
         title: '¿Qué es OpenClient?',
         content: [
-          '**OpenClient es una interfaz de chat, no un motor de IA: envía tus mensajes al servidor cuya dirección introduces y muestra las respuestas.** El desarrollador lo describe como un chat de IA privado para plataformas Apple basado en «your server, your models, your choice», con compatibilidad con proxies LiteLLM, Ollama y otros servidores que siguen la API compatible con OpenAI.',
-          'El título en la App Store es «OpenClient: Private AI Chat» y el vendedor es Arturo Carretero Calvo, quien también publica el código fuente en GitHub.',
+          '**OpenClient es una app de chat con dos vías para obtener respuesta: un modelo en tu dispositivo o un servidor cuya dirección escribes.** La web del desarrollador usa el lema «Your AI, Your Way» y nombra Apple Intelligence y MLX para el dispositivo, y Ollama, LiteLLM y LM Studio como servidores.',
+          'En la App Store se llama «OpenClient: Private AI Chat» y el vendedor es Arturo Carretero Calvo, que también publica el código en GitHub. La versión anterior 1.7.30 de la App Store solo mencionaba conexiones a servidores, por lo que textos antiguos la describen como un cliente solo de servidor.',
         ],
       },
       getIt: {
         id: 'get-it',
         title: 'Cómo obtenerla',
         content: [
-          '**OpenClient se instala como cualquier app de Apple —desde la App Store o con una descarga firmada para Mac, sin terminal—, pero necesita un servidor aparte con el que comunicarse.** Configura primero Ollama o un proxy LiteLLM y luego introduce su dirección en los Ajustes de la app.',
+          '**OpenClient se instala como cualquier app de Apple: desde la App Store o como descarga firmada para Mac, sin terminal.** En hardware capaz de ejecutar un modelo, el servidor es opcional; si no, configura primero Ollama, LM Studio o un proxy LiteLLM e introduce su dirección en los Ajustes.',
         ],
         columns: ['Plataforma', 'Dónde obtenerla'],
         rows: [
           {
             'Plataforma': 'iPhone y iPad',
-            'Dónde obtenerla': '[App Store](https://apps.apple.com/us/app/id6761379499) (gratis, iOS o iPadOS 26 o posterior)',
+            'Dónde obtenerla': '[App Store](https://apps.apple.com/es/app/id6761379499) (gratis, iOS o iPadOS 26.6 o posterior)',
           },
           {
             'Plataforma': 'Mac',
-            'Dónde obtenerla': '[App Store](https://apps.apple.com/us/app/id6761379499) o la [descarga .dmg](https://github.com/artcc/openclient-llm/releases) firmada (macOS 26 o posterior)',
+            'Dónde obtenerla': '[App Store](https://apps.apple.com/es/app/id6761379499) o la [descarga .dmg](https://github.com/artcc/openclient-llm/releases) firmada (macOS 26.6 o posterior)',
           },
           {
             'Plataforma': 'Beta',
@@ -659,14 +753,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'Plataforma': 'Política de privacidad',
-            'Dónde obtenerla': '[Política de privacidad](https://www.arturocarreterocalvo.com/openclient-llm/privacy.html) (del 15 de julio de 2026)',
+            'Dónde obtenerla': '[Política de privacidad](https://www.arturocarreterocalvo.com/openclient-llm/privacy.html) (con fecha 14 de diciembre de 2026)',
           },
           {
             'Plataforma': 'Código fuente',
             'Dónde obtenerla': '[GitHub](https://github.com/artcc/openclient-llm) (AGPL v3.0)',
           },
         ],
-        note: 'Versión analizada: 1.7.30, que la App Store muestra como actualizada el 23 de octubre de 2026 (la versión correspondiente de GitHub es del 22 de octubre). El precio en la App Store es gratuito en las tiendas consultadas; la política de privacidad menciona además compras voluntarias a través de Apple.',
+        note: 'Versión analizada: 1.8.0, actualizada según la App Store el 18 de diciembre de 2026 (GitHub lista una compilación Mac 1.8.5 del 15 de diciembre). La app es gratuita y ninguna función exige compra. Apoyo opcional en la tienda española, consultado el 18 de diciembre de 2026: propinas de 2,99 €, 4,99 € o 9,99 €, o una suscripción de 2,99 € al mes o 9,99 € al año.',
+      },
+      onDevice: {
+        id: 'on-device-models',
+        title: 'Ejecutar modelos en el dispositivo',
+        content: [
+          '**En un iPhone, iPad o Mac compatible, OpenClient puede chatear sin conexión y sin servidor.** El desarrollador lo añadió en la versión 1.8.0.',
+        ],
+        items: [
+          '**Dos motores.** Apple Intelligence (los Foundation Models integrados de Apple) o un modelo MLX descargado en chips Apple compatibles.',
+          '**Configuración.** Abre Models y busca On Device para ver compatibilidad y tamaños de descarga; puedes pausar, reanudar y borrar descargas sin perder chats.',
+          '**Elección.** Elige un modelo del dispositivo por chat o ponlo como predeterminado; la app pide confirmación antes de pasar un chat local a un modelo de servidor.',
+          '**Herramientas.** Los modelos compatibles pueden consultar fecha y hora y usar la memoria sin conexión; las herramientas del servidor vienen desactivadas en los chats del dispositivo.',
+        ],
+        note: 'Los modelos se descargan de Hugging Face y cada uno tiene su licencia. Qué dispositivo puede ejecutar cuál depende de la memoria y el almacenamiento; para este análisis no se ejecutó ningún modelo.',
       },
       features: {
         id: 'key-features',
@@ -681,6 +789,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Conversaciones.** Historial con búsqueda, fijado y etiquetas, ramificación desde cualquier mensaje, un chat privado solo de sesión, copia y exportación en JSON y sincronización opcional con iCloud.',
           '**Integración con Apple.** Hoja de compartir, acciones de Atajos y Siri, un control en el Centro de control, widgets y, en el Mac, un acompañante en la barra de menús.',
           '**Memoria y plantillas.** Notas que guardas tú o deja guardar al modelo, un perfil de usuario y plantillas reutilizables de prompt de sistema.',
+          '**Organización.** Carpetas, mensajes favoritos, una galería de imágenes y documentos adjuntos, y arrastrar y soltar.',
         ],
         note: 'Ninguna de estas funciones se probó para este análisis, y varias dependen de lo que admita tu servidor.',
       },
@@ -688,8 +797,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'Privacidad y uso de la red',
         content: [
-          '**Según la política de privacidad, OpenClient no tiene un backend operado por el desarrollador para conversaciones, analítica, telemetría ni informes de fallos, y envía tus mensajes solo a la dirección de servidor que configuras.** La URL del servidor y las claves de API se guardan en el llavero del dispositivo, y las conversaciones permanecen en el dispositivo o, si activas la sincronización, en tu propia cuenta de iCloud.',
-          'La política menciona las excepciones: todo lo que tu servidor reenvíe a proveedores de modelos o de búsqueda en la nube; el reconocimiento de voz de Apple si lo eliges para dictar (Apple no garantiza que se ejecute en el dispositivo); las compras gestionadas por Apple; y el tablón de comentarios opcional basado en Votice, que puede enviar un identificador de dispositivo aleatorio y persistente y datos técnicos como plataforma, idioma y versión de la app. La política tiene fecha del 15 de julio de 2026.',
+          '**Según la política de privacidad, OpenClient no tiene un backend operado por el desarrollador para conversaciones, analítica, telemetría ni informes de fallos.** Los chats en el dispositivo generan allí las respuestas; los remotos van al servidor que configures. Las claves de API y la URL del servidor se guardan en el llavero del dispositivo, y la sincronización con iCloud, si la activas, usa tu propia cuenta.',
+          'La política, con fecha 14 de diciembre de 2026, nombra los servicios externos: Hugging Face para descargar modelos (ve tu dirección IP y los archivos), lo que reenvíe tu servidor, el reconocimiento de voz de Apple si lo eliges, iCloud, el tablón de sugerencias Votice y RevenueCat para compras opcionales. Cuando está configurado, RevenueCat se contacta al abrir la app aunque nunca compres, con un identificador seudónimo y datos técnicos. Si activas herramientas de servidor en un chat local, pueden enviarse a tu servidor datos de la conversación, búsquedas o imágenes. Apple no garantiza que su reconocimiento de voz se ejecute en el dispositivo, y el tablón Votice puede enviar un identificador aleatorio persistente del dispositivo con datos técnicos.',
         ],
         callouts: [
           {
@@ -705,16 +814,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Usuarios de Apple que ya ejecutan Ollama o LiteLLM** y quieren una interfaz nativa para iPhone, iPad y Mac.',
           '**Quienes quieren leer el código fuente** de la app de chat que gestiona sus prompts.',
           '**Usuarios de LiteLLM** que quieren herramientas MCP y datos de coste en un cliente móvil.',
+          '**Quien quiera chatear sin conexión en un dispositivo Apple compatible** y quizá añadir un servidor doméstico más adelante.',
         ],
       },
       whoShouldNotUse: {
         id: 'who-should-not-use',
         title: 'Lo que no pudimos verificar',
         items: [
-          '**Calidad en el uso real.** No se probaron la velocidad de streaming, el consumo de batería, la fiabilidad en redes móviles ni la calidad de las respuestas.',
+          '**Calidad en la práctica.** No se probó la velocidad ni el uso de memoria en el dispositivo, el streaming, la batería, la fiabilidad en redes móviles ni la calidad de las respuestas.',
           '**Compatibilidad con servidores.** Según el README, el chat básico solo necesita la lista de modelos y chat completions; no se comprobó si un servidor concreto admite todas las funciones.',
           '**Seguridad del acceso remoto.** Cómo expones y proteges tu servidor queda fuera de la app y no se evaluó.',
-          '**Soporte a largo plazo.** GitHub muestra un único colaborador y las fuentes no indican hoja de ruta ni compromiso de soporte.',
+          '**Soporte a largo plazo.** GitHub lista un solo colaborador; el README enlaza una hoja de ruta pública, pero las fuentes no declaran ningún compromiso de soporte.',
         ],
       },
       vsAlternatives: {
@@ -741,6 +851,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Precio / licencia': 'Gratis / MIT',
             'Diferencia clave': 'Chat multimodelo autoalojado con funciones de equipo',
           },
+          {
+            App: '[Reins](/es/power-local-llm/reins-review)',
+            Plataformas: 'iOS, iPadOS, macOS',
+            'Precio / licencia': 'Freemium / código cerrado',
+            'Diferencia clave': 'También MLX local; nivel Pro de pago',
+          },
         ],
         note: 'Los detalles de la competencia cambian a menudo; confirma el precio, la licencia y las plataformas actuales en la ficha de cada app.',
       },
@@ -760,22 +876,30 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: '¿Qué dirección introduzco en Ajustes?',
             a: 'Para LiteLLM, la dirección de tu proxy en el puerto 4000. Para Ollama directamente, su dirección en el puerto 11434 con la ruta /v1, porque la app añade las rutas de la API sin agregar ni quitar /v1.',
           },
+          {
+            q: '¿Funciona OpenClient sin servidor?',
+            a: 'Sí, en un dispositivo compatible: usa Apple Intelligence o un modelo MLX descargado. En otro hardware necesitas un servidor.',
+          },
+          {
+            q: '¿Cuánto cuesta OpenClient?',
+            a: 'La app es gratuita y todas las funciones están disponibles sin pagar. Las propinas y las suscripciones de apoyo mensuales o anuales son opcionales; tu proveedor de modelos puede cobrar por el uso.',
+          },
         ],
       },
       verdict: {
         id: 'verdict',
         title: 'Veredicto',
         content:
-          'OpenClient encaja con quienes ya gestionan un servidor Ollama o LiteLLM y quieren un cliente nativo, gratuito y de código abierto para iPhone, iPad y Mac; es la opción equivocada para quien espere una app que ejecute un modelo en el teléfono. Las fuentes muestran un proyecto con muchas funciones y actualizaciones frecuentes, pero la velocidad, la fiabilidad y las afirmaciones de privacidad no se probaron aquí. Compara [Enchanted](/es/power-local-llm/enchanted-review) si solo usas Ollama, o [Msty](/es/power-local-llm/msty-review) para una app de escritorio que cubre modelos locales y en la nube.',
+          'OpenClient encaja con usuarios de Apple que quieren una sola app gratuita y de código abierto para chatear en el dispositivo y con su propio servidor Ollama, LM Studio o LiteLLM. Requiere la versión 26.6 y el uso local necesita hardware compatible. Las fuentes muestran un proyecto rico en funciones y actualizado con frecuencia, pero aquí no se probaron la velocidad, la fiabilidad ni las afirmaciones de privacidad. Compara [Enchanted](/es/power-local-llm/enchanted-review) si solo usas Ollama, [Reins](/es/power-local-llm/reins-review) como otra app con modelos en el dispositivo, o [Msty](/es/power-local-llm/msty-review) para escritorio.',
       },
       sources: {
         id: 'sources',
         title: 'Fuentes',
         items: [
-          '[OpenClient en la App Store](https://apps.apple.com/us/app/id6761379499) — versión, fecha de actualización, precio, dispositivos compatibles y descripción, revisados el 24 de octubre de 2026.',
-          '[Sitio web de OpenClient](https://www.arturocarreterocalvo.com/openclient-llm/) — la página del producto del desarrollador: funciones, configuración y enlaces de descarga.',
-          '[Política de privacidad de OpenClient](https://www.arturocarreterocalvo.com/openclient-llm/privacy.html) — tratamiento de datos, servicios de terceros y permisos; revisión del 15 de julio de 2026.',
-          '[artcc/openclient-llm en GitHub](https://github.com/artcc/openclient-llm) — README, licencia AGPL v3.0, historial de versiones y lista de colaboradores, revisados el 24 de octubre de 2026.',
+          '[OpenClient en la App Store](https://apps.apple.com/es/app/id6761379499) — versión, fecha de actualización, precio, niveles de apoyo, requisitos y notas de versión, consultado el 18 de diciembre de 2026.',
+          '[Web de OpenClient](https://www.arturocarreterocalvo.com/openclient-llm/) — modelos en el dispositivo, servidores compatibles y precio.',
+          '[Política de privacidad](https://www.arturocarreterocalvo.com/openclient-llm/privacy.html) y [términos de uso](https://www.arturocarreterocalvo.com/openclient-llm/terms) — tratamiento de datos, servicios de terceros y compras; ambos del 14 de diciembre de 2026.',
+          '[artcc/openclient-llm en GitHub](https://github.com/artcc/openclient-llm) — README, licencia AGPL v3.0, versiones, enlace a la hoja de ruta y colaboradores, consultado el 18 de diciembre de 2026.',
         ],
       },
       relatedReading: {
@@ -785,6 +909,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Análisis de Enchanted](/es/power-local-llm/enchanted-review) — un cliente mínimo de macOS e iOS para Ollama.',
           '[Análisis de Msty](/es/power-local-llm/msty-review) — una app de chat multiplataforma para modelos locales y en la nube.',
           '[Análisis de LibreChat](/es/power-local-llm/librechat-review-2026) — una interfaz de chat multimodelo autoalojada.',
+          '[Análisis de Reins](/es/power-local-llm/reins-review) — app para iPhone, iPad y Mac con modo servidor y modo local.',
           '[Las mejores apps de LLM locales para iPhone en 2026](/es/power-local-llm/best-local-llm-apps-iphone-2026) — el repaso más amplio para iPhone.',
           '[Directorio de software de LLM locales](/es/directory) — el catálogo completo, con la ficha de OpenClient.',
         ],
@@ -795,21 +920,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-24',
-    dateModified: '2026-10-24',
-    next_refresh_due: '2027-04-24',
+    dateModified: '2026-12-18',
+    next_refresh_due: '2027-06-18',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/openclient-review-hero-fr.webp',
-    title: 'Avis OpenClient : appli de chat Apple gratuite pour Ollama et LiteLLM',
-    seoTitle: 'Avis OpenClient : chat gratuit pour Ollama et LiteLLM',
+    title: 'Avis OpenClient : chat open source gratuit pour iPhone et Mac',
+    seoTitle: 'Avis OpenClient : chat open source pour iOS et Ollama',
     intro:
-      'OpenClient est une appli de chat gratuite et open source pour iPhone, iPad et Mac, signée Arturo Carretero Calvo, développeur indépendant. Elle ne contient aucun modèle d\'IA : vous la reliez à un serveur Ollama, LiteLLM ou autre serveur compatible OpenAI que vous exploitez, et elle dialogue avec les modèles que ce serveur propose. Cet avis reflète le site et la politique de confidentialité du développeur, le dépôt GitHub et la fiche App Store, consultés le 24 octobre 2026.',
+      'OpenClient est une app de chat gratuite et open source pour iPhone, iPad et Mac, développée par Arturo Carretero Calvo, un développeur indépendant. Depuis la version 1.8.0, elle peut exécuter des modèles sur un appareil Apple compatible (Apple Intelligence ou un modèle MLX téléchargé) et se connecter à un serveur Ollama, LiteLLM, LM Studio ou compatible OpenAI que vous administrez. Cet avis s’appuie sur la fiche App Store, le dépôt GitHub ainsi que le site, la politique de confidentialité et les conditions du développeur, consultés le 18 décembre 2026.',
     metaDescription:
-      'Avis OpenClient : appli de chat gratuite sous licence AGPL pour iPhone, iPad et Mac, qui utilise votre serveur Ollama, LiteLLM ou compatible OpenAI.',
+      'OpenClient : app de chat gratuite et open source pour iPhone, iPad et Mac, avec modèles sur l’appareil ou votre serveur Ollama ou LM Studio.',
     twitterDescription:
-      'Avis OpenClient : un client de chat Apple gratuit et open source qui exige votre propre serveur Ollama ou LiteLLM. Ce que confirment les sources, la gestion des données et ce qui n\'a pas été testé.',
+      'OpenClient : app de chat Apple gratuite et open source, avec modèles sur l’appareil ou votre propre serveur. Ce que confirment les sources et ce qui n’a pas été testé.',
     audience:
-      'Utilisateurs Apple qui exploitent, ou comptent exploiter, leur propre serveur Ollama ou LiteLLM et veulent savoir ce que fait ce client natif, ce qu\'il exige et ce que les sources ne confirment pas.',
-    readTime: '6 min de lecture',
+      'Les utilisateurs Apple qui veulent une IA locale sur iPhone, iPad ou Mac, sur l’appareil ou depuis leur propre serveur, et savoir ce que l’app exige et ce que les sources ne confirment pas.',
+    readTime: '7 min de lecture',
     educationalLevel: 'Beginner',
     affiliateDisclosure: false,
     primaryTerm: 'avis OpenClient',
@@ -821,28 +946,39 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'appli ollama native mac',
       'appli de chat iphone compatible openai',
       'openclient vs enchanted',
+      'openclient',
+      'openclient avis',
+      'openclient ios',
+      'application ollama iphone',
+      'client lm studio iphone',
+      'chat ia hors ligne iphone',
+      'application de chat open source ios',
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: ['iPhone', 'iPad', 'Mac'],
     leadAnswerBlock:
-      '**OpenClient est une appli de chat gratuite et open source pour iPhone, iPad et Mac qui se connecte à un serveur Ollama, LiteLLM ou compatible OpenAI que vous exploitez — elle n\'a pas de modèle propre et ne fait rien sans ce serveur.**',
+      '**OpenClient est une app de chat gratuite et open source pour iPhone, iPad et Mac qui répond avec un modèle sur un appareil Apple compatible ou via votre propre serveur Ollama, LiteLLM, LM Studio ou compatible OpenAI.**',
     quickAnswerTop: {
       fr: {
-        question: 'De quoi ai-je besoin pour utiliser OpenClient ?',
+        question: 'Que faut-il pour utiliser OpenClient ?',
         answer:
-          'D\'un serveur avec lequel dialoguer et d\'un appareil Apple sous la version 26 du système. L\'appli est gratuite ; l\'IA tourne là où tourne votre serveur. La vitesse et la confidentialité de cette configuration n\'ont pas été testées ici.',
+          'Un appareil Apple en version 26.6 ou ultérieure du système et l’une des deux options : un matériel compatible avec Apple Intelligence ou un modèle MLX, ou un serveur que vous administrez. L’app est gratuite. La vitesse et la qualité des réponses n’ont pas été testées ici.',
         bullets: [
-          'Gratuite sur l\'[App Store](https://apps.apple.com/us/app/id6761379499) pour iPhone, iPad et Mac.',
-          'Fonctionne avec Ollama, LiteLLM et d\'autres serveurs qui suivent l\'API compatible OpenAI.',
-          'Exige iOS, iPadOS ou macOS 26 ou version ultérieure.',
+          'Gratuit sur l’[App Store](https://apps.apple.com/fr/app/id6761379499) pour iPhone, iPad et Mac.',
+          'Chat hors ligne sur les appareils compatibles, avec Apple Intelligence ou un modèle MLX téléchargé.',
+          'Ou connectez Ollama, LiteLLM, LM Studio ou un autre serveur compatible OpenAI.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
       { label: 'Réponse rapide', anchor: 'quick-answer' },
       { label: 'Qu\'est-ce qu\'OpenClient ?', anchor: 'what-is-openclient' },
       { label: 'Où la télécharger', anchor: 'get-it' },
+      {
+        label: 'Exécuter des modèles sur l’appareil',
+        anchor: 'on-device-models',
+      },
       { label: 'Fonctions confirmées par les sources', anchor: 'key-features' },
       { label: 'Confidentialité et usage du réseau', anchor: 'privacy' },
       { label: 'À qui elle convient', anchor: 'who-should-use' },
@@ -861,43 +997,43 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'OpenClient est un client de chat open source pour les plateformes Apple qui se connecte au serveur Ollama, LiteLLM ou compatible OpenAI que vous exploitez, au lieu d\'exécuter lui-même un modèle.',
+            text: 'OpenClient est une app de chat open source pour les plateformes Apple qui exécute des modèles sur un appareil compatible ou se connecte à un serveur que vous gérez.',
           },
           {
             type: 'plain-terms',
-            text: 'Vous l\'installez comme n\'importe quelle appli, saisissez l\'adresse de votre serveur dans les Réglages et dialoguez avec les modèles que ce serveur liste. Ce qu\'il advient ensuite de vos messages dépend de votre serveur et de tout fournisseur cloud vers lequel il les transmet.',
+            text: 'Vous l’installez comme toute app, puis vous téléchargez un modèle dans l’écran Models ou saisissez l’adresse de votre serveur dans les réglages. Une réponse locale est générée sur l’appareil ; une réponse serveur dépend de votre serveur et de tout fournisseur cloud vers lequel il transfère.',
           },
         ],
         items: [
           'Développeur : Arturo Carretero Calvo, développeur indépendant ; le dépôt date du 29 mars 2026 et la sortie sur l\'App Store du 8 avril 2026.',
           'Licence : GNU AGPL v3.0, avec tout le code source public sur GitHub.',
-          'Rythme : la page des versions GitHub montre des builds macOS les 2, 14 et 22 octobre 2026 ; le projet est donc activement mis à jour.',
-          'Langues : l\'interface existe en dix langues, dont l\'anglais, l\'allemand, le français, l\'espagnol, le portugais (Portugal) et le japonais ; aucune interface en chinois, arabe ou coréen n\'est indiquée.',
+          'Rythme : l’App Store affiche la version 1.8.0 datée du 18 décembre 2026 et GitHub liste une version Mac 1.8.5 datée du 15 décembre 2026 ; le projet est donc activement mis à jour.',
+          'Langues : dix langues d’interface, dont l’anglais, l’allemand, le français, l’espagnol, l’italien, le portugais (Portugal) et le japonais ; ni chinois, ni arabe, ni coréen ne sont indiqués.',
         ],
       },
       overview: {
         id: 'what-is-openclient',
         title: 'Qu\'est-ce qu\'OpenClient ?',
         content: [
-          '**OpenClient est une interface de chat, pas un moteur d\'IA : elle envoie vos messages au serveur dont vous saisissez l\'adresse et affiche les réponses.** Le développeur la décrit comme un chat IA privé pour les plateformes Apple, bâti sur « your server, your models, your choice », compatible avec les proxys LiteLLM, Ollama et d\'autres serveurs qui suivent l\'API compatible OpenAI.',
-          'Le titre sur l\'App Store est « OpenClient: Private AI Chat » et le vendeur est Arturo Carretero Calvo, qui publie aussi le code source sur GitHub.',
+          '**OpenClient est une app de chat avec deux façons d’obtenir une réponse : un modèle sur votre appareil ou un serveur dont vous saisissez l’adresse.** Le site du développeur reprend le slogan « Your AI, Your Way » et cite Apple Intelligence et MLX pour l’appareil, Ollama, LiteLLM et LM Studio pour les serveurs.',
+          'Sur l’App Store, l’app s’appelle « OpenClient: Private AI Chat » ; le vendeur est Arturo Carretero Calvo, qui publie aussi le code sur GitHub. L’ancienne version 1.7.30 ne mentionnait que les connexions à un serveur, si bien que d’anciens articles la décrivent comme un simple client de serveur.',
         ],
       },
       getIt: {
         id: 'get-it',
         title: 'Où la télécharger',
         content: [
-          '**OpenClient s\'installe comme toute appli Apple — App Store ou téléchargement Mac signé, sans terminal — mais il lui faut un serveur distinct avec lequel dialoguer.** Configurez d\'abord Ollama ou un proxy LiteLLM, puis saisissez son adresse dans les Réglages de l\'appli.',
+          '**OpenClient s’installe comme toute app Apple : depuis l’App Store ou en téléchargement Mac signé, sans terminal.** Sur un matériel capable d’exécuter un modèle, le serveur est facultatif ; sinon, configurez d’abord Ollama, LM Studio ou un proxy LiteLLM et saisissez son adresse dans les réglages.',
         ],
         columns: ['Plateforme', 'Où la trouver'],
         rows: [
           {
             'Plateforme': 'iPhone et iPad',
-            'Où la trouver': '[App Store](https://apps.apple.com/us/app/id6761379499) (gratuite, iOS ou iPadOS 26 ou version ultérieure)',
+            'Où la trouver': '[App Store](https://apps.apple.com/fr/app/id6761379499) (gratuit, iOS ou iPadOS 26.6 ou ultérieur)',
           },
           {
             'Plateforme': 'Mac',
-            'Où la trouver': '[App Store](https://apps.apple.com/us/app/id6761379499) ou [téléchargement .dmg](https://github.com/artcc/openclient-llm/releases) signé (macOS 26 ou version ultérieure)',
+            'Où la trouver': '[App Store](https://apps.apple.com/fr/app/id6761379499) ou le [téléchargement .dmg](https://github.com/artcc/openclient-llm/releases) signé (macOS 26.6 ou ultérieur)',
           },
           {
             'Plateforme': 'Bêta',
@@ -909,14 +1045,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'Plateforme': 'Politique de confidentialité',
-            'Où la trouver': '[Politique de confidentialité](https://www.arturocarreterocalvo.com/openclient-llm/privacy.html) (datée du 15 juillet 2026)',
+            'Où la trouver': '[Politique de confidentialité](https://www.arturocarreterocalvo.com/openclient-llm/privacy.html) (datée du 14 décembre 2026)',
           },
           {
             'Plateforme': 'Code source',
             'Où la trouver': '[GitHub](https://github.com/artcc/openclient-llm) (AGPL v3.0)',
           },
         ],
-        note: 'Version examinée : 1.7.30, affichée sur l\'App Store comme mise à jour le 23 octobre 2026 (la version GitHub correspondante date du 22 octobre). Le prix sur l\'App Store est gratuit dans les boutiques consultées ; la politique de confidentialité mentionne aussi des achats facultatifs via Apple.',
+        note: 'Version examinée : 1.8.0, mise à jour le 18 décembre 2026 selon l’App Store (GitHub liste une version Mac 1.8.5 du 15 décembre). L’app est gratuite et aucune fonction n’exige d’achat. Soutien facultatif sur la boutique française, relevé le 18 décembre 2026 : pourboires de 2,99 €, 4,99 € ou 9,99 €, ou abonnement à 2,99 € par mois ou 9,99 € par an.',
+      },
+      onDevice: {
+        id: 'on-device-models',
+        title: 'Exécuter des modèles sur l’appareil',
+        content: [
+          '**Sur un iPhone, iPad ou Mac compatible, OpenClient peut converser hors ligne sans aucun serveur.** Le développeur a ajouté cette fonction dans la version 1.8.0.',
+        ],
+        items: [
+          '**Deux moteurs.** Apple Intelligence (les Foundation Models intégrés d’Apple) ou un modèle MLX téléchargé sur les puces Apple compatibles.',
+          '**Mise en place.** Ouvrez Models puis On Device pour vérifier la compatibilité et la taille des téléchargements ; vous pouvez les suspendre, reprendre et supprimer sans perdre de discussions.',
+          '**Choix.** Un modèle local par discussion ou par défaut ; l’app demande confirmation avant de faire passer une discussion locale vers un modèle de serveur.',
+          '**Outils.** Les modèles compatibles peuvent consulter la date et l’heure et utiliser la mémoire hors ligne ; les outils serveur sont désactivés par défaut dans les discussions locales.',
+        ],
+        note: 'Les modèles viennent de Hugging Face et ont chacun leur licence. La compatibilité dépend de la mémoire et du stockage de l’appareil ; aucun modèle n’a été exécuté pour cet avis.',
       },
       features: {
         id: 'key-features',
@@ -931,6 +1081,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Conversations.** Historique avec recherche, épingles et étiquettes, ramification à partir de n\'importe quel message, un chat privé limité à la session, sauvegarde et export JSON, et synchronisation iCloud facultative.',
           '**Intégration Apple.** Feuille de partage, actions Raccourcis et Siri, une commande du Centre de contrôle, des widgets et, sur Mac, un compagnon dans la barre des menus.',
           '**Mémoire et modèles.** Notes que vous enregistrez vous-même ou que le modèle enregistre, un profil utilisateur et des modèles de prompt système réutilisables.',
+          '**Organisation.** Dossiers, messages favoris, galerie des images et documents joints, et glisser-déposer.',
         ],
         note: 'Aucune de ces fonctions n\'a été testée pour cet avis, et plusieurs dépendent de ce que gère votre serveur.',
       },
@@ -938,8 +1089,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'Confidentialité et usage du réseau',
         content: [
-          '**Selon la politique de confidentialité, OpenClient n\'a aucun backend exploité par le développeur pour les conversations, l\'analytique, la télémétrie ou les rapports de plantage, et n\'envoie vos messages qu\'à l\'adresse de serveur que vous configurez.** L\'URL du serveur et les clés d\'API sont conservées dans le trousseau de l\'appareil, et les conversations restent sur l\'appareil ou, si vous activez la synchronisation, dans votre propre compte iCloud.',
-          'La politique cite les exceptions : tout ce que votre serveur transmet à des fournisseurs de modèles ou de recherche dans le cloud ; la reconnaissance vocale d\'Apple si vous la choisissez pour la dictée (Apple ne garantit pas qu\'elle s\'exécute sur l\'appareil) ; les achats gérés par Apple ; et le forum de retours facultatif fondé sur Votice, qui peut envoyer un identifiant d\'appareil aléatoire et persistant ainsi que des données techniques comme la plateforme, la langue et la version de l\'appli. La politique est datée du 15 juillet 2026.',
+          '**Selon la politique de confidentialité, OpenClient n’a aucun backend exploité par le développeur pour les conversations, l’analyse, la télémétrie ou les rapports de plantage.** Les discussions locales génèrent les réponses sur l’appareil ; les discussions distantes vont au serveur configuré. Les clés d’API et l’URL du serveur sont conservées dans le trousseau, et la synchronisation iCloud, si vous l’activez, utilise votre compte.',
+          'La politique, datée du 14 décembre 2026, nomme les services externes : Hugging Face pour télécharger les modèles (qui voit votre adresse IP et les fichiers), tout ce vers quoi votre serveur transfère, la reconnaissance vocale d’Apple si vous la choisissez, iCloud, le tableau de retours Votice et RevenueCat pour les achats facultatifs. Lorsqu’il est configuré, RevenueCat est contacté au lancement même sans aucun achat, avec un identifiant pseudonyme et des données techniques. Si vous activez des outils serveur dans une discussion locale, des détails de la conversation, des requêtes ou des images peuvent être envoyés à votre serveur. Apple ne garantit pas que sa reconnaissance vocale s’exécute sur l’appareil, et le tableau Votice peut envoyer un identifiant d’appareil aléatoire et persistant avec des données techniques.',
         ],
         callouts: [
           {
@@ -955,16 +1106,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Utilisateurs Apple qui exploitent déjà Ollama ou LiteLLM** et veulent une interface native pour iPhone, iPad et Mac.',
           '**Ceux qui veulent lire le code source** de l\'appli de chat qui traite leurs prompts.',
           '**Utilisateurs de LiteLLM** qui veulent les outils MCP et les données de coût dans un client mobile.',
+          '**Ceux qui veulent converser hors ligne sur un appareil Apple compatible** et ajouter éventuellement un serveur domestique plus tard.',
         ],
       },
       whoShouldNotUse: {
         id: 'who-should-not-use',
         title: 'Ce que nous n\'avons pas pu vérifier',
         items: [
-          '**Qualité à l\'usage.** La vitesse de streaming, la consommation de batterie, la fiabilité sur réseau mobile et la qualité des réponses n\'ont pas été testées.',
+          '**Qualité à l’usage.** La vitesse et la mémoire utilisée sur l’appareil, le streaming, la batterie, la fiabilité en réseau mobile et la qualité des réponses n’ont pas été testés.',
           '**Compatibilité des serveurs.** Selon le README, un chat de base n\'exige que la liste des modèles et les chat completions ; la prise en charge de chaque fonction par un serveur donné n\'a pas été vérifiée.',
           '**Sécurité de l\'accès distant.** La manière d\'exposer et de protéger votre serveur sort du cadre de l\'appli et n\'a pas été évaluée.',
-          '**Soutien à long terme.** GitHub indique un seul contributeur, et les sources ne mentionnent ni feuille de route ni engagement de support.',
+          '**Suivi à long terme.** GitHub indique un seul contributeur ; le README renvoie vers une feuille de route publique, mais les sources n’annoncent aucun engagement de support.',
         ],
       },
       vsAlternatives: {
@@ -991,6 +1143,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Prix / licence': 'Gratuit / MIT',
             'Différence clé': 'Chat multi-modèles auto-hébergé avec fonctions d\'équipe',
           },
+          {
+            Application: '[Reins](/fr/power-local-llm/reins-review)',
+            Plateformes: 'iOS, iPadOS, macOS',
+            'Prix / licence': 'Freemium / code fermé',
+            'Différence clé': 'Aussi MLX sur l’appareil ; offre Pro payante',
+          },
         ],
         note: 'Les détails des concurrents changent souvent ; vérifiez le prix, la licence et les plateformes actuels sur la fiche de chaque appli.',
       },
@@ -1010,22 +1168,30 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Quelle adresse saisir dans les Réglages ?',
             a: 'Pour LiteLLM, l\'adresse de votre proxy sur le port 4000. Pour Ollama directement, son adresse sur le port 11434 avec le chemin /v1, car l\'appli ajoute les chemins d\'API sans ajouter ni retirer /v1.',
           },
+          {
+            q: 'OpenClient fonctionne-t-il sans serveur ?',
+            a: 'Oui, sur un appareil compatible : il utilise Apple Intelligence ou un modèle MLX téléchargé. Sur un autre matériel, il faut un serveur.',
+          },
+          {
+            q: 'Combien coûte OpenClient ?',
+            a: 'L’app est gratuite et toutes les fonctions sont disponibles sans payer. Les pourboires et abonnements de soutien mensuels ou annuels sont facultatifs ; votre fournisseur de modèles peut facturer l’usage.',
+          },
         ],
       },
       verdict: {
         id: 'verdict',
         title: 'Verdict',
         content:
-          'OpenClient convient à ceux qui exploitent déjà un serveur Ollama ou LiteLLM et veulent un client natif, gratuit et open source pour iPhone, iPad et Mac ; c\'est le mauvais choix pour qui espère une appli exécutant un modèle sur le téléphone. Les sources montrent un projet riche en fonctions et fréquemment mis à jour, mais la vitesse, la fiabilité et les affirmations de confidentialité n\'ont pas été testées ici. Comparez [Enchanted](/fr/power-local-llm/enchanted-review) si vous n\'utilisez qu\'Ollama, ou [Msty](/fr/power-local-llm/msty-review) pour une appli de bureau couvrant modèles locaux et cloud.',
+          'OpenClient convient aux utilisateurs Apple qui veulent une app gratuite et open source pour converser sur l’appareil et avec leur propre serveur Ollama, LM Studio ou LiteLLM. Il faut la version 26.6, et l’usage local exige un matériel compatible. Les sources montrent un projet riche en fonctions et souvent mis à jour, mais la vitesse, la fiabilité et les promesses de confidentialité n’ont pas été testées ici. Comparez [Enchanted](/fr/power-local-llm/enchanted-review) si vous n’utilisez qu’Ollama, [Reins](/fr/power-local-llm/reins-review) comme autre app avec modèles locaux, ou [Msty](/fr/power-local-llm/msty-review) pour le bureau.',
       },
       sources: {
         id: 'sources',
         title: 'Sources',
         items: [
-          '[OpenClient sur l\'App Store](https://apps.apple.com/us/app/id6761379499) — version, date de mise à jour, prix, appareils pris en charge et description, consultés le 24 octobre 2026.',
-          '[Site web d\'OpenClient](https://www.arturocarreterocalvo.com/openclient-llm/) — la page produit du développeur : fonctions, configuration et liens de téléchargement.',
-          '[Politique de confidentialité d\'OpenClient](https://www.arturocarreterocalvo.com/openclient-llm/privacy.html) — traitement des données, services tiers et autorisations ; révision du 15 juillet 2026.',
-          '[artcc/openclient-llm sur GitHub](https://github.com/artcc/openclient-llm) — README, licence AGPL v3.0, historique des versions et liste des contributeurs, consultés le 24 octobre 2026.',
+          '[OpenClient sur l’App Store](https://apps.apple.com/fr/app/id6761379499) — version, date de mise à jour, prix, formules de soutien, configuration requise et notes de version, consulté le 18 décembre 2026.',
+          '[Site d’OpenClient](https://www.arturocarreterocalvo.com/openclient-llm/) — modèles sur l’appareil, serveurs pris en charge et tarification.',
+          '[Politique de confidentialité](https://www.arturocarreterocalvo.com/openclient-llm/privacy.html) et [conditions d’utilisation](https://www.arturocarreterocalvo.com/openclient-llm/terms) — données, services tiers et achats ; datées du 14 décembre 2026.',
+          '[artcc/openclient-llm sur GitHub](https://github.com/artcc/openclient-llm) — README, licence AGPL v3.0, versions, lien vers la feuille de route et contributeurs, consulté le 18 décembre 2026.',
         ],
       },
       relatedReading: {
@@ -1035,6 +1201,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Avis Enchanted](/fr/power-local-llm/enchanted-review) — un client macOS et iOS minimal pour Ollama.',
           '[Avis Msty](/fr/power-local-llm/msty-review) — une appli de chat multiplateforme pour modèles locaux et cloud.',
           '[Avis LibreChat](/fr/power-local-llm/librechat-review-2026) — une interface de chat multi-modèles auto-hébergée.',
+          '[Avis Reins](/fr/power-local-llm/reins-review) — app iPhone, iPad et Mac avec modes serveur et local.',
           '[Les meilleures applis de LLM locaux pour iPhone en 2026](/fr/power-local-llm/best-local-llm-apps-iphone-2026) — le panorama plus large pour iPhone.',
           '[Annuaire des logiciels de LLM locaux](/fr/directory) — le catalogue complet, avec la fiche d\'OpenClient.',
         ],
@@ -1045,21 +1212,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-24',
-    dateModified: '2026-10-24',
-    next_refresh_due: '2027-04-24',
+    dateModified: '2026-12-18',
+    next_refresh_due: '2027-06-18',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/openclient-review-hero-ja.webp',
-    title: 'OpenClientレビュー:OllamaとLiteLLM向けの無料Appleチャットアプリ',
-    seoTitle: 'OpenClientレビュー:Ollama・LiteLLM対応',
+    title: 'OpenClientレビュー：iPhoneとMacの無料オープンソースチャットアプリ',
+    seoTitle: 'OpenClientレビュー：iOS向けOSSチャット',
     intro:
-      'OpenClientは、独立開発者Arturo Carretero Calvo氏によるiPhone・iPad・Mac向けの無料オープンソースのチャットアプリです。AIモデルは内蔵しておらず、ご自身で運用するOllama、LiteLLM、またはOpenAI互換サーバーに接続し、そのサーバーが提供するモデルと会話します。このレビューは、開発者のサイトとプライバシーポリシー、GitHubリポジトリ、App Storeの掲載情報を2026年10月24日に確認した内容に基づいています。',
+      'OpenClientは、個人開発者Arturo Carretero Calvo氏による、iPhone・iPad・Mac向けの無料オープンソースチャットアプリです。バージョン1.8.0以降、対応するApple端末上でモデル（Apple IntelligenceまたはダウンロードしたMLXモデル）を実行でき、ご自身で運用するOllama、LiteLLM、LM Studio、その他のOpenAI互換サーバーにも接続できます。本レビューはApp Storeの掲載情報、GitHubリポジトリ、開発者のサイト・プライバシーポリシー・利用規約を2026年12月18日に確認した内容に基づきます。',
     metaDescription:
-      'OpenClientレビュー:自分のOllama・LiteLLM・OpenAI互換サーバーにつなぐ、AGPLライセンスの無料iPhone/iPad/Mac用チャットアプリ。機能、プライバシー、制限。',
+      'OpenClientレビュー：端末上のモデルでも、自分のOllamaやLM Studioサーバーでも使える無料のiPhone・iPad・Mac用OSSチャットアプリ。',
     twitterDescription:
-      'OpenClientレビュー:自分のOllamaまたはLiteLLMサーバーが必要な、無料のオープンソースAppleチャットクライアント。情報源が確認していること、データの扱い、未検証の点。',
+      'OpenClientレビュー：端末上のモデルか自分のサーバーにつなぐ、無料のオープンソースApple向けチャットアプリ。確認できた内容と未検証の点を整理します。',
     audience:
-      '自分のOllamaまたはLiteLLMサーバーを運用中、または運用予定のAppleユーザーで、このネイティブクライアントができること、必要なもの、情報源が確認していない点を知りたい方。',
-    readTime: '6分で読める',
+      'iPhone・iPad・MacでローカルAIを端末上または自分のサーバーから使いたく、アプリの要件と情報源で確認できない点を知りたいAppleユーザー向けです。',
+    readTime: '7分で読める',
     educationalLevel: 'Beginner',
     affiliateDisclosure: false,
     primaryTerm: 'OpenClient レビュー',
@@ -1071,28 +1238,38 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'ollama ネイティブアプリ mac',
       'openai互換 チャットアプリ iphone',
       'openclient vs enchanted',
+      'openclient',
+      'openclient ios',
+      'iphone ollama アプリ',
+      'lm studio iphone クライアント',
+      'iphone オフライン ai チャット',
+      'オープンソース チャットアプリ ios',
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: ['iPhone', 'iPad', 'Mac'],
     leadAnswerBlock:
-      '**OpenClientは、ご自身で運用するOllama、LiteLLM、またはOpenAI互換サーバーに接続する、iPhone・iPad・Mac向けの無料オープンソースのチャットアプリです。独自のモデルは持たないため、そのサーバーがなければ何もできません。**',
+      '**OpenClientは、対応するApple端末上のモデル、またはご自身のOllama・LiteLLM・LM Studio・OpenAI互換サーバーを使って回答する、無料のオープンソースiPhone/iPad/Mac用チャットアプリです。**',
     quickAnswerTop: {
       ja: {
-        question: 'OpenClientを使うには何が必要ですか?',
+        question: 'OpenClientを使うには何が必要ですか？',
         answer:
-          '接続先のサーバーと、OSのバージョン26を搭載したAppleデバイスが必要です。アプリは無料で、AIはサーバーが動いている場所で実行されます。この構成の速度とプライバシーは、ここでは検証していません。',
+          'OSがバージョン26.6以降のApple端末に加え、Apple IntelligenceまたはMLXモデルに対応するハードウェアか、ご自身で運用するサーバーのいずれかが必要です。アプリは無料です。速度と回答品質はここでは検証していません。',
         bullets: [
-          'iPhone・iPad・Mac向けに[App Store](https://apps.apple.com/us/app/id6761379499)で無料。',
-          'Ollama、LiteLLM、OpenAI互換APIに従うその他のサーバーに対応。',
-          'iOS、iPadOS、macOSのいずれも26以降が必要。',
+          '[App Store](https://apps.apple.com/jp/app/id6761379499)でiPhone・iPad・Mac向けに無料公開。',
+          '対応端末ではApple IntelligenceまたはダウンロードしたMLXモデルでオフラインチャット。',
+          'Ollama、LiteLLM、LM Studioなど OpenAI互換サーバーへの接続も可能。',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
       { label: 'クイックアンサー', anchor: 'quick-answer' },
       { label: 'OpenClientとは?', anchor: 'what-is-openclient' },
       { label: '入手方法', anchor: 'get-it' },
+      {
+        label: '端末上でモデルを実行する',
+        anchor: 'on-device-models',
+      },
       { label: '情報源で確認できる機能', anchor: 'key-features' },
       { label: 'プライバシーとネットワーク利用', anchor: 'privacy' },
       { label: '向いている人', anchor: 'who-should-use' },
@@ -1111,43 +1288,43 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'OpenClientは、モデルを自分では実行せず、ご自身で運用するOllama、LiteLLM、またはOpenAI互換サーバーに接続する、Apple向けのオープンソースのチャットクライアントです。',
+            text: 'OpenClientは、対応端末でモデルを実行するか、ご自身で運用するサーバーに接続する、Apple向けのオープンソースチャットアプリです。',
           },
           {
             type: 'plain-terms',
-            text: '他のアプリと同じようにインストールし、設定でサーバーのアドレスを入力して、そのサーバーが一覧に出すモデルと会話します。その後メッセージがどう扱われるかは、サーバーと、サーバーが転送するクラウド事業者によって決まります。',
+            text: '通常のアプリと同じようにインストールし、Models画面でモデルをダウンロードするか、設定でサーバーのアドレスを入力します。端末上の回答は端末で生成され、サーバーの回答はサーバーと、その転送先のクラウド事業者に左右されます。',
           },
         ],
         items: [
           '開発者:独立開発者のArturo Carretero Calvo氏。リポジトリは2026年3月29日、App Storeでの公開は2026年4月8日です。',
           'ライセンス:GNU AGPL v3.0で、ソースコードはすべてGitHubで公開されています。',
-          '更新ペース:GitHubのリリースページには2026年10月2日、14日、22日のmacOSビルドがあり、活発に更新されています。',
-          '言語:インターフェースは英語、ドイツ語、フランス語、スペイン語、ポルトガル語(ポルトガル)、日本語を含む10言語で、中国語・アラビア語・韓国語は記載がありません。',
+          '更新状況：App Storeはバージョン1.8.0（2026年12月18日付）、GitHubはMac版1.8.5（2026年12月15日付）を掲載しており、活発に更新されています。',
+          '言語：英語、ドイツ語、フランス語、スペイン語、イタリア語、ポルトガル語（ポルトガル）、日本語を含む10言語。中国語・アラビア語・韓国語の表示はありません。',
         ],
       },
       overview: {
         id: 'what-is-openclient',
         title: 'OpenClientとは?',
         content: [
-          '**OpenClientはチャットの画面であり、AIエンジンではありません。入力したアドレスのサーバーにメッセージを送り、返信を表示します。** 開発者はこれを「your server, your models, your choice」を掲げるApple向けのプライベートAIチャットと説明しており、LiteLLMプロキシ、Ollama、OpenAI互換APIに従うその他のサーバーに対応します。',
-          'App Storeでの名称は「OpenClient: Private AI Chat」、販売元はArturo Carretero Calvo氏で、同氏はソースコードもGitHubで公開しています。',
+          '**OpenClientには回答を得る方法が2つあります。端末上のモデルか、アドレスを入力したサーバーです。** 開発者のサイトは「Your AI, Your Way」を掲げ、端末向けにApple IntelligenceとMLX、サーバー向けにOllama、LiteLLM、LM Studioを挙げています。',
+          'App Storeでの名称は「OpenClient: Private AI Chat」、販売者はArturo Carretero Calvo氏で、ソースコードはGitHubで公開されています。以前のバージョン1.7.30はサーバー接続のみを案内していたため、古い記事ではサーバー専用クライアントと説明されている場合があります。',
         ],
       },
       getIt: {
         id: 'get-it',
         title: '入手方法',
         content: [
-          '**OpenClientは、App Storeまたは署名済みのMac用ダウンロードから、ターミナルなしで他のAppleアプリと同じようにインストールできますが、接続先となる別のサーバーが必要です。** 先にOllamaまたはLiteLLMプロキシを用意し、そのアドレスをアプリの設定に入力してください。',
+          '**OpenClientは通常のAppleアプリと同じく、App Storeまたは署名済みのMac版ダウンロードから、ターミナルなしで導入できます。** モデルを実行できる端末ならサーバーは任意です。そうでない場合は、先にOllama、LM Studio、LiteLLMプロキシを用意し、設定にアドレスを入力してください。',
         ],
         columns: ['プラットフォーム', '入手先'],
         rows: [
           {
             'プラットフォーム': 'iPhoneとiPad',
-            '入手先': '[App Store](https://apps.apple.com/us/app/id6761379499)(無料、iOSまたはiPadOS 26以降)',
+            '入手先': '[App Store](https://apps.apple.com/jp/app/id6761379499)（無料、iOS / iPadOS 26.6以降）',
           },
           {
             'プラットフォーム': 'Mac',
-            '入手先': '[App Store](https://apps.apple.com/us/app/id6761379499)または署名済みの[.dmgダウンロード](https://github.com/artcc/openclient-llm/releases)(macOS 26以降)',
+            '入手先': '[App Store](https://apps.apple.com/jp/app/id6761379499)または署名済み[.dmgダウンロード](https://github.com/artcc/openclient-llm/releases)（macOS 26.6以降）',
           },
           {
             'プラットフォーム': 'ベータ版',
@@ -1159,14 +1336,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'プラットフォーム': 'プライバシーポリシー',
-            '入手先': '[プライバシーポリシー](https://www.arturocarreterocalvo.com/openclient-llm/privacy.html)(2026年7月15日付)',
+            '入手先': '[プライバシーポリシー](https://www.arturocarreterocalvo.com/openclient-llm/privacy.html)（2026年12月14日付）',
           },
           {
             'プラットフォーム': 'ソースコード',
             '入手先': '[GitHub](https://github.com/artcc/openclient-llm)(AGPL v3.0)',
           },
         ],
-        note: '確認したバージョン:1.7.30。App Storeでは2026年10月23日更新と表示されています(対応するGitHubのリリースは10月22日付)。確認したストアではApp Storeの価格は無料で、プライバシーポリシーにはAppleを通じた任意の購入にも言及があります。',
+        note: '確認したバージョン：1.8.0（App Storeの更新日は2026年12月18日。GitHubには12月15日付のMac版1.8.5があります）。アプリは無料で、どの機能も購入を必要としません。任意の支援（日本のストア、2026年12月18日確認）：チップ¥500・¥600・¥1,500、または月額¥500／年額¥1,500のサブスクリプション。',
+      },
+      onDevice: {
+        id: 'on-device-models',
+        title: '端末上でモデルを実行する',
+        content: [
+          '**対応するiPhone・iPad・Macでは、サーバーなしでオフラインチャットができます。** この機能はバージョン1.8.0で追加されました。',
+        ],
+        items: [
+          '**2つの方式。** Apple Intelligence（Apple内蔵のFoundation Models）か、対応するAppleシリコン上のダウンロードしたMLXモデル。',
+          '**設定。** ModelsのOn Deviceで対応状況とダウンロード容量を確認できます。チャットを失わずに一時停止、再開、削除が可能です。',
+          '**選択。** チャットごとに端末モデルを選ぶか既定にできます。端末チャットをサーバーモデルに切り替える前には確認が表示されます。',
+          '**ツール。** 対応モデルはオフラインで日時の確認とメモリ利用ができます。端末チャットではサーバーツールは初期状態でオフです。',
+        ],
+        note: 'モデルはHugging Faceからダウンロードし、それぞれ独自のライセンスがあります。どの端末でどのモデルが動くかはメモリと空き容量に依存します。本レビューではモデルを実行していません。',
       },
       features: {
         id: 'key-features',
@@ -1181,6 +1372,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**会話。** 検索・ピン留め・タグ付きの履歴、任意のメッセージからの分岐、セッション限定のプライベートチャット、JSONでのバックアップとエクスポート、任意のiCloud同期。',
           '**Appleとの連携。** 共有シート、ショートカットとSiriのアクション、コントロールセンターのスイッチ、ウィジェット、Macではメニューバーのコンパニオン。',
           '**メモリとテンプレート。** 自分で保存する、またはモデルに保存させるメモ、ユーザープロフィール、再利用できるシステムプロンプトのテンプレート。',
+          '**整理。** フォルダ、お気に入りメッセージ、添付画像と書類のギャラリー、ドラッグ＆ドロップ。',
         ],
         note: 'これらの機能はいずれもこのレビューのために試していません。また、一部はサーバーが対応しているかどうかに左右されます。',
       },
@@ -1188,8 +1380,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'プライバシーとネットワーク利用',
         content: [
-          '**プライバシーポリシーによると、OpenClientには会話、分析、テレメトリ、クラッシュレポートのための開発者運営のバックエンドがなく、メッセージは設定したサーバーのアドレスにのみ送信されます。** サーバーURLとAPIキーは端末のキーチェーンに保存され、会話は端末内に、同期をオンにした場合はご自身のiCloudアカウントに保存されます。',
-          'ポリシーが挙げる例外は次のとおりです。サーバーがクラウドのモデルや検索事業者に転送する内容、音声入力にAppleの音声認識を選んだ場合(Appleは端末内で実行されることを保証していません)、Appleが処理する購入、そしてVoticeを使った任意のフィードバックボード。フィードバックボードでは、ランダムで永続的な端末識別子と、プラットフォーム、言語、アプリのバージョンなどの技術データが送信されることがあります。ポリシーは2026年7月15日付です。',
+          '**プライバシーポリシーによると、OpenClientには会話・分析・テレメトリ・クラッシュ報告のための開発者運営のバックエンドはありません。** 端末チャットは端末上で回答を生成し、リモートチャットは設定したサーバーに送られます。APIキーとサーバーURLは端末のキーチェーンに保存され、iCloud同期を有効にした場合はご自身のアカウントが使われます。',
+          '2026年12月14日付のポリシーは外部サービスとして、モデル取得用のHugging Face（IPアドレスとファイルが分かります）、サーバーの転送先、選択した場合のApple音声認識、iCloud、フィードバック掲示板のVotice、任意購入のRevenueCatを挙げています。RevenueCatは設定されている場合、購入しなくても起動時に接続され、仮名IDと技術情報が送られます。端末チャットでサーバーツールを有効にすると、会話の内容や検索語、画像がサーバーに送られる場合があります。Appleは音声認識が端末上で実行されることを保証していません。また、Voticeの掲示板はランダムな永続的端末識別子と技術情報を送る場合があります。',
         ],
         callouts: [
           {
@@ -1205,16 +1397,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**すでにOllamaやLiteLLMを運用しているAppleユーザー**で、iPhone・iPad・Mac用のネイティブな画面がほしい人。',
           '**ソースコードを読みたい人。** プロンプトを扱うチャットアプリの中身を確認できます。',
           '**LiteLLMユーザー**で、MCPツールとコスト情報をモバイルクライアントで使いたい人。',
+          '**対応するApple端末でオフラインチャットをしたい人**。後から自宅サーバーを追加することもできます。',
         ],
       },
       whoShouldNotUse: {
         id: 'who-should-not-use',
         title: '確認できなかった点',
         items: [
-          '**実際の使い心地。** ストリーミング速度、バッテリー消費、モバイル回線での安定性、回答の質は試していません。',
+          '**実使用の品質。** 端末上の速度やメモリ使用量、ストリーミング、電池消費、モバイル回線での安定性、回答品質は検証していません。',
           '**サーバーとの互換性。** READMEによると基本のチャットにはモデル一覧とチャット補完だけが必要ですが、特定のサーバーがすべての機能に対応するかは確認していません。',
           '**リモート接続の安全性。** サーバーの公開方法と保護はアプリの範囲外であり、評価していません。',
-          '**長期的なサポート。** GitHubの貢献者は1人のみで、ロードマップやサポートの約束は情報源に記載がありません。',
+          '**長期的なサポート。** GitHubの貢献者は1人です。READMEは公開ロードマップを案内していますが、サポートの約束は情報源にありません。',
         ],
       },
       vsAlternatives: {
@@ -1241,6 +1434,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '価格 / ライセンス': '無料 / MIT',
             '主な違い': 'チーム機能付きのセルフホスト型マルチモデルチャット',
           },
+          {
+            'アプリ': '[Reins](/ja/power-local-llm/reins-review)',
+            'プラットフォーム': 'iOS, iPadOS, macOS',
+            '価格 / ライセンス': 'フリーミアム / 非公開ソース',
+            '主な違い': '端末MLXにも対応。Proは有料',
+          },
         ],
         note: '競合の情報は頻繁に変わります。各アプリの最新の価格、ライセンス、対応プラットフォームは、それぞれの掲載ページで確認してください。',
       },
@@ -1260,22 +1459,30 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: '設定にはどのアドレスを入力しますか?',
             a: 'LiteLLMの場合は、ポート4000のプロキシのアドレスです。Ollamaに直接接続する場合は、ポート11434のアドレスに/v1パスを含めます。アプリはAPIパスを追加するだけで、/v1を足したり削ったりしないためです。',
           },
+          {
+            q: 'OpenClientはサーバーなしで使えますか？',
+            a: 'はい、対応端末ではApple IntelligenceまたはダウンロードしたMLXモデルを使えます。それ以外の端末ではサーバーが必要です。',
+          },
+          {
+            q: 'OpenClientの料金はいくらですか？',
+            a: 'アプリは無料で、支払わずに全機能を使えます。チップと月額・年額の支援サブスクリプションは任意です。モデル提供者が利用料を請求する場合があります。',
+          },
         ],
       },
       verdict: {
         id: 'verdict',
         title: '結論',
         content:
-          'OpenClientは、すでにOllamaやLiteLLMのサーバーを運用していて、iPhone・iPad・Mac向けの無料のオープンソースのネイティブクライアントがほしい人に向いています。スマートフォン上でモデルを動かすアプリを期待する人には向きません。情報源からは、機能が豊富で頻繁に更新されているプロジェクトであることがわかりますが、速度、安定性、プライバシーに関する記述は、ここでは検証していません。Ollamaだけを使うなら[Enchanted](/ja/power-local-llm/enchanted-review)、ローカルとクラウドのモデルを扱うデスクトップアプリなら[Msty](/ja/power-local-llm/msty-review)と比較してください。',
+          'OpenClientは、端末上のチャットと自分のOllama・LM Studio・LiteLLMサーバーの両方を、1つの無料オープンソースアプリで使いたいAppleユーザーに向いています。バージョン26.6が必要で、端末上の利用には対応ハードウェアが要ります。情報源からは機能が豊富で更新の多いプロジェクトと分かりますが、速度・信頼性・プライバシーの主張はここでは検証していません。Ollamaだけを使うなら[Enchanted](/ja/power-local-llm/enchanted-review)、端末モデル対応の別アプリなら[Reins](/ja/power-local-llm/reins-review)、デスクトップなら[Msty](/ja/power-local-llm/msty-review)も比較してください。',
       },
       sources: {
         id: 'sources',
         title: '出典',
         items: [
-          '[App StoreのOpenClient](https://apps.apple.com/us/app/id6761379499) — バージョン、更新日、価格、対応デバイス、説明。2026年10月24日確認。',
-          '[OpenClientのウェブサイト](https://www.arturocarreterocalvo.com/openclient-llm/) — 開発者の製品ページ:機能、セットアップ、ダウンロードリンク。',
-          '[OpenClientのプライバシーポリシー](https://www.arturocarreterocalvo.com/openclient-llm/privacy.html) — データの扱い、第三者サービス、権限。2026年7月15日改訂。',
-          '[GitHubのartcc/openclient-llm](https://github.com/artcc/openclient-llm) — README、AGPL v3.0ライセンス、リリース履歴、貢献者一覧。2026年10月24日確認。',
+          '[App StoreのOpenClient](https://apps.apple.com/jp/app/id6761379499) — バージョン、更新日、価格、支援プラン、要件、リリースノート（2026年12月18日確認）。',
+          '[OpenClient公式サイト](https://www.arturocarreterocalvo.com/openclient-llm/) — 端末上のモデル、対応サーバー、料金の説明。',
+          '[プライバシーポリシー](https://www.arturocarreterocalvo.com/openclient-llm/privacy.html)と[利用規約](https://www.arturocarreterocalvo.com/openclient-llm/terms) — データの扱い、外部サービス、購入（いずれも2026年12月14日付）。',
+          '[GitHubのartcc/openclient-llm](https://github.com/artcc/openclient-llm) — README、AGPL v3.0ライセンス、リリース、ロードマップ、貢献者（2026年12月18日確認）。',
         ],
       },
       relatedReading: {
@@ -1285,6 +1492,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Enchantedレビュー](/ja/power-local-llm/enchanted-review) — Ollama向けの最小限のmacOS・iOSクライアント。',
           '[Mstyレビュー](/ja/power-local-llm/msty-review) — ローカルとクラウドのモデル向けのクロスプラットフォームのチャットアプリ。',
           '[LibreChatレビュー](/ja/power-local-llm/librechat-review-2026) — セルフホスト型のマルチモデルチャット画面。',
+          '[Reinsレビュー](/ja/power-local-llm/reins-review) — サーバーと端末の両モードを持つiPhone・iPad・Mac向けアプリ。',
           '[2026年版 iPhone向けローカルLLMアプリ ベスト](/ja/power-local-llm/best-local-llm-apps-iphone-2026) — iPhone向けのより広い比較。',
           '[ローカルLLMソフトウェアディレクトリ](/ja/directory) — OpenClientの掲載を含む全カタログ。',
         ],
@@ -1295,21 +1503,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-24',
-    dateModified: '2026-10-24',
-    next_refresh_due: '2027-04-24',
+    dateModified: '2026-12-18',
+    next_refresh_due: '2027-06-18',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/openclient-review-hero-pt.webp',
-    title: 'Análise do OpenClient: app de chat gratuito da Apple para Ollama e LiteLLM',
-    seoTitle: 'Análise do OpenClient: chat para Ollama e LiteLLM',
+    title: 'Análise do OpenClient: app de chat open source para iPhone e Mac',
+    seoTitle: 'Análise do OpenClient: chat open source para iOS e Ollama',
     intro:
-      'O OpenClient é um app de chat gratuito e de código aberto para iPhone, iPad e Mac, de Arturo Carretero Calvo, um desenvolvedor independente. Ele não traz nenhum modelo de IA próprio: você o conecta a um servidor Ollama, LiteLLM ou outro compatível com OpenAI que você mesmo opera, e ele conversa com os modelos que esse servidor oferece. Esta análise reflete o site e a política de privacidade do desenvolvedor, o repositório do GitHub e a página da App Store, verificados em 24 de outubro de 2026.',
+      'O OpenClient é um app de chat gratuito e de código aberto para iPhone, iPad e Mac, de Arturo Carretero Calvo, um desenvolvedor independente. Desde a versão 1.8.0, ele pode executar modelos em um aparelho Apple compatível (Apple Intelligence ou um modelo MLX baixado) e também se conectar a um servidor Ollama, LiteLLM, LM Studio ou outro compatível com OpenAI que você administra. Esta análise se baseia na página da App Store, no repositório do GitHub e no site, na política de privacidade e nos termos do desenvolvedor, consultados em 18 de dezembro de 2026.',
     metaDescription:
-      'Análise do OpenClient: app de chat gratuito sob licença AGPL para iPhone, iPad e Mac que usa o seu servidor Ollama, LiteLLM ou compatível com OpenAI.',
+      'OpenClient: app de chat grátis e de código aberto para iPhone, iPad e Mac, com modelos no aparelho ou no seu servidor Ollama ou LM Studio. Veja limites.',
     twitterDescription:
-      'Análise do OpenClient: um cliente de chat da Apple gratuito e de código aberto que exige o seu próprio servidor Ollama ou LiteLLM. O que as fontes confirmam, como trata os dados e o que não foi testado.',
+      'OpenClient: app de chat gratuito e de código aberto para Apple, com modelos no aparelho ou no seu servidor. O que as fontes confirmam e o que não foi testado.',
     audience:
-      'Usuários da Apple que operam, ou pretendem operar, o próprio servidor Ollama ou LiteLLM e querem saber o que este cliente nativo faz, o que ele exige e o que as fontes não confirmam.',
-    readTime: '6 min de leitura',
+      'Usuários Apple que querem IA local no iPhone, iPad ou Mac, no aparelho ou no próprio servidor, e querem saber do que o app precisa e o que as fontes não confirmam.',
+    readTime: '7 min de leitura',
     educationalLevel: 'Beginner',
     affiliateDisclosure: false,
     primaryTerm: 'análise do OpenClient',
@@ -1321,28 +1529,39 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'app nativo ollama mac',
       'app de chat iphone compatível com openai',
       'openclient vs enchanted',
+      'openclient',
+      'openclient análise',
+      'openclient ios',
+      'app ollama iphone',
+      'cliente lm studio iphone',
+      'chat de ia offline iphone',
+      'app de chat código aberto ios',
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: ['iPhone', 'iPad', 'Mac'],
     leadAnswerBlock:
-      '**O OpenClient é um app de chat gratuito e de código aberto para iPhone, iPad e Mac que se conecta a um servidor Ollama, LiteLLM ou compatível com OpenAI que você opera — ele não tem modelo próprio, então não faz nada sem esse servidor.**',
+      '**O OpenClient é um app de chat gratuito e de código aberto para iPhone, iPad e Mac que responde com um modelo em um aparelho Apple compatível ou pelo seu servidor Ollama, LiteLLM, LM Studio ou compatível com OpenAI.**',
     quickAnswerTop: {
       pt: {
-        question: 'O que preciso para usar o OpenClient?',
+        question: 'Do que preciso para usar o OpenClient?',
         answer:
-          'De um servidor com o qual ele possa se comunicar e de um dispositivo Apple com a versão 26 do sistema operacional. O app é gratuito; a IA roda onde o seu servidor roda. A velocidade e a privacidade dessa configuração não foram testadas aqui.',
+          'Um aparelho Apple com a versão 26.6 ou posterior do sistema e uma das duas opções: hardware compatível com Apple Intelligence ou com um modelo MLX, ou um servidor próprio. O app é gratuito. Velocidade e qualidade das respostas não foram testadas aqui.',
         bullets: [
-          'Grátis na [App Store](https://apps.apple.com/us/app/id6761379499) para iPhone, iPad e Mac.',
-          'Funciona com Ollama, LiteLLM e outros servidores que seguem a API compatível com OpenAI.',
-          'Exige iOS, iPadOS ou macOS 26 ou posterior.',
+          'Grátis na [App Store](https://apps.apple.com/br/app/id6761379499) para iPhone, iPad e Mac.',
+          'Chat offline em aparelhos compatíveis, com Apple Intelligence ou um modelo MLX baixado.',
+          'Ou conecte Ollama, LiteLLM, LM Studio ou outro servidor compatível com OpenAI.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
       { label: 'Resposta rápida', anchor: 'quick-answer' },
       { label: 'O que é o OpenClient?', anchor: 'what-is-openclient' },
       { label: 'Como obter', anchor: 'get-it' },
+      {
+        label: 'Rodar modelos no aparelho',
+        anchor: 'on-device-models',
+      },
       { label: 'Recursos confirmados pelas fontes', anchor: 'key-features' },
       { label: 'Privacidade e uso da rede', anchor: 'privacy' },
       { label: 'Para quem é indicado', anchor: 'who-should-use' },
@@ -1361,43 +1580,43 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'O OpenClient é um cliente de chat de código aberto para plataformas Apple que se conecta ao servidor Ollama, LiteLLM ou compatível com OpenAI que você opera, em vez de executar um modelo por conta própria.',
+            text: 'O OpenClient é um app de chat de código aberto para plataformas Apple que executa modelos em um aparelho compatível ou se conecta a um servidor que você opera.',
           },
           {
             type: 'plain-terms',
-            text: 'Você o instala como qualquer app, digita o endereço do seu servidor nos Ajustes e conversa com os modelos que esse servidor lista. O que acontece depois com as suas mensagens depende do seu servidor e de qualquer provedor de nuvem para o qual ele as encaminhe.',
+            text: 'Você instala como qualquer app e depois baixa um modelo na tela Models ou informa o endereço do seu servidor nos Ajustes. A resposta local é gerada no aparelho; a do servidor depende do seu servidor e de qualquer provedor de nuvem para o qual ele repasse.',
           },
         ],
         items: [
           'Desenvolvedor: Arturo Carretero Calvo, um desenvolvedor independente; o repositório é de 29 de março de 2026 e o lançamento na App Store, de 8 de abril de 2026.',
           'Licença: GNU AGPL v3.0, com todo o código-fonte público no GitHub.',
-          'Ritmo: a página de versões do GitHub mostra builds para macOS de 2, 14 e 22 de outubro de 2026, então o projeto é atualizado ativamente.',
-          'Idiomas: a interface está disponível em dez idiomas, incluindo inglês, alemão, francês, espanhol, português (Portugal) e japonês; não há interface em chinês, árabe ou coreano na lista.',
+          'Ritmo: a App Store mostra a versão 1.8.0 com data de 18 de dezembro de 2026 e o GitHub lista uma build para Mac 1.8.5 de 15 de dezembro de 2026, então o projeto é atualizado ativamente.',
+          'Idiomas: dez idiomas de interface, entre eles inglês, alemão, francês, espanhol, italiano, português (Portugal) e japonês; não há chinês, árabe nem coreano listados.',
         ],
       },
       overview: {
         id: 'what-is-openclient',
         title: 'O que é o OpenClient?',
         content: [
-          '**O OpenClient é uma interface de chat, não um motor de IA: ele envia as suas mensagens ao servidor cujo endereço você digita e exibe as respostas.** O desenvolvedor o descreve como um chat de IA privado para plataformas Apple, baseado em "your server, your models, your choice", com suporte a proxies LiteLLM, Ollama e outros servidores que seguem a API compatível com OpenAI.',
-          'O título na App Store é "OpenClient: Private AI Chat" e o vendedor é Arturo Carretero Calvo, que também publica o código-fonte no GitHub.',
+          '**O OpenClient é um app de chat com dois caminhos para a resposta: um modelo no seu aparelho ou um servidor cujo endereço você informa.** O site do desenvolvedor usa o lema “Your AI, Your Way” e cita Apple Intelligence e MLX para o aparelho, e Ollama, LiteLLM e LM Studio para servidores.',
+          'Na App Store o app se chama “OpenClient: Private AI Chat” e o vendedor é Arturo Carretero Calvo, que também publica o código no GitHub. A versão anterior 1.7.30 citava apenas conexões com servidores, por isso textos antigos o descrevem como um cliente só de servidor.',
         ],
       },
       getIt: {
         id: 'get-it',
         title: 'Como obter',
         content: [
-          '**O OpenClient é instalado como qualquer app da Apple — pela App Store ou por um download assinado para Mac, sem terminal —, mas precisa de um servidor separado com o qual se comunicar.** Configure primeiro o Ollama ou um proxy LiteLLM e depois digite o endereço dele nos Ajustes do app.',
+          '**O OpenClient se instala como qualquer app Apple: pela App Store ou por um download assinado para Mac, sem terminal.** Em hardware capaz de rodar um modelo, o servidor é opcional; caso contrário, configure antes o Ollama, o LM Studio ou um proxy LiteLLM e informe o endereço nos Ajustes.',
         ],
         columns: ['Plataforma', 'Onde obter'],
         rows: [
           {
             'Plataforma': 'iPhone e iPad',
-            'Onde obter': '[App Store](https://apps.apple.com/us/app/id6761379499) (grátis, iOS ou iPadOS 26 ou posterior)',
+            'Onde obter': '[App Store](https://apps.apple.com/br/app/id6761379499) (grátis, iOS ou iPadOS 26.6 ou posterior)',
           },
           {
             'Plataforma': 'Mac',
-            'Onde obter': '[App Store](https://apps.apple.com/us/app/id6761379499) ou o [download .dmg](https://github.com/artcc/openclient-llm/releases) assinado (macOS 26 ou posterior)',
+            'Onde obter': '[App Store](https://apps.apple.com/br/app/id6761379499) ou o [download .dmg](https://github.com/artcc/openclient-llm/releases) assinado (macOS 26.6 ou posterior)',
           },
           {
             'Plataforma': 'Beta',
@@ -1409,14 +1628,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'Plataforma': 'Política de privacidade',
-            'Onde obter': '[Política de privacidade](https://www.arturocarreterocalvo.com/openclient-llm/privacy.html) (de 15 de julho de 2026)',
+            'Onde obter': '[Política de privacidade](https://www.arturocarreterocalvo.com/openclient-llm/privacy.html) (datada de 14 de dezembro de 2026)',
           },
           {
             'Plataforma': 'Código-fonte',
             'Onde obter': '[GitHub](https://github.com/artcc/openclient-llm) (AGPL v3.0)',
           },
         ],
-        note: 'Versão analisada: 1.7.30, exibida na App Store como atualizada em 23 de outubro de 2026 (a versão correspondente no GitHub é de 22 de outubro). O preço na App Store é gratuito nas lojas consultadas; a política de privacidade também menciona compras voluntárias pela Apple.',
+        note: 'Versão analisada: 1.8.0, atualizada segundo a App Store em 18 de dezembro de 2026 (o GitHub lista uma build para Mac 1.8.5 de 15 de dezembro). O app é gratuito e nenhum recurso exige compra. Apoio opcional na loja brasileira, consultado em 18 de dezembro de 2026: gorjetas de R$ 19,90, R$ 24,90 ou R$ 59,90, ou assinatura de R$ 19,90 por mês ou R$ 59,90 por ano.',
+      },
+      onDevice: {
+        id: 'on-device-models',
+        title: 'Rodar modelos no aparelho',
+        content: [
+          '**Em um iPhone, iPad ou Mac compatível, o OpenClient pode conversar offline, sem servidor.** O desenvolvedor adicionou isso na versão 1.8.0.',
+        ],
+        items: [
+          '**Dois motores.** Apple Intelligence (os Foundation Models integrados da Apple) ou um modelo MLX baixado em chips Apple compatíveis.',
+          '**Configuração.** Abra Models e procure On Device para ver compatibilidade e tamanhos de download; é possível pausar, retomar e remover downloads sem perder conversas.',
+          '**Escolha.** Selecione um modelo local por conversa ou defina como padrão; o app pede confirmação antes de levar uma conversa local para um modelo de servidor.',
+          '**Ferramentas.** Modelos compatíveis podem consultar data e hora e usar a memória offline; ferramentas de servidor vêm desligadas nas conversas locais.',
+        ],
+        note: 'Os modelos vêm do Hugging Face e cada um tem sua licença. Qual aparelho roda qual modelo depende de memória e armazenamento; nenhum modelo foi executado para esta análise.',
       },
       features: {
         id: 'key-features',
@@ -1431,6 +1664,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Conversas.** Histórico com busca, fixação e tags, ramificação a partir de qualquer mensagem, um chat privado só da sessão, backup e exportação em JSON e sincronização opcional com o iCloud.',
           '**Integração com a Apple.** Folha de compartilhamento, ações de Atalhos e Siri, um controle na Central de Controle, widgets e, no Mac, um acompanhante na barra de menus.',
           '**Memória e modelos.** Notas que você salva ou deixa o modelo salvar, um perfil de usuário e modelos reutilizáveis de prompt de sistema.',
+          '**Organização.** Pastas, mensagens favoritas, galeria de imagens e documentos anexados e arrastar e soltar.',
         ],
         note: 'Nenhum desses recursos foi testado para esta análise, e vários dependem do que o seu servidor suporta.',
       },
@@ -1438,8 +1672,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'Privacidade e uso da rede',
         content: [
-          '**Segundo a política de privacidade, o OpenClient não tem backend operado pelo desenvolvedor para conversas, análises, telemetria ou relatórios de falhas, e envia as suas mensagens apenas ao endereço de servidor que você configura.** A URL do servidor e as chaves de API ficam no chaveiro do dispositivo, e as conversas ficam no dispositivo ou, se você ativar a sincronização, na sua própria conta do iCloud.',
-          'A política cita as exceções: tudo o que o seu servidor encaminha a provedores de modelos ou de busca na nuvem; o reconhecimento de fala da Apple, se você o escolher para o ditado (a Apple não garante que ele rode no dispositivo); compras processadas pela Apple; e o quadro de feedback opcional baseado no Votice, que pode enviar um identificador aleatório e persistente do dispositivo e dados técnicos como plataforma, idioma e versão do app. A política é datada de 15 de julho de 2026.',
+          '**Segundo a política de privacidade, o OpenClient não tem backend operado pelo desenvolvedor para conversas, análises, telemetria ou relatórios de falhas.** Conversas no aparelho geram as respostas ali; as remotas vão ao servidor configurado. Chaves de API e URL do servidor ficam no Keychain do aparelho, e a sincronização com o iCloud, se ativada, usa a sua conta.',
+          'A política, datada de 14 de dezembro de 2026, nomeia os serviços externos: Hugging Face para baixar modelos (vê seu endereço IP e os arquivos), o que seu servidor repassar, o reconhecimento de fala da Apple se você escolher, o iCloud, o mural de feedback Votice e o RevenueCat para compras opcionais. Quando configurado, o RevenueCat é contatado na abertura mesmo sem compra, com um ID pseudônimo e dados técnicos. Se você ativar ferramentas de servidor em uma conversa local, detalhes da conversa, buscas ou imagens podem ser enviados ao seu servidor. A Apple não garante que o reconhecimento de fala seja executado no aparelho, e o mural Votice pode enviar um identificador aleatório persistente do aparelho com dados técnicos.',
         ],
         callouts: [
           {
@@ -1455,16 +1689,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Usuários da Apple que já operam Ollama ou LiteLLM** e querem uma interface nativa para iPhone, iPad e Mac.',
           '**Quem quer ler o código-fonte** do app de chat que lida com os seus prompts.',
           '**Usuários de LiteLLM** que querem ferramentas MCP e dados de custo em um cliente móvel.',
+          '**Quem quer conversar offline em um aparelho Apple compatível** e talvez adicionar um servidor doméstico depois.',
         ],
       },
       whoShouldNotUse: {
         id: 'who-should-not-use',
         title: 'O que não conseguimos verificar',
         items: [
-          '**Qualidade no uso real.** Velocidade de streaming, consumo de bateria, confiabilidade em redes móveis e qualidade das respostas não foram testados.',
+          '**Qualidade no uso.** Velocidade e memória no aparelho, streaming, bateria, estabilidade em redes móveis e qualidade das respostas não foram testadas.',
           '**Compatibilidade com servidores.** Segundo o README, o chat básico precisa apenas da lista de modelos e de chat completions; não foi verificado se um servidor específico suporta todos os recursos.',
           '**Segurança do acesso remoto.** Como você expõe e protege o seu servidor está fora do app e não foi avaliado.',
-          '**Suporte a longo prazo.** O GitHub lista um único colaborador, e as fontes não indicam roteiro nem compromisso de suporte.',
+          '**Suporte no longo prazo.** O GitHub lista um único colaborador; o README aponta um roadmap público, mas as fontes não declaram compromisso de suporte.',
         ],
       },
       vsAlternatives: {
@@ -1491,6 +1726,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Preço / licença': 'Grátis / MIT',
             'Diferença principal': 'Chat multimodelo auto-hospedado com recursos de equipe',
           },
+          {
+            App: '[Reins](/pt/power-local-llm/reins-review)',
+            Plataformas: 'iOS, iPadOS, macOS',
+            'Preço / licença': 'Freemium / código fechado',
+            'Diferença principal': 'Também MLX local; plano Pro pago',
+          },
         ],
         note: 'Os detalhes dos concorrentes mudam com frequência; confirme o preço, a licença e as plataformas atuais na página de cada app.',
       },
@@ -1510,22 +1751,30 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Que endereço digito nos Ajustes?',
             a: 'Para o LiteLLM, o endereço do seu proxy na porta 4000. Para o Ollama diretamente, o endereço dele na porta 11434 com o caminho /v1, porque o app acrescenta os caminhos da API sem adicionar nem remover /v1.',
           },
+          {
+            q: 'O OpenClient funciona sem servidor?',
+            a: 'Sim, em um aparelho compatível: usa Apple Intelligence ou um modelo MLX baixado. Em outro hardware, você precisa de um servidor.',
+          },
+          {
+            q: 'Quanto custa o OpenClient?',
+            a: 'O app é gratuito e todos os recursos funcionam sem pagar. Gorjetas e assinaturas de apoio mensais ou anuais são opcionais; seu provedor de modelos pode cobrar pelo uso.',
+          },
         ],
       },
       verdict: {
         id: 'verdict',
         title: 'Veredito',
         content:
-          'O OpenClient serve para quem já opera um servidor Ollama ou LiteLLM e quer um cliente nativo, gratuito e de código aberto para iPhone, iPad e Mac; é a escolha errada para quem espera um app que execute um modelo no celular. As fontes mostram um projeto rico em recursos e atualizado com frequência, mas velocidade, confiabilidade e as afirmações de privacidade não foram testadas aqui. Compare o [Enchanted](/pt/power-local-llm/enchanted-review) se você usa apenas Ollama, ou o [Msty](/pt/power-local-llm/msty-review) para um app de desktop que cobre modelos locais e na nuvem.',
+          'O OpenClient combina com usuários Apple que querem um app gratuito e de código aberto para conversar no aparelho e com o próprio servidor Ollama, LM Studio ou LiteLLM. Exige a versão 26.6, e o uso local requer hardware compatível. As fontes mostram um projeto cheio de recursos e atualizado com frequência, mas velocidade, confiabilidade e as promessas de privacidade não foram testadas aqui. Compare o [Enchanted](/pt/power-local-llm/enchanted-review) se você usa apenas Ollama, o [Reins](/pt/power-local-llm/reins-review) como outro app com modelos locais, ou o [Msty](/pt/power-local-llm/msty-review) para desktop.',
       },
       sources: {
         id: 'sources',
         title: 'Fontes',
         items: [
-          '[OpenClient na App Store](https://apps.apple.com/us/app/id6761379499) — versão, data de atualização, preço, dispositivos compatíveis e descrição, verificados em 24 de outubro de 2026.',
-          '[Site do OpenClient](https://www.arturocarreterocalvo.com/openclient-llm/) — a página do produto do desenvolvedor: recursos, configuração e links de download.',
-          '[Política de privacidade do OpenClient](https://www.arturocarreterocalvo.com/openclient-llm/privacy.html) — tratamento de dados, serviços de terceiros e permissões; revisão de 15 de julho de 2026.',
-          '[artcc/openclient-llm no GitHub](https://github.com/artcc/openclient-llm) — README, licença AGPL v3.0, histórico de versões e lista de colaboradores, verificados em 24 de outubro de 2026.',
+          '[OpenClient na App Store](https://apps.apple.com/br/app/id6761379499) — versão, data de atualização, preço, níveis de apoio, requisitos e notas da versão, consultado em 18 de dezembro de 2026.',
+          '[Site do OpenClient](https://www.arturocarreterocalvo.com/openclient-llm/) — modelos no aparelho, servidores compatíveis e preço.',
+          '[Política de privacidade](https://www.arturocarreterocalvo.com/openclient-llm/privacy.html) e [termos de uso](https://www.arturocarreterocalvo.com/openclient-llm/terms) — dados, serviços de terceiros e compras; ambos de 14 de dezembro de 2026.',
+          '[artcc/openclient-llm no GitHub](https://github.com/artcc/openclient-llm) — README, licença AGPL v3.0, releases, link do roadmap e colaboradores, consultado em 18 de dezembro de 2026.',
         ],
       },
       relatedReading: {
@@ -1535,6 +1784,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Análise do Enchanted](/pt/power-local-llm/enchanted-review) — um cliente mínimo de macOS e iOS para Ollama.',
           '[Análise do Msty](/pt/power-local-llm/msty-review) — um app de chat multiplataforma para modelos locais e na nuvem.',
           '[Análise do LibreChat](/pt/power-local-llm/librechat-review-2026) — uma interface de chat multimodelo auto-hospedada.',
+          '[Análise do Reins](/pt/power-local-llm/reins-review) — app para iPhone, iPad e Mac com modo servidor e modo local.',
           '[Melhores apps de LLM local para iPhone em 2026](/pt/power-local-llm/best-local-llm-apps-iphone-2026) — o panorama mais amplo para iPhone.',
           '[Diretório de software de LLM local](/pt/directory) — o catálogo completo, com a página do OpenClient.',
         ],
@@ -1545,21 +1795,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-24',
-    dateModified: '2026-10-24',
-    next_refresh_due: '2027-04-24',
+    dateModified: '2026-12-18',
+    next_refresh_due: '2027-06-18',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/openclient-review-hero-ar.webp',
-    title: 'مراجعة OpenClient: تطبيق دردشة مجاني من Apple لـ Ollama وLiteLLM',
-    seoTitle: 'مراجعة OpenClient: دردشة مجانية لـ Ollama وLiteLLM',
+    title: 'مراجعة OpenClient: تطبيق دردشة مجاني ومفتوح المصدر لـ iPhone وأجهزة Mac',
+    seoTitle: 'مراجعة OpenClient: دردشة مفتوحة المصدر لـ iOS وOllama',
     intro:
-      'OpenClient تطبيق دردشة مجاني ومفتوح المصدر لأجهزة iPhone وiPad وMac من أرتورو كاريتيرو كالفو، وهو مطوّر مستقل. لا يتضمن أي نموذج ذكاء اصطناعي خاص به: توصله بخادم Ollama أو LiteLLM أو أي خادم آخر متوافق مع OpenAI تديره بنفسك، فيتحدث مع النماذج التي يوفرها ذلك الخادم. تعكس هذه المراجعة موقع المطوّر وسياسة الخصوصية ومستودع GitHub وصفحة App Store، وقد جرى التحقق منها في 24 أكتوبر 2026.',
+      'OpenClient تطبيق دردشة مجاني ومفتوح المصدر لأجهزة iPhone وiPad وMac من المطوّر المستقل Arturo Carretero Calvo. منذ الإصدار 1.8.0 يمكنه تشغيل نماذج على جهاز Apple متوافق (Apple Intelligence أو نموذج MLX تنزّله)، ويمكنه أيضًا الاتصال بخادم Ollama أو LiteLLM أو LM Studio أو أي خادم متوافق مع OpenAI تديره بنفسك. تستند هذه المراجعة إلى صفحة App Store ومستودع GitHub وموقع المطوّر وسياسة الخصوصية وشروط الاستخدام، وقد رُوجعت في 18 ديسمبر 2026.',
     metaDescription:
-      'مراجعة OpenClient: تطبيق دردشة مجاني بترخيص AGPL لأجهزة iPhone وiPad وMac يستخدم خادم Ollama أو LiteLLM أو خادمًا متوافقًا مع OpenAI تديره بنفسك.',
+      'مراجعة OpenClient: تطبيق دردشة مجاني ومفتوح المصدر لـ iPhone وiPad وMac بنماذج على الجهاز أو عبر خادم Ollama أو LM Studio الخاص بك.',
     twitterDescription:
-      'مراجعة OpenClient: عميل دردشة مجاني ومفتوح المصدر من Apple يحتاج إلى خادم Ollama أو LiteLLM خاص بك. ما تؤكده المصادر وكيف يتعامل مع البيانات وما لم يُختبر.',
+      'مراجعة OpenClient: تطبيق دردشة مجاني ومفتوح المصدر لأجهزة Apple يعمل بنماذج على الجهاز أو بخادمك. ما تؤكده المصادر وما لم يُختبر.',
     audience:
-      'مستخدمو Apple الذين يديرون أو ينوون إدارة خادم Ollama أو LiteLLM خاص بهم، ويريدون معرفة ما يفعله هذا العميل الأصلي وما يحتاجه وما لا تؤكده المصادر.',
-    readTime: '6 دقائق للقراءة',
+      'مستخدمو Apple الذين يريدون ذكاءً اصطناعيًا محليًا على iPhone أو iPad أو Mac، على الجهاز أو من خادمهم، ويريدون معرفة متطلبات التطبيق وما لا تؤكده المصادر.',
+    readTime: '7 دقائق قراءة',
     educationalLevel: 'Beginner',
     affiliateDisclosure: false,
     primaryTerm: 'مراجعة OpenClient',
@@ -1571,28 +1821,38 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'تطبيق ollama أصلي لـ mac',
       'تطبيق دردشة متوافق مع openai على iphone',
       'openclient vs enchanted',
+      'openclient',
+      'openclient ios',
+      'تطبيق ollama للايفون',
+      'عميل lm studio للايفون',
+      'دردشة ذكاء اصطناعي بدون انترنت',
+      'تطبيق دردشة مفتوح المصدر ios',
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: ['iPhone', 'iPad', 'Mac'],
     leadAnswerBlock:
-      '**OpenClient تطبيق دردشة مجاني ومفتوح المصدر لأجهزة iPhone وiPad وMac، يتصل بخادم Ollama أو LiteLLM أو خادم متوافق مع OpenAI تديره بنفسك — ليس له نموذج خاص، لذلك لا يفعل شيئًا من دون ذلك الخادم.**',
+      '**OpenClient تطبيق دردشة مجاني ومفتوح المصدر لأجهزة iPhone وiPad وMac، يجيب بنموذج على جهاز Apple متوافق أو عبر خادم Ollama أو LiteLLM أو LM Studio أو خادم متوافق مع OpenAI تديره.**',
     quickAnswerTop: {
       ar: {
         question: 'ماذا أحتاج لاستخدام OpenClient؟',
         answer:
-          'خادمًا يستطيع التطبيق التواصل معه، وجهاز Apple يعمل بالإصدار 26 من نظام التشغيل. التطبيق مجاني، ويعمل الذكاء الاصطناعي حيث يعمل خادمك. لم تُختبر هنا سرعة هذا الإعداد ولا خصوصيته.',
+          'جهاز Apple بإصدار 26.6 أو أحدث من نظام التشغيل، إضافة إلى أحد أمرين: عتاد يدعم Apple Intelligence أو نموذج MLX، أو خادم تديره بنفسك. التطبيق مجاني. لم تُختبر هنا السرعة ولا جودة الإجابات.',
         bullets: [
-          'مجاني على [App Store](https://apps.apple.com/us/app/id6761379499) لأجهزة iPhone وiPad وMac.',
-          'يعمل مع Ollama وLiteLLM وخوادم أخرى تتبع واجهة API المتوافقة مع OpenAI.',
-          'يتطلب iOS أو iPadOS أو macOS بالإصدار 26 أو أحدث.',
+          'مجاني على [App Store](https://apps.apple.com/sa/app/id6761379499) لأجهزة iPhone وiPad وMac.',
+          'دردشة دون اتصال على الأجهزة المتوافقة باستخدام Apple Intelligence أو نموذج MLX منزَّل.',
+          'أو اربط Ollama أو LiteLLM أو LM Studio أو خادمًا آخر متوافقًا مع OpenAI.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
       { label: 'إجابة سريعة', anchor: 'quick-answer' },
       { label: 'ما هو OpenClient؟', anchor: 'what-is-openclient' },
       { label: 'كيف تحصل عليه', anchor: 'get-it' },
+      {
+        label: 'تشغيل النماذج على الجهاز',
+        anchor: 'on-device-models',
+      },
       { label: 'الميزات التي تؤكدها المصادر', anchor: 'key-features' },
       { label: 'الخصوصية واستخدام الشبكة', anchor: 'privacy' },
       { label: 'لمن يناسب', anchor: 'who-should-use' },
@@ -1611,43 +1871,43 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'OpenClient عميل دردشة مفتوح المصدر لمنصات Apple يتصل بخادم Ollama أو LiteLLM أو خادم متوافق مع OpenAI تديره بنفسك، بدلًا من تشغيل نموذج بنفسه.',
+            text: 'OpenClient تطبيق دردشة مفتوح المصدر لمنصات Apple يشغّل النماذج على جهاز متوافق أو يتصل بخادم تديره.',
           },
           {
             type: 'plain-terms',
-            text: 'تثبّته كأي تطبيق، وتُدخل عنوان خادمك في الإعدادات، ثم تتحدث مع النماذج التي يعرضها ذلك الخادم. ما يحدث لرسائلك بعد ذلك يعتمد على خادمك وعلى أي مزوّد سحابي يحوّل إليه الرسائل.',
+            text: 'تثبّته كأي تطبيق، ثم تنزّل نموذجًا من شاشة Models أو تكتب عنوان خادمك في الإعدادات. الإجابة المحلية تُولَّد على الجهاز؛ أما إجابة الخادم فتعتمد على خادمك وعلى أي مزوّد سحابي يحوّل إليه.',
           },
         ],
         items: [
           'المطوّر: أرتورو كاريتيرو كالفو، وهو مطوّر مستقل؛ أُنشئ المستودع في 29 مارس 2026 وصدر التطبيق على App Store في 8 أبريل 2026.',
           'الترخيص: GNU AGPL v3.0، مع إتاحة الشيفرة المصدرية كاملة على GitHub.',
-          'وتيرة التحديث: تعرض صفحة الإصدارات على GitHub نسخًا لنظام macOS في 2 و14 و22 أكتوبر 2026، فالمشروع يُحدَّث بنشاط.',
-          'اللغات: الواجهة متاحة بعشر لغات، منها الإنجليزية والألمانية والفرنسية والإسبانية والبرتغالية (البرتغال) واليابانية؛ ولا تُذكر واجهة بالصينية أو العربية أو الكورية.',
+          'وتيرة التحديث: يعرض App Store الإصدار 1.8.0 بتاريخ 18 ديسمبر 2026، ويدرج GitHub إصدار Mac رقم 1.8.5 بتاريخ 15 ديسمبر 2026، أي أن المشروع يُحدَّث بانتظام.',
+          'اللغات: عشر لغات للواجهة، منها الإنجليزية والألمانية والفرنسية والإسبانية والإيطالية والبرتغالية (البرتغال) واليابانية؛ ولا تُذكر واجهة صينية أو عربية أو كورية.',
         ],
       },
       overview: {
         id: 'what-is-openclient',
         title: 'ما هو OpenClient؟',
         content: [
-          '**OpenClient واجهة دردشة وليس محرك ذكاء اصطناعي: يرسل رسائلك إلى الخادم الذي تُدخل عنوانه ويعرض الردود.** يصفه المطوّر بأنه دردشة ذكاء اصطناعي خاصة لمنصات Apple تقوم على مبدأ "your server, your models, your choice"، مع دعم وكلاء LiteLLM وOllama وخوادم أخرى تتبع واجهة API المتوافقة مع OpenAI.',
-          'عنوانه على App Store هو "OpenClient: Private AI Chat" والبائع هو Arturo Carretero Calvo، الذي ينشر الشيفرة المصدرية أيضًا على GitHub.',
+          '**OpenClient تطبيق دردشة بطريقتين للحصول على الإجابة: نموذج على جهازك، أو خادم تكتب عنوانه.** يستخدم موقع المطوّر عبارة «Your AI, Your Way» ويذكر Apple Intelligence وMLX للتشغيل على الجهاز، وOllama وLiteLLM وLM Studio للخوادم.',
+          'اسمه في App Store هو «OpenClient: Private AI Chat» والبائع Arturo Carretero Calvo، الذي ينشر أيضًا الشيفرة على GitHub. كان الإصدار السابق 1.7.30 يذكر الاتصال بالخوادم فقط، لذا قد تصفه مقالات أقدم بأنه عميل للخوادم فقط.',
         ],
       },
       getIt: {
         id: 'get-it',
         title: 'كيف تحصل عليه',
         content: [
-          '**يُثبَّت OpenClient كأي تطبيق من Apple — من App Store أو بتنزيل موقّع لنظام Mac، دون الحاجة إلى الطرفية — لكنه يحتاج إلى خادم منفصل يتواصل معه.** جهّز Ollama أو وكيل LiteLLM أولًا، ثم أدخل عنوانه في إعدادات التطبيق.',
+          '**يُثبَّت OpenClient كأي تطبيق Apple: من App Store أو بتنزيل موقَّع لـ Mac دون سطر أوامر.** الخادم اختياري على العتاد القادر على تشغيل نموذج؛ وإلا فأعدّ أولًا Ollama أو LM Studio أو وكيل LiteLLM وأدخل عنوانه في إعدادات التطبيق.',
         ],
         columns: ['المنصة', 'مكان الحصول عليه'],
         rows: [
           {
             'المنصة': 'iPhone وiPad',
-            'مكان الحصول عليه': '[App Store](https://apps.apple.com/us/app/id6761379499) (مجاني، iOS أو iPadOS بالإصدار 26 أو أحدث)',
+            'مكان الحصول عليه': '[App Store](https://apps.apple.com/sa/app/id6761379499) (مجاني، iOS أو iPadOS 26.6 أو أحدث)',
           },
           {
             'المنصة': 'Mac',
-            'مكان الحصول عليه': '[App Store](https://apps.apple.com/us/app/id6761379499) أو [تنزيل .dmg](https://github.com/artcc/openclient-llm/releases) الموقّع (macOS بالإصدار 26 أو أحدث)',
+            'مكان الحصول عليه': '[App Store](https://apps.apple.com/sa/app/id6761379499) أو [تنزيل .dmg](https://github.com/artcc/openclient-llm/releases) الموقَّع (macOS 26.6 أو أحدث)',
           },
           {
             'المنصة': 'النسخة التجريبية',
@@ -1659,14 +1919,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'المنصة': 'سياسة الخصوصية',
-            'مكان الحصول عليه': '[سياسة الخصوصية](https://www.arturocarreterocalvo.com/openclient-llm/privacy.html) (بتاريخ 15 يوليو 2026)',
+            'مكان الحصول عليه': '[سياسة الخصوصية](https://www.arturocarreterocalvo.com/openclient-llm/privacy.html) (بتاريخ 14 ديسمبر 2026)',
           },
           {
             'المنصة': 'الشيفرة المصدرية',
             'مكان الحصول عليه': '[GitHub](https://github.com/artcc/openclient-llm) (AGPL v3.0)',
           },
         ],
-        note: 'الإصدار الذي روجع: 1.7.30، ويظهر على App Store بأنه حُدّث في 23 أكتوبر 2026 (وإصدار GitHub المطابق بتاريخ 22 أكتوبر). السعر على App Store مجاني في المتاجر التي جرى فحصها؛ وتذكر سياسة الخصوصية أيضًا مشتريات اختيارية عبر Apple.',
+        note: 'الإصدار المُراجَع: 1.8.0، ويظهر في App Store محدَّثًا بتاريخ 18 ديسمبر 2026 (ويدرج GitHub إصدار Mac رقم 1.8.5 بتاريخ 15 ديسمبر). التطبيق مجاني ولا تتطلب أي ميزة شراءً. الدعم الاختياري في المتجر السعودي (رُوجع في 18 ديسمبر 2026): إكراميات بقيمة 12.99 أو 17.99 أو 39.99 ريالًا، أو اشتراك بقيمة 12.99 ريالًا شهريًا أو 39.99 ريالًا سنويًا.',
+      },
+      onDevice: {
+        id: 'on-device-models',
+        title: 'تشغيل النماذج على الجهاز',
+        content: [
+          '**على iPhone أو iPad أو Mac متوافق يمكن لـ OpenClient الدردشة دون اتصال ودون أي خادم.** أضاف المطوّر هذه الميزة في الإصدار 1.8.0.',
+        ],
+        items: [
+          '**محرّكان.** Apple Intelligence (نماذج Foundation Models المدمجة من Apple) أو نموذج MLX منزَّل على رقاقات Apple المدعومة.',
+          '**الإعداد.** افتح Models وابحث عن On Device لمعرفة التوافق وأحجام التنزيل؛ ويمكن إيقاف التنزيلات واستئنافها وحذفها دون فقدان المحادثات.',
+          '**الاختيار.** اختر نموذجًا محليًا لكل محادثة أو اجعله الافتراضي؛ ويطلب التطبيق تأكيدًا قبل نقل محادثة محلية إلى نموذج على الخادم.',
+          '**الأدوات.** تستطيع النماذج المتوافقة معرفة التاريخ والوقت واستخدام الذاكرة دون اتصال؛ وأدوات الخادم متوقفة افتراضيًا في المحادثات المحلية.',
+        ],
+        note: 'تُنزَّل النماذج من Hugging Face ولكل منها ترخيصه. ويعتمد ما يشغّله كل جهاز على الذاكرة ومساحة التخزين؛ ولم يُشغَّل أي نموذج لهذه المراجعة.',
       },
       features: {
         id: 'key-features',
@@ -1681,6 +1955,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**المحادثات.** سجل مع بحث وتثبيت ووسوم، والتفرع من أي رسالة، ومحادثة خاصة تقتصر على الجلسة، ونسخ احتياطي وتصدير بصيغة JSON، ومزامنة اختيارية عبر iCloud.',
           '**التكامل مع Apple.** ورقة المشاركة، وإجراءات الاختصارات وSiri، ومفتاح في مركز التحكم، وودجات، وعلى Mac مساعد في شريط القوائم.',
           '**الذاكرة والقوالب.** ملاحظات تحفظها بنفسك أو تتيح للنموذج حفظها، وملف مستخدم، وقوالب موجّه نظام قابلة لإعادة الاستخدام.',
+          '**التنظيم.** مجلدات، ورسائل مفضلة، ومعرض للصور والمستندات المرفقة، والسحب والإفلات.',
         ],
         note: 'لم تُختبر أي من هذه الميزات لأجل هذه المراجعة، ويعتمد بعضها على ما يدعمه خادمك.',
       },
@@ -1688,8 +1963,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'الخصوصية واستخدام الشبكة',
         content: [
-          '**وفق سياسة الخصوصية، لا يملك OpenClient خادمًا خلفيًا يديره المطوّر للمحادثات أو التحليلات أو القياس عن بُعد أو تقارير الأعطال، ولا يرسل رسائلك إلا إلى عنوان الخادم الذي تضبطه.** يُحفظ عنوان الخادم ومفاتيح API في سلسلة مفاتيح الجهاز، وتبقى المحادثات على الجهاز أو، إذا فعّلت المزامنة، في حسابك الشخصي على iCloud.',
-          'تذكر السياسة الاستثناءات: كل ما يحوّله خادمك إلى مزوّدي نماذج أو بحث سحابيين؛ وتمييز الكلام من Apple إذا اخترته للإملاء (لا تضمن Apple تشغيله على الجهاز)؛ والمشتريات التي تعالجها Apple؛ ولوحة الملاحظات الاختيارية المبنية على Votice، وقد ترسل معرّف جهاز عشوائيًا ودائمًا وبيانات تقنية مثل المنصة واللغة وإصدار التطبيق. السياسة بتاريخ 15 يوليو 2026.',
+          '**وفق سياسة الخصوصية، لا يشغّل المطوّر خادمًا خلفيًا للمحادثات أو التحليلات أو القياس عن بُعد أو تقارير الأعطال.** المحادثات المحلية تُولَّد إجاباتها على الجهاز، والبعيدة تُرسل إلى الخادم الذي تضبطه. تُحفظ مفاتيح API وعنوان الخادم في سلسلة المفاتيح، وتستخدم مزامنة iCloud، إن فعّلتها، حسابك أنت.',
+          'تذكر السياسة المؤرخة 14 ديسمبر 2026 الخدمات الخارجية: Hugging Face لتنزيل النماذج (ويرى عنوان IP والملفات)، وما يحوّل إليه خادمك، والتعرف على الكلام من Apple إن اخترته، وiCloud، ولوحة الملاحظات Votice، وRevenueCat للمشتريات الاختيارية. عند ضبطه يتصل التطبيق بـ RevenueCat عند التشغيل حتى دون أي شراء، بمعرّف مستعار وبيانات تقنية. وإذا فعّلت أدوات الخادم في محادثة محلية فقد تُرسل تفاصيل المحادثة أو الاستعلامات أو الصور إلى خادمك. لا تضمن Apple أن يعمل التعرف على الكلام على الجهاز، وقد ترسل لوحة Votice معرّفًا عشوائيًا دائمًا للجهاز مع بيانات تقنية.',
         ],
         callouts: [
           {
@@ -1705,16 +1980,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**مستخدمو Apple الذين يشغّلون Ollama أو LiteLLM بالفعل** ويريدون واجهة أصلية لأجهزة iPhone وiPad وMac.',
           '**من يريدون قراءة الشيفرة المصدرية** لتطبيق الدردشة الذي يتعامل مع مطالباتهم.',
           '**مستخدمو LiteLLM** الذين يريدون أدوات MCP وبيانات التكلفة في عميل للجوال.',
+          '**من يريد الدردشة دون اتصال على جهاز Apple مدعوم** وقد يضيف خادمًا منزليًا لاحقًا.',
         ],
       },
       whoShouldNotUse: {
         id: 'who-should-not-use',
         title: 'ما لم نتمكن من التحقق منه',
         items: [
-          '**الجودة في الاستخدام الفعلي.** لم تُختبر سرعة البث ولا استهلاك البطارية ولا الموثوقية على شبكات الجوال ولا جودة الإجابات.',
+          '**الجودة العملية.** لم تُختبر السرعة واستهلاك الذاكرة على الجهاز، ولا البث، ولا استهلاك البطارية، ولا الاعتمادية على شبكات الجوال، ولا جودة الإجابات.',
           '**توافق الخوادم.** يذكر README أن الدردشة الأساسية لا تحتاج إلا إلى قائمة النماذج وإكمال الدردشة؛ ولم يُتحقق مما إذا كان خادم معيّن يدعم كل الميزات.',
           '**أمان الوصول عن بُعد.** كيفية إتاحة خادمك وحمايته خارج نطاق التطبيق ولم تُقيَّم.',
-          '**الدعم على المدى الطويل.** يُدرج GitHub مساهمًا واحدًا فقط، ولا تذكر المصادر خارطة طريق ولا التزامًا بالدعم.',
+          '**الدعم الطويل الأمد.** يدرج GitHub مساهمًا واحدًا؛ ويرتبط ملف README بخارطة طريق عامة، لكن المصادر لا تذكر التزامًا بالدعم.',
         ],
       },
       vsAlternatives: {
@@ -1741,6 +2017,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'السعر / الترخيص': 'مجاني / MIT',
             'الفرق الرئيسي': 'دردشة متعددة النماذج بالاستضافة الذاتية مع ميزات للفرق',
           },
+          {
+            'التطبيق': '[Reins](/ar/power-local-llm/reins-review)',
+            'المنصات': 'iOS, iPadOS, macOS',
+            'السعر / الترخيص': 'مجاني جزئيًا / مغلق المصدر',
+            'الفرق الرئيسي': 'يدعم MLX محليًا أيضًا؛ Pro مدفوع',
+          },
         ],
         note: 'تتغير تفاصيل المنافسين كثيرًا؛ تحقق من السعر والترخيص والمنصات الحالية في صفحة كل تطبيق.',
       },
@@ -1760,22 +2042,30 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'ما العنوان الذي أُدخله في الإعدادات؟',
             a: 'في LiteLLM، عنوان الوكيل على المنفذ 4000. وفي Ollama مباشرةً، عنوانه على المنفذ 11434 مع المسار /v1، لأن التطبيق يُلحق مسارات API دون أن يضيف /v1 أو يزيله.',
           },
+          {
+            q: 'هل يعمل OpenClient دون خادم؟',
+            a: 'نعم على جهاز متوافق: يستخدم Apple Intelligence أو نموذج MLX منزَّل. أما العتاد الآخر فيحتاج إلى خادم.',
+          },
+          {
+            q: 'كم تكلفة OpenClient؟',
+            a: 'التطبيق مجاني وكل ميزاته متاحة دون دفع. الإكراميات واشتراكات الدعم الشهرية أو السنوية اختيارية، وقد يتقاضى مزوّد النماذج رسوم استخدام.',
+          },
         ],
       },
       verdict: {
         id: 'verdict',
         title: 'الخلاصة',
         content:
-          'يناسب OpenClient من يشغّلون بالفعل خادم Ollama أو LiteLLM ويريدون عميلًا أصليًا ومجانيًا ومفتوح المصدر لأجهزة iPhone وiPad وMac؛ وهو الخيار الخطأ لمن يتوقع تطبيقًا يشغّل نموذجًا على الهاتف. تُظهر المصادر مشروعًا غنيًا بالميزات ويُحدَّث باستمرار، لكن السرعة والموثوقية وادعاءات الخصوصية لم تُختبر هنا. قارن [Enchanted](/ar/power-local-llm/enchanted-review) إذا كنت تستخدم Ollama فقط، أو [Msty](/ar/power-local-llm/msty-review) لتطبيق سطح مكتب يغطي النماذج المحلية والسحابية.',
+          'يناسب OpenClient مستخدمي Apple الذين يريدون تطبيقًا مجانيًا مفتوح المصدر للدردشة على الجهاز ومع خادمهم من Ollama أو LM Studio أو LiteLLM. يتطلب الإصدار 26.6، والاستخدام المحلي يحتاج إلى عتاد مدعوم. تُظهر المصادر مشروعًا غنيًا بالميزات ويُحدَّث كثيرًا، لكن السرعة والاعتمادية وادعاءات الخصوصية لم تُختبر هنا. قارن [Enchanted](/ar/power-local-llm/enchanted-review) إن كنت تستخدم Ollama فقط، أو [Reins](/ar/power-local-llm/reins-review) كتطبيق آخر بنماذج على الجهاز، أو [Msty](/ar/power-local-llm/msty-review) لسطح المكتب.',
       },
       sources: {
         id: 'sources',
         title: 'المصادر',
         items: [
-          '[OpenClient على App Store](https://apps.apple.com/us/app/id6761379499) — الإصدار وتاريخ التحديث والسعر والأجهزة المدعومة والوصف، جرى التحقق منها في 24 أكتوبر 2026.',
-          '[موقع OpenClient](https://www.arturocarreterocalvo.com/openclient-llm/) — صفحة المنتج لدى المطوّر: الميزات والإعداد وروابط التنزيل.',
-          '[سياسة خصوصية OpenClient](https://www.arturocarreterocalvo.com/openclient-llm/privacy.html) — معالجة البيانات والخدمات الخارجية والأذونات؛ المراجعة بتاريخ 15 يوليو 2026.',
-          '[artcc/openclient-llm على GitHub](https://github.com/artcc/openclient-llm) — README وترخيص AGPL v3.0 وسجل الإصدارات وقائمة المساهمين، جرى التحقق منها في 24 أكتوبر 2026.',
+          '[OpenClient على App Store](https://apps.apple.com/sa/app/id6761379499) — الإصدار وتاريخ التحديث والسعر وفئات الدعم والمتطلبات وملاحظات الإصدار، رُوجع في 18 ديسمبر 2026.',
+          '[موقع OpenClient](https://www.arturocarreterocalvo.com/openclient-llm/) — النماذج على الجهاز والخوادم المدعومة وبيان التسعير.',
+          '[سياسة الخصوصية](https://www.arturocarreterocalvo.com/openclient-llm/privacy.html) و[شروط الاستخدام](https://www.arturocarreterocalvo.com/openclient-llm/terms) — معالجة البيانات وخدمات الأطراف الثالثة والمشتريات؛ كلاهما بتاريخ 14 ديسمبر 2026.',
+          '[artcc/openclient-llm على GitHub](https://github.com/artcc/openclient-llm) — ملف README وترخيص AGPL v3.0 والإصدارات ورابط خارطة الطريق والمساهمون، رُوجع في 18 ديسمبر 2026.',
         ],
       },
       relatedReading: {
@@ -1785,6 +2075,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[مراجعة Enchanted](/ar/power-local-llm/enchanted-review) — عميل بسيط لنظامي macOS وiOS لـ Ollama.',
           '[مراجعة Msty](/ar/power-local-llm/msty-review) — تطبيق دردشة متعدد المنصات للنماذج المحلية والسحابية.',
           '[مراجعة LibreChat](/ar/power-local-llm/librechat-review-2026) — واجهة دردشة متعددة النماذج بالاستضافة الذاتية.',
+          '[مراجعة Reins](/ar/power-local-llm/reins-review) — تطبيق لـ iPhone وiPad وMac بوضعي الخادم والجهاز.',
           '[أفضل تطبيقات النماذج اللغوية المحلية لـ iPhone في 2026](/ar/power-local-llm/best-local-llm-apps-iphone-2026) — نظرة أوسع على تطبيقات iPhone.',
           '[دليل برامج النماذج اللغوية المحلية](/ar/directory) — الفهرس الكامل، ويشمل صفحة OpenClient.',
         ],
@@ -1795,21 +2086,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-24',
-    dateModified: '2026-10-24',
-    next_refresh_due: '2027-04-24',
+    dateModified: '2026-12-18',
+    next_refresh_due: '2027-06-18',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/openclient-review-hero-zh.webp',
-    title: 'OpenClient 评测：适用于 Ollama 和 LiteLLM 的免费 Apple 聊天应用',
-    seoTitle: 'OpenClient评测：Ollama与LiteLLM聊天应用',
+    title: 'OpenClient 评测：iPhone 和 Mac 上的免费开源聊天应用',
+    seoTitle: 'OpenClient 评测：iOS 开源聊天应用',
     intro:
-      'OpenClient 是独立开发者 Arturo Carretero Calvo 推出的免费开源聊天应用，支持 iPhone、iPad 和 Mac。它本身不含任何 AI 模型：你需要把它连接到自己运行的 Ollama、LiteLLM 或其他兼容 OpenAI 的服务器，再与该服务器提供的模型对话。本评测依据开发者的网站和隐私政策、GitHub 仓库以及 App Store 页面，核查日期为 2026 年 10 月 24 日。',
+      'OpenClient 是独立开发者 Arturo Carretero Calvo 开发的免费开源聊天应用，支持 iPhone、iPad 和 Mac。从 1.8.0 版起，它可以在兼容的苹果设备上运行模型（Apple Intelligence 或下载的 MLX 模型），也可以连接你自行运行的 Ollama、LiteLLM、LM Studio 或其他兼容 OpenAI 的服务器。本评测依据 App Store 页面、GitHub 仓库以及开发者的网站、隐私政策和使用条款，于 2026年12月18日核对。',
     metaDescription:
-      'OpenClient 评测：采用 AGPL 许可证的免费 iPhone、iPad 和 Mac 聊天应用，连接你自己的 Ollama、LiteLLM 或兼容 OpenAI 的服务器。功能、隐私与局限。',
+      'OpenClient 评测：免费开源的 iPhone、iPad、Mac 聊天应用，可用设备端模型，或连接你自己的 Ollama、LM Studio 服务器。了解隐私与局限。',
     twitterDescription:
-      'OpenClient 评测：一款免费开源的 Apple 聊天客户端，需要你自己的 Ollama 或 LiteLLM 服务器。来源确认了什么、如何处理数据，以及哪些内容未经测试。',
+      'OpenClient 评测：免费开源的苹果聊天应用，可在设备上运行模型或连接自己的服务器。整理来源确认的内容和未测试的部分。',
     audience:
-      '已经运行或打算运行自己的 Ollama 或 LiteLLM 服务器的 Apple 用户，想了解这款原生客户端能做什么、需要什么，以及来源没有确认哪些内容。',
-    readTime: '阅读约6分钟',
+      '希望在 iPhone、iPad 或 Mac 上使用本地 AI（设备端或自有服务器），并想了解应用需求和来源未确认事项的苹果用户。',
+    readTime: '阅读约7分钟',
     educationalLevel: 'Beginner',
     affiliateDisclosure: false,
     primaryTerm: 'OpenClient 评测',
@@ -1821,28 +2112,38 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'ollama 原生应用 mac',
       '兼容 openai 的聊天应用 iphone',
       'openclient vs enchanted',
+      'openclient',
+      'openclient ios',
+      'iphone ollama 应用',
+      'lm studio iphone 客户端',
+      'iphone 离线 ai 聊天',
+      'ios 开源聊天应用',
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: ['iPhone', 'iPad', 'Mac'],
     leadAnswerBlock:
-      '**OpenClient 是一款免费开源的 iPhone、iPad 和 Mac 聊天应用，可连接你自己运行的 Ollama、LiteLLM 或兼容 OpenAI 的服务器——它没有自带模型，没有这台服务器就什么也做不了。**',
+      '**OpenClient 是免费开源的 iPhone、iPad 和 Mac 聊天应用，可用兼容苹果设备上的模型回答，也可通过你自己的 Ollama、LiteLLM、LM Studio 或兼容 OpenAI 的服务器回答。**',
     quickAnswerTop: {
       zh: {
-        question: '使用 OpenClient 需要准备什么？',
+        question: '使用 OpenClient 需要什么？',
         answer:
-          '需要一台它能连接的服务器，以及运行系统版本 26 的 Apple 设备。应用本身免费；AI 在你的服务器所在的位置运行。这种配置的速度和隐私在此未经测试。',
+          '需要系统版本 26.6 或更高的苹果设备，外加二者之一：支持 Apple Intelligence 或 MLX 模型的硬件，或你自己运行的服务器。应用免费。本文未测试速度和回答质量。',
         bullets: [
-          '在 [App Store](https://apps.apple.com/us/app/id6761379499) 免费提供，支持 iPhone、iPad 和 Mac。',
-          '可配合 Ollama、LiteLLM 以及其他遵循兼容 OpenAI 接口的服务器使用。',
-          '需要 iOS、iPadOS 或 macOS 26 及以上版本。',
+          '在 [App Store](https://apps.apple.com/us/app/id6761379499) 免费提供，支持 iPhone、iPad 和 Mac（2026年12月18日查询时，中国大陆区商店未上架）。',
+          '兼容设备可使用 Apple Intelligence 或下载的 MLX 模型离线聊天。',
+          '也可连接 Ollama、LiteLLM、LM Studio 或其他兼容 OpenAI 的服务器。',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
       { label: '快速解答', anchor: 'quick-answer' },
       { label: 'OpenClient 是什么？', anchor: 'what-is-openclient' },
       { label: '获取方式', anchor: 'get-it' },
+      {
+        label: '在设备上运行模型',
+        anchor: 'on-device-models',
+      },
       { label: '来源已确认的功能', anchor: 'key-features' },
       { label: '隐私与网络使用', anchor: 'privacy' },
       { label: '适合哪些人使用', anchor: 'who-should-use' },
@@ -1861,43 +2162,43 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'OpenClient 是一款面向 Apple 平台的开源聊天客户端，它连接你自己运行的 Ollama、LiteLLM 或兼容 OpenAI 的服务器，而不是自己运行模型。',
+            text: 'OpenClient 是面向苹果平台的开源聊天应用，可在兼容设备上运行模型，或连接你运行的服务器。',
           },
           {
             type: 'plain-terms',
-            text: '你像安装其他应用一样安装它，在设置中填入服务器地址，然后与该服务器列出的模型对话。此后你的消息会如何处理，取决于你的服务器，以及它转发到的任何云服务商。',
+            text: '像普通应用一样安装，然后在 Models 界面下载模型，或在设置中填写服务器地址。设备端回答在设备上生成；服务器回答取决于你的服务器以及它转发到的任何云服务商。',
           },
         ],
         items: [
           '开发者：独立开发者 Arturo Carretero Calvo；仓库创建于 2026 年 3 月 29 日，App Store 版本发布于 2026 年 4 月 8 日。',
           '许可证：GNU AGPL v3.0，完整源代码在 GitHub 公开。',
-          '更新节奏：GitHub 发布页显示 2026 年 10 月 2 日、14 日和 22 日均有 macOS 版本，项目更新活跃。',
-          '语言：界面提供十种语言，包括英语、德语、法语、西班牙语、葡萄牙语（葡萄牙）和日语；未列出中文、阿拉伯语或韩语界面。',
+          '更新节奏：App Store 显示 2026年12月18日的 1.8.0 版，GitHub 列有 2026年12月15日的 Mac 版 1.8.5，项目仍在积极更新。',
+          '语言：界面支持十种语言，包括英语、德语、法语、西班牙语、意大利语、葡萄牙语（葡萄牙）和日语；未列出中文、阿拉伯语或韩语界面。',
         ],
       },
       overview: {
         id: 'what-is-openclient',
         title: 'OpenClient 是什么？',
         content: [
-          '**OpenClient 是聊天界面，而不是 AI 引擎：它把你的消息发送到你填写地址的服务器，并显示回复。** 开发者把它描述为面向 Apple 平台的私人 AI 聊天应用，主张“your server, your models, your choice”，支持 LiteLLM 代理、Ollama 以及其他遵循兼容 OpenAI 接口的服务器。',
-          '它在 App Store 的标题是“OpenClient: Private AI Chat”，卖家为 Arturo Carretero Calvo，他同时在 GitHub 公开源代码。',
+          '**OpenClient 获得回答的方式有两种：设备上的模型，或你填写地址的服务器。** 开发者网站以“Your AI, Your Way”为口号，设备端列出 Apple Intelligence 和 MLX，服务器端列出 Ollama、LiteLLM 和 LM Studio。',
+          'App Store 名称为“OpenClient: Private AI Chat”，销售者是 Arturo Carretero Calvo，他也在 GitHub 公开源代码。此前的 1.7.30 版只介绍服务器连接，因此较早的介绍会把它描述为仅连服务器的客户端。',
         ],
       },
       getIt: {
         id: 'get-it',
         title: '获取方式',
         content: [
-          '**OpenClient 和其他 Apple 应用一样安装——通过 App Store 或已签名的 Mac 下载，无需终端——但它需要另一台服务器来连接。** 请先搭建 Ollama 或 LiteLLM 代理，再把其地址填入应用的设置。',
+          '**OpenClient 像普通苹果应用一样安装：从 App Store 或下载经过签名的 Mac 版，无需终端。** 能自行运行模型的硬件可不配服务器；否则请先搭建 Ollama、LM Studio 或 LiteLLM 代理，并在应用设置中填写地址。',
         ],
         columns: ['平台', '获取方式'],
         rows: [
           {
             '平台': 'iPhone 和 iPad',
-            '获取方式': '[App Store](https://apps.apple.com/us/app/id6761379499)（免费，iOS 或 iPadOS 26 及以上）',
+            '获取方式': '[App Store](https://apps.apple.com/us/app/id6761379499)（免费，iOS 或 iPadOS 26.6 及以上）',
           },
           {
             '平台': 'Mac',
-            '获取方式': '[App Store](https://apps.apple.com/us/app/id6761379499) 或已签名的 [.dmg 下载](https://github.com/artcc/openclient-llm/releases)（macOS 26 及以上）',
+            '获取方式': '[App Store](https://apps.apple.com/us/app/id6761379499) 或经签名的 [.dmg 下载](https://github.com/artcc/openclient-llm/releases)（macOS 26.6 及以上）',
           },
           {
             '平台': '测试版',
@@ -1909,14 +2210,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '平台': '隐私政策',
-            '获取方式': '[隐私政策](https://www.arturocarreterocalvo.com/openclient-llm/privacy.html)（日期为 2026 年 7 月 15 日）',
+            '获取方式': '[隐私政策](https://www.arturocarreterocalvo.com/openclient-llm/privacy.html)（2026年12月14日版）',
           },
           {
             '平台': '源代码',
             '获取方式': '[GitHub](https://github.com/artcc/openclient-llm)（AGPL v3.0）',
           },
         ],
-        note: '评测版本：1.7.30，App Store 显示更新于 2026 年 10 月 23 日（对应的 GitHub 发布日期为 10 月 22 日）。在已核查的商店区域，App Store 价格为免费；隐私政策还提到通过 Apple 进行的自愿购买。',
+        note: '评测版本：1.8.0，App Store 显示更新于 2026年12月18日（GitHub 列有 12月15日的 Mac 版 1.8.5）。应用免费，任何功能都无需购买。可选支持（美国区商店，2026年12月18日核对）：打赏 2.99、3.99 或 8.99 美元，或订阅每月 2.99 美元、每年 8.99 美元。',
+      },
+      onDevice: {
+        id: 'on-device-models',
+        title: '在设备上运行模型',
+        content: [
+          '**在兼容的 iPhone、iPad 或 Mac 上，OpenClient 无需任何服务器即可离线聊天。** 该功能由开发者在 1.8.0 版中加入。',
+        ],
+        items: [
+          '**两种引擎。** Apple Intelligence（苹果内置的 Foundation Models），或在受支持的苹果芯片上运行下载的 MLX 模型。',
+          '**设置。** 打开 Models 并查找 On Device，可查看兼容性和下载大小；下载可暂停、继续或删除，不会丢失聊天记录。',
+          '**选择。** 可为每个聊天选择设备端模型或设为默认；设备端聊天切换到服务器模型前会要求确认。',
+          '**工具。** 兼容模型可离线查询日期时间并使用记忆；设备端聊天中服务器工具默认关闭。',
+        ],
+        note: '模型从 Hugging Face 下载，各有自己的许可证。哪台设备能运行哪个模型取决于内存和存储空间；本评测未运行任何模型。',
       },
       features: {
         id: 'key-features',
@@ -1931,6 +2246,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**对话。** 带搜索、置顶和标签的历史记录、从任意消息分支、仅限当前会话的私密聊天、JSON 备份与导出，以及可选的 iCloud 同步。',
           '**Apple 集成。** 共享面板、快捷指令与 Siri 操作、控制中心开关、小组件，以及 Mac 上的菜单栏助手。',
           '**记忆与模板。** 你自己保存或让模型保存的笔记、用户资料，以及可复用的系统提示词模板。',
+          '**整理。** 文件夹、收藏消息、附件图片和文档图库，以及拖放。',
         ],
         note: '以上功能均未在本评测中测试，其中一些还取决于你的服务器支持什么。',
       },
@@ -1938,8 +2254,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: '隐私与网络使用',
         content: [
-          '**根据隐私政策，OpenClient 没有由开发者运营的后端来处理对话、分析、遥测或崩溃报告，只会把你的消息发送到你配置的服务器地址。** 服务器地址和 API 密钥保存在设备钥匙串中，对话保存在设备上，开启同步后则保存在你自己的 iCloud 账户中。',
-          '政策列出了例外情况：你的服务器转发给云端模型或搜索服务商的内容；你选择用于听写的 Apple 语音识别（Apple 不保证其在设备上运行）；由 Apple 处理的购买；以及基于 Votice 的可选反馈板，它可能发送随机的持久设备标识符，以及平台、语言和应用版本等技术数据。该政策的日期为 2026 年 7 月 15 日。',
+          '**根据隐私政策，OpenClient 没有由开发者运营的、用于对话、分析、遥测或崩溃报告的后端。** 设备端聊天在设备上生成回答；远程聊天发往你配置的服务器。API 密钥和服务器网址保存在设备钥匙串中；如开启 iCloud 同步，则使用你自己的账户。',
+          '2026年12月14日版政策列出的外部服务包括：下载模型的 Hugging Face（可看到你的 IP 地址和所取文件）、你的服务器转发到的服务、你选择时的苹果语音识别、iCloud、Votice 反馈板，以及处理可选购买的 RevenueCat。配置后，即使从未购买，应用启动时也会连接 RevenueCat，发送假名 ID 和技术信息。如果在设备端聊天中启用服务器工具，对话内容、查询或图片可能发送到你的服务器。苹果不保证其语音识别在设备上运行；Votice 反馈板可能发送随机的持久设备标识符和技术信息。',
         ],
         callouts: [
           {
@@ -1955,16 +2271,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**已经在运行 Ollama 或 LiteLLM 的 Apple 用户**，想要 iPhone、iPad 和 Mac 上的原生界面。',
           '**想阅读源代码的人**——处理你提示词的聊天应用，其代码可供查看。',
           '**LiteLLM 用户**，想在移动客户端中使用 MCP 工具和费用数据。',
+          '**希望在受支持的苹果设备上离线聊天**、以后再添加家用服务器的人。',
         ],
       },
       whoShouldNotUse: {
         id: 'who-should-not-use',
         title: '我们无法核实的内容',
         items: [
-          '**实际使用质量。** 流式速度、耗电、移动网络下的稳定性和回答质量均未测试。',
+          '**实际使用质量。** 未测试设备端速度和内存占用、流式输出、耗电、移动网络下的稳定性和回答质量。',
           '**服务器兼容性。** README 称基础聊天只需要模型列表和聊天补全；某台服务器是否支持全部功能，未做检查。',
           '**远程访问的安全性。** 如何开放和保护你的服务器超出应用范围，未做评估。',
-          '**长期维护。** GitHub 仅列出一位贡献者，来源中没有路线图或支持承诺。',
+          '**长期支持。** GitHub 只列出一名贡献者；README 链接了公开路线图，但来源未给出支持承诺。',
         ],
       },
       vsAlternatives: {
@@ -1991,6 +2308,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '价格 / 许可证': '免费 / MIT',
             '主要区别': '带团队功能的自托管多模型聊天',
           },
+          {
+            '应用': '[Reins](/zh/power-local-llm/reins-review)',
+            '平台': 'iOS, iPadOS, macOS',
+            '价格 / 许可证': '免费增值 / 闭源',
+            '主要区别': '也支持设备端 MLX；Pro 付费',
+          },
         ],
         note: '竞品信息经常变化；请在各应用自己的页面确认当前的价格、许可证和平台。',
       },
@@ -2010,22 +2333,30 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: '在设置里应该填写什么地址？',
             a: '使用 LiteLLM 时，填写代理在 4000 端口的地址。直接连接 Ollama 时，填写其 11434 端口的地址并带上 /v1 路径，因为应用只追加 API 路径，不会添加或去掉 /v1。',
           },
+          {
+            q: 'OpenClient 不用服务器能运行吗？',
+            a: '可以，在兼容设备上使用 Apple Intelligence 或下载的 MLX 模型。其他硬件则需要服务器。',
+          },
+          {
+            q: 'OpenClient 要多少钱？',
+            a: '应用免费，不付费即可使用全部功能。打赏和按月或按年的支持订阅为可选项；你的模型服务商可能另行收费。',
+          },
         ],
       },
       verdict: {
         id: 'verdict',
         title: '结论',
         content:
-          'OpenClient 适合已经运行 Ollama 或 LiteLLM 服务器、想要免费开源的 iPhone、iPad 和 Mac 原生客户端的人；如果你期待一款在手机上运行模型的应用，它就不合适。来源显示这是一个功能丰富、更新频繁的项目，但速度、稳定性和隐私方面的说法在此均未测试。如果你只用 Ollama，可对比 [Enchanted](/zh/power-local-llm/enchanted-review)；如果想要涵盖本地和云端模型的桌面应用，可对比 [Msty](/zh/power-local-llm/msty-review)。',
+          '如果苹果用户想用一款免费开源应用同时完成设备端聊天和连接自己的 Ollama、LM Studio 或 LiteLLM 服务器，OpenClient 很合适。它需要 26.6 版系统，设备端使用还要求受支持的硬件。来源显示这是一个功能丰富、更新频繁的项目，但本文未测试速度、可靠性和隐私声明。只用 Ollama 可比较 [Enchanted](/zh/power-local-llm/enchanted-review)，另一款带设备端模型的应用可看 [Reins](/zh/power-local-llm/reins-review)，桌面端可看 [Msty](/zh/power-local-llm/msty-review)。',
       },
       sources: {
         id: 'sources',
         title: '来源',
         items: [
-          '[App Store 上的 OpenClient](https://apps.apple.com/us/app/id6761379499) — 版本、更新日期、价格、支持的设备和描述，核查于 2026 年 10 月 24 日。',
-          '[OpenClient 网站](https://www.arturocarreterocalvo.com/openclient-llm/) — 开发者的产品页面：功能、设置和下载链接。',
-          '[OpenClient 隐私政策](https://www.arturocarreterocalvo.com/openclient-llm/privacy.html) — 数据处理、第三方服务和权限；修订日期为 2026 年 7 月 15 日。',
-          '[GitHub 上的 artcc/openclient-llm](https://github.com/artcc/openclient-llm) — README、AGPL v3.0 许可证、发布历史和贡献者列表，核查于 2026 年 10 月 24 日。',
+          '[App Store 上的 OpenClient](https://apps.apple.com/us/app/id6761379499) — 版本、更新日期、价格、支持档位、系统要求和版本说明，2026年12月18日核对。',
+          '[OpenClient 网站](https://www.arturocarreterocalvo.com/openclient-llm/) — 设备端模型、支持的服务器和收费说明。',
+          '[隐私政策](https://www.arturocarreterocalvo.com/openclient-llm/privacy.html)和[使用条款](https://www.arturocarreterocalvo.com/openclient-llm/terms) — 数据处理、第三方服务和购买；均为 2026年12月14日版。',
+          '[GitHub 上的 artcc/openclient-llm](https://github.com/artcc/openclient-llm) — README、AGPL v3.0 许可证、版本发布、路线图链接和贡献者，2026年12月18日核对。',
         ],
       },
       relatedReading: {
@@ -2035,6 +2366,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Enchanted 评测](/zh/power-local-llm/enchanted-review) — 面向 Ollama 的极简 macOS 和 iOS 客户端。',
           '[Msty 评测](/zh/power-local-llm/msty-review) — 面向本地和云端模型的跨平台聊天应用。',
           '[LibreChat 评测](/zh/power-local-llm/librechat-review-2026) — 自托管的多模型聊天界面。',
+          '[Reins 评测](/zh/power-local-llm/reins-review) — 带服务器和设备端两种模式的 iPhone、iPad、Mac 应用。',
           '[2026 年最佳 iPhone 本地大模型应用](/zh/power-local-llm/best-local-llm-apps-iphone-2026) — 更全面的 iPhone 应用盘点。',
           '[本地大模型软件目录](/zh/directory) — 完整目录，包含 OpenClient 的条目。',
         ],
@@ -2045,21 +2377,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-24',
-    dateModified: '2026-10-24',
-    next_refresh_due: '2027-04-24',
+    dateModified: '2026-12-18',
+    next_refresh_due: '2027-06-18',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/openclient-review-hero-ko.webp',
-    title: 'OpenClient 리뷰: Ollama·LiteLLM용 무료 Apple 채팅 앱',
-    seoTitle: 'OpenClient 리뷰: Ollama·LiteLLM용 무료 채팅 앱',
+    title: 'OpenClient 리뷰: iPhone과 Mac용 무료 오픈소스 채팅 앱',
+    seoTitle: 'OpenClient 리뷰: iOS용 오픈소스 Ollama 채팅 앱',
     intro:
-      'OpenClient는 독립 개발자 Arturo Carretero Calvo가 만든 iPhone·iPad·Mac용 무료 오픈소스 채팅 앱입니다. 자체 AI 모델은 들어 있지 않으며, 직접 운영하는 Ollama, LiteLLM 또는 OpenAI 호환 서버에 연결해 그 서버가 제공하는 모델과 대화합니다. 이 리뷰는 개발자의 웹사이트와 개인정보 처리방침, GitHub 저장소, App Store 게재 정보를 2026년 10월 24일에 확인한 내용을 바탕으로 합니다.',
+      'OpenClient는 개인 개발자 Arturo Carretero Calvo가 만든 iPhone, iPad, Mac용 무료 오픈소스 채팅 앱입니다. 1.8.0 버전부터 호환 Apple 기기에서 모델(Apple Intelligence 또는 내려받은 MLX 모델)을 실행할 수 있고, 직접 운영하는 Ollama, LiteLLM, LM Studio 또는 OpenAI 호환 서버에도 연결할 수 있습니다. 이 리뷰는 App Store 등록 정보, GitHub 저장소, 개발자 웹사이트, 개인정보 처리방침, 이용 약관을 2026년 12월 18일에 확인한 내용을 바탕으로 합니다.',
     metaDescription:
-      'OpenClient 리뷰: 직접 운영하는 Ollama, LiteLLM, OpenAI 호환 서버에 연결하는 AGPL 라이선스 무료 iPhone·iPad·Mac 채팅 앱. 기능, 개인정보, 한계.',
+      'OpenClient 리뷰: 기기 내 모델이나 직접 운영하는 Ollama·LM Studio 서버를 쓰는 iPhone·iPad·Mac용 무료 오픈소스 채팅 앱. 개인정보와 한계 정리.',
     twitterDescription:
-      'OpenClient 리뷰: 직접 운영하는 Ollama 또는 LiteLLM 서버가 필요한 무료 오픈소스 Apple 채팅 클라이언트. 출처가 확인한 내용, 데이터 처리 방식, 검증하지 못한 부분.',
+      'OpenClient 리뷰: 기기 내 모델이나 내 서버로 동작하는 무료 오픈소스 Apple 채팅 앱. 자료로 확인되는 점과 테스트하지 않은 점을 정리합니다.',
     audience:
-      '직접 Ollama나 LiteLLM 서버를 운영 중이거나 운영할 계획인 Apple 사용자로, 이 네이티브 클라이언트가 무엇을 하는지, 무엇이 필요한지, 출처가 확인해 주지 않는 것이 무엇인지 알고 싶은 분.',
-    readTime: '6분 읽기',
+      'iPhone, iPad, Mac에서 로컬 AI를 기기 내 또는 자체 서버로 쓰고 싶고, 앱의 요구 사항과 자료로 확인되지 않는 점을 알고 싶은 Apple 사용자를 위한 글입니다.',
+    readTime: '7분 읽기',
     educationalLevel: 'Beginner',
     affiliateDisclosure: false,
     primaryTerm: 'OpenClient 리뷰',
@@ -2071,28 +2403,38 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'ollama 네이티브 앱 mac',
       'openai 호환 채팅 앱 iphone',
       'openclient vs enchanted',
+      'openclient',
+      'openclient ios',
+      '아이폰 ollama 앱',
+      '아이폰 lm studio 클라이언트',
+      '아이폰 오프라인 ai 채팅',
+      'ios 오픈소스 채팅 앱',
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: ['iPhone', 'iPad', 'Mac'],
     leadAnswerBlock:
-      '**OpenClient는 직접 운영하는 Ollama, LiteLLM 또는 OpenAI 호환 서버에 연결하는 무료 오픈소스 iPhone·iPad·Mac 채팅 앱입니다. 자체 모델이 없으므로 그 서버 없이는 아무것도 하지 못합니다.**',
+      '**OpenClient는 호환 Apple 기기의 모델이나 직접 운영하는 Ollama, LiteLLM, LM Studio, OpenAI 호환 서버로 답하는 iPhone·iPad·Mac용 무료 오픈소스 채팅 앱입니다.**',
     quickAnswerTop: {
       ko: {
         question: 'OpenClient를 쓰려면 무엇이 필요합니까?',
         answer:
-          '연결할 서버와 운영체제 버전 26을 쓰는 Apple 기기가 필요합니다. 앱은 무료이며, AI는 서버가 돌아가는 곳에서 실행됩니다. 이 구성의 속도와 개인정보 보호는 여기서 검증하지 않았습니다.',
+          '운영체제 26.6 이상의 Apple 기기와 함께, Apple Intelligence나 MLX 모델을 지원하는 하드웨어 또는 직접 운영하는 서버 중 하나가 필요합니다. 앱은 무료입니다. 속도와 답변 품질은 여기서 테스트하지 않았습니다.',
         bullets: [
-          'iPhone·iPad·Mac용으로 [App Store](https://apps.apple.com/us/app/id6761379499)에서 무료입니다.',
-          'Ollama, LiteLLM 및 OpenAI 호환 API를 따르는 다른 서버와 함께 작동합니다.',
-          'iOS, iPadOS, macOS 26 이상이 필요합니다.',
+          '[App Store](https://apps.apple.com/kr/app/id6761379499)에서 iPhone, iPad, Mac용 무료 제공.',
+          '호환 기기에서 Apple Intelligence나 내려받은 MLX 모델로 오프라인 채팅.',
+          'Ollama, LiteLLM, LM Studio 등 OpenAI 호환 서버 연결도 가능.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
       { label: '빠른 답변', anchor: 'quick-answer' },
       { label: 'OpenClient란 무엇인가?', anchor: 'what-is-openclient' },
       { label: '어디서 받나요?', anchor: 'get-it' },
+      {
+        label: '기기에서 모델 실행하기',
+        anchor: 'on-device-models',
+      },
       { label: '출처로 확인되는 기능', anchor: 'key-features' },
       { label: '개인정보와 네트워크 사용', anchor: 'privacy' },
       { label: '이런 분께 적합합니다', anchor: 'who-should-use' },
@@ -2111,43 +2453,43 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'OpenClient는 모델을 직접 실행하는 대신, 직접 운영하는 Ollama, LiteLLM 또는 OpenAI 호환 서버에 연결하는 Apple 플랫폼용 오픈소스 채팅 클라이언트입니다.',
+            text: 'OpenClient는 호환 기기에서 모델을 실행하거나 직접 운영하는 서버에 연결하는 Apple 플랫폼용 오픈소스 채팅 앱입니다.',
           },
           {
             type: 'plain-terms',
-            text: '다른 앱처럼 설치한 뒤 설정에 서버 주소를 입력하면, 그 서버가 목록으로 보여 주는 모델과 대화할 수 있습니다. 그 이후 메시지가 어떻게 처리되는지는 서버와, 서버가 메시지를 전달하는 클라우드 업체에 달려 있습니다.',
+            text: '일반 앱처럼 설치한 뒤 Models 화면에서 모델을 내려받거나 설정에 서버 주소를 입력합니다. 기기 내 답변은 기기에서 생성되고, 서버 답변은 서버와 그 서버가 전달하는 클라우드 제공업체에 따라 달라집니다.',
           },
         ],
         items: [
           '개발자: 독립 개발자 Arturo Carretero Calvo입니다. 저장소는 2026년 3월 29일, App Store 출시는 2026년 4월 8일입니다.',
           '라이선스: GNU AGPL v3.0이며, 전체 소스 코드가 GitHub에 공개되어 있습니다.',
-          '업데이트 속도: GitHub 릴리스 페이지에 2026년 10월 2일, 14일, 22일의 macOS 빌드가 있어 활발히 업데이트되고 있습니다.',
-          '언어: 인터페이스는 영어, 독일어, 프랑스어, 스페인어, 포르투갈어(포르투갈), 일본어 등 10개 언어로 제공되며, 중국어·아랍어·한국어 인터페이스는 목록에 없습니다.',
+          '업데이트: App Store에는 2026년 12월 18일자 1.8.0, GitHub에는 2026년 12월 15일자 Mac 빌드 1.8.5가 있어 활발히 업데이트되고 있습니다.',
+          '언어: 영어, 독일어, 프랑스어, 스페인어, 이탈리아어, 포르투갈어(포르투갈), 일본어 등 10개 인터페이스 언어를 제공하며 중국어, 아랍어, 한국어는 표시되어 있지 않습니다.',
         ],
       },
       overview: {
         id: 'what-is-openclient',
         title: 'OpenClient란 무엇인가?',
         content: [
-          '**OpenClient는 채팅 화면일 뿐 AI 엔진이 아닙니다. 입력한 주소의 서버로 메시지를 보내고 답변을 표시합니다.** 개발자는 이를 "your server, your models, your choice"를 내세우는 Apple 플랫폼용 비공개 AI 채팅 앱으로 소개하며, LiteLLM 프록시, Ollama 및 OpenAI 호환 API를 따르는 다른 서버를 지원합니다.',
-          'App Store의 제목은 "OpenClient: Private AI Chat"이고 판매자는 Arturo Carretero Calvo이며, 같은 개발자가 소스 코드도 GitHub에 공개하고 있습니다.',
+          '**OpenClient에서 답변을 얻는 방법은 두 가지입니다. 기기의 모델 또는 주소를 입력한 서버입니다.** 개발자 사이트는 “Your AI, Your Way”라는 문구와 함께 기기용으로 Apple Intelligence와 MLX, 서버용으로 Ollama, LiteLLM, LM Studio를 안내합니다.',
+          'App Store 이름은 “OpenClient: Private AI Chat”이며 판매자는 GitHub에 소스 코드를 공개하는 Arturo Carretero Calvo입니다. 이전 1.7.30 버전은 서버 연결만 안내했기 때문에 오래된 글에서는 서버 전용 클라이언트로 설명하기도 합니다.',
         ],
       },
       getIt: {
         id: 'get-it',
         title: '어디서 받나요?',
         content: [
-          '**OpenClient는 App Store나 서명된 Mac용 다운로드로, 터미널 없이 다른 Apple 앱처럼 설치합니다. 다만 연결할 별도의 서버가 필요합니다.** 먼저 Ollama나 LiteLLM 프록시를 준비한 뒤 그 주소를 앱 설정에 입력하십시오.',
+          '**OpenClient는 일반 Apple 앱처럼 App Store나 서명된 Mac용 다운로드로 터미널 없이 설치합니다.** 모델을 직접 실행할 수 있는 하드웨어라면 서버는 선택 사항이며, 그렇지 않으면 먼저 Ollama, LM Studio 또는 LiteLLM 프록시를 준비해 앱 설정에 주소를 입력하십시오.',
         ],
         columns: ['플랫폼', '받는 곳'],
         rows: [
           {
             '플랫폼': 'iPhone·iPad',
-            '받는 곳': '[App Store](https://apps.apple.com/us/app/id6761379499) (무료, iOS 또는 iPadOS 26 이상)',
+            '받는 곳': '[App Store](https://apps.apple.com/kr/app/id6761379499) (무료, iOS 또는 iPadOS 26.6 이상)',
           },
           {
             '플랫폼': 'Mac',
-            '받는 곳': '[App Store](https://apps.apple.com/us/app/id6761379499) 또는 서명된 [.dmg 다운로드](https://github.com/artcc/openclient-llm/releases) (macOS 26 이상)',
+            '받는 곳': '[App Store](https://apps.apple.com/kr/app/id6761379499) 또는 서명된 [.dmg 다운로드](https://github.com/artcc/openclient-llm/releases) (macOS 26.6 이상)',
           },
           {
             '플랫폼': '베타',
@@ -2159,14 +2501,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '플랫폼': '개인정보 처리방침',
-            '받는 곳': '[개인정보 처리방침](https://www.arturocarreterocalvo.com/openclient-llm/privacy.html) (2026년 7월 15일자)',
+            '받는 곳': '[개인정보 처리방침](https://www.arturocarreterocalvo.com/openclient-llm/privacy.html) (2026년 12월 14일자)',
           },
           {
             '플랫폼': '소스 코드',
             '받는 곳': '[GitHub](https://github.com/artcc/openclient-llm) (AGPL v3.0)',
           },
         ],
-        note: '확인한 버전: 1.7.30으로, App Store에는 2026년 10월 23일 업데이트로 표시됩니다(대응하는 GitHub 릴리스는 10월 22일자). 확인한 스토어에서는 App Store 가격이 무료이며, 개인정보 처리방침에는 Apple을 통한 자발적 구매도 언급되어 있습니다.',
+        note: '검토 버전: 1.8.0, App Store 기준 2026년 12월 18일 업데이트(GitHub에는 12월 15일자 Mac 빌드 1.8.5가 있습니다). 앱은 무료이며 어떤 기능도 구매가 필요하지 않습니다. 선택형 후원(한국 스토어, 2026년 12월 18일 확인): ₩4,400, ₩6,600, ₩15,000의 팁 또는 월 ₩4,400, 연 ₩15,000 구독.',
+      },
+      onDevice: {
+        id: 'on-device-models',
+        title: '기기에서 모델 실행하기',
+        content: [
+          '**호환되는 iPhone, iPad, Mac에서는 서버 없이 오프라인으로 채팅할 수 있습니다.** 이 기능은 1.8.0 버전에서 추가되었습니다.',
+        ],
+        items: [
+          '**두 가지 방식.** Apple Intelligence(Apple 내장 Foundation Models) 또는 지원 Apple 실리콘에서 실행하는 내려받은 MLX 모델.',
+          '**설정.** Models에서 On Device를 열어 호환성과 다운로드 크기를 확인합니다. 채팅을 잃지 않고 다운로드를 일시 중지, 재개, 삭제할 수 있습니다.',
+          '**선택.** 채팅별로 기기 모델을 고르거나 기본값으로 설정합니다. 기기 채팅을 서버 모델로 전환하기 전에 확인을 요청합니다.',
+          '**도구.** 호환 모델은 오프라인에서 날짜와 시간을 확인하고 메모리를 사용할 수 있습니다. 기기 채팅에서는 서버 도구가 기본적으로 꺼져 있습니다.',
+        ],
+        note: '모델은 Hugging Face에서 내려받으며 각각 고유 라이선스가 있습니다. 어떤 기기에서 어떤 모델이 실행되는지는 메모리와 저장 공간에 달려 있으며, 이 리뷰에서는 모델을 실행하지 않았습니다.',
       },
       features: {
         id: 'key-features',
@@ -2181,6 +2537,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**대화.** 검색·고정·태그가 있는 기록, 모든 메시지에서 분기, 세션 한정 비공개 채팅, JSON 백업과 내보내기, 선택형 iCloud 동기화.',
           '**Apple 연동.** 공유 시트, 단축어와 Siri 동작, 제어 센터 토글, 위젯, Mac에서는 메뉴 막대 도우미.',
           '**메모리와 템플릿.** 직접 저장하거나 모델이 저장하게 하는 메모, 사용자 프로필, 재사용할 수 있는 시스템 프롬프트 템플릿.',
+          '**정리.** 폴더, 즐겨찾기 메시지, 첨부 이미지와 문서 갤러리, 드래그 앤 드롭.',
         ],
         note: '이 기능들은 이번 리뷰를 위해 시험하지 않았으며, 일부는 서버가 무엇을 지원하는지에 따라 달라집니다.',
       },
@@ -2188,8 +2545,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: '개인정보와 네트워크 사용',
         content: [
-          '**개인정보 처리방침에 따르면 OpenClient에는 대화, 분석, 원격 측정, 충돌 보고를 위한 개발자 운영 백엔드가 없으며, 메시지는 사용자가 설정한 서버 주소로만 전송됩니다.** 서버 URL과 API 키는 기기의 키체인에 저장되고, 대화는 기기에 남거나 동기화를 켠 경우 본인의 iCloud 계정에 저장됩니다.',
-          '방침이 밝히는 예외는 다음과 같습니다. 서버가 클라우드 모델이나 검색 업체로 전달하는 내용, 받아쓰기에 선택한 경우의 Apple 음성 인식(Apple은 기기 내 실행을 보장하지 않습니다), Apple이 처리하는 구매, 그리고 Votice 기반의 선택형 피드백 게시판입니다. 피드백 게시판은 무작위로 생성된 영구 기기 식별자와 플랫폼, 언어, 앱 버전 같은 기술 데이터를 보낼 수 있습니다. 방침은 2026년 7월 15일자입니다.',
+          '**개인정보 처리방침에 따르면 OpenClient에는 대화, 분석, 텔레메트리, 충돌 보고를 위한 개발자 운영 백엔드가 없습니다.** 기기 채팅은 기기에서 답변을 생성하고, 원격 채팅은 설정한 서버로 전송됩니다. API 키와 서버 URL은 기기 키체인에 저장되며, iCloud 동기화를 켜면 본인 계정을 사용합니다.',
+          '2026년 12월 14일자 처리방침은 외부 서비스를 명시합니다. 모델 다운로드용 Hugging Face(IP 주소와 파일을 알 수 있음), 서버가 전달하는 곳, 선택 시 Apple 음성 인식, iCloud, 피드백 게시판 Votice, 선택형 구매용 RevenueCat입니다. RevenueCat이 설정되어 있으면 구매하지 않아도 앱 실행 시 가명 ID와 기술 정보를 보내며 연결합니다. 기기 채팅에서 서버 도구를 켜면 대화 내용, 검색어, 이미지가 서버로 전송될 수 있습니다. Apple은 음성 인식이 기기에서 실행된다고 보장하지 않으며, Votice 게시판은 무작위 영구 기기 식별자와 기술 정보를 보낼 수 있습니다.',
         ],
         callouts: [
           {
@@ -2205,16 +2562,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**이미 Ollama나 LiteLLM을 운영하는 Apple 사용자**로, iPhone·iPad·Mac용 네이티브 화면을 원하는 분.',
           '**소스 코드를 직접 읽고 싶은 분.** 내 프롬프트를 다루는 채팅 앱의 코드를 확인할 수 있습니다.',
           '**LiteLLM 사용자**로, 모바일 클라이언트에서 MCP 도구와 비용 데이터를 쓰고 싶은 분.',
+          '**지원되는 Apple 기기에서 오프라인 채팅을 원하고** 나중에 가정용 서버를 추가할 수도 있는 사용자.',
         ],
       },
       whoShouldNotUse: {
         id: 'who-should-not-use',
         title: '확인하지 못한 사항',
         items: [
-          '**실제 사용 품질.** 스트리밍 속도, 배터리 소모, 모바일 네트워크에서의 안정성, 답변 품질은 시험하지 않았습니다.',
+          '**실사용 품질.** 기기 내 속도와 메모리 사용량, 스트리밍, 배터리 소모, 모바일 네트워크 안정성, 답변 품질은 테스트하지 않았습니다.',
           '**서버 호환성.** README에 따르면 기본 채팅에는 모델 목록과 채팅 완성만 필요하지만, 특정 서버가 모든 기능을 지원하는지는 확인하지 않았습니다.',
           '**원격 접속 보안.** 서버를 외부에 노출하고 보호하는 방법은 앱의 범위 밖이며 평가하지 않았습니다.',
-          '**장기 지원.** GitHub에는 기여자가 한 명만 표시되며, 출처에는 로드맵이나 지원 약속이 없습니다.',
+          '**장기 지원.** GitHub 기여자는 한 명입니다. README에 공개 로드맵 링크가 있지만 자료에는 지원 약속이 없습니다.',
         ],
       },
       vsAlternatives: {
@@ -2241,6 +2599,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '가격 / 라이선스': '무료 / MIT',
             '핵심 차이': '팀 기능이 있는 셀프 호스팅 멀티 모델 채팅',
           },
+          {
+            '앱': '[Reins](/ko/power-local-llm/reins-review)',
+            '플랫폼': 'iOS, iPadOS, macOS',
+            '가격 / 라이선스': '부분 유료 / 비공개 소스',
+            '핵심 차이': '기기 내 MLX 지원, Pro는 유료',
+          },
         ],
         note: '경쟁 앱의 세부 사항은 자주 바뀝니다. 각 앱의 현재 가격, 라이선스, 플랫폼은 해당 앱의 게재 페이지에서 확인하십시오.',
       },
@@ -2260,22 +2624,30 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: '설정에는 어떤 주소를 입력합니까?',
             a: 'LiteLLM의 경우 4000번 포트의 프록시 주소를 입력합니다. Ollama에 직접 연결할 때는 11434번 포트 주소에 /v1 경로를 포함합니다. 앱은 API 경로를 덧붙일 뿐 /v1을 더하거나 빼지 않기 때문입니다.',
           },
+          {
+            q: 'OpenClient는 서버 없이 작동합니까?',
+            a: '네, 호환 기기에서는 Apple Intelligence나 내려받은 MLX 모델을 사용합니다. 다른 하드웨어에서는 서버가 필요합니다.',
+          },
+          {
+            q: 'OpenClient 비용은 얼마입니까?',
+            a: '앱은 무료이며 결제 없이 모든 기능을 사용할 수 있습니다. 팁과 월간·연간 후원 구독은 선택 사항이고, 모델 제공업체가 사용료를 부과할 수 있습니다.',
+          },
         ],
       },
       verdict: {
         id: 'verdict',
         title: '결론',
         content:
-          'OpenClient는 이미 Ollama나 LiteLLM 서버를 운영하며 iPhone·iPad·Mac용 무료 오픈소스 네이티브 클라이언트를 원하는 분께 맞습니다. 휴대폰에서 모델을 직접 실행하는 앱을 기대하는 분께는 맞지 않습니다. 출처로 보면 기능이 풍부하고 자주 업데이트되는 프로젝트이지만, 속도, 안정성, 개인정보 관련 설명은 여기서 검증하지 않았습니다. Ollama만 쓴다면 [Enchanted](/ko/power-local-llm/enchanted-review)를, 로컬·클라우드 모델을 함께 다루는 데스크톱 앱을 원한다면 [Msty](/ko/power-local-llm/msty-review)를 비교해 보십시오.',
+          'OpenClient는 기기 내 채팅과 자체 Ollama, LM Studio, LiteLLM 서버 연결을 하나의 무료 오픈소스 앱으로 쓰려는 Apple 사용자에게 맞습니다. 26.6 버전이 필요하며 기기 내 사용에는 지원 하드웨어가 필요합니다. 자료상 기능이 풍부하고 자주 업데이트되는 프로젝트이지만 속도, 안정성, 개인정보 관련 주장은 여기서 테스트하지 않았습니다. Ollama만 쓴다면 [Enchanted](/ko/power-local-llm/enchanted-review), 기기 모델을 지원하는 다른 앱은 [Reins](/ko/power-local-llm/reins-review), 데스크톱은 [Msty](/ko/power-local-llm/msty-review)를 비교해 보십시오.',
       },
       sources: {
         id: 'sources',
         title: '출처',
         items: [
-          '[App Store의 OpenClient](https://apps.apple.com/us/app/id6761379499) — 버전, 업데이트 날짜, 가격, 지원 기기, 설명. 2026년 10월 24일 확인.',
-          '[OpenClient 웹사이트](https://www.arturocarreterocalvo.com/openclient-llm/) — 개발자의 제품 페이지: 기능, 설정, 다운로드 링크.',
-          '[OpenClient 개인정보 처리방침](https://www.arturocarreterocalvo.com/openclient-llm/privacy.html) — 데이터 처리, 제3자 서비스, 권한. 2026년 7월 15일 개정.',
-          '[GitHub의 artcc/openclient-llm](https://github.com/artcc/openclient-llm) — README, AGPL v3.0 라이선스, 릴리스 기록, 기여자 목록. 2026년 10월 24일 확인.',
+          '[App Store의 OpenClient](https://apps.apple.com/kr/app/id6761379499) — 버전, 업데이트 날짜, 가격, 후원 단계, 요구 사항, 릴리스 노트, 2026년 12월 18일 확인.',
+          '[OpenClient 웹사이트](https://www.arturocarreterocalvo.com/openclient-llm/) — 기기 내 모델, 지원 서버, 요금 안내.',
+          '[개인정보 처리방침](https://www.arturocarreterocalvo.com/openclient-llm/privacy.html) 및 [이용 약관](https://www.arturocarreterocalvo.com/openclient-llm/terms) — 데이터 처리, 제3자 서비스, 구매. 모두 2026년 12월 14일자.',
+          '[GitHub의 artcc/openclient-llm](https://github.com/artcc/openclient-llm) — README, AGPL v3.0 라이선스, 릴리스, 로드맵 링크, 기여자, 2026년 12월 18일 확인.',
         ],
       },
       relatedReading: {
@@ -2285,6 +2657,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Enchanted 리뷰](/ko/power-local-llm/enchanted-review) — Ollama용 최소형 macOS·iOS 클라이언트.',
           '[Msty 리뷰](/ko/power-local-llm/msty-review) — 로컬·클라우드 모델용 크로스 플랫폼 채팅 앱.',
           '[LibreChat 리뷰](/ko/power-local-llm/librechat-review-2026) — 셀프 호스팅 멀티 모델 채팅 인터페이스.',
+          '[Reins 리뷰](/ko/power-local-llm/reins-review) — 서버 모드와 기기 모드를 갖춘 iPhone, iPad, Mac 앱.',
           '[2026년 iPhone용 로컬 LLM 앱 추천](/ko/power-local-llm/best-local-llm-apps-iphone-2026) — iPhone용 더 넓은 비교.',
           '[로컬 LLM 소프트웨어 디렉터리](/ko/directory) — OpenClient 항목을 포함한 전체 카탈로그.',
         ],
