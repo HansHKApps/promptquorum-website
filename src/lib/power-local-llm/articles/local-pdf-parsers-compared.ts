@@ -160,7 +160,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           `**Docling:** last upstream update ${formatDisplayDate('2026-11-15', 'en')}.`,
           `**Marker:** last upstream update ${formatDisplayDate('2026-11-14', 'en')}.`,
-          `**MinerU:** last upstream update ${formatDisplayDate('2026-11-13', 'en')}.`,
+          `**MinerU:** last upstream update ${formatDisplayDate('2026-12-18', 'en')}.`,
           `**Nutrient:** last upstream update ${formatDisplayDate('2026-11-15', 'en')}.`,
           `**OpenDataLoader PDF:** last upstream update ${formatDisplayDate('2026-11-14', 'en')}.`,
           `**ReadAnyDoc:** last upstream update ${formatDisplayDate('2026-12-12', 'en')}.`,
@@ -385,7 +385,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           `**Docling:** letztes Upstream-Update ${formatDisplayDate('2026-11-15', 'de')}.`,
           `**Marker:** letztes Upstream-Update ${formatDisplayDate('2026-11-14', 'de')}.`,
-          `**MinerU:** letztes Upstream-Update ${formatDisplayDate('2026-11-13', 'de')}.`,
+          `**MinerU:** letztes Upstream-Update ${formatDisplayDate('2026-12-18', 'de')}.`,
           `**Nutrient:** letztes Upstream-Update ${formatDisplayDate('2026-11-15', 'de')}.`,
           `**OpenDataLoader PDF:** letztes Upstream-Update ${formatDisplayDate('2026-11-14', 'de')}.`,
           `**ReadAnyDoc:** letztes Upstream-Update ${formatDisplayDate('2026-12-12', 'de')}.`,
@@ -610,7 +610,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           `**Docling:** dernière mise à jour en amont ${formatDisplayDate('2026-11-15', 'fr')}.`,
           `**Marker:** dernière mise à jour en amont ${formatDisplayDate('2026-11-14', 'fr')}.`,
-          `**MinerU:** dernière mise à jour en amont ${formatDisplayDate('2026-11-13', 'fr')}.`,
+          `**MinerU:** dernière mise à jour en amont ${formatDisplayDate('2026-12-18', 'fr')}.`,
           `**Nutrient:** dernière mise à jour en amont ${formatDisplayDate('2026-11-15', 'fr')}.`,
           `**OpenDataLoader PDF:** dernière mise à jour en amont ${formatDisplayDate('2026-11-14', 'fr')}.`,
           `**ReadAnyDoc:** dernière mise à jour en amont ${formatDisplayDate('2026-12-12', 'fr')}.`,
@@ -835,7 +835,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           `**Docling:** 最終アップストリーム更新 ${formatDisplayDate('2026-11-15', 'ja')}.`,
           `**Marker:** 最終アップストリーム更新 ${formatDisplayDate('2026-11-14', 'ja')}.`,
-          `**MinerU:** 最終アップストリーム更新 ${formatDisplayDate('2026-11-13', 'ja')}.`,
+          `**MinerU:** 最終アップストリーム更新 ${formatDisplayDate('2026-12-18', 'ja')}.`,
           `**Nutrient:** 最終アップストリーム更新 ${formatDisplayDate('2026-11-15', 'ja')}.`,
           `**OpenDataLoader PDF:** 最終アップストリーム更新 ${formatDisplayDate('2026-11-14', 'ja')}.`,
           `**ReadAnyDoc:** 最終アップストリーム更新 ${formatDisplayDate('2026-12-12', 'ja')}.`,
@@ -1060,7 +1060,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           `**Docling:** 最近一次上游更新 ${formatDisplayDate('2026-11-15', 'zh')}.`,
           `**Marker:** 最近一次上游更新 ${formatDisplayDate('2026-11-14', 'zh')}.`,
-          `**MinerU:** 最近一次上游更新 ${formatDisplayDate('2026-11-13', 'zh')}.`,
+          `**MinerU:** 最近一次上游更新 ${formatDisplayDate('2026-12-18', 'zh')}.`,
           `**Nutrient:** 最近一次上游更新 ${formatDisplayDate('2026-11-15', 'zh')}.`,
           `**OpenDataLoader PDF:** 最近一次上游更新 ${formatDisplayDate('2026-11-14', 'zh')}.`,
           `**ReadAnyDoc:** 最近一次上游更新 ${formatDisplayDate('2026-12-12', 'zh')}.`,
@@ -1285,7 +1285,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           `**Docling:** última actualización upstream ${formatDisplayDate('2026-11-15', 'es')}.`,
           `**Marker:** última actualización upstream ${formatDisplayDate('2026-11-14', 'es')}.`,
-          `**MinerU:** última actualización upstream ${formatDisplayDate('2026-11-13', 'es')}.`,
+          `**MinerU:** última actualización upstream ${formatDisplayDate('2026-12-18', 'es')}.`,
           `**Nutrient:** última actualización upstream ${formatDisplayDate('2026-11-15', 'es')}.`,
           `**OpenDataLoader PDF:** última actualización upstream ${formatDisplayDate('2026-11-14', 'es')}.`,
           `**ReadAnyDoc:** última actualización upstream ${formatDisplayDate('2026-12-12', 'es')}.`,
@@ -1510,7 +1510,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           `**Docling:** última atualização upstream ${formatDisplayDate('2026-11-15', 'pt')}.`,
           `**Marker:** última atualização upstream ${formatDisplayDate('2026-11-14', 'pt')}.`,
-          `**MinerU:** última atualização upstream ${formatDisplayDate('2026-11-13', 'pt')}.`,
+          `**MinerU:** última atualização upstream ${formatDisplayDate('2026-12-18', 'pt')}.`,
           `**Nutrient:** última atualização upstream ${formatDisplayDate('2026-11-15', 'pt')}.`,
           `**OpenDataLoader PDF:** última atualização upstream ${formatDisplayDate('2026-11-14', 'pt')}.`,
           `**ReadAnyDoc:** última atualização upstream ${formatDisplayDate('2026-12-12', 'pt')}.`,
@@ -1735,7 +1735,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           `**Docling:** آخر تحديث من المصدر ${formatDisplayDate('2026-11-15', 'ar')}.`,
           `**Marker:** آخر تحديث من المصدر ${formatDisplayDate('2026-11-14', 'ar')}.`,
-          `**MinerU:** آخر تحديث من المصدر ${formatDisplayDate('2026-11-13', 'ar')}.`,
+          `**MinerU:** آخر تحديث من المصدر ${formatDisplayDate('2026-12-18', 'ar')}.`,
           `**Nutrient:** آخر تحديث من المصدر ${formatDisplayDate('2026-11-15', 'ar')}.`,
           `**OpenDataLoader PDF:** آخر تحديث من المصدر ${formatDisplayDate('2026-11-14', 'ar')}.`,
           `**ReadAnyDoc:** آخر تحديث من المصدر ${formatDisplayDate('2026-12-12', 'ar')}.`,
@@ -1960,7 +1960,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           `**Docling:** 마지막 업스트림 업데이트 ${formatDisplayDate('2026-11-15', 'ko')}.`,
           `**Marker:** 마지막 업스트림 업데이트 ${formatDisplayDate('2026-11-14', 'ko')}.`,
-          `**MinerU:** 마지막 업스트림 업데이트 ${formatDisplayDate('2026-11-13', 'ko')}.`,
+          `**MinerU:** 마지막 업스트림 업데이트 ${formatDisplayDate('2026-12-18', 'ko')}.`,
           `**Nutrient:** 마지막 업스트림 업데이트 ${formatDisplayDate('2026-11-15', 'ko')}.`,
           `**OpenDataLoader PDF:** 마지막 업스트림 업데이트 ${formatDisplayDate('2026-11-14', 'ko')}.`,
           `**ReadAnyDoc:** 마지막 업스트림 업데이트 ${formatDisplayDate('2026-12-12', 'ko')}.`,
