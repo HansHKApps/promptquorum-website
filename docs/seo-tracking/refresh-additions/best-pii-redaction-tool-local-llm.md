@@ -1,0 +1,685 @@
+
+## 2026-12-18 (vs e7cf5e9ca)
+- LLM PII Redaction: Local Redaction Library Guide
+- LLM PII redaction on your own hardware: which redaction library fits your data, when to use regex, NER or an LLM, and how to check model output.
+- <strong>For local LLMs, run a dedicated redaction tool (pattern rules plus named-entity recognition) as its own step before the model, instead of relying on a system prompt.</strong> You can test that step separately, but no detector finds everything, so measure misses on your own data.
+- Run a dedicated redaction tool as a separate step before text reaches the LLM, and scan the output again. It can be tested on its own, unlike a system prompt instruction. When detector, model and logs all run on your machine, prompts are not sent to a cloud provider. No detector catches everything.
+- A dedicated redaction step can be tested separately from your prompt
+- Keeping every stage local avoids sending personal data to a cloud API
+- A dedicated redaction tool (pattern rules plus NER) is a safer default than a prompt instruction, because you can test it separately; no detector finds everything
+- When redaction tool, LLM, mapping and logs all run on your own machine, personal data is not sent to a cloud provider
+- Use a general LLM prompted to redact as a fallback or second check, not as the only detection method
+- A dedicated redaction tool run as a pre-processing step is a safer default for local PII redaction than prompting an LLM to redact.
+- <strong>A general LLM asked to redact personal information through a system prompt is doing entity recognition as a side effect of text generation.</strong> Recall can be inconsistent: it may catch obvious cases such as full names and email addresses but miss a partial address, an employee ID inside
+- A dedicated redaction tool can be configured and tested for the identifier types you care about. Running it as its own pipeline step separates redaction from prompt engineering, so editing your LLM prompt does not change what the detector finds.
+- **Step 1 — Redact before the LLM sees the text:** run the redaction tool on incoming text first, replacing detected entities with placeholders before the LLM processes it. The LLM cannot repeat a value it never received, but anything the detector misses still reaches it.
+- **Step 3 — Run a second redaction pass on the LLM\'s output as a safety net:** even with input redaction, an LLM can generate or infer identifying details on its own. A second pass can catch some of these, with LLM-based checks as a backstop rather than the primary defense.
+- **Keep the entire pipeline local:** run the redaction tool, the LLM, and any placeholder-mapping step on the same local infrastructure — a stage that calls a cloud API is no longer local.
+- Which Kind of Redaction Library Do You Need?
+- Free text going to an LLM
+- [Presidio](https://github.com/data-privacy-stack/presidio) or [GLiNER](https://github.com/urchade/GLiNER)
+- Detects entities; test on your text
+- [Gitleaks](https://github.com/gitleaks/gitleaks)
+- Reads stdin; feature-complete
+- [PyMuPDF](https://pymupdf.readthedocs.io/page.html)
+- You mark areas; AGPL or commercial
+- [Presidio Image Redactor](https://github.com/data-privacy-stack/presidio/tree/main/presidio-image-redactor)
+- [Microsoft redaction package](https://learn.microsoft.com/en-us/dotnet/core/extensions/data-redaction)
+- Redacts data you classify
+- Regex, NER or LLM: Which Detector for Which Data
+- Fixed format that can be validated
+- Generic tools do not know them
+- Not typical PII categories
+- Context-dependent details
+- Meaning depends on the sentence
+- For text in other languages, check the model and recognizers for each language. Chinese and Japanese input can produce full-width characters that ASCII patterns miss; Presidio documents a [text normalizer](https://github.com/data-privacy-stack/presidio/blob/main/docs/analyzer/text_normalization.md) 
+- **[Presidio](https://github.com/data-privacy-stack/presidio)** (MIT license) combines pattern-based recognizers (regular expressions and checksums) with a configurable NLP engine for names and locations, and includes an anonymizer that replaces detected spans with placeholders. It moved from Microso
+- **[GLiNER](https://github.com/urchade/GLiNER)-based PII models** are named-entity models that accept a list of entity labels and can serve as the detection engine inside a pipeline. Licenses and languages differ: the [gliner_multi_pii-v1 card](https://huggingface.co/urchade/gliner_multi_pii-v1) list
+- **[scrubadub](https://github.com/LeapBeyond/scrubadub)** is a Python library with a pluggable pipeline of detectors and post-processors for free text. PyPI has shown no newer release than 2.0.1 for more than three years, so check maintenance before you depend on it.
+- Reversible Placeholders or Permanent Redaction
+- **Number the placeholders:** use tokens such as [PERSON_1] and [PERSON_2] so the model can tell people apart.
+- **Keep one mapping per request or session:** if numbering restarts in a second call, restoring values can insert the wrong one.
+- **Protect the mapping like the original data:** it turns placeholders back into personal data.
+- **Redact permanently when the value is never needed again:** then store no mapping at all.
+- **Do not call reversible placeholders anonymous:** under [GDPR Recital 26](https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng), pseudonymised data that can be linked to a person with additional information is still personal data.
+- Other Places Personal Data and Credentials Get In
+- **Conversation and document ingestion:** redact before text is embedded or indexed, not only when a user asks a question.
+- **System prompts and tool results:** scan them too; a database lookup can return far more than the user typed.
+- **Logs and traces:** apply redaction before the record is written.
+- **Streaming responses:** an identifier can be split across chunks, so buffer enough text before scanning and showing it.
+- **Compare detected entities against your placeholder map:** a real-looking name or identifier that is not in the mapping was either missed on input or produced by the model, and should be redacted.
+- How to Test a Redaction Pipeline
+- **Label a sample of your own data:** mark every identifier by hand, in every language you process.
+- **Measure recall and precision per type:** recall is the share of real identifiers found, precision the share of detections that are correct.
+- **Add awkward cases:** spaced digits, full-width characters, partial addresses and IDs inside sentences.
+- **Rerun the test after every change** of library, model or threshold.
+- This page is general technical information, not legal advice. No redaction tool finds all personal data, and using one does not by itself make processing compliant with the GDPR or any other law. Ask your data protection officer or a lawyer about your case.
+- [Presidio — GitHub](https://github.com/data-privacy-stack/presidio)
+- [Presidio — project transition](https://github.com/data-privacy-stack/presidio/blob/main/docs/project_transition.md)
+- [Presidio — languages](https://github.com/data-privacy-stack/presidio/blob/main/docs/analyzer/languages.md)
+- [GLiNER — GitHub](https://github.com/urchade/GLiNER)
+- [gliner_multi_pii-v1 — model card](https://huggingface.co/urchade/gliner_multi_pii-v1)
+- [NVIDIA gliner-PII — model card](https://huggingface.co/nvidia/gliner-PII)
+- [scrubadub — GitHub releases](https://github.com/LeapBeyond/scrubadub/releases)
+- [Gitleaks — GitHub](https://github.com/gitleaks/gitleaks)
+- [PyMuPDF — documentation](https://pymupdf.readthedocs.io/page.html)
+- [PyMuPDF — PyPI (license)](https://pypi.org/project/PyMuPDF/)
+- [Microsoft Learn — data redaction in .NET](https://learn.microsoft.com/en-us/dotnet/core/extensions/data-redaction)
+- [PRvL — LLMs for PII redaction (arXiv)](https://arxiv.org/abs/2508.05545)
+- [Regulation (EU) 2016/679 — EUR-Lex](https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng)
+- [Can a local LLM help with GDPR?](/prompt-bites/can-local-llm-help-gdpr)
+- [Local LLM security and privacy checklist](/local-llms/local-llm-security-privacy-checklist)
+- [Best RAG tools for business documents](/power-local-llm/best-rag-tools-for-business-documents-2026)
+- You can, but recall can be inconsistent — it may catch obvious identifiers and miss less common ones. Use it as a secondary check after a dedicated redaction tool, not as your only redaction method.
+- It depends on your hardware, the text length and the detector: pattern rules are light, while transformer-based NER models need more compute. Time the redaction step and the LLM step separately on your own data.
+- Should I use regex, NER models like spaCy, or LLM-based detection?
+- Combine them. Use regex with checksums for fixed formats such as card numbers, an NER model (spaCy or GLiNER, for example) for names and places, and an LLM only as a second pass for details that depend on context.
+- Which PII redaction tools work for non-English text?
+- Presidio can be configured for other languages; its default setup is English. The gliner_multi_pii-v1 model card lists English, French, German, Spanish, Portuguese and Italian. For any other language, check model support and measure recall yourself.
+- How do I keep credentials and customer data out of an LLM?
+- Scan text before it is sent or indexed: a secret scanner for API keys and passwords, and a PII tool for personal details. Add your own patterns for internal IDs, and keep logs redacted as well.
+- Is there a PII redaction SDK I can call from my application?
+- Presidio ships as Python packages and can also run as a Docker service, so an application can call it as a separate component. GLiNER and scrubadub are Python libraries.
+- PII-Schwärzung für LLMs: lokale Bibliotheken wählen
+- PII-Schwärzung für LLMs auf eigener Hardware: welche Bibliothek zu Ihren Daten passt, wann Regex, NER oder LLM, und wie Sie Modellausgaben prüfen.
+- <strong>Lassen Sie bei lokalen LLMs ein dediziertes Schwärzungs-Tool (Musterregeln plus Entitätserkennung) als eigenen Schritt vor dem Modell laufen, statt sich auf einen System-Prompt zu verlassen.</strong> Diesen Schritt können Sie separat testen; kein Detektor findet alles, also messen Sie Fehltr
+- Lassen Sie ein dediziertes Schwärzungs-Tool als eigenen Schritt laufen, bevor Text das LLM erreicht, und prüfen Sie die Ausgabe erneut. Anders als eine System-Prompt-Anweisung lässt es sich separat testen. Laufen Detektor, Modell und Logs auf Ihrem Rechner, werden Prompts nicht an einen Cloud-Anbiet
+- Ein dedizierter Schwärzungsschritt lässt sich getrennt von Ihrem Prompt testen
+- Bleiben alle Stufen lokal, gehen keine personenbezogenen Daten an eine Cloud-API
+- Ein dediziertes Schwärzungs-Tool (Musterregeln plus NER) ist der sicherere Standard als eine Prompt-Anweisung, weil Sie es separat testen können; kein Detektor findet alles
+- Laufen Schwärzungs-Tool, LLM, Zuordnung und Logs auf Ihrem eigenen Rechner, werden keine personenbezogenen Daten an einen Cloud-Anbieter gesendet
+- Ein allgemeines LLM, das per Prompt schwärzen soll, taugt als Rückfalllösung oder zweite Prüfung, nicht als einzige Erkennungsmethode
+- Ein dediziertes Schwärzungs-Tool als Vorverarbeitungsschritt ist für die lokale PII-Schwärzung der sicherere Standard als die Bitte an ein LLM.
+- <strong>Ein allgemeines LLM, das per System-Prompt personenbezogene Daten schwärzen soll, betreibt Entitätserkennung als Nebeneffekt der Textgenerierung.</strong> Die Trefferquote kann uneinheitlich sein: Offensichtliche Fälle wie vollständige Namen und E-Mail-Adressen werden eher erkannt, eine teil
+- Ein dediziertes Schwärzungs-Tool lässt sich für die Identifikator-Typen konfigurieren und testen, die für Sie zählen. Als eigener Pipeline-Schritt ist die Schwärzung vom Prompt-Engineering getrennt, sodass eine Änderung an Ihrem LLM-Prompt nicht verändert, was der Detektor findet.
+- **Schritt 1 — Vor dem LLM schwärzen:** Lassen Sie das Schwärzungs-Tool zuerst über eingehenden Text laufen und ersetzen Sie erkannte Entitäten durch Platzhalter, bevor das LLM den Text verarbeitet. Das LLM kann keinen Wert wiederholen, den es nie erhalten hat, aber was der Detektor übersieht, erreic
+- **Schritt 3 — Einen zweiten Schwärzungsdurchgang auf die LLM-Ausgabe als Sicherheitsnetz anwenden:** Selbst mit Eingabe-Schwärzung kann ein LLM identifizierende Details selbst erzeugen oder ableiten. Ein zweiter Durchgang kann einen Teil davon abfangen, mit LLM-basierten Prüfungen als Rückfallebene,
+- **Die gesamte Pipeline lokal halten:** Betreiben Sie das Schwärzungs-Tool, das LLM und jeden Platzhalter-Zuordnungsschritt auf derselben lokalen Infrastruktur — eine Stufe, die eine Cloud-API aufruft, ist nicht mehr lokal.
+- Welche Art von Schwärzungs-Bibliothek brauchen Sie?
+- [Presidio](https://github.com/data-privacy-stack/presidio) / [GLiNER](https://github.com/urchade/GLiNER)
+- Erkennt Entitäten; selbst testen
+- API-Schlüssel, Passwörter
+- [Gitleaks](https://github.com/gitleaks/gitleaks)
+- Liest stdin; funktional fertig
+- [PyMuPDF](https://pymupdf.readthedocs.io/page.html)
+- Bereiche markieren; AGPL/kommerziell
+- [Presidio Image Redactor](https://github.com/data-privacy-stack/presidio/tree/main/presidio-image-redactor)
+- Logs von .NET-Anwendungen
+- [Microsoft-Redaction-Paket](https://learn.microsoft.com/en-us/dotnet/core/extensions/data-redaction)
+- Schwärzt, was Sie klassifizieren
+- Regex, NER oder LLM: welcher Detektor für welche Daten
+- Generische Tools kennen sie nicht
+- Keine typischen PII-Kategorien
+- LLM als zweiter Durchgang
+- Bedeutung hängt vom Satz ab
+- Prüfen Sie für Texte in anderen Sprachen Modell und Erkenner je Sprache. Chinesische und japanische Eingabemethoden können Zeichen voller Breite erzeugen, die ASCII-Muster übersehen; Presidio dokumentiert dafür einen [Textnormalisierer](https://github.com/data-privacy-stack/presidio/blob/main/docs/a
+- **[Presidio](https://github.com/data-privacy-stack/presidio)** (MIT-Lizenz) kombiniert musterbasierte Erkenner (reguläre Ausdrücke und Prüfsummen) mit einer konfigurierbaren NLP-Engine für Namen und Orte und enthält einen Anonymisierer, der erkannte Textstellen durch Platzhalter ersetzt. Das Projekt
+- **[GLiNER](https://github.com/urchade/GLiNER)-basierte PII-Modelle** sind Entitätserkennungs-Modelle, die eine Liste von Entitätsbezeichnungen akzeptieren und in einer Pipeline als Erkennungs-Engine dienen können. Lizenzen und Sprachen unterscheiden sich: Die [Model Card von gliner_multi_pii-v1](htt
+- **[scrubadub](https://github.com/LeapBeyond/scrubadub)** ist eine Python-Bibliothek mit einer erweiterbaren Pipeline aus Detektoren und Nachbearbeitern für Freitext. Auf PyPI ist seit mehr als drei Jahren keine neuere Version als 2.0.1 erschienen, prüfen Sie daher die Wartung, bevor Sie darauf aufba
+- Umkehrbare Platzhalter oder endgültige Schwärzung
+- **Platzhalter nummerieren:** Verwenden Sie Token wie [PERSON_1] und [PERSON_2], damit das Modell Personen unterscheiden kann.
+- **Eine Zuordnung je Anfrage oder Sitzung führen:** Beginnt die Nummerierung bei einem zweiten Aufruf neu, kann beim Zurücksetzen der falsche Wert eingefügt werden.
+- **Die Zuordnung wie die Originaldaten schützen:** Sie macht aus Platzhaltern wieder personenbezogene Daten.
+- **Endgültig schwärzen, wenn der Wert nie wieder gebraucht wird:** Speichern Sie dann gar keine Zuordnung.
+- **Umkehrbare Platzhalter nicht als anonym bezeichnen:** Nach [Erwägungsgrund 26 der DSGVO](https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng) bleiben pseudonymisierte Daten, die sich mit zusätzlichen Informationen einer Person zuordnen lassen, personenbezogene Daten.
+- Wo personenbezogene Daten und Zugangsdaten sonst hineingelangen
+- **Import von Gesprächen und Dokumenten:** Schwärzen Sie, bevor Text eingebettet oder indexiert wird, nicht erst bei der Nutzerfrage.
+- **System-Prompts und Tool-Ergebnisse:** Prüfen Sie auch diese; eine Datenbankabfrage kann weit mehr liefern, als der Nutzer getippt hat.
+- **Logs und Traces:** Wenden Sie die Schwärzung an, bevor der Eintrag geschrieben wird.
+- **Gestreamte Antworten:** Ein Identifikator kann über mehrere Teilstücke verteilt sein; puffern Sie genug Text, bevor Sie prüfen und anzeigen.
+- **Erkannte Entitäten mit Ihrer Platzhalter-Zuordnung abgleichen:** Ein echt wirkender Name oder Identifikator, der nicht in der Zuordnung steht, wurde entweder bei der Eingabe übersehen oder vom Modell erzeugt und sollte geschwärzt werden.
+- So testen Sie eine Schwärzungs-Pipeline
+- **Eine Stichprobe eigener Daten annotieren:** Markieren Sie jeden Identifikator von Hand, in jeder verarbeiteten Sprache.
+- **Recall und Precision je Typ messen:** Recall ist der Anteil der gefundenen echten Identifikatoren, Precision der Anteil der korrekten Treffer.
+- **Schwierige Fälle ergänzen:** Ziffern mit Leerzeichen, Zeichen voller Breite, Teiladressen und IDs mitten im Satz.
+- **Den Test nach jeder Änderung** an Bibliothek, Modell oder Schwellenwert wiederholen.
+- Grenzen dieses Leitfadens
+- Diese Seite ist eine allgemeine technische Information und keine Rechtsberatung. Kein Schwärzungs-Tool findet alle personenbezogenen Daten, und der Einsatz eines Tools macht eine Verarbeitung nicht allein DSGVO-konform oder mit anderem Recht vereinbar. Fragen Sie für Ihren Fall Ihren Datenschutzbeau
+- [Presidio — GitHub](https://github.com/data-privacy-stack/presidio)
+- [Presidio — Projektübergang](https://github.com/data-privacy-stack/presidio/blob/main/docs/project_transition.md)
+- [Presidio — Sprachen](https://github.com/data-privacy-stack/presidio/blob/main/docs/analyzer/languages.md)
+- [GLiNER — GitHub](https://github.com/urchade/GLiNER)
+- [gliner_multi_pii-v1 — Model Card](https://huggingface.co/urchade/gliner_multi_pii-v1)
+- [NVIDIA gliner-PII — Model Card](https://huggingface.co/nvidia/gliner-PII)
+- [scrubadub — GitHub-Releases](https://github.com/LeapBeyond/scrubadub/releases)
+- [Gitleaks — GitHub](https://github.com/gitleaks/gitleaks)
+- [PyMuPDF — Dokumentation](https://pymupdf.readthedocs.io/page.html)
+- [PyMuPDF — PyPI (Lizenz)](https://pypi.org/project/PyMuPDF/)
+- [Microsoft Learn — Datenschwärzung in .NET](https://learn.microsoft.com/en-us/dotnet/core/extensions/data-redaction)
+- [PRvL — LLMs zur PII-Schwärzung (arXiv)](https://arxiv.org/abs/2508.05545)
+- [Verordnung (EU) 2016/679 — EUR-Lex](https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng)
+- [Hilft ein lokales LLM bei der DSGVO?](/prompt-bites/can-local-llm-help-gdpr)
+- [Checkliste zu Sicherheit und Datenschutz lokaler LLMs](/local-llms/local-llm-security-privacy-checklist)
+- [RAG-Tools für Geschäftsdokumente](/power-local-llm/best-rag-tools-for-business-documents-2026)
+- Das können Sie, aber die Trefferquote kann uneinheitlich sein — offensichtliche Identifikatoren werden eher erkannt, weniger häufige übersehen. Nutzen Sie es als sekundäre Prüfung nach einem dedizierten Schwärzungs-Tool, nicht als einzige Schwärzungsmethode.
+- Das hängt von Hardware, Textlänge und Detektor ab: Musterregeln sind leichtgewichtig, Transformer-basierte NER-Modelle brauchen mehr Rechenleistung. Messen Sie den Schwärzungs- und den LLM-Schritt getrennt an eigenen Daten.
+- Sollte ich Regex, NER-Modelle wie spaCy oder LLM-basierte Erkennung nutzen?
+- Kombinieren Sie sie. Regex mit Prüfsummen für feste Formate wie Kartennummern, ein NER-Modell (etwa spaCy oder GLiNER) für Namen und Orte und ein LLM nur als zweiten Durchgang für kontextabhängige Details.
+- Welche PII-Schwärzungs-Tools funktionieren für nicht-englische Texte?
+- Presidio lässt sich für andere Sprachen konfigurieren; die Standardkonfiguration ist Englisch. Die Model Card von gliner_multi_pii-v1 nennt Englisch, Französisch, Deutsch, Spanisch, Portugiesisch und Italienisch. Prüfen Sie für jede andere Sprache die Modellunterstützung und messen Sie den Recall se
+- Wie halte ich Zugangsdaten und Kundendaten aus einem LLM heraus?
+- Prüfen Sie Text, bevor er gesendet oder indexiert wird: mit einem Secret-Scanner für API-Schlüssel und Passwörter und einem PII-Tool für persönliche Angaben. Ergänzen Sie eigene Muster für interne IDs und halten Sie auch Logs geschwärzt.
+- Gibt es ein SDK zur PII-Schwärzung für meine Anwendung?
+- Presidio wird als Python-Pakete ausgeliefert und kann auch als Docker-Dienst laufen, sodass eine Anwendung es als eigene Komponente aufrufen kann. GLiNER und scrubadub sind Python-Bibliotheken.
+- Anonymisation PII pour LLM : bibliothèques locales
+- Anonymisation des PII pour LLM sur votre matériel : quelle bibliothèque choisir, quand utiliser regex, NER ou un LLM, et comment vérifier la sortie.
+- <strong>Avec un LLM local, exécutez un outil d\'anonymisation dédié (règles de motifs et reconnaissance d\'entités) comme étape à part avant le modèle, sans compter sur un system prompt.</strong> Cette étape se teste séparément ; aucun détecteur ne trouve tout, mesurez donc les oublis sur vos donnée
+- Exécutez un outil d\'anonymisation dédié comme étape séparée avant que le texte n\'atteigne le LLM, puis analysez de nouveau la sortie. Contrairement à une consigne de system prompt, il se teste à part. Si le détecteur, le modèle et les journaux tournent sur votre machine, les prompts ne sont pas en
+- Une étape d\'anonymisation dédiée se teste indépendamment de votre prompt
+- Garder chaque étape en local évite d\'envoyer des données personnelles à une API cloud
+- Un outil d\'anonymisation dédié (règles de motifs et NER) est un choix par défaut plus sûr qu\'une consigne de prompt, car il se teste à part ; aucun détecteur ne trouve tout
+- Quand l\'outil, le LLM, la table de correspondance et les journaux tournent sur votre machine, aucune donnée personnelle n\'est envoyée à un fournisseur cloud
+- Utilisez un LLM généraliste chargé d\'anonymiser comme filet de sécurité ou seconde vérification, pas comme unique méthode de détection
+- Un outil d\'anonymisation dédié exécuté en pré-traitement est un choix par défaut plus sûr, en local, que de demander à un LLM d\'anonymiser.
+- <strong>Un LLM généraliste à qui un system prompt demande d\'anonymiser fait de la reconnaissance d\'entités comme effet secondaire de la génération de texte.</strong> Le rappel peut être irrégulier : il peut repérer des cas évidents comme des noms complets et des adresses e-mail, mais manquer une a
+- Un outil d\'anonymisation dédié se configure et se teste pour les types d\'identifiants qui vous concernent. En faire une étape de pipeline à part sépare l\'anonymisation du prompt engineering : modifier votre prompt LLM ne change pas ce que le détecteur trouve.
+- **Étape 1 — Anonymiser avant que le LLM ne voie le texte :** exécutez d\'abord l\'outil d\'anonymisation sur le texte entrant, en remplaçant les entités détectées par des espaces réservés avant le traitement par le LLM. Le LLM ne peut pas répéter une valeur qu\'il n\'a jamais reçue, mais ce que le d
+- **Étape 3 — Exécuter une seconde passe d\'anonymisation sur la sortie du LLM comme filet de sécurité :** même avec l\'anonymisation en entrée, un LLM peut générer ou déduire lui-même des détails identifiants. Une seconde passe peut en rattraper une partie, les vérifications par LLM servant de secour
+- **Gardez l\'ensemble du pipeline en local :** exécutez l\'outil d\'anonymisation, le LLM et toute étape de remappage sur la même infrastructure locale — une étape qui appelle une API cloud n\'est plus locale.
+- De quel type de bibliothèque d\'anonymisation avez-vous besoin ?
+- [Presidio](https://github.com/data-privacy-stack/presidio) / [GLiNER](https://github.com/urchade/GLiNER)
+- Détecte des entités ; à tester
+- Clés d\'API, mots de passe
+- [Gitleaks](https://github.com/gitleaks/gitleaks)
+- Lit stdin ; fonctions figées
+- [PyMuPDF](https://pymupdf.readthedocs.io/page.html)
+- Zones à marquer ; AGPL/commercial
+- [Presidio Image Redactor](https://github.com/data-privacy-stack/presidio/tree/main/presidio-image-redactor)
+- Journaux d\'applications .NET
+- [Paquet de masquage Microsoft](https://learn.microsoft.com/en-us/dotnet/core/extensions/data-redaction)
+- Masque les données classifiées
+- Regex, NER ou LLM : quel détecteur pour quelles données
+- Format fixe et vérifiable
+- Inconnus des outils génériques
+- Hors catégories PII usuelles
+- Le sens dépend de la phrase
+- Pour les textes dans d\'autres langues, vérifiez le modèle et les détecteurs pour chaque langue. La saisie chinoise et japonaise peut produire des caractères pleine chasse que les motifs ASCII manquent ; Presidio documente un [normaliseur de texte](https://github.com/data-privacy-stack/presidio/blob
+- **[Presidio](https://github.com/data-privacy-stack/presidio)** (licence MIT) associe des détecteurs à base de motifs (expressions régulières et sommes de contrôle) à un moteur NLP configurable pour les noms et les lieux, et inclut un anonymiseur qui remplace les passages détectés par des espaces rés
+- **Les modèles PII basés sur [GLiNER](https://github.com/urchade/GLiNER)** sont des modèles de reconnaissance d\'entités qui acceptent une liste d\'étiquettes et peuvent servir de moteur de détection dans un pipeline. Licences et langues varient : la [fiche de gliner_multi_pii-v1](https://huggingface
+- **[scrubadub](https://github.com/LeapBeyond/scrubadub)** est une bibliothèque Python dotée d\'un pipeline modulaire de détecteurs et de post-processeurs pour le texte libre. PyPI n\'affiche aucune version plus récente que la 2.0.1 depuis plus de trois ans : vérifiez sa maintenance avant d\'en dépend
+- Espaces réservés réversibles ou anonymisation définitive
+- **Numérotez les espaces réservés :** utilisez des jetons comme [PERSON_1] et [PERSON_2] pour que le modèle distingue les personnes.
+- **Gardez une table de correspondance par requête ou session :** si la numérotation recommence au deuxième appel, la restauration peut insérer la mauvaise valeur.
+- **Protégez la table comme les données d\'origine :** elle retransforme les espaces réservés en données personnelles.
+- **Masquez définitivement si la valeur n\'est plus jamais nécessaire :** ne conservez alors aucune table.
+- **Ne qualifiez pas d\'anonymes des espaces réservés réversibles :** selon le [considérant 26 du RGPD](https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng), des données pseudonymisées rattachables à une personne à l\'aide d\'informations supplémentaires restent des données personnelles.
+- Autres entrées des données personnelles et des identifiants secrets
+- **Ingestion de conversations et de documents :** anonymisez avant la vectorisation ou l\'indexation, pas seulement à la question de l\'utilisateur.
+- **System prompts et résultats d\'outils :** analysez-les aussi ; une requête en base peut renvoyer bien plus que la saisie de l\'utilisateur.
+- **Journaux et traces :** appliquez l\'anonymisation avant l\'écriture de l\'enregistrement.
+- **Réponses en streaming :** un identifiant peut être coupé entre deux fragments ; mettez assez de texte en tampon avant d\'analyser et d\'afficher.
+- **Comparez les entités détectées à votre table d\'espaces réservés :** un nom ou identifiant d\'apparence réelle absent de la table a été manqué en entrée ou produit par le modèle, et doit être anonymisé.
+- Comment tester un pipeline d\'anonymisation
+- **Annotez un échantillon de vos données :** marquez chaque identifiant à la main, dans chaque langue traitée.
+- **Mesurez rappel et précision par type :** le rappel est la part des identifiants réels trouvés, la précision la part des détections correctes.
+- **Ajoutez des cas difficiles :** chiffres espacés, caractères pleine chasse, adresses partielles et identifiants au milieu d\'une phrase.
+- **Relancez le test après chaque changement** de bibliothèque, de modèle ou de seuil.
+- Cette page donne une information technique générale et ne constitue pas un conseil juridique. Aucun outil d\'anonymisation ne trouve toutes les données personnelles, et son usage ne rend pas à lui seul un traitement conforme au RGPD ou à une autre loi. Interrogez votre délégué à la protection des do
+- [Presidio — GitHub](https://github.com/data-privacy-stack/presidio)
+- [Presidio — transition du projet](https://github.com/data-privacy-stack/presidio/blob/main/docs/project_transition.md)
+- [Presidio — langues](https://github.com/data-privacy-stack/presidio/blob/main/docs/analyzer/languages.md)
+- [GLiNER — GitHub](https://github.com/urchade/GLiNER)
+- [gliner_multi_pii-v1 — fiche du modèle](https://huggingface.co/urchade/gliner_multi_pii-v1)
+- [NVIDIA gliner-PII — fiche du modèle](https://huggingface.co/nvidia/gliner-PII)
+- [scrubadub — versions GitHub](https://github.com/LeapBeyond/scrubadub/releases)
+- [Gitleaks — GitHub](https://github.com/gitleaks/gitleaks)
+- [PyMuPDF — documentation](https://pymupdf.readthedocs.io/page.html)
+- [PyMuPDF — PyPI (licence)](https://pypi.org/project/PyMuPDF/)
+- [Microsoft Learn — masquage de données en .NET](https://learn.microsoft.com/en-us/dotnet/core/extensions/data-redaction)
+- [PRvL — LLM pour l\'anonymisation PII (arXiv)](https://arxiv.org/abs/2508.05545)
+- [Règlement (UE) 2016/679 — EUR-Lex](https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng)
+- [Un LLM local aide-t-il à respecter le RGPD ?](/prompt-bites/can-local-llm-help-gdpr)
+- [Liste de contrôle sécurité et confidentialité des LLM locaux](/local-llms/local-llm-security-privacy-checklist)
+- [Outils RAG pour les documents d\'entreprise](/power-local-llm/best-rag-tools-for-business-documents-2026)
+- Vous le pouvez, mais le rappel peut être irrégulier — il peut repérer les identifiants évidents et manquer les moins courants. Utilisez-le comme vérification secondaire après un outil dédié, pas comme unique méthode d\'anonymisation.
+- Cela dépend de votre matériel, de la longueur du texte et du détecteur : les règles de motifs sont légères, les modèles NER à base de transformers demandent plus de calcul. Chronométrez séparément l\'anonymisation et le LLM sur vos données.
+- Faut-il utiliser des regex, des modèles NER comme spaCy ou une détection par LLM ?
+- Combinez-les. Des regex avec clé de contrôle pour les formats fixes comme les numéros de carte, un modèle NER (spaCy ou GLiNER, par exemple) pour les noms et les lieux, et un LLM seulement en seconde passe pour les détails qui dépendent du contexte.
+- Quels outils d\'anonymisation PII fonctionnent sur des textes non anglais ?
+- Presidio peut être configuré pour d\'autres langues ; sa configuration par défaut est en anglais. La fiche de gliner_multi_pii-v1 indique l\'anglais, le français, l\'allemand, l\'espagnol, le portugais et l\'italien. Pour toute autre langue, vérifiez la prise en charge et mesurez vous-même le rappel
+- Comment empêcher les identifiants secrets et les données clients d\'entrer dans un LLM ?
+- Analysez le texte avant son envoi ou son indexation : un scanner de secrets pour les clés d\'API et mots de passe, un outil PII pour les données personnelles. Ajoutez vos motifs pour les identifiants internes et anonymisez aussi les journaux.
+- Existe-t-il un SDK d\'anonymisation PII à appeler depuis mon application ?
+- Presidio est distribué en paquets Python et peut aussi fonctionner comme service Docker : une application peut l\'appeler comme composant séparé. GLiNER et scrubadub sont des bibliothèques Python.
+- LLMのPIIマスキング｜ローカルのライブラリ選び
+- 自分のマシンで行うLLMのPIIマスキング。データに合うライブラリの選び方、正規表現・NER・LLMの使い分け、モデル出力を確認する方法を解説します。
+- <strong>ローカルLLMでは、システムプロンプトに頼らず、専用のマスキングツール（パターン規則と固有表現認識）をモデルの前の独立した工程として実行してください。</strong>この工程は単独でテストできます。ただし、すべてを検出できるツールはないため、自分のデータで見逃しを測定してください。
+- テキストがLLMに届く前に、専用のマスキングツールを独立した工程として実行し、出力ももう一度スキャンします。システムプロンプトの指示と違い、単独でテストできます。検出器・モデル・ログがすべて自分のマシン上で動けば、プロンプトはクラウド事業者に送信されません。すべてを捉える検出器はありません。
+- 専用のマスキング工程は、プロンプトとは別にテストできる
+- すべての段階をローカルに保てば、個人データをクラウドAPIに送らずに済む
+- 専用のマスキングツール（パターン規則＋NER）は単独でテストできるため、プロンプト指示より安全な標準の選択肢。ただし、すべてを検出できる検出器はない
+- マスキングツール、LLM、対応表、ログがすべて自分のマシン上で動けば、個人データはクラウド事業者に送信されない
+- マスキングを指示した汎用LLMは、予備や二次チェックとして使い、唯一の検出手段にはしない
+- 前処理ステップとして動く専用のマスキングツールは、LLMにプロンプトで依頼するより、ローカルのPIIマスキングで安全な標準の選択肢です。
+- <strong>システムプロンプトで個人情報のマスキングを指示された汎用LLMは、テキスト生成の副産物としてエンティティ認識を行っています。</strong>再現率はばらつくことがあります。フルネームやメールアドレスのような明白な例は捉えても、部分的な住所、文中の社員ID、珍しい文脈で一度だけ出る名前は見逃す場合があります。マスキング向けにファインチューニングしたモデルは別の話で、個別のテストが必要です（[PRvL研究](https://arxiv.org/abs/2508.05545)）。
+- 専用のマスキングツールは、重視する識別子の種類に合わせて設定し、テストできます。独立したパイプライン工程にすれば、マスキングはプロンプトエンジニアリングから切り離され、LLMのプロンプトを編集しても検出器が見つける内容は変わりません。
+- **ステップ1 — LLMがテキストを見る前にマスキングする：**受信テキストにまずマスキングツールを実行し、LLMが処理する前に検出したエンティティをプレースホルダーに置き換えます。LLMは受け取っていない値を繰り返せませんが、検出器が見逃した値はLLMに届きます。
+- **ステップ3 — セーフティネットとしてLLM出力への二次マスキングを実行する：**入力側でマスキングしていても、LLMが自ら識別情報を生成・推測することがあります。二次マスキングはその一部を捉えられます。LLMベースのチェックは主たる防御ではなく予備として扱います。
+- **パイプライン全体をローカルに保つ：**マスキングツール、LLM、プレースホルダーの対応付けを同じローカルインフラ上で実行します — クラウドAPIを呼び出す段階は、もうローカルではありません。
+- [Presidio](https://github.com/data-privacy-stack/presidio) / [GLiNER](https://github.com/urchade/GLiNER)
+- [Gitleaks](https://github.com/gitleaks/gitleaks)
+- [PyMuPDF](https://pymupdf.readthedocs.io/page.html)
+- [Presidio Image Redactor](https://github.com/data-privacy-stack/presidio/tree/main/presidio-image-redactor)
+- [Microsoftのマスキングパッケージ](https://learn.microsoft.com/en-us/dotnet/core/extensions/data-redaction)
+- 他の言語のテキストでは、言語ごとにモデルと検出器を確認してください。中国語や日本語の入力では全角文字が混ざり、ASCII向けのパターンが見逃すことがあります。Presidioはそのための[テキスト正規化](https://github.com/data-privacy-stack/presidio/blob/main/docs/analyzer/text_normalization.md)を文書化しています。
+- **[Presidio](https://github.com/data-privacy-stack/presidio)**（MITライセンス）は、パターンベースの検出器（正規表現とチェックサム）と、名前や場所向けに設定可能なNLPエンジンを組み合わせ、検出箇所をプレースホルダーに置き換えるアノニマイザーも備えています。このプロジェクトはMicrosoftからData Privacy Stack配下のコミュニティ運営に移行しました。標準設定の対象は英語で、すべての機微データの検出は保証できないとプロジェクト自身が注意しています。
+- **[GLiNER](https://github.com/urchade/GLiNER)ベースのPIIモデル** は、エンティティラベルのリストを受け取る固有表現認識モデルで、パイプライン内の検出エンジンとして使えます。ライセンスと対応言語はモデルごとに異なります。[gliner_multi_pii-v1のモデルカード](https://huggingface.co/urchade/gliner_multi_pii-v1)はApache-2.0と英語・フランス語・ドイツ語・スペイン語・ポルトガル語・イタリア語を、[NVIDIAのgliner-PII](https://huggingface.
+- **[scrubadub](https://github.com/LeapBeyond/scrubadub)** は、自由記述テキスト向けに検出器と後処理器を差し替え可能なパイプラインとして組み合わせられるPythonライブラリです。PyPIでは3年以上にわたり2.0.1より新しいリリースがないため、依存する前にメンテナンス状況を確認してください。
+- **プレースホルダーに番号を付ける：**[PERSON_1]、[PERSON_2]のようにして、モデルが人物を区別できるようにします。
+- **対応表はリクエストかセッションごとに1つ：**2回目の呼び出しで番号が振り直されると、復元時に別の値が入ることがあります。
+- **対応表は元データと同じように保護する：**プレースホルダーを個人データに戻せるためです。
+- **値が二度と要らないなら完全にマスキングする：**その場合は対応表を保存しません。
+- **復元可能なプレースホルダーを匿名と呼ばない：**[GDPR前文26項](https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng)では、追加情報で個人に結び付けられる仮名化データは、引き続き個人データです。
+- **会話や文書の取り込み：**質問時だけでなく、ベクトル化や索引登録の前にマスキングします。
+- **システムプロンプトとツールの実行結果：**これらもスキャンします。データベース検索はユーザー入力よりはるかに多くの情報を返すことがあります。
+- **ログとトレース：**記録を書き込む前にマスキングします。
+- **ストリーミング応答：**識別子が複数の断片に分かれることがあるため、十分にバッファしてからスキャンして表示します。
+- **検出したエンティティをプレースホルダー対応表と照合する：**対応表にない実在しそうな名前や識別子は、入力時に見逃したか、モデルが生成したものなので、マスキングすべきです。
+- **自分のデータのサンプルに正解を付ける：**扱うすべての言語で、識別子を手作業で印付けします。
+- **種類ごとに再現率と適合率を測る：**再現率は実在する識別子のうち検出できた割合、適合率は検出のうち正しい割合です。
+- **難しい例を加える：**空白入りの数字、全角文字、部分的な住所、文中のID。
+- **ライブラリ、モデル、しきい値を変えるたびに再テストする。**
+- このページは一般的な技術情報であり、法的助言ではありません。すべての個人データを検出できるマスキングツールはなく、ツールを使うだけでGDPRや個人情報保護法などに適合するわけではありません。個別の事案はデータ保護の担当者や弁護士に相談してください。
+- [Presidio — GitHub](https://github.com/data-privacy-stack/presidio)
+- [Presidio — プロジェクト移行](https://github.com/data-privacy-stack/presidio/blob/main/docs/project_transition.md)
+- [Presidio — 対応言語](https://github.com/data-privacy-stack/presidio/blob/main/docs/analyzer/languages.md)
+- [GLiNER — GitHub](https://github.com/urchade/GLiNER)
+- [gliner_multi_pii-v1 — モデルカード](https://huggingface.co/urchade/gliner_multi_pii-v1)
+- [NVIDIA gliner-PII — モデルカード](https://huggingface.co/nvidia/gliner-PII)
+- [scrubadub — GitHubリリース](https://github.com/LeapBeyond/scrubadub/releases)
+- [Gitleaks — GitHub](https://github.com/gitleaks/gitleaks)
+- [PyMuPDF — ドキュメント](https://pymupdf.readthedocs.io/page.html)
+- [PyMuPDF — PyPI（ライセンス）](https://pypi.org/project/PyMuPDF/)
+- [Microsoft Learn — .NETのデータマスキング](https://learn.microsoft.com/en-us/dotnet/core/extensions/data-redaction)
+- [PRvL — PIIマスキング向けLLM（arXiv）](https://arxiv.org/abs/2508.05545)
+- [規則（EU）2016/679 — EUR-Lex](https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng)
+- [ローカルLLMはGDPR対応に役立つ？](/prompt-bites/can-local-llm-help-gdpr)
+- [ローカルLLMのセキュリティ・プライバシーチェックリスト](/local-llms/local-llm-security-privacy-checklist)
+- [業務文書向けRAGツール](/power-local-llm/best-rag-tools-for-business-documents-2026)
+- 頼むことはできますが、再現率がばらつく可能性があります — 明白な識別子は捉えても、珍しいものは見逃すことがあります。専用のマスキングツールの後の二次確認として使い、唯一の手段にはしないでください。
+- ハードウェア、テキストの長さ、検出器によります。パターン規則は軽く、トランスフォーマーベースのNERモデルはより多くの計算資源が必要です。自分のデータで、マスキング工程とLLM工程の時間を別々に測定してください。
+- 正規表現、spaCyなどのNERモデル、LLMによる検出のどれを使うべきですか？
+- 組み合わせます。カード番号などの固定形式には正規表現とチェックサム、人名や地名にはNERモデル（spaCyやGLiNERなど）、文脈に依存する情報にはLLMを二次確認としてだけ使います。
+- 英語以外のテキストに使えるPIIマスキングツールは？
+- Presidioは他の言語向けに設定できます。標準設定は英語です。gliner_multi_pii-v1のモデルカードは英語・フランス語・ドイツ語・スペイン語・ポルトガル語・イタリア語を記載しています。日本語を含むその他の言語は、モデルの対応状況を確認し、再現率を自分で測定してください。
+- 送信や索引登録の前にテキストをスキャンします。APIキーやパスワードにはシークレットスキャナー、個人情報にはPIIツールを使います。社内IDは独自パターンを追加し、ログもマスキングします。
+- アプリから呼び出せるPIIマスキングのSDKはありますか？
+- PresidioはPythonパッケージとして提供され、Dockerサービスとしても実行できるため、アプリから別コンポーネントとして呼び出せます。GLiNERとscrubadubはPythonライブラリです。
+- LLM PII脱敏指南：本地开源脱敏库与工具怎么选
+- 在自有硬件上做LLM PII脱敏：哪种脱敏库适合你的数据，何时用正则、NER或LLM，以及如何检查模型输出中的个人信息。附开源工具许可与语言范围。
+- <strong>使用本地LLM时，应让专用脱敏工具（模式规则加命名实体识别）作为模型之前的独立步骤运行，而不是依赖系统提示词。</strong>这一步可以单独测试；但没有任何检测器能找出全部内容，请用自己的数据测量漏检。
+- 在文本到达LLM之前，把专用脱敏工具作为独立步骤运行，并对输出再扫描一次。与系统提示词指令不同，它可以单独测试。当检测器、模型和日志都在你的设备上运行时，提示词不会发送给云服务商。没有检测器能识别全部内容。
+- 让每个阶段保持本地，就不会把个人数据发送到云端API
+- 专用脱敏工具（模式规则加NER）可以单独测试，因此是比提示词指令更稳妥的默认选择；但没有检测器能找出全部内容
+- 当脱敏工具、LLM、映射表和日志都在你自己的设备上运行时，个人数据不会发送给云服务商
+- 让通用LLM按提示词脱敏只适合作为后备或二次检查，不应作为唯一检测方式
+- 在本地PII脱敏中，把专用脱敏工具作为前置步骤运行，是比让LLM按提示词脱敏更稳妥的默认选择。
+- <strong>让通用LLM按系统提示词脱敏个人信息时，实体识别只是文本生成的附带效果。</strong>召回率可能不稳定：它也许能捕获完整姓名、邮箱地址这类明显情形，却漏掉部分地址、句子中的员工编号，或只在不寻常语境中出现一次的姓名。专门为脱敏微调的模型是另一种情况，需要单独测试（[PRvL研究](https://arxiv.org/abs/2508.05545)）。
+- 专用脱敏工具可以针对你关心的标识类型进行配置和测试。把它作为独立的流水线步骤，脱敏就与提示词工程分开了，修改LLM提示词不会改变检测器的检测结果。
+- **第1步——在LLM看到文本之前先脱敏：**先对传入文本运行脱敏工具，在LLM处理之前把检测到的实体替换为占位符。LLM无法复述它从未收到的值，但检测器漏掉的内容仍会到达它那里。
+- **第3步——对LLM输出运行第二轮脱敏作为安全网：**即使输入端已经脱敏，LLM仍可能自行生成或推断出可识别的信息。第二轮脱敏可以捕捉其中一部分，基于LLM的检查只作后备，而不是主要防御手段。
+- **让整个流水线保持本地化：**将脱敏工具、LLM以及任何占位符映射步骤运行在同一套本地基础设施上——调用云端API的环节就不再是本地的。
+- [Presidio](https://github.com/data-privacy-stack/presidio) / [GLiNER](https://github.com/urchade/GLiNER)
+- [Gitleaks](https://github.com/gitleaks/gitleaks)
+- [PyMuPDF](https://pymupdf.readthedocs.io/page.html)
+- [Presidio Image Redactor](https://github.com/data-privacy-stack/presidio/tree/main/presidio-image-redactor)
+- [Microsoft脱敏包](https://learn.microsoft.com/en-us/dotnet/core/extensions/data-redaction)
+- 处理其他语言的文本时，请逐一确认各语言的模型和识别器。中文和日文输入法可能产生全角字符，针对ASCII的模式会漏掉；Presidio为此提供了[文本归一化器](https://github.com/data-privacy-stack/presidio/blob/main/docs/analyzer/text_normalization.md)的说明。
+- **[Presidio](https://github.com/data-privacy-stack/presidio)**（MIT许可证）将基于模式的识别器（正则表达式和校验和）与针对姓名和地点的可配置NLP引擎结合，并提供将检测到的片段替换为占位符的匿名化器。该项目已从Microsoft转为Data Privacy Stack旗下的社区治理。默认配置面向英语，项目方也提醒无法保证找出所有敏感数据。
+- **基于[GLiNER](https://github.com/urchade/GLiNER)的PII模型** 是接受实体标签列表的命名实体识别模型，可作为流水线中的检测引擎。许可证和语言各不相同：[gliner_multi_pii-v1模型卡](https://huggingface.co/urchade/gliner_multi_pii-v1)标明Apache-2.0以及英语、法语、德语、西班牙语、葡萄牙语和意大利语，[NVIDIA的gliner-PII](https://huggingface.co/nvidia/gliner-PII)标明英语，采用NVIDIA Open Model L
+- **[scrubadub](https://github.com/LeapBeyond/scrubadub)** 是一个Python库，为自由文本提供可插拔的检测器与后处理器流水线。PyPI上已有三年多没有比2.0.1更新的版本，依赖它之前请确认维护情况。
+- **为占位符编号：**使用[PERSON_1]、[PERSON_2]这类标记，让模型能区分不同的人。
+- **每个请求或会话只用一份映射表：**如果第二次调用时重新编号，还原时可能填入错误的值。
+- **像保护原始数据一样保护映射表：**它能把占位符变回个人数据。
+- **如果该值以后不再需要，就永久脱敏：**此时不要保存任何映射表。
+- **不要把可还原占位符称为匿名：**根据[GDPR序言第26条](https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng)，可借助额外信息关联到个人的假名化数据仍属于个人数据。
+- **对话和文档的导入：**在向量化或建立索引之前脱敏，而不只是在用户提问时。
+- **系统提示词和工具返回结果：**同样要扫描；一次数据库查询返回的内容可能远多于用户输入。
+- **流式回复：**标识符可能被拆在多个片段中，应先缓冲足够的文本再扫描和展示。
+- **将检测到的实体与占位符映射表比对：**映射表中没有的、看起来真实的姓名或标识符，要么是输入时漏掉的，要么是模型生成的，应予脱敏。
+- **为自己的数据样本做标注：**用人工标出每个标识符，覆盖你处理的所有语言。
+- **按类型测量召回率和精确率：**召回率是真实标识符中被找出的比例，精确率是检测结果中正确的比例。
+- **加入棘手情形：**带空格的数字、全角字符、不完整地址和句中编号。
+- 本页是一般性技术信息，不构成法律意见。没有任何脱敏工具能找出全部个人数据，仅使用某个工具也不代表处理活动符合GDPR、个人信息保护法或其他法律。具体情况请咨询数据保护负责人或律师。
+- [Presidio — GitHub](https://github.com/data-privacy-stack/presidio)
+- [Presidio — 项目迁移](https://github.com/data-privacy-stack/presidio/blob/main/docs/project_transition.md)
+- [Presidio — 语言支持](https://github.com/data-privacy-stack/presidio/blob/main/docs/analyzer/languages.md)
+- [GLiNER — GitHub](https://github.com/urchade/GLiNER)
+- [gliner_multi_pii-v1 — 模型卡](https://huggingface.co/urchade/gliner_multi_pii-v1)
+- [NVIDIA gliner-PII — 模型卡](https://huggingface.co/nvidia/gliner-PII)
+- [scrubadub — GitHub版本发布](https://github.com/LeapBeyond/scrubadub/releases)
+- [Gitleaks — GitHub](https://github.com/gitleaks/gitleaks)
+- [PyMuPDF — 文档](https://pymupdf.readthedocs.io/page.html)
+- [PyMuPDF — PyPI（许可证）](https://pypi.org/project/PyMuPDF/)
+- [Microsoft Learn — .NET数据脱敏](https://learn.microsoft.com/en-us/dotnet/core/extensions/data-redaction)
+- [PRvL — 用于PII脱敏的LLM（arXiv）](https://arxiv.org/abs/2508.05545)
+- [条例（EU）2016/679 — EUR-Lex](https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng)
+- [本地LLM有助于GDPR合规吗？](/prompt-bites/can-local-llm-help-gdpr)
+- [本地LLM安全与隐私检查清单](/local-llms/local-llm-security-privacy-checklist)
+- [面向企业文档的RAG工具](/power-local-llm/best-rag-tools-for-business-documents-2026)
+- 可以，但召回率可能不稳定——它也许能捕获明显的标识信息，却遗漏不太常见的。可以在专用脱敏工具之后用作二次检查，而不是唯一的脱敏方法。
+- 取决于硬件、文本长度和检测器：模式规则很轻量，基于Transformer的NER模型需要更多算力。请用自己的数据分别测量脱敏步骤和LLM步骤的耗时。
+- 应该用正则、spaCy这类NER模型，还是基于LLM的检测？
+- 组合使用。银行卡号等固定格式用正则加校验和，人名和地名用NER模型（如spaCy或GLiNER），依赖语境的信息才用LLM做二次检查。
+- Presidio可以配置其他语言，默认配置是英语。gliner_multi_pii-v1模型卡列出了英语、法语、德语、西班牙语、葡萄牙语和意大利语。其他语言（包括中文）请确认模型支持情况，并自行测量召回率。
+- 在发送或建立索引之前扫描文本：用密钥扫描器查API密钥和密码，用PII工具查个人信息。为内部编号添加自定义模式，日志也要脱敏。
+- Presidio以Python包形式发布，也可以作为Docker服务运行，应用可以把它当作独立组件调用。GLiNER和scrubadub是Python库。
+- Redacción de PII para LLM: guía de bibliotecas locales
+- Redacción de PII para LLM en tu propio equipo: qué biblioteca de redacción elegir, cuándo usar regex, NER o un LLM y cómo revisar la salida del modelo.
+- <strong>Con un LLM local, ejecuta una herramienta de redacción dedicada (reglas de patrones más reconocimiento de entidades) como paso propio antes del modelo, sin depender de un system prompt.</strong> Ese paso se prueba por separado; ningún detector lo encuentra todo, así que mide los fallos con t
+- Ejecuta una herramienta de redacción dedicada como paso separado antes de que el texto llegue al LLM y vuelve a analizar la salida. A diferencia de una instrucción de system prompt, se puede probar por separado. Si el detector, el modelo y los registros se ejecutan en tu equipo, los prompts no se en
+- Un paso de redacción dedicado se puede probar aparte de tu prompt
+- Mantener todas las etapas en local evita enviar datos personales a una API en la nube
+- Una herramienta de redacción dedicada (reglas de patrones más NER) es una opción por defecto más segura que una instrucción de prompt, porque se prueba por separado; ningún detector lo encuentra todo
+- Si la herramienta, el LLM, la tabla de correspondencia y los registros se ejecutan en tu equipo, los datos personales no se envían a un proveedor en la nube
+- Usa un LLM general instruido para redactar como respaldo o segunda comprobación, no como único método de detección
+- Una herramienta de redacción dedicada en preprocesamiento es una opción por defecto más segura para redactar PII en local que pedírselo a un LLM.
+- <strong>Un LLM general al que un system prompt pide redactar información personal hace reconocimiento de entidades como efecto secundario de generar texto.</strong> El recall puede ser irregular: quizá capture casos obvios como nombres completos y correos, pero pase por alto una dirección parcial, u
+- Una herramienta de redacción dedicada se puede configurar y probar para los tipos de identificadores que te importan. Al ejecutarla como paso propio del pipeline, la redacción queda separada del prompt engineering: editar tu prompt no cambia lo que encuentra el detector.
+- **Paso 1 — Redacta antes de que el LLM vea el texto:** ejecuta primero la herramienta de redacción sobre el texto entrante, reemplazando las entidades detectadas por marcadores de posición antes de que el LLM lo procese. El LLM no puede repetir un valor que nunca recibió, pero lo que el detector no 
+- **Paso 3 — Ejecuta una segunda pasada de redacción sobre la salida del LLM como red de seguridad:** incluso con la redacción de entrada, un LLM puede generar o inferir detalles identificativos por sí mismo. Una segunda pasada puede atrapar parte de ellos, con las comprobaciones basadas en LLM como r
+- **Mantén todo el pipeline en local:** ejecuta la herramienta de redacción, el LLM y cualquier paso de mapeo en la misma infraestructura local — una etapa que llama a una API en la nube deja de ser local.
+- ¿Qué tipo de biblioteca de redacción necesitas?
+- [Presidio](https://github.com/data-privacy-stack/presidio) / [GLiNER](https://github.com/urchade/GLiNER)
+- Detecta entidades; pruébalo
+- Claves de API y contraseñas
+- [Gitleaks](https://github.com/gitleaks/gitleaks)
+- Lee stdin; sin más funciones
+- [PyMuPDF](https://pymupdf.readthedocs.io/page.html)
+- Marcas zonas; AGPL o comercial
+- [Presidio Image Redactor](https://github.com/data-privacy-stack/presidio/tree/main/presidio-image-redactor)
+- Módulo aparte de Presidio
+- [Paquete de redacción de Microsoft](https://learn.microsoft.com/en-us/dotnet/core/extensions/data-redaction)
+- Redacta lo que clasifiques
+- Regex, NER o LLM: qué detector para qué datos
+- Regex con suma de control
+- Formato fijo y verificable
+- Las herramientas no los conocen
+- Fuera de las PII habituales
+- El sentido depende de la frase
+- Para texto en otros idiomas, comprueba el modelo y los reconocedores de cada idioma. La entrada en chino y japonés puede producir caracteres de ancho completo que los patrones ASCII no detectan; Presidio documenta un [normalizador de texto](https://github.com/data-privacy-stack/presidio/blob/main/do
+- **[Presidio](https://github.com/data-privacy-stack/presidio)** (licencia MIT) combina reconocedores basados en patrones (expresiones regulares y sumas de verificación) con un motor de PLN configurable para nombres y ubicaciones, e incluye un anonimizador que sustituye los fragmentos detectados por m
+- **Los modelos de PII basados en [GLiNER](https://github.com/urchade/GLiNER)** son modelos de reconocimiento de entidades que aceptan una lista de etiquetas y pueden servir de motor de detección en un pipeline. Las licencias y los idiomas varían: la [ficha de gliner_multi_pii-v1](https://huggingface.
+- **[scrubadub](https://github.com/LeapBeyond/scrubadub)** es una biblioteca de Python con un pipeline modular de detectores y posprocesadores para texto libre. PyPI no muestra ninguna versión posterior a la 2.0.1 desde hace más de tres años, así que comprueba su mantenimiento antes de depender de ell
+- Marcadores reversibles o redacción permanente
+- **Numera los marcadores:** usa tokens como [PERSON_1] y [PERSON_2] para que el modelo distinga a las personas.
+- **Mantén una tabla por solicitud o sesión:** si la numeración se reinicia en una segunda llamada, al restaurar se puede insertar el valor equivocado.
+- **Protege la tabla como los datos originales:** convierte los marcadores otra vez en datos personales.
+- **Redacta de forma permanente si el valor no se necesita más:** en ese caso no guardes ninguna tabla.
+- **No llames anónimos a los marcadores reversibles:** según el [considerando 26 del RGPD](https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng), los datos seudonimizados que pueden atribuirse a una persona con información adicional siguen siendo datos personales.
+- Otras vías por las que entran datos personales y credenciales
+- **Ingesta de conversaciones y documentos:** redacta antes de vectorizar o indexar el texto, no solo cuando el usuario pregunta.
+- **System prompts y resultados de herramientas:** analízalos también; una consulta a la base de datos puede devolver mucho más de lo que escribió el usuario.
+- **Registros y trazas:** aplica la redacción antes de escribir el registro.
+- **Respuestas en streaming:** un identificador puede quedar dividido entre fragmentos; acumula texto suficiente antes de analizarlo y mostrarlo.
+- **Compara las entidades detectadas con tu tabla de marcadores:** un nombre o identificador de apariencia real que no esté en la tabla se escapó en la entrada o lo produjo el modelo, y debe redactarse.
+- Cómo probar un pipeline de redacción
+- **Etiqueta una muestra de tus datos:** marca a mano cada identificador, en todos los idiomas que proceses.
+- **Mide recall y precisión por tipo:** el recall es la proporción de identificadores reales encontrados; la precisión, la de detecciones correctas.
+- **Añade casos difíciles:** dígitos separados, caracteres de ancho completo, direcciones parciales e ID dentro de frases.
+- **Repite la prueba tras cada cambio** de biblioteca, modelo o umbral.
+- Esta página ofrece información técnica general, no asesoramiento jurídico. Ninguna herramienta de redacción encuentra todos los datos personales, y usarla no basta para que un tratamiento cumpla el RGPD u otra ley. Consulta tu caso con tu delegado de protección de datos o con un abogado.
+- [Presidio — GitHub](https://github.com/data-privacy-stack/presidio)
+- [Presidio — transición del proyecto](https://github.com/data-privacy-stack/presidio/blob/main/docs/project_transition.md)
+- [Presidio — idiomas](https://github.com/data-privacy-stack/presidio/blob/main/docs/analyzer/languages.md)
+- [GLiNER — GitHub](https://github.com/urchade/GLiNER)
+- [gliner_multi_pii-v1 — ficha del modelo](https://huggingface.co/urchade/gliner_multi_pii-v1)
+- [NVIDIA gliner-PII — ficha del modelo](https://huggingface.co/nvidia/gliner-PII)
+- [scrubadub — versiones en GitHub](https://github.com/LeapBeyond/scrubadub/releases)
+- [Gitleaks — GitHub](https://github.com/gitleaks/gitleaks)
+- [PyMuPDF — documentación](https://pymupdf.readthedocs.io/page.html)
+- [PyMuPDF — PyPI (licencia)](https://pypi.org/project/PyMuPDF/)
+- [Microsoft Learn — redacción de datos en .NET](https://learn.microsoft.com/en-us/dotnet/core/extensions/data-redaction)
+- [PRvL — LLM para redactar PII (arXiv)](https://arxiv.org/abs/2508.05545)
+- [Reglamento (UE) 2016/679 — EUR-Lex](https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng)
+- [¿Ayuda un LLM local con el RGPD?](/prompt-bites/can-local-llm-help-gdpr)
+- [Lista de seguridad y privacidad para LLM locales](/local-llms/local-llm-security-privacy-checklist)
+- [Herramientas RAG para documentos de empresa](/power-local-llm/best-rag-tools-for-business-documents-2026)
+- Puedes, pero el recall puede ser irregular: quizá capture los identificadores obvios y pase por alto los menos comunes. Úsalo como comprobación secundaria después de una herramienta dedicada, no como único método de redacción.
+- Depende de tu hardware, de la longitud del texto y del detector: las reglas de patrones son ligeras y los modelos NER basados en transformers necesitan más cómputo. Mide por separado el paso de redacción y el del LLM con tus datos.
+- ¿Debo usar regex, modelos NER como spaCy o detección con un LLM?
+- Combínalos. Regex con sumas de control para formatos fijos como los números de tarjeta, un modelo NER (spaCy o GLiNER, por ejemplo) para nombres y lugares, y un LLM solo como segunda pasada para detalles que dependen del contexto.
+- ¿Qué herramientas de redacción de PII funcionan con textos que no están en inglés?
+- Presidio puede configurarse para otros idiomas; su configuración por defecto es en inglés. La ficha de gliner_multi_pii-v1 indica inglés, francés, alemán, español, portugués e italiano. Para cualquier otro idioma, comprueba el soporte del modelo y mide tú mismo el recall.
+- ¿Cómo evito que credenciales y datos de clientes entren en un LLM?
+- Analiza el texto antes de enviarlo o indexarlo: un escáner de secretos para claves de API y contraseñas, y una herramienta de PII para los datos personales. Añade tus patrones para ID internos y redacta también los registros.
+- ¿Hay un SDK de redacción de PII que pueda llamar desde mi aplicación?
+- Presidio se distribuye como paquetes de Python y también puede ejecutarse como servicio Docker, así que una aplicación puede llamarlo como componente aparte. GLiNER y scrubadub son bibliotecas de Python.
+- Redação de PII para LLMs: guia de bibliotecas locais
+- Redação de PII para LLMs no seu próprio hardware: qual biblioteca de redação escolher, quando usar regex, NER ou LLM e como verificar a saída do modelo.
+- <strong>Com um LLM local, execute uma ferramenta de redação dedicada (regras de padrões mais reconhecimento de entidades) como etapa própria antes do modelo, sem depender de um prompt de sistema.</strong> Essa etapa pode ser testada à parte; nenhum detector encontra tudo, então meça as falhas nos se
+- Execute uma ferramenta de redação dedicada como etapa separada antes que o texto chegue ao LLM e verifique a saída de novo. Diferente de uma instrução no prompt de sistema, ela pode ser testada à parte. Quando detector, modelo e logs rodam na sua máquina, os prompts não são enviados a um provedor de
+- Uma etapa de redação dedicada pode ser testada separadamente do seu prompt
+- Manter todas as etapas locais evita enviar dados pessoais a uma API na nuvem
+- Uma ferramenta de redação dedicada (regras de padrões mais NER) é um padrão mais seguro que uma instrução no prompt, porque pode ser testada à parte; nenhum detector encontra tudo
+- Quando a ferramenta, o LLM, o mapeamento e os logs rodam na sua máquina, os dados pessoais não são enviados a um provedor de nuvem
+- Use um LLM geral instruído a redigir como reforço ou segunda verificação, não como único método de detecção
+- Uma ferramenta de redação dedicada no pré-processamento é um padrão mais seguro para redação local de PII do que pedir isso a um LLM.
+- <strong>Um LLM geral instruído por um prompt de sistema a redigir informações pessoais faz reconhecimento de entidades como efeito colateral da geração de texto.</strong> O recall pode ser irregular: ele pode capturar casos óbvios, como nomes completos e e-mails, mas deixar passar um endereço parcia
+- Uma ferramenta de redação dedicada pode ser configurada e testada para os tipos de identificadores que importam para você. Como etapa própria do pipeline, a redação fica separada da engenharia de prompt: editar o prompt do LLM não muda o que o detector encontra.
+- **Etapa 1 — Redija antes de o LLM ver o texto:** rode primeiro a ferramenta de redação sobre o texto de entrada, substituindo as entidades detectadas por placeholders antes de o LLM processá-lo. O LLM não pode repetir um valor que nunca recebeu, mas o que o detector não encontra ainda chega até ele.
+- **Etapa 3 — Rode uma segunda passagem de redação na saída do LLM como rede de segurança:** mesmo com a redação de entrada, um LLM pode gerar ou inferir detalhes identificáveis por conta própria. Uma segunda passagem pode capturar parte deles, com verificações baseadas em LLM como reforço, e não como
+- **Mantenha todo o pipeline local:** rode a ferramenta de redação, o LLM e qualquer etapa de mapeamento na mesma infraestrutura local — uma etapa que chama uma API na nuvem deixa de ser local.
+- De que tipo de biblioteca de redação você precisa?
+- [Presidio](https://github.com/data-privacy-stack/presidio) / [GLiNER](https://github.com/urchade/GLiNER)
+- [Gitleaks](https://github.com/gitleaks/gitleaks)
+- Lê stdin; sem novos recursos
+- [PyMuPDF](https://pymupdf.readthedocs.io/page.html)
+- Marque áreas; AGPL ou comercial
+- [Presidio Image Redactor](https://github.com/data-privacy-stack/presidio/tree/main/presidio-image-redactor)
+- Módulo separado do Presidio
+- [Pacote de redação da Microsoft](https://learn.microsoft.com/en-us/dotnet/core/extensions/data-redaction)
+- Redige o que você classifica
+- Regex, NER ou LLM: qual detector para quais dados
+- Regex com soma de controle
+- Ferramentas não os conhecem
+- O sentido depende da frase
+- Para textos em outros idiomas, confira o modelo e os reconhecedores de cada idioma. A digitação em chinês e japonês pode gerar caracteres de largura total que padrões ASCII não detectam; o Presidio documenta um [normalizador de texto](https://github.com/data-privacy-stack/presidio/blob/main/docs/ana
+- **[Presidio](https://github.com/data-privacy-stack/presidio)** (licença MIT) combina reconhecedores baseados em padrões (expressões regulares e somas de verificação) com um mecanismo de PLN configurável para nomes e locais, e inclui um anonimizador que substitui os trechos detectados por marcadores.
+- **Os modelos de PII baseados em [GLiNER](https://github.com/urchade/GLiNER)** são modelos de reconhecimento de entidades que aceitam uma lista de rótulos e podem servir de mecanismo de detecção em um pipeline. Licenças e idiomas variam: o [model card do gliner_multi_pii-v1](https://huggingface.co/ur
+- **[scrubadub](https://github.com/LeapBeyond/scrubadub)** é uma biblioteca Python com um pipeline modular de detectores e pós-processadores para texto livre. O PyPI não mostra nenhuma versão mais nova que a 2.0.1 há mais de três anos, então verifique a manutenção antes de depender dela.
+- Marcadores reversíveis ou redação permanente
+- **Numere os marcadores:** use tokens como [PERSON_1] e [PERSON_2] para o modelo distinguir as pessoas.
+- **Mantenha um mapeamento por solicitação ou sessão:** se a numeração reiniciar em uma segunda chamada, a restauração pode inserir o valor errado.
+- **Proteja o mapeamento como os dados originais:** ele transforma os marcadores de volta em dados pessoais.
+- **Redija de forma permanente quando o valor não for mais necessário:** nesse caso, não guarde mapeamento algum.
+- **Não chame marcadores reversíveis de anônimos:** pelo [considerando 26 do GDPR](https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng), dados pseudonimizados que podem ser ligados a uma pessoa com informações adicionais continuam sendo dados pessoais.
+- Outros caminhos por onde entram dados pessoais e credenciais
+- **Ingestão de conversas e documentos:** redija antes de vetorizar ou indexar o texto, não só quando o usuário pergunta.
+- **Prompts de sistema e resultados de ferramentas:** verifique-os também; uma consulta ao banco pode devolver muito mais do que o usuário digitou.
+- **Logs e rastreamentos:** aplique a redação antes de gravar o registro.
+- **Respostas em streaming:** um identificador pode ficar dividido entre trechos; acumule texto suficiente antes de verificar e exibir.
+- **Compare as entidades detectadas com a sua tabela de marcadores:** um nome ou identificador com aparência real que não esteja na tabela escapou na entrada ou foi produzido pelo modelo e deve ser redigido.
+- Como testar um pipeline de redação
+- **Rotule uma amostra dos seus dados:** marque à mão cada identificador, em todos os idiomas que você processa.
+- **Meça recall e precisão por tipo:** recall é a parcela dos identificadores reais encontrados; precisão, a das detecções corretas.
+- **Inclua casos difíceis:** dígitos espaçados, caracteres de largura total, endereços parciais e IDs no meio de frases.
+- **Repita o teste a cada mudança** de biblioteca, modelo ou limiar.
+- Esta página traz informação técnica geral, não aconselhamento jurídico. Nenhuma ferramenta de redação encontra todos os dados pessoais, e usar uma não torna, por si só, um tratamento conforme à LGPD, ao GDPR ou a outra lei. Consulte seu encarregado de dados ou um advogado sobre o seu caso.
+- [Presidio — GitHub](https://github.com/data-privacy-stack/presidio)
+- [Presidio — transição do projeto](https://github.com/data-privacy-stack/presidio/blob/main/docs/project_transition.md)
+- [Presidio — idiomas](https://github.com/data-privacy-stack/presidio/blob/main/docs/analyzer/languages.md)
+- [GLiNER — GitHub](https://github.com/urchade/GLiNER)
+- [gliner_multi_pii-v1 — model card](https://huggingface.co/urchade/gliner_multi_pii-v1)
+- [NVIDIA gliner-PII — model card](https://huggingface.co/nvidia/gliner-PII)
+- [scrubadub — versões no GitHub](https://github.com/LeapBeyond/scrubadub/releases)
+- [Gitleaks — GitHub](https://github.com/gitleaks/gitleaks)
+- [PyMuPDF — documentação](https://pymupdf.readthedocs.io/page.html)
+- [PyMuPDF — PyPI (licença)](https://pypi.org/project/PyMuPDF/)
+- [Microsoft Learn — redação de dados em .NET](https://learn.microsoft.com/en-us/dotnet/core/extensions/data-redaction)
+- [PRvL — LLMs para redação de PII (arXiv)](https://arxiv.org/abs/2508.05545)
+- [Regulamento (UE) 2016/679 — EUR-Lex](https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng)
+- [Um LLM local ajuda na conformidade com o GDPR?](/prompt-bites/can-local-llm-help-gdpr)
+- [Checklist de segurança e privacidade para LLMs locais](/local-llms/local-llm-security-privacy-checklist)
+- [Ferramentas RAG para documentos empresariais](/power-local-llm/best-rag-tools-for-business-documents-2026)
+- Pode, mas o recall pode ser irregular: ele pode capturar identificadores óbvios e deixar passar os menos comuns. Use-o como verificação secundária depois de uma ferramenta dedicada, não como único método de redação.
+- Depende do seu hardware, do tamanho do texto e do detector: regras de padrões são leves, e modelos NER baseados em transformers exigem mais processamento. Cronometre separadamente a redação e a etapa do LLM nos seus dados.
+- Devo usar regex, modelos NER como o spaCy ou detecção por LLM?
+- Combine-os. Regex com somas de controle para formatos fixos como números de cartão, um modelo NER (spaCy ou GLiNER, por exemplo) para nomes e lugares e um LLM apenas como segunda passagem para detalhes que dependem do contexto.
+- Quais ferramentas de redação de PII funcionam com textos que não são em inglês?
+- O Presidio pode ser configurado para outros idiomas; a configuração padrão é em inglês. O model card do gliner_multi_pii-v1 indica inglês, francês, alemão, espanhol, português e italiano. Para qualquer outro idioma, confira o suporte do modelo e meça você mesmo o recall.
+- Como impedir que credenciais e dados de clientes entrem em um LLM?
+- Verifique o texto antes de enviá-lo ou indexá-lo: um scanner de segredos para chaves de API e senhas e uma ferramenta de PII para dados pessoais. Adicione seus padrões para IDs internos e redija também os logs.
+- Existe um SDK de redação de PII que eu possa chamar da minha aplicação?
+- O Presidio é distribuído como pacotes Python e também pode rodar como serviço Docker, então uma aplicação pode chamá-lo como componente separado. GLiNER e scrubadub são bibliotecas Python.
+- حجب PII لنماذج LLM: دليل المكتبات المحلية
+- حجب بيانات PII لنماذج LLM على جهازك: أي مكتبة حجب تناسب بياناتك، ومتى تستخدم التعبيرات النمطية أو NER أو LLM، وكيف تفحص مخرجات النموذج.
+- <strong>مع LLM المحلي، شغّل أداة حجب مخصصة (قواعد أنماط مع التعرف على الكيانات) كخطوة مستقلة قبل النموذج، بدل الاعتماد على system prompt.</strong> يمكن اختبار هذه الخطوة وحدها، ولا يجد أي كاشف كل شيء، لذا قِس ما يفوته على بياناتك.
+- شغّل أداة حجب مخصصة كخطوة منفصلة قبل وصول النص إلى LLM، ثم افحص المخرجات مرة أخرى. وبخلاف تعليمة system prompt يمكن اختبارها وحدها. عندما يعمل الكاشف والنموذج والسجلات على جهازك، لا تُرسل المطالبات إلى مزود سحابي. ولا يلتقط أي كاشف كل شيء.
+- يمكن اختبار خطوة الحجب المخصصة بمعزل عن المطالبة
+- إبقاء كل المراحل محلية يتجنب إرسال البيانات الشخصية إلى واجهة برمجية سحابية
+- أداة الحجب المخصصة (قواعد أنماط مع NER) خيار افتراضي أكثر أمانًا من تعليمة prompt لأنها تُختبر وحدها، ولا يوجد كاشف يجد كل شيء
+- عندما تعمل أداة الحجب وLLM وجدول الربط والسجلات على جهازك، لا تُرسل البيانات الشخصية إلى مزود سحابي
+- استخدم LLM العام المكلَّف بالحجب كإجراء احتياطي أو فحص ثانٍ، لا كطريقة الكشف الوحيدة
+- تشغيل أداة حجب مخصصة كمعالجة مسبقة خيار افتراضي أكثر أمانًا للحجب المحلي لبيانات PII من مطالبة LLM بذلك.
+- <strong>عندما يُطلب من LLM عام عبر system prompt حجب المعلومات الشخصية، فإنه يتعرف على الكيانات كأثر جانبي لتوليد النص.</strong> وقد يكون معدل الاسترجاع غير ثابت: ربما يلتقط حالات واضحة مثل الأسماء الكاملة وعناوين البريد، ويفوّت عنوانًا جزئيًا أو معرّف موظف داخل جملة أو اسمًا يظهر مرة واحدة في سياق 
+- يمكن ضبط أداة الحجب المخصصة واختبارها على أنواع المعرّفات التي تهمك. وتشغيلها كخطوة مستقلة يفصل الحجب عن هندسة الـ prompt، فلا يغيّر تعديل مطالبة LLM ما يجده الكاشف.
+- **الخطوة 1 — الإخفاء قبل أن يرى LLM النص:** شغّل أداة الحجب أولاً على النص الوارد، مع استبدال الكيانات المكتشَفة بعناصر نائبة قبل أن يعالجه LLM. لا يستطيع LLM تكرار قيمة لم يستقبلها، لكن ما يفوّته الكاشف يصل إليه.
+- **الخطوة 3 — تشغيل جولة إخفاء ثانية على مخرجات LLM كشبكة أمان:** حتى مع إخفاء المدخلات، قد يولّد LLM أو يستنتج تفاصيل تعريفية بنفسه. وقد تلتقط جولة ثانية بعضها، على أن تبقى الفحوص القائمة على LLM احتياطية لا دفاعًا أساسيًا.
+- **حافظ على خط الأنابيب بأكمله محليًا:** شغّل أداة الإخفاء وLLM وأي خطوة لربط العناصر النائبة على البنية التحتية المحلية نفسها — فالمرحلة التي تستدعي واجهة برمجية سحابية لم تعد محلية.
+- أي نوع من مكتبات الحجب تحتاج؟
+- [Presidio](https://github.com/data-privacy-stack/presidio) / [GLiNER](https://github.com/urchade/GLiNER)
+- [Gitleaks](https://github.com/gitleaks/gitleaks)
+- يقرأ stdin؛ لا ميزات جديدة
+- [PyMuPDF](https://pymupdf.readthedocs.io/page.html)
+- تحدد المناطق؛ AGPL أو تجاري
+- [Presidio Image Redactor](https://github.com/data-privacy-stack/presidio/tree/main/presidio-image-redactor)
+- [حزمة الحجب من Microsoft](https://learn.microsoft.com/en-us/dotnet/core/extensions/data-redaction)
+- التعبيرات النمطية أم NER أم LLM: أي كاشف لأي بيانات
+- للنصوص بلغات أخرى، تحقق من النموذج والكواشف لكل لغة. قد ينتج الإدخال الصيني والياباني محارف كاملة العرض تفوتها أنماط ASCII، ويوثّق Presidio [مُطبِّع نصوص](https://github.com/data-privacy-stack/presidio/blob/main/docs/analyzer/text_normalization.md) لهذه الحالة.
+- **[Presidio](https://github.com/data-privacy-stack/presidio)** (ترخيص MIT) يجمع بين كواشف قائمة على الأنماط (التعبيرات النمطية وأرقام التحقق) ومحرك معالجة لغة قابل للضبط للأسماء والأماكن، ويتضمن أداة إخفاء هوية تستبدل المقاطع المكتشفة بعناصر نائبة. انتقل المشروع من Microsoft إلى إدارة مجتمعية تحت Da
+- **نماذج PII المبنية على [GLiNER](https://github.com/urchade/GLiNER)** هي نماذج للتعرف على الكيانات تقبل قائمة بتسميات الكيانات ويمكن أن تعمل كمحرك كشف داخل خط المعالجة. تختلف التراخيص واللغات: تذكر [بطاقة gliner_multi_pii-v1](https://huggingface.co/urchade/gliner_multi_pii-v1) ترخيص Apache-2.0 والإن
+- **[scrubadub](https://github.com/LeapBeyond/scrubadub)** مكتبة Python بخط معالجة قابل للتوصيل من الكواشف والمعالجات اللاحقة للنص الحر. لم يظهر على PyPI إصدار أحدث من 2.0.1 منذ أكثر من ثلاث سنوات، لذا تحقق من صيانتها قبل الاعتماد عليها.
+- عناصر نائبة قابلة للاسترجاع أم حجب دائم
+- **رقّم العناصر النائبة:** استخدم رموزًا مثل [PERSON_1] و[PERSON_2] ليميّز النموذج بين الأشخاص.
+- **احتفظ بجدول ربط واحد لكل طلب أو جلسة:** إذا بدأ الترقيم من جديد في استدعاء ثانٍ، فقد تُدرج القيمة الخطأ عند الاسترجاع.
+- **احمِ جدول الربط كما تحمي البيانات الأصلية:** فهو يعيد العناصر النائبة إلى بيانات شخصية.
+- **احجب نهائيًا إذا لم تعد القيمة مطلوبة:** وعندها لا تحفظ أي جدول.
+- **لا تصف العناصر النائبة القابلة للاسترجاع بأنها مجهولة الهوية:** وفق [الحيثية 26 من GDPR](https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng) تظل البيانات المستعارة التي يمكن ربطها بشخص بمعلومات إضافية بيانات شخصية.
+- مسارات أخرى تدخل منها البيانات الشخصية وبيانات الاعتماد
+- **استيراد المحادثات والمستندات:** احجب قبل تضمين النص أو فهرسته، لا عند سؤال المستخدم فقط.
+- **مطالبات النظام ونتائج الأدوات:** افحصها أيضًا؛ فقد يعيد استعلام قاعدة البيانات أكثر بكثير مما كتبه المستخدم.
+- **السجلات وآثار التتبع:** طبّق الحجب قبل كتابة السجل.
+- **الردود المتدفقة:** قد ينقسم المعرّف بين أجزاء متعددة، لذا خزّن قدرًا كافيًا من النص قبل فحصه وعرضه.
+- **قارن الكيانات المكتشفة بجدول العناصر النائبة لديك:** اسم أو معرّف يبدو حقيقيًا وغير موجود في الجدول إما فات عند الإدخال أو أنتجه النموذج، ويجب حجبه.
+- كيف تختبر خط أنابيب الحجب
+- **ضع علامات على عينة من بياناتك:** حدّد كل معرّف يدويًا بكل لغة تعالجها.
+- **قِس الاسترجاع والدقة لكل نوع:** الاسترجاع نسبة المعرّفات الحقيقية التي عُثر عليها، والدقة نسبة الاكتشافات الصحيحة.
+- **أضف حالات صعبة:** أرقام مفصولة بمسافات، ومحارف كاملة العرض، وعناوين جزئية، ومعرّفات داخل الجمل.
+- **أعد الاختبار بعد كل تغيير** في المكتبة أو النموذج أو العتبة.
+- هذه الصفحة معلومات تقنية عامة وليست استشارة قانونية. لا توجد أداة حجب تعثر على كل البيانات الشخصية، واستخدامها وحده لا يجعل المعالجة متوافقة مع GDPR أو أنظمة حماية البيانات مثل PDPL. استشر مسؤول حماية البيانات أو محاميًا بشأن حالتك.
+- [Presidio — GitHub](https://github.com/data-privacy-stack/presidio)
+- [Presidio — انتقال المشروع](https://github.com/data-privacy-stack/presidio/blob/main/docs/project_transition.md)
+- [Presidio — اللغات](https://github.com/data-privacy-stack/presidio/blob/main/docs/analyzer/languages.md)
+- [GLiNER — GitHub](https://github.com/urchade/GLiNER)
+- [gliner_multi_pii-v1 — بطاقة النموذج](https://huggingface.co/urchade/gliner_multi_pii-v1)
+- [NVIDIA gliner-PII — بطاقة النموذج](https://huggingface.co/nvidia/gliner-PII)
+- [scrubadub — إصدارات GitHub](https://github.com/LeapBeyond/scrubadub/releases)
+- [Gitleaks — GitHub](https://github.com/gitleaks/gitleaks)
+- [PyMuPDF — التوثيق](https://pymupdf.readthedocs.io/page.html)
+- [PyMuPDF — PyPI (الترخيص)](https://pypi.org/project/PyMuPDF/)
+- [Microsoft Learn — حجب البيانات في .NET](https://learn.microsoft.com/en-us/dotnet/core/extensions/data-redaction)
+- [PRvL — نماذج LLM لحجب PII (arXiv)](https://arxiv.org/abs/2508.05545)
+- [اللائحة (الاتحاد الأوروبي) 2016/679 — EUR-Lex](https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng)
+- [هل يساعد LLM المحلي في الامتثال لـ GDPR؟](/prompt-bites/can-local-llm-help-gdpr)
+- [قائمة التحقق من أمان وخصوصية LLM المحلية](/local-llms/local-llm-security-privacy-checklist)
+- [أدوات RAG لمستندات الأعمال](/power-local-llm/best-rag-tools-for-business-documents-2026)
+- يمكنك ذلك، لكن معدل الاسترجاع قد يكون غير ثابت — ربما يلتقط المعرّفات الواضحة ويفوّت الأقل شيوعًا. استخدمه كفحص ثانوي بعد أداة حجب مخصصة، لا كطريقتك الوحيدة.
+- يعتمد ذلك على العتاد وطول النص والكاشف: قواعد الأنماط خفيفة، ونماذج NER القائمة على transformers تحتاج إلى حوسبة أكبر. قِس زمن خطوة الحجب وخطوة LLM كلٌّ على حدة ببياناتك.
+- هل أستخدم التعبيرات النمطية أم نماذج NER مثل spaCy أم الكشف المعتمد على LLM؟
+- اجمع بينها. التعبيرات النمطية مع أرقام التحقق للصيغ الثابتة مثل أرقام البطاقات، ونموذج NER (مثل spaCy أو GLiNER) للأسماء والأماكن، وLLM كجولة ثانية فقط للتفاصيل التي تعتمد على السياق.
+- ما أدوات حجب PII التي تعمل مع النصوص غير الإنجليزية؟
+- يمكن ضبط Presidio للغات أخرى، وإعداده الافتراضي بالإنجليزية. تذكر بطاقة gliner_multi_pii-v1 الإنجليزية والفرنسية والألمانية والإسبانية والبرتغالية والإيطالية. ولأي لغة أخرى، ومنها العربية، تحقق من دعم النموذج وقِس معدل الاسترجاع بنفسك.
+- كيف أمنع دخول بيانات الاعتماد وبيانات العملاء إلى LLM؟
+- افحص النص قبل إرساله أو فهرسته: فاحص أسرار لمفاتيح API وكلمات المرور، وأداة PII للبيانات الشخصية. أضف أنماطك للمعرّفات الداخلية، واحجب السجلات أيضًا.
+- هل توجد حزمة SDK لحجب PII يمكن استدعاؤها من تطبيقي؟
+- يُوزَّع Presidio كحزم Python ويمكن تشغيله أيضًا كخدمة Docker، فيستدعيه التطبيق كمكوّن منفصل. أما GLiNER وscrubadub فمكتبتا Python.
+- LLM PII 마스킹: 로컬 라이브러리 선택 가이드
+- 내 하드웨어에서 하는 LLM PII 마스킹: 데이터에 맞는 마스킹 라이브러리, 정규식·NER·LLM을 쓸 때, 모델 출력을 점검하는 방법을 설명합니다.
+- <strong>로컬 LLM에서는 시스템 프롬프트에 의존하지 말고, 전용 마스킹 도구(패턴 규칙과 개체명 인식)를 모델 앞의 별도 단계로 실행하십시오.</strong> 이 단계는 따로 테스트할 수 있습니다. 다만 모든 것을 찾는 탐지기는 없으므로 자체 데이터로 누락을 측정하십시오.
+- 텍스트가 LLM에 도달하기 전에 전용 마스킹 도구를 별도 단계로 실행하고, 출력도 다시 검사하십시오. 시스템 프롬프트 지시와 달리 따로 테스트할 수 있습니다. 탐지기, 모델, 로그가 모두 내 기기에서 실행되면 프롬프트는 클라우드 업체로 전송되지 않습니다. 모든 것을 잡아내는 탐지기는 없습니다.
+- 전용 마스킹 단계는 프롬프트와 별도로 테스트할 수 있습니다
+- 모든 단계를 로컬에 두면 개인 데이터를 클라우드 API로 보내지 않습니다
+- 전용 마스킹 도구(패턴 규칙 + NER)는 따로 테스트할 수 있으므로 프롬프트 지시보다 안전한 기본 선택입니다. 다만 모든 것을 찾는 탐지기는 없습니다
+- 마스킹 도구, LLM, 매핑표, 로그가 모두 내 기기에서 실행되면 개인 데이터는 클라우드 업체로 전송되지 않습니다
+- 마스킹을 지시받은 범용 LLM은 대체 수단이나 2차 점검으로 쓰고, 유일한 탐지 방법으로 쓰지 마십시오
+- 전처리 단계로 실행하는 전용 마스킹 도구는 LLM에 프롬프트로 요청하는 것보다 로컬 PII 마스킹에서 더 안전한 기본 선택입니다.
+- <strong>시스템 프롬프트로 개인정보 마스킹을 지시받은 범용 LLM은 텍스트 생성의 부수 효과로 개체 인식을 수행합니다.</strong> 재현율이 일정하지 않을 수 있습니다. 전체 이름이나 이메일 주소 같은 명백한 사례는 잡더라도 부분 주소, 문장 속 직원 ID, 특이한 맥락에서 한 번만 나오는 이름은 놓칠 수 있습니다. 마스킹용으로 파인튜닝한 모델은 다른 경우이며 별도 테스트가 필요합니다([PRvL 연구](https://arxiv.org/abs/2508.05545)).
+- 전용 마스킹 도구는 중요하게 여기는 식별자 유형에 맞춰 설정하고 테스트할 수 있습니다. 별도 파이프라인 단계로 실행하면 마스킹이 프롬프트 엔지니어링과 분리되어, LLM 프롬프트를 수정해도 탐지기가 찾는 내용은 바뀌지 않습니다.
+- **1단계 — LLM이 텍스트를 보기 전에 마스킹합니다:** 들어오는 텍스트에 먼저 마스킹 도구를 실행하여, LLM이 처리하기 전에 탐지된 개체를 자리표시자(placeholder)로 대체합니다. LLM은 받은 적 없는 값을 되풀이할 수 없지만, 탐지기가 놓친 값은 그대로 전달됩니다.
+- **3단계 — 안전망으로 LLM 출력에 2차 마스킹을 실행합니다:** 입력 마스킹을 거쳤더라도 LLM이 식별 가능한 세부 정보를 스스로 생성하거나 추론할 수 있습니다. 2차 마스킹은 그중 일부를 잡아낼 수 있으며, LLM 기반 점검은 주된 방어가 아니라 보조 수단으로 둡니다.
+- **전체 파이프라인을 로컬로 유지합니다:** 마스킹 도구, LLM, 자리표시자 매핑 단계를 동일한 로컬 인프라에서 실행하십시오 — 클라우드 API를 호출하는 단계는 더 이상 로컬이 아닙니다.
+- [Presidio](https://github.com/data-privacy-stack/presidio) / [GLiNER](https://github.com/urchade/GLiNER)
+- [Gitleaks](https://github.com/gitleaks/gitleaks)
+- [PyMuPDF](https://pymupdf.readthedocs.io/page.html)
+- [Presidio Image Redactor](https://github.com/data-privacy-stack/presidio/tree/main/presidio-image-redactor)
+- [Microsoft 마스킹 패키지](https://learn.microsoft.com/en-us/dotnet/core/extensions/data-redaction)
+- 정규식, NER, LLM: 데이터별 탐지기 선택
+- 다른 언어의 텍스트는 언어별로 모델과 인식기를 확인하십시오. 중국어와 일본어 입력은 전각 문자를 만들 수 있어 ASCII용 패턴이 놓칠 수 있으며, Presidio는 이를 위한 [텍스트 정규화](https://github.com/data-privacy-stack/presidio/blob/main/docs/analyzer/text_normalization.md)를 문서화하고 있습니다.
+- **[Presidio](https://github.com/data-privacy-stack/presidio)** (MIT 라이선스)는 패턴 기반 인식기(정규식과 체크섬)와 이름·장소용으로 설정 가능한 NLP 엔진을 결합하고, 탐지된 구간을 자리표시자로 바꾸는 익명화 도구를 포함합니다. 이 프로젝트는 Microsoft에서 Data Privacy Stack 산하의 커뮤니티 운영으로 옮겼습니다. 기본 설정은 영어를 대상으로 하며, 모든 민감 데이터를 찾는다고 보장할 수 없다고 프로젝트가 밝히고 있습니다.
+- **[GLiNER](https://github.com/urchade/GLiNER) 기반 PII 모델** 은 엔터티 라벨 목록을 받는 개체명 인식 모델로, 파이프라인의 탐지 엔진으로 쓸 수 있습니다. 라이선스와 지원 언어는 모델마다 다릅니다. [gliner_multi_pii-v1 모델 카드](https://huggingface.co/urchade/gliner_multi_pii-v1)는 Apache-2.0과 영어·프랑스어·독일어·스페인어·포르투갈어·이탈리아어를, [NVIDIA의 gliner-PII](https://huggingface.
+- **[scrubadub](https://github.com/LeapBeyond/scrubadub)** 는 자유 형식 텍스트를 위해 탐지기와 후처리기를 플러그인 방식으로 구성하는 Python 라이브러리입니다. PyPI에는 3년 넘게 2.0.1보다 새로운 릴리스가 없으므로, 의존하기 전에 유지보수 상태를 확인하십시오.
+- **자리표시자에 번호를 붙입니다:** [PERSON_1], [PERSON_2]처럼 써서 모델이 사람을 구분하게 합니다.
+- **요청 또는 세션마다 매핑표를 하나만 둡니다:** 두 번째 호출에서 번호가 다시 시작되면 복원할 때 잘못된 값이 들어갈 수 있습니다.
+- **매핑표는 원본 데이터처럼 보호합니다:** 자리표시자를 다시 개인 데이터로 바꾸기 때문입니다.
+- **값이 다시 필요 없다면 영구 마스킹합니다:** 이때는 매핑표를 저장하지 않습니다.
+- **복원 가능한 자리표시자를 익명이라고 부르지 않습니다:** [GDPR 전문 26항](https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng)에 따르면 추가 정보로 개인과 연결할 수 있는 가명처리 데이터는 여전히 개인 데이터입니다.
+- 개인 데이터와 자격 증명이 들어오는 다른 경로
+- **대화와 문서 수집:** 사용자가 질문할 때만이 아니라, 임베딩이나 색인 전에 마스킹합니다.
+- **시스템 프롬프트와 도구 결과:** 이것도 검사합니다. 데이터베이스 조회는 사용자가 입력한 것보다 훨씬 많은 정보를 반환할 수 있습니다.
+- **로그와 트레이스:** 기록하기 전에 마스킹합니다.
+- **스트리밍 응답:** 식별자가 여러 조각으로 나뉠 수 있으므로 충분히 버퍼링한 뒤 검사하고 표시합니다.
+- **탐지된 엔터티를 자리표시자 매핑과 대조합니다:** 매핑에 없는데 실제처럼 보이는 이름이나 식별자는 입력에서 놓쳤거나 모델이 만든 것이므로 마스킹해야 합니다.
+- **자체 데이터 샘플에 정답을 표시합니다:** 처리하는 모든 언어에서 식별자를 직접 표시합니다.
+- **유형별 재현율과 정밀도를 측정합니다:** 재현율은 실제 식별자 중 찾아낸 비율, 정밀도는 탐지 결과 중 맞은 비율입니다.
+- **까다로운 사례를 넣습니다:** 띄어 쓴 숫자, 전각 문자, 부분 주소, 문장 속 ID.
+- **라이브러리, 모델, 임계값을 바꿀 때마다 다시 테스트합니다.**
+- 이 페이지는 일반적인 기술 정보이며 법률 자문이 아닙니다. 모든 개인 데이터를 찾아내는 마스킹 도구는 없으며, 도구를 사용하는 것만으로 GDPR, 개인정보 보호법 또는 다른 법률을 준수하게 되는 것은 아닙니다. 구체적인 사안은 개인정보 보호책임자나 변호사에게 문의하십시오.
+- [Presidio — GitHub](https://github.com/data-privacy-stack/presidio)
+- [Presidio — 프로젝트 이전](https://github.com/data-privacy-stack/presidio/blob/main/docs/project_transition.md)
+- [Presidio — 언어 지원](https://github.com/data-privacy-stack/presidio/blob/main/docs/analyzer/languages.md)
+- [GLiNER — GitHub](https://github.com/urchade/GLiNER)
+- [gliner_multi_pii-v1 — 모델 카드](https://huggingface.co/urchade/gliner_multi_pii-v1)
+- [NVIDIA gliner-PII — 모델 카드](https://huggingface.co/nvidia/gliner-PII)
+- [scrubadub — GitHub 릴리스](https://github.com/LeapBeyond/scrubadub/releases)
+- [Gitleaks — GitHub](https://github.com/gitleaks/gitleaks)
+- [PyMuPDF — 문서](https://pymupdf.readthedocs.io/page.html)
+- [PyMuPDF — PyPI (라이선스)](https://pypi.org/project/PyMuPDF/)
+- [Microsoft Learn — .NET 데이터 마스킹](https://learn.microsoft.com/en-us/dotnet/core/extensions/data-redaction)
+- [PRvL — PII 마스킹용 LLM (arXiv)](https://arxiv.org/abs/2508.05545)
+- [규정 (EU) 2016/679 — EUR-Lex](https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng)
+- [로컬 LLM은 GDPR 준수에 도움이 됩니까?](/prompt-bites/can-local-llm-help-gdpr)
+- [로컬 LLM 보안·개인정보 체크리스트](/local-llms/local-llm-security-privacy-checklist)
+- [업무 문서용 RAG 도구](/power-local-llm/best-rag-tools-for-business-documents-2026)
+- 요청할 수는 있지만 재현율이 일정하지 않을 수 있습니다 — 명백한 식별자는 잡더라도 흔하지 않은 식별자는 놓칠 수 있습니다. 전용 마스킹 도구 이후의 2차 점검으로 쓰고, 유일한 마스킹 방법으로 쓰지 마십시오.
+- 하드웨어, 텍스트 길이, 탐지기에 따라 다릅니다. 패턴 규칙은 가볍고, 트랜스포머 기반 NER 모델은 더 많은 연산이 필요합니다. 자체 데이터로 마스킹 단계와 LLM 단계의 시간을 따로 측정하십시오.
+- 정규식, spaCy 같은 NER 모델, LLM 기반 탐지 중 무엇을 써야 합니까?
+- 함께 씁니다. 카드 번호 같은 고정 형식에는 정규식과 체크섬을, 이름과 지명에는 NER 모델(예: spaCy 또는 GLiNER)을 쓰고, 문맥에 따라 달라지는 정보에만 LLM을 2차 점검으로 씁니다.
+- 영어가 아닌 텍스트에 쓸 수 있는 PII 마스킹 도구는 무엇입니까?
+- Presidio는 다른 언어용으로 설정할 수 있으며 기본 설정은 영어입니다. gliner_multi_pii-v1 모델 카드는 영어, 프랑스어, 독일어, 스페인어, 포르투갈어, 이탈리아어를 명시합니다. 한국어를 포함한 다른 언어는 모델 지원 여부를 확인하고 재현율을 직접 측정하십시오.
+- 자격 증명과 고객 데이터가 LLM에 들어가지 않게 하려면?
+- 전송하거나 색인하기 전에 텍스트를 검사합니다. API 키와 비밀번호에는 시크릿 스캐너를, 개인정보에는 PII 도구를 씁니다. 내부 ID용 패턴을 추가하고 로그도 마스킹합니다.
+- 애플리케이션에서 호출할 수 있는 PII 마스킹 SDK가 있습니까?
+- Presidio는 Python 패키지로 배포되며 Docker 서비스로도 실행할 수 있어, 애플리케이션이 별도 구성 요소로 호출할 수 있습니다. GLiNER와 scrubadub는 Python 라이브러리입니다.
+
+### Removed or replaced text, 2026-12-18 (read line by line in EN; the other 8 locales mirror each change)
+| Old text | Why replaced |
+|---|---|
+| seoTitle "Local PII Redaction Library for LLMs \| Prompt Bites" | Now leads with the GSC query wording "LLM PII redaction"; "redaction library" (133 impressions) kept. Suffix dropped. |
+| metaDescription ("... No cloud needed.") | "No cloud needed" was absolute (dependencies and models are downloaded). New one names the body sections. |
+| dateModified 2026-10-17, updatedDate 2026-10 | Body changed. |
+| freshness_tier evergreen | Page now carries tool versions, licences and release age; semi_annual with next_refresh_due. |
+| Lead answer ("outperforms asking an LLM", "high recall") | Unsupported comparative performance claim; 69 words, Rule 31 requires 25-50. |
+| Quick answer ("more reliable", "no data leaving your machine") | Same unsupported claim and an absolute guarantee. |
+| 2 quick-answer bullets ("outperform ... on recall", "keep personal data from ever reaching a cloud API") | No benchmark behind the first; second absolute. |
+| 3 Key Takeaways ("more reliably", "ensures ... never leaves your machine", "lower recall") | Unsupported or absolute; hedged. |
+| one-sentence snippet ("is more reliable") | Now "a safer default". |
+| Both "why prompting is not enough" paragraphs | Comparative claims hedged; same argument kept. |
+| priceRange "$450-500" (affiliate link) | Not rendered to readers, not verifiable against current prices. Link kept. |
+| Pipeline step 1 ("strongest guarantee", "literally cannot leak") | Absolute; a missed entity does reach the model. |
+| Pipeline step 3 ("catches this") | A second pass catches only part. |
+| Pipeline local bullet ("local-only guarantee") | "Guarantee" removed. |
+| Presidio paragraph (github.com/microsoft/presidio) | Repository moved to data-privacy-stack; licence, default language and the project's own no-guarantee warning added. |
+| GLiNER and scrubadub paragraphs | Licence, language scope and release age added from the model cards and PyPI. |
+| Detect-in-output item 2 ("was generated or inferred by the model") | It can also be a value the input pass missed. |
+| 2 FAQ answers (LLM recall "will be inconsistent"; NER "small fraction of the time") | Unmeasured performance claims; hedged. |
