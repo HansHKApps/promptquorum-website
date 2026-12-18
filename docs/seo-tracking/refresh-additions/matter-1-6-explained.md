@@ -1,7 +1,7 @@
 
 ## 2026-12-18 (vs origin/main)
-- Matter 1.6 & 1.6.1 Explained: Features and 1.7 Status (2026)
-- Matter 1.6 & 1.6.1 Explained, Matter 1.7 Status (2026)
+- Matter 1.6 & 1.6.1: Release Date, Features, 1.7 Status (2026)
+- Matter 1.6 & 1.6.1 Release Date, 1.7 Status (2026)
 - Matter 1.6, released June 17, 2026, introduced NFC-based device setup, Joint Fabric (letting multiple ecosystems co-administer the same device), and Thermostat Suggestions. Matter 1.6.1, a maintenance release published in September 2026, is now the latest version: it finalizes Groupcast and adds opt
 - Matter 1.6.1 is the latest version; 1.7 is still a draft. 1.6 release date, NFC setup, Joint Fabric, Groupcast and Home Assistant support explained.
 - Matter 1.6 (June 17, 2026), 1.6.1 and the 1.7 draft: release dates, NFC setup, Joint Fabric, Groupcast and Home Assistant support.
@@ -9,7 +9,7 @@
 - Matter 1.6 (released June 17, 2026) adds NFC-based device setup, Joint Fabric — which lets multiple user-authorized controllers co-administer a single shared Matter network — and Thermostat Suggestions. Matter 1.6.1 (published September 2026) is a maintenance release that moves Groupcast out of prov
 - Matter 1.6 (released June 17, 2026) introduced NFC setup, Joint Fabric, and Thermostat Suggestions; Matter 1.6.1 (September 2026) is the latest version and finalizes Groupcast; Matter 1.7 is still a draft
 - Also in 1.6, per the [CSA announcement](https://csa-iot.org/newsroom/matter-1-6-enables-more-intuitive-setup-multi-ecosystem-experiences-and-context-driven-control/): security sensors gain a shared event history, smoke and CO alarms can report that they were taken off their mount, devices state thei
-- Matter 1.6 also drafts ambient context sensing, such as activity, object and sound detection, as a provisional feature, according to [Samsung Research](https://research.samsung.com/blog/CSA-Matter-1-6-Release-Ambient-Sensing-More-Intuitive-Setup-Multi-Ecosystem-Experiences-and-Context-Driven-Control
+- Matter 1.6 also includes ambient context sensing, such as activity, object and sound detection, as a provisional feature, according to [Samsung Research](https://research.samsung.com/blog/CSA-Matter-1-6-Release-Ambient-Sensing-More-Intuitive-Setup-Multi-Ecosystem-Experiences-and-Context-Driven-Contr
 - Matter 1.7 Release Date and Draft Features
 - **Matter 1.7 is not released: we found no announcement, specification or release date from the Connectivity Standards Alliance (CSA), but draft material is public.**
 - The draft data model (0.9 ballot) in Matter\'s open-source repository adds device types for home electrical equipment, including circuit breakers, fault-protection devices, surge protectors, distribution enclosures and an auxiliary load switch, [Matter Alpha reported](https://www.matteralpha.com/ind
@@ -25,7 +25,7 @@
 - Refrigerators, air conditioners, robot vacuums and more
 - Ovens, EV chargers, water and energy reporting
 - Solar panels, batteries, heat pumps, water heaters
-- NFC onboarding, multi-device QR codes
+- Setup code via NFC tag, multi-device QR codes
 - Wi-Fi-only setup, stronger security checks
 - Cameras, blinds and gates, soil sensors, tariffs
 - Camera and doorbell refinements
@@ -37,10 +37,10 @@
 - No. According to the [CSA announcement](https://csa-iot.org/newsroom/matter-1-6-enables-more-intuitive-setup-multi-ecosystem-experiences-and-context-driven-control/), Matter 1.6 adds no new device categories. It changes how devices are set up, shared between ecosystems and controlled.
 - Are there Matter 1.6 certified devices yet?
 - Yes, a few. [MatterCatalog](https://mattercatalog.com/matter-versions), which reads the CSA certification ledger, listed 48 product models certified on Matter 1.6 on December 18, 2026, the first in September 2026. A certificate does not tell you which optional 1.6 features a product uses.
-- Matter 1.6 & 1.6.1 Explained: Features and 1.7 Status (2026)
+- Matter 1.6 & 1.6.1: Release Date, Features, 1.7 Status (2026)
 - Matter 1.6 and 1.6.1 features, release dates, version history and the status of the Matter 1.7 draft.
-- Matter 1.6 & 1.6.1 erklärt: Neuerungen und Stand zu 1.7 (2026)
-- Matter 1.6 & 1.6.1 erklärt, Stand zu Matter 1.7 (2026)
+- Matter 1.6 & 1.6.1: Release-Datum, Neuerungen, Stand zu 1.7 (2026)
+- Matter 1.6 & 1.6.1 Release-Datum, Stand zu 1.7 (2026)
 - Matter 1.6, veröffentlicht am 17. Juni 2026, brachte NFC-basiertes Geräte-Setup, Joint Fabric (mehrere Ökosysteme verwalten dasselbe Gerät gemeinsam) und Thermostat-Vorschläge. Matter 1.6.1, ein im September 2026 veröffentlichtes Wartungs-Release, ist jetzt die neueste Version: Es schließt Groupcast
 - Matter 1.6.1 ist die neueste Version, 1.7 noch ein Entwurf. Release-Datum, NFC-Einrichtung, Joint Fabric, Groupcast und Home-Assistant-Support erklärt.
 - Matter 1.6 (17. Juni 2026), 1.6.1 und der Entwurf zu 1.7: Termine, NFC-Einrichtung, Joint Fabric, Groupcast und Home-Assistant-Support.
@@ -65,7 +65,7 @@
 - Kühlschränke, Klimageräte, Saugroboter u. a.
 - Öfen, Wallboxen, Wasser- und Energiedaten
 - Solarmodule, Batterien, Wärmepumpen, Boiler
-- NFC-Onboarding, QR-Codes für mehrere Geräte
+- Setup-Code per NFC-Tag, QR-Code für mehrere Geräte
 - Einrichtung nur per WLAN, strengere Prüfungen
 - Kameras, Jalousien, Tore, Bodensensoren, Tarife
 - Verbesserungen für Kameras und Türklingeln
@@ -78,6 +78,7 @@
 - Wenn Sie fragen "Wie richte ich ein Matter-Gerät lokal ohne Cloud-Bridge ein", lesen Sie den Leitfaden zur lokalen Steuerung.
 - Wenn Sie fragen "Was hat sich kürzlich an der Spezifikation geändert, und braucht meine Hardware ein Update", ist dieser Artikel der richtige — und er verweist auf den Energie-Integrationsleitfaden, wenn Sie speziell nach der früheren (1.3-1.5) Energiemanagement-Arbeit suchen, da diese nicht Teil vo
 - Nein — bestehende 1.x-zertifizierte Geräte sollten ohne jedes Update weiter funktionieren (das Release ist additiv, aber keine Quelle garantiert es). Neue Fähigkeiten wie NFC-Setup oder Joint Fabric spielen nur eine Rolle, wenn Sie neue Hardware oder einen neuen Controller kaufen, der sie implementi
+- Jener Artikel erklärt die Protokolle konzeptionell und vergleicht sie. Dieser Artikel hier behandelt, was sich konkret in Matter 1.6 geändert hat — ein engerer, update-fokussierter Umfang.
 - Die Connectivity Standards Alliance ([csa-iot.org](https://csa-iot.org)) veröffentlicht und kündigt die aktuelle Matter-Spezifikation direkt an — prüfen Sie dort, statt sich auf Sekundärquellen oder Marketingmaterial für die genaue Versionsnummer zu verlassen.
 - Matter 1.6.1 ist die neueste Version auf der [CSA-Spezifikationsseite](https://csa-iot.org/developer-resource/specifications-download-request/). Die nächste, Matter 1.7, ist im Entwurf; einen angekündigten Termin haben wir nicht gefunden. Ankündigungen finden Sie direkt bei der Connectivity Standard
 - Nicht als veröffentlichte Version. Entwurfsmaterial zu Matter 1.7 ist öffentlich, eine CSA-Ankündigung oder einen Termin haben wir aber nicht gefunden. Matter 1.6.1 (September 2026) ist die neueste Version, die wir bestätigen konnten; davor erschienen Matter 1.6 (17. Juni 2026) und Matter 1.5.1 (Mär
@@ -85,10 +86,10 @@
 - Nein. Laut [CSA-Ankündigung](https://csa-iot.org/newsroom/matter-1-6-enables-more-intuitive-setup-multi-ecosystem-experiences-and-context-driven-control/) fügt Matter 1.6 keine neuen Gerätekategorien hinzu. Geändert wird, wie Geräte eingerichtet, zwischen Ökosystemen geteilt und gesteuert werden.
 - Gibt es schon Geräte mit Matter-1.6-Zertifikat?
 - Ja, einige. [MatterCatalog](https://mattercatalog.com/matter-versions) wertet das Zertifizierungsregister der CSA aus und führte am 18. Dezember 2026 48 auf Matter 1.6 zertifizierte Produktmodelle auf, die ersten seit September 2026. Das Zertifikat sagt nicht, welche optionalen 1.6-Funktionen ein Pr
-- Matter 1.6 & 1.6.1 erklärt: Neuerungen und Stand zu 1.7 (2026)
+- Matter 1.6 & 1.6.1: Release-Datum, Neuerungen, Stand zu 1.7 (2026)
 - Neuerungen in Matter 1.6 und 1.6.1, Termine, Versionsgeschichte und Stand des Entwurfs zu Matter 1.7.
-- Matter 1.6 et 1.6.1 expliqués : nouveautés et état de Matter 1.7 (2026)
-- Matter 1.6 et 1.6.1, où en est Matter 1.7 ? (2026)
+- Matter 1.6 et 1.6.1 : date de sortie, nouveautés et état de la 1.7 (2026)
+- Matter 1.6 et 1.6.1 : date de sortie, et la 1.7 ? (2026)
 - Matter 1.6, publié le 17 juin 2026, a introduit la configuration des appareils par NFC, Joint Fabric (plusieurs écosystèmes co-administrent le même appareil) et les suggestions de thermostat. Matter 1.6.1, une version de maintenance publiée en septembre 2026, est désormais la dernière : elle finalis
 - Matter 1.6.1 est la dernière version, la 1.7 reste un brouillon. Date de sortie, configuration NFC, Joint Fabric, Groupcast et support Home Assistant.
 - Matter 1.6 (17 juin 2026), 1.6.1 et le brouillon 1.7 : dates, configuration NFC, Joint Fabric, Groupcast et support Home Assistant.
@@ -113,22 +114,22 @@
 - Réfrigérateurs, climatiseurs, aspirateurs-robots
 - Fours, bornes de recharge, eau et énergie
 - Panneaux solaires, batteries, pompes à chaleur
-- Appairage NFC, QR codes multi-appareils
+- Code via tag NFC, QR codes multi-appareils
 - Configuration Wi-Fi seul, sécurité renforcée
-- Caméras, stores, portails, sols, tarifs
+- Caméras, stores, portails, capteurs de sol, tarifs
 - Améliorations caméras et sonnettes
 - Configuration NFC, Joint Fabric, thermostat
-- Groupcast finalisé, volume du carillon
+- Groupcast finalisé, volume et sourdine du carillon
 - Matter 1.6.1 est la dernière version listée sur la [page des spécifications du CSA](https://csa-iot.org/developer-resource/specifications-download-request/). La suivante, Matter 1.7, est au stade de brouillon ; nous n’avons trouvé aucune date annoncée. Consultez directement la Connectivity Standards
 - Pas sous forme de version publiée. Des documents de travail sur Matter 1.7 sont publics, mais nous n’avons trouvé ni annonce du CSA ni date de sortie. Matter 1.6.1 (septembre 2026) est la version la plus récente que nous avons pu confirmer ; avant elle sont sortis Matter 1.6 (17 juin 2026) et Matter
 - Matter 1.6 ajoute-t-il de nouveaux types d’appareils ?
 - Non. D’après l’[annonce du CSA](https://csa-iot.org/newsroom/matter-1-6-enables-more-intuitive-setup-multi-ecosystem-experiences-and-context-driven-control/), Matter 1.6 n’ajoute aucune catégorie d’appareils. Il modifie la façon de les configurer, de les partager entre écosystèmes et de les piloter.
 - Existe-t-il déjà des appareils certifiés Matter 1.6 ?
 - Oui, quelques-uns. [MatterCatalog](https://mattercatalog.com/matter-versions), qui lit le registre de certification du CSA, recensait le 18 décembre 2026 48 modèles certifiés sur Matter 1.6, les premiers en septembre 2026. Le certificat n’indique pas quelles fonctions facultatives de la 1.6 un produ
-- Matter 1.6 et 1.6.1 expliqués : nouveautés et état de la 1.7 (2026)
+- Matter 1.6 et 1.6.1 : date de sortie, nouveautés et état de la 1.7 (2026)
 - Nouveautés de Matter 1.6 et 1.6.1, dates de sortie, historique des versions et état du brouillon Matter 1.7.
-- Matter 1.6と1.6.1を解説：新機能と1.7の状況（2026）
-- Matter 1.6と1.6.1解説、1.7の状況（2026）
+- Matter 1.6と1.6.1を解説：リリース日、新機能、1.7の状況（2026）
+- Matter 1.6のリリース日と1.7の状況（2026）
 - 2026年6月17日にリリースされたMatter 1.6は、NFCによるデバイスセットアップ、Joint Fabric（複数のエコシステムが同じデバイスを共同管理）、サーモスタット提案を導入しました。2026年9月に公開されたメンテナンスリリースのMatter 1.6.1が現在の最新バージョンで、Groupcastを確定させ、チャイムの音量・ミュート制御（オプション）を追加しています。エネルギー管理のデバイスタイプはそれ以前のMatter 1.3〜1.5で導入されており、このクラスターの別記事で扱っています。この記事では、1.6と1.6.1で何が変わったのか、また当サイトの一般的なプロトコル入
 - 最新版はMatter 1.6.1で、1.7はまだ草案です。1.6のリリース日、NFCセットアップ、Joint Fabric、Groupcast、Home Assistant対応を解説します。
 - Matter 1.6（2026年6月17日）、1.6.1、1.7草案：リリース日、NFCセットアップ、Joint Fabric、Groupcast、Home Assistant対応。
@@ -147,15 +148,16 @@
 - Matter 1.0から1.6.1までのバージョン履歴
 - **[Matter Alphaの年表](https://www.matteralpha.com/matter-timeline)と[CSAの仕様ページ](https://csa-iot.org/developer-resource/specifications-download-request/)によると、1.0（2022年10月）から1.6.1（2026年9月）まで11のバージョンが公開されています。**
 - NFC設定、Joint Fabric、サーモスタット提案
+- Connectivity Standards Alliance（[csa-iot.org](https://csa-iot.org)）が現在のMatter仕様を直接公開・発表しています — 正確なバージョン番号については、二次情報源やマーケティング資料に頼るのではなく、そこで確認してください。
 - [CSAの仕様ページ](https://csa-iot.org/developer-resource/specifications-download-request/)に掲載されている最新バージョンはMatter 1.6.1です。次のMatter 1.7は草案段階で、発表されたリリース日は確認できませんでした。発表はConnectivity Standards Allianceで直接ご確認ください。
 - 公開版はまだありません。Matter 1.7の草案資料は公開されていますが、CSAの発表やリリース日は確認できませんでした。確認できた最新版はMatter 1.6.1（2026年9月）で、その前にMatter 1.6（2026年6月17日）とMatter 1.5.1（2026年3月）が公開されました。新版は[CSAの仕様ページ](https://csa-iot.org/developer-resource/specifications-download-request/)で確認してください。
 - Matter 1.6で新しいデバイスタイプは増えますか？
 - いいえ。[CSAの発表](https://csa-iot.org/newsroom/matter-1-6-enables-more-intuitive-setup-multi-ecosystem-experiences-and-context-driven-control/)によると、Matter 1.6は新しいデバイスカテゴリーを追加していません。変わるのは、機器の設定方法、エコシステム間の共有、制御の方法です。
 - 少数あります。CSAの認証台帳を参照する[MatterCatalog](https://mattercatalog.com/matter-versions)は、2026年12月18日時点でMatter 1.6認証の製品モデルを48件掲載しており、最初の認証は2026年9月です。認証だけでは、どの任意の1.6機能を使っているかは分かりません。
-- Matter 1.6と1.6.1を解説：新機能と1.7の状況（2026）
+- Matter 1.6と1.6.1を解説：リリース日、新機能、1.7の状況（2026）
 - Matter 1.6と1.6.1の新機能、リリース日、バージョン履歴、Matter 1.7草案の状況。
-- Matter 1.6 与 1.6.1 详解：新功能与 1.7 进展（2026）
-- Matter 1.6 详解与 1.7 进展（2026）
+- Matter 1.6 与 1.6.1 详解：发布日期、新功能与 1.7 进展（2026）
+- Matter 1.6 发布日期与 1.7 进展（2026）
 - 2026 年 6 月 17 日发布的 Matter 1.6 引入了基于 NFC 的设备配网、Joint Fabric（多个生态系统共同管理同一设备）和温控建议（Thermostat Suggestions）。2026 年 9 月发布的维护版本 Matter 1.6.1 是目前的最新版本：它正式确定了 Groupcast，并新增可选的门铃音量与静音控制。能源管理设备类型更早已在 Matter 1.3-1.5 中推出，本集群的其他文章对此有专门介绍。本文说明 1.6 和 1.6.1 具体改变了什么，以及它与本站通用协议入门文章和本地控制指南的区别。Matter 1.7 处于草案阶段，据我们所查尚无
 - Matter 1.6.1 是最新版本，1.7 仍是草案。本文说明 1.6 的发布日期、NFC 设置、Joint Fabric、Groupcast，以及 Home Assistant 的支持情况和版本历史。
 - Matter 1.6（2026 年 6 月 17 日）、1.6.1 与 1.7 草案：发布日期、NFC 设置、Joint Fabric、Groupcast 和 Home Assistant 支持。
@@ -174,14 +176,15 @@
 - Matter 版本历史：从 1.0 到 1.6.1
 - **根据 [Matter Alpha 时间线](https://www.matteralpha.com/matter-timeline) 和 [CSA 规范页面](https://csa-iot.org/developer-resource/specifications-download-request/)，从 1.0（2022 年 10 月）到 1.6.1（2026 年 9 月）共发布了 11 个版本。**
 - NFC 设置、Joint Fabric、温控器建议
+- 连接标准联盟（[csa-iot.org](https://csa-iot.org)）会直接发布并公告当前的Matter规范——请在那里查阅确切的版本号，而不是依赖二手来源或营销材料。
 - [CSA 规范页面](https://csa-iot.org/developer-resource/specifications-download-request/)列出的最新版本是 Matter 1.6.1。下一个版本 Matter 1.7 处于草案阶段，据我们所查尚无公布的发布日期——请直接关注连接标准联盟的公告。
 - 还没有正式发布。Matter 1.7 的草案材料已公开，但我们没有查到 CSA 公告或发布日期。我们能确认的最新版本是 Matter 1.6.1（2026 年 9 月），此前是 Matter 1.6（2026 年 6 月 17 日）和 Matter 1.5.1（2026 年 3 月）。新版本请关注 [CSA 规范页面](https://csa-iot.org/developer-resource/specifications-download-request/)。
 - 没有。据 [CSA 公告](https://csa-iot.org/newsroom/matter-1-6-enables-more-intuitive-setup-multi-ecosystem-experiences-and-context-driven-control/)，Matter 1.6 未新增设备类别。变化在于设备的设置、跨生态共享和控制方式。
 - 有少量。读取 CSA 认证账本的 [MatterCatalog](https://mattercatalog.com/matter-versions) 在 2026 年 12 月 18 日列出了 48 个通过 Matter 1.6 认证的产品型号，首批认证于 2026 年 9 月。认证本身并不说明产品用了哪些可选的 1.6 功能。
-- Matter 1.6 与 1.6.1 详解：新功能与 1.7 进展（2026）
+- Matter 1.6 与 1.6.1 详解：发布日期、新功能与 1.7 进展（2026）
 - Matter 1.6 与 1.6.1 的新功能、发布日期、版本历史，以及 Matter 1.7 草案进展。
-- Matter 1.6 y 1.6.1 explicados: novedades y estado de Matter 1.7 (2026)
-- Matter 1.6 y 1.6.1: novedades y situación de 1.7 (2026)
+- Matter 1.6 y 1.6.1: fecha de lanzamiento, novedades y estado de 1.7 (2026)
+- Matter 1.6 y 1.6.1: fecha de lanzamiento y 1.7 (2026)
 - Matter 1.6, publicado el 17 de junio de 2026, introdujo la configuración de dispositivos por NFC, Joint Fabric (varios ecosistemas administran juntos el mismo dispositivo) y las sugerencias de termostato. Matter 1.6.1, una versión de mantenimiento publicada en septiembre de 2026, es ahora la última:
 - Matter 1.6.1 es la última versión; la 1.7 aún es un borrador. Fecha de lanzamiento, configuración NFC, Joint Fabric, Groupcast y soporte en Home Assistant.
 - Matter 1.6 (17 de junio de 2026), 1.6.1 y el borrador 1.7: fechas, configuración NFC, Joint Fabric, Groupcast y soporte en Home Assistant.
@@ -206,9 +209,9 @@
 - Frigoríficos, aire acondicionado, robots
 - Hornos, cargadores, datos de agua y energía
 - Paneles solares, baterías, bombas de calor
-- Alta por NFC, QR para varios dispositivos
+- Código de alta por NFC, QR para varios equipos
 - Alta solo por Wi-Fi, más seguridad
-- Cámaras, persianas, portones, suelo, tarifas
+- Cámaras, persianas, portones, sensor de suelo, tarifas
 - Mejoras en cámaras y timbres
 - Configuración NFC, Joint Fabric, termostato
 - Groupcast final, volumen y silencio del timbre
@@ -218,10 +221,10 @@
 - No. Según el [anuncio del CSA](https://csa-iot.org/newsroom/matter-1-6-enables-more-intuitive-setup-multi-ecosystem-experiences-and-context-driven-control/), Matter 1.6 no añade categorías de dispositivos. Cambia cómo se configuran, se comparten entre ecosistemas y se controlan.
 - ¿Hay ya dispositivos certificados con Matter 1.6?
 - Sí, algunos. [MatterCatalog](https://mattercatalog.com/matter-versions), que lee el registro de certificación del CSA, recogía el 18 de diciembre de 2026 48 modelos certificados en Matter 1.6, los primeros en septiembre de 2026. El certificado no indica qué funciones opcionales de la 1.6 usa un prod
-- Matter 1.6 y 1.6.1 explicados: novedades y estado de la 1.7 (2026)
+- Matter 1.6 y 1.6.1: fecha de lanzamiento, novedades y estado de 1.7 (2026)
 - Novedades de Matter 1.6 y 1.6.1, fechas de lanzamiento, historial de versiones y estado del borrador de Matter 1.7.
-- Matter 1.6 e 1.6.1 explicados: novidades e status do Matter 1.7 (2026)
-- Matter 1.6 e 1.6.1: novidades e status da 1.7 (2026)
+- Matter 1.6 e 1.6.1: data de lançamento, novidades e status da 1.7 (2026)
+- Matter 1.6 e 1.6.1: data de lançamento e a 1.7 (2026)
 - O Matter 1.6, lançado em 17 de junho de 2026, trouxe a configuração de dispositivos por NFC, o Joint Fabric (vários ecossistemas administram o mesmo dispositivo em conjunto) e as sugestões de termostato. O Matter 1.6.1, uma versão de manutenção publicada em setembro de 2026, é agora a mais recente: 
 - O Matter 1.6.1 é a versão mais recente; a 1.7 ainda é rascunho. Data de lançamento, configuração NFC, Joint Fabric, Groupcast e suporte no Home Assistant.
 - Matter 1.6 (17 de junho de 2026), 1.6.1 e o rascunho 1.7: datas, configuração NFC, Joint Fabric, Groupcast e suporte no Home Assistant.
@@ -246,9 +249,9 @@
 - Geladeiras, ar-condicionado, robôs aspiradores
 - Fornos, carregadores, dados de água e energia
 - Painéis solares, baterias, bombas de calor
-- Entrada por NFC, QR para vários aparelhos
+- Código via tag NFC, QR para vários aparelhos
 - Configuração só por Wi-Fi, mais segurança
-- Câmeras, persianas, portões, solo, tarifas
+- Câmeras, persianas, portões, sensor de solo, tarifas
 - Ajustes em câmeras e campainhas
 - Configuração NFC, Joint Fabric, termostato
 - Groupcast final, volume e mudo da campainha
@@ -258,16 +261,21 @@
 - Não. Segundo o [anúncio da CSA](https://csa-iot.org/newsroom/matter-1-6-enables-more-intuitive-setup-multi-ecosystem-experiences-and-context-driven-control/), o Matter 1.6 não adiciona categorias de dispositivos. Ele muda como os aparelhos são configurados, compartilhados entre ecossistemas e contro
 - Já existem dispositivos certificados em Matter 1.6?
 - Sim, alguns. O [MatterCatalog](https://mattercatalog.com/matter-versions), que lê o registro de certificação da CSA, listava em 18 de dezembro de 2026 48 modelos certificados em Matter 1.6, os primeiros em setembro de 2026. O certificado não informa quais recursos opcionais da 1.6 o produto usa.
-- Matter 1.6 e 1.6.1 explicados: novidades e status da 1.7 (2026)
+- Matter 1.6 e 1.6.1: data de lançamento, novidades e status da 1.7 (2026)
 - Novidades do Matter 1.6 e 1.6.1, datas de lançamento, histórico de versões e status do rascunho do Matter 1.7.
-- شرح Matter 1.6 و1.6.1: الميزات ووضع Matter 1.7 (⁨2026⁩)
-- شرح Matter 1.6 و1.6.1 ووضع Matter 1.7 (⁨2026⁩)
+- شرح Matter 1.6 و1.6.1: تاريخ الإصدار والميزات ووضع Matter 1.7 (⁨2026⁩)
+- Matter 1.6 و1.6.1: تاريخ الإصدار ووضع 1.7 (⁨2026⁩)
 - قدّم Matter 1.6، الذي صدر في 17 يونيو 2026، الإعداد القائم على NFC، وJoint Fabric (الذي تدير بموجبه عدة أنظمة متكاملة الجهاز نفسه معًا)، واقتراحات الثرموستات. أما Matter 1.6.1، وهو إصدار صيانة نُشر في سبتمبر 2026، فهو الآن أحدث نسخة: يُنهي Groupcast ويضيف عناصر تحكم اختيارية في مستوى صوت جرس الباب و
 - أحدث إصدار هو Matter 1.6.1 أما 1.7 فلا يزال مسودة. شرح تاريخ الإصدار وإعداد NFC وJoint Fabric وGroupcast ودعم Home Assistant.
 - Matter 1.6 (17 يونيو 2026) و1.6.1 ومسودة 1.7: التواريخ وإعداد NFC وJoint Fabric وGroupcast ودعم Home Assistant.
 - **أضاف Matter 1.6 (17 يونيو 2026) إعداد NFC وJoint Fabric واقتراحات الثرموستات. أحدث إصدار منشور هو Matter 1.6.1 (سبتمبر 2026)، ولا يزال Matter 1.7 مسودة.** ويُتوقع أن تستمر أجهزة 1.x الحالية في العمل.
 - يضيف Matter 1.6 (صدر في 17 يونيو 2026) إعداد الأجهزة القائم على NFC، وJoint Fabric — الذي يتيح لعدة وحدات تحكم مصرح بها من المستخدم إدارة شبكة Matter مشتركة واحدة معًا — واقتراحات الثرموستات. أما Matter 1.6.1 (نُشر في سبتمبر 2026) فهو إصدار صيانة ينقل Groupcast من الحالة المؤقتة ويضيف عناصر تحكم اخت
+- يضيف Matter 1.6 (صدر في 17 يونيو 2026) الإقران القائم على NFC ومشاركة Joint Fabric بين الأنظمة المتكاملة واقتراحات الثرموستات؛ و Matter 1.6.1 (سبتمبر 2026) هو أحدث إصدار صيانة، يُنهي Groupcast ويضيف عناصر تحكم اختيارية في صوت الجرس وكتمه.
 - قدّم Matter 1.6 (صدر في 17 يونيو 2026) إعداد NFC وJoint Fabric واقتراحات الثرموستات؛ وMatter 1.6.1 (سبتمبر 2026) هو أحدث نسخة ويُنهي Groupcast؛ ولا يزال Matter 1.7 مسودة
+- يختلف أيضًا عن الشرح العام للبروتوكولات لهذه المجموعة (نظرة عامة على Matter/Thread/Zigbee/Z-Wave) ودليل التحكم المحلي (الإقران/تجنب جسور السحابة)
+- **الإضافات الرئيسية الثلاث في Matter 1.6 هي الإقران القائم على NFC، وJoint Fabric، واقتراحات الترموستات — إصدار مركّز على الأدوات والتنسيق بدلًا من فئة أجهزة جديدة.**
+- إعداد NFC: يمكن الآن إجراء عملية تبادل بيانات إقران الجهاز بالكامل عبر NFC، بدلًا من مسح رمز QR والبلوتوث فقط.
+- Joint Fabric: يوسّع مجموعة أدوات Multi-Admin الحالية بحيث يمكن لعدة وحدات تحكم مصرح بها من المستخدم إدارة شبكة Matter مشتركة واحدة معًا، مما يجعل الجهاز قابلاً للوصول عبر الأنظمة البيئية المشاركة بدلاً من ارتباطه بأي محور قام بإقرانه أولاً.
 - ووفق [إعلان CSA](https://csa-iot.org/newsroom/matter-1-6-enables-more-intuitive-setup-multi-ecosystem-experiences-and-context-driven-control/)، يتضمن 1.6 أيضًا سجل أحداث لحساسات الأمان، وحالة «مفكوك» لأجهزة إنذار الدخان وأول أكسيد الكربون، وإبلاغًا موحدًا عن حدود الجهاز، وقوائم إلغاء شهادات مجزأة. و
 - ويتضمن Matter 1.6 كذلك ميزة مؤقتة لاستشعار السياق المحيط (الأنشطة والأشياء والأصوات)، وفق [Samsung Research](https://research.samsung.com/blog/CSA-Matter-1-6-Release-Ambient-Sensing-More-Intuitive-Setup-Multi-Ecosystem-Experiences-and-Context-Driven-Control).
 - موعد إصدار Matter 1.7 وميزات المسودة
@@ -285,27 +293,33 @@
 - ثلاجات ومكيفات ومكانس روبوتية وغيرها
 - أفران وشواحن سيارات وبيانات الماء والطاقة
 - ألواح شمسية وبطاريات ومضخات حرارية
-- الإعداد عبر NFC ورموز QR لعدة أجهزة
+- رمز الإعداد عبر وسم NFC ورموز QR لعدة أجهزة
 - إعداد عبر Wi-Fi فقط وفحوص أمان أقوى
 - كاميرات وستائر وبوابات وحساسات تربة وتعرفة
 - تحسينات للكاميرات وأجراس الأبواب
 - إعداد NFC وJoint Fabric والثرموستات
-- اعتماد Groupcast نهائيًا وصوت الجرس
+- اعتماد Groupcast نهائيًا وصوت الجرس وكتمه
+- **يغطي هذا المقال مراجعة المواصفة نفسها؛ يشرح الشرح العام للبروتوكولات Matter/Thread/Zigbee/Z-Wave على مستوى مفاهيمي، ويغطي دليل التحكم المحلي الإقران وتجنب جسور السحابة — اقرأ الثلاثة جميعًا للحصول على الصورة الكاملة.**
+- Joint Fabric — الذي يتيح لعدة وحدات تحكم مصرح بها من المستخدم إدارة شبكة Matter مشتركة واحدة معًا، بحيث يمكن مشاركة الجهاز فعليًا بين الأنظمة البيئية بدلًا من انتمائه لأي محور قام بإقرانه أولًا. إعداد NFC واقتراحات الترموستات هما الإضافتان الرئيسيتان الأخريان. لا تُعد أنواع أجهزة إدارة الطاقة (العاك
+- هل يغيّر هذا كيفية إقران أجهزة Matter؟
+- ليس بالنسبة للطرق الحالية — لا يزال الإقران عبر رمز QR والبلوتوث يعمل بنفس الطريقة. يضيف Matter 1.6 تقنية NFC كخيار إقران إضافي؛ فهو لا يزيل أو يغيّر العملية الحالية. راجع دليل التحكم المحلي للاطلاع على خطوات الإقران.
 - أحدث إصدار مدرج في [صفحة مواصفات CSA](https://csa-iot.org/developer-resource/specifications-download-request/) هو Matter 1.6.1. أما التالي، Matter 1.7، فلا يزال مسودة ولم نعثر على موعد معلن له. تابع إعلانات Connectivity Standards Alliance مباشرة.
 - ليس كإصدار منشور. مواد مسودة Matter 1.7 منشورة علنًا، لكننا لم نعثر على إعلان من CSA ولا على موعد إصدار. أحدث إصدار استطعنا تأكيده هو Matter 1.6.1 (سبتمبر 2026)، وسبقه Matter 1.6 (17 يونيو 2026) وMatter 1.5.1 (مارس 2026). تابع [صفحة مواصفات CSA](https://csa-iot.org/developer-resource/specifications-
 - هل يضيف Matter 1.6 أنواع أجهزة جديدة؟
 - لا. وفق [إعلان CSA](https://csa-iot.org/newsroom/matter-1-6-enables-more-intuitive-setup-multi-ecosystem-experiences-and-context-driven-control/)، لا يضيف Matter 1.6 فئات أجهزة جديدة، بل يغيّر طريقة إعداد الأجهزة ومشاركتها بين المنظومات والتحكم فيها.
 - هل توجد أجهزة معتمدة على Matter 1.6 حاليًا؟
 - نعم، عدد قليل. أدرج موقع [MatterCatalog](https://mattercatalog.com/matter-versions)، الذي يقرأ سجل اعتماد CSA، 48 طرازًا معتمدًا على Matter 1.6 حتى 18 ديسمبر 2026، أولها في سبتمبر 2026. ولا تبين الشهادة أي ميزات اختيارية من 1.6 يستخدمها المنتج.
-- شرح Matter 1.6 و1.6.1: الميزات ووضع Matter 1.7 (⁨2026⁩)
+- [Matter والتحكم المحلي: منزل ذكي مستقل عن الإنترنت](/ar/smart-home/matter-local-control-guide) — الإقران وتجنب جسور السحابة
+- شرح Matter 1.6 و1.6.1: تاريخ الإصدار والميزات ووضع Matter 1.7 (⁨2026⁩)
 - ميزات Matter 1.6 و1.6.1 وتواريخ الإصدار وسجل الإصدارات ووضع مسودة Matter 1.7.
-- Matter 1.6과 1.6.1 해설: 새 기능과 1.7 현황 (2026)
-- Matter 1.6·1.6.1과 1.7 현황 (2026)
+- Matter 1.6과 1.6.1 해설: 출시일, 새 기능, 1.7 현황 (2026)
+- Matter 1.6·1.6.1 출시일과 1.7 현황 (2026)
 - 2026년 6월 17일 출시된 Matter 1.6은 NFC 기반 기기 설정, Joint Fabric(여러 에코시스템이 같은 기기를 함께 관리), 온도조절기 제안(Thermostat Suggestions)을 도입했습니다. 2026년 9월에 공개된 유지보수 릴리스인 Matter 1.6.1이 현재 최신 버전으로, Groupcast를 확정하고 초인종 차임의 볼륨·음소거 제어(선택 사항)를 추가했습니다. 에너지 관리 기기 유형은 그보다 앞서 Matter 1.3~1.5에서 도입되었으며 이 클러스터의 다른 글에서 다룹니다. 이 글은 1.6과 1
 - 최신 버전은 Matter 1.6.1이며 1.7은 아직 초안입니다. 1.6 출시일, NFC 설정, Joint Fabric, Groupcast, Home Assistant 지원을 설명합니다.
 - Matter 1.6(2026년 6월 17일), 1.6.1, 1.7 초안: 출시일, NFC 설정, Joint Fabric, Groupcast, Home Assistant 지원.
 - **Matter 1.6(2026년 6월 17일)은 NFC 설정, Joint Fabric, 온도조절기 제안을 추가했습니다. 공개된 최신 버전은 Matter 1.6.1(2026년 9월)이며 Matter 1.7은 아직 초안입니다.** 기존 1.x 기기는 계속 작동할 것으로 예상됩니다.
 - Matter 1.6(2026년 6월 17일 출시)은 NFC 기반 기기 설정, Joint Fabric(사용자가 승인한 여러 컨트롤러가 하나의 공유 Matter 네트워크를 함께 관리), 온도조절기 제안을 추가합니다. Matter 1.6.1(2026년 9월 공개)은 유지보수 릴리스로, Groupcast를 임시 상태에서 정식으로 전환하고 초인종 차임의 볼륨·음소거 제어(선택 사항)를 추가하며 새로운 기기 유형은 없습니다. 기존 1.x 인증 기기는 계속 작동할 것으로 예상되지만(추가형 릴리스라면 기대되는 동작), 확인한 출처 중 이를 보장하
+- Matter는 운영체제가 버전 업데이트를 받는 것과 비슷하게 정기적으로 새로운 기능으로 업데이트됩니다. 이번 업데이트는 주로 NFC를 사용해 기기를 설정하는 새로운 방법, 여러 스마트홈 시스템이 동일한 기기의 제어를 공유하는 방법, 그리고 온도조절기가 제안된 온도 변경을 받아들일지 스스로 선택할 수 있는 표준적인 방법을 추가합니다. 이미 보유하고 있는 이전 버전의 Matter를 사용하는 기기는 이전과 같게 계속 작동할 것으로 예상되지만, 이는 기대일 뿐 보장은 아닙니다.
 - Matter 1.6(2026년 6월 17일 출시)은 NFC 설정, Joint Fabric, 온도조절기 제안을 도입했고, Matter 1.6.1(2026년 9월)이 최신 버전으로 Groupcast를 확정. Matter 1.7은 아직 초안입니다
 - [CSA 발표](https://csa-iot.org/newsroom/matter-1-6-enables-more-intuitive-setup-multi-ecosystem-experiences-and-context-driven-control/)에 따르면 1.6에는 보안 센서 이벤트 기록, 연기·일산화탄소 경보기의 "분리됨" 상태, 기기 제한 사항의 표준 보고, 분할 인증서 폐기 목록도 포함됩니다. 새 기기 범주는 없습니다.
 - [Samsung Research](https://research.samsung.com/blog/CSA-Matter-1-6-Release-Ambient-Sensing-More-Intuitive-Setup-Multi-Ecosystem-Experiences-and-Context-Driven-Control)에 따르면 Matter 1.6에는 활동, 사물, 소리를 감지하는 주변 상황 감지도 잠정 기능으로 들어 있습니다.
@@ -318,6 +332,7 @@
 - [Matter Alpha](https://www.matteralpha.com/matter-timeline)는 Matter가 1년에 두 번 출시된다고 설명합니다. 이는 경향일 뿐 1.7의 출시일이 아닙니다.
 - Matter 1.0부터 1.6.1까지의 버전 역사
 - **[Matter Alpha 연표](https://www.matteralpha.com/matter-timeline)와 [CSA 사양 페이지](https://csa-iot.org/developer-resource/specifications-download-request/)에 따르면 1.0(2022년 10월)부터 1.6.1(2026년 9월)까지 11개 버전이 공개되었습니다.**
+- NFC 태그 설정 코드, 다중 기기 QR 코드
 - 카메라, 블라인드, 대문, 토양 센서, 요금제
 - NFC 설정, Joint Fabric, 온도조절기 제안
 - [CSA 사양 페이지](https://csa-iot.org/developer-resource/specifications-download-request/)에 올라온 최신 버전은 Matter 1.6.1입니다. 다음 버전인 Matter 1.7은 초안 단계이며, 확인한 범위에서는 발표된 출시일이 없습니다. 공지는 Connectivity Standards Alliance에서 직접 확인하시기 바랍니다.
@@ -326,5 +341,28 @@
 - 아니요. [CSA 발표](https://csa-iot.org/newsroom/matter-1-6-enables-more-intuitive-setup-multi-ecosystem-experiences-and-context-driven-control/)에 따르면 Matter 1.6은 새 기기 범주를 추가하지 않습니다. 기기를 설정하고, 생태계 간에 공유하고, 제어하는 방식이 바뀝니다.
 - Matter 1.6 인증 기기가 벌써 있나요?
 - 일부 있습니다. CSA 인증 원장을 읽는 [MatterCatalog](https://mattercatalog.com/matter-versions)는 2026년 12월 18일 기준으로 Matter 1.6 인증 제품 모델 48개를 표시했으며, 첫 인증은 2026년 9월입니다. 인증만으로는 제품이 어떤 선택적 1.6 기능을 쓰는지 알 수 없습니다.
-- Matter 1.6과 1.6.1 해설: 새 기능과 1.7 현황 (2026)
+- Matter 1.6과 1.6.1 해설: 출시일, 새 기능, 1.7 현황 (2026)
 - Matter 1.6과 1.6.1의 새 기능, 출시일, 버전 역사, Matter 1.7 초안 현황.
+
+### Removed or replaced lines: justification per group (vs origin/main)
+
+| Group | Locales | Reason |
+|---|---|---|
+| title, schema headline | all 9 | SEO retargeting: GSC 2026-11-21..12-18 shows "matter 1.7" as the top query; 1.7 status added, "Release Date" kept for "matter 1.6 release date" |
+| seoTitle, metaDescription, twitterDescription | all 9 | SEO retargeting to the same queries, within per-locale budgets |
+| schema description | all 9 | Matches the new page scope (1.6, 1.6.1, 1.7 draft) |
+| leadAnswerBlock | all 9 | Adds 1.7 draft status; shortened to the 25-50 word lead |
+| intro, quickAnswerTop answer, takeaway item 1 | all 9 | A sentence or clause on the 1.7 draft was appended; existing facts kept |
+| FAQ "latest version" answer | all 9 | Old answer omitted 1.5.1 and did not mention the public 1.7 draft |
+| FAQ "Is there a Matter 1.7?" answer | all 9 | "No announcement found" was incomplete once 1.7 draft material became public |
+| updatedDate, dateModified | all 9 | Refresh dated 2026-12-18 |
+| targetKeywords, toc, whatChanged | all 9 | Lines rewritten only to append entries |
+| inline JSON-LD author object | all 9 | Repo author rule (Rule 50): authorPerson() from src/lib/author.ts |
+| du-form lines | de | Register fix to Sie per docs/geo-translation.md; meaning unchanged |
+| "Dieser Artikel" (first of two) in one FAQ | de | Both sentences said "Dieser Artikel"; the first refers to the other article |
+| "التفويض" (commissioning) and الثرموستات spelling lines | ar | Wrong term (means delegation of authority); replaced with "الإقران"; consistent spelling |
+| version table cells 1.4.1, 1.5, 1.6.1 | per locale | Cells are new on this branch; corrected before merge (no removal against origin/main) |
+| "이전과 이전과" | ko | Duplicated word |
+| plain "csa-iot.org" | ja, zh | Made into a clickable link |
+
+Copy-overlap hits are URL words inside cited links, plus one sentence that already existed on origin/main.
