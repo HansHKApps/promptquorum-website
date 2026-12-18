@@ -8,6 +8,9 @@
 // is classed like the other Ollama clients (Enchanted: local, engine external). Not tested hands-on.
 // LICENCE: none found. The repo root has no LICENSE file (raw.githubusercontent.com/.../LICENSE = 404, GitHub API licence = null) although the
 // site and privacy page say "open source", so it is recorded as unstated, never as MIT/GPL.
+// Re-checked 2026-12-18 (same sources + iTunes lookup per storefront): still v1.2, last commit 2026-08-16 (upstream quiet, warning on).
+// Listed in US/GB/CH/JP/KR/BR/SA among others; NOT listed in any of 27 EU storefronts or CN. orchestrator/Cargo.toml declares
+// license = "MIT", but there is still no LICENSE file and nothing states terms for the iOS app, so the licence stays "not stated".
 // Price: App Store "Free"; no in-app purchases named; the README calls accounts/billing/cloud sync a deferred premium layer.
 // Mobile-chat comparison: offline=false (inference runs on the server, nothing runs on the phone), visionInput=true ("vision models can see
 // your images"), voice=true (on-device dictation + read-aloud replies). importModels/modelDownloads not stated for an app that holds no models — left unset.
@@ -52,12 +55,12 @@ export const app: ToolRecord = {
   compare: { offline: false, visionInput: true, voice: true },
   reviewSlug: 'phantasm-review',
   pqReview: {
-    date: '2026-11-13',
+    date: '2026-12-18',
     version: '1.2',
     versionSourceUrl: 'https://apps.apple.com/us/app/phantasm/id6785720059',
   },
   verdict: 'Best for iPhone owners who already run Ollama, vLLM or llama.cpp at home and want a free, account-free native chat client, if they accept that it is a young project with no licence file and that it runs no model on the phone.',
-  lastVerifiedDate: '2026-11-13',
-  lastUpstreamUpdate: '2026-08-16', // newer of App Store v1.2 (2026-07-25) and the last GitHub commit (2026-08-16T17:23Z, "Bump version to 1.3 (4)"), read 2026-11-13
+  lastVerifiedDate: '2026-12-18',
+  lastUpstreamUpdate: '2026-08-16', // newer of App Store v1.2 (2026-07-25) and the last GitHub commit (2026-08-16T17:23Z, "Bump version to 1.3 (4)"), read 2026-11-13, unchanged 2026-12-18
   lastUpstreamUpdateSource: 'https://github.com/benthecarman/phantasm/commits',
 }
