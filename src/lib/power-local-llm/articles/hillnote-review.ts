@@ -141,7 +141,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "Maintenance: desktop version 0.46.0 was released on 15 December 2026, the Android app was updated on 12 December and the iPhone app on 13 December 2026, so no stale-project warning applies.",
           "Cost: a free plan plus paid Plus, Pro and Team plans; the figures are in the Get It table.",
-          "AI: a built-in Ollama engine on desktop, Apple Intelligence or other on-device AI on phones, downloadable models on iPhone, and optional cloud models.",
+          "AI: a built-in Ollama engine on desktop, Apple Intelligence or other on-device AI on phones, built-in and downloadable models on iPhone, and optional cloud models.",
           "Licence: the terms call the core app proprietary; the GitHub repository holds only a README and release downloads.",
           "Maker: Hillnote says it is built by Colloqi, a small software company in Bengaluru, India; the App Store seller is listed as Rajath Bail."
         ],
@@ -290,14 +290,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "Data Flow and Privacy",
         "content": [
-          "**Your documents stay on your disk while sync is off, but the apps send anonymous usage analytics by default.** The [privacy policy](https://hillnote.com/privacy) (dated 16 December 2026) says the desktop app and web app send usage events to Google Analytics and the phone apps to Google Analytics for Firebase, from which Google derives an approximate city-level location using the IP address; the phone apps also send crash reports through Firebase Crashlytics. Notes, titles, search queries, AI prompts and email addresses are not included, the policy says. You can switch analytics off in Settings › Advanced on desktop and Settings → Share anonymous usage analytics on the phone; the policy says you can object to analytics and crash reports by switching analytics off, but does not state outright that the switch stops crash reports.",
+          "**Your documents stay on your disk while sync is off, but the apps send anonymous usage analytics by default.** The [privacy policy](https://hillnote.com/privacy) (dated 16 December 2026) says the desktop app and web app send usage events to Google Analytics and the phone apps to Google Analytics for Firebase; for the phone apps, Google derives an approximate city-level location from the IP address, while the desktop app sends the country set in the system's region settings; the phone apps also send crash reports through Firebase Crashlytics. Notes, titles, search queries, AI prompts and email addresses are not included, the policy says. You can switch analytics off in Settings › Advanced on desktop and Settings → Share anonymous usage analytics on the phone; the policy says you can object to analytics and crash reports by switching analytics off, but does not state outright that the switch stops crash reports.",
           "With sync on, the policy lists your email address for sign-in, an optional display name, sync and activity metadata, collaboration roles, channel messages, published content and billing status. Synced workspaces are stored on AWS. The service can read synced notes that have no password, which is what makes search, AI, routines and publishing possible; password-protected notes are encrypted on your device and the key never reaches Hillnote's servers, the policy says. Channel messages are not end-to-end encrypted.",
           "Premium AI use is optional: queries and content go to the model provider's servers and may be used for model training under that provider's policy. According to the [documentation](https://hillnote.com/docs/privacy-and-your-data), dictation with the Auto engine sends Whisper recordings over ten minutes to the cloud if you are signed in, and the voice assistant runs in the cloud. The website's analytics cookies stay off until accepted in the EU, EEA, UK and Switzerland and are on elsewhere; the policy names no advertising SDKs."
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "These are the maker's declarations, not audit results, and PromptQuorum has not inspected network traffic. The [security page](https://hillnote.com/security) says nothing leaves the device until you turn on sync, which reads narrower than the analytics section of the privacy policy, so go by the policy. The policy is governed by Indian law, with disputes before the courts in Bangalore."
+            "text": "These are the maker's declarations, not audit results, and PromptQuorum has not inspected network traffic. The [security page](https://hillnote.com/security) says nothing leaves the device until you turn on sync; it does not mention the usage analytics the policy describes, so go by the policy. The policy is governed by Indian law, with disputes before the courts in Bangalore."
           }
         ]
       },
@@ -318,7 +318,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Licence.** The core app is proprietary, so its source cannot be inspected.",
           "**Mobile versus desktop.** The phone apps and the desktop app use separate version numbers, and the sources give no full feature-by-feature comparison.",
           "**Intel Mac and Linux.** The maker names Intel Macs and Linux in places, but the latest release has no file for either.",
-          "**Company.** Colloqi is named as the maker, but the pages checked give no registered legal entity or postal address."
+          "**Company.** Colloqi's [privacy page](https://colloqi.com/privacy) names Colloqi Consulting (OPC) Private Limited, Bengaluru, as responsible for Hillnote; we did not check a company register."
         ]
       },
       "vsAlternatives": {
@@ -363,7 +363,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Which local models does Hillnote use?",
-            "a": "On the desktop, the built-in Ollama engine takes models from the Ollama library and Hugging Face, and setup offers Gemma 4. On iPhone, the App Store version history lists downloadable Gemma 3, Qwen3 and Gemma 4 E2B models."
+            "a": "On the desktop, the built-in Ollama engine takes models from the Ollama library and Hugging Face, and setup offers Gemma 4. On iPhone, the App Store version history lists a built-in model plus downloadable Gemma 3, Qwen3 and Gemma 4 E2B models."
           },
           {
             "q": "How do premium model credits work?",
@@ -395,7 +395,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Hillnote terms of service](https://hillnote.com/terms) — licence of the app, accessed 18 December 2026.",
           "[Hillnote documentation](https://hillnote.com/docs/privacy-and-your-data) — privacy, dictation and local AI, accessed 18 December 2026.",
           "[Hillnote security page](https://hillnote.com/security) — encryption and sync statements, accessed 18 December 2026.",
-          "[About Hillnote](https://hillnote.com/about) and [Colloqi](https://colloqi.com) — maker and location, accessed 18 December 2026.",
+          "[About Hillnote](https://hillnote.com/about) and [Colloqi](https://colloqi.com), [Colloqi privacy page](https://colloqi.com/privacy) — maker and location, accessed 18 December 2026.",
           "[Hillnote on GitHub](https://github.com/Rajathbail/hillnote) — README, releases and assets, accessed 18 December 2026.",
           "[Hillnote on the App Store](https://apps.apple.com/app/hillnote/id6754959344) — description, version history and requirements, accessed 18 December 2026.",
           "[Hillnote on Google Play](https://play.google.com/store/apps/details?id=com.hilltask.mobile.android) — listing and update date, accessed 18 December 2026."
@@ -611,7 +611,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "Pflege: Die Desktop-Version 0.46.0 erschien am 15. Dezember 2026, die Android-App wurde am 12. und die iPhone-App am 13. Dezember 2026 aktualisiert; eine Warnung vor veralteten Projekten entfällt.",
           "Kosten: ein Gratis-Tarif plus die kostenpflichtigen Tarife Plus, Pro und Team; die Beträge stehen in der Tabelle „Bezugsquelle“.",
-          "KI: eine eingebaute Ollama-Engine auf dem Desktop, Apple Intelligence oder andere KI auf dem Gerät auf Handys, herunterladbare Modelle auf dem iPhone sowie optionale Cloud-Modelle.",
+          "KI: eine eingebaute Ollama-Engine auf dem Desktop, Apple Intelligence oder andere KI auf dem Gerät auf Handys, ein integriertes und herunterladbare Modelle auf dem iPhone sowie optionale Cloud-Modelle.",
           "Lizenz: Die Nutzungsbedingungen nennen die Kern-App proprietär; das GitHub-Repository enthält nur eine README und Release-Downloads.",
           "Hersteller: Hillnote nennt Colloqi als Entwickler, ein kleines Softwareunternehmen in Bengaluru, Indien; als App-Store-Verkäufer ist Rajath Bail eingetragen."
         ],
@@ -760,14 +760,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "Datenfluss und Datenschutz",
         "content": [
-          "**Ihre Dokumente bleiben bei ausgeschaltetem Sync auf Ihrer Festplatte, die Apps senden aber standardmäßig anonyme Nutzungsanalysen.** Laut [Datenschutzerklärung](https://hillnote.com/privacy) (Stand 16. Dezember 2026) schicken Desktop- und Web-App Nutzungsereignisse an Google Analytics und die Handy-Apps an Google Analytics for Firebase, wobei Google aus der IP-Adresse einen ungefähren Standort auf Stadtebene ableitet; die Handy-Apps senden außerdem Absturzberichte über Firebase Crashlytics. Notizen, Titel, Suchanfragen, KI-Prompts und E-Mail-Adressen sind laut Erklärung nicht enthalten. Abschalten lässt sich die Analyse am Desktop unter Settings › Advanced und am Handy unter Settings → Share anonymous usage analytics; laut Erklärung können Sie Analyse und Absturzberichten widersprechen, indem Sie die Analyse abschalten, sie sagt aber nicht ausdrücklich, dass der Schalter die Absturzberichte stoppt.",
+          "**Ihre Dokumente bleiben bei ausgeschaltetem Sync auf Ihrer Festplatte, die Apps senden aber standardmäßig anonyme Nutzungsanalysen.** Laut [Datenschutzerklärung](https://hillnote.com/privacy) (Stand 16. Dezember 2026) schicken Desktop- und Web-App Nutzungsereignisse an Google Analytics und die Handy-Apps an Google Analytics for Firebase; bei den Handy-Apps leitet Google aus der IP-Adresse einen ungefähren Standort auf Stadtebene ab, die Desktop-App sendet das in den Regionseinstellungen gewählte Land; die Handy-Apps senden außerdem Absturzberichte über Firebase Crashlytics. Notizen, Titel, Suchanfragen, KI-Prompts und E-Mail-Adressen sind laut Erklärung nicht enthalten. Abschalten lässt sich die Analyse am Desktop unter Settings › Advanced und am Handy unter Settings → Share anonymous usage analytics; laut Erklärung können Sie Analyse und Absturzberichten widersprechen, indem Sie die Analyse abschalten, sie sagt aber nicht ausdrücklich, dass der Schalter die Absturzberichte stoppt.",
           "Bei eingeschaltetem Sync nennt die Erklärung Ihre E-Mail-Adresse zur Anmeldung, einen optionalen Anzeigenamen, Sync- und Aktivitätsmetadaten, Rollen bei der Zusammenarbeit, Channel-Nachrichten, veröffentlichte Inhalte und den Abrechnungsstatus. Synchronisierte Workspaces liegen bei AWS. Notizen ohne Passwort kann der Dienst lesen, wodurch Suche, KI, Routinen und Veröffentlichen erst möglich werden; passwortgeschützte Notizen werden auf Ihrem Gerät verschlüsselt, und der Schlüssel erreicht laut Erklärung nie die Server von Hillnote. Channel-Nachrichten sind nicht Ende-zu-Ende-verschlüsselt.",
           "Die Nutzung von Premium-KI ist optional: Anfragen und Inhalte gehen an die Server des Modellanbieters und können nach dessen Richtlinien zum Training verwendet werden. Laut [Dokumentation](https://hillnote.com/docs/privacy-and-your-data) schickt das Diktat mit der Auto-Engine Whisper-Aufnahmen über zehn Minuten in die Cloud, wenn Sie angemeldet sind, und der Sprachassistent läuft in der Cloud. Die Analyse-Cookies der Website bleiben in EU, EWR, Großbritannien und der Schweiz bis zur Zustimmung aus und sind andernorts aktiv; die Erklärung nennt keine Werbe-SDKs."
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "Das sind Erklärungen des Herstellers, keine Prüfergebnisse, und PromptQuorum hat den Netzwerkverkehr nicht untersucht. Die [Sicherheitsseite](https://hillnote.com/security) sagt, nichts verlasse das Gerät, bis Sie Sync einschalten; das ist enger formuliert als der Analyse-Abschnitt der Datenschutzerklärung, also gilt die Erklärung. Sie unterliegt indischem Recht, Streitigkeiten gehören vor die Gerichte in Bangalore."
+            "text": "Das sind Erklärungen des Herstellers, keine Prüfergebnisse, und PromptQuorum hat den Netzwerkverkehr nicht untersucht. Die [Sicherheitsseite](https://hillnote.com/security) sagt, nichts verlasse das Gerät, bis Sie Sync einschalten; die in der Datenschutzerklärung beschriebene Nutzungsanalyse erwähnt sie nicht, also gilt die Erklärung. Sie unterliegt indischem Recht, Streitigkeiten gehören vor die Gerichte in Bangalore."
           }
         ]
       },
@@ -788,7 +788,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Lizenz.** Die Kern-App ist proprietär, ihr Quellcode lässt sich also nicht einsehen.",
           "**Handy gegenüber Desktop.** Handy-Apps und Desktop-App nutzen getrennte Versionsnummern, und die Quellen bieten keinen vollständigen Funktionsvergleich.",
           "**Intel-Mac und Linux.** Der Hersteller nennt Intel-Macs und Linux an manchen Stellen, das neueste Release enthält aber für beide keine Datei.",
-          "**Unternehmen.** Colloqi wird als Entwickler genannt, die geprüften Seiten nennen aber keine eingetragene Rechtsform und keine Postanschrift."
+          "**Unternehmen.** Die [Datenschutzseite von Colloqi](https://colloqi.com/privacy) nennt die Colloqi Consulting (OPC) Private Limited, Bengaluru, als Verantwortliche für Hillnote; ein Handelsregister haben wir nicht geprüft."
         ]
       },
       "vsAlternatives": {
@@ -833,7 +833,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Welche lokalen Modelle nutzt Hillnote?",
-            "a": "Auf dem Desktop nimmt die eingebaute Ollama-Engine Modelle aus der Ollama-Bibliothek und von Hugging Face, und die Einrichtung bietet Gemma 4 an. Für das iPhone nennt der Versionsverlauf im App Store herunterladbare Modelle Gemma 3, Qwen3 und Gemma 4 E2B."
+            "a": "Auf dem Desktop nimmt die eingebaute Ollama-Engine Modelle aus der Ollama-Bibliothek und von Hugging Face, und die Einrichtung bietet Gemma 4 an. Für das iPhone nennt der Versionsverlauf im App Store ein integriertes Modell sowie die herunterladbaren Modelle Gemma 3, Qwen3 und Gemma 4 E2B."
           },
           {
             "q": "Wie funktionieren die Premium-Modell-Guthaben?",
@@ -865,7 +865,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Hillnote-Nutzungsbedingungen](https://hillnote.com/terms) — Lizenz der App, geprüft am 18. Dezember 2026.",
           "[Hillnote-Dokumentation](https://hillnote.com/docs/privacy-and-your-data) — Datenschutz, Diktat und lokale KI, geprüft am 18. Dezember 2026.",
           "[Hillnote-Sicherheitsseite](https://hillnote.com/security) — Angaben zu Verschlüsselung und Sync, geprüft am 18. Dezember 2026.",
-          "[Über Hillnote](https://hillnote.com/about) und [Colloqi](https://colloqi.com) — Entwickler und Standort, geprüft am 18. Dezember 2026.",
+          "[Über Hillnote](https://hillnote.com/about) und [Colloqi](https://colloqi.com), [Datenschutzseite von Colloqi](https://colloqi.com/privacy) — Entwickler und Standort, geprüft am 18. Dezember 2026.",
           "[Hillnote auf GitHub](https://github.com/Rajathbail/hillnote) — README, Releases und Dateien, geprüft am 18. Dezember 2026.",
           "[Hillnote im App Store](https://apps.apple.com/app/hillnote/id6754959344) — Beschreibung, Versionsverlauf und Anforderungen, geprüft am 18. Dezember 2026.",
           "[Hillnote bei Google Play](https://play.google.com/store/apps/details?id=com.hilltask.mobile.android) — Eintrag und Aktualisierungsdatum, geprüft am 18. Dezember 2026."
@@ -1013,7 +1013,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "Mantenimiento: la versión de escritorio 0.46.0 salió el 15 de diciembre de 2026, la app de Android se actualizó el 12 y la de iPhone el 13 de diciembre de 2026, así que no se aplica ninguna advertencia de proyecto abandonado.",
           "Coste: un plan gratuito y los planes de pago Plus, Pro y Team; las cifras están en la tabla «Cómo conseguirla».",
-          "IA: un motor Ollama integrado en escritorio, Apple Intelligence u otra IA en el dispositivo en el móvil, modelos descargables en iPhone, y modelos en la nube opcionales.",
+          "IA: un motor Ollama integrado en escritorio, Apple Intelligence u otra IA en el dispositivo en el móvil, un modelo integrado y modelos descargables en iPhone, y modelos en la nube opcionales.",
           "Licencia: las condiciones califican la app principal de propietaria; el repositorio de GitHub solo contiene un README y descargas de versiones.",
           "Creador: Hillnote dice que la desarrolla Colloqi, una pequeña empresa de software de Bengaluru (India); como vendedor en la App Store figura Rajath Bail."
         ],
@@ -1162,14 +1162,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "Flujo de datos y privacidad",
         "content": [
-          "**Tus documentos se quedan en tu disco con la sincronización desactivada, pero las apps envían analíticas anónimas de uso por defecto.** La [política de privacidad](https://hillnote.com/privacy) (actualizada el 16 de diciembre de 2026) dice que la app de escritorio y la web envían eventos de uso a Google Analytics y las apps móviles a Google Analytics for Firebase, y que Google deduce de la dirección IP una ubicación aproximada a nivel de ciudad; las apps móviles también envían informes de fallos mediante Firebase Crashlytics. Según la política, no se incluyen notas, títulos, búsquedas, instrucciones a la IA ni direcciones de correo. Puedes desactivar las analíticas en Settings › Advanced en escritorio y en Settings → Share anonymous usage analytics en el móvil; según la política, puedes oponerte a las analíticas y a los informes de fallos desactivando las analíticas, pero no dice expresamente que el interruptor detenga los informes de fallos.",
+          "**Tus documentos se quedan en tu disco con la sincronización desactivada, pero las apps envían analíticas anónimas de uso por defecto.** La [política de privacidad](https://hillnote.com/privacy) (actualizada el 16 de diciembre de 2026) dice que la app de escritorio y la web envían eventos de uso a Google Analytics y las apps móviles a Google Analytics for Firebase; en las apps móviles, Google deduce de la IP una ubicación aproximada a nivel de ciudad, y la app de escritorio envía el país configurado en el sistema; las apps móviles también envían informes de fallos mediante Firebase Crashlytics. Según la política, no se incluyen notas, títulos, búsquedas, instrucciones a la IA ni direcciones de correo. Puedes desactivar las analíticas en Settings › Advanced en escritorio y en Settings → Share anonymous usage analytics en el móvil; según la política, puedes oponerte a las analíticas y a los informes de fallos desactivando las analíticas, pero no dice expresamente que el interruptor detenga los informes de fallos.",
           "Con la sincronización activada, la política enumera tu correo para iniciar sesión, un nombre visible opcional, metadatos de sincronización y actividad, roles de colaboración, mensajes de canal, contenido publicado y estado de facturación. Los espacios sincronizados se almacenan en AWS. El servicio puede leer las notas sin contraseña, lo que hace posibles la búsqueda, la IA, las rutinas y la publicación; las notas protegidas con contraseña se cifran en tu dispositivo y, según la política, la clave nunca llega a los servidores de Hillnote. Los mensajes de canal no están cifrados de extremo a extremo.",
           "El uso de IA premium es opcional: las consultas y el contenido van a los servidores del proveedor del modelo y pueden usarse para entrenar modelos según la política de ese proveedor. Según la [documentación](https://hillnote.com/docs/privacy-and-your-data), el dictado con el motor Auto envía a la nube las grabaciones de Whisper de más de diez minutos si has iniciado sesión, y el asistente de voz funciona en la nube. Las cookies analíticas del sitio permanecen desactivadas hasta que se aceptan en la UE, el EEE, el Reino Unido y Suiza, y están activas en otros lugares; la política no menciona SDK publicitarios."
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "Son declaraciones del creador, no resultados de una auditoría, y PromptQuorum no ha inspeccionado el tráfico de red. La [página de seguridad](https://hillnote.com/security) dice que nada sale del dispositivo hasta que activas la sincronización, lo que suena más estrecho que el apartado de analíticas de la política, así que guíate por la política. Se rige por la ley india, con los litigios ante los tribunales de Bangalore."
+            "text": "Son declaraciones del creador, no resultados de una auditoría, y PromptQuorum no ha inspeccionado el tráfico de red. La [página de seguridad](https://hillnote.com/security) dice que nada sale del dispositivo hasta que activas la sincronización; no menciona las analíticas que describe la política, así que guíate por la política. Se rige por la ley india, con los litigios ante los tribunales de Bangalore."
           }
         ]
       },
@@ -1190,7 +1190,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Licencia.** La app principal es propietaria, por lo que su código no se puede inspeccionar.",
           "**Móvil frente a escritorio.** Las apps móviles y la de escritorio usan números de versión distintos, y las fuentes no ofrecen una comparación completa de funciones.",
           "**Mac con Intel y Linux.** El creador menciona en algunos sitios los Mac con Intel y Linux, pero la última versión no incluye archivo para ninguno.",
-          "**Empresa.** Se nombra a Colloqi como creador, pero las páginas consultadas no dan una entidad legal registrada ni una dirección postal."
+          "**Empresa.** La [página de privacidad de Colloqi](https://colloqi.com/privacy) nombra a Colloqi Consulting (OPC) Private Limited, de Bengaluru, como responsable de Hillnote; no consultamos ningún registro mercantil."
         ]
       },
       "vsAlternatives": {
@@ -1235,7 +1235,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "¿Qué modelos locales usa Hillnote?",
-            "a": "En escritorio, el motor Ollama integrado admite modelos de la biblioteca de Ollama y de Hugging Face, y la configuración ofrece Gemma 4. En iPhone, el historial de versiones de la App Store menciona modelos descargables Gemma 3, Qwen3 y Gemma 4 E2B."
+            "a": "En escritorio, el motor Ollama integrado admite modelos de la biblioteca de Ollama y de Hugging Face, y la configuración ofrece Gemma 4. En iPhone, el historial de versiones de la App Store menciona un modelo integrado y los modelos descargables Gemma 3, Qwen3 y Gemma 4 E2B."
           },
           {
             "q": "¿Cómo funcionan los créditos de los modelos premium?",
@@ -1267,7 +1267,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Condiciones de servicio de Hillnote](https://hillnote.com/terms) — licencia de la app, consultado el 18 de diciembre de 2026.",
           "[Documentación de Hillnote](https://hillnote.com/docs/privacy-and-your-data) — privacidad, dictado e IA local, consultado el 18 de diciembre de 2026.",
           "[Página de seguridad de Hillnote](https://hillnote.com/security) — declaraciones sobre cifrado y sincronización, consultado el 18 de diciembre de 2026.",
-          "[Acerca de Hillnote](https://hillnote.com/about) y [Colloqi](https://colloqi.com) — creador y ubicación, consultado el 18 de diciembre de 2026.",
+          "[Acerca de Hillnote](https://hillnote.com/about) y [Colloqi](https://colloqi.com), [privacidad de Colloqi](https://colloqi.com/privacy) — creador y ubicación, consultado el 18 de diciembre de 2026.",
           "[Hillnote en GitHub](https://github.com/Rajathbail/hillnote) — README, versiones y archivos, consultado el 18 de diciembre de 2026.",
           "[Hillnote en la App Store](https://apps.apple.com/app/hillnote/id6754959344) — descripción, historial de versiones y requisitos, consultado el 18 de diciembre de 2026.",
           "[Hillnote en Google Play](https://play.google.com/store/apps/details?id=com.hilltask.mobile.android) — ficha y fecha de actualización, consultado el 18 de diciembre de 2026."
@@ -1415,7 +1415,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "Maintenance : la version bureau 0.46.0 est sortie le 15 décembre 2026, l’appli Android a été mise à jour le 12 et l’appli iPhone le 13 décembre 2026 ; aucun avertissement de projet délaissé ne s’applique.",
           "Coût : une offre gratuite et les offres payantes Plus, Pro et Team ; les montants figurent dans le tableau « Où l’obtenir ».",
-          "IA : un moteur Ollama intégré sur ordinateur, Apple Intelligence ou une autre IA sur l’appareil sur mobile, des modèles à télécharger sur iPhone, plus des modèles cloud en option.",
+          "IA : un moteur Ollama intégré sur ordinateur, Apple Intelligence ou une autre IA sur l’appareil sur mobile, un modèle intégré et des modèles à télécharger sur iPhone, plus des modèles cloud en option.",
           "Licence : les conditions qualifient l’appli principale de propriétaire ; le dépôt GitHub ne contient qu’un README et des téléchargements de versions.",
           "Créateur : Hillnote indique être développé par Colloqi, une petite société de logiciels de Bengaluru, en Inde ; le vendeur indiqué sur l’App Store est Rajath Bail."
         ],
@@ -1482,7 +1482,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Comment l’obtenir": "Non publié ; [le dépôt GitHub](https://github.com/Rajathbail/hillnote) ne contient qu’un README"
           }
         ],
-        "note": "Version testée : bureau 0.46.0 (15 décembre 2026, GitHub). L’App Store indique 0.33.86 (13 décembre 2026) et Google Play 0.33.86 (12 décembre 2026) ; mobile et bureau ont des numéros de version distincts, et le dernier téléchargement Mac est une version Apple silicon. Le site donne les prix en dollars US uniquement ; les prix intégrés des différentes boutiques n’ont pas été vérifiés."
+        "note": "Version analysée : bureau 0.46.0 (15 décembre 2026, GitHub). L’App Store indique 0.33.86 (13 décembre 2026) et Google Play 0.33.86 (12 décembre 2026) ; mobile et bureau ont des numéros de version distincts, et le dernier téléchargement Mac est une version Apple silicon. Le site donne les prix en dollars US uniquement ; les prix intégrés des différentes boutiques n’ont pas été vérifiés."
       },
       "requirements": {
         "id": "requirements",
@@ -1564,14 +1564,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "Flux de données et confidentialité",
         "content": [
-          "**Vos documents restent sur votre disque tant que la synchro est désactivée, mais les applis envoient par défaut des statistiques d’usage anonymes.** La [politique de confidentialité](https://hillnote.com/privacy) (mise à jour le 16 décembre 2026) indique que l’appli de bureau et l’appli web envoient des événements d’usage à Google Analytics et les applis mobiles à Google Analytics for Firebase, Google déduisant de l’adresse IP une position approximative à l’échelle de la ville ; les applis mobiles envoient aussi des rapports de plantage via Firebase Crashlytics. Selon la politique, les notes, titres, recherches, requêtes à l’IA et adresses e-mail n’y figurent pas. Vous pouvez couper ces statistiques dans Settings › Advanced sur ordinateur et dans Settings → Share anonymous usage analytics sur mobile ; selon la politique, vous pouvez vous opposer aux statistiques et aux rapports de plantage en coupant les statistiques, mais elle ne dit pas expressément que l’interrupteur arrête les rapports de plantage.",
+          "**Vos documents restent sur votre disque tant que la synchro est désactivée, mais les applis envoient par défaut des statistiques d’usage anonymes.** La [politique de confidentialité](https://hillnote.com/privacy) (mise à jour le 16 décembre 2026) indique que l’appli de bureau et l’appli web envoient des événements d’usage à Google Analytics et les applis mobiles à Google Analytics for Firebase ; pour les applis mobiles, Google déduit de l’adresse IP une position approximative à l’échelle de la ville, tandis que l’appli de bureau envoie le pays réglé dans le système ; les applis mobiles envoient aussi des rapports de plantage via Firebase Crashlytics. Selon la politique, les notes, titres, recherches, requêtes à l’IA et adresses e-mail n’y figurent pas. Vous pouvez couper ces statistiques dans Settings › Advanced sur ordinateur et dans Settings → Share anonymous usage analytics sur mobile ; selon la politique, vous pouvez vous opposer aux statistiques et aux rapports de plantage en coupant les statistiques, mais elle ne dit pas expressément que l’interrupteur arrête les rapports de plantage.",
           "Avec la synchro, la politique cite votre adresse e-mail pour la connexion, un nom d’affichage facultatif, des métadonnées de synchro et d’activité, les rôles de collaboration, les messages de canal, les contenus publiés et l’état de facturation. Les espaces synchronisés sont stockés sur AWS. Les notes sans mot de passe sont lisibles par le service, ce qui rend possibles la recherche, l’IA, les routines et la publication ; les notes protégées par mot de passe sont chiffrées sur votre appareil et, selon la politique, la clé n’atteint jamais les serveurs de Hillnote. Les messages de canal ne sont pas chiffrés de bout en bout.",
           "L’usage de l’IA premium est facultatif : requêtes et contenus partent vers les serveurs du fournisseur du modèle et peuvent servir à entraîner des modèles selon la politique de ce fournisseur. D’après la [documentation](https://hillnote.com/docs/privacy-and-your-data), la dictée avec le moteur Auto envoie vers le cloud les enregistrements Whisper de plus de dix minutes si vous êtes connecté, et l’assistant vocal fonctionne dans le cloud. Les cookies statistiques du site restent désactivés jusqu’à acceptation dans l’UE, l’EEE, au Royaume-Uni et en Suisse, et sont actifs ailleurs ; la politique ne cite aucun SDK publicitaire."
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "Ce sont des déclarations du créateur, pas des résultats d’audit, et PromptQuorum n’a pas inspecté le trafic réseau. La [page sécurité](https://hillnote.com/security) affirme que rien ne quitte l’appareil avant l’activation de la synchro, ce qui est plus restrictif que la section statistiques de la politique : fiez-vous à la politique. Elle relève du droit indien, les litiges étant portés devant les tribunaux de Bangalore."
+            "text": "Ce sont des déclarations du créateur, pas des résultats d’audit, et PromptQuorum n’a pas inspecté le trafic réseau. La [page sécurité](https://hillnote.com/security) affirme que rien ne quitte l’appareil avant l’activation de la synchro, sans mentionner les statistiques décrites dans la politique : fiez-vous à la politique. Elle relève du droit indien, les litiges étant portés devant les tribunaux de Bangalore."
           }
         ]
       },
@@ -1588,11 +1588,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "who-should-not-use",
         "title": "Ce que nous n’avons pas pu vérifier",
         "items": [
-          "**Performances.** Vitesse, consommation de mémoire, usure de la batterie et qualité des réponses des modèles locaux n’ont pas été testées.",
+          "**Performances.** Vitesse, consommation de mémoire, consommation de la batterie et qualité des réponses des modèles locaux n’ont pas été testées.",
           "**Licence.** L’appli principale est propriétaire : son code source ne peut pas être inspecté.",
           "**Mobile et ordinateur.** Les applis mobiles et l’appli de bureau ont des numéros de version distincts, et les sources ne proposent pas de comparaison complète des fonctions.",
           "**Mac Intel et Linux.** Le créateur cite par endroits les Mac Intel et Linux, mais la dernière version ne contient de fichier pour aucun des deux.",
-          "**Société.** Colloqi est nommé comme créateur, mais les pages consultées ne donnent ni entité juridique immatriculée ni adresse postale."
+          "**Société.** La [page de confidentialité de Colloqi](https://colloqi.com/privacy) désigne Colloqi Consulting (OPC) Private Limited, à Bengaluru, comme responsable de Hillnote ; nous n’avons consulté aucun registre des sociétés."
         ]
       },
       "vsAlternatives": {
@@ -1637,7 +1637,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Quels modèles locaux Hillnote utilise-t-il ?",
-            "a": "Sur ordinateur, le moteur Ollama intégré accepte des modèles de la bibliothèque Ollama et de Hugging Face, et la configuration propose Gemma 4. Sur iPhone, l’historique des versions de l’App Store cite les modèles téléchargeables Gemma 3, Qwen3 et Gemma 4 E2B."
+            "a": "Sur ordinateur, le moteur Ollama intégré accepte des modèles de la bibliothèque Ollama et de Hugging Face, et la configuration propose Gemma 4. Sur iPhone, l’historique des versions de l’App Store cite un modèle intégré et les modèles téléchargeables Gemma 3, Qwen3 et Gemma 4 E2B."
           },
           {
             "q": "Comment fonctionnent les crédits des modèles premium ?",
@@ -1669,7 +1669,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Conditions d’utilisation de Hillnote](https://hillnote.com/terms) — licence de l’appli, consulté le 18 décembre 2026.",
           "[Documentation de Hillnote](https://hillnote.com/docs/privacy-and-your-data) — confidentialité, dictée et IA locale, consulté le 18 décembre 2026.",
           "[Page sécurité de Hillnote](https://hillnote.com/security) — déclarations sur le chiffrement et la synchro, consulté le 18 décembre 2026.",
-          "[À propos de Hillnote](https://hillnote.com/about) et [Colloqi](https://colloqi.com) — créateur et localisation, consulté le 18 décembre 2026.",
+          "[À propos de Hillnote](https://hillnote.com/about) et [Colloqi](https://colloqi.com), [confidentialité de Colloqi](https://colloqi.com/privacy) — créateur et localisation, consulté le 18 décembre 2026.",
           "[Hillnote sur GitHub](https://github.com/Rajathbail/hillnote) — README, versions et fichiers, consulté le 18 décembre 2026.",
           "[Hillnote sur l’App Store](https://apps.apple.com/app/hillnote/id6754959344) — description, historique des versions et configuration requise, consulté le 18 décembre 2026.",
           "[Hillnote sur Google Play](https://play.google.com/store/apps/details?id=com.hilltask.mobile.android) — fiche et date de mise à jour, consulté le 18 décembre 2026."
@@ -1817,7 +1817,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "メンテナンス：デスクトップ版0.46.0は2026年12月15日に公開され、Android版は2026年12月12日、iPhone版は12月13日に更新されたため、更新停止の警告は付きません。",
           "費用：無料プランと、有料のPlus、Pro、Teamプラン。金額は「入手方法」の表にあります。",
-          "AI：デスクトップは内蔵Ollamaエンジン、スマートフォンはApple Intelligenceなどの端末内AI、ダウンロード型モデルはiPhone。クラウドモデルは任意です。",
+          "AI：デスクトップは内蔵Ollamaエンジン、スマートフォンはApple Intelligenceなどの端末内AI、内蔵モデルとダウンロード型モデルはiPhone。クラウドモデルは任意です。",
           "ライセンス：利用規約は本体アプリをプロプライエタリとしており、GitHubリポジトリにはREADMEとリリースのダウンロードしかありません。",
           "開発元：Hillnoteは、インド・ベンガルールの小規模ソフトウェア会社Colloqiが開発していると説明しています。App Storeの販売元はRajath Bailです。"
         ],
@@ -1966,14 +1966,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "データの流れとプライバシー",
         "content": [
-          "**同期がオフの間、文書はディスク上に残りますが、アプリは初期状態で匿名の利用状況データを送信します。**[プライバシーポリシー](https://hillnote.com/privacy)（2026年12月16日更新）によると、デスクトップ版とWeb版は利用イベントをGoogle Analyticsに、スマートフォン版はGoogle Analytics for Firebaseに送り、GoogleはIPアドレスから市区町村レベルのおおよその位置を推定します。スマートフォン版はFirebase Crashlyticsでクラッシュレポートも送信します。ポリシーによると、ノート、タイトル、検索語、AIへの指示、メールアドレスは含まれません。利用状況の送信はデスクトップではSettings › Advanced、スマートフォンではSettings → Share anonymous usage analyticsでオフにできます。ポリシーは利用状況の送信をオフにすることで利用状況データとクラッシュレポートの処理に異議を唱えられるとしていますが、このスイッチでクラッシュレポートが止まるとは明記していません。",
+          "**同期がオフの間、文書はディスク上に残りますが、アプリは初期状態で匿名の利用状況データを送信します。**[プライバシーポリシー](https://hillnote.com/privacy)（2026年12月16日更新）によると、デスクトップ版とWeb版は利用イベントをGoogle Analyticsに、スマートフォン版はGoogle Analytics for Firebaseに送ります。IPアドレスからの市区町村レベルの位置推定はスマートフォン版についての記載で、デスクトップ版はシステムの地域設定の国を送ります。スマートフォン版はFirebase Crashlyticsでクラッシュレポートも送信します。ポリシーによると、ノート、タイトル、検索語、AIへの指示、メールアドレスは含まれません。利用状況の送信はデスクトップではSettings › Advanced、スマートフォンではSettings → Share anonymous usage analyticsでオフにできます。ポリシーは利用状況の送信をオフにすることで利用状況データとクラッシュレポートの処理に異議を唱えられるとしていますが、このスイッチでクラッシュレポートが止まるとは明記していません。",
           "同期をオンにすると、ポリシーはサインイン用のメールアドレス、任意の表示名、同期とアクティビティのメタデータ、共同編集の役割、チャンネルのメッセージ、公開コンテンツ、課金状況を挙げています。同期したワークスペースはAWSに保存されます。パスワードのないノートはサービス側から読めるため、検索、AI、ルーティン、公開が可能になります。パスワード保護したノートは端末上で暗号化され、鍵はHillnoteのサーバーに届かないとポリシーは述べています。チャンネルのメッセージはエンドツーエンド暗号化されません。",
           "プレミアムAIの利用は任意で、クエリと内容はモデル提供元のサーバーに送られ、提供元のポリシーに従ってモデルの学習に使われる場合があります。[ドキュメント](https://hillnote.com/docs/privacy-and-your-data)によると、Autoエンジンの音声入力では、サインイン中は10分を超えるWhisperの録音がクラウドに送られ、音声アシスタントはクラウドで動作します。サイトの解析CookieはEU、EEA、英国、スイスでは同意するまでオフで、その他の地域ではオンです。ポリシーに広告SDKの記載はありません。"
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "これらは開発者の申告であり、監査結果ではありません。PromptQuorumはネットワーク通信を検査していません。[セキュリティページ](https://hillnote.com/security)は同期をオンにするまで何も端末外に出ないとしていますが、これはプライバシーポリシーの利用状況データの項目より狭い書き方なので、ポリシーを基準にしてください。準拠法はインド法で、紛争はバンガロールの裁判所で扱われます。"
+            "text": "これらは開発者の申告であり、監査結果ではありません。PromptQuorumはネットワーク通信を検査していません。[セキュリティページ](https://hillnote.com/security)は同期をオンにするまで何も端末外に出ないとしていますが、ポリシーにある利用状況データには触れていないため、ポリシーを基準にしてください。準拠法はインド法で、紛争はバンガロールの裁判所で扱われます。"
           }
         ]
       },
@@ -1994,7 +1994,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**ライセンス。**本体アプリはプロプライエタリで、ソースコードは確認できません。",
           "**スマートフォン版とデスクトップ版。**両者は別のバージョン番号を使っており、機能ごとの完全な比較は情報源にありません。",
           "**Intel MacとLinux。**開発者はIntel MacやLinuxに触れている箇所がありますが、最新リリースにはどちらのファイルもありません。",
-          "**運営会社。**開発元としてColloqiが挙げられていますが、確認したページには登記上の法人名や所在地の記載がありません。"
+          "**運営会社。**[Colloqiのプライバシーページ](https://colloqi.com/privacy)は、ベンガルールのColloqi Consulting (OPC) Private LimitedをHillnoteの責任主体としています。会社登記簿は確認していません。"
         ]
       },
       "vsAlternatives": {
@@ -2039,7 +2039,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Hillnoteはどの端末内モデルを使いますか？",
-            "a": "デスクトップでは、内蔵OllamaエンジンがOllamaライブラリとHugging Faceのモデルを扱い、初期設定でGemma 4を提案します。iPhoneでは、App Storeのバージョン履歴にダウンロード可能なGemma 3、Qwen3、Gemma 4 E2Bが挙げられています。"
+            "a": "デスクトップでは、内蔵OllamaエンジンがOllamaライブラリとHugging Faceのモデルを扱い、初期設定でGemma 4を提案します。iPhoneでは、App Storeのバージョン履歴に内蔵モデルと、ダウンロード可能なGemma 3、Qwen3、Gemma 4 E2Bが挙げられています。"
           },
           {
             "q": "プレミアムモデルのクレジットはどう働きますか？",
@@ -2071,7 +2071,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Hillnoteの利用規約](https://hillnote.com/terms) — アプリのライセンス。2026年12月18日確認。",
           "[Hillnoteのドキュメント](https://hillnote.com/docs/privacy-and-your-data) — プライバシー、音声入力、端末内AI。2026年12月18日確認。",
           "[Hillnoteのセキュリティページ](https://hillnote.com/security) — 暗号化と同期に関する記述。2026年12月18日確認。",
-          "[Hillnoteについて](https://hillnote.com/about)と[Colloqi](https://colloqi.com) — 開発元と所在地。2026年12月18日確認。",
+          "[Hillnoteについて](https://hillnote.com/about)と[Colloqi](https://colloqi.com)、[Colloqiのプライバシーページ](https://colloqi.com/privacy) — 開発元と所在地。2026年12月18日確認。",
           "[GitHubのHillnote](https://github.com/Rajathbail/hillnote) — README、リリース、配布ファイル。2026年12月18日確認。",
           "[App StoreのHillnote](https://apps.apple.com/app/hillnote/id6754959344) — 説明、バージョン履歴、動作要件。2026年12月18日確認。",
           "[Google PlayのHillnote](https://play.google.com/store/apps/details?id=com.hilltask.mobile.android) — 掲載情報と更新日。2026年12月18日確認。"
@@ -2219,7 +2219,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "Manutenção: a versão para computador 0.46.0 saiu em 15 de dezembro de 2026, o app Android foi atualizado em 12 e o de iPhone em 13 de dezembro de 2026, então não se aplica aviso de projeto parado.",
           "Custo: um plano grátis e os planos pagos Plus, Pro e Team; os valores estão na tabela «Onde obter».",
-          "IA: um motor Ollama embutido no computador, Apple Intelligence ou outra IA no aparelho no celular, modelos para baixar no iPhone, e modelos na nuvem opcionais.",
+          "IA: um motor Ollama embutido no computador, Apple Intelligence ou outra IA no aparelho no celular, um modelo embutido e modelos para baixar no iPhone, e modelos na nuvem opcionais.",
           "Licença: os termos chamam o app principal de proprietário; o repositório do GitHub contém só um README e downloads de versões.",
           "Criador: o Hillnote diz ser feito pela Colloqi, uma pequena empresa de software de Bengaluru, na Índia; o vendedor que consta na App Store é Rajath Bail."
         ],
@@ -2368,14 +2368,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "Fluxo de dados e privacidade",
         "content": [
-          "**Seus documentos ficam no seu disco com a sincronização desligada, mas os apps enviam análises de uso anônimas por padrão.** A [política de privacidade](https://hillnote.com/privacy) (atualizada em 16 de dezembro de 2026) diz que o app de computador e o web enviam eventos de uso ao Google Analytics e os apps de celular ao Google Analytics for Firebase, e que o Google deduz do endereço IP uma localização aproximada no nível da cidade; os apps de celular também enviam relatórios de falhas pelo Firebase Crashlytics. Segundo a política, notas, títulos, buscas, comandos para a IA e endereços de e-mail não são incluídos. Você pode desligar as análises em Settings › Advanced no computador e em Settings → Share anonymous usage analytics no celular; segundo a política, você pode se opor às análises e aos relatórios de falhas desligando as análises, mas ela não diz expressamente que a chave interrompe os relatórios de falhas.",
+          "**Seus documentos ficam no seu disco com a sincronização desligada, mas os apps enviam análises de uso anônimas por padrão.** A [política de privacidade](https://hillnote.com/privacy) (atualizada em 16 de dezembro de 2026) diz que o app de computador e o web enviam eventos de uso ao Google Analytics e os apps de celular ao Google Analytics for Firebase; nos apps de celular, o Google deduz do IP uma localização aproximada no nível da cidade, e o app de computador envia o país definido no sistema; os apps de celular também enviam relatórios de falhas pelo Firebase Crashlytics. Segundo a política, notas, títulos, buscas, comandos para a IA e endereços de e-mail não são incluídos. Você pode desligar as análises em Settings › Advanced no computador e em Settings → Share anonymous usage analytics no celular; segundo a política, você pode se opor às análises e aos relatórios de falhas desligando as análises, mas ela não diz expressamente que a chave interrompe os relatórios de falhas.",
           "Com a sincronização ligada, a política lista seu e-mail para o login, um nome de exibição opcional, metadados de sincronização e atividade, papéis de colaboração, mensagens de canal, conteúdo publicado e status de cobrança. Os espaços sincronizados ficam na AWS. Notas sem senha podem ser lidas pelo serviço, o que torna possíveis a busca, a IA, as rotinas e a publicação; notas protegidas por senha são criptografadas no seu aparelho e, segundo a política, a chave nunca chega aos servidores do Hillnote. As mensagens de canal não têm criptografia de ponta a ponta.",
           "O uso de IA premium é opcional: consultas e conteúdo vão para os servidores do provedor do modelo e podem ser usados para treinar modelos conforme a política desse provedor. Segundo a [documentação](https://hillnote.com/docs/privacy-and-your-data), o ditado com o motor Auto envia para a nuvem gravações do Whisper com mais de dez minutos se você estiver conectado, e o assistente de voz roda na nuvem. Os cookies de análise do site ficam desligados até serem aceitos na UE, no EEE, no Reino Unido e na Suíça e ficam ativos em outros lugares; a política não cita SDKs de publicidade."
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "São declarações do criador, não resultados de auditoria, e a PromptQuorum não inspecionou o tráfego de rede. A [página de segurança](https://hillnote.com/security) diz que nada sai do aparelho até você ligar a sincronização, o que é mais restrito do que a seção de análises da política; guie-se pela política. Ela é regida pela lei indiana, com disputas levadas aos tribunais de Bangalore."
+            "text": "São declarações do criador, não resultados de auditoria, e a PromptQuorum não inspecionou o tráfego de rede. A [página de segurança](https://hillnote.com/security) diz que nada sai do aparelho até você ligar a sincronização, sem mencionar as análises descritas na política; guie-se pela política. Ela é regida pela lei indiana, com disputas levadas aos tribunais de Bangalore."
           }
         ]
       },
@@ -2396,7 +2396,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Licença.** O app principal é proprietário, então o código-fonte não pode ser inspecionado.",
           "**Celular versus computador.** Os apps de celular e o app de computador usam números de versão separados, e as fontes não trazem uma comparação completa de recursos.",
           "**Mac com Intel e Linux.** O criador cita em alguns pontos Macs com Intel e Linux, mas a versão mais recente não traz arquivo para nenhum dos dois.",
-          "**Empresa.** A Colloqi é apontada como criadora, mas as páginas consultadas não informam uma pessoa jurídica registrada nem um endereço postal."
+          "**Empresa.** A [página de privacidade da Colloqi](https://colloqi.com/privacy) aponta a Colloqi Consulting (OPC) Private Limited, de Bengaluru, como responsável pelo Hillnote; não consultamos registro de empresas."
         ]
       },
       "vsAlternatives": {
@@ -2441,7 +2441,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Quais modelos locais o Hillnote usa?",
-            "a": "No computador, o motor Ollama embutido aceita modelos da biblioteca do Ollama e do Hugging Face, e a configuração oferece o Gemma 4. No iPhone, o histórico de versões da App Store cita modelos para baixar: Gemma 3, Qwen3 e Gemma 4 E2B."
+            "a": "No computador, o motor Ollama embutido aceita modelos da biblioteca do Ollama e do Hugging Face, e a configuração oferece o Gemma 4. No iPhone, o histórico de versões da App Store cita um modelo embutido e modelos para baixar: Gemma 3, Qwen3 e Gemma 4 E2B."
           },
           {
             "q": "Como funcionam os créditos dos modelos premium?",
@@ -2473,7 +2473,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Termos de serviço do Hillnote](https://hillnote.com/terms) — licença do app, consultado em 18 de dezembro de 2026.",
           "[Documentação do Hillnote](https://hillnote.com/docs/privacy-and-your-data) — privacidade, ditado e IA local, consultado em 18 de dezembro de 2026.",
           "[Página de segurança do Hillnote](https://hillnote.com/security) — declarações sobre criptografia e sincronização, consultado em 18 de dezembro de 2026.",
-          "[Sobre o Hillnote](https://hillnote.com/about) e [Colloqi](https://colloqi.com) — criador e localização, consultado em 18 de dezembro de 2026.",
+          "[Sobre o Hillnote](https://hillnote.com/about) e [Colloqi](https://colloqi.com), [privacidade da Colloqi](https://colloqi.com/privacy) — criador e localização, consultado em 18 de dezembro de 2026.",
           "[Hillnote no GitHub](https://github.com/Rajathbail/hillnote) — README, versões e arquivos, consultado em 18 de dezembro de 2026.",
           "[Hillnote na App Store](https://apps.apple.com/app/hillnote/id6754959344) — descrição, histórico de versões e requisitos, consultado em 18 de dezembro de 2026.",
           "[Hillnote no Google Play](https://play.google.com/store/apps/details?id=com.hilltask.mobile.android) — página e data de atualização, consultado em 18 de dezembro de 2026."
@@ -2621,7 +2621,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "الصيانة: صدر إصدار سطح المكتب 0.46.0 في 15 ديسمبر 2026، وحُدّث تطبيق Android في 12 ديسمبر وتطبيق iPhone في 13 ديسمبر 2026، فلا ينطبق تحذير المشروع المتوقف.",
           "التكلفة: خطة مجانية وخطط Plus وPro وTeam المدفوعة؛ والمبالغ في جدول «كيف تحصل عليه».",
-          "الذكاء الاصطناعي: محرك Ollama مدمج على سطح المكتب، وApple Intelligence أو ذكاء اصطناعي آخر على الجهاز في الهواتف، ونماذج قابلة للتنزيل على iPhone، ونماذج سحابية اختيارية.",
+          "الذكاء الاصطناعي: محرك Ollama مدمج على سطح المكتب، وApple Intelligence أو ذكاء اصطناعي آخر على الجهاز في الهواتف، ونموذج مدمج ونماذج قابلة للتنزيل على iPhone، ونماذج سحابية اختيارية.",
           "الترخيص: تصف الشروط التطبيق الأساسي بأنه مملوك؛ ولا يحتوي مستودع GitHub إلا على ملف README وملفات تنزيل الإصدارات.",
           "المطوّر: يقول Hillnote إن Colloqi، وهي شركة برمجيات صغيرة في بنغالورو بالهند، هي التي تطوّره؛ والبائع المذكور في App Store هو Rajath Bail."
         ],
@@ -2637,7 +2637,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "ما هو Hillnote؟",
         "content": [
           "**Hillnote تطبيق مساحة عمل للكتابة والتخطيط وجمع الأفكار، مبني على ملفات Markdown بسيطة تبقى على جهازك.** تدرجه App Store باسم «HillNote» في فئة الإنتاجية من البائع Rajath Bail، وكان أول إصدار له على iPhone في 16 يونيو 2026؛ ويكتب الموقع والتطبيقات الاسم «Hillnote». وتقول [صفحة «من نحن»](https://hillnote.com/about) إن [Colloqi](https://colloqi.com) هي التي تطوّره.",
-          "يصفه المطوّر بأنه مصنوع للبنّائين والكتّاب والفرق الصغيرة: محرر Markdown، وملاحظات سريعة، ودردشة مدمجة تقرأ ملفاتك وتعدّلها، وأدوات HTML صغيرة يمكن تثبيتها كأدوات مصغّرة، ومستوى مزامنة مجاني بين الهاتف وسطح المكتب."
+          "يصفه المطوّر بأنه مصنوع لصنّاع المنتجات والكتّاب والفرق الصغيرة: محرر Markdown، وملاحظات سريعة، ودردشة مدمجة تقرأ ملفاتك وتعدّلها، وأدوات HTML صغيرة يمكن تثبيتها كأدوات مصغّرة، ومستوى مزامنة مجاني بين الهاتف وسطح المكتب."
         ]
       },
       "getIt": {
@@ -2770,14 +2770,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "تدفق البيانات والخصوصية",
         "content": [
-          "**تبقى مستنداتك على قرصك ما دامت المزامنة متوقفة، لكن التطبيقات ترسل تحليلات استخدام مجهولة افتراضيًا.** تقول [سياسة الخصوصية](https://hillnote.com/privacy) (المحدّثة في 16 ديسمبر 2026) إن تطبيق سطح المكتب وتطبيق الويب يرسلان أحداث الاستخدام إلى Google Analytics وتطبيقي الهاتف إلى Google Analytics for Firebase، وإن Google تستنتج من عنوان IP موقعًا تقريبيًا على مستوى المدينة؛ كما يرسل تطبيقا الهاتف تقارير الأعطال عبر Firebase Crashlytics. وتقول السياسة إن الملاحظات والعناوين وعبارات البحث وأوامر الذكاء الاصطناعي وعناوين البريد الإلكتروني غير مشمولة. يمكنك إيقاف التحليلات من Settings › Advanced على سطح المكتب ومن Settings → Share anonymous usage analytics على الهاتف؛ وتقول السياسة إنه يمكنك الاعتراض على التحليلات وتقارير الأعطال بإيقاف التحليلات، لكنها لا تنص صراحةً على أن المفتاح يوقف تقارير الأعطال.",
+          "**تبقى مستنداتك على قرصك ما دامت المزامنة متوقفة، لكن التطبيقات ترسل تحليلات استخدام مجهولة افتراضيًا.** تقول [سياسة الخصوصية](https://hillnote.com/privacy) (المحدّثة في 16 ديسمبر 2026) إن تطبيق سطح المكتب وتطبيق الويب يرسلان أحداث الاستخدام إلى Google Analytics وتطبيقي الهاتف إلى Google Analytics for Firebase؛ وفي تطبيقي الهاتف تستنتج Google من عنوان IP موقعًا تقريبيًا على مستوى المدينة، بينما يرسل تطبيق سطح المكتب البلد المحدد في إعدادات النظام؛ كما يرسل تطبيقا الهاتف تقارير الأعطال عبر Firebase Crashlytics. وتقول السياسة إن الملاحظات والعناوين وعبارات البحث وأوامر الذكاء الاصطناعي وعناوين البريد الإلكتروني غير مشمولة. يمكنك إيقاف التحليلات من Settings › Advanced على سطح المكتب ومن Settings → Share anonymous usage analytics على الهاتف؛ وتقول السياسة إنه يمكنك الاعتراض على التحليلات وتقارير الأعطال بإيقاف التحليلات، لكنها لا تنص صراحةً على أن المفتاح يوقف تقارير الأعطال.",
           "عند تفعيل المزامنة تذكر السياسة بريدك الإلكتروني لتسجيل الدخول، واسم عرض اختياريًا، وبيانات وصفية للمزامنة والنشاط، وأدوار التعاون، ورسائل القنوات، والمحتوى المنشور، وحالة الفوترة. تُخزَّن مساحات العمل المتزامنة على AWS. يمكن للخدمة قراءة الملاحظات غير المحمية بكلمة مرور، وهذا ما يتيح البحث والذكاء الاصطناعي والمهام الدورية والنشر؛ أما الملاحظات المحمية بكلمة مرور فتُشفَّر على جهازك وتقول السياسة إن المفتاح لا يصل إلى خوادم Hillnote. ورسائل القنوات غير مشفّرة من طرف إلى طرف.",
           "استخدام الذكاء الاصطناعي المتقدم اختياري: تذهب الاستعلامات والمحتوى إلى خوادم مزوّد النموذج، وقد تُستخدم في تدريب النماذج وفق سياسة ذلك المزوّد. وبحسب [الوثائق](https://hillnote.com/docs/privacy-and-your-data)، يرسل الإملاء بمحرك Auto تسجيلات Whisper التي تتجاوز عشر دقائق إلى السحابة إذا كنت مسجّل الدخول، ويعمل المساعد الصوتي في السحابة. تبقى ملفات تعريف الارتباط التحليلية للموقع متوقفة حتى الموافقة عليها في الاتحاد الأوروبي والمنطقة الاقتصادية الأوروبية والمملكة المتحدة وسويسرا، وتكون مفعّلة في غيرها؛ ولا تذكر السياسة حزم SDK إعلانية."
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "هذه إقرارات من المطوّر وليست نتائج تدقيق، ولم تفحص PromptQuorum حركة الشبكة. تقول [صفحة الأمان](https://hillnote.com/security) إن لا شيء يغادر الجهاز قبل تفعيل المزامنة، وهي صيغة أضيق من قسم التحليلات في سياسة الخصوصية، لذا اعتمد على السياسة. وتخضع السياسة للقانون الهندي، وتُنظر النزاعات أمام محاكم بنغالور."
+            "text": "هذه إقرارات من المطوّر وليست نتائج تدقيق، ولم تفحص PromptQuorum حركة الشبكة. تقول [صفحة الأمان](https://hillnote.com/security) إن لا شيء يغادر الجهاز قبل تفعيل المزامنة، ولا تذكر تحليلات الاستخدام الواردة في السياسة، لذا اعتمد على السياسة. وتخضع السياسة للقانون الهندي، وتُنظر النزاعات أمام محاكم بنغالور."
           }
         ]
       },
@@ -2798,7 +2798,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**الترخيص.** التطبيق الأساسي مملوك، فلا يمكن فحص شيفرته المصدرية.",
           "**الهاتف مقابل سطح المكتب.** يستخدم تطبيقا الهاتف وسطح المكتب أرقام إصدارات منفصلة، ولا تقدّم المصادر مقارنة كاملة بين الميزات.",
           "**أجهزة Mac بمعالج Intel وLinux.** يذكر المطوّر في بعض المواضع Mac بمعالج Intel وLinux، لكن أحدث إصدار لا يتضمن ملفًا لأي منهما.",
-          "**الشركة.** تُذكر Colloqi بوصفها المطوّر، لكن الصفحات التي روجعت لا تذكر كيانًا قانونيًا مسجّلًا ولا عنوانًا بريديًا."
+          "**الشركة.** تذكر [صفحة الخصوصية لدى Colloqi](https://colloqi.com/privacy) أن Colloqi Consulting (OPC) Private Limited في بنغالورو هي المسؤولة عن Hillnote؛ ولم نراجع سجل الشركات."
         ]
       },
       "vsAlternatives": {
@@ -2843,7 +2843,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "ما النماذج المحلية التي يستخدمها Hillnote؟",
-            "a": "على سطح المكتب يقبل محرك Ollama المدمج نماذج من مكتبة Ollama ومن Hugging Face، ويعرض الإعداد Gemma 4. وعلى iPhone يذكر سجل الإصدارات في App Store نماذج قابلة للتنزيل هي Gemma 3 وQwen3 وGemma 4 E2B."
+            "a": "على سطح المكتب يقبل محرك Ollama المدمج نماذج من مكتبة Ollama ومن Hugging Face، ويعرض الإعداد Gemma 4. وعلى iPhone يذكر سجل الإصدارات في App Store نموذجًا مدمجًا ونماذج قابلة للتنزيل هي Gemma 3 وQwen3 وGemma 4 E2B."
           },
           {
             "q": "كيف تعمل أرصدة النماذج المتقدمة؟",
@@ -2875,7 +2875,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[شروط خدمة Hillnote](https://hillnote.com/terms) — ترخيص التطبيق، روجعت في 18 ديسمبر 2026.",
           "[وثائق Hillnote](https://hillnote.com/docs/privacy-and-your-data) — الخصوصية والإملاء والذكاء الاصطناعي المحلي، روجعت في 18 ديسمبر 2026.",
           "[صفحة أمان Hillnote](https://hillnote.com/security) — ما تقوله عن التشفير والمزامنة، روجعت في 18 ديسمبر 2026.",
-          "[من نحن في Hillnote](https://hillnote.com/about) و[Colloqi](https://colloqi.com) — المطوّر والموقع الجغرافي، روجعت في 18 ديسمبر 2026.",
+          "[من نحن في Hillnote](https://hillnote.com/about) و[Colloqi](https://colloqi.com)، [صفحة الخصوصية لدى Colloqi](https://colloqi.com/privacy) — المطوّر والموقع الجغرافي، روجعت في 18 ديسمبر 2026.",
           "[Hillnote على GitHub](https://github.com/Rajathbail/hillnote) — README والإصدارات والملفات، روجعت في 18 ديسمبر 2026.",
           "[Hillnote على App Store](https://apps.apple.com/app/hillnote/id6754959344) — الوصف وسجل الإصدارات والمتطلبات، روجعت في 18 ديسمبر 2026.",
           "[Hillnote على Google Play](https://play.google.com/store/apps/details?id=com.hilltask.mobile.android) — الصفحة وتاريخ التحديث، روجعت في 18 ديسمبر 2026."
@@ -3023,7 +3023,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "维护情况：桌面版 0.46.0 于 2026 年 12 月 15 日发布，Android 应用于 2026 年 12 月 12 日、iPhone 应用于 12 月 13 日更新，因此不适用停更警告。",
           "费用：一个免费版，以及付费的 Plus、Pro 和 Team 套餐；具体金额见“获取方式”表。",
-          "AI：桌面端内置 Ollama 引擎，手机端使用 Apple Intelligence 或其他端侧 AI，iPhone 上可下载模型，云端模型可选。",
+          "AI：桌面端内置 Ollama 引擎，手机端使用 Apple Intelligence 或其他端侧 AI，iPhone 上有内置模型和可下载模型，云端模型可选。",
           "许可证：服务条款称核心应用为专有软件；GitHub 仓库只有 README 和发布下载文件。",
           "开发者：Hillnote 称由印度班加罗尔的小型软件公司 Colloqi 开发；App Store 列出的卖家是 Rajath Bail。"
         ],
@@ -3172,14 +3172,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "数据流向与隐私",
         "content": [
-          "**同步关闭时，文档保留在你的磁盘上，但应用默认发送匿名使用数据。**[隐私政策](https://hillnote.com/privacy)（2026 年 12 月 16 日更新）称，桌面应用和网页应用向 Google Analytics 发送使用事件，手机应用发送到 Google Analytics for Firebase，Google 会根据 IP 地址推算城市级别的大致位置；手机应用还通过 Firebase Crashlytics 发送崩溃报告。政策称其中不包含笔记、标题、搜索词、给 AI 的提示词和电子邮件地址。桌面端可在 Settings › Advanced 中、手机端可在 Settings → Share anonymous usage analytics 中关闭统计；政策称你可以通过关闭统计来反对使用数据和崩溃报告的处理，但没有明确写明该开关会停止崩溃报告。",
+          "**同步关闭时，文档保留在你的磁盘上，但应用默认发送匿名使用数据。**[隐私政策](https://hillnote.com/privacy)（2026 年 12 月 16 日更新）称，桌面应用和网页应用向 Google Analytics 发送使用事件，手机应用发送到 Google Analytics for Firebase；Google 根据 IP 地址推算城市级位置仅针对手机应用，桌面应用发送的是系统区域设置中的国家；手机应用还通过 Firebase Crashlytics 发送崩溃报告。政策称其中不包含笔记、标题、搜索词、给 AI 的提示词和电子邮件地址。桌面端可在 Settings › Advanced 中、手机端可在 Settings → Share anonymous usage analytics 中关闭统计；政策称你可以通过关闭统计来反对使用数据和崩溃报告的处理，但没有明确写明该开关会停止崩溃报告。",
           "开启同步后，政策列出的数据包括用于登录的邮箱、可选的显示名称、同步和活动元数据、协作角色、频道消息、已发布内容和计费状态。同步的工作区存储在 AWS。没有设密码的笔记可被服务读取，搜索、AI、例行任务和发布因此得以实现；设了密码的笔记在你的设备上加密，政策称密钥不会到达 Hillnote 的服务器。频道消息没有端到端加密。",
           "使用高级 AI 是可选的：查询和内容会发送到模型提供方的服务器，并可能按该提供方的政策用于模型训练。据[文档](https://hillnote.com/docs/privacy-and-your-data)，使用 Auto 引擎听写时，若已登录，超过十分钟的 Whisper 录音会发送到云端，语音助手在云端运行。网站的分析 Cookie 在欧盟、欧洲经济区、英国和瑞士须经同意才会启用，其他地区默认开启；政策未提及广告 SDK。"
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "这些是开发者的声明，不是审计结果，PromptQuorum 没有检查网络流量。[安全页面](https://hillnote.com/security)称在开启同步之前没有任何内容离开设备，这一表述比隐私政策的使用数据部分更窄，应以政策为准。政策适用印度法律，争议由班加罗尔的法院处理。"
+            "text": "这些是开发者的声明，不是审计结果，PromptQuorum 没有检查网络流量。[安全页面](https://hillnote.com/security)称在开启同步之前没有任何内容离开设备，但未提及政策所述的使用数据统计，应以政策为准。政策适用印度法律，争议由班加罗尔的法院处理。"
           }
         ]
       },
@@ -3200,7 +3200,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**许可证。**核心应用是专有软件，无法查看源代码。",
           "**手机版与桌面版。**两者使用各自的版本号，资料没有提供完整的逐项功能对比。",
           "**Intel Mac 与 Linux。**开发者在个别页面提到 Intel Mac 和 Linux，但最新发布版本中两者都没有对应文件。",
-          "**公司主体。**资料称开发方为 Colloqi，但核查过的页面没有给出注册的法律实体或邮寄地址。"
+          "**公司主体。**[Colloqi 的隐私页面](https://colloqi.com/privacy)载明，班加罗尔的 Colloqi Consulting (OPC) Private Limited 对 Hillnote 负责；我们没有查询公司登记信息。"
         ]
       },
       "vsAlternatives": {
@@ -3245,7 +3245,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Hillnote 使用哪些本地模型？",
-            "a": "桌面端内置的 Ollama 引擎可使用 Ollama 模型库和 Hugging Face 的模型，首次设置会提供 Gemma 4。iPhone 端，App Store 的版本历史列出可下载的 Gemma 3、Qwen3 和 Gemma 4 E2B。"
+            "a": "桌面端内置的 Ollama 引擎可使用 Ollama 模型库和 Hugging Face 的模型，首次设置会提供 Gemma 4。iPhone 端，App Store 的版本历史列出一个内置模型以及可下载的 Gemma 3、Qwen3 和 Gemma 4 E2B。"
           },
           {
             "q": "高级模型点数如何计算？",
@@ -3277,7 +3277,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Hillnote 服务条款](https://hillnote.com/terms) — 应用的许可方式，核查于 2026 年 12 月 18 日。",
           "[Hillnote 文档](https://hillnote.com/docs/privacy-and-your-data) — 隐私、听写和本地 AI，核查于 2026 年 12 月 18 日。",
           "[Hillnote 安全页面](https://hillnote.com/security) — 关于加密和同步的表述，核查于 2026 年 12 月 18 日。",
-          "[关于 Hillnote](https://hillnote.com/about) 与 [Colloqi](https://colloqi.com) — 开发者及所在地，核查于 2026 年 12 月 18 日。",
+          "[关于 Hillnote](https://hillnote.com/about) 与 [Colloqi](https://colloqi.com)、[Colloqi 隐私页面](https://colloqi.com/privacy) — 开发者及所在地，核查于 2026 年 12 月 18 日。",
           "[GitHub 上的 Hillnote](https://github.com/Rajathbail/hillnote) — README、发布版本和文件，核查于 2026 年 12 月 18 日。",
           "[App Store 上的 Hillnote](https://apps.apple.com/app/hillnote/id6754959344) — 描述、版本历史和系统要求，核查于 2026 年 12 月 18 日。",
           "[Google Play 上的 Hillnote](https://play.google.com/store/apps/details?id=com.hilltask.mobile.android) — 应用页面和更新日期，核查于 2026 年 12 月 18 日。"
@@ -3425,7 +3425,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "유지보수: 데스크톱 버전 0.46.0은 2026년 12월 15일에 출시되었고, Android 앱은 12월 12일, iPhone 앱은 2026년 12월 13일에 업데이트되어 업데이트 중단 경고는 해당되지 않습니다.",
           "비용: 무료 플랜과 유료 Plus, Pro, Team 플랜이며, 금액은 「설치 방법」 표에 있습니다.",
-          "AI: 데스크톱은 내장 Ollama 엔진, 휴대폰은 Apple Intelligence 등 기기 내 AI, 내려받는 모델은 iPhone, 클라우드 모델은 선택 사항입니다.",
+          "AI: 데스크톱은 내장 Ollama 엔진, 휴대폰은 Apple Intelligence 등 기기 내 AI, 내장 모델과 내려받는 모델은 iPhone, 클라우드 모델은 선택 사항입니다.",
           "라이선스: 이용약관은 핵심 앱을 독점 소프트웨어라고 밝히며, GitHub 저장소에는 README와 릴리스 다운로드만 있습니다.",
           "개발자: Hillnote는 인도 벵갈루루의 소규모 소프트웨어 회사 Colloqi가 만든다고 밝힙니다. App Store 판매자는 Rajath Bail입니다."
         ],
@@ -3574,14 +3574,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "데이터 흐름과 개인정보",
         "content": [
-          "**동기화가 꺼져 있으면 문서는 내 디스크에 남지만, 앱은 기본적으로 익명 사용 통계를 보냅니다.** [개인정보 처리방침](https://hillnote.com/privacy)(2026년 12월 16일 갱신)에 따르면 데스크톱 앱과 웹 앱은 사용 이벤트를 Google Analytics로, 휴대폰 앱은 Google Analytics for Firebase로 보내며, Google은 IP 주소에서 도시 수준의 대략적인 위치를 추정합니다. 휴대폰 앱은 Firebase Crashlytics를 통해 충돌 보고서도 보냅니다. 정책은 노트, 제목, 검색어, AI 프롬프트, 이메일 주소는 포함되지 않는다고 밝힙니다. 통계는 데스크톱에서는 Settings › Advanced, 휴대폰에서는 Settings → Share anonymous usage analytics에서 끌 수 있습니다. 정책은 통계를 끄는 방법으로 통계와 충돌 보고서 처리에 반대할 수 있다고 하지만, 이 스위치가 충돌 보고서를 중지한다고 명시하지는 않습니다.",
+          "**동기화가 꺼져 있으면 문서는 내 디스크에 남지만, 앱은 기본적으로 익명 사용 통계를 보냅니다.** [개인정보 처리방침](https://hillnote.com/privacy)(2026년 12월 16일 갱신)에 따르면 데스크톱 앱과 웹 앱은 사용 이벤트를 Google Analytics로, 휴대폰 앱은 Google Analytics for Firebase로 보냅니다. IP 주소로 도시 수준 위치를 추정하는 것은 휴대폰 앱에 해당하며, 데스크톱 앱은 시스템 지역 설정의 국가를 보냅니다. 휴대폰 앱은 Firebase Crashlytics를 통해 충돌 보고서도 보냅니다. 정책은 노트, 제목, 검색어, AI 프롬프트, 이메일 주소는 포함되지 않는다고 밝힙니다. 통계는 데스크톱에서는 Settings › Advanced, 휴대폰에서는 Settings → Share anonymous usage analytics에서 끌 수 있습니다. 정책은 통계를 끄는 방법으로 통계와 충돌 보고서 처리에 반대할 수 있다고 하지만, 이 스위치가 충돌 보고서를 중지한다고 명시하지는 않습니다.",
           "동기화를 켜면 정책은 로그인용 이메일 주소, 선택적 표시 이름, 동기화·활동 메타데이터, 협업 역할, 채널 메시지, 게시된 콘텐츠, 결제 상태를 다룬다고 나열합니다. 동기화된 작업 공간은 AWS에 저장됩니다. 비밀번호가 없는 노트는 서비스가 읽을 수 있으며, 이 덕분에 검색, AI, 루틴, 게시가 가능합니다. 비밀번호로 보호한 노트는 기기에서 암호화되고 키가 Hillnote 서버에 도달하지 않는다고 정책은 밝힙니다. 채널 메시지는 종단 간 암호화되지 않습니다.",
           "프리미엄 AI 사용은 선택 사항입니다. 질의와 내용은 모델 제공자의 서버로 전송되며, 해당 제공자의 정책에 따라 모델 학습에 사용될 수 있습니다. [문서](https://hillnote.com/docs/privacy-and-your-data)에 따르면 Auto 엔진 받아쓰기는 로그인 상태에서 10분이 넘는 Whisper 녹음을 클라우드로 보내고, 음성 도우미는 클라우드에서 실행됩니다. 웹사이트의 분석 쿠키는 EU, EEA, 영국, 스위스에서는 동의 전까지 꺼져 있고 그 밖의 지역에서는 켜져 있습니다. 정책에 광고 SDK는 언급되지 않습니다."
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "이는 개발자의 선언일 뿐 감사 결과가 아니며, PromptQuorum은 네트워크 트래픽을 검사하지 않았습니다. [보안 페이지](https://hillnote.com/security)는 동기화를 켜기 전에는 아무것도 기기를 떠나지 않는다고 하지만, 이는 개인정보 처리방침의 사용 통계 항목보다 좁은 표현이므로 정책을 기준으로 삼으십시오. 정책은 인도 법을 준거법으로 하며 분쟁은 방갈로르 법원에서 다룹니다."
+            "text": "이는 개발자의 선언일 뿐 감사 결과가 아니며, PromptQuorum은 네트워크 트래픽을 검사하지 않았습니다. [보안 페이지](https://hillnote.com/security)는 동기화를 켜기 전에는 아무것도 기기를 떠나지 않는다고 하지만 정책에 적힌 사용 통계는 언급하지 않으므로 정책을 기준으로 삼으십시오. 정책은 인도 법을 준거법으로 하며 분쟁은 방갈로르 법원에서 다룹니다."
           }
         ]
       },
@@ -3602,7 +3602,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**라이선스.** 핵심 앱은 독점 소프트웨어여서 소스 코드를 확인할 수 없습니다.",
           "**휴대폰과 데스크톱.** 휴대폰 앱과 데스크톱 앱은 별도의 버전 번호를 쓰며, 출처에는 기능별 전체 비교가 없습니다.",
           "**Intel Mac과 Linux.** 개발자는 일부 페이지에서 Intel Mac과 Linux를 언급하지만, 최신 릴리스에는 둘 다 해당 파일이 없습니다.",
-          "**회사.** 개발사로 Colloqi가 언급되지만, 확인한 페이지에는 등록된 법인명이나 우편 주소가 없습니다."
+          "**회사.** [Colloqi 개인정보 페이지](https://colloqi.com/privacy)는 벵갈루루의 Colloqi Consulting (OPC) Private Limited를 Hillnote의 책임 주체로 밝힙니다. 법인 등기는 확인하지 않았습니다."
         ]
       },
       "vsAlternatives": {
@@ -3647,7 +3647,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Hillnote는 어떤 로컬 모델을 사용합니까?",
-            "a": "데스크톱에서는 내장 Ollama 엔진이 Ollama 라이브러리와 Hugging Face의 모델을 사용하며, 초기 설정에서 Gemma 4를 제안합니다. iPhone에서는 App Store 버전 기록에 내려받을 수 있는 Gemma 3, Qwen3, Gemma 4 E2B가 나옵니다."
+            "a": "데스크톱에서는 내장 Ollama 엔진이 Ollama 라이브러리와 Hugging Face의 모델을 사용하며, 초기 설정에서 Gemma 4를 제안합니다. iPhone에서는 App Store 버전 기록에 내장 모델과, 내려받을 수 있는 Gemma 3, Qwen3, Gemma 4 E2B가 나옵니다."
           },
           {
             "q": "프리미엄 모델 크레딧은 어떻게 작동합니까?",
@@ -3679,7 +3679,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Hillnote 이용약관](https://hillnote.com/terms) — 앱 라이선스, 2026년 12월 18일 확인.",
           "[Hillnote 문서](https://hillnote.com/docs/privacy-and-your-data) — 개인정보, 받아쓰기, 로컬 AI, 2026년 12월 18일 확인.",
           "[Hillnote 보안 페이지](https://hillnote.com/security) — 암호화와 동기화에 관한 설명, 2026년 12월 18일 확인.",
-          "[Hillnote 소개](https://hillnote.com/about)와 [Colloqi](https://colloqi.com) — 개발사와 소재지, 2026년 12월 18일 확인.",
+          "[Hillnote 소개](https://hillnote.com/about)와 [Colloqi](https://colloqi.com), [Colloqi 개인정보 페이지](https://colloqi.com/privacy) — 개발사와 소재지, 2026년 12월 18일 확인.",
           "[GitHub의 Hillnote](https://github.com/Rajathbail/hillnote) — README, 릴리스, 배포 파일, 2026년 12월 18일 확인.",
           "[App Store의 Hillnote](https://apps.apple.com/app/hillnote/id6754959344) — 설명, 버전 기록, 요구 사항, 2026년 12월 18일 확인.",
           "[Google Play의 Hillnote](https://play.google.com/store/apps/details?id=com.hilltask.mobile.android) — 스토어 정보와 업데이트 날짜, 2026년 12월 18일 확인."

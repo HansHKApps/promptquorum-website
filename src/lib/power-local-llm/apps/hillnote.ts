@@ -1,6 +1,6 @@
 // Local AI App Directory — Hillnote (layer: notes workspace with local AI; macOS, Windows, iPhone/iPad, Android)
 // Added 2026-11-01 on request. Re-verified 2026-12-18 against: hillnote.com (download, desktop, mobile, pricing, privacy (updated
-// 2026-12-16), terms, about, security, docs), colloqi.com (maker: Colloqi, Bengaluru, India), github.com/Rajathbail/hillnote (README
+// 2026-12-16), terms, about, security, docs), colloqi.com/privacy and /terms (maker: Colloqi Consulting (OPC) Private Limited, Bengaluru, India), github.com/Rajathbail/hillnote (README
 // only, no LICENSE file; latest release v0.46.0 of 2026-12-15: arm64 .dmg and .zip for Mac, Setup .exe for Windows), the iTunes lookup
 // API (id6754959344: v0.33.86 of 2026-12-13, iOS 16.0+, seller Rajath Bail, free) and Google Play (v0.33.86, updated 2026-12-12).
 // Pricing (USD): Free $0, Plus $20/year, Pro $200/year or $20/month, Team $1,000/year incl. 20 members.
@@ -29,7 +29,7 @@ export const app: ToolRecord = {
   uses: ['docs', 'chat'],
   url: 'hillnote.com',
   hqCountry: 'IN',
-  hqCountrySource: 'https://hillnote.com/privacy',
+  hqCountrySource: 'https://colloqi.com/privacy', // Colloqi Consulting (OPC) Private Limited, registered office Bengaluru, India
   storeLinks: {
     appStore: 'https://apps.apple.com/app/hillnote/id6754959344',
     googlePlay: 'https://play.google.com/store/apps/details?id=com.hilltask.mobile.android',
