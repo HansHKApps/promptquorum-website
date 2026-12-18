@@ -110403,5 +110403,55 @@
       "period": "28 days to 2026-12-18 (en)"
     },
     "deployedAt": null
+  },
+  {
+    "id": "af976426-6068-451d-b6f0-92a166e35732",
+    "slug": "/power-local-llm/localmcp-review",
+    "date": "2026-12-18T14:58:51.395Z",
+    "fields": [
+      {
+        "field": "fr.title",
+        "old": "Test de LocalMCP : un serveur MCP local pour les données de votre Mac",
+        "new": "LocalMCP : un serveur MCP local pour les données de votre Mac"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Test de LocalMCP : serveur MCP local pour votre Mac",
+        "new": "LocalMCP : avis sur le serveur MCP local pour Mac"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Test de LocalMCP : app Mac avec serveur MCP local pour Mail, Calendrier et Notes. Prix de 4,99 €, prérequis, confidentialité et points non vérifiés.",
+        "new": "LocalMCP, avis : app Mac avec serveur MCP local pour Mail, Calendrier et Notes. Prix de 4,99 €, prérequis, confidentialité et points non vérifiés."
+      },
+      {
+        "field": "zh.title",
+        "old": "LocalMCP 评测：为 Mac 数据而生的本地 MCP 服务器",
+        "new": "LocalMCP 解析：为 Mac 数据而生的本地 MCP 服务器"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "LocalMCP 评测：Mac 数据的本地 MCP 服务器",
+        "new": "LocalMCP 解析：Mac 数据的本地 MCP 服务器"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "LocalMCP 评测：自带本地 MCP 服务器、可搜索邮件、日历和备忘录的 Mac 应用。价格、要求、隐私以及我们未能核实的内容，购买前必读。",
+        "new": "LocalMCP 解析：自带本地 MCP 服务器、可搜索邮件、日历和备忘录的 Mac 应用。价格、要求、隐私以及我们未能核实的内容，购买前必读。"
+      }
+    ],
+    "reason": "Full refresh: version 2.0, privacy policy, write-access warnings, alternatives, 9 locales",
+    "queries": [
+      "localmcp",
+      "apple mail mcp"
+    ],
+    "baseline": {
+      "position": 14.54,
+      "impressions": 212,
+      "clicks": 1,
+      "ctr": 0.0047169811320754715,
+      "period": "28 days to 2026-12-18 (en)"
+    },
+    "deployedAt": null
   }
 ]
