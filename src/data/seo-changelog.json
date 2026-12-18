@@ -108235,5 +108235,424 @@
       "period": "ja+zh+ko 28d 2026-11-21 to 2026-12-18"
     },
     "deployedAt": null
+  },
+  {
+    "id": "86c7ad43-cecc-4e3f-9075-92ba63302f2c",
+    "slug": "/balcony-solar/balcony-solar-greece-status-2027",
+    "date": "2026-12-18T10:18:58.416Z",
+    "fields": [
+      {
+        "field": "en.metaDescription",
+        "old": "Balcony solar is legal in Greece under a 2026 ministerial decision: plug-in kits up to 800 W, no grid export, DEDDIE notice. Rules and open deadlines.",
+        "new": "Balcony solar is legal in Greece: up to 800 W, unpaid surplus. DEDDIE safety rules are out, but circuits wired from 2024 must wait. What applies now."
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Balkonkraftwerke sind in Griechenland legal: Entscheidung 2026, bis 800 W, keine Netzeinspeisung, Meldung beim DEDDIE-Portal. Regeln und offene Fristen.",
+        "new": "Balkonkraftwerk in Griechenland: legal bis 800 W, Überschuss unbezahlt. DEDDIE-Regeln sind da, Stromkreise nach Norm ab 2024 müssen noch warten."
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "La energía solar de balcón es legal en Grecia (decisión de 2026): hasta 800 W, sin exportar a la red y aviso en el portal de DEDDIE. Reglas y plazos.",
+        "new": "Solar de balcón en Grecia: legal hasta 800 W y sin pago por excedentes. Ya hay reglas de DEDDIE, pero los circuitos desde 2024 deben esperar."
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Le solaire de balcon est légal en Grèce (décision de 2026) : jusqu\\'à 800 W, sans injection réseau, déclaration sur le portail DEDDIE. Règles et échéances.",
+        "new": "Solaire de balcon en Grèce : légal jusqu\\'à 800 W, surplus non payé. Les règles DEDDIE sont publiées, mais les circuits posés depuis 2024 attendent."
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "الطاقة الشمسية على الشرفات قانونية في اليونان بموجب قرار وزاري لعام 2026: أنظمة بحد أقصى 800 واط، دون تصدير إلى الشبكة، مع إخطار عبر بوابة DEDDIE.",
+        "new": "الطاقة الشمسية للشرفات قانونية في اليونان حتى 800 واط دون مقابل للفائض. صدرت قواعد DEDDIE لكن الدوائر المنفذة منذ 2024 تنتظر تعديل المعيار."
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "ギリシャでは2026年の閣僚決定によりバルコニー太陽光が合法化。800Wまでのプラグイン式、逆潮流不可、DEDDIEポータルでの届出が必要です。ルールと未確定の期限を解説。",
+        "new": "ギリシャのバルコニー太陽光は800Wまで合法、余剰電力は無償です。DEDDIEの安全仕様は公表済みですが、2024年以降の配線は接続を待つ必要があります。"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "그리스는 2026년 장관령으로 발코니 태양광을 합법화했습니다. 최대 800W 플러그인 방식, 계통 역송 금지, DEDDIE 포털 신고. 규정과 남은 기한을 정리했습니다.",
+        "new": "그리스 발코니 태양광은 800W까지 합법이며 잉여 전력은 무상입니다. DEDDIE 안전 사양은 공개됐지만 2024년 이후 배선 회로는 아직 연결을 기다려야 합니다."
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "A energia solar de varanda é legal na Grécia (decisão de 2026): até 800 W, sem exportar à rede e aviso no portal da DEDDIE. Regras e prazos em aberto.",
+        "new": "Solar de varanda na Grécia: legal até 800 W, excedente não pago. Já há regras da DEDDIE, mas circuitos feitos a partir de 2024 ainda precisam esperar."
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "希腊通过2026年部长级决定使阳台光伏合法：插电式系统最高800瓦，禁止向电网输出，需通过DEDDIE门户申报。了解规则与尚未确定的各项期限。",
+        "new": "希腊阳台光伏合法：最高800瓦，余电不付费。DEDDIE安全规范已发布，但2024年起按新标准布线的回路暂时还不能接入电网，本页说明现行要求。"
+      }
+    ],
+    "reason": "Full refresh: Gazette B' 5573 and DEDDIE specification",
+    "queries": [
+      "balkonkraftwerk griechenland",
+      "balcony solar greece"
+    ],
+    "baseline": {
+      "position": 4.13,
+      "impressions": 361,
+      "clicks": 18,
+      "ctr": 0.04986149584487535,
+      "period": "28 days to 2026-12-18 (de)"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "6d3ccf9e-c3d2-4381-9904-0d09e66c1a75",
+    "slug": "/balcony-solar/balcony-solar-france",
+    "date": "2026-12-18T10:21:47.636Z",
+    "fields": [
+      {
+        "field": "de.seoTitle",
+        "old": "Balkonkraftwerk Frankreich 2026: Enedis-Anmeldung & Regeln",
+        "new": "Balkonkraftwerk in Frankreich erlaubt? Regeln 2026"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Balkonkraftwerk in Frankreich: Enedis verlangt die Anmeldung bei jeder Leistung, die NF C 15-100 schränkt Steckdosen ein. Was gesichert ist und was nicht.",
+        "new": "Balkonkraftwerk in Frankreich erlaubt? Enedis verlangt die Anmeldung, doch die Norm NF C 15-100 beschränkt die Steckdose. Was belegt ist und was nicht."
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Solaire de balcon en France : Enedis impose la déclaration à toute puissance, mais la NF C 15-100 restreint la prise standard. Le confirmé et le non confirmé.",
+        "new": "Solaire de balcon en France : Enedis impose la déclaration à toute puissance, mais la NF C 15-100 restreint la prise standard. Confirmé ou non ?"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "法国阳台光伏2026：Enedis申报与规定",
+        "new": "法国阳台光伏2026：Enedis申报与相关规定"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "法国阳台光伏：Enedis要求无论功率大小都须申报，但修订后的NF C 15-100限制接入普通插座。哪些已确认，哪些未确认。",
+        "new": "法国阳台光伏：Enedis要求无论功率大小都须申报，但修订后的NF C 15-100限制接入普通插座。哪些已确认，哪些未确认，附官方来源链接。"
+      }
+    ],
+    "reason": "Full refresh: France rules, standard number, DE meta targets erlaubt",
+    "queries": [
+      "balkonkraftwerk frankreich",
+      "balkonkraftwerk frankreich erlaubt"
+    ],
+    "baseline": {
+      "position": 5.98,
+      "impressions": 337,
+      "clicks": 12,
+      "ctr": 0.03560830860534125,
+      "period": "21 Nov to 18 Dec 2026 (de)"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "9f6de3a1-0a24-4e22-9e76-9b5e72400108",
+    "slug": "/prompt-bites/best-local-llm-for-sql-data-analysis",
+    "date": "2026-12-18T10:30:14.049Z",
+    "fields": [
+      {
+        "field": "fr.metaDescription",
+        "old": "Quel LLM local pour l\\'analyse de données et le SQL ? Choisissez un modèle de code à long contexte et faites-lui écrire du SQL ou du pandas.",
+        "new": "Quel LLM local choisir pour l\\'analyse de données et le SQL ? Prenez un modèle de code à long contexte et faites-lui écrire du SQL ou du code pandas."
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "¿Qué LLM local elegir para análisis de datos y SQL? Usa un modelo de código con contexto largo y deja que escriba el SQL o el código pandas que ejecutas en local.",
+        "new": "¿Qué LLM local elegir para SQL y análisis de datos? Usa un modelo de código con contexto largo y haz que escriba SQL o código pandas que ejecutas tú."
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Qual LLM local escolher para análise de dados e SQL? Use um modelo ajustado para código, com contexto longo, para escrever o SQL ou o código pandas que você executa localmente.",
+        "new": "Qual LLM local escolher para SQL e análise de dados? Use um modelo de código com contexto longo e deixe que ele escreva o SQL ou o pandas que você executa."
+      }
+    ],
+    "reason": "Full refresh: hedged claims, new leads, ES/FR/PT meta",
+    "queries": [
+      "best local llm for sql",
+      "best local llm for data analysis"
+    ],
+    "baseline": {
+      "position": 11.5,
+      "impressions": 699,
+      "clicks": 9,
+      "ctr": 0.012875536480686695,
+      "period": "28 days to 2026-12-18 (en)"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "0196bbf3-ffa1-409d-9320-06a526f47233",
+    "slug": "/power-local-llm/phantasm-review",
+    "date": "2026-12-18T11:09:06.185Z",
+    "fields": [
+      {
+        "field": "de.metaDescription",
+        "old": "Phantasm-Rezension: kostenlose iPhone-Chat-App für Ihren Ollama-, vLLM- oder llama.cpp-Server. Laut Entwickler ohne Konto und Telemetrie. Ungetestet.",
+        "new": "Phantasm-Rezension: iPhone-Chat-App für eigene Ollama-, vLLM- und llama.cpp-Server. Am 18.12.2026 nicht im deutschen App Store gelistet. Ungetestet."
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Reseña de Phantasm: app de chat gratuita para iPhone y tu servidor Ollama, vLLM o llama.cpp. Según el desarrollador, sin cuenta ni telemetría. Sin probar.",
+        "new": "Reseña de Phantasm: app de iPhone para tu servidor Ollama, vLLM o llama.cpp. El 18/12/2026 no figuraba en la App Store de España. Sin probar."
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Test de Phantasm : appli de chat gratuite pour iPhone et votre serveur Ollama, vLLM ou llama.cpp. Selon l’éditeur, sans compte ni télémétrie. Non testée.",
+        "new": "Test de Phantasm : appli iPhone pour serveur Ollama, vLLM ou llama.cpp. Le 18/12/2026, elle n’était pas référencée dans l’App Store français."
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "Phantasm 评测：连接自建 Ollama、vLLM 或 llama.cpp 服务器的免费 iPhone 聊天应用，开发者称无账号、无遥测。尚未实测。",
+        "new": "Phantasm 评测：连接自建 Ollama、vLLM 或 llama.cpp 服务器的 iPhone 聊天应用。2026年12月18日中国大陆 App Store 未收录。尚未实测。"
+      }
+    ],
+    "reason": "Full refresh: stale warning, storefront availability, descriptions",
+    "queries": [
+      "phantasm ai",
+      "fantasm chat"
+    ],
+    "baseline": {
+      "position": 6.49,
+      "impressions": 404,
+      "clicks": 9,
+      "ctr": 0.022277227722772276,
+      "period": "21 Nov to 18 Dec 2026 (en)"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "0ec000a4-fa39-4230-a470-2abae6b1c403",
+    "slug": "/prompt-engineering/how-llms-actually-work",
+    "date": "2026-12-18T11:20:45.231Z",
+    "fields": [
+      {
+        "field": "en.seoTitle",
+        "old": "How LLMs Actually Work: Tokens, Attention, and Inference (2026)",
+        "new": "How LLMs Work: Tokens, Attention, Context, Inference"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "LLMs predict tokens via probability distributions — not meaning. Learn tokenization, transformer attention, RLHF, and inference parameters with specific model benchmarks and regional context.",
+        "new": "How LLMs work: tokens, transformer attention, context windows, training and inference, and why many cloud models no longer accept a temperature setting."
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "LLMs: Tokens, Attention & Inferenz (2026) – Wirklich erklärt",
+        "new": "Wie LLMs funktionieren: Tokens, Attention und Kontext"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "LLMs sagen Tokens per Wahrscheinlichkeitsverteilung voraus – nicht aus Verständnis. Tokenisierung, Transformer-Attention, RLHF und Inferenzparameter erklärt.",
+        "new": "Wie LLMs funktionieren: Tokens, Attention, Kontextfenster, Training und Inferenz – und warum viele Cloud-Modelle keine Temperatur mehr annehmen."
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Los LLMs predicen tokens por probabilidad, no por significado. Aprende tokenización, transformer attention, RLHF y parámetros de inferencia con benchmarks.",
+        "new": "Cómo funcionan los LLMs: tokens, attention, ventana de contexto, entrenamiento e inferencia, y por qué muchos modelos en la nube ya no aceptan temperatura."
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "كيف تعمل نماذج ⁨LLMs⁩: الرموز والانتباه والاستدلال",
+        "new": "كيف تعمل نماذج LLMs: الرموز والانتباه والسياق"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "نماذج ⁨LLMs⁩ تتنبأ بالرموز عبر توزيعات الاحتمال لا بالفهم. تعلّم التحليل إلى رموز، وانتباه المحوّل، و⁨RLHF⁩، ومعاملات الاستدلال مع معايير الأداء.",
+        "new": "كيف تعمل نماذج LLMs: الرموز، والانتباه، ونافذة السياق، والتدريب والاستدلال، ولماذا لم تعد نماذج سحابية كثيرة تقبل ضبط درجة الحرارة."
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Comment fonctionnent les LLM : tokens, attention et inférence 2026",
+        "new": "LLM : tokens, contexte et inférence, comment ça marche"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Les LLM prédisent les tokens par distribution probabiliste, pas par compréhension. Apprenez la tokenisation, l\\'attention transformer, RLHF et les paramètres d\\'inférence.",
+        "new": "Comment fonctionne un LLM : tokens, attention, fenêtre de contexte, entraînement, inférence, et pourquoi bien des modèles cloud refusent la température."
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "LLMの実装：トークン・注意・推論の仕組み（2026年版）",
+        "new": "LLMの仕組み：トークン・注意・推論をわかりやすく解説"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "LLMはトークンを確率分布で予測します（理解ではなく）。トークン化、Transformer注意メカニズム、RLHF、推論パラメータ、モデルベンチマークを学びます。",
+        "new": "LLMの仕組みを解説。トークン化、アテンション、コンテキストウィンドウ、学習と推論の流れに加え、多くのクラウドモデルが温度指定を受け付けなくなった理由も整理します。"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "LLM工作原理解析：令牌、注意力与推理（2026年版）",
+        "new": "LLM工作原理详解：令牌、注意力、上下文与推理机制"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "LLM通过概率分布预测令牌，并非真实理解。学习令牌化、Transformer注意力机制、RLHF和推理参数，参考主流模型基准数据，掌握提示工程最佳实践。",
+        "new": "全面解析大语言模型如何工作：令牌化、注意力机制、上下文窗口、训练与推理，并说明为什么许多云端模型已不再接受温度设置，以及本地AI运行时的默认上下文长度和常见误区。"
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "Como os LLMs Funcionam: Tokens, Atenção e Inferência (2026)",
+        "new": "Como os LLMs Funcionam: Tokens, Atenção e Inferência"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "LLMs preveem tokens por distribuições de probabilidade — não por significado. Aprenda tokenização, transformer attention, RLHF e parâmetros de inferência com benchmarks específicos de modelos.",
+        "new": "Como funcionam os LLMs: tokens, atenção, janela de contexto, treinamento e inferência, e por que muitos modelos em nuvem já não aceitam temperatura."
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "LLM 작동 원리: 토큰, 어텐션, 추론 (2026)",
+        "new": "LLM 작동 원리: 토큰, 어텐션, 컨텍스트, 추론 방식"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "LLM은 의미 이해가 아닌 확률 분포를 통해 토큰을 예측합니다. 토크나이제이션, 트랜스포머 어텐션, RLHF, 추론 매개변수를 주요 모델 벤치마크와 함께 학습하십시오.",
+        "new": "LLM 작동 원리를 정리합니다. 토큰화, 어텐션, 컨텍스트 윈도우, 학습과 추론 단계, KV 캐시를 살펴보고 많은 클라우드 모델이 더 이상 온도 설정을 받지 않는 이유도 함께 설명합니다."
+      }
+    ],
+    "reason": "Full refresh: current models, lead answer, new titles/meta (backfilled)",
+    "queries": [
+      "how llms work",
+      "comment fonctionne un llm",
+      "llm 작동 원리"
+    ],
+    "baseline": {
+      "position": 6.61,
+      "impressions": 491,
+      "clicks": 3,
+      "ctr": 0.006109979633401222,
+      "period": "28 days to 2026-12-18 (fr)"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "c926b213-f7f9-4fd1-9630-885971b7981e",
+    "slug": "/local-llms/local-llm-security-privacy-checklist",
+    "date": "2026-12-18T11:20:45.437Z",
+    "fields": [
+      {
+        "field": "en.metaDescription",
+        "old": "Is LM Studio safe? Is Ollama? 12-step local LLM security checklist: what each tool sends, the Ollama CVE-2026-7482 fix, telemetry and port 11434.",
+        "new": "Is LM Studio safe? What LM Studio, Ollama, Jan and GPT4All send, the llama.cpp CVE-2026-43632 flaw, the Ollama CVE-2026-7482 fix and a 12-step checklist."
+      }
+    ],
+    "reason": "Full refresh: EN meta description (backfilled)",
+    "queries": [
+      "lm studio privacy",
+      "lm studio 安全性",
+      "ローカルllm セキュリティ対策",
+      "ローカルllm 危険性",
+      "로컬 llm 보안"
+    ],
+    "baseline": {
+      "position": 6.8,
+      "impressions": 4226,
+      "clicks": 87,
+      "ctr": 0.020586843350686227,
+      "period": "es+de+ja+ko 28d 2026-11-21 to 2026-12-18"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "0039716b-dfb3-4e59-b84f-973a72949152",
+    "slug": "/power-local-llm/pixlstash-review",
+    "date": "2026-12-18T11:21:48.727Z",
+    "fields": [
+      {
+        "field": "fr.title",
+        "old": "Test de PixlStash : gestionnaire de bibliothèque d’images auto-hébergé avec étiquetage IA local",
+        "new": "Analyse de PixlStash : gestionnaire de bibliothèque d’images auto-hébergé avec étiquetage IA local"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Test de PixlStash : bibliothèque d’images avec IA locale",
+        "new": "Analyse de PixlStash : photothèque avec IA locale"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Test de PixlStash : gestionnaire d’images GPL-3.0 pour Windows, macOS et Linux avec étiquetage IA local, recherche par visage et intégration ComfyUI.",
+        "new": "Analyse de PixlStash : gestionnaire d’images GPL-3.0 pour Windows, macOS et Linux avec étiquetage IA local, recherche par visage et intégration ComfyUI."
+      }
+    ],
+    "reason": "Full refresh: v2.1.0, licence and privacy corrections",
+    "queries": [
+      "pixlstash",
+      "comfyui tagger"
+    ],
+    "baseline": {
+      "position": 12.44,
+      "impressions": 301,
+      "clicks": 9,
+      "ctr": 0.029900332225913623,
+      "period": "21 Nov to 18 Dec 2026 (en)"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "49831bd7-b238-418e-9272-1d0d040e13af",
+    "slug": "/power-local-llm/memoryai-review",
+    "date": "2026-12-18T11:22:56.895Z",
+    "fields": [
+      {
+        "field": "en.metaDescription",
+        "old": "MemoryAI review: free, closed-source offline AI chat for iPhone and Android with document Q&A, editable Agent Memory and voice. Privacy and limits.",
+        "new": "MemoryAI review: free, closed-source offline AI chat for iPhone and Android with editable Agent Memory, document Q&A and optional web search. Privacy."
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "MemoryAI-Rezension: kostenlose, nicht quelloffene Offline-KI-Chat-App für iPhone und Android mit Dokumenten-Q&A, Agent Memory, Sprache. Datenschutz.",
+        "new": "MemoryAI-Rezension: kostenlose Offline-KI-Chat-App für iPhone und Android ohne offenen Code, mit Agent Memory, Dokumenten-Q&A und Websuche. Datenschutz."
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Análisis de MemoryAI: chat de IA offline, gratuito y de código cerrado para iPhone y Android, con memoria editable y voz. Privacidad y límites.",
+        "new": "Análisis de MemoryAI: chat de IA offline, gratis y de código cerrado para iPhone y Android, con memoria editable, documentos y búsqueda web. Privacidad."
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Avis MemoryAI : appli de chat IA gratuite, code fermé, hors ligne, sur iPhone et Android, avec Q&R sur documents, Agent Memory, voix et contrôle parental.",
+        "new": "Test de MemoryAI : chat IA hors ligne gratuit et propriétaire sur iPhone et Android, avec mémoire modifiable, documents et recherche web. Confidentialité."
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "MemoryAIレビュー:ドキュメントQ&A、編集可能なAgent Memory、音声、ペアレンタルコントロールを備えた無料のオフラインAIチャット。プライバシーと制約を解説します。",
+        "new": "MemoryAIレビュー:iPhone・Android向けの無料オフラインAIチャット(非公開ソース)。編集できるメモリ、文書Q&A、任意のWeb検索に対応。プライバシーと制限も解説します。"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Análise do MemoryAI: chat de IA offline, grátis e de código fechado para iPhone e Android, com perguntas sobre documentos, memória editável e voz.",
+        "new": "Análise do MemoryAI: chat de IA offline, grátis e de código fechado para iPhone e Android, com memória editável, documentos e busca na web. Privacidade."
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "مراجعة MemoryAI: تطبيق دردشة مجاني ومغلق المصدر دون اتصال لـ iPhone وأندرويد مع أسئلة على المستندات وذاكرة قابلة للتعديل وصوت. الخصوصية والقيود.",
+        "new": "مراجعة MemoryAI: دردشة ذكاء اصطناعي مجانية ومغلقة المصدر دون اتصال لـ iPhone وأندرويد، بذاكرة قابلة للتعديل وأسئلة المستندات وبحث ويب اختياري."
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "MemoryAI 评测:免费、闭源的 iPhone 和 Android 离线 AI 聊天应用,支持文档问答、可编辑 Agent Memory、语音模式与家长控制。涵盖隐私与局限。",
+        "new": "MemoryAI 评测:面向 iPhone 和 Android 的免费闭源离线 AI 聊天应用,支持可编辑记忆、文档问答和可选网页搜索。介绍隐私与局限。"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "MemoryAI 리뷰: 문서 Q&A, 편집 가능한 Agent Memory, 음성 모드, 자녀 보호 기능을 갖춘 iPhone·Android용 무료 비공개 소스 오프라인 AI 앱. 개인정보와 한계.",
+        "new": "MemoryAI 리뷰: iPhone·Android용 무료 비공개 소스 오프라인 AI 채팅 앱. 편집 가능한 메모리, 문서 질의응답, 선택형 웹 검색과 개인정보를 정리했습니다."
+      }
+    ],
+    "reason": "Full refresh: current versions, privacy corrections, less repetition",
+    "queries": [
+      "memoryai",
+      "ai memory app"
+    ],
+    "baseline": {
+      "position": 12.04,
+      "impressions": 325,
+      "clicks": 11,
+      "ctr": 0.033846153846153845,
+      "period": "21 Nov to 18 Dec 2026 (en)"
+    },
+    "deployedAt": null
   }
 ]
