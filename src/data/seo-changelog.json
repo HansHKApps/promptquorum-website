@@ -107375,5 +107375,116 @@
       "period": "es+de+ja+ko 28d 2026-11-21 to 2026-12-18"
     },
     "deployedAt": null
+  },
+  {
+    "id": "b21d5f93-02dd-4879-87bb-d270ee6f79aa",
+    "slug": "/power-local-llm/stable-diffusion-forge-review",
+    "date": "2026-12-18T08:52:34.311Z",
+    "fields": [
+      {
+        "field": "en.title",
+        "old": "Stable Diffusion WebUI Forge Review: Faster, Lower-VRAM AUTOMATIC1111 Fork",
+        "new": "Stable Diffusion WebUI Forge Review: AUTOMATIC1111 Fork"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "Stable Diffusion WebUI Forge is a free AGPL-3.0 fork of AUTOMATIC1111. Install steps, VRAM guidance by GPU size and its status: no update since 2025.",
+        "new": "Stable Diffusion WebUI Forge is a free AGPL-3.0 AUTOMATIC1111 fork. Install steps, VRAM by GPU, no update since 2025, plus the Neo and reForge forks."
+      },
+      {
+        "field": "de.title",
+        "old": "Stable Diffusion WebUI Forge Review: Schnellerer, VRAM-sparender AUTOMATIC1111-Fork",
+        "new": "Stable Diffusion WebUI Forge Review: AUTOMATIC1111-Fork"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Stable Diffusion WebUI Forge ist ein freier AGPL-3.0-Fork von AUTOMATIC1111. Installation, VRAM nach GPU-Größe und Status: kein Update seit 2025.",
+        "new": "Stable Diffusion WebUI Forge ist ein freier AGPL-3.0-Fork von AUTOMATIC1111: Installation, VRAM nach GPU, kein Update seit 2025, dazu Neo und reForge."
+      },
+      {
+        "field": "fr.title",
+        "old": "Stable Diffusion WebUI Forge Avis: le fork AUTOMATIC1111 plus rapide et moins gourmand en VRAM",
+        "new": "Stable Diffusion WebUI Forge Avis : le fork d\\'AUTOMATIC1111"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Stable Diffusion WebUI Forge est un fork libre d\\'AUTOMATIC1111 (AGPL-3.0). Installation, VRAM selon le GPU et état : aucune mise à jour depuis 2025.",
+        "new": "Stable Diffusion WebUI Forge est un fork libre d\\'AUTOMATIC1111 (AGPL-3.0) : installation, VRAM par GPU, sans mise à jour depuis 2025, forks Neo, reForge."
+      },
+      {
+        "field": "ja.title",
+        "old": "Stable Diffusion WebUI Forgeレビュー：高速・低VRAMなAUTOMATIC1111フォーク",
+        "new": "Stable Diffusion WebUI Forgeレビュー：AUTOMATIC1111フォーク"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "Stable Diffusion WebUI ForgeはAUTOMATIC1111のAGPL-3.0フォークです。インストール手順、GPU容量別のVRAM目安、2025年以降更新なしという状況を解説します。",
+        "new": "Stable Diffusion WebUI ForgeはAUTOMATIC1111のAGPL-3.0フォークです。導入手順、GPU別VRAM目安、2025年以降更新なしの状況、NeoとreForgeを解説します。"
+      },
+      {
+        "field": "zh.title",
+        "old": "Stable Diffusion WebUI Forge评测：更快、更省显存的AUTOMATIC1111分支",
+        "new": "Stable Diffusion WebUI Forge评测：AUTOMATIC1111分支"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "Stable Diffusion WebUI Forge是AUTOMATIC1111的AGPL-3.0分支。含安装步骤、按显卡显存划分的VRAM参考,以及2025年以来无更新的维护状态。",
+        "new": "Stable Diffusion WebUI Forge是AUTOMATIC1111的AGPL-3.0分支。含安装步骤、按显卡划分的VRAM参考、2025年以来无更新的状态，以及 Neo、reForge 分支。"
+      },
+      {
+        "field": "es.title",
+        "old": "Stable Diffusion WebUI Forge, análisis: el fork de AUTOMATIC1111 más rápido y con menos VRAM",
+        "new": "Stable Diffusion WebUI Forge, análisis: el fork de AUTOMATIC1111"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Stable Diffusion WebUI Forge es un fork libre de AUTOMATIC1111 (AGPL-3.0). Instalación, VRAM según la GPU y estado: sin actualizaciones desde 2025.",
+        "new": "Stable Diffusion WebUI Forge es un fork libre de AUTOMATIC1111 (AGPL-3.0): instalación, VRAM según la GPU, sin actualizar desde 2025, forks Neo, reForge."
+      },
+      {
+        "field": "pt.title",
+        "old": "Stable Diffusion WebUI Forge: análise do fork mais rápido e leve em VRAM do AUTOMATIC1111",
+        "new": "Stable Diffusion WebUI Forge: análise do fork do AUTOMATIC1111"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Stable Diffusion WebUI Forge é um fork livre do AUTOMATIC1111 (AGPL-3.0). Instalação, VRAM por tamanho de GPU e status: sem atualização desde 2025.",
+        "new": "Stable Diffusion WebUI Forge é um fork livre do AUTOMATIC1111 (AGPL-3.0): instalação, VRAM por GPU, sem atualização desde 2025, forks Neo e reForge."
+      },
+      {
+        "field": "ar.title",
+        "old": "مراجعة Stable Diffusion WebUI Forge: نسخة أسرع وأقل استهلاكًا لذاكرة الفيديو من AUTOMATIC1111",
+        "new": "مراجعة Stable Diffusion WebUI Forge: نسخة متفرعة من AUTOMATIC1111"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "Stable Diffusion WebUI Forge فرع مجاني من AUTOMATIC1111 برخصة AGPL-3.0. خطوات التثبيت وإرشادات VRAM حسب حجم GPU والحالة: لا تحديث منذ 2025.",
+        "new": "Stable Diffusion WebUI Forge فرع مجاني من AUTOMATIC1111 برخصة AGPL-3.0. خطوات التثبيت وVRAM حسب GPU، ولا تحديث منذ 2025، مع فرعي Neo وreForge."
+      },
+      {
+        "field": "ko.title",
+        "old": "Stable Diffusion WebUI Forge 리뷰: 더 빠르고 VRAM을 아끼는 AUTOMATIC1111 포크",
+        "new": "Stable Diffusion WebUI Forge 리뷰: AUTOMATIC1111 포크"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "Stable Diffusion WebUI Forge는 AUTOMATIC1111의 AGPL-3.0 포크입니다. 설치 방법, GPU별 VRAM 기준, 2025년 이후 업데이트 없음 상태 정리.",
+        "new": "Stable Diffusion WebUI Forge는 AUTOMATIC1111의 AGPL-3.0 포크입니다. 설치 방법, GPU별 VRAM, 2025년 이후 업데이트 없음, Neo·reForge."
+      }
+    ],
+    "reason": "Full refresh: meta descriptions from GSC queries, title without unhedged speed claim",
+    "queries": [
+      "stable diffusion webui forge",
+      "webui forge",
+      "stable diffusion forge"
+    ],
+    "baseline": {
+      "position": 6.6,
+      "impressions": 18876,
+      "clicks": 84,
+      "ctr": 0.004450095359186269,
+      "period": "all locales 28d 2026-11-21 to 2026-12-18"
+    },
+    "deployedAt": null
   }
 ]
