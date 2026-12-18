@@ -2,10 +2,10 @@
 // Added 2026-11-15. Facts read 2026-11-15 from github.com/datalab-to/marker (README, LICENSE, GitHub API repo + releases/latest)
 // and datalab.to. Not tested hands-on.
 // WHAT: open-source PDF-to-Markdown converter; PDF, PPTX, DOCX, XLSX, HTML, EPUB, images in,
-// Markdown / JSON / HTML / chunks out; uses Surya VLM for OCR; library + CLI.
+// Markdown / JSON / HTML / chunks out; OCR via Indra ONNX (fast mode) or Surya 2.5 (balanced/vllm modes); library + CLI.
 // MAKER: Datalab (datalab.to), which also runs the hosted API service. The repo moved from VikParuchuri/marker to github.com/datalab-to/marker.
-// LICENSE: the CODE is Apache-2.0 (GitHub API spdx_id + LICENSE file). The MODEL WEIGHTS use a modified AI Pubs Open RAIL-M licence (MODEL_LICENSE): free for research and personal use and for organisations with no more than USD 5M gross revenue in the prior year AND no more than USD 5M total funding raised; above either threshold commercial use needs a Datalab licence (datalab.to/pricing); it also bars use in products/services that compete with Datalab. Never describe Marker as free for commercial use. Verified 2026-11-16. The `license` field below stays the short code licence for the validator.
-// PRICE = freemium: local use is free within the weights-licence terms above; the datalab.to hosted API has a monthly free allowance (README cites about 5,000 convert pages a month; pricing page lists a one-time credit, see note below), see datalab.to/pricing.
+// LICENSE: the CODE is Apache-2.0 (GitHub API spdx_id + LICENSE file). The MODEL WEIGHTS use a modified AI Pubs Open RAIL-M licence (MODEL_LICENSE): free for research and personal use and for organisations with no more than USD 5M gross revenue in the prior year AND no more than USD 5M total funding raised; above either threshold commercial use needs a Datalab licence (datalab.to/pricing); Attachment A 2(c) bars any use, for any purpose (no research/personal exception), by anyone whose employer or affiliated entity offers a product/service competing with Datalab or its affiliates; sections 7 and 8 require attribution and share-alike, extending to output. Never describe Marker as free for commercial use. Verified 2026-11-16. The `license` field below stays the short code licence for the validator.
+// PRICE = freemium: local use is free within the weights-licence terms above; the datalab.to hosted API is billed per page after a one-time signup credit (README still cites about 5,000 free pages a month), see datalab.to/pricing.
 // LOCALITY = hybrid: processes documents locally by default AND has a hosted API at datalab.to; the optional --use_llm mode can send content to the configured LLM provider.
 // HARDWARE: GPU optional; fast/no_ocr run on CPU in-process; no RAM/VRAM figure published.
 // PLATFORMS: Python 3.10+; mac/linux/win via PyPI. torch is no longer a dependency since v2.2.1 (CHANGELOG, pyproject, read 2026-12-18).
@@ -18,7 +18,7 @@
 // compare (added 2026-11-15, segment 'document-parsing' in compare-schema.ts), every value read 2026-11-15 from README:
 //   inputFormats  'PDF, PPTX, DOCX, XLSX, HTML, EPUB, images'
 //   outputFormats 'Markdown', 'JSON', 'HTML', 'chunks'
-//   ocr true       <- README: Surya VLM for OCR
+//   ocr true       <- README: Indra ONNX (fast) / Surya 2.5 (balanced, vllm)
 //   tableExtraction true <- README: TableConverter
 //   boundingBoxes true   <- README: JSON output includes layout coordinates
 //   languageBindings 1   <- Python only
@@ -32,13 +32,13 @@ export const app: ToolRecord = {
   name: 'Marker',
   categories: ['ocr-document-parsing'],
   interfaces: ['library', 'cli'], // pip install marker-pdf installs the Python library and CLI, README 2026-11-15
-  locality: 'hybrid', // local by default AND has hosted API at datalab.to (monthly free allowance); optional --use_llm can send content to the configured LLM provider
-  platforms: ['linux', 'mac', 'win'], // Python 3.10+, PyTorch required; PyPI; README 2026-11-15
+  locality: 'hybrid', // local by default AND has hosted API at datalab.to (one-time signup credit); optional --use_llm can send content to the configured LLM provider
+  platforms: ['linux', 'mac', 'win'], // Python 3.10+; PyPI; CHANGELOG 2026-12-18
   worksWith: [],
   engine: 'library',
   license: 'Apache-2.0', // CODE licence only (GitHub API spdx_id); model weights use a modified AI Pubs Open RAIL-M licence with USD 5M revenue/funding thresholds, see header
-  price: 'freemium', // local use free within weights-licence terms; datalab.to hosted API has a monthly free allowance
-  hardware: { ramGb: null, vramGb: null, cpuOnly: false }, // GPU optional; Surya VLM can use GPU or CPU; no RAM/VRAM figure published
+  price: 'freemium', // local use free within weights-licence terms; datalab.to hosted API is billed per page after a one-time signup credit
+  hardware: { ramGb: null, vramGb: null, cpuOnly: false }, // GPU optional; fast mode runs on CPU; no RAM/VRAM figure published
   stars: 41290, // github.com/datalab-to/marker, GitHub API 2026-12-18
   addedDate: '2026-11-15',
   status: 'listed',

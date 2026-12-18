@@ -6,6 +6,7 @@
 - Marker review: open-source PDF → Markdown with OCR, table extraction, JSON bounding boxes. Code Apache-2.0; check the model-weights licence before commercial use.
 - **Marker (${st.en('marker')} GitHub stars) converts PDF, Office, HTML, EPUB and image files into Markdown, JSON or HTML; its fast mode runs on a CPU without a separate model server.** Code is Apache-2.0; model weights have revenue limits. Install with \`pip install marker-pdf\`.
 - Per its README, Marker converts PDFs to Markdown and keeps the layout; PromptQuorum has not benchmarked its quality. The latest version is v2.2.1. The code is Apache-2.0 and runs locally; check the model-weights licence before commercial use. Outputs are Markdown, JSON (with bounding boxes), HTML an
+- Code: Apache-2.0. Model weights: modified AI Pubs Open RAIL-M, free for research, personal use and organisations up to USD 5 million revenue and funding; larger organisations need a Datalab licence, and there is no use at all, research or personal included, if you or your employer offers a product c
 - Fast mode (CPU, Apple Silicon) reads with Indra ONNX models; balanced and vllm modes use the Surya 2.5 vision model.
 - The hosted Datalab API is billed per page after a one-time signup credit (see [datalab.to/pricing](https://www.datalab.to/pricing)).
 - No MCP server is documented; `marker_server` gives a local REST API and Docling lists an MCP server.
@@ -37,8 +38,10 @@
 - Python use, following the pattern in the README:
 - from marker.converters.pdf import PdfConverter\nfrom marker.models import create_model_dict\nfrom marker.output import text_from_rendered\n\nconvert = PdfConverter(artifact_dict=create_model_dict())\nmarkdown, _, images = text_from_rendered(convert("report.pdf"))
 - Datalab's [privacy policy](https://www.datalab.to/terms/privacy) (effective ${formatDisplayDate('2026-06-30', 'en')}) says that without a Data Processing Agreement you must not submit personal data to its services, and that documents sent to the public Playground are stored and used for training wit
+- **Licence:** the code is Apache-2.0; the weights come under a modified AI Pubs Open RAIL-M licence, free for research and personal use and for organisations with no more than USD 5 million gross revenue in the prior year and no more than USD 5 million total funding raised. Larger organisations need 
 - **Datalab API (hosted):** the [pricing page](https://www.datalab.to/pricing) lists a free plan with a one-time credit ($10 at signup plus $10 with a card on a work email, $5 plus $5 on a personal one), paid plans at $25 and $400 a month, and conversion from $0.50 to $10 per 1,000 pages (checked ${fo
 - This is not legal advice; ask a lawyer whether the weights licence permits your use.
+- It depends on your organisation. The code is Apache-2.0, but the weights come under a modified AI Pubs Open RAIL-M licence: free for research and personal use, and for organisations with no more than USD 5 million gross revenue in the prior year and no more than USD 5 million total funding raised. L
 - Both convert PDFs to Markdown and JSON locally. Marker reads with Indra ONNX or Surya models, depending on the mode, and focuses on clean Markdown output; Docling (MIT, IBM) has a documented MCP server (separate docling-mcp package) so AI assistants can call it directly, and outputs additional forma
 - No. `fast` and `no_ocr` modes run on the CPU without a model server. A GPU is used by default for `balanced` mode, and `vllm` mode needs one for practical use.
 - Run `pip install marker-pdf` in a Python 3.10+ environment, or `pip install marker-pdf[full]` for PPTX, DOCX, XLSX, HTML and EPUB. `fast` mode needs no model server; `balanced` and `vllm` modes start a local Surya server, which needs Docker on NVIDIA GPUs or llama.cpp elsewhere.
@@ -62,6 +65,7 @@
 - Marker (marker-pdf) wandelt PDF in Markdown um: pip install, vier Modi, lokaler Viewer, Python. Code Apache-2.0, Modellgewichte mit eigener Lizenz.
 - **Marker (${st.de('marker')} GitHub-Sterne) wandelt PDF-, Office-, HTML-, EPUB- und Bilddateien in Markdown, JSON oder HTML um; der Fast-Modus läuft auf der CPU ohne separaten Modellserver.** Code unter Apache-2.0, Modellgewichte mit Umsatzgrenzen. Installation: \`pip install marker-pdf\`.
 - Laut README wandelt Marker PDFs unter Erhalt des Layouts in Markdown um; die Qualität hat PromptQuorum nicht getestet. Die aktuelle Version ist v2.2.1. Der Code steht unter Apache-2.0 und läuft lokal (Lizenz der Modellgewichte vor kommerzieller Nutzung prüfen). Ausgaben sind Markdown, JSON (mit Boun
+- Code: Apache-2.0. Modellgewichte: modifizierte AI Pubs Open RAIL-M, frei für Forschung, private Nutzung und Organisationen bis 5 Mio. USD Umsatz und Finanzierung; größere brauchen eine Datalab-Lizenz, und wer (oder wessen Arbeitgeber) ein mit Datalab konkurrierendes Produkt anbietet, darf sie gar ni
 - Der Fast-Modus (CPU, Apple Silicon) liest mit Indra-ONNX-Modellen; die Modi balanced und vllm nutzen das Vision-Modell Surya 2.5.
 - Die gehostete Datalab-API wird nach einem einmaligen Startguthaben pro Seite abgerechnet (siehe [datalab.to/pricing](https://www.datalab.to/pricing)).
 - Ein MCP-Server ist nicht dokumentiert; `marker_server` liefert eine lokale REST-API, Docling nennt einen MCP-Server.
@@ -94,8 +98,10 @@
 - Nutzung in Python nach dem Muster der README:
 - from marker.converters.pdf import PdfConverter\nfrom marker.models import create_model_dict\nfrom marker.output import text_from_rendered\n\nconvert = PdfConverter(artifact_dict=create_model_dict())\nmarkdown, _, images = text_from_rendered(convert("report.pdf"))
 - Laut der [Datenschutzerklärung von Datalab](https://www.datalab.to/terms/privacy) (gültig ab ${formatDisplayDate('2026-06-30', 'de')}) dürfen ohne Auftragsverarbeitungsvertrag (DPA) keine personenbezogenen Daten an die Dienste übermittelt werden; im öffentlichen Playground hochgeladene Dokumente wer
+- **Lizenz:** Der Code steht unter Apache-2.0; die Modellgewichte nutzen eine modifizierte AI Pubs Open RAIL-M-Lizenz, kostenlos für Forschung und private Nutzung sowie für Organisationen mit höchstens 5 Mio. USD Bruttoumsatz im Vorjahr und höchstens 5 Mio. USD eingeworbener Gesamtfinanzierung. Größer
 - **Datalab-API (gehostet):** Die [Preisseite](https://www.datalab.to/pricing) nennt einen Gratisplan mit einmaligem Guthaben (10 USD bei der Anmeldung plus 10 USD mit Karte bei Firmen-E-Mail, 5 plus 5 USD bei privater), Bezahlpläne für 25 und 400 USD pro Monat sowie Konvertierung für 0,50 bis 10 USD 
 - Dies ist keine Rechtsberatung; lassen Sie anwaltlich prüfen, ob die Lizenz der Modellgewichte Ihre Nutzung erlaubt.
+- Das hängt von Ihrer Organisation ab. Der Code steht unter Apache-2.0, die Modellgewichte jedoch unter einer modifizierten AI Pubs Open RAIL-M-Lizenz: kostenlos für Forschung und private Nutzung sowie für Organisationen mit höchstens 5 Mio. USD Bruttoumsatz im Vorjahr und höchstens 5 Mio. USD eingewo
 - Beide konvertieren PDFs lokal zu Markdown und JSON. Marker liest je nach Modus mit Indra-ONNX- oder Surya-Modellen und zielt auf sauberes Markdown; Docling (IBM, MIT) hat einen dokumentierten MCP-Server (separates Paket docling-mcp) und bietet mehr Ausgabeformate.
 - Nein. Die Modi `fast` und `no_ocr` laufen ohne Modellserver auf der CPU. Eine GPU wird standardmäßig für `balanced` genutzt; der Modus `vllm` ist praktisch auf eine GPU angewiesen.
 - `pip install marker-pdf` in einer Umgebung mit Python 3.10+ ausführen, für PPTX, DOCX, XLSX, HTML und EPUB `pip install marker-pdf[full]`. Der Modus `fast` braucht keinen Modellserver; `balanced` und `vllm` starten einen lokalen Surya-Server, der auf NVIDIA-GPUs Docker und sonst llama.cpp benötigt.
@@ -126,6 +132,7 @@
 - Marker\u00a0: convertisseur PDF→Markdown open source avec OCR, extraction de tableaux. Code Apache-2.0\u00a0; vérifiez la licence des poids du modèle avant tout usage commercial.
 - **Marker (${st.fr('marker')} étoiles GitHub) convertit PDF, fichiers Office, HTML, EPUB et images en Markdown, JSON ou HTML ; son mode fast tourne sur CPU sans serveur de modèle séparé.** Code sous Apache-2.0, poids soumis à des seuils de revenus. Installation : \`pip install marker-pdf\`.
 - Selon son README, Marker convertit des PDF en Markdown en préservant la mise en page ; PromptQuorum n’a pas évalué sa qualité. La version actuelle est la v2.2.1. Le code est sous Apache-2.0 et s’exécute en local (vérifiez la licence des poids du modèle avant tout usage commercial). Les sorties sont 
+- Code\u00a0: Apache-2.0. Poids du modèle\u00a0: licence AI Pubs Open RAIL-M modifiée, gratuite pour la recherche, l\u2019usage personnel et les organisations jusqu\u2019à 5 M USD de revenus et de financement\u00a0; au-delà, licence Datalab, et tout usage, même de recherche ou personnel, est interdit 
 - Le mode fast (CPU, Apple Silicon) lit avec des modèles Indra ONNX ; les modes balanced et vllm utilisent le modèle de vision Surya 2.5.
 - L’API Datalab hébergée est facturée à la page après un crédit unique à l’inscription (voir [datalab.to/pricing](https://www.datalab.to/pricing)).
 - Aucun serveur MCP n’est documenté ; `marker_server` fournit une API REST locale et Docling indique un serveur MCP.
@@ -158,8 +165,10 @@
 - Utilisation en Python, selon le schéma du README :
 - from marker.converters.pdf import PdfConverter\nfrom marker.models import create_model_dict\nfrom marker.output import text_from_rendered\n\nconvert = PdfConverter(artifact_dict=create_model_dict())\nmarkdown, _, images = text_from_rendered(convert("report.pdf"))
 - La [politique de confidentialité de Datalab](https://www.datalab.to/terms/privacy) (en vigueur depuis le ${formatDisplayDate('2026-06-30', 'fr')}) indique que, sans accord de traitement des données (DPA), vous ne devez pas transmettre de données personnelles à ses services, et que les documents envo
+- **Licence\u00a0:** le code est sous Apache-2.0\u00a0; les poids du modèle utilisent une licence AI Pubs Open RAIL-M modifiée, gratuite pour la recherche et l\u2019usage personnel, ainsi que pour les organisations dont le chiffre d\u2019affaires brut de l\u2019année précédente et le financement total
 - **API Datalab (hébergée) :** la [page des tarifs](https://www.datalab.to/pricing) indique une offre gratuite avec un crédit unique (10 $ à l’inscription plus 10 $ avec une carte pour un e-mail professionnel, 5 $ plus 5 $ pour un e-mail personnel), des offres payantes à 25 $ et 400 $ par mois, et une
 - Ceci n’est pas un avis juridique ; demandez à un juriste si la licence des poids du modèle autorise votre usage.
+- Cela dépend de votre organisation. Le code est sous Apache-2.0, mais les poids du modèle utilisent une licence AI Pubs Open RAIL-M modifiée\u00a0: gratuite pour la recherche et l\u2019usage personnel, ainsi que pour les organisations dont le chiffre d\u2019affaires brut de l\u2019année précédente et
 - Les deux convertissent des PDF localement. Marker lit avec les modèles Indra ONNX ou Surya selon le mode et vise un Markdown propre\u00a0; Docling (MIT, IBM) a un serveur MCP documenté (paquet distinct docling-mcp) et des formats de sortie supplémentaires.
 - Non. Les modes `fast` et `no_ocr` tournent sur CPU sans serveur de modèle. Un GPU sert par défaut au mode `balanced`, et le mode `vllm` en demande un en pratique.
 - Lancez `pip install marker-pdf` dans un environnement Python 3.10+, ou `pip install marker-pdf[full]` pour PPTX, DOCX, XLSX, HTML et EPUB. Le mode `fast` ne demande aucun serveur de modèle ; `balanced` et `vllm` lancent un serveur Surya local, qui requiert Docker sur GPU NVIDIA ou llama.cpp ailleurs
@@ -185,6 +194,7 @@
 - Marker（marker-pdf）はPDFをMarkdownに変換するツール。pip install、4つのモード、ローカルビューア、Python利用を解説。コードはApache-2.0、モデルの重みは別ライセンス。
 - **Marker（GitHub星${st.ja('marker')}）はPDF・Office・HTML・EPUB・画像をMarkdown・JSON・HTMLに変換し、fastモードは別のモデルサーバーなしでCPU上で動きます。** コードはApache-2.0、モデルの重みには売上上限があります。導入は\`pip install marker-pdf\`です。
 - READMEによると、Markerはレイアウトを保持してPDFをMarkdownに変換します。品質はPromptQuorumでは検証していません。現在のバージョンはv2.2.1です。コードはApache-2.0でローカル実行できます（商用利用前にモデルの重みのライセンスを確認してください）。出力はMarkdown・JSON（バウンディングボックス付き）・HTML・チャンクです。文書化されたMCPサーバーが必要な場合はDoclingを検討してください。
+- コードはApache-2.0。モデルの重みは修正版AI Pubs Open RAIL-M：研究・個人利用、および前年売上と調達総額がいずれも500万米ドル以下の組織は無料。それ以上はDatalabの商用ライセンスが必要で、本人や勤務先がDatalabと競合する製品を提供している場合は、研究・個人利用を含め一切利用不可。
 - fastモード（CPU・Apple Silicon）はIndra ONNXモデルで読み取り、balancedとvllmモードはSurya 2.5ビジョンモデルを使います。
 - ホスト型のDatalab APIは、登録時の一回限りのクレジットの後、ページ単位の課金です（[datalab.to/pricing](https://www.datalab.to/pricing)参照）。
 - MCPサーバーは文書化されていません。`marker_server`はローカルREST APIを提供し、DoclingはMCPサーバーを掲げています。
@@ -212,8 +222,10 @@
 - READMEの方式に沿ったPythonでの利用例：
 - from marker.converters.pdf import PdfConverter\nfrom marker.models import create_model_dict\nfrom marker.output import text_from_rendered\n\nconvert = PdfConverter(artifact_dict=create_model_dict())\nmarkdown, _, images = text_from_rendered(convert("report.pdf"))
 - Datalabの[プライバシーポリシー](https://www.datalab.to/terms/privacy)（${formatDisplayDate('2026-06-30', 'ja')}発効）には、データ処理契約（DPA）がない限り個人データをサービスに送信してはならず、公開Playgroundに送った文書は保存されて学習に使われ、オプトアウトできないと記載されています。法的助言ではありません。
+- **ライセンス：** コードはApache-2.0。モデルの重みは修正版AI Pubs Open RAIL-Mライセンスで、研究・個人利用、および前年の総売上と調達総額がいずれも500万米ドル以下の組織は無料。それを超える組織はDatalabの商用ライセンスが必要で、本人、勤務先、所属組織がDatalabや関連会社と競合する製品・サービスを提供している場合は、研究・個人利用の例外なく、あらゆる目的の利用が禁止されています。また、帰属表示（Datalabのクレジット、モデルへのリンク、ライセンスの写し）と、出力およびその派生物にも同じライセンスを適用する継承（share-alike）が条件です。
 - **Datalab API（ホスト型）：** [料金ページ](https://www.datalab.to/pricing)では、一回限りのクレジット付き無料プラン（勤務先メールは登録時10ドル＋カード登録で10ドル、個人メールは5ドル＋5ドル）、月25ドルと400ドルの有料プラン、1,000ページあたり0.50〜10ドルの変換料金を掲示しています（${formatDisplayDate('2026-12-18', 'ja')}確認）。READMEには今も毎月約5,000ページ無料とあるため、登録時に確認してください。
 - これは法的助言ではありません。モデルの重みのライセンスで想定する利用が認められるかは、弁護士に確認してください。
+- 組織によります。コードはApache-2.0ですが、モデルの重みは修正版AI Pubs Open RAIL-Mライセンスで、研究・個人利用、および前年の総売上と調達総額がいずれも500万米ドル以下の組織は無料です。それを超える組織はDatalabの商用ライセンスが必要で、本人、勤務先、所属組織がDatalabや関連会社と競合する製品・サービスを提供している場合は、研究・個人利用の例外なく、あらゆる目的の利用が禁止されています。商用利用の前にモデルのライセンスを確認してください。
 - どちらもローカルでPDF→Markdownに変換します。Markerはモードに応じてIndra ONNXまたはSuryaのモデルで読み取り、クリーンなMarkdown出力に特化；Doclingは文書化されたMCPサーバー（別パッケージのdocling-mcp）と追加出力形式を提供。
 - いいえ。`fast`と`no_ocr`モードはモデルサーバーなしでCPUで動作します。GPUは`balanced`モードで既定として使われ、`vllm`モードは実用上GPUが必要です。
 - Python 3.10+の環境で`pip install marker-pdf`を実行します。PPTX・DOCX・XLSX・HTML・EPUBには`pip install marker-pdf[full]`を使います。`fast`モードにモデルサーバーは不要です。`balanced`と`vllm`はローカルのSuryaサーバーを起動し、NVIDIA GPUではDocker、それ以外ではllama.cppが必要です。
@@ -235,6 +247,7 @@
 - Marker 评测：支持 OCR 和表格提取的 PDF 转 Markdown 工具。代码为 Apache-2.0，模型权重使用单独许可证。Python 3.10+。
 - **Marker（GitHub ${st.zh('marker')} 星）可把 PDF、Office、HTML、EPUB 和图片转换为 Markdown、JSON 或 HTML；其 fast 模式在 CPU 上运行，无需单独的模型服务。** 代码为 Apache-2.0，模型权重设有营收门槛。安装命令：\`pip install marker-pdf\`。
 - 根据 README，Marker 在保留版面的同时将 PDF 转换为 Markdown；PromptQuorum 未对其质量进行测试。当前版本为 v2.2.1。代码采用 Apache-2.0 并可本地运行（商用前请确认模型权重许可证），输出 Markdown、JSON（含边界框）、HTML 和分块。如需有文档说明的 MCP 服务器，可考虑 Docling。
+- 代码：Apache-2.0。模型权重：修改版 AI Pubs Open RAIL-M，研究、个人使用以及上年营收和融资总额均不超过 500 万美元的组织免费；超出则需向 Datalab 获取商业许可，若本人或雇主提供与 Datalab 竞争的产品，则任何用途（含研究和个人使用）均禁止。
 - fast 模式（CPU、Apple Silicon）使用 Indra ONNX 模型读取；balanced 和 vllm 模式使用 Surya 2.5 视觉模型。
 - 托管的 Datalab API 在一次性注册赠金用完后按页计费（见 [datalab.to/pricing](https://www.datalab.to/pricing)）。
 - 没有文档说明的 MCP 服务器；`marker_server` 提供本地 REST API，Docling 则列有 MCP 服务器。
@@ -263,8 +276,10 @@
 - 按照 README 的方式在 Python 中调用：
 - from marker.converters.pdf import PdfConverter\nfrom marker.models import create_model_dict\nfrom marker.output import text_from_rendered\n\nconvert = PdfConverter(artifact_dict=create_model_dict())\nmarkdown, _, images = text_from_rendered(convert("report.pdf"))
 - Datalab 的[隐私政策](https://www.datalab.to/terms/privacy)（${formatDisplayDate('2026-06-30', 'zh')}生效）写明：没有数据处理协议（DPA）时，不得向其服务提交个人数据；提交到公开 Playground 的文档会被保存并用于训练，且无法选择退出。本内容不构成法律意见。
+- **许可证：** 代码采用 Apache-2.0。模型权重使用修改版 AI Pubs Open RAIL-M 许可证：研究和个人使用，以及上年总营收和累计融资均不超过 500 万美元的组织可免费使用；更大的组织需向 Datalab 获取商业许可，且若本人、雇主或所属组织提供与 Datalab 或其关联方竞争的任何产品或服务，该许可禁止任何用途的使用，研究和个人使用也不例外。该许可还要求署名（注明 Datalab、附模型链接和许可证副本）并以相同方式共享：输出内容及其衍生内容同样适用该许可证。
 - **Datalab API（托管）：** [定价页](https://www.datalab.to/pricing)列出带一次性赠金的免费方案（工作邮箱注册送 10 美元、绑卡再送 10 美元；个人邮箱为 5 美元加 5 美元）、每月 25 美元和 400 美元的付费方案，以及每 1000 页 0.50 至 10 美元的转换价格（${formatDisplayDate('2026-12-18', 'zh')}核对）。README 仍称每月约有 5000 页免费额度，请在注册时确认。
 - 本内容不构成法律意见；模型权重许可证是否允许你的用途，请咨询律师。
+- 取决于你的组织。代码采用 Apache-2.0，但模型权重使用修改版 AI Pubs Open RAIL-M 许可证：研究和个人使用，以及上年总营收和累计融资均不超过 500 万美元的组织可免费使用。更大的组织需向 Datalab 获取商业许可，且若本人、雇主或所属组织提供与 Datalab 或其关联方竞争的任何产品或服务，该许可禁止任何用途的使用，研究和个人使用也不例外。商用前请确认模型许可证。
 - 两者均可本地将 PDF 转为 Markdown。Marker 按模式使用 Indra ONNX 或 Surya 模型读取文本，专注于干净的 Markdown 输出；Docling 有文档说明的 MCP 服务器（独立软件包 docling-mcp）和更多输出格式。
 - 不需要。`fast` 和 `no_ocr` 模式无需模型服务即可在 CPU 上运行。`balanced` 模式默认使用 GPU，`vllm` 模式实际使用时需要 GPU。
 - 在 Python 3.10+ 环境运行 `pip install marker-pdf`，处理 PPTX、DOCX、XLSX、HTML、EPUB 时运行 `pip install marker-pdf[full]`。`fast` 模式无需模型服务；`balanced` 和 `vllm` 会启动本地 Surya 服务，NVIDIA GPU 需要 Docker，其他环境需要 llama.cpp。
@@ -288,6 +303,7 @@
 - Marker: conversor open source PDF→Markdown con OCR. Código Apache-2.0; revisa la licencia de los pesos del modelo antes de usarlo comercialmente.
 - **Marker (${st.es('marker')} estrellas en GitHub) convierte PDF, archivos de Office, HTML, EPUB e imágenes a Markdown, JSON o HTML; su modo fast funciona en CPU sin un servidor de modelos aparte.** El código es Apache-2.0 y los pesos tienen límites de ingresos. Instálalo con \`pip install marker-pdf
 - Según su README, Marker convierte PDF a Markdown conservando el diseño; PromptQuorum no ha evaluado su calidad. La versión actual es la v2.2.1. El código es Apache-2.0 y funciona en local (revisa la licencia de los pesos del modelo antes de usarlo comercialmente). Produce Markdown, JSON (con cajas d
+- Código: Apache-2.0. Pesos del modelo: licencia AI Pubs Open RAIL-M modificada, gratis para investigación, uso personal y organizaciones de hasta 5 millones de USD de ingresos y de financiación; las más grandes necesitan una licencia de Datalab, y se prohíbe cualquier uso, incluso de investigación o 
 - El modo fast (CPU, Apple Silicon) lee con modelos Indra ONNX; los modos balanced y vllm usan el modelo de visión Surya 2.5.
 - La API alojada de Datalab se cobra por página tras un crédito único de registro (ver [datalab.to/pricing](https://www.datalab.to/pricing)).
 - No hay ningún servidor MCP documentado; `marker_server` ofrece una API REST local y Docling indica un servidor MCP.
@@ -318,8 +334,10 @@
 - Uso desde Python, según el patrón del README:
 - from marker.converters.pdf import PdfConverter\nfrom marker.models import create_model_dict\nfrom marker.output import text_from_rendered\n\nconvert = PdfConverter(artifact_dict=create_model_dict())\nmarkdown, _, images = text_from_rendered(convert("report.pdf"))
 - La [política de privacidad de Datalab](https://www.datalab.to/terms/privacy) (en vigor desde el ${formatDisplayDate('2026-06-30', 'es')}) indica que, sin un acuerdo de tratamiento de datos (DPA), no debes enviar datos personales a sus servicios, y que los documentos enviados al Playground público se
+- **Licencia:** el código es Apache-2.0; los pesos del modelo usan una licencia AI Pubs Open RAIL-M modificada, gratis para investigación y uso personal y para organizaciones con no más de 5 millones de USD de ingresos brutos en el año anterior y no más de 5 millones de USD de financiación total obten
 - **API Datalab (alojada):** la [página de precios](https://www.datalab.to/pricing) muestra un plan gratuito con crédito único (10 $ al registrarte y 10 $ más con tarjeta con correo de trabajo, 5 $ y 5 $ con correo personal), planes de pago de 25 $ y 400 $ al mes y conversión de 0,50 $ a 10 $ por 1 00
 - Esto no es asesoramiento jurídico; consulta a un abogado si la licencia de los pesos permite tu uso.
+- Depende de tu organización. El código es Apache-2.0, pero los pesos del modelo usan una licencia AI Pubs Open RAIL-M modificada: gratis para investigación y uso personal y para organizaciones con no más de 5 millones de USD de ingresos brutos en el año anterior y no más de 5 millones de USD de finan
 - Ambos convierten PDFs localmente. Marker lee con modelos Indra ONNX o Surya según el modo y busca un Markdown limpio; Docling (MIT, IBM) tiene un servidor MCP documentado (paquete aparte docling-mcp) y más formatos de salida.
 - No. Los modos `fast` y `no_ocr` funcionan en CPU sin servidor de modelos. La GPU se usa por defecto en `balanced`, y el modo `vllm` la necesita en la práctica.
 - Ejecuta `pip install marker-pdf` en un entorno Python 3.10+, o `pip install marker-pdf[full]` para PPTX, DOCX, XLSX, HTML y EPUB. El modo `fast` no necesita servidor de modelos; `balanced` y `vllm` inician un servidor Surya local, que requiere Docker en GPU NVIDIA o llama.cpp en otros equipos.
@@ -334,8 +352,8 @@
 - ¿Marker funciona totalmente en local?
 - La conversión local procesa los documentos en tu equipo una vez descargados los pesos del modelo. El contenido puede salir si usas `--use_llm` con un proveedor en la nube, la API Datalab o el Playground público.
 - v2.2.1: fechada el ${formatDisplayDate('2026-11-27', 'es')} en el registro de cambios y publicada en GitHub el ${formatDisplayDate('2026-12-07', 'es')}. Última actualización del proyecto: ${formatDisplayDate('2026-12-17', 'es')}; comprobado el ${formatDisplayDate('2026-12-18', 'es')}.
-- ¿Cómo uso Marker PDF to Markdown con marker_single?
-- Ejecuta `marker_single informe.pdf --output_format markdown --output_dir salida/`. El comando escribe un archivo .md y las imágenes extraídas; con `--mode fast` funciona en CPU sin servidor de modelos y `--page_range` limita las páginas.
+- ¿Cómo convierto un PDF en MD con marker_single?
+- Para la conversión «PDF to Markdown», ejecuta `marker_single informe.pdf --output_format markdown --output_dir salida/`. El comando escribe un archivo .md y las imágenes extraídas; con `--mode fast` funciona en CPU sin servidor de modelos y `--page_range` limita las páginas.
 - [github.com/datalab-to/marker](https://github.com/datalab-to/marker): README, registro de cambios, versiones y MODEL_LICENSE, consultados el ${formatDisplayDate('2026-12-18', 'es')}.
 - [pypi.org/project/marker-pdf](https://pypi.org/project/marker-pdf/): versiones y dependencias del paquete, consultadas el ${formatDisplayDate('2026-12-18', 'es')}.
 - [datalab.to/pricing](https://www.datalab.to/pricing): precios de la API alojada, consultados el ${formatDisplayDate('2026-12-18', 'es')}.
@@ -345,6 +363,7 @@
 - Marker: conversor open source PDF→Markdown com OCR. Código Apache-2.0; verifique a licença dos pesos do modelo antes do uso comercial.
 - **Marker (${st.pt('marker')} estrelas no GitHub) converte PDF, arquivos do Office, HTML, EPUB e imagens para Markdown, JSON ou HTML; o modo fast roda na CPU sem um servidor de modelo separado.** O código é Apache-2.0 e os pesos têm limites de receita. Instale com \`pip install marker-pdf\`.
 - Segundo o README, o Marker converte PDFs para Markdown preservando o layout; o PromptQuorum não avaliou sua qualidade. A versão atual é a v2.2.1. O código é Apache-2.0 e roda localmente (verifique a licença dos pesos do modelo antes do uso comercial). Produz Markdown, JSON (com caixas delimitadoras)
+- Código: Apache-2.0. Pesos do modelo: licença AI Pubs Open RAIL-M modificada, gratuita para pesquisa, uso pessoal e organizações com até 5 milhões de USD de receita e de financiamento; as maiores precisam de licença da Datalab, e é proibido qualquer uso, mesmo pessoal ou de pesquisa, se você ou seu e
 - O modo fast (CPU, Apple Silicon) lê com modelos Indra ONNX; os modos balanced e vllm usam o modelo de visão Surya 2.5.
 - A API hospedada da Datalab é cobrada por página após um crédito único de cadastro (veja [datalab.to/pricing](https://www.datalab.to/pricing)).
 - Não há servidor MCP documentado; o `marker_server` oferece uma API REST local, e o Docling indica um servidor MCP.
@@ -376,8 +395,10 @@
 - Uso em Python, seguindo o padrão do README:
 - from marker.converters.pdf import PdfConverter\nfrom marker.models import create_model_dict\nfrom marker.output import text_from_rendered\n\nconvert = PdfConverter(artifact_dict=create_model_dict())\nmarkdown, _, images = text_from_rendered(convert("report.pdf"))
 - A [política de privacidade da Datalab](https://www.datalab.to/terms/privacy) (em vigor desde ${formatDisplayDate('2026-06-30', 'pt')}) diz que, sem um acordo de tratamento de dados (DPA), você não deve enviar dados pessoais aos serviços, e que documentos enviados ao Playground público são armazenado
+- **Licença:** o código é Apache-2.0; os pesos do modelo usam uma licença AI Pubs Open RAIL-M modificada, gratuita para pesquisa e uso pessoal e para organizações com no máximo 5 milhões de USD de receita bruta no ano anterior e no máximo 5 milhões de USD de financiamento total captado. Organizações m
 - **API Datalab (hospedada):** a [página de preços](https://www.datalab.to/pricing) mostra um plano gratuito com crédito único (US$ 10 no cadastro e mais US$ 10 com cartão para e-mail corporativo, US$ 5 e US$ 5 para e-mail pessoal), planos pagos de US$ 25 e US$ 400 por mês e conversão de US$ 0,50 a US
 - Isto não é aconselhamento jurídico; consulte um advogado para saber se a licença dos pesos permite o seu uso.
+- Depende da sua organização. O código é Apache-2.0, mas os pesos do modelo usam uma licença AI Pubs Open RAIL-M modificada: gratuita para pesquisa e uso pessoal e para organizações com no máximo 5 milhões de USD de receita bruta no ano anterior e no máximo 5 milhões de USD de financiamento total capt
 - Ambos convertem PDFs localmente. Marker lê com modelos Indra ONNX ou Surya conforme o modo e busca um Markdown limpo; Docling (MIT, IBM) tem um servidor MCP documentado (pacote separado docling-mcp) e mais formatos.
 - Não. Os modos `fast` e `no_ocr` rodam na CPU sem servidor de modelo. A GPU é usada por padrão no `balanced`, e o modo `vllm` precisa dela na prática.
 - Rode `pip install marker-pdf` em um ambiente Python 3.10+, ou `pip install marker-pdf[full]` para PPTX, DOCX, XLSX, HTML e EPUB. O modo `fast` não precisa de servidor de modelo; `balanced` e `vllm` iniciam um servidor Surya local, que exige Docker em GPUs NVIDIA ou llama.cpp nos demais casos.
@@ -403,6 +424,7 @@
 - Marker: محوّل مفتوح المصدر PDF→Markdown مع OCR. الكود بترخيص Apache-2.0؛ راجع ترخيص أوزان النموذج قبل الاستخدام التجاري.
 - **Marker (${st.ar('marker')} نجمة على GitHub) يحوّل ملفات PDF وOffice وHTML وEPUB والصور إلى Markdown أو JSON أو HTML؛ ووضع fast يعمل على المعالج CPU دون خادم نماذج منفصل.** الكود بترخيص Apache-2.0 ولأوزان النموذج حدود إيرادات. التثبيت: \`pip install marker-pdf\`.
 - وفقًا لملف README، يحوّل Marker ملفات PDF إلى Markdown مع الحفاظ على التخطيط؛ ولم تختبر PromptQuorum جودته. الإصدار الحالي v2.2.1. الكود بترخيص Apache-2.0 ويعمل محليًا (راجع ترخيص أوزان النموذج قبل الاستخدام التجاري). المخرجات: Markdown وJSON (مع صناديق إحاطة) وHTML وأجزاء. إذا كنت بحاجة إلى خادم MC
+- الكود: Apache-2.0. أوزان النموذج: ترخيص AI Pubs Open RAIL-M المعدّل، مجاني للبحث والاستخدام الشخصي وللمؤسسات التي لا تتجاوز إيراداتها وتمويلها 5 ملايين دولار؛ المؤسسات الأكبر تحتاج ترخيصًا من Datalab، ويُحظر أي استخدام، حتى للبحث أو الاستخدام الشخصي، إذا كنت أنت أو جهة عملك تقدّم منتجًا ينافس Datala
 - وضع fast (على CPU وApple Silicon) يقرأ بنماذج Indra ONNX؛ ووضعا balanced وvllm يستخدمان نموذج الرؤية Surya 2.5.
 - تُحاسَب Datalab API المستضافة لكل صفحة بعد رصيد تسجيل لمرة واحدة (انظر [datalab.to/pricing](https://www.datalab.to/pricing)).
 - لا يوجد خادم MCP موثّق؛ يوفّر `marker_server` واجهة REST محلية، ويذكر Docling خادم MCP.
@@ -432,8 +454,10 @@
 - الاستخدام من Python وفق النمط الوارد في README:
 - from marker.converters.pdf import PdfConverter\nfrom marker.models import create_model_dict\nfrom marker.output import text_from_rendered\n\nconvert = PdfConverter(artifact_dict=create_model_dict())\nmarkdown, _, images = text_from_rendered(convert("report.pdf"))
 - تنص [سياسة خصوصية Datalab](https://www.datalab.to/terms/privacy) (السارية من ${formatDisplayDate('2026-06-30', 'ar')}) على أنه من دون اتفاقية معالجة بيانات (DPA) يجب ألا تُرسَل بيانات شخصية إلى خدماتها، وأن المستندات المرسلة إلى Playground العام تُحفظ وتُستخدم في التدريب دون إمكانية الرفض. هذا ليس ا
+- **الترخيص:** الكود بترخيص Apache-2.0؛ وتستخدم أوزان النموذج ترخيص AI Pubs Open RAIL-M المعدّل، وهو مجاني للبحث والاستخدام الشخصي وللمؤسسات التي لا تتجاوز إيراداتها الإجمالية في العام السابق 5 ملايين دولار ولا يتجاوز إجمالي التمويل الذي جمعته 5 ملايين دولار. تحتاج المؤسسات الأكبر ترخيصًا تجاريًا من D
 - **Datalab API (مستضافة):** تعرض [صفحة الأسعار](https://www.datalab.to/pricing) خطة مجانية برصيد لمرة واحدة (10 دولارات عند التسجيل و10 دولارات إضافية ببطاقة لبريد العمل، و5 دولارات و5 دولارات للبريد الشخصي)، وخطتين مدفوعتين بـ 25 و400 دولار شهريًا، وتحويلًا من 0.50 إلى 10 دولارات لكل 1000 صفحة (تم ا
 - هذا ليس استشارة قانونية؛ استشر محاميًا لمعرفة ما إذا كان ترخيص الأوزان يسمح باستخدامك.
+- يعتمد على مؤسستك. الكود بترخيص Apache-2.0، لكن أوزان النموذج تستخدم ترخيص AI Pubs Open RAIL-M المعدّل: مجاني للبحث والاستخدام الشخصي وللمؤسسات التي لا تتجاوز إيراداتها الإجمالية في العام السابق 5 ملايين دولار ولا يتجاوز إجمالي التمويل الذي جمعته 5 ملايين دولار. تحتاج المؤسسات الأكبر ترخيصًا تجاريًا 
 - كلاهما يحوّل PDF محليًا. Marker يقرأ بنماذج Indra ONNX أو Surya حسب الوضع ويركّز على Markdown نظيف؛ Docling لديه خادم MCP موثّق (حزمة docling-mcp المستقلة) وصيغ إخراج إضافية.
 - لا. يعمل وضعا `fast` و`no_ocr` على CPU دون خادم نماذج. تُستخدم GPU افتراضيًا في وضع `balanced`، ويحتاجها وضع `vllm` عمليًا.
 - شغّل `pip install marker-pdf` في بيئة Python 3.10+، أو `pip install marker-pdf[full]` لصيغ PPTX وDOCX وXLSX وHTML وEPUB. لا يحتاج وضع `fast` إلى خادم نماذج؛ أما `balanced` و`vllm` فيشغّلان خادم Surya محليًا يتطلب Docker على وحدات NVIDIA أو llama.cpp في غيرها.
@@ -460,6 +484,7 @@
 - Marker: OCR과 표 추출 지원 오픈소스 PDF→Markdown 변환기. 코드는 Apache-2.0, 상업적 사용 전 모델 가중치 라이선스를 확인하세요.
 - **Marker(GitHub 별 ${st.ko('marker')}개)는 PDF·Office·HTML·EPUB·이미지를 Markdown·JSON·HTML로 변환하며, fast 모드는 별도 모델 서버 없이 CPU에서 동작합니다.** 코드는 Apache-2.0이고 모델 가중치에는 매출 한도가 있습니다. 설치: \`pip install marker-pdf\`.
 - README에 따르면 Marker는 레이아웃을 보존하며 PDF를 Markdown으로 변환합니다. PromptQuorum은 품질을 테스트하지 않았습니다. 현재 버전은 v2.2.1입니다. 코드는 Apache-2.0이며 로컬에서 실행할 수 있습니다(상업적 사용 전 모델 가중치 라이선스를 확인하세요). 출력은 Markdown·JSON(바운딩박스 포함)·HTML·청크입니다. 문서화된 MCP 서버가 필요하면 Docling을 고려하세요.
+- 코드: Apache-2.0. 모델 가중치: 수정된 AI Pubs Open RAIL-M. 연구·개인 이용, 그리고 전년 매출과 총 투자 유치액이 각각 500만 달러 이하인 조직은 무료이며, 그 이상은 Datalab 상업 라이선스가 필요합니다. 단, 본인이나 고용주가 Datalab과 경쟁하는 제품을 제공하면 연구·개인 용도를 포함한 모든 사용이 금지됩니다.
 - fast 모드(CPU, Apple Silicon)는 Indra ONNX 모델로 읽고, balanced와 vllm 모드는 Surya 2.5 비전 모델을 사용합니다.
 - 호스팅 Datalab API는 가입 시 1회 제공되는 크레딧 이후 페이지 단위로 과금됩니다([datalab.to/pricing](https://www.datalab.to/pricing) 참조).
 - 문서화된 MCP 서버는 없습니다. `marker_server`가 로컬 REST API를 제공하고, Docling은 MCP 서버를 명시합니다.
@@ -488,8 +513,10 @@
 - README의 방식에 따른 Python 사용 예:
 - from marker.converters.pdf import PdfConverter\nfrom marker.models import create_model_dict\nfrom marker.output import text_from_rendered\n\nconvert = PdfConverter(artifact_dict=create_model_dict())\nmarkdown, _, images = text_from_rendered(convert("report.pdf"))
 - Datalab [개인정보 처리방침](https://www.datalab.to/terms/privacy)(${formatDisplayDate('2026-06-30', 'ko')} 시행)은 데이터 처리 계약(DPA) 없이는 개인정보를 서비스에 제출해서는 안 되며, 공개 Playground에 제출한 문서는 저장되어 학습에 사용되고 거부할 수 없다고 밝힙니다. 이는 법률 자문이 아닙니다.
+- **라이선스:** 코드는 Apache-2.0입니다. 모델 가중치는 수정된 AI Pubs Open RAIL-M 라이선스를 사용하며, 연구·개인 이용 및 전년 총매출과 총 투자 유치액이 각각 500만 달러 이하인 조직은 무료입니다. 더 큰 조직은 Datalab 상업 라이선스가 필요하고, 본인, 고용주 또는 소속 조직이 Datalab이나 계열사와 경쟁하는 제품·서비스를 제공하는 경우에는 연구·개인 용도의 예외 없이 어떤 목적으로도 사용할 수 없습니다. 또한 저작자 표시(Datalab 명시, 모델 링크, 라이선스 사본)와 동일조건 공유가 
 - **Datalab API(호스팅):** [요금 페이지](https://www.datalab.to/pricing)에는 1회 크레딧이 있는 무료 플랜(업무용 이메일은 가입 시 10달러 + 카드 등록 시 10달러, 개인 이메일은 5달러 + 5달러), 월 25달러와 400달러 유료 플랜, 1,000페이지당 0.50~10달러의 변환 요금이 안내되어 있습니다(${formatDisplayDate('2026-12-18', 'ko')} 확인). README에는 아직 매월 약 5,000페이지 무료라고 되어 있으므로 가입 시 확인하세요.
 - 이는 법률 자문이 아닙니다. 모델 가중치 라이선스가 귀하의 용도를 허용하는지는 변호사에게 확인하세요.
+- 조직에 따라 다릅니다. 코드는 Apache-2.0이지만 모델 가중치는 수정된 AI Pubs Open RAIL-M 라이선스를 사용하며, 연구·개인 이용 및 전년 총매출과 총 투자 유치액이 각각 500만 달러 이하인 조직은 무료입니다. 더 큰 조직은 Datalab 상업 라이선스가 필요하고, 본인, 고용주 또는 소속 조직이 Datalab이나 계열사와 경쟁하는 제품·서비스를 제공하는 경우에는 연구·개인 용도의 예외 없이 어떤 목적으로도 사용할 수 없습니다. 상업적 사용 전에 모델 라이선스를 확인하세요.
 - 둘 다 로컬에서 PDF→Markdown으로 변환합니다. Marker는 모드에 따라 Indra ONNX 또는 Surya 모델로 읽고 깔끔한 Markdown 출력에 집중하며, Docling은 문서화된 MCP 서버(별도 패키지 docling-mcp)와 추가 출력 형식을 제공합니다.
 - 아니요. `fast`와 `no_ocr` 모드는 모델 서버 없이 CPU에서 동작합니다. GPU는 `balanced` 모드에서 기본으로 사용되며, `vllm` 모드는 실제로 GPU가 필요합니다.
 - Python 3.10+ 환경에서 `pip install marker-pdf`를 실행하고, PPTX·DOCX·XLSX·HTML·EPUB에는 `pip install marker-pdf[full]`을 사용합니다. `fast` 모드는 모델 서버가 필요 없습니다. `balanced`와 `vllm`은 로컬 Surya 서버를 시작하며 NVIDIA GPU에서는 Docker, 그 밖에서는 llama.cpp가 필요합니다.
