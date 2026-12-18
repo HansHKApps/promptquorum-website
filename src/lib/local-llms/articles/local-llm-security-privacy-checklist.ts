@@ -2810,6 +2810,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Machen die Sicherheitslücken in llama.cpp LM Studio, Ollama, Jan oder GPT4All unsicher?',
             a: 'Nicht automatisch. Die beiden Schwachstellen mit CVSS 9,2 (CVE-2026-43631 und CVE-2026-43632) liegen in llama-server und gelten laut NVD für die Builds b7492 bis b9060, wenn `--sleep-idle-seconds` aktiviert ist und ein Angreifer den Server erreicht. Ob eine Desktop-App betroffen ist, hängt vom mitgelieferten llama.cpp-Build ab und davon, ob sie einen Server bereitstellt. Halten Sie die App aktuell, die API-Ports für andere Geräte geschlossen und lesen Sie die Release Notes des Herstellers. Dies sind allgemeine Informationen, kein Sicherheitsaudit. Laut Cyera gehörten beide Lücken mit CVSS 9,2 bei der letzten Prüfung zu den fünf noch ungepatchten.',
           },
+          {
+            q: 'Sind MCP-Server und Agenten-Werkzeuge bei lokaler KI ein Sicherheitsrisiko?',
+            a: 'Ja, sie können eines sein. Ein lokales Modell erzeugt im reinen Chat nur Text; mit Werkzeugen kann es Aktionen auslösen. LM Studio unterstützt seit Version 0.3.17 das Model Context Protocol (MCP), und die [Dokumentation von LM Studio](https://lmstudio.ai/docs/app/mcp) warnt, dass einzelne MCP-Server Zugriff auf Ihre Dateien und Ihr Netzwerk haben und eigenen Programmcode starten können. Installieren Sie MCP-Server nur aus vertrauenswürdigen Quellen, prüfen Sie im Bestätigungsdialog die Argumente jedes Werkzeugaufrufs und wählen Sie nicht vorschnell „always allow“, denn danach entfällt die Rückfrage für dieses Werkzeug. Prüfen Sie außerdem die Firewall-Regeln: Ein MCP-Server kann als eigenes Programm laufen, das eine Regel nur für LM Studio nicht erfasst.',
+          },
         ],
       },
       sources: {
@@ -2850,6 +2854,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: '**Lokale LLM-Inferenz reduziert Datenresidenz-Risiken, aber vollständige behördliche Compliance erfordert zusätzliche regionale Kontrollen.** Dieser Abschnitt enthält allgemeine Informationen und ist keine Rechtsberatung; klären Sie die Anforderungen mit einer Rechtsanwältin, einem Rechtsanwalt oder Ihrem Datenschutzbeauftragten.',
         items: [
           '**EU / DSGVO (2018):** Lokale Inferenz kann die Auftragsverarbeitung nach Artikel 28 mit einem Modellanbieter für den Inferenzschritt entfallen lassen. Sie müssen dennoch den Netzwerkverkehr von LM Studio per Firewall prüfen, Festplattenverschlüsselung aktivieren und Ihr Datenverarbeitungs-Setup für jede DPIA dokumentieren. Bestimmen und dokumentieren Sie vor der Verarbeitung personenbezogener Daten eine Rechtsgrundlage (z. B. berechtigtes Interesse, gestützt auf eine Interessenabwägung).',
+          '**Deutschland / DSK-Orientierungshilfe zu TOM (Juni 2025):** Die Datenschutzkonferenz hat [empfohlene technische und organisatorische Maßnahmen für KI-Systeme](https://datenschutzkonferenz-online.de/media/oh/DSK-OH_KI-Systeme.pdf) veröffentlicht, gegliedert nach Design, Entwicklung, Einführung sowie Betrieb und Monitoring. Das Papier richtet sich vorrangig an Hersteller und Entwickler; wer KI-Systeme einsetzt, kann es ergänzend heranziehen. Für ein lokales Setup sind zwei Punkte relevant: die Entscheidung zwischen lokaler Nutzung und nötigen Online-Verbindungen bewusst treffen und bei RAG-Systemen nach jeder Aktualisierung der Datenquellen prüfen, ob alle Nutzer auch auf die neuen Daten zugreifen dürfen.',
           '**Vereinigte Staaten / HIPAA:** Die HIPAA-Sicherheitsregel verlangt eine Risikoanalyse und Schutzmaßnahmen für PHI, darunter Zugriffs- und Audit-Kontrollen; Verschlüsselung gilt als „addressable“ und ist eine übliche Maßnahme, keine ausdrückliche Pflicht. Ollama mit aktiviertem FileVault und deaktivierter Telemetrie kann ein Ausgangspunkt sein; formale Compliance erfordert eine vollständige Risikobewertung.',
           '**Japan / APPI (2022):** Das Gesetz zum Schutz personenbezogener Informationen verlangt den Schutz personenbezogener Daten während der Verarbeitung. Lokale Inferenz auf einem isolierten oder offline-Gerät kann die Exposition gegenüber grenzüberschreitenden Datenübermittlungen verringern. Prüfen Sie den Netzwerkverkehr von LM Studio per Firewall im Rahmen Ihrer APPI-Prüfung.',
           '**China / PIPL (2021):** Ob für ein lokal betriebenes LLM zur internen Nutzung Melde- oder Registrierungspflichten nach chinesischen KI-, Algorithmen- oder PIPL-Vorschriften bestehen, hängt vom Einsatzzweck ab; klären Sie das mit chinesischer Rechtsberatung. Öffentlich zugängliche generative KI-Dienste in China können Anmelde- und Sicherheitsprüfungspflichten unterliegen.',
@@ -3784,6 +3789,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'llama.cppの脆弱性により、LM Studio、Ollama、Jan、GPT4Allは危険になりますか？',
             a: '自動的にそうなるわけではありません。CVSS 9.2の2件（CVE-2026-43631とCVE-2026-43632）はllama-serverにあり、NVDによれば`--sleep-idle-seconds`が有効で攻撃者がサーバーに到達できる場合に、ビルドb7492からb9060が対象です。デスクトップアプリが影響を受けるかどうかは、同梱するllama.cppのビルドと、サーバーを公開しているかによります。アプリを最新に保ち、APIポートを他のデバイスに対して閉じ、ベンダーのリリースノートを確認してください。これは一般的な情報であり、セキュリティ監査ではありません。Cyeraによると、直近の確認時点で未修正だった5件にはCVSS 9.2の2件がどちらも含まれていました。',
           },
+          {
+            q: 'MCPサーバーやエージェント用ツールは、ローカルLLMの安全性に影響しますか？',
+            a: '影響します。チャットだけならモデルはテキストを生成するだけですが、ツールを与えると操作を実行できるようになります。LM Studioはバージョン0.3.17からModel Context Protocol（MCP）に対応しており、[LM Studioのドキュメント](https://lmstudio.ai/docs/app/mcp)は、一部のMCPサーバーが任意のコードを実行し、ローカルファイルにアクセスし、ネットワーク接続を利用できると警告しています。MCPサーバーは信頼できる配布元からのみ導入し、確認ダイアログではツール呼び出しの内容を確かめてください。「常に許可」を選ぶと、そのツールでは以後確認が表示されなくなります。MCPサーバーは別のプログラムとして動く場合があるため、LM Studioだけを対象にしたファイアウォール規則では通信を止められないことがあります。',
+          },
         ],
       },
       sources: {
@@ -3826,6 +3835,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**EU / GDPR（2018）：** ローカル推論により、推論の段階ではモデルプロバイダーとのArticle 28データプロセッサー関係が不要になる場合があります。LM Studioの通信をファイアウォールで確認し、ディスク暗号化を有効にし、すべてのDPIA用にデータ処理セットアップを文書化する必要があります。個人データを処理する前に、法的根拠（例：正当な利益。評価で裏付けること）を定めて文書化してください。',
           '**アメリカ合衆国 / HIPAA：** HIPAAセキュリティ規則はPHIについてリスク分析と保護措置（アクセス制御や監査制御を含む）を求めています。暗号化は「addressable（対応可能）」な仕様であり、一般的な対策ではあっても明示的な義務ではありません。FileVaultを有効にしテレメトリを無効にしたOllamaは出発点になり得ますが、正式な準拠には完全なリスク評価が必要です。',
           '**日本 / APPI（2022）：** 個人情報保護法は処理中の個人データ保護を要求します。ネットワーク分離されたマシン上のローカル推論は国外への個人データ移転のリスクを減らせる場合があります。APPIの評価の一環として、LM Studioの通信をファイアウォールで確認してください。',
+          '**日本 / 個人情報保護委員会の注意喚起（2023年6月2日）：** [生成AIサービスの利用に関する注意喚起](https://www.ppc.go.jp/news/press/2023/230602kouhou/)は、個人情報取扱事業者が個人情報を含むプロンプトを入力する場合、利用目的の達成に必要な範囲内かを確認することを求めています。また、本人の同意なく入力した個人データが応答の出力以外の目的で扱われると、法の規定に違反する可能性があるとしています。対象は事業者が提供する生成AIサービスです。ローカルモデルでも、クラウドモデルや外部連携を使う設定があれば、送信先と扱いを確認してください。',
+          '**日本 / AI事業者ガイドライン（第1.2版、2026年3月31日）：** 総務省と経済産業省の[AI事業者ガイドライン](https://www.soumu.go.jp/main_content/001064299.pdf)は、業務でAIを使う「AI利用者」に対し、個人情報や機密情報を不適切に入力しないよう注意を払うこと、AI提供者によるセキュリティ上の留意点を守ることなどを挙げています。社内でローカルLLMを使う場合も、入力してよい情報の範囲を社内ルールで決めておくと確認しやすくなります。',
           '**中国 / PIPL（2021）：** 社内利用のローカルLLMに、中国の生成AI・アルゴリズム・PIPL関連規則に基づく登録や届出義務が生じるかは用途によります。中国の法律専門家に確認してください。中国で一般向けの生成AIサービスを提供する場合は、届出や安全評価の要件が適用されることがあります。',
         ],
       },
@@ -4777,6 +4788,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'llama.cpp 취약점 때문에 LM Studio, Ollama, Jan, GPT4All이 안전하지 않게 됩니까?',
             a: '자동으로 그렇게 되지는 않습니다. CVSS 9.2의 두 결함(CVE-2026-43631, CVE-2026-43632)은 llama-server에 있으며, NVD에 따르면 `--sleep-idle-seconds`가 켜져 있고 공격자가 서버에 접근할 수 있을 때 빌드 b7492부터 b9060까지에 해당합니다. 데스크톱 앱이 영향을 받는지는 포함된 llama.cpp 빌드와 서버 노출 여부에 달려 있습니다. 앱을 최신으로 유지하고 API 포트를 다른 기기에 닫아 두며 공급업체 릴리스 노트를 확인하십시오. 이는 일반 정보이며 보안 감사가 아닙니다. Cyera는 가장 최근 확인 시점에 아직 패치되지 않은 5건에 CVSS 9.2 결함 2건이 모두 포함됐다고 밝혔습니다.',
           },
+          {
+            q: 'MCP 서버나 에이전트 도구를 연결하면 로컬 LLM의 보안이 달라집니까?',
+            a: '달라질 수 있습니다. 채팅만 하면 모델은 텍스트를 생성할 뿐이지만, 도구를 부여하면 실제 작업을 실행할 수 있습니다. LM Studio는 0.3.17 버전부터 Model Context Protocol(MCP)을 지원하며, [LM Studio 문서](https://lmstudio.ai/docs/app/mcp)는 일부 MCP 서버가 임의의 코드를 실행하고 로컬 파일에 접근하며 네트워크 연결을 사용할 수 있다고 경고합니다. 신뢰할 수 있는 출처의 MCP 서버만 설치하고, 확인 대화상자에서 도구 호출 내용을 검토하십시오. 항상 허용을 선택하면 해당 도구는 이후 확인 없이 실행됩니다. MCP 서버는 별도의 프로그램으로 실행될 수 있으므로 LM Studio만 대상으로 한 방화벽 규칙으로는 통신이 차단되지 않을 수 있습니다.',
+          },
         ],
       },
       sources: {
@@ -4817,6 +4832,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '지역별 규정 준수 고려사항은 무엇입니까?',
         content: '**로컬 LLM 추론은 데이터 거주 위험을 줄이지만, 완전한 규제 준수에는 지역별 추가 제어가 필요합니다.** 이 항목은 일반 정보이며 법률 자문이 아닙니다. 요건은 변호사 또는 개인정보 보호책임자에게 확인하십시오.',
         items: [
+          '**한국 / 개인정보보호위원회 생성형 AI 안내서 (2025년 8월):** 개인정보보호위원회는 2025년 8월 6일 [생성형 인공지능 개발·활용을 위한 개인정보 처리 안내서](https://www.korea.kr/news/policyNewsView.do?newsId=148947194)를 공개했습니다. 생성형 AI의 개발·활용 생애주기를 4단계로 나누고 단계별로 확인할 최소한의 안전조치를 제시하며, 상용 LLM 서비스를 활용하거나 Llama 등 오픈소스 LLM을 미세조정해 서비스를 개발·제공하는 사업자가 활용할 수 있다고 설명합니다. 업무에서 로컬 LLM에 개인정보를 입력하거나 미세조정에 사용한다면, 「개인정보 보호법」 검토 시 이 안내서를 함께 확인하십시오.',
           '**EU / GDPR (2018):** 로컬 추론은 추론 단계에서 모델 제공자와의 제28조 데이터 처리자 관계를 없앨 수 있습니다. LM Studio 네트워크 트래픽을 방화벽으로 확인하고, 디스크 암호화를 활성화하며, 모든 DPIA를 위해 데이터 처리 설정을 문서화해야 합니다. 개인 데이터를 처리하기 전에 법적 근거(예: 평가를 뒷받침으로 한 정당한 이익)를 정하고 문서화하십시오.',
           '**미국 / HIPAA:** HIPAA 보안 규칙은 PHI에 대한 위험 분석과 보호 조치(접근 제어, 감사 제어 포함)를 요구합니다. 암호화는 \'addressable(선택적 이행)\' 사양으로, 일반적인 조치이지만 명시적 의무는 아닙니다. FileVault가 활성화되고 텔레메트리가 비활성화된 Ollama는 출발점이 될 수 있으나, 공식 준수에는 완전한 위험 평가가 필요합니다.',
           '**일본 / APPI (2022):** 개인정보 보호법은 처리 중 개인 데이터 보호를 요구합니다. 에어갭 장치의 로컬 추론은 국외 이전 위험을 줄일 수 있습니다. APPI 평가의 일환으로 LM Studio 네트워크 트래픽을 방화벽으로 확인하십시오.',
