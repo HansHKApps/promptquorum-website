@@ -387,3 +387,13 @@
 - Schema and language defects: duplicate FAQ question (same as the quick-answer question) replaced; inline Organization author removed (GEO Rule 50); English related-reading titles on non-EN pages localized.
 - Date fields: dateModified, updatedDate, next_refresh_due, model list.
 - Risk fixes (second round): unsourced "fastest way" (LM Studio), unhedged "cover most use cases/tasks", "macOS reserves about 8 GB" and "handle these models well" reworded as editorial judgement or our own budget figure; "easiest" added to the editorial-judgement sentence.
+
+## 2026-12-18 (vs origin/main)
+- Ist eine lokale ChatGPT-Alternative DSGVO-konform?
+- Nicht automatisch. Läuft das Modell auf deinem eigenen Rechner, geht der Chat selbst an keinen Cloud-Anbieter, für den du einen Auftragsverarbeitungsvertrag nach Art. 28 DSGVO bräuchtest. Wer personenbezogene Daten verarbeitet, muss trotzdem die übrigen Pflichten erfüllen, etwa Rechtsgrundlage, Zugr
+- Ist eine lokale ChatGPT-Alternative DSGVO-konform?
+- Nicht automatisch. Läuft das Modell auf deinem eigenen Rechner, geht der Chat selbst an keinen Cloud-Anbieter, für den du einen Auftragsverarbeitungsvertrag nach Art. 28 DSGVO bräuchtest. Wer personenbezogene Daten verarbeitet, muss trotzdem die übrigen Pflichten erfüllen, etwa Rechtsgrundlage, Zugr
+- はい。Open WebUI、Jan、LM Studioはいずれも公式のGitHubリポジトリに日本語の翻訳ファイルがあります。モデルについては、OpenAIのgpt-ossモデルカード（arXiv:2508.10925）に14言語の評価（MMMLU）の結果があります。gpt-oss-20bの日本語のスコアは推論レベルに応じて70.4～78.8で、同じ表のo4-mini（推論レベル高）は86.9です。提供元自身の測定であり、ChatGPT Plusとの直接比較ではありません。解約する前に、ご自身の日本語プロンプトで確認してください。
+- はい。Open WebUI、Jan、LM Studioはいずれも公式のGitHubリポジトリに日本語の翻訳ファイルがあります。モデルについては、OpenAIのgpt-ossモデルカード（arXiv:2508.10925）に14言語の評価（MMMLU）の結果があります。gpt-oss-20bの日本語のスコアは推論レベルに応じて70.4～78.8で、同じ表のo4-mini（推論レベル高）は86.9です。提供元自身の測定であり、ChatGPT Plusとの直接比較ではありません。解約する前に、ご自身の日本語プロンプトで確認してください。
+- 네. Open WebUI, Jan, LM Studio는 모두 공식 GitHub 저장소에 한국어 번역 파일이 있습니다. 모델의 경우 OpenAI의 gpt-oss 모델 카드(arXiv:2508.10925)에 14개 언어 평가(MMMLU) 결과가 있습니다. gpt-oss-20b의 한국어 점수는 추론 수준에 따라 69.8~77.6이며, 같은 표에서 o4-mini(추론 수준 높음)는 86.7입니다. 제공사가 직접 측정한 수치이며 ChatGPT Plus와의 직접 비교는 아닙니다. 해지하기 전에 직접 한국어 프롬프트로 확인하십시오.
+- 네. Open WebUI, Jan, LM Studio는 모두 공식 GitHub 저장소에 한국어 번역 파일이 있습니다. 모델의 경우 OpenAI의 gpt-oss 모델 카드(arXiv:2508.10925)에 14개 언어 평가(MMMLU) 결과가 있습니다. gpt-oss-20b의 한국어 점수는 추론 수준에 따라 69.8~77.6이며, 같은 표에서 o4-mini(추론 수준 높음)는 86.7입니다. 제공사가 직접 측정한 수치이며 ChatGPT Plus와의 직접 비교는 아닙니다. 해지하기 전에 직접 한국어 프롬프트로 확인하십시오.

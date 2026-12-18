@@ -693,6 +693,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             q: 'Reicht der kostenlose ChatGPT-Tarif statt Plus?',
             a: 'Für gelegentliche Nutzung oft ja: Die Tarifseite von OpenAI nennt unbegrenzte GPT-6-Text-Chats (vorbehaltlich Missbrauchsschutz) und begrenzte Uploads, Bilder, Sprachfunktion und Deep Research. Die Prompts werden aber weiter in der Cloud von OpenAI verarbeitet. Sollen sie auf deinem Rechner bleiben, nimm ein lokales Setup wie Ollama mit Open WebUI.',
           },
+          {
+            q: 'Ist eine lokale ChatGPT-Alternative DSGVO-konform?',
+            a: 'Nicht automatisch. Läuft das Modell auf deinem eigenen Rechner, geht der Chat selbst an keinen Cloud-Anbieter, für den du einen Auftragsverarbeitungsvertrag nach Art. 28 DSGVO bräuchtest. Wer personenbezogene Daten verarbeitet, muss trotzdem die übrigen Pflichten erfüllen, etwa Rechtsgrundlage, Zugriffsschutz und Löschung. Websuche, Cloud-Modelle und gehostete APIs wie Groq senden Daten nach außen und müssen gesondert geprüft werden. Dies ist keine Rechtsberatung.',
+          },
         ],
       },
       relatedReading: {
@@ -748,6 +752,14 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           acceptedAnswer: {
             '@type': 'Answer',
             text: 'Für gelegentliche Nutzung oft ja: Die Tarifseite von OpenAI nennt unbegrenzte GPT-6-Text-Chats (vorbehaltlich Missbrauchsschutz) und begrenzte Uploads, Bilder, Sprachfunktion und Deep Research. Die Prompts werden aber weiter in der Cloud von OpenAI verarbeitet. Sollen sie auf deinem Rechner bleiben, nimm ein lokales Setup wie Ollama mit Open WebUI.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Ist eine lokale ChatGPT-Alternative DSGVO-konform?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Nicht automatisch. Läuft das Modell auf deinem eigenen Rechner, geht der Chat selbst an keinen Cloud-Anbieter, für den du einen Auftragsverarbeitungsvertrag nach Art. 28 DSGVO bräuchtest. Wer personenbezogene Daten verarbeitet, muss trotzdem die übrigen Pflichten erfüllen, etwa Rechtsgrundlage, Zugriffsschutz und Löschung. Websuche, Cloud-Modelle und gehostete APIs wie Groq senden Daten nach außen und müssen gesondert geprüft werden. Dies ist keine Rechtsberatung.',
           },
         },
       ],
@@ -1407,6 +1419,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             q: 'Plusの代わりにChatGPTの無料プランで足りますか？',
             a: 'たまに使う程度なら足りる場合があります。OpenAIのプランページは、不正利用防止の条件付きでGPT-6の無制限テキストチャットと、制限付きのアップロード、画像、音声、詳細なリサーチを掲げています。ただしプロンプトはOpenAIのクラウドで処理されます。自分のパソコンに留めたい場合は、OllamaとOpen WebUIなどのローカル構成を使ってください。',
           },
+          {
+            q: '日本語でも使えますか？',
+            a: 'はい。Open WebUI、Jan、LM Studioはいずれも公式のGitHubリポジトリに日本語の翻訳ファイルがあります。モデルについては、OpenAIのgpt-ossモデルカード（arXiv:2508.10925）に14言語の評価（MMMLU）の結果があります。gpt-oss-20bの日本語のスコアは推論レベルに応じて70.4～78.8で、同じ表のo4-mini（推論レベル高）は86.9です。提供元自身の測定であり、ChatGPT Plusとの直接比較ではありません。解約する前に、ご自身の日本語プロンプトで確認してください。',
+          },
         ],
       },
       relatedReading: {
@@ -1462,6 +1478,14 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           acceptedAnswer: {
             '@type': 'Answer',
             text: 'たまに使う程度なら足りる場合があります。OpenAIのプランページは、不正利用防止の条件付きでGPT-6の無制限テキストチャットと、制限付きのアップロード、画像、音声、詳細なリサーチを掲げています。ただしプロンプトはOpenAIのクラウドで処理されます。自分のパソコンに留めたい場合は、OllamaとOpen WebUIなどのローカル構成を使ってください。',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: '日本語でも使えますか？',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'はい。Open WebUI、Jan、LM Studioはいずれも公式のGitHubリポジトリに日本語の翻訳ファイルがあります。モデルについては、OpenAIのgpt-ossモデルカード（arXiv:2508.10925）に14言語の評価（MMMLU）の結果があります。gpt-oss-20bの日本語のスコアは推論レベルに応じて70.4～78.8で、同じ表のo4-mini（推論レベル高）は86.9です。提供元自身の測定であり、ChatGPT Plusとの直接比較ではありません。解約する前に、ご自身の日本語プロンプトで確認してください。',
           },
         },
       ],
@@ -3192,6 +3216,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             q: 'Plus 대신 ChatGPT 무료 플랜으로 충분합니까?',
             a: '가끔 사용하는 정도라면 충분할 수 있습니다. OpenAI 요금제 페이지는 악용 방지 조건하의 GPT-6 무제한 텍스트 대화와 제한된 업로드, 이미지, 음성, 심층 리서치를 안내합니다. 다만 프롬프트는 여전히 OpenAI 클라우드에서 처리됩니다. 내 컴퓨터에 남겨야 한다면 Ollama와 Open WebUI 같은 로컬 구성을 사용하십시오.',
           },
+          {
+            q: '한국어로도 사용할 수 있습니까?',
+            a: '네. Open WebUI, Jan, LM Studio는 모두 공식 GitHub 저장소에 한국어 번역 파일이 있습니다. 모델의 경우 OpenAI의 gpt-oss 모델 카드(arXiv:2508.10925)에 14개 언어 평가(MMMLU) 결과가 있습니다. gpt-oss-20b의 한국어 점수는 추론 수준에 따라 69.8~77.6이며, 같은 표에서 o4-mini(추론 수준 높음)는 86.7입니다. 제공사가 직접 측정한 수치이며 ChatGPT Plus와의 직접 비교는 아닙니다. 해지하기 전에 직접 한국어 프롬프트로 확인하십시오.',
+          },
         ],
       },
       relatedReading: {
@@ -3247,6 +3275,14 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           acceptedAnswer: {
             '@type': 'Answer',
             text: '가끔 사용하는 정도라면 충분할 수 있습니다. OpenAI 요금제 페이지는 악용 방지 조건하의 GPT-6 무제한 텍스트 대화와 제한된 업로드, 이미지, 음성, 심층 리서치를 안내합니다. 다만 프롬프트는 여전히 OpenAI 클라우드에서 처리됩니다. 내 컴퓨터에 남겨야 한다면 Ollama와 Open WebUI 같은 로컬 구성을 사용하십시오.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: '한국어로도 사용할 수 있습니까?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: '네. Open WebUI, Jan, LM Studio는 모두 공식 GitHub 저장소에 한국어 번역 파일이 있습니다. 모델의 경우 OpenAI의 gpt-oss 모델 카드(arXiv:2508.10925)에 14개 언어 평가(MMMLU) 결과가 있습니다. gpt-oss-20b의 한국어 점수는 추론 수준에 따라 69.8~77.6이며, 같은 표에서 o4-mini(추론 수준 높음)는 86.7입니다. 제공사가 직접 측정한 수치이며 ChatGPT Plus와의 직접 비교는 아닙니다. 해지하기 전에 직접 한국어 프롬프트로 확인하십시오.',
           },
         },
       ],
