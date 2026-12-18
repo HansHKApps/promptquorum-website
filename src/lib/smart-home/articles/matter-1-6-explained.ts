@@ -46,7 +46,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '**Matter 1.6 (June 17, 2026) added NFC setup, Joint Fabric and Thermostat Suggestions. Matter 1.6.1 (September 2026) is the latest published version; Matter 1.7 is still a draft.** Existing 1.x devices should keep working.',
     quickAnswerTop: {
       en: {
-        question: "What's new in Matter 1.6?",
+        question: "What's new in the Matter 1.6 specification?",
         answer:
           'Matter 1.6 (released June 17, 2026) adds NFC-based device setup, Joint Fabric — which lets multiple user-authorized controllers co-administer a single shared Matter network — and Thermostat Suggestions. Matter 1.6.1 (published September 2026) is a maintenance release that moves Groupcast out of provisional status and adds optional doorbell-chime volume and mute controls, without new device types. Existing 1.x-certified devices should keep working, as an additive release is expected to allow, but no source we could read guarantees it. Energy-management device types are not new in 1.6 — those arrived across Matter 1.3-1.5. Matter 1.7 is still a draft, with no published specification or release date that we could find.',
         bullets: [
