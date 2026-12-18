@@ -193,7 +193,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'Backend': 'On-device',
             'Type': 'Offline',
-            'Notes': 'GGUF via llama.cpp, LiteRT models, Apple MLX on iPhone',
+            'Notes': 'GGUF via llama.cpp, LiteRT models, Apple MLX on iPhone, and the built-in system model (Gemini Nano or Apple Foundation Models) on supported phones',
           },
           {
             'Backend': 'Ollama',
@@ -216,7 +216,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Notes': 'llama.cpp server, vLLM, LocalAI, Jan, and similar',
           },
         ],
-        note: 'Source: the README "Supported Backends" table, checked on 18 December 2026; MLX and the phone\'s built-in system model come from the 1.8.2 release notes. The README names Gemma, Qwen, and DeepSeek R1 as example on-device models; no complete model list was found.',
+        note: 'Source: the README "Supported Backends" table, checked on 18 December 2026; MLX and built-in system model support come from the 1.8.2 release notes, and the two system model names from the app\'s source code. The README names Gemma, Qwen, and DeepSeek R1 as example on-device models; no complete model list was found.',
       },
       features: {
         id: 'key-features',
@@ -617,7 +617,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'Backend': 'Auf dem Gerät',
             'Art': 'Offline',
-            'Hinweise': 'GGUF über llama.cpp, LiteRT-Modelle, Apple MLX auf dem iPhone',
+            'Hinweise': 'GGUF über llama.cpp, LiteRT-Modelle, Apple MLX auf dem iPhone und auf unterstützten Smartphones das eingebaute Systemmodell (Gemini Nano oder Apple Foundation Models)',
           },
           {
             'Backend': 'Ollama',
@@ -640,7 +640,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Hinweise': 'llama.cpp-Server, vLLM, LocalAI, Jan und ähnliche',
           },
         ],
-        note: 'Quelle: die Tabelle „Supported Backends“ im README, geprüft am 18. Dezember 2026; MLX und das eingebaute Systemmodell des Smartphones stammen aus den Release Notes zu 1.8.2. Das README nennt Gemma, Qwen und DeepSeek R1 als Beispielmodelle auf dem Gerät; eine vollständige Modellliste wurde nicht gefunden.',
+        note: 'Quelle: die Tabelle „Supported Backends“ im README, geprüft am 18. Dezember 2026; MLX und die Unterstützung des eingebauten Systemmodells stammen aus den Release Notes zu 1.8.2, die Namen der beiden Systemmodelle aus dem Quellcode der App. Das README nennt Gemma, Qwen und DeepSeek R1 als Beispielmodelle auf dem Gerät; eine vollständige Modellliste wurde nicht gefunden.',
       },
       features: {
         id: 'key-features',
@@ -1009,7 +1009,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'Backend': 'En el dispositivo',
             'Tipo': 'Sin conexión',
-            'Notas': 'GGUF con llama.cpp, modelos LiteRT, Apple MLX en iPhone',
+            'Notas': 'GGUF con llama.cpp, modelos LiteRT, Apple MLX en iPhone y, en teléfonos compatibles, el modelo de sistema integrado (Gemini Nano o Apple Foundation Models)',
           },
           {
             'Backend': 'Ollama',
@@ -1032,7 +1032,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Notas': 'Servidor llama.cpp, vLLM, LocalAI, Jan y similares',
           },
         ],
-        note: 'Fuente: la tabla "Supported Backends" del README, consultada el 18 de diciembre de 2026; MLX y el modelo de sistema del teléfono proceden de las notas de la versión 1.8.2. El README cita Gemma, Qwen y DeepSeek R1 como ejemplos de modelos en el dispositivo; no se encontró una lista completa.',
+        note: 'Fuente: la tabla "Supported Backends" del README, consultada el 18 de diciembre de 2026; MLX y la compatibilidad con el modelo de sistema integrado proceden de las notas de la versión 1.8.2, y los nombres de los dos modelos de sistema, del código fuente de la app. El README cita Gemma, Qwen y DeepSeek R1 como ejemplos de modelos en el dispositivo; no se encontró una lista completa.',
       },
       features: {
         id: 'key-features',
@@ -1401,7 +1401,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'Backend': 'Sur l\'appareil',
             'Type': 'Hors ligne',
-            'Remarques': 'GGUF via llama.cpp, modèles LiteRT, Apple MLX sur iPhone',
+            'Remarques': 'GGUF via llama.cpp, modèles LiteRT, Apple MLX sur iPhone et, sur les téléphones compatibles, le modèle système intégré (Gemini Nano ou Apple Foundation Models)',
           },
           {
             'Backend': 'Ollama',
@@ -1424,7 +1424,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Remarques': 'Serveur llama.cpp, vLLM, LocalAI, Jan et similaires',
           },
         ],
-        note: 'Source : le tableau « Supported Backends » du README, consulté le 18 décembre 2026 ; MLX et le modèle système du téléphone viennent des notes de la version 1.8.2. Le README cite Gemma, Qwen et DeepSeek R1 comme exemples de modèles sur l\'appareil ; aucune liste complète n\'a été trouvée.',
+        note: 'Source : le tableau « Supported Backends » du README, consulté le 18 décembre 2026 ; MLX et la prise en charge du modèle système intégré viennent des notes de la version 1.8.2, et les noms des deux modèles système du code source de l\'application. Le README cite Gemma, Qwen et DeepSeek R1 comme exemples de modèles sur l\'appareil ; aucune liste complète n\'a été trouvée.',
       },
       features: {
         id: 'key-features',
@@ -1793,7 +1793,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'バックエンド': '端末内',
             '種別': 'オフライン',
-            '備考': 'llama.cppのGGUF、LiteRT、iPhoneではApple MLX',
+            '備考': 'llama.cppのGGUF、LiteRT、iPhoneではApple MLX、対応端末では内蔵システムモデル（Gemini NanoまたはApple Foundation Models）',
           },
           {
             'バックエンド': 'Ollama',
@@ -1816,7 +1816,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '備考': 'llama.cppサーバー、vLLM、LocalAI、Janなど',
           },
         ],
-        note: '出典：READMEの「Supported Backends」表（2026年12月18日確認）。MLXとスマートフォン内蔵のシステムモデルは1.8.2のリリースノートに基づきます。READMEは端末上モデルの例としてGemma、Qwen、DeepSeek R1を挙げていますが、完全な一覧は見つかりませんでした。',
+        note: '出典：READMEの「Supported Backends」表（2026年12月18日確認）。MLXと内蔵システムモデルへの対応は1.8.2のリリースノートに、2つのシステムモデル名はアプリのソースコードに基づきます。READMEは端末上モデルの例としてGemma、Qwen、DeepSeek R1を挙げていますが、完全な一覧は見つかりませんでした。',
       },
       features: {
         id: 'key-features',
@@ -2185,7 +2185,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'Backend': 'No dispositivo',
             'Tipo': 'Offline',
-            'Observações': 'GGUF via llama.cpp, modelos LiteRT, Apple MLX no iPhone',
+            'Observações': 'GGUF via llama.cpp, modelos LiteRT, Apple MLX no iPhone e, em celulares compatíveis, o modelo de sistema integrado (Gemini Nano ou Apple Foundation Models)',
           },
           {
             'Backend': 'Ollama',
@@ -2208,7 +2208,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Observações': 'Servidor llama.cpp, vLLM, LocalAI, Jan e similares',
           },
         ],
-        note: 'Fonte: a tabela "Supported Backends" do README, consultada em 18 de dezembro de 2026; o MLX e o modelo de sistema do celular vêm das notas da versão 1.8.2. O README cita Gemma, Qwen e DeepSeek R1 como exemplos de modelos no dispositivo; não foi encontrada uma lista completa.',
+        note: 'Fonte: a tabela "Supported Backends" do README, consultada em 18 de dezembro de 2026; o MLX e o suporte ao modelo de sistema integrado vêm das notas da versão 1.8.2, e os nomes dos dois modelos de sistema, do código-fonte do app. O README cita Gemma, Qwen e DeepSeek R1 como exemplos de modelos no dispositivo; não foi encontrada uma lista completa.',
       },
       features: {
         id: 'key-features',
@@ -2577,7 +2577,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'الخلفية': 'على الجهاز',
             'النوع': 'دون اتصال',
-            'ملاحظات': 'GGUF عبر llama.cpp ونماذج LiteRT وApple MLX على iPhone',
+            'ملاحظات': 'GGUF عبر llama.cpp ونماذج LiteRT وApple MLX على iPhone، ونموذج النظام المدمج (Gemini Nano أو Apple Foundation Models) على الهواتف المدعومة',
           },
           {
             'الخلفية': 'Ollama',
@@ -2600,7 +2600,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'ملاحظات': 'خادم llama.cpp وvLLM وLocalAI وJan وما شابهها',
           },
         ],
-        note: 'المصدر: جدول "Supported Backends" في ملف README كما فُحص في 18 ديسمبر 2026؛ أما MLX ونموذج النظام المدمج في الهاتف فمن ملاحظات الإصدار 1.8.2. يذكر README نماذج Gemma وQwen وDeepSeek R1 أمثلةً على النماذج على الجهاز؛ ولم يُعثر على قائمة كاملة.',
+        note: 'المصدر: جدول "Supported Backends" في ملف README كما فُحص في 18 ديسمبر 2026؛ أما MLX ودعم نموذج النظام المدمج فمن ملاحظات الإصدار 1.8.2، واسما نموذجي النظام من الشيفرة المصدرية للتطبيق. يذكر README نماذج Gemma وQwen وDeepSeek R1 أمثلةً على النماذج على الجهاز؛ ولم يُعثر على قائمة كاملة.',
       },
       features: {
         id: 'key-features',
@@ -2969,7 +2969,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             '后端': '设备端',
             '类型': '离线',
-            '说明': 'llama.cpp 的 GGUF、LiteRT 模型；iPhone 支持 Apple MLX',
+            '说明': 'llama.cpp 的 GGUF、LiteRT 模型；iPhone 支持 Apple MLX；支持的手机还可使用内置系统模型（Gemini Nano 或 Apple Foundation Models）',
           },
           {
             '后端': 'Ollama',
@@ -2992,7 +2992,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '说明': 'llama.cpp 服务器、vLLM、LocalAI、Jan 等',
           },
         ],
-        note: '来源：README 的“Supported Backends”表格（2026 年 12 月 18 日查阅）；MLX 和手机内置系统模型来自 1.8.2 版本说明。README 以 Gemma、Qwen、DeepSeek R1 作为设备端模型示例；未找到完整的模型列表。',
+        note: '来源：README 的“Supported Backends”表格（2026 年 12 月 18 日查阅）；MLX 和内置系统模型支持来自 1.8.2 版本说明，两个系统模型的名称来自应用源代码。README 以 Gemma、Qwen、DeepSeek R1 作为设备端模型示例；未找到完整的模型列表。',
       },
       features: {
         id: 'key-features',
@@ -3361,7 +3361,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             '백엔드': '기기 내',
             '유형': '오프라인',
-            '비고': 'llama.cpp GGUF, LiteRT 모델, iPhone의 Apple MLX',
+            '비고': 'llama.cpp GGUF, LiteRT 모델, iPhone의 Apple MLX, 지원 기기의 내장 시스템 모델(Gemini Nano 또는 Apple Foundation Models)',
           },
           {
             '백엔드': 'Ollama',
@@ -3384,7 +3384,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '비고': 'llama.cpp 서버, vLLM, LocalAI, Jan 등',
           },
         ],
-        note: '출처: README의 "Supported Backends" 표(2026년 12월 18일 확인). MLX와 휴대폰 내장 시스템 모델은 1.8.2 릴리스 노트에 근거합니다. README는 기기 내 모델의 예로 Gemma, Qwen, DeepSeek R1을 들며, 전체 모델 목록은 찾지 못했습니다.',
+        note: '출처: README의 "Supported Backends" 표(2026년 12월 18일 확인). MLX와 내장 시스템 모델 지원은 1.8.2 릴리스 노트에, 두 시스템 모델의 이름은 앱 소스 코드에 근거합니다. README는 기기 내 모델의 예로 Gemma, Qwen, DeepSeek R1을 들며, 전체 모델 목록은 찾지 못했습니다.',
       },
       features: {
         id: 'key-features',

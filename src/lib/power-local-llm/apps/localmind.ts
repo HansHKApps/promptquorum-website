@@ -33,6 +33,8 @@ export const app: ToolRecord = {
   addedDate: '2026-10-17',
   status: 'listed',
   uses: ['chat', 'phone'],
+  hqCountry: 'BD', // privacy policy page footer: "Chittagong, Bangladesh", read 2026-12-18
+  hqCountrySource: 'https://momin.pro/privacy-policy-localmind',
   url: 'github.com/abdulmominsakib/localmind', // no dedicated product site found: Google Play developer site momin.pro is a personal portfolio (lists LocalMind), the repo has no homepage field; the App Store seller link also points to the repo
   storeLinks: {
     googlePlay: 'https://play.google.com/store/apps/details?id=pro.momin.localmind',
