@@ -107511,5 +107511,77 @@
       "period": "fr+ja 28d 2026-11-21 to 2026-12-18"
     },
     "deployedAt": null
+  },
+  {
+    "id": "8a2146f4-5c69-4391-9c7c-bae2da9b05a6",
+    "slug": "/power-local-llm/amical-review",
+    "date": "2026-12-18T09:12:02.227Z",
+    "fields": [
+      {
+        "field": "en.metaDescription",
+        "old": "Amical review: free MIT-licensed dictation for Mac and Windows that runs Whisper on your PC and works offline after a model download. Not tested.",
+        "new": "Amical review: free MIT-licensed dictation for Mac and Windows that runs Whisper or Parakeet on your PC, offline after a model download. Not tested."
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Amical Rezension: kostenloses, MIT-lizenziertes Diktat für Mac und Windows, Whisper läuft auf Ihrem PC, offline nach Modell-Download. Nicht getestet.",
+        "new": "Amical Rezension: kostenloses, MIT-lizenziertes Diktat für Mac und Windows, Whisper oder Parakeet lokal, offline nach Modell-Download. Nicht getestet."
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Test d'Amical : dictée gratuite sous licence MIT pour Mac et Windows, avec Whisper sur votre PC, hors ligne après téléchargement d'un modèle. Non testée.",
+        "new": "Test d\\'Amical : dictée MIT gratuite pour Mac et Windows, avec Whisper ou Parakeet en local, hors ligne après téléchargement d\\'un modèle. Non testée."
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "Amical レビュー：無料のオープンソース音声入力アプリ",
+        "new": "Amical レビュー：Mac・Windows向け無料音声入力"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "Amicalのレビュー：Mac・Windows向けの無料MITライセンス音声入力アプリ。PC上でWhisperを実行し、モデル取得後はオフラインでも動作。実機検証なし。",
+        "new": "Amical（アミカル）のレビュー：Mac・Windows向け無料音声入力アプリ。ダウンロード方法、ローカルモデル、料金、プライバシーを解説。実機検証なし。"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "Amical评测：适用于Mac和Windows的免费MIT开源听写应用，在你的电脑上运行Whisper，下载模型后可离线使用。价格、隐私与限制，未经实测。",
+        "new": "Amical评测：适用于Mac和Windows的免费MIT开源听写应用，在你的电脑上运行Whisper或Parakeet，下载模型后可离线使用。价格、隐私与限制，未经实测。"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Reseña de Amical: dictado gratuito con licencia MIT para Mac y Windows, con Whisper en tu PC y sin conexión tras descargar un modelo. No probada.",
+        "new": "Reseña de Amical: dictado MIT gratuito para Mac y Windows, con Whisper o Parakeet en tu PC y sin conexión tras descargar un modelo. No probada."
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Análise do Amical: ditado gratuito com licença MIT para Mac e Windows que roda o Whisper no seu PC e funciona offline após baixar um modelo. Não testado.",
+        "new": "Análise do Amical: ditado MIT gratuito para Mac e Windows que roda Whisper ou Parakeet no seu PC e funciona offline após baixar um modelo. Não testado."
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "مراجعة Amical: إملاء مجاني برخصة MIT لأجهزة Mac وWindows يشغّل Whisper على حاسوبك ويعمل دون اتصال بعد تنزيل نموذج بحسب مطوّره. لم تختبره PromptQuorum.",
+        "new": "مراجعة Amical: إملاء مجاني MIT لـ Mac وWindows يشغّل Whisper أو Parakeet على حاسوبك ويعمل دون اتصال بعد تنزيل نموذج بحسب مطوّره. لم نختبره."
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "Amical 리뷰: PC에서 Whisper를 실행하는 Mac·Windows용 무료 MIT 받아쓰기 앱. 모델 다운로드 후 오프라인 작동. 직접 테스트하지 않았습니다.",
+        "new": "Amical 리뷰: PC에서 Whisper·Parakeet을 실행하는 Mac·Windows용 무료 MIT 받아쓰기 앱. 모델 다운로드 후 오프라인 작동. 직접 테스트하지 않았습니다."
+      }
+    ],
+    "reason": "Full refresh: meta descriptions updated (Parakeet, ja download query) and cloud data facts",
+    "queries": [
+      "amical",
+      "amical ダウンロード",
+      "amical windows",
+      "amical app"
+    ],
+    "baseline": {
+      "position": 8.1,
+      "impressions": 1360,
+      "clicks": 21,
+      "ctr": 0.015441176470588236,
+      "period": "en+de+ja 28d 2026-11-21 to 2026-12-18"
+    },
+    "deployedAt": null
   }
 ]
