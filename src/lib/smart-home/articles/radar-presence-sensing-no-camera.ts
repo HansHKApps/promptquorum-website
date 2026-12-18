@@ -384,6 +384,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Kann ein Sicherheitsanbieter Bewegungen im Innenraum ohne Kamera überwachen?', a: 'Radar- und PIR-Sensoren können Präsenzmeldungen im Innenraum über Home Assistant oder HomeKit-Benachrichtigungen liefern. Ob ein professionell überwachter Alarmdienst Präsenzsensoren von Drittanbietern akzeptiert, hängt vom Anbieter ab — fragen Sie vor dem Kauf nach.' },
           { q: 'Welches Radarsensor-Modul eignet sich zur Präsenzerkennung?', a: 'Für eine Person, die völlig still sitzen kann, beginnen Sie mit dem Hi-Link LD2410C, dessen Handbuch bewegte und ruhende Präsenz abdeckt. Wählen Sie den LD2450, wenn Sie die Positionen von bis zu drei bewegten Zielen brauchen, und einen fertigen Sensor wie den Aqara FP2 oder FP300, wenn Sie nicht selbst bauen möchten.' },
           { q: 'Gibt es einen günstigen, stromsparenden Radarsensor zur Personenerkennung?', a: 'Günstig ja: Ein Selbstbau mit einem Modul der LD2410-Klasse und einem ESP32-Board beginnt bei etwa 10 $ an Teilen, eine Schätzung, die je nach Händler schwankt. Stromsparend eher nicht: Das LD2410C-Handbuch nennt durchschnittlich 79 mA bei 5 V und das LD2450-Handbuch 120 mA, planen Sie also USB- oder Netzbetrieb ein. Für Batteriebetrieb passt ein fertiger Sensor mit PIR und Radar wie der Aqara FP300 besser.' },
+          { q: 'Gibt es einen Radar-Präsenzmelder mit Zigbee und Netzbetrieb?', a: 'Ein Beispiel ist der Sonoff SNZB-06P. Laut [Hersteller-Handbuch](https://help.sonoff.tech/docs/snzb-06p/) arbeitet er mit 5,8-GHz-Radar und Zigbee 3.0, wird über USB-C mit 5 V versorgt und erfasst radial etwa 4 m. Gateways von Philips, IKEA und Fritzbox werden laut Handbuch nicht unterstützt. [Zigbee2MQTT](https://www.zigbee2mqtt.io/devices/SNZB-06P.html) führt das Gerät mit Belegung, drei Empfindlichkeitsstufen und Helligkeit (hell/dunkel); so lässt es sich auch in Home Assistant nutzen (geprüft am 18. Dezember 2026).' },
         ],
       },
       relatedReading: {
@@ -411,6 +412,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Home-Assistant-Community: LD2410-ESPHome-Tipps (Nutzerbericht)](https://community.home-assistant.io/t/ld2410-esphome-tips/477058/728)',
           '[LCSC: HLK-LD2410C-P](https://www.lcsc.com/product-image/C19723500.html)',
           '[Seeed Studio: XIAO ESP32-C3](https://www.seeedstudio.com/Seeed-XIAO-ESP32C3-p-5431.html)',
+          '[Sonoff: SNZB-06P – Handbuch](https://help.sonoff.tech/docs/snzb-06p/)',
+          '[Zigbee2MQTT: SONOFF SNZB-06P](https://www.zigbee2mqtt.io/devices/SNZB-06P.html)',
         ],
       },
     },
@@ -752,6 +755,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'LD2450は動く対象を追跡するモジュールで、6 m以内の最大3つの対象の位置と速度を報告します。動きを前提にした設計のため、完全に静止している人が相手なら最初の選択肢としてはあまり確実ではありません。',
           '安価でも省電力ではありません。5 Vで平均79 mAと120 mAを消費するため、両モジュールともUSBまたはACアダプター向けで、マニュアルは200 mAを超える電源を求めています。電池で使うならFP300のような完成品の電池式センサーを検討してください。',
           'ESPHomeには両方の組み込みコンポーネントがあります。LD2410用は動作と静止の在室、距離、ゲートごとの感度を、LD2450用は対象の位置と設定可能なゾーンを提供します。',
+          '海外通販のモジュールやESP32ボードを日本で使う場合は、先に技適マークを確認してください。マークのない無線機は、使うと電波法違反となるおそれがあります（[近畿総合通信局の案内](https://www.soumu.go.jp/soutsu/kinki/kankyou/guide/gaikoku.html)、2026年12月18日確認）。',
         ],
       },
       placement: {
@@ -808,6 +812,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: '警備会社はカメラなしで屋内の動きを監視できますか？', a: 'レーダーやPIRセンサーは、Home AssistantやHomeKitの通知を通じて屋内の在室アラートを送れます。有人監視の警備サービスがサードパーティ製の在室センサーを受け付けるかは事業者によるため、購入前に確認してください。' },
           { q: 'レーダー式の人感センサーにはどのモジュールを選べばよいですか？', a: '完全にじっとしている可能性がある人を検知するなら、マニュアルが動作と静止の在室を対象にしているHi-Link LD2410Cから始めてください。動く対象3つまでの位置が必要ならLD2450、自作したくない場合はAqara FP2やFP300のような完成品を選びます。' },
           { q: '安くて省電力な人体検知用レーダーセンサーはありますか？', a: '安いものはあります。LD2410クラスのモジュールとESP32ボードの自作なら部品代は約10ドルからで、販売店によって変わる目安です。省電力とは言えません。LD2410Cのマニュアルは5 Vで平均79 mA、LD2450は120 mAとしているため、USBか商用電源を前提にしてください。電池で使うなら、Aqara FP300のようなPIRとレーダーの完成品が適しています。' },
+          { q: '海外から取り寄せたレーダーセンサーやモジュールは日本で使えますか？', a: '使う前に技適マーク（技術基準適合証明）を確認してください。総務省の[近畿総合通信局の案内](https://www.soumu.go.jp/soutsu/kinki/kankyou/guide/gaikoku.html)は、外国規格の無線機を国内で使うと電波法違反となるおそれがあるとしています（2026年12月18日確認）。海外ストアで買うレーダーセンサーのほか、自作に使うレーダーモジュールやESP32ボードも電波を出すため、型番ごとに確認が必要です。この記事で紹介した製品の技適取得状況は確認していません。一般的な情報であり、法的な助言ではありません。' },
+          { q: '日本の販売店で買える電池式のミリ波人感センサーはありますか？', a: '選択肢の一つがSwitchBot 人感センサーProです。[SwitchBotの発表](https://prtimes.jp/main/html/rd/p/000000132.000057002.html)によると、PIRと60GHzミリ波レーダーを搭載し、単4電池2本で約2年（1日約10回、1回30分の反応を想定した目安）、検知範囲は動いている人で最大約8m、静止している人で約5mです。2025年10月31日の発売時の公式価格は4,980円（税込）でした。[Home AssistantのSwitchBot連携](https://www.home-assistant.io/integrations/switchbot/)にはPresence Sensorの記載がありますが、手元の型番が対象かは購入前に確認してください（2026年12月18日確認）。' },
         ],
       },
       relatedReading: {
@@ -835,6 +841,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Home Assistantコミュニティ：LD2410 ESPHomeのヒント（利用者の報告）](https://community.home-assistant.io/t/ld2410-esphome-tips/477058/728)',
           '[LCSC: HLK-LD2410C-P](https://www.lcsc.com/product-image/C19723500.html)',
           '[Seeed Studio: XIAO ESP32-C3](https://www.seeedstudio.com/Seeed-XIAO-ESP32C3-p-5431.html)',
+          '[近畿総合通信局：外国製無線機と技適マーク](https://www.soumu.go.jp/soutsu/kinki/kankyou/guide/gaikoku.html)',
+          '[SwitchBot：人感センサーPro発売の発表](https://prtimes.jp/main/html/rd/p/000000132.000057002.html)',
+          '[Home Assistant: SwitchBot Bluetooth連携](https://www.home-assistant.io/integrations/switchbot/)',
         ],
       },
     },
@@ -1812,6 +1821,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'LD2450은 움직이는 대상을 추적하는 모듈로, 6m 안의 대상 최대 3개의 위치와 속도를 보고합니다. 움직임을 중심으로 설계되었기 때문에 완전히 가만히 있는 사람에게는 더 확실한 첫 선택은 아닙니다.',
           '저렴하다고 저전력은 아닙니다. 5V에서 평균 79mA와 120mA이므로 두 모듈 모두 USB나 어댑터 전원에 적합하며, 설명서는 200mA가 넘는 전원을 요구합니다. 배터리로 쓰려면 FP300 같은 완제품 배터리 센서를 살펴보세요.',
           'ESPHome에는 두 모듈용 구성 요소가 모두 내장되어 있습니다. LD2410용은 움직임과 정지 재실, 거리, 게이트별 감도를 제공하고, LD2450용은 대상 위치와 설정 가능한 구역을 제공합니다.',
+          '모듈이나 ESP32 보드를 해외직구한다면 전파인증(KC) 면제는 개인 사용 목적의 1대 기준이며, 제품별로 적용됩니다([국립전파연구원 면제 안내](https://www.rra.go.kr/ko/popup/popup_100430.jsp), [중고판매 안내](https://www.rra.go.kr/ko/notice/noticeList_view.do?nb_seq=4992&nb_type=0), 2026년 12월 18일 확인).',
         ],
       },
       placement: {
@@ -1868,6 +1878,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: '보안 업체가 카메라 없이 실내 움직임을 모니터링할 수 있나요?', a: '레이더와 PIR 센서는 Home Assistant나 HomeKit 알림을 통해 실내 재실 알림을 제공할 수 있습니다. 전문 관제 경보 서비스가 서드파티 재실 센서를 받아주는지는 업체에 따라 다르므로 구매 전에 문의하세요.' },
           { q: '재실 감지에는 어떤 레이더 센서 모듈을 써야 하나요?', a: '완전히 가만히 앉아 있을 수 있는 사람이라면 설명서가 움직임과 정지 재실을 모두 다루는 Hi-Link LD2410C로 시작하세요. 움직이는 대상 최대 3개의 위치가 필요하면 LD2450을, 직접 만들고 싶지 않다면 Aqara FP2나 FP300 같은 완제품을 고르세요.' },
           { q: '사람 감지용으로 저렴하고 저전력인 레이더 센서가 있나요?', a: '저렴한 것은 있습니다. LD2410급 모듈과 ESP32 보드로 직접 만들면 부품값이 약 10달러부터이며, 판매처에 따라 달라지는 추정치입니다. 저전력이라고 하기는 어렵습니다. LD2410C 설명서는 5V에서 평균 79mA, LD2450 설명서는 120mA로 명시하므로 USB나 상시 전원을 전제로 하세요. 배터리로 쓰려면 Aqara FP300 같은 PIR과 레이더 결합 완제품이 더 적합합니다.' },
+          { q: '레이더 센서나 모듈을 해외직구해도 되나요?', a: '국립전파연구원의 [적합성평가 면제 안내](https://www.rra.go.kr/ko/popup/popup_100430.jsp)에 따르면 개인이 사용할 목적으로 반입하는 기자재는 1대가 면제 대상이며, 반입일로부터 1년 이내에 판매하는 경우는 제외됩니다. [연구원의 중고판매 안내](https://www.rra.go.kr/ko/notice/noticeList_view.do?nb_seq=4992&nb_type=0)는 이 1대를 제품별로 적용한다고 설명합니다. 따라서 여러 방에 달려고 같은 모듈이나 센서를 여러 개 들여오면 면제 범위를 넘을 수 있습니다(2026년 12월 18일 확인). 이 글에 나온 제품의 KC 인증 여부는 확인하지 못했습니다. 일반 정보이며 법률 자문이 아닙니다.' },
         ],
       },
       relatedReading: {
@@ -1895,6 +1906,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Home Assistant 커뮤니티: LD2410 ESPHome 팁 (사용자 보고)](https://community.home-assistant.io/t/ld2410-esphome-tips/477058/728)',
           '[LCSC: HLK-LD2410C-P](https://www.lcsc.com/product-image/C19723500.html)',
           '[Seeed Studio: XIAO ESP32-C3](https://www.seeedstudio.com/Seeed-XIAO-ESP32C3-p-5431.html)',
+          '[국립전파연구원: 적합성평가 면제 세부범위](https://www.rra.go.kr/ko/popup/popup_100430.jsp)',
+          '[국립전파연구원: 해외직구 제품 중고판매 안내](https://www.rra.go.kr/ko/notice/noticeList_view.do?nb_seq=4992&nb_type=0)',
         ],
       },
     },
