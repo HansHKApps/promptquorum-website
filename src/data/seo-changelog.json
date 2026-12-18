@@ -107285,5 +107285,52 @@
       "period": "ja+zh+ko 28d 2026-11-21 to 2026-12-18"
     },
     "deployedAt": null
+  },
+  {
+    "id": "a3b8a031-5f7b-4a41-ac43-23e8c06523ad",
+    "slug": "/local-llms/best-local-llms-for-creative-writing",
+    "date": "2026-12-18T08:27:35.445Z",
+    "fields": [
+      {
+        "field": "en.metaDescription",
+        "old": "Best local LLMs for creative writing and poetry in 2026: Gemma 4 31B and Qwen3.8-27B on 24 GB, plus picks for 8, 12, 16 and 48 GB with Ollama tags.",
+        "new": "Best local AI models for creative writing in 2026: Gemma 4 31B and Qwen3.8-27B on 24 GB, picks for 8 to 48 GB, Ollama tags, editing and non-English tips."
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "創作向けローカルLLM 2026年版: VRAM別おすすめ",
+        "new": "小説・創作向けローカルLLM 2026: VRAM別おすすめ"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "2026年の創作・小説・詩向けローカルLLMを紹介。24 GBなら Gemma 4 31B と Qwen3.8-27B、8・12・16・48 GB向けの候補とOllamaタグもまとめました。",
+        "new": "2026年の小説・創作向けローカルLLMを紹介。24 GBはGemma 4 31BとQwen3.8-27B、8〜48 GBの候補、Ollamaタグ、日本語で書くコツもまとめました。"
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "창작 글쓰기 로컬 LLM 2026: VRAM별 추천",
+        "new": "소설 쓰기 로컬 AI·LLM 추천 2026: VRAM별"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "2026년 창작 글쓰기, 소설, 시에 맞는 로컬 LLM 추천. 24 GB는 Gemma 4 31B와 Qwen3.8-27B, 8·12·16·48 GB 구간 추천과 Ollama 태그를 정리했습니다.",
+        "new": "2026년 소설·창작 글쓰기용 로컬 AI·LLM 추천. 24 GB는 Gemma 4 31B와 Qwen3.8-27B, 8~48 GB 구간, Ollama 태그, 한국어 글쓰기 팁을 정리했습니다."
+      }
+    ],
+    "reason": "Full refresh: en meta, ja/ko title and meta adapted to GSC queries",
+    "queries": [
+      "小説 ローカルllm",
+      "創作 ローカルllm",
+      "소설 쓰기 로컬 llm",
+      "local llm creative writing"
+    ],
+    "baseline": {
+      "position": 7.9,
+      "impressions": 7077,
+      "clicks": 199,
+      "ctr": 0.02811925957326551,
+      "period": "en+ja+ko 28d 2026-11-21 to 2026-12-18"
+    },
+    "deployedAt": null
   }
 ]
