@@ -110453,5 +110453,74 @@
       "period": "28 days to 2026-12-18 (en)"
     },
     "deployedAt": null
+  },
+  {
+    "id": "f73daab2-b60c-404e-9a36-cffd66ec0e22",
+    "slug": "tolaria-review",
+    "date": "2026-12-18T15:05:25.277Z",
+    "fields": [
+      {
+        "field": "en.seoTitle",
+        "old": "Tolaria Review: Free Markdown Notes App with Git and AI",
+        "new": "Tolaria App Review: Markdown Notes with Git, MCP and AI"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "Tolaria review: free open-source desktop app that stores notes as ordinary Markdown files in a Git vault and connects AI agents and models. Untested by us.",
+        "new": "Tolaria app review: free open-source Markdown notes with Git, MCP and AI agents. Mac, Windows, Linux, iOS beta; source on GitHub. Not tested by us."
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "Tolaria-Rezension: Markdown-Notizen mit Git und KI-Agenten",
+        "new": "Tolaria-App: Markdown-Notizen mit Git, MCP und KI"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Tolaria-Rezension: kostenlose Open-Source-App, die Markdown-Notizen als Dateien in einem Git-Vault hält und KI-Agenten und Modelle anbindet. Ungetestet.",
+        "new": "Tolaria-App: kostenlose Markdown-Notizen mit Git, MCP und KI-Agenten. Download für Mac, Windows und Linux, iOS-Beta. Von uns nicht selbst getestet."
+      },
+      {
+        "field": "fr.title",
+        "old": "Test de Tolaria : notes Markdown open source avec Git et agents IA",
+        "new": "Tolaria : avis sur les notes Markdown open source avec Git et IA"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Test de Tolaria : notes Markdown avec Git et agents IA",
+        "new": "Tolaria : avis sur ces notes Markdown avec Git et IA"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Test de Tolaria : appli gratuite et open source qui garde les notes Markdown en fichiers dans un vault Git et relie agents IA et modèles. Non testée.",
+        "new": "Avis sur Tolaria : appli gratuite et open source qui garde les notes Markdown en fichiers dans un vault Git et relie agents IA et modèles. Non testée."
+      },
+      {
+        "field": "zh.title",
+        "old": "Tolaria 评测：支持 Git 和 AI 智能体的开源 Markdown 笔记应用",
+        "new": "Tolaria 解析：支持 Git 和 AI 智能体的开源 Markdown 笔记应用"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "Tolaria 评测：Git+AI 的 Markdown 笔记",
+        "new": "Tolaria 解析：Git+AI 的 Markdown 笔记"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "Tolaria 评测：免费开源桌面应用，将 Markdown 笔记作为普通文件存入 Git 管理的 vault，并接入 AI 智能体和模型。我们尚未实测。",
+        "new": "Tolaria 解析：免费开源桌面应用，将 Markdown 笔记作为普通文件存入 Git 管理的 vault，并接入 AI 智能体和模型。我们尚未实测。"
+      }
+    ],
+    "reason": "full refresh: app update 2026-12-04, Node/Bun requirement, agent privacy sentence, Android build wording",
+    "queries": [
+      "tolaria, tolaria app, tolaria vs obsidian"
+    ],
+    "baseline": {
+      "position": 9.79,
+      "impressions": 547,
+      "clicks": 4,
+      "ctr": 0.007312614259597806,
+      "period": "28d"
+    },
+    "deployedAt": null
   }
 ]
