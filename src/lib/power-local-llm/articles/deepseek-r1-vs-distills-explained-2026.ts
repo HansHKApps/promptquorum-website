@@ -217,7 +217,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'If you are comparing a distill against the full hosted R1 and the distill loops or drifts, fix the config before concluding the distill is weak — bad sampling settings mask its real quality.',
           '**Exception: DeepSeek-R1-0528-Qwen3-8B accepts a system prompt.** Its model card says the forced `<think>` prefix is no longer required, and temperature 0.6 (top-p 0.95 in DeepSeek\'s evaluations) still applies. The no-system-prompt rule is for the original R1 and the six original distills.',
         ],
-        note: 'This is the configuration DeepSeek recommends for the original R1 series; temperature 0.6 applies to every model on this page.',
+        note: 'This is the configuration DeepSeek recommends for the original R1 series; temperature 0.6 applies to every R1 model and distill covered here.',
       },
       faq: {
         id: 'faq',
@@ -267,7 +267,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'update-log',
         title: 'Update Log',
         items: [
-          'Published 2026-06-19. Next review due 2027-06-19 (annual freshness tier — evergreen explainer with year-anchored model facts).',
+          'Published 2026-06-19. Next review due 2027-06-19.',
           'Covers the full 671B R1 versus the six official distills and DeepSeek-R1-0528-Qwen3-8B. Reasoning-internal comparison only; cross-model coding comparisons live in the coding guide.',
           'Updated 2026-10-19: added the six-distill reference table (base models, AIME 2024, Ollama tags), corrected the base-model list, clarified that the deepseek-r1:8b tag is R1-0528-Qwen3-8B, and noted its system-prompt exception.',
           'Updated 2026-10-19 (generation check): stated that DeepSeek-V4 is the current generation and R1/V3 are previous-generation, that the R1 distills are separate open-weight releases still valid to run locally, and reworded the Llama 3 base-model references to Llama 3.1/3.3.',
@@ -379,7 +379,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-distillation',
         title: 'Wie funktioniert die DeepSeek-R1-Distillation?',
         content: [
-          '**DeepSeek erzeugte rund 800.000 Reasoning-Beispiele mit dem vollständigen R1 und stimmte dann bestehende offene Basismodelle — Qwen2.5 (Math-1,5B, Math-7B, 14B, 32B) und Llama 3.x (3.1-8B, 3.3-70B-Instruct) — auf diesen Beispielen fein ab.** Die Basismodelle lernen, das schrittweise Reasoning-Muster von R1 zu reproduzieren, ohne jemals die Parameter von R1 zu enthalten.',
+          '**DeepSeek erzeugte rund 800.000 Reasoning-Beispiele mit dem vollständigen R1 und stimmte dann bestehende offene Basismodelle — Qwen2.5 (Math-1.5B, Math-7B, 14B, 32B) und Llama 3.x (3.1-8B, 3.3-70B-Instruct) — auf diesen Beispielen fein ab.** Die Basismodelle lernen, das schrittweise Reasoning-Muster von R1 zu reproduzieren, ohne jemals die Parameter von R1 zu enthalten.',
           'Dies ist überwachtes Fine-Tuning auf hochwertigen Reasoning-Spuren, kein Reinforcement Learning auf den kleinen Modellen. Die Distills erben die *Form* des Denkens von R1 — wann ein Chain-of-Thought erweitert, wann zurückgegangen, wann verifiziert wird — aufgesetzt auf das, was das Basismodell bereits wusste.',
           'Deshalb ist die Wahl der Basis so wichtig. Ein Distill ist nur so wissensreich wie seine Basis plus die von R1 kopierte Reasoning-Disziplin. Eine schwache Basis mit großartigen Reasoning-Spuren stößt bei der rohen Leistungsfähigkeit dennoch an eine Decke.',
         ],
@@ -491,7 +491,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Wenn Sie ein Distill mit dem vollständigen gehosteten R1 vergleichen und das Distill in Schleifen läuft oder abdriftet, korrigieren Sie die Konfiguration, bevor Sie schließen, das Distill sei schwach — schlechte Sampling-Einstellungen verschleiern seine wahre Qualität.',
           '**Ausnahme: DeepSeek-R1-0528-Qwen3-8B akzeptiert einen System-Prompt.** Laut Modellkarte ist das erzwungene `<think>`-Präfix nicht mehr nötig, und die Temperatur 0,6 (top-p 0,95 in DeepSeeks Auswertungen) gilt weiterhin. Die Regel „kein System-Prompt“ betrifft das ursprüngliche R1 und die sechs ursprünglichen Distills.',
         ],
-        note: 'Dies ist die von DeepSeek empfohlene Konfiguration für die ursprüngliche R1-Serie; die Temperatur 0,6 gilt für jedes Modell auf dieser Seite.',
+        note: 'Dies ist die von DeepSeek empfohlene Konfiguration für die ursprüngliche R1-Serie; die Temperatur 0,6 gilt für jedes hier behandelte R1-Modell und -Distill.',
       },
       faq: {
         id: 'faq',
@@ -541,7 +541,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'update-log',
         title: 'Update-Protokoll',
         items: [
-          'Veröffentlicht am 19.06.2026. Nächste Überprüfung fällig am 19.06.2027 (jährliche Freshness-Stufe — zeitloser Explainer mit jahresgebundenen Modellfakten).',
+          'Veröffentlicht am 19.06.2026. Nächste Überprüfung fällig am 19.06.2027.',
           'Behandelt das vollständige 671B-R1 gegenüber den sechs offiziellen Distills und DeepSeek-R1-0528-Qwen3-8B. Nur reasoning-interner Vergleich; modellübergreifende Coding-Vergleiche stehen im Coding-Leitfaden.',
           'Aktualisiert am 19.10.2026: Referenztabelle der sechs Distills (Basismodelle, AIME 2024, Ollama-Tags) ergänzt, Liste der Basismodelle korrigiert, klargestellt, dass der Tag deepseek-r1:8b R1-0528-Qwen3-8B ist, und dessen System-Prompt-Ausnahme vermerkt.',
           'Aktualisiert am 2026-10-19 (Generationsprüfung): DeepSeek-V4 als aktuelle Generation und R1/V3 als Vorgängergeneration kenntlich gemacht, die R1-Distillate als eigenständige, weiterhin lokal nutzbare Open-Weight-Veröffentlichungen eingeordnet und die Llama-3-Basismodell-Angaben zu Llama 3.1/3.3 präzisiert.',
@@ -626,7 +626,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Quand vous tapez `ollama run deepseek-r1:14b`, vous n\'exécutez pas une version plus petite de DeepSeek-R1 — vous exécutez Qwen2.5 14B entraîné à imiter le raisonnement de R1.** Le nom « DeepSeek-R1-Distill-Qwen-14B » est précis mais facile à mal lire : la partie « DeepSeek-R1 » décrit d\'où vient le raisonnement, et la partie « Qwen-14B » est le modèle réel qui tourne sur votre GPU.',
           'Cela compte, car les attentes suivent le nom. On suppose qu\'un distill est « R1, mais plus petit et un peu moins bon ». Il est plus proche d\'« un modèle ouvert compétent qui a appris à penser comme R1 ». Ce cadrage prédit le comportement que vous observerez réellement : une excellente structure de raisonnement, des lacunes ponctuelles en savoir brut ou en fiabilité dans les cas les plus difficiles.',
           'Pour la réalité matérielle expliquant pourquoi le modèle complet est inaccessible chez soi, voir [Configuration matérielle locale de DeepSeek-V3](/fr/prompt-bites/deepseek-v3-local-hardware-requirements) — V3 est le frère modèle de chat avec la même empreinte de classe 671B.',
-          '**Mise à jour — la génération actuelle de DeepSeek est DeepSeek-V4, et non R1.** V4 (V4-Pro et V4.1-Flash) est publié en poids ouverts (V4-Flash : environ 284B de paramètres au total, 13B actifs, licence MIT; remplacé par V4.1-Flash le 10/09/2026), mais relève de la classe serveur et non d\'un modèle pour un seul GPU. Le journal des modifications de DeepSeek prévoyait l\'arrêt, le 2026-07-24, des anciens noms d\'API `deepseek-chat` et `deepseek-reasoner` (générations V3 et R1) ; l\'API sert désormais la famille V4. Un « R1 hébergé » désigne donc ici les poids complets de R1 chez un hébergeur tiers ou sur votre propre cluster. Les distillations R1 traitées ici sont des publications distinctes en poids ouverts, non retirées par cet avis et toujours exécutables en local — ce sont des modèles de la génération précédente, pas la gamme la plus récente de DeepSeek.',
+          '**Mise à jour — la génération actuelle de DeepSeek est DeepSeek-V4, et non R1.** V4 (V4-Pro et V4.1-Flash) est publié en poids ouverts (V4-Flash : environ 284B de paramètres au total, 13B actifs, licence MIT ; remplacé par V4.1-Flash le 10/09/2026), mais relève de la classe serveur et non d\'un modèle pour un seul GPU. Le journal des modifications de DeepSeek prévoyait l\'arrêt, le 2026-07-24, des anciens noms d\'API `deepseek-chat` et `deepseek-reasoner` (générations V3 et R1) ; l\'API sert désormais la famille V4. Un « R1 hébergé » désigne donc ici les poids complets de R1 chez un hébergeur tiers ou sur votre propre cluster. Les distillations R1 traitées ici sont des publications distinctes en poids ouverts, non retirées par cet avis et toujours exécutables en local — ce sont des modèles de la génération précédente, pas la gamme la plus récente de DeepSeek.',
           '**Version la plus récente : DeepSeek-V4.1-Flash.** DeepSeek a publié V4.1-Flash le 10/09/2026 et l\'a mis à jour le 14/12/2026. C\'est un modèle Mixture-of-Experts multimodal sous licence MIT avec 552B de paramètres dans le backbone (8B actifs au préremplissage, 16B au décodage), donc lui aussi de classe serveur. Cela ne change rien à l\'exécution des distillations R1.',
         ],
         snippetBlocks: [
@@ -765,14 +765,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Si vous comparez un distill au R1 complet hébergé et que le distill boucle ou dérive, corrigez la configuration avant de conclure que le distill est faible — de mauvais réglages d\'échantillonnage masquent sa vraie qualité.',
           '**Exception : DeepSeek-R1-0528-Qwen3-8B accepte un prompt système.** Sa fiche de modèle indique que le préfixe `<think>` forcé n\'est plus nécessaire, et la température 0,6 (top-p 0,95 dans les évaluations de DeepSeek) reste valable. La règle « pas de prompt système » vaut pour le R1 d\'origine et les six distills d\'origine.',
         ],
-        note: 'C\'est la configuration recommandée par DeepSeek pour la série R1 d\'origine ; la température 0,6 s\'applique à chaque modèle de cette page.',
+        note: 'C\'est la configuration recommandée par DeepSeek pour la série R1 d\'origine ; la température 0,6 s\'applique à tous les modèles et distills R1 traités ici.',
       },
       faq: {
         id: 'faq',
         title: 'Questions fréquentes',
         faqs: [
           { q: 'Un distill DeepSeek-R1 est-il le même modèle que DeepSeek-R1, juste plus petit ?', a: 'Non. Un distill est un modèle de base différent (Qwen2.5 ou Llama 3.1/3.3) affiné pour imiter le raisonnement de R1 sur ~800K échantillons. Il conserve le style de raisonnement de R1 mais ne contient aucun de ses paramètres.' },
-          { q: 'Que conserve exactement la distillation du R1 complet ?', a: 'Le comportement de raisonnement : chaîne de raisonnement, auto-vérification et réflexion. Ce sont des schémas de génération de tokens que l\'affinage supervisé transfère de manière fiable; DeepSeek annonce 55,5 % sur AIME 2024 pour le distill 7B.' },
+          { q: 'Que conserve exactement la distillation du R1 complet ?', a: 'Le comportement de raisonnement : chaîne de raisonnement, auto-vérification et réflexion. Ce sont des schémas de génération de tokens que l\'affinage supervisé transfère de manière fiable ; DeepSeek annonce 55,5 % sur AIME 2024 pour le distill 7B.' },
           { q: 'Que perd un distill face au R1 671B complet ?', a: 'La capacité brute, l\'étendue du savoir général et la fiabilité sur les problèmes les plus difficiles. Plus le distill est petit, plus l\'écart est grand — même s\'il reste faible sur les tâches de raisonnement courantes.' },
           { q: 'Pourquoi ne puis-je pas exécuter le DeepSeek-R1 671B complet chez moi ?', a: 'Il nécessite ~376–404 Go de VRAM en Q4 car les 671B paramètres doivent tous résider en mémoire même si seuls ~37B s\'activent par token. C\'est du matériel de datacenter. Le build dynamique en 1,58 bit d\'Unsloth est plus petit, environ 131 Go, mais reste très au-delà d\'un seul GPU grand public.' },
           { q: 'L\'écart compte-t-il pour un usage quotidien ?', a: 'Généralement non. Pour les maths du quotidien, la logique et la planification multi-étapes, un distill 14B ou 32B suffit généralement. L\'écart compte pour les problèmes de niveau compétition ou de pointe (sur AIME 2024, le distill 14B obtient 69,7 % et le R1 complet 79,8 %) et pour les tâches exigeant un savoir large et à jour.' },
@@ -815,7 +815,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'update-log',
         title: 'Journal des mises à jour',
         items: [
-          'Publié le 19/06/2026. Prochaine révision prévue le 19/06/2027 (palier de fraîcheur annuel — explication intemporelle avec des faits modèles ancrés sur l\'année).',
+          'Publié le 19/06/2026. Prochaine révision prévue le 19/06/2027.',
           'Couvre le R1 671B complet face aux six distills officiels et à DeepSeek-R1-0528-Qwen3-8B. Comparaison interne au raisonnement uniquement ; les comparaisons de code entre modèles figurent dans le guide de code.',
           'Mis à jour le 19/10/2026 : ajout du tableau de référence des six distills (modèles de base, AIME 2024, tags Ollama), correction de la liste des modèles de base, précision que le tag deepseek-r1:8b correspond à R1-0528-Qwen3-8B et mention de son exception pour le prompt système.',
           'Mis à jour le 2026-10-19 (contrôle de génération) : DeepSeek-V4 indiqué comme génération actuelle et R1/V3 comme génération précédente, distillations R1 présentées comme publications distinctes en poids ouverts toujours utilisables en local, et références aux modèles de base Llama 3 précisées en Llama 3.1/3.3.',
@@ -1039,7 +1039,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '蒸留版を完全版のホスト型R1と比較していて、蒸留版がループしたり脱線したりする場合は、蒸留版が弱いと結論づける前に設定を直してください。不適切なサンプリング設定はその真の品質を覆い隠します。',
           '**例外：DeepSeek-R1-0528-Qwen3-8Bはシステムプロンプトを受け付けます。** モデルカードによると、強制的な`<think>`プレフィックスはもう不要で、温度0.6（DeepSeekの評価ではtop-p 0.95）は引き続き適用されます。システムプロンプトなしというルールは、元のR1と元の6つの蒸留版が対象です。',
         ],
-        note: 'これはDeepSeekが元のR1シリーズに推奨する設定です。温度0.6はこのページのすべてのモデルに適用されます。',
+        note: 'これはDeepSeekが元のR1シリーズに推奨する設定です。温度0.6は本ページで扱うすべてのR1モデルと蒸留版に適用されます。',
       },
       faq: {
         id: 'faq',
@@ -1089,7 +1089,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'update-log',
         title: '更新ログ',
         items: [
-          '2026-06-19公開。次回レビュー予定は2027-06-19（年次のフレッシュネス階層 — 年に紐づくモデル事実を含む不変の解説）。',
+          '2026-06-19公開。次回レビュー予定は2027-06-19。',
           '完全な671B R1と6つの公式蒸留版、およびDeepSeek-R1-0528-Qwen3-8Bを扱います。推論内部の比較のみで、モデル横断のコーディング比較はコーディングガイドにあります。',
           '2026-10-19更新：6つの蒸留版の参照表（ベースモデル、AIME 2024、Ollamaタグ）を追加し、ベースモデルの一覧を訂正し、deepseek-r1:8bタグがR1-0528-Qwen3-8Bであること、およびそのシステムプロンプトの例外を明記しました。',
           '2026-10-19更新（世代チェック）：DeepSeek-V4が現行世代でR1/V3は前世代であること、R1の蒸留モデルは引き続きローカルで利用できる独立したオープンウェイトの公開物であることを明記し、ベースモデルのLlama 3の表記をLlama 3.1/3.3に改めました。',
@@ -1313,7 +1313,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '如果你在把蒸馏版和完整托管 R1 对比，而蒸馏版出现循环或跑偏，请先修正配置，再下结论说蒸馏版很弱——糟糕的采样设置会掩盖它真实的质量。',
           '**例外：DeepSeek-R1-0528-Qwen3-8B 接受系统提示词。** 其模型卡说明不再需要强制的 `<think>` 前缀，温度 0.6（DeepSeek 评测中 top-p 为 0.95）依然适用。“不带系统提示词”的规则针对原始 R1 和六个原始蒸馏版。',
         ],
-        note: '这是 DeepSeek 为原始 R1 系列推荐的配置；温度 0.6 适用于本页的每个模型。',
+        note: '这是 DeepSeek 为原始 R1 系列推荐的配置；温度 0.6 适用于本页介绍的所有 R1 模型和蒸馏版。',
       },
       faq: {
         id: 'faq',
@@ -1363,7 +1363,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'update-log',
         title: '更新日志',
         items: [
-          '2026-06-19 发布。下次复查时间 2027-06-19（年度新鲜度档位——含按年份锚定的模型事实的长效解析）。',
+          '2026-06-19 发布。下次复查时间 2027-06-19。',
           '涵盖完整 671B R1 对比六个官方蒸馏版及 DeepSeek-R1-0528-Qwen3-8B。仅做推理内部对比；跨模型的编码对比见编码指南。',
           '2026-10-19 更新：新增六个蒸馏版参考表（基座模型、AIME 2024、Ollama 标签），更正基座模型列表，说明 deepseek-r1:8b 标签对应 R1-0528-Qwen3-8B，并注明其系统提示词例外。',
           '2026-10-19 更新（世代核查）：注明 DeepSeek-V4 为当前一代、R1/V3 属于上一代，R1 蒸馏模型是仍可在本地运行的独立开放权重模型；并将基础模型中的 Llama 3 表述更正为 Llama 3.1/3.3。',
@@ -1587,7 +1587,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Si comparas un distill con el R1 completo alojado y el distill entra en bucle o se desvía, corrige la configuración antes de concluir que el distill es débil: unos malos ajustes de muestreo enmascaran su calidad real.',
           '**Excepción: DeepSeek-R1-0528-Qwen3-8B admite un prompt de sistema.** Su ficha de modelo indica que el prefijo `<think>` forzado ya no es necesario, y la temperatura 0,6 (top-p 0,95 en las evaluaciones de DeepSeek) sigue siendo válida. La regla de «sin prompt de sistema» es para el R1 original y los seis distills originales.',
         ],
-        note: 'Esta es la configuración que DeepSeek recomienda para la serie R1 original; la temperatura 0,6 se aplica a todos los modelos de esta página.',
+        note: 'Esta es la configuración que DeepSeek recomienda para la serie R1 original; la temperatura 0,6 se aplica a todos los modelos y distills de R1 tratados aquí.',
       },
       faq: {
         id: 'faq',
@@ -1637,7 +1637,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'update-log',
         title: 'Registro de cambios',
         items: [
-          'Publicado el 19-06-2026. Próxima revisión prevista para el 19-06-2027 (nivel de frescura anual: explicación perdurable con datos de modelos anclados al año).',
+          'Publicado el 19-06-2026. Próxima revisión prevista para el 19-06-2027.',
           'Cubre el R1 671B completo frente a los seis distills oficiales y DeepSeek-R1-0528-Qwen3-8B. Solo comparación interna de razonamiento; las comparaciones de código entre modelos están en la guía de código.',
           'Actualizado el 19-10-2026: se añadió la tabla de referencia de los seis distills (modelos base, AIME 2024, etiquetas de Ollama), se corrigió la lista de modelos base, se aclaró que la etiqueta deepseek-r1:8b es R1-0528-Qwen3-8B y se anotó su excepción de prompt de sistema.',
           'Actualizado el 2026-10-19 (revisión de generación): se indica que DeepSeek-V4 es la generación actual y R1/V3 son de la generación anterior, que las destilaciones de R1 son lanzamientos de pesos abiertos independientes aún válidos para ejecutar en local, y se precisaron las referencias a los modelos base Llama 3 como Llama 3.1/3.3.',
@@ -1861,7 +1861,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Se você está comparando um distill com o R1 completo hospedado e o distill entra em loop ou desvia, conserte a configuração antes de concluir que o distill é fraco — configurações ruins de amostragem mascaram a sua qualidade real.',
           '**Exceção: o DeepSeek-R1-0528-Qwen3-8B aceita prompt de sistema.** O cartão do modelo diz que o prefixo `<think>` forçado não é mais necessário, e a temperatura 0,6 (top-p 0,95 nas avaliações da DeepSeek) continua valendo. A regra de «sem prompt de sistema» vale para o R1 original e os seis distills originais.',
         ],
-        note: 'Esta é a configuração que a DeepSeek recomenda para a série R1 original; a temperatura 0,6 vale para todos os modelos desta página.',
+        note: 'Esta é a configuração que a DeepSeek recomenda para a série R1 original; a temperatura 0,6 vale para todos os modelos e distills do R1 tratados aqui.',
       },
       faq: {
         id: 'faq',
@@ -1911,7 +1911,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'update-log',
         title: 'Registro de atualizações',
         items: [
-          'Publicado em 19/06/2026. Próxima revisão prevista para 19/06/2027 (nível de atualização anual — explicação duradoura com fatos de modelos ancorados ao ano).',
+          'Publicado em 19/06/2026. Próxima revisão prevista para 19/06/2027.',
           'Cobre o R1 671B completo diante dos seis distills oficiais e do DeepSeek-R1-0528-Qwen3-8B. Apenas comparação interna de raciocínio; as comparações de código entre modelos estão no guia de código.',
           'Atualizado em 19/10/2026: adicionada a tabela de referência dos seis distills (modelos base, AIME 2024, tags do Ollama), corrigida a lista de modelos base, esclarecido que a tag deepseek-r1:8b é o R1-0528-Qwen3-8B e registrada a sua exceção de prompt de sistema.',
           'Atualizado em 2026-10-19 (verificação de geração): indicado que o DeepSeek-V4 é a geração atual e R1/V3 são da geração anterior, que as destilações do R1 são lançamentos de pesos abertos independentes ainda válidos para rodar localmente, e as referências aos modelos base Llama 3 foram precisadas como Llama 3.1/3.3.',
@@ -2135,7 +2135,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'إذا كنت تقارن نسخة مقطّرة مع R1 الكامل المستضاف وكانت النسخة المقطّرة تدور أو تنحرف، فأصلح الإعداد قبل أن تستنتج أنها ضعيفة — إعدادات أخذ العينات السيئة تخفي جودتها الحقيقية.',
           '**استثناء: يقبل DeepSeek-R1-0528-Qwen3-8B مطالبة نظام.** تذكر بطاقة النموذج أن البادئة `<think>` الإجبارية لم تعد مطلوبة، وتظل درجة الحرارة 0.6 (وtop-p بقيمة 0.95 في تقييمات DeepSeek) سارية. قاعدة «بدون مطالبة نظام» تخص R1 الأصلي والنسخ المقطّرة الست الأصلية.',
         ],
-        note: 'هذا هو الإعداد الذي توصي به DeepSeek لسلسلة R1 الأصلية؛ وتنطبق درجة الحرارة 0.6 على كل نموذج في هذه الصفحة.',
+        note: 'هذا هو الإعداد الذي توصي به DeepSeek لسلسلة R1 الأصلية؛ وتنطبق درجة الحرارة 0.6 على كل نماذج R1 ونسخه المقطّرة المعروضة هنا.',
       },
       faq: {
         id: 'faq',
@@ -2185,7 +2185,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'update-log',
         title: 'سجل التحديثات',
         items: [
-          'نُشر في 2026-06-19. المراجعة التالية مستحقة في 2027-06-19 (مستوى تحديث سنوي — شرح دائم مع حقائق نماذج مرتبطة بالسنة).',
+          'نُشر في 2026-06-19. المراجعة التالية مستحقة في 2027-06-19.',
           'يغطي R1 الكامل 671B مقابل النسخ المقطّرة الرسمية الست وDeepSeek-R1-0528-Qwen3-8B. مقارنة داخلية للتفكير فقط؛ مقارنات البرمجة بين النماذج موجودة في دليل البرمجة.',
           'حُدّثت في 2026-10-19: أُضيف جدول مرجعي للنسخ المقطّرة الست (النماذج الأساسية وAIME 2024 ووسوم Ollama)، وصُحّحت قائمة النماذج الأساسية، وأُوضح أن الوسم deepseek-r1:8b هو R1-0528-Qwen3-8B، ودُوّن استثناؤه الخاص بمطالبة النظام.',
           'تحديث 2026-10-19 (مراجعة الأجيال): توضيح أن DeepSeek-V4 هو الجيل الحالي وأن R1/V3 من الجيل السابق، وأن نسخ R1 المقطّرة إصدارات مفتوحة الأوزان مستقلة ما زالت صالحة للتشغيل محليًا، وتحديد إشارات النموذج الأساسي Llama 3 بأنها Llama 3.1/3.3.',
@@ -2409,7 +2409,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '디스틸을 완전한 호스팅 R1과 비교하는데 디스틸이 반복되거나 벗어난다면, 디스틸이 약하다고 결론짓기 전에 설정을 고치십시오 — 잘못된 샘플링 설정은 그 진짜 품질을 가립니다.',
           '**예외: DeepSeek-R1-0528-Qwen3-8B는 시스템 프롬프트를 받습니다.** 모델 카드에 따르면 강제 `<think>` 접두어는 더 이상 필요하지 않으며, 온도 0.6(DeepSeek 평가에서는 top-p 0.95)은 그대로 적용됩니다. "시스템 프롬프트 없음" 규칙은 원래의 R1과 원래의 여섯 디스틸에 해당합니다.',
         ],
-        note: '이것은 DeepSeek가 원래 R1 시리즈에 권장하는 설정이며, 온도 0.6은 이 페이지의 모든 모델에 적용됩니다.',
+        note: '이것은 DeepSeek가 원래 R1 시리즈에 권장하는 설정이며, 온도 0.6은 여기서 다루는 모든 R1 모델과 디스틸에 적용됩니다.',
       },
       faq: {
         id: 'faq',
@@ -2459,7 +2459,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'update-log',
         title: '업데이트 로그',
         items: [
-          '2026-06-19 게시. 다음 검토 예정일 2027-06-19(연간 신선도 등급 — 연도에 고정된 모델 사실을 담은 지속형 설명).',
+          '2026-06-19 게시. 다음 검토 예정일 2027-06-19.',
           '완전한 671B R1을 여섯 공식 디스틸 및 DeepSeek-R1-0528-Qwen3-8B와 비교합니다. 추론 내부 비교만 다루며, 모델 간 코딩 비교는 코딩 가이드에 있습니다.',
           '2026-10-19 업데이트: 여섯 디스틸 참조 표(베이스 모델, AIME 2024, Ollama 태그)를 추가하고 베이스 모델 목록을 바로잡았으며, deepseek-r1:8b 태그가 R1-0528-Qwen3-8B임과 그 시스템 프롬프트 예외를 명시했습니다.',
           '2026-10-19 업데이트(세대 점검): DeepSeek-V4가 현재 세대이고 R1/V3가 이전 세대임을, R1 증류 모델이 계속 로컬에서 쓸 수 있는 별도의 오픈 웨이트 공개물임을 명시했으며, 기반 모델의 Llama 3 표기를 Llama 3.1/3.3으로 구체화했습니다.',

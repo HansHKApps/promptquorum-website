@@ -20,6 +20,7 @@
 - **DeepSeek-R1-0528-Qwen3-8B shows that a stronger base shrinks the distillation gap: built on Qwen3 8B with reasoning from the updated R1-0528, DeepSeek\'s model card reports 86.0% on AIME 2024, about 10 points higher than the base Qwen3 8B.** Same size class as the original 8B distill, materially b
 - The lesson for choosing a distill: at the small end, prefer the model with the stronger, newer base over an older distill of the same parameter count. In this comparison, the better base counts for more than raw size.
 - **Run each of the six original DeepSeek-R1 distills at temperature 0.6 (0.5–0.7 is safe) with no system prompt — put all instructions in the user prompt.** DeepSeek\'s model card gives this temperature range to prevent endless repetition and incoherent output.
+- This is the configuration DeepSeek recommends for the original R1 series; temperature 0.6 applies to every R1 model and distill covered here.
 - The reasoning behavior: chain-of-thought, self-verification, and reflection. These are token-generation patterns that supervised fine-tuning transfers reliably; DeepSeek reports 55.5% on AIME 2024 for the 7B distill.
 - It needs ~376–404 GB of VRAM at Q4 because all 671B parameters must be resident even though only ~37B activate per token. That is datacenter hardware. Unsloth\'s 1.58-bit dynamic build is smaller, at about 131 GB, but that is still far beyond a single consumer GPU.
 - Usually not. For everyday math, logic and multi-step planning, a 14B or 32B distill is usually enough. The gap matters for competition-level or frontier problems (on AIME 2024 the 14B distill scores 69.7% and the full R1 79.8%) and for tasks needing broad, current knowledge.
@@ -40,6 +41,7 @@
 - [DeepSeek API change log](https://api-docs.deepseek.com/updates) — Release dates for V4, V4.1-Flash and the retirement notice for the old API names.
 - [DeepSeek-V4.1-Flash model card](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash) — Architecture, parameter counts and license of the newest release.
 - [Unsloth DeepSeek-R1-GGUF model card](https://huggingface.co/unsloth/DeepSeek-R1-GGUF) — Size and accuracy rating of the 1.58-bit build of the full model.
+- Published 2026-06-19. Next review due 2027-06-19.
 - Updated 2026-12-18: added DeepSeek\'s published scores for the full R1 and the distills, the DeepSeek-V4.1-Flash release, the Llama-8B Ollama tag, four questions and a source list.
 - Das echte 671B-DeepSeek-R1 läuft nicht zu Hause, ein Distill schon. Was die Distillation behält, was sie verliert und ob die Lücke für Sie wirklich zählt.
 - **Die Distillation kopiert das Reasoning-Verhalten von DeepSeek-R1 (Chain-of-Thought, Selbstverifikation, Reflexion) auf kleinere Qwen- oder Llama-Basismodelle, nicht aber die rohe Leistungsfähigkeit und Breite des 671B-Modells.** Bei lokaler Mathe und Logik ist die Lücke meist klein, bei sehr schwi
@@ -62,6 +64,7 @@
 - **DeepSeek-R1-0528-Qwen3-8B zeigt, dass eine stärkere Basis die Distillation-Lücke verkleinert: Auf Qwen3 8B mit Reasoning aus dem aktualisierten R1-0528 aufgebaut, nennt DeepSeeks Modellkarte 86,0 % bei AIME 2024, etwa 10 Punkte über dem Basis-Qwen3 8B.** Dieselbe Größenklasse wie das ursprüngliche
 - Die Lehre für die Wahl eines Distills: Bevorzugen Sie am kleinen Ende das Modell mit der stärkeren, neueren Basis gegenüber einem älteren Distill mit derselben Parameterzahl. In diesem Vergleich zählt die bessere Basis mehr als die reine Größe.
 - **Führen Sie die sechs ursprünglichen DeepSeek-R1-Distills mit Temperatur 0,6 (0,5–0,7 ist sicher) und ohne System-Prompt aus — packen Sie alle Anweisungen in den User-Prompt.** DeepSeeks Modellkarte nennt diesen Temperaturbereich, um endlose Wiederholungen und unzusammenhängende Ausgaben zu vermeid
+- Dies ist die von DeepSeek empfohlene Konfiguration für die ursprüngliche R1-Serie; die Temperatur 0,6 gilt für jedes hier behandelte R1-Modell und -Distill.
 - Das Reasoning-Verhalten: Chain-of-Thought, Selbstverifikation und Reflexion. Das sind Muster der Token-Generierung, die überwachtes Fine-Tuning zuverlässig überträgt; DeepSeek nennt für das 7B-Distill 55,5 % bei AIME 2024.
 - Es benötigt bei Q4 ~376–404 GB VRAM, weil alle 671B-Parameter resident sein müssen, obwohl pro Token nur ~37B aktiviert werden. Das ist Rechenzentrums-Hardware. Der dynamische 1,58-Bit-Build von Unsloth ist mit rund 131 GB kleiner, liegt aber immer noch weit jenseits einer einzelnen Consumer-GPU.
 - Meist nicht. Für Alltagsmathematik, Logik und mehrstufige Planung genügt meist ein 14B- oder 32B-Distill. Die Lücke zählt bei Problemen auf Wettbewerbs- oder Spitzenniveau (bei AIME 2024 erreicht das 14B-Distill 69,7 % und das volle R1 79,8 %) und bei Aufgaben, die breites, aktuelles Wissen erforder
@@ -87,6 +90,7 @@
 - [DeepSeek-R1-Distill VRAM-Spickzettel](/de/prompt-bites/deepseek-r1-distill-vram-cheatsheet) — jedes Distill nach Quant mit VRAM und Mindest-GPU
 - [DeepSeek-V3 Lokale Hardware-Anforderungen](/de/prompt-bites/deepseek-v3-local-hardware-requirements) — warum auch das 671B-V3-Chat-Modell zu Hause tabu ist
 - [Löst lokales DeepSeek das China-Datenproblem?](/de/local-llms/deepseek-local-china-data-privacy-2026) — der Datenschutz-Blickwinkel beim Self-Hosting offener Gewichte
+- Veröffentlicht am 19.06.2026. Nächste Überprüfung fällig am 19.06.2027.
 - Aktualisiert am 18.12.2026: DeepSeeks veröffentlichte Werte für das volle R1 und die Distillate, die Veröffentlichung DeepSeek-V4.1-Flash, den Ollama-Tag für Llama-8B, vier Fragen und eine Quellenliste ergänzt.
 - Le vrai DeepSeek-R1 671B ne tourne pas chez vous, un distill oui. Ce que la distillation conserve, ce qu’elle perd et si cet écart compte pour vous.
 - **La distillation copie le raisonnement de DeepSeek-R1 (chaîne de pensée, auto-vérification, réflexion) sur de petits modèles Qwen ou Llama, mais pas la capacité brute ni l\'étendue du 671B.** En maths et logique locales, l\'écart est souvent faible ; en tâches très difficiles ou encyclopédiques, ré
@@ -94,7 +98,7 @@
 - La génération actuelle de DeepSeek est DeepSeek-V4 (V4-Pro et V4.1-Flash, poids ouverts, classe serveur) ; R1 et V3 appartiennent à la génération précédente, mais les distillations R1 sont des publications distinctes en poids ouverts qui s\'exécutent toujours en local.
 - Une base plus forte réduit l\'écart : DeepSeek-R1-0528-Qwen3-8B obtient 86,0 % sur AIME 2024 selon la fiche de modèle de DeepSeek.
 - Pour la réalité matérielle expliquant pourquoi le modèle complet est inaccessible chez soi, voir [Configuration matérielle locale de DeepSeek-V3](/fr/prompt-bites/deepseek-v3-local-hardware-requirements) — V3 est le frère modèle de chat avec la même empreinte de classe 671B.
-- **Mise à jour — la génération actuelle de DeepSeek est DeepSeek-V4, et non R1.** V4 (V4-Pro et V4.1-Flash) est publié en poids ouverts (V4-Flash : environ 284B de paramètres au total, 13B actifs, licence MIT; remplacé par V4.1-Flash le 10/09/2026), mais relève de la classe serveur et non d\'un modèl
+- **Mise à jour — la génération actuelle de DeepSeek est DeepSeek-V4, et non R1.** V4 (V4-Pro et V4.1-Flash) est publié en poids ouverts (V4-Flash : environ 284B de paramètres au total, 13B actifs, licence MIT ; remplacé par V4.1-Flash le 10/09/2026), mais relève de la classe serveur et non d\'un modè
 - **Version la plus récente : DeepSeek-V4.1-Flash.** DeepSeek a publié V4.1-Flash le 10/09/2026 et l\'a mis à jour le 14/12/2026. C\'est un modèle Mixture-of-Experts multimodal sous licence MIT avec 552B de paramètres dans le backbone (8B actifs au préremplissage, 16B au décodage), donc lui aussi de c
 - Unsloth publie un build dynamique en 1,58 bit du R1 complet d\'environ 131 Go et note sa précision « Fair » sur sa [fiche de modèle](https://huggingface.co/unsloth/DeepSeek-R1-GGUF). Cela reste très au-delà d\'un seul GPU grand public. En pratique, le R1 complet vit dans le cloud et les distills viv
 - Schéma : les échantillons du R1 complet entraînent les distills
@@ -109,7 +113,8 @@
 - **DeepSeek-R1-0528-Qwen3-8B montre qu\'une base plus forte réduit l\'écart de distillation : bâti sur Qwen3 8B avec le raisonnement du R1-0528 mis à jour, la fiche de modèle de DeepSeek lui attribue 86,0 % sur AIME 2024, environ 10 points de plus que la base Qwen3 8B.** Même classe de taille que le 
 - La leçon pour choisir un distill : du côté des petits modèles, préférez le modèle à la base plus forte et plus récente plutôt qu\'un distill plus ancien au même nombre de paramètres. Dans cette comparaison, une meilleure base compte plus que la taille brute.
 - **Exécutez les six distills DeepSeek-R1 d\'origine à une température de 0,6 (0,5–0,7 est sûr) sans prompt système — placez toutes les instructions dans le prompt utilisateur.** La fiche de modèle de DeepSeek indique cette plage de température pour éviter les répétitions sans fin et les sorties incoh
-- Le comportement de raisonnement : chaîne de raisonnement, auto-vérification et réflexion. Ce sont des schémas de génération de tokens que l\'affinage supervisé transfère de manière fiable; DeepSeek annonce 55,5 % sur AIME 2024 pour le distill 7B.
+- C\'est la configuration recommandée par DeepSeek pour la série R1 d\'origine ; la température 0,6 s\'applique à tous les modèles et distills R1 traités ici.
+- Le comportement de raisonnement : chaîne de raisonnement, auto-vérification et réflexion. Ce sont des schémas de génération de tokens que l\'affinage supervisé transfère de manière fiable ; DeepSeek annonce 55,5 % sur AIME 2024 pour le distill 7B.
 - Il nécessite ~376–404 Go de VRAM en Q4 car les 671B paramètres doivent tous résider en mémoire même si seuls ~37B s\'activent par token. C\'est du matériel de datacenter. Le build dynamique en 1,58 bit d\'Unsloth est plus petit, environ 131 Go, mais reste très au-delà d\'un seul GPU grand public.
 - Généralement non. Pour les maths du quotidien, la logique et la planification multi-étapes, un distill 14B ou 32B suffit généralement. L\'écart compte pour les problèmes de niveau compétition ou de pointe (sur AIME 2024, le distill 14B obtient 69,7 % et le R1 complet 79,8 %) et pour les tâches exige
 - Il utilise une base Qwen3 8B plus forte et le raisonnement du R1-0528 mis à jour, et la fiche de modèle de DeepSeek indique 86,0 % sur AIME 2024, environ 10 points au-dessus de la base Qwen3 8B à taille égale.
@@ -134,6 +139,7 @@
 - [Aide-mémoire VRAM des distills DeepSeek-R1](/fr/prompt-bites/deepseek-r1-distill-vram-cheatsheet) — chaque distill par quant avec VRAM et GPU minimal
 - [Configuration matérielle locale de DeepSeek-V3](/fr/prompt-bites/deepseek-v3-local-hardware-requirements) — pourquoi le modèle de chat V3 671B est aussi inaccessible chez soi
 - [DeepSeek local résout-il le problème des données chinoises ?](/fr/local-llms/deepseek-local-china-data-privacy-2026) — l\'angle confidentialité de l\'auto-hébergement de poids ouverts
+- Publié le 19/06/2026. Prochaine révision prévue le 19/06/2027.
 - Mis à jour le 18/12/2026 : ajout des scores publiés par DeepSeek pour le R1 complet et les distills, de la version DeepSeek-V4.1-Flash, du tag Ollama du Llama-8B, de quatre questions et d\'une liste de sources.
 - 本物の671BのDeepSeek-R1を自宅で動かすことはできません。動かせるのは、Qwen2.5またはLlama 3.1/3.3をベースに構築された蒸留版です。本記事では、蒸留が保持するもの（思考の連鎖、自己検証、再考）、失うもの（生の能力と知識の広さ）、そしてそのギャップがあなたの用途で問題になるかどうかを正確に解説します。DeepSeekの現行世代はDeepSeek-V4です。R1とその蒸留モデルは前世代ですが、蒸留モデルは引き続きローカルで利用できます。
 - **蒸留はDeepSeek-R1の推論の振る舞い（思考の連鎖、自己検証、再考）を小型のQwenまたはLlamaベースにコピーしますが、671Bモデルの生の能力と知識の広さはコピーできません。** ローカルの数学・論理では差は小さいことが多く、最難問や広い知識が必要な作業では実際の差になります。
@@ -159,6 +165,7 @@
 - **DeepSeek-R1-0528-Qwen3-8Bは、より強いベースが蒸留のギャップを縮めることを示します。更新版R1-0528の推論を備えたQwen3 8B上に構築され、DeepSeekのモデルカードではAIME 2024で86.0%と、ベースのQwen3 8Bより約10ポイント高いスコアです。** 元の8B蒸留版と同じサイズクラスでありながら、推論は明確に優れています。ベースがより良く、推論の出所がより新しいからです。
 - 蒸留版を選ぶ際の教訓：小型側では、同じパラメータ数の古い蒸留版よりも、より強く新しいベースのモデルを優先してください。この比較では、生のサイズよりも良いベースのほうが効いています。
 - **元の6つのDeepSeek-R1蒸留版を温度0.6（0.5–0.7が安全）、システムプロンプトなしで実行し、すべての指示をユーザープロンプトに入れてください。** DeepSeekのモデルカードは、際限のない繰り返しや支離滅裂な出力を防ぐためにこの温度範囲を示しています。
+- これはDeepSeekが元のR1シリーズに推奨する設定です。温度0.6は本ページで扱うすべてのR1モデルと蒸留版に適用されます。
 - いいえ。蒸留版は、R1の推論を約800Kのサンプルで模倣するようにファインチューニングされた別のベースモデル（Qwen2.5またはLlama 3.1/3.3）です。R1の推論スタイルは保持しますが、R1のパラメータは一切含みません。
 - 推論の振る舞いです：思考の連鎖、自己検証、再考。これらは教師ありファインチューニングが確実に移転するトークン生成パターンです。DeepSeekは7B蒸留版のAIME 2024を55.5%と報告しています。
 - トークンあたり約37Bしか活性化しなくても671Bのパラメータすべてが常駐する必要があるため、Q4で約376–404 GBのVRAMが必要です。これはデータセンターのハードウェアです。Unslothの1.58ビット動的ビルドは約131 GBと小さいものの、コンシューマー向けGPU 1枚をはるかに超えます。
@@ -184,6 +191,7 @@
 - [DeepSeek-R1蒸留版VRAMチートシート](/ja/prompt-bites/deepseek-r1-distill-vram-cheatsheet) — 各蒸留版を量子化別にVRAMと最小GPUで一覧
 - [DeepSeek-V3 ローカルハードウェア要件](/ja/prompt-bites/deepseek-v3-local-hardware-requirements) — 671BのV3チャットモデルも自宅では使えない理由
 - [ローカルのDeepSeekは中国データ問題を解決するか？](/ja/local-llms/deepseek-local-china-data-privacy-2026) — オープンウェイトをセルフホストするプライバシーの観点
+- 2026-06-19公開。次回レビュー予定は2027-06-19。
 - 2026-12-18更新：DeepSeekが公開した完全版R1と蒸留版のスコア、DeepSeek-V4.1-Flashの公開、Llama-8BのOllamaタグ、4つの質問、出典一覧を追加しました。
 - 你无法在家运行真正的 671B DeepSeek-R1，能运行的是蒸馏版。本文准确说明蒸馏保留了什么、失去了什么，对比公开基准分数，并判断这一差距对你的使用场景是否重要。
 - **蒸馏把 DeepSeek-R1 的推理行为（思维链、自我验证、反思）复制到更小的 Qwen 或 Llama 基座上，但复制不了 671B 模型的原始能力与知识广度。** 本地数学和逻辑任务上差距通常很小，在前沿难度和需要广博知识的工作上则确实存在。
@@ -204,6 +212,7 @@
 - **DeepSeek-R1-0528-Qwen3-8B 表明更强的基座会缩小蒸馏差距：它构建于 Qwen3 8B 之上，采用更新版 R1-0528 的推理，DeepSeek 的模型卡显示其 AIME 2024 为 86.0%，比基座 Qwen3 8B 高出约 10 分。** 与最初的 8B 蒸馏版同属一个尺寸级别，但推理明显更好——因为基座更好、推理来源更新。
 - 选择蒸馏版的启示：在小模型这一端，宁选基座更强、更新的模型，也不选同等参数量的较旧蒸馏版。在这组对比中，更好的基座比单纯的尺寸更重要。
 - **六个原始 DeepSeek-R1 蒸馏版应在温度 0.6（0.5–0.7 安全）、不带系统提示词的情况下运行——把所有指令放进用户提示词。** DeepSeek 的模型卡给出这一温度范围，是为了防止无休止的重复和不连贯的输出。
+- 这是 DeepSeek 为原始 R1 系列推荐的配置；温度 0.6 适用于本页介绍的所有 R1 模型和蒸馏版。
 - 推理行为：思维链、自我验证和反思。这些是监督微调能可靠迁移的 token 生成模式。DeepSeek 报告 7B 蒸馏版在 AIME 2024 上为 55.5%。
 - 它在 Q4 下需要约 376–404 GB 显存，因为即便每个 token 只激活约 37B，全部 671B 参数也必须常驻内存。那是数据中心硬件。Unsloth 的 1.58 位动态量化版本更小，约 131 GB，但仍远超单张消费级 GPU。
 - 通常不重要。对日常数学、逻辑和多步规划，14B 或 32B 蒸馏版通常够用。差距重要的是竞赛级或前沿问题（AIME 2024 上 14B 蒸馏版为 69.7%，完整 R1 为 79.8%），以及需要广博、最新知识的任务。
@@ -228,6 +237,7 @@
 - [DeepSeek-R1 蒸馏版显存速查表](/zh/prompt-bites/deepseek-r1-distill-vram-cheatsheet)——每个蒸馏版按量化列出显存与最低 GPU
 - [DeepSeek-V3 本地硬件要求](/zh/prompt-bites/deepseek-v3-local-hardware-requirements)——为什么 671B 的 V3 对话模型在家同样无法运行
 - [本地 DeepSeek 能解决中国数据问题吗？](/zh/local-llms/deepseek-local-china-data-privacy-2026)——自托管开源权重的隐私视角
+- 2026-06-19 发布。下次复查时间 2027-06-19。
 - 2026-12-18 更新：新增 DeepSeek 公布的完整 R1 与蒸馏版分数、DeepSeek-V4.1-Flash 发布信息、Llama-8B 的 Ollama 标签、四个问题以及来源列表。
 - El DeepSeek-R1 671B real no corre en casa, pero un distill sí. Qué conserva la destilación, qué pierde y si esa brecha importa para tu caso de uso.
 - **La destilación copia el razonamiento de DeepSeek-R1 (cadena de pensamiento, autoverificación, reflexión) en modelos Qwen o Llama más pequeños, pero no la capacidad bruta ni la amplitud del 671B.** En matemáticas y lógica locales la brecha suele ser pequeña; en tareas de frontera y conocimiento amp
@@ -250,6 +260,7 @@
 - **DeepSeek-R1-0528-Qwen3-8B muestra que una base más fuerte reduce la brecha de destilación: construido sobre Qwen3 8B con razonamiento del R1-0528 actualizado, la ficha del modelo de DeepSeek le atribuye 86,0% en AIME 2024, unos 10 puntos por encima del Qwen3 8B base.** Misma clase de tamaño que el
 - La lección para elegir un distill: en el extremo pequeño, prefiere el modelo con la base más fuerte y nueva antes que un distill más antiguo del mismo número de parámetros. En esta comparación, una mejor base pesa más que el tamaño bruto.
 - **Ejecuta los seis distills originales de DeepSeek-R1 a temperatura 0,6 (0,5–0,7 es seguro) sin prompt de sistema: pon todas las instrucciones en el prompt de usuario.** La ficha del modelo de DeepSeek indica este rango de temperatura para evitar repeticiones sin fin y salidas incoherentes.
+- Esta es la configuración que DeepSeek recomienda para la serie R1 original; la temperatura 0,6 se aplica a todos los modelos y distills de R1 tratados aquí.
 - El comportamiento de razonamiento: cadena de pensamiento, autoverificación y reflexión. Son patrones de generación de tokens que el ajuste fino supervisado transfiere de forma fiable; DeepSeek informa 55,5% en AIME 2024 para el distill de 7B.
 - Necesita ~376–404 GB de VRAM en Q4 porque los 671B parámetros deben residir todos en memoria aunque solo ~37B se activen por token. Eso es hardware de centro de datos. La versión dinámica de 1,58 bits de Unsloth es más pequeña, unos 131 GB, pero sigue muy por encima de una sola GPU de consumo.
 - Normalmente no. Para matemáticas cotidianas, lógica y planificación de varios pasos, un distill de 14B o 32B suele bastar. La brecha importa en problemas de nivel competición o de frontera (en AIME 2024 el distill de 14B logra 69,7% y el R1 completo 79,8%) y en tareas que requieren conocimiento ampl
@@ -275,6 +286,7 @@
 - [Chuleta de VRAM de los distills de DeepSeek-R1](/es/prompt-bites/deepseek-r1-distill-vram-cheatsheet): cada distill por cuantización con VRAM y GPU mínima
 - [Requisitos de hardware local de DeepSeek-V3](/es/prompt-bites/deepseek-v3-local-hardware-requirements): por qué el modelo de chat V3 671B también está fuera de alcance en casa
 - [¿Resuelve el DeepSeek local el problema de los datos de China?](/es/local-llms/deepseek-local-china-data-privacy-2026): el ángulo de privacidad de autoalojar pesos abiertos
+- Publicado el 19-06-2026. Próxima revisión prevista para el 19-06-2027.
 - Actualizado el 18-12-2026: se añadieron las puntuaciones publicadas por DeepSeek del R1 completo y los distills, el lanzamiento de DeepSeek-V4.1-Flash, la etiqueta de Ollama del Llama-8B, cuatro preguntas y una lista de fuentes.
 - DeepSeek-R1 vs distills 2026: o que você realmente perde
 - O DeepSeek-R1 671B real não roda em casa, mas um distill sim. Veja o que a destilação mantém, o que perde e se a diferença importa no seu caso.
@@ -298,6 +310,7 @@
 - **O DeepSeek-R1-0528-Qwen3-8B mostra que uma base mais forte encolhe a diferença da destilação: construído sobre o Qwen3 8B com raciocínio do R1-0528 atualizado, o cartão do modelo da DeepSeek aponta 86,0% no AIME 2024, cerca de 10 pontos acima do Qwen3 8B base.** Mesma classe de tamanho do distill 
 - A lição para escolher um distill: na ponta pequena, prefira o modelo com a base mais forte e mais nova em vez de um distill mais antigo com a mesma contagem de parâmetros. Nesta comparação, uma base melhor pesa mais do que o tamanho bruto.
 - **Rode os seis distills originais do DeepSeek-R1 em temperatura 0,6 (0,5–0,7 é seguro) sem prompt de sistema — coloque todas as instruções no prompt de usuário.** O cartão do modelo da DeepSeek indica essa faixa de temperatura para evitar repetições sem fim e saídas incoerentes.
+- Esta é a configuração que a DeepSeek recomenda para a série R1 original; a temperatura 0,6 vale para todos os modelos e distills do R1 tratados aqui.
 - O comportamento de raciocínio: cadeia de raciocínio, autoverificação e reflexão. São padrões de geração de tokens que o ajuste fino supervisionado transfere de forma confiável; a DeepSeek informa 55,5% no AIME 2024 para o distill de 7B.
 - Ele precisa de ~376–404 GB de VRAM em Q4 porque todos os 671B parâmetros precisam estar residentes mesmo que só ~37B sejam ativados por token. Isso é hardware de data center. O build dinâmico de 1,58 bits da Unsloth é menor, cerca de 131 GB, mas ainda está muito além de uma única GPU de consumo.
 - Normalmente não. Para matemática do dia a dia, lógica e planejamento em várias etapas, um distill de 14B ou 32B costuma bastar. A diferença importa em problemas de nível de competição ou de fronteira (no AIME 2024 o distill de 14B marca 69,7% e o R1 completo 79,8%) e em tarefas que exigem conhecimen
@@ -323,6 +336,7 @@
 - [Tabela rápida de VRAM dos distills do DeepSeek-R1](/pt/prompt-bites/deepseek-r1-distill-vram-cheatsheet) — cada distill por quantização com VRAM e GPU mínima
 - [Requisitos de hardware local do DeepSeek-V3](/pt/prompt-bites/deepseek-v3-local-hardware-requirements) — por que o modelo de chat V3 671B também é inviável em casa
 - [O DeepSeek local resolve o problema dos dados da China?](/pt/local-llms/deepseek-local-china-data-privacy-2026) — o ângulo de privacidade de hospedar pesos abertos por conta própria
+- Publicado em 19/06/2026. Próxima revisão prevista para 19/06/2027.
 - Atualizado em 18/12/2026: adicionadas as notas publicadas pela DeepSeek para o R1 completo e os distills, o lançamento do DeepSeek-V4.1-Flash, a tag do Ollama do Llama-8B, quatro perguntas e uma lista de fontes.
 - **ينسخ التقطير سلوك التفكير لدى DeepSeek-R1 (سلسلة التفكير والتحقق الذاتي والتأمل) إلى نماذج أساسية أصغر من Qwen أو Llama، لكنه لا ينسخ القدرة الخام ولا اتساع النموذج الكامل بحجم 671B.** الفجوة صغيرة غالبًا في الرياضيات والمنطق محليًا، وحقيقية في المهام الأصعب والتي تتطلب معرفة واسعة.
 - R1 الكامل مقابل النماذج المقطّرة من DeepSeek: النتائج المنشورة
@@ -346,6 +360,7 @@
 - **يُظهر DeepSeek-R1-0528-Qwen3-8B أن قاعدة أقوى تقلّص فجوة التقطير: فهو مبني على Qwen3 8B مع تفكير من R1-0528 المُحدَّث، تذكر بطاقة نموذج DeepSeek أنه يحقق 86.0% في AIME 2024، أي نحو 10 نقاط فوق قاعدة Qwen3 8B.** الفئة نفسها من الحجم كالنسخة المقطّرة 8B الأصلية، مع تفكير أفضل بوضوح — لأن القاعدة أفض
 - الدرس عند اختيار نسخة مقطّرة: عند الطرف الصغير، فضّل النموذج ذا القاعدة الأقوى والأحدث على نسخة مقطّرة أقدم بالعدد نفسه من المعاملات. في هذه المقارنة، تهمّ القاعدة الأفضل أكثر من الحجم الخام.
 - **شغّل النسخ المقطّرة الست الأصلية من DeepSeek-R1 عند درجة حرارة 0.6 (0.5–0.7 آمن) بدون مطالبة نظام — ضع كل التعليمات في مطالبة المستخدم.** تحدد بطاقة نموذج DeepSeek هذا النطاق لدرجة الحرارة لمنع التكرار اللانهائي والمخرجات غير المتماسكة.
+- هذا هو الإعداد الذي توصي به DeepSeek لسلسلة R1 الأصلية؛ وتنطبق درجة الحرارة 0.6 على كل نماذج R1 ونسخه المقطّرة المعروضة هنا.
 - سلوك التفكير: سلسلة التفكير والتحقق الذاتي والتأمل. وهي أنماط لتوليد الـ tokens تنقلها المعايرة المُشرف عليها بموثوقية؛ وتذكر DeepSeek نسبة 55.5% في AIME 2024 للنسخة 7B.
 - يحتاج إلى نحو 376–404 GB من VRAM عند Q4 لأن كل معاملات الـ 671B يجب أن تكون مقيمة رغم تفعيل نحو 37B فقط لكل token. هذا عتاد مراكز البيانات. بناء Unsloth الديناميكي بدقة 1.58 بت أصغر، نحو 131 GB، لكنه لا يزال أكبر بكثير من بطاقة GPU استهلاكية واحدة.
 - عادةً لا. للرياضيات اليومية والمنطق والتخطيط متعدد الخطوات، تكفي غالبًا نسخة مقطّرة 14B أو 32B. تهمّ الفجوة في مسائل مستوى المسابقات أو المستوى المتقدم (في AIME 2024 تحقق نسخة 14B المقطّرة 69.7% وR1 الكامل 79.8%) وفي المهام التي تتطلب معرفة واسعة وحديثة.
@@ -371,6 +386,7 @@
 - [ورقة VRAM المرجعية للنسخ المقطّرة من DeepSeek-R1](/ar/prompt-bites/deepseek-r1-distill-vram-cheatsheet) — كل نسخة مقطّرة حسب التكميم مع VRAM وأدنى GPU
 - [متطلبات العتاد المحلي لـ DeepSeek-V3](/ar/prompt-bites/deepseek-v3-local-hardware-requirements) — لماذا نموذج المحادثة V3 671B أيضًا غير متاح في المنزل
 - [هل يحل DeepSeek المحلي مشكلة بيانات الصين؟](/ar/local-llms/deepseek-local-china-data-privacy-2026) — زاوية الخصوصية في الاستضافة الذاتية للأوزان المفتوحة
+- نُشر في 2026-06-19. المراجعة التالية مستحقة في 2027-06-19.
 - حُدّثت في 2026-12-18: أُضيفت نتائج DeepSeek المنشورة لـ R1 الكامل والنسخ المقطّرة، وإصدار DeepSeek-V4.1-Flash، ووسم Ollama لنسخة Llama-8B، وأربعة أسئلة وقائمة مصادر.
 - **증류는 DeepSeek-R1의 추론 행동(사고의 연쇄, 자기 검증, 반성)을 더 작은 Qwen 또는 Llama 베이스 모델에 복사하지만, 671B 모델의 원시 역량과 폭까지는 복사하지 못합니다.** 로컬 수학·논리에서는 격차가 대개 작고, 최고 난도나 폭넓은 지식 작업에서는 분명합니다.
 - 완전 R1과 DeepSeek 증류 모델의 공개 점수 비교
@@ -390,6 +406,7 @@
 - **DeepSeek-R1-0528-Qwen3-8B는 더 강한 베이스가 증류 격차를 줄임을 보여줍니다. 업데이트된 R1-0528의 추론을 갖춘 Qwen3 8B 위에 만들어져 DeepSeek 모델 카드에 따르면 AIME 2024에서 86.0%로, 베이스 Qwen3 8B보다 약 10점 높습니다.** 원래 8B 디스틸과 같은 크기 등급이면서도 추론이 확연히 더 낫습니다 — 베이스가 더 좋고 추론 소스가 더 새롭기 때문입니다.
 - 디스틸 선택의 교훈: 소형 영역에서는 같은 파라미터 수의 오래된 디스틸보다 더 강하고 새로운 베이스의 모델을 택하십시오. 이 비교에서는 원시 크기보다 더 나은 베이스가 더 중요합니다.
 - **원래의 여섯 DeepSeek-R1 디스틸을 온도 0.6(0.5–0.7이 안전)으로, 시스템 프롬프트 없이 실행하고 모든 지시는 사용자 프롬프트에 넣으십시오.** DeepSeek 모델 카드는 끝없는 반복과 일관성 없는 출력을 막기 위해 이 온도 범위를 제시합니다.
+- 이것은 DeepSeek가 원래 R1 시리즈에 권장하는 설정이며, 온도 0.6은 여기서 다루는 모든 R1 모델과 디스틸에 적용됩니다.
 - 추론 행동입니다: 사고의 연쇄, 자기 검증, 반성. 이들은 지도 파인튜닝이 안정적으로 이전하는 토큰 생성 패턴입니다. DeepSeek는 7B 디스틸의 AIME 2024 점수를 55.5%로 보고합니다.
 - 토큰당 약 37B만 활성화되더라도 671B 파라미터 전부가 상주해야 하므로 Q4에서 약 376–404 GB의 VRAM이 필요합니다. 이는 데이터센터 하드웨어입니다. Unsloth의 1.58비트 동적 빌드는 약 131 GB로 더 작지만 여전히 소비자용 GPU 한 장을 훨씬 넘어섭니다.
 - 대개 그렇지 않습니다. 일상 수학, 논리, 다단계 계획에는 대개 14B나 32B 디스틸로 충분합니다. 격차가 중요한 것은 경시 수준이나 최전선 문제(AIME 2024에서 14B 디스틸은 69.7%, 완전 R1은 79.8%)와 폭넓고 최신의 지식이 필요한 작업입니다.
@@ -410,9 +427,10 @@
 - [DeepSeek API 변경 로그](https://api-docs.deepseek.com/updates) — V4와 V4.1-Flash의 공개일 및 기존 API 이름 종료 공지.
 - [DeepSeek-V4.1-Flash 모델 카드](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash) — 최신 공개 모델의 구조, 파라미터 수, 라이선스.
 - [Unsloth DeepSeek-R1-GGUF 모델 카드](https://huggingface.co/unsloth/DeepSeek-R1-GGUF) — 완전 모델의 1.58비트 빌드 크기와 정확도 등급.
+- 2026-06-19 게시. 다음 검토 예정일 2027-06-19.
 - 2026-12-18 업데이트: DeepSeek가 공개한 완전 R1과 디스틸의 점수, DeepSeek-V4.1-Flash 공개, Llama-8B의 Ollama 태그, 네 가지 질문과 출처 목록을 추가했습니다.
 
-## 2026-12-18: justification for each removed or replaced line (290 lines; every one was replaced, none deleted)
+## 2026-12-18: justification for each removed or replaced line (306 lines; every one was replaced, none deleted)
 
 - en (old line 18): "dateModified: '2026-10-19'," — date bump: page content changed on 2026-12-18.
 - en (old line 23): "current_models_mentioned: ['DeepSeek-R1', 'DeepSeek-V3', 'DeepSeek-R1-…" — DeepSeek-V4.1-Flash added to the list; no model removed.
@@ -430,12 +448,14 @@
 - en (old line 190): "'**DeepSeek-R1-0528-Qwen3-8B shows that a stronger base shrinks the di…" — "leads open 8B models" had no source; replaced by the attributed 86.0% from DeepSeek's model card.
 - en (old line 191): "'The lesson for choosing a distill: at the small end, prefer the model…" — unsourced trend claim ("capability per gigabyte is rising faster") replaced by what this comparison shows.
 - en (old line 198): "'**Run every DeepSeek-R1 distill at temperature 0.6 (0.5–0.7 is safe) …" — failure thresholds (temperature near 0 / above 0.8) had no source; now only the reason given by DeepSeek's model card; "every distill: no system prompt" contradicted the R1-0528 exception; now the six original distills.
+- en (old line 202): "note: 'This is the configuration DeepSeek recommends for the original …" — "temperature 0.6 applies to every model on this page" was too wide (the page also names V3 and V4); now the R1 models and distills.
 - en (old line 209): "{ q: 'What exactly does distillation keep from the full R1?', a: 'The …" — removed the unsupported causal link between supervised fine-tuning and the 7B score.
 - en (old line 211): "{ q: 'Why can\'t I run the full 671B DeepSeek-R1 at home?', a: 'It nee…" — unverifiable "very slow / curiosity" wording replaced by the verifiable 131 GB size.
 - en (old line 212): "{ q: 'Does the gap matter for everyday use?', a: 'Usually not. For sch…" — "plenty for competition math" overstated: 14B scores 69.7% on AIME 2024 vs 79.8% for full R1; scores now stated.
 - en (old line 214): "{ q: 'Why is R1-0528-Qwen3-8B better than the original 8B distill?', a…" — "leads open 8B models" had no source; replaced by 86.0% from the model card.
 - en (old line 217): "{ q: 'Which Ollama tag is which DeepSeek-R1 distill?', a: 'The 1.5b, 7…" — answer extended with the existing Llama-8B tag; the Ollama 671b tag is R1-0528, not the original R1.
 - en (old line 218): "{ q: 'Is DeepSeek-R1 still DeepSeek\'s newest model?', a: 'No. DeepSee…" — answer extended with the V4.1-Flash release (DeepSeek model card); V4-Flash was retired on 2026-09-10 (DeepSeek changelog), so the current line is V4-Pro and V4.1-Flash.
+- en (old line 236): "'Published 2026-06-19. Next review due 2027-06-19 (annual freshness ti…" — internal freshness-tier jargon removed from reader text (it also called an annual page evergreen).
 - de (old line 254): "metaDescription: 'Das echte 671B-DeepSeek-R1 läuft nicht zu Hause — Si…" — rewritten to fit the 140-155 (Latin) / 70-110 (CJK) meta budget.
 - de (old line 257): "dateModified: '2026-10-19'," — date bump: page content changed on 2026-12-18.
 - de (old line 262): "current_models_mentioned: ['DeepSeek-R1', 'DeepSeek-V3', 'DeepSeek-R1-…" — DeepSeek-V4.1-Flash added to the list; no model removed.
@@ -447,6 +467,7 @@
 - de (old line 318): "'Zur Hardware-Realität dahinter, warum das vollständige Modell zu Haus…" — internal link pointed at the English page; now locale-prefixed.
 - de (old line 319): "'**Update — DeepSeeks aktuelle Generation ist DeepSeek-V4, nicht R1.**…" — V4-Flash was retired on 2026-09-10 (DeepSeek changelog), so the current line is V4-Pro and V4.1-Flash.
 - de (old line 338): "'Von Unsloth gibt es einen dynamischen 1,58-Bit-Build des vollständige…" — speed, "very slow" and 80 GB claims not found on the Unsloth model card or docs; replaced by size and "Fair" rating from the model card.
+- de (old line 345): "'**DeepSeek erzeugte rund 800.000 Reasoning-Beispiele mit dem vollstän…" — vague "Llama 3" made exact (3.1-8B and 3.3-70B); model name Math-1.5B keeps its dot.
 - de (old line 367): "{ 'Distill': 'DeepSeek-R1-Distill-Llama-8B', 'Basismodell': 'Llama-3.1…" — wrong fact: the Ollama library has the tag 8b-llama-distill-q4_K_M (4.9 GB).
 - de (old line 410): "'Schul- und Wettbewerbsmathematik, Logikrätsel, schrittweise Planung →…" — "a distill is plenty" for competition math overstated (14B 69.7% vs full 79.8% on AIME 2024).
 - de (old line 412): "'Kostenkontrolle gegenüber einer gehosteten API → ein lokales Distill …" — "removes per-token cost entirely" was wrong: no API fee, but hardware and electricity cost money.
@@ -454,6 +475,7 @@
 - de (old line 429): "'**DeepSeek-R1-0528-Qwen3-8B zeigt, dass eine stärkere Basis die Disti…" — "leads open 8B models" had no source; replaced by the attributed 86.0% from DeepSeek's model card.
 - de (old line 430): "'Die Lehre für die Wahl eines Distills: Bevorzugen Sie am kleinen Ende…" — unsourced trend claim ("capability per gigabyte is rising faster") replaced by what this comparison shows.
 - de (old line 437): "'**Führen Sie jedes DeepSeek-R1-Distill mit Temperatur 0,6 (0,5–0,7 is…" — failure thresholds (temperature near 0 / above 0.8) had no source; now only the reason given by DeepSeek's model card; "every distill: no system prompt" contradicted the R1-0528 exception; now the six original distills.
+- de (old line 441): "note: 'Dies ist die von DeepSeek empfohlene Konfiguration für die ursp…" — "temperature 0.6 applies to every model on this page" was too wide (the page also names V3 and V4); now the R1 models and distills.
 - de (old line 448): "{ q: 'Was genau behält die Distillation vom vollständigen R1?', a: 'Da…" — removed the unsupported causal link between supervised fine-tuning and the 7B score.
 - de (old line 450): "{ q: 'Warum kann ich das vollständige 671B-DeepSeek-R1 nicht zu Hause …" — unverifiable "very slow / curiosity" wording replaced by the verifiable 131 GB size.
 - de (old line 451): "{ q: 'Zählt die Lücke im Alltag?', a: 'Meist nicht. Für Schul- und Wet…" — "plenty for competition math" overstated: 14B scores 69.7% on AIME 2024 vs 79.8% for full R1; scores now stated.
@@ -465,6 +487,7 @@
 - de (old line 466): "'[DeepSeek-R1-Distill VRAM-Spickzettel](/prompt-bites/deepseek-r1-dist…" — internal link pointed at the English page; now locale-prefixed, text unchanged.
 - de (old line 467): "'[DeepSeek-V3 Lokale Hardware-Anforderungen](/prompt-bites/deepseek-v3…" — internal link pointed at the English page; now locale-prefixed, text unchanged.
 - de (old line 468): "'[Löst lokales DeepSeek das China-Datenproblem?](/local-llms/deepseek-…" — internal link pointed at the English page; now locale-prefixed, text unchanged.
+- de (old line 475): "'Veröffentlicht am 19.06.2026. Nächste Überprüfung fällig am 19.06.202…" — internal freshness-tier jargon removed from reader text (it also called an annual page evergreen).
 - fr (old line 493): "metaDescription: 'Impossible de faire tourner le vrai DeepSeek-R1 671B…" — rewritten to fit the 140-155 (Latin) / 70-110 (CJK) meta budget.
 - fr (old line 496): "dateModified: '2026-10-19'," — date bump: page content changed on 2026-12-18.
 - fr (old line 501): "current_models_mentioned: ['DeepSeek-R1', 'DeepSeek-V3', 'DeepSeek-R1-…" — DeepSeek-V4.1-Flash added to the list; no model removed.
@@ -493,7 +516,7 @@
 - fr (old line 674): "title: 'Astuce config : température 0.6 et pas de prompt système'," — decimal comma as the language requires.
 - fr (old line 676): "'**Exécutez chaque distill DeepSeek-R1 à une température de 0.6 (0.5–0…" — failure thresholds (temperature near 0 / above 0.8) had no source; now only the reason given by DeepSeek's model card; "every distill: no system prompt" contradicted the R1-0528 exception; now the six original distills; decimal comma as the language requires.
 - fr (old line 678): "'**Exception : DeepSeek-R1-0528-Qwen3-8B accepte un prompt système.** …" — decimal comma as the language requires.
-- fr (old line 680): "note: 'C\'est la configuration recommandée par DeepSeek pour la série …" — decimal comma as the language requires.
+- fr (old line 680): "note: 'C\'est la configuration recommandée par DeepSeek pour la série …" — "temperature 0.6 applies to every model on this page" was too wide (the page also names V3 and V4); now the R1 models and distills; decimal comma as the language requires.
 - fr (old line 687): "{ q: 'Que conserve exactement la distillation du R1 complet ?', a: 'Le…" — removed the unsupported causal link between supervised fine-tuning and the 7B score; decimal comma as the language requires.
 - fr (old line 689): "{ q: 'Pourquoi ne puis-je pas exécuter le DeepSeek-R1 671B complet che…" — unverifiable "very slow / curiosity" wording replaced by the verifiable 131 GB size; decimal comma as the language requires.
 - fr (old line 690): "{ q: 'L\'écart compte-t-il pour un usage quotidien ?', a: 'Généralemen…" — "plenty for competition math" overstated: 14B scores 69.7% on AIME 2024 vs 79.8% for full R1; scores now stated.
@@ -506,6 +529,7 @@
 - fr (old line 705): "'[Aide-mémoire VRAM des distills DeepSeek-R1](/prompt-bites/deepseek-r…" — internal link pointed at the English page; now locale-prefixed, text unchanged.
 - fr (old line 706): "'[Configuration matérielle locale de DeepSeek-V3](/prompt-bites/deepse…" — internal link pointed at the English page; now locale-prefixed, text unchanged.
 - fr (old line 707): "'[DeepSeek local résout-il le problème des données chinoises ?](/local…" — internal link pointed at the English page; now locale-prefixed, text unchanged.
+- fr (old line 714): "'Publié le 19/06/2026. Prochaine révision prévue le 19/06/2027 (palier…" — internal freshness-tier jargon removed from reader text (it also called an annual page evergreen).
 - ja (old line 731): "intro: '本物の671BのDeepSeek-R1を自宅で動かすことはできません。動かせるのは、Qwen2.5またはLlama 3をベー…" — ja intro said "Llama 3"; the 70B distill is based on 3.3 and the 8B on 3.1.
 - ja (old line 735): "dateModified: '2026-10-19'," — date bump: page content changed on 2026-12-18.
 - ja (old line 740): "current_models_mentioned: ['DeepSeek-R1', 'DeepSeek-V3', 'DeepSeek-R1-…" — DeepSeek-V4.1-Flash added to the list; no model removed.
@@ -528,6 +552,7 @@
 - ja (old line 907): "'**DeepSeek-R1-0528-Qwen3-8Bは、より強いベースが蒸留のギャップを縮めることを示します。更新版R1-0528の推論…" — "leads open 8B models" had no source; replaced by the attributed 86.0% from DeepSeek's model card.
 - ja (old line 908): "'蒸留版を選ぶ際の教訓：小型側では、同じパラメータ数の古い蒸留版よりも、より強く新しいベースのモデルを優先してください。ギガバイトあたりの能…" — unsourced trend claim ("capability per gigabyte is rising faster") replaced by what this comparison shows.
 - ja (old line 915): "'**すべてのDeepSeek-R1蒸留版を温度0.6（0.5–0.7が安全）、システムプロンプトなしで実行し、すべての指示をユーザープロン…" — failure thresholds (temperature near 0 / above 0.8) had no source; now only the reason given by DeepSeek's model card; "every distill: no system prompt" contradicted the R1-0528 exception; now the six original distills.
+- ja (old line 919): "note: 'これはDeepSeekが元のR1シリーズに推奨する設定です。温度0.6はこのページのすべてのモデルに適用されます。'," — "temperature 0.6 applies to every model on this page" was too wide (the page also names V3 and V4); now the R1 models and distills.
 - ja (old line 925): "{ q: 'DeepSeek-R1蒸留版は、DeepSeek-R1の単に小さいだけの同じモデルですか？', a: 'いいえ。蒸留版は、R1の…" — vague "Llama 3" made exact: the distills use Llama 3.1 (8B) and 3.3 (70B).
 - ja (old line 926): "{ q: '蒸留は完全版R1から正確に何を保持しますか？', a: '推論の振る舞いです：思考の連鎖、自己検証、再考。これらは教師ありファイ…" — removed the unsupported causal link between supervised fine-tuning and the 7B score.
 - ja (old line 928): "{ q: 'なぜ完全な671BのDeepSeek-R1を自宅で動かせないのですか？', a: 'トークンあたり約37Bしか活性化しなくても6…" — unverifiable "very slow / curiosity" wording replaced by the verifiable 131 GB size.
@@ -540,6 +565,7 @@
 - ja (old line 944): "'[DeepSeek-R1蒸留版VRAMチートシート](/prompt-bites/deepseek-r1-distill-vram-che…" — internal link pointed at the English page; now locale-prefixed, text unchanged.
 - ja (old line 945): "'[DeepSeek-V3 ローカルハードウェア要件](/prompt-bites/deepseek-v3-local-hardware-r…" — internal link pointed at the English page; now locale-prefixed, text unchanged.
 - ja (old line 946): "'[ローカルのDeepSeekは中国データ問題を解決するか？](/local-llms/deepseek-local-china-data-…" — internal link pointed at the English page; now locale-prefixed, text unchanged.
+- ja (old line 953): "'2026-06-19公開。次回レビュー予定は2027-06-19（年次のフレッシュネス階層 — 年に紐づくモデル事実を含む不変の解説）。'…" — internal freshness-tier jargon removed from reader text (it also called an annual page evergreen).
 - zh (old line 971): "metaDescription: '你无法在家运行真正的 671B DeepSeek-R1，运行的是蒸馏版。本文准确说明蒸馏保留什么、失去什…" — rewritten to fit the 140-155 (Latin) / 70-110 (CJK) meta budget.
 - zh (old line 974): "dateModified: '2026-10-19'," — date bump: page content changed on 2026-12-18.
 - zh (old line 979): "current_models_mentioned: ['DeepSeek-R1', 'DeepSeek-V3', 'DeepSeek-R1-…" — DeepSeek-V4.1-Flash added to the list; no model removed.
@@ -558,6 +584,7 @@
 - zh (old line 1146): "'**DeepSeek-R1-0528-Qwen3-8B 表明更强的基座会缩小蒸馏差距：它构建于 Qwen3 8B 之上，采用更新版 R1-…" — "leads open 8B models" had no source; replaced by the attributed 86.0% from DeepSeek's model card.
 - zh (old line 1147): "'选择蒸馏版的启示：在小模型这一端，宁选基座更强、更新的模型，也不选同等参数量的较旧蒸馏版。每 GB 的能力，靠更好的基座提升得比靠纯尺寸更…" — unsourced trend claim ("capability per gigabyte is rising faster") replaced by what this comparison shows.
 - zh (old line 1154): "'**每个 DeepSeek-R1 蒸馏版都应在温度 0.6（0.5–0.7 安全）、不带系统提示词的情况下运行——把所有指令放进用户提示词…" — failure thresholds (temperature near 0 / above 0.8) had no source; now only the reason given by DeepSeek's model card; "every distill: no system prompt" contradicted the R1-0528 exception; now the six original distills.
+- zh (old line 1158): "note: '这是 DeepSeek 为原始 R1 系列推荐的配置；温度 0.6 适用于本页的每个模型。'," — "temperature 0.6 applies to every model on this page" was too wide (the page also names V3 and V4); now the R1 models and distills.
 - zh (old line 1165): "{ q: '蒸馏究竟从完整 R1 保留了什么？', a: '推理行为：思维链、自我验证和反思。这些是监督微调能可靠迁移的 token 生成模…" — removed the unsupported causal link between supervised fine-tuning and the 7B score.
 - zh (old line 1167): "{ q: '为什么我不能在家运行完整的 671B DeepSeek-R1？', a: '它在 Q4 下需要约 376–404 GB 显存，因…" — unverifiable "very slow / curiosity" wording replaced by the verifiable 131 GB size.
 - zh (old line 1168): "{ q: '差距对日常使用重要吗？', a: '通常不重要。对中小学和竞赛数学、逻辑和多步规划，14B 或 32B 蒸馏版足够。差距重要的是…" — "plenty for competition math" overstated: 14B scores 69.7% on AIME 2024 vs 79.8% for full R1; scores now stated.
@@ -569,6 +596,7 @@
 - zh (old line 1183): "'[DeepSeek-R1 蒸馏版显存速查表](/prompt-bites/deepseek-r1-distill-vram-cheatsh…" — internal link pointed at the English page; now locale-prefixed, text unchanged.
 - zh (old line 1184): "'[DeepSeek-V3 本地硬件要求](/prompt-bites/deepseek-v3-local-hardware-require…" — internal link pointed at the English page; now locale-prefixed, text unchanged.
 - zh (old line 1185): "'[本地 DeepSeek 能解决中国数据问题吗？](/local-llms/deepseek-local-china-data-priva…" — internal link pointed at the English page; now locale-prefixed, text unchanged.
+- zh (old line 1192): "'2026-06-19 发布。下次复查时间 2027-06-19（年度新鲜度档位——含按年份锚定的模型事实的长效解析）。'," — internal freshness-tier jargon removed from reader text (it also called an annual page evergreen).
 - es (old line 1210): "metaDescription: 'No puedes ejecutar el DeepSeek-R1 671B real en casa:…" — rewritten to fit the 140-155 (Latin) / 70-110 (CJK) meta budget.
 - es (old line 1213): "dateModified: '2026-10-19'," — date bump: page content changed on 2026-12-18.
 - es (old line 1218): "current_models_mentioned: ['DeepSeek-R1', 'DeepSeek-V3', 'DeepSeek-R1-…" — DeepSeek-V4.1-Flash added to the list; no model removed.
@@ -598,7 +626,7 @@
 - es (old line 1391): "title: 'Consejo de config: temperatura 0.6 y sin prompt de sistema'," — decimal comma as the language requires.
 - es (old line 1393): "'**Ejecuta cada distill de DeepSeek-R1 a temperatura 0.6 (0.5–0.7 es s…" — failure thresholds (temperature near 0 / above 0.8) had no source; now only the reason given by DeepSeek's model card; "every distill: no system prompt" contradicted the R1-0528 exception; now the six original distills; decimal comma as the language requires.
 - es (old line 1395): "'**Excepción: DeepSeek-R1-0528-Qwen3-8B admite un prompt de sistema.**…" — decimal comma as the language requires.
-- es (old line 1397): "note: 'Esta es la configuración que DeepSeek recomienda para la serie …" — decimal comma as the language requires.
+- es (old line 1397): "note: 'Esta es la configuración que DeepSeek recomienda para la serie …" — "temperature 0.6 applies to every model on this page" was too wide (the page also names V3 and V4); now the R1 models and distills; decimal comma as the language requires.
 - es (old line 1404): "{ q: '¿Qué conserva exactamente la destilación del R1 completo?', a: '…" — removed the unsupported causal link between supervised fine-tuning and the 7B score; decimal comma as the language requires.
 - es (old line 1406): "{ q: '¿Por qué no puedo ejecutar el DeepSeek-R1 671B completo en casa?…" — unverifiable "very slow / curiosity" wording replaced by the verifiable 131 GB size; decimal comma as the language requires.
 - es (old line 1407): "{ q: '¿Importa la brecha para el uso cotidiano?', a: 'Normalmente no. …" — "plenty for competition math" overstated: 14B scores 69.7% on AIME 2024 vs 79.8% for full R1; scores now stated.
@@ -611,6 +639,7 @@
 - es (old line 1422): "'[Chuleta de VRAM de los distills de DeepSeek-R1](/prompt-bites/deepse…" — internal link pointed at the English page; now locale-prefixed, text unchanged.
 - es (old line 1423): "'[Requisitos de hardware local de DeepSeek-V3](/prompt-bites/deepseek-…" — internal link pointed at the English page; now locale-prefixed, text unchanged.
 - es (old line 1424): "'[¿Resuelve el DeepSeek local el problema de los datos de China?](/loc…" — internal link pointed at the English page; now locale-prefixed, text unchanged.
+- es (old line 1431): "'Publicado el 19-06-2026. Próxima revisión prevista para el 19-06-2027…" — internal freshness-tier jargon removed from reader text (it also called an annual page evergreen).
 - pt (old line 1447): "seoTitle: 'DeepSeek-R1 vs distills 2026: o que você perde'," — pt title brought in line with the H1 and into the 48-58 budget.
 - pt (old line 1449): "metaDescription: 'Você não consegue rodar o DeepSeek-R1 671B real em c…" — rewritten to fit the 140-155 (Latin) / 70-110 (CJK) meta budget.
 - pt (old line 1452): "dateModified: '2026-10-19'," — date bump: page content changed on 2026-12-18.
@@ -641,7 +670,7 @@
 - pt (old line 1630): "title: 'Dica de config: temperatura 0.6 e sem prompt de sistema'," — decimal comma as the language requires.
 - pt (old line 1632): "'**Rode cada distill do DeepSeek-R1 em temperatura 0.6 (0.5–0.7 é segu…" — failure thresholds (temperature near 0 / above 0.8) had no source; now only the reason given by DeepSeek's model card; "every distill: no system prompt" contradicted the R1-0528 exception; now the six original distills; decimal comma as the language requires.
 - pt (old line 1634): "'**Exceção: o DeepSeek-R1-0528-Qwen3-8B aceita prompt de sistema.** O …" — decimal comma as the language requires.
-- pt (old line 1636): "note: 'Esta é a configuração que a DeepSeek recomenda para a série R1 …" — decimal comma as the language requires.
+- pt (old line 1636): "note: 'Esta é a configuração que a DeepSeek recomenda para a série R1 …" — "temperature 0.6 applies to every model on this page" was too wide (the page also names V3 and V4); now the R1 models and distills; decimal comma as the language requires.
 - pt (old line 1643): "{ q: 'O que exatamente a destilação mantém do R1 completo?', a: 'O com…" — removed the unsupported causal link between supervised fine-tuning and the 7B score; decimal comma as the language requires.
 - pt (old line 1645): "{ q: 'Por que não consigo rodar o DeepSeek-R1 671B completo em casa?',…" — unverifiable "very slow / curiosity" wording replaced by the verifiable 131 GB size; decimal comma as the language requires.
 - pt (old line 1646): "{ q: 'A diferença importa para o uso cotidiano?', a: 'Normalmente não.…" — "plenty for competition math" overstated: 14B scores 69.7% on AIME 2024 vs 79.8% for full R1; scores now stated.
@@ -654,6 +683,7 @@
 - pt (old line 1661): "'[Tabela rápida de VRAM dos distills do DeepSeek-R1](/prompt-bites/dee…" — internal link pointed at the English page; now locale-prefixed, text unchanged.
 - pt (old line 1662): "'[Requisitos de hardware local do DeepSeek-V3](/prompt-bites/deepseek-…" — internal link pointed at the English page; now locale-prefixed, text unchanged.
 - pt (old line 1663): "'[O DeepSeek local resolve o problema dos dados da China?](/local-llms…" — internal link pointed at the English page; now locale-prefixed, text unchanged.
+- pt (old line 1670): "'Publicado em 19/06/2026. Próxima revisão prevista para 19/06/2027 (ní…" — internal freshness-tier jargon removed from reader text (it also called an annual page evergreen).
 - ar (old line 1691): "dateModified: '2026-10-19'," — date bump: page content changed on 2026-12-18.
 - ar (old line 1696): "current_models_mentioned: ['DeepSeek-R1', 'DeepSeek-V3', 'DeepSeek-R1-…" — DeepSeek-V4.1-Flash added to the list; no model removed.
 - ar (old line 1699): "leadAnswerBlock: '**ينسخ التقطير سلوك التفكير لـ DeepSeek-R1 — سلسلة ا…" — lead trimmed for the 25-50 word above-fold limit; same claim, adds the small-gap/hard-task distinction.
@@ -672,6 +702,7 @@
 - ar (old line 1863): "'**يُظهر DeepSeek-R1-0528-Qwen3-8B أن قاعدة أقوى تقلّص فجوة التقطير: ف…" — "leads open 8B models" had no source; replaced by the attributed 86.0% from DeepSeek's model card.
 - ar (old line 1864): "'الدرس عند اختيار نسخة مقطّرة: عند الطرف الصغير، فضّل النموذج ذا القاع…" — unsourced trend claim ("capability per gigabyte is rising faster") replaced by what this comparison shows.
 - ar (old line 1871): "'**شغّل كل نسخة مقطّرة من DeepSeek-R1 عند درجة حرارة 0.6 (0.5–0.7 آمن)…" — failure thresholds (temperature near 0 / above 0.8) had no source; now only the reason given by DeepSeek's model card; "every distill: no system prompt" contradicted the R1-0528 exception; now the six original distills.
+- ar (old line 1875): "note: 'هذا هو الإعداد الذي توصي به DeepSeek لسلسلة R1 الأصلية؛ وتنطبق …" — "temperature 0.6 applies to every model on this page" was too wide (the page also names V3 and V4); now the R1 models and distills.
 - ar (old line 1882): "{ q: 'ما الذي يحتفظ به التقطير بالضبط من R1 الكامل؟', a: 'سلوك التفكير…" — removed the unsupported causal link between supervised fine-tuning and the 7B score.
 - ar (old line 1884): "{ q: 'لماذا لا أستطيع تشغيل DeepSeek-R1 الكامل 671B في المنزل؟', a: 'ي…" — unverifiable "very slow / curiosity" wording replaced by the verifiable 131 GB size.
 - ar (old line 1885): "{ q: 'هل تهمّ الفجوة للاستخدام اليومي؟', a: 'عادةً لا. للرياضيات المدر…" — "plenty for competition math" overstated: 14B scores 69.7% on AIME 2024 vs 79.8% for full R1; scores now stated.
@@ -683,6 +714,7 @@
 - ar (old line 1900): "'[ورقة VRAM المرجعية للنسخ المقطّرة من DeepSeek-R1](/prompt-bites/deep…" — internal link pointed at the English page; now locale-prefixed, text unchanged.
 - ar (old line 1901): "'[متطلبات العتاد المحلي لـ DeepSeek-V3](/prompt-bites/deepseek-v3-loca…" — internal link pointed at the English page; now locale-prefixed, text unchanged.
 - ar (old line 1902): "'[هل يحل DeepSeek المحلي مشكلة بيانات الصين؟](/local-llms/deepseek-loc…" — internal link pointed at the English page; now locale-prefixed, text unchanged.
+- ar (old line 1909): "'نُشر في 2026-06-19. المراجعة التالية مستحقة في 2027-06-19 (مستوى تحدي…" — internal freshness-tier jargon removed from reader text (it also called an annual page evergreen).
 - ko (old line 1930): "dateModified: '2026-10-19'," — date bump: page content changed on 2026-12-18.
 - ko (old line 1935): "current_models_mentioned: ['DeepSeek-R1', 'DeepSeek-V3', 'DeepSeek-R1-…" — DeepSeek-V4.1-Flash added to the list; no model removed.
 - ko (old line 1938): "leadAnswerBlock: '**증류는 DeepSeek-R1의 추론 행동(사고의 연쇄, 자기 검증, 반성)을 작은 Qwen…" — lead trimmed for the 25-50 word above-fold limit; same claim, adds the small-gap/hard-task distinction.
@@ -698,9 +730,11 @@
 - ko (old line 2102): "'**DeepSeek-R1-0528-Qwen3-8B는 더 강한 베이스가 증류 격차를 줄임을 보여줍니다. 업데이트된 R1-052…" — "leads open 8B models" had no source; replaced by the attributed 86.0% from DeepSeek's model card.
 - ko (old line 2103): "'디스틸 선택의 교훈: 소형 영역에서는 같은 파라미터 수의 오래된 디스틸보다 더 강하고 새로운 베이스의 모델을 택하십시오. 기…" — unsourced trend claim ("capability per gigabyte is rising faster") replaced by what this comparison shows.
 - ko (old line 2110): "'**모든 DeepSeek-R1 디스틸을 온도 0.6(0.5–0.7이 안전)으로, 시스템 프롬프트 없이 실행하고 모든 지시는 …" — failure thresholds (temperature near 0 / above 0.8) had no source; now only the reason given by DeepSeek's model card; "every distill: no system prompt" contradicted the R1-0528 exception; now the six original distills.
+- ko (old line 2114): "note: '이것은 DeepSeek가 원래 R1 시리즈에 권장하는 설정이며, 온도 0.6은 이 페이지의 모든 모델에 적용됩니다…" — "temperature 0.6 applies to every model on this page" was too wide (the page also names V3 and V4); now the R1 models and distills.
 - ko (old line 2121): "{ q: '증류는 완전한 R1에서 정확히 무엇을 유지합니까?', a: '추론 행동입니다: 사고의 연쇄, 자기 검증, 반성. 이…" — removed the unsupported causal link between supervised fine-tuning and the 7B score.
 - ko (old line 2123): "{ q: '완전한 671B DeepSeek-R1을 집에서 실행할 수 없는 이유는?', a: '토큰당 약 37B만 활성화되더라도…" — unverifiable "very slow / curiosity" wording replaced by the verifiable 131 GB size.
 - ko (old line 2124): "{ q: '격차가 일상적인 사용에 중요합니까?', a: '대개 그렇지 않습니다. 학교·경시 수학, 논리, 다단계 계획에는 14…" — "plenty for competition math" overstated: 14B scores 69.7% on AIME 2024 vs 79.8% for full R1; scores now stated.
 - ko (old line 2126): "{ q: 'R1-0528-Qwen3-8B가 원래 8B 디스틸보다 나은 이유는?', a: '더 강한 Qwen3 8B 베이스와 업…" — "leads open 8B models" had no source; replaced by 86.0% from the model card.
 - ko (old line 2129): "{ q: 'Ollama의 어떤 태그가 어떤 DeepSeek-R1 디스틸입니까?', a: '1.5b, 7b, 14b, 32b, …" — answer extended with the existing Llama-8B tag; the Ollama 671b tag is R1-0528, not the original R1.
 - ko (old line 2130): "{ q: 'DeepSeek-R1은 여전히 DeepSeek의 최신 모델입니까?', a: '아닙니다. DeepSeek의 현재 세대…" — answer extended with the V4.1-Flash release (DeepSeek model card); V4-Flash was retired on 2026-09-10 (DeepSeek changelog), so the current line is V4-Pro and V4.1-Flash.
+- ko (old line 2148): "'2026-06-19 게시. 다음 검토 예정일 2027-06-19(연간 신선도 등급 — 연도에 고정된 모델 사실을 담은 지속형…" — internal freshness-tier jargon removed from reader text (it also called an annual page evergreen).
