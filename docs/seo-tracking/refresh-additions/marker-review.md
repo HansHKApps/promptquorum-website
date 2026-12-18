@@ -38,10 +38,12 @@
 - from marker.converters.pdf import PdfConverter\nfrom marker.models import create_model_dict\nfrom marker.output import text_from_rendered\n\nconvert = PdfConverter(artifact_dict=create_model_dict())\nmarkdown, _, images = text_from_rendered(convert("report.pdf"))
 - Datalab's [privacy policy](https://www.datalab.to/terms/privacy) (effective ${formatDisplayDate('2026-06-30', 'en')}) says that without a Data Processing Agreement you must not submit personal data to its services, and that documents sent to the public Playground are stored and used for training wit
 - **Datalab API (hosted):** the [pricing page](https://www.datalab.to/pricing) lists a free plan with a one-time credit ($10 at signup plus $10 with a card on a work email, $5 plus $5 on a personal one), paid plans at $25 and $400 a month, and conversion from $0.50 to $10 per 1,000 pages (checked ${fo
+- This is not legal advice; ask a lawyer whether the weights licence permits your use.
 - Both convert PDFs to Markdown and JSON locally. Marker reads with Indra ONNX or Surya models, depending on the mode, and focuses on clean Markdown output; Docling (MIT, IBM) has a documented MCP server (separate docling-mcp package) so AI assistants can call it directly, and outputs additional forma
 - No. `fast` and `no_ocr` modes run on the CPU without a model server. A GPU is used by default for `balanced` mode, and `vllm` mode needs one for practical use.
 - Run `pip install marker-pdf` in a Python 3.10+ environment, or `pip install marker-pdf[full]` for PPTX, DOCX, XLSX, HTML and EPUB. `fast` mode needs no model server; `balanced` and `vllm` modes start a local Surya server, which needs Docker on NVIDIA GPUs or llama.cpp elsewhere.
 - Yes. `fast` mode runs OCR with Indra ONNX models on the CPU; `balanced` and `vllm` modes send scanned pages to the Surya 2.5 vision model.
+- The Marker README does not mention an MCP server, so none is documented. If you need a documented local AI assistant integration, consider Docling, which lists one.
 - Datalab develops Marker and offers a hosted API. It processes documents in the cloud. Its pricing page lists a one-time signup credit and then per-page billing; see [datalab.to/pricing](https://www.datalab.to/pricing) for current terms.
 - Yes. Tables are formatted in the Markdown output, and `TableConverter` can extract only the tables from a file.
 - There is no desktop app, but the package includes a web viewer: run `marker_gui --port 8000` and open it in your browser. It shows layout blocks, reading order and the converted output.
@@ -49,6 +51,8 @@
 - Create a `PdfConverter` with the models from `create_model_dict()`, call it on a file path and pass the result to `text_from_rendered`. The usage section above shows the code.
 - Local conversion processes documents on your machine once the model weights are downloaded. Content can leave it if you use `--use_llm` with a cloud provider, the hosted Datalab API or the public Playground.
 - v2.2.1: the changelog dates it ${formatDisplayDate('2026-11-27', 'en')} and the GitHub release is dated ${formatDisplayDate('2026-12-07', 'en')}. The last upstream update was ${formatDisplayDate('2026-12-17', 'en')}; checked ${formatDisplayDate('2026-12-18', 'en')}.
+- How do I convert a PDF to MD with marker_single?
+- Run `marker_single report.pdf --output_format markdown --output_dir out/`. The command writes a .md file and any extracted images; add `--mode fast` to use the CPU without a model server, or `--page_range` to limit the pages.
 - [github.com/datalab-to/marker](https://github.com/datalab-to/marker): README, changelog, releases and MODEL_LICENSE, read ${formatDisplayDate('2026-12-18', 'en')}.
 - [pypi.org/project/marker-pdf](https://pypi.org/project/marker-pdf/): package versions and dependencies, read ${formatDisplayDate('2026-12-18', 'en')}.
 - [datalab.to/pricing](https://www.datalab.to/pricing): hosted API plans, read ${formatDisplayDate('2026-12-18', 'en')}.
@@ -91,10 +95,12 @@
 - from marker.converters.pdf import PdfConverter\nfrom marker.models import create_model_dict\nfrom marker.output import text_from_rendered\n\nconvert = PdfConverter(artifact_dict=create_model_dict())\nmarkdown, _, images = text_from_rendered(convert("report.pdf"))
 - Laut der [Datenschutzerklärung von Datalab](https://www.datalab.to/terms/privacy) (gültig ab ${formatDisplayDate('2026-06-30', 'de')}) dürfen ohne Auftragsverarbeitungsvertrag (DPA) keine personenbezogenen Daten an die Dienste übermittelt werden; im öffentlichen Playground hochgeladene Dokumente wer
 - **Datalab-API (gehostet):** Die [Preisseite](https://www.datalab.to/pricing) nennt einen Gratisplan mit einmaligem Guthaben (10 USD bei der Anmeldung plus 10 USD mit Karte bei Firmen-E-Mail, 5 plus 5 USD bei privater), Bezahlpläne für 25 und 400 USD pro Monat sowie Konvertierung für 0,50 bis 10 USD 
+- Dies ist keine Rechtsberatung; lassen Sie anwaltlich prüfen, ob die Lizenz der Modellgewichte Ihre Nutzung erlaubt.
 - Beide konvertieren PDFs lokal zu Markdown und JSON. Marker liest je nach Modus mit Indra-ONNX- oder Surya-Modellen und zielt auf sauberes Markdown; Docling (IBM, MIT) hat einen dokumentierten MCP-Server (separates Paket docling-mcp) und bietet mehr Ausgabeformate.
 - Nein. Die Modi `fast` und `no_ocr` laufen ohne Modellserver auf der CPU. Eine GPU wird standardmäßig für `balanced` genutzt; der Modus `vllm` ist praktisch auf eine GPU angewiesen.
 - `pip install marker-pdf` in einer Umgebung mit Python 3.10+ ausführen, für PPTX, DOCX, XLSX, HTML und EPUB `pip install marker-pdf[full]`. Der Modus `fast` braucht keinen Modellserver; `balanced` und `vllm` starten einen lokalen Surya-Server, der auf NVIDIA-GPUs Docker und sonst llama.cpp benötigt.
 - Ja. Im Modus `fast` läuft die OCR mit Indra-ONNX-Modellen auf der CPU; `balanced` und `vllm` geben gescannte Seiten an das Vision-Modell Surya 2.5.
+- Die Marker-README erwähnt keinen MCP-Server, daher ist keiner dokumentiert. Wenn Sie eine dokumentierte Anbindung an lokale KI-Assistenten brauchen, prüfen Sie Docling, das eine nennt.
 - Datalab entwickelt Marker und bietet eine gehostete API an, die Dokumente in der Cloud verarbeitet. Die Preisseite nennt ein einmaliges Startguthaben und danach Abrechnung pro Seite; aktuelle Bedingungen unter [datalab.to/pricing](https://www.datalab.to/pricing).
 - Bei lokaler Nutzung verarbeitet Marker Dokumente standardmäßig auf dem eigenen System, was die Datenschutz-Dokumentation vereinfachen kann. Für die gehostete API sagt die Datenschutzerklärung von Datalab, dass personenbezogene Daten ohne Auftragsverarbeitungsvertrag (DPA) nicht übermittelt werden dü
 - Hat Marker eine grafische Oberfläche?
@@ -108,6 +114,8 @@
 - v2.2.1: im Changelog auf den ${formatDisplayDate('2026-11-27', 'de')} datiert, als GitHub-Release auf den ${formatDisplayDate('2026-12-07', 'de')}. Letztes Upstream-Update: ${formatDisplayDate('2026-12-17', 'de')}; geprüft am ${formatDisplayDate('2026-12-18', 'de')}.
 - Für mittelständische Unternehmen kann der lokale Betrieb sinnvoll sein: Bei lokalem Betrieb ohne --use_llm werden Dokumente standardmäßig auf dem eigenen System verarbeitet, und es fallen keine API-Gebühren an. Prüfen Sie vorab die Lizenz der Modellgewichte: Oberhalb von 5 Mio. USD Vorjahresumsatz o
 - Marker erzeugt sauberes Markdown mit Layout-Erhalt und nutzt je nach Modus Indra-ONNX- oder Surya-Modelle für die OCR. Unstructured gibt JSON-Elemente aus und unterstützt ein breiteres Formatspektrum (inkl. E-Mails), benötigt aber typischerweise Tesseract und Poppler für lokale OCR und PDF-Verarbeit
+- Wie wandle ich ein PDF mit marker_single in MD um?
+- Führen Sie `marker_single bericht.pdf --output_format markdown --output_dir ausgabe/` aus. Der Befehl schreibt eine .md-Datei samt extrahierter Bilder; mit `--mode fast` läuft er ohne Modellserver auf der CPU, `--page_range` begrenzt die Seiten.
 - [github.com/datalab-to/marker](https://github.com/datalab-to/marker): README, Changelog, Releases und MODEL_LICENSE, gelesen am ${formatDisplayDate('2026-12-18', 'de')}.
 - [pypi.org/project/marker-pdf](https://pypi.org/project/marker-pdf/): Paketversionen und Abhängigkeiten, gelesen am ${formatDisplayDate('2026-12-18', 'de')}.
 - [datalab.to/pricing](https://www.datalab.to/pricing): Tarife der gehosteten API, gelesen am ${formatDisplayDate('2026-12-18', 'de')}.
@@ -151,10 +159,12 @@
 - from marker.converters.pdf import PdfConverter\nfrom marker.models import create_model_dict\nfrom marker.output import text_from_rendered\n\nconvert = PdfConverter(artifact_dict=create_model_dict())\nmarkdown, _, images = text_from_rendered(convert("report.pdf"))
 - La [politique de confidentialité de Datalab](https://www.datalab.to/terms/privacy) (en vigueur depuis le ${formatDisplayDate('2026-06-30', 'fr')}) indique que, sans accord de traitement des données (DPA), vous ne devez pas transmettre de données personnelles à ses services, et que les documents envo
 - **API Datalab (hébergée) :** la [page des tarifs](https://www.datalab.to/pricing) indique une offre gratuite avec un crédit unique (10 $ à l’inscription plus 10 $ avec une carte pour un e-mail professionnel, 5 $ plus 5 $ pour un e-mail personnel), des offres payantes à 25 $ et 400 $ par mois, et une
+- Ceci n’est pas un avis juridique ; demandez à un juriste si la licence des poids du modèle autorise votre usage.
 - Les deux convertissent des PDF localement. Marker lit avec les modèles Indra ONNX ou Surya selon le mode et vise un Markdown propre\u00a0; Docling (MIT, IBM) a un serveur MCP documenté (paquet distinct docling-mcp) et des formats de sortie supplémentaires.
 - Non. Les modes `fast` et `no_ocr` tournent sur CPU sans serveur de modèle. Un GPU sert par défaut au mode `balanced`, et le mode `vllm` en demande un en pratique.
 - Lancez `pip install marker-pdf` dans un environnement Python 3.10+, ou `pip install marker-pdf[full]` pour PPTX, DOCX, XLSX, HTML et EPUB. Le mode `fast` ne demande aucun serveur de modèle ; `balanced` et `vllm` lancent un serveur Surya local, qui requiert Docker sur GPU NVIDIA ou llama.cpp ailleurs
 - Oui. En mode `fast`, l’OCR utilise des modèles Indra ONNX sur CPU ; `balanced` et `vllm` envoient les pages numérisées au modèle de vision Surya 2.5.
+- Le README de Marker ne mentionne pas de serveur MCP\u00a0; aucun n\u2019est donc documenté. Si vous avez besoin d\u2019une intégration documentée avec des assistants d\u2019IA locale, envisagez Docling, qui en indique une.
 - Datalab développe Marker et propose une API hébergée qui traite les documents dans le cloud. Sa page des tarifs indique un crédit unique à l’inscription, puis une facturation à la page ; conditions actuelles sur [datalab.to/pricing](https://www.datalab.to/pricing).
 - Oui. Les tableaux sont mis en forme dans la sortie Markdown, et `TableConverter` peut n’extraire que les tableaux d’un fichier.
 - Marker a-t-il une interface graphique ?
@@ -164,6 +174,8 @@
 - Marker fonctionne-t-il entièrement en local ?
 - La conversion locale traite les documents sur votre machine une fois les poids du modèle téléchargés. Le contenu peut en sortir si vous utilisez `--use_llm` avec un fournisseur cloud, l’API Datalab ou le Playground public.
 - v2.2.1 : datée du ${formatDisplayDate('2026-11-27', 'fr')} dans le journal des versions et du ${formatDisplayDate('2026-12-07', 'fr')} pour la publication GitHub. Dernière mise à jour en amont : ${formatDisplayDate('2026-12-17', 'fr')} ; vérifié le ${formatDisplayDate('2026-12-18', 'fr')}.
+- Comment convertir un PDF en MD avec marker_single\u00a0?
+- Lancez `marker_single rapport.pdf --output_format markdown --output_dir sortie/`. La commande écrit un fichier .md et les images extraites ; `--mode fast` fonctionne sur CPU sans serveur de modèle et `--page_range` limite les pages.
 - [github.com/datalab-to/marker](https://github.com/datalab-to/marker) : README, journal des versions, publications et MODEL_LICENSE, lus le ${formatDisplayDate('2026-12-18', 'fr')}.
 - [pypi.org/project/marker-pdf](https://pypi.org/project/marker-pdf/) : versions et dépendances du paquet, lues le ${formatDisplayDate('2026-12-18', 'fr')}.
 - [datalab.to/pricing](https://www.datalab.to/pricing) : tarifs de l’API hébergée, lus le ${formatDisplayDate('2026-12-18', 'fr')}.
@@ -201,16 +213,20 @@
 - from marker.converters.pdf import PdfConverter\nfrom marker.models import create_model_dict\nfrom marker.output import text_from_rendered\n\nconvert = PdfConverter(artifact_dict=create_model_dict())\nmarkdown, _, images = text_from_rendered(convert("report.pdf"))
 - Datalabの[プライバシーポリシー](https://www.datalab.to/terms/privacy)（${formatDisplayDate('2026-06-30', 'ja')}発効）には、データ処理契約（DPA）がない限り個人データをサービスに送信してはならず、公開Playgroundに送った文書は保存されて学習に使われ、オプトアウトできないと記載されています。法的助言ではありません。
 - **Datalab API（ホスト型）：** [料金ページ](https://www.datalab.to/pricing)では、一回限りのクレジット付き無料プラン（勤務先メールは登録時10ドル＋カード登録で10ドル、個人メールは5ドル＋5ドル）、月25ドルと400ドルの有料プラン、1,000ページあたり0.50〜10ドルの変換料金を掲示しています（${formatDisplayDate('2026-12-18', 'ja')}確認）。READMEには今も毎月約5,000ページ無料とあるため、登録時に確認してください。
+- これは法的助言ではありません。モデルの重みのライセンスで想定する利用が認められるかは、弁護士に確認してください。
 - どちらもローカルでPDF→Markdownに変換します。Markerはモードに応じてIndra ONNXまたはSuryaのモデルで読み取り、クリーンなMarkdown出力に特化；Doclingは文書化されたMCPサーバー（別パッケージのdocling-mcp）と追加出力形式を提供。
 - いいえ。`fast`と`no_ocr`モードはモデルサーバーなしでCPUで動作します。GPUは`balanced`モードで既定として使われ、`vllm`モードは実用上GPUが必要です。
 - Python 3.10+の環境で`pip install marker-pdf`を実行します。PPTX・DOCX・XLSX・HTML・EPUBには`pip install marker-pdf[full]`を使います。`fast`モードにモデルサーバーは不要です。`balanced`と`vllm`はローカルのSuryaサーバーを起動し、NVIDIA GPUではDocker、それ以外ではllama.cppが必要です。
 - はい。`fast`モードはIndra ONNXモデルでCPU上のOCRを行い、`balanced`と`vllm`はスキャンページをSurya 2.5ビジョンモデルに送ります。
+- MarkerのREADMEにMCPサーバーの記載はなく、文書化されたものはありません。文書化されたローカルAIアシスタント統合が必要な場合は、それを掲げているDoclingを検討してください。
 - Markerを開発するDatalabのホスト型APIで、文書はクラウドで処理されます。料金ページは登録時の一回限りのクレジットとその後のページ課金を示しています。最新の条件は[datalab.to/pricing](https://www.datalab.to/pricing)を参照してください。
 - はい。表はMarkdown出力で整形され、`TableConverter`でファイル内の表だけを抽出することもできます。
 - デスクトップアプリはありませんが、Webビューアが付属します。`marker_gui --port 8000`を実行してブラウザーで開くと、レイアウトブロック、読み順、変換結果を確認できます。
 - `create_model_dict()`のモデルで`PdfConverter`を作り、ファイルパスを渡して実行し、結果を`text_from_rendered`に渡します。コードは使い方の節にあります。
 - ローカル変換では、モデルの重みをダウンロードした後、文書は自分のマシンで処理されます。クラウドプロバイダーを指定した`--use_llm`、Datalab API、公開Playgroundを使う場合は内容が外部に送られます。
 - v2.2.1です。変更履歴の日付は${formatDisplayDate('2026-11-27', 'ja')}、GitHubリリースは${formatDisplayDate('2026-12-07', 'ja')}です。アップストリームの最終更新は${formatDisplayDate('2026-12-17', 'ja')}（${formatDisplayDate('2026-12-18', 'ja')}確認）。
+- marker_singleでPDFをMDに変換するには？
+- `marker_single report.pdf --output_format markdown --output_dir out/`を実行します。.mdファイルと抽出画像が書き出されます。`--mode fast`はモデルサーバーなしでCPUで動作し、`--page_range`でページを限定できます。
 - [github.com/datalab-to/marker](https://github.com/datalab-to/marker)：README、変更履歴、リリース、MODEL_LICENSE（${formatDisplayDate('2026-12-18', 'ja')}参照）。
 - [pypi.org/project/marker-pdf](https://pypi.org/project/marker-pdf/)：パッケージのバージョンと依存関係（${formatDisplayDate('2026-12-18', 'ja')}参照）。
 - [datalab.to/pricing](https://www.datalab.to/pricing)：ホスト型APIの料金（${formatDisplayDate('2026-12-18', 'ja')}参照）。
@@ -248,16 +264,20 @@
 - from marker.converters.pdf import PdfConverter\nfrom marker.models import create_model_dict\nfrom marker.output import text_from_rendered\n\nconvert = PdfConverter(artifact_dict=create_model_dict())\nmarkdown, _, images = text_from_rendered(convert("report.pdf"))
 - Datalab 的[隐私政策](https://www.datalab.to/terms/privacy)（${formatDisplayDate('2026-06-30', 'zh')}生效）写明：没有数据处理协议（DPA）时，不得向其服务提交个人数据；提交到公开 Playground 的文档会被保存并用于训练，且无法选择退出。本内容不构成法律意见。
 - **Datalab API（托管）：** [定价页](https://www.datalab.to/pricing)列出带一次性赠金的免费方案（工作邮箱注册送 10 美元、绑卡再送 10 美元；个人邮箱为 5 美元加 5 美元）、每月 25 美元和 400 美元的付费方案，以及每 1000 页 0.50 至 10 美元的转换价格（${formatDisplayDate('2026-12-18', 'zh')}核对）。README 仍称每月约有 5000 页免费额度，请在注册时确认。
+- 本内容不构成法律意见；模型权重许可证是否允许你的用途，请咨询律师。
 - 两者均可本地将 PDF 转为 Markdown。Marker 按模式使用 Indra ONNX 或 Surya 模型读取文本，专注于干净的 Markdown 输出；Docling 有文档说明的 MCP 服务器（独立软件包 docling-mcp）和更多输出格式。
 - 不需要。`fast` 和 `no_ocr` 模式无需模型服务即可在 CPU 上运行。`balanced` 模式默认使用 GPU，`vllm` 模式实际使用时需要 GPU。
 - 在 Python 3.10+ 环境运行 `pip install marker-pdf`，处理 PPTX、DOCX、XLSX、HTML、EPUB 时运行 `pip install marker-pdf[full]`。`fast` 模式无需模型服务；`balanced` 和 `vllm` 会启动本地 Surya 服务，NVIDIA GPU 需要 Docker，其他环境需要 llama.cpp。
 - 支持。`fast` 模式用 Indra ONNX 模型在 CPU 上做 OCR；`balanced` 和 `vllm` 把扫描页交给 Surya 2.5 视觉模型。
+- Marker 的 README 未提及 MCP 服务器，因此没有文档说明的 MCP 服务器。如需有文档说明的本地 AI 助手集成，可考虑 Docling，它列出了此项。
 - Marker 开发方 Datalab 提供的托管 API，文档在云端处理。定价页列出一次性注册赠金，之后按页计费；最新条款见 [datalab.to/pricing](https://www.datalab.to/pricing)。
 - 可以。表格会在 Markdown 输出中排版，`TableConverter` 也可只提取文件中的表格。
 - 没有桌面应用，但软件包附带网页查看器：运行 `marker_gui --port 8000` 并在浏览器中打开，可查看版面区块、阅读顺序和转换结果。
 - 用 `create_model_dict()` 的模型创建 `PdfConverter`，传入文件路径调用，再把结果交给 `text_from_rendered`。代码见用法部分。
 - 本地转换时，模型权重下载完成后文档在你的本机处理。如果使用搭配云端服务商的 `--use_llm`、Datalab API 或公开 Playground，内容会传出本机。
 - v2.2.1：更新日志标注 ${formatDisplayDate('2026-11-27', 'zh')}，GitHub 发布日期为 ${formatDisplayDate('2026-12-07', 'zh')}。上游最近更新：${formatDisplayDate('2026-12-17', 'zh')}；${formatDisplayDate('2026-12-18', 'zh')}核对。
+- 如何用 marker_single 把 PDF 转为 MD？
+- 运行 `marker_single report.pdf --output_format markdown --output_dir out/`。命令会写出 .md 文件和提取的图片；加 `--mode fast` 可在 CPU 上运行且无需模型服务，`--page_range` 用于限定页码。
 - [github.com/datalab-to/marker](https://github.com/datalab-to/marker)：README、更新日志、发布记录和 MODEL_LICENSE（${formatDisplayDate('2026-12-18', 'zh')}查阅）。
 - [pypi.org/project/marker-pdf](https://pypi.org/project/marker-pdf/)：软件包版本与依赖（${formatDisplayDate('2026-12-18', 'zh')}查阅）。
 - [datalab.to/pricing](https://www.datalab.to/pricing)：托管 API 价格（${formatDisplayDate('2026-12-18', 'zh')}查阅）。
@@ -299,10 +319,12 @@
 - from marker.converters.pdf import PdfConverter\nfrom marker.models import create_model_dict\nfrom marker.output import text_from_rendered\n\nconvert = PdfConverter(artifact_dict=create_model_dict())\nmarkdown, _, images = text_from_rendered(convert("report.pdf"))
 - La [política de privacidad de Datalab](https://www.datalab.to/terms/privacy) (en vigor desde el ${formatDisplayDate('2026-06-30', 'es')}) indica que, sin un acuerdo de tratamiento de datos (DPA), no debes enviar datos personales a sus servicios, y que los documentos enviados al Playground público se
 - **API Datalab (alojada):** la [página de precios](https://www.datalab.to/pricing) muestra un plan gratuito con crédito único (10 $ al registrarte y 10 $ más con tarjeta con correo de trabajo, 5 $ y 5 $ con correo personal), planes de pago de 25 $ y 400 $ al mes y conversión de 0,50 $ a 10 $ por 1 00
+- Esto no es asesoramiento jurídico; consulta a un abogado si la licencia de los pesos permite tu uso.
 - Ambos convierten PDFs localmente. Marker lee con modelos Indra ONNX o Surya según el modo y busca un Markdown limpio; Docling (MIT, IBM) tiene un servidor MCP documentado (paquete aparte docling-mcp) y más formatos de salida.
 - No. Los modos `fast` y `no_ocr` funcionan en CPU sin servidor de modelos. La GPU se usa por defecto en `balanced`, y el modo `vllm` la necesita en la práctica.
 - Ejecuta `pip install marker-pdf` en un entorno Python 3.10+, o `pip install marker-pdf[full]` para PPTX, DOCX, XLSX, HTML y EPUB. El modo `fast` no necesita servidor de modelos; `balanced` y `vllm` inician un servidor Surya local, que requiere Docker en GPU NVIDIA o llama.cpp en otros equipos.
 - Sí. En el modo `fast`, el OCR usa modelos Indra ONNX en CPU; `balanced` y `vllm` envían las páginas escaneadas al modelo de visión Surya 2.5.
+- El README de Marker no menciona un servidor MCP, así que no hay ninguno documentado. Si necesitas una integración documentada con asistentes de IA local, considera Docling, que indica una.
 - Datalab desarrolla Marker y ofrece una API alojada que procesa los documentos en la nube. Su página de precios indica un crédito único de registro y después cobro por página; condiciones vigentes en [datalab.to/pricing](https://www.datalab.to/pricing).
 - Sí. Las tablas se formatean en la salida Markdown, y `TableConverter` puede extraer solo las tablas de un archivo.
 - ¿Marker tiene interfaz gráfica?
@@ -312,6 +334,8 @@
 - ¿Marker funciona totalmente en local?
 - La conversión local procesa los documentos en tu equipo una vez descargados los pesos del modelo. El contenido puede salir si usas `--use_llm` con un proveedor en la nube, la API Datalab o el Playground público.
 - v2.2.1: fechada el ${formatDisplayDate('2026-11-27', 'es')} en el registro de cambios y publicada en GitHub el ${formatDisplayDate('2026-12-07', 'es')}. Última actualización del proyecto: ${formatDisplayDate('2026-12-17', 'es')}; comprobado el ${formatDisplayDate('2026-12-18', 'es')}.
+- ¿Cómo uso Marker PDF to Markdown con marker_single?
+- Ejecuta `marker_single informe.pdf --output_format markdown --output_dir salida/`. El comando escribe un archivo .md y las imágenes extraídas; con `--mode fast` funciona en CPU sin servidor de modelos y `--page_range` limita las páginas.
 - [github.com/datalab-to/marker](https://github.com/datalab-to/marker): README, registro de cambios, versiones y MODEL_LICENSE, consultados el ${formatDisplayDate('2026-12-18', 'es')}.
 - [pypi.org/project/marker-pdf](https://pypi.org/project/marker-pdf/): versiones y dependencias del paquete, consultadas el ${formatDisplayDate('2026-12-18', 'es')}.
 - [datalab.to/pricing](https://www.datalab.to/pricing): precios de la API alojada, consultados el ${formatDisplayDate('2026-12-18', 'es')}.
@@ -353,10 +377,12 @@
 - from marker.converters.pdf import PdfConverter\nfrom marker.models import create_model_dict\nfrom marker.output import text_from_rendered\n\nconvert = PdfConverter(artifact_dict=create_model_dict())\nmarkdown, _, images = text_from_rendered(convert("report.pdf"))
 - A [política de privacidade da Datalab](https://www.datalab.to/terms/privacy) (em vigor desde ${formatDisplayDate('2026-06-30', 'pt')}) diz que, sem um acordo de tratamento de dados (DPA), você não deve enviar dados pessoais aos serviços, e que documentos enviados ao Playground público são armazenado
 - **API Datalab (hospedada):** a [página de preços](https://www.datalab.to/pricing) mostra um plano gratuito com crédito único (US$ 10 no cadastro e mais US$ 10 com cartão para e-mail corporativo, US$ 5 e US$ 5 para e-mail pessoal), planos pagos de US$ 25 e US$ 400 por mês e conversão de US$ 0,50 a US
+- Isto não é aconselhamento jurídico; consulte um advogado para saber se a licença dos pesos permite o seu uso.
 - Ambos convertem PDFs localmente. Marker lê com modelos Indra ONNX ou Surya conforme o modo e busca um Markdown limpo; Docling (MIT, IBM) tem um servidor MCP documentado (pacote separado docling-mcp) e mais formatos.
 - Não. Os modos `fast` e `no_ocr` rodam na CPU sem servidor de modelo. A GPU é usada por padrão no `balanced`, e o modo `vllm` precisa dela na prática.
 - Rode `pip install marker-pdf` em um ambiente Python 3.10+, ou `pip install marker-pdf[full]` para PPTX, DOCX, XLSX, HTML e EPUB. O modo `fast` não precisa de servidor de modelo; `balanced` e `vllm` iniciam um servidor Surya local, que exige Docker em GPUs NVIDIA ou llama.cpp nos demais casos.
 - Sim. No modo `fast`, o OCR usa modelos Indra ONNX na CPU; `balanced` e `vllm` enviam páginas digitalizadas ao modelo de visão Surya 2.5.
+- O README do Marker não menciona um servidor MCP, portanto nenhum está documentado. Se você precisa de uma integração documentada com assistentes de IA local, considere o Docling, que lista uma.
 - A Datalab desenvolve o Marker e oferece uma API hospedada que processa os documentos na nuvem. A página de preços indica um crédito único de cadastro e depois cobrança por página; condições atuais em [datalab.to/pricing](https://www.datalab.to/pricing).
 - Sim. As tabelas são formatadas na saída Markdown, e o `TableConverter` pode extrair só as tabelas de um arquivo.
 - O Marker tem interface gráfica?
@@ -366,6 +392,8 @@
 - O Marker roda totalmente local?
 - A conversão local processa os documentos na sua máquina depois que os pesos do modelo são baixados. O conteúdo pode sair se você usar `--use_llm` com um provedor na nuvem, a API Datalab ou o Playground público.
 - v2.2.1: datada de ${formatDisplayDate('2026-11-27', 'pt')} no changelog e publicada no GitHub em ${formatDisplayDate('2026-12-07', 'pt')}. Última atualização do projeto: ${formatDisplayDate('2026-12-17', 'pt')}; conferido em ${formatDisplayDate('2026-12-18', 'pt')}.
+- Como converter um PDF em MD com o marker_single?
+- Rode `marker_single relatorio.pdf --output_format markdown --output_dir saida/`. O comando grava um arquivo .md e as imagens extraídas; com `--mode fast` ele roda na CPU sem servidor de modelo, e `--page_range` limita as páginas.
 - [github.com/datalab-to/marker](https://github.com/datalab-to/marker): README, changelog, releases e MODEL_LICENSE, consultados em ${formatDisplayDate('2026-12-18', 'pt')}.
 - [pypi.org/project/marker-pdf](https://pypi.org/project/marker-pdf/): versões e dependências do pacote, consultadas em ${formatDisplayDate('2026-12-18', 'pt')}.
 - [datalab.to/pricing](https://www.datalab.to/pricing): preços da API hospedada, consultados em ${formatDisplayDate('2026-12-18', 'pt')}.
@@ -405,10 +433,12 @@
 - from marker.converters.pdf import PdfConverter\nfrom marker.models import create_model_dict\nfrom marker.output import text_from_rendered\n\nconvert = PdfConverter(artifact_dict=create_model_dict())\nmarkdown, _, images = text_from_rendered(convert("report.pdf"))
 - تنص [سياسة خصوصية Datalab](https://www.datalab.to/terms/privacy) (السارية من ${formatDisplayDate('2026-06-30', 'ar')}) على أنه من دون اتفاقية معالجة بيانات (DPA) يجب ألا تُرسَل بيانات شخصية إلى خدماتها، وأن المستندات المرسلة إلى Playground العام تُحفظ وتُستخدم في التدريب دون إمكانية الرفض. هذا ليس ا
 - **Datalab API (مستضافة):** تعرض [صفحة الأسعار](https://www.datalab.to/pricing) خطة مجانية برصيد لمرة واحدة (10 دولارات عند التسجيل و10 دولارات إضافية ببطاقة لبريد العمل، و5 دولارات و5 دولارات للبريد الشخصي)، وخطتين مدفوعتين بـ 25 و400 دولار شهريًا، وتحويلًا من 0.50 إلى 10 دولارات لكل 1000 صفحة (تم ا
+- هذا ليس استشارة قانونية؛ استشر محاميًا لمعرفة ما إذا كان ترخيص الأوزان يسمح باستخدامك.
 - كلاهما يحوّل PDF محليًا. Marker يقرأ بنماذج Indra ONNX أو Surya حسب الوضع ويركّز على Markdown نظيف؛ Docling لديه خادم MCP موثّق (حزمة docling-mcp المستقلة) وصيغ إخراج إضافية.
 - لا. يعمل وضعا `fast` و`no_ocr` على CPU دون خادم نماذج. تُستخدم GPU افتراضيًا في وضع `balanced`، ويحتاجها وضع `vllm` عمليًا.
 - شغّل `pip install marker-pdf` في بيئة Python 3.10+، أو `pip install marker-pdf[full]` لصيغ PPTX وDOCX وXLSX وHTML وEPUB. لا يحتاج وضع `fast` إلى خادم نماذج؛ أما `balanced` و`vllm` فيشغّلان خادم Surya محليًا يتطلب Docker على وحدات NVIDIA أو llama.cpp في غيرها.
 - نعم. في وضع `fast` تُجرى OCR بنماذج Indra ONNX على CPU؛ ويرسل `balanced` و`vllm` الصفحات الممسوحة إلى نموذج الرؤية Surya 2.5.
+- لا يذكر README الخاص بـ Marker وجود خادم MCP، لذا لا يوجد خادم موثّق. إذا كنت بحاجة إلى تكامل موثّق مع مساعد ذكاء اصطناعي محلي، فكِّر في Docling الذي يذكر ذلك.
 - Datalab هي مطوّرة Marker وتقدّم API مستضافة تعالج المستندات في السحابة. تذكر صفحة الأسعار رصيد تسجيل لمرة واحدة ثم المحاسبة لكل صفحة؛ الشروط الحالية على [datalab.to/pricing](https://www.datalab.to/pricing).
 - نعم. تُنسَّق الجداول في مخرجات Markdown، ويمكن لـ `TableConverter` استخراج جداول الملف وحدها.
 - هل لدى Marker واجهة رسومية؟
@@ -418,6 +448,8 @@
 - هل يعمل Marker محليًا بالكامل؟
 - في التحويل المحلي تُعالَج المستندات على جهازك بعد تنزيل أوزان النموذج. قد يخرج المحتوى منه إذا استخدمت `--use_llm` مع مزوّد سحابي أو Datalab API أو Playground العام.
 - v2.2.1: مؤرَّخ في سجل التغييرات بتاريخ ${formatDisplayDate('2026-11-27', 'ar')} ونُشر على GitHub في ${formatDisplayDate('2026-12-07', 'ar')}. آخر تحديث للمشروع: ${formatDisplayDate('2026-12-17', 'ar')}؛ تم التحقق في ${formatDisplayDate('2026-12-18', 'ar')}.
+- كيف أحوّل PDF إلى MD باستخدام marker_single؟
+- شغّل `marker_single report.pdf --output_format markdown --output_dir out/`. يكتب الأمر ملف .md مع الصور المستخرجة؛ ويعمل `--mode fast` على CPU دون خادم نماذج، ويحدد `--page_range` الصفحات.
 - [github.com/datalab-to/marker](https://github.com/datalab-to/marker): ملف README وسجل التغييرات والإصدارات وMODEL_LICENSE، تاريخ المراجعة ${formatDisplayDate('2026-12-18', 'ar')}.
 - [pypi.org/project/marker-pdf](https://pypi.org/project/marker-pdf/): إصدارات الحزمة واعتمادياتها، تاريخ المراجعة ${formatDisplayDate('2026-12-18', 'ar')}.
 - [datalab.to/pricing](https://www.datalab.to/pricing): أسعار API المستضافة، تاريخ المراجعة ${formatDisplayDate('2026-12-18', 'ar')}.
@@ -457,10 +489,12 @@
 - from marker.converters.pdf import PdfConverter\nfrom marker.models import create_model_dict\nfrom marker.output import text_from_rendered\n\nconvert = PdfConverter(artifact_dict=create_model_dict())\nmarkdown, _, images = text_from_rendered(convert("report.pdf"))
 - Datalab [개인정보 처리방침](https://www.datalab.to/terms/privacy)(${formatDisplayDate('2026-06-30', 'ko')} 시행)은 데이터 처리 계약(DPA) 없이는 개인정보를 서비스에 제출해서는 안 되며, 공개 Playground에 제출한 문서는 저장되어 학습에 사용되고 거부할 수 없다고 밝힙니다. 이는 법률 자문이 아닙니다.
 - **Datalab API(호스팅):** [요금 페이지](https://www.datalab.to/pricing)에는 1회 크레딧이 있는 무료 플랜(업무용 이메일은 가입 시 10달러 + 카드 등록 시 10달러, 개인 이메일은 5달러 + 5달러), 월 25달러와 400달러 유료 플랜, 1,000페이지당 0.50~10달러의 변환 요금이 안내되어 있습니다(${formatDisplayDate('2026-12-18', 'ko')} 확인). README에는 아직 매월 약 5,000페이지 무료라고 되어 있으므로 가입 시 확인하세요.
+- 이는 법률 자문이 아닙니다. 모델 가중치 라이선스가 귀하의 용도를 허용하는지는 변호사에게 확인하세요.
 - 둘 다 로컬에서 PDF→Markdown으로 변환합니다. Marker는 모드에 따라 Indra ONNX 또는 Surya 모델로 읽고 깔끔한 Markdown 출력에 집중하며, Docling은 문서화된 MCP 서버(별도 패키지 docling-mcp)와 추가 출력 형식을 제공합니다.
 - 아니요. `fast`와 `no_ocr` 모드는 모델 서버 없이 CPU에서 동작합니다. GPU는 `balanced` 모드에서 기본으로 사용되며, `vllm` 모드는 실제로 GPU가 필요합니다.
 - Python 3.10+ 환경에서 `pip install marker-pdf`를 실행하고, PPTX·DOCX·XLSX·HTML·EPUB에는 `pip install marker-pdf[full]`을 사용합니다. `fast` 모드는 모델 서버가 필요 없습니다. `balanced`와 `vllm`은 로컬 Surya 서버를 시작하며 NVIDIA GPU에서는 Docker, 그 밖에서는 llama.cpp가 필요합니다.
 - 네. `fast` 모드는 CPU에서 Indra ONNX 모델로 OCR을 수행하고, `balanced`와 `vllm`은 스캔 페이지를 Surya 2.5 비전 모델로 보냅니다.
+- Marker README에는 MCP 서버 언급이 없어 문서화된 서버가 없습니다. 문서화된 로컬 AI 어시스턴트 통합이 필요하면 이를 명시한 Docling을 고려하세요.
 - Marker를 개발하는 Datalab의 호스팅 API로, 문서는 클라우드에서 처리됩니다. 요금 페이지에는 1회 가입 크레딧 이후 페이지 단위 과금이 안내되어 있습니다. 최신 조건은 [datalab.to/pricing](https://www.datalab.to/pricing)을 참조하세요.
 - 네. 표는 Markdown 출력에서 서식이 적용되며, `TableConverter`로 파일의 표만 추출할 수도 있습니다.
 - 데스크톱 앱은 없지만 패키지에 웹 뷰어가 포함됩니다. `marker_gui --port 8000`을 실행해 브라우저에서 열면 레이아웃 블록, 읽기 순서, 변환 결과를 볼 수 있습니다.
@@ -468,6 +502,8 @@
 - `create_model_dict()`의 모델로 `PdfConverter`를 만들고 파일 경로로 호출한 뒤 결과를 `text_from_rendered`에 전달합니다. 코드는 사용법 섹션에 있습니다.
 - 로컬 변환은 모델 가중치를 내려받은 뒤 사용자의 컴퓨터에서 문서를 처리합니다. 클라우드 제공업체를 지정한 `--use_llm`, Datalab API, 공개 Playground를 사용하면 내용이 외부로 나갈 수 있습니다.
 - v2.2.1입니다. 변경 기록의 날짜는 ${formatDisplayDate('2026-11-27', 'ko')}, GitHub 릴리스는 ${formatDisplayDate('2026-12-07', 'ko')}입니다. 업스트림 마지막 업데이트: ${formatDisplayDate('2026-12-17', 'ko')}(${formatDisplayDate('2026-12-18', 'ko')} 확인).
+- marker_single로 PDF를 MD로 변환하려면?
+- `marker_single report.pdf --output_format markdown --output_dir out/`를 실행합니다. .md 파일과 추출된 이미지가 저장됩니다. `--mode fast`는 모델 서버 없이 CPU에서 동작하고, `--page_range`로 페이지를 제한합니다.
 - [github.com/datalab-to/marker](https://github.com/datalab-to/marker): README, 변경 기록, 릴리스, MODEL_LICENSE(${formatDisplayDate('2026-12-18', 'ko')} 조회).
 - [pypi.org/project/marker-pdf](https://pypi.org/project/marker-pdf/): 패키지 버전과 의존성(${formatDisplayDate('2026-12-18', 'ko')} 조회).
 - [datalab.to/pricing](https://www.datalab.to/pricing): 호스팅 API 요금(${formatDisplayDate('2026-12-18', 'ko')} 조회).
