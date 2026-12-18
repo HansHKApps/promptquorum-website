@@ -1,15 +1,15 @@
 
-## 2026-12-18 (vs HEAD)
+## 2026-12-18 (vs 6d8addcc1)
 - Local AI Trends 2027 #7: NAS as AI Memory
 - NAS for Local AI 2027: Synology, QNAP, UGREEN, Asustor
 - NAS 2027 and local AI: what UGREEN, Synology, QNAP and Asustor sell, test in beta or have announced, what stays on the device, and memory prices.
 - <strong>Partly: NAS devices are gaining local AI, but a stable, always-on private AI memory layer is not mainstream yet. UGREEN, QNAP, Synology and Asustor have shipped, tested or announced features.</strong>
-- Partly. In 2026, UGREEN started selling NAS models with a local AI assistant, QNAP announced a GPU-capable Edge AI Storage Server (April 30, 2026), Synology has on-device AI in beta and Asustor announced optional local AI for Flashstor Gen3 (Computex 2026). Continuous background indexing is still li
+- Partly. In 2026, UGREEN started selling NAS models with a local AI assistant, QNAP announced a GPU-capable Edge AI Storage Server (April 30, 2026), Synology has on-device AI in beta and Asustor announced optional local AI for Flashstor Gen3 (Computex 2026). Continuous, always-on background indexing 
 - Shipped or announced in 2026: UGREEN iDX6011 series (local assistant), QNAP QAI-h1290FX (GPU server), Synology AI Console 2.1 and AI Runtime 1.0 (beta), Asustor Flashstor Gen3 (optional local AI)
 - Always-on background indexing is not settled yet: Synology\'s AI Search is in beta and needs a GPU model, and QNAP also labels its Qsirch RAG search a beta
 - 4 NAS makers shipped or announced local AI
 - Synology\'s on-device AI (AI Console 2.1, AI Runtime 1.0, AI Search in Drive 4.1) is still in beta and needs supported GPU-equipped models
-- What remains a forecast: that NAS devices get dedicated NPU headroom and a stable software layer that indexes files continuously by default.
+- PromptQuorum\'s forecast, not a vendor commitment: that NAS devices get dedicated NPU headroom and a stable software layer that indexes files continuously by default.
 - <strong>UGREEN sells a NAS series with a built-in local assistant.</strong> Its NASync iDX6011 and iDX6011 Pro run a local assistant called Uliya on an Intel Core Ultra CPU; the Pro uses a Core Ultra 7 255H with 64 GB of soldered, non-expandable LPDDR5X. In <a href="https://nascompares.com/2026/01/2
 - <strong>QNAP targets small offices with a GPU server, not a home NAS.</strong> The <a href="https://www.qnap.com/en/news/2026/qnap-unveils-qai-h1290fx-a-breakthrough-edge-ai-storage-server-for-private-llm-and-generative-ai-workloads">QAI-h1290FX press release</a> (April 30, 2026) describes a 16-core
 - <strong>Synology moved from a cloud bridge to on-device models, but only in beta.</strong> <a href="https://techaeris.com/2025/10/08/diskstation-manager-73-announced-synology/">DSM 7.3 (October 2025)</a> added AI Console mainly as a way to connect the NAS to external AI providers. An AI Console 2.0 
@@ -27,14 +27,14 @@
 - NAS 2027 für lokale KI: Synology, QNAP, UGREEN, Asustor
 - NAS 2027 und lokale KI: was Synology, QNAP, UGREEN und Asustor verkaufen, als Beta testen oder angekündigt haben, samt Datenschutz und Speicherpreisen.
 - <strong>Teilweise: NAS erhalten lokale KI, doch eine stabile, ständig aktive private KI-Gedächtnisschicht ist noch kein Standard. UGREEN, QNAP, Synology und Asustor liefern, testen oder kündigen Funktionen an.</strong>
-- Teilweise. 2026 hat UGREEN begonnen, NAS-Modelle mit lokalem KI-Assistenten zu verkaufen, QNAP hat einen GPU-fähigen Edge-AI-Storage-Server angekündigt (30. April 2026), Synology hat KI auf dem Gerät in der Beta und Asustor hat optionale lokale KI für den Flashstor Gen3 angekündigt (Computex 2026). 
+- Teilweise. 2026 hat UGREEN NAS-Modelle mit lokalem KI-Assistenten auf den Markt gebracht, QNAP hat einen GPU-fähigen Edge-AI-Storage-Server angekündigt (30. April 2026), Synology hat KI auf dem Gerät in der Beta, und Asustor hat optionale lokale KI für das Flashstor Gen3 angekündigt (Computex 2026).
 - 2026 ausgeliefert oder angekündigt: UGREEN iDX6011-Serie (lokaler Assistent), QNAP QAI-h1290FX (GPU-Server), Synology AI Console 2.1 und AI Runtime 1.0 (Beta), Asustor Flashstor Gen3 (optionale lokale KI)
 - Die ständige Hintergrund-Indexierung ist noch nicht ausgereift: Synologys KI-Suche ist Beta und braucht ein Modell mit GPU, und auch QNAP kennzeichnet seine Qsirch-RAG-Suche als Beta
 - 4 NAS-Hersteller: lokale KI geliefert/angekündigt
 - Synologys KI auf dem Gerät (AI Console 2.1, AI Runtime 1.0, KI-Suche in Drive 4.1) ist noch Beta und braucht unterstützte Modelle mit GPU
-- Prognose bleibt: dass NAS-Geräte eigene NPU-Reserven und eine stabile Softwareebene erhalten, die Dateien standardmäßig kontinuierlich indexiert.
+- Prognose von PromptQuorum, keine Herstellerzusage: dass NAS-Geräte eigene NPU-Reserven und eine stabile Softwareebene erhalten, die Dateien standardmäßig kontinuierlich indexiert.
 - <strong>UGREEN verkauft eine NAS-Serie mit integriertem lokalem Assistenten.</strong> Die NASync iDX6011 und iDX6011 Pro führen einen lokalen Assistenten namens Uliya auf einer Intel-Core-Ultra-CPU aus; das Pro-Modell nutzt einen Core Ultra 7 255H mit 64 GB aufgelötetem, nicht erweiterbarem LPDDR5X.
-- <strong>QNAP zielt mit einem GPU-Server auf kleine Büros, nicht auf das Heim-NAS.</strong> Die <a href="https://www.qnap.com/de-de/news/2026/qnap-unveils-qai-h1290fx-a-breakthrough-edge-ai-storage-server-for-private-llm-and-generative-ai-workloads">Pressemitteilung zum QAI-h1290FX</a> (30. April 202
+- <strong>QNAP zielt mit einem GPU-Server auf kleine Büros, nicht auf das Heim-NAS.</strong> Die <a href="https://www.qnap.com/en/news/2026/qnap-unveils-qai-h1290fx-a-breakthrough-edge-ai-storage-server-for-private-llm-and-generative-ai-workloads">Pressemitteilung zum QAI-h1290FX</a> (30. April 2026) 
 - <strong>Synology ist von der Cloud-Brücke zu Modellen auf dem Gerät gewechselt, aber nur als Beta.</strong> <a href="https://techaeris.com/2025/10/08/diskstation-manager-73-announced-synology/">DSM 7.3 (Oktober 2025)</a> brachte AI Console vor allem als Weg, das NAS mit externen KI-Anbietern zu verb
 - <strong>Asustor hat optionale, rein lokale KI für das Flashstor Gen3 angekündigt.</strong> Zur Computex 2026 (2.–5. Juni) <a href="https://www.storagenewsletter.com/2026/04/30/computex-2026-asustor-will-promote-local-ai-usb4-networking-expansion-units-and-24-bays/">zeigte Asustor</a> ein All-Flash-N
 - Synologys Beta der KI-Suche in Drive ist bisher der deutlichste Schritt in diese Richtung, weil sie Embedding-Modelle auf dem Gerät für die Suche nutzt. Der Assistent von UGREEN wurde dagegen ohne Vorab-Durchsuchen von Verzeichnissen im Hintergrund getestet. Das stützt die beiden oben genannten Seri
@@ -50,15 +50,15 @@
 - IA locale 2027 #7 : le NAS, mémoire IA
 - NAS 2027 et IA locale : Synology, QNAP, UGREEN, Asustor
 - NAS 2027 et IA locale : ce que Synology, QNAP, UGREEN et Asustor vendent, testent en bêta ou ont annoncé, vos données et les prix de la mémoire.
-- <strong>En partie : les NAS gagnent une IA locale, mais une mémoire IA privée stable et toujours active n'est pas courante. UGREEN, QNAP, Synology et Asustor vendent, testent ou annoncent des fonctions.</strong>
-- En partie. En 2026, UGREEN a commencé à vendre des NAS avec un assistant IA local, QNAP a annoncé un serveur de stockage Edge AI compatible GPU (30 avril 2026), Synology propose une IA sur l\'appareil en bêta et Asustor a annoncé une IA locale optionnelle pour le Flashstor Gen3 (Computex 2026). L\'i
+- <strong>En partie : les NAS gagnent une IA locale, mais une mémoire IA privée stable et toujours active n\'est pas courante. UGREEN, QNAP, Synology et Asustor vendent, testent ou annoncent des fonctions.</strong>
+- En partie. En 2026, UGREEN a commencé à vendre des NAS avec assistant IA local, QNAP a annoncé un serveur de stockage Edge AI compatible GPU (30 avril 2026), Synology propose une IA sur l\'appareil en bêta et Asustor a annoncé une IA locale optionnelle pour le Flashstor Gen3 (Computex 2026). L\'inde
 - Lancé ou annoncé en 2026 : série UGREEN iDX6011 (assistant local), QNAP QAI-h1290FX (serveur GPU), Synology AI Console 2.1 et AI Runtime 1.0 (bêta), Asustor Flashstor Gen3 (IA locale optionnelle)
 - L\'indexation permanente en arrière-plan n\'est pas encore acquise : la recherche IA de Synology est en bêta et exige un modèle avec GPU, et QNAP présente aussi sa recherche RAG Qsirch comme une bêta
 - 4 fabricants de NAS : IA locale lancée ou annoncée
 - L\'IA sur l\'appareil de Synology (AI Console 2.1, AI Runtime 1.0, recherche IA de Drive 4.1) est encore en bêta et exige des modèles compatibles avec GPU
-- Reste une prévision : que les NAS reçoivent une marge NPU dédiée et une couche logicielle stable qui indexe les fichiers en continu par défaut.
+- Prévision de PromptQuorum, et non un engagement des fabricants : que les NAS reçoivent une marge NPU dédiée et une couche logicielle stable qui indexe les fichiers en continu par défaut.
 - <strong>UGREEN vend une série de NAS avec un assistant local intégré.</strong> Ses NASync iDX6011 et iDX6011 Pro exécutent un assistant local appelé Uliya sur un processeur Intel Core Ultra ; le Pro utilise un Core Ultra 7 255H avec 64 Go de LPDDR5X soudée, non extensible. Dans le <a href="https://n
-- <strong>QNAP vise les petites structures avec un serveur GPU, pas un NAS domestique.</strong> Le <a href="https://www.qnap.com/fr-fr/news/2026/qnap-unveils-qai-h1290fx-a-breakthrough-edge-ai-storage-server-for-private-llm-and-generative-ai-workloads">communiqué du QAI-h1290FX</a> (30 avril 2026) déc
+- <strong>QNAP vise les petites structures avec un serveur GPU, pas un NAS domestique.</strong> Le <a href="https://www.qnap.com/en/news/2026/qnap-unveils-qai-h1290fx-a-breakthrough-edge-ai-storage-server-for-private-llm-and-generative-ai-workloads">communiqué du QAI-h1290FX</a> (30 avril 2026) décrit
 - <strong>Synology est passé d\'un pont vers le cloud à des modèles sur l\'appareil, mais seulement en bêta.</strong> <a href="https://techaeris.com/2025/10/08/diskstation-manager-73-announced-synology/">DSM 7.3 (octobre 2025)</a> a introduit AI Console surtout comme moyen de relier le NAS à des fourn
 - <strong>Asustor a annoncé une IA locale optionnelle sur le Flashstor Gen3.</strong> Pour le Computex 2026 (2–5 juin), <a href="https://www.storagenewsletter.com/2026/04/30/computex-2026-asustor-will-promote-local-ai-usb4-networking-expansion-units-and-24-bays/">Asustor a présenté</a> un NAS tout fla
 - La bêta de la recherche IA de Synology Drive est pour l\'instant le pas le plus net dans cette direction, car elle utilise des modèles d\'embedding sur l\'appareil pour alimenter la recherche. L\'assistant d\'UGREEN, lui, a été testé sans exploration préalable des dossiers en arrière-plan. Cela sout
@@ -74,13 +74,13 @@
 - ローカルAI 2027 #7：NASはAI記憶層へ
 - ローカルAI向けNASの2027年に向けた現状。UGREEN、Synology、QNAP、Asustorの販売中・ベータ・発表済みの機能と、端末に残るデータ、メモリ価格の影響を整理。
 - <strong>一部は実現しています。NASにローカルAIは載り始めましたが、安定して常時稼働するプライベートAI記憶層はまだ一般的ではありません。UGREEN、QNAP、Synology、Asustorが機能を販売・テスト・発表しています。</strong>
-- 一部は実現しています。2026年、UGREENはローカルAIアシスタント搭載のNASを販売開始し、QNAPはGPU対応のEdge AIストレージサーバーを発表し(2026年4月30日)、Synologyはデバイス上のAIをベータ提供し、AsustorはFlashstor Gen3向けのオプションのローカルAIを発表しました(Computex 2026)。常時のバックグラウンド・インデックス作成はまだ限定的かベータで、メモリ価格の上昇がNASの仕様を下げ、価格を押し上げています。現在のハードウェアの選び方はPromptQuorumのNAS購入ガイドをご覧ください。
+- 一部はそのとおりです。2026年にUGREENはローカルAIアシスタント付きのNASを販売開始し、QNAPはGPU対応のEdge AIストレージサーバーを発表し(2026年4月30日)、Synologyはデバイス上のAIをベータ提供し、AsustorはFlashstor Gen3向けにオプションのローカルAIを発表しました(Computex 2026)。常時稼働のバックグラウンド・インデックス作成は依然として限定的かベータ段階にあり、メモリ価格の上昇がNASの仕様を引き下げ、価格を引き上げています。現在購入できるハードウェアについては、PromptQuorumのNAS購入ガイドを参照してくださ
 - 2026年に投入・発表されたもの:UGREEN iDX6011シリーズ(ローカルアシスタント)、QNAP QAI-h1290FX(GPUサーバー)、Synology AI Console 2.1とAI Runtime 1.0(ベータ)、Asustor Flashstor Gen3(オプションのローカルAI)
 - 常時のバックグラウンド・インデックス作成はまだ固まっていません。SynologyのAI検索はベータでGPU搭載モデルが必要で、QNAPもQsirch RAG検索をベータと表示しています
 - Synologyのデバイス上のAI(AI Console 2.1、AI Runtime 1.0、Drive 4.1のAI検索)はまだベータで、対応するGPU搭載モデルが必要です
-- 引き続き予測にとどまるのは、NASに専用のNPU余力と、ファイルを標準で継続的にインデックス化する安定したソフトウェア層が備わるかどうかです。
+- PromptQuorumの予測(メーカーの約束ではありません)は、NASに専用のNPU余力と、ファイルを標準で継続的にインデックス化する安定したソフトウェア層が備わるというものです。
 - <strong>UGREENは、ローカルアシスタントを内蔵したNASシリーズを販売しています。</strong>NASync iDX6011とiDX6011 Proは、Intel Core Ultra CPU上でUliyaというローカルアシスタントを動かします。ProはCore Ultra 7 255Hと、基板直付けで増設できない64 GBのLPDDR5Xを搭載します。<a href="https://nascompares.com/2026/01/21/ugreen-idx6011-pro-ai-nas-review/">NAS Comparesのレビュー</a>(2026年1月21日公開、
-- <strong>QNAPは、家庭用NASではなくGPUサーバーで小規模オフィスを狙っています。</strong><a href="https://www.qnap.com/ja-jp/news/2026/qnap-unveils-qai-h1290fx-a-breakthrough-edge-ai-storage-server-for-private-llm-and-generative-ai-workloads">QAI-h1290FXのプレスリリース</a>(2026年4月30日)には、16コアのAMD EPYC 7302P、12基のU.2 NVMe/SATAスロット、最大96 GBメモリ
+- <strong>QNAPは、家庭用NASではなくGPUサーバーで小規模オフィスを狙っています。</strong><a href="https://www.qnap.com/en/news/2026/qnap-unveils-qai-h1290fx-a-breakthrough-edge-ai-storage-server-for-private-llm-and-generative-ai-workloads">QAI-h1290FXのプレスリリース</a>(2026年4月30日)には、16コアのAMD EPYC 7302P、12基のU.2 NVMe/SATAスロット、最大96 GBメモリのNV
 - <strong>Synologyはクラウドへの橋渡しからデバイス上のモデルへ移行しましたが、まだベータ段階です。</strong><a href="https://techaeris.com/2025/10/08/diskstation-manager-73-announced-synology/">DSM 7.3(2025年10月)</a>のAI Consoleは、主にNASを外部のAIプロバイダーに接続する手段でした。2026年6月22日にはAI Console 2.0のベータが続きました。Synologyの<a href="https://www.synology.com/ja-jp/b
 - <strong>Asustorは、Flashstor Gen3向けにオプションのローカル専用AIを発表しました。</strong>Computex 2026(6月2日~5日)向けに、<a href="https://www.storagenewsletter.com/2026/04/30/computex-2026-asustor-will-promote-local-ai-usb4-networking-expansion-units-and-24-bays/">Asustorは</a>16 TOPSのAMD Ryzen 5 Pro 8640Uと6基または12基のM.2スロットを備えたオール
 - SynologyのDrive向けAI検索ベータは、これまでのところこの方向への最も明確な一歩です。検索のためにデバイス上の埋め込みモデルを使うからです。一方、UGREENのアシスタントは、ディレクトリのバックグラウンド先行クロールなしでレビューされています。これは上記の2つのシリーズトレンドを裏付けます。第8回の<a href="/ja/prompt-bites/local-ai-trend-2027-local-agentic-ai">ローカルエージェント型AI</a>のパターンに沿うエージェントはセッションをまたいで参照できる長期記憶を得られ、第4回の<a href="/ja/prompt
@@ -95,13 +95,13 @@
 - 本地AI NAS 2027：Synology、QNAP最新进展
 - 面向2027年的本地AI NAS现状：UGREEN、Synology、QNAP和Asustor已发售、测试中和已宣布的功能，哪些数据留在设备上，以及内存价格上涨对硬件的影响。
 - <strong>部分成真：NAS正在加入本地AI，但稳定且常驻运行的私有AI记忆层尚未普及。UGREEN、QNAP、Synology和Asustor正在销售、测试或发布相关功能。</strong>
-- 部分成真。2026年，UGREEN开始销售带本地AI助手的NAS，QNAP发布了支持GPU的Edge AI存储服务器(2026年4月30日)，Synology的设备端AI处于测试阶段，Asustor宣布为Flashstor Gen3提供可选的本地AI(Computex 2026)。持续的后台索引仍然有限或处于测试阶段，内存价格上涨则在压低NAS配置、抬高价格。当前的硬件选择请参阅PromptQuorum的NAS选购指南。
+- 部分是。2026年,UGREEN开始销售带本地AI助手的NAS,QNAP发布了支持GPU的Edge AI存储服务器(2026年4月30日),Synology的设备端AI处于测试阶段,Asustor宣布Flashstor Gen3提供可选的本地AI(Computex 2026)。后台持续运行的索引仍然有限或处于测试阶段,而内存价格上涨正在拉低NAS配置、推高价格。当前可购买的硬件,请参阅PromptQuorum的NAS选购指南。
 - 2026年已推出或发布:UGREEN iDX6011系列(本地助手)、QNAP QAI-h1290FX(GPU服务器)、Synology AI Console 2.1和AI Runtime 1.0(测试版)、Asustor Flashstor Gen3(可选本地AI)
 - 全天候后台索引尚未成熟：Synology的AI搜索仍是测试版且需要GPU型号，QNAP也将其Qsirch RAG搜索标注为测试版
 - Synology的设备端AI(AI Console 2.1、AI Runtime 1.0、Drive 4.1的AI搜索)仍是测试版，需要受支持的配备GPU的型号
-- 仍属预测的是:NAS将获得专用的NPU余量,以及默认持续为文件建立索引的稳定软件层。
+- 以下是PromptQuorum的预测，并非厂商承诺:NAS将获得专用的NPU余量,以及默认持续为文件建立索引的稳定软件层。
 - <strong>UGREEN销售内置本地助手的NAS系列。</strong>NASync iDX6011和iDX6011 Pro在Intel Core Ultra处理器上运行名为Uliya的本地助手;Pro版使用Core Ultra 7 255H,配备焊接在主板上、无法扩展的64 GB LPDDR5X。根据<a href="https://nascompares.com/2026/01/21/ugreen-idx6011-pro-ai-nas-review/">NAS Compares的评测</a>(2026年1月21日发布,2026年4月18日更新),AI默认关闭,模型需用户自行下载。该助手
-- <strong>QNAP用GPU服务器瞄准小型办公室,而不是家用NAS。</strong><a href="https://www.qnap.com/zh-cn/news/2026/qnap-unveils-qai-h1290fx-a-breakthrough-edge-ai-storage-server-for-private-llm-and-generative-ai-workloads">QAI-h1290FX的新闻稿</a>(2026年4月30日)介绍了一套配备16核AMD EPYC 7302P、十二个U.2 NVMe/SATA插槽、可选NVIDIA RTX PRO 6000 Blac
+- <strong>QNAP用GPU服务器瞄准小型办公室,而不是家用NAS。</strong><a href="https://www.qnap.com/en/news/2026/qnap-unveils-qai-h1290fx-a-breakthrough-edge-ai-storage-server-for-private-llm-and-generative-ai-workloads">QAI-h1290FX的新闻稿</a>(2026年4月30日)介绍了一套配备16核AMD EPYC 7302P、十二个U.2 NVMe/SATA插槽、可选NVIDIA RTX PRO 6000 Blackwe
 - <strong>Synology已从云端桥接转向在设备上运行模型，但仍只是测试版。</strong><a href="https://techaeris.com/2025/10/08/diskstation-manager-73-announced-synology/">DSM 7.3(2025年10月)</a>推出的AI Console主要用于把NAS连接到外部AI服务商。2026年6月22日又推出了AI Console 2.0测试版。Synology的<a href="https://www.synology.com/en-global/beta">测试计划页面</a>目前列出AI Con
 - <strong>Asustor宣布Flashstor Gen3提供可选的纯本地AI。</strong>在Computex 2026(6月2日至5日)上,<a href="https://www.storagenewsletter.com/2026/04/30/computex-2026-asustor-will-promote-local-ai-usb4-networking-expansion-units-and-24-bays/">Asustor展示了</a>一款采用16 TOPS的AMD Ryzen 5 Pro 8640U、配备六个或十二个M.2插槽的全闪存NAS,并称其AI功能为可选且
 - Synology的Drive AI搜索测试版是迄今朝这个方向迈出的最明确一步,因为它用设备上的嵌入模型来支持搜索。相比之下,UGREEN的助手在评测中没有后台预先抓取目录的功能。这支持了上文提到的两个系列趋势:遵循第8篇<a href="/zh/prompt-bites/local-ai-trend-2027-local-agentic-ai">本地智能体AI</a>模式的智能体可获得跨会话查询的长期记忆;遵循第4篇<a href="/zh/prompt-bites/local-ai-trend-2027-private-rag">私有RAG</a>模式的方案可获得始终保持最新的检索索引;第9
@@ -115,18 +115,19 @@
 - NAS 2027 para IA local: Synology, QNAP, UGREEN, Asustor
 - NAS e IA local de cara a 2027: qué venden, prueban en beta o han anunciado Synology, QNAP, UGREEN y Asustor, tus datos y el precio de la memoria.
 - <strong>En parte: los NAS incorporan IA local, pero una memoria de IA privada estable y siempre activa aún no es habitual. UGREEN, QNAP, Synology y Asustor venden, prueban o anuncian funciones.</strong>
-- En parte. En 2026 UGREEN empezó a vender NAS con un asistente de IA local, QNAP anunció un servidor de almacenamiento Edge AI compatible con GPU (30 de abril de 2026), Synology tiene IA en el equipo en beta y Asustor anunció IA local opcional para el Flashstor Gen3 (Computex 2026). La indexación con
+- En parte. En 2026, UGREEN empezó a vender NAS con un asistente de IA local, QNAP anunció un servidor de almacenamiento Edge AI compatible con GPU (30 de abril de 2026), Synology tiene IA en el equipo en beta y Asustor anunció IA local opcional para el Flashstor Gen3 (Computex 2026). La indexación co
 - Lanzado o anunciado en 2026: serie UGREEN iDX6011 (asistente local), QNAP QAI-h1290FX (servidor con GPU), Synology AI Console 2.1 y AI Runtime 1.0 (beta), Asustor Flashstor Gen3 (IA local opcional)
 - La indexación continua en segundo plano aún no está resuelta: la búsqueda con IA de Synology está en beta y requiere un modelo con GPU, y QNAP también marca su búsqueda RAG Qsirch como beta
 - 4 marcas de NAS: IA local lanzada o anunciada
 - La IA en el equipo de Synology (AI Console 2.1, AI Runtime 1.0, búsqueda con IA en Drive 4.1) sigue en beta y requiere modelos compatibles con GPU
-- Sigue siendo una previsión que los NAS reciban margen de NPU dedicado y una capa de software estable que indexe los archivos de forma continua por defecto.
+- Previsión de PromptQuorum, no un compromiso de los fabricantes: los NAS recibirán margen de NPU dedicado y una capa de software estable que indexará los archivos de forma continua por defecto.
 - <strong>UGREEN vende una serie de NAS con un asistente local integrado.</strong> Sus NASync iDX6011 e iDX6011 Pro ejecutan un asistente local llamado Uliya en una CPU Intel Core Ultra; el Pro usa un Core Ultra 7 255H con 64 GB de LPDDR5X soldada y no ampliable. En la <a href="https://nascompares.com
-- <strong>QNAP apunta a las oficinas pequeñas con un servidor con GPU, no con un NAS doméstico.</strong> El <a href="https://www.qnap.com/es-es/news/2026/qnap-unveils-qai-h1290fx-a-breakthrough-edge-ai-storage-server-for-private-llm-and-generative-ai-workloads">comunicado del QAI-h1290FX</a> (30 de ab
+- <strong>QNAP apunta a las oficinas pequeñas con un servidor con GPU, no con un NAS doméstico.</strong> El <a href="https://www.qnap.com/en/news/2026/qnap-unveils-qai-h1290fx-a-breakthrough-edge-ai-storage-server-for-private-llm-and-generative-ai-workloads">comunicado del QAI-h1290FX</a> (30 de abril
 - <strong>Synology ha pasado de un puente hacia la nube a modelos en el propio equipo, pero solo en beta.</strong> <a href="https://techaeris.com/2025/10/08/diskstation-manager-73-announced-synology/">DSM 7.3 (octubre de 2025)</a> añadió AI Console sobre todo como forma de conectar el NAS con proveedo
 - <strong>Asustor anunció IA local opcional en el Flashstor Gen3.</strong> Para el Computex 2026 (2–5 de junio), <a href="https://www.storagenewsletter.com/2026/04/30/computex-2026-asustor-will-promote-local-ai-usb4-networking-expansion-units-and-24-bays/">Asustor presentó</a> un NAS totalmente flash 
 - La beta de búsqueda con IA de Synology Drive es hasta ahora el paso más claro en esta dirección, porque usa modelos de embeddings en el propio equipo para la búsqueda. El asistente de UGREEN, en cambio, se analizó sin rastreo previo de carpetas en segundo plano. Esto respalda las dos tendencias de l
 - <strong>La subida de los precios de la memoria empuja el hardware NAS en sentido contrario al margen de IA más barato que suponía esta tendencia.</strong> La serie neo+ de Synology, lanzada el 7 de agosto de 2026 según <a href="https://tbreak.com/synology-nas-neo-plus-series-uae">tbreak</a>, incluye
+- El precio del UGREEN iDX6011 Pro de 64 GB se ha movido mucho, pero la causa no está confirmada. Según NAS Compares, la preventa costaba 1.559 US$ (super early bird) frente a un precio recomendado de 2.599 US$. <a href="https://syskb.com/ugreen-idx6011-pro-nas-ia/">SysKB</a> informó el 23 de septiemb
 - UGREEN (iDX6011 e iDX6011 Pro con el asistente Uliya), QNAP (servidor de almacenamiento Edge AI QAI-h1290FX, anunciado el 30 de abril de 2026), Synology (AI Console, AI Runtime y búsqueda con IA en Drive, todos aún en beta) y Asustor (IA local opcional en el Flashstor Gen3, presentado en el Computex
 - ¿La IA en un NAS mantiene mis datos en el equipo?
 - No de forma automática. Los modelos locales pueden procesar los archivos en el NAS, pero varios productos también ofrecen opciones en la nube. La <a href="https://www.synology.com/es-es/company/legal/Services_Data_Collection_Disclosure">declaración de recogida de datos</a> de Synology indica que DSM
@@ -138,14 +139,14 @@
 - NAS 2027 para IA local: Synology, QNAP, UGREEN, Asustor
 - NAS e IA local rumo a 2027: o que Synology, QNAP, UGREEN e Asustor vendem, testam em beta ou anunciaram, seus dados e os preços da memória.
 - <strong>Em parte: os NAS estão ganhando IA local, mas uma memória de IA privada estável e sempre ativa ainda não é comum. UGREEN, QNAP, Synology e Asustor vendem, testam ou anunciam recursos.</strong>
-- Em parte. Em 2026 a UGREEN passou a vender NAS com um assistente de IA local, a QNAP anunciou um servidor de armazenamento Edge AI compatível com GPU (30 de abril de 2026), a Synology tem IA no equipamento em beta e a Asustor anunciou IA local opcional para o Flashstor Gen3 (Computex 2026). A indexa
+- Em parte. Em 2026, a UGREEN começou a vender NAS com assistente de IA local, a QNAP anunciou um servidor de armazenamento Edge AI compatível com GPU (30 de abril de 2026), a Synology tem IA no equipamento em beta e a Asustor anunciou IA local opcional para o Flashstor Gen3 (Computex 2026). A indexaç
 - Lançado ou anunciado em 2026: série UGREEN iDX6011 (assistente local), QNAP QAI-h1290FX (servidor com GPU), Synology AI Console 2.1 e AI Runtime 1.0 (beta), Asustor Flashstor Gen3 (IA local opcional)
 - A indexação contínua em segundo plano ainda não está resolvida: a busca com IA da Synology está em beta e exige um modelo com GPU, e a QNAP também marca sua busca RAG Qsirch como beta
 - 4 marcas de NAS: IA local lançada ou anunciada
 - A IA no equipamento da Synology (AI Console 2.1, AI Runtime 1.0, busca com IA no Drive 4.1) ainda está em beta e exige modelos compatíveis com GPU
-- Continua sendo uma previsão que os NAS ganhem folga dedicada de NPU e uma camada de software estável que indexe arquivos continuamente por padrão.
+- Previsão da PromptQuorum, não um compromisso dos fabricantes: os NAS ganharão folga dedicada de NPU e uma camada de software estável que indexará arquivos continuamente por padrão.
 - <strong>A UGREEN vende uma série de NAS com um assistente local integrado.</strong> Seus NASync iDX6011 e iDX6011 Pro executam um assistente local chamado Uliya em uma CPU Intel Core Ultra; o Pro usa um Core Ultra 7 255H com 64 GB de LPDDR5X soldada e não expansível. Na <a href="https://nascompares.
-- <strong>A QNAP mira escritórios pequenos com um servidor com GPU, não com um NAS doméstico.</strong> O <a href="https://www.qnap.com/pt-br/news/2026/qnap-unveils-qai-h1290fx-a-breakthrough-edge-ai-storage-server-for-private-llm-and-generative-ai-workloads">comunicado do QAI-h1290FX</a> (30 de abril 
+- <strong>A QNAP mira escritórios pequenos com um servidor com GPU, não com um NAS doméstico.</strong> O <a href="https://www.qnap.com/en/news/2026/qnap-unveils-qai-h1290fx-a-breakthrough-edge-ai-storage-server-for-private-llm-and-generative-ai-workloads">comunicado do QAI-h1290FX</a> (30 de abril de 
 - <strong>A Synology passou de uma ponte para a nuvem para modelos no próprio equipamento, mas só em beta.</strong> O <a href="https://techaeris.com/2025/10/08/diskstation-manager-73-announced-synology/">DSM 7.3 (outubro de 2025)</a> trouxe o AI Console principalmente como forma de conectar o NAS a pr
 - <strong>A Asustor anunciou IA local opcional no Flashstor Gen3.</strong> Para a Computex 2026 (2 a 5 de junho), a <a href="https://www.storagenewsletter.com/2026/04/30/computex-2026-asustor-will-promote-local-ai-usb4-networking-expansion-units-and-24-bays/">Asustor apresentou</a> um NAS totalmente f
 - O beta da busca com IA do Synology Drive é, até agora, o passo mais claro nessa direção, porque usa modelos de embeddings no próprio equipamento para alimentar a busca. O assistente da UGREEN, por outro lado, foi analisado sem varredura prévia de pastas em segundo plano. Isso apoia as duas tendência
@@ -157,20 +158,20 @@
 - Segundo fabricantes e avaliadores: a série iDX6011 da UGREEN roda um assistente local depois que você baixa os modelos. A QNAP descreve uma base de conhecimento RAG em NAS Edge AI com GPU que indexa arquivos em segundo plano e respeita as permissões das pastas. A busca com IA do Synology Drive ainda
 - Há novos NAS da Synology para 2027?
 - No material da Synology que consultamos, não encontramos nenhuma linha DiskStation de 2027 anunciada. Os lançamentos de 2026 incluem a série neo+. A <a href="https://geekculture.co/synology-expands-storage-video-surveillance-data-protection-lineup-amid-leap-to-agentic-ai/">cobertura da Computex 2026
-- الذكاء الاصطناعي المحلي 2027: ذاكرة NAS
+- الذكاء الاصطناعي المحلي 2027 #7: ذاكرة NAS
 - NAS للذكاء الاصطناعي المحلي 2027: Synology وQNAP
 - أين تقف أجهزة NAS للذكاء الاصطناعي المحلي قبيل 2027: ما تبيعه أو تختبره أو أعلنته UGREEN وSynology وQNAP وAsustor، ومصير بياناتك وأسعار الذاكرة.
 - <strong>جزئياً: تكتسب أجهزة NAS ذكاءً اصطناعياً محلياً، لكن ذاكرة ذكاء اصطناعي خاصة ومستقرة تعمل دائماً ليست شائعة بعد. تبيع UGREEN وQNAP وSynology وAsustor ميزات أو تختبرها أو تعلنها.</strong>
-- جزئياً. في 2026 بدأت UGREEN بيع أجهزة NAS مع مساعد ذكاء اصطناعي محلي، وأعلنت QNAP خادم تخزين Edge AI يدعم GPU (30 أبريل 2026)، وتقدّم Synology الذكاء الاصطناعي على الجهاز بصيغة تجريبية، وأعلنت Asustor ذكاءً محلياً اختيارياً لـ Flashstor Gen3 (Computex 2026). ما تزال الفهرسة المستمرة في الخلفية محدود
+- جزئياً. في 2026 بدأت UGREEN ببيع أجهزة NAS مزودة بمساعد ذكاء اصطناعي محلي، وأعلنت QNAP عن خادم تخزين Edge AI يدعم GPU (30 أبريل 2026)، وتقدّم Synology الذكاء الاصطناعي على الجهاز بصيغة تجريبية، وأعلنت Asustor عن ذكاء اصطناعي محلي اختياري لجهاز Flashstor Gen3 (Computex 2026). لا تزال الفهرسة المستمرة
 - ما أُطلق أو أُعلن في 2026: سلسلة UGREEN iDX6011 (مساعد محلي)، وQNAP QAI-h1290FX (خادم GPU)، وSynology AI Console 2.1 وAI Runtime 1.0 (تجريبي)، وAsustor Flashstor Gen3 (ذكاء اصطناعي محلي اختياري)
 - الفهرسة المستمرة في الخلفية لم تستقر بعد: بحث الذكاء الاصطناعي من Synology تجريبي ويتطلب طرازاً مزوداً بـ GPU، كما تصنّف QNAP بحث Qsirch RAG لديها بأنه تجريبي
 - 4 شركات NAS أطلقت أو أعلنت ذكاءً اصطناعياً محلياً
 - الذكاء الاصطناعي على الجهاز من Synology (AI Console 2.1 وAI Runtime 1.0 وبحث الذكاء الاصطناعي في Drive 4.1) ما يزال تجريبياً ويتطلب طرازات مدعومة مزودة بـ GPU
-- ما يبقى توقعاً هو أن تحصل أجهزة NAS على هامش NPU مخصص وطبقة برمجية مستقرة تفهرس الملفات باستمرار افتراضياً.
+- توقّع PromptQuorum، وليس التزاماً من الشركات المصنّعة، هو أن تحصل أجهزة NAS على هامش NPU مخصص وطبقة برمجية مستقرة تفهرس الملفات باستمرار افتراضياً.
 - <strong>تبيع UGREEN سلسلة NAS مزودة بمساعد محلي مدمج.</strong> يشغّل NASync iDX6011 وiDX6011 Pro مساعداً محلياً اسمه Uliya على معالج Intel Core Ultra؛ ويستخدم طراز Pro معالج Core Ultra 7 255H مع 64 GB من ذاكرة LPDDR5X الملحومة غير القابلة للتوسعة. وفق <a href="https://nascompares.com/2026/01/21/ugre
 - <strong>تستهدف QNAP المكاتب الصغيرة بخادم GPU وليس بجهاز NAS منزلي.</strong> يصف <a href="https://www.qnap.com/en/news/2026/qnap-unveils-qai-h1290fx-a-breakthrough-edge-ai-storage-server-for-private-llm-and-generative-ai-workloads">البيان الصحفي لجهاز QAI-h1290FX</a> (30 أبريل 2026) نظاماً بمعالج AM
 - <strong>انتقلت Synology من جسر إلى السحابة إلى نماذج تعمل على الجهاز، لكن بصيغة تجريبية فقط.</strong> أضاف <a href="https://techaeris.com/2025/10/08/diskstation-manager-73-announced-synology/">DSM 7.3 (أكتوبر 2025)</a> أداة AI Console بوصفها وسيلة لربط NAS بمزودي ذكاء اصطناعي خارجيين في المقام الأول
-- <strong>أعلنت Asustor عن ذكاء اصطناعي محلي اختياري فقط لجهاز Flashstor Gen3.</strong> في معرض Computex 2026 (2–5 يونيو) <a href="https://www.storagenewsletter.com/2026/04/30/computex-2026-asustor-will-promote-local-ai-usb4-networking-expansion-units-and-24-bays/">عرضت Asustor</a> جهاز NAS بذاكرة فلا
+- <strong>أعلنت Asustor عن ذكاء اصطناعي اختياري يعمل محليًا فقط لجهاز Flashstor Gen3.</strong> في معرض Computex 2026 (2–5 يونيو) <a href="https://www.storagenewsletter.com/2026/04/30/computex-2026-asustor-will-promote-local-ai-usb4-networking-expansion-units-and-24-bays/">عرضت Asustor</a> جهاز NAS بذا
 - تُعد النسخة التجريبية من بحث الذكاء الاصطناعي في Synology Drive أوضح خطوة في هذا الاتجاه حتى الآن، لأنها تستخدم نماذج تضمين على الجهاز لدعم البحث. أما مساعد UGREEN فقد جرت مراجعته دون مسح مسبق للمجلدات في الخلفية. وهذا يدعم اتجاهَي السلسلة المذكورين أعلاه: الوكيل الذي يتبع نمط الجزء 8 (<a href="/ar/
 - <strong>يدفع ارتفاع أسعار الذاكرة عتاد NAS في الاتجاه المعاكس لهامش الذكاء الاصطناعي الأرخص الذي افترضه هذا الاتجاه.</strong> تأتي سلسلة neo+ من Synology، التي أُطلقت في 7 أغسطس 2026 وفق <a href="https://tbreak.com/synology-nas-neo-plus-series-uae">tbreak</a>، بذاكرة DDR4 سعة 4 GB دون ECC؛ وقالت Syn
 - UGREEN (iDX6011 وiDX6011 Pro مع المساعد Uliya)، وQNAP (خادم التخزين Edge AI طراز QAI-h1290FX الذي أُعلن في 30 أبريل 2026)، وSynology (AI Console وAI Runtime وبحث الذكاء الاصطناعي في Drive، وكلها ما تزال تجريبية)، وAsustor (ذكاء اصطناعي محلي اختياري في Flashstor Gen3، عُرض في Computex 2026). كانت نما
@@ -184,13 +185,13 @@
 - 로컬 AI NAS 2027: Synology·QNAP 현황
 - 2027년을 앞둔 로컬 AI NAS 현황: UGREEN, Synology, QNAP, Asustor의 판매·베타·발표 기능과 기기에 남는 데이터, 메모리 가격의 영향을 정리합니다.
 - <strong>부분적으로 실현됐습니다. NAS 기기에 로컬 AI가 들어오고 있지만, 안정적이고 상시 작동하는 프라이빗 AI 기억 계층은 아직 보편적이지 않습니다. UGREEN, QNAP, Synology, Asustor가 관련 기능을 판매하거나 테스트하거나 발표했습니다.</strong>
-- 부분적으로 실현됐습니다. 2026년에 UGREEN은 로컬 AI 어시스턴트를 갖춘 NAS를 판매하기 시작했고, QNAP은 GPU를 지원하는 Edge AI 스토리지 서버를 발표했으며(2026년 4월 30일), Synology는 기기 내 AI를 베타로 제공하고, Asustor는 Flashstor Gen3용 선택형 로컬 AI를 발표했습니다(Computex 2026). 지속적인 백그라운드 인덱싱은 아직 제한적이거나 베타이며, 메모리 가격 상승이 NAS 사양은 낮추고 가격은 올리고 있습니다. 현재 하드웨어 선택은 PromptQuorum의 NA
+- 일부는 그렇습니다. 2026년에 UGREEN은 로컬 AI 어시스턴트를 갖춘 NAS를 판매하기 시작했고, QNAP은 GPU를 지원하는 Edge AI 스토리지 서버를 발표했으며(2026년 4월 30일), Synology는 기기 내 AI를 베타로 제공하고, Asustor는 Flashstor Gen3용 선택형 로컬 AI를 발표했습니다(Computex 2026). 상시 가동되는 백그라운드 인덱싱은 여전히 제한적이거나 베타 단계이며, 메모리 가격 상승이 NAS 사양을 낮추고 가격을 높이고 있습니다. 현재 구매할 하드웨어는 PromptQuoru
 - 2026년에 출시·발표된 것: UGREEN iDX6011 시리즈(로컬 어시스턴트), QNAP QAI-h1290FX(GPU 서버), Synology AI Console 2.1 및 AI Runtime 1.0(베타), Asustor Flashstor Gen3(선택형 로컬 AI)
 - 상시 백그라운드 인덱싱은 아직 자리 잡지 않았습니다. Synology의 AI 검색은 베타이며 GPU 모델이 필요하고, QNAP도 Qsirch RAG 검색을 베타로 표시합니다
 - Synology의 기기 내 AI(AI Console 2.1, AI Runtime 1.0, Drive 4.1의 AI 검색)는 아직 베타이며 지원되는 GPU 탑재 모델이 필요합니다
-- 여전히 전망으로 남는 것은 NAS가 전용 NPU 여력과, 기본적으로 파일을 지속 인덱싱하는 안정적인 소프트웨어 계층을 갖추게 되는지 여부입니다.
+- PromptQuorum의 전망이며 제조사의 약속은 아닙니다. NAS가 전용 NPU 여력과, 기본적으로 파일을 지속 인덱싱하는 안정적인 소프트웨어 계층을 갖추게 될 것으로 봅니다.
 - <strong>UGREEN은 로컬 어시스턴트를 내장한 NAS 시리즈를 판매합니다.</strong> NASync iDX6011과 iDX6011 Pro는 Intel Core Ultra CPU에서 Uliya라는 로컬 어시스턴트를 실행합니다. Pro는 Core Ultra 7 255H와 기판에 납땜되어 확장할 수 없는 64 GB LPDDR5X를 사용합니다. <a href="https://nascompares.com/2026/01/21/ugreen-idx6011-pro-ai-nas-review/">NAS Compares 리뷰</a>(2026년
-- <strong>QNAP은 가정용 NAS가 아니라 GPU 서버로 소규모 사무실을 겨냥합니다.</strong> <a href="https://www.qnap.com/ko-kr/news/2026/qnap-unveils-qai-h1290fx-a-breakthrough-edge-ai-storage-server-for-private-llm-and-generative-ai-workloads">QAI-h1290FX 보도자료</a>(2026년 4월 30일)는 16코어 AMD EPYC 7302P, U.2 NVMe/SATA 슬롯 12개, 최대 96 G
+- <strong>QNAP은 가정용 NAS가 아니라 GPU 서버로 소규모 사무실을 겨냥합니다.</strong> <a href="https://www.qnap.com/en/news/2026/qnap-unveils-qai-h1290fx-a-breakthrough-edge-ai-storage-server-for-private-llm-and-generative-ai-workloads">QAI-h1290FX 보도자료</a>(2026년 4월 30일)는 16코어 AMD EPYC 7302P, U.2 NVMe/SATA 슬롯 12개, 최대 96 GB 메
 - <strong>Synology는 클라우드 연결 방식에서 기기 내 모델로 옮겨 왔지만, 아직 베타 단계입니다.</strong> <a href="https://techaeris.com/2025/10/08/diskstation-manager-73-announced-synology/">DSM 7.3(2025년 10월)</a>의 AI Console은 주로 NAS를 외부 AI 제공업체에 연결하는 수단이었습니다. 2026년 6월 22일에는 AI Console 2.0 베타가 이어졌습니다. Synology <a href="https://www.sy
 - <strong>Asustor는 Flashstor Gen3용으로 선택형 로컬 전용 AI를 발표했습니다.</strong> Computex 2026(6월 2일~5일)에서 <a href="https://www.storagenewsletter.com/2026/04/30/computex-2026-asustor-will-promote-local-ai-usb4-networking-expansion-units-and-24-bays/">Asustor는</a> 16 TOPS의 AMD Ryzen 5 Pro 8640U와 M.2 슬롯 6개 또는 12개를 갖
 - Synology의 Drive AI 검색 베타는 기기 내 임베딩 모델로 검색을 구동하므로, 지금까지 이 방향에서 가장 분명한 진전입니다. 반면 UGREEN의 어시스턴트는 디렉터리 백그라운드 사전 크롤링 없이 리뷰되었습니다. 이는 위의 두 시리즈 트렌드를 뒷받침합니다. 8부(<a href="/ko/prompt-bites/local-ai-trend-2027-local-agentic-ai">로컬 에이전틱 AI</a>)의 패턴을 따르는 에이전트는 세션을 넘어 조회할 수 있는 장기 기억을 얻고, 4부(<a href="/ko/prompt-bit
@@ -205,133 +206,142 @@
 
 ### Removed or replaced lines, justification (2026-12-18)
 
-- EN seoTitle: old title said "AI trends" (not "local AI") and named no vendor or NAS 2027 wording; series number stays in the H1
-- EN metaDescription: replaced for NAS 2027 / vendor query wording and the on-device data point; part number stays in the H1
+- EN seoTitle: mandatory gates (local AI wording rule; geo-meta query fit): old title said "AI trends", not "local AI", and named none of the queried terms (NAS 2027, vendor names); series number stays in the H1
+- EN metaDescription: mandatory gate (geo-meta-optimizer, GSC query fit; meta budget): replaced for NAS 2027 / vendor query terms and the on-device data point; part number stays in the H1
 - EN leadAnswerBlock: over the 25-50 word lead rule; dates, products, memory prices and Part 4/8 links remain in the body sections
-- EN quickAnswerTop.answer: said Synology released models on June 22, 2026 as the current state; newer betas now listed, so reworded to "on-device AI in beta"; other facts kept
+- EN quickAnswerTop.answer: verified outdated fact only: the June 22 beta clause was replaced by "on-device AI in beta" (newer betas listed); all other wording restored
 - EN quickAnswer bullet 2: "Drive AI Search" alone as the missing piece is incomplete: QNAP describes background indexing and labels Qsirch RAG a beta
 - EN tldr item 2: named AI Console 2.0; Synology now lists AI Console 2.1 and Drive 4.1 betas
 - EN correction paragraph: visible edit history (PAGE_UPDATER anti-pattern 11); only the correction sentences removed, the forecast sentence kept word for word
 - EN UGREEN paragraph: risk fix (R5): the lead sentence "furthest along on consumer-priced hardware" was an unsourced top-position claim and clashes with the reported EUR 5,999.99 price; replaced with a factual sentence, cloud options sentence appended, rest kept
-- EN QNAP paragraph: not removed: same text kept, sentences appended; press release link now points to the locale version where one exists
-- EN Synology paragraph: outdated beta versions and release-note links that now show 2.1; AI Runtime rack-model list could not be re-verified; DSM 7.3 history, June 22 beta date and no-downgrade warning kept
+- EN QNAP paragraph: not removed: same text kept, sentences appended; press release link unchanged (English, because the localized QNAP news URLs return an empty body)
+- EN Synology paragraph: verified outdated: beta versions and June 22 release-note links superseded by the current beta page; DSM Agent beta no longer listed there; DSM 7.3 history, June 22 beta date, no-downgrade warning and the AI Runtime rack-model limit (re-verified, restored) kept
 - EN Asustor paragraph: not removed: same text kept, one sentence with Asustor's own announcement appended
 - EN always-on paragraph 2: absolute "index and source files never leave the local network" was too strong given cloud options; now conditional
 - EN TrendForce paragraph: not removed: same text kept, newer November 27 forecast appended
+- EN forecast sentence opening: risk fix: attributed to PromptQuorum and marked as not a vendor commitment (it lost its context when the correction note was removed)
 - EN FAQ 5 answer: listed AI Console 2.0 and DSM Agent as betas dated June 22; DSM Agent status could not be confirmed, so it is no longer called a beta here
-- DE seoTitle: old title said "AI trends" (not "local AI") and named no vendor or NAS 2027 wording; series number stays in the H1
-- DE metaDescription: replaced for NAS 2027 / vendor query wording and the on-device data point; part number stays in the H1
+- DE seoTitle: mandatory gates (local AI wording rule; geo-meta query fit): old title said "AI trends", not "local AI", and named none of the queried terms (NAS 2027, vendor names); series number stays in the H1
+- DE metaDescription: mandatory gate (geo-meta-optimizer, GSC query fit; meta budget): replaced for NAS 2027 / vendor query terms and the on-device data point; part number stays in the H1
 - DE leadAnswerBlock: over the 25-50 word lead rule; dates, products, memory prices and Part 4/8 links remain in the body sections
-- DE quickAnswerTop.answer: said Synology released models on June 22, 2026 as the current state; newer betas now listed, so reworded to "on-device AI in beta"; other facts kept
+- DE quickAnswerTop.answer: verified outdated fact only: the June 22 beta clause was replaced by "on-device AI in beta" (newer betas listed); all other wording restored
 - DE quickAnswer bullet 2: "Drive AI Search" alone as the missing piece is incomplete: QNAP describes background indexing and labels Qsirch RAG a beta
 - DE tldr item 2: named AI Console 2.0; Synology now lists AI Console 2.1 and Drive 4.1 betas
 - DE correction paragraph: visible edit history (PAGE_UPDATER anti-pattern 11); only the correction sentences removed, the forecast sentence kept word for word
 - DE UGREEN paragraph: risk fix (R5): the lead sentence "furthest along on consumer-priced hardware" was an unsourced top-position claim and clashes with the reported EUR 5,999.99 price; replaced with a factual sentence, cloud options sentence appended, rest kept
-- DE QNAP paragraph: not removed: same text kept, sentences appended; press release link now points to the locale version where one exists
-- DE Synology paragraph: outdated beta versions and release-note links that now show 2.1; AI Runtime rack-model list could not be re-verified; DSM 7.3 history, June 22 beta date and no-downgrade warning kept
+- DE QNAP paragraph: not removed: same text kept, sentences appended; press release link unchanged (English, because the localized QNAP news URLs return an empty body)
+- DE Synology paragraph: verified outdated: beta versions and June 22 release-note links superseded by the current beta page; DSM Agent beta no longer listed there; DSM 7.3 history, June 22 beta date, no-downgrade warning and the AI Runtime rack-model limit (re-verified, restored) kept
 - DE Asustor paragraph: not removed: same text kept, one sentence with Asustor's own announcement appended
 - DE always-on paragraph 2: absolute "index and source files never leave the local network" was too strong given cloud options; now conditional
 - DE TrendForce paragraph: not removed: same text kept, newer November 27 forecast appended
+- DE forecast sentence opening: risk fix: attributed to PromptQuorum and marked as not a vendor commitment (it lost its context when the correction note was removed)
 - DE FAQ 5 answer: listed AI Console 2.0 and DSM Agent as betas dated June 22; DSM Agent status could not be confirmed, so it is no longer called a beta here
 - DE price paragraph: the euro sale price and ~2,599 EUR list price did not match EN (NAS Compares gives US dollars); now the same figures as EN
-- FR seoTitle: old title said "AI trends" (not "local AI") and named no vendor or NAS 2027 wording; series number stays in the H1
-- FR metaDescription: replaced for NAS 2027 / vendor query wording and the on-device data point; part number stays in the H1
+- FR seoTitle: mandatory gates (local AI wording rule; geo-meta query fit): old title said "AI trends", not "local AI", and named none of the queried terms (NAS 2027, vendor names); series number stays in the H1
+- FR metaDescription: mandatory gate (geo-meta-optimizer, GSC query fit; meta budget): replaced for NAS 2027 / vendor query terms and the on-device data point; part number stays in the H1
 - FR leadAnswerBlock: over the 25-50 word lead rule; dates, products, memory prices and Part 4/8 links remain in the body sections
-- FR quickAnswerTop.answer: said Synology released models on June 22, 2026 as the current state; newer betas now listed, so reworded to "on-device AI in beta"; other facts kept
+- FR quickAnswerTop.answer: verified outdated fact only: the June 22 beta clause was replaced by "on-device AI in beta" (newer betas listed); all other wording restored
 - FR quickAnswer bullet 2: "Drive AI Search" alone as the missing piece is incomplete: QNAP describes background indexing and labels Qsirch RAG a beta
 - FR tldr item 2: named AI Console 2.0; Synology now lists AI Console 2.1 and Drive 4.1 betas
 - FR correction paragraph: visible edit history (PAGE_UPDATER anti-pattern 11); only the correction sentences removed, the forecast sentence kept word for word
 - FR UGREEN paragraph: risk fix (R5): the lead sentence "furthest along on consumer-priced hardware" was an unsourced top-position claim and clashes with the reported EUR 5,999.99 price; replaced with a factual sentence, cloud options sentence appended, rest kept
-- FR QNAP paragraph: not removed: same text kept, sentences appended; press release link now points to the locale version where one exists
-- FR Synology paragraph: outdated beta versions and release-note links that now show 2.1; AI Runtime rack-model list could not be re-verified; DSM 7.3 history, June 22 beta date and no-downgrade warning kept
+- FR QNAP paragraph: not removed: same text kept, sentences appended; press release link unchanged (English, because the localized QNAP news URLs return an empty body)
+- FR Synology paragraph: verified outdated: beta versions and June 22 release-note links superseded by the current beta page; DSM Agent beta no longer listed there; DSM 7.3 history, June 22 beta date, no-downgrade warning and the AI Runtime rack-model limit (re-verified, restored) kept
 - FR Asustor paragraph: not removed: same text kept, one sentence with Asustor's own announcement appended
 - FR always-on paragraph 2: absolute "index and source files never leave the local network" was too strong given cloud options; now conditional
 - FR TrendForce paragraph: not removed: same text kept, newer November 27 forecast appended
+- FR forecast sentence opening: risk fix: attributed to PromptQuorum and marked as not a vendor commitment (it lost its context when the correction note was removed)
 - FR FAQ 5 answer: listed AI Console 2.0 and DSM Agent as betas dated June 22; DSM Agent status could not be confirmed, so it is no longer called a beta here
 - FR price paragraph: the euro sale price and ~2,599 EUR list price did not match EN (NAS Compares gives US dollars); now the same figures as EN
-- JA seoTitle: old title said "AI trends" (not "local AI") and named no vendor or NAS 2027 wording; series number stays in the H1
-- JA metaDescription: replaced for NAS 2027 / vendor query wording and the on-device data point; part number stays in the H1
+- JA seoTitle: mandatory gates (local AI wording rule; geo-meta query fit): old title said "AI trends", not "local AI", and named none of the queried terms (NAS 2027, vendor names); series number stays in the H1
+- JA metaDescription: mandatory gate (geo-meta-optimizer, GSC query fit; meta budget): replaced for NAS 2027 / vendor query terms and the on-device data point; part number stays in the H1
 - JA leadAnswerBlock: over the 25-50 word lead rule; dates, products, memory prices and Part 4/8 links remain in the body sections
-- JA quickAnswerTop.answer: said Synology released models on June 22, 2026 as the current state; newer betas now listed, so reworded to "on-device AI in beta"; other facts kept
+- JA quickAnswerTop.answer: verified outdated fact only: the June 22 beta clause was replaced by "on-device AI in beta" (newer betas listed); all other wording restored
 - JA quickAnswer bullet 2: "Drive AI Search" alone as the missing piece is incomplete: QNAP describes background indexing and labels Qsirch RAG a beta
 - JA tldr item 2: named AI Console 2.0; Synology now lists AI Console 2.1 and Drive 4.1 betas
 - JA correction paragraph: visible edit history (PAGE_UPDATER anti-pattern 11); only the correction sentences removed, the forecast sentence kept word for word
 - JA UGREEN paragraph: risk fix (R5): the lead sentence "furthest along on consumer-priced hardware" was an unsourced top-position claim and clashes with the reported EUR 5,999.99 price; replaced with a factual sentence, cloud options sentence appended, rest kept
-- JA QNAP paragraph: not removed: same text kept, sentences appended; press release link now points to the locale version where one exists
-- JA Synology paragraph: outdated beta versions and release-note links that now show 2.1; AI Runtime rack-model list could not be re-verified; DSM 7.3 history, June 22 beta date and no-downgrade warning kept
+- JA QNAP paragraph: not removed: same text kept, sentences appended; press release link unchanged (English, because the localized QNAP news URLs return an empty body)
+- JA Synology paragraph: verified outdated: beta versions and June 22 release-note links superseded by the current beta page; DSM Agent beta no longer listed there; DSM 7.3 history, June 22 beta date, no-downgrade warning and the AI Runtime rack-model limit (re-verified, restored) kept
 - JA Asustor paragraph: not removed: same text kept, one sentence with Asustor's own announcement appended
 - JA always-on paragraph 2: absolute "index and source files never leave the local network" was too strong given cloud options; now conditional
 - JA TrendForce paragraph: not removed: same text kept, newer November 27 forecast appended
+- JA forecast sentence opening: risk fix: attributed to PromptQuorum and marked as not a vendor commitment (it lost its context when the correction note was removed)
 - JA FAQ 5 answer: listed AI Console 2.0 and DSM Agent as betas dated June 22; DSM Agent status could not be confirmed, so it is no longer called a beta here
-- ZH seoTitle: old title said "AI trends" (not "local AI") and named no vendor or NAS 2027 wording; series number stays in the H1
-- ZH metaDescription: replaced for NAS 2027 / vendor query wording and the on-device data point; part number stays in the H1
+- ZH seoTitle: mandatory gates (local AI wording rule; geo-meta query fit): old title said "AI trends", not "local AI", and named none of the queried terms (NAS 2027, vendor names); series number stays in the H1
+- ZH metaDescription: mandatory gate (geo-meta-optimizer, GSC query fit; meta budget): replaced for NAS 2027 / vendor query terms and the on-device data point; part number stays in the H1
 - ZH leadAnswerBlock: over the 25-50 word lead rule; dates, products, memory prices and Part 4/8 links remain in the body sections
-- ZH quickAnswerTop.answer: said Synology released models on June 22, 2026 as the current state; newer betas now listed, so reworded to "on-device AI in beta"; other facts kept
+- ZH quickAnswerTop.answer: verified outdated fact only: the June 22 beta clause was replaced by "on-device AI in beta" (newer betas listed); all other wording restored
 - ZH quickAnswer bullet 2: "Drive AI Search" alone as the missing piece is incomplete: QNAP describes background indexing and labels Qsirch RAG a beta
 - ZH tldr item 2: named AI Console 2.0; Synology now lists AI Console 2.1 and Drive 4.1 betas
 - ZH correction paragraph: visible edit history (PAGE_UPDATER anti-pattern 11); only the correction sentences removed, the forecast sentence kept word for word
 - ZH UGREEN paragraph: risk fix (R5): the lead sentence "furthest along on consumer-priced hardware" was an unsourced top-position claim and clashes with the reported EUR 5,999.99 price; replaced with a factual sentence, cloud options sentence appended, rest kept
-- ZH QNAP paragraph: not removed: same text kept, sentences appended; press release link now points to the locale version where one exists
-- ZH Synology paragraph: outdated beta versions and release-note links that now show 2.1; AI Runtime rack-model list could not be re-verified; DSM 7.3 history, June 22 beta date and no-downgrade warning kept
+- ZH QNAP paragraph: not removed: same text kept, sentences appended; press release link unchanged (English, because the localized QNAP news URLs return an empty body)
+- ZH Synology paragraph: verified outdated: beta versions and June 22 release-note links superseded by the current beta page; DSM Agent beta no longer listed there; DSM 7.3 history, June 22 beta date, no-downgrade warning and the AI Runtime rack-model limit (re-verified, restored) kept
 - ZH Asustor paragraph: not removed: same text kept, one sentence with Asustor's own announcement appended
 - ZH always-on paragraph 2: absolute "index and source files never leave the local network" was too strong given cloud options; now conditional
 - ZH TrendForce paragraph: not removed: same text kept, newer November 27 forecast appended
+- ZH forecast sentence opening: risk fix: attributed to PromptQuorum and marked as not a vendor commitment (it lost its context when the correction note was removed)
 - ZH FAQ 5 answer: listed AI Console 2.0 and DSM Agent as betas dated June 22; DSM Agent status could not be confirmed, so it is no longer called a beta here
-- ES seoTitle: old title said "AI trends" (not "local AI") and named no vendor or NAS 2027 wording; series number stays in the H1
-- ES metaDescription: replaced for NAS 2027 / vendor query wording and the on-device data point; part number stays in the H1
+- ES seoTitle: mandatory gates (local AI wording rule; geo-meta query fit): old title said "AI trends", not "local AI", and named none of the queried terms (NAS 2027, vendor names); series number stays in the H1
+- ES metaDescription: mandatory gate (geo-meta-optimizer, GSC query fit; meta budget): replaced for NAS 2027 / vendor query terms and the on-device data point; part number stays in the H1
 - ES leadAnswerBlock: over the 25-50 word lead rule; dates, products, memory prices and Part 4/8 links remain in the body sections
-- ES quickAnswerTop.answer: said Synology released models on June 22, 2026 as the current state; newer betas now listed, so reworded to "on-device AI in beta"; other facts kept
+- ES quickAnswerTop.answer: verified outdated fact only: the June 22 beta clause was replaced by "on-device AI in beta" (newer betas listed); all other wording restored
 - ES quickAnswer bullet 2: "Drive AI Search" alone as the missing piece is incomplete: QNAP describes background indexing and labels Qsirch RAG a beta
 - ES tldr item 2: named AI Console 2.0; Synology now lists AI Console 2.1 and Drive 4.1 betas
 - ES correction paragraph: visible edit history (PAGE_UPDATER anti-pattern 11); only the correction sentences removed, the forecast sentence kept word for word
 - ES UGREEN paragraph: risk fix (R5): the lead sentence "furthest along on consumer-priced hardware" was an unsourced top-position claim and clashes with the reported EUR 5,999.99 price; replaced with a factual sentence, cloud options sentence appended, rest kept
-- ES QNAP paragraph: not removed: same text kept, sentences appended; press release link now points to the locale version where one exists
-- ES Synology paragraph: outdated beta versions and release-note links that now show 2.1; AI Runtime rack-model list could not be re-verified; DSM 7.3 history, June 22 beta date and no-downgrade warning kept
+- ES QNAP paragraph: not removed: same text kept, sentences appended; press release link unchanged (English, because the localized QNAP news URLs return an empty body)
+- ES Synology paragraph: verified outdated: beta versions and June 22 release-note links superseded by the current beta page; DSM Agent beta no longer listed there; DSM 7.3 history, June 22 beta date, no-downgrade warning and the AI Runtime rack-model limit (re-verified, restored) kept
 - ES Asustor paragraph: not removed: same text kept, one sentence with Asustor's own announcement appended
 - ES always-on paragraph 2: absolute "index and source files never leave the local network" was too strong given cloud options; now conditional
 - ES TrendForce paragraph: not removed: same text kept, newer November 27 forecast appended
+- ES forecast sentence opening: risk fix: attributed to PromptQuorum and marked as not a vendor commitment (it lost its context when the correction note was removed)
 - ES FAQ 5 answer: listed AI Console 2.0 and DSM Agent as betas dated June 22; DSM Agent status could not be confirmed, so it is no longer called a beta here
-- PT seoTitle: old title said "AI trends" (not "local AI") and named no vendor or NAS 2027 wording; series number stays in the H1
-- PT metaDescription: replaced for NAS 2027 / vendor query wording and the on-device data point; part number stays in the H1
+- PT seoTitle: mandatory gates (local AI wording rule; geo-meta query fit): old title said "AI trends", not "local AI", and named none of the queried terms (NAS 2027, vendor names); series number stays in the H1
+- PT metaDescription: mandatory gate (geo-meta-optimizer, GSC query fit; meta budget): replaced for NAS 2027 / vendor query terms and the on-device data point; part number stays in the H1
 - PT leadAnswerBlock: over the 25-50 word lead rule; dates, products, memory prices and Part 4/8 links remain in the body sections
-- PT quickAnswerTop.answer: said Synology released models on June 22, 2026 as the current state; newer betas now listed, so reworded to "on-device AI in beta"; other facts kept
+- PT quickAnswerTop.answer: verified outdated fact only: the June 22 beta clause was replaced by "on-device AI in beta" (newer betas listed); all other wording restored
 - PT quickAnswer bullet 2: "Drive AI Search" alone as the missing piece is incomplete: QNAP describes background indexing and labels Qsirch RAG a beta
 - PT tldr item 2: named AI Console 2.0; Synology now lists AI Console 2.1 and Drive 4.1 betas
 - PT correction paragraph: visible edit history (PAGE_UPDATER anti-pattern 11); only the correction sentences removed, the forecast sentence kept word for word
 - PT UGREEN paragraph: risk fix (R5): the lead sentence "furthest along on consumer-priced hardware" was an unsourced top-position claim and clashes with the reported EUR 5,999.99 price; replaced with a factual sentence, cloud options sentence appended, rest kept
-- PT QNAP paragraph: not removed: same text kept, sentences appended; press release link now points to the locale version where one exists
-- PT Synology paragraph: outdated beta versions and release-note links that now show 2.1; AI Runtime rack-model list could not be re-verified; DSM 7.3 history, June 22 beta date and no-downgrade warning kept
+- PT QNAP paragraph: not removed: same text kept, sentences appended; press release link unchanged (English, because the localized QNAP news URLs return an empty body)
+- PT Synology paragraph: verified outdated: beta versions and June 22 release-note links superseded by the current beta page; DSM Agent beta no longer listed there; DSM 7.3 history, June 22 beta date, no-downgrade warning and the AI Runtime rack-model limit (re-verified, restored) kept
 - PT Asustor paragraph: not removed: same text kept, one sentence with Asustor's own announcement appended
 - PT always-on paragraph 2: absolute "index and source files never leave the local network" was too strong given cloud options; now conditional
 - PT TrendForce paragraph: not removed: same text kept, newer November 27 forecast appended
+- PT forecast sentence opening: risk fix: attributed to PromptQuorum and marked as not a vendor commitment (it lost its context when the correction note was removed)
 - PT FAQ 5 answer: listed AI Console 2.0 and DSM Agent as betas dated June 22; DSM Agent status could not be confirmed, so it is no longer called a beta here
-- AR seoTitle: old title said "AI trends" (not "local AI") and named no vendor or NAS 2027 wording; series number stays in the H1
-- AR metaDescription: replaced for NAS 2027 / vendor query wording and the on-device data point; part number stays in the H1
+- AR seoTitle: mandatory gates (local AI wording rule; geo-meta query fit): old title said "AI trends", not "local AI", and named none of the queried terms (NAS 2027, vendor names); series number stays in the H1
+- AR metaDescription: mandatory gate (geo-meta-optimizer, GSC query fit; meta budget): replaced for NAS 2027 / vendor query terms and the on-device data point; part number stays in the H1
 - AR leadAnswerBlock: over the 25-50 word lead rule; dates, products, memory prices and Part 4/8 links remain in the body sections
-- AR quickAnswerTop.answer: said Synology released models on June 22, 2026 as the current state; newer betas now listed, so reworded to "on-device AI in beta"; other facts kept
+- AR quickAnswerTop.answer: verified outdated fact only: the June 22 beta clause was replaced by "on-device AI in beta" (newer betas listed); all other wording restored
 - AR quickAnswer bullet 2: "Drive AI Search" alone as the missing piece is incomplete: QNAP describes background indexing and labels Qsirch RAG a beta
 - AR tldr item 2: named AI Console 2.0; Synology now lists AI Console 2.1 and Drive 4.1 betas
 - AR correction paragraph: visible edit history (PAGE_UPDATER anti-pattern 11); only the correction sentences removed, the forecast sentence kept word for word
 - AR UGREEN paragraph: risk fix (R5): the lead sentence "furthest along on consumer-priced hardware" was an unsourced top-position claim and clashes with the reported EUR 5,999.99 price; replaced with a factual sentence, cloud options sentence appended, rest kept
-- AR QNAP paragraph: not removed: same text kept, sentences appended; press release link now points to the locale version where one exists
-- AR Synology paragraph: outdated beta versions and release-note links that now show 2.1; AI Runtime rack-model list could not be re-verified; DSM 7.3 history, June 22 beta date and no-downgrade warning kept
+- AR QNAP paragraph: not removed: same text kept, sentences appended; press release link unchanged (English, because the localized QNAP news URLs return an empty body)
+- AR Synology paragraph: verified outdated: beta versions and June 22 release-note links superseded by the current beta page; DSM Agent beta no longer listed there; DSM 7.3 history, June 22 beta date, no-downgrade warning and the AI Runtime rack-model limit (re-verified, restored) kept
 - AR Asustor paragraph: not removed: same text kept, one sentence with Asustor's own announcement appended
 - AR always-on paragraph 2: absolute "index and source files never leave the local network" was too strong given cloud options; now conditional
 - AR TrendForce paragraph: not removed: same text kept, newer November 27 forecast appended
+- AR forecast sentence opening: risk fix: attributed to PromptQuorum and marked as not a vendor commitment (it lost its context when the correction note was removed)
 - AR FAQ 5 answer: listed AI Console 2.0 and DSM Agent as betas dated June 22; DSM Agent status could not be confirmed, so it is no longer called a beta here
-- KO seoTitle: old title said "AI trends" (not "local AI") and named no vendor or NAS 2027 wording; series number stays in the H1
-- KO metaDescription: replaced for NAS 2027 / vendor query wording and the on-device data point; part number stays in the H1
+- KO seoTitle: mandatory gates (local AI wording rule; geo-meta query fit): old title said "AI trends", not "local AI", and named none of the queried terms (NAS 2027, vendor names); series number stays in the H1
+- KO metaDescription: mandatory gate (geo-meta-optimizer, GSC query fit; meta budget): replaced for NAS 2027 / vendor query terms and the on-device data point; part number stays in the H1
 - KO leadAnswerBlock: over the 25-50 word lead rule; dates, products, memory prices and Part 4/8 links remain in the body sections
-- KO quickAnswerTop.answer: said Synology released models on June 22, 2026 as the current state; newer betas now listed, so reworded to "on-device AI in beta"; other facts kept
+- KO quickAnswerTop.answer: verified outdated fact only: the June 22 beta clause was replaced by "on-device AI in beta" (newer betas listed); all other wording restored
 - KO quickAnswer bullet 2: "Drive AI Search" alone as the missing piece is incomplete: QNAP describes background indexing and labels Qsirch RAG a beta
 - KO tldr item 2: named AI Console 2.0; Synology now lists AI Console 2.1 and Drive 4.1 betas
 - KO correction paragraph: visible edit history (PAGE_UPDATER anti-pattern 11); only the correction sentences removed, the forecast sentence kept word for word
 - KO UGREEN paragraph: risk fix (R5): the lead sentence "furthest along on consumer-priced hardware" was an unsourced top-position claim and clashes with the reported EUR 5,999.99 price; replaced with a factual sentence, cloud options sentence appended, rest kept
-- KO QNAP paragraph: not removed: same text kept, sentences appended; press release link now points to the locale version where one exists
-- KO Synology paragraph: outdated beta versions and release-note links that now show 2.1; AI Runtime rack-model list could not be re-verified; DSM 7.3 history, June 22 beta date and no-downgrade warning kept
+- KO QNAP paragraph: not removed: same text kept, sentences appended; press release link unchanged (English, because the localized QNAP news URLs return an empty body)
+- KO Synology paragraph: verified outdated: beta versions and June 22 release-note links superseded by the current beta page; DSM Agent beta no longer listed there; DSM 7.3 history, June 22 beta date, no-downgrade warning and the AI Runtime rack-model limit (re-verified, restored) kept
 - KO Asustor paragraph: not removed: same text kept, one sentence with Asustor's own announcement appended
 - KO always-on paragraph 2: absolute "index and source files never leave the local network" was too strong given cloud options; now conditional
 - KO TrendForce paragraph: not removed: same text kept, newer November 27 forecast appended
+- KO forecast sentence opening: risk fix: attributed to PromptQuorum and marked as not a vendor commitment (it lost its context when the correction note was removed)
 - KO FAQ 5 answer: listed AI Console 2.0 and DSM Agent as betas dated June 22; DSM Agent status could not be confirmed, so it is no longer called a beta here
 
 - EN title (H1): long "Part 7 of 10" heading pushed the lead and Key Takeaways below the first screen (all 9 locales failed test:above-fold); shortened, hero regenerated; "Part 7 of 10" stays in the first body section
@@ -370,3 +380,5 @@
 - PT quickAnswer bullet 1: named AI Console 2.0; Synology's beta page now lists AI Console 2.1, only the version number changed
 - AR quickAnswer bullet 1: named AI Console 2.0; Synology's beta page now lists AI Console 2.1, only the version number changed
 - KO quickAnswer bullet 1: named AI Console 2.0; Synology's beta page now lists AI Console 2.1, only the version number changed
+- DE/FR/other price sentence: unsupported fact: the old text attributed a EUR 1,559 deposit-holder price to ComputerBase; pages 1-3 of the cited thread contain no such figure (2026-12-18), so the US dollar figures from NAS Compares are used as in EN
+- AR title and es prices: D2/D3 review fixes (wording matched to EN; number format)
