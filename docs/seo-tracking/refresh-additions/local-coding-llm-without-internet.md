@@ -1,0 +1,2586 @@
+
+## 2026-12-18 (vs 03991a0f6)
+- Local Coding LLM Without Internet: Offline Setup 2026
+- A fully offline coding setup in 2026 fits in roughly 60 GB on disk and survives a 14-hour flight without a single network call. The stack is one local LLM (Qwen3-Coder 30B), one editor tool (Cline or Aider), one offline documentation mirror (DevDocs or Zeal), one cached package registry (Verdaccio f
+- Offline coding stack tested on a 14-hour flight: local LLM, cached npm and pip, DevDocs and ripgrep, about 60 GB on disk. Pre-flight checklist included.
+- A coding setup that survives a 14-hour flight: about 60 GB on disk with a local coding model, offline docs and cached npm and pip. Checklist inside.
+- NVIDIA RTX 5090 Laptop 24 GB
+- **A fully offline coding setup needs five things on disk before you disconnect: a local model such as Qwen3-Coder 30B (about 19 GB in Ollama), an editor tool (Cline or Aider), offline documentation, a package cache and local code search.**
+- Yes, for the work you already know how to do. A local LLM (Qwen3-Coder 30B) handles refactors, code questions and review without a network connection. The friction is in the surrounding tools: package managers that fetch from public registries, documentation sites and Stack Overflow searches. Each h
+- Recommended stack: Qwen3-Coder 30B (or Qwen2.5-Coder 7B), Cline or Aider, DevDocs, Verdaccio and devpi, ripgrep and rga.
+- Disk budget: roughly 50–80 GB for model, docs and package caches. A Stack Overflow archive is extra (about 107 GB as a Kiwix file).
+- Comfortable hardware: a MacBook Pro with M5 Pro or M5 Max and 64 GB unified memory holds the 30B model, your editor and Docker together.
+- What breaks: installing packages that are not in your cache, and asking the model about libraries newer than its training data.
+- Before you board: pull the model, warm the package cache, download the docs, clone your repos and rehearse with Wi-Fi off.
+- Hardware: Unified Memory and VRAM
+- **Disk budget: roughly 50–80 GB.** Qwen3-Coder 30B Q4_K_M is about 19 GB in Ollama, documentation takes a few GB, and the rest is package caches sized to the languages and projects you touch. A Stack Overflow archive comes on top: the English Kiwix file is about 107 GB.
+- **Hardware floor:** 32 GB unified memory (Apple Silicon) or 24 GB VRAM (discrete GPU) for the 30B model, 16 GB unified memory for the 7B fallback. Comfortable choice: a MacBook Pro with M5 Pro or M5 Max and 64 GB.
+- **Cline and Aider both work against a local Ollama or llama.cpp endpoint.** Cline sends usage telemetry by default, so turn it off; Aider collects analytics only if you opt in. Continue.dev, used in the flight test below, shipped its final 2.0.0 release in June 2026 and is no longer maintained. GitH
+- **The two things that genuinely break:** installing brand-new third-party packages (no cache hit, no fallback) and asking the model about APIs newer than its training data. Prepare for both by caching packages and cloning library source before you leave.
+- **Stack:** Qwen3-Coder 30B (or Qwen2.5-Coder 7B), Cline or Aider, DevDocs or Zeal, Verdaccio (npm) and devpi (pip), ripgrep and rga.
+- **Disk total:** about 50–80 GB depending on language coverage, plus about 107 GB if you also carry the English Stack Overflow archive.
+- **Comfortable hardware:** MacBook Pro with M5 Pro or M5 Max and 64 GB. Unified memory means the model, your editor and Docker share one pool.
+- **Offline versus online:** the local model behaves the same with or without a connection. The friction is around the model, not in it.
+- **Autocomplete latency:** about 280 ms on an M5 MacBook Pro, with no network round trip.
+- **Licences:** Ollama (MIT), Cline and Aider (Apache 2.0), Qwen3-Coder 30B (open weights, Apache 2.0), DevDocs (MPL 2.0), Zeal (GPL 3.0). Codestral 22B is different: its Mistral Non-Production License covers research and testing, not commercial work.
+- A fully offline coding setup in 2026 is one local LLM, one editor tool, one cached package registry per language, one docs mirror and one local search tool, in roughly 50–80 GB of disk.
+- Cline or Aider + Ollama + Qwen3-Coder 30B
+- Stack Overflow ZIM file read with Kiwix
+- You do not need all ten of these on day one. The minimum useful offline setup is the LLM, Cline or Aider, and the package cache for the language you are using on the trip. Add DevDocs and a Stack Overflow archive once the basics work.
+- **The setup was tested on a transpacific flight in March 2026: 14 hours, no Wi-Fi (the airline pass purchased at the gate failed and never came back).** What follows is what worked, what almost broke and what would have stopped the trip without preparation. Since that flight, Continue.dev has shippe
+- **Hour 8 — Asked the model about a library released in February 2026.** It hallucinated the API confidently. Qwen3-Coder 30B was published in mid-2025, so a February 2026 release could not be in its training data. The fix: I had `rga`-indexed the library\'s repo locally before the flight. Searched t
+- Install and configure your editor tool. Install the Cline extension in VS Code, or Aider in a terminal, and point it at `http://localhost:11434` (the Ollama default). Test with one small edit. If you keep using Continue.dev 2.0.0, set up its local model before you leave.
+- Download your documentation. In DevDocs, enable the docs you need (TypeScript, Node, React, Python, Rust) and download them for offline use, or install the matching Zeal docsets.
+- Stop background calls. Set `OLLAMA_NO_CLOUD=1` and restart Ollama, turn off telemetry and automatic updates in your editor tools, then check with a firewall or network monitor if nothing should leave the machine.
+- Hardware: A 64 GB MacBook Pro Leaves the Most Headroom
+- **For offline coding on a laptop, a MacBook Pro with M5 Pro or M5 Max and 64 GB unified memory is a comfortable choice.** The GPU and CPU share one memory pool, so the 30B model, your editor, Docker containers and a browser-based docs viewer can stay loaded together. Note that 64 GB needs the M5 Pro
+- **Unified memory means the model is not split between VRAM and system RAM.** When you load Qwen3-Coder 30B Q4_K_M (about 19 GB), it stays in one pool that the rest of your tools also use.
+- **The 30B model fits in 32 GB with roughly 4–6 GB left for context; 64 GB leaves headroom for everything else.** With 64 GB you can keep the model loaded next to a few Docker containers, VS Code, a browser tab with DevDocs and a terminal multiplexer.
+- **Plan for battery drain.** Apple\'s published battery figures are for video and web browsing, not for sustained local AI inference. Bring a USB-C power bank rated for laptops.
+- **Fan noise depends on load.** A laptop generating code for minutes at a time warms up; short autocomplete bursts are much lighter than long agent runs.
+- **Discrete-GPU laptops are limited by VRAM.** A 16 GB card such as the RTX 4090 Laptop GPU cannot hold a 19 GB model entirely, so part of it spills into slower system RAM. The RTX 5090 Laptop GPU has 24 GB.
+- If you already own a 32 GB M3 or M4 MacBook Pro, you do not need to upgrade. The 7B model runs on a 16 GB Mac (about 8 GB left after macOS, so keep the context short) and handles everyday completion well. The 64 GB recommendation is for people buying a machine specifically for offline coding; if you
+- **The model is the biggest memory line item, so choose it before you travel.** Start with Qwen3-Coder 30B; the other entries cover smaller hardware and special cases.
+- **Qwen3-Coder 30B Q4_K_M (about 19 GB in Ollama): the recommended default.** An Apache 2.0 open-weight coding model with tool calling and a 256K context window. It needs about 24 GB of available memory (VRAM on a discrete GPU; on Apple Silicon a 32 GB Mac, because macOS keeps about 8 GB). Ollama def
+- **Qwen2.5-Coder 7B Q4_K_M (about 5 GB): the lightweight fallback.** Runs on a 16 GB Mac (about 8 GB left after macOS) or 8 GB VRAM. Fine for everyday work; multi-step refactors and long-context reasoning are where the 30B pulls ahead.
+- **DeepSeek-V3 is not a laptop model.** It is a very large mixture-of-experts model; Ollama lists the default build at 404 GB. Do not plan a travel setup around it.
+- **Codestral 22B (about 13 GB): a fill-in-the-middle autocomplete model, with a licence catch.** Its Mistral Non-Production License allows research and testing, not commercial work. Check the licence before using it on a paid project.
+- **For the full coding-model comparison,** see [Best Local Coding Models in 2026: Qwen3-Coder vs DeepSeek vs Codestral](/power-local-llm/best-local-coding-models-2026).
+- **cargo (Rust):** `cargo vendor` writes every dependency into a `vendor/` directory in the project and prints a config snippet to add to `.cargo/config.toml`. With both committed, the project builds without the registry. Cargo also caches downloads in `~/.cargo/registry/cache`; pre-warm it with `car
+- **The model knows roughly what it was trained on; everything else lives in offline docs and source code.** Three sources cover most of what you would search for.
+- **DevDocs (web app).** A documentation browser for many languages and frameworks, run by freeCodeCamp. Open `devdocs.io`, enable the docs you use and turn on offline mode to download them. Test it with Wi-Fi off before you leave.
+- **Zeal (desktop app).** A native offline documentation browser for Windows and Linux that uses Dash docsets. On macOS, Dash does the same job. Pick DevDocs or Zeal; you rarely need both.
+- **Stack Overflow archive.** Kiwix publishes ready-made ZIM files that open as a browsable offline site. The full English Stack Overflow file is large, about 107 GB for the 2026 build, so download it well ahead or skip it.
+- **The model itself counts as docs for things in its training data.** Qwen3-Coder 30B handles common standard libraries and major frameworks well, and asking it is often quicker than searching. The split is: model for known APIs, docs for new ones, source code for unknown ones.
+- **`ripgrep` and `rga` are the two tools that make local search fast.** Both are free, small and available on Windows, macOS and Linux.
+- **ripgrep (`rg`): fast text search for code.** A much faster alternative to `grep -r` on large repositories that respects `.gitignore` by default. Use it for "where is this function used" and "find all callers of this API".
+- **Use case 2: "Where in this PDF spec does it say X?"** Run `rga "specific phrase" ~/specs/` instead of skimming the PDFs one by one.
+- **Use case 3: Stack Overflow without a connection.** With the ZIM file open in Kiwix, use its built-in search for legacy topics and error messages.
+- **For questions about your own codebase, ask the editor assistant.** A tool such as Cline can read the project files and point you to the place where, for example, the sign-in flow is handled. Check the answer against the file.
+- **Most major editors work offline; the differences are in extensions, licence activation and the AI features.** What matters is whether the AI features keep working, because that is what you notice when the network drops.
+- **VS Code works offline; AI features depend on the extension and the model.** Cline and other extensions can use a local Ollama endpoint. VS Code can also chat with a local model you add yourself, without a GitHub account, but GitHub Copilot inline suggestions and features that call Microsoft or Git
+- **JetBrains IDEs (IntelliJ, PyCharm, GoLand, WebStorm) can be used offline once activated.** JetBrains offers offline activation codes; check your licence type before you travel. For local AI, use a plugin that accepts a local endpoint, or Aider in a terminal.
+- **Vim and Neovim work offline.** Pair them with Aider in a side terminal pane, or use a Neovim plugin such as `llm.nvim` pointed at a local Ollama.
+- **Emacs works offline.** Pair it with Aider through `aidermacs`, or call the local Ollama HTTP API via `gptel`.
+- **Cursor (renamed Grok Build in late 2026) is not a good offline choice.** Its Tab completion runs on the vendor\'s own models in the cloud, and its documentation lists only cloud providers for your own API keys. Use VS Code with a local extension when you need to work without a connection.
+- For travel, keep agent runs short. An agent loop that rereads whole files uses far more GPU time, and therefore battery, than short completions or a focused question. Aider also has a maintenance caveat: its latest release on PyPI dates from 12 February 2026, more than three months ago.
+- **The setup is robust, but several things still fail.** Knowing them in advance lets you work around them.
+- **The model\'s knowledge of newer APIs.** Qwen does not publish a training cutoff for Qwen3-Coder 30B; the model was released in mid-2025, so later APIs are at best guessed. Clone the source and `rg` for the real signature when in doubt.
+- **Forgot what a library is called?** When you cannot search the web, ask the model for the package name. For well-known libraries it is often right. Verify against your package cache before installing.
+- **Models update via `ollama pull`.** While online, run `ollama pull qwen3-coder:30b` to fetch the current build. To keep the old one, copy it first with `ollama cp qwen3-coder:30b qwen3-coder:30b-backup`.
+- **DevDocs can update its downloaded docs on its own.** Check the setting before a flight so it does not start a large download on airport Wi-Fi.
+- **Stack Overflow archives are rebuilt at irregular intervals.** Check the Kiwix library for a newer file when you want fresher coverage.
+- **Cadence to plan for:** check the model and docs every few months, package caches when you start new work, and the Stack Overflow file once or twice a year. None of this is urgent unless you start on something new.
+- The simplest update workflow: pick one day a month for online maintenance. Pull newer model builds, refresh your docs and run `npm update`, `cargo update` or `pip install --upgrade` on active projects. Then you can go offline again.
+- **Verdaccio runs as a team server too.** Run it on a small office server and have everyone set `npm config set registry http://team-cache.local:4873/`. New developers get the cache automatically; for travel, sync what you need to your laptop first.
+- **Models can be hosted on a team Ollama server.** Run `ollama serve` on an office machine and point each editor at it, then switch back to `localhost:11434` with locally pulled models for travel. Ollama has no built-in authentication, so expose it only on a trusted network.
+- **The benefit:** each large download happens once on the office network instead of once per developer, and the pre-flight checklist gets much shorter.
+- **Mistake 3: assuming Cursor (now Grok Build) Tab completion works offline.** It runs on the vendor\'s servers. Switch to VS Code with a local extension before you travel.
+- **Mistake 5: trusting the model on libraries newer than its training data.** It will hallucinate confidently. For recent releases, treat the output as a guess and verify against the source code.
+- **Mistake 8: leaving the context window at its default.** Ollama uses a 4K context below 24 GB VRAM, which is too small for coding tools. Ollama recommends at least 64,000 tokens for coding tools, which needs more memory, so test the setting before you leave.
+- [Ollama: qwen3-coder tags](https://ollama.com/library/qwen3-coder/tags): model sizes and context window.
+- [Qwen3-Coder 30B model card](https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct): licence (Apache 2.0).
+- [Ollama FAQ](https://docs.ollama.com/faq): model storage paths and how to disable cloud features.
+- [Ollama context length](https://docs.ollama.com/context-length): default context by VRAM.
+- [Codestral 22B model card](https://huggingface.co/mistralai/Codestral-22B-v0.1): Mistral Non-Production License.
+- [Continue repository](https://github.com/continuedev/continue): final 2.0.0 release and read-only notice.
+- [Cline telemetry](https://docs.cline.bot/more-info/telemetry): what Cline sends and how to turn it off.
+- [Aider analytics](https://aider.chat/docs/more/analytics.html): opt-in analytics.
+- [Aider on PyPI](https://pypi.org/project/aider-chat/): release history.
+- [DevDocs repository](https://github.com/freeCodeCamp/devdocs): offline documentation browser.
+- [Kiwix Stack Exchange files](https://download.kiwix.org/zim/stack_exchange/): offline Stack Overflow archives and file sizes.
+- [Apple MacBook Pro specifications](https://www.apple.com/macbook-pro/specs/): memory options by chip.
+- Roughly 50–80 GB on disk depending on coverage: Qwen3-Coder 30B Q4_K_M is about 19 GB, documentation takes a few GB and the rest is package caches per project (npm, pip, cargo, go). A full English Stack Overflow archive adds about 107 GB. The 7B fallback model is about 5 GB.
+- VS Code with a local-model extension such as Cline is a practical choice. JetBrains IDEs work offline once activated. Vim, Neovim and Emacs work offline and pair well with Aider. Cursor (now Grok Build) depends on cloud models for Tab completion, so it is a poor fit.
+- Yes. Ollama runs natively on Linux, Cline and Aider work there, and the usual package managers can install from a local cache or downloaded files. Test GPU drivers on the exact kernel you plan to use before you go offline.
+- You cannot download a new model without a connection. Pull the latest build while online with `ollama pull qwen3-coder:30b`, or pull it on another computer and copy the Ollama models folder across. An installed model does not stop working between updates.
+- Yes, and it is more predictable than relying on patchy in-flight Wi-Fi. The stack assumes no network at all, so a weak signal is treated the same as none. Autocomplete from the local model took about 280 ms on an M5 MacBook Pro, with no network round trip.
+- It depends on your hardware and model. Local inference has no network round trip and behaves the same whatever your connection does; a cloud service can be faster on a good link with large models. The reliable advantage offline is that the local setup works at all.
+- Do local LLMs need an internet connection?
+- Only to download. Once the model file, the runtime and your editor extension are installed, the model answers on your own machine without a connection. Web search, cloud models, sync and updates still need one.
+- How do I move a local model to a computer with no internet?
+- Pull it with Ollama on a connected computer, then copy the Ollama models folder to the offline one (~/.ollama/models on macOS; the Ollama FAQ lists the Linux and Windows paths). Copy the Ollama installer and your editor extension files the same way.
+- Can I still use Continue.dev offline?
+- The final 2.0.0 release can be installed and used with a local model, but the repository is read-only and no longer maintained, so it gets no fixes. For a new setup, choose a maintained tool such as Cline.
+- [Best Local Coding Models in 2026: Qwen3-Coder vs DeepSeek vs Codestral](/power-local-llm/best-local-coding-models-2026): the model side of the equation.
+- LLM local para programar sin internet: guía offline 2026
+- Una configuración de programación completamente offline en 2026 cabe en unos 60 GB en disco y sobrevive un vuelo de 14 horas sin una sola llamada de red. El stack es un LLM local (Qwen3-Coder 30B), una herramienta de editor (Cline o Aider), un espejo de documentación offline (DevDocs o Zeal), un reg
+- Stack de programación offline probado en un vuelo de 14 horas: LLM local, npm y pip en caché, DevDocs y ripgrep, unos 60 GB en disco. Con checklist.
+- Un entorno de programación que aguanta un vuelo de 14 horas: unos 60 GB en disco con modelo local, documentación offline y npm y pip en caché. Con checklist.
+- NVIDIA RTX 5090 Laptop 24 GB
+- **Para programar totalmente offline necesitas cinco cosas en disco antes de desconectarte: un modelo local como Qwen3-Coder 30B (unos 19 GB en Ollama), una herramienta de editor (Cline o Aider), documentación offline, una caché de paquetes y búsqueda de código local.**
+- Sí, para el trabajo que ya sabes hacer. Un LLM local (Qwen3-Coder 30B) se encarga de las refactorizaciones, las preguntas sobre código y la revisión sin conexión de red. La fricción está en las herramientas de alrededor: gestores de paquetes que descargan de registros públicos, sitios de documentaci
+- Stack recomendado: Qwen3-Coder 30B (o Qwen2.5-Coder 7B), Cline o Aider, DevDocs, Verdaccio y devpi, ripgrep y rga.
+- Espacio en disco: unos 50–80 GB para modelo, documentación y cachés de paquetes. Un archivo de Stack Overflow va aparte (unos 107 GB como archivo de Kiwix).
+- Hardware cómodo: un MacBook Pro con M5 Pro o M5 Max y 64 GB de memoria unificada mantiene juntos el modelo 30B, tu editor y Docker.
+- Qué falla: instalar paquetes que no están en tu caché y preguntar al modelo por librerías más recientes que sus datos de entrenamiento.
+- Antes de embarcar: descarga el modelo, calienta la caché de paquetes, baja la documentación, clona tus repos y ensaya con el Wi-Fi apagado.
+- Hardware: memoria unificada y VRAM
+- **Espacio en disco: unos 50–80 GB.** Qwen3-Coder 30B Q4_K_M ocupa unos 19 GB en Ollama, la documentación unos pocos GB y el resto son cachés de paquetes según los lenguajes y proyectos que uses. Un archivo de Stack Overflow se suma aparte: el archivo de Kiwix en inglés ocupa unos 107 GB.
+- **Mínimo de hardware:** 32 GB de memoria unificada (Apple Silicon) o 24 GB de VRAM (GPU discreta) para el modelo 30B, 16 GB de memoria unificada para el 7B de respaldo. Opción cómoda: un MacBook Pro con M5 Pro o M5 Max y 64 GB.
+- **Cline y Aider funcionan contra un endpoint local de Ollama o llama.cpp.** Cline envía telemetría de uso por defecto, así que desactívala; Aider solo recopila analíticas si das tu consentimiento. Continue.dev, usado en la prueba de vuelo de más abajo, publicó su versión final 2.0.0 en junio de 2026
+- **Las dos cosas que de verdad fallan:** instalar paquetes de terceros nuevos (no están en caché y no hay alternativa) y preguntar al modelo por APIs más recientes que sus datos de entrenamiento. Prepárate para ambas cacheando paquetes y clonando el código de las librerías antes de salir.
+- **Stack:** Qwen3-Coder 30B (o Qwen2.5-Coder 7B), Cline o Aider, DevDocs o Zeal, Verdaccio (npm) y devpi (pip), ripgrep y rga.
+- **Disco total:** unos 50–80 GB según los lenguajes que cubras, más unos 107 GB si además llevas el archivo de Stack Overflow en inglés.
+- **Hardware cómodo:** MacBook Pro con M5 Pro o M5 Max y 64 GB. Con memoria unificada, el modelo, tu editor y Docker comparten un mismo espacio.
+- **Offline frente a online:** el modelo local se comporta igual con o sin conexión. La fricción está alrededor del modelo, no en él.
+- **Latencia del autocompletado:** unos 280 ms en un MacBook Pro M5, sin viaje de ida y vuelta por la red.
+- **Licencias:** Ollama (MIT), Cline y Aider (Apache 2.0), Qwen3-Coder 30B (pesos abiertos, Apache 2.0), DevDocs (MPL 2.0), Zeal (GPL 3.0). Codestral 22B es distinto: su licencia Mistral Non-Production License cubre investigación y pruebas, no trabajo comercial.
+- Un entorno de programación totalmente offline en 2026 es un LLM local, una herramienta de editor, un registro de paquetes en caché por lenguaje, un espejo de documentación y una herramienta de búsqueda local, en unos 50–80 GB de disco.
+- Cline o Aider + Ollama + Qwen3-Coder 30B
+- Archivo ZIM de Stack Overflow leído con Kiwix
+- No necesitas las diez cosas el primer día. El mínimo útil es el LLM, Cline o Aider y la caché de paquetes del lenguaje que vayas a usar en el viaje. Añade DevDocs y un archivo de Stack Overflow cuando lo básico funcione.
+- **El setup fue probado en un vuelo transpacífico en marzo de 2026: 14 horas, sin Wi-Fi (el pase de la aerolínea comprado en la puerta falló y nunca volvió).** Lo que sigue es lo que funcionó, lo que casi falló y lo que habría paralizado el viaje sin preparación. Desde aquel vuelo, Continue.dev ha pu
+- **Hora 8 — Le pregunté al modelo sobre una librería publicada en febrero de 2026.** Alucinó la API con confianza. Qwen3-Coder 30B se publicó a mediados de 2025, así que una versión de febrero de 2026 no podía estar en sus datos de entrenamiento. La solución: había indexado localmente el repo de la l
+- Instala y configura tu herramienta de editor. Instala la extensión Cline en VS Code, o Aider en una terminal, y apúntala a `http://localhost:11434` (el valor por defecto de Ollama). Pruébala con una edición pequeña. Si sigues usando Continue.dev 2.0.0, configura su modelo local antes de salir.
+- Descarga la documentación. En DevDocs, activa los docs que necesites (TypeScript, Node, React, Python, Rust) y descárgalos para uso offline, o instala los docsets equivalentes de Zeal.
+- Detén las llamadas en segundo plano. Define `OLLAMA_NO_CLOUD=1` y reinicia Ollama, desactiva la telemetría y las actualizaciones automáticas en tus herramientas de editor y, si nada debe salir del equipo, compruébalo con un cortafuegos o un monitor de red.
+- Hardware: un MacBook Pro de 64 GB deja el mayor margen
+- **Para programar offline en un portátil, un MacBook Pro con M5 Pro o M5 Max y 64 GB de memoria unificada es una opción cómoda.** GPU y CPU comparten un mismo espacio de memoria, así que el modelo 30B, tu editor, los contenedores Docker y un visor de documentación en el navegador pueden permanecer ca
+- **Con memoria unificada, el modelo no se reparte entre VRAM y RAM del sistema.** Al cargar Qwen3-Coder 30B Q4_K_M (unos 19 GB), permanece en un espacio que también usan tus demás herramientas.
+- **El modelo 30B cabe en 32 GB con unos 4–6 GB libres para contexto; 64 GB dejan margen para todo lo demás.** Con 64 GB puedes tener el modelo cargado junto a algunos contenedores Docker, VS Code, una pestaña con DevDocs y un multiplexor de terminal.
+- **Cuenta con el gasto de batería.** Las cifras de batería publicadas por Apple corresponden a vídeo y navegación web, no a inferencia de IA local sostenida. Lleva una batería externa USB-C apta para portátiles.
+- **El ruido del ventilador depende de la carga.** Un portátil que genera código durante minutos se calienta; las ráfagas cortas de autocompletado son mucho más ligeras que las ejecuciones largas de agentes.
+- **Los portátiles con GPU discreta están limitados por la VRAM.** Una tarjeta de 16 GB como la RTX 4090 Laptop GPU no puede alojar entero un modelo de 19 GB, así que parte de él pasa a la RAM del sistema, más lenta. La RTX 5090 Laptop GPU tiene 24 GB.
+- Si ya tienes un MacBook Pro M3 o M4 de 32 GB, no necesitas actualizar. El modelo 7B funciona en un Mac de 16 GB (quedan unos 8 GB tras macOS, así que mantén el contexto corto) y resuelve bien el autocompletado diario. La recomendación de 64 GB es para quien compra un equipo específicamente para prog
+- **El modelo es la partida de memoria más grande, así que elígelo antes de viajar.** Empieza con Qwen3-Coder 30B; las demás entradas cubren hardware más pequeño y casos especiales.
+- **Qwen3-Coder 30B Q4_K_M (unos 19 GB en Ollama): el predeterminado recomendado.** Un modelo de código de pesos abiertos (Apache 2.0) con llamada a herramientas y una ventana de contexto de 256K. Necesita unos 24 GB de memoria disponible (VRAM en una GPU discreta; en Apple Silicon, un Mac de 32 GB, p
+- **Qwen2.5-Coder 7B Q4_K_M (unos 5 GB): la alternativa ligera.** Funciona en un Mac de 16 GB (quedan unos 8 GB tras macOS) o con 8 GB de VRAM. Sirve para el trabajo diario; en refactorizaciones de varios pasos y razonamiento con contexto largo, el 30B va por delante.
+- **DeepSeek-V3 no es un modelo para portátiles.** Es un modelo mixture-of-experts muy grande; Ollama indica 404 GB para la versión por defecto. No planifiques un equipo de viaje en torno a él.
+- **Codestral 22B (unos 13 GB): un modelo de autocompletado fill-in-the-middle, con una salvedad de licencia.** Su Mistral Non-Production License permite investigación y pruebas, no trabajo comercial. Revisa la licencia antes de usarlo en un proyecto de pago.
+- **Para la comparación completa de modelos de código,** consulta [Los mejores modelos locales de código en 2026: Qwen3-Coder vs DeepSeek vs Codestral](/es/power-local-llm/best-local-coding-models-2026).
+- **cargo (Rust):** `cargo vendor` escribe todas las dependencias en un directorio `vendor/` del proyecto e imprime un fragmento de configuración que debes añadir a `.cargo/config.toml`. Con ambos en el repositorio, el proyecto compila sin el registro. Cargo también guarda las descargas en `~/.cargo/r
+- **El modelo sabe, a grandes rasgos, aquello con lo que se entrenó; todo lo demás está en la documentación offline y en el código fuente.** Tres fuentes cubren la mayor parte de lo que buscarías.
+- **DevDocs (app web).** Un navegador de documentación para muchos lenguajes y frameworks, gestionado por freeCodeCamp. Abre `devdocs.io`, activa los docs que uses y enciende el modo offline para descargarlos. Pruébalo con el Wi-Fi apagado antes de salir.
+- **Zeal (app de escritorio).** Un navegador nativo de documentación offline para Windows y Linux que usa docsets de Dash. En macOS, Dash hace lo mismo. Elige DevDocs o Zeal; rara vez necesitas ambos.
+- **Archivo de Stack Overflow.** Kiwix publica archivos ZIM listos que se abren como un sitio navegable offline. El archivo completo de Stack Overflow en inglés es grande, unos 107 GB en la compilación de 2026, así que descárgalo con tiempo o prescinde de él.
+- **El propio modelo cuenta como documentación de lo que está en sus datos de entrenamiento.** Qwen3-Coder 30B maneja bien las bibliotecas estándar habituales y los frameworks principales, y preguntarle suele ser más rápido que buscar. El reparto es: modelo para APIs conocidas, documentación para las 
+- **`ripgrep` y `rga` son las dos herramientas que hacen rápida la búsqueda local.** Ambas son gratuitas, pequeñas y están disponibles en Windows, macOS y Linux.
+- **ripgrep (`rg`): búsqueda rápida de texto en código.** Una alternativa mucho más rápida que `grep -r` en repositorios grandes que respeta `.gitignore` por defecto. Úsalo para "dónde se usa esta función" y "encontrar todas las llamadas a esta API".
+- **Caso de uso 2: "¿En qué parte de este PDF dice X?"** Ejecuta `rga "frase concreta" ~/specs/` en lugar de ojear los PDF uno a uno.
+- **Caso de uso 3: Stack Overflow sin conexión.** Con el archivo ZIM abierto en Kiwix, usa su búsqueda integrada para temas antiguos y mensajes de error.
+- **Para preguntas sobre tu propio código, pregunta al asistente del editor.** Una herramienta como Cline puede leer los archivos del proyecto y señalarte dónde se gestiona, por ejemplo, el inicio de sesión. Comprueba la respuesta en el archivo.
+- **La mayoría de los editores principales funcionan offline; las diferencias están en las extensiones, la activación de licencias y las funciones de IA.** Lo importante es si las funciones de IA siguen funcionando, porque es lo que notas cuando cae la red.
+- **VS Code funciona offline; las funciones de IA dependen de la extensión y del modelo.** Cline y otras extensiones pueden usar un endpoint local de Ollama. VS Code también puede chatear con un modelo local que añadas tú, sin cuenta de GitHub, pero las sugerencias en línea de GitHub Copilot y las fun
+- **Los IDE de JetBrains (IntelliJ, PyCharm, GoLand, WebStorm) pueden usarse offline una vez activados.** JetBrains ofrece códigos de activación offline; revisa tu tipo de licencia antes de viajar. Para IA local, usa un plugin que admita un endpoint local, o Aider en una terminal.
+- **Vim y Neovim funcionan offline.** Combínalos con Aider en un panel de terminal lateral, o usa un plugin de Neovim como `llm.nvim` apuntando a un Ollama local.
+- **Emacs funciona offline.** Combínalo con Aider mediante `aidermacs`, o llama a la API HTTP local de Ollama con `gptel`.
+- **Cursor (renombrado Grok Build a finales de 2026) no es una buena opción offline.** Su autocompletado Tab se ejecuta en los modelos en la nube del proveedor, y su documentación solo lista proveedores en la nube para tus propias claves de API. Usa VS Code con una extensión local cuando necesites tra
+- En viaje, mantén cortas las ejecuciones de agentes. Un bucle de agente que relee archivos enteros usa mucho más tiempo de GPU, y por tanto batería, que autocompletados cortos o una pregunta concreta. Aider además tiene una salvedad de mantenimiento: su última versión en PyPI es del 12 de febrero de 
+- **El entorno es robusto, pero varias cosas siguen fallando.** Conocerlas de antemano te permite rodearlas.
+- **El conocimiento del modelo sobre APIs más nuevas.** Qwen no publica una fecha de corte de entrenamiento para Qwen3-Coder 30B; el modelo salió a mediados de 2025, así que las APIs posteriores, en el mejor caso, se adivinan. Clona el código fuente y busca con `rg` la firma real cuando dudes.
+- **¿Olvidaste cómo se llama una librería?** Si no puedes buscar en la web, pregunta al modelo el nombre del paquete. Con librerías conocidas suele acertar. Verifícalo en tu caché de paquetes antes de instalar.
+- **Los modelos se actualizan con `ollama pull`.** Con conexión, ejecuta `ollama pull qwen3-coder:30b` para bajar la compilación actual. Si quieres conservar la anterior, cópiala antes con `ollama cp qwen3-coder:30b qwen3-coder:30b-backup`.
+- **DevDocs puede actualizar solo sus docs descargados.** Revisa el ajuste antes de un vuelo para que no inicie una descarga grande en el Wi-Fi del aeropuerto.
+- **Los archivos de Stack Overflow se regeneran a intervalos irregulares.** Consulta la biblioteca de Kiwix si quieres una cobertura más reciente.
+- **Cadencia a prever:** revisa modelo y docs cada pocos meses, las cachés de paquetes al empezar trabajo nuevo y el archivo de Stack Overflow una o dos veces al año. Nada urge salvo que empieces algo nuevo.
+- El flujo de actualización más sencillo: elige un día al mes para mantenimiento con conexión. Descarga compilaciones más nuevas de los modelos, refresca la documentación y ejecuta `npm update`, `cargo update` o `pip install --upgrade` en los proyectos activos. Después puedes volver a desconectarte.
+- **Verdaccio también funciona como servidor de equipo.** Ejecútalo en un pequeño servidor de oficina y que todos configuren `npm config set registry http://team-cache.local:4873/`. Los nuevos desarrolladores obtienen la caché automáticamente; para viajar, sincroniza antes lo que necesites en tu portá
+- **Los modelos pueden alojarse en un servidor Ollama del equipo.** Ejecuta `ollama serve` en una máquina de la oficina, apunta cada editor a ella y vuelve a `localhost:11434` con modelos descargados localmente para viajar. Ollama no tiene autenticación integrada, así que expónlo solo en una red de co
+- **La ventaja:** cada descarga grande ocurre una vez en la red de la oficina en lugar de una vez por desarrollador, y la lista previa al vuelo se acorta mucho.
+- **Error 3: suponer que el autocompletado Tab de Cursor (ahora Grok Build) funciona offline.** Se ejecuta en servidores del proveedor. Cambia a VS Code con una extensión local antes de viajar.
+- **Error 5: fiarse del modelo en librerías más nuevas que sus datos de entrenamiento.** Alucinará con seguridad. Con versiones recientes, trata la salida como una suposición y verifícala en el código fuente.
+- **Error 8: dejar la ventana de contexto en su valor por defecto.** Ollama usa un contexto de 4K con menos de 24 GB de VRAM, demasiado pequeño para herramientas de programación. Ollama recomienda al menos 64.000 tokens para estas herramientas, lo que necesita más memoria, así que prueba el ajuste ant
+- [Ollama: etiquetas de qwen3-coder](https://ollama.com/library/qwen3-coder/tags): tamaños de modelo y ventana de contexto.
+- [Ficha del modelo Qwen3-Coder 30B](https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct): licencia (Apache 2.0).
+- [FAQ de Ollama](https://docs.ollama.com/faq): rutas de almacenamiento y cómo desactivar las funciones en la nube.
+- [Longitud de contexto en Ollama](https://docs.ollama.com/context-length): contexto por defecto según la VRAM.
+- [Ficha del modelo Codestral 22B](https://huggingface.co/mistralai/Codestral-22B-v0.1): Mistral Non-Production License.
+- [Repositorio de Continue](https://github.com/continuedev/continue): versión final 2.0.0 y aviso de solo lectura.
+- [Telemetría de Cline](https://docs.cline.bot/more-info/telemetry): qué envía Cline y cómo desactivarlo.
+- [Analíticas de Aider](https://aider.chat/docs/more/analytics.html): analíticas opcionales.
+- [Aider en PyPI](https://pypi.org/project/aider-chat/): historial de versiones.
+- [Repositorio de DevDocs](https://github.com/freeCodeCamp/devdocs): navegador de documentación offline.
+- [Archivos Stack Exchange de Kiwix](https://download.kiwix.org/zim/stack_exchange/): archivos offline de Stack Overflow y sus tamaños.
+- [Especificaciones del MacBook Pro de Apple](https://www.apple.com/es/macbook-pro/specs/): opciones de memoria según el chip.
+- Unos 50–80 GB en disco según la cobertura: Qwen3-Coder 30B Q4_K_M ocupa unos 19 GB, la documentación unos pocos GB y el resto son cachés de paquetes por proyecto (npm, pip, cargo, go). Un archivo completo de Stack Overflow en inglés suma unos 107 GB. El modelo 7B de respaldo ocupa unos 5 GB.
+- VS Code con una extensión para modelos locales como Cline es una opción práctica. Los IDE de JetBrains funcionan offline una vez activados. Vim, Neovim y Emacs funcionan offline y combinan bien con Aider. Cursor (ahora Grok Build) depende de modelos en la nube para el autocompletado Tab, así que enc
+- Sí. Ollama se ejecuta de forma nativa en Linux, Cline y Aider funcionan allí y los gestores de paquetes habituales pueden instalar desde una caché local o archivos descargados. Prueba los controladores de la GPU con el kernel exacto que vayas a usar antes de desconectarte.
+- No puedes descargar un modelo nuevo sin conexión. Descarga la compilación más reciente con `ollama pull qwen3-coder:30b` mientras tengas red, o descárgala en otro ordenador y copia la carpeta de modelos de Ollama. Un modelo instalado no deja de funcionar entre actualizaciones.
+- Sí, y es más predecible que depender de un Wi-Fi a bordo irregular. El entorno asume que no hay red, así que una señal débil se trata como ninguna. El autocompletado del modelo local tardó unos 280 ms en un MacBook Pro M5, sin viaje de ida y vuelta por la red.
+- Depende de tu hardware y del modelo. La inferencia local no tiene viaje por la red y se comporta igual sea cual sea tu conexión; un servicio en la nube puede ser más rápido con buena conexión y modelos grandes. La ventaja segura sin conexión es que el entorno local funciona.
+- ¿Los LLM locales necesitan conexión a internet?
+- Solo para descargar. Una vez instalados el archivo del modelo, el entorno de ejecución y la extensión del editor, el modelo responde en tu propia máquina sin conexión. La búsqueda web, los modelos en la nube, la sincronización y las actualizaciones siguen necesitándola.
+- ¿Cómo paso un modelo local a un equipo sin internet?
+- Descárgalo con Ollama en un equipo conectado y copia la carpeta de modelos de Ollama al equipo sin conexión (~/.ollama/models en macOS; la FAQ de Ollama indica las rutas de Linux y Windows). Copia igual el instalador de Ollama y los archivos de la extensión del editor.
+- ¿Puedo seguir usando Continue.dev offline?
+- La versión final 2.0.0 se puede instalar y usar con un modelo local, pero el repositorio es de solo lectura y ya no se mantiene, así que no recibe correcciones. Para un entorno nuevo, elige una herramienta mantenida como Cline.
+- [Los mejores modelos locales de código en 2026: Qwen3-Coder vs DeepSeek vs Codestral](/es/power-local-llm/best-local-coding-models-2026): el lado del modelo de la ecuación.
+- LLM local para programar sem internet: guia offline 2026
+- Uma configuração de programação completamente offline em 2026 cabe em cerca de 60 GB em disco e sobrevive a um voo de 14 horas sem uma única chamada de rede. A stack é um LLM local (Qwen3-Coder 30B), uma ferramenta de editor (Cline ou Aider), um espelho de documentação offline (DevDocs ou Zeal), um 
+- Stack de programação offline testada em um voo de 14 horas: LLM local, npm e pip em cache, DevDocs e ripgrep, cerca de 60 GB em disco. Com checklist.
+- Um ambiente de programação que aguenta um voo de 14 horas: cerca de 60 GB em disco com modelo local, documentação offline e npm e pip em cache.
+- NVIDIA RTX 5090 Laptop 24 GB
+- **Para programar totalmente offline, você precisa de cinco coisas no disco antes de desconectar: um modelo local como o Qwen3-Coder 30B (cerca de 19 GB no Ollama), uma ferramenta de editor (Cline ou Aider), documentação offline, cache de pacotes e busca de código local.**
+- Sim, para o trabalho que você já sabe fazer. Um LLM local (Qwen3-Coder 30B) cuida de refatorações, perguntas sobre código e revisão sem conexão de rede. O atrito está nas ferramentas ao redor: gerenciadores de pacotes que baixam de registros públicos, sites de documentação e buscas no Stack Overflow
+- Stack recomendada: Qwen3-Coder 30B (ou Qwen2.5-Coder 7B), Cline ou Aider, DevDocs, Verdaccio e devpi, ripgrep e rga.
+- Espaço em disco: cerca de 50–80 GB para modelo, documentação e caches de pacotes. Um arquivo do Stack Overflow é à parte (cerca de 107 GB como arquivo do Kiwix).
+- Hardware confortável: um MacBook Pro com M5 Pro ou M5 Max e 64 GB de memória unificada mantém juntos o modelo 30B, o editor e o Docker.
+- O que falha: instalar pacotes que não estão no cache e perguntar ao modelo sobre bibliotecas mais novas que os dados de treinamento.
+- Antes de embarcar: baixe o modelo, aqueça o cache de pacotes, baixe a documentação, clone seus repositórios e ensaie com o Wi-Fi desligado.
+- Hardware: memória unificada e VRAM
+- **Espaço em disco: cerca de 50–80 GB.** O Qwen3-Coder 30B Q4_K_M ocupa cerca de 19 GB no Ollama, a documentação alguns GB e o restante são caches de pacotes conforme as linguagens e os projetos que você usa. Um arquivo do Stack Overflow vem por cima: o arquivo do Kiwix em inglês tem cerca de 107 GB.
+- **Mínimo de hardware:** 32 GB de memória unificada (Apple Silicon) ou 24 GB de VRAM (GPU dedicada) para o modelo 30B, 16 GB de memória unificada para o 7B de reserva. Escolha confortável: um MacBook Pro com M5 Pro ou M5 Max e 64 GB.
+- **Cline e Aider funcionam com um endpoint local do Ollama ou llama.cpp.** O Cline envia telemetria de uso por padrão, então desative; o Aider só coleta análises se você aceitar. O Continue.dev, usado no teste de voo abaixo, lançou sua versão final 2.0.0 em junho de 2026 e não é mais mantido. As suge
+- **As duas coisas que realmente falham:** instalar pacotes de terceiros novos (não estão no cache e não há alternativa) e perguntar ao modelo sobre APIs mais novas que os dados de treinamento. Prepare-se para as duas fazendo cache de pacotes e clonando o código das bibliotecas antes de sair.
+- **Stack:** Qwen3-Coder 30B (ou Qwen2.5-Coder 7B), Cline ou Aider, DevDocs ou Zeal, Verdaccio (npm) e devpi (pip), ripgrep e rga.
+- **Disco total:** cerca de 50–80 GB conforme as linguagens cobertas, mais cerca de 107 GB se você também levar o arquivo do Stack Overflow em inglês.
+- **Hardware confortável:** MacBook Pro com M5 Pro ou M5 Max e 64 GB. Com memória unificada, o modelo, o editor e o Docker dividem o mesmo espaço.
+- **Offline versus online:** o modelo local se comporta igual com ou sem conexão. O atrito está ao redor do modelo, não nele.
+- **Latência do autocompletar:** cerca de 280 ms em um MacBook Pro M5, sem ida e volta pela rede.
+- **Licenças:** Ollama (MIT), Cline e Aider (Apache 2.0), Qwen3-Coder 30B (pesos abertos, Apache 2.0), DevDocs (MPL 2.0), Zeal (GPL 3.0). O Codestral 22B é diferente: sua Mistral Non-Production License cobre pesquisa e testes, não trabalho comercial.
+- Um ambiente de programação totalmente offline em 2026 é um LLM local, uma ferramenta de editor, um registro de pacotes em cache por linguagem, um espelho de documentação e uma ferramenta de busca local, em cerca de 50–80 GB de disco.
+- Cline ou Aider + Ollama + Qwen3-Coder 30B
+- Arquivo ZIM do Stack Overflow lido com Kiwix
+- Você não precisa dos dez no primeiro dia. O mínimo útil é o LLM, o Cline ou o Aider e o cache de pacotes da linguagem que vai usar na viagem. Adicione o DevDocs e um arquivo do Stack Overflow quando o básico funcionar.
+- **O setup foi testado em um voo transpacífico em março de 2026: 14 horas, sem Wi-Fi (o passe da companhia aérea comprado no portão falhou e nunca mais voltou).** O que segue é o que funcionou, o que quase falhou e o que teria paralisado a viagem sem preparação. Desde aquele voo, o Continue.dev lanço
+- **Hora 8 — Perguntei ao modelo sobre uma biblioteca lançada em fevereiro de 2026.** Ele alucinou a API com confiança. O Qwen3-Coder 30B foi publicado em meados de 2025, então um lançamento de fevereiro de 2026 não poderia estar nos dados de treinamento dele. A solução: eu havia indexado localmente o
+- Instale e configure sua ferramenta de editor. Instale a extensão Cline no VS Code, ou o Aider em um terminal, e aponte para `http://localhost:11434` (o padrão do Ollama). Teste com uma edição pequena. Se continuar usando o Continue.dev 2.0.0, configure o modelo local antes de sair.
+- Baixe a documentação. No DevDocs, ative os docs de que precisa (TypeScript, Node, React, Python, Rust) e baixe-os para uso offline, ou instale os docsets equivalentes do Zeal.
+- Pare as chamadas em segundo plano. Defina `OLLAMA_NO_CLOUD=1` e reinicie o Ollama, desative a telemetria e as atualizações automáticas nas ferramentas de editor e, se nada deve sair da máquina, confira com um firewall ou monitor de rede.
+- Hardware: um MacBook Pro de 64 GB deixa a maior folga
+- **Para programar offline em um notebook, um MacBook Pro com M5 Pro ou M5 Max e 64 GB de memória unificada é uma escolha confortável.** GPU e CPU compartilham o mesmo espaço de memória, então o modelo 30B, o editor, os contêineres Docker e um visualizador de docs no navegador podem ficar carregados j
+- **Com memória unificada, o modelo não fica dividido entre VRAM e RAM do sistema.** Ao carregar o Qwen3-Coder 30B Q4_K_M (cerca de 19 GB), ele permanece em um espaço que as outras ferramentas também usam.
+- **O modelo 30B cabe em 32 GB com cerca de 4–6 GB livres para contexto; 64 GB deixam folga para todo o resto.** Com 64 GB você mantém o modelo carregado junto de alguns contêineres Docker, o VS Code, uma aba com o DevDocs e um multiplexador de terminal.
+- **Conte com o gasto de bateria.** Os números de bateria publicados pela Apple são para vídeo e navegação na web, não para inferência contínua de IA local. Leve um power bank USB-C adequado para notebooks.
+- **O ruído da ventoinha depende da carga.** Um notebook gerando código por minutos esquenta; rajadas curtas de autocompletar são bem mais leves que execuções longas de agentes.
+- **Notebooks com GPU dedicada são limitados pela VRAM.** Uma placa de 16 GB como a RTX 4090 Laptop GPU não comporta por inteiro um modelo de 19 GB, então parte dele vai para a RAM do sistema, mais lenta. A RTX 5090 Laptop GPU tem 24 GB.
+- Se você já tem um MacBook Pro M3 ou M4 de 32 GB, não precisa trocar. O modelo 7B roda em um Mac de 16 GB (sobram cerca de 8 GB depois do macOS, então mantenha o contexto curto) e dá conta do autocompletar do dia a dia. A recomendação de 64 GB é para quem compra uma máquina especificamente para progr
+- **O modelo é o maior consumidor de memória, então escolha antes de viajar.** Comece com o Qwen3-Coder 30B; os outros itens cobrem hardware menor e casos especiais.
+- **Qwen3-Coder 30B Q4_K_M (cerca de 19 GB no Ollama): o padrão recomendado.** Um modelo de código de pesos abertos (Apache 2.0) com chamada de ferramentas e janela de contexto de 256K. Precisa de cerca de 24 GB de memória disponível (VRAM em GPU dedicada; no Apple Silicon, um Mac de 32 GB, porque o m
+- **Qwen2.5-Coder 7B Q4_K_M (cerca de 5 GB): a alternativa leve.** Roda em um Mac de 16 GB (sobram cerca de 8 GB depois do macOS) ou com 8 GB de VRAM. Serve para o trabalho diário; em refatorações de várias etapas e raciocínio com contexto longo, o 30B leva vantagem.
+- **O DeepSeek-V3 não é um modelo para notebook.** É um modelo mixture-of-experts muito grande; o Ollama indica 404 GB para a versão padrão. Não planeje um ambiente de viagem em torno dele.
+- **Codestral 22B (cerca de 13 GB): um modelo de autocompletar fill-in-the-middle, com uma ressalva de licença.** A Mistral Non-Production License permite pesquisa e testes, não trabalho comercial. Confira a licença antes de usar em um projeto pago.
+- **Para a comparação completa de modelos de código,** consulte [Os melhores modelos locais de código em 2026: Qwen3-Coder vs DeepSeek vs Codestral](/pt/power-local-llm/best-local-coding-models-2026).
+- **cargo (Rust):** `cargo vendor` grava todas as dependências em um diretório `vendor/` do projeto e imprime um trecho de configuração para adicionar ao `.cargo/config.toml`. Com os dois no repositório, o projeto compila sem o registro. O Cargo também guarda os downloads em `~/.cargo/registry/cache`;
+- **O modelo sabe, em linhas gerais, aquilo com que foi treinado; todo o resto está na documentação offline e no código-fonte.** Três fontes cobrem a maior parte do que você buscaria.
+- **DevDocs (app web).** Um navegador de documentação para muitas linguagens e frameworks, mantido pelo freeCodeCamp. Abra `devdocs.io`, ative os docs que usa e ligue o modo offline para baixá-los. Teste com o Wi-Fi desligado antes de sair.
+- **Zeal (app de desktop).** Um navegador nativo de documentação offline para Windows e Linux que usa docsets do Dash. No macOS, o Dash faz o mesmo. Escolha DevDocs ou Zeal; raramente você precisa dos dois.
+- **Arquivo do Stack Overflow.** O Kiwix publica arquivos ZIM prontos que abrem como um site navegável offline. O arquivo completo do Stack Overflow em inglês é grande, cerca de 107 GB na versão de 2026, então baixe com antecedência ou dispense.
+- **O próprio modelo conta como documentação do que está nos dados de treinamento.** O Qwen3-Coder 30B lida bem com bibliotecas padrão comuns e os principais frameworks, e perguntar a ele costuma ser mais rápido que buscar. A divisão é: modelo para APIs conhecidas, documentação para as novas, código-f
+- **`ripgrep` e `rga` são as duas ferramentas que tornam rápida a busca local.** As duas são gratuitas, pequenas e disponíveis em Windows, macOS e Linux.
+- **ripgrep (`rg`): busca rápida de texto em código.** Uma alternativa muito mais rápida que `grep -r` em repositórios grandes e que respeita o `.gitignore` por padrão. Use para "onde esta função é usada" e "achar todas as chamadas desta API".
+- **Caso de uso 2: "Onde neste PDF está escrito X?"** Rode `rga "frase específica" ~/specs/` em vez de folhear os PDFs um a um.
+- **Caso de uso 3: Stack Overflow sem conexão.** Com o arquivo ZIM aberto no Kiwix, use a busca integrada para temas antigos e mensagens de erro.
+- **Para perguntas sobre seu próprio código, pergunte ao assistente do editor.** Uma ferramenta como o Cline consegue ler os arquivos do projeto e apontar onde, por exemplo, o fluxo de login é tratado. Confira a resposta no arquivo.
+- **A maioria dos grandes editores funciona offline; as diferenças estão nas extensões, na ativação de licenças e nos recursos de IA.** O que importa é se os recursos de IA continuam funcionando, porque é isso que você percebe quando a rede cai.
+- **O VS Code funciona offline; os recursos de IA dependem da extensão e do modelo.** O Cline e outras extensões podem usar um endpoint local do Ollama. O VS Code também pode conversar com um modelo local que você adiciona, sem conta do GitHub, mas as sugestões inline do GitHub Copilot e os recursos q
+- **As IDEs da JetBrains (IntelliJ, PyCharm, GoLand, WebStorm) podem ser usadas offline depois de ativadas.** A JetBrains oferece códigos de ativação offline; confira seu tipo de licença antes de viajar. Para IA local, use um plugin que aceite um endpoint local, ou o Aider em um terminal.
+- **Vim e Neovim funcionam offline.** Combine com o Aider em um painel de terminal ao lado, ou use um plugin do Neovim como o `llm.nvim` apontado para um Ollama local.
+- **O Emacs funciona offline.** Combine com o Aider via `aidermacs`, ou chame a API HTTP local do Ollama com `gptel`.
+- **O Cursor (renomeado para Grok Build no fim de 2026) não é uma boa escolha offline.** O autocompletar Tab roda nos modelos em nuvem do fornecedor, e a documentação lista apenas provedores em nuvem para suas próprias chaves de API. Use o VS Code com uma extensão local quando precisar trabalhar sem c
+- Em viagem, mantenha curtas as execuções de agentes. Um loop de agente que relê arquivos inteiros usa muito mais tempo de GPU, e portanto bateria, que complementos curtos ou uma pergunta específica. O Aider também tem uma ressalva de manutenção: sua versão mais recente no PyPI é de 12 de fevereiro de
+- **O ambiente é robusto, mas várias coisas ainda falham.** Saber disso de antemão permite contorná-las.
+- **O conhecimento do modelo sobre APIs mais novas.** A Qwen não publica a data de corte de treinamento do Qwen3-Coder 30B; o modelo saiu em meados de 2025, então APIs posteriores são, no máximo, adivinhadas. Clone o código-fonte e procure com `rg` a assinatura real quando tiver dúvida.
+- **Esqueceu o nome de uma biblioteca?** Quando não dá para buscar na web, pergunte ao modelo o nome do pacote. Para bibliotecas conhecidas ele costuma acertar. Confira no seu cache de pacotes antes de instalar.
+- **Os modelos são atualizados com `ollama pull`.** Com conexão, rode `ollama pull qwen3-coder:30b` para baixar a versão atual. Para manter a antiga, copie antes com `ollama cp qwen3-coder:30b qwen3-coder:30b-backup`.
+- **O DevDocs pode atualizar sozinho os docs baixados.** Confira o ajuste antes de um voo para que ele não inicie um download grande no Wi-Fi do aeroporto.
+- **Os arquivos do Stack Overflow são refeitos em intervalos irregulares.** Consulte a biblioteca do Kiwix se quiser cobertura mais recente.
+- **Ritmo a planejar:** revise modelo e docs a cada poucos meses, caches de pacotes ao começar um trabalho novo e o arquivo do Stack Overflow uma ou duas vezes por ano. Nada é urgente, a menos que você comece algo novo.
+- O fluxo de atualização mais simples: escolha um dia por mês para manutenção online. Baixe versões mais novas dos modelos, atualize a documentação e rode `npm update`, `cargo update` ou `pip install --upgrade` nos projetos ativos. Depois pode ficar offline de novo.
+- **O Verdaccio também roda como servidor de equipe.** Rode em um pequeno servidor do escritório e peça que todos definam `npm config set registry http://team-cache.local:4873/`. Novos desenvolvedores recebem o cache automaticamente; para viajar, sincronize antes no notebook o que precisar.
+- **Os modelos podem ficar em um servidor Ollama da equipe.** Rode `ollama serve` em uma máquina do escritório, aponte cada editor para ela e volte para `localhost:11434` com modelos baixados localmente para viajar. O Ollama não tem autenticação embutida, então exponha só em uma rede confiável.
+- **O benefício:** cada download grande acontece uma vez na rede do escritório em vez de uma vez por desenvolvedor, e o checklist pré-voo fica bem mais curto.
+- **Erro 3: supor que o autocompletar Tab do Cursor (agora Grok Build) funciona offline.** Ele roda em servidores do fornecedor. Mude para o VS Code com uma extensão local antes de viajar.
+- **Erro 5: confiar no modelo em bibliotecas mais novas que os dados de treinamento.** Ele vai alucinar com segurança. Em lançamentos recentes, trate a saída como palpite e confira no código-fonte.
+- **Erro 8: deixar a janela de contexto no padrão.** O Ollama usa um contexto de 4K abaixo de 24 GB de VRAM, pequeno demais para ferramentas de programação. O Ollama recomenda pelo menos 64.000 tokens para essas ferramentas, o que exige mais memória, então teste o ajuste antes de sair.
+- [Ollama: tags do qwen3-coder](https://ollama.com/library/qwen3-coder/tags): tamanhos de modelo e janela de contexto.
+- [Ficha do modelo Qwen3-Coder 30B](https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct): licença (Apache 2.0).
+- [FAQ do Ollama](https://docs.ollama.com/faq): locais de armazenamento e como desativar recursos de nuvem.
+- [Tamanho de contexto no Ollama](https://docs.ollama.com/context-length): contexto padrão por VRAM.
+- [Ficha do modelo Codestral 22B](https://huggingface.co/mistralai/Codestral-22B-v0.1): Mistral Non-Production License.
+- [Repositório do Continue](https://github.com/continuedev/continue): versão final 2.0.0 e aviso de somente leitura.
+- [Telemetria do Cline](https://docs.cline.bot/more-info/telemetry): o que o Cline envia e como desativar.
+- [Análises do Aider](https://aider.chat/docs/more/analytics.html): análises opcionais.
+- [Aider no PyPI](https://pypi.org/project/aider-chat/): histórico de versões.
+- [Repositório do DevDocs](https://github.com/freeCodeCamp/devdocs): navegador de documentação offline.
+- [Arquivos Stack Exchange do Kiwix](https://download.kiwix.org/zim/stack_exchange/): arquivos offline do Stack Overflow e tamanhos.
+- [Especificações do MacBook Pro da Apple](https://www.apple.com/br/macbook-pro/specs/): opções de memória por chip.
+- Cerca de 50–80 GB em disco conforme a cobertura: o Qwen3-Coder 30B Q4_K_M tem cerca de 19 GB, a documentação alguns GB e o restante são caches de pacotes por projeto (npm, pip, cargo, go). Um arquivo completo do Stack Overflow em inglês soma cerca de 107 GB. O modelo 7B de reserva tem cerca de 5 GB.
+- O VS Code com uma extensão de modelo local, como o Cline, é uma escolha prática. As IDEs da JetBrains funcionam offline depois de ativadas. Vim, Neovim e Emacs funcionam offline e combinam bem com o Aider. O Cursor (agora Grok Build) depende de modelos em nuvem para o autocompletar Tab, então não é 
+- Sim. O Ollama roda nativamente no Linux, Cline e Aider funcionam lá e os gerenciadores de pacotes comuns instalam a partir de um cache local ou de arquivos baixados. Teste os drivers da GPU no kernel exato que vai usar antes de desconectar.
+- Não dá para baixar um modelo novo sem conexão. Baixe a versão mais recente com `ollama pull qwen3-coder:30b` enquanto estiver online, ou baixe em outro computador e copie a pasta de modelos do Ollama. Um modelo instalado não para de funcionar entre atualizações.
+- Sim, e é mais previsível do que depender de um Wi-Fi de bordo instável. O ambiente parte do princípio de que não há rede, então um sinal fraco é tratado como nenhum. O autocompletar do modelo local levou cerca de 280 ms em um MacBook Pro M5, sem ida e volta pela rede.
+- Depende do seu hardware e do modelo. A inferência local não tem ida e volta pela rede e se comporta igual seja qual for a conexão; um serviço em nuvem pode ser mais rápido com boa conexão e modelos grandes. A vantagem garantida sem conexão é que o ambiente local funciona.
+- LLMs locais precisam de conexão com a internet?
+- Só para baixar. Depois de instalados o arquivo do modelo, o runtime e a extensão do editor, o modelo responde na sua própria máquina sem conexão. Busca na web, modelos em nuvem, sincronização e atualizações ainda precisam dela.
+- Como levar um modelo local para um computador sem internet?
+- Baixe com o Ollama em um computador conectado e copie a pasta de modelos do Ollama para a máquina offline (~/.ollama/models no macOS; o FAQ do Ollama lista os caminhos de Linux e Windows). Copie do mesmo jeito o instalador do Ollama e os arquivos da extensão do editor.
+- Ainda posso usar o Continue.dev offline?
+- A versão final 2.0.0 pode ser instalada e usada com um modelo local, mas o repositório é somente leitura e não é mais mantido, então não recebe correções. Para um ambiente novo, escolha uma ferramenta mantida, como o Cline.
+- [Os melhores modelos locais de código em 2026: Qwen3-Coder vs DeepSeek vs Codestral](/pt/power-local-llm/best-local-coding-models-2026): o lado do modelo da equação.
+- Lokales Coding-LLM ohne Internet: Offline-Setup 2026
+- Eine vollständig offline nutzbare Entwicklungsumgebung passt 2026 auf etwa 60 GB Festplatte und übersteht einen 14-Stunden-Flug ohne einen einzigen Netzwerkaufruf. Der Stack besteht aus einem lokalen LLM (Qwen3-Coder 30B), einem Editor-Werkzeug (Cline oder Aider), einer Offline-Dokumentation (DevDoc
+- Offline-Coding auf einem 14-Stunden-Flug getestet: lokales LLM, gepuffertes npm und pip, DevDocs und ripgrep, etwa 60 GB Speicher. Mit Checkliste.
+- Ein Coding-Setup, das einen 14-Stunden-Flug übersteht: etwa 60 GB mit lokalem Modell, Offline-Dokumentation und gepuffertem npm und pip.
+- NVIDIA RTX 5090 Laptop 24 GB
+- Entwickler, die auf Flügen, in eingeschränkten Umgebungen, bei Kunden ohne VPN-Zugang oder überall dort programmieren müssen, wo das Internet unzuverlässig ist, und eine Umgebung wollen, die bei Netzausfall nicht unbemerkt schlechter wird.
+- **Für vollständig offline programmieren brauchen Sie vor dem Trennen fünf Dinge auf der Festplatte: ein lokales Modell wie Qwen3-Coder 30B (etwa 19 GB in Ollama), ein Editor-Werkzeug (Cline oder Aider), Offline-Dokumentation, einen Paketcache und eine lokale Codesuche.**
+- Ja, für Arbeit, die Sie bereits beherrschen. Ein lokales LLM (Qwen3-Coder 30B) übernimmt Refactorings, Fragen zum Code und Reviews ohne Netzwerkverbindung. Die Reibung liegt bei den Werkzeugen drumherum: Paketmanager, die aus öffentlichen Registern laden, Dokumentationsseiten und Stack-Overflow-Such
+- Empfohlener Stack: Qwen3-Coder 30B (oder Qwen2.5-Coder 7B), Cline oder Aider, DevDocs, Verdaccio und devpi, ripgrep und rga.
+- Speicherbedarf: etwa 50–80 GB für Modell, Dokumentation und Paketcaches. Ein Stack-Overflow-Archiv kommt extra hinzu (etwa 107 GB als Kiwix-Datei).
+- Komfortable Hardware: Ein MacBook Pro mit M5 Pro oder M5 Max und 64 GB Unified Memory hält 30B-Modell, Editor und Docker gleichzeitig.
+- Was nicht geht: Pakete installieren, die nicht im Cache liegen, und das Modell nach Bibliotheken fragen, die neuer als seine Trainingsdaten sind.
+- Vor dem Boarding: Modell laden, Paketcache füllen, Dokumentation herunterladen, Repositorys klonen und mit ausgeschaltetem WLAN proben.
+- Hardware: Unified Memory und VRAM
+- Was offline wirklich scheitert
+- **Fünf Bausteine machen eine Entwicklungsumgebung wirklich offline:** lokales LLM, Editor-Anbindung, Paketcache, Dokumentationsspiegel und lokale Suche. Fehlt einer, stoßen Sie bei echter Arbeit innerhalb einer Stunde auf die Meldung „Internet erforderlich".
+- **Speicherbedarf: etwa 50–80 GB.** Qwen3-Coder 30B Q4_K_M belegt in Ollama etwa 19 GB, die Dokumentation wenige GB, der Rest sind Paketcaches je nach Sprachen und Projekten. Ein Stack-Overflow-Archiv kommt obendrauf: Die englische Kiwix-Datei ist etwa 107 GB groß.
+- **Hardware-Minimum:** 32 GB Unified Memory (Apple Silicon) oder 24 GB VRAM (dedizierte GPU) für das 30B-Modell, 16 GB Unified Memory für den 7B-Ersatz. Komfortable Wahl: ein MacBook Pro mit M5 Pro oder M5 Max und 64 GB.
+- **Cline und Aider arbeiten beide mit einem lokalen Ollama- oder llama.cpp-Endpunkt.** Cline sendet standardmäßig Nutzungstelemetrie, schalten Sie sie ab; Aider erhebt Analysedaten nur mit Ihrer Zustimmung. Continue.dev, im Flugtest unten verwendet, erschien im Juni 2026 in der letzten Version 2.0.0 
+- **Die zwei Dinge, die wirklich scheitern:** neue Drittanbieter-Pakete installieren (kein Cache-Treffer, kein Ausweg) und das Modell nach APIs fragen, die neuer als seine Trainingsdaten sind. Beidem beugen Sie vor, indem Sie vor der Abreise Pakete puffern und den Quellcode der Bibliotheken klonen.
+- **Der 14-Stunden-Flugtest wurde bestanden:** ein echtes Feature ausgeliefert, zwei Bugs behoben, die vollständige Test-Suite ausgeführt, alles ohne einen einzigen Netzwerkaufruf. Das Setup ist praxistauglich, nicht theoretisch.
+- **Stack:** Qwen3-Coder 30B (oder Qwen2.5-Coder 7B), Cline oder Aider, DevDocs oder Zeal, Verdaccio (npm) und devpi (pip), ripgrep und rga.
+- **Speicher gesamt:** etwa 50–80 GB je nach abgedeckten Sprachen, plus etwa 107 GB, wenn Sie auch das englische Stack-Overflow-Archiv mitnehmen.
+- **Komfortable Hardware:** MacBook Pro mit M5 Pro oder M5 Max und 64 GB. Dank Unified Memory teilen sich Modell, Editor und Docker einen Speicher.
+- **Offline und online:** Das lokale Modell verhält sich mit und ohne Verbindung gleich. Die Reibung liegt rund um das Modell, nicht in ihm.
+- **Autocomplete-Latenz:** etwa 280 ms auf einem M5 MacBook Pro, ohne Umweg über das Netzwerk.
+- **Lizenzen:** Ollama (MIT), Cline und Aider (Apache 2.0), Qwen3-Coder 30B (offene Gewichte, Apache 2.0), DevDocs (MPL 2.0), Zeal (GPL 3.0). Codestral 22B ist anders: Die Mistral Non-Production License deckt Forschung und Tests ab, keine kommerzielle Arbeit.
+- **Updates:** Das Setup folgt dem Prinzip „Momentaufnahme, dann nutzen". Ist alles im Cache, bleibt der Stand, bis Sie ihn aktualisieren. Online aktualisieren, dann wieder offline gehen.
+- **Fünf Bausteine, einer für jede Aufgabe, die sonst das Netzwerk übernimmt.** Fehlt einer, scheitert das Setup bei echter Arbeit. Die Tabelle ordnet jedem Online-Werkzeug den Offline-Ersatz und den einzuplanenden Speicherplatz zu.
+- Ein vollständig offline nutzbares Coding-Setup besteht 2026 aus einem lokalen LLM, einem Editor-Werkzeug, einem gepufferten Paketregister je Sprache, einer Dokumentationsspiegelung und einem lokalen Suchwerkzeug, in etwa 50–80 GB Speicher.
+- Denken Sie an alles, was Editor und Terminal normalerweise online erledigen (Pakete holen, Dokumentation nachschlagen, Stack Overflow durchsuchen, Copilot fragen), und legen Sie für jede Aufgabe einen lokalen Ersatz auf den Laptop. Nach dem einmaligen Vorabcaching hängt nichts davon vom Netzwerk ab.
+- Cline oder Aider + Ollama + Qwen3-Coder 30B
+- Stack-Overflow-ZIM-Datei, gelesen mit Kiwix
+- Sie brauchen nicht alle zehn am ersten Tag. Das nützliche Minimum sind das LLM, Cline oder Aider und der Paketcache für die Sprache, die Sie unterwegs verwenden. Ergänzen Sie DevDocs und ein Stack-Overflow-Archiv, wenn die Basis läuft.
+- **Das Setup wurde im März 2026 auf einem Transpazifikflug getestet: 14 Stunden ohne WLAN (der am Gate gekaufte Airline-Pass fiel aus und kam nie zurück).** Im Folgenden steht, was funktionierte, was beinahe scheiterte und was die Reise ohne Vorbereitung zum Stillstand gebracht hätte. Seit diesem Flu
+- Die Ausgabequalität eines lokalen Modells hängt davon ab, wie Sie prompten. Strukturierte Prompting-Techniken, die die Codeerzeugung mit jedem lokalen Modell verbessern, finden Sie unter [Write Better Code With AI](/de/prompt-engineering/write-better-code-with-ai).
+- **Stunde 3 – Ich musste eine neue Abhängigkeit hinzufügen: `@tanstack/react-query`.** `npm install` ausgeführt. Verdaccio lieferte sie aus dem lokalen Cache (ich hatte `npm install` zu Hause einmal als Funktionstest ausgeführt). Gesamtzeit: 4 Sekunden. In `tcpdump` waren keine Netzwerkaufrufe zu seh
+- **Stunde 6 – Ich wollte ein Paket installieren, das nicht im Cache war: `vitest-html-reporter`.** `npm install` scheiterte mit einem 404 von Verdaccio. Das war die erste Wand. Der Ausweg: Ich hatte das Repo lokal geklont, kopierte den Quellcode manuell nach `node_modules` und änderte `package.json` 
+- **Stunde 8 – Fragte das Modell nach einer Bibliothek, die im Februar 2026 veröffentlicht wurde.** Es halluzinierte die API selbstbewusst. Qwen3-Coder 30B wurde Mitte 2025 veröffentlicht, eine Version vom Februar 2026 konnte also nicht in den Trainingsdaten sein. Die Lösung: Ich hatte das Repo der Bi
+- **Stunde 11 – Die vollständige Test-Suite ausgeführt.** 423 Tests, 4,7 Sekunden. Keine Regressionen. Dem Test-Runner ist das Netzwerk egal.
+- **Stunde 13 – Nichts gepusht.** Die Git-Commits sammelten sich lokal. Nach der Landung führte ich in der Flughafenlounge einmal `git push` aus: 17 Commits in einem Push. Das lokal orientierte Git-Modell macht das möglich; nur der abschließende Push braucht das Netz.
+- **Ergebnis:** ein Feature ausgeliefert, zwei Bugs behoben, 11 neue Tests geschrieben, drei Commits, auf die ich noch immer stolz bin. Produktive Stunden: etwa 11 von 14 (der Rest ging für Essen, Schlafen und die widerspenstige Abhängigkeit in Stunde 6 drauf). Das Setup hat sich allein mit diesem Flu
+- Proben Sie zu Hause den „Blackout": WLAN aus, Mobilfunk-Hotspot aus, und arbeiten Sie normal 90 Minuten lang. So finden Sie die Lücken im Cache, bevor Sie sie in 10.000 Metern Höhe finden. Typische Funde: ein reiner TypeScript-Typimport aus `@types`, ein `pnpm install`, das den npm-Cache umgeht, ein
+- **Arbeiten Sie diese Liste am Tag vor dem Verbindungsverlust ab.** Jeder Schritt dauert 1–10 Minuten; die ganze Liste beim ersten Mal etwa eine Stunde, bei späteren Reisen 15 Minuten, weil die Caches erhalten bleiben.
+- Laden Sie das lokale LLM. `ollama pull qwen3-coder:30b` (oder `:7b` auf einem Rechner mit 16 GB). Prüfen Sie mit `ollama run qwen3-coder:30b "say hi"`; die Antwort sollte in Sekunden kommen.
+- Installieren und konfigurieren Sie Ihr Editor-Werkzeug. Installieren Sie die Cline-Erweiterung in VS Code oder Aider im Terminal und richten Sie es auf `http://localhost:11434` (Ollama-Standard). Testen Sie mit einer kleinen Änderung. Wenn Sie Continue.dev 2.0.0 weiter nutzen, richten Sie das lokale
+- Füllen Sie den Paketcache für Ihr Projekt. Wechseln Sie mit `cd` ins Projekt und führen Sie `npm install` aus (oder `pip install -r requirements.txt`, `cargo build` bzw. `go mod download`). Verdaccio, devpi oder Cargo speichern beim ersten Lauf alles auf der Festplatte.
+- Installieren Sie probeweise optionale Abhängigkeiten, die Sie brauchen könnten. Falls Sie unterwegs `@tanstack/react-query` oder `zod` hinzufügen wollen, führen Sie jetzt ein Wegwerf-`npm install` in einem Testverzeichnis aus. Die Pakete landen im Cache.
+- Klonen Sie vorab die Repos, in denen Sie nachschlagen könnten. `git clone --mirror` ist am sichersten: vollständige Historie und alle Branches, ohne später das Netz zu brauchen.
+- Laden Sie die Dokumentation herunter. Aktivieren Sie in DevDocs die benötigten Docs (TypeScript, Node, React, Python, Rust) und laden Sie sie für die Offline-Nutzung, oder installieren Sie die passenden Zeal-Docsets.
+- Laden Sie Docker-Images vorab, die Sie brauchen könnten: `docker pull node:20-alpine`, `docker pull postgres:16` usw. Bei `docker compose up` kommen sie dann aus dem lokalen Speicher.
+- Führen Sie die Test-Suite des Projekts einmal aus. So finden Sie fehlende Build-Artefakte (kompiliertes TypeScript, generierten Prisma-Client), bevor Sie 10.000 Meter vom Netz entfernt sind.
+- Trennen Sie 30 Minuten lang die Verbindung und testen Sie erneut. WLAN und Mobilfunk aus, fünf Minuten echt arbeiten. Was scheitert, beheben Sie jetzt und nicht am Gate.
+- Laden Sie alles auf. Der Akku ist nach dem vergessenen Cache die zweithäufigste Offline-Ausfallursache. Zwei Stunden LLM-Nutzung auf einem M5 MacBook Pro verbrauchen etwa 30–40 % Akku; planen Sie das ein und nehmen Sie eine laptoptaugliche USB-C-Powerbank mit.
+- Unterbinden Sie Hintergrundaufrufe. Setzen Sie `OLLAMA_NO_CLOUD=1` und starten Sie Ollama neu, schalten Sie Telemetrie und automatische Updates in Ihren Editor-Werkzeugen ab und prüfen Sie mit Firewall oder Netzwerkmonitor, wenn nichts den Rechner verlassen soll.
+- Speichern Sie die Checkliste als Skript. Eine 30-zeilige Bash-Datei (`pre-flight.sh`), die `ollama pull`, `npm install`, `pip install`, `git fetch --all` und `docker pull` für Ihre üblichen Abhängigkeiten ausführt, macht daraus einen einzigen Befehl. Der erste Lauf dauert 45 Minuten, spätere nur 5, 
+- Hardware: Ein MacBook Pro mit 64 GB lässt den meisten Spielraum
+- **Für Offline-Coding auf dem Laptop ist ein MacBook Pro mit M5 Pro oder M5 Max und 64 GB Unified Memory eine komfortable Wahl.** GPU und CPU teilen sich einen Speicher, sodass 30B-Modell, Editor, Docker-Container und eine Dokumentationsansicht im Browser gleichzeitig geladen bleiben können. Beachten
+- **Mit Unified Memory ist das Modell nicht auf VRAM und System-RAM verteilt.** Qwen3-Coder 30B Q4_K_M (etwa 19 GB) bleibt in einem Speicher, den auch Ihre anderen Werkzeuge nutzen.
+- **Das 30B-Modell passt in 32 GB, mit etwa 4–6 GB für Kontext; 64 GB lassen Spielraum für alles andere.** Mit 64 GB bleibt das Modell neben einigen Docker-Containern, VS Code, einem Browser-Tab mit DevDocs und einem Terminal-Multiplexer geladen.
+- **Rechnen Sie mit Akkuverbrauch.** Die von Apple veröffentlichten Akkuwerte gelten für Video und Websurfen, nicht für dauerhafte lokale KI-Inferenz. Nehmen Sie eine laptoptaugliche USB-C-Powerbank mit.
+- **Lüftergeräusche hängen von der Last ab.** Ein Laptop, der minutenlang Code erzeugt, wird warm; kurze Autocomplete-Schübe belasten weit weniger als lange Agentenläufe.
+- **Laptops mit dedizierter GPU sind durch den VRAM begrenzt.** Eine 16-GB-Karte wie die RTX 4090 Laptop GPU fasst ein 19-GB-Modell nicht vollständig, ein Teil wandert also in den langsameren System-RAM. Die RTX 5090 Laptop GPU hat 24 GB.
+- Wenn Sie bereits ein MacBook Pro M3 oder M4 mit 32 GB besitzen, müssen Sie nicht aufrüsten. Das 7B-Modell läuft auf einem Mac mit 16 GB (etwa 8 GB bleiben nach macOS, halten Sie den Kontext also kurz) und bewältigt die alltägliche Vervollständigung gut. Die 64-GB-Empfehlung gilt für alle, die ein Ge
+- **Das Modell ist der größte Speicherposten, wählen Sie es also vor der Reise.** Beginnen Sie mit Qwen3-Coder 30B; die übrigen Einträge decken kleinere Hardware und Sonderfälle ab.
+- **Qwen3-Coder 30B Q4_K_M (etwa 19 GB in Ollama): der empfohlene Standard.** Ein Coding-Modell mit offenen Gewichten (Apache 2.0), Tool Calling und 256K Kontextfenster. Es braucht etwa 24 GB verfügbaren Speicher (VRAM bei dedizierter GPU; bei Apple Silicon einen Mac mit 32 GB, weil macOS etwa 8 GB be
+- **Qwen2.5-Coder 7B Q4_K_M (etwa 5 GB): die leichte Alternative.** Läuft auf einem Mac mit 16 GB (etwa 8 GB bleiben nach macOS) oder mit 8 GB VRAM. Für die tägliche Arbeit ausreichend; bei mehrstufigen Refactorings und langem Kontext liegt das 30B-Modell vorn.
+- **DeepSeek-V3 ist kein Laptop-Modell.** Es ist ein sehr großes Mixture-of-Experts-Modell; Ollama gibt für den Standard-Build 404 GB an. Planen Sie kein Reise-Setup damit.
+- **Codestral 22B (etwa 13 GB): ein Fill-in-the-Middle-Autocomplete-Modell, mit einem Lizenzhaken.** Die Mistral Non-Production License erlaubt Forschung und Tests, keine kommerzielle Arbeit. Prüfen Sie die Lizenz vor dem Einsatz in einem bezahlten Projekt.
+- **Nicht verwenden:** Allzweckmodelle unter 13B ohne Coding-Feintuning (Llama 3.2 3B, Qwen3 8B) und jede Quantisierung, die stärker als Q4_K_M ist. Beide scheitern bei echter Programmierarbeit sichtbar.
+- **Den vollständigen Vergleich der Coding-Modelle** finden Sie unter [Best Local Coding Models in 2026: Qwen3-Coder vs DeepSeek vs Codestral](/de/power-local-llm/best-local-coding-models-2026).
+- **Paketmanager sind nach dem LLM die zweithäufigste Offline-Fehlerquelle.** Jede Sprache hat ihren eigenen Mechanismus, das Prinzip ist gleich: alles Nötige vorab holen und bei `install` aus dem lokalen Speicher liefern.
+- **npm (Node.js):** Installieren Sie Verdaccio (`npm install -g verdaccio`), richten Sie npm darauf aus (`npm config set registry http://localhost:4873/`) und führen Sie in jedem Projekt einmal `npm install` aus. Verdaccio speichert jedes Paket lokal; spätere Installationen funktionieren offline. Der
+- **cargo (Rust):** `cargo vendor` schreibt alle Abhängigkeiten in ein `vendor/`-Verzeichnis im Projekt und gibt einen Konfigurationsausschnitt aus, den Sie in `.cargo/config.toml` eintragen. Sind beide eingecheckt, baut das Projekt ohne das Register. Cargo legt Downloads außerdem in `~/.cargo/registr
+- **go (Go):** Am einfachsten ist `go mod vendor` pro Projekt (Go legt wie Cargo ein `vendor/`-Verzeichnis an). Für einen globalen Cache betreiben Sie einen lokalen Athens-Proxy und setzen `GOPROXY=http://localhost:3000`.
+- **pnpm und yarn (npm-Varianten):** Richten Sie sie wie npm auf Verdaccio aus. Der inhaltsadressierte Store von pnpm ist von Haus aus offline-tauglich; ein einmal gespeichertes Paket nutzen alle Projekte.
+- **Brew, apt, dnf (Systempakete):** Für kurze Reisen weniger wichtig, aber gut zu wissen. `brew bundle dump` erzeugt eine Brewfile, die Sie später erneut ausführen können; apt und dnf arbeiten offline mit `apt-get download` und heruntergeladenen `.deb`/`.rpm`-Dateien.
+- Am einfachsten ist Offline-Caching pro Projekt: `cargo vendor` für Rust, `go mod vendor` für Go, `npm install` gegen Verdaccio für Node, `pip download` für Python, jeweils am Vortag. Die systemweiten Caches (Verdaccio-Speicher, ~/.cargo, ~/.npm) decken ab, was projektübergreifend fehlt.
+- **Das Modell weiß ungefähr, womit es trainiert wurde; alles andere steht in Offline-Dokumentation und Quellcode.** Drei Quellen decken das meiste ab, wonach Sie suchen würden.
+- **DevDocs (Web-App).** Ein Dokumentationsbrowser für viele Sprachen und Frameworks, betrieben von freeCodeCamp. Öffnen Sie `devdocs.io`, aktivieren Sie die Docs, die Sie nutzen, und schalten Sie den Offline-Modus ein, um sie zu laden. Testen Sie vor der Abreise mit ausgeschaltetem WLAN.
+- **Zeal (Desktop-App).** Ein nativer Offline-Dokumentationsbrowser für Windows und Linux, der Dash-Docsets nutzt. Unter macOS erledigt das Dash. Wählen Sie DevDocs oder Zeal; beide braucht man selten.
+- **Stack-Overflow-Archiv.** Kiwix veröffentlicht fertige ZIM-Dateien, die sich offline wie eine Website durchsuchen lassen. Die vollständige englische Stack-Overflow-Datei ist groß, beim Build von 2026 etwa 107 GB, laden Sie sie also frühzeitig oder verzichten Sie darauf.
+- **Projektspezifische Dokumentation.** Klonen Sie bei viel genutzten Bibliotheken das Repo und die Quellen der Dokumentationsseite. Die meisten sind statisch und liegen in `docs/`; `mkdocs build` oder `npm run docs:build` erzeugt eine lokale Seite, die Sie mit `python -m http.server` bereitstellen.
+- **Das Modell selbst zählt als Dokumentation für das, was in seinen Trainingsdaten steckt.** Qwen3-Coder 30B kennt gängige Standardbibliotheken und große Frameworks gut, und Nachfragen geht oft schneller als Suchen. Die Aufteilung: Modell für bekannte APIs, Dokumentation für neue, Quellcode für unbek
+- Die Qualität von Stack-Overflow-Inhalten schwankt je nach Tag stark. Das Archiv hilft am meisten bei Legacy-Sprachen und konkreten Fehlermeldungen, also genau dort, wo das Modell schwächer ist. Bei Fragen zu gängigen Frameworks ist das Modell schneller und genauer als die Archivsuche.
+- **`ripgrep` und `rga` sind die zwei Werkzeuge, die die lokale Suche schnell machen.** Beide sind kostenlos, klein und für Windows, macOS und Linux verfügbar.
+- **ripgrep (`rg`): schnelle Textsuche im Code.** Eine deutlich schnellere Alternative zu `grep -r` in großen Repositorys, die `.gitignore` standardmäßig beachtet. Nutzen Sie es für „Wo wird diese Funktion verwendet?" und „Alle Aufrufer dieser API finden".
+- **Anwendungsfall 1 – „Ich brauche ein Beispiel für diese API."** Klonen Sie vorab einige Repositorys, die sie nutzen; `rg "api_function_name" ~/code/examples` findet jede echte Aufrufstelle in Sekundenbruchteilen. Für Nutzungsmuster besser als die Dokumentation.
+- **Anwendungsfall 2: „Wo steht X in dieser PDF-Spezifikation?"** Führen Sie `rga "bestimmte Formulierung" ~/specs/` aus, statt die PDFs einzeln zu überfliegen.
+- **Anwendungsfall 3: Stack Overflow ohne Verbindung.** Öffnen Sie die ZIM-Datei in Kiwix und nutzen Sie die eingebaute Suche für ältere Themen und Fehlermeldungen.
+- **Für Fragen zum eigenen Code fragen Sie den Editor-Assistenten.** Ein Werkzeug wie Cline kann die Projektdateien lesen und zeigen, wo zum Beispiel der Anmeldeablauf behandelt wird. Prüfen Sie die Antwort in der Datei.
+- **Die meisten großen Editoren funktionieren offline; die Unterschiede liegen bei Erweiterungen, Lizenzaktivierung und KI-Funktionen.** Entscheidend ist, ob die KI-Funktionen weiterlaufen, denn das bemerken Sie, wenn das Netz ausfällt.
+- **VS Code funktioniert offline; die KI-Funktionen hängen von Erweiterung und Modell ab.** Cline und andere Erweiterungen können einen lokalen Ollama-Endpunkt nutzen. VS Code kann auch mit einem selbst hinzugefügten lokalen Modell chatten, ohne GitHub-Konto, aber die Inline-Vorschläge von GitHub Copi
+- **JetBrains-IDEs (IntelliJ, PyCharm, GoLand, WebStorm) lassen sich nach der Aktivierung offline nutzen.** JetBrains bietet Offline-Aktivierungscodes; prüfen Sie vor der Reise Ihren Lizenztyp. Für lokale KI nutzen Sie ein Plugin mit lokalem Endpunkt oder Aider im Terminal.
+- **Vim und Neovim funktionieren offline.** Kombinieren Sie sie mit Aider in einem seitlichen Terminalbereich oder nutzen Sie ein Neovim-Plugin wie `llm.nvim` mit lokalem Ollama.
+- **Emacs funktioniert offline.** Kombinieren Sie es über `aidermacs` mit Aider oder rufen Sie die lokale Ollama-HTTP-API mit `gptel` auf.
+- **Cursor (Ende 2026 in Grok Build umbenannt) ist offline keine gute Wahl.** Die Tab-Vervollständigung läuft auf den Cloud-Modellen des Anbieters, und die Dokumentation nennt für eigene API-Schlüssel nur Cloud-Anbieter. Nutzen Sie VS Code mit einer lokalen Erweiterung, wenn Sie ohne Verbindung arbeit
+- Halten Sie Agentenläufe auf Reisen kurz. Eine Agentenschleife, die ganze Dateien erneut liest, braucht weit mehr GPU-Zeit und damit Akku als kurze Vervollständigungen oder eine gezielte Frage. Bei Aider gibt es zudem einen Wartungshinweis: Die neueste Version auf PyPI stammt vom 12. Februar 2026, is
+- Was offline wirklich scheitert (ehrliche Liste)
+- **Das Setup ist robust, aber einiges scheitert trotzdem.** Wer das vorher weiß, kann es umgehen.
+- **Völlig neue Drittanbieter-Pakete installieren.** Ohne Cache-Treffer bleibt nur, den Quellcode manuell einzubinden. Die Lösung ist Vorbeugung: Cachen Sie vorab alles, was Sie brauchen könnten, auch für optionale Ziele.
+- **Das Wissen des Modells über neuere APIs.** Qwen veröffentlicht für Qwen3-Coder 30B keinen Trainings-Cutoff; das Modell erschien Mitte 2025, spätere APIs werden also bestenfalls geraten. Klonen Sie den Quellcode und suchen Sie im Zweifel mit `rg` nach der echten Signatur.
+- **Alles, was OAuth- oder API-Authentifizierung per Netz braucht.** Cloud-Anmeldung, OAuth-Token-Austausch, das SSO-Portal des Teams – nichts davon geht offline. Lösung: vor dem Start anmelden und auf gecachte Token setzen (die meist nach 12–24 Stunden ablaufen).
+- **Browsertests gegen entfernte Dienste.** Tests gegen eine echte API oder Staging-Umgebung scheitern offline. Lösung: lokaler Mock (msw, nock, vcr) mit vorab aufgezeichneten Fixtures.
+- **Bild- und Asset-Erzeugung über externe Dienste.** Cloud-Bildgeneratoren, Font-Dienste und CDN-Assets fallen alle aus. Lösung: feste Assets ins Repo legen oder ein vollständig lokales Bildmodell nutzen (ein eigener Stack).
+- **Name einer Bibliothek vergessen?** Wenn Sie nicht im Web suchen können, fragen Sie das Modell nach dem Paketnamen. Bei bekannten Bibliotheken liegt es oft richtig. Prüfen Sie vor der Installation Ihren Paketcache.
+- **Das Prinzip lautet „Momentaufnahme, dann nutzen": Ist alles im Cache, bleibt der Stand, bis Sie ihn aktualisieren.** Aktualisiert wird online; die Offline-Sitzung nutzt den Stand vom Aktualisierungszeitpunkt.
+- **Modelle aktualisieren Sie mit `ollama pull`.** Führen Sie online `ollama pull qwen3-coder:30b` aus, um den aktuellen Build zu laden. Um den alten zu behalten, kopieren Sie ihn vorher mit `ollama cp qwen3-coder:30b qwen3-coder:30b-backup`.
+- **Paketcaches aktualisieren sich beim nächsten Online-`npm install` / `pip install` / `cargo update`.** Kein besonderer Ablauf: Ihr Paketmanager arbeitet online normal weiter und bleibt offline auf dem letzten Stand.
+- **DevDocs kann heruntergeladene Docs selbst aktualisieren.** Prüfen Sie die Einstellung vor einem Flug, damit im Flughafen-WLAN kein großer Download startet.
+- **Stack-Overflow-Archive werden in unregelmäßigen Abständen neu gebaut.** Schauen Sie in der Kiwix-Bibliothek nach, wenn Sie neuere Inhalte möchten.
+- **Einzuplanender Rhythmus:** Modell und Docs alle paar Monate prüfen, Paketcaches zu Beginn neuer Arbeit, die Stack-Overflow-Datei ein- bis zweimal im Jahr. Nichts davon eilt, solange Sie nichts Neues beginnen.
+- Der einfachste Ablauf: ein Tag im Monat für die Online-Wartung. Neuere Modell-Builds laden, Dokumentation auffrischen und in aktiven Projekten `npm update`, `cargo update` oder `pip install --upgrade` ausführen. Danach können Sie wieder offline gehen.
+- **Teams, die gemeinsam reisen oder in derselben eingeschränkten Umgebung arbeiten, können Caches teilen.** Das ist der Unterschied zwischen 60 GB Download pro Entwickler und einmal 60 GB im Büronetz.
+- **Verdaccio läuft auch als Teamserver.** Betreiben Sie es auf einem kleinen Büroserver und lassen Sie alle `npm config set registry http://team-cache.local:4873/` setzen. Neue Entwickler erhalten den Cache automatisch; für Reisen synchronisieren Sie das Nötige vorher auf den Laptop.
+- **Modelle können auf einem Team-Ollama-Server liegen.** Führen Sie `ollama serve` auf einem Büro-Rechner aus, richten Sie jeden Editor darauf aus und wechseln Sie unterwegs zu `localhost:11434` mit lokal geladenen Modellen. Ollama hat keine eingebaute Authentifizierung, geben Sie es also nur in eine
+- **DevDocs hat keinen eigenen Team-Modus, lässt sich aber leicht als statischer Ordner teilen.** Einmal bauen, unter `http://docs.team.local` bereitstellen, alle setzen ein Lesezeichen. Unterwegs nutzt jeder eine eigene `localhost`-Instanz.
+- **Git lässt sich ohnehin im Team teilen.** Ein lokales Gitea oder selbst gehostetes GitLab im Büronetz gibt allen Zugriff auf die Repos ohne Internet; unterwegs ergänzt durch `git clone --mirror` auf den Laptops.
+- **Container-Images über eine private Registry.** Ein kleines Harbor oder die Registry von Gitea speichert Images einmal; wer reist, holt sie vorher mit `docker pull` auf den Laptop.
+- **Der Nutzen:** Jeder große Download passiert einmal im Büronetz statt einmal pro Entwickler, und die Pre-Flight-Checkliste wird deutlich kürzer.
+- **Fehler 1: das Offline-Setup vor der Reise nicht testen.** Am häufigsten fallen Lücken erst am Flughafen auf. Proben Sie mindestens 24 Stunden vorher 30 Minuten lang zu Hause ohne WLAN und Mobilfunk mit echter Arbeit.
+- **Fehler 2: nur die Pakete cachen, die Sie gerade nutzen, nicht die, die Sie brauchen könnten.** Wenn Sie unterwegs vielleicht eine Abhängigkeit hinzufügen, installieren Sie sie zu Hause einmal als Funktionstest. Der Cache behält sie.
+- **Fehler 3: annehmen, dass die Tab-Vervollständigung von Cursor (jetzt Grok Build) offline funktioniert.** Sie läuft auf Servern des Anbieters. Wechseln Sie vor der Reise zu VS Code mit einer lokalen Erweiterung.
+- **Fehler 4: für ernsthafte Programmierarbeit ein Modell unter 7B nutzen.** Kleinere Coding-Modelle machen so viele Fehler, dass das Korrigieren länger dauert als selbst zu schreiben. Gehen Sie höchstens auf Qwen2.5-Coder 7B herunter; schafft Ihre Hardware das nicht, taugt dieser Laptop nicht für das
+- **Fehler 5: dem Modell bei Bibliotheken vertrauen, die neuer als seine Trainingsdaten sind.** Es halluziniert selbstbewusst. Behandeln Sie bei neuen Versionen die Ausgabe als Vermutung und prüfen Sie den Quellcode.
+- **Fehler 6: auf den Paketcache verzichten und hoffen, `npm install` reiche in der Lounge.** Lounge-WLAN ist unzuverlässig, Downloads hängen, und Sie steigen mit halb installierten Abhängigkeiten ein. Cachen Sie am Vortag.
+- **Fehler 7: Docker-Images vergessen.** Nutzt Ihr Workflow `docker compose up` für eine Datenbank, müssen die Images vorab geladen sein. Ein erstes `docker compose up` ohne Images im Flugzeug geht nicht.
+- **Fehler 8: das Kontextfenster auf dem Standard lassen.** Ollama nutzt unter 24 GB VRAM 4K Kontext, zu wenig für Coding-Werkzeuge. Ollama empfiehlt dafür mindestens 64.000 Token, was mehr Speicher braucht, testen Sie die Einstellung also vor der Abreise.
+- [Ollama: qwen3-coder-Tags](https://ollama.com/library/qwen3-coder/tags): Modellgrößen und Kontextfenster.
+- [Modellkarte Qwen3-Coder 30B](https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct): Lizenz (Apache 2.0).
+- [Ollama-FAQ](https://docs.ollama.com/faq): Speicherpfade und Abschalten der Cloud-Funktionen.
+- [Kontextlänge in Ollama](https://docs.ollama.com/context-length): Standardkontext nach VRAM.
+- [Modellkarte Codestral 22B](https://huggingface.co/mistralai/Codestral-22B-v0.1): Mistral Non-Production License.
+- [Continue-Repository](https://github.com/continuedev/continue): letzte Version 2.0.0 und Schreibschutz-Hinweis.
+- [Cline-Telemetrie](https://docs.cline.bot/more-info/telemetry): was Cline sendet und wie man es abschaltet.
+- [Aider-Analysedaten](https://aider.chat/docs/more/analytics.html): Analyse nur mit Zustimmung.
+- [Aider auf PyPI](https://pypi.org/project/aider-chat/): Versionsverlauf.
+- [DevDocs-Repository](https://github.com/freeCodeCamp/devdocs): Offline-Dokumentationsbrowser.
+- [Kiwix-Dateien zu Stack Exchange](https://download.kiwix.org/zim/stack_exchange/): Offline-Archive von Stack Overflow und Dateigrößen.
+- [Technische Daten MacBook Pro von Apple](https://www.apple.com/de/macbook-pro/specs/): Speicheroptionen je Chip.
+- Je nach Abdeckung etwa 50–80 GB: Qwen3-Coder 30B Q4_K_M belegt etwa 19 GB, die Dokumentation wenige GB, der Rest sind Paketcaches je Projekt (npm, pip, cargo, go). Ein vollständiges englisches Stack-Overflow-Archiv kommt mit etwa 107 GB hinzu. Das 7B-Ersatzmodell ist etwa 5 GB groß.
+- Kann ich offline neue npm-Pakete installieren?
+- Git selbst funktioniert vollständig offline: `git commit`, `git branch`, `git rebase` und `git log` laufen lokal. Nicht möglich sind `git pull`, `git push`, `git fetch` und Weboberflächen. Klonen Sie benötigte Repos vorab mit `git clone --mirror` samt Historie; Commits sammeln sich lokal und werden 
+- VS Code mit einer Erweiterung für lokale Modelle wie Cline ist eine praktische Wahl. JetBrains-IDEs laufen nach der Aktivierung offline. Vim, Neovim und Emacs funktionieren offline und passen gut zu Aider. Cursor (jetzt Grok Build) braucht für die Tab-Vervollständigung Cloud-Modelle und eignet sich 
+- Ja. `git clone --mirror <url> <path>` erzeugt einen Bare-Klon mit vollständiger Historie und allen Branches; `git clone <url>` liefert eine normale Arbeitskopie. Beide funktionieren nach dem ersten Klonen ohne Netz. Bei mehreren Repos skripten Sie die Klone vorab (`for repo in $REPOS; do git clone -
+- Ja. Ollama läuft nativ unter Linux, Cline und Aider funktionieren dort, und die üblichen Paketmanager können aus einem lokalen Cache oder heruntergeladenen Dateien installieren. Testen Sie die GPU-Treiber mit genau dem Kernel, den Sie offline verwenden wollen.
+- Ein neues Modell lässt sich ohne Verbindung nicht herunterladen. Laden Sie den neuesten Build online mit `ollama pull qwen3-coder:30b`, oder laden Sie ihn auf einem anderen Rechner und kopieren Sie den Ollama-Modellordner. Ein installiertes Modell funktioniert zwischen Updates weiter.
+- Ja. Verdaccio (npm) und devpi (pip) laufen als Team-Server; ein Athens-Proxy liefert Go-Module, eine private Container-Registry Docker-Images, ein selbst gehostetes Gitea oder GitLab Git-Remotes. So holen neue Teammitglieder alles aus dem Büronetz, statt jeweils 60 GB zu laden. Für Reisen braucht je
+- Funktioniert das im Flugzeug bei schwachem Signal?
+- Ja, und es ist berechenbarer als wackeliges Bord-WLAN. Das Setup geht von gar keinem Netz aus, ein schwaches Signal zählt wie keines. Die Vervollständigung des lokalen Modells dauerte auf einem M5 MacBook Pro etwa 280 ms, ohne Umweg über das Netzwerk.
+- Ist Offline-Programmieren schneller als online?
+- Das hängt von Hardware und Modell ab. Lokale Inferenz hat keinen Netzwerkumweg und verhält sich unabhängig von der Verbindung gleich; ein Cloud-Dienst kann bei guter Leitung mit großen Modellen schneller sein. Sicher ist der Vorteil offline: Das lokale Setup funktioniert überhaupt.
+- Brauchen lokale LLMs eine Internetverbindung?
+- Nur zum Herunterladen. Sind Modelldatei, Laufzeit und Editor-Erweiterung installiert, antwortet das Modell auf Ihrem eigenen Rechner ohne Verbindung. Websuche, Cloud-Modelle, Synchronisierung und Updates brauchen weiterhin eine.
+- Wie bringe ich ein lokales Modell auf einen Rechner ohne Internet?
+- Laden Sie es mit Ollama auf einem verbundenen Rechner und kopieren Sie den Ollama-Modellordner auf den Offline-Rechner (unter macOS ~/.ollama/models; die Ollama-FAQ nennt die Pfade für Linux und Windows). Kopieren Sie auf dieselbe Weise das Ollama-Installationsprogramm und die Dateien der Editor-Erw
+- Kann ich Continue.dev weiterhin offline nutzen?
+- Die letzte Version 2.0.0 lässt sich installieren und mit einem lokalen Modell verwenden, aber das Repository ist schreibgeschützt und wird nicht mehr gepflegt, es gibt also keine Fehlerbehebungen. Für ein neues Setup wählen Sie ein gepflegtes Werkzeug wie Cline.
+- [Replace GitHub Copilot With a Local LLM: Setup + Cost Comparison 2026](/de/power-local-llm/replace-github-copilot-with-local-llm) – verwandtes Ziel: gleicher Stack, anderer Blickwinkel (Kosten statt offline). Lesen Sie das, wenn Sie zuerst die Kostenrechnung sehen möchten.
+- [Continue.dev vs Cline vs Aider: Best Local Coding Agent in 2026](/de/power-local-llm/continue-dev-vs-cline-vs-aider-local) – welche Harnesses vollständig offline funktionieren, mit ausführlichem Vergleich von Continue.dev, Aider und Cline.
+- [Best Local Coding Models in 2026: Qwen3-Coder vs DeepSeek vs Codestral](/de/power-local-llm/best-local-coding-models-2026): die Modellseite der Gleichung.
+- [Run AI on a Tablet: iPad and Android Local LLM Apps](/de/power-local-llm/run-ai-on-tablet-ipad-android) – für Reisende, die ein leichteres Offline-Gerät als einen Laptop wollen.
+- [Best Laptops for Local LLMs in 2026](/de/local-llms/best-laptops-local-llm) – die Hardware-Referenz; ordnet praktikable Laptops nach Tokens/Sek, Akkulaufzeit und gesamtem Systemspeicher.
+- [Power Local LLM Hub](/de/power-local-llm) – vollständige Ratgebersammlung zu Coding, RAG, Agenten und kreativer Arbeit.
+- LLM de code local sans internet : guide hors ligne 2026
+- Un environnement de développement entièrement hors ligne tient en 2026 sur environ 60 Go de disque et survit à un vol de 14 heures sans un seul appel réseau. La pile comprend un LLM local (Qwen3-Coder 30B), un outil d\'éditeur (Cline ou Aider), une documentation hors ligne (DevDocs ou Zeal), un regi
+- Pile de code hors ligne testée sur un vol de 14 heures : LLM local, npm et pip en cache, DevDocs et ripgrep, environ 60 Go de disque. Avec checklist.
+- Un environnement de code qui tient un vol de 14 heures : environ 60 Go avec modèle local, documentation hors ligne et caches npm et pip.
+- NVIDIA RTX 5090 Laptop 24 GB
+- Développeurs qui doivent coder en vol, dans des environnements restreints, chez des clients sans VPN ou partout où Internet est peu fiable, et qui veulent un poste qui ne se dégrade pas sans prévenir quand le réseau tombe.
+- **Pour coder entièrement hors ligne, il faut cinq choses sur le disque avant de vous déconnecter : un modèle local comme Qwen3-Coder 30B (environ 19 Go dans Ollama), un outil d\'éditeur (Cline ou Aider), une documentation hors ligne, un cache de paquets et une recherche de code locale.**
+- Oui, pour un travail que vous savez déjà faire. Un LLM local (Qwen3-Coder 30B) gère les refactorisations, les questions sur le code et la relecture sans connexion réseau. La friction vient des outils autour : gestionnaires de paquets qui tirent depuis des registres publics, sites de documentation et
+- Pile recommandée : Qwen3-Coder 30B (ou Qwen2.5-Coder 7B), Cline ou Aider, DevDocs, Verdaccio et devpi, ripgrep et rga.
+- Encombrement disque : environ 50 à 80 Go pour le modèle, la documentation et les caches de paquets. Une archive Stack Overflow est en plus (environ 107 Go en fichier Kiwix).
+- Matériel confortable : un MacBook Pro M5 Pro ou M5 Max avec 64 Go de mémoire unifiée garde ensemble le modèle 30B, un éditeur et Docker.
+- Ce qui échoue : installer des paquets absents du cache et interroger le modèle sur des bibliothèques plus récentes que ses données d\'entraînement.
+- Avant d’embarquer : télécharger le modèle, remplir le cache de paquets, récupérer la documentation, cloner vos dépôts et répéter avec le Wi-Fi coupé.
+- Le test du vol de 14 heures
+- Matériel : mémoire unifiée et VRAM
+- Ce qui échoue vraiment hors ligne
+- **Encombrement disque : environ 50 à 80 Go.** Qwen3-Coder 30B Q4_K_M occupe environ 19 Go dans Ollama, la documentation quelques Go, le reste étant des caches de paquets selon les langages et projets utilisés. Une archive Stack Overflow s\'ajoute : le fichier Kiwix en anglais fait environ 107 Go.
+- **Matériel minimum :** 32 Go de mémoire unifiée (Apple Silicon) ou 24 Go de VRAM (GPU dédié) pour le modèle 30B, 16 Go de mémoire unifiée pour le 7B de secours. Choix confortable : un MacBook Pro M5 Pro ou M5 Max avec 64 Go.
+- **Cline et Aider fonctionnent tous deux avec un point de terminaison Ollama ou llama.cpp local.** Cline envoie par défaut une télémétrie d\'usage, désactivez-la ; Aider ne collecte des statistiques qu\'avec votre accord. Continue.dev, utilisé lors du test en vol ci-dessous, a publié sa dernière vers
+- **Les deux choses qui échouent vraiment :** installer de nouveaux paquets tiers (absents du cache, sans repli) et interroger le modèle sur des API plus récentes que ses données. Préparez les deux en mettant les paquets en cache et en clonant le code des bibliothèques avant de partir.
+- **Pile :** Qwen3-Coder 30B (ou Qwen2.5-Coder 7B), Cline ou Aider, DevDocs ou Zeal, Verdaccio (npm) et devpi (pip), ripgrep et rga.
+- **Disque total :** environ 50 à 80 Go selon les langages couverts, plus environ 107 Go si vous emportez aussi l\'archive Stack Overflow en anglais.
+- **Matériel confortable :** MacBook Pro M5 Pro ou M5 Max avec 64 Go. La mémoire unifiée permet au modèle, à l’éditeur et à Docker de partager un même espace.
+- **Hors ligne et en ligne :** le modèle local se comporte de la même façon avec ou sans connexion. La friction est autour du modèle, pas en lui.
+- **Latence de complétion :** environ 280 ms sur un MacBook Pro M5, sans aller-retour réseau.
+- **Licences :** Ollama (MIT), Cline et Aider (Apache 2.0), Qwen3-Coder 30B (poids ouverts, Apache 2.0), DevDocs (MPL 2.0), Zeal (GPL 3.0). Codestral 22B est différent : sa Mistral Non-Production License couvre la recherche et les tests, pas le travail commercial.
+- **Mises à jour :** le principe est « on fige, puis on travaille » : une fois tout en cache, l\'état reste le même jusqu\'à ce que vous l\'actualisiez. Actualisez en ligne, puis repassez hors ligne.
+- Un environnement de code entièrement hors ligne en 2026 réunit un LLM local, un outil d\'éditeur, un registre de paquets en cache par langage, un miroir de documentation et un outil de recherche local, sur environ 50 à 80 Go de disque.
+- Pensez à tout ce que votre éditeur et votre terminal font normalement en ligne (récupérer des paquets, consulter la documentation, chercher sur Stack Overflow, interroger Copilot) et installez un remplaçant local pour chaque tâche sur votre portable. Après la mise en cache unique avant le vol, rien 
+- Cline ou Aider + Ollama + Qwen3-Coder 30B
+- Fichier ZIM Stack Overflow lu avec Kiwix
+- Vous n\'avez pas besoin des dix le premier jour. Le minimum utile : le LLM, Cline ou Aider et le cache de paquets du langage que vous utiliserez en voyage. Ajoutez DevDocs et une archive Stack Overflow quand la base fonctionne.
+- **La configuration a été testée sur un vol transpacifique en mars 2026 : 14 heures, sans Wi-Fi (le forfait de la compagnie acheté à la porte est tombé en panne et n\'est jamais revenu).** Ce qui suit raconte ce qui a marché, ce qui a failli échouer et ce qui aurait bloqué le voyage sans préparation.
+- La qualité de sortie d\'un modèle local dépend de la façon dont vous rédigez vos prompts. Pour des techniques de prompt structuré qui améliorent la génération de code sur tout modèle local, voir [Write Better Code With AI](/fr/prompt-engineering/write-better-code-with-ai).
+- **Heure 1 – J\'ai sorti mon portable et ouvert un projet Next.js cloné la veille.** Continue.dev pointait déjà vers Ollama sur `localhost:11434`. J\'ai pressé Cmd+I sur une fonction à refactoriser. Le diff est apparu en 2 secondes. Accepté. Le modèle était Qwen3-Coder 30B Q4_K_M chargé en mémoire, d
+- **Heure 3 – J\'ai dû ajouter une dépendance : `@tanstack/react-query`.** J\'ai lancé `npm install`. Verdaccio l\'a servie depuis le cache local (j\'avais lancé `npm install` une fois chez moi comme test rapide). Temps total : 4 secondes. Aucun appel réseau observé dans `tcpdump` (oui, j\'ai vérifié,
+- **Heure 5 – J\'avais oublié la signature exacte d\'une méthode Zod.** J\'ai ouvert DevDocs dans un onglet du navigateur. Le docset Zod était inclus. Réponse trouvée en 8 secondes. Aucun indicateur « chargement… ».
+- **Heure 6 – J\'ai voulu installer un paquet absent du cache : `vitest-html-reporter`.** `npm install` a échoué avec une erreur 404 de Verdaccio. Premier mur. La solution de repli : j\'avais cloné le dépôt en local, j\'ai copié la source à la main dans `node_modules` et modifié `package.json` pour po
+- **Heure 8 – J\'ai interrogé le modèle sur une bibliothèque publiée en février 2026.** Il a halluciné l\'API avec aplomb. Qwen3-Coder 30B a été publié au milieu de l\'année 2025, une version de février 2026 ne pouvait donc pas figurer dans ses données d\'entraînement. La solution : j\'avais indexé le
+- **Heure 13 – Je n\'ai rien poussé.** Les commits Git se sont accumulés en local. À l\'atterrissage, j\'ai lancé une fois `git push` dans le salon de l\'aéroport : 17 commits en un seul envoi. Le modèle local de Git rend cela possible ; seul l\'envoi final dépend du réseau.
+- **Bilan :** une fonctionnalité livrée, deux bogues corrigés, 11 nouveaux tests écrits, trois commits dont je suis toujours fier. Heures productives : environ 11 sur 14 (le reste : manger, dormir et régler la dépendance récalcitrante de l\'heure 6). La configuration s\'est remboursée sur ce seul vol.
+- Faites une répétition « panne totale » chez vous : coupez le Wi-Fi et le partage de connexion, puis travaillez normalement pendant 90 minutes. Vous trouverez les trous du cache avant de les découvrir à 10 000 mètres. Trouvailles courantes : un import de types TypeScript tiré de `@types`, un `pnpm in
+- **Suivez cette liste la veille de la perte de connexion.** Chaque étape prend 1 à 10 minutes ; l\'ensemble environ une heure la première fois, puis 15 minutes aux voyages suivants car les caches restent.
+- Téléchargez le LLM local avec `ollama pull qwen3-coder:30b` (ou `:7b` sur une machine de 16 Go). Vérifiez avec `ollama run qwen3-coder:30b "say hi"` : la réponse doit arriver en quelques secondes.
+- Installez et configurez votre outil d\'éditeur. Installez l\'extension Cline dans VS Code, ou Aider dans un terminal, et pointez-le vers `http://localhost:11434` (la valeur par défaut d\'Ollama). Testez avec une petite modification. Si vous continuez à utiliser Continue.dev 2.0.0, configurez le modè
+- Remplissez le cache de paquets du projet. Placez-vous dans le projet avec `cd` et lancez `npm install` (ou `pip install -r requirements.txt`, `cargo build` ou `go mod download`). Verdaccio, devpi ou Cargo mettent tout en cache sur disque au premier passage.
+- Installez à titre d\'essai les dépendances optionnelles dont vous pourriez avoir besoin. Si vous risquez d\'ajouter `@tanstack/react-query` ou `zod` en vol, lancez maintenant un `npm install` jetable dans un répertoire de test. Les paquets restent dans le cache.
+- Téléchargez la documentation. Dans DevDocs, activez les docs nécessaires (TypeScript, Node, React, Python, Rust) et téléchargez-les pour l\'usage hors ligne, ou installez les docsets Zeal équivalents.
+- Téléchargez à l\'avance les images Docker utiles : `docker pull node:20-alpine`, `docker pull postgres:16`, etc. Elles seront servies depuis le stockage local lors d\'un `docker compose up`.
+- Déconnectez-vous 30 minutes et retestez. Coupez Wi-Fi et réseau mobile, faites cinq minutes de vrai travail. Ce qui échoue se corrige maintenant, pas à la porte d\'embarquement.
+- Chargez tout. La batterie est, après un cache oublié, la deuxième cause d\'échec hors ligne. Deux heures de LLM sur un MacBook Pro M5 consomment environ 30 à 40 % de la batterie : prévoyez-le et emportez une batterie externe USB-C adaptée aux portables.
+- Coupez les appels en arrière-plan. Définissez `OLLAMA_NO_CLOUD=1` et redémarrez Ollama, désactivez la télémétrie et les mises à jour automatiques dans vos outils d\'éditeur, et si rien ne doit quitter la machine, vérifiez avec un pare-feu ou un moniteur réseau.
+- Matériel : un MacBook Pro 64 Go laisse le plus de marge
+- **Pour coder hors ligne sur portable, un MacBook Pro M5 Pro ou M5 Max avec 64 Go de mémoire unifiée est un choix confortable.** Le GPU et le CPU partagent le même espace mémoire : le modèle 30B, l\'éditeur, les conteneurs Docker et une visionneuse de documentation dans le navigateur peuvent rester c
+- **La mémoire unifiée évite de répartir le modèle entre VRAM et RAM système.** Qwen3-Coder 30B Q4_K_M (environ 19 Go) reste dans un espace que vos autres outils utilisent aussi.
+- **Le modèle 30B tient dans 32 Go avec environ 4 à 6 Go pour le contexte ; 64 Go laissent de la marge pour le reste.** Avec 64 Go, le modèle reste chargé à côté de quelques conteneurs Docker, de VS Code, d\'un onglet DevDocs et d\'un multiplexeur de terminal.
+- **Prévoyez la consommation de batterie.** Les chiffres d\'autonomie publiés par Apple concernent la vidéo et la navigation web, pas l\'inférence d\'IA locale en continu. Emportez une batterie externe USB-C adaptée aux portables.
+- **Le bruit du ventilateur dépend de la charge.** Un portable qui génère du code pendant plusieurs minutes chauffe ; de courtes rafales de complétion sont bien plus légères que de longues exécutions d\'agent.
+- **Les portables à GPU dédié sont limités par la VRAM.** Une carte de 16 Go comme la RTX 4090 Laptop GPU ne peut pas contenir entièrement un modèle de 19 Go : une partie passe dans la RAM système, plus lente. La RTX 5090 Laptop GPU dispose de 24 Go.
+- Si vous possédez déjà un MacBook Pro M3 ou M4 de 32 Go, inutile de changer. Le modèle 7B tourne sur un Mac de 16 Go (environ 8 Go restent après macOS, gardez donc un contexte court) et gère bien la complétion au quotidien. La recommandation de 64 Go vaut pour l\'achat d\'une machine dédiée au code h
+- **Le modèle est le plus gros poste mémoire, choisissez-le avant de voyager.** Commencez par Qwen3-Coder 30B ; les autres entrées couvrent le matériel plus modeste et les cas particuliers.
+- **Qwen3-Coder 30B Q4_K_M (environ 19 Go dans Ollama) : le choix par défaut recommandé.** Un modèle de code à poids ouverts (Apache 2.0) avec appel d\'outils et fenêtre de contexte de 256K. Il faut environ 24 Go de mémoire disponible (VRAM sur GPU dédié ; sur Apple Silicon, un Mac de 32 Go, car macOS
+- **Qwen2.5-Coder 7B Q4_K_M (environ 5 Go) : l\'alternative légère.** Tourne sur un Mac de 16 Go (environ 8 Go restent après macOS) ou avec 8 Go de VRAM. Suffisant pour le quotidien ; le 30B l\'emporte sur les refactorisations en plusieurs étapes et le raisonnement à long contexte.
+- **DeepSeek-V3 n\'est pas un modèle pour portable.** C\'est un très grand modèle mixture-of-experts ; Ollama indique 404 Go pour la version par défaut. Ne bâtissez pas un poste de voyage autour.
+- **Codestral 22B (environ 13 Go) : un modèle de complétion fill-in-the-middle, avec une réserve de licence.** La Mistral Non-Production License autorise la recherche et les tests, pas le travail commercial. Vérifiez la licence avant de l\'utiliser sur un projet rémunéré.
+- **À éviter :** les modèles généralistes de moins de 13B sans ajustement pour le code (Llama 3.2 3B, Qwen3 8B) et toute quantification plus forte que Q4_K_M. Les deux échouent nettement sur du vrai code.
+- **Pour la comparaison complète des modèles de code,** voir [Best Local Coding Models in 2026: Qwen3-Coder vs DeepSeek vs Codestral](/fr/power-local-llm/best-local-coding-models-2026).
+- **Les gestionnaires de paquets sont, après le LLM, la deuxième cause d\'échec hors ligne.** Chaque langage a son mécanisme, le principe est le même : récupérer à l\'avance ce qui peut servir et le fournir depuis le stockage local au moment du `install`.
+- **cargo (Rust) :** `cargo vendor` écrit toutes les dépendances dans un répertoire `vendor/` du projet et affiche un extrait de configuration à ajouter dans `.cargo/config.toml`. Les deux étant versionnés, le projet se compile sans le registre. Cargo conserve aussi les téléchargements dans `~/.cargo/
+- **go (Go) :** le plus simple est `go mod vendor` par projet (Go crée un répertoire `vendor/` comme Cargo). Pour un cache global, lancez un proxy Athens local et définissez `GOPROXY=http://localhost:3000`.
+- **pnpm et yarn (variantes npm) :** pointez-les vers Verdaccio comme npm. Le store de pnpm, adressé par contenu, convient nativement au hors ligne ; un paquet présent est partagé par tous les projets.
+- La méthode hors ligne la plus simple se fait par projet : `cargo vendor` pour Rust, `go mod vendor` pour Go, `npm install` avec Verdaccio pour Node, `pip download` pour Python, la veille. Les caches système (stockage Verdaccio, ~/.cargo, ~/.npm) couvrent les besoins entre projets.
+- Documentation hors ligne : DevDocs, Zeal et l\'archive Stack Overflow
+- **Le modèle connaît en gros ce sur quoi il a été entraîné ; tout le reste se trouve dans la documentation hors ligne et le code source.** Trois sources couvrent l\'essentiel de ce que vous chercheriez.
+- **DevDocs (application web).** Un navigateur de documentation pour de nombreux langages et frameworks, géré par freeCodeCamp. Ouvrez `devdocs.io`, activez les docs que vous utilisez et passez en mode hors ligne pour les télécharger. Testez Wi-Fi coupé avant de partir.
+- **Zeal (application de bureau).** Un navigateur de documentation hors ligne natif pour Windows et Linux, qui utilise les docsets Dash. Sous macOS, Dash fait la même chose. Choisissez DevDocs ou Zeal, rarement les deux.
+- **Archive Stack Overflow.** Kiwix publie des fichiers ZIM prêts à l\'emploi qui s\'ouvrent comme un site consultable hors ligne. Le fichier Stack Overflow complet en anglais est volumineux, environ 107 Go pour la version 2026 : téléchargez-le bien à l\'avance ou passez-vous-en.
+- **Le modèle lui-même sert de documentation pour ce qui figure dans ses données.** Qwen3-Coder 30B maîtrise bien les bibliothèques standard courantes et les grands frameworks, et l\'interroger va souvent plus vite que chercher. Le partage : le modèle pour les API connues, la documentation pour les no
+- La qualité de Stack Overflow varie beaucoup selon les étiquettes. L\'archive sert surtout pour les langages anciens et les messages d\'erreur précis, là où le modèle est plus faible. Pour les frameworks courants, le modèle est plus rapide et plus précis que la recherche dans l\'archive.
+- **`ripgrep` et `rga` sont les deux outils qui rendent la recherche locale rapide.** Tous deux sont gratuits, légers et disponibles sur Windows, macOS et Linux.
+- **ripgrep (`rg`) : recherche de texte rapide dans le code.** Une alternative bien plus rapide que `grep -r` sur les gros dépôts, qui respecte `.gitignore` par défaut. Utilisez-le pour « où cette fonction est-elle utilisée » et « trouver tous les appels de cette API ».
+- **Cas d\'usage 2 : « Où est écrit X dans ce PDF ? »** Lancez `rga "expression précise" ~/specs/` au lieu de parcourir les PDF un par un.
+- **Cas d\'usage 3 : Stack Overflow sans connexion.** Le fichier ZIM ouvert dans Kiwix, utilisez la recherche intégrée pour les sujets anciens et les messages d\'erreur.
+- **Pour les questions sur votre propre code, interrogez l\'assistant de l\'éditeur.** Un outil comme Cline peut lire les fichiers du projet et indiquer où, par exemple, le flux de connexion est géré. Vérifiez la réponse dans le fichier.
+- **La plupart des grands éditeurs fonctionnent hors ligne ; les différences tiennent aux extensions, à l\'activation des licences et aux fonctions d\'IA.** La question est de savoir si les fonctions d\'IA continuent de marcher, car c\'est ce que vous remarquez quand le réseau tombe.
+- **VS Code fonctionne hors ligne ; les fonctions d\'IA dépendent de l\'extension et du modèle.** Cline et d\'autres extensions peuvent utiliser un point de terminaison Ollama local. VS Code peut aussi discuter avec un modèle local que vous ajoutez, sans compte GitHub, mais les suggestions en ligne de
+- **Les IDE JetBrains (IntelliJ, PyCharm, GoLand, WebStorm) peuvent s\'utiliser hors ligne une fois activés.** JetBrains propose des codes d\'activation hors ligne ; vérifiez votre type de licence avant de voyager. Pour l\'IA locale, utilisez un plugin compatible avec un point de terminaison local, ou
+- **Vim et Neovim fonctionnent hors ligne.** Associez-les à Aider dans un volet de terminal latéral, ou utilisez un plugin Neovim comme `llm.nvim` pointé vers un Ollama local.
+- **Emacs fonctionne hors ligne.** Associez-le à Aider via `aidermacs`, ou appelez l\'API HTTP locale d\'Ollama avec `gptel`.
+- **Cursor (renommé Grok Build fin 2026) n\'est pas un bon choix hors ligne.** La complétion Tab tourne sur les modèles cloud de l\'éditeur, et la documentation ne cite que des fournisseurs cloud pour vos propres clés d\'API. Utilisez VS Code avec une extension locale quand vous devez travailler sans 
+- En voyage, gardez les exécutions d\'agent courtes. Une boucle d\'agent qui relit des fichiers entiers consomme bien plus de temps GPU, donc de batterie, que des complétions courtes ou une question ciblée. Aider a aussi une réserve de maintenance : sa dernière version sur PyPI date du 12 février 2026
+- Ce qui échoue vraiment hors ligne (liste honnête)
+- **La configuration est solide, mais plusieurs choses échouent quand même.** Les connaître à l\'avance permet de les contourner.
+- **Installer des paquets tiers totalement nouveaux.** Sans entrée en cache, seule l\'intégration manuelle des sources reste possible. Le remède est préventif : mettez en cache tout ce que vous pourriez vouloir, y compris pour des objectifs facultatifs.
+- **Les connaissances du modèle sur les API récentes.** Qwen ne publie pas de date de coupure d\'entraînement pour Qwen3-Coder 30B ; le modèle est sorti au milieu de 2025, les API plus tardives sont donc au mieux devinées. Clonez le code source et cherchez la vraie signature avec `rg` en cas de doute.
+- **Tout ce qui exige un aller-retour d\'authentification OAuth ou API.** Connexion à un fournisseur cloud, échange de jetons OAuth, portail SSO de l\'équipe : rien de cela ne fonctionne hors ligne. Authentifiez-vous avant le décollage et comptez sur les jetons en cache (qui expirent en général après 
+- **La génération d\'images et de ressources via des services externes.** Générateurs d\'images cloud, services de polices et ressources chargées par CDN échouent tous. Intégrez les ressources fixes au dépôt ou utilisez un modèle d\'image entièrement local (une pile à part).
+- **Nom d\'une bibliothèque oublié ?** Sans recherche web, demandez au modèle le nom du paquet. Pour les bibliothèques connues, il a souvent raison. Vérifiez dans votre cache de paquets avant d\'installer.
+- **Le principe est « on fige, puis on travaille » : une fois tout en cache, l\'état ne change pas tant que vous ne l\'actualisez pas.** Les actualisations se font en ligne ; la session hors ligne utilise la version présente à ce moment-là.
+- **Les modèles se mettent à jour avec `ollama pull`.** En ligne, lancez `ollama pull qwen3-coder:30b` pour récupérer la version actuelle. Pour garder l\'ancienne, copiez-la d\'abord avec `ollama cp qwen3-coder:30b qwen3-coder:30b-backup`.
+- **DevDocs peut mettre à jour seul les docs téléchargées.** Vérifiez ce réglage avant un vol pour éviter un gros téléchargement sur le Wi-Fi de l\'aéroport.
+- **Les archives Stack Overflow sont reconstruites à intervalles irréguliers.** Consultez la bibliothèque Kiwix si vous voulez une couverture plus récente.
+- **Rythme à prévoir :** revoir modèle et docs tous les quelques mois, les caches de paquets au début d\'un nouveau travail, le fichier Stack Overflow une ou deux fois par an. Rien ne presse tant que vous ne démarrez rien de nouveau.
+- Le rythme le plus simple : un jour par mois pour la maintenance en ligne. Récupérez les versions plus récentes des modèles, actualisez la documentation et lancez `npm update`, `cargo update` ou `pip install --upgrade` dans les projets actifs. Vous pouvez ensuite repasser hors ligne.
+- **Les équipes qui voyagent ensemble ou travaillent dans le même environnement restreint peuvent partager les caches.** C\'est la différence entre 60 Go téléchargés par développeur et 60 Go une seule fois sur le réseau du bureau.
+- **Verdaccio fonctionne aussi en serveur d\'équipe.** Exécutez-le sur un petit serveur de bureau et demandez à chacun de définir `npm config set registry http://team-cache.local:4873/`. Les nouveaux développeurs profitent du cache automatiquement ; pour voyager, synchronisez d\'abord le nécessaire su
+- **Les modèles peuvent résider sur un serveur Ollama d\'équipe.** Lancez `ollama serve` sur une machine du bureau, pointez chaque éditeur vers elle et revenez à `localhost:11434` avec des modèles téléchargés localement pour voyager. Ollama n\'a pas d\'authentification intégrée : ne l\'exposez que sur
+- **DevDocs n\'a pas de mode équipe natif, mais se partage facilement comme dossier statique.** Construisez-le une fois, hébergez-le sur `http://docs.team.local`, chacun le met en favori. En voyage, chaque développeur lance sa propre instance `localhost`.
+- **Git se partage déjà en équipe.** Un Gitea local ou un GitLab auto-hébergé sur le réseau du bureau donne à chacun les dépôts sans Internet ; en voyage, ajoutez `git clone --mirror` sur les portables.
+- **Le bénéfice :** chaque gros téléchargement a lieu une fois sur le réseau du bureau au lieu d\'une fois par développeur, et la checklist avant vol raccourcit nettement.
+- **Erreur 1 : ne pas tester la configuration hors ligne avant le voyage.** On découvre souvent les trous à l\'aéroport. Au moins 24 heures avant, faites chez vous 30 minutes de vrai travail sans Wi-Fi ni réseau mobile.
+- **Erreur 2 : ne mettre en cache que les paquets actuels, pas ceux dont vous pourriez avoir besoin.** Si vous risquez d\'ajouter une dépendance en route, installez-la une fois chez vous pour tester. Le cache la conservera.
+- **Erreur 3 : croire que la complétion Tab de Cursor (devenu Grok Build) marche hors ligne.** Elle tourne sur les serveurs de l\'éditeur. Passez à VS Code avec une extension locale avant de voyager.
+- **Erreur 4 : utiliser un modèle de moins de 7B pour du code sérieux.** Ces modèles se trompent tant que vous passez plus de temps à corriger qu\'à écrire. Descendez au minimum à Qwen2.5-Coder 7B ; si votre matériel ne le supporte pas, ce portable ne convient pas au code hors ligne.
+- **Erreur 5 : faire confiance au modèle sur des bibliothèques plus récentes que ses données.** Il hallucine avec assurance. Pour les versions récentes, traitez la réponse comme une hypothèse et vérifiez le code source.
+- **Erreur 6 : se passer du cache de paquets en comptant sur `npm install` au salon de l\'aéroport.** Le Wi-Fi y est peu fiable, les téléchargements bloquent et vous embarquez avec des dépendances à moitié installées. Mettez en cache la veille.
+- **Erreur 7 : oublier les images Docker.** Si vous lancez une base de données avec `docker compose up`, les images doivent être téléchargées à l\'avance. Un premier `docker compose up` en vol sans images est impossible.
+- **Erreur 8 : laisser la fenêtre de contexte par défaut.** Ollama utilise un contexte de 4K sous 24 Go de VRAM, trop petit pour les outils de code. Ollama recommande au moins 64 000 tokens pour ces outils, ce qui demande plus de mémoire : testez le réglage avant de partir.
+- [Ollama : tags qwen3-coder](https://ollama.com/library/qwen3-coder/tags) : tailles des modèles et fenêtre de contexte.
+- [Fiche du modèle Qwen3-Coder 30B](https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct) : licence (Apache 2.0).
+- [FAQ Ollama](https://docs.ollama.com/faq) : emplacements de stockage et désactivation des fonctions cloud.
+- [Longueur de contexte dans Ollama](https://docs.ollama.com/context-length) : contexte par défaut selon la VRAM.
+- [Fiche du modèle Codestral 22B](https://huggingface.co/mistralai/Codestral-22B-v0.1) : Mistral Non-Production License.
+- [Dépôt Continue](https://github.com/continuedev/continue) : dernière version 2.0.0 et avis de lecture seule.
+- [Télémétrie de Cline](https://docs.cline.bot/more-info/telemetry) : ce que Cline envoie et comment le désactiver.
+- [Statistiques d\'Aider](https://aider.chat/docs/more/analytics.html) : statistiques sur accord.
+- [Aider sur PyPI](https://pypi.org/project/aider-chat/) : historique des versions.
+- [Dépôt DevDocs](https://github.com/freeCodeCamp/devdocs) : navigateur de documentation hors ligne.
+- [Fichiers Stack Exchange de Kiwix](https://download.kiwix.org/zim/stack_exchange/) : archives hors ligne de Stack Overflow et tailles.
+- [Caractéristiques du MacBook Pro chez Apple](https://www.apple.com/fr/macbook-pro/specs/) : options de mémoire par puce.
+- Environ 50 à 80 Go de disque selon la couverture : Qwen3-Coder 30B Q4_K_M pèse environ 19 Go, la documentation quelques Go, le reste étant des caches de paquets par projet (npm, pip, cargo, go). Une archive Stack Overflow complète en anglais ajoute environ 107 Go. Le modèle 7B de secours pèse enviro
+- Git fonctionne entièrement hors ligne : `git commit`, `git branch`, `git rebase` et `git log` s\'exécutent en local. Ne fonctionnent pas : `git pull`, `git push`, `git fetch` et les interfaces web. Clonez d\'avance les dépôts avec `git clone --mirror` pour avoir tout l\'historique ; les commits s\'a
+- VS Code avec une extension de modèle local comme Cline est un choix pratique. Les IDE JetBrains fonctionnent hors ligne après activation. Vim, Neovim et Emacs fonctionnent hors ligne et s\'associent bien à Aider. Cursor (devenu Grok Build) dépend de modèles cloud pour la complétion Tab et convient m
+- Oui. `git clone --mirror <url> <path>` crée un clone « bare » avec tout l\'historique et toutes les branches ; `git clone <url>` donne une copie de travail classique. Les deux fonctionnent sans réseau après le premier clonage. Avec plusieurs dépôts, scriptez les clonages avant le vol (`for repo in $
+- Oui. Ollama fonctionne nativement sous Linux, Cline et Aider aussi, et les gestionnaires de paquets courants installent depuis un cache local ou des fichiers téléchargés. Testez les pilotes GPU avec le noyau exact que vous utiliserez avant de vous déconnecter.
+- Comment mettre à jour les modèles d’IA locaux sans Internet ?
+- Impossible de télécharger un nouveau modèle sans connexion. Récupérez la dernière version avec `ollama pull qwen3-coder:30b` quand vous êtes en ligne, ou téléchargez-la sur un autre ordinateur et copiez le dossier des modèles Ollama. Un modèle installé ne cesse pas de fonctionner entre deux mises à 
+- Oui. Verdaccio (npm) et devpi (pip) fonctionnent en serveurs d\'équipe ; un proxy Athens sert les modules Go, un registre privé les images Docker, un Gitea ou GitLab auto-hébergé les dépôts Git. Les nouveaux membres récupèrent tout sur le réseau du bureau au lieu de télécharger 60 Go chacun. En voya
+- Oui, et c\'est plus prévisible que de compter sur un Wi-Fi de bord instable. La configuration suppose l\'absence de réseau : un signal faible est traité comme aucun. La complétion du modèle local prenait environ 280 ms sur un MacBook Pro M5, sans aller-retour réseau.
+- Cela dépend de votre matériel et du modèle. L\'inférence locale n\'a pas d\'aller-retour réseau et se comporte pareil quelle que soit la connexion ; un service cloud peut être plus rapide sur une bonne liaison avec de grands modèles. L\'avantage certain hors ligne est que le poste local fonctionne.
+- Les LLM locaux ont-ils besoin d\'une connexion internet ?
+- Seulement pour les téléchargements. Une fois le fichier du modèle, le moteur d\'exécution et l\'extension d\'éditeur installés, le modèle répond sur votre propre machine sans connexion. La recherche web, les modèles cloud, la synchronisation et les mises à jour en ont toujours besoin.
+- Comment transférer un modèle local sur un ordinateur sans internet ?
+- Téléchargez-le avec Ollama sur un ordinateur connecté, puis copiez le dossier des modèles Ollama sur la machine hors ligne (sous macOS ~/.ollama/models ; la FAQ d\'Ollama indique les chemins Linux et Windows). Copiez de la même façon l\'installateur d\'Ollama et les fichiers de l\'extension d\'édite
+- Puis-je encore utiliser Continue.dev hors ligne ?
+- La dernière version 2.0.0 s\'installe et s\'utilise avec un modèle local, mais le dépôt est en lecture seule et n\'est plus maintenu, il n\'y a donc pas de correctifs. Pour une nouvelle installation, choisissez un outil maintenu comme Cline.
+- [Replace GitHub Copilot With a Local LLM: Setup + Cost Comparison 2026](/fr/power-local-llm/replace-github-copilot-with-local-llm) : objectif voisin, même pile, angle différent (coût plutôt que hors ligne). À lire si vous voulez d\'abord le calcul des coûts.
+- [Continue.dev vs Cline vs Aider: Best Local Coding Agent in 2026](/fr/power-local-llm/continue-dev-vs-cline-vs-aider-local) : quels harnais fonctionnent entièrement hors ligne, avec une analyse détaillée des compromis entre Continue.dev, Aider et Cline.
+- [Best Local Coding Models in 2026: Qwen3-Coder vs DeepSeek vs Codestral](/fr/power-local-llm/best-local-coding-models-2026) : le côté modèle de l\'équation.
+- [Write Better Code With AI](/fr/prompt-engineering/write-better-code-with-ai) : des techniques de prompt qui améliorent le code généré par tout modèle, en ligne ou hors ligne.
+- ネット不要のローカルLLMコーディング環境 2026
+- 2026年の完全オフラインなコーディング環境は約60 GBのディスクに収まり、ネットワーク通信を一度も行わずに14時間のフライトを乗り切れます。構成はローカルLLM(Qwen3-Coder 30B)、エディタ用ツール(ClineまたはAider)、オフラインドキュメント(DevDocsまたはZeal)、キャッシュ型パッケージレジストリ(npm向けVerdaccio、pip向けdevpi)、ローカルのコード検索(ripgrepとrga)です。オフラインで本当に困るのは、新しいサードパーティ製パッケージのインストールと、モデルの学習データより新しいAPIを尋ねることです。どちらも出発前に必要なもの
+- 14時間のフライトで試したオフライン開発環境。ローカルLLM、npmとpipのキャッシュ、DevDocs、ripgrepで約60 GB。チェックリスト付き。
+- 14時間のフライトに耐えるコーディング環境。ローカルモデル、オフラインドキュメント、npm・pipキャッシュで約60 GB。
+- NVIDIA RTX 5090 Laptop 24 GB
+- 機内、制限された環境、VPNのない客先など、インターネットが不安定な場所でコーディングする必要があり、ネットワークが切れても気づかないうちに品質が落ちない環境を求める開発者。
+- **完全オフラインでコーディングするには、接続を切る前に5つをディスクに用意します。Qwen3-Coder 30B(Ollamaで約19 GB)などのローカルモデル、エディタ用ツール(ClineまたはAider)、オフラインドキュメント、パッケージキャッシュ、ローカルコード検索です。**
+- ローカルのコーディングLLMは、インターネットが一切なくても開発環境全体を本当に置き換えられますか?
+- はい、すでに自分でできる作業であれば可能です。ローカルLLM(Qwen3-Coder 30B)がネットワーク接続なしでリファクタリング、コードの質問、レビューをこなします。つまずくのは周辺ツールです。公開レジストリから取得するパッケージマネージャー、ドキュメントサイト、Stack Overflow検索です。それぞれにオフラインの代替があります。VerdaccioとdevpiがレジストリをキャッシュしDevDocsとZealがドキュメントを手元に持ち、ripgrepとrgaがコードとPDFを検索します。プロジェクトの依存関係を事前にキャッシュし、モデルを一度ダウンロードすれば、機内で使える状態に
+- 推奨構成はQwen3-Coder 30B(またはQwen2.5-Coder 7B)、ClineまたはAider、DevDocs、Verdaccioとdevpi、ripgrepとrgaです。
+- ディスク使用量はモデル、ドキュメント、パッケージキャッシュで約50〜80 GBです。Stack Overflowのアーカイブは別途です(Kiwixファイルで約107 GB)。
+- 余裕のあるハードウェアは、64 GBユニファイドメモリのM5 ProまたはM5 Max搭載MacBook Proです。30Bモデル、エディタ、Dockerを同時に保持できます。
+- 失敗するのは、キャッシュにないパッケージのインストールと、学習データより新しいライブラリについてモデルに尋ねることです。
+- 搭乗前に、モデルを取得し、パッケージキャッシュを温め、ドキュメントをダウンロードし、リポジトリをクローンして、Wi-Fiを切った状態で予行演習します。
+- 依存関係のキャッシュ(npm、pip、cargo、go)
+- **コーディング環境を本当にオフラインにするのは5つの要素です。** ローカルLLM、エディタ連携、パッケージキャッシュ、ドキュメントのミラー、ローカル検索。1つでも欠けると、実作業を始めて1時間以内に「インターネットが必要」という壁にぶつかります。
+- **ディスク使用量:約50〜80 GB。** Qwen3-Coder 30B Q4_K_MはOllamaで約19 GB、ドキュメントは数GB、残りは利用する言語とプロジェクトに応じたパッケージキャッシュです。Stack Overflowのアーカイブは追加分で、英語版Kiwixファイルは約107 GBです。
+- **最低ハードウェア:** 30Bモデルには32 GBのユニファイドメモリ(Apple Silicon)または24 GBのVRAM(専用GPU)、予備の7Bには16 GBのユニファイドメモリが必要です。余裕を持つなら64 GBのM5 ProまたはM5 Max搭載MacBook Proです。
+- **ClineとAiderはどちらもローカルのOllamaまたはllama.cppエンドポイントで動作します。** Clineは既定で利用状況のテレメトリーを送信するためオフにしてください。Aiderは同意した場合のみ分析データを収集します。以下のフライト検証で使ったContinue.devは2026年6月に最終版2.0.0を公開し、保守は終了しています。GitHub Copilotのインライン提案とCursor(現Grok Build)のTab補完は提供元のサーバーで動くため、オフラインでは停止します。
+- **実際に失敗する2つ:** 新しいサードパーティ製パッケージのインストール(キャッシュになく代替手段もない)と、学習データより新しいAPIをモデルに尋ねることです。出発前にパッケージをキャッシュし、ライブラリのソースをクローンして両方に備えます。
+- **14時間のフライト検証は成功しました。** 実際の機能を1つ出荷し、バグを2件修正し、テストスイート全体を実行しました。ネットワーク通信は一度もありません。この構成は机上の話ではなく実用になります。
+- **構成:** Qwen3-Coder 30B(またはQwen2.5-Coder 7B)、ClineまたはAider、DevDocsまたはZeal、Verdaccio(npm)とdevpi(pip)、ripgrepとrga。
+- **ディスク合計:** 対象言語により約50〜80 GB。英語版Stack Overflowアーカイブも持つ場合はさらに約107 GB。
+- **余裕のあるハードウェア:** 64 GBのM5 ProまたはM5 Max搭載MacBook Pro。ユニファイドメモリによりモデル、エディタ、Dockerが1つの領域を共有します。
+- **オフラインとオンライン:** ローカルモデルは接続の有無にかかわらず同じように動きます。つまずきはモデルの中ではなく周辺にあります。
+- **補完の遅延:** M5のMacBook Proで約280 ms。ネットワーク往復はありません。
+- **ライセンス:** Ollama(MIT)、ClineとAider(Apache 2.0)、Qwen3-Coder 30B(オープンウェイト、Apache 2.0)、DevDocs(MPL 2.0)、Zeal(GPL 3.0)。Codestral 22Bは別で、Mistral Non-Production Licenseは研究とテストを対象とし、商用利用は含みません。
+- **更新:** この構成は「スナップショットを取って使う」方式です。一度すべてキャッシュすれば、自分で更新するまでそのままです。オンラインで更新してから、またオフラインに戻します。
+- **ネットワークが普段提供しているものごとに1つ、合わせて5つの要素です。** どれか1つを外すと実作業の途中で行き詰まります。表は各オンラインツールに対応するオフラインの代替と、見込んでおくディスク容量を示します。
+- 2026年の完全オフライン開発環境は、ローカルLLM、エディタ用ツール、言語ごとのキャッシュ型パッケージレジストリ、ドキュメントのミラー、ローカル検索ツールで構成され、ディスクは約50〜80 GBです。
+- エディタやターミナルが普段オンラインで行っていること(パッケージの取得、ドキュメントの参照、Stack Overflowの検索、Copilotへの質問)を思い浮かべ、それぞれのローカルな代替をノートPCに用意します。出発前に一度キャッシュしておけば、どれもネットワークに依存しません。モデルもドキュメントもnpmレジストリもディスク上にあります。唯一の失敗は「まだキャッシュしていないパッケージが必要になった」場合ですが、それにも対処法があります。
+- ClineまたはAider + Ollama + Qwen3-Coder 30B
+- Kiwixで読むStack OverflowのZIMファイル
+- 初日から10項目すべては不要です。最低限はLLM、ClineまたはAider、旅先で使う言語のパッケージキャッシュです。基本が動いてからDevDocsとStack Overflowアーカイブを追加してください。
+- **この構成は2026年3月の太平洋横断フライトで検証しました。14時間、Wi-Fiなしです(搭乗口で買った航空会社のパスは不通になり、最後まで復旧しませんでした)。** 以下は、うまくいったこと、失敗しかけたこと、準備がなければ旅が止まっていたことの記録です。このフライトの後、Continue.devは最終版(2.0.0、2026年6月)を公開し、リポジトリは読み取り専用になりました。記録は当時のフライトのままです。
+- ローカルモデルの出力品質は、プロンプトの書き方に左右されます。どのローカルモデルでもコード生成を改善する構造化プロンプトの手法は、[Write Better Code With AI](/ja/prompt-engineering/write-better-code-with-ai)をご覧ください。
+- **1時間目:ノートPCを取り出し、前夜にクローンしたNext.jsプロジェクトを開きました。** Continue.devはすでに`localhost:11434`のOllamaに接続する設定でした。リファクタリングしたい関数でCmd+Iを押すと、2秒で差分が表示され、そのまま受け入れました。モデルはメモリに読み込んだQwen3-Coder 30B Q4_K_Mで、荷造りのときから読み込んだままでした。
+- **3時間目:新しい依存関係`@tanstack/react-query`を追加する必要が出ました。** `npm install`を実行すると、Verdaccioがローカルキャッシュから提供しました(自宅で動作確認として一度`npm install`を実行していました)。所要時間は合計4秒。`tcpdump`でネットワーク通信は観測されませんでした(はい、確認しました。そういうフライトだったのです)。
+- **5時間目:Zodのあるメソッドの正確なシグネチャを忘れました。** ブラウザのタブでDevDocsを開くと、Zodのdocsetが入っていて、8秒で答えが見つかりました。「読み込み中…」の表示はありません。
+- **6時間目:キャッシュにないパッケージ`vitest-html-reporter`をインストールしようとしました。** `npm install`はVerdaccioの404で失敗しました。これが最初の壁です。代替策として、ローカルにクローンしていたリポジトリのソースを`node_modules`に手作業でコピーし、`package.json`をローカルパスを指すように書き換えました。12分かかりました。対策は予防です。圏外になる前に、必要になりそうなものはすべてキャッシュしておいてください。
+- **8時間目:2026年2月にリリースされたライブラリについてモデルに尋ねました。** モデルは自信満々にAPIを捏造しました。Qwen3-Coder 30Bは2025年半ばに公開されたため、2026年2月のリリースは学習データに含まれようがありません。解決策は、フライト前にそのライブラリのリポジトリを`rga`でローカルにインデックスしていたことです。実際のソースを検索し、正しいシグネチャを見つけました。教訓は、モデルが知っているのは学習データにあったことだけで、それより新しいものはドキュメントとソースコードが頼りだということです。
+- **11時間目:テストスイート全体を実行しました。** 423件のテストが4.7秒。リグレッションはありません。テストランナーはネットワークを気にしません。
+- **13時間目:何もプッシュしませんでした。** Gitのコミットはローカルに積み上がりました。着陸後、空港のラウンジで一度だけ`git push`を実行し、17件のコミットをまとめて送りました。ローカル優先のGitの仕組みがこれを可能にします。ネットワークが必要なのは最後のプッシュだけです。
+- **結果:** 機能を1つ出荷し、バグを2件修正し、新しいテストを11件書き、今も誇れるコミットが3件残りました。作業できた時間は14時間のうち約11時間です(残りは食事、睡眠、6時間目の依存関係の対処)。この1回のフライトだけで準備の元は取れました。
+- 自宅で「停電」リハーサルをしてください。Wi-Fiを切り、テザリングも無効にして、普段どおり90分作業してみます。高度35,000フィートで気づく前に、キャッシュの穴が見つかります。よくある発見は、`@types`から取得するTypeScriptの型だけのインポート、npmキャッシュを経由しない`pnpm install`、事前に取得していないDockerのベースイメージです。
+- **接続がなくなる前日にこのリストを実行してください。** 各手順は1〜10分です。全体で初回は約1時間、次回以降はキャッシュが残るため15分ほどです。
+- ローカルLLMを取得します。`ollama pull qwen3-coder:30b`(16 GBのマシンなら`:7b`)。`ollama run qwen3-coder:30b "say hi"`で確認し、数秒で応答することを確かめます。
+- エディタ用ツールをインストールして設定します。VS CodeにCline拡張機能を入れるか、ターミナルでAiderを使い、`http://localhost:11434`(Ollamaの既定)に向けます。小さな編集で動作を確認してください。Continue.dev 2.0.0を使い続ける場合は、出発前にローカルモデルを設定します。
+- プロジェクトのパッケージキャッシュを温めます。プロジェクトに`cd`して`npm install`(または`pip install -r requirements.txt`、`cargo build`、`go mod download`)を実行します。Verdaccio、devpi、Cargoが初回実行時にすべてをディスクにキャッシュします。
+- 必要になりそうな任意の依存関係も試しにインストールします。機内で`@tanstack/react-query`や`zod`を追加するかもしれないなら、今のうちに作業用ディレクトリで使い捨ての`npm install`を実行しておきます。パッケージはキャッシュに残ります。
+- 参照しそうなリポジトリを事前にクローンします。`git clone --mirror`が最も安全で、後でネットワークがなくても全履歴と全ブランチを使えます。
+- ドキュメントをダウンロードします。DevDocsで必要なドキュメント(TypeScript、Node、React、Python、Rust)を有効にしてオフライン用に保存するか、対応するZealのdocsetをインストールします。
+- 使いそうなDockerイメージを事前に取得します。`docker pull node:20-alpine`、`docker pull postgres:16`など。後で`docker compose up`を実行するとローカルから使われます。
+- プロジェクトのテストスイートを一度実行します。ネットワークから35,000フィート離れる前に、足りないビルド成果物(コンパイル済みTypeScript、生成されたPrismaクライアント)を見つけられます。
+- 30分間切断して再テストします。Wi-Fiとモバイル回線を切り、実際の作業を5分間やってみます。失敗するものは、搭乗口ではなく今直します。
+- すべて充電します。キャッシュ漏れの次に多いオフラインの失敗はバッテリーです。M5のMacBook ProでLLMを2時間使うとバッテリーを約30〜40%消費します。それを見込んで、ノートPC対応のUSB-Cモバイルバッテリーを持参してください。
+- バックグラウンド通信を止めます。`OLLAMA_NO_CLOUD=1`を設定してOllamaを再起動し、エディタ用ツールのテレメトリーと自動更新をオフにします。マシンから何も出してはいけない場合は、ファイアウォールやネットワークモニターで確認してください。
+- このチェックリストはスクリプトとして保存しておきましょう。よく使う依存関係に対して`ollama pull`、`npm install`、`pip install`、`git fetch --all`、`docker pull`を実行する30行のbashファイル(`pre-flight.sh`)にすれば、全工程がコマンド1つになります。初回は45分かかりますが、以降はすべてキャッシュ済みなので5分です。
+- ハードウェア:64 GBのMacBook Proが最も余裕がある
+- **ノートPCでオフライン開発をするなら、64 GBユニファイドメモリのM5 ProまたはM5 Max搭載MacBook Proが余裕のある選択です。** GPUとCPUが1つのメモリ領域を共有するため、30Bモデル、エディタ、Dockerコンテナ、ブラウザのドキュメント表示を同時に読み込んだままにできます。64 GBにはGPU 20コアのM5 Proか40コアのM5 Maxが必要です。
+- **ユニファイドメモリなら、モデルがVRAMとシステムRAMに分かれません。** Qwen3-Coder 30B Q4_K_M(約19 GB)は、他のツールも使う1つの領域に載ります。
+- **30Bモデルは32 GBに収まり、コンテキスト用に約4〜6 GBが残ります。64 GBならほかの用途にも余裕があります。** 64 GBなら、数個のDockerコンテナ、VS Code、DevDocsのブラウザタブ、ターミナルマルチプレクサと並べてモデルを保持できます。
+- **バッテリー消費を見込んでください。** Appleが公表するバッテリー駆動時間は動画とWeb閲覧のもので、ローカルAIの連続推論のものではありません。ノートPCに対応したUSB-Cモバイルバッテリーを持参してください。
+- **ファンの音は負荷次第です。** 何分もコードを生成するノートPCは熱くなります。短い補完の連続は、長いエージェント実行よりずっと軽い負荷です。
+- **専用GPU搭載ノートはVRAMが制約になります。** RTX 4090 Laptop GPUのような16 GBのカードは19 GBのモデルを丸ごと載せられず、一部が遅いシステムRAMに回ります。RTX 5090 Laptop GPUは24 GBです。
+- **ハードウェアの詳しいランキングは** [Best Laptops for Local LLMs in 2026](/ja/local-llms/best-laptops-local-llm)をご覧ください。この記事は有力な選択肢(Mシリーズ Mac、ROG Strix、Razer Blade、Framework 16)をtokens/sec、バッテリー、システムメモリ総量で順位付けしています。
+- すでに32 GBのM3またはM4のMacBook Proがあれば、買い替えは不要です。7Bモデルは16 GBのMacで動き(macOSの分を引くと約8 GBが残るためコンテキストは短めに)、日常の補完は十分こなせます。64 GBの推奨はオフライン開発専用に購入する場合の話です。手元の機器があるなら、まず7Bを試してください。
+- **モデルは最もメモリを使うため、出発前に選んでおきます。** まずQwen3-Coder 30Bから始め、他の項目は小さめのハードウェアや特殊な用途向けです。
+- **Qwen3-Coder 30B Q4_K_M(Ollamaで約19 GB):推奨の既定モデル。** ツール呼び出しと256Kのコンテキストウィンドウを備えたオープンウェイトのコーディングモデル(Apache 2.0)です。約24 GBの空きメモリが必要です(専用GPUならVRAM、Apple SiliconはmacOSが約8 GBを使うため32 GBのMac)。OllamaはVRAM 24 GB未満では既定で4Kコンテキストになるため、コーディングツール用には引き上げてください。
+- **Qwen2.5-Coder 7B Q4_K_M(約5 GB):軽量の代替。** 16 GBのMac(macOSの分を引くと約8 GB)または8 GBのVRAMで動きます。日常作業には十分ですが、多段階のリファクタリングや長いコンテキストの推論は30Bが有利です。
+- **DeepSeek-V3はノートPC向けではありません。** 非常に大きなmixture-of-expertsモデルで、Ollamaは既定ビルドを404 GBと表示しています。旅行用の環境の軸にしないでください。
+- **Codestral 22B(約13 GB):fill-in-the-middle型の補完モデル。ライセンスに注意。** Mistral Non-Production Licenseは研究とテストを許可し、商用利用は許可しません。有償の案件で使う前にライセンスを確認してください。
+- **避けるもの:** コーディング向けに微調整されていない13B未満の汎用モデル(Llama 3.2 3B、Qwen3 8B)と、Q4_K_Mより強い量子化。どちらも実際のコーディングでは明らかに失敗します。
+- **コーディングモデルの詳しい比較は** [Best Local Coding Models in 2026: Qwen3-Coder vs DeepSeek vs Codestral](/ja/power-local-llm/best-local-coding-models-2026)をご覧ください。
+- 依存関係のキャッシュ:npm、pip、cargo、go
+- **パッケージマネージャーは、LLMに次いで多いオフラインの失敗点です。** 言語ごとに仕組みは違いますが、原則は同じです。必要になりそうなものを先に取得し、`install`のときにローカルから提供します。
+- **npm(Node.js):** Verdaccioをインストールし(`npm install -g verdaccio`)、npmの参照先をそこに向け(`npm config set registry http://localhost:4873/`)、各プロジェクトで一度`npm install`を実行します。Verdaccioがすべてのパッケージをローカルにキャッシュし、以降はオフラインでインストールできます。キャッシュは`~/.local/share/verdaccio/storage`にあります。
+- **pip(Python):** 最も簡単な方法は`pip download -r requirements.txt -d ~/wheelhouse`のあと、`pip install --no-index --find-links ~/wheelhouse -r requirements.txt`でインストールすることです。複数プロジェクトではdevpiがより強力で、Python版のVerdaccioにあたります。
+- **cargo(Rust):** `cargo vendor`はすべての依存関係をプロジェクトの`vendor/`ディレクトリに書き出し、`.cargo/config.toml`に追加する設定を表示します。両方をコミットすれば、レジストリなしでビルドできます。ダウンロードは`~/.cargo/registry/cache`にも保存されるため、`cargo fetch`で事前に温めてください。
+- **go(Go):** 最も簡単な方法はプロジェクトごとの`go mod vendor`です(CargoのようにGoが`vendor/`ディレクトリを作ります)。全体で共有するキャッシュには、ローカルのAthensプロキシを動かして`GOPROXY=http://localhost:3000`を設定します。
+- **pnpmとyarn(npm系):** npmと同じようにVerdaccioに向けます。pnpmの内容アドレス型ストアは標準でオフライン向きで、一度入ったパッケージは全プロジェクトで共有されます。
+- **Brew、apt、dnf(システムパッケージ):** 短い旅行では重要度は下がりますが、知っておくと役立ちます。`brew bundle dump`は後で再実行できるBrewfileを作ります。apt/dnfは`apt-get download`やダウンロードした`.deb`/`.rpm`ファイルでオフライン対応できます。
+- 最も簡単なオフラインパッケージの方法はプロジェクト単位です。Rustは`cargo vendor`、Goは`go mod vendor`、NodeはVerdaccioに対する`npm install`、Pythonは`pip download`を、前日にプロジェクトごとに実行します。システム全体のキャッシュ(Verdaccioのストレージ、~/.cargo、~/.npm)が、プロジェクトをまたいで必要なものを補います。
+- オフラインドキュメント:DevDocs、Zeal、Stack Overflowアーカイブ
+- **モデルが大まかに知っているのは学習したことだけで、それ以外はオフラインドキュメントとソースコードにあります。** 次の3つの情報源で、調べたいことの大半をまかなえます。
+- **DevDocs(Webアプリ)。** freeCodeCampが運営する、多くの言語とフレームワークに対応したドキュメントブラウザです。`devdocs.io`を開き、使うドキュメントを有効にしてオフラインモードでダウンロードします。出発前にWi-Fiを切って確認してください。
+- **Zeal(デスクトップアプリ)。** Dashのdocsetを使う、WindowsとLinux向けのネイティブなオフラインドキュメントブラウザです。macOSではDashが同じ役割を果たします。DevDocsかZealのどちらかを選べば、両方はほぼ不要です。
+- **Stack Overflowアーカイブ。** Kiwixは、オフラインでWebサイトのように閲覧できるZIMファイルを公開しています。英語版Stack Overflowの完全版は大きく、2026年ビルドで約107 GBです。早めにダウンロードするか、省いてください。
+- **プロジェクト固有のドキュメント。** よく使うライブラリは、リポジトリとドキュメントサイトのソースをクローンします。多くのドキュメントサイトは静的で`docs/`ディレクトリにあります。`mkdocs build`や`npm run docs:build`でローカルサイトを生成し、`python -m http.server`で配信できます。
+- **学習データにある内容については、モデル自体がドキュメントになります。** Qwen3-Coder 30Bは一般的な標準ライブラリや主要フレームワークをよく扱え、尋ねるほうが検索より早いことも多いです。使い分けは、既知のAPIはモデル、新しいAPIはドキュメント、未知のものはソースコードです。
+- Stack Overflowの内容の質はタグによって大きく異なります。アーカイブが最も役立つのはレガシー言語や特定のエラーメッセージで、まさにモデルが苦手な分野です。主要フレームワークの質問なら、アーカイブを検索するよりモデルのほうが速くて正確です。
+- **`ripgrep`と`rga`は、ローカル検索を高速にする2つのツールです。** どちらも無料で小さく、Windows、macOS、Linuxで使えます。
+- **ripgrep(`rg`):コードの高速テキスト検索。** 大きなリポジトリでは`grep -r`よりはるかに速い代替で、既定で`.gitignore`を尊重します。「この関数はどこで使われているか」「このAPIの呼び出し元をすべて探す」に使います。
+- **rga(`ripgrep-all`):PDFやアーカイブなどのバイナリ形式向けripgrep。** PDF、zipファイル、gzip圧縮ログ、SQLiteデータベース、Office文書の中を透過的に検索します。`rga "query" .`はripgrepが扱えない形式まで検索し、テキストはripgrepに任せます。
+- **用途1:「このAPIの使用例が欲しい」。** そのAPIを使うリポジトリをいくつか事前にクローンしておけば、`rg "api_function_name" ~/code/examples`が実際の呼び出し箇所を一瞬で返します。使い方のパターンを知るにはドキュメントより役立ちます。
+- **用途2:「このPDF仕様書のどこにXと書いてあるか」。** PDFを1つずつ読み流す代わりに、`rga "特定の語句" ~/specs/`を実行します。
+- **用途3:接続なしのStack Overflow。** KiwixでZIMファイルを開き、内蔵検索で古めの話題やエラーメッセージを探します。
+- **自分のコードについては、エディタのアシスタントに尋ねます。** Clineのようなツールはプロジェクトのファイルを読み、たとえばログイン処理がどこにあるかを示せます。回答はファイルで確認してください。
+- **主要なエディタの多くはオフラインで動きます。違いは拡張機能、ライセンス認証、AI機能にあります。** 重要なのはAI機能が動き続けるかで、ネットワークが切れたときに気づくのはそこです。
+- **VS Codeはオフラインで動きますが、AI機能は拡張機能とモデル次第です。** Clineなどの拡張機能はローカルのOllamaエンドポイントを使えます。VS Codeは自分で追加したローカルモデルとGitHubアカウントなしでチャットすることもできますが、GitHub Copilotのインライン提案やMicrosoft・GitHubのサービスを呼ぶ機能は止まります。
+- **JetBrainsのIDE(IntelliJ、PyCharm、GoLand、WebStorm)は、認証後はオフラインで使えます。** JetBrainsはオフライン認証コードを提供しています。出発前にライセンスの種類を確認してください。ローカルAIにはローカルエンドポイントに対応したプラグインか、ターミナルのAiderを使います。
+- **VimとNeovimはオフラインで動きます。** 横のターミナルペインでAiderと組み合わせるか、ローカルOllamaに向けた`llm.nvim`などのNeovimプラグインを使います。
+- **Emacsはオフラインで動きます。** `aidermacs`でAiderと組み合わせるか、`gptel`でローカルのOllama HTTP APIを呼び出します。
+- **Cursor(2026年末にGrok Buildへ改称)はオフラインには向きません。** Tab補完は提供元のクラウドモデルで動き、ドキュメントに載る自分のAPIキー用の提供者もクラウド事業者のみです。接続なしで作業するときはVS Codeとローカル拡張機能を使ってください。
+- **ハーネス層に絞った詳しい比較は** [Continue.dev vs Cline vs Aider: Best Local Coding Agent in 2026](/ja/power-local-llm/continue-dev-vs-cline-vs-aider-local)をご覧ください。
+- 旅行中はエージェントの実行を短くしてください。ファイル全体を読み直すエージェントループは、短い補完や的を絞った質問よりGPU時間、つまりバッテリーをはるかに多く使います。Aiderには保守面の注意もあります。PyPIの最新版は2026年2月12日のもので、3か月以上前です。
+- **この構成は堅牢ですが、それでも失敗することはいくつかあります。** 事前に知っていれば回避できます。
+- **まったく新しいサードパーティ製パッケージのインストール。** キャッシュになければ、ソースを手作業で取り込む以外に手段はありません。対策は予防で、使うかもしれないものは可能性の低いものまで事前にキャッシュします。
+- **新しいAPIに関するモデルの知識。** QwenはQwen3-Coder 30Bの学習データの締め切り日を公開していません。モデルは2025年半ばに公開されたため、それ以降のAPIはよくても推測です。ソースをクローンし、迷ったら`rg`で実際のシグネチャを確認してください。
+- **OAuthやAPI認証の往復が必要なものすべて。** クラウド事業者へのログイン、OAuthトークンの交換、チームのSSOポータルへのアクセスは、どれもオフラインでは使えません。対策は、出発前に認証を済ませてキャッシュされたトークンを使うことです(通常12〜24時間で期限切れになります)。
+- **外部サービスに対するブラウザテスト。** テストが実際のAPIやステージング環境にアクセスする場合、オフラインでは失敗します。対策は、ローカルのモック(msw、nock、vcr)を使い、フィクスチャを事前に記録することです。
+- **外部サービスを呼ぶ画像やアセットの生成。** クラウド型の画像生成、フォントサービス、CDNから取得するアセットはすべて失敗します。対策は、固定アセットをリポジトリに含めるか、完全ローカルの画像モデル(別の構成が必要)を使うことです。
+- **ライブラリ名を忘れたら?** Web検索できないときは、モデルにパッケージ名を尋ねます。有名なライブラリならたいてい当たります。インストール前にパッケージキャッシュで確認してください。
+- **この構成は「スナップショットを取って使う」方式です。一度すべてキャッシュすれば、自分で更新するまで変わりません。** 更新はオンラインで行い、オフラインの作業では更新時点の内容を使います。
+- **モデルの更新は`ollama pull`です。** オンラインのときに`ollama pull qwen3-coder:30b`で現行ビルドを取得します。古いビルドを残すなら、先に`ollama cp qwen3-coder:30b qwen3-coder:30b-backup`でコピーしてください。
+- **パッケージキャッシュは、次にオンラインで`npm install` / `pip install` / `cargo update`を実行したときに更新されます。** 特別な手順は不要です。普段のパッケージマネージャーはオンラインでは動き続け、オフラインではその時点で固定されます。
+- **DevDocsはダウンロード済みドキュメントを自動更新できます。** 空港のWi-Fiで大きなダウンロードが始まらないよう、フライト前に設定を確認してください。
+- **Stack Overflowのアーカイブは不定期に作り直されます。** より新しい内容が欲しい場合はKiwixのライブラリを確認してください。
+- **目安のペース:** モデルとドキュメントは数か月ごと、パッケージキャッシュは新しい作業を始めるとき、Stack Overflowのファイルは年に1〜2回見直します。新しいことを始めない限り急ぎではありません。
+- 最も簡単な運用は、月に1日をオンラインの保守日にすることです。新しいモデルビルドを取得し、ドキュメントを更新し、進行中のプロジェクトで`npm update`、`cargo update`、`pip install --upgrade`を実行します。その後はまたオフラインに戻れます。
+- **一緒に移動するチームや同じ制限環境で働くチームなら、キャッシュを共有できます。** 開発者ごとに60 GBをダウンロードするか、社内ネットワークで一度だけ60 GBをダウンロードするかの違いです。
+- **Verdaccioはチームサーバーとしても動きます。** 小さな社内サーバーで動かし、全員に`npm config set registry http://team-cache.local:4873/`を設定してもらいます。新しい開発者は自動でキャッシュを使えます。出張前には必要な分をノートPCに同期してください。
+- **モデルはチームのOllamaサーバーに置けます。** 社内のマシンで`ollama serve`を実行し、各エディタをそこに向けます。出張時はローカルに取得したモデルで`localhost:11434`に戻します。Ollamaには認証機能がないため、信頼できるネットワークにだけ公開してください。
+- **DevDocsには専用のチーム機能はありませんが、静的フォルダーとして簡単に共有できます。** 一度ビルドして`http://docs.team.local`で公開し、全員がブックマークします。出張時は各開発者が`localhost`で動かします。
+- **Gitはもともとチームで共有できます。** 社内ネットワーク内のローカルGiteaや自前ホストのGitLabがあれば、各開発者は社内でオフラインにリポジトリを利用できます。出張時は各ノートPCで`git clone --mirror`を併用します。
+- **プライベートレジストリでコンテナイメージを共有。** 小さなHarborやGitea内蔵のレジストリがイメージを一度キャッシュし、出張者は出発前にローカルへ`docker pull`します。
+- **利点:** 大きなダウンロードは開発者ごとではなく社内ネットワークで一度だけになり、フライト前チェックリストがぐっと短くなります。
+- **失敗1:出発前にオフラインで試さない。** 最も多いのは、空港で抜けに気づくことです。必要になる24時間以上前に、自宅で30分の「停電」リハーサルをしてください。Wi-Fiとモバイル回線を切って、実際の作業をします。
+- **失敗2:今使っているパッケージだけをキャッシュし、必要になりそうなものを入れない。** 旅行中に依存関係を追加する可能性が少しでもあれば、動作確認として自宅で一度インストールしてください。キャッシュに残ります。
+- **失敗3:Cursor(現Grok Build)のTab補完がオフラインで動くと思い込む。** 提供元のサーバーで動いています。出発前にVS Codeとローカル拡張機能に切り替えてください。
+- **失敗4:本格的なコーディングに7B未満のモデルを使う。** 7B未満のコーディングモデルはミスが多く、コードを書くより修正に時間がかかります。下げるとしてもQwen2.5-Coder 7Bまでです。それが動かないなら、そのノートPCではオフライン開発環境は成り立ちません。
+- **失敗5:学習データより新しいライブラリについてモデルを信用する。** 自信ありげに捏造します。新しいリリースでは出力を推測として扱い、ソースコードで確認してください。
+- **失敗6:パッケージキャッシュを省き、空港ラウンジの`npm install`で間に合うと考える。** ラウンジのWi-Fiは不安定でダウンロードが止まり、依存関係が中途半端なまま搭乗することになります。前日にキャッシュしてください。
+- **失敗7:Dockerイメージを忘れる。** 開発でデータベースに`docker compose up`を使うなら、イメージの事前取得が必要です。イメージのないまま機内で初めて`docker compose up`すると、そこで行き詰まります。
+- **失敗8:コンテキストウィンドウを既定のままにする。** OllamaはVRAM 24 GB未満では4Kコンテキストになり、コーディングツールには小さすぎます。Ollamaはこうしたツールに64,000トークン以上を推奨しています。メモリをより多く使うため、出発前に設定を試してください。
+- [Ollama:qwen3-coderのタグ](https://ollama.com/library/qwen3-coder/tags):モデルサイズとコンテキストウィンドウ。
+- [Qwen3-Coder 30Bのモデルカード](https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct):ライセンス(Apache 2.0)。
+- [Ollama FAQ](https://docs.ollama.com/faq):モデルの保存場所とクラウド機能の無効化。
+- [Ollamaのコンテキスト長](https://docs.ollama.com/context-length):VRAM別の既定コンテキスト。
+- [Codestral 22Bのモデルカード](https://huggingface.co/mistralai/Codestral-22B-v0.1):Mistral Non-Production License。
+- [Continueのリポジトリ](https://github.com/continuedev/continue):最終版2.0.0と読み取り専用の告知。
+- [Clineのテレメトリー](https://docs.cline.bot/more-info/telemetry):送信内容と無効化の方法。
+- [Aiderの分析機能](https://aider.chat/docs/more/analytics.html):同意制の分析。
+- [PyPIのAider](https://pypi.org/project/aider-chat/):リリース履歴。
+- [DevDocsのリポジトリ](https://github.com/freeCodeCamp/devdocs):オフラインドキュメントブラウザ。
+- [KiwixのStack Exchangeファイル](https://download.kiwix.org/zim/stack_exchange/):Stack Overflowのオフラインアーカイブとサイズ。
+- [AppleのMacBook Pro仕様](https://www.apple.com/jp/macbook-pro/specs/):チップ別のメモリ構成。
+- 対象範囲により約50〜80 GBです。Qwen3-Coder 30B Q4_K_Mが約19 GB、ドキュメントが数GB、残りはプロジェクトごとのパッケージキャッシュ(npm、pip、cargo、go)です。英語版Stack Overflowの完全アーカイブは約107 GBの追加です。予備の7Bモデルは約5 GBです。
+- オフラインで新しいnpmパッケージをインストールできますか?
+- ローカルのVerdaccioキャッシュかpnpmストアにすでにある場合だけです。出発前の基本は、自宅でプロジェクトの`npm install`に加え、使うかもしれない任意の依存関係も`npm install`しておくことです。キャッシュしていないパッケージはオフラインではインストールできません。ソースを手作業でクローンして`node_modules`にコピーする回避策もありますが、遅くてミスが起きやすいです。事前キャッシュが正解です。
+- Git自体は完全にオフラインで動きます。`git commit`、`git branch`、`git rebase`、`git log`はすべてローカルで実行されます。使えないのは`git pull`、`git push`、`git fetch`とWeb画面です。必要なリポジトリは`git clone --mirror`で全履歴ごと事前にクローンしてください。コミットはローカルに積み上がり、オンラインに戻ったらプッシュします。完全オフラインで共同作業するなら、同僚のノートPCや小さな社内サーバーでローカルGiteaか自前ホストのGitLabを動かします。
+- ClineのようなローカルモデルのAI拡張機能を入れたVS Codeが実用的です。JetBrainsのIDEは認証後にオフラインで動きます。Vim、Neovim、Emacsもオフラインで動き、Aiderと相性が良いです。Cursor(現Grok Build)はTab補完がクラウドモデル依存のため向きません。
+- オフライン作業用にリポジトリをクローンできますか?
+- はい。`git clone --mirror <url> <path>`は全履歴と全ブランチを持つベアクローンを作り、`git clone <url>`は通常の作業コピーになります。どちらも最初のクローン後はネットワークなしで動きます。複数のリポジトリを扱う場合は、事前クローンをスクリプト化する(`for repo in $REPOS; do git clone --mirror "$repo"; done`)のが簡単です。サブモジュールは`git submodule update --init --recursive`で事前に取得します。
+- Linuxでもオフラインコーディングはできますか?
+- はい。OllamaはLinuxでネイティブに動き、ClineとAiderも使え、一般的なパッケージマネージャーはローカルキャッシュやダウンロード済みファイルからインストールできます。接続を切る前に、実際に使うカーネルでGPUドライバーを確認してください。
+- インターネットなしでローカルAIモデルを更新するには?
+- 接続なしで新しいモデルはダウンロードできません。オンラインのときに`ollama pull qwen3-coder:30b`で最新ビルドを取得するか、別のPCで取得してOllamaのモデルフォルダーをコピーしてください。インストール済みのモデルは更新の間も動き続けます。
+- はい。Verdaccio(npm)とdevpi(pip)はどちらもチームサーバーとして動きます。AthensプロキシはGoモジュール、プライベートコンテナレジストリはDockerイメージ、自前ホストのGiteaやGitLabはGitリモートを提供します。集中キャッシュがあれば、新しいメンバーは各自60 GBを取得せず、社内ネットワークからすべて入手できます。出張用には各ノートPCに使う分のスナップショットが必要ですが、集中キャッシュがあれば手軽に作れます。
+- はい。不安定な機内Wi-Fiに頼るより予測しやすいです。この構成はネットワークがない前提なので、弱い電波は圏外と同じ扱いになります。ローカルモデルの補完はM5のMacBook Proで約280 msで、ネットワーク往復はありません。
+- オフラインのコーディングはオンラインより速いですか?
+- ハードウェアとモデル次第です。ローカル推論はネットワーク往復がなく、接続状況にかかわらず同じように動きます。回線が良ければ大きなモデルを使うクラウドサービスのほうが速い場合もあります。オフラインで確実な利点は、ローカル環境が動くことです。
+- 必要なのはダウンロードのときだけです。モデルファイル、ランタイム、エディタ拡張機能を入れれば、接続なしで自分のマシン上で応答します。Web検索、クラウドモデル、同期、更新には引き続き接続が必要です。
+- インターネットのないPCにローカルモデルを移すには?
+- 接続されたPCでOllamaを使って取得し、Ollamaのモデルフォルダーをオフラインのマシンにコピーします(macOSは~/.ollama/models。LinuxとWindowsのパスはOllamaのFAQに載っています)。Ollamaのインストーラーとエディタ拡張機能のファイルも同じようにコピーしてください。
+- Continue.devはまだオフラインで使えますか?
+- 最終版2.0.0はインストールしてローカルモデルで使えますが、リポジトリは読み取り専用で保守されておらず、修正は提供されません。新しく構築するならClineのような保守中のツールを選んでください。
+- [Replace GitHub Copilot With a Local LLM: Setup + Cost Comparison 2026](/ja/power-local-llm/replace-github-copilot-with-local-llm):同じ構成で目的が少し違います(オフラインより費用)。先に費用の試算を知りたい場合に読んでください。
+- [Continue.dev vs Cline vs Aider: Best Local Coding Agent in 2026](/ja/power-local-llm/continue-dev-vs-cline-vs-aider-local):完全オフラインで使えるハーネスはどれか。Continue.dev、Aider、Clineの違いを詳しく解説します。
+- [Best Local Coding Models in 2026: Qwen3-Coder vs DeepSeek vs Codestral](/ja/power-local-llm/best-local-coding-models-2026):方程式のモデル側。
+- [Run AI on a Tablet: iPad and Android Local LLM Apps](/ja/power-local-llm/run-ai-on-tablet-ipad-android):ノートPCより軽いオフライン端末を求める旅行者向け。
+- [Best Laptops for Local LLMs in 2026](/ja/local-llms/best-laptops-local-llm):ハードウェアの基準となる記事。有力なノートPCをtokens/sec、バッテリー、システムメモリ総量で順位付けします。
+- [Write Better Code With AI](/ja/prompt-engineering/write-better-code-with-ai):オンラインでもオフラインでも、どのモデルのコード生成も改善するプロンプト手法。
+- [Power Local LLM Hub](/ja/power-local-llm):コーディング、RAG、エージェント、創作を扱うガイド集。
+- 2026年,一套完全离线的编程环境约占60 GB磁盘,可在14小时的航班上全程不发起任何网络请求。技术栈包括本地LLM(Qwen3-Coder 30B)、编辑器工具(Cline或Aider)、离线文档(DevDocs或Zeal)、缓存型软件包仓库(npm用Verdaccio,pip用devpi)以及本地代码搜索(ripgrep加rga)。离线时真正做不到的是安装新的第三方软件包,以及询问比模型训练数据更新的API;两者都要在出发前把需要的内容下载好。
+- 在14小时航班上测试过的离线编程方案:本地LLM、npm与pip缓存、DevDocs和ripgrep,约占60 GB磁盘,附检查清单。
+- 能撑过14小时航班的编程环境:本地模型、离线文档、npm与pip缓存,约60 GB。
+- NVIDIA RTX 5090 Laptop 24 GB
+- 需要在航班上、受限环境、没有VPN的客户现场或任何网络不可靠的地方编程,并希望环境在断网时不会悄然降级的开发者。
+- **要完全离线编程,断网前需要在磁盘上备好五样东西:Qwen3-Coder 30B这类本地模型(Ollama中约19 GB)、编辑器工具(Cline或Aider)、离线文档、软件包缓存和本地代码搜索。**
+- 本地编程LLM能否在完全没有网络的情况下真正替代整套开发环境?
+- 可以,前提是这些工作您本来就会做。本地LLM(Qwen3-Coder 30B)无需网络即可完成重构、代码问答和代码审查。麻烦出在周边工具上:从公共仓库拉取的包管理器、文档网站和Stack Overflow搜索。每一项都有离线替代:Verdaccio和devpi缓存软件包仓库,DevDocs和Zeal保存文档副本,ripgrep和rga搜索代码和PDF。提前缓存项目依赖、下载一次模型,这套环境就能上飞机使用。在一次14小时的跨太平洋航班上测试过:交付了一个功能,修复了两个缺陷,编写了测试,全程没有一次网络请求。
+- 推荐技术栈:Qwen3-Coder 30B(或Qwen2.5-Coder 7B)、Cline或Aider、DevDocs、Verdaccio和devpi、ripgrep和rga。
+- 磁盘占用:模型、文档和软件包缓存约50–80 GB。Stack Overflow归档另算(Kiwix文件约107 GB)。
+- 宽裕的硬件:配备64 GB统一内存的M5 Pro或M5 Max MacBook Pro,可同时保留30B模型、编辑器和Docker。
+- 会失败的操作:安装缓存中没有的软件包,以及询问比训练数据更新的库。
+- 登机前:下载模型、预热软件包缓存、下载文档、克隆仓库,并关掉Wi-Fi演练一次。
+- **让编程环境真正离线需要五个组件:** 本地LLM、编辑器集成、软件包缓存、文档镜像、本地搜索。缺任何一个,实际工作一小时内就会撞上"需要联网"的墙。
+- **磁盘占用:约50–80 GB。** Qwen3-Coder 30B Q4_K_M在Ollama中约占19 GB,文档几GB,其余是按语言和项目而定的软件包缓存。Stack Overflow归档需另加:英文版Kiwix文件约107 GB。
+- **硬件下限:** 30B模型需要32 GB统一内存(Apple Silicon)或24 GB显存(独立GPU),备用的7B需要16 GB统一内存。宽裕之选:64 GB的M5 Pro或M5 Max MacBook Pro。
+- **Cline和Aider都能配合本地的Ollama或llama.cpp端点。** Cline默认发送使用遥测数据,请关闭;Aider仅在您同意后收集分析数据。下文航班测试中使用的Continue.dev已于2026年6月发布最终版2.0.0,不再维护。GitHub Copilot的行内建议和Cursor(现名Grok Build)的Tab补全运行在厂商服务器上,离线即停止。
+- **真正会失败的两件事:** 安装新的第三方软件包(缓存里没有,也无退路),以及询问比模型训练数据更新的API。出发前缓存软件包并克隆库的源码,即可应对两者。
+- **14小时航班测试通过:** 交付了一个真实功能,修复了两个缺陷,运行了完整测试套件,全程没有一次网络请求。这套环境是实打实的,不是纸上谈兵。
+- **技术栈:** Qwen3-Coder 30B(或Qwen2.5-Coder 7B)、Cline或Aider、DevDocs或Zeal、Verdaccio(npm)和devpi(pip)、ripgrep和rga。
+- **磁盘总量:** 视覆盖的语言约50–80 GB;若同时携带英文Stack Overflow归档,再加约107 GB。
+- **宽裕的硬件:** 配备64 GB的M5 Pro或M5 Max MacBook Pro。统一内存让模型、编辑器和Docker共享同一空间。
+- **离线与在线:** 本地模型无论有无网络表现都一样。麻烦在模型周边,而不在模型本身。
+- **补全延迟:** 在M5 MacBook Pro上约280 ms,没有网络往返。
+- **许可证:** Ollama(MIT)、Cline和Aider(Apache 2.0)、Qwen3-Coder 30B(开放权重,Apache 2.0)、DevDocs(MPL 2.0)、Zeal(GPL 3.0)。Codestral 22B不同:其Mistral Non-Production License涵盖研究和测试,不含商业用途。
+- **更新:** 这套环境是"拍快照后运行"——一旦全部缓存,就保持当前状态,直到您选择刷新。联网刷新,然后再次离线。
+- **五个组件,对应网络平时提供的各项功能。** 去掉任何一个,实际工作中都会碰壁。下表列出每个在线工具的离线替代品以及应预留的磁盘空间。
+- 2026年的完全离线编程环境由本地LLM、编辑器工具、每种语言的缓存型软件包仓库、文档镜像和本地搜索工具组成,约占50–80 GB磁盘。
+- 想想编辑器和终端平时做的每一件联网的事——拉取软件包、查文档、搜Stack Overflow、问Copilot——并为每一项在笔记本上准备本地替代。起飞前一次性缓存之后,它们都不再依赖网络。模型在磁盘上,文档在磁盘上,npm仓库也在磁盘上。唯一的失败情形是"需要一个还没缓存的包"——这也有办法解决。
+- Cline或Aider + Ollama + Qwen3-Coder 30B
+- 用Kiwix阅读的Stack Overflow ZIM文件
+- 第一天不需要十项全部。最低实用配置是LLM、Cline或Aider,以及旅途中所用语言的软件包缓存。基础跑通后再加入DevDocs和Stack Overflow归档。
+- **这套方案于2026年3月在一次跨太平洋航班上测试:14小时,没有Wi-Fi(在登机口购买的航空公司套餐故障,之后再未恢复)。** 以下记录了哪些奏效、哪些差点失败,以及若无准备哪些会让行程停摆。那次航班之后,Continue.dev发布了最终版(2.0.0,2026年6月),其代码仓库已设为只读;本记录按当时的实际经过书写。
+- 本地模型的输出质量取决于您如何编写提示。适用于任何本地模型、可改善代码生成的结构化提示技巧,请见[Write Better Code With AI](/zh/prompt-engineering/write-better-code-with-ai)。
+- **第1小时:取出笔记本,打开前一晚克隆的Next.js项目。** Continue.dev已经指向`localhost:11434`上的Ollama。在想重构的函数上按Cmd+I,2秒内出现差异,直接接受。模型是加载在内存中的Qwen3-Coder 30B Q4_K_M,从收拾行李时就一直加载着。
+- **第3小时:需要添加一个新依赖`@tanstack/react-query`。** 运行`npm install`,Verdaccio从本地缓存提供(我在家里做冒烟测试时运行过一次`npm install`)。总耗时4秒。`tcpdump`中没有观察到网络请求(是的,我查过——就是那种航班)。
+- **第5小时:忘了Zod某个方法的确切签名。** 在浏览器标签页打开DevDocs,Zod docset已内置,8秒找到答案,没有"加载中…"的转圈。
+- **第6小时:尝试安装缓存中没有的包`vitest-html-reporter`。** `npm install`因Verdaccio返回404而失败。这是第一堵墙。备用办法:我本地克隆过该仓库,手动把源码复制到`node_modules`,并把`package.json`改为指向本地路径。用了12分钟。解决之道在于预防:失去信号前,把可能需要的一切都缓存好。
+- **第8小时:我向模型询问一个2026年2月发布的库。** 它言之凿凿地编造了API。Qwen3-Coder 30B发布于2025年年中,2026年2月的版本不可能出现在它的训练数据里。解决办法:起飞前我已用`rga`在本地为该库的仓库建了索引。搜索真实源码,找到了正确的函数签名。教训是:模型只知道训练数据里有的内容;更新的东西要以文档和源码为准。
+- **第11小时:运行完整测试套件。** 423个测试,4.7秒,没有回归。测试运行器不在乎网络。
+- **第13小时:什么都没推送。** Git提交在本地累积。飞机降落后,我在机场贵宾室运行一次`git push`,一次推送了17个提交。本地优先的Git模型让这成为可能——唯一依赖网络的步骤是最后的推送。
+- **最终结果:** 交付一个功能,修复两个缺陷,编写11个新测试,还有三个至今引以为豪的提交。有效工作时间大约是14小时中的11小时(其余用于吃饭、睡觉和处理第6小时的依赖问题)。仅这一次航班就让这套准备回本了。
+- 在家做一次"熄灯"演练:关掉Wi-Fi,禁用手机热点,照常工作90分钟。您会在35,000英尺高空之前发现缓存的缺口。常见发现:从`@types`拉取的仅类型TypeScript导入、绕过npm缓存的`pnpm install`、没有预先拉取的Docker基础镜像。
+- **在失去连接的前一天执行这份清单。** 每步1–10分钟;首次全部约一小时,之后出行因缓存仍在只需15分钟。
+- 拉取本地LLM。`ollama pull qwen3-coder:30b`(16 GB机器用`:7b`)。用`ollama run qwen3-coder:30b "say hi"`验证——应在数秒内响应。
+- 安装并配置编辑器工具。在VS Code中安装Cline扩展,或在终端中使用Aider,并指向`http://localhost:11434`(Ollama默认地址)。做一次小改动测试。若继续使用Continue.dev 2.0.0,请在出发前配置好本地模型。
+- 为项目预热软件包缓存。用`cd`进入项目,运行`npm install`(或`pip install -r requirements.txt`、`cargo build`、`go mod download`)。Verdaccio、devpi或Cargo会在首次运行时把所有内容缓存到磁盘。
+- 试装可能需要的可选依赖。如果途中可能添加`@tanstack/react-query`或`zod`,现在就在临时目录做一次用完即弃的`npm install`,软件包会进入缓存。
+- 预先克隆可能参考的仓库。`git clone --mirror`最稳妥——无需日后联网即可获得完整历史和所有分支。
+- 下载文档。在DevDocs中启用所需文档(TypeScript、Node、React、Python、Rust)并下载供离线使用,或安装对应的Zeal docset。
+- 预先拉取可能用到的Docker镜像。`docker pull node:20-alpine`、`docker pull postgres:16`等。之后运行`docker compose up`时将从本地提供。
+- 在项目上运行一次测试套件。趁离网络还没有35,000英尺,发现缺失的构建产物(编译后的TypeScript、生成的Prisma客户端)。
+- 断网30分钟再测一次。关掉Wi-Fi和蜂窝网络,做五分钟真实工作。失败的地方现在就修,别等到登机口。
+- 全部充满电。电量是继缓存遗漏之后的第二大离线故障。在M5 MacBook Pro上使用LLM两小时约消耗30–40%电量——请据此规划,并带一个支持笔记本的USB-C充电宝。
+- 停止后台请求。设置`OLLAMA_NO_CLOUD=1`并重启Ollama,关闭编辑器工具中的遥测和自动更新;若不允许任何数据离开本机,请用防火墙或网络监控工具核实。
+- 把这份清单保存为脚本。一个30行的bash文件(`pre-flight.sh`),对常用依赖运行`ollama pull`、`npm install`、`pip install`、`git fetch --all`和`docker pull`,整个流程就变成一条命令。首次运行需45分钟,之后因全部已缓存只需5分钟。
+- **在笔记本上离线编程,配备64 GB统一内存的M5 Pro或M5 Max MacBook Pro是宽裕的选择。** GPU和CPU共享同一内存空间,因此30B模型、编辑器、Docker容器和浏览器中的文档页面可以同时保持加载。请注意,64 GB需要20核GPU的M5 Pro或40核GPU的M5 Max。
+- **统一内存让模型不必拆分到显存和系统内存之间。** Qwen3-Coder 30B Q4_K_M(约19 GB)停留在其他工具也能使用的同一空间里。
+- **30B模型可放进32 GB,约剩4–6 GB供上下文使用;64 GB则为其他事务留出余量。** 有64 GB时,模型可与几个Docker容器、VS Code、DevDocs浏览器标签页和终端复用器同时保持加载。
+- **要预留耗电。** Apple公布的续航数据针对视频和网页浏览,而非持续的本地AI推理。请带一个支持笔记本的USB-C充电宝。
+- **风扇噪音取决于负载。** 连续几分钟生成代码时笔记本会发热;短促的补全远比长时间的代理运行轻松。
+- **带独立GPU的笔记本受显存限制。** 像RTX 4090 Laptop GPU这样的16 GB显卡装不下整个19 GB模型,部分会落到更慢的系统内存。RTX 5090 Laptop GPU为24 GB。
+- **更深入的硬件排名**请见[Best Laptops for Local LLMs in 2026](/zh/local-llms/best-laptops-local-llm)——该文按tokens/sec、续航和系统总内存对各个可行选项(M系列Mac、ROG Strix、Razer Blade、Framework 16)排名。
+- 如果您已有32 GB的M3或M4 MacBook Pro,无需升级。7B模型可在16 GB的Mac上运行(macOS之后约剩8 GB,请保持上下文简短),日常补全绰绰有余。64 GB的建议针对专为离线编程购机的情况;已有硬件时先试7B。
+- **模型是最大的内存开销,请在出行前选定。** 从Qwen3-Coder 30B开始;其余条目针对较小的硬件和特殊情况。
+- **Qwen3-Coder 30B Q4_K_M(Ollama中约19 GB):推荐的默认选择。** 开放权重的编程模型(Apache 2.0),支持工具调用,上下文窗口256K。需要约24 GB可用内存(独立GPU指显存;Apple Silicon需32 GB的Mac,因为macOS约占8 GB)。显存低于24 GB时Ollama默认4K上下文,用于编程工具时请调大。
+- **Qwen2.5-Coder 7B Q4_K_M(约5 GB):轻量替代。** 可在16 GB的Mac(macOS之后约剩8 GB)或8 GB显存上运行。日常工作够用;多步重构和长上下文推理上30B更强。
+- **DeepSeek-V3不是笔记本模型。** 它是超大型mixture-of-experts模型,Ollama标注默认版本为404 GB。不要以它来规划出行环境。
+- **Codestral 22B(约13 GB):fill-in-the-middle补全模型,但有许可限制。** Mistral Non-Production License允许研究和测试,不允许商业用途。用于付费项目前请核对许可证。
+- **跳过:** 未经编程微调的13B以下通用模型(Llama 3.2 3B、Qwen3 8B),以及任何比Q4_K_M更激进的量化。两者在真实编程工作中都会明显出错。
+- **完整的编程模型对比请见** [Best Local Coding Models in 2026: Qwen3-Coder vs DeepSeek vs Codestral](/zh/power-local-llm/best-local-coding-models-2026)。
+- **软件包管理器是仅次于LLM的第二常见离线故障点。** 各语言机制不同,原则一致——预先取回可能需要的一切,在调用`install`时由本地提供。
+- **npm(Node.js):** 安装Verdaccio(`npm install -g verdaccio`),让npm指向它(`npm config set registry http://localhost:4873/`),在每个项目运行一次`npm install`。Verdaccio在本地缓存每个包,之后可离线安装。缓存位于`~/.local/share/verdaccio/storage`。
+- **pip(Python):** 最简单的做法是`pip download -r requirements.txt -d ~/wheelhouse`,再用`pip install --no-index --find-links ~/wheelhouse -r requirements.txt`安装。多项目场景下devpi更强大——相当于Python版的Verdaccio。
+- **cargo(Rust):** `cargo vendor`把全部依赖写入项目的`vendor/`目录,并打印一段配置,添加到`.cargo/config.toml`。两者都提交后,项目无需仓库即可构建。Cargo也把下载内容缓存在`~/.cargo/registry/cache`,可用`cargo fetch`预热。
+- **go(Go):** 最简单的做法是每个项目执行`go mod vendor`(Go像Cargo一样生成`vendor/`目录)。如需全局缓存,运行本地Athens代理并设置`GOPROXY=http://localhost:3000`。
+- **pnpm和yarn(npm系):** 像npm一样指向Verdaccio。pnpm按内容寻址的存储默认适合离线,包一旦进入存储,所有项目共享。
+- **Brew、apt、dnf(系统软件包):** 短途旅行不那么关键,但值得了解。`brew bundle dump`生成可日后重新执行的Brewfile;apt/dnf可通过`apt-get download`和下载好的`.deb`/`.rpm`文件离线使用。
+- 最简单的离线软件包做法是按项目进行:Rust用`cargo vendor`,Go用`go mod vendor`,Node对Verdaccio执行`npm install`,Python用`pip download`——都在前一天按项目完成。系统级缓存(Verdaccio存储、~/.cargo、~/.npm)应对跨项目的需要。
+- 离线文档:DevDocs、Zeal和Stack Overflow归档
+- **模型大致了解它训练过的内容;其余都在离线文档和源码里。** 三类来源覆盖了您大部分要查的东西。
+- **DevDocs(网页应用)。** 由freeCodeCamp运营、支持多种语言和框架的文档浏览器。打开`devdocs.io`,启用常用文档并切换离线模式下载。出发前关掉Wi-Fi测试。
+- **Zeal(桌面应用)。** 面向Windows和Linux的原生离线文档浏览器,使用Dash docset。macOS上由Dash完成同样的工作。DevDocs和Zeal选其一即可,很少需要两个。
+- **Stack Overflow归档。** Kiwix发布现成的ZIM文件,离线时可像网站一样浏览。完整的英文Stack Overflow文件很大,2026年版本约107 GB,请提前下载或省略。
+- **项目专属文档。** 对重度使用的库,克隆仓库和文档站点源码。多数文档站点是静态的,位于`docs/`目录;`mkdocs build`或`npm run docs:build`可生成本地站点,用`python -m http.server`提供访问。
+- **对训练数据中的内容,模型本身就是文档。** Qwen3-Coder 30B对常见标准库和主流框架处理良好,直接问往往比搜索快。分工是:已知API问模型,新API查文档,陌生内容看源码。
+- Stack Overflow内容质量因标签差异很大。归档对旧式语言和特定报错信息最有用——恰恰是模型较弱的地方。主流框架问题上,模型比搜索归档更快更准。
+- **`ripgrep`和`rga`是让本地搜索变快的两个工具。** 两者都免费、小巧,支持Windows、macOS和Linux。
+- **ripgrep(`rg`):快速的代码文本搜索。** 在大型仓库上远快于`grep -r`,默认遵守`.gitignore`。用于"这个函数在哪里被使用"和"找出该API的所有调用方"。
+- **rga(`ripgrep-all`):面向PDF、压缩包及其他二进制格式的ripgrep。** 可透明地搜索PDF、zip文件、gzip日志、SQLite数据库和Office文档内部。`rga "query" .`能搜索ripgrep无法处理的格式,纯文本则回退到ripgrep。
+- **用例1:"我需要一个如何使用这个API的示例"。** 预先克隆几个使用它的仓库;`rg "api_function_name" ~/code/examples`瞬间返回所有真实调用处。了解用法模式时比文档更好。
+- **用例2:"这份PDF规格书里哪里写了X?"** 运行`rga "特定短语" ~/specs/`,不必逐个翻阅PDF。
+- **用例3:无网络的Stack Overflow。** 在Kiwix中打开ZIM文件,用内置搜索查找较早的话题和报错信息。
+- **关于自己代码的问题,问编辑器助手。** Cline这类工具可以读取项目文件,指出例如登录流程在哪里处理。请在文件中核对答案。
+- **大多数主流编辑器都能离线使用,差别在于扩展、许可证激活和AI功能。** 关键是AI功能能否继续工作,因为断网时您最先察觉的就是它。
+- **VS Code可离线使用;AI功能取决于扩展和模型。** Cline等扩展可使用本地Ollama端点。VS Code也可在不登录GitHub账号的情况下,与您添加的本地模型对话,但GitHub Copilot行内建议以及调用Microsoft或GitHub服务的功能会停止。
+- **JetBrains IDE(IntelliJ、PyCharm、GoLand、WebStorm)激活后可离线使用。** JetBrains提供离线激活码;出行前请确认您的许可证类型。本地AI可使用支持本地端点的插件,或在终端中使用Aider。
+- **Vim和Neovim可离线使用。** 在侧边终端窗格中搭配Aider,或使用指向本地Ollama的`llm.nvim`等Neovim插件。
+- **Emacs可离线使用。** 通过`aidermacs`搭配Aider,或用`gptel`调用本地Ollama的HTTP API。
+- **Cursor(2026年末改名为Grok Build)不适合离线。** Tab补全运行在厂商的云端模型上,文档中自带API密钥可用的提供商也只有云服务。需要断网工作时请使用带本地扩展的VS Code。
+- **关于harness层的更深入对比**请见[Continue.dev vs Cline vs Aider: Best Local Coding Agent in 2026](/zh/power-local-llm/continue-dev-vs-cline-vs-aider-local)。
+- 出行时让代理任务保持简短。反复读取整个文件的代理循环,比简短补全或有针对性的提问消耗多得多的GPU时间,也就是电量。Aider还有一点维护方面的提醒:PyPI上的最新版本发布于2026年2月12日,已超过三个月。
+- **这套环境很稳健,但仍有若干事情会失败。** 事先知道就能绕开。
+- **安装全新的第三方软件包。** 缓存没有命中就没有退路,只能手动引入源码。解决之道是预防——把可能想用的东西都预先缓存,包括不一定做的目标。
+- **模型对较新API的认知。** Qwen未公布Qwen3-Coder 30B的训练数据截止日期;模型发布于2025年年中,之后的API最多只能猜。拿不准时克隆源码,用`rg`查真实签名。
+- **任何需要OAuth或API认证往返的操作。** 登录云服务商、交换OAuth令牌、访问团队SSO门户——离线时都不可用。办法:起飞前完成认证,依靠缓存的令牌(通常12–24小时后过期)。
+- **针对远程服务的浏览器测试。** 如果测试访问真实API或预发布环境,离线时会失败。办法:使用本地模拟(msw、nock、vcr)并预先录制fixtures。
+- **调用外部服务的图像和资源生成。** 云端图像生成器、字体服务和CDN资源全部失败。办法:把固定资源放进仓库,或使用完全本地的图像模型(那是另一套技术栈)。
+- **忘了某个库的名字?** 无法上网搜索时,问模型包名。常见库它通常说得对。安装前先在软件包缓存中核实。
+- **这套环境是"拍快照后运行"——一旦全部缓存,就保持不变,直到您选择刷新。** 更新在联网时进行;离线工作使用刷新时的版本。
+- **模型用`ollama pull`更新。** 联网时运行`ollama pull qwen3-coder:30b`拉取当前版本。如需保留旧版本,先用`ollama cp qwen3-coder:30b qwen3-coder:30b-backup`复制一份。
+- **软件包缓存会在下次联网执行`npm install` / `pip install` / `cargo update`时更新。** 无需特殊流程——常用包管理器联网时照常工作,离线时保持冻结。
+- **DevDocs可自动更新已下载的文档。** 起飞前检查该设置,以免在机场Wi-Fi上开始大型下载。
+- **Stack Overflow归档不定期重建。** 想要更新的内容时查看Kiwix资源库。
+- **建议节奏:** 模型和文档每隔几个月检查一次,软件包缓存在开始新工作时更新,Stack Overflow文件每年一到两次。只要不开始新项目就不急。
+- 最简单的更新方式:每月留一天做联网维护。拉取较新的模型版本、刷新文档,并在活跃项目里运行`npm update`、`cargo update`或`pip install --upgrade`。之后即可再次离线。
+- **一起出行或在同一受限环境工作的团队可以共享缓存。** 区别在于每位开发者各下载60 GB,还是在办公室网络上只下载一次60 GB。
+- **Verdaccio也可作为团队服务器。** 在办公室小型服务器上运行,让每个人设置`npm config set registry http://team-cache.local:4873/`。新开发者自动获得缓存;出行前把所需内容同步到笔记本。
+- **模型可放在团队Ollama服务器上。** 在办公室机器上运行`ollama serve`,让各编辑器指向它;出行时改回`localhost:11434`并使用本地拉取的模型。Ollama没有内置身份验证,只应在可信网络中开放。
+- **DevDocs没有原生团队模式,但作为静态文件夹很容易共享。** 构建一次,托管在`http://docs.team.local`,大家收藏即可。出行时各开发者运行`localhost`实例。
+- **Git本来就可团队共享。** 办公网络内的本地Gitea或自托管GitLab让每位开发者在办公室内离线访问仓库;出行时在各自笔记本上配合`git clone --mirror`。
+- **通过私有仓库分发容器镜像。** 小型Harbor或Gitea内置仓库缓存一次镜像,出行者在出发前`docker pull`到本地。
+- **收益:** 每个大型下载在办公室网络上只发生一次,而非每位开发者各下一次,起飞前清单也短得多。
+- **错误1:出行前忘记离线测试。** 最常见的失败是在机场才发现缺口。在需要之前至少24小时,在家做30分钟"熄灯"演练——关Wi-Fi和蜂窝网络,做真实工作。
+- **错误2:只缓存当前使用的包,而不缓存可能需要的包。** 只要旅途中有可能添加依赖,就在家安装一次作为冒烟测试,缓存会保留它。
+- **错误3:以为Cursor(现名Grok Build)的Tab补全能离线使用。** 它运行在厂商服务器上。出行前改用带本地扩展的VS Code。
+- **错误4:用7B以下的模型做正经编程。** 7B以下的编程模型错得太多,修改其输出的时间超过自己写代码。最小降到Qwen2.5-Coder 7B;若硬件连它都带不动,这台笔记本上的离线编程环境不可行。
+- **错误5:在比训练数据更新的库上相信模型。** 它会自信地编造。对新版本,把输出当作猜测,查看源码核实。
+- **错误6:跳过软件包缓存,以为在机场贵宾室`npm install`来得及。** 贵宾室Wi-Fi不可靠,下载卡住,您会带着装了一半的依赖树登机。请提前一天缓存。
+- **错误7:忘记Docker镜像。** 如果开发流程用`docker compose up`启动数据库,镜像必须预先拉取。在飞机上没有镜像时首次`docker compose up`就是一道过不去的墙。
+- **错误8:保留默认的上下文窗口。** 显存低于24 GB时Ollama使用4K上下文,对编程工具来说太小。Ollama建议这类工具至少使用64,000个token,这需要更多内存,请在出发前测试该设置。
+- [Ollama:qwen3-coder标签页](https://ollama.com/library/qwen3-coder/tags):模型大小和上下文窗口。
+- [Qwen3-Coder 30B模型卡](https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct):许可证(Apache 2.0)。
+- [Ollama常见问题](https://docs.ollama.com/faq):模型存储位置及关闭云功能。
+- [Ollama中的上下文长度](https://docs.ollama.com/context-length):按显存划分的默认上下文。
+- [Codestral 22B模型卡](https://huggingface.co/mistralai/Codestral-22B-v0.1):Mistral Non-Production License。
+- [Continue代码仓库](https://github.com/continuedev/continue):最终版2.0.0及只读声明。
+- [Cline遥测说明](https://docs.cline.bot/more-info/telemetry):Cline发送哪些数据以及如何关闭。
+- [Aider分析数据说明](https://aider.chat/docs/more/analytics.html):经同意才收集。
+- [PyPI上的Aider](https://pypi.org/project/aider-chat/):版本历史。
+- [DevDocs代码仓库](https://github.com/freeCodeCamp/devdocs):离线文档浏览器。
+- [Kiwix的Stack Exchange文件](https://download.kiwix.org/zim/stack_exchange/):Stack Overflow离线归档及文件大小。
+- [Apple MacBook Pro技术规格](https://www.apple.com.cn/macbook-pro/specs/):各芯片的内存选项。
+- 视覆盖范围约需50–80 GB磁盘:Qwen3-Coder 30B Q4_K_M约19 GB,文档几GB,其余是按项目的软件包缓存(npm、pip、cargo、go)。完整的英文Stack Overflow归档再加约107 GB。备用的7B模型约5 GB。
+- 只有当它们已在本地Verdaccio缓存或pnpm存储中时才行。标准的起飞前做法是在家为项目运行`npm install`,并在断网前为可能需要的可选依赖也运行`npm install`。未缓存的包无法离线安装;变通办法是手动克隆源码复制到`node_modules`,但缓慢且易出错。预先缓存才是答案。
+- Git本身完全可离线工作——`git commit`、`git branch`、`git rebase`、`git log`都在本地运行。不能用的是`git pull`、`git push`、`git fetch`和任何网页界面。用`git clone --mirror`预先克隆所需仓库以获得完整历史;提交在本地累积,联网后推送。要真正离线协作,可在同事笔记本或小型办公服务器上运行本地Gitea或自托管GitLab。
+- 装有Cline等本地模型扩展的VS Code是实用之选。JetBrains IDE激活后可离线运行。Vim、Neovim和Emacs可离线使用,与Aider搭配良好。Cursor(现名Grok Build)的Tab补全依赖云端模型,不太适合。
+- 可以。`git clone --mirror <url> <path>`创建包含完整历史和所有分支的裸克隆;`git clone <url>`得到常规工作副本。两者在首次克隆后都无需网络。多仓库工作流中,最简单的做法是把起飞前的克隆写成脚本(`for repo in $REPOS; do git clone --mirror "$repo"; done`)。子模块需要用`git submodule update --init --recursive`预先取回。
+- 可以。Ollama在Linux上原生运行,Cline和Aider也可用,常见包管理器可从本地缓存或已下载的文件安装。断网前请在将要使用的内核上测试GPU驱动。
+- 没有网络无法下载新模型。联网时用`ollama pull qwen3-coder:30b`拉取最新版本,或在另一台电脑上下载后复制Ollama模型文件夹。已安装的模型在两次更新之间照常工作。
+- 可以。Verdaccio(npm)和devpi(pip)都能作为团队服务器运行;Athens代理提供Go模块;私有容器仓库提供Docker镜像;自托管Gitea或GitLab提供git远程仓库。集中缓存意味着新成员从办公网络获取一切,而不必各自拉取60 GB。出行时每位开发者的笔记本仍需一份所用内容的本地快照,但中央缓存让制作快照很轻松。
+- 可以,而且比依赖不稳定的机上Wi-Fi更可预期。这套环境假定完全没有网络,弱信号按无信号处理。本地模型在M5 MacBook Pro上的补全约280 ms,没有网络往返。
+- 取决于硬件和模型。本地推理没有网络往返,无论连接状况表现一致;网络良好时,使用大模型的云服务可能更快。离线时确定的优势是本地环境能用。
+- 只有下载时需要。模型文件、运行时和编辑器扩展安装好后,模型在您自己的机器上无需网络即可回答。网页搜索、云端模型、同步和更新仍需联网。
+- 在联网的电脑上用Ollama拉取,然后把Ollama模型文件夹复制到离线机器(macOS为~/.ollama/models;Linux和Windows的路径见Ollama常见问题)。Ollama安装程序和编辑器扩展文件也用同样方式复制。
+- 最终版2.0.0可以安装并配合本地模型使用,但代码仓库已只读且不再维护,不会有修复。新搭建环境请选择仍在维护的工具,例如Cline。
+- [Replace GitHub Copilot With a Local LLM: Setup + Cost Comparison 2026](/zh/power-local-llm/replace-github-copilot-with-local-llm):相邻目标,同一技术栈,角度不同(成本而非离线)。想先看成本账就读它。
+- [Continue.dev vs Cline vs Aider: Best Local Coding Agent in 2026](/zh/power-local-llm/continue-dev-vs-cline-vs-aider-local):哪些harness可完全离线工作,深入分析Continue.dev、Aider与Cline的取舍。
+- [Best Local Coding Models in 2026: Qwen3-Coder vs DeepSeek vs Codestral](/zh/power-local-llm/best-local-coding-models-2026):方程中的模型部分。
+- [Run AI on a Tablet: iPad and Android Local LLM Apps](/zh/power-local-llm/run-ai-on-tablet-ipad-android):适合想带比笔记本更轻的离线设备的旅行者。
+- [Best Laptops for Local LLMs in 2026](/zh/local-llms/best-laptops-local-llm):硬件权威指南,按tokens/sec、续航和系统总内存对可行笔记本排名。
+- [Write Better Code With AI](/zh/prompt-engineering/write-better-code-with-ai):无论在线离线,都能提升任何模型代码生成质量的提示技巧。
+- [Power Local LLM Hub](/zh/power-local-llm):涵盖编程、RAG、代理和创作的完整指南库。
+- LLM محلي للبرمجة بلا إنترنت: إعداد كامل 2026
+- يتسع إعداد البرمجة الكامل دون اتصال في عام 2026 لنحو 60 غيغابايت على القرص، ويصمد خلال رحلة مدتها 14 ساعة دون أي طلب عبر الشبكة. يتكوّن من نموذج LLM محلي (Qwen3-Coder 30B)، وأداة للمحرر (Cline أو Aider)، ومرآة توثيق غير متصلة (DevDocs أو Zeal)، وسجل حزم مخزّن مؤقتاً (Verdaccio لـ npm وdevpi لـ pip)،
+- إعداد برمجة دون إنترنت اختُبر على رحلة 14 ساعة: نموذج محلي، وذاكرة npm وpip، وDevDocs وripgrep، ونحو 60 غيغابايت على القرص. مع قائمة مراجعة.
+- بيئة برمجة تصمد في رحلة 14 ساعة: نحو 60 غيغابايت مع نموذج محلي وتوثيق غير متصل وذاكرة حزم npm وpip.
+- NVIDIA RTX 5090 Laptop 24 GB
+- **للبرمجة دون اتصال تماماً تحتاج إلى خمسة أشياء على القرص قبل قطع الشبكة: نموذج محلي مثل Qwen3-Coder 30B (نحو 19 غيغابايت في Ollama)، وأداة للمحرر (Cline أو Aider)، وتوثيق غير متصل، وذاكرة حزم مؤقتة، وبحث محلي في الكود.**
+- نعم، فيما يخص العمل الذي تعرف كيف تؤديه. يتولى نموذج LLM محلي (Qwen3-Coder 30B) إعادة الهيكلة وأسئلة الكود والمراجعة دون اتصال بالشبكة. الاحتكاك يأتي من الأدوات المحيطة: مديرو الحزم الذين يجلبون من السجلات العامة، ومواقع التوثيق، والبحث في Stack Overflow. ولكل منها بديل غير متصل: Verdaccio وdevpi يخ
+- الإعداد الموصى به: Qwen3-Coder 30B (أو Qwen2.5-Coder 7B)، وCline أو Aider، وDevDocs، وVerdaccio وdevpi، وripgrep وrga.
+- المساحة على القرص: نحو 50–80 غيغابايت للنموذج والتوثيق وذاكرة الحزم. أرشيف Stack Overflow إضافي (نحو 107 غيغابايت كملف Kiwix).
+- عتاد مريح: جهاز MacBook Pro بمعالج M5 Pro أو M5 Max وذاكرة موحّدة 64 غيغابايت يُبقي نموذج 30B والمحرر وDocker معاً.
+- ما يفشل: تثبيت حزم غير موجودة في الذاكرة المؤقتة، وسؤال النموذج عن مكتبات أحدث من بيانات تدريبه.
+- قبل الصعود: نزّل النموذج، وسخّن ذاكرة الحزم، ونزّل التوثيق، واستنسخ مستودعاتك، وتدرّب وشبكة Wi-Fi مغلقة.
+- العتاد: الذاكرة الموحّدة وذاكرة VRAM
+- **المساحة على القرص: نحو 50–80 غيغابايت.** يشغل Qwen3-Coder 30B Q4_K_M نحو 19 غيغابايت في Ollama، والتوثيق بضعة غيغابايت، والباقي ذاكرة حزم حسب اللغات والمشاريع. أرشيف Stack Overflow فوق ذلك: ملف Kiwix الإنجليزي نحو 107 غيغابايت.
+- **الحد الأدنى للعتاد:** ذاكرة موحّدة 32 غيغابايت (Apple Silicon) أو 24 غيغابايت VRAM (بطاقة رسوميات منفصلة) لنموذج 30B، وذاكرة موحّدة 16 غيغابايت للنموذج الاحتياطي 7B. الخيار المريح: MacBook Pro بمعالج M5 Pro أو M5 Max و64 غيغابايت.
+- **يعمل Cline وAider مع نقطة نهاية محلية لـ Ollama أو llama.cpp.** يرسل Cline بيانات استخدام افتراضياً فأوقفها، ولا يجمع Aider التحليلات إلا بموافقتك. أما Continue.dev المستخدم في اختبار الرحلة أدناه فقد أصدر نسخته النهائية 2.0.0 في يونيو 2026 ولم يعد يُصان. اقتراحات GitHub Copilot المضمّنة وإكمال Ta
+- **الأمران اللذان يفشلان فعلاً:** تثبيت حزم خارجية جديدة (غير موجودة في الذاكرة ولا بديل)، وسؤال النموذج عن واجهات أحدث من بيانات تدريبه. استعد لهما بتخزين الحزم واستنساخ شيفرة المكتبات قبل المغادرة.
+- **الإعداد:** Qwen3-Coder 30B (أو Qwen2.5-Coder 7B)، وCline أو Aider، وDevDocs أو Zeal، وVerdaccio (لـ npm) وdevpi (لـ pip)، وripgrep وrga.
+- **إجمالي القرص:** نحو 50–80 غيغابايت حسب اللغات المغطاة، إضافةً إلى نحو 107 غيغابايت إن حملت أرشيف Stack Overflow الإنجليزي أيضاً.
+- **عتاد مريح:** MacBook Pro بمعالج M5 Pro أو M5 Max و64 غيغابايت. الذاكرة الموحّدة تجعل النموذج والمحرر وDocker يتقاسمون مساحة واحدة.
+- **دون اتصال ومعه:** يتصرف النموذج المحلي بالطريقة نفسها مع الاتصال أو بدونه. الاحتكاك حول النموذج لا فيه.
+- **زمن الإكمال:** نحو 280 ميلي ثانية على MacBook Pro M5، دون ذهاب وإياب عبر الشبكة.
+- **التراخيص:** Ollama (MIT)، وCline وAider (Apache 2.0)، وQwen3-Coder 30B (أوزان مفتوحة، Apache 2.0)، وDevDocs (MPL 2.0)، وZeal (GPL 3.0). أما Codestral 22B فمختلف: ترخيصه Mistral Non-Production License يغطي البحث والاختبار لا العمل التجاري.
+- بيئة البرمجة المستقلة تماماً عن الاتصال في 2026 هي نموذج LLM محلي، وأداة للمحرر، وسجل حزم مخزّن لكل لغة، ومرآة توثيق، وأداة بحث محلية، ضمن نحو 50–80 غيغابايت على القرص.
+- Cline أو Aider + Ollama + Qwen3-Coder 30B
+- نحو 19 غيغابايت (النموذج فقط)
+- ملف ZIM لـ Stack Overflow يُقرأ بواسطة Kiwix
+- نحو 107 غيغابايت (الإنجليزية)
+- لا تحتاج إلى العشرة كلها في اليوم الأول. الحد المفيد هو النموذج وCline أو Aider وذاكرة الحزم للغة التي ستستخدمها في السفر. أضف DevDocs وأرشيف Stack Overflow بعد أن تعمل الأساسيات.
+- **جرى اختبار هذا الإعداد على رحلة عبر المحيط الهادئ في مارس 2026 — 14 ساعة، بلا Wi-Fi (فشل تصريح Wi-Fi المشترى عند مغادرة البوابة ولم يعد).** ما يلي هو ما نجح، وما كاد يفشل، وما كان سيوقف الرحلة لولا التحضير. ومنذ تلك الرحلة أصدر Continue.dev نسخته النهائية (2.0.0 في يونيو 2026) وأصبح مستودعه للقراء
+- **الساعة 8 — سألت النموذج عن مكتبة صدرت في فبراير 2026.** هلوس في واجهة API بثقة. نُشر Qwen3-Coder 30B في منتصف 2025، لذا لا يمكن أن يكون إصدار فبراير 2026 ضمن بيانات تدريبه. الحل: كنت قد فهرست مستودع المكتبة محلياً باستخدام `rga` قبل الرحلة. بحثت في المصدر الفعلي. وجدت التوقيع الصحيح. الدرس: النموذ
+- ثبّت أداة المحرر وأعدّها. ثبّت إضافة Cline في VS Code أو استخدم Aider في الطرفية، ووجّهها إلى `http://localhost:11434` (الإعداد الافتراضي لـ Ollama). جرّبها بتعديل صغير. وإن واصلت استخدام Continue.dev 2.0.0 فأعدّ النموذج المحلي قبل المغادرة.
+- نزّل التوثيق. في DevDocs فعّل ما تحتاجه (TypeScript وNode وReact وPython وRust) ونزّله للاستخدام دون اتصال، أو ثبّت حزم Zeal المقابلة.
+- أوقف الاتصالات في الخلفية. اضبط `OLLAMA_NO_CLOUD=1` وأعد تشغيل Ollama، وأوقف بيانات الاستخدام والتحديثات التلقائية في أدوات المحرر، وإن كان يجب ألا يغادر شيء الجهاز فتحقق بجدار ناري أو مراقب شبكة.
+- العتاد: جهاز MacBook Pro بذاكرة 64 غيغابايت يترك أكبر هامش
+- **للبرمجة دون اتصال على حاسوب محمول، يُعد MacBook Pro بمعالج M5 Pro أو M5 Max وذاكرة موحّدة 64 غيغابايت خياراً مريحاً.** يتقاسم معالج الرسوميات والمعالج المركزي مساحة ذاكرة واحدة، فيبقى نموذج 30B والمحرر وحاويات Docker وعارض التوثيق في المتصفح محمّلة معاً. لاحظ أن 64 غيغابايت تتطلب M5 Pro بمعالج رسو
+- **الذاكرة الموحّدة تعني أن النموذج لا ينقسم بين VRAM وذاكرة النظام.** يبقى Qwen3-Coder 30B Q4_K_M (نحو 19 غيغابايت) في مساحة تستخدمها أدواتك الأخرى أيضاً.
+- **يتسع نموذج 30B في 32 غيغابايت مع بقاء نحو 4–6 غيغابايت للسياق؛ و64 غيغابايت تترك هامشاً لكل ما سواه.** مع 64 غيغابايت يبقى النموذج محمّلاً إلى جانب بضع حاويات Docker وVS Code وتبويب DevDocs ومُضاعف طرفيات.
+- **ضع استهلاك البطارية في حسابك.** أرقام عمر البطارية التي تنشرها Apple تخص الفيديو وتصفح الويب، لا الاستدلال المستمر للذكاء الاصطناعي المحلي. احمل بطارية خارجية USB-C تدعم الحواسيب المحمولة.
+- **ضجيج المروحة يتبع الحِمل.** الحاسوب الذي يولّد الكود لدقائق يسخن؛ أما دفعات الإكمال القصيرة فأخف بكثير من تشغيلات الوكيل الطويلة.
+- **الحواسيب ذات بطاقات الرسوميات المنفصلة محدودة بذاكرة VRAM.** بطاقة 16 غيغابايت مثل RTX 4090 Laptop GPU لا تتسع لنموذج 19 غيغابايت كاملاً، فيذهب جزء منه إلى ذاكرة النظام الأبطأ. بطاقة RTX 5090 Laptop GPU تملك 24 غيغابايت.
+- إن كان لديك MacBook Pro بمعالج M3 أو M4 و32 غيغابايت فلا حاجة للترقية. يعمل نموذج 7B على Mac بذاكرة 16 غيغابايت (يبقى نحو 8 غيغابايت بعد macOS، فأبقِ السياق قصيراً) ويؤدي الإكمال اليومي جيداً. توصية 64 غيغابايت لمن يشتري جهازاً خصيصاً للبرمجة دون اتصال؛ فإن كان لديك عتاد فجرّب 7B أولاً.
+- **النموذج هو أكبر مستهلك للذاكرة، فاختره قبل السفر.** ابدأ بـ Qwen3-Coder 30B؛ وبقية العناصر تغطي العتاد الأصغر والحالات الخاصة.
+- **Qwen3-Coder 30B Q4_K_M (نحو 19 غيغابايت في Ollama): الخيار الافتراضي الموصى به.** نموذج برمجة بأوزان مفتوحة (Apache 2.0) يدعم استدعاء الأدوات ونافذة سياق 256K. يحتاج إلى نحو 24 غيغابايت من الذاكرة المتاحة (VRAM في بطاقة منفصلة؛ وفي Apple Silicon جهاز Mac بذاكرة 32 غيغابايت لأن macOS يحجز نحو 8). ي
+- **Qwen2.5-Coder 7B Q4_K_M (نحو 5 غيغابايت): البديل الخفيف.** يعمل على Mac بذاكرة 16 غيغابايت (يبقى نحو 8 بعد macOS) أو بـ 8 غيغابايت VRAM. يكفي للعمل اليومي، ويتفوق 30B في إعادة الهيكلة متعددة الخطوات والسياق الطويل.
+- **DeepSeek-V3 ليس نموذجاً للحاسوب المحمول.** إنه نموذج mixture-of-experts ضخم جداً، ويذكر Ollama أن نسخته الافتراضية 404 غيغابايت. لا تبنِ إعداد سفر عليه.
+- **Codestral 22B (نحو 13 غيغابايت): نموذج إكمال من نوع fill-in-the-middle مع قيد في الترخيص.** يسمح Mistral Non-Production License بالبحث والاختبار لا بالعمل التجاري. تحقق من الترخيص قبل استخدامه في مشروع مدفوع.
+- **للمقارنة الكاملة بين نماذج البرمجة** راجع [أفضل نماذج البرمجة المحلية في 2026: Qwen3-Coder مقابل DeepSeek مقابل Codestral](/ar/power-local-llm/best-local-coding-models-2026).
+- **cargo (Rust):** يكتب `cargo vendor` كل التبعيات في مجلد `vendor/` داخل المشروع ويطبع مقطع إعداد تضيفه إلى `.cargo/config.toml`. مع إيداع الاثنين يُبنى المشروع دون السجل. ويحفظ Cargo التنزيلات أيضاً في `~/.cargo/registry/cache`؛ سخّنه بـ `cargo fetch`.
+- **يعرف النموذج عموماً ما تدرّب عليه؛ وكل ما عداه في التوثيق غير المتصل وشيفرة المصدر.** ثلاثة مصادر تغطي معظم ما قد تبحث عنه.
+- **DevDocs (تطبيق ويب).** متصفح توثيق لكثير من اللغات وأطر العمل يديره freeCodeCamp. افتح `devdocs.io` وفعّل ما تستخدمه وانتقل إلى وضع عدم الاتصال لتنزيله. اختبر وشبكة Wi-Fi مغلقة قبل المغادرة.
+- **Zeal (تطبيق سطح مكتب).** متصفح توثيق أصلي غير متصل لنظامي Windows وLinux يستخدم حزم Dash. وعلى macOS يؤدي Dash المهمة نفسها. اختر DevDocs أو Zeal، ونادراً ما تحتاج الاثنين.
+- **أرشيف Stack Overflow.** تنشر Kiwix ملفات ZIM جاهزة تُتصفح كموقع دون اتصال. ملف Stack Overflow الإنجليزي الكامل كبير، نحو 107 غيغابايت في نسخة 2026، فنزّله مبكراً أو استغنِ عنه.
+- **النموذج نفسه بمثابة توثيق لما في بيانات تدريبه.** يتعامل Qwen3-Coder 30B جيداً مع المكتبات القياسية الشائعة وأطر العمل الكبرى، وسؤاله غالباً أسرع من البحث. التقسيم: النموذج للواجهات المعروفة، والتوثيق للجديدة، والمصدر للمجهولة.
+- **`ripgrep` و`rga` هما الأداتان اللتان تجعلان البحث المحلي سريعاً.** كلتاهما مجانية وصغيرة ومتاحة على Windows وmacOS وLinux.
+- **ripgrep (`rg`): بحث نصي سريع في الكود.** بديل أسرع بكثير من `grep -r` في المستودعات الكبيرة، ويحترم `.gitignore` افتراضياً. استخدمه لسؤال "أين تُستخدم هذه الدالة" و"اعثر على كل من يستدعي هذه الواجهة".
+- **حالة الاستخدام 2: "أين ورد X في ملف PDF هذا؟"** شغّل `rga "عبارة محددة" ~/specs/` بدل تصفح ملفات PDF واحداً واحداً.
+- **حالة الاستخدام 3: Stack Overflow دون اتصال.** افتح ملف ZIM في Kiwix واستخدم بحثه المدمج للمواضيع الأقدم ورسائل الأخطاء.
+- **لأسئلة شيفرتك أنت اسأل مساعد المحرر.** تستطيع أداة مثل Cline قراءة ملفات المشروع وتحديد أين يُعالَج تسجيل الدخول مثلاً. تحقق من الإجابة في الملف.
+- **تعمل معظم المحررات الكبرى دون اتصال؛ والفروق في الإضافات وتفعيل التراخيص وميزات الذكاء الاصطناعي.** المهم هو هل تظل ميزات الذكاء الاصطناعي تعمل، لأنها أول ما تلاحظه عند انقطاع الشبكة.
+- **يعمل VS Code دون اتصال؛ وميزات الذكاء الاصطناعي تعتمد على الإضافة والنموذج.** يمكن لـ Cline وإضافات أخرى استخدام نقطة نهاية Ollama محلية. ويمكن لـ VS Code أيضاً المحادثة مع نموذج محلي تضيفه دون حساب GitHub، لكن اقتراحات GitHub Copilot المضمّنة والميزات التي تستدعي خدمات Microsoft أو GitHub تتوقف.
+- **يمكن استخدام بيئات JetBrains (IntelliJ وPyCharm وGoLand وWebStorm) دون اتصال بعد تفعيلها.** توفّر JetBrains رموز تفعيل غير متصلة؛ تحقق من نوع ترخيصك قبل السفر. وللذكاء الاصطناعي المحلي استخدم إضافة تدعم نقطة نهاية محلية، أو Aider في الطرفية.
+- **يعمل Vim وNeovim دون اتصال.** اقرنهما بـ Aider في لوحة طرفية جانبية، أو استخدم إضافة Neovim مثل `llm.nvim` موجّهة إلى Ollama محلي.
+- **يعمل Emacs دون اتصال.** اقرنه بـ Aider عبر `aidermacs`، أو استدعِ واجهة HTTP المحلية لـ Ollama عبر `gptel`.
+- **Cursor (أُعيدت تسميته Grok Build في أواخر 2026) ليس خياراً جيداً دون اتصال.** يعمل إكمال Tab على نماذج الشركة السحابية، ولا تذكر وثائقه لمفاتيح API الخاصة بك سوى مزودين سحابيين. استخدم VS Code مع إضافة محلية حين يلزمك العمل دون اتصال.
+- في السفر أبقِ تشغيلات الوكيل قصيرة. حلقة الوكيل التي تعيد قراءة ملفات كاملة تستهلك وقت معالج الرسوميات، ومن ثم البطارية، أكثر بكثير من الإكمالات القصيرة أو السؤال المحدد. ولدى Aider تحفظ في الصيانة: أحدث إصدار له على PyPI مؤرخ في 12 فبراير 2026، أي قبل أكثر من ثلاثة أشهر.
+- **الإعداد متين، لكن عدة أمور تفشل مع ذلك.** ومعرفتها مسبقاً تتيح الالتفاف عليها.
+- **معرفة النموذج بالواجهات الأحدث.** لا تنشر Qwen تاريخ انقطاع تدريب Qwen3-Coder 30B؛ صدر النموذج في منتصف 2025، لذا فالواجهات اللاحقة تخمين في أحسن الأحوال. استنسخ المصدر وابحث بـ `rg` عن التوقيع الحقيقي عند الشك.
+- **نسيت اسم مكتبة؟** حين يتعذر البحث على الويب اسأل النموذج عن اسم الحزمة. غالباً يصيب في المكتبات المعروفة. تحقق في ذاكرة الحزم قبل التثبيت.
+- **تُحدَّث النماذج بـ `ollama pull`.** وأنت متصل شغّل `ollama pull qwen3-coder:30b` لجلب النسخة الحالية. وللاحتفاظ بالقديمة انسخها أولاً بـ `ollama cp qwen3-coder:30b qwen3-coder:30b-backup`.
+- **يمكن لـ DevDocs تحديث التوثيق المنزَّل تلقائياً.** راجع الإعداد قبل الرحلة حتى لا يبدأ تنزيلاً كبيراً على Wi-Fi المطار.
+- **تُبنى أرشيفات Stack Overflow من جديد على فترات غير منتظمة.** راجع مكتبة Kiwix إن أردت تغطية أحدث.
+- **وتيرة مقترحة:** راجع النموذج والتوثيق كل بضعة أشهر، وذاكرة الحزم عند بدء عمل جديد، وملف Stack Overflow مرة أو مرتين سنوياً. لا شيء منها عاجل ما لم تبدأ جديداً.
+- أبسط طريقة للتحديث: خصّص يوماً في الشهر للصيانة المتصلة. اجلب نسخ النماذج الأحدث، وحدّث التوثيق، وشغّل `npm update` أو `cargo update` أو `pip install --upgrade` في المشاريع النشطة. ثم يمكنك العودة دون اتصال.
+- **يعمل Verdaccio خادماً للفريق أيضاً.** شغّله على خادم مكتبي صغير واطلب من الجميع ضبط `npm config set registry http://team-cache.local:4873/`. يحصل المطورون الجدد على الذاكرة تلقائياً؛ وللسفر زامن ما تحتاجه إلى حاسوبك أولاً.
+- **يمكن أن توضع النماذج على خادم Ollama للفريق.** شغّل `ollama serve` على جهاز في المكتب ووجّه كل محرر إليه، وعند السفر عُد إلى `localhost:11434` بنماذج منزَّلة محلياً. لا يملك Ollama مصادقة مدمجة، فلا تعرضه إلا على شبكة موثوقة.
+- **المكسب:** يحدث كل تنزيل كبير مرة واحدة على شبكة المكتب بدل مرة لكل مطور، وتقصر قائمة ما قبل الرحلة كثيراً.
+- **الخطأ 3: افتراض أن إكمال Tab في Cursor (المسمى الآن Grok Build) يعمل دون اتصال.** إنه يعمل على خوادم الشركة. انتقل إلى VS Code مع إضافة محلية قبل السفر.
+- **الخطأ 5: الثقة بالنموذج في مكتبات أحدث من بيانات تدريبه.** سيهلوس بثقة. في الإصدارات الحديثة عامل المخرجات على أنها تخمين وتحقق من المصدر.
+- **الخطأ 8: ترك نافذة السياق على الإعداد الافتراضي.** يستخدم Ollama سياق 4K دون 24 غيغابايت VRAM، وهو صغير جداً لأدوات البرمجة. يوصي Ollama بـ 64,000 رمز على الأقل لهذه الأدوات، ما يتطلب ذاكرة أكبر، فاختبر الإعداد قبل المغادرة.
+- [Ollama: وسوم qwen3-coder](https://ollama.com/library/qwen3-coder/tags): أحجام النماذج ونافذة السياق.
+- [بطاقة نموذج Qwen3-Coder 30B](https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct): الترخيص (Apache 2.0).
+- [الأسئلة الشائعة لـ Ollama](https://docs.ollama.com/faq): مواقع التخزين وإيقاف ميزات السحابة.
+- [طول السياق في Ollama](https://docs.ollama.com/context-length): السياق الافتراضي حسب VRAM.
+- [بطاقة نموذج Codestral 22B](https://huggingface.co/mistralai/Codestral-22B-v0.1): Mistral Non-Production License.
+- [مستودع Continue](https://github.com/continuedev/continue): النسخة النهائية 2.0.0 وإشعار القراءة فقط.
+- [بيانات استخدام Cline](https://docs.cline.bot/more-info/telemetry): ما يرسله Cline وكيفية إيقافه.
+- [تحليلات Aider](https://aider.chat/docs/more/analytics.html): تحليلات بالموافقة.
+- [Aider على PyPI](https://pypi.org/project/aider-chat/): سجل الإصدارات.
+- [مستودع DevDocs](https://github.com/freeCodeCamp/devdocs): متصفح توثيق غير متصل.
+- [ملفات Stack Exchange لدى Kiwix](https://download.kiwix.org/zim/stack_exchange/): أرشيفات Stack Overflow وأحجامها.
+- [مواصفات MacBook Pro من Apple](https://www.apple.com/ae-ar/macbook-pro/specs/): خيارات الذاكرة لكل معالج.
+- نحو 50–80 غيغابايت حسب التغطية: Qwen3-Coder 30B Q4_K_M نحو 19 غيغابايت، والتوثيق بضعة غيغابايت، والباقي ذاكرة حزم لكل مشروع (npm وpip وcargo وgo). أرشيف Stack Overflow الإنجليزي الكامل يضيف نحو 107 غيغابايت. والنموذج الاحتياطي 7B نحو 5 غيغابايت.
+- VS Code مع إضافة نموذج محلي مثل Cline خيار عملي. بيئات JetBrains تعمل دون اتصال بعد تفعيلها. ويعمل Vim وNeovim وEmacs دون اتصال وتنسجم جيداً مع Aider. أما Cursor (المسمى الآن Grok Build) فيعتمد على نماذج سحابية لإكمال Tab ولا يناسب.
+- نعم. يعمل Ollama أصلياً على Linux، ويعمل Cline وAider هناك، ويمكن لمديري الحزم الشائعين التثبيت من ذاكرة محلية أو ملفات منزَّلة. اختبر تعريفات معالج الرسوميات على النواة التي ستستخدمها فعلاً قبل قطع الاتصال.
+- لا يمكن تنزيل نموذج جديد دون اتصال. اجلب أحدث نسخة بـ `ollama pull qwen3-coder:30b` وأنت متصل، أو نزّلها على حاسوب آخر وانسخ مجلد نماذج Ollama. ولا يتوقف النموذج المثبت بين التحديثات.
+- نعم، وهو أكثر قابلية للتوقع من الاعتماد على Wi-Fi متقطع على متن الطائرة. يفترض الإعداد انعدام الشبكة، فتُعامل الإشارة الضعيفة كأنها معدومة. كان إكمال النموذج المحلي نحو 280 ميلي ثانية على MacBook Pro M5 دون ذهاب وإياب عبر الشبكة.
+- يعتمد على عتادك والنموذج. الاستدلال المحلي بلا ذهاب وإياب عبر الشبكة ويتصرف بالطريقة نفسها أياً كان الاتصال؛ وقد تكون خدمة سحابية أسرع على اتصال جيد ونماذج كبيرة. الميزة المؤكدة دون اتصال أن الإعداد المحلي يعمل.
+- هل تحتاج نماذج LLM المحلية إلى اتصال بالإنترنت؟
+- للتنزيل فقط. بعد تثبيت ملف النموذج وبيئة التشغيل وإضافة المحرر يجيب النموذج على جهازك دون اتصال. أما البحث على الويب والنماذج السحابية والمزامنة والتحديثات فما زالت تحتاجه.
+- كيف أنقل نموذجاً محلياً إلى حاسوب بلا إنترنت؟
+- نزّله بـ Ollama على حاسوب متصل، ثم انسخ مجلد نماذج Ollama إلى الجهاز غير المتصل (على macOS المسار ~/.ollama/models؛ ومسارا Linux وWindows في الأسئلة الشائعة لـ Ollama). وانسخ مثبّت Ollama وملفات إضافة المحرر بالطريقة نفسها.
+- هل ما زال بإمكاني استخدام Continue.dev دون اتصال؟
+- يمكن تثبيت النسخة النهائية 2.0.0 واستخدامها مع نموذج محلي، لكن المستودع للقراءة فقط ولم يعد يُصان، فلا إصلاحات. للإعداد الجديد اختر أداة مُصانة مثل Cline.
+- [أفضل نماذج البرمجة المحلية في 2026: Qwen3-Coder مقابل DeepSeek مقابل Codestral](/ar/power-local-llm/best-local-coding-models-2026): جانب النموذج من المعادلة.
+- 로컬 LLM 코딩: 인터넷 없는 오프라인 설정 2026
+- 2026년의 완전한 오프라인 코딩 환경은 디스크 약 60 GB에 들어가며, 네트워크 요청 없이 14시간 비행을 버팁니다. 구성은 로컬 LLM(Qwen3-Coder 30B), 에디터 도구(Cline 또는 Aider), 오프라인 문서(DevDocs 또는 Zeal), 캐시형 패키지 레지스트리(npm용 Verdaccio, pip용 devpi), 로컬 코드 검색(ripgrep과 rga)입니다. 오프라인에서 실제로 안 되는 것은 새로운 외부 패키지 설치와 모델 학습 데이터보다 새로운 API를 묻는 일이며, 둘 다 떠나기 전에 필요한 것을 내려
+- 14시간 비행에서 검증한 오프라인 LLM 코딩 환경: 로컬 LLM, npm·pip 캐시, DevDocs, ripgrep, 디스크 약 60 GB. 비행 전 체크리스트 포함.
+- 14시간 비행을 버티는 로컬 LLM 코딩 환경: 로컬 모델, 오프라인 문서, npm·pip 캐시로 약 60 GB.
+- NVIDIA RTX 5090 Laptop 24 GB
+- **완전히 오프라인으로 코딩하려면 연결을 끊기 전에 디스크에 다섯 가지를 준비해야 합니다. Qwen3-Coder 30B 같은 로컬 모델(Ollama에서 약 19 GB), 에디터 도구(Cline 또는 Aider), 오프라인 문서, 패키지 캐시, 로컬 코드 검색입니다.**
+- 예, 이미 할 줄 아는 작업이라면 가능합니다. 로컬 LLM(Qwen3-Coder 30B)은 네트워크 연결 없이 리팩터링, 코드 질문, 리뷰를 처리합니다. 걸림돌은 주변 도구입니다. 공개 레지스트리에서 받아오는 패키지 관리자, 문서 사이트, Stack Overflow 검색이 그것입니다. 각각 오프라인 대안이 있습니다. Verdaccio와 devpi가 레지스트리를 캐시하고, DevDocs와 Zeal이 문서를 보관하며, ripgrep과 rga가 코드와 PDF를 검색합니다. 프로젝트 의존성을 미리 캐시하고 모델을 한 번 내려받으면 비행 준
+- 권장 구성: Qwen3-Coder 30B(또는 Qwen2.5-Coder 7B), Cline 또는 Aider, DevDocs, Verdaccio와 devpi, ripgrep과 rga.
+- 디스크 사용량: 모델, 문서, 패키지 캐시에 약 50–80 GB가 필요합니다. Stack Overflow 아카이브는 별도입니다(Kiwix 파일 약 107 GB).
+- 여유 있는 하드웨어: 통합 메모리 64 GB의 M5 Pro 또는 M5 Max MacBook Pro는 30B 모델, 에디터, Docker를 함께 유지합니다.
+- 실패하는 것: 캐시에 없는 패키지 설치와, 학습 데이터보다 새로운 라이브러리를 모델에게 묻는 일입니다.
+- 탑승 전: 모델 내려받기, 패키지 캐시 예열, 문서 다운로드, 저장소 클론, Wi-Fi를 끄고 예행연습.
+- **디스크 사용량: 약 50–80 GB.** Qwen3-Coder 30B Q4_K_M은 Ollama에서 약 19 GB, 문서는 몇 GB, 나머지는 언어와 프로젝트에 따른 패키지 캐시입니다. Stack Overflow 아카이브는 추가이며 영어 Kiwix 파일은 약 107 GB입니다.
+- **최소 하드웨어:** 30B 모델에는 통합 메모리 32 GB(Apple Silicon) 또는 VRAM 24 GB(외장 GPU), 예비 7B에는 통합 메모리 16 GB가 필요합니다. 여유 있는 선택은 64 GB의 M5 Pro 또는 M5 Max MacBook Pro입니다.
+- **Cline과 Aider는 모두 로컬 Ollama 또는 llama.cpp 엔드포인트와 작동합니다.** Cline은 기본으로 사용 데이터를 보내므로 끄고, Aider는 동의할 때만 분석 데이터를 수집합니다. 아래 비행 테스트에 쓴 Continue.dev는 2026년 6월 최종 버전 2.0.0을 냈으며 더 이상 유지보수되지 않습니다. GitHub Copilot의 인라인 제안과 Cursor(현재 Grok Build)의 Tab 자동 완성은 업체 서버에서 실행되어 오프라인에서는 멈춥니다.
+- **실제로 실패하는 두 가지:** 새 외부 패키지 설치(캐시에 없고 대안도 없음)와 모델 학습 데이터보다 새로운 API 질문입니다. 떠나기 전에 패키지를 캐시하고 라이브러리 소스를 클론해 대비하세요.
+- **구성:** Qwen3-Coder 30B(또는 Qwen2.5-Coder 7B), Cline 또는 Aider, DevDocs 또는 Zeal, Verdaccio(npm)와 devpi(pip), ripgrep과 rga.
+- **총 디스크:** 다루는 언어에 따라 약 50–80 GB, 영어 Stack Overflow 아카이브까지 담으면 약 107 GB가 더해집니다.
+- **여유 있는 하드웨어:** 64 GB의 M5 Pro 또는 M5 Max MacBook Pro. 통합 메모리라 모델, 에디터, Docker가 한 공간을 나눠 씁니다.
+- **오프라인과 온라인:** 로컬 모델은 연결이 있든 없든 똑같이 동작합니다. 걸림돌은 모델 안이 아니라 주변에 있습니다.
+- **자동 완성 지연:** M5 MacBook Pro에서 약 280 ms이며 네트워크 왕복이 없습니다.
+- **라이선스:** Ollama(MIT), Cline과 Aider(Apache 2.0), Qwen3-Coder 30B(오픈 웨이트, Apache 2.0), DevDocs(MPL 2.0), Zeal(GPL 3.0). Codestral 22B는 다릅니다. Mistral Non-Production License는 연구와 테스트를 허용할 뿐 상업적 작업은 아닙니다.
+- 2026년의 완전 오프라인 코딩 환경은 로컬 LLM, 에디터 도구, 언어별 캐시형 패키지 레지스트리, 문서 미러, 로컬 검색 도구로 구성되며 디스크 약 50–80 GB입니다.
+- Cline 또는 Aider + Ollama + Qwen3-Coder 30B
+- Kiwix로 읽는 Stack Overflow ZIM 파일
+- 첫날부터 열 가지가 모두 필요하지는 않습니다. 최소 구성은 LLM, Cline 또는 Aider, 여행 중 쓸 언어의 패키지 캐시입니다. 기본이 작동한 뒤 DevDocs와 Stack Overflow 아카이브를 추가하세요.
+- **이 설정은 2026년 3월 태평양 횡단 비행에서 테스트되었습니다 — 14시간, Wi-Fi 없음(항공사에서 구매한 패스가 탑승구에서 실패하고 돌아오지 않았습니다).** 다음은 작동한 것, 거의 실패한 것, 그리고 준비 없이는 여행을 마비시켰을 것을 정리한 내용입니다. 그 비행 이후 Continue.dev는 최종 버전(2.0.0, 2026년 6월)을 냈고 저장소는 읽기 전용이 되었습니다. 이 기록은 당시 비행 그대로입니다.
+- **8시간 — 2026년 2월에 출시된 라이브러리에 대해 모델에게 물었습니다.** 자신있게 API를 환각했습니다. Qwen3-Coder 30B는 2025년 중반에 공개되었으므로 2026년 2월 릴리스는 학습 데이터에 있을 수 없었습니다. 해결책: 비행 전에 `rga`로 라이브러리 레포를 로컬 인덱싱해 두었습니다. 실제 소스 코드를 검색했습니다. 올바른 시그니처를 찾았습니다. 교훈: 모델은 학습 데이터에 있는 것을 알고 있습니다; 더 최신의 것에 대해서는 문서와 소스 코드가 권위자입니다.
+- 에디터 도구를 설치하고 설정합니다. VS Code에 Cline 확장을 설치하거나 터미널에서 Aider를 쓰고 `http://localhost:11434`(Ollama 기본값)를 가리키게 합니다. 작은 수정으로 시험하세요. Continue.dev 2.0.0을 계속 쓴다면 떠나기 전에 로컬 모델을 설정하세요.
+- 문서를 내려받습니다. DevDocs에서 필요한 문서(TypeScript, Node, React, Python, Rust)를 켜고 오프라인용으로 저장하거나, 해당 Zeal docset을 설치합니다.
+- 백그라운드 통신을 막습니다. `OLLAMA_NO_CLOUD=1`을 설정하고 Ollama를 다시 시작하며, 에디터 도구의 텔레메트리와 자동 업데이트를 끄고, 기기 밖으로 아무것도 나가면 안 된다면 방화벽이나 네트워크 모니터로 확인하세요.
+- 하드웨어: 64 GB MacBook Pro가 가장 여유롭습니다
+- **노트북에서 오프라인으로 코딩한다면 통합 메모리 64 GB의 M5 Pro 또는 M5 Max MacBook Pro가 여유 있는 선택입니다.** GPU와 CPU가 하나의 메모리를 공유하므로 30B 모델, 에디터, Docker 컨테이너, 브라우저의 문서 화면을 함께 올려 둘 수 있습니다. 64 GB는 20코어 GPU의 M5 Pro 또는 40코어 GPU의 M5 Max가 필요합니다.
+- **통합 메모리에서는 모델이 VRAM과 시스템 RAM으로 나뉘지 않습니다.** Qwen3-Coder 30B Q4_K_M(약 19 GB)은 다른 도구도 쓰는 한 공간에 머뭅니다.
+- **30B 모델은 32 GB에 들어가며 컨텍스트용으로 약 4–6 GB가 남습니다. 64 GB면 나머지 작업에도 여유가 있습니다.** 64 GB에서는 Docker 컨테이너 몇 개, VS Code, DevDocs 브라우저 탭, 터미널 멀티플렉서와 함께 모델을 유지할 수 있습니다.
+- **배터리 소모를 감안하세요.** Apple이 공개한 배터리 수치는 동영상과 웹 탐색 기준이며 지속적인 로컬 AI 추론 기준이 아닙니다. 노트북용 USB-C 보조 배터리를 챙기세요.
+- **팬 소음은 부하에 따라 다릅니다.** 몇 분간 코드를 생성하는 노트북은 뜨거워지며, 짧은 자동 완성은 긴 에이전트 실행보다 훨씬 가볍습니다.
+- **외장 GPU 노트북은 VRAM이 한계입니다.** RTX 4090 Laptop GPU 같은 16 GB 카드는 19 GB 모델을 전부 담지 못해 일부가 더 느린 시스템 RAM으로 갑니다. RTX 5090 Laptop GPU는 24 GB입니다.
+- 이미 32 GB의 M3 또는 M4 MacBook Pro가 있다면 업그레이드할 필요가 없습니다. 7B 모델은 16 GB Mac에서 실행되며(macOS 이후 약 8 GB가 남으므로 컨텍스트를 짧게 유지) 일상적인 자동 완성을 잘 처리합니다. 64 GB 권장은 오프라인 코딩 전용으로 새로 사는 경우입니다. 장비가 있다면 7B부터 써 보세요.
+- **모델이 메모리를 가장 많이 쓰므로 떠나기 전에 고르세요.** Qwen3-Coder 30B부터 시작하고, 나머지 항목은 작은 하드웨어와 특수한 경우를 다룹니다.
+- **Qwen3-Coder 30B Q4_K_M(Ollama에서 약 19 GB): 권장 기본값.** 도구 호출과 256K 컨텍스트 창을 갖춘 오픈 웨이트 코딩 모델(Apache 2.0)입니다. 약 24 GB의 사용 가능 메모리가 필요합니다(외장 GPU는 VRAM, Apple Silicon은 macOS가 약 8 GB를 쓰므로 32 GB Mac). Ollama는 VRAM 24 GB 미만에서 기본 4K 컨텍스트를 쓰므로 코딩 도구용으로 늘리세요.
+- **Qwen2.5-Coder 7B Q4_K_M(약 5 GB): 가벼운 대안.** 16 GB Mac(macOS 이후 약 8 GB) 또는 VRAM 8 GB에서 실행됩니다. 일상 작업에는 충분하며 여러 단계의 리팩터링과 긴 컨텍스트 추론은 30B가 앞섭니다.
+- **DeepSeek-V3는 노트북용 모델이 아닙니다.** 매우 큰 mixture-of-experts 모델로, Ollama는 기본 빌드를 404 GB로 표시합니다. 이를 중심으로 여행용 환경을 계획하지 마세요.
+- **Codestral 22B(약 13 GB): fill-in-the-middle 자동 완성 모델이며 라이선스 제약이 있습니다.** Mistral Non-Production License는 연구와 테스트를 허용하고 상업적 작업은 허용하지 않습니다. 유료 프로젝트에 쓰기 전에 라이선스를 확인하세요.
+- **코딩 모델 전체 비교는** [2026년 최고의 로컬 코딩 모델: Qwen3-Coder vs DeepSeek vs Codestral](/ko/power-local-llm/best-local-coding-models-2026)을 참고하세요.
+- **cargo(Rust):** `cargo vendor`는 모든 의존성을 프로젝트의 `vendor/` 디렉터리에 쓰고 `.cargo/config.toml`에 추가할 설정을 출력합니다. 둘을 커밋하면 레지스트리 없이 빌드됩니다. Cargo는 다운로드를 `~/.cargo/registry/cache`에도 보관하므로 `cargo fetch`로 예열하세요.
+- **모델은 학습한 내용을 대략 알 뿐이며, 나머지는 오프라인 문서와 소스 코드에 있습니다.** 세 가지 출처가 찾게 될 내용의 대부분을 다룹니다.
+- **DevDocs(웹 앱).** freeCodeCamp가 운영하는, 여러 언어와 프레임워크를 다루는 문서 브라우저입니다. `devdocs.io`를 열어 쓰는 문서를 켜고 오프라인 모드로 내려받으세요. 떠나기 전에 Wi-Fi를 끄고 시험하세요.
+- **Zeal(데스크톱 앱).** Dash docset을 쓰는 Windows·Linux용 네이티브 오프라인 문서 브라우저입니다. macOS에서는 Dash가 같은 역할을 합니다. DevDocs나 Zeal 중 하나면 되며 둘 다 필요한 경우는 드뭅니다.
+- **Stack Overflow 아카이브.** Kiwix는 오프라인에서 웹사이트처럼 탐색할 수 있는 ZIM 파일을 배포합니다. 영어 Stack Overflow 전체 파일은 2026년 빌드 기준 약 107 GB로 크므로 미리 받거나 생략하세요.
+- **학습 데이터에 있는 내용은 모델 자체가 문서 역할을 합니다.** Qwen3-Coder 30B는 흔한 표준 라이브러리와 주요 프레임워크를 잘 다루며, 검색보다 묻는 편이 빠른 경우가 많습니다. 구분은 이렇습니다. 알려진 API는 모델, 새 API는 문서, 낯선 것은 소스 코드.
+- **`ripgrep`과 `rga`는 로컬 검색을 빠르게 만드는 두 도구입니다.** 둘 다 무료이고 작으며 Windows, macOS, Linux에서 쓸 수 있습니다.
+- **ripgrep(`rg`): 빠른 코드 텍스트 검색.** 큰 저장소에서 `grep -r`보다 훨씬 빠르며 기본으로 `.gitignore`를 따릅니다. "이 함수가 어디서 쓰이나", "이 API 호출부 모두 찾기"에 쓰세요.
+- **사용 사례 2: "이 PDF 사양서 어디에 X가 있나?"** PDF를 하나씩 훑지 말고 `rga "특정 문구" ~/specs/`를 실행하세요.
+- **사용 사례 3: 연결 없는 Stack Overflow.** Kiwix에서 ZIM 파일을 열고 내장 검색으로 오래된 주제와 오류 메시지를 찾으세요.
+- **내 코드에 관한 질문은 에디터 도우미에게 묻습니다.** Cline 같은 도구는 프로젝트 파일을 읽고, 예를 들어 로그인 흐름이 어디서 처리되는지 짚어 줍니다. 답은 파일에서 확인하세요.
+- **주요 에디터 대부분은 오프라인에서 작동하며, 차이는 확장, 라이선스 활성화, AI 기능에 있습니다.** 중요한 것은 AI 기능이 계속 작동하느냐입니다. 네트워크가 끊기면 가장 먼저 체감되기 때문입니다.
+- **VS Code는 오프라인에서 작동하며 AI 기능은 확장과 모델에 달려 있습니다.** Cline 등의 확장은 로컬 Ollama 엔드포인트를 쓸 수 있습니다. VS Code는 GitHub 계정 없이 직접 추가한 로컬 모델과 대화할 수도 있지만, GitHub Copilot 인라인 제안과 Microsoft·GitHub 서비스를 호출하는 기능은 멈춥니다.
+- **JetBrains IDE(IntelliJ, PyCharm, GoLand, WebStorm)는 활성화 후 오프라인에서 쓸 수 있습니다.** JetBrains는 오프라인 활성화 코드를 제공합니다. 떠나기 전에 라이선스 유형을 확인하세요. 로컬 AI에는 로컬 엔드포인트를 지원하는 플러그인이나 터미널의 Aider를 쓰세요.
+- **Vim과 Neovim은 오프라인에서 작동합니다.** 옆 터미널 창의 Aider와 함께 쓰거나, 로컬 Ollama를 가리키는 `llm.nvim` 같은 Neovim 플러그인을 쓰세요.
+- **Emacs는 오프라인에서 작동합니다.** `aidermacs`로 Aider와 연결하거나 `gptel`로 로컬 Ollama HTTP API를 호출하세요.
+- **Cursor(2026년 말 Grok Build로 개명)는 오프라인용으로 적합하지 않습니다.** Tab 자동 완성은 업체의 클라우드 모델에서 실행되고, 문서상 자체 API 키용 제공자도 클라우드 업체뿐입니다. 연결 없이 작업해야 하면 로컬 확장을 넣은 VS Code를 쓰세요.
+- 여행 중에는 에이전트 실행을 짧게 유지하세요. 파일 전체를 다시 읽는 에이전트 루프는 짧은 자동 완성이나 구체적인 질문보다 GPU 시간, 곧 배터리를 훨씬 많이 씁니다. Aider에는 유지보수 면의 주의점도 있습니다. PyPI 최신 버전이 2026년 2월 12일자로 3개월이 넘었습니다.
+- **설정은 견고하지만 그래도 실패하는 것이 몇 가지 있습니다.** 미리 알면 우회할 수 있습니다.
+- **새로운 API에 대한 모델의 지식.** Qwen은 Qwen3-Coder 30B의 학습 데이터 마감일을 공개하지 않습니다. 모델은 2025년 중반에 나왔으므로 이후 API는 잘해야 추측입니다. 의심되면 소스를 클론해 `rg`로 실제 시그니처를 확인하세요.
+- **라이브러리 이름을 잊었나요?** 웹 검색을 못 할 때는 모델에게 패키지 이름을 물으세요. 잘 알려진 라이브러리는 대개 맞힙니다. 설치 전에 패키지 캐시에서 확인하세요.
+- **모델은 `ollama pull`로 업데이트합니다.** 온라인에서 `ollama pull qwen3-coder:30b`를 실행해 최신 빌드를 받으세요. 이전 빌드를 남기려면 먼저 `ollama cp qwen3-coder:30b qwen3-coder:30b-backup`으로 복사하세요.
+- **DevDocs는 내려받은 문서를 자동 업데이트할 수 있습니다.** 공항 Wi-Fi에서 큰 다운로드가 시작되지 않도록 비행 전에 설정을 확인하세요.
+- **Stack Overflow 아카이브는 불규칙하게 다시 빌드됩니다.** 더 새로운 내용이 필요하면 Kiwix 라이브러리를 확인하세요.
+- **권장 주기:** 모델과 문서는 몇 달마다, 패키지 캐시는 새 작업을 시작할 때, Stack Overflow 파일은 일 년에 한두 번 점검합니다. 새 일을 시작하지 않는 한 급하지 않습니다.
+- 가장 간단한 방식은 한 달에 하루를 온라인 유지보수일로 정하는 것입니다. 새 모델 빌드를 받고, 문서를 갱신하고, 진행 중인 프로젝트에서 `npm update`, `cargo update`, `pip install --upgrade`를 실행하세요. 그다음 다시 오프라인으로 돌아가면 됩니다.
+- **Verdaccio는 팀 서버로도 실행됩니다.** 사무실의 작은 서버에서 실행하고 모두가 `npm config set registry http://team-cache.local:4873/`를 설정하게 하세요. 새 개발자는 캐시를 자동으로 쓰게 됩니다. 출장 전에는 필요한 것을 노트북에 동기화하세요.
+- **모델은 팀 Ollama 서버에 둘 수 있습니다.** 사무실 컴퓨터에서 `ollama serve`를 실행해 각 에디터가 이를 가리키게 하고, 출장 때는 로컬에 받은 모델로 `localhost:11434`로 돌아갑니다. Ollama에는 내장 인증이 없으므로 신뢰할 수 있는 네트워크에만 노출하세요.
+- **이점:** 큰 다운로드가 개발자마다가 아니라 사무실 네트워크에서 한 번만 일어나고, 비행 전 체크리스트가 훨씬 짧아집니다.
+- **실수 3: Cursor(현재 Grok Build)의 Tab 자동 완성이 오프라인에서 된다고 가정하기.** 업체 서버에서 실행됩니다. 떠나기 전에 로컬 확장을 넣은 VS Code로 바꾸세요.
+- **실수 5: 학습 데이터보다 새로운 라이브러리에서 모델을 믿기.** 자신 있게 지어냅니다. 최신 릴리스에서는 출력을 추측으로 보고 소스 코드로 확인하세요.
+- **실수 8: 컨텍스트 창을 기본값으로 두기.** Ollama는 VRAM 24 GB 미만에서 4K 컨텍스트를 쓰는데 코딩 도구에는 너무 작습니다. Ollama는 이런 도구에 최소 64,000 토큰을 권장하며 메모리가 더 필요하므로 떠나기 전에 설정을 시험하세요.
+- [Ollama: qwen3-coder 태그](https://ollama.com/library/qwen3-coder/tags): 모델 크기와 컨텍스트 창.
+- [Qwen3-Coder 30B 모델 카드](https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct): 라이선스(Apache 2.0).
+- [Ollama FAQ](https://docs.ollama.com/faq): 저장 위치와 클라우드 기능 끄기.
+- [Ollama의 컨텍스트 길이](https://docs.ollama.com/context-length): VRAM별 기본 컨텍스트.
+- [Codestral 22B 모델 카드](https://huggingface.co/mistralai/Codestral-22B-v0.1): Mistral Non-Production License.
+- [Continue 저장소](https://github.com/continuedev/continue): 최종 버전 2.0.0과 읽기 전용 안내.
+- [Cline 텔레메트리](https://docs.cline.bot/more-info/telemetry): 전송 내용과 끄는 방법.
+- [Aider 분석 데이터](https://aider.chat/docs/more/analytics.html): 동의 기반 수집.
+- [PyPI의 Aider](https://pypi.org/project/aider-chat/): 릴리스 이력.
+- [DevDocs 저장소](https://github.com/freeCodeCamp/devdocs): 오프라인 문서 브라우저.
+- [Kiwix의 Stack Exchange 파일](https://download.kiwix.org/zim/stack_exchange/): Stack Overflow 오프라인 아카이브와 크기.
+- [Apple MacBook Pro 사양](https://www.apple.com/kr/macbook-pro/specs/): 칩별 메모리 옵션.
+- 범위에 따라 디스크 약 50–80 GB입니다. Qwen3-Coder 30B Q4_K_M이 약 19 GB, 문서가 몇 GB, 나머지는 프로젝트별 패키지 캐시(npm, pip, cargo, go)입니다. 영어 Stack Overflow 전체 아카이브는 약 107 GB가 추가됩니다. 예비 7B 모델은 약 5 GB입니다.
+- Cline 같은 로컬 모델 확장을 넣은 VS Code가 실용적입니다. JetBrains IDE는 활성화 후 오프라인에서 실행됩니다. Vim, Neovim, Emacs도 오프라인에서 작동하며 Aider와 잘 맞습니다. Cursor(현재 Grok Build)는 Tab 자동 완성이 클라우드 모델에 의존해 적합하지 않습니다.
+- 예. Ollama는 Linux에서 네이티브로 실행되고 Cline과 Aider도 작동하며, 일반적인 패키지 관리자는 로컬 캐시나 내려받은 파일에서 설치할 수 있습니다. 연결을 끊기 전에 실제로 쓸 커널에서 GPU 드라이버를 시험하세요.
+- 연결 없이는 새 모델을 내려받을 수 없습니다. 온라인일 때 `ollama pull qwen3-coder:30b`로 최신 빌드를 받거나, 다른 컴퓨터에서 받아 Ollama 모델 폴더를 복사하세요. 설치된 모델은 업데이트 사이에도 계속 작동합니다.
+- 예. 불안정한 기내 Wi-Fi에 의존하는 것보다 예측 가능합니다. 이 설정은 네트워크가 전혀 없다고 가정하므로 약한 신호는 없는 것으로 취급합니다. 로컬 모델 자동 완성은 M5 MacBook Pro에서 약 280 ms였고 네트워크 왕복이 없습니다.
+- 하드웨어와 모델에 따라 다릅니다. 로컬 추론은 네트워크 왕복이 없고 연결 상태와 무관하게 똑같이 동작하며, 좋은 회선에서 큰 모델을 쓰는 클라우드 서비스가 더 빠를 수 있습니다. 오프라인에서 확실한 이점은 로컬 환경이 작동한다는 것입니다.
+- 내려받을 때만 필요합니다. 모델 파일, 런타임, 에디터 확장을 설치하면 연결 없이 내 컴퓨터에서 답합니다. 웹 검색, 클라우드 모델, 동기화, 업데이트에는 여전히 연결이 필요합니다.
+- 인터넷이 없는 컴퓨터로 로컬 모델을 옮기려면?
+- 연결된 컴퓨터에서 Ollama로 받은 뒤 Ollama 모델 폴더를 오프라인 컴퓨터에 복사하세요(macOS는 ~/.ollama/models, Linux와 Windows 경로는 Ollama FAQ에 있습니다). Ollama 설치 파일과 에디터 확장 파일도 같은 방식으로 복사합니다.
+- Continue.dev를 아직 오프라인에서 쓸 수 있나요?
+- 최종 버전 2.0.0은 설치해 로컬 모델과 함께 쓸 수 있지만, 저장소가 읽기 전용이고 유지보수가 끝나 수정이 없습니다. 새로 구성한다면 Cline처럼 유지보수되는 도구를 고르세요.
+- [2026년 최고의 로컬 코딩 모델: Qwen3-Coder vs DeepSeek vs Codestral](/ko/power-local-llm/best-local-coding-models-2026): 모델 쪽 이야기.
+
+## Removed or replaced text (vs 03991a0f6)
+
+EN reasons were written per line from the old text. For the other 8 locales every removed old line was then read; a fact reason is shared where the old line made the same claim, with a locale note where it differed or was broken. The deck fields were restored after this list was first made.
+
+- en dateModified: date of this refresh
+- en last_full_refresh: date of this refresh
+- en next_refresh_due: six months after this refresh
+- en seoTitle: 63 characters, over the 48-58 budget; shortened
+- en intro: named Continue.dev, which shipped its final release in June 2026; now Cline or Aider
+- en metaDescription: shortened to the description budget; "zero network calls" dropped from meta
+- en twitterDescription: listed discontinued Continue.dev
+- en current_models_mentioned.2: reordered to match the body
+- en current_models_mentioned.3: reordered to match the body
+- en current_models_mentioned.4: nomic-embed-text is not discussed in the body
+- en current_hardware_mentioned.0: replaced "Apple M5" with the chips Apple offers with 64 GB (M5 Pro, M5 Max)
+- en current_hardware_mentioned.1: replaced "Apple M5" with the chips Apple offers with 64 GB (M5 Pro, M5 Max)
+- en current_hardware_mentioned.2: M4 36 GB laptop no longer discussed as a current option
+- en current_hardware_mentioned.4: RTX 4070 Laptop not discussed in the body
+- en leadAnswerBlock: 18 GB corrected to 19 GB (Ollama tag page); lead shortened to 25-50 words
+- en quickAnswerTop.en.answer: removed autocomplete and "without any network calls" blanket claims; testing sentence kept
+- en quickAnswerTop.en.bullets.0: Continue.dev replaced by maintained Cline/Aider
+- en quickAnswerTop.en.bullets.1: 18 GB, 5 GB docs and 8 GB dump figures were wrong; Kiwix file is about 107 GB
+- en quickAnswerTop.en.bullets.2: names the chips that actually offer 64 GB
+- en quickAnswerTop.en.bullets.3: "cutoff" not published by Qwen; reworded to training data
+- en quickAnswerTop.en.bullets.4: Devdocs sync wording replaced by concrete preparation steps
+- en quickAnswerTop.en.updatedDate: date of this refresh
+- en toc.5.label: heading claimed M5 superiority without source
+- en gammaEmbedUrl: restored in this run (see deck note below)
+- en gammaDescription: restored in this run (see deck note below)
+- en sections.tldr.items.1: wrong sizes (18 GB, 3 GB, 8 GB) corrected
+- en sections.tldr.items.2: 16 GB VRAM cannot hold a 19 GB model; floor is 24 GB
+- en sections.tldr.items.3: "no telemetry" was false for Cline; Continue.dev is final and unmaintained
+- en sections.tldr.items.4: training-cutoff wording replaced by training data
+- en sections.quickFacts.items.0: Continue.dev replaced by Cline
+- en sections.quickFacts.items.1: dump size corrected to about 107 GB
+- en sections.quickFacts.items.2: names M5 Pro / M5 Max, the chips with 64 GB
+- en sections.quickFacts.items.3: "identical quality" claim reworded to identical behaviour
+- en sections.quickFacts.items.4: unsupported comparison with Copilot round trip removed; measured figure kept
+- en sections.quickFacts.items.5: Continue.dev removed, Codestral non-commercial licence caveat added
+- en sections.offlineStack.snippetBlocks.0.text: tool wording aligned with the new stack
+- en sections.offlineStack.rows.0.Offline replacement: Continue.dev replaced by Cline
+- en sections.offlineStack.rows.0.Cache size: 19 GB per Ollama
+- en sections.offlineStack.rows.1.Offline replacement: spelling DevDocs
+- en sections.offlineStack.rows.1.Cache size: 3-5 GB figure had no source
+- en sections.offlineStack.rows.2.Offline replacement: Internet Archive torrent dump replaced by the Kiwix ZIM file
+- en sections.offlineStack.rows.2.Cache size: 8 GB was wrong; Kiwix lists about 107 GB
+- en sections.offlineStack.callouts.0.text: Continue.dev replaced by Cline
+- en sections.offlineStack.image: diagram contained wrong or nonexistent figures and was in English/Spanish only; removed
+- en sections.offlineStack.imageCaption: caption of the removed diagram, repeating its wrong figures
+- en sections.flightTest.content.0: kept narrative; added note that Continue.dev has since shipped its final release
+- en sections.flightTest.items.4: October 2025 training cutoff has no source; replaced by publication date of the model
+- en sections.preFlightChecklist.numberedItems.1: Continue.dev setup replaced by Cline/Aider; config.json path outdated
+- en sections.preFlightChecklist.numberedItems.5: Devdocs menu path and size unverified; reworded
+- en sections.preFlightChecklist.image: diagram contained wrong or nonexistent figures and was in English/Spanish only; removed
+- en sections.preFlightChecklist.imageCaption: caption of the removed diagram, repeating its wrong figures
+- en sections.hardware.title: "Why M5 wins" claim unsupported
+- en sections.hardware.content: "strongest single machine" superlative unsupported; 64 GB chip options stated
+- en sections.hardware.items.0: 18 GB corrected; simplified
+- en sections.hardware.items.1: wording aligned; same 4-6 GB headroom
+- en sections.hardware.items.2: 6-8 hour battery figure had no source
+- en sections.hardware.items.3: "runs passively, no fan noise" claim unsupported
+- en sections.hardware.items.4: unsourced throughput comparison replaced by the VRAM limit
+- en sections.hardware.callouts.0.text: figures aligned with 19 GB model and 7B fallback
+- en sections.hardware.image: diagram contained wrong or nonexistent figures and was in English/Spanish only; removed
+- en sections.hardware.imageCaption: caption of the removed diagram, repeating its wrong figures
+- en sections.modelChoice.content: dated August 2026 ranking claim removed
+- en sections.modelChoice.items.0: best-in-class claim and 32K context wrong or unsupported; 256K per Ollama
+- en sections.modelChoice.items.1: quality gap wording without benchmark reworded
+- en sections.modelChoice.items.2: DeepSeek-V3 is 404 GB, not a laptop choice
+- en sections.modelChoice.items.3: speed claim unsupported; licence caveat added
+- en sections.modelChoice.items.5: HumanEval+ per language promise not verifiable on the target page
+- en sections.modelChoice.image: diagram contained wrong or nonexistent figures and was in English/Spanish only; removed
+- en sections.modelChoice.imageCaption: caption of the removed diagram, repeating its wrong figures
+- en sections.dependencyCache.items.2: cargo vendor prints the snippet rather than writing it
+- en sections.offlineDocs.content: 95% coverage figure unsupported
+- en sections.offlineDocs.items.0: 150 languages and 3 GB figures unverified
+- en sections.offlineDocs.items.1: Zeal is not the macOS option and 5 GB unverified
+- en sections.offlineDocs.items.2: 8 GB torrent dump figure wrong; Kiwix ZIM about 107 GB
+- en sections.offlineDocs.items.4: broad knowledge claim softened
+- en sections.localSearch.content: "as fast as Google" comparison unsupported
+- en sections.localSearch.items.0: 10-50x speed figure unsupported
+- en sections.localSearch.items.3: minutes-to-200 ms figures unsupported
+- en sections.localSearch.items.4: Elasticsearch indexing advice replaced by Kiwix built-in search
+- en sections.localSearch.items.5: relied on Continue.dev shortcut; now any editor assistant, check the answer
+- en sections.ide.content: heading claim aligned with licence activation
+- en sections.ide.items.0: Continue.dev recommendation outdated; GitHub Copilot limits added
+- en sections.ide.items.1: 30-day licence ping claim unverified; offline activation codes
+- en sections.ide.items.2: "no telemetry, no licence checks" absolute removed
+- en sections.ide.items.3: absolute "by design" removed
+- en sections.ide.items.4: Cursor renamed Grok Build; Continue workaround outdated
+- en sections.ide.callouts.0.text: advice to prefer Continue.dev outdated; Aider maintenance caveat added
+- en sections.whatBreaks.content: count "five things" no longer matched the list
+- en sections.whatBreaks.items.1: October 2025 cutoff and August 2026 release had no source
+- en sections.whatBreaks.items.5: shortened; advice to verify kept
+- en sections.whatBreaks.image: diagram contained wrong or nonexistent figures and was in English/Spanish only; removed
+- en sections.whatBreaks.imageCaption: caption of the removed diagram, repeating its wrong figures
+- en sections.updates.items.0: "ollama tag" does not exist; ollama cp is the command
+- en sections.updates.items.2: Devdocs default and menu path unverified; check the setting advice kept
+- en sections.updates.items.3: quarterly Internet Archive schedule no longer the source used
+- en sections.updates.items.4: cadence aligned with the new sources
+- en sections.updates.callouts.0.text: Devdocs/ollama wording simplified, same monthly routine
+- en sections.teamCache.items.0: broken markdown link inside a command fixed
+- en sections.teamCache.items.1: Continue.dev config replaced; no-authentication safety note added
+- en sections.teamCache.items.5: 250 GB per month saving had no basis
+- en sections.commonMistakes.items.2: Cursor renamed; unsupported "silently falls back" detail removed
+- en sections.commonMistakes.items.4: "6 months" cutoff rule had no basis
+- en sections.sources.items.0: source list replaced by primary pages that carry the figures used
+- en sections.sources.items.1: source list replaced by primary pages that carry the figures used
+- en sections.sources.items.2: source list replaced by primary pages that carry the figures used
+- en sections.sources.items.3: source list replaced by primary pages that carry the figures used
+- en sections.sources.items.4: source list replaced by primary pages that carry the figures used
+- en sections.faq.faqs.0.a: sizes and dump figures corrected
+- en sections.faq.faqs.3.a: Continue.dev and licence-server claims outdated
+- en sections.faq.faqs.5.a: Continue Linux build claim outdated; "easiest platform" superlative removed
+- en sections.faq.faqs.6.a: reworded; adds copying the models folder
+- en sections.faq.faqs.8.a: anecdote without source removed
+- en sections.faq.faqs.9.a: "local is faster than cloud" blanket claim unsupported
+- en sections.relatedReading.items.2: HumanEval+ promise removed
+- es dateModified: old date 2026-11-06 replaced by the refresh date
+- es last_full_refresh: old 2026-08-27 replaced by the refresh date
+- es next_refresh_due: moved to six months after this refresh
+- es seoTitle: rewritten for the current title budget and wording
+- es intro: named Continue.dev (final release June 2026) and a "training cutoff" Qwen does not publish
+- es metaDescription: old stack wording and "zero network" claim; rewritten to the budget
+- es twitterDescription: listed discontinued Continue.dev
+- es current_models_mentioned.2: list reordered to match the body
+- es current_models_mentioned.3: list reordered to match the body
+- es current_models_mentioned.4: nomic-embed-text is not discussed in the body
+- es current_hardware_mentioned.0: "Apple M5" does not say which chip offers 64 GB (M5 Pro/Max)
+- es current_hardware_mentioned.1: same list, chip named exactly
+- es current_hardware_mentioned.2: M4 36 GB no longer discussed as a current option
+- es current_hardware_mentioned.4: RTX 4070 Laptop 8 GB is not discussed in the body
+- es leadAnswerBlock: said 18 GB and a 16 GB VRAM floor for a 19 GB model, unsourced doc sizes, too long
+- es quickAnswerTop.es.answer: named no maintained tool; claimed autocomplete with no network calls and Google-speed search; flight-test sentence kept
+- es quickAnswerTop.es.bullets.0: recommended discontinued Continue.dev
+- es quickAnswerTop.es.bullets.1: 18 GB / 5 GB docs / 8 GB dump figures wrong (Kiwix file about 107 GB)
+- es quickAnswerTop.es.bullets.2: "M series" and no-paging claim; 64 GB chips now named
+- es quickAnswerTop.es.bullets.3: what-breaks bullet named the cutoff date
+- es quickAnswerTop.es.bullets.4: Devdocs "sync" wording replaced by concrete steps
+- es quickAnswerTop.es.updatedDate: date of this refresh
+- es toc.5.label: heading claimed M5 memory "wins" without a source
+- es gammaEmbedUrl: deck restored at the same address in this run
+- es gammaDescription: restored with 8 mistakes, correct models and no "6-step" count
+- es sections.tldr.items.1: 18 / 3 / 8 GB sizes were wrong
+- es sections.tldr.items.2: 16 GB VRAM cannot hold a 19 GB model; floor is 24 GB
+- es sections.tldr.items.3: claimed no telemetry; Cline sends telemetry by default and Continue.dev is final
+- es sections.tldr.items.4: training cutoff wording; Qwen publishes none
+- es sections.quickFacts.items.0: listed Continue.dev and an unnamed 7B
+- es sections.quickFacts.items.1: left out that the Stack Overflow archive adds about 107 GB
+- es sections.quickFacts.items.2: named an M5 64 GB without the Pro/Max chip
+- es sections.quickFacts.items.3: claimed identical online and offline quality, unsupported
+- es sections.quickFacts.items.4: unsourced comparison with a Copilot round trip; measured figure kept
+- es sections.quickFacts.items.5: "all open source" was wrong: Codestral is non-commercial
+- es sections.offlineStack.snippetBlocks.0.text: tool wording aligned with the new stack
+- es sections.offlineStack.rows.0.Reemplazo offline: named discontinued Continue.dev
+- es sections.offlineStack.rows.0.Tamaño del caché: 18 GB was wrong (19 GB)
+- es sections.offlineStack.rows.1.Reemplazo offline: reworded with the current offline docs tools
+- es sections.offlineStack.rows.1.Tamaño del caché: 3-5 GB had no source
+- es sections.offlineStack.rows.2.Reemplazo offline: reworded to the Kiwix offline file
+- es sections.offlineStack.rows.2.Tamaño del caché: 8 GB was wrong (about 107 GB)
+- es sections.offlineStack.callouts.0.text: recommended Continue.dev
+- es sections.offlineStack.image: diagram showed 18 GB and Continue.dev; removed, file not used elsewhere
+- es sections.offlineStack.imageCaption: caption of the removed diagram with the same wrong figures
+- es sections.flightTest.content.0: adds that Continue.dev has since shipped its final release; the test account is unchanged
+- es sections.flightTest.items.4: model cutoff "October 2025" is not published; flight account kept
+- es sections.preFlightChecklist.numberedItems.1: Continue.dev config steps for a discontinued tool; now Cline or Aider
+- es sections.preFlightChecklist.numberedItems.5: unverified DevDocs menu path replaced
+- es sections.preFlightChecklist.image: diagram showed the old checklist and 3-5 GB; removed
+- es sections.preFlightChecklist.imageCaption: caption of the removed checklist diagram
+- es sections.hardware.title: claimed one laptop "wins" without source
+- es sections.hardware.content: "most powerful machine" superlative without source
+- es sections.hardware.items.0: 18 GB and unsourced 5-10 s model swap time
+- es sections.hardware.items.1: Chromium/sandbox example simplified; fit statement kept
+- es sections.hardware.items.2: 6-8 h battery and 3x efficiency claims had no source
+- es sections.hardware.items.3: "no fan noise, runs passively" is false under load
+- es sections.hardware.items.4: unsourced Razer Blade speed and 2 h battery figures
+- es sections.hardware.callouts.0.text: reworded; unsourced quality percentage (where present) removed
+- es sections.hardware.image: diagram showed unsourced tok/s and battery hours; removed
+- es sections.hardware.imageCaption: caption with unsourced 35-50 tok/s, 6-8 h and 2 h figures
+- es sections.modelChoice.content: "three options in August 2026" month snapshot and stale count
+- es sections.modelChoice.items.0: 18 GB, 32K context and "best in class" unsupported; 19 GB and 256K verified
+- es sections.modelChoice.items.1: 7B entry reworded; keeps the 16 GB / 8 GB VRAM guidance
+- es sections.modelChoice.items.2: DeepSeek-V3 as a 25 GB laptop model is wrong (404 GB)
+- es sections.modelChoice.items.3: left out the Mistral Non-Production License
+- es sections.modelChoice.items.5: promised per-language HumanEval+ scores not verified on the linked page
+- es sections.modelChoice.image: diagram showed a 25 GB DeepSeek-V3 (Ollama lists 404 GB); removed
+- es sections.modelChoice.imageCaption: caption repeated the 18 GB and 25 GB errors
+- es sections.dependencyCache.items.2: "builds offline forever" absolute; cargo steps restated
+- es sections.offlineDocs.content: "about 95% of what you would search" unsourced
+- es sections.offlineDocs.items.0: unsourced size and language count; "works forever" absolute
+- es sections.offlineDocs.items.1: unsourced 5 GB; Zeal platforms corrected
+- es sections.offlineDocs.items.2: 8 GB torrent dump figure wrong; replaced by the Kiwix file
+- es sections.offlineDocs.items.4: unverified library list simplified
+- es sections.localSearch.content: "as fast as Google" comparison removed
+- es sections.localSearch.items.0: unsourced 10-50x speed figure
+- es sections.localSearch.items.3: unsourced 2 min to 200 ms figures
+- es sections.localSearch.items.4: needed Elasticsearch over the old dump; now Kiwix search
+- es sections.localSearch.items.5: built on Continue.dev Cmd+L and an unsourced 1-2 s
+- es sections.ide.content: reworded; "AI tooling" framing kept in current terms
+- es sections.ide.items.0: recommended Continue.dev; stated Cursor/Copilot behaviour without current facts
+- es sections.ide.items.1: unsourced 30-day licence ping and Continue.dev JetBrains parity
+- es sections.ide.items.2: "by design, no telemetry" absolute removed
+- es sections.ide.items.3: "by design" absolute removed; pairing advice kept
+- es sections.ide.items.4: told readers to install Continue.dev inside Cursor; product since renamed
+- es sections.ide.callouts.0.text: preferred Continue.dev over Cline; maintenance caveat for Aider added
+- es sections.whatBreaks.content: "genuinely robust, five things" count and overclaim
+- es sections.whatBreaks.items.1: invented cutoff and release dates for Qwen3-Coder
+- es sections.whatBreaks.items.5: unsourced 80-90% accuracy figure
+- es sections.whatBreaks.image: diagram repeated the "cutoff" framing; removed
+- es sections.whatBreaks.imageCaption: caption of the removed diagram
+- es sections.updates.items.0: "ollama tag" is not an Ollama command; "ollama cp" is
+- es sections.updates.items.2: claimed DevDocs auto-updates by default with an unverified menu path
+- es sections.updates.items.3: claimed quarterly Stack Exchange dumps; Kiwix rebuilds irregularly
+- es sections.updates.items.4: cadence tied to the quarterly-dump claim
+- es sections.updates.callouts.0.text: named Devdocs routine and "no degradation" promise
+- es sections.teamCache.items.0: registry command was mangled into a markdown link
+- es sections.teamCache.items.1: pointed at Continue.dev config; adds that Ollama has no authentication
+- es sections.teamCache.items.5: unsourced "250 GB a month" and 60-to-5-minute business case
+- es sections.commonMistakes.items.2: told readers to install Continue.dev inside Cursor
+- es sections.commonMistakes.items.4: training cutoff and "last 6 months" framing
+- es sections.sources.items.0: generic Ollama library link replaced by the tags page
+- es sections.sources.items.1: Continue.dev docs (discontinued) replaced by the model card
+- es sections.sources.items.2: Aider homepage replaced by the Ollama FAQ
+- es sections.sources.items.3: list reordered; DevDocs repository still cited further down
+- es sections.sources.items.4: Stack Exchange archive source replaced; Kiwix files now cited
+- es sections.faq.faqs.0.a: 18 / 3 / 5 / 8 GB breakdown wrong
+- es sections.faq.faqs.3.a: recommended Continue.dev; unsourced 30-day licence figure
+- es sections.faq.faqs.5.a: "easiest platform" superlative and long unverified detail
+- es sections.faq.faqs.6.a: "monthly refresh is typical" unsupported; adds copying the models folder
+- es sections.faq.faqs.8.a: also called offline latency faster "anecdotally"
+- es sections.faq.faqs.9.a: claimed local is faster than cloud with unsourced Copilot latency
+- es sections.relatedReading.items.2: promised HumanEval+ scores not verified
+- es schema.@context: field of the hand-written TechArticle block (old title, old claims); the page generates this markup itself
+- es schema.@type: field of the hand-written TechArticle block (old title, old claims); the page generates this markup itself
+- es schema.headline: field of the hand-written TechArticle block (old title, old claims); the page generates this markup itself
+- es schema.description: field of the hand-written TechArticle block (old title, old claims); the page generates this markup itself
+- es schema.url: field of the hand-written TechArticle block (old title, old claims); the page generates this markup itself
+- es schema.inLanguage: field of the hand-written TechArticle block (old title, old claims); the page generates this markup itself
+- es schema.datePublished: field of the hand-written TechArticle block (old title, old claims); the page generates this markup itself
+- es schema.dateModified: field of the hand-written TechArticle block (old title, old claims); the page generates this markup itself
+- es schema.author.@type: field of the hand-written TechArticle block (old title, old claims); the page generates this markup itself
+- es schema.author.name: field of the hand-written TechArticle block (old title, old claims); the page generates this markup itself
+- es schema.author.sameAs: field of the hand-written TechArticle block (old title, old claims); the page generates this markup itself
+- es schema.publisher.@type: field of the hand-written TechArticle block (old title, old claims); the page generates this markup itself
+- es schema.publisher.name: field of the hand-written TechArticle block (old title, old claims); the page generates this markup itself
+- es schema.publisher.url: field of the hand-written TechArticle block (old title, old claims); the page generates this markup itself
+- es schema.proficiencyLevel: field of the hand-written TechArticle block (old title, old claims); the page generates this markup itself
+- pt dateModified: old date 2026-11-06 replaced by the refresh date
+- pt last_full_refresh: old 2026-08-27 replaced by the refresh date
+- pt next_refresh_due: moved to six months after this refresh
+- pt seoTitle: rewritten for the current title budget and wording
+- pt intro: named Continue.dev (final release June 2026) and a "training cutoff" Qwen does not publish
+- pt metaDescription: old stack wording and "zero network" claim; rewritten to the budget
+- pt twitterDescription: listed discontinued Continue.dev
+- pt current_models_mentioned.2: list reordered to match the body
+- pt current_models_mentioned.3: list reordered to match the body
+- pt current_models_mentioned.4: nomic-embed-text is not discussed in the body
+- pt current_hardware_mentioned.0: "Apple M5" does not say which chip offers 64 GB (M5 Pro/Max)
+- pt current_hardware_mentioned.1: same list, chip named exactly
+- pt current_hardware_mentioned.2: M4 36 GB no longer discussed as a current option
+- pt current_hardware_mentioned.4: RTX 4070 Laptop 8 GB is not discussed in the body
+- pt leadAnswerBlock: said 18 GB and a 16 GB VRAM floor for a 19 GB model, unsourced doc sizes, too long
+- pt quickAnswerTop.pt.answer: named no maintained tool; claimed autocomplete with no network calls and Google-speed search; flight-test sentence kept
+- pt quickAnswerTop.pt.bullets.0: recommended discontinued Continue.dev
+- pt quickAnswerTop.pt.bullets.1: 18 GB / 5 GB docs / 8 GB dump figures wrong (Kiwix file about 107 GB)
+- pt quickAnswerTop.pt.bullets.2: "M series" and no-paging claim; 64 GB chips now named
+- pt quickAnswerTop.pt.bullets.3: this line was the checklist (order differed from EN); Devdocs "sync" wording replaced
+- pt quickAnswerTop.pt.bullets.4: this line was what-breaks (order differed); cutoff wording replaced
+- pt quickAnswerTop.pt.updatedDate: date of this refresh
+- pt toc.5.label: heading claimed M5 memory "wins" without a source
+- pt gammaEmbedUrl: deck restored at the same address in this run
+- pt gammaDescription: restored with 8 mistakes, correct models and no "6-step" count
+- pt sections.tldr.items.1: 18 / 3 / 8 GB sizes were wrong
+- pt sections.tldr.items.2: 16 GB VRAM cannot hold a 19 GB model; floor is 24 GB
+- pt sections.tldr.items.3: claimed no telemetry; Cline sends telemetry by default and Continue.dev is final
+- pt sections.tldr.items.4: training cutoff wording; Qwen publishes none
+- pt sections.quickFacts.items.0: listed Continue.dev and an unnamed 7B
+- pt sections.quickFacts.items.1: left out that the Stack Overflow archive adds about 107 GB
+- pt sections.quickFacts.items.2: named an M5 64 GB without the Pro/Max chip
+- pt sections.quickFacts.items.3: claimed identical online and offline quality, unsupported
+- pt sections.quickFacts.items.4: unsourced comparison with a Copilot round trip; measured figure kept
+- pt sections.quickFacts.items.5: "all open source" was wrong: Codestral is non-commercial
+- pt sections.offlineStack.snippetBlocks.0.text: tool wording aligned with the new stack
+- pt sections.offlineStack.rows.0.Substituto offline: named discontinued Continue.dev
+- pt sections.offlineStack.rows.0.Tamanho do cache: 18 GB was wrong (19 GB)
+- pt sections.offlineStack.rows.1.Substituto offline: reworded with the current offline docs tools
+- pt sections.offlineStack.rows.1.Tamanho do cache: 3-5 GB had no source
+- pt sections.offlineStack.rows.2.Substituto offline: reworded to the Kiwix offline file
+- pt sections.offlineStack.rows.2.Tamanho do cache: 8 GB was wrong (about 107 GB)
+- pt sections.offlineStack.callouts.0.text: recommended Continue.dev
+- pt sections.offlineStack.image: pt used the English diagram with 18 GB and Continue.dev; removed
+- pt sections.offlineStack.imageCaption: caption of the removed diagram with the same wrong figures
+- pt sections.flightTest.content.0: adds that Continue.dev has since shipped its final release; the test account is unchanged
+- pt sections.flightTest.items.4: model cutoff "October 2025" is not published; flight account kept
+- pt sections.preFlightChecklist.numberedItems.1: Continue.dev config steps for a discontinued tool; now Cline or Aider
+- pt sections.preFlightChecklist.numberedItems.5: unverified DevDocs menu path replaced
+- pt sections.preFlightChecklist.image: diagram showed the old checklist and 3-5 GB; removed
+- pt sections.preFlightChecklist.imageCaption: caption of the removed checklist diagram
+- pt sections.hardware.title: claimed one laptop "wins" without source
+- pt sections.hardware.content: "most powerful machine" superlative without source
+- pt sections.hardware.items.0: 18 GB and unsourced 5-10 s model swap time
+- pt sections.hardware.items.1: Chromium/sandbox example simplified; fit statement kept
+- pt sections.hardware.items.2: 6-8 h battery and 3x efficiency claims had no source
+- pt sections.hardware.items.3: "no fan noise, runs passively" is false under load
+- pt sections.hardware.items.4: unsourced Razer Blade speed and 2 h battery figures
+- pt sections.hardware.callouts.0.text: reworded; unsourced quality percentage (where present) removed
+- pt sections.hardware.image: diagram showed unsourced tok/s and battery hours; removed
+- pt sections.hardware.imageCaption: caption with unsourced 35-50 tok/s, 6-8 h and 2 h figures
+- pt sections.modelChoice.content: "three options in August 2026" month snapshot and stale count
+- pt sections.modelChoice.items.0: 18 GB, 32K context and "best in class" unsupported; 19 GB and 256K verified
+- pt sections.modelChoice.items.1: 7B entry reworded; keeps the 16 GB / 8 GB VRAM guidance
+- pt sections.modelChoice.items.2: DeepSeek-V3 as a 25 GB laptop model is wrong (404 GB)
+- pt sections.modelChoice.items.3: left out the Mistral Non-Production License
+- pt sections.modelChoice.items.5: promised per-language HumanEval+ scores not verified on the linked page
+- pt sections.modelChoice.image: diagram showed a 25 GB DeepSeek-V3 (Ollama lists 404 GB); removed
+- pt sections.modelChoice.imageCaption: caption repeated the 18 GB and 25 GB errors
+- pt sections.dependencyCache.items.2: "builds offline forever" absolute; cargo steps restated
+- pt sections.offlineDocs.content: "about 95% of what you would search" unsourced
+- pt sections.offlineDocs.items.0: unsourced size and language count; "works forever" absolute
+- pt sections.offlineDocs.items.1: unsourced 5 GB; Zeal platforms corrected
+- pt sections.offlineDocs.items.2: 8 GB torrent dump figure wrong; replaced by the Kiwix file
+- pt sections.offlineDocs.items.4: unverified library list simplified
+- pt sections.localSearch.content: "as fast as Google" comparison removed
+- pt sections.localSearch.items.0: unsourced 10-50x speed figure
+- pt sections.localSearch.items.3: unsourced 2 min to 200 ms figures
+- pt sections.localSearch.items.4: needed Elasticsearch over the old dump; now Kiwix search
+- pt sections.localSearch.items.5: built on Continue.dev Cmd+L and an unsourced 1-2 s
+- pt sections.ide.content: reworded; "AI tooling" framing kept in current terms
+- pt sections.ide.items.0: recommended Continue.dev; stated Cursor/Copilot behaviour without current facts
+- pt sections.ide.items.1: unsourced 30-day licence ping and Continue.dev JetBrains parity
+- pt sections.ide.items.2: "by design, no telemetry" absolute removed
+- pt sections.ide.items.3: "by design" absolute removed; pairing advice kept
+- pt sections.ide.items.4: told readers to install Continue.dev inside Cursor; product since renamed
+- pt sections.ide.callouts.0.text: preferred Continue.dev over Cline; maintenance caveat for Aider added
+- pt sections.whatBreaks.content: "genuinely robust, five things" count and overclaim
+- pt sections.whatBreaks.items.1: invented cutoff and release dates for Qwen3-Coder
+- pt sections.whatBreaks.items.5: unsourced 80-90% accuracy figure
+- pt sections.whatBreaks.image: diagram repeated the "cutoff" framing; removed
+- pt sections.whatBreaks.imageCaption: caption of the removed diagram
+- pt sections.updates.items.0: "ollama tag" is not an Ollama command; "ollama cp" is
+- pt sections.updates.items.2: claimed DevDocs auto-updates by default with an unverified menu path
+- pt sections.updates.items.3: claimed quarterly Stack Exchange dumps; Kiwix rebuilds irregularly
+- pt sections.updates.items.4: cadence tied to the quarterly-dump claim
+- pt sections.updates.callouts.0.text: named Devdocs routine and "no degradation" promise
+- pt sections.teamCache.items.0: registry command was mangled into a markdown link
+- pt sections.teamCache.items.1: pointed at Continue.dev config; adds that Ollama has no authentication
+- pt sections.teamCache.items.5: unsourced "250 GB a month" and 60-to-5-minute business case
+- pt sections.commonMistakes.items.2: told readers to install Continue.dev inside Cursor
+- pt sections.commonMistakes.items.4: training cutoff and "last 6 months" framing
+- pt sections.sources.items.0: generic Ollama library link replaced by the tags page
+- pt sections.sources.items.1: Continue.dev docs (discontinued) replaced by the model card
+- pt sections.sources.items.2: Aider homepage replaced by the Ollama FAQ
+- pt sections.sources.items.3: list reordered; DevDocs repository still cited further down
+- pt sections.sources.items.4: Stack Exchange archive source replaced; Kiwix files now cited
+- pt sections.faq.faqs.0.a: 18 / 3 / 5 / 8 GB breakdown wrong
+- pt sections.faq.faqs.3.a: recommended Continue.dev; unsourced 30-day licence figure
+- pt sections.faq.faqs.5.a: "easiest platform" superlative and long unverified detail
+- pt sections.faq.faqs.6.a: "monthly refresh is typical" unsupported; adds copying the models folder
+- pt sections.faq.faqs.8.a: anecdotal 400-800 ms in-flight latency without source
+- pt sections.faq.faqs.9.a: claimed local is faster than cloud with unsourced Copilot latency
+- pt sections.relatedReading.items.2: promised HumanEval+ scores not verified
+- pt schema.@context: field of the hand-written TechArticle block (old title, old claims); the page generates this markup itself
+- pt schema.@type: field of the hand-written TechArticle block (old title, old claims); the page generates this markup itself
+- pt schema.headline: field of the hand-written TechArticle block (old title, old claims); the page generates this markup itself
+- pt schema.description: field of the hand-written TechArticle block (old title, old claims); the page generates this markup itself
+- pt schema.url: field of the hand-written TechArticle block (old title, old claims); the page generates this markup itself
+- pt schema.inLanguage: field of the hand-written TechArticle block (old title, old claims); the page generates this markup itself
+- pt schema.datePublished: field of the hand-written TechArticle block (old title, old claims); the page generates this markup itself
+- pt schema.dateModified: field of the hand-written TechArticle block (old title, old claims); the page generates this markup itself
+- pt schema.author.@type: field of the hand-written TechArticle block (old title, old claims); the page generates this markup itself
+- pt schema.author.name: field of the hand-written TechArticle block (old title, old claims); the page generates this markup itself
+- pt schema.author.sameAs: field of the hand-written TechArticle block (old title, old claims); the page generates this markup itself
+- pt schema.publisher.@type: field of the hand-written TechArticle block (old title, old claims); the page generates this markup itself
+- pt schema.publisher.name: field of the hand-written TechArticle block (old title, old claims); the page generates this markup itself
+- pt schema.publisher.url: field of the hand-written TechArticle block (old title, old claims); the page generates this markup itself
+- pt schema.proficiencyLevel: field of the hand-written TechArticle block (old title, old claims); the page generates this markup itself
+- de dateModified: old date 2026-11-06 replaced by the refresh date
+- de last_full_refresh: old 2026-08-27 replaced by the refresh date
+- de next_refresh_due: moved to six months after this refresh
+- de seoTitle: rewritten for the current title budget and wording
+- de intro: named Continue.dev (final release June 2026) and a "training cutoff" Qwen does not publish
+- de metaDescription: old stack wording and "zero network" claim; rewritten to the budget
+- de twitterDescription: listed discontinued Continue.dev
+- de current_models_mentioned.2: list reordered to match the body
+- de current_models_mentioned.3: list reordered to match the body
+- de current_models_mentioned.4: nomic-embed-text is not discussed in the body
+- de current_hardware_mentioned.0: "Apple M5" does not say which chip offers 64 GB (M5 Pro/Max)
+- de current_hardware_mentioned.1: same list, chip named exactly
+- de current_hardware_mentioned.2: M4 36 GB no longer discussed as a current option
+- de current_hardware_mentioned.4: RTX 4070 Laptop 8 GB is not discussed in the body
+- de audience: "nicht still abbaut" is a literal translation
+- de leadAnswerBlock: said 18 GB and a 16 GB VRAM floor for a 19 GB model, unsourced doc sizes, too long
+- de quickAnswerTop.de.answer: named no maintained tool; claimed autocomplete with no network calls and Google-speed search; flight-test sentence kept
+- de quickAnswerTop.de.bullets.0: recommended discontinued Continue.dev
+- de quickAnswerTop.de.bullets.1: 18 GB / 5 GB docs / 8 GB dump figures wrong (Kiwix file about 107 GB)
+- de quickAnswerTop.de.bullets.2: "M series" and no-paging claim; 64 GB chips now named
+- de quickAnswerTop.de.bullets.3: spoke of a training cutoff; replaced by what really breaks, in training-data wording
+- de quickAnswerTop.de.bullets.4: Devdocs "sync" wording replaced by concrete steps
+- de quickAnswerTop.de.updatedDate: date of this refresh
+- de toc.1.label: literal translation of "Quick Facts"
+- de toc.5.label: heading claimed M5 memory "wins" without a source
+- de toc.11.label: label aligned with the new heading
+- de gammaEmbedUrl: deck restored at the same address in this run
+- de gammaDescription: restored with 8 mistakes, correct models and no "6-step" count
+- de sections.tldr.items.0: translation of the five-components line rewritten
+- de sections.tldr.items.1: 18 / 3 / 8 GB sizes were wrong
+- de sections.tldr.items.2: 16 GB VRAM cannot hold a 19 GB model; floor is 24 GB
+- de sections.tldr.items.3: claimed no telemetry; Cline sends telemetry by default and Continue.dev is final
+- de sections.tldr.items.4: training cutoff wording; Qwen publishes none
+- de sections.tldr.items.5: translation of the flight-test summary rewritten; same results
+- de sections.quickFacts.title: literal translation of the heading
+- de sections.quickFacts.items.0: listed Continue.dev and an unnamed 7B
+- de sections.quickFacts.items.1: left out that the Stack Overflow archive adds about 107 GB
+- de sections.quickFacts.items.2: named an M5 64 GB without the Pro/Max chip
+- de sections.quickFacts.items.3: claimed identical online and offline quality, unsupported
+- de sections.quickFacts.items.4: unsourced comparison with a Copilot round trip; measured figure kept
+- de sections.quickFacts.items.5: "all open source" was wrong: Codestral is non-commercial
+- de sections.quickFacts.items.6: update line retranslated; "stays current" wording corrected to stays unchanged
+- de sections.offlineStack.content: translation of the section lead rewritten
+- de sections.offlineStack.snippetBlocks.0.text: tool wording aligned with the new stack
+- de sections.offlineStack.snippetBlocks.1.text: translation of the plain-terms box rewritten
+- de sections.offlineStack.rows.0.Offline-Ersatz: named discontinued Continue.dev
+- de sections.offlineStack.rows.0.Cache-Größe: 18 GB was wrong (19 GB)
+- de sections.offlineStack.rows.1.Offline-Ersatz: reworded with the current offline docs tools
+- de sections.offlineStack.rows.1.Cache-Größe: 3-5 GB had no source
+- de sections.offlineStack.rows.2.Offline-Ersatz: reworded to the Kiwix offline file
+- de sections.offlineStack.rows.2.Cache-Größe: 8 GB was wrong (about 107 GB)
+- de sections.offlineStack.callouts.0.text: recommended Continue.dev
+- de sections.flightTest.content.0: adds that Continue.dev has since shipped its final release; the test account is unchanged
+- de sections.flightTest.content.1: machine translation of the prompting tip rewritten; same link
+- de sections.flightTest.items.1: broken translation of hour 3 rewritten; same events and figures
+- de sections.flightTest.items.3: broken translation of hour 6 rewritten; same events and figures
+- de sections.flightTest.items.4: model cutoff "October 2025" is not published; flight account kept
+- de sections.flightTest.items.5: translation of hour 11 rewritten; 423 tests and 4.7 s unchanged
+- de sections.flightTest.items.6: broken translation of hour 13 rewritten; 17 commits unchanged
+- de sections.flightTest.items.7: translation of the net result rewritten; same figures
+- de sections.flightTest.callouts.0.text: translation of the rehearsal tip rewritten
+- de sections.preFlightChecklist.content: translation of the checklist lead rewritten
+- de sections.preFlightChecklist.numberedItems.0: used a ":7b" tag that does not exist for qwen3-coder
+- de sections.preFlightChecklist.numberedItems.1: Continue.dev config steps for a discontinued tool; now Cline or Aider
+- de sections.preFlightChecklist.numberedItems.2: translation of the cache step rewritten
+- de sections.preFlightChecklist.numberedItems.3: translation of the trial-install step rewritten
+- de sections.preFlightChecklist.numberedItems.4: translation of the clone step rewritten
+- de sections.preFlightChecklist.numberedItems.5: unverified DevDocs menu path replaced
+- de sections.preFlightChecklist.numberedItems.6: translation of the Docker step rewritten
+- de sections.preFlightChecklist.numberedItems.7: translation of the test-run step rewritten
+- de sections.preFlightChecklist.numberedItems.8: translation of the disconnect test rewritten
+- de sections.preFlightChecklist.numberedItems.9: translation of the charging step rewritten
+- de sections.preFlightChecklist.callouts.0.text: translation of the script tip rewritten
+- de sections.hardware.title: claimed one laptop "wins" without source
+- de sections.hardware.content: "most powerful machine" superlative without source
+- de sections.hardware.items.0: 18 GB and unsourced 5-10 s model swap time
+- de sections.hardware.items.1: Chromium/sandbox example simplified; fit statement kept
+- de sections.hardware.items.2: 6-8 h battery and 3x efficiency claims had no source
+- de sections.hardware.items.3: "no fan noise, runs passively" is false under load
+- de sections.hardware.items.4: unsourced Razer Blade speed and 2 h battery figures
+- de sections.hardware.callouts.0.text: reworded; unsourced quality percentage (where present) removed
+- de sections.modelChoice.content: "three options in August 2026" month snapshot and stale count
+- de sections.modelChoice.items.0: 18 GB, 32K context and "best in class" unsupported; 19 GB and 256K verified
+- de sections.modelChoice.items.1: 7B entry reworded; keeps the 16 GB / 8 GB VRAM guidance
+- de sections.modelChoice.items.2: DeepSeek-V3 as a 25 GB laptop model is wrong (404 GB)
+- de sections.modelChoice.items.3: no licence caveat; bold markup was also unclosed
+- de sections.modelChoice.items.4: said the skipped models fail "obviously"; hedged to "tend to struggle"
+- de sections.modelChoice.items.5: promised per-language HumanEval+ scores not verified on the linked page
+- de sections.dependencyCache.content: translation of the section lead rewritten
+- de sections.dependencyCache.items.0: translation of the npm item rewritten; same commands
+- de sections.dependencyCache.items.2: "builds offline forever" absolute; cargo steps restated
+- de sections.dependencyCache.items.3: translation of the go item rewritten; same commands
+- de sections.dependencyCache.items.4: translation of the pnpm/yarn item rewritten
+- de sections.dependencyCache.items.5: translation of the system-package item rewritten
+- de sections.dependencyCache.callouts.0.text: translation of the cache tip rewritten
+- de sections.offlineDocs.content: "about 95% of what you would search" unsourced
+- de sections.offlineDocs.items.0: unsourced size and language count; "works forever" absolute
+- de sections.offlineDocs.items.1: unsourced 5 GB; Zeal platforms corrected
+- de sections.offlineDocs.items.2: 8 GB torrent dump figure wrong; replaced by the Kiwix file
+- de sections.offlineDocs.items.3: translation of the project-docs item rewritten
+- de sections.offlineDocs.items.4: unverified library list simplified
+- de sections.offlineDocs.callouts.0.text: translation of the dump-quality note rewritten
+- de sections.localSearch.content: "as fast as Google" comparison removed
+- de sections.localSearch.items.0: unsourced 10-50x speed figure
+- de sections.localSearch.items.2: translation of use case 1 rewritten
+- de sections.localSearch.items.3: unsourced 2 min to 200 ms figures
+- de sections.localSearch.items.4: needed Elasticsearch over the old dump; now Kiwix search
+- de sections.localSearch.items.5: built on Continue.dev Cmd+L and an unsourced 1-2 s
+- de sections.ide.content: reworded; "AI tooling" framing kept in current terms
+- de sections.ide.items.0: recommended Continue.dev; stated Cursor/Copilot behaviour without current facts
+- de sections.ide.items.1: unsourced 30-day licence ping and Continue.dev JetBrains parity
+- de sections.ide.items.2: "by design, no telemetry" absolute removed
+- de sections.ide.items.3: "by design" absolute removed; pairing advice kept
+- de sections.ide.items.4: told readers to install Continue.dev inside Cursor; product since renamed
+- de sections.ide.callouts.0.text: preferred Continue.dev over Cline; maintenance caveat for Aider added
+- de sections.whatBreaks.title: heading retranslated
+- de sections.whatBreaks.content: "genuinely robust, five things" count and overclaim
+- de sections.whatBreaks.items.0: translation rewritten (old text garbled "stretch goals")
+- de sections.whatBreaks.items.1: invented cutoff and a "May 2026" release; advice on newer libraries was inverted ("older")
+- de sections.whatBreaks.items.2: translation of the OAuth item rewritten; same advice
+- de sections.whatBreaks.items.3: translation of the remote-test item rewritten; same advice
+- de sections.whatBreaks.items.4: translation of the asset item rewritten; same advice
+- de sections.whatBreaks.items.5: unsourced 80-90% accuracy figure
+- de sections.updates.content: translation of the section lead rewritten
+- de sections.updates.items.0: "ollama tag" is not an Ollama command; "ollama cp" is
+- de sections.updates.items.1: translation of the package-update item rewritten
+- de sections.updates.items.2: claimed DevDocs auto-updates by default with an unverified menu path
+- de sections.updates.items.3: claimed quarterly Stack Exchange dumps; Kiwix rebuilds irregularly
+- de sections.updates.items.4: cadence tied to the quarterly-dump claim
+- de sections.updates.callouts.0.text: named Devdocs routine and "no degradation" promise
+- de sections.teamCache.content: translation of the section lead rewritten
+- de sections.teamCache.items.0: reworded; registry command kept
+- de sections.teamCache.items.1: pointed at Continue.dev config; adds that Ollama has no authentication
+- de sections.teamCache.items.2: translation of the shared-docs item rewritten
+- de sections.teamCache.items.3: translation of the Git item rewritten
+- de sections.teamCache.items.4: translation of the container item rewritten
+- de sections.teamCache.items.5: unsourced "250 GB a month" and 60-to-5-minute business case
+- de sections.commonMistakes.items.0: translation of mistake 1 rewritten
+- de sections.commonMistakes.items.1: translation of mistake 2 rewritten
+- de sections.commonMistakes.items.2: told readers to install Continue.dev inside Cursor
+- de sections.commonMistakes.items.3: translation of mistake 4 rewritten
+- de sections.commonMistakes.items.4: training cutoff and "last 6 months" framing
+- de sections.commonMistakes.items.5: translation of mistake 6 rewritten
+- de sections.commonMistakes.items.6: translation of mistake 7 rewritten
+- de sections.sources.items.0: generic Ollama library link replaced by the tags page
+- de sections.sources.items.1: Continue.dev docs (discontinued) replaced by the model card
+- de sections.sources.items.2: Aider homepage replaced by the Ollama FAQ
+- de sections.sources.items.3: list reordered; DevDocs repository still cited further down
+- de sections.sources.items.4: Stack Exchange archive source replaced; Kiwix files now cited
+- de sections.faq.faqs.0.a: 18 / 3 / 5 / 8 GB breakdown wrong
+- de sections.faq.faqs.1.q: question retranslated
+- de sections.faq.faqs.2.a: translation of the Git answer rewritten; same advice
+- de sections.faq.faqs.3.a: recommended Continue.dev; unsourced 30-day licence figure
+- de sections.faq.faqs.4.a: translation of the clone answer rewritten; same commands
+- de sections.faq.faqs.5.a: "easiest platform" superlative and long unverified detail
+- de sections.faq.faqs.6.a: "monthly refresh is typical" unsupported; adds copying the models folder
+- de sections.faq.faqs.7.a: translation of the team-cache answer rewritten
+- de sections.faq.faqs.8.q: question retranslated
+- de sections.faq.faqs.8.a: anecdotal 400-800 ms in-flight latency without source
+- de sections.faq.faqs.9.q: question retranslated
+- de sections.faq.faqs.9.a: claimed local is faster than cloud with unsourced Copilot latency
+- de sections.relatedReading.items.0: translation of the link note rewritten; same link
+- de sections.relatedReading.items.1: translation of the link note rewritten; same link
+- de sections.relatedReading.items.2: promised HumanEval+ scores not verified
+- de sections.relatedReading.items.3: translation of the link note rewritten; same link
+- de sections.relatedReading.items.4: translation of the link note rewritten; same link
+- de sections.relatedReading.items.6: translation of the link note rewritten; same link
+- fr dateModified: old date 2026-11-06 replaced by the refresh date
+- fr last_full_refresh: old 2026-08-27 replaced by the refresh date
+- fr next_refresh_due: moved to six months after this refresh
+- fr seoTitle: rewritten for the current title budget and wording
+- fr intro: named Continue.dev (final release June 2026) and a "training cutoff" Qwen does not publish
+- fr metaDescription: old stack wording and "zero network" claim; rewritten to the budget
+- fr twitterDescription: listed discontinued Continue.dev
+- fr current_models_mentioned.2: list reordered to match the body
+- fr current_models_mentioned.3: list reordered to match the body
+- fr current_models_mentioned.4: nomic-embed-text is not discussed in the body
+- fr current_hardware_mentioned.0: "Apple M5" does not say which chip offers 64 GB (M5 Pro/Max)
+- fr current_hardware_mentioned.1: same list, chip named exactly
+- fr current_hardware_mentioned.2: M4 36 GB no longer discussed as a current option
+- fr current_hardware_mentioned.4: RTX 4070 Laptop 8 GB is not discussed in the body
+- fr audience: machine-translation wording, rewritten with the same meaning
+- fr leadAnswerBlock: said 18 GB and a 16 GB VRAM floor for a 19 GB model, unsourced doc sizes, too long
+- fr quickAnswerTop.fr.answer: named no maintained tool; claimed autocomplete with no network calls and Google-speed search; flight-test sentence kept
+- fr quickAnswerTop.fr.bullets.0: recommended discontinued Continue.dev
+- fr quickAnswerTop.fr.bullets.1: 18 GB / 5 GB docs / 8 GB dump figures wrong (Kiwix file about 107 GB)
+- fr quickAnswerTop.fr.bullets.2: "M series" and no-paging claim; 64 GB chips now named
+- fr quickAnswerTop.fr.bullets.3: spoke of a training cutoff; replaced by what really breaks, in training-data wording
+- fr quickAnswerTop.fr.bullets.4: Devdocs "sync" wording replaced by concrete steps
+- fr quickAnswerTop.fr.updatedDate: date of this refresh
+- fr toc.0.label: literal translation of the label
+- fr toc.1.label: literal translation of "Quick Facts"
+- fr toc.2.label: label aligned with the section heading
+- fr toc.3.label: "Teste du Vol" was a spelling error
+- fr toc.4.label: label aligned with the section heading
+- fr toc.5.label: heading claimed M5 memory "wins" without a source
+- fr toc.11.label: label aligned with the new heading
+- fr gammaEmbedUrl: deck restored at the same address in this run
+- fr gammaDescription: restored with 8 mistakes, correct models and no "6-step" count
+- fr sections.tldr.items.1: 18 / 3 / 8 GB sizes were wrong
+- fr sections.tldr.items.2: 16 GB VRAM cannot hold a 19 GB model; floor is 24 GB
+- fr sections.tldr.items.3: claimed no telemetry; Cline sends telemetry by default and Continue.dev is final
+- fr sections.tldr.items.4: training cutoff wording; Qwen publishes none
+- fr sections.quickFacts.title: literal translation of the heading
+- fr sections.quickFacts.items.0: listed Continue.dev and an unnamed 7B
+- fr sections.quickFacts.items.1: left out that the Stack Overflow archive adds about 107 GB
+- fr sections.quickFacts.items.2: named an M5 64 GB without the Pro/Max chip
+- fr sections.quickFacts.items.3: claimed identical online and offline quality, unsupported
+- fr sections.quickFacts.items.4: unsourced comparison with a Copilot round trip; measured figure kept
+- fr sections.quickFacts.items.5: "all open source" was wrong: Codestral is non-commercial
+- fr sections.quickFacts.items.6: update line retranslated; "stays current" wording corrected to stays unchanged
+- fr sections.offlineStack.snippetBlocks.0.text: tool wording aligned with the new stack
+- fr sections.offlineStack.snippetBlocks.1.text: translation of the plain-terms box rewritten
+- fr sections.offlineStack.rows.0.Remplacement Hors Ligne: named discontinued Continue.dev
+- fr sections.offlineStack.rows.0.Taille du Cache: 18 GB was wrong (19 GB)
+- fr sections.offlineStack.rows.1.Remplacement Hors Ligne: reworded with the current offline docs tools
+- fr sections.offlineStack.rows.1.Taille du Cache: 3-5 GB had no source
+- fr sections.offlineStack.rows.2.Remplacement Hors Ligne: reworded to the Kiwix offline file
+- fr sections.offlineStack.rows.2.Taille du Cache: 8 GB was wrong (about 107 GB)
+- fr sections.offlineStack.callouts.0.text: recommended Continue.dev
+- fr sections.flightTest.content.0: adds that Continue.dev has since shipped its final release; the test account is unchanged
+- fr sections.flightTest.content.1: machine translation of the prompting tip rewritten; same link
+- fr sections.flightTest.items.0: broken translation of hour 1 rewritten; same events and figures
+- fr sections.flightTest.items.1: broken translation of hour 3 rewritten; same events and figures
+- fr sections.flightTest.items.2: broken translation of hour 5 rewritten; same events and figures
+- fr sections.flightTest.items.3: broken translation of hour 6 rewritten; same events and figures
+- fr sections.flightTest.items.4: model cutoff "October 2025" is not published; flight account kept
+- fr sections.flightTest.items.6: broken translation of hour 13 rewritten; 17 commits unchanged
+- fr sections.flightTest.items.7: translation of the net result rewritten; same figures
+- fr sections.flightTest.callouts.0.text: translation of the rehearsal tip rewritten
+- fr sections.preFlightChecklist.content: translation of the checklist lead rewritten
+- fr sections.preFlightChecklist.numberedItems.0: used a ":7b" tag that does not exist for qwen3-coder
+- fr sections.preFlightChecklist.numberedItems.1: Continue.dev config steps for a discontinued tool; now Cline or Aider
+- fr sections.preFlightChecklist.numberedItems.2: translation of the cache step rewritten
+- fr sections.preFlightChecklist.numberedItems.3: translation of the trial-install step rewritten
+- fr sections.preFlightChecklist.numberedItems.5: unverified DevDocs menu path replaced
+- fr sections.preFlightChecklist.numberedItems.6: translation of the Docker step rewritten
+- fr sections.preFlightChecklist.numberedItems.8: translation of the disconnect test rewritten
+- fr sections.preFlightChecklist.numberedItems.9: translation of the charging step rewritten
+- fr sections.hardware.title: claimed one laptop "wins" without source
+- fr sections.hardware.content: "most powerful machine" superlative without source
+- fr sections.hardware.items.0: 18 GB and unsourced 5-10 s model swap time
+- fr sections.hardware.items.1: Chromium/sandbox example simplified; fit statement kept
+- fr sections.hardware.items.2: 6-8 h battery and 3x efficiency claims had no source
+- fr sections.hardware.items.3: "no fan noise, runs passively" is false under load
+- fr sections.hardware.items.4: unsourced Razer Blade speed and 2 h battery figures
+- fr sections.hardware.callouts.0.text: reworded; unsourced quality percentage (where present) removed
+- fr sections.modelChoice.content: "three options in August 2026" month snapshot and stale count
+- fr sections.modelChoice.items.0: 18 GB, 32K context and "best in class" unsupported; 19 GB and 256K verified
+- fr sections.modelChoice.items.1: 7B entry reworded; keeps the 16 GB / 8 GB VRAM guidance
+- fr sections.modelChoice.items.2: DeepSeek-V3 as a 25 GB laptop model is wrong (404 GB)
+- fr sections.modelChoice.items.3: left out the Mistral Non-Production License
+- fr sections.modelChoice.items.4: said the skipped models fail "obviously"; hedged to "tend to struggle"
+- fr sections.modelChoice.items.5: promised per-language HumanEval+ scores not verified on the linked page
+- fr sections.dependencyCache.content: translation of the section lead rewritten
+- fr sections.dependencyCache.items.2: "builds offline forever" absolute; cargo steps restated
+- fr sections.dependencyCache.items.3: translation of the go item rewritten; same commands
+- fr sections.dependencyCache.items.4: translation of the pnpm/yarn item rewritten
+- fr sections.dependencyCache.callouts.0.text: translation of the cache tip rewritten
+- fr sections.offlineDocs.title: heading retranslated
+- fr sections.offlineDocs.content: "about 95% of what you would search" unsourced
+- fr sections.offlineDocs.items.0: unsourced size and language count; "works forever" absolute
+- fr sections.offlineDocs.items.1: unsourced 5 GB; Zeal platforms corrected
+- fr sections.offlineDocs.items.2: 8 GB torrent dump figure wrong; replaced by the Kiwix file
+- fr sections.offlineDocs.items.4: unverified library list simplified
+- fr sections.offlineDocs.callouts.0.text: translation of the dump-quality note rewritten
+- fr sections.localSearch.content: "as fast as Google" comparison removed
+- fr sections.localSearch.items.0: unsourced 10-50x speed figure
+- fr sections.localSearch.items.3: unsourced 2 min to 200 ms figures
+- fr sections.localSearch.items.4: needed Elasticsearch over the old dump; now Kiwix search
+- fr sections.localSearch.items.5: built on Continue.dev Cmd+L and an unsourced 1-2 s
+- fr sections.ide.content: reworded; "AI tooling" framing kept in current terms
+- fr sections.ide.items.0: recommended Continue.dev; stated Cursor/Copilot behaviour without current facts
+- fr sections.ide.items.1: unsourced 30-day licence ping and Continue.dev JetBrains parity
+- fr sections.ide.items.2: "by design, no telemetry" absolute removed
+- fr sections.ide.items.3: "by design" absolute removed; pairing advice kept
+- fr sections.ide.items.4: told readers to install Continue.dev inside Cursor; product since renamed
+- fr sections.ide.callouts.0.text: preferred Continue.dev over Cline; maintenance caveat for Aider added
+- fr sections.whatBreaks.title: heading retranslated
+- fr sections.whatBreaks.content: "genuinely robust, five things" count and overclaim
+- fr sections.whatBreaks.items.0: translation rewritten (old text garbled "stretch goals")
+- fr sections.whatBreaks.items.1: invented cutoff and release dates for Qwen3-Coder
+- fr sections.whatBreaks.items.2: translation of the OAuth item rewritten; same advice
+- fr sections.whatBreaks.items.4: translation of the asset item rewritten; same advice
+- fr sections.whatBreaks.items.5: unsourced 80-90% accuracy figure
+- fr sections.updates.content: translation of the section lead rewritten
+- fr sections.updates.items.0: "ollama tag" is not an Ollama command; "ollama cp" is
+- fr sections.updates.items.2: claimed DevDocs auto-updates by default with an unverified menu path
+- fr sections.updates.items.3: claimed quarterly Stack Exchange dumps; Kiwix rebuilds irregularly
+- fr sections.updates.items.4: cadence tied to the quarterly-dump claim
+- fr sections.updates.callouts.0.text: named Devdocs routine and "no degradation" promise
+- fr sections.teamCache.content: translation of the section lead rewritten
+- fr sections.teamCache.items.0: reworded; registry command kept
+- fr sections.teamCache.items.1: pointed at Continue.dev config; adds that Ollama has no authentication
+- fr sections.teamCache.items.2: translation of the shared-docs item rewritten
+- fr sections.teamCache.items.3: translation of the Git item rewritten
+- fr sections.teamCache.items.5: unsourced "250 GB a month" and 60-to-5-minute business case
+- fr sections.commonMistakes.items.0: translation of mistake 1 rewritten
+- fr sections.commonMistakes.items.1: translation of mistake 2 rewritten
+- fr sections.commonMistakes.items.2: told readers to install Continue.dev inside Cursor
+- fr sections.commonMistakes.items.3: translation of mistake 4 rewritten
+- fr sections.commonMistakes.items.4: training cutoff and "last 6 months" framing
+- fr sections.commonMistakes.items.5: translation of mistake 6 rewritten
+- fr sections.commonMistakes.items.6: translation of mistake 7 rewritten
+- fr sections.sources.items.0: generic Ollama library link replaced by the tags page
+- fr sections.sources.items.1: Continue.dev docs (discontinued) replaced by the model card
+- fr sections.sources.items.2: Aider homepage replaced by the Ollama FAQ
+- fr sections.sources.items.3: list reordered; DevDocs repository still cited further down
+- fr sections.sources.items.4: Stack Exchange archive source replaced; Kiwix files now cited
+- fr sections.faq.faqs.0.a: 18 / 3 / 5 / 8 GB breakdown wrong
+- fr sections.faq.faqs.2.a: translation of the Git answer rewritten; same advice
+- fr sections.faq.faqs.3.a: recommended Continue.dev; unsourced 30-day licence figure
+- fr sections.faq.faqs.4.a: translation of the clone answer rewritten; same commands
+- fr sections.faq.faqs.5.a: "easiest platform" superlative and long unverified detail
+- fr sections.faq.faqs.6.q: question retranslated
+- fr sections.faq.faqs.6.a: "monthly refresh is typical" unsupported; adds copying the models folder
+- fr sections.faq.faqs.7.a: translation of the team-cache answer rewritten
+- fr sections.faq.faqs.8.a: anecdotal 400-800 ms in-flight latency without source
+- fr sections.faq.faqs.9.a: claimed local is faster than cloud with unsourced Copilot latency
+- fr sections.relatedReading.items.0: translation of the link note rewritten; same link
+- fr sections.relatedReading.items.1: translation of the link note rewritten; same link
+- fr sections.relatedReading.items.2: promised HumanEval+ scores not verified
+- fr sections.relatedReading.items.5: translation of the link note rewritten; same link
+- ja dateModified: old date 2026-11-06 replaced by the refresh date
+- ja last_full_refresh: old 2026-08-27 replaced by the refresh date
+- ja next_refresh_due: moved to six months after this refresh
+- ja seoTitle: rewritten for the current title budget and wording
+- ja intro: named Continue.dev (final release June 2026) and a "training cutoff" Qwen does not publish
+- ja metaDescription: old stack wording and "zero network" claim; rewritten to the budget
+- ja twitterDescription: listed discontinued Continue.dev
+- ja current_models_mentioned.2: list reordered to match the body
+- ja current_models_mentioned.3: list reordered to match the body
+- ja current_models_mentioned.4: nomic-embed-text is not discussed in the body
+- ja current_hardware_mentioned.0: "Apple M5" does not say which chip offers 64 GB (M5 Pro/Max)
+- ja current_hardware_mentioned.1: same list, chip named exactly
+- ja current_hardware_mentioned.2: M4 36 GB no longer discussed as a current option
+- ja current_hardware_mentioned.4: RTX 4070 Laptop 8 GB is not discussed in the body
+- ja audience: machine-translation wording, rewritten with the same meaning
+- ja readTime: unit wording corrected
+- ja leadAnswerBlock: said 18 GB and a 16 GB VRAM floor for a 19 GB model, unsourced doc sizes, too long
+- ja quickAnswerTop.ja.question: translation of the question smoothed
+- ja quickAnswerTop.ja.answer: named no maintained tool; claimed autocomplete with no network calls and Google-speed search; flight-test sentence kept
+- ja quickAnswerTop.ja.bullets.0: recommended discontinued Continue.dev
+- ja quickAnswerTop.ja.bullets.1: 18 GB / 5 GB docs / 8 GB dump figures wrong (Kiwix file about 107 GB)
+- ja quickAnswerTop.ja.bullets.2: "M series" and no-paging claim; 64 GB chips now named
+- ja quickAnswerTop.ja.bullets.3: spoke of a training cutoff; replaced by what really breaks, in training-data wording
+- ja quickAnswerTop.ja.bullets.4: Devdocs "sync" wording replaced by concrete steps
+- ja quickAnswerTop.ja.updatedDate: date of this refresh
+- ja toc.0.label: literal translation of the label
+- ja toc.1.label: literal translation of "Quick Facts"
+- ja toc.2.label: label aligned with the section heading
+- ja toc.3.label: label translation corrected
+- ja toc.5.label: heading claimed M5 memory "wins" without a source
+- ja toc.6.label: ungrammatical label corrected
+- ja toc.7.label: label aligned with the section heading
+- ja toc.11.label: label aligned with the new heading
+- ja toc.12.label: ungrammatical label corrected
+- ja toc.17.label: label aligned with the section heading
+- ja gammaEmbedUrl: deck restored at the same address in this run
+- ja gammaDescription: restored with 8 mistakes, correct models and no "6-step" count
+- ja sections.tldr.items.0: translation of the five-components line rewritten
+- ja sections.tldr.items.1: 18 / 3 / 8 GB sizes were wrong
+- ja sections.tldr.items.2: 16 GB VRAM cannot hold a 19 GB model; floor is 24 GB
+- ja sections.tldr.items.3: claimed no telemetry; Cline sends telemetry by default and Continue.dev is final
+- ja sections.tldr.items.4: training cutoff wording; Qwen publishes none
+- ja sections.tldr.items.5: translation of the flight-test summary rewritten; same results
+- ja sections.quickFacts.title: literal translation of the heading
+- ja sections.quickFacts.items.0: listed Continue.dev and an unnamed 7B
+- ja sections.quickFacts.items.1: left out that the Stack Overflow archive adds about 107 GB
+- ja sections.quickFacts.items.2: named an M5 64 GB without the Pro/Max chip
+- ja sections.quickFacts.items.3: claimed identical online and offline quality, unsupported
+- ja sections.quickFacts.items.4: unsourced comparison with a Copilot round trip; measured figure kept
+- ja sections.quickFacts.items.5: "all open source" was wrong: Codestral is non-commercial
+- ja sections.quickFacts.items.6: update line retranslated; "stays current" wording corrected to stays unchanged
+- ja sections.offlineStack.title: heading retranslated
+- ja sections.offlineStack.content: translation of the section lead rewritten
+- ja sections.offlineStack.snippetBlocks.0.text: tool wording aligned with the new stack
+- ja sections.offlineStack.snippetBlocks.1.text: translation of the plain-terms box rewritten
+- ja sections.offlineStack.rows.0.オフライン置換: named discontinued Continue.dev
+- ja sections.offlineStack.rows.0.キャッシュサイズ: 18 GB was wrong (19 GB)
+- ja sections.offlineStack.rows.1.オフライン置換: reworded with the current offline docs tools
+- ja sections.offlineStack.rows.1.キャッシュサイズ: 3-5 GB had no source
+- ja sections.offlineStack.rows.2.オフライン置換: reworded to the Kiwix offline file
+- ja sections.offlineStack.rows.2.キャッシュサイズ: 8 GB was wrong (about 107 GB)
+- ja sections.offlineStack.callouts.0.text: recommended Continue.dev
+- ja sections.flightTest.title: literal translation of the heading rewritten
+- ja sections.flightTest.content.0: adds that Continue.dev has since shipped its final release; the test account is unchanged
+- ja sections.flightTest.content.1: machine translation of the prompting tip rewritten; same link
+- ja sections.flightTest.items.0: broken translation of hour 1 rewritten; same events and figures
+- ja sections.flightTest.items.1: broken translation of hour 3 rewritten; same events and figures
+- ja sections.flightTest.items.2: garbled hour 5 (contained Cyrillic letters); same events and figures
+- ja sections.flightTest.items.3: broken translation of hour 6 rewritten; same events and figures
+- ja sections.flightTest.items.4: model cutoff "October 2025" is not published; flight account kept
+- ja sections.flightTest.items.5: translation of hour 11 rewritten; 423 tests and 4.7 s unchanged
+- ja sections.flightTest.items.6: broken translation of hour 13 rewritten; 17 commits unchanged
+- ja sections.flightTest.items.7: translation of the net result rewritten; same figures
+- ja sections.flightTest.callouts.0.text: translation of the rehearsal tip rewritten
+- ja sections.preFlightChecklist.title: heading retranslated
+- ja sections.preFlightChecklist.content: translation of the checklist lead rewritten
+- ja sections.preFlightChecklist.numberedItems.0: used a ":7b" tag that does not exist for qwen3-coder
+- ja sections.preFlightChecklist.numberedItems.1: Continue.dev config steps for a discontinued tool; now Cline or Aider
+- ja sections.preFlightChecklist.numberedItems.2: translation of the cache step rewritten
+- ja sections.preFlightChecklist.numberedItems.3: translation of the trial-install step rewritten
+- ja sections.preFlightChecklist.numberedItems.4: translation of the clone step rewritten
+- ja sections.preFlightChecklist.numberedItems.5: unverified DevDocs menu path replaced
+- ja sections.preFlightChecklist.numberedItems.6: translation of the Docker step rewritten
+- ja sections.preFlightChecklist.numberedItems.7: translation of the test-run step rewritten
+- ja sections.preFlightChecklist.numberedItems.8: translation of the disconnect test rewritten
+- ja sections.preFlightChecklist.numberedItems.9: translation of the charging step rewritten
+- ja sections.preFlightChecklist.callouts.0.text: translation of the script tip rewritten
+- ja sections.hardware.title: claimed one laptop "wins" without source
+- ja sections.hardware.content: "most powerful machine" superlative without source
+- ja sections.hardware.items.0: 18 GB and unsourced 5-10 s model swap time
+- ja sections.hardware.items.1: Chromium/sandbox example simplified; fit statement kept
+- ja sections.hardware.items.2: 6-8 h battery and 3x efficiency claims had no source
+- ja sections.hardware.items.3: "no fan noise, runs passively" is false under load
+- ja sections.hardware.items.4: unsourced Razer Blade speed and 2 h battery figures
+- ja sections.hardware.items.5: translation of the laptop-guide pointer rewritten; same link
+- ja sections.hardware.callouts.0.text: claimed the 7B reaches 80-85% of 30B quality, unsourced
+- ja sections.modelChoice.title: heading retranslated
+- ja sections.modelChoice.content: "three options in August 2026" month snapshot and stale count
+- ja sections.modelChoice.items.0: 18 GB, 32K context and "best in class" unsupported; 19 GB and 256K verified
+- ja sections.modelChoice.items.1: unsourced "80-85% of 30B quality"
+- ja sections.modelChoice.items.2: DeepSeek-V3 as a 25 GB laptop model is wrong (404 GB)
+- ja sections.modelChoice.items.3: left out the Mistral Non-Production License
+- ja sections.modelChoice.items.4: said the skipped models fail "obviously"; hedged to "tend to struggle"
+- ja sections.modelChoice.items.5: promised per-language HumanEval+ scores not verified on the linked page
+- ja sections.dependencyCache.title: heading retranslated
+- ja sections.dependencyCache.content: translation of the section lead rewritten
+- ja sections.dependencyCache.items.0: translation of the npm item rewritten; same commands
+- ja sections.dependencyCache.items.1: translation of the pip item rewritten; same commands
+- ja sections.dependencyCache.items.2: "builds offline forever" absolute; cargo steps restated
+- ja sections.dependencyCache.items.3: translation of the go item rewritten; same commands
+- ja sections.dependencyCache.items.4: translation of the pnpm/yarn item rewritten
+- ja sections.dependencyCache.items.5: translation of the system-package item rewritten
+- ja sections.dependencyCache.callouts.0.text: translation of the cache tip rewritten
+- ja sections.offlineDocs.title: heading retranslated
+- ja sections.offlineDocs.content: "about 95% of what you would search" unsourced
+- ja sections.offlineDocs.items.0: unsourced size and language count; "works forever" absolute
+- ja sections.offlineDocs.items.1: unsourced 5 GB; Zeal platforms corrected
+- ja sections.offlineDocs.items.2: 8 GB torrent dump figure wrong; replaced by the Kiwix file
+- ja sections.offlineDocs.items.3: translation of the project-docs item rewritten
+- ja sections.offlineDocs.items.4: unverified library list simplified
+- ja sections.offlineDocs.callouts.0.text: translation of the dump-quality note rewritten
+- ja sections.localSearch.content: "as fast as Google" comparison removed
+- ja sections.localSearch.items.0: unsourced 10-50x speed figure
+- ja sections.localSearch.items.1: broken translation of the rga item rewritten
+- ja sections.localSearch.items.2: translation of use case 1 rewritten
+- ja sections.localSearch.items.3: unsourced 2 min to 200 ms figures
+- ja sections.localSearch.items.4: needed Elasticsearch over the old dump; now Kiwix search
+- ja sections.localSearch.items.5: built on Continue.dev Cmd+L and an unsourced 1-2 s
+- ja sections.ide.title: heading retranslated
+- ja sections.ide.content: reworded; "AI tooling" framing kept in current terms
+- ja sections.ide.items.0: recommended Continue.dev; stated Cursor/Copilot behaviour without current facts
+- ja sections.ide.items.1: unsourced 30-day licence ping and Continue.dev JetBrains parity
+- ja sections.ide.items.2: "by design, no telemetry" absolute removed
+- ja sections.ide.items.3: "by design" absolute removed; pairing advice kept
+- ja sections.ide.items.4: told readers to install Continue.dev inside Cursor; product since renamed
+- ja sections.ide.items.5: translation of the comparison pointer rewritten; same link
+- ja sections.ide.callouts.0.text: preferred Continue.dev over Cline; maintenance caveat for Aider added
+- ja sections.whatBreaks.title: heading retranslated
+- ja sections.whatBreaks.content: "genuinely robust, five things" count and overclaim
+- ja sections.whatBreaks.items.0: translation rewritten (old text garbled "stretch goals")
+- ja sections.whatBreaks.items.1: invented cutoff and release dates for Qwen3-Coder
+- ja sections.whatBreaks.items.2: translation of the OAuth item rewritten; same advice
+- ja sections.whatBreaks.items.3: translation of the remote-test item rewritten; same advice
+- ja sections.whatBreaks.items.4: translation of the asset item rewritten; same advice
+- ja sections.whatBreaks.items.5: unsourced 80-90% accuracy figure
+- ja sections.updates.title: heading retranslated
+- ja sections.updates.content: translation of the section lead rewritten
+- ja sections.updates.items.0: "ollama tag" is not an Ollama command; "ollama cp" is
+- ja sections.updates.items.1: translation of the package-update item rewritten
+- ja sections.updates.items.2: claimed DevDocs auto-updates by default with an unverified menu path
+- ja sections.updates.items.3: claimed quarterly Stack Exchange dumps; Kiwix rebuilds irregularly
+- ja sections.updates.items.4: cadence tied to the quarterly-dump claim
+- ja sections.updates.callouts.0.text: named Devdocs routine and "no degradation" promise
+- ja sections.teamCache.title: heading retranslated
+- ja sections.teamCache.content: translation of the section lead rewritten
+- ja sections.teamCache.items.0: reworded; registry command kept
+- ja sections.teamCache.items.1: pointed at Continue.dev config; adds that Ollama has no authentication
+- ja sections.teamCache.items.2: translation of the shared-docs item rewritten
+- ja sections.teamCache.items.3: translation of the Git item rewritten
+- ja sections.teamCache.items.4: translation of the container item rewritten
+- ja sections.teamCache.items.5: unsourced "250 GB a month" and 60-to-5-minute business case
+- ja sections.commonMistakes.title: heading retranslated
+- ja sections.commonMistakes.items.0: translation of mistake 1 rewritten
+- ja sections.commonMistakes.items.1: translation of mistake 2 rewritten
+- ja sections.commonMistakes.items.2: told readers to install Continue.dev inside Cursor
+- ja sections.commonMistakes.items.3: translation of mistake 4 rewritten
+- ja sections.commonMistakes.items.4: training cutoff and "last 6 months" framing
+- ja sections.commonMistakes.items.5: translation of mistake 6 rewritten
+- ja sections.commonMistakes.items.6: translation of mistake 7 rewritten
+- ja sections.sources.items.0: generic Ollama library link replaced by the tags page
+- ja sections.sources.items.1: Continue.dev docs (discontinued) replaced by the model card
+- ja sections.sources.items.2: Aider homepage replaced by the Ollama FAQ
+- ja sections.sources.items.3: list reordered; DevDocs repository still cited further down
+- ja sections.sources.items.4: Stack Exchange archive source replaced; Kiwix files now cited
+- ja sections.faq.faqs.0.q: question retranslated
+- ja sections.faq.faqs.0.a: 18 / 3 / 5 / 8 GB breakdown wrong
+- ja sections.faq.faqs.1.q: question retranslated
+- ja sections.faq.faqs.1.a: translation of the npm answer rewritten; same advice
+- ja sections.faq.faqs.2.q: question retranslated
+- ja sections.faq.faqs.2.a: translation of the Git answer rewritten; same advice
+- ja sections.faq.faqs.3.q: question retranslated
+- ja sections.faq.faqs.3.a: recommended Continue.dev; unsourced 30-day licence figure
+- ja sections.faq.faqs.4.q: question retranslated
+- ja sections.faq.faqs.4.a: translation of the clone answer rewritten; same commands
+- ja sections.faq.faqs.5.q: question retranslated
+- ja sections.faq.faqs.5.a: "easiest platform" superlative and long unverified detail
+- ja sections.faq.faqs.6.q: question retranslated
+- ja sections.faq.faqs.6.a: "monthly refresh is typical" unsupported; adds copying the models folder
+- ja sections.faq.faqs.7.q: question retranslated
+- ja sections.faq.faqs.7.a: translation of the team-cache answer rewritten
+- ja sections.faq.faqs.8.q: question retranslated
+- ja sections.faq.faqs.8.a: anecdotal 400-800 ms in-flight latency without source
+- ja sections.faq.faqs.9.q: question retranslated
+- ja sections.faq.faqs.9.a: claimed local is faster than cloud with unsourced Copilot latency
+- ja sections.relatedReading.title: heading retranslated
+- ja sections.relatedReading.items.0: translation of the link note rewritten; same link
+- ja sections.relatedReading.items.1: translation of the link note rewritten; same link
+- ja sections.relatedReading.items.2: promised HumanEval+ scores not verified
+- ja sections.relatedReading.items.3: translation of the link note rewritten; same link
+- ja sections.relatedReading.items.4: translation of the link note rewritten; same link
+- ja sections.relatedReading.items.5: translation of the link note rewritten; same link
+- ja sections.relatedReading.items.6: translation of the link note rewritten; same link
+- zh dateModified: old date 2026-11-06 replaced by the refresh date
+- zh last_full_refresh: old 2026-08-27 replaced by the refresh date
+- zh next_refresh_due: moved to six months after this refresh
+- zh seoTitle: rewritten for the current title budget and wording
+- zh intro: named Continue.dev (final release June 2026) and a "training cutoff" Qwen does not publish
+- zh metaDescription: old stack wording and "zero network" claim; rewritten to the budget
+- zh twitterDescription: listed discontinued Continue.dev
+- zh current_models_mentioned.2: list reordered to match the body
+- zh current_models_mentioned.3: list reordered to match the body
+- zh current_models_mentioned.4: nomic-embed-text is not discussed in the body
+- zh current_hardware_mentioned.0: "Apple M5" does not say which chip offers 64 GB (M5 Pro/Max)
+- zh current_hardware_mentioned.1: same list, chip named exactly
+- zh current_hardware_mentioned.2: M4 36 GB no longer discussed as a current option
+- zh current_hardware_mentioned.4: RTX 4070 Laptop 8 GB is not discussed in the body
+- zh audience: machine-translation wording, rewritten with the same meaning
+- zh readTime: unit wording corrected
+- zh leadAnswerBlock: said 18 GB and a 16 GB VRAM floor for a 19 GB model, unsourced doc sizes, too long
+- zh quickAnswerTop.zh.question: translation of the question smoothed
+- zh quickAnswerTop.zh.answer: named no maintained tool; claimed autocomplete with no network calls and Google-speed search; flight-test sentence kept
+- zh quickAnswerTop.zh.bullets.0: recommended discontinued Continue.dev
+- zh quickAnswerTop.zh.bullets.1: 18 GB / 5 GB docs / 8 GB dump figures wrong (Kiwix file about 107 GB)
+- zh quickAnswerTop.zh.bullets.2: "M series" and no-paging claim; 64 GB chips now named
+- zh quickAnswerTop.zh.bullets.3: spoke of a training cutoff; replaced by what really breaks, in training-data wording
+- zh quickAnswerTop.zh.bullets.4: Devdocs "sync" wording replaced by concrete steps
+- zh quickAnswerTop.zh.updatedDate: date of this refresh
+- zh toc.4.label: label aligned with the section heading
+- zh toc.5.label: heading claimed M5 memory "wins" without a source
+- zh gammaEmbedUrl: deck restored at the same address in this run
+- zh gammaDescription: restored with 8 mistakes, correct models and no "6-step" count
+- zh sections.tldr.items.0: translation of the five-components line rewritten
+- zh sections.tldr.items.1: 18 / 3 / 8 GB sizes were wrong
+- zh sections.tldr.items.2: 16 GB VRAM cannot hold a 19 GB model; floor is 24 GB
+- zh sections.tldr.items.3: claimed no telemetry; Cline sends telemetry by default and Continue.dev is final
+- zh sections.tldr.items.4: training cutoff wording; Qwen publishes none
+- zh sections.tldr.items.5: translation of the flight-test summary rewritten; same results
+- zh sections.quickFacts.items.0: listed Continue.dev and an unnamed 7B
+- zh sections.quickFacts.items.1: left out that the Stack Overflow archive adds about 107 GB
+- zh sections.quickFacts.items.2: named an M5 64 GB without the Pro/Max chip
+- zh sections.quickFacts.items.3: claimed identical online and offline quality, unsupported
+- zh sections.quickFacts.items.4: unsourced comparison with a Copilot round trip; measured figure kept
+- zh sections.quickFacts.items.5: "all open source" was wrong: Codestral is non-commercial
+- zh sections.quickFacts.items.6: update line retranslated; "stays current" wording corrected to stays unchanged
+- zh sections.offlineStack.content: translation of the section lead rewritten
+- zh sections.offlineStack.snippetBlocks.0.text: tool wording aligned with the new stack
+- zh sections.offlineStack.snippetBlocks.1.text: translation of the plain-terms box rewritten
+- zh sections.offlineStack.rows.0.离线替换: named discontinued Continue.dev
+- zh sections.offlineStack.rows.0.缓存大小: 18 GB was wrong (19 GB)
+- zh sections.offlineStack.rows.1.离线替换: reworded with the current offline docs tools
+- zh sections.offlineStack.rows.1.缓存大小: 3-5 GB had no source
+- zh sections.offlineStack.rows.2.离线替换: reworded to the Kiwix offline file
+- zh sections.offlineStack.rows.2.缓存大小: 8 GB was wrong (about 107 GB)
+- zh sections.offlineStack.callouts.0.text: recommended Continue.dev
+- zh sections.flightTest.title: literal translation of the heading rewritten
+- zh sections.flightTest.content.0: adds that Continue.dev has since shipped its final release; the test account is unchanged
+- zh sections.flightTest.content.1: machine translation of the prompting tip rewritten; same link
+- zh sections.flightTest.items.0: broken translation of hour 1 rewritten; same events and figures
+- zh sections.flightTest.items.1: broken translation of hour 3 rewritten; same events and figures
+- zh sections.flightTest.items.2: broken translation of hour 5 rewritten; same events and figures
+- zh sections.flightTest.items.3: broken translation of hour 6 rewritten; same events and figures
+- zh sections.flightTest.items.4: model cutoff "October 2025" is not published; flight account kept
+- zh sections.flightTest.items.5: translation of hour 11 rewritten; 423 tests and 4.7 s unchanged
+- zh sections.flightTest.items.6: broken translation of hour 13 rewritten; 17 commits unchanged
+- zh sections.flightTest.items.7: translation of the net result rewritten; same figures
+- zh sections.flightTest.callouts.0.text: translation of the rehearsal tip rewritten
+- zh sections.preFlightChecklist.title: heading retranslated
+- zh sections.preFlightChecklist.content: translation of the checklist lead rewritten
+- zh sections.preFlightChecklist.numberedItems.0: used a ":7b" tag that does not exist for qwen3-coder
+- zh sections.preFlightChecklist.numberedItems.1: Continue.dev config steps for a discontinued tool; now Cline or Aider
+- zh sections.preFlightChecklist.numberedItems.2: translation of the cache step rewritten
+- zh sections.preFlightChecklist.numberedItems.3: translation of the trial-install step rewritten
+- zh sections.preFlightChecklist.numberedItems.4: translation of the clone step rewritten
+- zh sections.preFlightChecklist.numberedItems.5: unverified DevDocs menu path replaced
+- zh sections.preFlightChecklist.numberedItems.6: translation of the Docker step rewritten
+- zh sections.preFlightChecklist.numberedItems.7: translation of the test-run step rewritten
+- zh sections.preFlightChecklist.numberedItems.8: translation of the disconnect test rewritten
+- zh sections.preFlightChecklist.numberedItems.9: translation of the charging step rewritten
+- zh sections.preFlightChecklist.callouts.0.text: translation of the script tip rewritten
+- zh sections.hardware.title: claimed one laptop "wins" without source
+- zh sections.hardware.content: "most powerful machine" superlative without source
+- zh sections.hardware.items.0: 18 GB and unsourced 5-10 s model swap time
+- zh sections.hardware.items.1: Chromium/sandbox example simplified; fit statement kept
+- zh sections.hardware.items.2: 6-8 h battery and 3x efficiency claims had no source
+- zh sections.hardware.items.3: "no fan noise, runs passively" is false under load
+- zh sections.hardware.items.4: unsourced Razer Blade speed and 2 h battery figures
+- zh sections.hardware.items.5: translation of the laptop-guide pointer rewritten; same link
+- zh sections.hardware.callouts.0.text: claimed the 7B reaches 80-85% of 30B quality, unsourced
+- zh sections.modelChoice.title: heading retranslated
+- zh sections.modelChoice.content: "three options in August 2026" month snapshot and stale count
+- zh sections.modelChoice.items.0: 18 GB, 32K context and "best in class" unsupported; 19 GB and 256K verified
+- zh sections.modelChoice.items.1: unsourced "80-85% of 30B quality"
+- zh sections.modelChoice.items.2: DeepSeek-V3 as a 25 GB laptop model is wrong (404 GB)
+- zh sections.modelChoice.items.3: left out the Mistral Non-Production License
+- zh sections.modelChoice.items.4: said the skipped models fail "obviously"; hedged to "tend to struggle"
+- zh sections.modelChoice.items.5: promised per-language HumanEval+ scores not verified on the linked page
+- zh sections.dependencyCache.title: heading retranslated
+- zh sections.dependencyCache.content: translation of the section lead rewritten
+- zh sections.dependencyCache.items.0: translation of the npm item rewritten; same commands
+- zh sections.dependencyCache.items.1: translation of the pip item rewritten; same commands
+- zh sections.dependencyCache.items.2: "builds offline forever" absolute; cargo steps restated
+- zh sections.dependencyCache.items.3: translation of the go item rewritten; same commands
+- zh sections.dependencyCache.items.4: translation of the pnpm/yarn item rewritten
+- zh sections.dependencyCache.items.5: translation of the system-package item rewritten
+- zh sections.dependencyCache.callouts.0.text: translation of the cache tip rewritten
+- zh sections.offlineDocs.title: heading retranslated
+- zh sections.offlineDocs.content: "about 95% of what you would search" unsourced
+- zh sections.offlineDocs.items.0: unsourced size and language count; "works forever" absolute
+- zh sections.offlineDocs.items.1: unsourced 5 GB; Zeal platforms corrected
+- zh sections.offlineDocs.items.2: 8 GB torrent dump figure wrong; replaced by the Kiwix file
+- zh sections.offlineDocs.items.3: translation of the project-docs item rewritten
+- zh sections.offlineDocs.items.4: unverified library list simplified
+- zh sections.offlineDocs.callouts.0.text: translation of the dump-quality note rewritten
+- zh sections.localSearch.content: "as fast as Google" comparison removed
+- zh sections.localSearch.items.0: unsourced 10-50x speed figure
+- zh sections.localSearch.items.1: broken translation of the rga item rewritten
+- zh sections.localSearch.items.2: translation of use case 1 rewritten
+- zh sections.localSearch.items.3: unsourced 2 min to 200 ms figures
+- zh sections.localSearch.items.4: needed Elasticsearch over the old dump; now Kiwix search
+- zh sections.localSearch.items.5: built on Continue.dev Cmd+L and an unsourced 1-2 s
+- zh sections.ide.title: heading retranslated
+- zh sections.ide.content: reworded; "AI tooling" framing kept in current terms
+- zh sections.ide.items.0: recommended Continue.dev; stated Cursor/Copilot behaviour without current facts
+- zh sections.ide.items.1: unsourced 30-day licence ping and Continue.dev JetBrains parity
+- zh sections.ide.items.2: "by design, no telemetry" absolute removed
+- zh sections.ide.items.3: "by design" absolute removed; pairing advice kept
+- zh sections.ide.items.4: told readers to install Continue.dev inside Cursor; product since renamed
+- zh sections.ide.items.5: translation of the comparison pointer rewritten; same link
+- zh sections.ide.callouts.0.text: preferred Continue.dev over Cline; maintenance caveat for Aider added
+- zh sections.whatBreaks.title: heading retranslated
+- zh sections.whatBreaks.content: "genuinely robust, five things" count and overclaim
+- zh sections.whatBreaks.items.0: translation rewritten (old text garbled "stretch goals")
+- zh sections.whatBreaks.items.1: invented cutoff and release dates for Qwen3-Coder
+- zh sections.whatBreaks.items.2: translation of the OAuth item rewritten; same advice
+- zh sections.whatBreaks.items.3: translation of the remote-test item rewritten; same advice
+- zh sections.whatBreaks.items.4: translation of the asset item rewritten; same advice
+- zh sections.whatBreaks.items.5: unsourced 80-90% accuracy figure
+- zh sections.updates.content: translation of the section lead rewritten
+- zh sections.updates.items.0: "ollama tag" is not an Ollama command; "ollama cp" is
+- zh sections.updates.items.1: translation of the package-update item rewritten
+- zh sections.updates.items.2: claimed DevDocs auto-updates by default with an unverified menu path
+- zh sections.updates.items.3: claimed quarterly Stack Exchange dumps; Kiwix rebuilds irregularly
+- zh sections.updates.items.4: cadence tied to the quarterly-dump claim
+- zh sections.teamCache.content: translation of the section lead rewritten
+- zh sections.teamCache.items.0: reworded; registry command kept
+- zh sections.teamCache.items.1: pointed at Continue.dev config; adds that Ollama has no authentication
+- zh sections.teamCache.items.2: translation of the shared-docs item rewritten
+- zh sections.teamCache.items.3: translation of the Git item rewritten
+- zh sections.teamCache.items.4: translation of the container item rewritten
+- zh sections.teamCache.items.5: unsourced "250 GB a month" and 60-to-5-minute business case
+- zh sections.commonMistakes.title: heading retranslated
+- zh sections.commonMistakes.items.0: old line said "within less than 24 hours" (wrong meaning)
+- zh sections.commonMistakes.items.1: translation of mistake 2 rewritten
+- zh sections.commonMistakes.items.2: told readers to install Continue.dev inside Cursor
+- zh sections.commonMistakes.items.3: translation of mistake 4 rewritten
+- zh sections.commonMistakes.items.4: training cutoff and "last 6 months" framing
+- zh sections.commonMistakes.items.5: translation of mistake 6 rewritten
+- zh sections.commonMistakes.items.6: translation of mistake 7 rewritten
+- zh sections.sources.items.0: generic Ollama library link replaced by the tags page
+- zh sections.sources.items.1: Continue.dev docs (discontinued) replaced by the model card
+- zh sections.sources.items.2: Aider homepage replaced by the Ollama FAQ
+- zh sections.sources.items.3: list reordered; DevDocs repository still cited further down
+- zh sections.sources.items.4: Stack Exchange archive source replaced; Kiwix files now cited
+- zh sections.faq.faqs.0.q: question retranslated
+- zh sections.faq.faqs.0.a: 18 / 3 / 5 / 8 GB breakdown wrong
+- zh sections.faq.faqs.1.q: question retranslated
+- zh sections.faq.faqs.1.a: translation of the npm answer rewritten; same advice
+- zh sections.faq.faqs.2.q: question retranslated
+- zh sections.faq.faqs.2.a: translation of the Git answer rewritten; same advice
+- zh sections.faq.faqs.3.q: question retranslated
+- zh sections.faq.faqs.3.a: recommended Continue.dev; unsourced 30-day licence figure
+- zh sections.faq.faqs.4.q: question retranslated
+- zh sections.faq.faqs.4.a: translation of the clone answer rewritten; same commands
+- zh sections.faq.faqs.5.q: question retranslated
+- zh sections.faq.faqs.5.a: "easiest platform" superlative and long unverified detail
+- zh sections.faq.faqs.6.q: question retranslated
+- zh sections.faq.faqs.6.a: "monthly refresh is typical" unsupported; adds copying the models folder
+- zh sections.faq.faqs.7.q: question retranslated
+- zh sections.faq.faqs.7.a: translation of the team-cache answer rewritten
+- zh sections.faq.faqs.8.q: question retranslated
+- zh sections.faq.faqs.8.a: anecdotal 400-800 ms in-flight latency without source
+- zh sections.faq.faqs.9.q: question retranslated
+- zh sections.faq.faqs.9.a: claimed local is faster than cloud with unsourced Copilot latency
+- zh sections.relatedReading.items.0: translation of the link note rewritten; same link
+- zh sections.relatedReading.items.1: translation of the link note rewritten; same link
+- zh sections.relatedReading.items.2: promised HumanEval+ scores not verified
+- zh sections.relatedReading.items.3: translation of the link note rewritten; same link
+- zh sections.relatedReading.items.4: translation of the link note rewritten; same link
+- zh sections.relatedReading.items.5: translation of the link note rewritten; same link
+- zh sections.relatedReading.items.6: translation of the link note rewritten; same link
+- ar dateModified: old date 2026-11-06 replaced by the refresh date
+- ar last_full_refresh: old 2026-08-27 replaced by the refresh date
+- ar next_refresh_due: moved to six months after this refresh
+- ar seoTitle: rewritten for the current title budget and wording
+- ar intro: named Continue.dev (final release June 2026) and a "training cutoff" Qwen does not publish
+- ar metaDescription: named Continue.dev and 18-era sizes; rewritten
+- ar twitterDescription: listed discontinued Continue.dev
+- ar current_models_mentioned.2: list reordered to match the body
+- ar current_models_mentioned.3: list reordered to match the body
+- ar current_models_mentioned.4: nomic-embed-text is not discussed in the body
+- ar current_hardware_mentioned.0: "Apple M5" does not say which chip offers 64 GB (M5 Pro/Max)
+- ar current_hardware_mentioned.1: same list, chip named exactly
+- ar current_hardware_mentioned.2: M4 36 GB no longer discussed as a current option
+- ar current_hardware_mentioned.4: RTX 4070 Laptop 8 GB is not discussed in the body
+- ar leadAnswerBlock: said 18 GB and a 16 GB VRAM floor for a 19 GB model, unsourced doc sizes, too long
+- ar quickAnswerTop.ar.answer: named no maintained tool; claimed autocomplete with no network calls and Google-speed search; flight-test sentence kept
+- ar quickAnswerTop.ar.bullets.0: recommended discontinued Continue.dev
+- ar quickAnswerTop.ar.bullets.1: 18 GB / 5 GB docs / 8 GB dump figures wrong (Kiwix file about 107 GB)
+- ar quickAnswerTop.ar.bullets.2: "M series" and no-paging claim; 64 GB chips now named
+- ar quickAnswerTop.ar.bullets.3: spoke of a training cutoff; replaced by what really breaks, in training-data wording
+- ar quickAnswerTop.ar.bullets.4: Devdocs "sync" wording replaced by concrete steps
+- ar quickAnswerTop.ar.updatedDate: date of this refresh
+- ar toc.5.label: heading claimed M5 memory "wins" without a source
+- ar gammaEmbedUrl: deck restored at the same address in this run
+- ar gammaDescription: restored with 8 mistakes, correct models and no "6-step" count
+- ar sections.tldr.items.1: 18 / 3 / 8 GB sizes were wrong
+- ar sections.tldr.items.2: 16 GB VRAM cannot hold a 19 GB model; floor is 24 GB
+- ar sections.tldr.items.3: claimed no telemetry; Cline sends telemetry by default and Continue.dev is final
+- ar sections.tldr.items.4: training cutoff wording; Qwen publishes none
+- ar sections.quickFacts.items.0: listed Continue.dev and an unnamed 7B
+- ar sections.quickFacts.items.1: left out that the Stack Overflow archive adds about 107 GB
+- ar sections.quickFacts.items.2: named an M5 64 GB without the Pro/Max chip
+- ar sections.quickFacts.items.3: claimed identical online and offline quality, unsupported
+- ar sections.quickFacts.items.4: unsourced comparison with a Copilot round trip; measured figure kept
+- ar sections.quickFacts.items.5: "all open source" was wrong: Codestral is non-commercial
+- ar sections.offlineStack.snippetBlocks.0.text: tool wording aligned with the new stack
+- ar sections.offlineStack.rows.0.البديل غير المتصل: named discontinued Continue.dev
+- ar sections.offlineStack.rows.0.حجم التخزين المؤقت: 18 GB was wrong (19 GB)
+- ar sections.offlineStack.rows.1.البديل غير المتصل: reworded with the current offline docs tools
+- ar sections.offlineStack.rows.1.حجم التخزين المؤقت: 3-5 GB had no source
+- ar sections.offlineStack.rows.2.البديل غير المتصل: reworded to the Kiwix offline file
+- ar sections.offlineStack.rows.2.حجم التخزين المؤقت: 8 GB was wrong (about 107 GB)
+- ar sections.offlineStack.callouts.0.text: recommended Continue.dev
+- ar sections.offlineStack.image: ar used the English diagram with 18 GB and Continue.dev; removed
+- ar sections.offlineStack.imageCaption: caption of the removed diagram with the same wrong figures
+- ar sections.flightTest.content.0: adds that Continue.dev has since shipped its final release; the test account is unchanged
+- ar sections.flightTest.items.4: model cutoff "October 2025" is not published; flight account kept
+- ar sections.preFlightChecklist.numberedItems.1: Continue.dev config steps for a discontinued tool; now Cline or Aider
+- ar sections.preFlightChecklist.numberedItems.5: unverified DevDocs menu path replaced
+- ar sections.preFlightChecklist.image: diagram showed the old checklist and 3-5 GB; removed
+- ar sections.preFlightChecklist.imageCaption: caption of the removed checklist diagram
+- ar sections.hardware.title: claimed one laptop "wins" without source
+- ar sections.hardware.content: "most powerful machine" superlative without source
+- ar sections.hardware.items.0: 18 GB and unsourced 5-10 s model swap time
+- ar sections.hardware.items.1: Chromium/sandbox example simplified; fit statement kept
+- ar sections.hardware.items.2: 6-8 h battery and 3x efficiency claims had no source
+- ar sections.hardware.items.3: "no fan noise, runs passively" is false under load
+- ar sections.hardware.items.4: unsourced Razer Blade speed and 2 h battery figures
+- ar sections.hardware.callouts.0.text: reworded; unsourced quality percentage (where present) removed
+- ar sections.hardware.image: diagram showed unsourced tok/s and battery hours; removed
+- ar sections.hardware.imageCaption: caption with unsourced 35-50 tok/s, 6-8 h and 2 h figures
+- ar sections.modelChoice.content: "three options in August 2026" month snapshot and stale count
+- ar sections.modelChoice.items.0: 18 GB, 32K context and "best in class" unsupported; 19 GB and 256K verified
+- ar sections.modelChoice.items.1: 7B entry reworded; keeps the 16 GB / 8 GB VRAM guidance
+- ar sections.modelChoice.items.2: DeepSeek-V3 as a 25 GB laptop model is wrong (404 GB)
+- ar sections.modelChoice.items.3: left out the Mistral Non-Production License
+- ar sections.modelChoice.items.5: promised per-language HumanEval+ scores not verified on the linked page
+- ar sections.modelChoice.image: diagram showed a 25 GB DeepSeek-V3 (Ollama lists 404 GB); removed
+- ar sections.modelChoice.imageCaption: caption repeated the 18 GB and 25 GB errors
+- ar sections.dependencyCache.items.2: "builds offline forever" absolute; cargo steps restated
+- ar sections.offlineDocs.content: "about 95% of what you would search" unsourced
+- ar sections.offlineDocs.items.0: unsourced size and language count; "works forever" absolute
+- ar sections.offlineDocs.items.1: unsourced 5 GB; Zeal platforms corrected
+- ar sections.offlineDocs.items.2: 8 GB torrent dump figure wrong; replaced by the Kiwix file
+- ar sections.offlineDocs.items.4: unverified library list simplified
+- ar sections.localSearch.content: "as fast as Google" comparison removed
+- ar sections.localSearch.items.0: unsourced 10-50x speed figure
+- ar sections.localSearch.items.3: unsourced 2 min to 200 ms figures
+- ar sections.localSearch.items.4: needed Elasticsearch over the old dump; now Kiwix search
+- ar sections.localSearch.items.5: built on Continue.dev Cmd+L and an unsourced 1-2 s
+- ar sections.ide.content: reworded; "AI tooling" framing kept in current terms
+- ar sections.ide.items.0: recommended Continue.dev; stated Cursor/Copilot behaviour without current facts
+- ar sections.ide.items.1: unsourced 30-day licence ping and Continue.dev JetBrains parity
+- ar sections.ide.items.2: "by design, no telemetry" absolute removed
+- ar sections.ide.items.3: "by design" absolute removed; pairing advice kept
+- ar sections.ide.items.4: told readers to install Continue.dev inside Cursor; product since renamed
+- ar sections.ide.callouts.0.text: preferred Continue.dev over Cline; maintenance caveat for Aider added
+- ar sections.whatBreaks.content: "genuinely robust, five things" count and overclaim
+- ar sections.whatBreaks.items.1: invented cutoff and release dates for Qwen3-Coder
+- ar sections.whatBreaks.items.5: unsourced 80-90% accuracy figure
+- ar sections.whatBreaks.image: diagram repeated the "cutoff" framing; removed
+- ar sections.whatBreaks.imageCaption: caption of the removed diagram
+- ar sections.updates.items.0: "ollama tag" is not an Ollama command; "ollama cp" is
+- ar sections.updates.items.2: claimed DevDocs auto-updates by default with an unverified menu path
+- ar sections.updates.items.3: claimed quarterly Stack Exchange dumps; Kiwix rebuilds irregularly
+- ar sections.updates.items.4: cadence tied to the quarterly-dump claim
+- ar sections.updates.callouts.0.text: named Devdocs routine and "no degradation" promise
+- ar sections.teamCache.items.0: registry command was mangled into a markdown link
+- ar sections.teamCache.items.1: pointed at Continue.dev config; adds that Ollama has no authentication
+- ar sections.teamCache.items.5: unsourced "250 GB a month" and 60-to-5-minute business case
+- ar sections.commonMistakes.items.2: told readers to install Continue.dev inside Cursor
+- ar sections.commonMistakes.items.4: training cutoff and "last 6 months" framing
+- ar sections.sources.items.0: generic Ollama library link replaced by the tags page
+- ar sections.sources.items.1: Continue.dev docs (discontinued) replaced by the model card
+- ar sections.sources.items.2: Aider homepage replaced by the Ollama FAQ
+- ar sections.sources.items.3: list reordered; DevDocs repository still cited further down
+- ar sections.sources.items.4: Stack Exchange archive source replaced; Kiwix files now cited
+- ar sections.faq.faqs.0.a: 18 / 3 / 5 / 8 GB breakdown wrong
+- ar sections.faq.faqs.3.a: recommended Continue.dev; unsourced 30-day licence figure
+- ar sections.faq.faqs.5.a: "easiest platform" superlative and long unverified detail
+- ar sections.faq.faqs.6.a: "monthly refresh is typical" unsupported; adds copying the models folder
+- ar sections.faq.faqs.8.a: anecdotal 400-800 ms in-flight latency without source
+- ar sections.faq.faqs.9.a: claimed local is faster than cloud with unsourced Copilot latency
+- ar sections.relatedReading.items.2: promised HumanEval+ scores not verified
+- ko dateModified: old date 2026-11-06 replaced by the refresh date
+- ko last_full_refresh: old 2026-08-27 replaced by the refresh date
+- ko next_refresh_due: moved to six months after this refresh
+- ko seoTitle: rewritten for the current title budget and wording
+- ko intro: named Continue.dev (final release June 2026) and a "training cutoff" Qwen does not publish
+- ko metaDescription: claimed network "completely blocked"; rewritten
+- ko twitterDescription: listed discontinued Continue.dev
+- ko current_models_mentioned.2: list reordered to match the body
+- ko current_models_mentioned.3: list reordered to match the body
+- ko current_models_mentioned.4: nomic-embed-text is not discussed in the body
+- ko current_hardware_mentioned.0: "Apple M5" does not say which chip offers 64 GB (M5 Pro/Max)
+- ko current_hardware_mentioned.1: same list, chip named exactly
+- ko current_hardware_mentioned.2: M4 36 GB no longer discussed as a current option
+- ko current_hardware_mentioned.4: RTX 4070 Laptop 8 GB is not discussed in the body
+- ko leadAnswerBlock: said 18 GB and a 16 GB VRAM floor for a 19 GB model, unsourced doc sizes, too long
+- ko quickAnswerTop.ko.answer: named no maintained tool; claimed autocomplete with no network calls and Google-speed search; flight-test sentence kept
+- ko quickAnswerTop.ko.bullets.0: recommended discontinued Continue.dev
+- ko quickAnswerTop.ko.bullets.1: 18 GB / 5 GB docs / 8 GB dump figures wrong (Kiwix file about 107 GB)
+- ko quickAnswerTop.ko.bullets.2: "M series" and no-paging claim; 64 GB chips now named
+- ko quickAnswerTop.ko.bullets.3: spoke of a training cutoff; replaced by what really breaks, in training-data wording
+- ko quickAnswerTop.ko.bullets.4: Devdocs "sync" wording replaced by concrete steps
+- ko quickAnswerTop.ko.updatedDate: date of this refresh
+- ko toc.5.label: heading claimed M5 memory "wins" without a source
+- ko gammaEmbedUrl: deck restored at the same address in this run
+- ko gammaDescription: restored with 8 mistakes, correct models and no "6-step" count
+- ko sections.tldr.items.1: 18 / 3 / 8 GB sizes were wrong
+- ko sections.tldr.items.2: 16 GB VRAM cannot hold a 19 GB model; floor is 24 GB
+- ko sections.tldr.items.3: claimed no telemetry; Cline sends telemetry by default and Continue.dev is final
+- ko sections.tldr.items.4: training cutoff wording; Qwen publishes none
+- ko sections.quickFacts.items.0: listed Continue.dev and an unnamed 7B
+- ko sections.quickFacts.items.1: left out that the Stack Overflow archive adds about 107 GB
+- ko sections.quickFacts.items.2: named an M5 64 GB without the Pro/Max chip
+- ko sections.quickFacts.items.3: claimed identical online and offline quality, unsupported
+- ko sections.quickFacts.items.4: unsourced comparison with a Copilot round trip; measured figure kept
+- ko sections.quickFacts.items.5: "all open source" was wrong: Codestral is non-commercial
+- ko sections.offlineStack.snippetBlocks.0.text: tool wording aligned with the new stack
+- ko sections.offlineStack.rows.0.오프라인 대안: named discontinued Continue.dev
+- ko sections.offlineStack.rows.0.캐시 크기: 18 GB was wrong (19 GB)
+- ko sections.offlineStack.rows.1.오프라인 대안: reworded with the current offline docs tools
+- ko sections.offlineStack.rows.1.캐시 크기: 3-5 GB had no source
+- ko sections.offlineStack.rows.2.오프라인 대안: reworded to the Kiwix offline file
+- ko sections.offlineStack.rows.2.캐시 크기: 8 GB was wrong (about 107 GB)
+- ko sections.offlineStack.callouts.0.text: recommended Continue.dev
+- ko sections.offlineStack.image: ko used the Spanish diagram with wrong figures; removed
+- ko sections.offlineStack.imageCaption: caption of the removed diagram with the same wrong figures
+- ko sections.flightTest.content.0: adds that Continue.dev has since shipped its final release; the test account is unchanged
+- ko sections.flightTest.items.4: model cutoff "October 2025" is not published; flight account kept
+- ko sections.preFlightChecklist.numberedItems.1: Continue.dev config steps for a discontinued tool; now Cline or Aider
+- ko sections.preFlightChecklist.numberedItems.5: unverified DevDocs menu path replaced
+- ko sections.preFlightChecklist.image: diagram showed the old checklist and 3-5 GB; removed
+- ko sections.preFlightChecklist.imageCaption: caption of the removed checklist diagram
+- ko sections.hardware.title: claimed one laptop "wins" without source
+- ko sections.hardware.content: "most powerful machine" superlative without source
+- ko sections.hardware.items.0: 18 GB and unsourced 5-10 s model swap time
+- ko sections.hardware.items.1: Chromium/sandbox example simplified; fit statement kept
+- ko sections.hardware.items.2: 6-8 h battery and 3x efficiency claims had no source
+- ko sections.hardware.items.3: "no fan noise, runs passively" is false under load
+- ko sections.hardware.items.4: unsourced Razer Blade speed and 2 h battery figures
+- ko sections.hardware.callouts.0.text: reworded; unsourced quality percentage (where present) removed
+- ko sections.hardware.image: diagram showed unsourced tok/s and battery hours; removed
+- ko sections.hardware.imageCaption: caption with unsourced 35-50 tok/s, 6-8 h and 2 h figures
+- ko sections.modelChoice.content: "three options in August 2026" month snapshot and stale count
+- ko sections.modelChoice.items.0: 18 GB, 32K context and "best in class" unsupported; 19 GB and 256K verified
+- ko sections.modelChoice.items.1: 7B entry reworded; keeps the 16 GB / 8 GB VRAM guidance
+- ko sections.modelChoice.items.2: DeepSeek-V3 as a 25 GB laptop model is wrong (404 GB)
+- ko sections.modelChoice.items.3: left out the Mistral Non-Production License
+- ko sections.modelChoice.items.5: promised per-language HumanEval+ scores not verified on the linked page
+- ko sections.modelChoice.image: diagram showed a 25 GB DeepSeek-V3 (Ollama lists 404 GB); removed
+- ko sections.modelChoice.imageCaption: caption repeated the 18 GB and 25 GB errors
+- ko sections.dependencyCache.items.2: "builds offline forever" absolute; cargo steps restated
+- ko sections.offlineDocs.content: "about 95% of what you would search" unsourced
+- ko sections.offlineDocs.items.0: unsourced size and language count; "works forever" absolute
+- ko sections.offlineDocs.items.1: unsourced 5 GB; Zeal platforms corrected
+- ko sections.offlineDocs.items.2: 8 GB torrent dump figure wrong; replaced by the Kiwix file
+- ko sections.offlineDocs.items.4: unverified library list simplified
+- ko sections.localSearch.content: "as fast as Google" comparison removed
+- ko sections.localSearch.items.0: unsourced 10-50x speed figure
+- ko sections.localSearch.items.3: unsourced 2 min to 200 ms figures
+- ko sections.localSearch.items.4: needed Elasticsearch over the old dump; now Kiwix search
+- ko sections.localSearch.items.5: built on Continue.dev Cmd+L and an unsourced 1-2 s
+- ko sections.ide.content: reworded; "AI tooling" framing kept in current terms
+- ko sections.ide.items.0: recommended Continue.dev; stated Cursor/Copilot behaviour without current facts
+- ko sections.ide.items.1: unsourced 30-day licence ping and Continue.dev JetBrains parity
+- ko sections.ide.items.2: "by design, no telemetry" absolute removed
+- ko sections.ide.items.3: "by design" absolute removed; pairing advice kept
+- ko sections.ide.items.4: told readers to install Continue.dev inside Cursor; product since renamed
+- ko sections.ide.callouts.0.text: preferred Continue.dev over Cline; maintenance caveat for Aider added
+- ko sections.whatBreaks.content: "genuinely robust, five things" count and overclaim
+- ko sections.whatBreaks.items.1: invented cutoff and release dates for Qwen3-Coder
+- ko sections.whatBreaks.items.5: unsourced 80-90% accuracy figure
+- ko sections.whatBreaks.image: diagram repeated the "cutoff" framing; removed
+- ko sections.whatBreaks.imageCaption: caption of the removed diagram
+- ko sections.updates.items.0: "ollama tag" is not an Ollama command and the old-version claim followed from it
+- ko sections.updates.items.2: claimed DevDocs auto-updates by default with an unverified menu path
+- ko sections.updates.items.3: claimed quarterly Stack Exchange dumps; Kiwix rebuilds irregularly
+- ko sections.updates.items.4: cadence tied to the quarterly-dump claim
+- ko sections.updates.callouts.0.text: named Devdocs routine and "no degradation" promise
+- ko sections.teamCache.items.0: registry command was mangled into a markdown link
+- ko sections.teamCache.items.1: pointed at Continue.dev config; adds that Ollama has no authentication
+- ko sections.teamCache.items.5: unsourced "250 GB a month" and 60-to-5-minute business case
+- ko sections.commonMistakes.items.2: told readers to install Continue.dev inside Cursor
+- ko sections.commonMistakes.items.4: training cutoff and "last 6 months" framing
+- ko sections.sources.items.0: generic Ollama library link replaced by the tags page
+- ko sections.sources.items.1: Continue.dev docs (discontinued) replaced by the model card
+- ko sections.sources.items.2: Aider homepage replaced by the Ollama FAQ
+- ko sections.sources.items.3: list reordered; DevDocs repository still cited further down
+- ko sections.sources.items.4: Stack Exchange archive source replaced; Kiwix files now cited
+- ko sections.faq.faqs.0.a: 18 / 3 / 5 / 8 GB breakdown wrong
+- ko sections.faq.faqs.3.a: recommended Continue.dev; unsourced 30-day licence figure
+- ko sections.faq.faqs.5.a: "easiest platform" superlative and long unverified detail
+- ko sections.faq.faqs.6.a: "monthly refresh is typical" unsupported; adds copying the models folder
+- ko sections.faq.faqs.8.a: anecdotal 400-800 ms in-flight latency without source
+- ko sections.faq.faqs.9.a: claimed local is faster than cloud with unsourced Copilot latency
+- ko sections.relatedReading.items.2: promised HumanEval+ scores not verified
+- ko schema.@context: field of the hand-written TechArticle block (old title, old claims); the page generates this markup itself
+- ko schema.@type: field of the hand-written TechArticle block (old title, old claims); the page generates this markup itself
+- ko schema.headline: field of the hand-written TechArticle block (old title, old claims); the page generates this markup itself
+- ko schema.description: field of the hand-written TechArticle block (old title, old claims); the page generates this markup itself
+- ko schema.url: field of the hand-written TechArticle block (old title, old claims); the page generates this markup itself
+- ko schema.inLanguage: field of the hand-written TechArticle block (old title, old claims); the page generates this markup itself
+- ko schema.datePublished: field of the hand-written TechArticle block (old title, old claims); the page generates this markup itself
+- ko schema.dateModified: field of the hand-written TechArticle block (old title, old claims); the page generates this markup itself
+- ko schema.author.@type: field of the hand-written TechArticle block (old title, old claims); the page generates this markup itself
+- ko schema.author.name: field of the hand-written TechArticle block (old title, old claims); the page generates this markup itself
+- ko schema.author.sameAs: field of the hand-written TechArticle block (old title, old claims); the page generates this markup itself
+- ko schema.publisher.@type: field of the hand-written TechArticle block (old title, old claims); the page generates this markup itself
+- ko schema.publisher.name: field of the hand-written TechArticle block (old title, old claims); the page generates this markup itself
+- ko schema.publisher.url: field of the hand-written TechArticle block (old title, old claims); the page generates this markup itself
+- ko schema.proficiencyLevel: field of the hand-written TechArticle block (old title, old claims); the page generates this markup itself
+- ko breadcrumbSchema.@context: field of the hand-written BreadcrumbList; the page generates breadcrumbs itself
+- ko breadcrumbSchema.@type: field of the hand-written BreadcrumbList; the page generates breadcrumbs itself
+- ko breadcrumbSchema.itemListElement.0.@type: field of the hand-written BreadcrumbList; the page generates breadcrumbs itself
+- ko breadcrumbSchema.itemListElement.0.position: field of the hand-written BreadcrumbList; the page generates breadcrumbs itself
+- ko breadcrumbSchema.itemListElement.0.name: field of the hand-written BreadcrumbList; the page generates breadcrumbs itself
+- ko breadcrumbSchema.itemListElement.0.item: field of the hand-written BreadcrumbList; the page generates breadcrumbs itself
+- ko breadcrumbSchema.itemListElement.1.@type: field of the hand-written BreadcrumbList; the page generates breadcrumbs itself
+- ko breadcrumbSchema.itemListElement.1.position: field of the hand-written BreadcrumbList; the page generates breadcrumbs itself
+- ko breadcrumbSchema.itemListElement.1.name: field of the hand-written BreadcrumbList; the page generates breadcrumbs itself
+- ko breadcrumbSchema.itemListElement.1.item: field of the hand-written BreadcrumbList; the page generates breadcrumbs itself
+- ko breadcrumbSchema.itemListElement.2.@type: field of the hand-written BreadcrumbList; the page generates breadcrumbs itself
+- ko breadcrumbSchema.itemListElement.2.position: field of the hand-written BreadcrumbList; the page generates breadcrumbs itself
+- ko breadcrumbSchema.itemListElement.2.name: field of the hand-written BreadcrumbList; the page generates breadcrumbs itself
+- ko breadcrumbSchema.itemListElement.2.item: field of the hand-written BreadcrumbList; the page generates breadcrumbs itself
+- [en,es,pt,de,fr,ja,zh,ar,ko] preFlightChecklist step 1, `:7b` replaced by `qwen2.5-coder:7b`: verified-wrong fact (the qwen3-coder library has only 30b and 480b tags, so the short tag named a model that does not exist).
+- [en,es,pt,de,fr,ja,zh,ar,ko] modelChoice "Skip" item, "Both fail in obvious ways" reworded to "Both tend to struggle": risk fix (R3, unsourced fact-shaped negative about two named models).
+- [en,es,pt,de,fr,ja,zh,ar,ko] preFlightChecklist step 1, added "use the name you pulled" on 16 GB machines: the verify command names the 30B model, which the fallback path does not download.
+
+- updates section, ar and ko: removed the old first `callouts` array. It was a duplicate property, overridden at runtime by the new array (dead code, TS1117); rendered text is unchanged.
+
+- Slide deck: restored at its old address with all five deck languages (en, de, fr, ja, zh) regenerated from the refreshed article text; correct sizes and tools. es, pt, ar, ko see the English deck, as before.
+- The 10 deleted SVGs are referenced only by this article (old image fields), its image-dimensions entries, generated content metadata and reports/image-localization-gaps.csv; no other page uses them, so none restored.
+- Deck also: closing slide tail about online or offline workflows removed (unverified offline claim); article links now use locale path prefixes instead of ?lang=; print page setup and a small-height layout rule added.
+
+### Independent review round
+
+- en sections.offlineStack.rows.0.Component: row named code completion, but Cline and Aider give no inline completion; renamed to coding assistant and the gap is explained under the table
+- es sections.offlineStack.rows.0.Componente: row named code completion, but Cline and Aider give no inline completion; renamed to coding assistant and the gap is explained under the table
+- pt sections.offlineStack.rows.0.Componente: row named code completion, but Cline and Aider give no inline completion; renamed to coding assistant and the gap is explained under the table
+- ko sections.offlineStack.rows.0.구성 요소: row named code completion, but Cline and Aider give no inline completion; renamed to coding assistant and the gap is explained under the table
+- de sections.offlineStack.rows.0.Komponente: row named code completion, but Cline and Aider give no inline completion; renamed to coding assistant and the gap is explained under the table
+- fr sections.offlineStack.rows.0.Composant: row named code completion, but Cline and Aider give no inline completion; renamed to coding assistant and the gap is explained under the table
+- ja sections.offlineStack.rows.0.コンポーネント: row named code completion, but Cline and Aider give no inline completion; renamed to coding assistant and the gap is explained under the table
+- zh sections.offlineStack.rows.0.组件: row named code completion, but Cline and Aider give no inline completion; renamed to coding assistant and the gap is explained under the table
+- ar sections.offlineStack.rows.0.المكوّن: row named code completion, but Cline and Aider give no inline completion; renamed to coding assistant and the gap is explained under the table
+- en sections.offlineStack.snippetBlocks.1.text: called a missing package the only failure mode; now the main one
+- es sections.offlineStack.snippetBlocks.1.text: llamaba único modo de fallo a lo que es el principal
+- pt sections.offlineStack.snippetBlocks.1.text: chamava de único modo de falha o que é o principal
+- ar sections.offlineStack.snippetBlocks.1.text: "only failure mode" was absolute; now "main"
+- ko sections.offlineStack.snippetBlocks.1.text: "only failure mode" was absolute; now "main"
+- en sections.preFlightChecklist.numberedItems.0: `:7b` alone is not a pullable name; replaced by qwen2.5-coder:7b
+- en sections.preFlightChecklist.numberedItems.2: said devpi would cache a plain pip install, which no step configures; now pip download, and Verdaccio must be running
+- en sections.modelChoice.items.4: "fail in obvious ways" was an unsourced absolute; softened
+- es sections.preFlightChecklist.numberedItems.0: `:7b` alone is not a pullable name; replaced by qwen2.5-coder:7b
+- es sections.preFlightChecklist.numberedItems.2: said devpi would cache a plain pip install, which no step configures; now pip download, and Verdaccio must be running
+- es sections.modelChoice.items.4: "fail in obvious ways" was an unsourced absolute; softened
+- pt sections.preFlightChecklist.numberedItems.0: `:7b` alone is not a pullable name; replaced by qwen2.5-coder:7b
+- pt sections.preFlightChecklist.numberedItems.2: said devpi would cache a plain pip install, which no step configures; now pip download, and Verdaccio must be running
+- pt sections.modelChoice.items.4: "fail in obvious ways" was an unsourced absolute; softened
+- ar sections.preFlightChecklist.numberedItems.0: `:7b` alone is not a pullable name; replaced by qwen2.5-coder:7b
+- ar sections.preFlightChecklist.numberedItems.2: said devpi would cache a plain pip install, which no step configures; now pip download, and Verdaccio must be running
+- ar sections.modelChoice.items.4: "fail in obvious ways" was an unsourced absolute; softened
+- ko sections.preFlightChecklist.numberedItems.0: `:7b` alone is not a pullable name; replaced by qwen2.5-coder:7b
+- ko sections.preFlightChecklist.numberedItems.2: said devpi would cache a plain pip install, which no step configures; now pip download, and Verdaccio must be running
+- ko sections.modelChoice.items.4: "fail in obvious ways" was an unsourced absolute; softened
+- en sections.dependencyCache.items.0: Verdaccio was never started and already-cached packages bypass it; both steps added
+- en sections.dependencyCache.items.5: apt-get download is not a dnf command and skips dependencies; brew bundle dump only lists packages
+- es sections.dependencyCache.items.0: Verdaccio was never started and already-cached packages bypass it; both steps added
+- es sections.dependencyCache.items.5: apt-get download is not a dnf command and skips dependencies; brew bundle dump only lists packages
+- pt sections.dependencyCache.items.0: Verdaccio was never started and already-cached packages bypass it; both steps added
+- pt sections.dependencyCache.items.5: apt-get download is not a dnf command and skips dependencies; brew bundle dump only lists packages
+- ar sections.dependencyCache.items.0: Verdaccio was never started and already-cached packages bypass it; both steps added
+- ar sections.dependencyCache.items.5: apt-get download is not a dnf command and skips dependencies; brew bundle dump only lists packages
+- ko sections.dependencyCache.items.0: Verdaccio was never started and already-cached packages bypass it; both steps added
+- ko sections.dependencyCache.items.5: apt-get download is not a dnf command and skips dependencies; brew bundle dump only lists packages
+- fr sections.dependencyCache.items.0: Verdaccio was never started and already-cached packages bypass it; both steps added
+- fr sections.dependencyCache.items.5: apt-get download is not a dnf command and skips dependencies; brew bundle dump only lists packages
+- en sections.localSearch.items.1: rga needs poppler and pandoc installed for PDF and Office files; prerequisite added
+- es sections.localSearch.items.1: rga needs poppler and pandoc installed for PDF and Office files; prerequisite added
+- pt sections.localSearch.items.1: rga needs poppler and pandoc installed for PDF and Office files; prerequisite added
+- ar sections.localSearch.items.1: rga needs poppler and pandoc installed for PDF and Office files; prerequisite added
+- ko sections.localSearch.items.1: rga needs poppler and pandoc installed for PDF and Office files; prerequisite added
+- fr sections.localSearch.items.1: rga needs poppler and pandoc installed for PDF and Office files; prerequisite added
+- de sections.localSearch.items.1: rga needs poppler and pandoc installed for PDF and Office files; prerequisite added
+- es sections.flightTest.items.5: grammar only (Al test runner)
+- pt sections.faq.faqs.1.a: grammar only (repeated word)
+- ar sections.flightTest.items.6: garbled phrase for local-first Git; claim unchanged
+- ar sections.dependencyCache.items.4: direction was reversed (point pnpm and yarn at Verdaccio)
+- ar sections.whatBreaks.items.3: "local mock" was mistranslated as a local model; conditional fixed
+- ar sections.teamCache.items.3: meant access from the office without internet, not without a connection to the office
+
+- All locales, added: note under the offline-stack list that Cline and Aider have no inline Tab completion and llama.vscode (MIT, v0.0.82, 16 December 2026) adds it through llama.cpp; matching source link.
+- All locales, added: Aider environment variable and model flag, how to raise the Ollama context window, macOS launchctl command and Ollama auto-update note, poppler and pandoc prerequisite, npm cache step.
+- Deck: same row rename and note, Verdaccio and rga sentences, step 11, two Japanese parity sentences restored.
+- src/generated/content-metadata.json: only this article's entry regenerated (removes the five deleted SVG references).

@@ -1313,6 +1313,7 @@ const HUB_THEMES: Array<{
       'home-assistant-assist-review',
       'llm-vision-review',
       'frigate-review',
+      'docsgpt-review',
       'scrypted-review',
       'openvoiceos-review',
       'best-local-tts-mac',
