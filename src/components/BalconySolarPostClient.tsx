@@ -13,6 +13,7 @@ import { useState, useRef, useEffect, useMemo, Fragment } from 'react'
 import { ClusterBanner } from '@/components/ClusterBanner'
 import { AppLink as Link } from '@/components/AppLink'
 import Image from 'next/image'
+import { whyItMattersLabel } from '@/lib/whyItMattersLabel'
 import type { Language } from '@/lib/blog/blogContent'
 import { formatDisplayDate } from '@/lib/formatDisplayDate'
 import type { LLMSection, LLMArticle } from '@/lib/local-llms/types'
@@ -648,6 +649,18 @@ function SectionBlock({ section, colors, skinCls, id, lang, renderLinks }: { sec
         </ul>
       )}
 
+      {/* Link list (sources and related pages stored as `links`) */}
+      {Array.isArray((section as { links?: unknown }).links) && (
+        <ul className="space-y-2 my-4">
+          {(section as unknown as { links: { url: string; title: string; description?: string }[] }).links.map((link) => (
+            <li key={link.url} className="text-text-secondary leading-relaxed">
+              {renderInlineLinks(`[${link.title}](${link.url})`, lang)}
+              {link.description && <span> — {renderInlineLinks(link.description, lang)}</span>}
+            </li>
+          ))}
+        </ul>
+      )}
+
       {/* Numbered list */}
       {section.numberedItems && (
         <ol className="list-none space-y-4 my-4">
@@ -665,7 +678,7 @@ function SectionBlock({ section, colors, skinCls, id, lang, renderLinks }: { sec
                   {whyItMatters && (
                     <>
                       <br />
-                      <span className="text-sm italic">Why it matters: {whyItMatters}</span>
+                      <span className="text-sm italic">{whyItMattersLabel(lang)} {renderInlineLinks(whyItMatters, lang)}</span>
                     </>
                   )}
                 </div>

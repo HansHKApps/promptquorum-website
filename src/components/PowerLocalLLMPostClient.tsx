@@ -11,6 +11,7 @@
 
 import { YouTubeEmbed } from '@/components/YouTubeEmbed'
 import { TrackedYouTubeIframe } from '@/components/TrackedYouTubeIframe'
+import { whyItMattersLabel } from '@/lib/whyItMattersLabel'
 import { videosFor } from '@/lib/videos/registry'
 import { VideoBlock } from '@/components/VideoBlock'
 import { DIRECTORY_VIDEOS } from '@/data/site-videos'
@@ -1038,7 +1039,7 @@ function SectionBlock({ section, colors, skinCls, id, lang, renderLinks, compare
                   {whyItMatters && (
                     <>
                       <br />
-                      <span className="text-sm italic">Why it matters: {whyItMatters}</span>
+                      <span className="text-sm italic">{whyItMattersLabel(lang)} {renderInlineLinks(whyItMatters, lang)}</span>
                     </>
                   )}
                 </div>

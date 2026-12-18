@@ -2,6 +2,7 @@
 
 import { PilotPromoSlot } from '@/components/promo/PilotPromoSlot'
 import { AskHansBannerSlot, AskHansBannerPanels } from '@/components/ask-hans-banner/AskHansBanner'
+import { whyItMattersLabel } from '@/lib/whyItMattersLabel'
 import { bannerIndexAt } from '@/lib/affiliate-banners/lookup'
 import { promoMidArticleIndex } from '@/lib/promo/config'
 import { useState, useRef, useEffect, Fragment } from 'react'
@@ -1132,7 +1133,7 @@ function SectionBlock({ section, colors, skinCls, id, lang, slug, isGlossary, te
                   {whyItMatters && (
                     <>
                       <br />
-                      <span className="text-sm italic">Why it matters: {whyItMatters}</span>
+                      <span className="text-sm italic">{whyItMattersLabel(lang)} {renderInlineLinks(whyItMatters, lang)}</span>
                     </>
                   )}
                 </div>

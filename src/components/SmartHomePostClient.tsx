@@ -13,6 +13,7 @@ import { useState, useRef, useEffect, useMemo, Fragment } from 'react'
 import { ClusterBanner } from '@/components/ClusterBanner'
 import { AppLink as Link } from '@/components/AppLink'
 import Image from 'next/image'
+import { whyItMattersLabel } from '@/lib/whyItMattersLabel'
 import type { Language } from '@/lib/blog/blogContent'
 import { formatDisplayDate } from '@/lib/formatDisplayDate'
 import type { LLMSection, LLMArticle } from '@/lib/local-llms/types'
@@ -715,7 +716,7 @@ function SectionBlock({ section, colors, skinCls, id, lang, renderLinks }: { sec
                   {whyItMatters && (
                     <>
                       <br />
-                      <span className="text-sm italic">Why it matters: {whyItMatters}</span>
+                      <span className="text-sm italic">{whyItMattersLabel(lang)} {renderInlineLinks(whyItMatters, lang)}</span>
                     </>
                   )}
                 </div>
