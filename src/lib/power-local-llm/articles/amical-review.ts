@@ -741,6 +741,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Gibt es eine Amical App für iPhone oder Android?',
             a: 'Ja, der Hersteller bietet beide an; sie erfordern die Anmeldung mit einem Amical-Konto. Diese Rezension und ihre Angaben zur lokalen Nutzung betreffen nur die Desktop-App.',
           },
+          {
+            q: 'Kann ich Amical auf Deutsch nutzen?',
+            a: 'Ja. Laut Quellcode der Version 1.14.2 (geprüft am 18. Dezember 2026) gibt es die Oberfläche auch auf Deutsch; die Auswahl „Anzeigesprache“ steht unter „Einstellungen“ und ändert nur die Oberfläche, nicht die Diktiersprache. Bei einer Neuinstallation ist die automatische Spracherkennung ausgeschaltet, vorausgewählt sind Englisch und die Sprache Ihres Betriebssystems, sofern Amical sie unterstützt. Die Dokumentation des Herstellers beschreibt die automatische Erkennung dagegen als standardmäßig eingeschaltet. Ob Deutsch ausgewählt ist, prüfen Sie in den Spracheinstellungen unter „Diktat“. PromptQuorum hat die Erkennungsgenauigkeit auf Deutsch nicht getestet.',
+          },
         ],
       },
       verdict: {
@@ -1526,6 +1530,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             q: 'AmicalにiPhone版やAndroid版はありますか？',
             a: 'あります。開発元が両方を提供しており、Amicalアカウントでのサインインが必要です。このレビューとローカル利用に関する記述は、デスクトップ版のみが対象です。',
+          },
+          {
+            q: 'Amicalは日本語で使えますか？（表示と音声認識の設定）',
+            a: '使えます。バージョン1.14.2のソースコード（2026年12月18日確認）では、画面表示が日本語に対応しており、「環境設定」の「表示言語」で切り替えます。これは表示だけの設定で、音声入力の言語は変わりません。新規インストールでは言語の自動検出がオフで、英語と、対応していればOSの言語が選ばれます（開発元のドキュメントは、自動検出が既定でオンと説明しています）。日本語で認識されない場合は、「音声入力」の言語設定で日本語が選ばれているか確認してください。ローカルモデルで日本語を使う場合はWhisperを選びます（Parakeet v3は欧州の25言語向けです）。PromptQuorumは日本語の認識精度を検証していません。',
           },
         ],
       },
@@ -3532,6 +3540,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             q: 'iPhone이나 Android용 Amical 앱이 있습니까?',
             a: '있습니다. 개발사가 둘 다 제공하며 Amical 계정 로그인이 필요합니다. 이 리뷰와 로컬 사용에 관한 설명은 데스크톱 앱에만 해당합니다.',
+          },
+          {
+            q: 'Amical을 한국어로 사용할 수 있습니까?',
+            a: '가능합니다. 버전 1.14.2 소스 코드(2026년 12월 18일 확인)를 보면 앱 화면이 한국어를 지원하며, \'환경설정\'의 \'표시 언어\'에서 바꿉니다. 이 설정은 화면 표시에만 적용되고 받아쓰기 언어는 바뀌지 않습니다. 새로 설치하면 언어 자동 감지는 꺼져 있고, 영어와 함께 지원되는 경우 운영체제 언어가 선택됩니다(개발사 문서는 자동 감지가 기본으로 켜져 있다고 설명합니다). 한국어로 인식되지 않으면 \'받아쓰기\'의 언어 설정에서 한국어가 선택되어 있는지 확인하십시오. 로컬에서 한국어를 받아쓰려면 Whisper 모델을 선택해야 합니다(Parakeet v3는 유럽 언어 25개용입니다). PromptQuorum은 한국어 인식 정확도를 테스트하지 않았습니다.',
           },
         ],
       },
