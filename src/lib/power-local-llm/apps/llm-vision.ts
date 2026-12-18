@@ -10,6 +10,8 @@
 // The maker's own open-weight "Glimpse-v1" (4B vision-language model, Beta, Hugging Face + Ollama Library) is the local option the site promotes; its
 // licence is not named on the site. Not tested hands-on. Install effort left unset: HACS install happens in the Home Assistant UI (no terminal), but a
 // working Home Assistant, HACS and a separate AI provider are prerequisites, which fits none of the four tiers cleanly.
+// Re-checked 2026-12-18: v1.7.2 is still the latest stable release; pre-release v1.7.3-beta.1 (2026-11-06), last commit on branch v1.7.3-beta 2026-11-12
+// (GitHub API); Glimpse-v1 is released under the Gemma Terms of Use (huggingface.co/llmvision/glimpse-v1 model card).
 // Maker: Valentin Fröhlich (site copyright line; GitHub user valentinfrlch; manifest codeowners also list @TheRealFalseReality). Maker not contacted.
 
 import type { ToolRecord } from './types'
@@ -26,7 +28,7 @@ export const app: ToolRecord = {
   license: 'Apache-2.0', // GitHub API licence key apache-2.0; README "Apache-2.0 license" (the website links the LICENSE file without naming it)
   price: 'free', // the integration is free; cloud providers bill per query, donations via Buy Me a Coffee are optional (llmvision.org)
   hardware: { ramGb: null, vramGb: null, cpuOnly: null, variesByModel: true }, // depends entirely on the chosen provider and model; the site names no requirement
-  stars: 1520, // github.com/valentinfrlch/ha-llmvision, GitHub API 2026-11-01
+  stars: 1546, // github.com/valentinfrlch/ha-llmvision, GitHub API 2026-12-18
   addedDate: '2026-11-01',
   status: 'listed',
   uses: ['agent'],
@@ -48,12 +50,12 @@ export const app: ToolRecord = {
   },
   reviewSlug: 'llm-vision-review',
   pqReview: {
-    date: '2026-11-01',
+    date: '2026-12-18',
     version: '1.7.2',
     versionSourceUrl: 'https://github.com/valentinfrlch/ha-llmvision/releases/tag/v1.7.2',
   },
   verdict: 'Best for Home Assistant users who want camera events described and queryable by a vision model and can run Ollama, Open WebUI or LocalAI themselves; limited by the need for a separate AI provider (cloud providers receive your frames), no stated minimum Home Assistant version and speed and accuracy PromptQuorum could not test.',
-  lastVerifiedDate: '2026-11-01',
-  lastUpstreamUpdate: '2026-09-17', // GitHub API: repo pushed_at 2026-09-17 ("Publish v1.8.0 beta blueprint"); latest release v1.7.2 on 2026-09-03; read 2026-11-01 (45 days, no stale warning)
-  lastUpstreamUpdateSource: 'https://github.com/valentinfrlch/ha-llmvision',
+  lastVerifiedDate: '2026-12-18',
+  lastUpstreamUpdate: '2026-11-12', // GitHub API: repo pushed_at 2026-11-12 (commit on branch v1.7.3-beta); pre-release v1.7.3-beta.1 on 2026-11-06, latest stable v1.7.2 on 2026-09-03; read 2026-12-18 (36 days, no stale warning)
+  lastUpstreamUpdateSource: 'https://github.com/valentinfrlch/ha-llmvision/commits/v1.7.3-beta',
 }

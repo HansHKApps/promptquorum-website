@@ -1,0 +1,515 @@
+
+## 2026-12-18 (vs 449d4911d4b87cf31c14be2aa09100eaf63af6ab)
+- LLM Vision Home Assistant Review: Camera Analysis
+- LLM Vision is a free Home Assistant integration that sends camera images, video clips and Frigate events to a multimodal language model and returns a text description that notifications, automations and an event timeline can use. It does no AI work itself: you connect a provider, either Ollama, Open
+- **LLM Vision (version 1.7.2) is a free, Apache-2.0 Home Assistant integration that has a vision-capable language model describe camera images, videos, live streams and Frigate events.** It ships without a model: you connect a local or cloud AI provider.
+- Notifications and Automations
+- notifications-and-automations
+- Maintenance: version 1.7.2 (3 September 2026) is the latest stable release; the pre-release 1.7.3-beta.1 followed on 6 November 2026 and its branch received commits up to 12 November 2026, so no stale-project warning applies.
+- This review is based on llmvision.org, the documentation, the GitHub repository, its privacy file and the Glimpse-v1 model pages. PromptQuorum has not installed, run or benchmarked the integration, so speed, detection accuracy and description quality are not assessed.
+- Version reviewed: 1.7.2 (3 September 2026, GitHub). The integration manifest in the repository still says 1.7.1 and the website says v1.7.0, so both lag the release. No minimum Home Assistant version is stated in the repository, and Home Assistant Container users may need to mount the /media folder.
+- **Timeline and memory.** Events are stored only if \"remember\" is on; with \"important\" they are classified and kept only if judged important, and appear as calendar entities. Asking about them through Assist needs a conversation integration.
+- **Glimpse-v1.** The maker's own 4-billion-parameter open vision-language model for summarising home-security events, in beta, on [Hugging Face and the Ollama Library](https://llmvision.org/glimpse/).
+- notifications-and-automations
+- Notifications and Automations From Camera Events
+- **The maker ships an official Event Summary blueprint that turns camera or motion-sensor changes into a phone notification with a summary.** A blueprint is a ready-made Home Assistant automation that you configure instead of writing.
+- **Defaults.** The documented defaults are a 10-minute cooldown, a 5-second recording, 3 analysed frames and a frame width of 1,280 pixels.
+- **Notification flow.** A basic notification arrives first and is updated when the summary is ready. The documentation shows a live camera preview on iOS only; Android shows a snapshot.
+- **Frigate.** With Frigate, the official Frigate integration for Home Assistant must be installed as well.
+- **Updates.** Re-import the blueprint after LLM Vision updates and keep integration, Timeline Card and blueprint on matching versions.
+- **Cost control.** With a paid cloud provider, the cooldown limits how often the automation runs and therefore how often you are billed.
+- **Critical actions.** The documentation warns not to use LLM Vision to unlock doors automatically or for similarly critical actions.
+- Local Models the Maker Recommends
+- **For a local setup the documentation says LLM Vision works best with the maker's own Glimpse-v1 through Ollama.** These are the maker's recommendations; PromptQuorum has not compared any of them.
+- **Glimpse-v1.** About 4 billion parameters, built on Google's Gemma 3 and released under the [Gemma Terms of Use](https://ai.google.dev/gemma/terms) according to its [model card](https://huggingface.co/llmvision/glimpse-v1). The maker reports 1.9 times the accuracy of the base model on its home-secu
+- **Download size.** The [Ollama library](https://ollama.com/llmvision/glimpse-v1) lists a 5.0 GB version (Q8_0, which the maker strongly recommends if the hardware can take it) and a 3.3 GB Q4_K_M version with a stated medium quality loss.
+- **Known limits.** Glimpse-v1 is built to summarise a single camera image with its own prompt, not to chat, and supports English only. The maker lists hallucinations when LLM Vision's memory is on (advice: disable memory) and cars sometimes judged stationary, which gives \"no activity\".
+- **Not for identification.** The model card says it is not designed for person identification, biometric recognition, surveillance of identifiable people or safety-critical decisions.
+- **General models.** The documentation also recommends gemma3:12b for self-hosting, stating that it fits within 12 GB of VRAM, and names gemma3 and qwen2.5vl as recommended Ollama models.
+- **Ollama on another machine.** If Home Assistant and Ollama run on different machines, the documentation has you set OLLAMA_HOST to 0.0.0.0, which makes Ollama reachable from the network; do this only on a network you trust.
+- Two settings can widen where data goes. The optional fallback provider retries a failed request with a second provider, so a cloud fallback can receive frames even when your main provider is local. Asking Assist about remembered events needs a conversation integration: the documentation reports test
+- Cameras record people. Recording and analysing images of visitors, neighbours, staff or public space can be restricted by data-protection and privacy law: check the rules where you live, aim cameras accordingly and inform people where required. This is not legal advice.
+- **Fully local operation.** The documentation describes Ollama, Open WebUI and LocalAI as self-hosted providers, but its guide to asking Assist about events names OpenAI, Google and Anthropic conversation integrations, so an end-to-end local setup is not documented there.
+- **Glimpse-v1 hardware needs.** The maker states download sizes but no RAM or VRAM requirement, and the Gemma terms carry use restrictions you should read.
+- [Frigate](/smart-home/frigate-nvr-home-assistant-setup)
+- Network video recorder with its own generative AI review summaries and object descriptions
+- Is LLM Vision a camera app for my phone?
+- No. It is an integration that runs inside Home Assistant and uses cameras Home Assistant can already show. Results reach a phone as notifications through the Home Assistant app.
+- Which local model should I use with LLM Vision?
+- The documentation says it works best with the maker's Glimpse-v1 through Ollama and also recommends gemma3:12b for self-hosting within 12 GB of VRAM. Glimpse-v1 supports English only. PromptQuorum has not compared the models.
+- Can LLM Vision unlock doors or work as a security system?
+- The documentation says not to use it to unlock doors automatically or for similarly critical actions, and the Glimpse-v1 model card says not to use it as the only signal for emergency response. Vision models can describe things that are not there.
+- Can I ask Home Assistant what happened at the front door?
+- Yes, if events are stored in the Timeline, a conversation integration is connected to Assist and you add the short script from the documentation that returns the events. The documented examples are cloud integrations.
+- LLM Vision turns Home Assistant camera images, video and Frigate events into text through a vision model you choose, it is free under Apache-2.0, and a 1.7.3 beta branch received commits on 12 November 2026. Against that, it brings no model of its own, cloud providers receive your frames, no minimum
+- [LLM Vision website](https://llmvision.org) — features, providers, privacy and install notes, checked 18 December 2026.
+- [Glimpse-v1 page](https://llmvision.org/glimpse/) — model description and availability, checked 18 December 2026.
+- [LLM Vision on GitHub](https://github.com/valentinfrlch/ha-llmvision) — README, licence, manifest and commits, checked 18 December 2026.
+- [GitHub release v1.7.2](https://github.com/valentinfrlch/ha-llmvision/releases/tag/v1.7.2) — release of 3 September 2026, checked 18 December 2026.
+- [Privacy policy](https://github.com/valentinfrlch/ha-llmvision/blob/main/PRIVACY.md) — telemetry and data handling, effective 15 February 2026, checked 18 December 2026.
+- [LLM Vision documentation](https://llm-vision.gitbook.io/getting-started) — blueprint, providers, settings and model recommendations, checked 18 December 2026.
+- [Glimpse-v1 model card](https://huggingface.co/llmvision/glimpse-v1) — licence, intended use and limitations, checked 18 December 2026.
+- [Glimpse-v1 in the Ollama library](https://ollama.com/llmvision/glimpse-v1) — download sizes and known limitations, checked 18 December 2026.
+- [GitHub pre-release v1.7.3-beta.1](https://github.com/valentinfrlch/ha-llmvision/releases/tag/v1.7.3-beta.1) — pre-release of 6 November 2026, checked 18 December 2026.
+- [Frigate documentation: review summaries](https://docs.frigate.video/configuration/genai/genai_review/) and [Frigate on GitHub](https://github.com/blakeblackshear/frigate) — built-in generative AI and MIT licence, checked 18 December 2026.
+- [Frigate NVR Setup](/smart-home/frigate-nvr-home-assistant-setup) — detectors, zones and the Home Assistant connection for the recorder behind Frigate events.
+- [Local AI Security Cameras](/smart-home/local-ai-security-camera) — keeping camera analysis on your own network with Frigate.
+- [Connect Ollama to Home Assistant](/smart-home/home-assistant-ollama-integration) — the Ollama server LLM Vision can use as a local provider.
+- LLM Vision Home Assistant: Rezension zur Kameraanalyse
+- LLM Vision ist eine kostenlose Home-Assistant-Integration, die Kamerabilder, Videoclips und Frigate-Ereignisse an ein multimodales Sprachmodell schickt und eine Textbeschreibung zurückgibt, die Benachrichtigungen, Automatisierungen und eine Ereigniszeitleiste nutzen können. Die Integration leistet s
+- **LLM Vision (Version 1.7.2) ist eine kostenlose Home-Assistant-Integration unter Apache-2.0, mit der ein bildfähiges Sprachmodell Kamerabilder, Videos, Live-Streams und Frigate-Ereignisse beschreibt.** Ein Modell liegt nicht bei: Sie verbinden einen lokalen oder Cloud-KI-Anbieter.
+- Benachrichtigungen und Automatisierungen
+- notifications-and-automations
+- Empfohlene lokale Modelle
+- Pflege: Version 1.7.2 (3. September 2026) ist das neueste stabile Release; am 6. November 2026 folgte die Vorabversion 1.7.3-beta.1, deren Branch bis zum 12. November 2026 Commits erhielt, daher gilt keine Warnung vor einem veralteten Projekt.
+- Diese Rezension stützt sich auf llmvision.org, die Dokumentation, das GitHub-Repository, seine Datenschutzdatei und die Modellseiten zu Glimpse-v1. PromptQuorum hat die Integration weder installiert noch ausgeführt oder gemessen; Geschwindigkeit, Erkennungsgenauigkeit und Qualität der Beschreibungen
+- Geprüfte Version: 1.7.2 (3. September 2026, GitHub). Das Integrations-Manifest im Repository nennt noch 1.7.1 und die Website v1.7.0, beide hinken dem Release also hinterher. Eine Mindestversion von Home Assistant nennt das Repository nicht; Nutzer von Home Assistant Container müssen den Ordner /med
+- **Zeitleiste und Gedächtnis.** Ereignisse werden nur gespeichert, wenn „remember“ aktiv ist; mit „important“ werden sie klassifiziert und nur behalten, wenn sie als wichtig gelten, und erscheinen als Kalender-Entitäten. Um über Assist danach zu fragen, braucht es eine Konversations-Integration.
+- **Glimpse-v1.** Das eigene offene Vision-Sprachmodell des Entwicklers mit 4 Milliarden Parametern zur Zusammenfassung von Sicherheitsereignissen im Haus, in der Beta, auf [Hugging Face und in der Ollama Library](https://llmvision.org/glimpse/).
+- notifications-and-automations
+- Benachrichtigungen und Automatisierungen aus Kameraereignissen
+- **Der Entwickler liefert einen offiziellen Blueprint namens Event Summary, der Änderungen an Kamera oder Bewegungssensor in eine Handy-Benachrichtigung mit Zusammenfassung umwandelt.** Ein Blueprint ist eine fertige Home-Assistant-Automatisierung, die Sie konfigurieren statt selbst schreiben.
+- **Standardwerte.** Dokumentiert sind eine Wartezeit (Cooldown) von 10 Minuten, 5 Sekunden Aufnahme, 3 ausgewertete Einzelbilder und eine Bildbreite von 1.280 Pixeln.
+- **Ablauf der Benachrichtigung.** Zuerst kommt eine einfache Benachrichtigung, die aktualisiert wird, sobald die Zusammenfassung vorliegt. Eine Live-Vorschau der Kamera zeigt die Dokumentation nur für iOS; Android zeigt einen Schnappschuss.
+- **Frigate.** Mit Frigate muss zusätzlich die offizielle Frigate-Integration für Home Assistant installiert sein.
+- **Updates.** Importieren Sie den Blueprint nach Updates von LLM Vision erneut und halten Sie Integration, Timeline Card und Blueprint auf passenden Versionen.
+- **Kostenkontrolle.** Bei einem kostenpflichtigen Cloud-Anbieter begrenzt der Cooldown, wie oft die Automatisierung läuft und damit wie oft abgerechnet wird.
+- **Kritische Aktionen.** Die Dokumentation warnt davor, mit LLM Vision Türen automatisch zu entriegeln oder ähnlich kritische Aktionen auszulösen.
+- Vom Entwickler empfohlene lokale Modelle
+- **Für eine lokale Einrichtung arbeitet LLM Vision laut Dokumentation am besten mit dem eigenen Modell Glimpse-v1 über Ollama.** Das sind Empfehlungen des Entwicklers; PromptQuorum hat keines der Modelle verglichen.
+- **Glimpse-v1.** Rund 4 Milliarden Parameter, auf Googles Gemma 3 aufgebaut und laut [Modellkarte](https://huggingface.co/llmvision/glimpse-v1) unter den [Gemma Terms of Use](https://ai.google.dev/gemma/terms) veröffentlicht. Der Entwickler gibt für seine Aufgabe der Haussicherheit die 1,9-fache Gena
+- **Downloadgröße.** Die [Ollama Library](https://ollama.com/llmvision/glimpse-v1) führt eine 5,0-GB-Version (Q8_0, die der Entwickler nachdrücklich empfiehlt, wenn die Hardware reicht) und eine 3,3-GB-Version in Q4_K_M mit laut Angabe mittlerem Qualitätsverlust.
+- **Bekannte Grenzen.** Glimpse-v1 fasst ein einzelnes Kamerabild mit eigenem Prompt zusammen, ist kein Chatmodell und versteht nur Englisch. Der Entwickler nennt Halluzinationen bei aktivem Gedächtnis von LLM Vision (Rat: Gedächtnis deaktivieren) und Autos, die manchmal als stehend gewertet werden, w
+- **Nicht zur Identifizierung.** Laut Modellkarte ist es nicht für Personenidentifikation, biometrische Erkennung, die Überwachung identifizierbarer Personen oder sicherheitskritische Entscheidungen ausgelegt.
+- **Allgemeine Modelle.** Die Dokumentation empfiehlt für den Eigenbetrieb außerdem gemma3:12b, das laut Angabe in 12 GB VRAM passt, und nennt gemma3 und qwen2.5vl als empfohlene Ollama-Modelle.
+- **Ollama auf einem anderen Rechner.** Laufen Home Assistant und Ollama auf verschiedenen Rechnern, soll laut Dokumentation OLLAMA_HOST auf 0.0.0.0 gesetzt werden. Dadurch ist Ollama im Netzwerk erreichbar; tun Sie das nur in einem Netzwerk, dem Sie vertrauen.
+- Zwei Einstellungen können den Kreis der Datenempfänger erweitern. Der optionale Fallback-Anbieter wiederholt eine fehlgeschlagene Anfrage bei einem zweiten Anbieter, sodass ein Cloud-Fallback auch dann Einzelbilder erhalten kann, wenn Ihr Hauptanbieter lokal ist. Um Assist nach gespeicherten Ereigni
+- Kameras erfassen Menschen. Das Aufzeichnen und Auswerten von Bildern von Besuchern, Nachbarn, Beschäftigten oder öffentlichem Raum kann durch Datenschutz- und Persönlichkeitsrecht eingeschränkt sein: Prüfen Sie die Regeln an Ihrem Wohnort, richten Sie Kameras entsprechend aus und informieren Sie Bet
+- **Rein lokaler Betrieb.** Die Dokumentation beschreibt Ollama, Open WebUI und LocalAI als selbst betriebene Anbieter, ihre Anleitung zum Befragen von Assist nennt aber Konversations-Integrationen von OpenAI, Google und Anthropic; eine durchgängig lokale Einrichtung ist dort also nicht dokumentiert.
+- **Hardwarebedarf von Glimpse-v1.** Der Entwickler nennt Downloadgrößen, aber keine RAM- oder VRAM-Anforderung, und die Gemma-Bedingungen enthalten Nutzungsbeschränkungen, die Sie lesen sollten.
+- [Frigate](/de/smart-home/frigate-nvr-home-assistant-setup)
+- Netzwerk-Videorekorder mit eigenen KI-generierten Ereignisübersichten und Objektbeschreibungen
+- Ist LLM Vision eine Kamera-App für mein Handy?
+- Nein. Es ist eine Integration, die in Home Assistant läuft und Kameras nutzt, die Home Assistant bereits anzeigen kann. Ergebnisse erreichen das Handy als Benachrichtigungen über die Home-Assistant-App.
+- Welches lokale Modell sollte ich mit LLM Vision verwenden?
+- Laut Dokumentation arbeitet es am besten mit Glimpse-v1 über Ollama; für den Eigenbetrieb wird außerdem gemma3:12b innerhalb von 12 GB VRAM empfohlen. Glimpse-v1 versteht nur Englisch. PromptQuorum hat die Modelle nicht verglichen.
+- Kann LLM Vision Türen entriegeln oder als Sicherheitssystem dienen?
+- Die Dokumentation rät davon ab, damit Türen automatisch zu entriegeln oder ähnlich kritische Aktionen auszulösen, und laut Modellkarte soll Glimpse-v1 nicht das einzige Signal für Notfallreaktionen sein. Vision-Modelle können Dinge beschreiben, die nicht da sind.
+- Kann ich Home Assistant fragen, was an der Haustür passiert ist?
+- Ja, wenn Ereignisse in der Zeitleiste gespeichert werden, eine Konversations-Integration mit Assist verbunden ist und Sie das kurze Skript aus der Dokumentation ergänzen, das die Ereignisse zurückgibt. Die dokumentierten Beispiele sind Cloud-Integrationen.
+- LLM Vision macht aus Kamerabildern, Videos und Frigate-Ereignissen in Home Assistant Text mithilfe eines Vision-Modells Ihrer Wahl, ist unter Apache-2.0 kostenlos, und ein Beta-Branch zu 1.7.3 erhielt am 12. November 2026 Commits. Dagegen bringt es kein eigenes Modell mit, Cloud-Anbieter erhalten Ih
+- [Website von LLM Vision](https://llmvision.org) — Funktionen, Anbieter, Datenschutz und Installationshinweise, geprüft am 18. Dezember 2026.
+- [Seite zu Glimpse-v1](https://llmvision.org/glimpse/) — Modellbeschreibung und Verfügbarkeit, geprüft am 18. Dezember 2026.
+- [LLM Vision auf GitHub](https://github.com/valentinfrlch/ha-llmvision) — README, Lizenz, Manifest und Commits, geprüft am 18. Dezember 2026.
+- [GitHub-Release v1.7.2](https://github.com/valentinfrlch/ha-llmvision/releases/tag/v1.7.2) — Release vom 3. September 2026, geprüft am 18. Dezember 2026.
+- [Datenschutzerklärung](https://github.com/valentinfrlch/ha-llmvision/blob/main/PRIVACY.md) — Telemetrie und Datenverarbeitung, gültig ab 15. Februar 2026, geprüft am 18. Dezember 2026.
+- [Dokumentation zu LLM Vision](https://llm-vision.gitbook.io/getting-started) — Blueprint, Anbieter, Einstellungen und Modellempfehlungen, geprüft am 18. Dezember 2026.
+- [Modellkarte Glimpse-v1](https://huggingface.co/llmvision/glimpse-v1) — Lizenz, Einsatzzweck und Grenzen, geprüft am 18. Dezember 2026.
+- [Glimpse-v1 in der Ollama Library](https://ollama.com/llmvision/glimpse-v1) — Downloadgrößen und bekannte Grenzen, geprüft am 18. Dezember 2026.
+- [GitHub-Vorabversion v1.7.3-beta.1](https://github.com/valentinfrlch/ha-llmvision/releases/tag/v1.7.3-beta.1) — Vorabversion vom 6. November 2026, geprüft am 18. Dezember 2026.
+- [Frigate-Dokumentation: Review Summaries](https://docs.frigate.video/configuration/genai/genai_review/) und [Frigate auf GitHub](https://github.com/blakeblackshear/frigate) — integrierte generative KI und MIT-Lizenz, geprüft am 18. Dezember 2026.
+- [Frigate NVR einrichten](/de/smart-home/frigate-nvr-home-assistant-setup) — Detektoren, Zonen und Anbindung an Home Assistant für den Rekorder hinter Frigate-Ereignissen.
+- [Lokale KI-Überwachungskameras](/de/smart-home/local-ai-security-camera) — Kameraanalyse mit Frigate im eigenen Netzwerk halten.
+- [Ollama mit Home Assistant verbinden](/de/smart-home/home-assistant-ollama-integration) — der Ollama-Server, den LLM Vision als lokalen Anbieter nutzen kann.
+- Reseña de LLM Vision para Home Assistant: cámaras
+- LLM Vision es una integración gratuita de Home Assistant que envía imágenes de cámara, clips de vídeo y eventos de Frigate a un modelo de lenguaje multimodal y devuelve una descripción en texto que pueden usar las notificaciones, las automatizaciones y una línea de tiempo de eventos. No hace ningún 
+- **LLM Vision (versión 1.7.2) es una integración gratuita de Home Assistant, con licencia Apache-2.0, que hace que un modelo de lenguaje con visión describa imágenes de cámara, vídeos, transmisiones en directo y eventos de Frigate.** No incluye modelo: conectas un proveedor de IA local o en la nube.
+- Notificaciones y automatizaciones
+- notifications-and-automations
+- Modelos locales recomendados
+- Mantenimiento: la versión 1.7.2 (3 de septiembre de 2026) es la última estable; la versión preliminar 1.7.3-beta.1 llegó el 6 de noviembre de 2026 y su rama recibió commits hasta el 12 de noviembre de 2026, así que no corresponde ningún aviso de proyecto abandonado.
+- Esta reseña se basa en llmvision.org, la documentación, el repositorio de GitHub, su archivo de privacidad y las páginas del modelo Glimpse-v1. PromptQuorum no ha instalado, ejecutado ni medido la integración, así que no se evalúan la velocidad, la precisión de detección ni la calidad de las descrip
+- Versión revisada: 1.7.2 (3 de septiembre de 2026, GitHub). El manifiesto de la integración en el repositorio sigue indicando 1.7.1 y el sitio web v1.7.0, así que ambos van por detrás de la versión publicada. El repositorio no indica una versión mínima de Home Assistant, y quienes usan Home Assistant
+- **Línea de tiempo y memoria.** Los eventos solo se guardan si «remember» está activado; con «important» se clasifican y solo se conservan si se consideran importantes, y aparecen como entidades de calendario. Preguntar por ellos a través de Assist requiere una integración de conversación.
+- **Glimpse-v1.** El modelo abierto de visión y lenguaje del desarrollador, de 4000 millones de parámetros, para resumir eventos de seguridad del hogar, en beta, en [Hugging Face y la biblioteca de Ollama](https://llmvision.org/glimpse/).
+- notifications-and-automations
+- Notificaciones y automatizaciones a partir de eventos de cámara
+- **El desarrollador ofrece un blueprint oficial, Event Summary, que convierte los cambios de una cámara o de un sensor de movimiento en una notificación en el móvil con un resumen.** Un blueprint es una automatización de Home Assistant ya preparada que configuras en lugar de escribirla.
+- **Valores predeterminados.** La documentación indica un tiempo de espera de 10 minutos, una grabación de 5 segundos, 3 fotogramas analizados y un ancho de fotograma de 1280 píxeles.
+- **Flujo de la notificación.** Primero llega una notificación básica que se actualiza cuando el resumen está listo. La documentación solo muestra vista previa en directo en iOS; Android muestra una captura.
+- **Frigate.** Con Frigate también debe estar instalada la integración oficial de Frigate para Home Assistant.
+- **Actualizaciones.** Vuelve a importar el blueprint tras las actualizaciones de LLM Vision y mantén la integración, la Timeline Card y el blueprint en versiones que coincidan.
+- **Control del coste.** Con un proveedor en la nube de pago, el tiempo de espera limita la frecuencia con la que se ejecuta la automatización y, por tanto, con la que se te cobra.
+- **Acciones críticas.** La documentación advierte que no uses LLM Vision para abrir puertas automáticamente ni para acciones igual de críticas.
+- Modelos locales que recomienda el desarrollador
+- **Para una configuración local, la documentación dice que LLM Vision funciona mejor con el modelo propio Glimpse-v1 a través de Ollama.** Son recomendaciones del desarrollador; PromptQuorum no ha comparado ninguno.
+- **Glimpse-v1.** Unos 4000 millones de parámetros, creado sobre Gemma 3 de Google y publicado bajo los [Gemma Terms of Use](https://ai.google.dev/gemma/terms) según su [ficha de modelo](https://huggingface.co/llmvision/glimpse-v1). El desarrollador declara 1,9 veces la precisión del modelo base en su
+- **Tamaño de descarga.** La [biblioteca de Ollama](https://ollama.com/llmvision/glimpse-v1) ofrece una versión de 5.0 GB (Q8_0, que el desarrollador recomienda encarecidamente si el hardware lo permite) y otra Q4_K_M de 3.3 GB, con una pérdida de calidad que describe como media.
+- **Límites conocidos.** Glimpse-v1 resume una sola imagen de cámara con su propio prompt, no es un modelo de chat y solo admite inglés. El desarrollador señala alucinaciones cuando la memoria de LLM Vision está activada (consejo: desactivarla) y coches que a veces se consideran parados, lo que da «no
+- **No sirve para identificar.** La ficha del modelo indica que no está diseñado para identificar personas, reconocimiento biométrico, vigilancia de personas identificables ni decisiones críticas para la seguridad.
+- **Modelos generales.** La documentación también recomienda gemma3:12b para autoalojamiento, indicando que cabe en 12 GB de VRAM, y cita gemma3 y qwen2.5vl como modelos de Ollama recomendados.
+- **Ollama en otro equipo.** Si Home Assistant y Ollama se ejecutan en equipos distintos, la documentación indica definir OLLAMA_HOST como 0.0.0.0, lo que hace que Ollama sea accesible desde la red; hazlo solo en una red de confianza.
+- Dos ajustes pueden ampliar adónde van los datos. El proveedor de respaldo, opcional, reintenta una petición fallida con un segundo proveedor, así que un respaldo en la nube puede recibir fotogramas aunque tu proveedor principal sea local. Preguntar a Assist por los eventos guardados requiere una int
+- Las cámaras graban a personas. Grabar y analizar imágenes de visitantes, vecinos, empleados o espacios públicos puede estar limitado por la normativa de protección de datos y privacidad: consulta las reglas de tu país, orienta las cámaras en consecuencia e informa a las personas cuando sea obligator
+- **Funcionamiento totalmente local.** La documentación describe Ollama, Open WebUI y LocalAI como proveedores autoalojados, pero su guía para preguntar a Assist cita integraciones de conversación de OpenAI, Google y Anthropic, así que allí no se documenta una configuración local de extremo a extremo.
+- **Requisitos de hardware de Glimpse-v1.** El desarrollador indica tamaños de descarga pero ningún requisito de RAM o VRAM, y las condiciones de Gemma incluyen restricciones de uso que conviene leer.
+- [Frigate](/es/smart-home/frigate-nvr-home-assistant-setup)
+- Grabador de vídeo en red con sus propios resúmenes de eventos y descripciones de objetos con IA generativa
+- ¿LLM Vision es una app de cámara para mi móvil?
+- No. Es una integración que funciona dentro de Home Assistant y usa las cámaras que Home Assistant ya puede mostrar. Los resultados llegan al móvil como notificaciones a través de la app de Home Assistant.
+- ¿Qué modelo local conviene usar con LLM Vision?
+- Según la documentación, funciona mejor con Glimpse-v1 a través de Ollama; también recomienda gemma3:12b para autoalojamiento en 12 GB de VRAM. Glimpse-v1 solo admite inglés. PromptQuorum no ha comparado los modelos.
+- ¿Puede LLM Vision abrir puertas o servir como sistema de seguridad?
+- La documentación desaconseja usarlo para abrir puertas automáticamente o para acciones igual de críticas, y la ficha de Glimpse-v1 indica que no debe ser la única señal para una respuesta de emergencia. Los modelos de visión pueden describir cosas que no están.
+- ¿Puedo preguntar a Home Assistant qué pasó en la puerta de casa?
+- Sí, si los eventos se guardan en la línea de tiempo, hay una integración de conversación conectada a Assist y añades el breve script de la documentación que devuelve los eventos. Los ejemplos documentados son integraciones en la nube.
+- LLM Vision convierte en texto las imágenes de cámara, los vídeos y los eventos de Frigate de Home Assistant mediante un modelo de visión que tú eliges, es gratuito bajo Apache-2.0 y una rama beta de la 1.7.3 recibió commits el 12 de noviembre de 2026. En contra, no trae un modelo propio, los proveed
+- [Sitio web de LLM Vision](https://llmvision.org) — funciones, proveedores, privacidad y notas de instalación, consultado el 18 de diciembre de 2026.
+- [Página de Glimpse-v1](https://llmvision.org/glimpse/) — descripción del modelo y disponibilidad, consultada el 18 de diciembre de 2026.
+- [LLM Vision en GitHub](https://github.com/valentinfrlch/ha-llmvision) — README, licencia, manifiesto y commits, consultados el 18 de diciembre de 2026.
+- [Versión v1.7.2 en GitHub](https://github.com/valentinfrlch/ha-llmvision/releases/tag/v1.7.2) — versión del 3 de septiembre de 2026, consultada el 18 de diciembre de 2026.
+- [Política de privacidad](https://github.com/valentinfrlch/ha-llmvision/blob/main/PRIVACY.md) — telemetría y tratamiento de datos, vigente desde el 15 de febrero de 2026, consultada el 18 de diciembre de 2026.
+- [Documentación de LLM Vision](https://llm-vision.gitbook.io/getting-started) — blueprint, proveedores, ajustes y modelos recomendados, consultada el 18 de diciembre de 2026.
+- [Ficha del modelo Glimpse-v1](https://huggingface.co/llmvision/glimpse-v1) — licencia, uso previsto y limitaciones, consultada el 18 de diciembre de 2026.
+- [Glimpse-v1 en la biblioteca de Ollama](https://ollama.com/llmvision/glimpse-v1) — tamaños de descarga y limitaciones conocidas, consultada el 18 de diciembre de 2026.
+- [Versión preliminar v1.7.3-beta.1 en GitHub](https://github.com/valentinfrlch/ha-llmvision/releases/tag/v1.7.3-beta.1) — versión preliminar del 6 de noviembre de 2026, consultada el 18 de diciembre de 2026.
+- [Documentación de Frigate: review summaries](https://docs.frigate.video/configuration/genai/genai_review/) y [Frigate en GitHub](https://github.com/blakeblackshear/frigate) — IA generativa integrada y licencia MIT, consultadas el 18 de diciembre de 2026.
+- [Configurar Frigate NVR](/es/smart-home/frigate-nvr-home-assistant-setup) — detectores, zonas y conexión con Home Assistant para el grabador que genera los eventos de Frigate.
+- [Cámaras de seguridad con IA local](/es/smart-home/local-ai-security-camera) — mantener el análisis de las cámaras en tu red con Frigate.
+- [Conectar Ollama a Home Assistant](/es/smart-home/home-assistant-ollama-integration) — el servidor de Ollama que LLM Vision puede usar como proveedor local.
+- LLM Vision pour Home Assistant : analyse des caméras
+- LLM Vision est une intégration gratuite pour Home Assistant qui envoie des images de caméra, des clips vidéo et des événements Frigate à un modèle de langage multimodal et renvoie une description textuelle que les notifications, les automatisations et une chronologie d’événements peuvent exploiter. 
+- **LLM Vision (version 1.7.2) est une intégration Home Assistant gratuite, sous licence Apache-2.0, qui fait décrire images de caméra, vidéos, flux en direct et événements Frigate par un modèle de langage doté de vision.** Elle est livrée sans modèle : vous connectez un fournisseur d’IA local ou clou
+- Notifications et automatisations
+- notifications-and-automations
+- Modèles locaux recommandés
+- Maintenance : la version 1.7.2 (3 septembre 2026) est la dernière version stable ; la préversion 1.7.3-beta.1 a suivi le 6 novembre 2026 et sa branche a reçu des commits jusqu’au 12 novembre 2026 ; aucun avertissement de projet abandonné ne s’applique.
+- Ce test s’appuie sur llmvision.org, la documentation, le dépôt GitHub, son fichier de confidentialité et les pages du modèle Glimpse-v1. PromptQuorum n’a ni installé, ni exécuté, ni mesuré l’intégration ; la vitesse, la précision de détection et la qualité des descriptions ne sont donc pas évaluées.
+- Version testée : 1.7.2 (3 septembre 2026, GitHub). Le manifeste de l’intégration dans le dépôt indique encore 1.7.1 et le site v1.7.0 : tous deux sont en retard sur la version publiée. Le dépôt n’indique aucune version minimale de Home Assistant, et les utilisateurs de Home Assistant Container devro
+- **Chronologie et mémoire.** Les événements ne sont enregistrés que si « remember » est activé ; avec « important », ils sont classés et conservés seulement s’ils sont jugés importants, puis apparaissent comme entités de calendrier. Les interroger via Assist nécessite une intégration de conversation.
+- **Glimpse-v1.** Le modèle de vision et de langage ouvert du développeur, de 4 milliards de paramètres, pour résumer les événements de sécurité à domicile, en bêta, sur [Hugging Face et la bibliothèque Ollama](https://llmvision.org/glimpse/).
+- notifications-and-automations
+- Notifications et automatisations à partir des événements caméra
+- **Le développeur fournit un blueprint officiel, Event Summary, qui transforme un changement d’état d’une caméra ou d’un détecteur de mouvement en notification sur téléphone avec un résumé.** Un blueprint est une automatisation Home Assistant prête à l’emploi, que vous configurez au lieu de l’écrire.
+- **Valeurs par défaut.** La documentation indique un délai de répit de 10 minutes, un enregistrement de 5 secondes, 3 images analysées et une largeur d’image de 1 280 pixels.
+- **Déroulement de la notification.** Une notification simple arrive d’abord, puis elle est mise à jour quand le résumé est prêt. La documentation ne montre un aperçu en direct que sur iOS ; Android affiche un instantané.
+- **Frigate.** Avec Frigate, l’intégration officielle Frigate pour Home Assistant doit aussi être installée.
+- **Mises à jour.** Réimportez le blueprint après les mises à jour de LLM Vision et gardez l’intégration, la Timeline Card et le blueprint sur des versions concordantes.
+- **Maîtrise des coûts.** Avec un fournisseur cloud payant, le délai de répit limite la fréquence d’exécution de l’automatisation, donc celle de la facturation.
+- **Actions critiques.** La documentation met en garde : n’utilisez pas LLM Vision pour déverrouiller automatiquement des portes ni pour des actions aussi critiques.
+- Les modèles locaux recommandés par le développeur
+- **Pour une installation locale, la documentation indique que LLM Vision fonctionne au mieux avec le modèle maison Glimpse-v1 via Ollama.** Ce sont les recommandations du développeur ; PromptQuorum n’a comparé aucun de ces modèles.
+- **Glimpse-v1.** Environ 4 milliards de paramètres, construit sur Gemma 3 de Google et publié sous les [Gemma Terms of Use](https://ai.google.dev/gemma/terms) selon sa [fiche modèle](https://huggingface.co/llmvision/glimpse-v1). Le développeur annonce une précision 1,9 fois supérieure à celle du modè
+- **Taille du téléchargement.** La [bibliothèque Ollama](https://ollama.com/llmvision/glimpse-v1) propose une version de 5.0 GB (Q8_0, vivement recommandée par le développeur si le matériel suit) et une version Q4_K_M de 3.3 GB, avec une perte de qualité qualifiée de moyenne.
+- **Limites connues.** Glimpse-v1 résume une seule image de caméra avec son propre prompt, ce n’est pas un modèle de discussion et il ne comprend que l’anglais. Le développeur signale des hallucinations quand la mémoire de LLM Vision est activée (conseil : la désactiver) et des voitures parfois jugées
+- **Pas d’identification.** La fiche modèle précise qu’il n’est pas conçu pour l’identification de personnes, la reconnaissance biométrique, la surveillance de personnes identifiables ni les décisions critiques pour la sécurité.
+- **Modèles généralistes.** La documentation recommande aussi gemma3:12b en auto-hébergement, en indiquant qu’il tient dans 12 GB de VRAM, et cite gemma3 et qwen2.5vl parmi les modèles Ollama recommandés.
+- **Ollama sur une autre machine.** Si Home Assistant et Ollama tournent sur des machines différentes, la documentation fait définir OLLAMA_HOST sur 0.0.0.0, ce qui rend Ollama accessible depuis le réseau ; ne le faites que sur un réseau de confiance.
+- Deux réglages peuvent élargir la destination des données. Le fournisseur de repli, facultatif, relance une requête échouée auprès d’un second fournisseur : un repli cloud peut donc recevoir des images même si votre fournisseur principal est local. Interroger Assist sur les événements enregistrés néc
+- Les caméras filment des personnes. L’enregistrement et l’analyse d’images de visiteurs, de voisins, de salariés ou de l’espace public peuvent être limités par le droit à la protection des données et à la vie privée : vérifiez les règles applicables chez vous, orientez les caméras en conséquence et i
+- **Fonctionnement entièrement local.** La documentation présente Ollama, Open WebUI et LocalAI comme fournisseurs auto-hébergés, mais son guide pour interroger Assist cite des intégrations de conversation d’OpenAI, de Google et d’Anthropic : une installation locale de bout en bout n’y est donc pas do
+- **Besoins matériels de Glimpse-v1.** Le développeur indique les tailles de téléchargement mais aucune exigence de RAM ou de VRAM, et les conditions Gemma comportent des restrictions d’usage à lire.
+- [Frigate](/fr/smart-home/frigate-nvr-home-assistant-setup)
+- Enregistreur vidéo réseau avec ses propres résumés d’événements et descriptions d’objets par IA générative
+- LLM Vision est-il une application caméra pour mon téléphone ?
+- Non. C’est une intégration qui fonctionne dans Home Assistant et utilise les caméras que Home Assistant sait déjà afficher. Les résultats arrivent sur le téléphone sous forme de notifications via l’application Home Assistant.
+- Quel modèle local utiliser avec LLM Vision ?
+- Selon la documentation, il fonctionne au mieux avec Glimpse-v1 via Ollama ; elle recommande aussi gemma3:12b en auto-hébergement dans 12 GB de VRAM. Glimpse-v1 ne comprend que l’anglais. PromptQuorum n’a pas comparé ces modèles.
+- LLM Vision peut-il déverrouiller des portes ou servir de système de sécurité ?
+- La documentation déconseille de l’utiliser pour déverrouiller automatiquement des portes ou pour des actions aussi critiques, et la fiche de Glimpse-v1 déconseille d’en faire le seul signal pour une intervention d’urgence. Les modèles de vision peuvent décrire des choses qui n’existent pas.
+- Puis-je demander à Home Assistant ce qui s’est passé à la porte d’entrée ?
+- Oui, si les événements sont enregistrés dans la chronologie, si une intégration de conversation est reliée à Assist et si vous ajoutez le court script de la documentation qui renvoie les événements. Les exemples documentés sont des intégrations cloud.
+- LLM Vision transforme les images de caméra, les vidéos et les événements Frigate de Home Assistant en texte grâce à un modèle de vision de votre choix, il est gratuit sous Apache-2.0 et une branche bêta de la 1.7.3 a reçu des commits le 12 novembre 2026. En contrepartie, il n’apporte aucun modèle pr
+- [Site web de LLM Vision](https://llmvision.org) — fonctions, fournisseurs, confidentialité et notes d’installation, consulté le 18 décembre 2026.
+- [Page de Glimpse-v1](https://llmvision.org/glimpse/) — description du modèle et disponibilité, consultée le 18 décembre 2026.
+- [LLM Vision sur GitHub](https://github.com/valentinfrlch/ha-llmvision) — README, licence, manifeste et commits, consultés le 18 décembre 2026.
+- [Version GitHub v1.7.2](https://github.com/valentinfrlch/ha-llmvision/releases/tag/v1.7.2) — version du 3 septembre 2026, consultée le 18 décembre 2026.
+- [Politique de confidentialité](https://github.com/valentinfrlch/ha-llmvision/blob/main/PRIVACY.md) — télémétrie et traitement des données, en vigueur depuis le 15 février 2026, consultée le 18 décembre 2026.
+- [Documentation de LLM Vision](https://llm-vision.gitbook.io/getting-started) — blueprint, fournisseurs, réglages et modèles recommandés, consultée le 18 décembre 2026.
+- [Fiche modèle de Glimpse-v1](https://huggingface.co/llmvision/glimpse-v1) — licence, usage prévu et limites, consultée le 18 décembre 2026.
+- [Glimpse-v1 dans la bibliothèque Ollama](https://ollama.com/llmvision/glimpse-v1) — tailles de téléchargement et limites connues, consultée le 18 décembre 2026.
+- [Préversion GitHub v1.7.3-beta.1](https://github.com/valentinfrlch/ha-llmvision/releases/tag/v1.7.3-beta.1) — préversion du 6 novembre 2026, consultée le 18 décembre 2026.
+- [Documentation Frigate : review summaries](https://docs.frigate.video/configuration/genai/genai_review/) et [Frigate sur GitHub](https://github.com/blakeblackshear/frigate) — IA générative intégrée et licence MIT, consultées le 18 décembre 2026.
+- [Installer Frigate NVR](/fr/smart-home/frigate-nvr-home-assistant-setup) — détecteurs, zones et liaison avec Home Assistant pour l’enregistreur à l’origine des événements Frigate.
+- [Caméras de surveillance avec IA locale](/fr/smart-home/local-ai-security-camera) — garder l’analyse des caméras sur votre réseau avec Frigate.
+- [Connecter Ollama à Home Assistant](/fr/smart-home/home-assistant-ollama-integration) — le serveur Ollama que LLM Vision peut utiliser comme fournisseur local.
+- LLM Vision Home Assistant解析レビュー
+- LLM Visionは、カメラ画像・動画クリップ・Frigateイベントをマルチモーダル言語モデルに送り、通知・オートメーション・イベントタイムラインで使えるテキスト説明を返す、無料のHome Assistant連携です。AIの処理は自分では行わず、Ollama、Open WebUI、LocalAIを自分のハードウェアで動かすか、クラウドサービスを接続して利用します。開発者はValentin Fröhlich氏です。このレビューは、[公式サイト](https://llmvision.org)、[ドキュメント](https://llm-vision.gitbook.io/getting-star
+- **LLM Vision（バージョン1.7.2）は、画像対応の言語モデルにカメラ画像・動画・ライブストリーム・Frigateイベントを説明させる、Apache-2.0ライセンスの無料Home Assistant連携です。** モデルは付属せず、ローカルかクラウドのAIプロバイダーを接続します。
+- notifications-and-automations
+- メンテナンス：バージョン1.7.2（2026年9月3日）が最新の安定版です。2026年11月6日にプレリリース版1.7.3-beta.1が公開され、そのブランチには2026年11月12日までコミットがあるため、放置プロジェクトの警告は該当しません。
+- このレビューは、llmvision.org、ドキュメント、GitHubリポジトリ、プライバシーファイル、Glimpse-v1モデルのページに基づきます。PromptQuorumは連携をインストール・実行・計測していないため、速度、検出精度、説明の質は評価していません。
+- 確認したバージョン：1.7.2（2026年9月3日、GitHub）。リポジトリ内の連携マニフェストはまだ1.7.1、サイトはv1.7.0と記載しており、どちらもリリースより遅れています。リポジトリには対応するHome Assistantの最小バージョンの記載がなく、Home Assistant Containerでは/mediaフォルダーのマウントが必要な場合があります。2026年11月6日にはプレリリース版[1.7.3-beta.1](https://github.com/valentinfrlch/ha-llmvision/releases/tag/v1.7.3-beta.1)が公開されま
+- **タイムラインとメモリー。** イベントは「remember」がオンのときだけ保存されます。「important」を使うと分類され、重要と判断されたものだけが残り、カレンダーエンティティとして表示されます。Assist経由でイベントについて尋ねるには、会話連携が必要です。
+- **Glimpse-v1。** 開発者が公開する、家庭の防犯イベントを要約するための40億パラメーターのオープンなビジョン言語モデル（ベータ版）で、[Hugging FaceとOllamaライブラリ](https://llmvision.org/glimpse/)で入手できます。
+- notifications-and-automations
+- **開発者は公式ブループリント「Event Summary」を提供しています。カメラやモーションセンサーの変化を、要約付きのスマートフォン通知にするものです。** ブループリントは、自分で書く代わりに設定して使う、用意済みのHome Assistantオートメーションです。
+- **初期値。** ドキュメントの初期値は、クールダウン10分、録画5秒、解析フレーム3枚、フレーム幅1,280ピクセルです。
+- **通知の流れ。** まず簡単な通知が届き、要約ができると更新されます。カメラのライブプレビューはドキュメントではiOSのみで、Androidはスナップショットを表示します。
+- **Frigate。** Frigateを使う場合は、Home Assistant向けの公式Frigate連携もインストールする必要があります。
+- **更新。** LLM Visionの更新後はブループリントを再インポートし、連携、Timeline Card、ブループリントのバージョンをそろえてください。
+- **費用の管理。** 有料のクラウドプロバイダーを使う場合、クールダウンがオートメーションの実行頻度、つまり課金の頻度を抑えます。
+- **重要な操作。** ドキュメントは、LLM Visionでドアを自動解錠するなど、同様に重要な操作には使わないよう警告しています。
+- **ローカル構成では、LLM VisionはOllama経由の開発者自身のGlimpse-v1と最もよく動くとドキュメントは述べています。** これは開発者の推奨であり、PromptQuorumはどのモデルも比較していません。
+- **Glimpse-v1。** 約40億パラメーターで、GoogleのGemma 3をベースにし、[モデルカード](https://huggingface.co/llmvision/glimpse-v1)によると[Gemma Terms of Use](https://ai.google.dev/gemma/terms)のもとで公開されています。開発者は、家庭の防犯というタスクでベースモデルの1.9倍の精度だと報告しています。
+- **ダウンロードサイズ。** [Ollamaライブラリ](https://ollama.com/llmvision/glimpse-v1)には5.0 GB版（Q8_0。ハードウェアが対応できるなら開発者が強く推奨）と、中程度の品質低下があるとされる3.3 GBのQ4_K_M版があります。
+- **既知の制限。** Glimpse-v1は専用プロンプトで1枚のカメラ画像を要約するモデルで、チャットモデルではなく、英語のみ対応です。開発者は、LLM Visionのメモリーがオンだと幻覚が起きること（対策：メモリーを無効化）と、車が停車中と判断されて「no activity」になる場合があることを挙げています。
+- **本人識別には使えません。** モデルカードは、人物の識別、生体認証、特定できる人の監視、安全に関わる判断を想定していないと述べています。
+- **汎用モデル。** ドキュメントはセルフホスト向けにgemma3:12bも推奨し、12 GBのVRAMに収まると述べています。Ollamaの推奨モデルとしてgemma3とqwen2.5vlも挙げています。
+- **別のマシンのOllama。** Home AssistantとOllamaを別々のマシンで動かす場合、ドキュメントはOLLAMA_HOSTを0.0.0.0に設定させます。これによりOllamaはネットワークから到達可能になるため、信頼できるネットワークでのみ行ってください。
+- データの送信先が広がる設定が2つあります。任意のフォールバックプロバイダーは、失敗したリクエストを別のプロバイダーで再試行するため、主なプロバイダーがローカルでも、クラウドのフォールバックにはフレームが送られる可能性があります。保存されたイベントをAssistに尋ねるには会話連携が必要です。ドキュメントはOpenAI Conversationで動作確認したとし、GoogleとAnthropicの連携も動くはずだと述べています。いずれもクラウドサービスであり、イベントのタイトルと要約を受け取ることになります。
+- カメラには人が映ります。来訪者、近隣住民、従業員、公共の場所の映像を録画・解析することは、個人情報保護やプライバシーに関する法令で制限される場合があります。お住まいの地域のルールを確認し、カメラの向きを調整して、必要な場合は本人に知らせてください。これは法的助言ではありません。
+- **完全ローカル動作。** ドキュメントはOllama、Open WebUI、LocalAIをセルフホストのプロバイダーとして説明していますが、Assistに尋ねる手順で挙げているのはOpenAI、Google、Anthropicの会話連携であり、エンドツーエンドのローカル構成はそこに記載されていません。
+- **Glimpse-v1の必要ハードウェア。** 開発者はダウンロードサイズを示していますが、RAMやVRAMの要件は示していません。Gemmaの規約には利用制限があるため、確認してください。
+- [Frigate](/ja/smart-home/frigate-nvr-home-assistant-setup)
+- 独自の生成AIによるレビュー要約と物体の説明機能を持つネットワークビデオレコーダー
+- LLM Visionはスマートフォン用のカメラアプリですか？
+- いいえ。Home Assistant内で動く連携で、Home Assistantがすでに表示できるカメラを使います。結果はHome Assistantアプリの通知としてスマートフォンに届きます。
+- LLM Visionではどのローカルモデルを使うべきですか？
+- ドキュメントによると、Ollama経由のGlimpse-v1と最もよく動き、12 GBのVRAM内のセルフホスト向けにgemma3:12bも推奨しています。Glimpse-v1は英語のみ対応です。PromptQuorumはモデルを比較していません。
+- LLM Visionでドアの解錠やセキュリティシステムはできますか？
+- ドキュメントは、ドアの自動解錠など同様に重要な操作には使わないよう求めており、Glimpse-v1のモデルカードは緊急対応の唯一の判断材料にしないよう述べています。ビジョンモデルは存在しないものを説明することがあります。
+- 玄関で何があったかHome Assistantに尋ねられますか？
+- はい。イベントをタイムラインに保存し、会話連携をAssistに接続し、イベントを返す短いスクリプトをドキュメントから追加すれば可能です。ドキュメントの例はクラウド連携です。
+- LLM Visionは、Home Assistantのカメラ画像・動画・Frigateイベントを、選んだビジョンモデルでテキストに変換する無料のApache-2.0連携で、1.7.3のベータ版ブランチには2026年11月12日にコミットがありました。一方で、独自のモデルは付属せず、クラウドプロバイダーにはフレームが送られ、Home Assistantの最小バージョンやハードウェア要件の記載はなく、開発者のGlimpse-v1は英語のみで、精度と速度は未検証です。Ollama、Open WebUI、LocalAIを自分で動かせるHome Assistantユーザーに向いており、クラウドプロバイダ
+- [LLM Visionの公式サイト](https://llmvision.org) — 機能、プロバイダー、プライバシー、インストールの案内。2026年12月18日確認。
+- [Glimpse-v1のページ](https://llmvision.org/glimpse/) — モデルの説明と提供状況。2026年12月18日確認。
+- [GitHubのLLM Vision](https://github.com/valentinfrlch/ha-llmvision) — README、ライセンス、マニフェスト、コミット。2026年12月18日確認。
+- [GitHubリリースv1.7.2](https://github.com/valentinfrlch/ha-llmvision/releases/tag/v1.7.2) — 2026年9月3日のリリース。2026年12月18日確認。
+- [プライバシーポリシー](https://github.com/valentinfrlch/ha-llmvision/blob/main/PRIVACY.md) — テレメトリとデータの扱い。2026年2月15日施行、2026年12月18日確認。
+- [LLM Visionのドキュメント](https://llm-vision.gitbook.io/getting-started) — ブループリント、プロバイダー、設定、推奨モデル。2026年12月18日確認。
+- [Glimpse-v1のモデルカード](https://huggingface.co/llmvision/glimpse-v1) — ライセンス、想定用途、制限事項。2026年12月18日確認。
+- [OllamaライブラリのGlimpse-v1](https://ollama.com/llmvision/glimpse-v1) — ダウンロードサイズと既知の制限。2026年12月18日確認。
+- [GitHubプレリリースv1.7.3-beta.1](https://github.com/valentinfrlch/ha-llmvision/releases/tag/v1.7.3-beta.1) — 2026年11月6日のプレリリース。2026年12月18日確認。
+- [Frigateドキュメント：review summaries](https://docs.frigate.video/configuration/genai/genai_review/)と[GitHubのFrigate](https://github.com/blakeblackshear/frigate) — 内蔵の生成AIとMITライセンス。2026年12月18日確認。
+- [Frigate NVRのセットアップ](/ja/smart-home/frigate-nvr-home-assistant-setup) — Frigateイベントを生む録画システムの検出器、ゾーン、Home Assistant連携。
+- [ローカルAI防犯カメラ](/ja/smart-home/local-ai-security-camera) — Frigateでカメラ解析を自分のネットワーク内に保つ方法。
+- [OllamaをHome Assistantに接続](/ja/smart-home/home-assistant-ollama-integration) — LLM Visionがローカルのプロバイダーとして使えるOllamaサーバー。
+- LLM Vision no Home Assistant: análise das câmeras
+- O LLM Vision é uma integração gratuita do Home Assistant que envia imagens de câmera, clipes de vídeo e eventos do Frigate para um modelo de linguagem multimodal e devolve uma descrição em texto que notificações, automações e uma linha do tempo de eventos podem usar. Ele não faz nenhum trabalho de I
+- **O LLM Vision (versão 1.7.2) é uma integração gratuita do Home Assistant, com licença Apache-2.0, que faz um modelo de linguagem com visão descrever imagens de câmera, vídeos, transmissões ao vivo e eventos do Frigate.** Ele vem sem modelo: você conecta um provedor de IA local ou na nuvem.
+- Notificações e automações
+- notifications-and-automations
+- Modelos locais recomendados
+- Manutenção: a versão 1.7.2 (3 de setembro de 2026) é a versão estável mais recente; a pré-versão 1.7.3-beta.1 saiu em 6 de novembro de 2026 e o branch dela recebeu commits até 12 de novembro de 2026; nenhum aviso de projeto abandonado se aplica.
+- Esta análise se baseia em llmvision.org, na documentação, no repositório do GitHub, no arquivo de privacidade e nas páginas do modelo Glimpse-v1. A PromptQuorum não instalou, executou nem mediu a integração, portanto velocidade, precisão de detecção e qualidade das descrições não são avaliadas.
+- Versão analisada: 1.7.2 (3 de setembro de 2026, GitHub). O manifesto da integração no repositório ainda indica 1.7.1 e o site indica v1.7.0, então ambos estão atrasados em relação ao lançamento. O repositório não informa uma versão mínima do Home Assistant, e quem usa o Home Assistant Container talv
+- **Linha do tempo e memória.** Os eventos só são guardados se “remember” estiver ativado; com “important”, eles são classificados e mantidos apenas se forem considerados importantes, e aparecem como entidades de calendário. Perguntar sobre eles pelo Assist exige uma integração de conversação.
+- **Glimpse-v1.** O modelo aberto de visão e linguagem do próprio desenvolvedor, com 4 bilhões de parâmetros, para resumir eventos de segurança residencial, em beta, no [Hugging Face e na biblioteca do Ollama](https://llmvision.org/glimpse/).
+- notifications-and-automations
+- Notificações e automações a partir de eventos das câmeras
+- **O desenvolvedor oferece um blueprint oficial, o Event Summary, que transforma mudanças de uma câmera ou de um sensor de movimento em uma notificação no celular com um resumo.** Um blueprint é uma automação pronta do Home Assistant que você configura em vez de escrever.
+- **Padrões.** A documentação informa um intervalo de espera (cooldown) de 10 minutos, gravação de 5 segundos, 3 quadros analisados e largura de quadro de 1.280 pixels.
+- **Fluxo da notificação.** Primeiro chega uma notificação básica, atualizada quando o resumo fica pronto. A documentação mostra prévia ao vivo da câmera só no iOS; o Android exibe um snapshot.
+- **Frigate.** Com o Frigate, a integração oficial do Frigate para o Home Assistant também precisa estar instalada.
+- **Atualizações.** Reimporte o blueprint após atualizações do LLM Vision e mantenha a integração, o Timeline Card e o blueprint em versões compatíveis.
+- **Controle de custo.** Com um provedor pago na nuvem, o intervalo de espera limita a frequência com que a automação roda e, portanto, com que você é cobrado.
+- **Ações críticas.** A documentação avisa para não usar o LLM Vision para destrancar portas automaticamente nem para ações igualmente críticas.
+- Modelos locais recomendados pelo desenvolvedor
+- **Para uma configuração local, a documentação diz que o LLM Vision funciona melhor com o modelo próprio Glimpse-v1 pelo Ollama.** São recomendações do desenvolvedor; a PromptQuorum não comparou nenhum deles.
+- **Glimpse-v1.** Cerca de 4 bilhões de parâmetros, construído sobre o Gemma 3 do Google e lançado sob os [Gemma Terms of Use](https://ai.google.dev/gemma/terms), segundo o [cartão do modelo](https://huggingface.co/llmvision/glimpse-v1). O desenvolvedor informa 1,9 vez a precisão do modelo base na tar
+- **Tamanho do download.** A [biblioteca do Ollama](https://ollama.com/llmvision/glimpse-v1) lista uma versão de 5.0 GB (Q8_0, que o desenvolvedor recomenda fortemente se o hardware aguentar) e uma versão Q4_K_M de 3.3 GB, com perda de qualidade descrita como média.
+- **Limites conhecidos.** O Glimpse-v1 resume uma única imagem de câmera com um prompt próprio, não é um modelo de chat e só aceita inglês. O desenvolvedor cita alucinações quando a memória do LLM Vision está ativada (conselho: desativar) e carros às vezes avaliados como parados, o que resulta em “no 
+- **Não serve para identificação.** O cartão do modelo diz que ele não foi projetado para identificação de pessoas, reconhecimento biométrico, vigilância de pessoas identificáveis nem decisões críticas de segurança.
+- **Modelos gerais.** A documentação também recomenda o gemma3:12b para auto-hospedagem, informando que ele cabe em 12 GB de VRAM, e cita gemma3 e qwen2.5vl como modelos recomendados do Ollama.
+- **Ollama em outra máquina.** Se o Home Assistant e o Ollama rodam em máquinas diferentes, a documentação manda definir OLLAMA_HOST como 0.0.0.0, o que torna o Ollama acessível pela rede; faça isso só em uma rede de confiança.
+- Duas configurações podem ampliar o destino dos dados. O provedor de fallback, opcional, repete uma solicitação que falhou em um segundo provedor, então um fallback na nuvem pode receber quadros mesmo que o seu provedor principal seja local. Perguntar ao Assist sobre eventos guardados exige uma integ
+- Câmeras registram pessoas. Gravar e analisar imagens de visitantes, vizinhos, funcionários ou do espaço público pode ser restringido pela legislação de proteção de dados e privacidade: verifique as regras do lugar onde você mora, posicione as câmeras de acordo e informe as pessoas quando for exigido
+- **Operação totalmente local.** A documentação descreve Ollama, Open WebUI e LocalAI como provedores auto-hospedados, mas o guia para perguntar ao Assist cita integrações de conversação da OpenAI, do Google e da Anthropic, então uma configuração local de ponta a ponta não está documentada ali.
+- **Requisitos de hardware do Glimpse-v1.** O desenvolvedor informa tamanhos de download, mas nenhum requisito de RAM ou VRAM, e os termos do Gemma trazem restrições de uso que vale a pena ler.
+- [Frigate](/pt/smart-home/frigate-nvr-home-assistant-setup)
+- Gravador de vídeo em rede com resumos de eventos e descrições de objetos próprios por IA generativa
+- O LLM Vision é um app de câmera para o meu celular?
+- Não. É uma integração que roda dentro do Home Assistant e usa as câmeras que o Home Assistant já consegue exibir. Os resultados chegam ao celular como notificações pelo app do Home Assistant.
+- Qual modelo local devo usar com o LLM Vision?
+- Segundo a documentação, ele funciona melhor com o Glimpse-v1 pelo Ollama; ela também recomenda o gemma3:12b para auto-hospedagem em 12 GB de VRAM. O Glimpse-v1 só aceita inglês. A PromptQuorum não comparou os modelos.
+- O LLM Vision pode destrancar portas ou funcionar como sistema de segurança?
+- A documentação recomenda não usá-lo para destrancar portas automaticamente nem para ações igualmente críticas, e o cartão do Glimpse-v1 diz para não usá-lo como único sinal para resposta a emergências. Modelos de visão podem descrever coisas que não existem.
+- Posso perguntar ao Home Assistant o que aconteceu na porta da frente?
+- Sim, se os eventos forem guardados na linha do tempo, houver uma integração de conversação conectada ao Assist e você adicionar o pequeno script da documentação que devolve os eventos. Os exemplos documentados são integrações na nuvem.
+- O LLM Vision transforma imagens de câmera, vídeos e eventos do Frigate no Home Assistant em texto por meio de um modelo de visão que você escolhe, é gratuito sob Apache-2.0 e um branch beta da 1.7.3 recebeu commits em 12 de novembro de 2026. Em contrapartida, não traz modelo próprio, provedores na n
+- [Site do LLM Vision](https://llmvision.org) — recursos, provedores, privacidade e notas de instalação, consultado em 18 de dezembro de 2026.
+- [Página do Glimpse-v1](https://llmvision.org/glimpse/) — descrição do modelo e disponibilidade, consultada em 18 de dezembro de 2026.
+- [LLM Vision no GitHub](https://github.com/valentinfrlch/ha-llmvision) — README, licença, manifesto e commits, consultados em 18 de dezembro de 2026.
+- [Versão v1.7.2 no GitHub](https://github.com/valentinfrlch/ha-llmvision/releases/tag/v1.7.2) — versão de 3 de setembro de 2026, consultada em 18 de dezembro de 2026.
+- [Política de privacidade](https://github.com/valentinfrlch/ha-llmvision/blob/main/PRIVACY.md) — telemetria e tratamento de dados, em vigor desde 15 de fevereiro de 2026, consultada em 18 de dezembro de 2026.
+- [Documentação do LLM Vision](https://llm-vision.gitbook.io/getting-started) — blueprint, provedores, configurações e modelos recomendados, consultada em 18 de dezembro de 2026.
+- [Cartão do modelo Glimpse-v1](https://huggingface.co/llmvision/glimpse-v1) — licença, uso previsto e limitações, consultado em 18 de dezembro de 2026.
+- [Glimpse-v1 na biblioteca do Ollama](https://ollama.com/llmvision/glimpse-v1) — tamanhos de download e limitações conhecidas, consultada em 18 de dezembro de 2026.
+- [Pré-versão v1.7.3-beta.1 no GitHub](https://github.com/valentinfrlch/ha-llmvision/releases/tag/v1.7.3-beta.1) — pré-versão de 6 de novembro de 2026, consultada em 18 de dezembro de 2026.
+- [Documentação do Frigate: review summaries](https://docs.frigate.video/configuration/genai/genai_review/) e [Frigate no GitHub](https://github.com/blakeblackshear/frigate) — IA generativa integrada e licença MIT, consultadas em 18 de dezembro de 2026.
+- [Configurar o Frigate NVR](/pt/smart-home/frigate-nvr-home-assistant-setup) — detectores, zonas e conexão com o Home Assistant para o gravador por trás dos eventos do Frigate.
+- [Câmeras de segurança com IA local](/pt/smart-home/local-ai-security-camera) — manter a análise das câmeras na sua rede com o Frigate.
+- [Conectar o Ollama ao Home Assistant](/pt/smart-home/home-assistant-ollama-integration) — o servidor Ollama que o LLM Vision pode usar como provedor local.
+- LLM Vision مع Home Assistant: مراجعة الكاميرات
+- LLM Vision تكامل مجاني مع Home Assistant يرسل صور الكاميرات ومقاطع الفيديو وأحداث Frigate إلى نموذج لغوي متعدد الوسائط ويعيد وصفًا نصيًا يمكن للإشعارات والأتمتة والجدول الزمني للأحداث الاستفادة منه. لا ينفذ التكامل أي عمل للذكاء الاصطناعي بنفسه: تربط به مزوّدًا، إما Ollama أو Open WebUI أو LocalAI ع
+- **LLM Vision (الإصدار 1.7.2) تكامل مجاني مع Home Assistant بترخيص Apache-2.0، يجعل نموذجًا لغويًا يدعم الرؤية يصف صور الكاميرات ومقاطع الفيديو والبث المباشر وأحداث Frigate.** يأتي بلا نموذج: تربط به مزوّد ذكاء اصطناعي محليًا أو سحابيًا.
+- notifications-and-automations
+- النماذج المحلية الموصى بها
+- الصيانة: الإصدار 1.7.2 (3 سبتمبر 2026) هو أحدث إصدار مستقر؛ وصدر الإصدار التمهيدي 1.7.3-beta.1 في 6 نوفمبر 2026 وتلقى فرعه تعديلات حتى 12 نوفمبر 2026، لذا لا ينطبق تحذير المشروع المتوقف.
+- تستند هذه المراجعة إلى llmvision.org والتوثيق ومستودع GitHub وملف الخصوصية وصفحات نموذج Glimpse-v1. لم تثبّت PromptQuorum التكامل ولم تشغّله ولم تقِس أداءه، لذلك لا يُقيَّم هنا السرعة ولا دقة الكشف ولا جودة الأوصاف.
+- الإصدار المراجَع: 1.7.2 (3 سبتمبر 2026، GitHub). لا يزال ملف manifest للتكامل في المستودع يذكر 1.7.1، ويذكر الموقع v1.7.0، فكلاهما متأخر عن الإصدار المنشور. لا يذكر المستودع حدًّا أدنى لإصدار Home Assistant، وقد يحتاج مستخدمو Home Assistant Container إلى ربط المجلد /media. ونُشر في 6 نوفمبر 2026 إصد
+- **الجدول الزمني والذاكرة.** لا تُخزَّن الأحداث إلا إذا كان خيار \"remember\" مفعّلًا؛ ومع \"important\" تُصنَّف ولا تُحفظ إلا ما يُعدّ مهمًا، وتظهر ككيانات تقويم. ويتطلب السؤال عنها عبر Assist تكامل محادثة.
+- **Glimpse-v1.** نموذج الرؤية واللغة المفتوح الخاص بالمطوّر بحجم 4 مليارات معامل لتلخيص أحداث أمان المنزل، في المرحلة التجريبية، على [Hugging Face ومكتبة Ollama](https://llmvision.org/glimpse/).
+- notifications-and-automations
+- الإشعارات والأتمتة انطلاقًا من أحداث الكاميرا
+- **يقدّم المطوّر مخططًا رسميًا (blueprint) باسم Event Summary يحوّل تغيّرات الكاميرا أو مستشعر الحركة إلى إشعار على الهاتف مع ملخص.** المخطط أتمتة جاهزة في Home Assistant تضبطها بدل أن تكتبها.
+- **القيم الافتراضية.** يذكر التوثيق فترة تهدئة (cooldown) قدرها 10 دقائق، وتسجيلًا مدته 5 ثوانٍ، و3 إطارات محلَّلة، وعرض إطار 1,280 بكسل.
+- **مسار الإشعار.** يصل أولًا إشعار بسيط ثم يُحدَّث عند جاهزية الملخص. ولا يعرض التوثيق معاينة مباشرة للكاميرا إلا على iOS؛ أما Android فيعرض لقطة.
+- **Frigate.** عند استخدام Frigate يجب تثبيت تكامل Frigate الرسمي لـ Home Assistant أيضًا.
+- **التحديثات.** أعد استيراد المخطط بعد تحديثات LLM Vision، وأبقِ التكامل وTimeline Card والمخطط على إصدارات متوافقة.
+- **ضبط التكلفة.** مع مزوّد سحابي مدفوع، تحدّ فترة التهدئة من تكرار تشغيل الأتمتة وبالتالي من تكرار محاسبتك.
+- **الإجراءات الحساسة.** يحذّر التوثيق من استخدام LLM Vision لفتح الأبواب تلقائيًا أو لإجراءات حساسة مماثلة.
+- النماذج المحلية التي يوصي بها المطوّر
+- **يقول التوثيق إن LLM Vision يعمل، في الإعداد المحلي، على أفضل وجه مع نموذج المطوّر Glimpse-v1 عبر Ollama.** هذه توصيات المطوّر؛ ولم تقارن PromptQuorum أيًّا منها.
+- **Glimpse-v1.** نحو 4 مليارات معامل، مبني على Gemma 3 من Google ومنشور وفق [Gemma Terms of Use](https://ai.google.dev/gemma/terms) بحسب [بطاقة النموذج](https://huggingface.co/llmvision/glimpse-v1). ويذكر المطوّر دقة تبلغ 1.9 ضعف دقة النموذج الأساسي في مهمة أمن المنزل.
+- **حجم التنزيل.** تعرض [مكتبة Ollama](https://ollama.com/llmvision/glimpse-v1) إصدارًا بحجم 5.0 GB (Q8_0، ويوصي به المطوّر بشدة إن كان العتاد يسمح) وإصدار Q4_K_M بحجم 3.3 GB مع فقدان متوسط في الجودة بحسب الوصف.
+- **القيود المعروفة.** يلخّص Glimpse-v1 صورة كاميرا واحدة بموجّه خاص به، وليس نموذج محادثة، ولا يدعم سوى الإنجليزية. ويذكر المطوّر حدوث هلوسة عند تفعيل ذاكرة LLM Vision (النصيحة: عطّل الذاكرة)، وأن السيارات تُعدّ أحيانًا متوقفة فتكون النتيجة \"no activity\".
+- **ليس للتعرّف على الهوية.** تقول بطاقة النموذج إنه غير مصمم لتحديد هوية الأشخاص أو التعرّف البيومتري أو مراقبة أشخاص يمكن تحديدهم أو القرارات الحرجة للسلامة.
+- **نماذج عامة.** يوصي التوثيق أيضًا بـ gemma3:12b للاستضافة الذاتية، ويذكر أنه يتسع في 12 GB من ذاكرة VRAM، ويسمّي gemma3 وqwen2.5vl ضمن نماذج Ollama الموصى بها.
+- **Ollama على جهاز آخر.** إذا كان Home Assistant وOllama على جهازين مختلفين، يطلب التوثيق ضبط OLLAMA_HOST على 0.0.0.0، ما يجعل Ollama متاحًا عبر الشبكة؛ فلا تفعل ذلك إلا على شبكة تثق بها.
+- هناك إعدادان قد يوسّعان وجهة البيانات. يعيد المزوّد الاحتياطي الاختياري محاولة الطلب الفاشل لدى مزوّد ثانٍ، لذا قد يتلقى مزوّد احتياطي سحابي إطارات حتى لو كان مزوّدك الرئيسي محليًا. ويتطلب سؤال Assist عن الأحداث المحفوظة تكامل محادثة: يذكر التوثيق أنه اختُبر مع OpenAI Conversation وأن تكاملَي Google
+- الكاميرات تصوّر الناس. قد تقيّد قوانين حماية البيانات والخصوصية تسجيل وتحليل صور الزوار أو الجيران أو الموظفين أو الأماكن العامة: تحقق من القواعد في مكان إقامتك، ووجّه الكاميرات وفقًا لذلك، وأبلغ الأشخاص حيث يُشترط ذلك. هذه ليست نصيحة قانونية.
+- **التشغيل المحلي بالكامل.** يصف التوثيق Ollama وOpen WebUI وLocalAI كمزوّدين يُستضافون ذاتيًا، لكن دليله لسؤال Assist يسمّي تكاملات محادثة من OpenAI وGoogle وAnthropic، لذا لا يوثّق هناك إعداد محلي من البداية إلى النهاية.
+- **متطلبات عتاد Glimpse-v1.** يذكر المطوّر أحجام التنزيل دون أي متطلب لذاكرة RAM أو VRAM، وتتضمن شروط Gemma قيود استخدام ينبغي قراءتها.
+- [Frigate](/ar/smart-home/frigate-nvr-home-assistant-setup)
+- مسجّل فيديو شبكي بملخصات أحداث ووصف للأجسام بالذكاء الاصطناعي التوليدي خاص به
+- هل LLM Vision تطبيق كاميرا لهاتفي؟
+- لا. إنه تكامل يعمل داخل Home Assistant ويستخدم الكاميرات التي يستطيع Home Assistant عرضها أصلًا. وتصل النتائج إلى الهاتف كإشعارات عبر تطبيق Home Assistant.
+- أي نموذج محلي أستخدم مع LLM Vision؟
+- يقول التوثيق إنه يعمل على أفضل وجه مع Glimpse-v1 عبر Ollama، ويوصي أيضًا بـ gemma3:12b للاستضافة الذاتية ضمن 12 GB من ذاكرة VRAM. ولا يدعم Glimpse-v1 سوى الإنجليزية. ولم تقارن PromptQuorum بين النماذج.
+- هل يستطيع LLM Vision فتح الأبواب أو العمل كنظام أمان؟
+- يقول التوثيق ألا يُستخدم لفتح الأبواب تلقائيًا أو لإجراءات حساسة مماثلة، وتقول بطاقة Glimpse-v1 ألا يكون الإشارة الوحيدة للاستجابة للطوارئ. وقد تصف النماذج البصرية أشياء غير موجودة.
+- هل يمكنني أن أسأل Home Assistant عمّا حدث عند الباب الأمامي؟
+- نعم، إذا كانت الأحداث محفوظة في الجدول الزمني، وكان تكامل محادثة مربوطًا بـ Assist، وأضفت النص البرمجي القصير من التوثيق الذي يعيد الأحداث. والأمثلة الموثّقة تكاملات سحابية.
+- يحوّل LLM Vision صور كاميرات Home Assistant ومقاطع الفيديو وأحداث Frigate إلى نص عبر نموذج بصري تختاره، وهو مجاني بترخيص Apache-2.0، وقد تلقى فرع تجريبي للإصدار 1.7.3 تعديلات في 12 نوفمبر 2026. في المقابل، لا يأتي بنموذج خاص، وتتلقى المزوّدات السحابية إطاراتك، ولم يُذكر حد أدنى لإصدار Home Assistant
+- [موقع LLM Vision](https://llmvision.org) — الميزات والمزوّدون والخصوصية وملاحظات التثبيت، جرى الاطلاع عليه في 18 ديسمبر 2026.
+- [صفحة Glimpse-v1](https://llmvision.org/glimpse/) — وصف النموذج وتوفره، جرى الاطلاع عليها في 18 ديسمبر 2026.
+- [LLM Vision على GitHub](https://github.com/valentinfrlch/ha-llmvision) — README والترخيص وملف manifest وسجل التعديلات، جرى الاطلاع عليها في 18 ديسمبر 2026.
+- [إصدار GitHub v1.7.2](https://github.com/valentinfrlch/ha-llmvision/releases/tag/v1.7.2) — إصدار 3 سبتمبر 2026، جرى الاطلاع عليه في 18 ديسمبر 2026.
+- [سياسة الخصوصية](https://github.com/valentinfrlch/ha-llmvision/blob/main/PRIVACY.md) — القياس عن بُعد ومعالجة البيانات، سارية من 15 فبراير 2026، جرى الاطلاع عليها في 18 ديسمبر 2026.
+- [توثيق LLM Vision](https://llm-vision.gitbook.io/getting-started) — المخطط والمزوّدون والإعدادات والنماذج الموصى بها، جرى الاطلاع عليه في 18 ديسمبر 2026.
+- [بطاقة نموذج Glimpse-v1](https://huggingface.co/llmvision/glimpse-v1) — الترخيص والاستخدام المقصود والقيود، جرى الاطلاع عليها في 18 ديسمبر 2026.
+- [Glimpse-v1 في مكتبة Ollama](https://ollama.com/llmvision/glimpse-v1) — أحجام التنزيل والقيود المعروفة، جرى الاطلاع عليها في 18 ديسمبر 2026.
+- [إصدار GitHub التمهيدي v1.7.3-beta.1](https://github.com/valentinfrlch/ha-llmvision/releases/tag/v1.7.3-beta.1) — إصدار تمهيدي بتاريخ 6 نوفمبر 2026، جرى الاطلاع عليه في 18 ديسمبر 2026.
+- [توثيق Frigate: review summaries](https://docs.frigate.video/configuration/genai/genai_review/) و[Frigate على GitHub](https://github.com/blakeblackshear/frigate) — الذكاء الاصطناعي التوليدي المدمج وترخيص MIT، جرى الاطلاع عليهما في 18 ديسمبر 2026.
+- [إعداد Frigate NVR](/ar/smart-home/frigate-nvr-home-assistant-setup) — الكواشف والمناطق والربط مع Home Assistant للمسجّل الذي تصدر عنه أحداث Frigate.
+- [كاميرات أمان بذكاء اصطناعي محلي](/ar/smart-home/local-ai-security-camera) — إبقاء تحليل الكاميرات داخل شبكتك باستخدام Frigate.
+- [ربط Ollama مع Home Assistant](/ar/smart-home/home-assistant-ollama-integration) — خادم Ollama الذي يمكن لـ LLM Vision استخدامه كمزوّد محلي.
+- LLM Vision评测：Home Assistant摄像头
+- LLM Vision 是一款免费的 Home Assistant 集成，它把摄像头图像、视频片段和 Frigate 事件发送给多模态语言模型，并返回文字描述，供通知、自动化和事件时间线使用。它本身不做任何 AI 运算：你需要接入一个提供方，既可以是自己硬件上的 Ollama、Open WebUI 或 LocalAI，也可以是云服务。开发者是 Valentin Fröhlich。本评测基于其[官网](https://llmvision.org)、[文档](https://llm-vision.gitbook.io/getting-started)、含发布版本和隐私文件的 [GitHub 仓库](
+- **LLM Vision（1.7.2 版）是一款采用 Apache-2.0 许可的免费 Home Assistant 集成，让具备视觉能力的语言模型描述摄像头图像、视频、实时流和 Frigate 事件。** 它不自带模型：你需要接入本地或云端的 AI 提供方。
+- notifications-and-automations
+- 维护：1.7.2 版（2026 年 9 月 3 日）是最新稳定版；2026 年 11 月 6 日发布了预发布版 1.7.3-beta.1，其分支的提交持续到 2026 年 11 月 12 日，因此不触发“项目停更”警告。
+- 本评测基于 llmvision.org、文档、GitHub 仓库、隐私文件和 Glimpse-v1 模型页面。PromptQuorum 没有安装、运行或测量该集成，因此速度、检测准确度和描述质量均未评估。
+- 核查的版本：1.7.2（2026 年 9 月 3 日，GitHub）。仓库中的集成清单仍写 1.7.1，官网写 v1.7.0，二者都落后于正式发布。仓库没有给出 Home Assistant 的最低版本，使用 Home Assistant Container 的用户可能需要挂载 /media 文件夹。2026 年 11 月 6 日发布了预发布版 [1.7.3-beta.1](https://github.com/valentinfrlch/ha-llmvision/releases/tag/v1.7.3-beta.1)，它不是稳定版。
+- **时间线与记忆。** 只有开启“remember”才会保存事件；开启“important”后，事件会被分类，只保留被判定为重要的，并显示为日历实体。通过 Assist 查询这些事件需要对话集成。
+- **Glimpse-v1。** 开发者自己的 40 亿参数开源视觉语言模型，用于总结家庭安防事件，处于测试阶段，可在 [Hugging Face 和 Ollama 库](https://llmvision.org/glimpse/)获取。
+- notifications-and-automations
+- **开发者提供官方蓝图 Event Summary，可把摄像头或运动传感器的变化变成带摘要的手机通知。** 蓝图是现成的 Home Assistant 自动化，只需配置，无需自己编写。
+- **默认值。** 文档给出的默认值是：冷却时间 10 分钟、录制 5 秒、分析 3 帧、画面宽度 1,280 像素。
+- **通知流程。** 先收到一条基础通知，摘要生成后再更新。文档中只有 iOS 显示摄像头实时预览；Android 显示快照。
+- **Frigate。** 使用 Frigate 时，还必须安装 Home Assistant 的官方 Frigate 集成。
+- **更新。** LLM Vision 更新后请重新导入蓝图，并让集成、Timeline Card 和蓝图保持匹配的版本。
+- **费用控制。** 使用付费云端提供方时，冷却时间限制自动化的运行频率，也就限制了计费频率。
+- **关键操作。** 文档警告不要用 LLM Vision 自动开锁，或执行类似的关键操作。
+- **文档称，在本地配置下，LLM Vision 配合通过 Ollama 运行的自家模型 Glimpse-v1 效果最好。** 这些是开发者的推荐，PromptQuorum 没有比较过其中任何一个。
+- **Glimpse-v1。** 约 40 亿参数，基于 Google 的 Gemma 3，根据其[模型卡](https://huggingface.co/llmvision/glimpse-v1)以 [Gemma Terms of Use](https://ai.google.dev/gemma/terms) 发布。开发者报告称，在家庭安防任务上其准确度是基础模型的 1.9 倍。
+- **下载大小。** [Ollama 库](https://ollama.com/llmvision/glimpse-v1)列出 5.0 GB 版本（Q8_0，硬件条件允许时开发者强烈推荐）和 3.3 GB 的 Q4_K_M 版本，后者标明有中等程度的质量损失。
+- **已知限制。** Glimpse-v1 用专用提示词总结单张摄像头图像，不是聊天模型，且只支持英语。开发者指出：开启 LLM Vision 的记忆功能时会产生幻觉（建议关闭记忆），汽车有时被判定为静止，从而输出“no activity”。
+- **不可用于识别身份。** 模型卡称它并非为人物识别、生物特征识别、监视可识别身份的人或安全攸关的决策而设计。
+- **通用模型。** 文档还推荐自托管使用 gemma3:12b，称其可装入 12 GB 显存，并把 gemma3 和 qwen2.5vl 列为推荐的 Ollama 模型。
+- **另一台机器上的 Ollama。** 如果 Home Assistant 和 Ollama 运行在不同机器上，文档要求把 OLLAMA_HOST 设为 0.0.0.0，这会让 Ollama 可从网络访问；请只在可信网络中这样做。
+- 有两项设置会扩大数据的去向。可选的备用提供方会在请求失败时改用第二个提供方重试，因此即使主提供方是本地的，云端备用方也可能收到画面帧。向 Assist 询问已保存的事件需要对话集成：文档称已用 OpenAI Conversation 测试，并表示 Google 和 Anthropic 的集成应该也能用；它们都是云服务，会收到事件标题和摘要。
+- 摄像头会拍到人。对访客、邻居、员工或公共区域进行录像和分析，可能受数据保护和隐私法律限制：请查阅你所在地的规定，相应调整摄像头朝向，并在法律要求时告知相关人员。本文不构成法律建议。
+- **完全本地运行。** 文档把 Ollama、Open WebUI 和 LocalAI 作为自托管提供方介绍，但向 Assist 提问的指南列出的是 OpenAI、Google 和 Anthropic 的对话集成，因此其中没有端到端的本地配置说明。
+- **Glimpse-v1 的硬件需求。** 开发者给出了下载大小，但没有 RAM 或显存要求；Gemma 条款包含使用限制，建议阅读。
+- [Frigate](/zh/smart-home/frigate-nvr-home-assistant-setup)
+- 网络视频录像机，自带生成式 AI 事件总结和物体描述功能
+- 不是。它是运行在 Home Assistant 里的集成，使用 Home Assistant 已经能显示的摄像头。结果通过 Home Assistant 应用以通知形式发到手机。
+- 文档称它配合通过 Ollama 运行的 Glimpse-v1 效果最好，并推荐自托管时在 12 GB 显存内使用 gemma3:12b。Glimpse-v1 只支持英语。PromptQuorum 没有比较过这些模型。
+- 文档建议不要用它自动开锁或执行类似的关键操作，Glimpse-v1 模型卡也说不要把它作为应急响应的唯一信号。视觉模型可能描述出并不存在的东西。
+- 我能问 Home Assistant 门口发生了什么吗？
+- 可以，前提是事件保存在时间线中、对话集成已连接到 Assist，并添加文档中用于返回事件的简短脚本。文档给出的示例是云端集成。
+- LLM Vision 通过你选择的视觉模型，把 Home Assistant 的摄像头图像、视频和 Frigate 事件转成文字，采用 Apache-2.0 许可免费使用，1.7.3 测试版分支在 2026 年 11 月 12 日有提交。但它不自带模型，云端提供方会收到你的画面帧，没有给出 Home Assistant 最低版本或硬件要求，开发者自家的 Glimpse-v1 只支持英语，准确度和速度也未经测试。它适合能自己运行 Ollama、Open WebUI 或 LocalAI 的 Home Assistant 用户；如果要把画面帧发给云端提供方，请先阅读该提供方的条款。
+- [LLM Vision 官网](https://llmvision.org) — 功能、提供方、隐私和安装说明，核查日期 2026 年 12 月 18 日。
+- [Glimpse-v1 页面](https://llmvision.org/glimpse/) — 模型说明和可用性，核查日期 2026 年 12 月 18 日。
+- [GitHub 上的 LLM Vision](https://github.com/valentinfrlch/ha-llmvision) — README、许可证、清单和提交记录，核查日期 2026 年 12 月 18 日。
+- [GitHub 发布 v1.7.2](https://github.com/valentinfrlch/ha-llmvision/releases/tag/v1.7.2) — 2026 年 9 月 3 日的发布，核查日期 2026 年 12 月 18 日。
+- [隐私政策](https://github.com/valentinfrlch/ha-llmvision/blob/main/PRIVACY.md) — 遥测和数据处理，2026 年 2 月 15 日生效，核查日期 2026 年 12 月 18 日。
+- [LLM Vision 文档](https://llm-vision.gitbook.io/getting-started) — 蓝图、提供方、设置和推荐模型，核查日期 2026 年 12 月 18 日。
+- [Glimpse-v1 模型卡](https://huggingface.co/llmvision/glimpse-v1) — 许可证、预期用途和限制，核查日期 2026 年 12 月 18 日。
+- [Ollama 库中的 Glimpse-v1](https://ollama.com/llmvision/glimpse-v1) — 下载大小和已知限制，核查日期 2026 年 12 月 18 日。
+- [GitHub 预发布版 v1.7.3-beta.1](https://github.com/valentinfrlch/ha-llmvision/releases/tag/v1.7.3-beta.1) — 2026 年 11 月 6 日的预发布，核查日期 2026 年 12 月 18 日。
+- [Frigate 文档：核查总结](https://docs.frigate-cn.video/configuration/genai/genai_review) 和 [GitHub 上的 Frigate](https://github.com/blakeblackshear/frigate) — 内置生成式 AI 与 MIT 许可，核查日期 2026 年 12 月 18 日。
+- [Frigate NVR 设置](/zh/smart-home/frigate-nvr-home-assistant-setup) — 产生 Frigate 事件的录像机的检测器、区域和 Home Assistant 连接。
+- [本地 AI 安防摄像头](/zh/smart-home/local-ai-security-camera) — 用 Frigate 让摄像头分析留在自己的网络里。
+- [将 Ollama 接入 Home Assistant](/zh/smart-home/home-assistant-ollama-integration) — LLM Vision 可用作本地提供方的 Ollama 服务器。
+- LLM Vision은 카메라 이미지, 영상 클립, Frigate 이벤트를 멀티모달 언어 모델에 보내고, 알림·자동화·이벤트 타임라인에서 쓸 수 있는 텍스트 설명을 돌려주는 무료 Home Assistant 통합입니다. AI 작업은 직접 하지 않으며, 자신의 하드웨어에서 돌리는 Ollama, Open WebUI, LocalAI 또는 클라우드 서비스 중 하나를 제공업체로 연결해야 합니다. 개발자는 Valentin Fröhlich입니다. 이 리뷰는 [공식 웹사이트](https://llmvision.org), [문서](https://llm-
+- **LLM Vision(버전 1.7.2)은 이미지를 이해하는 언어 모델이 카메라 이미지, 영상, 라이브 스트림, Frigate 이벤트를 설명하게 하는 Apache-2.0 라이선스의 무료 Home Assistant 통합입니다.** 모델은 포함되어 있지 않으며, 로컬 또는 클라우드 AI 제공업체를 연결합니다.
+- notifications-and-automations
+- 유지보수: 버전 1.7.2(2026년 9월 3일)가 최신 안정 버전입니다. 2026년 11월 6일에 사전 릴리스 1.7.3-beta.1이 나왔고 해당 브랜치에는 2026년 11월 12일까지 커밋이 있었으므로 방치 프로젝트 경고는 해당되지 않습니다.
+- 이 리뷰는 llmvision.org, 문서, GitHub 저장소, 개인정보 파일, Glimpse-v1 모델 페이지를 바탕으로 합니다. PromptQuorum은 통합을 설치·실행·측정하지 않았으므로 속도, 탐지 정확도, 설명 품질은 평가하지 않았습니다.
+- 확인한 버전: 1.7.2(2026년 9월 3일, GitHub). 저장소의 통합 매니페스트는 아직 1.7.1, 웹사이트는 v1.7.0으로 표기해 둘 다 릴리스보다 뒤처져 있습니다. 저장소에는 Home Assistant 최소 버전이 명시되어 있지 않으며, Home Assistant Container 사용자는 /media 폴더를 마운트해야 할 수 있습니다. 2026년 11월 6일에는 사전 릴리스 [1.7.3-beta.1](https://github.com/valentinfrlch/ha-llmvision/releases/tag/v1.7.3
+- **타임라인과 메모리.** \"remember\"를 켠 경우에만 이벤트가 저장됩니다. \"important\"를 켜면 이벤트가 분류되어 중요하다고 판단된 것만 보관되고 캘린더 엔티티로 표시됩니다. Assist로 이벤트를 물어보려면 대화 통합이 필요합니다.
+- **Glimpse-v1.** 가정 보안 이벤트를 요약하는 개발자의 40억 매개변수 오픈 비전-언어 모델(베타)로, [Hugging Face와 Ollama 라이브러리](https://llmvision.org/glimpse/)에서 받을 수 있습니다.
+- notifications-and-automations
+- **개발자는 카메라나 동작 센서의 변화를 요약이 담긴 휴대전화 알림으로 바꾸는 공식 블루프린트 Event Summary를 제공합니다.** 블루프린트는 직접 작성하는 대신 설정해서 쓰는 완성된 Home Assistant 자동화입니다.
+- **기본값.** 문서의 기본값은 대기 시간(cooldown) 10분, 녹화 5초, 분석 프레임 3개, 프레임 너비 1,280픽셀입니다.
+- **알림 흐름.** 먼저 기본 알림이 오고 요약이 준비되면 갱신됩니다. 문서상 카메라 라이브 미리보기는 iOS에서만 제공되며 Android는 스냅샷을 보여 줍니다.
+- **Frigate.** Frigate를 쓰려면 Home Assistant용 공식 Frigate 통합도 설치해야 합니다.
+- **업데이트.** LLM Vision을 업데이트한 뒤에는 블루프린트를 다시 가져오고, 통합, Timeline Card, 블루프린트의 버전을 맞춰 두십시오.
+- **비용 관리.** 유료 클라우드 제공업체를 쓰면 대기 시간이 자동화 실행 빈도, 즉 과금 빈도를 제한합니다.
+- **중요한 동작.** 문서는 LLM Vision으로 문을 자동으로 열거나 이와 비슷하게 중요한 동작에 사용하지 말라고 경고합니다.
+- **문서에 따르면 로컬 구성에서 LLM Vision은 Ollama로 실행하는 개발자의 Glimpse-v1과 가장 잘 작동합니다.** 이는 개발자의 권장 사항이며 PromptQuorum은 어떤 모델도 비교하지 않았습니다.
+- **Glimpse-v1.** 약 40억 매개변수로 Google의 Gemma 3를 기반으로 하며, [모델 카드](https://huggingface.co/llmvision/glimpse-v1)에 따르면 [Gemma Terms of Use](https://ai.google.dev/gemma/terms)에 따라 공개되었습니다. 개발자는 가정 보안 작업에서 기본 모델의 1.9배 정확도를 보고합니다.
+- **다운로드 크기.** [Ollama 라이브러리](https://ollama.com/llmvision/glimpse-v1)에는 5.0 GB 버전(Q8_0, 하드웨어가 감당하면 개발자가 강력히 권장)과 중간 수준의 품질 손실이 있다고 적힌 3.3 GB Q4_K_M 버전이 있습니다.
+- **알려진 한계.** Glimpse-v1은 전용 프롬프트로 카메라 이미지 한 장을 요약하는 모델이며 채팅 모델이 아니고 영어만 지원합니다. 개발자는 LLM Vision의 메모리를 켜면 환각이 생기고(권장: 메모리 끄기), 자동차가 정지 상태로 판단되어 \"no activity\"가 나올 수 있다고 밝힙니다.
+- **신원 식별용이 아닙니다.** 모델 카드는 사람 식별, 생체 인식, 식별 가능한 사람의 감시, 안전에 중대한 판단을 위해 설계되지 않았다고 밝힙니다.
+- **범용 모델.** 문서는 자체 호스팅용으로 gemma3:12b도 권장하며 12 GB VRAM에 들어간다고 말하고, 권장 Ollama 모델로 gemma3와 qwen2.5vl을 듭니다.
+- **다른 기기의 Ollama.** Home Assistant와 Ollama가 서로 다른 기기에서 실행되면 문서는 OLLAMA_HOST를 0.0.0.0으로 설정하라고 합니다. 이렇게 하면 네트워크에서 Ollama에 접속할 수 있으므로 신뢰하는 네트워크에서만 하십시오.
+- 데이터가 가는 곳을 넓힐 수 있는 설정이 두 가지 있습니다. 선택 사항인 대체(fallback) 제공업체는 실패한 요청을 두 번째 제공업체로 다시 시도하므로, 주 제공업체가 로컬이어도 클라우드 대체 제공업체가 프레임을 받을 수 있습니다. 저장된 이벤트를 Assist에 물으려면 대화 통합이 필요합니다. 문서는 OpenAI Conversation으로 테스트했다고 밝히며 Google과 Anthropic 통합도 작동할 것이라고 말합니다. 모두 이벤트 제목과 요약을 받게 되는 클라우드 서비스입니다.
+- 카메라에는 사람이 찍힙니다. 방문자, 이웃, 직원 또는 공공장소의 영상을 녹화하고 분석하는 것은 개인정보 보호 및 사생활 관련 법령에 따라 제한될 수 있습니다. 거주 지역의 규정을 확인하고, 그에 맞게 카메라 방향을 조정하며, 필요한 경우 당사자에게 알리십시오. 이 내용은 법률 자문이 아닙니다.
+- **완전한 로컬 운영.** 문서는 Ollama, Open WebUI, LocalAI를 자체 호스팅 제공업체로 설명하지만, Assist에 질문하는 안내에서는 OpenAI, Google, Anthropic의 대화 통합을 들고 있어 처음부터 끝까지 로컬로 구성하는 방법은 거기에 없습니다.
+- **Glimpse-v1의 하드웨어 요구 사항.** 개발자는 다운로드 크기는 밝히지만 RAM이나 VRAM 요구 사항은 제시하지 않으며, Gemma 약관에는 읽어 봐야 할 사용 제한이 있습니다.
+- [Frigate](/ko/smart-home/frigate-nvr-home-assistant-setup)
+- 자체 생성형 AI 이벤트 요약과 객체 설명 기능을 갖춘 네트워크 비디오 녹화기
+- LLM Vision은 휴대전화용 카메라 앱인가요?
+- 아닙니다. Home Assistant 안에서 실행되는 통합이며 Home Assistant가 이미 표시할 수 있는 카메라를 사용합니다. 결과는 Home Assistant 앱의 알림으로 휴대전화에 전달됩니다.
+- LLM Vision에는 어떤 로컬 모델을 써야 하나요?
+- 문서에 따르면 Ollama로 실행하는 Glimpse-v1과 가장 잘 작동하며, 12 GB VRAM 안에서 자체 호스팅할 때는 gemma3:12b도 권장합니다. Glimpse-v1은 영어만 지원합니다. PromptQuorum은 모델을 비교하지 않았습니다.
+- LLM Vision으로 문을 열거나 보안 시스템으로 쓸 수 있나요?
+- 문서는 문을 자동으로 열거나 이와 비슷하게 중요한 동작에 쓰지 말라고 하며, Glimpse-v1 모델 카드는 긴급 대응의 유일한 신호로 쓰지 말라고 합니다. 비전 모델은 없는 것을 설명할 수 있습니다.
+- 현관에서 무슨 일이 있었는지 Home Assistant에 물을 수 있나요?
+- 네. 이벤트가 타임라인에 저장되고, 대화 통합이 Assist에 연결되어 있으며, 이벤트를 돌려주는 짧은 스크립트를 문서에서 추가하면 됩니다. 문서의 예시는 클라우드 통합입니다.
+- LLM Vision은 선택한 비전 모델로 Home Assistant의 카메라 이미지, 영상, Frigate 이벤트를 텍스트로 바꿔 주고, Apache-2.0 라이선스로 무료이며, 1.7.3 베타 브랜치에는 2026년 11월 12일에 커밋이 있었습니다. 반면 자체 모델이 없고, 클라우드 제공업체는 프레임을 받으며, Home Assistant 최소 버전이나 하드웨어 요구 사항이 명시되어 있지 않고, 개발자의 Glimpse-v1은 영어만 지원하며, 정확도와 속도는 테스트되지 않았습니다. Ollama, Open WebUI, LocalAI를
+- [LLM Vision 웹사이트](https://llmvision.org) — 기능, 제공업체, 개인정보, 설치 안내. 2026년 12월 18일 확인.
+- [Glimpse-v1 페이지](https://llmvision.org/glimpse/) — 모델 설명과 제공 여부. 2026년 12월 18일 확인.
+- [GitHub의 LLM Vision](https://github.com/valentinfrlch/ha-llmvision) — README, 라이선스, 매니페스트, 커밋. 2026년 12월 18일 확인.
+- [GitHub 릴리스 v1.7.2](https://github.com/valentinfrlch/ha-llmvision/releases/tag/v1.7.2) — 2026년 9월 3일 릴리스. 2026년 12월 18일 확인.
+- [개인정보 처리방침](https://github.com/valentinfrlch/ha-llmvision/blob/main/PRIVACY.md) — 텔레메트리와 데이터 처리. 2026년 2월 15일 시행, 2026년 12월 18일 확인.
+- [LLM Vision 문서](https://llm-vision.gitbook.io/getting-started) — 블루프린트, 제공업체, 설정, 권장 모델. 2026년 12월 18일 확인.
+- [Glimpse-v1 모델 카드](https://huggingface.co/llmvision/glimpse-v1) — 라이선스, 용도, 한계. 2026년 12월 18일 확인.
+- [Ollama 라이브러리의 Glimpse-v1](https://ollama.com/llmvision/glimpse-v1) — 다운로드 크기와 알려진 한계. 2026년 12월 18일 확인.
+- [GitHub 사전 릴리스 v1.7.3-beta.1](https://github.com/valentinfrlch/ha-llmvision/releases/tag/v1.7.3-beta.1) — 2026년 11월 6일 사전 릴리스. 2026년 12월 18일 확인.
+- [Frigate 문서: review summaries](https://docs.frigate.video/configuration/genai/genai_review/)와 [GitHub의 Frigate](https://github.com/blakeblackshear/frigate) — 내장 생성형 AI와 MIT 라이선스. 2026년 12월 18일 확인.
+- [Frigate NVR 설정](/ko/smart-home/frigate-nvr-home-assistant-setup) — Frigate 이벤트를 만드는 녹화기의 감지기, 구역, Home Assistant 연결.
+- [로컬 AI 보안 카메라](/ko/smart-home/local-ai-security-camera) — Frigate로 카메라 분석을 내 네트워크 안에 두는 방법.
+- [Home Assistant에 Ollama 연결](/ko/smart-home/home-assistant-ollama-integration) — LLM Vision이 로컬 제공업체로 쓸 수 있는 Ollama 서버.
+
+## Removed or replaced lines, with reasons (2026-12-18)
+
+207 removed lines in the diff, read one by one. Line numbers refer to the order in `git diff -U0 ... | grep '^-'` (1-23 EN, 24-47 DE, 48-70 ES, 71-93 FR, 94-116 JA, 117-139 PT, 140-162 AR, 163-185 ZH, 186-207 KO). Each reason below applies to the listed line in that locale.
+
+| What was removed | EN / DE / ES / FR / JA / PT / AR / ZH / KO lines | Reason |
+|---|---|---|
+| dateModified 2026-11-01 (EN also in the schema block) | 1 and 24 (EN article and schema) / 25 / 48 / 71 / 94 / 117 / 140 / 163 / 186 | Replaced by 2026-12-18: content changed. |
+| next_refresh_due 2027-05-01 | 2 / 26 / 49 / 72 / 95 / 118 / 141 / 164 / 187 | Six months from this refresh (2027-06-01). |
+| seoTitle | 3 / 27 / 50 / 73 / 96 / 119 / 142 / 165 / KO unchanged | Retitled to carry the searched words (LLM Vision, Home Assistant, camera). No testing implied. |
+| intro | 4 / 28 / 51 / 74 / 97 / 120 / 143 / 166 / 188 | Same facts and the same no-hands-on statement; source list now names the documentation and model pages; the "checked 1 November 2026" stamp is gone. |
+| targetKeywords "llmvision hacs" and "Glimpse-v1" model entry | 5-6 / 29-30 / 52-53 / 75-76 / 98-99 / 121-122 / 144-145 / 167-168 / 189-190 | Not removed: a trailing comma was added because entries follow them. |
+| leadAnswerBlock | 7 / 31 / 54 / 77 / 100 / 123 / 146 / 169 / 191 | Shortened to the 25-50 word lead. The release date stays in the key facts, version note and sources; the statement of sources stays in the intro and callout. |
+| quickAnswerTop updatedDate 2026-11 | 8 / 32 / 55 / 78 / 101 / 124 / 147 / 170 / 192 | Now 2026-12. |
+| Maintenance bullet | 9 / 33 / 56 / 79 / 102 / 125 / 148 / 171 / 193 | The 17 September figure was the main branch only; a pre-release of 6 November and beta-branch commits up to 12 November are newer. |
+| Sources callout | 10 / 34 / 57 / 80 / 103 / 126 / 149 / 172 / 194 | Adds documentation and model pages; check-date stamp dropped from body prose. The no-testing sentence is kept. |
+| Version note | 11 / 35 / 58 / 81 / 104 / 127 / 150 / 173 / 195 | Original sentences kept; pre-release sentence appended. |
+| Timeline and memory bullet | 12 / 36 / 59 / 82 / 105 / 128 / 151 / 174 / 196 | The old line said remembering events needs a conversation agent. The documentation ties the conversation integration to asking about events through Assist, not to storing them. |
+| Glimpse-v1 bullet | 13 / 37 / 60 / 83 / 106 / 129 / 152 / 175 / 197 | Removed the literal backtick command (site rule); the link and facts stay. |
+| Privacy paragraph | 14 / 38 / 61 / 84 / 107 / 130 / 153 / 176 / 198 | Kept word for word; a comma was added because a paragraph on cloud fallback and Assist follows. |
+| Fully local operation | 15 / 39 / 62 / 85 / 108 / 131 / 154 / 177 / 199 | The old line rested on site and README only. The documentation was now read and describes self-hosted providers, so the limit is restated against it. |
+| Glimpse-v1 licence | 16 / 40 / 63 / 86 / 109 / 132 / 155 / 178 / 200 | No longer true: the model card names the Gemma Terms of Use and Ollama lists download sizes. RAM/VRAM is still stated as not given. |
+| Verdict | 17 / 41 / 64 / 87 / 110 / 133 / 156 / 179 / 201 | Activity date updated to the beta branch; English-only limit of Glimpse-v1 added; the rest of the judgement is unchanged. |
+| Five source lines | 18-22 / 42-46 / 65-69 / 88-92 / 111-115 / 134-138 / 157-161 / 180-184 / 202-206 | Same links, access date updated to 18 December 2026. |
+| Directory related-reading link | 23 / 47 / 70 / 93 / 116 / 139 / 162 / 185 / 207 | Not removed: a comma was added because three guide links follow. |
+
+After the risk-check read-through: the install cell in JA, ZH and KO (getIt, row "install") carried "and restart Home Assistant", which the EN cell does not say. The extra clause was removed for locale parity; the restart step stays in "How to get started" in all 9 locales. The privacy paragraph in all 9 locales got one added sentence about an Open WebUI that is itself connected to a cloud model (Open WebUI README: OpenAI-compatible APIs for local and cloud models). The ZH Frigate source link is now labelled as the community Chinese translation (it is listed as such in Frigate's README_CN).

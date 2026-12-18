@@ -2,7 +2,7 @@
 // Slug: llm-vision-review
 // Companion to: home-assistant-assist-review, ollama-review
 // Sources: llmvision.org (home page and /glimpse), github.com/valentinfrlch/ha-llmvision (README, licence, manifest, commits, release v1.7.2 of
-// 2026-09-03) and its PRIVACY.md (effective 2026-02-15), all checked 2026-11-01 — no hands-on testing. The integration has no price of its own;
+// 2026-09-03) and its PRIVACY.md (effective 2026-02-15), plus the documentation, Glimpse-v1 model card, Ollama library, pre-release v1.7.3-beta.1 and Frigate docs, all re-checked 2026-12-18 — no hands-on testing. The integration has no price of its own;
 // cloud-provider pricing is not quoted. Translations produced under docs/geo-translation.md (geo-translation: APPLIED).
 
 import type { Language } from '@/lib/blog/blogContent'
@@ -13,13 +13,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-11-01",
-    "dateModified": "2026-11-01",
-    "next_refresh_due": "2027-05-01",
+    "dateModified": "2026-12-18",
+    "next_refresh_due": "2027-06-01",
     "theme": "Voice, Speech & Multimodal",
     "heroImage": "/images/llm-vision-review-hero-en.webp",
     "title": "LLM Vision Review: Camera Analysis for Home Assistant With Vision LLMs",
-    "seoTitle": "LLM Vision Review: Home Assistant Camera Analysis",
-    "intro": "LLM Vision is a free Home Assistant integration that sends camera images, video clips and Frigate events to a multimodal language model and returns a text description that notifications, automations and an event timeline can use. It does no AI work itself: you connect a provider, either Ollama, Open WebUI or LocalAI on your own hardware or a cloud service. The maker is Valentin Fröhlich. This review is based on the [website](https://llmvision.org), the [GitHub repository](https://github.com/valentinfrlch/ha-llmvision) with its releases and privacy file, and the site's page on the Glimpse model, checked on 1 November 2026; PromptQuorum has not tested the integration hands-on.",
+    "seoTitle": "LLM Vision Home Assistant Review: Camera Analysis",
+    "intro": "LLM Vision is a free Home Assistant integration that sends camera images, video clips and Frigate events to a multimodal language model and returns a text description that notifications, automations and an event timeline can use. It does no AI work itself: you connect a provider, either Ollama, Open WebUI or LocalAI on your own hardware or a cloud service. The maker is Valentin Fröhlich. This review is based on the [website](https://llmvision.org), the [documentation](https://llm-vision.gitbook.io/getting-started), the [GitHub repository](https://github.com/valentinfrlch/ha-llmvision) with its releases and privacy file, and the Glimpse-v1 model pages; PromptQuorum has not tested the integration hands-on.",
     "metaDescription": "LLM Vision review: a free Home Assistant integration that describes camera images, video and Frigate events with a vision LLM, local or cloud. Apache-2.0.",
     "twitterDescription": "LLM Vision review: Home Assistant camera analysis with a vision LLM you choose, from Ollama on your own hardware to cloud APIs. What the sources confirm and what they leave open.",
     "audience": "Home Assistant owners with cameras or Frigate who want to know what LLM Vision does, which AI providers it needs, where the images go and which claims the sources leave open.",
@@ -34,13 +34,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "home assistant ollama vision",
       "frigate llm integration",
       "local vision llm security camera",
-      "llmvision hacs"
+      "llmvision hacs",
+      "llm camera app",
+      "llmvision"
     ],
     "current_models_mentioned": [
-      "Glimpse-v1"
+      "Glimpse-v1",
+      "gemma3:12b"
     ],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**LLM Vision (version 1.7.2, released on 3 September 2026) is a free Home Assistant integration under the Apache-2.0 licence that lets a vision-capable language model describe camera images, videos, live streams and Frigate events.** It ships without a model: the analysis runs in the provider you configure. Every statement here comes from the maker's site, its GitHub repository and its privacy file.",
+    "leadAnswerBlock": "**LLM Vision (version 1.7.2) is a free, Apache-2.0 Home Assistant integration that has a vision-capable language model describe camera images, videos, live streams and Frigate events.** It ships without a model: you connect a local or cloud AI provider.",
     "quickAnswerTop": {
       "en": {
         "question": "Do camera images stay on my network with LLM Vision?",
@@ -50,7 +53,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "A built-in downscaler lowers image resolution to cut token use and cost.",
           "Results can appear on the dashboard through a Timeline Card and a Preview Card."
         ],
-        "updatedDate": "2026-11"
+        "updatedDate": "2026-12"
       }
     },
     "toc": [
@@ -73,6 +76,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Features Confirmed by the Sources",
         "anchor": "key-features"
+      },
+      {
+        "label": "Notifications and Automations",
+        "anchor": "notifications-and-automations"
+      },
+      {
+        "label": "Recommended Local Models",
+        "anchor": "local-models"
       },
       {
         "label": "Data Flow and Privacy",
@@ -123,7 +134,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Maintenance: version 1.7.2 was released on 3 September 2026 and the repository was last updated on 17 September 2026 with a beta blueprint for 1.8.0, so no stale-project warning applies.",
+          "Maintenance: version 1.7.2 (3 September 2026) is the latest stable release; the pre-release 1.7.3-beta.1 followed on 6 November 2026 and its branch received commits up to 12 November 2026, so no stale-project warning applies.",
           "Cost: the integration is free; cloud providers charge per query.",
           "AI: no model is bundled, you connect a provider of your choice.",
           "Privacy: the privacy file states that the integration contains no telemetry; where frames go depends on your provider, see Data Flow and Privacy.",
@@ -132,7 +143,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "This review is based on llmvision.org, the GitHub repository and its privacy file, checked on 1 November 2026. PromptQuorum has not installed, run or benchmarked the integration, so speed, detection accuracy and description quality are not assessed."
+            "text": "This review is based on llmvision.org, the documentation, the GitHub repository, its privacy file and the Glimpse-v1 model pages. PromptQuorum has not installed, run or benchmarked the integration, so speed, detection accuracy and description quality are not assessed."
           }
         ]
       },
@@ -192,7 +203,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "How to get it": "[Apache-2.0 licence on GitHub](https://github.com/valentinfrlch/ha-llmvision)"
           }
         ],
-        "note": "Version reviewed: 1.7.2 (3 September 2026, GitHub). The integration manifest in the repository still says 1.7.1 and the website says v1.7.0, so both lag the release. No minimum Home Assistant version is stated in the repository, and Home Assistant Container users may need to mount the /media folder."
+        "note": "Version reviewed: 1.7.2 (3 September 2026, GitHub). The integration manifest in the repository still says 1.7.1 and the website says v1.7.0, so both lag the release. No minimum Home Assistant version is stated in the repository, and Home Assistant Container users may need to mount the /media folder. A pre-release, [1.7.3-beta.1](https://github.com/valentinfrlch/ha-llmvision/releases/tag/v1.7.3-beta.1), was published on 6 November 2026; it is not the stable version."
       },
       "gettingStarted": {
         "id": "getting-started",
@@ -228,24 +239,59 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "**Four actions.** Images analyses cameras, image entities or files; Videos extracts frames from a video file or Frigate event; Streams captures frames from camera entities; Data analyses an image and updates a number, text, select or boolean helper.",
           "**Notifications.** Camera feeds and Frigate events are analysed in near real time, and results can feed notifications and automations.",
-          "**Timeline and memory.** Events are stored only if \"remember\" is on; with \"important\" they are classified and kept only if judged important, and appear as calendar entities. Remembering events needs a conversation agent such as Extended OpenAI Conversation.",
+          "**Timeline and memory.** Events are stored only if \"remember\" is on; with \"important\" they are classified and kept only if judged important, and appear as calendar entities. Asking about them through Assist needs a conversation integration.",
           "**Image pipeline.** The site says it picks relevant frames and optimises them for inference, and a downscaler reduces resolution and token use.",
-          "**Glimpse-v1.** The maker's own 4-billion-parameter open vision-language model for summarising home-security events, in beta, on [Hugging Face and the Ollama Library](https://llmvision.org/glimpse/) (`ollama run llmvision/glimpse-v1`).",
+          "**Glimpse-v1.** The maker's own 4-billion-parameter open vision-language model for summarising home-security events, in beta, on [Hugging Face and the Ollama Library](https://llmvision.org/glimpse/).",
           "**Languages.** English, German, Dutch, French, Spanish, Portuguese, Italian, Polish and Swedish, with more added over time."
         ],
         "note": "Detection accuracy, latency and the quality of descriptions were not tested."
+      },
+      "automations": {
+        "id": "notifications-and-automations",
+        "title": "Notifications and Automations From Camera Events",
+        "content": [
+          "**The maker ships an official Event Summary blueprint that turns camera or motion-sensor changes into a phone notification with a summary.** A blueprint is a ready-made Home Assistant automation that you configure instead of writing."
+        ],
+        "items": [
+          "**Defaults.** The documented defaults are a 10-minute cooldown, a 5-second recording, 3 analysed frames and a frame width of 1,280 pixels.",
+          "**Notification flow.** A basic notification arrives first and is updated when the summary is ready. The documentation shows a live camera preview on iOS only; Android shows a snapshot.",
+          "**Frigate.** With Frigate, the official Frigate integration for Home Assistant must be installed as well.",
+          "**Updates.** Re-import the blueprint after LLM Vision updates and keep integration, Timeline Card and blueprint on matching versions.",
+          "**Cost control.** With a paid cloud provider, the cooldown limits how often the automation runs and therefore how often you are billed.",
+          "**Critical actions.** The documentation warns not to use LLM Vision to unlock doors automatically or for similarly critical actions."
+        ]
+      },
+      "models": {
+        "id": "local-models",
+        "title": "Local Models the Maker Recommends",
+        "content": [
+          "**For a local setup the documentation says LLM Vision works best with the maker's own Glimpse-v1 through Ollama.** These are the maker's recommendations; PromptQuorum has not compared any of them."
+        ],
+        "items": [
+          "**Glimpse-v1.** About 4 billion parameters, built on Google's Gemma 3 and released under the [Gemma Terms of Use](https://ai.google.dev/gemma/terms) according to its [model card](https://huggingface.co/llmvision/glimpse-v1). The maker reports 1.9 times the accuracy of the base model on its home-security task.",
+          "**Download size.** The [Ollama library](https://ollama.com/llmvision/glimpse-v1) lists a 5.0 GB version (Q8_0, which the maker strongly recommends if the hardware can take it) and a 3.3 GB Q4_K_M version with a stated medium quality loss.",
+          "**Known limits.** Glimpse-v1 is built to summarise a single camera image with its own prompt, not to chat, and supports English only. The maker lists hallucinations when LLM Vision's memory is on (advice: disable memory) and cars sometimes judged stationary, which gives \"no activity\".",
+          "**Not for identification.** The model card says it is not designed for person identification, biometric recognition, surveillance of identifiable people or safety-critical decisions.",
+          "**General models.** The documentation also recommends gemma3:12b for self-hosting, stating that it fits within 12 GB of VRAM, and names gemma3 and qwen2.5vl as recommended Ollama models.",
+          "**Ollama on another machine.** If Home Assistant and Ollama run on different machines, the documentation has you set OLLAMA_HOST to 0.0.0.0, which makes Ollama reachable from the network; do this only on a network you trust."
+        ]
       },
       "privacy": {
         "id": "privacy",
         "title": "Data Flow and Privacy",
         "content": [
           "**The integration sends images only to the provider you configure, so where they end up depends entirely on that choice.** With Ollama, Open WebUI or LocalAI on your own hardware the analysis stays with you; with OpenAI, Anthropic, Google, OpenRouter, AWS, Groq or Azure AI the frames travel to that company's servers and fall under its terms.",
-          "The privacy file (effective 15 February 2026) says the Home Assistant integration contains no telemetry: the maker receives no usage data, cannot see which providers you configure and has no access to your Home Assistant data. No accounts are needed, and only the website uses Google Analytics. The site adds that analysed events never leave your Home Assistant instance, while the integration manifest classifies it as cloud polling."
+          "The privacy file (effective 15 February 2026) says the Home Assistant integration contains no telemetry: the maker receives no usage data, cannot see which providers you configure and has no access to your Home Assistant data. No accounts are needed, and only the website uses Google Analytics. The site adds that analysed events never leave your Home Assistant instance, while the integration manifest classifies it as cloud polling.",
+          "Two settings can widen where data goes. The optional fallback provider retries a failed request with a second provider, so a cloud fallback can receive frames even when your main provider is local. Asking Assist about remembered events needs a conversation integration: the documentation reports testing with OpenAI Conversation and says Google and Anthropic ones should work, all cloud services that would receive event titles and summaries. Check Open WebUI too: if it is connected to a cloud model, frames sent to it travel on to that service."
         ],
         "callouts": [
           {
             "type": "note",
             "text": "These are the maker's declarations, not audit results, and PromptQuorum has not inspected network traffic. The site's statement about events refers to stored events, not to the calls made to a provider."
+          },
+          {
+            "type": "note",
+            "text": "Cameras record people. Recording and analysing images of visitors, neighbours, staff or public space can be restricted by data-protection and privacy law: check the rules where you live, aim cameras accordingly and inform people where required. This is not legal advice."
           }
         ]
       },
@@ -263,9 +309,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "What We Could Not Verify",
         "items": [
           "**Performance.** Detection accuracy, latency, hardware needs and the cost per query are untested, and the site names no hardware requirement.",
-          "**Fully local operation.** Neither the site nor the README spells out an end-to-end local setup; they list Ollama, Open WebUI and LocalAI as providers and recommend a local provider for the most private setup.",
+          "**Fully local operation.** The documentation describes Ollama, Open WebUI and LocalAI as self-hosted providers, but its guide to asking Assist about events names OpenAI, Google and Anthropic conversation integrations, so an end-to-end local setup is not documented there.",
           "**Home Assistant version.** No minimum version is stated in the repository.",
-          "**Glimpse-v1 licence.** The site does not name a licence for the model and gives no hardware figures."
+          "**Glimpse-v1 hardware needs.** The maker states download sizes but no RAM or VRAM requirement, and the Gemma terms carry use restrictions you should read."
         ]
       },
       "vsAlternatives": {
@@ -290,6 +336,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Platforms": "Mac, Windows, Linux",
             "Price / license": "Free / MIT",
             "Key difference": "Local model runner that LLM Vision can use as a provider"
+          },
+          {
+            "App": "[Frigate](/smart-home/frigate-nvr-home-assistant-setup)",
+            "Platforms": "Linux (Docker)",
+            "Price / license": "Free / MIT",
+            "Key difference": "Network video recorder with its own generative AI review summaries and object descriptions"
           }
         ],
         "note": "Confirm each app's current price, license and platforms on its own page before choosing."
@@ -309,23 +361,44 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "Where do I get help or report a bug?",
             "a": "The site links GitHub Discussions, a Discord server and a Home Assistant community thread, and lists [hello@llmvision.org](mailto:hello@llmvision.org) for contact. Its \"Report a bug\" link points to the separate dashboard-card repository, not to the main one."
+          },
+          {
+            "q": "Is LLM Vision a camera app for my phone?",
+            "a": "No. It is an integration that runs inside Home Assistant and uses cameras Home Assistant can already show. Results reach a phone as notifications through the Home Assistant app."
+          },
+          {
+            "q": "Which local model should I use with LLM Vision?",
+            "a": "The documentation says it works best with the maker's Glimpse-v1 through Ollama and also recommends gemma3:12b for self-hosting within 12 GB of VRAM. Glimpse-v1 supports English only. PromptQuorum has not compared the models."
+          },
+          {
+            "q": "Can LLM Vision unlock doors or work as a security system?",
+            "a": "The documentation says not to use it to unlock doors automatically or for similarly critical actions, and the Glimpse-v1 model card says not to use it as the only signal for emergency response. Vision models can describe things that are not there."
+          },
+          {
+            "q": "Can I ask Home Assistant what happened at the front door?",
+            "a": "Yes, if events are stored in the Timeline, a conversation integration is connected to Assist and you add the short script from the documentation that returns the events. The documented examples are cloud integrations."
           }
         ]
       },
       "verdict": {
         "id": "verdict",
         "title": "Verdict",
-        "content": "LLM Vision turns Home Assistant camera images, video and Frigate events into text through a vision model you choose, it is free under Apache-2.0, and its repository was updated on 17 September 2026. Against that, it brings no model of its own, cloud providers receive your frames, no minimum Home Assistant version or hardware requirement is stated, and accuracy and speed are untested. It suits Home Assistant owners who can run Ollama, Open WebUI or LocalAI themselves; anyone sending frames to a cloud provider should read that provider's terms first."
+        "content": "LLM Vision turns Home Assistant camera images, video and Frigate events into text through a vision model you choose, it is free under Apache-2.0, and a 1.7.3 beta branch received commits on 12 November 2026. Against that, it brings no model of its own, cloud providers receive your frames, no minimum Home Assistant version or hardware requirement is stated, the maker's own Glimpse-v1 works in English only, and accuracy and speed are untested. It suits Home Assistant owners who can run Ollama, Open WebUI or LocalAI themselves; anyone sending frames to a cloud provider should read that provider's terms first."
       },
       "sources": {
         "id": "sources",
         "title": "Sources",
         "items": [
-          "[LLM Vision website](https://llmvision.org) — features, providers, privacy and install notes, checked 1 November 2026.",
-          "[Glimpse-v1 page](https://llmvision.org/glimpse/) — model description and availability, checked 1 November 2026.",
-          "[LLM Vision on GitHub](https://github.com/valentinfrlch/ha-llmvision) — README, licence, manifest and commits, checked 1 November 2026.",
-          "[GitHub release v1.7.2](https://github.com/valentinfrlch/ha-llmvision/releases/tag/v1.7.2) — release of 3 September 2026, checked 1 November 2026.",
-          "[Privacy policy](https://github.com/valentinfrlch/ha-llmvision/blob/main/PRIVACY.md) — telemetry and data handling, effective 15 February 2026, checked 1 November 2026."
+          "[LLM Vision website](https://llmvision.org) — features, providers, privacy and install notes, accessed 18 December 2026.",
+          "[Glimpse-v1 page](https://llmvision.org/glimpse/) — model description and availability, accessed 18 December 2026.",
+          "[LLM Vision on GitHub](https://github.com/valentinfrlch/ha-llmvision) — README, licence, manifest and commits, accessed 18 December 2026.",
+          "[GitHub release v1.7.2](https://github.com/valentinfrlch/ha-llmvision/releases/tag/v1.7.2) — release of 3 September 2026, accessed 18 December 2026.",
+          "[Privacy policy](https://github.com/valentinfrlch/ha-llmvision/blob/main/PRIVACY.md) — telemetry and data handling, effective 15 February 2026, accessed 18 December 2026.",
+          "[LLM Vision documentation](https://llm-vision.gitbook.io/getting-started) — blueprint, providers, settings and model recommendations, accessed 18 December 2026.",
+          "[Glimpse-v1 model card](https://huggingface.co/llmvision/glimpse-v1) — licence, intended use and limitations, accessed 18 December 2026.",
+          "[Glimpse-v1 in the Ollama library](https://ollama.com/llmvision/glimpse-v1) — download sizes and known limitations, accessed 18 December 2026.",
+          "[GitHub pre-release v1.7.3-beta.1](https://github.com/valentinfrlch/ha-llmvision/releases/tag/v1.7.3-beta.1) — pre-release of 6 November 2026, accessed 18 December 2026.",
+          "[Frigate documentation: review summaries](https://docs.frigate.video/configuration/genai/genai_review/) and [Frigate on GitHub](https://github.com/blakeblackshear/frigate) — built-in generative AI and MIT licence, accessed 18 December 2026."
         ]
       },
       "relatedReading": {
@@ -334,7 +407,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "[Home Assistant Assist Review](/power-local-llm/home-assistant-assist-review) — the voice assistant built into Home Assistant, with Ollama and OpenAI agents.",
           "[Ollama Review](/power-local-llm/ollama-review) — the local model runner LLM Vision can use as a provider.",
-          "[Local LLM Software Directory](/directory) — the full catalogue of local AI tools."
+          "[Local LLM Software Directory](/directory) — the full catalogue of local AI tools.",
+          "[Frigate NVR Setup](/smart-home/frigate-nvr-home-assistant-setup) — detectors, zones and the Home Assistant connection for the recorder behind Frigate events.",
+          "[Local AI Security Cameras](/smart-home/local-ai-security-camera) — keeping camera analysis on your own network with Frigate.",
+          "[Connect Ollama to Home Assistant](/smart-home/home-assistant-ollama-integration) — the Ollama server LLM Vision can use as a local provider."
         ]
       }
     },
@@ -346,7 +422,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "url": "https://www.promptquorum.com/power-local-llm/llm-vision-review",
       "inLanguage": "en",
       "datePublished": "2026-11-01",
-      "dateModified": "2026-11-01",
+      "dateModified": "2026-12-18",
       "author": {
         "@type": "Person",
         "name": "Hans Kuepper",
@@ -415,13 +491,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-11-01",
-    "dateModified": "2026-11-01",
-    "next_refresh_due": "2027-05-01",
+    "dateModified": "2026-12-18",
+    "next_refresh_due": "2027-06-01",
     "theme": "Voice, Speech & Multimodal",
     "heroImage": "/images/llm-vision-review-hero-de.webp",
     "title": "LLM-Vision-Rezension: Kameraanalyse für Home Assistant mit Vision-LLMs",
-    "seoTitle": "LLM-Vision-Rezension: Kameraanalyse für Home Assistant",
-    "intro": "LLM Vision ist eine kostenlose Home-Assistant-Integration, die Kamerabilder, Videoclips und Frigate-Ereignisse an ein multimodales Sprachmodell schickt und eine Textbeschreibung zurückgibt, die Benachrichtigungen, Automatisierungen und eine Ereigniszeitleiste nutzen können. Die Integration leistet selbst keine KI-Arbeit: Sie verbinden einen Anbieter, entweder Ollama, Open WebUI oder LocalAI auf eigener Hardware oder einen Cloud-Dienst. Der Entwickler ist Valentin Fröhlich. Diese Rezension stützt sich auf die [Website](https://llmvision.org), das [GitHub-Repository](https://github.com/valentinfrlch/ha-llmvision) mit Releases und Datenschutzdatei sowie die Seite der Website zum Modell Glimpse, geprüft am 1. November 2026; PromptQuorum hat die Integration nicht selbst getestet.",
+    "seoTitle": "LLM Vision Home Assistant: Rezension zur Kameraanalyse",
+    "intro": "LLM Vision ist eine kostenlose Home-Assistant-Integration, die Kamerabilder, Videoclips und Frigate-Ereignisse an ein multimodales Sprachmodell schickt und eine Textbeschreibung zurückgibt, die Benachrichtigungen, Automatisierungen und eine Ereigniszeitleiste nutzen können. Die Integration leistet selbst keine KI-Arbeit: Sie verbinden einen Anbieter, entweder Ollama, Open WebUI oder LocalAI auf eigener Hardware oder einen Cloud-Dienst. Der Entwickler ist Valentin Fröhlich. Diese Rezension stützt sich auf die [Website](https://llmvision.org), die [Dokumentation](https://llm-vision.gitbook.io/getting-started), das [GitHub-Repository](https://github.com/valentinfrlch/ha-llmvision) mit Releases und Datenschutzdatei sowie die Modellseiten zu Glimpse-v1; PromptQuorum hat die Integration nicht selbst getestet.",
     "metaDescription": "LLM-Vision-Rezension: kostenlose Home-Assistant-Integration, die Kamerabilder und Frigate-Ereignisse mit einem Vision-LLM beschreibt, lokal oder per Cloud.",
     "twitterDescription": "LLM-Vision-Rezension: Kameraanalyse für Home Assistant mit einem Vision-LLM Ihrer Wahl, von Ollama auf eigener Hardware bis zu Cloud-APIs. Was die Quellen bestätigen und was offen bleibt.",
     "audience": "Home-Assistant-Nutzer mit Kameras oder Frigate, die wissen wollen, was LLM Vision leistet, welche KI-Anbieter nötig sind, wohin die Bilder gehen und welche Aussagen die Quellen offenlassen.",
@@ -436,13 +512,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "home assistant ollama vision",
       "frigate llm integration",
       "lokales vision llm überwachungskamera",
-      "llmvision hacs"
+      "llmvision hacs",
+      "llm camera app",
+      "llmvision"
     ],
     "current_models_mentioned": [
-      "Glimpse-v1"
+      "Glimpse-v1",
+      "gemma3:12b"
     ],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**LLM Vision (Version 1.7.2, veröffentlicht am 3. September 2026) ist eine kostenlose Home-Assistant-Integration unter der Apache-2.0-Lizenz, mit der ein bildfähiges Sprachmodell Kamerabilder, Videos, Live-Streams und Frigate-Ereignisse beschreibt.** Ein Modell wird nicht mitgeliefert: Die Analyse läuft bei dem Anbieter, den Sie einrichten. Jede Aussage hier stammt von der Website des Entwicklers, seinem GitHub-Repository und seiner Datenschutzdatei.",
+    "leadAnswerBlock": "**LLM Vision (Version 1.7.2) ist eine kostenlose Home-Assistant-Integration unter Apache-2.0, mit der ein bildfähiges Sprachmodell Kamerabilder, Videos, Live-Streams und Frigate-Ereignisse beschreibt.** Ein Modell liegt nicht bei: Sie verbinden einen lokalen oder Cloud-KI-Anbieter.",
     "quickAnswerTop": {
       "de": {
         "question": "Bleiben Kamerabilder mit LLM Vision in meinem Netzwerk?",
@@ -452,7 +531,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Ein eingebauter Downscaler verringert die Bildauflösung, um Token-Verbrauch und Kosten zu senken.",
           "Ergebnisse können über eine Timeline Card und eine Preview Card im Dashboard erscheinen."
         ],
-        "updatedDate": "2026-11"
+        "updatedDate": "2026-12"
       }
     },
     "toc": [
@@ -475,6 +554,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Von den Quellen bestätigte Funktionen",
         "anchor": "key-features"
+      },
+      {
+        "label": "Benachrichtigungen und Automatisierungen",
+        "anchor": "notifications-and-automations"
+      },
+      {
+        "label": "Empfohlene lokale Modelle",
+        "anchor": "local-models"
       },
       {
         "label": "Datenfluss und Datenschutz",
@@ -525,7 +612,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Pflege: Version 1.7.2 erschien am 3. September 2026, das Repository wurde zuletzt am 17. September 2026 mit einem Beta-Blueprint für 1.8.0 aktualisiert, daher gilt keine Warnung vor einem veralteten Projekt.",
+          "Pflege: Version 1.7.2 (3. September 2026) ist das neueste stabile Release; am 6. November 2026 folgte die Vorabversion 1.7.3-beta.1, deren Branch bis zum 12. November 2026 Commits erhielt, daher gilt keine Warnung vor einem veralteten Projekt.",
           "Kosten: Die Integration ist kostenlos; Cloud-Anbieter berechnen pro Anfrage.",
           "KI: Es ist kein Modell enthalten, Sie verbinden einen Anbieter Ihrer Wahl.",
           "Datenschutz: Die Datenschutzdatei erklärt, dass die Integration keine Telemetrie enthält; wohin die Bilder gehen, hängt von Ihrem Anbieter ab, siehe Datenfluss und Datenschutz.",
@@ -534,7 +621,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Diese Rezension stützt sich auf llmvision.org, das GitHub-Repository und seine Datenschutzdatei, geprüft am 1. November 2026. PromptQuorum hat die Integration weder installiert noch ausgeführt oder gemessen; Geschwindigkeit, Erkennungsgenauigkeit und Qualität der Beschreibungen werden daher nicht bewertet."
+            "text": "Diese Rezension stützt sich auf llmvision.org, die Dokumentation, das GitHub-Repository, seine Datenschutzdatei und die Modellseiten zu Glimpse-v1. PromptQuorum hat die Integration weder installiert noch ausgeführt oder gemessen; Geschwindigkeit, Erkennungsgenauigkeit und Qualität der Beschreibungen werden daher nicht bewertet."
           }
         ]
       },
@@ -594,7 +681,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "So erhalten Sie es": "[Apache-2.0-Lizenz auf GitHub](https://github.com/valentinfrlch/ha-llmvision)"
           }
         ],
-        "note": "Geprüfte Version: 1.7.2 (3. September 2026, GitHub). Das Integrations-Manifest im Repository nennt noch 1.7.1 und die Website v1.7.0, beide hinken dem Release also hinterher. Eine Mindestversion von Home Assistant nennt das Repository nicht; Nutzer von Home Assistant Container müssen den Ordner /media womöglich einbinden."
+        "note": "Geprüfte Version: 1.7.2 (3. September 2026, GitHub). Das Integrations-Manifest im Repository nennt noch 1.7.1 und die Website v1.7.0, beide hinken dem Release also hinterher. Eine Mindestversion von Home Assistant nennt das Repository nicht; Nutzer von Home Assistant Container müssen den Ordner /media womöglich einbinden. Am 6. November 2026 erschien die Vorabversion [1.7.3-beta.1](https://github.com/valentinfrlch/ha-llmvision/releases/tag/v1.7.3-beta.1); sie ist nicht die stabile Version."
       },
       "gettingStarted": {
         "id": "getting-started",
@@ -630,24 +717,59 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "**Vier Aktionen.** Images analysiert Kameras, Bild-Entitäten oder Dateien; Videos entnimmt Einzelbilder aus einer Videodatei oder einem Frigate-Ereignis; Streams erfasst Einzelbilder von Kamera-Entitäten; Data analysiert ein Bild und aktualisiert einen Zahlen-, Text-, Auswahl- oder Boolean-Helfer.",
           "**Benachrichtigungen.** Kamerabilder und Frigate-Ereignisse werden nahezu in Echtzeit analysiert, die Ergebnisse können Benachrichtigungen und Automatisierungen speisen.",
-          "**Zeitleiste und Gedächtnis.** Ereignisse werden nur gespeichert, wenn „remember“ aktiv ist; mit „important“ werden sie klassifiziert und nur behalten, wenn sie als wichtig gelten, und erscheinen als Kalender-Entitäten. Das Merken von Ereignissen erfordert einen Konversations-Agenten wie Extended OpenAI Conversation.",
+          "**Zeitleiste und Gedächtnis.** Ereignisse werden nur gespeichert, wenn „remember“ aktiv ist; mit „important“ werden sie klassifiziert und nur behalten, wenn sie als wichtig gelten, und erscheinen als Kalender-Entitäten. Um über Assist danach zu fragen, braucht es eine Konversations-Integration.",
           "**Bild-Pipeline.** Laut Website wählt sie relevante Einzelbilder aus und optimiert sie für die Inferenz; ein Downscaler senkt Auflösung und Token-Verbrauch.",
-          "**Glimpse-v1.** Das eigene offene Vision-Sprachmodell des Entwicklers mit 4 Milliarden Parametern zur Zusammenfassung von Sicherheitsereignissen im Haus, in der Beta, auf [Hugging Face und in der Ollama Library](https://llmvision.org/glimpse/) (`ollama run llmvision/glimpse-v1`).",
+          "**Glimpse-v1.** Das eigene offene Vision-Sprachmodell des Entwicklers mit 4 Milliarden Parametern zur Zusammenfassung von Sicherheitsereignissen im Haus, in der Beta, auf [Hugging Face und in der Ollama Library](https://llmvision.org/glimpse/).",
           "**Sprachen.** Englisch, Deutsch, Niederländisch, Französisch, Spanisch, Portugiesisch, Italienisch, Polnisch und Schwedisch, weitere folgen nach und nach."
         ],
         "note": "Erkennungsgenauigkeit, Latenz und Qualität der Beschreibungen wurden nicht getestet."
+      },
+      "automations": {
+        "id": "notifications-and-automations",
+        "title": "Benachrichtigungen und Automatisierungen aus Kameraereignissen",
+        "content": [
+          "**Der Entwickler liefert einen offiziellen Blueprint namens Event Summary, der Änderungen an Kamera oder Bewegungssensor in eine Handy-Benachrichtigung mit Zusammenfassung umwandelt.** Ein Blueprint ist eine fertige Home-Assistant-Automatisierung, die Sie konfigurieren statt selbst schreiben."
+        ],
+        "items": [
+          "**Standardwerte.** Dokumentiert sind eine Wartezeit (Cooldown) von 10 Minuten, 5 Sekunden Aufnahme, 3 ausgewertete Einzelbilder und eine Bildbreite von 1.280 Pixeln.",
+          "**Ablauf der Benachrichtigung.** Zuerst kommt eine einfache Benachrichtigung, die aktualisiert wird, sobald die Zusammenfassung vorliegt. Eine Live-Vorschau der Kamera zeigt die Dokumentation nur für iOS; Android zeigt einen Schnappschuss.",
+          "**Frigate.** Mit Frigate muss zusätzlich die offizielle Frigate-Integration für Home Assistant installiert sein.",
+          "**Updates.** Importieren Sie den Blueprint nach Updates von LLM Vision erneut und halten Sie Integration, Timeline Card und Blueprint auf passenden Versionen.",
+          "**Kostenkontrolle.** Bei einem kostenpflichtigen Cloud-Anbieter begrenzt der Cooldown, wie oft die Automatisierung läuft und damit wie oft abgerechnet wird.",
+          "**Kritische Aktionen.** Die Dokumentation warnt davor, mit LLM Vision Türen automatisch zu entriegeln oder ähnlich kritische Aktionen auszulösen."
+        ]
+      },
+      "models": {
+        "id": "local-models",
+        "title": "Vom Entwickler empfohlene lokale Modelle",
+        "content": [
+          "**Für eine lokale Einrichtung arbeitet LLM Vision laut Dokumentation am besten mit dem eigenen Modell Glimpse-v1 über Ollama.** Das sind Empfehlungen des Entwicklers; PromptQuorum hat keines der Modelle verglichen."
+        ],
+        "items": [
+          "**Glimpse-v1.** Rund 4 Milliarden Parameter, auf Googles Gemma 3 aufgebaut und laut [Modellkarte](https://huggingface.co/llmvision/glimpse-v1) unter den [Gemma Terms of Use](https://ai.google.dev/gemma/terms) veröffentlicht. Der Entwickler gibt für seine Aufgabe der Haussicherheit die 1,9-fache Genauigkeit des Basismodells an.",
+          "**Downloadgröße.** Die [Ollama Library](https://ollama.com/llmvision/glimpse-v1) führt eine 5,0-GB-Version (Q8_0, die der Entwickler nachdrücklich empfiehlt, wenn die Hardware reicht) und eine 3,3-GB-Version in Q4_K_M mit laut Angabe mittlerem Qualitätsverlust.",
+          "**Bekannte Grenzen.** Glimpse-v1 fasst ein einzelnes Kamerabild mit eigenem Prompt zusammen, ist kein Chatmodell und versteht nur Englisch. Der Entwickler nennt Halluzinationen bei aktivem Gedächtnis von LLM Vision (Rat: Gedächtnis deaktivieren) und Autos, die manchmal als stehend gewertet werden, was „no activity“ ergibt.",
+          "**Nicht zur Identifizierung.** Laut Modellkarte ist es nicht für Personenidentifikation, biometrische Erkennung, die Überwachung identifizierbarer Personen oder sicherheitskritische Entscheidungen ausgelegt.",
+          "**Allgemeine Modelle.** Die Dokumentation empfiehlt für den Eigenbetrieb außerdem gemma3:12b, das laut Angabe in 12 GB VRAM passt, und nennt gemma3 und qwen2.5vl als empfohlene Ollama-Modelle.",
+          "**Ollama auf einem anderen Rechner.** Laufen Home Assistant und Ollama auf verschiedenen Rechnern, soll laut Dokumentation OLLAMA_HOST auf 0.0.0.0 gesetzt werden. Dadurch ist Ollama im Netzwerk erreichbar; tun Sie das nur in einem Netzwerk, dem Sie vertrauen."
+        ]
       },
       "privacy": {
         "id": "privacy",
         "title": "Datenfluss und Datenschutz",
         "content": [
           "**Die Integration schickt Bilder nur an den Anbieter, den Sie einrichten; wohin sie gelangen, hängt allein von dieser Wahl ab.** Bei Ollama, Open WebUI oder LocalAI auf eigener Hardware bleibt die Analyse bei Ihnen; bei OpenAI, Anthropic, Google, OpenRouter, AWS, Groq oder Azure AI gehen die Einzelbilder an die Server dieses Unternehmens und unterliegen dessen Bedingungen.",
-          "Die Datenschutzdatei (gültig ab 15. Februar 2026) besagt, dass die Home-Assistant-Integration keine Telemetrie enthält: Der Entwickler erhält keine Nutzungsdaten, sieht nicht, welche Anbieter Sie einrichten, und hat keinen Zugriff auf Ihre Home-Assistant-Daten. Konten sind nicht nötig, und nur die Website nutzt Google Analytics. Die Website ergänzt, dass analysierte Ereignisse Ihre Home-Assistant-Instanz nie verlassen, während das Integrations-Manifest sie als Cloud Polling einstuft."
+          "Die Datenschutzdatei (gültig ab 15. Februar 2026) besagt, dass die Home-Assistant-Integration keine Telemetrie enthält: Der Entwickler erhält keine Nutzungsdaten, sieht nicht, welche Anbieter Sie einrichten, und hat keinen Zugriff auf Ihre Home-Assistant-Daten. Konten sind nicht nötig, und nur die Website nutzt Google Analytics. Die Website ergänzt, dass analysierte Ereignisse Ihre Home-Assistant-Instanz nie verlassen, während das Integrations-Manifest sie als Cloud Polling einstuft.",
+          "Zwei Einstellungen können den Kreis der Datenempfänger erweitern. Der optionale Fallback-Anbieter wiederholt eine fehlgeschlagene Anfrage bei einem zweiten Anbieter, sodass ein Cloud-Fallback auch dann Einzelbilder erhalten kann, wenn Ihr Hauptanbieter lokal ist. Um Assist nach gespeicherten Ereignissen zu fragen, braucht es eine Konversations-Integration: Laut Dokumentation wurde mit OpenAI Conversation getestet, Integrationen von Google und Anthropic sollten ebenfalls funktionieren; alle sind Cloud-Dienste, die Ereignistitel und Zusammenfassungen erhalten würden. Prüfen Sie auch Open WebUI selbst: Ist es mit einem Cloud-Modell verbunden, gehen die dorthin gesendeten Einzelbilder an diesen Dienst weiter."
         ],
         "callouts": [
           {
             "type": "note",
             "text": "Das sind Erklärungen des Entwicklers, keine Prüfergebnisse, und PromptQuorum hat den Netzwerkverkehr nicht untersucht. Die Aussage der Website zu Ereignissen bezieht sich auf gespeicherte Ereignisse, nicht auf die Aufrufe an einen Anbieter."
+          },
+          {
+            "type": "note",
+            "text": "Kameras erfassen Menschen. Das Aufzeichnen und Auswerten von Bildern von Besuchern, Nachbarn, Beschäftigten oder öffentlichem Raum kann durch Datenschutz- und Persönlichkeitsrecht eingeschränkt sein: Prüfen Sie die Regeln an Ihrem Wohnort, richten Sie Kameras entsprechend aus und informieren Sie Betroffene, wo dies vorgeschrieben ist. Dies ist keine Rechtsberatung."
           }
         ]
       },
@@ -665,9 +787,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Was wir nicht prüfen konnten",
         "items": [
           "**Leistung.** Erkennungsgenauigkeit, Latenz, Hardwarebedarf und Kosten pro Anfrage sind ungetestet, und die Website nennt keine Hardwareanforderung.",
-          "**Rein lokaler Betrieb.** Weder die Website noch die README beschreibt eine durchgängig lokale Einrichtung; sie nennen Ollama, Open WebUI und LocalAI als Anbieter und empfehlen für maximale Privatsphäre einen lokalen Anbieter.",
+          "**Rein lokaler Betrieb.** Die Dokumentation beschreibt Ollama, Open WebUI und LocalAI als selbst betriebene Anbieter, ihre Anleitung zum Befragen von Assist nennt aber Konversations-Integrationen von OpenAI, Google und Anthropic; eine durchgängig lokale Einrichtung ist dort also nicht dokumentiert.",
           "**Home-Assistant-Version.** Eine Mindestversion nennt das Repository nicht.",
-          "**Lizenz von Glimpse-v1.** Die Website nennt keine Lizenz für das Modell und macht keine Hardwareangaben."
+          "**Hardwarebedarf von Glimpse-v1.** Der Entwickler nennt Downloadgrößen, aber keine RAM- oder VRAM-Anforderung, und die Gemma-Bedingungen enthalten Nutzungsbeschränkungen, die Sie lesen sollten."
         ]
       },
       "vsAlternatives": {
@@ -692,6 +814,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Plattformen": "Mac, Windows, Linux",
             "Preis / Lizenz": "Kostenlos / MIT",
             "Hauptunterschied": "Lokaler Modell-Runner, den LLM Vision als Anbieter nutzen kann"
+          },
+          {
+            "App": "[Frigate](/de/smart-home/frigate-nvr-home-assistant-setup)",
+            "Plattformen": "Linux (Docker)",
+            "Preis / Lizenz": "Kostenlos / MIT",
+            "Hauptunterschied": "Netzwerk-Videorekorder mit eigenen KI-generierten Ereignisübersichten und Objektbeschreibungen"
           }
         ],
         "note": "Prüfen Sie vor der Entscheidung Preis, Lizenz und Plattformen jeder App auf deren eigener Seite."
@@ -711,23 +839,44 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "Wo bekomme ich Hilfe oder melde einen Fehler?",
             "a": "Die Website verlinkt GitHub Discussions, einen Discord-Server und einen Beitrag in der Home-Assistant-Community und nennt [hello@llmvision.org](mailto:hello@llmvision.org) als Kontakt. Der Link „Report a bug“ führt zum separaten Repository der Dashboard-Karte, nicht zum Haupt-Repository."
+          },
+          {
+            "q": "Ist LLM Vision eine Kamera-App für mein Handy?",
+            "a": "Nein. Es ist eine Integration, die in Home Assistant läuft und Kameras nutzt, die Home Assistant bereits anzeigen kann. Ergebnisse erreichen das Handy als Benachrichtigungen über die Home-Assistant-App."
+          },
+          {
+            "q": "Welches lokale Modell sollte ich mit LLM Vision verwenden?",
+            "a": "Laut Dokumentation arbeitet es am besten mit Glimpse-v1 über Ollama; für den Eigenbetrieb wird außerdem gemma3:12b innerhalb von 12 GB VRAM empfohlen. Glimpse-v1 versteht nur Englisch. PromptQuorum hat die Modelle nicht verglichen."
+          },
+          {
+            "q": "Kann LLM Vision Türen entriegeln oder als Sicherheitssystem dienen?",
+            "a": "Die Dokumentation rät davon ab, damit Türen automatisch zu entriegeln oder ähnlich kritische Aktionen auszulösen, und laut Modellkarte soll Glimpse-v1 nicht das einzige Signal für Notfallreaktionen sein. Vision-Modelle können Dinge beschreiben, die nicht da sind."
+          },
+          {
+            "q": "Kann ich Home Assistant fragen, was an der Haustür passiert ist?",
+            "a": "Ja, wenn Ereignisse in der Zeitleiste gespeichert werden, eine Konversations-Integration mit Assist verbunden ist und Sie das kurze Skript aus der Dokumentation ergänzen, das die Ereignisse zurückgibt. Die dokumentierten Beispiele sind Cloud-Integrationen."
           }
         ]
       },
       "verdict": {
         "id": "verdict",
         "title": "Fazit",
-        "content": "LLM Vision macht aus Kamerabildern, Videos und Frigate-Ereignissen in Home Assistant Text mithilfe eines Vision-Modells Ihrer Wahl, ist unter Apache-2.0 kostenlos, und das Repository wurde am 17. September 2026 aktualisiert. Dagegen bringt es kein eigenes Modell mit, Cloud-Anbieter erhalten Ihre Einzelbilder, weder Mindestversion von Home Assistant noch Hardwareanforderung sind angegeben, und Genauigkeit und Geschwindigkeit sind ungetestet. Es eignet sich für Home-Assistant-Besitzer, die Ollama, Open WebUI oder LocalAI selbst betreiben können; wer Einzelbilder an einen Cloud-Anbieter schickt, sollte zuvor dessen Bedingungen lesen."
+        "content": "LLM Vision macht aus Kamerabildern, Videos und Frigate-Ereignissen in Home Assistant Text mithilfe eines Vision-Modells Ihrer Wahl, ist unter Apache-2.0 kostenlos, und ein Beta-Branch zu 1.7.3 erhielt am 12. November 2026 Commits. Dagegen bringt es kein eigenes Modell mit, Cloud-Anbieter erhalten Ihre Einzelbilder, weder Mindestversion von Home Assistant noch Hardwareanforderung sind angegeben, das eigene Glimpse-v1 versteht nur Englisch, und Genauigkeit und Geschwindigkeit sind ungetestet. Es eignet sich für Home-Assistant-Besitzer, die Ollama, Open WebUI oder LocalAI selbst betreiben können; wer Einzelbilder an einen Cloud-Anbieter schickt, sollte zuvor dessen Bedingungen lesen."
       },
       "sources": {
         "id": "sources",
         "title": "Quellen",
         "items": [
-          "[Website von LLM Vision](https://llmvision.org) — Funktionen, Anbieter, Datenschutz und Installationshinweise, geprüft am 1. November 2026.",
-          "[Seite zu Glimpse-v1](https://llmvision.org/glimpse/) — Modellbeschreibung und Verfügbarkeit, geprüft am 1. November 2026.",
-          "[LLM Vision auf GitHub](https://github.com/valentinfrlch/ha-llmvision) — README, Lizenz, Manifest und Commits, geprüft am 1. November 2026.",
-          "[GitHub-Release v1.7.2](https://github.com/valentinfrlch/ha-llmvision/releases/tag/v1.7.2) — Release vom 3. September 2026, geprüft am 1. November 2026.",
-          "[Datenschutzerklärung](https://github.com/valentinfrlch/ha-llmvision/blob/main/PRIVACY.md) — Telemetrie und Datenverarbeitung, gültig ab 15. Februar 2026, geprüft am 1. November 2026."
+          "[Website von LLM Vision](https://llmvision.org) — Funktionen, Anbieter, Datenschutz und Installationshinweise, geprüft am 18. Dezember 2026.",
+          "[Seite zu Glimpse-v1](https://llmvision.org/glimpse/) — Modellbeschreibung und Verfügbarkeit, geprüft am 18. Dezember 2026.",
+          "[LLM Vision auf GitHub](https://github.com/valentinfrlch/ha-llmvision) — README, Lizenz, Manifest und Commits, geprüft am 18. Dezember 2026.",
+          "[GitHub-Release v1.7.2](https://github.com/valentinfrlch/ha-llmvision/releases/tag/v1.7.2) — Release vom 3. September 2026, geprüft am 18. Dezember 2026.",
+          "[Datenschutzerklärung](https://github.com/valentinfrlch/ha-llmvision/blob/main/PRIVACY.md) — Telemetrie und Datenverarbeitung, gültig ab 15. Februar 2026, geprüft am 18. Dezember 2026.",
+          "[Dokumentation zu LLM Vision](https://llm-vision.gitbook.io/getting-started) — Blueprint, Anbieter, Einstellungen und Modellempfehlungen, geprüft am 18. Dezember 2026.",
+          "[Modellkarte Glimpse-v1](https://huggingface.co/llmvision/glimpse-v1) — Lizenz, Einsatzzweck und Grenzen, geprüft am 18. Dezember 2026.",
+          "[Glimpse-v1 in der Ollama Library](https://ollama.com/llmvision/glimpse-v1) — Downloadgrößen und bekannte Grenzen, geprüft am 18. Dezember 2026.",
+          "[GitHub-Vorabversion v1.7.3-beta.1](https://github.com/valentinfrlch/ha-llmvision/releases/tag/v1.7.3-beta.1) — Vorabversion vom 6. November 2026, geprüft am 18. Dezember 2026.",
+          "[Frigate-Dokumentation: Review Summaries](https://docs.frigate.video/configuration/genai/genai_review/) und [Frigate auf GitHub](https://github.com/blakeblackshear/frigate) — integrierte generative KI und MIT-Lizenz, geprüft am 18. Dezember 2026."
         ]
       },
       "relatedReading": {
@@ -736,7 +885,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "[Home Assistant Assist Rezension](/de/power-local-llm/home-assistant-assist-review) — der in Home Assistant eingebaute Sprachassistent mit Ollama- und OpenAI-Agenten.",
           "[Ollama Rezension](/de/power-local-llm/ollama-review) — der lokale Modell-Runner, den LLM Vision als Anbieter nutzen kann.",
-          "[Verzeichnis lokaler LLM-Software](/de/directory) — der vollständige Katalog lokaler KI-Werkzeuge."
+          "[Verzeichnis lokaler LLM-Software](/de/directory) — der vollständige Katalog lokaler KI-Werkzeuge.",
+          "[Frigate NVR einrichten](/de/smart-home/frigate-nvr-home-assistant-setup) — Detektoren, Zonen und Anbindung an Home Assistant für den Rekorder hinter Frigate-Ereignissen.",
+          "[Lokale KI-Überwachungskameras](/de/smart-home/local-ai-security-camera) — Kameraanalyse mit Frigate im eigenen Netzwerk halten.",
+          "[Ollama mit Home Assistant verbinden](/de/smart-home/home-assistant-ollama-integration) — der Ollama-Server, den LLM Vision als lokalen Anbieter nutzen kann."
         ]
       }
     }
@@ -745,13 +897,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-11-01",
-    "dateModified": "2026-11-01",
-    "next_refresh_due": "2027-05-01",
+    "dateModified": "2026-12-18",
+    "next_refresh_due": "2027-06-01",
     "theme": "Voice, Speech & Multimodal",
     "heroImage": "/images/llm-vision-review-hero-es.webp",
     "title": "Reseña de LLM Vision: análisis de cámaras para Home Assistant con LLM de visión",
-    "seoTitle": "Reseña de LLM Vision: cámaras con IA en Home Assistant",
-    "intro": "LLM Vision es una integración gratuita de Home Assistant que envía imágenes de cámara, clips de vídeo y eventos de Frigate a un modelo de lenguaje multimodal y devuelve una descripción en texto que pueden usar las notificaciones, las automatizaciones y una línea de tiempo de eventos. No hace ningún trabajo de IA por sí misma: conectas un proveedor, ya sea Ollama, Open WebUI o LocalAI en tu propio hardware, o un servicio en la nube. El desarrollador es Valentin Fröhlich. Esta reseña se basa en el [sitio web](https://llmvision.org), el [repositorio de GitHub](https://github.com/valentinfrlch/ha-llmvision) con sus versiones y su archivo de privacidad, y la página del sitio sobre el modelo Glimpse, consultados el 1 de noviembre de 2026; PromptQuorum no ha probado la integración en la práctica.",
+    "seoTitle": "Reseña de LLM Vision para Home Assistant: cámaras",
+    "intro": "LLM Vision es una integración gratuita de Home Assistant que envía imágenes de cámara, clips de vídeo y eventos de Frigate a un modelo de lenguaje multimodal y devuelve una descripción en texto que pueden usar las notificaciones, las automatizaciones y una línea de tiempo de eventos. No hace ningún trabajo de IA por sí misma: conectas un proveedor, ya sea Ollama, Open WebUI o LocalAI en tu propio hardware, o un servicio en la nube. El desarrollador es Valentin Fröhlich. Esta reseña se basa en el [sitio web](https://llmvision.org), la [documentación](https://llm-vision.gitbook.io/getting-started), el [repositorio de GitHub](https://github.com/valentinfrlch/ha-llmvision) con sus versiones y su archivo de privacidad, y las páginas del modelo Glimpse-v1; PromptQuorum no ha probado la integración en la práctica.",
     "metaDescription": "Reseña de LLM Vision: integración gratuita de Home Assistant que describe imágenes de cámara y eventos de Frigate con un LLM de visión, local o en la nube.",
     "twitterDescription": "Reseña de LLM Vision: análisis de cámaras en Home Assistant con el LLM de visión que elijas, desde Ollama en tu hardware hasta API en la nube. Qué confirman las fuentes y qué dejan abierto.",
     "audience": "Usuarios de Home Assistant con cámaras o Frigate que quieren saber qué hace LLM Vision, qué proveedores de IA necesita, adónde van las imágenes y qué afirmaciones dejan abiertas las fuentes.",
@@ -766,13 +918,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "home assistant ollama visión",
       "integración frigate llm",
       "llm de visión local cámara de seguridad",
-      "llmvision hacs"
+      "llmvision hacs",
+      "llm camera app",
+      "llmvision"
     ],
     "current_models_mentioned": [
-      "Glimpse-v1"
+      "Glimpse-v1",
+      "gemma3:12b"
     ],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**LLM Vision (versión 1.7.2, publicada el 3 de septiembre de 2026) es una integración gratuita de Home Assistant con licencia Apache-2.0 que permite a un modelo de lenguaje con visión describir imágenes de cámara, vídeos, transmisiones en directo y eventos de Frigate.** Se entrega sin modelo: el análisis se ejecuta en el proveedor que configures. Todas las afirmaciones proceden del sitio del desarrollador, su repositorio de GitHub y su archivo de privacidad.",
+    "leadAnswerBlock": "**LLM Vision (versión 1.7.2) es una integración gratuita de Home Assistant, con licencia Apache-2.0, que hace que un modelo de lenguaje con visión describa imágenes de cámara, vídeos, transmisiones en directo y eventos de Frigate.** No incluye modelo: conectas un proveedor de IA local o en la nube.",
     "quickAnswerTop": {
       "es": {
         "question": "¿Las imágenes de cámara se quedan en mi red con LLM Vision?",
@@ -782,7 +937,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Un reductor de resolución integrado baja el tamaño de la imagen para reducir el consumo de tokens y el coste.",
           "Los resultados pueden aparecer en el panel mediante una Timeline Card y una Preview Card."
         ],
-        "updatedDate": "2026-11"
+        "updatedDate": "2026-12"
       }
     },
     "toc": [
@@ -805,6 +960,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Funciones confirmadas por las fuentes",
         "anchor": "key-features"
+      },
+      {
+        "label": "Notificaciones y automatizaciones",
+        "anchor": "notifications-and-automations"
+      },
+      {
+        "label": "Modelos locales recomendados",
+        "anchor": "local-models"
       },
       {
         "label": "Flujo de datos y privacidad",
@@ -855,7 +1018,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Mantenimiento: la versión 1.7.2 se publicó el 3 de septiembre de 2026 y el repositorio se actualizó por última vez el 17 de septiembre de 2026 con un blueprint beta para la 1.8.0, así que no corresponde ningún aviso de proyecto abandonado.",
+          "Mantenimiento: la versión 1.7.2 (3 de septiembre de 2026) es la última estable; la versión preliminar 1.7.3-beta.1 llegó el 6 de noviembre de 2026 y su rama recibió commits hasta el 12 de noviembre de 2026, así que no corresponde ningún aviso de proyecto abandonado.",
           "Coste: la integración es gratuita; los proveedores en la nube cobran por consulta.",
           "IA: no incluye ningún modelo, conectas el proveedor que prefieras.",
           "Privacidad: el archivo de privacidad indica que la integración no contiene telemetría; adónde van las imágenes depende de tu proveedor, consulta Flujo de datos y privacidad.",
@@ -864,7 +1027,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Esta reseña se basa en llmvision.org, el repositorio de GitHub y su archivo de privacidad, consultados el 1 de noviembre de 2026. PromptQuorum no ha instalado, ejecutado ni medido la integración, así que no se evalúan la velocidad, la precisión de detección ni la calidad de las descripciones."
+            "text": "Esta reseña se basa en llmvision.org, la documentación, el repositorio de GitHub, su archivo de privacidad y las páginas del modelo Glimpse-v1. PromptQuorum no ha instalado, ejecutado ni medido la integración, así que no se evalúan la velocidad, la precisión de detección ni la calidad de las descripciones."
           }
         ]
       },
@@ -924,7 +1087,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Cómo conseguirlo": "[Licencia Apache-2.0 en GitHub](https://github.com/valentinfrlch/ha-llmvision)"
           }
         ],
-        "note": "Versión revisada: 1.7.2 (3 de septiembre de 2026, GitHub). El manifiesto de la integración en el repositorio sigue indicando 1.7.1 y el sitio web v1.7.0, así que ambos van por detrás de la versión publicada. El repositorio no indica una versión mínima de Home Assistant, y quienes usan Home Assistant Container quizá tengan que montar la carpeta /media."
+        "note": "Versión revisada: 1.7.2 (3 de septiembre de 2026, GitHub). El manifiesto de la integración en el repositorio sigue indicando 1.7.1 y el sitio web v1.7.0, así que ambos van por detrás de la versión publicada. El repositorio no indica una versión mínima de Home Assistant, y quienes usan Home Assistant Container quizá tengan que montar la carpeta /media. El 6 de noviembre de 2026 se publicó la versión preliminar [1.7.3-beta.1](https://github.com/valentinfrlch/ha-llmvision/releases/tag/v1.7.3-beta.1); no es la versión estable."
       },
       "gettingStarted": {
         "id": "getting-started",
@@ -960,24 +1123,59 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "**Cuatro acciones.** Images analiza cámaras, entidades de imagen o archivos; Videos extrae fotogramas de un archivo de vídeo o de un evento de Frigate; Streams captura fotogramas de entidades de cámara; Data analiza una imagen y actualiza un ayudante numérico, de texto, de selección o booleano.",
           "**Notificaciones.** Las transmisiones de cámara y los eventos de Frigate se analizan casi en tiempo real, y los resultados pueden alimentar notificaciones y automatizaciones.",
-          "**Línea de tiempo y memoria.** Los eventos solo se guardan si «remember» está activado; con «important» se clasifican y solo se conservan si se consideran importantes, y aparecen como entidades de calendario. Recordar eventos requiere un agente de conversación como Extended OpenAI Conversation.",
+          "**Línea de tiempo y memoria.** Los eventos solo se guardan si «remember» está activado; con «important» se clasifican y solo se conservan si se consideran importantes, y aparecen como entidades de calendario. Preguntar por ellos a través de Assist requiere una integración de conversación.",
           "**Canalización de imágenes.** Según el sitio, elige los fotogramas relevantes y los optimiza para la inferencia, y un reductor de resolución disminuye el tamaño y el consumo de tokens.",
-          "**Glimpse-v1.** El modelo abierto de visión y lenguaje del desarrollador, de 4000 millones de parámetros, para resumir eventos de seguridad del hogar, en beta, en [Hugging Face y la biblioteca de Ollama](https://llmvision.org/glimpse/) (`ollama run llmvision/glimpse-v1`).",
+          "**Glimpse-v1.** El modelo abierto de visión y lenguaje del desarrollador, de 4000 millones de parámetros, para resumir eventos de seguridad del hogar, en beta, en [Hugging Face y la biblioteca de Ollama](https://llmvision.org/glimpse/).",
           "**Idiomas.** Inglés, alemán, neerlandés, francés, español, portugués, italiano, polaco y sueco, con más idiomas añadidos con el tiempo."
         ],
         "note": "No se probaron la precisión de detección, la latencia ni la calidad de las descripciones."
+      },
+      "automations": {
+        "id": "notifications-and-automations",
+        "title": "Notificaciones y automatizaciones a partir de eventos de cámara",
+        "content": [
+          "**El desarrollador ofrece un blueprint oficial, Event Summary, que convierte los cambios de una cámara o de un sensor de movimiento en una notificación en el móvil con un resumen.** Un blueprint es una automatización de Home Assistant ya preparada que configuras en lugar de escribirla."
+        ],
+        "items": [
+          "**Valores predeterminados.** La documentación indica un tiempo de espera de 10 minutos, una grabación de 5 segundos, 3 fotogramas analizados y un ancho de fotograma de 1280 píxeles.",
+          "**Flujo de la notificación.** Primero llega una notificación básica que se actualiza cuando el resumen está listo. La documentación solo muestra vista previa en directo en iOS; Android muestra una captura.",
+          "**Frigate.** Con Frigate también debe estar instalada la integración oficial de Frigate para Home Assistant.",
+          "**Actualizaciones.** Vuelve a importar el blueprint tras las actualizaciones de LLM Vision y mantén la integración, la Timeline Card y el blueprint en versiones que coincidan.",
+          "**Control del coste.** Con un proveedor en la nube de pago, el tiempo de espera limita la frecuencia con la que se ejecuta la automatización y, por tanto, con la que se te cobra.",
+          "**Acciones críticas.** La documentación advierte que no uses LLM Vision para abrir puertas automáticamente ni para acciones igual de críticas."
+        ]
+      },
+      "models": {
+        "id": "local-models",
+        "title": "Modelos locales que recomienda el desarrollador",
+        "content": [
+          "**Para una configuración local, la documentación dice que LLM Vision funciona mejor con el modelo propio Glimpse-v1 a través de Ollama.** Son recomendaciones del desarrollador; PromptQuorum no ha comparado ninguno."
+        ],
+        "items": [
+          "**Glimpse-v1.** Unos 4000 millones de parámetros, creado sobre Gemma 3 de Google y publicado bajo los [Gemma Terms of Use](https://ai.google.dev/gemma/terms) según su [ficha de modelo](https://huggingface.co/llmvision/glimpse-v1). El desarrollador declara 1,9 veces la precisión del modelo base en su tarea de seguridad del hogar.",
+          "**Tamaño de descarga.** La [biblioteca de Ollama](https://ollama.com/llmvision/glimpse-v1) ofrece una versión de 5.0 GB (Q8_0, que el desarrollador recomienda encarecidamente si el hardware lo permite) y otra Q4_K_M de 3.3 GB, con una pérdida de calidad que describe como media.",
+          "**Límites conocidos.** Glimpse-v1 resume una sola imagen de cámara con su propio prompt, no es un modelo de chat y solo admite inglés. El desarrollador señala alucinaciones cuando la memoria de LLM Vision está activada (consejo: desactivarla) y coches que a veces se consideran parados, lo que da «no activity».",
+          "**No sirve para identificar.** La ficha del modelo indica que no está diseñado para identificar personas, reconocimiento biométrico, vigilancia de personas identificables ni decisiones críticas para la seguridad.",
+          "**Modelos generales.** La documentación también recomienda gemma3:12b para autoalojamiento, indicando que cabe en 12 GB de VRAM, y cita gemma3 y qwen2.5vl como modelos de Ollama recomendados.",
+          "**Ollama en otro equipo.** Si Home Assistant y Ollama se ejecutan en equipos distintos, la documentación indica definir OLLAMA_HOST como 0.0.0.0, lo que hace que Ollama sea accesible desde la red; hazlo solo en una red de confianza."
+        ]
       },
       "privacy": {
         "id": "privacy",
         "title": "Flujo de datos y privacidad",
         "content": [
           "**La integración envía las imágenes solo al proveedor que configures, así que su destino depende por completo de esa elección.** Con Ollama, Open WebUI o LocalAI en tu propio hardware, el análisis se queda contigo; con OpenAI, Anthropic, Google, OpenRouter, AWS, Groq o Azure AI, los fotogramas viajan a los servidores de esa empresa y quedan sujetos a sus condiciones.",
-          "El archivo de privacidad (vigente desde el 15 de febrero de 2026) dice que la integración de Home Assistant no contiene telemetría: el desarrollador no recibe datos de uso, no ve qué proveedores configuras y no tiene acceso a tus datos de Home Assistant. No hacen falta cuentas, y solo el sitio web usa Google Analytics. El sitio añade que los eventos analizados nunca salen de tu instancia de Home Assistant, mientras que el manifiesto de la integración la clasifica como cloud polling."
+          "El archivo de privacidad (vigente desde el 15 de febrero de 2026) dice que la integración de Home Assistant no contiene telemetría: el desarrollador no recibe datos de uso, no ve qué proveedores configuras y no tiene acceso a tus datos de Home Assistant. No hacen falta cuentas, y solo el sitio web usa Google Analytics. El sitio añade que los eventos analizados nunca salen de tu instancia de Home Assistant, mientras que el manifiesto de la integración la clasifica como cloud polling.",
+          "Dos ajustes pueden ampliar adónde van los datos. El proveedor de respaldo, opcional, reintenta una petición fallida con un segundo proveedor, así que un respaldo en la nube puede recibir fotogramas aunque tu proveedor principal sea local. Preguntar a Assist por los eventos guardados requiere una integración de conversación: la documentación indica que se probó con OpenAI Conversation y que las de Google y Anthropic deberían funcionar; todas son servicios en la nube que recibirían los títulos y resúmenes de los eventos. Revisa también Open WebUI: si está conectado a un modelo en la nube, los fotogramas que recibe se reenvían a ese servicio."
         ],
         "callouts": [
           {
             "type": "note",
             "text": "Son declaraciones del desarrollador, no resultados de una auditoría, y PromptQuorum no ha inspeccionado el tráfico de red. La afirmación del sitio sobre los eventos se refiere a los eventos almacenados, no a las llamadas a un proveedor."
+          },
+          {
+            "type": "note",
+            "text": "Las cámaras graban a personas. Grabar y analizar imágenes de visitantes, vecinos, empleados o espacios públicos puede estar limitado por la normativa de protección de datos y privacidad: consulta las reglas de tu país, orienta las cámaras en consecuencia e informa a las personas cuando sea obligatorio. Esto no es asesoramiento legal."
           }
         ]
       },
@@ -995,9 +1193,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Lo que no pudimos verificar",
         "items": [
           "**Rendimiento.** La precisión de detección, la latencia, los requisitos de hardware y el coste por consulta no se han probado, y el sitio no indica ningún requisito de hardware.",
-          "**Funcionamiento totalmente local.** Ni el sitio ni el README describen una configuración local de extremo a extremo; citan Ollama, Open WebUI y LocalAI como proveedores y recomiendan un proveedor local para la máxima privacidad.",
+          "**Funcionamiento totalmente local.** La documentación describe Ollama, Open WebUI y LocalAI como proveedores autoalojados, pero su guía para preguntar a Assist cita integraciones de conversación de OpenAI, Google y Anthropic, así que allí no se documenta una configuración local de extremo a extremo.",
           "**Versión de Home Assistant.** El repositorio no indica una versión mínima.",
-          "**Licencia de Glimpse-v1.** El sitio no nombra ninguna licencia para el modelo y no da cifras de hardware."
+          "**Requisitos de hardware de Glimpse-v1.** El desarrollador indica tamaños de descarga pero ningún requisito de RAM o VRAM, y las condiciones de Gemma incluyen restricciones de uso que conviene leer."
         ]
       },
       "vsAlternatives": {
@@ -1022,6 +1220,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Plataformas": "Mac, Windows, Linux",
             "Precio / licencia": "Gratis / MIT",
             "Diferencia clave": "Ejecutor local de modelos que LLM Vision puede usar como proveedor"
+          },
+          {
+            "App": "[Frigate](/es/smart-home/frigate-nvr-home-assistant-setup)",
+            "Plataformas": "Linux (Docker)",
+            "Precio / licencia": "Gratis / MIT",
+            "Diferencia clave": "Grabador de vídeo en red con sus propios resúmenes de eventos y descripciones de objetos con IA generativa"
           }
         ],
         "note": "Comprueba el precio, la licencia y las plataformas actuales de cada app en su propia página antes de decidir."
@@ -1041,23 +1245,44 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "¿Dónde obtengo ayuda o informo de un error?",
             "a": "El sitio enlaza GitHub Discussions, un servidor de Discord y un hilo de la comunidad de Home Assistant, e indica [hello@llmvision.org](mailto:hello@llmvision.org) como contacto. Su enlace «Report a bug» apunta al repositorio aparte de la tarjeta del panel, no al principal."
+          },
+          {
+            "q": "¿LLM Vision es una app de cámara para mi móvil?",
+            "a": "No. Es una integración que funciona dentro de Home Assistant y usa las cámaras que Home Assistant ya puede mostrar. Los resultados llegan al móvil como notificaciones a través de la app de Home Assistant."
+          },
+          {
+            "q": "¿Qué modelo local conviene usar con LLM Vision?",
+            "a": "Según la documentación, funciona mejor con Glimpse-v1 a través de Ollama; también recomienda gemma3:12b para autoalojamiento en 12 GB de VRAM. Glimpse-v1 solo admite inglés. PromptQuorum no ha comparado los modelos."
+          },
+          {
+            "q": "¿Puede LLM Vision abrir puertas o servir como sistema de seguridad?",
+            "a": "La documentación desaconseja usarlo para abrir puertas automáticamente o para acciones igual de críticas, y la ficha de Glimpse-v1 indica que no debe ser la única señal para una respuesta de emergencia. Los modelos de visión pueden describir cosas que no están."
+          },
+          {
+            "q": "¿Puedo preguntar a Home Assistant qué pasó en la puerta de casa?",
+            "a": "Sí, si los eventos se guardan en la línea de tiempo, hay una integración de conversación conectada a Assist y añades el breve script de la documentación que devuelve los eventos. Los ejemplos documentados son integraciones en la nube."
           }
         ]
       },
       "verdict": {
         "id": "verdict",
         "title": "Veredicto",
-        "content": "LLM Vision convierte en texto las imágenes de cámara, los vídeos y los eventos de Frigate de Home Assistant mediante un modelo de visión que tú eliges, es gratuito bajo Apache-2.0 y su repositorio se actualizó el 17 de septiembre de 2026. En contra, no trae un modelo propio, los proveedores en la nube reciben tus fotogramas, no se indica ni una versión mínima de Home Assistant ni un requisito de hardware, y la precisión y la velocidad no se han probado. Encaja con propietarios de Home Assistant que puedan ejecutar Ollama, Open WebUI o LocalAI por su cuenta; quien envíe fotogramas a un proveedor en la nube debería leer antes las condiciones de ese proveedor."
+        "content": "LLM Vision convierte en texto las imágenes de cámara, los vídeos y los eventos de Frigate de Home Assistant mediante un modelo de visión que tú eliges, es gratuito bajo Apache-2.0 y una rama beta de la 1.7.3 recibió commits el 12 de noviembre de 2026. En contra, no trae un modelo propio, los proveedores en la nube reciben tus fotogramas, no se indica ni una versión mínima de Home Assistant ni un requisito de hardware, el modelo propio Glimpse-v1 solo funciona en inglés, y la precisión y la velocidad no se han probado. Encaja con propietarios de Home Assistant que puedan ejecutar Ollama, Open WebUI o LocalAI por su cuenta; quien envíe fotogramas a un proveedor en la nube debería leer antes las condiciones de ese proveedor."
       },
       "sources": {
         "id": "sources",
         "title": "Fuentes",
         "items": [
-          "[Sitio web de LLM Vision](https://llmvision.org) — funciones, proveedores, privacidad y notas de instalación, consultado el 1 de noviembre de 2026.",
-          "[Página de Glimpse-v1](https://llmvision.org/glimpse/) — descripción del modelo y disponibilidad, consultada el 1 de noviembre de 2026.",
-          "[LLM Vision en GitHub](https://github.com/valentinfrlch/ha-llmvision) — README, licencia, manifiesto y commits, consultados el 1 de noviembre de 2026.",
-          "[Versión v1.7.2 en GitHub](https://github.com/valentinfrlch/ha-llmvision/releases/tag/v1.7.2) — versión del 3 de septiembre de 2026, consultada el 1 de noviembre de 2026.",
-          "[Política de privacidad](https://github.com/valentinfrlch/ha-llmvision/blob/main/PRIVACY.md) — telemetría y tratamiento de datos, vigente desde el 15 de febrero de 2026, consultada el 1 de noviembre de 2026."
+          "[Sitio web de LLM Vision](https://llmvision.org) — funciones, proveedores, privacidad y notas de instalación, consultado el 18 de diciembre de 2026.",
+          "[Página de Glimpse-v1](https://llmvision.org/glimpse/) — descripción del modelo y disponibilidad, consultada el 18 de diciembre de 2026.",
+          "[LLM Vision en GitHub](https://github.com/valentinfrlch/ha-llmvision) — README, licencia, manifiesto y commits, consultados el 18 de diciembre de 2026.",
+          "[Versión v1.7.2 en GitHub](https://github.com/valentinfrlch/ha-llmvision/releases/tag/v1.7.2) — versión del 3 de septiembre de 2026, consultada el 18 de diciembre de 2026.",
+          "[Política de privacidad](https://github.com/valentinfrlch/ha-llmvision/blob/main/PRIVACY.md) — telemetría y tratamiento de datos, vigente desde el 15 de febrero de 2026, consultada el 18 de diciembre de 2026.",
+          "[Documentación de LLM Vision](https://llm-vision.gitbook.io/getting-started) — blueprint, proveedores, ajustes y modelos recomendados, consultada el 18 de diciembre de 2026.",
+          "[Ficha del modelo Glimpse-v1](https://huggingface.co/llmvision/glimpse-v1) — licencia, uso previsto y limitaciones, consultada el 18 de diciembre de 2026.",
+          "[Glimpse-v1 en la biblioteca de Ollama](https://ollama.com/llmvision/glimpse-v1) — tamaños de descarga y limitaciones conocidas, consultada el 18 de diciembre de 2026.",
+          "[Versión preliminar v1.7.3-beta.1 en GitHub](https://github.com/valentinfrlch/ha-llmvision/releases/tag/v1.7.3-beta.1) — versión preliminar del 6 de noviembre de 2026, consultada el 18 de diciembre de 2026.",
+          "[Documentación de Frigate: review summaries](https://docs.frigate.video/configuration/genai/genai_review/) y [Frigate en GitHub](https://github.com/blakeblackshear/frigate) — IA generativa integrada y licencia MIT, consultadas el 18 de diciembre de 2026."
         ]
       },
       "relatedReading": {
@@ -1066,7 +1291,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "[Reseña de Home Assistant Assist](/es/power-local-llm/home-assistant-assist-review) — el asistente de voz integrado en Home Assistant, con agentes de Ollama y OpenAI.",
           "[Reseña de Ollama](/es/power-local-llm/ollama-review) — el ejecutor local de modelos que LLM Vision puede usar como proveedor.",
-          "[Directorio de software LLM local](/es/directory) — el catálogo completo de herramientas de IA local."
+          "[Directorio de software LLM local](/es/directory) — el catálogo completo de herramientas de IA local.",
+          "[Configurar Frigate NVR](/es/smart-home/frigate-nvr-home-assistant-setup) — detectores, zonas y conexión con Home Assistant para el grabador que genera los eventos de Frigate.",
+          "[Cámaras de seguridad con IA local](/es/smart-home/local-ai-security-camera) — mantener el análisis de las cámaras en tu red con Frigate.",
+          "[Conectar Ollama a Home Assistant](/es/smart-home/home-assistant-ollama-integration) — el servidor de Ollama que LLM Vision puede usar como proveedor local."
         ]
       }
     }
@@ -1075,13 +1303,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-11-01",
-    "dateModified": "2026-11-01",
-    "next_refresh_due": "2027-05-01",
+    "dateModified": "2026-12-18",
+    "next_refresh_due": "2027-06-01",
     "theme": "Voice, Speech & Multimodal",
     "heroImage": "/images/llm-vision-review-hero-fr.webp",
     "title": "Test de LLM Vision : analyse des caméras pour Home Assistant avec des LLM de vision",
-    "seoTitle": "Test de LLM Vision : analyse caméra pour Home Assistant",
-    "intro": "LLM Vision est une intégration gratuite pour Home Assistant qui envoie des images de caméra, des clips vidéo et des événements Frigate à un modèle de langage multimodal et renvoie une description textuelle que les notifications, les automatisations et une chronologie d’événements peuvent exploiter. Elle ne fait elle-même aucun travail d’IA : vous connectez un fournisseur, soit Ollama, Open WebUI ou LocalAI sur votre propre matériel, soit un service cloud. Le développeur est Valentin Fröhlich. Ce test s’appuie sur le [site web](https://llmvision.org), le [dépôt GitHub](https://github.com/valentinfrlch/ha-llmvision) avec ses versions et son fichier de confidentialité, ainsi que la page du site consacrée au modèle Glimpse, consultés le 1er novembre 2026 ; PromptQuorum n’a pas testé l’intégration en conditions réelles.",
+    "seoTitle": "LLM Vision pour Home Assistant : analyse des caméras",
+    "intro": "LLM Vision est une intégration gratuite pour Home Assistant qui envoie des images de caméra, des clips vidéo et des événements Frigate à un modèle de langage multimodal et renvoie une description textuelle que les notifications, les automatisations et une chronologie d’événements peuvent exploiter. Elle ne fait elle-même aucun travail d’IA : vous connectez un fournisseur, soit Ollama, Open WebUI ou LocalAI sur votre propre matériel, soit un service cloud. Le développeur est Valentin Fröhlich. Ce test s’appuie sur le [site web](https://llmvision.org), la [documentation](https://llm-vision.gitbook.io/getting-started), le [dépôt GitHub](https://github.com/valentinfrlch/ha-llmvision) avec ses versions et son fichier de confidentialité, ainsi que les pages du modèle Glimpse-v1 ; PromptQuorum n’a pas testé l’intégration en conditions réelles.",
     "metaDescription": "Test de LLM Vision : intégration gratuite pour Home Assistant qui décrit images de caméra et événements Frigate avec un LLM de vision, en local ou cloud.",
     "twitterDescription": "Test de LLM Vision : analyse des caméras pour Home Assistant avec un LLM de vision de votre choix, d’Ollama sur votre matériel aux API cloud. Ce que confirment les sources et ce qui reste ouvert.",
     "audience": "Utilisateurs de Home Assistant dotés de caméras ou de Frigate qui veulent savoir ce que fait LLM Vision, quels fournisseurs d’IA il exige, où partent les images et quelles affirmations les sources laissent ouvertes.",
@@ -1096,13 +1324,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "home assistant ollama vision",
       "intégration frigate llm",
       "llm de vision local caméra de surveillance",
-      "llmvision hacs"
+      "llmvision hacs",
+      "llm camera app",
+      "llmvision"
     ],
     "current_models_mentioned": [
-      "Glimpse-v1"
+      "Glimpse-v1",
+      "gemma3:12b"
     ],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**LLM Vision (version 1.7.2, publiée le 3 septembre 2026) est une intégration gratuite pour Home Assistant, sous licence Apache-2.0, qui permet à un modèle de langage doté de vision de décrire des images de caméra, des vidéos, des flux en direct et des événements Frigate.** Elle est livrée sans modèle : l’analyse s’exécute chez le fournisseur que vous configurez. Chaque affirmation ci-dessous provient du site du développeur, de son dépôt GitHub et de son fichier de confidentialité.",
+    "leadAnswerBlock": "**LLM Vision (version 1.7.2) est une intégration Home Assistant gratuite, sous licence Apache-2.0, qui fait décrire images de caméra, vidéos, flux en direct et événements Frigate par un modèle de langage doté de vision.** Elle est livrée sans modèle : vous connectez un fournisseur d’IA local ou cloud.",
     "quickAnswerTop": {
       "fr": {
         "question": "Les images de caméra restent-elles sur mon réseau avec LLM Vision ?",
@@ -1112,7 +1343,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Un réducteur de résolution intégré diminue la taille des images pour limiter la consommation de jetons et le coût.",
           "Les résultats peuvent s’afficher sur le tableau de bord via une Timeline Card et une Preview Card."
         ],
-        "updatedDate": "2026-11"
+        "updatedDate": "2026-12"
       }
     },
     "toc": [
@@ -1135,6 +1366,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Fonctions confirmées par les sources",
         "anchor": "key-features"
+      },
+      {
+        "label": "Notifications et automatisations",
+        "anchor": "notifications-and-automations"
+      },
+      {
+        "label": "Modèles locaux recommandés",
+        "anchor": "local-models"
       },
       {
         "label": "Flux de données et confidentialité",
@@ -1185,7 +1424,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Maintenance : la version 1.7.2 est sortie le 3 septembre 2026 et le dépôt a été mis à jour pour la dernière fois le 17 septembre 2026 avec un blueprint bêta pour la 1.8.0 ; aucun avertissement de projet abandonné ne s’applique.",
+          "Maintenance : la version 1.7.2 (3 septembre 2026) est la dernière version stable ; la préversion 1.7.3-beta.1 a suivi le 6 novembre 2026 et sa branche a reçu des commits jusqu’au 12 novembre 2026 ; aucun avertissement de projet abandonné ne s’applique.",
           "Coût : l’intégration est gratuite ; les fournisseurs cloud facturent à la requête.",
           "IA : aucun modèle n’est fourni, vous connectez le fournisseur de votre choix.",
           "Confidentialité : le fichier de confidentialité indique que l’intégration ne contient aucune télémétrie ; la destination des images dépend de votre fournisseur, voir Flux de données et confidentialité.",
@@ -1194,7 +1433,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Ce test s’appuie sur llmvision.org, le dépôt GitHub et son fichier de confidentialité, consultés le 1er novembre 2026. PromptQuorum n’a ni installé, ni exécuté, ni mesuré l’intégration ; la vitesse, la précision de détection et la qualité des descriptions ne sont donc pas évaluées."
+            "text": "Ce test s’appuie sur llmvision.org, la documentation, le dépôt GitHub, son fichier de confidentialité et les pages du modèle Glimpse-v1. PromptQuorum n’a ni installé, ni exécuté, ni mesuré l’intégration ; la vitesse, la précision de détection et la qualité des descriptions ne sont donc pas évaluées."
           }
         ]
       },
@@ -1254,7 +1493,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Comment l’obtenir": "[Licence Apache-2.0 sur GitHub](https://github.com/valentinfrlch/ha-llmvision)"
           }
         ],
-        "note": "Version testée : 1.7.2 (3 septembre 2026, GitHub). Le manifeste de l’intégration dans le dépôt indique encore 1.7.1 et le site v1.7.0 : tous deux sont en retard sur la version publiée. Le dépôt n’indique aucune version minimale de Home Assistant, et les utilisateurs de Home Assistant Container devront peut-être monter le dossier /media."
+        "note": "Version testée : 1.7.2 (3 septembre 2026, GitHub). Le manifeste de l’intégration dans le dépôt indique encore 1.7.1 et le site v1.7.0 : tous deux sont en retard sur la version publiée. Le dépôt n’indique aucune version minimale de Home Assistant, et les utilisateurs de Home Assistant Container devront peut-être monter le dossier /media. Une préversion, [1.7.3-beta.1](https://github.com/valentinfrlch/ha-llmvision/releases/tag/v1.7.3-beta.1), a été publiée le 6 novembre 2026 ; ce n’est pas la version stable."
       },
       "gettingStarted": {
         "id": "getting-started",
@@ -1290,24 +1529,59 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "**Quatre actions.** Images analyse des caméras, des entités image ou des fichiers ; Videos extrait des images d’un fichier vidéo ou d’un événement Frigate ; Streams capture des images depuis des entités caméra ; Data analyse une image et met à jour une aide de type nombre, texte, sélection ou booléen.",
           "**Notifications.** Les flux de caméra et les événements Frigate sont analysés quasiment en temps réel, et les résultats peuvent alimenter notifications et automatisations.",
-          "**Chronologie et mémoire.** Les événements ne sont enregistrés que si « remember » est activé ; avec « important », ils sont classés et conservés seulement s’ils sont jugés importants, puis apparaissent comme entités de calendrier. La mémorisation des événements nécessite un agent conversationnel tel qu’Extended OpenAI Conversation.",
+          "**Chronologie et mémoire.** Les événements ne sont enregistrés que si « remember » est activé ; avec « important », ils sont classés et conservés seulement s’ils sont jugés importants, puis apparaissent comme entités de calendrier. Les interroger via Assist nécessite une intégration de conversation.",
           "**Pipeline d’images.** Selon le site, il choisit les images pertinentes et les optimise pour l’inférence, et un réducteur de résolution diminue la taille et la consommation de jetons.",
-          "**Glimpse-v1.** Le modèle de vision et de langage ouvert du développeur, de 4 milliards de paramètres, pour résumer les événements de sécurité à domicile, en bêta, sur [Hugging Face et la bibliothèque Ollama](https://llmvision.org/glimpse/) (`ollama run llmvision/glimpse-v1`).",
+          "**Glimpse-v1.** Le modèle de vision et de langage ouvert du développeur, de 4 milliards de paramètres, pour résumer les événements de sécurité à domicile, en bêta, sur [Hugging Face et la bibliothèque Ollama](https://llmvision.org/glimpse/).",
           "**Langues.** Anglais, allemand, néerlandais, français, espagnol, portugais, italien, polonais et suédois, d’autres s’ajoutant au fil du temps."
         ],
         "note": "La précision de détection, la latence et la qualité des descriptions n’ont pas été testées."
+      },
+      "automations": {
+        "id": "notifications-and-automations",
+        "title": "Notifications et automatisations à partir des événements caméra",
+        "content": [
+          "**Le développeur fournit un blueprint officiel, Event Summary, qui transforme un changement d’état d’une caméra ou d’un détecteur de mouvement en notification sur téléphone avec un résumé.** Un blueprint est une automatisation Home Assistant prête à l’emploi, que vous configurez au lieu de l’écrire."
+        ],
+        "items": [
+          "**Valeurs par défaut.** La documentation indique un délai de répit de 10 minutes, un enregistrement de 5 secondes, 3 images analysées et une largeur d’image de 1 280 pixels.",
+          "**Déroulement de la notification.** Une notification simple arrive d’abord, puis elle est mise à jour quand le résumé est prêt. La documentation ne montre un aperçu en direct que sur iOS ; Android affiche un instantané.",
+          "**Frigate.** Avec Frigate, l’intégration officielle Frigate pour Home Assistant doit aussi être installée.",
+          "**Mises à jour.** Réimportez le blueprint après les mises à jour de LLM Vision et gardez l’intégration, la Timeline Card et le blueprint sur des versions concordantes.",
+          "**Maîtrise des coûts.** Avec un fournisseur cloud payant, le délai de répit limite la fréquence d’exécution de l’automatisation, donc celle de la facturation.",
+          "**Actions critiques.** La documentation met en garde : n’utilisez pas LLM Vision pour déverrouiller automatiquement des portes ni pour des actions aussi critiques."
+        ]
+      },
+      "models": {
+        "id": "local-models",
+        "title": "Les modèles locaux recommandés par le développeur",
+        "content": [
+          "**Pour une installation locale, la documentation indique que LLM Vision fonctionne au mieux avec le modèle maison Glimpse-v1 via Ollama.** Ce sont les recommandations du développeur ; PromptQuorum n’a comparé aucun de ces modèles."
+        ],
+        "items": [
+          "**Glimpse-v1.** Environ 4 milliards de paramètres, construit sur Gemma 3 de Google et publié sous les [Gemma Terms of Use](https://ai.google.dev/gemma/terms) selon sa [fiche modèle](https://huggingface.co/llmvision/glimpse-v1). Le développeur annonce une précision 1,9 fois supérieure à celle du modèle de base sur sa tâche de sécurité à domicile.",
+          "**Taille du téléchargement.** La [bibliothèque Ollama](https://ollama.com/llmvision/glimpse-v1) propose une version de 5.0 GB (Q8_0, vivement recommandée par le développeur si le matériel suit) et une version Q4_K_M de 3.3 GB, avec une perte de qualité qualifiée de moyenne.",
+          "**Limites connues.** Glimpse-v1 résume une seule image de caméra avec son propre prompt, ce n’est pas un modèle de discussion et il ne comprend que l’anglais. Le développeur signale des hallucinations quand la mémoire de LLM Vision est activée (conseil : la désactiver) et des voitures parfois jugées à l’arrêt, ce qui donne « no activity ».",
+          "**Pas d’identification.** La fiche modèle précise qu’il n’est pas conçu pour l’identification de personnes, la reconnaissance biométrique, la surveillance de personnes identifiables ni les décisions critiques pour la sécurité.",
+          "**Modèles généralistes.** La documentation recommande aussi gemma3:12b en auto-hébergement, en indiquant qu’il tient dans 12 GB de VRAM, et cite gemma3 et qwen2.5vl parmi les modèles Ollama recommandés.",
+          "**Ollama sur une autre machine.** Si Home Assistant et Ollama tournent sur des machines différentes, la documentation fait définir OLLAMA_HOST sur 0.0.0.0, ce qui rend Ollama accessible depuis le réseau ; ne le faites que sur un réseau de confiance."
+        ]
       },
       "privacy": {
         "id": "privacy",
         "title": "Flux de données et confidentialité",
         "content": [
           "**L’intégration n’envoie les images qu’au fournisseur que vous configurez ; leur destination dépend donc entièrement de ce choix.** Avec Ollama, Open WebUI ou LocalAI sur votre propre matériel, l’analyse reste chez vous ; avec OpenAI, Anthropic, Google, OpenRouter, AWS, Groq ou Azure AI, les images partent vers les serveurs de cette société et relèvent de ses conditions.",
-          "Le fichier de confidentialité (en vigueur depuis le 15 février 2026) indique que l’intégration Home Assistant ne contient aucune télémétrie : le développeur ne reçoit aucune donnée d’usage, ne voit pas quels fournisseurs vous configurez et n’a pas accès à vos données Home Assistant. Aucun compte n’est requis, et seul le site utilise Google Analytics. Le site ajoute que les événements analysés ne quittent jamais votre instance Home Assistant, alors que le manifeste de l’intégration la classe en cloud polling."
+          "Le fichier de confidentialité (en vigueur depuis le 15 février 2026) indique que l’intégration Home Assistant ne contient aucune télémétrie : le développeur ne reçoit aucune donnée d’usage, ne voit pas quels fournisseurs vous configurez et n’a pas accès à vos données Home Assistant. Aucun compte n’est requis, et seul le site utilise Google Analytics. Le site ajoute que les événements analysés ne quittent jamais votre instance Home Assistant, alors que le manifeste de l’intégration la classe en cloud polling.",
+          "Deux réglages peuvent élargir la destination des données. Le fournisseur de repli, facultatif, relance une requête échouée auprès d’un second fournisseur : un repli cloud peut donc recevoir des images même si votre fournisseur principal est local. Interroger Assist sur les événements enregistrés nécessite une intégration de conversation : la documentation indique des essais avec OpenAI Conversation et précise que celles de Google et d’Anthropic devraient fonctionner ; ce sont tous des services cloud, qui recevraient les titres et résumés des événements. Vérifiez aussi Open WebUI : s’il est relié à un modèle cloud, les images qui lui sont envoyées sont transmises à ce service."
         ],
         "callouts": [
           {
             "type": "note",
             "text": "Il s’agit de déclarations du développeur, pas de résultats d’audit, et PromptQuorum n’a pas inspecté le trafic réseau. L’affirmation du site sur les événements concerne les événements enregistrés, pas les appels adressés à un fournisseur."
+          },
+          {
+            "type": "note",
+            "text": "Les caméras filment des personnes. L’enregistrement et l’analyse d’images de visiteurs, de voisins, de salariés ou de l’espace public peuvent être limités par le droit à la protection des données et à la vie privée : vérifiez les règles applicables chez vous, orientez les caméras en conséquence et informez les personnes lorsque c’est exigé. Ceci n’est pas un conseil juridique."
           }
         ]
       },
@@ -1325,9 +1599,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Ce que nous n’avons pas pu vérifier",
         "items": [
           "**Performances.** La précision de détection, la latence, les besoins matériels et le coût par requête ne sont pas testés, et le site n’indique aucune exigence matérielle.",
-          "**Fonctionnement entièrement local.** Ni le site ni le README ne décrivent une installation locale de bout en bout ; ils citent Ollama, Open WebUI et LocalAI comme fournisseurs et recommandent un fournisseur local pour la meilleure confidentialité.",
+          "**Fonctionnement entièrement local.** La documentation présente Ollama, Open WebUI et LocalAI comme fournisseurs auto-hébergés, mais son guide pour interroger Assist cite des intégrations de conversation d’OpenAI, de Google et d’Anthropic : une installation locale de bout en bout n’y est donc pas documentée.",
           "**Version de Home Assistant.** Le dépôt n’indique aucune version minimale.",
-          "**Licence de Glimpse-v1.** Le site ne nomme aucune licence pour le modèle et ne donne aucune indication matérielle."
+          "**Besoins matériels de Glimpse-v1.** Le développeur indique les tailles de téléchargement mais aucune exigence de RAM ou de VRAM, et les conditions Gemma comportent des restrictions d’usage à lire."
         ]
       },
       "vsAlternatives": {
@@ -1352,6 +1626,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Plateformes": "Mac, Windows, Linux",
             "Prix / licence": "Gratuit / MIT",
             "Différence clé": "Exécuteur de modèles local que LLM Vision peut utiliser comme fournisseur"
+          },
+          {
+            "Application": "[Frigate](/fr/smart-home/frigate-nvr-home-assistant-setup)",
+            "Plateformes": "Linux (Docker)",
+            "Prix / licence": "Gratuit / MIT",
+            "Différence clé": "Enregistreur vidéo réseau avec ses propres résumés d’événements et descriptions d’objets par IA générative"
           }
         ],
         "note": "Vérifiez le prix, la licence et les plateformes actuels de chaque application sur sa propre page avant de choisir."
@@ -1371,23 +1651,44 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "Où obtenir de l’aide ou signaler un bogue ?",
             "a": "Le site renvoie vers GitHub Discussions, un serveur Discord et un fil de la communauté Home Assistant, et indique [hello@llmvision.org](mailto:hello@llmvision.org) comme contact. Son lien « Report a bug » mène au dépôt distinct de la carte de tableau de bord, pas au dépôt principal."
+          },
+          {
+            "q": "LLM Vision est-il une application caméra pour mon téléphone ?",
+            "a": "Non. C’est une intégration qui fonctionne dans Home Assistant et utilise les caméras que Home Assistant sait déjà afficher. Les résultats arrivent sur le téléphone sous forme de notifications via l’application Home Assistant."
+          },
+          {
+            "q": "Quel modèle local utiliser avec LLM Vision ?",
+            "a": "Selon la documentation, il fonctionne au mieux avec Glimpse-v1 via Ollama ; elle recommande aussi gemma3:12b en auto-hébergement dans 12 GB de VRAM. Glimpse-v1 ne comprend que l’anglais. PromptQuorum n’a pas comparé ces modèles."
+          },
+          {
+            "q": "LLM Vision peut-il déverrouiller des portes ou servir de système de sécurité ?",
+            "a": "La documentation déconseille de l’utiliser pour déverrouiller automatiquement des portes ou pour des actions aussi critiques, et la fiche de Glimpse-v1 déconseille d’en faire le seul signal pour une intervention d’urgence. Les modèles de vision peuvent décrire des choses qui n’existent pas."
+          },
+          {
+            "q": "Puis-je demander à Home Assistant ce qui s’est passé à la porte d’entrée ?",
+            "a": "Oui, si les événements sont enregistrés dans la chronologie, si une intégration de conversation est reliée à Assist et si vous ajoutez le court script de la documentation qui renvoie les événements. Les exemples documentés sont des intégrations cloud."
           }
         ]
       },
       "verdict": {
         "id": "verdict",
         "title": "Verdict",
-        "content": "LLM Vision transforme les images de caméra, les vidéos et les événements Frigate de Home Assistant en texte grâce à un modèle de vision de votre choix, il est gratuit sous Apache-2.0 et son dépôt a été mis à jour le 17 septembre 2026. En contrepartie, il n’apporte aucun modèle propre, les fournisseurs cloud reçoivent vos images, ni version minimale de Home Assistant ni exigence matérielle ne sont indiquées, et la précision comme la vitesse ne sont pas testées. Il convient aux propriétaires de Home Assistant capables d’exploiter eux-mêmes Ollama, Open WebUI ou LocalAI ; qui envoie des images à un fournisseur cloud doit d’abord lire les conditions de celui-ci."
+        "content": "LLM Vision transforme les images de caméra, les vidéos et les événements Frigate de Home Assistant en texte grâce à un modèle de vision de votre choix, il est gratuit sous Apache-2.0 et une branche bêta de la 1.7.3 a reçu des commits le 12 novembre 2026. En contrepartie, il n’apporte aucun modèle propre, les fournisseurs cloud reçoivent vos images, ni version minimale de Home Assistant ni exigence matérielle ne sont indiquées, le modèle maison Glimpse-v1 ne comprend que l’anglais, et la précision comme la vitesse ne sont pas testées. Il convient aux propriétaires de Home Assistant capables d’exploiter eux-mêmes Ollama, Open WebUI ou LocalAI ; qui envoie des images à un fournisseur cloud doit d’abord lire les conditions de celui-ci."
       },
       "sources": {
         "id": "sources",
         "title": "Sources",
         "items": [
-          "[Site web de LLM Vision](https://llmvision.org) — fonctions, fournisseurs, confidentialité et notes d’installation, consulté le 1er novembre 2026.",
-          "[Page de Glimpse-v1](https://llmvision.org/glimpse/) — description du modèle et disponibilité, consultée le 1er novembre 2026.",
-          "[LLM Vision sur GitHub](https://github.com/valentinfrlch/ha-llmvision) — README, licence, manifeste et commits, consultés le 1er novembre 2026.",
-          "[Version GitHub v1.7.2](https://github.com/valentinfrlch/ha-llmvision/releases/tag/v1.7.2) — version du 3 septembre 2026, consultée le 1er novembre 2026.",
-          "[Politique de confidentialité](https://github.com/valentinfrlch/ha-llmvision/blob/main/PRIVACY.md) — télémétrie et traitement des données, en vigueur depuis le 15 février 2026, consultée le 1er novembre 2026."
+          "[Site web de LLM Vision](https://llmvision.org) — fonctions, fournisseurs, confidentialité et notes d’installation, consulté le 18 décembre 2026.",
+          "[Page de Glimpse-v1](https://llmvision.org/glimpse/) — description du modèle et disponibilité, consultée le 18 décembre 2026.",
+          "[LLM Vision sur GitHub](https://github.com/valentinfrlch/ha-llmvision) — README, licence, manifeste et commits, consultés le 18 décembre 2026.",
+          "[Version GitHub v1.7.2](https://github.com/valentinfrlch/ha-llmvision/releases/tag/v1.7.2) — version du 3 septembre 2026, consultée le 18 décembre 2026.",
+          "[Politique de confidentialité](https://github.com/valentinfrlch/ha-llmvision/blob/main/PRIVACY.md) — télémétrie et traitement des données, en vigueur depuis le 15 février 2026, consultée le 18 décembre 2026.",
+          "[Documentation de LLM Vision](https://llm-vision.gitbook.io/getting-started) — blueprint, fournisseurs, réglages et modèles recommandés, consultée le 18 décembre 2026.",
+          "[Fiche modèle de Glimpse-v1](https://huggingface.co/llmvision/glimpse-v1) — licence, usage prévu et limites, consultée le 18 décembre 2026.",
+          "[Glimpse-v1 dans la bibliothèque Ollama](https://ollama.com/llmvision/glimpse-v1) — tailles de téléchargement et limites connues, consultée le 18 décembre 2026.",
+          "[Préversion GitHub v1.7.3-beta.1](https://github.com/valentinfrlch/ha-llmvision/releases/tag/v1.7.3-beta.1) — préversion du 6 novembre 2026, consultée le 18 décembre 2026.",
+          "[Documentation Frigate : review summaries](https://docs.frigate.video/configuration/genai/genai_review/) et [Frigate sur GitHub](https://github.com/blakeblackshear/frigate) — IA générative intégrée et licence MIT, consultées le 18 décembre 2026."
         ]
       },
       "relatedReading": {
@@ -1396,7 +1697,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "[Test de Home Assistant Assist](/fr/power-local-llm/home-assistant-assist-review) — l’assistant vocal intégré à Home Assistant, avec agents Ollama et OpenAI.",
           "[Test d’Ollama](/fr/power-local-llm/ollama-review) — l’exécuteur de modèles local que LLM Vision peut utiliser comme fournisseur.",
-          "[Répertoire des logiciels LLM locaux](/fr/directory) — le catalogue complet des outils d’IA locale."
+          "[Répertoire des logiciels LLM locaux](/fr/directory) — le catalogue complet des outils d’IA locale.",
+          "[Installer Frigate NVR](/fr/smart-home/frigate-nvr-home-assistant-setup) — détecteurs, zones et liaison avec Home Assistant pour l’enregistreur à l’origine des événements Frigate.",
+          "[Caméras de surveillance avec IA locale](/fr/smart-home/local-ai-security-camera) — garder l’analyse des caméras sur votre réseau avec Frigate.",
+          "[Connecter Ollama à Home Assistant](/fr/smart-home/home-assistant-ollama-integration) — le serveur Ollama que LLM Vision peut utiliser comme fournisseur local."
         ]
       }
     }
@@ -1405,13 +1709,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-11-01",
-    "dateModified": "2026-11-01",
-    "next_refresh_due": "2027-05-01",
+    "dateModified": "2026-12-18",
+    "next_refresh_due": "2027-06-01",
     "theme": "Voice, Speech & Multimodal",
     "heroImage": "/images/llm-vision-review-hero-ja.webp",
     "title": "LLM Visionレビュー：ビジョンLLMでHome Assistantのカメラを解析",
-    "seoTitle": "LLM Visionレビュー：Home Assistant連携",
-    "intro": "LLM Visionは、カメラ画像・動画クリップ・Frigateイベントをマルチモーダル言語モデルに送り、通知・オートメーション・イベントタイムラインで使えるテキスト説明を返す、無料のHome Assistant連携です。AIの処理は自分では行わず、Ollama、Open WebUI、LocalAIを自分のハードウェアで動かすか、クラウドサービスを接続して利用します。開発者はValentin Fröhlich氏です。このレビューは、[公式サイト](https://llmvision.org)、リリースとプライバシーファイルを含む[GitHubリポジトリ](https://github.com/valentinfrlch/ha-llmvision)、サイト内のGlimpseモデルのページに基づき、2026年11月1日に確認した内容です。PromptQuorumは実機での動作テストを行っていません。",
+    "seoTitle": "LLM Vision Home Assistant解析レビュー",
+    "intro": "LLM Visionは、カメラ画像・動画クリップ・Frigateイベントをマルチモーダル言語モデルに送り、通知・オートメーション・イベントタイムラインで使えるテキスト説明を返す、無料のHome Assistant連携です。AIの処理は自分では行わず、Ollama、Open WebUI、LocalAIを自分のハードウェアで動かすか、クラウドサービスを接続して利用します。開発者はValentin Fröhlich氏です。このレビューは、[公式サイト](https://llmvision.org)、[ドキュメント](https://llm-vision.gitbook.io/getting-started)、リリースとプライバシーファイルを含む[GitHubリポジトリ](https://github.com/valentinfrlch/ha-llmvision)、Glimpse-v1モデルのページに基づきます。PromptQuorumは実機での動作テストを行っていません。",
     "metaDescription": "LLM Visionレビュー：カメラ画像・動画・Frigateイベントをビジョン対応LLMで説明する無料のHome Assistant連携。ローカルもクラウドも可、Apache-2.0。",
     "twitterDescription": "LLM Visionレビュー：自分のハードウェア上のOllamaからクラウドAPIまで、好みのビジョンLLMでHome Assistantのカメラを解析。出典で確認できたことと未確認の点。",
     "audience": "カメラやFrigateを使うHome Assistantユーザーで、LLM Visionの機能、必要なAIプロバイダー、画像の送信先、出典が確認していない点を知りたい方。",
@@ -1426,13 +1730,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "home assistant ollama ビジョン",
       "frigate llm 連携",
       "ローカル ビジョン llm 防犯カメラ",
-      "llmvision hacs"
+      "llmvision hacs",
+      "llm camera app",
+      "llmvision"
     ],
     "current_models_mentioned": [
-      "Glimpse-v1"
+      "Glimpse-v1",
+      "gemma3:12b"
     ],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**LLM Vision（バージョン1.7.2、2026年9月3日公開）は、Apache-2.0ライセンスの無料Home Assistant連携で、画像対応の言語モデルにカメラ画像・動画・ライブストリーム・Frigateイベントを説明させます。** モデルは付属せず、解析は設定したプロバイダー側で行われます。以下の記述はすべて、開発者のサイト、GitHubリポジトリ、プライバシーファイルに基づきます。",
+    "leadAnswerBlock": "**LLM Vision（バージョン1.7.2）は、画像対応の言語モデルにカメラ画像・動画・ライブストリーム・Frigateイベントを説明させる、Apache-2.0ライセンスの無料Home Assistant連携です。** モデルは付属せず、ローカルかクラウドのAIプロバイダーを接続します。",
     "quickAnswerTop": {
       "ja": {
         "question": "LLM Visionを使うと、カメラ画像は自宅ネットワーク内にとどまりますか？",
@@ -1442,7 +1749,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "内蔵のダウンスケーラーが画像の解像度を下げ、トークン消費とコストを抑えます。",
           "結果はTimeline CardとPreview Cardでダッシュボードに表示できます。"
         ],
-        "updatedDate": "2026-11"
+        "updatedDate": "2026-12"
       }
     },
     "toc": [
@@ -1465,6 +1772,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "出典で確認できた機能",
         "anchor": "key-features"
+      },
+      {
+        "label": "通知とオートメーション",
+        "anchor": "notifications-and-automations"
+      },
+      {
+        "label": "推奨ローカルモデル",
+        "anchor": "local-models"
       },
       {
         "label": "データの流れとプライバシー",
@@ -1515,7 +1830,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "メンテナンス：バージョン1.7.2は2026年9月3日に公開され、リポジトリは2026年9月17日に1.8.0のベータ版ブループリントで更新されたため、放置プロジェクトの警告は該当しません。",
+          "メンテナンス：バージョン1.7.2（2026年9月3日）が最新の安定版です。2026年11月6日にプレリリース版1.7.3-beta.1が公開され、そのブランチには2026年11月12日までコミットがあるため、放置プロジェクトの警告は該当しません。",
           "費用：連携は無料で、クラウドプロバイダーはクエリごとに課金します。",
           "AI：モデルは付属せず、好みのプロバイダーを接続します。",
           "プライバシー：プライバシーファイルは連携にテレメトリがないと述べています。画像の送信先はプロバイダー次第です（「データの流れとプライバシー」参照）。",
@@ -1524,7 +1839,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "このレビューは、llmvision.org、GitHubリポジトリ、プライバシーファイルに基づき、2026年11月1日に確認した内容です。PromptQuorumは連携をインストール・実行・計測していないため、速度、検出精度、説明の質は評価していません。"
+            "text": "このレビューは、llmvision.org、ドキュメント、GitHubリポジトリ、プライバシーファイル、Glimpse-v1モデルのページに基づきます。PromptQuorumは連携をインストール・実行・計測していないため、速度、検出精度、説明の質は評価していません。"
           }
         ]
       },
@@ -1549,7 +1864,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "項目": "インストール",
-            "入手方法": "[GitHubのLLM Vision](https://github.com/valentinfrlch/ha-llmvision)をHACS経由で追加し、Home Assistantを再起動"
+            "入手方法": "[GitHubのLLM Vision](https://github.com/valentinfrlch/ha-llmvision)をHACS経由で追加"
           },
           {
             "項目": "セットアップ",
@@ -1584,7 +1899,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "入手方法": "[GitHubのApache-2.0ライセンス](https://github.com/valentinfrlch/ha-llmvision)"
           }
         ],
-        "note": "確認したバージョン：1.7.2（2026年9月3日、GitHub）。リポジトリ内の連携マニフェストはまだ1.7.1、サイトはv1.7.0と記載しており、どちらもリリースより遅れています。リポジトリには対応するHome Assistantの最小バージョンの記載がなく、Home Assistant Containerでは/mediaフォルダーのマウントが必要な場合があります。"
+        "note": "確認したバージョン：1.7.2（2026年9月3日、GitHub）。リポジトリ内の連携マニフェストはまだ1.7.1、サイトはv1.7.0と記載しており、どちらもリリースより遅れています。リポジトリには対応するHome Assistantの最小バージョンの記載がなく、Home Assistant Containerでは/mediaフォルダーのマウントが必要な場合があります。2026年11月6日にはプレリリース版[1.7.3-beta.1](https://github.com/valentinfrlch/ha-llmvision/releases/tag/v1.7.3-beta.1)が公開されましたが、安定版ではありません。"
       },
       "gettingStarted": {
         "id": "getting-started",
@@ -1620,24 +1935,59 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "**4つのアクション。** Imagesはカメラ、画像エンティティ、ファイルを解析し、Videosは動画ファイルやFrigateイベントからフレームを抽出し、Streamsはカメラエンティティからフレームを取得し、Dataは画像を解析して数値・テキスト・選択・真偽値のヘルパーを更新します。",
           "**通知。** カメラ映像とFrigateイベントをほぼリアルタイムで解析し、結果を通知やオートメーションに利用できます。",
-          "**タイムラインとメモリー。** イベントは「remember」がオンのときだけ保存されます。「important」を使うと分類され、重要と判断されたものだけが残り、カレンダーエンティティとして表示されます。イベントの記憶にはExtended OpenAI Conversationなどの会話エージェントが必要です。",
+          "**タイムラインとメモリー。** イベントは「remember」がオンのときだけ保存されます。「important」を使うと分類され、重要と判断されたものだけが残り、カレンダーエンティティとして表示されます。Assist経由でイベントについて尋ねるには、会話連携が必要です。",
           "**画像パイプライン。** サイトによれば、関連するフレームを選んで推論向けに最適化し、ダウンスケーラーが解像度とトークン消費を減らします。",
-          "**Glimpse-v1。** 開発者が公開する、家庭の防犯イベントを要約するための40億パラメーターのオープンなビジョン言語モデル（ベータ版）で、[Hugging FaceとOllamaライブラリ](https://llmvision.org/glimpse/)で入手できます（`ollama run llmvision/glimpse-v1`）。",
+          "**Glimpse-v1。** 開発者が公開する、家庭の防犯イベントを要約するための40億パラメーターのオープンなビジョン言語モデル（ベータ版）で、[Hugging FaceとOllamaライブラリ](https://llmvision.org/glimpse/)で入手できます。",
           "**言語。** 英語、ドイツ語、オランダ語、フランス語、スペイン語、ポルトガル語、イタリア語、ポーランド語、スウェーデン語に対応し、今後も追加されます。"
         ],
         "note": "検出精度、遅延、説明の質はテストしていません。"
+      },
+      "automations": {
+        "id": "notifications-and-automations",
+        "title": "カメライベントからの通知とオートメーション",
+        "content": [
+          "**開発者は公式ブループリント「Event Summary」を提供しています。カメラやモーションセンサーの変化を、要約付きのスマートフォン通知にするものです。** ブループリントは、自分で書く代わりに設定して使う、用意済みのHome Assistantオートメーションです。"
+        ],
+        "items": [
+          "**初期値。** ドキュメントの初期値は、クールダウン10分、録画5秒、解析フレーム3枚、フレーム幅1,280ピクセルです。",
+          "**通知の流れ。** まず簡単な通知が届き、要約ができると更新されます。カメラのライブプレビューはドキュメントではiOSのみで、Androidはスナップショットを表示します。",
+          "**Frigate。** Frigateを使う場合は、Home Assistant向けの公式Frigate連携もインストールする必要があります。",
+          "**更新。** LLM Visionの更新後はブループリントを再インポートし、連携、Timeline Card、ブループリントのバージョンをそろえてください。",
+          "**費用の管理。** 有料のクラウドプロバイダーを使う場合、クールダウンがオートメーションの実行頻度、つまり課金の頻度を抑えます。",
+          "**重要な操作。** ドキュメントは、LLM Visionでドアを自動解錠するなど、同様に重要な操作には使わないよう警告しています。"
+        ]
+      },
+      "models": {
+        "id": "local-models",
+        "title": "開発者が推奨するローカルモデル",
+        "content": [
+          "**ローカル構成では、LLM VisionはOllama経由の開発者自身のGlimpse-v1と最もよく動くとドキュメントは述べています。** これは開発者の推奨であり、PromptQuorumはどのモデルも比較していません。"
+        ],
+        "items": [
+          "**Glimpse-v1。** 約40億パラメーターで、GoogleのGemma 3をベースにし、[モデルカード](https://huggingface.co/llmvision/glimpse-v1)によると[Gemma Terms of Use](https://ai.google.dev/gemma/terms)のもとで公開されています。開発者は、家庭の防犯というタスクでベースモデルの1.9倍の精度だと報告しています。",
+          "**ダウンロードサイズ。** [Ollamaライブラリ](https://ollama.com/llmvision/glimpse-v1)には5.0 GB版（Q8_0。ハードウェアが対応できるなら開発者が強く推奨）と、中程度の品質低下があるとされる3.3 GBのQ4_K_M版があります。",
+          "**既知の制限。** Glimpse-v1は専用プロンプトで1枚のカメラ画像を要約するモデルで、チャットモデルではなく、英語のみ対応です。開発者は、LLM Visionのメモリーがオンだと幻覚が起きること（対策：メモリーを無効化）と、車が停車中と判断されて「no activity」になる場合があることを挙げています。",
+          "**本人識別には使えません。** モデルカードは、人物の識別、生体認証、特定できる人の監視、安全に関わる判断を想定していないと述べています。",
+          "**汎用モデル。** ドキュメントはセルフホスト向けにgemma3:12bも推奨し、12 GBのVRAMに収まると述べています。Ollamaの推奨モデルとしてgemma3とqwen2.5vlも挙げています。",
+          "**別のマシンのOllama。** Home AssistantとOllamaを別々のマシンで動かす場合、ドキュメントはOLLAMA_HOSTを0.0.0.0に設定させます。これによりOllamaはネットワークから到達可能になるため、信頼できるネットワークでのみ行ってください。"
+        ]
       },
       "privacy": {
         "id": "privacy",
         "title": "データの流れとプライバシー",
         "content": [
           "**連携は設定したプロバイダーにのみ画像を送るため、画像の行き先はその選択で決まります。** 自分のハードウェア上のOllama、Open WebUI、LocalAIなら解析は手元で完結し、OpenAI、Anthropic、Google、OpenRouter、AWS、Groq、Azure AIではフレームがその会社のサーバーに送られ、その会社の規約が適用されます。",
-          "プライバシーファイル（2026年2月15日施行）は、Home Assistant連携にテレメトリがなく、開発者は利用データを受け取らず、設定したプロバイダーも見えず、Home Assistantのデータにもアクセスできないと述べています。アカウントは不要で、Google Analyticsを使うのはサイトだけです。サイトは、解析したイベントがHome Assistantのインスタンスの外に出ることはないとも述べていますが、連携のマニフェストはcloud pollingに分類しています。"
+          "プライバシーファイル（2026年2月15日施行）は、Home Assistant連携にテレメトリがなく、開発者は利用データを受け取らず、設定したプロバイダーも見えず、Home Assistantのデータにもアクセスできないと述べています。アカウントは不要で、Google Analyticsを使うのはサイトだけです。サイトは、解析したイベントがHome Assistantのインスタンスの外に出ることはないとも述べていますが、連携のマニフェストはcloud pollingに分類しています。",
+          "データの送信先が広がる設定が2つあります。任意のフォールバックプロバイダーは、失敗したリクエストを別のプロバイダーで再試行するため、主なプロバイダーがローカルでも、クラウドのフォールバックにはフレームが送られる可能性があります。保存されたイベントをAssistに尋ねるには会話連携が必要です。ドキュメントはOpenAI Conversationで動作確認したとし、GoogleとAnthropicの連携も動くはずだと述べています。いずれもクラウドサービスであり、イベントのタイトルと要約を受け取ることになります。Open WebUI自体も確認してください。クラウドモデルに接続している場合、送ったフレームはそのサービスに転送されます。"
         ],
         "callouts": [
           {
             "type": "note",
             "text": "これらは開発者による申告であり、監査結果ではありません。PromptQuorumはネットワーク通信を検査していません。サイトのイベントに関する記述は保存されたイベントを指し、プロバイダーへの呼び出しを指すものではありません。"
+          },
+          {
+            "type": "note",
+            "text": "カメラには人が映ります。来訪者、近隣住民、従業員、公共の場所の映像を録画・解析することは、個人情報保護やプライバシーに関する法令で制限される場合があります。お住まいの地域のルールを確認し、カメラの向きを調整して、必要な場合は本人に知らせてください。これは法的助言ではありません。"
           }
         ]
       },
@@ -1655,9 +2005,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "確認できなかった点",
         "items": [
           "**性能。** 検出精度、遅延、必要なハードウェア、クエリあたりの費用は未検証で、サイトにもハードウェア要件の記載はありません。",
-          "**完全ローカル動作。** サイトにもREADMEにもエンドツーエンドのローカル構成の説明はなく、Ollama、Open WebUI、LocalAIをプロバイダーとして挙げ、最も安心できる構成にはローカルのプロバイダーを勧めています。",
+          "**完全ローカル動作。** ドキュメントはOllama、Open WebUI、LocalAIをセルフホストのプロバイダーとして説明していますが、Assistに尋ねる手順で挙げているのはOpenAI、Google、Anthropicの会話連携であり、エンドツーエンドのローカル構成はそこに記載されていません。",
           "**Home Assistantのバージョン。** リポジトリに最小バージョンの記載はありません。",
-          "**Glimpse-v1のライセンス。** サイトはモデルのライセンスを明示しておらず、ハードウェアの数値も示していません。"
+          "**Glimpse-v1の必要ハードウェア。** 開発者はダウンロードサイズを示していますが、RAMやVRAMの要件は示していません。Gemmaの規約には利用制限があるため、確認してください。"
         ]
       },
       "vsAlternatives": {
@@ -1682,6 +2032,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "対応環境": "Mac、Windows、Linux",
             "価格／ライセンス": "無料／MIT",
             "主な違い": "LLM Visionがプロバイダーとして使えるローカルのモデル実行環境"
+          },
+          {
+            "アプリ": "[Frigate](/ja/smart-home/frigate-nvr-home-assistant-setup)",
+            "対応環境": "Linux（Docker）",
+            "価格／ライセンス": "無料／MIT",
+            "主な違い": "独自の生成AIによるレビュー要約と物体の説明機能を持つネットワークビデオレコーダー"
           }
         ],
         "note": "選ぶ前に、各アプリの最新の価格・ライセンス・対応環境を各ページで確認してください。"
@@ -1701,23 +2057,44 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "サポートやバグ報告はどこで？",
             "a": "サイトにはGitHub Discussions、Discordサーバー、Home Assistantコミュニティのスレッドへのリンクがあり、連絡先として[hello@llmvision.org](mailto:hello@llmvision.org)が載っています。「Report a bug」のリンクはメインではなく、別のダッシュボードカード用リポジトリを指しています。"
+          },
+          {
+            "q": "LLM Visionはスマートフォン用のカメラアプリですか？",
+            "a": "いいえ。Home Assistant内で動く連携で、Home Assistantがすでに表示できるカメラを使います。結果はHome Assistantアプリの通知としてスマートフォンに届きます。"
+          },
+          {
+            "q": "LLM Visionではどのローカルモデルを使うべきですか？",
+            "a": "ドキュメントによると、Ollama経由のGlimpse-v1と最もよく動き、12 GBのVRAM内のセルフホスト向けにgemma3:12bも推奨しています。Glimpse-v1は英語のみ対応です。PromptQuorumはモデルを比較していません。"
+          },
+          {
+            "q": "LLM Visionでドアの解錠やセキュリティシステムはできますか？",
+            "a": "ドキュメントは、ドアの自動解錠など同様に重要な操作には使わないよう求めており、Glimpse-v1のモデルカードは緊急対応の唯一の判断材料にしないよう述べています。ビジョンモデルは存在しないものを説明することがあります。"
+          },
+          {
+            "q": "玄関で何があったかHome Assistantに尋ねられますか？",
+            "a": "はい。イベントをタイムラインに保存し、会話連携をAssistに接続し、イベントを返す短いスクリプトをドキュメントから追加すれば可能です。ドキュメントの例はクラウド連携です。"
           }
         ]
       },
       "verdict": {
         "id": "verdict",
         "title": "結論",
-        "content": "LLM Visionは、Home Assistantのカメラ画像・動画・Frigateイベントを、選んだビジョンモデルでテキストに変換する無料のApache-2.0連携で、リポジトリは2026年9月17日に更新されました。一方で、独自のモデルは付属せず、クラウドプロバイダーにはフレームが送られ、Home Assistantの最小バージョンやハードウェア要件の記載はなく、精度と速度は未検証です。Ollama、Open WebUI、LocalAIを自分で動かせるHome Assistantユーザーに向いており、クラウドプロバイダーにフレームを送る場合は、先にそのプロバイダーの規約を確認してください。"
+        "content": "LLM Visionは、Home Assistantのカメラ画像・動画・Frigateイベントを、選んだビジョンモデルでテキストに変換する無料のApache-2.0連携で、1.7.3のベータ版ブランチには2026年11月12日にコミットがありました。一方で、独自のモデルは付属せず、クラウドプロバイダーにはフレームが送られ、Home Assistantの最小バージョンやハードウェア要件の記載はなく、開発者のGlimpse-v1は英語のみで、精度と速度は未検証です。Ollama、Open WebUI、LocalAIを自分で動かせるHome Assistantユーザーに向いており、クラウドプロバイダーにフレームを送る場合は、先にそのプロバイダーの規約を確認してください。"
       },
       "sources": {
         "id": "sources",
         "title": "出典",
         "items": [
-          "[LLM Visionの公式サイト](https://llmvision.org) — 機能、プロバイダー、プライバシー、インストールの案内。2026年11月1日確認。",
-          "[Glimpse-v1のページ](https://llmvision.org/glimpse/) — モデルの説明と提供状況。2026年11月1日確認。",
-          "[GitHubのLLM Vision](https://github.com/valentinfrlch/ha-llmvision) — README、ライセンス、マニフェスト、コミット。2026年11月1日確認。",
-          "[GitHubリリースv1.7.2](https://github.com/valentinfrlch/ha-llmvision/releases/tag/v1.7.2) — 2026年9月3日のリリース。2026年11月1日確認。",
-          "[プライバシーポリシー](https://github.com/valentinfrlch/ha-llmvision/blob/main/PRIVACY.md) — テレメトリとデータの扱い。2026年2月15日施行、2026年11月1日確認。"
+          "[LLM Visionの公式サイト](https://llmvision.org) — 機能、プロバイダー、プライバシー、インストールの案内。2026年12月18日確認。",
+          "[Glimpse-v1のページ](https://llmvision.org/glimpse/) — モデルの説明と提供状況。2026年12月18日確認。",
+          "[GitHubのLLM Vision](https://github.com/valentinfrlch/ha-llmvision) — README、ライセンス、マニフェスト、コミット。2026年12月18日確認。",
+          "[GitHubリリースv1.7.2](https://github.com/valentinfrlch/ha-llmvision/releases/tag/v1.7.2) — 2026年9月3日のリリース。2026年12月18日確認。",
+          "[プライバシーポリシー](https://github.com/valentinfrlch/ha-llmvision/blob/main/PRIVACY.md) — テレメトリとデータの扱い。2026年2月15日施行、2026年12月18日確認。",
+          "[LLM Visionのドキュメント](https://llm-vision.gitbook.io/getting-started) — ブループリント、プロバイダー、設定、推奨モデル。2026年12月18日確認。",
+          "[Glimpse-v1のモデルカード](https://huggingface.co/llmvision/glimpse-v1) — ライセンス、想定用途、制限事項。2026年12月18日確認。",
+          "[OllamaライブラリのGlimpse-v1](https://ollama.com/llmvision/glimpse-v1) — ダウンロードサイズと既知の制限。2026年12月18日確認。",
+          "[GitHubプレリリースv1.7.3-beta.1](https://github.com/valentinfrlch/ha-llmvision/releases/tag/v1.7.3-beta.1) — 2026年11月6日のプレリリース。2026年12月18日確認。",
+          "[Frigateドキュメント：review summaries](https://docs.frigate.video/configuration/genai/genai_review/)と[GitHubのFrigate](https://github.com/blakeblackshear/frigate) — 内蔵の生成AIとMITライセンス。2026年12月18日確認。"
         ]
       },
       "relatedReading": {
@@ -1726,7 +2103,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "[Home Assistant Assistレビュー](/ja/power-local-llm/home-assistant-assist-review) — OllamaやOpenAIのエージェントを使える、Home Assistant内蔵の音声アシスタント。",
           "[Ollamaレビュー](/ja/power-local-llm/ollama-review) — LLM Visionがプロバイダーとして使えるローカルのモデル実行環境。",
-          "[ローカルLLMソフトウェアディレクトリ](/ja/directory) — ローカルAIツールの全カタログ。"
+          "[ローカルLLMソフトウェアディレクトリ](/ja/directory) — ローカルAIツールの全カタログ。",
+          "[Frigate NVRのセットアップ](/ja/smart-home/frigate-nvr-home-assistant-setup) — Frigateイベントを生む録画システムの検出器、ゾーン、Home Assistant連携。",
+          "[ローカルAI防犯カメラ](/ja/smart-home/local-ai-security-camera) — Frigateでカメラ解析を自分のネットワーク内に保つ方法。",
+          "[OllamaをHome Assistantに接続](/ja/smart-home/home-assistant-ollama-integration) — LLM Visionがローカルのプロバイダーとして使えるOllamaサーバー。"
         ]
       }
     }
@@ -1735,13 +2115,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-11-01",
-    "dateModified": "2026-11-01",
-    "next_refresh_due": "2027-05-01",
+    "dateModified": "2026-12-18",
+    "next_refresh_due": "2027-06-01",
     "theme": "Voice, Speech & Multimodal",
     "heroImage": "/images/llm-vision-review-hero-pt.webp",
     "title": "Análise do LLM Vision: análise de câmeras no Home Assistant com LLMs de visão",
-    "seoTitle": "Análise do LLM Vision: câmeras no Home Assistant",
-    "intro": "O LLM Vision é uma integração gratuita do Home Assistant que envia imagens de câmera, clipes de vídeo e eventos do Frigate para um modelo de linguagem multimodal e devolve uma descrição em texto que notificações, automações e uma linha do tempo de eventos podem usar. Ele não faz nenhum trabalho de IA por conta própria: você conecta um provedor, que pode ser Ollama, Open WebUI ou LocalAI no seu próprio hardware, ou um serviço na nuvem. O desenvolvedor é Valentin Fröhlich. Esta análise se baseia no [site](https://llmvision.org), no [repositório do GitHub](https://github.com/valentinfrlch/ha-llmvision) com suas versões e seu arquivo de privacidade, e na página do site sobre o modelo Glimpse, consultados em 1º de novembro de 2026; a PromptQuorum não testou a integração na prática.",
+    "seoTitle": "LLM Vision no Home Assistant: análise das câmeras",
+    "intro": "O LLM Vision é uma integração gratuita do Home Assistant que envia imagens de câmera, clipes de vídeo e eventos do Frigate para um modelo de linguagem multimodal e devolve uma descrição em texto que notificações, automações e uma linha do tempo de eventos podem usar. Ele não faz nenhum trabalho de IA por conta própria: você conecta um provedor, que pode ser Ollama, Open WebUI ou LocalAI no seu próprio hardware, ou um serviço na nuvem. O desenvolvedor é Valentin Fröhlich. Esta análise se baseia no [site](https://llmvision.org), na [documentação](https://llm-vision.gitbook.io/getting-started), no [repositório do GitHub](https://github.com/valentinfrlch/ha-llmvision) com suas versões e seu arquivo de privacidade, e nas páginas do modelo Glimpse-v1; a PromptQuorum não testou a integração na prática.",
     "metaDescription": "Análise do LLM Vision: integração gratuita do Home Assistant que descreve imagens de câmera e eventos do Frigate com um LLM de visão, local ou na nuvem.",
     "twitterDescription": "Análise do LLM Vision: análise de câmeras no Home Assistant com o LLM de visão que você escolher, do Ollama no seu hardware a APIs na nuvem. O que as fontes confirmam e o que deixam em aberto.",
     "audience": "Usuários do Home Assistant com câmeras ou Frigate que querem saber o que o LLM Vision faz, quais provedores de IA ele exige, para onde vão as imagens e quais afirmações as fontes deixam em aberto.",
@@ -1756,13 +2136,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "home assistant ollama visão",
       "integração frigate llm",
       "llm de visão local câmera de segurança",
-      "llmvision hacs"
+      "llmvision hacs",
+      "llm camera app",
+      "llmvision"
     ],
     "current_models_mentioned": [
-      "Glimpse-v1"
+      "Glimpse-v1",
+      "gemma3:12b"
     ],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**O LLM Vision (versão 1.7.2, lançada em 3 de setembro de 2026) é uma integração gratuita do Home Assistant, com licença Apache-2.0, que permite a um modelo de linguagem com visão descrever imagens de câmera, vídeos, transmissões ao vivo e eventos do Frigate.** Ele vem sem modelo: a análise roda no provedor que você configurar. Todas as afirmações aqui vêm do site do desenvolvedor, do repositório no GitHub e do arquivo de privacidade.",
+    "leadAnswerBlock": "**O LLM Vision (versão 1.7.2) é uma integração gratuita do Home Assistant, com licença Apache-2.0, que faz um modelo de linguagem com visão descrever imagens de câmera, vídeos, transmissões ao vivo e eventos do Frigate.** Ele vem sem modelo: você conecta um provedor de IA local ou na nuvem.",
     "quickAnswerTop": {
       "pt": {
         "question": "As imagens das câmeras ficam na minha rede com o LLM Vision?",
@@ -1772,7 +2155,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Um redutor de resolução embutido diminui o tamanho da imagem para reduzir o uso de tokens e o custo.",
           "Os resultados podem aparecer no painel por meio de um Timeline Card e de um Preview Card."
         ],
-        "updatedDate": "2026-11"
+        "updatedDate": "2026-12"
       }
     },
     "toc": [
@@ -1795,6 +2178,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Recursos confirmados pelas fontes",
         "anchor": "key-features"
+      },
+      {
+        "label": "Notificações e automações",
+        "anchor": "notifications-and-automations"
+      },
+      {
+        "label": "Modelos locais recomendados",
+        "anchor": "local-models"
       },
       {
         "label": "Fluxo de dados e privacidade",
@@ -1845,7 +2236,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Manutenção: a versão 1.7.2 saiu em 3 de setembro de 2026 e o repositório foi atualizado pela última vez em 17 de setembro de 2026, com um blueprint beta para a 1.8.0; nenhum aviso de projeto abandonado se aplica.",
+          "Manutenção: a versão 1.7.2 (3 de setembro de 2026) é a versão estável mais recente; a pré-versão 1.7.3-beta.1 saiu em 6 de novembro de 2026 e o branch dela recebeu commits até 12 de novembro de 2026; nenhum aviso de projeto abandonado se aplica.",
           "Custo: a integração é gratuita; provedores na nuvem cobram por consulta.",
           "IA: nenhum modelo vem incluído, você conecta o provedor de sua escolha.",
           "Privacidade: o arquivo de privacidade afirma que a integração não contém telemetria; para onde as imagens vão depende do seu provedor, veja Fluxo de dados e privacidade.",
@@ -1854,7 +2245,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Esta análise se baseia em llmvision.org, no repositório do GitHub e no arquivo de privacidade, consultados em 1º de novembro de 2026. A PromptQuorum não instalou, executou nem mediu a integração, portanto velocidade, precisão de detecção e qualidade das descrições não são avaliadas."
+            "text": "Esta análise se baseia em llmvision.org, na documentação, no repositório do GitHub, no arquivo de privacidade e nas páginas do modelo Glimpse-v1. A PromptQuorum não instalou, executou nem mediu a integração, portanto velocidade, precisão de detecção e qualidade das descrições não são avaliadas."
           }
         ]
       },
@@ -1914,7 +2305,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Como obter": "[Licença Apache-2.0 no GitHub](https://github.com/valentinfrlch/ha-llmvision)"
           }
         ],
-        "note": "Versão analisada: 1.7.2 (3 de setembro de 2026, GitHub). O manifesto da integração no repositório ainda indica 1.7.1 e o site indica v1.7.0, então ambos estão atrasados em relação ao lançamento. O repositório não informa uma versão mínima do Home Assistant, e quem usa o Home Assistant Container talvez precise montar a pasta /media."
+        "note": "Versão analisada: 1.7.2 (3 de setembro de 2026, GitHub). O manifesto da integração no repositório ainda indica 1.7.1 e o site indica v1.7.0, então ambos estão atrasados em relação ao lançamento. O repositório não informa uma versão mínima do Home Assistant, e quem usa o Home Assistant Container talvez precise montar a pasta /media. Uma pré-versão, a [1.7.3-beta.1](https://github.com/valentinfrlch/ha-llmvision/releases/tag/v1.7.3-beta.1), foi publicada em 6 de novembro de 2026; ela não é a versão estável."
       },
       "gettingStarted": {
         "id": "getting-started",
@@ -1950,24 +2341,59 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "**Quatro ações.** Images analisa câmeras, entidades de imagem ou arquivos; Videos extrai quadros de um arquivo de vídeo ou de um evento do Frigate; Streams captura quadros de entidades de câmera; Data analisa uma imagem e atualiza um auxiliar numérico, de texto, de seleção ou booleano.",
           "**Notificações.** Transmissões de câmera e eventos do Frigate são analisados quase em tempo real, e os resultados podem alimentar notificações e automações.",
-          "**Linha do tempo e memória.** Os eventos só são guardados se “remember” estiver ativado; com “important”, eles são classificados e mantidos apenas se forem considerados importantes, e aparecem como entidades de calendário. Lembrar eventos exige um agente de conversação como o Extended OpenAI Conversation.",
+          "**Linha do tempo e memória.** Os eventos só são guardados se “remember” estiver ativado; com “important”, eles são classificados e mantidos apenas se forem considerados importantes, e aparecem como entidades de calendário. Perguntar sobre eles pelo Assist exige uma integração de conversação.",
           "**Pipeline de imagens.** Segundo o site, ele escolhe os quadros relevantes e os otimiza para a inferência, e um redutor de resolução diminui o tamanho e o uso de tokens.",
-          "**Glimpse-v1.** O modelo aberto de visão e linguagem do próprio desenvolvedor, com 4 bilhões de parâmetros, para resumir eventos de segurança residencial, em beta, no [Hugging Face e na biblioteca do Ollama](https://llmvision.org/glimpse/) (`ollama run llmvision/glimpse-v1`).",
+          "**Glimpse-v1.** O modelo aberto de visão e linguagem do próprio desenvolvedor, com 4 bilhões de parâmetros, para resumir eventos de segurança residencial, em beta, no [Hugging Face e na biblioteca do Ollama](https://llmvision.org/glimpse/).",
           "**Idiomas.** Inglês, alemão, holandês, francês, espanhol, português, italiano, polonês e sueco, com mais idiomas sendo adicionados ao longo do tempo."
         ],
         "note": "Precisão de detecção, latência e qualidade das descrições não foram testadas."
+      },
+      "automations": {
+        "id": "notifications-and-automations",
+        "title": "Notificações e automações a partir de eventos das câmeras",
+        "content": [
+          "**O desenvolvedor oferece um blueprint oficial, o Event Summary, que transforma mudanças de uma câmera ou de um sensor de movimento em uma notificação no celular com um resumo.** Um blueprint é uma automação pronta do Home Assistant que você configura em vez de escrever."
+        ],
+        "items": [
+          "**Padrões.** A documentação informa um intervalo de espera (cooldown) de 10 minutos, gravação de 5 segundos, 3 quadros analisados e largura de quadro de 1.280 pixels.",
+          "**Fluxo da notificação.** Primeiro chega uma notificação básica, atualizada quando o resumo fica pronto. A documentação mostra prévia ao vivo da câmera só no iOS; o Android exibe um snapshot.",
+          "**Frigate.** Com o Frigate, a integração oficial do Frigate para o Home Assistant também precisa estar instalada.",
+          "**Atualizações.** Reimporte o blueprint após atualizações do LLM Vision e mantenha a integração, o Timeline Card e o blueprint em versões compatíveis.",
+          "**Controle de custo.** Com um provedor pago na nuvem, o intervalo de espera limita a frequência com que a automação roda e, portanto, com que você é cobrado.",
+          "**Ações críticas.** A documentação avisa para não usar o LLM Vision para destrancar portas automaticamente nem para ações igualmente críticas."
+        ]
+      },
+      "models": {
+        "id": "local-models",
+        "title": "Modelos locais recomendados pelo desenvolvedor",
+        "content": [
+          "**Para uma configuração local, a documentação diz que o LLM Vision funciona melhor com o modelo próprio Glimpse-v1 pelo Ollama.** São recomendações do desenvolvedor; a PromptQuorum não comparou nenhum deles."
+        ],
+        "items": [
+          "**Glimpse-v1.** Cerca de 4 bilhões de parâmetros, construído sobre o Gemma 3 do Google e lançado sob os [Gemma Terms of Use](https://ai.google.dev/gemma/terms), segundo o [cartão do modelo](https://huggingface.co/llmvision/glimpse-v1). O desenvolvedor informa 1,9 vez a precisão do modelo base na tarefa de segurança residencial.",
+          "**Tamanho do download.** A [biblioteca do Ollama](https://ollama.com/llmvision/glimpse-v1) lista uma versão de 5.0 GB (Q8_0, que o desenvolvedor recomenda fortemente se o hardware aguentar) e uma versão Q4_K_M de 3.3 GB, com perda de qualidade descrita como média.",
+          "**Limites conhecidos.** O Glimpse-v1 resume uma única imagem de câmera com um prompt próprio, não é um modelo de chat e só aceita inglês. O desenvolvedor cita alucinações quando a memória do LLM Vision está ativada (conselho: desativar) e carros às vezes avaliados como parados, o que resulta em “no activity”.",
+          "**Não serve para identificação.** O cartão do modelo diz que ele não foi projetado para identificação de pessoas, reconhecimento biométrico, vigilância de pessoas identificáveis nem decisões críticas de segurança.",
+          "**Modelos gerais.** A documentação também recomenda o gemma3:12b para auto-hospedagem, informando que ele cabe em 12 GB de VRAM, e cita gemma3 e qwen2.5vl como modelos recomendados do Ollama.",
+          "**Ollama em outra máquina.** Se o Home Assistant e o Ollama rodam em máquinas diferentes, a documentação manda definir OLLAMA_HOST como 0.0.0.0, o que torna o Ollama acessível pela rede; faça isso só em uma rede de confiança."
+        ]
       },
       "privacy": {
         "id": "privacy",
         "title": "Fluxo de dados e privacidade",
         "content": [
           "**A integração envia imagens somente ao provedor que você configurar, então o destino delas depende inteiramente dessa escolha.** Com Ollama, Open WebUI ou LocalAI no seu próprio hardware, a análise fica com você; com OpenAI, Anthropic, Google, OpenRouter, AWS, Groq ou Azure AI, os quadros viajam para os servidores dessa empresa e ficam sujeitos aos termos dela.",
-          "O arquivo de privacidade (em vigor desde 15 de fevereiro de 2026) diz que a integração do Home Assistant não contém telemetria: o desenvolvedor não recebe dados de uso, não vê quais provedores você configura e não tem acesso aos seus dados do Home Assistant. Não são necessárias contas, e somente o site usa o Google Analytics. O site acrescenta que os eventos analisados nunca saem da sua instância do Home Assistant, enquanto o manifesto da integração a classifica como cloud polling."
+          "O arquivo de privacidade (em vigor desde 15 de fevereiro de 2026) diz que a integração do Home Assistant não contém telemetria: o desenvolvedor não recebe dados de uso, não vê quais provedores você configura e não tem acesso aos seus dados do Home Assistant. Não são necessárias contas, e somente o site usa o Google Analytics. O site acrescenta que os eventos analisados nunca saem da sua instância do Home Assistant, enquanto o manifesto da integração a classifica como cloud polling.",
+          "Duas configurações podem ampliar o destino dos dados. O provedor de fallback, opcional, repete uma solicitação que falhou em um segundo provedor, então um fallback na nuvem pode receber quadros mesmo que o seu provedor principal seja local. Perguntar ao Assist sobre eventos guardados exige uma integração de conversação: a documentação informa testes com o OpenAI Conversation e diz que as do Google e da Anthropic devem funcionar; todas são serviços na nuvem, que receberiam os títulos e resumos dos eventos. Verifique também o Open WebUI: se ele estiver conectado a um modelo na nuvem, os quadros enviados a ele seguem para esse serviço."
         ],
         "callouts": [
           {
             "type": "note",
             "text": "São declarações do desenvolvedor, não resultados de auditoria, e a PromptQuorum não inspecionou o tráfego de rede. A afirmação do site sobre eventos se refere aos eventos armazenados, não às chamadas feitas a um provedor."
+          },
+          {
+            "type": "note",
+            "text": "Câmeras registram pessoas. Gravar e analisar imagens de visitantes, vizinhos, funcionários ou do espaço público pode ser restringido pela legislação de proteção de dados e privacidade: verifique as regras do lugar onde você mora, posicione as câmeras de acordo e informe as pessoas quando for exigido. Isto não é aconselhamento jurídico."
           }
         ]
       },
@@ -1985,9 +2411,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "O que não conseguimos verificar",
         "items": [
           "**Desempenho.** Precisão de detecção, latência, necessidades de hardware e custo por consulta não foram testados, e o site não informa nenhum requisito de hardware.",
-          "**Operação totalmente local.** Nem o site nem o README descrevem uma configuração local de ponta a ponta; eles listam Ollama, Open WebUI e LocalAI como provedores e recomendam um provedor local para a máxima privacidade.",
+          "**Operação totalmente local.** A documentação descreve Ollama, Open WebUI e LocalAI como provedores auto-hospedados, mas o guia para perguntar ao Assist cita integrações de conversação da OpenAI, do Google e da Anthropic, então uma configuração local de ponta a ponta não está documentada ali.",
           "**Versão do Home Assistant.** O repositório não informa uma versão mínima.",
-          "**Licença do Glimpse-v1.** O site não cita uma licença para o modelo e não dá números de hardware."
+          "**Requisitos de hardware do Glimpse-v1.** O desenvolvedor informa tamanhos de download, mas nenhum requisito de RAM ou VRAM, e os termos do Gemma trazem restrições de uso que vale a pena ler."
         ]
       },
       "vsAlternatives": {
@@ -2012,6 +2438,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Plataformas": "Mac, Windows, Linux",
             "Preço / licença": "Grátis / MIT",
             "Diferença principal": "Executor local de modelos que o LLM Vision pode usar como provedor"
+          },
+          {
+            "App": "[Frigate](/pt/smart-home/frigate-nvr-home-assistant-setup)",
+            "Plataformas": "Linux (Docker)",
+            "Preço / licença": "Grátis / MIT",
+            "Diferença principal": "Gravador de vídeo em rede com resumos de eventos e descrições de objetos próprios por IA generativa"
           }
         ],
         "note": "Confirme o preço, a licença e as plataformas atuais de cada app na própria página antes de escolher."
@@ -2031,23 +2463,44 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "Onde consigo ajuda ou relato um bug?",
             "a": "O site tem links para o GitHub Discussions, um servidor do Discord e um tópico da comunidade do Home Assistant, e indica [hello@llmvision.org](mailto:hello@llmvision.org) como contato. O link “Report a bug” aponta para o repositório separado do cartão do painel, não para o principal."
+          },
+          {
+            "q": "O LLM Vision é um app de câmera para o meu celular?",
+            "a": "Não. É uma integração que roda dentro do Home Assistant e usa as câmeras que o Home Assistant já consegue exibir. Os resultados chegam ao celular como notificações pelo app do Home Assistant."
+          },
+          {
+            "q": "Qual modelo local devo usar com o LLM Vision?",
+            "a": "Segundo a documentação, ele funciona melhor com o Glimpse-v1 pelo Ollama; ela também recomenda o gemma3:12b para auto-hospedagem em 12 GB de VRAM. O Glimpse-v1 só aceita inglês. A PromptQuorum não comparou os modelos."
+          },
+          {
+            "q": "O LLM Vision pode destrancar portas ou funcionar como sistema de segurança?",
+            "a": "A documentação recomenda não usá-lo para destrancar portas automaticamente nem para ações igualmente críticas, e o cartão do Glimpse-v1 diz para não usá-lo como único sinal para resposta a emergências. Modelos de visão podem descrever coisas que não existem."
+          },
+          {
+            "q": "Posso perguntar ao Home Assistant o que aconteceu na porta da frente?",
+            "a": "Sim, se os eventos forem guardados na linha do tempo, houver uma integração de conversação conectada ao Assist e você adicionar o pequeno script da documentação que devolve os eventos. Os exemplos documentados são integrações na nuvem."
           }
         ]
       },
       "verdict": {
         "id": "verdict",
         "title": "Veredito",
-        "content": "O LLM Vision transforma imagens de câmera, vídeos e eventos do Frigate no Home Assistant em texto por meio de um modelo de visão que você escolhe, é gratuito sob Apache-2.0 e teve o repositório atualizado em 17 de setembro de 2026. Em contrapartida, não traz modelo próprio, provedores na nuvem recebem seus quadros, não há versão mínima do Home Assistant nem requisito de hardware informados, e precisão e velocidade não foram testadas. Serve para donos de Home Assistant que consigam rodar Ollama, Open WebUI ou LocalAI por conta própria; quem envia quadros a um provedor na nuvem deve ler antes os termos desse provedor."
+        "content": "O LLM Vision transforma imagens de câmera, vídeos e eventos do Frigate no Home Assistant em texto por meio de um modelo de visão que você escolhe, é gratuito sob Apache-2.0 e um branch beta da 1.7.3 recebeu commits em 12 de novembro de 2026. Em contrapartida, não traz modelo próprio, provedores na nuvem recebem seus quadros, não há versão mínima do Home Assistant nem requisito de hardware informados, o modelo próprio Glimpse-v1 só funciona em inglês, e precisão e velocidade não foram testadas. Serve para donos de Home Assistant que consigam rodar Ollama, Open WebUI ou LocalAI por conta própria; quem envia quadros a um provedor na nuvem deve ler antes os termos desse provedor."
       },
       "sources": {
         "id": "sources",
         "title": "Fontes",
         "items": [
-          "[Site do LLM Vision](https://llmvision.org) — recursos, provedores, privacidade e notas de instalação, consultado em 1º de novembro de 2026.",
-          "[Página do Glimpse-v1](https://llmvision.org/glimpse/) — descrição do modelo e disponibilidade, consultada em 1º de novembro de 2026.",
-          "[LLM Vision no GitHub](https://github.com/valentinfrlch/ha-llmvision) — README, licença, manifesto e commits, consultados em 1º de novembro de 2026.",
-          "[Versão v1.7.2 no GitHub](https://github.com/valentinfrlch/ha-llmvision/releases/tag/v1.7.2) — versão de 3 de setembro de 2026, consultada em 1º de novembro de 2026.",
-          "[Política de privacidade](https://github.com/valentinfrlch/ha-llmvision/blob/main/PRIVACY.md) — telemetria e tratamento de dados, em vigor desde 15 de fevereiro de 2026, consultada em 1º de novembro de 2026."
+          "[Site do LLM Vision](https://llmvision.org) — recursos, provedores, privacidade e notas de instalação, consultado em 18 de dezembro de 2026.",
+          "[Página do Glimpse-v1](https://llmvision.org/glimpse/) — descrição do modelo e disponibilidade, consultada em 18 de dezembro de 2026.",
+          "[LLM Vision no GitHub](https://github.com/valentinfrlch/ha-llmvision) — README, licença, manifesto e commits, consultados em 18 de dezembro de 2026.",
+          "[Versão v1.7.2 no GitHub](https://github.com/valentinfrlch/ha-llmvision/releases/tag/v1.7.2) — versão de 3 de setembro de 2026, consultada em 18 de dezembro de 2026.",
+          "[Política de privacidade](https://github.com/valentinfrlch/ha-llmvision/blob/main/PRIVACY.md) — telemetria e tratamento de dados, em vigor desde 15 de fevereiro de 2026, consultada em 18 de dezembro de 2026.",
+          "[Documentação do LLM Vision](https://llm-vision.gitbook.io/getting-started) — blueprint, provedores, configurações e modelos recomendados, consultada em 18 de dezembro de 2026.",
+          "[Cartão do modelo Glimpse-v1](https://huggingface.co/llmvision/glimpse-v1) — licença, uso previsto e limitações, consultado em 18 de dezembro de 2026.",
+          "[Glimpse-v1 na biblioteca do Ollama](https://ollama.com/llmvision/glimpse-v1) — tamanhos de download e limitações conhecidas, consultada em 18 de dezembro de 2026.",
+          "[Pré-versão v1.7.3-beta.1 no GitHub](https://github.com/valentinfrlch/ha-llmvision/releases/tag/v1.7.3-beta.1) — pré-versão de 6 de novembro de 2026, consultada em 18 de dezembro de 2026.",
+          "[Documentação do Frigate: review summaries](https://docs.frigate.video/configuration/genai/genai_review/) e [Frigate no GitHub](https://github.com/blakeblackshear/frigate) — IA generativa integrada e licença MIT, consultadas em 18 de dezembro de 2026."
         ]
       },
       "relatedReading": {
@@ -2056,7 +2509,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "[Análise do Home Assistant Assist](/pt/power-local-llm/home-assistant-assist-review) — o assistente de voz integrado ao Home Assistant, com agentes Ollama e OpenAI.",
           "[Análise do Ollama](/pt/power-local-llm/ollama-review) — o executor local de modelos que o LLM Vision pode usar como provedor.",
-          "[Diretório de software LLM local](/pt/directory) — o catálogo completo de ferramentas de IA local."
+          "[Diretório de software LLM local](/pt/directory) — o catálogo completo de ferramentas de IA local.",
+          "[Configurar o Frigate NVR](/pt/smart-home/frigate-nvr-home-assistant-setup) — detectores, zonas e conexão com o Home Assistant para o gravador por trás dos eventos do Frigate.",
+          "[Câmeras de segurança com IA local](/pt/smart-home/local-ai-security-camera) — manter a análise das câmeras na sua rede com o Frigate.",
+          "[Conectar o Ollama ao Home Assistant](/pt/smart-home/home-assistant-ollama-integration) — o servidor Ollama que o LLM Vision pode usar como provedor local."
         ]
       }
     }
@@ -2065,13 +2521,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-11-01",
-    "dateModified": "2026-11-01",
-    "next_refresh_due": "2027-05-01",
+    "dateModified": "2026-12-18",
+    "next_refresh_due": "2027-06-01",
     "theme": "Voice, Speech & Multimodal",
     "heroImage": "/images/llm-vision-review-hero-ar.webp",
     "title": "مراجعة LLM Vision: تحليل الكاميرات في Home Assistant بنماذج لغوية بصرية",
-    "seoTitle": "مراجعة LLM Vision: تحليل الكاميرات في Home Assistant",
-    "intro": "LLM Vision تكامل مجاني مع Home Assistant يرسل صور الكاميرات ومقاطع الفيديو وأحداث Frigate إلى نموذج لغوي متعدد الوسائط ويعيد وصفًا نصيًا يمكن للإشعارات والأتمتة والجدول الزمني للأحداث الاستفادة منه. لا ينفذ التكامل أي عمل للذكاء الاصطناعي بنفسه: تربط به مزوّدًا، إما Ollama أو Open WebUI أو LocalAI على جهازك، أو خدمة سحابية. المطوّر هو Valentin Fröhlich. تستند هذه المراجعة إلى [الموقع](https://llmvision.org) و[مستودع GitHub](https://github.com/valentinfrlch/ha-llmvision) بإصداراته وملف الخصوصية، وإلى صفحة الموقع عن نموذج Glimpse، وقد جرى الاطلاع عليها في 1 نوفمبر 2026؛ ولم تختبر PromptQuorum التكامل عمليًا.",
+    "seoTitle": "LLM Vision مع Home Assistant: مراجعة الكاميرات",
+    "intro": "LLM Vision تكامل مجاني مع Home Assistant يرسل صور الكاميرات ومقاطع الفيديو وأحداث Frigate إلى نموذج لغوي متعدد الوسائط ويعيد وصفًا نصيًا يمكن للإشعارات والأتمتة والجدول الزمني للأحداث الاستفادة منه. لا ينفذ التكامل أي عمل للذكاء الاصطناعي بنفسه: تربط به مزوّدًا، إما Ollama أو Open WebUI أو LocalAI على جهازك، أو خدمة سحابية. المطوّر هو Valentin Fröhlich. تستند هذه المراجعة إلى [الموقع](https://llmvision.org) و[التوثيق](https://llm-vision.gitbook.io/getting-started) و[مستودع GitHub](https://github.com/valentinfrlch/ha-llmvision) بإصداراته وملف الخصوصية، وإلى صفحات نموذج Glimpse-v1؛ ولم تختبر PromptQuorum التكامل عمليًا.",
     "metaDescription": "مراجعة LLM Vision: تكامل مجاني مع Home Assistant يصف صور الكاميرات والفيديو وأحداث Frigate بنموذج لغوي بصري محلي أو سحابي. ترخيص Apache-2.0.",
     "twitterDescription": "مراجعة LLM Vision: تحليل كاميرات Home Assistant بنموذج لغوي بصري تختاره، من Ollama على جهازك إلى واجهات السحابة. ما تؤكده المصادر وما تتركه مفتوحًا.",
     "audience": "مستخدمو Home Assistant الذين لديهم كاميرات أو Frigate ويريدون معرفة ما يفعله LLM Vision، وما مزوّدات الذكاء الاصطناعي التي يحتاجها، وإلى أين تذهب الصور، وأي ادعاءات تتركها المصادر مفتوحة.",
@@ -2086,13 +2542,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "home assistant ollama رؤية",
       "تكامل frigate مع llm",
       "نموذج لغوي بصري محلي لكاميرا المراقبة",
-      "llmvision hacs"
+      "llmvision hacs",
+      "llm camera app",
+      "llmvision"
     ],
     "current_models_mentioned": [
-      "Glimpse-v1"
+      "Glimpse-v1",
+      "gemma3:12b"
     ],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**LLM Vision (الإصدار 1.7.2، صدر في 3 سبتمبر 2026) تكامل مجاني مع Home Assistant بترخيص Apache-2.0، يتيح لنموذج لغوي يدعم الرؤية وصف صور الكاميرات ومقاطع الفيديو والبث المباشر وأحداث Frigate.** يأتي بلا نموذج: يجري التحليل لدى المزوّد الذي تضبطه. كل عبارة هنا مأخوذة من موقع المطوّر ومستودعه على GitHub وملف الخصوصية.",
+    "leadAnswerBlock": "**LLM Vision (الإصدار 1.7.2) تكامل مجاني مع Home Assistant بترخيص Apache-2.0، يجعل نموذجًا لغويًا يدعم الرؤية يصف صور الكاميرات ومقاطع الفيديو والبث المباشر وأحداث Frigate.** يأتي بلا نموذج: تربط به مزوّد ذكاء اصطناعي محليًا أو سحابيًا.",
     "quickAnswerTop": {
       "ar": {
         "question": "هل تبقى صور الكاميرات في شبكتي مع LLM Vision؟",
@@ -2102,7 +2561,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "مصغّر دقة مدمج يخفض دقة الصورة لتقليل استهلاك الرموز (tokens) والتكلفة.",
           "يمكن أن تظهر النتائج في لوحة التحكم عبر Timeline Card وPreview Card."
         ],
-        "updatedDate": "2026-11"
+        "updatedDate": "2026-12"
       }
     },
     "toc": [
@@ -2125,6 +2584,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "الميزات التي أكدتها المصادر",
         "anchor": "key-features"
+      },
+      {
+        "label": "الإشعارات والأتمتة",
+        "anchor": "notifications-and-automations"
+      },
+      {
+        "label": "النماذج المحلية الموصى بها",
+        "anchor": "local-models"
       },
       {
         "label": "تدفق البيانات والخصوصية",
@@ -2175,7 +2642,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "الصيانة: صدر الإصدار 1.7.2 في 3 سبتمبر 2026، وحُدّث المستودع آخر مرة في 17 سبتمبر 2026 بمخطط تجريبي (blueprint) للإصدار 1.8.0، لذا لا ينطبق تحذير المشروع المتوقف.",
+          "الصيانة: الإصدار 1.7.2 (3 سبتمبر 2026) هو أحدث إصدار مستقر؛ وصدر الإصدار التمهيدي 1.7.3-beta.1 في 6 نوفمبر 2026 وتلقى فرعه تعديلات حتى 12 نوفمبر 2026، لذا لا ينطبق تحذير المشروع المتوقف.",
           "التكلفة: التكامل مجاني؛ ويحاسب المزوّدون السحابيون على كل استعلام.",
           "الذكاء الاصطناعي: لا يُرفق أي نموذج، وتربط المزوّد الذي تختاره.",
           "الخصوصية: يذكر ملف الخصوصية أن التكامل لا يحتوي على قياس عن بُعد؛ ووجهة الإطارات تعتمد على مزوّدك، راجع تدفق البيانات والخصوصية.",
@@ -2184,7 +2651,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "تستند هذه المراجعة إلى llmvision.org ومستودع GitHub وملف الخصوصية، وقد جرى الاطلاع عليها في 1 نوفمبر 2026. لم تثبّت PromptQuorum التكامل ولم تشغّله ولم تقِس أداءه، لذلك لا يُقيَّم هنا السرعة ولا دقة الكشف ولا جودة الأوصاف."
+            "text": "تستند هذه المراجعة إلى llmvision.org والتوثيق ومستودع GitHub وملف الخصوصية وصفحات نموذج Glimpse-v1. لم تثبّت PromptQuorum التكامل ولم تشغّله ولم تقِس أداءه، لذلك لا يُقيَّم هنا السرعة ولا دقة الكشف ولا جودة الأوصاف."
           }
         ]
       },
@@ -2244,7 +2711,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "كيف تحصل عليه": "[ترخيص Apache-2.0 على GitHub](https://github.com/valentinfrlch/ha-llmvision)"
           }
         ],
-        "note": "الإصدار المراجَع: 1.7.2 (3 سبتمبر 2026، GitHub). لا يزال ملف manifest للتكامل في المستودع يذكر 1.7.1، ويذكر الموقع v1.7.0، فكلاهما متأخر عن الإصدار المنشور. لا يذكر المستودع حدًّا أدنى لإصدار Home Assistant، وقد يحتاج مستخدمو Home Assistant Container إلى ربط المجلد /media."
+        "note": "الإصدار المراجَع: 1.7.2 (3 سبتمبر 2026، GitHub). لا يزال ملف manifest للتكامل في المستودع يذكر 1.7.1، ويذكر الموقع v1.7.0، فكلاهما متأخر عن الإصدار المنشور. لا يذكر المستودع حدًّا أدنى لإصدار Home Assistant، وقد يحتاج مستخدمو Home Assistant Container إلى ربط المجلد /media. ونُشر في 6 نوفمبر 2026 إصدار تمهيدي هو [1.7.3-beta.1](https://github.com/valentinfrlch/ha-llmvision/releases/tag/v1.7.3-beta.1)، وهو ليس الإصدار المستقر."
       },
       "gettingStarted": {
         "id": "getting-started",
@@ -2280,24 +2747,59 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "**أربعة إجراءات.** يحلل Images الكاميرات أو كيانات الصور أو الملفات؛ ويستخرج Videos إطارات من ملف فيديو أو حدث Frigate؛ ويلتقط Streams إطارات من كيانات الكاميرا؛ ويحلل Data صورة ويحدّث مساعدًا رقميًا أو نصيًا أو للاختيار أو منطقيًا.",
           "**الإشعارات.** تُحلَّل بثوث الكاميرات وأحداث Frigate في زمن شبه فعلي، ويمكن للنتائج تغذية الإشعارات والأتمتة.",
-          "**الجدول الزمني والذاكرة.** لا تُخزَّن الأحداث إلا إذا كان خيار \"remember\" مفعّلًا؛ ومع \"important\" تُصنَّف ولا تُحفظ إلا ما يُعدّ مهمًا، وتظهر ككيانات تقويم. ويتطلب تذكّر الأحداث وكيل محادثة مثل Extended OpenAI Conversation.",
+          "**الجدول الزمني والذاكرة.** لا تُخزَّن الأحداث إلا إذا كان خيار \"remember\" مفعّلًا؛ ومع \"important\" تُصنَّف ولا تُحفظ إلا ما يُعدّ مهمًا، وتظهر ككيانات تقويم. ويتطلب السؤال عنها عبر Assist تكامل محادثة.",
           "**مسار معالجة الصور.** بحسب الموقع، يختار الإطارات ذات الصلة ويحسّنها للاستدلال، ويخفض مصغّر الدقة الحجم واستهلاك الرموز.",
-          "**Glimpse-v1.** نموذج الرؤية واللغة المفتوح الخاص بالمطوّر بحجم 4 مليارات معامل لتلخيص أحداث أمان المنزل، في المرحلة التجريبية، على [Hugging Face ومكتبة Ollama](https://llmvision.org/glimpse/) (`ollama run llmvision/glimpse-v1`).",
+          "**Glimpse-v1.** نموذج الرؤية واللغة المفتوح الخاص بالمطوّر بحجم 4 مليارات معامل لتلخيص أحداث أمان المنزل، في المرحلة التجريبية، على [Hugging Face ومكتبة Ollama](https://llmvision.org/glimpse/).",
           "**اللغات.** الإنجليزية والألمانية والهولندية والفرنسية والإسبانية والبرتغالية والإيطالية والبولندية والسويدية، مع إضافة المزيد بمرور الوقت."
         ],
         "note": "لم تُختبر دقة الكشف ولا زمن الاستجابة ولا جودة الأوصاف."
+      },
+      "automations": {
+        "id": "notifications-and-automations",
+        "title": "الإشعارات والأتمتة انطلاقًا من أحداث الكاميرا",
+        "content": [
+          "**يقدّم المطوّر مخططًا رسميًا (blueprint) باسم Event Summary يحوّل تغيّرات الكاميرا أو مستشعر الحركة إلى إشعار على الهاتف مع ملخص.** المخطط أتمتة جاهزة في Home Assistant تضبطها بدل أن تكتبها."
+        ],
+        "items": [
+          "**القيم الافتراضية.** يذكر التوثيق فترة تهدئة (cooldown) قدرها 10 دقائق، وتسجيلًا مدته 5 ثوانٍ، و3 إطارات محلَّلة، وعرض إطار 1,280 بكسل.",
+          "**مسار الإشعار.** يصل أولًا إشعار بسيط ثم يُحدَّث عند جاهزية الملخص. ولا يعرض التوثيق معاينة مباشرة للكاميرا إلا على iOS؛ أما Android فيعرض لقطة.",
+          "**Frigate.** عند استخدام Frigate يجب تثبيت تكامل Frigate الرسمي لـ Home Assistant أيضًا.",
+          "**التحديثات.** أعد استيراد المخطط بعد تحديثات LLM Vision، وأبقِ التكامل وTimeline Card والمخطط على إصدارات متوافقة.",
+          "**ضبط التكلفة.** مع مزوّد سحابي مدفوع، تحدّ فترة التهدئة من تكرار تشغيل الأتمتة وبالتالي من تكرار محاسبتك.",
+          "**الإجراءات الحساسة.** يحذّر التوثيق من استخدام LLM Vision لفتح الأبواب تلقائيًا أو لإجراءات حساسة مماثلة."
+        ]
+      },
+      "models": {
+        "id": "local-models",
+        "title": "النماذج المحلية التي يوصي بها المطوّر",
+        "content": [
+          "**يقول التوثيق إن LLM Vision يعمل، في الإعداد المحلي، على أفضل وجه مع نموذج المطوّر Glimpse-v1 عبر Ollama.** هذه توصيات المطوّر؛ ولم تقارن PromptQuorum أيًّا منها."
+        ],
+        "items": [
+          "**Glimpse-v1.** نحو 4 مليارات معامل، مبني على Gemma 3 من Google ومنشور وفق [Gemma Terms of Use](https://ai.google.dev/gemma/terms) بحسب [بطاقة النموذج](https://huggingface.co/llmvision/glimpse-v1). ويذكر المطوّر دقة تبلغ 1.9 ضعف دقة النموذج الأساسي في مهمة أمن المنزل.",
+          "**حجم التنزيل.** تعرض [مكتبة Ollama](https://ollama.com/llmvision/glimpse-v1) إصدارًا بحجم 5.0 GB (Q8_0، ويوصي به المطوّر بشدة إن كان العتاد يسمح) وإصدار Q4_K_M بحجم 3.3 GB مع فقدان متوسط في الجودة بحسب الوصف.",
+          "**القيود المعروفة.** يلخّص Glimpse-v1 صورة كاميرا واحدة بموجّه خاص به، وليس نموذج محادثة، ولا يدعم سوى الإنجليزية. ويذكر المطوّر حدوث هلوسة عند تفعيل ذاكرة LLM Vision (النصيحة: عطّل الذاكرة)، وأن السيارات تُعدّ أحيانًا متوقفة فتكون النتيجة \"no activity\".",
+          "**ليس للتعرّف على الهوية.** تقول بطاقة النموذج إنه غير مصمم لتحديد هوية الأشخاص أو التعرّف البيومتري أو مراقبة أشخاص يمكن تحديدهم أو القرارات الحرجة للسلامة.",
+          "**نماذج عامة.** يوصي التوثيق أيضًا بـ gemma3:12b للاستضافة الذاتية، ويذكر أنه يتسع في 12 GB من ذاكرة VRAM، ويسمّي gemma3 وqwen2.5vl ضمن نماذج Ollama الموصى بها.",
+          "**Ollama على جهاز آخر.** إذا كان Home Assistant وOllama على جهازين مختلفين، يطلب التوثيق ضبط OLLAMA_HOST على 0.0.0.0، ما يجعل Ollama متاحًا عبر الشبكة؛ فلا تفعل ذلك إلا على شبكة تثق بها."
+        ]
       },
       "privacy": {
         "id": "privacy",
         "title": "تدفق البيانات والخصوصية",
         "content": [
           "**يرسل التكامل الصور فقط إلى المزوّد الذي تضبطه، لذلك تعتمد وجهتها بالكامل على هذا الاختيار.** مع Ollama أو Open WebUI أو LocalAI على جهازك يبقى التحليل لديك؛ ومع OpenAI أو Anthropic أو Google أو OpenRouter أو AWS أو Groq أو Azure AI تنتقل الإطارات إلى خوادم تلك الشركة وتخضع لشروطها.",
-          "يقول ملف الخصوصية (ساري من 15 فبراير 2026) إن تكامل Home Assistant لا يحتوي على قياس عن بُعد: لا يتلقى المطوّر بيانات استخدام، ولا يرى المزوّدين الذين تضبطهم، ولا يملك وصولًا إلى بيانات Home Assistant لديك. لا حاجة إلى حسابات، ولا يستخدم Google Analytics سوى الموقع. ويضيف الموقع أن الأحداث المحلَّلة لا تغادر نسخة Home Assistant لديك أبدًا، بينما يصنّف ملف manifest للتكامل نوعه بأنه cloud polling."
+          "يقول ملف الخصوصية (ساري من 15 فبراير 2026) إن تكامل Home Assistant لا يحتوي على قياس عن بُعد: لا يتلقى المطوّر بيانات استخدام، ولا يرى المزوّدين الذين تضبطهم، ولا يملك وصولًا إلى بيانات Home Assistant لديك. لا حاجة إلى حسابات، ولا يستخدم Google Analytics سوى الموقع. ويضيف الموقع أن الأحداث المحلَّلة لا تغادر نسخة Home Assistant لديك أبدًا، بينما يصنّف ملف manifest للتكامل نوعه بأنه cloud polling.",
+          "هناك إعدادان قد يوسّعان وجهة البيانات. يعيد المزوّد الاحتياطي الاختياري محاولة الطلب الفاشل لدى مزوّد ثانٍ، لذا قد يتلقى مزوّد احتياطي سحابي إطارات حتى لو كان مزوّدك الرئيسي محليًا. ويتطلب سؤال Assist عن الأحداث المحفوظة تكامل محادثة: يذكر التوثيق أنه اختُبر مع OpenAI Conversation وأن تكاملَي Google وAnthropic ينبغي أن يعملا؛ وكلها خدمات سحابية ستتلقى عناوين الأحداث وملخصاتها. وتحقّق من Open WebUI نفسه أيضًا: إذا كان متصلًا بنموذج سحابي، فإن الإطارات المرسلة إليه تنتقل إلى تلك الخدمة."
         ],
         "callouts": [
           {
             "type": "note",
             "text": "هذه تصريحات من المطوّر وليست نتائج تدقيق، ولم تفحص PromptQuorum حركة الشبكة. وعبارة الموقع عن الأحداث تخص الأحداث المخزَّنة، لا الاستدعاءات الموجَّهة إلى مزوّد."
+          },
+          {
+            "type": "note",
+            "text": "الكاميرات تصوّر الناس. قد تقيّد قوانين حماية البيانات والخصوصية تسجيل وتحليل صور الزوار أو الجيران أو الموظفين أو الأماكن العامة: تحقق من القواعد في مكان إقامتك، ووجّه الكاميرات وفقًا لذلك، وأبلغ الأشخاص حيث يُشترط ذلك. هذه ليست نصيحة قانونية."
           }
         ]
       },
@@ -2315,9 +2817,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "ما لم نتمكن من التحقق منه",
         "items": [
           "**الأداء.** لم تُختبر دقة الكشف ولا زمن الاستجابة ولا متطلبات العتاد ولا تكلفة الاستعلام، ولا يذكر الموقع أي متطلب للعتاد.",
-          "**التشغيل المحلي بالكامل.** لا يشرح الموقع ولا README إعدادًا محليًا من البداية إلى النهاية؛ فهما يذكران Ollama وOpen WebUI وLocalAI كمزوّدين ويوصيان بمزوّد محلي لأعلى درجات الخصوصية.",
+          "**التشغيل المحلي بالكامل.** يصف التوثيق Ollama وOpen WebUI وLocalAI كمزوّدين يُستضافون ذاتيًا، لكن دليله لسؤال Assist يسمّي تكاملات محادثة من OpenAI وGoogle وAnthropic، لذا لا يوثّق هناك إعداد محلي من البداية إلى النهاية.",
           "**إصدار Home Assistant.** لا يذكر المستودع حدًّا أدنى للإصدار.",
-          "**ترخيص Glimpse-v1.** لا يذكر الموقع ترخيصًا للنموذج ولا يقدّم أرقامًا للعتاد."
+          "**متطلبات عتاد Glimpse-v1.** يذكر المطوّر أحجام التنزيل دون أي متطلب لذاكرة RAM أو VRAM، وتتضمن شروط Gemma قيود استخدام ينبغي قراءتها."
         ]
       },
       "vsAlternatives": {
@@ -2342,6 +2844,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "المنصات": "Mac وWindows وLinux",
             "السعر / الترخيص": "مجاني / MIT",
             "الفرق الأساسي": "مشغّل نماذج محلي يمكن لـ LLM Vision استخدامه كمزوّد"
+          },
+          {
+            "التطبيق": "[Frigate](/ar/smart-home/frigate-nvr-home-assistant-setup)",
+            "المنصات": "Linux (Docker)",
+            "السعر / الترخيص": "مجاني / MIT",
+            "الفرق الأساسي": "مسجّل فيديو شبكي بملخصات أحداث ووصف للأجسام بالذكاء الاصطناعي التوليدي خاص به"
           }
         ],
         "note": "تحقق من السعر والترخيص والمنصات الحالية لكل تطبيق في صفحته الخاصة قبل الاختيار."
@@ -2361,23 +2869,44 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "أين أجد المساعدة أو أبلّغ عن خطأ؟",
             "a": "يربط الموقع بـ GitHub Discussions وخادم Discord وموضوع في مجتمع Home Assistant، ويذكر [hello@llmvision.org](mailto:hello@llmvision.org) للتواصل. أما رابط \"Report a bug\" فيشير إلى مستودع بطاقة لوحة التحكم المنفصل وليس إلى المستودع الرئيسي."
+          },
+          {
+            "q": "هل LLM Vision تطبيق كاميرا لهاتفي؟",
+            "a": "لا. إنه تكامل يعمل داخل Home Assistant ويستخدم الكاميرات التي يستطيع Home Assistant عرضها أصلًا. وتصل النتائج إلى الهاتف كإشعارات عبر تطبيق Home Assistant."
+          },
+          {
+            "q": "أي نموذج محلي أستخدم مع LLM Vision؟",
+            "a": "يقول التوثيق إنه يعمل على أفضل وجه مع Glimpse-v1 عبر Ollama، ويوصي أيضًا بـ gemma3:12b للاستضافة الذاتية ضمن 12 GB من ذاكرة VRAM. ولا يدعم Glimpse-v1 سوى الإنجليزية. ولم تقارن PromptQuorum بين النماذج."
+          },
+          {
+            "q": "هل يستطيع LLM Vision فتح الأبواب أو العمل كنظام أمان؟",
+            "a": "يقول التوثيق ألا يُستخدم لفتح الأبواب تلقائيًا أو لإجراءات حساسة مماثلة، وتقول بطاقة Glimpse-v1 ألا يكون الإشارة الوحيدة للاستجابة للطوارئ. وقد تصف النماذج البصرية أشياء غير موجودة."
+          },
+          {
+            "q": "هل يمكنني أن أسأل Home Assistant عمّا حدث عند الباب الأمامي؟",
+            "a": "نعم، إذا كانت الأحداث محفوظة في الجدول الزمني، وكان تكامل محادثة مربوطًا بـ Assist، وأضفت النص البرمجي القصير من التوثيق الذي يعيد الأحداث. والأمثلة الموثّقة تكاملات سحابية."
           }
         ]
       },
       "verdict": {
         "id": "verdict",
         "title": "الخلاصة",
-        "content": "يحوّل LLM Vision صور كاميرات Home Assistant ومقاطع الفيديو وأحداث Frigate إلى نص عبر نموذج بصري تختاره، وهو مجاني بترخيص Apache-2.0، وقد حُدّث مستودعه في 17 سبتمبر 2026. في المقابل، لا يأتي بنموذج خاص، وتتلقى المزوّدات السحابية إطاراتك، ولم يُذكر حد أدنى لإصدار Home Assistant ولا متطلب للعتاد، والدقة والسرعة لم تُختبرا. يناسب مالكي Home Assistant القادرين على تشغيل Ollama أو Open WebUI أو LocalAI بأنفسهم؛ ومن يرسل الإطارات إلى مزوّد سحابي ينبغي أن يقرأ شروط ذلك المزوّد أولًا."
+        "content": "يحوّل LLM Vision صور كاميرات Home Assistant ومقاطع الفيديو وأحداث Frigate إلى نص عبر نموذج بصري تختاره، وهو مجاني بترخيص Apache-2.0، وقد تلقى فرع تجريبي للإصدار 1.7.3 تعديلات في 12 نوفمبر 2026. في المقابل، لا يأتي بنموذج خاص، وتتلقى المزوّدات السحابية إطاراتك، ولم يُذكر حد أدنى لإصدار Home Assistant ولا متطلب للعتاد، ونموذج المطوّر Glimpse-v1 يعمل بالإنجليزية فقط، والدقة والسرعة لم تُختبرا. يناسب مالكي Home Assistant القادرين على تشغيل Ollama أو Open WebUI أو LocalAI بأنفسهم؛ ومن يرسل الإطارات إلى مزوّد سحابي ينبغي أن يقرأ شروط ذلك المزوّد أولًا."
       },
       "sources": {
         "id": "sources",
         "title": "المصادر",
         "items": [
-          "[موقع LLM Vision](https://llmvision.org) — الميزات والمزوّدون والخصوصية وملاحظات التثبيت، جرى الاطلاع عليه في 1 نوفمبر 2026.",
-          "[صفحة Glimpse-v1](https://llmvision.org/glimpse/) — وصف النموذج وتوفره، جرى الاطلاع عليها في 1 نوفمبر 2026.",
-          "[LLM Vision على GitHub](https://github.com/valentinfrlch/ha-llmvision) — README والترخيص وملف manifest وسجل التعديلات، جرى الاطلاع عليها في 1 نوفمبر 2026.",
-          "[إصدار GitHub v1.7.2](https://github.com/valentinfrlch/ha-llmvision/releases/tag/v1.7.2) — إصدار 3 سبتمبر 2026، جرى الاطلاع عليه في 1 نوفمبر 2026.",
-          "[سياسة الخصوصية](https://github.com/valentinfrlch/ha-llmvision/blob/main/PRIVACY.md) — القياس عن بُعد ومعالجة البيانات، سارية من 15 فبراير 2026، جرى الاطلاع عليها في 1 نوفمبر 2026."
+          "[موقع LLM Vision](https://llmvision.org) — الميزات والمزوّدون والخصوصية وملاحظات التثبيت، جرى الاطلاع عليه في 18 ديسمبر 2026.",
+          "[صفحة Glimpse-v1](https://llmvision.org/glimpse/) — وصف النموذج وتوفره، جرى الاطلاع عليها في 18 ديسمبر 2026.",
+          "[LLM Vision على GitHub](https://github.com/valentinfrlch/ha-llmvision) — README والترخيص وملف manifest وسجل التعديلات، جرى الاطلاع عليها في 18 ديسمبر 2026.",
+          "[إصدار GitHub v1.7.2](https://github.com/valentinfrlch/ha-llmvision/releases/tag/v1.7.2) — إصدار 3 سبتمبر 2026، جرى الاطلاع عليه في 18 ديسمبر 2026.",
+          "[سياسة الخصوصية](https://github.com/valentinfrlch/ha-llmvision/blob/main/PRIVACY.md) — القياس عن بُعد ومعالجة البيانات، سارية من 15 فبراير 2026، جرى الاطلاع عليها في 18 ديسمبر 2026.",
+          "[توثيق LLM Vision](https://llm-vision.gitbook.io/getting-started) — المخطط والمزوّدون والإعدادات والنماذج الموصى بها، جرى الاطلاع عليه في 18 ديسمبر 2026.",
+          "[بطاقة نموذج Glimpse-v1](https://huggingface.co/llmvision/glimpse-v1) — الترخيص والاستخدام المقصود والقيود، جرى الاطلاع عليها في 18 ديسمبر 2026.",
+          "[Glimpse-v1 في مكتبة Ollama](https://ollama.com/llmvision/glimpse-v1) — أحجام التنزيل والقيود المعروفة، جرى الاطلاع عليها في 18 ديسمبر 2026.",
+          "[إصدار GitHub التمهيدي v1.7.3-beta.1](https://github.com/valentinfrlch/ha-llmvision/releases/tag/v1.7.3-beta.1) — إصدار تمهيدي بتاريخ 6 نوفمبر 2026، جرى الاطلاع عليه في 18 ديسمبر 2026.",
+          "[توثيق Frigate: review summaries](https://docs.frigate.video/configuration/genai/genai_review/) و[Frigate على GitHub](https://github.com/blakeblackshear/frigate) — الذكاء الاصطناعي التوليدي المدمج وترخيص MIT، جرى الاطلاع عليهما في 18 ديسمبر 2026."
         ]
       },
       "relatedReading": {
@@ -2386,7 +2915,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "[مراجعة Home Assistant Assist](/ar/power-local-llm/home-assistant-assist-review) — المساعد الصوتي المدمج في Home Assistant مع وكلاء Ollama وOpenAI.",
           "[مراجعة Ollama](/ar/power-local-llm/ollama-review) — مشغّل النماذج المحلي الذي يمكن لـ LLM Vision استخدامه كمزوّد.",
-          "[دليل برامج LLM المحلية](/ar/directory) — الفهرس الكامل لأدوات الذكاء الاصطناعي المحلية."
+          "[دليل برامج LLM المحلية](/ar/directory) — الفهرس الكامل لأدوات الذكاء الاصطناعي المحلية.",
+          "[إعداد Frigate NVR](/ar/smart-home/frigate-nvr-home-assistant-setup) — الكواشف والمناطق والربط مع Home Assistant للمسجّل الذي تصدر عنه أحداث Frigate.",
+          "[كاميرات أمان بذكاء اصطناعي محلي](/ar/smart-home/local-ai-security-camera) — إبقاء تحليل الكاميرات داخل شبكتك باستخدام Frigate.",
+          "[ربط Ollama مع Home Assistant](/ar/smart-home/home-assistant-ollama-integration) — خادم Ollama الذي يمكن لـ LLM Vision استخدامه كمزوّد محلي."
         ]
       }
     }
@@ -2395,13 +2927,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-11-01",
-    "dateModified": "2026-11-01",
-    "next_refresh_due": "2027-05-01",
+    "dateModified": "2026-12-18",
+    "next_refresh_due": "2027-06-01",
     "theme": "Voice, Speech & Multimodal",
     "heroImage": "/images/llm-vision-review-hero-zh.webp",
     "title": "LLM Vision 评测：用视觉 LLM 分析 Home Assistant 摄像头",
-    "seoTitle": "LLM Vision评测：Home Assistant摄像头分析",
-    "intro": "LLM Vision 是一款免费的 Home Assistant 集成，它把摄像头图像、视频片段和 Frigate 事件发送给多模态语言模型，并返回文字描述，供通知、自动化和事件时间线使用。它本身不做任何 AI 运算：你需要接入一个提供方，既可以是自己硬件上的 Ollama、Open WebUI 或 LocalAI，也可以是云服务。开发者是 Valentin Fröhlich。本评测基于其[官网](https://llmvision.org)、含发布版本和隐私文件的 [GitHub 仓库](https://github.com/valentinfrlch/ha-llmvision)以及官网上关于 Glimpse 模型的页面，核查日期为 2026 年 11 月 1 日；PromptQuorum 没有实际测试该集成。",
+    "seoTitle": "LLM Vision评测：Home Assistant摄像头",
+    "intro": "LLM Vision 是一款免费的 Home Assistant 集成，它把摄像头图像、视频片段和 Frigate 事件发送给多模态语言模型，并返回文字描述，供通知、自动化和事件时间线使用。它本身不做任何 AI 运算：你需要接入一个提供方，既可以是自己硬件上的 Ollama、Open WebUI 或 LocalAI，也可以是云服务。开发者是 Valentin Fröhlich。本评测基于其[官网](https://llmvision.org)、[文档](https://llm-vision.gitbook.io/getting-started)、含发布版本和隐私文件的 [GitHub 仓库](https://github.com/valentinfrlch/ha-llmvision)以及 Glimpse-v1 模型页面；PromptQuorum 没有实际测试该集成。",
     "metaDescription": "LLM Vision 评测：免费的 Home Assistant 集成，用视觉 LLM 描述摄像头图像、视频和 Frigate 事件，可本地或云端运行，Apache-2.0 许可。",
     "twitterDescription": "LLM Vision 评测：用你选择的视觉 LLM 分析 Home Assistant 摄像头，从自有硬件上的 Ollama 到云端 API。资料证实了什么，又留下了哪些疑问。",
     "audience": "拥有摄像头或 Frigate 的 Home Assistant 用户，想了解 LLM Vision 能做什么、需要哪些 AI 提供方、图像会发往哪里，以及哪些说法资料没有证实。",
@@ -2416,13 +2948,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "home assistant ollama 视觉",
       "frigate llm 集成",
       "本地视觉 llm 监控摄像头",
-      "llmvision hacs"
+      "llmvision hacs",
+      "llm camera app",
+      "llmvision"
     ],
     "current_models_mentioned": [
-      "Glimpse-v1"
+      "Glimpse-v1",
+      "gemma3:12b"
     ],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**LLM Vision（1.7.2 版，2026 年 9 月 3 日发布）是一款采用 Apache-2.0 许可的免费 Home Assistant 集成，让具备视觉能力的语言模型描述摄像头图像、视频、实时流和 Frigate 事件。** 它不自带模型：分析在你配置的提供方那里进行。本文所有表述均来自开发者的官网、GitHub 仓库和隐私文件。",
+    "leadAnswerBlock": "**LLM Vision（1.7.2 版）是一款采用 Apache-2.0 许可的免费 Home Assistant 集成，让具备视觉能力的语言模型描述摄像头图像、视频、实时流和 Frigate 事件。** 它不自带模型：你需要接入本地或云端的 AI 提供方。",
     "quickAnswerTop": {
       "zh": {
         "question": "使用 LLM Vision 时，摄像头图像会留在我的网络里吗？",
@@ -2432,7 +2967,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "内置的降采样器会降低图像分辨率，以减少 token 消耗和费用。",
           "结果可通过 Timeline Card 和 Preview Card 显示在仪表板上。"
         ],
-        "updatedDate": "2026-11"
+        "updatedDate": "2026-12"
       }
     },
     "toc": [
@@ -2455,6 +2990,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "资料证实的功能",
         "anchor": "key-features"
+      },
+      {
+        "label": "通知与自动化",
+        "anchor": "notifications-and-automations"
+      },
+      {
+        "label": "推荐的本地模型",
+        "anchor": "local-models"
       },
       {
         "label": "数据流向与隐私",
@@ -2505,7 +3048,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "维护：1.7.2 版于 2026 年 9 月 3 日发布，仓库最近一次更新是 2026 年 9 月 17 日（1.8.0 测试版蓝图），因此不触发“项目停更”警告。",
+          "维护：1.7.2 版（2026 年 9 月 3 日）是最新稳定版；2026 年 11 月 6 日发布了预发布版 1.7.3-beta.1，其分支的提交持续到 2026 年 11 月 12 日，因此不触发“项目停更”警告。",
           "费用：集成免费；云端提供方按查询计费。",
           "AI：不附带任何模型，需自行接入提供方。",
           "隐私：隐私文件称集成不含遥测；画面帧的去向取决于你的提供方，见“数据流向与隐私”。",
@@ -2514,7 +3057,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "本评测基于 llmvision.org、GitHub 仓库及其隐私文件，核查日期为 2026 年 11 月 1 日。PromptQuorum 没有安装、运行或测量该集成，因此速度、检测准确度和描述质量均未评估。"
+            "text": "本评测基于 llmvision.org、文档、GitHub 仓库、隐私文件和 Glimpse-v1 模型页面。PromptQuorum 没有安装、运行或测量该集成，因此速度、检测准确度和描述质量均未评估。"
           }
         ]
       },
@@ -2539,7 +3082,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "选项": "安装",
-            "获取方式": "[GitHub 上的 LLM Vision](https://github.com/valentinfrlch/ha-llmvision)，通过 HACS 添加，然后重启 Home Assistant"
+            "获取方式": "[GitHub 上的 LLM Vision](https://github.com/valentinfrlch/ha-llmvision)，通过 HACS 添加"
           },
           {
             "选项": "设置",
@@ -2574,7 +3117,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "获取方式": "[GitHub 上的 Apache-2.0 许可](https://github.com/valentinfrlch/ha-llmvision)"
           }
         ],
-        "note": "核查的版本：1.7.2（2026 年 9 月 3 日，GitHub）。仓库中的集成清单仍写 1.7.1，官网写 v1.7.0，二者都落后于正式发布。仓库没有给出 Home Assistant 的最低版本，使用 Home Assistant Container 的用户可能需要挂载 /media 文件夹。"
+        "note": "核查的版本：1.7.2（2026 年 9 月 3 日，GitHub）。仓库中的集成清单仍写 1.7.1，官网写 v1.7.0，二者都落后于正式发布。仓库没有给出 Home Assistant 的最低版本，使用 Home Assistant Container 的用户可能需要挂载 /media 文件夹。2026 年 11 月 6 日发布了预发布版 [1.7.3-beta.1](https://github.com/valentinfrlch/ha-llmvision/releases/tag/v1.7.3-beta.1)，它不是稳定版。"
       },
       "gettingStarted": {
         "id": "getting-started",
@@ -2610,24 +3153,59 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "**四个操作。** Images 分析摄像头、图像实体或文件；Videos 从视频文件或 Frigate 事件中提取帧；Streams 从摄像头实体抓取帧；Data 分析图像并更新数字、文本、选择或布尔辅助实体。",
           "**通知。** 摄像头画面和 Frigate 事件近乎实时地被分析，结果可用于通知和自动化。",
-          "**时间线与记忆。** 只有开启“remember”才会保存事件；开启“important”后，事件会被分类，只保留被判定为重要的，并显示为日历实体。记住事件需要 Extended OpenAI Conversation 之类的对话代理。",
+          "**时间线与记忆。** 只有开启“remember”才会保存事件；开启“important”后，事件会被分类，只保留被判定为重要的，并显示为日历实体。通过 Assist 查询这些事件需要对话集成。",
           "**图像管线。** 官网称它会挑选相关帧并为推理优化，降采样器则降低分辨率和 token 消耗。",
-          "**Glimpse-v1。** 开发者自己的 40 亿参数开源视觉语言模型，用于总结家庭安防事件，处于测试阶段，可在 [Hugging Face 和 Ollama 库](https://llmvision.org/glimpse/)获取（`ollama run llmvision/glimpse-v1`）。",
+          "**Glimpse-v1。** 开发者自己的 40 亿参数开源视觉语言模型，用于总结家庭安防事件，处于测试阶段，可在 [Hugging Face 和 Ollama 库](https://llmvision.org/glimpse/)获取。",
           "**语言。** 英语、德语、荷兰语、法语、西班牙语、葡萄牙语、意大利语、波兰语和瑞典语，后续还会增加。"
         ],
         "note": "检测准确度、延迟和描述质量均未测试。"
+      },
+      "automations": {
+        "id": "notifications-and-automations",
+        "title": "基于摄像头事件的通知与自动化",
+        "content": [
+          "**开发者提供官方蓝图 Event Summary，可把摄像头或运动传感器的变化变成带摘要的手机通知。** 蓝图是现成的 Home Assistant 自动化，只需配置，无需自己编写。"
+        ],
+        "items": [
+          "**默认值。** 文档给出的默认值是：冷却时间 10 分钟、录制 5 秒、分析 3 帧、画面宽度 1,280 像素。",
+          "**通知流程。** 先收到一条基础通知，摘要生成后再更新。文档中只有 iOS 显示摄像头实时预览；Android 显示快照。",
+          "**Frigate。** 使用 Frigate 时，还必须安装 Home Assistant 的官方 Frigate 集成。",
+          "**更新。** LLM Vision 更新后请重新导入蓝图，并让集成、Timeline Card 和蓝图保持匹配的版本。",
+          "**费用控制。** 使用付费云端提供方时，冷却时间限制自动化的运行频率，也就限制了计费频率。",
+          "**关键操作。** 文档警告不要用 LLM Vision 自动开锁，或执行类似的关键操作。"
+        ]
+      },
+      "models": {
+        "id": "local-models",
+        "title": "开发者推荐的本地模型",
+        "content": [
+          "**文档称，在本地配置下，LLM Vision 配合通过 Ollama 运行的自家模型 Glimpse-v1 效果最好。** 这些是开发者的推荐，PromptQuorum 没有比较过其中任何一个。"
+        ],
+        "items": [
+          "**Glimpse-v1。** 约 40 亿参数，基于 Google 的 Gemma 3，根据其[模型卡](https://huggingface.co/llmvision/glimpse-v1)以 [Gemma Terms of Use](https://ai.google.dev/gemma/terms) 发布。开发者报告称，在家庭安防任务上其准确度是基础模型的 1.9 倍。",
+          "**下载大小。** [Ollama 库](https://ollama.com/llmvision/glimpse-v1)列出 5.0 GB 版本（Q8_0，硬件条件允许时开发者强烈推荐）和 3.3 GB 的 Q4_K_M 版本，后者标明有中等程度的质量损失。",
+          "**已知限制。** Glimpse-v1 用专用提示词总结单张摄像头图像，不是聊天模型，且只支持英语。开发者指出：开启 LLM Vision 的记忆功能时会产生幻觉（建议关闭记忆），汽车有时被判定为静止，从而输出“no activity”。",
+          "**不可用于识别身份。** 模型卡称它并非为人物识别、生物特征识别、监视可识别身份的人或安全攸关的决策而设计。",
+          "**通用模型。** 文档还推荐自托管使用 gemma3:12b，称其可装入 12 GB 显存，并把 gemma3 和 qwen2.5vl 列为推荐的 Ollama 模型。",
+          "**另一台机器上的 Ollama。** 如果 Home Assistant 和 Ollama 运行在不同机器上，文档要求把 OLLAMA_HOST 设为 0.0.0.0，这会让 Ollama 可从网络访问；请只在可信网络中这样做。"
+        ]
       },
       "privacy": {
         "id": "privacy",
         "title": "数据流向与隐私",
         "content": [
           "**集成只会把图像发送给你配置的提供方，所以图像去向完全取决于这一选择。** 使用自有硬件上的 Ollama、Open WebUI 或 LocalAI 时，分析留在你手里；使用 OpenAI、Anthropic、Google、OpenRouter、AWS、Groq 或 Azure AI 时，画面帧会发往该公司的服务器，并适用其条款。",
-          "隐私文件（2026 年 2 月 15 日生效）称，Home Assistant 集成不含遥测：开发者不会收到使用数据，看不到你配置了哪些提供方，也无法访问你的 Home Assistant 数据。无需账户，只有官网使用 Google Analytics。官网补充说，已分析的事件不会离开你的 Home Assistant 实例，而集成清单将其归类为 cloud polling。"
+          "隐私文件（2026 年 2 月 15 日生效）称，Home Assistant 集成不含遥测：开发者不会收到使用数据，看不到你配置了哪些提供方，也无法访问你的 Home Assistant 数据。无需账户，只有官网使用 Google Analytics。官网补充说，已分析的事件不会离开你的 Home Assistant 实例，而集成清单将其归类为 cloud polling。",
+          "有两项设置会扩大数据的去向。可选的备用提供方会在请求失败时改用第二个提供方重试，因此即使主提供方是本地的，云端备用方也可能收到画面帧。向 Assist 询问已保存的事件需要对话集成：文档称已用 OpenAI Conversation 测试，并表示 Google 和 Anthropic 的集成应该也能用；它们都是云服务，会收到事件标题和摘要。也请检查 Open WebUI 本身：如果它连接了云端模型，发给它的画面帧会继续传到该服务。"
         ],
         "callouts": [
           {
             "type": "note",
             "text": "这些是开发者的声明，不是审计结果，PromptQuorum 也没有检查网络流量。官网关于事件的说法指的是已保存的事件，而不是对提供方的调用。"
+          },
+          {
+            "type": "note",
+            "text": "摄像头会拍到人。对访客、邻居、员工或公共区域进行录像和分析，可能受数据保护和隐私法律限制：请查阅你所在地的规定，相应调整摄像头朝向，并在法律要求时告知相关人员。本文不构成法律建议。"
           }
         ]
       },
@@ -2645,9 +3223,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "我们无法核实的内容",
         "items": [
           "**性能。** 检测准确度、延迟、硬件需求和每次查询的费用均未测试，官网也没有给出硬件要求。",
-          "**完全本地运行。** 官网和 README 都没有说明端到端的本地配置；它们把 Ollama、Open WebUI 和 LocalAI 列为提供方，并建议隐私要求最高时使用本地提供方。",
+          "**完全本地运行。** 文档把 Ollama、Open WebUI 和 LocalAI 作为自托管提供方介绍，但向 Assist 提问的指南列出的是 OpenAI、Google 和 Anthropic 的对话集成，因此其中没有端到端的本地配置说明。",
           "**Home Assistant 版本。** 仓库没有给出最低版本。",
-          "**Glimpse-v1 的许可证。** 官网没有说明该模型的许可证，也没有给出硬件数据。"
+          "**Glimpse-v1 的硬件需求。** 开发者给出了下载大小，但没有 RAM 或显存要求；Gemma 条款包含使用限制，建议阅读。"
         ]
       },
       "vsAlternatives": {
@@ -2672,6 +3250,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "平台": "Mac、Windows、Linux",
             "价格 / 许可证": "免费 / MIT",
             "主要区别": "本地模型运行器，LLM Vision 可将其用作提供方"
+          },
+          {
+            "应用": "[Frigate](/zh/smart-home/frigate-nvr-home-assistant-setup)",
+            "平台": "Linux（Docker）",
+            "价格 / 许可证": "免费 / MIT",
+            "主要区别": "网络视频录像机，自带生成式 AI 事件总结和物体描述功能"
           }
         ],
         "note": "选择之前，请到各应用自己的页面确认当前的价格、许可证和平台。"
@@ -2691,23 +3275,44 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "在哪里获得帮助或报告 bug？",
             "a": "官网链接了 GitHub Discussions、Discord 服务器和 Home Assistant 社区帖子，并列出 [hello@llmvision.org](mailto:hello@llmvision.org) 作为联系方式。“Report a bug”链接指向独立的仪表板卡片仓库，而不是主仓库。"
+          },
+          {
+            "q": "LLM Vision 是手机上的摄像头应用吗？",
+            "a": "不是。它是运行在 Home Assistant 里的集成，使用 Home Assistant 已经能显示的摄像头。结果通过 Home Assistant 应用以通知形式发到手机。"
+          },
+          {
+            "q": "LLM Vision 应该用哪个本地模型？",
+            "a": "文档称它配合通过 Ollama 运行的 Glimpse-v1 效果最好，并推荐自托管时在 12 GB 显存内使用 gemma3:12b。Glimpse-v1 只支持英语。PromptQuorum 没有比较过这些模型。"
+          },
+          {
+            "q": "LLM Vision 能开锁或充当安防系统吗？",
+            "a": "文档建议不要用它自动开锁或执行类似的关键操作，Glimpse-v1 模型卡也说不要把它作为应急响应的唯一信号。视觉模型可能描述出并不存在的东西。"
+          },
+          {
+            "q": "我能问 Home Assistant 门口发生了什么吗？",
+            "a": "可以，前提是事件保存在时间线中、对话集成已连接到 Assist，并添加文档中用于返回事件的简短脚本。文档给出的示例是云端集成。"
           }
         ]
       },
       "verdict": {
         "id": "verdict",
         "title": "结论",
-        "content": "LLM Vision 通过你选择的视觉模型，把 Home Assistant 的摄像头图像、视频和 Frigate 事件转成文字，采用 Apache-2.0 许可免费使用，仓库在 2026 年 9 月 17 日有更新。但它不自带模型，云端提供方会收到你的画面帧，没有给出 Home Assistant 最低版本或硬件要求，准确度和速度也未经测试。它适合能自己运行 Ollama、Open WebUI 或 LocalAI 的 Home Assistant 用户；如果要把画面帧发给云端提供方，请先阅读该提供方的条款。"
+        "content": "LLM Vision 通过你选择的视觉模型，把 Home Assistant 的摄像头图像、视频和 Frigate 事件转成文字，采用 Apache-2.0 许可免费使用，1.7.3 测试版分支在 2026 年 11 月 12 日有提交。但它不自带模型，云端提供方会收到你的画面帧，没有给出 Home Assistant 最低版本或硬件要求，开发者自家的 Glimpse-v1 只支持英语，准确度和速度也未经测试。它适合能自己运行 Ollama、Open WebUI 或 LocalAI 的 Home Assistant 用户；如果要把画面帧发给云端提供方，请先阅读该提供方的条款。"
       },
       "sources": {
         "id": "sources",
         "title": "资料来源",
         "items": [
-          "[LLM Vision 官网](https://llmvision.org) — 功能、提供方、隐私和安装说明，核查日期 2026 年 11 月 1 日。",
-          "[Glimpse-v1 页面](https://llmvision.org/glimpse/) — 模型说明和可用性，核查日期 2026 年 11 月 1 日。",
-          "[GitHub 上的 LLM Vision](https://github.com/valentinfrlch/ha-llmvision) — README、许可证、清单和提交记录，核查日期 2026 年 11 月 1 日。",
-          "[GitHub 发布 v1.7.2](https://github.com/valentinfrlch/ha-llmvision/releases/tag/v1.7.2) — 2026 年 9 月 3 日的发布，核查日期 2026 年 11 月 1 日。",
-          "[隐私政策](https://github.com/valentinfrlch/ha-llmvision/blob/main/PRIVACY.md) — 遥测和数据处理，2026 年 2 月 15 日生效，核查日期 2026 年 11 月 1 日。"
+          "[LLM Vision 官网](https://llmvision.org) — 功能、提供方、隐私和安装说明，核查日期 2026 年 12 月 18 日。",
+          "[Glimpse-v1 页面](https://llmvision.org/glimpse/) — 模型说明和可用性，核查日期 2026 年 12 月 18 日。",
+          "[GitHub 上的 LLM Vision](https://github.com/valentinfrlch/ha-llmvision) — README、许可证、清单和提交记录，核查日期 2026 年 12 月 18 日。",
+          "[GitHub 发布 v1.7.2](https://github.com/valentinfrlch/ha-llmvision/releases/tag/v1.7.2) — 2026 年 9 月 3 日的发布，核查日期 2026 年 12 月 18 日。",
+          "[隐私政策](https://github.com/valentinfrlch/ha-llmvision/blob/main/PRIVACY.md) — 遥测和数据处理，2026 年 2 月 15 日生效，核查日期 2026 年 12 月 18 日。",
+          "[LLM Vision 文档](https://llm-vision.gitbook.io/getting-started) — 蓝图、提供方、设置和推荐模型，核查日期 2026 年 12 月 18 日。",
+          "[Glimpse-v1 模型卡](https://huggingface.co/llmvision/glimpse-v1) — 许可证、预期用途和限制，核查日期 2026 年 12 月 18 日。",
+          "[Ollama 库中的 Glimpse-v1](https://ollama.com/llmvision/glimpse-v1) — 下载大小和已知限制，核查日期 2026 年 12 月 18 日。",
+          "[GitHub 预发布版 v1.7.3-beta.1](https://github.com/valentinfrlch/ha-llmvision/releases/tag/v1.7.3-beta.1) — 2026 年 11 月 6 日的预发布，核查日期 2026 年 12 月 18 日。",
+          "[Frigate 社区中文文档：核查总结](https://docs.frigate-cn.video/configuration/genai/genai_review) 和 [GitHub 上的 Frigate](https://github.com/blakeblackshear/frigate) — 内置生成式 AI 与 MIT 许可，核查日期 2026 年 12 月 18 日。"
         ]
       },
       "relatedReading": {
@@ -2716,7 +3321,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "[Home Assistant Assist 评测](/zh/power-local-llm/home-assistant-assist-review) — Home Assistant 内置的语音助手，支持 Ollama 和 OpenAI 代理。",
           "[Ollama 评测](/zh/power-local-llm/ollama-review) — LLM Vision 可用作提供方的本地模型运行器。",
-          "[本地 LLM 软件目录](/zh/directory) — 本地 AI 工具的完整目录。"
+          "[本地 LLM 软件目录](/zh/directory) — 本地 AI 工具的完整目录。",
+          "[Frigate NVR 设置](/zh/smart-home/frigate-nvr-home-assistant-setup) — 产生 Frigate 事件的录像机的检测器、区域和 Home Assistant 连接。",
+          "[本地 AI 安防摄像头](/zh/smart-home/local-ai-security-camera) — 用 Frigate 让摄像头分析留在自己的网络里。",
+          "[将 Ollama 接入 Home Assistant](/zh/smart-home/home-assistant-ollama-integration) — LLM Vision 可用作本地提供方的 Ollama 服务器。"
         ]
       }
     }
@@ -2725,13 +3333,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-11-01",
-    "dateModified": "2026-11-01",
-    "next_refresh_due": "2027-05-01",
+    "dateModified": "2026-12-18",
+    "next_refresh_due": "2027-06-01",
     "theme": "Voice, Speech & Multimodal",
     "heroImage": "/images/llm-vision-review-hero-ko.webp",
     "title": "LLM Vision 리뷰: 비전 LLM으로 Home Assistant 카메라 분석",
     "seoTitle": "LLM Vision 리뷰: Home Assistant 카메라 분석",
-    "intro": "LLM Vision은 카메라 이미지, 영상 클립, Frigate 이벤트를 멀티모달 언어 모델에 보내고, 알림·자동화·이벤트 타임라인에서 쓸 수 있는 텍스트 설명을 돌려주는 무료 Home Assistant 통합입니다. AI 작업은 직접 하지 않으며, 자신의 하드웨어에서 돌리는 Ollama, Open WebUI, LocalAI 또는 클라우드 서비스 중 하나를 제공업체로 연결해야 합니다. 개발자는 Valentin Fröhlich입니다. 이 리뷰는 [공식 웹사이트](https://llmvision.org), 릴리스와 개인정보 파일이 있는 [GitHub 저장소](https://github.com/valentinfrlch/ha-llmvision), 사이트의 Glimpse 모델 페이지를 바탕으로 2026년 11월 1일에 확인한 내용이며, PromptQuorum은 직접 사용해 테스트하지 않았습니다.",
+    "intro": "LLM Vision은 카메라 이미지, 영상 클립, Frigate 이벤트를 멀티모달 언어 모델에 보내고, 알림·자동화·이벤트 타임라인에서 쓸 수 있는 텍스트 설명을 돌려주는 무료 Home Assistant 통합입니다. AI 작업은 직접 하지 않으며, 자신의 하드웨어에서 돌리는 Ollama, Open WebUI, LocalAI 또는 클라우드 서비스 중 하나를 제공업체로 연결해야 합니다. 개발자는 Valentin Fröhlich입니다. 이 리뷰는 [공식 웹사이트](https://llmvision.org), [문서](https://llm-vision.gitbook.io/getting-started), 릴리스와 개인정보 파일이 있는 [GitHub 저장소](https://github.com/valentinfrlch/ha-llmvision), Glimpse-v1 모델 페이지를 바탕으로 하며, PromptQuorum은 직접 사용해 테스트하지 않았습니다.",
     "metaDescription": "LLM Vision 리뷰: 카메라 이미지·영상·Frigate 이벤트를 비전 LLM으로 설명하는 무료 Home Assistant 통합. 로컬·클라우드 모두 가능, Apache-2.0.",
     "twitterDescription": "LLM Vision 리뷰: 내 하드웨어의 Ollama부터 클라우드 API까지, 원하는 비전 LLM으로 Home Assistant 카메라를 분석합니다. 출처가 확인한 내용과 남겨 둔 부분.",
     "audience": "카메라나 Frigate를 쓰는 Home Assistant 사용자 중 LLM Vision이 하는 일, 필요한 AI 제공업체, 이미지가 가는 곳, 출처가 확인하지 못한 주장을 알고 싶은 분.",
@@ -2746,13 +3354,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "home assistant ollama 비전",
       "frigate llm 통합",
       "로컬 비전 llm 보안 카메라",
-      "llmvision hacs"
+      "llmvision hacs",
+      "llm camera app",
+      "llmvision"
     ],
     "current_models_mentioned": [
-      "Glimpse-v1"
+      "Glimpse-v1",
+      "gemma3:12b"
     ],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**LLM Vision(버전 1.7.2, 2026년 9월 3일 출시)은 Apache-2.0 라이선스의 무료 Home Assistant 통합으로, 이미지를 이해하는 언어 모델이 카메라 이미지, 영상, 라이브 스트림, Frigate 이벤트를 설명하게 합니다.** 모델은 포함되어 있지 않으며, 분석은 사용자가 설정한 제공업체에서 이루어집니다. 아래 모든 내용은 개발자의 사이트, GitHub 저장소, 개인정보 파일에 근거합니다.",
+    "leadAnswerBlock": "**LLM Vision(버전 1.7.2)은 이미지를 이해하는 언어 모델이 카메라 이미지, 영상, 라이브 스트림, Frigate 이벤트를 설명하게 하는 Apache-2.0 라이선스의 무료 Home Assistant 통합입니다.** 모델은 포함되어 있지 않으며, 로컬 또는 클라우드 AI 제공업체를 연결합니다.",
     "quickAnswerTop": {
       "ko": {
         "question": "LLM Vision을 쓰면 카메라 이미지가 내 네트워크 안에 머무나요?",
@@ -2762,7 +3373,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "내장 다운스케일러가 이미지 해상도를 낮춰 토큰 사용량과 비용을 줄입니다.",
           "결과는 Timeline Card와 Preview Card로 대시보드에 표시할 수 있습니다."
         ],
-        "updatedDate": "2026-11"
+        "updatedDate": "2026-12"
       }
     },
     "toc": [
@@ -2785,6 +3396,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "출처로 확인된 기능",
         "anchor": "key-features"
+      },
+      {
+        "label": "알림과 자동화",
+        "anchor": "notifications-and-automations"
+      },
+      {
+        "label": "권장 로컬 모델",
+        "anchor": "local-models"
       },
       {
         "label": "데이터 흐름과 개인정보",
@@ -2835,7 +3454,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "유지보수: 버전 1.7.2는 2026년 9월 3일에 출시되었고 저장소는 2026년 9월 17일에 1.8.0 베타 블루프린트로 마지막 갱신되었으므로 방치 프로젝트 경고는 해당되지 않습니다.",
+          "유지보수: 버전 1.7.2(2026년 9월 3일)가 최신 안정 버전입니다. 2026년 11월 6일에 사전 릴리스 1.7.3-beta.1이 나왔고 해당 브랜치에는 2026년 11월 12일까지 커밋이 있었으므로 방치 프로젝트 경고는 해당되지 않습니다.",
           "비용: 통합은 무료이며, 클라우드 제공업체는 쿼리당 요금을 받습니다.",
           "AI: 모델은 포함되지 않으며 원하는 제공업체를 연결합니다.",
           "개인정보: 개인정보 파일은 통합에 텔레메트리가 없다고 밝힙니다. 프레임이 가는 곳은 제공업체에 따라 달라집니다(데이터 흐름과 개인정보 참조).",
@@ -2844,7 +3463,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "이 리뷰는 llmvision.org, GitHub 저장소와 개인정보 파일을 바탕으로 2026년 11월 1일에 확인한 내용입니다. PromptQuorum은 통합을 설치·실행·측정하지 않았으므로 속도, 탐지 정확도, 설명 품질은 평가하지 않았습니다."
+            "text": "이 리뷰는 llmvision.org, 문서, GitHub 저장소, 개인정보 파일, Glimpse-v1 모델 페이지를 바탕으로 합니다. PromptQuorum은 통합을 설치·실행·측정하지 않았으므로 속도, 탐지 정확도, 설명 품질은 평가하지 않았습니다."
           }
         ]
       },
@@ -2869,7 +3488,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "항목": "설치",
-            "구하는 방법": "[GitHub의 LLM Vision](https://github.com/valentinfrlch/ha-llmvision)을 HACS로 추가한 뒤 Home Assistant 재시작"
+            "구하는 방법": "[GitHub의 LLM Vision](https://github.com/valentinfrlch/ha-llmvision)을 HACS로 추가"
           },
           {
             "항목": "설정",
@@ -2904,7 +3523,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "구하는 방법": "[GitHub의 Apache-2.0 라이선스](https://github.com/valentinfrlch/ha-llmvision)"
           }
         ],
-        "note": "확인한 버전: 1.7.2(2026년 9월 3일, GitHub). 저장소의 통합 매니페스트는 아직 1.7.1, 웹사이트는 v1.7.0으로 표기해 둘 다 릴리스보다 뒤처져 있습니다. 저장소에는 Home Assistant 최소 버전이 명시되어 있지 않으며, Home Assistant Container 사용자는 /media 폴더를 마운트해야 할 수 있습니다."
+        "note": "확인한 버전: 1.7.2(2026년 9월 3일, GitHub). 저장소의 통합 매니페스트는 아직 1.7.1, 웹사이트는 v1.7.0으로 표기해 둘 다 릴리스보다 뒤처져 있습니다. 저장소에는 Home Assistant 최소 버전이 명시되어 있지 않으며, Home Assistant Container 사용자는 /media 폴더를 마운트해야 할 수 있습니다. 2026년 11월 6일에는 사전 릴리스 [1.7.3-beta.1](https://github.com/valentinfrlch/ha-llmvision/releases/tag/v1.7.3-beta.1)이 게시되었으며, 안정 버전은 아닙니다."
       },
       "gettingStarted": {
         "id": "getting-started",
@@ -2940,24 +3559,59 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "**네 가지 액션.** Images는 카메라, 이미지 엔티티, 파일을 분석하고, Videos는 영상 파일이나 Frigate 이벤트에서 프레임을 추출하며, Streams는 카메라 엔티티에서 프레임을 캡처하고, Data는 이미지를 분석해 숫자·텍스트·선택·불리언 헬퍼를 갱신합니다.",
           "**알림.** 카메라 영상과 Frigate 이벤트를 거의 실시간으로 분석하며, 결과를 알림과 자동화에 쓸 수 있습니다.",
-          "**타임라인과 메모리.** \"remember\"를 켠 경우에만 이벤트가 저장됩니다. \"important\"를 켜면 이벤트가 분류되어 중요하다고 판단된 것만 보관되고 캘린더 엔티티로 표시됩니다. 이벤트를 기억하려면 Extended OpenAI Conversation 같은 대화 에이전트가 필요합니다.",
+          "**타임라인과 메모리.** \"remember\"를 켠 경우에만 이벤트가 저장됩니다. \"important\"를 켜면 이벤트가 분류되어 중요하다고 판단된 것만 보관되고 캘린더 엔티티로 표시됩니다. Assist로 이벤트를 물어보려면 대화 통합이 필요합니다.",
           "**이미지 파이프라인.** 사이트에 따르면 관련 프레임을 골라 추론에 맞게 최적화하며, 다운스케일러가 해상도와 토큰 사용량을 줄입니다.",
-          "**Glimpse-v1.** 가정 보안 이벤트를 요약하는 개발자의 40억 매개변수 오픈 비전-언어 모델(베타)로, [Hugging Face와 Ollama 라이브러리](https://llmvision.org/glimpse/)에서 받을 수 있습니다(`ollama run llmvision/glimpse-v1`).",
+          "**Glimpse-v1.** 가정 보안 이벤트를 요약하는 개발자의 40억 매개변수 오픈 비전-언어 모델(베타)로, [Hugging Face와 Ollama 라이브러리](https://llmvision.org/glimpse/)에서 받을 수 있습니다.",
           "**언어.** 영어, 독일어, 네덜란드어, 프랑스어, 스페인어, 포르투갈어, 이탈리아어, 폴란드어, 스웨덴어를 지원하며 계속 추가됩니다."
         ],
         "note": "탐지 정확도, 지연 시간, 설명 품질은 테스트하지 않았습니다."
+      },
+      "automations": {
+        "id": "notifications-and-automations",
+        "title": "카메라 이벤트로 만드는 알림과 자동화",
+        "content": [
+          "**개발자는 카메라나 동작 센서의 변화를 요약이 담긴 휴대전화 알림으로 바꾸는 공식 블루프린트 Event Summary를 제공합니다.** 블루프린트는 직접 작성하는 대신 설정해서 쓰는 완성된 Home Assistant 자동화입니다."
+        ],
+        "items": [
+          "**기본값.** 문서의 기본값은 대기 시간(cooldown) 10분, 녹화 5초, 분석 프레임 3개, 프레임 너비 1,280픽셀입니다.",
+          "**알림 흐름.** 먼저 기본 알림이 오고 요약이 준비되면 갱신됩니다. 문서상 카메라 라이브 미리보기는 iOS에서만 제공되며 Android는 스냅샷을 보여 줍니다.",
+          "**Frigate.** Frigate를 쓰려면 Home Assistant용 공식 Frigate 통합도 설치해야 합니다.",
+          "**업데이트.** LLM Vision을 업데이트한 뒤에는 블루프린트를 다시 가져오고, 통합, Timeline Card, 블루프린트의 버전을 맞춰 두십시오.",
+          "**비용 관리.** 유료 클라우드 제공업체를 쓰면 대기 시간이 자동화 실행 빈도, 즉 과금 빈도를 제한합니다.",
+          "**중요한 동작.** 문서는 LLM Vision으로 문을 자동으로 열거나 이와 비슷하게 중요한 동작에 사용하지 말라고 경고합니다."
+        ]
+      },
+      "models": {
+        "id": "local-models",
+        "title": "개발자가 권장하는 로컬 모델",
+        "content": [
+          "**문서에 따르면 로컬 구성에서 LLM Vision은 Ollama로 실행하는 개발자의 Glimpse-v1과 가장 잘 작동합니다.** 이는 개발자의 권장 사항이며 PromptQuorum은 어떤 모델도 비교하지 않았습니다."
+        ],
+        "items": [
+          "**Glimpse-v1.** 약 40억 매개변수로 Google의 Gemma 3를 기반으로 하며, [모델 카드](https://huggingface.co/llmvision/glimpse-v1)에 따르면 [Gemma Terms of Use](https://ai.google.dev/gemma/terms)에 따라 공개되었습니다. 개발자는 가정 보안 작업에서 기본 모델의 1.9배 정확도를 보고합니다.",
+          "**다운로드 크기.** [Ollama 라이브러리](https://ollama.com/llmvision/glimpse-v1)에는 5.0 GB 버전(Q8_0, 하드웨어가 감당하면 개발자가 강력히 권장)과 중간 수준의 품질 손실이 있다고 적힌 3.3 GB Q4_K_M 버전이 있습니다.",
+          "**알려진 한계.** Glimpse-v1은 전용 프롬프트로 카메라 이미지 한 장을 요약하는 모델이며 채팅 모델이 아니고 영어만 지원합니다. 개발자는 LLM Vision의 메모리를 켜면 환각이 생기고(권장: 메모리 끄기), 자동차가 정지 상태로 판단되어 \"no activity\"가 나올 수 있다고 밝힙니다.",
+          "**신원 식별용이 아닙니다.** 모델 카드는 사람 식별, 생체 인식, 식별 가능한 사람의 감시, 안전에 중대한 판단을 위해 설계되지 않았다고 밝힙니다.",
+          "**범용 모델.** 문서는 자체 호스팅용으로 gemma3:12b도 권장하며 12 GB VRAM에 들어간다고 말하고, 권장 Ollama 모델로 gemma3와 qwen2.5vl을 듭니다.",
+          "**다른 기기의 Ollama.** Home Assistant와 Ollama가 서로 다른 기기에서 실행되면 문서는 OLLAMA_HOST를 0.0.0.0으로 설정하라고 합니다. 이렇게 하면 네트워크에서 Ollama에 접속할 수 있으므로 신뢰하는 네트워크에서만 하십시오."
+        ]
       },
       "privacy": {
         "id": "privacy",
         "title": "데이터 흐름과 개인정보",
         "content": [
           "**통합은 설정한 제공업체로만 이미지를 보내므로, 이미지가 가는 곳은 전적으로 그 선택에 달려 있습니다.** 내 하드웨어의 Ollama, Open WebUI, LocalAI라면 분석이 내부에 머물고, OpenAI, Anthropic, Google, OpenRouter, AWS, Groq, Azure AI라면 프레임이 해당 회사의 서버로 전송되어 그 회사의 약관이 적용됩니다.",
-          "개인정보 파일(2026년 2월 15일 시행)은 Home Assistant 통합에 텔레메트리가 없다고 밝힙니다. 개발자는 사용 데이터를 받지 않고, 어떤 제공업체를 설정했는지 볼 수 없으며, Home Assistant 데이터에 접근할 수 없습니다. 계정은 필요 없고 웹사이트만 Google Analytics를 사용합니다. 사이트는 분석된 이벤트가 Home Assistant 인스턴스를 벗어나지 않는다고 덧붙이지만, 통합 매니페스트는 이를 cloud polling으로 분류합니다."
+          "개인정보 파일(2026년 2월 15일 시행)은 Home Assistant 통합에 텔레메트리가 없다고 밝힙니다. 개발자는 사용 데이터를 받지 않고, 어떤 제공업체를 설정했는지 볼 수 없으며, Home Assistant 데이터에 접근할 수 없습니다. 계정은 필요 없고 웹사이트만 Google Analytics를 사용합니다. 사이트는 분석된 이벤트가 Home Assistant 인스턴스를 벗어나지 않는다고 덧붙이지만, 통합 매니페스트는 이를 cloud polling으로 분류합니다.",
+          "데이터가 가는 곳을 넓힐 수 있는 설정이 두 가지 있습니다. 선택 사항인 대체(fallback) 제공업체는 실패한 요청을 두 번째 제공업체로 다시 시도하므로, 주 제공업체가 로컬이어도 클라우드 대체 제공업체가 프레임을 받을 수 있습니다. 저장된 이벤트를 Assist에 물으려면 대화 통합이 필요합니다. 문서는 OpenAI Conversation으로 테스트했다고 밝히며 Google과 Anthropic 통합도 작동할 것이라고 말합니다. 모두 이벤트 제목과 요약을 받게 되는 클라우드 서비스입니다. Open WebUI 자체도 확인하세요. 클라우드 모델에 연결되어 있으면 여기로 보낸 프레임은 해당 서비스로 전달됩니다."
         ],
         "callouts": [
           {
             "type": "note",
             "text": "이는 개발자의 주장이지 감사 결과가 아니며, PromptQuorum은 네트워크 트래픽을 검사하지 않았습니다. 이벤트에 관한 사이트의 설명은 저장된 이벤트를 가리키며 제공업체로의 호출을 가리키지 않습니다."
+          },
+          {
+            "type": "note",
+            "text": "카메라에는 사람이 찍힙니다. 방문자, 이웃, 직원 또는 공공장소의 영상을 녹화하고 분석하는 것은 개인정보 보호 및 사생활 관련 법령에 따라 제한될 수 있습니다. 거주 지역의 규정을 확인하고, 그에 맞게 카메라 방향을 조정하며, 필요한 경우 당사자에게 알리십시오. 이 내용은 법률 자문이 아닙니다."
           }
         ]
       },
@@ -2975,9 +3629,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "확인하지 못한 내용",
         "items": [
           "**성능.** 탐지 정확도, 지연 시간, 하드웨어 요구 사항, 쿼리당 비용은 테스트하지 않았으며 사이트에도 하드웨어 요구 사항이 없습니다.",
-          "**완전한 로컬 운영.** 사이트와 README 모두 처음부터 끝까지 로컬로 구성하는 방법을 설명하지 않습니다. Ollama, Open WebUI, LocalAI를 제공업체로 나열하고 가장 높은 프라이버시를 원하면 로컬 제공업체를 권장합니다.",
+          "**완전한 로컬 운영.** 문서는 Ollama, Open WebUI, LocalAI를 자체 호스팅 제공업체로 설명하지만, Assist에 질문하는 안내에서는 OpenAI, Google, Anthropic의 대화 통합을 들고 있어 처음부터 끝까지 로컬로 구성하는 방법은 거기에 없습니다.",
           "**Home Assistant 버전.** 저장소에는 최소 버전이 명시되어 있지 않습니다.",
-          "**Glimpse-v1 라이선스.** 사이트는 모델의 라이선스를 밝히지 않으며 하드웨어 수치도 제시하지 않습니다."
+          "**Glimpse-v1의 하드웨어 요구 사항.** 개발자는 다운로드 크기는 밝히지만 RAM이나 VRAM 요구 사항은 제시하지 않으며, Gemma 약관에는 읽어 봐야 할 사용 제한이 있습니다."
         ]
       },
       "vsAlternatives": {
@@ -3002,6 +3656,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "플랫폼": "Mac, Windows, Linux",
             "가격 / 라이선스": "무료 / MIT",
             "주요 차이점": "LLM Vision이 제공업체로 쓸 수 있는 로컬 모델 실행기"
+          },
+          {
+            "앱": "[Frigate](/ko/smart-home/frigate-nvr-home-assistant-setup)",
+            "플랫폼": "Linux(Docker)",
+            "가격 / 라이선스": "무료 / MIT",
+            "주요 차이점": "자체 생성형 AI 이벤트 요약과 객체 설명 기능을 갖춘 네트워크 비디오 녹화기"
           }
         ],
         "note": "선택하기 전에 각 앱의 최신 가격, 라이선스, 플랫폼을 해당 앱의 페이지에서 확인하세요."
@@ -3021,23 +3681,44 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "도움을 받거나 버그를 신고하려면 어디로 가나요?",
             "a": "사이트는 GitHub Discussions, Discord 서버, Home Assistant 커뮤니티 글로 연결하며 연락처로 [hello@llmvision.org](mailto:hello@llmvision.org)를 안내합니다. \"Report a bug\" 링크는 메인 저장소가 아니라 별도의 대시보드 카드 저장소를 가리킵니다."
+          },
+          {
+            "q": "LLM Vision은 휴대전화용 카메라 앱인가요?",
+            "a": "아닙니다. Home Assistant 안에서 실행되는 통합이며 Home Assistant가 이미 표시할 수 있는 카메라를 사용합니다. 결과는 Home Assistant 앱의 알림으로 휴대전화에 전달됩니다."
+          },
+          {
+            "q": "LLM Vision에는 어떤 로컬 모델을 써야 하나요?",
+            "a": "문서에 따르면 Ollama로 실행하는 Glimpse-v1과 가장 잘 작동하며, 12 GB VRAM 안에서 자체 호스팅할 때는 gemma3:12b도 권장합니다. Glimpse-v1은 영어만 지원합니다. PromptQuorum은 모델을 비교하지 않았습니다."
+          },
+          {
+            "q": "LLM Vision으로 문을 열거나 보안 시스템으로 쓸 수 있나요?",
+            "a": "문서는 문을 자동으로 열거나 이와 비슷하게 중요한 동작에 쓰지 말라고 하며, Glimpse-v1 모델 카드는 긴급 대응의 유일한 신호로 쓰지 말라고 합니다. 비전 모델은 없는 것을 설명할 수 있습니다."
+          },
+          {
+            "q": "현관에서 무슨 일이 있었는지 Home Assistant에 물을 수 있나요?",
+            "a": "네. 이벤트가 타임라인에 저장되고, 대화 통합이 Assist에 연결되어 있으며, 이벤트를 돌려주는 짧은 스크립트를 문서에서 추가하면 됩니다. 문서의 예시는 클라우드 통합입니다."
           }
         ]
       },
       "verdict": {
         "id": "verdict",
         "title": "결론",
-        "content": "LLM Vision은 선택한 비전 모델로 Home Assistant의 카메라 이미지, 영상, Frigate 이벤트를 텍스트로 바꿔 주고, Apache-2.0 라이선스로 무료이며, 저장소는 2026년 9월 17일에 갱신되었습니다. 반면 자체 모델이 없고, 클라우드 제공업체는 프레임을 받으며, Home Assistant 최소 버전이나 하드웨어 요구 사항이 명시되어 있지 않고, 정확도와 속도는 테스트되지 않았습니다. Ollama, Open WebUI, LocalAI를 직접 운영할 수 있는 Home Assistant 사용자에게 적합하며, 클라우드 제공업체로 프레임을 보내려면 먼저 해당 업체의 약관을 읽어 보세요."
+        "content": "LLM Vision은 선택한 비전 모델로 Home Assistant의 카메라 이미지, 영상, Frigate 이벤트를 텍스트로 바꿔 주고, Apache-2.0 라이선스로 무료이며, 1.7.3 베타 브랜치에는 2026년 11월 12일에 커밋이 있었습니다. 반면 자체 모델이 없고, 클라우드 제공업체는 프레임을 받으며, Home Assistant 최소 버전이나 하드웨어 요구 사항이 명시되어 있지 않고, 개발자의 Glimpse-v1은 영어만 지원하며, 정확도와 속도는 테스트되지 않았습니다. Ollama, Open WebUI, LocalAI를 직접 운영할 수 있는 Home Assistant 사용자에게 적합하며, 클라우드 제공업체로 프레임을 보내려면 먼저 해당 업체의 약관을 읽어 보세요."
       },
       "sources": {
         "id": "sources",
         "title": "출처",
         "items": [
-          "[LLM Vision 웹사이트](https://llmvision.org) — 기능, 제공업체, 개인정보, 설치 안내. 2026년 11월 1일 확인.",
-          "[Glimpse-v1 페이지](https://llmvision.org/glimpse/) — 모델 설명과 제공 여부. 2026년 11월 1일 확인.",
-          "[GitHub의 LLM Vision](https://github.com/valentinfrlch/ha-llmvision) — README, 라이선스, 매니페스트, 커밋. 2026년 11월 1일 확인.",
-          "[GitHub 릴리스 v1.7.2](https://github.com/valentinfrlch/ha-llmvision/releases/tag/v1.7.2) — 2026년 9월 3일 릴리스. 2026년 11월 1일 확인.",
-          "[개인정보 처리방침](https://github.com/valentinfrlch/ha-llmvision/blob/main/PRIVACY.md) — 텔레메트리와 데이터 처리. 2026년 2월 15일 시행, 2026년 11월 1일 확인."
+          "[LLM Vision 웹사이트](https://llmvision.org) — 기능, 제공업체, 개인정보, 설치 안내. 2026년 12월 18일 확인.",
+          "[Glimpse-v1 페이지](https://llmvision.org/glimpse/) — 모델 설명과 제공 여부. 2026년 12월 18일 확인.",
+          "[GitHub의 LLM Vision](https://github.com/valentinfrlch/ha-llmvision) — README, 라이선스, 매니페스트, 커밋. 2026년 12월 18일 확인.",
+          "[GitHub 릴리스 v1.7.2](https://github.com/valentinfrlch/ha-llmvision/releases/tag/v1.7.2) — 2026년 9월 3일 릴리스. 2026년 12월 18일 확인.",
+          "[개인정보 처리방침](https://github.com/valentinfrlch/ha-llmvision/blob/main/PRIVACY.md) — 텔레메트리와 데이터 처리. 2026년 2월 15일 시행, 2026년 12월 18일 확인.",
+          "[LLM Vision 문서](https://llm-vision.gitbook.io/getting-started) — 블루프린트, 제공업체, 설정, 권장 모델. 2026년 12월 18일 확인.",
+          "[Glimpse-v1 모델 카드](https://huggingface.co/llmvision/glimpse-v1) — 라이선스, 용도, 한계. 2026년 12월 18일 확인.",
+          "[Ollama 라이브러리의 Glimpse-v1](https://ollama.com/llmvision/glimpse-v1) — 다운로드 크기와 알려진 한계. 2026년 12월 18일 확인.",
+          "[GitHub 사전 릴리스 v1.7.3-beta.1](https://github.com/valentinfrlch/ha-llmvision/releases/tag/v1.7.3-beta.1) — 2026년 11월 6일 사전 릴리스. 2026년 12월 18일 확인.",
+          "[Frigate 문서: review summaries](https://docs.frigate.video/configuration/genai/genai_review/)와 [GitHub의 Frigate](https://github.com/blakeblackshear/frigate) — 내장 생성형 AI와 MIT 라이선스. 2026년 12월 18일 확인."
         ]
       },
       "relatedReading": {
@@ -3046,7 +3727,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "[Home Assistant Assist 리뷰](/ko/power-local-llm/home-assistant-assist-review) — Ollama와 OpenAI 에이전트를 쓸 수 있는 Home Assistant 내장 음성 비서.",
           "[Ollama 리뷰](/ko/power-local-llm/ollama-review) — LLM Vision이 제공업체로 쓸 수 있는 로컬 모델 실행기.",
-          "[로컬 LLM 소프트웨어 디렉터리](/ko/directory) — 로컬 AI 도구의 전체 카탈로그."
+          "[로컬 LLM 소프트웨어 디렉터리](/ko/directory) — 로컬 AI 도구의 전체 카탈로그.",
+          "[Frigate NVR 설정](/ko/smart-home/frigate-nvr-home-assistant-setup) — Frigate 이벤트를 만드는 녹화기의 감지기, 구역, Home Assistant 연결.",
+          "[로컬 AI 보안 카메라](/ko/smart-home/local-ai-security-camera) — Frigate로 카메라 분석을 내 네트워크 안에 두는 방법.",
+          "[Home Assistant에 Ollama 연결](/ko/smart-home/home-assistant-ollama-integration) — LLM Vision이 로컬 제공업체로 쓸 수 있는 Ollama 서버."
         ]
       }
     }
