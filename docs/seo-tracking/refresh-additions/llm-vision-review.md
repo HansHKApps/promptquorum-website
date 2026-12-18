@@ -489,7 +489,7 @@
 
 ## Removed or replaced lines, with reasons (2026-12-18)
 
-207 removed lines in the diff, read one by one. Line numbers refer to the order in `git diff -U0 ... | grep '^-'` (1-23 EN, 24-47 DE, 48-70 ES, 71-93 FR, 94-116 JA, 117-139 PT, 140-162 AR, 163-185 ZH, 186-207 KO). Each reason below applies to the listed line in that locale.
+256 removed lines in the final article diff against the base, read one by one. 207 came from the first pass and are listed in the table; the other 49 are listed under the table. Line numbers in the table refer to the first-pass list: the order in `git diff -U0 ... | grep '^-'` (1-23 EN, 24-47 DE, 48-70 ES, 71-93 FR, 94-116 JA, 117-139 PT, 140-162 AR, 163-185 ZH, 186-207 KO). Each reason below applies to the listed line in that locale.
 
 | What was removed | EN / DE / ES / FR / JA / PT / AR / ZH / KO lines | Reason |
 |---|---|---|
@@ -513,3 +513,19 @@
 | Directory related-reading link | 23 / 47 / 70 / 93 / 116 / 139 / 162 / 185 / 207 | Not removed: a comma was added because three guide links follow. |
 
 After the risk-check read-through: the install cell in JA, ZH and KO (getIt, row "install") carried "and restart Home Assistant", which the EN cell does not say. The extra clause was removed for locale parity; the restart step stays in "How to get started" in all 9 locales. The privacy paragraph in all 9 locales got one added sentence about an Open WebUI that is itself connected to a cloud model (Open WebUI README: OpenAI-compatible APIs for local and cloud models). The ZH Frigate source link is now labelled as the community Chinese translation (it is listed as such in Frigate's README_CN).
+
+The 49 further removed lines (207 + 49 = 256):
+
+| What was replaced | Count | Reason |
+|---|---|---|
+| File header comment, sources and check date | 1 | Lists the sources now read and the 2026-12-18 re-check. |
+| getIt install cell, JA / ZH / KO | 3 | The restart clause had no EN counterpart. |
+| quickAnswerTop answer, 9 locales | 9 | Kept word for word; exception sentence appended (cloud fallback or forwarding local server). |
+| Cost bullet, 9 locales | 9 | "Charge per query" was too absolute: the documentation lists free tiers for Groq and Google. |
+| Cloud providers table cell, 9 locales | 9 | Same reason. |
+| Four actions item, 9 locales | 9 | Kept; the documented Groq limit (no video or stream analyzers) appended. |
+| Bug-report FAQ answer, 9 locales | 9 | Kept; the README's route for integration bugs (main repository issues) appended. |
+
+Independent review follow-up, other changes: the reference-image transfer with Memory is stated (v1.7.2 providers.py, settings documentation); the model-card limit now reads "without human review"; ZH "open source" corrected to open weights; ES, KO and AR say unlock, not open, doors; "no accounts" is limited to the maker. These edit lines that were new in this refresh or already listed above.
+
+The integrity script (`check:refresh-integrity`) counts removed or replaced text lines its own way and reports 163 for this state (134 before the review follow-up); the 256 above is the raw count of `-` lines in the article diff. Copy overlap: 0.

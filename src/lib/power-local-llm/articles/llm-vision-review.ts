@@ -47,7 +47,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "quickAnswerTop": {
       "en": {
         "question": "Do camera images stay on my network with LLM Vision?",
-        "answer": "Only if you pick a local provider. The integration sends frames to whichever provider you configure: with Ollama, Open WebUI or LocalAI on your own hardware they stay with you, with a cloud provider they go to that company's servers. The privacy file says the integration itself has no telemetry.",
+        "answer": "Only if you pick a local provider. The integration sends frames to whichever provider you configure: with Ollama, Open WebUI or LocalAI on your own hardware they stay with you, with a cloud provider they go to that company's servers. The privacy file says the integration itself has no telemetry. Exceptions: a cloud fallback provider, or a local server that forwards to a cloud model, still sends frames out.",
         "bullets": [
           "Four actions cover the inputs: Images, Videos, Streams and Data, which updates a Home Assistant entity from an image.",
           "A built-in downscaler lowers image resolution to cut token use and cost.",
@@ -135,7 +135,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "Maintenance: version 1.7.2 (3 September 2026) is the latest stable release; the pre-release 1.7.3-beta.1 followed on 6 November 2026 and its branch received commits up to 12 November 2026, so no stale-project warning applies.",
-          "Cost: the integration is free; cloud providers charge per query.",
+          "Cost: the integration is free; cloud providers bill under their own terms (some have free tiers).",
           "AI: no model is bundled, you connect a provider of your choice.",
           "Privacy: the privacy file states that the integration contains no telemetry; where frames go depends on your provider, see Data Flow and Privacy.",
           "Maker: an individual developer, Valentin Fröhlich, who says the project is not endorsed by or associated with any of the listed providers."
@@ -180,7 +180,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Option": "Cloud providers",
-            "How to get it": "OpenAI, Anthropic, Google, OpenRouter, AWS, Groq or Azure AI, billed per query by the provider"
+            "How to get it": "OpenAI, Anthropic, Google, OpenRouter, AWS, Groq or Azure AI, billed under each provider's own terms (some have free tiers)"
           },
           {
             "Option": "Price",
@@ -237,7 +237,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Every item below comes from the maker's site or repository; none has been independently tested.**"
         ],
         "items": [
-          "**Four actions.** Images analyses cameras, image entities or files; Videos extracts frames from a video file or Frigate event; Streams captures frames from camera entities; Data analyses an image and updates a number, text, select or boolean helper.",
+          "**Four actions.** Images analyses cameras, image entities or files; Videos extracts frames from a video file or Frigate event; Streams captures frames from camera entities; Data analyses an image and updates a number, text, select or boolean helper. Groq does not support Videos or Streams.",
           "**Notifications.** Camera feeds and Frigate events are analysed in near real time, and results can feed notifications and automations.",
           "**Timeline and memory.** Events are stored only if \"remember\" is on; with \"important\" they are classified and kept only if judged important, and appear as calendar entities. Asking about them through Assist needs a conversation integration.",
           "**Image pipeline.** The site says it picks relevant frames and optimises them for inference, and a downscaler reduces resolution and token use.",
@@ -271,7 +271,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Glimpse-v1.** About 4 billion parameters, built on Google's Gemma 3 and released under the [Gemma Terms of Use](https://ai.google.dev/gemma/terms) according to its [model card](https://huggingface.co/llmvision/glimpse-v1). The maker reports 1.9 times the accuracy of the base model on its home-security task.",
           "**Download size.** The [Ollama library](https://ollama.com/llmvision/glimpse-v1) lists a 5.0 GB version (Q8_0, which the maker strongly recommends if the hardware can take it) and a 3.3 GB Q4_K_M version with a stated medium quality loss.",
           "**Known limits.** Glimpse-v1 is built to summarise a single camera image with its own prompt, not to chat, and supports English only. The maker lists hallucinations when LLM Vision's memory is on (advice: disable memory) and cars sometimes judged stationary, which gives \"no activity\".",
-          "**Not for identification.** The model card says it is not designed for person identification, biometric recognition, surveillance of identifiable people or safety-critical decisions.",
+          "**Not for identification.** The model card says it is not designed for person identification, biometric recognition, surveillance of identifiable people or safety-critical decisions without human review.",
           "**General models.** The documentation also recommends gemma3:12b for self-hosting, stating that it fits within 12 GB of VRAM, and names gemma3 and qwen2.5vl as recommended Ollama models.",
           "**Ollama on another machine.** If Home Assistant and Ollama run on different machines, the documentation has you set OLLAMA_HOST to 0.0.0.0, which makes Ollama reachable from the network; do this only on a network you trust."
         ]
@@ -281,8 +281,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Data Flow and Privacy",
         "content": [
           "**The integration sends images only to the provider you configure, so where they end up depends entirely on that choice.** With Ollama, Open WebUI or LocalAI on your own hardware the analysis stays with you; with OpenAI, Anthropic, Google, OpenRouter, AWS, Groq or Azure AI the frames travel to that company's servers and fall under its terms.",
-          "The privacy file (effective 15 February 2026) says the Home Assistant integration contains no telemetry: the maker receives no usage data, cannot see which providers you configure and has no access to your Home Assistant data. No accounts are needed, and only the website uses Google Analytics. The site adds that analysed events never leave your Home Assistant instance, while the integration manifest classifies it as cloud polling.",
-          "Two settings can widen where data goes. The optional fallback provider retries a failed request with a second provider, so a cloud fallback can receive frames even when your main provider is local. Asking Assist about remembered events needs a conversation integration: the documentation reports testing with OpenAI Conversation and says Google and Anthropic ones should work, all cloud services that would receive event titles and summaries. Check Open WebUI too: if it is connected to a cloud model, frames sent to it travel on to that service."
+          "The privacy file (effective 15 February 2026) says the Home Assistant integration contains no telemetry: the maker receives no usage data, cannot see which providers you configure and has no access to your Home Assistant data. The maker requires no account, and only the website uses Google Analytics. The site adds that analysed events never leave your Home Assistant instance, while the integration manifest classifies it as cloud polling.",
+          "Two settings can widen where data goes. The optional fallback provider retries a failed request with a second provider, so a cloud fallback can receive frames even when your main provider is local. Asking Assist about remembered events needs a conversation integration: the documentation reports testing with OpenAI Conversation and says Google and Anthropic ones should work, all cloud services that would receive event titles and summaries. Check Open WebUI too: if it is connected to a cloud model, frames sent to it travel on to that service. With Memory (beta) switched on, your stored reference images, which may show people, are sent to the provider with each request that uses it; recognising people can fall under stricter biometric-data rules."
         ],
         "callouts": [
           {
@@ -360,7 +360,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Where do I get help or report a bug?",
-            "a": "The site links GitHub Discussions, a Discord server and a Home Assistant community thread, and lists [hello@llmvision.org](mailto:hello@llmvision.org) for contact. Its \"Report a bug\" link points to the separate dashboard-card repository, not to the main one."
+            "a": "The site links GitHub Discussions, a Discord server and a Home Assistant community thread, and lists [hello@llmvision.org](mailto:hello@llmvision.org) for contact. Its \"Report a bug\" link points to the separate dashboard-card repository, not to the main one. For the integration itself, the README points to the [main repository's issues](https://github.com/valentinfrlch/ha-llmvision/issues)."
           },
           {
             "q": "Is LLM Vision a camera app for my phone?",
@@ -525,7 +525,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "quickAnswerTop": {
       "de": {
         "question": "Bleiben Kamerabilder mit LLM Vision in meinem Netzwerk?",
-        "answer": "Nur wenn Sie einen lokalen Anbieter wählen. Die Integration schickt Einzelbilder an den Anbieter, den Sie einrichten: Bei Ollama, Open WebUI oder LocalAI auf eigener Hardware bleiben sie bei Ihnen, bei einem Cloud-Anbieter gehen sie an dessen Server. Laut Datenschutzdatei enthält die Integration selbst keine Telemetrie.",
+        "answer": "Nur wenn Sie einen lokalen Anbieter wählen. Die Integration schickt Einzelbilder an den Anbieter, den Sie einrichten: Bei Ollama, Open WebUI oder LocalAI auf eigener Hardware bleiben sie bei Ihnen, bei einem Cloud-Anbieter gehen sie an dessen Server. Laut Datenschutzdatei enthält die Integration selbst keine Telemetrie. Ausnahmen: Ein Cloud-Fallback-Anbieter oder ein lokaler Server, der an ein Cloud-Modell weiterleitet, schickt Einzelbilder trotzdem nach außen.",
         "bullets": [
           "Vier Aktionen decken die Eingaben ab: Images, Videos, Streams und Data, das aus einem Bild eine Home-Assistant-Entität aktualisiert.",
           "Ein eingebauter Downscaler verringert die Bildauflösung, um Token-Verbrauch und Kosten zu senken.",
@@ -613,7 +613,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "Pflege: Version 1.7.2 (3. September 2026) ist das neueste stabile Release; am 6. November 2026 folgte die Vorabversion 1.7.3-beta.1, deren Branch bis zum 12. November 2026 Commits erhielt, daher gilt keine Warnung vor einem veralteten Projekt.",
-          "Kosten: Die Integration ist kostenlos; Cloud-Anbieter berechnen pro Anfrage.",
+          "Kosten: Die Integration ist kostenlos; Cloud-Anbieter rechnen nach eigenen Bedingungen ab (teils mit Gratiskontingent).",
           "KI: Es ist kein Modell enthalten, Sie verbinden einen Anbieter Ihrer Wahl.",
           "Datenschutz: Die Datenschutzdatei erklärt, dass die Integration keine Telemetrie enthält; wohin die Bilder gehen, hängt von Ihrem Anbieter ab, siehe Datenfluss und Datenschutz.",
           "Entwickler: eine Einzelperson, Valentin Fröhlich, nach eigener Aussage ohne Billigung durch oder Verbindung zu den genannten Anbietern."
@@ -658,7 +658,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Option": "Cloud-Anbieter",
-            "So erhalten Sie es": "OpenAI, Anthropic, Google, OpenRouter, AWS, Groq oder Azure AI, pro Anfrage vom Anbieter berechnet"
+            "So erhalten Sie es": "OpenAI, Anthropic, Google, OpenRouter, AWS, Groq oder Azure AI, Abrechnung nach den Bedingungen des Anbieters (teils mit Gratiskontingent)"
           },
           {
             "Option": "Preis",
@@ -715,7 +715,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Jeder Punkt unten stammt von der Website oder dem Repository des Entwicklers; keiner wurde unabhängig getestet.**"
         ],
         "items": [
-          "**Vier Aktionen.** Images analysiert Kameras, Bild-Entitäten oder Dateien; Videos entnimmt Einzelbilder aus einer Videodatei oder einem Frigate-Ereignis; Streams erfasst Einzelbilder von Kamera-Entitäten; Data analysiert ein Bild und aktualisiert einen Zahlen-, Text-, Auswahl- oder Boolean-Helfer.",
+          "**Vier Aktionen.** Images analysiert Kameras, Bild-Entitäten oder Dateien; Videos entnimmt Einzelbilder aus einer Videodatei oder einem Frigate-Ereignis; Streams erfasst Einzelbilder von Kamera-Entitäten; Data analysiert ein Bild und aktualisiert einen Zahlen-, Text-, Auswahl- oder Boolean-Helfer. Groq unterstützt Videos und Streams nicht.",
           "**Benachrichtigungen.** Kamerabilder und Frigate-Ereignisse werden nahezu in Echtzeit analysiert, die Ergebnisse können Benachrichtigungen und Automatisierungen speisen.",
           "**Zeitleiste und Gedächtnis.** Ereignisse werden nur gespeichert, wenn „remember“ aktiv ist; mit „important“ werden sie klassifiziert und nur behalten, wenn sie als wichtig gelten, und erscheinen als Kalender-Entitäten. Um über Assist danach zu fragen, braucht es eine Konversations-Integration.",
           "**Bild-Pipeline.** Laut Website wählt sie relevante Einzelbilder aus und optimiert sie für die Inferenz; ein Downscaler senkt Auflösung und Token-Verbrauch.",
@@ -749,7 +749,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Glimpse-v1.** Rund 4 Milliarden Parameter, auf Googles Gemma 3 aufgebaut und laut [Modellkarte](https://huggingface.co/llmvision/glimpse-v1) unter den [Gemma Terms of Use](https://ai.google.dev/gemma/terms) veröffentlicht. Der Entwickler gibt für seine Aufgabe der Haussicherheit die 1,9-fache Genauigkeit des Basismodells an.",
           "**Downloadgröße.** Die [Ollama Library](https://ollama.com/llmvision/glimpse-v1) führt eine 5,0-GB-Version (Q8_0, die der Entwickler nachdrücklich empfiehlt, wenn die Hardware reicht) und eine 3,3-GB-Version in Q4_K_M mit laut Angabe mittlerem Qualitätsverlust.",
           "**Bekannte Grenzen.** Glimpse-v1 fasst ein einzelnes Kamerabild mit eigenem Prompt zusammen, ist kein Chatmodell und versteht nur Englisch. Der Entwickler nennt Halluzinationen bei aktivem Gedächtnis von LLM Vision (Rat: Gedächtnis deaktivieren) und Autos, die manchmal als stehend gewertet werden, was „no activity“ ergibt.",
-          "**Nicht zur Identifizierung.** Laut Modellkarte ist es nicht für Personenidentifikation, biometrische Erkennung, die Überwachung identifizierbarer Personen oder sicherheitskritische Entscheidungen ausgelegt.",
+          "**Nicht zur Identifizierung.** Laut Modellkarte ist es nicht für Personenidentifikation, biometrische Erkennung, die Überwachung identifizierbarer Personen oder sicherheitskritische Entscheidungen ohne menschliche Prüfung ausgelegt.",
           "**Allgemeine Modelle.** Die Dokumentation empfiehlt für den Eigenbetrieb außerdem gemma3:12b, das laut Angabe in 12 GB VRAM passt, und nennt gemma3 und qwen2.5vl als empfohlene Ollama-Modelle.",
           "**Ollama auf einem anderen Rechner.** Laufen Home Assistant und Ollama auf verschiedenen Rechnern, soll laut Dokumentation OLLAMA_HOST auf 0.0.0.0 gesetzt werden. Dadurch ist Ollama im Netzwerk erreichbar; tun Sie das nur in einem Netzwerk, dem Sie vertrauen."
         ]
@@ -759,8 +759,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Datenfluss und Datenschutz",
         "content": [
           "**Die Integration schickt Bilder nur an den Anbieter, den Sie einrichten; wohin sie gelangen, hängt allein von dieser Wahl ab.** Bei Ollama, Open WebUI oder LocalAI auf eigener Hardware bleibt die Analyse bei Ihnen; bei OpenAI, Anthropic, Google, OpenRouter, AWS, Groq oder Azure AI gehen die Einzelbilder an die Server dieses Unternehmens und unterliegen dessen Bedingungen.",
-          "Die Datenschutzdatei (gültig ab 15. Februar 2026) besagt, dass die Home-Assistant-Integration keine Telemetrie enthält: Der Entwickler erhält keine Nutzungsdaten, sieht nicht, welche Anbieter Sie einrichten, und hat keinen Zugriff auf Ihre Home-Assistant-Daten. Konten sind nicht nötig, und nur die Website nutzt Google Analytics. Die Website ergänzt, dass analysierte Ereignisse Ihre Home-Assistant-Instanz nie verlassen, während das Integrations-Manifest sie als Cloud Polling einstuft.",
-          "Zwei Einstellungen können den Kreis der Datenempfänger erweitern. Der optionale Fallback-Anbieter wiederholt eine fehlgeschlagene Anfrage bei einem zweiten Anbieter, sodass ein Cloud-Fallback auch dann Einzelbilder erhalten kann, wenn Ihr Hauptanbieter lokal ist. Um Assist nach gespeicherten Ereignissen zu fragen, braucht es eine Konversations-Integration: Laut Dokumentation wurde mit OpenAI Conversation getestet, Integrationen von Google und Anthropic sollten ebenfalls funktionieren; alle sind Cloud-Dienste, die Ereignistitel und Zusammenfassungen erhalten würden. Prüfen Sie auch Open WebUI selbst: Ist es mit einem Cloud-Modell verbunden, gehen die dorthin gesendeten Einzelbilder an diesen Dienst weiter."
+          "Die Datenschutzdatei (gültig ab 15. Februar 2026) besagt, dass die Home-Assistant-Integration keine Telemetrie enthält: Der Entwickler erhält keine Nutzungsdaten, sieht nicht, welche Anbieter Sie einrichten, und hat keinen Zugriff auf Ihre Home-Assistant-Daten. Beim Entwickler ist kein Konto nötig, und nur die Website nutzt Google Analytics. Die Website ergänzt, dass analysierte Ereignisse Ihre Home-Assistant-Instanz nie verlassen, während das Integrations-Manifest sie als Cloud Polling einstuft.",
+          "Zwei Einstellungen können den Kreis der Datenempfänger erweitern. Der optionale Fallback-Anbieter wiederholt eine fehlgeschlagene Anfrage bei einem zweiten Anbieter, sodass ein Cloud-Fallback auch dann Einzelbilder erhalten kann, wenn Ihr Hauptanbieter lokal ist. Um Assist nach gespeicherten Ereignissen zu fragen, braucht es eine Konversations-Integration: Laut Dokumentation wurde mit OpenAI Conversation getestet, Integrationen von Google und Anthropic sollten ebenfalls funktionieren; alle sind Cloud-Dienste, die Ereignistitel und Zusammenfassungen erhalten würden. Prüfen Sie auch Open WebUI selbst: Ist es mit einem Cloud-Modell verbunden, gehen die dorthin gesendeten Einzelbilder an diesen Dienst weiter. Ist das Gedächtnis (Beta) aktiv, gehen Ihre gespeicherten Referenzbilder, die Personen zeigen können, bei jeder Anfrage, die es nutzt, an den Anbieter; das Wiedererkennen von Personen kann strengeren Regeln für biometrische Daten unterliegen."
         ],
         "callouts": [
           {
@@ -838,7 +838,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Wo bekomme ich Hilfe oder melde einen Fehler?",
-            "a": "Die Website verlinkt GitHub Discussions, einen Discord-Server und einen Beitrag in der Home-Assistant-Community und nennt [hello@llmvision.org](mailto:hello@llmvision.org) als Kontakt. Der Link „Report a bug“ führt zum separaten Repository der Dashboard-Karte, nicht zum Haupt-Repository."
+            "a": "Die Website verlinkt GitHub Discussions, einen Discord-Server und einen Beitrag in der Home-Assistant-Community und nennt [hello@llmvision.org](mailto:hello@llmvision.org) als Kontakt. Der Link „Report a bug“ führt zum separaten Repository der Dashboard-Karte, nicht zum Haupt-Repository. Für die Integration selbst verweist die README auf die [Issues des Haupt-Repositorys](https://github.com/valentinfrlch/ha-llmvision/issues)."
           },
           {
             "q": "Ist LLM Vision eine Kamera-App für mein Handy?",
@@ -931,7 +931,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "quickAnswerTop": {
       "es": {
         "question": "¿Las imágenes de cámara se quedan en mi red con LLM Vision?",
-        "answer": "Solo si eliges un proveedor local. La integración envía fotogramas al proveedor que configures: con Ollama, Open WebUI o LocalAI en tu propio hardware se quedan contigo; con un proveedor en la nube van a los servidores de esa empresa. Según el archivo de privacidad, la integración en sí no tiene telemetría.",
+        "answer": "Solo si eliges un proveedor local. La integración envía fotogramas al proveedor que configures: con Ollama, Open WebUI o LocalAI en tu propio hardware se quedan contigo; con un proveedor en la nube van a los servidores de esa empresa. Según el archivo de privacidad, la integración en sí no tiene telemetría. Excepciones: un proveedor de respaldo en la nube, o un servidor local que reenvía a un modelo en la nube, sí envía fotogramas fuera.",
         "bullets": [
           "Cuatro acciones cubren las entradas: Images, Videos, Streams y Data, que actualiza una entidad de Home Assistant a partir de una imagen.",
           "Un reductor de resolución integrado baja el tamaño de la imagen para reducir el consumo de tokens y el coste.",
@@ -1019,7 +1019,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "Mantenimiento: la versión 1.7.2 (3 de septiembre de 2026) es la última estable; la versión preliminar 1.7.3-beta.1 llegó el 6 de noviembre de 2026 y su rama recibió commits hasta el 12 de noviembre de 2026, así que no corresponde ningún aviso de proyecto abandonado.",
-          "Coste: la integración es gratuita; los proveedores en la nube cobran por consulta.",
+          "Coste: la integración es gratuita; los proveedores en la nube facturan según sus condiciones (algunos tienen nivel gratuito).",
           "IA: no incluye ningún modelo, conectas el proveedor que prefieras.",
           "Privacidad: el archivo de privacidad indica que la integración no contiene telemetría; adónde van las imágenes depende de tu proveedor, consulta Flujo de datos y privacidad.",
           "Desarrollador: una persona a título individual, Valentin Fröhlich, que afirma que el proyecto no está respaldado por ninguno de los proveedores citados ni asociado a ellos."
@@ -1064,7 +1064,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Opción": "Proveedores en la nube",
-            "Cómo conseguirlo": "OpenAI, Anthropic, Google, OpenRouter, AWS, Groq o Azure AI, facturados por consulta por el proveedor"
+            "Cómo conseguirlo": "OpenAI, Anthropic, Google, OpenRouter, AWS, Groq o Azure AI, facturados según las condiciones de cada proveedor (algunos tienen nivel gratuito)"
           },
           {
             "Opción": "Precio",
@@ -1121,7 +1121,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Cada elemento procede del sitio o del repositorio del desarrollador; ninguno se ha probado de forma independiente.**"
         ],
         "items": [
-          "**Cuatro acciones.** Images analiza cámaras, entidades de imagen o archivos; Videos extrae fotogramas de un archivo de vídeo o de un evento de Frigate; Streams captura fotogramas de entidades de cámara; Data analiza una imagen y actualiza un ayudante numérico, de texto, de selección o booleano.",
+          "**Cuatro acciones.** Images analiza cámaras, entidades de imagen o archivos; Videos extrae fotogramas de un archivo de vídeo o de un evento de Frigate; Streams captura fotogramas de entidades de cámara; Data analiza una imagen y actualiza un ayudante numérico, de texto, de selección o booleano. Groq no admite Videos ni Streams.",
           "**Notificaciones.** Las transmisiones de cámara y los eventos de Frigate se analizan casi en tiempo real, y los resultados pueden alimentar notificaciones y automatizaciones.",
           "**Línea de tiempo y memoria.** Los eventos solo se guardan si «remember» está activado; con «important» se clasifican y solo se conservan si se consideran importantes, y aparecen como entidades de calendario. Preguntar por ellos a través de Assist requiere una integración de conversación.",
           "**Canalización de imágenes.** Según el sitio, elige los fotogramas relevantes y los optimiza para la inferencia, y un reductor de resolución disminuye el tamaño y el consumo de tokens.",
@@ -1142,7 +1142,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Frigate.** Con Frigate también debe estar instalada la integración oficial de Frigate para Home Assistant.",
           "**Actualizaciones.** Vuelve a importar el blueprint tras las actualizaciones de LLM Vision y mantén la integración, la Timeline Card y el blueprint en versiones que coincidan.",
           "**Control del coste.** Con un proveedor en la nube de pago, el tiempo de espera limita la frecuencia con la que se ejecuta la automatización y, por tanto, con la que se te cobra.",
-          "**Acciones críticas.** La documentación advierte que no uses LLM Vision para abrir puertas automáticamente ni para acciones igual de críticas."
+          "**Acciones críticas.** La documentación advierte que no uses LLM Vision para desbloquear puertas automáticamente ni para acciones igual de críticas."
         ]
       },
       "models": {
@@ -1155,7 +1155,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Glimpse-v1.** Unos 4000 millones de parámetros, creado sobre Gemma 3 de Google y publicado bajo los [Gemma Terms of Use](https://ai.google.dev/gemma/terms) según su [ficha de modelo](https://huggingface.co/llmvision/glimpse-v1). El desarrollador declara 1,9 veces la precisión del modelo base en su tarea de seguridad del hogar.",
           "**Tamaño de descarga.** La [biblioteca de Ollama](https://ollama.com/llmvision/glimpse-v1) ofrece una versión de 5.0 GB (Q8_0, que el desarrollador recomienda encarecidamente si el hardware lo permite) y otra Q4_K_M de 3.3 GB, con una pérdida de calidad que describe como media.",
           "**Límites conocidos.** Glimpse-v1 resume una sola imagen de cámara con su propio prompt, no es un modelo de chat y solo admite inglés. El desarrollador señala alucinaciones cuando la memoria de LLM Vision está activada (consejo: desactivarla) y coches que a veces se consideran parados, lo que da «no activity».",
-          "**No sirve para identificar.** La ficha del modelo indica que no está diseñado para identificar personas, reconocimiento biométrico, vigilancia de personas identificables ni decisiones críticas para la seguridad.",
+          "**No sirve para identificar.** La ficha del modelo indica que no está diseñado para identificar personas, reconocimiento biométrico, vigilancia de personas identificables ni decisiones críticas para la seguridad sin revisión humana.",
           "**Modelos generales.** La documentación también recomienda gemma3:12b para autoalojamiento, indicando que cabe en 12 GB de VRAM, y cita gemma3 y qwen2.5vl como modelos de Ollama recomendados.",
           "**Ollama en otro equipo.** Si Home Assistant y Ollama se ejecutan en equipos distintos, la documentación indica definir OLLAMA_HOST como 0.0.0.0, lo que hace que Ollama sea accesible desde la red; hazlo solo en una red de confianza."
         ]
@@ -1165,8 +1165,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Flujo de datos y privacidad",
         "content": [
           "**La integración envía las imágenes solo al proveedor que configures, así que su destino depende por completo de esa elección.** Con Ollama, Open WebUI o LocalAI en tu propio hardware, el análisis se queda contigo; con OpenAI, Anthropic, Google, OpenRouter, AWS, Groq o Azure AI, los fotogramas viajan a los servidores de esa empresa y quedan sujetos a sus condiciones.",
-          "El archivo de privacidad (vigente desde el 15 de febrero de 2026) dice que la integración de Home Assistant no contiene telemetría: el desarrollador no recibe datos de uso, no ve qué proveedores configuras y no tiene acceso a tus datos de Home Assistant. No hacen falta cuentas, y solo el sitio web usa Google Analytics. El sitio añade que los eventos analizados nunca salen de tu instancia de Home Assistant, mientras que el manifiesto de la integración la clasifica como cloud polling.",
-          "Dos ajustes pueden ampliar adónde van los datos. El proveedor de respaldo, opcional, reintenta una petición fallida con un segundo proveedor, así que un respaldo en la nube puede recibir fotogramas aunque tu proveedor principal sea local. Preguntar a Assist por los eventos guardados requiere una integración de conversación: la documentación indica que se probó con OpenAI Conversation y que las de Google y Anthropic deberían funcionar; todas son servicios en la nube que recibirían los títulos y resúmenes de los eventos. Revisa también Open WebUI: si está conectado a un modelo en la nube, los fotogramas que recibe se reenvían a ese servicio."
+          "El archivo de privacidad (vigente desde el 15 de febrero de 2026) dice que la integración de Home Assistant no contiene telemetría: el desarrollador no recibe datos de uso, no ve qué proveedores configuras y no tiene acceso a tus datos de Home Assistant. El desarrollador no exige cuenta, y solo el sitio web usa Google Analytics. El sitio añade que los eventos analizados nunca salen de tu instancia de Home Assistant, mientras que el manifiesto de la integración la clasifica como cloud polling.",
+          "Dos ajustes pueden ampliar adónde van los datos. El proveedor de respaldo, opcional, reintenta una petición fallida con un segundo proveedor, así que un respaldo en la nube puede recibir fotogramas aunque tu proveedor principal sea local. Preguntar a Assist por los eventos guardados requiere una integración de conversación: la documentación indica que se probó con OpenAI Conversation y que las de Google y Anthropic deberían funcionar; todas son servicios en la nube que recibirían los títulos y resúmenes de los eventos. Revisa también Open WebUI: si está conectado a un modelo en la nube, los fotogramas que recibe se reenvían a ese servicio. Con la memoria (beta) activada, tus imágenes de referencia guardadas, que pueden mostrar personas, se envían al proveedor en cada petición que la usa; reconocer personas puede estar sujeto a normas más estrictas sobre datos biométricos."
         ],
         "callouts": [
           {
@@ -1244,7 +1244,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "¿Dónde obtengo ayuda o informo de un error?",
-            "a": "El sitio enlaza GitHub Discussions, un servidor de Discord y un hilo de la comunidad de Home Assistant, e indica [hello@llmvision.org](mailto:hello@llmvision.org) como contacto. Su enlace «Report a bug» apunta al repositorio aparte de la tarjeta del panel, no al principal."
+            "a": "El sitio enlaza GitHub Discussions, un servidor de Discord y un hilo de la comunidad de Home Assistant, e indica [hello@llmvision.org](mailto:hello@llmvision.org) como contacto. Su enlace «Report a bug» apunta al repositorio aparte de la tarjeta del panel, no al principal. Para la integración, el README remite a las [incidencias del repositorio principal](https://github.com/valentinfrlch/ha-llmvision/issues)."
           },
           {
             "q": "¿LLM Vision es una app de cámara para mi móvil?",
@@ -1255,8 +1255,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "a": "Según la documentación, funciona mejor con Glimpse-v1 a través de Ollama; también recomienda gemma3:12b para autoalojamiento en 12 GB de VRAM. Glimpse-v1 solo admite inglés. PromptQuorum no ha comparado los modelos."
           },
           {
-            "q": "¿Puede LLM Vision abrir puertas o servir como sistema de seguridad?",
-            "a": "La documentación desaconseja usarlo para abrir puertas automáticamente o para acciones igual de críticas, y la ficha de Glimpse-v1 indica que no debe ser la única señal para una respuesta de emergencia. Los modelos de visión pueden describir cosas que no están."
+            "q": "¿Puede LLM Vision desbloquear puertas o servir como sistema de seguridad?",
+            "a": "La documentación desaconseja usarlo para desbloquear puertas automáticamente o para acciones igual de críticas, y la ficha de Glimpse-v1 indica que no debe ser la única señal para una respuesta de emergencia. Los modelos de visión pueden describir cosas que no están."
           },
           {
             "q": "¿Puedo preguntar a Home Assistant qué pasó en la puerta de casa?",
@@ -1337,7 +1337,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "quickAnswerTop": {
       "fr": {
         "question": "Les images de caméra restent-elles sur mon réseau avec LLM Vision ?",
-        "answer": "Seulement si vous choisissez un fournisseur local. L’intégration envoie des images au fournisseur que vous configurez : avec Ollama, Open WebUI ou LocalAI sur votre propre matériel, elles restent chez vous ; avec un fournisseur cloud, elles partent vers les serveurs de cette société. Selon le fichier de confidentialité, l’intégration elle-même n’a aucune télémétrie.",
+        "answer": "Seulement si vous choisissez un fournisseur local. L’intégration envoie des images au fournisseur que vous configurez : avec Ollama, Open WebUI ou LocalAI sur votre propre matériel, elles restent chez vous ; avec un fournisseur cloud, elles partent vers les serveurs de cette société. Selon le fichier de confidentialité, l’intégration elle-même n’a aucune télémétrie. Exceptions : un fournisseur de repli cloud, ou un serveur local qui relaie vers un modèle cloud, envoie tout de même des images à l’extérieur.",
         "bullets": [
           "Quatre actions couvrent les entrées : Images, Videos, Streams et Data, qui met à jour une entité Home Assistant à partir d’une image.",
           "Un réducteur de résolution intégré diminue la taille des images pour limiter la consommation de jetons et le coût.",
@@ -1425,7 +1425,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "Maintenance : la version 1.7.2 (3 septembre 2026) est la dernière version stable ; la préversion 1.7.3-beta.1 a suivi le 6 novembre 2026 et sa branche a reçu des commits jusqu’au 12 novembre 2026 ; aucun avertissement de projet abandonné ne s’applique.",
-          "Coût : l’intégration est gratuite ; les fournisseurs cloud facturent à la requête.",
+          "Coût : l’intégration est gratuite ; les fournisseurs cloud facturent selon leurs conditions (certains ont une offre gratuite).",
           "IA : aucun modèle n’est fourni, vous connectez le fournisseur de votre choix.",
           "Confidentialité : le fichier de confidentialité indique que l’intégration ne contient aucune télémétrie ; la destination des images dépend de votre fournisseur, voir Flux de données et confidentialité.",
           "Développeur : un développeur individuel, Valentin Fröhlich, qui précise que le projet n’est ni approuvé par les fournisseurs cités ni associé à eux."
@@ -1470,7 +1470,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Option": "Fournisseurs cloud",
-            "Comment l’obtenir": "OpenAI, Anthropic, Google, OpenRouter, AWS, Groq ou Azure AI, facturés à la requête par le fournisseur"
+            "Comment l’obtenir": "OpenAI, Anthropic, Google, OpenRouter, AWS, Groq ou Azure AI, facturés selon les conditions de chaque fournisseur (certains ont une offre gratuite)"
           },
           {
             "Option": "Prix",
@@ -1527,7 +1527,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Chaque élément ci-dessous provient du site ou du dépôt du développeur ; aucun n’a été testé de façon indépendante.**"
         ],
         "items": [
-          "**Quatre actions.** Images analyse des caméras, des entités image ou des fichiers ; Videos extrait des images d’un fichier vidéo ou d’un événement Frigate ; Streams capture des images depuis des entités caméra ; Data analyse une image et met à jour une aide de type nombre, texte, sélection ou booléen.",
+          "**Quatre actions.** Images analyse des caméras, des entités image ou des fichiers ; Videos extrait des images d’un fichier vidéo ou d’un événement Frigate ; Streams capture des images depuis des entités caméra ; Data analyse une image et met à jour une aide de type nombre, texte, sélection ou booléen. Groq ne prend pas en charge Videos ni Streams.",
           "**Notifications.** Les flux de caméra et les événements Frigate sont analysés quasiment en temps réel, et les résultats peuvent alimenter notifications et automatisations.",
           "**Chronologie et mémoire.** Les événements ne sont enregistrés que si « remember » est activé ; avec « important », ils sont classés et conservés seulement s’ils sont jugés importants, puis apparaissent comme entités de calendrier. Les interroger via Assist nécessite une intégration de conversation.",
           "**Pipeline d’images.** Selon le site, il choisit les images pertinentes et les optimise pour l’inférence, et un réducteur de résolution diminue la taille et la consommation de jetons.",
@@ -1561,7 +1561,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Glimpse-v1.** Environ 4 milliards de paramètres, construit sur Gemma 3 de Google et publié sous les [Gemma Terms of Use](https://ai.google.dev/gemma/terms) selon sa [fiche modèle](https://huggingface.co/llmvision/glimpse-v1). Le développeur annonce une précision 1,9 fois supérieure à celle du modèle de base sur sa tâche de sécurité à domicile.",
           "**Taille du téléchargement.** La [bibliothèque Ollama](https://ollama.com/llmvision/glimpse-v1) propose une version de 5.0 GB (Q8_0, vivement recommandée par le développeur si le matériel suit) et une version Q4_K_M de 3.3 GB, avec une perte de qualité qualifiée de moyenne.",
           "**Limites connues.** Glimpse-v1 résume une seule image de caméra avec son propre prompt, ce n’est pas un modèle de discussion et il ne comprend que l’anglais. Le développeur signale des hallucinations quand la mémoire de LLM Vision est activée (conseil : la désactiver) et des voitures parfois jugées à l’arrêt, ce qui donne « no activity ».",
-          "**Pas d’identification.** La fiche modèle précise qu’il n’est pas conçu pour l’identification de personnes, la reconnaissance biométrique, la surveillance de personnes identifiables ni les décisions critiques pour la sécurité.",
+          "**Pas d’identification.** La fiche modèle précise qu’il n’est pas conçu pour l’identification de personnes, la reconnaissance biométrique, la surveillance de personnes identifiables ni les décisions critiques pour la sécurité sans contrôle humain.",
           "**Modèles généralistes.** La documentation recommande aussi gemma3:12b en auto-hébergement, en indiquant qu’il tient dans 12 GB de VRAM, et cite gemma3 et qwen2.5vl parmi les modèles Ollama recommandés.",
           "**Ollama sur une autre machine.** Si Home Assistant et Ollama tournent sur des machines différentes, la documentation fait définir OLLAMA_HOST sur 0.0.0.0, ce qui rend Ollama accessible depuis le réseau ; ne le faites que sur un réseau de confiance."
         ]
@@ -1571,8 +1571,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Flux de données et confidentialité",
         "content": [
           "**L’intégration n’envoie les images qu’au fournisseur que vous configurez ; leur destination dépend donc entièrement de ce choix.** Avec Ollama, Open WebUI ou LocalAI sur votre propre matériel, l’analyse reste chez vous ; avec OpenAI, Anthropic, Google, OpenRouter, AWS, Groq ou Azure AI, les images partent vers les serveurs de cette société et relèvent de ses conditions.",
-          "Le fichier de confidentialité (en vigueur depuis le 15 février 2026) indique que l’intégration Home Assistant ne contient aucune télémétrie : le développeur ne reçoit aucune donnée d’usage, ne voit pas quels fournisseurs vous configurez et n’a pas accès à vos données Home Assistant. Aucun compte n’est requis, et seul le site utilise Google Analytics. Le site ajoute que les événements analysés ne quittent jamais votre instance Home Assistant, alors que le manifeste de l’intégration la classe en cloud polling.",
-          "Deux réglages peuvent élargir la destination des données. Le fournisseur de repli, facultatif, relance une requête échouée auprès d’un second fournisseur : un repli cloud peut donc recevoir des images même si votre fournisseur principal est local. Interroger Assist sur les événements enregistrés nécessite une intégration de conversation : la documentation indique des essais avec OpenAI Conversation et précise que celles de Google et d’Anthropic devraient fonctionner ; ce sont tous des services cloud, qui recevraient les titres et résumés des événements. Vérifiez aussi Open WebUI : s’il est relié à un modèle cloud, les images qui lui sont envoyées sont transmises à ce service."
+          "Le fichier de confidentialité (en vigueur depuis le 15 février 2026) indique que l’intégration Home Assistant ne contient aucune télémétrie : le développeur ne reçoit aucune donnée d’usage, ne voit pas quels fournisseurs vous configurez et n’a pas accès à vos données Home Assistant. Le développeur n’exige aucun compte, et seul le site utilise Google Analytics. Le site ajoute que les événements analysés ne quittent jamais votre instance Home Assistant, alors que le manifeste de l’intégration la classe en cloud polling.",
+          "Deux réglages peuvent élargir la destination des données. Le fournisseur de repli, facultatif, relance une requête échouée auprès d’un second fournisseur : un repli cloud peut donc recevoir des images même si votre fournisseur principal est local. Interroger Assist sur les événements enregistrés nécessite une intégration de conversation : la documentation indique des essais avec OpenAI Conversation et précise que celles de Google et d’Anthropic devraient fonctionner ; ce sont tous des services cloud, qui recevraient les titres et résumés des événements. Vérifiez aussi Open WebUI : s’il est relié à un modèle cloud, les images qui lui sont envoyées sont transmises à ce service. Avec la mémoire (bêta) activée, vos images de référence enregistrées, qui peuvent montrer des personnes, sont envoyées au fournisseur à chaque requête qui l’utilise ; la reconnaissance de personnes peut relever de règles plus strictes sur les données biométriques."
         ],
         "callouts": [
           {
@@ -1650,7 +1650,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Où obtenir de l’aide ou signaler un bogue ?",
-            "a": "Le site renvoie vers GitHub Discussions, un serveur Discord et un fil de la communauté Home Assistant, et indique [hello@llmvision.org](mailto:hello@llmvision.org) comme contact. Son lien « Report a bug » mène au dépôt distinct de la carte de tableau de bord, pas au dépôt principal."
+            "a": "Le site renvoie vers GitHub Discussions, un serveur Discord et un fil de la communauté Home Assistant, et indique [hello@llmvision.org](mailto:hello@llmvision.org) comme contact. Son lien « Report a bug » mène au dépôt distinct de la carte de tableau de bord, pas au dépôt principal. Pour l’intégration elle-même, le README renvoie aux [tickets du dépôt principal](https://github.com/valentinfrlch/ha-llmvision/issues)."
           },
           {
             "q": "LLM Vision est-il une application caméra pour mon téléphone ?",
@@ -1743,7 +1743,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "quickAnswerTop": {
       "ja": {
         "question": "LLM Visionを使うと、カメラ画像は自宅ネットワーク内にとどまりますか？",
-        "answer": "ローカルのプロバイダーを選んだ場合のみです。連携は設定したプロバイダーにフレームを送ります。自分のハードウェア上のOllama、Open WebUI、LocalAIなら手元にとどまり、クラウドプロバイダーならその会社のサーバーに送られます。プライバシーファイルによると、連携自体にテレメトリはありません。",
+        "answer": "ローカルのプロバイダーを選んだ場合のみです。連携は設定したプロバイダーにフレームを送ります。自分のハードウェア上のOllama、Open WebUI、LocalAIなら手元にとどまり、クラウドプロバイダーならその会社のサーバーに送られます。プライバシーファイルによると、連携自体にテレメトリはありません。例外：クラウドのフォールバックプロバイダーや、クラウドモデルに転送するローカルサーバーを使うと、フレームは外部に送られます。",
         "bullets": [
           "入力は4つのアクションで扱います：Images、Videos、Streams、そして画像からHome Assistantのエンティティを更新するData。",
           "内蔵のダウンスケーラーが画像の解像度を下げ、トークン消費とコストを抑えます。",
@@ -1831,7 +1831,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "メンテナンス：バージョン1.7.2（2026年9月3日）が最新の安定版です。2026年11月6日にプレリリース版1.7.3-beta.1が公開され、そのブランチには2026年11月12日までコミットがあるため、放置プロジェクトの警告は該当しません。",
-          "費用：連携は無料で、クラウドプロバイダーはクエリごとに課金します。",
+          "費用：連携は無料で、クラウドの料金は各社の条件によります（無料枠がある場合もあります）。",
           "AI：モデルは付属せず、好みのプロバイダーを接続します。",
           "プライバシー：プライバシーファイルは連携にテレメトリがないと述べています。画像の送信先はプロバイダー次第です（「データの流れとプライバシー」参照）。",
           "開発者：個人開発者のValentin Fröhlich氏で、掲載されたプロバイダーから推奨も提携も受けていないと明記しています。"
@@ -1876,7 +1876,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "項目": "クラウドのプロバイダー",
-            "入手方法": "OpenAI、Anthropic、Google、OpenRouter、AWS、Groq、Azure AI（クエリごとにプロバイダーが課金）"
+            "入手方法": "OpenAI、Anthropic、Google、OpenRouter、AWS、Groq、Azure AI（料金は各社の条件による。無料枠がある場合もあり）"
           },
           {
             "項目": "価格",
@@ -1933,7 +1933,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**以下はすべて開発者のサイトまたはリポジトリに基づく内容で、独自のテストは行っていません。**"
         ],
         "items": [
-          "**4つのアクション。** Imagesはカメラ、画像エンティティ、ファイルを解析し、Videosは動画ファイルやFrigateイベントからフレームを抽出し、Streamsはカメラエンティティからフレームを取得し、Dataは画像を解析して数値・テキスト・選択・真偽値のヘルパーを更新します。",
+          "**4つのアクション。** Imagesはカメラ、画像エンティティ、ファイルを解析し、Videosは動画ファイルやFrigateイベントからフレームを抽出し、Streamsはカメラエンティティからフレームを取得し、Dataは画像を解析して数値・テキスト・選択・真偽値のヘルパーを更新します。GroqはVideosとStreamsに対応していません。",
           "**通知。** カメラ映像とFrigateイベントをほぼリアルタイムで解析し、結果を通知やオートメーションに利用できます。",
           "**タイムラインとメモリー。** イベントは「remember」がオンのときだけ保存されます。「important」を使うと分類され、重要と判断されたものだけが残り、カレンダーエンティティとして表示されます。Assist経由でイベントについて尋ねるには、会話連携が必要です。",
           "**画像パイプライン。** サイトによれば、関連するフレームを選んで推論向けに最適化し、ダウンスケーラーが解像度とトークン消費を減らします。",
@@ -1967,7 +1967,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Glimpse-v1。** 約40億パラメーターで、GoogleのGemma 3をベースにし、[モデルカード](https://huggingface.co/llmvision/glimpse-v1)によると[Gemma Terms of Use](https://ai.google.dev/gemma/terms)のもとで公開されています。開発者は、家庭の防犯というタスクでベースモデルの1.9倍の精度だと報告しています。",
           "**ダウンロードサイズ。** [Ollamaライブラリ](https://ollama.com/llmvision/glimpse-v1)には5.0 GB版（Q8_0。ハードウェアが対応できるなら開発者が強く推奨）と、中程度の品質低下があるとされる3.3 GBのQ4_K_M版があります。",
           "**既知の制限。** Glimpse-v1は専用プロンプトで1枚のカメラ画像を要約するモデルで、チャットモデルではなく、英語のみ対応です。開発者は、LLM Visionのメモリーがオンだと幻覚が起きること（対策：メモリーを無効化）と、車が停車中と判断されて「no activity」になる場合があることを挙げています。",
-          "**本人識別には使えません。** モデルカードは、人物の識別、生体認証、特定できる人の監視、安全に関わる判断を想定していないと述べています。",
+          "**本人識別には使えません。** モデルカードは、人物の識別、生体認証、特定できる人の監視、人の確認を伴わない安全に関わる判断を想定していないと述べています。",
           "**汎用モデル。** ドキュメントはセルフホスト向けにgemma3:12bも推奨し、12 GBのVRAMに収まると述べています。Ollamaの推奨モデルとしてgemma3とqwen2.5vlも挙げています。",
           "**別のマシンのOllama。** Home AssistantとOllamaを別々のマシンで動かす場合、ドキュメントはOLLAMA_HOSTを0.0.0.0に設定させます。これによりOllamaはネットワークから到達可能になるため、信頼できるネットワークでのみ行ってください。"
         ]
@@ -1977,8 +1977,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "データの流れとプライバシー",
         "content": [
           "**連携は設定したプロバイダーにのみ画像を送るため、画像の行き先はその選択で決まります。** 自分のハードウェア上のOllama、Open WebUI、LocalAIなら解析は手元で完結し、OpenAI、Anthropic、Google、OpenRouter、AWS、Groq、Azure AIではフレームがその会社のサーバーに送られ、その会社の規約が適用されます。",
-          "プライバシーファイル（2026年2月15日施行）は、Home Assistant連携にテレメトリがなく、開発者は利用データを受け取らず、設定したプロバイダーも見えず、Home Assistantのデータにもアクセスできないと述べています。アカウントは不要で、Google Analyticsを使うのはサイトだけです。サイトは、解析したイベントがHome Assistantのインスタンスの外に出ることはないとも述べていますが、連携のマニフェストはcloud pollingに分類しています。",
-          "データの送信先が広がる設定が2つあります。任意のフォールバックプロバイダーは、失敗したリクエストを別のプロバイダーで再試行するため、主なプロバイダーがローカルでも、クラウドのフォールバックにはフレームが送られる可能性があります。保存されたイベントをAssistに尋ねるには会話連携が必要です。ドキュメントはOpenAI Conversationで動作確認したとし、GoogleとAnthropicの連携も動くはずだと述べています。いずれもクラウドサービスであり、イベントのタイトルと要約を受け取ることになります。Open WebUI自体も確認してください。クラウドモデルに接続している場合、送ったフレームはそのサービスに転送されます。"
+          "プライバシーファイル（2026年2月15日施行）は、Home Assistant連携にテレメトリがなく、開発者は利用データを受け取らず、設定したプロバイダーも見えず、Home Assistantのデータにもアクセスできないと述べています。開発者側のアカウントは不要で、Google Analyticsを使うのはサイトだけです。サイトは、解析したイベントがHome Assistantのインスタンスの外に出ることはないとも述べていますが、連携のマニフェストはcloud pollingに分類しています。",
+          "データの送信先が広がる設定が2つあります。任意のフォールバックプロバイダーは、失敗したリクエストを別のプロバイダーで再試行するため、主なプロバイダーがローカルでも、クラウドのフォールバックにはフレームが送られる可能性があります。保存されたイベントをAssistに尋ねるには会話連携が必要です。ドキュメントはOpenAI Conversationで動作確認したとし、GoogleとAnthropicの連携も動くはずだと述べています。いずれもクラウドサービスであり、イベントのタイトルと要約を受け取ることになります。Open WebUI自体も確認してください。クラウドモデルに接続している場合、送ったフレームはそのサービスに転送されます。メモリー（ベータ）をオンにすると、人物が写ることもある保存済みの参照画像が、それを使うリクエストのたびにプロバイダーへ送られます。人物の認識には、生体データに関するより厳しい規定が適用される場合があります。"
         ],
         "callouts": [
           {
@@ -2056,7 +2056,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "サポートやバグ報告はどこで？",
-            "a": "サイトにはGitHub Discussions、Discordサーバー、Home Assistantコミュニティのスレッドへのリンクがあり、連絡先として[hello@llmvision.org](mailto:hello@llmvision.org)が載っています。「Report a bug」のリンクはメインではなく、別のダッシュボードカード用リポジトリを指しています。"
+            "a": "サイトにはGitHub Discussions、Discordサーバー、Home Assistantコミュニティのスレッドへのリンクがあり、連絡先として[hello@llmvision.org](mailto:hello@llmvision.org)が載っています。「Report a bug」のリンクはメインではなく、別のダッシュボードカード用リポジトリを指しています。連携本体については、READMEは[メインリポジトリのIssues](https://github.com/valentinfrlch/ha-llmvision/issues)を案内しています。"
           },
           {
             "q": "LLM Visionはスマートフォン用のカメラアプリですか？",
@@ -2149,7 +2149,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "quickAnswerTop": {
       "pt": {
         "question": "As imagens das câmeras ficam na minha rede com o LLM Vision?",
-        "answer": "Somente se você escolher um provedor local. A integração envia quadros ao provedor que você configurar: com Ollama, Open WebUI ou LocalAI no seu próprio hardware, eles ficam com você; com um provedor na nuvem, vão para os servidores dessa empresa. Segundo o arquivo de privacidade, a integração em si não tem telemetria.",
+        "answer": "Somente se você escolher um provedor local. A integração envia quadros ao provedor que você configurar: com Ollama, Open WebUI ou LocalAI no seu próprio hardware, eles ficam com você; com um provedor na nuvem, vão para os servidores dessa empresa. Segundo o arquivo de privacidade, a integração em si não tem telemetria. Exceções: um provedor de fallback na nuvem, ou um servidor local que repassa a um modelo na nuvem, ainda envia quadros para fora.",
         "bullets": [
           "Quatro ações cobrem as entradas: Images, Videos, Streams e Data, que atualiza uma entidade do Home Assistant a partir de uma imagem.",
           "Um redutor de resolução embutido diminui o tamanho da imagem para reduzir o uso de tokens e o custo.",
@@ -2237,7 +2237,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "Manutenção: a versão 1.7.2 (3 de setembro de 2026) é a versão estável mais recente; a pré-versão 1.7.3-beta.1 saiu em 6 de novembro de 2026 e o branch dela recebeu commits até 12 de novembro de 2026; nenhum aviso de projeto abandonado se aplica.",
-          "Custo: a integração é gratuita; provedores na nuvem cobram por consulta.",
+          "Custo: a integração é gratuita; provedores na nuvem cobram conforme os próprios termos (alguns têm nível gratuito).",
           "IA: nenhum modelo vem incluído, você conecta o provedor de sua escolha.",
           "Privacidade: o arquivo de privacidade afirma que a integração não contém telemetria; para onde as imagens vão depende do seu provedor, veja Fluxo de dados e privacidade.",
           "Desenvolvedor: uma pessoa física, Valentin Fröhlich, que diz que o projeto não é endossado por nenhum dos provedores listados nem associado a eles."
@@ -2282,7 +2282,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Opção": "Provedores na nuvem",
-            "Como obter": "OpenAI, Anthropic, Google, OpenRouter, AWS, Groq ou Azure AI, cobrados por consulta pelo provedor"
+            "Como obter": "OpenAI, Anthropic, Google, OpenRouter, AWS, Groq ou Azure AI, cobrados conforme os termos de cada provedor (alguns têm nível gratuito)"
           },
           {
             "Opção": "Preço",
@@ -2339,7 +2339,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Cada item abaixo vem do site ou do repositório do desenvolvedor; nenhum foi testado de forma independente.**"
         ],
         "items": [
-          "**Quatro ações.** Images analisa câmeras, entidades de imagem ou arquivos; Videos extrai quadros de um arquivo de vídeo ou de um evento do Frigate; Streams captura quadros de entidades de câmera; Data analisa uma imagem e atualiza um auxiliar numérico, de texto, de seleção ou booleano.",
+          "**Quatro ações.** Images analisa câmeras, entidades de imagem ou arquivos; Videos extrai quadros de um arquivo de vídeo ou de um evento do Frigate; Streams captura quadros de entidades de câmera; Data analisa uma imagem e atualiza um auxiliar numérico, de texto, de seleção ou booleano. O Groq não suporta Videos nem Streams.",
           "**Notificações.** Transmissões de câmera e eventos do Frigate são analisados quase em tempo real, e os resultados podem alimentar notificações e automações.",
           "**Linha do tempo e memória.** Os eventos só são guardados se “remember” estiver ativado; com “important”, eles são classificados e mantidos apenas se forem considerados importantes, e aparecem como entidades de calendário. Perguntar sobre eles pelo Assist exige uma integração de conversação.",
           "**Pipeline de imagens.** Segundo o site, ele escolhe os quadros relevantes e os otimiza para a inferência, e um redutor de resolução diminui o tamanho e o uso de tokens.",
@@ -2373,7 +2373,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Glimpse-v1.** Cerca de 4 bilhões de parâmetros, construído sobre o Gemma 3 do Google e lançado sob os [Gemma Terms of Use](https://ai.google.dev/gemma/terms), segundo o [cartão do modelo](https://huggingface.co/llmvision/glimpse-v1). O desenvolvedor informa 1,9 vez a precisão do modelo base na tarefa de segurança residencial.",
           "**Tamanho do download.** A [biblioteca do Ollama](https://ollama.com/llmvision/glimpse-v1) lista uma versão de 5.0 GB (Q8_0, que o desenvolvedor recomenda fortemente se o hardware aguentar) e uma versão Q4_K_M de 3.3 GB, com perda de qualidade descrita como média.",
           "**Limites conhecidos.** O Glimpse-v1 resume uma única imagem de câmera com um prompt próprio, não é um modelo de chat e só aceita inglês. O desenvolvedor cita alucinações quando a memória do LLM Vision está ativada (conselho: desativar) e carros às vezes avaliados como parados, o que resulta em “no activity”.",
-          "**Não serve para identificação.** O cartão do modelo diz que ele não foi projetado para identificação de pessoas, reconhecimento biométrico, vigilância de pessoas identificáveis nem decisões críticas de segurança.",
+          "**Não serve para identificação.** O cartão do modelo diz que ele não foi projetado para identificação de pessoas, reconhecimento biométrico, vigilância de pessoas identificáveis nem decisões críticas de segurança sem revisão humana.",
           "**Modelos gerais.** A documentação também recomenda o gemma3:12b para auto-hospedagem, informando que ele cabe em 12 GB de VRAM, e cita gemma3 e qwen2.5vl como modelos recomendados do Ollama.",
           "**Ollama em outra máquina.** Se o Home Assistant e o Ollama rodam em máquinas diferentes, a documentação manda definir OLLAMA_HOST como 0.0.0.0, o que torna o Ollama acessível pela rede; faça isso só em uma rede de confiança."
         ]
@@ -2383,8 +2383,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Fluxo de dados e privacidade",
         "content": [
           "**A integração envia imagens somente ao provedor que você configurar, então o destino delas depende inteiramente dessa escolha.** Com Ollama, Open WebUI ou LocalAI no seu próprio hardware, a análise fica com você; com OpenAI, Anthropic, Google, OpenRouter, AWS, Groq ou Azure AI, os quadros viajam para os servidores dessa empresa e ficam sujeitos aos termos dela.",
-          "O arquivo de privacidade (em vigor desde 15 de fevereiro de 2026) diz que a integração do Home Assistant não contém telemetria: o desenvolvedor não recebe dados de uso, não vê quais provedores você configura e não tem acesso aos seus dados do Home Assistant. Não são necessárias contas, e somente o site usa o Google Analytics. O site acrescenta que os eventos analisados nunca saem da sua instância do Home Assistant, enquanto o manifesto da integração a classifica como cloud polling.",
-          "Duas configurações podem ampliar o destino dos dados. O provedor de fallback, opcional, repete uma solicitação que falhou em um segundo provedor, então um fallback na nuvem pode receber quadros mesmo que o seu provedor principal seja local. Perguntar ao Assist sobre eventos guardados exige uma integração de conversação: a documentação informa testes com o OpenAI Conversation e diz que as do Google e da Anthropic devem funcionar; todas são serviços na nuvem, que receberiam os títulos e resumos dos eventos. Verifique também o Open WebUI: se ele estiver conectado a um modelo na nuvem, os quadros enviados a ele seguem para esse serviço."
+          "O arquivo de privacidade (em vigor desde 15 de fevereiro de 2026) diz que a integração do Home Assistant não contém telemetria: o desenvolvedor não recebe dados de uso, não vê quais provedores você configura e não tem acesso aos seus dados do Home Assistant. O desenvolvedor não exige conta, e somente o site usa o Google Analytics. O site acrescenta que os eventos analisados nunca saem da sua instância do Home Assistant, enquanto o manifesto da integração a classifica como cloud polling.",
+          "Duas configurações podem ampliar o destino dos dados. O provedor de fallback, opcional, repete uma solicitação que falhou em um segundo provedor, então um fallback na nuvem pode receber quadros mesmo que o seu provedor principal seja local. Perguntar ao Assist sobre eventos guardados exige uma integração de conversação: a documentação informa testes com o OpenAI Conversation e diz que as do Google e da Anthropic devem funcionar; todas são serviços na nuvem, que receberiam os títulos e resumos dos eventos. Verifique também o Open WebUI: se ele estiver conectado a um modelo na nuvem, os quadros enviados a ele seguem para esse serviço. Com a memória (beta) ativada, suas imagens de referência salvas, que podem mostrar pessoas, são enviadas ao provedor em cada solicitação que a usa; reconhecer pessoas pode estar sujeito a regras mais rígidas sobre dados biométricos."
         ],
         "callouts": [
           {
@@ -2462,7 +2462,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Onde consigo ajuda ou relato um bug?",
-            "a": "O site tem links para o GitHub Discussions, um servidor do Discord e um tópico da comunidade do Home Assistant, e indica [hello@llmvision.org](mailto:hello@llmvision.org) como contato. O link “Report a bug” aponta para o repositório separado do cartão do painel, não para o principal."
+            "a": "O site tem links para o GitHub Discussions, um servidor do Discord e um tópico da comunidade do Home Assistant, e indica [hello@llmvision.org](mailto:hello@llmvision.org) como contato. O link “Report a bug” aponta para o repositório separado do cartão do painel, não para o principal. Para a integração em si, o README indica as [issues do repositório principal](https://github.com/valentinfrlch/ha-llmvision/issues)."
           },
           {
             "q": "O LLM Vision é um app de câmera para o meu celular?",
@@ -2555,7 +2555,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "quickAnswerTop": {
       "ar": {
         "question": "هل تبقى صور الكاميرات في شبكتي مع LLM Vision؟",
-        "answer": "فقط إذا اخترت مزوّدًا محليًا. يرسل التكامل الإطارات إلى المزوّد الذي تضبطه: مع Ollama أو Open WebUI أو LocalAI على جهازك تبقى لديك، ومع مزوّد سحابي تذهب إلى خوادم تلك الشركة. وبحسب ملف الخصوصية، لا يحتوي التكامل نفسه على أي قياس عن بُعد.",
+        "answer": "فقط إذا اخترت مزوّدًا محليًا. يرسل التكامل الإطارات إلى المزوّد الذي تضبطه: مع Ollama أو Open WebUI أو LocalAI على جهازك تبقى لديك، ومع مزوّد سحابي تذهب إلى خوادم تلك الشركة. وبحسب ملف الخصوصية، لا يحتوي التكامل نفسه على أي قياس عن بُعد. استثناءات: مزوّد احتياطي سحابي، أو خادم محلي يمرّر الطلبات إلى نموذج سحابي، يرسل الإطارات إلى الخارج رغم ذلك.",
         "bullets": [
           "أربعة إجراءات تغطي المدخلات: Images وVideos وStreams وData، الذي يحدّث كيانًا في Home Assistant انطلاقًا من صورة.",
           "مصغّر دقة مدمج يخفض دقة الصورة لتقليل استهلاك الرموز (tokens) والتكلفة.",
@@ -2643,7 +2643,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "الصيانة: الإصدار 1.7.2 (3 سبتمبر 2026) هو أحدث إصدار مستقر؛ وصدر الإصدار التمهيدي 1.7.3-beta.1 في 6 نوفمبر 2026 وتلقى فرعه تعديلات حتى 12 نوفمبر 2026، لذا لا ينطبق تحذير المشروع المتوقف.",
-          "التكلفة: التكامل مجاني؛ ويحاسب المزوّدون السحابيون على كل استعلام.",
+          "التكلفة: التكامل مجاني؛ ويحاسب المزوّدون السحابيون وفق شروطهم (ولدى بعضهم فئة مجانية).",
           "الذكاء الاصطناعي: لا يُرفق أي نموذج، وتربط المزوّد الذي تختاره.",
           "الخصوصية: يذكر ملف الخصوصية أن التكامل لا يحتوي على قياس عن بُعد؛ ووجهة الإطارات تعتمد على مزوّدك، راجع تدفق البيانات والخصوصية.",
           "المطوّر: شخص مستقل هو Valentin Fröhlich، ويقول إن المشروع غير معتمد من أي من المزوّدين المذكورين ولا مرتبط بهم."
@@ -2688,7 +2688,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "الخيار": "المزوّدون السحابيون",
-            "كيف تحصل عليه": "OpenAI أو Anthropic أو Google أو OpenRouter أو AWS أو Groq أو Azure AI، ويحاسب المزوّد على كل استعلام"
+            "كيف تحصل عليه": "OpenAI أو Anthropic أو Google أو OpenRouter أو AWS أو Groq أو Azure AI، وتتم المحاسبة وفق شروط كل مزوّد (ولدى بعضهم فئة مجانية)"
           },
           {
             "الخيار": "السعر",
@@ -2745,7 +2745,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**كل بند أدناه مأخوذ من موقع المطوّر أو مستودعه؛ ولم يُختبر أي منها بشكل مستقل.**"
         ],
         "items": [
-          "**أربعة إجراءات.** يحلل Images الكاميرات أو كيانات الصور أو الملفات؛ ويستخرج Videos إطارات من ملف فيديو أو حدث Frigate؛ ويلتقط Streams إطارات من كيانات الكاميرا؛ ويحلل Data صورة ويحدّث مساعدًا رقميًا أو نصيًا أو للاختيار أو منطقيًا.",
+          "**أربعة إجراءات.** يحلل Images الكاميرات أو كيانات الصور أو الملفات؛ ويستخرج Videos إطارات من ملف فيديو أو حدث Frigate؛ ويلتقط Streams إطارات من كيانات الكاميرا؛ ويحلل Data صورة ويحدّث مساعدًا رقميًا أو نصيًا أو للاختيار أو منطقيًا. لا يدعم Groq الإجراءين Videos وStreams.",
           "**الإشعارات.** تُحلَّل بثوث الكاميرات وأحداث Frigate في زمن شبه فعلي، ويمكن للنتائج تغذية الإشعارات والأتمتة.",
           "**الجدول الزمني والذاكرة.** لا تُخزَّن الأحداث إلا إذا كان خيار \"remember\" مفعّلًا؛ ومع \"important\" تُصنَّف ولا تُحفظ إلا ما يُعدّ مهمًا، وتظهر ككيانات تقويم. ويتطلب السؤال عنها عبر Assist تكامل محادثة.",
           "**مسار معالجة الصور.** بحسب الموقع، يختار الإطارات ذات الصلة ويحسّنها للاستدلال، ويخفض مصغّر الدقة الحجم واستهلاك الرموز.",
@@ -2766,7 +2766,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Frigate.** عند استخدام Frigate يجب تثبيت تكامل Frigate الرسمي لـ Home Assistant أيضًا.",
           "**التحديثات.** أعد استيراد المخطط بعد تحديثات LLM Vision، وأبقِ التكامل وTimeline Card والمخطط على إصدارات متوافقة.",
           "**ضبط التكلفة.** مع مزوّد سحابي مدفوع، تحدّ فترة التهدئة من تكرار تشغيل الأتمتة وبالتالي من تكرار محاسبتك.",
-          "**الإجراءات الحساسة.** يحذّر التوثيق من استخدام LLM Vision لفتح الأبواب تلقائيًا أو لإجراءات حساسة مماثلة."
+          "**الإجراءات الحساسة.** يحذّر التوثيق من استخدام LLM Vision لفتح أقفال الأبواب تلقائيًا أو لإجراءات حساسة مماثلة."
         ]
       },
       "models": {
@@ -2779,7 +2779,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Glimpse-v1.** نحو 4 مليارات معامل، مبني على Gemma 3 من Google ومنشور وفق [Gemma Terms of Use](https://ai.google.dev/gemma/terms) بحسب [بطاقة النموذج](https://huggingface.co/llmvision/glimpse-v1). ويذكر المطوّر دقة تبلغ 1.9 ضعف دقة النموذج الأساسي في مهمة أمن المنزل.",
           "**حجم التنزيل.** تعرض [مكتبة Ollama](https://ollama.com/llmvision/glimpse-v1) إصدارًا بحجم 5.0 GB (Q8_0، ويوصي به المطوّر بشدة إن كان العتاد يسمح) وإصدار Q4_K_M بحجم 3.3 GB مع فقدان متوسط في الجودة بحسب الوصف.",
           "**القيود المعروفة.** يلخّص Glimpse-v1 صورة كاميرا واحدة بموجّه خاص به، وليس نموذج محادثة، ولا يدعم سوى الإنجليزية. ويذكر المطوّر حدوث هلوسة عند تفعيل ذاكرة LLM Vision (النصيحة: عطّل الذاكرة)، وأن السيارات تُعدّ أحيانًا متوقفة فتكون النتيجة \"no activity\".",
-          "**ليس للتعرّف على الهوية.** تقول بطاقة النموذج إنه غير مصمم لتحديد هوية الأشخاص أو التعرّف البيومتري أو مراقبة أشخاص يمكن تحديدهم أو القرارات الحرجة للسلامة.",
+          "**ليس للتعرّف على الهوية.** تقول بطاقة النموذج إنه غير مصمم لتحديد هوية الأشخاص أو التعرّف البيومتري أو مراقبة أشخاص يمكن تحديدهم أو القرارات الحرجة للسلامة دون مراجعة بشرية.",
           "**نماذج عامة.** يوصي التوثيق أيضًا بـ gemma3:12b للاستضافة الذاتية، ويذكر أنه يتسع في 12 GB من ذاكرة VRAM، ويسمّي gemma3 وqwen2.5vl ضمن نماذج Ollama الموصى بها.",
           "**Ollama على جهاز آخر.** إذا كان Home Assistant وOllama على جهازين مختلفين، يطلب التوثيق ضبط OLLAMA_HOST على 0.0.0.0، ما يجعل Ollama متاحًا عبر الشبكة؛ فلا تفعل ذلك إلا على شبكة تثق بها."
         ]
@@ -2789,8 +2789,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "تدفق البيانات والخصوصية",
         "content": [
           "**يرسل التكامل الصور فقط إلى المزوّد الذي تضبطه، لذلك تعتمد وجهتها بالكامل على هذا الاختيار.** مع Ollama أو Open WebUI أو LocalAI على جهازك يبقى التحليل لديك؛ ومع OpenAI أو Anthropic أو Google أو OpenRouter أو AWS أو Groq أو Azure AI تنتقل الإطارات إلى خوادم تلك الشركة وتخضع لشروطها.",
-          "يقول ملف الخصوصية (ساري من 15 فبراير 2026) إن تكامل Home Assistant لا يحتوي على قياس عن بُعد: لا يتلقى المطوّر بيانات استخدام، ولا يرى المزوّدين الذين تضبطهم، ولا يملك وصولًا إلى بيانات Home Assistant لديك. لا حاجة إلى حسابات، ولا يستخدم Google Analytics سوى الموقع. ويضيف الموقع أن الأحداث المحلَّلة لا تغادر نسخة Home Assistant لديك أبدًا، بينما يصنّف ملف manifest للتكامل نوعه بأنه cloud polling.",
-          "هناك إعدادان قد يوسّعان وجهة البيانات. يعيد المزوّد الاحتياطي الاختياري محاولة الطلب الفاشل لدى مزوّد ثانٍ، لذا قد يتلقى مزوّد احتياطي سحابي إطارات حتى لو كان مزوّدك الرئيسي محليًا. ويتطلب سؤال Assist عن الأحداث المحفوظة تكامل محادثة: يذكر التوثيق أنه اختُبر مع OpenAI Conversation وأن تكاملَي Google وAnthropic ينبغي أن يعملا؛ وكلها خدمات سحابية ستتلقى عناوين الأحداث وملخصاتها. وتحقّق من Open WebUI نفسه أيضًا: إذا كان متصلًا بنموذج سحابي، فإن الإطارات المرسلة إليه تنتقل إلى تلك الخدمة."
+          "يقول ملف الخصوصية (ساري من 15 فبراير 2026) إن تكامل Home Assistant لا يحتوي على قياس عن بُعد: لا يتلقى المطوّر بيانات استخدام، ولا يرى المزوّدين الذين تضبطهم، ولا يملك وصولًا إلى بيانات Home Assistant لديك. لا يشترط المطوّر حسابًا، ولا يستخدم Google Analytics سوى الموقع. ويضيف الموقع أن الأحداث المحلَّلة لا تغادر نسخة Home Assistant لديك أبدًا، بينما يصنّف ملف manifest للتكامل نوعه بأنه cloud polling.",
+          "هناك إعدادان قد يوسّعان وجهة البيانات. يعيد المزوّد الاحتياطي الاختياري محاولة الطلب الفاشل لدى مزوّد ثانٍ، لذا قد يتلقى مزوّد احتياطي سحابي إطارات حتى لو كان مزوّدك الرئيسي محليًا. ويتطلب سؤال Assist عن الأحداث المحفوظة تكامل محادثة: يذكر التوثيق أنه اختُبر مع OpenAI Conversation وأن تكاملَي Google وAnthropic ينبغي أن يعملا؛ وكلها خدمات سحابية ستتلقى عناوين الأحداث وملخصاتها. وتحقّق من Open WebUI نفسه أيضًا: إذا كان متصلًا بنموذج سحابي، فإن الإطارات المرسلة إليه تنتقل إلى تلك الخدمة. عند تفعيل الذاكرة (تجريبية)، تُرسل صورك المرجعية المحفوظة، التي قد تُظهر أشخاصًا، إلى المزوّد مع كل طلب يستخدمها؛ وقد يخضع التعرّف على الأشخاص لقواعد أشد تخص البيانات البيومترية."
         ],
         "callouts": [
           {
@@ -2868,7 +2868,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "أين أجد المساعدة أو أبلّغ عن خطأ؟",
-            "a": "يربط الموقع بـ GitHub Discussions وخادم Discord وموضوع في مجتمع Home Assistant، ويذكر [hello@llmvision.org](mailto:hello@llmvision.org) للتواصل. أما رابط \"Report a bug\" فيشير إلى مستودع بطاقة لوحة التحكم المنفصل وليس إلى المستودع الرئيسي."
+            "a": "يربط الموقع بـ GitHub Discussions وخادم Discord وموضوع في مجتمع Home Assistant، ويذكر [hello@llmvision.org](mailto:hello@llmvision.org) للتواصل. أما رابط \"Report a bug\" فيشير إلى مستودع بطاقة لوحة التحكم المنفصل وليس إلى المستودع الرئيسي. أما للتكامل نفسه فيحيل ملف README إلى [مشكلات المستودع الرئيسي](https://github.com/valentinfrlch/ha-llmvision/issues)."
           },
           {
             "q": "هل LLM Vision تطبيق كاميرا لهاتفي؟",
@@ -2879,8 +2879,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "a": "يقول التوثيق إنه يعمل على أفضل وجه مع Glimpse-v1 عبر Ollama، ويوصي أيضًا بـ gemma3:12b للاستضافة الذاتية ضمن 12 GB من ذاكرة VRAM. ولا يدعم Glimpse-v1 سوى الإنجليزية. ولم تقارن PromptQuorum بين النماذج."
           },
           {
-            "q": "هل يستطيع LLM Vision فتح الأبواب أو العمل كنظام أمان؟",
-            "a": "يقول التوثيق ألا يُستخدم لفتح الأبواب تلقائيًا أو لإجراءات حساسة مماثلة، وتقول بطاقة Glimpse-v1 ألا يكون الإشارة الوحيدة للاستجابة للطوارئ. وقد تصف النماذج البصرية أشياء غير موجودة."
+            "q": "هل يستطيع LLM Vision فتح أقفال الأبواب أو العمل كنظام أمان؟",
+            "a": "يقول التوثيق ألا يُستخدم لفتح أقفال الأبواب تلقائيًا أو لإجراءات حساسة مماثلة، وتقول بطاقة Glimpse-v1 ألا يكون الإشارة الوحيدة للاستجابة للطوارئ. وقد تصف النماذج البصرية أشياء غير موجودة."
           },
           {
             "q": "هل يمكنني أن أسأل Home Assistant عمّا حدث عند الباب الأمامي؟",
@@ -2961,7 +2961,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "quickAnswerTop": {
       "zh": {
         "question": "使用 LLM Vision 时，摄像头图像会留在我的网络里吗？",
-        "answer": "只有选择本地提供方才会。该集成把画面帧发送给你配置的提供方：使用自己硬件上的 Ollama、Open WebUI 或 LocalAI 时留在你手里，使用云端提供方时则发往该公司的服务器。隐私文件称，集成本身没有遥测。",
+        "answer": "只有选择本地提供方才会。该集成把画面帧发送给你配置的提供方：使用自己硬件上的 Ollama、Open WebUI 或 LocalAI 时留在你手里，使用云端提供方时则发往该公司的服务器。隐私文件称，集成本身没有遥测。例外：云端备用提供方，或会转发到云端模型的本地服务器，仍会把画面帧发到外部。",
         "bullets": [
           "四个操作覆盖各类输入：Images、Videos、Streams，以及根据图像更新 Home Assistant 实体的 Data。",
           "内置的降采样器会降低图像分辨率，以减少 token 消耗和费用。",
@@ -3049,7 +3049,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "维护：1.7.2 版（2026 年 9 月 3 日）是最新稳定版；2026 年 11 月 6 日发布了预发布版 1.7.3-beta.1，其分支的提交持续到 2026 年 11 月 12 日，因此不触发“项目停更”警告。",
-          "费用：集成免费；云端提供方按查询计费。",
+          "费用：集成免费；云端提供方按各自条款计费（部分提供免费额度）。",
           "AI：不附带任何模型，需自行接入提供方。",
           "隐私：隐私文件称集成不含遥测；画面帧的去向取决于你的提供方，见“数据流向与隐私”。",
           "开发者：个人开发者 Valentin Fröhlich，声明该项目未获所列提供方认可，也与它们没有关联。"
@@ -3094,7 +3094,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "选项": "云端提供方",
-            "获取方式": "OpenAI、Anthropic、Google、OpenRouter、AWS、Groq 或 Azure AI，由提供方按查询计费"
+            "获取方式": "OpenAI、Anthropic、Google、OpenRouter、AWS、Groq 或 Azure AI，按各提供方条款计费（部分提供免费额度）"
           },
           {
             "选项": "价格",
@@ -3151,11 +3151,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**以下每一项都来自开发者的官网或仓库，均未经独立测试。**"
         ],
         "items": [
-          "**四个操作。** Images 分析摄像头、图像实体或文件；Videos 从视频文件或 Frigate 事件中提取帧；Streams 从摄像头实体抓取帧；Data 分析图像并更新数字、文本、选择或布尔辅助实体。",
+          "**四个操作。** Images 分析摄像头、图像实体或文件；Videos 从视频文件或 Frigate 事件中提取帧；Streams 从摄像头实体抓取帧；Data 分析图像并更新数字、文本、选择或布尔辅助实体。Groq 不支持 Videos 和 Streams。",
           "**通知。** 摄像头画面和 Frigate 事件近乎实时地被分析，结果可用于通知和自动化。",
           "**时间线与记忆。** 只有开启“remember”才会保存事件；开启“important”后，事件会被分类，只保留被判定为重要的，并显示为日历实体。通过 Assist 查询这些事件需要对话集成。",
           "**图像管线。** 官网称它会挑选相关帧并为推理优化，降采样器则降低分辨率和 token 消耗。",
-          "**Glimpse-v1。** 开发者自己的 40 亿参数开源视觉语言模型，用于总结家庭安防事件，处于测试阶段，可在 [Hugging Face 和 Ollama 库](https://llmvision.org/glimpse/)获取。",
+          "**Glimpse-v1。** 开发者自己的 40 亿参数开放权重视觉语言模型，用于总结家庭安防事件，处于测试阶段，可在 [Hugging Face 和 Ollama 库](https://llmvision.org/glimpse/)获取。",
           "**语言。** 英语、德语、荷兰语、法语、西班牙语、葡萄牙语、意大利语、波兰语和瑞典语，后续还会增加。"
         ],
         "note": "检测准确度、延迟和描述质量均未测试。"
@@ -3185,7 +3185,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Glimpse-v1。** 约 40 亿参数，基于 Google 的 Gemma 3，根据其[模型卡](https://huggingface.co/llmvision/glimpse-v1)以 [Gemma Terms of Use](https://ai.google.dev/gemma/terms) 发布。开发者报告称，在家庭安防任务上其准确度是基础模型的 1.9 倍。",
           "**下载大小。** [Ollama 库](https://ollama.com/llmvision/glimpse-v1)列出 5.0 GB 版本（Q8_0，硬件条件允许时开发者强烈推荐）和 3.3 GB 的 Q4_K_M 版本，后者标明有中等程度的质量损失。",
           "**已知限制。** Glimpse-v1 用专用提示词总结单张摄像头图像，不是聊天模型，且只支持英语。开发者指出：开启 LLM Vision 的记忆功能时会产生幻觉（建议关闭记忆），汽车有时被判定为静止，从而输出“no activity”。",
-          "**不可用于识别身份。** 模型卡称它并非为人物识别、生物特征识别、监视可识别身份的人或安全攸关的决策而设计。",
+          "**不可用于识别身份。** 模型卡称它并非为人物识别、生物特征识别、监视可识别身份的人或未经人工复核的安全攸关决策而设计。",
           "**通用模型。** 文档还推荐自托管使用 gemma3:12b，称其可装入 12 GB 显存，并把 gemma3 和 qwen2.5vl 列为推荐的 Ollama 模型。",
           "**另一台机器上的 Ollama。** 如果 Home Assistant 和 Ollama 运行在不同机器上，文档要求把 OLLAMA_HOST 设为 0.0.0.0，这会让 Ollama 可从网络访问；请只在可信网络中这样做。"
         ]
@@ -3195,8 +3195,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "数据流向与隐私",
         "content": [
           "**集成只会把图像发送给你配置的提供方，所以图像去向完全取决于这一选择。** 使用自有硬件上的 Ollama、Open WebUI 或 LocalAI 时，分析留在你手里；使用 OpenAI、Anthropic、Google、OpenRouter、AWS、Groq 或 Azure AI 时，画面帧会发往该公司的服务器，并适用其条款。",
-          "隐私文件（2026 年 2 月 15 日生效）称，Home Assistant 集成不含遥测：开发者不会收到使用数据，看不到你配置了哪些提供方，也无法访问你的 Home Assistant 数据。无需账户，只有官网使用 Google Analytics。官网补充说，已分析的事件不会离开你的 Home Assistant 实例，而集成清单将其归类为 cloud polling。",
-          "有两项设置会扩大数据的去向。可选的备用提供方会在请求失败时改用第二个提供方重试，因此即使主提供方是本地的，云端备用方也可能收到画面帧。向 Assist 询问已保存的事件需要对话集成：文档称已用 OpenAI Conversation 测试，并表示 Google 和 Anthropic 的集成应该也能用；它们都是云服务，会收到事件标题和摘要。也请检查 Open WebUI 本身：如果它连接了云端模型，发给它的画面帧会继续传到该服务。"
+          "隐私文件（2026 年 2 月 15 日生效）称，Home Assistant 集成不含遥测：开发者不会收到使用数据，看不到你配置了哪些提供方，也无法访问你的 Home Assistant 数据。开发者不要求注册账户，只有官网使用 Google Analytics。官网补充说，已分析的事件不会离开你的 Home Assistant 实例，而集成清单将其归类为 cloud polling。",
+          "有两项设置会扩大数据的去向。可选的备用提供方会在请求失败时改用第二个提供方重试，因此即使主提供方是本地的，云端备用方也可能收到画面帧。向 Assist 询问已保存的事件需要对话集成：文档称已用 OpenAI Conversation 测试，并表示 Google 和 Anthropic 的集成应该也能用；它们都是云服务，会收到事件标题和摘要。也请检查 Open WebUI 本身：如果它连接了云端模型，发给它的画面帧会继续传到该服务。开启记忆功能（测试版）后，你保存的参考图像（可能包含人物）会随每个使用该功能的请求发送给提供方；识别人物可能适用更严格的生物识别数据规定。"
         ],
         "callouts": [
           {
@@ -3274,7 +3274,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "在哪里获得帮助或报告 bug？",
-            "a": "官网链接了 GitHub Discussions、Discord 服务器和 Home Assistant 社区帖子，并列出 [hello@llmvision.org](mailto:hello@llmvision.org) 作为联系方式。“Report a bug”链接指向独立的仪表板卡片仓库，而不是主仓库。"
+            "a": "官网链接了 GitHub Discussions、Discord 服务器和 Home Assistant 社区帖子，并列出 [hello@llmvision.org](mailto:hello@llmvision.org) 作为联系方式。“Report a bug”链接指向独立的仪表板卡片仓库，而不是主仓库。集成本身的问题，README 指向[主仓库的 Issues](https://github.com/valentinfrlch/ha-llmvision/issues)。"
           },
           {
             "q": "LLM Vision 是手机上的摄像头应用吗？",
@@ -3367,7 +3367,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "quickAnswerTop": {
       "ko": {
         "question": "LLM Vision을 쓰면 카메라 이미지가 내 네트워크 안에 머무나요?",
-        "answer": "로컬 제공업체를 선택한 경우에만 그렇습니다. 통합은 설정한 제공업체로 프레임을 보냅니다. 내 하드웨어의 Ollama, Open WebUI, LocalAI라면 내부에 머물고, 클라우드 제공업체라면 해당 회사의 서버로 전송됩니다. 개인정보 파일에 따르면 통합 자체에는 텔레메트리가 없습니다.",
+        "answer": "로컬 제공업체를 선택한 경우에만 그렇습니다. 통합은 설정한 제공업체로 프레임을 보냅니다. 내 하드웨어의 Ollama, Open WebUI, LocalAI라면 내부에 머물고, 클라우드 제공업체라면 해당 회사의 서버로 전송됩니다. 개인정보 파일에 따르면 통합 자체에는 텔레메트리가 없습니다. 예외: 클라우드 대체 제공업체나 클라우드 모델로 전달하는 로컬 서버를 쓰면 프레임이 외부로 전송됩니다.",
         "bullets": [
           "입력은 네 가지 액션으로 처리합니다: Images, Videos, Streams, 그리고 이미지로 Home Assistant 엔티티를 갱신하는 Data.",
           "내장 다운스케일러가 이미지 해상도를 낮춰 토큰 사용량과 비용을 줄입니다.",
@@ -3455,7 +3455,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "유지보수: 버전 1.7.2(2026년 9월 3일)가 최신 안정 버전입니다. 2026년 11월 6일에 사전 릴리스 1.7.3-beta.1이 나왔고 해당 브랜치에는 2026년 11월 12일까지 커밋이 있었으므로 방치 프로젝트 경고는 해당되지 않습니다.",
-          "비용: 통합은 무료이며, 클라우드 제공업체는 쿼리당 요금을 받습니다.",
+          "비용: 통합은 무료이며, 클라우드 제공업체는 각자의 약관에 따라 과금합니다(일부는 무료 등급 제공).",
           "AI: 모델은 포함되지 않으며 원하는 제공업체를 연결합니다.",
           "개인정보: 개인정보 파일은 통합에 텔레메트리가 없다고 밝힙니다. 프레임이 가는 곳은 제공업체에 따라 달라집니다(데이터 흐름과 개인정보 참조).",
           "개발자: 개인 개발자 Valentin Fröhlich로, 나열된 제공업체의 보증을 받거나 연관되어 있지 않다고 밝힙니다."
@@ -3500,7 +3500,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "항목": "클라우드 제공업체",
-            "구하는 방법": "OpenAI, Anthropic, Google, OpenRouter, AWS, Groq, Azure AI(쿼리당 제공업체가 과금)"
+            "구하는 방법": "OpenAI, Anthropic, Google, OpenRouter, AWS, Groq, Azure AI(각 제공업체 약관에 따라 과금, 일부는 무료 등급 제공)"
           },
           {
             "항목": "가격",
@@ -3557,7 +3557,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**아래 항목은 모두 개발자의 사이트나 저장소에 근거하며 독립적으로 테스트하지 않았습니다.**"
         ],
         "items": [
-          "**네 가지 액션.** Images는 카메라, 이미지 엔티티, 파일을 분석하고, Videos는 영상 파일이나 Frigate 이벤트에서 프레임을 추출하며, Streams는 카메라 엔티티에서 프레임을 캡처하고, Data는 이미지를 분석해 숫자·텍스트·선택·불리언 헬퍼를 갱신합니다.",
+          "**네 가지 액션.** Images는 카메라, 이미지 엔티티, 파일을 분석하고, Videos는 영상 파일이나 Frigate 이벤트에서 프레임을 추출하며, Streams는 카메라 엔티티에서 프레임을 캡처하고, Data는 이미지를 분석해 숫자·텍스트·선택·불리언 헬퍼를 갱신합니다. Groq는 Videos와 Streams를 지원하지 않습니다.",
           "**알림.** 카메라 영상과 Frigate 이벤트를 거의 실시간으로 분석하며, 결과를 알림과 자동화에 쓸 수 있습니다.",
           "**타임라인과 메모리.** \"remember\"를 켠 경우에만 이벤트가 저장됩니다. \"important\"를 켜면 이벤트가 분류되어 중요하다고 판단된 것만 보관되고 캘린더 엔티티로 표시됩니다. Assist로 이벤트를 물어보려면 대화 통합이 필요합니다.",
           "**이미지 파이프라인.** 사이트에 따르면 관련 프레임을 골라 추론에 맞게 최적화하며, 다운스케일러가 해상도와 토큰 사용량을 줄입니다.",
@@ -3578,7 +3578,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Frigate.** Frigate를 쓰려면 Home Assistant용 공식 Frigate 통합도 설치해야 합니다.",
           "**업데이트.** LLM Vision을 업데이트한 뒤에는 블루프린트를 다시 가져오고, 통합, Timeline Card, 블루프린트의 버전을 맞춰 두십시오.",
           "**비용 관리.** 유료 클라우드 제공업체를 쓰면 대기 시간이 자동화 실행 빈도, 즉 과금 빈도를 제한합니다.",
-          "**중요한 동작.** 문서는 LLM Vision으로 문을 자동으로 열거나 이와 비슷하게 중요한 동작에 사용하지 말라고 경고합니다."
+          "**중요한 동작.** 문서는 LLM Vision으로 문의 잠금을 자동으로 해제하거나 이와 비슷하게 중요한 동작에 사용하지 말라고 경고합니다."
         ]
       },
       "models": {
@@ -3591,7 +3591,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Glimpse-v1.** 약 40억 매개변수로 Google의 Gemma 3를 기반으로 하며, [모델 카드](https://huggingface.co/llmvision/glimpse-v1)에 따르면 [Gemma Terms of Use](https://ai.google.dev/gemma/terms)에 따라 공개되었습니다. 개발자는 가정 보안 작업에서 기본 모델의 1.9배 정확도를 보고합니다.",
           "**다운로드 크기.** [Ollama 라이브러리](https://ollama.com/llmvision/glimpse-v1)에는 5.0 GB 버전(Q8_0, 하드웨어가 감당하면 개발자가 강력히 권장)과 중간 수준의 품질 손실이 있다고 적힌 3.3 GB Q4_K_M 버전이 있습니다.",
           "**알려진 한계.** Glimpse-v1은 전용 프롬프트로 카메라 이미지 한 장을 요약하는 모델이며 채팅 모델이 아니고 영어만 지원합니다. 개발자는 LLM Vision의 메모리를 켜면 환각이 생기고(권장: 메모리 끄기), 자동차가 정지 상태로 판단되어 \"no activity\"가 나올 수 있다고 밝힙니다.",
-          "**신원 식별용이 아닙니다.** 모델 카드는 사람 식별, 생체 인식, 식별 가능한 사람의 감시, 안전에 중대한 판단을 위해 설계되지 않았다고 밝힙니다.",
+          "**신원 식별용이 아닙니다.** 모델 카드는 사람 식별, 생체 인식, 식별 가능한 사람의 감시, 사람의 검토 없이 내리는 안전에 중대한 판단을 위해 설계되지 않았다고 밝힙니다.",
           "**범용 모델.** 문서는 자체 호스팅용으로 gemma3:12b도 권장하며 12 GB VRAM에 들어간다고 말하고, 권장 Ollama 모델로 gemma3와 qwen2.5vl을 듭니다.",
           "**다른 기기의 Ollama.** Home Assistant와 Ollama가 서로 다른 기기에서 실행되면 문서는 OLLAMA_HOST를 0.0.0.0으로 설정하라고 합니다. 이렇게 하면 네트워크에서 Ollama에 접속할 수 있으므로 신뢰하는 네트워크에서만 하십시오."
         ]
@@ -3601,8 +3601,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "데이터 흐름과 개인정보",
         "content": [
           "**통합은 설정한 제공업체로만 이미지를 보내므로, 이미지가 가는 곳은 전적으로 그 선택에 달려 있습니다.** 내 하드웨어의 Ollama, Open WebUI, LocalAI라면 분석이 내부에 머물고, OpenAI, Anthropic, Google, OpenRouter, AWS, Groq, Azure AI라면 프레임이 해당 회사의 서버로 전송되어 그 회사의 약관이 적용됩니다.",
-          "개인정보 파일(2026년 2월 15일 시행)은 Home Assistant 통합에 텔레메트리가 없다고 밝힙니다. 개발자는 사용 데이터를 받지 않고, 어떤 제공업체를 설정했는지 볼 수 없으며, Home Assistant 데이터에 접근할 수 없습니다. 계정은 필요 없고 웹사이트만 Google Analytics를 사용합니다. 사이트는 분석된 이벤트가 Home Assistant 인스턴스를 벗어나지 않는다고 덧붙이지만, 통합 매니페스트는 이를 cloud polling으로 분류합니다.",
-          "데이터가 가는 곳을 넓힐 수 있는 설정이 두 가지 있습니다. 선택 사항인 대체(fallback) 제공업체는 실패한 요청을 두 번째 제공업체로 다시 시도하므로, 주 제공업체가 로컬이어도 클라우드 대체 제공업체가 프레임을 받을 수 있습니다. 저장된 이벤트를 Assist에 물으려면 대화 통합이 필요합니다. 문서는 OpenAI Conversation으로 테스트했다고 밝히며 Google과 Anthropic 통합도 작동할 것이라고 말합니다. 모두 이벤트 제목과 요약을 받게 되는 클라우드 서비스입니다. Open WebUI 자체도 확인하세요. 클라우드 모델에 연결되어 있으면 여기로 보낸 프레임은 해당 서비스로 전달됩니다."
+          "개인정보 파일(2026년 2월 15일 시행)은 Home Assistant 통합에 텔레메트리가 없다고 밝힙니다. 개발자는 사용 데이터를 받지 않고, 어떤 제공업체를 설정했는지 볼 수 없으며, Home Assistant 데이터에 접근할 수 없습니다. 개발자 측 계정은 필요 없고 웹사이트만 Google Analytics를 사용합니다. 사이트는 분석된 이벤트가 Home Assistant 인스턴스를 벗어나지 않는다고 덧붙이지만, 통합 매니페스트는 이를 cloud polling으로 분류합니다.",
+          "데이터가 가는 곳을 넓힐 수 있는 설정이 두 가지 있습니다. 선택 사항인 대체(fallback) 제공업체는 실패한 요청을 두 번째 제공업체로 다시 시도하므로, 주 제공업체가 로컬이어도 클라우드 대체 제공업체가 프레임을 받을 수 있습니다. 저장된 이벤트를 Assist에 물으려면 대화 통합이 필요합니다. 문서는 OpenAI Conversation으로 테스트했다고 밝히며 Google과 Anthropic 통합도 작동할 것이라고 말합니다. 모두 이벤트 제목과 요약을 받게 되는 클라우드 서비스입니다. Open WebUI 자체도 확인하세요. 클라우드 모델에 연결되어 있으면 여기로 보낸 프레임은 해당 서비스로 전달됩니다. 메모리(베타)를 켜면 저장해 둔 참조 이미지(사람이 담길 수 있음)가 이를 사용하는 요청마다 제공업체로 전송됩니다. 사람 인식에는 더 엄격한 생체정보 규정이 적용될 수 있습니다."
         ],
         "callouts": [
           {
@@ -3680,7 +3680,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "도움을 받거나 버그를 신고하려면 어디로 가나요?",
-            "a": "사이트는 GitHub Discussions, Discord 서버, Home Assistant 커뮤니티 글로 연결하며 연락처로 [hello@llmvision.org](mailto:hello@llmvision.org)를 안내합니다. \"Report a bug\" 링크는 메인 저장소가 아니라 별도의 대시보드 카드 저장소를 가리킵니다."
+            "a": "사이트는 GitHub Discussions, Discord 서버, Home Assistant 커뮤니티 글로 연결하며 연락처로 [hello@llmvision.org](mailto:hello@llmvision.org)를 안내합니다. \"Report a bug\" 링크는 메인 저장소가 아니라 별도의 대시보드 카드 저장소를 가리킵니다. 통합 자체의 버그는 README가 [메인 저장소의 Issues](https://github.com/valentinfrlch/ha-llmvision/issues)로 안내합니다."
           },
           {
             "q": "LLM Vision은 휴대전화용 카메라 앱인가요?",
@@ -3691,8 +3691,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "a": "문서에 따르면 Ollama로 실행하는 Glimpse-v1과 가장 잘 작동하며, 12 GB VRAM 안에서 자체 호스팅할 때는 gemma3:12b도 권장합니다. Glimpse-v1은 영어만 지원합니다. PromptQuorum은 모델을 비교하지 않았습니다."
           },
           {
-            "q": "LLM Vision으로 문을 열거나 보안 시스템으로 쓸 수 있나요?",
-            "a": "문서는 문을 자동으로 열거나 이와 비슷하게 중요한 동작에 쓰지 말라고 하며, Glimpse-v1 모델 카드는 긴급 대응의 유일한 신호로 쓰지 말라고 합니다. 비전 모델은 없는 것을 설명할 수 있습니다."
+            "q": "LLM Vision으로 문 잠금을 해제하거나 보안 시스템으로 쓸 수 있나요?",
+            "a": "문서는 문의 잠금을 자동으로 해제하거나 이와 비슷하게 중요한 동작에 쓰지 말라고 하며, Glimpse-v1 모델 카드는 긴급 대응의 유일한 신호로 쓰지 말라고 합니다. 비전 모델은 없는 것을 설명할 수 있습니다."
           },
           {
             "q": "현관에서 무슨 일이 있었는지 Home Assistant에 물을 수 있나요?",
