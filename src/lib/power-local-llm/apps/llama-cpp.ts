@@ -40,10 +40,10 @@ export const app: ToolRecord = {
   // line. This records the formal release (GitHub's own "Latest" marker),
   // matching what the article now states — not the build-numbered tag,
   // which changes too often to track as a single "version".
-  pqReview: { date: '2026-11-14', version: 'v1.0.0', versionSourceUrl: 'https://github.com/ggml-org/llama.cpp/releases/tag/v1.0.0' },
+  pqReview: { date: '2026-12-18', version: 'v1.2.0', versionSourceUrl: 'https://github.com/ggml-org/llama.cpp/releases/tag/v1.2.0' },
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-20; a missing key = not stated there, never false.
   compare: { openaiApi: true, nvidiaGpu: true, appleSilicon: true, amdGpu: true, cpuInference: true },
   lastVerifiedDate: '2026-09-20',
-  lastUpstreamUpdate: '2026-12-12', // GitHub API (latest release b13171 on 2026-12-11; last push 2026-12-12), read 2026-12-12
+  lastUpstreamUpdate: '2026-12-18', // GitHub API (latest formal release v1.2.0 on 2026-12-16; latest build-numbered release b13435 on 2026-12-17; last push 2026-12-18), read 2026-12-18
   lastUpstreamUpdateSource: 'https://github.com/ggml-org/llama.cpp',
 }
