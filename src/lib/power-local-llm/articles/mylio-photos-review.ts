@@ -614,6 +614,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Was die Quellen sagen': 'Das Handbuch zu Version 24.3 nennt 8 GB RAM (16 GB oder mehr empfohlen) und 64 GB freien Speicherplatz für die App, unter Windows zudem eine DirectX-12-GPU mit 4 GB GPU-Speicher; laut Mylios Speicherseite gelten die 64 GB für die App und ihre Arbeitsdateien, nicht für die Bibliothek',
           },
           { Punkt: 'Sprachen', 'Was die Quellen sagen': 'Der App-Store-Eintrag zeigt nur Englisch' },
+          { Punkt: 'Oberflächensprachen (Mylio-Support)', 'Was die Quellen sagen': 'Deutsch ist aufgeführt, neben unter anderem Englisch, Französisch, Spanisch, Japanisch und Koreanisch (Stand 25. September 2026, geprüft am 18. Dezember 2026). Das weicht von der Angabe im App Store oben ab' },
         ],
         note: 'Diese Angaben stammen von Mylios Download-Seite, den Support-Seiten, einer Handbuchseite zu Version 24.3 und dem US-App-Store-Eintrag; PromptQuorum hat weder Indexierungszeit noch Speicherverbrauch gemessen.',
       },
@@ -775,6 +776,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Wird das Projekt noch gepflegt?',
             a: 'Nach der Beleglage ja: Mylios Versionshinweise nennen Builds von Version 24.8 am 28. Juli, 11. August, 6. Oktober und 8. Oktober 2026.',
           },
+          {
+            q: 'Gibt es Mylio Photos auf Deutsch?',
+            a: 'Ja, laut Mylios Support-Artikel (Stand 25. September 2026) gehört Deutsch zu den unterstützten Sprachen. Der App-Store-Eintrag nennt dagegen nur Englisch. PromptQuorum hat die deutsche Oberfläche nicht geprüft; wie vollständig die Übersetzung ist, sollten Sie selbst nachsehen.',
+          },
+          {
+            q: 'Welche Voraussetzungen hat die Synchronisierung zwischen Geräten?',
+            a: 'Laut Mylios Handbuch zu Version 24.3 synchronisiert Mylio Photos+ per Peer-to-Peer direkt zwischen den Geräten. Alle müssen mit demselben Mylio-Konto angemeldet sein, die App ausführen und im selben Netzwerk liegen oder einander über das Internet erreichen. Auf Mobilgeräten läuft der Abgleich nur, wenn die App im Vordergrund ist.',
+          },
+          {
+            q: 'Kann ich die SmartTags in anderen Fotoprogrammen nutzen?',
+            a: 'Nicht ohne Weiteres. Im Handbuch zu Version 24.3 steht, dass SmartTags nicht in XMP-Metadatendateien gespeichert werden. Wichtige Tags müssen Sie zu Stichwörtern hochstufen, damit sie in den XMP-Dateien landen.',
+          },
         ],
       },
       verdict: {
@@ -802,6 +815,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Mylio: Ankündigung der kostenlosen Version](https://news.mylio.com/announcing-free-mylio-photos-software-without-file-limits-and-improved-mylio-photos-subscription/) — kostenlose Version und Funktionen von Mylio Photos+.',
           '[Mylio: Speicherbedarf](https://support.mylio.com/how-much-storage-do-i-need-for-mylio-photos) — Laufwerksgrößen und Vaults.',
           '[Mylio-Tarifseite](https://mylio.com/plans/) — Beschreibungen von LifeCalendar, Kartenansicht und SpaceSaver.',
+          '[Mylio-Support: Sprachen](https://support.mylio.com/is-mylio-photos-translated-into-my-language) — Liste der Oberflächensprachen. Stand 25. September 2026, geprüft am 18. Dezember 2026.',
+          '[Mylio-Handbuch: Geräte synchronisieren](https://manual.mylio.com/24.3/en/topic/keep-your-devices-in-sync) — Voraussetzungen. Version 24.3, geprüft am 18. Dezember 2026.',
+          '[Mylio-Handbuch: SmartTags verwenden](https://manual.mylio.com/24.3/en/topic/using-smarttags) — SmartTags und XMP. Version 24.3, geprüft am 18. Dezember 2026.',
         ],
       },
       relatedReading: {
@@ -1721,6 +1737,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           { '項目': 'メモリ・GPU・ディスク', '情報源の記載': 'バージョン24.3のマニュアルには、RAM 8 GB（16 GB以上を推奨）、アプリ用の空きディスク容量64 GB、Windowsではメモリ4 GBのDirectX 12対応GPUと記載されています。Mylioのストレージのページによると、64 GBはアプリと作業ファイル用で、ライブラリ用ではありません' },
           { '項目': '言語', '情報源の記載': 'App Storeの掲載情報では英語のみ' },
+          { '項目': '画面の言語（Mylioサポート記事）', '情報源の記載': '日本語を含み、英語、ドイツ語、韓国語、フランス語、スペイン語などに対応すると案内されています（2026年9月25日更新、2026年12月18日確認）。上のApp Storeの表示とは異なります' },
         ],
         note: 'これらの情報はMylioのダウンロードページ、サポートページ、バージョン24.3のマニュアルのページ、米国App Storeの掲載情報によるもので、PromptQuorumはインデックス作成にかかる時間やメモリ使用量を測定していません。',
       },
@@ -1882,6 +1899,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'このプロジェクトはまだメンテナンスされていますか？',
             a: '入手できる情報では、はい。Mylioのリリースノートには、バージョン24.8のビルドが2026年7月28日、8月11日、10月6日、10月8日に記載されています。',
           },
+          {
+            q: 'Mylio Photosは日本語に対応していますか？',
+            a: 'Mylioのサポート記事（2026年9月25日更新）の対応言語には日本語が含まれています。一方、App Storeの言語欄には英語のみが表示されています。PromptQuorumは日本語の画面を確認していないため、翻訳の範囲はご自身でお確かめください。',
+          },
+          {
+            q: '端末間の同期にはどんな条件がありますか？',
+            a: 'Mylioのバージョン24.3マニュアルによると、Mylio Photos+の同期は端末同士が直接通信するピアツーピア方式です。すべての端末が同じMylioアカウントにサインインしてアプリを起動していることと、同じネットワーク上にあるか、インターネット経由で互いに接続できることが必要です。モバイル端末では、アプリを前面に表示していないと同期されません。',
+          },
+          {
+            q: 'SmartTagは他の写真ソフトでも使えますか？',
+            a: 'そのままでは使えません。バージョン24.3マニュアルには、SmartTagはXMPメタデータファイルに保存されないと書かれています。残したいタグは、キーワードに昇格させるとXMPファイルに含められます。',
+          },
         ],
       },
       verdict: {
@@ -1909,6 +1938,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Mylioの無料版に関する発表](https://news.mylio.com/announcing-free-mylio-photos-software-without-file-limits-and-improved-mylio-photos-subscription/) — 無料版とMylio Photos+の機能。',
           '[Mylioのストレージの目安](https://support.mylio.com/how-much-storage-do-i-need-for-mylio-photos) — ドライブ容量とVault。',
           '[Mylioのプランページ](https://mylio.com/plans/) — LifeCalendar、地図ビュー、SpaceSaverの説明。',
+          '[Mylioサポート：対応言語](https://support.mylio.com/is-mylio-photos-translated-into-my-language) — 画面の言語一覧。2026年9月25日更新、2026年12月18日確認。',
+          '[Mylioマニュアル：端末の同期](https://manual.mylio.com/24.3/en/topic/keep-your-devices-in-sync) — 同期の条件。バージョン24.3、2026年12月18日確認。',
+          '[Mylioマニュアル：SmartTagの使い方](https://manual.mylio.com/24.3/en/topic/using-smarttags) — SmartTagとXMP。バージョン24.3、2026年12月18日確認。',
         ],
       },
       relatedReading: {
@@ -3163,6 +3195,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           { '항목': '메모리, GPU, 디스크', '출처의 설명': '버전 24.3 매뉴얼에는 RAM 8 GB(16 GB 이상 권장)와 앱용 여유 디스크 공간 64 GB, Windows에서는 GPU 메모리 4 GB의 DirectX 12 지원 GPU가 나와 있습니다. Mylio의 저장 공간 페이지에 따르면 64 GB는 앱과 작업 파일용이며 라이브러리용이 아닙니다' },
           { '항목': '언어', '출처의 설명': 'App Store 페이지에는 영어만 표시됩니다' },
+          { '항목': '화면 언어(Mylio 지원 문서)', '출처의 설명': '한국어를 포함해 영어, 일본어, 독일어, 프랑스어, 스페인어 등을 지원한다고 안내합니다(2026년 9월 25일 수정, 2026년 12월 18일 확인). 위의 App Store 표시와는 다릅니다' },
         ],
         note: '이 정보는 Mylio의 다운로드 페이지, 지원 페이지, 버전 24.3 매뉴얼 페이지, 미국 App Store 페이지에서 가져왔으며, PromptQuorum은 인덱싱 시간이나 메모리 사용량을 측정하지 않았습니다.',
       },
@@ -3324,6 +3357,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: '이 프로젝트는 아직 유지보수되고 있습니까?',
             a: '확인된 근거로는 그렇습니다. Mylio의 릴리스 노트에는 버전 24.8 빌드가 2026년 7월 28일, 8월 11일, 10월 6일, 10월 8일에 올라와 있습니다.',
           },
+          {
+            q: 'Mylio Photos는 한국어를 지원합니까?',
+            a: 'Mylio의 지원 문서(2026년 9월 25일 수정)에는 지원 언어에 한국어가 포함되어 있습니다. 반면 App Store의 언어 항목에는 영어만 표시됩니다. PromptQuorum은 한국어 화면을 확인하지 않았으므로 번역 범위는 직접 살펴보시기 바랍니다.',
+          },
+          {
+            q: '기기 간 동기화에는 어떤 조건이 있습니까?',
+            a: 'Mylio의 버전 24.3 매뉴얼에 따르면 Mylio Photos+의 동기화는 기기끼리 직접 연결하는 P2P 방식입니다. 모든 기기가 같은 Mylio 계정에 로그인해 앱을 실행 중이어야 하고, 같은 네트워크에 있거나 인터넷에서 서로 접근할 수 있어야 합니다. 모바일 기기에서는 앱이 화면 앞(포그라운드)에 떠 있어야 동기화됩니다.',
+          },
+          {
+            q: 'SmartTag는 다른 사진 프로그램에서도 보입니까?',
+            a: '자동으로는 보이지 않습니다. 버전 24.3 매뉴얼에는 SmartTag가 XMP 메타데이터 파일에 저장되지 않는다고 적혀 있습니다. 남기고 싶은 태그는 키워드로 승격해야 XMP 파일에 포함됩니다.',
+          },
         ],
       },
       verdict: {
@@ -3351,6 +3396,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Mylio 무료 버전 발표](https://news.mylio.com/announcing-free-mylio-photos-software-without-file-limits-and-improved-mylio-photos-subscription/) — 무료 버전과 Mylio Photos+ 기능.',
           '[Mylio 저장 공간 안내](https://support.mylio.com/how-much-storage-do-i-need-for-mylio-photos) — 드라이브 용량과 Vault.',
           '[Mylio 요금제 페이지](https://mylio.com/plans/) — LifeCalendar, 지도 보기, SpaceSaver 설명.',
+          '[Mylio 지원 언어 안내](https://support.mylio.com/is-mylio-photos-translated-into-my-language) — 화면 언어 목록. 2026년 9월 25일 수정, 2026년 12월 18일 확인.',
+          '[Mylio 매뉴얼: 기기 동기화](https://manual.mylio.com/24.3/en/topic/keep-your-devices-in-sync) — 동기화 조건. 버전 24.3, 2026년 12월 18일 확인.',
+          '[Mylio 매뉴얼: SmartTag 사용](https://manual.mylio.com/24.3/en/topic/using-smarttags) — SmartTag와 XMP. 버전 24.3, 2026년 12월 18일 확인.',
         ],
       },
       relatedReading: {
