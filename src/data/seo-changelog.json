@@ -107285,5 +107285,95 @@
       "period": "ja+zh+ko 28d 2026-11-21 to 2026-12-18"
     },
     "deployedAt": null
+  },
+  {
+    "id": "a3b8a031-5f7b-4a41-ac43-23e8c06523ad",
+    "slug": "/local-llms/best-local-llms-for-creative-writing",
+    "date": "2026-12-18T08:27:35.445Z",
+    "fields": [
+      {
+        "field": "en.metaDescription",
+        "old": "Best local LLMs for creative writing and poetry in 2026: Gemma 4 31B and Qwen3.8-27B on 24 GB, plus picks for 8, 12, 16 and 48 GB with Ollama tags.",
+        "new": "Best local AI models for creative writing in 2026: Gemma 4 31B and Qwen3.8-27B on 24 GB, picks for 8 to 48 GB, Ollama tags, editing and non-English tips."
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "創作向けローカルLLM 2026年版: VRAM別おすすめ",
+        "new": "小説・創作向けローカルLLM 2026: VRAM別おすすめ"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "2026年の創作・小説・詩向けローカルLLMを紹介。24 GBなら Gemma 4 31B と Qwen3.8-27B、8・12・16・48 GB向けの候補とOllamaタグもまとめました。",
+        "new": "2026年の小説・創作向けローカルLLMを紹介。24 GBはGemma 4 31BとQwen3.8-27B、8〜48 GBの候補、Ollamaタグ、日本語で書くコツもまとめました。"
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "창작 글쓰기 로컬 LLM 2026: VRAM별 추천",
+        "new": "소설 쓰기 로컬 AI·LLM 추천 2026: VRAM별"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "2026년 창작 글쓰기, 소설, 시에 맞는 로컬 LLM 추천. 24 GB는 Gemma 4 31B와 Qwen3.8-27B, 8·12·16·48 GB 구간 추천과 Ollama 태그를 정리했습니다.",
+        "new": "2026년 소설·창작 글쓰기용 로컬 AI·LLM 추천. 24 GB는 Gemma 4 31B와 Qwen3.8-27B, 8~48 GB 구간, Ollama 태그, 한국어 글쓰기 팁을 정리했습니다."
+      }
+    ],
+    "reason": "Full refresh: en meta, ja/ko title and meta adapted to GSC queries",
+    "queries": [
+      "小説 ローカルllm",
+      "創作 ローカルllm",
+      "소설 쓰기 로컬 llm",
+      "local llm creative writing"
+    ],
+    "baseline": {
+      "position": 7.9,
+      "impressions": 7077,
+      "clicks": 199,
+      "ctr": 0.02811925957326551,
+      "period": "en+ja+ko 28d 2026-11-21 to 2026-12-18"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "d9912f6f-ac4e-4688-b081-00cd574cf8dd",
+    "slug": "/local-llms/local-llm-security-privacy-checklist",
+    "date": "2026-12-18T08:38:35.035Z",
+    "fields": [
+      {
+        "field": "es.metaDescription",
+        "old": "¿Es seguro LM Studio? ¿Y Ollama? Checklist de 12 pasos: qué envía cada herramienta, el parche de CVE-2026-7482 en Ollama, telemetría y puerto 11434.",
+        "new": "¿Es seguro LM Studio? LLM privado y seguro: qué envía cada herramienta, fallo de llama.cpp CVE-2026-43632, parche CVE-2026-7482 y checklist de 12 pasos."
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Ist LM Studio sicher? Und Ollama? 12-Punkte-Checkliste für lokale LLMs: Was jedes Tool sendet, Ollama CVE-2026-7482, Telemetrie, Port 11434.",
+        "new": "Ist LM Studio sicher? LLM lokal absichern: Was Tools senden, llama.cpp-Lücke CVE-2026-43632, Ollama-Fix CVE-2026-7482, Checkliste mit 12 Schritten."
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "LM StudioやOllamaは安全？ローカルLLMのセキュリティリスクと対策を12項目で解説。各ツールの通信内容、Ollama CVE-2026-7482の修正、テレメトリ、ポート11434の保護を確認できます。",
+        "new": "LM Studioは安全？ローカルLLMのセキュリティ対策と危険性を12項目で解説。各ツールの通信内容、llama.cppとOllamaの脆弱性、ポート11434の保護を確認できます。"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "LM Studio와 Ollama는 안전한가? 로컬 LLM 보안 12단계 체크리스트: 도구별 전송 데이터, Ollama CVE-2026-7482 수정, 텔레메트리, 포트 11434 격리.",
+        "new": "LM Studio는 안전한가? 로컬 LLM 보안 체크리스트 12단계: 도구별 전송 데이터, llama.cpp·Ollama 취약점, 노출된 API, 텔레메트리, 거버넌스 문서화."
+      }
+    ],
+    "reason": "Full refresh: meta descriptions updated (llama.cpp and Ollama flaws, security queries)",
+    "queries": [
+      "lm studio privacy",
+      "lm studio 安全性",
+      "ローカルllm セキュリティ対策",
+      "ローカルllm 危険性",
+      "로컬 llm 보안"
+    ],
+    "baseline": {
+      "position": 6.8,
+      "impressions": 4226,
+      "clicks": 87,
+      "ctr": 0.020586843350686227,
+      "period": "es+de+ja+ko 28d 2026-11-21 to 2026-12-18"
+    },
+    "deployedAt": null
   }
 ]
