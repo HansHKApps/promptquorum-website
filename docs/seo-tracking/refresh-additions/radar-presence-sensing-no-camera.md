@@ -424,3 +424,21 @@ Fourth pass, 2026-12-18 (independent review), all 9 locales unless noted:
 | LD2450 item (ja, ar, ko) | Wording reading as "not safe" | Meaning drift from EN. |
 | Community source link | post 732 | The quoted sentence is post 728. |
 
+
+## 2026-12-18 (vs origin/main)
+- Gibt es einen Radar-Präsenzmelder mit Zigbee und Netzbetrieb?
+- Ein Beispiel ist der Sonoff SNZB-06P. Laut [Hersteller-Handbuch](https://help.sonoff.tech/docs/snzb-06p/) arbeitet er mit 5,8-GHz-Radar und Zigbee 3.0, wird über USB-C mit 5 V versorgt und erfasst radial etwa 4 m. Gateways von Philips, IKEA und Fritzbox werden laut Handbuch nicht unterstützt. [Zigbe
+- [Sonoff: SNZB-06P – Handbuch](https://help.sonoff.tech/docs/snzb-06p/)
+- [Zigbee2MQTT: SONOFF SNZB-06P](https://www.zigbee2mqtt.io/devices/SNZB-06P.html)
+- 海外通販のモジュールやESP32ボードを日本で使う場合は、先に技適マークを確認してください。マークのない無線機は、使うと電波法違反となるおそれがあります（[近畿総合通信局の案内](https://www.soumu.go.jp/soutsu/kinki/kankyou/guide/gaikoku.html)、2026年12月18日確認）。
+- 海外から取り寄せたレーダーセンサーやモジュールは日本で使えますか？
+- 使う前に技適マーク（技術基準適合証明）を確認してください。総務省の[近畿総合通信局の案内](https://www.soumu.go.jp/soutsu/kinki/kankyou/guide/gaikoku.html)は、外国規格の無線機を国内で使うと電波法違反となるおそれがあるとしています（2026年12月18日確認）。海外ストアで買うレーダーセンサーのほか、自作に使うレーダーモジュールやESP32ボードも電波を出すため、型番ごとに確認が必要です。この記事で紹介した製品の技適取得状況は確認していません。一般的な情報であり、法的な助言ではありません。
+- 日本の販売店で買える電池式のミリ波人感センサーはありますか？
+- 選択肢の一つがSwitchBot 人感センサーProです。[SwitchBotの発表](https://prtimes.jp/main/html/rd/p/000000132.000057002.html)によると、PIRと60GHzミリ波レーダーを搭載し、単4電池2本で約2年（1日約10回、1回30分の反応を想定した目安）、検知範囲は動いている人で最大約8m、静止している人で約5mです。2025年10月31日の発売時の公式価格は4,980円（税込）でした。[Home AssistantのSwitchBot連携](https://www.home-assistant.io/integratio
+- [近畿総合通信局：外国製無線機と技適マーク](https://www.soumu.go.jp/soutsu/kinki/kankyou/guide/gaikoku.html)
+- [SwitchBot：人感センサーPro発売の発表](https://prtimes.jp/main/html/rd/p/000000132.000057002.html)
+- [Home Assistant: SwitchBot Bluetooth連携](https://www.home-assistant.io/integrations/switchbot/)
+- 모듈이나 ESP32 보드를 해외직구한다면 전파인증(KC) 면제는 개인 사용 목적의 1대 기준이며, 제품별로 적용됩니다([국립전파연구원 면제 안내](https://www.rra.go.kr/ko/popup/popup_100430.jsp), [중고판매 안내](https://www.rra.go.kr/ko/notice/noticeList_view.do?nb_seq=4992&nb_type=0), 2026년 12월 18일 확인).
+- 국립전파연구원의 [적합성평가 면제 안내](https://www.rra.go.kr/ko/popup/popup_100430.jsp)에 따르면 개인이 사용할 목적으로 반입하는 기자재는 1대가 면제 대상이며, 반입일로부터 1년 이내에 판매하는 경우는 제외됩니다. [연구원의 중고판매 안내](https://www.rra.go.kr/ko/notice/noticeList_view.do?nb_seq=4992&nb_type=0)는 이 1대를 제품별로 적용한다고 설명합니다. 따라서 여러 방에 달려고 같은 모듈이나 센서를 여러 개 들여오면 면제 범위를 
+- [국립전파연구원: 적합성평가 면제 세부범위](https://www.rra.go.kr/ko/popup/popup_100430.jsp)
+- [국립전파연구원: 해외직구 제품 중고판매 안내](https://www.rra.go.kr/ko/notice/noticeList_view.do?nb_seq=4992&nb_type=0)
