@@ -672,6 +672,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Funktioniert Obscurify.ai offline?',
             a: 'Nur der lokale Modus, nachdem die Modelldatei von Hugging Face geladen wurde; Hugging Face sieht dabei Ihre IP-Adresse und die gewählte Datei. Der Cloud-Chat braucht eine Verbindung.',
           },
+          {
+            q: 'Gibt es Obscurify.ai auf Deutsch?',
+            a: 'Die Bedienoberfläche ist englisch. Laut dem deutschen Google-Play-Eintrag ist die Android-App auf Englisch, die KI-Modelle antworten aber auf Deutsch, wenn Sie auf Deutsch schreiben; auch die Weboberfläche ist englisch. PromptQuorum hat die Qualität deutscher Antworten nicht getestet, sie kann je nach Modell unterschiedlich ausfallen.',
+          },
+          {
+            q: 'Was gilt bei Obscurify.ai für die DSGVO?',
+            a: 'Betreiber ist die US-Firma CryptoTalks LLC. Laut Datenschutzerklärung hat sie weder im EWR noch im Vereinigten Königreich eine Niederlassung. Soweit EU-Datenschutzrecht gilt, verarbeitet sie Daten nach eigener Angabe zur Vertragserfüllung und aufgrund berechtigter Interessen und nennt Rechte auf Auskunft, Berichtigung, Löschung, Einschränkung und Datenübertragbarkeit sowie das Beschwerderecht bei Ihrer Aufsichtsbehörde. Um Ihre Daten zu finden, braucht sie Ihren Kontocode. Die Nutzungsbedingungen nennen das Recht des US-Bundesstaats Maryland und dortige Gerichte. Ob der Dienst für personenbezogene Daten im Unternehmen zulässig ist, hat PromptQuorum nicht geprüft; dies ist keine Rechtsberatung.',
+          },
         ],
       },
       verdict: {
@@ -1608,7 +1616,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '質問': '支払いは追跡できる？',
-            '情報源の記載': 'チャージは追跡可。バウチャーは口座と非連結（Stripeはカードを把握）',
+            '情報源の記載': '通常の入金は追跡可。バウチャーはアカウントと非連結（Stripeはカードを把握）',
           },
           {
             '質問': '利用できる人は？',
@@ -1709,6 +1717,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             q: 'Obscurify.aiはオフラインで使えますか。',
             a: '使えるのはローカルモードのみで、Hugging Faceからモデルファイルをダウンロードした後です。その際Hugging FaceにはIPアドレスと選んだファイルが分かります。クラウドチャットには接続が必要です。',
+          },
+          {
+            q: 'Obscurify.aiは日本語に対応していますか。',
+            a: '画面表示は英語です。日本語版のGoogle Playの掲載情報によると、Androidアプリの画面は英語ですが、日本語で話しかけるとAIモデルは日本語で答えます。ウェブ版の画面も英語です。PromptQuorumは日本語の回答品質を検証しておらず、品質は選ぶモデルによって変わる可能性があります。',
           },
         ],
       },
@@ -2992,7 +3004,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '질문': '결제를 추적할 수 있나요?',
-            '출처의 설명': '일반 충전 가능. 바우처는 계정과 미연결(Stripe는 카드 확인)',
+            '출처의 설명': '일반 충전은 추적 가능. 바우처는 계정과 미연결(Stripe는 카드 확인)',
           },
           {
             '질문': '누가 쓸 수 있나요?',
@@ -3093,6 +3105,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             q: 'Obscurify.ai는 오프라인에서 작동하나요?',
             a: 'Hugging Face에서 모델 파일을 내려받은 뒤의 로컬 모드만 가능합니다. 이때 Hugging Face는 IP 주소와 선택한 파일을 알 수 있습니다. 클라우드 채팅에는 연결이 필요합니다.',
+          },
+          {
+            q: 'Obscurify.ai는 한국어를 지원하나요?',
+            a: '화면 표시는 영어입니다. 한국어 Google Play 등록 정보에 따르면 Android 앱 화면은 영어이지만, 한국어로 쓰면 AI 모델이 한국어로 답합니다. 웹 화면도 영어입니다. PromptQuorum은 한국어 답변 품질을 테스트하지 않았으며, 품질은 선택한 모델에 따라 다를 수 있습니다.',
           },
         ],
       },
