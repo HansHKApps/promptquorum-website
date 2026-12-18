@@ -2217,7 +2217,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '获取方式': '[GitHub](https://github.com/artcc/openclient-llm)（AGPL v3.0）',
           },
         ],
-        note: '评测版本：1.8.0，App Store 显示更新于 2026年12月18日（GitHub 列有 12月15日的 Mac 版 1.8.5）。应用免费，任何功能都无需购买。可选支持（美国区商店，2026年12月18日核对）：打赏 2.99、3.99 或 8.99 美元，或订阅每月 2.99 美元、每年 8.99 美元。',
+        note: '评测版本：1.8.0，App Store 显示更新于 2026年12月18日（GitHub 列有 12月15日的 Mac 版 1.8.5）。应用免费，任何功能都无需购买。可选支持（美国区商店）：打赏 2.99、3.99 或 8.99 美元，或订阅每月 2.99 美元、每年 8.99 美元。',
       },
       onDevice: {
         id: 'on-device-models',
@@ -2353,7 +2353,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: '来源',
         items: [
-          '[App Store 上的 OpenClient](https://apps.apple.com/us/app/id6761379499) — 版本、更新日期、价格、支持档位、系统要求和版本说明，2026年12月18日核对。',
+          '[App Store 上的 OpenClient](https://apps.apple.com/us/app/id6761379499) — 版本、更新日期、价格、支持档位、系统要求和版本说明。',
           '[OpenClient 网站](https://www.arturocarreterocalvo.com/openclient-llm/) — 设备端模型、支持的服务器和收费说明。',
           '[隐私政策](https://www.arturocarreterocalvo.com/openclient-llm/privacy.html)和[使用条款](https://www.arturocarreterocalvo.com/openclient-llm/terms) — 数据处理、第三方服务和购买；均为 2026年12月14日版。',
           '[GitHub 上的 artcc/openclient-llm](https://github.com/artcc/openclient-llm) — README、AGPL v3.0 许可证、版本发布、路线图链接和贡献者。',

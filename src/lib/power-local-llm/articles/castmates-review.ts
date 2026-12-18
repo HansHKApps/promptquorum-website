@@ -2737,8 +2737,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: '来源',
         items: [
-          '[App Store 上的 Castmates](https://apps.apple.com/us/app/castmates-ai-characters/id6785844694) — 价格、版本历史、系统要求、年龄分级和隐私标签，2026 年 12 月 18 日核对。',
-          '[Castmates 官网](https://get-castmates.com) — 功能、价格、设备上运行的说法和常见问题，2026 年 12 月 18 日核对。',
+          '[App Store 上的 Castmates](https://apps.apple.com/us/app/castmates-ai-characters/id6785844694) — 价格、版本历史、系统要求、年龄分级和隐私标签。',
+          '[Castmates 官网](https://get-castmates.com) — 功能、价格、设备上运行的说法和常见问题。',
           '[Castmates 隐私政策](https://get-castmates.com/privacy) — 数据处理、分析和模型托管，2026 年 10 月 10 日更新。',
           '[Castmates 内容与安全页面](https://get-castmates.com/age-suitability) — 年龄验证、Mature 模式和内容过滤器。2026 年 6 月 30 日更新。',
           '开发者致 PromptQuorum 的消息，2026 年 10 月 26 日 — 更新后的角色与场景数量、设备端语音识别与语音引擎，以及角色卡导入的细节；未经独立验证。',

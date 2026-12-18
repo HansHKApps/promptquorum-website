@@ -2760,7 +2760,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '来源',
         items: [
           '[Obscurify.ai 官网](https://obscurify.ai) 和 [About 页面](https://obscurify.ai/about) — 产品介绍、运营方和上线时间、访客限制。',
-          '[Obscurify.ai 价格页面](https://obscurify.ai/pricing) — 套餐和计费，2026年12月18日核对。',
+          '[Obscurify.ai 价格页面](https://obscurify.ai/pricing) — 套餐和计费。',
           '[隐私政策](https://obscurify.ai/privacy) 和 [服务条款](https://obscurify.ai/terms) — 数据、保留期限、提供商、支付和使用资格；均于 2026年12月11日更新。',
           '[加密模式页面](https://obscurify.ai/end-to-end-encrypted-ai-chat) 和 [本地模式教程](https://obscurify.ai/tutorials/local_mode) — 两种模式的原理与限制。',
           '[GitHub 上的 Obscurify-ai](https://github.com/Obscurify-ai) — 源代码、许可证、版本和 README。',

@@ -2463,11 +2463,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: '来源',
         items: [
-          '[App Store 上的 On-Device AI Translator](https://apps.apple.com/us/app/on-device-ai-translator/id6759458075) — 描述、版本历史、系统要求、评分、应用内购买和隐私标签,核对于 2026 年 12 月 18 日。',
-          '[开发者支持页面](https://on-device-ai-application.github.io/translator-site/) — 开发者的英语和中文支持页面,核对于 2026 年 12 月 18 日。',
-          '[隐私政策](https://on-device-ai-application.github.io/translator-site/privacy_zh.html) — 数据处理与网络使用,自 2025 年 1 月 1 日起生效,核对于 2026 年 12 月 18 日。',
-          '[Apple:在 iPhone 上更改“翻译”设置](https://support.apple.com/zh-cn/guide/iphone/iphddb6e7264/ios) — 语言下载和设备端翻译设置,核对于 2026 年 12 月 18 日。',
-          'Hugging Face 模型卡:[Hy-MT2 1.8B](https://huggingface.co/tencent/Hy-MT2-1.8B)、[TranslateGemma 4B](https://huggingface.co/google/translategemma-4b-it)、[Qwen3 0.6B](https://huggingface.co/Qwen/Qwen3-0.6B) 和 [Qwen2.5 3B](https://huggingface.co/Qwen/Qwen2.5-3B-Instruct) — 许可证,核对于 2026 年 12 月 18 日。',
+          '[App Store 上的 On-Device AI Translator](https://apps.apple.com/us/app/on-device-ai-translator/id6759458075) — 描述、版本历史、系统要求、评分、应用内购买和隐私标签。',
+          '[开发者支持页面](https://on-device-ai-application.github.io/translator-site/) — 开发者的英语和中文支持页面。',
+          '[隐私政策](https://on-device-ai-application.github.io/translator-site/privacy_zh.html) — 数据处理与网络使用,自 2025 年 1 月 1 日起生效。',
+          '[Apple:在 iPhone 上更改“翻译”设置](https://support.apple.com/zh-cn/guide/iphone/iphddb6e7264/ios) — 语言下载和设备端翻译设置。',
+          'Hugging Face 模型卡:[Hy-MT2 1.8B](https://huggingface.co/tencent/Hy-MT2-1.8B)、[TranslateGemma 4B](https://huggingface.co/google/translategemma-4b-it)、[Qwen3 0.6B](https://huggingface.co/Qwen/Qwen3-0.6B) 和 [Qwen2.5 3B](https://huggingface.co/Qwen/Qwen2.5-3B-Instruct) — 许可证。',
         ],
       },
       relatedReading: {

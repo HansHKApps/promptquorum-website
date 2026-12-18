@@ -3200,7 +3200,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[GitHub 上的 Tolaria](https://github.com/refactoringhq/tolaria) — README、文档、发布渠道和遥测设计说明；最新提交于 2026年12月18日。',
           '[稳定版发布 v2026-12-04](https://github.com/refactoringhq/tolaria/releases/tag/v2026-12-04) — 安装包文件和发布日期。',
           '[Tolaria 隐私政策](https://tolaria.md/privacy) — 仅适用于 Android 应用，最近更新于 2026年12月15日。',
-          '[Obsidian 价格](https://obsidian.md/zh/pricing)和[许可证概览](https://obsidian.md/zh/license) — 用于对比，核对于 2026年12月18日。',
+          '[Obsidian 价格](https://obsidian.md/zh/pricing)和[许可证概览](https://obsidian.md/zh/license) — 用于对比。',
         ],
       },
       relatedReading: {
