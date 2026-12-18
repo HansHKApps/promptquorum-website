@@ -361,3 +361,46 @@
 80. [ar] "**من لا يرغب في تشغيل Ollama.** بدونه تأتي الإجابا…": Corrected: another local OpenAI-compatible server also works, and a configured remote provider need not be a cloud vendor.
 81. [ar] "يقدّمه README كبديل مجاني لسطح المكتب يعمل دون اتص…": Answer extended with the 16 July 2026 rename; README attribution and "did not compare features" are kept.
 82. [ar] "[مراجعة Hyperlink (Nexa AI)](/ar/power-local-llm/h…": Link kept, annotated as no longer downloadable; a SurfSense link was added next to it.
+83. [en] "By default the notebooks, sources and chats are st…": Kept word for word and extended: a remote provider that also creates embeddings receives document text during indexing.
+84. [en] "**AI Notebook can run chat and embeddings on your …": Kept and extended: states that the OpenRouter, Groq, Mistral and Together presets are remote services.
+85. [en] "Remote providers receive the text used for answers…": Narrower claim corrected: remote providers can receive documents to embed, not only the text used for answers.
+86. [en] "Installers are unsigned; no Linux build found.…": Corrected: the Mac build is ad-hoc signed, so "unsigned" was wrong; the accurate point is the missing paid certificate. The Linux finding stays.
+87. [en] "The caveats are maturity and verifiability: an ear…": Same verdict and caveats; only "unsigned installers" is replaced by "installers without a paid signing certificate".
+88. [de] "Standardmäßig liegen Notizbücher, Quellen und Chat…": Kept word for word and extended: a remote provider that also creates embeddings receives document text during indexing.
+89. [de] "**AI Notebook kann Chat und Embeddings auf Ihrem G…": Kept and extended: states that the OpenRouter, Groq, Mistral and Together presets are remote services.
+90. [de] "Entfernte Anbieter erhalten den für Antworten genu…": Narrower claim corrected: remote providers can receive documents to embed, not only the text used for answers.
+91. [de] "Installer sind unsigniert; ein Linux-Build wurde n…": Corrected: the Mac build is ad-hoc signed, so "unsigned" was wrong; the accurate point is the missing paid certificate. The Linux finding stays.
+92. [de] "Die Einschränkungen sind Reife und Überprüfbarkeit…": Same verdict and caveats; only "unsigned installers" is replaced by "installers without a paid signing certificate".
+93. [fr] "Par défaut, les carnets, les sources et les conver…": Kept word for word and extended: a remote provider that also creates embeddings receives document text during indexing.
+94. [fr] "**AI Notebook peut exécuter le chat et les embeddi…": Kept and extended: states that the OpenRouter, Groq, Mistral and Together presets are remote services.
+95. [fr] "Les fournisseurs distants reçoivent le texte utili…": Narrower claim corrected: remote providers can receive documents to embed, not only the text used for answers.
+96. [fr] "Installateurs non signés ; aucune version Linux tr…": Corrected: the Mac build is ad-hoc signed, so "unsigned" was wrong; the accurate point is the missing paid certificate. The Linux finding stays.
+97. [fr] "Les réserves sont la maturité et la vérifiabilité …": Same verdict and caveats; only "unsigned installers" is replaced by "installers without a paid signing certificate".
+98. [es] "De forma predeterminada, los cuadernos, las fuente…": Kept word for word and extended: a remote provider that also creates embeddings receives document text during indexing.
+99. [es] "**AI Notebook puede ejecutar el chat y los embeddi…": Kept and extended: states that the OpenRouter, Groq, Mistral and Together presets are remote services.
+100. [es] "Los proveedores remotos reciben el texto usado par…": Narrower claim corrected: remote providers can receive documents to embed, not only the text used for answers.
+101. [es] "Instaladores sin firmar; no se encontró versión pa…": Corrected: the Mac build is ad-hoc signed, so "unsigned" was wrong; the accurate point is the missing paid certificate. The Linux finding stays.
+102. [es] "Las reservas son la madurez y la verificabilidad: …": Same verdict and caveats; only "unsigned installers" is replaced by "installers without a paid signing certificate".
+103. [pt] "Por padrão, os cadernos, as fontes e os chats fica…": Kept word for word and extended: a remote provider that also creates embeddings receives document text during indexing.
+104. [pt] "**O AI Notebook pode executar o chat e os embeddin…": Kept and extended: states that the OpenRouter, Groq, Mistral and Together presets are remote services.
+105. [pt] "Provedores remotos recebem o texto usado nas respo…": Narrower claim corrected: remote providers can receive documents to embed, not only the text used for answers.
+106. [pt] "Instaladores sem assinatura; nenhum build para Lin…": Corrected: the Mac build is ad-hoc signed, so "unsigned" was wrong; the accurate point is the missing paid certificate. The Linux finding stays.
+107. [pt] "As ressalvas são maturidade e verificabilidade: ve…": Same verdict and caveats; only "unsigned installers" is replaced by "installers without a paid signing certificate".
+108. [ja] "既定では、ノートブック、ソース、チャットは自分のPC上のローカルデータベースに保存されます。Anth…": Kept word for word and extended: a remote provider that also creates embeddings receives document text during indexing.
+109. [ja] "**AI Notebookはチャットと埋め込みを自分のデバイス上で実行できますが、リモートのプロバイ…": Kept and extended: states that the OpenRouter, Groq, Mistral and Together presets are remote services.
+110. [ja] "リモートのプロバイダーには回答に使うテキストが送られます。…": Narrower claim corrected: remote providers can receive documents to embed, not only the text used for answers.
+111. [ja] "インストーラーは未署名で、Linux版は見つかりませんでした。…": Corrected: the Mac build is ad-hoc signed, so "unsigned" was wrong; the accurate point is the missing paid certificate. The Linux finding stays.
+112. [ja] "注意点は成熟度と検証のしやすさです。開発者1人による初期バージョン、未署名のインストーラー、OCRな…": Same verdict and caveats; only "unsigned installers" is replaced by "installers without a paid signing certificate".
+113. [zh] "默认情况下，笔记本、来源和对话保存在你电脑上的本地数据库中。如果你接入Anthropic、OpenA…": Kept word for word and extended: a remote provider that also creates embeddings receives document text during indexing.
+114. [zh] "**AI Notebook可以在你的设备上运行对话和嵌入，但也支持远程提供商，因此隐私结果取决于你的…": Kept and extended: states that the OpenRouter, Groq, Mistral and Together presets are remote services.
+115. [zh] "需要注意的是成熟度和可验证性：一名开发者的早期版本、未签名的安装包、没有OCR，以及PromptQu…": Same verdict and caveats; only "unsigned installers" is replaced by "installers without a paid signing certificate".
+116. [ko] "기본적으로 노트북, 소스, 채팅은 내 컴퓨터의 로컬 데이터베이스에 저장됩니다. Anthro…": Kept word for word and extended: a remote provider that also creates embeddings receives document text during indexing.
+117. [ko] "**AI Notebook은 채팅과 임베딩을 내 기기에서 실행할 수 있지만 원격 제공자도 지…": Kept and extended: states that the OpenRouter, Groq, Mistral and Together presets are remote services.
+118. [ko] "원격 제공자는 답변에 쓰이는 텍스트를 받습니다.…": Narrower claim corrected: remote providers can receive documents to embed, not only the text used for answers.
+119. [ko] "설치 파일은 서명되지 않았고 Linux 빌드는 찾지 못했습니다.…": Corrected: the Mac build is ad-hoc signed, so "unsigned" was wrong; the accurate point is the missing paid certificate. The Linux finding stays.
+120. [ko] "유의할 점은 성숙도와 검증 가능성입니다. 개발자 한 명의 초기 버전, 서명되지 않은 설치 …": Same verdict and caveats; only "unsigned installers" is replaced by "installers without a paid signing certificate".
+121. [ar] "افتراضيًا تُحفظ الدفاتر والمصادر والمحادثات في قاع…": Kept word for word and extended: a remote provider that also creates embeddings receives document text during indexing.
+122. [ar] "**يمكن لـ AI Notebook تشغيل الدردشة والتضمينات على…": Kept and extended: states that the OpenRouter, Groq, Mistral and Together presets are remote services.
+123. [ar] "يتلقى المزوّدون البعيدون النص المستخدم في الإجابات…": Narrower claim corrected: remote providers can receive documents to embed, not only the text used for answers.
+124. [ar] "المثبّتات غير موقّعة؛ ولم يُعثر على إصدار لنظام Li…": Corrected: the Mac build is ad-hoc signed, so "unsigned" was wrong; the accurate point is the missing paid certificate. The Linux finding stays.
+125. [ar] "التحفظات هي النضج وإمكانية التحقق: إصدار مبكر من م…": Same verdict and caveats; only "unsigned installers" is replaced by "installers without a paid signing certificate".

@@ -45,7 +45,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       en: {
         question: 'Does AI Notebook keep my documents on my computer?',
-        answer: 'By default the notebooks, sources and chats are stored in a local database on your machine. If you connect Anthropic, OpenAI or another remote endpoint, the text used for answers goes to that provider. PromptQuorum did not inspect network traffic, so the privacy claims remain the maker\'s own.',
+        answer: 'By default the notebooks, sources and chats are stored in a local database on your machine. If you connect Anthropic, OpenAI or another remote endpoint, the text used for answers goes to that provider; if it also creates the embeddings, your document text is sent to it during indexing. PromptQuorum did not inspect network traffic, so the privacy claims remain the maker\'s own.',
         bullets: [
           'Sources can be PDF, Word, PowerPoint, Excel, Markdown, text files or web pages, and answers carry numbered [N] citations that open the matching excerpt.',
           'The default local setup uses Ollama with the models llama3.2:3b and nomic-embed-text, a download of about 5 GB.',
@@ -147,7 +147,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'what-is-ai-notebook',
         title: 'What AI Notebook Is',
         content: [
-          '**AI Notebook is a research notebook that answers from your own sources, not from the open web.** You collect sources in a notebook, the app splits and indexes them on your computer, and each answer carries numbered citations that open the matching excerpt.',
+          '**AI Notebook is a research notebook that answers from your own sources, not from the open web.** You collect sources in a notebook, the app splits and indexes them on your computer, and each answer carries numbered citations that open the matching excerpt. With a remote embedding provider, the text is sent to it for indexing.',
           'The maker is Lukáš Oplt, who publishes it as an open-source project on GitHub; the README calls it an offline alternative to Google NotebookLM. This review draws on the website and repository only, so answer quality, retrieval accuracy and stability are not rated here.',
         ],
         items: [
@@ -164,8 +164,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'local-vs-cloud',
         title: 'Local vs. Cloud: Where Your Text Goes',
         content: [
-          '**AI Notebook can run chat and embeddings on your device, but it also supports remote providers, so the privacy result depends on your choice.** Local use goes through Ollama or another server that speaks the OpenAI API; the release notes list presets for LM Studio and vLLM. An Open WebUI server on your network works for chat only.',
-          'Anthropic and OpenAI are available for chat, and OpenAI also for embeddings; those calls leave your device. The README lists the other outbound calls: web pages you add by URL, an optional once-a-day update check against api.github.com, and optional web search. For Windows the README lists Ollama as the requirement for local AI, although its provider table also names OpenAI-compatible servers such as LM Studio.',
+          '**AI Notebook can run chat and embeddings on your device, but it also supports remote providers, so the privacy result depends on your choice.** Local use goes through Ollama or another server that speaks the OpenAI API; the release notes list presets for LM Studio and vLLM. The presets for OpenRouter, Groq, Mistral and Together are remote services. An Open WebUI server on your network works for chat only.',
+          'Anthropic and OpenAI are available for chat, and OpenAI also for embeddings; those calls leave your device. The README lists the other outbound calls: web pages you add by URL, a once-a-day update check against api.github.com (on by default, can be switched off), and optional web search. The README lists Ollama as a requirement on macOS and for local AI on Windows, although its provider table also names OpenAI-compatible servers such as LM Studio.',
           'Setup needs the internet too: Ollama and its models are downloaded once (about 5 GB for the default pair), and the Windows installer adds Microsoft’s WebView2 runtime if it is missing. According to the source code, the optional web search sends your query to DuckDuckGo’s Instant Answer API.',
         ],
       },
@@ -202,12 +202,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'Benefit': 'Flexible providers',
             'What it means in real use': 'Switch between Ollama, OpenAI-compatible servers and cloud models.',
-            'Limitation / caveat': 'Remote providers receive the text used for answers.',
+            'Limitation / caveat': 'Remote providers get answer text, or documents to embed.',
           },
           {
             'Benefit': 'Mac and Windows',
             'What it means in real use': 'One app on both systems.',
-            'Limitation / caveat': 'Installers are unsigned; no Linux build found.',
+            'Limitation / caveat': 'No paid signing certificate; no Linux build found.',
           },
         ],
       },
@@ -247,12 +247,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Platforms': 'Mac, Windows',
             'Price and license': 'Free, proprietary',
             'Role': 'On-device file search',
-            'Key difference': 'No longer downloadable from official channels',
+            'Key difference': 'Official download gone (checked 13 Dec 2026)',
           },
           {
             'App': '[SurfSense](/power-local-llm/surfsense-review)',
             'Platforms': 'Windows, Apple Silicon Mac, Linux',
-            'Price and license': 'Free app, Apache 2.0; own web plugins paid',
+            'Price and license': 'Free, Apache 2.0',
             'Role': 'Desktop research agent',
             'Key difference': 'Also produces slides, reports and podcasts',
           },
@@ -321,7 +321,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Verdict',
         content: [
           'AI Notebook is a good fit if you want a free, open-source, NotebookLM-style notebook over your own files on Mac or Windows and are ready to run Ollama so the AI stays on your device.',
-          'The caveats are maturity and verifiability: an early version from one developer, unsigned installers, no OCR, and privacy and answer-quality claims that PromptQuorum could not check. Try it with a small set of non-sensitive documents first.',
+          'The caveats are maturity and verifiability: an early version from one developer, installers without a paid signing certificate, no OCR, and privacy and answer-quality claims that PromptQuorum could not check. Try it with a small set of non-sensitive documents first.',
         ],
       },
       sources: {
@@ -388,7 +388,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       de: {
         question: 'Bleiben meine Dokumente auf meinem Computer?',
-        answer: 'Standardmäßig liegen Notizbücher, Quellen und Chats in einer lokalen Datenbank auf Ihrem Rechner. Binden Sie Anthropic, OpenAI oder einen anderen entfernten Endpunkt an, geht der für Antworten genutzte Text an diesen Anbieter. PromptQuorum hat den Netzwerkverkehr nicht geprüft; die Datenschutzangaben stammen daher vom Hersteller.',
+        answer: 'Standardmäßig liegen Notizbücher, Quellen und Chats in einer lokalen Datenbank auf Ihrem Rechner. Binden Sie Anthropic, OpenAI oder einen anderen entfernten Endpunkt an, geht der für Antworten genutzte Text an diesen Anbieter; erstellt er auch die Embeddings, wird der Text Ihrer Dokumente schon beim Indizieren an ihn gesendet. PromptQuorum hat den Netzwerkverkehr nicht geprüft; die Datenschutzangaben stammen daher vom Hersteller.',
         bullets: [
           'Quellen können PDF, Word, PowerPoint, Excel, Markdown, Textdateien oder Webseiten sein, und Antworten tragen nummerierte [N]-Quellenangaben, die die passende Textstelle öffnen.',
           'Die lokale Standardeinrichtung nutzt Ollama mit den Modellen llama3.2:3b und nomic-embed-text, ein Download von etwa 5 GB.',
@@ -490,7 +490,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'what-is-ai-notebook',
         title: 'Was AI Notebook ist',
         content: [
-          '**AI Notebook ist ein Recherche-Notizbuch, das aus Ihren eigenen Quellen antwortet, nicht aus dem offenen Web.** Sie sammeln Quellen in einem Notizbuch, die App zerlegt und indiziert sie auf Ihrem Rechner, und jede Antwort trägt nummerierte Quellenangaben, die den passenden Ausschnitt öffnen.',
+          '**AI Notebook ist ein Recherche-Notizbuch, das aus Ihren eigenen Quellen antwortet, nicht aus dem offenen Web.** Sie sammeln Quellen in einem Notizbuch, die App zerlegt und indiziert sie auf Ihrem Rechner, und jede Antwort trägt nummerierte Quellenangaben, die den passenden Ausschnitt öffnen. Bei einem entfernten Embedding-Anbieter wird der Text zum Indizieren an ihn gesendet.',
           'Hersteller ist Lukáš Oplt, der das Programm als Open-Source-Projekt auf GitHub veröffentlicht; das README nennt es eine Offline-Alternative zu Google NotebookLM. Diese Rezension stützt sich nur auf Website und Repository, daher werden Antwortqualität, Trefferqualität und Stabilität hier nicht bewertet.',
         ],
         items: [
@@ -507,8 +507,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'local-vs-cloud',
         title: 'Lokal oder Cloud: Wohin Ihr Text geht',
         content: [
-          '**AI Notebook kann Chat und Embeddings auf Ihrem Gerät ausführen, unterstützt aber auch entfernte Anbieter, sodass das Datenschutzergebnis von Ihrer Wahl abhängt.** Lokale Nutzung läuft über Ollama oder einen anderen Server, der die OpenAI-API spricht; die Release-Hinweise nennen Voreinstellungen für LM Studio und vLLM. Ein Open-WebUI-Server in Ihrem Netzwerk funktioniert nur für den Chat.',
-          'Anthropic und OpenAI stehen für den Chat zur Verfügung, OpenAI auch für Embeddings; diese Aufrufe verlassen Ihr Gerät. Das README nennt die übrigen ausgehenden Aufrufe: per URL hinzugefügte Webseiten, eine optionale tägliche Update-Prüfung bei api.github.com und die optionale Websuche. Für Windows nennt das README Ollama als Voraussetzung für lokale KI, obwohl seine Anbietertabelle auch OpenAI-kompatible Server wie LM Studio aufführt.',
+          '**AI Notebook kann Chat und Embeddings auf Ihrem Gerät ausführen, unterstützt aber auch entfernte Anbieter, sodass das Datenschutzergebnis von Ihrer Wahl abhängt.** Lokale Nutzung läuft über Ollama oder einen anderen Server, der die OpenAI-API spricht; die Release-Hinweise nennen Voreinstellungen für LM Studio und vLLM. Die Voreinstellungen für OpenRouter, Groq, Mistral und Together sind entfernte Dienste. Ein Open-WebUI-Server in Ihrem Netzwerk funktioniert nur für den Chat.',
+          'Anthropic und OpenAI stehen für den Chat zur Verfügung, OpenAI auch für Embeddings; diese Aufrufe verlassen Ihr Gerät. Das README nennt die übrigen ausgehenden Aufrufe: per URL hinzugefügte Webseiten, eine tägliche Update-Prüfung bei api.github.com (standardmäßig an, abschaltbar) und die optionale Websuche. Das README nennt Ollama als Voraussetzung unter macOS und für lokale KI unter Windows, obwohl seine Anbietertabelle auch OpenAI-kompatible Server wie LM Studio aufführt.',
           'Auch die Einrichtung braucht Internet: Ollama und seine Modelle werden einmal heruntergeladen (etwa 5 GB für das Standardpaar), und das Windows-Installationsprogramm ergänzt bei Bedarf Microsofts WebView2-Laufzeit. Laut Quellcode sendet die optionale Websuche Ihre Anfrage an die Instant Answer API von DuckDuckGo.',
         ],
       },
@@ -545,12 +545,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'Vorteil': 'Flexible Anbieter',
             'Was das im Alltag bedeutet': 'Wechsel zwischen Ollama, OpenAI-kompatiblen Servern und Cloud-Modellen.',
-            'Einschränkung / Hinweis': 'Entfernte Anbieter erhalten den für Antworten genutzten Text.',
+            'Einschränkung / Hinweis': 'Entfernte Anbieter: Antworttext, für Embeddings Dokumente.',
           },
           {
             'Vorteil': 'Mac und Windows',
             'Was das im Alltag bedeutet': 'Eine App auf beiden Systemen.',
-            'Einschränkung / Hinweis': 'Installer sind unsigniert; ein Linux-Build wurde nicht gefunden.',
+            'Einschränkung / Hinweis': 'Kein bezahltes Zertifikat; kein Linux-Build gefunden.',
           },
         ],
       },
@@ -590,12 +590,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Plattformen': 'Mac, Windows',
             'Preis und Lizenz': 'Kostenlos, proprietär',
             'Rolle': 'Dateisuche auf dem Gerät',
-            'Wichtigster Unterschied': 'Nicht mehr über offizielle Kanäle herunterladbar',
+            'Wichtigster Unterschied': 'Kein offizieller Download (geprüft: 13.12.2026)',
           },
           {
             'App': '[SurfSense](/de/power-local-llm/surfsense-review)',
             'Plattformen': 'Windows, Mac mit Apple Silicon, Linux',
-            'Preis und Lizenz': 'Kostenlose App, Apache 2.0; eigene Web-Plugins kostenpflichtig',
+            'Preis und Lizenz': 'Kostenlos, Apache 2.0',
             'Rolle': 'Desktop-Rechercheagent',
             'Wichtigster Unterschied': 'Erstellt auch Folien, Berichte und Podcasts',
           },
@@ -664,7 +664,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Fazit',
         content: [
           'AI Notebook passt, wenn Sie auf Mac oder Windows ein kostenloses, quelloffenes Notizbuch im Stil von NotebookLM über Ihre eigenen Dateien wünschen und bereit sind, Ollama zu betreiben, damit die KI auf Ihrem Gerät bleibt.',
-          'Die Einschränkungen sind Reife und Überprüfbarkeit: eine frühe Version eines Einzelentwicklers, unsignierte Installer, keine OCR sowie Datenschutz- und Qualitätsangaben, die PromptQuorum nicht prüfen konnte. Probieren Sie es zunächst mit wenigen unkritischen Dokumenten aus.',
+          'Die Einschränkungen sind Reife und Überprüfbarkeit: eine frühe Version eines Einzelentwicklers, Installer ohne kostenpflichtiges Zertifikat, keine OCR sowie Datenschutz- und Qualitätsangaben, die PromptQuorum nicht prüfen konnte. Probieren Sie es zunächst mit wenigen unkritischen Dokumenten aus.',
         ],
       },
       sources: {
@@ -731,7 +731,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       fr: {
         question: 'AI Notebook garde-t-il mes documents sur mon ordinateur ?',
-        answer: 'Par défaut, les carnets, les sources et les conversations sont stockés dans une base de données locale sur votre machine. Si vous connectez Anthropic, OpenAI ou un autre point d’accès distant, le texte utilisé pour les réponses part chez ce fournisseur. PromptQuorum n’a pas inspecté le trafic réseau ; les déclarations de confidentialité restent donc celles de l’éditeur.',
+        answer: 'Par défaut, les carnets, les sources et les conversations sont stockés dans une base de données locale sur votre machine. Si vous connectez Anthropic, OpenAI ou un autre point d’accès distant, le texte utilisé pour les réponses part chez ce fournisseur ; s’il calcule aussi les embeddings, le texte de vos documents lui est envoyé dès l’indexation. PromptQuorum n’a pas inspecté le trafic réseau ; les déclarations de confidentialité restent donc celles de l’éditeur.',
         bullets: [
           'Les sources peuvent être des PDF, Word, PowerPoint, Excel, Markdown, fichiers texte ou pages web, et les réponses portent des citations numérotées [N] qui ouvrent l’extrait correspondant.',
           'La configuration locale par défaut utilise Ollama avec les modèles llama3.2:3b et nomic-embed-text, un téléchargement d’environ 5 Go.',
@@ -833,7 +833,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'what-is-ai-notebook',
         title: 'Ce qu’est AI Notebook',
         content: [
-          '**AI Notebook est un carnet de recherche qui répond à partir de vos propres sources, pas du web ouvert.** Vous rassemblez des sources dans un carnet, l’application les découpe et les indexe sur votre ordinateur, et chaque réponse porte des citations numérotées qui ouvrent l’extrait correspondant.',
+          '**AI Notebook est un carnet de recherche qui répond à partir de vos propres sources, pas du web ouvert.** Vous rassemblez des sources dans un carnet, l’application les découpe et les indexe sur votre ordinateur, et chaque réponse porte des citations numérotées qui ouvrent l’extrait correspondant. Avec un fournisseur d’embeddings distant, le texte lui est envoyé pour l’indexation.',
           'Son auteur est Lukáš Oplt, qui le publie comme projet open source sur GitHub ; le README le présente comme une alternative hors ligne à Google NotebookLM. Ce test s’appuie uniquement sur le site et le dépôt ; la qualité des réponses, la précision de la recherche et la stabilité ne sont donc pas évaluées ici.',
         ],
         items: [
@@ -850,8 +850,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'local-vs-cloud',
         title: 'Local ou cloud : où va votre texte',
         content: [
-          '**AI Notebook peut exécuter le chat et les embeddings sur votre appareil, mais il prend aussi en charge des fournisseurs distants ; le résultat pour la confidentialité dépend donc de votre choix.** L’usage local passe par Ollama ou un autre serveur parlant l’API OpenAI ; les notes de version citent des préréglages pour LM Studio et vLLM. Un serveur Open WebUI sur votre réseau ne fonctionne que pour le chat.',
-          'Anthropic et OpenAI sont disponibles pour le chat, et OpenAI aussi pour les embeddings ; ces appels quittent votre appareil. Le README liste les autres appels sortants : les pages web ajoutées par URL, une vérification de mise à jour facultative une fois par jour auprès d’api.github.com, et la recherche web facultative. Pour Windows, le README cite Ollama comme prérequis de l’IA locale, bien que son tableau des fournisseurs mentionne aussi des serveurs compatibles OpenAI comme LM Studio.',
+          '**AI Notebook peut exécuter le chat et les embeddings sur votre appareil, mais il prend aussi en charge des fournisseurs distants ; le résultat pour la confidentialité dépend donc de votre choix.** L’usage local passe par Ollama ou un autre serveur parlant l’API OpenAI ; les notes de version citent des préréglages pour LM Studio et vLLM. Les préréglages OpenRouter, Groq, Mistral et Together sont des services distants. Un serveur Open WebUI sur votre réseau ne fonctionne que pour le chat.',
+          'Anthropic et OpenAI sont disponibles pour le chat, et OpenAI aussi pour les embeddings ; ces appels quittent votre appareil. Le README liste les autres appels sortants : les pages web ajoutées par URL, une vérification quotidienne des mises à jour auprès d’api.github.com (activée par défaut, désactivable), et la recherche web facultative. Le README cite Ollama comme prérequis sur macOS et pour l’IA locale sous Windows, bien que son tableau des fournisseurs mentionne aussi des serveurs compatibles OpenAI comme LM Studio.',
           'L’installation demande aussi Internet : Ollama et ses modèles se téléchargent une fois (environ 5 Go pour le couple par défaut), et l’installateur Windows ajoute au besoin le composant WebView2 de Microsoft. D’après le code source, la recherche web facultative envoie votre requête à l’API Instant Answer de DuckDuckGo.',
         ],
       },
@@ -888,12 +888,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'Avantage': 'Fournisseurs flexibles',
             'Ce que cela donne à l’usage': 'Passez d’Ollama à des serveurs compatibles OpenAI ou à des modèles cloud.',
-            'Limite / réserve': 'Les fournisseurs distants reçoivent le texte utilisé pour les réponses.',
+            'Limite / réserve': 'À distance : texte des réponses ou documents à vectoriser.',
           },
           {
             'Avantage': 'Mac et Windows',
             'Ce que cela donne à l’usage': 'Une application sur les deux systèmes.',
-            'Limite / réserve': 'Installateurs non signés ; aucune version Linux trouvée.',
+            'Limite / réserve': 'Sans certificat payant ; aucune version Linux trouvée.',
           },
         ],
       },
@@ -933,12 +933,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Plateformes': 'Mac, Windows',
             'Prix et licence': 'Gratuit, propriétaire',
             'Rôle': 'Recherche de fichiers sur l’appareil',
-            'Différence clé': 'N’est plus téléchargeable par les canaux officiels',
+            'Différence clé': 'Plus de téléchargement officiel (vérifié le 13/12/2026)',
           },
           {
             'Application': '[SurfSense](/fr/power-local-llm/surfsense-review)',
             'Plateformes': 'Windows, Mac Apple Silicon, Linux',
-            'Prix et licence': 'Application gratuite, Apache 2.0 ; ses plugins web sont payants',
+            'Prix et licence': 'Gratuit, Apache 2.0',
             'Rôle': 'Agent de recherche de bureau',
             'Différence clé': 'Produit aussi diapositives, rapports et podcasts',
           },
@@ -1007,7 +1007,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Verdict',
         content: [
           'AI Notebook convient si vous voulez, sur Mac ou Windows, un carnet libre et gratuit dans le style de NotebookLM sur vos propres fichiers et si vous êtes prêt à faire tourner Ollama pour que l’IA reste sur votre appareil.',
-          'Les réserves sont la maturité et la vérifiabilité : version précoce d’un seul développeur, installateurs non signés, pas d’OCR, et des affirmations de confidentialité et de qualité que PromptQuorum n’a pas pu vérifier. Essayez-le d’abord avec quelques documents non sensibles.',
+          'Les réserves sont la maturité et la vérifiabilité : version précoce d’un seul développeur, installateurs sans certificat payant, pas d’OCR, et des affirmations de confidentialité et de qualité que PromptQuorum n’a pas pu vérifier. Essayez-le d’abord avec quelques documents non sensibles.',
         ],
       },
       sources: {
@@ -1074,7 +1074,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       es: {
         question: '¿AI Notebook mantiene mis documentos en mi ordenador?',
-        answer: 'De forma predeterminada, los cuadernos, las fuentes y los chats se guardan en una base de datos local en tu equipo. Si conectas Anthropic, OpenAI u otro punto de acceso remoto, el texto usado para las respuestas va a ese proveedor. PromptQuorum no inspeccionó el tráfico de red, así que las afirmaciones de privacidad siguen siendo del autor.',
+        answer: 'De forma predeterminada, los cuadernos, las fuentes y los chats se guardan en una base de datos local en tu equipo. Si conectas Anthropic, OpenAI u otro punto de acceso remoto, el texto usado para las respuestas va a ese proveedor; si además genera los embeddings, el texto de tus documentos se le envía al indexar. PromptQuorum no inspeccionó el tráfico de red, así que las afirmaciones de privacidad siguen siendo del autor.',
         bullets: [
           'Las fuentes pueden ser PDF, Word, PowerPoint, Excel, Markdown, archivos de texto o páginas web, y las respuestas llevan citas numeradas [N] que abren el fragmento correspondiente.',
           'La configuración local predeterminada usa Ollama con los modelos llama3.2:3b y nomic-embed-text, una descarga de unos 5 GB.',
@@ -1176,7 +1176,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'what-is-ai-notebook',
         title: 'Qué es AI Notebook',
         content: [
-          '**AI Notebook es un cuaderno de investigación que responde a partir de tus propias fuentes, no de la web abierta.** Reúnes fuentes en un cuaderno, la app las divide e indexa en tu equipo, y cada respuesta lleva citas numeradas que abren el fragmento correspondiente.',
+          '**AI Notebook es un cuaderno de investigación que responde a partir de tus propias fuentes, no de la web abierta.** Reúnes fuentes en un cuaderno, la app las divide e indexa en tu equipo, y cada respuesta lleva citas numeradas que abren el fragmento correspondiente. Con un proveedor de embeddings remoto, el texto se le envía para indexarlo.',
           'El autor es Lukáš Oplt, que lo publica como proyecto de código abierto en GitHub; el README lo describe como una alternativa sin conexión a Google NotebookLM. Esta reseña se basa solo en el sitio web y el repositorio, así que aquí no se valoran la calidad de las respuestas, la precisión de la búsqueda ni la estabilidad.',
         ],
         items: [
@@ -1193,8 +1193,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'local-vs-cloud',
         title: 'Local o nube: adónde va tu texto',
         content: [
-          '**AI Notebook puede ejecutar el chat y los embeddings en tu dispositivo, pero también admite proveedores remotos, así que el resultado de privacidad depende de tu elección.** El uso local pasa por Ollama u otro servidor que hable la API de OpenAI; las notas de versión citan preajustes para LM Studio y vLLM. Un servidor Open WebUI en tu red solo sirve para el chat.',
-          'Anthropic y OpenAI están disponibles para el chat, y OpenAI también para los embeddings; esas llamadas salen de tu dispositivo. El README enumera las demás llamadas salientes: páginas web que añades por URL, una comprobación de actualizaciones opcional una vez al día en api.github.com y la búsqueda web opcional. Para Windows, el README cita Ollama como requisito de la IA local, aunque su tabla de proveedores también nombra servidores compatibles con OpenAI como LM Studio.',
+          '**AI Notebook puede ejecutar el chat y los embeddings en tu dispositivo, pero también admite proveedores remotos, así que el resultado de privacidad depende de tu elección.** El uso local pasa por Ollama u otro servidor que hable la API de OpenAI; las notas de versión citan preajustes para LM Studio y vLLM. Los preajustes de OpenRouter, Groq, Mistral y Together son servicios remotos. Un servidor Open WebUI en tu red solo sirve para el chat.',
+          'Anthropic y OpenAI están disponibles para el chat, y OpenAI también para los embeddings; esas llamadas salen de tu dispositivo. El README enumera las demás llamadas salientes: páginas web que añades por URL, una comprobación diaria de actualizaciones en api.github.com (activada por defecto, desactivable) y la búsqueda web opcional. El README cita Ollama como requisito en macOS y para la IA local en Windows, aunque su tabla de proveedores también nombra servidores compatibles con OpenAI como LM Studio.',
           'La instalación también necesita internet: Ollama y sus modelos se descargan una vez (unos 5 GB el par por defecto) y el instalador de Windows añade el componente WebView2 de Microsoft si falta. Según el código fuente, la búsqueda web opcional envía tu consulta a la API Instant Answer de DuckDuckGo.',
         ],
       },
@@ -1231,12 +1231,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'Ventaja': 'Proveedores flexibles',
             'Qué significa en el uso real': 'Cambia entre Ollama, servidores compatibles con OpenAI y modelos en la nube.',
-            'Limitación / advertencia': 'Los proveedores remotos reciben el texto usado para las respuestas.',
+            'Limitación / advertencia': 'Remotos: texto de respuestas o documentos para embeddings.',
           },
           {
             'Ventaja': 'Mac y Windows',
             'Qué significa en el uso real': 'Una sola app en ambos sistemas.',
-            'Limitación / advertencia': 'Instaladores sin firmar; no se encontró versión para Linux.',
+            'Limitación / advertencia': 'Sin certificado de pago; no se encontró versión Linux.',
           },
         ],
       },
@@ -1276,12 +1276,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Plataformas': 'Mac, Windows',
             'Precio y licencia': 'Gratis, propietario',
             'Papel': 'Búsqueda de archivos en el dispositivo',
-            'Diferencia clave': 'Ya no se puede descargar por canales oficiales',
+            'Diferencia clave': 'Sin descarga oficial (comprobado el 13/12/2026)',
           },
           {
             'App': '[SurfSense](/es/power-local-llm/surfsense-review)',
             'Plataformas': 'Windows, Mac con Apple Silicon, Linux',
-            'Precio y licencia': 'App gratuita, Apache 2.0; sus plugins web son de pago',
+            'Precio y licencia': 'Gratis, Apache 2.0',
             'Papel': 'Agente de investigación de escritorio',
             'Diferencia clave': 'También crea diapositivas, informes y pódcast',
           },
@@ -1350,7 +1350,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Veredicto',
         content: [
           'AI Notebook encaja si quieres, en Mac o Windows, un cuaderno gratuito y de código abierto al estilo de NotebookLM sobre tus propios archivos y estás dispuesto a ejecutar Ollama para que la IA se quede en tu dispositivo.',
-          'Las reservas son la madurez y la verificabilidad: versión temprana de un solo desarrollador, instaladores sin firmar, sin OCR y afirmaciones de privacidad y calidad que PromptQuorum no pudo comprobar. Pruébalo primero con unos pocos documentos no sensibles.',
+          'Las reservas son la madurez y la verificabilidad: versión temprana de un solo desarrollador, instaladores sin certificado de pago, sin OCR y afirmaciones de privacidad y calidad que PromptQuorum no pudo comprobar. Pruébalo primero con unos pocos documentos no sensibles.',
         ],
       },
       sources: {
@@ -1417,7 +1417,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       pt: {
         question: 'O AI Notebook mantém meus documentos no meu computador?',
-        answer: 'Por padrão, os cadernos, as fontes e os chats ficam em um banco de dados local na sua máquina. Se você conectar a Anthropic, a OpenAI ou outro endpoint remoto, o texto usado nas respostas vai para esse provedor. A PromptQuorum não inspecionou o tráfego de rede, então as afirmações de privacidade continuam sendo do autor.',
+        answer: 'Por padrão, os cadernos, as fontes e os chats ficam em um banco de dados local na sua máquina. Se você conectar a Anthropic, a OpenAI ou outro endpoint remoto, o texto usado nas respostas vai para esse provedor; se ele também gerar os embeddings, o texto dos seus documentos é enviado a ele na indexação. A PromptQuorum não inspecionou o tráfego de rede, então as afirmações de privacidade continuam sendo do autor.',
         bullets: [
           'As fontes podem ser PDF, Word, PowerPoint, Excel, Markdown, arquivos de texto ou páginas da web, e as respostas trazem citações numeradas [N] que abrem o trecho correspondente.',
           'A configuração local padrão usa o Ollama com os modelos llama3.2:3b e nomic-embed-text, um download de cerca de 5 GB.',
@@ -1519,7 +1519,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'what-is-ai-notebook',
         title: 'O que é o AI Notebook',
         content: [
-          '**O AI Notebook é um caderno de pesquisa que responde a partir das suas próprias fontes, não da web aberta.** Você reúne fontes num caderno, o app as divide e indexa no seu computador, e cada resposta traz citações numeradas que abrem o trecho correspondente.',
+          '**O AI Notebook é um caderno de pesquisa que responde a partir das suas próprias fontes, não da web aberta.** Você reúne fontes num caderno, o app as divide e indexa no seu computador, e cada resposta traz citações numeradas que abrem o trecho correspondente. Com um provedor de embeddings remoto, o texto é enviado a ele para a indexação.',
           'O autor é Lukáš Oplt, que o publica como projeto de código aberto no GitHub; o README o descreve como uma alternativa offline ao Google NotebookLM. Esta análise se baseia apenas no site e no repositório, então qualidade das respostas, precisão da busca e estabilidade não são avaliadas aqui.',
         ],
         items: [
@@ -1536,8 +1536,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'local-vs-cloud',
         title: 'Local ou nuvem: para onde vai o seu texto',
         content: [
-          '**O AI Notebook pode executar o chat e os embeddings no seu dispositivo, mas também aceita provedores remotos, então o resultado de privacidade depende da sua escolha.** O uso local passa pelo Ollama ou por outro servidor que fale a API da OpenAI; as notas de versão citam predefinições para LM Studio e vLLM. Um servidor Open WebUI na sua rede serve apenas para o chat.',
-          'A Anthropic e a OpenAI estão disponíveis para o chat, e a OpenAI também para embeddings; essas chamadas saem do seu dispositivo. O README lista as demais chamadas de saída: páginas da web adicionadas por URL, uma verificação de atualização opcional uma vez por dia em api.github.com e a busca na web opcional. Para o Windows, o README cita o Ollama como requisito da IA local, embora a tabela de provedores também mencione servidores compatíveis com a OpenAI, como o LM Studio.',
+          '**O AI Notebook pode executar o chat e os embeddings no seu dispositivo, mas também aceita provedores remotos, então o resultado de privacidade depende da sua escolha.** O uso local passa pelo Ollama ou por outro servidor que fale a API da OpenAI; as notas de versão citam predefinições para LM Studio e vLLM. As predefinições para OpenRouter, Groq, Mistral e Together são serviços remotos. Um servidor Open WebUI na sua rede serve apenas para o chat.',
+          'A Anthropic e a OpenAI estão disponíveis para o chat, e a OpenAI também para embeddings; essas chamadas saem do seu dispositivo. O README lista as demais chamadas de saída: páginas da web adicionadas por URL, uma verificação diária de atualização em api.github.com (ativada por padrão, pode ser desligada) e a busca na web opcional. O README cita o Ollama como requisito no macOS e para a IA local no Windows, embora a tabela de provedores também mencione servidores compatíveis com a OpenAI, como o LM Studio.',
           'A instalação também precisa de internet: o Ollama e os modelos são baixados uma vez (cerca de 5 GB o par padrão), e o instalador do Windows adiciona o componente WebView2 da Microsoft se ele faltar. Segundo o código-fonte, a busca na web opcional envia sua consulta à API Instant Answer do DuckDuckGo.',
         ],
       },
@@ -1574,12 +1574,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'Vantagem': 'Provedores flexíveis',
             'O que significa na prática': 'Alterne entre o Ollama, servidores compatíveis com a OpenAI e modelos na nuvem.',
-            'Limitação / ressalva': 'Provedores remotos recebem o texto usado nas respostas.',
+            'Limitação / ressalva': 'Remotos: texto das respostas ou documentos para embeddings.',
           },
           {
             'Vantagem': 'Mac e Windows',
             'O que significa na prática': 'Um app nos dois sistemas.',
-            'Limitação / ressalva': 'Instaladores sem assinatura; nenhum build para Linux encontrado.',
+            'Limitação / ressalva': 'Sem certificado pago; nenhum build para Linux encontrado.',
           },
         ],
       },
@@ -1619,12 +1619,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Plataformas': 'Mac, Windows',
             'Preço e licença': 'Grátis, proprietário',
             'Função': 'Busca de arquivos no dispositivo',
-            'Diferença principal': 'Não pode mais ser baixado pelos canais oficiais',
+            'Diferença principal': 'Sem download oficial (verificado em 13/12/2026)',
           },
           {
             'App': '[SurfSense](/pt/power-local-llm/surfsense-review)',
             'Plataformas': 'Windows, Mac com Apple Silicon, Linux',
-            'Preço e licença': 'App gratuito, Apache 2.0; plugins web próprios são pagos',
+            'Preço e licença': 'Grátis, Apache 2.0',
             'Função': 'Agente de pesquisa de desktop',
             'Diferença principal': 'Também cria slides, relatórios e podcasts',
           },
@@ -1693,7 +1693,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Veredicto',
         content: [
           'O AI Notebook serve se você quer, no Mac ou no Windows, um caderno gratuito e de código aberto no estilo do NotebookLM sobre os seus próprios arquivos e está disposto a executar o Ollama para que a IA fique no seu dispositivo.',
-          'As ressalvas são maturidade e verificabilidade: versão inicial de um único desenvolvedor, instaladores sem assinatura, sem OCR e afirmações de privacidade e qualidade que a PromptQuorum não pôde verificar. Teste primeiro com poucos documentos não sensíveis.',
+          'As ressalvas são maturidade e verificabilidade: versão inicial de um único desenvolvedor, instaladores sem certificado pago, sem OCR e afirmações de privacidade e qualidade que a PromptQuorum não pôde verificar. Teste primeiro com poucos documentos não sensíveis.',
         ],
       },
       sources: {
@@ -1759,7 +1759,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       ja: {
         question: 'AI Notebookは文書を自分のPC内にとどめますか？',
-        answer: '既定では、ノートブック、ソース、チャットは自分のPC上のローカルデータベースに保存されます。Anthropic、OpenAI、その他のリモートエンドポイントを接続すると、回答に使うテキストはそのプロバイダーに送られます。PromptQuorumはネットワーク通信を検査していないため、プライバシーに関する記述は開発元の主張にとどまります。',
+        answer: '既定では、ノートブック、ソース、チャットは自分のPC上のローカルデータベースに保存されます。Anthropic、OpenAI、その他のリモートエンドポイントを接続すると、回答に使うテキストはそのプロバイダーに送られます。埋め込みもそこで作成する場合は、インデックス作成時に文書のテキストが送られます。PromptQuorumはネットワーク通信を検査していないため、プライバシーに関する記述は開発元の主張にとどまります。',
         bullets: [
           'ソースにはPDF、Word、PowerPoint、Excel、Markdown、テキストファイル、Webページを使え、回答には該当箇所を開く番号付き[N]引用が付きます。',
           '既定のローカル構成はOllamaにllama3.2:3bとnomic-embed-textのモデルを組み合わせたもので、ダウンロードは約5GBです。',
@@ -1861,7 +1861,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'what-is-ai-notebook',
         title: 'AI Notebookとは',
         content: [
-          '**AI Notebookは、オープンなWebではなく、自分のソースから答える調査用ノートブックです。** ノートブックにソースを集めると、アプリがPC上で分割・インデックス化し、各回答には該当の抜粋を開く番号付き引用が付きます。',
+          '**AI Notebookは、オープンなWebではなく、自分のソースから答える調査用ノートブックです。** ノートブックにソースを集めると、アプリがPC上で分割・インデックス化し、各回答には該当の抜粋を開く番号付き引用が付きます。リモートの埋め込みプロバイダーを使う場合、インデックス作成のためテキストがそこに送られます。',
           '開発者はLukáš Oplt氏で、GitHub上でオープンソースのプロジェクトとして公開しています。READMEはGoogle NotebookLMのオフライン代替だとしています。このレビューは公式サイトとリポジトリのみに基づくため、回答の品質、検索精度、安定性はここでは評価していません。',
         ],
         items: [
@@ -1878,8 +1878,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'local-vs-cloud',
         title: 'ローカルかクラウドか：テキストの送られ先',
         content: [
-          '**AI Notebookはチャットと埋め込みを自分のデバイス上で実行できますが、リモートのプロバイダーにも対応しているため、プライバシーの結果は選択次第です。** ローカル利用はOllamaまたはOpenAI APIに対応した別のサーバー経由で行い、リリースノートにはLM StudioとvLLM向けのプリセットが挙げられています。ネットワーク上のOpen WebUIサーバーはチャット専用です。',
-          'AnthropicとOpenAIはチャットに使え、OpenAIは埋め込みにも使えます。これらの呼び出しはデバイスの外に出ます。READMEは他の外部通信も挙げています：URLで追加したWebページ、api.github.comへの任意の1日1回の更新確認、任意のWeb検索です。READMEはWindowsのローカルAIの要件としてOllamaを挙げていますが、プロバイダー表にはLM StudioなどのOpenAI互換サーバーも記載されています。',
+          '**AI Notebookはチャットと埋め込みを自分のデバイス上で実行できますが、リモートのプロバイダーにも対応しているため、プライバシーの結果は選択次第です。** ローカル利用はOllamaまたはOpenAI APIに対応した別のサーバー経由で行い、リリースノートにはLM StudioとvLLM向けのプリセットが挙げられています。OpenRouter、Groq、Mistral、Togetherのプリセットはリモートサービスです。ネットワーク上のOpen WebUIサーバーはチャット専用です。',
+          'AnthropicとOpenAIはチャットに使え、OpenAIは埋め込みにも使えます。これらの呼び出しはデバイスの外に出ます。READMEは他の外部通信も挙げています：URLで追加したWebページ、api.github.comへの1日1回の更新確認（初期設定で有効、無効化可能）、任意のWeb検索です。READMEはmacOSの要件、およびWindowsのローカルAIの要件としてOllamaを挙げていますが、プロバイダー表にはLM StudioなどのOpenAI互換サーバーも記載されています。',
           '導入時にもインターネットが必要です。Ollamaとモデルは最初に一度ダウンロードし（既定の2モデルで約5 GB）、Windowsのインストーラーは必要に応じてMicrosoftのWebView2ランタイムを追加します。ソースコードによれば、任意のWeb検索は入力した検索語をDuckDuckGoのInstant Answer APIに送ります。',
         ],
       },
@@ -1916,12 +1916,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'メリット': '柔軟なプロバイダー選択',
             '実際の使い勝手': 'Ollama、OpenAI互換サーバー、クラウドモデルを切り替えられます。',
-            '制限・注意点': 'リモートのプロバイダーには回答に使うテキストが送られます。',
+            '制限・注意点': 'リモートには回答用テキストや埋め込み対象の文書が送られます。',
           },
           {
             'メリット': 'MacとWindows',
             '実際の使い勝手': '両方のOSで1つのアプリを使えます。',
-            '制限・注意点': 'インストーラーは未署名で、Linux版は見つかりませんでした。',
+            '制限・注意点': '有料の署名証明書なし。Linux版は見つかりませんでした。',
           },
         ],
       },
@@ -1961,12 +1961,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '対応': 'Mac、Windows',
             '価格とライセンス': '無料、プロプライエタリ',
             '役割': 'オンデバイスのファイル検索',
-            '主な違い': '公式の配布元からはダウンロードできなくなっています',
+            '主な違い': '公式配布元から入手不可（2026年12月13日確認）',
           },
           {
             'アプリ': '[SurfSense](/ja/power-local-llm/surfsense-review)',
             '対応': 'Windows、Apple Silicon搭載Mac、Linux',
-            '価格とライセンス': 'アプリは無料、Apache 2.0。独自のWebプラグインは有料',
+            '価格とライセンス': '無料、Apache 2.0',
             '役割': 'デスクトップの調査エージェント',
             '主な違い': 'スライド、レポート、ポッドキャストも作成',
           },
@@ -1997,7 +1997,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Linuxユーザー。** Linux版は見つかりませんでした。',
           '**スキャンPDFを扱う人。** READMEにOCRの記載はありません。',
           '**ベンダーのサポートが必要なチーム。** 開発者1人のプロジェクトです。',
-          '**ローカルのモデルサーバーを動かしたくない人。** Ollamaなどのローカルな OpenAI互換サーバーがなければ、回答は自分で設定したリモートのプロバイダーから返ります。',
+          '**ローカルのモデルサーバーを動かしたくない人。** OllamaなどのローカルなOpenAI互換サーバーがなければ、回答は自分で設定したリモートのプロバイダーから返ります。',
         ],
       },
       faq: {
@@ -2035,7 +2035,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '結論',
         content: [
           'MacまたはWindowsで、自分のファイルを対象にしたNotebookLM風の無料オープンソースのノートブックがほしく、AIをデバイス内にとどめるためにOllamaを動かす用意があるなら、AI Notebookは向いています。',
-          '注意点は成熟度と検証のしやすさです。開発者1人による初期バージョン、未署名のインストーラー、OCRなし、そしてPromptQuorumが確認できなかったプライバシーと回答品質の主張があります。まずは機密性の低い少数の文書で試してください。',
+          '注意点は成熟度と検証のしやすさです。開発者1人による初期バージョン、有料の署名証明書がないインストーラー、OCRなし、そしてPromptQuorumが確認できなかったプライバシーと回答品質の主張があります。まずは機密性の低い少数の文書で試してください。',
         ],
       },
       sources: {
@@ -2101,7 +2101,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       zh: {
         question: 'AI Notebook会把我的文档留在本机吗？',
-        answer: '默认情况下，笔记本、来源和对话保存在你电脑上的本地数据库中。如果你接入Anthropic、OpenAI或其他远程端点，用于生成回答的文本会发送给该提供商。PromptQuorum没有检查网络流量，因此隐私方面的说法仍属开发者自述。',
+        answer: '默认情况下，笔记本、来源和对话保存在你电脑上的本地数据库中。如果你接入Anthropic、OpenAI或其他远程端点，用于生成回答的文本会发送给该提供商；如果嵌入也由它生成，建立索引时你的文档文本就会发送给它。PromptQuorum没有检查网络流量，因此隐私方面的说法仍属开发者自述。',
         bullets: [
           '来源可以是PDF、Word、PowerPoint、Excel、Markdown、文本文件或网页，回答带有编号的[N]引用，点击可打开对应摘录。',
           '默认的本地方案使用Ollama，搭配llama3.2:3b和nomic-embed-text两个模型，下载量约5 GB。',
@@ -2203,7 +2203,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'what-is-ai-notebook',
         title: 'AI Notebook是什么',
         content: [
-          '**AI Notebook是一个基于你自己来源作答的研究笔记本，而不是基于开放网络。** 你把来源收集到笔记本里，应用在你的电脑上对其切分并建立索引，每个回答都带有编号引用，可打开对应摘录。',
+          '**AI Notebook是一个基于你自己来源作答的研究笔记本，而不是基于开放网络。** 你把来源收集到笔记本里，应用在你的电脑上对其切分并建立索引，每个回答都带有编号引用，可打开对应摘录。若使用远程嵌入提供商，文本会发送给它以建立索引。',
           '作者是Lukáš Oplt，以开源项目形式发布在GitHub；README称它是Google NotebookLM的离线替代方案。本评测仅依据官网和仓库，因此回答质量、检索准确度和稳定性不在评价范围内。',
         ],
         items: [
@@ -2220,8 +2220,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'local-vs-cloud',
         title: '本地还是云端：文本发往何处',
         content: [
-          '**AI Notebook可以在你的设备上运行对话和嵌入，但也支持远程提供商，因此隐私结果取决于你的选择。** 本地使用通过Ollama或其他兼容OpenAI API的服务器；发布说明列出了LM Studio和vLLM的预设。网络上的Open WebUI服务器只能用于对话。',
-          'Anthropic和OpenAI可用于对话，OpenAI还可用于嵌入；这些调用会离开你的设备。README列出了其他对外调用：按URL添加的网页、对api.github.com的可选每日更新检查，以及可选的网页搜索。README把Ollama列为Windows上本地AI的要求，不过其提供商表格也列出了LM Studio等兼容OpenAI的服务器。',
+          '**AI Notebook可以在你的设备上运行对话和嵌入，但也支持远程提供商，因此隐私结果取决于你的选择。** 本地使用通过Ollama或其他兼容OpenAI API的服务器；发布说明列出了LM Studio和vLLM的预设。OpenRouter、Groq、Mistral和Together的预设是远程服务。网络上的Open WebUI服务器只能用于对话。',
+          'Anthropic和OpenAI可用于对话，OpenAI还可用于嵌入；这些调用会离开你的设备。README列出了其他对外调用：按URL添加的网页、对api.github.com的每日一次更新检查（默认开启，可关闭），以及可选的网页搜索。README把Ollama列为macOS的要求以及Windows上本地AI的要求，不过其提供商表格也列出了LM Studio等兼容OpenAI的服务器。',
           '安装阶段也需要联网：Ollama及其模型需下载一次（默认两个模型约5 GB），Windows安装程序会在缺少时添加微软的WebView2运行时。根据源代码，可选的网页搜索会把你的查询发送到DuckDuckGo的Instant Answer API。',
         ],
       },
@@ -2258,12 +2258,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             '优势': '提供商选择灵活',
             '实际使用中的意义': '可在Ollama、兼容OpenAI的服务器和云端模型之间切换。',
-            '局限 / 注意事项': '远程提供商会收到用于生成回答的文本。',
+            '局限 / 注意事项': '远程提供商会收到回答所用文本，或待嵌入的文档。',
           },
           {
             '优势': 'Mac和Windows',
             '实际使用中的意义': '两个系统使用同一个应用。',
-            '局限 / 注意事项': '安装包未签名；未找到Linux版本。',
+            '局限 / 注意事项': '安装包没有付费签名证书；未找到Linux版本。',
           },
         ],
       },
@@ -2303,12 +2303,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '平台': 'Mac、Windows',
             '价格与许可': '免费，专有',
             '定位': '设备端文件搜索',
-            '主要区别': '已无法从官方渠道下载',
+            '主要区别': '官方渠道已无法下载（2026年12月13日核实）',
           },
           {
             '应用': '[SurfSense](/zh/power-local-llm/surfsense-review)',
             '平台': 'Windows、Apple芯片Mac、Linux',
-            '价格与许可': '应用免费，Apache 2.0；自家网页插件收费',
+            '价格与许可': '免费，Apache 2.0',
             '定位': '桌面研究智能体',
             '主要区别': '还可生成幻灯片、报告和播客',
           },
@@ -2377,7 +2377,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '结论',
         content: [
           '如果你想在Mac或Windows上用一个免费开源、类似NotebookLM的笔记本处理自己的文件，并愿意运行Ollama让AI留在你的设备上，AI Notebook很合适。',
-          '需要注意的是成熟度和可验证性：一名开发者的早期版本、未签名的安装包、没有OCR，以及PromptQuorum无法核实的隐私和回答质量说法。建议先用少量非敏感文档试用。',
+          '需要注意的是成熟度和可验证性：一名开发者的早期版本、没有付费签名证书的安装包、没有OCR，以及PromptQuorum无法核实的隐私和回答质量说法。建议先用少量非敏感文档试用。',
         ],
       },
       sources: {
@@ -2443,7 +2443,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       ko: {
         question: 'AI Notebook은 내 문서를 내 컴퓨터에만 두나요?',
-        answer: '기본적으로 노트북, 소스, 채팅은 내 컴퓨터의 로컬 데이터베이스에 저장됩니다. Anthropic, OpenAI 또는 다른 원격 엔드포인트를 연결하면 답변에 쓰이는 텍스트가 해당 제공자로 전송됩니다. PromptQuorum은 네트워크 트래픽을 검사하지 않았으므로 개인정보 관련 내용은 개발자의 주장에 머뭅니다.',
+        answer: '기본적으로 노트북, 소스, 채팅은 내 컴퓨터의 로컬 데이터베이스에 저장됩니다. Anthropic, OpenAI 또는 다른 원격 엔드포인트를 연결하면 답변에 쓰이는 텍스트가 해당 제공자로 전송됩니다. 임베딩도 그곳에서 생성하면 색인할 때 문서 텍스트가 전송됩니다. PromptQuorum은 네트워크 트래픽을 검사하지 않았으므로 개인정보 관련 내용은 개발자의 주장에 머뭅니다.',
         bullets: [
           '소스는 PDF, Word, PowerPoint, Excel, Markdown, 텍스트 파일, 웹 페이지가 될 수 있고, 답변에는 해당 발췌를 여는 번호 [N] 인용이 붙습니다.',
           '기본 로컬 구성은 Ollama에 llama3.2:3b와 nomic-embed-text 모델을 쓰며, 다운로드는 약 5GB입니다.',
@@ -2545,7 +2545,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'what-is-ai-notebook',
         title: 'AI Notebook이란',
         content: [
-          '**AI Notebook은 열린 웹이 아니라 내 소스를 바탕으로 답하는 조사용 노트북입니다.** 노트북에 소스를 모으면 앱이 내 컴퓨터에서 분할하고 색인하며, 각 답변에는 해당 발췌를 여는 번호 인용이 붙습니다.',
+          '**AI Notebook은 열린 웹이 아니라 내 소스를 바탕으로 답하는 조사용 노트북입니다.** 노트북에 소스를 모으면 앱이 내 컴퓨터에서 분할하고 색인하며, 각 답변에는 해당 발췌를 여는 번호 인용이 붙습니다. 원격 임베딩 제공자를 쓰면 색인을 위해 텍스트가 그곳으로 전송됩니다.',
           '개발자는 Lukáš Oplt이며 GitHub에 오픈소스 프로젝트로 공개합니다. README는 Google NotebookLM의 오프라인 대안이라고 설명합니다. 이 리뷰는 웹사이트와 저장소만을 근거로 하므로 답변 품질, 검색 정확도, 안정성은 여기서 평가하지 않습니다.',
         ],
         items: [
@@ -2562,8 +2562,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'local-vs-cloud',
         title: '로컬 대 클라우드: 텍스트가 가는 곳',
         content: [
-          '**AI Notebook은 채팅과 임베딩을 내 기기에서 실행할 수 있지만 원격 제공자도 지원하므로 개인정보 결과는 선택에 달려 있습니다.** 로컬 사용은 Ollama 또는 OpenAI API를 쓰는 다른 서버를 통해 이루어지며, 릴리스 노트에는 LM Studio와 vLLM용 프리셋이 나와 있습니다. 네트워크의 Open WebUI 서버는 채팅에만 쓸 수 있습니다.',
-          'Anthropic과 OpenAI는 채팅에 쓸 수 있고 OpenAI는 임베딩에도 쓸 수 있으며, 이 호출은 기기 밖으로 나갑니다. README는 그 밖의 외부 호출도 나열합니다: URL로 추가한 웹 페이지, api.github.com에 대한 선택형 하루 한 번 업데이트 확인, 선택형 웹 검색입니다. README는 Windows의 로컬 AI 요구 사항으로 Ollama를 들지만, 제공자 표에는 LM Studio 같은 OpenAI 호환 서버도 나옵니다.',
+          '**AI Notebook은 채팅과 임베딩을 내 기기에서 실행할 수 있지만 원격 제공자도 지원하므로 개인정보 결과는 선택에 달려 있습니다.** 로컬 사용은 Ollama 또는 OpenAI API를 쓰는 다른 서버를 통해 이루어지며, 릴리스 노트에는 LM Studio와 vLLM용 프리셋이 나와 있습니다. OpenRouter, Groq, Mistral, Together 프리셋은 원격 서비스입니다. 네트워크의 Open WebUI 서버는 채팅에만 쓸 수 있습니다.',
+          'Anthropic과 OpenAI는 채팅에 쓸 수 있고 OpenAI는 임베딩에도 쓸 수 있으며, 이 호출은 기기 밖으로 나갑니다. README는 그 밖의 외부 호출도 나열합니다: URL로 추가한 웹 페이지, api.github.com에 대한 하루 한 번 업데이트 확인(기본값 켜짐, 끌 수 있음), 선택형 웹 검색입니다. README는 macOS 요구 사항과 Windows 로컬 AI 요구 사항으로 Ollama를 들지만, 제공자 표에는 LM Studio 같은 OpenAI 호환 서버도 나옵니다.',
           '설치 과정에도 인터넷이 필요합니다. Ollama와 모델은 한 번 내려받아야 하며(기본 두 모델 약 5 GB), Windows 설치 프로그램은 없을 경우 Microsoft WebView2 런타임을 추가합니다. 소스 코드에 따르면 선택형 웹 검색은 검색어를 DuckDuckGo의 Instant Answer API로 보냅니다.',
         ],
       },
@@ -2600,12 +2600,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             '장점': '유연한 제공자 선택',
             '실제 사용에서의 의미': 'Ollama, OpenAI 호환 서버, 클라우드 모델 사이를 전환할 수 있습니다.',
-            '한계 / 주의점': '원격 제공자는 답변에 쓰이는 텍스트를 받습니다.',
+            '한계 / 주의점': '원격 제공자는 답변용 텍스트나 임베딩할 문서를 받습니다.',
           },
           {
             '장점': 'Mac과 Windows',
             '실제 사용에서의 의미': '두 시스템에서 같은 앱을 씁니다.',
-            '한계 / 주의점': '설치 파일은 서명되지 않았고 Linux 빌드는 찾지 못했습니다.',
+            '한계 / 주의점': '유료 서명 인증서 없음; Linux 빌드는 찾지 못했습니다.',
           },
         ],
       },
@@ -2645,12 +2645,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '플랫폼': 'Mac, Windows',
             '가격과 라이선스': '무료, 독점',
             '역할': '온디바이스 파일 검색',
-            '주요 차이': '공식 경로에서 더 이상 내려받을 수 없음',
+            '주요 차이': '공식 경로에서 내려받을 수 없음(2026년 12월 13일 확인)',
           },
           {
             '앱': '[SurfSense](/ko/power-local-llm/surfsense-review)',
             '플랫폼': 'Windows, Apple Silicon Mac, Linux',
-            '가격과 라이선스': '앱 무료, Apache 2.0; 자체 웹 플러그인은 유료',
+            '가격과 라이선스': '무료, Apache 2.0',
             '역할': '데스크톱 리서치 에이전트',
             '주요 차이': '슬라이드, 보고서, 팟캐스트도 생성',
           },
@@ -2719,7 +2719,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '결론',
         content: [
           'Mac이나 Windows에서 내 파일을 대상으로 한 무료 오픈소스 NotebookLM 스타일 노트북을 원하고, AI를 기기 안에 두기 위해 Ollama를 실행할 준비가 되어 있다면 AI Notebook이 잘 맞습니다.',
-          '유의할 점은 성숙도와 검증 가능성입니다. 개발자 한 명의 초기 버전, 서명되지 않은 설치 파일, OCR 없음, 그리고 PromptQuorum이 확인하지 못한 개인정보 및 답변 품질 주장이 있습니다. 먼저 민감하지 않은 소수의 문서로 시험해 보세요.',
+          '유의할 점은 성숙도와 검증 가능성입니다. 개발자 한 명의 초기 버전, 유료 서명 인증서가 없는 설치 파일, OCR 없음, 그리고 PromptQuorum이 확인하지 못한 개인정보 및 답변 품질 주장이 있습니다. 먼저 민감하지 않은 소수의 문서로 시험해 보세요.',
         ],
       },
       sources: {
@@ -2785,7 +2785,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       ar: {
         question: 'هل يُبقي AI Notebook مستنداتي على حاسوبي؟',
-        answer: 'افتراضيًا تُحفظ الدفاتر والمصادر والمحادثات في قاعدة بيانات محلية على جهازك. وإذا ربطت Anthropic أو OpenAI أو نقطة وصول بعيدة أخرى، فإن النص المستخدم في الإجابات يذهب إلى ذلك المزوّد. لم تفحص PromptQuorum حركة الشبكة، لذا تبقى ادعاءات الخصوصية من المطوّر نفسه.',
+        answer: 'افتراضيًا تُحفظ الدفاتر والمصادر والمحادثات في قاعدة بيانات محلية على جهازك. وإذا ربطت Anthropic أو OpenAI أو نقطة وصول بعيدة أخرى، فإن النص المستخدم في الإجابات يذهب إلى ذلك المزوّد؛ وإذا كان ينشئ التضمينات أيضًا، فإن نص مستنداتك يُرسل إليه أثناء الفهرسة. لم تفحص PromptQuorum حركة الشبكة، لذا تبقى ادعاءات الخصوصية من المطوّر نفسه.',
         bullets: [
           'يمكن أن تكون المصادر ملفات PDF أو Word أو PowerPoint أو Excel أو Markdown أو نصوصًا أو صفحات ويب، وتحمل الإجابات استشهادات مرقّمة [N] تفتح المقطع المطابق.',
           'يستخدم الإعداد المحلي الافتراضي Ollama مع النموذجين llama3.2:3b وnomic-embed-text، وحجم التنزيل نحو 5 غيغابايت.',
@@ -2887,7 +2887,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'what-is-ai-notebook',
         title: 'ما هو AI Notebook',
         content: [
-          '**AI Notebook دفتر بحث يجيب من مصادرك الخاصة، لا من الويب المفتوح.** تجمع المصادر في دفتر، ويقسّمها التطبيق ويفهرسها على حاسوبك، وتحمل كل إجابة استشهادات مرقّمة تفتح المقطع المطابق.',
+          '**AI Notebook دفتر بحث يجيب من مصادرك الخاصة، لا من الويب المفتوح.** تجمع المصادر في دفتر، ويقسّمها التطبيق ويفهرسها على حاسوبك، وتحمل كل إجابة استشهادات مرقّمة تفتح المقطع المطابق. ومع مزوّد تضمين بعيد، يُرسل النص إليه لفهرسته.',
           'المطوّر هو Lukáš Oplt الذي ينشره كمشروع مفتوح المصدر على GitHub؛ ويصفه README بأنه بديل دون اتصال لـ Google NotebookLM. تعتمد هذه المراجعة على الموقع والمستودع فقط، لذا لا تُقيَّم هنا جودة الإجابات ولا دقة الاسترجاع ولا الاستقرار.',
         ],
         items: [
@@ -2904,8 +2904,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'local-vs-cloud',
         title: 'محلي أم سحابي: أين يذهب نصك',
         content: [
-          '**يمكن لـ AI Notebook تشغيل الدردشة والتضمينات على جهازك، لكنه يدعم أيضًا مزوّدين بعيدين، لذا تتوقف نتيجة الخصوصية على اختيارك.** يتم الاستخدام المحلي عبر Ollama أو خادم آخر يتحدث واجهة OpenAI؛ وتذكر ملاحظات الإصدار إعدادات مسبقة لـ LM Studio وvLLM. وخادم Open WebUI على شبكتك يعمل للدردشة فقط.',
-          'تتوفر Anthropic وOpenAI للدردشة، وOpenAI للتضمينات أيضًا؛ وتغادر هذه الاستدعاءات جهازك. ويسرد README الاستدعاءات الصادرة الأخرى: صفحات الويب التي تضيفها بعنوان URL، وفحص تحديث اختياري مرة يوميًا لدى api.github.com، والبحث الاختياري على الويب. ويذكر README أن Ollama هو متطلب الذكاء الاصطناعي المحلي على Windows، مع أن جدول المزوّدين فيه يسمّي أيضًا خوادم متوافقة مع OpenAI مثل LM Studio.',
+          '**يمكن لـ AI Notebook تشغيل الدردشة والتضمينات على جهازك، لكنه يدعم أيضًا مزوّدين بعيدين، لذا تتوقف نتيجة الخصوصية على اختيارك.** يتم الاستخدام المحلي عبر Ollama أو خادم آخر يتحدث واجهة OpenAI؛ وتذكر ملاحظات الإصدار إعدادات مسبقة لـ LM Studio وvLLM. أما إعدادات OpenRouter وGroq وMistral وTogether فهي خدمات بعيدة. وخادم Open WebUI على شبكتك يعمل للدردشة فقط.',
+          'تتوفر Anthropic وOpenAI للدردشة، وOpenAI للتضمينات أيضًا؛ وتغادر هذه الاستدعاءات جهازك. ويسرد README الاستدعاءات الصادرة الأخرى: صفحات الويب التي تضيفها بعنوان URL، وفحص تحديث يومي لدى api.github.com (مفعّل افتراضيًا ويمكن إيقافه)، والبحث الاختياري على الويب. ويذكر README أن Ollama متطلب على macOS وللذكاء الاصطناعي المحلي على Windows، مع أن جدول المزوّدين فيه يسمّي أيضًا خوادم متوافقة مع OpenAI مثل LM Studio.',
           'ويحتاج الإعداد إلى الإنترنت أيضًا: يُنزَّل Ollama ونماذجه مرة واحدة (نحو 5 غيغابايت للنموذجين الافتراضيين)، ويضيف مثبّت Windows بيئة WebView2 من Microsoft إن لم تكن موجودة. وبحسب الشيفرة المصدرية، يرسل البحث الاختياري على الويب استعلامك إلى واجهة Instant Answer التابعة لـ DuckDuckGo.',
         ],
       },
@@ -2942,12 +2942,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'الميزة': 'مزوّدون مرنون',
             'ما تعنيه في الاستخدام الفعلي': 'التبديل بين Ollama وخوادم متوافقة مع OpenAI ونماذج سحابية.',
-            'القيد / تنبيه': 'يتلقى المزوّدون البعيدون النص المستخدم في الإجابات.',
+            'القيد / تنبيه': 'يتلقى المزوّدون البعيدون نص الإجابات أو مستندات للتضمين.',
           },
           {
             'الميزة': 'Mac وWindows',
             'ما تعنيه في الاستخدام الفعلي': 'تطبيق واحد على النظامين.',
-            'القيد / تنبيه': 'المثبّتات غير موقّعة؛ ولم يُعثر على إصدار لنظام Linux.',
+            'القيد / تنبيه': 'بلا شهادة توقيع مدفوعة؛ ولم يُعثر على إصدار Linux.',
           },
         ],
       },
@@ -2987,12 +2987,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'المنصات': 'Mac وWindows',
             'السعر والترخيص': 'مجاني، مغلق المصدر',
             'الدور': 'بحث في الملفات على الجهاز',
-            'الفرق الرئيسي': 'لم يعد متاحًا للتنزيل من القنوات الرسمية',
+            'الفرق الرئيسي': 'لا تنزيل رسميًا (تحقّقنا في 13 ديسمبر 2026)',
           },
           {
             'التطبيق': '[SurfSense](/ar/power-local-llm/surfsense-review)',
             'المنصات': 'Windows وMac بمعالج Apple Silicon وLinux',
-            'السعر والترخيص': 'التطبيق مجاني، Apache 2.0؛ وإضافاته الخاصة للويب مدفوعة',
+            'السعر والترخيص': 'مجاني، Apache 2.0',
             'الدور': 'وكيل بحث لسطح المكتب',
             'الفرق الرئيسي': 'ينشئ أيضًا شرائح وتقارير وبودكاست',
           },
@@ -3061,7 +3061,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'الخلاصة',
         content: [
           'يناسبك AI Notebook إذا أردت على Mac أو Windows دفترًا مجانيًا ومفتوح المصدر على غرار NotebookLM فوق ملفاتك الخاصة، وكنت مستعدًا لتشغيل Ollama كي يبقى الذكاء الاصطناعي على جهازك.',
-          'التحفظات هي النضج وإمكانية التحقق: إصدار مبكر من مطوّر واحد، ومثبّتات غير موقّعة، ولا OCR، وادعاءات خصوصية وجودة لم تستطع PromptQuorum التحقق منها. جرّبه أولًا مع عدد قليل من المستندات غير الحساسة.',
+          'التحفظات هي النضج وإمكانية التحقق: إصدار مبكر من مطوّر واحد، ومثبّتات بلا شهادة توقيع مدفوعة، ولا OCR، وادعاءات خصوصية وجودة لم تستطع PromptQuorum التحقق منها. جرّبه أولًا مع عدد قليل من المستندات غير الحساسة.',
         ],
       },
       sources: {
