@@ -588,3 +588,15 @@
 - [LM Studio 리뷰](/ko/power-local-llm/lm-studio-review) -- LM Studio의 기능, 개인정보 보호, 한계
 - [Ollama 리뷰](/ko/power-local-llm/ollama-review) -- Ollama의 기능, 개인정보 보호, 한계
 - [llama.cpp vs Ollama vs vLLM](/ko/local-llms/llamacpp-vs-ollama-vs-vllm) -- 로컬 도구 뒤의 엔진은 어떻게 다른가
+
+## 2026-12-18 (vs origin/main)
+- Sind MCP-Server und Agenten-Werkzeuge bei lokaler KI ein Sicherheitsrisiko?
+- Ja, sie können eines sein. Ein lokales Modell erzeugt im reinen Chat nur Text; mit Werkzeugen kann es Aktionen auslösen. LM Studio unterstützt seit Version 0.3.17 das Model Context Protocol (MCP), und die [Dokumentation von LM Studio](https://lmstudio.ai/docs/app/mcp) warnt, dass einzelne MCP-Server
+- **Deutschland / DSK-Orientierungshilfe zu TOM (Juni 2025):** Die Datenschutzkonferenz hat [empfohlene technische und organisatorische Maßnahmen für KI-Systeme](https://datenschutzkonferenz-online.de/media/oh/DSK-OH_KI-Systeme.pdf) veröffentlicht, gegliedert nach Design, Entwicklung, Einführung sowie
+- MCPサーバーやエージェント用ツールは、ローカルLLMの安全性に影響しますか？
+- 影響します。チャットだけならモデルはテキストを生成するだけですが、ツールを与えると操作を実行できるようになります。LM Studioはバージョン0.3.17からModel Context Protocol（MCP）に対応しており、[LM Studioのドキュメント](https://lmstudio.ai/docs/app/mcp)は、一部のMCPサーバーが任意のコードを実行し、ローカルファイルにアクセスし、ネットワーク接続を利用できると警告しています。MCPサーバーは信頼できる配布元からのみ導入し、確認ダイアログではツール呼び出しの内容を確かめてください。「常に許可」を選ぶと、そのツールでは
+- **日本 / 個人情報保護委員会の注意喚起（2023年6月2日）：** [生成AIサービスの利用に関する注意喚起](https://www.ppc.go.jp/news/press/2023/230602kouhou/)は、個人情報取扱事業者が個人情報を含むプロンプトを入力する場合、利用目的の達成に必要な範囲内かを確認することを求めています。また、本人の同意なく入力した個人データが応答の出力以外の目的で扱われると、法の規定に違反する可能性があるとしています。対象は事業者が提供する生成AIサービスです。ローカルモデルでも、クラウドモデルや外部連携を使う設定があれば、送信先と扱いを確認してください
+- **日本 / AI事業者ガイドライン（第1.2版、2026年3月31日）：** 総務省と経済産業省の[AI事業者ガイドライン](https://www.soumu.go.jp/main_content/001064299.pdf)は、業務でAIを使う「AI利用者」に対し、個人情報や機密情報を不適切に入力しないよう注意を払うこと、AI提供者によるセキュリティ上の留意点を守ることなどを挙げています。社内でローカルLLMを使う場合も、入力してよい情報の範囲を社内ルールで決めておくと確認しやすくなります。
+- MCP 서버나 에이전트 도구를 연결하면 로컬 LLM의 보안이 달라집니까?
+- 달라질 수 있습니다. 채팅만 하면 모델은 텍스트를 생성할 뿐이지만, 도구를 부여하면 실제 작업을 실행할 수 있습니다. LM Studio는 0.3.17 버전부터 Model Context Protocol(MCP)을 지원하며, [LM Studio 문서](https://lmstudio.ai/docs/app/mcp)는 일부 MCP 서버가 임의의 코드를 실행하고 로컬 파일에 접근하며 네트워크 연결을 사용할 수 있다고 경고합니다. 신뢰할 수 있는 출처의 MCP 서버만 설치하고, 확인 대화상자에서 도구 호출 내용을 검토하십시오. 항상 허용을 선택
+- **한국 / 개인정보보호위원회 생성형 AI 안내서 (2025년 8월):** 개인정보보호위원회는 2025년 8월 6일 [생성형 인공지능 개발·활용을 위한 개인정보 처리 안내서](https://www.korea.kr/news/policyNewsView.do?newsId=148947194)를 공개했습니다. 생성형 AI의 개발·활용 생애주기를 4단계로 나누고 단계별로 확인할 최소한의 안전조치를 제시하며, 상용 LLM 서비스를 활용하거나 Llama 등 오픈소스 LLM을 미세조정해 서비스를 개발·제공하는 사업자가 활용할 수 있다고 설명합니다.
