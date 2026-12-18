@@ -1079,3 +1079,23 @@
 - [TensorRT-LLM 해설](/ko/power-local-llm/tensorrt-llm-explained) — NVIDIA 하드웨어 전용의 사전 컴파일 엔진으로, CPU, Apple Silicon, 여러 GPU를 아우르는 llama.cpp의 유연성과 대비됩니다.
 - [SGLang 해설](/ko/power-local-llm/sglang-explained) — RadixAttention 캐시 재사용과 엔진 수준의 구조화 출력을 중심으로 한 GPU 서빙 엔진으로, 단일 머신과 엣지에 초점을 둔 llama.cpp와 달리 프로덕션을 겨냥합니다.
 - [Llama 앱 리뷰](/ko/power-local-llm/llama-app-review) — llama.cpp 팀과 Hugging Face가 만든 데스크톱 앱으로, llama.cpp를 메뉴 막대 또는 시스템 트레이 인터페이스로 감싸 터미널 없이 엔진을 쓰고 싶은 사용자에게 맞습니다.
+
+## 2026-12-18 (vs origin/main)
+- Worauf muss ich achten, wenn andere Geräte auf llama-server zugreifen sollen?
+- Laut [Server-Dokumentation](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md) (geprüft am 18.12.2026) ist der Standardwert von `--host` `127.0.0.1`; der Server nimmt also nur Verbindungen vom selben Rechner an. Wenn Sie ihn auf einer anderen Adresse lauschen lassen, setzen Si
+- Welche fertige llama.cpp-Datei brauche ich für Windows?
+- Auf der [Release-Seite](https://github.com/ggml-org/llama.cpp/releases) (geprüft am 18.12.2026) hängen die Windows-ZIP-Dateien an den Build-Releases mit b-Nummer; das Release v1.2.0 enthält nur die Datei `nightly-tag.txt`. Der Dateiname nennt das Backend, etwa `cpu`, `vulkan`, `cuda-12.4`, `cuda-13.
+- Wo speichert llama.cpp die mit `-hf` heruntergeladenen Modelle?
+- Laut [Quellcode](https://github.com/ggml-org/llama.cpp/blob/master/common/hf-cache.cpp) (geprüft am 18.12.2026) ist der Standardort der Hugging-Face-Cache unter `.cache/huggingface/hub` im Benutzerverzeichnis. Mit der Umgebungsvariable `LLAMA_CACHE` legen Sie einen anderen Ordner fest; ist sie nicht
+- llama-serverをほかの端末から使えるようにするときの注意点は何ですか？
+- [サーバーのドキュメント](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md)（2026-12-18確認）では、`--host`の既定値は`127.0.0.1`です。そのため、そのままでは同じPCからの接続だけを受け付けます。別のアドレスで待ち受ける場合は、`--api-key`（または環境変数`LLAMA_API_KEY`）を設定してください。既定ではキーはありません。`/health`エンドポイントはAPIキーの確認なしで公開されます。プロジェクトの[セキュリティポリシー](https://gi
+- Windows版のビルド済みファイルは、どれをダウンロードすればよいですか？
+- 2026-12-18に確認した[リリースページ](https://github.com/ggml-org/llama.cpp/releases)では、WindowsのZIPはbで始まるビルドのリリースに添付されています。v1.2.0のリリースにあるのは`nightly-tag.txt`だけです。ファイル名で、`cpu`、`vulkan`、`cuda-12.4`、`cuda-13.5`、`sycl`、`rocm`などのバックエンドと、`x64`・`arm64`を区別できます。CUDA版には、同じバージョンのCUDA DLLのZIP（`cudart-…`）も併せて案内されています。
+- `-hf`でダウンロードしたモデルはどこに保存されますか？
+- [ソースコード](https://github.com/ggml-org/llama.cpp/blob/master/common/hf-cache.cpp)（2026-12-18確認）では、既定の場所はHugging Faceのキャッシュで、ホームディレクトリの`.cache/huggingface/hub`です。環境変数`LLAMA_CACHE`で保存先を変更できます。未設定の場合は、`HF_HUB_CACHE`、`HUGGINGFACE_HUB_CACHE`、`HF_HOME`、`XDG_CACHE_HOME`の順に参照します。モデルファイルは大きいため、ディスクの空き容量を確認してくだ
+- llama-server를 다른 기기에서 접속할 수 있게 하려면 무엇에 주의해야 합니까?
+- [서버 문서](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md)(2026-12-18 확인)에 따르면 `--host`의 기본값은 `127.0.0.1`이므로 서버는 같은 컴퓨터에서만 접속을 받습니다. 다른 주소로 바꾸는 경우 `--api-key`(또는 환경 변수 `LLAMA_API_KEY`)를 설정하십시오. 기본값은 키 없음입니다. `/health` 엔드포인트는 API 키를 검사하지 않고 공개됩니다. 프로젝트의 [보안 정책](https://github.c
+- Windows용 llama.cpp 사전 빌드 파일은 어떤 것을 받아야 합니까?
+- 2026-12-18에 확인한 [릴리스 페이지](https://github.com/ggml-org/llama.cpp/releases)에서 Windows ZIP은 b로 시작하는 빌드 릴리스에 첨부되어 있고, v1.2.0 릴리스에는 `nightly-tag.txt` 파일만 있습니다. 파일 이름으로 `cpu`, `vulkan`, `cuda-12.4`, `cuda-13.5`, `sycl`, `rocm` 등 백엔드와 `x64`·`arm64` 아키텍처를 구분합니다. CUDA 빌드에는 같은 버전의 CUDA DLL ZIP(`cudart-…`)도 함께
+- `-hf`로 내려받은 모델은 어디에 저장됩니까?
+- [소스 코드](https://github.com/ggml-org/llama.cpp/blob/master/common/hf-cache.cpp)(2026-12-18 확인) 기준으로 기본 위치는 Hugging Face 캐시인 사용자 홈의 `.cache/huggingface/hub`입니다. 환경 변수 `LLAMA_CACHE`를 설정하면 다른 폴더를 쓸 수 있고, 설정하지 않으면 `HF_HUB_CACHE`, `HUGGINGFACE_HUB_CACHE`, `HF_HOME`, `XDG_CACHE_HOME` 순서로 확인합니다. 모델 파일은 크므로 
