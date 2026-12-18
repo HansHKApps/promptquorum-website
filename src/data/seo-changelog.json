@@ -109023,5 +109023,116 @@
       "period": "21 Nov to 18 Dec 2026 (en)"
     },
     "deployedAt": null
+  },
+  {
+    "id": "fefd6785-0b66-4c41-8cc6-b0a4e517d198",
+    "slug": "/smart-home/radar-presence-sensing-no-camera",
+    "date": "2026-12-18T12:07:55.732Z",
+    "fields": [
+      {
+        "field": "en.seoTitle",
+        "old": "Radar Presence Sensing, No Camera (2026)",
+        "new": "Radar Presence Sensor: Detect People, No Camera (2026)"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "Radar presence sensors detect room occupancy and overstay without a camera: how mmWave sensing works, what it costs, and where it beats PIR or cameras.",
+        "new": "Radar presence sensors notice a person sitting still without a camera. Compare LD2410C, LD2450, Aqara FP2 and FP300 on price, power and placement."
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "Radarpräsenzsensorik ohne Kamera (2026)",
+        "new": "Radar-Präsenzmelder ohne Kamera: Module & Preise (2026)"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Radarpräsenzsensoren erkennen Raumbelegung und Verweildauer ohne Kamera: wie mmWave funktioniert, was es kostet und wo es PIR-Melder oder Kameras übertrifft.",
+        "new": "Radar-Präsenzmelder erkennen auch still sitzende Personen ohne Kamera. LD2410C, LD2450, Aqara FP2 und FP300 nach Preis, Strom und Montage verglichen."
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Détection de présence radar sans caméra (2026)",
+        "new": "Capteur de présence radar sans caméra : guide (2026)"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Les capteurs de présence radar détectent l\\'occupation d\\'une pièce et la durée de présence sans caméra : fonctionnement du mmWave, coût et avantages face au PIR ou aux caméras.",
+        "new": "Les capteurs de présence radar repèrent une personne immobile sans caméra. LD2410C, LD2450, Aqara FP2 et FP300 comparés : prix, alimentation, pose."
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "カメラ不要のレーダー人感センサー（2026年）",
+        "new": "レーダー式人感センサー：カメラなしで在室検知（2026年）"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "レーダー式人感センサーはカメラなしで部屋の在室と滞在時間を検知します。mmWaveの仕組み、費用、PIRセンサーやカメラより優れる場面を解説します。",
+        "new": "レーダー式人感センサーは、カメラなしで静止した人も検知します。LD2410C、LD2450、Aqara FP2とFP300を価格・電源・設置で比較し、誤検知の対策も解説。"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "无摄像头雷达存在感应（2026年）",
+        "new": "雷达人体存在传感器：无需摄像头的检测指南（2026年）"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "雷达存在传感器无需摄像头即可检测房间占用和滞留时长：mmWave的工作原理、成本，以及何时优于PIR传感器或摄像头。",
+        "new": "雷达人体存在传感器无需摄像头即可发现静坐的人。从价格、供电和安装位置比较LD2410C、LD2450、Aqara FP2与FP300，并说明如何减少误报。"
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "Detección de presencia por radar sin cámara (2026)",
+        "new": "Sensor de presencia por radar sin cámara: guía (2026)"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Los sensores de presencia por radar detectan la ocupación de una sala y la permanencia sin cámara: cómo funciona el mmWave, cuánto cuesta y cuándo supera al PIR o a las cámaras.",
+        "new": "Los sensores de presencia por radar detectan a una persona quieta sin cámara. LD2410C, LD2450, Aqara FP2 y FP300 según precio, consumo y montaje."
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "Detecção de presença por radar sem câmera (2026)",
+        "new": "Sensor de presença por radar sem câmera: guia (2026)"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Sensores de presença por radar detectam a ocupação de um cômodo e o tempo de permanência sem câmera: como o mmWave funciona, quanto custa e quando supera PIR ou câmeras.",
+        "new": "Sensores de presença por radar percebem uma pessoa parada sem câmera. LD2410C, LD2450, Aqara FP2 e FP300 comparados por preço, consumo e instalação."
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "استشعار الحضور بالرادار دون كاميرا (2026)",
+        "new": "مستشعر الحضور بالرادار دون كاميرا: دليل (2026)"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "تكشف حساسات التواجد بالرادار إشغال الغرفة ومدة البقاء دون كاميرا: كيف يعمل mmWave وكم يكلّف ومتى يتفوق على حساسات PIR أو الكاميرات.",
+        "new": "تكتشف مستشعرات الحضور بالرادار شخصًا ساكنًا دون كاميرا. قارن LD2410C وLD2450 وAqara FP2 وFP300 من حيث السعر والطاقة ومكان التركيب."
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "카메라 없는 레이더 존재 감지 (2026년)",
+        "new": "카메라 없는 레이더 재실 센서: 선택과 설치 (2026년)"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "레이더 재실 센서는 카메라 없이 방의 재실과 체류 시간을 감지합니다. mmWave 원리, 비용, PIR 센서나 카메라보다 나은 경우를 설명합니다.",
+        "new": "레이더 재실 센서는 카메라 없이 가만히 앉은 사람도 감지합니다. LD2410C, LD2450, Aqara FP2·FP300을 가격, 전원, 설치 위치로 비교합니다."
+      }
+    ],
+    "reason": "Full refresh: module table, placement safety, verified prices",
+    "queries": [
+      "radar presence detection",
+      "radar presence sensor",
+      "人感センサー レーダー式"
+    ],
+    "baseline": {
+      "position": 12.79,
+      "impressions": 416,
+      "clicks": 1,
+      "ctr": 0.002403846153846154,
+      "period": "21 Nov to 18 Dec 2026 (en)"
+    },
+    "deployedAt": null
   }
 ]
