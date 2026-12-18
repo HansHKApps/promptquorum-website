@@ -508,7 +508,7 @@ function SectionBlock({ section, colors, skinCls, id, lang, renderLinks }: { sec
 
       {/* TL;DR block */}
       {section.isTldr && section.items && (
-        <div className={skinCls.tldrBoxCompact}>
+        <div className={`key-takeaways ${skinCls.tldrBoxCompact}`}>
           <p className={skinCls.tldrLabel}>{(SECTION_HEADER_LABELS[lang] ?? SECTION_HEADER_LABELS["en"]!).keyTakeaways}</p>
           <ul className="space-y-2">
             {section.items.map((item, i) => (
