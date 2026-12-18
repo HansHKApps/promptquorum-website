@@ -18,7 +18,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     // DIY chips. Exact retail price fluctuates by retailer/promo — the range below is a checked snapshot, not
     // a fixed figure.
     intro:
-      'mmWave radar sensors detect room occupancy and even micro-movements like breathing without capturing any image, making them a more privacy-respecting alternative to a camera for presence-based automation. The Aqara FP2 ($82.99 list price in Aqara\'s US store on 18 December 2026) is a ready-made option, while Hi-Link\'s LD2410/LD2410C/LD2450 modules (roughly $10–20 as a DIY ESPHome build with an ESP32 board, an estimate that varies by seller) are the common lower-cost route. This article covers how radar presence sensing works, which module to choose, where to mount it, where it beats a camera or a motion sensor, and how to fit it into Home Assistant.',
+      'mmWave radar sensors detect room occupancy and even micro-movements like breathing without capturing any image, making them a more privacy-respecting alternative to a camera for presence-based automation. The Aqara FP2 ($82.99 list price in Aqara\'s US store on 18 December 2026) is a ready-made option, while Hi-Link\'s LD2410/LD2410C/LD2450 modules (a DIY ESPHome build with an LD2410C and an ESP32 board starts at about $10 in parts, an estimate that varies by seller) are the common lower-cost route. This article covers how radar presence sensing works, which module to choose, where to mount it, where it beats a camera or a motion sensor, and how to fit it into Home Assistant.',
     metaDescription:
       'Radar presence sensors notice a person sitting still without a camera. Compare LD2410C, LD2450, Aqara FP2 and FP300 on price, power and placement.',
     twitterDescription:
@@ -40,12 +40,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       en: {
         question: 'Can I detect room occupancy without a camera?',
         answer:
-          'Yes — mmWave radar presence sensors detect whether someone is in a room, including when they\'re sitting still, by sensing motion and micro-movement (like breathing) via radio waves, without capturing any image. This solves the main limitation of passive-infrared (PIR) motion sensors, which stop detecting a stationary person after a short timeout. The Aqara FP2 ($82.99 list price in Aqara\'s US store, wired, Wi-Fi + Bluetooth, no hub required) is a ready-to-use option that pairs with Home Assistant locally via the HomeKit Controller integration; Hi-Link\'s LD2410/LD2410C/LD2450 modules (roughly $10–20 as a DIY ESPHome build with an ESP32 board) are the cheaper, more hands-on path with native ESPHome support.',
+          'Yes — mmWave radar presence sensors detect whether someone is in a room, including when they\'re sitting still, by sensing motion and micro-movement (like breathing) via radio waves, without capturing any image. This solves the main limitation of passive-infrared (PIR) motion sensors, which stop detecting a stationary person after a short timeout. The Aqara FP2 ($82.99 list price in Aqara\'s US store, wired, Wi-Fi + Bluetooth, no hub required) is a ready-to-use option that pairs with Home Assistant locally via the HomeKit Controller integration; Hi-Link\'s LD2410/LD2410C/LD2450 modules (a DIY LD2410C build with an ESP32 board starts at about $10 in parts) are the cheaper, more hands-on path with native ESPHome support.',
         bullets: [
           'Radar sensors detect stationary occupancy, not just motion — solves PIR\'s "stops detecting when still" problem',
           'No image is captured — more private than a camera for presence detection',
           'Aqara FP2: $82.99 list price, ready-to-use, pairs with Home Assistant locally via HomeKit Controller',
-          'Hi-Link LD2410/LD2410C/LD2450: roughly $10–20 as a DIY ESPHome build, native ESPHome component support',
+          'Hi-Link LD2410/LD2410C/LD2450: DIY ESPHome build from about $10 in parts with an LD2410C, native ESPHome component support',
         ],
         updatedDate: '2026-12',
       },
@@ -72,7 +72,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'mmWave radar sensors detect occupancy including a stationary person, unlike PIR motion sensors which need movement to trigger',
           'No image is captured — presence data only, which is more private than a camera for this use case',
-          'Ready-to-use option: Aqara FP2 ($82.99 list price, wired, no hub required, pairs locally via HomeKit Controller). DIY option: Hi-Link LD2410/LD2410C/LD2450 (roughly $10–20 with an ESP32 board, native ESPHome support)',
+          'Ready-to-use option: Aqara FP2 ($82.99 list price, wired, no hub required, pairs locally via HomeKit Controller). DIY option: Hi-Link LD2410/LD2410C/LD2450 (from about $10 in parts with an LD2410C and ESP32 board, native ESPHome support)',
           'Integrates into Home Assistant as a standard presence/occupancy entity, usable in any automation the same way a motion sensor would be',
           'See the sensor fusion guide for combining radar with other sensor types to reduce false positives further',
         ],
@@ -96,7 +96,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'PIR motion sensors are cheaper and sufficient for automations that only need to detect movement, like a hallway light that turns on when you walk through — they aren\'t suited to "keep the lights on while someone is sitting still" automations without workarounds.',
           'A camera (see the local AI security camera guide) can identify specific objects or people, which radar cannot — use a camera when identification matters, not just presence.',
-          'Radar sensors avoid the privacy trade-off of a camera entirely for automations that only need to know "is someone here," which is a meaningful privacy improvement for rooms like bedrooms or bathrooms where a camera would be undesirable.',
+          'Radar sensors record no images, so automations that only need to know "is someone here" do not require a camera in rooms like bedrooms or bathrooms. Presence data itself can still reveal when you are home, so keep it local where you can.',
         ],
       },
       whichModule: {
@@ -163,7 +163,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: 'Does a radar sensor capture any images?', a: 'No — radar presence sensors detect occupancy via radio wave reflection, not image capture. This is the core privacy advantage over a camera for presence detection.' },
           { q: 'Can radar sensors detect a person who is sitting completely still?', a: 'Yes — this is the main advantage over PIR motion sensors, which rely on movement and typically time out when someone stops moving. Radar can detect micro-movements like breathing to register continued occupancy.' },
-          { q: 'How much do radar presence sensors cost?', a: 'In Aqara\'s US store on 18 December 2026, the FP2 lists at $82.99 and the battery-powered FP300 at $49.99; other sellers\' prices differ. A DIY build using a Hi-Link LD2410, LD2410C or LD2450 module with an ESP32 board costs roughly $10–20 in parts, an estimate. Check current listings before buying.' },
+          { q: 'How much do radar presence sensors cost?', a: 'In Aqara\'s US store on 18 December 2026, the FP2 lists at $82.99 and the battery-powered FP300 at $49.99; other sellers\' prices differ. A DIY build using a Hi-Link LD2410, LD2410C or LD2450 module with an ESP32 board starts at about $10 in parts for the LD2410C version: on 18 December 2026, LCSC listed the LD2410C-P module at $5.10 for one unit and Seeed the XIAO ESP32-C3 board at $4.90. Shipping and a USB power supply are extra, and marketplace sellers can charge noticeably more. Check current listings before buying.' },
           { q: 'Do radar sensors work through walls or doors?', a: 'To a limited, unreliable degree — a user in the Home Assistant community thread on the Hi-Link LD2410 (linked under Sources) notes that radar goes through walls, especially thin wooden ones, which can cause false positives rather than useful detection. Don\'t design an automation around deliberate through-wall sensing; tune the detection range and sensitivity down if you\'re seeing triggers from an adjacent room.' },
           { q: 'Is a radar sensor better than a PIR motion sensor for every use case?', a: 'No — PIR sensors are cheaper and perfectly adequate for simple trigger-on-movement automations. Radar is worth the added cost specifically when you need accurate stationary-occupancy detection.' },
           { q: 'Can I use a radar sensor for security instead of a camera?', a: 'Radar can detect presence/intrusion but cannot identify who or what triggered it the way a camera can — for security applications requiring identification, a camera (or radar plus camera together via sensor fusion) is the more complete solution.' },
@@ -171,7 +171,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Can radar detect loitering without a camera?', a: 'Yes, in the sense of detecting that a space has been continuously occupied for longer than a set time: a presence sensor plus a timer. It cannot tell who is there or what they are doing, so it suits overstay alerts in bathrooms or storage rooms, not identification.' },
           { q: 'Can a home security provider monitor indoor movement without a camera?', a: 'Radar and PIR sensors can supply indoor presence alerts through Home Assistant or HomeKit notifications. Whether a professionally monitored alarm service accepts third-party presence sensors depends on the provider, so ask before buying.' },
           { q: 'Which radar sensor module should I use for presence detection?', a: 'For a person who may sit completely still, start with the Hi-Link LD2410C, whose manual covers moving and stationary presence. Choose the LD2450 when you need the positions of up to three moving targets, and a finished sensor such as the Aqara FP2 or FP300 if you do not want to build one.' },
-          { q: 'Is there a cheap, low-power radar sensor for human detection?', a: 'Cheap, yes: a DIY build with an LD2410-class module and an ESP32 board is roughly $10–20 in parts, an estimate that varies by seller. Low power, not really: the LD2410C manual lists 79 mA average at 5 V and the LD2450 manual 120 mA, so plan on USB or mains power. For battery use, a finished PIR plus radar sensor such as the Aqara FP300 fits better.' },
+          { q: 'Is there a cheap, low-power radar sensor for human detection?', a: 'Cheap, yes: a DIY build with an LD2410-class module and an ESP32 board starts at about $10 in parts, an estimate that varies by seller. Low power, not really: the LD2410C manual lists 79 mA average at 5 V and the LD2450 manual 120 mA, so plan on USB or mains power. For battery use, a finished PIR plus radar sensor such as the Aqara FP300 fits better.' },
         ],
       },
       relatedReading: {
@@ -197,6 +197,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[ESPHome: LD2450 – component documentation](https://esphome.io/components/sensor/ld2450/)',
           '[Home Assistant: HomeKit Device integration](https://www.home-assistant.io/integrations/homekit_controller/)',
           '[Home Assistant Community: LD2410 ESPHome tips (user report)](https://community.home-assistant.io/t/ld2410-esphome-tips/477058/732)',
+          '[LCSC: HLK-LD2410C-P](https://www.lcsc.com/product-image/C19723500.html)',
+          '[Seeed Studio: XIAO ESP32-C3](https://www.seeedstudio.com/Seeed-XIAO-ESP32C3-p-5431.html)',
         ],
       },
     },
@@ -228,7 +230,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Radarpräsenzsensorik: Raumbelegung ohne Kamera (2026)',
     seoTitle: 'Radar-Präsenzmelder ohne Kamera: Module & Preise (2026)',
     intro:
-      'mmWave-Radarsensoren erkennen Raumbelegung und sogar Mikrobewegungen wie Atmung, ohne dabei ein Bild aufzunehmen — das macht sie zu einer datenschutzfreundlicheren Alternative zu einer Kamera für präsenzbasierte Automatisierungen. Der Aqara FP2 (82,99 $ Listenpreis im US-Shop von Aqara, geprüft am 18. Dezember 2026) ist eine gebrauchsfertige Option, während Hi-Links Module LD2410/LD2410C/LD2450 (etwa 10–20 $ als DIY-ESPHome-Build mit einem ESP32-Board, eine Schätzung, die je nach Händler schwankt) der übliche kostengünstigere Weg sind. Dieser Artikel erklärt, wie Radarpräsenzsensorik funktioniert, welches Modul Sie wählen, wo Sie es montieren, wo es eine Kamera oder einen Bewegungsmelder übertrifft und wie Sie es in Home Assistant einbinden.',
+      'mmWave-Radarsensoren erkennen Raumbelegung und sogar Mikrobewegungen wie Atmung, ohne dabei ein Bild aufzunehmen — das macht sie zu einer datenschutzfreundlicheren Alternative zu einer Kamera für präsenzbasierte Automatisierungen. Der Aqara FP2 (82,99 $ Listenpreis im US-Shop von Aqara, geprüft am 18. Dezember 2026) ist eine gebrauchsfertige Option, während Hi-Links Module LD2410/LD2410C/LD2450 (ein DIY-ESPHome-Build mit LD2410C und ESP32-Board beginnt bei etwa 10 $ an Teilen, eine Schätzung, die je nach Händler schwankt) der übliche kostengünstigere Weg sind. Dieser Artikel erklärt, wie Radarpräsenzsensorik funktioniert, welches Modul Sie wählen, wo Sie es montieren, wo es eine Kamera oder einen Bewegungsmelder übertrifft und wie Sie es in Home Assistant einbinden.',
     metaDescription:
       'Radar-Präsenzmelder erkennen auch still sitzende Personen ohne Kamera. LD2410C, LD2450, Aqara FP2 und FP300 nach Preis, Strom und Montage verglichen.',
     twitterDescription:
@@ -250,12 +252,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       de: {
         question: 'Kann ich Raumbelegung ohne Kamera erkennen?',
         answer:
-          'Ja — mmWave-Radar-Präsenzsensoren erkennen, ob sich jemand in einem Raum befindet, auch wenn die Person still sitzt, indem sie Bewegung und Mikrobewegungen (wie Atmung) über Radiowellen erfassen, ohne dabei ein Bild aufzunehmen. Das löst die Hauptschwäche passiver Infrarot-(PIR-)Bewegungsmelder, die eine regungslose Person nach einem kurzen Timeout nicht mehr erkennen. Der Aqara FP2 (82,99 $ Listenpreis im US-Shop von Aqara, kabelgebunden, Wi-Fi + Bluetooth, ohne Hub) ist eine gebrauchsfertige Option, die sich lokal über die HomeKit-Controller-Integration mit Home Assistant koppeln lässt; Hi-Links LD2410/LD2410C/LD2450-Module (etwa 10–20 $ als DIY-ESPHome-Build mit einem ESP32-Board) sind der günstigere, arbeitsintensivere Weg mit nativer ESPHome-Unterstützung.',
+          'Ja — mmWave-Radar-Präsenzsensoren erkennen, ob sich jemand in einem Raum befindet, auch wenn die Person still sitzt, indem sie Bewegung und Mikrobewegungen (wie Atmung) über Radiowellen erfassen, ohne dabei ein Bild aufzunehmen. Das löst die Hauptschwäche passiver Infrarot-(PIR-)Bewegungsmelder, die eine regungslose Person nach einem kurzen Timeout nicht mehr erkennen. Der Aqara FP2 (82,99 $ Listenpreis im US-Shop von Aqara, kabelgebunden, Wi-Fi + Bluetooth, ohne Hub) ist eine gebrauchsfertige Option, die sich lokal über die HomeKit-Controller-Integration mit Home Assistant koppeln lässt; Hi-Links LD2410/LD2410C/LD2450-Module (ein Selbstbau mit LD2410C und ESP32-Board beginnt bei etwa 10 $ an Teilen) sind der günstigere, arbeitsintensivere Weg mit nativer ESPHome-Unterstützung.',
         bullets: [
           'Radarsensoren erkennen regungslose Belegung, nicht nur Bewegung — löst das Problem von PIR, dass die Erkennung bei Stillstand aufhört',
           'Es wird kein Bild aufgenommen — datenschutzfreundlicher als eine Kamera zur Präsenzerkennung',
           'Aqara FP2: 82,99 $ Listenpreis, gebrauchsfertig, koppelt sich lokal über HomeKit Controller mit Home Assistant',
-          'Hi-Link LD2410/LD2410C/LD2450: etwa 10–20 $ als DIY-ESPHome-Build, native ESPHome-Komponentenunterstützung',
+          'Hi-Link LD2410/LD2410C/LD2450: DIY-ESPHome-Build mit dem LD2410C ab etwa 10 $ an Teilen, native ESPHome-Komponentenunterstützung',
         ],
         updatedDate: '2026-12',
       },
@@ -272,7 +274,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     snippetBlocks: [
       { type: 'one-sentence', content: 'Radar-(mmWave-)Präsenzsensoren erkennen Raumbelegung, einschließlich einer regungslosen Person, ohne dabei ein Bild aufzunehmen — genauer als Bewegungsmelder und datenschutzfreundlicher als eine Kamera.' },
-      { type: 'plain-terms', content: 'Ein gewöhnlicher Bewegungsmelder bemerkt nur, wenn sich etwas bewegt, und kann deshalb glauben, ein Raum sei leer, obwohl du still sitzt und liest. Ein Radarsensor nutzt stattdessen Radiowellen statt Licht und kann erkennen, dass eine Person anwesend ist, auch ohne Bewegung — ähnlich wie Radar ein stehendes Auto erkennt — all das, ohne ein Bild vom Raum aufzunehmen.' },
+      { type: 'plain-terms', content: 'Ein gewöhnlicher Bewegungsmelder bemerkt nur, wenn sich etwas bewegt, und kann deshalb glauben, ein Raum sei leer, obwohl Sie still sitzen und lesen. Ein Radarsensor nutzt stattdessen Radiowellen statt Licht und kann erkennen, dass eine Person anwesend ist, auch ohne Bewegung — ähnlich wie Radar ein stehendes Auto erkennt — all das, ohne ein Bild vom Raum aufzunehmen.' },
     ],
     sections: {
       tldr: {
@@ -282,9 +284,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'mmWave-Radarsensoren erkennen Belegung einschließlich einer regungslosen Person, im Gegensatz zu PIR-Bewegungsmeldern, die Bewegung zum Auslösen benötigen',
           'Es wird kein Bild aufgenommen — nur Präsenzdaten, was für diesen Einsatzzweck datenschutzfreundlicher ist als eine Kamera',
-          'Gebrauchsfertige Option: Aqara FP2 (82,99 $ Listenpreis, kabelgebunden, ohne Hub, koppelt lokal über HomeKit Controller). DIY-Option: Hi-Link LD2410/LD2410C/LD2450 (etwa 10–20 $ mit einem ESP32-Board, native ESPHome-Unterstützung)',
+          'Gebrauchsfertige Option: Aqara FP2 (82,99 $ Listenpreis, kabelgebunden, ohne Hub, koppelt lokal über HomeKit Controller). DIY-Option: Hi-Link LD2410/LD2410C/LD2450 (mit LD2410C und ESP32-Board ab etwa 10 $ an Teilen, native ESPHome-Unterstützung)',
           'Lässt sich in Home Assistant als Standard-Präsenz-/Belegungsentität einbinden, nutzbar in jeder Automatisierung genau wie ein Bewegungsmelder',
-          'Siehe den Sensor-Fusion-Leitfaden zum Kombinieren von Radar mit anderen Sensortypen, um Fehlalarme weiter zu reduzieren',
+          'Im Sensor-Fusion-Leitfaden steht mehr zum Kombinieren von Radar mit anderen Sensortypen, um Fehlalarme weiter zu reduzieren',
         ],
       },
       howItWorks: {
@@ -302,11 +304,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'radar-vs-alternatives',
         title: 'Radar vs. PIR-Bewegungsmelder vs. Kamera',
         content:
-          '**Wähle Radar, wenn du genaue Erkennung regungsloser Belegung ohne Kamera brauchst; wähle PIR-Bewegungsmelder für einfache, kostengünstige Bewegungsauslöser-Automatisierungen; wähle eine Kamera, wenn du erkennen musst, was oder wer anwesend ist, nicht nur ob der Raum belegt ist.**',
+          '**Wählen Sie Radar, wenn Sie eine genaue Erkennung regungsloser Belegung ohne Kamera brauchen; wählen Sie PIR-Bewegungsmelder für einfache, kostengünstige Bewegungsauslöser-Automatisierungen; wählen Sie eine Kamera, wenn Sie erkennen müssen, was oder wer anwesend ist, nicht nur ob der Raum belegt ist.**',
         items: [
           'PIR-Bewegungsmelder sind günstiger und ausreichend für Automatisierungen, die nur Bewegung erkennen müssen, etwa ein Flurlicht, das beim Durchgehen angeht — sie eignen sich ohne Workarounds nicht für Automatisierungen wie „Licht anlassen, solange jemand regungslos sitzt".',
-          'Eine Kamera (siehe den Leitfaden zu lokalen KI-Sicherheitskameras) kann bestimmte Objekte oder Personen identifizieren, was Radar nicht kann — nutze eine Kamera, wenn Identifikation wichtig ist, nicht nur Präsenz.',
-          'Radarsensoren umgehen den Datenschutz-Kompromiss einer Kamera vollständig bei Automatisierungen, die nur wissen müssen „ist jemand hier" — ein bedeutender Datenschutzgewinn für Räume wie Schlafzimmer oder Badezimmer, in denen eine Kamera unerwünscht wäre.',
+          'Eine Kamera (mehr im Leitfaden zu lokalen KI-Sicherheitskameras) kann bestimmte Objekte oder Personen identifizieren, was Radar nicht kann — nutzen Sie eine Kamera, wenn Identifikation wichtig ist, nicht nur Präsenz.',
+          'Radarsensoren nehmen keine Bilder auf; Automatisierungen, die nur wissen müssen „ist jemand hier“, kommen daher in Räumen wie Schlaf- oder Badezimmern ohne Kamera aus. Die Präsenzdaten selbst können trotzdem verraten, wann Sie zu Hause sind, behalten Sie sie also möglichst lokal.',
         ],
       },
       whichModule: {
@@ -349,9 +351,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Ein Radar-Präsenzsensor bindet sich typischerweise als binärer Belegungssensor (und manchmal zusätzliche Zonen-/Entfernungssensoren) in Home Assistant ein und ist in jeder Automatisierung genau wie eine Bewegungsmelder-Entität nutzbar.**',
         items: [
-          'Der Aqara FP2 verbindet sich über Wi-Fi (2,4 GHz) plus Bluetooth und koppelt sich über die lokale HomeKit-Controller-Integration mit Home Assistant — ein Aqara-Hub ist nicht nötig; Aqara weist darauf hin, dass einige neuere Funktionen ein Aqara-Abonnement erfordern können. DIY-Builds auf Basis von Hi-Link LD2410/LD2410C/LD2450 laufen auf einem ESP32 mit ESPHome, das von Haus aus lokal ist. Prüfe vor dem Kauf die Integrationsmethode des konkreten Produkts, falls dir lokale Steuerung wichtig ist — nicht jeder Radarsensor auf dem Markt vermeidet eine Cloud-Abhängigkeit.',
+          'Der Aqara FP2 verbindet sich über Wi-Fi (2,4 GHz) plus Bluetooth und koppelt sich über die lokale HomeKit-Controller-Integration mit Home Assistant — ein Aqara-Hub ist nicht nötig; Aqara weist darauf hin, dass einige neuere Funktionen ein Aqara-Abonnement erfordern können. DIY-Builds auf Basis von Hi-Link LD2410/LD2410C/LD2450 laufen auf einem ESP32 mit ESPHome, das von Haus aus lokal ist. Prüfen Sie vor dem Kauf die Integrationsmethode des konkreten Produkts, falls Ihnen lokale Steuerung wichtig ist — nicht jeder Radarsensor auf dem Markt vermeidet eine Cloud-Abhängigkeit.',
           'Da sich die Entität wie ein Standard-Präsenzsensor verhält, lassen sich bestehende, um Bewegungsmelder herum gebaute Automatisierungen oft mit minimalen Änderungen an einen Radarsensor anpassen — die Auslöser-Entität ersetzen, die Automatisierungslogik beibehalten.',
-          'Das Kombinieren von Radar mit anderen Sensortypen (Kontaktsensoren, einer Kamera, Audio) per Sensor-Fusion kann Fehlalarme weiter reduzieren — siehe die Sensor-Fusion im Smart-Home-Leitfaden.',
+          'Das Kombinieren von Radar mit anderen Sensortypen (Kontaktsensoren, einer Kamera, Audio) per Sensor-Fusion kann Fehlalarme weiter reduzieren — Details im Leitfaden zur Sensor-Fusion im Smart Home.',
           'Batteriebetriebene Option: Der Aqara FP300 kombiniert PIR und 60-GHz-mmWave-Radar, läuft mit zwei CR2450-Zellen (laut Aqara etwa 3 Jahre mit Zigbee, etwa 2 Jahre mit Thread) und hat im US-Shop von Aqara einen Listenpreis von 49,99 $ (geprüft am 18. Dezember 2026); die angegebene Reichweite beträgt bis zu 6 m. Er koppelt über einen Zigbee-Koordinator oder Thread-Border-Router statt über WLAN — passend für Räume ohne Steckdose in der Nähe.',
         ],
       },
@@ -373,15 +375,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: 'Nimmt ein Radarsensor Bilder auf?', a: 'Nein — Radar-Präsenzsensoren erkennen Belegung über Funkwellenreflexion, nicht über Bildaufnahme. Das ist der wesentliche Datenschutzvorteil gegenüber einer Kamera zur Präsenzerkennung.' },
           { q: 'Können Radarsensoren eine völlig regungslos sitzende Person erkennen?', a: 'Ja — das ist der Hauptvorteil gegenüber PIR-Bewegungsmeldern, die auf Bewegung angewiesen sind und typischerweise nach einem Timeout abschalten, sobald sich jemand nicht mehr bewegt. Radar kann Mikrobewegungen wie Atmung erkennen, um fortbestehende Belegung zu registrieren.' },
-          { q: 'Wie viel kosten Radar-Präsenzsensoren?', a: 'Im US-Shop von Aqara, geprüft am 18. Dezember 2026, kostet der FP2 laut Liste 82,99 $ und der batteriebetriebene FP300 49,99 $; bei anderen Händlern weichen die Preise ab. Ein Selbstbau mit einem Hi-Link-Modul LD2410, LD2410C oder LD2450 und einem ESP32-Board kostet etwa 10–20 $ an Teilen, eine Schätzung. Prüfen Sie vor dem Kauf aktuelle Angebote.' },
-          { q: 'Funktionieren Radarsensoren durch Wände oder Türen hindurch?', a: 'In begrenztem, unzuverlässigem Maß — ein Nutzer im Home-Assistant-Community-Thread zum Hi-Link LD2410 (unter Quellen verlinkt) weist darauf hin, dass Radar durch Wände dringt, besonders durch dünne Holzwände, was eher zu Fehlalarmen als zu nützlicher Erkennung führen kann. Baue keine Automatisierung auf gezielter Durch-Wand-Erkennung auf; reduziere Erkennungsreichweite und Empfindlichkeit, wenn du Auslöser aus einem Nachbarraum bemerkst.' },
-          { q: 'Ist ein Radarsensor für jeden Einsatzzweck besser als ein PIR-Bewegungsmelder?', a: 'Nein — PIR-Sensoren sind günstiger und für einfache Bewegungsauslöser-Automatisierungen völlig ausreichend. Radar lohnt die Mehrkosten speziell dann, wenn du genaue Erkennung regungsloser Belegung brauchst.' },
+          { q: 'Wie viel kosten Radar-Präsenzsensoren?', a: 'Im US-Shop von Aqara, geprüft am 18. Dezember 2026, kostet der FP2 laut Liste 82,99 $ und der batteriebetriebene FP300 49,99 $; bei anderen Händlern weichen die Preise ab. Ein Selbstbau mit einem Hi-Link-Modul LD2410, LD2410C oder LD2450 und einem ESP32-Board beginnt in der LD2410C-Variante bei etwa 10 $ an Teilen: Am 18. Dezember 2026 führte LCSC das Modul LD2410C-P mit 5,10 $ für ein Stück und Seeed das Board XIAO ESP32-C3 mit 4,90 $. Versand und USB-Netzteil kommen hinzu, und Marktplatzhändler verlangen teils deutlich mehr. Prüfen Sie vor dem Kauf aktuelle Angebote.' },
+          { q: 'Funktionieren Radarsensoren durch Wände oder Türen hindurch?', a: 'In begrenztem, unzuverlässigem Maß — ein Nutzer im Home-Assistant-Community-Thread zum Hi-Link LD2410 (unter Quellen verlinkt) weist darauf hin, dass Radar durch Wände dringt, besonders durch dünne Holzwände, was eher zu Fehlalarmen als zu nützlicher Erkennung führen kann. Bauen Sie keine Automatisierung auf gezielter Durch-Wand-Erkennung auf; reduzieren Sie Erkennungsreichweite und Empfindlichkeit, wenn Sie Auslöser aus einem Nachbarraum bemerken.' },
+          { q: 'Ist ein Radarsensor für jeden Einsatzzweck besser als ein PIR-Bewegungsmelder?', a: 'Nein — PIR-Sensoren sind günstiger und für einfache Bewegungsauslöser-Automatisierungen völlig ausreichend. Radar lohnt die Mehrkosten speziell dann, wenn Sie eine genaue Erkennung regungsloser Belegung brauchen.' },
           { q: 'Kann ich einen Radarsensor statt einer Kamera für Sicherheit nutzen?', a: 'Radar kann Präsenz/Eindringen erkennen, aber nicht identifizieren, wer oder was es ausgelöst hat, so wie es eine Kamera kann — für Sicherheitsanwendungen, die Identifikation erfordern, ist eine Kamera (oder Radar plus Kamera zusammen per Sensor-Fusion) die vollständigere Lösung.' },
-          { q: 'Braucht ein Radarsensor Internetzugang, um zu funktionieren?', a: 'Das hängt von der Integration des konkreten Produkts ab — prüfe vor dem Kauf, ob es eine lokale Integration (Zigbee, ESPHome) oder eine cloudabhängige App nutzt, falls dir Offline-Zuverlässigkeit wichtig ist.' },
+          { q: 'Braucht ein Radarsensor Internetzugang, um zu funktionieren?', a: 'Das hängt von der Integration des konkreten Produkts ab — prüfen Sie vor dem Kauf, ob es eine lokale Integration (Zigbee, ESPHome) oder eine cloudabhängige App nutzt, falls Ihnen Offline-Zuverlässigkeit wichtig ist.' },
           { q: 'Kann Radar Herumlungern ohne Kamera erkennen?', a: 'Ja, im Sinne von „ein Raum ist länger als eine festgelegte Zeit durchgehend belegt“: ein Präsenzsensor plus ein Timer. Radar kann nicht erkennen, wer da ist oder was die Person tut — es eignet sich also für Warnungen bei zu langer Verweildauer in Bädern oder Abstellräumen, nicht zur Identifikation.' },
           { q: 'Kann ein Sicherheitsanbieter Bewegungen im Innenraum ohne Kamera überwachen?', a: 'Radar- und PIR-Sensoren können Präsenzmeldungen im Innenraum über Home Assistant oder HomeKit-Benachrichtigungen liefern. Ob ein professionell überwachter Alarmdienst Präsenzsensoren von Drittanbietern akzeptiert, hängt vom Anbieter ab — fragen Sie vor dem Kauf nach.' },
           { q: 'Welches Radarsensor-Modul eignet sich zur Präsenzerkennung?', a: 'Für eine Person, die völlig still sitzen kann, beginnen Sie mit dem Hi-Link LD2410C, dessen Handbuch bewegte und ruhende Präsenz abdeckt. Wählen Sie den LD2450, wenn Sie die Positionen von bis zu drei bewegten Zielen brauchen, und einen fertigen Sensor wie den Aqara FP2 oder FP300, wenn Sie nicht selbst bauen möchten.' },
-          { q: 'Gibt es einen günstigen, stromsparenden Radarsensor zur Personenerkennung?', a: 'Günstig ja: Ein Selbstbau mit einem Modul der LD2410-Klasse und einem ESP32-Board kostet etwa 10–20 $ an Teilen, eine Schätzung, die je nach Händler schwankt. Stromsparend eher nicht: Das LD2410C-Handbuch nennt durchschnittlich 79 mA bei 5 V und das LD2450-Handbuch 120 mA, planen Sie also USB- oder Netzbetrieb ein. Für Batteriebetrieb passt ein fertiger Sensor mit PIR und Radar wie der Aqara FP300 besser.' },
+          { q: 'Gibt es einen günstigen, stromsparenden Radarsensor zur Personenerkennung?', a: 'Günstig ja: Ein Selbstbau mit einem Modul der LD2410-Klasse und einem ESP32-Board beginnt bei etwa 10 $ an Teilen, eine Schätzung, die je nach Händler schwankt. Stromsparend eher nicht: Das LD2410C-Handbuch nennt durchschnittlich 79 mA bei 5 V und das LD2450-Handbuch 120 mA, planen Sie also USB- oder Netzbetrieb ein. Für Batteriebetrieb passt ein fertiger Sensor mit PIR und Radar wie der Aqara FP300 besser.' },
         ],
       },
       relatedReading: {
@@ -407,6 +409,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[ESPHome: LD2450 – Komponentendokumentation](https://esphome.io/components/sensor/ld2450/)',
           '[Home Assistant: Integration HomeKit Device](https://www.home-assistant.io/integrations/homekit_controller/)',
           '[Home-Assistant-Community: LD2410-ESPHome-Tipps (Nutzerbericht)](https://community.home-assistant.io/t/ld2410-esphome-tips/477058/732)',
+          '[LCSC: HLK-LD2410C-P](https://www.lcsc.com/product-image/C19723500.html)',
+          '[Seeed Studio: XIAO ESP32-C3](https://www.seeedstudio.com/Seeed-XIAO-ESP32C3-p-5431.html)',
         ],
       },
     },
@@ -438,7 +442,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: "Détection de présence radar : occupation d'une pièce sans caméra (2026)",
     seoTitle: 'Capteur de présence radar sans caméra : guide (2026)',
     intro:
-      'Les capteurs radar mmWave détectent l\'occupation d\'une pièce et même des micro-mouvements comme la respiration, sans capturer aucune image, ce qui en fait une alternative plus respectueuse de la vie privée qu\'une caméra pour les automatisations basées sur la présence. L\'Aqara FP2 (82,99 $ au prix catalogue de la boutique américaine d\'Aqara, vérifié le 18 décembre 2026) est une option prête à l\'emploi, tandis que les modules LD2410/LD2410C/LD2450 de Hi-Link (environ 10–20 $ en montage DIY ESPHome avec une carte ESP32, une estimation qui varie selon le vendeur) constituent la voie courante à moindre coût. Cet article explique comment fonctionne la détection de présence radar, quel module choisir, où le fixer, où il surpasse une caméra ou un capteur de mouvement, et comment l\'intégrer à Home Assistant.',
+      'Les capteurs radar mmWave détectent l\'occupation d\'une pièce et même des micro-mouvements comme la respiration, sans capturer aucune image, ce qui en fait une alternative plus respectueuse de la vie privée qu\'une caméra pour les automatisations basées sur la présence. L\'Aqara FP2 (82,99 $ au prix catalogue de la boutique américaine d\'Aqara, vérifié le 18 décembre 2026) est une option prête à l\'emploi, tandis que les modules LD2410/LD2410C/LD2450 de Hi-Link (un montage DIY ESPHome avec un LD2410C et une carte ESP32 démarre à environ 10 $ de pièces, une estimation qui varie selon le vendeur) constituent la voie courante à moindre coût. Cet article explique comment fonctionne la détection de présence radar, quel module choisir, où le fixer, où il surpasse une caméra ou un capteur de mouvement, et comment l\'intégrer à Home Assistant.',
     metaDescription:
       'Les capteurs de présence radar repèrent une personne immobile sans caméra. LD2410C, LD2450, Aqara FP2 et FP300 comparés : prix, alimentation, pose.',
     twitterDescription:
@@ -460,12 +464,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       fr: {
         question: "Puis-je détecter l'occupation d'une pièce sans caméra ?",
         answer:
-          'Oui — les capteurs de présence radar mmWave détectent si quelqu\'un se trouve dans une pièce, y compris lorsqu\'il est assis immobile, en détectant le mouvement et les micro-mouvements (comme la respiration) via des ondes radio, sans capturer aucune image. Cela résout la principale limite des capteurs de mouvement infrarouges passifs (PIR), qui cessent de détecter une personne immobile après un court délai. L\'Aqara FP2 (82,99 $ au prix catalogue de la boutique américaine d\'Aqara, filaire, Wi-Fi + Bluetooth, sans hub requis) est une option prête à l\'emploi qui s\'associe localement à Home Assistant via l\'intégration HomeKit Controller ; les modules LD2410/LD2410C/LD2450 de Hi-Link (environ 10–20 $ en montage DIY ESPHome avec une carte ESP32) constituent la voie moins chère et plus pratique, avec prise en charge native ESPHome.',
+          'Oui — les capteurs de présence radar mmWave détectent si quelqu\'un se trouve dans une pièce, y compris lorsqu\'il est assis immobile, en détectant le mouvement et les micro-mouvements (comme la respiration) via des ondes radio, sans capturer aucune image. Cela résout la principale limite des capteurs de mouvement infrarouges passifs (PIR), qui cessent de détecter une personne immobile après un court délai. L\'Aqara FP2 (82,99 $ au prix catalogue de la boutique américaine d\'Aqara, filaire, Wi-Fi + Bluetooth, sans hub requis) est une option prête à l\'emploi qui s\'associe localement à Home Assistant via l\'intégration HomeKit Controller ; les modules LD2410/LD2410C/LD2450 de Hi-Link (un montage DIY avec un LD2410C et une carte ESP32 démarre à environ 10 $ de pièces) constituent la voie moins chère et plus pratique, avec prise en charge native ESPHome.',
         bullets: [
           "Les capteurs radar détectent l'occupation immobile, pas seulement le mouvement — résout le problème du PIR qui « cesse de détecter à l'arrêt »",
           "Aucune image n'est capturée — plus respectueux de la vie privée qu'une caméra pour la détection de présence",
           'Aqara FP2 : 82,99 $ au prix catalogue, prêt à l\'emploi, s\'associe localement à Home Assistant via HomeKit Controller',
-          'Hi-Link LD2410/LD2410C/LD2450 : environ 10–20 $ en montage DIY ESPHome, prise en charge native des composants ESPHome',
+          'Hi-Link LD2410/LD2410C/LD2450 : montage DIY ESPHome avec le LD2410C à partir d\'environ 10 $ de pièces, prise en charge native des composants ESPHome',
         ],
         updatedDate: '2026-12',
       },
@@ -492,7 +496,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           "Les capteurs radar mmWave détectent l'occupation, y compris une personne immobile, contrairement aux capteurs de mouvement PIR qui nécessitent un mouvement pour se déclencher",
           "Aucune image n'est capturée — seulement des données de présence, ce qui est plus respectueux de la vie privée qu'une caméra pour cet usage",
-          'Option prête à l\'emploi : Aqara FP2 (82,99 $ au prix catalogue, filaire, sans hub requis, s\'associe localement via HomeKit Controller). Option DIY : Hi-Link LD2410/LD2410C/LD2450 (environ 10–20 $ avec une carte ESP32, prise en charge native ESPHome)',
+          'Option prête à l\'emploi : Aqara FP2 (82,99 $ au prix catalogue, filaire, sans hub requis, s\'associe localement via HomeKit Controller). Option DIY : Hi-Link LD2410/LD2410C/LD2450 (à partir d\'environ 10 $ de pièces avec un LD2410C et une carte ESP32, prise en charge native ESPHome)',
           "S'intègre à Home Assistant comme une entité de présence/occupation standard, utilisable dans n'importe quelle automatisation comme le serait un capteur de mouvement",
           "Voir le guide de fusion de capteurs pour combiner le radar avec d'autres types de capteurs afin de réduire davantage les faux positifs",
         ],
@@ -516,7 +520,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           "Les capteurs de mouvement PIR sont moins chers et suffisants pour les automatisations qui n'ont besoin de détecter que le mouvement, comme une lumière de couloir qui s'allume à votre passage — ils ne conviennent pas, sans contournement, aux automatisations du type « garder la lumière allumée tant que quelqu'un est assis immobile ».",
           "Une caméra (voir le guide des caméras de sécurité IA locales) peut identifier des objets ou des personnes spécifiques, ce que le radar ne peut pas faire — utilisez une caméra quand l'identification compte, pas seulement la présence.",
-          "Les capteurs radar évitent entièrement le compromis de confidentialité d'une caméra pour les automatisations qui doivent seulement savoir « quelqu'un est-il ici » — une amélioration significative de la vie privée pour des pièces comme les chambres ou les salles de bains où une caméra serait indésirable.",
+          "Les capteurs radar n'enregistrent aucune image : les automatisations qui doivent seulement savoir « quelqu'un est-il ici » se passent donc de caméra dans des pièces comme les chambres ou les salles de bains. Les données de présence peuvent tout de même révéler quand vous êtes chez vous ; gardez-les en local si possible.",
         ],
       },
       whichModule: {
@@ -583,7 +587,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: 'Un capteur radar capture-t-il des images ?', a: "Non — les capteurs de présence radar détectent l'occupation par réflexion d'ondes radio, pas par capture d'image. C'est l'avantage clé en matière de confidentialité par rapport à une caméra pour la détection de présence." },
           { q: 'Les capteurs radar peuvent-ils détecter une personne complètement immobile ?', a: "Oui — c'est le principal avantage par rapport aux capteurs de mouvement PIR, qui dépendent du mouvement et s'arrêtent généralement après un délai lorsque quelqu'un cesse de bouger. Le radar peut détecter des micro-mouvements comme la respiration pour enregistrer une occupation continue." },
-          { q: 'Combien coûtent les capteurs de présence radar ?', a: 'Dans la boutique américaine d\'Aqara, vérifiée le 18 décembre 2026, le FP2 est affiché à 82,99 $ et le FP300 sur piles à 49,99 $ ; les prix d\'autres vendeurs diffèrent. Un montage DIY avec un module Hi-Link LD2410, LD2410C ou LD2450 et une carte ESP32 revient à environ 10–20 $ de pièces, une estimation. Vérifiez les offres actuelles avant d\'acheter.' },
+          { q: 'Combien coûtent les capteurs de présence radar ?', a: 'Dans la boutique américaine d\'Aqara, vérifiée le 18 décembre 2026, le FP2 est affiché à 82,99 $ et le FP300 sur piles à 49,99 $ ; les prix d\'autres vendeurs diffèrent. Un montage DIY avec un module Hi-Link LD2410, LD2410C ou LD2450 et une carte ESP32 démarre à environ 10 $ de pièces pour la version LD2410C : le 18 décembre 2026, LCSC affichait le module LD2410C-P à 5,10 $ à l\'unité et Seeed la carte XIAO ESP32-C3 à 4,90 $. La livraison et l\'alimentation USB sont en sus, et les vendeurs de places de marché peuvent demander nettement plus. Vérifiez les offres actuelles avant d\'acheter.' },
           { q: 'Les capteurs radar fonctionnent-ils à travers les murs ou les portes ?', a: "Dans une mesure limitée et peu fiable — un utilisateur du fil de la communauté Home Assistant sur le Hi-Link LD2410 (lien dans les sources) signale que le radar traverse les murs, surtout les cloisons fines en bois, ce qui peut causer des faux positifs plutôt qu'une détection utile. Ne concevez pas une automatisation autour d'une détection délibérée à travers les murs ; réduisez la portée et la sensibilité de détection si vous observez des déclenchements depuis une pièce adjacente." },
           { q: 'Un capteur radar est-il meilleur qu\'un capteur de mouvement PIR pour tous les usages ?', a: "Non — les capteurs PIR sont moins chers et parfaitement adéquats pour les automatisations simples déclenchées par le mouvement. Le radar vaut le coût supplémentaire spécifiquement quand vous avez besoin d'une détection précise de l'occupation immobile." },
           { q: 'Puis-je utiliser un capteur radar pour la sécurité à la place d\'une caméra ?', a: "Le radar peut détecter une présence/intrusion mais ne peut pas identifier qui ou quoi l'a déclenchée comme le ferait une caméra — pour les applications de sécurité nécessitant l'identification, une caméra (ou le radar combiné à une caméra via la fusion de capteurs) est la solution la plus complète." },
@@ -591,7 +595,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Un radar peut-il détecter le stationnement prolongé sans caméra ?', a: 'Oui, au sens où il détecte qu\'un espace est occupé en continu au-delà d\'une durée définie : un capteur de présence plus une minuterie. Il ne peut pas dire qui est là ni ce que la personne fait ; il convient donc aux alertes de durée excessive dans des salles de bain ou des réserves, pas à l\'identification.' },
           { q: 'Un prestataire de sécurité peut-il surveiller les mouvements intérieurs sans caméra ?', a: 'Les capteurs radar et PIR peuvent fournir des alertes de présence intérieure via les notifications de Home Assistant ou HomeKit. Qu\'un service d\'alarme télésurveillé accepte des capteurs de présence tiers dépend du prestataire : demandez avant d\'acheter.' },
           { q: 'Quel module radar choisir pour la détection de présence ?', a: 'Pour une personne qui peut rester totalement immobile, commencez par le Hi-Link LD2410C, dont le manuel couvre la présence en mouvement et immobile. Choisissez le LD2450 si vous avez besoin de la position de trois cibles mobiles au maximum, et un capteur fini comme l\'Aqara FP2 ou FP300 si vous ne voulez pas monter le vôtre.' },
-          { q: 'Existe-t-il un capteur radar bon marché et basse consommation pour détecter les personnes ?', a: 'Bon marché, oui : un montage DIY avec un module de la classe LD2410 et une carte ESP32 revient à environ 10–20 $ de pièces, une estimation qui varie selon le vendeur. Basse consommation, pas vraiment : le manuel du LD2410C indique 79 mA en moyenne sous 5 V et celui du LD2450 120 mA ; prévoyez une alimentation USB ou secteur. Sur piles, un capteur fini PIR plus radar comme l\'Aqara FP300 convient mieux.' },
+          { q: 'Existe-t-il un capteur radar bon marché et basse consommation pour détecter les personnes ?', a: 'Bon marché, oui : un montage DIY avec un module de la classe LD2410 et une carte ESP32 démarre à environ 10 $ de pièces, une estimation qui varie selon le vendeur. Basse consommation, pas vraiment : le manuel du LD2410C indique 79 mA en moyenne sous 5 V et celui du LD2450 120 mA ; prévoyez une alimentation USB ou secteur. Sur piles, un capteur fini PIR plus radar comme l\'Aqara FP300 convient mieux.' },
         ],
       },
       relatedReading: {
@@ -617,6 +621,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[ESPHome: LD2450 – documentation du composant](https://esphome.io/components/sensor/ld2450/)',
           '[Home Assistant: intégration HomeKit Device](https://www.home-assistant.io/integrations/homekit_controller/)',
           '[Communauté Home Assistant : astuces LD2410 ESPHome (retour d’utilisateur)](https://community.home-assistant.io/t/ld2410-esphome-tips/477058/732)',
+          '[LCSC: HLK-LD2410C-P](https://www.lcsc.com/product-image/C19723500.html)',
+          '[Seeed Studio: XIAO ESP32-C3](https://www.seeedstudio.com/Seeed-XIAO-ESP32C3-p-5431.html)',
         ],
       },
     },
@@ -648,7 +654,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'レーダー式人感センサー：カメラなしの部屋の在室検知（2026年）',
     seoTitle: 'レーダー式人感センサー：カメラなしで在室検知（2026年）',
     intro:
-      'mmWaveレーダーセンサーは、画像を一切撮影することなく部屋の在室状況や呼吸のような微小な動きまで検知できるため、プレゼンスベースの自動化においてカメラよりプライバシーに配慮した代替手段となります。Aqara FP2（Aqara米国ストアの定価82.99ドル、2026年12月18日確認）はすぐに使えるオプションであり、Hi-LinkのLD2410/LD2410C/LD2450モジュール（ESP32ボードを使ったDIY ESPHomeビルドで約10〜20ドル、販売店によって変わる目安）は一般的な低コストの選択肢です。この記事では、レーダー式人感検知の仕組み、どのモジュールを選ぶか、どこに取り付けるか、カメラや人感センサーより優れている点、そしてHome Assistantへの組み込み方を解説します。',
+      'mmWaveレーダーセンサーは、画像を一切撮影することなく部屋の在室状況や呼吸のような微小な動きまで検知できるため、プレゼンスベースの自動化においてカメラよりプライバシーに配慮した代替手段となります。Aqara FP2（Aqara米国ストアの定価82.99ドル、2026年12月18日確認）はすぐに使えるオプションであり、Hi-LinkのLD2410/LD2410C/LD2450モジュール（LD2410CとESP32ボードを使ったDIY ESPHomeビルドは部品代約10ドルから、販売店によって変わる目安）は一般的な低コストの選択肢です。この記事では、レーダー式人感検知の仕組み、どのモジュールを選ぶか、どこに取り付けるか、カメラや人感センサーより優れている点、そしてHome Assistantへの組み込み方を解説します。',
     metaDescription:
       'レーダー式人感センサーは、カメラなしで静止した人も検知します。LD2410C、LD2450、Aqara FP2とFP300を価格・電源・設置で比較し、誤検知の対策も解説。',
     twitterDescription:
@@ -670,12 +676,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ja: {
         question: 'カメラなしで部屋の在室を検知できますか？',
         answer:
-          'はい — mmWaveレーダー人感センサーは、電波を使って動きや呼吸のような微小な動きを感知することで、じっと座っている場合を含め、誰かが部屋にいるかどうかを検知でき、画像は一切撮影しません。これは、静止している人を短いタイムアウト後に検知しなくなるパッシブ赤外線（PIR）人感センサーの主な弱点を解決します。Aqara FP2（Aqara米国ストアの定価82.99ドル、有線、Wi-Fi + Bluetooth、ハブ不要）はすぐに使えるオプションで、HomeKitコントローラー連携を通じてHome Assistantとローカルでペアリングできます。Hi-LinkのLD2410/LD2410C/LD2450モジュール（ESP32ボードを使ったDIY ESPHomeビルドで約10〜20ドル）は、より安価で手間のかかる選択肢で、ESPHomeをネイティブにサポートしています。',
+          'はい — mmWaveレーダー人感センサーは、電波を使って動きや呼吸のような微小な動きを感知することで、じっと座っている場合を含め、誰かが部屋にいるかどうかを検知でき、画像は一切撮影しません。これは、静止している人を短いタイムアウト後に検知しなくなるパッシブ赤外線（PIR）人感センサーの主な弱点を解決します。Aqara FP2（Aqara米国ストアの定価82.99ドル、有線、Wi-Fi + Bluetooth、ハブ不要）はすぐに使えるオプションで、HomeKitコントローラー連携を通じてHome Assistantとローカルでペアリングできます。Hi-LinkのLD2410/LD2410C/LD2450モジュール（LD2410CとESP32ボードのDIYビルドは部品代約10ドルから）は、より安価で手間のかかる選択肢で、ESPHomeをネイティブにサポートしています。',
         bullets: [
           'レーダーセンサーは単なる動きではなく静止時の在室も検知 — PIRの「静止すると検知しなくなる」問題を解決',
           '画像は一切撮影されない — 在室検知においてカメラよりプライバシーに配慮',
           'Aqara FP2：定価82.99ドル、すぐに使える、HomeKitコントローラー経由でHome Assistantとローカルにペアリング',
-          'Hi-Link LD2410/LD2410C/LD2450：DIY ESPHomeビルドで約10〜20ドル、ESPHomeコンポーネントをネイティブサポート',
+          'Hi-Link LD2410/LD2410C/LD2450：LD2410CのDIY ESPHomeビルドは部品代約10ドルから、ESPHomeコンポーネントをネイティブサポート',
         ],
         updatedDate: '2026-12',
       },
@@ -702,7 +708,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'mmWaveレーダーセンサーは、動きが必要なPIR人感センサーとは異なり、静止している人を含めて在室を検知する',
           '画像は撮影されない — 在室データのみで、この用途ではカメラよりプライバシーに配慮している',
-          'すぐに使えるオプション：Aqara FP2（定価82.99ドル、有線、ハブ不要、HomeKitコントローラー経由でローカルにペアリング）。DIYオプション：Hi-Link LD2410/LD2410C/LD2450（ESP32ボードで約10〜20ドル、ESPHomeをネイティブサポート）',
+          'すぐに使えるオプション：Aqara FP2（定価82.99ドル、有線、ハブ不要、HomeKitコントローラー経由でローカルにペアリング）。DIYオプション：Hi-Link LD2410/LD2410C/LD2450（LD2410CとESP32ボードの部品代約10ドルから、ESPHomeをネイティブサポート）',
           'Home Assistantに標準的な在室/占有エンティティとして組み込まれ、人感センサーと同じようにあらゆる自動化で利用可能',
           'レーダーを他のセンサータイプと組み合わせて誤検知をさらに減らす方法はセンサーフュージョンガイドを参照',
         ],
@@ -726,7 +732,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'PIR人感センサーは安価で、廊下を通ったときに点灯する照明のような、動きの検知だけが必要な自動化には十分です — 「誰かがじっと座っている間は照明を点けたままにする」といった自動化には、回避策なしでは向いていません。',
           'カメラ（ローカルAIセキュリティカメラのガイドを参照）は特定の物や人を識別できますが、レーダーにはそれができません — 在室だけでなく識別が重要な場合はカメラを使ってください。',
-          'レーダーセンサーは、「誰かがいるかどうか」だけを知る必要がある自動化において、カメラのプライバシー面での妥協を完全に回避できます — カメラが望ましくない寝室や浴室のような部屋にとって、これは大きなプライバシー上の改善です。',
+          'レーダーセンサーは画像を記録しないため、「誰かがいるかどうか」だけを知ればよい自動化なら、寝室や浴室のような部屋にカメラは不要です。ただし在室データ自体から在宅時間が分かることがあるので、可能ならローカルで保管してください。',
         ],
       },
       whichModule: {
@@ -793,7 +799,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: 'レーダーセンサーは画像を撮影しますか？', a: 'いいえ — レーダー人感センサーは電波の反射によって在室を検知し、画像は撮影しません。これが、在室検知においてカメラに対する中核的なプライバシー上の利点です。' },
           { q: 'レーダーセンサーは完全に静止して座っている人を検知できますか？', a: 'はい — これがPIR人感センサーに対する主な利点です。PIRは動きに依存し、通常は誰かが動かなくなるとタイムアウトします。レーダーは呼吸のような微小な動きを検知して、在室が続いていることを登録できます。' },
-          { q: 'レーダー人感センサーの価格はどのくらいですか？', a: '2026年12月18日に確認したAqara米国ストアの定価は、FP2が82.99ドル、電池式のFP300が49.99ドルです。他の販売店の価格は異なります。Hi-LinkのLD2410、LD2410C、LD2450モジュールとESP32ボードを使う自作は、部品代で約10〜20ドルが目安です。購入前に現在の価格を確認してください。' },
+          { q: 'レーダー人感センサーの価格はどのくらいですか？', a: '2026年12月18日に確認したAqara米国ストアの定価は、FP2が82.99ドル、電池式のFP300が49.99ドルです。他の販売店の価格は異なります。Hi-LinkのLD2410、LD2410C、LD2450モジュールとESP32ボードを使う自作は、LD2410C版で部品代約10ドルからです。2026年12月18日時点の掲載価格は、LCSCのLD2410C-Pモジュールが1個5.10ドル、SeeedのXIAO ESP32-C3ボードが4.90ドルでした。送料とUSB電源は別途で、マーケットプレイスの販売者はかなり高い場合があります。購入前に現在の価格を確認してください。' },
           { q: 'レーダーセンサーは壁やドア越しに機能しますか？', a: '限定的で不確実な範囲でのみです — Hi-Link LD2410に関するHome Assistantコミュニティのスレッド（出典にリンク）では、ある利用者が、レーダーは壁、特に薄い木の壁を通り抜けると指摘しています。これは有用な検知ではなく誤検知の原因になることがあります。壁越しの意図的な検知を前提に自動化を設計しないでください。隣室からのトリガーが見られる場合は、検知範囲と感度を下げてください。' },
           { q: 'レーダーセンサーはあらゆる用途でPIR人感センサーより優れていますか？', a: 'いいえ — PIRセンサーは安価で、シンプルな動作トリガー自動化には十分です。レーダーは、正確な静止時在室検知が特に必要な場合に、追加コストに見合う価値があります。' },
           { q: 'カメラの代わりにレーダーセンサーをセキュリティ用途に使えますか？', a: 'レーダーは在室/侵入を検知できますが、カメラのように誰が、あるいは何がそれを引き起こしたのかを識別することはできません — 識別が必要なセキュリティ用途には、カメラ（またはセンサーフュージョンによるレーダーとカメラの併用）がより完全なソリューションです。' },
@@ -801,7 +807,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'カメラなしでレーダーは長時間の居座りを検知できますか？', a: 'はい。空間が設定時間を超えて継続的に使われていることを、在室センサーとタイマーの組み合わせで検知できます。誰がいるか、何をしているかは分からないため、バスルームや倉庫での長時間滞在アラートには向きますが、人物の特定には向きません。' },
           { q: '警備会社はカメラなしで屋内の動きを監視できますか？', a: 'レーダーやPIRセンサーは、Home AssistantやHomeKitの通知を通じて屋内の在室アラートを送れます。有人監視の警備サービスがサードパーティ製の在室センサーを受け付けるかは事業者によるため、購入前に確認してください。' },
           { q: 'レーダー式の人感センサーにはどのモジュールを選べばよいですか？', a: '完全にじっとしている可能性がある人を検知するなら、マニュアルが動作と静止の在室を対象にしているHi-Link LD2410Cから始めてください。動く対象3つまでの位置が必要ならLD2450、自作したくない場合はAqara FP2やFP300のような完成品を選びます。' },
-          { q: '安くて省電力な人体検知用レーダーセンサーはありますか？', a: '安いものはあります。LD2410クラスのモジュールとESP32ボードの自作なら部品代は約10〜20ドルで、販売店によって変わる目安です。省電力とは言えません。LD2410Cのマニュアルは5 Vで平均79 mA、LD2450は120 mAとしているため、USBか商用電源を前提にしてください。電池で使うなら、Aqara FP300のようなPIRとレーダーの完成品が適しています。' },
+          { q: '安くて省電力な人体検知用レーダーセンサーはありますか？', a: '安いものはあります。LD2410クラスのモジュールとESP32ボードの自作なら部品代は約10ドルからで、販売店によって変わる目安です。省電力とは言えません。LD2410Cのマニュアルは5 Vで平均79 mA、LD2450は120 mAとしているため、USBか商用電源を前提にしてください。電池で使うなら、Aqara FP300のようなPIRとレーダーの完成品が適しています。' },
         ],
       },
       relatedReading: {
@@ -827,6 +833,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[ESPHome: LD2450 – コンポーネント文書](https://esphome.io/components/sensor/ld2450/)',
           '[Home Assistant: HomeKit Device連携](https://www.home-assistant.io/integrations/homekit_controller/)',
           '[Home Assistantコミュニティ：LD2410 ESPHomeのヒント（利用者の報告）](https://community.home-assistant.io/t/ld2410-esphome-tips/477058/732)',
+          '[LCSC: HLK-LD2410C-P](https://www.lcsc.com/product-image/C19723500.html)',
+          '[Seeed Studio: XIAO ESP32-C3](https://www.seeedstudio.com/Seeed-XIAO-ESP32C3-p-5431.html)',
         ],
       },
     },
@@ -858,7 +866,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: '雷达人体存在感应：无需摄像头的房间占用检测（2026年）',
     seoTitle: '雷达人体存在传感器：无需摄像头的检测指南（2026年）',
     intro:
-      '毫米波（mmWave）雷达传感器可以检测房间的占用情况，甚至呼吸等微小动作，而无需捕获任何图像，这使其成为基于存在感应自动化时比摄像头更注重隐私的替代方案。Aqara FP2（Aqara美国商店标价82.99美元，2026年12月18日核实）是一款即插即用的选择，而Hi-Link的LD2410/LD2410C/LD2450模块（配合ESP32开发板进行DIY ESPHome构建，约10–20美元，为估算值，因卖家而异）是常见的低成本方案。本文介绍雷达存在感应的工作原理、该选哪个模块、安装在哪里、它在哪些方面优于摄像头或运动传感器，以及如何将其接入Home Assistant。',
+      '毫米波（mmWave）雷达传感器可以检测房间的占用情况，甚至呼吸等微小动作，而无需捕获任何图像，这使其成为基于存在感应自动化时比摄像头更注重隐私的替代方案。Aqara FP2（Aqara美国商店标价82.99美元，2026年12月18日核实）是一款即插即用的选择，而Hi-Link的LD2410/LD2410C/LD2450模块（用LD2410C配合ESP32开发板进行DIY ESPHome构建，零件约10美元起，为估算值，因卖家而异）是常见的低成本方案。本文介绍雷达存在感应的工作原理、该选哪个模块、安装在哪里、它在哪些方面优于摄像头或运动传感器，以及如何将其接入Home Assistant。',
     metaDescription:
       '雷达人体存在传感器无需摄像头即可发现静坐的人。从价格、供电和安装位置比较LD2410C、LD2450、Aqara FP2与FP300，并说明如何减少误报。',
     twitterDescription:
@@ -880,12 +888,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       zh: {
         question: '我可以在不使用摄像头的情况下检测房间占用吗？',
         answer:
-          '可以——毫米波雷达存在传感器通过无线电波感应运动和呼吸等微小动作，即使有人一动不动地坐着，也能检测出房间是否有人，且不捕获任何图像。这解决了被动红外（PIR）运动传感器的主要局限：在短暂超时后就无法再检测静止不动的人。Aqara FP2（Aqara美国商店标价82.99美元，有线连接，Wi-Fi + 蓝牙，无需网关）是一款即插即用的产品，可通过HomeKit Controller集成在本地与Home Assistant配对；Hi-Link的LD2410/LD2410C/LD2450模块（配合ESP32开发板DIY ESPHome构建，约10–20美元）则是更便宜、需要更多动手操作的方案，原生支持ESPHome。',
+          '可以——毫米波雷达存在传感器通过无线电波感应运动和呼吸等微小动作，即使有人一动不动地坐着，也能检测出房间是否有人，且不捕获任何图像。这解决了被动红外（PIR）运动传感器的主要局限：在短暂超时后就无法再检测静止不动的人。Aqara FP2（Aqara美国商店标价82.99美元，有线连接，Wi-Fi + 蓝牙，无需网关）是一款即插即用的产品，可通过HomeKit Controller集成在本地与Home Assistant配对；Hi-Link的LD2410/LD2410C/LD2450模块（用LD2410C配合ESP32开发板自制，零件约10美元起）则是更便宜、需要更多动手操作的方案，原生支持ESPHome。',
         bullets: [
           '雷达传感器可检测静止占用，而不仅仅是运动——解决了PIR传感器"静止后无法检测"的问题',
           '不捕获任何图像——在存在检测方面比摄像头更注重隐私',
           'Aqara FP2：标价82.99美元，即插即用，通过HomeKit Controller在本地与Home Assistant配对',
-          'Hi-Link LD2410/LD2410C/LD2450：DIY ESPHome构建约10–20美元，原生支持ESPHome组件',
+          'Hi-Link LD2410/LD2410C/LD2450：用LD2410C进行DIY ESPHome构建，零件约10美元起，原生支持ESPHome组件',
         ],
         updatedDate: '2026-12',
       },
@@ -912,7 +920,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '毫米波雷达传感器可以检测包括静止不动的人在内的占用情况，而PIR运动传感器则需要运动才能触发',
           '不捕获任何图像——仅有存在数据，在此用途上比摄像头更注重隐私',
-          '即插即用方案：Aqara FP2（标价82.99美元，有线，无需网关，通过HomeKit Controller在本地配对）。DIY方案：Hi-Link LD2410/LD2410C/LD2450（配合ESP32开发板约10–20美元，原生支持ESPHome）',
+          '即插即用方案：Aqara FP2（标价82.99美元，有线，无需网关，通过HomeKit Controller在本地配对）。DIY方案：Hi-Link LD2410/LD2410C/LD2450（用LD2410C配合ESP32开发板，零件约10美元起，原生支持ESPHome）',
           '可作为标准的存在/占用实体接入Home Assistant，可像运动传感器一样用于任何自动化',
           '有关将雷达与其他传感器类型结合以进一步减少误报，请参阅传感器融合指南',
         ],
@@ -936,7 +944,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'PIR运动传感器更便宜，足以满足只需检测运动的自动化需求，比如你经过时自动亮起的走廊灯——但对于"只要有人静坐就保持灯亮"这类自动化，若不采用变通方法，PIR并不适合。',
           '摄像头（参见本地AI安防摄像头指南）可以识别具体的物体或人，而雷达无法做到——当识别比单纯的存在检测更重要时，请使用摄像头。',
-          '对于只需知道"是否有人在这里"的自动化，雷达传感器完全避免了摄像头带来的隐私权衡——对于卧室或浴室这类不适合安装摄像头的房间，这是隐私方面的重大改善。',
+          '雷达传感器不记录图像，因此只需知道"是否有人在这里"的自动化，在卧室或浴室这类房间无需安装摄像头。不过存在数据本身仍可能暴露您何时在家，请尽量保存在本地。',
         ],
       },
       whichModule: {
@@ -1003,7 +1011,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: '雷达传感器会捕获图像吗？', a: '不会——雷达存在传感器通过无线电波反射检测占用情况，而非图像捕获。这是它相较于摄像头在存在检测方面的核心隐私优势。' },
           { q: '雷达传感器能检测完全静止不动的人吗？', a: '能——这是它相较于PIR运动传感器的主要优势，PIR依赖运动，通常在有人停止移动后会超时失效。雷达可以检测呼吸等微小动作，以确认持续占用。' },
-          { q: '雷达存在传感器的价格是多少？', a: '2026年12月18日核实的Aqara美国商店标价：FP2为82.99美元，电池供电的FP300为49.99美元；其他卖家价格会有差异。使用Hi-Link LD2410、LD2410C或LD2450模块搭配ESP32开发板自制，零件约10–20美元，为估算值。购买前请核实当前价格。' },
+          { q: '雷达存在传感器的价格是多少？', a: '2026年12月18日核实的Aqara美国商店标价：FP2为82.99美元，电池供电的FP300为49.99美元；其他卖家价格会有差异。使用Hi-Link LD2410、LD2410C或LD2450模块搭配ESP32开发板自制，LD2410C版本零件约10美元起：2026年12月18日，LCSC上LD2410C-P模块单件标价5.10美元，Seeed的XIAO ESP32-C3开发板标价4.90美元。运费和USB电源另计，电商平台卖家的价格可能明显更高。购买前请核实当前价格。' },
           { q: '雷达传感器能穿透墙壁或门检测吗？', a: '只能在有限且不太可靠的程度上——Home Assistant社区关于Hi-Link LD2410的帖子（链接见来源）中，一位用户指出雷达会穿透墙壁，尤其是薄木墙，这可能导致误报而非有用的检测。不要围绕刻意的隔墙检测来设计自动化；如果发现来自相邻房间的触发，请降低检测范围和灵敏度。' },
           { q: '雷达传感器在所有用例中都比PIR运动传感器更好吗？', a: '不是——PIR传感器更便宜，对于简单的运动触发自动化来说完全够用。只有当你确实需要精准的静止占用检测时，雷达的额外成本才值得。' },
           { q: '我可以用雷达传感器代替摄像头来实现安防吗？', a: '雷达可以检测存在/入侵，但无法像摄像头那样识别触发的是谁或是什么——对于需要识别功能的安防应用，摄像头（或通过传感器融合将雷达与摄像头结合）是更完整的解决方案。' },
@@ -1011,7 +1019,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: '雷达能在没有摄像头的情况下检测滞留吗？', a: '可以，即检测某个空间被持续占用超过设定时间：存在传感器加计时器。它无法判断是谁在场或在做什么，因此适合卫生间或储物间的超时提醒，不适合身份识别。' },
           { q: '家庭安防服务商能在没有摄像头的情况下监测室内移动吗？', a: '雷达和PIR传感器可通过Home Assistant或HomeKit通知提供室内存在提醒。有专业监控的报警服务商是否接受第三方存在传感器取决于服务商，购买前请先询问。' },
           { q: '存在检测应该选哪种雷达传感器模块？', a: '如果对象可能完全静坐不动，请从Hi-Link LD2410C开始，其手册涵盖运动和静止存在。需要最多三个移动目标的位置时选LD2450；不想自己动手时，选Aqara FP2或FP300这类成品。' },
-          { q: '有没有便宜又省电的人体检测雷达传感器？', a: '便宜的有：用LD2410级模块加ESP32开发板自制，零件约10–20美元，为估算值，因卖家而异。省电则谈不上：LD2410C手册标注5 V下平均79 mA，LD2450手册为120 mA，请按USB或市电供电规划。需要电池供电时，Aqara FP300这类PIR加雷达的成品更合适。' },
+          { q: '有没有便宜又省电的人体检测雷达传感器？', a: '便宜的有：用LD2410级模块加ESP32开发板自制，零件约10美元起，为估算值，因卖家而异。省电则谈不上：LD2410C手册标注5 V下平均79 mA，LD2450手册为120 mA，请按USB或市电供电规划。需要电池供电时，Aqara FP300这类PIR加雷达的成品更合适。' },
         ],
       },
       relatedReading: {
@@ -1037,6 +1045,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[ESPHome: LD2450 – 组件文档](https://esphome.io/components/sensor/ld2450/)',
           '[Home Assistant: HomeKit Device集成](https://www.home-assistant.io/integrations/homekit_controller/)',
           '[Home Assistant社区：LD2410 ESPHome技巧（用户反馈）](https://community.home-assistant.io/t/ld2410-esphome-tips/477058/732)',
+          '[LCSC: HLK-LD2410C-P](https://www.lcsc.com/product-image/C19723500.html)',
+          '[Seeed Studio: XIAO ESP32-C3](https://www.seeedstudio.com/Seeed-XIAO-ESP32C3-p-5431.html)',
         ],
       },
     },
@@ -1068,7 +1078,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Detección de presencia por radar: ocupación de habitaciones sin cámara (2026)',
     seoTitle: 'Sensor de presencia por radar sin cámara: guía (2026)',
     intro:
-      'Los sensores de radar mmWave detectan la ocupación de una habitación e incluso micromovimientos como la respiración sin capturar ninguna imagen, lo que los convierte en una alternativa más respetuosa con la privacidad que una cámara para automatizaciones basadas en presencia. El Aqara FP2 (82,99 $ de precio de lista en la tienda estadounidense de Aqara, comprobado el 18 de diciembre de 2026) es una opción lista para usar, mientras que los módulos LD2410/LD2410C/LD2450 de Hi-Link (unos 10-20 $ como montaje DIY con ESPHome y una placa ESP32, una estimación que varía según el vendedor) son la vía habitual de menor coste. Este artículo explica cómo funciona la detección de presencia por radar, qué módulo elegir, dónde montarlo, en qué casos supera a una cámara o a un sensor de movimiento y cómo integrarlo en Home Assistant.',
+      'Los sensores de radar mmWave detectan la ocupación de una habitación e incluso micromovimientos como la respiración sin capturar ninguna imagen, lo que los convierte en una alternativa más respetuosa con la privacidad que una cámara para automatizaciones basadas en presencia. El Aqara FP2 (82,99 $ de precio de lista en la tienda estadounidense de Aqara, comprobado el 18 de diciembre de 2026) es una opción lista para usar, mientras que los módulos LD2410/LD2410C/LD2450 de Hi-Link (un montaje DIY con ESPHome, un LD2410C y una placa ESP32 parte de unos 10 $ en piezas, una estimación que varía según el vendedor) son la vía habitual de menor coste. Este artículo explica cómo funciona la detección de presencia por radar, qué módulo elegir, dónde montarlo, en qué casos supera a una cámara o a un sensor de movimiento y cómo integrarlo en Home Assistant.',
     metaDescription:
       'Los sensores de presencia por radar detectan a una persona quieta sin cámara. LD2410C, LD2450, Aqara FP2 y FP300 según precio, consumo y montaje.',
     twitterDescription:
@@ -1090,12 +1100,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       es: {
         question: '¿Puedo detectar la ocupación de una habitación sin cámara?',
         answer:
-          'Sí: los sensores de presencia por radar mmWave detectan si hay alguien en una habitación, incluso cuando está sentado sin moverse, mediante la detección de movimiento y micromovimientos (como la respiración) a través de ondas de radio, sin capturar ninguna imagen. Esto resuelve la principal limitación de los sensores de movimiento por infrarrojos pasivos (PIR), que dejan de detectar a una persona inmóvil tras un breve período de espera. El Aqara FP2 (82,99 $ de precio de lista en la tienda estadounidense de Aqara, con cable, Wi-Fi + Bluetooth, sin necesidad de hub) es una opción lista para usar que se empareja localmente con Home Assistant a través de la integración HomeKit Controller; los módulos LD2410/LD2410C/LD2450 de Hi-Link (unos 10-20 $ como montaje DIY con ESPHome y una placa ESP32) son la vía más económica y práctica, con soporte nativo de ESPHome.',
+          'Sí: los sensores de presencia por radar mmWave detectan si hay alguien en una habitación, incluso cuando está sentado sin moverse, mediante la detección de movimiento y micromovimientos (como la respiración) a través de ondas de radio, sin capturar ninguna imagen. Esto resuelve la principal limitación de los sensores de movimiento por infrarrojos pasivos (PIR), que dejan de detectar a una persona inmóvil tras un breve período de espera. El Aqara FP2 (82,99 $ de precio de lista en la tienda estadounidense de Aqara, con cable, Wi-Fi + Bluetooth, sin necesidad de hub) es una opción lista para usar que se empareja localmente con Home Assistant a través de la integración HomeKit Controller; los módulos LD2410/LD2410C/LD2450 de Hi-Link (un montaje DIY con un LD2410C y una placa ESP32 parte de unos 10 $ en piezas) son la vía más económica y práctica, con soporte nativo de ESPHome.',
         bullets: [
           'Los sensores de radar detectan la ocupación estática, no solo el movimiento: resuelven el problema del PIR de "dejar de detectar al quedarse quieto"',
           'No se captura ninguna imagen: más respetuoso con la privacidad que una cámara para la detección de presencia',
           'Aqara FP2: 82,99 $ de precio de lista, listo para usar, se empareja localmente con Home Assistant a través de HomeKit Controller',
-          'Hi-Link LD2410/LD2410C/LD2450: unos 10-20 $ como montaje DIY con ESPHome, soporte nativo de componentes ESPHome',
+          'Hi-Link LD2410/LD2410C/LD2450: montaje DIY con ESPHome y el LD2410C desde unos 10 $ en piezas, soporte nativo de componentes ESPHome',
         ],
         updatedDate: '2026-12',
       },
@@ -1122,7 +1132,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Los sensores de radar mmWave detectan la ocupación, incluida una persona inmóvil, a diferencia de los sensores de movimiento PIR, que necesitan movimiento para activarse',
           'No se captura ninguna imagen: solo datos de presencia, lo que resulta más respetuoso con la privacidad que una cámara para este uso',
-          'Opción lista para usar: Aqara FP2 (82,99 $ de precio de lista, con cable, sin necesidad de hub, se empareja localmente a través de HomeKit Controller). Opción DIY: Hi-Link LD2410/LD2410C/LD2450 (unos 10-20 $ con una placa ESP32, soporte nativo de ESPHome)',
+          'Opción lista para usar: Aqara FP2 (82,99 $ de precio de lista, con cable, sin necesidad de hub, se empareja localmente a través de HomeKit Controller). Opción DIY: Hi-Link LD2410/LD2410C/LD2450 (desde unos 10 $ en piezas con un LD2410C y una placa ESP32, soporte nativo de ESPHome)',
           'Se integra en Home Assistant como una entidad estándar de presencia/ocupación, utilizable en cualquier automatización igual que un sensor de movimiento',
           'Consulta la guía de fusión de sensores para combinar el radar con otros tipos de sensores y reducir aún más los falsos positivos',
         ],
@@ -1146,7 +1156,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Los sensores de movimiento PIR son más baratos y suficientes para automatizaciones que solo necesitan detectar movimiento, como una luz de pasillo que se enciende al pasar; sin soluciones alternativas, no son adecuados para automatizaciones del tipo "mantener la luz encendida mientras alguien está sentado sin moverse".',
           'Una cámara (consulta la guía de cámaras de seguridad con IA local) puede identificar objetos o personas específicas, algo que el radar no puede hacer: usa una cámara cuando la identificación importe, no solo la presencia.',
-          'Los sensores de radar evitan por completo la contrapartida de privacidad de una cámara en automatizaciones que solo necesitan saber "hay alguien aquí", lo que supone una mejora de privacidad relevante para habitaciones como dormitorios o baños donde una cámara sería indeseable.',
+          'Los sensores de radar no graban imágenes, así que las automatizaciones que solo necesitan saber "hay alguien aquí" no requieren una cámara en habitaciones como dormitorios o baños. Aun así, los datos de presencia pueden revelar cuándo estás en casa, por lo que conviene mantenerlos en local.',
         ],
       },
       whichModule: {
@@ -1213,7 +1223,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: '¿Un sensor de radar captura imágenes?', a: 'No: los sensores de presencia por radar detectan la ocupación mediante la reflexión de ondas de radio, no mediante captura de imágenes. Esta es la principal ventaja de privacidad frente a una cámara para la detección de presencia.' },
           { q: '¿Los sensores de radar pueden detectar a una persona completamente inmóvil?', a: 'Sí: esta es la principal ventaja frente a los sensores de movimiento PIR, que dependen del movimiento y suelen dejar de detectar tras un tiempo de espera cuando alguien deja de moverse. El radar puede detectar micromovimientos como la respiración para registrar la ocupación continuada.' },
-          { q: '¿Cuánto cuestan los sensores de presencia por radar?', a: 'En la tienda estadounidense de Aqara, comprobada el 18 de diciembre de 2026, el FP2 figura a 82,99 $ y el FP300 a pilas a 49,99 $; los precios de otros vendedores difieren. Un montaje DIY con un módulo Hi-Link LD2410, LD2410C o LD2450 y una placa ESP32 cuesta unos 10-20 $ en piezas, una estimación. Comprueba las ofertas actuales antes de comprar.' },
+          { q: '¿Cuánto cuestan los sensores de presencia por radar?', a: 'En la tienda estadounidense de Aqara, comprobada el 18 de diciembre de 2026, el FP2 figura a 82,99 $ y el FP300 a pilas a 49,99 $; los precios de otros vendedores difieren. Un montaje DIY con un módulo Hi-Link LD2410, LD2410C o LD2450 y una placa ESP32 parte de unos 10 $ en piezas en la versión LD2410C: el 18 de diciembre de 2026, LCSC listaba el módulo LD2410C-P a 5,10 $ por unidad y Seeed la placa XIAO ESP32-C3 a 4,90 $. El envío y la fuente USB van aparte, y los vendedores de marketplaces pueden cobrar bastante más. Comprueba las ofertas actuales antes de comprar.' },
           { q: '¿Los sensores de radar funcionan a través de paredes o puertas?', a: 'En un grado limitado y poco fiable: un usuario del hilo de la comunidad de Home Assistant sobre el Hi-Link LD2410 (enlazado en las fuentes) señala que el radar atraviesa las paredes, sobre todo las finas de madera, lo que puede provocar falsos positivos en lugar de una detección útil. No diseñes una automatización basándote en la detección deliberada a través de paredes; reduce el alcance de detección y la sensibilidad si observas activaciones desde una habitación contigua.' },
           { q: '¿Es un sensor de radar mejor que un sensor de movimiento PIR para todos los casos de uso?', a: 'No: los sensores PIR son más baratos y perfectamente adecuados para automatizaciones sencillas activadas por movimiento. El radar merece el coste adicional específicamente cuando necesitas una detección precisa de ocupación estática.' },
           { q: '¿Puedo usar un sensor de radar para seguridad en lugar de una cámara?', a: 'El radar puede detectar presencia/intrusión, pero no puede identificar quién o qué lo activó como sí puede hacer una cámara: para aplicaciones de seguridad que requieren identificación, una cámara (o el radar junto con una cámara mediante fusión de sensores) es la solución más completa.' },
@@ -1221,7 +1231,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: '¿Puede un radar detectar permanencia prolongada sin cámara?', a: 'Sí, en el sentido de detectar que un espacio lleva ocupado de forma continua más de un tiempo definido: un sensor de presencia más un temporizador. No puede decir quién está ni qué hace, así que sirve para alertas de exceso de tiempo en baños o trasteros, no para identificar.' },
           { q: '¿Puede un proveedor de seguridad vigilar el movimiento interior sin cámara?', a: 'Los sensores de radar y PIR pueden aportar alertas de presencia interior mediante las notificaciones de Home Assistant o HomeKit. Que un servicio de alarma con monitorización profesional acepte sensores de presencia de terceros depende del proveedor, así que pregunta antes de comprar.' },
           { q: '¿Qué módulo de radar debo usar para detectar presencia?', a: 'Para una persona que puede quedarse totalmente quieta, empieza con el Hi-Link LD2410C, cuyo manual contempla la presencia en movimiento y en reposo. Elige el LD2450 si necesitas la posición de hasta tres blancos móviles, y un sensor ya montado como el Aqara FP2 o FP300 si no quieres construir uno.' },
-          { q: '¿Hay un sensor de radar barato y de bajo consumo para detectar personas?', a: 'Barato, sí: un montaje DIY con un módulo de la clase LD2410 y una placa ESP32 cuesta unos 10-20 $ en piezas, una estimación que varía según el vendedor. De bajo consumo, en realidad no: el manual del LD2410C indica 79 mA de media a 5 V y el del LD2450, 120 mA, así que prevé alimentación USB o de red. Con pilas encaja mejor un sensor PIR más radar ya montado como el Aqara FP300.' },
+          { q: '¿Hay un sensor de radar barato y de bajo consumo para detectar personas?', a: 'Barato, sí: un montaje DIY con un módulo de la clase LD2410 y una placa ESP32 parte de unos 10 $ en piezas, una estimación que varía según el vendedor. De bajo consumo, en realidad no: el manual del LD2410C indica 79 mA de media a 5 V y el del LD2450, 120 mA, así que prevé alimentación USB o de red. Con pilas encaja mejor un sensor PIR más radar ya montado como el Aqara FP300.' },
         ],
       },
       relatedReading: {
@@ -1247,6 +1257,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[ESPHome: LD2450 – documentación del componente](https://esphome.io/components/sensor/ld2450/)',
           '[Home Assistant: integración HomeKit Device](https://www.home-assistant.io/integrations/homekit_controller/)',
           '[Comunidad de Home Assistant: trucos LD2410 ESPHome (testimonio de usuario)](https://community.home-assistant.io/t/ld2410-esphome-tips/477058/732)',
+          '[LCSC: HLK-LD2410C-P](https://www.lcsc.com/product-image/C19723500.html)',
+          '[Seeed Studio: XIAO ESP32-C3](https://www.seeedstudio.com/Seeed-XIAO-ESP32C3-p-5431.html)',
         ],
       },
     },
@@ -1278,7 +1290,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Detecção de presença por radar: ocupação de ambientes sem câmera (2026)',
     seoTitle: 'Sensor de presença por radar sem câmera: guia (2026)',
     intro:
-      'Sensores de radar mmWave detectam a ocupação de um ambiente e até micromovimentos como a respiração sem captar nenhuma imagem, tornando-os uma alternativa mais respeitosa com a privacidade do que uma câmera para automações baseadas em presença. O Aqara FP2 (US$ 82,99 de preço de tabela na loja da Aqara nos EUA, verificado em 18 de dezembro de 2026) é uma opção pronta para uso, enquanto os módulos LD2410/LD2410C/LD2450 da Hi-Link (cerca de US$ 10-20 em uma montagem DIY com ESPHome e uma placa ESP32, uma estimativa que varia conforme o vendedor) são o caminho comum de menor custo. Este artigo explica como funciona a detecção de presença por radar, qual módulo escolher, onde instalar, em quais situações ela supera uma câmera ou um sensor de movimento e como integrá-la ao Home Assistant.',
+      'Sensores de radar mmWave detectam a ocupação de um ambiente e até micromovimentos como a respiração sem captar nenhuma imagem, tornando-os uma alternativa mais respeitosa com a privacidade do que uma câmera para automações baseadas em presença. O Aqara FP2 (US$ 82,99 de preço de tabela na loja da Aqara nos EUA, verificado em 18 de dezembro de 2026) é uma opção pronta para uso, enquanto os módulos LD2410/LD2410C/LD2450 da Hi-Link (uma montagem DIY com ESPHome, um LD2410C e uma placa ESP32 parte de cerca de US$ 10 em peças, uma estimativa que varia conforme o vendedor) são o caminho comum de menor custo. Este artigo explica como funciona a detecção de presença por radar, qual módulo escolher, onde instalar, em quais situações ela supera uma câmera ou um sensor de movimento e como integrá-la ao Home Assistant.',
     metaDescription:
       'Sensores de presença por radar percebem uma pessoa parada sem câmera. LD2410C, LD2450, Aqara FP2 e FP300 comparados por preço, consumo e instalação.',
     twitterDescription:
@@ -1300,12 +1312,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       pt: {
         question: 'Posso detectar a ocupação de um ambiente sem câmera?',
         answer:
-          'Sim — sensores de presença por radar mmWave detectam se há alguém em um ambiente, mesmo quando essa pessoa está sentada e parada, sensoriando movimento e micromovimentos (como a respiração) via ondas de rádio, sem captar nenhuma imagem. Isso resolve a principal limitação dos sensores de movimento por infravermelho passivo (PIR), que param de detectar uma pessoa parada após um curto período. O Aqara FP2 (US$ 82,99 de preço de tabela na loja da Aqara nos EUA, com fio, Wi-Fi + Bluetooth, sem necessidade de hub) é uma opção pronta para uso que se conecta localmente ao Home Assistant via integração HomeKit Controller; os módulos LD2410/LD2410C/LD2450 da Hi-Link (cerca de US$ 10-20 em uma montagem DIY com ESPHome e uma placa ESP32) são o caminho mais barato e mais prático, com suporte nativo ao ESPHome.',
+          'Sim — sensores de presença por radar mmWave detectam se há alguém em um ambiente, mesmo quando essa pessoa está sentada e parada, sensoriando movimento e micromovimentos (como a respiração) via ondas de rádio, sem captar nenhuma imagem. Isso resolve a principal limitação dos sensores de movimento por infravermelho passivo (PIR), que param de detectar uma pessoa parada após um curto período. O Aqara FP2 (US$ 82,99 de preço de tabela na loja da Aqara nos EUA, com fio, Wi-Fi + Bluetooth, sem necessidade de hub) é uma opção pronta para uso que se conecta localmente ao Home Assistant via integração HomeKit Controller; os módulos LD2410/LD2410C/LD2450 da Hi-Link (uma montagem DIY com um LD2410C e uma placa ESP32 parte de cerca de US$ 10 em peças) são o caminho mais barato e mais prático, com suporte nativo ao ESPHome.',
         bullets: [
           'Sensores de radar detectam ocupação parada, não apenas movimento — resolve o problema do PIR de "parar de detectar quando a pessoa fica imóvel"',
           'Nenhuma imagem é captada — mais respeitoso com a privacidade que uma câmera para detecção de presença',
           'Aqara FP2: US$ 82,99 de preço de tabela, pronto para uso, conecta-se localmente ao Home Assistant via HomeKit Controller',
-          'Hi-Link LD2410/LD2410C/LD2450: cerca de US$ 10-20 em montagem DIY com ESPHome, suporte nativo a componentes ESPHome',
+          'Hi-Link LD2410/LD2410C/LD2450: montagem DIY com ESPHome e o LD2410C a partir de cerca de US$ 10 em peças, suporte nativo a componentes ESPHome',
         ],
         updatedDate: '2026-12',
       },
@@ -1332,7 +1344,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Sensores de radar mmWave detectam ocupação incluindo uma pessoa parada, diferentemente de sensores de movimento PIR, que precisam de movimento para acionar',
           'Nenhuma imagem é captada — apenas dados de presença, o que é mais respeitoso com a privacidade que uma câmera para esse uso',
-          'Opção pronta para uso: Aqara FP2 (US$ 82,99 de preço de tabela, com fio, sem necessidade de hub, conecta-se localmente via HomeKit Controller). Opção DIY: Hi-Link LD2410/LD2410C/LD2450 (cerca de US$ 10-20 com uma placa ESP32, suporte nativo ao ESPHome)',
+          'Opção pronta para uso: Aqara FP2 (US$ 82,99 de preço de tabela, com fio, sem necessidade de hub, conecta-se localmente via HomeKit Controller). Opção DIY: Hi-Link LD2410/LD2410C/LD2450 (a partir de cerca de US$ 10 em peças com um LD2410C e uma placa ESP32, suporte nativo ao ESPHome)',
           'Integra-se ao Home Assistant como uma entidade padrão de presença/ocupação, utilizável em qualquer automação da mesma forma que um sensor de movimento',
           'Veja o guia de fusão de sensores para combinar radar com outros tipos de sensores e reduzir ainda mais os falsos positivos',
         ],
@@ -1356,7 +1368,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Sensores de movimento PIR são mais baratos e suficientes para automações que só precisam detectar movimento, como uma luz de corredor que acende quando você passa — eles não são adequados, sem soluções alternativas, para automações do tipo "manter a luz acesa enquanto alguém está sentado e parado".',
           'Uma câmera (veja o guia de câmeras de segurança com IA local) pode identificar objetos ou pessoas específicas, algo que o radar não consegue — use uma câmera quando a identificação for importante, não apenas a presença.',
-          'Sensores de radar evitam totalmente o trade-off de privacidade de uma câmera em automações que só precisam saber "há alguém aqui", o que representa uma melhoria significativa de privacidade para ambientes como quartos ou banheiros, onde uma câmera seria indesejável.',
+          'Sensores de radar não gravam imagens, então automações que só precisam saber "há alguém aqui" dispensam uma câmera em ambientes como quartos ou banheiros. Ainda assim, os dados de presença podem revelar quando você está em casa; mantenha-os locais sempre que puder.',
         ],
       },
       whichModule: {
@@ -1423,7 +1435,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: 'Um sensor de radar captura imagens?', a: 'Não — sensores de presença por radar detectam a ocupação por reflexão de ondas de rádio, não por captura de imagem. Essa é a principal vantagem de privacidade em relação a uma câmera para detecção de presença.' },
           { q: 'Sensores de radar conseguem detectar uma pessoa completamente parada?', a: 'Sim — essa é a principal vantagem em relação aos sensores de movimento PIR, que dependem de movimento e normalmente param após um período quando alguém para de se mover. O radar pode detectar micromovimentos como a respiração para registrar ocupação contínua.' },
-          { q: 'Quanto custam os sensores de presença por radar?', a: 'Na loja da Aqara nos EUA, verificada em 18 de dezembro de 2026, o FP2 aparece por US$ 82,99 e o FP300 a pilhas por US$ 49,99; os preços de outros vendedores são diferentes. Uma montagem DIY com um módulo Hi-Link LD2410, LD2410C ou LD2450 e uma placa ESP32 custa cerca de US$ 10-20 em peças, uma estimativa. Confira as ofertas atuais antes de comprar.' },
+          { q: 'Quanto custam os sensores de presença por radar?', a: 'Na loja da Aqara nos EUA, verificada em 18 de dezembro de 2026, o FP2 aparece por US$ 82,99 e o FP300 a pilhas por US$ 49,99; os preços de outros vendedores são diferentes. Uma montagem DIY com um módulo Hi-Link LD2410, LD2410C ou LD2450 e uma placa ESP32 parte de cerca de US$ 10 em peças na versão LD2410C: em 18 de dezembro de 2026, a LCSC listava o módulo LD2410C-P a US$ 5,10 a unidade e a Seeed a placa XIAO ESP32-C3 a US$ 4,90. Frete e fonte USB são à parte, e vendedores de marketplaces podem cobrar bem mais. Confira as ofertas atuais antes de comprar.' },
           { q: 'Sensores de radar funcionam através de paredes ou portas?', a: 'Em um grau limitado e pouco confiável — um usuário do tópico da comunidade do Home Assistant sobre o Hi-Link LD2410 (link nas fontes) observa que o radar atravessa paredes, principalmente as finas de madeira, o que pode causar falsos positivos em vez de detecção útil. Não projete uma automação em torno de detecção proposital através de paredes; reduza o alcance de detecção e a sensibilidade se você estiver notando acionamentos vindos de um ambiente adjacente.' },
           { q: 'Um sensor de radar é melhor que um sensor de movimento PIR para todos os casos de uso?', a: 'Não — sensores PIR são mais baratos e perfeitamente adequados para automações simples acionadas por movimento. O radar vale o custo adicional especificamente quando você precisa de detecção precisa de ocupação parada.' },
           { q: 'Posso usar um sensor de radar para segurança em vez de uma câmera?', a: 'O radar pode detectar presença/intrusão, mas não consegue identificar quem ou o que acionou como uma câmera consegue — para aplicações de segurança que exigem identificação, uma câmera (ou radar mais câmera juntos via fusão de sensores) é a solução mais completa.' },
@@ -1431,7 +1443,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Um radar consegue detectar permanência prolongada sem câmera?', a: 'Sim, no sentido de detectar que um espaço está ocupado continuamente por mais que um tempo definido: um sensor de presença mais um temporizador. Ele não diz quem está lá nem o que a pessoa faz, então serve para alertas de tempo excessivo em banheiros ou depósitos, não para identificação.' },
           { q: 'Um provedor de segurança consegue monitorar movimento interno sem câmera?', a: 'Sensores de radar e PIR podem fornecer alertas de presença interna pelas notificações do Home Assistant ou do HomeKit. Se um serviço de alarme com monitoramento profissional aceita sensores de presença de terceiros depende do provedor, então pergunte antes de comprar.' },
           { q: 'Qual módulo de radar usar para detecção de presença?', a: 'Para uma pessoa que pode ficar totalmente parada, comece pelo Hi-Link LD2410C, cujo manual contempla presença em movimento e parada. Escolha o LD2450 quando precisar da posição de até três alvos móveis, e um sensor pronto como o Aqara FP2 ou FP300 se não quiser montar o seu.' },
-          { q: 'Existe um sensor de radar barato e de baixo consumo para detectar pessoas?', a: 'Barato, sim: uma montagem DIY com um módulo da classe LD2410 e uma placa ESP32 custa cerca de US$ 10-20 em peças, uma estimativa que varia conforme o vendedor. De baixo consumo, na prática não: o manual do LD2410C indica média de 79 mA a 5 V e o do LD2450, 120 mA, então planeje alimentação USB ou da rede. Para pilhas, um sensor pronto com PIR e radar como o Aqara FP300 é mais adequado.' },
+          { q: 'Existe um sensor de radar barato e de baixo consumo para detectar pessoas?', a: 'Barato, sim: uma montagem DIY com um módulo da classe LD2410 e uma placa ESP32 parte de cerca de US$ 10 em peças, uma estimativa que varia conforme o vendedor. De baixo consumo, na prática não: o manual do LD2410C indica média de 79 mA a 5 V e o do LD2450, 120 mA, então planeje alimentação USB ou da rede. Para pilhas, um sensor pronto com PIR e radar como o Aqara FP300 é mais adequado.' },
         ],
       },
       relatedReading: {
@@ -1457,6 +1469,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[ESPHome: LD2450 – documentação do componente](https://esphome.io/components/sensor/ld2450/)',
           '[Home Assistant: integração HomeKit Device](https://www.home-assistant.io/integrations/homekit_controller/)',
           '[Comunidade do Home Assistant: dicas de LD2410 no ESPHome (relato de usuário)](https://community.home-assistant.io/t/ld2410-esphome-tips/477058/732)',
+          '[LCSC: HLK-LD2410C-P](https://www.lcsc.com/product-image/C19723500.html)',
+          '[Seeed Studio: XIAO ESP32-C3](https://www.seeedstudio.com/Seeed-XIAO-ESP32C3-p-5431.html)',
         ],
       },
     },
@@ -1488,7 +1502,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'استشعار الحضور بالرادار: اكتشاف إشغال الغرفة دون كاميرا (2026)',
     seoTitle: 'مستشعر الحضور بالرادار دون كاميرا: دليل (2026)',
     intro:
-      'تكتشف مستشعرات الرادار بموجات المليمتر (mmWave) إشغال الغرفة، بل وحتى الحركات الدقيقة مثل التنفس، دون التقاط أي صورة، مما يجعلها بديلاً أكثر مراعاة للخصوصية من الكاميرا في أتمتة قائمة على الحضور. يُعد Aqara FP2 (بسعر معلن 82.99 دولارًا في متجر Aqara الأمريكي، تم التحقق منه في 18 ديسمبر 2026) خيارًا جاهزًا للاستخدام، بينما تُعد وحدات Hi-Link من طراز LD2410/LD2410C/LD2450 (نحو 10-20 دولارًا كمشروع تركيب ذاتي باستخدام ESPHome مع لوحة ESP32، وهو تقدير يختلف حسب البائع) الطريق الشائع الأقل تكلفة. يتناول هذا المقال كيفية عمل استشعار الحضور بالرادار، وأي وحدة تختار، وأين تُركّبها، والحالات التي يتفوق فيها على الكاميرا أو مستشعر الحركة، وكيفية ربطه بـ Home Assistant.',
+      'تكتشف مستشعرات الرادار بموجات المليمتر (mmWave) إشغال الغرفة، بل وحتى الحركات الدقيقة مثل التنفس، دون التقاط أي صورة، مما يجعلها بديلاً أكثر مراعاة للخصوصية من الكاميرا في أتمتة قائمة على الحضور. يُعد Aqara FP2 (بسعر معلن 82.99 دولارًا في متجر Aqara الأمريكي، تم التحقق منه في 18 ديسمبر 2026) خيارًا جاهزًا للاستخدام، بينما تُعد وحدات Hi-Link من طراز LD2410/LD2410C/LD2450 (يبدأ التركيب الذاتي باستخدام ESPHome بوحدة LD2410C ولوحة ESP32 من نحو 10 دولارات للقطع، وهو تقدير يختلف حسب البائع) الطريق الشائع الأقل تكلفة. يتناول هذا المقال كيفية عمل استشعار الحضور بالرادار، وأي وحدة تختار، وأين تُركّبها، والحالات التي يتفوق فيها على الكاميرا أو مستشعر الحركة، وكيفية ربطه بـ Home Assistant.',
     metaDescription:
       'تكتشف مستشعرات الحضور بالرادار شخصًا ساكنًا دون كاميرا. قارن LD2410C وLD2450 وAqara FP2 وFP300 من حيث السعر والطاقة ومكان التركيب.',
     twitterDescription:
@@ -1510,12 +1524,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ar: {
         question: 'هل يمكنني اكتشاف إشغال الغرفة دون كاميرا؟',
         answer:
-          'نعم — تكتشف مستشعرات الحضور بالرادار mmWave ما إذا كان هناك شخص في الغرفة، حتى عندما يكون جالسًا بلا حراك، من خلال استشعار الحركة والحركات الدقيقة (مثل التنفس) عبر موجات الراديو، دون التقاط أي صورة. يحل هذا القيد الرئيسي لمستشعرات الحركة بالأشعة تحت الحمراء السلبية (PIR)، التي تتوقف عن اكتشاف الشخص الثابت بعد مهلة قصيرة. يُعد Aqara FP2 (بسعر معلن 82.99 دولارًا في متجر Aqara الأمريكي، سلكي، واي فاي + بلوتوث، دون الحاجة إلى محور) خيارًا جاهزًا للاستخدام يقترن محليًا بـ Home Assistant عبر تكامل HomeKit Controller؛ أما وحدات Hi-Link من طراز LD2410/LD2410C/LD2450 (نحو 10-20 دولارًا كمشروع تركيب ذاتي باستخدام ESPHome مع لوحة ESP32) فهي الطريق الأرخص والأكثر عملية يدويًا، مع دعم أصلي لـ ESPHome.',
+          'نعم — تكتشف مستشعرات الحضور بالرادار mmWave ما إذا كان هناك شخص في الغرفة، حتى عندما يكون جالسًا بلا حراك، من خلال استشعار الحركة والحركات الدقيقة (مثل التنفس) عبر موجات الراديو، دون التقاط أي صورة. يحل هذا القيد الرئيسي لمستشعرات الحركة بالأشعة تحت الحمراء السلبية (PIR)، التي تتوقف عن اكتشاف الشخص الثابت بعد مهلة قصيرة. يُعد Aqara FP2 (بسعر معلن 82.99 دولارًا في متجر Aqara الأمريكي، سلكي، واي فاي + بلوتوث، دون الحاجة إلى محور) خيارًا جاهزًا للاستخدام يقترن محليًا بـ Home Assistant عبر تكامل HomeKit Controller؛ أما وحدات Hi-Link من طراز LD2410/LD2410C/LD2450 (يبدأ التركيب الذاتي بوحدة LD2410C ولوحة ESP32 من نحو 10 دولارات للقطع) فهي الطريق الأرخص والأكثر عملية يدويًا، مع دعم أصلي لـ ESPHome.',
         bullets: [
           'تكتشف مستشعرات الرادار الإشغال الثابت، وليس مجرد الحركة — تحل مشكلة PIR المتمثلة في "التوقف عن الاكتشاف عند الثبات"',
           'لا تُلتقط أي صورة — أكثر مراعاة للخصوصية من الكاميرا في اكتشاف الحضور',
           'Aqara FP2: سعر معلن 82.99 دولارًا، جاهز للاستخدام، يقترن محليًا بـ Home Assistant عبر HomeKit Controller',
-          'Hi-Link LD2410/LD2410C/LD2450: نحو 10-20 دولارًا كمشروع تركيب ذاتي باستخدام ESPHome، مع دعم أصلي لمكونات ESPHome',
+          'Hi-Link LD2410/LD2410C/LD2450: تركيب ذاتي باستخدام ESPHome ووحدة LD2410C من نحو 10 دولارات للقطع، مع دعم أصلي لمكونات ESPHome',
         ],
         updatedDate: '2026-12',
       },
@@ -1542,7 +1556,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'تكتشف مستشعرات الرادار mmWave الإشغال بما في ذلك وجود شخص ثابت، على عكس مستشعرات الحركة PIR التي تحتاج إلى حركة لتُفعَّل',
           'لا تُلتقط أي صورة — بيانات الحضور فقط، وهذا أكثر مراعاة للخصوصية من الكاميرا لهذا الاستخدام',
-          'خيار جاهز للاستخدام: Aqara FP2 (سعر معلن 82.99 دولارًا، سلكي، دون الحاجة إلى محور، يقترن محليًا عبر HomeKit Controller). خيار تركيب ذاتي: Hi-Link LD2410/LD2410C/LD2450 (نحو 10-20 دولارًا مع لوحة ESP32، مع دعم أصلي لـ ESPHome)',
+          'خيار جاهز للاستخدام: Aqara FP2 (سعر معلن 82.99 دولارًا، سلكي، دون الحاجة إلى محور، يقترن محليًا عبر HomeKit Controller). خيار تركيب ذاتي: Hi-Link LD2410/LD2410C/LD2450 (من نحو 10 دولارات للقطع بوحدة LD2410C ولوحة ESP32، مع دعم أصلي لـ ESPHome)',
           'يندمج في Home Assistant ككيان حضور/إشغال قياسي، يمكن استخدامه في أي أتمتة بنفس طريقة مستشعر الحركة',
           'راجع دليل دمج المستشعرات لمعرفة كيفية الجمع بين الرادار وأنواع مستشعرات أخرى لتقليل الإيجابيات الكاذبة أكثر',
         ],
@@ -1566,7 +1580,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'مستشعرات الحركة PIR أرخص وكافية للأتمتة التي تحتاج فقط إلى اكتشاف الحركة، مثل إضاءة الممر التي تُضاء عند مرورك — وهي غير مناسبة، دون حلول بديلة، للأتمتة من نوع "إبقاء الإضاءة مضاءة طالما كان شخص ما جالسًا بلا حراك".',
           'يمكن للكاميرا (راجع دليل كاميرات الأمان بالذكاء الاصطناعي المحلي) تحديد أشياء أو أشخاص معينين، وهو ما لا يستطيعه الرادار — استخدم الكاميرا عندما يكون التحديد مهمًا، وليس مجرد الحضور.',
-          'تتجنب مستشعرات الرادار تمامًا مقايضة الخصوصية الخاصة بالكاميرا في الأتمتة التي تحتاج فقط إلى معرفة "هل يوجد أحد هنا" — وهو تحسّن مهم في الخصوصية لغرف مثل غرف النوم أو الحمامات حيث تكون الكاميرا غير مرغوب فيها.',
+          'لا تسجل مستشعرات الرادار أي صور، لذا فإن الأتمتة التي تحتاج فقط إلى معرفة "هل يوجد أحد هنا" لا تتطلب كاميرا في غرف مثل غرف النوم أو الحمامات. ومع ذلك قد تكشف بيانات الحضور نفسها متى تكون في المنزل، فاحتفظ بها محليًا قدر الإمكان.',
         ],
       },
       whichModule: {
@@ -1633,7 +1647,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: 'هل يلتقط مستشعر الرادار أي صور؟', a: 'لا — تكتشف مستشعرات الحضور بالرادار الإشغال عبر انعكاس موجات الراديو، وليس عبر التقاط الصور. هذه هي الميزة الأساسية للخصوصية مقارنة بالكاميرا في اكتشاف الحضور.' },
           { q: 'هل يمكن لمستشعرات الرادار اكتشاف شخص جالس بلا حراك تمامًا؟', a: 'نعم — هذه هي الميزة الرئيسية مقارنة بمستشعرات الحركة PIR، التي تعتمد على الحركة وعادةً ما تنتهي مهلتها عندما يتوقف شخص ما عن الحركة. يمكن للرادار اكتشاف الحركات الدقيقة مثل التنفس لتسجيل استمرار الإشغال.' },
-          { q: 'كم تكلف مستشعرات الحضور بالرادار؟', a: 'في متجر Aqara الأمريكي، بعد التحقق في 18 ديسمبر 2026، يبلغ السعر المعلن لـ FP2 82.99 دولارًا ولـ FP300 العامل بالبطارية 49.99 دولارًا؛ وتختلف أسعار البائعين الآخرين. أما التركيب الذاتي بوحدة Hi-Link من طراز LD2410 أو LD2410C أو LD2450 مع لوحة ESP32 فيكلف نحو 10-20 دولارًا للقطع، وهو تقدير. تحقق من العروض الحالية قبل الشراء.' },
+          { q: 'كم تكلف مستشعرات الحضور بالرادار؟', a: 'في متجر Aqara الأمريكي، بعد التحقق في 18 ديسمبر 2026، يبلغ السعر المعلن لـ FP2 82.99 دولارًا ولـ FP300 العامل بالبطارية 49.99 دولارًا؛ وتختلف أسعار البائعين الآخرين. أما التركيب الذاتي بوحدة Hi-Link من طراز LD2410 أو LD2410C أو LD2450 مع لوحة ESP32 فيبدأ بنسخة LD2410C من نحو 10 دولارات للقطع: في 18 ديسمبر 2026 عرضت LCSC وحدة LD2410C-P بسعر 5.10 دولارات للقطعة الواحدة، وعرضت Seeed لوحة XIAO ESP32-C3 بسعر 4.90 دولارات. الشحن ومزود طاقة USB إضافيان، وقد يطلب بائعو الأسواق الإلكترونية أكثر بكثير. تحقق من العروض الحالية قبل الشراء.' },
           { q: 'هل تعمل مستشعرات الرادار عبر الجدران أو الأبواب؟', a: 'بدرجة محدودة وغير موثوقة — يشير أحد المستخدمين في موضوع مجتمع Home Assistant حول Hi-Link LD2410 (الرابط ضمن المصادر) إلى أن الرادار ينفذ عبر الجدران، وخاصة الخشبية الرقيقة، مما قد يتسبب في إيجابيات كاذبة بدلًا من اكتشاف مفيد. لا تصمم أتمتة تعتمد على الاكتشاف المتعمد عبر الجدران؛ قلل نطاق الاكتشاف والحساسية إذا كنت تلاحظ تفعيلات من غرفة مجاورة.' },
           { q: 'هل مستشعر الرادار أفضل من مستشعر الحركة PIR في جميع حالات الاستخدام؟', a: 'لا — مستشعرات PIR أرخص وكافية تمامًا للأتمتة البسيطة القائمة على تفعيل الحركة. يستحق الرادار التكلفة الإضافية تحديدًا عندما تحتاج إلى اكتشاف دقيق للإشغال الثابت.' },
           { q: 'هل يمكنني استخدام مستشعر رادار للأمان بدلًا من الكاميرا؟', a: 'يمكن للرادار اكتشاف الحضور/التسلل لكنه لا يستطيع تحديد من أو ما الذي فعّله كما تستطيع الكاميرا — بالنسبة لتطبيقات الأمان التي تتطلب التحديد، تُعد الكاميرا (أو الرادار مع الكاميرا معًا عبر دمج المستشعرات) الحل الأكثر اكتمالًا.' },
@@ -1641,7 +1655,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'هل يستطيع الرادار كشف البقاء المطوّل دون كاميرا؟', a: 'نعم، بمعنى كشف أن مساحة ما مشغولة باستمرار لأكثر من مدة محددة: حساس تواجد مع مؤقّت. لكنه لا يعرف من الموجود ولا ماذا يفعل، لذا يناسب تنبيهات تجاوز المدة في الحمّامات أو المخازن، لا تحديد الهوية.' },
           { q: 'هل يمكن لمزوّد أمن منزلي مراقبة الحركة الداخلية دون كاميرا؟', a: 'يمكن لحساسات الرادار وPIR توفير تنبيهات تواجد داخلية عبر إشعارات Home Assistant أو HomeKit. أما قبول خدمة إنذار بمراقبة احترافية لحساسات تواجد من جهات خارجية فيعتمد على المزوّد، لذا اسأل قبل الشراء.' },
           { q: 'أي وحدة رادار أستخدم لاكتشاف الحضور؟', a: 'لشخص قد يجلس ساكنًا تمامًا، ابدأ بـ Hi-Link LD2410C الذي يشمل دليله الحضور المتحرك والساكن. اختر LD2450 عندما تحتاج إلى مواقع ما يصل إلى ثلاثة أهداف متحركة، ومستشعرًا جاهزًا مثل Aqara FP2 أو FP300 إذا لم ترغب في بنائه بنفسك.' },
-          { q: 'هل يوجد مستشعر رادار رخيص ومنخفض الطاقة لاكتشاف الأشخاص؟', a: 'الرخيص موجود: مشروع تركيب ذاتي بوحدة من فئة LD2410 ولوحة ESP32 يكلف نحو 10-20 دولارًا للقطع، وهو تقدير يختلف حسب البائع. أما منخفض الطاقة فليس كذلك فعليًا: يذكر دليل LD2410C متوسط 79 mA عند 5 V ودليل LD2450 متوسط 120 mA، لذا خطط للتغذية عبر USB أو التيار الكهربائي. وللتشغيل بالبطارية يناسبك أكثر مستشعر جاهز يجمع PIR والرادار مثل Aqara FP300.' },
+          { q: 'هل يوجد مستشعر رادار رخيص ومنخفض الطاقة لاكتشاف الأشخاص؟', a: 'الرخيص موجود: مشروع تركيب ذاتي بوحدة من فئة LD2410 ولوحة ESP32 يبدأ من نحو 10 دولارات للقطع، وهو تقدير يختلف حسب البائع. أما منخفض الطاقة فليس كذلك فعليًا: يذكر دليل LD2410C متوسط 79 mA عند 5 V ودليل LD2450 متوسط 120 mA، لذا خطط للتغذية عبر USB أو التيار الكهربائي. وللتشغيل بالبطارية يناسبك أكثر مستشعر جاهز يجمع PIR والرادار مثل Aqara FP300.' },
         ],
       },
       relatedReading: {
@@ -1667,6 +1681,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[ESPHome: LD2450 – توثيق المكوّن](https://esphome.io/components/sensor/ld2450/)',
           '[Home Assistant: تكامل HomeKit Device](https://www.home-assistant.io/integrations/homekit_controller/)',
           '[مجتمع Home Assistant: نصائح LD2410 ESPHome (تقرير مستخدم)](https://community.home-assistant.io/t/ld2410-esphome-tips/477058/732)',
+          '[LCSC: HLK-LD2410C-P](https://www.lcsc.com/product-image/C19723500.html)',
+          '[Seeed Studio: XIAO ESP32-C3](https://www.seeedstudio.com/Seeed-XIAO-ESP32C3-p-5431.html)',
         ],
       },
     },
@@ -1698,7 +1714,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: '레이더 존재 감지: 카메라 없이 방 재실 여부 파악하기 (2026년)',
     seoTitle: '카메라 없는 레이더 재실 센서: 선택과 설치 (2026년)',
     intro:
-      'mmWave 레이더 센서는 이미지를 전혀 촬영하지 않고도 방의 재실 여부는 물론 호흡과 같은 미세한 움직임까지 감지할 수 있어, 존재 감지 기반 자동화에서 카메라보다 프라이버시 친화적인 대안이 됩니다. Aqara FP2(Aqara 미국 스토어 표시가 82.99달러, 2026년 12월 18일 확인)는 바로 사용 가능한 옵션이며, Hi-Link의 LD2410/LD2410C/LD2450 모듈(ESP32 보드를 사용한 DIY ESPHome 빌드로 약 10~20달러, 판매처에 따라 달라지는 추정치)은 일반적인 저비용 대안입니다. 이 글에서는 레이더 존재 감지의 작동 방식, 어떤 모듈을 고를지, 어디에 설치할지, 카메라나 동작 센서보다 뛰어난 부분, 그리고 Home Assistant에 연동하는 방법을 다룹니다.',
+      'mmWave 레이더 센서는 이미지를 전혀 촬영하지 않고도 방의 재실 여부는 물론 호흡과 같은 미세한 움직임까지 감지할 수 있어, 존재 감지 기반 자동화에서 카메라보다 프라이버시 친화적인 대안이 됩니다. Aqara FP2(Aqara 미국 스토어 표시가 82.99달러, 2026년 12월 18일 확인)는 바로 사용 가능한 옵션이며, Hi-Link의 LD2410/LD2410C/LD2450 모듈(LD2410C와 ESP32 보드를 사용한 DIY ESPHome 빌드는 부품값 약 10달러부터이며, 판매처에 따라 달라지는 추정치)은 일반적인 저비용 대안입니다. 이 글에서는 레이더 존재 감지의 작동 방식, 어떤 모듈을 고를지, 어디에 설치할지, 카메라나 동작 센서보다 뛰어난 부분, 그리고 Home Assistant에 연동하는 방법을 다룹니다.',
     metaDescription:
       '레이더 재실 센서는 카메라 없이 가만히 앉은 사람도 감지합니다. LD2410C, LD2450, Aqara FP2·FP300을 가격, 전원, 설치 위치로 비교합니다.',
     twitterDescription:
@@ -1720,12 +1736,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ko: {
         question: '카메라 없이 방의 재실 여부를 감지할 수 있나요?',
         answer:
-          '네 — mmWave 레이더 존재 센서는 전파를 통해 동작과 호흡 같은 미세한 움직임을 감지함으로써, 사람이 가만히 앉아 있을 때도 방에 사람이 있는지 감지할 수 있으며 이미지는 전혀 촬영하지 않습니다. 이는 짧은 시간이 지나면 가만히 있는 사람을 더 이상 감지하지 못하는 수동 적외선(PIR) 동작 센서의 주요 한계를 해결합니다. Aqara FP2(Aqara 미국 스토어 표시가 82.99달러, 유선, Wi-Fi + 블루투스, 허브 불필요)는 HomeKit Controller 연동을 통해 Home Assistant와 로컬로 페어링되는 바로 사용 가능한 옵션이며, Hi-Link의 LD2410/LD2410C/LD2450 모듈(ESP32 보드를 사용한 DIY ESPHome 빌드로 약 10~20달러)은 ESPHome을 기본 지원하는 더 저렴하고 손이 많이 가는 대안입니다.',
+          '네 — mmWave 레이더 존재 센서는 전파를 통해 동작과 호흡 같은 미세한 움직임을 감지함으로써, 사람이 가만히 앉아 있을 때도 방에 사람이 있는지 감지할 수 있으며 이미지는 전혀 촬영하지 않습니다. 이는 짧은 시간이 지나면 가만히 있는 사람을 더 이상 감지하지 못하는 수동 적외선(PIR) 동작 센서의 주요 한계를 해결합니다. Aqara FP2(Aqara 미국 스토어 표시가 82.99달러, 유선, Wi-Fi + 블루투스, 허브 불필요)는 HomeKit Controller 연동을 통해 Home Assistant와 로컬로 페어링되는 바로 사용 가능한 옵션이며, Hi-Link의 LD2410/LD2410C/LD2450 모듈(LD2410C와 ESP32 보드로 직접 만들면 부품값 약 10달러부터)은 ESPHome을 기본 지원하는 더 저렴하고 손이 많이 가는 대안입니다.',
         bullets: [
           '레이더 센서는 단순 동작이 아니라 정지 상태의 재실도 감지 — PIR의 "정지하면 감지 중단" 문제를 해결',
           '이미지가 전혀 촬영되지 않음 — 존재 감지에서 카메라보다 프라이버시 친화적',
           'Aqara FP2: 표시가 82.99달러, 바로 사용 가능, HomeKit Controller를 통해 Home Assistant와 로컬 페어링',
-          'Hi-Link LD2410/LD2410C/LD2450: DIY ESPHome 빌드로 약 10~20달러, ESPHome 구성 요소 기본 지원',
+          'Hi-Link LD2410/LD2410C/LD2450: LD2410C DIY ESPHome 빌드는 부품값 약 10달러부터, ESPHome 구성 요소 기본 지원',
         ],
         updatedDate: '2026-12',
       },
@@ -1752,7 +1768,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'mmWave 레이더 센서는 동작이 있어야 작동하는 PIR 동작 센서와 달리, 가만히 있는 사람을 포함한 재실을 감지함',
           '이미지가 전혀 촬영되지 않음 — 재실 데이터만 사용하며, 이 용도에서는 카메라보다 프라이버시 친화적',
-          '바로 사용 가능한 옵션: Aqara FP2(표시가 82.99달러, 유선, 허브 불필요, HomeKit Controller를 통해 로컬 페어링). DIY 옵션: Hi-Link LD2410/LD2410C/LD2450(ESP32 보드 포함 약 10~20달러, ESPHome 기본 지원)',
+          '바로 사용 가능한 옵션: Aqara FP2(표시가 82.99달러, 유선, 허브 불필요, HomeKit Controller를 통해 로컬 페어링). DIY 옵션: Hi-Link LD2410/LD2410C/LD2450(LD2410C와 ESP32 보드 부품값 약 10달러부터, ESPHome 기본 지원)',
           'Home Assistant에 표준 재실/존재 엔티티로 연동되며, 동작 센서와 동일한 방식으로 모든 자동화에 사용 가능',
           '레이더를 다른 센서 유형과 결합해 오탐을 더 줄이는 방법은 센서 퓨전 가이드를 참고',
         ],
@@ -1776,7 +1792,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'PIR 동작 센서는 더 저렴하며, 지나갈 때 켜지는 복도 조명처럼 동작 감지만 필요한 자동화에는 충분합니다 — 하지만 우회 방법 없이는 "누군가 가만히 앉아 있는 동안 조명을 켜 둔다" 같은 자동화에는 적합하지 않습니다.',
           '카메라(로컬 AI 보안 카메라 가이드 참고)는 레이더가 할 수 없는 특정 사물이나 사람 식별이 가능합니다 — 단순한 존재 여부가 아니라 식별이 중요할 때는 카메라를 사용하세요.',
-          '레이더 센서는 "여기에 누군가 있는지"만 알면 되는 자동화에서 카메라의 프라이버시 절충을 완전히 피할 수 있으며, 이는 카메라가 바람직하지 않은 침실이나 욕실 같은 공간에서 의미 있는 프라이버시 개선입니다.',
+          '레이더 센서는 이미지를 기록하지 않으므로, "여기에 누군가 있는지"만 알면 되는 자동화라면 침실이나 욕실 같은 공간에 카메라가 필요하지 않습니다. 다만 재실 데이터만으로도 집에 있는 시간이 드러날 수 있으니 가능하면 로컬에 보관하세요.',
         ],
       },
       whichModule: {
@@ -1843,7 +1859,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: '레이더 센서가 이미지를 촬영하나요?', a: '아니요 — 레이더 존재 센서는 전파 반사를 통해 재실 여부를 감지하며, 이미지를 촬영하지 않습니다. 이것이 존재 감지에서 카메라 대비 핵심적인 프라이버시 장점입니다.' },
           { q: '레이더 센서가 완전히 가만히 앉아 있는 사람을 감지할 수 있나요?', a: '네 — 이는 동작에 의존하며 사람이 움직임을 멈추면 보통 시간 초과로 감지를 중단하는 PIR 동작 센서 대비 주요 장점입니다. 레이더는 호흡 같은 미세한 움직임을 감지해 지속적인 재실을 등록할 수 있습니다.' },
-          { q: '레이더 존재 센서의 가격은 얼마인가요?', a: '2026년 12월 18일에 확인한 Aqara 미국 스토어 표시가는 FP2가 82.99달러, 배터리형 FP300이 49.99달러이며 다른 판매처의 가격은 다릅니다. Hi-Link LD2410, LD2410C, LD2450 모듈과 ESP32 보드로 직접 만들면 부품값이 약 10~20달러로 추정됩니다. 구매 전에 현재 가격을 확인하세요.' },
+          { q: '레이더 존재 센서의 가격은 얼마인가요?', a: '2026년 12월 18일에 확인한 Aqara 미국 스토어 표시가는 FP2가 82.99달러, 배터리형 FP300이 49.99달러이며 다른 판매처의 가격은 다릅니다. Hi-Link LD2410, LD2410C, LD2450 모듈과 ESP32 보드로 직접 만들면 LD2410C 버전은 부품값이 약 10달러부터입니다. 2026년 12월 18일 기준으로 LCSC는 LD2410C-P 모듈을 1개 5.10달러, Seeed는 XIAO ESP32-C3 보드를 4.90달러에 게시했습니다. 배송비와 USB 전원은 별도이며, 오픈마켓 판매자는 훨씬 비쌀 수 있습니다. 구매 전에 현재 가격을 확인하세요.' },
           { q: '레이더 센서가 벽이나 문을 통과해서도 작동하나요?', a: '제한적이고 신뢰할 수 없는 수준입니다 — Hi-Link LD2410에 관한 Home Assistant 커뮤니티 글(출처에 링크)에서 한 사용자는 레이더가 벽, 특히 얇은 나무 벽을 통과한다고 지적합니다. 이는 유용한 감지가 아닌 오탐의 원인이 될 수 있습니다. 의도적인 벽 통과 감지를 전제로 자동화를 설계하지 마세요. 인접한 방에서 오는 트리거가 감지된다면 감지 범위와 민감도를 낮추세요.' },
           { q: '레이더 센서가 모든 용도에서 PIR 동작 센서보다 나은가요?', a: '아니요 — PIR 센서는 더 저렴하며 간단한 동작 트리거 자동화에는 충분히 적합합니다. 레이더는 정확한 정지 재실 감지가 필요한 경우에 한해 추가 비용을 지불할 가치가 있습니다.' },
           { q: '카메라 대신 레이더 센서를 보안용으로 사용할 수 있나요?', a: '레이더는 존재/침입을 감지할 수 있지만, 카메라처럼 누가 또는 무엇이 이를 유발했는지 식별할 수는 없습니다 — 식별이 필요한 보안 용도에는 카메라(또는 센서 퓨전을 통한 레이더와 카메라의 조합)가 더 완전한 해결책입니다.' },
@@ -1851,7 +1867,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: '카메라 없이 레이더로 장시간 배회를 감지할 수 있나요?', a: '네, 공간이 정해진 시간보다 오래 계속 사용 중인 것을 감지한다는 의미에서 가능합니다. 재실 센서와 타이머의 조합입니다. 누가 있는지, 무엇을 하는지는 알 수 없으므로 욕실이나 창고의 체류 시간 초과 알림에는 적합하지만 신원 확인에는 맞지 않습니다.' },
           { q: '보안 업체가 카메라 없이 실내 움직임을 모니터링할 수 있나요?', a: '레이더와 PIR 센서는 Home Assistant나 HomeKit 알림을 통해 실내 재실 알림을 제공할 수 있습니다. 전문 관제 경보 서비스가 서드파티 재실 센서를 받아주는지는 업체에 따라 다르므로 구매 전에 문의하세요.' },
           { q: '재실 감지에는 어떤 레이더 센서 모듈을 써야 하나요?', a: '완전히 가만히 앉아 있을 수 있는 사람이라면 설명서가 움직임과 정지 재실을 모두 다루는 Hi-Link LD2410C로 시작하세요. 움직이는 대상 최대 3개의 위치가 필요하면 LD2450을, 직접 만들고 싶지 않다면 Aqara FP2나 FP300 같은 완제품을 고르세요.' },
-          { q: '사람 감지용으로 저렴하고 저전력인 레이더 센서가 있나요?', a: '저렴한 것은 있습니다. LD2410급 모듈과 ESP32 보드로 직접 만들면 부품값이 약 10~20달러이며, 판매처에 따라 달라지는 추정치입니다. 저전력이라고 하기는 어렵습니다. LD2410C 설명서는 5V에서 평균 79mA, LD2450 설명서는 120mA로 명시하므로 USB나 상시 전원을 전제로 하세요. 배터리로 쓰려면 Aqara FP300 같은 PIR과 레이더 결합 완제품이 더 적합합니다.' },
+          { q: '사람 감지용으로 저렴하고 저전력인 레이더 센서가 있나요?', a: '저렴한 것은 있습니다. LD2410급 모듈과 ESP32 보드로 직접 만들면 부품값이 약 10달러부터이며, 판매처에 따라 달라지는 추정치입니다. 저전력이라고 하기는 어렵습니다. LD2410C 설명서는 5V에서 평균 79mA, LD2450 설명서는 120mA로 명시하므로 USB나 상시 전원을 전제로 하세요. 배터리로 쓰려면 Aqara FP300 같은 PIR과 레이더 결합 완제품이 더 적합합니다.' },
         ],
       },
       relatedReading: {
@@ -1877,6 +1893,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[ESPHome: LD2450 – 구성 요소 문서](https://esphome.io/components/sensor/ld2450/)',
           '[Home Assistant: HomeKit Device 통합](https://www.home-assistant.io/integrations/homekit_controller/)',
           '[Home Assistant 커뮤니티: LD2410 ESPHome 팁 (사용자 보고)](https://community.home-assistant.io/t/ld2410-esphome-tips/477058/732)',
+          '[LCSC: HLK-LD2410C-P](https://www.lcsc.com/product-image/C19723500.html)',
+          '[Seeed Studio: XIAO ESP32-C3](https://www.seeedstudio.com/Seeed-XIAO-ESP32C3-p-5431.html)',
         ],
       },
     },

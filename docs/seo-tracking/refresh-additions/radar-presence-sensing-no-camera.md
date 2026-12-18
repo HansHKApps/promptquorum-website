@@ -403,3 +403,12 @@
 | ES Home Assistant FP2 item | dash punctuation | Comma splice fixed; wording otherwise unchanged. |
 
 Additions made with these two risk and punctuation fixes (not in the automatic addition log above): the rewritten through-walls answer and one community source link per locale.
+
+Third pass, 2026-12-18:
+
+| Field (all 9 locales unless noted) | Removed | Why |
+|---|---|---|
+| DIY price (intro, quick answer, bullets, TL;DR, two FAQs) | "roughly $10–20" | Accuracy: now "from about $10" for the LD2410C build, based on listed prices (LCSC LD2410C-P $5.10, Seeed XIAO ESP32-C3 $4.90), with shipping, power supply and higher marketplace prices stated. Both pages added to Sources. |
+| Radar vs. camera privacy bullet | "avoid the privacy trade-off of a camera entirely" | Risk fix: absolute claim; now states that no images are recorded and that presence data can still reveal when someone is home. |
+| DE body text | "du" forms | Formal Sie throughout (docs/geo-translation.md, DE style). |
+
