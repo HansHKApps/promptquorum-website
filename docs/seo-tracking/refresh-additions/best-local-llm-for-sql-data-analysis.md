@@ -180,3 +180,12 @@
 - pt: "esquema" changed to "schema" for consistency. es: Key Takeaways bullet order restored.
 - All 9 locales: SQLite mode=ro sentence now says URI filenames must be enabled.
 - de, fr: first Key Takeaways bullet shortened (same hedged meaning) so it stays above the mobile fold with the longer lead.
+
+## 2026-12-18 (vs origin/main)
+- Das Schema müssen Sie nicht abtippen. Bei SQLite gibt der Befehl [.schema](https://www.sqlite.org/cli.html) der sqlite3-Shell die CREATE-Anweisungen aus, zum Beispiel mit sqlite3 shop.db .schema. Bei PostgreSQL exportiert [pg_dump mit --schema-only](https://www.postgresql.org/docs/current/app-pgdump
+- Bei DuckDB braucht es eine zusätzliche Sperre, weil SQL-Anweisungen mit COPY oder read_csv Dateien lesen und schreiben können. Führen Sie nach dem Laden der Daten SET enable_external_access = false; aus und fixieren Sie die Einstellung anschließend mit SET lock_configuration = true;. Laut der [DuckD
+- <strong>データ分析用のプロンプトでは、列の意味、知りたいこと、出力の形を先に決めて伝えます。</strong>次の雛形の角括弧を自分のデータに置き換えて使ってください。
+- DuckDBを使う場合は、もう一段の制限が必要です。SQL文からCOPYやread_csvでファイルを読み書きできるためです。データを読み込んだ後に SET enable_external_access = false; を実行し、続けて SET lock_configuration = true; で設定を固定してください。[DuckDBのセキュリティに関するドキュメント](https://duckdb.org/docs/stable/operations_manual/securing_duckdb/overview)によると、外部アクセスを無効にするとATTACH、COPY、read_c
+- アンケートの自由記述もローカルLLMで分析できますか？
+- できます。表全体を一度に渡さず、スクリプトで1行ずつモデルに送り、あらかじめ決めたカテゴリ（例：価格、品質、サポート、その他）のどれかを返させて、件数の集計はpandasで行います。Ollamaでは[構造化出力](https://docs.ollama.com/capabilities/structured-outputs)でJSONスキーマを指定し、応答の形をそろえられます。分類は誤ることがあるので、一部の行を人が確認してください。
+- DuckDB를 사용한다면 제한이 한 단계 더 필요합니다. SQL 문으로 COPY나 read_csv를 실행해 파일을 읽고 쓸 수 있기 때문입니다. 데이터를 불러온 뒤 SET enable_external_access = false; 를 실행하고, 이어서 SET lock_configuration = true; 로 설정을 잠그십시오. [DuckDB 보안 문서](https://duckdb.org/docs/stable/operations_manual/securing_duckdb/overview)에 따르면 외부 접근을 끄면 ATTACH, COP
