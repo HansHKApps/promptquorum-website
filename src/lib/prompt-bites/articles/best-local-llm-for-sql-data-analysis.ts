@@ -108,7 +108,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'check-results',
         title: 'Check Generated Queries Before You Trust Them',
         content: [
-          '<strong>A query that runs without an error can still return the wrong answer, so check both.</strong> Give the model a read-only connection: SQLite can open a file with [mode=ro in its URI](https://www.sqlite.org/uri.html), and in PostgreSQL you can use a role that is [granted only SELECT](https://www.postgresql.org/docs/current/sql-grant.html) on the tables it needs.',
+          '<strong>A query that runs without an error can still return the wrong answer, so check both.</strong> Give the model a read-only connection: SQLite can open a file with [mode=ro in its URI](https://www.sqlite.org/uri.html) (URI filenames must be enabled), and in PostgreSQL you can use a role that is [granted only SELECT](https://www.postgresql.org/docs/current/sql-grant.html) on the tables it needs.',
           'When a query fails, paste the database error message back to the model and ask for a corrected version. Stop after a few attempts and fix the schema notes instead, because repeated failures usually point to missing information in the prompt.',
           'Keep a small test set of 10 to 20 questions from your own database with results you have verified, and run it again whenever you change the model, the quantization or the prompt. Public text-to-SQL benchmarks such as [BIRD](https://bird-bench.github.io/) and [Spider 2.0](https://spider2-sql.github.io/) help to build a shortlist, but their scores do not tell you how a model handles your schema.',
         ],
@@ -183,7 +183,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     siblingBites: ['best-14b-models-coding', 'qwen-coder-vs-deepseek-coder', 'best-local-llm-for-translation', 'best-structured-json-output-local-llm'],
     is_living_page: false,
     leadAnswerBlock:
-      '<strong>Das beste lokale LLM für SQL und Daten ist ein Code-Modell, in das Ihr Schema passt.</strong> Es schreibt das SQL, das Sie am PC selbst testen.',
+      '<strong>Das beste lokale LLM für SQL und Daten ist ein Code-Modell, in das Ihr ganzes Schema passt.</strong> Es schreibt SQL- oder pandas-Code, den Sie selbst ausführen.',
     toc: [
       { label: 'Beste Wahl: Coding-optimierte Modelle', anchor: '#best-pick' },
       { label: 'Worauf es bei SQL-Aufgaben ankommt', anchor: '#what-matters' },
@@ -211,7 +211,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          'Coding-optimierte lokale Modelle liegen bei SQL meist vor general-purpose Chat-Modellen',
+          'Bei SQL meist vorn: Code-Modelle',
           'Ein großes Kontextfenster ist wichtig, um ein vollständiges Tabellenschema neben der Frage zu halten',
           'Das Schema im Prompt bereitzustellen (Few-Shot-Stil) reicht meist aus — Fine-Tuning ist selten nötig',
           'Testen Sie gegen Ihr eigenes Schema und Ihren SQL-Dialekt, bevor Sie generierten Abfragen in Produktion vertrauen',
@@ -271,7 +271,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'check-results',
         title: 'Generierte Abfragen prüfen, bevor Sie ihnen vertrauen',
         content: [
-          '<strong>Eine Abfrage, die ohne Fehlermeldung läuft, kann trotzdem ein falsches Ergebnis liefern, prüfen Sie also beides.</strong> Geben Sie dem Modell nur eine schreibgeschützte Verbindung: SQLite öffnet eine Datei mit [mode=ro in der URI](https://www.sqlite.org/uri.html), und in PostgreSQL können Sie eine Rolle verwenden, die auf den benötigten Tabellen [nur das Recht SELECT](https://www.postgresql.org/docs/current/sql-grant.html) hat.',
+          '<strong>Eine Abfrage, die ohne Fehlermeldung läuft, kann trotzdem ein falsches Ergebnis liefern, prüfen Sie also beides.</strong> Geben Sie dem Modell nur eine schreibgeschützte Verbindung: SQLite öffnet eine Datei mit [mode=ro in der URI](https://www.sqlite.org/uri.html) (URI-Dateinamen müssen aktiviert sein), und in PostgreSQL können Sie eine Rolle verwenden, die auf den benötigten Tabellen [nur das Recht SELECT](https://www.postgresql.org/docs/current/sql-grant.html) hat.',
           'Schlägt eine Abfrage fehl, geben Sie dem Modell die Fehlermeldung der Datenbank zurück und bitten um eine korrigierte Version. Brechen Sie nach wenigen Versuchen ab und ergänzen Sie stattdessen die Schema-Hinweise, denn wiederholte Fehler deuten meist auf fehlende Informationen im Prompt hin.',
           'Legen Sie einen kleinen Testsatz mit 10 bis 20 Fragen aus Ihrer eigenen Datenbank und geprüften Ergebnissen an und führen Sie ihn erneut aus, sobald Sie Modell, Quantisierung oder Prompt ändern. Öffentliche Text-to-SQL-Benchmarks wie [BIRD](https://bird-bench.github.io/) und [Spider 2.0](https://spider2-sql.github.io/) helfen bei der Vorauswahl, ihre Werte sagen aber nicht, wie ein Modell mit Ihrem Schema zurechtkommt.',
         ],
@@ -346,7 +346,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     siblingBites: ['best-14b-models-coding', 'qwen-coder-vs-deepseek-coder', 'best-local-llm-for-translation', 'best-structured-json-output-local-llm'],
     is_living_page: false,
     leadAnswerBlock:
-      '<strong>Le meilleur LLM local pour le SQL et les données est un modèle de code qui contient votre schéma.</strong> Il écrit le SQL que vous exécutez.',
+      '<strong>Le meilleur LLM local pour le SQL et les données est un modèle de code capable d\'accueillir votre schéma complet.</strong> Il écrit le SQL que vous exécutez.',
     toc: [
       { label: 'Meilleur choix : les modèles spécialisés en code', anchor: '#best-pick' },
       { label: 'Ce qui compte pour les tâches SQL', anchor: '#what-matters' },
@@ -374,7 +374,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          'Les modèles de code locaux tendent à devancer les modèles de chat généralistes en SQL',
+          'Modèles de code souvent devant en SQL',
           'Une grande fenêtre de contexte est importante pour contenir un schéma de table complet en plus de la question',
           'Fournir le schéma dans le prompt (style few-shot) suffit généralement — le fine-tuning est rarement nécessaire',
           'Testez avec votre propre schéma et votre dialecte SQL avant de vous fier aux requêtes générées en production',
@@ -434,7 +434,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'check-results',
         title: 'Vérifier les requêtes générées avant de s\'y fier',
         content: [
-          '<strong>Une requête qui s\'exécute sans erreur peut quand même renvoyer un résultat faux : vérifiez les deux.</strong> Donnez au modèle une connexion en lecture seule : SQLite peut ouvrir un fichier avec [mode=ro dans son URI](https://www.sqlite.org/uri.html), et sous PostgreSQL vous pouvez utiliser un rôle qui n\'a [que le droit SELECT](https://www.postgresql.org/docs/current/sql-grant.html) sur les tables nécessaires.',
+          '<strong>Une requête qui s\'exécute sans erreur peut quand même renvoyer un résultat faux : vérifiez les deux.</strong> Donnez au modèle une connexion en lecture seule : SQLite peut ouvrir un fichier avec [mode=ro dans son URI](https://www.sqlite.org/uri.html) (les noms de fichiers URI doivent être activés), et sous PostgreSQL vous pouvez utiliser un rôle qui n\'a [que le droit SELECT](https://www.postgresql.org/docs/current/sql-grant.html) sur les tables nécessaires.',
           'Quand une requête échoue, recopiez le message d\'erreur de la base dans la conversation et demandez une version corrigée. Arrêtez-vous après quelques essais et complétez plutôt les notes de schéma, car des échecs répétés signalent le plus souvent une information absente du prompt.',
           'Conservez un petit jeu de 10 à 20 questions issues de votre base, avec des résultats vérifiés, et relancez-le dès que vous changez de modèle, de quantification ou de prompt. Les benchmarks text-to-SQL publics comme [BIRD](https://bird-bench.github.io/) et [Spider 2.0](https://spider2-sql.github.io/) aident à présélectionner, mais leurs scores ne disent pas comment un modèle traite votre schéma.',
         ],
@@ -597,7 +597,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'check-results',
         title: '生成されたクエリは信頼する前に検証する',
         content: [
-          '<strong>エラーなく実行できるクエリでも、結果が誤っていることがあります。両方を確認してください。</strong>モデルには読み取り専用の接続だけを渡します。SQLiteは[URIにmode=roを指定](https://www.sqlite.org/uri.html)してファイルを開けます。PostgreSQLでは、必要なテーブルに対して[SELECT権限だけを付与した](https://www.postgresql.org/docs/current/sql-grant.html)ロールを使えます。',
+          '<strong>エラーなく実行できるクエリでも、結果が誤っていることがあります。両方を確認してください。</strong>モデルには読み取り専用の接続だけを渡します。SQLiteは[URIにmode=roを指定](https://www.sqlite.org/uri.html)してファイルを開けます（URI形式のファイル名を有効にする必要があります）。PostgreSQLでは、必要なテーブルに対して[SELECT権限だけを付与した](https://www.postgresql.org/docs/current/sql-grant.html)ロールを使えます。',
           'クエリが失敗したら、データベースのエラーメッセージをそのままモデルに返して修正を依頼します。数回で直らなければ打ち切り、スキーマの補足を見直してください。失敗が続く場合は、プロンプトに情報が足りないことがほとんどです。',
           '自分のデータベースに関する質問を10〜20件と、確認済みの正解を用意しておき、モデル、量子化、プロンプトを変えるたびに再実行します。[BIRD](https://bird-bench.github.io/)や[Spider 2.0](https://spider2-sql.github.io/)などの公開Text-to-SQLベンチマークは候補の絞り込みに役立ちますが、そのスコアから自分のスキーマでの性能は分かりません。',
         ],
@@ -672,7 +672,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     siblingBites: ['best-14b-models-coding', 'qwen-coder-vs-deepseek-coder', 'best-local-llm-for-translation', 'best-structured-json-output-local-llm'],
     is_living_page: false,
     leadAnswerBlock:
-      '<strong>适合SQL和数据分析的本地LLM需要强大的代码生成训练，以及足够大的上下文窗口来容纳完整的表结构和问题。</strong>代码专精模型的SQL正确率通常高于通用聊天模型。对于更广泛的数据分析，同样的模型可以编写SQL或pandas代码供您在本地运行，而不是自己读取原始表格。',
+      '<strong>最适合SQL和数据分析的本地LLM，是能装下完整表结构的代码专精模型。</strong>它可以编写供你运行的SQL或pandas代码。',
     toc: [
       { label: '最佳选择：代码专精模型', anchor: '#best-pick' },
       { label: 'SQL任务的关键要点', anchor: '#what-matters' },
@@ -722,6 +722,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'what-matters',
         title: 'SQL任务的关键要点',
         content: [
+          '<strong>适合SQL和数据分析的本地LLM需要强大的代码生成训练，以及足够大的上下文窗口来容纳完整的表结构和问题。</strong>',
           'SQL生成本质上是一项代码生成任务，因此代码专精本地模型往往比通用聊天模型产出语法更正确的查询，但因模型而异。这里上下文窗口大小比一般对话使用更关键，因为完整表结构加样本数据行会占用大量可用上下文——上下文窗口较短的模型被迫使用被截断或摘要过的表结构，这会提高表名或列名幻觉的比例。',
           'SQL方言差异（PostgreSQL、MySQL、SQLite等在日期函数、窗口函数等方面各有语法特点）在不同模型间的处理方式并不一致——模型的训练数据决定了它能为哪些方言生成正确语法。始终在提示中明确指定数据库引擎，不要假设模型能自行正确推断。',
         ],
@@ -759,7 +760,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'check-results',
         title: '在信任生成的查询之前先做验证',
         content: [
-          '<strong>能够无错误运行的查询，结果仍然可能是错的，因此两方面都要检查。</strong>只给模型只读连接：SQLite可以[在URI中使用mode=ro](https://www.sqlite.org/uri.html)打开文件；在PostgreSQL中，可以使用对所需表[仅授予SELECT权限](https://www.postgresql.org/docs/current/sql-grant.html)的角色。',
+          '<strong>能够无错误运行的查询，结果仍然可能是错的，因此两方面都要检查。</strong>只给模型只读连接：SQLite可以[在URI中使用mode=ro](https://www.sqlite.org/uri.html)打开文件（需启用URI文件名）；在PostgreSQL中，可以使用对所需表[仅授予SELECT权限](https://www.postgresql.org/docs/current/sql-grant.html)的角色。',
           '查询失败时，把数据库的错误信息原样贴给模型，请它给出修正版本。尝试几次仍不成功就停下来，改为补充表结构说明，因为反复失败通常意味着提示词里缺少信息。',
           '准备一个小型测试集：10到20个来自你自己数据库的问题，并附上经过核实的结果；每次更换模型、量化方式或提示词后重新运行。[BIRD](https://bird-bench.github.io/)和[Spider 2.0](https://spider2-sql.github.io/)等公开的Text-to-SQL基准有助于初步筛选，但分数并不能说明模型在你的表结构上表现如何。',
         ],
@@ -862,8 +863,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          'Una ventana de contexto grande importa para mantener un esquema de tabla completo junto con la pregunta',
           'Los modelos locales de código suelen superar a los de chat generales al generar SQL',
+          'Una ventana de contexto grande importa para mantener un esquema de tabla completo junto con la pregunta',
           'Proporcionar el esquema en el prompt (estilo few-shot) suele ser suficiente — el fine-tuning rara vez es necesario',
           'Prueba con tu propio esquema y dialecto SQL antes de confiar en consultas generadas en producción',
         ],
@@ -922,7 +923,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'check-results',
         title: 'Verifica las consultas generadas antes de confiar en ellas',
         content: [
-          '<strong>Una consulta que se ejecuta sin errores puede devolver igualmente un resultado equivocado, así que revisa ambas cosas.</strong> Da al modelo una conexión de solo lectura: SQLite puede abrir un archivo con [mode=ro en su URI](https://www.sqlite.org/uri.html), y en PostgreSQL puedes usar un rol que [solo tenga permiso SELECT](https://www.postgresql.org/docs/current/sql-grant.html) sobre las tablas necesarias.',
+          '<strong>Una consulta que se ejecuta sin errores puede devolver igualmente un resultado equivocado, así que revisa ambas cosas.</strong> Da al modelo una conexión de solo lectura: SQLite puede abrir un archivo con [mode=ro en su URI](https://www.sqlite.org/uri.html) (los nombres de archivo URI deben estar activados), y en PostgreSQL puedes usar un rol que [solo tenga permiso SELECT](https://www.postgresql.org/docs/current/sql-grant.html) sobre las tablas necesarias.',
           'Cuando una consulta falle, pega el mensaje de error de la base de datos y pide al modelo una versión corregida. Detente tras unos pocos intentos y completa las notas del esquema, porque los fallos repetidos suelen indicar que falta información en el prompt.',
           'Guarda un pequeño conjunto de 10 a 20 preguntas de tu propia base de datos con resultados verificados y ejecútalo de nuevo cada vez que cambies de modelo, cuantización o prompt. Los benchmarks públicos de texto a SQL como [BIRD](https://bird-bench.github.io/) y [Spider 2.0](https://spider2-sql.github.io/) ayudan a preseleccionar, pero sus puntuaciones no dicen cómo se comporta un modelo con tu esquema.',
         ],
@@ -1078,14 +1079,14 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Análise de dados além do SQL: deixe o modelo escrever o código',
         content: [
           '<strong>Para análise de dados, faça o modelo local escrever código SQL ou pandas que você mesmo executa, em vez de colar tabelas inteiras no prompt.</strong> Modelos de linguagem lidam mal com aritmética linha a linha e com tabelas grandes, mas costumam se sair bem melhor ao escrever a consulta ou o script que faz a agregação, e o código continua revisável e repetível.',
-          'Envie ao modelo apenas o esquema, os tipos das colunas e algumas linhas de exemplo. Execute o código gerado em um ambiente isolado ou com uma conexão somente leitura, e confira o resultado em uma amostra pequena antes de confiar em uma execução completa. Por isso o mesmo modelo ajustado para código serve para as duas tarefas: SQL e análise de dados são tarefas de geração de código.',
+          'Envie ao modelo apenas o schema, os tipos das colunas e algumas linhas de exemplo. Execute o código gerado em um ambiente isolado ou com uma conexão somente leitura, e confira o resultado em uma amostra pequena antes de confiar em uma execução completa. Por isso o mesmo modelo ajustado para código serve para as duas tarefas: SQL e análise de dados são tarefas de geração de código.',
         ],
       },
       checkResults: {
         id: 'check-results',
         title: 'Confira as consultas geradas antes de confiar nelas',
         content: [
-          '<strong>Uma consulta que roda sem erro ainda pode trazer o resultado errado, então verifique as duas coisas.</strong> Dê ao modelo uma conexão somente leitura: o SQLite pode abrir um arquivo com [mode=ro na URI](https://www.sqlite.org/uri.html), e no PostgreSQL você pode usar um papel que tenha [apenas permissão SELECT](https://www.postgresql.org/docs/current/sql-grant.html) nas tabelas necessárias.',
+          '<strong>Uma consulta que roda sem erro ainda pode trazer o resultado errado, então verifique as duas coisas.</strong> Dê ao modelo uma conexão somente leitura: o SQLite pode abrir um arquivo com [mode=ro na URI](https://www.sqlite.org/uri.html) (os nomes de arquivo em URI precisam estar habilitados), e no PostgreSQL você pode usar um papel que tenha [apenas permissão SELECT](https://www.postgresql.org/docs/current/sql-grant.html) nas tabelas necessárias.',
           'Quando uma consulta falhar, cole a mensagem de erro do banco de dados e peça ao modelo uma versão corrigida. Pare depois de poucas tentativas e complete as observações do schema, porque falhas repetidas geralmente indicam que falta informação no prompt.',
           'Mantenha um pequeno conjunto de 10 a 20 perguntas do seu próprio banco com resultados conferidos e rode tudo de novo sempre que trocar o modelo, a quantização ou o prompt. Benchmarks públicos de texto para SQL, como [BIRD](https://bird-bench.github.io/) e [Spider 2.0](https://spider2-sql.github.io/), ajudam na pré-seleção, mas as notas não mostram como um modelo lida com o seu schema.',
         ],
@@ -1248,7 +1249,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'check-results',
         title: 'تحقق من الاستعلامات المولَّدة قبل الوثوق بها',
         content: [
-          '<strong>قد يعمل الاستعلام دون أي خطأ ويعيد مع ذلك نتيجة خاطئة، لذا تحقق من الأمرين.</strong> امنح النموذج اتصالاً للقراءة فقط: يستطيع SQLite فتح الملف باستخدام [mode=ro في عنوان URI](https://www.sqlite.org/uri.html)، وفي PostgreSQL يمكنك استخدام دور [مُنح صلاحية SELECT فقط](https://www.postgresql.org/docs/current/sql-grant.html) على الجداول المطلوبة.',
+          '<strong>قد يعمل الاستعلام دون أي خطأ ويعيد مع ذلك نتيجة خاطئة، لذا تحقق من الأمرين.</strong> امنح النموذج اتصالاً للقراءة فقط: يستطيع SQLite فتح الملف باستخدام [mode=ro في عنوان URI](https://www.sqlite.org/uri.html) (يجب تفعيل أسماء الملفات بصيغة URI)، وفي PostgreSQL يمكنك استخدام دور [مُنح صلاحية SELECT فقط](https://www.postgresql.org/docs/current/sql-grant.html) على الجداول المطلوبة.',
           'عندما يفشل استعلام، ألصق رسالة الخطأ الصادرة عن قاعدة البيانات للنموذج واطلب نسخة مصححة. توقف بعد محاولات قليلة وأكمل ملاحظات المخطط بدلاً من ذلك، لأن تكرار الفشل يشير غالباً إلى معلومات ناقصة في الموجّه.',
           'احتفظ بمجموعة اختبار صغيرة من 10 إلى 20 سؤالاً من قاعدة بياناتك مع نتائج تحققت منها، وأعد تشغيلها كلما غيّرت النموذج أو التكميم أو الموجّه. تساعد المعايير العامة لتحويل النص إلى SQL مثل [BIRD](https://bird-bench.github.io/) و[Spider 2.0](https://spider2-sql.github.io/) في إعداد قائمة أولية، لكن درجاتها لا تخبرك كيف يتعامل النموذج مع مخططك.',
         ],
@@ -1411,7 +1412,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'check-results',
         title: '생성된 쿼리는 믿기 전에 검증하기',
         content: [
-          '<strong>오류 없이 실행되는 쿼리도 틀린 결과를 반환할 수 있으므로 두 가지를 모두 확인하십시오.</strong> 모델에는 읽기 전용 연결만 제공합니다. SQLite는 [URI에 mode=ro를 지정](https://www.sqlite.org/uri.html)해 파일을 열 수 있고, PostgreSQL에서는 필요한 테이블에 [SELECT 권한만 부여한](https://www.postgresql.org/docs/current/sql-grant.html) 역할을 사용할 수 있습니다.',
+          '<strong>오류 없이 실행되는 쿼리도 틀린 결과를 반환할 수 있으므로 두 가지를 모두 확인하십시오.</strong> 모델에는 읽기 전용 연결만 제공합니다. SQLite는 [URI에 mode=ro를 지정](https://www.sqlite.org/uri.html)해 파일을 열 수 있고(URI 파일 이름 기능을 활성화해야 합니다), PostgreSQL에서는 필요한 테이블에 [SELECT 권한만 부여한](https://www.postgresql.org/docs/current/sql-grant.html) 역할을 사용할 수 있습니다.',
           '쿼리가 실패하면 데이터베이스의 오류 메시지를 모델에 붙여 넣고 수정본을 요청하십시오. 몇 번 시도해도 해결되지 않으면 중단하고 스키마 설명을 보완하십시오. 실패가 반복되면 대개 프롬프트에 정보가 빠져 있기 때문입니다.',
           '자신의 데이터베이스에서 뽑은 10~20개의 질문과 검증한 정답으로 작은 테스트 세트를 만들고, 모델, 양자화, 프롬프트를 바꿀 때마다 다시 실행하십시오. [BIRD](https://bird-bench.github.io/)와 [Spider 2.0](https://spider2-sql.github.io/) 같은 공개 Text-to-SQL 벤치마크는 후보를 추리는 데 도움이 되지만, 그 점수로는 모델이 내 스키마를 어떻게 처리하는지 알 수 없습니다.',
         ],

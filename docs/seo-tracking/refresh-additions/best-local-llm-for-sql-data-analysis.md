@@ -169,7 +169,14 @@
 - es, fr, pt metaDescription replaced: documented meta-budget fix (accepted). Old lengths es 162 and pt 176 characters were over the 155 limit; fr 139 was under the 140 minimum.
 - All 9 locales: comparative and reliability claims without a source ("outperform", "consistently", "noticeable in practice", "reliably", truncation "causes more errors") rewritten as hedged statements (risk fix). No topic or fact removed.
 - All 9 locales: the 15-30 tokens per column figure is now explicitly marked as a rough estimate, not a measured value.
-- en, de, fr, ja, es, pt, ar, ko: relocated lead paragraph in "What Matters for SQL Tasks" reduced to its first sentence. Its second sentence is covered by the next paragraph, its third by "Data Analysis Beyond SQL".
+- en, de, fr, ja, zh, es, pt, ar, ko: relocated lead paragraph in "What Matters for SQL Tasks" reduced to its first sentence. Its second sentence is covered by the next paragraph, its third by "Data Analysis Beyond SQL".
 - All 9 locales: FAQ on context window size gained one sentence (send only the tables relevant to the question), from the AR and JA competitor check.
 - All 9 locales: quickAnswerTop question (schema only, never rendered) set to the visible page title so every FAQPage question is visible text (seo:gate B3 fix).
 - en, de, fr, es, pt, ar: CSV FAQ claim that models miscalculate sums is hedged to 'can' (risk fix); fr plural agreement fixed (hallucinés).
+
+## 2026-12-18 independent review fixes
+- zh: the lead had not been updated in the first pass and still carried an unsourced comparative. New short lead; the old first sentence moved to "What Matters for SQL Tasks". This replaces the earlier statement that zh kept its lead.
+- fr, de: lead wording made precise (full schema; de also names pandas code).
+- pt: "esquema" changed to "schema" for consistency. es: Key Takeaways bullet order restored.
+- All 9 locales: SQLite mode=ro sentence now says URI filenames must be enabled.
+- de, fr: first Key Takeaways bullet shortened (same hedged meaning) so it stays above the mobile fold with the longer lead.
