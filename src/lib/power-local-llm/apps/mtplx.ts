@@ -1,6 +1,6 @@
 // Local AI App Directory — MTPLX (layer: inference server, Apple Silicon)
 // Added 2026-12-18. Facts from mtplx.com and github.com/youssofal/MTPLX (README, releases, LICENSE, NOTICE), read 2026-12-18; no hands-on testing.
-// No privacy policy found. hqCountry unset: about page names YOYO STUDIOS INC. without a country; maintainer's GitHub location says London. Owner to decide.
+// No privacy policy found. hqCountry GB: maintainer's GitHub location is London; owner decided 2026-12-18.
 
 import type { ToolRecord } from './types'
 
@@ -22,6 +22,8 @@ export const app: ToolRecord = {
   status: 'listed',
   uses: ['serve', 'code', 'chat'],
   url: 'mtplx.com',
+  hqCountry: 'GB',
+  hqCountrySource: 'https://github.com/youssofal',
   storeLinks: { web: 'https://mtplx.com', github: 'https://github.com/youssofal/MTPLX' },
   installEffort: 'installer',
   installEvidence: 'GitHub Releases v3.1.0 ships MTPLX-3.1.0.dmg; README also lists brew and pip. checked 2026-12-18',
