@@ -27,7 +27,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         question: 'How do you convert an Ollama model to MLX format?',
         answer: 'You cannot point mlx-lm at an Ollama model. Find the same model on Hugging Face instead: download a pre-converted MLX version from the mlx-community organization, or convert the original safetensors weights with mlx_lm.convert. Popular families such as Llama 3, Qwen and Mistral already have MLX versions there.',
         bullets: [
-          'mlx-lm cannot read the Ollama model store, so start from Hugging Face',
+          'You cannot convert Ollama models directly — the model format is different',
           'Pre-converted MLX models exist at huggingface.co/mlx-community for most popular models',
           'To convert yourself: run mlx_lm.convert on safetensors weights (GGUF files are not accepted)',
         ],
@@ -40,8 +40,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         isTldr: true,
         items: [
           'mlx-lm cannot read ~/.ollama/models',
-          'The mlx-community organization on Hugging Face has pre-converted MLX versions of Llama 3, Qwen, Mistral, Phi, Gemma, and many others — check there first before converting',
-          'If a pre-converted version does not exist, download the original SafeTensors weights from Hugging Face and run mlx_lm.convert — quantization is applied during conversion',
+          'The mlx-community organization on Hugging Face has pre-converted MLX versions of Llama 3, Qwen, Mistral, Phi, Gemma, DeepSeek, and many others — check there first before converting',
+          'If a pre-converted version does not exist, take the repo ID of the original SafeTensors weights on Hugging Face and run mlx_lm.convert — add -q to quantize during conversion',
+          'Ollama keeps models in its own store at ~/.ollama/models — mlx-lm cannot read it, even though Ollama 0.19 and later can run some models on MLX itself',
         ],
       },
       identify: {
@@ -68,14 +69,14 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         codeLanguage: 'bash',
       },
       body2: {
-        title: 'Step 2: Convert Safetensors to MLX (if not pre-converted)',
+        title: 'Step 2: Convert a Model Yourself (if not pre-converted)',
         content: [
-          'If the model you want is not in mlx-community, download the original SafeTensors weights from the model author\'s Hugging Face repo (not from mlx-community), then run the converter. The <code>-q</code> flag applies 4-bit quantization during conversion:',
+          'If the model you want is not in mlx-community, take the repo ID of the original SafeTensors weights on the model author\'s Hugging Face page (not from mlx-community) and run the converter. The <code>-q</code> flag applies 4-bit quantization during conversion:',
           'Conversion time depends on model size, download speed and your Mac. The output is a directory of .safetensors shards plus an mlx-compatible tokenizer config.',
-          'The converter also accepts <code>--q-bits</code> (bits per weight, such as 8), <code>--q-group-size</code>, and <code>--q-mode</code> (<code>affine</code> by default; <code>mxfp4</code>, <code>nvfp4</code> and <code>mxfp8</code> are also available). Run <code>mlx_lm.convert --help</code> to list every option in your installed version of <a href="https://github.com/ml-explore/mlx-lm" rel="noopener noreferrer" target="_blank" class="text-primary hover:underline">mlx-lm</a>.',
+          'The converter also accepts <code>--q-bits</code> (bits per weight, such as 8), <code>--q-group-size</code>, and <code>--q-mode</code> (<code>affine</code> by default; <code>mxfp4</code>, <code>nvfp4</code> and <code>mxfp8</code> are also available). Run <code>mlx_lm.convert --help</code> to list every option in your installed version of <a href="https://github.com/ml-explore/mlx-lm" rel="noopener noreferrer" target="_blank" class="text-primary hover:underline">mlx-lm</a>. These three take effect only together with <code>-q</code>, for example <code>-q --q-bits 8</code>.',
           '<code>--hf-path</code> accepts a Hugging Face repo ID or a local folder, so a separate download is not required. The <code>--mlx-path</code> folder must not exist yet. Test the result with <code>mlx_lm.generate --model ./converted-model --prompt &quot;Hello&quot;</code>.',
           'A converted copy stays under the original model\'s licence. Read the model card before you use it, and upload it with <code>--upload-repo</code> only if that licence allows redistribution. mlx-lm also points to the <a href="https://huggingface.co/spaces/mlx-community/mlx-my-repo" rel="noopener noreferrer" target="_blank" class="text-primary hover:underline">mlx-my-repo Space</a>, which converts Hub models on Hugging Face instead of on your Mac.',
-          'These flags match mlx-lm 0.32.2.',
+          'These flags match mlx-lm 0.32.2 (Python 3.11 or later).',
         ],
         codeBlock: 'pip install mlx-lm\nmlx_lm.convert --hf-path original-org/model-name --mlx-path ./converted-model -q',
         codeLanguage: 'bash',
@@ -84,7 +85,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Converting GGUF Files to MLX',
         content: [
           '<code>mlx_lm.convert</code> reads Hugging Face model folders with safetensors weights, not GGUF files. If the original weights are available, convert those: a GGUF file is often already quantized, and that quality loss carries over.',
-          'For a model that exists only as GGUF, the third-party tool <a href="https://pypi.org/project/gguf2mlx/" rel="noopener noreferrer" target="_blank" class="text-primary hover:underline">gguf2mlx</a> (Apache-2.0) converts supported architectures into a folder mlx-lm can load, according to its developer. It is not part of mlx-lm, it rejects some architectures, and PromptQuorum has not tested it. Its default output is unquantized FP16 or BF16, so plan disk space.',
+          'For a model that exists only as GGUF, the third-party tool <a href="https://pypi.org/project/gguf2mlx/" rel="noopener noreferrer" target="_blank" class="text-primary hover:underline">gguf2mlx</a> (Apache-2.0) converts supported architectures into a folder mlx-lm can load, according to its developer. It is not part of mlx-lm, it rejects some architectures, and PromptQuorum has not tested it. PyPI lists it as beta. Its default output is unquantized FP16 or BF16, so plan disk space.',
         ],
         codeBlock: 'pip install gguf2mlx\ngguf2mlx --input model.gguf --output ./mlx-model',
         codeLanguage: 'bash',
@@ -102,7 +103,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body3: {
         title: 'Ollama\'s MLX backend does not replace conversion',
         content: [
-          'Ollama 0.19, released on March 30, 2026, added an MLX-based engine for Apple Silicon. <a href="https://ollama.com/blog/mlx" rel="noopener noreferrer" target="_blank" class="text-primary hover:underline">Ollama\'s announcement</a> describes it as a preview for Macs with more than 32 GB of unified memory, launched with Qwen3.5-35B-A3B. Since <a href="https://github.com/ollama/ollama/releases/tag/v0.40.0" rel="noopener noreferrer" target="_blank" class="text-primary hover:underline">version 0.40</a> (September 25, 2026), Ollama\'s release notes say model architectures supported by the MLX runtime run on MLX automatically on Apple Silicon.',
+          'Ollama 0.19, announced on March 30, 2026, added an MLX-based engine for Apple Silicon. <a href="https://ollama.com/blog/mlx" rel="noopener noreferrer" target="_blank" class="text-primary hover:underline">Ollama\'s announcement</a> describes it as a preview for Macs with more than 32 GB of unified memory, launched with Qwen3.5-35B-A3B. Since <a href="https://github.com/ollama/ollama/releases/tag/v0.40.0" rel="noopener noreferrer" target="_blank" class="text-primary hover:underline">version 0.40</a> (September 25, 2026), Ollama\'s release notes say model architectures supported by the MLX runtime run on MLX automatically on Apple Silicon.',
           'Ollama does not document a way to export its stored models for mlx-lm. To get an MLX model for mlx-lm, the steps above still apply: use a pre-converted mlx-community upload or convert the original Hugging Face weights yourself.',
         ],
       },
@@ -116,7 +117,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Does mlx-lm support GGUF files as conversion input?',
-            a: 'No. mlx_lm.convert loads safetensors weights, so a GGUF-only repo fails, typically with “No safetensors found”. Use the original safetensors weights from Hugging Face, or a third-party GGUF converter as described above.',
+            a: 'No. mlx_lm.convert loads safetensors weights, so a GGUF-only repo fails, with a missing config.json error or “No safetensors found”. Use the original safetensors weights from Hugging Face, or a third-party GGUF converter as described above.',
           },
           {
             q: 'Which models have pre-converted MLX versions?',
@@ -124,11 +125,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'What quantization should I use when converting to MLX?',
-            a: 'For 7B–8B models on 16 GB of unified memory and 14B models on 24 GB, 4-bit quantization (the default with the <code>-q</code> flag) is a sensible start. A 7B model then takes roughly 4 GB, which leaves room for macOS and other apps. Consider 8-bit with 32 GB or more if you need higher output quality.',
+            a: 'For 7B–8B models on 16 GB of unified memory and 14B models on 24 GB, 4-bit quantization (the default with the <code>-q</code> flag) is a sensible start. A 7B model then takes roughly 4 GB, which leaves room for macOS and other apps. Consider 8-bit (<code>-q --q-bits 8</code>) with 32 GB or more if you need higher output quality.',
           },
           {
             q: 'Does Ollama now run models on MLX?',
-            a: 'Yes. Ollama 0.19 (March 30, 2026) added an MLX engine as a preview, and since version 0.40 (September 25, 2026) supported model architectures run on MLX automatically on Apple Silicon. This happens inside Ollama; Ollama does not document exporting its models for use with mlx-lm.',
+            a: 'Yes. Ollama 0.19, announced on March 30, 2026, added an MLX engine as a preview, and since version 0.40 (September 25, 2026) supported model architectures run on MLX automatically on Apple Silicon. This happens inside Ollama; Ollama does not document exporting its models for use with mlx-lm.',
           },
           {
             q: 'How do I convert safetensors to MLX?',
@@ -139,11 +140,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       relatedReading: {
         title: 'Related Guides',
         items: [
-          '[Ollama + MLX on Apple Silicon](/prompt-bites/ollama-mlx-apple-silicon)',
-          '[MLX vs Ollama vs llama.cpp on Mac](/prompt-bites/mlx-vs-ollama-vs-llamacpp)',
+          '[Ollama + MLX on Apple Silicon](/prompt-bites/ollama-mlx-apple-silicon) -- Ollama + MLX on Apple Silicon',
+          '[MLX vs Ollama vs llama.cpp on Mac](/prompt-bites/mlx-vs-ollama-vs-llamacpp) -- MLX vs Ollama vs llama.cpp on Mac',
           '[Convert a model to GGUF with llama.cpp](/prompt-bites/llama-cpp-gguf-conversion-guide)',
-          '[Best Ollama Models CPU-Only](/prompt-bites/best-ollama-models-cpu-only)',
-          '[Best eGPU Setup for MacBook Local LLM 2026](/prompt-bites/best-egpu-setup-for-macbook-local-llm-2026)',
+          '[Best Ollama Models CPU-Only](/prompt-bites/best-ollama-models-cpu-only) -- best Ollama models CPU-only',
+          '[Best eGPU Setup for MacBook Local LLM 2026](/prompt-bites/best-egpu-setup-for-macbook-local-llm-2026) -- eGPU setup for MacBook',
         ],
       },
       sources: {
@@ -178,7 +179,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         question: 'Wie konvertiert man ein Ollama-Modell in das MLX-Format?',
         answer: 'Sie können mlx-lm nicht auf ein Ollama-Modell richten. Suchen Sie stattdessen dasselbe Modell auf Hugging Face: Laden Sie eine vorkonvertierte MLX-Version der Organisation mlx-community herunter oder konvertieren Sie die originalen Safetensors-Gewichte mit mlx_lm.convert. Gängige Familien wie Llama 3, Qwen und Mistral liegen dort bereits als MLX-Version vor.',
         bullets: [
-          'mlx-lm kann den Modellspeicher von Ollama nicht lesen, beginnen Sie daher bei Hugging Face',
+          'Ollama-Modelle können nicht direkt konvertiert werden — das Modellformat ist unterschiedlich',
           'Vorkonvertierte MLX-Modelle sind auf huggingface.co/mlx-community für die meisten gängigen Modelle verfügbar',
           'Selbst konvertieren: mlx_lm.convert auf Safetensors-Gewichte anwenden (GGUF-Dateien werden nicht angenommen)',
         ],
@@ -191,8 +192,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         isTldr: true,
         items: [
           'mlx-lm liest ~/.ollama/models nicht',
-          'Die mlx-community-Organisation auf Hugging Face bietet vorkonvertierte MLX-Versionen von Llama 3, Qwen, Mistral, Phi, Gemma und vielen anderen — prüfen Sie dort zuerst, bevor Sie konvertieren',
-          'Wenn keine vorkonvertierte Version existiert, laden Sie die originalen SafeTensors-Gewichte von Hugging Face herunter und führen Sie mlx_lm.convert aus — die Quantisierung wird während der Konvertierung angewendet',
+          'Die mlx-community-Organisation auf Hugging Face bietet vorkonvertierte MLX-Versionen von Llama 3, Qwen, Mistral, Phi, Gemma, DeepSeek und vielen anderen — prüfen Sie dort zuerst, bevor Sie konvertieren',
+          'Wenn keine vorkonvertierte Version existiert, nehmen Sie die Repo-ID der originalen SafeTensors-Gewichte auf Hugging Face und führen Sie mlx_lm.convert aus — mit -q wird während der Konvertierung quantisiert',
+          'Ollama speichert Modelle in einem eigenen Speicher unter ~/.ollama/models — mlx-lm kann ihn nicht lesen, auch wenn Ollama 0.19 und neuer einige Modelle selbst über MLX ausführen kann',
         ],
       },
       identify: {
@@ -219,14 +221,14 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         codeLanguage: 'bash',
       },
       body2: {
-        title: 'Schritt 2: Safetensors in MLX konvertieren (falls nicht vorkonvertiert)',
+        title: 'Schritt 2: Modell selbst konvertieren (falls nicht vorkonvertiert)',
         content: [
-          'Wenn das gewünschte Modell nicht in mlx-community vorhanden ist, laden Sie die originalen SafeTensors-Gewichte aus dem Hugging-Face-Repo des Modellautors herunter (nicht von mlx-community) und führen dann den Konverter aus. Das Flag <code>-q</code> wendet während der Konvertierung 4-Bit-Quantisierung an:',
+          'Wenn das gewünschte Modell nicht in mlx-community vorhanden ist, nehmen Sie die Repo-ID der originalen SafeTensors-Gewichte des Modellautors auf Hugging Face (nicht von mlx-community) und führen den Konverter aus. Das Flag <code>-q</code> wendet während der Konvertierung 4-Bit-Quantisierung an:',
           'Die Dauer der Konvertierung hängt von Modellgröße, Downloadgeschwindigkeit und Ihrem Mac ab. Das Ergebnis ist ein Verzeichnis mit .safetensors-Shards sowie einer mlx-kompatiblen Tokenizer-Konfiguration.',
-          'Der Konverter akzeptiert außerdem <code>--q-bits</code> (Bits pro Gewicht, z. B. 8), <code>--q-group-size</code> und <code>--q-mode</code> (standardmäßig <code>affine</code>; zusätzlich verfügbar: <code>mxfp4</code>, <code>nvfp4</code> und <code>mxfp8</code>). Mit <code>mlx_lm.convert --help</code> sehen Sie alle Optionen Ihrer installierten Version von <a href="https://github.com/ml-explore/mlx-lm" rel="noopener noreferrer" target="_blank" class="text-primary hover:underline">mlx-lm</a>.',
+          'Der Konverter akzeptiert außerdem <code>--q-bits</code> (Bits pro Gewicht, z. B. 8), <code>--q-group-size</code> und <code>--q-mode</code> (standardmäßig <code>affine</code>; zusätzlich verfügbar: <code>mxfp4</code>, <code>nvfp4</code> und <code>mxfp8</code>). Mit <code>mlx_lm.convert --help</code> sehen Sie alle Optionen Ihrer installierten Version von <a href="https://github.com/ml-explore/mlx-lm" rel="noopener noreferrer" target="_blank" class="text-primary hover:underline">mlx-lm</a>. Diese drei wirken nur zusammen mit <code>-q</code>, zum Beispiel <code>-q --q-bits 8</code>.',
           '<code>--hf-path</code> akzeptiert eine Hugging-Face-Repo-ID oder einen lokalen Ordner, ein separater Download ist also nicht nötig. Der Ordner für <code>--mlx-path</code> darf noch nicht existieren. Testen Sie das Ergebnis mit <code>mlx_lm.generate --model ./converted-model --prompt &quot;Hello&quot;</code>.',
           'Eine konvertierte Kopie bleibt unter der Lizenz des Originalmodells. Lesen Sie vor der Nutzung die Model Card und laden Sie das Ergebnis mit <code>--upload-repo</code> nur hoch, wenn die Lizenz die Weitergabe erlaubt. mlx-lm verweist außerdem auf den <a href="https://huggingface.co/spaces/mlx-community/mlx-my-repo" rel="noopener noreferrer" target="_blank" class="text-primary hover:underline">mlx-my-repo Space</a>, der Modelle aus dem Hub auf Hugging Face statt auf Ihrem Mac konvertiert.',
-          'Diese Optionen entsprechen mlx-lm 0.32.2.',
+          'Diese Optionen entsprechen mlx-lm 0.32.2 (ab Python 3.11).',
         ],
         codeBlock: 'pip install mlx-lm\nmlx_lm.convert --hf-path original-org/model-name --mlx-path ./converted-model -q',
         codeLanguage: 'bash',
@@ -235,7 +237,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'GGUF-Dateien in MLX konvertieren',
         content: [
           '<code>mlx_lm.convert</code> liest Hugging-Face-Modellordner mit Safetensors-Gewichten, keine GGUF-Dateien. Sind die Originalgewichte verfügbar, konvertieren Sie diese: Eine GGUF-Datei ist oft bereits quantisiert, und dieser Qualitätsverlust bleibt erhalten.',
-          'Für ein Modell, das nur als GGUF vorliegt, wandelt das Drittanbieter-Werkzeug <a href="https://pypi.org/project/gguf2mlx/" rel="noopener noreferrer" target="_blank" class="text-primary hover:underline">gguf2mlx</a> (Apache-2.0) laut seinem Entwickler unterstützte Architekturen in einen Ordner um, den mlx-lm laden kann. Es gehört nicht zu mlx-lm, lehnt manche Architekturen ab, und PromptQuorum hat es nicht getestet. Die Standardausgabe ist unquantisiertes FP16 oder BF16, planen Sie also Speicherplatz ein.',
+          'Für ein Modell, das nur als GGUF vorliegt, wandelt das Drittanbieter-Werkzeug <a href="https://pypi.org/project/gguf2mlx/" rel="noopener noreferrer" target="_blank" class="text-primary hover:underline">gguf2mlx</a> (Apache-2.0) laut seinem Entwickler unterstützte Architekturen in einen Ordner um, den mlx-lm laden kann. Es gehört nicht zu mlx-lm, lehnt manche Architekturen ab, und PromptQuorum hat es nicht getestet. Auf PyPI ist es als Beta eingestuft. Die Standardausgabe ist unquantisiertes FP16 oder BF16, planen Sie also Speicherplatz ein.',
         ],
         codeBlock: 'pip install gguf2mlx\ngguf2mlx --input model.gguf --output ./mlx-model',
         codeLanguage: 'bash',
@@ -253,7 +255,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body3: {
         title: 'Das MLX-Backend von Ollama ersetzt die Konvertierung nicht',
         content: [
-          'Ollama 0.19, veröffentlicht am 30. März 2026, brachte eine MLX-basierte Engine für Apple Silicon. <a href="https://ollama.com/blog/mlx" rel="noopener noreferrer" target="_blank" class="text-primary hover:underline">Die Ollama-Ankündigung</a> beschreibt sie als Preview für Macs mit mehr als 32 GB Unified Memory, gestartet mit Qwen3.5-35B-A3B. Seit <a href="https://github.com/ollama/ollama/releases/tag/v0.40.0" rel="noopener noreferrer" target="_blank" class="text-primary hover:underline">Version 0.40</a> (25. September 2026) laufen laut den Versionshinweisen von Ollama die von der MLX-Runtime unterstützten Modellarchitekturen auf Apple Silicon automatisch über MLX.',
+          'Ollama 0.19, angekündigt am 30. März 2026, brachte eine MLX-basierte Engine für Apple Silicon. <a href="https://ollama.com/blog/mlx" rel="noopener noreferrer" target="_blank" class="text-primary hover:underline">Die Ollama-Ankündigung</a> beschreibt sie als Preview für Macs mit mehr als 32 GB Unified Memory, gestartet mit Qwen3.5-35B-A3B. Seit <a href="https://github.com/ollama/ollama/releases/tag/v0.40.0" rel="noopener noreferrer" target="_blank" class="text-primary hover:underline">Version 0.40</a> (25. September 2026) laufen laut den Versionshinweisen von Ollama die von der MLX-Runtime unterstützten Modellarchitekturen auf Apple Silicon automatisch über MLX.',
           'Ollama dokumentiert keinen Weg, gespeicherte Modelle für mlx-lm zu exportieren. Für ein MLX-Modell zur Nutzung mit mlx-lm gelten weiterhin die obigen Schritte: ein vorkonvertiertes mlx-community-Modell verwenden oder die originalen Hugging-Face-Gewichte selbst konvertieren.',
         ],
       },
@@ -267,7 +269,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Unterstützt mlx-lm GGUF-Dateien als Konvertierungseingabe?',
-            a: 'Nein. mlx_lm.convert lädt Safetensors-Gewichte, daher scheitert ein reines GGUF-Repo, typischerweise mit „No safetensors found“. Verwenden Sie die originalen Safetensors-Gewichte von Hugging Face oder einen GGUF-Konverter eines Drittanbieters wie oben beschrieben.',
+            a: 'Nein. mlx_lm.convert lädt Safetensors-Gewichte, daher scheitert ein reines GGUF-Repo, mit einem Fehler wegen fehlender config.json oder „No safetensors found“. Verwenden Sie die originalen Safetensors-Gewichte von Hugging Face oder einen GGUF-Konverter eines Drittanbieters wie oben beschrieben.',
           },
           {
             q: 'Welche Modelle haben vorkonvertierte MLX-Versionen?',
@@ -275,11 +277,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Welche Quantisierung sollte ich bei der MLX-Konvertierung verwenden?',
-            a: 'Für 7B–8B-Modelle mit 16 GB Unified Memory und 14B-Modelle mit 24 GB ist die 4-Bit-Quantisierung (Standard mit dem Flag <code>-q</code>) ein sinnvoller Einstieg. Ein 7B-Modell belegt dann rund 4 GB, sodass Platz für macOS und andere Programme bleibt. Erwägen Sie 8 Bit ab 32 GB, wenn Sie höhere Ausgabequalität benötigen.',
+            a: 'Für 7B–8B-Modelle mit 16 GB Unified Memory und 14B-Modelle mit 24 GB ist die 4-Bit-Quantisierung (Standard mit dem Flag <code>-q</code>) ein sinnvoller Einstieg. Ein 7B-Modell belegt dann rund 4 GB, sodass Platz für macOS und andere Programme bleibt. Erwägen Sie 8 Bit (<code>-q --q-bits 8</code>) ab 32 GB, wenn Sie höhere Ausgabequalität benötigen.',
           },
           {
             q: 'Führt Ollama Modelle inzwischen über MLX aus?',
-            a: 'Ja. Ollama 0.19 (30. März 2026) brachte eine MLX-Engine als Preview, und seit Version 0.40 (25. September 2026) laufen unterstützte Modellarchitekturen auf Apple Silicon automatisch über MLX. Das geschieht innerhalb von Ollama; Ollama dokumentiert keinen Export seiner Modelle für mlx-lm.',
+            a: 'Ja. Ollama 0.19, angekündigt am 30. März 2026, brachte eine MLX-Engine als Preview, und seit Version 0.40 (25. September 2026) laufen unterstützte Modellarchitekturen auf Apple Silicon automatisch über MLX. Das geschieht innerhalb von Ollama; Ollama dokumentiert keinen Export seiner Modelle für mlx-lm.',
           },
           {
             q: 'Wie konvertiere ich Safetensors in MLX?',
@@ -290,11 +292,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       relatedReading: {
         title: 'Verwandte Leitfäden',
         items: [
-          '[Ollama + MLX auf Apple Silicon](/de/prompt-bites/ollama-mlx-apple-silicon)',
-          '[MLX vs Ollama vs llama.cpp auf dem Mac](/de/prompt-bites/mlx-vs-ollama-vs-llamacpp)',
+          '[Ollama + MLX auf Apple Silicon](/de/prompt-bites/ollama-mlx-apple-silicon) -- Ollama + MLX auf Apple Silicon',
+          '[MLX vs Ollama vs llama.cpp auf dem Mac](/de/prompt-bites/mlx-vs-ollama-vs-llamacpp) -- MLX vs Ollama vs llama.cpp auf dem Mac',
           '[Modelle mit llama.cpp in GGUF konvertieren](/de/prompt-bites/llama-cpp-gguf-conversion-guide)',
-          '[Beste Ollama-Modelle nur für CPU](/de/prompt-bites/best-ollama-models-cpu-only)',
-          '[Beste eGPU-Einrichtung für MacBook Local LLM 2026](/de/prompt-bites/best-egpu-setup-for-macbook-local-llm-2026)',
+          '[Beste Ollama-Modelle nur für CPU](/de/prompt-bites/best-ollama-models-cpu-only) -- Beste Ollama-Modelle nur für CPU',
+          '[Beste eGPU-Einrichtung für MacBook Local LLM 2026](/de/prompt-bites/best-egpu-setup-for-macbook-local-llm-2026) -- eGPU-Einrichtung für MacBook',
         ],
       },
       sources: {
@@ -323,13 +325,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     dateModified: '2026-12-18',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-04-17',
-    leadAnswerBlock: '<strong>mlx-lm ne lit pas le stock d’Ollama.</strong> Prenez un modèle MLX prêt sur mlx-community, ou convertissez les safetensors d’origine de Hugging Face avec mlx_lm.convert sur Mac.',
+    leadAnswerBlock: '<strong>mlx-lm ne lit pas le stockage d’Ollama.</strong> Prenez un modèle MLX prêt sur mlx-community, ou convertissez les safetensors d’origine de Hugging Face avec mlx_lm.convert sur Mac.',
     quickAnswerTop: {
       fr: {
         question: 'Comment convertir un modèle Ollama au format MLX ?',
         answer: 'Vous ne pouvez pas pointer mlx-lm vers un modèle Ollama. Cherchez plutôt le même modèle sur Hugging Face : téléchargez une version MLX pré-convertie de l’organisation mlx-community, ou convertissez les poids safetensors d’origine avec mlx_lm.convert. Les familles populaires comme Llama 3, Qwen et Mistral y disposent déjà de versions MLX.',
         bullets: [
-          'mlx-lm ne peut pas lire le stockage de modèles d’Ollama : partez de Hugging Face',
+          'Vous ne pouvez pas convertir les modèles Ollama directement — le format de modèle est différent',
           'Des modèles MLX pré-convertis existent sur huggingface.co/mlx-community pour la plupart des modèles populaires',
           'Pour convertir vous-même : lancez mlx_lm.convert sur des poids safetensors (les fichiers GGUF ne sont pas acceptés)',
         ],
@@ -342,8 +344,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         isTldr: true,
         items: [
           'mlx-lm ne lit pas ~/.ollama/models',
-          'L\'organisation mlx-community sur Hugging Face dispose de versions MLX pré-converties de Llama 3, Qwen, Mistral, Phi, Gemma et bien d\'autres — vérifiez-y d\'abord avant de convertir',
-          'Si une version pré-convertie n\'existe pas, téléchargez les poids SafeTensors originaux depuis Hugging Face et exécutez mlx_lm.convert — la quantification est appliquée lors de la conversion',
+          'L\'organisation mlx-community sur Hugging Face dispose de versions MLX pré-converties de Llama 3, Qwen, Mistral, Phi, Gemma, DeepSeek et bien d\'autres — vérifiez-y d\'abord avant de convertir',
+          'Si une version pré-convertie n\'existe pas, prenez l’identifiant du dépôt des poids SafeTensors originaux sur Hugging Face et exécutez mlx_lm.convert — ajoutez -q pour quantifier pendant la conversion',
+          'Ollama conserve les modèles dans son propre stockage (~/.ollama/models) — mlx-lm ne peut pas le lire, même si Ollama 0.19 et les versions suivantes peuvent exécuter certains modèles via MLX',
         ],
       },
       identify: {
@@ -370,14 +373,14 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         codeLanguage: 'bash',
       },
       body2: {
-        title: 'Étape 2 : convertir des safetensors en MLX (si non pré-converti)',
+        title: 'Étape 2 : Convertir un modèle vous-même (si non pré-converti)',
         content: [
-          'Si le modèle que vous souhaitez n\'est pas dans mlx-community, téléchargez les poids SafeTensors originaux depuis le dépôt Hugging Face de l\'auteur du modèle (pas depuis mlx-community), puis exécutez le convertisseur. Le flag <code>-q</code> applique une quantification en 4 bits lors de la conversion :',
+          'Si le modèle que vous souhaitez n\'est pas dans mlx-community, prenez l’identifiant du dépôt Hugging Face où l’auteur du modèle publie les poids SafeTensors originaux (pas mlx-community), puis exécutez le convertisseur. Le flag <code>-q</code> applique une quantification en 4 bits lors de la conversion :',
           'La durée de conversion dépend de la taille du modèle, du débit de téléchargement et de votre Mac. Le résultat est un répertoire de fragments .safetensors accompagné d’une configuration de tokenizer compatible MLX.',
-          'Le convertisseur accepte aussi <code>--q-bits</code> (bits par poids, par exemple 8), <code>--q-group-size</code> et <code>--q-mode</code> (<code>affine</code> par défaut ; <code>mxfp4</code>, <code>nvfp4</code> et <code>mxfp8</code> sont aussi disponibles). Exécutez <code>mlx_lm.convert --help</code> pour lister toutes les options de votre version installée de <a href="https://github.com/ml-explore/mlx-lm" rel="noopener noreferrer" target="_blank" class="text-primary hover:underline">mlx-lm</a>.',
+          'Le convertisseur accepte aussi <code>--q-bits</code> (bits par poids, par exemple 8), <code>--q-group-size</code> et <code>--q-mode</code> (<code>affine</code> par défaut ; <code>mxfp4</code>, <code>nvfp4</code> et <code>mxfp8</code> sont aussi disponibles). Exécutez <code>mlx_lm.convert --help</code> pour lister toutes les options de votre version installée de <a href="https://github.com/ml-explore/mlx-lm" rel="noopener noreferrer" target="_blank" class="text-primary hover:underline">mlx-lm</a>. Ces trois options n’agissent qu’avec <code>-q</code>, par exemple <code>-q --q-bits 8</code>.',
           '<code>--hf-path</code> accepte un identifiant de dépôt Hugging Face ou un dossier local : un téléchargement séparé n’est pas nécessaire. Le dossier indiqué par <code>--mlx-path</code> ne doit pas encore exister. Testez le résultat avec <code>mlx_lm.generate --model ./converted-model --prompt &quot;Hello&quot;</code>.',
           'Une copie convertie reste soumise à la licence du modèle d’origine. Lisez la fiche du modèle avant de l’utiliser et ne la publiez avec <code>--upload-repo</code> que si cette licence autorise la redistribution. mlx-lm renvoie aussi vers le <a href="https://huggingface.co/spaces/mlx-community/mlx-my-repo" rel="noopener noreferrer" target="_blank" class="text-primary hover:underline">Space mlx-my-repo</a>, qui convertit les modèles du Hub sur Hugging Face plutôt que sur votre Mac.',
-          'Ces options correspondent à mlx-lm 0.32.2.',
+          'Ces options correspondent à mlx-lm 0.32.2 (Python 3.11 ou plus).',
         ],
         codeBlock: 'pip install mlx-lm\nmlx_lm.convert --hf-path original-org/model-name --mlx-path ./converted-model -q',
         codeLanguage: 'bash',
@@ -386,7 +389,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Convertir des fichiers GGUF en MLX',
         content: [
           '<code>mlx_lm.convert</code> lit des dossiers de modèles Hugging Face avec des poids safetensors, pas des fichiers GGUF. Si les poids d’origine sont disponibles, convertissez-les : un fichier GGUF est souvent déjà quantifié, et cette perte de qualité est conservée.',
-          'Pour un modèle qui n’existe qu’en GGUF, l’outil tiers <a href="https://pypi.org/project/gguf2mlx/" rel="noopener noreferrer" target="_blank" class="text-primary hover:underline">gguf2mlx</a> (Apache-2.0) convertit les architectures prises en charge en un dossier que mlx-lm peut charger, selon son développeur. Il ne fait pas partie de mlx-lm, il refuse certaines architectures, et PromptQuorum ne l’a pas testé. Sa sortie par défaut est en FP16 ou BF16 non quantifié : prévoyez l’espace disque.',
+          'Pour un modèle qui n’existe qu’en GGUF, l’outil tiers <a href="https://pypi.org/project/gguf2mlx/" rel="noopener noreferrer" target="_blank" class="text-primary hover:underline">gguf2mlx</a> (Apache-2.0) convertit les architectures prises en charge en un dossier que mlx-lm peut charger, selon son développeur. Il ne fait pas partie de mlx-lm, il refuse certaines architectures, et PromptQuorum ne l’a pas testé. PyPI le classe en bêta. Sa sortie par défaut est en FP16 ou BF16 non quantifié : prévoyez l’espace disque.',
         ],
         codeBlock: 'pip install gguf2mlx\ngguf2mlx --input model.gguf --output ./mlx-model',
         codeLanguage: 'bash',
@@ -404,7 +407,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body3: {
         title: 'Le backend MLX d\'Ollama ne remplace pas la conversion',
         content: [
-          'Ollama 0.19, publié le 30 mars 2026, a ajouté un moteur basé sur MLX pour Apple Silicon. <a href="https://ollama.com/blog/mlx" rel="noopener noreferrer" target="_blank" class="text-primary hover:underline">L’annonce d’Ollama</a> le décrit comme une préversion pour les Mac avec plus de 32 Go de mémoire unifiée, lancée avec Qwen3.5-35B-A3B. Depuis la <a href="https://github.com/ollama/ollama/releases/tag/v0.40.0" rel="noopener noreferrer" target="_blank" class="text-primary hover:underline">version 0.40</a> (25 septembre 2026), les notes de version d’Ollama indiquent que les architectures prises en charge par le runtime MLX s’exécutent automatiquement sur MLX sur Apple Silicon.',
+          'Ollama 0.19, annoncé le 30 mars 2026, a ajouté un moteur basé sur MLX pour Apple Silicon. <a href="https://ollama.com/blog/mlx" rel="noopener noreferrer" target="_blank" class="text-primary hover:underline">L’annonce d’Ollama</a> le décrit comme une préversion pour les Mac avec plus de 32 Go de mémoire unifiée, lancée avec Qwen3.5-35B-A3B. Depuis la <a href="https://github.com/ollama/ollama/releases/tag/v0.40.0" rel="noopener noreferrer" target="_blank" class="text-primary hover:underline">version 0.40</a> (25 septembre 2026), les notes de version d’Ollama indiquent que les architectures prises en charge par le runtime MLX s’exécutent automatiquement sur MLX sur Apple Silicon.',
           'Ollama ne documente aucun moyen d\'exporter ses modèles stockés vers mlx-lm. Pour obtenir un modèle MLX utilisable avec mlx-lm, les étapes ci-dessus restent valables : utiliser un modèle pré-converti de mlx-community ou convertir vous-même les poids Hugging Face d\'origine.',
         ],
       },
@@ -418,7 +421,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'mlx-lm prend-il en charge les fichiers GGUF comme entrée de conversion ?',
-            a: 'Non. mlx_lm.convert charge des poids safetensors : un dépôt contenant seulement du GGUF échoue, généralement avec « No safetensors found ». Utilisez les poids safetensors d’origine de Hugging Face ou un convertisseur GGUF tiers, comme décrit plus haut.',
+            a: 'Non. mlx_lm.convert charge des poids safetensors : un dépôt contenant seulement du GGUF échoue, avec une erreur de config.json manquant ou « No safetensors found ». Utilisez les poids safetensors d’origine de Hugging Face ou un convertisseur GGUF tiers, comme décrit plus haut.',
           },
           {
             q: 'Quels modèles disposent de versions MLX pré-converties ?',
@@ -426,11 +429,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Quelle quantification utiliser lors de la conversion en MLX ?',
-            a: 'Pour les modèles 7B–8B sur 16 Go de mémoire unifiée et les modèles 14B sur 24 Go, la quantification en 4 bits (par défaut avec le flag <code>-q</code>) est un bon point de départ. Un modèle 7B occupe alors environ 4 Go, ce qui laisse de la place à macOS et aux autres applications. Envisagez 8 bits à partir de 32 Go si vous avez besoin d’une meilleure qualité de sortie.',
+            a: 'Pour les modèles 7B–8B sur 16 Go de mémoire unifiée et les modèles 14B sur 24 Go, la quantification en 4 bits (par défaut avec le flag <code>-q</code>) est un bon point de départ. Un modèle 7B occupe alors environ 4 Go, ce qui laisse de la place à macOS et aux autres applications. Envisagez 8 bits (<code>-q --q-bits 8</code>) à partir de 32 Go si vous avez besoin d’une meilleure qualité de sortie.',
           },
           {
             q: 'Ollama exécute-t-il désormais des modèles via MLX ?',
-            a: 'Oui. Ollama 0.19 (30 mars 2026) a ajouté un moteur MLX en préversion et, depuis la version 0.40 (25 septembre 2026), les architectures prises en charge s’exécutent automatiquement sur MLX sur Apple Silicon. Cela se passe au sein d’Ollama ; Ollama ne documente pas d’export de ses modèles vers mlx-lm.',
+            a: 'Oui. Ollama 0.19, annoncé le 30 mars 2026, a ajouté un moteur MLX en préversion et, depuis la version 0.40 (25 septembre 2026), les architectures prises en charge s’exécutent automatiquement sur MLX sur Apple Silicon. Cela se passe au sein d’Ollama ; Ollama ne documente pas d’export de ses modèles vers mlx-lm.',
           },
           {
             q: 'Comment convertir des safetensors en MLX ?',
@@ -441,11 +444,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       relatedReading: {
         title: 'Guides associés',
         items: [
-          '[Ollama + MLX sur Apple Silicon](/fr/prompt-bites/ollama-mlx-apple-silicon)',
-          '[MLX vs Ollama vs llama.cpp sur Mac](/fr/prompt-bites/mlx-vs-ollama-vs-llamacpp)',
+          '[Ollama + MLX sur Apple Silicon](/fr/prompt-bites/ollama-mlx-apple-silicon) -- Ollama + MLX sur Apple Silicon',
+          '[MLX vs Ollama vs llama.cpp sur Mac](/fr/prompt-bites/mlx-vs-ollama-vs-llamacpp) -- MLX vs Ollama vs llama.cpp sur Mac',
           '[Convertir un modèle en GGUF avec llama.cpp](/fr/prompt-bites/llama-cpp-gguf-conversion-guide)',
-          '[Meilleurs modèles Ollama sur CPU seul](/fr/prompt-bites/best-ollama-models-cpu-only)',
-          '[Meilleure configuration eGPU pour MacBook LLM local 2026](/fr/prompt-bites/best-egpu-setup-for-macbook-local-llm-2026)',
+          '[Meilleurs modèles Ollama en mode CPU uniquement](/fr/prompt-bites/best-ollama-models-cpu-only) -- meilleurs modèles Ollama sur CPU seul',
+          '[Meilleure configuration eGPU pour MacBook LLM local 2026](/fr/prompt-bites/best-egpu-setup-for-macbook-local-llm-2026) -- configuration eGPU pour MacBook',
         ],
       },
       sources: {
@@ -480,7 +483,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         question: 'OllamaモデルをMLX形式に変換するにはどうすればよいですか？',
         answer: 'mlx-lmにOllamaのモデルを直接指定することはできません。代わりにHugging Faceで同じモデルを探してください。mlx-communityオーガニゼーションの事前変換済みMLXバージョンをダウンロードするか、元のsafetensors重みをmlx_lm.convertで変換します。Llama 3、Qwen、Mistralなどの人気ファミリーには、すでにMLXバージョンがあります。',
         bullets: [
-          'mlx-lmはOllamaのモデル保存領域を読めないため、Hugging Faceから始めます',
+          'Ollamaモデルは直接変換できません — モデル形式が異なります',
           '事前変換済みMLXモデルはhuggingface.co/mlx-communityで人気モデルのほとんどが公開されています',
           '自分で変換する場合：safetensorsの重みにmlx_lm.convertを実行（GGUFファイルは受け付けません）',
         ],
@@ -493,8 +496,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         isTldr: true,
         items: [
           'mlx-lmは~/.ollama/modelsを読めません',
-          'Hugging Faceのmlx-communityオーガニゼーションには、Llama 3、Qwen、Mistral、Phi、Gemmaなど多数の事前変換済みMLXバージョンがあります。変換する前にまずそこを確認してください',
-          '事前変換済みバージョンが存在しない場合は、Hugging FaceからオリジナルのSafeTensorsの重みをダウンロードし、mlx_lm.convertを実行してください — 変換中に量子化が適用されます',
+          'Hugging Faceのmlx-communityオーガニゼーションには、Llama 3、Qwen、Mistral、Phi、Gemma、DeepSeekなど多数の事前変換済みMLXバージョンがあります。変換する前にまずそこを確認してください',
+          '事前変換済みバージョンが存在しない場合は、Hugging FaceにあるオリジナルのSafeTensorsの重みのリポジトリIDを指定してmlx_lm.convertを実行してください — -qを付けると変換中に量子化されます',
+          'Ollamaはモデルを独自のストア（~/.ollama/models）に保存しており、mlx-lmでは読み込めません。Ollama 0.19以降は一部のモデルをMLXで実行できますが、これは変わりません',
         ],
       },
       identify: {
@@ -521,14 +525,14 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         codeLanguage: 'bash',
       },
       body2: {
-        title: 'ステップ2：safetensorsをMLXに変換する（事前変換済みがない場合）',
+        title: 'ステップ2：自分でモデルを変換する（事前変換済みがない場合）',
         content: [
-          '希望するモデルがmlx-communityにない場合は、モデル作成者のHugging Faceリポジトリ（mlx-communityではなく）からオリジナルのSafeTensorsの重みをダウンロードし、コンバーターを実行してください。<code>-q</code>フラグは変換中に4ビット量子化を適用します：',
+          '希望するモデルがmlx-communityにない場合は、モデル作成者がオリジナルのSafeTensorsの重みを公開しているHugging Faceリポジトリ（mlx-communityではなく）のリポジトリIDを指定して、コンバーターを実行してください。<code>-q</code>フラグは変換中に4ビット量子化を適用します：',
           '変換にかかる時間は、モデルのサイズ、ダウンロード速度、Macによって変わります。出力は.safetensorsシャードのディレクトリと、mlx互換のトークナイザー設定です。',
-          'コンバーターは <code>--q-bits</code>（重み1つあたりのビット数。例：8）、<code>--q-group-size</code>、<code>--q-mode</code>（デフォルトは <code>affine</code>。<code>mxfp4</code>、<code>nvfp4</code>、<code>mxfp8</code> も利用可能）にも対応しています。インストール済みの <a href="https://github.com/ml-explore/mlx-lm" rel="noopener noreferrer" target="_blank" class="text-primary hover:underline">mlx-lm</a> で使えるオプションは <code>mlx_lm.convert --help</code> で確認できます。',
+          'コンバーターは <code>--q-bits</code>（重み1つあたりのビット数。例：8）、<code>--q-group-size</code>、<code>--q-mode</code>（デフォルトは <code>affine</code>。<code>mxfp4</code>、<code>nvfp4</code>、<code>mxfp8</code> も利用可能）にも対応しています。インストール済みの <a href="https://github.com/ml-explore/mlx-lm" rel="noopener noreferrer" target="_blank" class="text-primary hover:underline">mlx-lm</a> で使えるオプションは <code>mlx_lm.convert --help</code> で確認できます。この3つは<code>-q</code>と併用した場合にのみ有効です（例：<code>-q --q-bits 8</code>）。',
           '<code>--hf-path</code>にはHugging FaceのリポジトリIDかローカルフォルダーを指定できるため、別途ダウンロードする必要はありません。<code>--mlx-path</code>のフォルダーは、まだ存在しないものにしてください。結果は<code>mlx_lm.generate --model ./converted-model --prompt &quot;Hello&quot;</code>で確認できます。',
           '変換したコピーにも元のモデルのライセンスが適用されます。使う前にモデルカードを読み、<code>--upload-repo</code>でのアップロードはライセンスが再配布を認める場合に限ってください。mlx-lmは<a href="https://huggingface.co/spaces/mlx-community/mlx-my-repo" rel="noopener noreferrer" target="_blank" class="text-primary hover:underline">mlx-my-repo Space</a>も案内しています。こちらはMacではなくHugging Face上でHubのモデルを変換します。',
-          'これらのオプションはmlx-lm 0.32.2に対応しています。',
+          'これらのオプションはmlx-lm 0.32.2（Python 3.11以降）に対応しています。',
         ],
         codeBlock: 'pip install mlx-lm\nmlx_lm.convert --hf-path original-org/model-name --mlx-path ./converted-model -q',
         codeLanguage: 'bash',
@@ -537,7 +541,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'GGUFファイルをMLXに変換する',
         content: [
           '<code>mlx_lm.convert</code>が読み込むのはsafetensors重みを持つHugging Faceのモデルフォルダーで、GGUFファイルではありません。元の重みがあればそちらを変換してください。GGUFファイルは量子化済みであることが多く、その品質の低下は引き継がれます。',
-          'GGUFしかないモデルには、サードパーティ製ツールの<a href="https://pypi.org/project/gguf2mlx/" rel="noopener noreferrer" target="_blank" class="text-primary hover:underline">gguf2mlx</a>（Apache-2.0）があります。開発者によると、対応アーキテクチャをmlx-lmで読み込めるフォルダーに変換します。mlx-lmの一部ではなく、受け付けないアーキテクチャもあり、PromptQuorumは動作を検証していません。既定の出力は量子化していないFP16またはBF16なので、ディスク容量を確保してください。',
+          'GGUFしかないモデルには、サードパーティ製ツールの<a href="https://pypi.org/project/gguf2mlx/" rel="noopener noreferrer" target="_blank" class="text-primary hover:underline">gguf2mlx</a>（Apache-2.0）があります。開発者によると、対応アーキテクチャをmlx-lmで読み込めるフォルダーに変換します。mlx-lmの一部ではなく、受け付けないアーキテクチャもあり、PromptQuorumは動作を検証していません。PyPIではベータ版とされています。既定の出力は量子化していないFP16またはBF16なので、ディスク容量を確保してください。',
         ],
         codeBlock: 'pip install gguf2mlx\ngguf2mlx --input model.gguf --output ./mlx-model',
         codeLanguage: 'bash',
@@ -555,7 +559,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body3: {
         title: 'OllamaのMLXバックエンドは変換の代わりにはならない',
         content: [
-          '2026年3月30日にリリースされたOllama 0.19で、Apple Silicon向けのMLXベースのエンジンが追加されました。<a href="https://ollama.com/blog/mlx" rel="noopener noreferrer" target="_blank" class="text-primary hover:underline">Ollamaの公式発表</a>では、32 GBを超えるユニファイドメモリを搭載したMac向けのプレビューとして説明されており、Qwen3.5-35B-A3Bで開始されました。<a href="https://github.com/ollama/ollama/releases/tag/v0.40.0" rel="noopener noreferrer" target="_blank" class="text-primary hover:underline">バージョン0.40</a>（2026年9月25日）以降は、Ollamaのリリースノートによると、MLXランタイムが対応するモデルアーキテクチャはApple Silicon上で自動的にMLXで動作します。',
+          '2026年3月30日に発表されたOllama 0.19で、Apple Silicon向けのMLXベースのエンジンが追加されました。<a href="https://ollama.com/blog/mlx" rel="noopener noreferrer" target="_blank" class="text-primary hover:underline">Ollamaの公式発表</a>では、32 GBを超えるユニファイドメモリを搭載したMac向けのプレビューとして説明されており、Qwen3.5-35B-A3Bで開始されました。<a href="https://github.com/ollama/ollama/releases/tag/v0.40.0" rel="noopener noreferrer" target="_blank" class="text-primary hover:underline">バージョン0.40</a>（2026年9月25日）以降は、Ollamaのリリースノートによると、MLXランタイムが対応するモデルアーキテクチャはApple Silicon上で自動的にMLXで動作します。',
           'Ollamaは、保存済みモデルをmlx-lm向けにエクスポートする方法を公開していません。mlx-lmで使うMLXモデルが必要な場合は、上記の手順が引き続き当てはまります。mlx-communityの事前変換済みモデルを使うか、元のHugging Faceの重みを自分で変換してください。',
         ],
       },
@@ -569,19 +573,19 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'mlx-lmはGGUFファイルを変換入力としてサポートしていますか？',
-            a: 'いいえ。mlx_lm.convertはsafetensorsの重みを読み込むため、GGUFだけのリポジトリでは失敗し、多くの場合「No safetensors found」と表示されます。Hugging Faceの元のsafetensors重みを使うか、上で説明したサードパーティ製のGGUF変換ツールを使ってください。',
+            a: 'いいえ。mlx_lm.convertはsafetensorsの重みを読み込むため、GGUFだけのリポジトリでは失敗し、config.jsonがないというエラー、または「No safetensors found」が表示されます。Hugging Faceの元のsafetensors重みを使うか、上で説明したサードパーティ製のGGUF変換ツールを使ってください。',
           },
           {
             q: '事前変換済みMLXバージョンがあるモデルはどれですか？',
-            a: 'mlx-communityオーガニゼーションは、Llama、Qwen、Mistral、Phi、Gemma、DeepSeek V4.1 Flash、および多くのファインチューンを含む主要モデルのほとんどをカバーしています。通常は4ビットと8ビットの量子化バージョンの両方が利用可能です。huggingface.co/mlx-communityにアクセスし、モデルファミリー名で検索してください。',
+            a: 'mlx-communityオーガニゼーションは、Llama、Qwen、Mistral、Phi、Gemma、DeepSeek V4.1 Flash などの最近のリリース、および多くのファインチューンを含む主要モデルのほとんどをカバーしています。4ビットと8ビットの量子化バージョンの両方が通常利用可能です。huggingface.co/mlx-communityにアクセスし、モデルファミリー名で検索してください。',
           },
           {
             q: 'MLXに変換する際にどの量子化を使用すべきですか？',
-            a: '16 GBのユニファイドメモリで7B〜8Bモデル、24 GBで14Bモデルを使うなら、4ビット量子化（<code>-q</code>フラグの既定値）から始めるのが妥当です。7Bモデルは約4 GBになり、macOSやほかのアプリの分も残ります。より高い出力品質が必要で32 GB以上ある場合は、8ビットを検討してください。',
+            a: '16 GBのユニファイドメモリで7B〜8Bモデル、24 GBで14Bモデルを使うなら、4ビット量子化（<code>-q</code>フラグの既定値）から始めるのが妥当です。7Bモデルは約4 GBになり、macOSやほかのアプリの分も残ります。より高い出力品質が必要で32 GB以上ある場合は、8ビット（<code>-q --q-bits 8</code>）を検討してください。',
           },
           {
             q: 'OllamaはすでにMLXでモデルを実行できますか？',
-            a: 'はい。Ollama 0.19（2026年3月30日）でMLXエンジンがプレビューとして追加され、バージョン0.40（2026年9月25日）以降は対応アーキテクチャがApple Silicon上で自動的にMLXで動作します。これはOllama内部の動作で、Ollamaはモデルをmlx-lm向けにエクスポートする方法を公開していません。',
+            a: 'はい。2026年3月30日に発表されたOllama 0.19でMLXエンジンがプレビューとして追加され、バージョン0.40（2026年9月25日）以降は対応アーキテクチャがApple Silicon上で自動的にMLXで動作します。これはOllama内部の動作で、Ollamaはモデルをmlx-lm向けにエクスポートする方法を公開していません。',
           },
           {
             q: 'safetensorsをMLXに変換するにはどうすればよいですか？',
@@ -592,11 +596,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       relatedReading: {
         title: '関連ガイド',
         items: [
-          '[Apple SiliconでのOllama + MLX](/ja/prompt-bites/ollama-mlx-apple-silicon)',
-          '[Mac上のMLX vs Ollama vs llama.cpp](/ja/prompt-bites/mlx-vs-ollama-vs-llamacpp)',
+          '[Apple SiliconでのOllama + MLX](/ja/prompt-bites/ollama-mlx-apple-silicon) -- Apple SiliconでのOllama + MLX',
+          '[Mac上のMLX vs Ollama vs llama.cpp](/ja/prompt-bites/mlx-vs-ollama-vs-llamacpp) -- Mac上のMLX、Ollama、llama.cppの比較',
           '[llama.cppでモデルをGGUFに変換する](/ja/prompt-bites/llama-cpp-gguf-conversion-guide)',
-          '[CPUのみで使うおすすめOllamaモデル](/ja/prompt-bites/best-ollama-models-cpu-only)',
-          '[MacBook ローカルLLM 最適eGPUセットアップ 2026](/ja/prompt-bites/best-egpu-setup-for-macbook-local-llm-2026)',
+          '[CPUのみで使うおすすめOllamaモデル](/ja/prompt-bites/best-ollama-models-cpu-only) -- CPUのみで使うOllamaモデル',
+          '[MacBook ローカルLLM 最適eGPUセットアップ 2026](/ja/prompt-bites/best-egpu-setup-for-macbook-local-llm-2026) -- MacBook向けeGPUセットアップ',
         ],
       },
       sources: {
@@ -631,7 +635,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         question: '如何将 Ollama 模型转换为 MLX 格式？',
         answer: '无法让 mlx-lm 直接读取 Ollama 模型。请在 Hugging Face 上查找同一个模型：下载 mlx-community 组织提供的预转换 MLX 版本，或用 mlx_lm.convert 转换原始 safetensors 权重。Llama 3、Qwen、Mistral 等热门系列在那里已有 MLX 版本。',
         bullets: [
-          'mlx-lm 读不了 Ollama 的模型存储，因此请从 Hugging Face 开始',
+          '无法直接转换 Ollama 模型——模型格式不同',
           '大多数流行模型的预转换 MLX 版本可在 huggingface.co/mlx-community 获取',
           '自行转换：对 safetensors 权重运行 mlx_lm.convert（不接受 GGUF 文件）',
         ],
@@ -644,8 +648,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         isTldr: true,
         items: [
           'mlx-lm 读不了 ~/.ollama/models',
-          'Hugging Face 的 mlx-community 组织提供了 Llama 3、Qwen、Mistral、Phi、Gemma 等众多模型的预转换 MLX 版本——转换前请先在那里查找',
-          '如果不存在预转换版本，请从 Hugging Face 下载原始 SafeTensors 权重，然后运行 mlx_lm.convert——量化会在转换过程中自动应用',
+          'Hugging Face 的 mlx-community 组织提供了 Llama 3、Qwen、Mistral、Phi、Gemma、DeepSeek 等众多模型的预转换 MLX 版本——转换前请先在那里查找',
+          '如果不存在预转换版本，请使用 Hugging Face 上原始 SafeTensors 权重的仓库 ID 运行 mlx_lm.convert——添加 -q 即可在转换时量化',
+          'Ollama 将模型保存在自己的存储（~/.ollama/models）中，mlx-lm 无法读取——即使 Ollama 0.19 及更高版本已能通过 MLX 运行部分模型',
         ],
       },
       identify: {
@@ -672,14 +677,14 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         codeLanguage: 'bash',
       },
       body2: {
-        title: '第二步：将 safetensors 转换为 MLX（如无预转换版本）',
+        title: '第二步：自行转换模型（如无预转换版本）',
         content: [
-          '如果您想要的模型不在 mlx-community 中，请从模型作者的 Hugging Face 仓库（而非 mlx-community）下载原始 SafeTensors 权重，然后运行转换器。<code>-q</code> 标志会在转换过程中应用 4 位量化：',
+          '如果您想要的模型不在 mlx-community 中，请使用模型作者发布原始 SafeTensors 权重的 Hugging Face 仓库 ID（而非 mlx-community），然后运行转换器。<code>-q</code> 标志会在转换过程中应用 4 位量化：',
           '转换耗时取决于模型大小、下载速度和你的 Mac。输出是一个包含 .safetensors 分片的目录，以及与 MLX 兼容的分词器配置。',
-          '转换器还支持 <code>--q-bits</code>（每个权重的位数，例如 8）、<code>--q-group-size</code> 和 <code>--q-mode</code>（默认为 <code>affine</code>；另有 <code>mxfp4</code>、<code>nvfp4</code> 和 <code>mxfp8</code> 可用）。运行 <code>mlx_lm.convert --help</code> 可列出您已安装版本的 <a href="https://github.com/ml-explore/mlx-lm" rel="noopener noreferrer" target="_blank" class="text-primary hover:underline">mlx-lm</a> 的全部选项。',
+          '转换器还支持 <code>--q-bits</code>（每个权重的位数，例如 8）、<code>--q-group-size</code> 和 <code>--q-mode</code>（默认为 <code>affine</code>；另有 <code>mxfp4</code>、<code>nvfp4</code> 和 <code>mxfp8</code> 可用）。运行 <code>mlx_lm.convert --help</code> 可列出您已安装版本的 <a href="https://github.com/ml-explore/mlx-lm" rel="noopener noreferrer" target="_blank" class="text-primary hover:underline">mlx-lm</a> 的全部选项。这三个选项只有与 <code>-q</code> 一起使用时才生效，例如 <code>-q --q-bits 8</code>。',
           '<code>--hf-path</code> 接受 Hugging Face 仓库 ID 或本地文件夹，因此无需单独下载。<code>--mlx-path</code> 指定的文件夹必须尚不存在。可用 <code>mlx_lm.generate --model ./converted-model --prompt &quot;Hello&quot;</code> 测试结果。',
           '转换后的副本仍受原模型许可证约束。使用前请阅读模型卡，只有在许可证允许再分发时，才用 <code>--upload-repo</code> 上传。mlx-lm 还提到 <a href="https://huggingface.co/spaces/mlx-community/mlx-my-repo" rel="noopener noreferrer" target="_blank" class="text-primary hover:underline">mlx-my-repo Space</a>，它在 Hugging Face 上而不是在你的 Mac 上转换 Hub 模型。',
-          '上述选项对应 mlx-lm 0.32.2。',
+          '上述选项对应 mlx-lm 0.32.2（需 Python 3.11 及以上）。',
         ],
         codeBlock: 'pip install mlx-lm\nmlx_lm.convert --hf-path original-org/model-name --mlx-path ./converted-model -q',
         codeLanguage: 'bash',
@@ -688,7 +693,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: '将 GGUF 文件转换为 MLX',
         content: [
           '<code>mlx_lm.convert</code> 读取带有 safetensors 权重的 Hugging Face 模型文件夹，而不是 GGUF 文件。如果能获得原始权重，请转换原始权重：GGUF 文件往往已经量化过，这部分质量损失会保留下来。',
-          '对于只有 GGUF 版本的模型，第三方工具 <a href="https://pypi.org/project/gguf2mlx/" rel="noopener noreferrer" target="_blank" class="text-primary hover:underline">gguf2mlx</a>（Apache-2.0）可将受支持的架构转换为 mlx-lm 能加载的文件夹（据其开发者介绍）。它不属于 mlx-lm，会拒绝部分架构，PromptQuorum 也没有测试过它。其默认输出是未量化的 FP16 或 BF16，请预留磁盘空间。',
+          '对于只有 GGUF 版本的模型，第三方工具 <a href="https://pypi.org/project/gguf2mlx/" rel="noopener noreferrer" target="_blank" class="text-primary hover:underline">gguf2mlx</a>（Apache-2.0）可将受支持的架构转换为 mlx-lm 能加载的文件夹（据其开发者介绍）。它不属于 mlx-lm，会拒绝部分架构，PromptQuorum 也没有测试过它。PyPI 将其标记为测试版（Beta）。其默认输出是未量化的 FP16 或 BF16，请预留磁盘空间。',
         ],
         codeBlock: 'pip install gguf2mlx\ngguf2mlx --input model.gguf --output ./mlx-model',
         codeLanguage: 'bash',
@@ -706,7 +711,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body3: {
         title: 'Ollama 的 MLX 后端不能取代转换',
         content: [
-          '2026 年 3 月 30 日发布的 Ollama 0.19 为 Apple Silicon 增加了基于 MLX 的引擎。<a href="https://ollama.com/blog/mlx" rel="noopener noreferrer" target="_blank" class="text-primary hover:underline">Ollama 的官方公告</a>将其描述为面向统一内存超过 32 GB 的 Mac 的预览版，首发支持 Qwen3.5-35B-A3B。据 Ollama 的版本说明，自 <a href="https://github.com/ollama/ollama/releases/tag/v0.40.0" rel="noopener noreferrer" target="_blank" class="text-primary hover:underline">0.40 版</a>（2026 年 9 月 25 日）起，MLX 运行时支持的模型架构会在 Apple Silicon 上自动通过 MLX 运行。',
+          '2026 年 3 月 30 日公布的 Ollama 0.19 为 Apple Silicon 增加了基于 MLX 的引擎。<a href="https://ollama.com/blog/mlx" rel="noopener noreferrer" target="_blank" class="text-primary hover:underline">Ollama 的官方公告</a>将其描述为面向统一内存超过 32 GB 的 Mac 的预览版，首发支持 Qwen3.5-35B-A3B。据 Ollama 的版本说明，自 <a href="https://github.com/ollama/ollama/releases/tag/v0.40.0" rel="noopener noreferrer" target="_blank" class="text-primary hover:underline">0.40 版</a>（2026 年 9 月 25 日）起，MLX 运行时支持的模型架构会在 Apple Silicon 上自动通过 MLX 运行。',
           'Ollama 没有公布将其已存储模型导出给 mlx-lm 使用的方法。若要获得可供 mlx-lm 使用的 MLX 模型，上述步骤依然适用：使用 mlx-community 上已转换的模型，或自行转换 Hugging Face 上的原始权重。',
         ],
       },
@@ -720,19 +725,19 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'mlx-lm 支持 GGUF 文件作为转换输入吗？',
-            a: '不支持。mlx_lm.convert 加载的是 safetensors 权重，只含 GGUF 的仓库会失败，通常提示“No safetensors found”。请使用 Hugging Face 上的原始 safetensors 权重，或按上文所述使用第三方 GGUF 转换工具。',
+            a: '不支持。mlx_lm.convert 加载的是 safetensors 权重，只含 GGUF 的仓库会失败，提示缺少 config.json 或“No safetensors found”。请使用 Hugging Face 上的原始 safetensors 权重，或按上文所述使用第三方 GGUF 转换工具。',
           },
           {
             q: '哪些模型有预转换的 MLX 版本？',
-            a: 'mlx-community 组织涵盖了大多数主要模型：Llama、Qwen、Mistral、Phi、Gemma、DeepSeek V4.1 Flash 以及许多微调版本。4 位和 8 位量化版本通常均可获得。访问 huggingface.co/mlx-community 并按模型系列名称搜索。',
+            a: 'mlx-community 组织涵盖了大多数主要模型：Llama、Qwen、Mistral、Phi、Gemma、DeepSeek V4.1 Flash 等近期发布的模型以及许多微调版本。4 位和 8 位量化版本通常均可获得。访问 huggingface.co/mlx-community 并按模型系列名称搜索。',
           },
           {
             q: '转换为 MLX 时应使用哪种量化方式？',
-            a: '在 16 GB 统一内存上运行 7B–8B 模型、在 24 GB 上运行 14B 模型时，建议从 4 位量化（<code>-q</code> 标志的默认值）开始。7B 模型此时约占 4 GB，可为 macOS 和其他应用留出空间。如果有 32 GB 或以上内存且需要更高输出质量，可考虑 8 位。',
+            a: '在 16 GB 统一内存上运行 7B–8B 模型、在 24 GB 上运行 14B 模型时，建议从 4 位量化（<code>-q</code> 标志的默认值）开始。7B 模型此时约占 4 GB，可为 macOS 和其他应用留出空间。如果有 32 GB 或以上内存且需要更高输出质量，可考虑 8 位（<code>-q --q-bits 8</code>）。',
           },
           {
             q: 'Ollama 现在能通过 MLX 运行模型吗？',
-            a: '可以。Ollama 0.19（2026 年 3 月 30 日）以预览版形式加入了 MLX 引擎，自 0.40 版（2026 年 9 月 25 日）起，受支持的模型架构会在 Apple Silicon 上自动通过 MLX 运行。这一过程在 Ollama 内部完成；Ollama 没有公布将其模型导出给 mlx-lm 的方法。',
+            a: '可以。2026 年 3 月 30 日公布的 Ollama 0.19 以预览版形式加入了 MLX 引擎，自 0.40 版（2026 年 9 月 25 日）起，受支持的模型架构会在 Apple Silicon 上自动通过 MLX 运行。这一过程在 Ollama 内部完成；Ollama 没有公布将其模型导出给 mlx-lm 的方法。',
           },
           {
             q: '如何将 safetensors 转换为 MLX？',
@@ -743,11 +748,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       relatedReading: {
         title: '相关指南',
         items: [
-          '[Apple Silicon上的Ollama + MLX](/zh/prompt-bites/ollama-mlx-apple-silicon)',
-          '[Mac上MLX vs Ollama vs llama.cpp](/zh/prompt-bites/mlx-vs-ollama-vs-llamacpp)',
+          '[Apple Silicon上的Ollama + MLX](/zh/prompt-bites/ollama-mlx-apple-silicon) -- Apple Silicon 上的 Ollama + MLX',
+          '[Mac上MLX vs Ollama vs llama.cpp](/zh/prompt-bites/mlx-vs-ollama-vs-llamacpp) -- Mac 上 MLX、Ollama、llama.cpp 对比',
           '[用 llama.cpp 将模型转换为 GGUF](/zh/prompt-bites/llama-cpp-gguf-conversion-guide)',
-          '[纯CPU最佳Ollama模型](/zh/prompt-bites/best-ollama-models-cpu-only)',
-          '[MacBook本地LLM最佳eGPU设置2026](/zh/prompt-bites/best-egpu-setup-for-macbook-local-llm-2026)',
+          '[纯CPU最佳Ollama模型](/zh/prompt-bites/best-ollama-models-cpu-only) -- 纯 CPU 运行的 Ollama 模型',
+          '[MacBook本地LLM最佳eGPU设置2026](/zh/prompt-bites/best-egpu-setup-for-macbook-local-llm-2026) -- MacBook 的 eGPU 设置',
         ],
       },
       sources: {
@@ -789,8 +794,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         question: 'Como você converte um modelo do Ollama para o formato MLX?',
         answer: 'Você não pode apontar o mlx-lm para um modelo do Ollama. Procure o mesmo modelo no Hugging Face: baixe uma versão MLX pré-convertida da organização mlx-community ou converta os pesos safetensors originais com mlx_lm.convert. Famílias populares como Llama 3, Qwen e Mistral já têm versões MLX lá.',
         bullets: [
-          'O mlx-lm não lê o armazenamento de modelos do Ollama, então comece pelo Hugging Face',
-          'Há modelos MLX pré-convertidos em huggingface.co/mlx-community para a maioria dos modelos populares',
+          'Você não pode converter modelos do Ollama diretamente — o formato do modelo é diferente',
+          'Modelos MLX pré-convertidos existem em huggingface.co/mlx-community para a maioria dos modelos populares',
           'Para converter você mesmo: execute mlx_lm.convert em pesos safetensors (arquivos GGUF não são aceitos)',
         ],
         updatedDate: '2026-12',
@@ -802,8 +807,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         isTldr: true,
         items: [
           'O mlx-lm não lê ~/.ollama/models',
-          'A organização mlx-community no Hugging Face tem versões MLX pré-convertidas de Llama 3, Qwen, Mistral, Phi, Gemma e muitos outros — verifique lá antes de converter',
-          'Se não existir versão pré-convertida, baixe os pesos SafeTensors originais do Hugging Face e execute mlx_lm.convert — a quantização é aplicada durante a conversão',
+          'A organização mlx-community no Hugging Face tem versões MLX pré-convertidas de Llama, Qwen, Mistral, Phi, Gemma, DeepSeek e muitos outros — verifique lá antes de converter',
+          'Se não existir versão pré-convertida, use o ID do repositório dos pesos SafeTensors originais no Hugging Face e execute mlx_lm.convert — adicione -q para quantizar durante a conversão',
+          'O Ollama guarda os modelos em seu próprio armazenamento em ~/.ollama/models — o mlx-lm não consegue lê-lo, mesmo que o Ollama 0.19 e posteriores executem alguns modelos via MLX',
         ],
       },
       identify: {
@@ -830,14 +836,14 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         codeLanguage: 'bash',
       },
       body2: {
-        title: 'Passo 2: converta safetensors para MLX (se não houver versão pré-convertida)',
+        title: 'Passo 2: converta o modelo você mesmo (se não houver versão pré-convertida)',
         content: [
-          'Se o modelo desejado não estiver na mlx-community, baixe os pesos SafeTensors originais do repositório do autor no Hugging Face (não da mlx-community) e execute o conversor. A flag <code>-q</code> aplica quantização de 4 bits durante a conversão:',
+          'Se o modelo desejado não estiver na mlx-community, use o ID do repositório em que o autor publica os pesos SafeTensors originais no Hugging Face (não o da mlx-community) e execute o conversor. A flag <code>-q</code> aplica quantização de 4 bits durante a conversão:',
           'O tempo de conversão depende do tamanho do modelo, da velocidade de download e do seu Mac. O resultado é um diretório com shards .safetensors e uma configuração de tokenizer compatível com MLX.',
-          'O conversor também aceita <code>--q-bits</code> (bits por peso, como 8), <code>--q-group-size</code> e <code>--q-mode</code> (<code>affine</code> por padrão; <code>mxfp4</code>, <code>nvfp4</code> e <code>mxfp8</code> também estão disponíveis). Execute <code>mlx_lm.convert --help</code> para listar todas as opções da sua versão instalada do <a href="https://github.com/ml-explore/mlx-lm" rel="noopener noreferrer" target="_blank" class="text-primary hover:underline">mlx-lm</a>.',
+          'O conversor também aceita <code>--q-bits</code> (bits por peso, como 8), <code>--q-group-size</code> e <code>--q-mode</code> (<code>affine</code> por padrão; <code>mxfp4</code>, <code>nvfp4</code> e <code>mxfp8</code> também estão disponíveis). Execute <code>mlx_lm.convert --help</code> para listar todas as opções da sua versão instalada do <a href="https://github.com/ml-explore/mlx-lm" rel="noopener noreferrer" target="_blank" class="text-primary hover:underline">mlx-lm</a>. Essas três só têm efeito junto com <code>-q</code>, por exemplo <code>-q --q-bits 8</code>.',
           '<code>--hf-path</code> aceita um ID de repositório do Hugging Face ou uma pasta local, então não é preciso baixar separadamente. A pasta de <code>--mlx-path</code> ainda não pode existir. Teste o resultado com <code>mlx_lm.generate --model ./converted-model --prompt &quot;Hello&quot;</code>.',
           'Uma cópia convertida continua sob a licença do modelo original. Leia o model card antes de usar e envie com <code>--upload-repo</code> somente se a licença permitir redistribuição. O mlx-lm também indica o <a href="https://huggingface.co/spaces/mlx-community/mlx-my-repo" rel="noopener noreferrer" target="_blank" class="text-primary hover:underline">Space mlx-my-repo</a>, que converte modelos do Hub no Hugging Face em vez de no seu Mac.',
-          'Essas opções correspondem ao mlx-lm 0.32.2.',
+          'Essas opções correspondem ao mlx-lm 0.32.2 (Python 3.11 ou superior).',
         ],
         codeBlock: 'pip install mlx-lm\nmlx_lm.convert --hf-path original-org/model-name --mlx-path ./converted-model -q',
         codeLanguage: 'bash',
@@ -846,7 +852,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Converter arquivos GGUF para MLX',
         content: [
           'O <code>mlx_lm.convert</code> lê pastas de modelos do Hugging Face com pesos safetensors, não arquivos GGUF. Se os pesos originais estiverem disponíveis, converta esses: um arquivo GGUF muitas vezes já está quantizado, e essa perda de qualidade permanece.',
-          'Para um modelo que só existe em GGUF, a ferramenta de terceiros <a href="https://pypi.org/project/gguf2mlx/" rel="noopener noreferrer" target="_blank" class="text-primary hover:underline">gguf2mlx</a> (Apache-2.0) converte as arquiteturas compatíveis em uma pasta que o mlx-lm consegue carregar, segundo o desenvolvedor. Ela não faz parte do mlx-lm, recusa algumas arquiteturas e o PromptQuorum não a testou. A saída padrão é FP16 ou BF16 sem quantização, então reserve espaço em disco.',
+          'Para um modelo que só existe em GGUF, a ferramenta de terceiros <a href="https://pypi.org/project/gguf2mlx/" rel="noopener noreferrer" target="_blank" class="text-primary hover:underline">gguf2mlx</a> (Apache-2.0) converte as arquiteturas compatíveis em uma pasta que o mlx-lm consegue carregar, segundo o desenvolvedor. Ela não faz parte do mlx-lm, recusa algumas arquiteturas e o PromptQuorum não a testou. O PyPI a classifica como beta. A saída padrão é FP16 ou BF16 sem quantização, então reserve espaço em disco.',
         ],
         codeBlock: 'pip install gguf2mlx\ngguf2mlx --input model.gguf --output ./mlx-model',
         codeLanguage: 'bash',
@@ -864,7 +870,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body3: {
         title: 'O backend MLX do Ollama não substitui a conversão',
         content: [
-          'O Ollama 0.19, lançado em 30 de março de 2026, adicionou um mecanismo baseado em MLX para Apple Silicon. <a href="https://ollama.com/blog/mlx" rel="noopener noreferrer" target="_blank" class="text-primary hover:underline">O anúncio do Ollama</a> o descreve como uma prévia para Macs com mais de 32 GB de memória unificada, lançada com o Qwen3.5-35B-A3B. Desde a <a href="https://github.com/ollama/ollama/releases/tag/v0.40.0" rel="noopener noreferrer" target="_blank" class="text-primary hover:underline">versão 0.40</a> (25 de setembro de 2026), as notas de versão do Ollama informam que as arquiteturas suportadas pelo runtime MLX rodam automaticamente em MLX no Apple Silicon.',
+          'O Ollama 0.19, anunciado em 30 de março de 2026, adicionou um mecanismo baseado em MLX para Apple Silicon. <a href="https://ollama.com/blog/mlx" rel="noopener noreferrer" target="_blank" class="text-primary hover:underline">O anúncio do Ollama</a> o descreve como uma prévia para Macs com mais de 32 GB de memória unificada, lançada com o Qwen3.5-35B-A3B. Desde a <a href="https://github.com/ollama/ollama/releases/tag/v0.40.0" rel="noopener noreferrer" target="_blank" class="text-primary hover:underline">versão 0.40</a> (25 de setembro de 2026), as notas de versão do Ollama informam que as arquiteturas suportadas pelo runtime MLX rodam automaticamente em MLX no Apple Silicon.',
           'O Ollama não documenta uma forma de exportar seus modelos armazenados para o mlx-lm. Para obter um modelo MLX para o mlx-lm, os passos acima continuam valendo: use um modelo pré-convertido da mlx-community ou converta você mesmo os pesos originais do Hugging Face.',
         ],
       },
@@ -878,19 +884,19 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'O mlx-lm aceita arquivos GGUF como entrada de conversão?',
-            a: 'Não. O mlx_lm.convert carrega pesos safetensors, então um repositório apenas com GGUF falha, normalmente com “No safetensors found”. Use os pesos safetensors originais do Hugging Face ou um conversor GGUF de terceiros, como descrito acima.',
+            a: 'Não. O mlx_lm.convert carrega pesos safetensors, então um repositório apenas com GGUF falha, com um erro de config.json ausente ou “No safetensors found”. Use os pesos safetensors originais do Hugging Face ou um conversor GGUF de terceiros, como descrito acima.',
           },
           {
             q: 'Quais modelos têm versões MLX pré-convertidas?',
-            a: 'A mlx-community cobre a maioria dos principais modelos: Llama, Qwen, Mistral, Phi, Gemma, DeepSeek V4.1 Flash e muitos fine-tunes. Versões quantizadas em 4 e 8 bits costumam estar disponíveis. Acesse huggingface.co/mlx-community e pesquise pelo nome da família.',
+            a: 'A mlx-community cobre a maioria das famílias de pesos abertos, incluindo lançamentos recentes como DeepSeek V4.1 Flash, além de Llama, Qwen, Mistral, Phi e Gemma. Versões quantizadas em 4 e 8 bits costumam estar disponíveis. Acesse huggingface.co/mlx-community e pesquise pelo nome da família.',
           },
           {
             q: 'Qual quantização devo usar ao converter para MLX?',
-            a: 'Para modelos de 7B a 8B com 16 GB de memória unificada e modelos de 14B com 24 GB, a quantização de 4 bits (o padrão com a flag <code>-q</code>) é um bom começo. Um modelo de 7B ocupa então cerca de 4 GB, o que deixa espaço para o macOS e outros aplicativos. Considere 8 bits com 32 GB ou mais se precisar de maior qualidade de saída.',
+            a: 'Para modelos de 7B a 8B com 16 GB de memória unificada e modelos de 14B com 24 GB, a quantização de 4 bits (o padrão com a flag <code>-q</code>) é um bom começo. Um modelo de 7B ocupa então cerca de 4 GB, o que deixa espaço para o macOS e outros aplicativos. Considere 8 bits (<code>-q --q-bits 8</code>) com 32 GB ou mais se precisar de maior qualidade de saída.',
           },
           {
             q: 'O Ollama já executa modelos via MLX?',
-            a: 'Sim. O Ollama 0.19 (30 de março de 2026) adicionou um mecanismo MLX como prévia e, desde a versão 0.40 (25 de setembro de 2026), as arquiteturas suportadas rodam automaticamente em MLX no Apple Silicon. Isso acontece dentro do Ollama; o Ollama não documenta a exportação de seus modelos para o mlx-lm.',
+            a: 'Sim. O Ollama 0.19, anunciado em 30 de março de 2026, adicionou um mecanismo MLX como prévia e, desde a versão 0.40 (25 de setembro de 2026), as arquiteturas suportadas rodam automaticamente em MLX no Apple Silicon. Isso acontece dentro do Ollama; o Ollama não documenta a exportação de seus modelos para o mlx-lm.',
           },
           {
             q: 'Como converto safetensors para MLX?',
@@ -901,11 +907,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       relatedReading: {
         title: 'Guias relacionados',
         items: [
-          '[Ollama + MLX no Apple Silicon](/pt/prompt-bites/ollama-mlx-apple-silicon)',
-          '[MLX vs Ollama vs llama.cpp no Mac](/pt/prompt-bites/mlx-vs-ollama-vs-llamacpp)',
+          '[Ollama + MLX no Apple Silicon](/pt/prompt-bites/ollama-mlx-apple-silicon) -- Ollama + MLX no Apple Silicon',
+          '[MLX vs Ollama vs llama.cpp no Mac](/pt/prompt-bites/mlx-vs-ollama-vs-llamacpp) -- MLX vs Ollama vs llama.cpp no Mac',
           '[Converter um modelo para GGUF com llama.cpp](/pt/prompt-bites/llama-cpp-gguf-conversion-guide)',
-          '[Melhores modelos Ollama somente para CPU](/pt/prompt-bites/best-ollama-models-cpu-only)',
-          '[Melhor configuração eGPU para MacBook LLM local 2026](/pt/prompt-bites/best-egpu-setup-for-macbook-local-llm-2026)',
+          '[Melhores modelos Ollama somente para CPU](/pt/prompt-bites/best-ollama-models-cpu-only) -- melhores modelos Ollama somente para CPU',
+          '[Melhor configuração eGPU para MacBook LLM local 2026](/pt/prompt-bites/best-egpu-setup-for-macbook-local-llm-2026) -- configuração de eGPU para MacBook',
         ],
       },
       sources: {
@@ -947,8 +953,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         question: '¿Cómo conviertes un modelo de Ollama a formato MLX?',
         answer: 'No puedes apuntar mlx-lm a un modelo de Ollama. Busca el mismo modelo en Hugging Face: descarga una versión MLX preconvertida de la organización mlx-community o convierte los pesos safetensors originales con mlx_lm.convert. Las familias populares como Llama 3, Qwen y Mistral ya tienen allí versiones MLX.',
         bullets: [
-          'mlx-lm no puede leer el almacén de modelos de Ollama, así que empieza en Hugging Face',
-          'Hay modelos MLX preconvertidos en huggingface.co/mlx-community para la mayoría de modelos populares',
+          'No puedes convertir modelos de Ollama directamente — el formato de modelo es diferente',
+          'Modelos MLX preconvertidos existen en huggingface.co/mlx-community para la mayoría de modelos populares',
           'Para convertir tú mismo: ejecuta mlx_lm.convert sobre pesos safetensors (no admite archivos GGUF)',
         ],
         updatedDate: '2026-12',
@@ -960,8 +966,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         isTldr: true,
         items: [
           'mlx-lm no lee ~/.ollama/models',
-          'La organización mlx-community en Hugging Face tiene versiones MLX preconvertidas de Llama 3, Qwen, Mistral, Phi, Gemma y muchos otros — compruébalo allí antes de convertir',
-          'Si no existe una versión preconvertida, descarga los pesos SafeTensors originales de Hugging Face y ejecuta mlx_lm.convert — la cuantización se aplica durante la conversión',
+          'La organización mlx-community en Hugging Face tiene versiones MLX preconvertidas de Llama, Qwen, Mistral, Phi, Gemma, DeepSeek y muchos otros — compruébalo allí antes de convertir',
+          'Si no existe una versión preconvertida, usa el identificador del repositorio de los pesos SafeTensors originales en Hugging Face y ejecuta mlx_lm.convert — añade -q para cuantizar durante la conversión',
+          'Ollama guarda los modelos en su propio almacenamiento en ~/.ollama/models — mlx-lm no puede leerlo, aunque Ollama 0.19 y posteriores ejecutan algunos modelos mediante MLX',
         ],
       },
       identify: {
@@ -988,14 +995,14 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         codeLanguage: 'bash',
       },
       body2: {
-        title: 'Paso 2: convierte safetensors a MLX (si no está preconvertido)',
+        title: 'Paso 2: convierte el modelo tú mismo (si no está preconvertido)',
         content: [
-          'Si el modelo que quieres no está en mlx-community, descarga los pesos SafeTensors originales del repositorio del autor en Hugging Face (no de mlx-community) y ejecuta el conversor. La opción <code>-q</code> aplica cuantización de 4 bits durante la conversión:',
+          'Si el modelo que quieres no está en mlx-community, usa el identificador del repositorio donde el autor publica los pesos SafeTensors originales en Hugging Face (no el de mlx-community) y ejecuta el conversor. La opción <code>-q</code> aplica cuantización de 4 bits durante la conversión:',
           'El tiempo de conversión depende del tamaño del modelo, la velocidad de descarga y tu Mac. El resultado es un directorio con fragmentos .safetensors y una configuración de tokenizer compatible con MLX.',
-          'El conversor también acepta <code>--q-bits</code> (bits por peso, por ejemplo 8), <code>--q-group-size</code> y <code>--q-mode</code> (<code>affine</code> por defecto; también están disponibles <code>mxfp4</code>, <code>nvfp4</code> y <code>mxfp8</code>). Ejecuta <code>mlx_lm.convert --help</code> para ver todas las opciones de tu versión instalada de <a href="https://github.com/ml-explore/mlx-lm" rel="noopener noreferrer" target="_blank" class="text-primary hover:underline">mlx-lm</a>.',
+          'El conversor también acepta <code>--q-bits</code> (bits por peso, por ejemplo 8), <code>--q-group-size</code> y <code>--q-mode</code> (<code>affine</code> por defecto; también están disponibles <code>mxfp4</code>, <code>nvfp4</code> y <code>mxfp8</code>). Ejecuta <code>mlx_lm.convert --help</code> para ver todas las opciones de tu versión instalada de <a href="https://github.com/ml-explore/mlx-lm" rel="noopener noreferrer" target="_blank" class="text-primary hover:underline">mlx-lm</a>. Estas tres solo tienen efecto junto con <code>-q</code>, por ejemplo <code>-q --q-bits 8</code>.',
           '<code>--hf-path</code> acepta un identificador de repositorio de Hugging Face o una carpeta local, así que no hace falta una descarga aparte. La carpeta de <code>--mlx-path</code> no debe existir todavía. Prueba el resultado con <code>mlx_lm.generate --model ./converted-model --prompt &quot;Hello&quot;</code>.',
           'Una copia convertida sigue bajo la licencia del modelo original. Lee la ficha del modelo antes de usarlo y súbelo con <code>--upload-repo</code> solo si la licencia permite redistribuirlo. mlx-lm también remite al <a href="https://huggingface.co/spaces/mlx-community/mlx-my-repo" rel="noopener noreferrer" target="_blank" class="text-primary hover:underline">Space mlx-my-repo</a>, que convierte modelos del Hub en Hugging Face en lugar de en tu Mac.',
-          'Estas opciones corresponden a mlx-lm 0.32.2.',
+          'Estas opciones corresponden a mlx-lm 0.32.2 (Python 3.11 o posterior).',
         ],
         codeBlock: 'pip install mlx-lm\nmlx_lm.convert --hf-path original-org/model-name --mlx-path ./converted-model -q',
         codeLanguage: 'bash',
@@ -1004,7 +1011,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Convertir archivos GGUF a MLX',
         content: [
           '<code>mlx_lm.convert</code> lee carpetas de modelos de Hugging Face con pesos safetensors, no archivos GGUF. Si los pesos originales están disponibles, convierte esos: un archivo GGUF suele estar ya cuantizado y esa pérdida de calidad se arrastra.',
-          'Para un modelo que solo existe en GGUF, la herramienta de terceros <a href="https://pypi.org/project/gguf2mlx/" rel="noopener noreferrer" target="_blank" class="text-primary hover:underline">gguf2mlx</a> (Apache-2.0) convierte las arquitecturas compatibles en una carpeta que mlx-lm puede cargar, según su desarrollador. No forma parte de mlx-lm, rechaza algunas arquitecturas y PromptQuorum no la ha probado. Su salida por defecto es FP16 o BF16 sin cuantizar, así que prevé espacio en disco.',
+          'Para un modelo que solo existe en GGUF, la herramienta de terceros <a href="https://pypi.org/project/gguf2mlx/" rel="noopener noreferrer" target="_blank" class="text-primary hover:underline">gguf2mlx</a> (Apache-2.0) convierte las arquitecturas compatibles en una carpeta que mlx-lm puede cargar, según su desarrollador. No forma parte de mlx-lm, rechaza algunas arquitecturas y PromptQuorum no la ha probado. PyPI la clasifica como beta. Su salida por defecto es FP16 o BF16 sin cuantizar, así que prevé espacio en disco.',
         ],
         codeBlock: 'pip install gguf2mlx\ngguf2mlx --input model.gguf --output ./mlx-model',
         codeLanguage: 'bash',
@@ -1022,7 +1029,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body3: {
         title: 'El backend MLX de Ollama no sustituye la conversión',
         content: [
-          'Ollama 0.19, publicado el 30 de marzo de 2026, añadió un motor basado en MLX para Apple Silicon. <a href="https://ollama.com/blog/mlx" rel="noopener noreferrer" target="_blank" class="text-primary hover:underline">El anuncio de Ollama</a> lo describe como una versión preliminar para Mac con más de 32 GB de memoria unificada, lanzada con Qwen3.5-35B-A3B. Desde la <a href="https://github.com/ollama/ollama/releases/tag/v0.40.0" rel="noopener noreferrer" target="_blank" class="text-primary hover:underline">versión 0.40</a> (25 de septiembre de 2026), las notas de la versión de Ollama indican que las arquitecturas compatibles con el runtime MLX se ejecutan automáticamente con MLX en Apple Silicon.',
+          'Ollama 0.19, anunciado el 30 de marzo de 2026, añadió un motor basado en MLX para Apple Silicon. <a href="https://ollama.com/blog/mlx" rel="noopener noreferrer" target="_blank" class="text-primary hover:underline">El anuncio de Ollama</a> lo describe como una versión preliminar para Mac con más de 32 GB de memoria unificada, lanzada con Qwen3.5-35B-A3B. Desde la <a href="https://github.com/ollama/ollama/releases/tag/v0.40.0" rel="noopener noreferrer" target="_blank" class="text-primary hover:underline">versión 0.40</a> (25 de septiembre de 2026), las notas de la versión de Ollama indican que las arquitecturas compatibles con el runtime MLX se ejecutan automáticamente con MLX en Apple Silicon.',
           'Ollama no documenta una forma de exportar sus modelos almacenados a mlx-lm. Para obtener un modelo MLX para mlx-lm, los pasos anteriores siguen siendo válidos: usa un modelo preconvertido de mlx-community o convierte tú mismo los pesos originales de Hugging Face.',
         ],
       },
@@ -1036,19 +1043,19 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '¿Admite mlx-lm archivos GGUF como entrada de conversión?',
-            a: 'No. mlx_lm.convert carga pesos safetensors, por lo que un repositorio que solo tiene GGUF falla, normalmente con «No safetensors found». Usa los pesos safetensors originales de Hugging Face o un conversor de GGUF de terceros, como se describe arriba.',
+            a: 'No. mlx_lm.convert carga pesos safetensors, por lo que un repositorio que solo tiene GGUF falla, con un error por falta de config.json o «No safetensors found». Usa los pesos safetensors originales de Hugging Face o un conversor de GGUF de terceros, como se describe arriba.',
           },
           {
             q: '¿Qué modelos tienen versiones MLX preconvertidas?',
-            a: 'mlx-community cubre la mayoría de los modelos principales: Llama, Qwen, Mistral, Phi, Gemma, DeepSeek V4.1 Flash y muchos fine-tunes. Suelen estar disponibles versiones cuantizadas de 4 y 8 bits. Visita huggingface.co/mlx-community y busca por nombre de familia.',
+            a: 'mlx-community cubre la mayoría de las familias de pesos abiertos, incluidos lanzamientos recientes como DeepSeek V4.1 Flash, además de Llama, Qwen, Mistral, Phi y Gemma. Suelen estar disponibles versiones cuantizadas de 4 y 8 bits. Visita huggingface.co/mlx-community y busca por nombre de familia.',
           },
           {
             q: '¿Qué cuantización debo usar al convertir a MLX?',
-            a: 'Para modelos de 7B a 8B con 16 GB de memoria unificada y modelos de 14B con 24 GB, la cuantización de 4 bits (el valor por defecto con la opción <code>-q</code>) es un buen punto de partida. Un modelo de 7B ocupa entonces unos 4 GB, lo que deja sitio para macOS y otras aplicaciones. Plantéate 8 bits con 32 GB o más si necesitas mayor calidad de salida.',
+            a: 'Para modelos de 7B a 8B con 16 GB de memoria unificada y modelos de 14B con 24 GB, la cuantización de 4 bits (el valor por defecto con la opción <code>-q</code>) es un buen punto de partida. Un modelo de 7B ocupa entonces unos 4 GB, lo que deja sitio para macOS y otras aplicaciones. Plantéate 8 bits (<code>-q --q-bits 8</code>) con 32 GB o más si necesitas mayor calidad de salida.',
           },
           {
             q: '¿Ejecuta ya Ollama modelos mediante MLX?',
-            a: 'Sí. Ollama 0.19 (30 de marzo de 2026) añadió un motor MLX como versión preliminar y, desde la versión 0.40 (25 de septiembre de 2026), las arquitecturas compatibles se ejecutan automáticamente con MLX en Apple Silicon. Esto ocurre dentro de Ollama; Ollama no documenta la exportación de sus modelos a mlx-lm.',
+            a: 'Sí. Ollama 0.19, anunciado el 30 de marzo de 2026, añadió un motor MLX como versión preliminar y, desde la versión 0.40 (25 de septiembre de 2026), las arquitecturas compatibles se ejecutan automáticamente con MLX en Apple Silicon. Esto ocurre dentro de Ollama; Ollama no documenta la exportación de sus modelos a mlx-lm.',
           },
           {
             q: '¿Cómo convierto safetensors a MLX?',
@@ -1059,11 +1066,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       relatedReading: {
         title: 'Guías relacionadas',
         items: [
-          '[Ollama + MLX en Apple Silicon](/es/prompt-bites/ollama-mlx-apple-silicon)',
-          '[MLX vs Ollama vs llama.cpp en Mac](/es/prompt-bites/mlx-vs-ollama-vs-llamacpp)',
+          '[Ollama + MLX en Apple Silicon](/es/prompt-bites/ollama-mlx-apple-silicon) -- Ollama + MLX en Apple Silicon',
+          '[MLX vs Ollama vs llama.cpp en Mac](/es/prompt-bites/mlx-vs-ollama-vs-llamacpp) -- MLX vs Ollama vs llama.cpp en Mac',
           '[Convertir un modelo a GGUF con llama.cpp](/es/prompt-bites/llama-cpp-gguf-conversion-guide)',
-          '[Mejores modelos Ollama solo para CPU](/es/prompt-bites/best-ollama-models-cpu-only)',
-          '[Mejor configuración eGPU para MacBook LLM local 2026](/es/prompt-bites/best-egpu-setup-for-macbook-local-llm-2026)',
+          '[Mejores modelos Ollama solo para CPU](/es/prompt-bites/best-ollama-models-cpu-only) -- mejores modelos Ollama solo para CPU',
+          '[Mejor configuración eGPU para MacBook LLM local 2026](/es/prompt-bites/best-egpu-setup-for-macbook-local-llm-2026) -- configuración de eGPU para MacBook',
         ],
       },
       sources: {
@@ -1105,7 +1112,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         question: 'كيف تحوّل نموذج Ollama إلى صيغة MLX؟',
         answer: 'لا يمكنك توجيه mlx-lm إلى نموذج Ollama. ابحث بدلًا من ذلك عن النموذج نفسه على Hugging Face: نزّل نسخة MLX محوَّلة مسبقًا من منظمة mlx-community، أو حوّل أوزان safetensors الأصلية بالأمر mlx_lm.convert. وللعائلات الشائعة مثل Llama 3 وQwen وMistral نسخ MLX هناك بالفعل.',
         bullets: [
-          'لا يقرأ mlx-lm مخزن نماذج Ollama، لذا ابدأ من Hugging Face',
+          'لا يمكن تحويل نماذج Ollama مباشرةً — صيغة النموذج مختلفة',
           'نماذج MLX محوَّلة مسبقًا متوفرة على huggingface.co/mlx-community لمعظم النماذج الشائعة',
           'للتحويل بنفسك: نفّذ mlx_lm.convert على أوزان safetensors (لا يقبل ملفات GGUF)',
         ],
@@ -1118,8 +1125,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         isTldr: true,
         items: [
           'لا يقرأ mlx-lm المجلد ~/.ollama/models',
-          'تضم منظمة mlx-community على Hugging Face نسخ MLX محوَّلة مسبقًا من Llama 3 وQwen وMistral وPhi وGemma وغيرها كثير — تحقق منها أولًا قبل التحويل',
-          'إذا لم توجد نسخة محوَّلة مسبقًا، نزّل أوزان SafeTensors الأصلية من Hugging Face ثم نفّذ mlx_lm.convert — يُطبَّق التكميم أثناء التحويل',
+          'تضم منظمة mlx-community على Hugging Face نسخ MLX محوَّلة مسبقًا من Llama وQwen وMistral وPhi وGemma وDeepSeek وغيرها — تحقق منها أولًا قبل التحويل',
+          'إذا لم توجد نسخة محوَّلة مسبقًا، استخدم معرّف مستودع أوزان SafeTensors الأصلية على Hugging Face ثم نفّذ mlx_lm.convert — أضف -q للتكميم أثناء التحويل',
+          'يحتفظ Ollama بالنماذج في مخزنه الخاص ضمن ~/.ollama/models — ولا يستطيع mlx-lm قراءته، رغم أن Ollama 0.19 وما بعده يشغّلان بعض النماذج عبر MLX',
         ],
       },
       identify: {
@@ -1146,14 +1154,14 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         codeLanguage: 'bash',
       },
       body2: {
-        title: 'الخطوة 2: حوّل safetensors إلى MLX (إذا لم تكن هناك نسخة محوَّلة)',
+        title: 'الخطوة 2: حوّل النموذج بنفسك (إذا لم يكن محوَّلًا مسبقًا)',
         content: [
-          'إذا لم يكن النموذج الذي تريده في mlx-community، فنزّل أوزان SafeTensors الأصلية من مستودع مؤلف النموذج على Hugging Face (وليس من mlx-community) ثم شغّل المحوّل. يطبّق الخيار <code>-q</code> تكميم 4 بت أثناء التحويل:',
+          'إذا لم يكن النموذج الذي تريده في mlx-community، فاستخدم معرّف المستودع الذي ينشر فيه مؤلف النموذج أوزان SafeTensors الأصلية على Hugging Face (وليس mlx-community) ثم شغّل المحوّل. يطبّق الخيار <code>-q</code> تكميم 4 بت أثناء التحويل:',
           'تعتمد مدة التحويل على حجم النموذج وسرعة التنزيل وجهازك. والناتج مجلد يحتوي على أجزاء .safetensors وإعدادات tokenizer متوافقة مع MLX.',
-          'يقبل المحوّل أيضًا <code>--q-bits</code> (عدد البتات لكل وزن، مثل 8) و<code>--q-group-size</code> و<code>--q-mode</code> (الافتراضي <code>affine</code>؛ وتتوفر أيضًا <code>mxfp4</code> و<code>nvfp4</code> و<code>mxfp8</code>). نفّذ <code>mlx_lm.convert --help</code> لعرض جميع الخيارات في إصدارك المثبّت من <a href="https://github.com/ml-explore/mlx-lm" rel="noopener noreferrer" target="_blank" class="text-primary hover:underline">mlx-lm</a>.',
+          'يقبل المحوّل أيضًا <code>--q-bits</code> (عدد البتات لكل وزن، مثل 8) و<code>--q-group-size</code> و<code>--q-mode</code> (الافتراضي <code>affine</code>؛ وتتوفر أيضًا <code>mxfp4</code> و<code>nvfp4</code> و<code>mxfp8</code>). نفّذ <code>mlx_lm.convert --help</code> لعرض جميع الخيارات في إصدارك المثبّت من <a href="https://github.com/ml-explore/mlx-lm" rel="noopener noreferrer" target="_blank" class="text-primary hover:underline">mlx-lm</a>. لا تعمل هذه الخيارات الثلاثة إلا مع <code>-q</code>، مثل <code>-q --q-bits 8</code>.',
           'يقبل الخيار <code>--hf-path</code> معرّف مستودع على Hugging Face أو مجلدًا محليًا، فلا حاجة إلى تنزيل منفصل. ويجب ألا يكون مجلد <code>--mlx-path</code> موجودًا مسبقًا. اختبر النتيجة بالأمر <code>mlx_lm.generate --model ./converted-model --prompt &quot;Hello&quot;</code>.',
           'تبقى النسخة المحوَّلة خاضعة لترخيص النموذج الأصلي. اقرأ بطاقة النموذج قبل استخدامه، ولا ترفعه بالخيار <code>--upload-repo</code> إلا إذا كان الترخيص يسمح بإعادة التوزيع. ويشير mlx-lm أيضًا إلى <a href="https://huggingface.co/spaces/mlx-community/mlx-my-repo" rel="noopener noreferrer" target="_blank" class="text-primary hover:underline">مساحة mlx-my-repo</a> التي تحوّل نماذج Hub على Hugging Face بدلًا من جهازك.',
-          'تتوافق هذه الخيارات مع mlx-lm 0.32.2.',
+          'تتوافق هذه الخيارات مع mlx-lm 0.32.2 (يتطلب Python 3.11 أو أحدث).',
         ],
         codeBlock: 'pip install mlx-lm\nmlx_lm.convert --hf-path original-org/model-name --mlx-path ./converted-model -q',
         codeLanguage: 'bash',
@@ -1162,7 +1170,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'تحويل ملفات GGUF إلى MLX',
         content: [
           'يقرأ الأمر <code>mlx_lm.convert</code> مجلدات نماذج Hugging Face التي تحتوي على أوزان safetensors، لا ملفات GGUF. إذا كانت الأوزان الأصلية متاحة فحوّلها هي: فملف GGUF يكون غالبًا مكمَّمًا مسبقًا، ويبقى فقدان الجودة هذا بعد التحويل.',
-          'للنموذج المتوفر بصيغة GGUF فقط، تحوّل أداة الطرف الثالث <a href="https://pypi.org/project/gguf2mlx/" rel="noopener noreferrer" target="_blank" class="text-primary hover:underline">gguf2mlx</a> (ترخيص Apache-2.0) البنى المدعومة إلى مجلد يستطيع mlx-lm تحميله، وفقًا لمطوّرها. وهي ليست جزءًا من mlx-lm، وترفض بعض البنى، ولم يختبرها PromptQuorum. ومخرجها الافتراضي FP16 أو BF16 غير مكمَّم، فخصّص مساحة كافية على القرص.',
+          'للنموذج المتوفر بصيغة GGUF فقط، تحوّل أداة الطرف الثالث <a href="https://pypi.org/project/gguf2mlx/" rel="noopener noreferrer" target="_blank" class="text-primary hover:underline">gguf2mlx</a> (ترخيص Apache-2.0) البنى المدعومة إلى مجلد يستطيع mlx-lm تحميله، وفقًا لمطوّرها. وهي ليست جزءًا من mlx-lm، وترفض بعض البنى، ولم يختبرها PromptQuorum. وهي مصنّفة على PyPI كإصدار تجريبي (Beta). ومخرجها الافتراضي FP16 أو BF16 غير مكمَّم، فخصّص مساحة كافية على القرص.',
         ],
         codeBlock: 'pip install gguf2mlx\ngguf2mlx --input model.gguf --output ./mlx-model',
         codeLanguage: 'bash',
@@ -1180,7 +1188,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body3: {
         title: 'واجهة MLX في Ollama لا تغني عن التحويل',
         content: [
-          'أضاف Ollama 0.19، الصادر في 30 مارس 2026، محركًا مبنيًا على MLX لأجهزة Apple Silicon. ويصفه <a href="https://ollama.com/blog/mlx" rel="noopener noreferrer" target="_blank" class="text-primary hover:underline">إعلان Ollama</a> بأنه معاينة لأجهزة Mac ذات ذاكرة موحّدة تتجاوز 32 GB، وأُطلق مع Qwen3.5-35B-A3B. ومنذ <a href="https://github.com/ollama/ollama/releases/tag/v0.40.0" rel="noopener noreferrer" target="_blank" class="text-primary hover:underline">الإصدار 0.40</a> (25 سبتمبر 2026)، تذكر ملاحظات إصدار Ollama أن بنى النماذج التي يدعمها وقت تشغيل MLX تعمل تلقائيًا عبر MLX على Apple Silicon.',
+          'أضاف Ollama 0.19، المعلن عنه في 30 مارس 2026، محركًا مبنيًا على MLX لأجهزة Apple Silicon. ويصفه <a href="https://ollama.com/blog/mlx" rel="noopener noreferrer" target="_blank" class="text-primary hover:underline">إعلان Ollama</a> بأنه معاينة لأجهزة Mac ذات ذاكرة موحّدة تتجاوز 32 GB، وأُطلق مع Qwen3.5-35B-A3B. ومنذ <a href="https://github.com/ollama/ollama/releases/tag/v0.40.0" rel="noopener noreferrer" target="_blank" class="text-primary hover:underline">الإصدار 0.40</a> (25 سبتمبر 2026)، تذكر ملاحظات إصدار Ollama أن بنى النماذج التي يدعمها وقت تشغيل MLX تعمل تلقائيًا عبر MLX على Apple Silicon.',
           'لا يوثّق Ollama طريقةً لتصدير نماذجه المخزّنة إلى mlx-lm. وللحصول على نموذج MLX يعمل مع mlx-lm تبقى الخطوات أعلاه سارية: استخدم نموذجًا محوَّلًا مسبقًا من mlx-community أو حوّل أوزان Hugging Face الأصلية بنفسك.',
         ],
       },
@@ -1194,19 +1202,19 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'هل يدعم mlx-lm ملفات GGUF كمدخل للتحويل؟',
-            a: 'لا. يحمّل mlx_lm.convert أوزان safetensors، لذا يفشل مع مستودع لا يحتوي إلا على GGUF، وغالبًا برسالة "No safetensors found". استخدم أوزان safetensors الأصلية من Hugging Face أو محوّل GGUF من طرف ثالث كما هو موضح أعلاه.',
+            a: 'لا. يحمّل mlx_lm.convert أوزان safetensors، لذا يفشل مع مستودع لا يحتوي إلا على GGUF، بخطأ يفيد بغياب config.json أو برسالة "No safetensors found". استخدم أوزان safetensors الأصلية من Hugging Face أو محوّل GGUF من طرف ثالث كما هو موضح أعلاه.',
           },
           {
             q: 'ما النماذج التي لها نسخ MLX محوَّلة مسبقًا؟',
-            a: 'تغطي mlx-community معظم النماذج الرئيسية: Llama وQwen وMistral وPhi وGemma وDeepSeek V4.1 Flash، والعديد من النسخ المضبوطة (fine-tunes). تتوفر عادةً نسخ مُكمَّمة بـ 4 و8 بت. زر huggingface.co/mlx-community وابحث باسم العائلة.',
+            a: 'تغطي mlx-community معظم عائلات النماذج مفتوحة الأوزان، بما فيها إصدارات حديثة مثل DeepSeek V4.1 Flash، إضافةً إلى Llama وQwen وMistral وPhi وGemma. تتوفر عادةً نسخ مُكمَّمة بـ 4 و8 بت. زر huggingface.co/mlx-community وابحث باسم العائلة.',
           },
           {
             q: 'ما مستوى التكميم المناسب عند التحويل إلى MLX؟',
-            a: 'لنماذج 7B–8B على ذاكرة موحّدة 16 GB ونماذج 14B على 24 GB، يُعد تكميم 4 بت (الافتراضي مع الخيار <code>-q</code>) بداية مناسبة. يشغل نموذج 7B عندئذ نحو 4 GB، فتبقى مساحة لنظام macOS والتطبيقات الأخرى. وفكّر في 8 بت مع 32 GB أو أكثر إذا احتجت إلى جودة إخراج أعلى.',
+            a: 'لنماذج 7B–8B على ذاكرة موحّدة 16 GB ونماذج 14B على 24 GB، يُعد تكميم 4 بت (الافتراضي مع الخيار <code>-q</code>) بداية مناسبة. يشغل نموذج 7B عندئذ نحو 4 GB، فتبقى مساحة لنظام macOS والتطبيقات الأخرى. وفكّر في 8 بت (<code>-q --q-bits 8</code>) مع 32 GB أو أكثر إذا احتجت إلى جودة إخراج أعلى.',
           },
           {
             q: 'هل يشغّل Ollama النماذج عبر MLX الآن؟',
-            a: 'نعم. أضاف Ollama 0.19 (30 مارس 2026) محرك MLX كمعاينة، ومنذ الإصدار 0.40 (25 سبتمبر 2026) تعمل البنى المدعومة تلقائيًا عبر MLX على Apple Silicon. يحدث ذلك داخل Ollama؛ ولا يوثّق Ollama تصدير نماذجه لاستخدامها مع mlx-lm.',
+            a: 'نعم. أضاف Ollama 0.19، المعلن عنه في 30 مارس 2026، محرك MLX كمعاينة، ومنذ الإصدار 0.40 (25 سبتمبر 2026) تعمل البنى المدعومة تلقائيًا عبر MLX على Apple Silicon. يحدث ذلك داخل Ollama؛ ولا يوثّق Ollama تصدير نماذجه لاستخدامها مع mlx-lm.',
           },
           {
             q: 'كيف أحوّل safetensors إلى MLX؟',
@@ -1217,11 +1225,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       relatedReading: {
         title: 'أدلة ذات صلة',
         items: [
-          '[Ollama + MLX على Apple Silicon](/ar/prompt-bites/ollama-mlx-apple-silicon)',
-          '[MLX مقابل Ollama مقابل llama.cpp على Mac](/ar/prompt-bites/mlx-vs-ollama-vs-llamacpp)',
+          '[Ollama + MLX على Apple Silicon](/ar/prompt-bites/ollama-mlx-apple-silicon) -- Ollama + MLX على Apple Silicon',
+          '[MLX مقابل Ollama مقابل llama.cpp على Mac](/ar/prompt-bites/mlx-vs-ollama-vs-llamacpp) -- مقارنة MLX وOllama وllama.cpp على Mac',
           '[تحويل نموذج إلى GGUF باستخدام llama.cpp](/ar/prompt-bites/llama-cpp-gguf-conversion-guide)',
-          '[أفضل نماذج Ollama لـCPU فقط](/ar/prompt-bites/best-ollama-models-cpu-only)',
-          '[أفضل إعداد eGPU لـMacBook LLM محلي 2026](/ar/prompt-bites/best-egpu-setup-for-macbook-local-llm-2026)',
+          '[أفضل نماذج Ollama لـCPU فقط](/ar/prompt-bites/best-ollama-models-cpu-only) -- نماذج Ollama للتشغيل على CPU فقط',
+          '[أفضل إعداد eGPU لـMacBook LLM محلي 2026](/ar/prompt-bites/best-egpu-setup-for-macbook-local-llm-2026) -- إعداد eGPU لأجهزة MacBook',
         ],
       },
       sources: {
@@ -1263,7 +1271,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         question: 'Ollama 모델을 MLX 형식으로 어떻게 변환합니까?',
         answer: 'mlx-lm이 Ollama 모델을 직접 읽게 할 수는 없습니다. 대신 Hugging Face에서 같은 모델을 찾으십시오. mlx-community 조직의 사전 변환 MLX 버전을 내려받거나 원본 safetensors 가중치를 mlx_lm.convert로 변환하면 됩니다. Llama 3, Qwen, Mistral 같은 인기 계열은 이미 MLX 버전이 있습니다.',
         bullets: [
-          'mlx-lm은 Ollama의 모델 저장소를 읽지 못하므로 Hugging Face에서 시작하십시오',
+          'Ollama 모델은 직접 변환할 수 없습니다 — 모델 형식이 다릅니다',
           '사전 변환된 MLX 모델이 대부분의 인기 모델에 대해 huggingface.co/mlx-community에 존재합니다',
           '직접 변환하려면: safetensors 가중치에 mlx_lm.convert를 실행하십시오(GGUF 파일은 받지 않습니다)',
         ],
@@ -1296,8 +1304,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         isTldr: true,
         items: [
           'mlx-lm은 ~/.ollama/models를 못 읽습니다',
-          'Hugging Face의 mlx-community 조직에는 Llama 3, Qwen, Mistral, Phi, Gemma 등 많은 모델의 사전 변환된 MLX 버전이 있습니다 — 변환하기 전에 먼저 확인하십시오',
-          '사전 변환된 버전이 없다면 Hugging Face에서 원본 SafeTensors 가중치를 다운로드한 후 mlx_lm.convert를 실행하십시오 — 양자화는 변환 중에 적용됩니다',
+          'Hugging Face의 mlx-community 조직에는 Llama, Qwen, Mistral, Phi, Gemma, DeepSeek 등 많은 모델의 사전 변환된 MLX 버전이 있습니다 — 변환하기 전에 먼저 확인하십시오',
+          '사전 변환된 버전이 없다면 Hugging Face에 있는 원본 SafeTensors 가중치의 저장소 ID를 지정해 mlx_lm.convert를 실행하십시오 — -q를 붙이면 변환 중에 양자화됩니다',
+          'Ollama는 모델을 자체 저장소(~/.ollama/models)에 보관하며 mlx-lm은 이를 읽을 수 없습니다. Ollama 0.19 이후 버전이 일부 모델을 MLX로 실행할 수 있어도 마찬가지입니다',
         ],
       },
       identify: {
@@ -1324,14 +1333,14 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         codeLanguage: 'bash',
       },
       body2: {
-        title: '2단계: safetensors를 MLX로 변환하기 (사전 변환본이 없는 경우)',
+        title: '2단계: 직접 모델 변환 (사전 변환본이 없는 경우)',
         content: [
-          '원하는 모델이 mlx-community에 없다면, 모델 작성자의 Hugging Face 저장소(mlx-community가 아님)에서 원본 SafeTensors 가중치를 다운로드한 후 변환기를 실행하십시오. <code>-q</code> 플래그는 변환 중 4비트 양자화를 적용합니다:',
+          '원하는 모델이 mlx-community에 없다면, 모델 작성자가 원본 SafeTensors 가중치를 올린 Hugging Face 저장소(mlx-community가 아님)의 저장소 ID를 지정해 변환기를 실행하십시오. <code>-q</code> 플래그는 변환 중 4비트 양자화를 적용합니다:',
           '변환 시간은 모델 크기, 다운로드 속도, Mac 사양에 따라 달라집니다. 결과물은 .safetensors 샤드와 MLX 호환 토크나이저 설정이 담긴 디렉터리입니다.',
-          '변환기는 <code>--q-bits</code>(가중치당 비트 수, 예: 8), <code>--q-group-size</code>, <code>--q-mode</code>(기본값은 <code>affine</code>이며 <code>mxfp4</code>, <code>nvfp4</code>, <code>mxfp8</code>도 사용 가능)도 지원합니다. 설치된 <a href="https://github.com/ml-explore/mlx-lm" rel="noopener noreferrer" target="_blank" class="text-primary hover:underline">mlx-lm</a> 버전의 모든 옵션은 <code>mlx_lm.convert --help</code>로 확인하십시오.',
+          '변환기는 <code>--q-bits</code>(가중치당 비트 수, 예: 8), <code>--q-group-size</code>, <code>--q-mode</code>(기본값은 <code>affine</code>이며 <code>mxfp4</code>, <code>nvfp4</code>, <code>mxfp8</code>도 사용 가능)도 지원합니다. 설치된 <a href="https://github.com/ml-explore/mlx-lm" rel="noopener noreferrer" target="_blank" class="text-primary hover:underline">mlx-lm</a> 버전의 모든 옵션은 <code>mlx_lm.convert --help</code>로 확인하십시오. 이 세 옵션은 <code>-q</code>와 함께 써야 적용됩니다. 예: <code>-q --q-bits 8</code>.',
           '<code>--hf-path</code>에는 Hugging Face 저장소 ID나 로컬 폴더를 지정할 수 있으므로 따로 내려받을 필요가 없습니다. <code>--mlx-path</code> 폴더는 아직 없어야 합니다. <code>mlx_lm.generate --model ./converted-model --prompt &quot;Hello&quot;</code>로 결과를 확인하십시오.',
           '변환한 사본에도 원본 모델의 라이선스가 적용됩니다. 사용 전에 모델 카드를 읽고, 라이선스가 재배포를 허용하는 경우에만 <code>--upload-repo</code>로 업로드하십시오. mlx-lm은 <a href="https://huggingface.co/spaces/mlx-community/mlx-my-repo" rel="noopener noreferrer" target="_blank" class="text-primary hover:underline">mlx-my-repo Space</a>도 안내하는데, 이곳은 Mac이 아니라 Hugging Face에서 Hub 모델을 변환합니다.',
-          '이 옵션들은 mlx-lm 0.32.2 기준입니다.',
+          '이 옵션들은 mlx-lm 0.32.2 기준입니다(Python 3.11 이상).',
         ],
         codeBlock: 'pip install mlx-lm\nmlx_lm.convert --hf-path original-org/model-name --mlx-path ./converted-model -q',
         codeLanguage: 'bash',
@@ -1340,7 +1349,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'GGUF 파일을 MLX로 변환하기',
         content: [
           '<code>mlx_lm.convert</code>는 safetensors 가중치가 있는 Hugging Face 모델 폴더를 읽으며 GGUF 파일은 읽지 않습니다. 원본 가중치를 구할 수 있으면 그것을 변환하십시오. GGUF 파일은 이미 양자화된 경우가 많고, 그 품질 손실이 그대로 남습니다.',
-          'GGUF로만 존재하는 모델에는 서드파티 도구 <a href="https://pypi.org/project/gguf2mlx/" rel="noopener noreferrer" target="_blank" class="text-primary hover:underline">gguf2mlx</a>(Apache-2.0)가 있습니다. 개발자에 따르면 지원 아키텍처를 mlx-lm이 불러올 수 있는 폴더로 변환합니다. mlx-lm의 일부가 아니며 일부 아키텍처는 거부하고, PromptQuorum은 테스트하지 않았습니다. 기본 출력은 양자화하지 않은 FP16 또는 BF16이므로 디스크 공간을 확보하십시오.',
+          'GGUF로만 존재하는 모델에는 서드파티 도구 <a href="https://pypi.org/project/gguf2mlx/" rel="noopener noreferrer" target="_blank" class="text-primary hover:underline">gguf2mlx</a>(Apache-2.0)가 있습니다. 개발자에 따르면 지원 아키텍처를 mlx-lm이 불러올 수 있는 폴더로 변환합니다. mlx-lm의 일부가 아니며 일부 아키텍처는 거부하고, PromptQuorum은 테스트하지 않았습니다. PyPI에는 베타로 표시되어 있습니다. 기본 출력은 양자화하지 않은 FP16 또는 BF16이므로 디스크 공간을 확보하십시오.',
         ],
         codeBlock: 'pip install gguf2mlx\ngguf2mlx --input model.gguf --output ./mlx-model',
         codeLanguage: 'bash',
@@ -1358,7 +1367,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body3: {
         title: 'Ollama의 MLX 백엔드는 변환을 대체하지 않습니다',
         content: [
-          '2026년 3월 30일에 출시된 Ollama 0.19는 Apple Silicon용 MLX 기반 엔진을 추가했습니다. <a href="https://ollama.com/blog/mlx" rel="noopener noreferrer" target="_blank" class="text-primary hover:underline">Ollama 공지</a>는 이를 통합 메모리 32 GB 초과 Mac을 위한 프리뷰로 설명하며, Qwen3.5-35B-A3B로 시작되었습니다. Ollama 릴리스 노트에 따르면 <a href="https://github.com/ollama/ollama/releases/tag/v0.40.0" rel="noopener noreferrer" target="_blank" class="text-primary hover:underline">0.40 버전</a>(2026년 9월 25일)부터는 MLX 런타임이 지원하는 모델 아키텍처가 Apple Silicon에서 자동으로 MLX로 실행됩니다.',
+          '2026년 3월 30일에 발표된 Ollama 0.19는 Apple Silicon용 MLX 기반 엔진을 추가했습니다. <a href="https://ollama.com/blog/mlx" rel="noopener noreferrer" target="_blank" class="text-primary hover:underline">Ollama 공지</a>는 이를 통합 메모리 32 GB 초과 Mac을 위한 프리뷰로 설명하며, Qwen3.5-35B-A3B로 시작되었습니다. Ollama 릴리스 노트에 따르면 <a href="https://github.com/ollama/ollama/releases/tag/v0.40.0" rel="noopener noreferrer" target="_blank" class="text-primary hover:underline">0.40 버전</a>(2026년 9월 25일)부터는 MLX 런타임이 지원하는 모델 아키텍처가 Apple Silicon에서 자동으로 MLX로 실행됩니다.',
           'Ollama는 저장된 모델을 mlx-lm용으로 내보내는 방법을 문서화하지 않았습니다. mlx-lm에서 사용할 MLX 모델이 필요하다면 위 단계가 그대로 적용됩니다. mlx-community의 사전 변환 모델을 사용하거나 원본 Hugging Face 가중치를 직접 변환하십시오.',
         ],
       },
@@ -1372,19 +1381,19 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'mlx-lm은 GGUF 파일을 변환 입력으로 지원합니까?',
-            a: '아니요. mlx_lm.convert는 safetensors 가중치를 불러오므로 GGUF만 있는 저장소에서는 실패하며, 보통 "No safetensors found"가 표시됩니다. Hugging Face의 원본 safetensors 가중치를 사용하거나 위에서 설명한 서드파티 GGUF 변환 도구를 사용하십시오.',
+            a: '아니요. mlx_lm.convert는 safetensors 가중치를 불러오므로 GGUF만 있는 저장소에서는 실패하며, config.json이 없다는 오류나 "No safetensors found"가 표시됩니다. Hugging Face의 원본 safetensors 가중치를 사용하거나 위에서 설명한 서드파티 GGUF 변환 도구를 사용하십시오.',
           },
           {
             q: '어떤 모델에 사전 변환된 MLX 버전이 있습니까?',
-            a: 'mlx-community는 Llama, Qwen, Mistral, Phi, Gemma, DeepSeek V4.1 Flash와 다양한 파인튜닝 모델을 포함해 주요 모델 대부분을 다룹니다. 4비트와 8비트 양자화 버전이 보통 제공됩니다. huggingface.co/mlx-community에서 계열 이름으로 검색하십시오.',
+            a: 'mlx-community는 DeepSeek V4.1 Flash 같은 최신 출시작을 포함해 대부분의 오픈 웨이트 계열을 다루며, Llama, Qwen, Mistral, Phi, Gemma도 있습니다. 4비트와 8비트 양자화 버전이 보통 제공됩니다. huggingface.co/mlx-community에서 계열 이름으로 검색하십시오.',
           },
           {
             q: 'MLX로 변환할 때 어떤 양자화를 사용해야 합니까?',
-            a: '통합 메모리 16 GB에서 7B~8B 모델, 24 GB에서 14B 모델을 쓴다면 4비트 양자화(<code>-q</code> 플래그의 기본값)로 시작하는 것이 적절합니다. 7B 모델은 약 4 GB가 되어 macOS와 다른 앱이 쓸 공간이 남습니다. 32 GB 이상이면서 더 높은 출력 품질이 필요하면 8비트를 고려하십시오.',
+            a: '통합 메모리 16 GB에서 7B~8B 모델, 24 GB에서 14B 모델을 쓴다면 4비트 양자화(<code>-q</code> 플래그의 기본값)로 시작하는 것이 적절합니다. 7B 모델은 약 4 GB가 되어 macOS와 다른 앱이 쓸 공간이 남습니다. 32 GB 이상이면서 더 높은 출력 품질이 필요하면 8비트(<code>-q --q-bits 8</code>)를 고려하십시오.',
           },
           {
             q: 'Ollama는 이제 MLX로 모델을 실행합니까?',
-            a: '예. Ollama 0.19(2026년 3월 30일)는 MLX 엔진을 프리뷰로 추가했고, 0.40 버전(2026년 9월 25일)부터는 지원 아키텍처가 Apple Silicon에서 자동으로 MLX로 실행됩니다. 이는 Ollama 내부에서 일어나며, Ollama는 모델을 mlx-lm용으로 내보내는 방법을 문서화하지 않았습니다.',
+            a: '예. 2026년 3월 30일에 발표된 Ollama 0.19는 MLX 엔진을 프리뷰로 추가했고, 0.40 버전(2026년 9월 25일)부터는 지원 아키텍처가 Apple Silicon에서 자동으로 MLX로 실행됩니다. 이는 Ollama 내부에서 일어나며, Ollama는 모델을 mlx-lm용으로 내보내는 방법을 문서화하지 않았습니다.',
           },
           {
             q: 'safetensors를 MLX로 어떻게 변환합니까?',
@@ -1400,8 +1409,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '[llama.cpp로 모델을 GGUF로 변환하기](/ko/prompt-bites/llama-cpp-gguf-conversion-guide)',
           '[Ollama vs LM Studio 비교](/ko/prompt-bites/ollama-vs-lm-studio)',
           '[Apple Silicon 로컬 LLM 가이드 2026](/ko/local-llms/apple-silicon-local-llm-guide-2026)',
-          '[CPU 전용 최고의 Ollama 모델](/ko/prompt-bites/best-ollama-models-cpu-only)',
-          '[MacBook 로컬 LLM 최고의 eGPU 설정 2026](/ko/prompt-bites/best-egpu-setup-for-macbook-local-llm-2026)',
+          '[CPU 전용 최고의 Ollama 모델](/ko/prompt-bites/best-ollama-models-cpu-only) -- CPU 전용 Ollama 모델',
+          '[MacBook 로컬 LLM 최고의 eGPU 설정 2026](/ko/prompt-bites/best-egpu-setup-for-macbook-local-llm-2026) -- MacBook용 eGPU 설정',
         ],
       },
       sources: {
