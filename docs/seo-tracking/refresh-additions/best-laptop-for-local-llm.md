@@ -1148,3 +1148,30 @@
 - 주로 메모리 대역폭입니다. 토큰 하나를 생성할 때마다 활성 모델 가중치를 메모리에서 한 번 읽으므로, 속도는 대략 메모리 대역폭을 모델 파일 크기로 나눈 값이 상한입니다. 계산상 40 GB 모델 파일은 614 GB/s(M5 Max)에서 약 15 tok/s, 170 GB/s(M6)에서 약 4 tok/s가 상한이며 실제 속도는 이보다 낮습니다. 그래서 순수 GPU 연산 성능보다 고대역폭 메모리와, 토큰마다 활성 전문가만 읽는 전문가 혼합(MoE) 모델이 더 중요합니다.
 - 컨텍스트 창이 길어지면 노트북에서 메모리를 더 쓰나요?
 - 네. KV 캐시는 컨텍스트 토큰마다 커지며 모델과 함께 메모리에 올라갑니다. Qwen3-8B(Hugging Face 설정 기준 36개 레이어, 8개의 키-값 헤드, 헤드 차원 128)를 16비트 정밀도로 쓰면 토큰당 2 x 36 x 8 x 128 x 2바이트, 약 144 KiB가 필요하므로 32,768토큰 컨텍스트는 모델 가중치 외에 약 4.5 GiB를 더 사용합니다. 컨텍스트 길이를 늘릴 때는 메모리 여유를 두십시오.
+
+## 2026-12-18 (vs origin/main)
+- **Einstiegspreise im deutschen Apple Store (geprüft am 18. Dezember 2026):** Das [MacBook Neo](https://www.apple.com/de/shop/buy-mac/macbook-neo) kostet ab 799 €. Das [MacBook Pro](https://www.apple.com/de/shop/buy-mac/macbook-pro) mit 14 Zoll gibt es mit M6 ab 2.299 €, mit M5 Pro ab 2.899 € und mit
+- **Linux ab Werk:** Wer kein Windows möchte, findet beim deutschen Anbieter TUXEDO das [Stellaris 16 Gen8](https://www.tuxedocomputers.com/de/TUXEDO-Stellaris-16-Gen8.tuxedo) mit RTX 5070 Ti, 5080 oder 5090, bis zu 128 GB RAM und 99-Wh-Akku; TUXEDO installiert Ubuntu oder TUXEDO OS vor (Herstellerang
+- **Bei der RTX 5070 auf den VRAM achten:** Die [NVIDIA-Vergleichstabelle für Notebook-GPUs](https://www.nvidia.com/de-de/geforce/laptops/compare/) führt die RTX 5070 Laptop GPU mit 8 GB und mit 12 GB (geprüft am 18. Dezember 2026). Wo dieser Ratgeber 8 GB nennt, ist die 8-GB-Variante gemeint. Steht i
+- [Ollama: Hardware-Unterstützung](https://docs.ollama.com/gpu) — unterstützte Beschleunigungswege (NVIDIA, AMD, Metal, Vulkan).
+- [Microsoft Learn: Copilot+ PCs und NPU](https://learn.microsoft.com/de-de/windows/ai/npu-devices/) — NPU-Schwelle (über 40 TOPS) und Voraussetzungen.
+- [NVIDIA: Vergleich der GeForce-RTX-Notebook-GPUs](https://www.nvidia.com/de-de/geforce/laptops/compare/) — Speicherausstattung je GPU.
+- [TUXEDO Stellaris 16 Gen8](https://www.tuxedocomputers.com/de/TUXEDO-Stellaris-16-Gen8.tuxedo) — Herstellerseite zum Linux-Notebook.
+- Macht ein KI-Notebook mit NPU (Copilot+ PC) lokale LLMs schneller?
+- Aus der NPU-Angabe allein lässt sich das nicht ableiten. Laut [Microsoft](https://learn.microsoft.com/de-de/windows/ai/npu-devices/) sind Copilot+ PCs Windows-11-Rechner mit einer NPU von mehr als 40 TOPS, und Software muss gezielt für die NPU programmiert sein. Die [Hardware-Dokumentation von Ollam
+- **Apple日本のオンラインストア開始価格（2026年12月18日確認）：** [MacBook Neo](https://www.apple.com/jp/shop/buy-mac/macbook-neo)は119,800円からです。[MacBook Pro](https://www.apple.com/jp/shop/buy-mac/macbook-pro)は14インチがM6で339,800円、M5 Proで429,800円、M5 Maxで699,800円から、16インチがM5 Proで519,800円、M5 Maxで749,800円からです。いずれも基本構成の価格で、メモリを増やすと上
+- **キーボード配列：** AppleのMacBook Pro注文ページでは、日本語（JIS）や英語（US）などの配列を選べます。US配列にしたい場合は、注文時に選択内容を確認してください（2026年12月18日確認）。
+- **RTX 5070搭載ノートはVRAMを確認：** [NVIDIAのノートPC向けGPU比較表](https://www.nvidia.com/ja-jp/geforce/laptops/compare/)では、RTX 5070 Laptop GPUのメモリ構成は8 GBと12 GBの2種類です（2026年12月18日確認）。このガイドでRTX 5070を8 GBとしている箇所は、8 GB構成を指します。国内のBTOや量販店で買う場合も、GPU名だけでなくVRAM容量を仕様欄で確かめてください。
+- [Ollamaのハードウェア対応資料](https://docs.ollama.com/gpu) — 高速化に対応するGPU経路（NVIDIA、AMD、Metal、Vulkan）。
+- [Microsoft Learn：Copilot+ PCとNPU](https://learn.microsoft.com/ja-jp/windows/ai/npu-devices/) — NPUの基準（40 TOPS超）と利用条件。
+- [NVIDIA GeForce RTXノートPC向けGPUの比較](https://www.nvidia.com/ja-jp/geforce/laptops/compare/) — GPUごとのメモリ構成。
+- NPU搭載のAI PC（Copilot+ PC）ならローカルLLMは速くなりますか？
+- NPUの数値だけでは判断できません。[Microsoftの資料](https://learn.microsoft.com/ja-jp/windows/ai/npu-devices/)によると、Copilot+ PCは40 TOPSを超えるNPUを備えたWindows 11 PCで、NPUの利用にはソフトウェア側の対応が必要です。[Ollamaのハードウェア資料](https://docs.ollama.com/gpu)が挙げる高速化の対象はNVIDIA、AMD、Apple Metal、Vulkanで、NPUは記載されていません（2026年12月18日確認）。Ollamaを使うなら、TOPSより
+- **Apple 한국 온라인 스토어 시작가 (2026년 12월 18일 확인):** [MacBook Neo](https://www.apple.com/kr/shop/buy-mac/macbook-neo)는 ₩1,190,000부터입니다. [MacBook Pro](https://www.apple.com/kr/shop/buy-mac/macbook-pro) 14형은 M6 ₩3,290,000, M5 Pro ₩4,190,000, M5 Max ₩6,990,000부터이며, 16형은 M5 Pro ₩4,990,000, M5 Max ₩7,490,000부터입니
+- **삼성 갤럭시 북6 울트라:** RTX 5070·5060 외장 그래픽을 탑재한 16형 Windows 노트북입니다(인텔 내장 그래픽 모델도 있습니다). [삼성전자 뉴스룸](https://news.samsung.com/kr/%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90-%EA%B0%A4%EB%9F%AD%EC%8B%9C-%EB%B6%816-%EC%9A%B8%ED%8A%B8%EB%9D%BC-%EA%B0%A4%EB%9F%AD%EC%8B%9C-%EB%B6%816-%ED%94%84%EB%A1%9C-%EA%B5%AD%EB%8
+- **RTX 5070 노트북은 VRAM을 꼭 확인하십시오:** [NVIDIA 노트북 GPU 비교표](https://www.nvidia.com/ko-kr/geforce/laptops/compare/)에는 RTX 5070 Laptop GPU가 8 GB와 12 GB 두 가지 메모리 구성으로 올라 있습니다(2026년 12월 18일 확인). 이 가이드에서 RTX 5070을 8 GB로 적은 부분은 8 GB 구성 기준입니다. 상품명에 GPU 이름만 있다면 상세 사양에서 그래픽 메모리 용량을 확인하십시오.
+- [Ollama 하드웨어 지원 문서](https://docs.ollama.com/gpu) — 가속이 지원되는 GPU 경로(NVIDIA, AMD, Metal, Vulkan).
+- [Microsoft Learn: Copilot+ PC와 NPU](https://learn.microsoft.com/ko-kr/windows/ai/npu-devices/) — NPU 기준(40 TOPS 초과)과 사용 조건.
+- [NVIDIA GeForce RTX 노트북 GPU 비교](https://www.nvidia.com/ko-kr/geforce/laptops/compare/) — 노트북 GPU별 메모리 구성.
+- NPU가 있는 AI 노트북(Copilot+ PC)이면 로컬 LLM이 빨라집니까?
+- NPU 수치만 보고 판단해서는 안 됩니다. [Microsoft 문서](https://learn.microsoft.com/ko-kr/windows/ai/npu-devices/)에 따르면 Copilot+ PC는 40 TOPS를 넘는 NPU를 갖춘 Windows 11 PC이며, NPU를 쓰려면 소프트웨어가 그에 맞게 작성되어 있어야 합니다. [Ollama 하드웨어 문서](https://docs.ollama.com/gpu)가 안내하는 가속 대상은 NVIDIA, AMD, Apple Metal, Vulkan이며 NPU는 나오지 않습니다(202
