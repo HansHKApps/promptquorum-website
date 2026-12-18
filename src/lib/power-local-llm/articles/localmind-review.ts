@@ -27,7 +27,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'LocalMind Review: Free Chat App for On-Device and Self-Hosted Models',
     seoTitle: 'LocalMind Review: Free Android and iPhone LLM Chat App',
     intro:
-      'LocalMind is a free, MIT-licensed chat app for Android and iPhone by the independent developer [Abdul Momin Sakib](https://momin.pro). It sends prompts to a model on the phone or to a server or provider you choose: Ollama, LM Studio, OpenRouter, or any OpenAI-compatible endpoint. This review is based on the [Google Play listing](https://play.google.com/store/apps/details?id=pro.momin.localmind), the [App Store listing](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480), the [privacy policy](https://momin.pro/privacy-policy-localmind), and the public [GitHub repository](https://github.com/abdulmominsakib/localmind), checked on 18 December 2026; PromptQuorum has not tested the app hands-on.',
+      'LocalMind is a free, MIT-licensed chat app for Android and iPhone by the independent developer [Abdul Momin Sakib](https://momin.pro). It sends prompts to a model on the phone or to a server or provider you choose: Ollama, LM Studio, OpenRouter, or any OpenAI-compatible endpoint. This review is based on the [Google Play listing](https://play.google.com/store/apps/details?id=pro.momin.localmind), the [App Store listing](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480), the [privacy policy](https://momin.pro/privacy-policy-localmind), and the public [GitHub repository](https://github.com/abdulmominsakib/localmind); PromptQuorum has not tested the app hands-on.',
     metaDescription:
       'LocalMind app review: free MIT-licensed Android and iPhone chat for on-device models, Ollama and LM Studio. Code on GitHub, privacy, limits.',
     twitterDescription:
@@ -157,7 +157,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Where to get it': '[GitHub](https://github.com/abdulmominsakib/localmind) (MIT)',
           },
         ],
-        note: 'Checked on 18 December 2026: the App Store lists 1.13.1, updated on 11 December 2026, and also lists Apple Vision (visionOS 1.3 or later); the newest GitHub release is 1.12.2 (build 102), published on 6 December 2026; Google Play shows an update on 6 December 2026 without a version number. The Android minimum comes from the build file (minSdk 26). No dedicated product website was found: the developer link on Google Play leads to the portfolio above and the repository has no homepage field.',
+        note: 'The App Store lists 1.13.1, updated on 11 December 2026, and also lists Apple Vision (visionOS 1.3 or later); the newest GitHub release is 1.12.2 (build 102), published on 6 December 2026; Google Play shows an update on 6 December 2026 without a version number. The Android minimum comes from the build file (minSdk 26). No dedicated product website was found: the developer link on Google Play leads to the portfolio above and the repository has no homepage field.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -216,7 +216,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Notes': 'llama.cpp server, vLLM, LocalAI, Jan, and similar',
           },
         ],
-        note: 'Source: the README "Supported Backends" table, checked on 18 December 2026; MLX and built-in system model support come from the 1.8.2 release notes, and the two system model names from the app\'s source code. The README names Gemma, Qwen, and DeepSeek R1 as example on-device models; no complete model list was found.',
+        note: 'Source: the README "Supported Backends" table; MLX and built-in system model support come from the 1.8.2 release notes, and the two system model names from the app\'s source code. The README names Gemma, Qwen, and DeepSeek R1 as example on-device models; no complete model list was found.',
       },
       features: {
         id: 'key-features',
@@ -452,7 +452,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'LocalMind-Rezension: Kostenlose Chat-App für lokale und selbst gehostete Modelle',
     seoTitle: 'LocalMind-Rezension: Gratis-Chat-App für Android/iPhone',
     intro:
-      'LocalMind ist eine kostenlose, MIT-lizenzierte Chat-App für Android und iPhone des unabhängigen Entwicklers [Abdul Momin Sakib](https://momin.pro). Sie schickt Eingaben an ein Modell auf dem Smartphone oder an einen Server bzw. Anbieter Ihrer Wahl: Ollama, LM Studio, OpenRouter oder jeden OpenAI-kompatiblen Endpunkt. Diese Rezension stützt sich auf den [Google-Play-Eintrag](https://play.google.com/store/apps/details?id=pro.momin.localmind), den [App-Store-Eintrag](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480), die [Datenschutzerklärung](https://momin.pro/privacy-policy-localmind) und das öffentliche [GitHub-Repository](https://github.com/abdulmominsakib/localmind), geprüft am 18. Dezember 2026; PromptQuorum hat die App nicht selbst getestet.',
+      'LocalMind ist eine kostenlose, MIT-lizenzierte Chat-App für Android und iPhone des unabhängigen Entwicklers [Abdul Momin Sakib](https://momin.pro). Sie schickt Eingaben an ein Modell auf dem Smartphone oder an einen Server bzw. Anbieter Ihrer Wahl: Ollama, LM Studio, OpenRouter oder jeden OpenAI-kompatiblen Endpunkt. Diese Rezension stützt sich auf den [Google-Play-Eintrag](https://play.google.com/store/apps/details?id=pro.momin.localmind), den [App-Store-Eintrag](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480), die [Datenschutzerklärung](https://momin.pro/privacy-policy-localmind) und das öffentliche [GitHub-Repository](https://github.com/abdulmominsakib/localmind); PromptQuorum hat die App nicht selbst getestet.',
     metaDescription:
       'LocalMind-Rezension: kostenlose Chat-App (MIT) für Android und iPhone mit lokalen Modellen, Ollama, LM Studio und OpenRouter. Datenschutz, Grenzen.',
     twitterDescription:
@@ -581,7 +581,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Bezugsquelle': '[GitHub](https://github.com/abdulmominsakib/localmind) (MIT)',
           },
         ],
-        note: 'Geprüft am 18. Dezember 2026: Der App Store führt 1.13.1 mit Update vom 11. Dezember 2026 und nennt außerdem Apple Vision (ab visionOS 1.3); das neueste GitHub-Release ist 1.12.2 (Build 102), veröffentlicht am 6. Dezember 2026; Google Play zeigt ein Update vom 6. Dezember 2026 ohne Versionsnummer. Die Android-Mindestversion stammt aus der Build-Datei (minSdk 26). Eine eigene Produkt-Website wurde nicht gefunden: Der Entwicklerlink bei Google Play führt zum oben genannten Portfolio, und das Repository hat kein Homepage-Feld.',
+        note: 'Der App Store führt 1.13.1 mit Update vom 11. Dezember 2026 und nennt außerdem Apple Vision (ab visionOS 1.3); das neueste GitHub-Release ist 1.12.2 (Build 102), veröffentlicht am 6. Dezember 2026; Google Play zeigt ein Update vom 6. Dezember 2026 ohne Versionsnummer. Die Android-Mindestversion stammt aus der Build-Datei (minSdk 26). Eine eigene Produkt-Website wurde nicht gefunden: Der Entwicklerlink bei Google Play führt zum oben genannten Portfolio, und das Repository hat kein Homepage-Feld.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -640,7 +640,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Hinweise': 'llama.cpp-Server, vLLM, LocalAI, Jan und ähnliche',
           },
         ],
-        note: 'Quelle: die Tabelle „Supported Backends“ im README, geprüft am 18. Dezember 2026; MLX und die Unterstützung des eingebauten Systemmodells stammen aus den Release Notes zu 1.8.2, die Namen der beiden Systemmodelle aus dem Quellcode der App. Das README nennt Gemma, Qwen und DeepSeek R1 als Beispielmodelle auf dem Gerät; eine vollständige Modellliste wurde nicht gefunden.',
+        note: 'Quelle: die Tabelle „Supported Backends“ im README; MLX und die Unterstützung des eingebauten Systemmodells stammen aus den Release Notes zu 1.8.2, die Namen der beiden Systemmodelle aus dem Quellcode der App. Das README nennt Gemma, Qwen und DeepSeek R1 als Beispielmodelle auf dem Gerät; eine vollständige Modellliste wurde nicht gefunden.',
       },
       features: {
         id: 'key-features',
@@ -844,7 +844,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Análisis de LocalMind: app de chat gratuita para modelos locales y autoalojados',
     seoTitle: 'Análisis de LocalMind: chat con IA para Android e iPhone',
     intro:
-      'LocalMind es una app de chat gratuita con licencia MIT para Android e iPhone, del desarrollador independiente [Abdul Momin Sakib](https://momin.pro). Envía tus mensajes a un modelo del teléfono o a un servidor o proveedor que elijas: Ollama, LM Studio, OpenRouter o cualquier endpoint compatible con OpenAI. Este análisis se basa en la [ficha de Google Play](https://play.google.com/store/apps/details?id=pro.momin.localmind), la [ficha de la App Store](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480), la [política de privacidad](https://momin.pro/privacy-policy-localmind) y el [repositorio público de GitHub](https://github.com/abdulmominsakib/localmind), consultados el 18 de diciembre de 2026; PromptQuorum no ha probado la app en la práctica.',
+      'LocalMind es una app de chat gratuita con licencia MIT para Android e iPhone, del desarrollador independiente [Abdul Momin Sakib](https://momin.pro). Envía tus mensajes a un modelo del teléfono o a un servidor o proveedor que elijas: Ollama, LM Studio, OpenRouter o cualquier endpoint compatible con OpenAI. Este análisis se basa en la [ficha de Google Play](https://play.google.com/store/apps/details?id=pro.momin.localmind), la [ficha de la App Store](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480), la [política de privacidad](https://momin.pro/privacy-policy-localmind) y el [repositorio público de GitHub](https://github.com/abdulmominsakib/localmind); PromptQuorum no ha probado la app en la práctica.',
     metaDescription:
       'Análisis de LocalMind: app de chat gratuita (MIT) para Android e iPhone con modelos en el dispositivo, Ollama, LM Studio y OpenRouter. Privacidad.',
     twitterDescription:
@@ -877,7 +877,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Gratuita en [Google Play](https://play.google.com/store/apps/details?id=pro.momin.localmind) y en la [App Store](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480); APK y código en [GitHub](https://github.com/abdulmominsakib/localmind).',
           'Backends: modelos GGUF y LiteRT en el dispositivo, Ollama, LM Studio, OpenRouter, Requesty, Standard Compute y servidores compatibles con OpenAI.',
           'Extras del chat: razonamiento visible, voz, archivos y fotos adjuntos, biblioteca de documentos, memoria, personas, búsqueda web opcional y herramientas MCP.',
-          `Datos de las tiendas, consultados el 18 de diciembre de 2026: más de 10K descargas en Google Play con 4,6 estrellas de 506 reseñas, 4,4 estrellas de 27 valoraciones en la App Store de EE. UU. y ${st.es('localmind')} estrellas en GitHub.`,
+          `Datos de las tiendas: más de 10K descargas en Google Play con 4,6 estrellas de 506 reseñas, 4,4 estrellas de 27 valoraciones en la App Store de EE. UU. y ${st.es('localmind')} estrellas en GitHub.`,
         ],
         updatedDate: '2026-12',
       },
@@ -973,7 +973,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Dónde obtenerla': '[GitHub](https://github.com/abdulmominsakib/localmind) (MIT)',
           },
         ],
-        note: 'Consultado el 18 de diciembre de 2026: la App Store muestra la 1.13.1, actualizada el 11 de diciembre de 2026, e incluye además Apple Vision (visionOS 1.3 o posterior); la última publicación en GitHub es la 1.12.2 (compilación 102), del 6 de diciembre de 2026; Google Play muestra una actualización del 6 de diciembre de 2026 sin número de versión. El mínimo de Android procede del archivo de compilación (minSdk 26). No se encontró un sitio web propio del producto: el enlace del desarrollador en Google Play lleva al portafolio citado y el repositorio no tiene página de inicio.',
+        note: 'La App Store muestra la 1.13.1, actualizada el 11 de diciembre de 2026, e incluye además Apple Vision (visionOS 1.3 o posterior); la última publicación en GitHub es la 1.12.2 (compilación 102), del 6 de diciembre de 2026; Google Play muestra una actualización del 6 de diciembre de 2026 sin número de versión. El mínimo de Android procede del archivo de compilación (minSdk 26). No se encontró un sitio web propio del producto: el enlace del desarrollador en Google Play lleva al portafolio citado y el repositorio no tiene página de inicio.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -1032,7 +1032,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Notas': 'Servidor llama.cpp, vLLM, LocalAI, Jan y similares',
           },
         ],
-        note: 'Fuente: la tabla "Supported Backends" del README, consultada el 18 de diciembre de 2026; MLX y la compatibilidad con el modelo de sistema integrado proceden de las notas de la versión 1.8.2, y los nombres de los dos modelos de sistema, del código fuente de la app. El README cita Gemma, Qwen y DeepSeek R1 como ejemplos de modelos en el dispositivo; no se encontró una lista completa.',
+        note: 'Fuente: la tabla "Supported Backends" del README; MLX y la compatibilidad con el modelo de sistema integrado proceden de las notas de la versión 1.8.2, y los nombres de los dos modelos de sistema, del código fuente de la app. El README cita Gemma, Qwen y DeepSeek R1 como ejemplos de modelos en el dispositivo; no se encontró una lista completa.',
       },
       features: {
         id: 'key-features',
@@ -1236,7 +1236,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Avis sur LocalMind : appli de chat gratuite pour modèles locaux et auto-hébergés',
     seoTitle: 'Avis LocalMind : appli de chat IA gratuite Android/iPhone',
     intro:
-      'LocalMind est une application de chat gratuite sous licence MIT pour Android et iPhone, créée par le développeur indépendant [Abdul Momin Sakib](https://momin.pro). Elle envoie vos messages à un modèle présent sur le téléphone ou à un serveur ou fournisseur de votre choix : Ollama, LM Studio, OpenRouter ou tout point d\'accès compatible OpenAI. Cet avis s\'appuie sur la [fiche Google Play](https://play.google.com/store/apps/details?id=pro.momin.localmind), la [fiche App Store](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480), la [politique de confidentialité](https://momin.pro/privacy-policy-localmind) et le [dépôt GitHub public](https://github.com/abdulmominsakib/localmind), consultés le 18 décembre 2026 ; PromptQuorum n\'a pas testé l\'application en conditions réelles.',
+      'LocalMind est une application de chat gratuite sous licence MIT pour Android et iPhone, créée par le développeur indépendant [Abdul Momin Sakib](https://momin.pro). Elle envoie vos messages à un modèle présent sur le téléphone ou à un serveur ou fournisseur de votre choix : Ollama, LM Studio, OpenRouter ou tout point d\'accès compatible OpenAI. Cet avis s\'appuie sur la [fiche Google Play](https://play.google.com/store/apps/details?id=pro.momin.localmind), la [fiche App Store](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480), la [politique de confidentialité](https://momin.pro/privacy-policy-localmind) et le [dépôt GitHub public](https://github.com/abdulmominsakib/localmind) ; PromptQuorum n\'a pas testé l\'application en conditions réelles.',
     metaDescription:
       'Avis LocalMind : appli de chat gratuite (MIT) pour Android et iPhone, avec modèles sur l\'appareil, Ollama, LM Studio, OpenRouter. Confidentialité.',
     twitterDescription:
@@ -1269,7 +1269,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Gratuite sur [Google Play](https://play.google.com/store/apps/details?id=pro.momin.localmind) et l\'[App Store](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480) ; APK et code source sur [GitHub](https://github.com/abdulmominsakib/localmind).',
           'Backends : modèles GGUF et LiteRT sur l\'appareil, Ollama, LM Studio, OpenRouter, Requesty, Standard Compute et serveurs compatibles OpenAI.',
           'Fonctions du chat : affichage du raisonnement, voix, fichiers et photos en pièces jointes, bibliothèque de documents, mémoire, personas, recherche web facultative et outils MCP.',
-          `Indicateurs des boutiques, consultés le 18 décembre 2026 : plus de 10K téléchargements sur Google Play avec 4,6 étoiles pour 506 avis, 4,4 étoiles pour 27 notes sur l'App Store américain, ${st.fr('localmind')} étoiles sur GitHub.`,
+          `Indicateurs des boutiques : plus de 10K téléchargements sur Google Play avec 4,6 étoiles pour 506 avis, 4,4 étoiles pour 27 notes sur l'App Store américain, ${st.fr('localmind')} étoiles sur GitHub.`,
         ],
         updatedDate: '2026-12',
       },
@@ -1365,7 +1365,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Où la trouver': '[GitHub](https://github.com/abdulmominsakib/localmind) (MIT)',
           },
         ],
-        note: 'Vérifié le 18 décembre 2026 : l\'App Store affiche la 1.13.1, mise à jour le 11 décembre 2026, et mentionne aussi Apple Vision (visionOS 1.3 ou ultérieur) ; la dernière version sur GitHub est la 1.12.2 (build 102), publiée le 6 décembre 2026 ; Google Play affiche une mise à jour du 6 décembre 2026 sans numéro de version. La version minimale d\'Android vient du fichier de compilation (minSdk 26). Aucun site dédié au produit n\'a été trouvé : le lien développeur de Google Play mène au portfolio ci-dessus et le dépôt n\'a pas de champ de page d\'accueil.',
+        note: 'L\'App Store affiche la 1.13.1, mise à jour le 11 décembre 2026, et mentionne aussi Apple Vision (visionOS 1.3 ou ultérieur) ; la dernière version sur GitHub est la 1.12.2 (build 102), publiée le 6 décembre 2026 ; Google Play affiche une mise à jour du 6 décembre 2026 sans numéro de version. La version minimale d\'Android vient du fichier de compilation (minSdk 26). Aucun site dédié au produit n\'a été trouvé : le lien développeur de Google Play mène au portfolio ci-dessus et le dépôt n\'a pas de champ de page d\'accueil.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -1424,7 +1424,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Remarques': 'Serveur llama.cpp, vLLM, LocalAI, Jan et similaires',
           },
         ],
-        note: 'Source : le tableau « Supported Backends » du README, consulté le 18 décembre 2026 ; MLX et la prise en charge du modèle système intégré viennent des notes de la version 1.8.2, et les noms des deux modèles système du code source de l\'application. Le README cite Gemma, Qwen et DeepSeek R1 comme exemples de modèles sur l\'appareil ; aucune liste complète n\'a été trouvée.',
+        note: 'Source : le tableau « Supported Backends » du README ; MLX et la prise en charge du modèle système intégré viennent des notes de la version 1.8.2, et les noms des deux modèles système du code source de l\'application. Le README cite Gemma, Qwen et DeepSeek R1 comme exemples de modèles sur l\'appareil ; aucune liste complète n\'a été trouvée.',
       },
       features: {
         id: 'key-features',
@@ -1628,7 +1628,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'LocalMindレビュー:オンデバイスと自前サーバーのモデルに使える無料チャットアプリ',
     seoTitle: 'LocalMindレビュー:無料Android/iPhone版',
     intro:
-      'LocalMindは、個人開発者の[Abdul Momin Sakib](https://momin.pro)氏が公開している、AndroidとiPhone向けの無料のMITライセンスのチャットアプリです。入力はスマートフォン上のモデル、またはOllama、LM Studio、OpenRouter、OpenAI互換エンドポイントなど、利用者が選んだサーバーやプロバイダーに送られます。本レビューは、2026年12月18日に確認した[Google Playの掲載情報](https://play.google.com/store/apps/details?id=pro.momin.localmind)、[App Storeの掲載情報](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480)、[プライバシーポリシー](https://momin.pro/privacy-policy-localmind)、公開[GitHubリポジトリ](https://github.com/abdulmominsakib/localmind)に基づいており、PromptQuorumは実機での検証を行っていません。',
+      'LocalMindは、個人開発者の[Abdul Momin Sakib](https://momin.pro)氏が公開している、AndroidとiPhone向けの無料のMITライセンスのチャットアプリです。入力はスマートフォン上のモデル、またはOllama、LM Studio、OpenRouter、OpenAI互換エンドポイントなど、利用者が選んだサーバーやプロバイダーに送られます。本レビューは、確認した[Google Playの掲載情報](https://play.google.com/store/apps/details?id=pro.momin.localmind)、[App Storeの掲載情報](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480)、[プライバシーポリシー](https://momin.pro/privacy-policy-localmind)、公開[GitHubリポジトリ](https://github.com/abdulmominsakib/localmind)に基づいており、PromptQuorumは実機での検証を行っていません。',
     metaDescription:
       'LocalMindレビュー:オンデバイスモデル、Ollama、LM Studio、OpenRouterに対応する無料のAndroid/iPhoneチャットアプリ(MIT)。バックエンド、プライバシー、制約。',
     twitterDescription:
@@ -1708,7 +1708,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: '本レビューは、2026年12月18日に確認したGoogle PlayとApp Storeの掲載情報、プライバシーポリシー、開発者のサイト、公開GitHubリポジトリ(README、ライセンス、リリース、リリースノート)に基づいています。PromptQuorumはこのアプリのテストやベンチマークを行っていません。',
+            text: '本レビューは、確認したGoogle PlayとApp Storeの掲載情報、プライバシーポリシー、開発者のサイト、公開GitHubリポジトリ(README、ライセンス、リリース、リリースノート)に基づいています。PromptQuorumはこのアプリのテストやベンチマークを行っていません。',
           },
         ],
       },
@@ -1757,7 +1757,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '入手先': '[GitHub](https://github.com/abdulmominsakib/localmind)(MIT)',
           },
         ],
-        note: '2026年12月18日確認：App Storeは1.13.1（2026年12月11日更新）で、Apple Vision（visionOS 1.3以降）も記載しています。GitHubの最新リリースは2026年12月6日公開の1.12.2（ビルド102）で、Google Playはバージョン番号なしで2026年12月6日の更新を表示しています。Androidの最低バージョンはビルドファイル（minSdk 26）に基づきます。製品専用のウェブサイトは見つかりませんでした。Google Playの開発者リンクは上記ポートフォリオに飛び、リポジトリにホームページ欄はありません。',
+        note: 'App Storeは1.13.1（2026年12月11日更新）で、Apple Vision（visionOS 1.3以降）も記載しています。GitHubの最新リリースは2026年12月6日公開の1.12.2（ビルド102）で、Google Playはバージョン番号なしで2026年12月6日の更新を表示しています。Androidの最低バージョンはビルドファイル（minSdk 26）に基づきます。製品専用のウェブサイトは見つかりませんでした。Google Playの開発者リンクは上記ポートフォリオに飛び、リポジトリにホームページ欄はありません。',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -2020,7 +2020,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Análise do LocalMind: app de chat gratuito para modelos locais e auto-hospedados',
     seoTitle: 'Análise do LocalMind: chat com IA para Android e iPhone',
     intro:
-      'O LocalMind é um app de chat gratuito, com licença MIT, para Android e iPhone, do desenvolvedor independente [Abdul Momin Sakib](https://momin.pro). Ele envia suas mensagens para um modelo no celular ou para um servidor ou provedor que você escolher: Ollama, LM Studio, OpenRouter ou qualquer endpoint compatível com OpenAI. Esta análise se baseia na [ficha do Google Play](https://play.google.com/store/apps/details?id=pro.momin.localmind), na [ficha da App Store](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480), na [política de privacidade](https://momin.pro/privacy-policy-localmind) e no [repositório público do GitHub](https://github.com/abdulmominsakib/localmind), consultados em 18 de dezembro de 2026; a PromptQuorum não testou o app na prática.',
+      'O LocalMind é um app de chat gratuito, com licença MIT, para Android e iPhone, do desenvolvedor independente [Abdul Momin Sakib](https://momin.pro). Ele envia suas mensagens para um modelo no celular ou para um servidor ou provedor que você escolher: Ollama, LM Studio, OpenRouter ou qualquer endpoint compatível com OpenAI. Esta análise se baseia na [ficha do Google Play](https://play.google.com/store/apps/details?id=pro.momin.localmind), na [ficha da App Store](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480), na [política de privacidade](https://momin.pro/privacy-policy-localmind) e no [repositório público do GitHub](https://github.com/abdulmominsakib/localmind); a PromptQuorum não testou o app na prática.',
     metaDescription:
       'Análise do LocalMind: app de chat gratuito (MIT) para Android e iPhone com modelos no dispositivo, Ollama, LM Studio e OpenRouter. Privacidade e limites.',
     twitterDescription:
@@ -2149,7 +2149,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Onde obter': '[GitHub](https://github.com/abdulmominsakib/localmind) (MIT)',
           },
         ],
-        note: 'Verificado em 18 de dezembro de 2026: a App Store mostra a 1.13.1, atualizada em 11 de dezembro de 2026, e também lista o Apple Vision (visionOS 1.3 ou superior); o lançamento mais recente no GitHub é o 1.12.2 (build 102), publicado em 6 de dezembro de 2026; o Google Play mostra uma atualização em 6 de dezembro de 2026 sem número de versão. A versão mínima do Android vem do arquivo de build (minSdk 26). Não foi encontrado um site próprio do produto: o link do desenvolvedor no Google Play leva ao portfólio acima e o repositório não tem campo de página inicial.',
+        note: 'A App Store mostra a 1.13.1, atualizada em 11 de dezembro de 2026, e também lista o Apple Vision (visionOS 1.3 ou superior); o lançamento mais recente no GitHub é o 1.12.2 (build 102), publicado em 6 de dezembro de 2026; o Google Play mostra uma atualização em 6 de dezembro de 2026 sem número de versão. A versão mínima do Android vem do arquivo de build (minSdk 26). Não foi encontrado um site próprio do produto: o link do desenvolvedor no Google Play leva ao portfólio acima e o repositório não tem campo de página inicial.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -2208,7 +2208,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Observações': 'Servidor llama.cpp, vLLM, LocalAI, Jan e similares',
           },
         ],
-        note: 'Fonte: a tabela "Supported Backends" do README, consultada em 18 de dezembro de 2026; o MLX e o suporte ao modelo de sistema integrado vêm das notas da versão 1.8.2, e os nomes dos dois modelos de sistema, do código-fonte do app. O README cita Gemma, Qwen e DeepSeek R1 como exemplos de modelos no dispositivo; não foi encontrada uma lista completa.',
+        note: 'Fonte: a tabela "Supported Backends" do README; o MLX e o suporte ao modelo de sistema integrado vêm das notas da versão 1.8.2, e os nomes dos dois modelos de sistema, do código-fonte do app. O README cita Gemma, Qwen e DeepSeek R1 como exemplos de modelos no dispositivo; não foi encontrada uma lista completa.',
       },
       features: {
         id: 'key-features',
@@ -2804,7 +2804,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'LocalMind 评测：支持设备端与自建服务器模型的免费聊天应用',
     seoTitle: 'LocalMind 评测：免费 Android/iPhone应用',
     intro:
-      'LocalMind 是独立开发者 [Abdul Momin Sakib](https://momin.pro) 推出的免费聊天应用，采用 MIT 许可证，支持 Android 和 iPhone。它会把你的输入发送到手机上的模型，或发送到你自己选择的服务器或服务商：Ollama、LM Studio、OpenRouter，或任何兼容 OpenAI 的端点。本评测基于 [Google Play 页面](https://play.google.com/store/apps/details?id=pro.momin.localmind)、[App Store 页面](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480)、[隐私政策](https://momin.pro/privacy-policy-localmind)以及公开的 [GitHub 代码仓库](https://github.com/abdulmominsakib/localmind)，核实于 2026 年 12 月 18 日；PromptQuorum 未对该应用进行实际测试。',
+      'LocalMind 是独立开发者 [Abdul Momin Sakib](https://momin.pro) 推出的免费聊天应用，采用 MIT 许可证，支持 Android 和 iPhone。它会把你的输入发送到手机上的模型，或发送到你自己选择的服务器或服务商：Ollama、LM Studio、OpenRouter，或任何兼容 OpenAI 的端点。本评测基于 [Google Play 页面](https://play.google.com/store/apps/details?id=pro.momin.localmind)、[App Store 页面](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480)、[隐私政策](https://momin.pro/privacy-policy-localmind)以及公开的 [GitHub 代码仓库](https://github.com/abdulmominsakib/localmind)；PromptQuorum 未对该应用进行实际测试。',
     metaDescription:
       'LocalMind 评测：免费的 MIT 许可 Android/iPhone 聊天应用，支持设备端模型、Ollama、LM Studio 和 OpenRouter。后端、隐私、局限一览。',
     twitterDescription:
@@ -2884,7 +2884,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: '本评测基于 Google Play 和 App Store 页面、隐私政策、开发者网站以及公开的 GitHub 仓库（README、许可证、版本发布和发布说明），核实于 2026 年 12 月 18 日。PromptQuorum 未对该应用进行测试或基准评测。',
+            text: '本评测基于 Google Play 和 App Store 页面、隐私政策、开发者网站以及公开的 GitHub 仓库（README、许可证、版本发布和发布说明）。PromptQuorum 未对该应用进行测试或基准评测。',
           },
         ],
       },
@@ -2992,7 +2992,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '说明': 'llama.cpp 服务器、vLLM、LocalAI、Jan 等',
           },
         ],
-        note: '来源：README 的“Supported Backends”表格（2026 年 12 月 18 日查阅）；MLX 和内置系统模型支持来自 1.8.2 版本说明，两个系统模型的名称来自应用源代码。README 以 Gemma、Qwen、DeepSeek R1 作为设备端模型示例；未找到完整的模型列表。',
+        note: '来源：README 的“Supported Backends”表格；MLX 和内置系统模型支持来自 1.8.2 版本说明，两个系统模型的名称来自应用源代码。README 以 Gemma、Qwen、DeepSeek R1 作为设备端模型示例；未找到完整的模型列表。',
       },
       features: {
         id: 'key-features',
@@ -3158,7 +3158,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: '资料来源',
         items: [
-          '[Google Play 上的 LocalMind](https://play.google.com/store/apps/details?id=pro.momin.localmind) — 描述、开发者链接、下载量、评分、数据安全栏目和更新日期，核实于 2026 年 12 月 18 日。',
+          '[Google Play 上的 LocalMind](https://play.google.com/store/apps/details?id=pro.momin.localmind) — 描述、开发者链接、下载量、评分、数据安全栏目和更新日期。',
           '[App Store 上的 LocalMind](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480) — 简介、版本、版本说明、系统要求、评分和隐私标签。',
           '[GitHub 上的 LocalMind](https://github.com/abdulmominsakib/localmind) — README、MIT 许可证、版本发布、版本说明和构建文件。',
           '[LocalMind 隐私政策](https://momin.pro/privacy-policy-localmind) — 数据处理与存储说明，2026 年 4 月 1 日起生效。',
@@ -3196,7 +3196,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'LocalMind 리뷰: 기기 내 모델과 자체 서버 모델용 무료 채팅 앱',
     seoTitle: 'LocalMind 리뷰: 무료 Android·iPhone LLM 채팅',
     intro:
-      'LocalMind는 독립 개발자 [Abdul Momin Sakib](https://momin.pro)이 만든 Android·iPhone용 무료 MIT 라이선스 채팅 앱입니다. 입력한 내용을 휴대폰 안의 모델이나 사용자가 고른 서버 또는 제공업체(Ollama, LM Studio, OpenRouter, OpenAI 호환 엔드포인트)로 보냅니다. 이 리뷰는 2026년 12월 18일에 확인한 [Google Play 정보](https://play.google.com/store/apps/details?id=pro.momin.localmind), [App Store 정보](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480), [개인정보 처리방침](https://momin.pro/privacy-policy-localmind), 공개 [GitHub 저장소](https://github.com/abdulmominsakib/localmind)를 바탕으로 하며, PromptQuorum은 앱을 직접 사용해 보지 않았습니다.',
+      'LocalMind는 독립 개발자 [Abdul Momin Sakib](https://momin.pro)이 만든 Android·iPhone용 무료 MIT 라이선스 채팅 앱입니다. 입력한 내용을 휴대폰 안의 모델이나 사용자가 고른 서버 또는 제공업체(Ollama, LM Studio, OpenRouter, OpenAI 호환 엔드포인트)로 보냅니다. 이 리뷰는 확인한 [Google Play 정보](https://play.google.com/store/apps/details?id=pro.momin.localmind), [App Store 정보](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480), [개인정보 처리방침](https://momin.pro/privacy-policy-localmind), 공개 [GitHub 저장소](https://github.com/abdulmominsakib/localmind)를 바탕으로 하며, PromptQuorum은 앱을 직접 사용해 보지 않았습니다.',
     metaDescription:
       'LocalMind 리뷰: 기기 내 모델, Ollama, LM Studio, OpenRouter를 지원하는 무료 MIT 라이선스 Android·iPhone 채팅 앱. 백엔드, 개인정보, 한계.',
     twitterDescription:
@@ -3276,7 +3276,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: '이 리뷰는 2026년 12월 18일에 확인한 Google Play·App Store 정보, 개인정보 처리방침, 개발자 사이트, 공개 GitHub 저장소(README, 라이선스, 릴리스, 릴리스 노트)를 바탕으로 합니다. PromptQuorum은 앱을 테스트하거나 벤치마크하지 않았습니다.',
+            text: '이 리뷰는 확인한 Google Play·App Store 정보, 개인정보 처리방침, 개발자 사이트, 공개 GitHub 저장소(README, 라이선스, 릴리스, 릴리스 노트)를 바탕으로 합니다. PromptQuorum은 앱을 테스트하거나 벤치마크하지 않았습니다.',
           },
         ],
       },
@@ -3325,7 +3325,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '받는 곳': '[GitHub](https://github.com/abdulmominsakib/localmind) (MIT)',
           },
         ],
-        note: '2026년 12월 18일 확인: App Store는 1.13.1(2026년 12월 11일 업데이트)이며 Apple Vision(visionOS 1.3 이상)도 표시합니다. GitHub 최신 릴리스는 2026년 12월 6일에 공개된 1.12.2(빌드 102)이고, Google Play는 버전 번호 없이 2026년 12월 6일 업데이트를 표시합니다. Android 최소 버전은 빌드 파일(minSdk 26)에서 확인했습니다. 별도의 제품 웹사이트는 찾지 못했습니다. Google Play의 개발자 링크는 위 포트폴리오로 연결되며 저장소에는 홈페이지 항목이 없습니다.',
+        note: 'App Store는 1.13.1(2026년 12월 11일 업데이트)이며 Apple Vision(visionOS 1.3 이상)도 표시합니다. GitHub 최신 릴리스는 2026년 12월 6일에 공개된 1.12.2(빌드 102)이고, Google Play는 버전 번호 없이 2026년 12월 6일 업데이트를 표시합니다. Android 최소 버전은 빌드 파일(minSdk 26)에서 확인했습니다. 별도의 제품 웹사이트는 찾지 못했습니다. Google Play의 개발자 링크는 위 포트폴리오로 연결되며 저장소에는 홈페이지 항목이 없습니다.',
       },
       gettingStarted: {
         id: 'getting-started',

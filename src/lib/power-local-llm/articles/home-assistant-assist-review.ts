@@ -3309,7 +3309,7 @@ anchor: 'home-assistant-link',
           {
             type: 'note',
             text:
-              '本评测依据 Home Assistant 文档和版本说明、GitHub 发布页以及 Nabu Casa 页面，查阅日期为 2026 年 12 月 18 日。PromptQuorum 未安装也未计时测试该流水线，因此不评价识别质量、延迟和 LLM 可靠性。',
+              '本评测依据 Home Assistant 文档和版本说明、GitHub 发布页以及 Nabu Casa 页面。PromptQuorum 未安装也未计时测试该流水线，因此不评价识别质量、延迟和 LLM 可靠性。',
           },
         ],
       },

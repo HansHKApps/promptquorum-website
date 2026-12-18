@@ -144,7 +144,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "This review is based on the GitHub repository, its documentation and changelog and the Home Assistant Community thread, as read on 18 December 2026. PromptQuorum has not installed, run or benchmarked Home Generative Agent, so reliability, speed and the quality of the automations it writes are not assessed."
+            "text": "This review is based on the GitHub repository, its documentation and changelog and the Home Assistant Community thread. PromptQuorum has not installed, run or benchmarked Home Generative Agent, so reliability, speed and the quality of the automations it writes are not assessed."
           }
         ]
       },
@@ -1832,7 +1832,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "このレビューは、2026年12月18日に確認したGitHubリポジトリ、そのドキュメントと変更履歴、Home Assistantコミュニティのスレッドに基づいています。PromptQuorumはHome Generative Agentをインストール・実行・計測していないため、信頼性、速度、作成されるオートメーションの品質は評価していません。"
+            "text": "このレビューは、確認したGitHubリポジトリ、そのドキュメントと変更履歴、Home Assistantコミュニティのスレッドに基づいています。PromptQuorumはHome Generative Agentをインストール・実行・計測していないため、信頼性、速度、作成されるオートメーションの品質は評価していません。"
           }
         ]
       },
@@ -3292,13 +3292,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "sources",
         "title": "资料来源",
         "items": [
-          "[GitHub 上的 Home Generative Agent](https://github.com/goruck/home-generative-agent) — README、MIT 许可证和提交历史，2026 年 12 月 18 日查阅。",
-          "[安装指南](https://github.com/goruck/home-generative-agent/blob/main/docs/installation.md) — HACS 与手动安装、Ollama 模型和显存分级，2026 年 12 月 18 日查阅。",
-          "[配置指南](https://github.com/goruck/home-generative-agent/blob/main/docs/configuration.md) — 模型服务商、LLM API、语音、记忆和选项，2026 年 12 月 18 日查阅。",
-          "[Home Generative Agent 发布页](https://github.com/goruck/home-generative-agent/releases) — 2026 年 12 月 10 日的 3.46.2 版及其文件列表，2026 年 12 月 18 日查阅。",
-          "[Home Assistant 社区帖子](https://community.home-assistant.io/t/a-generative-agent-integration-based-on-langchain-and-langgraph/864923) — 项目公告和用户讨论，2026 年 12 月 18 日查阅。",
-          "[更新日志](https://github.com/goruck/home-generative-agent/blob/main/CHANGELOG.md) — 3.45.0 至 3.46.2 的变更，2026 年 12 月 18 日查阅。",
-          "[Home Assistant 的 Ollama 集成](https://www.home-assistant.io/integrations/ollama) — 接入本地模型的内置方式，2026 年 12 月 18 日查阅。"
+          "[GitHub 上的 Home Generative Agent](https://github.com/goruck/home-generative-agent) — README、MIT 许可证和提交历史。",
+          "[安装指南](https://github.com/goruck/home-generative-agent/blob/main/docs/installation.md) — HACS 与手动安装、Ollama 模型和显存分级。",
+          "[配置指南](https://github.com/goruck/home-generative-agent/blob/main/docs/configuration.md) — 模型服务商、LLM API、语音、记忆和选项。",
+          "[Home Generative Agent 发布页](https://github.com/goruck/home-generative-agent/releases) — 2026 年 12 月 10 日的 3.46.2 版及其文件列表。",
+          "[Home Assistant 社区帖子](https://community.home-assistant.io/t/a-generative-agent-integration-based-on-langchain-and-langgraph/864923) — 项目公告和用户讨论。",
+          "[更新日志](https://github.com/goruck/home-generative-agent/blob/main/CHANGELOG.md) — 3.45.0 至 3.46.2 的变更。",
+          "[Home Assistant 的 Ollama 集成](https://www.home-assistant.io/integrations/ollama) — 接入本地模型的内置方式。"
         ]
       },
       "relatedReading": {
@@ -3448,7 +3448,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "이 리뷰는 2026년 12월 18일에 확인한 GitHub 저장소, 문서와 변경 기록, Home Assistant 커뮤니티 스레드를 바탕으로 합니다. PromptQuorum은 Home Generative Agent를 설치·실행·측정하지 않았으므로 신뢰성, 속도, 작성되는 자동화의 품질은 평가하지 않았습니다."
+            "text": "이 리뷰는 확인한 GitHub 저장소, 문서와 변경 기록, Home Assistant 커뮤니티 스레드를 바탕으로 합니다. PromptQuorum은 Home Generative Agent를 설치·실행·측정하지 않았으므로 신뢰성, 속도, 작성되는 자동화의 품질은 평가하지 않았습니다."
           }
         ]
       },

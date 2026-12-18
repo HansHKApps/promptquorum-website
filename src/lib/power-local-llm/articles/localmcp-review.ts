@@ -95,7 +95,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'License: proprietary and closed source; no source repository was found.',
           'Cost: one-time purchase, $3.99 on the US store; the AI client you connect is separate.',
           'Maturity: first released on 18 October 2026 (the version history starts on 3 October), and there are no user ratings yet.',
-          'Basis: the App Store listing and the developer\'s pages, read 18 December 2026, with no hands-on testing.',
+          'Basis: the App Store listing and the developer\'s pages, with no hands-on testing.',
         ],
         callouts: [
           { type: 'note', text: 'PromptQuorum has not installed, tested or audited LocalMCP. Statements about access control and privacy below are the developer\'s own.' },
@@ -456,7 +456,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Lizenz: proprietär und nicht quelloffen; ein Quellcode-Repository wurde nicht gefunden.',
           'Kosten: einmaliger Kauf, 4,99 € im deutschen Store; der angebundene KI-Client kommt separat hinzu.',
           'Reife: erstmals am 18. Oktober 2026 veröffentlicht (der Versionsverlauf beginnt am 3. Oktober), noch keine Nutzerbewertungen.',
-          'Grundlage: App-Store-Eintrag und Entwicklerseiten, gelesen am 18. Dezember 2026, ohne Praxistest.',
+          'Grundlage: App-Store-Eintrag und Entwicklerseiten, ohne Praxistest.',
         ],
         callouts: [
           { type: 'note', text: 'PromptQuorum hat LocalMCP weder installiert noch getestet oder geprüft. Aussagen zu Zugriffskontrolle und Datenschutz unten sind die des Entwicklers.' },
@@ -785,7 +785,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Licencia: propietaria y de código cerrado; no se encontró ningún repositorio de código.',
           'Coste: compra única, 4,99 € en la tienda española; el cliente de IA que conectes va aparte.',
           'Madurez: lanzada el 18 de octubre de 2026 (el historial de versiones empieza el 3 de octubre) y aún sin valoraciones de usuarios.',
-          'Base: la ficha de la App Store y las páginas del desarrollador, leídas el 18 de diciembre de 2026, sin prueba práctica.',
+          'Base: la ficha de la App Store y las páginas del desarrollador, sin prueba práctica.',
         ],
         callouts: [
           { type: 'note', text: 'PromptQuorum no ha instalado, probado ni auditado LocalMCP. Las afirmaciones siguientes sobre control de acceso y privacidad son del desarrollador.' },
@@ -1114,7 +1114,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Licence : propriétaire et non open source ; aucun dépôt de code source n\'a été trouvé.',
           'Coût : achat unique, 4,99 € sur le store français ; le client IA connecté est à part.',
           'Maturité : première version le 18 octobre 2026 (l\'historique des versions commence le 3 octobre), pas encore de notes d\'utilisateurs.',
-          'Base : la fiche de l\'App Store et les pages du développeur, lues le 18 décembre 2026, sans test pratique.',
+          'Base : la fiche de l\'App Store et les pages du développeur, sans test pratique.',
         ],
         callouts: [
           { type: 'note', text: 'PromptQuorum n\'a ni installé, ni testé, ni audité LocalMCP. Les affirmations ci-dessous sur le contrôle d\'accès et la confidentialité sont celles du développeur.' },
@@ -1443,7 +1443,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'ライセンス：プロプライエタリのクローズドソースで、ソースコードのリポジトリは見つかりませんでした。',
           '費用：買い切りで、日本のストアでは¥600です。接続するAIクライアントは別料金です。',
           '成熟度：初公開は2026年10月18日（バージョン履歴は10月3日から）で、ユーザー評価はまだありません。',
-          '根拠：2026年12月18日に確認したApp Storeの掲載情報と開発元のページで、実機での検証はありません。',
+          '根拠：確認したApp Storeの掲載情報と開発元のページで、実機での検証はありません。',
         ],
         callouts: [
           { type: 'note', text: 'PromptQuorumはLocalMCPをインストール・検証・監査していません。以下のアクセス制御とプライバシーに関する記述は開発元の説明です。' },
@@ -1772,7 +1772,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Licença: proprietária e de código fechado; nenhum repositório de código-fonte foi encontrado.',
           'Custo: compra única, R$ 24,90 na loja brasileira; o cliente de IA conectado é à parte.',
           'Maturidade: lançado em 18 de outubro de 2026 (o histórico de versões começa em 3 de outubro) e ainda sem avaliações de usuários.',
-          'Base: a página da App Store e as páginas do desenvolvedor, lidas em 18 de dezembro de 2026, sem teste prático.',
+          'Base: a página da App Store e as páginas do desenvolvedor, sem teste prático.',
         ],
         callouts: [
           { type: 'note', text: 'A PromptQuorum não instalou, testou nem auditou o LocalMCP. As afirmações abaixo sobre controle de acesso e privacidade são do próprio desenvolvedor.' },

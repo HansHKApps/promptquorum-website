@@ -1700,7 +1700,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "heroImage": "/images/phantasm-review-hero-ja.webp",
     "title": "Phantasmレビュー：iPhone向けセルフホストAIチャットアプリ",
     "seoTitle": "Phantasmレビュー：iPhone用セルフホストAIチャット",
-    "intro": "Phantasmは、開発者Benjamin Carman名義で公開されている無料のiPhoneチャットアプリです。Ollama、vLLM、llama.cppなど自分で運用するローカルAIバックエンドに接続し、アカウントは不要です。モデルをスマートフォン上で動かすのではなく、アプリはクライアントとして働き、任意の補助サーバーでWeb検索と画像生成を追加できます。このレビューは、[App Storeの掲載情報](https://apps.apple.com/jp/app/phantasm/id6785720059)、[公式サイト](https://getphantasm.com)、[プライバシーポリシー](https://getphantasm.com/privacy.html)、[GitHubリポジトリ](https://github.com/benthecarman/phantasm)を2026年12月18日に確認した内容に基づいています。PromptQuorumはインストールも実行もしていません。",
+    "intro": "Phantasmは、開発者Benjamin Carman名義で公開されている無料のiPhoneチャットアプリです。Ollama、vLLM、llama.cppなど自分で運用するローカルAIバックエンドに接続し、アカウントは不要です。モデルをスマートフォン上で動かすのではなく、アプリはクライアントとして働き、任意の補助サーバーでWeb検索と画像生成を追加できます。このレビューは、[App Storeの掲載情報](https://apps.apple.com/jp/app/phantasm/id6785720059)、[公式サイト](https://getphantasm.com)、[プライバシーポリシー](https://getphantasm.com/privacy.html)、[GitHubリポジトリ](https://github.com/benthecarman/phantasm)を確認した内容に基づいています。PromptQuorumはインストールも実行もしていません。",
     "metaDescription": "Phantasmのレビュー。自分のOllama、vLLM、llama.cppサーバーにつなぐ無料のiPhoneチャットアプリ。開発者によればアカウントもテレメトリも不要。動作は未検証です。",
     "twitterDescription": "Phantasmのレビュー：自分のOllama、vLLM、llama.cppサーバーにつなぐ無料のiPhoneチャットクライアント。アカウント不要。情報源が裏付けること、裏付けないこと。",
     "audience": "自宅でOllama、vLLM、llama.cppを運用するiPhoneユーザーで、Phantasmの機能、費用、情報源が確認していない点を知りたい方。",
@@ -1828,7 +1828,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "type": "note",
-            "text": "このレビューは、App Storeの掲載情報、公式サイト、プライバシーポリシー、サポートページ、GitHubリポジトリを2026年12月18日に確認した内容に基づいています。PromptQuorumはアプリもオーケストレーターもインストール、実行、ベンチマークしていないため、速度、回答品質、セットアップの手間は評価していません。"
+            "text": "このレビューは、App Storeの掲載情報、公式サイト、プライバシーポリシー、サポートページ、GitHubリポジトリを確認した内容に基づいています。PromptQuorumはアプリもオーケストレーターもインストール、実行、ベンチマークしていないため、速度、回答品質、セットアップの手間は評価していません。"
           }
         ]
       },
@@ -2927,14 +2927,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "sources",
         "title": "المصادر",
         "items": [
-          "[Phantasm على App Store](https://apps.apple.com/sa/app/phantasm/id6785720059?l=ar) — الوصف وسجل الإصدارات والمتطلبات وبطاقة الخصوصية، اطُّلع عليها في 18 ديسمبر 2026.",
-          "[موقع Phantasm](https://getphantasm.com) — قائمة الميزات وخطوات الإعداد، اطُّلع عليه في 18 ديسمبر 2026.",
+          "[Phantasm على App Store](https://apps.apple.com/sa/app/phantasm/id6785720059?l=ar) — الوصف وسجل الإصدارات والمتطلبات وبطاقة الخصوصية.",
+          "[موقع Phantasm](https://getphantasm.com) — قائمة الميزات وخطوات الإعداد.",
           "[سياسة خصوصية Phantasm](https://getphantasm.com/privacy.html) — تدفق البيانات والتخزين والتحويل الصوتي على الجهاز، حُدّثت آخر مرة في 2 يوليو 2026.",
-          "[صفحة دعم Phantasm](https://getphantasm.com/support.html) — الإعداد ومعلومات التواصل، اطُّلع عليها في 18 ديسمبر 2026.",
-          "[Phantasm على GitHub](https://github.com/benthecarman/phantasm) — README والإيداعات والوسوم وقائمة الملفات، اطُّلع عليها في 18 ديسمبر 2026.",
-          "[استعلام iTunes من Apple، المتجر الألماني](https://itunes.apple.com/lookup?id=6785720059&country=de) — التوفر حسب المتجر، وكُرّر لبلدان أخرى، اطُّلع عليه في 18 ديسمبر 2026.",
-          "[ملف Cargo.toml للمنسّق](https://github.com/benthecarman/phantasm/blob/master/orchestrator/Cargo.toml) — إصدار الحزمة والرخصة المعلنة، اطُّلع عليه في 18 ديسمبر 2026.",
-          "[الأسئلة الشائعة في Ollama](https://docs.ollama.com/faq) — العنوان والمنفذ الافتراضيان وOLLAMA_HOST، اطُّلع عليها في 18 ديسمبر 2026."
+          "[صفحة دعم Phantasm](https://getphantasm.com/support.html) — الإعداد ومعلومات التواصل.",
+          "[Phantasm على GitHub](https://github.com/benthecarman/phantasm) — README والإيداعات والوسوم وقائمة الملفات.",
+          "[استعلام iTunes من Apple، المتجر الألماني](https://itunes.apple.com/lookup?id=6785720059&country=de) — التوفر حسب المتجر، وكُرّر لبلدان أخرى.",
+          "[ملف Cargo.toml للمنسّق](https://github.com/benthecarman/phantasm/blob/master/orchestrator/Cargo.toml) — إصدار الحزمة والرخصة المعلنة.",
+          "[الأسئلة الشائعة في Ollama](https://docs.ollama.com/faq) — العنوان والمنفذ الافتراضيان وOLLAMA_HOST."
         ]
       },
       "relatedReading": {
@@ -2960,7 +2960,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "heroImage": "/images/phantasm-review-hero-zh.webp",
     "title": "Phantasm 评测：面向 iPhone 的自托管 AI 聊天应用",
     "seoTitle": "Phantasm 评测：iPhone 自托管 AI 聊天应用",
-    "intro": "Phantasm 是一款免费的 iPhone 聊天应用，开发者署名为 Benjamin Carman，可连接你自己运行的本地 AI 后端（如 Ollama、vLLM 或 llama.cpp），无需账号。它不在手机上运行模型：应用只是客户端，可选的配套服务器负责补充网页搜索和图像生成。本评测基于 [App Store 页面](https://apps.apple.com/us/app/phantasm/id6785720059)、[官方网站](https://getphantasm.com)、[隐私政策](https://getphantasm.com/privacy.html)和 [GitHub 仓库](https://github.com/benthecarman/phantasm)，查证日期为 2026 年 12 月 18 日。PromptQuorum 没有安装或运行过它。",
+    "intro": "Phantasm 是一款免费的 iPhone 聊天应用，开发者署名为 Benjamin Carman，可连接你自己运行的本地 AI 后端（如 Ollama、vLLM 或 llama.cpp），无需账号。它不在手机上运行模型：应用只是客户端，可选的配套服务器负责补充网页搜索和图像生成。本评测基于 [App Store 页面](https://apps.apple.com/us/app/phantasm/id6785720059)、[官方网站](https://getphantasm.com)、[隐私政策](https://getphantasm.com/privacy.html)和 [GitHub 仓库](https://github.com/benthecarman/phantasm)。PromptQuorum 没有安装或运行过它。",
     "metaDescription": "Phantasm 评测：连接自建 Ollama、vLLM 或 llama.cpp 服务器的 iPhone 聊天应用。2026年12月18日中国大陆 App Store 未收录。尚未实测。",
     "twitterDescription": "Phantasm 评测：连接自建 Ollama、vLLM 或 llama.cpp 服务器的免费 iPhone 聊天客户端，无需账号。来源能证实什么，不能证实什么。",
     "audience": "在家运行 Ollama、vLLM 或 llama.cpp 的 iPhone 用户，想了解 Phantasm 的功能、费用，以及来源尚未证实的说法。",
@@ -3088,7 +3088,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "type": "note",
-            "text": "本评测基于 App Store 页面、官方网站、隐私政策、支持页面和 GitHub 仓库，查证日期为 2026 年 12 月 18 日。PromptQuorum 没有安装、运行或测评该应用及编排器，因此速度、回答质量和部署难度均未评估。"
+            "text": "本评测基于 App Store 页面、官方网站、隐私政策、支持页面和 GitHub 仓库。PromptQuorum 没有安装、运行或测评该应用及编排器，因此速度、回答质量和部署难度均未评估。"
           }
         ]
       },
@@ -3347,14 +3347,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "sources",
         "title": "资料来源",
         "items": [
-          "[App Store 上的 Phantasm](https://apps.apple.com/us/app/phantasm/id6785720059) — 描述、版本历史、要求和隐私标签，查证于 2026 年 12 月 18 日。",
-          "[Phantasm 官方网站](https://getphantasm.com) — 功能列表和设置步骤，查证于 2026 年 12 月 18 日。",
+          "[App Store 上的 Phantasm](https://apps.apple.com/us/app/phantasm/id6785720059) — 描述、版本历史、要求和隐私标签。",
+          "[Phantasm 官方网站](https://getphantasm.com) — 功能列表和设置步骤。",
           "[Phantasm 隐私政策](https://getphantasm.com/privacy.html) — 数据流向、存储和设备端转写，最后更新于 2026 年 7 月 2 日。",
-          "[Phantasm 支持页面](https://getphantasm.com/support.html) — 设置和联系方式，查证于 2026 年 12 月 18 日。",
-          "[GitHub 上的 Phantasm](https://github.com/benthecarman/phantasm) — README、提交、标签和文件列表，查证于 2026 年 12 月 18 日。",
-          "[苹果 iTunes 查询（德国商店）](https://itunes.apple.com/lookup?id=6785720059&country=de) — 各商店上架情况，其他地区用同样方式核对，查证于 2026 年 12 月 18 日。",
-          "[编排器 Cargo.toml](https://github.com/benthecarman/phantasm/blob/master/orchestrator/Cargo.toml) — 软件包版本和声明的许可证，查证于 2026 年 12 月 18 日。",
-          "[Ollama 常见问题](https://docs.ollama.com/faq) — 默认地址、端口和 OLLAMA_HOST，查证于 2026 年 12 月 18 日。"
+          "[Phantasm 支持页面](https://getphantasm.com/support.html) — 设置和联系方式。",
+          "[GitHub 上的 Phantasm](https://github.com/benthecarman/phantasm) — README、提交、标签和文件列表。",
+          "[苹果 iTunes 查询（德国商店）](https://itunes.apple.com/lookup?id=6785720059&country=de) — 各商店上架情况，其他地区用同样方式核对。",
+          "[编排器 Cargo.toml](https://github.com/benthecarman/phantasm/blob/master/orchestrator/Cargo.toml) — 软件包版本和声明的许可证。",
+          "[Ollama 常见问题](https://docs.ollama.com/faq) — 默认地址、端口和 OLLAMA_HOST。"
         ]
       },
       "relatedReading": {
@@ -3380,7 +3380,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "heroImage": "/images/phantasm-review-hero-ko.webp",
     "title": "Phantasm 리뷰: iPhone용 셀프호스팅 AI 채팅 앱",
     "seoTitle": "Phantasm 리뷰: iPhone용 셀프호스팅 AI 채팅 앱",
-    "intro": "Phantasm은 개발자 Benjamin Carman 명의로 등록된 무료 iPhone 채팅 앱으로, Ollama, vLLM, llama.cpp처럼 직접 운영하는 로컬 AI 백엔드에 연결하며 계정이 필요 없습니다. 모델을 휴대폰에서 실행하지 않습니다. 앱은 클라이언트 역할만 하고, 선택 사항인 보조 서버가 웹 검색과 이미지 생성을 더합니다. 이 리뷰는 2026년 12월 18일에 확인한 [App Store 페이지](https://apps.apple.com/kr/app/phantasm/id6785720059), [공식 웹사이트](https://getphantasm.com), [개인정보 처리방침](https://getphantasm.com/privacy.html), [GitHub 저장소](https://github.com/benthecarman/phantasm)를 바탕으로 합니다. PromptQuorum은 앱을 설치하거나 실행해 보지 않았습니다.",
+    "intro": "Phantasm은 개발자 Benjamin Carman 명의로 등록된 무료 iPhone 채팅 앱으로, Ollama, vLLM, llama.cpp처럼 직접 운영하는 로컬 AI 백엔드에 연결하며 계정이 필요 없습니다. 모델을 휴대폰에서 실행하지 않습니다. 앱은 클라이언트 역할만 하고, 선택 사항인 보조 서버가 웹 검색과 이미지 생성을 더합니다. 이 리뷰는 확인한 [App Store 페이지](https://apps.apple.com/kr/app/phantasm/id6785720059), [공식 웹사이트](https://getphantasm.com), [개인정보 처리방침](https://getphantasm.com/privacy.html), [GitHub 저장소](https://github.com/benthecarman/phantasm)를 바탕으로 합니다. PromptQuorum은 앱을 설치하거나 실행해 보지 않았습니다.",
     "metaDescription": "Phantasm 리뷰: 직접 운영하는 Ollama, vLLM, llama.cpp 서버용 무료 iPhone 채팅 앱. 개발자에 따르면 계정과 텔레메트리가 없습니다. 직접 테스트하지 않았습니다.",
     "twitterDescription": "Phantasm 리뷰: 직접 운영하는 Ollama, vLLM, llama.cpp 서버에 연결하는 무료 iPhone 채팅 클라이언트. 계정이 필요 없습니다. 출처가 확인하는 것과 확인하지 못한 것.",
     "audience": "집에서 Ollama, vLLM, llama.cpp를 운영하며 Phantasm이 무엇을 하는지, 비용은 얼마인지, 출처가 확인하지 못한 주장은 무엇인지 알고 싶은 iPhone 사용자.",
@@ -3508,7 +3508,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "type": "note",
-            "text": "이 리뷰는 2026년 12월 18일에 확인한 App Store 페이지, 공식 웹사이트, 개인정보 처리방침, 지원 페이지, GitHub 저장소를 바탕으로 합니다. PromptQuorum은 앱과 오케스트레이터를 설치, 실행, 벤치마크하지 않았으므로 속도, 답변 품질, 설정 난이도는 평가하지 않았습니다."
+            "text": "이 리뷰는 확인한 App Store 페이지, 공식 웹사이트, 개인정보 처리방침, 지원 페이지, GitHub 저장소를 바탕으로 합니다. PromptQuorum은 앱과 오케스트레이터를 설치, 실행, 벤치마크하지 않았으므로 속도, 답변 품질, 설정 난이도는 평가하지 않았습니다."
           }
         ]
       },

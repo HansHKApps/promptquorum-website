@@ -397,7 +397,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Castmates-Rezension: Offline-KI-Charakterchat für das iPhone',
     seoTitle: 'Castmates-Rezension: Offline-KI-Charakterchat fürs iPhone',
     intro:
-      'KI-Figuren-Chat: Castmates ist eine iPhone-App für Rollenspiele und Charakterchats, die im App Store unter dem Verkäufernamen Josip Markovic geführt wird und laut Datenschutzerklärung in Kroatien entwickelt und betrieben wird. Sie erschien erstmals am 6. Juli 2026. Diese Rezension gibt den App-Store-Eintrag, die Website und die Datenschutzerklärung wieder, wie am 18. Dezember 2026 geprüft.',
+      'KI-Figuren-Chat: Castmates ist eine iPhone-App für Rollenspiele und Charakterchats, die im App Store unter dem Verkäufernamen Josip Markovic geführt wird und laut Datenschutzerklärung in Kroatien entwickelt und betrieben wird. Sie erschien erstmals am 6. Juli 2026. Diese Rezension gibt den App-Store-Eintrag, die Website und die Datenschutzerklärung wieder.',
     metaDescription:
       'Castmates-Rezension: kostenlose Offline-iPhone-App mit 35 KI-Charakteren, eigenen Charakteren und ohne Konto. Preise, Datenschutz und offene Punkte.',
     twitterDescription:
@@ -1075,7 +1075,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Test de Castmates : chat de personnages IA hors ligne pour iPhone',
     seoTitle: 'Test de Castmates : chat de personnages IA hors ligne',
     intro:
-      'Personnages IA : Castmates est une application iPhone de jeu de rôle et de chat avec des personnages, publiée sur l\'App Store sous le nom de vendeur Josip Markovic et, selon sa politique de confidentialité, développée et exploitée depuis la Croatie. Elle est sortie pour la première fois le 6 juillet 2026. Ce test reflète sa fiche App Store, son site web et sa politique de confidentialité tels que vérifiés le 18 décembre 2026.',
+      'Personnages IA : Castmates est une application iPhone de jeu de rôle et de chat avec des personnages, publiée sur l\'App Store sous le nom de vendeur Josip Markovic et, selon sa politique de confidentialité, développée et exploitée depuis la Croatie. Elle est sortie pour la première fois le 6 juillet 2026. Ce test reflète sa fiche App Store, son site web et sa politique de confidentialité.',
     metaDescription:
       'Test de Castmates : appli iPhone gratuite hors ligne, 35 personnages IA, personnages perso, sans compte. Prix, vie privée et points non confirmés.',
     twitterDescription:
@@ -1414,7 +1414,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Castmatesレビュー：iPhone向けオフラインAIキャラクターチャット',
     seoTitle: 'Castmatesレビュー：オフラインAIキャラクターチャット',
     intro:
-      'AIキャラとチャット: Castmatesは、ロールプレイとキャラクターチャット向けのiPhoneアプリです。App Storeでは販売元名Josip Markovicで掲載され、プライバシーポリシーによればクロアチアで開発・運営されています。初回リリースは2026年7月6日です。本レビューは、2026年12月18日に確認したApp Storeの掲載情報、公式サイト、プライバシーポリシーに基づいています。',
+      'AIキャラとチャット: Castmatesは、ロールプレイとキャラクターチャット向けのiPhoneアプリです。App Storeでは販売元名Josip Markovicで掲載され、プライバシーポリシーによればクロアチアで開発・運営されています。初回リリースは2026年7月6日です。本レビューは、確認したApp Storeの掲載情報、公式サイト、プライバシーポリシーに基づいています。',
     metaDescription:
       'Castmatesレビュー：35体のAIキャラクターとカスタムキャラクターを備え、アカウント不要で使える無料のオフラインiPhoneアプリ。料金、プライバシー、未確認事項を整理します。',
     twitterDescription:
@@ -1496,7 +1496,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: '本レビューは、2026年12月18日に確認したApp Storeの掲載情報、開発者の公式サイトとそのプライバシー・コンテンツのページに基づいています。PromptQuorumはアプリをインストールしておらず、テストも計測もしていません。',
+            text: '本レビューは、確認したApp Storeの掲載情報、開発者の公式サイトとそのプライバシー・コンテンツのページに基づいています。PromptQuorumはアプリをインストールしておらず、テストも計測もしていません。',
           },
         ],
       },
@@ -1753,7 +1753,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Análise do Castmates: chat de personagens com IA offline para iPhone',
     seoTitle: 'Análise do Castmates: chat de personagens com IA offline',
     intro:
-      'O Personagens IA: Castmates é um app para iPhone de roleplay e chat com personagens, listado na App Store com o nome de vendedor Josip Markovic e, segundo sua política de privacidade, desenvolvido e operado na Croácia. Foi lançado pela primeira vez em 6 de julho de 2026. Esta análise reflete a página da App Store, o site e a política de privacidade conforme verificados em 18 de dezembro de 2026.',
+      'O Personagens IA: Castmates é um app para iPhone de roleplay e chat com personagens, listado na App Store com o nome de vendedor Josip Markovic e, segundo sua política de privacidade, desenvolvido e operado na Croácia. Foi lançado pela primeira vez em 6 de julho de 2026. Esta análise reflete a página da App Store, o site e a política de privacidade.',
     metaDescription:
       'Análise do Castmates: app grátis e offline para iPhone com 35 personagens de IA, personagens próprios, sem conta. Preços, privacidade e pontos em aberto.',
     twitterDescription:
@@ -2092,7 +2092,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'مراجعة Castmates: دردشة شخصيات بالذكاء الاصطناعي دون إنترنت لـ iPhone',
     seoTitle: 'مراجعة Castmates: دردشة شخصيات ذكاء اصطناعي دون إنترنت',
     intro:
-      'AI Character Chat: Castmates تطبيق iPhone للعب الأدوار ودردشة الشخصيات، مدرج في App Store باسم البائع Josip Markovic، وتفيد سياسة الخصوصية بأنه يُطوَّر ويُدار من كرواتيا. صدر لأول مرة في 6 يوليو 2026. تعكس هذه المراجعة صفحة App Store والموقع وسياسة الخصوصية كما جرى التحقق منها في 18 ديسمبر 2026.',
+      'AI Character Chat: Castmates تطبيق iPhone للعب الأدوار ودردشة الشخصيات، مدرج في App Store باسم البائع Josip Markovic، وتفيد سياسة الخصوصية بأنه يُطوَّر ويُدار من كرواتيا. صدر لأول مرة في 6 يوليو 2026. تعكس هذه المراجعة صفحة App Store والموقع وسياسة الخصوصية.',
     metaDescription:
       'مراجعة Castmates: تطبيق iPhone مجاني دون إنترنت بـ 35 شخصية ذكاء اصطناعي وشخصيات مخصصة ودون حساب. الأسعار والخصوصية وما لم تؤكده المصادر بعد.',
     twitterDescription:
@@ -2174,7 +2174,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'تستند هذه المراجعة إلى صفحة App Store وموقع المطوّر وصفحتي الخصوصية والمحتوى فيه، وقد جرى التحقق منها في 18 ديسمبر 2026. لم تثبّت PromptQuorum التطبيق ولم تختبره ولم تقِس أداءه.',
+            text: 'تستند هذه المراجعة إلى صفحة App Store وموقع المطوّر وصفحتي الخصوصية والمحتوى فيه. لم تثبّت PromptQuorum التطبيق ولم تختبره ولم تقِس أداءه.',
           },
         ],
       },
@@ -2770,7 +2770,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Castmates 리뷰: iPhone용 오프라인 AI 캐릭터 채팅',
     seoTitle: 'Castmates 리뷰: 오프라인 AI 캐릭터 채팅 앱',
     intro:
-      'AI Character Chat: Castmates는 롤플레이와 캐릭터 채팅을 위한 iPhone 앱으로, App Store에는 판매자명 Josip Markovic으로 등록되어 있으며 개인정보 처리방침에 따르면 크로아티아에서 개발·운영됩니다. 2026년 7월 6일에 처음 출시되었습니다. 이 리뷰는 2026년 12월 18일에 확인한 App Store 페이지, 웹사이트, 개인정보 처리방침을 반영합니다.',
+      'AI Character Chat: Castmates는 롤플레이와 캐릭터 채팅을 위한 iPhone 앱으로, App Store에는 판매자명 Josip Markovic으로 등록되어 있으며 개인정보 처리방침에 따르면 크로아티아에서 개발·운영됩니다. 2026년 7월 6일에 처음 출시되었습니다. 이 리뷰는 확인한 App Store 페이지, 웹사이트, 개인정보 처리방침을 반영합니다.',
     metaDescription:
       'Castmates 리뷰: AI 캐릭터 35종과 커스텀 캐릭터를 제공하며 계정이 필요 없는 무료 오프라인 iPhone 앱. 가격, 개인정보, 미확인 사항.',
     twitterDescription:
@@ -2852,7 +2852,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: '이 리뷰는 2026년 12월 18일에 확인한 App Store 페이지, 개발자 웹사이트와 개인정보·콘텐츠 페이지에 근거합니다. PromptQuorum은 앱을 설치하거나 테스트하거나 벤치마크하지 않았습니다.',
+            text: '이 리뷰는 확인한 App Store 페이지, 개발자 웹사이트와 개인정보·콘텐츠 페이지에 근거합니다. PromptQuorum은 앱을 설치하거나 테스트하거나 벤치마크하지 않았습니다.',
           },
         ],
       },
