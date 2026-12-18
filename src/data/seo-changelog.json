@@ -110839,5 +110839,79 @@
       "period": "28d"
     },
     "deployedAt": null
+  },
+  {
+    "id": "5991a3bb-1be6-479d-8492-aca6ca7dfeb4",
+    "slug": "/power-local-llm/mineru-review",
+    "date": "2026-12-18T16:02:48.207Z",
+    "fields": [
+      {
+        "field": "en.seoTitle",
+        "old": "MinerU Review: Document Parser, Apache 2.0 Plus Terms",
+        "new": "MinerU Review: License, Install and PDF to Markdown"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "MinerU review: document parser under a custom Apache 2.0-based licence with OCR, cross-page tables and GPU support. pip install mineru, Python 3.11–3.14.",
+        "new": "MinerU review: license thresholds, install steps and PDF to Markdown output. A local parser with OCR and cross-page tables, plus a free desktop client."
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "MinerU Rezension: Parser, Apache 2.0 mit Zusatzbedingungen",
+        "new": "MinerU Rezension: PDF zu Markdown für LLM, auch auf CPU"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Avis MinerU\\u00a0: analyseur, Apache 2.0 avec conditions",
+        "new": "Avis MinerU\\u00a0: PDF vers Markdown pour LLM, en local"
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "MinerUレビュー：Apache 2.0ベースの独自ライセンス",
+        "new": "MinerUレビュー：PDFをMarkdownに変換"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "MinerU 评测：基于 Apache 2.0 的自定义许可证",
+        "new": "MinerU 评测：PDF 转 Markdown 与最新版本"
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "Reseña MinerU: analizador, Apache 2.0 con condiciones",
+        "new": "Reseña de MinerU: PDF a Markdown para LLM, en local"
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "Avaliação MinerU: analisador, Apache 2.0 com condições",
+        "new": "Avaliação do MinerU: PDF para Markdown, uso local"
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "مراجعة MinerU: محلّل بترخيص Apache 2.0 وشروط إضافية",
+        "new": "مراجعة MinerU: تحويل PDF إلى Markdown محليًا"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "مراجعة MinerU: محلّل بترخيص Apache 2.0 مع شروط إضافية وOCR ودمج الجداول عبر الصفحات وGPU. pip install mineru.",
+        "new": "مراجعة MinerU: محلّل بترخيص Apache 2.0 مع شروط إضافية وOCR ودمج الجداول عبر الصفحات وGPU. pip install mineru مع تطبيق سطح مكتب."
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "MinerU 리뷰: Apache 2.0 기반 맞춤 라이선스",
+        "new": "MinerU 리뷰: PDF를 Markdown으로 변환, 무료 조건"
+      }
+    ],
+    "reason": "full refresh: v4.4.6, MCP server, desktop client, new CLI, licence and RAM facts",
+    "queries": [
+      "mineru, mineru license, mineru github, mineru install"
+    ],
+    "baseline": {
+      "position": 9.86,
+      "impressions": 661,
+      "clicks": 2,
+      "ctr": 0.0030257186081694403,
+      "period": "28d"
+    },
+    "deployedAt": null
   }
 ]
