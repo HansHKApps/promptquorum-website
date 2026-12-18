@@ -108345,5 +108345,40 @@
       "period": "21 Nov to 18 Dec 2026 (de)"
     },
     "deployedAt": null
+  },
+  {
+    "id": "9f6de3a1-0a24-4e22-9e76-9b5e72400108",
+    "slug": "/prompt-bites/best-local-llm-for-sql-data-analysis",
+    "date": "2026-12-18T10:30:14.049Z",
+    "fields": [
+      {
+        "field": "fr.metaDescription",
+        "old": "Quel LLM local pour l\\'analyse de données et le SQL ? Choisissez un modèle de code à long contexte et faites-lui écrire du SQL ou du pandas.",
+        "new": "Quel LLM local choisir pour l\\'analyse de données et le SQL ? Prenez un modèle de code à long contexte et faites-lui écrire du SQL ou du code pandas."
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "¿Qué LLM local elegir para análisis de datos y SQL? Usa un modelo de código con contexto largo y deja que escriba el SQL o el código pandas que ejecutas en local.",
+        "new": "¿Qué LLM local elegir para SQL y análisis de datos? Usa un modelo de código con contexto largo y haz que escriba SQL o código pandas que ejecutas tú."
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Qual LLM local escolher para análise de dados e SQL? Use um modelo ajustado para código, com contexto longo, para escrever o SQL ou o código pandas que você executa localmente.",
+        "new": "Qual LLM local escolher para SQL e análise de dados? Use um modelo de código com contexto longo e deixe que ele escreva o SQL ou o pandas que você executa."
+      }
+    ],
+    "reason": "Full refresh: hedged claims, new leads, ES/FR/PT meta",
+    "queries": [
+      "best local llm for sql",
+      "best local llm for data analysis"
+    ],
+    "baseline": {
+      "position": 11.5,
+      "impressions": 699,
+      "clicks": 9,
+      "ctr": 0.012875536480686695,
+      "period": "28 days to 2026-12-18 (en)"
+    },
+    "deployedAt": null
   }
 ]
