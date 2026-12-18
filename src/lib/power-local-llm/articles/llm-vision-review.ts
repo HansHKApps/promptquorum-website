@@ -681,7 +681,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "So erhalten Sie es": "[Apache-2.0-Lizenz auf GitHub](https://github.com/valentinfrlch/ha-llmvision)"
           }
         ],
-        "note": "Geprüfte Version: 1.7.2 (3. September 2026, GitHub). Das Integrations-Manifest im Repository nennt noch 1.7.1 und die Website v1.7.0, beide hinken dem Release also hinterher. Eine Mindestversion von Home Assistant nennt das Repository nicht; Nutzer von Home Assistant Container müssen den Ordner /media womöglich einbinden. Am 6. November 2026 erschien die Vorabversion [1.7.3-beta.1](https://github.com/valentinfrlch/ha-llmvision/releases/tag/v1.7.3-beta.1); sie ist nicht die stabile Version."
+        "note": "Geprüfte Version: 1.7.2 (3. September 2026, GitHub). Das Integrations-Manifest im Repository nennt noch 1.7.1 und die Website v1.7.0, beide hinken dem Release also hinterher. Für die Integration selbst nennen Manifest und HACS-Datei keine Mindestversion von Home Assistant, der Blueprint Event Summary verlangt 2024.10.0 oder neuer; Nutzer von Home Assistant Container müssen den Ordner /media womöglich einbinden. Am 6. November 2026 erschien die Vorabversion [1.7.3-beta.1](https://github.com/valentinfrlch/ha-llmvision/releases/tag/v1.7.3-beta.1); sie ist nicht die stabile Version."
       },
       "gettingStarted": {
         "id": "getting-started",
@@ -788,7 +788,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "**Leistung.** Erkennungsgenauigkeit, Latenz, Hardwarebedarf und Kosten pro Anfrage sind ungetestet, und die Website nennt keine Hardwareanforderung.",
           "**Rein lokaler Betrieb.** Die Dokumentation beschreibt Ollama, Open WebUI und LocalAI als selbst betriebene Anbieter, ihre Anleitung zum Befragen von Assist nennt aber Konversations-Integrationen von OpenAI, Google und Anthropic; eine durchgängig lokale Einrichtung ist dort also nicht dokumentiert.",
-          "**Home-Assistant-Version.** Eine Mindestversion nennt das Repository nicht.",
+          "**Home-Assistant-Version.** Manifest und HACS-Datei der Integration nennen keine; der Blueprint Event Summary verlangt 2024.10.0 oder neuer.",
           "**Hardwarebedarf von Glimpse-v1.** Der Entwickler nennt Downloadgrößen, aber keine RAM- oder VRAM-Anforderung, und die Gemma-Bedingungen enthalten Nutzungsbeschränkungen, die Sie lesen sollten."
         ]
       },
@@ -855,13 +855,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "Kann ich Home Assistant fragen, was an der Haustür passiert ist?",
             "a": "Ja, wenn Ereignisse in der Zeitleiste gespeichert werden, eine Konversations-Integration mit Assist verbunden ist und Sie das kurze Skript aus der Dokumentation ergänzen, das die Ereignisse zurückgibt. Die dokumentierten Beispiele sind Cloud-Integrationen."
+          },
+          {
+            "q": "Kann LLM Vision Ereignisse auf Deutsch beschreiben?",
+            "a": "Einstellbar ist es, getestet haben wir es nicht. In Version 1.7.2 gibt es eine deutsche Oberfläche für die Einrichtung und „German“ als Timeline-Sprache. System-Prompt, Titel-Prompt und der Prompt im Blueprint sind ab Werk englisch und lassen sich ändern; schreiben Sie dort dazu, dass das Modell auf Deutsch antworten soll. Wie gut das gelingt, hängt vom Modell ab, und Glimpse-v1 versteht nur Englisch. Die erste Sofortmeldung des Blueprints („… has detected activity.“) ist fest auf Englisch hinterlegt."
+          },
+          {
+            "q": "Warum kommen Meldungen, obwohl nichts passiert ist („No activity observed“)?",
+            "a": "Der Standard-Prompt des Blueprints weist das Modell an, genau diesen Satz zu antworten, wenn es keine Bewegung erkennt. Gegensteuern können Sie im Blueprint mit „Condition to Notify“ (eigene Bedingung für Benachrichtigungen) und mit dem Cooldown. Die experimentelle Option „Important“ lässt die KI Ereignisse einstufen und meldet als unwichtig eingestufte nicht; kritische Ereignisse übergehen dann „Nicht stören“, und die KI kann sich irren."
           }
         ]
       },
       "verdict": {
         "id": "verdict",
         "title": "Fazit",
-        "content": "LLM Vision macht aus Kamerabildern, Videos und Frigate-Ereignissen in Home Assistant Text mithilfe eines Vision-Modells Ihrer Wahl, ist unter Apache-2.0 kostenlos, und ein Beta-Branch zu 1.7.3 erhielt am 12. November 2026 Commits. Dagegen bringt es kein eigenes Modell mit, Cloud-Anbieter erhalten Ihre Einzelbilder, weder Mindestversion von Home Assistant noch Hardwareanforderung sind angegeben, das eigene Glimpse-v1 versteht nur Englisch, und Genauigkeit und Geschwindigkeit sind ungetestet. Es eignet sich für Home-Assistant-Besitzer, die Ollama, Open WebUI oder LocalAI selbst betreiben können; wer Einzelbilder an einen Cloud-Anbieter schickt, sollte zuvor dessen Bedingungen lesen."
+        "content": "LLM Vision macht aus Kamerabildern, Videos und Frigate-Ereignissen in Home Assistant Text mithilfe eines Vision-Modells Ihrer Wahl, ist unter Apache-2.0 kostenlos, und ein Beta-Branch zu 1.7.3 erhielt am 12. November 2026 Commits. Dagegen bringt es kein eigenes Modell mit, Cloud-Anbieter erhalten Ihre Einzelbilder, für die Integration selbst sind weder eine Mindestversion von Home Assistant (der Blueprint verlangt 2024.10.0) noch Hardwareanforderungen angegeben, das eigene Glimpse-v1 versteht nur Englisch, und Genauigkeit und Geschwindigkeit sind ungetestet. Es eignet sich für Home-Assistant-Besitzer, die Ollama, Open WebUI oder LocalAI selbst betreiben können; wer Einzelbilder an einen Cloud-Anbieter schickt, sollte zuvor dessen Bedingungen lesen."
       },
       "sources": {
         "id": "sources",
@@ -876,7 +884,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Modellkarte Glimpse-v1](https://huggingface.co/llmvision/glimpse-v1) — Lizenz, Einsatzzweck und Grenzen.",
           "[Glimpse-v1 in der Ollama Library](https://ollama.com/llmvision/glimpse-v1) — Downloadgrößen und bekannte Grenzen.",
           "[GitHub-Vorabversion v1.7.3-beta.1](https://github.com/valentinfrlch/ha-llmvision/releases/tag/v1.7.3-beta.1) — Vorabversion vom 6. November 2026.",
-          "[Frigate-Dokumentation: Review Summaries](https://docs.frigate.video/configuration/genai/genai_review/) und [Frigate auf GitHub](https://github.com/blakeblackshear/frigate) — integrierte generative KI und MIT-Lizenz."
+          "[Frigate-Dokumentation: Review Summaries](https://docs.frigate.video/configuration/genai/genai_review/) und [Frigate auf GitHub](https://github.com/blakeblackshear/frigate) — integrierte generative KI und MIT-Lizenz.",
+          "[Blueprint Event Summary (v1.7.2)](https://github.com/valentinfrlch/ha-llmvision/blob/v1.7.2/blueprints/event_summary.yaml) — Standard-Prompts, Benachrichtigungsoptionen, Home-Assistant-Mindestversion.",
+          "[Konfigurationscode (v1.7.2)](https://github.com/valentinfrlch/ha-llmvision/blob/v1.7.2/custom_components/llmvision/config_flow.py) — System-Prompts und Timeline-Sprachen."
         ]
       },
       "relatedReading": {
@@ -1899,7 +1909,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "入手方法": "[GitHubのApache-2.0ライセンス](https://github.com/valentinfrlch/ha-llmvision)"
           }
         ],
-        "note": "確認したバージョン：1.7.2（2026年9月3日、GitHub）。リポジトリ内の連携マニフェストはまだ1.7.1、サイトはv1.7.0と記載しており、どちらもリリースより遅れています。リポジトリには対応するHome Assistantの最小バージョンの記載がなく、Home Assistant Containerでは/mediaフォルダーのマウントが必要な場合があります。2026年11月6日にはプレリリース版[1.7.3-beta.1](https://github.com/valentinfrlch/ha-llmvision/releases/tag/v1.7.3-beta.1)が公開されましたが、安定版ではありません。"
+        "note": "確認したバージョン：1.7.2（2026年9月3日、GitHub）。リポジトリ内の連携マニフェストはまだ1.7.1、サイトはv1.7.0と記載しており、どちらもリリースより遅れています。連携本体のマニフェストとHACS設定にはHome Assistantの最小バージョンの記載がありません（ブループリントEvent Summaryは2024.10.0以降が必要です）。また、Home Assistant Containerでは/mediaフォルダーのマウントが必要な場合があります。2026年11月6日にはプレリリース版[1.7.3-beta.1](https://github.com/valentinfrlch/ha-llmvision/releases/tag/v1.7.3-beta.1)が公開されましたが、安定版ではありません。"
       },
       "gettingStarted": {
         "id": "getting-started",
@@ -2006,7 +2016,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "**性能。** 検出精度、遅延、必要なハードウェア、クエリあたりの費用は未検証で、サイトにもハードウェア要件の記載はありません。",
           "**完全ローカル動作。** ドキュメントはOllama、Open WebUI、LocalAIをセルフホストのプロバイダーとして説明していますが、Assistに尋ねる手順で挙げているのはOpenAI、Google、Anthropicの会話連携であり、エンドツーエンドのローカル構成はそこに記載されていません。",
-          "**Home Assistantのバージョン。** リポジトリに最小バージョンの記載はありません。",
+          "**Home Assistantのバージョン。** 連携本体には最小バージョンの記載がありませんが、ブループリントEvent Summaryは2024.10.0以降を必要とします。",
           "**Glimpse-v1の必要ハードウェア。** 開発者はダウンロードサイズを示していますが、RAMやVRAMの要件は示していません。Gemmaの規約には利用制限があるため、確認してください。"
         ]
       },
@@ -2073,13 +2083,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "玄関で何があったかHome Assistantに尋ねられますか？",
             "a": "はい。イベントをタイムラインに保存し、会話連携をAssistに接続し、イベントを返す短いスクリプトをドキュメントから追加すれば可能です。ドキュメントの例はクラウド連携です。"
+          },
+          {
+            "q": "LLM Visionの通知や要約は日本語にできますか？",
+            "a": "プロンプトは書き換えられますが、PromptQuorumは日本語出力を試していません。バージョン1.7.2では設定画面に日本語の翻訳がある一方、タイムライン言語（イベントのアイコン付けに使う言語）の選択肢に日本語はありません。システムプロンプト、タイトルプロンプト、ブループリントのプロンプトは初期状態が英語なので、日本語で答えるよう指示を書き足してください。結果はモデル次第で、Glimpse-v1は英語のみです。ブループリントが最初に送る通知文「… has detected activity.」は英語で固定されています。"
           }
         ]
       },
       "verdict": {
         "id": "verdict",
         "title": "結論",
-        "content": "LLM Visionは、Home Assistantのカメラ画像・動画・Frigateイベントを、選んだビジョンモデルでテキストに変換する無料のApache-2.0連携で、1.7.3のベータ版ブランチには2026年11月12日にコミットがありました。一方で、独自のモデルは付属せず、クラウドプロバイダーにはフレームが送られ、Home Assistantの最小バージョンやハードウェア要件の記載はなく、開発者のGlimpse-v1は英語のみで、精度と速度は未検証です。Ollama、Open WebUI、LocalAIを自分で動かせるHome Assistantユーザーに向いており、クラウドプロバイダーにフレームを送る場合は、先にそのプロバイダーの規約を確認してください。"
+        "content": "LLM Visionは、Home Assistantのカメラ画像・動画・Frigateイベントを、選んだビジョンモデルでテキストに変換する無料のApache-2.0連携で、1.7.3のベータ版ブランチには2026年11月12日にコミットがありました。一方で、独自のモデルは付属せず、クラウドプロバイダーにはフレームが送られ、連携本体にはHome Assistantの最小バージョン（ブループリントは2024.10.0以降）やハードウェア要件の記載はなく、開発者のGlimpse-v1は英語のみで、精度と速度は未検証です。Ollama、Open WebUI、LocalAIを自分で動かせるHome Assistantユーザーに向いており、クラウドプロバイダーにフレームを送る場合は、先にそのプロバイダーの規約を確認してください。"
       },
       "sources": {
         "id": "sources",
@@ -2094,7 +2108,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Glimpse-v1のモデルカード](https://huggingface.co/llmvision/glimpse-v1) — ライセンス、想定用途、制限事項。",
           "[OllamaライブラリのGlimpse-v1](https://ollama.com/llmvision/glimpse-v1) — ダウンロードサイズと既知の制限。",
           "[GitHubプレリリースv1.7.3-beta.1](https://github.com/valentinfrlch/ha-llmvision/releases/tag/v1.7.3-beta.1) — 2026年11月6日のプレリリース。",
-          "[Frigateドキュメント：review summaries](https://docs.frigate.video/configuration/genai/genai_review/)と[GitHubのFrigate](https://github.com/blakeblackshear/frigate) — 内蔵の生成AIとMITライセンス。"
+          "[Frigateドキュメント：review summaries](https://docs.frigate.video/configuration/genai/genai_review/)と[GitHubのFrigate](https://github.com/blakeblackshear/frigate) — 内蔵の生成AIとMITライセンス。",
+          "[ブループリントEvent Summary（v1.7.2）](https://github.com/valentinfrlch/ha-llmvision/blob/v1.7.2/blueprints/event_summary.yaml) — 初期プロンプト、通知文、Home Assistantの最小バージョン。",
+          "[設定画面のコード（v1.7.2）](https://github.com/valentinfrlch/ha-llmvision/blob/v1.7.2/custom_components/llmvision/config_flow.py) — システムプロンプトとタイムライン言語。"
         ]
       },
       "relatedReading": {
@@ -3523,7 +3539,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "구하는 방법": "[GitHub의 Apache-2.0 라이선스](https://github.com/valentinfrlch/ha-llmvision)"
           }
         ],
-        "note": "확인한 버전: 1.7.2(2026년 9월 3일, GitHub). 저장소의 통합 매니페스트는 아직 1.7.1, 웹사이트는 v1.7.0으로 표기해 둘 다 릴리스보다 뒤처져 있습니다. 저장소에는 Home Assistant 최소 버전이 명시되어 있지 않으며, Home Assistant Container 사용자는 /media 폴더를 마운트해야 할 수 있습니다. 2026년 11월 6일에는 사전 릴리스 [1.7.3-beta.1](https://github.com/valentinfrlch/ha-llmvision/releases/tag/v1.7.3-beta.1)이 게시되었으며, 안정 버전은 아닙니다."
+        "note": "확인한 버전: 1.7.2(2026년 9월 3일, GitHub). 저장소의 통합 매니페스트는 아직 1.7.1, 웹사이트는 v1.7.0으로 표기해 둘 다 릴리스보다 뒤처져 있습니다. 통합 자체의 매니페스트와 HACS 파일에는 Home Assistant 최소 버전이 없고(Event Summary 블루프린트는 2024.10.0 이상 필요), Home Assistant Container 사용자는 /media 폴더를 마운트해야 할 수 있습니다. 2026년 11월 6일에는 사전 릴리스 [1.7.3-beta.1](https://github.com/valentinfrlch/ha-llmvision/releases/tag/v1.7.3-beta.1)이 게시되었으며, 안정 버전은 아닙니다."
       },
       "gettingStarted": {
         "id": "getting-started",
@@ -3630,7 +3646,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "**성능.** 탐지 정확도, 지연 시간, 하드웨어 요구 사항, 쿼리당 비용은 테스트하지 않았으며 사이트에도 하드웨어 요구 사항이 없습니다.",
           "**완전한 로컬 운영.** 문서는 Ollama, Open WebUI, LocalAI를 자체 호스팅 제공업체로 설명하지만, Assist에 질문하는 안내에서는 OpenAI, Google, Anthropic의 대화 통합을 들고 있어 처음부터 끝까지 로컬로 구성하는 방법은 거기에 없습니다.",
-          "**Home Assistant 버전.** 저장소에는 최소 버전이 명시되어 있지 않습니다.",
+          "**Home Assistant 버전.** 통합 자체에는 최소 버전이 명시되어 있지 않지만, Event Summary 블루프린트는 2024.10.0 이상이 필요합니다.",
           "**Glimpse-v1의 하드웨어 요구 사항.** 개발자는 다운로드 크기는 밝히지만 RAM이나 VRAM 요구 사항은 제시하지 않으며, Gemma 약관에는 읽어 봐야 할 사용 제한이 있습니다."
         ]
       },
@@ -3697,13 +3713,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "현관에서 무슨 일이 있었는지 Home Assistant에 물을 수 있나요?",
             "a": "네. 이벤트가 타임라인에 저장되고, 대화 통합이 Assist에 연결되어 있으며, 이벤트를 돌려주는 짧은 스크립트를 문서에서 추가하면 됩니다. 문서의 예시는 클라우드 통합입니다."
+          },
+          {
+            "q": "LLM Vision의 알림과 요약을 한국어로 받을 수 있나요?",
+            "a": "프롬프트는 고칠 수 있지만 PromptQuorum은 한국어 출력을 시험하지 않았습니다. 1.7.2 버전에는 설정 화면의 한국어 번역 파일이 없고, 타임라인 언어(이벤트 아이콘을 정하는 데 쓰는 언어) 선택지에도 한국어가 없습니다. 시스템 프롬프트, 제목 프롬프트, 블루프린트의 프롬프트는 기본값이 영어이므로 한국어로 답하라는 지시를 직접 넣으세요. 결과는 모델에 따라 다르며 Glimpse-v1은 영어만 지원합니다. 블루프린트가 처음 보내는 알림 문구 \"… has detected activity.\"는 영어로 고정되어 있습니다."
           }
         ]
       },
       "verdict": {
         "id": "verdict",
         "title": "결론",
-        "content": "LLM Vision은 선택한 비전 모델로 Home Assistant의 카메라 이미지, 영상, Frigate 이벤트를 텍스트로 바꿔 주고, Apache-2.0 라이선스로 무료이며, 1.7.3 베타 브랜치에는 2026년 11월 12일에 커밋이 있었습니다. 반면 자체 모델이 없고, 클라우드 제공업체는 프레임을 받으며, Home Assistant 최소 버전이나 하드웨어 요구 사항이 명시되어 있지 않고, 개발자의 Glimpse-v1은 영어만 지원하며, 정확도와 속도는 테스트되지 않았습니다. Ollama, Open WebUI, LocalAI를 직접 운영할 수 있는 Home Assistant 사용자에게 적합하며, 클라우드 제공업체로 프레임을 보내려면 먼저 해당 업체의 약관을 읽어 보세요."
+        "content": "LLM Vision은 선택한 비전 모델로 Home Assistant의 카메라 이미지, 영상, Frigate 이벤트를 텍스트로 바꿔 주고, Apache-2.0 라이선스로 무료이며, 1.7.3 베타 브랜치에는 2026년 11월 12일에 커밋이 있었습니다. 반면 자체 모델이 없고, 클라우드 제공업체는 프레임을 받으며, 통합 자체의 Home Assistant 최소 버전(블루프린트는 2024.10.0 이상)이나 하드웨어 요구 사항이 명시되어 있지 않고, 개발자의 Glimpse-v1은 영어만 지원하며, 정확도와 속도는 테스트되지 않았습니다. Ollama, Open WebUI, LocalAI를 직접 운영할 수 있는 Home Assistant 사용자에게 적합하며, 클라우드 제공업체로 프레임을 보내려면 먼저 해당 업체의 약관을 읽어 보세요."
       },
       "sources": {
         "id": "sources",
@@ -3718,7 +3738,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Glimpse-v1 모델 카드](https://huggingface.co/llmvision/glimpse-v1) — 라이선스, 용도, 한계.",
           "[Ollama 라이브러리의 Glimpse-v1](https://ollama.com/llmvision/glimpse-v1) — 다운로드 크기와 알려진 한계.",
           "[GitHub 사전 릴리스 v1.7.3-beta.1](https://github.com/valentinfrlch/ha-llmvision/releases/tag/v1.7.3-beta.1) — 2026년 11월 6일 사전 릴리스.",
-          "[Frigate 문서: review summaries](https://docs.frigate.video/configuration/genai/genai_review/)와 [GitHub의 Frigate](https://github.com/blakeblackshear/frigate) — 내장 생성형 AI와 MIT 라이선스."
+          "[Frigate 문서: review summaries](https://docs.frigate.video/configuration/genai/genai_review/)와 [GitHub의 Frigate](https://github.com/blakeblackshear/frigate) — 내장 생성형 AI와 MIT 라이선스.",
+          "[Event Summary 블루프린트(v1.7.2)](https://github.com/valentinfrlch/ha-llmvision/blob/v1.7.2/blueprints/event_summary.yaml) — 기본 프롬프트, 알림 문구, Home Assistant 최소 버전.",
+          "[설정 코드(v1.7.2)](https://github.com/valentinfrlch/ha-llmvision/blob/v1.7.2/custom_components/llmvision/config_flow.py) — 시스템 프롬프트와 타임라인 언어."
         ]
       },
       "relatedReading": {
