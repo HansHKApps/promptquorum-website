@@ -393,3 +393,71 @@ Copy check: the only 8-word matches with saved source pages are the words inside
 - "netherlands net metering ending 2027": business.gov.nl, gaslicht, benelux-solar
 - Replaced after refusing or failing (not retried): pv-magazine.de, pv-magazine.com, nltimes.nl, coolblue.nl, pv-tech.org, iea.org, kvk.nl
 - Gaps filled from primary sources: netting of fees against compensation (including a negative result), fee transparency from 2027, worked example, contract types, dynamic contracts, registration, small-connection scope, double energy tax on batteries, sales warning
+
+## 2026-12-18 (vs 5270fe845)
+- Dutch net metering ends January 1, 2027. Until 2030, feed-in pay is at least 50% of the ex-tax price, before possible fees. Impact on balcony solar.
+- **After feed-in fees, fed-in power typically earns very little.** The consumer information centre Milieu Centraal puts the net figure at around 1.25 cents per kWh with a fixed or variable contract. The Dutch government states that compensation and fees are offset against each other, so it is possibl
+- **Worked example with the numbers above (illustration, not a forecast):** until the end of 2026, feeding in 3,000 kWh and drawing 4,000 kWh means paying for 1,000 kWh, plus any feed-in fee your supplier already charges. From 2027 you pay your contract price, including energy tax and VAT, for all 4,0
+- Independent consumer guidance: end of netting, direct-use share
+- The sources behind this page (the law, ACM and Milieu Centraal) describe compensation for fed-in power in general terms and do not set a separate rate for plug-in systems. The general rules are therefore the reference: until January 1, 2030, at least 50% of the price excluding energy tax and VAT per
+- ينتهي saldering الهولندي في 1 يناير 2027. حتى 2030 لا يقل تعويض التصدير عن 50% من السعر دون ضرائب، قبل خصم أي رسوم. الأثر على طاقة الشرفة الشمسية.
+- **بعد خصم رسوم التصدير، لا تدرّ الكهرباء المُصدَّرة عادةً إلا القليل جدًا.** يقدّر مركز معلومات المستهلك Milieu Centraal المبلغ الصافي بنحو 1.25 سنت لكل kWh في العقد الثابت أو المتغير. وتذكر الحكومة الهولندية أن التعويض والرسوم يُخصم أحدهما من الآخر، فقد لا يبقى شيء، وحين تفوق الرسوم التعويض يصبح ال
+- **مثال بالأرقام السابقة (للتوضيح لا للتنبؤ):** حتى نهاية 2026 يعني تصدير 3,000 kWh وسحب 4,000 kWh دفع ثمن 1,000 kWh، إضافةً إلى أي رسوم تصدير تفرضها شركتك حاليًا. ومن 2027 تدفع سعر عقدك، شاملًا ضريبة الطاقة وضريبة القيمة المضافة، عن الـ 4,000 kWh كلها، وتتلقى تعويض 3,000 kWh مطروحًا منه رسوم التصدير
+- معلومات مستقلة للمستهلكين: انتهاء المقاصة، ونسبة الاستخدام المباشر
+- تصف مصادر هذه الصفحة (القانون وACM وMilieu Centraal) التعويض عن الكهرباء المُصدَّرة بصورة عامة ولا تحدد سعرًا منفصلًا للأنظمة القابلة للتوصيل بالمقبس. لذلك تبقى القواعد العامة هي المرجع: حتى 1 يناير 2030 يجب ألا يقل التعويض عن 50% من السعر دون ضريبة الطاقة وضريبة القيمة المضافة لكل kWh، مع خصم أي رس
+- **Nach Abzug der Einspeisegebühren bringt eingespeister Strom typischerweise sehr wenig ein.** Die Verbraucherinformationsstelle Milieu Centraal beziffert den Nettobetrag bei einem Fest- oder variablen Vertrag auf rund 1,25 Cent pro kWh. Laut niederländischer Regierung werden Vergütung und Gebühren 
+- **Rechenbeispiel mit den obigen Zahlen (Veranschaulichung, keine Prognose):** Bis Ende 2026 bedeutet 3.000 kWh Einspeisung bei 4.000 kWh Bezug, dass Sie 1.000 kWh bezahlen, zuzüglich etwaiger Einspeisegebühren, die Ihr Versorger schon heute erhebt. Ab 2027 zahlen Sie für alle 4.000 kWh Ihren Vertrag
+- Unabhängige Verbraucherinformation: Ende der Verrechnung, Direktnutzungsanteil
+- Die Quellen dieser Seite (Gesetz, ACM und Milieu Centraal) beschreiben die Vergütung für eingespeisten Strom allgemein und legen keinen eigenen Satz für Steckersolargeräte fest. Maßgeblich sind daher die allgemeinen Regeln: bis zum 1. Januar 2030 mindestens 50 % des Preises ohne Energiesteuer und Me
+- Fin del saldering neerlandés el 1 de enero de 2027. Hasta 2030, mínimo del 50 % del precio sin impuestos, antes de posibles cargos. Solar de balcón.
+- **Una vez descontados los cargos por inyección, la electricidad inyectada suele rendir muy poco.** El centro de información al consumidor Milieu Centraal sitúa la cifra neta en torno a 1,25 céntimos por kWh con un contrato fijo o variable. El Gobierno neerlandés indica que la compensación y los carg
+- **Ejemplo con las cifras anteriores (ilustrativo, no una previsión):** hasta finales de 2026, inyectar 3.000 kWh y consumir 4.000 kWh significa pagar 1.000 kWh, más los cargos por inyección que tu comercializadora ya cobre. A partir de 2027 pagas el precio de tu contrato, con impuesto energético e I
+- Información independiente para consumidores: fin de la compensación, proporción de uso directo
+- Las fuentes de esta página (la ley, la ACM y Milieu Centraal) describen la compensación por la electricidad inyectada de forma general y no fijan una tarifa aparte para los sistemas enchufables. Por eso la referencia son las reglas generales: hasta el 1 de enero de 2030, al menos el 50 % del precio 
+- Fin du saldering néerlandais le 1er janvier 2027. Jusqu\'en 2030, au moins 50 % du prix hors taxes, avant frais éventuels. Effets sur le solaire de balcon.
+- **Après déduction des frais d’injection, l’électricité injectée rapporte généralement très peu.** Le centre d’information des consommateurs Milieu Centraal situe le montant net à environ 1,25 centime par kWh avec un contrat fixe ou variable. Le gouvernement néerlandais indique que la rémunération et
+- **Exemple avec les chiffres ci-dessus (illustration, pas une prévision) :** jusqu’à fin 2026, injecter 3 000 kWh et soutirer 4 000 kWh revient à payer 1 000 kWh, plus les frais d’injection éventuellement déjà facturés. À partir de 2027, vous payez le prix de votre contrat, taxe énergétique et TVA co
+- Information indépendante pour les consommateurs : fin de la compensation, part d\'usage direct
+- Les sources de cette page (la loi, l\'ACM et Milieu Centraal) décrivent la rémunération de l\'électricité injectée en termes généraux et ne fixent pas de tarif distinct pour les systèmes prêts à brancher. Les règles générales font donc référence : jusqu\'au 1er janvier 2030, au moins 50 % du prix ho
+- オランダのサルデリングは2027年1月1日に終了。2030年まで、売電の対価は税抜き電気料金の50％以上（手数料控除前）。バルコニーソーラーへの影響を解説します。
+- **送電手数料を差し引くと、送電した電力の収入は通常ごくわずかです。** 消費者向け情報機関Milieu Centraalは、固定または変動料金の契約で、正味で1kWhあたり約1.25セントとしています。オランダ政府は、対価と手数料は相殺されるため何も残らないことがあり、手数料が対価を上回る場合は送電すると費用がかかると説明しています。Milieu Centraalは、一部の小規模事業者は正味でマイナスの金額を請求しており、ACMによるとその場合は禁止されていないとしています（料金が不合理にならない限り）。
+- **上の数値を使った試算（予測ではなく例示）：** 2026年末までは、3,000 kWhを送電し4,000 kWhを購入すると1,000 kWh分の支払いです（事業者がすでに送電手数料を課している場合はその分も加わります）。2027年からは4,000 kWhすべてにエネルギー税とVATを含む契約価格を支払い、3,000 kWh分の対価から送電手数料を差し引いた額を受け取ります。正味1kWhあたり1.25セントなら年間約37.50ユーロです。実際の金額は契約次第です。これは屋根設置規模の数値で、バルコニー用の送電量はこれよりずっと少なくなります。
+- 独立した消費者向け情報：ネットメータリングの終了、直接利用の割合
+- このページの出典（法律、ACM、Milieu Centraal）は、送電した電気への対価を一般的に説明しており、プラグイン式システム向けの別料金は定めていません。そのため一般ルールが基準になります。2030年1月1日までは、1 kWhあたりエネルギー税とVATを除く価格の50％以上で、送電手数料があればそれが差し引かれます。ご自身の接続がどう扱われるかは事業者に確認してください。小型のプラグイン式は通常、屋根設置型より送電の割合が小さく、直接使った電気には課税されません。
+- 네덜란드 살더링이 2027년 1월 1일 종료됩니다. 2030년까지 역송 보상은 세전 전기요금의 50% 이상(수수료 차감 전)이어야 합니다. 발코니 태양광에 미치는 영향.
+- **역송 수수료를 빼고 나면 역송 전력의 수익은 보통 매우 적습니다.** 소비자 정보 기관 Milieu Centraal은 고정 또는 변동 요금 계약에서 순액을 kWh당 약 1.25센트로 봅니다. 네덜란드 정부는 보상과 수수료가 서로 상계되므로 남는 것이 없을 수 있고, 수수료가 보상보다 크면 역송에 돈이 든다고 설명합니다. Milieu Centraal은 일부 소규모 공급사가 순액 마이너스를 청구하며, ACM에 따르면 이 경우 금지되지 않는다고 덧붙입니다(요금이 불합리하지 않은 경우).
+- **위 수치를 이용한 예시(예측이 아닌 설명용):** 2026년 말까지는 3,000 kWh를 역송하고 4,000 kWh를 사용하면 1,000 kWh만 요금을 냅니다(공급사가 이미 역송 수수료를 부과한다면 그 금액이 더해집니다). 2027년부터는 4,000 kWh 전부에 에너지세와 부가세를 포함한 계약 가격을 내고, 3,000 kWh의 보상에서 역송 수수료를 뺀 금액을 받습니다. 순액 kWh당 1.25센트라면 연간 약 37.50유로입니다. 실제 금액은 계약에 따라 다릅니다. 이는 지붕형 규모의 수치이며 발코니 시스템의 역송량은 훨씬 
+- 독립 소비자 정보: 넷미터링 종료, 직접 사용 비율
+- 이 글의 출처(법률, ACM, Milieu Centraal)는 역송 전기에 대한 보상을 일반적으로 설명할 뿐, 플러그인 시스템에 대한 별도 요율은 정하지 않습니다. 따라서 일반 규칙이 기준이 됩니다. 2030년 1월 1일까지는 kWh당 에너지세와 부가세를 제외한 가격의 50% 이상이며, 역송 수수료가 있으면 그만큼 차감됩니다. 본인의 접속을 어떻게 처리하는지 공급사에 문의하십시오. 소형 플러그인 시스템은 보통 지붕형보다 역송 비율이 낮으며, 직접 사용한 전기에는 세금이 붙지 않습니다.
+- Fim do saldering holandês em 1º de janeiro de 2027. Até 2030, mínimo de 50% do preço sem impostos, antes de possíveis taxas. Solar de varanda.
+- **Depois das taxas de injeção, a energia injetada costuma render muito pouco.** O centro de informação ao consumidor Milieu Centraal estima o valor líquido em cerca de 1,25 centavo de euro por kWh em um contrato fixo ou variável. O governo holandês informa que a remuneração e as taxas são compensada
+- **Exemplo com os números acima (ilustração, não previsão):** até o fim de 2026, injetar 3.000 kWh e consumir 4.000 kWh significa pagar 1.000 kWh, mais as taxas de injeção que seu fornecedor já cobre. A partir de 2027, você paga o preço do seu contrato, com imposto de energia e IVA, pelos 4.000 kWh, 
+- Orientação independente ao consumidor: fim da compensação, parcela de uso direto
+- As fontes desta página (a lei, a ACM e a Milieu Centraal) descrevem a compensação pela eletricidade injetada de forma geral e não fixam uma tarifa separada para sistemas plug-in. Por isso, as regras gerais são a referência: até 1º de janeiro de 2030, pelo menos 50% do preço sem imposto de energia e 
+- 荷兰saldering制度将于2027年1月1日终止。到2030年，供电商支付的上网补偿不得低于不含能源税和增值税电价的50%（扣除上网费用前）。本文解读对阳台光伏的影响。
+- **扣除上网费用后，上网电力的收入通常很低。** 消费者信息机构Milieu Centraal称，固定或浮动价格合同下的净额约为每度1.25欧分。荷兰政府指出，补偿与费用相互抵扣，因此可能什么都不剩；当费用高于补偿时，向电网送电反而要付钱。Milieu Centraal提到少数小型供电商收取净负金额，ACM称在其情况下并不违法（前提是电价不至于不合理）。
+- **沿用上文数字的算例（仅为示意，并非预测）：** 到2026年底，上网3,000 kWh、用电4,000 kWh，只需支付1,000 kWh（如供电商目前已收取上网费用，还需另加）。自2027年起，您要为全部4,000 kWh按合同价格（含能源税和增值税）付费，并获得3,000 kWh的补偿减去上网费用。按每度净1.25欧分计，一年约37.50欧元。实际金额取决于您的合同。以上是屋顶系统规模的数字，阳台系统的上网电量要少得多。
+- 本页的出处（法律、ACM和Milieu Centraal）只一般性地说明上网电力的补偿，没有为即插即用系统另设费率。因此以一般规则为准：至2030年1月1日，每度电的补偿不得低于不含能源税和增值税价格的50%，如有上网费用则需扣除。请向供电商确认它如何处理您的接入。小型即插即用系统的上网比例通常低于屋顶系统，直接使用的电力不征税。
+
+## Independent review fixes (vs 5270fe845): 35 removed or replaced lines
+
+Meta descriptions (fees are offset against the compensation, so a bare "50%" read as money actually paid):
+1. EN meta: "must be at least 50% of the ex-tax power price" now ends "before possible fees".
+2. AR meta: same floor, now states it is before any fees are deducted.
+3. ES meta: "se paga al menos" (is paid) was the HIGH finding; now "mínimo ... antes de posibles cargos".
+4. FR meta: "est dû" replaced by the floor "avant frais éventuels".
+5. JA meta: adds "before fees" in brackets.
+6. KO meta: adds "before fees are deducted".
+7. PT meta: "o pagamento mínimo é" (HIGH finding) now "mínimo ... antes de possíveis taxas".
+8. ZH meta: adds "before feed-in fees are deducted".
+
+Worked example (old line deducted fees for 2027 only and did not say the volumes are rooftop-sized; both added, figures unchanged):
+9. EN. 10. AR. 11. DE. 12. ES. 13. FR. 14. JA. 15. KO. 16. PT. 17. ZH.
+
+Source description for the Milieu Centraal salderingsregeling page (that page has no yield figure; the phrase claiming one is deleted, the rest stays):
+18. EN. 19. AR. 20. DE. 21. ES. 22. FR. 23. JA. 24. KO. 25. PT. 26. ZH.
+
+Balcony-system FAQ answer (the last sentence said plug-in systems feed in little because most output is used at home, with no source; now the weaker comparison with rooftop systems, the untaxed direct-use point is kept):
+27. EN. 28. AR. 29. DE. 30. ES. 31. FR. 32. JA. 33. KO. 34. PT. 35. ZH.
+
+Also added, without removing text: the "tariffs do not become unreasonable" condition on the negative-compensation sentence in all 9 locales.

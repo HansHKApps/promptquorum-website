@@ -19,7 +19,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Netherlands Net Metering Ends in 2027: What It Means for Balcony Solar',
     seoTitle: 'Dutch Net Metering Ends in 2027: Balcony Solar Impact',
     intro: 'The Netherlands ends its saldering scheme, the 1:1 netting of fed-in and drawn electricity, on January 1, 2027. The law passed the Dutch parliament in late 2024. Afterwards, households that feed power back receive a "reasonable compensation" from their supplier, with a statutory floor until 2030. This page covers the Dutch change only; it is not a general EU net-metering guide and not legal or financial advice.',
-    metaDescription: 'Dutch net metering (saldering) ends January 1, 2027. Until 2030, feed-in pay must be at least 50% of the ex-tax power price. Impact on balcony solar.',
+    metaDescription: 'Dutch net metering ends January 1, 2027. Until 2030, feed-in pay is at least 50% of the ex-tax price, before possible fees. Impact on balcony solar.',
     publishDate: '2026-07-18',
     dateModified: '2026-12-18',
     readTime: '7 min read',
@@ -83,8 +83,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'feed-in-payment',
         title: 'What a Fed-In Kilowatt-Hour Pays After 2027',
         content: [
-          '**After feed-in fees, fed-in power typically earns very little.** The consumer information centre Milieu Centraal puts the net figure at around 1.25 cents per kWh with a fixed or variable contract. The Dutch government states that compensation and fees are offset against each other, so it is possible that nothing remains, and where the fees are higher than the compensation, feeding in costs money. Milieu Centraal notes that a few small suppliers charge a net negative amount, which ACM says is not prohibited in their case.',
-          '**Worked example with the numbers above (illustration, not a forecast):** until the end of 2026, feeding in 3,000 kWh and drawing 4,000 kWh means paying for 1,000 kWh. From 2027 you pay your contract price, including energy tax and VAT, for all 4,000 kWh, and receive the compensation for 3,000 kWh minus feed-in fees. At 1.25 cents net per kWh that is about €37.50 a year. Your contract decides the real figure.',
+          '**After feed-in fees, fed-in power typically earns very little.** The consumer information centre Milieu Centraal puts the net figure at around 1.25 cents per kWh with a fixed or variable contract. The Dutch government states that compensation and fees are offset against each other, so it is possible that nothing remains, and where the fees are higher than the compensation, feeding in costs money. Milieu Centraal notes that a few small suppliers charge a net negative amount, which ACM says is not prohibited in their case, as long as tariffs do not become unreasonable.',
+          '**Worked example with the numbers above (illustration, not a forecast):** until the end of 2026, feeding in 3,000 kWh and drawing 4,000 kWh means paying for 1,000 kWh, plus any feed-in fee your supplier already charges. From 2027 you pay your contract price, including energy tax and VAT, for all 4,000 kWh, and receive the compensation for 3,000 kWh minus feed-in fees. At 1.25 cents net per kWh that is about €37.50 a year. Your contract decides the real figure. These are rooftop-sized figures; a balcony system feeds in far less.',
           '**The type of contract decides how the payment can change.** According to ACM, a supplier may not change the compensation in a fixed-rate contract. In a variable contract it may change only if the contract or terms say so clearly, with at least one month\'s notice. With a dynamic contract it follows the current power price and can differ from hour to hour. ACM has noted that dynamic suppliers charge hardly any feed-in costs or none, but that such contracts suit only people who can bear strongly fluctuating tariffs.',
         ],
       },
@@ -133,7 +133,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             url: 'https://www.milieucentraal.nl/energie-besparen/zonnepanelen/salderingsregeling-voor-zonnepanelen/',
             title: 'Milieu Centraal — Salderingsregeling voor zonnepanelen',
-            description: 'Independent consumer guidance: end of netting, direct-use share, indicative yearly yield without netting',
+            description: 'Independent consumer guidance: end of netting, direct-use share',
           },
           {
             url: 'https://www.rijksoverheid.nl/onderwerpen/energie-thuis/salderingsregeling',
@@ -206,7 +206,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'How is power fed in by a balcony solar system paid for in the Netherlands?',
-            a: 'The sources behind this page (the law, ACM and Milieu Centraal) describe compensation for fed-in power in general terms and do not set a separate rate for plug-in systems. The general rules are therefore the reference: until January 1, 2030, at least 50% of the price excluding energy tax and VAT per kWh, less any feed-in fee. Ask your supplier how it treats your connection. Small plug-in systems typically feed in little, because most of their output is used in the home, and power used directly is not taxed.',
+            a: 'The sources behind this page (the law, ACM and Milieu Centraal) describe compensation for fed-in power in general terms and do not set a separate rate for plug-in systems. The general rules are therefore the reference: until January 1, 2030, at least 50% of the price excluding energy tax and VAT per kWh, less any feed-in fee. Ask your supplier how it treats your connection. Small plug-in systems usually export a smaller share than rooftop systems, and power used directly is not taxed.',
           },
           {
             q: 'Can I leave my supplier for free if my contract changes because saldering ends?',
@@ -239,7 +239,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'هولندا: نهاية نظام Net Metering في 2027 وأثره على الطاقة الشمسية للشرفة',
     seoTitle: 'هولندا: نهاية Saldering في 2027 والطاقة الشمسية للشرفة',
     intro: 'تنهي هولندا في 1 يناير 2027 نظام saldering، أي المقاصة 1:1 بين الكهرباء المُصدَّرة إلى الشبكة والمسحوبة منها. أقرّ البرلمان الهولندي القانون في أواخر 2024. وبعد ذلك التاريخ تتلقى الأسر التي تُصدّر الكهرباء «تعويضًا معقولًا» من شركة التوريد، مع حدّ أدنى قانوني حتى عام 2030. تتناول هذه الصفحة التغيير الهولندي فقط؛ وهي ليست دليلًا عامًا لنظام Net Metering في الاتحاد الأوروبي، وليست استشارة قانونية أو مالية.',
-    metaDescription: 'ينتهي نظام saldering الهولندي في 1 يناير 2027. حتى 2030 يجب ألا يقل تعويض التصدير عن 50% من سعر الكهرباء دون ضرائب. الأثر على الطاقة الشمسية للشرفة.',
+    metaDescription: 'ينتهي saldering الهولندي في 1 يناير 2027. حتى 2030 لا يقل تعويض التصدير عن 50% من السعر دون ضرائب، قبل خصم أي رسوم. الأثر على طاقة الشرفة الشمسية.',
     publishDate: '2026-07-18',
     dateModified: '2026-12-18',
     readTime: '7 دقائق للقراءة',
@@ -303,8 +303,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'feed-in-payment',
         title: 'كم يدرّ الكيلوواط ساعة المُصدَّر بعد 2027',
         content: [
-          '**بعد خصم رسوم التصدير، لا تدرّ الكهرباء المُصدَّرة عادةً إلا القليل جدًا.** يقدّر مركز معلومات المستهلك Milieu Centraal المبلغ الصافي بنحو 1.25 سنت لكل kWh في العقد الثابت أو المتغير. وتذكر الحكومة الهولندية أن التعويض والرسوم يُخصم أحدهما من الآخر، فقد لا يبقى شيء، وحين تفوق الرسوم التعويض يصبح التصدير مكلفًا. ويشير Milieu Centraal إلى أن بعض شركات التوريد الصغيرة تحتسب مبلغًا صافيًا سالبًا، وتقول ACM إن ذلك غير محظور في حالتها.',
-          '**مثال بالأرقام السابقة (للتوضيح لا للتنبؤ):** حتى نهاية 2026 يعني تصدير 3,000 kWh وسحب 4,000 kWh دفع ثمن 1,000 kWh. ومن 2027 تدفع سعر عقدك، شاملًا ضريبة الطاقة وضريبة القيمة المضافة، عن الـ 4,000 kWh كلها، وتتلقى تعويض 3,000 kWh مطروحًا منه رسوم التصدير. وعند 1.25 سنت صافيًا لكل kWh يساوي ذلك نحو 37.50 يورو سنويًا. المبلغ الفعلي يحدده عقدك.',
+          '**بعد خصم رسوم التصدير، لا تدرّ الكهرباء المُصدَّرة عادةً إلا القليل جدًا.** يقدّر مركز معلومات المستهلك Milieu Centraal المبلغ الصافي بنحو 1.25 سنت لكل kWh في العقد الثابت أو المتغير. وتذكر الحكومة الهولندية أن التعويض والرسوم يُخصم أحدهما من الآخر، فقد لا يبقى شيء، وحين تفوق الرسوم التعويض يصبح التصدير مكلفًا. ويشير Milieu Centraal إلى أن بعض شركات التوريد الصغيرة تحتسب مبلغًا صافيًا سالبًا، وتقول ACM إن ذلك غير محظور في حالتها، ما لم تصبح التعرفة غير معقولة.',
+          '**مثال بالأرقام السابقة (للتوضيح لا للتنبؤ):** حتى نهاية 2026 يعني تصدير 3,000 kWh وسحب 4,000 kWh دفع ثمن 1,000 kWh، إضافةً إلى أي رسوم تصدير تفرضها شركتك حاليًا. ومن 2027 تدفع سعر عقدك، شاملًا ضريبة الطاقة وضريبة القيمة المضافة، عن الـ 4,000 kWh كلها، وتتلقى تعويض 3,000 kWh مطروحًا منه رسوم التصدير. وعند 1.25 سنت صافيًا لكل kWh يساوي ذلك نحو 37.50 يورو سنويًا. المبلغ الفعلي يحدده عقدك. هذه أرقام بحجم منظومة سطح؛ أما نظام الشرفة فيصدّر أقل بكثير.',
           '**نوع العقد يحدد إمكان تغيّر التعويض.** وفق ACM لا يجوز لشركة التوريد تغيير التعويض في عقد ثابت السعر. وفي العقد المتغير لا يجوز ذلك إلا إذا نصّ العقد أو الشروط عليه بوضوح، مع إشعار قبل شهر على الأقل. وفي العقد الديناميكي يتبع التعويض سعر الكهرباء الحالي وقد يختلف من ساعة إلى أخرى. وقد لاحظت ACM أن شركات العقود الديناميكية تكاد لا تفرض رسوم تصدير أو لا تفرضها، لكن هذه العقود لا تناسب إلا من يستطيع تحمّل تعرفات شديدة التقلب.',
         ],
       },
@@ -353,7 +353,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             url: 'https://www.milieucentraal.nl/energie-besparen/zonnepanelen/salderingsregeling-voor-zonnepanelen/',
             title: 'Milieu Centraal — Salderingsregeling voor zonnepanelen',
-            description: 'معلومات مستقلة للمستهلكين: انتهاء المقاصة، ونسبة الاستخدام المباشر، وعائد سنوي استرشادي بدون مقاصة',
+            description: 'معلومات مستقلة للمستهلكين: انتهاء المقاصة، ونسبة الاستخدام المباشر',
           },
           {
             url: 'https://www.rijksoverheid.nl/onderwerpen/energie-thuis/salderingsregeling',
@@ -426,7 +426,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'كيف يُعوَّض في هولندا عن الكهرباء التي يصدّرها نظام الطاقة الشمسية للشرفة؟',
-            a: 'تصف مصادر هذه الصفحة (القانون وACM وMilieu Centraal) التعويض عن الكهرباء المُصدَّرة بصورة عامة ولا تحدد سعرًا منفصلًا للأنظمة القابلة للتوصيل بالمقبس. لذلك تبقى القواعد العامة هي المرجع: حتى 1 يناير 2030 يجب ألا يقل التعويض عن 50% من السعر دون ضريبة الطاقة وضريبة القيمة المضافة لكل kWh، مع خصم أي رسم تصدير. اسأل شركة التوريد كيف تتعامل مع توصيلتك. تصدّر الأنظمة الصغيرة القابلة للتوصيل بالمقبس عادةً قدرًا قليلًا لأن إنتاجها يُستهلك في المنزل في الغالب، والكهرباء المستهلكة مباشرة لا تخضع للضريبة.',
+            a: 'تصف مصادر هذه الصفحة (القانون وACM وMilieu Centraal) التعويض عن الكهرباء المُصدَّرة بصورة عامة ولا تحدد سعرًا منفصلًا للأنظمة القابلة للتوصيل بالمقبس. لذلك تبقى القواعد العامة هي المرجع: حتى 1 يناير 2030 يجب ألا يقل التعويض عن 50% من السعر دون ضريبة الطاقة وضريبة القيمة المضافة لكل kWh، مع خصم أي رسم تصدير. اسأل شركة التوريد كيف تتعامل مع توصيلتك. تصدّر أنظمة المقبس الصغيرة عادةً نسبة أقل من منظومات السطح، والكهرباء المستهلكة مباشرة لا تخضع للضريبة.',
           },
           {
             q: 'هل يمكنني ترك شركة التوريد دون رسوم إذا تغيّر عقدي بسبب نهاية saldering؟',
@@ -523,8 +523,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'feed-in-payment',
         title: 'Einspeisevergütung Niederlande: was die kWh nach 2027 bringt',
         content: [
-          '**Nach Abzug der Einspeisegebühren bringt eingespeister Strom typischerweise sehr wenig ein.** Die Verbraucherinformationsstelle Milieu Centraal beziffert den Nettobetrag bei einem Fest- oder variablen Vertrag auf rund 1,25 Cent pro kWh. Laut niederländischer Regierung werden Vergütung und Gebühren miteinander verrechnet, sodass am Ende nichts übrig bleiben kann; sind die Gebühren höher als die Vergütung, kostet das Einspeisen Geld. Milieu Centraal weist darauf hin, dass einige kleine Versorger netto einen negativen Betrag berechnen, was laut ACM in ihrem Fall nicht verboten ist.',
-          '**Rechenbeispiel mit den obigen Zahlen (Veranschaulichung, keine Prognose):** Bis Ende 2026 bedeutet 3.000 kWh Einspeisung bei 4.000 kWh Bezug, dass Sie 1.000 kWh bezahlen. Ab 2027 zahlen Sie für alle 4.000 kWh Ihren Vertragspreis einschließlich Energiesteuer und Mehrwertsteuer und erhalten die Vergütung für 3.000 kWh abzüglich der Einspeisegebühren. Bei netto 1,25 Cent pro kWh sind das etwa 37,50 € im Jahr. Den tatsächlichen Betrag bestimmt Ihr Vertrag.',
+          '**Nach Abzug der Einspeisegebühren bringt eingespeister Strom typischerweise sehr wenig ein.** Die Verbraucherinformationsstelle Milieu Centraal beziffert den Nettobetrag bei einem Fest- oder variablen Vertrag auf rund 1,25 Cent pro kWh. Laut niederländischer Regierung werden Vergütung und Gebühren miteinander verrechnet, sodass am Ende nichts übrig bleiben kann; sind die Gebühren höher als die Vergütung, kostet das Einspeisen Geld. Milieu Centraal weist darauf hin, dass einige kleine Versorger netto einen negativen Betrag berechnen, was laut ACM in ihrem Fall nicht verboten ist, sofern die Tarife nicht unangemessen werden.',
+          '**Rechenbeispiel mit den obigen Zahlen (Veranschaulichung, keine Prognose):** Bis Ende 2026 bedeutet 3.000 kWh Einspeisung bei 4.000 kWh Bezug, dass Sie 1.000 kWh bezahlen, zuzüglich etwaiger Einspeisegebühren, die Ihr Versorger schon heute erhebt. Ab 2027 zahlen Sie für alle 4.000 kWh Ihren Vertragspreis einschließlich Energiesteuer und Mehrwertsteuer und erhalten die Vergütung für 3.000 kWh abzüglich der Einspeisegebühren. Bei netto 1,25 Cent pro kWh sind das etwa 37,50 € im Jahr. Den tatsächlichen Betrag bestimmt Ihr Vertrag. Das sind Werte einer Dachanlage; ein Balkonkraftwerk speist weit weniger ein.',
           '**Die Vertragsart bestimmt, ob sich die Vergütung ändern kann.** Laut ACM darf ein Versorger die Vergütung in einem Festpreisvertrag nicht ändern. In einem variablen Vertrag darf er das nur, wenn Vertrag oder Bedingungen dies klar vorsehen, mit mindestens einem Monat Vorankündigung. Bei einem dynamischen Vertrag folgt sie dem aktuellen Strompreis und kann sich von Stunde zu Stunde unterscheiden. Die ACM hat festgestellt, dass dynamische Versorger kaum oder gar keine Einspeisekosten berechnen, solche Verträge aber nur für Menschen geeignet sind, die stark schwankende Tarife verkraften können.',
         ],
       },
@@ -573,7 +573,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             url: 'https://www.milieucentraal.nl/energie-besparen/zonnepanelen/salderingsregeling-voor-zonnepanelen/',
             title: 'Milieu Centraal – Salderingsregeling voor zonnepanelen',
-            description: 'Unabhängige Verbraucherinformation: Ende der Verrechnung, Direktnutzungsanteil, Richtwert für den Jahresertrag ohne Verrechnung',
+            description: 'Unabhängige Verbraucherinformation: Ende der Verrechnung, Direktnutzungsanteil',
           },
           {
             url: 'https://www.rijksoverheid.nl/onderwerpen/energie-thuis/salderingsregeling',
@@ -646,7 +646,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Wie wird in den Niederlanden der PV-Strom vom BKW (Balkonkraftwerk) vergütet?',
-            a: 'Die Quellen dieser Seite (Gesetz, ACM und Milieu Centraal) beschreiben die Vergütung für eingespeisten Strom allgemein und legen keinen eigenen Satz für Steckersolargeräte fest. Maßgeblich sind daher die allgemeinen Regeln: bis zum 1. Januar 2030 mindestens 50 % des Preises ohne Energiesteuer und Mehrwertsteuer pro kWh, abzüglich einer möglichen Einspeisegebühr. Fragen Sie Ihren Versorger, wie er Ihren Anschluss behandelt. Kleine Steckersolargeräte speisen meist wenig ein, weil ihr Ertrag überwiegend im Haushalt verbraucht wird, und direkt verbrauchter Strom wird nicht besteuert.',
+            a: 'Die Quellen dieser Seite (Gesetz, ACM und Milieu Centraal) beschreiben die Vergütung für eingespeisten Strom allgemein und legen keinen eigenen Satz für Steckersolargeräte fest. Maßgeblich sind daher die allgemeinen Regeln: bis zum 1. Januar 2030 mindestens 50 % des Preises ohne Energiesteuer und Mehrwertsteuer pro kWh, abzüglich einer möglichen Einspeisegebühr. Fragen Sie Ihren Versorger, wie er Ihren Anschluss behandelt. Kleine Steckersolargeräte speisen meist einen geringeren Anteil ein als Dachanlagen, und direkt verbrauchter Strom wird nicht besteuert.',
           },
           {
             q: 'Kann ich meinen Versorger kostenlos verlassen, wenn sich mein Vertrag wegen des Endes der Saldering ändert?',
@@ -679,7 +679,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Países Bajos: el fin del net metering en 2027 y la energía solar de balcón',
     seoTitle: 'Países Bajos: fin del saldering en 2027 y solar de balcón',
     intro: 'Los Países Bajos ponen fin el 1 de enero de 2027 al saldering, la compensación 1:1 entre la electricidad inyectada y la consumida. La ley fue aprobada por el Parlamento neerlandés a finales de 2024. A partir de entonces, los hogares que inyectan electricidad reciben de su comercializadora una «compensación razonable», con un mínimo legal hasta 2030. Esta página trata solo el cambio neerlandés; no es una guía general de net metering en la UE ni asesoramiento jurídico o financiero.',
-    metaDescription: 'El saldering neerlandés termina el 1 de enero de 2027. Hasta 2030 se paga al menos el 50 % del precio sin impuestos. Qué implica para el solar de balcón.',
+    metaDescription: 'Fin del saldering neerlandés el 1 de enero de 2027. Hasta 2030, mínimo del 50 % del precio sin impuestos, antes de posibles cargos. Solar de balcón.',
     publishDate: '2026-07-18',
     dateModified: '2026-12-18',
     readTime: '7 min de lectura',
@@ -743,8 +743,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'feed-in-payment',
         title: 'Cuánto rinde un kilovatio hora inyectado a partir de 2027',
         content: [
-          '**Una vez descontados los cargos por inyección, la electricidad inyectada suele rendir muy poco.** El centro de información al consumidor Milieu Centraal sitúa la cifra neta en torno a 1,25 céntimos por kWh con un contrato fijo o variable. El Gobierno neerlandés indica que la compensación y los cargos se restan entre sí, de modo que puede no quedar nada, y que cuando los cargos superan la compensación, inyectar cuesta dinero. Milieu Centraal señala que unas pocas comercializadoras pequeñas cobran un importe neto negativo, lo que según la ACM no está prohibido en su caso.',
-          '**Ejemplo con las cifras anteriores (ilustrativo, no una previsión):** hasta finales de 2026, inyectar 3.000 kWh y consumir 4.000 kWh significa pagar 1.000 kWh. A partir de 2027 pagas el precio de tu contrato, con impuesto energético e IVA, por los 4.000 kWh, y recibes la compensación por 3.000 kWh menos los cargos por inyección. Con 1,25 céntimos netos por kWh son unos 37,50 € al año. La cifra real depende de tu contrato.',
+          '**Una vez descontados los cargos por inyección, la electricidad inyectada suele rendir muy poco.** El centro de información al consumidor Milieu Centraal sitúa la cifra neta en torno a 1,25 céntimos por kWh con un contrato fijo o variable. El Gobierno neerlandés indica que la compensación y los cargos se restan entre sí, de modo que puede no quedar nada, y que cuando los cargos superan la compensación, inyectar cuesta dinero. Milieu Centraal señala que unas pocas comercializadoras pequeñas cobran un importe neto negativo, lo que según la ACM no está prohibido en su caso, siempre que las tarifas no sean poco razonables.',
+          '**Ejemplo con las cifras anteriores (ilustrativo, no una previsión):** hasta finales de 2026, inyectar 3.000 kWh y consumir 4.000 kWh significa pagar 1.000 kWh, más los cargos por inyección que tu comercializadora ya cobre. A partir de 2027 pagas el precio de tu contrato, con impuesto energético e IVA, por los 4.000 kWh, y recibes la compensación por 3.000 kWh menos los cargos por inyección. Con 1,25 céntimos netos por kWh son unos 37,50 € al año. La cifra real depende de tu contrato. Son cifras de una instalación de tejado; un sistema de balcón inyecta mucho menos.',
           '**El tipo de contrato determina si el pago puede cambiar.** Según la ACM, una comercializadora no puede modificar la compensación en un contrato de tarifa fija. En un contrato variable solo puede hacerlo si el contrato o las condiciones lo dicen claramente, con al menos un mes de preaviso. Con un contrato dinámico sigue el precio actual de la electricidad y puede variar de una hora a otra. La ACM ha señalado que las comercializadoras dinámicas cobran pocos o ningún cargo por inyección, pero que esos contratos solo convienen a quien puede asumir tarifas muy fluctuantes.',
         ],
       },
@@ -793,7 +793,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             url: 'https://www.milieucentraal.nl/energie-besparen/zonnepanelen/salderingsregeling-voor-zonnepanelen/',
             title: 'Milieu Centraal – Salderingsregeling voor zonnepanelen',
-            description: 'Información independiente para consumidores: fin de la compensación, proporción de uso directo, rendimiento anual orientativo sin compensación',
+            description: 'Información independiente para consumidores: fin de la compensación, proporción de uso directo',
           },
           {
             url: 'https://www.rijksoverheid.nl/onderwerpen/energie-thuis/salderingsregeling',
@@ -866,7 +866,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Cómo se paga en los Países Bajos la electricidad inyectada por un sistema solar de balcón?',
-            a: 'Las fuentes de esta página (la ley, la ACM y Milieu Centraal) describen la compensación por la electricidad inyectada de forma general y no fijan una tarifa aparte para los sistemas enchufables. Por eso la referencia son las reglas generales: hasta el 1 de enero de 2030, al menos el 50 % del precio sin impuesto energético ni IVA por kWh, menos cualquier cargo por inyección. Pregunta a tu comercializadora cómo trata tu conexión. Los sistemas enchufables pequeños suelen inyectar poco, porque su producción se consume sobre todo en casa, y la electricidad consumida directamente no tributa.',
+            a: 'Las fuentes de esta página (la ley, la ACM y Milieu Centraal) describen la compensación por la electricidad inyectada de forma general y no fijan una tarifa aparte para los sistemas enchufables. Por eso la referencia son las reglas generales: hasta el 1 de enero de 2030, al menos el 50 % del precio sin impuesto energético ni IVA por kWh, menos cualquier cargo por inyección. Pregunta a tu comercializadora cómo trata tu conexión. Los sistemas enchufables pequeños suelen inyectar una parte menor que los de tejado, y la electricidad consumida directamente no tributa.',
           },
           {
             q: '¿Puedo cambiar de comercializadora sin coste si mi contrato cambia por el fin del saldering?',
@@ -899,7 +899,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Pays-Bas : la fin du net metering en 2027 et le solaire de balcon',
     seoTitle: 'Pays-Bas : fin du saldering en 2027 et solaire de balcon',
     intro: 'Les Pays-Bas mettent fin au 1er janvier 2027 au saldering, la compensation 1:1 entre l\'électricité injectée et l\'électricité soutirée. La loi a été adoptée par le Parlement néerlandais fin 2024. Ensuite, les ménages qui injectent de l\'électricité reçoivent de leur fournisseur une « rémunération raisonnable », assortie d\'un plancher légal jusqu\'en 2030. Cette page ne traite que de ce changement néerlandais ; ce n\'est ni un guide général du net metering dans l\'UE ni un conseil juridique ou financier.',
-    metaDescription: 'Le saldering néerlandais prend fin le 1er janvier 2027. Jusqu\'en 2030, au moins 50 % du prix hors taxes est dû. Effets sur le solaire de balcon.',
+    metaDescription: 'Fin du saldering néerlandais le 1er janvier 2027. Jusqu\'en 2030, au moins 50 % du prix hors taxes, avant frais éventuels. Effets sur le solaire de balcon.',
     publishDate: '2026-07-18',
     dateModified: '2026-12-18',
     readTime: '7 min de lecture',
@@ -963,8 +963,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'feed-in-payment',
         title: 'Ce que rapporte un kilowattheure injecté après 2027',
         content: [
-          '**Après déduction des frais d’injection, l’électricité injectée rapporte généralement très peu.** Le centre d’information des consommateurs Milieu Centraal situe le montant net à environ 1,25 centime par kWh avec un contrat fixe ou variable. Le gouvernement néerlandais indique que la rémunération et les frais se compensent, de sorte qu’il peut ne rien rester, et que lorsque les frais dépassent la rémunération, injecter coûte de l’argent. Milieu Centraal signale que quelques petits fournisseurs facturent un montant net négatif, ce qui, selon l’ACM, n’est pas interdit dans leur cas.',
-          '**Exemple avec les chiffres ci-dessus (illustration, pas une prévision) :** jusqu’à fin 2026, injecter 3 000 kWh et soutirer 4 000 kWh revient à payer 1 000 kWh. À partir de 2027, vous payez le prix de votre contrat, taxe énergétique et TVA comprises, pour les 4 000 kWh, et vous recevez la rémunération de 3 000 kWh moins les frais d’injection. À 1,25 centime net par kWh, cela fait environ 37,50 € par an. Le montant réel dépend de votre contrat.',
+          '**Après déduction des frais d’injection, l’électricité injectée rapporte généralement très peu.** Le centre d’information des consommateurs Milieu Centraal situe le montant net à environ 1,25 centime par kWh avec un contrat fixe ou variable. Le gouvernement néerlandais indique que la rémunération et les frais se compensent, de sorte qu’il peut ne rien rester, et que lorsque les frais dépassent la rémunération, injecter coûte de l’argent. Milieu Centraal signale que quelques petits fournisseurs facturent un montant net négatif, ce qui, selon l’ACM, n’est pas interdit dans leur cas, tant que les tarifs restent raisonnables.',
+          '**Exemple avec les chiffres ci-dessus (illustration, pas une prévision) :** jusqu’à fin 2026, injecter 3 000 kWh et soutirer 4 000 kWh revient à payer 1 000 kWh, plus les frais d’injection éventuellement déjà facturés. À partir de 2027, vous payez le prix de votre contrat, taxe énergétique et TVA comprises, pour les 4 000 kWh, et vous recevez la rémunération de 3 000 kWh moins les frais d’injection. À 1,25 centime net par kWh, cela fait environ 37,50 € par an. Le montant réel dépend de votre contrat. Ce sont des volumes d’installation en toiture ; un kit de balcon injecte bien moins.',
           '**Le type de contrat détermine si le paiement peut changer.** Selon l’ACM, un fournisseur ne peut pas modifier la rémunération dans un contrat à tarif fixe. Dans un contrat variable, il ne peut le faire que si le contrat ou les conditions le prévoient clairement, avec au moins un mois de préavis. Avec un contrat dynamique, elle suit le prix actuel de l’électricité et peut varier d’une heure à l’autre. L’ACM a relevé que les fournisseurs dynamiques facturent peu ou pas de frais d’injection, mais que ces contrats ne conviennent qu’à ceux qui peuvent supporter des tarifs très fluctuants.',
         ],
       },
@@ -1013,7 +1013,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             url: 'https://www.milieucentraal.nl/energie-besparen/zonnepanelen/salderingsregeling-voor-zonnepanelen/',
             title: 'Milieu Centraal – Salderingsregeling voor zonnepanelen',
-            description: 'Information indépendante pour les consommateurs : fin de la compensation, part d\'usage direct, rendement annuel indicatif sans compensation',
+            description: 'Information indépendante pour les consommateurs : fin de la compensation, part d\'usage direct',
           },
           {
             url: 'https://www.rijksoverheid.nl/onderwerpen/energie-thuis/salderingsregeling',
@@ -1086,7 +1086,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Comment l\'électricité injectée par un système solaire de balcon est-elle rémunérée aux Pays-Bas ?',
-            a: 'Les sources de cette page (la loi, l\'ACM et Milieu Centraal) décrivent la rémunération de l\'électricité injectée en termes généraux et ne fixent pas de tarif distinct pour les systèmes prêts à brancher. Les règles générales font donc référence : jusqu\'au 1er janvier 2030, au moins 50 % du prix hors taxe énergétique et TVA par kWh, déduction faite d\'éventuels frais d\'injection. Demandez à votre fournisseur comment il traite votre raccordement. Les petits systèmes prêts à brancher injectent généralement peu, car leur production est surtout consommée dans le foyer, et l\'électricité consommée directement n\'est pas taxée.',
+            a: 'Les sources de cette page (la loi, l\'ACM et Milieu Centraal) décrivent la rémunération de l\'électricité injectée en termes généraux et ne fixent pas de tarif distinct pour les systèmes prêts à brancher. Les règles générales font donc référence : jusqu\'au 1er janvier 2030, au moins 50 % du prix hors taxe énergétique et TVA par kWh, déduction faite d\'éventuels frais d\'injection. Demandez à votre fournisseur comment il traite votre raccordement. Les petits systèmes à brancher injectent généralement une part plus faible qu’une toiture, et l’électricité consommée directement n’est pas taxée.',
           },
           {
             q: 'Puis-je quitter mon fournisseur sans frais si mon contrat change à cause de la fin du saldering ?',
@@ -1119,7 +1119,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'オランダのネットメータリングが2027年に終了：バルコニーソーラーへの影響',
     seoTitle: 'オランダのサルデリング2027年終了とバルコニーソーラー',
     intro: 'オランダは2027年1月1日に、系統への送電量と購入量を1対1で相殺する「サルデリング（saldering）」を終了します。法律は2024年末にオランダ議会で可決されました。以後、余剰電力を送電する世帯は、小売事業者から「合理的な対価」を受け取り、2030年までは法定の下限が適用されます。このページが扱うのはオランダの変更のみです。EU全体のネットメータリングの解説ではなく、法律・金融上の助言でもありません。',
-    metaDescription: 'オランダのサルデリングは2027年1月1日に終了。2030年まで、売電の対価は税抜き電気料金の50％以上。バルコニーソーラーへの影響を解説します。',
+    metaDescription: 'オランダのサルデリングは2027年1月1日に終了。2030年まで、売電の対価は税抜き電気料金の50％以上（手数料控除前）。バルコニーソーラーへの影響を解説します。',
     publishDate: '2026-07-18',
     dateModified: '2026-12-18',
     readTime: '約7分',
@@ -1178,8 +1178,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'feed-in-payment',
         title: '2027年以降、送電1kWhはいくらになるか',
         content: [
-          '**送電手数料を差し引くと、送電した電力の収入は通常ごくわずかです。** 消費者向け情報機関Milieu Centraalは、固定または変動料金の契約で、正味で1kWhあたり約1.25セントとしています。オランダ政府は、対価と手数料は相殺されるため何も残らないことがあり、手数料が対価を上回る場合は送電すると費用がかかると説明しています。Milieu Centraalは、一部の小規模事業者は正味でマイナスの金額を請求しており、ACMによるとその場合は禁止されていないとしています。',
-          '**上の数値を使った試算（予測ではなく例示）：** 2026年末までは、3,000 kWhを送電し4,000 kWhを購入すると1,000 kWh分の支払いです。2027年からは4,000 kWhすべてにエネルギー税とVATを含む契約価格を支払い、3,000 kWh分の対価から送電手数料を差し引いた額を受け取ります。正味1kWhあたり1.25セントなら年間約37.50ユーロです。実際の金額は契約次第です。',
+          '**送電手数料を差し引くと、送電した電力の収入は通常ごくわずかです。** 消費者向け情報機関Milieu Centraalは、固定または変動料金の契約で、正味で1kWhあたり約1.25セントとしています。オランダ政府は、対価と手数料は相殺されるため何も残らないことがあり、手数料が対価を上回る場合は送電すると費用がかかると説明しています。Milieu Centraalは、一部の小規模事業者は正味でマイナスの金額を請求しており、ACMによるとその場合は禁止されていないとしています（料金が不合理にならない限り）。',
+          '**上の数値を使った試算（予測ではなく例示）：** 2026年末までは、3,000 kWhを送電し4,000 kWhを購入すると1,000 kWh分の支払いです（事業者がすでに送電手数料を課している場合はその分も加わります）。2027年からは4,000 kWhすべてにエネルギー税とVATを含む契約価格を支払い、3,000 kWh分の対価から送電手数料を差し引いた額を受け取ります。正味1kWhあたり1.25セントなら年間約37.50ユーロです。実際の金額は契約次第です。これは屋根設置規模の数値で、バルコニー用の送電量はこれよりずっと少なくなります。',
           '**対価が変わるかどうかは契約の種類で決まります。** ACMによると、固定料金契約では事業者は対価を変更できません。変動料金契約では、契約や約款に明確に定めがある場合に限り、少なくとも1か月前の通知をもって変更できます。ダイナミック料金契約では、その時点の電力価格に連動し、時間ごとに異なることがあります。ACMは、ダイナミック料金の事業者は送電手数料をほとんど、または全く請求しない一方、料金の大きな変動に耐えられる人にだけ向くと指摘しています。',
         ],
       },
@@ -1228,7 +1228,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             url: 'https://www.milieucentraal.nl/energie-besparen/zonnepanelen/salderingsregeling-voor-zonnepanelen/',
             title: 'Milieu Centraal — Salderingsregeling voor zonnepanelen',
-            description: '独立した消費者向け情報：ネットメータリングの終了、直接利用の割合、相殺なしの年間収益の目安',
+            description: '独立した消費者向け情報：ネットメータリングの終了、直接利用の割合',
           },
           {
             url: 'https://www.rijksoverheid.nl/onderwerpen/energie-thuis/salderingsregeling',
@@ -1301,7 +1301,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'オランダでは、バルコニーソーラーが送電した電気はどのように支払われますか？',
-            a: 'このページの出典（法律、ACM、Milieu Centraal）は、送電した電気への対価を一般的に説明しており、プラグイン式システム向けの別料金は定めていません。そのため一般ルールが基準になります。2030年1月1日までは、1 kWhあたりエネルギー税とVATを除く価格の50％以上で、送電手数料があればそれが差し引かれます。ご自身の接続がどう扱われるかは事業者に確認してください。小型のプラグイン式システムは発電量の大部分を家庭内で使うため、送電量は通常少なく、直接使った電気には課税されません。',
+            a: 'このページの出典（法律、ACM、Milieu Centraal）は、送電した電気への対価を一般的に説明しており、プラグイン式システム向けの別料金は定めていません。そのため一般ルールが基準になります。2030年1月1日までは、1 kWhあたりエネルギー税とVATを除く価格の50％以上で、送電手数料があればそれが差し引かれます。ご自身の接続がどう扱われるかは事業者に確認してください。小型のプラグイン式は通常、屋根設置型より送電の割合が小さく、直接使った電気には課税されません。',
           },
           {
             q: 'saldering終了で契約が変更される場合、費用なしで事業者を変更できますか？',
@@ -1334,7 +1334,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: '네덜란드 넷미터링 2027년 종료: 발코니 태양광에 미치는 영향',
     seoTitle: '네덜란드 살더링 2027년 종료가 발코니 태양광에 미치는 영향',
     intro: '네덜란드는 2027년 1월 1일에 계통에 보낸 전력과 사용한 전력을 1대1로 상계하는 살더링(saldering) 제도를 종료합니다. 이 법은 2024년 말 네덜란드 의회를 통과했습니다. 이후 전력을 역송하는 가구는 전력 공급사로부터 "합리적인 보상"을 받으며, 2030년까지 법정 하한이 적용됩니다. 이 글은 네덜란드의 변경만 다룹니다. EU 전체의 넷미터링 가이드가 아니며 법률·재무 자문도 아닙니다.',
-    metaDescription: '네덜란드 살더링이 2027년 1월 1일 종료됩니다. 2030년까지 역송 보상은 세전 전기요금의 50% 이상이어야 합니다. 발코니 태양광에 미치는 영향.',
+    metaDescription: '네덜란드 살더링이 2027년 1월 1일 종료됩니다. 2030년까지 역송 보상은 세전 전기요금의 50% 이상(수수료 차감 전)이어야 합니다. 발코니 태양광에 미치는 영향.',
     publishDate: '2026-07-18',
     dateModified: '2026-12-18',
     readTime: '7분 읽기',
@@ -1393,8 +1393,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'feed-in-payment',
         title: '2027년 이후 역송 1kWh의 가치',
         content: [
-          '**역송 수수료를 빼고 나면 역송 전력의 수익은 보통 매우 적습니다.** 소비자 정보 기관 Milieu Centraal은 고정 또는 변동 요금 계약에서 순액을 kWh당 약 1.25센트로 봅니다. 네덜란드 정부는 보상과 수수료가 서로 상계되므로 남는 것이 없을 수 있고, 수수료가 보상보다 크면 역송에 돈이 든다고 설명합니다. Milieu Centraal은 일부 소규모 공급사가 순액 마이너스를 청구하며, ACM에 따르면 이 경우 금지되지 않는다고 덧붙입니다.',
-          '**위 수치를 이용한 예시(예측이 아닌 설명용):** 2026년 말까지는 3,000 kWh를 역송하고 4,000 kWh를 사용하면 1,000 kWh만 요금을 냅니다. 2027년부터는 4,000 kWh 전부에 에너지세와 부가세를 포함한 계약 가격을 내고, 3,000 kWh의 보상에서 역송 수수료를 뺀 금액을 받습니다. 순액 kWh당 1.25센트라면 연간 약 37.50유로입니다. 실제 금액은 계약에 따라 다릅니다.',
+          '**역송 수수료를 빼고 나면 역송 전력의 수익은 보통 매우 적습니다.** 소비자 정보 기관 Milieu Centraal은 고정 또는 변동 요금 계약에서 순액을 kWh당 약 1.25센트로 봅니다. 네덜란드 정부는 보상과 수수료가 서로 상계되므로 남는 것이 없을 수 있고, 수수료가 보상보다 크면 역송에 돈이 든다고 설명합니다. Milieu Centraal은 일부 소규모 공급사가 순액 마이너스를 청구하며, ACM에 따르면 이 경우 금지되지 않는다고 덧붙입니다(요금이 불합리하지 않은 경우).',
+          '**위 수치를 이용한 예시(예측이 아닌 설명용):** 2026년 말까지는 3,000 kWh를 역송하고 4,000 kWh를 사용하면 1,000 kWh만 요금을 냅니다(공급사가 이미 역송 수수료를 부과한다면 그 금액이 더해집니다). 2027년부터는 4,000 kWh 전부에 에너지세와 부가세를 포함한 계약 가격을 내고, 3,000 kWh의 보상에서 역송 수수료를 뺀 금액을 받습니다. 순액 kWh당 1.25센트라면 연간 약 37.50유로입니다. 실제 금액은 계약에 따라 다릅니다. 이는 지붕형 규모의 수치이며 발코니 시스템의 역송량은 훨씬 적습니다.',
           '**보상이 바뀔 수 있는지는 계약 유형에 달려 있습니다.** ACM에 따르면 고정 요금 계약에서는 공급사가 보상을 변경할 수 없습니다. 변동 요금 계약에서는 계약이나 약관에 명확히 정해진 경우에만 최소 한 달 전에 알리고 변경할 수 있습니다. 동적 요금 계약에서는 현재 전력 가격을 따르며 시간마다 다를 수 있습니다. ACM은 동적 요금 공급사가 역송 비용을 거의 또는 전혀 부과하지 않지만, 요금의 큰 변동을 감당할 수 있는 사람에게만 적합하다고 지적했습니다.',
         ],
       },
@@ -1443,7 +1443,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             url: 'https://www.milieucentraal.nl/energie-besparen/zonnepanelen/salderingsregeling-voor-zonnepanelen/',
             title: 'Milieu Centraal — Salderingsregeling voor zonnepanelen',
-            description: '독립 소비자 정보: 넷미터링 종료, 직접 사용 비율, 상계 없는 연간 수익 참고치',
+            description: '독립 소비자 정보: 넷미터링 종료, 직접 사용 비율',
           },
           {
             url: 'https://www.rijksoverheid.nl/onderwerpen/energie-thuis/salderingsregeling',
@@ -1516,7 +1516,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '네덜란드에서 발코니 태양광이 역송한 전기는 어떻게 보상받습니까?',
-            a: '이 글의 출처(법률, ACM, Milieu Centraal)는 역송 전기에 대한 보상을 일반적으로 설명할 뿐, 플러그인 시스템에 대한 별도 요율은 정하지 않습니다. 따라서 일반 규칙이 기준이 됩니다. 2030년 1월 1일까지는 kWh당 에너지세와 부가세를 제외한 가격의 50% 이상이며, 역송 수수료가 있으면 그만큼 차감됩니다. 본인의 접속을 어떻게 처리하는지 공급사에 문의하십시오. 소형 플러그인 시스템은 발전량 대부분을 가정에서 쓰므로 보통 역송량이 적고, 직접 사용한 전기에는 세금이 붙지 않습니다.',
+            a: '이 글의 출처(법률, ACM, Milieu Centraal)는 역송 전기에 대한 보상을 일반적으로 설명할 뿐, 플러그인 시스템에 대한 별도 요율은 정하지 않습니다. 따라서 일반 규칙이 기준이 됩니다. 2030년 1월 1일까지는 kWh당 에너지세와 부가세를 제외한 가격의 50% 이상이며, 역송 수수료가 있으면 그만큼 차감됩니다. 본인의 접속을 어떻게 처리하는지 공급사에 문의하십시오. 소형 플러그인 시스템은 보통 지붕형보다 역송 비율이 낮으며, 직접 사용한 전기에는 세금이 붙지 않습니다.',
           },
           {
             q: 'saldering 종료로 계약이 바뀌면 비용 없이 공급사를 바꿀 수 있습니까?',
@@ -1549,7 +1549,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Países Baixos: o fim do net metering em 2027 e a energia solar de varanda',
     seoTitle: 'Países Baixos: fim do saldering em 2027 e solar de varanda',
     intro: 'Os Países Baixos encerram em 1º de janeiro de 2027 o saldering, a compensação 1:1 entre a eletricidade injetada e a consumida. A lei foi aprovada pelo Parlamento holandês no fim de 2024. Depois disso, as famílias que injetam energia recebem de seu fornecedor uma "remuneração razoável", com um piso legal até 2030. Esta página trata apenas da mudança holandesa; não é um guia geral de net metering na UE nem aconselhamento jurídico ou financeiro.',
-    metaDescription: 'O saldering holandês termina em 1º de janeiro de 2027. Até 2030, o pagamento mínimo é 50% do preço sem impostos. Efeitos no solar de varanda.',
+    metaDescription: 'Fim do saldering holandês em 1º de janeiro de 2027. Até 2030, mínimo de 50% do preço sem impostos, antes de possíveis taxas. Solar de varanda.',
     publishDate: '2026-07-18',
     dateModified: '2026-12-18',
     readTime: '7 min de leitura',
@@ -1613,8 +1613,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'feed-in-payment',
         title: 'Quanto rende um quilowatt-hora injetado depois de 2027',
         content: [
-          '**Depois das taxas de injeção, a energia injetada costuma render muito pouco.** O centro de informação ao consumidor Milieu Centraal estima o valor líquido em cerca de 1,25 centavo de euro por kWh em um contrato fixo ou variável. O governo holandês informa que a remuneração e as taxas são compensadas entre si, de modo que pode não sobrar nada, e que quando as taxas superam a remuneração, injetar custa dinheiro. A Milieu Centraal observa que alguns pequenos fornecedores cobram um valor líquido negativo, o que, segundo a ACM, não é proibido no caso deles.',
-          '**Exemplo com os números acima (ilustração, não previsão):** até o fim de 2026, injetar 3.000 kWh e consumir 4.000 kWh significa pagar 1.000 kWh. A partir de 2027, você paga o preço do seu contrato, com imposto de energia e IVA, pelos 4.000 kWh, e recebe a remuneração por 3.000 kWh menos as taxas de injeção. Com 1,25 centavo de euro líquido por kWh, são cerca de € 37,50 por ano. O valor real depende do seu contrato.',
+          '**Depois das taxas de injeção, a energia injetada costuma render muito pouco.** O centro de informação ao consumidor Milieu Centraal estima o valor líquido em cerca de 1,25 centavo de euro por kWh em um contrato fixo ou variável. O governo holandês informa que a remuneração e as taxas são compensadas entre si, de modo que pode não sobrar nada, e que quando as taxas superam a remuneração, injetar custa dinheiro. A Milieu Centraal observa que alguns pequenos fornecedores cobram um valor líquido negativo, o que, segundo a ACM, não é proibido no caso deles, desde que as tarifas não se tornem irrazoáveis.',
+          '**Exemplo com os números acima (ilustração, não previsão):** até o fim de 2026, injetar 3.000 kWh e consumir 4.000 kWh significa pagar 1.000 kWh, mais as taxas de injeção que seu fornecedor já cobre. A partir de 2027, você paga o preço do seu contrato, com imposto de energia e IVA, pelos 4.000 kWh, e recebe a remuneração por 3.000 kWh menos as taxas de injeção. Com 1,25 centavo de euro líquido por kWh, são cerca de € 37,50 por ano. O valor real depende do seu contrato. São números de um sistema de telhado; um sistema de varanda injeta muito menos.',
           '**O tipo de contrato define se o pagamento pode mudar.** Segundo a ACM, o fornecedor não pode alterar a remuneração em um contrato de preço fixo. Em um contrato variável, só pode fazê-lo se o contrato ou as condições preverem isso com clareza, com aviso de pelo menos um mês. Em um contrato dinâmico, ela acompanha o preço atual da eletricidade e pode variar de uma hora para outra. A ACM observou que fornecedores dinâmicos cobram pouca ou nenhuma taxa de injeção, mas que esses contratos só servem para quem suporta tarifas muito oscilantes.',
         ],
       },
@@ -1663,7 +1663,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             url: 'https://www.milieucentraal.nl/energie-besparen/zonnepanelen/salderingsregeling-voor-zonnepanelen/',
             title: 'Milieu Centraal – Salderingsregeling voor zonnepanelen',
-            description: 'Orientação independente ao consumidor: fim da compensação, parcela de uso direto, rendimento anual indicativo sem compensação',
+            description: 'Orientação independente ao consumidor: fim da compensação, parcela de uso direto',
           },
           {
             url: 'https://www.rijksoverheid.nl/onderwerpen/energie-thuis/salderingsregeling',
@@ -1736,7 +1736,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Como é paga, nos Países Baixos, a eletricidade injetada por um sistema solar de varanda?',
-            a: 'As fontes desta página (a lei, a ACM e a Milieu Centraal) descrevem a compensação pela eletricidade injetada de forma geral e não fixam uma tarifa separada para sistemas plug-in. Por isso, as regras gerais são a referência: até 1º de janeiro de 2030, pelo menos 50% do preço sem imposto de energia e IVA por kWh, menos qualquer taxa de injeção. Pergunte ao seu fornecedor como ele trata a sua conexão. Sistemas plug-in pequenos costumam injetar pouco, porque a produção é consumida principalmente em casa, e a eletricidade consumida diretamente não é tributada.',
+            a: 'As fontes desta página (a lei, a ACM e a Milieu Centraal) descrevem a compensação pela eletricidade injetada de forma geral e não fixam uma tarifa separada para sistemas plug-in. Por isso, as regras gerais são a referência: até 1º de janeiro de 2030, pelo menos 50% do preço sem imposto de energia e IVA por kWh, menos qualquer taxa de injeção. Pergunte ao seu fornecedor como ele trata a sua conexão. Sistemas plug-in pequenos costumam injetar uma parcela menor que os de telhado, e a eletricidade consumida diretamente não é tributada.',
           },
           {
             q: 'Posso sair do meu fornecedor sem custo se o contrato mudar por causa do fim do saldering?',
@@ -1769,7 +1769,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: '荷兰净计量政策2027年终止：对阳台光伏意味着什么',
     seoTitle: '荷兰saldering 2027年终止：对阳台光伏的影响',
     intro: '荷兰将于2027年1月1日终止saldering制度，即上网电量与用电量按1:1相互抵扣。该法律已于2024年底通过荷兰议会。此后，向电网回送电力的家庭将从供电商处获得“合理补偿”，并在2030年前适用法定下限。本页仅讨论荷兰的这项变化，不是欧盟净计量的通用指南，也不构成法律或财务建议。',
-    metaDescription: '荷兰saldering制度将于2027年1月1日终止。到2030年，供电商支付的上网补偿不得低于不含能源税和增值税电价的50%。本文解读对阳台光伏的影响。',
+    metaDescription: '荷兰saldering制度将于2027年1月1日终止。到2030年，供电商支付的上网补偿不得低于不含能源税和增值税电价的50%（扣除上网费用前）。本文解读对阳台光伏的影响。',
     publishDate: '2026-07-18',
     dateModified: '2026-12-18',
     readTime: '约7分钟',
@@ -1828,8 +1828,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'feed-in-payment',
         title: '2027年以后上网一度电能得到多少',
         content: [
-          '**扣除上网费用后，上网电力的收入通常很低。** 消费者信息机构Milieu Centraal称，固定或浮动价格合同下的净额约为每度1.25欧分。荷兰政府指出，补偿与费用相互抵扣，因此可能什么都不剩；当费用高于补偿时，向电网送电反而要付钱。Milieu Centraal提到少数小型供电商收取净负金额，ACM称在其情况下并不违法。',
-          '**沿用上文数字的算例（仅为示意，并非预测）：** 到2026年底，上网3,000 kWh、用电4,000 kWh，只需支付1,000 kWh。自2027年起，您要为全部4,000 kWh按合同价格（含能源税和增值税）付费，并获得3,000 kWh的补偿减去上网费用。按每度净1.25欧分计，一年约37.50欧元。实际金额取决于您的合同。',
+          '**扣除上网费用后，上网电力的收入通常很低。** 消费者信息机构Milieu Centraal称，固定或浮动价格合同下的净额约为每度1.25欧分。荷兰政府指出，补偿与费用相互抵扣，因此可能什么都不剩；当费用高于补偿时，向电网送电反而要付钱。Milieu Centraal提到少数小型供电商收取净负金额，ACM称在其情况下并不违法（前提是电价不至于不合理）。',
+          '**沿用上文数字的算例（仅为示意，并非预测）：** 到2026年底，上网3,000 kWh、用电4,000 kWh，只需支付1,000 kWh（如供电商目前已收取上网费用，还需另加）。自2027年起，您要为全部4,000 kWh按合同价格（含能源税和增值税）付费，并获得3,000 kWh的补偿减去上网费用。按每度净1.25欧分计，一年约37.50欧元。实际金额取决于您的合同。以上是屋顶系统规模的数字，阳台系统的上网电量要少得多。',
           '**合同类型决定补偿能否调整。** 据ACM，固定价格合同下供电商不得更改补偿；浮动价格合同只有在合同或条款中明确规定时才可调整，且须提前至少一个月通知；动态价格合同下补偿随实时电价变化，每小时可能不同。ACM指出动态价格供电商几乎不收或不收上网费用，但这类合同只适合能承受电价大幅波动的人。',
         ],
       },
@@ -1878,7 +1878,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             url: 'https://www.milieucentraal.nl/energie-besparen/zonnepanelen/salderingsregeling-voor-zonnepanelen/',
             title: 'Milieu Centraal — Salderingsregeling voor zonnepanelen',
-            description: '独立消费者信息：净计量终止、直接使用比例、无净计量时年收益的参考值',
+            description: '独立消费者信息：净计量终止、直接使用比例',
           },
           {
             url: 'https://www.rijksoverheid.nl/onderwerpen/energie-thuis/salderingsregeling',
@@ -1928,7 +1928,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: '跨越2027年1月1日的合同会怎样？', a: '供电商不能推迟法定终止日期，但合同条款仍可能赋予您抵扣权利。据ACM，供电商必须将您的用电和上网划分为截至2026年12月31日和自2027年1月1日起两个期间。', },
           { q: '这项规则适用于荷兰以外吗？', a: '不适用。这是荷兰的法律。包括德国在内的其他国家有各自的上网与登记规则，请参阅[各国法律状况指南](/zh/balcony-solar/is-balcony-solar-legal-country-guide)。', },
           { q: '我应该因为这项变化购买电池吗？', a: '不一定。零售电价与上网补偿的差距扩大，有利于自发自用，但只有当省下的差距超过电池成本时，电池才划算。请先使用电池决策指南中的“单一数字”测试。', },
-          { q: '荷兰如何结算阳台光伏的上网电力？', a: '本页的出处（法律、ACM和Milieu Centraal）只一般性地说明上网电力的补偿，没有为即插即用系统另设费率。因此以一般规则为准：至2030年1月1日，每度电的补偿不得低于不含能源税和增值税价格的50%，如有上网费用则需扣除。请向供电商确认它如何处理您的接入。小型即插即用系统发出的电大多在家中用掉，上网量通常较少，且直接使用的电力不征税。', },
+          { q: '荷兰如何结算阳台光伏的上网电力？', a: '本页的出处（法律、ACM和Milieu Centraal）只一般性地说明上网电力的补偿，没有为即插即用系统另设费率。因此以一般规则为准：至2030年1月1日，每度电的补偿不得低于不含能源税和增值税价格的50%，如有上网费用则需扣除。请向供电商确认它如何处理您的接入。小型即插即用系统的上网比例通常低于屋顶系统，直接使用的电力不征税。', },
           { q: '如果合同因saldering终止而变更，我可以免费更换供电商吗？', a: '可以，限于ACM所述情形。对于跨越2027年的合同，供电商只有在现行条款已清楚说明原因时才能变更，此时您可以免费改换其他供电商。请核对合同措辞，如有疑问，请咨询供电商或ACM。', },
           {
             q: '2027年起荷兰的上网电力按多少结算？',
