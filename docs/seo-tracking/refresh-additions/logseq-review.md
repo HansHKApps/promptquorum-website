@@ -1,0 +1,321 @@
+
+## 2026-12-18 (vs origin/main)
+- Logseq Review: Local-First Notes and a Local MCP Server
+- Logseq is an open-source outliner and knowledge base from [Logseq, Inc.](https://logseq.com) that keeps your notes on your own device. The app has no built-in AI model; the current database-version beta adds an optional MCP server so that an external AI client can read and edit a graph. This review 
+- Logseq review: open-source notes kept on your device, with a local MCP server for local models via LM Studio. Version 2.0.4, price, privacy.
+- **Logseq 2.0.4, a beta released on 4 December 2026, is an open-source outliner that stores your notes on your own device.** The project warns that data loss is possible and recommends automated backups. All facts here come from its website, repository and documentation.
+- Maintenance: the latest release, 2.0.4, is dated 4 December 2026 and the repository was last pushed to on 18 December 2026, so no stale-project warning applies.
+- Formats: the 2.0 line stores graphs in a database; the earlier file-based app continues separately as Logseq OG.
+- This review is based on the project\'s website, repository, documentation and privacy policy, as read on 18 December 2026. PromptQuorum has not installed or loaded Logseq, so stability and the MCP workflow are not assessed.
+- **Since version 2.0, Logseq stores graphs in a database, and the earlier Markdown-file app continues separately as [Logseq OG](https://github.com/logseq/og).** Per the project\'s change notes, database graphs support Markdown but no longer Org mode, and whiteboards are no longer built in. The README
+- [Logseq releases on GitHub](https://github.com/logseq/logseq/releases/latest): .dmg for macOS (Apple silicon and Intel), .exe installer for Windows (x64 and ARM64), AppImage for Linux (x86_64 and ARM64); .zip builds are listed too
+- The DB-version iOS app has a TestFlight beta ([join the beta](https://testflight.apple.com/join/eBcJ9Hpc)), and the 2.0.2 notes said that release was under App Store review; the US [App Store listing](https://apps.apple.com/us/app/logseq/id1601013908) still showed version 0.10.9 from April 2024 on 1
+- An APK, Logseq-android-2.0.4.apk, is attached to the 2.0.4 release on GitHub
+- [Logseq OG on GitHub](https://github.com/logseq/og), the separate project for Markdown-file graphs
+- Version reviewed: 2.0.4, released on 4 December 2026 and titled "Desktop APP 2.0.4 (Beta Testing)"; repository last pushed on 18 December 2026. The release before the 2.0 line was 0.10.15 of 1 December 2025. The README also offers a Linux install script run with curl, and the 2.0.2 notes list a fix 
+- **New in 2.0.3 and 2.0.4.** A preview before importing a file graph or a Markdown folder, access tokens for the Logseq REST API (also on self-hosted graphs), synced attachments up to 200 MiB and faster downloads of large graphs, per the release notes.
+- **Markdown Mirror (desktop, optional).** When switched on, the app writes Markdown copies of pages and journals into the graph folder. Editing those copies does not change the graph.
+- **The privacy policy, dated 28 July 2023, says Logseq, Inc. collects identity, contact and transaction data that you provide, and technical data collected automatically through the app: device information, operating system, platform (Electron or browser) and release version.** It also defines usage 
+- **Mobile status.** The docs call the Android app not yet open for alpha testing, yet an APK is attached to the 2.0.4 release; which mobile build is meant for general use is not clear.
+- **Markdown output in practice.** The site advertises "Markdown files". In the database version the database is the source of truth and Markdown Mirror writes a one-way copy, per the project\'s design note; PromptQuorum has not tested how complete that copy is.
+- Yes. The docs describe a File to DB graph importer in the three-dots menu under Import, and the 2.0.3 notes add a preview with expected page, journal and block counts plus a report of skipped items. A block with several queries, embeds or quotes imports only the first of each.
+- The release notes speak of end-to-end encrypted graphs, and the docs say to set an encryption password under Settings, Encryption before creating a synced graph. The docs do not describe the cryptography, and PromptQuorum has not checked for an independent audit.
+- Is Logseq free, and what are its main advantages?
+- The website says Logseq is free forever for personal use, and the code is AGPL-3.0. Its main points are a linked outliner, notes stored on your device and an optional MCP server. Sync is a paid add-on for Open Collective backers ($5 a month) and sponsors ($15 a month), or you self-host it.
+- How do I connect a local LLM to Logseq?
+- Per the docs: switch on MCP Server under Settings, AI, create a token for the HTTP server and start it, then add http://127.0.0.1:12315/mcp with the header "Authorization: Bearer TOKEN" to an MCP client such as LM Studio. A community alternative, [mcp-logseq](https://github.com/ergut/mcp-logseq) (MI
+- Is there a portable version of Logseq for Windows?
+- The 2.0.4 release lists .zip builds for x64 and ARM64 next to the .exe installers. The project does not call them a portable edition, and PromptQuorum has not checked where a .zip copy keeps its settings and data.
+- What is the difference between Logseq and Logseq OG?
+- [Logseq OG](https://github.com/logseq/og) keeps the earlier approach with Markdown files on disk. Its README says the main Logseq repository switched to a graph database as of 2.0.
+- How does Logseq differ from Roam Research?
+- The Logseq README names Roam Research among its inspirations. For Logseq the sources document open source code, notes on your device, free personal use and a self-hostable sync server. PromptQuorum has not reviewed Roam Research; check its features and price on [roamresearch.com](https://roamresearc
+- [Logseq on GitHub](https://github.com/logseq/logseq) — README, licence and repository activity, read 18 December 2026.
+- [Logseq website](https://logseq.com) — product claims and download page, read 18 December 2026.
+- [Logseq privacy policy](https://logseq.com/privacy-policy) — data collected, dated 28 July 2023.
+- [Logseq 2.0.4](https://github.com/logseq/logseq/releases/tag/2.0.4) — release notes and files, 4 December 2026.
+- [Logseq 2.0.3](https://github.com/logseq/logseq/releases/tag/2.0.3) — release notes, 3 December 2026.
+- [Markdown Mirror design note](https://github.com/logseq/logseq/blob/master/docs/adr/0016-markdown-mirror.md) — how the Markdown copy works.
+- [Logseq OG](https://github.com/logseq/og) — the file-based version.
+- [mcp-logseq](https://github.com/ergut/mcp-logseq) — community MCP server, README.
+- Logseq-Test: Wissensmanagement mit lokalen Notizen
+- Logseq-Test: Wissensmanagement, Vorteile, lokale Notizen
+- Logseq ist ein quelloffener Outliner und Wissensspeicher von [Logseq, Inc.](https://logseq.com), der Ihre Notizen auf Ihrem eigenen Gerät hält. Die App enthält kein eigenes KI-Modell; die aktuelle Beta der Datenbankversion ergänzt einen optionalen MCP-Server, über den ein externer KI-Client einen Gr
+- Logseq im Test: Vorteile fürs Wissensmanagement, lokale Notizen als persönliches Wiki, lokaler MCP-Server, Version 2.0.4, Preis und Unterschiede zu Roam.
+- **Logseq 2.0.4, eine Beta vom 4. Dezember 2026, ist ein quelloffener Outliner, der Ihre Notizen auf Ihrem eigenen Gerät speichert.** Das Projekt warnt vor möglichem Datenverlust und empfiehlt automatische Backups. Alle Angaben stammen von Website, Repository und Dokumentation.
+- Pflege: Die neueste Version 2.0.4 stammt vom 4. Dezember 2026, der letzte Push ins Repository vom 18. Dezember 2026; eine Warnung vor einem veralteten Projekt entfällt daher.
+- Formate: Die 2.0-Linie speichert Graphen in einer Datenbank; die frühere dateibasierte App läuft getrennt als Logseq OG weiter.
+- Diese Rezension stützt sich auf die Website, das Repository, die Dokumentation und die Datenschutzerklärung des Projekts, geprüft am 18. Dezember 2026. PromptQuorum hat Logseq weder installiert noch geladen; Stabilität und der MCP-Ablauf sind daher nicht bewertet.
+- **Seit Version 2.0 speichert Logseq Graphen in einer Datenbank; die frühere App mit Markdown-Dateien läuft getrennt als [Logseq OG](https://github.com/logseq/og) weiter.** Laut den Änderungsnotizen des Projekts unterstützen Datenbankgraphen Markdown, aber kein Org mode mehr, und Whiteboards sind nic
+- [Logseq-Releases auf GitHub](https://github.com/logseq/logseq/releases/latest): .dmg für macOS (Apple Silicon und Intel), .exe-Installer für Windows (x64 und ARM64), AppImage für Linux (x86_64 und ARM64); zusätzlich sind .zip-Builds gelistet
+- Für die iOS-App der DB-Version gibt es eine TestFlight-Beta ([Beta beitreten](https://testflight.apple.com/join/eBcJ9Hpc)); laut den Notizen zu 2.0.2 lag diese Version in der App-Store-Prüfung. Der US-[App-Store-Eintrag](https://apps.apple.com/us/app/logseq/id1601013908) zeigte am 18. Dezember 2026 
+- Ein APK, Logseq-android-2.0.4.apk, hängt am Release 2.0.4 auf GitHub
+- [Logseq OG auf GitHub](https://github.com/logseq/og), das getrennte Projekt für Graphen aus Markdown-Dateien
+- Geprüfte Version: 2.0.4, veröffentlicht am 4. Dezember 2026 und betitelt „Desktop APP 2.0.4 (Beta Testing)“; letzter Push ins Repository am 18. Dezember 2026. Vor der 2.0-Linie erschien zuletzt 0.10.15 vom 1. Dezember 2025. Die README bietet außerdem ein Linux-Installationsskript, das per curl ausge
+- **Neu in 2.0.3 und 2.0.4.** Laut Release-Notes: Vorschau vor dem Import eines Dateigraphen oder Markdown-Ordners, Zugriffstoken für die Logseq-REST-API (auch bei selbst gehosteten Graphen), synchronisierte Anhänge bis 200 MiB und schnellere Downloads großer Graphen.
+- **Markdown Mirror (Desktop, optional).** Eingeschaltet schreibt die App Markdown-Kopien von Seiten und Journalen in den Graph-Ordner. Änderungen an diesen Kopien wirken nicht auf den Graphen zurück.
+- **Stand der mobilen Apps.** Die Dokumentation nennt die Android-App noch nicht für Alpha-Tests geöffnet, dennoch hängt ein APK am Release 2.0.4; welcher mobile Build für die allgemeine Nutzung gedacht ist, bleibt unklar.
+- **Markdown-Ausgabe in der Praxis.** Die Website wirbt mit „Markdown files“. In der Datenbankversion ist laut Entwurfsdokument des Projekts die Datenbank maßgeblich, und Markdown Mirror schreibt eine Kopie in nur eine Richtung; wie vollständig diese Kopie ist, hat PromptQuorum nicht getestet.
+- Ja. Die Dokumentation beschreibt den Importer „File to DB graph“ im Drei-Punkte-Menü unter Import, und die Notizen zu 2.0.3 ergänzen eine Vorschau mit erwarteter Zahl von Seiten, Journalen und Blöcken samt Bericht über übersprungene Elemente. Ein Block mit mehreren Abfragen, Einbettungen oder Zitate
+- Die Release-Notes sprechen von Ende-zu-Ende-verschlüsselten Graphen, und laut Dokumentation legen Sie vor dem Anlegen eines synchronisierten Graphen unter Settings, Encryption ein Verschlüsselungspasswort fest. Die Kryptografie beschreibt die Dokumentation nicht, und PromptQuorum hat nicht nach eine
+- Welche Vorteile hat Logseq, und ist es kostenlos?
+- Laut Website ist Logseq für den persönlichen Gebrauch dauerhaft kostenlos, der Code steht unter AGPL-3.0. Die wichtigsten Punkte: ein verlinkender Outliner, der sich als persönliches Wiki nutzen lässt, Notizen auf dem eigenen Gerät und ein optionaler MCP-Server. Sync ist kostenpflichtig für Open-Col
+- Wie verbinde ich ein lokales LLM mit Logseq?
+- Laut Dokumentation: Unter Settings, AI den MCP-Server einschalten, ein Token für den HTTP-Server erstellen und diesen starten, dann in einem MCP-Client wie LM Studio http://127.0.0.1:12315/mcp mit dem Header „Authorization: Bearer TOKEN“ eintragen. Die Community-Alternative [mcp-logseq](https://gith
+- Gibt es eine portable Version von Logseq für Windows?
+- Das Release 2.0.4 listet neben den .exe-Installern auch .zip-Builds für x64 und ARM64. Als portable Ausgabe bezeichnet das Projekt sie nicht, und PromptQuorum hat nicht geprüft, wo eine .zip-Kopie Einstellungen und Daten ablegt.
+- Was unterscheidet Logseq von Logseq OG?
+- [Logseq OG](https://github.com/logseq/og) führt den früheren Ansatz mit Markdown-Dateien auf der Festplatte fort. Laut README ist das Haupt-Repository von Logseq seit 2.0 auf eine Graphdatenbank umgestiegen.
+- Was unterscheidet Logseq von Roam Research?
+- Die README von Logseq nennt Roam Research als eine Inspiration. Für Logseq belegen die Quellen quelloffenen Code, Notizen auf dem eigenen Gerät, kostenlose private Nutzung und einen selbst hostbaren Sync-Server. PromptQuorum hat Roam Research nicht rezensiert; Funktionen und Preis finden Sie auf [ro
+- [Logseq auf GitHub](https://github.com/logseq/logseq) — README, Lizenz und Repository-Aktivität, geprüft am 18. Dezember 2026.
+- [Logseq-Website](https://logseq.com) — Produktaussagen und Download-Seite, geprüft am 18. Dezember 2026.
+- [Logseq 2.0.4](https://github.com/logseq/logseq/releases/tag/2.0.4) — Release-Notes und Dateien, 4. Dezember 2026.
+- [Logseq 2.0.3](https://github.com/logseq/logseq/releases/tag/2.0.3) — Release-Notes, 3. Dezember 2026.
+- [Markdown Mirror design note](https://github.com/logseq/logseq/blob/master/docs/adr/0016-markdown-mirror.md) — Funktionsweise der Markdown-Kopie.
+- [Logseq OG](https://github.com/logseq/og) — die dateibasierte Version.
+- [mcp-logseq](https://github.com/ergut/mcp-logseq) — MCP-Server aus der Community, README.
+- Qué es Logseq: reseña del outliner de notas en local
+- Qué es Logseq: reseña, notas en local y servidor MCP
+- Logseq es un organizador en esquema y base de conocimiento de código abierto de [Logseq, Inc.](https://logseq.com) que guarda tus notas en tu propio dispositivo. La app no incluye ningún modelo de IA; la beta actual de la versión con base de datos añade un servidor MCP opcional para que un cliente d
+- Qué es Logseq: notas de código abierto guardadas en tu dispositivo, con servidor MCP local para modelos locales vía LM Studio. Versión y precio.
+- **Logseq 2.0.4, una beta del 4 de diciembre de 2026, es un organizador en esquema de código abierto que guarda tus notas en tu propio dispositivo.** El proyecto advierte de posibles pérdidas de datos y recomienda copias automáticas. Todo procede de su sitio, repositorio y documentación.
+- Mantenimiento: la última versión, la 2.0.4, es del 4 de diciembre de 2026 y el repositorio recibió su último push el 18 de diciembre de 2026, así que no se aplica ninguna advertencia de proyecto abandonado.
+- Formatos: la línea 2.0 guarda los grafos en una base de datos; la antigua app basada en archivos continúa aparte como Logseq OG.
+- Esta reseña se basa en el sitio web, el repositorio, la documentación y la política de privacidad del proyecto, consultados el 18 de diciembre de 2026. PromptQuorum no ha instalado ni cargado Logseq, así que la estabilidad y el flujo con MCP no se evalúan.
+- **Desde la versión 2.0, Logseq guarda los grafos en una base de datos, y la antigua app de archivos Markdown continúa aparte como [Logseq OG](https://github.com/logseq/og).** Según las notas de cambios del proyecto, los grafos de base de datos admiten Markdown pero ya no Org mode, y las pizarras ya 
+- [Releases de Logseq en GitHub](https://github.com/logseq/logseq/releases/latest): .dmg para macOS (Apple silicon e Intel), instalador .exe para Windows (x64 y ARM64), AppImage para Linux (x86_64 y ARM64); también se publican archivos .zip
+- La app de iOS de la versión DB tiene una beta en TestFlight ([unirse a la beta](https://testflight.apple.com/join/eBcJ9Hpc)) y las notas de la 2.0.2 decían que esa versión estaba en revisión en la App Store; la [ficha de la App Store](https://apps.apple.com/us/app/logseq/id1601013908) de EE. UU. seg
+- Un APK, Logseq-android-2.0.4.apk, está adjunto a la versión 2.0.4 en GitHub
+- [Logseq OG en GitHub](https://github.com/logseq/og), el proyecto aparte para grafos en archivos Markdown
+- Versión analizada: 2.0.4, publicada el 4 de diciembre de 2026 y titulada «Desktop APP 2.0.4 (Beta Testing)»; último push al repositorio el 18 de diciembre de 2026. La versión anterior a la línea 2.0 fue la 0.10.15, del 1 de diciembre de 2025. El README ofrece además un script de instalación para Lin
+- **Novedades de la 2.0.3 y la 2.0.4.** Según las notas de versión: vista previa antes de importar un grafo de archivos o una carpeta Markdown, tokens de acceso para la API REST de Logseq (también en grafos autoalojados), adjuntos sincronizados de hasta 200 MiB y descargas más rápidas de grafos grande
+- **Markdown Mirror (escritorio, opcional).** Al activarlo, la app escribe copias Markdown de páginas y diarios en la carpeta del grafo. Editar esas copias no cambia el grafo.
+- **Estado de las apps móviles.** La documentación dice que la app de Android aún no está abierta a pruebas alfa, pero hay un APK adjunto a la versión 2.0.4; no queda claro qué compilación móvil está pensada para el público general.
+- **La salida en Markdown en la práctica.** El sitio anuncia «Markdown files». En la versión con base de datos manda la base y Markdown Mirror escribe una copia en un solo sentido, según la nota de diseño del proyecto; PromptQuorum no ha probado lo completa que es esa copia.
+- Sí. La documentación describe el importador «File to DB graph» en el menú de tres puntos, en Import, y las notas de la 2.0.3 añaden una vista previa con el número esperado de páginas, diarios y bloques y un informe de elementos omitidos. Un bloque con varias consultas, inserciones o citas solo impor
+- Las notas de versión hablan de grafos con cifrado de extremo a extremo, y la documentación pide fijar una contraseña de cifrado en Settings, Encryption antes de crear un grafo sincronizado. No describe la criptografía y PromptQuorum no ha comprobado si existe una auditoría independiente.
+- ¿Logseq es gratis y qué ventajas tiene?
+- Según el sitio web, Logseq es gratis para siempre para uso personal y el código es AGPL-3.0. Lo principal: un organizador en esquema con enlaces, notas guardadas en tu dispositivo y un servidor MCP opcional. Sync es de pago para colaboradores de Open Collective (5 dólares al mes) y patrocinadores (1
+- ¿Cómo conecto un LLM local a Logseq?
+- Según la documentación: activa MCP Server en Settings, AI, crea un token para el servidor HTTP y arráncalo, y añade http://127.0.0.1:12315/mcp con la cabecera «Authorization: Bearer TOKEN» en un cliente MCP como LM Studio. Una alternativa de la comunidad, [mcp-logseq](https://github.com/ergut/mcp-lo
+- ¿Hay una versión portable de Logseq para Windows?
+- La versión 2.0.4 publica archivos .zip para x64 y ARM64 junto a los instaladores .exe. El proyecto no los llama edición portable y PromptQuorum no ha comprobado dónde guarda ajustes y datos una copia .zip.
+- ¿En qué se diferencia Logseq de Logseq OG?
+- [Logseq OG](https://github.com/logseq/og) mantiene el enfoque anterior con archivos Markdown en disco. Su README dice que el repositorio principal de Logseq pasó a una base de datos de grafos a partir de la 2.0.
+- ¿En qué se diferencia Logseq de Roam Research?
+- El README de Logseq cita Roam Research entre sus inspiraciones. De Logseq las fuentes documentan código abierto, notas en tu dispositivo, uso personal gratuito y un servidor de sincronización autoalojable. PromptQuorum no ha reseñado Roam Research; consulta sus funciones y precio en [roamresearch.co
+- [Logseq en GitHub](https://github.com/logseq/logseq) — README, licencia y actividad del repositorio, consultados el 18 de diciembre de 2026.
+- [Logseq 2.0.4](https://github.com/logseq/logseq/releases/tag/2.0.4) — notas de versión y archivos, 4 de diciembre de 2026.
+- [Logseq 2.0.3](https://github.com/logseq/logseq/releases/tag/2.0.3) — notas de versión, 3 de diciembre de 2026.
+- [Markdown Mirror design note](https://github.com/logseq/logseq/blob/master/docs/adr/0016-markdown-mirror.md) — cómo funciona la copia Markdown.
+- [Logseq OG](https://github.com/logseq/og) — la versión basada en archivos.
+- [mcp-logseq](https://github.com/ergut/mcp-logseq) — servidor MCP de la comunidad, README.
+- Test de Logseq : notes locales et serveur MCP local
+- Logseq est un outliner et une base de connaissances open source de [Logseq, Inc.](https://logseq.com) qui garde vos notes sur votre propre appareil. L’application n’embarque aucun modèle d’IA ; la bêta actuelle de la version à base de données ajoute un serveur MCP optionnel qui permet à un client d’
+- Test de Logseq : notes open source gardées sur votre appareil, serveur MCP local pour modèles locaux via LM Studio. Version 2.0.4, prix, limites.
+- **Logseq 2.0.4, une bêta du 4 décembre 2026, est un outliner open source qui stocke vos notes sur votre propre appareil.** Le projet avertit qu’une perte de données est possible et recommande des sauvegardes automatiques. Tout ce qui suit vient du site, du dépôt et de la documentation.
+- Maintenance : la dernière version, la 2.0.4, date du 4 décembre 2026 et le dépôt a reçu son dernier push le 18 décembre 2026 ; aucun avertissement de projet abandonné ne s’applique donc.
+- Formats : la série 2.0 stocke les graphes dans une base de données ; l’ancienne application à fichiers continue à part sous le nom Logseq OG.
+- Ce test s’appuie sur le site, le dépôt, la documentation et la politique de confidentialité du projet, consultés le 18 décembre 2026. PromptQuorum n’a ni installé ni chargé Logseq ; la stabilité et le fonctionnement avec MCP ne sont donc pas évalués.
+- **Depuis la version 2.0, Logseq stocke les graphes dans une base de données, et l’ancienne application à fichiers Markdown continue à part sous le nom [Logseq OG](https://github.com/logseq/og).** D’après les notes de changement du projet, les graphes de base de données gèrent le Markdown mais plus l
+- [Releases de Logseq sur GitHub](https://github.com/logseq/logseq/releases/latest) : .dmg pour macOS (Apple silicon et Intel), installateur .exe pour Windows (x64 et ARM64), AppImage pour Linux (x86_64 et ARM64) ; des archives .zip sont aussi proposées
+- L’application iOS de la version DB a une bêta TestFlight ([rejoindre la bêta](https://testflight.apple.com/join/eBcJ9Hpc)) et les notes de la 2.0.2 indiquaient que cette version était en cours d’examen par l’App Store ; la [fiche App Store](https://apps.apple.com/us/app/logseq/id1601013908) américai
+- Un APK, Logseq-android-2.0.4.apk, est joint à la version 2.0.4 sur GitHub
+- [Logseq OG sur GitHub](https://github.com/logseq/og), le projet distinct pour les graphes en fichiers Markdown
+- Version examinée : 2.0.4, publiée le 4 décembre 2026 et intitulée « Desktop APP 2.0.4 (Beta Testing) » ; dernier push sur le dépôt le 18 décembre 2026. La version précédant la série 2.0 était la 0.10.15 du 1er décembre 2025. Le README propose aussi un script d’installation Linux exécuté avec curl, e
+- **Nouveautés des versions 2.0.3 et 2.0.4.** D’après les notes de version : aperçu avant l’import d’un graphe de fichiers ou d’un dossier Markdown, jetons d’accès à l’API REST de Logseq (y compris sur les graphes auto-hébergés), pièces jointes synchronisées jusqu’à 200 MiB et téléchargement plus rapi
+- **Markdown Mirror (bureau, optionnel).** Une fois activé, l’application écrit des copies Markdown des pages et des journaux dans le dossier du graphe. Modifier ces copies ne change pas le graphe.
+- **Statut du mobile.** La documentation dit que l’application Android n’est pas encore ouverte aux tests alpha, mais un APK est joint à la version 2.0.4 ; on ne sait pas quelle version mobile est destinée au grand public.
+- **La sortie Markdown en pratique.** Le site met en avant des « Markdown files ». Dans la version à base de données, la base fait foi et Markdown Mirror écrit une copie à sens unique, d’après la note de conception du projet ; PromptQuorum n’a pas testé à quel point cette copie est complète.
+- Oui. La documentation décrit l’importateur « File to DB graph » dans le menu à trois points, sous Import, et les notes de la 2.0.3 ajoutent un aperçu du nombre attendu de pages, de journaux et de blocs, avec un rapport des éléments ignorés. Un bloc contenant plusieurs requêtes, intégrations ou citat
+- Les notes de version parlent de graphes chiffrés de bout en bout, et la documentation demande de définir un mot de passe de chiffrement dans Settings, Encryption avant de créer un graphe synchronisé. Elle ne décrit pas la cryptographie, et PromptQuorum n’a pas cherché d’audit indépendant.
+- Logseq est-il gratuit, et quels sont ses atouts ?
+- Selon le site, Logseq est gratuit à vie pour un usage personnel et le code est sous AGPL-3.0. Ses points forts : un outliner à liens, des notes conservées sur votre appareil et un serveur MCP optionnel. Sync est payant pour les contributeurs Open Collective (5 dollars par mois) et les sponsors (15 d
+- Comment connecter un LLM local à Logseq ?
+- D’après la documentation : activez MCP Server dans Settings, AI, créez un jeton pour le serveur HTTP et démarrez-le, puis ajoutez http://127.0.0.1:12315/mcp avec l’en-tête « Authorization: Bearer TOKEN » dans un client MCP comme LM Studio. Une alternative communautaire, [mcp-logseq](https://github.c
+- Existe-t-il une version portable de Logseq pour Windows ?
+- La version 2.0.4 propose des archives .zip pour x64 et ARM64 à côté des installateurs .exe. Le projet ne les présente pas comme une édition portable, et PromptQuorum n’a pas vérifié où une copie .zip conserve ses réglages et ses données.
+- Quelle différence entre Logseq et Logseq OG ?
+- [Logseq OG](https://github.com/logseq/og) conserve l’approche précédente avec des fichiers Markdown sur le disque. Son README indique que le dépôt principal de Logseq est passé à une base de données de graphe avec la version 2.0.
+- Qu’est-ce qui distingue Logseq de Roam Research ?
+- Le README de Logseq cite Roam Research parmi ses inspirations. Pour Logseq, les sources documentent un code open source, des notes sur votre appareil, un usage personnel gratuit et un serveur de synchronisation auto-hébergeable. PromptQuorum n’a pas testé Roam Research ; consultez ses fonctions et s
+- Logseq est un outil de notes activement mis à jour, open source et local, et son rôle en matière d’IA reste volontairement modeste : des clients externes s’y connectent via un serveur optionnel. En face, la version présentée ici est une bêta, la disponibilité mobile est inégale et rien n’a été essay
+- [Logseq sur GitHub](https://github.com/logseq/logseq) — README, licence et activité du dépôt, consultés le 18 décembre 2026.
+- [Logseq 2.0.4](https://github.com/logseq/logseq/releases/tag/2.0.4) — notes de version et fichiers, 4 décembre 2026.
+- [Logseq 2.0.3](https://github.com/logseq/logseq/releases/tag/2.0.3) — notes de version, 3 décembre 2026.
+- [Markdown Mirror design note](https://github.com/logseq/logseq/blob/master/docs/adr/0016-markdown-mirror.md) — fonctionnement de la copie Markdown.
+- [Logseq OG](https://github.com/logseq/og) — la version à fichiers.
+- [mcp-logseq](https://github.com/ergut/mcp-logseq) — serveur MCP communautaire, README.
+- [Test de logseq-copilot](/fr/power-local-llm/logseq-copilot-review) — le plugin d’IA tiers pour Logseq, analysé séparément.
+- Logseqとは？ローカル保存ノートと同期をレビュー
+- Logseqとは？ローカル保存ノートと同期をレビュー
+- Logseqは、[Logseq, Inc.](https://logseq.com)が開発するオープンソースのアウトライナー兼ナレッジベースで、ノートを自分の端末に保存します。アプリ自体にはAIモデルが含まれません。現行のデータベース版ベータには任意のMCPサーバーが加わり、外部のAIクライアントからグラフを読み書きできます。このレビューは、2026年12月18日に確認したプロジェクトの公式サイト、GitHubリポジトリ、ドキュメント、プライバシーポリシーに基づきます。PromptQuorumは実機でのテストを行っていません。AIプラグインの[logseq-copilot](/ja/power
+- Logseqとは何かを解説：端末にノートを保存するオープンソースのアウトライナー。同期とセルフホスト、ローカルLLM向けMCPサーバー、最新版2.0.4、料金を確認。
+- **Logseq 2.0.4（2026年12月4日公開のベータ）は、ノートを自分の端末に保存するオープンソースのアウトライナーです。**プロジェクトはデータ消失の可能性を警告し、自動バックアップを勧めています。記載はすべて公式サイト、リポジトリ、ドキュメントに基づきます。
+- メンテナンス：最新リリースの2.0.4は2026年12月4日付で、リポジトリには2026年12月18日にプッシュがありました。放置プロジェクトの警告は該当しません。
+- 形式：2.0系はグラフをデータベースに保存します。従来のファイル型アプリはLogseq OGとして別に継続しています。
+- このレビューは、2026年12月18日に確認したプロジェクトのサイト、リポジトリ、ドキュメント、プライバシーポリシーに基づきます。PromptQuorumはLogseqをインストールも読み込みもしていないため、安定性とMCPの使い勝手は評価していません。
+- **バージョン2.0以降、Logseqはグラフをデータベースに保存し、従来のMarkdownファイル型アプリは[Logseq OG](https://github.com/logseq/og)として別に継続しています。**プロジェクトの変更点によると、データベースグラフはMarkdownに対応しますがOrg modeには対応せず、ホワイトボードは組み込み機能ではなくなりました。READMEはデータベース版をベータ、新しいモバイルアプリとリアルタイム同期をアルファと位置づけ、データ消失の可能性があるとして、自動バックアップと専用のテストグラフを用意してから実際の作業を移すよう勧めています。
+- [GitHubのLogseqリリース](https://github.com/logseq/logseq/releases/latest)：macOS向け.dmg（Apple siliconとIntel）、Windows向け.exeインストーラー（x64とARM64）、Linux向けAppImage（x86_64とARM64）。.zip版も掲載されています
+- DB版のiOSアプリにはTestFlightベータがあります（[ベータに参加](https://testflight.apple.com/join/eBcJ9Hpc)）。2.0.2のノートでは同版がApp Storeの審査中とされていました。米国の[App Store掲載](https://apps.apple.com/us/app/logseq/id1601013908)は2026年12月18日時点でも2024年4月のバージョン0.10.9でした
+- APKのLogseq-android-2.0.4.apkが、GitHubの2.0.4リリースに添付されています
+- [GitHubのLogseq OG](https://github.com/logseq/og)。Markdownファイルのグラフ向けの別プロジェクトです
+- 確認したバージョン：2.0.4（2026年12月4日公開、タイトルは「Desktop APP 2.0.4 (Beta Testing)」）。リポジトリの最終プッシュは2026年12月18日です。2.0系の前のリリースは2025年12月1日の0.10.15です。READMEにはcurlで実行するLinux用インストールスクリプトもあり、2.0.2のノートにはWindows 11 24H2以降でのWindowsインストーラーのクラッシュ修正が記載されています。
+- **2.0.3と2.0.4の新機能。**リリースノートによると、ファイルグラフやMarkdownフォルダーの取り込み前プレビュー、LogseqのREST API用アクセストークン（セルフホストのグラフにも対応）、200 MiBまでの添付ファイル同期、大きなグラフのダウンロード高速化が加わりました。
+- **Markdown Mirror（デスクトップ、任意）。**有効にすると、ページとジャーナルのMarkdownコピーがグラフのフォルダーに書き出されます。コピーを編集してもグラフは変わりません。
+- **モバイルの状況。**ドキュメントはAndroidアプリをアルファテスト未開放としていますが、2.0.4リリースにはAPKが添付されています。一般向けのモバイルビルドがどれなのかは明確ではありません。
+- **Markdown出力の実際。**サイトは「Markdown files」を掲げています。プロジェクトの設計メモによると、データベース版ではデータベースが正であり、Markdown Mirrorは一方向のコピーを書き出します。そのコピーがどこまで完全かはPromptQuorumでは検証していません。
+- できます。ドキュメントには三点メニューのImportにある「File to DB graph」インポーターが記載され、2.0.3のノートでは、ページ・ジャーナル・ブロックの想定件数とスキップ項目のレポートを確認できるプレビューが追加されました。複数のクエリ、埋め込み、引用を含むブロックは、それぞれ最初の1件だけがインポートされます。
+- リリースノートはエンドツーエンド暗号化グラフに言及しており、ドキュメントは同期グラフを作る前にSettings、Encryptionで暗号化パスワードを設定するよう述べています。暗号方式の説明はなく、PromptQuorumは第三者監査の有無を確認していません。
+- 公式サイトによれば個人利用は永久無料で、コードはAGPL-3.0です。主な特徴は、リンクできるアウトライナー、端末に保存されるノート、任意のMCPサーバーです。Syncは有料で、Open Collectiveのバッカー（月5米ドル）とスポンサー（月15米ドル）が利用でき、セルフホストも可能です。
+- ドキュメントによれば、Settings、AIでMCP Serverを有効にし、HTTPサーバー用のトークンを作成して起動した後、LM StudioなどのMCPクライアントに http://127.0.0.1:12315/mcp と「Authorization: Bearer TOKEN」ヘッダーを登録します。コミュニティ製の代替として[mcp-logseq](https://github.com/ergut/mcp-logseq)（MIT）があり、ローカルのOllama埋め込みによる意味検索を任意で使えます。外部の埋め込みサービスを使うとノートの本文が送られます。
+- 2.0.4リリースには.exeインストーラーのほかにx64とARM64の.zip版が掲載されています。プロジェクトはポータブル版とは呼んでおらず、.zip版が設定やデータをどこに保存するかはPromptQuorumでは確認していません。
+- LogseqとLogseq OGの違いは何ですか？
+- [Logseq OG](https://github.com/logseq/og)は、ディスク上のMarkdownファイルを使う従来の方式を引き継いでいます。READMEによると、本体のLogseqリポジトリは2.0からグラフデータベースに移行しました。
+- LogseqはRoam Researchと何が違いますか？
+- LogseqのREADMEは、影響を受けたツールの一つにRoam Researchを挙げています。Logseqについて情報源で確認できるのは、オープンソースであること、ノートが端末に残ること、個人利用が無料であること、同期サーバーをセルフホストできることです。PromptQuorumはRoam Researchをレビューしていないため、機能と料金は[roamresearch.com](https://roamresearch.com)で確認してください。
+- [Logseq公式サイト](https://logseq.com) — 製品の説明とダウンロードページ（2026年12月18日確認）。
+- [Logseq 2.0.4](https://github.com/logseq/logseq/releases/tag/2.0.4) — リリースノートと配布ファイル（2026年12月4日）。
+- [Logseq 2.0.3](https://github.com/logseq/logseq/releases/tag/2.0.3) — リリースノート（2026年12月3日）。
+- [Markdown Mirror design note](https://github.com/logseq/logseq/blob/master/docs/adr/0016-markdown-mirror.md) — Markdownコピーの仕組み。
+- [Logseq OG](https://github.com/logseq/og) — ファイル型バージョン。
+- [mcp-logseq](https://github.com/ergut/mcp-logseq) — コミュニティ製MCPサーバーのREADME。
+- Análise do Logseq: notas locais e servidor MCP local
+- O Logseq é um outliner e base de conhecimento de código aberto da [Logseq, Inc.](https://logseq.com) que guarda suas notas no seu próprio dispositivo. O app não traz nenhum modelo de IA; a beta atual da versão com banco de dados adiciona um servidor MCP opcional para que um cliente de IA externo pos
+- Análise do Logseq: notas de código aberto guardadas no seu dispositivo, servidor MCP local para modelos locais via LM Studio. Versão e preço.
+- **O Logseq 2.0.4, uma beta de 4 de dezembro de 2026, é um outliner de código aberto que guarda suas notas no seu próprio dispositivo.** O projeto avisa que pode haver perda de dados e recomenda backups automáticos. Tudo aqui vem do site, do repositório e da documentação.
+- Manutenção: a versão mais recente, a 2.0.4, é de 4 de dezembro de 2026 e o repositório recebeu o último push em 18 de dezembro de 2026, então nenhum aviso de projeto parado se aplica.
+- Formatos: a linha 2.0 guarda os grafos em um banco de dados; o antigo app baseado em arquivos continua à parte como Logseq OG.
+- Esta análise se baseia no site, no repositório, na documentação e na política de privacidade do projeto, consultados em 18 de dezembro de 2026. A PromptQuorum não instalou nem carregou o Logseq, então a estabilidade e o fluxo com MCP não são avaliados.
+- **Desde a versão 2.0, o Logseq guarda os grafos em um banco de dados, e o antigo app de arquivos Markdown continua à parte como [Logseq OG](https://github.com/logseq/og).** Segundo as notas de mudanças do projeto, os grafos de banco de dados aceitam Markdown, mas não mais Org mode, e os quadros bran
+- [Releases do Logseq no GitHub](https://github.com/logseq/logseq/releases/latest): .dmg para macOS (Apple silicon e Intel), instalador .exe para Windows (x64 e ARM64), AppImage para Linux (x86_64 e ARM64); também há arquivos .zip
+- O app de iOS da versão DB tem uma beta no TestFlight ([entrar na beta](https://testflight.apple.com/join/eBcJ9Hpc)) e as notas da 2.0.2 diziam que essa versão estava em análise na App Store; a [ficha da App Store](https://apps.apple.com/us/app/logseq/id1601013908) dos EUA ainda mostrava a versão 0.1
+- Um APK, Logseq-android-2.0.4.apk, está anexado à versão 2.0.4 no GitHub
+- [Logseq OG no GitHub](https://github.com/logseq/og), o projeto separado para grafos em arquivos Markdown
+- Versão analisada: 2.0.4, lançada em 4 de dezembro de 2026 e intitulada «Desktop APP 2.0.4 (Beta Testing)»; último push no repositório em 18 de dezembro de 2026. A versão anterior à linha 2.0 foi a 0.10.15, de 1º de dezembro de 2025. O README também oferece um script de instalação para Linux executad
+- **Novidades da 2.0.3 e da 2.0.4.** Segundo as notas de versão: prévia antes de importar um grafo de arquivos ou uma pasta Markdown, tokens de acesso para a API REST do Logseq (também em grafos auto-hospedados), anexos sincronizados de até 200 MiB e downloads mais rápidos de grafos grandes.
+- **Markdown Mirror (desktop, opcional).** Quando ativado, o app grava cópias Markdown de páginas e diários na pasta do grafo. Editar essas cópias não altera o grafo.
+- **Situação do mobile.** A documentação diz que o app de Android ainda não está aberto a testes alfa, mas há um APK anexado à versão 2.0.4; não está claro qual build móvel se destina ao público geral.
+- **A saída em Markdown na prática.** O site anuncia «Markdown files». Na versão com banco de dados, o banco é a fonte principal e o Markdown Mirror grava uma cópia de mão única, segundo a nota de design do projeto; a PromptQuorum não testou o quão completa é essa cópia.
+- Sim. A documentação descreve o importador «File to DB graph» no menu de três pontos, em Import, e as notas da 2.0.3 acrescentam uma prévia com o número esperado de páginas, diários e blocos e um relatório dos itens ignorados. Um bloco com várias consultas, incorporações ou citações importa apenas o 
+- As notas de versão falam em grafos com criptografia de ponta a ponta, e a documentação pede para definir uma senha de criptografia em Settings, Encryption antes de criar um grafo sincronizado. Ela não descreve a criptografia, e a PromptQuorum não verificou se existe uma auditoria independente.
+- O Logseq é gratuito e quais são suas vantagens?
+- Segundo o site, o Logseq é gratuito para sempre para uso pessoal, e o código é AGPL-3.0. Os principais pontos: um outliner com links, notas guardadas no seu dispositivo e um servidor MCP opcional. O Sync é pago para apoiadores do Open Collective (5 dólares por mês) e patrocinadores (15 dólares por m
+- Como conecto um LLM local ao Logseq?
+- Segundo a documentação: ative o MCP Server em Settings, AI, crie um token para o servidor HTTP e inicie-o, depois adicione http://127.0.0.1:12315/mcp com o cabeçalho «Authorization: Bearer TOKEN» em um cliente MCP como o LM Studio. Uma alternativa da comunidade, o [mcp-logseq](https://github.com/erg
+- Existe uma versão portátil do Logseq para Windows?
+- A versão 2.0.4 lista arquivos .zip para x64 e ARM64 ao lado dos instaladores .exe. O projeto não os chama de edição portátil, e a PromptQuorum não verificou onde uma cópia .zip guarda configurações e dados.
+- Qual é a diferença entre o Logseq e o Logseq OG?
+- O [Logseq OG](https://github.com/logseq/og) mantém a abordagem anterior com arquivos Markdown no disco. O README dele diz que o repositório principal do Logseq passou a usar um banco de dados de grafos a partir da 2.0.
+- Em que o Logseq difere do Roam Research?
+- O README do Logseq cita o Roam Research entre suas inspirações. Sobre o Logseq, as fontes documentam código aberto, notas no seu dispositivo, uso pessoal gratuito e um servidor de sincronização auto-hospedável. A PromptQuorum não analisou o Roam Research; confira recursos e preço em [roamresearch.co
+- [Logseq no GitHub](https://github.com/logseq/logseq) — README, licença e atividade do repositório, consultados em 18 de dezembro de 2026.
+- [Logseq 2.0.4](https://github.com/logseq/logseq/releases/tag/2.0.4) — notas de versão e arquivos, 4 de dezembro de 2026.
+- [Logseq 2.0.3](https://github.com/logseq/logseq/releases/tag/2.0.3) — notas de versão, 3 de dezembro de 2026.
+- [Markdown Mirror design note](https://github.com/logseq/logseq/blob/master/docs/adr/0016-markdown-mirror.md) — como funciona a cópia Markdown.
+- [Logseq OG](https://github.com/logseq/og) — a versão baseada em arquivos.
+- [mcp-logseq](https://github.com/ergut/mcp-logseq) — servidor MCP da comunidade, README.
+- مراجعة Logseq: ملاحظات محلية وخادم MCP محلي
+- Logseq أداة مفتوحة المصدر لتدوين الملاحظات بالمخطط الهرمي وقاعدة معرفة من [Logseq, Inc.](https://logseq.com)، وهي تحفظ ملاحظاتك على جهازك. لا يتضمن التطبيق نفسه أي نموذج ذكاء اصطناعي؛ أما النسخة التجريبية الحالية من إصدار قاعدة البيانات فتضيف خادم MCP اختيارياً يتيح لعميل ذكاء اصطناعي خارجي قراءة ال
+- مراجعة Logseq: ملاحظات مفتوحة المصدر تبقى على جهازك، مع خادم MCP محلي للنماذج المحلية عبر LM Studio. الإصدار 2.0.4 والسعر والخصوصية.
+- **Logseq 2.0.4، نسخة تجريبية صدرت في 4 ديسمبر 2026، أداة مخطط هرمي مفتوحة المصدر تحفظ ملاحظاتك على جهازك.** يحذّر المشروع من احتمال فقدان البيانات ويوصي بالنسخ الاحتياطي التلقائي. كل ما يرد هنا مصدره موقعه ومستودعه وتوثيقه.
+- الصيانة: أحدث إصدار 2.0.4 بتاريخ 4 ديسمبر 2026، وآخر دفع إلى المستودع في 18 ديسمبر 2026، لذلك لا ينطبق تحذير المشروع المتوقف.
+- الصيغ: سلسلة 2.0 تحفظ الرسوم البيانية في قاعدة بيانات؛ أما التطبيق الأقدم القائم على الملفات فيستمر بشكل منفصل باسم Logseq OG.
+- تستند هذه المراجعة إلى موقع المشروع ومستودعه وتوثيقه وسياسة الخصوصية، التي جرى الاطلاع عليها في 18 ديسمبر 2026. لم تثبّت PromptQuorum تطبيق Logseq ولم تحمّله، لذا لم يُقيَّم الثبات ولا سير العمل مع MCP.
+- **منذ الإصدار 2.0 يحفظ Logseq الرسوم البيانية في قاعدة بيانات، ويستمر التطبيق الأقدم القائم على ملفات Markdown بشكل منفصل باسم [Logseq OG](https://github.com/logseq/og).** بحسب ملاحظات التغييرات في المشروع، تدعم رسوم قاعدة البيانات Markdown ولم تعد تدعم Org mode، ولم تعد السبورات البيضاء مدمجة. يصف 
+- [إصدارات Logseq على GitHub](https://github.com/logseq/logseq/releases/latest): ملف .dmg لنظام macOS (Apple silicon وIntel)، ومثبّت .exe لنظام Windows (x64 وARM64)، وAppImage لنظام Linux (x86_64 وARM64)؛ وتُدرج أيضاً ملفات .zip
+- لتطبيق iOS من إصدار DB نسخة تجريبية عبر TestFlight ([الانضمام إلى النسخة التجريبية](https://testflight.apple.com/join/eBcJ9Hpc))، وذكرت ملاحظات 2.0.2 أن ذلك الإصدار قيد مراجعة App Store؛ أما [صفحة App Store](https://apps.apple.com/us/app/logseq/id1601013908) الأمريكية فكانت في 18 ديسمبر 2026 تعرض ال
+- ملف APK باسم Logseq-android-2.0.4.apk مرفق بالإصدار 2.0.4 على GitHub
+- التطبيق القائم على الملفات
+- [Logseq OG على GitHub](https://github.com/logseq/og)، المشروع المنفصل لرسوم ملفات Markdown
+- الإصدار الذي رُوجع: 2.0.4، صدر في 4 ديسمبر 2026 وعنوانه «Desktop APP 2.0.4 (Beta Testing)»؛ وآخر دفع إلى المستودع في 18 ديسمبر 2026. الإصدار السابق لسلسلة 2.0 هو 0.10.15 بتاريخ 1 ديسمبر 2025. ويقدّم README أيضاً سكربت تثبيت لنظام Linux يُشغَّل بأمر curl، وتذكر ملاحظات 2.0.2 إصلاحاً لانهيار مثبّت Win
+- **الجديد في 2.0.3 و2.0.4.** بحسب ملاحظات الإصدار: معاينة قبل استيراد رسم ملفات أو مجلد Markdown، ورموز وصول لواجهة Logseq REST API (حتى في الرسوم المستضافة ذاتياً)، ومرفقات متزامنة حتى 200 MiB، وتنزيل أسرع للرسوم الكبيرة.
+- **Markdown Mirror (سطح المكتب، اختياري).** عند تفعيله يكتب التطبيق نسخ Markdown من الصفحات واليوميات في مجلد الرسم البياني. وتعديل تلك النسخ لا يغيّر الرسم.
+- **وضع تطبيقات الجوال.** يقول التوثيق إن تطبيق Android لم يُفتح بعد لاختبارات ألفا، مع أن ملف APK مرفق بالإصدار 2.0.4؛ ولا يتضح أي بناء للجوال مخصص للاستخدام العام.
+- **مخرجات Markdown عملياً.** يروّج الموقع لـ «Markdown files». في إصدار قاعدة البيانات تكون القاعدة هي المرجع، ويكتب Markdown Mirror نسخة في اتجاه واحد بحسب مذكرة التصميم في المشروع؛ ولم تختبر PromptQuorum مدى اكتمال تلك النسخة.
+- نعم. يصف التوثيق أداة الاستيراد «File to DB graph» في قائمة النقاط الثلاث ضمن Import، وتضيف ملاحظات 2.0.3 معاينة بالعدد المتوقع للصفحات واليوميات والكتل مع تقرير بالعناصر المتخطاة. والكتلة التي تحتوي على عدة استعلامات أو تضمينات أو اقتباسات تستورد الأول فقط من كل نوع.
+- تشير ملاحظات الإصدار إلى رسوم بيانية مشفّرة من طرف إلى طرف، ويطلب التوثيق ضبط كلمة مرور تشفير في Settings، Encryption قبل إنشاء رسم متزامن. ولا يصف آلية التشفير، ولم تتحقق PromptQuorum من وجود تدقيق مستقل.
+- هل Logseq مجاني وما أبرز مزاياه؟
+- يقول الموقع إن Logseq مجاني دائماً للاستخدام الشخصي، والشيفرة برخصة AGPL-3.0. أبرز ما فيه: مخطط هرمي بروابط، وملاحظات محفوظة على جهازك، وخادم MCP اختياري. أما Sync فمدفوع لداعمي Open Collective (5 دولارات شهرياً) وللرعاة (15 دولاراً شهرياً)، ويمكن استضافته ذاتياً.
+- كيف أربط نموذجاً لغوياً محلياً بـ Logseq؟
+- بحسب التوثيق: فعّل MCP Server من Settings، AI، وأنشئ رمزاً لخادم HTTP وشغّله، ثم أضف http://127.0.0.1:12315/mcp مع الترويسة «Authorization: Bearer TOKEN» في عميل MCP مثل LM Studio. ويوجد بديل من المجتمع هو [mcp-logseq](https://github.com/ergut/mcp-logseq) (برخصة MIT) يتيح اختيارياً بحثاً دلالياً بتض
+- هل توجد نسخة محمولة من Logseq لنظام Windows؟
+- يدرج الإصدار 2.0.4 ملفات .zip لمعالجات x64 وARM64 إلى جانب مثبّتات .exe. لا يسمّيها المشروع نسخة محمولة، ولم تتحقق PromptQuorum من المكان الذي تحفظ فيه نسخة .zip إعداداتها وبياناتها.
+- ما الفرق بين Logseq وLogseq OG؟
+- يحافظ [Logseq OG](https://github.com/logseq/og) على الأسلوب السابق القائم على ملفات Markdown على القرص. ويذكر ملف README فيه أن المستودع الرئيسي لـ Logseq انتقل إلى قاعدة بيانات رسومية منذ الإصدار 2.0.
+- بماذا يختلف Logseq عن Roam Research؟
+- يذكر README الخاص بـ Logseq أن Roam Research من مصادر إلهامه. وتوثّق المصادر عن Logseq أنه مفتوح المصدر، وأن الملاحظات تبقى على جهازك، وأن الاستخدام الشخصي مجاني، وأن خادم المزامنة يمكن استضافته ذاتياً. لم تراجع PromptQuorum تطبيق Roam Research، فتحقق من ميزاته وسعره على [roamresearch.com](https://r
+- [Logseq على GitHub](https://github.com/logseq/logseq) — README والرخصة ونشاط المستودع، اطُّلع عليها في 18 ديسمبر 2026.
+- [Logseq 2.0.4](https://github.com/logseq/logseq/releases/tag/2.0.4) — ملاحظات الإصدار والملفات، 4 ديسمبر 2026.
+- [Logseq 2.0.3](https://github.com/logseq/logseq/releases/tag/2.0.3) — ملاحظات الإصدار، 3 ديسمبر 2026.
+- [Markdown Mirror design note](https://github.com/logseq/logseq/blob/master/docs/adr/0016-markdown-mirror.md) — طريقة عمل نسخة Markdown.
+- [Logseq OG](https://github.com/logseq/og) — الإصدار القائم على الملفات.
+- [mcp-logseq](https://github.com/ergut/mcp-logseq) — خادم MCP من المجتمع، ملف README.
+- Logseq 评测：本地优先笔记应用与本地 MCP 服务器
+- Logseq 是 [Logseq, Inc.](https://logseq.com) 开发的开源大纲笔记与知识库，把笔记保存在你自己的设备上。应用本身不含任何 AI 模型；当前数据库版 Beta 新增了一个可选的 MCP 服务器，外部 AI 客户端可以通过它读取和编辑图谱。本评测基于项目官网、GitHub 仓库、文档和隐私政策，核查日期为 2026 年 12 月 18 日；PromptQuorum 未实际测试该应用。AI 插件 [logseq-copilot](/zh/power-local-llm/logseq-copilot-review) 是独立的第三方项目，并非 Logseq 本身。
+- Logseq 评测：笔记保存在设备上的开源大纲应用，本地 MCP 服务器可接入 LM Studio 等本地模型。说明最新版 2.0.4、价格、隐私与同步，PromptQuorum 未实测。
+- **Logseq 2.0.4（2026 年 12 月 4 日发布的 Beta 版）是一款开源大纲笔记，把笔记保存在你自己的设备上。**项目提醒可能丢失数据，建议开启自动备份。本文信息均来自其官网、仓库和文档。
+- 维护情况：最新版本 2.0.4 发布于 2026 年 12 月 4 日，仓库最近一次推送是 2026 年 12 月 18 日，因此不适用“项目停滞”警告。
+- 格式：2.0 系列把图谱存放在数据库中；早期基于文件的应用以 Logseq OG 的名义单独延续。
+- 本评测基于项目官网、仓库、文档和隐私政策，核查日期为 2026 年 12 月 18 日。PromptQuorum 既未安装也未加载 Logseq，因此稳定性和 MCP 的使用体验均未评估。
+- **自 2.0 版起，Logseq 用数据库存放图谱，早期的 Markdown 文件版应用以 [Logseq OG](https://github.com/logseq/og) 的名义单独延续。**据项目的变更说明，数据库图谱支持 Markdown，但不再支持 Org mode，白板也不再内置。README 称数据库版为 Beta，新的移动应用和实时同步为 Alpha，并指出可能丢失数据，建议先开启自动备份并建立专用的测试图谱，再迁移真实工作。
+- [GitHub 上的 Logseq 发布页](https://github.com/logseq/logseq/releases/latest)：macOS 的 .dmg（Apple 芯片和 Intel）、Windows 的 .exe 安装包（x64 和 ARM64）、Linux 的 AppImage（x86_64 和 ARM64）；另提供 .zip 版本
+- DB 版 iOS 应用提供 TestFlight 测试版（[加入测试](https://testflight.apple.com/join/eBcJ9Hpc)），2.0.2 版本说明称该版本正在 App Store 审核中；截至 2026 年 12 月 18 日，美国区 [App Store 页面](https://apps.apple.com/us/app/logseq/id1601013908) 仍显示 2024 年 4 月的 0.10.9 版
+- GitHub 上的 2.0.4 版本附带了 APK：Logseq-android-2.0.4.apk
+- [GitHub 上的 Logseq OG](https://github.com/logseq/og)，面向 Markdown 文件图谱的独立项目
+- 所评版本：2.0.4，发布于 2026 年 12 月 4 日，标题为“Desktop APP 2.0.4 (Beta Testing)”；仓库最近一次推送是 2026 年 12 月 18 日。2.0 系列之前的版本是 2025 年 12 月 1 日的 0.10.15。README 还提供用 curl 运行的 Linux 安装脚本，2.0.2 的说明中列出了对 Windows 11 24H2 及更新系统上 Windows 安装程序崩溃的修复。
+- **2.0.3 与 2.0.4 的新增内容。**据版本说明：导入文件图谱或 Markdown 文件夹前可预览，可为 Logseq REST API 创建访问令牌（自托管图谱也支持），同步附件最大 200 MiB，大型图谱下载更快。
+- **Markdown Mirror（桌面版，可选）。**开启后，应用把页面和日志的 Markdown 副本写入图谱文件夹。编辑这些副本不会改变图谱。
+- **移动端状态。**文档称 Android 应用尚未开放 Alpha 测试，但 2.0.4 版本附带了 APK；哪个移动端构建面向普通用户并不明确。
+- **Markdown 输出的实际情况。**官网宣传“Markdown files”。据项目的设计文档，数据库版以数据库为准，Markdown Mirror 只单向写出副本；PromptQuorum 未测试该副本的完整程度。
+- 可以。文档介绍了三点菜单 Import 下的“File to DB graph”导入器，2.0.3 版本说明新增了预览功能，可查看预计的页面、日志和块数量，并下载跳过项报告。包含多个查询、嵌入或引用的块，每种只会导入第一个。
+- 版本说明提到端到端加密图谱，文档要求在创建同步图谱之前先在 Settings、Encryption 中设置加密密码。文档没有描述具体的加密机制，PromptQuorum 也没有查证是否存在独立审计。
+- 官网称个人使用永久免费，代码采用 AGPL-3.0。主要特点是可互链的大纲笔记、笔记保存在本机，以及可选的 MCP 服务器。Sync 为付费功能，面向 Open Collective 支持者（每月 5 美元）和赞助者（每月 15 美元），也可以自行托管。
+- 据文档：在 Settings、AI 中启用 MCP Server，为 HTTP 服务器创建令牌并启动，然后在 LM Studio 等 MCP 客户端中添加 http://127.0.0.1:12315/mcp，请求头为“Authorization: Bearer TOKEN”。社区替代方案 [mcp-logseq](https://github.com/ergut/mcp-logseq)（MIT）可选用本地 Ollama 嵌入做语义搜索；若使用托管的嵌入服务，笔记文本会发送给对方。
+- 2.0.4 版本除 .exe 安装包外还提供 x64 和 ARM64 的 .zip 版本。项目并未称之为便携版，PromptQuorum 也没有查证 .zip 版本把设置和数据存放在哪里。
+- Logseq 和 Logseq OG 有什么区别？
+- [Logseq OG](https://github.com/logseq/og) 保留了早期在磁盘上使用 Markdown 文件的方式。其 README 说明，Logseq 主仓库自 2.0 起改用图数据库。
+- Logseq 和 Roam Research 有什么不同？
+- Logseq 的 README 把 Roam Research 列为灵感来源之一。关于 Logseq，来源可确认的是：代码开源、笔记留在本机、个人使用免费、同步服务器可自托管。PromptQuorum 未评测过 Roam Research，其功能和价格请到 [roamresearch.com](https://roamresearch.com) 查看。
+- [Logseq 官网](https://logseq.com) — 产品说明和下载页面，核查于 2026 年 12 月 18 日。
+- [Logseq 2.0.4](https://github.com/logseq/logseq/releases/tag/2.0.4) — 版本说明与安装文件，2026 年 12 月 4 日。
+- [Logseq 2.0.3](https://github.com/logseq/logseq/releases/tag/2.0.3) — 版本说明，2026 年 12 月 3 日。
+- [Markdown Mirror design note](https://github.com/logseq/logseq/blob/master/docs/adr/0016-markdown-mirror.md) — Markdown 副本的工作方式。
+- [Logseq OG](https://github.com/logseq/og) — 基于文件的版本。
+- [mcp-logseq](https://github.com/ergut/mcp-logseq) — 社区 MCP 服务器 README。
+- Logseq 후기: 로컬 노트, 동기화, 로컬 MCP 서버
+- Logseq 후기: 로컬 노트, 동기화, 로컬 MCP 서버
+- Logseq는 [Logseq, Inc.](https://logseq.com)가 만든 오픈소스 아웃라이너 겸 지식 베이스로, 노트를 사용자의 기기에 보관합니다. 앱 자체에는 AI 모델이 없으며, 현재의 데이터베이스 버전 베타에는 외부 AI 클라이언트가 그래프를 읽고 편집할 수 있는 선택형 MCP 서버가 추가되었습니다. 이 리뷰는 2026년 12월 18일에 확인한 프로젝트 웹사이트, GitHub 저장소, 문서, 개인정보 처리방침을 바탕으로 하며, PromptQuorum은 앱을 직접 테스트하지 않았습니다. AI 플러그인 [logseq-c
+- Logseq 후기: 노트를 기기에 저장하는 오픈소스 아웃라이너. 사용법의 기본, 동기화와 셀프 호스팅, 로컬 MCP 서버, 최신 버전 2.0.4와 가격을 정리했습니다.
+- **Logseq 2.0.4는 2026년 12월 4일 공개된 베타로, 노트를 사용자의 기기에 보관하는 오픈소스 아웃라이너입니다.** 프로젝트는 데이터 손실 가능성을 경고하며 자동 백업을 권장합니다. 모든 내용은 웹사이트, 저장소, 문서에서 가져왔습니다.
+- 유지 관리: 최신 릴리스 2.0.4는 2026년 12월 4일자이고 저장소에는 2026년 12월 18일에 푸시가 있어, 방치된 프로젝트 경고는 적용되지 않습니다.
+- 형식: 2.0 계열은 그래프를 데이터베이스에 저장하며, 이전의 파일 기반 앱은 Logseq OG로 따로 이어집니다.
+- 이 리뷰는 2026년 12월 18일에 확인한 프로젝트의 웹사이트, 저장소, 문서, 개인정보 처리방침을 바탕으로 합니다. PromptQuorum은 Logseq를 설치하거나 불러와 보지 않았으므로 안정성과 MCP 사용 흐름은 평가하지 않았습니다.
+- **2.0 버전부터 Logseq는 그래프를 데이터베이스에 저장하며, 이전의 Markdown 파일 방식 앱은 [Logseq OG](https://github.com/logseq/og)로 따로 이어집니다.** 프로젝트의 변경 안내에 따르면 데이터베이스 그래프는 Markdown은 지원하지만 Org mode는 더 이상 지원하지 않고, 화이트보드도 기본 기능에서 빠졌습니다. README는 데이터베이스 버전을 베타, 새 모바일 앱과 실시간 동기화를 알파로 규정하고, 데이터 손실이 발생할 수 있다고 밝히며, 실제 작업을 옮기기 전에 자동 백업과
+- [GitHub의 Logseq 릴리스](https://github.com/logseq/logseq/releases/latest): macOS용 .dmg(Apple 실리콘과 Intel), Windows용 .exe 설치 파일(x64와 ARM64), Linux용 AppImage(x86_64와 ARM64). .zip 빌드도 함께 제공됩니다
+- DB 버전의 iOS 앱은 TestFlight 베타가 있으며([베타 참여](https://testflight.apple.com/join/eBcJ9Hpc)), 2.0.2 노트는 해당 버전이 App Store 심사 중이라고 밝혔습니다. 2026년 12월 18일 현재 미국 [App Store 항목](https://apps.apple.com/us/app/logseq/id1601013908)에는 여전히 2024년 4월의 0.10.9 버전이 표시됩니다
+- GitHub의 2.0.4 릴리스에 APK인 Logseq-android-2.0.4.apk가 첨부되어 있습니다
+- [GitHub의 Logseq OG](https://github.com/logseq/og), Markdown 파일 그래프를 위한 별도 프로젝트
+- 확인한 버전: 2.0.4, 2026년 12월 4일 공개, 제목은 "Desktop APP 2.0.4 (Beta Testing)"입니다. 저장소의 마지막 푸시는 2026년 12월 18일입니다. 2.0 계열 이전 릴리스는 2025년 12월 1일의 0.10.15입니다. README에는 curl로 실행하는 Linux 설치 스크립트도 있으며, 2.0.2 노트에는 Windows 11 24H2 이상에서 Windows 설치 프로그램이 충돌하던 문제의 수정이 기재되어 있습니다.
+- **2.0.3과 2.0.4의 새 기능.** 릴리스 노트에 따르면 파일 그래프나 Markdown 폴더를 가져오기 전 미리보기, Logseq REST API용 액세스 토큰(셀프 호스팅 그래프 포함), 최대 200 MiB의 첨부 파일 동기화, 대형 그래프의 더 빠른 다운로드가 추가되었습니다.
+- **Markdown Mirror(데스크톱, 선택).** 켜면 앱이 페이지와 저널의 Markdown 사본을 그래프 폴더에 씁니다. 이 사본을 편집해도 그래프는 바뀌지 않습니다.
+- **모바일 상태.** 문서는 Android 앱이 아직 알파 테스트에 열리지 않았다고 하지만 2.0.4 릴리스에는 APK가 첨부되어 있습니다. 일반 사용자용 모바일 빌드가 무엇인지는 분명하지 않습니다.
+- **실제 Markdown 출력.** 웹사이트는 "Markdown files"를 내세웁니다. 프로젝트의 설계 문서에 따르면 데이터베이스 버전에서는 데이터베이스가 기준이고 Markdown Mirror는 단방향 사본을 씁니다. 그 사본이 얼마나 완전한지는 PromptQuorum이 테스트하지 않았습니다.
+- 가능합니다. 문서에는 점 세 개 메뉴의 Import 아래에 있는 "File to DB graph" 가져오기 도구가 설명되어 있고, 2.0.3 노트에는 예상 페이지·저널·블록 수와 건너뛴 항목 보고서를 확인하는 미리보기가 추가되었습니다. 쿼리, 임베드, 인용이 여러 개 들어 있는 블록은 종류별로 첫 번째만 가져옵니다.
+- 릴리스 노트는 종단간 암호화 그래프를 언급하며, 문서는 동기화 그래프를 만들기 전에 Settings, Encryption에서 암호화 비밀번호를 설정하라고 안내합니다. 암호 방식은 설명하지 않으며, PromptQuorum은 독립 감사가 있는지 확인하지 않았습니다.
+- Logseq는 무료인가요? 주요 장점은 무엇인가요?
+- 웹사이트에 따르면 개인 사용은 평생 무료이며 코드는 AGPL-3.0입니다. 핵심은 링크로 연결하는 아웃라이너, 기기에 저장되는 노트, 선택형 MCP 서버입니다. Sync는 유료로 Open Collective 후원자(월 5달러)와 스폰서(월 15달러)가 이용할 수 있고, 직접 호스팅할 수도 있습니다.
+- 로컬 LLM을 Logseq에 어떻게 연결하나요?
+- 문서에 따르면 Settings, AI에서 MCP Server를 켜고 HTTP 서버용 토큰을 만들어 서버를 시작한 뒤, LM Studio 같은 MCP 클라이언트에 http://127.0.0.1:12315/mcp 와 "Authorization: Bearer TOKEN" 헤더를 등록합니다. 커뮤니티 대안인 [mcp-logseq](https://github.com/ergut/mcp-logseq)(MIT)는 로컬 Ollama 임베딩을 이용한 의미 검색을 선택적으로 제공합니다. 호스팅 임베딩 서비스를 쓰면 노트 본문이 해당 업체로 전송됩니다.
+- 2.0.4 릴리스에는 .exe 설치 파일 외에 x64와 ARM64용 .zip 빌드가 있습니다. 프로젝트가 이를 포터블 버전이라고 부르지는 않으며, .zip 사본이 설정과 데이터를 어디에 저장하는지는 PromptQuorum이 확인하지 않았습니다.
+- Logseq와 Logseq OG는 어떻게 다른가요?
+- [Logseq OG](https://github.com/logseq/og)는 디스크의 Markdown 파일을 사용하는 이전 방식을 유지합니다. README에 따르면 Logseq 본 저장소는 2.0부터 그래프 데이터베이스로 전환했습니다.
+- Logseq는 Roam Research와 무엇이 다른가요?
+- Logseq의 README는 영감을 준 도구 중 하나로 Roam Research를 꼽습니다. Logseq에 대해 출처로 확인되는 것은 오픈소스 코드, 기기에 남는 노트, 무료 개인 사용, 직접 호스팅할 수 있는 동기화 서버입니다. PromptQuorum은 Roam Research를 리뷰하지 않았으므로 기능과 가격은 [roamresearch.com](https://roamresearch.com)에서 확인하세요.
+- [Logseq 웹사이트](https://logseq.com) — 제품 설명과 다운로드 페이지. 2026년 12월 18일 확인.
+- [Logseq 2.0.4](https://github.com/logseq/logseq/releases/tag/2.0.4) — 릴리스 노트와 배포 파일, 2026년 12월 4일.
+- [Logseq 2.0.3](https://github.com/logseq/logseq/releases/tag/2.0.3) — 릴리스 노트, 2026년 12월 3일.
+- [Markdown Mirror design note](https://github.com/logseq/logseq/blob/master/docs/adr/0016-markdown-mirror.md) — Markdown 사본의 동작 방식.
+- [Logseq OG](https://github.com/logseq/og) — 파일 기반 버전.
+- [mcp-logseq](https://github.com/ergut/mcp-logseq) — 커뮤니티 MCP 서버 README.
