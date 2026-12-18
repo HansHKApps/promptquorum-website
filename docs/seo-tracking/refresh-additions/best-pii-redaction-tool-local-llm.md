@@ -1383,3 +1383,22 @@
 | Removed or replaced line | Justification |
 |---|---|
 | `title: 'PII-Schwärzung im LLM',` | The hero alt is the H1; three words failed SEO gate C1c (under 4 words). Replaced by "PII im LLM schwärzen"; de hero regenerated. No claim changed. |
+
+## 2026-12-18 (vs origin/main)
+- **Deutsche Kennungen:** Presidio listet [Erkenner](https://github.com/data-privacy-stack/presidio/blob/main/docs/supported_entities.md) unter anderem für Steuer-ID, Steuernummer, Personalausweis, Reisepass, Rentenversicherungs- und Krankenversichertennummer. In der [Standardkonfiguration](https://gi
+- [Presidio — unterstützte Entitäten](https://github.com/data-privacy-stack/presidio/blob/main/docs/supported_entities.md)
+- [Presidio — Standardkonfiguration der Erkenner](https://github.com/data-privacy-stack/presidio/blob/main/presidio-analyzer/presidio_analyzer/conf/default_recognizers.yaml)
+- **マイナンバー（個人番号）：**Presidioの[対応エンティティ一覧](https://github.com/data-privacy-stack/presidio/blob/main/docs/supported_entities.md)には日本向けの認識器がないため（2026-12-18確認）、独自のパターンを追加します。個人番号は12桁で、末尾の検査用数字の算式は[総務省令第5条](https://laws.e-gov.go.jp/law/426M60000008085)に定められているので、桁数の一致だけでなく検査用数字も確認すると誤検出を減らせます。また[番号法第20条](ht
+- **[OpenAI Privacy Filter](https://huggingface.co/openai/privacy-filter)** は、個人情報の範囲をラベル付けするトークン分類モデルです。Apache-2.0ライセンスで、自分の環境で実行できます。氏名・住所・メール・電話番号・口座番号・URL・日付・シークレットの8分類を扱います。モデルカードは主な言語を英語とし、英語以外の文章や非ラテン文字では性能が下がる可能性があるとしているため、日本語は自分で測定してください（2026-12-18確認）。
+- [Presidio — 対応エンティティ一覧](https://github.com/data-privacy-stack/presidio/blob/main/docs/supported_entities.md)
+- [個人番号の検査用数字（総務省令・e-Gov法令検索）](https://laws.e-gov.go.jp/law/426M60000008085)
+- [番号法（e-Gov法令検索）](https://laws.e-gov.go.jp/law/425AC0000000027)
+- [OpenAI Privacy Filter — モデルカード](https://huggingface.co/openai/privacy-filter)
+- **한국 식별번호:** Presidio의 [지원 개체 목록](https://github.com/data-privacy-stack/presidio/blob/main/docs/supported_entities.md)에는 주민등록번호(KR_RRN), 외국인등록번호, 운전면허번호, 여권번호, 사업자등록번호 인식기가 있습니다. 다만 [기본 설정](https://github.com/data-privacy-stack/presidio/blob/main/presidio-analyzer/presidio_analyzer/conf/default_reco
+- **주민등록번호 검증:** Presidio [인식기 코드](https://github.com/data-privacy-stack/presidio/blob/main/presidio-analyzer/presidio_analyzer/predefined_recognizers/country_specific/korea/kr_rrn_recognizer.py)의 설명에 따르면 2020년 10월 이후 부여된 번호는 뒷부분이 임의번호라서 체크섬 검증은 그 이전 번호에만 적용됩니다. 직접 정규식을 만들 때 체크섬 불일치만으로 후보를 버리지 마십시오. 법
+- **[OpenAI Privacy Filter](https://huggingface.co/openai/privacy-filter)** 는 개인정보 구간을 표시하는 토큰 분류 모델로, Apache-2.0 라이선스이며 내 장비에서 실행할 수 있습니다. 이름·주소·이메일·전화번호·계좌번호·URL·날짜·비밀값의 8개 범주를 다룹니다. 모델 카드는 주 언어가 영어이고, 영어가 아닌 텍스트와 비라틴 문자에서는 성능이 떨어질 수 있다고 밝히므로 한국어는 직접 측정하십시오(2026-12-18 확인).
+- [Presidio — 지원 개체 목록](https://github.com/data-privacy-stack/presidio/blob/main/docs/supported_entities.md)
+- [Presidio — 기본 인식기 설정](https://github.com/data-privacy-stack/presidio/blob/main/presidio-analyzer/presidio_analyzer/conf/default_recognizers.yaml)
+- [Presidio — KR_RRN 인식기 코드](https://github.com/data-privacy-stack/presidio/blob/main/presidio-analyzer/presidio_analyzer/predefined_recognizers/country_specific/korea/kr_rrn_recognizer.py)
+- [찾기쉬운 생활법령정보 — 고유식별정보의 처리 제한](https://www.easylaw.go.kr/CSA/template/hwp/csm/1257/2-3-2-7/parsed/content.view.html)
+- [OpenAI Privacy Filter — 모델 카드](https://huggingface.co/openai/privacy-filter)
