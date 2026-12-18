@@ -3,7 +3,7 @@
 // 2026-12-16), terms, about, security, docs), colloqi.com/privacy and /terms (maker: Colloqi Consulting (OPC) Private Limited, Bengaluru, India), github.com/Rajathbail/hillnote (README
 // only, no LICENSE file; latest release v0.46.0 of 2026-12-15: arm64 .dmg and .zip for Mac, Setup .exe for Windows), the iTunes lookup
 // API (id6754959344: v0.33.86 of 2026-12-13, iOS 16.0+, seller Rajath Bail, free) and Google Play (v0.33.86, updated 2026-12-12).
-// Pricing (USD): Free $0, Plus $20/year, Pro $200/year or $20/month, Team $1,000/year incl. 20 members.
+// Pricing (USD): Free $0, Plus $20/year, Pro $200/year or $20/month, Team $100/month or $1,000/year incl. 20 members, then $5/member/month.
 // LOCALITY = hybrid: notes are Markdown files on disk and local AI runs on-device; premium models, optional sync (AWS) and anonymous
 // usage analytics (on by default, can be switched off) use the network. Not tested hands-on.
 // LICENCE: the terms call the core application proprietary ("licensed, not sold"); only helper npm packages are MIT.
@@ -21,7 +21,7 @@ export const app: ToolRecord = {
   worksWith: ['Ollama', 'Apple Intelligence', 'Claude', 'ChatGPT', 'Gemini', 'Cursor', 'Codex'],
   engine: 'both', // Ollama is built in on the desktop (or uses a running system Ollama); downloadable on-device models on iPhone
   license: 'Proprietary', // hillnote.com/terms: the core application is licensed, not sold; checked 2026-12-18
-  price: 'freemium', // Free $0; Plus $20/year; Pro $200/year or $20/month; Team $1,000/year (hillnote.com/pricing, USD)
+  price: 'freemium', // Free $0; Plus $20/year; Pro $200/year or $20/month; Team $100/month or $1,000/year (hillnote.com/pricing, USD)
   hardware: { ramGb: null, vramGb: null, cpuOnly: null, variesByModel: true }, // no requirement stated; local models depend on the machine, iOS offers an "Check eligibility" test
   stars: null, // the GitHub repo holds no source; its star count is not a measure of the product
   addedDate: '2026-11-01',

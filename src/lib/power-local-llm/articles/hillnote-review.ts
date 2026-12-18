@@ -189,7 +189,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Option": "Plans",
-            "How to get it": "Free $0; Plus $20/year; Pro $200/year or $20/month; Team $1,000/year (20 members)"
+            "How to get it": "Free $0; Plus $20/year; Pro $200/year or $20/month; Team $100/month or $1,000/year (20 members, then $5 per member a month)"
           },
           {
             "Option": "Add-ons",
@@ -659,7 +659,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Option": "Tarife",
-            "Bezug": "Free 0 $; Plus 20 $/Jahr; Pro 200 $/Jahr oder 20 $/Monat; Team 1.000 $/Jahr (20 Personen)"
+            "Bezug": "Free 0 $; Plus 20 $/Jahr; Pro 200 $/Jahr oder 20 $/Monat; Team 100 $/Monat oder 1.000 $/Jahr (20 Personen, danach 5 $ pro Person und Monat)"
           },
           {
             "Option": "Zusatzpakete",
@@ -1061,7 +1061,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Opción": "Planes",
-            "Cómo conseguirla": "Free $0; Plus $20/año; Pro $200/año o $20/mes; Team $1.000/año (20 miembros)"
+            "Cómo conseguirla": "Free $0; Plus $20/año; Pro $200/año o $20/mes; Team $100/mes o $1.000/año (20 miembros, después $5 por miembro al mes)"
           },
           {
             "Opción": "Extras",
@@ -1463,7 +1463,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Option": "Offres",
-            "Comment l’obtenir": "Free 0 $ ; Plus 20 $/an ; Pro 200 $/an ou 20 $/mois ; Team 1 000 $/an (20 membres)"
+            "Comment l’obtenir": "Free 0 $ ; Plus 20 $/an ; Pro 200 $/an ou 20 $/mois ; Team 100 $/mois ou 1 000 $/an (20 membres, puis 5 $ par membre et par mois)"
           },
           {
             "Option": "Options",
@@ -1865,7 +1865,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "項目": "プラン",
-            "入手方法": "Free $0、Plus 年$20、Pro 年$200または月$20、Team 年$1,000（20人まで）"
+            "入手方法": "Free $0、Plus 年$20、Pro 年$200または月$20、Team 月$100または年$1,000（20人込み、追加は1人あたり月$5）"
           },
           {
             "項目": "追加オプション",
@@ -2267,7 +2267,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Opção": "Planos",
-            "Como obter": "Free $0; Plus $20/ano; Pro $200/ano ou $20/mês; Team $1.000/ano (20 membros)"
+            "Como obter": "Free $0; Plus $20/ano; Pro $200/ano ou $20/mês; Team $100/mês ou $1.000/ano (20 membros, depois $5 por membro por mês)"
           },
           {
             "Opção": "Complementos",
@@ -2669,7 +2669,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "الخيار": "الخطط",
-            "مصدر الحصول عليه": "Free بسعر $0؛ Plus $20 سنويًا؛ Pro $200 سنويًا أو $20 شهريًا؛ Team $1,000 سنويًا (20 عضوًا)"
+            "مصدر الحصول عليه": "Free بسعر $0؛ Plus $20 سنويًا؛ Pro $200 سنويًا أو $20 شهريًا؛ Team $100 شهريًا أو $1,000 سنويًا (20 عضوًا، ثم $5 لكل عضو شهريًا)"
           },
           {
             "الخيار": "الإضافات",
@@ -3071,7 +3071,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "选项": "套餐",
-            "获取方式": "Free $0；Plus $20/年；Pro $200/年或 $20/月；Team $1,000/年（含 20 人）"
+            "获取方式": "Free $0；Plus $20/年；Pro $200/年或 $20/月；Team $100/月或 $1,000/年（含 20 人，超出部分每人每月 $5）"
           },
           {
             "选项": "附加项",
@@ -3473,7 +3473,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "옵션": "플랜",
-            "입수 방법": "Free $0, Plus 연 $20, Pro 연 $200 또는 월 $20, Team 연 $1,000(20명 포함)"
+            "입수 방법": "Free $0, Plus 연 $20, Pro 연 $200 또는 월 $20, Team 월 $100 또는 연 $1,000(20명 포함, 추가 인원은 1인당 월 $5)"
           },
           {
             "옵션": "추가 옵션",

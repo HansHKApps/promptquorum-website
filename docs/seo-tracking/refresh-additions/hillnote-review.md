@@ -887,7 +887,7 @@
 ## Review fixes (independent review of d6efe63b7), 2026-12-18
 Risk fixes and verified-wrong facts in all 9 locales: A1 legal entity (colloqi.com/privacy), B1 location clause (hillnote.com/privacy section 2), B2 FR "Version testee", D1 security-page comparison, D2 FR battery, D3 AR wording, D4 restored the built-in iPhone model (App Store notes 0.33.50). Lines added by these fixes:
 
-+          "AI: a built-in Ollama engine on desktop, Apple Intelligence or other on-device AI on phones, a built-in and downloadable models on iPhone, and optional cloud models.",
++          "AI: a built-in Ollama engine on desktop, Apple Intelligence or other on-device AI on phones, built-in and downloadable models on iPhone, and optional cloud models.",
 +          "**Your documents stay on your disk while sync is off, but the apps send anonymous usage analytics by default.** The [privacy policy](https://hillnote.com/privacy) (dated 16 December 2026) says the desktop app and web app send usage events to Google Analytics and the phone apps to Google Analytics for Firebase; for the phone apps, Google derives an approximate city-level location from the IP address, while the desktop app sends the country set in the system's region settings; the phone apps also send crash reports through Firebase Crashlytics. Notes, titles, search queries, AI prompts and email addresses are not included, the policy says. You can switch analytics off in Settings › Advanced on desktop and Settings → Share anonymous usage analytics on the phone; the policy says you can object to analytics and crash reports by switching analytics off, but does not state outright that the switch stops crash reports.",
 +            "text": "These are the maker's declarations, not audit results, and PromptQuorum has not inspected network traffic. The [security page](https://hillnote.com/security) says nothing leaves the device until you turn on sync; it does not mention the usage analytics the policy describes, so go by the policy. The policy is governed by Indian law, with disputes before the courts in Bangalore."
 +          "**Company.** Colloqi's [privacy page](https://colloqi.com/privacy) names Colloqi Consulting (OPC) Private Limited, Bengaluru, as responsible for Hillnote; we did not check a company register."
@@ -944,3 +944,17 @@ Risk fixes and verified-wrong facts in all 9 locales: A1 legal entity (colloqi.c
 +          "**회사.** [Colloqi 개인정보 페이지](https://colloqi.com/privacy)는 벵갈루루의 Colloqi Consulting (OPC) Private Limited를 Hillnote의 책임 주체로 밝힙니다. 법인 등기는 확인하지 않았습니다."
 +            "a": "데스크톱에서는 내장 Ollama 엔진이 Ollama 라이브러리와 Hugging Face의 모델을 사용하며, 초기 설정에서 Gemma 4를 제안합니다. iPhone에서는 App Store 버전 기록에 내장 모델과, 내려받을 수 있는 Gemma 3, Qwen3, Gemma 4 E2B가 나옵니다."
 +          "[Hillnote 소개](https://hillnote.com/about)와 [Colloqi](https://colloqi.com), [Colloqi 개인정보 페이지](https://colloqi.com/privacy) — 개발사와 소재지, 2026년 12월 18일 확인.",
+
+## Team monthly price added to the Plans row, 2026-12-18
+
+hillnote.com/pricing: Team $100 a month or $1,000 a year, 20 members, then $5 a member a month. The old row gave the yearly price only.
+
+            "How to get it": "Free $0; Plus $20/year; Pro $200/year or $20/month; Team $100/month or $1,000/year (20 members, then $5 per member a month)"
+            "Bezug": "Free 0 $; Plus 20 $/Jahr; Pro 200 $/Jahr oder 20 $/Monat; Team 100 $/Monat oder 1.000 $/Jahr (20 Personen, danach 5 $ pro Person und Monat)"
+            "Cómo conseguirla": "Free $0; Plus $20/año; Pro $200/año o $20/mes; Team $100/mes o $1.000/año (20 miembros, después $5 por miembro al mes)"
+            "Comment l’obtenir": "Free 0 $ ; Plus 20 $/an ; Pro 200 $/an ou 20 $/mois ; Team 100 $/mois ou 1 000 $/an (20 membres, puis 5 $ par membre et par mois)"
+            "入手方法": "Free $0、Plus 年$20、Pro 年$200または月$20、Team 月$100または年$1,000（20人込み、追加は1人あたり月$5）"
+            "Como obter": "Free $0; Plus $20/ano; Pro $200/ano ou $20/mês; Team $100/mês ou $1.000/ano (20 membros, depois $5 por membro por mês)"
+            "مصدر الحصول عليه": "Free بسعر $0؛ Plus $20 سنويًا؛ Pro $200 سنويًا أو $20 شهريًا؛ Team $100 شهريًا أو $1,000 سنويًا (20 عضوًا، ثم $5 لكل عضو شهريًا)"
+            "获取方式": "Free $0；Plus $20/年；Pro $200/年或 $20/月；Team $100/月或 $1,000/年（含 20 人，超出部分每人每月 $5）"
+            "입수 방법": "Free $0, Plus 연 $20, Pro 연 $200 또는 월 $20, Team 월 $100 또는 연 $1,000(20명 포함, 추가 인원은 1인당 월 $5)"
