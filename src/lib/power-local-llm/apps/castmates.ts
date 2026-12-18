@@ -7,6 +7,8 @@
 // events go to Mixpanel and RevenueCat tracks subscription status (no message content). Developer self-report, not independently verified.
 // Age rating 18+ (character roleplay incl. romance genre).
 // Updated 2026-10-26: App Store record now v1.2.3 (released 2026-10-25 UTC; release notes: voice calls, lorebooks, edit/continue/branch, share card, notifications); website now states 35 characters, 127 scenarios, voice calls (~360 MB, English only, free 3 call messages/day) and character-card import. Developer message 2026-10-26 added the on-device speech/voice engine names; model, RAM and privacy label unchanged.
+// Updated 2026-12-18: App Store v1.3.14 (released 2026-12-17 UTC). Release notes: new local model (1.2.8, not named), five chat languages (1.3.0), card formats and
+// chat-history import (1.3.2 / 1.3.4), group scenes and Winter Nights (1.3.11). US/DE/ES/FR/JP/BR prices unchanged. Privacy policy still dated 2026-10-10.
 
 import type { ToolRecord } from './types'
 
@@ -18,10 +20,10 @@ export const app: ToolRecord = {
   locality: 'local', // developer states the AI runs on the iPhone after a one-time model download (~1.9 GB); works offline in airplane mode
   platforms: ['ios'], // iPhone and iPad, iOS/iPadOS 17.0+; the product site says iPhone only; no Android plans mentioned
   worksWith: null,
-  engine: 'builtin', // bundles its own on-device model: Impish Llama 3B (Llama 3 based, Q4_K_M, ~1.9 GB) on llama.cpp, 4,096-token context (developer, 2026-10-19)
+  engine: 'builtin', // bundles its own on-device model (~1.8 GB per the website). The developer named Impish Llama 3B (Q4_K_M, llama.cpp) on 2026-10-19; release 1.2.8 (2026-11-03) announced a new model that is not named
   license: 'Closed source',
-  price: 'freemium', // free download; free tier 30 messages/day and one custom character; Pro $6.99/month, $29.99/year, $44.99 lifetime (US store, 2026-10-19)
-  hardware: { ramGb: 6, vramGb: null, cpuOnly: null, variesByModel: false }, // developer (2026-10-19): needs an iPhone with 6 GB RAM or more; phones with 4 GB or less get an explanation instead of the download
+  price: 'freemium', // free download; free tier 30 messages/day and one custom character; Pro $6.99/month, $29.99/year, $44.99 lifetime (US store, re-checked 2026-12-18)
+  hardware: { ramGb: 6, vramGb: null, cpuOnly: null, variesByModel: false }, // developer (2026-10-19): needs an iPhone with 6 GB RAM or more; the App Store description and website still say so on 2026-12-18 (release note 1.2.8 had named 4 GB iPhones too)
   stars: null,
   addedDate: '2026-10-19',
   status: 'listed',
@@ -31,7 +33,7 @@ export const app: ToolRecord = {
     appStore: 'https://apps.apple.com/us/app/castmates-ai-characters/id6785844694',
   },
   installEffort: 'installer',
-  installEvidence: 'App Store listing id6785844694 (free, iOS/iPadOS 17.0+, 68.6 MB plus a ~1.9 GB in-app model download and an optional ~360 MB voice download), read 2026-10-26',
+  installEvidence: 'App Store listing id6785844694 (free, iOS/iPadOS 17.0+, 83 MB plus a ~1.8 GB in-app model download and an optional ~360 MB voice download), read 2026-12-18',
   tagline: {
     en: 'Offline iPhone character chat with 35 ready-made characters, custom characters and no account',
     de: 'Offline-Charakter-Chat für das iPhone mit 35 fertigen Charakteren, eigenen Charakteren und ohne Konto',
@@ -43,17 +45,17 @@ export const app: ToolRecord = {
     ar: 'دردشة شخصيات دون إنترنت لـ iPhone مع 35 شخصية جاهزة وشخصيات مخصصة ودون حساب',
     ko: 'iPhone용 오프라인 캐릭터 채팅 앱. 기본 캐릭터 35종과 커스텀 캐릭터를 제공하며 계정이 필요 없음',
   },
-  // Comparison attributes: the roleplay segment only defines lorebooks / groupChats. Lorebooks are stated in the v1.2.3 App Store release notes (checked 2026-10-26); group chats are not stated anywhere, so that key stays unset (not stated, never false).
-  compare: { lorebooks: true },
+  // Comparison attributes: the roleplay segment only defines lorebooks / groupChats. Lorebooks are stated in the v1.2.3 App Store release notes (checked 2026-10-26), group scenes in the v1.3.11 notes.
+  compare: { lorebooks: true, groupChats: true }, // group scenes: two characters, English chats only (release 1.3.11, checked 2026-12-18)
   reviewSlug: 'castmates-review',
   pqReview: {
-    date: '2026-10-26',
-    version: '1.2.3',
+    date: '2026-12-18',
+    version: '1.3.14',
     versionSourceUrl: 'https://apps.apple.com/us/app/castmates-ai-characters/id6785844694',
   },
-  verdict: 'Best for adults who want free, account-less offline character roleplay on iPhone; limited by being closed source and only three months old, English only, a small 3B model and a 6 GB RAM iPhone requirement.',
-  lastVerifiedDate: '2026-10-26',
-  lastUpstreamUpdate: '2026-10-25', // App Store version 1.2.3, currentVersionReleaseDate 2026-10-25T23:52:25Z via iTunes lookup and the App Store page, read 2026-10-26
+  verdict: 'Best for adults who want free, account-less offline character roleplay on iPhone; limited by being closed source and about five months old, with non-English chat still in beta, an on-device model the sources no longer name and a 6 GB RAM iPhone requirement.',
+  lastVerifiedDate: '2026-12-18',
+  lastUpstreamUpdate: '2026-12-17', // App Store version 1.3.14, currentVersionReleaseDate 2026-12-17T19:50:22Z via iTunes lookup and the App Store version history, read 2026-12-18
   lastUpstreamUpdateSource: 'https://apps.apple.com/us/app/castmates-ai-characters/id6785844694',
   founderReviewedDate: '2026-10-19', // Josip Markovic supplied his own comment 2026-10-19; drives the amber Founder-reviewed banner + star on tile, drawer and review
   founder: {
