@@ -32104,6 +32104,231 @@
     "width": 1200,
     "height": 675
   },
+  "/images/local-coding-llm-hardware-comparison-ar.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 290
+  },
+  "/images/local-coding-llm-hardware-comparison-de.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 338
+  },
+  "/images/local-coding-llm-hardware-comparison-en.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 321
+  },
+  "/images/local-coding-llm-hardware-comparison-es.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 290
+  },
+  "/images/local-coding-llm-hardware-comparison-fr.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 337
+  },
+  "/images/local-coding-llm-hardware-comparison-ja.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 290
+  },
+  "/images/local-coding-llm-hardware-comparison-ko.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 290
+  },
+  "/images/local-coding-llm-hardware-comparison-pt.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 305
+  },
+  "/images/local-coding-llm-hardware-comparison-zh.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 290
+  },
+  "/images/local-coding-llm-model-choice-ar.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 258
+  },
+  "/images/local-coding-llm-model-choice-de.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 274
+  },
+  "/images/local-coding-llm-model-choice-en.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 258
+  },
+  "/images/local-coding-llm-model-choice-es.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 258
+  },
+  "/images/local-coding-llm-model-choice-fr.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 274
+  },
+  "/images/local-coding-llm-model-choice-ja.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 258
+  },
+  "/images/local-coding-llm-model-choice-ko.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 258
+  },
+  "/images/local-coding-llm-model-choice-pt.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 274
+  },
+  "/images/local-coding-llm-model-choice-zh.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 258
+  },
+  "/images/local-coding-llm-offline-stack-ar.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 290
+  },
+  "/images/local-coding-llm-offline-stack-de.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 290
+  },
+  "/images/local-coding-llm-offline-stack-en.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 290
+  },
+  "/images/local-coding-llm-offline-stack-es.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 290
+  },
+  "/images/local-coding-llm-offline-stack-fr.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 290
+  },
+  "/images/local-coding-llm-offline-stack-ja.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 290
+  },
+  "/images/local-coding-llm-offline-stack-ko.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 290
+  },
+  "/images/local-coding-llm-offline-stack-pt.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 290
+  },
+  "/images/local-coding-llm-offline-stack-zh.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 290
+  },
+  "/images/local-coding-llm-pre-flight-checklist-ar.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 322
+  },
+  "/images/local-coding-llm-pre-flight-checklist-de.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 322
+  },
+  "/images/local-coding-llm-pre-flight-checklist-en.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 322
+  },
+  "/images/local-coding-llm-pre-flight-checklist-es.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 322
+  },
+  "/images/local-coding-llm-pre-flight-checklist-fr.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 322
+  },
+  "/images/local-coding-llm-pre-flight-checklist-ja.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 322
+  },
+  "/images/local-coding-llm-pre-flight-checklist-ko.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 322
+  },
+  "/images/local-coding-llm-pre-flight-checklist-pt.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 322
+  },
+  "/images/local-coding-llm-pre-flight-checklist-zh.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 322
+  },
+  "/images/local-coding-llm-what-breaks-ar.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 290
+  },
+  "/images/local-coding-llm-what-breaks-de.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 290
+  },
+  "/images/local-coding-llm-what-breaks-en.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 290
+  },
+  "/images/local-coding-llm-what-breaks-es.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 290
+  },
+  "/images/local-coding-llm-what-breaks-fr.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 290
+  },
+  "/images/local-coding-llm-what-breaks-ja.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 290
+  },
+  "/images/local-coding-llm-what-breaks-ko.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 290
+  },
+  "/images/local-coding-llm-what-breaks-pt.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 290
+  },
+  "/images/local-coding-llm-what-breaks-zh.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 290
+  },
   "/images/local-coding-llm-without-internet-overview-hero-ar.webp": {
     "encodingFormat": "image/webp",
     "width": 1200,
