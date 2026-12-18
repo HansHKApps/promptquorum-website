@@ -3,36 +3,44 @@
 // Companion to: enchanted-review, pocketpal-ai-review, lm-playground-review, private-mind-review,
 // best-local-llm-apps-android-2026, best-local-llm-apps-iphone-2026
 // Sources: Google Play listing, App Store listing, public GitHub repository (README, MIT license, releases),
-// privacy policy and developer site, all checked 2026-10-17 — no hands-on testing.
+// privacy policy and developer site, all re-checked 2026-12-18 — no hands-on testing.
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { authorPerson } from '@/lib/author'
+import { starsFor } from '@/lib/power-local-llm/app-facts'
+
+const st = {
+  en: starsFor('en'), de: starsFor('de'), fr: starsFor('fr'), ja: starsFor('ja'), zh: starsFor('zh'),
+  es: starsFor('es'), pt: starsFor('pt'), ar: starsFor('ar'), ko: starsFor('ko'),
+}
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-17',
-    dateModified: '2026-10-17',
-    next_refresh_due: '2027-04-17',
+    dateModified: '2026-12-18',
+    next_refresh_due: '2027-06-18',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/localmind-review-hero-en.webp',
     title: 'LocalMind Review: Free Chat App for On-Device and Self-Hosted Models',
     seoTitle: 'LocalMind Review: Free Android and iPhone LLM Chat App',
     intro:
-      'LocalMind is a free, MIT-licensed chat app for Android and iPhone by the independent developer [Abdul Momin Sakib](https://momin.pro). It sends prompts to a model on the phone or to a server or provider you choose: Ollama, LM Studio, OpenRouter, or any OpenAI-compatible endpoint. This review is based on the [Google Play listing](https://play.google.com/store/apps/details?id=pro.momin.localmind), the [App Store listing](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480), the [privacy policy](https://momin.pro/privacy-policy-localmind), and the public [GitHub repository](https://github.com/abdulmominsakib/localmind), checked on 17 October 2026; PromptQuorum has not tested the app hands-on.',
+      'LocalMind is a free, MIT-licensed chat app for Android and iPhone by the independent developer [Abdul Momin Sakib](https://momin.pro). It sends prompts to a model on the phone or to a server or provider you choose: Ollama, LM Studio, OpenRouter, or any OpenAI-compatible endpoint. This review is based on the [Google Play listing](https://play.google.com/store/apps/details?id=pro.momin.localmind), the [App Store listing](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480), the [privacy policy](https://momin.pro/privacy-policy-localmind), and the public [GitHub repository](https://github.com/abdulmominsakib/localmind), checked on 18 December 2026; PromptQuorum has not tested the app hands-on.',
     metaDescription:
-      'LocalMind review: free MIT-licensed Android and iPhone chat app for on-device models, Ollama, LM Studio and OpenRouter. Backends, privacy, limits.',
+      'LocalMind app review: free MIT-licensed Android and iPhone chat for on-device models, Ollama and LM Studio. Code on GitHub, privacy, limits.',
     twitterDescription:
       'LocalMind review: an open-source Android and iPhone chat app for on-device models and your own Ollama or LM Studio server, plus MCP tools and open questions.',
     audience:
       'Android and iPhone users who want a free, open-source chat app for local or self-hosted language models, and who need to know which backends it supports, what stays on the device, and what the sources do not confirm.',
-    readTime: '8 min read',
+    readTime: '10 min read',
     educationalLevel: 'Beginner',
     affiliateDisclosure: false,
     primaryTerm: 'LocalMind review',
     targetKeywords: [
       'localmind app review',
+      'localmind github',
       'localmind ollama android',
       'ollama client for iphone',
       'lm studio mobile app',
@@ -43,19 +51,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Gemma', 'Qwen', 'DeepSeek R1', 'Llama'],
     current_hardware_mentioned: ['Android', 'iPhone', 'iPad'],
     leadAnswerBlock:
-      '**LocalMind (version 1.9.0, released on 14 October 2026) is a free, MIT-licensed chat app that can run small models on the phone and also connect to a server you control.** It needs no account; the connection options are Ollama, LM Studio, any OpenAI-compatible server, and OpenRouter or Requesty with your own API key. One caveat shapes how to read the store pages: the Google Play description presents it as a remote client only.',
+      '**LocalMind is a free, MIT-licensed chat app for Android and iPhone that runs small models on the phone or connects to Ollama, LM Studio, OpenRouter or any OpenAI-compatible server.** The iPhone build is version 1.13.1; the newest Android release on GitHub is 1.12.2.',
     quickAnswerTop: {
       en: {
         question: 'Is LocalMind free, open source, and private?',
         answer:
-          'Per its listings and repository, yes: the app is free with no ads or purchases shown, the code is under the MIT license, and both stores declare that no data is collected. Network traffic goes only to the server or provider you configure.',
+          'Per its listings and repository, yes: the app is free with no ads or purchases shown, the code is under the MIT license, and both stores declare that no data is collected. Chat requests go directly to the server or provider you configure; model downloads and optional features such as web search, MCP tools or sync also use the network.',
         bullets: [
           'Free on [Google Play](https://play.google.com/store/apps/details?id=pro.momin.localmind) and the [App Store](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480); APK and source on [GitHub](https://github.com/abdulmominsakib/localmind).',
-          'Backends: on-device GGUF and LiteRT models, Ollama, LM Studio, OpenRouter, Requesty, and OpenAI-compatible servers.',
-          'Chat extras: reasoning display, voice dictation and playback, file and photo attachments, personas, and MCP tools.',
-          'Store signals as checked on 17 October 2026: 10K+ Google Play downloads at 4.4 stars from 279 reviews, 4.7 stars from 13 US App Store ratings, 281 GitHub stars.',
+          'Backends: on-device GGUF and LiteRT models, Ollama, LM Studio, OpenRouter, Requesty, Standard Compute, and OpenAI-compatible servers.',
+          'Chat extras: reasoning display, voice, file and photo attachments, a document library, memory, personas, optional web search, and MCP tools.',
+          `Store signals as checked on 18 December 2026: 10K+ Google Play downloads at 4.6 stars from 506 reviews, 4.4 stars from 27 US App Store ratings, ${st.en('localmind')} GitHub stars.`,
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -87,20 +95,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: 'plain-terms',
-            text: 'You install it from a store, choose where the model runs, and chat without creating an account; only the server or provider you pick receives your prompts.',
+            text: 'You install it from a store, choose where the model runs, and chat without creating an account; your prompts go to the server or provider you pick, and optional web search or MCP tools pass parts of them on.',
           },
         ],
         items: [
-          'Developer: Abdul Momin Sakib, an independent Flutter developer; the public repository dates from April 2026 and credits six contributors, so the project is young.',
+          'Developer: Abdul Momin Sakib, an independent Flutter developer; the public repository dates from April 2026 and the README credits 13 contributors, so the project is young.',
           'Platforms: Android and iPhone, installed from Google Play or the App Store; an APK is also attached to each GitHub release.',
-          'Recency: GitHub release 1.9.0 appeared on 14 October 2026 and the App Store lists the same version updated on 15 October 2026, which points to active maintenance.',
+          'Recency: last source update on 15 December 2026. The App Store lists 1.13.1 (11 December 2026); the newest GitHub release is 1.12.2 (6 December 2026), and Google Play shows an update on the same day.',
           'Models: small GGUF and LiteRT models on the device, or any model your server or provider exposes.',
-          'Open question: the store pages and the README describe the app differently; see the verification list below.',
+          'Open question: the privacy policy is dated April 2026 and does not cover the newer features; see the verification list below.',
         ],
         callouts: [
           {
             type: 'note',
-            text: 'This review is based on the Google Play and App Store listings, the privacy policy, the developer site, and the public GitHub repository (README, license, releases, and release notes), checked on 17 October 2026. PromptQuorum has not tested or benchmarked the app.',
+            text: 'This review is based on the Google Play and App Store listings, the privacy policy, the developer site, and the public GitHub repository (README, license, releases, and release notes), checked on 18 December 2026. PromptQuorum has not tested or benchmarked the app.',
           },
         ],
       },
@@ -109,7 +117,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'What Is LocalMind?',
         content: [
           '**LocalMind is a Flutter-built chat app that sends your prompts either to a model on the phone or to a server or provider you choose.** According to the [README](https://github.com/abdulmominsakib/localmind), on-device models are GGUF files run through llama.cpp and LiteRT models such as Gemma, while remote options include [Ollama](https://ollama.com/), [LM Studio](https://lmstudio.ai/), [OpenRouter](https://openrouter.ai/), and [Requesty](https://www.requesty.ai/).',
-          'The developer, Abdul Momin Sakib, lists LocalMind on his [portfolio site](https://momin.pro) and publishes it on both stores as "LocalMind: Ollama & LM Studio". Other products may share the name LocalMind; this review covers only the app with the Android package name pro.momin.localmind.',
+          'The developer, Abdul Momin Sakib, lists LocalMind on his [portfolio site](https://momin.pro) and publishes it on both stores as "LocalMind: Ollama & LM Studio". Google Play shows the publisher name uixxy, with momin.pro as the developer website and the same privacy policy. Other products may share the name LocalMind; this review covers only the app with the Android package name pro.momin.localmind.',
         ],
       },
       getIt: {
@@ -122,11 +130,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             'Platform': 'Android',
-            'Where to get it': '[Google Play](https://play.google.com/store/apps/details?id=pro.momin.localmind) (free; minimum Android version not shown)',
+            'Where to get it': '[Google Play](https://play.google.com/store/apps/details?id=pro.momin.localmind) (free); Android 8.0 or later per the build file',
           },
           {
             'Platform': 'iPhone / iPad',
-            'Where to get it': '[App Store](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480) (free; iOS 17.6 or later)',
+            'Where to get it': '[App Store](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480) (free; iOS or iPadOS 17.6 or later)',
+          },
+          {
+            'Platform': 'Mac (Apple silicon)',
+            'Where to get it': '[App Store](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480) (macOS 14.6 or later)',
           },
           {
             'Platform': 'Android APK',
@@ -145,7 +157,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Where to get it': '[GitHub](https://github.com/abdulmominsakib/localmind) (MIT)',
           },
         ],
-        note: 'Version and recency as verified on 17 October 2026: the latest GitHub release is 1.9.0 (build 95), published on 14 October 2026; the App Store lists 1.9.0 as updated on 15 October 2026; Google Play shows an update on 14 October 2026 without a build number. No dedicated product website was found: the developer link on Google Play leads to the portfolio above and the repository has no homepage field.',
+        note: 'Checked on 18 December 2026: the App Store lists 1.13.1, updated on 11 December 2026, and also lists Apple Vision (visionOS 1.3 or later); the newest GitHub release is 1.12.2 (build 102), published on 6 December 2026; Google Play shows an update on 6 December 2026 without a version number. The Android minimum comes from the build file (minSdk 26). No dedicated product website was found: the developer link on Google Play leads to the portfolio above and the repository has no homepage field.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -160,7 +172,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Choose where the model runs',
-            whyItMatters: 'Download a model to the phone for offline use, or add the address of your Ollama or LM Studio server, or an OpenRouter or Requesty API key. The Play listing suggests Wi-Fi or a secure tunnel such as Tailscale for reaching a home server.',
+            whyItMatters: 'Download a model to the phone for offline use, or add your server or API key. For a computer on your network, enter its LAN IP address, not localhost: for Ollama set OLLAMA_HOST=0.0.0.0, in LM Studio turn on "Serve on Local Network". Ollama\'s local API requires no authentication, so keep it on a trusted network; LM Studio recommends enabling authentication.',
           },
           {
             title: 'Chat, attach, or dictate',
@@ -168,7 +180,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Optionally connect MCP tools',
-            whyItMatters: 'MCP servers can be switched on globally or per chat in Settings. Leave them off to keep the model to plain conversation.',
+            whyItMatters: 'MCP servers can be switched on globally or per chat; the README says to use a model that supports tool calls. Leave them off to keep the model to plain conversation.',
           },
         ],
       },
@@ -181,7 +193,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'Backend': 'On-device',
             'Type': 'Offline',
-            'Notes': 'GGUF models via llama.cpp (llamadart) and LiteRT models (flutter_gemma)',
+            'Notes': 'GGUF via llama.cpp, LiteRT models, Apple MLX on iPhone, and the built-in system model (Gemini Nano or Apple Foundation Models) on supported phones',
           },
           {
             'Backend': 'Ollama',
@@ -194,7 +206,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Notes': 'Includes the LM Studio model catalog',
           },
           {
-            'Backend': 'OpenRouter / Requesty',
+            'Backend': 'OpenRouter / Requesty / Standard Compute',
             'Type': 'Cloud',
             'Notes': 'Bring your own API key',
           },
@@ -204,22 +216,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Notes': 'llama.cpp server, vLLM, LocalAI, Jan, and similar',
           },
         ],
-        note: 'Source: the README "Supported Backends" table on 17 October 2026. The README names Gemma, Qwen, and DeepSeek R1 as example on-device models and the App Store text names Gemma and Llama; no complete model list was found.',
+        note: 'Source: the README "Supported Backends" table, checked on 18 December 2026; MLX and built-in system model support come from the 1.8.2 release notes, and the two system model names from the app\'s source code. The README names Gemma, Qwen, and DeepSeek R1 as example on-device models; no complete model list was found.',
       },
       features: {
         id: 'key-features',
         title: 'Features Confirmed by the Sources',
         content: [
-          '**Every item below comes from the README, the App Store text, or the 1.9.0 release notes; none has been independently tested.**',
+          '**Every item below comes from the README, the store texts, or the GitHub and App Store release notes; none has been independently tested.**',
         ],
         items: [
           '**Chat basics.** Streaming replies, markdown with syntax-highlighted code, LaTeX math, collapsible reasoning logs for models such as DeepSeek R1, edit-and-regenerate, alternative replies, saved prompts, and suggested follow-ups.',
-          '**Voice.** Speech-to-text dictation and text-to-speech playback with adjustable speed and background play.',
-          '**Attachments and export.** Photos, documents, and other files for vision-capable models, and chat export to Markdown or PDF.',
+          '**Voice.** Speech-to-text dictation, voice conversations, and text-to-speech with adjustable speed and background play. The iPhone 1.13.1 notes add a Voice screen with on-device Kokoro voices.',
+          '**Attachments and export.** Photos, documents, and other files; for on-device models that cannot see images, the app reads text and objects in a photo on the phone (ML Kit). Chats export to Markdown or PDF.',
           '**MCP tools.** Local or remote MCP servers with global and per-chat toggles; version 1.9.0 added parallel MCP tool calls in on-device Gemma sessions.',
           '**Personas and parameters.** Custom system prompts, adjustable temperature, top_p, token limit, and context size, and model swapping in the middle of a conversation.',
           '**Background generation.** Added in 1.9.0: replies keep streaming when you switch chats.',
-          '**History, backup, and sync.** Searchable local history with folders and pinning, a backup archive, optional end-to-end encrypted sync to an S3 bucket you control, and an interface in 15 languages.',
+          '**History, backup, and sync.** Searchable local history with folders, pinning, and tags, a backup archive, optional end-to-end encrypted sync to an S3 bucket you control, and an interface in at least 15 languages.',
+          '**Web search.** Off by default; it uses SearXNG, Brave Search, or Tavily, reads the top pages, and gives the model cited results (added in version 1.11).',
+          '**Library and memory.** Import text, Markdown, code, and PDF files that chats can search on the phone, and keep memories across chats (added in version 1.12.0).',
+          '**Model manager.** Search Hugging Face, add a model from a URL, or import GGUF and LiteRT files, with background downloads you can pause (added in version 1.11).',
+          '**Local API and images.** On Android the app can serve a loaded model to other apps through an OpenAI-compatible endpoint; replies can also include pictures drawn by your own Stable Diffusion server.',
         ],
       },
       privacy: {
@@ -228,6 +244,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**The privacy claims agree across the sources: the policy says LocalMind uses no analytics or tracking tools and has no central server, Google Play\'s Data safety section declares "No data collected" and "No data shared with third parties," and the App Store privacy label reads "Data Not Collected."** The [privacy policy](https://momin.pro/privacy-policy-localmind) states that conversations, settings, and personas stay on the device.',
           'Requests go directly to the server or provider you configure: the policy says local-server traffic never leaves your network, while for cloud providers keys and requests go straight to the provider, which handles them under its own terms.',
+          'Some optional features send data out. A web search goes to the search service you set up, and cloud providers receive your messages. The Local API guide for Android says HTTP traffic from other devices is not encrypted, so use it only on a trusted network and avoid port forwarding.',
         ],
         callouts: [
           {
@@ -254,8 +271,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'Benefit': 'Fast release pace',
-            'What it means in real use': 'GitHub shows releases on 9 September, 30 September, and 14 October 2026.',
-            'Limitation / caveat': 'Fast change means the store descriptions can lag the README.',
+            'What it means in real use': 'GitHub shows eight releases from 9 September to 6 December 2026.',
+            'Limitation / caveat': 'iPhone and Android can be on different versions at the same time.',
           },
           {
             'Benefit': 'MCP tool support',
@@ -278,10 +295,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'What We Could Not Verify',
         items: [
           '**Hands-on performance.** PromptQuorum did not run the app, so speed, battery use, and answer quality are not assessed.',
-          '**What each store build contains.** The Google Play description presents a client that needs Ollama, LM Studio, or an OpenRouter key and mentions no on-device models, while the README and App Store text describe them; the sources do not say how the Android and iPhone builds differ.',
-          '**Which database stores chats.** The privacy policy names Hive CE and the README names ObjectBox.',
-          '**Whether the policy covers newer features.** It is dated 1 April 2026 and does not mention on-device models, MCP tools, or S3 sync.',
-          '**Not for desktop users.** No Mac, Windows, or Linux build is offered in the store links or releases.',
+          '**Whether both platforms match.** The App Store is at 1.13.1, while the newest GitHub APK is 1.12.2; the sources do not say when Android gets the 1.13 Voice screen.',
+          '**Which database stores chats.** The privacy policy names Hive CE, while the README and the app\'s dependency file name ObjectBox.',
+          '**Whether the policy covers newer features.** It is dated 1 April 2026 and does not mention on-device models, MCP tools, web search, or S3 sync.',
+          '**No Windows or Linux build.** The App Store lists Macs with Apple silicon, but no Windows or Linux download is offered.',
         ],
       },
       vsAlternatives: {
@@ -323,11 +340,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Is there a desktop version?',
-            a: 'No Mac, Windows, or Linux download is offered. The README lists a split-view layout for large screens, but you can still reach Ollama or LM Studio running on a desktop from the phone.',
+            a: 'There is no Windows or Linux download. The App Store lists Macs with Apple silicon (macOS 14.6 or later), and the README lists a split-view layout for large screens. You can also reach Ollama or LM Studio on a desktop from the phone.',
           },
           {
             q: 'How do I reach my home server when I am away?',
-            a: 'The Play listing names secure tunnels such as Tailscale as an option; the sources do not describe any built-in remote access.',
+            a: 'The sources describe no built-in remote access. You need your own secure network path, such as a VPN; do not expose an Ollama server without authentication to the internet.',
           },
           {
             q: 'Does it work with reasoning models?',
@@ -335,11 +352,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'What happens to my chats if I delete the app?',
-            a: 'The policy says there is no central server, so conversations are gone unless you backed them up manually; the README describes export and import of a backup archive.',
+            a: 'The policy says there is no central server, so conversations are gone unless you backed them up or had enabled S3 sync; the README describes export and import of a backup archive.',
           },
           {
-            q: 'Where can I read the source?',
+            q: 'Where is the LocalMind source code on GitHub?',
             a: 'The full code is in the [LocalMind repository](https://github.com/abdulmominsakib/localmind) on GitHub under the MIT license.',
+          },
+          {
+            q: 'Does LocalMind work offline?',
+            a: 'Yes, for on-device models: according to the App Store listing, they need no connection once a model has been downloaded. Server, cloud, and web search features need a network.',
+          },
+          {
+            q: 'How do I connect LocalMind to Ollama?',
+            a: 'On the computer, set OLLAMA_HOST=0.0.0.0. In LocalMind, enter the computer\'s LAN IP address with port 11434, not localhost. Keep the server on a trusted network.',
+          },
+          {
+            q: 'Can LocalMind read my documents or search the web?',
+            a: 'Yes, per the release notes: version 1.12.0 added a Library for text, Markdown, code, and PDF files, and version 1.11 added optional web search through SearXNG, Brave Search, or Tavily, which is off by default.',
           },
         ],
       },
@@ -347,17 +376,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Verdict',
         content:
-          'LocalMind is a free, MIT-licensed way to chat with small on-device models or with your own Ollama, LM Studio, or OpenRouter setup from Android or iPhone, with MCP tools, voice, and attachments on top, and its public repository means its privacy claims can in principle be checked. Against that, it is a young one-developer project, its Google Play description lags the README, and its privacy policy does not mention the newer features. It suits people who already run a server or want one app for several backends; those who only want offline chat can compare [PocketPal AI](/power-local-llm/pocketpal-ai-review), and iPhone users who only need an Ollama front end can look at [Enchanted](/power-local-llm/enchanted-review).',
+          'LocalMind is a free, MIT-licensed way to chat with small on-device models or with your own Ollama, LM Studio, or OpenRouter setup from Android or iPhone, with MCP tools, voice, documents, and optional web search on top, and its public repository means its privacy claims can in principle be checked. Against that, it is a young project with one main developer, iPhone and Android versions can differ, and its privacy policy does not mention the newer features. It suits people who already run a server or want one app for several backends; those who only want offline chat can compare [PocketPal AI](/power-local-llm/pocketpal-ai-review), and iPhone users who only need an Ollama front end can look at [Enchanted](/power-local-llm/enchanted-review).',
       },
       sources: {
         id: 'sources',
         title: 'Sources',
         items: [
-          '[LocalMind on Google Play](https://play.google.com/store/apps/details?id=pro.momin.localmind) — description, developer link, download count, rating, Data safety section, and update date, checked 17 October 2026.',
-          '[LocalMind on the App Store](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480) — description, version, update date, requirements, and privacy label.',
-          '[LocalMind on GitHub](https://github.com/abdulmominsakib/localmind) — README, MIT license, releases, and release notes.',
+          '[LocalMind on Google Play](https://play.google.com/store/apps/details?id=pro.momin.localmind) — description, developer link, download count, rating, Data safety section, and update date, checked 18 December 2026.',
+          '[LocalMind on the App Store](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480) — description, version, release notes, requirements, ratings, and privacy label.',
+          '[LocalMind on GitHub](https://github.com/abdulmominsakib/localmind) — README, MIT license, releases, release notes, and build file.',
           '[Privacy Policy for LocalMind](https://momin.pro/privacy-policy-localmind) — data-handling and storage statements, effective 1 April 2026.',
           '[Abdul Momin Sakib](https://momin.pro) — developer portfolio that lists LocalMind.',
+          '[LocalMind Local API guide](https://github.com/abdulmominsakib/localmind/blob/main/docs/local-api.md) — the Android local server and its network warning.',
+          '[Ollama FAQ](https://docs.ollama.com/faq) — the OLLAMA_HOST setting.',
+          '[Ollama authentication](https://docs.ollama.com/api/authentication) — Ollama\'s local API requires no authentication.',
+          '[LM Studio: Serve on Local Network](https://lmstudio.ai/docs/developer/core/server/serve-on-network) — network access and authentication advice.',
         ],
       },
       relatedReading: {
@@ -370,6 +403,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Private Mind Review](/power-local-llm/private-mind-review) — an open-source offline chat app with document Q&A.',
           '[Best Local LLM Apps for Android in 2026](/power-local-llm/best-local-llm-apps-android-2026) — the broader Android roundup.',
           '[Best Local LLM Apps for iPhone in 2026](/power-local-llm/best-local-llm-apps-iphone-2026) — the broader iPhone roundup.',
+          '[Local AI on Android Guide](/power-local-llm/local-ai-on-android-guide) — how to run a local LLM on a phone or use it as a client.',
+          '[Local AI on iPhone Guide](/power-local-llm/local-ai-on-iphone-guide) — the iPhone options, including apps that connect to Ollama.',
         ],
       },
     },
@@ -378,12 +413,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '@type': 'TechArticle',
       headline: 'LocalMind Review: Free Chat App for On-Device and Self-Hosted Models',
       description:
-        'LocalMind review: a free, MIT-licensed Android and iPhone chat app for on-device models, Ollama, LM Studio, and OpenRouter. Backends, privacy, versions, and what the sources do not confirm.',
+        'LocalMind app review: free MIT-licensed Android and iPhone chat for on-device models, Ollama and LM Studio. Code on GitHub, privacy, limits.',
       url: 'https://www.promptquorum.com/power-local-llm/localmind-review',
       inLanguage: 'en',
       datePublished: '2026-10-17',
-      dateModified: '2026-10-17',
-      author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
+      dateModified: '2026-12-18',
+      author: authorPerson(),
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Beginner',
       proficiencyLevel: 'Beginner',
@@ -410,21 +445,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-17',
-    dateModified: '2026-10-17',
-    next_refresh_due: '2027-04-17',
+    dateModified: '2026-12-18',
+    next_refresh_due: '2027-06-18',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/localmind-review-hero-de.webp',
     title: 'LocalMind-Rezension: Kostenlose Chat-App für lokale und selbst gehostete Modelle',
     seoTitle: 'LocalMind-Rezension: Gratis-Chat-App für Android/iPhone',
     intro:
-      'LocalMind ist eine kostenlose, MIT-lizenzierte Chat-App für Android und iPhone des unabhängigen Entwicklers [Abdul Momin Sakib](https://momin.pro). Sie schickt Eingaben an ein Modell auf dem Smartphone oder an einen Server bzw. Anbieter Ihrer Wahl: Ollama, LM Studio, OpenRouter oder jeden OpenAI-kompatiblen Endpunkt. Diese Rezension stützt sich auf den [Google-Play-Eintrag](https://play.google.com/store/apps/details?id=pro.momin.localmind), den [App-Store-Eintrag](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480), die [Datenschutzerklärung](https://momin.pro/privacy-policy-localmind) und das öffentliche [GitHub-Repository](https://github.com/abdulmominsakib/localmind), geprüft am 17. Oktober 2026; PromptQuorum hat die App nicht selbst getestet.',
+      'LocalMind ist eine kostenlose, MIT-lizenzierte Chat-App für Android und iPhone des unabhängigen Entwicklers [Abdul Momin Sakib](https://momin.pro). Sie schickt Eingaben an ein Modell auf dem Smartphone oder an einen Server bzw. Anbieter Ihrer Wahl: Ollama, LM Studio, OpenRouter oder jeden OpenAI-kompatiblen Endpunkt. Diese Rezension stützt sich auf den [Google-Play-Eintrag](https://play.google.com/store/apps/details?id=pro.momin.localmind), den [App-Store-Eintrag](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480), die [Datenschutzerklärung](https://momin.pro/privacy-policy-localmind) und das öffentliche [GitHub-Repository](https://github.com/abdulmominsakib/localmind), geprüft am 18. Dezember 2026; PromptQuorum hat die App nicht selbst getestet.',
     metaDescription:
       'LocalMind-Rezension: kostenlose Chat-App (MIT) für Android und iPhone mit lokalen Modellen, Ollama, LM Studio und OpenRouter. Datenschutz, Grenzen.',
     twitterDescription:
       'LocalMind-Rezension: eine quelloffene Chat-App für Android und iPhone mit Modellen auf dem Gerät oder Ihrem Ollama-/LM-Studio-Server, dazu MCP-Tools und offene Fragen.',
     audience:
       'Android- und iPhone-Nutzer, die eine kostenlose, quelloffene Chat-App für lokale oder selbst gehostete Sprachmodelle suchen und wissen müssen, welche Backends sie unterstützt, was auf dem Gerät bleibt und was die Quellen nicht bestätigen.',
-    readTime: '8 Min. Lesezeit',
+    readTime: '10 Min. Lesezeit',
     educationalLevel: 'Beginner',
     affiliateDisclosure: false,
     primaryTerm: 'LocalMind Rezension',
@@ -440,19 +475,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Gemma', 'Qwen', 'DeepSeek R1', 'Llama'],
     current_hardware_mentioned: ['Android', 'iPhone', 'iPad'],
     leadAnswerBlock:
-      '**LocalMind (Version 1.9.0, veröffentlicht am 14. Oktober 2026) ist eine kostenlose, MIT-lizenzierte Chat-App, die kleine Modelle auf dem Smartphone ausführen und sich zusätzlich mit einem Server unter Ihrer Kontrolle verbinden kann.** Sie braucht kein Konto; als Verbindungen stehen Ollama, LM Studio, jeder OpenAI-kompatible Server sowie OpenRouter oder Requesty mit eigenem API-Schlüssel zur Verfügung. Ein Vorbehalt prägt das Lesen der Store-Seiten: Die Google-Play-Beschreibung stellt die App nur als Remote-Client dar.',
+      '**LocalMind ist eine kostenlose, MIT-lizenzierte Chat-App für Android und iPhone, die kleine Modelle auf dem Smartphone ausführt oder sich mit Ollama, LM Studio, OpenRouter oder einem OpenAI-kompatiblen Server verbindet.** Die iPhone-Version ist 1.13.1; das neueste Android-Release auf GitHub ist 1.12.2.',
     quickAnswerTop: {
       de: {
         question: 'Ist LocalMind kostenlos, quelloffen und privat?',
         answer:
-          'Laut Einträgen und Repository ja: Die App ist kostenlos, es werden keine Werbung und keine Käufe angezeigt, der Code steht unter der MIT-Lizenz, und beide Stores geben an, dass keine Daten erhoben werden. Netzwerkverkehr geht nur an den Server oder Anbieter, den Sie einrichten.',
+          'Laut Einträgen und Repository ja: Die App ist kostenlos, es werden keine Werbung und keine Käufe angezeigt, der Code steht unter der MIT-Lizenz, und beide Stores geben an, dass keine Daten erhoben werden. Chat-Anfragen gehen direkt an den eingerichteten Server oder Anbieter; auch Modell-Downloads und optionale Funktionen wie Websuche, MCP-Tools oder Sync nutzen das Netzwerk.',
         bullets: [
           'Kostenlos bei [Google Play](https://play.google.com/store/apps/details?id=pro.momin.localmind) und im [App Store](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480); APK und Quellcode auf [GitHub](https://github.com/abdulmominsakib/localmind).',
-          'Backends: GGUF- und LiteRT-Modelle auf dem Gerät, Ollama, LM Studio, OpenRouter, Requesty und OpenAI-kompatible Server.',
-          'Chat-Extras: Anzeige des Denkprozesses, Sprachdiktat und Vorlesen, Datei- und Foto-Anhänge, Personas und MCP-Tools.',
-          'Store-Signale, geprüft am 17. Oktober 2026: über 10K Downloads bei Google Play mit 4,4 Sternen aus 279 Bewertungen, 4,7 Sterne aus 13 Bewertungen im US-App-Store, 281 GitHub-Sterne.',
+          'Backends: GGUF- und LiteRT-Modelle auf dem Gerät, Ollama, LM Studio, OpenRouter, Requesty, Standard Compute und OpenAI-kompatible Server.',
+          'Chat-Extras: Anzeige des Denkprozesses, Sprache, Datei- und Foto-Anhänge, Dokumentbibliothek, Erinnerungen, Personas, optionale Websuche und MCP-Tools.',
+          `Store-Signale, geprüft am 18. Dezember 2026: über 10K Downloads bei Google Play mit 4,6 Sternen aus 506 Bewertungen, 4,4 Sterne aus 27 Bewertungen im US-App-Store, ${st.de('localmind')} GitHub-Sterne.`,
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -484,20 +519,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: 'plain-terms',
-            text: 'Sie installieren die App aus einem Store, legen fest, wo das Modell läuft, und chatten ohne Konto; nur der gewählte Server oder Anbieter erhält Ihre Eingaben.',
+            text: 'Sie installieren die App aus einem Store, legen fest, wo das Modell läuft, und chatten ohne Konto. Ihre Eingaben gehen an den gewählten Server oder Anbieter; optionale Websuche oder MCP-Tools geben Teile davon weiter.',
           },
         ],
         items: [
-          'Entwickler: Abdul Momin Sakib, ein unabhängiger Flutter-Entwickler; das öffentliche Repository stammt vom April 2026 und nennt sechs Mitwirkende, das Projekt ist also jung.',
+          'Entwickler: Abdul Momin Sakib, ein unabhängiger Flutter-Entwickler; das öffentliche Repository stammt vom April 2026 und das README nennt 13 Mitwirkende, das Projekt ist also jung.',
           'Plattformen: Android und iPhone, Installation über Google Play oder den App Store; an jedem GitHub-Release hängt außerdem eine APK.',
-          'Aktualität: Das GitHub-Release 1.9.0 erschien am 14. Oktober 2026, und der App Store führt dieselbe Version mit Update vom 15. Oktober 2026, was auf aktive Pflege hindeutet.',
+          'Aktualität: letzte Quellcode-Änderung am 15. Dezember 2026. Der App Store führt 1.13.1 (11. Dezember 2026); das neueste GitHub-Release ist 1.12.2 (6. Dezember 2026), und Google Play zeigt ein Update vom selben Tag.',
           'Modelle: kleine GGUF- und LiteRT-Modelle auf dem Gerät oder jedes Modell, das Ihr Server oder Anbieter bereitstellt.',
-          'Offene Frage: Die Store-Seiten und das README beschreiben die App unterschiedlich; siehe die Liste der nicht überprüften Punkte weiter unten.',
+          'Offene Frage: Die Datenschutzerklärung stammt vom April 2026 und deckt die neueren Funktionen nicht ab; siehe die Liste der nicht überprüften Punkte weiter unten.',
         ],
         callouts: [
           {
             type: 'note',
-            text: 'Diese Rezension stützt sich auf die Einträge bei Google Play und im App Store, die Datenschutzerklärung, die Entwickler-Website und das öffentliche GitHub-Repository (README, Lizenz, Releases und Release Notes), geprüft am 17. Oktober 2026. PromptQuorum hat die App weder getestet noch Benchmarks durchgeführt.',
+            text: 'Diese Rezension stützt sich auf die Einträge bei Google Play und im App Store, die Datenschutzerklärung, die Entwickler-Website und das öffentliche GitHub-Repository (README, Lizenz, Releases und Release Notes), geprüft am 18. Dezember 2026. PromptQuorum hat die App weder getestet noch Benchmarks durchgeführt.',
           },
         ],
       },
@@ -506,7 +541,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Was ist LocalMind?',
         content: [
           '**LocalMind ist eine mit Flutter entwickelte Chat-App, die Ihre Eingaben entweder an ein Modell auf dem Smartphone oder an einen Server bzw. Anbieter Ihrer Wahl schickt.** Laut [README](https://github.com/abdulmominsakib/localmind) sind die Modelle auf dem Gerät GGUF-Dateien, die über llama.cpp laufen, sowie LiteRT-Modelle wie Gemma; als entfernte Optionen nennt es [Ollama](https://ollama.com/), [LM Studio](https://lmstudio.ai/), [OpenRouter](https://openrouter.ai/) und [Requesty](https://www.requesty.ai/).',
-          'Der Entwickler Abdul Momin Sakib führt LocalMind auf seiner [Portfolio-Website](https://momin.pro) und veröffentlicht die App in beiden Stores als „LocalMind: Ollama & LM Studio“. Andere Produkte könnten ebenfalls den Namen LocalMind tragen; diese Rezension behandelt nur die App mit dem Android-Paketnamen pro.momin.localmind.',
+          'Der Entwickler Abdul Momin Sakib führt LocalMind auf seiner [Portfolio-Website](https://momin.pro) und veröffentlicht die App in beiden Stores als „LocalMind: Ollama & LM Studio“. Google Play zeigt den Anbieternamen uixxy, mit momin.pro als Entwickler-Website und derselben Datenschutzerklärung. Andere Produkte könnten ebenfalls den Namen LocalMind tragen; diese Rezension behandelt nur die App mit dem Android-Paketnamen pro.momin.localmind.',
         ],
       },
       getIt: {
@@ -519,11 +554,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             'Plattform': 'Android',
-            'Bezugsquelle': '[Google Play](https://play.google.com/store/apps/details?id=pro.momin.localmind) (kostenlos; Mindestversion von Android nicht angegeben)',
+            'Bezugsquelle': '[Google Play](https://play.google.com/store/apps/details?id=pro.momin.localmind) (kostenlos); Android 8.0 oder neuer laut Build-Datei',
           },
           {
             'Plattform': 'iPhone / iPad',
-            'Bezugsquelle': '[App Store](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480) (kostenlos; ab iOS 17.6)',
+            'Bezugsquelle': '[App Store](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480) (kostenlos; ab iOS bzw. iPadOS 17.6)',
+          },
+          {
+            'Plattform': 'Mac (Apple Silicon)',
+            'Bezugsquelle': '[App Store](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480) (ab macOS 14.6)',
           },
           {
             'Plattform': 'Android-APK',
@@ -542,7 +581,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Bezugsquelle': '[GitHub](https://github.com/abdulmominsakib/localmind) (MIT)',
           },
         ],
-        note: 'Version und Aktualität, geprüft am 17. Oktober 2026: Das neueste GitHub-Release ist 1.9.0 (Build 95), veröffentlicht am 14. Oktober 2026; der App Store führt 1.9.0 mit Update vom 15. Oktober 2026; Google Play zeigt ein Update vom 14. Oktober 2026 ohne Build-Nummer. Eine eigene Produkt-Website wurde nicht gefunden: Der Entwicklerlink bei Google Play führt zum oben genannten Portfolio, und das Repository hat kein Homepage-Feld.',
+        note: 'Geprüft am 18. Dezember 2026: Der App Store führt 1.13.1 mit Update vom 11. Dezember 2026 und nennt außerdem Apple Vision (ab visionOS 1.3); das neueste GitHub-Release ist 1.12.2 (Build 102), veröffentlicht am 6. Dezember 2026; Google Play zeigt ein Update vom 6. Dezember 2026 ohne Versionsnummer. Die Android-Mindestversion stammt aus der Build-Datei (minSdk 26). Eine eigene Produkt-Website wurde nicht gefunden: Der Entwicklerlink bei Google Play führt zum oben genannten Portfolio, und das Repository hat kein Homepage-Feld.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -557,7 +596,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Festlegen, wo das Modell läuft',
-            whyItMatters: 'Laden Sie ein Modell für die Offline-Nutzung auf das Smartphone, oder tragen Sie die Adresse Ihres Ollama- oder LM-Studio-Servers bzw. einen API-Schlüssel von OpenRouter oder Requesty ein. Der Play-Eintrag nennt WLAN oder einen sicheren Tunnel wie Tailscale, um einen Heimserver zu erreichen.',
+            whyItMatters: 'Laden Sie ein Modell für die Offline-Nutzung auf das Smartphone, oder tragen Sie Ihren Server bzw. API-Schlüssel ein. Für einen Rechner in Ihrem Netzwerk geben Sie dessen LAN-IP-Adresse ein, nicht localhost: Bei Ollama setzen Sie OLLAMA_HOST=0.0.0.0, in LM Studio aktivieren Sie „Serve on Local Network“. Die lokale API von Ollama verlangt keine Authentifizierung, halten Sie sie daher in einem vertrauenswürdigen Netzwerk; LM Studio empfiehlt, die Authentifizierung zu aktivieren.',
           },
           {
             title: 'Chatten, anhängen oder diktieren',
@@ -565,7 +604,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Optional MCP-Tools verbinden',
-            whyItMatters: 'MCP-Server lassen sich in den Einstellungen global oder pro Chat einschalten. Lassen Sie sie aus, damit das Modell bei reiner Konversation bleibt.',
+            whyItMatters: 'MCP-Server lassen sich global oder pro Chat einschalten; laut README sollten Sie dafür ein Modell mit Tool-Aufrufen verwenden. Lassen Sie sie aus, damit das Modell bei reiner Konversation bleibt.',
           },
         ],
       },
@@ -578,7 +617,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'Backend': 'Auf dem Gerät',
             'Art': 'Offline',
-            'Hinweise': 'GGUF-Modelle über llama.cpp (llamadart) und LiteRT-Modelle (flutter_gemma)',
+            'Hinweise': 'GGUF über llama.cpp, LiteRT-Modelle, Apple MLX auf dem iPhone und auf unterstützten Smartphones das eingebaute Systemmodell (Gemini Nano oder Apple Foundation Models)',
           },
           {
             'Backend': 'Ollama',
@@ -591,7 +630,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Hinweise': 'Enthält den Modellkatalog von LM Studio',
           },
           {
-            'Backend': 'OpenRouter / Requesty',
+            'Backend': 'OpenRouter / Requesty / Standard Compute',
             'Art': 'Cloud',
             'Hinweise': 'Eigener API-Schlüssel erforderlich',
           },
@@ -601,22 +640,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Hinweise': 'llama.cpp-Server, vLLM, LocalAI, Jan und ähnliche',
           },
         ],
-        note: 'Quelle: die Tabelle „Supported Backends“ im README vom 17. Oktober 2026. Das README nennt Gemma, Qwen und DeepSeek R1 als Beispielmodelle auf dem Gerät, der App-Store-Text nennt Gemma und Llama; eine vollständige Modellliste wurde nicht gefunden.',
+        note: 'Quelle: die Tabelle „Supported Backends“ im README, geprüft am 18. Dezember 2026; MLX und die Unterstützung des eingebauten Systemmodells stammen aus den Release Notes zu 1.8.2, die Namen der beiden Systemmodelle aus dem Quellcode der App. Das README nennt Gemma, Qwen und DeepSeek R1 als Beispielmodelle auf dem Gerät; eine vollständige Modellliste wurde nicht gefunden.',
       },
       features: {
         id: 'key-features',
         title: 'Von den Quellen bestätigte Funktionen',
         content: [
-          '**Jeder der folgenden Punkte stammt aus dem README, dem App-Store-Text oder den Release Notes zu 1.9.0; keiner wurde unabhängig getestet.**',
+          '**Jeder der folgenden Punkte stammt aus dem README, den Store-Texten oder den Release Notes auf GitHub und im App Store; keiner wurde unabhängig getestet.**',
         ],
         items: [
           '**Chat-Grundlagen.** Streaming-Antworten, Markdown mit farbig hervorgehobenem Code, LaTeX-Formeln, einklappbare Denkprotokolle für Modelle wie DeepSeek R1, Bearbeiten und Neu generieren, alternative Antworten, gespeicherte Prompts und vorgeschlagene Folgefragen.',
-          '**Sprache.** Diktat per Spracherkennung und Vorlesen per Sprachausgabe mit einstellbarer Geschwindigkeit und Wiedergabe im Hintergrund.',
-          '**Anhänge und Export.** Fotos, Dokumente und andere Dateien für Modelle mit Bildverständnis sowie Chat-Export als Markdown oder PDF.',
+          '**Sprache.** Diktat per Spracherkennung, Sprachgespräche und Vorlesen mit einstellbarer Geschwindigkeit und Wiedergabe im Hintergrund. Die Notes zu 1.13.1 für das iPhone ergänzen einen Sprachbildschirm mit Kokoro-Stimmen auf dem Gerät.',
+          '**Anhänge und Export.** Fotos, Dokumente und andere Dateien; bei Modellen auf dem Gerät ohne Bildverständnis liest die App Text und Objekte eines Fotos auf dem Smartphone aus (ML Kit). Chats lassen sich als Markdown oder PDF exportieren.',
           '**MCP-Tools.** Lokale oder entfernte MCP-Server mit globalen und chatbezogenen Schaltern; Version 1.9.0 brachte parallele MCP-Tool-Aufrufe in Gemma-Sitzungen auf dem Gerät.',
           '**Personas und Parameter.** Eigene System-Prompts, einstellbare Werte für temperature, top_p, Token-Limit und Kontextgröße sowie Modellwechsel mitten im Gespräch.',
           '**Generierung im Hintergrund.** Neu in 1.9.0: Antworten laufen weiter, wenn Sie den Chat wechseln.',
-          '**Verlauf, Backup und Sync.** Durchsuchbarer lokaler Verlauf mit Ordnern und Anheften, ein Backup-Archiv, optionale Ende-zu-Ende-verschlüsselte Synchronisation mit einem S3-Bucket unter Ihrer Kontrolle und eine Oberfläche in 15 Sprachen.',
+          '**Verlauf, Backup und Sync.** Durchsuchbarer lokaler Verlauf mit Ordnern, Anheften und Tags, ein Backup-Archiv, optionale Ende-zu-Ende-verschlüsselte Synchronisation mit einem S3-Bucket unter Ihrer Kontrolle und eine Oberfläche in mindestens 15 Sprachen.',
+          '**Websuche.** Standardmäßig aus; sie nutzt SearXNG, Brave Search oder Tavily, liest die obersten Seiten und gibt dem Modell Ergebnisse mit Quellenangaben (neu in Version 1.11).',
+          '**Bibliothek und Erinnerungen.** Importieren Sie Text-, Markdown-, Code- und PDF-Dateien, die Chats auf dem Smartphone durchsuchen können, und behalten Sie Erinnerungen über Chats hinweg (neu in Version 1.12.0).',
+          '**Modellverwaltung.** Hugging Face durchsuchen, ein Modell per URL hinzufügen oder GGUF- und LiteRT-Dateien importieren, mit pausierbaren Downloads im Hintergrund (neu in Version 1.11).',
+          '**Lokale API und Bilder.** Unter Android kann die App ein geladenes Modell über einen OpenAI-kompatiblen Endpunkt für andere Apps bereitstellen; Antworten können außerdem Bilder enthalten, die Ihr eigener Stable-Diffusion-Server erzeugt.',
         ],
       },
       privacy: {
@@ -625,6 +668,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Die Datenschutzaussagen stimmen in den Quellen überein: Laut Erklärung nutzt LocalMind keine Analyse- oder Tracking-Tools und hat keinen zentralen Server, der Bereich „Datensicherheit“ bei Google Play gibt „Keine Daten erhoben“ und „Keine Daten an Dritte weitergegeben“ an, und das Datenschutzlabel im App Store lautet „Daten werden nicht erfasst“.** Die [Datenschutzerklärung](https://momin.pro/privacy-policy-localmind) hält fest, dass Unterhaltungen, Einstellungen und Personas auf dem Gerät bleiben.',
           'Anfragen gehen direkt an den Server oder Anbieter, den Sie einrichten: Laut Erklärung verlässt der Verkehr zu lokalen Servern Ihr Netzwerk nicht, bei Cloud-Anbietern gehen Schlüssel und Anfragen direkt an den Anbieter, der sie nach eigenen Bedingungen verarbeitet.',
+          'Einige optionale Funktionen senden Daten nach außen. Eine Websuche geht an den eingerichteten Suchdienst, und Cloud-Anbieter erhalten Ihre Nachrichten. Laut der Anleitung zur lokalen API für Android ist der HTTP-Verkehr von anderen Geräten nicht verschlüsselt; nutzen Sie sie nur in einem vertrauenswürdigen Netzwerk und ohne Portweiterleitung.',
         ],
         callouts: [
           {
@@ -651,8 +695,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'Vorteil': 'Schnelles Release-Tempo',
-            'Bedeutung in der Praxis': 'GitHub zeigt Releases am 9. September, 30. September und 14. Oktober 2026.',
-            'Einschränkung / Hinweis': 'Schnelle Änderungen bedeuten, dass die Store-Beschreibungen dem README hinterherhinken können.',
+            'Bedeutung in der Praxis': 'GitHub zeigt acht Releases vom 9. September bis 6. Dezember 2026.',
+            'Einschränkung / Hinweis': 'iPhone und Android können gleichzeitig auf unterschiedlichen Versionen sein.',
           },
           {
             'Vorteil': 'MCP-Tool-Unterstützung',
@@ -675,10 +719,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Was wir nicht überprüfen konnten',
         items: [
           '**Leistung in der Praxis.** PromptQuorum hat die App nicht ausgeführt; Geschwindigkeit, Akkuverbrauch und Antwortqualität sind nicht bewertet.',
-          '**Was die jeweiligen Store-Versionen enthalten.** Die Google-Play-Beschreibung nennt einen Client, der Ollama, LM Studio oder einen OpenRouter-Schlüssel braucht, und erwähnt keine Modelle auf dem Gerät, während README und App-Store-Text sie beschreiben; die Quellen sagen nicht, wie sich die Android- und die iPhone-Version unterscheiden.',
-          '**Welche Datenbank die Chats speichert.** Die Datenschutzerklärung nennt Hive CE, das README nennt ObjectBox.',
-          '**Ob die Erklärung neuere Funktionen abdeckt.** Sie ist auf den 1. April 2026 datiert und erwähnt weder Modelle auf dem Gerät noch MCP-Tools oder S3-Sync.',
-          '**Nicht für Desktop-Nutzer.** In den Store-Links und Releases wird keine Version für Mac, Windows oder Linux angeboten.',
+          '**Ob beide Plattformen übereinstimmen.** Der App Store steht bei 1.13.1, die neueste GitHub-APK bei 1.12.2; die Quellen sagen nicht, wann Android den Sprachbildschirm aus 1.13 erhält.',
+          '**Welche Datenbank die Chats speichert.** Die Datenschutzerklärung nennt Hive CE, das README und die Abhängigkeitsdatei der App nennen ObjectBox.',
+          '**Ob die Erklärung neuere Funktionen abdeckt.** Sie ist auf den 1. April 2026 datiert und erwähnt weder Modelle auf dem Gerät noch MCP-Tools, Websuche oder S3-Sync.',
+          '**Keine Version für Windows oder Linux.** Der App Store nennt Macs mit Apple Silicon, ein Download für Windows oder Linux wird aber nicht angeboten.',
         ],
       },
       vsAlternatives: {
@@ -720,11 +764,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Gibt es eine Desktop-Version?',
-            a: 'Es wird kein Download für Mac, Windows oder Linux angeboten. Das README nennt eine geteilte Ansicht für große Bildschirme, doch ein auf dem Desktop laufendes Ollama oder LM Studio lässt sich vom Smartphone aus trotzdem erreichen.',
+            a: 'Einen Download für Windows oder Linux gibt es nicht. Der App Store nennt Macs mit Apple Silicon (ab macOS 14.6), und das README führt eine geteilte Ansicht für große Bildschirme auf. Ein Ollama oder LM Studio auf dem Desktop erreichen Sie auch vom Smartphone aus.',
           },
           {
             q: 'Wie erreiche ich meinen Heimserver unterwegs?',
-            a: 'Der Play-Eintrag nennt sichere Tunnel wie Tailscale als Möglichkeit; einen eingebauten Fernzugriff beschreiben die Quellen nicht.',
+            a: 'Die Quellen beschreiben keinen eingebauten Fernzugriff. Sie brauchen einen eigenen sicheren Netzwerkweg, etwa ein VPN; stellen Sie keinen Ollama-Server ohne Authentifizierung ins Internet.',
           },
           {
             q: 'Funktioniert die App mit Reasoning-Modellen?',
@@ -732,11 +776,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Was passiert mit meinen Chats, wenn ich die App lösche?',
-            a: 'Laut Erklärung gibt es keinen zentralen Server; Unterhaltungen sind daher weg, sofern Sie sie nicht manuell gesichert haben. Das README beschreibt Export und Import eines Backup-Archivs.',
+            a: 'Laut Erklärung gibt es keinen zentralen Server; Unterhaltungen sind daher weg, sofern Sie sie nicht gesichert oder den S3-Sync aktiviert hatten. Das README beschreibt Export und Import eines Backup-Archivs.',
           },
           {
-            q: 'Wo kann ich den Quellcode lesen?',
+            q: 'Wo liegt der Quellcode von LocalMind auf GitHub?',
             a: 'Der vollständige Code liegt im [LocalMind-Repository](https://github.com/abdulmominsakib/localmind) auf GitHub unter der MIT-Lizenz.',
+          },
+          {
+            q: 'Funktioniert LocalMind offline?',
+            a: 'Ja, mit Modellen auf dem Gerät: Laut App-Store-Text funktioniert der Chat auf dem Gerät nach dem Herunterladen des Modells offline. Server-, Cloud- und Websuchfunktionen brauchen ein Netzwerk.',
+          },
+          {
+            q: 'Wie verbinde ich LocalMind mit Ollama?',
+            a: 'Setzen Sie auf dem Rechner OLLAMA_HOST=0.0.0.0. Tragen Sie in LocalMind die LAN-IP-Adresse des Rechners mit Port 11434 ein, nicht localhost. Halten Sie den Server in einem vertrauenswürdigen Netzwerk.',
+          },
+          {
+            q: 'Kann LocalMind meine Dokumente lesen oder im Web suchen?',
+            a: 'Ja, laut Release Notes: Version 1.12.0 brachte eine Bibliothek für Text-, Markdown-, Code- und PDF-Dateien, und Version 1.11 eine optionale Websuche über SearXNG, Brave Search oder Tavily, die standardmäßig aus ist.',
           },
         ],
       },
@@ -744,17 +800,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Fazit',
         content:
-          'LocalMind ist ein kostenloser, MIT-lizenzierter Weg, von Android oder iPhone aus mit kleinen Modellen auf dem Gerät oder mit der eigenen Ollama-, LM-Studio- oder OpenRouter-Umgebung zu chatten, ergänzt um MCP-Tools, Sprache und Anhänge; das öffentliche Repository erlaubt es, die Datenschutzaussagen im Prinzip zu überprüfen. Dagegen steht, dass es ein junges Ein-Mann-Projekt ist, die Google-Play-Beschreibung dem README hinterherhinkt und die Datenschutzerklärung die neueren Funktionen nicht erwähnt. Geeignet ist es für Menschen, die bereits einen Server betreiben oder eine App für mehrere Backends wollen; wer nur Offline-Chat sucht, kann [PocketPal AI](/de/power-local-llm/pocketpal-ai-review) vergleichen, und iPhone-Nutzer, die nur eine Oberfläche für Ollama brauchen, können sich [Enchanted](/de/power-local-llm/enchanted-review) ansehen.',
+          'LocalMind ist ein kostenloser, MIT-lizenzierter Weg, von Android oder iPhone aus mit kleinen Modellen auf dem Gerät oder mit der eigenen Ollama-, LM-Studio- oder OpenRouter-Umgebung zu chatten, ergänzt um MCP-Tools, Sprache, Dokumente und optionale Websuche; das öffentliche Repository erlaubt es, die Datenschutzaussagen im Prinzip zu überprüfen. Dagegen steht, dass es ein junges Projekt mit einem Hauptentwickler ist, die Versionen für iPhone und Android abweichen können und die Datenschutzerklärung die neueren Funktionen nicht erwähnt. Geeignet ist es für Menschen, die bereits einen Server betreiben oder eine App für mehrere Backends wollen; wer nur Offline-Chat sucht, kann [PocketPal AI](/de/power-local-llm/pocketpal-ai-review) vergleichen, und iPhone-Nutzer, die nur eine Oberfläche für Ollama brauchen, können sich [Enchanted](/de/power-local-llm/enchanted-review) ansehen.',
       },
       sources: {
         id: 'sources',
         title: 'Quellen',
         items: [
-          '[LocalMind bei Google Play](https://play.google.com/store/apps/details?id=pro.momin.localmind) — Beschreibung, Entwicklerlink, Download-Zahl, Bewertung, Bereich „Datensicherheit“ und Update-Datum, geprüft am 17. Oktober 2026.',
-          '[LocalMind im App Store](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480) — Beschreibung, Version, Update-Datum, Voraussetzungen und Datenschutzlabel.',
-          '[LocalMind auf GitHub](https://github.com/abdulmominsakib/localmind) — README, MIT-Lizenz, Releases und Release Notes.',
+          '[LocalMind bei Google Play](https://play.google.com/store/apps/details?id=pro.momin.localmind) — Beschreibung, Entwicklerlink, Download-Zahl, Bewertung, Bereich „Datensicherheit“ und Update-Datum, geprüft am 18. Dezember 2026.',
+          '[LocalMind im App Store](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480) — Beschreibung, Version, Release Notes, Voraussetzungen, Bewertungen und Datenschutzlabel.',
+          '[LocalMind auf GitHub](https://github.com/abdulmominsakib/localmind) — README, MIT-Lizenz, Releases, Release Notes und Build-Datei.',
           '[Datenschutzerklärung für LocalMind](https://momin.pro/privacy-policy-localmind) — Aussagen zu Datenverarbeitung und Speicherung, gültig seit 1. April 2026.',
           '[Abdul Momin Sakib](https://momin.pro) — Portfolio des Entwicklers, das LocalMind aufführt.',
+          '[Anleitung zur lokalen API von LocalMind](https://github.com/abdulmominsakib/localmind/blob/main/docs/local-api.md) — der lokale Server unter Android und sein Netzwerkhinweis.',
+          '[Ollama-FAQ](https://docs.ollama.com/faq) — die Einstellung OLLAMA_HOST.',
+          '[Ollama-Authentifizierung](https://docs.ollama.com/api/authentication) — die lokale API von Ollama verlangt keine Authentifizierung.',
+          '[LM Studio: Serve on Local Network](https://lmstudio.ai/docs/developer/core/server/serve-on-network) — Netzwerkzugriff und Hinweis zur Authentifizierung.',
         ],
       },
       relatedReading: {
@@ -767,6 +827,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Private-Mind-Rezension](/de/power-local-llm/private-mind-review) — eine quelloffene Offline-Chat-App mit Dokumenten-Q&A.',
           '[Die besten lokalen LLM-Apps für Android 2026](/de/power-local-llm/best-local-llm-apps-android-2026) — der breitere Android-Überblick.',
           '[Die besten lokalen LLM-Apps für das iPhone 2026](/de/power-local-llm/best-local-llm-apps-iphone-2026) — der breitere iPhone-Überblick.',
+          '[Leitfaden: Lokale KI auf Android](/de/power-local-llm/local-ai-on-android-guide) — ein lokales LLM auf dem Smartphone nutzen oder als Client verwenden.',
+          '[Leitfaden: Lokale KI auf dem iPhone](/de/power-local-llm/local-ai-on-iphone-guide) — die iPhone-Optionen, auch Apps mit Ollama-Verbindung.',
         ],
       },
     },
@@ -775,21 +837,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-17',
-    dateModified: '2026-10-17',
-    next_refresh_due: '2027-04-17',
+    dateModified: '2026-12-18',
+    next_refresh_due: '2027-06-18',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/localmind-review-hero-es.webp',
     title: 'Análisis de LocalMind: app de chat gratuita para modelos locales y autoalojados',
     seoTitle: 'Análisis de LocalMind: chat con IA para Android e iPhone',
     intro:
-      'LocalMind es una app de chat gratuita con licencia MIT para Android e iPhone, del desarrollador independiente [Abdul Momin Sakib](https://momin.pro). Envía tus mensajes a un modelo del teléfono o a un servidor o proveedor que elijas: Ollama, LM Studio, OpenRouter o cualquier endpoint compatible con OpenAI. Este análisis se basa en la [ficha de Google Play](https://play.google.com/store/apps/details?id=pro.momin.localmind), la [ficha de la App Store](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480), la [política de privacidad](https://momin.pro/privacy-policy-localmind) y el [repositorio público de GitHub](https://github.com/abdulmominsakib/localmind), consultados el 17 de octubre de 2026; PromptQuorum no ha probado la app en la práctica.',
+      'LocalMind es una app de chat gratuita con licencia MIT para Android e iPhone, del desarrollador independiente [Abdul Momin Sakib](https://momin.pro). Envía tus mensajes a un modelo del teléfono o a un servidor o proveedor que elijas: Ollama, LM Studio, OpenRouter o cualquier endpoint compatible con OpenAI. Este análisis se basa en la [ficha de Google Play](https://play.google.com/store/apps/details?id=pro.momin.localmind), la [ficha de la App Store](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480), la [política de privacidad](https://momin.pro/privacy-policy-localmind) y el [repositorio público de GitHub](https://github.com/abdulmominsakib/localmind), consultados el 18 de diciembre de 2026; PromptQuorum no ha probado la app en la práctica.',
     metaDescription:
       'Análisis de LocalMind: app de chat gratuita (MIT) para Android e iPhone con modelos en el dispositivo, Ollama, LM Studio y OpenRouter. Privacidad.',
     twitterDescription:
       'Análisis de LocalMind: una app de chat de código abierto para Android e iPhone con modelos en el dispositivo o tu propio servidor Ollama o LM Studio, más herramientas MCP y dudas abiertas.',
     audience:
       'Usuarios de Android e iPhone que quieren una app de chat gratuita y de código abierto para modelos de lenguaje locales o autoalojados, y que necesitan saber qué backends admite, qué se queda en el dispositivo y qué no confirman las fuentes.',
-    readTime: '8 min de lectura',
+    readTime: '10 min de lectura',
     educationalLevel: 'Beginner',
     affiliateDisclosure: false,
     primaryTerm: 'análisis de LocalMind',
@@ -805,19 +867,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Gemma', 'Qwen', 'DeepSeek R1', 'Llama'],
     current_hardware_mentioned: ['Android', 'iPhone', 'iPad'],
     leadAnswerBlock:
-      '**LocalMind (versión 1.9.0, publicada el 14 de octubre de 2026) es una app de chat gratuita con licencia MIT que puede ejecutar modelos pequeños en el teléfono y también conectarse a un servidor que controlas tú.** No requiere cuenta; las conexiones disponibles son Ollama, LM Studio, cualquier servidor compatible con OpenAI y OpenRouter o Requesty con tu propia clave de API. Una salvedad condiciona cómo leer las fichas de las tiendas: la descripción de Google Play la presenta solo como cliente remoto.',
+      '**LocalMind es una app de chat gratuita con licencia MIT para Android e iPhone que ejecuta modelos pequeños en el teléfono o se conecta a Ollama, LM Studio, OpenRouter o cualquier servidor compatible con OpenAI.** Versión para iPhone: 1.13.1; para Android en GitHub: 1.12.2.',
     quickAnswerTop: {
       es: {
         question: '¿LocalMind es gratuita, de código abierto y privada?',
         answer:
-          'Según sus fichas y su repositorio, sí: la app es gratuita y no muestra anuncios ni compras, el código tiene licencia MIT y ambas tiendas declaran que no se recopilan datos. El tráfico de red va solo al servidor o proveedor que configures.',
+          'Según sus fichas y su repositorio, sí: la app es gratuita y no muestra anuncios ni compras, el código tiene licencia MIT y ambas tiendas declaran que no se recopilan datos. Las solicitudes del chat van directamente al servidor o proveedor que configures; las descargas de modelos y funciones opcionales como la búsqueda web, las herramientas MCP o la sincronización también usan la red.',
         bullets: [
           'Gratuita en [Google Play](https://play.google.com/store/apps/details?id=pro.momin.localmind) y en la [App Store](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480); APK y código en [GitHub](https://github.com/abdulmominsakib/localmind).',
-          'Backends: modelos GGUF y LiteRT en el dispositivo, Ollama, LM Studio, OpenRouter, Requesty y servidores compatibles con OpenAI.',
-          'Extras de chat: visualización del razonamiento, dictado y lectura en voz alta, archivos y fotos adjuntos, personas y herramientas MCP.',
-          'Señales de las tiendas al 17 de octubre de 2026: más de 10K descargas en Google Play con 4.4 estrellas en 279 reseñas, 4.7 estrellas en 13 valoraciones de la App Store de EE. UU. y 281 estrellas en GitHub.',
+          'Backends: modelos GGUF y LiteRT en el dispositivo, Ollama, LM Studio, OpenRouter, Requesty, Standard Compute y servidores compatibles con OpenAI.',
+          'Extras del chat: razonamiento visible, voz, archivos y fotos adjuntos, biblioteca de documentos, memoria, personas, búsqueda web opcional y herramientas MCP.',
+          `Datos de las tiendas, consultados el 18 de diciembre de 2026: más de 10K descargas en Google Play con 4,6 estrellas de 506 reseñas, 4,4 estrellas de 27 valoraciones en la App Store de EE. UU. y ${st.es('localmind')} estrellas en GitHub.`,
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -849,20 +911,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: 'plain-terms',
-            text: 'La instalas desde una tienda, eliges dónde se ejecuta el modelo y chateas sin crear una cuenta; solo el servidor o proveedor que elijas recibe tus mensajes.',
+            text: 'La instalas desde una tienda, eliges dónde se ejecuta el modelo y chateas sin crear una cuenta; tus mensajes van al servidor o proveedor que elijas, y la búsqueda web o las herramientas MCP opcionales transmiten partes de ellos.',
           },
         ],
         items: [
-          'Desarrollador: Abdul Momin Sakib, desarrollador independiente de Flutter; el repositorio público data de abril de 2026 y reconoce a seis colaboradores, así que el proyecto es joven.',
+          'Desarrollador: Abdul Momin Sakib, desarrollador independiente de Flutter; el repositorio público data de abril de 2026 y el README reconoce a 13 colaboradores, así que el proyecto es joven.',
           'Plataformas: Android e iPhone, con instalación desde Google Play o la App Store; cada versión de GitHub incluye además un APK.',
-          'Actualidad: la versión 1.9.0 de GitHub apareció el 14 de octubre de 2026 y la App Store muestra la misma versión actualizada el 15 de octubre de 2026, lo que apunta a un mantenimiento activo.',
+          'Actualidad: última actualización del código el 15 de diciembre de 2026. La App Store muestra la 1.13.1 (11 de diciembre de 2026); la última publicación en GitHub es la 1.12.2 (6 de diciembre de 2026), y Google Play muestra una actualización ese mismo día.',
           'Modelos: modelos GGUF y LiteRT pequeños en el dispositivo, o cualquier modelo que ofrezca tu servidor o proveedor.',
-          'Duda abierta: las fichas de las tiendas y el README describen la app de forma distinta; consulta la lista de puntos sin verificar más abajo.',
+          'Duda abierta: la política de privacidad es de abril de 2026 y no cubre las funciones más recientes; consulta la lista de puntos sin verificar más abajo.',
         ],
         callouts: [
           {
             type: 'note',
-            text: 'Este análisis se basa en las fichas de Google Play y de la App Store, la política de privacidad, el sitio del desarrollador y el repositorio público de GitHub (README, licencia, versiones y notas de versión), consultados el 17 de octubre de 2026. PromptQuorum no ha probado ni medido el rendimiento de la app.',
+            text: 'Este análisis se basa en las fichas de Google Play y de la App Store, la política de privacidad, el sitio del desarrollador y el repositorio público de GitHub (README, licencia, versiones y notas de versión), consultados el 18 de diciembre de 2026. PromptQuorum no ha probado ni medido el rendimiento de la app.',
           },
         ],
       },
@@ -871,7 +933,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '¿Qué es LocalMind?',
         content: [
           '**LocalMind es una app de chat creada con Flutter que envía tus mensajes a un modelo del teléfono o a un servidor o proveedor que elijas.** Según el [README](https://github.com/abdulmominsakib/localmind), los modelos en el dispositivo son archivos GGUF que se ejecutan con llama.cpp y modelos LiteRT como Gemma, mientras que entre las opciones remotas figuran [Ollama](https://ollama.com/), [LM Studio](https://lmstudio.ai/), [OpenRouter](https://openrouter.ai/) y [Requesty](https://www.requesty.ai/).',
-          'El desarrollador, Abdul Momin Sakib, incluye LocalMind en su [sitio de portafolio](https://momin.pro) y la publica en ambas tiendas como «LocalMind: Ollama & LM Studio». Es posible que otros productos compartan el nombre LocalMind; este análisis cubre solo la app con el nombre de paquete de Android pro.momin.localmind.',
+          'El desarrollador, Abdul Momin Sakib, incluye LocalMind en su [sitio de portafolio](https://momin.pro) y la publica en ambas tiendas como "LocalMind: Ollama & LM Studio". Google Play muestra como editor el nombre uixxy, con momin.pro como sitio del desarrollador y la misma política de privacidad. Otros productos pueden compartir el nombre LocalMind; este análisis solo trata la app con el nombre de paquete de Android pro.momin.localmind.',
         ],
       },
       getIt: {
@@ -884,11 +946,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             'Plataforma': 'Android',
-            'Dónde obtenerla': '[Google Play](https://play.google.com/store/apps/details?id=pro.momin.localmind) (gratis; no se muestra la versión mínima de Android)',
+            'Dónde obtenerla': '[Google Play](https://play.google.com/store/apps/details?id=pro.momin.localmind) (gratis); Android 8.0 o posterior según el archivo de compilación',
           },
           {
             'Plataforma': 'iPhone / iPad',
-            'Dónde obtenerla': '[App Store](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480) (gratis; iOS 17.6 o posterior)',
+            'Dónde obtenerla': '[App Store](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480) (gratis; iOS o iPadOS 17.6 o posterior)',
+          },
+          {
+            'Plataforma': 'Mac (Apple Silicon)',
+            'Dónde obtenerla': '[App Store](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480) (macOS 14.6 o posterior)',
           },
           {
             'Plataforma': 'APK de Android',
@@ -907,7 +973,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Dónde obtenerla': '[GitHub](https://github.com/abdulmominsakib/localmind) (MIT)',
           },
         ],
-        note: 'Versión y actualidad verificadas el 17 de octubre de 2026: la última versión de GitHub es la 1.9.0 (compilación 95), publicada el 14 de octubre de 2026; la App Store muestra la 1.9.0 actualizada el 15 de octubre de 2026; Google Play indica una actualización del 14 de octubre de 2026 sin número de compilación. No se encontró un sitio web propio del producto: el enlace del desarrollador en Google Play lleva al portafolio indicado arriba y el repositorio no tiene campo de página de inicio.',
+        note: 'Consultado el 18 de diciembre de 2026: la App Store muestra la 1.13.1, actualizada el 11 de diciembre de 2026, e incluye además Apple Vision (visionOS 1.3 o posterior); la última publicación en GitHub es la 1.12.2 (compilación 102), del 6 de diciembre de 2026; Google Play muestra una actualización del 6 de diciembre de 2026 sin número de versión. El mínimo de Android procede del archivo de compilación (minSdk 26). No se encontró un sitio web propio del producto: el enlace del desarrollador en Google Play lleva al portafolio citado y el repositorio no tiene página de inicio.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -922,7 +988,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Elige dónde se ejecuta el modelo',
-            whyItMatters: 'Descarga un modelo al teléfono para usarlo sin conexión, o añade la dirección de tu servidor Ollama o LM Studio, o una clave de API de OpenRouter o Requesty. La ficha de Play sugiere Wi-Fi o un túnel seguro como Tailscale para llegar a un servidor doméstico.',
+            whyItMatters: 'Descarga un modelo en el teléfono para usarlo sin conexión, o añade tu servidor o clave de API. Para un ordenador de tu red, introduce su dirección IP local, no localhost: en Ollama define OLLAMA_HOST=0.0.0.0 y en LM Studio activa "Serve on Local Network". La API local de Ollama no exige autenticación, así que mantenla en una red de confianza; LM Studio recomienda activar la autenticación.',
           },
           {
             title: 'Chatea, adjunta o dicta',
@@ -930,7 +996,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Conecta herramientas MCP (opcional)',
-            whyItMatters: 'Los servidores MCP se pueden activar de forma global o por chat en Ajustes. Déjalos desactivados para que el modelo se limite a la conversación.',
+            whyItMatters: 'Los servidores MCP se pueden activar de forma global o por chat; el README indica usar un modelo que admita llamadas a herramientas. Déjalos desactivados para que el modelo se limite a conversar.',
           },
         ],
       },
@@ -943,7 +1009,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'Backend': 'En el dispositivo',
             'Tipo': 'Sin conexión',
-            'Notas': 'Modelos GGUF con llama.cpp (llamadart) y modelos LiteRT (flutter_gemma)',
+            'Notas': 'GGUF con llama.cpp, modelos LiteRT, Apple MLX en iPhone y, en teléfonos compatibles, el modelo de sistema integrado (Gemini Nano o Apple Foundation Models)',
           },
           {
             'Backend': 'Ollama',
@@ -956,7 +1022,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Notas': 'Incluye el catálogo de modelos de LM Studio',
           },
           {
-            'Backend': 'OpenRouter / Requesty',
+            'Backend': 'OpenRouter / Requesty / Standard Compute',
             'Tipo': 'Nube',
             'Notas': 'Requiere tu propia clave de API',
           },
@@ -966,22 +1032,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Notas': 'Servidor llama.cpp, vLLM, LocalAI, Jan y similares',
           },
         ],
-        note: 'Fuente: la tabla «Supported Backends» del README, el 17 de octubre de 2026. El README cita Gemma, Qwen y DeepSeek R1 como ejemplos de modelos en el dispositivo y el texto de la App Store cita Gemma y Llama; no se encontró una lista completa de modelos.',
+        note: 'Fuente: la tabla "Supported Backends" del README, consultada el 18 de diciembre de 2026; MLX y la compatibilidad con el modelo de sistema integrado proceden de las notas de la versión 1.8.2, y los nombres de los dos modelos de sistema, del código fuente de la app. El README cita Gemma, Qwen y DeepSeek R1 como ejemplos de modelos en el dispositivo; no se encontró una lista completa.',
       },
       features: {
         id: 'key-features',
         title: 'Funciones confirmadas por las fuentes',
         content: [
-          '**Cada elemento siguiente procede del README, del texto de la App Store o de las notas de la versión 1.9.0; ninguno se ha probado de forma independiente.**',
+          '**Cada punto procede del README, los textos de las tiendas o las notas de versión de GitHub y de la App Store; ninguno se ha probado de forma independiente.**',
         ],
         items: [
           '**Chat básico.** Respuestas en streaming, markdown con código resaltado, fórmulas LaTeX, registros de razonamiento plegables para modelos como DeepSeek R1, editar y regenerar, respuestas alternativas, prompts guardados y sugerencias de seguimiento.',
-          '**Voz.** Dictado por voz y lectura de respuestas en voz alta, con velocidad ajustable y reproducción en segundo plano.',
-          '**Adjuntos y exportación.** Fotos, documentos y otros archivos para modelos con visión, y exportación de chats a Markdown o PDF.',
+          '**Voz.** Dictado, conversaciones por voz y lectura en voz alta con velocidad ajustable y reproducción en segundo plano. Las notas de la 1.13.1 para iPhone añaden una pantalla de voz con voces Kokoro en el dispositivo.',
+          '**Adjuntos y exportación.** Fotos, documentos y otros archivos; con modelos en el dispositivo que no ven imágenes, la app lee en el teléfono el texto y los objetos de la foto (ML Kit). Los chats se exportan a Markdown o PDF.',
           '**Herramientas MCP.** Servidores MCP locales o remotos con interruptores globales y por chat; la versión 1.9.0 añadió llamadas paralelas a herramientas MCP en sesiones de Gemma en el dispositivo.',
           '**Personas y parámetros.** Prompts de sistema personalizados, temperature, top_p, límite de tokens y tamaño de contexto ajustables, y cambio de modelo en mitad de una conversación.',
           '**Generación en segundo plano.** Novedad de la 1.9.0: las respuestas siguen llegando al cambiar de chat.',
-          '**Historial, copia de seguridad y sincronización.** Historial local con búsqueda, carpetas y fijados, un archivo de copia de seguridad, sincronización opcional con cifrado de extremo a extremo hacia un bucket S3 que controlas tú y una interfaz en 15 idiomas.',
+          '**Historial, copias y sincronización.** Historial local con búsqueda, carpetas, chats fijados y etiquetas, archivo de copia de seguridad, sincronización opcional cifrada de extremo a extremo con un bucket S3 que tú controlas e interfaz en al menos 15 idiomas.',
+          '**Búsqueda web.** Desactivada por defecto; usa SearXNG, Brave Search o Tavily, lee las primeras páginas y entrega al modelo resultados con citas (añadida en la versión 1.11).',
+          '**Biblioteca y memoria.** Importa archivos de texto, Markdown, código y PDF que los chats pueden buscar en el teléfono, y conserva recuerdos entre chats (añadido en la versión 1.12.0).',
+          '**Gestor de modelos.** Busca en Hugging Face, añade un modelo desde una URL o importa archivos GGUF y LiteRT, con descargas en segundo plano que puedes pausar (añadido en la versión 1.11).',
+          '**API local e imágenes.** En Android la app puede servir un modelo cargado a otras apps mediante un endpoint compatible con OpenAI; las respuestas también pueden incluir imágenes generadas por tu propio servidor Stable Diffusion.',
         ],
       },
       privacy: {
@@ -990,6 +1060,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Las afirmaciones de privacidad coinciden en todas las fuentes: la política dice que LocalMind no usa herramientas de analítica ni de seguimiento y no tiene servidor central, la sección «Seguridad de los datos» de Google Play declara «No se recopilan datos» y «No se comparten datos con terceros», y la etiqueta de privacidad de la App Store dice «Datos no recopilados».** La [política de privacidad](https://momin.pro/privacy-policy-localmind) afirma que las conversaciones, los ajustes y las personas permanecen en el dispositivo.',
           'Las solicitudes van directamente al servidor o proveedor que configures: según la política, el tráfico hacia servidores locales no sale de tu red, mientras que con proveedores en la nube las claves y las solicitudes van directamente al proveedor, que las trata según sus propias condiciones.',
+          'Algunas funciones opcionales envían datos fuera. Una búsqueda web va al servicio de búsqueda que configures, y los proveedores en la nube reciben tus mensajes. La guía de la API local para Android indica que el tráfico HTTP desde otros dispositivos no va cifrado: úsala solo en una red de confianza y sin reenvío de puertos.',
         ],
         callouts: [
           {
@@ -1016,8 +1087,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'Ventaja': 'Ritmo rápido de versiones',
-            'En el uso real': 'GitHub muestra versiones el 9 de septiembre, el 30 de septiembre y el 14 de octubre de 2026.',
-            'Limitación / salvedad': 'El cambio rápido hace que las descripciones de las tiendas puedan ir por detrás del README.',
+            'En el uso real': 'GitHub muestra ocho publicaciones entre el 9 de septiembre y el 6 de diciembre de 2026.',
+            'Limitación / salvedad': 'iPhone y Android pueden estar en versiones distintas al mismo tiempo.',
           },
           {
             'Ventaja': 'Compatibilidad con herramientas MCP',
@@ -1040,10 +1111,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Lo que no pudimos verificar',
         items: [
           '**Rendimiento en la práctica.** PromptQuorum no ejecutó la app, así que no se evalúan la velocidad, el consumo de batería ni la calidad de las respuestas.',
-          '**Qué contiene cada versión de las tiendas.** La descripción de Google Play presenta un cliente que necesita Ollama, LM Studio o una clave de OpenRouter y no menciona modelos en el dispositivo, mientras que el README y el texto de la App Store sí los describen; las fuentes no indican en qué se diferencian las versiones de Android y de iPhone.',
-          '**Qué base de datos guarda los chats.** La política de privacidad nombra Hive CE y el README nombra ObjectBox.',
-          '**Si la política cubre las funciones más recientes.** Está fechada el 1 de abril de 2026 y no menciona los modelos en el dispositivo, las herramientas MCP ni la sincronización S3.',
-          '**No es para usuarios de escritorio.** Los enlaces de las tiendas y las versiones no ofrecen ninguna compilación para Mac, Windows o Linux.',
+          '**Si ambas plataformas coinciden.** La App Store va por la 1.13.1, mientras que el último APK de GitHub es la 1.12.2; las fuentes no dicen cuándo recibirá Android la pantalla de voz de la 1.13.',
+          '**Qué base de datos guarda los chats.** La política de privacidad menciona Hive CE, mientras que el README y el archivo de dependencias de la app mencionan ObjectBox.',
+          '**Si la política cubre las funciones recientes.** Está fechada el 1 de abril de 2026 y no menciona modelos en el dispositivo, herramientas MCP, búsqueda web ni sincronización S3.',
+          '**Sin versión para Windows o Linux.** La App Store incluye los Mac con Apple Silicon, pero no se ofrece descarga para Windows ni Linux.',
         ],
       },
       vsAlternatives: {
@@ -1085,11 +1156,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: '¿Hay versión de escritorio?',
-            a: 'No se ofrece ninguna descarga para Mac, Windows o Linux. El README menciona una vista dividida para pantallas grandes, pero desde el teléfono se puede acceder igualmente a un Ollama o LM Studio que se ejecute en un ordenador.',
+            a: 'No hay descarga para Windows ni Linux. La App Store incluye los Mac con Apple Silicon (macOS 14.6 o posterior) y el README cita una vista dividida para pantallas grandes. También puedes acceder desde el teléfono a Ollama o LM Studio en un ordenador.',
           },
           {
             q: '¿Cómo llego a mi servidor doméstico cuando estoy fuera?',
-            a: 'La ficha de Play menciona túneles seguros como Tailscale como opción; las fuentes no describen ningún acceso remoto integrado.',
+            a: 'Las fuentes no describen un acceso remoto integrado. Necesitas tu propia vía de red segura, como una VPN; no expongas a internet un servidor Ollama sin autenticación.',
           },
           {
             q: '¿Funciona con modelos de razonamiento?',
@@ -1097,11 +1168,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Qué pasa con mis chats si borro la app?',
-            a: 'Según la política no hay servidor central, así que las conversaciones se pierden salvo que las hayas guardado a mano; el README describe la exportación e importación de un archivo de copia de seguridad.',
+            a: 'Según la política no hay servidor central, así que las conversaciones se pierden salvo que las hayas guardado o tuvieras activada la sincronización S3; el README describe la exportación e importación de un archivo de copia de seguridad.',
           },
           {
-            q: '¿Dónde puedo leer el código fuente?',
+            q: '¿Dónde está el código fuente de LocalMind en GitHub?',
             a: 'El código completo está en el [repositorio de LocalMind](https://github.com/abdulmominsakib/localmind) en GitHub, con licencia MIT.',
+          },
+          {
+            q: '¿Funciona LocalMind sin conexión?',
+            a: 'Sí, con modelos en el dispositivo: el texto de la App Store dice que el chat en el dispositivo funciona sin conexión una vez descargado el modelo. Las funciones de servidor, nube y búsqueda web necesitan red.',
+          },
+          {
+            q: '¿Cómo conecto LocalMind con Ollama?',
+            a: 'En el ordenador, define OLLAMA_HOST=0.0.0.0. En LocalMind, introduce la dirección IP local del ordenador con el puerto 11434, no localhost. Mantén el servidor en una red de confianza.',
+          },
+          {
+            q: '¿Puede LocalMind leer mis documentos o buscar en la web?',
+            a: 'Sí, según las notas de versión: la 1.12.0 añadió una biblioteca para archivos de texto, Markdown, código y PDF, y la 1.11 una búsqueda web opcional con SearXNG, Brave Search o Tavily, desactivada por defecto.',
           },
         ],
       },
@@ -1109,17 +1192,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Veredicto',
         content:
-          'LocalMind es una forma gratuita y con licencia MIT de chatear desde Android o iPhone con modelos pequeños en el dispositivo o con tu propio entorno de Ollama, LM Studio u OpenRouter, con herramientas MCP, voz y adjuntos además, y su repositorio público permite comprobar en principio sus afirmaciones de privacidad. En contra, es un proyecto joven de un solo desarrollador, su descripción de Google Play va por detrás del README y su política de privacidad no menciona las funciones más recientes. Encaja con quienes ya tienen un servidor o quieren una sola app para varios backends; quien solo busque chat sin conexión puede comparar [PocketPal AI](/es/power-local-llm/pocketpal-ai-review), y en iPhone, quien solo necesite una interfaz para Ollama puede mirar [Enchanted](/es/power-local-llm/enchanted-review).',
+          'LocalMind es una forma gratuita y con licencia MIT de chatear desde Android o iPhone con modelos pequeños en el dispositivo o con tu propio entorno de Ollama, LM Studio u OpenRouter, con herramientas MCP, voz, documentos y búsqueda web opcional además, y su repositorio público permite comprobar en principio sus afirmaciones de privacidad. En contra, es un proyecto joven con un desarrollador principal, las versiones de iPhone y Android pueden diferir y su política de privacidad no menciona las funciones más recientes. Encaja con quienes ya tienen un servidor o quieren una sola app para varios backends; quien solo busque chat sin conexión puede comparar [PocketPal AI](/es/power-local-llm/pocketpal-ai-review), y en iPhone, quien solo necesite una interfaz para Ollama puede mirar [Enchanted](/es/power-local-llm/enchanted-review).',
       },
       sources: {
         id: 'sources',
         title: 'Fuentes',
         items: [
-          '[LocalMind en Google Play](https://play.google.com/store/apps/details?id=pro.momin.localmind) — descripción, enlace del desarrollador, número de descargas, valoración, sección de seguridad de los datos y fecha de actualización, consultados el 17 de octubre de 2026.',
-          '[LocalMind en la App Store](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480) — descripción, versión, fecha de actualización, requisitos y etiqueta de privacidad.',
-          '[LocalMind en GitHub](https://github.com/abdulmominsakib/localmind) — README, licencia MIT, versiones y notas de versión.',
+          '[LocalMind en Google Play](https://play.google.com/store/apps/details?id=pro.momin.localmind) — descripción, enlace del desarrollador, número de descargas, valoración, sección de seguridad de los datos y fecha de actualización, consultados el 18 de diciembre de 2026.',
+          '[LocalMind en la App Store](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480) — descripción, versión, notas de versión, requisitos, valoraciones y etiqueta de privacidad.',
+          '[LocalMind en GitHub](https://github.com/abdulmominsakib/localmind) — README, licencia MIT, publicaciones, notas de versión y archivo de compilación.',
           '[Política de privacidad de LocalMind](https://momin.pro/privacy-policy-localmind) — declaraciones sobre tratamiento y almacenamiento de datos, en vigor desde el 1 de abril de 2026.',
           '[Abdul Momin Sakib](https://momin.pro) — portafolio del desarrollador que incluye LocalMind.',
+          '[Guía de la API local de LocalMind](https://github.com/abdulmominsakib/localmind/blob/main/docs/local-api.md) — el servidor local en Android y su advertencia de red.',
+          '[Preguntas frecuentes de Ollama](https://docs.ollama.com/faq) — la variable OLLAMA_HOST.',
+          '[Autenticación en Ollama](https://docs.ollama.com/api/authentication) — la API local de Ollama no exige autenticación.',
+          '[LM Studio: Serve on Local Network](https://lmstudio.ai/docs/developer/core/server/serve-on-network) — acceso en red y recomendación de autenticación.',
         ],
       },
       relatedReading: {
@@ -1132,6 +1219,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Análisis de Private Mind](/es/power-local-llm/private-mind-review) — una app de chat sin conexión de código abierto con preguntas sobre documentos.',
           '[Las mejores apps de LLM locales para Android en 2026](/es/power-local-llm/best-local-llm-apps-android-2026) — el resumen más amplio para Android.',
           '[Las mejores apps de LLM locales para iPhone en 2026](/es/power-local-llm/best-local-llm-apps-iphone-2026) — el resumen más amplio para iPhone.',
+          '[Guía de IA local en Android](/es/power-local-llm/local-ai-on-android-guide) — cómo ejecutar un LLM local en el teléfono o usarlo como cliente.',
+          '[Guía de IA local en iPhone](/es/power-local-llm/local-ai-on-iphone-guide) — las opciones para iPhone, incluidas apps que se conectan a Ollama.',
         ],
       },
     },
@@ -1140,21 +1229,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-17',
-    dateModified: '2026-10-17',
-    next_refresh_due: '2027-04-17',
+    dateModified: '2026-12-18',
+    next_refresh_due: '2027-06-18',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/localmind-review-hero-fr.webp',
     title: 'Avis sur LocalMind : appli de chat gratuite pour modèles locaux et auto-hébergés',
     seoTitle: 'Avis LocalMind : appli de chat IA gratuite Android/iPhone',
     intro:
-      'LocalMind est une application de chat gratuite sous licence MIT pour Android et iPhone, créée par le développeur indépendant [Abdul Momin Sakib](https://momin.pro). Elle envoie vos messages à un modèle présent sur le téléphone ou à un serveur ou fournisseur de votre choix : Ollama, LM Studio, OpenRouter ou tout point d\'accès compatible OpenAI. Cet avis s\'appuie sur la [fiche Google Play](https://play.google.com/store/apps/details?id=pro.momin.localmind), la [fiche App Store](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480), la [politique de confidentialité](https://momin.pro/privacy-policy-localmind) et le [dépôt GitHub public](https://github.com/abdulmominsakib/localmind), consultés le 17 octobre 2026 ; PromptQuorum n\'a pas testé l\'application en conditions réelles.',
+      'LocalMind est une application de chat gratuite sous licence MIT pour Android et iPhone, créée par le développeur indépendant [Abdul Momin Sakib](https://momin.pro). Elle envoie vos messages à un modèle présent sur le téléphone ou à un serveur ou fournisseur de votre choix : Ollama, LM Studio, OpenRouter ou tout point d\'accès compatible OpenAI. Cet avis s\'appuie sur la [fiche Google Play](https://play.google.com/store/apps/details?id=pro.momin.localmind), la [fiche App Store](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480), la [politique de confidentialité](https://momin.pro/privacy-policy-localmind) et le [dépôt GitHub public](https://github.com/abdulmominsakib/localmind), consultés le 18 décembre 2026 ; PromptQuorum n\'a pas testé l\'application en conditions réelles.',
     metaDescription:
       'Avis LocalMind : appli de chat gratuite (MIT) pour Android et iPhone, avec modèles sur l\'appareil, Ollama, LM Studio, OpenRouter. Confidentialité.',
     twitterDescription:
       'Avis LocalMind : une appli de chat open source pour Android et iPhone, avec modèles sur l\'appareil ou votre serveur Ollama ou LM Studio, outils MCP et questions ouvertes.',
     audience:
       'Utilisateurs d\'Android et d\'iPhone qui cherchent une appli de chat gratuite et open source pour des modèles de langage locaux ou auto-hébergés, et qui veulent savoir quels backends elle gère, ce qui reste sur l\'appareil et ce que les sources ne confirment pas.',
-    readTime: '8 min de lecture',
+    readTime: '10 min de lecture',
     educationalLevel: 'Beginner',
     affiliateDisclosure: false,
     primaryTerm: 'avis LocalMind',
@@ -1170,19 +1259,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Gemma', 'Qwen', 'DeepSeek R1', 'Llama'],
     current_hardware_mentioned: ['Android', 'iPhone', 'iPad'],
     leadAnswerBlock:
-      '**LocalMind (version 1.9.0, publiée le 14 octobre 2026) est une appli de chat gratuite sous licence MIT qui peut exécuter de petits modèles sur le téléphone et se connecter aussi à un serveur que vous contrôlez.** Elle ne demande aucun compte ; les connexions possibles sont Ollama, LM Studio, tout serveur compatible OpenAI, ainsi qu\'OpenRouter ou Requesty avec votre propre clé d\'API. Une réserve conditionne la lecture des fiches des boutiques : la description Google Play la présente uniquement comme un client distant.',
+      '**LocalMind est une application de chat gratuite sous licence MIT pour Android et iPhone qui exécute de petits modèles sur le téléphone ou se connecte à Ollama, LM Studio, OpenRouter ou à tout serveur compatible OpenAI.** Version iPhone 1.13.1, Android 1.12.2 sur GitHub.',
     quickAnswerTop: {
       fr: {
         question: 'LocalMind est-elle gratuite, open source et privée ?',
         answer:
-          'D\'après ses fiches et son dépôt, oui : l\'appli est gratuite, sans publicité ni achat affichés, son code est sous licence MIT et les deux boutiques déclarent qu\'aucune donnée n\'est collectée. Le trafic réseau ne va qu\'au serveur ou au fournisseur que vous configurez.',
+          'D\'après ses fiches et son dépôt, oui : l\'appli est gratuite, sans publicité ni achat affichés, son code est sous licence MIT et les deux boutiques déclarent qu\'aucune donnée n\'est collectée. Les requêtes de chat vont directement au serveur ou au fournisseur que vous configurez ; le téléchargement de modèles et les fonctions facultatives (recherche web, outils MCP, synchronisation) utilisent aussi le réseau.',
         bullets: [
           'Gratuite sur [Google Play](https://play.google.com/store/apps/details?id=pro.momin.localmind) et l\'[App Store](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480) ; APK et code source sur [GitHub](https://github.com/abdulmominsakib/localmind).',
-          'Backends : modèles GGUF et LiteRT sur l\'appareil, Ollama, LM Studio, OpenRouter, Requesty et serveurs compatibles OpenAI.',
-          'Extras de chat : affichage du raisonnement, dictée et lecture vocale, pièces jointes (fichiers et photos), personas et outils MCP.',
-          'Signaux des boutiques au 17 octobre 2026 : plus de 10K téléchargements sur Google Play avec 4.4 étoiles pour 279 avis, 4.7 étoiles pour 13 notes sur l\'App Store américain, 281 étoiles GitHub.',
+          'Backends : modèles GGUF et LiteRT sur l\'appareil, Ollama, LM Studio, OpenRouter, Requesty, Standard Compute et serveurs compatibles OpenAI.',
+          'Fonctions du chat : affichage du raisonnement, voix, fichiers et photos en pièces jointes, bibliothèque de documents, mémoire, personas, recherche web facultative et outils MCP.',
+          `Indicateurs des boutiques, consultés le 18 décembre 2026 : plus de 10K téléchargements sur Google Play avec 4,6 étoiles pour 506 avis, 4,4 étoiles pour 27 notes sur l'App Store américain, ${st.fr('localmind')} étoiles sur GitHub.`,
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1214,20 +1303,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: 'plain-terms',
-            text: 'Vous l\'installez depuis une boutique, vous choisissez où tourne le modèle et vous discutez sans créer de compte ; seul le serveur ou le fournisseur choisi reçoit vos messages.',
+            text: 'Vous l\'installez depuis une boutique, vous choisissez où tourne le modèle et vous discutez sans créer de compte ; vos messages vont au serveur ou fournisseur choisi, et la recherche web ou les outils MCP facultatifs en transmettent des éléments.',
           },
         ],
         items: [
-          'Développeur : Abdul Momin Sakib, développeur Flutter indépendant ; le dépôt public date d\'avril 2026 et cite six contributeurs, le projet est donc jeune.',
+          'Développeur : Abdul Momin Sakib, développeur Flutter indépendant ; le dépôt public date d\'avril 2026 et le README crédite 13 contributeurs, le projet est donc jeune.',
           'Plateformes : Android et iPhone, installation via Google Play ou l\'App Store ; un APK est aussi joint à chaque version GitHub.',
-          'Actualité : la version 1.9.0 de GitHub est parue le 14 octobre 2026 et l\'App Store affiche la même version mise à jour le 15 octobre 2026, ce qui laisse penser que le projet est activement maintenu.',
+          'Actualité : dernière mise à jour du code le 15 décembre 2026. L\'App Store affiche la 1.13.1 (11 décembre 2026) ; la dernière version sur GitHub est la 1.12.2 (6 décembre 2026), et Google Play affiche une mise à jour le même jour.',
           'Modèles : petits modèles GGUF et LiteRT sur l\'appareil, ou tout modèle exposé par votre serveur ou fournisseur.',
-          'Question ouverte : les fiches des boutiques et le README décrivent l\'appli différemment ; voir la liste des points non vérifiés plus bas.',
+          'Question ouverte : la politique de confidentialité date d\'avril 2026 et ne couvre pas les fonctions récentes ; voir la liste des points non vérifiés plus bas.',
         ],
         callouts: [
           {
             type: 'note',
-            text: 'Cet avis se fonde sur les fiches Google Play et App Store, la politique de confidentialité, le site du développeur et le dépôt GitHub public (README, licence, versions et notes de version), consultés le 17 octobre 2026. PromptQuorum n\'a ni testé ni évalué l\'application.',
+            text: 'Cet avis se fonde sur les fiches Google Play et App Store, la politique de confidentialité, le site du développeur et le dépôt GitHub public (README, licence, versions et notes de version), consultés le 18 décembre 2026. PromptQuorum n\'a ni testé ni évalué l\'application.',
           },
         ],
       },
@@ -1236,7 +1325,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Qu\'est-ce que LocalMind ?',
         content: [
           '**LocalMind est une appli de chat développée avec Flutter qui envoie vos messages soit à un modèle présent sur le téléphone, soit à un serveur ou fournisseur de votre choix.** D\'après le [README](https://github.com/abdulmominsakib/localmind), les modèles sur l\'appareil sont des fichiers GGUF exécutés via llama.cpp et des modèles LiteRT comme Gemma, tandis que les options distantes comprennent [Ollama](https://ollama.com/), [LM Studio](https://lmstudio.ai/), [OpenRouter](https://openrouter.ai/) et [Requesty](https://www.requesty.ai/).',
-          'Le développeur, Abdul Momin Sakib, présente LocalMind sur son [site portfolio](https://momin.pro) et la publie sur les deux boutiques sous le nom « LocalMind: Ollama & LM Studio ». D\'autres produits peuvent porter le nom LocalMind ; cet avis ne couvre que l\'appli dont le nom de paquet Android est pro.momin.localmind.',
+          'Le développeur, Abdul Momin Sakib, présente LocalMind sur son [site portfolio](https://momin.pro) et la publie sur les deux boutiques sous le nom « LocalMind: Ollama & LM Studio ». Google Play affiche comme éditeur le nom uixxy, avec momin.pro comme site du développeur et la même politique de confidentialité. D\'autres produits peuvent porter le nom LocalMind ; cet avis ne concerne que l\'application dont le nom de package Android est pro.momin.localmind.',
         ],
       },
       getIt: {
@@ -1249,11 +1338,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             'Plateforme': 'Android',
-            'Où la trouver': '[Google Play](https://play.google.com/store/apps/details?id=pro.momin.localmind) (gratuite ; version minimale d\'Android non indiquée)',
+            'Où la trouver': '[Google Play](https://play.google.com/store/apps/details?id=pro.momin.localmind) (gratuit) ; Android 8.0 ou ultérieur selon le fichier de compilation',
           },
           {
             'Plateforme': 'iPhone / iPad',
-            'Où la trouver': '[App Store](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480) (gratuite ; iOS 17.6 ou ultérieur)',
+            'Où la trouver': '[App Store](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480) (gratuit ; iOS ou iPadOS 17.6 ou ultérieur)',
+          },
+          {
+            'Plateforme': 'Mac (Apple Silicon)',
+            'Où la trouver': '[App Store](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480) (macOS 14.6 ou ultérieur)',
           },
           {
             'Plateforme': 'APK Android',
@@ -1272,7 +1365,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Où la trouver': '[GitHub](https://github.com/abdulmominsakib/localmind) (MIT)',
           },
         ],
-        note: 'Version et actualité vérifiées le 17 octobre 2026 : la dernière version GitHub est la 1.9.0 (build 95), publiée le 14 octobre 2026 ; l\'App Store affiche la 1.9.0 mise à jour le 15 octobre 2026 ; Google Play indique une mise à jour du 14 octobre 2026 sans numéro de build. Aucun site produit dédié n\'a été trouvé : le lien développeur de Google Play mène au portfolio ci-dessus et le dépôt n\'a pas de champ page d\'accueil.',
+        note: 'Vérifié le 18 décembre 2026 : l\'App Store affiche la 1.13.1, mise à jour le 11 décembre 2026, et mentionne aussi Apple Vision (visionOS 1.3 ou ultérieur) ; la dernière version sur GitHub est la 1.12.2 (build 102), publiée le 6 décembre 2026 ; Google Play affiche une mise à jour du 6 décembre 2026 sans numéro de version. La version minimale d\'Android vient du fichier de compilation (minSdk 26). Aucun site dédié au produit n\'a été trouvé : le lien développeur de Google Play mène au portfolio ci-dessus et le dépôt n\'a pas de champ de page d\'accueil.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -1287,7 +1380,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Choisir où tourne le modèle',
-            whyItMatters: 'Téléchargez un modèle sur le téléphone pour un usage hors ligne, ou saisissez l\'adresse de votre serveur Ollama ou LM Studio, ou une clé d\'API OpenRouter ou Requesty. La fiche Play suggère le Wi-Fi ou un tunnel sécurisé comme Tailscale pour joindre un serveur domestique.',
+            whyItMatters: 'Téléchargez un modèle sur le téléphone pour un usage hors ligne, ou ajoutez votre serveur ou clé API. Pour un ordinateur de votre réseau, saisissez son adresse IP locale, pas localhost : pour Ollama, définissez OLLAMA_HOST=0.0.0.0 ; dans LM Studio, activez « Serve on Local Network ». L\'API locale d\'Ollama n\'exige aucune authentification : gardez-la sur un réseau de confiance ; LM Studio recommande d\'activer l\'authentification.',
           },
           {
             title: 'Discuter, joindre ou dicter',
@@ -1295,7 +1388,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Connecter des outils MCP (facultatif)',
-            whyItMatters: 'Les serveurs MCP peuvent être activés globalement ou par conversation dans les réglages. Laissez-les désactivés pour que le modèle s\'en tienne à la conversation.',
+            whyItMatters: 'Les serveurs MCP s\'activent globalement ou chat par chat ; le README indique d\'utiliser un modèle qui gère les appels d\'outils. Laissez-les désactivés pour limiter le modèle à la conversation.',
           },
         ],
       },
@@ -1308,7 +1401,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'Backend': 'Sur l\'appareil',
             'Type': 'Hors ligne',
-            'Remarques': 'Modèles GGUF via llama.cpp (llamadart) et modèles LiteRT (flutter_gemma)',
+            'Remarques': 'GGUF via llama.cpp, modèles LiteRT, Apple MLX sur iPhone et, sur les téléphones compatibles, le modèle système intégré (Gemini Nano ou Apple Foundation Models)',
           },
           {
             'Backend': 'Ollama',
@@ -1321,7 +1414,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Remarques': 'Inclut le catalogue de modèles de LM Studio',
           },
           {
-            'Backend': 'OpenRouter / Requesty',
+            'Backend': 'OpenRouter / Requesty / Standard Compute',
             'Type': 'Cloud',
             'Remarques': 'Votre propre clé d\'API est requise',
           },
@@ -1331,22 +1424,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Remarques': 'Serveur llama.cpp, vLLM, LocalAI, Jan et similaires',
           },
         ],
-        note: 'Source : le tableau « Supported Backends » du README au 17 octobre 2026. Le README cite Gemma, Qwen et DeepSeek R1 comme exemples de modèles sur l\'appareil et le texte de l\'App Store cite Gemma et Llama ; aucune liste complète de modèles n\'a été trouvée.',
+        note: 'Source : le tableau « Supported Backends » du README, consulté le 18 décembre 2026 ; MLX et la prise en charge du modèle système intégré viennent des notes de la version 1.8.2, et les noms des deux modèles système du code source de l\'application. Le README cite Gemma, Qwen et DeepSeek R1 comme exemples de modèles sur l\'appareil ; aucune liste complète n\'a été trouvée.',
       },
       features: {
         id: 'key-features',
         title: 'Fonctions confirmées par les sources',
         content: [
-          '**Chaque élément ci-dessous provient du README, du texte de l\'App Store ou des notes de la version 1.9.0 ; aucun n\'a été testé de façon indépendante.**',
+          '**Chaque point provient du README, des textes des boutiques ou des notes de version de GitHub et de l\'App Store ; aucun n\'a été testé de manière indépendante.**',
         ],
         items: [
           '**Bases du chat.** Réponses en streaming, markdown avec code coloré, formules LaTeX, journaux de raisonnement repliables pour des modèles comme DeepSeek R1, modification et régénération, réponses alternatives, prompts enregistrés et suggestions de suite.',
-          '**Voix.** Dictée vocale et lecture à voix haute des réponses, avec vitesse réglable et lecture en arrière-plan.',
-          '**Pièces jointes et export.** Photos, documents et autres fichiers pour les modèles avec vision, et export des conversations en Markdown ou PDF.',
+          '**Voix.** Dictée, conversations vocales et lecture à voix haute avec vitesse réglable et lecture en arrière-plan. Les notes de la 1.13.1 pour iPhone ajoutent un écran vocal avec des voix Kokoro sur l\'appareil.',
+          '**Pièces jointes et export.** Photos, documents et autres fichiers ; avec les modèles sur l\'appareil qui ne voient pas les images, l\'application lit sur le téléphone le texte et les objets de la photo (ML Kit). Les chats s\'exportent en Markdown ou PDF.',
           '**Outils MCP.** Serveurs MCP locaux ou distants avec interrupteurs globaux et par conversation ; la version 1.9.0 a ajouté des appels d\'outils MCP en parallèle dans les sessions Gemma sur l\'appareil.',
           '**Personas et paramètres.** Prompts système personnalisés, réglage de temperature, top_p, limite de tokens et taille de contexte, et changement de modèle en pleine conversation.',
           '**Génération en arrière-plan.** Nouveauté de la 1.9.0 : les réponses continuent d\'arriver quand vous changez de conversation.',
-          '**Historique, sauvegarde et synchronisation.** Historique local avec recherche, dossiers et épinglage, archive de sauvegarde, synchronisation facultative chiffrée de bout en bout vers un bucket S3 que vous contrôlez, et interface en 15 langues.',
+          '**Historique, sauvegarde et synchronisation.** Historique local avec recherche, dossiers, épinglage et tags, archive de sauvegarde, synchronisation facultative chiffrée de bout en bout vers un bucket S3 que vous contrôlez et interface en au moins 15 langues.',
+          '**Recherche web.** Désactivée par défaut ; elle utilise SearXNG, Brave Search ou Tavily, lit les premières pages et fournit au modèle des résultats avec leurs sources (ajoutée dans la version 1.11).',
+          '**Bibliothèque et mémoire.** Importez des fichiers texte, Markdown, code et PDF que les chats peuvent interroger sur le téléphone, et conservez des souvenirs d\'un chat à l\'autre (ajouté dans la version 1.12.0).',
+          '**Gestionnaire de modèles.** Recherche sur Hugging Face, ajout d\'un modèle par URL ou import de fichiers GGUF et LiteRT, avec des téléchargements en arrière-plan que l\'on peut mettre en pause (ajouté dans la version 1.11).',
+          '**API locale et images.** Sur Android, l\'application peut servir un modèle chargé à d\'autres applications via un point de terminaison compatible OpenAI ; les réponses peuvent aussi inclure des images produites par votre propre serveur Stable Diffusion.',
         ],
       },
       privacy: {
@@ -1355,6 +1452,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Les déclarations de confidentialité concordent entre les sources : la politique indique que LocalMind n\'utilise ni outil d\'analyse ni outil de suivi et n\'a pas de serveur central, la section « Sécurité des données » de Google Play déclare « Aucune donnée collectée » et « Aucune donnée partagée avec des tiers », et l\'étiquette de confidentialité de l\'App Store indique « Données non collectées ».** La [politique de confidentialité](https://momin.pro/privacy-policy-localmind) précise que les conversations, les réglages et les personas restent sur l\'appareil.',
           'Les requêtes partent directement vers le serveur ou le fournisseur que vous configurez : selon la politique, le trafic vers les serveurs locaux ne quitte pas votre réseau, tandis qu\'avec les fournisseurs cloud, les clés et les requêtes vont directement au fournisseur, qui les traite selon ses propres conditions.',
+          'Certaines fonctions facultatives envoient des données à l\'extérieur. Une recherche web part vers le service de recherche que vous configurez, et les fournisseurs cloud reçoivent vos messages. Le guide de l\'API locale pour Android indique que le trafic HTTP depuis d\'autres appareils n\'est pas chiffré : utilisez-la uniquement sur un réseau de confiance, sans redirection de port.',
         ],
         callouts: [
           {
@@ -1381,8 +1479,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'Avantage': 'Rythme de versions soutenu',
-            'En pratique': 'GitHub montre des versions les 9 septembre, 30 septembre et 14 octobre 2026.',
-            'Limite / réserve': 'Ce rythme fait que les descriptions des boutiques peuvent être en retard sur le README.',
+            'En pratique': 'GitHub affiche huit versions entre le 9 septembre et le 6 décembre 2026.',
+            'Limite / réserve': 'iPhone et Android peuvent être sur des versions différentes au même moment.',
           },
           {
             'Avantage': 'Prise en charge des outils MCP',
@@ -1405,10 +1503,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Ce que nous n\'avons pas pu vérifier',
         items: [
           '**Performances en pratique.** PromptQuorum n\'a pas exécuté l\'appli : vitesse, consommation de batterie et qualité des réponses ne sont pas évaluées.',
-          '**Ce que contient chaque version des boutiques.** La description Google Play présente un client qui exige Ollama, LM Studio ou une clé OpenRouter et ne mentionne aucun modèle sur l\'appareil, alors que le README et le texte de l\'App Store en parlent ; les sources n\'indiquent pas en quoi les versions Android et iPhone diffèrent.',
-          '**Quelle base de données stocke les conversations.** La politique de confidentialité cite Hive CE et le README cite ObjectBox.',
-          '**Si la politique couvre les fonctions récentes.** Elle est datée du 1er avril 2026 et ne mentionne ni les modèles sur l\'appareil, ni les outils MCP, ni la synchronisation S3.',
-          '**Pas pour les utilisateurs de bureau.** Les liens des boutiques et les versions ne proposent aucune version pour Mac, Windows ou Linux.',
+          '**Si les deux plateformes concordent.** L\'App Store en est à la 1.13.1, alors que le dernier APK sur GitHub est la 1.12.2 ; les sources ne disent pas quand Android recevra l\'écran vocal de la 1.13.',
+          '**Quelle base de données stocke les chats.** La politique de confidentialité cite Hive CE, tandis que le README et le fichier de dépendances de l\'application citent ObjectBox.',
+          '**Si la politique couvre les fonctions récentes.** Elle est datée du 1er avril 2026 et ne mentionne ni les modèles sur l\'appareil, ni les outils MCP, ni la recherche web, ni la synchronisation S3.',
+          '**Pas de version Windows ou Linux.** L\'App Store mentionne les Mac avec Apple Silicon, mais aucun téléchargement Windows ou Linux n\'est proposé.',
         ],
       },
       vsAlternatives: {
@@ -1450,11 +1548,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Existe-t-il une version de bureau ?',
-            a: 'Aucun téléchargement pour Mac, Windows ou Linux n\'est proposé. Le README mentionne une vue partagée pour les grands écrans, mais un Ollama ou un LM Studio tournant sur un ordinateur reste accessible depuis le téléphone.',
+            a: 'Il n\'existe pas de téléchargement pour Windows ou Linux. L\'App Store mentionne les Mac avec Apple Silicon (macOS 14.6 ou ultérieur), et le README cite une vue partagée pour les grands écrans. Vous pouvez aussi atteindre depuis le téléphone Ollama ou LM Studio sur un ordinateur.',
           },
           {
             q: 'Comment joindre mon serveur domestique en déplacement ?',
-            a: 'La fiche Play cite les tunnels sécurisés comme Tailscale en option ; les sources ne décrivent aucun accès distant intégré.',
+            a: 'Les sources ne décrivent aucun accès à distance intégré. Il vous faut votre propre chemin réseau sécurisé, par exemple un VPN ; n\'exposez pas sur Internet un serveur Ollama sans authentification.',
           },
           {
             q: 'Fonctionne-t-elle avec les modèles de raisonnement ?',
@@ -1462,11 +1560,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Que deviennent mes conversations si je supprime l\'appli ?',
-            a: 'Selon la politique, il n\'y a pas de serveur central : les conversations sont perdues sauf sauvegarde manuelle ; le README décrit l\'export et l\'import d\'une archive de sauvegarde.',
+            a: 'Selon la politique, il n\'y a pas de serveur central : les conversations sont perdues sauf si vous les aviez sauvegardées ou aviez activé la synchronisation S3 ; le README décrit l\'export et l\'import d\'une archive de sauvegarde.',
           },
           {
-            q: 'Où puis-je lire le code source ?',
+            q: 'Où se trouve le code source de LocalMind sur GitHub ?',
             a: 'Le code complet se trouve dans le [dépôt LocalMind](https://github.com/abdulmominsakib/localmind) sur GitHub, sous licence MIT.',
+          },
+          {
+            q: 'LocalMind fonctionne-t-elle hors ligne ?',
+            a: 'Oui, avec les modèles sur l\'appareil : selon le texte de l\'App Store, le chat sur l\'appareil fonctionne hors ligne une fois le modèle téléchargé. Les fonctions serveur, cloud et recherche web exigent un réseau.',
+          },
+          {
+            q: 'Comment connecter LocalMind à Ollama ?',
+            a: 'Sur l\'ordinateur, définissez OLLAMA_HOST=0.0.0.0. Dans LocalMind, saisissez l\'adresse IP locale de l\'ordinateur avec le port 11434, pas localhost. Gardez le serveur sur un réseau de confiance.',
+          },
+          {
+            q: 'LocalMind peut-elle lire mes documents ou chercher sur le web ?',
+            a: 'Oui, d\'après les notes de version : la 1.12.0 a ajouté une bibliothèque pour les fichiers texte, Markdown, code et PDF, et la 1.11 une recherche web facultative via SearXNG, Brave Search ou Tavily, désactivée par défaut.',
           },
         ],
       },
@@ -1474,17 +1584,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Verdict',
         content:
-          'LocalMind est un moyen gratuit et sous licence MIT de discuter depuis Android ou iPhone avec de petits modèles sur l\'appareil ou avec votre propre environnement Ollama, LM Studio ou OpenRouter, avec en plus des outils MCP, la voix et les pièces jointes ; son dépôt public permet en principe de vérifier ses déclarations de confidentialité. En revanche, c\'est un projet jeune porté par un seul développeur, sa description Google Play est en retard sur le README et sa politique de confidentialité ne mentionne pas les fonctions récentes. Elle convient à ceux qui font déjà tourner un serveur ou veulent une seule appli pour plusieurs backends ; ceux qui ne veulent que du chat hors ligne peuvent comparer [PocketPal AI](/fr/power-local-llm/pocketpal-ai-review), et les utilisateurs d\'iPhone qui n\'ont besoin que d\'une interface pour Ollama peuvent regarder [Enchanted](/fr/power-local-llm/enchanted-review).',
+          'LocalMind est un moyen gratuit et sous licence MIT de discuter depuis Android ou iPhone avec de petits modèles sur l\'appareil ou avec votre propre environnement Ollama, LM Studio ou OpenRouter, avec en plus des outils MCP, la voix, les documents et une recherche web facultative ; son dépôt public permet en principe de vérifier ses déclarations de confidentialité. En revanche, c\'est un projet jeune avec un développeur principal, les versions iPhone et Android peuvent différer et sa politique de confidentialité ne mentionne pas les fonctions récentes. Elle convient à ceux qui font déjà tourner un serveur ou veulent une seule appli pour plusieurs backends ; ceux qui ne veulent que du chat hors ligne peuvent comparer [PocketPal AI](/fr/power-local-llm/pocketpal-ai-review), et les utilisateurs d\'iPhone qui n\'ont besoin que d\'une interface pour Ollama peuvent regarder [Enchanted](/fr/power-local-llm/enchanted-review).',
       },
       sources: {
         id: 'sources',
         title: 'Sources',
         items: [
-          '[LocalMind sur Google Play](https://play.google.com/store/apps/details?id=pro.momin.localmind) — description, lien développeur, nombre de téléchargements, note, section Sécurité des données et date de mise à jour, consultés le 17 octobre 2026.',
-          '[LocalMind sur l\'App Store](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480) — description, version, date de mise à jour, prérequis et étiquette de confidentialité.',
-          '[LocalMind sur GitHub](https://github.com/abdulmominsakib/localmind) — README, licence MIT, versions et notes de version.',
+          '[LocalMind sur Google Play](https://play.google.com/store/apps/details?id=pro.momin.localmind) — description, lien développeur, nombre de téléchargements, note, section Sécurité des données et date de mise à jour, consultés le 18 décembre 2026.',
+          '[LocalMind sur l\'App Store](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480) — description, version, notes de version, configuration requise, notes des utilisateurs et étiquette de confidentialité.',
+          '[LocalMind sur GitHub](https://github.com/abdulmominsakib/localmind) — README, licence MIT, versions, notes de version et fichier de compilation.',
           '[Politique de confidentialité de LocalMind](https://momin.pro/privacy-policy-localmind) — déclarations sur le traitement et le stockage des données, en vigueur depuis le 1er avril 2026.',
           '[Abdul Momin Sakib](https://momin.pro) — portfolio du développeur qui présente LocalMind.',
+          '[Guide de l\'API locale de LocalMind](https://github.com/abdulmominsakib/localmind/blob/main/docs/local-api.md) — le serveur local sur Android et son avertissement réseau.',
+          '[FAQ d\'Ollama](https://docs.ollama.com/faq) — le réglage OLLAMA_HOST.',
+          '[Authentification Ollama](https://docs.ollama.com/api/authentication) — l\'API locale d\'Ollama n\'exige aucune authentification.',
+          '[LM Studio : Serve on Local Network](https://lmstudio.ai/docs/developer/core/server/serve-on-network) — accès réseau et conseil d\'authentification.',
         ],
       },
       relatedReading: {
@@ -1497,6 +1611,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Avis sur Private Mind](/fr/power-local-llm/private-mind-review) — une appli de chat hors ligne open source avec questions sur documents.',
           '[Les meilleures applis de LLM locaux pour Android en 2026](/fr/power-local-llm/best-local-llm-apps-android-2026) — le panorama plus large pour Android.',
           '[Les meilleures applis de LLM locaux pour iPhone en 2026](/fr/power-local-llm/best-local-llm-apps-iphone-2026) — le panorama plus large pour iPhone.',
+          '[Guide de l\'IA locale sur Android](/fr/power-local-llm/local-ai-on-android-guide) — exécuter un LLM local sur le téléphone ou s\'en servir comme client.',
+          '[Guide de l\'IA locale sur iPhone](/fr/power-local-llm/local-ai-on-iphone-guide) — les options sur iPhone, dont les applications qui se connectent à Ollama.',
         ],
       },
     },
@@ -1505,21 +1621,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-17',
-    dateModified: '2026-10-17',
-    next_refresh_due: '2027-04-17',
+    dateModified: '2026-12-18',
+    next_refresh_due: '2027-06-18',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/localmind-review-hero-ja.webp',
     title: 'LocalMindレビュー:オンデバイスと自前サーバーのモデルに使える無料チャットアプリ',
-    seoTitle: 'LocalMindレビュー:無料Android/iPhone LLMチャット',
+    seoTitle: 'LocalMindレビュー:無料Android/iPhone版',
     intro:
-      'LocalMindは、個人開発者の[Abdul Momin Sakib](https://momin.pro)氏が公開している、AndroidとiPhone向けの無料のMITライセンスのチャットアプリです。入力はスマートフォン上のモデル、またはOllama、LM Studio、OpenRouter、OpenAI互換エンドポイントなど、利用者が選んだサーバーやプロバイダーに送られます。本レビューは、2026年10月17日に確認した[Google Playの掲載情報](https://play.google.com/store/apps/details?id=pro.momin.localmind)、[App Storeの掲載情報](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480)、[プライバシーポリシー](https://momin.pro/privacy-policy-localmind)、公開[GitHubリポジトリ](https://github.com/abdulmominsakib/localmind)に基づいており、PromptQuorumは実機での検証を行っていません。',
+      'LocalMindは、個人開発者の[Abdul Momin Sakib](https://momin.pro)氏が公開している、AndroidとiPhone向けの無料のMITライセンスのチャットアプリです。入力はスマートフォン上のモデル、またはOllama、LM Studio、OpenRouter、OpenAI互換エンドポイントなど、利用者が選んだサーバーやプロバイダーに送られます。本レビューは、2026年12月18日に確認した[Google Playの掲載情報](https://play.google.com/store/apps/details?id=pro.momin.localmind)、[App Storeの掲載情報](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480)、[プライバシーポリシー](https://momin.pro/privacy-policy-localmind)、公開[GitHubリポジトリ](https://github.com/abdulmominsakib/localmind)に基づいており、PromptQuorumは実機での検証を行っていません。',
     metaDescription:
       'LocalMindレビュー:オンデバイスモデル、Ollama、LM Studio、OpenRouterに対応する無料のAndroid/iPhoneチャットアプリ(MIT)。バックエンド、プライバシー、制約。',
     twitterDescription:
       'LocalMindレビュー:端末内モデルや自前のOllama・LM Studioサーバーで使える、オープンソースのAndroid/iPhoneチャットアプリ。MCPツールと未確認点も紹介。',
     audience:
       'ローカルまたは自前ホストの言語モデル向けに、無料のオープンソースのチャットアプリを探しているAndroid・iPhoneユーザー。対応バックエンド、端末内に残るデータ、情報源で確認できなかった点を知りたい方向けです。',
-    readTime: '8分で読める',
+    readTime: '10分で読める',
     educationalLevel: 'Beginner',
     affiliateDisclosure: false,
     primaryTerm: 'LocalMind レビュー',
@@ -1535,19 +1651,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Gemma', 'Qwen', 'DeepSeek R1', 'Llama'],
     current_hardware_mentioned: ['Android', 'iPhone', 'iPad'],
     leadAnswerBlock:
-      '**LocalMind(バージョン1.9.0、2026年10月14日リリース)は、小型モデルをスマートフォン上で動かせるうえ、自分で管理するサーバーにも接続できる、無料のMITライセンスのチャットアプリです。** アカウントは不要で、接続先はOllama、LM Studio、OpenAI互換サーバー、そして自分のAPIキーを使うOpenRouterやRequestyです。ストアの説明を読む際の注意点が一つあります。Google Playの説明文は、リモート接続専用のクライアントとして紹介しています。',
+      '**LocalMindは、AndroidとiPhone向けの無料・MITライセンスのチャットアプリです。小型モデルをスマートフォン上で実行するか、Ollama、LM Studio、OpenRouter、OpenAI互換サーバーに接続できます。** iPhone版は1.13.1、GitHub上の最新のAndroidリリースは1.12.2です。',
     quickAnswerTop: {
       ja: {
         question: 'LocalMindは無料で、オープンソースで、プライバシーは守られますか?',
         answer:
-          '掲載情報とリポジトリによれば、はい。アプリは無料で広告や課金の表示はなく、コードはMITライセンスで、両ストアともデータは収集されないと表示しています。通信先は、利用者が設定したサーバーまたはプロバイダーのみです。',
+          '掲載情報とリポジトリによれば、はい。アプリは無料で広告や課金の表示はなく、コードはMITライセンスで、両ストアともデータは収集されないと表示しています。チャットのリクエストは設定したサーバーまたはプロバイダーに直接送られます。モデルのダウンロードや、ウェブ検索・MCPツール・同期などの任意機能もネットワークを使います。',
         bullets: [
           '[Google Play](https://play.google.com/store/apps/details?id=pro.momin.localmind)と[App Store](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480)で無料配布。APKとソースコードは[GitHub](https://github.com/abdulmominsakib/localmind)にあります。',
-          '対応バックエンド:端末内のGGUF/LiteRTモデル、Ollama、LM Studio、OpenRouter、Requesty、OpenAI互換サーバー。',
-          'チャット機能:推論過程の表示、音声入力と読み上げ、ファイルや写真の添付、ペルソナ、MCPツール。',
-          '2026年10月17日時点のストア指標:Google Playは10K+ダウンロード、279件のレビューで4.4つ星。米国App Storeは13件の評価で4.7つ星。GitHubスターは281。',
+          'バックエンド：端末上のGGUF・LiteRTモデル、Ollama、LM Studio、OpenRouter、Requesty、Standard Compute、OpenAI互換サーバー。',
+          'チャット機能：推論の表示、音声、ファイルと写真の添付、ドキュメントライブラリ、メモリ、ペルソナ、任意のウェブ検索、MCPツール。',
+          `ストアの数値（2026年12月18日確認）：Google Playは10K+ダウンロード、506件のレビューで星4.6、米国App Storeは27件の評価で星4.4、GitHubスターは${st.ja('localmind')}。`,
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1579,20 +1695,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: 'plain-terms',
-            text: 'ストアからインストールし、モデルを動かす場所を選べば、アカウントなしでチャットできます。入力を受け取るのは、選んだサーバーまたはプロバイダーだけです。',
+            text: 'ストアからインストールし、モデルを動かす場所を選べば、アカウントなしでチャットできます。入力は選んだサーバーまたはプロバイダーに送られ、任意のウェブ検索やMCPツールを使うとその一部が外部にも渡ります。',
           },
         ],
         items: [
-          '開発者:個人のFlutter開発者Abdul Momin Sakib氏。公開リポジトリは2026年4月の作成でコントリビューターは6人と記載されており、プロジェクトはまだ新しいものです。',
+          '開発者：個人のFlutter開発者Abdul Momin Sakib氏。公開リポジトリは2026年4月に作成され、READMEには13人の貢献者が掲載されています。若いプロジェクトです。',
           '対応プラットフォーム:AndroidとiPhone。Google PlayまたはApp Storeからインストールでき、GitHubの各リリースにもAPKが添付されています。',
-          '更新状況:GitHubのリリース1.9.0は2026年10月14日に公開され、App Storeも同じバージョンを2026年10月15日更新として掲載しており、活発にメンテナンスされているとみられます。',
+          '更新状況：ソースの最終更新は2026年12月15日。App Storeは1.13.1（2026年12月11日）、GitHubの最新リリースは1.12.2（2026年12月6日）で、Google Playにも同日の更新が表示されています。',
           'モデル:端末内の小型GGUF/LiteRTモデル、またはサーバーやプロバイダーが提供する任意のモデル。',
-          '未解決の点:ストアの説明文とREADMEでアプリの紹介内容が異なります。詳しくは下の「確認できなかった点」をご覧ください。',
+          '未解決の点：プライバシーポリシーは2026年4月付けで、新しい機能を扱っていません。後述の未確認事項を参照してください。',
         ],
         callouts: [
           {
             type: 'note',
-            text: '本レビューは、2026年10月17日に確認したGoogle PlayとApp Storeの掲載情報、プライバシーポリシー、開発者のサイト、公開GitHubリポジトリ(README、ライセンス、リリース、リリースノート)に基づいています。PromptQuorumはこのアプリのテストやベンチマークを行っていません。',
+            text: '本レビューは、2026年12月18日に確認したGoogle PlayとApp Storeの掲載情報、プライバシーポリシー、開発者のサイト、公開GitHubリポジトリ(README、ライセンス、リリース、リリースノート)に基づいています。PromptQuorumはこのアプリのテストやベンチマークを行っていません。',
           },
         ],
       },
@@ -1601,7 +1717,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'LocalMindとは?',
         content: [
           '**LocalMindは、Flutterで作られたチャットアプリで、入力をスマートフォン上のモデル、または利用者が選んだサーバーやプロバイダーに送ります。** [README](https://github.com/abdulmominsakib/localmind)によると、端末内モデルはllama.cppで動くGGUFファイルとGemmaなどのLiteRTモデルで、リモートの選択肢には[Ollama](https://ollama.com/)、[LM Studio](https://lmstudio.ai/)、[OpenRouter](https://openrouter.ai/)、[Requesty](https://www.requesty.ai/)が挙げられています。',
-          '開発者のAbdul Momin Sakib氏は、自身の[ポートフォリオサイト](https://momin.pro)でLocalMindを紹介し、両ストアに「LocalMind: Ollama & LM Studio」の名前で公開しています。LocalMindという名前の製品が他にある可能性があります。本レビューが扱うのは、Androidのパッケージ名がpro.momin.localmindのアプリのみです。',
+          '開発者のAbdul Momin Sakib氏は、自身の[ポートフォリオサイト](https://momin.pro)にLocalMindを掲載し、両ストアで「LocalMind: Ollama & LM Studio」として公開しています。Google Playの提供元名はuixxyと表示され、開発者サイトはmomin.pro、プライバシーポリシーも同じです。LocalMindという名前の製品はほかにもある可能性があります。このレビューはAndroidパッケージ名pro.momin.localmindのアプリのみを扱います。',
         ],
       },
       getIt: {
@@ -1614,11 +1730,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             'プラットフォーム': 'Android',
-            '入手先': '[Google Play](https://play.google.com/store/apps/details?id=pro.momin.localmind)(無料。必要なAndroidの最低バージョンは記載なし)',
+            '入手先': '[Google Play](https://play.google.com/store/apps/details?id=pro.momin.localmind)（無料）。ビルドファイルではAndroid 8.0以降',
           },
           {
             'プラットフォーム': 'iPhone / iPad',
-            '入手先': '[App Store](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480)(無料。iOS 17.6以降)',
+            '入手先': '[App Store](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480)（無料。iOS／iPadOS 17.6以降）',
+          },
+          {
+            'プラットフォーム': 'Mac（Appleシリコン）',
+            '入手先': '[App Store](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480)（macOS 14.6以降）',
           },
           {
             'プラットフォーム': 'Android APK',
@@ -1637,7 +1757,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '入手先': '[GitHub](https://github.com/abdulmominsakib/localmind)(MIT)',
           },
         ],
-        note: '2026年10月17日時点で確認したバージョンと更新状況:GitHubの最新リリースは1.9.0(ビルド95)で2026年10月14日に公開。App Storeは1.9.0を2026年10月15日更新として掲載。Google Playはビルド番号なしで2026年10月14日の更新を表示しています。専用の製品サイトは見つかりませんでした。Google Playの開発者リンクは上記のポートフォリオにつながり、リポジトリにもホームページの設定はありません。',
+        note: '2026年12月18日確認：App Storeは1.13.1（2026年12月11日更新）で、Apple Vision（visionOS 1.3以降）も記載しています。GitHubの最新リリースは2026年12月6日公開の1.12.2（ビルド102）で、Google Playはバージョン番号なしで2026年12月6日の更新を表示しています。Androidの最低バージョンはビルドファイル（minSdk 26）に基づきます。製品専用のウェブサイトは見つかりませんでした。Google Playの開発者リンクは上記ポートフォリオに飛び、リポジトリにホームページ欄はありません。',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -1652,7 +1772,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'モデルを動かす場所を選ぶ',
-            whyItMatters: 'オフラインで使うならモデルをスマートフォンにダウンロードします。または、OllamaやLM Studioサーバーのアドレス、もしくはOpenRouterやRequestyのAPIキーを入力します。自宅サーバーへの接続には、Wi-FiまたはTailscaleなどの安全なトンネルが使えるとPlayの掲載情報に書かれています。',
+            whyItMatters: 'オフライン利用ならモデルをスマートフォンにダウンロードし、そうでなければサーバーやAPIキーを登録します。同じネットワークのパソコンにはlocalhostではなくLAN内のIPアドレスを入力します。OllamaではOLLAMA_HOST=0.0.0.0を設定し、LM Studioでは「Serve on Local Network」をオンにします。OllamaのローカルAPIは認証が不要なので信頼できるネットワーク内に留めてください。LM Studioは認証の有効化を推奨しています。',
           },
           {
             title: 'チャット、添付、音声入力',
@@ -1660,7 +1780,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: '必要ならMCPツールを接続する',
-            whyItMatters: 'MCPサーバーは設定でグローバルまたはチャットごとにオンにできます。通常の会話だけにしたい場合はオフのままにします。',
+            whyItMatters: 'MCPサーバーは全体またはチャットごとにオンにできます。READMEはツール呼び出し対応モデルの利用を案内しています。オフのままならモデルは通常の会話に限定されます。',
           },
         ],
       },
@@ -1673,7 +1793,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'バックエンド': '端末内',
             '種別': 'オフライン',
-            '備考': 'llama.cpp(llamadart)経由のGGUFモデルとLiteRTモデル(flutter_gemma)',
+            '備考': 'llama.cppのGGUF、LiteRT、iPhoneではApple MLX、対応端末では内蔵システムモデル（Gemini NanoまたはApple Foundation Models）',
           },
           {
             'バックエンド': 'Ollama',
@@ -1686,7 +1806,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '備考': 'LM Studioのモデルカタログを含む',
           },
           {
-            'バックエンド': 'OpenRouter / Requesty',
+            'バックエンド': 'OpenRouter / Requesty / Standard Compute',
             '種別': 'クラウド',
             '備考': '自分のAPIキーが必要',
           },
@@ -1696,22 +1816,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '備考': 'llama.cppサーバー、vLLM、LocalAI、Janなど',
           },
         ],
-        note: '出典:2026年10月17日時点のREADMEの「Supported Backends」表。READMEは端末内モデルの例としてGemma、Qwen、DeepSeek R1を挙げ、App Storeの説明文はGemmaとLlamaを挙げています。完全なモデル一覧は見つかりませんでした。',
+        note: '出典：READMEの「Supported Backends」表（2026年12月18日確認）。MLXと内蔵システムモデルへの対応は1.8.2のリリースノートに、2つのシステムモデル名はアプリのソースコードに基づきます。READMEは端末上モデルの例としてGemma、Qwen、DeepSeek R1を挙げていますが、完全な一覧は見つかりませんでした。',
       },
       features: {
         id: 'key-features',
         title: '情報源で確認できる機能',
         content: [
-          '**以下の項目はすべてREADME、App Storeの説明文、または1.9.0のリリースノートに基づくもので、独自のテストは行っていません。**',
+          '**以下の各項目は、README、ストアの説明文、GitHubとApp Storeのリリースノートに基づくもので、独自の検証はしていません。**',
         ],
         items: [
           '**チャットの基本機能。** ストリーミング表示、コードのシンタックスハイライト付きMarkdown、LaTeX数式、DeepSeek R1などの推論過程を折りたためるログ、編集と再生成、別の返答の切り替え、保存済みプロンプト、フォローアップの提案。',
-          '**音声。** 音声入力と、速度調整やバックグラウンド再生に対応した読み上げ。',
-          '**添付とエクスポート。** 画像対応モデル向けの写真、文書、その他のファイルの添付と、チャットのMarkdownまたはPDFへの書き出し。',
+          '**音声。** 音声入力、音声会話、速度調整とバックグラウンド再生に対応した読み上げ。iPhone版1.13.1のノートには、端末上のKokoro音声を使うVoice画面の追加が記載されています。',
+          '**添付と書き出し。** 写真、ドキュメント、その他のファイル。画像を読めない端末上モデルでは、アプリがスマートフォン上で写真内の文字や物体を読み取ります（ML Kit）。チャットはMarkdownまたはPDFに書き出せます。',
           '**MCPツール。** ローカルまたはリモートのMCPサーバーを、グローバルとチャットごとのスイッチで管理。バージョン1.9.0で、端末内のGemmaセッションでMCPツールの並列呼び出しに対応。',
           '**ペルソナとパラメーター。** カスタムのシステムプロンプト、temperature、top_p、トークン上限、コンテキストサイズの調整、会話の途中でのモデル切り替え。',
           '**バックグラウンド生成。** 1.9.0で追加。チャットを切り替えても返答の生成が続きます。',
-          '**履歴、バックアップ、同期。** フォルダ分けやピン留めに対応した検索可能なローカル履歴、バックアップアーカイブ、自分で管理するS3バケットへの任意のエンドツーエンド暗号化同期、15言語のインターフェース。',
+          '**履歴・バックアップ・同期。** フォルダ、ピン留め、タグ付きの検索可能なローカル履歴、バックアップアーカイブ、自分で管理するS3バケットへの任意のエンドツーエンド暗号化同期、15以上の言語のUI。',
+          '**ウェブ検索。** 初期状態はオフ。SearXNG、Brave Search、Tavilyのいずれかを使い、上位ページを読んで出典付きの結果をモデルに渡します（バージョン1.11で追加）。',
+          '**ライブラリとメモリ。** テキスト、Markdown、コード、PDFを取り込むとチャットがスマートフォン上で検索でき、チャットをまたぐ記憶も保持できます（1.12.0で追加）。',
+          '**モデル管理。** Hugging Faceの検索、URLからの追加、GGUFやLiteRTファイルの取り込みに対応し、バックグラウンドのダウンロードは一時停止できます（1.11で追加）。',
+          '**ローカルAPIと画像。** Androidでは、読み込んだモデルをOpenAI互換エンドポイント経由で他のアプリに提供できます。自分のStable Diffusionサーバーが描いた画像を返信に含めることもできます。',
         ],
       },
       privacy: {
@@ -1720,6 +1844,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**プライバシーに関する記載は情報源の間で一致しています。ポリシーは、LocalMindが分析・追跡ツールを使わず中央サーバーも持たないとしており、Google Playの「データセーフティ」は「収集されるデータなし」「第三者と共有されるデータなし」、App Storeのプライバシーラベルは「データ非収集」と表示しています。** [プライバシーポリシー](https://momin.pro/privacy-policy-localmind)は、会話、設定、ペルソナが端末内にのみ保存されると述べています。',
           'リクエストは、利用者が設定したサーバーまたはプロバイダーに直接送られます。ポリシーによれば、ローカルサーバーへの通信はネットワークの外に出ず、クラウドプロバイダーの場合はキーとリクエストがプロバイダーに直接送られ、プロバイダー側の規約に従って処理されます。',
+          '任意機能の中にはデータを外部に送るものがあります。ウェブ検索は設定した検索サービスに、クラウド提供元にはメッセージが送られます。Android向けローカルAPIガイドによると、他の端末からのHTTP通信は暗号化されません。信頼できるネットワークでのみ使い、ポート転送は避けてください。',
         ],
         callouts: [
           {
@@ -1746,8 +1871,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '利点': 'リリースの頻度が高い',
-            '実際の使用での意味': 'GitHubには2026年9月9日、9月30日、10月14日のリリースが並んでいます。',
-            '制約・注意点': '変化が速いため、ストアの説明文がREADMEより遅れることがあります。',
+            '実際の使用での意味': 'GitHubには2026年9月9日から12月6日までに8件のリリースがあります。',
+            '制約・注意点': 'iPhone版とAndroid版のバージョンが同時期に異なることがあります。',
           },
           {
             '利点': 'MCPツールに対応',
@@ -1770,10 +1895,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '確認できなかった点',
         items: [
           '**実際の性能。** PromptQuorumはアプリを実行していないため、速度、バッテリー消費、回答品質は評価していません。',
-          '**各ストア版の内容。** Google Playの説明文は、OllamaやLM Studio、OpenRouterのキーが必要なクライアントとして紹介し、端末内モデルには触れていませんが、READMEとApp Storeの説明文は端末内モデルを説明しています。AndroidとiPhoneでビルドがどう違うかは、情報源に記載がありません。',
-          '**チャットを保存するデータベース。** プライバシーポリシーはHive CE、READMEはObjectBoxと記載しています。',
-          '**ポリシーが新しい機能を対象にしているか。** ポリシーの日付は2026年4月1日で、端末内モデル、MCPツール、S3同期には触れていません。',
-          '**デスクトップ利用者には不向きです。** ストアのリンクとリリースには、Mac、Windows、Linux向けのビルドがありません。',
+          '**両プラットフォームが同じかどうか。** App Storeは1.13.1、GitHubの最新APKは1.12.2です。Androidに1.13のVoice画面がいつ届くかは情報源に記載がありません。',
+          '**チャットを保存するデータベース。** プライバシーポリシーはHive CE、READMEとアプリの依存関係ファイルはObjectBoxを挙げています。',
+          '**ポリシーが新機能を対象としているか。** 2026年4月1日付けで、端末上モデル、MCPツール、ウェブ検索、S3同期の記載はありません。',
+          '**WindowsとLinux版はありません。** App StoreはAppleシリコン搭載Macを記載していますが、Windows・Linux向けのダウンロードは提供されていません。',
         ],
       },
       vsAlternatives: {
@@ -1815,11 +1940,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'デスクトップ版はありますか?',
-            a: 'Mac、Windows、Linux向けのダウンロードは提供されていません。READMEは大画面向けの分割表示を挙げていますが、デスクトップで動くOllamaやLM Studioにはスマートフォンから接続できます。',
+            a: 'WindowsとLinux向けのダウンロードはありません。App StoreはAppleシリコン搭載Mac（macOS 14.6以降）を記載し、READMEは大画面向けの分割表示を挙げています。パソコン上のOllamaやLM Studioにはスマートフォンから接続することもできます。',
           },
           {
             q: '外出先から自宅のサーバーに接続するには?',
-            a: 'Playの掲載情報は、Tailscaleなどの安全なトンネルを選択肢として挙げています。アプリ内蔵のリモートアクセス機能については、情報源に記載がありません。',
+            a: '情報源には組み込みのリモートアクセス機能の説明はありません。VPNなど自前の安全な経路が必要です。認証のないOllamaサーバーをインターネットに公開しないでください。',
           },
           {
             q: '推論モデルでも使えますか?',
@@ -1827,11 +1952,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'アプリを削除するとチャットはどうなりますか?',
-            a: 'ポリシーによれば中央サーバーはないため、手動でバックアップしていない限り会話は失われます。READMEには、バックアップアーカイブの書き出しと読み込みが記載されています。',
+            a: 'ポリシーによれば中央サーバーはないため、バックアップしたかS3同期を有効にしていた場合を除き、会話は失われます。READMEには、バックアップアーカイブの書き出しと読み込みが記載されています。',
           },
           {
-            q: 'ソースコードはどこで読めますか?',
+            q: 'LocalMindのソースコードはGitHubのどこにありますか？',
             a: '全コードはGitHubの[LocalMindリポジトリ](https://github.com/abdulmominsakib/localmind)にMITライセンスで公開されています。',
+          },
+          {
+            q: 'LocalMindはオフラインで使えますか？',
+            a: '端末上モデルなら可能です。App Storeの説明では、モデルをダウンロードした後は端末上チャットがオフラインで動作します。サーバー、クラウド、ウェブ検索の機能にはネットワークが必要です。',
+          },
+          {
+            q: 'LocalMindをOllamaに接続するには？',
+            a: 'パソコン側でOLLAMA_HOST=0.0.0.0を設定します。LocalMindにはlocalhostではなく、パソコンのLAN内IPアドレスとポート11434を入力します。サーバーは信頼できるネットワーク内に置いてください。',
+          },
+          {
+            q: 'LocalMindはドキュメントの読み込みやウェブ検索ができますか？',
+            a: 'リリースノートによると可能です。1.12.0でテキスト、Markdown、コード、PDF向けのライブラリが、1.11でSearXNG、Brave Search、Tavilyによる任意のウェブ検索が追加されました。検索は初期状態でオフです。',
           },
         ],
       },
@@ -1839,17 +1976,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '結論',
         content:
-          'LocalMindは、AndroidやiPhoneから、端末内の小型モデルや自分のOllama、LM Studio、OpenRouter環境とチャットできる、無料のMITライセンスのアプリです。MCPツール、音声、添付ファイルにも対応し、公開リポジトリがあるため、プライバシーに関する記載は原理的に検証できます。一方で、開発者1人の新しいプロジェクトであり、Google Playの説明文はREADMEより遅れていて、プライバシーポリシーは新しい機能に触れていません。すでにサーバーを運用している人や、複数のバックエンドを1つのアプリで使いたい人に向いています。オフラインのチャットだけが目的なら[PocketPal AI](/ja/power-local-llm/pocketpal-ai-review)、iPhoneでOllama用の画面だけが必要なら[Enchanted](/ja/power-local-llm/enchanted-review)も比較してください。',
+          'LocalMindは、AndroidやiPhoneから、端末内の小型モデルや自分のOllama、LM Studio、OpenRouter環境とチャットできる、無料のMITライセンスのアプリです。MCPツール、音声、ドキュメント、任意のウェブ検索にも対応し、公開リポジトリがあるため、プライバシーに関する記載は原理的に検証できます。一方で、中心となる開発者が1人の新しいプロジェクトであり、iPhone版とAndroid版のバージョンが異なることがあり、プライバシーポリシーは新しい機能に触れていません。すでにサーバーを運用している人や、複数のバックエンドを1つのアプリで使いたい人に向いています。オフラインのチャットだけが目的なら[PocketPal AI](/ja/power-local-llm/pocketpal-ai-review)、iPhoneでOllama用の画面だけが必要なら[Enchanted](/ja/power-local-llm/enchanted-review)も比較してください。',
       },
       sources: {
         id: 'sources',
         title: '出典',
         items: [
-          '[Google PlayのLocalMind](https://play.google.com/store/apps/details?id=pro.momin.localmind) — 説明文、開発者リンク、ダウンロード数、評価、データセーフティ、更新日。2026年10月17日確認。',
-          '[App StoreのLocalMind](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480) — 説明文、バージョン、更新日、動作要件、プライバシーラベル。',
-          '[GitHubのLocalMind](https://github.com/abdulmominsakib/localmind) — README、MITライセンス、リリース、リリースノート。',
+          '[Google PlayのLocalMind](https://play.google.com/store/apps/details?id=pro.momin.localmind) — 説明文、開発者リンク、ダウンロード数、評価、データセーフティ、更新日。2026年12月18日確認。',
+          '[App StoreのLocalMind](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480) — 説明、バージョン、リリースノート、動作要件、評価、プライバシーラベル。',
+          '[GitHubのLocalMind](https://github.com/abdulmominsakib/localmind) — README、MITライセンス、リリース、リリースノート、ビルドファイル。',
           '[LocalMindのプライバシーポリシー](https://momin.pro/privacy-policy-localmind) — データの取り扱いと保存に関する記載。2026年4月1日施行。',
           '[Abdul Momin Sakib](https://momin.pro) — LocalMindを掲載している開発者のポートフォリオ。',
+          '[LocalMindのローカルAPIガイド](https://github.com/abdulmominsakib/localmind/blob/main/docs/local-api.md) — Androidのローカルサーバーとネットワークの注意点。',
+          '[Ollama FAQ](https://docs.ollama.com/faq) — OLLAMA_HOSTの設定。',
+          '[Ollamaの認証](https://docs.ollama.com/api/authentication) — OllamaのローカルAPIは認証不要。',
+          '[LM Studio：Serve on Local Network](https://lmstudio.ai/docs/developer/core/server/serve-on-network) — ネットワークアクセスと認証の推奨。',
         ],
       },
       relatedReading: {
@@ -1862,6 +2003,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Private Mindレビュー](/ja/power-local-llm/private-mind-review) — 文書Q&Aを備えたオープンソースのオフラインチャットアプリ。',
           '[2026年版 Android向けローカルLLMアプリ ベスト](/ja/power-local-llm/best-local-llm-apps-android-2026) — Android向けのより広い比較記事。',
           '[2026年版 iPhone向けローカルLLMアプリ ベスト](/ja/power-local-llm/best-local-llm-apps-iphone-2026) — iPhone向けのより広い比較記事。',
+          '[AndroidのローカルAIガイド](/ja/power-local-llm/local-ai-on-android-guide) — スマートフォンでローカルLLMを動かす方法と、クライアントとしての使い方。',
+          '[iPhoneのローカルAIガイド](/ja/power-local-llm/local-ai-on-iphone-guide) — Ollamaに接続するアプリを含むiPhoneの選択肢。',
         ],
       },
     },
@@ -1870,21 +2013,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-17',
-    dateModified: '2026-10-17',
-    next_refresh_due: '2027-04-17',
+    dateModified: '2026-12-18',
+    next_refresh_due: '2027-06-18',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/localmind-review-hero-pt.webp',
     title: 'Análise do LocalMind: app de chat gratuito para modelos locais e auto-hospedados',
     seoTitle: 'Análise do LocalMind: chat com IA para Android e iPhone',
     intro:
-      'O LocalMind é um app de chat gratuito, com licença MIT, para Android e iPhone, do desenvolvedor independente [Abdul Momin Sakib](https://momin.pro). Ele envia suas mensagens para um modelo no celular ou para um servidor ou provedor que você escolher: Ollama, LM Studio, OpenRouter ou qualquer endpoint compatível com OpenAI. Esta análise se baseia na [ficha do Google Play](https://play.google.com/store/apps/details?id=pro.momin.localmind), na [ficha da App Store](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480), na [política de privacidade](https://momin.pro/privacy-policy-localmind) e no [repositório público do GitHub](https://github.com/abdulmominsakib/localmind), consultados em 17 de outubro de 2026; a PromptQuorum não testou o app na prática.',
+      'O LocalMind é um app de chat gratuito, com licença MIT, para Android e iPhone, do desenvolvedor independente [Abdul Momin Sakib](https://momin.pro). Ele envia suas mensagens para um modelo no celular ou para um servidor ou provedor que você escolher: Ollama, LM Studio, OpenRouter ou qualquer endpoint compatível com OpenAI. Esta análise se baseia na [ficha do Google Play](https://play.google.com/store/apps/details?id=pro.momin.localmind), na [ficha da App Store](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480), na [política de privacidade](https://momin.pro/privacy-policy-localmind) e no [repositório público do GitHub](https://github.com/abdulmominsakib/localmind), consultados em 18 de dezembro de 2026; a PromptQuorum não testou o app na prática.',
     metaDescription:
       'Análise do LocalMind: app de chat gratuito (MIT) para Android e iPhone com modelos no dispositivo, Ollama, LM Studio e OpenRouter. Privacidade e limites.',
     twitterDescription:
       'Análise do LocalMind: um app de chat de código aberto para Android e iPhone com modelos no dispositivo ou seu próprio servidor Ollama ou LM Studio, mais ferramentas MCP e dúvidas em aberto.',
     audience:
       'Usuários de Android e iPhone que querem um app de chat gratuito e de código aberto para modelos de linguagem locais ou auto-hospedados, e que precisam saber quais backends ele aceita, o que fica no dispositivo e o que as fontes não confirmam.',
-    readTime: '8 min de leitura',
+    readTime: '10 min de leitura',
     educationalLevel: 'Beginner',
     affiliateDisclosure: false,
     primaryTerm: 'análise do LocalMind',
@@ -1900,19 +2043,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Gemma', 'Qwen', 'DeepSeek R1', 'Llama'],
     current_hardware_mentioned: ['Android', 'iPhone', 'iPad'],
     leadAnswerBlock:
-      '**O LocalMind (versão 1.9.0, lançada em 14 de outubro de 2026) é um app de chat gratuito, com licença MIT, que pode executar modelos pequenos no celular e também se conectar a um servidor que você controla.** Ele não exige conta; as conexões disponíveis são Ollama, LM Studio, qualquer servidor compatível com OpenAI e OpenRouter ou Requesty com sua própria chave de API. Uma ressalva influencia a leitura das páginas das lojas: a descrição do Google Play o apresenta apenas como cliente remoto.',
+      '**O LocalMind é um app de chat gratuito, com licença MIT, para Android e iPhone que executa modelos pequenos no celular ou se conecta a Ollama, LM Studio, OpenRouter ou qualquer servidor compatível com OpenAI.** Versão para iPhone: 1.13.1; para Android no GitHub: 1.12.2.',
     quickAnswerTop: {
       pt: {
         question: 'O LocalMind é gratuito, de código aberto e privado?',
         answer:
-          'Segundo as fichas e o repositório, sim: o app é gratuito, sem anúncios nem compras exibidos, o código tem licença MIT e as duas lojas declaram que nenhum dado é coletado. O tráfego de rede vai apenas para o servidor ou provedor que você configurar.',
+          'Segundo as fichas e o repositório, sim: o app é gratuito, sem anúncios nem compras exibidos, o código tem licença MIT e as duas lojas declaram que nenhum dado é coletado. As solicitações do chat vão diretamente para o servidor ou provedor que você configurar; downloads de modelos e recursos opcionais, como busca na web, ferramentas MCP ou sincronização, também usam a rede.',
         bullets: [
           'Gratuito no [Google Play](https://play.google.com/store/apps/details?id=pro.momin.localmind) e na [App Store](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480); APK e código-fonte no [GitHub](https://github.com/abdulmominsakib/localmind).',
-          'Backends: modelos GGUF e LiteRT no dispositivo, Ollama, LM Studio, OpenRouter, Requesty e servidores compatíveis com OpenAI.',
-          'Extras do chat: exibição do raciocínio, ditado e leitura em voz alta, anexos de arquivos e fotos, personas e ferramentas MCP.',
-          'Sinais das lojas em 17 de outubro de 2026: mais de 10K downloads no Google Play com 4.4 estrelas em 279 avaliações, 4.7 estrelas em 13 notas na App Store dos EUA e 281 estrelas no GitHub.',
+          'Backends: modelos GGUF e LiteRT no dispositivo, Ollama, LM Studio, OpenRouter, Requesty, Standard Compute e servidores compatíveis com OpenAI.',
+          'Extras do chat: exibição do raciocínio, voz, anexos de arquivos e fotos, biblioteca de documentos, memória, personas, busca na web opcional e ferramentas MCP.',
+          `Sinais das lojas, consultados em 18 de dezembro de 2026: mais de 10K downloads no Google Play com 4,6 estrelas em 506 avaliações, 4,4 estrelas em 27 classificações na App Store dos EUA e ${st.pt('localmind')} estrelas no GitHub.`,
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1944,20 +2087,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: 'plain-terms',
-            text: 'Você instala pela loja, escolhe onde o modelo roda e conversa sem criar conta; só o servidor ou provedor escolhido recebe suas mensagens.',
+            text: 'Você instala pela loja, escolhe onde o modelo roda e conversa sem criar conta; suas mensagens vão para o servidor ou provedor escolhido, e a busca na web ou as ferramentas MCP opcionais repassam partes delas.',
           },
         ],
         items: [
-          'Desenvolvedor: Abdul Momin Sakib, desenvolvedor Flutter independente; o repositório público é de abril de 2026 e cita seis colaboradores, então o projeto é jovem.',
+          'Desenvolvedor: Abdul Momin Sakib, desenvolvedor independente de Flutter; o repositório público é de abril de 2026 e o README credita 13 colaboradores, ou seja, o projeto é jovem.',
           'Plataformas: Android e iPhone, com instalação pelo Google Play ou pela App Store; cada versão no GitHub também traz um APK anexado.',
-          'Atualidade: a versão 1.9.0 no GitHub saiu em 14 de outubro de 2026 e a App Store mostra a mesma versão atualizada em 15 de outubro de 2026, o que indica manutenção ativa.',
+          'Atualidade: última atualização do código em 15 de dezembro de 2026. A App Store mostra a 1.13.1 (11 de dezembro de 2026); o lançamento mais recente no GitHub é o 1.12.2 (6 de dezembro de 2026), e o Google Play mostra uma atualização no mesmo dia.',
           'Modelos: modelos GGUF e LiteRT pequenos no dispositivo, ou qualquer modelo que seu servidor ou provedor ofereça.',
-          'Dúvida em aberto: as páginas das lojas e o README descrevem o app de formas diferentes; veja a lista de pontos não verificados mais abaixo.',
+          'Questão em aberto: a política de privacidade é de abril de 2026 e não cobre os recursos mais novos; veja a lista de pontos não verificados abaixo.',
         ],
         callouts: [
           {
             type: 'note',
-            text: 'Esta análise se baseia nas fichas do Google Play e da App Store, na política de privacidade, no site do desenvolvedor e no repositório público do GitHub (README, licença, versões e notas de versão), consultados em 17 de outubro de 2026. A PromptQuorum não testou nem mediu o desempenho do app.',
+            text: 'Esta análise se baseia nas fichas do Google Play e da App Store, na política de privacidade, no site do desenvolvedor e no repositório público do GitHub (README, licença, versões e notas de versão), consultados em 18 de dezembro de 2026. A PromptQuorum não testou nem mediu o desempenho do app.',
           },
         ],
       },
@@ -1966,7 +2109,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'O que é o LocalMind?',
         content: [
           '**O LocalMind é um app de chat feito com Flutter que envia suas mensagens para um modelo no celular ou para um servidor ou provedor que você escolher.** Segundo o [README](https://github.com/abdulmominsakib/localmind), os modelos no dispositivo são arquivos GGUF executados via llama.cpp e modelos LiteRT como o Gemma, enquanto as opções remotas incluem [Ollama](https://ollama.com/), [LM Studio](https://lmstudio.ai/), [OpenRouter](https://openrouter.ai/) e [Requesty](https://www.requesty.ai/).',
-          'O desenvolvedor, Abdul Momin Sakib, lista o LocalMind em seu [site de portfólio](https://momin.pro) e o publica nas duas lojas como "LocalMind: Ollama & LM Studio". Outros produtos podem ter o mesmo nome LocalMind; esta análise cobre apenas o app com o nome de pacote Android pro.momin.localmind.',
+          'O desenvolvedor, Abdul Momin Sakib, lista o LocalMind em seu [site de portfólio](https://momin.pro) e o publica nas duas lojas como "LocalMind: Ollama & LM Studio". O Google Play mostra o nome de editor uixxy, com momin.pro como site do desenvolvedor e a mesma política de privacidade. Outros produtos podem usar o nome LocalMind; esta análise trata apenas do app com o nome de pacote Android pro.momin.localmind.',
         ],
       },
       getIt: {
@@ -1979,11 +2122,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             'Plataforma': 'Android',
-            'Onde obter': '[Google Play](https://play.google.com/store/apps/details?id=pro.momin.localmind) (grátis; versão mínima do Android não informada)',
+            'Onde obter': '[Google Play](https://play.google.com/store/apps/details?id=pro.momin.localmind) (grátis); Android 8.0 ou superior segundo o arquivo de build',
           },
           {
             'Plataforma': 'iPhone / iPad',
-            'Onde obter': '[App Store](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480) (grátis; iOS 17.6 ou posterior)',
+            'Onde obter': '[App Store](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480) (grátis; iOS ou iPadOS 17.6 ou superior)',
+          },
+          {
+            'Plataforma': 'Mac (Apple Silicon)',
+            'Onde obter': '[App Store](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480) (macOS 14.6 ou superior)',
           },
           {
             'Plataforma': 'APK para Android',
@@ -2002,7 +2149,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Onde obter': '[GitHub](https://github.com/abdulmominsakib/localmind) (MIT)',
           },
         ],
-        note: 'Versão e atualidade verificadas em 17 de outubro de 2026: a versão mais recente no GitHub é a 1.9.0 (build 95), publicada em 14 de outubro de 2026; a App Store mostra a 1.9.0 atualizada em 15 de outubro de 2026; o Google Play indica uma atualização em 14 de outubro de 2026 sem número de build. Não foi encontrado um site próprio do produto: o link do desenvolvedor no Google Play leva ao portfólio acima e o repositório não tem campo de página inicial.',
+        note: 'Verificado em 18 de dezembro de 2026: a App Store mostra a 1.13.1, atualizada em 11 de dezembro de 2026, e também lista o Apple Vision (visionOS 1.3 ou superior); o lançamento mais recente no GitHub é o 1.12.2 (build 102), publicado em 6 de dezembro de 2026; o Google Play mostra uma atualização em 6 de dezembro de 2026 sem número de versão. A versão mínima do Android vem do arquivo de build (minSdk 26). Não foi encontrado um site próprio do produto: o link do desenvolvedor no Google Play leva ao portfólio acima e o repositório não tem campo de página inicial.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -2017,7 +2164,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Escolha onde o modelo roda',
-            whyItMatters: 'Baixe um modelo para o celular para usar offline, ou informe o endereço do seu servidor Ollama ou LM Studio, ou uma chave de API do OpenRouter ou Requesty. A ficha do Play sugere Wi-Fi ou um túnel seguro como o Tailscale para chegar a um servidor doméstico.',
+            whyItMatters: 'Baixe um modelo no celular para usar offline, ou adicione seu servidor ou chave de API. Para um computador na sua rede, informe o endereço IP local dele, não localhost: no Ollama, defina OLLAMA_HOST=0.0.0.0; no LM Studio, ative "Serve on Local Network". A API local do Ollama não exige autenticação, então mantenha-a em uma rede confiável; o LM Studio recomenda ativar a autenticação.',
           },
           {
             title: 'Converse, anexe ou dite',
@@ -2025,7 +2172,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Conecte ferramentas MCP (opcional)',
-            whyItMatters: 'Os servidores MCP podem ser ativados de forma global ou por chat nas configurações. Deixe-os desativados para que o modelo fique só na conversa.',
+            whyItMatters: 'Os servidores MCP podem ser ativados globalmente ou por chat; o README orienta usar um modelo com suporte a chamadas de ferramentas. Deixe-os desligados para o modelo ficar só na conversa.',
           },
         ],
       },
@@ -2038,7 +2185,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'Backend': 'No dispositivo',
             'Tipo': 'Offline',
-            'Observações': 'Modelos GGUF via llama.cpp (llamadart) e modelos LiteRT (flutter_gemma)',
+            'Observações': 'GGUF via llama.cpp, modelos LiteRT, Apple MLX no iPhone e, em celulares compatíveis, o modelo de sistema integrado (Gemini Nano ou Apple Foundation Models)',
           },
           {
             'Backend': 'Ollama',
@@ -2051,7 +2198,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Observações': 'Inclui o catálogo de modelos do LM Studio',
           },
           {
-            'Backend': 'OpenRouter / Requesty',
+            'Backend': 'OpenRouter / Requesty / Standard Compute',
             'Tipo': 'Nuvem',
             'Observações': 'Exige sua própria chave de API',
           },
@@ -2061,22 +2208,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Observações': 'Servidor llama.cpp, vLLM, LocalAI, Jan e similares',
           },
         ],
-        note: 'Fonte: a tabela "Supported Backends" do README em 17 de outubro de 2026. O README cita Gemma, Qwen e DeepSeek R1 como exemplos de modelos no dispositivo e o texto da App Store cita Gemma e Llama; não foi encontrada uma lista completa de modelos.',
+        note: 'Fonte: a tabela "Supported Backends" do README, consultada em 18 de dezembro de 2026; o MLX e o suporte ao modelo de sistema integrado vêm das notas da versão 1.8.2, e os nomes dos dois modelos de sistema, do código-fonte do app. O README cita Gemma, Qwen e DeepSeek R1 como exemplos de modelos no dispositivo; não foi encontrada uma lista completa.',
       },
       features: {
         id: 'key-features',
         title: 'Recursos confirmados pelas fontes',
         content: [
-          '**Cada item abaixo vem do README, do texto da App Store ou das notas da versão 1.9.0; nenhum foi testado de forma independente.**',
+          '**Cada item abaixo vem do README, dos textos das lojas ou das notas de versão do GitHub e da App Store; nenhum foi testado de forma independente.**',
         ],
         items: [
           '**Básico do chat.** Respostas em streaming, markdown com código realçado, fórmulas LaTeX, registros de raciocínio recolhíveis para modelos como o DeepSeek R1, editar e regenerar, respostas alternativas, prompts salvos e sugestões de continuação.',
-          '**Voz.** Ditado por voz e leitura das respostas em voz alta, com velocidade ajustável e reprodução em segundo plano.',
-          '**Anexos e exportação.** Fotos, documentos e outros arquivos para modelos com visão, e exportação de chats para Markdown ou PDF.',
+          '**Voz.** Ditado, conversas por voz e leitura em voz alta com velocidade ajustável e reprodução em segundo plano. As notas da 1.13.1 para iPhone incluem uma tela de voz com vozes Kokoro no dispositivo.',
+          '**Anexos e exportação.** Fotos, documentos e outros arquivos; com modelos no dispositivo que não enxergam imagens, o app lê no próprio celular o texto e os objetos da foto (ML Kit). Os chats podem ser exportados em Markdown ou PDF.',
           '**Ferramentas MCP.** Servidores MCP locais ou remotos com chaves globais e por chat; a versão 1.9.0 adicionou chamadas paralelas de ferramentas MCP em sessões do Gemma no dispositivo.',
           '**Personas e parâmetros.** Prompts de sistema personalizados, temperature, top_p, limite de tokens e tamanho de contexto ajustáveis, e troca de modelo no meio da conversa.',
           '**Geração em segundo plano.** Novidade da 1.9.0: as respostas continuam chegando quando você troca de chat.',
-          '**Histórico, backup e sincronização.** Histórico local com busca, pastas e fixação, um arquivo de backup, sincronização opcional com criptografia de ponta a ponta para um bucket S3 que você controla e interface em 15 idiomas.',
+          '**Histórico, backup e sincronização.** Histórico local com busca, pastas, fixação e tags, um arquivo de backup, sincronização opcional com criptografia de ponta a ponta para um bucket S3 que você controla e interface em pelo menos 15 idiomas.',
+          '**Busca na web.** Desativada por padrão; usa SearXNG, Brave Search ou Tavily, lê as primeiras páginas e entrega ao modelo resultados com citações (adicionada na versão 1.11).',
+          '**Biblioteca e memória.** Importe arquivos de texto, Markdown, código e PDF que os chats podem pesquisar no celular e mantenha memórias entre os chats (adicionado na versão 1.12.0).',
+          '**Gerenciador de modelos.** Pesquise no Hugging Face, adicione um modelo por URL ou importe arquivos GGUF e LiteRT, com downloads em segundo plano que podem ser pausados (adicionado na versão 1.11).',
+          '**API local e imagens.** No Android, o app pode disponibilizar um modelo carregado a outros apps por um endpoint compatível com OpenAI; as respostas também podem incluir imagens geradas pelo seu próprio servidor Stable Diffusion.',
         ],
       },
       privacy: {
@@ -2085,6 +2236,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**As declarações de privacidade coincidem entre as fontes: a política diz que o LocalMind não usa ferramentas de análise nem de rastreamento e não tem servidor central, a seção "Segurança dos dados" do Google Play declara "Nenhum dado coletado" e "Nenhum dado compartilhado com terceiros", e o rótulo de privacidade da App Store diz "Dados não coletados".** A [política de privacidade](https://momin.pro/privacy-policy-localmind) afirma que conversas, configurações e personas ficam no dispositivo.',
           'As solicitações vão diretamente para o servidor ou provedor que você configurar: segundo a política, o tráfego para servidores locais não sai da sua rede, enquanto, com provedores na nuvem, chaves e solicitações vão direto ao provedor, que as trata conforme os próprios termos.',
+          'Alguns recursos opcionais enviam dados para fora. Uma busca na web vai para o serviço de busca que você configurar, e os provedores de nuvem recebem suas mensagens. O guia da API local para Android informa que o tráfego HTTP de outros dispositivos não é criptografado: use-a somente em uma rede confiável e sem redirecionamento de portas.',
         ],
         callouts: [
           {
@@ -2111,8 +2263,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'Benefício': 'Ritmo rápido de versões',
-            'Na prática': 'O GitHub mostra versões em 9 de setembro, 30 de setembro e 14 de outubro de 2026.',
-            'Limitação / ressalva': 'A mudança rápida faz com que as descrições das lojas possam ficar atrás do README.',
+            'Na prática': 'O GitHub mostra oito lançamentos entre 9 de setembro e 6 de dezembro de 2026.',
+            'Limitação / ressalva': 'iPhone e Android podem estar em versões diferentes ao mesmo tempo.',
           },
           {
             'Benefício': 'Suporte a ferramentas MCP',
@@ -2135,10 +2287,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'O que não conseguimos verificar',
         items: [
           '**Desempenho na prática.** A PromptQuorum não executou o app, então velocidade, consumo de bateria e qualidade das respostas não foram avaliados.',
-          '**O que cada versão das lojas contém.** A descrição do Google Play apresenta um cliente que precisa de Ollama, LM Studio ou uma chave do OpenRouter e não menciona modelos no dispositivo, enquanto o README e o texto da App Store os descrevem; as fontes não dizem em que as versões de Android e iPhone diferem.',
-          '**Qual banco de dados guarda os chats.** A política de privacidade cita o Hive CE e o README cita o ObjectBox.',
-          '**Se a política cobre os recursos mais novos.** Ela é datada de 1º de abril de 2026 e não menciona modelos no dispositivo, ferramentas MCP nem sincronização S3.',
-          '**Não é para quem usa desktop.** Os links das lojas e as versões não oferecem build para Mac, Windows ou Linux.',
+          '**Se as duas plataformas são iguais.** A App Store está na 1.13.1, enquanto o APK mais recente no GitHub é o 1.12.2; as fontes não dizem quando o Android receberá a tela de voz da 1.13.',
+          '**Qual banco de dados guarda os chats.** A política de privacidade cita o Hive CE, enquanto o README e o arquivo de dependências do app citam o ObjectBox.',
+          '**Se a política cobre os recursos novos.** Ela é datada de 1º de abril de 2026 e não menciona modelos no dispositivo, ferramentas MCP, busca na web nem sincronização S3.',
+          '**Sem versão para Windows ou Linux.** A App Store lista Macs com Apple Silicon, mas não há download para Windows ou Linux.',
         ],
       },
       vsAlternatives: {
@@ -2180,11 +2332,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Existe versão para desktop?',
-            a: 'Não é oferecido download para Mac, Windows ou Linux. O README cita uma visualização dividida para telas grandes, mas o Ollama ou o LM Studio rodando em um computador ainda pode ser acessado pelo celular.',
+            a: 'Não há download para Windows ou Linux. A App Store lista Macs com Apple Silicon (macOS 14.6 ou superior) e o README cita uma visualização dividida para telas grandes. Você também pode acessar pelo celular o Ollama ou o LM Studio em um computador.',
           },
           {
             q: 'Como acesso meu servidor doméstico quando estou fora?',
-            a: 'A ficha do Play cita túneis seguros como o Tailscale como opção; as fontes não descrevem nenhum acesso remoto integrado.',
+            a: 'As fontes não descrevem acesso remoto integrado. Você precisa de um caminho de rede seguro próprio, como uma VPN; não exponha na internet um servidor Ollama sem autenticação.',
           },
           {
             q: 'Funciona com modelos de raciocínio?',
@@ -2192,11 +2344,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'O que acontece com meus chats se eu apagar o app?',
-            a: 'Segundo a política não há servidor central, então as conversas se perdem a menos que você as tenha salvo manualmente; o README descreve a exportação e a importação de um arquivo de backup.',
+            a: 'Segundo a política não há servidor central, então as conversas se perdem a menos que você as tenha salvo ou tenha ativado a sincronização S3; o README descreve a exportação e a importação de um arquivo de backup.',
           },
           {
-            q: 'Onde posso ler o código-fonte?',
+            q: 'Onde está o código-fonte do LocalMind no GitHub?',
             a: 'O código completo está no [repositório do LocalMind](https://github.com/abdulmominsakib/localmind) no GitHub, com licença MIT.',
+          },
+          {
+            q: 'O LocalMind funciona offline?',
+            a: 'Sim, com modelos no dispositivo: o texto da App Store diz que o chat no dispositivo funciona offline depois que o modelo é baixado. Os recursos de servidor, nuvem e busca na web precisam de rede.',
+          },
+          {
+            q: 'Como conecto o LocalMind ao Ollama?',
+            a: 'No computador, defina OLLAMA_HOST=0.0.0.0. No LocalMind, informe o endereço IP local do computador com a porta 11434, não localhost. Mantenha o servidor em uma rede confiável.',
+          },
+          {
+            q: 'O LocalMind lê meus documentos ou pesquisa na web?',
+            a: 'Sim, segundo as notas de versão: a 1.12.0 adicionou uma biblioteca para arquivos de texto, Markdown, código e PDF, e a 1.11 uma busca na web opcional com SearXNG, Brave Search ou Tavily, desativada por padrão.',
           },
         ],
       },
@@ -2204,17 +2368,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Veredito',
         content:
-          'O LocalMind é uma forma gratuita, com licença MIT, de conversar pelo Android ou iPhone com modelos pequenos no dispositivo ou com o seu próprio ambiente Ollama, LM Studio ou OpenRouter, com ferramentas MCP, voz e anexos além disso, e o repositório público permite, em princípio, verificar suas declarações de privacidade. Em contrapartida, é um projeto jovem de um único desenvolvedor, a descrição no Google Play está atrás do README e a política de privacidade não menciona os recursos mais novos. Serve para quem já tem um servidor ou quer um único app para vários backends; quem busca só chat offline pode comparar o [PocketPal AI](/pt/power-local-llm/pocketpal-ai-review), e no iPhone, quem só precisa de uma interface para o Ollama pode olhar o [Enchanted](/pt/power-local-llm/enchanted-review).',
+          'O LocalMind é uma forma gratuita, com licença MIT, de conversar pelo Android ou iPhone com modelos pequenos no dispositivo ou com o seu próprio ambiente Ollama, LM Studio ou OpenRouter, com ferramentas MCP, voz, documentos e busca na web opcional além disso, e o repositório público permite, em princípio, verificar suas declarações de privacidade. Em contrapartida, é um projeto jovem com um desenvolvedor principal, as versões de iPhone e Android podem diferir e a política de privacidade não menciona os recursos mais novos. Serve para quem já tem um servidor ou quer um único app para vários backends; quem busca só chat offline pode comparar o [PocketPal AI](/pt/power-local-llm/pocketpal-ai-review), e no iPhone, quem só precisa de uma interface para o Ollama pode olhar o [Enchanted](/pt/power-local-llm/enchanted-review).',
       },
       sources: {
         id: 'sources',
         title: 'Fontes',
         items: [
-          '[LocalMind no Google Play](https://play.google.com/store/apps/details?id=pro.momin.localmind) — descrição, link do desenvolvedor, número de downloads, avaliação, seção de segurança dos dados e data de atualização, consultados em 17 de outubro de 2026.',
-          '[LocalMind na App Store](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480) — descrição, versão, data de atualização, requisitos e rótulo de privacidade.',
-          '[LocalMind no GitHub](https://github.com/abdulmominsakib/localmind) — README, licença MIT, versões e notas de versão.',
+          '[LocalMind no Google Play](https://play.google.com/store/apps/details?id=pro.momin.localmind) — descrição, link do desenvolvedor, número de downloads, avaliação, seção de segurança dos dados e data de atualização, consultados em 18 de dezembro de 2026.',
+          '[LocalMind na App Store](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480) — descrição, versão, notas de versão, requisitos, classificações e rótulo de privacidade.',
+          '[LocalMind no GitHub](https://github.com/abdulmominsakib/localmind) — README, licença MIT, lançamentos, notas de versão e arquivo de build.',
           '[Política de privacidade do LocalMind](https://momin.pro/privacy-policy-localmind) — declarações sobre tratamento e armazenamento de dados, em vigor desde 1º de abril de 2026.',
           '[Abdul Momin Sakib](https://momin.pro) — portfólio do desenvolvedor que lista o LocalMind.',
+          '[Guia da API local do LocalMind](https://github.com/abdulmominsakib/localmind/blob/main/docs/local-api.md) — o servidor local no Android e seu aviso de rede.',
+          '[Perguntas frequentes do Ollama](https://docs.ollama.com/faq) — a configuração OLLAMA_HOST.',
+          '[Autenticação no Ollama](https://docs.ollama.com/api/authentication) — a API local do Ollama não exige autenticação.',
+          '[LM Studio: Serve on Local Network](https://lmstudio.ai/docs/developer/core/server/serve-on-network) — acesso pela rede e recomendação de autenticação.',
         ],
       },
       relatedReading: {
@@ -2227,6 +2395,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Análise do Private Mind](/pt/power-local-llm/private-mind-review) — um app de chat offline de código aberto com perguntas sobre documentos.',
           '[Melhores apps de LLM local para Android em 2026](/pt/power-local-llm/best-local-llm-apps-android-2026) — o panorama mais amplo para Android.',
           '[Melhores apps de LLM local para iPhone em 2026](/pt/power-local-llm/best-local-llm-apps-iphone-2026) — o panorama mais amplo para iPhone.',
+          '[Guia de IA local no Android](/pt/power-local-llm/local-ai-on-android-guide) — como executar um LLM local no celular ou usá-lo como cliente.',
+          '[Guia de IA local no iPhone](/pt/power-local-llm/local-ai-on-iphone-guide) — as opções para iPhone, incluindo apps que se conectam ao Ollama.',
         ],
       },
     },
@@ -2235,21 +2405,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-17',
-    dateModified: '2026-10-17',
-    next_refresh_due: '2027-04-17',
+    dateModified: '2026-12-18',
+    next_refresh_due: '2027-06-18',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/localmind-review-hero-ar.webp',
     title: 'مراجعة LocalMind: تطبيق دردشة مجاني للنماذج على الجهاز والخوادم الخاصة',
     seoTitle: 'مراجعة LocalMind: تطبيق دردشة مجاني لـ Android وiPhone',
     intro:
-      'LocalMind تطبيق دردشة مجاني بترخيص MIT لأجهزة Android وiPhone من المطوّر المستقل [Abdul Momin Sakib](https://momin.pro). يرسل رسائلك إلى نموذج على الهاتف أو إلى خادم أو مزوّد تختاره: Ollama أو LM Studio أو OpenRouter أو أي نقطة اتصال متوافقة مع OpenAI. تستند هذه المراجعة إلى [صفحة Google Play](https://play.google.com/store/apps/details?id=pro.momin.localmind) و[صفحة App Store](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480) و[سياسة الخصوصية](https://momin.pro/privacy-policy-localmind) و[مستودع GitHub العام](https://github.com/abdulmominsakib/localmind)، وقد جرى الاطلاع عليها في 17 أكتوبر 2026؛ ولم تجرّب PromptQuorum التطبيق عمليًا.',
+      'LocalMind تطبيق دردشة مجاني بترخيص MIT لأجهزة Android وiPhone من المطوّر المستقل [Abdul Momin Sakib](https://momin.pro). يرسل رسائلك إلى نموذج على الهاتف أو إلى خادم أو مزوّد تختاره: Ollama أو LM Studio أو OpenRouter أو أي نقطة اتصال متوافقة مع OpenAI. تستند هذه المراجعة إلى [صفحة Google Play](https://play.google.com/store/apps/details?id=pro.momin.localmind) و[صفحة App Store](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480) و[سياسة الخصوصية](https://momin.pro/privacy-policy-localmind) و[مستودع GitHub العام](https://github.com/abdulmominsakib/localmind)، وقد جرى الاطلاع عليها في 18 ديسمبر 2026؛ ولم تجرّب PromptQuorum التطبيق عمليًا.',
     metaDescription:
       'مراجعة LocalMind: تطبيق دردشة مجاني (MIT) لـ Android وiPhone مع نماذج على الجهاز وOllama وLM Studio وOpenRouter. الخلفيات والخصوصية والقيود.',
     twitterDescription:
       'مراجعة LocalMind: تطبيق دردشة مفتوح المصدر لـ Android وiPhone مع نماذج على الجهاز أو على خادم Ollama أو LM Studio الخاص بك، مع أدوات MCP وأسئلة مفتوحة.',
     audience:
       'مستخدمو Android وiPhone الذين يريدون تطبيق دردشة مجانيًا ومفتوح المصدر لنماذج لغوية محلية أو مستضافة ذاتيًا، ويحتاجون إلى معرفة الخلفيات التي يدعمها، وما الذي يبقى على الجهاز، وما الذي لا تؤكده المصادر.',
-    readTime: '8 دقائق للقراءة',
+    readTime: '10 دقائق للقراءة',
     educationalLevel: 'Beginner',
     affiliateDisclosure: false,
     primaryTerm: 'مراجعة LocalMind',
@@ -2265,19 +2435,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Gemma', 'Qwen', 'DeepSeek R1', 'Llama'],
     current_hardware_mentioned: ['Android', 'iPhone', 'iPad'],
     leadAnswerBlock:
-      '**LocalMind (الإصدار 1.9.0، صدر في 14 أكتوبر 2026) تطبيق دردشة مجاني بترخيص MIT يمكنه تشغيل نماذج صغيرة على الهاتف، كما يتصل بخادم تتحكم فيه.** لا يتطلب حسابًا؛ وخيارات الاتصال هي Ollama وLM Studio وأي خادم متوافق مع OpenAI، وكذلك OpenRouter أو Requesty بمفتاح API خاص بك. وثمة تحفّظ يؤثر في قراءة صفحات المتجرين: فوصف Google Play يقدّمه بوصفه عميلًا عن بُعد فقط.',
+      '**LocalMind تطبيق دردشة مجاني بترخيص MIT لأجهزة Android وiPhone، يشغّل نماذج صغيرة على الهاتف أو يتصل بـ Ollama أو LM Studio أو OpenRouter أو أي خادم متوافق مع OpenAI.** إصدار iPhone هو 1.13.1، وأحدث إصدار لنظام Android على GitHub هو 1.12.2.',
     quickAnswerTop: {
       ar: {
         question: 'هل LocalMind مجاني ومفتوح المصدر وخاص؟',
         answer:
-          'وفق صفحاته ومستودعه، نعم: التطبيق مجاني دون إعلانات أو مشتريات معروضة، والشيفرة بترخيص MIT، ويعلن المتجران أنه لا تُجمع أي بيانات. وتتجه حركة الشبكة فقط إلى الخادم أو المزوّد الذي تضبطه.',
+          'وفق صفحاته ومستودعه، نعم: التطبيق مجاني دون إعلانات أو مشتريات معروضة، والشيفرة بترخيص MIT، ويعلن المتجران أنه لا تُجمع أي بيانات. وتذهب طلبات الدردشة مباشرةً إلى الخادم أو المزوّد الذي تضبطه؛ كما يستخدم تنزيلُ النماذج والمزايا الاختيارية مثل البحث في الويب وأدوات MCP والمزامنة الشبكةَ أيضًا.',
         bullets: [
           'مجاني على [Google Play](https://play.google.com/store/apps/details?id=pro.momin.localmind) و[App Store](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480)؛ وملف APK والشيفرة المصدرية على [GitHub](https://github.com/abdulmominsakib/localmind).',
-          'الخلفيات: نماذج GGUF وLiteRT على الجهاز، وOllama، وLM Studio، وOpenRouter، وRequesty، وخوادم متوافقة مع OpenAI.',
-          'إضافات الدردشة: عرض خطوات التفكير، والإملاء الصوتي والقراءة بصوت مسموع، ومرفقات الملفات والصور، والشخصيات، وأدوات MCP.',
-          'مؤشرات المتجرين حتى 17 أكتوبر 2026: أكثر من 10K تنزيل على Google Play بتقييم 4.4 نجمة من 279 مراجعة، و4.7 نجمة من 13 تقييمًا في App Store الأمريكي، و281 نجمة على GitHub.',
+          'الواجهات الخلفية: نماذج GGUF وLiteRT على الجهاز، وOllama وLM Studio وOpenRouter وRequesty وStandard Compute والخوادم المتوافقة مع OpenAI.',
+          'مزايا الدردشة: عرض التفكير، والصوت، وإرفاق الملفات والصور، ومكتبة مستندات، وذاكرة، وشخصيات، وبحث اختياري في الويب، وأدوات MCP.',
+          `مؤشرات المتاجر كما فُحصت في 18 ديسمبر 2026: أكثر من 10K عملية تنزيل على Google Play بتقييم 4.6 نجوم من 506 مراجعات، و4.4 نجوم من 27 تقييمًا في App Store الأمريكي، و${st.ar('localmind')} نجمة على GitHub.`,
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -2309,20 +2479,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: 'plain-terms',
-            text: 'تثبّته من المتجر، وتختار أين يعمل النموذج، ثم تدردش دون إنشاء حساب؛ ولا يتلقى رسائلك سوى الخادم أو المزوّد الذي تختاره.',
+            text: 'تثبّته من المتجر، وتختار أين يعمل النموذج، ثم تدردش دون إنشاء حساب؛ وتذهب رسائلك إلى الخادم أو المزوّد الذي تختاره، ويمرّر البحث في الويب أو أدوات MCP الاختيارية أجزاءً منها.',
           },
         ],
         items: [
-          'المطوّر: Abdul Momin Sakib، مطوّر Flutter مستقل؛ يعود المستودع العام إلى أبريل 2026 ويذكر ستة مساهمين، فالمشروع حديث.',
+          'المطوّر: Abdul Momin Sakib، مطوّر Flutter مستقل؛ يعود المستودع العام إلى أبريل 2026 ويذكر ملف README 13 مساهمًا، فالمشروع حديث.',
           'المنصات: Android وiPhone، ويُثبَّت من Google Play أو App Store؛ كما يُرفق ملف APK بكل إصدار على GitHub.',
-          'الحداثة: ظهر الإصدار 1.9.0 على GitHub في 14 أكتوبر 2026، ويعرض App Store الإصدار نفسه محدَّثًا في 15 أكتوبر 2026، ما يشير إلى صيانة نشطة.',
+          'الحداثة: آخر تحديث للشيفرة في 15 ديسمبر 2026. يعرض App Store الإصدار 1.13.1 (11 ديسمبر 2026)، وأحدث إصدار على GitHub هو 1.12.2 (6 ديسمبر 2026)، ويعرض Google Play تحديثًا في اليوم نفسه.',
           'النماذج: نماذج GGUF وLiteRT صغيرة على الجهاز، أو أي نموذج يتيحه خادمك أو مزوّدك.',
-          'سؤال مفتوح: تصف صفحات المتجرين والملف README التطبيق بصورة مختلفة؛ راجع قائمة النقاط غير المؤكدة أدناه.',
+          'سؤال مفتوح: سياسة الخصوصية مؤرخة في أبريل 2026 ولا تغطي المزايا الأحدث؛ راجع قائمة ما لم نتحقق منه أدناه.',
         ],
         callouts: [
           {
             type: 'note',
-            text: 'تستند هذه المراجعة إلى صفحتي Google Play وApp Store وسياسة الخصوصية وموقع المطوّر ومستودع GitHub العام (README والترخيص والإصدارات وملاحظات الإصدار)، وقد جرى الاطلاع عليها في 17 أكتوبر 2026. ولم تختبر PromptQuorum التطبيق ولم تقِس أداءه.',
+            text: 'تستند هذه المراجعة إلى صفحتي Google Play وApp Store وسياسة الخصوصية وموقع المطوّر ومستودع GitHub العام (README والترخيص والإصدارات وملاحظات الإصدار)، وقد جرى الاطلاع عليها في 18 ديسمبر 2026. ولم تختبر PromptQuorum التطبيق ولم تقِس أداءه.',
           },
         ],
       },
@@ -2331,7 +2501,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'ما هو LocalMind؟',
         content: [
           '**LocalMind تطبيق دردشة مبني بـ Flutter يرسل رسائلك إما إلى نموذج على الهاتف أو إلى خادم أو مزوّد تختاره.** وفق [README](https://github.com/abdulmominsakib/localmind)، فإن النماذج على الجهاز هي ملفات GGUF تعمل عبر llama.cpp ونماذج LiteRT مثل Gemma، بينما تشمل الخيارات البعيدة [Ollama](https://ollama.com/) و[LM Studio](https://lmstudio.ai/) و[OpenRouter](https://openrouter.ai/) و[Requesty](https://www.requesty.ai/).',
-          'يعرض المطوّر Abdul Momin Sakib تطبيق LocalMind في [موقع أعماله](https://momin.pro) وينشره في المتجرين باسم "LocalMind: Ollama & LM Studio". وقد تحمل منتجات أخرى الاسم LocalMind؛ وتغطي هذه المراجعة فقط التطبيق الذي اسم حزمته على Android هو pro.momin.localmind.',
+          'يدرج المطوّر Abdul Momin Sakib تطبيق LocalMind في [موقع أعماله](https://momin.pro) وينشره في المتجرين باسم "LocalMind: Ollama & LM Studio". ويعرض Google Play اسم الناشر uixxy، مع momin.pro موقعًا للمطوّر وسياسة الخصوصية نفسها. قد تحمل منتجات أخرى اسم LocalMind؛ وتتناول هذه المراجعة التطبيق صاحب اسم حزمة Android وهو pro.momin.localmind فقط.',
         ],
       },
       getIt: {
@@ -2344,11 +2514,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             'المنصة': 'Android',
-            'مكان الحصول عليه': '[Google Play](https://play.google.com/store/apps/details?id=pro.momin.localmind) (مجاني؛ الحد الأدنى لإصدار Android غير معروض)',
+            'مكان الحصول عليه': '[Google Play](https://play.google.com/store/apps/details?id=pro.momin.localmind) (مجاني)؛ Android 8.0 أو أحدث وفق ملف البناء',
           },
           {
             'المنصة': 'iPhone / iPad',
-            'مكان الحصول عليه': '[App Store](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480) (مجاني؛ يتطلب iOS 17.6 أو أحدث)',
+            'مكان الحصول عليه': '[App Store](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480) (مجاني؛ iOS أو iPadOS 17.6 أو أحدث)',
+          },
+          {
+            'المنصة': 'Mac (Apple Silicon)',
+            'مكان الحصول عليه': '[App Store](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480) (macOS 14.6 أو أحدث)',
           },
           {
             'المنصة': 'ملف APK لـ Android',
@@ -2367,7 +2541,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'مكان الحصول عليه': '[GitHub](https://github.com/abdulmominsakib/localmind) (MIT)',
           },
         ],
-        note: 'الإصدار والحداثة كما جرى التحقق منهما في 17 أكتوبر 2026: أحدث إصدار على GitHub هو 1.9.0 (البناء 95)، نُشر في 14 أكتوبر 2026؛ ويعرض App Store الإصدار 1.9.0 محدَّثًا في 15 أكتوبر 2026؛ ويُظهر Google Play تحديثًا في 14 أكتوبر 2026 دون رقم بناء. لم يُعثر على موقع منتج مخصص: فرابط المطوّر في Google Play يقود إلى موقع الأعمال المذكور أعلاه، وليس للمستودع حقل صفحة رئيسية.',
+        note: 'فُحص في 18 ديسمبر 2026: يعرض App Store الإصدار 1.13.1 المحدَّث في 11 ديسمبر 2026 ويذكر أيضًا Apple Vision (visionOS 1.3 أو أحدث)؛ وأحدث إصدار على GitHub هو 1.12.2 (البناء 102) المنشور في 6 ديسمبر 2026؛ ويعرض Google Play تحديثًا في 6 ديسمبر 2026 دون رقم إصدار. ويأتي الحد الأدنى لإصدار Android من ملف البناء (minSdk 26). لم يُعثر على موقع مخصص للمنتج: رابط المطوّر في Google Play يقود إلى موقع الأعمال المذكور، ولا يتضمن المستودع حقل صفحة رئيسية.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -2382,7 +2556,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'اختر أين يعمل النموذج',
-            whyItMatters: 'نزّل نموذجًا على الهاتف للاستخدام دون اتصال، أو أدخل عنوان خادم Ollama أو LM Studio، أو مفتاح API من OpenRouter أو Requesty. وتقترح صفحة Play استخدام Wi-Fi أو نفق آمن مثل Tailscale للوصول إلى خادم منزلي.',
+            whyItMatters: 'نزّل نموذجًا على الهاتف للاستخدام دون اتصال، أو أضف خادمك أو مفتاح API. للاتصال بحاسوب في شبكتك أدخل عنوان IP المحلي لا localhost: في Ollama اضبط OLLAMA_HOST=0.0.0.0، وفي LM Studio فعّل "Serve on Local Network". لا تتطلب واجهة API المحلية في Ollama أي مصادقة، فأبقها في شبكة موثوقة؛ ويوصي LM Studio بتفعيل المصادقة.',
           },
           {
             title: 'دردش أو أرفق أو أملِ',
@@ -2390,7 +2564,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'اربط أدوات MCP عند الحاجة',
-            whyItMatters: 'يمكن تفعيل خوادم MCP عامًا أو لكل محادثة من الإعدادات. اتركها معطّلة ليقتصر النموذج على المحادثة العادية.',
+            whyItMatters: 'يمكن تشغيل خوادم MCP على مستوى التطبيق أو لكل محادثة؛ وينصح ملف README باستخدام نموذج يدعم استدعاء الأدوات. اتركها متوقفة ليبقى النموذج في حدود المحادثة العادية.',
           },
         ],
       },
@@ -2403,7 +2577,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'الخلفية': 'على الجهاز',
             'النوع': 'دون اتصال',
-            'ملاحظات': 'نماذج GGUF عبر llama.cpp (llamadart) ونماذج LiteRT (flutter_gemma)',
+            'ملاحظات': 'GGUF عبر llama.cpp ونماذج LiteRT وApple MLX على iPhone، ونموذج النظام المدمج (Gemini Nano أو Apple Foundation Models) على الهواتف المدعومة',
           },
           {
             'الخلفية': 'Ollama',
@@ -2416,7 +2590,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'ملاحظات': 'يشمل كتالوج نماذج LM Studio',
           },
           {
-            'الخلفية': 'OpenRouter / Requesty',
+            'الخلفية': 'OpenRouter / Requesty / Standard Compute',
             'النوع': 'سحابي',
             'ملاحظات': 'يتطلب مفتاح API خاصًا بك',
           },
@@ -2426,22 +2600,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'ملاحظات': 'خادم llama.cpp وvLLM وLocalAI وJan وما شابهها',
           },
         ],
-        note: 'المصدر: جدول "Supported Backends" في README بتاريخ 17 أكتوبر 2026. يذكر README النماذج Gemma وQwen وDeepSeek R1 أمثلةً على النماذج على الجهاز، ويذكر نص App Store النموذجين Gemma وLlama؛ ولم يُعثر على قائمة كاملة بالنماذج.',
+        note: 'المصدر: جدول "Supported Backends" في ملف README كما فُحص في 18 ديسمبر 2026؛ أما MLX ودعم نموذج النظام المدمج فمن ملاحظات الإصدار 1.8.2، واسما نموذجي النظام من الشيفرة المصدرية للتطبيق. يذكر README نماذج Gemma وQwen وDeepSeek R1 أمثلةً على النماذج على الجهاز؛ ولم يُعثر على قائمة كاملة.',
       },
       features: {
         id: 'key-features',
         title: 'الميزات التي تؤكدها المصادر',
         content: [
-          '**كل عنصر أدناه مأخوذ من README أو نص App Store أو ملاحظات الإصدار 1.9.0؛ ولم يُختبر أي منها بصورة مستقلة.**',
+          '**كل بند أدناه مأخوذ من ملف README أو نصوص المتاجر أو ملاحظات الإصدارات على GitHub وApp Store؛ ولم يُختبر أي منها بشكل مستقل.**',
         ],
         items: [
           '**أساسيات الدردشة.** ردود متدفقة، وmarkdown مع تلوين الشيفرة، ومعادلات LaTeX، وسجلات تفكير قابلة للطي لنماذج مثل DeepSeek R1، وتعديل الرسالة وإعادة التوليد، وردود بديلة، ومطالبات محفوظة، واقتراحات متابعة.',
-          '**الصوت.** إملاء صوتي وقراءة الردود بصوت مسموع مع سرعة قابلة للضبط وتشغيل في الخلفية.',
-          '**المرفقات والتصدير.** صور ومستندات وملفات أخرى للنماذج التي تفهم الصور، وتصدير المحادثات إلى Markdown أو PDF.',
+          '**الصوت.** إملاء صوتي، ومحادثات صوتية، وقراءة الردود بسرعة قابلة للضبط مع التشغيل في الخلفية. وتضيف ملاحظات الإصدار 1.13.1 على iPhone شاشة صوت بأصوات Kokoro تعمل على الجهاز.',
+          '**المرفقات والتصدير.** صور ومستندات وملفات أخرى؛ ومع النماذج على الجهاز التي لا ترى الصور يقرأ التطبيق النص والأشياء في الصورة على الهاتف (ML Kit). ويمكن تصدير المحادثات بصيغة Markdown أو PDF.',
           '**أدوات MCP.** خوادم MCP محلية أو بعيدة مع مفاتيح تبديل عامة ولكل محادثة؛ وأضاف الإصدار 1.9.0 استدعاءات متوازية لأدوات MCP في جلسات Gemma على الجهاز.',
           '**الشخصيات والمعاملات.** مطالبات نظام مخصّصة، وضبط temperature وtop_p وحد الرموز وحجم السياق، وتبديل النموذج في منتصف المحادثة.',
           '**التوليد في الخلفية.** أُضيف في 1.9.0: تستمر الردود في الوصول عند التنقل بين المحادثات.',
-          '**السجل والنسخ الاحتياطي والمزامنة.** سجل محلي قابل للبحث مع مجلدات وتثبيت، وأرشيف نسخ احتياطي، ومزامنة اختيارية مشفّرة من طرف إلى طرف مع حاوية S3 تتحكم فيها، وواجهة بـ 15 لغة.',
+          '**السجل والنسخ الاحتياطي والمزامنة.** سجل محلي قابل للبحث مع مجلدات وتثبيت ووسوم، وأرشيف نسخ احتياطي، ومزامنة اختيارية مشفّرة من طرف إلى طرف مع حاوية S3 تتحكم فيها، وواجهة بما لا يقل عن 15 لغة.',
+          '**البحث في الويب.** متوقف افتراضيًا؛ يستخدم SearXNG أو Brave Search أو Tavily، ويقرأ الصفحات الأولى ويقدّم للنموذج نتائج مع مصادرها (أُضيف في الإصدار 1.11).',
+          '**المكتبة والذاكرة.** استورد ملفات نصية وMarkdown وشيفرة وPDF يمكن للمحادثات البحث فيها على الهاتف، واحتفظ بذكريات عبر المحادثات (أُضيف في الإصدار 1.12.0).',
+          '**إدارة النماذج.** ابحث في Hugging Face، أو أضف نموذجًا من رابط، أو استورد ملفات GGUF وLiteRT، مع تنزيلات في الخلفية يمكن إيقافها مؤقتًا (أُضيف في الإصدار 1.11).',
+          '**API محلية وصور.** على Android يستطيع التطبيق تقديم نموذج محمّل لتطبيقات أخرى عبر نقطة اتصال متوافقة مع OpenAI؛ ويمكن أن تتضمن الردود صورًا يرسمها خادم Stable Diffusion الخاص بك.',
         ],
       },
       privacy: {
@@ -2450,6 +2628,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**تتفق إفادات الخصوصية عبر المصادر: تقول السياسة إن LocalMind لا يستخدم أدوات تحليل أو تتبّع وليس له خادم مركزي، ويعلن قسم "أمان البيانات" في Google Play "لا تُجمع أي بيانات" و"لا تُشارك أي بيانات مع جهات خارجية"، وتقرأ بطاقة الخصوصية في App Store "البيانات غير مجمَّعة".** وتنص [سياسة الخصوصية](https://momin.pro/privacy-policy-localmind) على أن المحادثات والإعدادات والشخصيات تبقى على الجهاز.',
           'تذهب الطلبات مباشرة إلى الخادم أو المزوّد الذي تضبطه: فحسب السياسة لا تغادر حركة الخوادم المحلية شبكتك، أما مع المزوّدين السحابيين فتذهب المفاتيح والطلبات مباشرة إلى المزوّد الذي يعالجها وفق شروطه الخاصة.',
+          'ترسل بعض المزايا الاختيارية بيانات إلى الخارج. يذهب البحث في الويب إلى خدمة البحث التي تضبطها، ويتلقى مزوّدو السحابة رسائلك. ويذكر دليل API المحلية لنظام Android أن حركة HTTP من الأجهزة الأخرى غير مشفّرة، فاستخدمها في شبكة موثوقة فقط وتجنّب إعادة توجيه المنافذ.',
         ],
         callouts: [
           {
@@ -2476,8 +2655,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'الميزة': 'وتيرة إصدارات سريعة',
-            'المعنى في الاستخدام': 'يُظهر GitHub إصدارات في 9 سبتمبر و30 سبتمبر و14 أكتوبر 2026.',
-            'القيد / التحفّظ': 'يعني التغيّر السريع أن أوصاف المتجرين قد تتأخر عن README.',
+            'المعنى في الاستخدام': 'يعرض GitHub ثمانية إصدارات بين 9 سبتمبر و6 ديسمبر 2026.',
+            'القيد / التحفّظ': 'قد يكون iPhone وAndroid على إصدارين مختلفين في الوقت نفسه.',
           },
           {
             'الميزة': 'دعم أدوات MCP',
@@ -2500,10 +2679,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'ما لم نتمكن من التحقق منه',
         items: [
           '**الأداء في الاستخدام الفعلي.** لم تشغّل PromptQuorum التطبيق، لذا لم تُقيَّم السرعة ولا استهلاك البطارية ولا جودة الإجابات.',
-          '**ما تحتويه نسخة كل متجر.** يقدّم وصف Google Play عميلًا يحتاج إلى Ollama أو LM Studio أو مفتاح OpenRouter ولا يذكر نماذج على الجهاز، بينما يصفها README ونص App Store؛ ولا تذكر المصادر كيف تختلف نسختا Android وiPhone.',
-          '**أي قاعدة بيانات تخزّن المحادثات.** تذكر سياسة الخصوصية Hive CE ويذكر README ObjectBox.',
-          '**هل تغطي السياسة الميزات الأحدث.** تاريخها 1 أبريل 2026 ولا تذكر النماذج على الجهاز ولا أدوات MCP ولا مزامنة S3.',
-          '**ليس لمستخدمي سطح المكتب.** لا تقدّم روابط المتجرين ولا الإصدارات نسخة لـ Mac أو Windows أو Linux.',
+          '**هل تتطابق المنصتان.** وصل App Store إلى 1.13.1، بينما أحدث ملف APK على GitHub هو 1.12.2؛ ولا تذكر المصادر متى تصل شاشة الصوت من 1.13 إلى Android.',
+          '**أي قاعدة بيانات تحفظ المحادثات.** تذكر سياسة الخصوصية Hive CE، بينما يذكر ملف README وملف تبعيات التطبيق ObjectBox.',
+          '**هل تغطي السياسة المزايا الأحدث.** تاريخها 1 أبريل 2026 ولا تذكر النماذج على الجهاز أو أدوات MCP أو البحث في الويب أو مزامنة S3.',
+          '**لا يوجد إصدار لنظامَي Windows أو Linux.** يذكر App Store أجهزة Mac بمعالجات Apple Silicon، لكن لا يتوفر تنزيل لنظامَي Windows أو Linux.',
         ],
       },
       vsAlternatives: {
@@ -2545,11 +2724,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'هل توجد نسخة لسطح المكتب؟',
-            a: 'لا يتوفر تنزيل لـ Mac أو Windows أو Linux. يذكر README تخطيط شاشة منقسمة للشاشات الكبيرة، لكن يمكن من الهاتف الوصول إلى Ollama أو LM Studio العاملين على حاسوب مكتبي.',
+            a: 'لا يوجد تنزيل لنظامَي Windows أو Linux. يذكر App Store أجهزة Mac بمعالجات Apple Silicon (macOS 14.6 أو أحدث)، ويشير ملف README إلى عرض مقسّم للشاشات الكبيرة. ويمكنك أيضًا الوصول من الهاتف إلى Ollama أو LM Studio على حاسوب.',
           },
           {
             q: 'كيف أصل إلى خادمي المنزلي وأنا خارج المنزل؟',
-            a: 'تذكر صفحة Play الأنفاق الآمنة مثل Tailscale خيارًا؛ ولا تصف المصادر أي وصول عن بُعد مدمجًا.',
+            a: 'لا تصف المصادر وصولًا عن بُعد مدمجًا. تحتاج إلى مسار شبكة آمن خاص بك، مثل VPN؛ ولا تعرّض خادم Ollama دون مصادقة على الإنترنت.',
           },
           {
             q: 'هل يعمل مع نماذج الاستدلال؟',
@@ -2557,11 +2736,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'ماذا يحدث لمحادثاتي إذا حذفت التطبيق؟',
-            a: 'تقول السياسة إنه لا يوجد خادم مركزي، فتضيع المحادثات ما لم تكن قد نسختها احتياطيًا يدويًا؛ ويصف README تصدير أرشيف النسخ الاحتياطي واستيراده.',
+            a: 'تقول السياسة إنه لا يوجد خادم مركزي، فتضيع المحادثات ما لم تكن قد نسختها احتياطيًا أو فعّلت مزامنة S3؛ ويصف README تصدير أرشيف النسخ الاحتياطي واستيراده.',
           },
           {
-            q: 'أين أقرأ الشيفرة المصدرية؟',
+            q: 'أين توجد الشيفرة المصدرية لـ LocalMind على GitHub؟',
             a: 'الشيفرة الكاملة في [مستودع LocalMind](https://github.com/abdulmominsakib/localmind) على GitHub بترخيص MIT.',
+          },
+          {
+            q: 'هل يعمل LocalMind دون اتصال؟',
+            a: 'نعم مع النماذج على الجهاز: يذكر نص App Store أن الدردشة على الجهاز تعمل دون اتصال بعد تنزيل النموذج. أما مزايا الخادم والسحابة والبحث في الويب فتحتاج إلى شبكة.',
+          },
+          {
+            q: 'كيف أربط LocalMind بـ Ollama؟',
+            a: 'على الحاسوب اضبط OLLAMA_HOST=0.0.0.0. وفي LocalMind أدخل عنوان IP المحلي للحاسوب مع المنفذ 11434 لا localhost. وأبقِ الخادم في شبكة موثوقة.',
+          },
+          {
+            q: 'هل يستطيع LocalMind قراءة مستنداتي أو البحث في الويب؟',
+            a: 'نعم بحسب ملاحظات الإصدارات: أضاف الإصدار 1.12.0 مكتبة للملفات النصية وMarkdown والشيفرة وPDF، وأضاف الإصدار 1.11 بحثًا اختياريًا في الويب عبر SearXNG أو Brave Search أو Tavily، وهو متوقف افتراضيًا.',
           },
         ],
       },
@@ -2569,17 +2760,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'الخلاصة',
         content:
-          'LocalMind طريقة مجانية بترخيص MIT للدردشة من Android أو iPhone مع نماذج صغيرة على الجهاز أو مع بيئة Ollama أو LM Studio أو OpenRouter الخاصة بك، مع أدوات MCP والصوت والمرفقات، ويتيح مستودعه العام التحقق من إفادات الخصوصية من حيث المبدأ. في المقابل هو مشروع حديث لمطوّر واحد، ووصفه على Google Play متأخر عن README، وسياسة الخصوصية لا تذكر الميزات الأحدث. يناسب من يشغّلون خادمًا بالفعل أو يريدون تطبيقًا واحدًا لعدة خلفيات؛ ومن يريد دردشة دون اتصال فحسب يمكنه مقارنة [PocketPal AI](/ar/power-local-llm/pocketpal-ai-review)، وعلى iPhone يمكن لمن يحتاج واجهة لـ Ollama فقط أن ينظر في [Enchanted](/ar/power-local-llm/enchanted-review).',
+          'LocalMind طريقة مجانية بترخيص MIT للدردشة من Android أو iPhone مع نماذج صغيرة على الجهاز أو مع بيئة Ollama أو LM Studio أو OpenRouter الخاصة بك، مع أدوات MCP والصوت والمستندات وبحث اختياري في الويب، ويتيح مستودعه العام التحقق من إفادات الخصوصية من حيث المبدأ. في المقابل هو مشروع حديث بمطوّر رئيسي واحد، وقد يختلف إصدارا iPhone وAndroid، وسياسة الخصوصية لا تذكر الميزات الأحدث. يناسب من يشغّلون خادمًا بالفعل أو يريدون تطبيقًا واحدًا لعدة خلفيات؛ ومن يريد دردشة دون اتصال فحسب يمكنه مقارنة [PocketPal AI](/ar/power-local-llm/pocketpal-ai-review)، وعلى iPhone يمكن لمن يحتاج واجهة لـ Ollama فقط أن ينظر في [Enchanted](/ar/power-local-llm/enchanted-review).',
       },
       sources: {
         id: 'sources',
         title: 'المصادر',
         items: [
-          '[LocalMind على Google Play](https://play.google.com/store/apps/details?id=pro.momin.localmind) — الوصف ورابط المطوّر وعدد التنزيلات والتقييم وقسم أمان البيانات وتاريخ التحديث، بتاريخ الاطلاع 17 أكتوبر 2026.',
-          '[LocalMind على App Store](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480) — الوصف والإصدار وتاريخ التحديث والمتطلبات وبطاقة الخصوصية.',
-          '[LocalMind على GitHub](https://github.com/abdulmominsakib/localmind) — README وترخيص MIT والإصدارات وملاحظات الإصدار.',
+          '[LocalMind على Google Play](https://play.google.com/store/apps/details?id=pro.momin.localmind) — الوصف ورابط المطوّر وعدد التنزيلات والتقييم وقسم أمان البيانات وتاريخ التحديث، بتاريخ الاطلاع 18 ديسمبر 2026.',
+          '[LocalMind على App Store](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480) — الوصف والإصدار وملاحظات الإصدار والمتطلبات والتقييمات وبطاقة الخصوصية.',
+          '[LocalMind على GitHub](https://github.com/abdulmominsakib/localmind) — ملف README وترخيص MIT والإصدارات وملاحظاتها وملف البناء.',
           '[سياسة الخصوصية لتطبيق LocalMind](https://momin.pro/privacy-policy-localmind) — إفادات معالجة البيانات وتخزينها، سارية منذ 1 أبريل 2026.',
           '[Abdul Momin Sakib](https://momin.pro) — موقع أعمال المطوّر الذي يعرض LocalMind.',
+          '[دليل API المحلية في LocalMind](https://github.com/abdulmominsakib/localmind/blob/main/docs/local-api.md) — الخادم المحلي على Android وتحذيره الشبكي.',
+          '[الأسئلة الشائعة لـ Ollama](https://docs.ollama.com/faq) — إعداد OLLAMA_HOST.',
+          '[المصادقة في Ollama](https://docs.ollama.com/api/authentication) — لا تتطلب واجهة API المحلية في Ollama مصادقة.',
+          '[LM Studio: Serve on Local Network](https://lmstudio.ai/docs/developer/core/server/serve-on-network) — الوصول عبر الشبكة والتوصية بالمصادقة.',
         ],
       },
       relatedReading: {
@@ -2592,6 +2787,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[مراجعة Private Mind](/ar/power-local-llm/private-mind-review) — تطبيق دردشة مفتوح المصدر دون اتصال مع أسئلة عن المستندات.',
           '[أفضل تطبيقات LLM المحلية لـ Android في 2026](/ar/power-local-llm/best-local-llm-apps-android-2026) — الاستعراض الأوسع لـ Android.',
           '[أفضل تطبيقات LLM المحلية لـ iPhone في 2026](/ar/power-local-llm/best-local-llm-apps-iphone-2026) — الاستعراض الأوسع لـ iPhone.',
+          '[دليل الذكاء الاصطناعي المحلي على Android](/ar/power-local-llm/local-ai-on-android-guide) — تشغيل LLM محلي على الهاتف أو استخدامه عميلًا.',
+          '[دليل الذكاء الاصطناعي المحلي على iPhone](/ar/power-local-llm/local-ai-on-iphone-guide) — خيارات iPhone، ومنها تطبيقات تتصل بـ Ollama.',
         ],
       },
     },
@@ -2600,21 +2797,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-17',
-    dateModified: '2026-10-17',
-    next_refresh_due: '2027-04-17',
+    dateModified: '2026-12-18',
+    next_refresh_due: '2027-06-18',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/localmind-review-hero-zh.webp',
     title: 'LocalMind 评测：支持设备端与自建服务器模型的免费聊天应用',
-    seoTitle: 'LocalMind 评测：免费 Android/iPhone 大模型聊天应用',
+    seoTitle: 'LocalMind 评测：免费 Android/iPhone应用',
     intro:
-      'LocalMind 是独立开发者 [Abdul Momin Sakib](https://momin.pro) 推出的免费聊天应用，采用 MIT 许可证，支持 Android 和 iPhone。它会把你的输入发送到手机上的模型，或发送到你自己选择的服务器或服务商：Ollama、LM Studio、OpenRouter，或任何兼容 OpenAI 的端点。本评测基于 [Google Play 页面](https://play.google.com/store/apps/details?id=pro.momin.localmind)、[App Store 页面](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480)、[隐私政策](https://momin.pro/privacy-policy-localmind)以及公开的 [GitHub 代码仓库](https://github.com/abdulmominsakib/localmind)，核实于 2026 年 10 月 17 日；PromptQuorum 未对该应用进行实际测试。',
+      'LocalMind 是独立开发者 [Abdul Momin Sakib](https://momin.pro) 推出的免费聊天应用，采用 MIT 许可证，支持 Android 和 iPhone。它会把你的输入发送到手机上的模型，或发送到你自己选择的服务器或服务商：Ollama、LM Studio、OpenRouter，或任何兼容 OpenAI 的端点。本评测基于 [Google Play 页面](https://play.google.com/store/apps/details?id=pro.momin.localmind)、[App Store 页面](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480)、[隐私政策](https://momin.pro/privacy-policy-localmind)以及公开的 [GitHub 代码仓库](https://github.com/abdulmominsakib/localmind)，核实于 2026 年 12 月 18 日；PromptQuorum 未对该应用进行实际测试。',
     metaDescription:
       'LocalMind 评测：免费的 MIT 许可 Android/iPhone 聊天应用，支持设备端模型、Ollama、LM Studio 和 OpenRouter。后端、隐私、局限一览。',
     twitterDescription:
       'LocalMind 评测：开源的 Android/iPhone 聊天应用，支持设备端模型或你自己的 Ollama、LM Studio 服务器，另有 MCP 工具与待证实事项。',
     audience:
       '想为本地或自建语言模型寻找免费开源聊天应用的 Android 和 iPhone 用户，需要了解它支持哪些后端、哪些数据留在设备上，以及哪些内容来源并未证实。',
-    readTime: '阅读约8分钟',
+    readTime: '阅读约10分钟',
     educationalLevel: 'Beginner',
     affiliateDisclosure: false,
     primaryTerm: 'LocalMind 评测',
@@ -2630,19 +2827,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Gemma', 'Qwen', 'DeepSeek R1', 'Llama'],
     current_hardware_mentioned: ['Android', 'iPhone', 'iPad'],
     leadAnswerBlock:
-      '**LocalMind（版本 1.9.0，2026 年 10 月 14 日发布）是一款免费的 MIT 许可聊天应用，既能在手机上运行小型模型，也能连接你自己掌控的服务器。** 它无需账号；可连接的对象包括 Ollama、LM Studio、任何兼容 OpenAI 的服务器，以及使用你自己 API 密钥的 OpenRouter 或 Requesty。有一点会影响你阅读应用商店页面的方式：Google Play 的描述只把它说成一个远程客户端。',
+      '**LocalMind 是一款免费、MIT 许可的 Android 和 iPhone 聊天应用，可在手机上运行小型模型，或连接 Ollama、LM Studio、OpenRouter 及任何兼容 OpenAI 的服务器。** iPhone 版本为 1.13.1；GitHub 上最新的 Android 版本是 1.12.2。',
     quickAnswerTop: {
       zh: {
         question: 'LocalMind 免费、开源且注重隐私吗？',
         answer:
-          '根据其页面和代码仓库，是的：应用免费，未显示广告或内购，代码采用 MIT 许可证，两家应用商店都声明不收集数据。网络流量只会发往你所配置的服务器或服务商。',
+          '根据其页面和代码仓库，是的：应用免费，未显示广告或内购，代码采用 MIT 许可证，两家应用商店都声明不收集数据。聊天请求会直接发往你配置的服务器或服务商；下载模型以及网络搜索、MCP 工具、同步等可选功能也会使用网络。',
         bullets: [
           '在 [Google Play](https://play.google.com/store/apps/details?id=pro.momin.localmind) 和 [App Store](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480) 免费提供；APK 和源代码在 [GitHub](https://github.com/abdulmominsakib/localmind)。',
-          '后端：设备端 GGUF 与 LiteRT 模型、Ollama、LM Studio、OpenRouter、Requesty，以及兼容 OpenAI 的服务器。',
-          '聊天功能：推理过程显示、语音输入与朗读、文件和照片附件、角色设定以及 MCP 工具。',
-          '截至 2026 年 10 月 17 日的商店数据：Google Play 下载量 10K+，279 条评价共 4.4 星；美国 App Store 13 个评分共 4.7 星；GitHub 281 星。',
+          '后端：设备端 GGUF 和 LiteRT 模型、Ollama、LM Studio、OpenRouter、Requesty、Standard Compute，以及兼容 OpenAI 的服务器。',
+          '聊天功能：推理过程显示、语音、文件和照片附件、文档库、记忆、角色设定、可选的网络搜索和 MCP 工具。',
+          `应用商店数据（2026 年 12 月 18 日查阅）：Google Play 下载量 10K+，506 条评价，4.6 星；美国区 App Store 27 条评分，4.4 星；GitHub 星标 ${st.zh('localmind')}。`,
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -2674,20 +2871,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: 'plain-terms',
-            text: '从应用商店安装，选择模型运行的位置，无需注册账号即可聊天；只有你选定的服务器或服务商会收到你的输入。',
+            text: '从应用商店安装，选择模型运行的位置，无需注册账号即可聊天；你的输入会发给所选的服务器或服务商；启用可选的网络搜索或 MCP 工具时，部分内容还会传给它们。',
           },
         ],
         items: [
-          '开发者：Abdul Momin Sakib，独立的 Flutter 开发者；公开仓库创建于 2026 年 4 月，列出六位贡献者，项目还很年轻。',
+          '开发者：独立 Flutter 开发者 Abdul Momin Sakib；公开仓库创建于 2026 年 4 月，README 列出 13 位贡献者，项目还很年轻。',
           '平台：Android 和 iPhone，可从 Google Play 或 App Store 安装；GitHub 的每个发布版本也附带 APK。',
-          '更新情况：GitHub 版本 1.9.0 发布于 2026 年 10 月 14 日，App Store 显示同一版本于 2026 年 10 月 15 日更新，表明项目可能仍在积极维护。',
+          '更新情况：源码最后更新于 2026 年 12 月 15 日。App Store 显示 1.13.1（2026 年 12 月 11 日）；GitHub 最新版本是 1.12.2（2026 年 12 月 6 日），Google Play 显示同日更新。',
           '模型：设备端的小型 GGUF 与 LiteRT 模型，或你的服务器、服务商提供的任何模型。',
-          '待证实事项：应用商店页面与 README 对该应用的描述不一致；详见下方“无法验证的内容”。',
+          '待解问题：隐私政策日期为 2026 年 4 月，未涵盖较新的功能；见下方未能核实的事项。',
         ],
         callouts: [
           {
             type: 'note',
-            text: '本评测基于 Google Play 和 App Store 页面、隐私政策、开发者网站以及公开的 GitHub 仓库（README、许可证、版本发布和发布说明），核实于 2026 年 10 月 17 日。PromptQuorum 未对该应用进行测试或基准评测。',
+            text: '本评测基于 Google Play 和 App Store 页面、隐私政策、开发者网站以及公开的 GitHub 仓库（README、许可证、版本发布和发布说明），核实于 2026 年 12 月 18 日。PromptQuorum 未对该应用进行测试或基准评测。',
           },
         ],
       },
@@ -2696,7 +2893,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'LocalMind 是什么？',
         content: [
           '**LocalMind 是一款用 Flutter 开发的聊天应用，会把你的输入发送到手机上的模型，或发送到你自己选择的服务器或服务商。** 据 [README](https://github.com/abdulmominsakib/localmind) 介绍，设备端模型是通过 llama.cpp 运行的 GGUF 文件，以及 Gemma 等 LiteRT 模型；远程选项包括 [Ollama](https://ollama.com/)、[LM Studio](https://lmstudio.ai/)、[OpenRouter](https://openrouter.ai/) 和 [Requesty](https://www.requesty.ai/)。',
-          '开发者 Abdul Momin Sakib 在他的[作品集网站](https://momin.pro)上介绍了 LocalMind，并在两家应用商店以“LocalMind: Ollama & LM Studio”之名发布。可能还有其他产品也叫 LocalMind；本评测只涉及 Android 包名为 pro.momin.localmind 的这款应用。',
+          '开发者 Abdul Momin Sakib 在其[作品集网站](https://momin.pro)上列出了 LocalMind，并以“LocalMind: Ollama & LM Studio”的名称在两个商店发布。Google Play 显示的发行方名称为 uixxy，开发者网站为 momin.pro，隐私政策相同。其他产品也可能使用 LocalMind 这一名称；本评测只涉及 Android 包名为 pro.momin.localmind 的应用。',
         ],
       },
       getIt: {
@@ -2709,11 +2906,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             '平台': 'Android',
-            '获取途径': '[Google Play](https://play.google.com/store/apps/details?id=pro.momin.localmind)（免费；未显示最低 Android 版本）',
+            '获取途径': '[Google Play](https://play.google.com/store/apps/details?id=pro.momin.localmind)（免费）；构建文件要求 Android 8.0 或更高',
           },
           {
             '平台': 'iPhone / iPad',
-            '获取途径': '[App Store](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480)（免费；需要 iOS 17.6 或更高版本）',
+            '获取途径': '[App Store](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480)（免费；iOS 或 iPadOS 17.6 或更高）',
+          },
+          {
+            '平台': 'Mac（Apple 芯片）',
+            '获取途径': '[App Store](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480)（macOS 14.6 或更高）',
           },
           {
             '平台': 'Android APK',
@@ -2732,7 +2933,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '获取途径': '[GitHub](https://github.com/abdulmominsakib/localmind)（MIT）',
           },
         ],
-        note: '2026 年 10 月 17 日核实的版本与更新情况：GitHub 最新发布版本为 1.9.0（构建 95），发布于 2026 年 10 月 14 日；App Store 显示 1.9.0 于 2026 年 10 月 15 日更新；Google Play 显示 2026 年 10 月 14 日有更新，但未给出构建号。未找到专门的产品网站：Google Play 上的开发者链接指向上述作品集，仓库也没有设置主页字段。',
+        note: '2026 年 12 月 18 日查阅：App Store 显示 1.13.1（2026 年 12 月 11 日更新），并列出 Apple Vision（visionOS 1.3 或更高）；GitHub 最新版本是 2026 年 12 月 6 日发布的 1.12.2（构建号 102）；Google Play 显示 2026 年 12 月 6 日更新，但未标版本号。Android 最低版本取自构建文件（minSdk 26）。未找到专门的产品网站：Google Play 上的开发者链接指向上述作品集，仓库也未填写主页。',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -2747,7 +2948,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: '选择模型运行的位置',
-            whyItMatters: '把模型下载到手机上离线使用，或填入你的 Ollama 或 LM Studio 服务器地址，或 OpenRouter、Requesty 的 API 密钥。Play 页面建议通过 Wi-Fi 或 Tailscale 等安全隧道连接家中的服务器。',
+            whyItMatters: '下载模型到手机以离线使用，或添加你的服务器或 API 密钥。连接同一网络中的电脑时，请输入其局域网 IP 地址，而不是 localhost：Ollama 需设置 OLLAMA_HOST=0.0.0.0，LM Studio 需开启“Serve on Local Network”。Ollama 的本地 API 无需身份验证，请仅在可信网络中使用；LM Studio 建议启用身份验证。',
           },
           {
             title: '聊天、添加附件或语音输入',
@@ -2755,7 +2956,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: '按需连接 MCP 工具',
-            whyItMatters: '可在设置中全局或按聊天开启 MCP 服务器。保持关闭则模型只做普通对话。',
+            whyItMatters: 'MCP 服务器可全局或按对话开启；README 建议使用支持工具调用的模型。保持关闭即可让模型只做普通对话。',
           },
         ],
       },
@@ -2768,7 +2969,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             '后端': '设备端',
             '类型': '离线',
-            '说明': '通过 llama.cpp（llamadart）运行 GGUF 模型，以及 LiteRT 模型（flutter_gemma）',
+            '说明': 'llama.cpp 的 GGUF、LiteRT 模型；iPhone 支持 Apple MLX；支持的手机还可使用内置系统模型（Gemini Nano 或 Apple Foundation Models）',
           },
           {
             '后端': 'Ollama',
@@ -2781,7 +2982,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '说明': '包含 LM Studio 模型目录',
           },
           {
-            '后端': 'OpenRouter / Requesty',
+            '后端': 'OpenRouter / Requesty / Standard Compute',
             '类型': '云端',
             '说明': '需自备 API 密钥',
           },
@@ -2791,22 +2992,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '说明': 'llama.cpp 服务器、vLLM、LocalAI、Jan 等',
           },
         ],
-        note: '来源：README 中 2026 年 10 月 17 日的“Supported Backends”表。README 以 Gemma、Qwen 和 DeepSeek R1 作为设备端模型的示例，App Store 文字提到 Gemma 和 Llama；未找到完整的模型列表。',
+        note: '来源：README 的“Supported Backends”表格（2026 年 12 月 18 日查阅）；MLX 和内置系统模型支持来自 1.8.2 版本说明，两个系统模型的名称来自应用源代码。README 以 Gemma、Qwen、DeepSeek R1 作为设备端模型示例；未找到完整的模型列表。',
       },
       features: {
         id: 'key-features',
         title: '来源已确认的功能',
         content: [
-          '**以下每一项都来自 README、App Store 文字或 1.9.0 版本的发布说明；均未经我们独立测试。**',
+          '**以下各项均来自 README、应用商店文字或 GitHub 与 App Store 的版本说明；均未经独立测试。**',
         ],
         items: [
           '**聊天基础功能。** 流式回复、带语法高亮代码的 Markdown、LaTeX 公式、可折叠的推理日志（适用于 DeepSeek R1 等模型）、编辑并重新生成、备选回复、已保存的提示词，以及追问建议。',
-          '**语音。** 语音输入和朗读回复，朗读速度可调，并支持后台播放。',
-          '**附件与导出。** 为支持图像的模型添加照片、文档和其他文件，并可将聊天导出为 Markdown 或 PDF。',
+          '**语音。** 语音输入、语音对话，以及可调语速、支持后台播放的朗读。iPhone 版 1.13.1 说明新增了使用设备端 Kokoro 语音的语音界面。',
+          '**附件与导出。** 支持照片、文档及其他文件；对无法识图的设备端模型，应用会在手机上读取照片中的文字和物体（ML Kit）。对话可导出为 Markdown 或 PDF。',
           '**MCP 工具。** 本地或远程 MCP 服务器，带全局和按聊天的开关；1.9.0 版本为设备端 Gemma 会话新增了并行 MCP 工具调用。',
           '**角色设定与参数。** 自定义系统提示词，可调 temperature、top_p、token 上限和上下文大小，并可在对话中途切换模型。',
           '**后台生成。** 1.9.0 新增：切换聊天时回复仍会继续生成。',
-          '**历史记录、备份与同步。** 可搜索的本地历史记录，支持文件夹和置顶；备份归档；可选的端到端加密同步，目标为你自己掌控的 S3 存储桶；界面支持 15 种语言。',
+          '**历史、备份与同步。** 可搜索的本地历史（支持文件夹、置顶和标签）、备份归档、可选的端到端加密同步到你自己控制的 S3 存储桶，界面语言至少 15 种。',
+          '**网络搜索。** 默认关闭；使用 SearXNG、Brave Search 或 Tavily，读取排名靠前的页面，并向模型提供带引用的结果（1.11 版新增）。',
+          '**文档库与记忆。** 导入文本、Markdown、代码和 PDF 文件，对话可在手机上检索它们，并能跨对话保留记忆（1.12.0 版新增）。',
+          '**模型管理。** 可搜索 Hugging Face、通过网址添加模型或导入 GGUF 和 LiteRT 文件，后台下载可暂停（1.11 版新增）。',
+          '**本地 API 与图片。** 在 Android 上，应用可通过兼容 OpenAI 的端点把已加载的模型提供给其他应用；回复中还可包含你自己的 Stable Diffusion 服务器生成的图片。',
         ],
       },
       privacy: {
@@ -2815,6 +3020,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**各来源的隐私说法一致：政策称 LocalMind 不使用分析或跟踪工具，也没有中央服务器；Google Play 的“数据安全”栏声明“未收集任何数据”和“未与第三方共享数据”，App Store 的隐私标签显示“未收集数据”。** [隐私政策](https://momin.pro/privacy-policy-localmind)指出，对话、设置和角色设定都保存在设备上。',
           '请求会直接发往你所配置的服务器或服务商：按政策所述，发往本地服务器的流量不会离开你的网络；使用云服务商时，密钥和请求直接发给该服务商，由其按自身条款处理。',
+          '部分可选功能会向外发送数据。网络搜索会发送到你配置的搜索服务，云端提供商会收到你的消息。Android 本地 API 指南指出，其他设备发来的 HTTP 流量未加密，请仅在可信网络中使用，避免端口转发。',
         ],
         callouts: [
           {
@@ -2841,8 +3047,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '优点': '发布节奏快',
-            '实际使用中的含义': 'GitHub 上有 2026 年 9 月 9 日、9 月 30 日和 10 月 14 日的发布版本。',
-            '局限 / 注意事项': '变化快意味着应用商店的描述可能落后于 README。',
+            '实际使用中的含义': 'GitHub 显示 2026 年 9 月 9 日至 12 月 6 日期间共发布 8 个版本。',
+            '局限 / 注意事项': 'iPhone 和 Android 在同一时间可能处于不同版本。',
           },
           {
             '优点': '支持 MCP 工具',
@@ -2865,10 +3071,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '我们无法验证的内容',
         items: [
           '**实际表现。** PromptQuorum 没有运行该应用，因此未评估速度、耗电和回答质量。',
-          '**各应用商店版本包含什么。** Google Play 的描述把它说成需要 Ollama、LM Studio 或 OpenRouter 密钥的客户端，没有提到设备端模型，而 README 和 App Store 文字则有描述；来源没有说明 Android 版与 iPhone 版有何不同。',
-          '**聊天记录用哪种数据库存储。** 隐私政策写的是 Hive CE，README 写的是 ObjectBox。',
-          '**政策是否涵盖较新的功能。** 政策日期为 2026 年 4 月 1 日，未提及设备端模型、MCP 工具或 S3 同步。',
-          '**不适合桌面端用户。** 应用商店链接和发布版本中都没有 Mac、Windows 或 Linux 版本。',
+          '**两个平台是否一致。** App Store 已是 1.13.1，而 GitHub 最新 APK 是 1.12.2；现有来源未说明 Android 何时获得 1.13 的语音界面。',
+          '**聊天记录存在哪种数据库。** 隐私政策写的是 Hive CE，而 README 和应用的依赖文件写的是 ObjectBox。',
+          '**政策是否覆盖新功能。** 其日期为 2026 年 4 月 1 日，未提及设备端模型、MCP 工具、网络搜索或 S3 同步。',
+          '**没有 Windows 或 Linux 版本。** App Store 列出了搭载 Apple 芯片的 Mac，但不提供 Windows 或 Linux 下载。',
         ],
       },
       vsAlternatives: {
@@ -2910,11 +3116,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: '有桌面版吗？',
-            a: '没有提供 Mac、Windows 或 Linux 的下载。README 提到了面向大屏的分屏布局，但在桌面电脑上运行的 Ollama 或 LM Studio 仍可从手机访问。',
+            a: '没有 Windows 或 Linux 下载。App Store 列出了搭载 Apple 芯片的 Mac（macOS 14.6 或更高），README 提到面向大屏幕的分屏布局。你也可以从手机连接电脑上的 Ollama 或 LM Studio。',
           },
           {
             q: '外出时如何连接家里的服务器？',
-            a: 'Play 页面提到可以使用 Tailscale 等安全隧道；来源没有描述任何内置的远程访问功能。',
+            a: '现有来源未描述内置的远程访问功能。你需要自行搭建安全的网络通道，例如 VPN；不要把没有身份验证的 Ollama 服务器暴露到互联网上。',
           },
           {
             q: '支持推理模型吗？',
@@ -2922,11 +3128,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '删除应用后聊天记录会怎样？',
-            a: '按政策所述没有中央服务器，因此除非你手动备份过，否则对话会丢失；README 介绍了备份归档的导出和导入。',
+            a: '按政策所述没有中央服务器，因此除非你备份过或启用过 S3 同步，否则对话会丢失；README 介绍了备份归档的导出和导入。',
           },
           {
-            q: '在哪里可以阅读源代码？',
+            q: 'LocalMind 在 GitHub 上的源代码在哪里？',
             a: '完整代码位于 GitHub 的 [LocalMind 仓库](https://github.com/abdulmominsakib/localmind)，采用 MIT 许可证。',
+          },
+          {
+            q: 'LocalMind 能离线使用吗？',
+            a: '设备端模型可以：App Store 文字称，模型下载后设备端对话可离线运行。服务器、云端和网络搜索功能需要联网。',
+          },
+          {
+            q: '如何让 LocalMind 连接 Ollama？',
+            a: '在电脑上设置 OLLAMA_HOST=0.0.0.0。在 LocalMind 中输入电脑的局域网 IP 地址和端口 11434，不要用 localhost。请把服务器放在可信网络中。',
+          },
+          {
+            q: 'LocalMind 能读取我的文档或搜索网络吗？',
+            a: '版本说明显示可以：1.12.0 新增了支持文本、Markdown、代码和 PDF 的文档库，1.11 新增了通过 SearXNG、Brave Search 或 Tavily 的可选网络搜索，默认关闭。',
           },
         ],
       },
@@ -2934,17 +3152,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '结论',
         content:
-          'LocalMind 是一个免费、MIT 许可的选择，可在 Android 或 iPhone 上与设备端小型模型聊天，或接入你自己的 Ollama、LM Studio 或 OpenRouter 环境，并附带 MCP 工具、语音和附件功能；公开的代码仓库也使其隐私说法原则上可以核查。另一方面，它是只有一位开发者的新项目，Google Play 的描述落后于 README，隐私政策也没有提到较新的功能。它适合已经运行服务器、或想用一个应用对接多个后端的人；只想要离线聊天的人可以对比 [PocketPal AI](/zh/power-local-llm/pocketpal-ai-review)，在 iPhone 上只需要 Ollama 界面的人可以看看 [Enchanted](/zh/power-local-llm/enchanted-review)。',
+          'LocalMind 是一个免费、MIT 许可的选择，可在 Android 或 iPhone 上与设备端小型模型聊天，或接入你自己的 Ollama、LM Studio 或 OpenRouter 环境，并附带 MCP 工具、语音、文档和可选的网络搜索功能；公开的代码仓库也使其隐私说法原则上可以核查。另一方面，它是一个只有一位主要开发者的新项目，iPhone 和 Android 版本可能不一致，隐私政策也没有提到较新的功能。它适合已经运行服务器、或想用一个应用对接多个后端的人；只想要离线聊天的人可以对比 [PocketPal AI](/zh/power-local-llm/pocketpal-ai-review)，在 iPhone 上只需要 Ollama 界面的人可以看看 [Enchanted](/zh/power-local-llm/enchanted-review)。',
       },
       sources: {
         id: 'sources',
         title: '资料来源',
         items: [
-          '[Google Play 上的 LocalMind](https://play.google.com/store/apps/details?id=pro.momin.localmind) — 描述、开发者链接、下载量、评分、数据安全栏目和更新日期，核实于 2026 年 10 月 17 日。',
-          '[App Store 上的 LocalMind](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480) — 描述、版本、更新日期、系统要求和隐私标签。',
-          '[GitHub 上的 LocalMind](https://github.com/abdulmominsakib/localmind) — README、MIT 许可证、版本发布和发布说明。',
+          '[Google Play 上的 LocalMind](https://play.google.com/store/apps/details?id=pro.momin.localmind) — 描述、开发者链接、下载量、评分、数据安全栏目和更新日期，核实于 2026 年 12 月 18 日。',
+          '[App Store 上的 LocalMind](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480) — 简介、版本、版本说明、系统要求、评分和隐私标签。',
+          '[GitHub 上的 LocalMind](https://github.com/abdulmominsakib/localmind) — README、MIT 许可证、版本发布、版本说明和构建文件。',
           '[LocalMind 隐私政策](https://momin.pro/privacy-policy-localmind) — 数据处理与存储说明，2026 年 4 月 1 日起生效。',
           '[Abdul Momin Sakib](https://momin.pro) — 介绍 LocalMind 的开发者作品集。',
+          '[LocalMind 本地 API 指南](https://github.com/abdulmominsakib/localmind/blob/main/docs/local-api.md) — Android 本地服务器及其网络提示。',
+          '[Ollama 常见问题](https://docs.ollama.com/faq) — OLLAMA_HOST 设置。',
+          '[Ollama 身份验证](https://docs.ollama.com/api/authentication) — Ollama 的本地 API 无需身份验证。',
+          '[LM Studio：Serve on Local Network](https://lmstudio.ai/docs/developer/core/server/serve-on-network) — 网络访问与身份验证建议。',
         ],
       },
       relatedReading: {
@@ -2957,6 +3179,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Private Mind 评测](/zh/power-local-llm/private-mind-review) — 支持文档问答的开源离线聊天应用。',
           '[2026 年 Android 最佳本地 LLM 应用](/zh/power-local-llm/best-local-llm-apps-android-2026) — 更全面的 Android 盘点。',
           '[2026 年 iPhone 最佳本地 LLM 应用](/zh/power-local-llm/best-local-llm-apps-iphone-2026) — 更全面的 iPhone 盘点。',
+          '[Android 本地 AI 指南](/zh/power-local-llm/local-ai-on-android-guide) — 如何在手机上运行本地 LLM，或把手机当作客户端。',
+          '[iPhone 本地 AI 指南](/zh/power-local-llm/local-ai-on-iphone-guide) — iPhone 上的选择，包括可连接 Ollama 的应用。',
         ],
       },
     },
@@ -2965,21 +3189,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-17',
-    dateModified: '2026-10-17',
-    next_refresh_due: '2027-04-17',
+    dateModified: '2026-12-18',
+    next_refresh_due: '2027-06-18',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/localmind-review-hero-ko.webp',
     title: 'LocalMind 리뷰: 기기 내 모델과 자체 서버 모델용 무료 채팅 앱',
     seoTitle: 'LocalMind 리뷰: 무료 Android·iPhone LLM 채팅',
     intro:
-      'LocalMind는 독립 개발자 [Abdul Momin Sakib](https://momin.pro)이 만든 Android·iPhone용 무료 MIT 라이선스 채팅 앱입니다. 입력한 내용을 휴대폰 안의 모델이나 사용자가 고른 서버 또는 제공업체(Ollama, LM Studio, OpenRouter, OpenAI 호환 엔드포인트)로 보냅니다. 이 리뷰는 2026년 10월 17일에 확인한 [Google Play 정보](https://play.google.com/store/apps/details?id=pro.momin.localmind), [App Store 정보](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480), [개인정보 처리방침](https://momin.pro/privacy-policy-localmind), 공개 [GitHub 저장소](https://github.com/abdulmominsakib/localmind)를 바탕으로 하며, PromptQuorum은 앱을 직접 사용해 보지 않았습니다.',
+      'LocalMind는 독립 개발자 [Abdul Momin Sakib](https://momin.pro)이 만든 Android·iPhone용 무료 MIT 라이선스 채팅 앱입니다. 입력한 내용을 휴대폰 안의 모델이나 사용자가 고른 서버 또는 제공업체(Ollama, LM Studio, OpenRouter, OpenAI 호환 엔드포인트)로 보냅니다. 이 리뷰는 2026년 12월 18일에 확인한 [Google Play 정보](https://play.google.com/store/apps/details?id=pro.momin.localmind), [App Store 정보](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480), [개인정보 처리방침](https://momin.pro/privacy-policy-localmind), 공개 [GitHub 저장소](https://github.com/abdulmominsakib/localmind)를 바탕으로 하며, PromptQuorum은 앱을 직접 사용해 보지 않았습니다.',
     metaDescription:
       'LocalMind 리뷰: 기기 내 모델, Ollama, LM Studio, OpenRouter를 지원하는 무료 MIT 라이선스 Android·iPhone 채팅 앱. 백엔드, 개인정보, 한계.',
     twitterDescription:
       'LocalMind 리뷰: 기기 내 모델이나 직접 운영하는 Ollama·LM Studio 서버와 쓰는 오픈 소스 Android·iPhone 채팅 앱. MCP 도구와 미확인 사항도 다룹니다.',
     audience:
       '로컬 또는 자체 호스팅 언어 모델용 무료 오픈 소스 채팅 앱을 찾는 Android·iPhone 사용자로, 지원하는 백엔드, 기기에 남는 데이터, 출처로 확인되지 않는 내용을 알고 싶은 분.',
-    readTime: '8분 읽기',
+    readTime: '10분 읽기',
     educationalLevel: 'Beginner',
     affiliateDisclosure: false,
     primaryTerm: 'LocalMind 리뷰',
@@ -2995,19 +3219,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Gemma', 'Qwen', 'DeepSeek R1', 'Llama'],
     current_hardware_mentioned: ['Android', 'iPhone', 'iPad'],
     leadAnswerBlock:
-      '**LocalMind(버전 1.9.0, 2026년 10월 14일 출시)는 휴대폰에서 작은 모델을 실행할 수 있고 사용자가 직접 관리하는 서버에도 연결할 수 있는 무료 MIT 라이선스 채팅 앱입니다.** 계정이 필요 없으며, 연결 대상은 Ollama, LM Studio, OpenAI 호환 서버, 그리고 본인 API 키를 쓰는 OpenRouter 또는 Requesty입니다. 스토어 페이지를 읽을 때 염두에 둘 점이 하나 있습니다. Google Play 설명은 이 앱을 원격 클라이언트로만 소개합니다.',
+      '**LocalMind는 Android와 iPhone용 무료 MIT 라이선스 채팅 앱입니다. 소형 모델을 휴대폰에서 실행하거나 Ollama, LM Studio, OpenRouter 또는 OpenAI 호환 서버에 연결합니다.** iPhone 버전은 1.13.1이며, GitHub의 최신 Android 릴리스는 1.12.2입니다.',
     quickAnswerTop: {
       ko: {
         question: 'LocalMind는 무료이고 오픈 소스이며 개인정보가 보호됩니까?',
         answer:
-          '게시 정보와 저장소에 따르면 그렇습니다. 앱은 무료이고 광고나 구매 항목이 표시되지 않으며, 코드는 MIT 라이선스이고, 두 스토어 모두 데이터를 수집하지 않는다고 표시합니다. 네트워크 트래픽은 사용자가 설정한 서버 또는 제공업체로만 갑니다.',
+          '게시 정보와 저장소에 따르면 그렇습니다. 앱은 무료이고 광고나 구매 항목이 표시되지 않으며, 코드는 MIT 라이선스이고, 두 스토어 모두 데이터를 수집하지 않는다고 표시합니다. 채팅 요청은 설정한 서버나 제공업체로 직접 전송됩니다. 모델 다운로드와 웹 검색, MCP 도구, 동기화 같은 선택 기능도 네트워크를 사용합니다.',
         bullets: [
           '[Google Play](https://play.google.com/store/apps/details?id=pro.momin.localmind)와 [App Store](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480)에서 무료. APK와 소스 코드는 [GitHub](https://github.com/abdulmominsakib/localmind)에 있습니다.',
-          '백엔드: 기기 내 GGUF·LiteRT 모델, Ollama, LM Studio, OpenRouter, Requesty, OpenAI 호환 서버.',
-          '채팅 부가 기능: 추론 과정 표시, 음성 입력과 읽어 주기, 파일·사진 첨부, 페르소나, MCP 도구.',
-          '2026년 10월 17일 기준 스토어 지표: Google Play 다운로드 10K+, 리뷰 279건에서 4.4점, 미국 App Store 평점 13건에서 4.7점, GitHub 별 281개.',
+          '백엔드: 기기 내 GGUF·LiteRT 모델, Ollama, LM Studio, OpenRouter, Requesty, Standard Compute, OpenAI 호환 서버를 지원합니다.',
+          '채팅 기능: 추론 표시, 음성, 파일·사진 첨부, 문서 라이브러리, 메모리, 페르소나, 선택적 웹 검색, MCP 도구를 제공합니다.',
+          `스토어 지표(2026년 12월 18일 확인): Google Play 다운로드 10K+, 리뷰 506개에 별점 4.6, 미국 App Store 평가 27개에 별점 4.4, GitHub 스타 ${st.ko('localmind')}개입니다.`,
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -3039,20 +3263,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: 'plain-terms',
-            text: '스토어에서 설치하고 모델을 실행할 위치를 고르면 계정 없이 채팅할 수 있으며, 입력 내용은 선택한 서버 또는 제공업체만 받습니다.',
+            text: '스토어에서 설치하고 모델을 실행할 위치를 고르면 계정 없이 채팅할 수 있습니다. 입력 내용은 선택한 서버나 제공업체로 전송되며, 선택 기능인 웹 검색이나 MCP 도구를 쓰면 일부가 그쪽에도 전달됩니다.',
           },
         ],
         items: [
-          '개발자: 독립 Flutter 개발자 Abdul Momin Sakib. 공개 저장소는 2026년 4월에 만들어졌고 기여자 여섯 명이 표기되어 있어, 아직 젊은 프로젝트입니다.',
+          '개발자: 독립 Flutter 개발자 Abdul Momin Sakib입니다. 공개 저장소는 2026년 4월에 만들어졌고 README에 기여자 13명이 올라 있어 아직 초기 프로젝트입니다.',
           '플랫폼: Android와 iPhone. Google Play 또는 App Store에서 설치하며, GitHub의 각 릴리스에도 APK가 첨부됩니다.',
-          '최신성: GitHub 릴리스 1.9.0이 2026년 10월 14일에 나왔고 App Store도 같은 버전을 2026년 10월 15일 업데이트로 표시해, 활발히 관리되고 있는 것으로 보입니다.',
+          '업데이트 현황: 소스의 마지막 업데이트는 2026년 12월 15일입니다. App Store에는 1.13.1(2026년 12월 11일), GitHub 최신 릴리스는 1.12.2(2026년 12월 6일)이며 Google Play에도 같은 날 업데이트가 표시됩니다.',
           '모델: 기기 내 소형 GGUF·LiteRT 모델, 또는 서버나 제공업체가 노출하는 모든 모델.',
-          '미해결 사항: 스토어 페이지와 README가 앱을 서로 다르게 설명합니다. 아래 확인하지 못한 사항을 참고하세요.',
+          '남은 의문: 개인정보처리방침은 2026년 4월자이며 새 기능을 다루지 않습니다. 아래의 확인하지 못한 항목을 참고하십시오.',
         ],
         callouts: [
           {
             type: 'note',
-            text: '이 리뷰는 2026년 10월 17일에 확인한 Google Play·App Store 정보, 개인정보 처리방침, 개발자 사이트, 공개 GitHub 저장소(README, 라이선스, 릴리스, 릴리스 노트)를 바탕으로 합니다. PromptQuorum은 앱을 테스트하거나 벤치마크하지 않았습니다.',
+            text: '이 리뷰는 2026년 12월 18일에 확인한 Google Play·App Store 정보, 개인정보 처리방침, 개발자 사이트, 공개 GitHub 저장소(README, 라이선스, 릴리스, 릴리스 노트)를 바탕으로 합니다. PromptQuorum은 앱을 테스트하거나 벤치마크하지 않았습니다.',
           },
         ],
       },
@@ -3061,7 +3285,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'LocalMind란 무엇인가?',
         content: [
           '**LocalMind는 Flutter로 만든 채팅 앱으로, 입력 내용을 휴대폰 안의 모델이나 사용자가 고른 서버 또는 제공업체로 보냅니다.** [README](https://github.com/abdulmominsakib/localmind)에 따르면 기기 내 모델은 llama.cpp로 실행하는 GGUF 파일과 Gemma 같은 LiteRT 모델이며, 원격 옵션으로는 [Ollama](https://ollama.com/), [LM Studio](https://lmstudio.ai/), [OpenRouter](https://openrouter.ai/), [Requesty](https://www.requesty.ai/)가 있습니다.',
-          '개발자 Abdul Momin Sakib은 자신의 [포트폴리오 사이트](https://momin.pro)에 LocalMind를 소개하고 두 스토어에 "LocalMind: Ollama & LM Studio"라는 이름으로 게시했습니다. LocalMind라는 이름을 쓰는 다른 제품이 있을 수 있으며, 이 리뷰는 Android 패키지 이름이 pro.momin.localmind인 앱만 다룹니다.',
+          '개발자 Abdul Momin Sakib는 [포트폴리오 사이트](https://momin.pro)에 LocalMind를 소개하고 두 스토어에 "LocalMind: Ollama & LM Studio"라는 이름으로 게시합니다. Google Play의 게시자명은 uixxy로 표시되며, 개발자 웹사이트는 momin.pro이고 개인정보처리방침도 같습니다. LocalMind라는 이름의 다른 제품이 있을 수 있으며, 이 리뷰는 Android 패키지명이 pro.momin.localmind인 앱만 다룹니다.',
         ],
       },
       getIt: {
@@ -3074,11 +3298,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             '플랫폼': 'Android',
-            '받는 곳': '[Google Play](https://play.google.com/store/apps/details?id=pro.momin.localmind) (무료, 최소 Android 버전은 표시되지 않음)',
+            '받는 곳': '[Google Play](https://play.google.com/store/apps/details?id=pro.momin.localmind) (무료), 빌드 파일 기준 Android 8.0 이상',
           },
           {
             '플랫폼': 'iPhone / iPad',
-            '받는 곳': '[App Store](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480) (무료, iOS 17.6 이상)',
+            '받는 곳': '[App Store](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480) (무료, iOS 또는 iPadOS 17.6 이상)',
+          },
+          {
+            '플랫폼': 'Mac(Apple Silicon)',
+            '받는 곳': '[App Store](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480) (macOS 14.6 이상)',
           },
           {
             '플랫폼': 'Android APK',
@@ -3097,7 +3325,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '받는 곳': '[GitHub](https://github.com/abdulmominsakib/localmind) (MIT)',
           },
         ],
-        note: '2026년 10월 17일에 확인한 버전과 최신성: GitHub 최신 릴리스는 1.9.0(빌드 95)로 2026년 10월 14일에 게시되었고, App Store는 1.9.0을 2026년 10월 15일 업데이트로 표시하며, Google Play는 빌드 번호 없이 2026년 10월 14일 업데이트를 표시합니다. 별도의 제품 웹사이트는 찾지 못했습니다. Google Play의 개발자 링크는 위 포트폴리오로 연결되고, 저장소에도 홈페이지 항목이 없습니다.',
+        note: '2026년 12월 18일 확인: App Store는 1.13.1(2026년 12월 11일 업데이트)이며 Apple Vision(visionOS 1.3 이상)도 표시합니다. GitHub 최신 릴리스는 2026년 12월 6일에 공개된 1.12.2(빌드 102)이고, Google Play는 버전 번호 없이 2026년 12월 6일 업데이트를 표시합니다. Android 최소 버전은 빌드 파일(minSdk 26)에서 확인했습니다. 별도의 제품 웹사이트는 찾지 못했습니다. Google Play의 개발자 링크는 위 포트폴리오로 연결되며 저장소에는 홈페이지 항목이 없습니다.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -3112,7 +3340,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: '모델을 실행할 위치 선택',
-            whyItMatters: '오프라인으로 쓰려면 모델을 휴대폰에 내려받고, 그렇지 않으면 Ollama나 LM Studio 서버 주소 또는 OpenRouter·Requesty API 키를 입력합니다. Play 정보에는 집 서버에 접속할 때 Wi-Fi나 Tailscale 같은 보안 터널을 쓸 수 있다고 나와 있습니다.',
+            whyItMatters: '오프라인에서 쓰려면 모델을 휴대폰에 내려받고, 그렇지 않으면 서버나 API 키를 추가합니다. 같은 네트워크의 컴퓨터에는 localhost가 아닌 LAN IP 주소를 입력합니다. Ollama는 OLLAMA_HOST=0.0.0.0을 설정하고, LM Studio는 "Serve on Local Network"를 켭니다. Ollama의 로컬 API는 인증이 필요 없으므로 신뢰할 수 있는 네트워크에서만 사용하십시오. LM Studio는 인증 활성화를 권장합니다.',
           },
           {
             title: '채팅, 첨부, 음성 입력',
@@ -3120,7 +3348,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: '필요하면 MCP 도구 연결',
-            whyItMatters: 'MCP 서버는 설정에서 전체 또는 채팅별로 켤 수 있습니다. 끄고 두면 모델은 일반 대화만 합니다.',
+            whyItMatters: 'MCP 서버는 전체 또는 채팅별로 켤 수 있으며, README는 도구 호출을 지원하는 모델을 사용하라고 안내합니다. 꺼 두면 모델은 일반 대화만 합니다.',
           },
         ],
       },
@@ -3133,7 +3361,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             '백엔드': '기기 내',
             '유형': '오프라인',
-            '비고': 'llama.cpp(llamadart)로 실행하는 GGUF 모델과 LiteRT 모델(flutter_gemma)',
+            '비고': 'llama.cpp GGUF, LiteRT 모델, iPhone의 Apple MLX, 지원 기기의 내장 시스템 모델(Gemini Nano 또는 Apple Foundation Models)',
           },
           {
             '백엔드': 'Ollama',
@@ -3146,7 +3374,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '비고': 'LM Studio 모델 카탈로그 포함',
           },
           {
-            '백엔드': 'OpenRouter / Requesty',
+            '백엔드': 'OpenRouter / Requesty / Standard Compute',
             '유형': '클라우드',
             '비고': '본인 API 키 필요',
           },
@@ -3156,22 +3384,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '비고': 'llama.cpp 서버, vLLM, LocalAI, Jan 등',
           },
         ],
-        note: '출처: 2026년 10월 17일 기준 README의 "Supported Backends" 표. README는 기기 내 모델 예시로 Gemma, Qwen, DeepSeek R1을 들고, App Store 설명은 Gemma와 Llama를 언급합니다. 전체 모델 목록은 찾지 못했습니다.',
+        note: '출처: README의 "Supported Backends" 표(2026년 12월 18일 확인). MLX와 내장 시스템 모델 지원은 1.8.2 릴리스 노트에, 두 시스템 모델의 이름은 앱 소스 코드에 근거합니다. README는 기기 내 모델의 예로 Gemma, Qwen, DeepSeek R1을 들며, 전체 모델 목록은 찾지 못했습니다.',
       },
       features: {
         id: 'key-features',
         title: '출처로 확인되는 기능',
         content: [
-          '**아래 항목은 모두 README, App Store 설명 또는 1.9.0 릴리스 노트에서 가져왔으며, 직접 테스트한 것은 없습니다.**',
+          '**아래 항목은 모두 README, 스토어 설명, GitHub와 App Store의 릴리스 노트에서 가져왔으며 독립적으로 테스트하지 않았습니다.**',
         ],
         items: [
           '**채팅 기본 기능.** 스트리밍 응답, 구문 강조 코드가 있는 마크다운, LaTeX 수식, DeepSeek R1 같은 모델용 접이식 추론 로그, 수정 후 다시 생성, 대체 응답, 저장한 프롬프트, 후속 질문 제안.',
-          '**음성.** 음성 입력과 응답 읽어 주기(속도 조절 및 백그라운드 재생 지원).',
-          '**첨부와 내보내기.** 이미지를 이해하는 모델용 사진·문서·기타 파일 첨부, 채팅을 마크다운이나 PDF로 내보내기.',
+          '**음성.** 음성 입력, 음성 대화, 속도 조절과 백그라운드 재생을 지원하는 읽어 주기를 제공합니다. iPhone용 1.13.1 노트에는 기기 내 Kokoro 음성을 사용하는 음성 화면이 추가되었습니다.',
+          '**첨부와 내보내기.** 사진, 문서, 기타 파일을 첨부할 수 있습니다. 이미지를 볼 수 없는 기기 내 모델의 경우 앱이 휴대폰에서 사진 속 글자와 사물을 읽어 냅니다(ML Kit). 채팅은 Markdown이나 PDF로 내보낼 수 있습니다.',
           '**MCP 도구.** 로컬 또는 원격 MCP 서버를 전체·채팅별 스위치로 관리. 1.9.0에서 기기 내 Gemma 세션의 병렬 MCP 도구 호출이 추가되었습니다.',
           '**페르소나와 파라미터.** 사용자 지정 시스템 프롬프트, temperature·top_p·토큰 한도·컨텍스트 크기 조절, 대화 도중 모델 교체.',
           '**백그라운드 생성.** 1.9.0에서 추가: 채팅을 전환해도 응답이 계속 생성됩니다.',
-          '**기록, 백업, 동기화.** 폴더와 고정을 지원하는 검색 가능한 로컬 기록, 백업 아카이브, 직접 관리하는 S3 버킷으로의 선택적 종단간 암호화 동기화, 15개 언어 인터페이스.',
+          '**기록, 백업, 동기화.** 폴더, 고정, 태그를 지원하는 검색 가능한 로컬 기록, 백업 아카이브, 직접 관리하는 S3 버킷과의 선택적 종단 간 암호화 동기화, 15개 이상 언어의 인터페이스를 제공합니다.',
+          '**웹 검색.** 기본값은 꺼짐입니다. SearXNG, Brave Search 또는 Tavily를 사용해 상위 페이지를 읽고 출처가 표시된 결과를 모델에 전달합니다(1.11에서 추가).',
+          '**라이브러리와 메모리.** 텍스트, Markdown, 코드, PDF 파일을 가져오면 채팅이 휴대폰에서 검색할 수 있고, 채팅 간 기억을 유지합니다(1.12.0에서 추가).',
+          '**모델 관리자.** Hugging Face 검색, URL로 모델 추가, GGUF·LiteRT 파일 가져오기를 지원하며 백그라운드 다운로드는 일시 중지할 수 있습니다(1.11에서 추가).',
+          '**로컬 API와 이미지.** Android에서는 불러온 모델을 OpenAI 호환 엔드포인트로 다른 앱에 제공할 수 있습니다. 직접 운영하는 Stable Diffusion 서버가 그린 이미지를 답변에 포함할 수도 있습니다.',
         ],
       },
       privacy: {
@@ -3180,6 +3412,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**개인정보 관련 표시는 출처 간에 일치합니다. 처리방침은 LocalMind가 분석·추적 도구를 쓰지 않고 중앙 서버도 없다고 밝히고, Google Play의 "데이터 보안" 항목은 "수집되는 데이터 없음"과 "제3자와 공유되는 데이터 없음"을, App Store 개인정보 라벨은 "데이터 수집 안 함"을 표시합니다.** [개인정보 처리방침](https://momin.pro/privacy-policy-localmind)은 대화, 설정, 페르소나가 기기에만 저장된다고 밝힙니다.',
           '요청은 사용자가 설정한 서버나 제공업체로 직접 갑니다. 처리방침에 따르면 로컬 서버로 가는 트래픽은 사용자의 네트워크를 벗어나지 않으며, 클라우드 제공업체의 경우 키와 요청이 제공업체로 바로 전달되어 해당 업체의 약관에 따라 처리됩니다.',
+          '일부 선택 기능은 데이터를 외부로 보냅니다. 웹 검색은 설정한 검색 서비스로, 클라우드 제공업체에는 메시지가 전송됩니다. Android 로컬 API 안내에 따르면 다른 기기에서 오는 HTTP 트래픽은 암호화되지 않으므로 신뢰할 수 있는 네트워크에서만 사용하고 포트 포워딩은 피하십시오.',
         ],
         callouts: [
           {
@@ -3206,8 +3439,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '이점': '빠른 릴리스 주기',
-            '실제 사용에서의 의미': 'GitHub에는 2026년 9월 9일, 9월 30일, 10월 14일 릴리스가 있습니다.',
-            '한계 / 유의사항': '변화가 빨라 스토어 설명이 README보다 늦을 수 있습니다.',
+            '실제 사용에서의 의미': 'GitHub에는 2026년 9월 9일부터 12월 6일까지 릴리스 8개가 있습니다.',
+            '한계 / 유의사항': '같은 시점에 iPhone과 Android의 버전이 다를 수 있습니다.',
           },
           {
             '이점': 'MCP 도구 지원',
@@ -3230,10 +3463,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '확인하지 못한 사항',
         items: [
           '**실제 성능.** PromptQuorum이 앱을 실행하지 않았으므로 속도, 배터리 사용량, 답변 품질은 평가하지 않았습니다.',
-          '**스토어별 빌드의 내용.** Google Play 설명은 Ollama, LM Studio 또는 OpenRouter 키가 필요한 클라이언트로 소개하며 기기 내 모델은 언급하지 않지만, README와 App Store 설명은 기기 내 모델을 설명합니다. Android와 iPhone 빌드가 어떻게 다른지는 출처에 나와 있지 않습니다.',
-          '**채팅을 저장하는 데이터베이스.** 개인정보 처리방침은 Hive CE를, README는 ObjectBox를 언급합니다.',
-          '**처리방침이 최신 기능을 포함하는지.** 처리방침의 날짜는 2026년 4월 1일이며 기기 내 모델, MCP 도구, S3 동기화는 언급하지 않습니다.',
-          '**데스크톱 사용자에게는 맞지 않습니다.** 스토어 링크와 릴리스에는 Mac, Windows, Linux용 빌드가 없습니다.',
+          '**두 플랫폼이 같은지 여부.** App Store는 1.13.1이고 GitHub의 최신 APK는 1.12.2입니다. Android에 1.13의 음성 화면이 언제 제공되는지는 출처에 없습니다.',
+          '**채팅을 저장하는 데이터베이스.** 개인정보처리방침은 Hive CE를, README와 앱의 의존성 파일은 ObjectBox를 명시합니다.',
+          '**방침이 새 기능을 다루는지 여부.** 2026년 4월 1일자이며 기기 내 모델, MCP 도구, 웹 검색, S3 동기화를 언급하지 않습니다.',
+          '**Windows·Linux 버전 없음.** App Store에는 Apple Silicon Mac이 표시되지만 Windows나 Linux용 다운로드는 제공되지 않습니다.',
         ],
       },
       vsAlternatives: {
@@ -3275,11 +3508,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: '데스크톱 버전이 있나요?',
-            a: 'Mac, Windows, Linux용 다운로드는 제공되지 않습니다. README는 대화면용 분할 보기를 언급하지만, 데스크톱에서 실행 중인 Ollama나 LM Studio에는 휴대폰에서 접속할 수 있습니다.',
+            a: 'Windows나 Linux용 다운로드는 없습니다. App Store에는 Apple Silicon Mac(macOS 14.6 이상)이 표시되며, README는 큰 화면용 분할 보기를 언급합니다. 휴대폰에서 컴퓨터의 Ollama나 LM Studio에 접속할 수도 있습니다.',
           },
           {
             q: '밖에서 집 서버에 접속하려면 어떻게 하나요?',
-            a: 'Play 정보는 Tailscale 같은 보안 터널을 선택지로 듭니다. 앱에 내장된 원격 접속 기능은 출처에 설명되어 있지 않습니다.',
+            a: '출처에는 내장된 원격 접속 기능 설명이 없습니다. VPN처럼 직접 마련한 안전한 네트워크 경로가 필요하며, 인증 없는 Ollama 서버를 인터넷에 노출하지 마십시오.',
           },
           {
             q: '추론 모델에서도 동작하나요?',
@@ -3287,11 +3520,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '앱을 삭제하면 채팅은 어떻게 되나요?',
-            a: '처리방침에 따르면 중앙 서버가 없으므로 수동으로 백업하지 않았다면 대화는 사라집니다. README는 백업 아카이브 내보내기와 가져오기를 설명합니다.',
+            a: '처리방침에 따르면 중앙 서버가 없으므로 백업했거나 S3 동기화를 켜 두지 않았다면 대화는 사라집니다. README는 백업 아카이브 내보내기와 가져오기를 설명합니다.',
           },
           {
-            q: '소스 코드는 어디서 읽을 수 있나요?',
+            q: 'LocalMind의 GitHub 소스 코드는 어디에 있습니까?',
             a: '전체 코드는 GitHub의 [LocalMind 저장소](https://github.com/abdulmominsakib/localmind)에 MIT 라이선스로 공개되어 있습니다.',
+          },
+          {
+            q: 'LocalMind는 오프라인에서 작동합니까?',
+            a: '기기 내 모델은 가능합니다. App Store 설명에 따르면 모델을 내려받은 뒤에는 기기 내 채팅이 오프라인으로 작동합니다. 서버, 클라우드, 웹 검색 기능에는 네트워크가 필요합니다.',
+          },
+          {
+            q: 'LocalMind를 Ollama에 어떻게 연결합니까?',
+            a: '컴퓨터에서 OLLAMA_HOST=0.0.0.0을 설정합니다. LocalMind에는 localhost가 아니라 컴퓨터의 LAN IP 주소와 포트 11434를 입력합니다. 서버는 신뢰할 수 있는 네트워크에 두십시오.',
+          },
+          {
+            q: 'LocalMind가 문서를 읽거나 웹을 검색할 수 있습니까?',
+            a: '릴리스 노트에 따르면 가능합니다. 1.12.0에서 텍스트, Markdown, 코드, PDF용 라이브러리가, 1.11에서 SearXNG, Brave Search, Tavily를 통한 선택적 웹 검색이 추가되었으며 검색은 기본값이 꺼짐입니다.',
           },
         ],
       },
@@ -3299,17 +3544,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '결론',
         content:
-          'LocalMind는 Android나 iPhone에서 기기 내 소형 모델 또는 본인의 Ollama, LM Studio, OpenRouter 환경과 채팅할 수 있는 무료 MIT 라이선스 앱이며, MCP 도구, 음성, 첨부 기능을 더했습니다. 공개 저장소가 있어 개인정보 관련 표시를 원칙적으로 확인할 수 있습니다. 반면 개발자 한 명의 젊은 프로젝트이고, Google Play 설명이 README보다 늦으며, 개인정보 처리방침은 최신 기능을 언급하지 않습니다. 이미 서버를 운영하거나 여러 백엔드를 한 앱에서 쓰고 싶은 분에게 맞으며, 오프라인 채팅만 원한다면 [PocketPal AI](/ko/power-local-llm/pocketpal-ai-review)를, iPhone에서 Ollama용 화면만 필요하다면 [Enchanted](/ko/power-local-llm/enchanted-review)를 비교해 보세요.',
+          'LocalMind는 Android나 iPhone에서 기기 내 소형 모델 또는 본인의 Ollama, LM Studio, OpenRouter 환경과 채팅할 수 있는 무료 MIT 라이선스 앱이며, MCP 도구, 음성, 문서, 선택적 웹 검색 기능을 더했습니다. 공개 저장소가 있어 개인정보 관련 표시를 원칙적으로 확인할 수 있습니다. 반면 주 개발자가 한 명인 젊은 프로젝트이고, iPhone과 Android의 버전이 다를 수 있으며, 개인정보 처리방침은 최신 기능을 언급하지 않습니다. 이미 서버를 운영하거나 여러 백엔드를 한 앱에서 쓰고 싶은 분에게 맞으며, 오프라인 채팅만 원한다면 [PocketPal AI](/ko/power-local-llm/pocketpal-ai-review)를, iPhone에서 Ollama용 화면만 필요하다면 [Enchanted](/ko/power-local-llm/enchanted-review)를 비교해 보세요.',
       },
       sources: {
         id: 'sources',
         title: '출처',
         items: [
-          '[Google Play의 LocalMind](https://play.google.com/store/apps/details?id=pro.momin.localmind) — 설명, 개발자 링크, 다운로드 수, 평점, 데이터 보안 항목, 업데이트 날짜. 2026년 10월 17일 확인.',
-          '[App Store의 LocalMind](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480) — 설명, 버전, 업데이트 날짜, 요구 사항, 개인정보 라벨.',
-          '[GitHub의 LocalMind](https://github.com/abdulmominsakib/localmind) — README, MIT 라이선스, 릴리스, 릴리스 노트.',
+          '[Google Play의 LocalMind](https://play.google.com/store/apps/details?id=pro.momin.localmind) — 설명, 개발자 링크, 다운로드 수, 평점, 데이터 보안 항목, 업데이트 날짜. 2026년 12월 18일 확인.',
+          '[App Store의 LocalMind](https://apps.apple.com/us/app/localmind-ollama-lm-studio/id6777025480) — 설명, 버전, 릴리스 노트, 요구 사항, 평점, 개인정보 라벨.',
+          '[GitHub의 LocalMind](https://github.com/abdulmominsakib/localmind) — README, MIT 라이선스, 릴리스, 릴리스 노트, 빌드 파일.',
           '[LocalMind 개인정보 처리방침](https://momin.pro/privacy-policy-localmind) — 데이터 처리와 저장에 관한 설명. 2026년 4월 1일부터 시행.',
           '[Abdul Momin Sakib](https://momin.pro) — LocalMind를 소개하는 개발자 포트폴리오.',
+          '[LocalMind 로컬 API 안내](https://github.com/abdulmominsakib/localmind/blob/main/docs/local-api.md) — Android 로컬 서버와 네트워크 주의 사항.',
+          '[Ollama FAQ](https://docs.ollama.com/faq) — OLLAMA_HOST 설정.',
+          '[Ollama 인증](https://docs.ollama.com/api/authentication) — Ollama의 로컬 API는 인증이 필요 없음.',
+          '[LM Studio: Serve on Local Network](https://lmstudio.ai/docs/developer/core/server/serve-on-network) — 네트워크 접속과 인증 권장.',
         ],
       },
       relatedReading: {
@@ -3322,6 +3571,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Private Mind 리뷰](/ko/power-local-llm/private-mind-review) — 문서 질의응답을 갖춘 오픈 소스 오프라인 채팅 앱.',
           '[2026년 Android용 로컬 LLM 앱 추천](/ko/power-local-llm/best-local-llm-apps-android-2026) — Android용 더 폭넓은 정리.',
           '[2026년 iPhone용 로컬 LLM 앱 추천](/ko/power-local-llm/best-local-llm-apps-iphone-2026) — iPhone용 더 폭넓은 정리.',
+          '[Android 로컬 AI 가이드](/ko/power-local-llm/local-ai-on-android-guide) — 휴대폰에서 로컬 LLM을 실행하거나 클라이언트로 쓰는 방법.',
+          '[iPhone 로컬 AI 가이드](/ko/power-local-llm/local-ai-on-iphone-guide) — Ollama에 연결하는 앱을 포함한 iPhone 선택지.',
         ],
       },
     },
