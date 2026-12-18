@@ -725,8 +725,9 @@
 
 The integrity script reports every replaced line as a removal. All listed lines were read. The page was rewritten because the
 product changed: operator now named, new account codes, new plans, Google Play app, new legal pages (11 December 2026).
-Line numbers follow the script's list (EN #1-73). DE (#74-137), ES (#138-203), FR (#204-267), JA (#268-331), PT (#332-398),
-AR (#399-464), ZH (#465-524) and KO (#525-590) are the translations of the same EN lines (title/seoTitle lines included) and are
+Counts after the review fixes: 588 removed or replaced lines, 722 new text lines, copy overlap 0.
+Line numbers follow the script's full list (EN #1-73). DE (#74-137), ES (#138-203), FR (#204-267), JA (#268-331), PT (#332-396),
+AR (#397-462), ZH (#463-522) and KO (#523-588) are the translations of the same EN lines (title/seoTitle lines included) and are
 justified by the matching EN entry below; each was replaced by the new translation of the same slot.
 
 | EN line(s) | What it said | Why it was replaced | Where the content lives now |
@@ -748,4 +749,11 @@ justified by the matching EN entry below; each was replaced by the new translati
 | 60-64 | Sources dated 23 October | Re-checked; terms, Android, Encrypted Mode, Local Mode, Play added | Sources |
 | 65-73 | Hand-written JSON-LD (schema, breadcrumbSchema) with non-www URLs and an inline author object | Fails the URL and author gate; the renderer builds TechArticle and BreadcrumbList with www URLs and authorPerson() | page-helpers.tsx (checked in rendered HTML) |
 
-Deliberately not carried over: the "uncensored output is your responsibility" sentence and the coding-setup tutorial mention.
+Deliberately not carried over: the coding-setup tutorial mention (not a risk statement; the tutorials are not part of the review).
+The "uncensored output is your responsibility" sentence was restored in all 9 locales (safety section; terms: you are responsible for how you use the output).
+
+## Changes after independent review (2026-12-18)
+
+All 9 locales: storage cell names encrypted synced copies; automatic sync with an account code (attributed to the privacy policy);
+sensitive-data advice now follows the policy; frontier models need Basic or higher, uncensored ones Pro or higher (FAQ and Pay As You Go cell);
+payment cell names Stripe; guest limits moved to the website source line. AR: client apps, not customers, publish code. DE/ES: a hash is no longer called encryption.

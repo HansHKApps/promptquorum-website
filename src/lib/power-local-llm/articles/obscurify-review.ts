@@ -48,7 +48,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         answer: 'Guest chat is free with limits. According to the privacy policy, readable prompts and replies are not stored, but the model provider receives the text. Neither was independently tested.',
         bullets: [
           'Guests get one model, DeepSeek V4 Flash, and 30 messages an hour.',
-          'For sensitive text, pick a model labelled ZDR (zero data retention) or use Local Mode.',
+          'Do not send health or similarly sensitive data to a cloud model (the policy says so); for private text, Local Mode keeps the prompt on your device.',
           'The terms exclude the United Kingdom and users under 18.',
         ],
         updatedDate: '2026-12',
@@ -159,7 +159,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'Plan': 'Pay As You Go',
             'Price': '$0 a month',
-            'What it includes': 'Billing per token, no monthly fee',
+            'What it includes': 'Per token; no frontier or uncensored models',
           },
           {
             'Plan': 'Basic',
@@ -192,7 +192,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '**Chat.** Streaming answers, web search, collapsible reasoning and attachments; documents are read on your device and sent as text.',
-          '**Chat history.** Stored in your browser or on your phone. The site also offers encrypted sync between devices, but its own pages differ on which accounts or plans get it.',
+          '**Chat history.** Stored in your browser or on your phone. The site also offers encrypted sync between devices, but its own pages differ on which accounts or plans get it. The privacy policy says that with an account code, saved chats sync automatically once you sign in, and that you can turn this off.',
           '**Private sessions.** In signed-in web and Android chat, each conversation is paid with blind-signed vouchers (RFC 9474), which the site says stops it from linking chats to an account. API requests are tied to your account unless you run the open-source proxy.',
           '**Encrypted Mode.** For 18 open models running in Intel TDX hardware enclaves, prompts are encrypted on your device so that the Obscurify.ai server cannot read them, according to the site. Images are not supported.',
           '**API.** OpenAI- and Anthropic-compatible; the pricing page says it works on every plan. The site also offers image generation.',
@@ -205,14 +205,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Safety, Privacy and Data Flow',
         content: [
           '**According to the privacy policy (updated 11 December 2026), readable chat prompts and replies are not saved on its servers.** Conversations are held in memory for up to 1 hour and then deleted. Synced copies are encrypted with a key the operator says it never receives.',
-          '**The biggest limit is the model provider.** Obscurify.ai says it removes metadata such as your IP address before forwarding, but the provider still gets the text. For models without the ZDR label, its policy may allow it to keep or train on what it receives, and the label itself rests on providers\' published policies, not on separately negotiated agreements. The policy says there are no third-party analytics or advertising trackers, and asks you not to put health or other sensitive data in a prompt.',
+          '**The biggest limit is the model provider.** Obscurify.ai says it removes metadata such as your IP address before forwarding, but the provider still gets the text. For models without the ZDR label, its policy may allow it to keep or train on what it receives, and the label itself rests on providers\' published policies, not on separately negotiated agreements. The policy says there are no third-party analytics or advertising trackers, and asks you not to put health or other sensitive data in a prompt. Uncensored models are offered; what you generate with them is your responsibility.',
           '**Signed-in use leaves records.** The policy lists billing records (user ID, cost, token count, model name and time) and a login cookie that lasts 30 days. It also describes ad-click reporting to Google or Meta, which it says is switched off today.',
         ],
         columns: ['Question', 'What the sources say'],
         rows: [
           {
             'Question': 'Are chats stored?',
-            'What the sources say': 'Not in readable form; up to 1 hour in memory',
+            'What the sources say': 'Not readable; 1 h in memory, synced copies encrypted',
           },
           {
             'Question': 'What is logged?',
@@ -224,7 +224,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'Question': 'Can a payment be traced?',
-            'What the sources say': 'Top-up: yes; blind voucher: no',
+            'What the sources say': 'Top-up: yes; voucher: not to account (Stripe sees card)',
           },
           {
             'Question': 'Who may use it?',
@@ -308,11 +308,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Is Obscurify.ai safe to use?',
-            a: 'It asks for no identity and says it stores no readable chats, but the model provider receives your prompt and the live server code is not public. For sensitive text, choose a ZDR or encrypted model, or one on your own device.',
+            a: 'It asks for no identity and says it stores no readable chats, but the model provider receives your prompt and the live server code is not public. Do not send health or similarly sensitive data to a cloud model (the policy says so); for private text, Local Mode keeps the prompt on your device.',
           },
           {
             q: 'Is Obscurify.ai free or limited?',
-            a: 'Both: guest chat is free but limited to one model and an hourly message cap; other models are paid from a prepaid balance.',
+            a: 'Both: guest chat is free but limited to one model and an hourly message cap; other models are paid from a prepaid balance. Frontier models need Basic or higher, uncensored ones Pro or higher.',
           },
           {
             q: 'How do I pay without linking the payment to my account?',
@@ -337,8 +337,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Sources',
         items: [
-          '[Obscurify.ai website](https://obscurify.ai) and [About page](https://obscurify.ai/about) — product description, operator and launch date, checked 18 December 2026.',
-          '[Obscurify.ai pricing](https://obscurify.ai/pricing) — guest limits, plans and billing, checked 18 December 2026.',
+          '[Obscurify.ai website](https://obscurify.ai) and [About page](https://obscurify.ai/about) — product description, operator and launch date, guest limits, checked 18 December 2026.',
+          '[Obscurify.ai pricing](https://obscurify.ai/pricing) — plans and billing, checked 18 December 2026.',
           '[Privacy policy](https://obscurify.ai/privacy) and [Terms of Service](https://obscurify.ai/terms) — data, retention, providers, payments and eligibility; both updated 11 December 2026.',
           '[Encrypted Mode page](https://obscurify.ai/end-to-end-encrypted-ai-chat) and [Local Mode tutorial](https://obscurify.ai/tutorials/local_mode) — how the two modes work and their limits, checked 18 December 2026.',
           '[Obscurify-ai on GitHub](https://github.com/Obscurify-ai) — source code, licences, releases and READMEs, checked 18 December 2026.',
@@ -394,7 +394,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         answer: 'Der Gast-Chat ist kostenlos, aber begrenzt. Laut Datenschutzerklärung werden lesbare Eingaben und Antworten nicht gespeichert, doch der Modellanbieter erhält den Text. Beides wurde nicht unabhängig getestet.',
         bullets: [
           'Gäste erhalten ein Modell, DeepSeek V4 Flash, und 30 Nachrichten pro Stunde.',
-          'Wählen Sie für sensible Texte ein Modell mit dem Label ZDR (Zero Data Retention) oder den lokalen Modus.',
+          'Geben Sie keine Gesundheits- oder ähnlich sensiblen Daten in ein Cloud-Modell ein (so die Erklärung); im lokalen Modus bleibt die Eingabe auf Ihrem Gerät.',
           'Die Nutzungsbedingungen schließen das Vereinigte Königreich und Personen unter 18 Jahren aus.',
         ],
         updatedDate: '2026-12',
@@ -449,7 +449,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'what-is-obscurify',
         title: 'Was ist Obscurify.ai?',
         content: [
-          '**Laut seiner Website sitzt Obscurify.ai zwischen Ihnen und den Modellanbietern, entfernt identifizierende Angaben wie Ihre IP-Adresse aus jeder Anfrage und leitet sie unter eigenen Zugangsdaten weiter.** Sie brauchen keine E-Mail-Adresse, Telefonnummer, keinen Benutzernamen und kein Passwort. Das Konto ist ein zufälliger Code aus 20 Zeichen, den Sie sichern müssen, weil der Dienst nur eine verschlüsselte Kopie (Hash) speichert und ihn nicht wiederherstellen kann (ältere Konten haben eine 16-stellige Nummer).',
+          '**Laut seiner Website sitzt Obscurify.ai zwischen Ihnen und den Modellanbietern, entfernt identifizierende Angaben wie Ihre IP-Adresse aus jeder Anfrage und leitet sie unter eigenen Zugangsdaten weiter.** Sie brauchen keine E-Mail-Adresse, Telefonnummer, keinen Benutzernamen und kein Passwort. Das Konto ist ein zufälliger Code aus 20 Zeichen, den Sie sichern müssen, weil der Dienst nur eine unkenntlich gemachte Kopie (Hash) speichert und ihn nicht wiederherstellen kann (ältere Konten haben eine 16-stellige Nummer).',
           'Der lokale Modus führt kleine offene GGUF-Modelle über llama.cpp, kompiliert zu WebAssembly, auf der CPU im Browser aus. Die Anleitung der Website nennt als Obergrenze etwa 3 Milliarden Parameter, nur Text, und etwa 4 Token pro Sekunde mit Qwen 2.5 0.5B sowie etwa 1 mit Llama 3.2 3B; das sind Angaben des Betreibers. Laut Anleitung verlässt während des Chats keine Netzwerkanfrage den Tab.',
           '**Die Website gibt an, von der CryptoTalks LLC in den USA betrieben zu werden und im November 2023 als CryptoTalks gestartet zu sein.** Laut Anbieter wurde der Dienst im Juli 2025 in Obscurify.ai umbenannt und ist seit März 2024 auf Monerica gelistet; diese beiden Daten hat PromptQuorum nicht überprüft, auch nicht die Firma in einem Register. Die GitHub-Repositories sind jünger: Das erste stammt vom 21. Oktober 2026. „Obscurify“ ohne Zusatz ist zudem eine nicht verwandte Spotify-Statistik-App.',
         ],
@@ -505,7 +505,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'Tarif': 'Pay As You Go',
             'Preis': '0 $ im Monat',
-            'Enthalten': 'Abrechnung pro Token, keine Grundgebühr',
+            'Enthalten': 'Pro Token; keine Frontier- oder unzensierten Modelle',
           },
           {
             'Tarif': 'Basic',
@@ -538,7 +538,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '**Chat.** Streaming-Antworten, Websuche, einklappbare Denkschritte und Anhänge; Dokumente werden auf Ihrem Gerät gelesen und als Text gesendet.',
-          '**Chatverlauf.** Er liegt in Ihrem Browser oder auf Ihrem Telefon. Die Website bietet auch eine verschlüsselte Synchronisierung zwischen Geräten an, doch ihre Seiten widersprechen sich, welche Konten oder Tarife sie erhalten.',
+          '**Chatverlauf.** Er liegt in Ihrem Browser oder auf Ihrem Telefon. Die Website bietet auch eine verschlüsselte Synchronisierung zwischen Geräten an, doch ihre Seiten widersprechen sich, welche Konten oder Tarife sie erhalten. Laut Datenschutzerklärung werden mit einem Kontocode gespeicherte Chats nach der Anmeldung automatisch synchronisiert; das lässt sich abschalten.',
           '**Private Sitzungen.** Im angemeldeten Web- und Android-Chat wird jede Unterhaltung mit blind signierten Gutscheinen (RFC 9474) bezahlt; laut Website kann sie Chats so keinem Konto zuordnen. API-Anfragen sind an Ihr Konto gebunden, solange Sie nicht den quelloffenen Proxy nutzen.',
           '**Verschlüsselter Modus.** Bei 18 offenen Modellen in Intel-TDX-Hardware-Enklaven werden Eingaben auf Ihrem Gerät verschlüsselt, sodass der Server von Obscurify.ai sie laut Website nicht lesen kann. Bilder werden nicht unterstützt.',
           '**API.** OpenAI- und Anthropic-kompatibel; laut Preisseite in jedem Tarif nutzbar. Die Website bietet auch Bildgenerierung an.',
@@ -551,14 +551,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Sicherheit, Datenschutz und Datenfluss',
         content: [
           '**Laut Datenschutzerklärung (Stand 11. Dezember 2026) werden lesbare Chat-Eingaben und Antworten nicht auf den Servern gespeichert.** Unterhaltungen bleiben bis zu 1 Stunde im Arbeitsspeicher und werden dann gelöscht. Synchronisierte Kopien sind mit einem Schlüssel verschlüsselt, den der Betreiber nach eigener Angabe nie erhält.',
-          '**Die größte Grenze ist der Modellanbieter.** Obscurify.ai entfernt laut eigener Angabe vor der Weiterleitung Metadaten wie Ihre IP-Adresse, doch den Text erhält der Anbieter trotzdem. Bei Modellen ohne ZDR-Label darf er ihn laut seiner Richtlinie womöglich speichern oder zum Training nutzen, und das Label selbst beruht auf veröffentlichten Richtlinien der Anbieter, nicht auf gesondert ausgehandelten Verträgen. Laut Erklärung gibt es keine Analyse- oder Werbe-Tracker von Dritten, und Sie sollen keine Gesundheits- oder anderen sensiblen Daten eingeben.',
+          '**Die größte Grenze ist der Modellanbieter.** Obscurify.ai entfernt laut eigener Angabe vor der Weiterleitung Metadaten wie Ihre IP-Adresse, doch den Text erhält der Anbieter trotzdem. Bei Modellen ohne ZDR-Label darf er ihn laut seiner Richtlinie womöglich speichern oder zum Training nutzen, und das Label selbst beruht auf veröffentlichten Richtlinien der Anbieter, nicht auf gesondert ausgehandelten Verträgen. Laut Erklärung gibt es keine Analyse- oder Werbe-Tracker von Dritten, und Sie sollen keine Gesundheits- oder anderen sensiblen Daten eingeben. Unzensierte Modelle werden angeboten; für die damit erzeugten Inhalte sind Sie selbst verantwortlich.',
           '**Angemeldete Nutzung hinterlässt Datensätze.** Die Erklärung nennt Abrechnungsdaten (Nutzer-ID, Kosten, Tokenzahl, Modellname und Zeitpunkt) sowie ein Login-Cookie mit 30 Tagen Laufzeit. Sie beschreibt außerdem eine Meldung von Anzeigenklicks an Google oder Meta, die laut Erklärung derzeit abgeschaltet ist.',
         ],
         columns: ['Frage', 'Was die Quellen sagen'],
         rows: [
           {
             'Frage': 'Werden Chats gespeichert?',
-            'Was die Quellen sagen': 'Nicht lesbar; bis 1 Stunde im Arbeitsspeicher',
+            'Was die Quellen sagen': 'Nicht lesbar; 1 Std. im RAM, Sync-Kopien verschlüsselt',
           },
           {
             'Frage': 'Was wird protokolliert?',
@@ -570,7 +570,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'Frage': 'Ist eine Zahlung nachverfolgbar?',
-            'Was die Quellen sagen': 'Aufladungen ja; Blind-Gutscheine nicht',
+            'Was die Quellen sagen': 'Aufladung ja; Gutschein: nicht zum Konto (Stripe sieht Karte)',
           },
           {
             'Frage': 'Wer darf es nutzen?',
@@ -654,11 +654,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Ist Obscurify.ai sicher?',
-            a: 'Der Dienst verlangt keine Identität und speichert laut eigener Angabe keine lesbaren Chats, aber der Modellanbieter erhält Ihre Eingabe, und der Code des Servers ist nicht öffentlich. Wählen Sie für sensible Texte ein ZDR- oder verschlüsseltes Modell oder eines auf Ihrem eigenen Gerät.',
+            a: 'Der Dienst verlangt keine Identität und speichert laut eigener Angabe keine lesbaren Chats, aber der Modellanbieter erhält Ihre Eingabe, und der Code des Servers ist nicht öffentlich. Geben Sie keine Gesundheits- oder ähnlich sensiblen Daten in ein Cloud-Modell ein (so die Erklärung); im lokalen Modus bleibt die Eingabe auf Ihrem Gerät.',
           },
           {
             q: 'Ist Obscurify.ai kostenlos oder eingeschränkt?',
-            a: 'Beides: Der Gast-Chat ist kostenlos, aber auf ein Modell und eine stündliche Nachrichtenzahl begrenzt; andere Modelle werden aus einem Prepaid-Guthaben bezahlt.',
+            a: 'Beides: Der Gast-Chat ist kostenlos, aber auf ein Modell und eine stündliche Nachrichtenzahl begrenzt; andere Modelle werden aus einem Prepaid-Guthaben bezahlt. Frontier-Modelle gibt es ab Basic, unzensierte ab Pro.',
           },
           {
             q: 'Wie bezahle ich, ohne die Zahlung mit meinem Konto zu verknüpfen?',
@@ -683,8 +683,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Quellen',
         items: [
-          '[Obscurify.ai-Website](https://obscurify.ai) und [Seite „About“](https://obscurify.ai/about) — Produktbeschreibung, Betreiber und Startdatum, geprüft am 18. Dezember 2026.',
-          '[Obscurify.ai-Preise](https://obscurify.ai/pricing) — Gast-Limits, Tarife und Abrechnung, geprüft am 18. Dezember 2026.',
+          '[Obscurify.ai-Website](https://obscurify.ai) und [Seite „About“](https://obscurify.ai/about) — Produktbeschreibung, Betreiber und Startdatum, Gast-Limits, geprüft am 18. Dezember 2026.',
+          '[Obscurify.ai-Preise](https://obscurify.ai/pricing) — Tarife und Abrechnung, geprüft am 18. Dezember 2026.',
           '[Datenschutzerklärung](https://obscurify.ai/privacy) und [Nutzungsbedingungen](https://obscurify.ai/terms) — Daten, Speicherdauer, Anbieter, Zahlungen und Zulassung; beide aktualisiert am 11. Dezember 2026.',
           '[Seite zum verschlüsselten Modus](https://obscurify.ai/end-to-end-encrypted-ai-chat) und [Anleitung zum lokalen Modus](https://obscurify.ai/tutorials/local_mode) — Funktionsweise und Grenzen beider Modi, geprüft am 18. Dezember 2026.',
           '[Obscurify-ai auf GitHub](https://github.com/Obscurify-ai) — Quellcode, Lizenzen, Releases und READMEs, geprüft am 18. Dezember 2026.',
@@ -740,7 +740,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         answer: 'El chat de invitado es gratuito pero limitado. Según la política de privacidad, las consultas y respuestas legibles no se guardan, pero el proveedor del modelo recibe el texto. Ninguna de las dos cosas se probó de forma independiente.',
         bullets: [
           'Los invitados tienen un solo modelo, DeepSeek V4 Flash, y 30 mensajes por hora.',
-          'Para texto sensible, elige un modelo con la etiqueta ZDR (sin retención de datos) o el modo local.',
+          'No envíes datos de salud u otros igual de sensibles a un modelo en la nube (lo dice la política); en el modo local la consulta no sale de tu dispositivo.',
           'Los términos excluyen el Reino Unido y a los menores de 18 años.',
         ],
         updatedDate: '2026-12',
@@ -795,7 +795,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'what-is-obscurify',
         title: '¿Qué es Obscurify.ai?',
         content: [
-          '**Según su sitio web, Obscurify.ai se sitúa entre tú y los proveedores de modelos, elimina de cada petición datos identificativos como tu dirección IP y la reenvía con sus propias credenciales.** No necesitas correo, teléfono, nombre de usuario ni contraseña. La cuenta es un código aleatorio de 20 caracteres que debes guardar, porque el servicio solo conserva una copia cifrada (hash) y no puede recuperarlo (las cuentas antiguas tienen un número de 16 dígitos).',
+          '**Según su sitio web, Obscurify.ai se sitúa entre tú y los proveedores de modelos, elimina de cada petición datos identificativos como tu dirección IP y la reenvía con sus propias credenciales.** No necesitas correo, teléfono, nombre de usuario ni contraseña. La cuenta es un código aleatorio de 20 caracteres que debes guardar, porque el servicio solo conserva una copia codificada (hash) y no puede recuperarlo (las cuentas antiguas tienen un número de 16 dígitos).',
           'El modo local ejecuta modelos GGUF abiertos pequeños en el navegador mediante llama.cpp compilado a WebAssembly, en la CPU. El tutorial del sitio sitúa el techo en unos 3000 millones de parámetros, solo texto, e indica unos 4 tokens por segundo con Qwen 2.5 0.5B y alrededor de 1 con Llama 3.2 3B; son cifras del operador. Según el tutorial, ninguna petición de red sale de la pestaña mientras chateas.',
           '**El sitio afirma que lo opera CryptoTalks LLC en Estados Unidos y que se lanzó como CryptoTalks en noviembre de 2023.** El creador indicó a PromptQuorum que pasó a llamarse Obscurify.ai en julio de 2025 y figura en Monerica desde marzo de 2024; PromptQuorum no verificó esas dos fechas ni la empresa en un registro. Los repositorios de GitHub son más recientes: el primero es del 21 de octubre de 2026. «Obscurify» a secas es además una app de estadísticas de Spotify sin relación.',
         ],
@@ -851,7 +851,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'Plan': 'Pay As You Go',
             'Precio': '0 $ al mes',
-            'Qué incluye': 'Cobro por token, sin cuota mensual',
+            'Qué incluye': 'Por token; sin modelos punteros ni sin censura',
           },
           {
             'Plan': 'Basic',
@@ -884,7 +884,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '**Chat.** Respuestas en streaming, búsqueda web, razonamiento plegable y adjuntos; los documentos se leen en tu dispositivo y se envían como texto.',
-          '**Historial.** Se guarda en tu navegador o en tu teléfono. El sitio ofrece además sincronización cifrada entre dispositivos, pero sus propias páginas difieren sobre qué cuentas o planes la incluyen.',
+          '**Historial.** Se guarda en tu navegador o en tu teléfono. El sitio ofrece además sincronización cifrada entre dispositivos, pero sus propias páginas difieren sobre qué cuentas o planes la incluyen. Según la política de privacidad, con un código de cuenta los chats guardados se sincronizan automáticamente al iniciar sesión, y puedes desactivarlo.',
           '**Sesiones privadas.** En el chat web y Android con sesión iniciada, cada conversación se paga con vales de firma ciega (RFC 9474), lo que según el sitio le impide vincular los chats a una cuenta. Las peticiones por API quedan ligadas a tu cuenta salvo que uses el proxy de código abierto.',
           '**Modo cifrado.** Para 18 modelos abiertos que se ejecutan en enclaves de hardware Intel TDX, las consultas se cifran en tu dispositivo para que el servidor de Obscurify.ai no pueda leerlas, según el sitio. No admite imágenes.',
           '**API.** Compatible con OpenAI y Anthropic; la página de precios dice que funciona en todos los planes. El sitio ofrece además generación de imágenes.',
@@ -897,14 +897,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Seguridad, privacidad y flujo de datos',
         content: [
           '**Según la política de privacidad (actualizada el 11 de diciembre de 2026), las consultas y respuestas de chat legibles no se guardan en sus servidores.** Las conversaciones se mantienen en memoria hasta 1 hora y luego se eliminan. Las copias sincronizadas se cifran con una clave que el operador dice no recibir nunca.',
-          '**El mayor límite es el proveedor del modelo.** Obscurify.ai afirma eliminar metadatos como tu dirección IP antes de reenviar, pero el proveedor recibe igualmente el texto. En los modelos sin etiqueta ZDR, su política puede permitirle conservarlo o usarlo para entrenar, y la propia etiqueta se basa en las políticas publicadas de los proveedores, no en acuerdos negociados aparte. La política indica que no hay rastreadores de analítica ni publicidad de terceros y pide no introducir datos de salud u otros datos sensibles.',
+          '**El mayor límite es el proveedor del modelo.** Obscurify.ai afirma eliminar metadatos como tu dirección IP antes de reenviar, pero el proveedor recibe igualmente el texto. En los modelos sin etiqueta ZDR, su política puede permitirle conservarlo o usarlo para entrenar, y la propia etiqueta se basa en las políticas publicadas de los proveedores, no en acuerdos negociados aparte. La política indica que no hay rastreadores de analítica ni publicidad de terceros y pide no introducir datos de salud u otros datos sensibles. Se ofrecen modelos sin censura; lo que generes con ellos es responsabilidad tuya.',
           '**El uso con sesión iniciada deja registros.** La política enumera datos de facturación (ID de usuario, coste, número de tokens, nombre del modelo y fecha) y una cookie de inicio de sesión que dura 30 días. También describe el envío de clics en anuncios a Google o Meta, que según dice está desactivado hoy.',
         ],
         columns: ['Pregunta', 'Qué dicen las fuentes'],
         rows: [
           {
             'Pregunta': '¿Se guardan los chats?',
-            'Qué dicen las fuentes': 'No legibles; hasta 1 hora en memoria',
+            'Qué dicen las fuentes': 'No legibles; 1 h en memoria, copias sync cifradas',
           },
           {
             'Pregunta': '¿Qué se registra?',
@@ -916,7 +916,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'Pregunta': '¿Se puede rastrear un pago?',
-            'Qué dicen las fuentes': 'Recarga: sí; vale ciego: no',
+            'Qué dicen las fuentes': 'Recarga sí; vale: no a la cuenta (Stripe ve la tarjeta)',
           },
           {
             'Pregunta': '¿Quién puede usarlo?',
@@ -1000,11 +1000,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: '¿Es seguro usar Obscurify.ai?',
-            a: 'No pide identidad y afirma no guardar chats legibles, pero el proveedor del modelo recibe tu consulta y el código del servidor no es público. Para texto sensible, elige un modelo ZDR o cifrado, o uno en tu propio dispositivo.',
+            a: 'No pide identidad y afirma no guardar chats legibles, pero el proveedor del modelo recibe tu consulta y el código del servidor no es público. No envíes datos de salud u otros igual de sensibles a un modelo en la nube (lo dice la política); en el modo local la consulta no sale de tu dispositivo.',
           },
           {
             q: '¿Obscurify.ai es gratis o limitado?',
-            a: 'Las dos cosas: el chat de invitado es gratis pero se limita a un modelo y a un tope de mensajes por hora; los demás modelos se pagan con saldo prepago.',
+            a: 'Las dos cosas: el chat de invitado es gratis pero se limita a un modelo y a un tope de mensajes por hora; los demás modelos se pagan con saldo prepago. Los modelos punteros requieren Basic o superior; los sin censura, Pro o superior.',
           },
           {
             q: '¿Cómo pago sin vincular el pago a mi cuenta?',
@@ -1029,8 +1029,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Fuentes',
         items: [
-          '[Sitio de Obscurify.ai](https://obscurify.ai) y [página About](https://obscurify.ai/about) — descripción del producto, operador y fecha de lanzamiento, revisados el 18 de diciembre de 2026.',
-          '[Precios de Obscurify.ai](https://obscurify.ai/pricing) — límites de invitado, planes y facturación, revisados el 18 de diciembre de 2026.',
+          '[Sitio de Obscurify.ai](https://obscurify.ai) y [página About](https://obscurify.ai/about) — descripción del producto, operador y fecha de lanzamiento, límites de invitado, revisados el 18 de diciembre de 2026.',
+          '[Precios de Obscurify.ai](https://obscurify.ai/pricing) — planes y facturación, revisados el 18 de diciembre de 2026.',
           '[Política de privacidad](https://obscurify.ai/privacy) y [términos del servicio](https://obscurify.ai/terms) — datos, retención, proveedores, pagos y requisitos; ambos actualizados el 11 de diciembre de 2026.',
           '[Página del modo cifrado](https://obscurify.ai/end-to-end-encrypted-ai-chat) y [tutorial del modo local](https://obscurify.ai/tutorials/local_mode) — funcionamiento y límites de ambos modos, revisados el 18 de diciembre de 2026.',
           '[Obscurify-ai en GitHub](https://github.com/Obscurify-ai) — código fuente, licencias, versiones y README, revisados el 18 de diciembre de 2026.',
@@ -1086,7 +1086,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         answer: 'Le chat invité est gratuit mais limité. Selon la politique de confidentialité, les requêtes et réponses lisibles ne sont pas stockées, mais le fournisseur du modèle reçoit le texte. Ni l\'un ni l\'autre n\'a été testé de manière indépendante.',
         bullets: [
           'Les invités disposent d\'un seul modèle, DeepSeek V4 Flash, et de 30 messages par heure.',
-          'Pour un texte sensible, choisissez un modèle étiqueté ZDR (zéro conservation des données) ou le mode local.',
+          'N\'envoyez pas de données de santé ou aussi sensibles à un modèle cloud (la politique le demande) ; en mode local, la requête reste sur votre appareil.',
           'Les conditions excluent le Royaume-Uni et les moins de 18 ans.',
         ],
         updatedDate: '2026-12',
@@ -1197,7 +1197,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'Offre': 'Pay As You Go',
             'Prix': '0 $ par mois',
-            'Contenu': 'Facturation au token, sans frais mensuels',
+            'Contenu': 'Au token ; ni modèles de pointe ni non censurés',
           },
           {
             'Offre': 'Basic',
@@ -1230,7 +1230,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '**Chat.** Réponses en continu, recherche web, raisonnement repliable et pièces jointes ; les documents sont lus sur votre appareil et envoyés sous forme de texte.',
-          '**Historique.** Il est conservé dans votre navigateur ou sur votre téléphone. Le site propose aussi une synchronisation chiffrée entre appareils, mais ses propres pages divergent sur les comptes ou offres qui en bénéficient.',
+          '**Historique.** Il est conservé dans votre navigateur ou sur votre téléphone. Le site propose aussi une synchronisation chiffrée entre appareils, mais ses propres pages divergent sur les comptes ou offres qui en bénéficient. Selon la politique de confidentialité, avec un code de compte, les chats enregistrés se synchronisent automatiquement après connexion ; vous pouvez désactiver cette option.',
           '**Sessions privées.** Dans le chat web et Android avec un compte connecté, chaque conversation est payée avec des bons à signature aveugle (RFC 9474), ce qui, selon le site, l\'empêche de relier les chats à un compte. Les requêtes API sont rattachées à votre compte, sauf avec le proxy open source.',
           '**Mode chiffré.** Pour 18 modèles ouverts exécutés dans des enclaves matérielles Intel TDX, les requêtes sont chiffrées sur votre appareil afin que le serveur d\'Obscurify.ai ne puisse pas les lire, selon le site. Les images ne sont pas prises en charge.',
           '**API.** Compatible OpenAI et Anthropic ; la page des tarifs indique qu\'elle fonctionne avec toutes les offres. Le site propose aussi la génération d\'images.',
@@ -1243,14 +1243,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Sécurité, confidentialité et flux de données',
         content: [
           '**Selon la politique de confidentialité (mise à jour le 11 décembre 2026), les requêtes et réponses de chat lisibles ne sont pas enregistrées sur ses serveurs.** Les conversations sont gardées en mémoire jusqu\'à 1 heure, puis supprimées. Les copies synchronisées sont chiffrées avec une clé que l\'exploitant dit ne jamais recevoir.',
-          '**La principale limite est le fournisseur du modèle.** Obscurify.ai dit retirer les métadonnées comme votre adresse IP avant la transmission, mais le fournisseur reçoit quand même le texte. Pour les modèles sans étiquette ZDR, sa politique peut lui permettre de le conserver ou de l\'utiliser pour l\'entraînement, et l\'étiquette elle-même repose sur les politiques publiées des fournisseurs, pas sur des accords négociés séparément. La politique indique qu\'il n\'y a aucun traceur d\'analyse ou de publicité tiers et demande de ne pas saisir de données de santé ou d\'autres données sensibles.',
+          '**La principale limite est le fournisseur du modèle.** Obscurify.ai dit retirer les métadonnées comme votre adresse IP avant la transmission, mais le fournisseur reçoit quand même le texte. Pour les modèles sans étiquette ZDR, sa politique peut lui permettre de le conserver ou de l\'utiliser pour l\'entraînement, et l\'étiquette elle-même repose sur les politiques publiées des fournisseurs, pas sur des accords négociés séparément. La politique indique qu\'il n\'y a aucun traceur d\'analyse ou de publicité tiers et demande de ne pas saisir de données de santé ou d\'autres données sensibles. Des modèles non censurés sont proposés ; ce que vous générez avec eux relève de votre responsabilité.',
           '**L\'usage avec un compte connecté laisse des traces.** La politique mentionne des données de facturation (identifiant utilisateur, coût, nombre de tokens, nom du modèle et horodatage) et un cookie de connexion de 30 jours. Elle décrit aussi un signalement des clics publicitaires à Google ou Meta, désactivé à ce jour selon elle.',
         ],
         columns: ['Question', 'Ce que disent les sources'],
         rows: [
           {
             'Question': 'Les chats sont-ils stockés ?',
-            'Ce que disent les sources': 'Pas en clair ; jusqu\'à 1 heure en mémoire',
+            'Ce que disent les sources': 'Pas en clair ; 1 h en mémoire, copies sync chiffrées',
           },
           {
             'Question': 'Que journalise-t-on ?',
@@ -1262,7 +1262,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'Question': 'Un paiement est-il traçable ?',
-            'Ce que disent les sources': 'Recharge : oui ; bon aveugle : non',
+            'Ce que disent les sources': 'Recharge oui ; bon : pas au compte (Stripe voit la carte)',
           },
           {
             'Question': 'Qui peut l\'utiliser ?',
@@ -1346,11 +1346,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Obscurify.ai est-il sûr ?',
-            a: 'Il ne demande aucune identité et dit ne stocker aucun chat lisible, mais le fournisseur du modèle reçoit votre requête et le code du serveur n\'est pas public. Pour un texte sensible, choisissez un modèle ZDR ou chiffré, ou un modèle sur votre propre appareil.',
+            a: 'Il ne demande aucune identité et dit ne stocker aucun chat lisible, mais le fournisseur du modèle reçoit votre requête et le code du serveur n\'est pas public. N\'envoyez pas de données de santé ou aussi sensibles à un modèle cloud (la politique le demande) ; en mode local, la requête reste sur votre appareil.',
           },
           {
             q: 'Obscurify.ai est-il gratuit ou limité ?',
-            a: 'Les deux : le chat invité est gratuit mais limité à un modèle et à un nombre de messages par heure ; les autres modèles sont payés sur un solde prépayé.',
+            a: 'Les deux : le chat invité est gratuit mais limité à un modèle et à un nombre de messages par heure ; les autres modèles sont payés sur un solde prépayé. Les modèles de pointe exigent au moins Basic, les non censurés au moins Pro.',
           },
           {
             q: 'Comment payer sans relier le paiement à mon compte ?',
@@ -1375,8 +1375,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Sources',
         items: [
-          '[Site d\'Obscurify.ai](https://obscurify.ai) et [page About](https://obscurify.ai/about) — description du produit, exploitant et date de lancement, vérifiés le 18 décembre 2026.',
-          '[Tarifs d\'Obscurify.ai](https://obscurify.ai/pricing) — limites invité, offres et facturation, vérifiés le 18 décembre 2026.',
+          '[Site d\'Obscurify.ai](https://obscurify.ai) et [page About](https://obscurify.ai/about) — description du produit, exploitant et date de lancement, limites invité, vérifiés le 18 décembre 2026.',
+          '[Tarifs d\'Obscurify.ai](https://obscurify.ai/pricing) — offres et facturation, vérifiés le 18 décembre 2026.',
           '[Politique de confidentialité](https://obscurify.ai/privacy) et [conditions d\'utilisation](https://obscurify.ai/terms) — données, conservation, fournisseurs, paiements et éligibilité ; mises à jour le 11 décembre 2026.',
           '[Page du mode chiffré](https://obscurify.ai/end-to-end-encrypted-ai-chat) et [tutoriel du mode local](https://obscurify.ai/tutorials/local_mode) — fonctionnement et limites des deux modes, vérifiés le 18 décembre 2026.',
           '[Obscurify-ai sur GitHub](https://github.com/Obscurify-ai) — code source, licences, versions et README, vérifiés le 18 décembre 2026.',
@@ -1432,7 +1432,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         answer: 'ゲストチャットは無料ですが制限があります。プライバシーポリシーによれば、読める形の入力と回答は保存されませんが、モデル提供元はテキストを受け取ります。いずれも独立した検証はされていません。',
         bullets: [
           'ゲストが使えるモデルはDeepSeek V4 Flashのみで、1時間に30メッセージまでです。',
-          '機密性の高い内容には、ZDR（データ保持ゼロ）ラベルのモデルかローカルモードを選んでください。',
+          '健康情報などの機密データはクラウドモデルに送らないでください（ポリシーの要請）。ローカルモードでは入力は端末内にとどまります。',
           '利用規約は英国と18歳未満を対象外としています。',
         ],
         updatedDate: '2026-12',
@@ -1543,7 +1543,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'プラン': 'Pay As You Go',
             '価格': '月$0',
-            '含まれる内容': 'トークン課金、月額料金なし',
+            '含まれる内容': 'トークン課金。最先端・検閲なしモデルは対象外',
           },
           {
             'プラン': 'Basic',
@@ -1576,7 +1576,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '**チャット。** ストリーミング回答、ウェブ検索、折りたためる推論表示、添付ファイル。文書は端末上で読み取り、テキストとして送信します。',
-          '**チャット履歴。** ブラウザまたはスマートフォンに保存されます。サイトは端末間の暗号化同期も提供していますが、どのアカウントやプランが対象かはページによって異なります。',
+          '**チャット履歴。** ブラウザまたはスマートフォンに保存されます。サイトは端末間の暗号化同期も提供していますが、どのアカウントやプランが対象かはページによって異なります。プライバシーポリシーによると、アカウントコードではサインインすると保存したチャットが自動で同期され、この機能はオフにできます。',
           '**プライベートセッション。** サインインしたウェブ版とAndroid版のチャットでは、会話ごとにブラインド署名バウチャー（RFC 9474）で支払います。サイトによると、これによりチャットをアカウントに結び付けられなくなります。APIリクエストは、オープンソースのプロキシを使わない限りアカウントに紐付きます。',
           '**暗号化モード。** Intel TDXのハードウェアエンクレーブで動く18のオープンモデルでは、入力が端末上で暗号化され、サイトによるとObscurify.aiのサーバーは内容を読めません。画像には対応していません。',
           '**API。** OpenAIとAnthropicの両形式に対応し、料金ページではすべてのプランで使えるとされています。サイトは画像生成も提供しています。',
@@ -1589,14 +1589,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '安全性、プライバシー、データの流れ',
         content: [
           '**プライバシーポリシー（2026年12月11日更新）によると、読める形のチャットの入力と回答はサーバーに保存されません。** 会話は最大1時間メモリに保持された後、削除されます。同期されたコピーは、運営者が受け取ることはないとする鍵で暗号化されます。',
-          '**最大の限界はモデル提供元です。** Obscurify.aiは転送前にIPアドレスなどのメタデータを取り除くとしていますが、提供元はテキストを受け取ります。ZDRラベルのないモデルでは、提供元の方針により保存や学習への利用が認められる場合があります。ラベル自体も、個別に交渉した契約ではなく、提供元の公開方針に基づくものです。ポリシーでは第三者の解析や広告のトラッカーはないとし、健康情報などの機密データを入力しないよう求めています。',
+          '**最大の限界はモデル提供元です。** Obscurify.aiは転送前にIPアドレスなどのメタデータを取り除くとしていますが、提供元はテキストを受け取ります。ZDRラベルのないモデルでは、提供元の方針により保存や学習への利用が認められる場合があります。ラベル自体も、個別に交渉した契約ではなく、提供元の公開方針に基づくものです。ポリシーでは第三者の解析や広告のトラッカーはないとし、健康情報などの機密データを入力しないよう求めています。無検閲モデルも提供されており、それらで生成した内容の責任は利用者にあります。',
           '**サインインして使うと記録が残ります。** ポリシーには、請求記録（ユーザーID、料金、トークン数、モデル名、日時）と30日間有効のログインCookieが記載されています。GoogleやMetaへの広告クリックの報告についても説明していますが、現在は停止しているとしています。',
         ],
         columns: ['質問', '情報源の記載'],
         rows: [
           {
             '質問': 'チャットは保存される？',
-            '情報源の記載': '読める形では不保存。メモリに最大1時間',
+            '情報源の記載': '読める形では不保存。メモリ1時間、同期分は暗号化保存',
           },
           {
             '質問': '何が記録される？',
@@ -1608,7 +1608,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '質問': '支払いは追跡できる？',
-            '情報源の記載': '通常の入金は可。ブラインド型は不可',
+            '情報源の記載': 'チャージは追跡可。バウチャーは口座と非連結（Stripeはカードを把握）',
           },
           {
             '質問': '利用できる人は？',
@@ -1692,11 +1692,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Obscurify.aiは安全ですか。',
-            a: '身元を求めず、読める形のチャットは保存しないとしていますが、モデル提供元は入力を受け取り、サーバーのコードは非公開です。機密性の高い内容には、ZDRや暗号化対応のモデル、または自分の端末上のモデルを選んでください。',
+            a: '身元を求めず、読める形のチャットは保存しないとしていますが、モデル提供元は入力を受け取り、サーバーのコードは非公開です。健康情報などの機密データはクラウドモデルに送らないでください（ポリシーの要請）。ローカルモードでは入力は端末内にとどまります。',
           },
           {
             q: 'Obscurify.aiは無料ですか、制限がありますか。',
-            a: '両方です。ゲストチャットは無料ですが、モデルは1つで1時間あたりの上限があります。ほかのモデルは前払い残高から支払います。',
+            a: '両方です。ゲストチャットは無料ですが、モデルは1つで1時間あたりの上限があります。ほかのモデルは前払い残高から支払います。最先端モデルはBasic以上、検閲なしモデルはPro以上が必要です。',
           },
           {
             q: '支払いをアカウントに結び付けないようにするには。',
@@ -1721,8 +1721,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: '出典',
         items: [
-          '[Obscurify.ai公式サイト](https://obscurify.ai)と[Aboutページ](https://obscurify.ai/about) — 製品説明、運営者、開始時期。2026年12月18日確認。',
-          '[Obscurify.aiの料金](https://obscurify.ai/pricing) — ゲストの制限、プラン、請求。2026年12月18日確認。',
+          '[Obscurify.ai公式サイト](https://obscurify.ai)と[Aboutページ](https://obscurify.ai/about) — 製品説明、運営者、開始時期、ゲストの制限。2026年12月18日確認。',
+          '[Obscurify.aiの料金](https://obscurify.ai/pricing) — プラン、請求。2026年12月18日確認。',
           '[プライバシーポリシー](https://obscurify.ai/privacy)と[利用規約](https://obscurify.ai/terms) — データ、保存期間、提供元、支払い、利用資格。いずれも2026年12月11日更新。',
           '[暗号化モードのページ](https://obscurify.ai/end-to-end-encrypted-ai-chat)と[ローカルモードのチュートリアル](https://obscurify.ai/tutorials/local_mode) — 両モードの仕組みと制限。2026年12月18日確認。',
           '[GitHubのObscurify-ai](https://github.com/Obscurify-ai) — ソースコード、ライセンス、リリース、README。2026年12月18日確認。',
@@ -1778,7 +1778,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         answer: 'O chat de visitante é gratuito, mas limitado. Segundo a política de privacidade, prompts e respostas legíveis não são armazenados, porém o provedor do modelo recebe o texto. Nada disso foi testado de forma independente.',
         bullets: [
           'Visitantes têm um único modelo, o DeepSeek V4 Flash, e 30 mensagens por hora.',
-          'Para texto sensível, escolha um modelo com o rótulo ZDR (sem retenção de dados) ou o modo local.',
+          'Não envie dados de saúde ou igualmente sensíveis a um modelo na nuvem (a política pede isso); no modo local o prompt fica no seu aparelho.',
           'Os termos excluem o Reino Unido e menores de 18 anos.',
         ],
         updatedDate: '2026-12',
@@ -1889,7 +1889,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'Plano': 'Pay As You Go',
             'Preço': 'US$ 0 por mês',
-            'O que inclui': 'Cobrança por token, sem mensalidade',
+            'O que inclui': 'Por token; sem modelos de ponta nem sem censura',
           },
           {
             'Plano': 'Basic',
@@ -1922,7 +1922,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '**Chat.** Respostas em streaming, busca na web, raciocínio recolhível e anexos; documentos são lidos no seu aparelho e enviados como texto.',
-          '**Histórico.** Fica no navegador ou no celular. O site também oferece sincronização criptografada entre aparelhos, mas as próprias páginas divergem sobre quais contas ou planos a incluem.',
+          '**Histórico.** Fica no navegador ou no celular. O site também oferece sincronização criptografada entre aparelhos, mas as próprias páginas divergem sobre quais contas ou planos a incluem. Segundo a política de privacidade, com um código de conta os chats salvos são sincronizados automaticamente após o login, e você pode desativar isso.',
           '**Sessões privadas.** No chat web e Android com login, cada conversa é paga com vouchers de assinatura cega (RFC 9474), o que, segundo o site, o impede de ligar os chats a uma conta. Requisições via API ficam ligadas à sua conta, a menos que você use o proxy de código aberto.',
           '**Modo criptografado.** Para 18 modelos abertos executados em enclaves de hardware Intel TDX, os prompts são criptografados no seu aparelho para que o servidor do Obscurify.ai não consiga lê-los, segundo o site. Não há suporte a imagens.',
           '**API.** Compatível com OpenAI e Anthropic; a página de preços diz que funciona em todos os planos. O site também oferece geração de imagens.',
@@ -1935,14 +1935,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Segurança, privacidade e fluxo de dados',
         content: [
           '**Segundo a política de privacidade (atualizada em 11 de dezembro de 2026), prompts e respostas legíveis não são salvos nos servidores.** As conversas ficam na memória por até 1 hora e depois são apagadas. As cópias sincronizadas são criptografadas com uma chave que a operadora diz nunca receber.',
-          '**O maior limite é o provedor do modelo.** O Obscurify.ai diz remover metadados como o seu endereço IP antes de encaminhar, mas o provedor recebe o texto mesmo assim. Em modelos sem o rótulo ZDR, a política dele pode permitir que guarde o conteúdo ou o use em treinamento, e o próprio rótulo se apoia nas políticas publicadas dos provedores, não em acordos negociados à parte. A política diz que não há rastreadores de análise ou publicidade de terceiros e pede que você não digite dados de saúde ou outros dados sensíveis.',
+          '**O maior limite é o provedor do modelo.** O Obscurify.ai diz remover metadados como o seu endereço IP antes de encaminhar, mas o provedor recebe o texto mesmo assim. Em modelos sem o rótulo ZDR, a política dele pode permitir que guarde o conteúdo ou o use em treinamento, e o próprio rótulo se apoia nas políticas publicadas dos provedores, não em acordos negociados à parte. A política diz que não há rastreadores de análise ou publicidade de terceiros e pede que você não digite dados de saúde ou outros dados sensíveis. Modelos sem censura são oferecidos; o que você gerar com eles é responsabilidade sua.',
           '**O uso com login deixa registros.** A política lista dados de cobrança (ID do usuário, custo, número de tokens, nome do modelo e horário) e um cookie de login que dura 30 dias. Ela também descreve o envio de cliques em anúncios ao Google ou à Meta, que diz estar desligado hoje.',
         ],
         columns: ['Pergunta', 'O que dizem as fontes'],
         rows: [
           {
             'Pergunta': 'Os chats são guardados?',
-            'O que dizem as fontes': 'Não de forma legível; até 1 hora na memória',
+            'O que dizem as fontes': 'Não legíveis; 1 h na memória, cópias sync cifradas',
           },
           {
             'Pergunta': 'O que é registrado?',
@@ -1954,7 +1954,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'Pergunta': 'O pagamento é rastreável?',
-            'O que dizem as fontes': 'Recarga: sim; voucher cego: não',
+            'O que dizem as fontes': 'Recarga sim; voucher: não à conta (Stripe vê o cartão)',
           },
           {
             'Pergunta': 'Quem pode usar?',
@@ -2038,11 +2038,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'O Obscurify.ai é seguro?',
-            a: 'Ele não pede identidade e diz não guardar chats legíveis, mas o provedor do modelo recebe o seu prompt e o código do servidor não é público. Para texto sensível, escolha um modelo ZDR ou criptografado, ou um no seu próprio aparelho.',
+            a: 'Ele não pede identidade e diz não guardar chats legíveis, mas o provedor do modelo recebe o seu prompt e o código do servidor não é público. Não envie dados de saúde ou igualmente sensíveis a um modelo na nuvem (a política pede isso); no modo local o prompt fica no seu aparelho.',
           },
           {
             q: 'O Obscurify.ai é grátis ou limitado?',
-            a: 'As duas coisas: o chat de visitante é grátis, mas limitado a um modelo e a uma cota de mensagens por hora; os demais modelos são pagos com saldo pré-pago.',
+            a: 'As duas coisas: o chat de visitante é grátis, mas limitado a um modelo e a uma cota de mensagens por hora; os demais modelos são pagos com saldo pré-pago. Modelos de ponta exigem Basic ou superior; os sem censura, Pro ou superior.',
           },
           {
             q: 'Como pago sem ligar o pagamento à minha conta?',
@@ -2067,8 +2067,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Fontes',
         items: [
-          '[Site do Obscurify.ai](https://obscurify.ai) e [página About](https://obscurify.ai/about) — descrição do produto, operadora e data de lançamento, conferidos em 18 de dezembro de 2026.',
-          '[Preços do Obscurify.ai](https://obscurify.ai/pricing) — limites de visitante, planos e cobrança, conferidos em 18 de dezembro de 2026.',
+          '[Site do Obscurify.ai](https://obscurify.ai) e [página About](https://obscurify.ai/about) — descrição do produto, operadora e data de lançamento, limites de visitante, conferidos em 18 de dezembro de 2026.',
+          '[Preços do Obscurify.ai](https://obscurify.ai/pricing) — planos e cobrança, conferidos em 18 de dezembro de 2026.',
           '[Política de privacidade](https://obscurify.ai/privacy) e [termos de serviço](https://obscurify.ai/terms) — dados, retenção, provedores, pagamentos e elegibilidade; ambos atualizados em 11 de dezembro de 2026.',
           '[Página do modo criptografado](https://obscurify.ai/end-to-end-encrypted-ai-chat) e [tutorial do modo local](https://obscurify.ai/tutorials/local_mode) — funcionamento e limites dos dois modos, conferidos em 18 de dezembro de 2026.',
           '[Obscurify-ai no GitHub](https://github.com/Obscurify-ai) — código-fonte, licenças, versões e READMEs, conferidos em 18 de dezembro de 2026.',
@@ -2124,7 +2124,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         answer: 'دردشة الضيف مجانية لكنها محدودة. وفق سياسة الخصوصية لا تُخزَّن المطالبات والردود المقروءة، لكن مزوّد النموذج يستلم النص. ولم يُختبر أيٌّ من ذلك بصورة مستقلة.',
         bullets: [
           'يحصل الضيف على نموذج واحد هو DeepSeek V4 Flash و30 رسالة في الساعة.',
-          'للنصوص الحساسة اختر نموذجًا يحمل علامة ZDR (عدم الاحتفاظ بالبيانات) أو استخدم الوضع المحلي.',
+          'لا ترسل بيانات صحية أو بيانات بالغة الحساسية إلى نموذج سحابي (هذا ما تطلبه السياسة)؛ وفي الوضع المحلي تبقى المطالبة على جهازك.',
           'تستثني الشروط المملكة المتحدة ومن هم دون 18 عامًا.',
         ],
         updatedDate: '2026-12',
@@ -2235,7 +2235,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'الخطة': 'Pay As You Go',
             'السعر': '0$ شهريًا',
-            'ما تشمله': 'محاسبة لكل رمز، دون رسوم شهرية',
+            'ما تشمله': 'محاسبة لكل رمز؛ دون النماذج المتقدمة أو غير المقيّدة',
           },
           {
             'الخطة': 'Basic',
@@ -2268,7 +2268,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '**الدردشة.** ردود متدفقة، وبحث في الويب، وعرض قابل للطي للتفكير، ومرفقات؛ وتُقرأ المستندات على جهازك وتُرسل كنص.',
-          '**سجل المحادثات.** يُحفظ في متصفحك أو هاتفك. ويقدم الموقع أيضًا مزامنة مشفرة بين الأجهزة، لكن صفحاته تختلف في تحديد الحسابات أو الخطط التي تشملها.',
+          '**سجل المحادثات.** يُحفظ في متصفحك أو هاتفك. ويقدم الموقع أيضًا مزامنة مشفرة بين الأجهزة، لكن صفحاته تختلف في تحديد الحسابات أو الخطط التي تشملها. وتقول سياسة الخصوصية إنه مع رمز الحساب تتم مزامنة المحادثات المحفوظة تلقائيًا بعد تسجيل الدخول، ويمكنك إيقاف ذلك.',
           '**الجلسات الخاصة.** في دردشة الويب وAndroid بعد تسجيل الدخول، تُدفع كل محادثة بقسائم موقّعة توقيعًا أعمى (RFC 9474)، ويقول الموقع إن ذلك يمنعه من ربط المحادثات بحساب. أما طلبات API فترتبط بحسابك ما لم تشغّل الوكيل مفتوح المصدر.',
           '**الوضع المشفر.** في 18 نموذجًا مفتوحًا تعمل داخل جيوب عتادية من Intel TDX، تُشفَّر المطالبات على جهازك بحيث لا يستطيع خادم Obscurify.ai قراءتها بحسب الموقع. ولا يدعم الصور.',
           '**API.** متوافقة مع OpenAI وAnthropic؛ وتذكر صفحة الأسعار أنها تعمل في كل الخطط. ويقدم الموقع أيضًا توليد الصور.',
@@ -2281,14 +2281,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'الأمان والخصوصية ومسار البيانات',
         content: [
           '**وفق سياسة الخصوصية (المحدَّثة في 11 ديسمبر 2026)، لا تُحفظ مطالبات الدردشة وردودها المقروءة على خوادمها.** تبقى المحادثات في الذاكرة حتى ساعة واحدة ثم تُحذف. وتُشفَّر النسخ المتزامنة بمفتاح يقول المشغّل إنه لا يتلقاه أبدًا.',
-          '**أكبر قيد هو مزوّد النموذج.** تقول Obscurify.ai إنها تزيل البيانات الوصفية مثل عنوان IP قبل التمرير، لكن المزوّد يستلم النص مع ذلك. وفي النماذج التي لا تحمل علامة ZDR قد تسمح سياسته بالاحتفاظ بما يستلمه أو التدرب عليه، كما تستند العلامة نفسها إلى سياسات المزوّدين المنشورة لا إلى اتفاقيات متفاوض عليها على حدة. وتقول السياسة إنه لا توجد أدوات تتبع تحليلية أو إعلانية من أطراف ثالثة، وتطلب عدم إدخال بيانات صحية أو حساسة أخرى.',
+          '**أكبر قيد هو مزوّد النموذج.** تقول Obscurify.ai إنها تزيل البيانات الوصفية مثل عنوان IP قبل التمرير، لكن المزوّد يستلم النص مع ذلك. وفي النماذج التي لا تحمل علامة ZDR قد تسمح سياسته بالاحتفاظ بما يستلمه أو التدرب عليه، كما تستند العلامة نفسها إلى سياسات المزوّدين المنشورة لا إلى اتفاقيات متفاوض عليها على حدة. وتقول السياسة إنه لا توجد أدوات تتبع تحليلية أو إعلانية من أطراف ثالثة، وتطلب عدم إدخال بيانات صحية أو حساسة أخرى. وتُعرض نماذج بلا رقابة؛ وما تولّده بها مسؤوليتك.',
           '**الاستخدام بعد تسجيل الدخول يترك سجلات.** تذكر السياسة سجلات الفوترة (معرّف المستخدم والتكلفة وعدد الرموز واسم النموذج والوقت) وملف تعريف ارتباط لتسجيل الدخول مدته 30 يومًا. وتصف كذلك إبلاغ Google أو Meta بنقرات الإعلانات، وتقول إنه متوقف حاليًا.',
         ],
         columns: ['السؤال', 'ما تقوله المصادر'],
         rows: [
           {
             'السؤال': 'هل تُخزَّن المحادثات؟',
-            'ما تقوله المصادر': 'ليس بشكل مقروء؛ حتى ساعة في الذاكرة',
+            'ما تقوله المصادر': 'غير مقروءة؛ ساعة بالذاكرة، ونسخ المزامنة مشفرة',
           },
           {
             'السؤال': 'ما الذي يُسجَّل؟',
@@ -2300,7 +2300,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'السؤال': 'هل يمكن تتبع الدفع؟',
-            'ما تقوله المصادر': 'الشحن العادي نعم؛ القسيمة العمياء لا',
+            'ما تقوله المصادر': 'الشحن نعم؛ القسيمة لا تُربط بالحساب (Stripe يرى البطاقة)',
           },
           {
             'السؤال': 'من يمكنه استخدامه؟',
@@ -2338,7 +2338,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-not-use',
         title: 'ما لم نتمكن من التحقق منه',
         items: [
-          '**الخادم العامل.** العملاء ومكتبة القسائم منشورة؛ أما الشيفرة التي تعالج الطلبات على obscurify.ai فغير منشورة.',
+          '**الخادم العامل.** شيفرة تطبيقات العميل ومكتبة القسائم منشورة؛ أما الشيفرة التي تعالج الطلبات على obscurify.ai فغير منشورة.',
           '**الخصوصية عمليًا.** لم تُختبر ادعاءات عدم التخزين وعدم الربط والتشفير؛ وقد تظل التوقيتات وعنوان شبكتك وما تكتبه تكشف هويتك.',
           '**العنوان.** تذكر سياسة الخصوصية والشروط عنوانًا في بالتيمور بولاية ماريلاند، بينما تذكر صفحة About عنوانًا في واشنطن العاصمة.',
           '**عدد النماذج.** رقم «أكثر من 300» مصدره الموقع.',
@@ -2384,11 +2384,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'هل استخدام Obscurify.ai آمن؟',
-            a: 'لا يطلب هوية ويقول إنه لا يخزن محادثات مقروءة، لكن مزوّد النموذج يستلم مطالبتك وشيفرة الخادم غير منشورة. للنصوص الحساسة اختر نموذج ZDR أو نموذجًا مشفرًا، أو نموذجًا على جهازك.',
+            a: 'لا يطلب هوية ويقول إنه لا يخزن محادثات مقروءة، لكن مزوّد النموذج يستلم مطالبتك وشيفرة الخادم غير منشورة. لا ترسل بيانات صحية أو بيانات بالغة الحساسية إلى نموذج سحابي (هذا ما تطلبه السياسة)؛ وفي الوضع المحلي تبقى المطالبة على جهازك.',
           },
           {
             q: 'هل Obscurify.ai مجاني أم محدود؟',
-            a: 'الأمران معًا: دردشة الضيف مجانية لكنها تقتصر على نموذج واحد وعدد رسائل في الساعة؛ أما النماذج الأخرى فتُدفع من رصيد مسبق.',
+            a: 'الأمران معًا: دردشة الضيف مجانية لكنها تقتصر على نموذج واحد وعدد رسائل في الساعة؛ أما النماذج الأخرى فتُدفع من رصيد مسبق. النماذج المتقدمة تتطلب خطة Basic أو أعلى، وغير المقيّدة Pro أو أعلى.',
           },
           {
             q: 'كيف أدفع دون ربط الدفعة بحسابي؟',
@@ -2407,14 +2407,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       verdict: {
         id: 'verdict',
         title: 'الخلاصة',
-        content: '‏Obscurify.ai دردشة ذكاء اصطناعي مستضافة صُممت على ألا تعرف من أنت. تسمّي مشغّلها وتنشر شيفرة عملائها، لكن شيفرة الخادم العامل غير منشورة، وتحتفظ سجلات الويب بعناوين IP لمدة 30 يومًا، ويظل مزوّد النموذج يقرأ المطالبات السحابية. تناسب من يريد نماذج سحابية دون بريد إلكتروني ويقبل هذه الثقة؛ ومن يحتاج إلى إعداد قابل للتحقق فليقارن خيارات الاستضافة الذاتية مثل [LibreChat](/ar/power-local-llm/librechat-review) أو [Open WebUI](/ar/local-llms/open-webui-review).',
+        content: '‏Obscurify.ai دردشة ذكاء اصطناعي مستضافة صُممت على ألا تعرف من أنت. تسمّي مشغّلها وتنشر شيفرة تطبيقاتها، لكن شيفرة الخادم العامل غير منشورة، وتحتفظ سجلات الويب بعناوين IP لمدة 30 يومًا، ويظل مزوّد النموذج يقرأ المطالبات السحابية. تناسب من يريد نماذج سحابية دون بريد إلكتروني ويقبل هذه الثقة؛ ومن يحتاج إلى إعداد قابل للتحقق فليقارن خيارات الاستضافة الذاتية مثل [LibreChat](/ar/power-local-llm/librechat-review) أو [Open WebUI](/ar/local-llms/open-webui-review).',
       },
       sources: {
         id: 'sources',
         title: 'المصادر',
         items: [
-          '[موقع Obscurify.ai](https://obscurify.ai) و[صفحة About](https://obscurify.ai/about) — وصف المنتج والمشغّل وتاريخ الإطلاق، تم التحقق في 18 ديسمبر 2026.',
-          '[أسعار Obscurify.ai](https://obscurify.ai/pricing) — حدود الضيف والخطط والفوترة، تم التحقق في 18 ديسمبر 2026.',
+          '[موقع Obscurify.ai](https://obscurify.ai) و[صفحة About](https://obscurify.ai/about) — وصف المنتج والمشغّل وتاريخ الإطلاق وحدود الضيف، تم التحقق في 18 ديسمبر 2026.',
+          '[أسعار Obscurify.ai](https://obscurify.ai/pricing) — الخطط والفوترة، تم التحقق في 18 ديسمبر 2026.',
           '[سياسة الخصوصية](https://obscurify.ai/privacy) و[شروط الخدمة](https://obscurify.ai/terms) — البيانات ومدة الاحتفاظ والمزوّدون والمدفوعات والأهلية؛ كلتاهما محدَّثة في 11 ديسمبر 2026.',
           '[صفحة الوضع المشفر](https://obscurify.ai/end-to-end-encrypted-ai-chat) و[درس الوضع المحلي](https://obscurify.ai/tutorials/local_mode) — آلية الوضعين وحدودهما، تم التحقق في 18 ديسمبر 2026.',
           '[Obscurify-ai على GitHub](https://github.com/Obscurify-ai) — الشيفرة المصدرية والتراخيص والإصدارات وملفات README، تم التحقق في 18 ديسمبر 2026.',
@@ -2470,7 +2470,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         answer: '访客聊天免费但有限制。根据隐私政策，可读的提示词和回复不会被存储，但模型提供商会收到文本。以上两点均未经独立测试。',
         bullets: [
           '访客只能使用 DeepSeek V4 Flash 一个模型，每小时 30 条消息。',
-          '处理敏感内容时，请选择带 ZDR（零数据保留）标签的模型或使用本地模式。',
+          '请勿向云端模型发送健康等敏感数据（隐私政策如此要求）；本地模式下提示词保留在你的设备上。',
           '服务条款排除英国用户和未满 18 岁者。',
         ],
         updatedDate: '2026-12',
@@ -2581,7 +2581,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             '套餐': 'Pay As You Go',
             '价格': '每月 $0',
-            '包含内容': '按 token 计费，无月费',
+            '包含内容': '按 token 计费；不含前沿和无审查模型',
           },
           {
             '套餐': 'Basic',
@@ -2614,7 +2614,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '**聊天。** 流式回答、网页搜索、可折叠的推理过程和附件；文档在你的设备上读取后以文本形式发送。',
-          '**聊天记录。** 保存在浏览器或手机中。网站还提供跨设备加密同步，但其各页面对哪些账户或套餐可用说法不一。',
+          '**聊天记录。** 保存在浏览器或手机中。网站还提供跨设备加密同步，但其各页面对哪些账户或套餐可用说法不一。隐私政策称，使用账户代码时，登录后已保存的聊天会自动同步，并且可以关闭该功能。',
           '**私密会话。** 在登录状态下的网页版和安卓版聊天中，每段对话用盲签名代金券（RFC 9474）支付，网站称这使其无法把聊天与账户关联。除非使用开源代理，API 请求会与你的账户绑定。',
           '**加密模式。** 对运行在 Intel TDX 硬件安全区中的 18 个开源模型，提示词在你的设备上加密，网站称 Obscurify.ai 的服务器无法读取。不支持图片。',
           '**API。** 兼容 OpenAI 和 Anthropic；价格页面称所有套餐均可使用。网站还提供图像生成功能。',
@@ -2627,14 +2627,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '安全性、隐私与数据流向',
         content: [
           '**根据隐私政策（2026年12月11日更新），可读的聊天提示词和回复不会保存在其服务器上。** 对话在内存中最多保留 1 小时后删除。同步副本使用运营方声称从不接收的密钥加密。',
-          '**最大的局限在于模型提供商。** Obscurify.ai 称会在转发前去除 IP 地址等元数据，但提供商仍会收到文本。对于没有 ZDR 标签的模型，其政策可能允许保存或用于训练；而该标签本身依据的是提供商公开的政策，并非另行谈判的协议。隐私政策称没有第三方分析或广告跟踪器，并要求不要在提示词中输入健康等敏感数据。',
+          '**最大的局限在于模型提供商。** Obscurify.ai 称会在转发前去除 IP 地址等元数据，但提供商仍会收到文本。对于没有 ZDR 标签的模型，其政策可能允许保存或用于训练；而该标签本身依据的是提供商公开的政策，并非另行谈判的协议。隐私政策称没有第三方分析或广告跟踪器，并要求不要在提示词中输入健康等敏感数据。平台提供无审查模型，用其生成的内容由你自行负责。',
           '**登录使用会留下记录。** 隐私政策列出计费记录（用户 ID、费用、token 数量、模型名称和时间）以及有效期 30 天的登录 Cookie。政策还说明了向 Google 或 Meta 上报广告点击的做法，并称目前处于关闭状态。',
         ],
         columns: ['问题', '来源中的说法'],
         rows: [
           {
             '问题': '聊天会被存储吗？',
-            '来源中的说法': '不以可读形式存储；内存中最多 1 小时',
+            '来源中的说法': '不存可读内容；内存最多1小时，同步副本加密保存',
           },
           {
             '问题': '记录哪些内容？',
@@ -2646,7 +2646,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '问题': '支付能否追踪？',
-            '来源中的说法': '普通充值可追踪；盲券无法对应到付款',
+            '来源中的说法': '普通充值可追踪；盲券不关联账户（Stripe 可见银行卡）',
           },
           {
             '问题': '谁可以使用？',
@@ -2730,11 +2730,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Obscurify.ai 使用起来安全吗？',
-            a: '它不要求身份信息，并称不保存可读的聊天内容，但模型提供商会收到你的提示词，服务器代码也未公开。处理敏感内容时，请选择 ZDR 或加密模型，或在自己设备上运行的模型。',
+            a: '它不要求身份信息，并称不保存可读的聊天内容，但模型提供商会收到你的提示词，服务器代码也未公开。请勿向云端模型发送健康等敏感数据（隐私政策如此要求）；本地模式下提示词保留在你的设备上。',
           },
           {
             q: 'Obscurify.ai 是免费的还是受限的？',
-            a: '两者兼有：访客聊天免费，但只限一个模型且有每小时消息上限；其他模型从预付余额中扣费。',
+            a: '两者兼有：访客聊天免费，但只限一个模型且有每小时消息上限；其他模型从预付余额中扣费。前沿模型需 Basic 及以上，无审查模型需 Pro 及以上。',
           },
           {
             q: '如何付款才能不与账户关联？',
@@ -2759,8 +2759,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: '来源',
         items: [
-          '[Obscurify.ai 官网](https://obscurify.ai) 和 [About 页面](https://obscurify.ai/about) — 产品介绍、运营方和上线时间，2026年12月18日核对。',
-          '[Obscurify.ai 价格页面](https://obscurify.ai/pricing) — 访客限制、套餐和计费，2026年12月18日核对。',
+          '[Obscurify.ai 官网](https://obscurify.ai) 和 [About 页面](https://obscurify.ai/about) — 产品介绍、运营方和上线时间、访客限制，2026年12月18日核对。',
+          '[Obscurify.ai 价格页面](https://obscurify.ai/pricing) — 套餐和计费，2026年12月18日核对。',
           '[隐私政策](https://obscurify.ai/privacy) 和 [服务条款](https://obscurify.ai/terms) — 数据、保留期限、提供商、支付和使用资格；均于 2026年12月11日更新。',
           '[加密模式页面](https://obscurify.ai/end-to-end-encrypted-ai-chat) 和 [本地模式教程](https://obscurify.ai/tutorials/local_mode) — 两种模式的原理与限制，2026年12月18日核对。',
           '[GitHub 上的 Obscurify-ai](https://github.com/Obscurify-ai) — 源代码、许可证、版本和 README，2026年12月18日核对。',
@@ -2816,7 +2816,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         answer: '게스트 채팅은 무료이지만 제한이 있습니다. 개인정보 처리방침에 따르면 읽을 수 있는 형태의 프롬프트와 답변은 저장되지 않지만, 모델 제공업체는 텍스트를 받습니다. 두 가지 모두 독립적으로 검증되지 않았습니다.',
         bullets: [
           '게스트는 DeepSeek V4 Flash 한 가지 모델을 시간당 30개 메시지까지 쓸 수 있습니다.',
-          '민감한 내용은 ZDR(데이터 미보관) 표시가 있는 모델이나 로컬 모드를 선택하십시오.',
+          '건강 정보 등 민감한 데이터는 클라우드 모델에 보내지 마십시오(처리방침의 요청). 로컬 모드에서는 프롬프트가 기기에 남습니다.',
           '이용약관은 영국과 18세 미만을 대상에서 제외합니다.',
         ],
         updatedDate: '2026-12',
@@ -2927,7 +2927,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             '요금제': 'Pay As You Go',
             '가격': '월 $0',
-            '포함 내용': '토큰당 과금, 월 요금 없음',
+            '포함 내용': '토큰당 과금. 최신·무검열 모델 제외',
           },
           {
             '요금제': 'Basic',
@@ -2960,7 +2960,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '**채팅.** 스트리밍 답변, 웹 검색, 접을 수 있는 추론 표시, 첨부 파일. 문서는 기기에서 읽어 텍스트로 전송합니다.',
-          '**채팅 기록.** 브라우저나 휴대전화에 저장됩니다. 사이트는 기기 간 암호화 동기화도 제공하지만, 어떤 계정이나 요금제에 해당하는지는 페이지마다 설명이 다릅니다.',
+          '**채팅 기록.** 브라우저나 휴대전화에 저장됩니다. 사이트는 기기 간 암호화 동기화도 제공하지만, 어떤 계정이나 요금제에 해당하는지는 페이지마다 설명이 다릅니다. 개인정보 처리방침에 따르면 계정 코드를 사용하면 로그인 후 저장한 채팅이 자동으로 동기화되며, 끌 수 있습니다.',
           '**비공개 세션.** 로그인한 웹·Android 채팅에서는 대화마다 블라인드 서명 바우처(RFC 9474)로 결제하며, 사이트에 따르면 이 때문에 채팅을 계정과 연결할 수 없습니다. API 요청은 오픈소스 프록시를 쓰지 않으면 계정에 연결됩니다.',
           '**암호화 모드.** Intel TDX 하드웨어 엔클레이브에서 실행되는 18개 오픈 모델은 프롬프트가 기기에서 암호화되어, 사이트에 따르면 Obscurify.ai 서버가 읽을 수 없습니다. 이미지는 지원하지 않습니다.',
           '**API.** OpenAI 및 Anthropic과 호환되며, 요금 페이지는 모든 요금제에서 사용할 수 있다고 안내합니다. 사이트는 이미지 생성도 제공합니다.',
@@ -2973,14 +2973,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '안전성, 개인정보, 데이터 흐름',
         content: [
           '**개인정보 처리방침(2026년 12월 11일 갱신)에 따르면 읽을 수 있는 형태의 채팅 프롬프트와 답변은 서버에 저장되지 않습니다.** 대화는 최대 1시간 동안 메모리에 보관된 뒤 삭제됩니다. 동기화 사본은 운영사가 받지 않는다고 밝힌 키로 암호화됩니다.',
-          '**가장 큰 한계는 모델 제공업체입니다.** Obscurify.ai는 전달 전에 IP 주소 같은 메타데이터를 제거한다고 밝히지만, 제공업체는 텍스트를 그대로 받습니다. ZDR 표시가 없는 모델은 제공업체 정책상 보관하거나 학습에 사용할 수 있으며, 표시 자체도 별도로 협상한 계약이 아니라 제공업체의 공개 정책에 근거합니다. 처리방침은 제3자 분석·광고 추적기가 없다고 밝히며, 건강 정보 등 민감한 데이터를 입력하지 말라고 요청합니다.',
+          '**가장 큰 한계는 모델 제공업체입니다.** Obscurify.ai는 전달 전에 IP 주소 같은 메타데이터를 제거한다고 밝히지만, 제공업체는 텍스트를 그대로 받습니다. ZDR 표시가 없는 모델은 제공업체 정책상 보관하거나 학습에 사용할 수 있으며, 표시 자체도 별도로 협상한 계약이 아니라 제공업체의 공개 정책에 근거합니다. 처리방침은 제3자 분석·광고 추적기가 없다고 밝히며, 건강 정보 등 민감한 데이터를 입력하지 말라고 요청합니다. 무검열 모델도 제공되며, 이를 통해 생성한 내용에 대한 책임은 사용자에게 있습니다.',
           '**로그인해 사용하면 기록이 남습니다.** 처리방침은 청구 기록(사용자 ID, 비용, 토큰 수, 모델 이름, 시각)과 30일간 유지되는 로그인 쿠키를 열거합니다. Google이나 Meta에 광고 클릭을 보고하는 기능도 설명하며, 현재는 꺼져 있다고 밝힙니다.',
         ],
         columns: ['질문', '출처의 설명'],
         rows: [
           {
             '질문': '채팅이 저장되나요?',
-            '출처의 설명': '읽을 수 있게는 저장 안 함. 메모리 최대 1시간',
+            '출처의 설명': '읽을 수 없음. 메모리 1시간, 동기화 사본은 암호화 저장',
           },
           {
             '질문': '무엇이 기록되나요?',
@@ -2992,7 +2992,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '질문': '결제를 추적할 수 있나요?',
-            '출처의 설명': '일반 충전은 가능, 블라인드 바우처는 불가',
+            '출처의 설명': '일반 충전 가능. 바우처는 계정과 미연결(Stripe는 카드 확인)',
           },
           {
             '질문': '누가 쓸 수 있나요?',
@@ -3076,11 +3076,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Obscurify.ai는 안전하게 쓸 수 있나요?',
-            a: '신원을 요구하지 않고 읽을 수 있는 채팅은 저장하지 않는다고 밝히지만, 모델 제공업체는 프롬프트를 받으며 서버 코드는 비공개입니다. 민감한 내용은 ZDR 또는 암호화 모델이나 내 기기의 모델을 선택하십시오.',
+            a: '신원을 요구하지 않고 읽을 수 있는 채팅은 저장하지 않는다고 밝히지만, 모델 제공업체는 프롬프트를 받으며 서버 코드는 비공개입니다. 건강 정보 등 민감한 데이터는 클라우드 모델에 보내지 마십시오(처리방침의 요청). 로컬 모드에서는 프롬프트가 기기에 남습니다.',
           },
           {
             q: 'Obscurify.ai는 무료인가요, 제한이 있나요?',
-            a: '둘 다입니다. 게스트 채팅은 무료지만 모델 하나와 시간당 메시지 수로 제한되며, 다른 모델은 선불 잔액에서 결제합니다.',
+            a: '둘 다입니다. 게스트 채팅은 무료지만 모델 하나와 시간당 메시지 수로 제한되며, 다른 모델은 선불 잔액에서 결제합니다. 최신 모델은 Basic 이상, 무검열 모델은 Pro 이상이 필요합니다.',
           },
           {
             q: '결제를 계정과 연결하지 않으려면 어떻게 하나요?',
@@ -3105,8 +3105,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: '출처',
         items: [
-          '[Obscurify.ai 웹사이트](https://obscurify.ai)와 [About 페이지](https://obscurify.ai/about) — 제품 설명, 운영사, 출시 시점. 2026년 12월 18일 확인.',
-          '[Obscurify.ai 요금](https://obscurify.ai/pricing) — 게스트 제한, 요금제, 청구. 2026년 12월 18일 확인.',
+          '[Obscurify.ai 웹사이트](https://obscurify.ai)와 [About 페이지](https://obscurify.ai/about) — 제품 설명, 운영사, 출시 시점, 게스트 제한. 2026년 12월 18일 확인.',
+          '[Obscurify.ai 요금](https://obscurify.ai/pricing) — 요금제, 청구. 2026년 12월 18일 확인.',
           '[개인정보 처리방침](https://obscurify.ai/privacy)과 [이용약관](https://obscurify.ai/terms) — 데이터, 보관 기간, 제공업체, 결제, 이용 자격. 모두 2026년 12월 11일 갱신.',
           '[암호화 모드 페이지](https://obscurify.ai/end-to-end-encrypted-ai-chat)와 [로컬 모드 튜토리얼](https://obscurify.ai/tutorials/local_mode) — 두 모드의 작동 방식과 한계. 2026년 12월 18일 확인.',
           '[GitHub의 Obscurify-ai](https://github.com/Obscurify-ai) — 소스 코드, 라이선스, 릴리스, README. 2026년 12월 18일 확인.',
