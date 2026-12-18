@@ -35444,7 +35444,7 @@
   {
     "lang": "es",
     "title": "Analizadores de PDF locales comparados (2026): Docling, Marker, MinerU, OpenDataLoader PDF y más",
-    "excerpt": "Compara 9 analizadores de PDF locales: Docling, Marker, MinerU, OpenDataLoader PDF y más. Formatos, OCR, tablas y licencias según la documentación oficial.",
+    "excerpt": "Compara 9 analizadores de PDF locales: Docling, Marker, MinerU, OpenDataLoader PDF y más. Formatos, OCR, tablas y licencias según su documentación.",
     "publishDate": "2026-11-17",
     "dateModified": "2026-12-18",
     "url": "/es/power-local-llm/local-pdf-parsers-compared",
@@ -35453,7 +35453,7 @@
   {
     "lang": "pt",
     "title": "Analisadores de PDF locais comparados (2026): Docling, Marker, MinerU, OpenDataLoader PDF e mais",
-    "excerpt": "Compare 9 analisadores de PDF locais: Docling, Marker, MinerU, OpenDataLoader PDF e mais. Formatos, OCR, tabelas e licenças segundo a documentação oficial.",
+    "excerpt": "Compare 9 analisadores de PDF locais: Docling, Marker, MinerU, OpenDataLoader PDF e mais. Formatos, OCR, tabelas e licenças segundo a documentação.",
     "publishDate": "2026-11-17",
     "dateModified": "2026-12-18",
     "url": "/pt/power-local-llm/local-pdf-parsers-compared",
@@ -45364,7 +45364,7 @@
     "title": "Docling Review: Open-Source PDF and Document Parser for RAG",
     "excerpt": "Docling review: PDF parser with MIT-licensed code, OCR, table extraction, bounding boxes and an MCP option. pip install docling, Python 3.10+.",
     "publishDate": "2026-11-15",
-    "dateModified": "2026-11-18",
+    "dateModified": "2026-12-18",
     "url": "/power-local-llm/docling-review",
     "cluster": "power-local-llm"
   },
@@ -45373,7 +45373,7 @@
     "title": "Docling im Test: Open-Source-Dokumentenparser für RAG",
     "excerpt": "Docling im Test: MIT-lizenzierter Dokumentenparser mit OCR, Tabellenextraktion, Bounding Boxes und MCP-Option. pip install docling, Python ab 3.10.",
     "publishDate": "2026-11-15",
-    "dateModified": "2026-11-18",
+    "dateModified": "2026-12-18",
     "url": "/de/power-local-llm/docling-review",
     "cluster": "power-local-llm"
   },
@@ -45382,7 +45382,7 @@
     "title": "Docling : test du parseur de documents open source pour le RAG",
     "excerpt": "Test Docling : parseur de documents sous licence MIT avec OCR, extraction de tableaux, bounding boxes et option MCP. pip install docling, Python 3.10+.",
     "publishDate": "2026-11-15",
-    "dateModified": "2026-11-18",
+    "dateModified": "2026-12-18",
     "url": "/fr/power-local-llm/docling-review",
     "cluster": "power-local-llm"
   },
@@ -45391,7 +45391,7 @@
     "title": "Docling レビュー：オープンソース文書パーサー（RAG 対応）",
     "excerpt": "Docling レビュー：MIT ライセンスの文書パーサー。OCR・表抽出・バウンディングボックスに対応し、MCP は別パッケージで利用可能。pip install docling、Python 3.10 以上。",
     "publishDate": "2026-11-15",
-    "dateModified": "2026-11-18",
+    "dateModified": "2026-12-18",
     "url": "/ja/power-local-llm/docling-review",
     "cluster": "power-local-llm"
   },
@@ -45400,7 +45400,7 @@
     "title": "Docling 评测：开源文档解析器（适用于 RAG）",
     "excerpt": "Docling 评测：MIT 许可的文档解析器，支持 OCR、表格提取和边界框，MCP 通过独立软件包提供。pip install docling，需 Python 3.10 及以上。",
     "publishDate": "2026-11-15",
-    "dateModified": "2026-11-18",
+    "dateModified": "2026-12-18",
     "url": "/zh/power-local-llm/docling-review",
     "cluster": "power-local-llm"
   },
@@ -45409,7 +45409,7 @@
     "title": "Revisión de Docling: analizador de documentos open source para RAG",
     "excerpt": "Revisión de Docling: analizador de documentos MIT con OCR, extracción de tablas, bounding boxes y opción MCP. pip install docling, Python 3.10+.",
     "publishDate": "2026-11-15",
-    "dateModified": "2026-11-18",
+    "dateModified": "2026-12-18",
     "url": "/es/power-local-llm/docling-review",
     "cluster": "power-local-llm"
   },
@@ -45418,7 +45418,7 @@
     "title": "Docling em análise: analisador de documentos open source para RAG",
     "excerpt": "Análise do Docling: analisador de documentos MIT com OCR, extração de tabelas, bounding boxes e opção MCP. pip install docling, Python 3.10 ou superior.",
     "publishDate": "2026-11-15",
-    "dateModified": "2026-11-18",
+    "dateModified": "2026-12-18",
     "url": "/pt/power-local-llm/docling-review",
     "cluster": "power-local-llm"
   },
@@ -45427,7 +45427,7 @@
     "title": "مراجعة Docling: محلل مستندات مفتوح المصدر لـ RAG",
     "excerpt": "مراجعة Docling: محلل مستندات بترخيص MIT مع OCR واستخراج الجداول وbounding boxes، وMCP عبر حزمة منفصلة. pip install docling، Python 3.10 أو أحدث.",
     "publishDate": "2026-11-15",
-    "dateModified": "2026-11-18",
+    "dateModified": "2026-12-18",
     "url": "/ar/power-local-llm/docling-review",
     "cluster": "power-local-llm"
   },
@@ -45436,7 +45436,7 @@
     "title": "Docling 리뷰: 오픈소스 문서 파서 (RAG용)",
     "excerpt": "Docling 리뷰: MIT 라이선스 문서 파서. OCR·표 추출·바운딩 박스 지원, MCP는 별도 패키지로 제공. pip install docling, Python 3.10 이상.",
     "publishDate": "2026-11-15",
-    "dateModified": "2026-11-18",
+    "dateModified": "2026-12-18",
     "url": "/ko/power-local-llm/docling-review",
     "cluster": "power-local-llm"
   },
@@ -78007,7 +78007,7 @@
     "title": "Balcony Solar for Landlords and Housing Associations in 2027",
     "excerpt": "Since October 2024, German tenants and condo owners can claim a plug-in solar device. What landlords may require, and what the EU EPBD says.",
     "publishDate": "2026-07-18",
-    "dateModified": "2026-10-31",
+    "dateModified": "2026-12-18",
     "url": "/balcony-solar/balcony-solar-housing-associations-b2b-2027",
     "cluster": "balcony-solar"
   },
@@ -78016,7 +78016,7 @@
     "title": "Balkonsolar für Vermieter und Wohnungsgesellschaften 2027",
     "excerpt": "Seit Oktober 2024 haben Mieter und Eigentümer Anspruch auf ein Steckersolargerät. Was Vermieter verlangen dürfen, was Gerichte sagen und was die EPBD sagt.",
     "publishDate": "2026-07-18",
-    "dateModified": "2026-10-31",
+    "dateModified": "2026-12-18",
     "url": "/de/balcony-solar/balcony-solar-housing-associations-b2b-2027",
     "cluster": "balcony-solar"
   },
@@ -78025,7 +78025,7 @@
     "title": "Le solaire de balcon pour les bailleurs et les organismes de logement en 2027",
     "excerpt": "Depuis octobre 2024, locataires et copropriétaires allemands ont droit à un appareil solaire plug-in. Ce que les bailleurs peuvent exiger, et l'EPBD.",
     "publishDate": "2026-07-18",
-    "dateModified": "2026-10-31",
+    "dateModified": "2026-12-18",
     "url": "/fr/balcony-solar/balcony-solar-housing-associations-b2b-2027",
     "cluster": "balcony-solar"
   },
@@ -78034,7 +78034,7 @@
     "title": "2027年の大家・住宅会社向けバルコニーソーラー",
     "excerpt": "2024年10月以降、ドイツの借主と区分所有者はプラグイン式ソーラー機器を求める権利があります。貸主が求められることと、EU指令EPBDの内容を解説。",
     "publishDate": "2026-07-18",
-    "dateModified": "2026-10-31",
+    "dateModified": "2026-12-18",
     "url": "/ja/balcony-solar/balcony-solar-housing-associations-b2b-2027",
     "cluster": "balcony-solar"
   },
@@ -78043,7 +78043,7 @@
     "title": "面向房东与住房协会的阳台光伏：2027年",
     "excerpt": "2024年10月起，德国租户和业主有权要求安装插拔式光伏设备。房东可提出哪些要求、法院目前如何裁判，欧盟EPBD指令是否要求房东安装，以及租户的实际做法。",
     "publishDate": "2026-07-18",
-    "dateModified": "2026-10-31",
+    "dateModified": "2026-12-18",
     "url": "/zh/balcony-solar/balcony-solar-housing-associations-b2b-2027",
     "cluster": "balcony-solar"
   },
@@ -78052,7 +78052,7 @@
     "title": "Energía solar de balcón para arrendadores y asociaciones de vivienda en 2027",
     "excerpt": "Desde octubre de 2024, en Alemania inquilinos y copropietarios pueden reclamar un dispositivo solar plug-in. Qué pueden exigir los arrendadores y la EPBD.",
     "publishDate": "2026-07-18",
-    "dateModified": "2026-10-31",
+    "dateModified": "2026-12-18",
     "url": "/es/balcony-solar/balcony-solar-housing-associations-b2b-2027",
     "cluster": "balcony-solar"
   },
@@ -78061,7 +78061,7 @@
     "title": "Energia solar de varanda para locadores e associações habitacionais em 2027",
     "excerpt": "Desde outubro de 2024, inquilinos e condôminos alemães podem reivindicar um dispositivo solar plug-in. O que locadores podem exigir e o que diz a EPBD.",
     "publishDate": "2026-07-18",
-    "dateModified": "2026-10-31",
+    "dateModified": "2026-12-18",
     "url": "/pt/balcony-solar/balcony-solar-housing-associations-b2b-2027",
     "cluster": "balcony-solar"
   },
@@ -78070,7 +78070,7 @@
     "title": "الطاقة الشمسية للشرفة لأصحاب العقارات وجمعيات الإسكان في 2027",
     "excerpt": "منذ أكتوبر 2024 يحق للمستأجرين وملّاك الوحدات في ألمانيا المطالبة بجهاز شمسي قابل للتوصيل بالمقبس. ما يجوز للمؤجّر اشتراطه، وما تقوله EPBD.",
     "publishDate": "2026-07-18",
-    "dateModified": "2026-10-31",
+    "dateModified": "2026-12-18",
     "url": "/ar/balcony-solar/balcony-solar-housing-associations-b2b-2027",
     "cluster": "balcony-solar"
   },
@@ -78079,7 +78079,7 @@
     "title": "2027년 임대인과 주택협회를 위한 발코니 태양광",
     "excerpt": "2024년 10월부터 독일 세입자와 구분소유자는 플러그인 태양광 장치를 요구할 수 있습니다. 임대인이 요구할 수 있는 것과 EU EPBD의 내용을 정리합니다.",
     "publishDate": "2026-07-18",
-    "dateModified": "2026-10-31",
+    "dateModified": "2026-12-18",
     "url": "/ko/balcony-solar/balcony-solar-housing-associations-b2b-2027",
     "cluster": "balcony-solar"
   },
