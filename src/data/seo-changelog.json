@@ -110262,5 +110262,265 @@
       "period": "28 days to 2026-12-18 (en)"
     },
     "deployedAt": null
+  },
+  {
+    "id": "98617e46-1dfc-420a-8a12-85520abf2592",
+    "slug": "/smart-home/home-digital-twin-explained",
+    "date": "2026-12-18T14:51:33.678Z",
+    "fields": [
+      {
+        "field": "en.title",
+        "old": "Home Digital Twin Explained (2026)",
+        "new": "Home Digital Twin (2026): What Home Assistant Provides"
+      },
+      {
+        "field": "en.seoTitle",
+        "old": "Home Digital Twin Explained (2026)",
+        "new": "Home Digital Twin (2026): What Home Assistant Provides"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "Home digital twin explained: a live, unified model of your home\\'s state that automations and a local LLM can reason over, built on existing Home Assistant data.",
+        "new": "A home digital twin is a live model of your home\\'s state. What Home Assistant already provides, where its limits are, and what to restrict first."
+      },
+      {
+        "field": "de.title",
+        "old": "Home Digital Twin erklärt (2026)",
+        "new": "Home Digital Twin (2026): Was Home Assistant schon kann"
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "Home Digital Twin erklärt (2026)",
+        "new": "Home Digital Twin (2026): Was Home Assistant schon kann"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Home Digital Twin erklärt: ein live aktualisiertes, einheitliches Modell des Zustands deines Zuhauses, über das Automatisierungen und ein lokales LLM nachdenken können, aufbauend auf bestehenden Home-Assistant-Daten.",
+        "new": "Ein Home Digital Twin ist ein Live-Modell deines Zuhauses. Was Home Assistant schon mitbringt, wo Grenzen liegen und was du einschränken solltest."
+      },
+      {
+        "field": "fr.title",
+        "old": "Jumeau numérique de la maison expliqué (2026)",
+        "new": "Jumeau numérique de la maison avec Home Assistant (2026)"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Jumeau numérique de la maison expliqué (2026)",
+        "new": "Jumeau numérique de la maison avec Home Assistant (2026)"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Jumeau numérique de la maison expliqué : un modèle unifié et en temps réel de l'état de votre maison, que les automatisations et un LLM local peuvent exploiter, construit sur les données Home Assistant existantes.",
+        "new": "Un jumeau numérique de la maison est un modèle en direct de son état. Ce que Home Assistant fournit déjà, ses limites et les accès à restreindre."
+      },
+      {
+        "field": "ja.title",
+        "old": "ホームデジタルツインを解説（2026年）",
+        "new": "ホームデジタルツインとHome Assistant（2026年）"
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "ホームデジタルツインを解説（2026年）",
+        "new": "ホームデジタルツインとHome Assistant（2026年）"
+      },
+      {
+        "field": "zh.title",
+        "old": "家庭数字孪生详解（2026年）",
+        "new": "家庭数字孪生：Home Assistant能做什么（2026年）"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "家庭数字孪生详解（2026年）",
+        "new": "家庭数字孪生：Home Assistant能做什么（2026年）"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "家庭数字孪生详解：一个实时统一的家庭状态模型，自动化和本地LLM可以据此推理，建立在现有的Home Assistant数据之上。",
+        "new": "家庭数字孪生是一个实时的全屋状态模型。本文说明Home Assistant目前已经提供哪些基础功能、它的局限在哪里，以及接入AI客户端之前应当先限制哪些访问权限。"
+      },
+      {
+        "field": "es.title",
+        "old": "Gemelo digital del hogar explicado (2026)",
+        "new": "Gemelo digital del hogar (2026) con Home Assistant"
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "Gemelo digital del hogar explicado (2026)",
+        "new": "Gemelo digital del hogar (2026) con Home Assistant"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Gemelo digital del hogar explicado: un modelo unificado y en vivo del estado de tu casa sobre el que las automatizaciones y un LLM local pueden razonar, construido sobre datos existentes de Home Assistant.",
+        "new": "Un gemelo digital del hogar es un modelo en vivo del estado de tu casa. Qué aporta ya Home Assistant, dónde están sus límites y qué restringir primero."
+      },
+      {
+        "field": "pt.title",
+        "old": "Gêmeo digital da casa explicado (2026)",
+        "new": "Gêmeo digital da casa (2026) com o Home Assistant"
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "Gêmeo digital da casa explicado (2026)",
+        "new": "Gêmeo digital da casa (2026) com o Home Assistant"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Gêmeo digital da casa explicado: um modelo unificado e ao vivo do estado da sua casa sobre o qual automações e um LLM local podem raciocinar, construído sobre dados já existentes do Home Assistant.",
+        "new": "Um gêmeo digital da casa é um modelo ao vivo do estado do imóvel. O que o Home Assistant já oferece, onde estão os limites e o que restringir primeiro."
+      },
+      {
+        "field": "ar.title",
+        "old": "شرح التوأم الرقمي للمنزل (⁨2026⁩)",
+        "new": "التوأم الرقمي للمنزل مع Home Assistant (⁨2026⁩)"
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "شرح التوأم الرقمي للمنزل (⁨2026⁩)",
+        "new": "التوأم الرقمي للمنزل مع Home Assistant (⁨2026⁩)"
+      },
+      {
+        "field": "ko.title",
+        "old": "홈 디지털 트윈 해설 (2026년)",
+        "new": "홈 디지털 트윈과 Home Assistant (2026년)"
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "홈 디지털 트윈 해설 (2026년)",
+        "new": "홈 디지털 트윈과 Home Assistant (2026년)"
+      }
+    ],
+    "reason": "Full refresh: MCP access safety, history, titles within budget, 9 locales",
+    "queries": [
+      "home digital twin",
+      "home assistant digital twin",
+      "digital twin smart home"
+    ],
+    "baseline": {
+      "position": 7.98,
+      "impressions": 245,
+      "clicks": 2,
+      "ctr": 0.00816326530612245,
+      "period": "28 days to 2026-12-18 (en)"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "af976426-6068-451d-b6f0-92a166e35732",
+    "slug": "/power-local-llm/localmcp-review",
+    "date": "2026-12-18T14:58:51.395Z",
+    "fields": [
+      {
+        "field": "fr.title",
+        "old": "Test de LocalMCP : un serveur MCP local pour les données de votre Mac",
+        "new": "LocalMCP : un serveur MCP local pour les données de votre Mac"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Test de LocalMCP : serveur MCP local pour votre Mac",
+        "new": "LocalMCP : avis sur le serveur MCP local pour Mac"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Test de LocalMCP : app Mac avec serveur MCP local pour Mail, Calendrier et Notes. Prix de 4,99 €, prérequis, confidentialité et points non vérifiés.",
+        "new": "LocalMCP, avis : app Mac avec serveur MCP local pour Mail, Calendrier et Notes. Prix de 4,99 €, prérequis, confidentialité et points non vérifiés."
+      },
+      {
+        "field": "zh.title",
+        "old": "LocalMCP 评测：为 Mac 数据而生的本地 MCP 服务器",
+        "new": "LocalMCP 解析：为 Mac 数据而生的本地 MCP 服务器"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "LocalMCP 评测：Mac 数据的本地 MCP 服务器",
+        "new": "LocalMCP 解析：Mac 数据的本地 MCP 服务器"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "LocalMCP 评测：自带本地 MCP 服务器、可搜索邮件、日历和备忘录的 Mac 应用。价格、要求、隐私以及我们未能核实的内容，购买前必读。",
+        "new": "LocalMCP 解析：自带本地 MCP 服务器、可搜索邮件、日历和备忘录的 Mac 应用。价格、要求、隐私以及我们未能核实的内容，购买前必读。"
+      }
+    ],
+    "reason": "Full refresh: version 2.0, privacy policy, write-access warnings, alternatives, 9 locales",
+    "queries": [
+      "localmcp",
+      "apple mail mcp"
+    ],
+    "baseline": {
+      "position": 14.54,
+      "impressions": 212,
+      "clicks": 1,
+      "ctr": 0.0047169811320754715,
+      "period": "28 days to 2026-12-18 (en)"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "defa62bf-7823-48cc-957b-702f3f507030",
+    "slug": "/power-local-llm/tolaria-review",
+    "date": "2026-12-18T15:06:38.713Z",
+    "fields": [
+      {
+        "field": "en.seoTitle",
+        "old": "Tolaria Review: Free Markdown Notes App with Git and AI",
+        "new": "Tolaria App Review: Markdown Notes with Git, MCP and AI"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "Tolaria review: free open-source desktop app that stores notes as ordinary Markdown files in a Git vault and connects AI agents and models. Untested by us.",
+        "new": "Tolaria app review: free open-source Markdown notes with Git, MCP and AI agents. Mac, Windows, Linux, iOS beta; source on GitHub. Not tested by us."
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "Tolaria-Rezension: Markdown-Notizen mit Git und KI-Agenten",
+        "new": "Tolaria-App: Markdown-Notizen mit Git, MCP und KI"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Tolaria-Rezension: kostenlose Open-Source-App, die Markdown-Notizen als Dateien in einem Git-Vault hält und KI-Agenten und Modelle anbindet. Ungetestet.",
+        "new": "Tolaria-App: kostenlose Markdown-Notizen mit Git, MCP und KI-Agenten. Download für Mac, Windows und Linux, iOS-Beta. Von uns nicht selbst getestet."
+      },
+      {
+        "field": "fr.title",
+        "old": "Test de Tolaria : notes Markdown open source avec Git et agents IA",
+        "new": "Tolaria : avis sur les notes Markdown open source avec Git et IA"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Test de Tolaria : notes Markdown avec Git et agents IA",
+        "new": "Tolaria : avis sur ces notes Markdown avec Git et IA"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Test de Tolaria : appli gratuite et open source qui garde les notes Markdown en fichiers dans un vault Git et relie agents IA et modèles. Non testée.",
+        "new": "Avis sur Tolaria : appli gratuite et open source qui garde les notes Markdown en fichiers dans un vault Git et relie agents IA et modèles. Non testée."
+      },
+      {
+        "field": "zh.title",
+        "old": "Tolaria 评测：支持 Git 和 AI 智能体的开源 Markdown 笔记应用",
+        "new": "Tolaria 解析：支持 Git 和 AI 智能体的开源 Markdown 笔记应用"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "Tolaria 评测：Git+AI 的 Markdown 笔记",
+        "new": "Tolaria 解析：Git+AI 的 Markdown 笔记"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "Tolaria 评测：免费开源桌面应用，将 Markdown 笔记作为普通文件存入 Git 管理的 vault，并接入 AI 智能体和模型。我们尚未实测。",
+        "new": "Tolaria 解析：免费开源桌面应用，将 Markdown 笔记作为普通文件存入 Git 管理的 vault，并接入 AI 智能体和模型。我们尚未实测。"
+      }
+    ],
+    "reason": "full refresh: app update 2026-12-04, Node/Bun requirement, agent privacy sentence, Android build wording",
+    "queries": [
+      "tolaria, tolaria app, tolaria vs obsidian"
+    ],
+    "baseline": {
+      "position": 9.79,
+      "impressions": 547,
+      "clicks": 4,
+      "ctr": 0.007312614259597806,
+      "period": "28d"
+    },
+    "deployedAt": null
   }
 ]
