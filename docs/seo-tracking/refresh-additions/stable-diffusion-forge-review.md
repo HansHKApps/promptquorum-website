@@ -573,3 +573,22 @@ Each original line that no longer appears unchanged, with the reason. Line numbe
 | ko | 2769 | { '항목': '백엔드 / 메모리 관리', 'Forge': '새로 구축된 UNet 패칭 백엔드, 낮은 VRAM, 빠른 추론', | Risk fix (D2): comparison cell now states the aim, not a result. |
 | ko | 2846 | { q: 'Forge는 AUTOMATIC1111의 Stable Diffusion WebUI와 같은 것인가요?', a: '아니요 | Risk fix (D2): "faster, lower-VRAM" in the FAQ answer now worded as the project aim. |
 | ko | 2853 | { q: 'Forge 대신 무엇을 써야 하나요?', a: '활발히 개발되는 도구를 원한다면 GitHub API 기준으로 모두  | Verified-outdated fact: push date 2026-11-02 updated per GitHub API; Forge Neo added as alternative. |
+
+## 2026-12-18 (vs origin/main)
+- Gibt es Stable Diffusion WebUI Forge auf Deutsch?
+- Im [Einstellungscode von Forge](https://raw.githubusercontent.com/lllyasviel/stable-diffusion-webui-forge/main/modules/shared_options.py) gibt es unter „User interface“ die Option Localization (Standard: None). Die Erweiterung [de_DE Localization](https://github.com/Strothis/stable-diffusion-webui-d
+- Lässt sich Forge über Stability Matrix installieren?
+- Ja. Das [README von Stability Matrix](https://github.com/LykosAI/StabilityMatrix) nennt Stable Diffusion WebUI Forge (und reForge) unter den unterstützten Paketen. Stability Matrix ist eine Desktop-App unter AGPL-3.0, bringt Git und Python mit, teilt den Modellordner zwischen den Paketen und bietet 
+- Muss ich mit Forge erzeugte Bilder als KI-generiert kennzeichnen?
+- Das hängt von Inhalt und Nutzung ab. [Artikel 50 Absatz 4 der EU-KI-Verordnung](https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50) verlangt seit dem 2. August 2026 von Betreibern, bei Deepfakes offenzulegen, dass die Inhalte künstlich erzeugt oder manipuliert wurden. Gemeint sind KI-Bild
+- Stable Diffusion WebUI Forgeは日本語化できますか?
+- Forgeの[設定コード](https://raw.githubusercontent.com/lllyasviel/stable-diffusion-webui-forge/main/modules/shared_options.py)には、「User interface」の設定内にLocalization項目があります(初期値はNone)。AUTOMATIC1111の拡張機能一覧に掲載されている[ja_JP Localization](https://github.com/AI-Creators-Society/stable-diffusion-webui-localization-ja_
+- Stability MatrixでForgeをインストールできますか?
+- はい。[Stability MatrixのREADME](https://github.com/LykosAI/StabilityMatrix)は、対応パッケージにStable Diffusion WebUI Forge(reForgeも)を挙げています。Stability MatrixはAGPL-3.0のデスクトップアプリで、GitとPythonを内蔵し、モデルフォルダをパッケージ間で共有でき、画面は日本語に対応しています。ただしForge本体の開発状況は変わらず、2025年7月31日以降更新がない点は同じです。PromptQuorumはこの導入方法をテストしていません。
+- AGPL-3.0はForgeというソフトウェアのライセンスです。チェックポイントやLoRAにはそれぞれ利用条件があるため、配布ページのライセンスを先に確認してください。著作権侵害は別の問題です。文化庁の[「AIと著作権に関する考え方について」概要](https://www.bunka.go.jp/seisaku/bunkashingikai/chosakuken/pdf/94057901_01.pdf)(令和6年4月)は、生成画像をSNSで公表したり複製物を販売したりする場合、通常の著作権侵害と同じく「類似性」と「依拠性」で判断されると説明しています。両方が認められ、権利制限規定にも当たらなけ
+- Stable Diffusion WebUI Forge를 한글로 표시할 수 있나요(한글패치)?
+- Forge의 [설정 코드](https://raw.githubusercontent.com/lllyasviel/stable-diffusion-webui-forge/main/modules/shared_options.py)에는 「User interface」 설정 안에 Localization 항목이 있고, 기본값은 None입니다. AUTOMATIC1111 확장 목록에 올라 있는 [ko_KR Localization](https://github.com/36DB/stable-diffusion-webui-localization-ko_KR) 확장을 
+- Stability Matrix로 Forge를 설치할 수 있나요?
+- 네. [Stability Matrix README](https://github.com/LykosAI/StabilityMatrix)는 지원 패키지 목록에 Stable Diffusion WebUI Forge를 올려 두었습니다. reForge도 목록에 있습니다. Stability Matrix는 AGPL-3.0 데스크톱 앱으로, Git과 Python을 내장하고 모델 폴더를 패키지끼리 공유하며, 화면은 한국어를 지원합니다. Forge 자체의 개발 상태가 달라지는 것은 아니므로 2025년 7월 31일 이후 업데이트가 없다는 점은 그대로입니다.
+- Forge로 만든 이미지를 상업적으로 사용해도 되나요?
+- AGPL-3.0은 Forge 소프트웨어에 적용되는 라이선스이고, 사용하는 체크포인트와 LoRA에는 각각의 이용 조건이 있으므로 모델 페이지의 라이선스를 먼저 확인해야 합니다. 저작권 침해 문제는 별개입니다. 문화체육관광부와 한국저작권위원회가 2025년 6월 발간한 [생성형 AI 결과물 저작권 분쟁 예방 안내서(영문본)](https://www.copyright.or.kr/eng/doc/etc_pdf/Guide_to_Preventing_Copyright_Disputes_Related_to_Generative_AI_Outputs.pdf)
