@@ -110616,7 +110616,7 @@
       {
         "field": "zh.metaDescription",
         "old": "德国插拔式光伏标准不含储能，登记规则仍在变动，入门价格下降。梳理阳台电池哪些信息已核实、储能何时划算，以及电价套利研究的适用范围。",
-        "new": "德国EEG 2027把电池储能纳入插拔式光伏的定义，但安全标准仍未涵盖储能。本文梳理新规则、登记要求、电池价格，以及储能在什么情况下划算。"
+        "new": "德国EEG 2027把电池储能纳入插拔式光伏的定义，但安全标准仍未涵盖储能。本文梳理新规则、登记要求、电池价格，以及家用储能在什么情况下划算。"
       }
     ],
     "reason": "full refresh: EEG 2027 passed, court cases attributed, ADAC view, grid conditions, hero wording",
