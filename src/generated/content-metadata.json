@@ -1997,7 +1997,7 @@
       ]
     },
     "lm-studio-vs-jan-ai": {
-      "dateModified": "2026-12-11",
+      "dateModified": "2026-12-18",
       "lastFactChecked": null,
       "publishDate": "2026-04-05",
       "hasSections": true,
@@ -5735,7 +5735,7 @@
       ]
     },
     "best-local-llm-apps-android-2026": {
-      "dateModified": "2026-12-13",
+      "dateModified": "2026-12-18",
       "lastFactChecked": null,
       "publishDate": "2026-05-08",
       "hasSections": true,
@@ -5762,7 +5762,7 @@
       ]
     },
     "local-ai-on-android-guide": {
-      "dateModified": "2026-12-13",
+      "dateModified": "2026-12-18",
       "lastFactChecked": null,
       "publishDate": "2026-11-13",
       "hasSections": true,
@@ -5780,7 +5780,7 @@
       "images": []
     },
     "best-local-llm-apps-iphone-2026": {
-      "dateModified": "2026-12-14",
+      "dateModified": "2026-12-18",
       "lastFactChecked": null,
       "publishDate": "2026-05-08",
       "hasSections": true,
@@ -5819,7 +5819,7 @@
       ]
     },
     "local-ai-on-iphone-guide": {
-      "dateModified": "2026-12-13",
+      "dateModified": "2026-12-18",
       "lastFactChecked": null,
       "publishDate": "2026-11-13",
       "hasSections": true,
@@ -5873,7 +5873,7 @@
       "images": []
     },
     "best-local-llm-creative-writing": {
-      "dateModified": "2026-11-21",
+      "dateModified": "2026-12-18",
       "lastFactChecked": null,
       "publishDate": "2026-05-07",
       "hasSections": true,
@@ -6144,7 +6144,28 @@
         "ar",
         "ko"
       ],
-      "images": []
+      "images": [
+        {
+          "url": "/images/local-coding-llm-offline-stack-en.svg",
+          "title": "Offline coding stack: 5 components. Cache once while online · about 50–80 GB on disk"
+        },
+        {
+          "url": "/images/local-coding-llm-pre-flight-checklist-en.svg",
+          "title": "Pre-flight checklist. Run it the day before you lose connectivity"
+        },
+        {
+          "url": "/images/local-coding-llm-hardware-comparison-en.svg",
+          "title": "Hardware: which model fits. By memory; laptop chips and graphics cards"
+        },
+        {
+          "url": "/images/local-coding-llm-model-choice-en.svg",
+          "title": "Local coding models for offline work. Download sizes in Ollama; context memory is extra"
+        },
+        {
+          "url": "/images/local-coding-llm-what-breaks-en.svg",
+          "title": "What breaks offline, and the fix. Prepare before you disconnect"
+        }
+      ]
     },
     "local-llm-code-review-ci-cd": {
       "dateModified": "2026-12-11",
@@ -6249,7 +6270,7 @@
       ]
     },
     "local-llm-with-logseq-and-joplin": {
-      "dateModified": "2026-10-19",
+      "dateModified": "2026-12-18",
       "lastFactChecked": null,
       "publishDate": "2026-05-08",
       "hasSections": true,
@@ -6276,7 +6297,7 @@
       ]
     },
     "obsidian-logseq-ai-plugins": {
-      "dateModified": "2026-12-13",
+      "dateModified": "2026-12-18",
       "lastFactChecked": null,
       "publishDate": "2026-09-05",
       "hasSections": true,
@@ -7976,7 +7997,7 @@
       "images": []
     },
     "quivr-self-hosted-knowledge-assistant-review": {
-      "dateModified": "2026-12-13",
+      "dateModified": "2026-12-18",
       "lastFactChecked": null,
       "publishDate": "2026-09-02",
       "hasSections": true,
@@ -8084,7 +8105,7 @@
       "images": []
     },
     "khoj-ai-second-brain-review": {
-      "dateModified": "2026-12-11",
+      "dateModified": "2026-12-18",
       "lastFactChecked": null,
       "publishDate": "2026-09-02",
       "hasSections": true,
@@ -8102,7 +8123,7 @@
       "images": []
     },
     "second-me-review-2026": {
-      "dateModified": "2026-12-13",
+      "dateModified": "2026-12-18",
       "lastFactChecked": null,
       "publishDate": "2026-09-03",
       "hasSections": true,
@@ -9277,7 +9298,7 @@
       "images": []
     },
     "local-pdf-parsers-compared": {
-      "dateModified": "2026-12-10",
+      "dateModified": "2026-12-18",
       "lastFactChecked": null,
       "publishDate": "2026-11-17",
       "hasSections": true,
@@ -11545,7 +11566,7 @@
       "images": []
     },
     "mineru-review": {
-      "dateModified": "2026-11-17",
+      "dateModified": "2026-12-18",
       "lastFactChecked": null,
       "publishDate": "2026-11-15",
       "hasSections": true,
@@ -11977,7 +11998,7 @@
       "images": []
     },
     "surfsense-review": {
-      "dateModified": "2026-12-11",
+      "dateModified": "2026-12-18",
       "lastFactChecked": null,
       "publishDate": "2026-10-21",
       "hasSections": true,
@@ -12103,7 +12124,7 @@
       "images": []
     },
     "openclient-review": {
-      "dateModified": "2026-10-24",
+      "dateModified": "2026-12-18",
       "lastFactChecked": null,
       "publishDate": "2026-10-24",
       "hasSections": true,
@@ -12157,7 +12178,7 @@
       "images": []
     },
     "localmcp-review": {
-      "dateModified": "2026-10-24",
+      "dateModified": "2026-12-18",
       "lastFactChecked": null,
       "publishDate": "2026-10-24",
       "hasSections": true,
@@ -12283,7 +12304,7 @@
       "images": []
     },
     "reins-review": {
-      "dateModified": "2026-10-30",
+      "dateModified": "2026-12-18",
       "lastFactChecked": null,
       "publishDate": "2026-10-30",
       "hasSections": true,
@@ -12355,7 +12376,7 @@
       "images": []
     },
     "hillnote-review": {
-      "dateModified": "2026-11-01",
+      "dateModified": "2026-12-18",
       "lastFactChecked": null,
       "publishDate": "2026-11-01",
       "hasSections": true,
@@ -12841,7 +12862,7 @@
       "images": []
     },
     "solomd-review": {
-      "dateModified": "2026-11-18",
+      "dateModified": "2026-12-18",
       "lastFactChecked": null,
       "publishDate": "2026-11-17",
       "hasSections": true,
@@ -13219,7 +13240,7 @@
       "images": []
     },
     "tolaria-review": {
-      "dateModified": "2026-10-24",
+      "dateModified": "2026-12-18",
       "lastFactChecked": null,
       "publishDate": "2026-10-24",
       "hasSections": true,
@@ -16219,7 +16240,7 @@
       "images": []
     },
     "ollama128kContextModels": {
-      "dateModified": "2026-10-20",
+      "dateModified": "2026-12-18",
       "lastFactChecked": null,
       "publishDate": "2026-05-18",
       "hasSections": true,
@@ -16273,7 +16294,7 @@
       "images": []
     },
     "janVsLmStudio": {
-      "dateModified": "2026-10-17",
+      "dateModified": "2026-12-18",
       "lastFactChecked": null,
       "publishDate": "2026-05-18",
       "hasSections": true,
@@ -16804,7 +16825,7 @@
       "images": []
     },
     "convertOllamaModelToMlx": {
-      "dateModified": "2026-11-06",
+      "dateModified": "2026-12-18",
       "lastFactChecked": null,
       "publishDate": "2026-05-22",
       "hasSections": true,
@@ -17101,7 +17122,7 @@
       "images": []
     },
     "bestLocalLlmAppsJapanAndroid": {
-      "dateModified": "2026-12-13",
+      "dateModified": "2026-12-18",
       "lastFactChecked": null,
       "publishDate": "2026-05-27",
       "hasSections": true,
@@ -17146,7 +17167,7 @@
       ]
     },
     "runLocalLlmOnXperiaJapan": {
-      "dateModified": "2026-11-09",
+      "dateModified": "2026-12-18",
       "lastFactChecked": null,
       "publishDate": "2026-05-27",
       "hasSections": true,
@@ -17218,7 +17239,7 @@
       "images": []
     },
     "deepseekR1DistillVramCheatsheet": {
-      "dateModified": "2026-12-13",
+      "dateModified": "2026-12-18",
       "lastFactChecked": null,
       "publishDate": "2026-06-19",
       "hasSections": true,
@@ -17236,7 +17257,7 @@
       "images": []
     },
     "bestDeepseekDistillForYourGpu": {
-      "dateModified": "2026-12-13",
+      "dateModified": "2026-12-18",
       "lastFactChecked": null,
       "publishDate": "2026-06-19",
       "hasSections": true,
@@ -18136,7 +18157,7 @@
       "images": []
     },
     "localAiTrend2027AiPcNpuNormalization": {
-      "dateModified": "2026-10-19",
+      "dateModified": "2026-12-18",
       "lastFactChecked": null,
       "publishDate": "2026-07-16",
       "hasSections": true,
@@ -18226,7 +18247,7 @@
       "images": []
     },
     "localAiTrend2027AiNasHomeServer": {
-      "dateModified": "2026-10-19",
+      "dateModified": "2026-12-18",
       "lastFactChecked": null,
       "publishDate": "2026-07-16",
       "hasSections": true,
@@ -18408,7 +18429,7 @@
       "images": []
     },
     "best-smart-home-devices-2026": {
-      "dateModified": "2026-12-11",
+      "dateModified": "2026-12-18",
       "lastFactChecked": null,
       "publishDate": "2026-06-04",
       "hasSections": true,
@@ -18899,7 +18920,7 @@
       ]
     },
     "smart-home-without-subscriptions": {
-      "dateModified": "2026-11-19",
+      "dateModified": "2026-12-18",
       "lastFactChecked": null,
       "publishDate": "2026-06-04",
       "hasSections": true,
@@ -19196,7 +19217,7 @@
       "images": []
     },
     "local-small-language-models-smart-home": {
-      "dateModified": "2026-10-18",
+      "dateModified": "2026-12-18",
       "lastFactChecked": null,
       "publishDate": "2026-07-16",
       "hasSections": true,
@@ -19268,7 +19289,7 @@
       "images": []
     },
     "home-digital-twin-explained": {
-      "dateModified": "2026-10-18",
+      "dateModified": "2026-12-18",
       "lastFactChecked": null,
       "publishDate": "2026-07-16",
       "hasSections": true,
@@ -19486,7 +19507,7 @@
       "images": []
     },
     "home-assistant-balcony-solar-no-cloud": {
-      "dateModified": "2026-11-20",
+      "dateModified": "2026-12-18",
       "lastFactChecked": null,
       "publishDate": "2026-07-02",
       "hasSections": true,
@@ -19522,7 +19543,7 @@
       "images": []
     },
     "how-to-install-balcony-solar": {
-      "dateModified": "2026-11-20",
+      "dateModified": "2026-12-18",
       "lastFactChecked": null,
       "publishDate": "2026-07-02",
       "hasSections": true,
@@ -19630,7 +19651,7 @@
       "images": []
     },
     "balkonkraftwerk-germany-rules": {
-      "dateModified": "2026-11-19",
+      "dateModified": "2026-12-18",
       "lastFactChecked": null,
       "publishDate": "2026-07-02",
       "hasSections": true,
@@ -19828,7 +19849,7 @@
       "images": []
     },
     "local-platforms-balcony-solar-home-assistant-alternatives": {
-      "dateModified": "2026-11-03",
+      "dateModified": "2026-12-18",
       "lastFactChecked": null,
       "publishDate": "2026-07-03",
       "hasSections": true,
@@ -19846,7 +19867,7 @@
       "images": []
     },
     "connect-balcony-solar-home-assistant-local": {
-      "dateModified": "2026-11-20",
+      "dateModified": "2026-12-18",
       "lastFactChecked": null,
       "publishDate": "2026-07-03",
       "hasSections": true,
@@ -19882,7 +19903,7 @@
       "images": []
     },
     "balcony-solar-battery-storage-standard-2027": {
-      "dateModified": "2026-10-31",
+      "dateModified": "2026-12-18",
       "lastFactChecked": null,
       "publishDate": "2026-07-18",
       "hasSections": true,
@@ -19900,7 +19921,7 @@
       "images": []
     },
     "eu-800w-balcony-solar-standard-2027": {
-      "dateModified": "2026-12-11",
+      "dateModified": "2026-12-18",
       "lastFactChecked": null,
       "publishDate": "2026-07-18",
       "hasSections": true,
@@ -20087,7 +20108,7 @@
       ]
     },
     "balcony-solar-global-market-overview": {
-      "dateModified": "2026-12-11",
+      "dateModified": "2026-12-18",
       "lastFactChecked": null,
       "publishDate": "2026-07-19",
       "hasSections": true,
