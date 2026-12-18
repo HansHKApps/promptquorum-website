@@ -564,7 +564,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { 'Type de données': 'Clés d\'API, jetons', 'Premier détecteur': 'Scanner de secrets', 'Pourquoi': 'Hors catégories PII usuelles' },
           { 'Type de données': 'Détails liés au contexte', 'Premier détecteur': 'LLM en seconde passe', 'Pourquoi': 'Le sens dépend de la phrase' },
         ],
-        content: ['Pour les textes dans d\'autres langues, vérifiez le modèle et les détecteurs pour chaque langue. La saisie chinoise et japonaise peut produire des caractères pleine chasse que les motifs ASCII manquent ; Presidio documente un [normaliseur de texte](https://github.com/data-privacy-stack/presidio/blob/main/docs/analyzer/text_normalization.md) optionnel pour ce cas.'],
+        content: ['Pour les textes dans d\'autres langues, vérifiez le modèle et les détecteurs pour chaque langue. La saisie chinoise et japonaise peut produire des caractères pleine chasse que les motifs ASCII manquent ; Presidio documente un [normaliseur de texte optionnel](https://github.com/data-privacy-stack/presidio/blob/main/docs/analyzer/text_normalization.md) optionnel pour ce cas.'],
       },
       redactionLibraries: {
         id: 'redaction-libraries',
@@ -1260,7 +1260,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { 'Tipo de dato': 'Claves de API y tokens', 'Primer detector': 'Escáner de secretos', 'Motivo': 'Fuera de las PII habituales' },
           { 'Tipo de dato': 'Detalles según contexto', 'Primer detector': 'LLM como segunda pasada', 'Motivo': 'El sentido depende de la frase' },
         ],
-        content: ['Para texto en otros idiomas, comprueba el modelo y los reconocedores de cada idioma. La entrada en chino y japonés puede producir caracteres de ancho completo que los patrones ASCII no detectan; Presidio documenta un [normalizador de texto](https://github.com/data-privacy-stack/presidio/blob/main/docs/analyzer/text_normalization.md) opcional para ello.'],
+        content: ['Para texto en otros idiomas, comprueba el modelo y los reconocedores de cada idioma. La entrada en chino y japonés puede producir caracteres de ancho completo que los patrones ASCII no detectan; Presidio documenta un [normalizador de texto opcional](https://github.com/data-privacy-stack/presidio/blob/main/docs/analyzer/text_normalization.md) opcional para ello.'],
       },
       redactionLibraries: {
         id: 'redaction-libraries',
@@ -1492,7 +1492,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { 'Tipo de dado': 'Chaves de API e tokens', 'Primeiro detector': 'Scanner de segredos', 'Motivo': 'Fora das PII usuais' },
           { 'Tipo de dado': 'Detalhes de contexto', 'Primeiro detector': 'LLM na segunda passagem', 'Motivo': 'O sentido depende da frase' },
         ],
-        content: ['Para textos em outros idiomas, confira o modelo e os reconhecedores de cada idioma. A digitação em chinês e japonês pode gerar caracteres de largura total que padrões ASCII não detectam; o Presidio documenta um [normalizador de texto](https://github.com/data-privacy-stack/presidio/blob/main/docs/analyzer/text_normalization.md) opcional para isso.'],
+        content: ['Para textos em outros idiomas, confira o modelo e os reconhecedores de cada idioma. A digitação em chinês e japonês pode gerar caracteres de largura total que padrões ASCII não detectam; o Presidio documenta um [normalizador de texto opcional](https://github.com/data-privacy-stack/presidio/blob/main/docs/analyzer/text_normalization.md) opcional para isso.'],
       },
       redactionLibraries: {
         id: 'redaction-libraries',
@@ -1724,7 +1724,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { 'نوع البيانات': 'مفاتيح API والرموز', 'الكاشف الأول': 'فاحص الأسرار', 'السبب': 'خارج فئات PII المعتادة' },
           { 'نوع البيانات': 'تفاصيل تعتمد على السياق', 'الكاشف الأول': 'LLM كجولة ثانية', 'السبب': 'المعنى يتوقف على الجملة' },
         ],
-        content: ['للنصوص بلغات أخرى، تحقق من النموذج والكواشف لكل لغة. قد ينتج الإدخال الصيني والياباني محارف كاملة العرض تفوتها أنماط ASCII، ويوثّق Presidio [مُطبِّع نصوص](https://github.com/data-privacy-stack/presidio/blob/main/docs/analyzer/text_normalization.md) اختياري لهذه الحالة.'],
+        content: ['للنصوص بلغات أخرى، تحقق من النموذج والكواشف لكل لغة. قد ينتج الإدخال الصيني والياباني محارف كاملة العرض تفوتها أنماط ASCII، ويوثّق Presidio [مُطبِّع نصوص اختياريًا](https://github.com/data-privacy-stack/presidio/blob/main/docs/analyzer/text_normalization.md) اختياري لهذه الحالة.'],
       },
       redactionLibraries: {
         id: 'redaction-libraries',
