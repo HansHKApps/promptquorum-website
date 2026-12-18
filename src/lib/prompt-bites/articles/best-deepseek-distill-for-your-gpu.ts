@@ -300,7 +300,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           'R1 n\'est plus la génération actuelle de DeepSeek : c\'est DeepSeek-V4(V4-Pro / V4.1-Flash, poids ouverts sous licence MIT). Les distillés R1 sont des publications open-weight distinctes et tournent toujours en local.',
           'RTX 3060 12GB → distillation 7B ; RTX 4060 Ti 16GB → 14B (le bon équilibre) ; RTX 4090 → 32B (surpasse o1-mini selon DeepSeek).',
-          'Double GPU ou 48 Go → distillation 70B, la plus performante des six.',
+          'Double GPU ou 48 Go → distillation 70B, la plus grosse des six.',
           'Sur 8 Go, le meilleur petit modèle est DeepSeek-R1-0528-Qwen3-8B.',
           'Chaque modèle s\'installe en Q4_K_M avec une seule commande, par ex. `ollama run deepseek-r1:14b`.',
           'Réglez la température sur 0.6 et n\'utilisez aucun system prompt, comme le recommande DeepSeek, pour éviter les répétitions sans fin.',
