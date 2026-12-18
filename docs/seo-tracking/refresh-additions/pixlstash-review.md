@@ -961,3 +961,7 @@ Every removed line was read in all 9 locales. The blocks share one layout, so a 
 - 324 `'유의할 점은 성숙도와 투명성입니다. 파일 형식 목록과 규모 수치가 없고, 사이트에 라이선스 표기가 없으며, GitHub 별은 89개입니다. 대체할 수 없는 아카` : No-licence and 89-stars claims are wrong now; maturity caveats and backup advice retained.
 - 335 `'[PixlStash 새 소식](https://pixlstash.dev/whatsnew.html) — 버전 1.11 변경 사항과 버전 기록.',` : Source description named version 1.11.
 - 337 `'[GitHub의 PixlStash](https://github.com/pikselkroken/pixlstash) — GPL-3.0 라이선스, 릴리스 파일, 별 ` : Source description updated (licence split is covered in the privacy section).
+
+## Review fixes (2026-12-18, independent review p24)
+
+Added text, all 9 locales: a SCRFD-10G / InsightFace terms sentence in the commercial-use FAQ answer; "This is not legal advice" in the face-data paragraph. Wording fixes: ES and PT lead answer now names the review (not the version) as based on the site and repository; FR "serveur sans interface" became "serveur sans fenêtre de bureau". No removed fact.
