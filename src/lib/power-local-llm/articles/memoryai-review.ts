@@ -14,18 +14,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-19',
-    dateModified: '2026-10-28',
-    next_refresh_due: '2027-04-19',
+    dateModified: '2026-12-18',
+    next_refresh_due: '2027-06-18',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/memoryai-review-hero-en.webp',
     title: 'MemoryAI Review: Free Offline AI Chat for iPhone and Android',
     seoTitle: 'MemoryAI Review: Free Offline AI Chat App for Phones',
     intro:
-      'MemoryAI is an offline chat app for iPhone and Android from Alessandro Facchini (trading as Facchinits), an independent developer in Italy. It runs open-weight language models on the phone through two engines, llama.cpp and Google\'s LiteRT, and was first released on the App Store on 30 March 2026. This review reflects its store listings, website and privacy policy as checked on 23 October 2026.',
+      'MemoryAI comes from Alessandro Facchini (trading as Facchinits), an independent developer in Italy, and was first released on the App Store on 30 March 2026. This review reflects its store listings, website, user manual and privacy policy as checked on 18 December 2026.',
     metaDescription:
-      'MemoryAI review: free, closed-source offline AI chat for iPhone and Android with document Q&A, editable Agent Memory and voice. Privacy and limits.',
+      'MemoryAI review: free, closed-source offline AI chat for iPhone and Android with editable Agent Memory, document Q&A and optional web search. Privacy.',
     twitterDescription:
-      'MemoryAI review: a free, closed-source offline AI chat app for iPhone and Android with document Q&A, editable on-device memory, hands-free voice and parental controls. What the listings and privacy policy say.',
+      'A closer look at MemoryAI by Facchinits: features its sources confirm, network use, parental controls and limits.',
     audience:
       'iPhone and Android users who want a free chat app that runs language models on the device, and who need to know what stays offline, what it sends out, and what the sources do not confirm.',
     readTime: '8 min read',
@@ -44,19 +44,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Gemma', 'Llama', 'Phi', 'Qwen', 'DeepSeek'],
     current_hardware_mentioned: ['iPhone', 'Android', 'Apple M1'],
     leadAnswerBlock:
-      '**MemoryAI (version 1.0.60 on Android and iPhone as of 25 October 2026) pairs an editable on-device memory with a PIN-locked Kid Mode in a free chat app that needs no account.** Models are downloaded once from Hugging Face and then run offline. Usage events and crash reports without chat content do leave the phone, so read the privacy section before relying on the "no tracking" wording.',
+      '**MemoryAI is a free, account-less offline chat app for iPhone and Android with an editable on-device memory and a PIN-locked Kid Mode.** After a model download it chats without internet; usage statistics and crash reports without chat content still leave the phone.',
     quickAnswerTop: {
       en: {
         question: 'Is MemoryAI really offline and free?',
         answer:
-          'Per its listings, yes for the core features: after a one-time model download, chat, document questions and voice run on the phone, with no ads and no in-app purchases. Its privacy policy adds that usage events and crash reports without chat content are sent out.',
+          'Per its listings and manual, yes for the core: chat and document questions run locally on the device, and there are no ads or in-app purchases. Android dictation may work online.',
         bullets: [
           'Free on [Google Play](https://play.google.com/store/apps/details?id=com.ts.memoryai) and the [App Store](https://apps.apple.com/us/app/memoryai-offline-private-ai/id6758719586).',
           'Chat with GGUF and LiteRT models such as Gemma, Qwen, Llama, Phi and DeepSeek.',
-          'Optional Agent Memory that you can view, edit and delete, plus document and image questions.',
-          'Parental controls with a PIN, a content filter and a locked model.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -84,24 +82,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'MemoryAI is a closed-source iPhone and Android app that keeps an editable Agent Memory on the device and adds document questions, hands-free voice and parental controls.',
+            text: 'MemoryAI is a closed-source mobile chat app that also offers a hands-free voice mode.',
           },
           {
             type: 'plain-terms',
-            text: 'You install it, download a model once, and then chat, talk or ask about your own PDFs without an account; the optional memory it keeps about you lives on the phone, where you can read and delete it.',
+            text: 'In short: you install it, download one model, then type or speak to it.',
           },
         ],
         items: [
-          'Developer: Alessandro Facchini, a single developer publishing as Facchinits, with no company behind it beyond that and no public source code.',
-          'Maintenance: the App Store shows a release on 22 October 2026 and Google Play an update on 25 October 2026, so no stale-project warning applies.',
-          'Reach: Google Play shows 1K+ downloads and the App Store shows no ratings yet, so the app has little public track record.',
-          'Platforms: iPhone (iOS 16.4 or later) and Android; the App Store also lists Macs with Apple M1 or later, marked "not verified for macOS".',
+          'Maintenance: Google Play shows version 1.0.89, updated on 16 December 2026, and the App Store shows version 1.0.66, released on 10 November 2026, so no stale-project warning applies.',
+          'Reach: Google Play shows 5K+ downloads and the US App Store one rating, so the app has little public track record.',
           'Languages: the app is available in English, Italian, German, French, Spanish and Portuguese.',
         ],
         callouts: [
           {
             type: 'note',
-            text: 'This review is based on the App Store and Google Play listings, the developer\'s website and privacy policy, and the public feedback repository, checked on 23 October 2026. PromptQuorum has not installed, tested or benchmarked the app.',
+            text: 'PromptQuorum has not installed, tested or benchmarked the app.',
           },
         ],
       },
@@ -109,40 +105,43 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'what-is-memoryai',
         title: 'What Is MemoryAI?',
         content: [
-          '**MemoryAI is a mobile chat app that runs open-weight language models locally instead of calling a cloud service.** According to its listings, no model is bundled: you pick one from the in-app list or import any compatible GGUF file from Hugging Face, and the first run needs a network connection to download it. Two inference engines are offered, llama.cpp for GGUF models and Google\'s LiteRT (MediaPipe) for models in LiteRT format. The developer says LiteRT is not limited to Gemma: it also runs Qwen 2.5 1.5B, DeepSeek R1 Distill 1.5B and Phi-4 Mini.',
-          'The App Store listing is titled "MemoryAI: Offline Private AI" in the US, Japanese and Korean storefronts, "MemoryAI: Private Offline-KI" in Germany and "MemoryAI: a IA que lembra" in Brazil; the Google Play package is com.ts.memoryai. Its "Agent Memory" is a feature of this app, not a separate product.',
+          '**MemoryAI is a mobile chat app that runs open-weight language models on the phone instead of calling a cloud AI service.** The app file itself carries no model (the privacy policy says that on some Android phones Google Play delivers the first one together with the installation): it picks a first one to suit the phone\'s memory, and you can switch to another or import a compatible GGUF file from Hugging Face. The first run needs a network connection. Two inference engines are offered, llama.cpp for GGUF models and Google\'s LiteRT (MediaPipe) for models in LiteRT format. The developer says LiteRT is not limited to Gemma: it also runs Qwen 2.5 1.5B, DeepSeek R1 Distill 1.5B and Phi-4 Mini.',
+          'The App Store listing is titled "MemoryAI: Offline Private AI" in the US, Japanese and Korean storefronts, "MemoryAI: Private Offline-KI" in Germany and "MemoryAI: Chat IA Offline" in Brazil and Spain; the Google Play package is com.ts.memoryai. Its "Agent Memory" is a feature of this app, not a separate product. It is also not the other products that use the name, such as ABMR Holdings’ "MemoryAI" meeting recorder on the App Store, "Memory AI - Assistant & Chat" from Sizze Inc. or the MemoryAI server for coding assistants on GitHub.',
         ],
       },
       getIt: {
         id: 'get-it',
         title: 'Get It',
         content: [
-          '**MemoryAI is installed from the two mobile stores; no desktop build, source code or sideloaded file is offered.** Both store links below are the ones the developer\'s site and listings use.',
+          '**MemoryAI is installed from the two mobile stores; no desktop build or sideloaded file is offered.** Both store links below are the ones the developer\'s site and listings use.',
         ],
         columns: ['Platform', 'Where to get it'],
         rows: [
           {
             'Platform': 'iPhone',
-            'Where to get it': '[App Store](https://apps.apple.com/us/app/memoryai-offline-private-ai/id6758719586) (iOS 16.4 or later, 198.7 MB)',
+            'Where to get it': '[App Store](https://apps.apple.com/us/app/memoryai-offline-private-ai/id6758719586) (iOS 16.4 or later, 200.4 MB)',
           },
           {
             'Platform': 'Android',
-            'Where to get it': '[Google Play](https://play.google.com/store/apps/details?id=com.ts.memoryai)',
+            'Where to get it': '[Google Play](https://play.google.com/store/apps/details?id=com.ts.memoryai) (Android 9 or later, per the developer\'s website and manual)',
           },
           {
             'Platform': 'Website',
             'Where to get it': '[alessandrofacchini.github.io/memoryai](https://alessandrofacchini.github.io/memoryai/)',
           },
           {
+            'Platform': 'User manual',
+            'Where to get it': '[MemoryAI manual](https://alessandrofacchini.github.io/memoryai/guide/) (describes the Android app, version 1.0.85, with notes on where the iPhone differs)',
+          },
+          {
             'Platform': 'Privacy policy',
-            'Where to get it': '[memoryai-privacy](https://alessandrofacchini.github.io/memoryai-privacy/) (English, Italian version linked there; last updated 20 October 2026)',
+            'Where to get it': '[memoryai-privacy](https://alessandrofacchini.github.io/memoryai-privacy/) (English and Italian; last updated 4 December 2026)',
           },
           {
             'Platform': 'Bug reports',
-            'Where to get it': '[GitHub issues](https://github.com/alessandrofacchini/memoryai-feedback/issues) (feedback only, no source code)',
+            'Where to get it': '[GitHub issues](https://github.com/alessandrofacchini/memoryai-feedback/issues)',
           },
         ],
-        note: 'Versions listed: 1.0.60 on Android (Google Play listing, updated 25 October 2026) and 1.0.60 on iOS (App Store listing, released 25 October 2026). The review text was written against 1.0.56 and extended with the 1.0.60 Google Play notes. The developer states that Android 9 or later is required; the Google Play text read shows no minimum Android version.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -153,19 +152,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           {
             title: 'Install the app',
-            whyItMatters: 'Download MemoryAI from the App Store or Google Play; the listings say no account is required and the phone should have 4 GB of RAM or more.',
+            whyItMatters: 'Download MemoryAI from the App Store or Google Play; no account is required; the Google Play listing says the phone should have 4 GB of RAM or more.',
           },
           {
             title: 'Download a model on Wi-Fi',
-            whyItMatters: 'Models are 0.3 to 4 GB each per the listings. The 18 October 2026 update says the first suggested model is now the lightest one that runs well on your phone, and that its download continues if you leave the screen. The 1.0.56 notes add that the app shows a model\'s size and the expected download time before you start, shows how much is left while it downloads, and picks the download up again by itself if the connection drops. The 1.0.60 notes on Google Play and the App Store add that the first model\'s download now starts by itself on Wi-Fi (Skip pauses it), that models are grouped by what fits your device with the too-big ones hidden until you ask, and that downloads cut by the network pick up where they left off.',
+            whyItMatters: 'The manual says the app picks one by the phone\'s memory: Gemma 4 E2B (2.58 GB) on Android phones reporting more than 8.5 GB of RAM and on iPhones with 6 GB or more; Qwen 2.5 1.5B (1.6 GB) on Android phones between 4.5 and 8.5 GB; Qwen3 0.6B (397 MB) on smaller Android phones; and Qwen3.5 0.8B (765 MB) on other iPhones. On Wi-Fi the download starts by itself and resumes after an interruption. Google Play puts models at 0.3 to 4 GB; the manual says up to about 6 GB.',
           },
           {
             title: 'Chat or talk',
-            whyItMatters: 'Type, dictate, or switch on the continuous voice mode, in which the app listens, answers and reads the answer aloud without taps.',
+            whyItMatters: 'Type, dictate, or switch on the continuous voice mode. The manual says that on Android, dictation uses Android\'s speech recognition, which may work online, and Voice Mode needs a phone sold with at least 6 GB of RAM; on iPhone, dictation is recognized on the phone. Both store texts call the voice input on-device transcription; the manual is the more cautious account.',
           },
           {
             title: 'Add documents or images',
-            whyItMatters: 'Import PDF, TXT or Markdown files, or pick photos, and ask questions about them.',
+            whyItMatters: 'Attach one PDF or text file to a message, add files to the document store for repeated questions (this needs an embedding model), or pick photos with a model that has the Vision label.',
           },
           {
             title: 'Optionally turn on Agent Memory',
@@ -177,44 +176,49 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-features',
         title: 'Features Confirmed by the Sources',
         content: [
-          '**Every item below comes from the App Store and Google Play descriptions or the privacy policy.**',
+          '**Every item below comes from the store descriptions, the developer\'s manual or the privacy policy.**',
         ],
         items: [
-          '**Two engines and custom models.** Choose llama.cpp or Google\'s MediaPipe/LiteRT per model, import any compatible GGUF file from Hugging Face, save a Hugging Face token for gated models, pause and resume downloads, and adjust temperature, top-k, top-p and maximum tokens per model.',
+          '**Model controls.** Save a Hugging Face token for gated models, pause and resume downloads, and adjust temperature, top-k, top-p and maximum tokens per model.',
           '**Agent Memory.** Optional; the AI stores what you tell it in your own words on the device, and you can view, edit or delete each memory. The 1.0.52 notes say requests such as "write an email" are no longer saved as memories.',
-          '**Documents and images.** Questions about PDF, TXT and Markdown files, image analysis with vision models (several images at once), and text recognition on photos through Google ML Kit.',
-          '**Voice.** On-device voice input, text-to-speech, and a continuous hands-free mode.',
+          '**Documents and images.** Questions about PDF, TXT and Markdown files, image analysis with vision models (several images at once) and text recognition on photos through Google ML Kit. The manual says an attached file is read up to the first 120,000 characters, and scanned or password-protected PDFs cannot be read.',
+          '**Voice.** Voice input, read-aloud and a continuous hands-free mode; where dictation is processed is stated in the setup steps.',
           '**Everyday tools.** Chat search, 20 persona templates, a speed benchmark in tokens per second, a context-window display, a screen showing whether the loaded model runs on the GPU or CPU, and backup to Google Drive on Android or iCloud on iPhone.',
+          '**Web search (optional, off by default).** Listed for Android: turn it on in Settings and tap the globe in a chat, and the app searches and answers with sources. The privacy policy says the words of your message go to You.com, or to Wikipedia when it does not answer.',
+          '**Tools and actions.** The Android listing names a calculator and a clock on Qwen3.5 models. The Google Play notes for the current version add calendar events and alarms that you confirm with a tap (llama.cpp engine, a model with the Tools label).',
+          '**A bigger model on your computer (Android).** The app can use models served by Ollama or LM Studio on a PC or Mac in your own network; the manual says the iPhone app does not have this.',
         ],
-        note: 'The two store descriptions are near-identical but not the same; for example, the iOS text mentions iCloud backup and the Android text Google Drive. The installed build is the final authority.',
+        note: 'The last three items appear in the Google Play text but not in the App Store text, and the Android listing names further features the iPhone one lacks. The installed build is the final authority.',
       },
       kidMode: {
         id: 'kid-mode',
         title: 'Kid Mode',
         content: [
-          '**The app offers a PIN-protected mode for children that its store descriptions present as a headline feature.** Everything below comes from those descriptions; PromptQuorum has not tested how well the mode holds up.',
+          '**The app offers a PIN-protected mode for children that its store descriptions present as a headline feature.** The points below come from the same sources; PromptQuorum has not tested how well the mode holds up.',
         ],
         items: [
-          '**Parent PIN.** A parent sets a PIN that guards the mode and its settings.',
-          '**Locked model.** The active model is fixed, so a child cannot switch models or change settings.',
-          '**Content filter.** Inappropriate words are blocked before they reach the model, and a safety prompt guides age-appropriate replies.',
+          '**Parent PIN.** A parent sets a four-digit PIN. The manual warns that the app cannot show or reset a forgotten PIN, and that five wrong tries mean a one-minute wait.',
+          '**Locked model.** The active model is fixed, and per the manual the Models and Settings tabs open only with the PIN.',
+          '**Content filter.** A question with unsafe words gets a fixed reply that sends the child to a parent or teacher, and a safety prompt guides age-appropriate replies.',
           '**Import warnings.** The app warns before an unverified imported model can run in this mode.',
           '**Parental unlock.** Settings and documents can be opened temporarily from the chat screen without ending the mode.',
-          '**No notifications.** The privacy policy says notifications are off while Kid Mode is active, and that turning the mode off restores the parent\'s choice. It also says usage statistics and crash reports may still be collected in this mode.',
+          '**No notifications.** The privacy policy says notifications are off while Kid Mode is active, and that turning the mode off restores the parent\'s choice. It also says analytics and crash reporting can continue in this mode.',
+          '**Reduced feature set.** Per the manual and website, files, photos, the microphone and web search are not offered, Agent Memory is switched off and only learning and utility assistants are listed.',
+          '**Limits.** The developer says the mode reduces unsafe content but does not eliminate it, and chats already on the phone stay in the list. Google Play rates the app Teen and the App Store 13+.',
         ],
       },
       privacy: {
         id: 'privacy',
         title: 'Privacy and Network Use',
         content: [
-          '**Chats, documents and memories stay on the device by default, and the developer says the app has no AI servers and sends no chat text.** The Google Play Data safety section declares no data shared with third parties, with possible collection of app info and performance and of device or other IDs, encrypted in transit. The App Store privacy label lists search history, device ID and product interaction for analytics, and device ID, crash and performance data for app functionality, all marked not linked to you.',
-          'The [privacy policy](https://alessandrofacchini.github.io/memoryai-privacy/), updated on 20 October 2026, names what leaves the phone: usage events to TelemetryDeck, crash reports to Sentry, and model downloads from Hugging Face. Push notifications through OneSignal start only if you accept the in-app "Notifications" prompt, and turning them off in Settings unsubscribes the device. Google Analytics for Firebase, which recorded two events (onboarding completed, message sent) for ad-campaign measurement, ran only on Android versions before 1.0.55, and only if the earlier in-app prompt was accepted; version 1.0.55 and later do not contain it, and the policy says it is not used on iOS. Backup to your own Google Drive or iCloud is optional. The developer adds that usage events carry no chat content (for example, "a model was loaded") and that crash reports carry no chat or document content. The policy also says local data is not encrypted by the app and relies on the device\'s own protection, and that conversations leave the app only when you export them.',
-          'The store descriptions say "no in-app purchases", and the developer confirmed to PromptQuorum that the app has none; an earlier paragraph about purchases in the privacy policy was out of date and has been corrected. The "no tracking" wording does not mean that nothing leaves the phone: the analytics and crash reporting above still apply.',
+          '**Chats, documents and memories are stored on the device by default, and the developer says it has no servers that receive your content.** The Google Play Data safety section declares no data shared with third parties, with possible collection of app activity, app info and performance, and device or other IDs, encrypted in transit. The App Store privacy label lists search history, device ID and product interaction for analytics, and device ID, crash, performance and other diagnostic data for app functionality, all marked not linked to you.',
+          'The [privacy policy](https://alessandrofacchini.github.io/memoryai-privacy/) lists what uses the network: usage statistics to TelemetryDeck (tied to a random app identifier, sent as a hash), crash reports to Sentry, model downloads from Hugging Face or, for the first model on Android, Google Play, technical usage data that Google ML Kit sends to Google, and update checks. Only if you turn them on: web search, a backup to Google Drive or iCloud, a model on your own computer (the chat and its files go to that computer) and notifications. It also covers a reply report you choose to send (via Sentry), small settings files read from the developer\'s site, and, in web search, fetching a page whose address you paste. Notifications use Firebase Cloud Messaging from version 1.0.70; earlier versions, including iPhone version 1.0.66, use OneSignal, which also receives that random identifier and the name of the last loaded model. Google Analytics for Firebase ran only on Android versions before 1.0.55, with consent. The policy also says the app does not encrypt local data by default and relies on the device’s own protection, such as device encryption and the screen lock.',
+          'The store descriptions say "no in-app purchases", and the developer confirmed to PromptQuorum that the app has none. The App Store text also says "no tracking"; that does not mean nothing leaves the phone, as the list above shows.',
         ],
         callouts: [
           {
             type: 'note',
-            text: 'The app is closed source, so none of these claims can be checked in code, and PromptQuorum has not audited network traffic. Anyone handling confidential data, or configuring parental controls for a child, should verify behavior on their own device.',
+            text: 'None of these claims can be checked in code, and PromptQuorum has not audited network traffic. Anyone handling confidential data, or configuring parental controls for a child, should verify behavior on their own device.',
           },
         ],
       },
@@ -222,7 +226,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'from-the-maker',
         title: 'From the Maker',
         content: [
-          'Alessandro Facchini, the developer of MemoryAI, checked the draft of this review and sent the note below. It is presented as the developer\'s own words, not as PromptQuorum\'s independent editorial assessment. The corrections in the same message on purchases, data flows, engines and the Android version are applied in this review:',
+          'Alessandro Facchini, the developer of MemoryAI, checked the draft of this review on 19 October 2026 and sent the note below, which describes the app at that time. It is presented as the developer\'s own words, not as PromptQuorum\'s independent editorial assessment. The corrections in the same message on purchases, data flows, engines and the Android version were applied to this review:',
           '"I built MemoryAI for people who want an AI assistant without handing their words to a server. Once a model is downloaded, it answers with no internet connection, and the conversation stays on the phone.',
           'Two ideas shape it. The first is a memory you can see: the app can remember what you tell it, in your own words, and you can open that memory, correct it or delete it at any time. The second is family use: Kid Mode locks the model and the settings behind a parent PIN and keeps replies age-appropriate.',
           'It is free, with no account and no ads, and it speaks six languages. I build it in Italy with a small team, and two testers try new builds on real Android phones and iPhones. Next on the list: tools the model can use on the phone, now in testing, and on iPhone the faster first answer that Android users already have."',
@@ -233,10 +237,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-use',
         title: 'Who Should Use It',
         items: [
-          '**People who want a phone assistant that remembers them without a cloud account.** The Agent Memory is stored locally and editable.',
-          '**Parents who want a child-facing offline chat.** Parental controls are included, with the caveat that their strength is unverified.',
-          '**People who want to question their own PDFs and photos privately.** Document and image questions are included.',
-          '**Users who like to bring their own models.** GGUF import and two engines suit anyone who already has a favorite model.',
+          '**People who want a phone assistant that remembers them.** The optional memory is the feature to try.',
+          '**Parents who want a child-facing offline chat.** Read the limits of the child mode first.',
+          '**People who want to question their own PDFs and photos privately.** By default, processing happens on the phone.',
+          '**Users who like to bring their own models.** Importing your own files is supported.',
         ],
       },
       whoShouldNotUse: {
@@ -245,10 +249,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Hands-on performance.** PromptQuorum did not run the app, so speed, battery use, answer quality and the real strength of the parental controls are not assessed.',
           '**Source code and license.** The app is closed source; the feedback repository holds only a README and an issue tracker.',
-          '**Analytics and traffic.** The app is closed source and PromptQuorum has not audited its network traffic, so the data flows above are the account of the developer and the policy.',
-          '**Android requirements.** The developer states Android 9 or later, which the Google Play text read does not show; the iOS minimum is 16.4.',
-          '**Track record.** The app has been out for about seven months, with 1K+ Google Play downloads and no App Store ratings yet; the sources give no support commitment.',
-          '**Not for users who need very large models.** The downloadable models are small, so heavier work belongs on a computer.',
+          '**Analytics and traffic.** PromptQuorum has not audited the network traffic, so the data flows above are the account of the developer and the policy.',
+          '**Minimum system versions.** PromptQuorum has not checked the stated minimums on a device.',
+          '**Track record.** The app has been out for under nine months, with 5K+ Google Play downloads and one US App Store rating; the sources give no support commitment.',
+          '**Not for users who need very large models on the phone.** The models that run on the device are small, so heavy work is outside what a phone alone can do.',
         ],
       },
       vsAlternatives: {
@@ -271,18 +275,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'App': '[Off Grid](/power-local-llm/off-grid-ai-review)',
-            'Platforms': 'iOS, Android, Mac, Windows',
-            'Price / license': 'Freemium / MIT',
+            'Platforms': 'iOS, Android, Mac, Windows, Linux',
+            'Price / license': 'Freemium / MIT / AGPL-3.0',
             'Key difference': 'Open-source offline AI suite on phones and desktops',
           },
           {
             'App': '[Google AI Edge Gallery](/power-local-llm/google-ai-edge-gallery-review)',
-            'Platforms': 'iOS, Android',
+            'Platforms': 'iOS, Android, Mac',
             'Price / license': 'Free / Apache 2.0',
             'Key difference': 'Open-source on-device app from Google\'s AI Edge team',
           },
         ],
-        note: 'Competitor details change often; confirm each app\'s current price, license and platforms on its own listing. Of these four, MemoryAI is the only closed-source app.',
+        note: 'Competitor details change often; confirm each app\'s current price, license and platforms on its own listing.',
       },
       faq: {
         id: 'faq',
@@ -290,23 +294,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Who makes MemoryAI?',
-            a: 'Alessandro Facchini, who publishes under the name Facchinits; the privacy policy names Facchinits as the data controller.',
-          },
-          {
-            q: 'Can I edit what the AI remembers?',
-            a: 'Yes. Agent Memory is optional, stored on the device in your own words, and each entry can be viewed, edited or deleted. It needs an embedding model to work.',
-          },
-          {
-            q: 'Can I use my own models?',
-            a: 'Yes. You can import compatible GGUF files from Hugging Face and run them on the llama.cpp engine; the LiteRT engine runs Gemma and, per the developer, also Qwen 2.5 1.5B, DeepSeek R1 Distill 1.5B and Phi-4 Mini in LiteRT format.',
+            a: 'The privacy policy names Facchinits, the developer\'s trading name, as data controller; the sources name no other company.',
           },
           {
             q: 'Does it work on a Mac?',
-            a: 'The App Store lists Macs with Apple M1 or later but marks the app "Designed for iPhone. Not verified for macOS", and there is no separate desktop build.',
+            a: 'The App Store lists Macs with macOS 13.3 or later and Apple M1 or later but marks the app "Designed for iPhone. Not verified for macOS", and there is no separate desktop build.',
           },
           {
             q: 'Where do I report a problem?',
-            a: 'In the developer\'s public [feedback repository](https://github.com/alessandrofacchini/memoryai-feedback/issues) on GitHub, or by the support email on the Google Play listing.',
+            a: 'The Get It table links the public issue tracker; the Google Play listing also gives a support email.',
           },
         ],
       },
@@ -314,16 +310,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Verdict',
         content:
-          'MemoryAI is a free offline mobile chat app that keeps an editable memory of the user on the device and offers parental controls, alongside document and image questions, hands-free voice and two inference engines. It is also frequently updated, with a release the day before this review was checked. Against that, it is closed source, new, small in reach, limited to small on-device models, and its privacy claims cannot be checked in code. It suits readers who want these specific features and accept a young, closed app; readers who want auditable code can compare [Private Mind](/power-local-llm/private-mind-review) or [PocketPal AI](/power-local-llm/pocketpal-ai-review).',
+          'MemoryAI offers a wide feature set for a free phone app and is actively updated, with a Google Play release two days before this check. Against that, it is young, small in reach, limited to small models on the phone itself, and its privacy claims cannot be independently confirmed. It suits readers who want these features and accept that trade-off; readers who want auditable code can compare [Private Mind](/power-local-llm/private-mind-review) or [PocketPal AI](/power-local-llm/pocketpal-ai-review).',
       },
       sources: {
         id: 'sources',
         title: 'Sources',
         items: [
-          '[MemoryAI on the App Store](https://apps.apple.com/us/app/memoryai-offline-private-ai/id6758719586) — price, version history, requirements, privacy label and description, checked 23 October 2026.',
-          '[MemoryAI on Google Play](https://play.google.com/store/apps/details?id=com.ts.memoryai) — description, download count, Data safety section and last-updated date, checked 23 October 2026.',
-          '[MemoryAI website](https://alessandrofacchini.github.io/memoryai/) — the developer\'s English and Italian product page on offline use, Kid Mode, features and supported models, checked 20 October 2026.',
-          '[MemoryAI website and privacy policy](https://alessandrofacchini.github.io/memoryai-privacy/) — data handling, network use, permissions and third-party services, policy last updated 20 October 2026.',
+          '[MemoryAI on the App Store](https://apps.apple.com/us/app/memoryai-offline-private-ai/id6758719586) — price, version history, requirements, privacy label and description.',
+          '[MemoryAI on Google Play](https://play.google.com/store/apps/details?id=com.ts.memoryai) — description, release notes, download count, Data safety section and last-updated date.',
+          '[MemoryAI website](https://alessandrofacchini.github.io/memoryai/) — the developer\'s product page on offline use, Kid Mode and features.',
+          '[MemoryAI privacy policy](https://alessandrofacchini.github.io/memoryai-privacy/) — data handling, network use, permissions and third-party services.',
+          '[MemoryAI user manual](https://alessandrofacchini.github.io/memoryai/guide/) and [model page](https://alessandrofacchini.github.io/memoryai/models/) — the developer\'s description of setup, voice, Kid Mode and model selection.',
           '[memoryai-feedback on GitHub](https://github.com/alessandrofacchini/memoryai-feedback) — the developer\'s public issue tracker.',
         ],
       },
@@ -345,11 +342,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '@type': 'TechArticle',
       headline: 'MemoryAI Review: Free Offline AI Chat for iPhone and Android',
       description:
-        'MemoryAI review: a free, closed-source offline AI chat app for iPhone and Android with document Q&A, editable Agent Memory, voice mode and parental controls. Privacy, limits and what the sources do not confirm.',
+        'Sourced overview of MemoryAI\'s features, network traffic, child mode, alternatives and unverified points.',
       url: 'https://www.promptquorum.com/power-local-llm/memoryai-review',
       inLanguage: 'en',
       datePublished: '2026-10-19',
-      dateModified: '2026-10-28',
+      dateModified: '2026-12-18',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Beginner',
@@ -377,18 +374,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-19',
-    dateModified: '2026-10-28',
-    next_refresh_due: '2027-04-19',
+    dateModified: '2026-12-18',
+    next_refresh_due: '2027-06-18',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/memoryai-review-hero-de.webp',
     title: 'MemoryAI-Rezension: Kostenlose Offline-KI-Chat-App für iPhone und Android',
     seoTitle: 'MemoryAI-Rezension: Kostenlose Offline-KI-Chat-App',
     intro:
-      'MemoryAI ist eine Offline-Chat-App für iPhone und Android von Alessandro Facchini (Handelsname Facchinits), einem unabhängigen Entwickler in Italien. Sie führt Open-Weight-Sprachmodelle über zwei Engines auf dem Telefon aus, llama.cpp und Googles LiteRT, und wurde am 30. März 2026 erstmals im App Store veröffentlicht. Diese Rezension gibt die Store-Einträge, die Website und die Datenschutzerklärung wieder, wie am 23. Oktober 2026 geprüft.',
+      'MemoryAI stammt von Alessandro Facchini (Handelsname Facchinits), einem unabhängigen Entwickler in Italien, und wurde am 30. März 2026 erstmals im App Store veröffentlicht. Diese Rezension gibt die Store-Einträge, die Website, das Benutzerhandbuch und die Datenschutzerklärung wieder, wie am 18. Dezember 2026 geprüft.',
     metaDescription:
-      'MemoryAI-Rezension: kostenlose, nicht quelloffene Offline-KI-Chat-App für iPhone und Android mit Dokumenten-Q&A, Agent Memory, Sprache. Datenschutz.',
+      'MemoryAI-Rezension: kostenlose Offline-KI-Chat-App für iPhone und Android ohne offenen Code, mit Agent Memory, Dokumenten-Q&A und Websuche. Datenschutz.',
     twitterDescription:
-      'MemoryAI-Rezension: kostenlose, nicht quelloffene Offline-KI-Chat-App für iPhone und Android mit Dokumenten-Q&A, editierbarem Gerätegedächtnis, freihändiger Sprache und Kindersicherung. Was die Quellen sagen.',
+      'MemoryAI von Facchinits im Überblick: von den Quellen bestätigte Funktionen, Netzwerknutzung, Kindersicherung und Grenzen.',
     audience:
       'iPhone- und Android-Nutzer, die eine kostenlose Chat-App wünschen, die Sprachmodelle auf dem Gerät ausführt, und die wissen müssen, was offline bleibt, was nach außen gesendet wird und was die Quellen nicht bestätigen.',
     readTime: '8 Min. Lesezeit',
@@ -407,19 +404,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Gemma', 'Llama', 'Phi', 'Qwen', 'DeepSeek'],
     current_hardware_mentioned: ['iPhone', 'Android', 'Apple M1'],
     leadAnswerBlock:
-      '**MemoryAI (Version 1.0.60 unter Android und iPhone, Stand 25. Oktober 2026) verbindet in einer kostenlosen Chat-App ohne Konto ein editierbares Gedächtnis auf dem Gerät mit einem per PIN gesperrten Kindermodus.** Modelle werden einmal von Hugging Face heruntergeladen und laufen danach offline. Nutzungsereignisse und Absturzberichte ohne Chat-Inhalte verlassen das Telefon allerdings; lesen Sie daher den Abschnitt zum Datenschutz, bevor Sie sich auf die Formulierung „kein Tracking“ verlassen.',
+      '**MemoryAI ist eine kostenlose Offline-Chat-App ohne Konto für iPhone und Android mit editierbarem Gedächtnis auf dem Gerät und PIN-geschütztem Kindermodus.** Nach dem Modell-Download chattet sie ohne Internet; Nutzungsstatistiken und Absturzberichte ohne Chat-Inhalte verlassen das Telefon dennoch.',
     quickAnswerTop: {
       de: {
         question: 'Läuft MemoryAI wirklich offline und kostenlos?',
         answer:
-          'Laut den Einträgen ja, für die Kernfunktionen: Nach einem einmaligen Modell-Download laufen Chat, Dokumentenfragen und Sprache auf dem Telefon, ohne Werbung und ohne In-App-Käufe. Die Datenschutzerklärung ergänzt, dass Nutzungsereignisse und Absturzberichte ohne Chat-Inhalte gesendet werden.',
+          'Laut Einträgen und Handbuch ja, für den Kern: Chat und Dokumentenfragen laufen auf dem Telefon selbst, ohne Werbung und In-App-Käufe. Das Diktieren unter Android kann online arbeiten.',
         bullets: [
           'Kostenlos bei [Google Play](https://play.google.com/store/apps/details?id=com.ts.memoryai) und im [App Store](https://apps.apple.com/us/app/memoryai-offline-private-ai/id6758719586).',
           'Chat mit GGUF- und LiteRT-Modellen wie Gemma, Qwen, Llama, Phi und DeepSeek.',
-          'Optionaler Agent Memory, den Sie ansehen, bearbeiten und löschen können, dazu Fragen zu Dokumenten und Bildern.',
-          'Kindersicherung mit PIN, Inhaltsfilter und gesperrtem Modell.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -447,24 +442,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'MemoryAI ist eine nicht quelloffene iPhone- und Android-App, die einen editierbaren Agent Memory auf dem Gerät führt und Dokumentenfragen, freihändige Sprache und eine Kindersicherung bietet.',
+            text: 'MemoryAI ist eine nicht quelloffene mobile Chat-App, die auch einen freihändigen Sprachmodus bietet.',
           },
           {
             type: 'plain-terms',
-            text: 'Sie installieren die App, laden einmal ein Modell herunter und chatten, sprechen oder fragen dann ohne Konto zu Ihren eigenen PDFs; das optionale Gedächtnis, das sie über Sie führt, liegt auf dem Telefon, wo Sie es lesen und löschen können.',
+            text: 'Kurz gesagt: App installieren, ein Modell laden, dann tippen oder sprechen.',
           },
         ],
         items: [
-          'Entwickler: Alessandro Facchini, ein einzelner Entwickler, der unter dem Namen Facchinits veröffentlicht, ohne dahinterstehendes Unternehmen und ohne öffentlichen Quellcode.',
-          'Pflege: Der App Store zeigt eine Veröffentlichung am 22. Oktober 2026 und Google Play eine Aktualisierung am 25. Oktober 2026; eine Warnung vor einem veralteten Projekt entfällt daher.',
-          'Reichweite: Google Play zeigt 1K+ Downloads, und der App Store zeigt noch keine Bewertungen; die App hat also bislang wenig öffentliche Erfolgsbilanz.',
-          'Plattformen: iPhone (iOS 16.4 oder neuer) und Android; der App Store führt außerdem Macs mit Apple M1 oder neuer auf, markiert mit „nicht für macOS verifiziert“.',
+          'Pflege: Google Play zeigt Version 1.0.89, aktualisiert am 16. Dezember 2026, der App Store Version 1.0.66 vom 10. November 2026; eine Warnung vor einem veralteten Projekt entfällt daher.',
+          'Reichweite: Google Play zeigt 5K+ Downloads und der US-App-Store eine Bewertung; die App hat also wenig öffentliche Erfolgsbilanz.',
           'Sprachen: Die App ist auf Englisch, Italienisch, Deutsch, Französisch, Spanisch und Portugiesisch verfügbar.',
         ],
         callouts: [
           {
             type: 'note',
-            text: 'Diese Rezension stützt sich auf die Einträge im App Store und bei Google Play, die Website und Datenschutzerklärung des Entwicklers sowie das öffentliche Feedback-Repository, geprüft am 23. Oktober 2026. PromptQuorum hat die App weder installiert noch getestet oder einem Benchmark unterzogen.',
+            text: 'PromptQuorum hat die App weder installiert noch getestet oder einem Benchmark unterzogen.',
           },
         ],
       },
@@ -472,40 +465,43 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'what-is-memoryai',
         title: 'Was ist MemoryAI?',
         content: [
-          '**MemoryAI ist eine mobile Chat-App, die Open-Weight-Sprachmodelle lokal ausführt, statt einen Cloud-Dienst aufzurufen.** Laut Einträgen ist kein Modell mitgeliefert: Sie wählen eines aus der Liste in der App oder importieren eine beliebige kompatible GGUF-Datei von Hugging Face, und der erste Start braucht eine Netzwerkverbindung für den Download. Angeboten werden zwei Inferenz-Engines, llama.cpp für GGUF-Modelle und Googles LiteRT (MediaPipe) für Modelle im LiteRT-Format. Laut Entwickler ist LiteRT nicht auf Gemma beschränkt: Es führt auch Qwen 2.5 1.5B, DeepSeek R1 Distill 1.5B und Phi-4 Mini aus.',
-          'Der App-Store-Eintrag heißt in den Stores für die USA, Japan und Korea „MemoryAI: Offline Private AI“, in Deutschland „MemoryAI: Private Offline-KI“ und in Brasilien „MemoryAI: a IA que lembra“; das Google-Play-Paket lautet com.ts.memoryai. Der „Agent Memory“ (Agentengedächtnis) ist eine Funktion dieser App, kein eigenes Produkt.',
+          '**MemoryAI ist eine mobile Chat-App, die Open-Weight-Sprachmodelle auf dem Telefon ausführt, statt einen Cloud-KI-Dienst aufzurufen.** Die App-Datei selbst enthält kein Modell (laut Datenschutzerklärung liefert Google Play auf manchen Android-Telefonen das erste zusammen mit der Installation): Sie wählt ein erstes passend zum Arbeitsspeicher des Telefons, und Sie können wechseln oder eine kompatible GGUF-Datei von Hugging Face importieren. Der erste Start braucht eine Netzwerkverbindung. Angeboten werden zwei Inferenz-Engines, llama.cpp für GGUF-Modelle und Googles LiteRT (MediaPipe) für Modelle im LiteRT-Format. Laut Entwickler ist LiteRT nicht auf Gemma beschränkt: Es führt auch Qwen 2.5 1.5B, DeepSeek R1 Distill 1.5B und Phi-4 Mini aus.',
+          'Der App-Store-Eintrag heißt in den Stores für die USA, Japan und Korea „MemoryAI: Offline Private AI“, in Deutschland „MemoryAI: Private Offline-KI“ und in Brasilien und Spanien „MemoryAI: Chat IA Offline“; das Google-Play-Paket lautet com.ts.memoryai. Der „Agent Memory“ (Agentengedächtnis) ist eine Funktion dieser App, kein eigenes Produkt. Ebenso wenig ist sie mit anderen Produkten dieses Namens zu verwechseln, etwa dem Meeting-Rekorder „MemoryAI“ von ABMR Holdings im App Store, „Memory AI - Assistant & Chat“ von Sizze Inc. oder dem MemoryAI-Server für Programmierassistenten auf GitHub.',
         ],
       },
       getIt: {
         id: 'get-it',
         title: 'Bezugsquelle',
         content: [
-          '**MemoryAI wird über die beiden mobilen Stores installiert; weder ein Desktop-Build noch Quellcode noch eine Sideload-Datei werden angeboten.** Die beiden Store-Links unten sind die, die die Website und die Einträge des Entwicklers verwenden.',
+          '**MemoryAI wird über die beiden mobilen Stores installiert; weder ein Desktop-Build noch eine Sideload-Datei werden angeboten.** Die beiden Store-Links unten sind die, die die Website und die Einträge des Entwicklers verwenden.',
         ],
         columns: ['Plattform', 'Bezugsquelle'],
         rows: [
           {
             'Plattform': 'iPhone',
-            'Bezugsquelle': '[App Store](https://apps.apple.com/us/app/memoryai-offline-private-ai/id6758719586) (iOS 16.4 oder neuer, 198,7 MB)',
+            'Bezugsquelle': '[App Store](https://apps.apple.com/us/app/memoryai-offline-private-ai/id6758719586) (iOS 16.4 oder neuer, 200,4 MB)',
           },
           {
             'Plattform': 'Android',
-            'Bezugsquelle': '[Google Play](https://play.google.com/store/apps/details?id=com.ts.memoryai)',
+            'Bezugsquelle': '[Google Play](https://play.google.com/store/apps/details?id=com.ts.memoryai) (Android 9 oder neuer, laut Website und Handbuch des Entwicklers)',
           },
           {
             'Plattform': 'Website',
             'Bezugsquelle': '[alessandrofacchini.github.io/memoryai](https://alessandrofacchini.github.io/memoryai/)',
           },
           {
+            'Plattform': 'Benutzerhandbuch',
+            'Bezugsquelle': '[MemoryAI-Handbuch](https://alessandrofacchini.github.io/memoryai/guide/) (beschreibt die Android-App, Version 1.0.85, mit Hinweisen zu Abweichungen auf dem iPhone)',
+          },
+          {
             'Plattform': 'Datenschutzerklärung',
-            'Bezugsquelle': '[memoryai-privacy](https://alessandrofacchini.github.io/memoryai-privacy/) (Englisch, italienische Fassung dort verlinkt; Stand 20. Oktober 2026)',
+            'Bezugsquelle': '[memoryai-privacy](https://alessandrofacchini.github.io/memoryai-privacy/) (Englisch und Italienisch; Stand 4. Dezember 2026)',
           },
           {
             'Plattform': 'Fehlermeldungen',
-            'Bezugsquelle': '[GitHub Issues](https://github.com/alessandrofacchini/memoryai-feedback/issues) (nur Feedback, kein Quellcode)',
+            'Bezugsquelle': '[GitHub Issues](https://github.com/alessandrofacchini/memoryai-feedback/issues)',
           },
         ],
-        note: 'Gelistete Versionen: 1.0.60 unter Android (Google-Play-Eintrag, aktualisiert am 25. Oktober 2026) und 1.0.60 unter iOS (App-Store-Eintrag, veröffentlicht am 25. Oktober 2026). Der Reviewtext wurde anhand von 1.0.56 verfasst und um die Hinweise zu 1.0.60 aus Google Play ergänzt. Laut Entwickler wird Android 9 oder neuer benötigt; im gelesenen Google-Play-Text ist keine Mindestversion von Android angegeben.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -516,19 +512,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           {
             title: 'App installieren',
-            whyItMatters: 'Laden Sie MemoryAI aus dem App Store oder von Google Play herunter; laut Einträgen ist kein Konto nötig, und das Telefon sollte 4 GB RAM oder mehr haben.',
+            whyItMatters: 'Laden Sie MemoryAI aus dem App Store oder von Google Play herunter; kein Konto ist nötig; laut Google-Play-Eintrag sollte das Telefon 4 GB RAM oder mehr haben.',
           },
           {
             title: 'Modell per WLAN herunterladen',
-            whyItMatters: 'Laut Einträgen umfassen Modelle je 0,3 bis 4 GB. Das Update vom 18. Oktober 2026 nennt als erstes vorgeschlagenes Modell nun das leichteste, das auf Ihrem Telefon gut läuft, und der Download läuft weiter, wenn Sie den Bildschirm verlassen. Laut den Hinweisen zu 1.0.56 zeigt die App vor dem Start die Größe und die voraussichtliche Dauer eines Modell-Downloads an, während des Downloads die verbleibende Menge, und setzt ihn bei abgebrochener Verbindung von selbst fort. Die Hinweise zu 1.0.60 in Google Play und im App Store ergänzen, dass der Download des ersten Modells nun im WLAN von selbst startet (Überspringen pausiert ihn), dass Modelle danach gruppiert sind, was auf Ihr Gerät passt, wobei zu große erst auf Nachfrage erscheinen, und dass durch das Netzwerk unterbrochene Downloads dort weiterlaufen, wo sie aufgehört haben.',
+            whyItMatters: 'Laut Handbuch wählt die App nach dem Arbeitsspeicher: Gemma 4 E2B (2,58 GB) auf Android-Telefonen, die mehr als 8,5 GB RAM melden, und auf iPhones mit 6 GB oder mehr; Qwen 2.5 1.5B (1,6 GB) auf Android-Telefonen zwischen 4,5 und 8,5 GB; Qwen3 0.6B (397 MB) auf kleineren Android-Telefonen; Qwen3.5 0.8B (765 MB) auf den übrigen iPhones. Im WLAN startet der Download von selbst und setzt nach einer Unterbrechung fort. Google Play nennt 0,3 bis 4 GB je Modell, das Handbuch bis etwa 6 GB.',
           },
           {
             title: 'Chatten oder sprechen',
-            whyItMatters: 'Tippen Sie, diktieren Sie oder schalten Sie den kontinuierlichen Sprachmodus ein, in dem die App zuhört, antwortet und die Antwort ohne Antippen vorliest.',
+            whyItMatters: 'Tippen Sie, diktieren Sie oder schalten Sie den kontinuierlichen Sprachmodus ein. Laut Handbuch nutzt das Diktieren unter Android die Spracherkennung von Android, die online arbeiten kann, und der Sprachmodus braucht dort ein Telefon, das mit mindestens 6 GB RAM verkauft wurde; auf dem iPhone wird das Diktat auf dem Telefon erkannt. Beide Store-Texte nennen die Spracheingabe eine Transkription auf dem Gerät; das Handbuch ist hier vorsichtiger.',
           },
           {
             title: 'Dokumente oder Bilder hinzufügen',
-            whyItMatters: 'Importieren Sie PDF-, TXT- oder Markdown-Dateien oder wählen Sie Fotos aus und stellen Sie Fragen dazu.',
+            whyItMatters: 'Hängen Sie eine PDF- oder Textdatei an eine Nachricht an, legen Sie Dateien für wiederholte Fragen im Dokumentenspeicher ab (dafür ist ein Embedding-Modell nötig) oder wählen Sie Fotos mit einem Modell mit der Kennzeichnung Vision.',
           },
           {
             title: 'Optional Agent Memory einschalten',
@@ -540,44 +536,49 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-features',
         title: 'Von den Quellen bestätigte Funktionen',
         content: [
-          '**Jeder Punkt unten stammt aus den Beschreibungen im App Store und bei Google Play oder aus der Datenschutzerklärung.**',
+          '**Jeder Punkt unten stammt aus den Store-Beschreibungen, dem Handbuch des Entwicklers oder der Datenschutzerklärung.**',
         ],
         items: [
-          '**Zwei Engines und eigene Modelle.** Wählen Sie je Modell llama.cpp oder Googles MediaPipe/LiteRT, importieren Sie eine beliebige kompatible GGUF-Datei von Hugging Face, speichern Sie ein Hugging-Face-Token für geschützte Modelle, pausieren und setzen Sie Downloads fort und passen Sie Temperatur, Top-k, Top-p und maximale Tokenzahl je Modell an.',
+          '**Modellsteuerung.** Speichern Sie ein Hugging-Face-Token für geschützte Modelle, pausieren und setzen Sie Downloads fort und passen Sie Temperatur, Top-k, Top-p und maximale Tokenzahl je Modell an.',
           '**Agent Memory.** Optional; die KI speichert, was Sie ihr in Ihren eigenen Worten sagen, auf dem Gerät, und Sie können jede Erinnerung ansehen, bearbeiten oder löschen. Die Hinweise zu 1.0.52 besagen, dass Anfragen wie „schreibe eine E-Mail“ nicht mehr als Erinnerungen gespeichert werden.',
-          '**Dokumente und Bilder.** Fragen zu PDF-, TXT- und Markdown-Dateien, Bildanalyse mit Vision-Modellen (mehrere Bilder gleichzeitig) und Texterkennung auf Fotos über Google ML Kit.',
-          '**Sprache.** Spracheingabe auf dem Gerät, Sprachausgabe und ein kontinuierlicher freihändiger Modus.',
+          '**Dokumente und Bilder.** Fragen zu PDF-, TXT- und Markdown-Dateien, Bildanalyse mit Vision-Modellen (mehrere Bilder gleichzeitig) und Texterkennung auf Fotos über Google ML Kit. Laut Handbuch wird eine angehängte Datei bis zu den ersten 120.000 Zeichen gelesen; gescannte oder passwortgeschützte PDFs lassen sich nicht lesen.',
+          '**Sprache.** Spracheingabe, Vorlesen und ein kontinuierlicher freihändiger Modus; wo das Diktat verarbeitet wird, steht bei den Einrichtungsschritten.',
           '**Alltagswerkzeuge.** Chat-Suche, 20 Persona-Vorlagen, ein Geschwindigkeits-Benchmark in Token pro Sekunde, eine Anzeige des Kontextfensters, eine Ansicht, ob das geladene Modell auf GPU oder CPU läuft, und Backup bei Google Drive unter Android oder iCloud auf dem iPhone.',
+          '**Websuche (optional, standardmäßig aus).** Für Android aufgeführt: in den Einstellungen einschalten und im Chat auf den Globus tippen, dann sucht die App und antwortet mit Quellen. Laut Datenschutzerklärung gehen die Wörter Ihrer Nachricht an You.com oder, wenn dieser Dienst nicht antwortet, an Wikipedia.',
+          '**Werkzeuge und Aktionen.** Der Android-Eintrag nennt einen Taschenrechner und eine Uhr bei Qwen3.5-Modellen. Die Google-Play-Hinweise zur aktuellen Version ergänzen Kalendereinträge und Wecker, die Sie per Tippen bestätigen (llama.cpp-Engine, ein Modell mit der Kennzeichnung Tools).',
+          '**Ein größeres Modell auf Ihrem Computer (Android).** Die App kann Modelle nutzen, die Ollama oder LM Studio auf einem PC oder Mac im eigenen Netzwerk bereitstellen; laut Handbuch hat die iPhone-App dies nicht.',
         ],
-        note: 'Die beiden Store-Beschreibungen sind nahezu identisch, aber nicht gleich; so erwähnt der iOS-Text das iCloud-Backup und der Android-Text Google Drive. Maßgeblich ist letztlich die installierte Version.',
+        note: 'Die letzten drei Punkte stehen im Google-Play-Text, nicht aber im App-Store-Text, und der Android-Eintrag nennt weitere Funktionen, die dem iPhone-Eintrag fehlen. Maßgeblich ist die installierte Version.',
       },
       kidMode: {
         id: 'kid-mode',
         title: 'Kindermodus',
         content: [
-          '**Die App bietet einen PIN-geschützten Modus für Kinder, den ihre Store-Beschreibungen als zentrale Funktion darstellen.** Alles Folgende stammt aus diesen Beschreibungen; PromptQuorum hat nicht getestet, wie gut der Modus standhält.',
+          '**Die App bietet einen PIN-geschützten Modus für Kinder, den ihre Store-Beschreibungen als zentrale Funktion darstellen.** Die folgenden Punkte stammen aus denselben Quellen; PromptQuorum hat nicht getestet, wie gut der Modus standhält.',
         ],
         items: [
-          '**Eltern-PIN.** Ein Elternteil legt eine PIN fest, die den Modus und seine Einstellungen schützt.',
-          '**Gesperrtes Modell.** Das aktive Modell ist fest vorgegeben, sodass ein Kind weder das Modell wechseln noch Einstellungen ändern kann.',
-          '**Inhaltsfilter.** Unangemessene Wörter werden blockiert, bevor sie das Modell erreichen, und ein Sicherheitsprompt steuert altersgerechte Antworten.',
+          '**Eltern-PIN.** Ein Elternteil legt eine vierstellige PIN fest. Das Handbuch warnt, dass die App eine vergessene PIN weder anzeigen noch zurücksetzen kann und dass nach fünf falschen Versuchen eine Minute gewartet werden muss.',
+          '**Gesperrtes Modell.** Das aktive Modell ist fest vorgegeben, und laut Handbuch öffnen sich die Reiter Modelle und Einstellungen nur mit der PIN.',
+          '**Inhaltsfilter.** Eine Frage mit unsicheren Wörtern erhält eine feste Antwort, die das Kind an Eltern oder Lehrkräfte verweist, und ein Sicherheitsprompt steuert altersgerechte Antworten.',
           '**Importwarnungen.** Die App warnt, bevor ein nicht verifiziertes importiertes Modell in diesem Modus laufen kann.',
           '**Eltern-Entsperrung.** Einstellungen und Dokumente lassen sich vom Chatbildschirm aus vorübergehend öffnen, ohne den Modus zu beenden.',
-          '**Keine Benachrichtigungen.** Laut Datenschutzerklärung sind Benachrichtigungen bei aktivem Kindermodus ausgeschaltet; beim Beenden des Modus gilt wieder die Wahl der Eltern. Nutzungsstatistiken und Absturzberichte können laut Erklärung auch in diesem Modus erfasst werden.',
+          '**Keine Benachrichtigungen.** Laut Datenschutzerklärung sind Benachrichtigungen bei aktivem Kindermodus ausgeschaltet; beim Beenden des Modus gilt wieder die Wahl der Eltern. Laut Erklärung können Analyse und Absturzmeldungen dabei weiterlaufen.',
+          '**Eingeschränkter Funktionsumfang.** Laut Handbuch und Website werden Dateien, Fotos, Mikrofon und Websuche nicht angeboten, Agent Memory ist ausgeschaltet und nur Lern- und Hilfsassistenten werden angezeigt.',
+          '**Grenzen.** Laut Entwickler verringert der Modus unsichere Inhalte, schließt sie aber nicht aus, und vorhandene Chats bleiben in der Liste. Google Play stuft die App als „Teen“ ein, der App Store ab 13 Jahren.',
         ],
       },
       privacy: {
         id: 'privacy',
         title: 'Datenschutz und Netzwerknutzung',
         content: [
-          '**Chats, Dokumente und Erinnerungen bleiben standardmäßig auf dem Gerät, und der Entwickler gibt an, dass die App keine KI-Server hat und keinen Chattext sendet.** Der Abschnitt „Datensicherheit“ bei Google Play erklärt, dass keine Daten an Dritte weitergegeben werden, mit möglicher Erhebung von App-Informationen und Leistungsdaten sowie von Geräte- oder anderen Kennungen, bei verschlüsselter Übertragung. Das Datenschutzlabel im App Store führt Suchverlauf, Geräte-ID und Produktinteraktion für Analysen sowie Geräte-ID, Absturz- und Leistungsdaten für die App-Funktionalität auf, jeweils als nicht mit Ihnen verknüpft markiert.',
-          'Die [Datenschutzerklärung](https://alessandrofacchini.github.io/memoryai-privacy/), aktualisiert am 20. Oktober 2026, nennt, was das Telefon tatsächlich verlässt: Nutzungsereignisse an TelemetryDeck, Absturzberichte an Sentry und Modell-Downloads von Hugging Face. Push-Benachrichtigungen über OneSignal starten nur, wenn Sie die In-App-Abfrage „Benachrichtigungen“ annehmen; schalten Sie sie in den Einstellungen aus, wird das Gerät abgemeldet. Google Analytics for Firebase, das zwei Ereignisse (Onboarding abgeschlossen, Nachricht gesendet) zur Messung von Werbekampagnen erfasste, lief nur unter Android-Versionen vor 1.0.55 und nur, wenn die frühere In-App-Abfrage angenommen wurde; Version 1.0.55 und neuer enthalten es nicht, und unter iOS wird es laut Erklärung nicht verwendet. Ein Backup in Ihr eigenes Google Drive oder iCloud ist optional. Der Entwickler ergänzt, dass die Nutzungsereignisse keine Chat-Inhalte enthalten (etwa „ein Modell wurde geladen“) und die Absturzberichte keine Chat- oder Dokumentinhalte. Die Erklärung besagt außerdem, dass lokale Daten von der App nicht verschlüsselt werden und auf den eigenen Schutz des Geräts vertrauen und dass Unterhaltungen die App nur beim Export verlassen.',
-          'Die Store-Beschreibungen sagen „keine In-App-Käufe“, und der Entwickler hat PromptQuorum bestätigt, dass die App keine hat; ein früherer Absatz zu Käufen in der Datenschutzerklärung war veraltet und wurde korrigiert. Die Formulierung „kein Tracking“ heißt nicht, dass nichts das Telefon verlässt: Die oben genannte Analyse und die Absturzberichte gelten weiterhin.',
+          '**Chats, Dokumente und Erinnerungen werden standardmäßig auf dem Gerät gespeichert, und laut Entwickler gibt es keine Server, die Ihre Inhalte empfangen.** Der Abschnitt „Datensicherheit“ bei Google Play erklärt, dass keine Daten an Dritte weitergegeben werden, mit möglicher Erhebung von App-Aktivitäten, App-Informationen und Leistungsdaten sowie Geräte- oder anderen Kennungen, verschlüsselt übertragen. Das Datenschutzlabel im App Store führt Suchverlauf, Geräte-ID und Produktinteraktion für Analysen sowie Geräte-ID, Absturz-, Leistungs- und sonstige Diagnosedaten für die App-Funktionalität auf, jeweils als nicht mit Ihnen verknüpft markiert.',
+          'Die [Datenschutzerklärung](https://alessandrofacchini.github.io/memoryai-privacy/) nennt, was das Netzwerk nutzt: Nutzungsstatistiken an TelemetryDeck (an eine zufällige App-Kennung gebunden, als Hash gesendet), Absturzberichte an Sentry, Modell-Downloads von Hugging Face oder beim ersten Android-Modell über Google Play, technische Nutzungsdaten, die Google ML Kit an Google sendet, und Update-Prüfungen. Nur nach dem Einschalten: Websuche, Backup in Google Drive oder iCloud, ein Modell auf dem eigenen Computer (Chat und Dateien gehen an diesen Computer) und Benachrichtigungen. Außerdem nennt sie eine Antwortmeldung, die Sie selbst senden (über Sentry), kleine Einstellungsdateien von der Website des Entwicklers und bei der Websuche den Abruf einer eingefügten Adresse. Benachrichtigungen laufen ab Version 1.0.70 über Firebase Cloud Messaging; frühere Versionen, auch die iPhone-Version 1.0.66, nutzen OneSignal, das zusätzlich die zufällige Kennung und den Namen des zuletzt geladenen Modells erhält. Google Analytics for Firebase lief nur unter Android-Versionen vor 1.0.55 und mit Einwilligung. Laut Erklärung verschlüsselt die App lokale Daten standardmäßig nicht selbst und verlässt sich auf den Schutz des Geräts, etwa Geräteverschlüsselung und Bildschirmsperre.',
+          'Die Store-Beschreibungen sagen „keine In-App-Käufe“, und der Entwickler hat PromptQuorum bestätigt, dass die App keine hat. Der App-Store-Text sagt zudem „kein Tracking“; das heißt nicht, dass nichts das Telefon verlässt, wie die Liste oben zeigt.',
         ],
         callouts: [
           {
             type: 'note',
-            text: 'Die App ist nicht quelloffen, daher lässt sich keine dieser Angaben im Code prüfen, und PromptQuorum hat den Netzwerkverkehr nicht geprüft. Wer vertrauliche Daten verarbeitet oder die Kindersicherung für ein Kind einrichtet, sollte das Verhalten auf dem eigenen Gerät überprüfen.',
+            text: 'Keine dieser Angaben lässt sich im Code prüfen, und PromptQuorum hat den Netzwerkverkehr nicht geprüft. Wer vertrauliche Daten verarbeitet oder die Kindersicherung für ein Kind einrichtet, sollte das Verhalten auf dem eigenen Gerät überprüfen.',
           },
         ],
       },
@@ -585,7 +586,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'from-the-maker',
         title: 'Vom Entwickler',
         content: [
-          'Alessandro Facchini, der Entwickler von MemoryAI, hat den Entwurf dieser Rezension geprüft und die folgende Notiz geschickt. Sie wird als eigene Worte des Entwicklers wiedergegeben, nicht als unabhängige redaktionelle Einschätzung von PromptQuorum. Die Korrekturen aus derselben Nachricht zu Käufen, Datenflüssen, Engines und Android-Version sind in diese Rezension eingearbeitet:',
+          'Alessandro Facchini, der Entwickler von MemoryAI, hat den Entwurf dieser Rezension am 19. Oktober 2026 geprüft und die folgende Notiz geschickt, die den damaligen Stand der App beschreibt. Sie wird als eigene Worte des Entwicklers wiedergegeben, nicht als unabhängige redaktionelle Einschätzung von PromptQuorum. Die Korrekturen aus derselben Nachricht zu Käufen, Datenflüssen, Engines und Android-Version wurden in diese Rezension eingearbeitet:',
           '„Ich habe MemoryAI für Menschen gebaut, die einen KI-Assistenten wollen, ohne ihre Worte einem Server zu überlassen. Sobald ein Modell heruntergeladen ist, antwortet es ohne Internetverbindung, und das Gespräch bleibt auf dem Telefon.',
           'Zwei Ideen prägen die App. Die erste ist ein Gedächtnis, das man sehen kann: Die App kann sich merken, was Sie ihr sagen, in Ihren eigenen Worten, und Sie können dieses Gedächtnis jederzeit öffnen, korrigieren oder löschen. Die zweite ist die Nutzung in der Familie: Der Kindermodus sperrt Modell und Einstellungen hinter einer Eltern-PIN und hält die Antworten altersgerecht.',
           'Sie ist kostenlos, ohne Konto und ohne Werbung, und sie spricht sechs Sprachen. Ich entwickle sie in Italien mit einem kleinen Team, und zwei Tester probieren neue Versionen auf echten Android-Telefonen und iPhones aus. Als Nächstes stehen Werkzeuge an, die das Modell auf dem Telefon nutzen kann (derzeit in der Testphase), und auf dem iPhone die schnellere erste Antwort, die Android-Nutzer bereits haben.“',
@@ -596,10 +597,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-use',
         title: 'Für wen sich die App eignet',
         items: [
-          '**Menschen, die einen Telefon-Assistenten wünschen, der sich ohne Cloud-Konto an sie erinnert.** Der Agent Memory wird lokal gespeichert und ist editierbar.',
-          '**Eltern, die einen Offline-Chat für ihr Kind wünschen.** Eine Kindersicherung ist enthalten, wobei ihre Stärke nicht verifiziert ist.',
-          '**Menschen, die ihre eigenen PDFs und Fotos privat befragen möchten.** Fragen zu Dokumenten und Bildern sind enthalten.',
-          '**Nutzer, die gern eigene Modelle mitbringen.** GGUF-Import und zwei Engines passen zu allen, die bereits ein Lieblingsmodell haben.',
+          '**Menschen, die einen Telefon-Assistenten wünschen, der sich an sie erinnert.** Das optionale Gedächtnis ist die Funktion zum Ausprobieren.',
+          '**Eltern, die einen Offline-Chat für ihr Kind wünschen.** Lesen Sie zuerst die Grenzen des Kindermodus.',
+          '**Menschen, die ihre eigenen PDFs und Fotos privat befragen möchten.** Standardmäßig findet die Verarbeitung auf dem Telefon statt.',
+          '**Nutzer, die gern eigene Modelle mitbringen.** Der Import eigener Dateien wird unterstützt.',
         ],
       },
       whoShouldNotUse: {
@@ -608,10 +609,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Praktische Leistung.** PromptQuorum hat die App nicht ausgeführt; Geschwindigkeit, Akkuverbrauch, Antwortqualität und die tatsächliche Stärke der Kindersicherung wurden daher nicht bewertet.',
           '**Quellcode und Lizenz.** Die App ist nicht quelloffen; das Feedback-Repository enthält nur eine README und einen Issue-Tracker.',
-          '**Analyse und Datenverkehr.** Die App ist nicht quelloffen und PromptQuorum hat ihren Netzwerkverkehr nicht geprüft; die oben beschriebenen Datenflüsse stammen daher vom Entwickler und aus der Datenschutzerklärung.',
-          '**Android-Anforderungen.** Der Entwickler nennt Android 9 oder neuer, was der gelesene Google-Play-Text nicht zeigt; unter iOS ist das Minimum 16.4.',
-          '**Erfolgsbilanz.** Die App ist seit etwa sieben Monaten erhältlich, mit 1K+ Downloads bei Google Play und noch ohne Bewertungen im App Store; die Quellen enthalten keine Zusage zur Unterstützung.',
-          '**Nicht für Nutzer, die sehr große Modelle brauchen.** Die herunterladbaren Modelle sind klein, schwerere Aufgaben gehören daher auf einen Computer.',
+          '**Analyse und Datenverkehr.** PromptQuorum hat den Netzwerkverkehr nicht geprüft; die oben beschriebenen Datenflüsse stammen daher vom Entwickler und aus der Datenschutzerklärung.',
+          '**Mindestversionen.** PromptQuorum hat die genannten Mindestanforderungen nicht auf einem Gerät geprüft.',
+          '**Erfolgsbilanz.** Die App ist seit weniger als neun Monaten erhältlich, mit 5K+ Downloads bei Google Play und einer Bewertung im US-App-Store; die Quellen enthalten keine Zusage zur Unterstützung.',
+          '**Nicht für Nutzer, die sehr große Modelle auf dem Telefon brauchen.** Die auf dem Gerät laufenden Modelle sind klein; schwere Aufgaben übersteigen, was ein Telefon allein leistet.',
         ],
       },
       vsAlternatives: {
@@ -634,18 +635,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'App': '[Off Grid](/de/power-local-llm/off-grid-ai-review)',
-            'Plattformen': 'iOS, Android, Mac, Windows',
-            'Preis / Lizenz': 'Freemium / MIT',
+            'Plattformen': 'iOS, Android, Mac, Windows, Linux',
+            'Preis / Lizenz': 'Freemium / MIT / AGPL-3.0',
             'Wesentlicher Unterschied': 'Quelloffene Offline-KI-Suite für Telefone und Desktops',
           },
           {
             'App': '[Google AI Edge Gallery](/de/power-local-llm/google-ai-edge-gallery-review)',
-            'Plattformen': 'iOS, Android',
+            'Plattformen': 'iOS, Android, Mac',
             'Preis / Lizenz': 'Kostenlos / Apache 2.0',
             'Wesentlicher Unterschied': 'Quelloffene On-Device-App vom AI-Edge-Team von Google',
           },
         ],
-        note: 'Details zu Wettbewerbern ändern sich häufig; prüfen Sie aktuellen Preis, Lizenz und Plattformen jeder App in ihrem eigenen Eintrag. Von diesen vier ist MemoryAI die einzige App, die nicht quelloffen ist.',
+        note: 'Details zu Wettbewerbern ändern sich häufig; prüfen Sie aktuellen Preis, Lizenz und Plattformen jeder App in ihrem eigenen Eintrag.',
       },
       faq: {
         id: 'faq',
@@ -653,23 +654,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Wer entwickelt MemoryAI?',
-            a: 'Alessandro Facchini, der unter dem Namen Facchinits veröffentlicht; die Datenschutzerklärung nennt Facchinits als Verantwortlichen für die Datenverarbeitung.',
-          },
-          {
-            q: 'Kann ich bearbeiten, woran sich die KI erinnert?',
-            a: 'Ja. Der Agent Memory ist optional, wird in Ihren eigenen Worten auf dem Gerät gespeichert, und jeder Eintrag lässt sich ansehen, bearbeiten oder löschen. Er braucht dafür ein Embedding-Modell.',
-          },
-          {
-            q: 'Kann ich eigene Modelle verwenden?',
-            a: 'Ja. Sie können kompatible GGUF-Dateien von Hugging Face importieren und auf der llama.cpp-Engine ausführen; die LiteRT-Engine führt Gemma und laut Entwickler auch Qwen 2.5 1.5B, DeepSeek R1 Distill 1.5B und Phi-4 Mini im LiteRT-Format aus.',
+            a: 'Die Datenschutzerklärung nennt Facchinits, den Handelsnamen des Entwicklers, als Verantwortlichen für die Datenverarbeitung; die Quellen nennen kein weiteres Unternehmen.',
           },
           {
             q: 'Funktioniert sie auf einem Mac?',
-            a: 'Der App Store führt Macs mit Apple M1 oder neuer auf, markiert die App aber mit „Für iPhone entwickelt. Nicht für macOS verifiziert“, und es gibt keinen separaten Desktop-Build.',
+            a: 'Der App Store führt Macs mit macOS 13.3 oder neuer und Apple M1 oder neuer auf, markiert die App aber mit „Für iPhone entwickelt. Nicht für macOS verifiziert“, und es gibt keinen separaten Desktop-Build.',
           },
           {
             q: 'Wo melde ich ein Problem?',
-            a: 'Im öffentlichen [Feedback-Repository](https://github.com/alessandrofacchini/memoryai-feedback/issues) des Entwicklers auf GitHub oder über die Support-E-Mail im Google-Play-Eintrag.',
+            a: 'Die Tabelle unter Bezugsquelle verlinkt den öffentlichen Issue-Tracker; der Google-Play-Eintrag nennt außerdem eine Support-E-Mail.',
           },
         ],
       },
@@ -677,16 +670,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Fazit',
         content:
-          'MemoryAI ist eine kostenlose mobile Offline-Chat-App, die ein editierbares Gedächtnis über den Nutzer auf dem Gerät führt und neben Fragen zu Dokumenten und Bildern, freihändiger Sprache und zwei Inferenz-Engines eine Kindersicherung bietet. Sie wird zudem häufig aktualisiert, mit einer Veröffentlichung am Tag vor der Prüfung dieser Rezension. Dagegen steht: Sie ist nicht quelloffen, neu, in der Reichweite klein, auf kleine Modelle auf dem Gerät begrenzt, und ihre Datenschutzangaben lassen sich nicht im Code prüfen. Sie eignet sich für Leser, die genau diese Funktionen wollen und eine junge, geschlossene App akzeptieren; wer prüfbaren Code möchte, kann [Private Mind](/de/power-local-llm/private-mind-review) oder [PocketPal AI](/de/power-local-llm/pocketpal-ai-review) vergleichen.',
+          'MemoryAI bietet für eine kostenlose Telefon-App viele Funktionen und wird aktiv gepflegt, mit einer Google-Play-Veröffentlichung zwei Tage vor dieser Prüfung. Dagegen steht: Sie ist jung, in der Reichweite klein, auf dem Telefon selbst auf kleine Modelle begrenzt, und ihre Datenschutzangaben lassen sich nicht unabhängig bestätigen. Sie eignet sich für Leser, die diese Funktionen wollen und diesen Kompromiss akzeptieren; wer prüfbaren Code möchte, kann [Private Mind](/de/power-local-llm/private-mind-review) oder [PocketPal AI](/de/power-local-llm/pocketpal-ai-review) vergleichen.',
       },
       sources: {
         id: 'sources',
         title: 'Quellen',
         items: [
-          '[MemoryAI im App Store](https://apps.apple.com/us/app/memoryai-offline-private-ai/id6758719586) — Preis, Versionshistorie, Anforderungen, Datenschutzlabel und Beschreibung, geprüft am 23. Oktober 2026.',
-          '[MemoryAI bei Google Play](https://play.google.com/store/apps/details?id=com.ts.memoryai) — Beschreibung, Download-Zahl, Abschnitt „Datensicherheit“ und Datum der letzten Aktualisierung, geprüft am 23. Oktober 2026.',
-          '[MemoryAI-Website](https://alessandrofacchini.github.io/memoryai/) — die englische und italienische Produktseite des Entwicklers zu Offline-Nutzung, Kindermodus, Funktionen und unterstützten Modellen, geprüft am 20. Oktober 2026.',
-          '[MemoryAI-Website und Datenschutzerklärung](https://alessandrofacchini.github.io/memoryai-privacy/) — Datenverarbeitung, Netzwerknutzung, Berechtigungen und Drittanbieterdienste, Erklärung zuletzt aktualisiert am 20. Oktober 2026.',
+          '[MemoryAI im App Store](https://apps.apple.com/us/app/memoryai-offline-private-ai/id6758719586) — Preis, Versionshistorie, Anforderungen, Datenschutzlabel und Beschreibung.',
+          '[MemoryAI bei Google Play](https://play.google.com/store/apps/details?id=com.ts.memoryai) — Beschreibung, Versionshinweise, Download-Zahl, Abschnitt „Datensicherheit“ und Datum der letzten Aktualisierung.',
+          '[MemoryAI-Website](https://alessandrofacchini.github.io/memoryai/) — die Produktseite des Entwicklers zu Offline-Nutzung, Kindermodus und Funktionen.',
+          '[MemoryAI-Datenschutzerklärung](https://alessandrofacchini.github.io/memoryai-privacy/) — Datenverarbeitung, Netzwerknutzung, Berechtigungen und Drittanbieterdienste.',
+          '[MemoryAI-Benutzerhandbuch](https://alessandrofacchini.github.io/memoryai/guide/) und [Modellseite](https://alessandrofacchini.github.io/memoryai/models/) — die Angaben des Entwicklers zu Einrichtung, Sprache, Kindermodus und Modellwahl.',
           '[memoryai-feedback auf GitHub](https://github.com/alessandrofacchini/memoryai-feedback) — der öffentliche Issue-Tracker des Entwicklers.',
         ],
       },
@@ -708,18 +702,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-19',
-    dateModified: '2026-10-28',
-    next_refresh_due: '2027-04-19',
+    dateModified: '2026-12-18',
+    next_refresh_due: '2027-06-18',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/memoryai-review-hero-es.webp',
     title: 'Análisis de MemoryAI: chat de IA offline y gratuito para iPhone y Android',
     seoTitle: 'Análisis de MemoryAI: app de chat de IA offline gratis',
     intro:
-      'MemoryAI es una app de chat sin conexión para iPhone y Android de Alessandro Facchini (que opera como Facchinits), un desarrollador independiente de Italia. Ejecuta modelos de lenguaje de pesos abiertos en el teléfono mediante dos motores, llama.cpp y LiteRT de Google, y salió por primera vez en la App Store el 30 de marzo de 2026. Este análisis refleja sus fichas de las tiendas, su sitio web y su política de privacidad, consultados el 23 de octubre de 2026.',
+      'MemoryAI es obra de Alessandro Facchini (nombre comercial Facchinits), un desarrollador independiente de Italia, y se publicó por primera vez en la App Store el 30 de marzo de 2026. Este análisis refleja sus fichas en las tiendas, su web, su manual de usuario y su política de privacidad, consultados el 18 de diciembre de 2026.',
     metaDescription:
-      'Análisis de MemoryAI: chat de IA offline, gratuito y de código cerrado para iPhone y Android, con memoria editable y voz. Privacidad y límites.',
+      'Análisis de MemoryAI: chat de IA offline, gratis y de código cerrado para iPhone y Android, con memoria editable, documentos y búsqueda web. Privacidad.',
     twitterDescription:
-      'Análisis de MemoryAI: una app de chat de IA offline, gratuita y de código cerrado para iPhone y Android con preguntas sobre documentos, memoria editable en el dispositivo, voz con manos libres y controles parentales. Lo que dicen las fichas y la política de privacidad.',
+      'MemoryAI de Facchinits al detalle: funciones que confirman las fuentes, uso de la red, control parental y límites.',
     audience:
       'Usuarios de iPhone y Android que quieren una app de chat gratuita que ejecute modelos de lenguaje en el dispositivo, y que necesitan saber qué se queda offline, qué envía fuera la app y qué no confirman las fuentes.',
     readTime: '8 min de lectura',
@@ -738,19 +732,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Gemma', 'Llama', 'Phi', 'Qwen', 'DeepSeek'],
     current_hardware_mentioned: ['iPhone', 'Android', 'Apple M1'],
     leadAnswerBlock:
-      '**MemoryAI (versión 1.0.60 en Android y iPhone a fecha del 25 de octubre de 2026) combina una memoria editable en el dispositivo con un Kid Mode protegido con PIN en una app de chat gratuita que no necesita cuenta.** Los modelos se descargan una sola vez desde Hugging Face y después se ejecutan sin conexión. Los eventos de uso y los informes de fallos sin contenido de los chats sí salen del teléfono, así que lee la sección de privacidad antes de fiarte de la frase «sin rastreo».',
+      '**MemoryAI es una app de chat offline gratuita y sin cuenta para iPhone y Android, con memoria editable y un Kid Mode con PIN.** Tras descargar un modelo, chatea sin internet; las estadísticas de uso y los informes de fallos, sin contenido de chat, sí salen del teléfono.',
     quickAnswerTop: {
       es: {
         question: '¿MemoryAI es realmente offline y gratuita?',
         answer:
-          'Según sus fichas, sí en las funciones principales: tras una descarga única del modelo, el chat, las preguntas sobre documentos y la voz se ejecutan en el teléfono, sin anuncios y sin compras dentro de la app. Su política de privacidad añade que se envían al exterior eventos de uso e informes de fallos sin contenido de los chats.',
+          'Según sus fichas y su manual, sí en lo esencial: el chat y las preguntas sobre documentos se ejecutan localmente en el dispositivo, sin anuncios ni compras integradas. El dictado en Android puede funcionar en línea.',
         bullets: [
           'Gratis en [Google Play](https://play.google.com/store/apps/details?id=com.ts.memoryai) y en la [App Store](https://apps.apple.com/us/app/memoryai-offline-private-ai/id6758719586).',
           'Chat con modelos GGUF y LiteRT como Gemma, Qwen, Llama, Phi y DeepSeek.',
-          'Agent Memory opcional que puedes ver, editar y borrar, además de preguntas sobre documentos e imágenes.',
-          'Controles parentales con PIN, filtro de contenido y modelo bloqueado.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -778,24 +770,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'MemoryAI es una app de código cerrado para iPhone y Android que mantiene en el dispositivo una Agent Memory editable y añade preguntas sobre documentos, voz con manos libres y controles parentales.',
+            text: 'MemoryAI es una app móvil de chat de código cerrado que además ofrece un modo de voz con manos libres.',
           },
           {
             type: 'plain-terms',
-            text: 'La instalas, descargas un modelo una sola vez y después chateas, hablas o preguntas sobre tus propios PDF sin cuenta; la memoria opcional que guarda sobre ti vive en el teléfono, donde puedes leerla y borrarla.',
+            text: 'En resumen: la instalas, descargas un modelo y escribes o hablas.',
           },
         ],
         items: [
-          'Desarrollador: Alessandro Facchini, un único desarrollador que publica como Facchinits, sin ninguna empresa detrás aparte de eso ni código fuente público.',
-          'Mantenimiento: la App Store muestra una versión el 22 de octubre de 2026 y Google Play una actualización el 25 de octubre de 2026, así que no se aplica ningún aviso de proyecto abandonado.',
-          'Alcance: Google Play muestra más de 1 mil descargas y la App Store aún no muestra valoraciones, por lo que la app tiene poco historial público.',
-          'Plataformas: iPhone (iOS 16.4 o posterior) y Android; la App Store también incluye Mac con Apple M1 o posterior, marcado como «no verificado para macOS».',
+          'Mantenimiento: Google Play muestra la versión 1.0.89, actualizada el 16 de diciembre de 2026, y la App Store la versión 1.0.66, publicada el 10 de noviembre de 2026, así que no se aplica ningún aviso de proyecto abandonado.',
+          'Alcance: Google Play muestra 5K+ descargas y la App Store de EE. UU. una valoración, así que la app tiene poco historial público.',
           'Idiomas: la app está disponible en inglés, italiano, alemán, francés, español y portugués.',
         ],
         callouts: [
           {
             type: 'note',
-            text: 'Este análisis se basa en las fichas de App Store y Google Play, el sitio web y la política de privacidad del desarrollador y el repositorio público de comentarios, consultados el 23 de octubre de 2026. PromptQuorum no ha instalado, probado ni evaluado con pruebas comparativas la app.',
+            text: 'PromptQuorum no ha instalado, probado ni medido la app.',
           },
         ],
       },
@@ -803,40 +793,43 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'what-is-memoryai',
         title: '¿Qué es MemoryAI?',
         content: [
-          '**MemoryAI es una app de chat para móvil que ejecuta modelos de lenguaje de pesos abiertos en local en lugar de llamar a un servicio en la nube.** Según sus fichas, no incluye ningún modelo: eliges uno de la lista de la app o importas cualquier archivo GGUF compatible de Hugging Face, y la primera ejecución necesita conexión de red para descargarlo. Ofrece dos motores de inferencia: llama.cpp para modelos GGUF y LiteRT (MediaPipe) de Google para modelos en formato LiteRT. Según el desarrollador, LiteRT no se limita a Gemma: también ejecuta Qwen 2.5 1.5B, DeepSeek R1 Distill 1.5B y Phi-4 Mini.',
-          'La ficha de la App Store se titula «MemoryAI: Offline Private AI» en las tiendas de EE. UU., Japón y Corea, «MemoryAI: Private Offline-KI» en Alemania y «MemoryAI: a IA que lembra» en Brasil; el paquete de Google Play es com.ts.memoryai. Su «Agent Memory» es una función de esta app, no un producto aparte.',
+          '**MemoryAI es una app de chat móvil que ejecuta modelos de lenguaje de pesos abiertos en el teléfono en lugar de llamar a un servicio de IA en la nube.** El archivo de la app no incluye ningún modelo (según la política de privacidad, en algunos teléfonos Android Google Play entrega el primero junto con la instalación): elige uno inicial según la memoria del teléfono, y puedes cambiarlo o importar un archivo GGUF compatible de Hugging Face. El primer arranque necesita conexión. Ofrece dos motores de inferencia, llama.cpp para modelos GGUF y LiteRT (MediaPipe) de Google para modelos en formato LiteRT. El desarrollador dice que LiteRT no se limita a Gemma: también ejecuta Qwen 2.5 1.5B, DeepSeek R1 Distill 1.5B y Phi-4 Mini.',
+          'La ficha de la App Store se titula «MemoryAI: Offline Private AI» en las tiendas de EE. UU., Japón y Corea, «MemoryAI: Private Offline-KI» en Alemania y «MemoryAI: Chat IA Offline» en Brasil y España; el paquete de Google Play es com.ts.memoryai. Su «Agent Memory» es una función de esta app, no un producto aparte. Tampoco es ninguno de los otros productos que usan el nombre, como la grabadora de reuniones «MemoryAI» de ABMR Holdings en la App Store, «Memory AI - Assistant & Chat» de Sizze Inc. o el servidor MemoryAI para asistentes de programación en GitHub.',
         ],
       },
       getIt: {
         id: 'get-it',
         title: 'Cómo obtenerla',
         content: [
-          '**MemoryAI se instala desde las dos tiendas móviles; no se ofrece ninguna versión de escritorio, código fuente ni archivo para instalación manual.** Los dos enlaces de tienda siguientes son los que usan el sitio web y las fichas del desarrollador.',
+          '**MemoryAI se instala desde las dos tiendas móviles; no se ofrece ninguna versión de escritorio ni archivo para instalación manual.** Los dos enlaces de tienda siguientes son los que usan el sitio web y las fichas del desarrollador.',
         ],
         columns: ['Plataforma', 'Dónde obtenerla'],
         rows: [
           {
             'Plataforma': 'iPhone',
-            'Dónde obtenerla': '[App Store](https://apps.apple.com/us/app/memoryai-offline-private-ai/id6758719586) (iOS 16.4 o posterior, 198.7 MB)',
+            'Dónde obtenerla': '[App Store](https://apps.apple.com/us/app/memoryai-offline-private-ai/id6758719586) (iOS 16.4 o posterior, 200,4 MB)',
           },
           {
             'Plataforma': 'Android',
-            'Dónde obtenerla': '[Google Play](https://play.google.com/store/apps/details?id=com.ts.memoryai)',
+            'Dónde obtenerla': '[Google Play](https://play.google.com/store/apps/details?id=com.ts.memoryai) (Android 9 o posterior, según la web y el manual del desarrollador)',
           },
           {
             'Plataforma': 'Sitio web',
             'Dónde obtenerla': '[alessandrofacchini.github.io/memoryai](https://alessandrofacchini.github.io/memoryai/)',
           },
           {
+            'Plataforma': 'Manual de usuario',
+            'Dónde obtenerla': '[Manual de MemoryAI](https://alessandrofacchini.github.io/memoryai/guide/) (describe la app de Android, versión 1.0.85, con notas sobre las diferencias en iPhone)',
+          },
+          {
             'Plataforma': 'Política de privacidad',
-            'Dónde obtenerla': '[memoryai-privacy](https://alessandrofacchini.github.io/memoryai-privacy/) (inglés e italiano; actualizada el 20 oct 2026)',
+            'Dónde obtenerla': '[memoryai-privacy](https://alessandrofacchini.github.io/memoryai-privacy/) (inglés e italiano; actualizada el 4 de diciembre de 2026)',
           },
           {
             'Plataforma': 'Informes de errores',
-            'Dónde obtenerla': '[Incidencias en GitHub](https://github.com/alessandrofacchini/memoryai-feedback/issues) (solo feedback, sin código)',
+            'Dónde obtenerla': '[Incidencias en GitHub](https://github.com/alessandrofacchini/memoryai-feedback/issues)',
           },
         ],
-        note: 'Versiones listadas: 1.0.60 en Android (ficha de Google Play, actualizada el 25 de octubre de 2026) y 1.0.60 en iOS (ficha de la App Store, publicada el 25 de octubre de 2026). El texto del análisis se redactó sobre la 1.0.56 y se amplió con las notas de la 1.0.60 de Google Play. El desarrollador indica que se requiere Android 9 o posterior; el texto de Google Play consultado no muestra ninguna versión mínima de Android.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -847,19 +840,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           {
             title: 'Instala la app',
-            whyItMatters: 'Descarga MemoryAI desde la App Store o Google Play; las fichas dicen que no hace falta cuenta y que el teléfono debería tener 4 GB de RAM o más.',
+            whyItMatters: 'Descarga MemoryAI desde la App Store o Google Play; no hace falta cuenta; según Google Play, el teléfono debería tener 4 GB de RAM o más.',
           },
           {
             title: 'Descarga un modelo con Wi-Fi',
-            whyItMatters: 'Los modelos pesan de 0.3 a 4 GB cada uno según las fichas. La actualización del 18 de octubre de 2026 dice que el primer modelo sugerido es ahora el más ligero que funciona bien en tu teléfono y que su descarga continúa si sales de la pantalla. Las notas de la 1.0.56 añaden que la app muestra el tamaño de un modelo y el tiempo aproximado de descarga antes de empezar, indica cuánto queda mientras se descarga y, si se corta la conexión, retoma la descarga por sí sola. Las notas de la 1.0.60 en Google Play y la App Store añaden que la descarga del primer modelo ahora empieza sola con Wi-Fi (Omitir la pausa), que los modelos se agrupan según lo que cabe en tu dispositivo y los demasiado grandes quedan ocultos hasta que los pidas, y que las descargas cortadas por la red continúan donde se quedaron.',
+            whyItMatters: 'Según el manual, la app lo elige según la memoria del teléfono: Gemma 4 E2B (2,58 GB) en los Android que indican más de 8,5 GB de RAM y en los iPhone con 6 GB o más; Qwen 2.5 1.5B (1,6 GB) en los Android de entre 4,5 y 8,5 GB; Qwen3 0.6B (397 MB) en los Android más pequeños, y Qwen3.5 0.8B (765 MB) en los demás iPhone. Con wifi la descarga empieza sola y se reanuda tras una interrupción. Google Play habla de modelos de 0,3 a 4 GB; el manual, de hasta unos 6 GB.',
           },
           {
             title: 'Chatea o habla',
-            whyItMatters: 'Escribe, dicta o activa el modo de voz continuo, en el que la app escucha, responde y lee la respuesta en voz alta sin tocar la pantalla.',
+            whyItMatters: 'Escribe, dicta o activa el modo de voz continuo. Según el manual, en Android el dictado usa el reconocimiento de voz de Android, que puede funcionar en línea, y Voice Mode necesita un teléfono vendido con al menos 6 GB de RAM; en iPhone el dictado se reconoce en el teléfono. Los textos de ambas tiendas describen la entrada de voz como transcripción en el dispositivo; el manual es más prudente.',
           },
           {
             title: 'Añade documentos o imágenes',
-            whyItMatters: 'Importa archivos PDF, TXT o Markdown, o elige fotos, y hazles preguntas.',
+            whyItMatters: 'Adjunta un PDF o archivo de texto a un mensaje, añade archivos al almacén de documentos para consultas repetidas (necesita un modelo de embeddings) o elige fotos con un modelo que tenga la etiqueta Vision.',
           },
           {
             title: 'Activa Agent Memory si quieres',
@@ -871,44 +864,49 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-features',
         title: 'Funciones confirmadas por las fuentes',
         content: [
-          '**Cada elemento siguiente procede de las descripciones de la App Store y Google Play o de la política de privacidad.**',
+          '**Cada punto de abajo procede de las descripciones de las tiendas, del manual del desarrollador o de la política de privacidad.**',
         ],
         items: [
-          '**Dos motores y modelos propios.** Elige llama.cpp o MediaPipe/LiteRT de Google para cada modelo, importa cualquier archivo GGUF compatible de Hugging Face, guarda un token de Hugging Face para modelos restringidos, pausa y reanuda descargas, y ajusta la temperatura, top-k, top-p y el máximo de tokens por modelo.',
+          '**Ajustes de modelos.** Guarda un token de Hugging Face para modelos restringidos, pausa y reanuda descargas, y ajusta la temperatura, top-k, top-p y el máximo de tokens por modelo.',
           '**Agent Memory.** Opcional; la IA guarda en el dispositivo, con tus propias palabras, lo que le cuentas, y puedes ver, editar o borrar cada recuerdo. Las notas de la versión 1.0.52 dicen que peticiones como «escribe un correo» ya no se guardan como recuerdos.',
-          '**Documentos e imágenes.** Preguntas sobre archivos PDF, TXT y Markdown, análisis de imágenes con modelos de visión (varias imágenes a la vez) y reconocimiento de texto en fotos mediante Google ML Kit.',
-          '**Voz.** Entrada de voz en el dispositivo, síntesis de voz y un modo continuo con manos libres.',
+          '**Documentos e imágenes.** Preguntas sobre archivos PDF, TXT y Markdown, análisis de imágenes con modelos de visión (varias a la vez) y reconocimiento de texto en fotos con Google ML Kit. Según el manual, de un archivo adjunto se leen como máximo los primeros 120.000 caracteres, y los PDF escaneados o protegidos con contraseña no se pueden leer.',
+          '**Voz.** Entrada de voz, lectura en voz alta y un modo continuo con manos libres; dónde se procesa el dictado se indica en los pasos de inicio.',
           '**Herramientas del día a día.** Búsqueda en los chats, 20 plantillas de personaje, una prueba de velocidad en tokens por segundo, una vista de la ventana de contexto, una pantalla que indica si el modelo cargado se ejecuta en la GPU o en la CPU, y copia de seguridad en Google Drive en Android o en iCloud en iPhone.',
+          '**Búsqueda web (opcional, desactivada por defecto).** Incluida para Android: actívala en Ajustes y toca el globo en un chat, y la app busca y responde con fuentes. La política de privacidad dice que las palabras de tu mensaje van a You.com, o a Wikipedia cuando ese servicio no responde.',
+          '**Herramientas y acciones.** La ficha de Android menciona una calculadora y un reloj en los modelos Qwen3.5. Las notas de Google Play de la versión actual añaden eventos de calendario y alarmas que confirmas con un toque (motor llama.cpp y un modelo con la etiqueta Tools).',
+          '**Un modelo más grande en tu ordenador (Android).** La app puede usar modelos servidos por Ollama o LM Studio en un PC o Mac de tu propia red; el manual dice que la app de iPhone no lo tiene.',
         ],
-        note: 'Las dos descripciones de las tiendas son casi idénticas, pero no iguales; por ejemplo, el texto de iOS menciona la copia de seguridad en iCloud y el de Android, Google Drive. La compilación instalada tiene la última palabra.',
+        note: 'Los tres últimos puntos aparecen en el texto de Google Play y no en el de la App Store, y la ficha de Android nombra otras funciones que faltan en la de iPhone. La versión instalada es la que manda.',
       },
       kidMode: {
         id: 'kid-mode',
         title: 'Kid Mode',
         content: [
-          '**La app ofrece un modo protegido con PIN para niños que las descripciones de sus tiendas presentan como una función destacada.** Todo lo que sigue procede de esas descripciones; PromptQuorum no ha probado hasta qué punto resiste el modo.',
+          '**La app ofrece un modo para niños protegido con PIN que sus descripciones presentan como función destacada.** Los puntos siguientes proceden de las mismas fuentes; PromptQuorum no ha probado cuánto resiste.',
         ],
         items: [
-          '**PIN parental.** Un padre o una madre establece un PIN que protege el modo y sus ajustes.',
-          '**Modelo bloqueado.** El modelo activo queda fijo, de modo que un niño no puede cambiar de modelo ni modificar los ajustes.',
-          '**Filtro de contenido.** Las palabras inapropiadas se bloquean antes de que lleguen al modelo, y un mensaje de seguridad orienta respuestas adecuadas a la edad.',
+          '**PIN parental.** Un padre o una madre establece un PIN de cuatro cifras. El manual advierte que la app no puede mostrar ni restablecer un PIN olvidado y que, tras cinco intentos fallidos, hay que esperar un minuto.',
+          '**Modelo bloqueado.** El modelo activo queda fijado y, según el manual, las pestañas de modelos y ajustes solo se abren con el PIN.',
+          '**Filtro de contenido.** Una pregunta con palabras inseguras recibe una respuesta fija que remite al niño a sus padres o a un docente, y un prompt de seguridad orienta las respuestas a su edad.',
           '**Avisos de importación.** La app avisa antes de que un modelo importado no verificado pueda ejecutarse en este modo.',
           '**Desbloqueo parental.** Los ajustes y los documentos se pueden abrir de forma temporal desde la pantalla del chat sin terminar el modo.',
-          '**Sin notificaciones.** Según la política de privacidad, las notificaciones están desactivadas mientras el Kid Mode está activo, y al desactivar el modo vuelve a regir la elección de los padres. La política añade que las estadísticas de uso y los informes de fallos aún pueden recopilarse en este modo.',
+          '**Sin notificaciones.** Según la política de privacidad, las notificaciones están desactivadas mientras el Kid Mode está activo, y al desactivar el modo vuelve a regir la elección de los padres. La política añade que la analítica y el envío de errores pueden continuar en este modo.',
+          '**Funciones reducidas.** Según el manual y la web, no se ofrecen archivos, fotos, micrófono ni búsqueda web, Agent Memory está desactivada y solo aparecen asistentes de aprendizaje y utilidades.',
+          '**Límites.** El desarrollador dice que el modo reduce el contenido inseguro pero no lo elimina, y los chats que ya estaban en el teléfono siguen en la lista. Google Play clasifica la app como «Teen» y la App Store para mayores de 13 años.',
         ],
       },
       privacy: {
         id: 'privacy',
         title: 'Privacidad y uso de la red',
         content: [
-          '**Los chats, los documentos y los recuerdos se quedan en el dispositivo por defecto, y el desarrollador dice que la app no tiene servidores de IA y no envía texto de los chats.** La sección Seguridad de los datos de Google Play declara que no se comparten datos con terceros, con posible recopilación de información de la app y de rendimiento y de identificadores de dispositivo u otros, cifrados en tránsito. La etiqueta de privacidad de la App Store enumera el historial de búsqueda, el identificador de dispositivo y la interacción con el producto para analítica, y el identificador de dispositivo y los datos de fallos y de rendimiento para el funcionamiento de la app, todos marcados como no vinculados a ti.',
-          'La [política de privacidad](https://alessandrofacchini.github.io/memoryai-privacy/), actualizada el 20 de octubre de 2026, indica lo que sí sale del teléfono: eventos de uso a TelemetryDeck, informes de fallos a Sentry y descargas de modelos desde Hugging Face. Las notificaciones push con OneSignal solo empiezan si aceptas el aviso «Notificaciones» de la app, y al desactivarlas en Ajustes se da de baja el dispositivo. Google Analytics para Firebase, que registraba dos eventos (onboarding completado y mensaje enviado) para medir campañas publicitarias, solo funcionaba en versiones de Android anteriores a la 1.0.55 y solo si se había aceptado el aviso anterior de la app; la versión 1.0.55 y las posteriores no lo incluyen, y según la política no se usa en iOS. La copia de seguridad en tu propio Google Drive o iCloud es opcional. El desarrollador añade que los eventos de uso no llevan contenido de los chats (por ejemplo, «se cargó un modelo») y que los informes de fallos no incluyen contenido de chats ni de documentos. También dice que la app no cifra los datos locales y que depende de la protección del propio dispositivo, y que las conversaciones solo salen de la app cuando las exportas.',
-          'Las descripciones de las tiendas dicen «sin compras dentro de la app» y el desarrollador confirmó a PromptQuorum que la app no tiene ninguna; un párrafo anterior sobre compras en la política de privacidad estaba desactualizado y se ha corregido. La frase «sin rastreo» no significa que nada salga del teléfono: la analítica y los informes de fallos descritos arriba siguen vigentes.',
+          '**Los chats, los documentos y los recuerdos se guardan en el dispositivo por defecto, y el desarrollador dice que no tiene servidores que reciban tu contenido.** La sección Seguridad de los datos de Google Play declara que no se comparten datos con terceros, con posible recogida de actividad en la app, información y rendimiento de la app e identificadores de dispositivo u otros, cifrados en tránsito. La etiqueta de privacidad de la App Store indica historial de búsqueda, ID de dispositivo e interacción con el producto para analítica, e ID de dispositivo, datos de fallos, de rendimiento y otros datos de diagnóstico para el funcionamiento, todo marcado como no vinculado a ti.',
+          'La [política de privacidad](https://alessandrofacchini.github.io/memoryai-privacy/) enumera qué usa la red: estadísticas de uso a TelemetryDeck (ligadas a un identificador aleatorio de la app, enviado como hash), informes de fallos a Sentry, descargas de modelos desde Hugging Face o, para el primer modelo en Android, desde Google Play, datos técnicos de uso que Google ML Kit envía a Google y comprobaciones de actualizaciones. Solo si los activas: búsqueda web, copia en Google Drive o iCloud, un modelo en tu propio ordenador (el chat y sus archivos van a ese ordenador) y notificaciones. También menciona el aviso sobre una respuesta que envíes (vía Sentry), pequeños archivos de ajustes leídos de la web del desarrollador y, en la búsqueda web, la descarga de una página cuya dirección pegues. Las notificaciones usan Firebase Cloud Messaging desde la versión 1.0.70; las anteriores, incluida la 1.0.66 de iPhone, usan OneSignal, que además recibe ese identificador aleatorio y el nombre del último modelo cargado. Google Analytics for Firebase solo funcionó en versiones de Android anteriores a la 1.0.55 y con consentimiento. La política indica además que la app no cifra los datos locales por defecto y depende de la protección del propio dispositivo, como el cifrado y el bloqueo de pantalla.',
+          'Las descripciones de las tiendas dicen «sin compras dentro de la app», y el desarrollador confirmó a PromptQuorum que no hay ninguna. El texto de la App Store dice además «sin seguimiento»; eso no significa que nada salga del teléfono, como muestra la lista anterior.',
         ],
         callouts: [
           {
             type: 'note',
-            text: 'La app es de código cerrado, por lo que ninguna de estas afirmaciones se puede comprobar en el código, y PromptQuorum no ha auditado el tráfico de red. Quien maneje datos confidenciales, o configure los controles parentales para un niño, debería verificar el comportamiento en su propio dispositivo.',
+            text: 'Ninguna de estas afirmaciones se puede comprobar en el código, y PromptQuorum no ha auditado el tráfico de red. Quien maneje datos confidenciales, o configure los controles parentales para un niño, debería verificar el comportamiento en su propio dispositivo.',
           },
         ],
       },
@@ -916,7 +914,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'from-the-maker',
         title: 'La palabra del desarrollador',
         content: [
-          'Alessandro Facchini, desarrollador de MemoryAI, revisó el borrador de este análisis y envió la siguiente nota. Se presenta como las propias palabras del desarrollador, no como una evaluación editorial independiente de PromptQuorum. Las correcciones del mismo mensaje sobre compras, flujos de datos, motores y versión de Android se han aplicado en este análisis:',
+          'Alessandro Facchini, el desarrollador de MemoryAI, revisó el borrador de este análisis el 19 de octubre de 2026 y envió la nota siguiente, que describe la app en aquel momento. Se presenta como palabras del propio desarrollador, no como valoración editorial independiente de PromptQuorum. Las correcciones del mismo mensaje sobre compras, flujos de datos, motores y versión de Android se aplicaron a este análisis:',
           '«Creé MemoryAI para quienes quieren un asistente de IA sin entregar sus palabras a un servidor. Una vez descargado un modelo, responde sin conexión a internet y la conversación se queda en el teléfono.',
           'Dos ideas le dan forma. La primera es una memoria que puedes ver: la app puede recordar lo que le cuentas, con tus propias palabras, y puedes abrir esa memoria, corregirla o borrarla en cualquier momento. La segunda es el uso en familia: el Kid Mode bloquea el modelo y los ajustes tras un PIN de madre o padre y mantiene las respuestas adecuadas a la edad.',
           'Es gratuita, sin cuenta ni anuncios, y habla seis idiomas. La desarrollo en Italia con un equipo pequeño, y dos testers prueban las versiones nuevas en teléfonos Android y iPhone reales. Lo siguiente en la lista: herramientas que el modelo pueda usar en el teléfono, ahora en pruebas, y en iPhone la primera respuesta más rápida que ya tienen los usuarios de Android.»',
@@ -927,10 +925,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-use',
         title: 'Para quién es',
         items: [
-          '**Personas que quieren un asistente en el teléfono que las recuerde sin una cuenta en la nube.** Agent Memory se guarda en local y se puede editar.',
-          '**Padres que quieren un chat offline pensado para niños.** Los controles parentales están incluidos, con la salvedad de que su solidez no está verificada.',
-          '**Personas que quieren hacer preguntas sobre sus propios PDF y fotos de forma privada.** Las preguntas sobre documentos e imágenes están incluidas.',
-          '**Usuarios a los que les gusta traer sus propios modelos.** La importación de GGUF y los dos motores van bien a quien ya tiene un modelo favorito.',
+          '**Personas que quieren un asistente en el teléfono que las recuerde.** La memoria opcional es la función que conviene probar.',
+          '**Padres que quieren un chat offline pensado para niños.** Lee primero los límites del modo infantil.',
+          '**Personas que quieren hacer preguntas sobre sus propios PDF y fotos de forma privada.** De forma predeterminada, el procesamiento ocurre en el teléfono.',
+          '**Usuarios a los que les gusta traer sus propios modelos.** Se admite importar archivos propios.',
         ],
       },
       whoShouldNotUse: {
@@ -939,10 +937,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Rendimiento en la práctica.** PromptQuorum no ejecutó la app, así que no se evalúan la velocidad, el consumo de batería, la calidad de las respuestas ni la eficacia real de los controles parentales.',
           '**Código fuente y licencia.** La app es de código cerrado; el repositorio de comentarios solo contiene un README y un gestor de incidencias.',
-          '**Analítica y tráfico de red.** La app es de código cerrado y PromptQuorum no ha auditado su tráfico de red, así que los flujos de datos descritos arriba son la versión del desarrollador y de la política.',
-          '**Requisitos de Android.** El desarrollador indica Android 9 o posterior, algo que el texto de Google Play que leímos no muestra; el mínimo de iOS es 16.4.',
-          '**Historial.** La app lleva unos siete meses en el mercado, con más de 1 mil descargas en Google Play y sin valoraciones en la App Store todavía; las fuentes no ofrecen ningún compromiso de soporte.',
-          '**No es para quien necesita modelos muy grandes.** Los modelos descargables son pequeños, así que el trabajo más pesado corresponde a un ordenador.',
+          '**Analítica y tráfico de red.** PromptQuorum no ha auditado el tráfico de red, así que los flujos de datos descritos arriba son la versión del desarrollador y de la política.',
+          '**Versiones mínimas.** PromptQuorum no ha comprobado en un dispositivo los mínimos indicados.',
+          '**Trayectoria.** La app lleva menos de nueve meses disponible, con 5K+ descargas en Google Play y una valoración en la App Store de EE. UU.; las fuentes no ofrecen compromiso de soporte.',
+          '**No es para quien necesita modelos muy grandes en el teléfono.** Los modelos que corren en el dispositivo son pequeños; las tareas pesadas superan lo que un teléfono puede hacer por sí solo.',
         ],
       },
       vsAlternatives: {
@@ -965,18 +963,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'App': '[Off Grid](/es/power-local-llm/off-grid-ai-review)',
-            'Plataformas': 'iOS, Android, Mac, Windows',
-            'Precio / licencia': 'Freemium / MIT',
+            'Plataformas': 'iOS, Android, Mac, Windows, Linux',
+            'Precio / licencia': 'Freemium / MIT / AGPL-3.0',
             'Diferencia clave': 'Suite de IA offline de código abierto para teléfonos y ordenadores de escritorio',
           },
           {
             'App': '[Google AI Edge Gallery](/es/power-local-llm/google-ai-edge-gallery-review)',
-            'Plataformas': 'iOS, Android',
+            'Plataformas': 'iOS, Android, Mac',
             'Precio / licencia': 'Gratis / Apache 2.0',
             'Diferencia clave': 'App de código abierto en el dispositivo del equipo de AI Edge de Google',
           },
         ],
-        note: 'Los detalles de los competidores cambian con frecuencia; confirma el precio, la licencia y las plataformas actuales de cada app en su propia ficha. De estas cuatro, MemoryAI es la única app de código cerrado.',
+        note: 'Los detalles de los competidores cambian con frecuencia; confirma el precio, la licencia y las plataformas actuales de cada app en su propia ficha.',
       },
       faq: {
         id: 'faq',
@@ -984,23 +982,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: '¿Quién hace MemoryAI?',
-            a: 'Alessandro Facchini, que publica con el nombre Facchinits; la política de privacidad nombra a Facchinits como responsable del tratamiento de los datos.',
-          },
-          {
-            q: '¿Puedo editar lo que recuerda la IA?',
-            a: 'Sí. Agent Memory es opcional, se guarda en el dispositivo con tus propias palabras y cada entrada se puede ver, editar o borrar. Necesita un modelo de embeddings para funcionar.',
-          },
-          {
-            q: '¿Puedo usar mis propios modelos?',
-            a: 'Sí. Puedes importar archivos GGUF compatibles de Hugging Face y ejecutarlos con el motor llama.cpp; el motor LiteRT ejecuta Gemma y, según el desarrollador, también Qwen 2.5 1.5B, DeepSeek R1 Distill 1.5B y Phi-4 Mini en formato LiteRT.',
+            a: 'La política de privacidad nombra a Facchinits, el nombre comercial del desarrollador, como responsable del tratamiento; las fuentes no nombran ninguna otra empresa.',
           },
           {
             q: '¿Funciona en un Mac?',
-            a: 'La App Store incluye Mac con Apple M1 o posterior, pero marca la app como «Diseñada para iPhone. No verificada para macOS», y no existe una versión de escritorio aparte.',
+            a: 'La App Store incluye Mac con macOS 13.3 o posterior y Apple M1 o posterior, pero marca la app como «Diseñada para iPhone. No verificada para macOS», y no existe una versión de escritorio aparte.',
           },
           {
             q: '¿Dónde informo de un problema?',
-            a: 'En el [repositorio público de comentarios](https://github.com/alessandrofacchini/memoryai-feedback/issues) del desarrollador en GitHub, o por el correo de soporte que aparece en la ficha de Google Play.',
+            a: 'La tabla de descarga enlaza el gestor público de incidencias; la ficha de Google Play indica además un correo de soporte.',
           },
         ],
       },
@@ -1008,16 +998,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Veredicto',
         content:
-          'MemoryAI es una app de chat móvil offline y gratuita que guarda en el dispositivo una memoria editable del usuario y ofrece controles parentales, junto con preguntas sobre documentos e imágenes, voz con manos libres y dos motores de inferencia. También se actualiza con frecuencia, con una versión el día anterior a la consulta de este análisis. En contra, es de código cerrado, reciente, de alcance reducido y limitada a modelos pequeños en el dispositivo, y sus afirmaciones de privacidad no se pueden comprobar en el código. Encaja con quienes quieren estas funciones concretas y aceptan una app joven y cerrada; quienes quieran código auditable pueden comparar [Private Mind](/es/power-local-llm/private-mind-review) o [PocketPal AI](/es/power-local-llm/pocketpal-ai-review).',
+          'MemoryAI ofrece muchas funciones para una app de teléfono gratuita y se actualiza activamente, con una versión en Google Play dos días antes de esta consulta. En contra: es joven, de alcance pequeño, limitada a modelos pequeños en el propio teléfono, y sus afirmaciones de privacidad no pueden confirmarse de forma independiente. Encaja con quien quiere estas funciones y asume ese compromiso; quien quiera código auditable puede comparar [Private Mind](/es/power-local-llm/private-mind-review) o [PocketPal AI](/es/power-local-llm/pocketpal-ai-review).',
       },
       sources: {
         id: 'sources',
         title: 'Fuentes',
         items: [
-          '[MemoryAI en la App Store](https://apps.apple.com/us/app/memoryai-offline-private-ai/id6758719586) — precio, historial de versiones, requisitos, etiqueta de privacidad y descripción, consultados el 23 de octubre de 2026.',
-          '[MemoryAI en Google Play](https://play.google.com/store/apps/details?id=com.ts.memoryai) — descripción, número de descargas, sección Seguridad de los datos y fecha de la última actualización, consultados el 23 de octubre de 2026.',
-          '[Sitio web de MemoryAI](https://alessandrofacchini.github.io/memoryai/) — la página del producto del desarrollador, en inglés e italiano, sobre uso sin conexión, modo infantil, funciones y modelos compatibles, consultada el 20 de octubre de 2026.',
-          '[Sitio web y política de privacidad de MemoryAI](https://alessandrofacchini.github.io/memoryai-privacy/) — tratamiento de datos, uso de la red, permisos y servicios de terceros; política actualizada por última vez el 20 de octubre de 2026.',
+          '[MemoryAI en la App Store](https://apps.apple.com/us/app/memoryai-offline-private-ai/id6758719586) — precio, historial de versiones, requisitos, etiqueta de privacidad y descripción.',
+          '[MemoryAI en Google Play](https://play.google.com/store/apps/details?id=com.ts.memoryai) — descripción, notas de versión, número de descargas, sección Seguridad de los datos y fecha de actualización.',
+          '[Web de MemoryAI](https://alessandrofacchini.github.io/memoryai/) — la página del producto sobre el uso sin conexión, Kid Mode y funciones.',
+          '[Política de privacidad de MemoryAI](https://alessandrofacchini.github.io/memoryai-privacy/) — tratamiento de datos, uso de la red, permisos y servicios de terceros.',
+          '[Manual de usuario de MemoryAI](https://alessandrofacchini.github.io/memoryai/guide/) y [página de modelos](https://alessandrofacchini.github.io/memoryai/models/) — la descripción del desarrollador sobre instalación, voz, Kid Mode y elección de modelo.',
           '[memoryai-feedback en GitHub](https://github.com/alessandrofacchini/memoryai-feedback) — el gestor público de incidencias del desarrollador.',
         ],
       },
@@ -1039,18 +1030,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-19',
-    dateModified: '2026-10-28',
-    next_refresh_due: '2027-04-19',
+    dateModified: '2026-12-18',
+    next_refresh_due: '2027-06-18',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/memoryai-review-hero-fr.webp',
     title: 'Avis MemoryAI : chat IA gratuit hors ligne pour iPhone et Android',
     seoTitle: 'Avis MemoryAI : appli de chat IA gratuite hors ligne',
     intro:
-      'MemoryAI est une application de chat hors ligne pour iPhone et Android, créée par Alessandro Facchini (sous le nom Facchinits), développeur indépendant en Italie. Elle exécute des modèles de langage à poids ouverts sur le téléphone grâce à deux moteurs, llama.cpp et LiteRT de Google, et a été publiée pour la première fois sur l\'App Store le 30 mars 2026. Cet avis reflète ses fiches de boutique, son site et sa politique de confidentialité, consultés le 23 octobre 2026.',
+      'MemoryAI est développée par Alessandro Facchini (nom commercial Facchinits), un développeur indépendant en Italie, et a été publiée pour la première fois sur l’App Store le 30 mars 2026. Ce test reflète ses fiches sur les boutiques, son site, son manuel d’utilisation et sa politique de confidentialité, consultés le 18 décembre 2026.',
     metaDescription:
-      'Avis MemoryAI : appli de chat IA gratuite, code fermé, hors ligne, sur iPhone et Android, avec Q&R sur documents, Agent Memory, voix et contrôle parental.',
+      'Test de MemoryAI : chat IA hors ligne gratuit et propriétaire sur iPhone et Android, avec mémoire modifiable, documents et recherche web. Confidentialité.',
     twitterDescription:
-      'Avis MemoryAI : une appli de chat IA gratuite et à code fermé pour iPhone et Android, avec Q&R sur documents, mémoire modifiable sur l\'appareil, voix mains libres et contrôle parental. Ce que disent les fiches et la politique de confidentialité.',
+      'MemoryAI de Facchinits en détail : fonctions confirmées par les sources, usage du réseau, contrôle parental et limites.',
     audience:
       'Utilisateurs d\'iPhone et d\'Android qui veulent une application de chat gratuite exécutant des modèles de langage sur l\'appareil, et qui ont besoin de savoir ce qui reste hors ligne, ce qu\'elle envoie à l\'extérieur et ce que les sources ne confirment pas.',
     readTime: '8 min de lecture',
@@ -1069,19 +1060,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Gemma', 'Llama', 'Phi', 'Qwen', 'DeepSeek'],
     current_hardware_mentioned: ['iPhone', 'Android', 'Apple M1'],
     leadAnswerBlock:
-      '**MemoryAI (version 1.0.60 sur Android et iPhone au 25 octobre 2026) associe une mémoire modifiable sur l\'appareil à un Kid Mode verrouillé par code PIN dans une application de chat gratuite qui ne demande aucun compte.** Les modèles sont téléchargés une seule fois depuis Hugging Face, puis exécutés hors ligne. Des événements d\'usage et des rapports de plantage, sans contenu des conversations, quittent bien le téléphone : lisez la section sur la confidentialité avant de vous fier à la mention « aucun suivi ».',
+      '**MemoryAI est une application de chat hors ligne gratuite et sans compte pour iPhone et Android, avec mémoire modifiable et Kid Mode à code PIN.** Une fois un modèle téléchargé, elle fonctionne sans internet ; des statistiques d’usage et des rapports de plantage sans contenu de chat quittent le téléphone.',
     quickAnswerTop: {
       fr: {
         question: 'MemoryAI fonctionne-t-elle vraiment hors ligne et gratuitement ?',
         answer:
-          'Selon ses fiches, oui pour les fonctions de base : après un téléchargement unique de modèle, le chat, les questions sur documents et la voix s\'exécutent sur le téléphone, sans publicité et sans achat intégré. Sa politique de confidentialité ajoute que des événements d\'usage et des rapports de plantage, sans contenu des conversations, sont envoyés à l\'extérieur.',
+          'Selon ses fiches et son manuel, oui pour l’essentiel : le chat et les questions sur des documents s’exécutent sur le téléphone lui-même, sans publicité ni achat intégré. La dictée sous Android peut fonctionner en ligne.',
         bullets: [
           'Gratuite sur [Google Play](https://play.google.com/store/apps/details?id=com.ts.memoryai) et l\'[App Store](https://apps.apple.com/us/app/memoryai-offline-private-ai/id6758719586).',
           'Chat avec des modèles GGUF et LiteRT tels que Gemma, Qwen, Llama, Phi et DeepSeek.',
-          'Agent Memory facultative que vous pouvez consulter, modifier et supprimer, ainsi que des questions sur documents et images.',
-          'Contrôle parental avec code PIN, filtre de contenu et modèle verrouillé.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1109,24 +1098,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'MemoryAI est une application à code source fermé pour iPhone et Android, qui conserve sur l\'appareil une Agent Memory modifiable et ajoute des questions sur documents, la voix mains libres et le contrôle parental.',
+            text: 'MemoryAI est une application de chat mobile à code fermé qui propose aussi un mode vocal mains libres.',
           },
           {
             type: 'plain-terms',
-            text: 'Vous l\'installez, téléchargez un modèle une seule fois, puis discutez, parlez ou posez des questions sur vos propres PDF sans compte ; la mémoire facultative qu\'elle garde à votre sujet reste sur le téléphone, où vous pouvez la lire et la supprimer.',
+            text: 'En bref : vous l’installez, téléchargez un modèle, puis vous écrivez ou parlez.',
           },
         ],
         items: [
-          'Développeur : Alessandro Facchini, développeur unique qui publie sous le nom Facchinits, sans société derrière l\'application et sans code source public.',
-          'Maintenance : l\'App Store affiche une version le 22 octobre 2026 et Google Play une mise à jour le 25 octobre 2026 ; aucun avertissement de projet inactif ne s\'applique donc.',
-          'Audience : Google Play affiche plus de 1 000 téléchargements et l\'App Store n\'affiche encore aucune note ; l\'application a donc peu d\'historique public.',
-          'Plateformes : iPhone (iOS 16.4 ou version ultérieure) et Android ; l\'App Store mentionne aussi les Mac avec puce Apple M1 ou ultérieure, avec la mention « non vérifiée pour macOS ».',
+          'Maintenance : Google Play affiche la version 1.0.89, mise à jour le 16 décembre 2026, et l’App Store la version 1.0.66, publiée le 10 novembre 2026 ; aucun avertissement de projet inactif ne s’applique donc.',
+          'Diffusion : Google Play affiche 5K+ téléchargements et l’App Store américain une note ; l’application a donc peu d’antécédents publics.',
           'Langues : l\'application est disponible en anglais, italien, allemand, français, espagnol et portugais.',
         ],
         callouts: [
           {
             type: 'note',
-            text: 'Cet avis se fonde sur les fiches de l\'App Store et de Google Play, le site du développeur et sa politique de confidentialité, ainsi que le dépôt public de retours, consultés le 23 octobre 2026. PromptQuorum n\'a ni installé, ni testé, ni évalué l\'application.',
+            text: 'PromptQuorum n’a ni installé, ni testé, ni mesuré l’application.',
           },
         ],
       },
@@ -1134,40 +1121,43 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'what-is-memoryai',
         title: 'Qu\'est-ce que MemoryAI ?',
         content: [
-          '**MemoryAI est une application de chat mobile qui exécute des modèles de langage à poids ouverts en local, au lieu d\'appeler un service cloud.** Selon ses fiches, aucun modèle n\'est fourni avec l\'application : vous en choisissez un dans la liste intégrée ou vous importez n\'importe quel fichier GGUF compatible depuis Hugging Face, et le premier lancement nécessite une connexion pour le télécharger. Deux moteurs d\'inférence sont proposés : llama.cpp pour les modèles GGUF et LiteRT (MediaPipe) de Google pour les modèles au format LiteRT. Selon le développeur, LiteRT ne se limite pas à Gemma : il exécute aussi Qwen 2.5 1.5B, DeepSeek R1 Distill 1.5B et Phi-4 Mini.',
-          'La fiche de l\'App Store s\'intitule « MemoryAI: Offline Private AI » dans les boutiques américaine, japonaise et coréenne, « MemoryAI: Private Offline-KI » en Allemagne et « MemoryAI: a IA que lembra » au Brésil ; le paquet Google Play est com.ts.memoryai. Son « Agent Memory » est une fonction de cette application, et non un produit distinct.',
+          '**MemoryAI est une application de chat mobile qui exécute des modèles de langage à poids ouverts sur le téléphone au lieu d’appeler un service d’IA dans le cloud.** Le fichier de l’application ne contient aucun modèle (selon la politique de confidentialité, sur certains téléphones Android, Google Play livre le premier avec l’installation) : elle en choisit un premier selon la mémoire du téléphone, et vous pouvez en changer ou importer un fichier GGUF compatible depuis Hugging Face. Le premier lancement nécessite une connexion. Deux moteurs d’inférence sont proposés, llama.cpp pour les modèles GGUF et LiteRT (MediaPipe) de Google pour les modèles au format LiteRT. Le développeur indique que LiteRT ne se limite pas à Gemma : il exécute aussi Qwen 2.5 1.5B, DeepSeek R1 Distill 1.5B et Phi-4 Mini.',
+          'La fiche App Store s’intitule « MemoryAI: Offline Private AI » dans les boutiques américaine, japonaise et coréenne, « MemoryAI: Private Offline-KI » en Allemagne et « MemoryAI: Chat IA Offline » au Brésil et en Espagne ; le paquet Google Play est com.ts.memoryai. Son « Agent Memory » est une fonction de cette application, pas un produit distinct. Ce n’est pas non plus l’un des autres produits portant ce nom, comme l’enregistreur de réunions « MemoryAI » d’ABMR Holdings sur l’App Store, « Memory AI - Assistant & Chat » de Sizze Inc. ou le serveur MemoryAI pour assistants de code sur GitHub.',
         ],
       },
       getIt: {
         id: 'get-it',
         title: 'Où la télécharger',
         content: [
-          '**MemoryAI s\'installe depuis les deux boutiques mobiles ; aucune version pour ordinateur, aucun code source ni fichier à installer manuellement n\'est proposé.** Les deux liens de boutique ci-dessous sont ceux qu\'utilisent le site du développeur et les fiches.',
+          '**MemoryAI s’installe depuis les deux boutiques mobiles ; aucune version pour ordinateur ni fichier à installer manuellement n’est proposé.** Les deux liens de boutique ci-dessous sont ceux qu’utilisent le site du développeur et les fiches.',
         ],
         columns: ['Plateforme', 'Où la trouver'],
         rows: [
           {
             'Plateforme': 'iPhone',
-            'Où la trouver': '[App Store](https://apps.apple.com/us/app/memoryai-offline-private-ai/id6758719586) (iOS 16.4 ou version ultérieure, 198,7 Mo)',
+            'Où la trouver': '[App Store](https://apps.apple.com/us/app/memoryai-offline-private-ai/id6758719586) (iOS 16.4 ou ultérieur, 200,4 Mo)',
           },
           {
             'Plateforme': 'Android',
-            'Où la trouver': '[Google Play](https://play.google.com/store/apps/details?id=com.ts.memoryai)',
+            'Où la trouver': '[Google Play](https://play.google.com/store/apps/details?id=com.ts.memoryai) (Android 9 ou ultérieur, selon le site et le manuel du développeur)',
           },
           {
             'Plateforme': 'Site web',
             'Où la trouver': '[alessandrofacchini.github.io/memoryai](https://alessandrofacchini.github.io/memoryai/)',
           },
           {
+            'Plateforme': 'Manuel d’utilisation',
+            'Où la trouver': '[Manuel de MemoryAI](https://alessandrofacchini.github.io/memoryai/guide/) (décrit l’application Android, version 1.0.85, avec les différences sur iPhone)',
+          },
+          {
             'Plateforme': 'Confidentialité',
-            'Où la trouver': '[memoryai-privacy](https://alessandrofacchini.github.io/memoryai-privacy/) (versions anglaise et italienne ; mise à jour le 20 octobre 2026)',
+            'Où la trouver': '[memoryai-privacy](https://alessandrofacchini.github.io/memoryai-privacy/) (anglais et italien ; mise à jour le 4 décembre 2026)',
           },
           {
             'Plateforme': 'Signaler un bug',
-            'Où la trouver': '[GitHub issues](https://github.com/alessandrofacchini/memoryai-feedback/issues) (retours uniquement, sans code source)',
+            'Où la trouver': '[GitHub issues](https://github.com/alessandrofacchini/memoryai-feedback/issues)',
           },
         ],
-        note: 'Versions affichées : 1.0.60 sur Android (fiche Google Play, mise à jour le 25 octobre 2026) et 1.0.60 sur iOS (fiche App Store, publiée le 25 octobre 2026). Le texte du test a été rédigé sur la 1.0.56 et complété par les notes de la 1.0.60 de Google Play. Le développeur indique qu\'Android 9 ou une version ultérieure est requis ; le texte de Google Play consulté n\'affiche aucune version minimale d\'Android.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -1178,19 +1168,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           {
             title: 'Installer l\'application',
-            whyItMatters: 'Téléchargez MemoryAI depuis l\'App Store ou Google Play ; selon les fiches, aucun compte n\'est requis et le téléphone doit disposer de 4 Go de RAM ou plus.',
+            whyItMatters: 'Téléchargez MemoryAI depuis l\'App Store ou Google Play ; aucun compte n\'est requis ; selon Google Play, le téléphone doit disposer de 4 Go de RAM ou plus.',
           },
           {
             title: 'Télécharger un modèle en Wi-Fi',
-            whyItMatters: 'Les modèles pèsent de 0,3 à 4 Go chacun selon les fiches. La mise à jour du 18 octobre 2026 indique que le premier modèle suggéré est désormais le plus léger qui fonctionne bien sur votre téléphone, et que son téléchargement se poursuit si vous quittez l\'écran. Les notes de la 1.0.56 ajoutent que l\'application affiche la taille d\'un modèle et la durée approximative du téléchargement avant de commencer, indique ce qu\'il reste pendant le téléchargement et le reprend d\'elle-même si la connexion est coupée. Les notes de la 1.0.60 sur Google Play et l\'App Store ajoutent que le téléchargement du premier modèle démarre désormais tout seul en Wi-Fi (Ignorer le met en pause), que les modèles sont regroupés selon ce qui convient à votre appareil, les trop volumineux restant masqués tant que vous ne les demandez pas, et que les téléchargements coupés par le réseau reprennent là où ils s\'étaient arrêtés .',
+            whyItMatters: 'Selon le manuel, l’application le choisit d’après la mémoire du téléphone : Gemma 4 E2B (2,58 Go) sur les Android déclarant plus de 8,5 Go de RAM et les iPhone de 6 Go ou plus ; Qwen 2.5 1.5B (1,6 Go) sur les Android de 4,5 à 8,5 Go ; Qwen3 0.6B (397 Mo) sur les Android plus modestes ; Qwen3.5 0.8B (765 Mo) sur les autres iPhone. En Wi-Fi, le téléchargement démarre seul et reprend après une coupure. Google Play indique des modèles de 0,3 à 4 Go, le manuel jusqu’à environ 6 Go.',
           },
           {
             title: 'Discuter ou parler',
-            whyItMatters: 'Saisissez du texte, dictez, ou activez le mode vocal continu, dans lequel l\'application écoute, répond et lit la réponse à voix haute sans aucun appui.',
+            whyItMatters: 'Saisissez, dictez ou activez le mode vocal continu. Selon le manuel, la dictée sous Android utilise la reconnaissance vocale d’Android, qui peut fonctionner en ligne, et Voice Mode exige un téléphone vendu avec au moins 6 Go de RAM ; sur iPhone, la dictée est reconnue sur le téléphone. Les textes des deux boutiques présentent la saisie vocale comme une transcription sur l’appareil ; le manuel est plus prudent.',
           },
           {
             title: 'Ajouter des documents ou des images',
-            whyItMatters: 'Importez des fichiers PDF, TXT ou Markdown, ou choisissez des photos, puis posez des questions à leur sujet.',
+            whyItMatters: 'Joignez un fichier PDF ou texte à un message, ajoutez des fichiers à la bibliothèque de documents pour des questions répétées (un modèle d’embedding est nécessaire) ou choisissez des photos avec un modèle portant l’étiquette Vision.',
           },
           {
             title: 'Activer l\'Agent Memory, si souhaité',
@@ -1202,44 +1192,49 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-features',
         title: 'Fonctions confirmées par les sources',
         content: [
-          '**Chaque élément ci-dessous provient des descriptions de l\'App Store et de Google Play ou de la politique de confidentialité.**',
+          '**Chaque point ci-dessous vient des descriptions des boutiques, du manuel du développeur ou de la politique de confidentialité.**',
         ],
         items: [
-          '**Deux moteurs et des modèles personnalisés.** Choisissez llama.cpp ou MediaPipe/LiteRT de Google pour chaque modèle, importez n\'importe quel fichier GGUF compatible depuis Hugging Face, enregistrez un jeton Hugging Face pour les modèles à accès restreint, mettez les téléchargements en pause et reprenez-les, et réglez la température, le top-k, le top-p et le nombre maximal de tokens par modèle.',
+          '**Réglages des modèles.** Enregistrez un jeton Hugging Face pour les modèles à accès restreint, mettez les téléchargements en pause et reprenez-les, et réglez la température, le top-k, le top-p et le nombre maximal de tokens par modèle.',
           '**Agent Memory.** Facultative ; l\'IA enregistre sur l\'appareil, avec vos propres mots, ce que vous lui dites, et vous pouvez consulter, modifier ou supprimer chaque souvenir. Les notes de la version 1.0.52 indiquent que des demandes telles que « écris un e-mail » ne sont plus enregistrées comme souvenirs.',
-          '**Documents et images.** Questions sur des fichiers PDF, TXT et Markdown, analyse d\'images avec des modèles de vision (plusieurs images à la fois) et reconnaissance de texte sur des photos via Google ML Kit.',
-          '**Voix.** Saisie vocale sur l\'appareil, synthèse vocale et mode continu mains libres.',
+          '**Documents et images.** Questions sur des fichiers PDF, TXT et Markdown, analyse d’images avec des modèles de vision (plusieurs à la fois) et reconnaissance de texte sur les photos via Google ML Kit. Selon le manuel, un fichier joint est lu dans la limite des 120 000 premiers caractères, et les PDF scannés ou protégés par mot de passe ne sont pas lisibles.',
+          '**Voix.** Saisie vocale, lecture à voix haute et mode continu mains libres ; le lieu de traitement de la dictée est indiqué dans les étapes de démarrage.',
           '**Outils du quotidien.** Recherche dans les conversations, 20 modèles de personas, un test de vitesse en tokens par seconde, un affichage de la fenêtre de contexte, un écran indiquant si le modèle chargé s\'exécute sur le GPU ou le CPU, et une sauvegarde sur Google Drive sur Android ou sur iCloud sur iPhone.',
+          '**Recherche web (facultative, désactivée par défaut).** Annoncée pour Android : activez-la dans les réglages puis touchez le globe dans une conversation ; l’application cherche et répond avec ses sources. La politique de confidentialité indique que les mots de votre message sont envoyés à You.com, ou à Wikipédia quand ce service ne répond pas.',
+          '**Outils et actions.** La fiche Android cite une calculatrice et une horloge avec les modèles Qwen3.5. Les notes Google Play de la version actuelle ajoutent des événements d’agenda et des alarmes que vous confirmez d’un geste (moteur llama.cpp et modèle portant l’étiquette Tools).',
+          '**Un plus grand modèle sur votre ordinateur (Android).** L’application peut utiliser des modèles servis par Ollama ou LM Studio sur un PC ou un Mac de votre réseau ; selon le manuel, l’application iPhone n’a pas cette fonction.',
         ],
-        note: 'Les deux descriptions des boutiques sont presque identiques mais pas tout à fait ; par exemple, le texte iOS mentionne la sauvegarde iCloud et le texte Android Google Drive. La build installée fait foi.',
+        note: 'Les trois derniers points figurent dans le texte Google Play mais pas dans celui de l’App Store, et la fiche Android cite d’autres fonctions absentes de la fiche iPhone. La version installée fait foi.',
       },
       kidMode: {
         id: 'kid-mode',
         title: 'Kid Mode',
         content: [
-          '**L\'application propose un mode protégé par code PIN pour les enfants, que ses descriptions de boutique présentent comme une fonction phare.** Tout ce qui suit provient de ces descriptions ; PromptQuorum n\'a pas testé la solidité de ce mode.',
+          '**L’application propose pour les enfants un mode protégé par code PIN que ses descriptions mettent en avant.** Les points ci-dessous viennent des mêmes sources ; PromptQuorum n’a pas testé la solidité du mode.',
         ],
         items: [
-          '**Code PIN parental.** Un parent définit un code PIN qui protège le mode et ses réglages.',
-          '**Modèle verrouillé.** Le modèle actif est figé : un enfant ne peut ni changer de modèle ni modifier les réglages.',
-          '**Filtre de contenu.** Les mots inappropriés sont bloqués avant d\'atteindre le modèle, et une consigne de sécurité guide des réponses adaptées à l\'âge.',
+          '**Code PIN parental.** Un parent définit un code à quatre chiffres. Le manuel prévient que l’application ne peut ni afficher ni réinitialiser un code oublié, et qu’après cinq essais ratés il faut attendre une minute.',
+          '**Modèle verrouillé.** Le modèle actif est fixé et, selon le manuel, les onglets des modèles et des réglages ne s’ouvrent qu’avec le code.',
+          '**Filtre de contenu.** Une question contenant des mots à risque reçoit une réponse fixe qui renvoie l’enfant vers un parent ou un enseignant, et un prompt de sécurité oriente des réponses adaptées à l’âge.',
           '**Avertissements à l\'import.** L\'application avertit avant qu\'un modèle importé non vérifié puisse s\'exécuter dans ce mode.',
           '**Déverrouillage parental.** Les réglages et les documents peuvent être ouverts temporairement depuis l\'écran de chat sans mettre fin au mode.',
-          '**Pas de notifications.** Selon la politique de confidentialité, les notifications sont désactivées tant que le Kid Mode est actif, et désactiver le mode rétablit le choix du parent. La politique ajoute que des statistiques d\'usage et des rapports de plantage peuvent encore être collectés dans ce mode.',
+          '**Pas de notifications.** Selon la politique de confidentialité, les notifications sont désactivées tant que le Kid Mode est actif, et désactiver le mode rétablit le choix du parent. La politique ajoute que la mesure d’audience et les rapports d’incident peuvent se poursuivre dans ce mode.',
+          '**Fonctions réduites.** Selon le manuel et le site, fichiers, photos, micro et recherche web ne sont pas proposés, Agent Memory est désactivée et seuls les assistants d’apprentissage et utilitaires apparaissent.',
+          '**Limites.** Le développeur indique que le mode réduit les contenus à risque sans les supprimer, et les conversations déjà présentes restent dans la liste. Google Play classe l’application « Teen » et l’App Store à partir de 13 ans.',
         ],
       },
       privacy: {
         id: 'privacy',
         title: 'Confidentialité et usage du réseau',
         content: [
-          '**Les conversations, les documents et les souvenirs restent par défaut sur l\'appareil, et le développeur affirme que l\'application n\'a aucun serveur d\'IA et n\'envoie aucun texte de conversation.** La section Sécurité des données de Google Play déclare qu\'aucune donnée n\'est partagée avec des tiers, avec une collecte possible d\'informations sur l\'application et de performances ainsi que d\'identifiants d\'appareil ou autres, chiffrés en transit. Le libellé de confidentialité de l\'App Store répertorie l\'historique de recherche, l\'identifiant d\'appareil et l\'interaction avec le produit pour l\'analytique, ainsi que l\'identifiant d\'appareil et les données de plantage et de performance pour le fonctionnement de l\'application, le tout marqué comme non lié à vous.',
-          'La [politique de confidentialité](https://alessandrofacchini.github.io/memoryai-privacy/), mise à jour le 20 octobre 2026, précise ce qui quitte le téléphone : des événements d\'usage envoyés à TelemetryDeck, des rapports de plantage envoyés à Sentry et des téléchargements de modèles depuis Hugging Face. Les notifications push via OneSignal ne démarrent que si vous acceptez l\'invite « Notifications » de l\'application, et les désactiver dans les Réglages désinscrit l\'appareil. Google Analytics pour Firebase, qui enregistrait deux événements (onboarding terminé, message envoyé) pour mesurer des campagnes publicitaires, ne fonctionnait que sur les versions d\'Android antérieures à la 1.0.55 et seulement si l\'invite précédente de l\'application avait été acceptée ; la version 1.0.55 et les suivantes ne l\'incluent pas, et d\'après la politique il n\'est pas utilisé sur iOS. La sauvegarde vers votre propre Google Drive ou iCloud est facultative. Le développeur ajoute que les événements d\'usage ne contiennent aucun contenu de conversation (par exemple « un modèle a été chargé ») et que les rapports de plantage ne contiennent aucun contenu de conversation ni de document. Elle indique aussi que les données locales ne sont pas chiffrées par l\'application et reposent sur la protection propre de l\'appareil, et que les conversations ne quittent l\'application que si vous les exportez.',
-          'Les descriptions des boutiques disent « aucun achat intégré », et le développeur a confirmé à PromptQuorum que l\'application n\'en propose aucun ; un ancien paragraphe de la politique sur les achats était obsolète et a été corrigé. La mention « aucun suivi » ne signifie pas que rien ne quitte le téléphone : l\'analytique et les rapports de plantage décrits ci-dessus s\'appliquent toujours.',
+          '**Les conversations, documents et souvenirs sont stockés par défaut sur l’appareil, et le développeur affirme n’avoir aucun serveur qui reçoive vos contenus.** La section Sécurité des données de Google Play déclare qu’aucune donnée n’est partagée avec des tiers, avec une collecte possible de l’activité dans l’application, d’informations et de performances et d’identifiants d’appareil ou autres, chiffrés en transit. L’étiquette de confidentialité de l’App Store indique l’historique de recherche, l’identifiant d’appareil et les interactions produit pour l’analyse, ainsi que l’identifiant d’appareil, les données de plantage, de performance et d’autres données de diagnostic pour le fonctionnement, le tout non relié à vous.',
+          'La [politique de confidentialité](https://alessandrofacchini.github.io/memoryai-privacy/) liste ce qui utilise le réseau : statistiques d’usage vers TelemetryDeck (liées à un identifiant aléatoire de l’application, envoyé haché), rapports de plantage vers Sentry, modèles téléchargés depuis Hugging Face ou, pour le premier modèle sous Android, Google Play, données techniques d’usage que Google ML Kit envoie à Google et vérifications de mise à jour. Seulement si vous les activez : la recherche web, une sauvegarde sur Google Drive ou iCloud, un modèle sur votre ordinateur (la conversation et ses fichiers partent vers cet ordinateur) et les notifications. Elle mentionne aussi le signalement d\'une réponse que vous envoyez (via Sentry), de petits fichiers de réglages lus sur le site du développeur et, lors d\'une recherche web, la récupération d\'une page dont vous collez l\'adresse. Les notifications passent par Firebase Cloud Messaging depuis la version 1.0.70 ; les versions antérieures, dont la 1.0.66 sur iPhone, utilisent OneSignal, qui reçoit aussi cet identifiant aléatoire et le nom du dernier modèle chargé. Google Analytics for Firebase n’a fonctionné que sur les versions Android antérieures à la 1.0.55, avec consentement. La politique indique aussi que l’application ne chiffre pas les données locales par défaut et s’appuie sur la protection de l’appareil, comme son chiffrement et le verrouillage de l’écran.',
+          'Les descriptions des boutiques indiquent « aucun achat intégré », et le développeur a confirmé à PromptQuorum que l’application n’en a pas. Le texte de l’App Store dit aussi « pas de suivi » ; cela ne signifie pas que rien ne quitte le téléphone, comme le montre la liste ci-dessus.',
         ],
         callouts: [
           {
             type: 'note',
-            text: 'L\'application étant à code source fermé, aucune de ces affirmations ne peut être vérifiée dans le code, et PromptQuorum n\'a pas audité le trafic réseau. Quiconque traite des données confidentielles, ou configure le contrôle parental pour un enfant, devrait vérifier le comportement sur son propre appareil.',
+            text: 'Aucune de ces affirmations ne peut être vérifiée dans le code, et PromptQuorum n’a pas audité le trafic réseau. Quiconque traite des données confidentielles, ou configure le contrôle parental pour un enfant, devrait vérifier le comportement sur son propre appareil.',
           },
         ],
       },
@@ -1247,7 +1242,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'from-the-maker',
         title: 'Le mot du développeur',
         content: [
-          'Alessandro Facchini, développeur de MemoryAI, a relu le brouillon de cet avis et envoyé la note ci-dessous. Elle est présentée comme les propres mots du développeur, et non comme une évaluation éditoriale indépendante de PromptQuorum. Les corrections du même message sur les achats, les flux de données, les moteurs et la version d\'Android sont appliquées dans cet avis :',
+          'Alessandro Facchini, le développeur de MemoryAI, a relu le brouillon de ce test le 19 octobre 2026 et envoyé la note ci-dessous, qui décrit l’application à cette date. Elle est présentée comme la parole du développeur, et non comme une évaluation éditoriale indépendante de PromptQuorum. Les corrections du même message sur les achats, les flux de données, les moteurs et la version d’Android ont été intégrées à ce test :',
           '« J\'ai créé MemoryAI pour les personnes qui veulent un assistant IA sans confier leurs mots à un serveur. Une fois un modèle téléchargé, il répond sans connexion internet, et la conversation reste sur le téléphone.',
           'Deux idées la façonnent. La première est une mémoire que l\'on peut voir : l\'application peut retenir ce que vous lui dites, avec vos propres mots, et vous pouvez ouvrir cette mémoire, la corriger ou la supprimer à tout moment. La seconde est l\'usage en famille : le Kid Mode verrouille le modèle et les réglages derrière un code PIN parental et garde des réponses adaptées à l\'âge.',
           'Elle est gratuite, sans compte et sans publicité, et elle parle six langues. Je la développe en Italie avec une petite équipe, et deux testeurs essaient les nouvelles versions sur de vrais téléphones Android et iPhone. Prochaines étapes : des outils que le modèle peut utiliser sur le téléphone, actuellement en test, et sur iPhone la première réponse plus rapide dont bénéficient déjà les utilisateurs Android. »',
@@ -1258,10 +1253,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-use',
         title: 'À qui elle convient',
         items: [
-          '**Les personnes qui veulent un assistant sur téléphone qui se souvient d\'elles sans compte cloud.** L\'Agent Memory est stockée en local et modifiable.',
-          '**Les parents qui veulent un chat hors ligne destiné à un enfant.** Le contrôle parental est inclus, avec la réserve que sa solidité n\'est pas vérifiée.',
-          '**Les personnes qui veulent interroger leurs propres PDF et photos en toute confidentialité.** Les questions sur documents et images sont incluses.',
-          '**Les utilisateurs qui aiment apporter leurs propres modèles.** L\'import GGUF et les deux moteurs conviennent à quiconque a déjà un modèle favori.',
+          '**Les personnes qui veulent un assistant sur téléphone qui se souvient d’elles.** La mémoire facultative est la fonction à essayer.',
+          '**Les parents qui veulent un chat hors ligne destiné à un enfant.** Lisez d’abord les limites du mode enfant.',
+          '**Les personnes qui veulent interroger leurs propres PDF et photos en toute confidentialité.** Par défaut, le traitement se fait sur le téléphone.',
+          '**Les utilisateurs qui aiment apporter leurs propres modèles.** L’import de vos propres fichiers est pris en charge.',
         ],
       },
       whoShouldNotUse: {
@@ -1270,10 +1265,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Performances en pratique.** PromptQuorum n\'a pas exécuté l\'application : la vitesse, la consommation de batterie, la qualité des réponses et la solidité réelle du contrôle parental ne sont donc pas évaluées.',
           '**Code source et licence.** L\'application est à code source fermé ; le dépôt de retours ne contient qu\'un README et un outil de suivi des problèmes.',
-          '**Analytique et trafic réseau.** L\'application est à code source fermé et PromptQuorum n\'a pas audité son trafic réseau : les flux de données décrits ci-dessus reflètent donc le récit du développeur et de la politique.',
-          '**Prérequis Android.** Le développeur indique Android 9 ou ultérieur, ce que le texte Google Play lu ne montre pas ; le minimum iOS est 16.4.',
-          '**Historique.** L\'application est sortie depuis environ sept mois, avec plus de 1 000 téléchargements sur Google Play et aucune note sur l\'App Store pour l\'instant ; les sources ne font état d\'aucun engagement de support.',
-          '**Pas adaptée à ceux qui ont besoin de très gros modèles.** Les modèles téléchargeables sont petits : les usages plus lourds relèvent d\'un ordinateur.',
+          '**Analytique et trafic réseau.** PromptQuorum n’a pas audité le trafic réseau : les flux de données décrits ci-dessus reflètent donc le récit du développeur et de la politique.',
+          '**Versions minimales.** PromptQuorum n’a pas vérifié sur un appareil les minimums annoncés.',
+          '**Antécédents.** L’application est disponible depuis moins de neuf mois, avec 5K+ téléchargements sur Google Play et une note sur l’App Store américain ; les sources ne mentionnent aucun engagement d’assistance.',
+          '**Pas pour qui a besoin de très grands modèles sur le téléphone.** Les modèles exécutés sur l’appareil sont petits ; les tâches lourdes dépassent ce qu’un téléphone seul peut faire.',
         ],
       },
       vsAlternatives: {
@@ -1296,18 +1291,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'Application': '[Off Grid](/fr/power-local-llm/off-grid-ai-review)',
-            'Plateformes': 'iOS, Android, Mac, Windows',
-            'Prix / licence': 'Freemium / MIT',
+            'Plateformes': 'iOS, Android, Mac, Windows, Linux',
+            'Prix / licence': 'Freemium / MIT / AGPL-3.0',
             'Différence clé': 'Suite d\'IA hors ligne open source sur téléphones et ordinateurs',
           },
           {
             'Application': '[Google AI Edge Gallery](/fr/power-local-llm/google-ai-edge-gallery-review)',
-            'Plateformes': 'iOS, Android',
+            'Plateformes': 'iOS, Android, Mac',
             'Prix / licence': 'Gratuite / Apache 2.0',
             'Différence clé': 'Application open source sur l\'appareil de l\'équipe Google AI Edge',
           },
         ],
-        note: 'Les détails des concurrents changent souvent ; vérifiez le prix, la licence et les plateformes actuels de chaque application sur sa propre fiche. Parmi ces quatre, MemoryAI est la seule application à code source fermé.',
+        note: 'Les détails des concurrents changent souvent ; vérifiez le prix, la licence et les plateformes actuels de chaque application sur sa propre fiche.',
       },
       faq: {
         id: 'faq',
@@ -1315,23 +1310,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Qui développe MemoryAI ?',
-            a: 'Alessandro Facchini, qui publie sous le nom Facchinits ; la politique de confidentialité désigne Facchinits comme responsable du traitement des données.',
-          },
-          {
-            q: 'Puis-je modifier ce dont l\'IA se souvient ?',
-            a: 'Oui. L\'Agent Memory est facultative, stockée sur l\'appareil avec vos propres mots, et chaque entrée peut être consultée, modifiée ou supprimée. Elle nécessite un modèle d\'embedding pour fonctionner.',
-          },
-          {
-            q: 'Puis-je utiliser mes propres modèles ?',
-            a: 'Oui. Vous pouvez importer des fichiers GGUF compatibles depuis Hugging Face et les exécuter avec le moteur llama.cpp ; le moteur LiteRT exécute Gemma et, selon le développeur, aussi Qwen 2.5 1.5B, DeepSeek R1 Distill 1.5B et Phi-4 Mini au format LiteRT.',
+            a: 'La politique de confidentialité désigne Facchinits, le nom commercial du développeur, comme responsable du traitement ; les sources ne nomment aucune autre société.',
           },
           {
             q: 'Fonctionne-t-elle sur Mac ?',
-            a: 'L\'App Store mentionne les Mac avec puce Apple M1 ou ultérieure, mais indique pour l\'application « Designed for iPhone. Not verified for macOS » ; il n\'existe pas de version distincte pour ordinateur.',
+            a: 'L’App Store mentionne les Mac sous macOS 13.3 ou ultérieur avec puce Apple M1 ou ultérieure, mais indique pour l’application « Designed for iPhone. Not verified for macOS » ; il n’existe pas de version distincte pour ordinateur.',
           },
           {
             q: 'Où signaler un problème ?',
-            a: 'Dans le [dépôt de retours](https://github.com/alessandrofacchini/memoryai-feedback/issues) public du développeur sur GitHub, ou à l\'adresse e-mail de support indiquée sur la fiche Google Play.',
+            a: 'Le tableau d’installation renvoie vers le suivi public des problèmes ; la fiche Google Play indique aussi une adresse e-mail d’assistance.',
           },
         ],
       },
@@ -1339,16 +1326,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Verdict',
         content:
-          'MemoryAI est une application de chat mobile gratuite et hors ligne qui conserve sur l\'appareil une mémoire modifiable de l\'utilisateur et propose le contrôle parental, avec des questions sur documents et images, la voix mains libres et deux moteurs d\'inférence. Elle est aussi mise à jour fréquemment, avec une version la veille de la date de consultation de cet avis. En contrepartie, elle est à code source fermé, récente, de portée limitée, restreinte à de petits modèles sur l\'appareil, et ses affirmations de confidentialité ne peuvent pas être vérifiées dans le code. Elle convient aux lecteurs qui veulent ces fonctions précises et acceptent une application jeune et fermée ; ceux qui souhaitent un code auditable peuvent comparer [Private Mind](/fr/power-local-llm/private-mind-review) ou [PocketPal AI](/fr/power-local-llm/pocketpal-ai-review).',
+          'MemoryAI offre beaucoup de fonctions pour une application mobile gratuite et elle est activement mise à jour, avec une version Google Play deux jours avant cette vérification. En face : elle est jeune, peu diffusée, limitée à de petits modèles sur le téléphone, et ses engagements de confidentialité ne peuvent pas être confirmés de façon indépendante. Elle convient à qui veut ces fonctions et accepte ce compromis ; qui veut un code auditable peut comparer [Private Mind](/fr/power-local-llm/private-mind-review) ou [PocketPal AI](/fr/power-local-llm/pocketpal-ai-review).',
       },
       sources: {
         id: 'sources',
         title: 'Sources',
         items: [
-          '[MemoryAI sur l\'App Store](https://apps.apple.com/us/app/memoryai-offline-private-ai/id6758719586) — prix, historique des versions, prérequis, libellé de confidentialité et description, consultés le 23 octobre 2026.',
-          '[MemoryAI sur Google Play](https://play.google.com/store/apps/details?id=com.ts.memoryai) — description, nombre de téléchargements, section Sécurité des données et date de dernière mise à jour, consultés le 23 octobre 2026.',
-          '[Site web de MemoryAI](https://alessandrofacchini.github.io/memoryai/) — la page produit du développeur, en anglais et en italien, sur l\'usage hors ligne, le mode enfant, les fonctions et les modèles pris en charge, consultée le 20 octobre 2026.',
-          '[Site web et politique de confidentialité de MemoryAI](https://alessandrofacchini.github.io/memoryai-privacy/) — traitement des données, usage du réseau, autorisations et services tiers, politique mise à jour pour la dernière fois le 20 octobre 2026.',
+          '[MemoryAI sur l’App Store](https://apps.apple.com/us/app/memoryai-offline-private-ai/id6758719586) — prix, historique des versions, prérequis, libellé de confidentialité et description.',
+          '[MemoryAI sur Google Play](https://play.google.com/store/apps/details?id=com.ts.memoryai) — description, notes de version, nombre de téléchargements, section Sécurité des données et date de mise à jour.',
+          '[Site de MemoryAI](https://alessandrofacchini.github.io/memoryai/) — la page produit du développeur sur l’usage hors ligne, le Kid Mode et les fonctions.',
+          '[Politique de confidentialité de MemoryAI](https://alessandrofacchini.github.io/memoryai-privacy/) — traitement des données, usage du réseau, autorisations et services tiers.',
+          '[Manuel d’utilisation de MemoryAI](https://alessandrofacchini.github.io/memoryai/guide/) et [page des modèles](https://alessandrofacchini.github.io/memoryai/models/) — la description par le développeur de l’installation, de la voix, du Kid Mode et du choix du modèle.',
           '[memoryai-feedback sur GitHub](https://github.com/alessandrofacchini/memoryai-feedback) — l\'outil public de suivi des problèmes du développeur.',
         ],
       },
@@ -1370,18 +1358,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-19',
-    dateModified: '2026-10-28',
-    next_refresh_due: '2027-04-19',
+    dateModified: '2026-12-18',
+    next_refresh_due: '2027-06-18',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/memoryai-review-hero-ja.webp',
     title: 'MemoryAIレビュー:iPhone・Android向けの無料オフラインAIチャット',
     seoTitle: 'MemoryAIレビュー:無料のオフラインAIチャットアプリ',
     intro:
-      'MemoryAIは、イタリアの個人開発者Alessandro Facchini(Facchinitsの名義で活動)が提供する、iPhone・Android向けのオフラインチャットアプリです。llama.cppとGoogleのLiteRTという2つのエンジンで、オープンウェイトの言語モデルを端末上で動かします。App Storeでの最初のリリースは2026年3月30日でした。本レビューは、2026年10月23日に確認したストアの掲載情報、ウェブサイト、プライバシーポリシーに基づいています。',
+      'MemoryAIは、イタリアの個人開発者Alessandro Facchini(屋号Facchinits)が手がけ、2026年3月30日にApp Storeで初公開されました。本レビューは、ストアの掲載情報、公式サイト、ユーザーマニュアル、プライバシーポリシーを2026年12月18日に確認した内容です。',
     metaDescription:
-      'MemoryAIレビュー:ドキュメントQ&A、編集可能なAgent Memory、音声、ペアレンタルコントロールを備えた無料のオフラインAIチャット。プライバシーと制約を解説します。',
+      'MemoryAIレビュー:iPhone・Android向けの無料オフラインAIチャット(非公開ソース)。編集できるメモリ、文書Q&A、任意のWeb検索に対応。プライバシーと制限も解説します。',
     twitterDescription:
-      'MemoryAIレビュー:ドキュメントQ&A、編集可能な端末内メモリ、ハンズフリー音声、ペアレンタルコントロールを備えた、iPhone・Android向けの無料・ソース非公開のオフラインAIチャットアプリ。ストアの掲載情報とプライバシーポリシーの内容を解説します。',
+      'Facchinits製MemoryAIを詳しく解説:情報源で確認できる機能、通信、ペアレンタルコントロール、制限。',
     audience:
       '言語モデルを端末上で動かす無料のチャットアプリを求めるiPhoneとAndroidのユーザーで、何がオフラインのままなのか、何が外部に送信されるのか、情報源が何を確認していないのかを知りたい方向け。',
     readTime: '8分で読める',
@@ -1400,19 +1388,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Gemma', 'Llama', 'Phi', 'Qwen', 'DeepSeek'],
     current_hardware_mentioned: ['iPhone', 'Android', 'Apple M1'],
     leadAnswerBlock:
-      '**MemoryAI(2026年10月25日時点でAndroidとiPhoneの両方でバージョン1.0.60)は、編集可能な端末内メモリとPINで保護されたキッズモードを組み合わせた、アカウント不要の無料チャットアプリです。** モデルはHugging Faceから一度ダウンロードすれば、その後はオフラインで動作します。チャットの内容を含まない利用イベントとクラッシュレポートは端末の外に送られるため、「トラッキングなし」という表記を当てにする前に、プライバシーの項を読んでください。',
+      '**MemoryAIは、アカウント不要で無料のiPhone・Android向けオフラインチャットアプリです。端末内の編集可能なメモリとPINで保護されたキッズモードを備えます。** モデルを一度取得すればネットなしで会話できますが、会話内容を含まない利用統計とクラッシュレポートは送信されます。',
     quickAnswerTop: {
       ja: {
         question: 'MemoryAIは本当にオフラインで動き、無料で使えますか?',
         answer:
-          '掲載情報によれば、中核機能についてはその通りです。モデルを一度ダウンロードしたあとは、チャット、ドキュメントへの質問、音声が端末上で動作し、広告もアプリ内課金もありません。プライバシーポリシーには、チャットの内容を含まない利用イベントとクラッシュレポートが外部に送信されることが書かれています。',
+          '掲載情報とマニュアルによれば、基本機能は該当します。チャットと文書への質問は端末そのもので実行され、広告もアプリ内課金もありません。Androidの音声入力はオンラインで処理される場合があります。',
         bullets: [
           '[Google Play](https://play.google.com/store/apps/details?id=com.ts.memoryai)と[App Store](https://apps.apple.com/us/app/memoryai-offline-private-ai/id6758719586)で無料。',
           'Gemma、Qwen、Llama、Phi、DeepSeekなどのGGUFおよびLiteRTモデルでチャットできる。',
-          '表示・編集・削除できるオプションのAgent Memory、ドキュメントや画像についての質問。',
-          'PIN、コンテンツフィルター、ロックされたモデルを備えたペアレンタルコントロール。',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1440,24 +1426,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'MemoryAIは、ソース非公開のiPhone・Androidアプリで、編集可能なAgent Memoryを端末上に保持し、ドキュメントへの質問、ハンズフリー音声、ペアレンタルコントロールを備えている。',
+            text: 'MemoryAIは、ハンズフリー音声モードも備えた、ソース非公開のモバイル向けチャットアプリです。',
           },
           {
             type: 'plain-terms',
-            text: 'アプリをインストールし、モデルを一度ダウンロードすれば、アカウントなしでチャットや会話、手元のPDFについての質問ができます。アプリが保持するオプションのメモリは端末上にあり、読むことも削除することもできます。',
+            text: '要するに、インストールしてモデルを1つダウンロードすれば、入力か音声で話しかけられます。',
           },
         ],
         items: [
-          '開発元:Facchinitsの名義で公開している個人開発者Alessandro Facchini。それ以外に背後の企業はなく、ソースコードも公開されていない。',
-          'メンテナンス:App Storeには2026年10月22日のリリース、Google Playには2026年10月25日の更新が表示されているため、更新停止の警告は当てはまらない。',
-          '利用実績:Google Playのダウンロード数は1K+で、App Storeにはまだ評価がないため、公開されている実績は少ない。',
-          'プラットフォーム:iPhone(iOS 16.4以降)とAndroid。App StoreにはApple M1以降のMacも表示されているが、「macOSでは未検証」と記されている。',
+          'メンテナンス:Google Playはバージョン1.0.89(2026年12月16日更新)、App Storeはバージョン1.0.66(2026年11月10日リリース)を掲載しているため、更新停止の警告は当てはまりません。',
+          '普及度:Google Playのダウンロード数は5K+、米国App Storeの評価は1件で、公開されている実績はまだ少ないアプリです。',
           '言語:アプリは英語、イタリア語、ドイツ語、フランス語、スペイン語、ポルトガル語で利用できる。',
         ],
         callouts: [
           {
             type: 'note',
-            text: '本レビューは、2026年10月23日に確認したApp StoreとGoogle Playの掲載情報、開発者のウェブサイトとプライバシーポリシー、公開されているフィードバック用リポジトリに基づいています。PromptQuorumはアプリのインストール、テスト、ベンチマークを行っていません。',
+            text: 'PromptQuorumはアプリのインストール、テスト、ベンチマークを行っていません。',
           },
         ],
       },
@@ -1465,40 +1449,43 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'what-is-memoryai',
         title: 'MemoryAIとは?',
         content: [
-          '**MemoryAIは、クラウドサービスを呼び出す代わりに、オープンウェイトの言語モデルをローカルで動かすモバイル向けチャットアプリです。** 掲載情報によれば、モデルは同梱されておらず、アプリ内のリストから選ぶか、Hugging Faceから互換性のある任意のGGUFファイルをインポートします。初回の実行にはダウンロードのためのネットワーク接続が必要です。推論エンジンは2種類で、GGUFモデル向けのllama.cppと、LiteRT形式のモデル向けのGoogleのLiteRT(MediaPipe)です。開発者によれば、LiteRTはGemmaに限られず、Qwen 2.5 1.5B、DeepSeek R1 Distill 1.5B、Phi-4 Miniも動作します。',
-          'App Storeの掲載タイトルは、米国・日本・韓国のストアでは「MemoryAI: Offline Private AI」、ドイツでは「MemoryAI: Private Offline-KI」、ブラジルでは「MemoryAI: a IA que lembra」です。Google Playのパッケージ名はcom.ts.memoryaiです。「Agent Memory」(エージェントメモリ)はこのアプリの機能であり、別個の製品ではありません。',
+          '**MemoryAIは、クラウドのAIサービスを呼び出さず、オープンウェイトの言語モデルを端末上で実行するモバイルチャットアプリです。** アプリ本体にモデルは含まれていません(プライバシーポリシーによれば、一部のAndroid端末ではGoogle Playがインストールと同時に最初のモデルを配信します)。端末のメモリに合わせて最初の1つが自動で選ばれ、別のモデルへの切り替えや、Hugging Faceの対応GGUFファイルの取り込みもできます。初回起動にはネット接続が必要です。推論エンジンは2つで、GGUFモデル用のllama.cppと、LiteRT形式のモデル用のGoogleのLiteRT(MediaPipe)があります。開発者によれば、LiteRTはGemma専用ではなく、Qwen 2.5 1.5B、DeepSeek R1 Distill 1.5B、Phi-4 Miniも動作します。',
+          'App Storeの名称は、米国・日本・韓国では「MemoryAI: Offline Private AI」、ドイツでは「MemoryAI: Private Offline-KI」、ブラジルとスペインでは「MemoryAI: Chat IA Offline」です。Google Playのパッケージ名はcom.ts.memoryaiです。「Agent Memory」はこのアプリの一機能で、別の製品ではありません。同じ名前の別の製品、たとえばApp StoreにあるABMR Holdingsの会議録音アプリ「MemoryAI」、Sizze Inc.の「Memory AI - Assistant & Chat」、GitHubにあるコーディング支援向けのMemoryAIサーバーとも異なります。',
         ],
       },
       getIt: {
         id: 'get-it',
         title: '入手方法',
         content: [
-          '**MemoryAIは2つのモバイルストアから入手します。デスクトップ版、ソースコード、サイドロード用ファイルは提供されていません。** 以下の2つのストアリンクは、開発者のサイトと掲載情報が使っているものです。',
+          '**MemoryAIは2つのモバイルストアから入手します。デスクトップ版やサイドロード用ファイルは提供されていません。** 以下の2つのストアリンクは、開発者のサイトと掲載情報が使っているものです。',
         ],
         columns: ['プラットフォーム', '入手先'],
         rows: [
           {
             'プラットフォーム': 'iPhone',
-            '入手先': '[App Store](https://apps.apple.com/us/app/memoryai-offline-private-ai/id6758719586)(iOS 16.4以降、198.7 MB)',
+            '入手先': '[App Store](https://apps.apple.com/us/app/memoryai-offline-private-ai/id6758719586)(iOS 16.4以降、200.4 MB)',
           },
           {
             'プラットフォーム': 'Android',
-            '入手先': '[Google Play](https://play.google.com/store/apps/details?id=com.ts.memoryai)',
+            '入手先': '[Google Play](https://play.google.com/store/apps/details?id=com.ts.memoryai)(開発者の公式サイトとマニュアルによればAndroid 9以降)',
           },
           {
             'プラットフォーム': 'ウェブサイト',
             '入手先': '[alessandrofacchini.github.io/memoryai](https://alessandrofacchini.github.io/memoryai/)',
           },
           {
+            'プラットフォーム': 'ユーザーマニュアル',
+            '入手先': '[MemoryAIのマニュアル](https://alessandrofacchini.github.io/memoryai/guide/)(Android版バージョン1.0.85の説明で、iPhoneとの違いも注記)',
+          },
+          {
             'プラットフォーム': 'プライバシーポリシー',
-            '入手先': '[memoryai-privacy](https://alessandrofacchini.github.io/memoryai-privacy/)(英語、イタリア語版へのリンクあり。最終更新2026年10月20日)',
+            '入手先': '[memoryai-privacy](https://alessandrofacchini.github.io/memoryai-privacy/)(英語・イタリア語、2026年12月4日更新)',
           },
           {
             'プラットフォーム': '不具合の報告',
-            '入手先': '[GitHub issues](https://github.com/alessandrofacchini/memoryai-feedback/issues)(フィードバック専用、ソースコードなし)',
+            '入手先': '[GitHub issues](https://github.com/alessandrofacchini/memoryai-feedback/issues)',
           },
         ],
-        note: '掲載されているバージョン:Androidは1.0.60(Google Playの掲載情報、2026年10月25日更新)、iOSは1.0.60(App Storeの掲載情報、2026年10月25日リリース)です。本レビューの本文は1.0.56を基に執筆し、Google Playの1.0.60のリリースノートで補足しています。開発者はAndroid 9以降が必要と述べていますが、確認できたGoogle Playの文面には最低Androidバージョンの記載はありません。',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -1509,19 +1496,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           {
             title: 'アプリをインストールする',
-            whyItMatters: 'App StoreまたはGoogle PlayからMemoryAIをダウンロードします。掲載情報によれば、アカウントは不要で、端末のRAMは4 GB以上が望ましいとされています。',
+            whyItMatters: 'App StoreまたはGoogle PlayからMemoryAIをダウンロードします。アカウントは不要です。Google Playの掲載情報では、端末のRAMは4 GB以上が望ましいとされています。',
           },
           {
             title: 'Wi-Fiでモデルをダウンロードする',
-            whyItMatters: '掲載情報によれば、モデルは各0.3〜4 GBです。2026年10月18日のアップデートでは、最初に提案されるモデルが、お使いの端末で問題なく動作する中で最も軽いものになり、画面を離れてもダウンロードが続くとされています。1.0.56のリリースノートでは、開始前にモデルのサイズとおおよその所要時間が表示され、ダウンロード中は残りの量が表示され、接続が切れた場合はアプリが自動的に再開するとされています。Google PlayとApp Storeの1.0.60のリリースノートでは、最初のモデルのダウンロードがWi-Fi接続時に自動で始まること(「スキップ」で一時停止)、モデルが端末に適合するかどうかでグループ分けされ、大きすぎるものは求めるまで非表示になること、ネットワークで中断したダウンロードが途中から再開することが追記されています。',
+            whyItMatters: 'マニュアルによれば、アプリは端末のメモリで最初のモデルを選びます。RAMが8.5 GBを超えるAndroid端末と6 GB以上のiPhoneはGemma 4 E2B(2.58 GB)、4.5〜8.5 GBのAndroidはQwen 2.5 1.5B(1.6 GB)、それ以下のAndroidはQwen3 0.6B(397 MB)、その他のiPhoneはQwen3.5 0.8B(765 MB)です。Wi-Fiではダウンロードが自動で始まり、中断しても再開します。Google Playの掲載情報はモデルを0.3〜4 GB、マニュアルは約6 GBまでとしています。',
           },
           {
             title: 'チャットまたは会話する',
-            whyItMatters: '入力するか、音声入力を使うか、連続音声モードをオンにします。このモードでは、アプリが聞き取り、回答し、その回答をタップなしで読み上げます。',
+            whyItMatters: '入力、音声入力、または連続音声モードを使います。マニュアルによれば、Androidの音声入力はAndroidの音声認識を使うためオンラインで処理される場合があり、Voice ModeにはRAM 6 GB以上で販売された端末が必要です。iPhoneでは端末上で認識されます。両ストアの説明文は音声入力を端末上の文字起こしとしていますが、マニュアルの説明のほうが慎重です。',
           },
           {
             title: 'ドキュメントや画像を追加する',
-            whyItMatters: 'PDF、TXT、Markdownファイルをインポートするか、写真を選んで、それらについて質問します。',
+            whyItMatters: 'PDFやテキストファイルを1つメッセージに添付するか、繰り返し質問するファイルを文書ストアに追加するか(埋め込みモデルが必要)、Visionラベルのあるモデルで写真を選びます。',
           },
           {
             title: '必要に応じてAgent Memoryをオンにする',
@@ -1533,44 +1520,49 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-features',
         title: '情報源で確認できる機能',
         content: [
-          '**以下の項目はすべて、App StoreとGoogle Playの説明文またはプライバシーポリシーに基づくものです。**',
+          '**以下の項目はすべて、ストアの説明文、開発者のマニュアル、またはプライバシーポリシーに基づきます。**',
         ],
         items: [
-          '**2つのエンジンとカスタムモデル。** モデルごとにllama.cppまたはGoogleのMediaPipe/LiteRTを選べます。Hugging Faceから互換性のある任意のGGUFファイルをインポートでき、制限付きモデル向けにHugging Faceトークンを保存でき、ダウンロードの一時停止と再開ができ、モデルごとにtemperature、top-k、top-p、最大トークン数を調整できます。',
+          '**モデルの調整。** 制限付きモデル向けにHugging Faceトークンを保存でき、ダウンロードの一時停止と再開ができ、モデルごとにtemperature、top-k、top-p、最大トークン数を調整できます。',
           '**Agent Memory。** オプションの機能です。AIはユーザーが伝えた内容をユーザー自身の言葉で端末上に保存し、各メモリを表示、編集、削除できます。1.0.52のリリースノートによれば、「メールを書いて」のような依頼はメモリとして保存されなくなりました。',
-          '**ドキュメントと画像。** PDF、TXT、Markdownファイルについての質問、ビジョンモデルによる画像分析(複数の画像を同時に)、Google ML Kitを通じた写真のテキスト認識に対応しています。',
-          '**音声。** 端末内の音声入力、読み上げ(text-to-speech)、連続のハンズフリーモードがあります。',
+          '**文書と画像。** PDF、TXT、Markdownファイルへの質問、ビジョンモデルによる画像解析(複数枚を同時に可能)、Google ML Kitによる写真の文字認識に対応します。マニュアルによれば、添付ファイルは先頭から最大12万文字まで読み込まれ、スキャンしたPDFやパスワード付きPDFは読めません。',
+          '**音声。** 音声入力、読み上げ、ハンズフリーの連続モードがあります。音声入力がどこで処理されるかは、はじめ方の手順に記載しています。',
           '**日常的なツール。** チャット検索、20種類のペルソナテンプレート、1秒あたりのトークン数で示す速度ベンチマーク、コンテキストウィンドウの表示、読み込んだモデルがGPUとCPUのどちらで動いているかを示す画面、AndroidではGoogle Drive、iPhoneではiCloudへのバックアップがあります。',
+          '**Web検索(任意、初期状態はオフ)。** Android向けに掲載されています。設定でオンにしてチャットの地球アイコンをタップすると、検索して出典付きで回答します。プライバシーポリシーによれば、メッセージの文言はYou.comに送られ、応答がない場合はWikipediaに送られます。',
+          '**ツールと操作。** Androidの掲載情報は、Qwen3.5モデルでの電卓と時計を挙げています。現行版のGoogle Playのリリースノートでは、タップで確認するカレンダー予定とアラームが追加されました(llama.cppエンジンとToolsラベル付きモデルが必要)。',
+          '**自分のパソコンの大きなモデル(Android)。** 自宅ネットワーク内のPCやMacでOllamaやLM Studioが提供するモデルを利用できます。マニュアルによれば、iPhone版にはこの機能がありません。',
         ],
-        note: '2つのストアの説明文はほぼ同じですが、同一ではありません。たとえばiOS版のテキストはiCloudバックアップに、Android版のテキストはGoogle Driveに触れています。最終的な判断基準は、インストールしたビルドです。',
+        note: '最後の3項目はGoogle Playの説明文にはありますがApp Storeの文面にはなく、Android版の掲載情報にはiPhone版にない機能がほかにも挙げられています。実際にインストールした版が最終的な基準です。',
       },
       kidMode: {
         id: 'kid-mode',
         title: 'キッズモード',
         content: [
-          '**このアプリには、お子さま向けのPIN保護モードがあり、ストアの説明文はこれを主要機能として紹介しています。** 以下の内容はすべてその説明文に基づくもので、PromptQuorumはこのモードの実際の有効性をテストしていません。',
+          '**子ども向けのPIN保護モードがあり、ストアの説明文では主要機能として紹介されています。** 以下は同じ情報源に基づきます。PromptQuorumはこのモードの堅牢性をテストしていません。',
         ],
         items: [
-          '**保護者用PIN。** 保護者がPINを設定し、モードとその設定を保護します。',
-          '**ロックされたモデル。** 使用中のモデルが固定されるため、お子さまはモデルの切り替えや設定の変更ができません。',
-          '**コンテンツフィルター。** 不適切な単語はモデルに届く前にブロックされ、安全プロンプトが年齢にふさわしい回答を導きます。',
+          '**保護者用PIN。** 保護者が4桁のPINを設定します。マニュアルは、忘れたPINは表示も再設定もできず、5回間違えると1分間待つ必要があると注意しています。',
+          '**モデルの固定。** 使用中のモデルは固定され、マニュアルによればモデルと設定のタブはPINがないと開けません。',
+          '**コンテンツフィルター。** 不適切な語を含む質問には、保護者や先生に相談するよう促す定型の返答が返り、安全用プロンプトが年齢に合った回答を促します。',
           '**インポート時の警告。** 未検証のインポートモデルをこのモードで実行する前に、アプリが警告を表示します。',
           '**保護者用ロック解除。** チャット画面から、モードを終了せずに設定とドキュメントを一時的に開けます。',
-          '**通知なし。** プライバシーポリシーによれば、キッズモードの間は通知がオフになり、モードをオフにすると保護者の選択に戻ります。同ポリシーは、このモードでも利用統計とクラッシュレポートが収集される場合があるとも述べています。',
+          '**通知なし。** プライバシーポリシーによれば、キッズモードの間は通知がオフになり、モードをオフにすると保護者の選択に戻ります。同ポリシーは、このモードでも分析とクラッシュ送信が続く場合があるとしています。',
+          '**機能の制限。** マニュアルと公式サイトによれば、ファイル、写真、マイク、Web検索は使えず、Agent Memoryはオフになり、学習系と実用系のアシスタントだけが表示されます。',
+          '**限界。** 開発者は、このモードは有害な内容を減らすものの完全には排除できないとしており、端末に既にあるチャットは一覧に残ります。Google Playの区分は「Teen」、App Storeは13歳以上です。',
         ],
       },
       privacy: {
         id: 'privacy',
         title: 'プライバシーとネットワーク利用',
         content: [
-          '**チャット、ドキュメント、メモリは既定で端末上にとどまり、開発者によれば、アプリにはAIサーバーがなく、チャットのテキストも送信しません。** Google PlayのData safetyセクションでは、第三者と共有されるデータはなく、アプリ情報とパフォーマンス、デバイスまたはその他のIDが収集される可能性があり、通信中は暗号化されると申告されています。App Storeのプライバシーラベルには、分析用として検索履歴、デバイスID、製品の操作が、アプリの機能用としてデバイスID、クラッシュとパフォーマンスのデータが挙げられており、いずれも「ユーザーに関連付けられない」とされています。',
-          '[プライバシーポリシー](https://alessandrofacchini.github.io/memoryai-privacy/)(2026年10月20日更新)は、端末の外に出るものとして、TelemetryDeckへの利用イベント、Sentryへのクラッシュレポート、Hugging Faceからのモデルのダウンロードを挙げています。OneSignalによるプッシュ通知は、アプリ内の「通知」の確認を承諾した場合にのみ開始され、設定でオフにすると端末は配信リストから外れます。広告キャンペーンの効果測定のために2つのイベント(オンボーディング完了、メッセージ送信)を記録していたGoogle Analytics for Firebaseは、1.0.55より前のAndroid版でのみ、かつ以前のアプリ内の確認を承諾した場合にのみ動作していました。バージョン1.0.55以降には含まれておらず、iOSでは使われていないとポリシーに記されています。ご自身のGoogle DriveまたはiCloudへのバックアップはオプションです。開発者によれば、利用イベントにはチャットの内容が含まれず(たとえば「モデルを読み込んだ」)、クラッシュレポートにもチャットやドキュメントの内容は含まれません。また、ローカルのデータはアプリによって暗号化されず、端末自体の保護に依存すること、会話がアプリの外に出るのはユーザーがエクスポートしたときだけであることも記されています。',
-          'ストアの説明文は「アプリ内課金なし」としており、開発者もPromptQuorumに対してアプリ内課金はないと確認しました。プライバシーポリシーにあった課金に関する以前の記述は古くなっていたため、修正されています。「トラッキングなし」という表記は、端末の外に何も出ないという意味ではありません。上記の分析機能とクラッシュレポートは引き続き該当します。',
+          '**チャット、文書、メモリは既定で端末に保存され、開発者によれば内容を受け取るサーバーはありません。** Google PlayのData safetyでは、第三者と共有するデータはなく、アプリ内の操作、アプリ情報とパフォーマンス、デバイスなどのIDを収集する可能性があり、通信は暗号化されると申告されています。App Storeのプライバシーラベルは、分析用に検索履歴・デバイスID・製品の操作を、機能用にデバイスID・クラッシュ、性能、その他の診断データを挙げ、いずれもユーザーに紐づかないとしています。',
+          '[プライバシーポリシー](https://alessandrofacchini.github.io/memoryai-privacy/)は、ネットワークを使うものとして次を挙げています。TelemetryDeckへの利用統計(アプリのランダムな識別子をハッシュ化して送信)、Sentryへのクラッシュレポート、Hugging Faceからのモデル取得(Androidの最初のモデルはGoogle Play経由の場合あり)、Google ML KitがGoogleに送る技術的な利用データ、更新確認です。有効にした場合のみ、Web検索、Google DriveまたはiCloudへのバックアップ、自分のパソコンのモデル(チャットと添付ファイルがそのパソコンに送られます)、通知が使われます。このほか、利用者が送る回答の報告(Sentry経由)、開発者サイトから読み込む小さな設定ファイル、Web検索で貼り付けたアドレスのページ取得も記載されています。通知はバージョン1.0.70以降はFirebase Cloud Messaging、iPhone版1.0.66を含む旧版はOneSignalを使い、OneSignalはそのランダム識別子と最後に読み込んだモデル名も受け取ります。Google Analytics for Firebaseは1.0.55より前のAndroid版で、同意した場合にのみ動作しました。ポリシーは、端末内のデータを既定ではアプリ側で暗号化せず、端末の暗号化や画面ロックなどの保護に依存するとも述べています。',
+          'ストアの説明文には「アプリ内課金なし」とあり、開発者もPromptQuorumにそう確認しています。App Storeの文面には「トラッキングなし」ともありますが、上の一覧のとおり、端末から何も出ないという意味ではありません。',
         ],
         callouts: [
           {
             type: 'note',
-            text: 'アプリはソース非公開のため、これらの主張をコードで確認することはできず、PromptQuorumはネットワーク通信の監査も行っていません。機密データを扱う方や、お子さまのためにペアレンタルコントロールを設定する方は、ご自身の端末で動作を確認してください。',
+            text: 'これらの主張をコードで確認することはできず、PromptQuorumはネットワーク通信の監査も行っていません。機密データを扱う方や、お子さまのためにペアレンタルコントロールを設定する方は、ご自身の端末で動作を確認してください。',
           },
         ],
       },
@@ -1578,7 +1570,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'from-the-maker',
         title: '開発者より',
         content: [
-          'MemoryAIの開発者であるAlessandro Facchini氏が、このレビューの草稿を確認し、以下のメモを送ってくれました。以下は開発者自身の言葉として提示するものであり、PromptQuorumによる独立した編集上の評価ではありません。同じメッセージにあった課金、データの流れ、エンジン、Androidのバージョンに関する訂正は、このレビューに反映済みです:',
+          'MemoryAIの開発者Alessandro Facchini氏は、2026年10月19日に本レビューの草稿を確認し、当時のアプリについて以下のコメントを寄せました。これは開発者自身の言葉であり、PromptQuorumの独立した編集上の評価ではありません。同じ連絡にあった課金、データの流れ、エンジン、Androidのバージョンに関する訂正は、本レビューに反映しました。',
           '「私がMemoryAIを作ったのは、自分の言葉をサーバーに渡さずにAIアシスタントを使いたい人のためです。モデルをダウンロードすれば、インターネット接続なしで応答し、会話は端末の中にとどまります。',
           'このアプリには2つの考え方があります。1つ目は、目に見えるメモリです。アプリは、あなたが伝えたことをあなた自身の言葉で記憶でき、そのメモリはいつでも開いて、修正したり削除したりできます。2つ目は家族での利用です。キッズモードは、モデルと設定を保護者用PINの内側にロックし、年齢にふさわしい返答を保ちます。',
           '無料で、アカウントも広告もなく、6言語に対応しています。私はイタリアで小さなチームとともに開発しており、2人のテスターが実際のAndroid端末とiPhoneで新しいビルドを試しています。次の予定は、端末上でモデルが使えるツール(現在テスト中)と、iPhoneでの、Androidではすでに実現している、より速い最初の応答です。」',
@@ -1589,10 +1581,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-use',
         title: '向いている人',
         items: [
-          '**クラウドアカウントなしで、自分のことを覚えていてくれるスマートフォンのアシスタントを求める人。** Agent Memoryは端末内に保存され、編集できます。',
-          '**お子さま向けのオフラインチャットを求める保護者。** ペアレンタルコントロールは含まれていますが、その強度は未検証です。',
-          '**自分のPDFや写真についてプライベートに質問したい人。** ドキュメントと画像への質問が含まれています。',
-          '**自分のモデルを持ち込みたいユーザー。** GGUFのインポートと2つのエンジンは、すでにお気に入りのモデルがある人に向いています。',
+          '**自分のことを覚えていてくれるスマートフォンのアシスタントを求める人。** 任意のメモリ機能を試してみてください。',
+          '**お子さま向けのオフラインチャットを求める保護者。** まず子ども向けモードの限界を確認してください。',
+          '**自分のPDFや写真についてプライベートに質問したい人。** 標準設定では処理は端末上で行われます。',
+          '**自分のモデルを持ち込みたいユーザー。** 手持ちのファイルを取り込めます。',
         ],
       },
       whoShouldNotUse: {
@@ -1601,10 +1593,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**実機での性能。** PromptQuorumはアプリを実行していないため、速度、バッテリー消費、回答の品質、ペアレンタルコントロールの実際の強度は評価していません。',
           '**ソースコードとライセンス。** アプリはソース非公開で、フィードバック用リポジトリにはREADMEとイシュートラッカーしかありません。',
-          '**分析機能と通信内容。** アプリはソース非公開で、PromptQuorumは通信を監査していません。上記のデータの流れは、開発者とポリシーの説明によるものです。',
-          '**Androidの要件。** 開発者はAndroid 9以降と述べていますが、確認できたGoogle Playのテキストには示されていません。iOSの最低バージョンは16.4です。',
-          '**実績。** アプリの公開からおよそ7か月で、Google Playのダウンロード数は1K+、App Storeにはまだ評価がなく、情報源にサポートの確約もありません。',
-          '**非常に大きなモデルが必要な人には向きません。** ダウンロードできるモデルは小型のものなので、より重い作業はコンピューターで行うのが適切です。',
+          '**分析機能と通信内容。** PromptQuorumは通信を監査していません。上記のデータの流れは、開発者とポリシーの説明によるものです。',
+          '**最低動作バージョン。** PromptQuorumは記載された最低要件を実機で確認していません。',
+          '**実績。** 公開から9か月未満で、Google Playのダウンロードは5K+、米国App Storeの評価は1件です。サポートの約束は情報源にありません。',
+          '**端末上で非常に大きなモデルが必要な人には向きません。** 端末で動くモデルは小型で、重い作業はスマートフォン単体の能力を超えます。',
         ],
       },
       vsAlternatives: {
@@ -1627,18 +1619,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'アプリ': '[Off Grid](/ja/power-local-llm/off-grid-ai-review)',
-            'プラットフォーム': 'iOS、Android、Mac、Windows',
-            '価格 / ライセンス': 'フリーミアム / MIT',
+            'プラットフォーム': 'iOS、Android、Mac、Windows、Linux',
+            '価格 / ライセンス': 'フリーミアム / MIT / AGPL-3.0',
             '主な違い': 'スマートフォンとデスクトップで使えるオープンソースのオフラインAIスイート',
           },
           {
             'アプリ': '[Google AI Edge Gallery](/ja/power-local-llm/google-ai-edge-gallery-review)',
-            'プラットフォーム': 'iOS、Android',
+            'プラットフォーム': 'iOS、Android、Mac',
             '価格 / ライセンス': '無料 / Apache 2.0',
             '主な違い': 'GoogleのAI Edgeチームによるオープンソースの端末内アプリ',
           },
         ],
-        note: '競合アプリの詳細は頻繁に変わります。現在の価格、ライセンス、対応プラットフォームは、各アプリの掲載ページで確認してください。この4つのうち、ソースが非公開なのはMemoryAIだけです。',
+        note: '競合アプリの詳細は頻繁に変わります。現在の価格、ライセンス、対応プラットフォームは、各アプリの掲載ページで確認してください。',
       },
       faq: {
         id: 'faq',
@@ -1646,23 +1638,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'MemoryAIは誰が作っていますか?',
-            a: 'Facchinitsの名前で公開しているAlessandro Facchiniです。プライバシーポリシーは、Facchinitsをデータ管理者として挙げています。',
-          },
-          {
-            q: 'AIが覚えている内容を編集できますか?',
-            a: 'はい。Agent Memoryはオプションで、ユーザー自身の言葉で端末上に保存され、各項目を表示、編集、削除できます。動作には埋め込みモデルが必要です。',
-          },
-          {
-            q: '自分のモデルを使えますか?',
-            a: 'はい。Hugging Faceから互換性のあるGGUFファイルをインポートして、llama.cppエンジンで実行できます。LiteRTエンジンはGemmaのほか、開発者によればLiteRT形式のQwen 2.5 1.5B、DeepSeek R1 Distill 1.5B、Phi-4 Miniも実行します。',
+            a: 'プライバシーポリシーは、開発者の屋号Facchinitsをデータ管理者としています。情報源にはほかの企業名はありません。',
           },
           {
             q: 'Macでも動きますか?',
-            a: 'App StoreにはApple M1以降のMacが表示されていますが、アプリには「iPhone向けに設計。macOSでは未検証」と記されており、独立したデスクトップ版はありません。',
+            a: 'App StoreにはmacOS 13.3以降かつApple M1以降のMacが表示されていますが、アプリには「iPhone向けに設計。macOSでは未検証」と記されており、独立したデスクトップ版はありません。',
           },
           {
             q: '問題はどこに報告すればよいですか?',
-            a: 'GitHubにある開発者の公開[フィードバック用リポジトリ](https://github.com/alessandrofacchini/memoryai-feedback/issues)か、Google Playの掲載情報にあるサポート用メールアドレスに報告してください。',
+            a: '入手方法の表に公開イシュートラッカーへのリンクがあり、Google Playの掲載情報にはサポート用メールアドレスも記載されています。',
           },
         ],
       },
@@ -1670,16 +1654,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '結論',
         content:
-          'MemoryAIは、ユーザーに関する編集可能なメモリを端末上に保持し、ペアレンタルコントロールを提供する無料のオフラインモバイルチャットアプリで、ドキュメントと画像への質問、ハンズフリー音声、2つの推論エンジンも備えています。更新も頻繁で、本レビューの確認日の前日にもリリースがありました。その一方で、ソースは非公開で、公開から間もなく、利用規模は小さく、端末上の小型モデルに限られ、プライバシーに関する主張をコードで確認することはできません。これらの機能を求め、新しくソース非公開のアプリを受け入れられる方に向いています。検証可能なコードを求める方は、[Private Mind](/ja/power-local-llm/private-mind-review)や[PocketPal AI](/ja/power-local-llm/pocketpal-ai-review)と比較してみてください。',
+          'MemoryAIは無料のスマートフォンアプリとしては機能が豊富で、更新も活発です。この確認の2日前にGoogle Playで更新がありました。一方で、新しく、利用者は少なく、端末上では小型モデルに限られ、プライバシーの主張を第三者が確認することはできません。これらの機能を求め、その点を受け入れられる方に向いています。監査できるコードを重視するなら[Private Mind](/ja/power-local-llm/private-mind-review)や[PocketPal AI](/ja/power-local-llm/pocketpal-ai-review)と比較してください。',
       },
       sources: {
         id: 'sources',
         title: '出典',
         items: [
-          '[App StoreのMemoryAI](https://apps.apple.com/us/app/memoryai-offline-private-ai/id6758719586) — 価格、バージョン履歴、要件、プライバシーラベル、説明文。2026年10月23日に確認。',
-          '[Google PlayのMemoryAI](https://play.google.com/store/apps/details?id=com.ts.memoryai) — 説明文、ダウンロード数、Data safetyセクション、最終更新日。2026年10月23日に確認。',
-          '[MemoryAIのウェブサイト](https://alessandrofacchini.github.io/memoryai/) — 開発者による英語・イタリア語の製品ページ。オフライン利用、キッズモード、機能、対応モデルについて。2026年10月20日確認。',
-          '[MemoryAIのウェブサイトとプライバシーポリシー](https://alessandrofacchini.github.io/memoryai-privacy/) — データの扱い、ネットワーク利用、権限、第三者サービス。ポリシーの最終更新は2026年10月20日。',
+          '[App StoreのMemoryAI](https://apps.apple.com/us/app/memoryai-offline-private-ai/id6758719586) — 価格、バージョン履歴、要件、プライバシーラベル、説明文。',
+          '[Google PlayのMemoryAI](https://play.google.com/store/apps/details?id=com.ts.memoryai) — 説明文、リリースノート、ダウンロード数、Data safety、更新日。',
+          '[MemoryAI公式サイト](https://alessandrofacchini.github.io/memoryai/) — オフライン利用、キッズモード、機能に関する開発者の製品ページ。',
+          '[MemoryAIのプライバシーポリシー](https://alessandrofacchini.github.io/memoryai-privacy/) — データの扱い、通信、権限、第三者サービス。',
+          '[MemoryAIユーザーマニュアル](https://alessandrofacchini.github.io/memoryai/guide/)と[モデルページ](https://alessandrofacchini.github.io/memoryai/models/) — 設定、音声、キッズモード、モデル選択に関する開発者の説明。',
           '[GitHubのmemoryai-feedback](https://github.com/alessandrofacchini/memoryai-feedback) — 開発者の公開イシュートラッカー。',
         ],
       },
@@ -1701,18 +1686,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-19',
-    dateModified: '2026-10-28',
-    next_refresh_due: '2027-04-19',
+    dateModified: '2026-12-18',
+    next_refresh_due: '2027-06-18',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/memoryai-review-hero-pt.webp',
     title: 'MemoryAI: Análise do App Gratuito de Chat de IA Offline para iPhone e Android',
     seoTitle: 'Análise do MemoryAI: App Grátis de Chat de IA Offline',
     intro:
-      'O MemoryAI é um app de chat offline para iPhone e Android de Alessandro Facchini (que atua como Facchinits), desenvolvedor independente na Itália. Ele roda modelos de linguagem de peso aberto no celular por dois motores, o llama.cpp e o LiteRT do Google, e foi lançado na App Store em 30 de março de 2026. Esta análise reflete as fichas das lojas, o site e a política de privacidade, consultados em 23 de outubro de 2026.',
+      'O MemoryAI é criado por Alessandro Facchini (nome comercial Facchinits), um desenvolvedor independente na Itália, e foi lançado na App Store em 30 de março de 2026. Esta análise reflete as fichas nas lojas, o site, o manual do usuário e a política de privacidade, consultados em 18 de dezembro de 2026.',
     metaDescription:
-      'Análise do MemoryAI: chat de IA offline, grátis e de código fechado para iPhone e Android, com perguntas sobre documentos, memória editável e voz.',
+      'Análise do MemoryAI: chat de IA offline, grátis e de código fechado para iPhone e Android, com memória editável, documentos e busca na web. Privacidade.',
     twitterDescription:
-      'Análise do MemoryAI: app de chat de IA offline, gratuito e de código fechado, para iPhone e Android, com perguntas sobre documentos, memória editável no dispositivo, voz com as mãos livres e controles parentais. O que dizem as fichas e a política de privacidade.',
+      'O MemoryAI, da Facchinits, em detalhe: recursos confirmados pelas fontes, uso de rede, controle parental e limites.',
     audience:
       'Usuários de iPhone e Android que querem um app de chat gratuito que rode modelos de linguagem no dispositivo e que precisam saber o que fica offline, o que é enviado para fora e o que as fontes não confirmam.',
     readTime: '8 min de leitura',
@@ -1731,19 +1716,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Gemma', 'Llama', 'Phi', 'Qwen', 'DeepSeek'],
     current_hardware_mentioned: ['iPhone', 'Android', 'Apple M1'],
     leadAnswerBlock:
-      '**O MemoryAI (versão 1.0.60 no Android e no iPhone em 25 de outubro de 2026) combina uma memória editável no dispositivo com um Modo Criança protegido por PIN em um app de chat gratuito que não exige conta.** Os modelos são baixados uma vez do Hugging Face e depois rodam offline. Eventos de uso e relatórios de falhas, sem o conteúdo das conversas, saem sim do celular, então leia a seção de privacidade antes de confiar na frase "sem rastreamento".',
+      '**O MemoryAI é um app de chat offline gratuito e sem conta para iPhone e Android, com memória editável no dispositivo e Modo Criança protegido por PIN.** Depois de baixar um modelo, conversa sem internet; estatísticas de uso e relatórios de falhas, sem conteúdo das conversas, ainda saem do celular.',
     quickAnswerTop: {
       pt: {
         question: 'O MemoryAI é mesmo offline e gratuito?',
         answer:
-          'Segundo as fichas, sim para os recursos principais: depois de um download único do modelo, o chat, as perguntas sobre documentos e a voz rodam no celular, sem anúncios e sem compras no app. A política de privacidade acrescenta que eventos de uso e relatórios de falhas, sem o conteúdo das conversas, são enviados para fora.',
+          'Segundo as fichas e o manual, sim no essencial: o chat e as perguntas sobre documentos rodam no próprio celular, sem anúncios nem compras integradas. O ditado no Android pode funcionar online.',
         bullets: [
           'Gratuito no [Google Play](https://play.google.com/store/apps/details?id=com.ts.memoryai) e na [App Store](https://apps.apple.com/us/app/memoryai-offline-private-ai/id6758719586).',
           'Chat com modelos GGUF e LiteRT como Gemma, Qwen, Llama, Phi e DeepSeek.',
-          'Agent Memory opcional que você pode ver, editar e apagar, além de perguntas sobre documentos e imagens.',
-          'Controles parentais com PIN, filtro de conteúdo e modelo bloqueado.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1771,24 +1754,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'O MemoryAI é um app de código fechado para iPhone e Android que mantém no dispositivo uma Agent Memory editável e acrescenta perguntas sobre documentos, voz com as mãos livres e controles parentais.',
+            text: 'O MemoryAI é um app de chat para celular, de código fechado, que também oferece um modo de voz com as mãos livres.',
           },
           {
             type: 'plain-terms',
-            text: 'Você instala o app, baixa um modelo uma vez e depois conversa, fala ou faz perguntas sobre seus próprios PDFs sem conta; a memória opcional que ele guarda sobre você fica no celular, onde você pode lê-la e apagá-la.',
+            text: 'Em resumo: você instala, baixa um modelo e digita ou fala.',
           },
         ],
         items: [
-          'Desenvolvedor: Alessandro Facchini, um único desenvolvedor que publica como Facchinits, sem empresa por trás além disso e sem código-fonte público.',
-          'Manutenção: a App Store mostra uma versão em 22 de outubro de 2026 e o Google Play uma atualização em 25 de outubro de 2026, então não se aplica aviso de projeto abandonado.',
-          'Alcance: o Google Play mostra mais de 1 mil downloads e a App Store ainda não mostra avaliações, então o app tem pouco histórico público.',
-          'Plataformas: iPhone (iOS 16.4 ou posterior) e Android; a App Store também lista Macs com Apple M1 ou posterior, marcados como "não verificado para macOS".',
+          'Manutenção: o Google Play mostra a versão 1.0.89, atualizada em 16 de dezembro de 2026, e a App Store a versão 1.0.66, lançada em 10 de novembro de 2026, então não se aplica aviso de projeto abandonado.',
+          'Alcance: o Google Play mostra 5K+ downloads e a App Store dos EUA uma avaliação, então o app tem pouco histórico público.',
           'Idiomas: o app está disponível em inglês, italiano, alemão, francês, espanhol e português.',
         ],
         callouts: [
           {
             type: 'note',
-            text: 'Esta análise se baseia nas fichas da App Store e do Google Play, no site e na política de privacidade do desenvolvedor e no repositório público de feedback, consultados em 23 de outubro de 2026. A PromptQuorum não instalou, não testou nem fez benchmarks do app.',
+            text: 'A PromptQuorum não instalou, testou nem mediu o app.',
           },
         ],
       },
@@ -1796,40 +1777,43 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'what-is-memoryai',
         title: 'O que é o MemoryAI?',
         content: [
-          '**O MemoryAI é um app de chat para celular que roda modelos de linguagem de peso aberto localmente, em vez de chamar um serviço na nuvem.** Segundo as fichas, nenhum modelo vem incluído: você escolhe um na lista do app ou importa qualquer arquivo GGUF compatível do Hugging Face, e a primeira execução precisa de conexão com a rede para baixá-lo. São oferecidos dois motores de inferência, o llama.cpp para modelos GGUF e o LiteRT (MediaPipe) do Google para modelos no formato LiteRT. Segundo o desenvolvedor, o LiteRT não se limita ao Gemma: ele também roda Qwen 2.5 1.5B, DeepSeek R1 Distill 1.5B e Phi-4 Mini.',
-          'A ficha da App Store tem o título "MemoryAI: Offline Private AI" nas lojas dos EUA, do Japão e da Coreia, "MemoryAI: Private Offline-KI" na Alemanha e "MemoryAI: a IA que lembra" no Brasil; o pacote do Google Play é com.ts.memoryai. A "Agent Memory" é um recurso deste app, não um produto separado.',
+          '**O MemoryAI é um app de chat para celular que executa modelos de linguagem de pesos abertos no próprio aparelho em vez de chamar um serviço de IA na nuvem.** O arquivo do app não traz nenhum modelo (segundo a política de privacidade, em alguns celulares Android o Google Play entrega o primeiro junto com a instalação): ele escolhe um primeiro conforme a memória do celular, e você pode trocar ou importar um arquivo GGUF compatível do Hugging Face. A primeira execução precisa de conexão. Há dois motores de inferência, llama.cpp para modelos GGUF e LiteRT (MediaPipe) do Google para modelos no formato LiteRT. O desenvolvedor diz que o LiteRT não se limita ao Gemma: também roda Qwen 2.5 1.5B, DeepSeek R1 Distill 1.5B e Phi-4 Mini.',
+          'A ficha na App Store se chama "MemoryAI: Offline Private AI" nas lojas dos EUA, Japão e Coreia, "MemoryAI: Private Offline-KI" na Alemanha e "MemoryAI: Chat IA Offline" no Brasil e na Espanha; o pacote no Google Play é com.ts.memoryai. O "Agent Memory" é um recurso deste app, não um produto separado. Também não é nenhum dos outros produtos que usam o nome, como o gravador de reuniões "MemoryAI" da ABMR Holdings na App Store, o "Memory AI - Assistant & Chat" da Sizze Inc. ou o servidor MemoryAI para assistentes de programação no GitHub.',
         ],
       },
       getIt: {
         id: 'get-it',
         title: 'Como obter',
         content: [
-          '**O MemoryAI é instalado pelas duas lojas de apps para celular; não há versão para computador, código-fonte nem arquivo para instalação manual.** Os dois links das lojas abaixo são os que o site e as fichas do desenvolvedor usam.',
+          '**O MemoryAI é instalado pelas duas lojas de apps para celular; não há versão para computador nem arquivo para instalação manual.** Os dois links das lojas abaixo são os que o site e as fichas do desenvolvedor usam.',
         ],
         columns: ['Plataforma', 'Onde obter'],
         rows: [
           {
             'Plataforma': 'iPhone',
-            'Onde obter': '[App Store](https://apps.apple.com/us/app/memoryai-offline-private-ai/id6758719586) (iOS 16.4 ou posterior, 198.7 MB)',
+            'Onde obter': '[App Store](https://apps.apple.com/us/app/memoryai-offline-private-ai/id6758719586) (iOS 16.4 ou posterior, 200,4 MB)',
           },
           {
             'Plataforma': 'Android',
-            'Onde obter': '[Google Play](https://play.google.com/store/apps/details?id=com.ts.memoryai)',
+            'Onde obter': '[Google Play](https://play.google.com/store/apps/details?id=com.ts.memoryai) (Android 9 ou posterior, segundo o site e o manual do desenvolvedor)',
           },
           {
             'Plataforma': 'Site',
             'Onde obter': '[alessandrofacchini.github.io/memoryai](https://alessandrofacchini.github.io/memoryai/)',
           },
           {
+            'Plataforma': 'Manual do usuário',
+            'Onde obter': '[Manual do MemoryAI](https://alessandrofacchini.github.io/memoryai/guide/) (descreve o app Android, versão 1.0.85, com notas sobre as diferenças no iPhone)',
+          },
+          {
             'Plataforma': 'Política de privacidade',
-            'Onde obter': '[memoryai-privacy](https://alessandrofacchini.github.io/memoryai-privacy/) (inglês, com link para a versão italiana; atualizada em 20 de outubro de 2026)',
+            'Onde obter': '[memoryai-privacy](https://alessandrofacchini.github.io/memoryai-privacy/) (inglês e italiano; atualizada em 4 de dezembro de 2026)',
           },
           {
             'Plataforma': 'Relatos de bugs',
-            'Onde obter': '[GitHub issues](https://github.com/alessandrofacchini/memoryai-feedback/issues) (só feedback, sem código-fonte)',
+            'Onde obter': '[GitHub issues](https://github.com/alessandrofacchini/memoryai-feedback/issues)',
           },
         ],
-        note: 'Versões listadas: 1.0.60 no Android (ficha do Google Play, atualizada em 25 de outubro de 2026) e 1.0.60 no iOS (ficha da App Store, lançada em 25 de outubro de 2026). O texto da análise foi escrito sobre a 1.0.56 e complementado com as notas da 1.0.60 do Google Play. O desenvolvedor afirma que o Android 9 ou superior é necessário; o texto do Google Play consultado não mostra versão mínima do Android.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -1840,19 +1824,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           {
             title: 'Instalar o app',
-            whyItMatters: 'Baixe o MemoryAI na App Store ou no Google Play; segundo as fichas, não é necessário conta e o celular deve ter 4 GB de RAM ou mais.',
+            whyItMatters: 'Baixe o MemoryAI na App Store ou no Google Play; não é necessário conta; segundo o Google Play, o celular deve ter 4 GB de RAM ou mais.',
           },
           {
             title: 'Baixar um modelo no Wi-Fi',
-            whyItMatters: 'Segundo as fichas, os modelos têm de 0.3 a 4 GB cada. A atualização de 18 de outubro de 2026 diz que o primeiro modelo sugerido agora é o mais leve que roda bem no seu celular e que o download continua se você sair da tela. As notas da 1.0.56 acrescentam que o app mostra o tamanho de um modelo e o tempo aproximado de download antes de você começar, mostra quanto falta durante o download e o retoma sozinho se a conexão cair. As notas da 1.0.60 no Google Play e na App Store acrescentam que o download do primeiro modelo agora começa sozinho no Wi-Fi (Pular o pausa), que os modelos são agrupados pelo que cabe no seu aparelho, com os grandes demais ocultos até você pedir, e que downloads interrompidos pela rede continuam de onde pararam',
+            whyItMatters: 'Segundo o manual, o app escolhe conforme a memória do celular: Gemma 4 E2B (2,58 GB) em Androids que informam mais de 8,5 GB de RAM e em iPhones com 6 GB ou mais; Qwen 2.5 1.5B (1,6 GB) em Androids entre 4,5 e 8,5 GB; Qwen3 0.6B (397 MB) em Androids menores; e Qwen3.5 0.8B (765 MB) nos demais iPhones. No Wi-Fi o download começa sozinho e é retomado após interrupções. O Google Play cita modelos de 0,3 a 4 GB; o manual, até cerca de 6 GB.',
           },
           {
             title: 'Conversar ou falar',
-            whyItMatters: 'Digite, dite ou ative o modo de voz contínuo, no qual o app escuta, responde e lê a resposta em voz alta sem toques.',
+            whyItMatters: 'Digite, dite ou ligue o modo de voz contínuo. Segundo o manual, no Android o ditado usa o reconhecimento de voz do Android, que pode funcionar online, e o Voice Mode exige um celular vendido com pelo menos 6 GB de RAM; no iPhone o ditado é reconhecido no aparelho. Os textos das duas lojas descrevem a entrada de voz como transcrição no aparelho; o manual é mais cauteloso.',
           },
           {
             title: 'Adicionar documentos ou imagens',
-            whyItMatters: 'Importe arquivos PDF, TXT ou Markdown, ou escolha fotos, e faça perguntas sobre eles.',
+            whyItMatters: 'Anexe um PDF ou arquivo de texto a uma mensagem, adicione arquivos ao repositório de documentos para perguntas repetidas (precisa de um modelo de embeddings) ou escolha fotos com um modelo com o selo Vision.',
           },
           {
             title: 'Ativar a Agent Memory, se quiser',
@@ -1864,44 +1848,49 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-features',
         title: 'Recursos confirmados pelas fontes',
         content: [
-          '**Todos os itens abaixo vêm das descrições da App Store e do Google Play ou da política de privacidade.**',
+          '**Cada item abaixo vem das descrições das lojas, do manual do desenvolvedor ou da política de privacidade.**',
         ],
         items: [
-          '**Dois motores e modelos personalizados.** Escolha o llama.cpp ou o MediaPipe/LiteRT do Google para cada modelo, importe qualquer arquivo GGUF compatível do Hugging Face, salve um token do Hugging Face para modelos com acesso restrito, pause e retome downloads e ajuste temperatura, top-k, top-p e o máximo de tokens por modelo.',
+          '**Controles de modelo.** Salve um token do Hugging Face para modelos com acesso restrito, pause e retome downloads e ajuste temperatura, top-k, top-p e o máximo de tokens por modelo.',
           '**Agent Memory.** Opcional; a IA guarda no dispositivo, em suas próprias palavras, o que você conta a ela, e você pode ver, editar ou apagar cada memória. As notas da versão 1.0.52 dizem que pedidos como "escreva um e-mail" deixaram de ser salvos como memórias.',
-          '**Documentos e imagens.** Perguntas sobre arquivos PDF, TXT e Markdown, análise de imagens com modelos de visão (várias imagens ao mesmo tempo) e reconhecimento de texto em fotos pelo Google ML Kit.',
-          '**Voz.** Entrada de voz no dispositivo, conversão de texto em fala e um modo contínuo com as mãos livres.',
+          '**Documentos e imagens.** Perguntas sobre arquivos PDF, TXT e Markdown, análise de imagens com modelos de visão (várias de uma vez) e reconhecimento de texto em fotos pelo Google ML Kit. Segundo o manual, um arquivo anexado é lido até os primeiros 120.000 caracteres, e PDFs digitalizados ou protegidos por senha não podem ser lidos.',
+          '**Voz.** Entrada de voz, leitura em voz alta e um modo contínuo com as mãos livres; onde o ditado é processado está indicado nos passos iniciais.',
           '**Ferramentas do dia a dia.** Busca nas conversas, 20 modelos de persona, um benchmark de velocidade em tokens por segundo, a exibição da janela de contexto, uma tela que mostra se o modelo carregado roda na GPU ou na CPU e backup no Google Drive no Android ou no iCloud no iPhone.',
+          '**Busca na web (opcional, desativada por padrão).** Listada para Android: ligue nas configurações e toque no globo em uma conversa, e o app pesquisa e responde com fontes. A política de privacidade diz que as palavras da sua mensagem vão para o You.com, ou para a Wikipédia quando ele não responde.',
+          '**Ferramentas e ações.** A ficha do Android cita calculadora e relógio nos modelos Qwen3.5. As notas do Google Play da versão atual acrescentam eventos de calendário e alarmes que você confirma com um toque (motor llama.cpp e um modelo com o selo Tools).',
+          '**Um modelo maior no seu computador (Android).** O app pode usar modelos servidos pelo Ollama ou LM Studio em um PC ou Mac da sua própria rede; o manual diz que o app de iPhone não tem isso.',
         ],
-        note: 'As duas descrições das lojas são quase idênticas, mas não iguais; por exemplo, o texto do iOS menciona o backup no iCloud e o do Android, o Google Drive. A versão instalada é a palavra final.',
+        note: 'Os três últimos itens aparecem no texto do Google Play e não no da App Store, e a ficha do Android cita outros recursos que faltam na do iPhone. A versão instalada é a palavra final.',
       },
       kidMode: {
         id: 'kid-mode',
         title: 'Modo Criança',
         content: [
-          '**O app oferece um modo protegido por PIN para crianças, que as descrições das lojas apresentam como um recurso de destaque.** Tudo o que segue vem dessas descrições; a PromptQuorum não testou o quão bem o modo se sustenta.',
+          '**O app oferece um modo para crianças protegido por PIN que as descrições apresentam como destaque.** Os pontos abaixo vêm das mesmas fontes; a PromptQuorum não testou a robustez do modo.',
         ],
         items: [
-          '**PIN dos pais.** Um dos pais define um PIN que protege o modo e suas configurações.',
-          '**Modelo bloqueado.** O modelo ativo fica fixo, então a criança não pode trocar de modelo nem alterar as configurações.',
-          '**Filtro de conteúdo.** Palavras inadequadas são bloqueadas antes de chegarem ao modelo, e um prompt de segurança orienta respostas adequadas à idade.',
+          '**PIN dos pais.** Um dos pais define um PIN de quatro dígitos. O manual avisa que o app não consegue mostrar nem redefinir um PIN esquecido e que, após cinco tentativas erradas, é preciso esperar um minuto.',
+          '**Modelo bloqueado.** O modelo ativo fica fixo e, segundo o manual, as abas de modelos e configurações só abrem com o PIN.',
+          '**Filtro de conteúdo.** Uma pergunta com palavras inseguras recebe uma resposta fixa que encaminha a criança aos pais ou a um professor, e um prompt de segurança orienta respostas adequadas à idade.',
           '**Avisos de importação.** O app avisa antes de um modelo importado não verificado poder rodar neste modo.',
           '**Desbloqueio dos pais.** As configurações e os documentos podem ser abertos temporariamente a partir da tela de chat sem encerrar o modo.',
-          '**Sem notificações.** Segundo a política de privacidade, as notificações ficam desativadas enquanto o Modo Criança está ativo, e desligar o modo restaura a escolha dos responsáveis. A política acrescenta que estatísticas de uso e relatórios de falhas ainda podem ser coletados nesse modo.',
+          '**Sem notificações.** Segundo a política de privacidade, as notificações ficam desativadas enquanto o Modo Criança está ativo, e desligar o modo restaura a escolha dos responsáveis. A política acrescenta que a medição de uso e o envio de erros podem continuar nesse modo.',
+          '**Recursos reduzidos.** Segundo o manual e o site, arquivos, fotos, microfone e busca na web não são oferecidos, o Agent Memory fica desligado e só aparecem assistentes de aprendizado e utilidades.',
+          '**Limites.** O desenvolvedor diz que o modo reduz conteúdo inseguro, mas não o elimina, e as conversas já existentes continuam na lista. O Google Play classifica o app como "Teen" e a App Store para maiores de 13 anos.',
         ],
       },
       privacy: {
         id: 'privacy',
         title: 'Privacidade e uso da rede',
         content: [
-          '**Conversas, documentos e memórias ficam no dispositivo por padrão, e o desenvolvedor diz que o app não tem servidores de IA e não envia o texto das conversas.** A seção Segurança dos dados do Google Play declara que nenhum dado é compartilhado com terceiros, com possível coleta de informações do app e de desempenho e de IDs do dispositivo ou outros, criptografados em trânsito. O rótulo de privacidade da App Store lista histórico de pesquisa, ID do dispositivo e interação com o produto para análises, e ID do dispositivo e dados de falhas e desempenho para o funcionamento do app, todos marcados como não vinculados a você.',
-          'A [política de privacidade](https://alessandrofacchini.github.io/memoryai-privacy/), atualizada em 20 de outubro de 2026, nomeia o que sai do celular: eventos de uso para o TelemetryDeck, relatórios de falhas para o Sentry e downloads de modelos do Hugging Face. As notificações push via OneSignal só começam se você aceitar o aviso "Notificações" do app, e desativá-las em Configurações cancela o registro do dispositivo. O Google Analytics para Firebase, que registrava dois eventos (onboarding concluído e mensagem enviada) para medir campanhas de anúncios, só rodava em versões do Android anteriores à 1.0.55 e apenas se o aviso anterior do app tivesse sido aceito; a versão 1.0.55 e as posteriores não o incluem, e, segundo a política, ele não é usado no iOS. O backup no seu próprio Google Drive ou iCloud é opcional. O desenvolvedor acrescenta que os eventos de uso não trazem conteúdo das conversas (por exemplo, "um modelo foi carregado") e que os relatórios de falhas não trazem conteúdo de conversas nem de documentos. Ela também diz que os dados locais não são criptografados pelo app e dependem da proteção do próprio dispositivo, e que as conversas só saem do app quando você as exporta.',
-          'As descrições das lojas dizem "sem compras no app", e o desenvolvedor confirmou à PromptQuorum que o app não tem nenhuma; um parágrafo antigo sobre compras na política de privacidade estava desatualizado e foi corrigido. A frase "sem rastreamento" não significa que nada sai do celular: as análises de uso e os relatórios de falhas descritos acima continuam valendo.',
+          '**Conversas, documentos e memórias ficam armazenados no dispositivo por padrão, e o desenvolvedor diz que não tem servidores que recebam o seu conteúdo.** A seção Segurança dos dados do Google Play declara que nenhum dado é compartilhado com terceiros, com possível coleta de atividade no app, informações e desempenho do app e IDs do dispositivo ou outros, criptografados em trânsito. O rótulo de privacidade da App Store lista histórico de pesquisa, ID do dispositivo e interação com o produto para análise, e ID do dispositivo, dados de falhas, de desempenho e outros dados de diagnóstico para o funcionamento, tudo marcado como não vinculado a você.',
+          'A [política de privacidade](https://alessandrofacchini.github.io/memoryai-privacy/) lista o que usa a rede: estatísticas de uso para a TelemetryDeck (ligadas a um identificador aleatório do app, enviado como hash), relatórios de falhas para a Sentry, downloads de modelos do Hugging Face ou, para o primeiro modelo no Android, do Google Play, dados técnicos de uso que o Google ML Kit envia ao Google e verificações de atualização. Só se você ativar: busca na web, backup no Google Drive ou iCloud, um modelo no seu próprio computador (a conversa e os arquivos vão para ele) e notificações. Ela também cita a denúncia de uma resposta que você envia (via Sentry), pequenos arquivos de configuração lidos do site do desenvolvedor e, na busca na web, o acesso a uma página cujo endereço você cola. As notificações usam o Firebase Cloud Messaging a partir da versão 1.0.70; versões anteriores, incluindo a 1.0.66 do iPhone, usam o OneSignal, que também recebe esse identificador aleatório e o nome do último modelo carregado. O Google Analytics for Firebase rodou apenas em versões Android anteriores à 1.0.55, com consentimento. A política informa ainda que o app não criptografa os dados locais por padrão e depende da proteção do próprio aparelho, como a criptografia e o bloqueio de tela.',
+          'As descrições das lojas dizem "sem compras no app", e o desenvolvedor confirmou à PromptQuorum que não há nenhuma. O texto da App Store também diz "sem rastreamento"; isso não significa que nada saia do celular, como mostra a lista acima.',
         ],
         callouts: [
           {
             type: 'note',
-            text: 'O app é de código fechado, então nenhuma dessas afirmações pode ser conferida no código, e a PromptQuorum não auditou o tráfego de rede. Quem lida com dados confidenciais, ou configura os controles parentais para uma criança, deve verificar o comportamento no próprio aparelho.',
+            text: 'Nenhuma dessas afirmações pode ser conferida no código, e a PromptQuorum não auditou o tráfego de rede. Quem lida com dados confidenciais, ou configura os controles parentais para uma criança, deve verificar o comportamento no próprio aparelho.',
           },
         ],
       },
@@ -1909,7 +1898,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'from-the-maker',
         title: 'A palavra do desenvolvedor',
         content: [
-          'Alessandro Facchini, desenvolvedor do MemoryAI, revisou o rascunho desta análise e enviou a nota abaixo. Ela é apresentada como as palavras do próprio desenvolvedor, não como uma avaliação editorial independente da PromptQuorum. As correções da mesma mensagem sobre compras, fluxos de dados, motores e versão do Android foram aplicadas nesta análise:',
+          'Alessandro Facchini, o desenvolvedor do MemoryAI, revisou o rascunho desta análise em 19 de outubro de 2026 e enviou a nota abaixo, que descreve o app naquele momento. Ela é apresentada como palavras do próprio desenvolvedor, não como avaliação editorial independente da PromptQuorum. As correções da mesma mensagem sobre compras, fluxos de dados, motores e versão do Android foram aplicadas a esta análise:',
           '"Criei o MemoryAI para quem quer um assistente de IA sem entregar suas palavras a um servidor. Depois que um modelo é baixado, ele responde sem conexão com a internet, e a conversa fica no celular.',
           'Duas ideias o moldam. A primeira é uma memória que você pode ver: o app pode lembrar o que você conta, com as suas próprias palavras, e você pode abrir essa memória, corrigi-la ou apagá-la a qualquer momento. A segunda é o uso em família: o Modo Criança trava o modelo e as configurações atrás de um PIN dos responsáveis e mantém as respostas adequadas à idade.',
           'É gratuito, sem conta e sem anúncios, e fala seis idiomas. Eu o desenvolvo na Itália com uma equipe pequena, e dois testadores experimentam as novas versões em celulares Android e iPhones reais. O que vem a seguir: ferramentas que o modelo pode usar no celular, agora em teste, e, no iPhone, a primeira resposta mais rápida que os usuários de Android já têm."',
@@ -1920,10 +1909,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-use',
         title: 'Para quem é indicado',
         items: [
-          '**Pessoas que querem um assistente no celular que se lembre delas sem uma conta na nuvem.** A Agent Memory é guardada localmente e é editável.',
-          '**Pais que querem um chat offline para crianças.** Os controles parentais estão incluídos, com a ressalva de que sua força não foi verificada.',
-          '**Pessoas que querem fazer perguntas sobre seus próprios PDFs e fotos com privacidade.** Perguntas sobre documentos e imagens estão incluídas.',
-          '**Usuários que gostam de trazer os próprios modelos.** A importação de GGUF e os dois motores servem a quem já tem um modelo favorito.',
+          '**Pessoas que querem um assistente no celular que se lembre delas.** A memória opcional é o recurso a experimentar.',
+          '**Pais que querem um chat offline para crianças.** Leia antes os limites do modo infantil.',
+          '**Pessoas que querem fazer perguntas sobre seus próprios PDFs e fotos com privacidade.** Por padrão, o processamento acontece no aparelho.',
+          '**Usuários que gostam de trazer os próprios modelos.** É possível importar arquivos próprios.',
         ],
       },
       whoShouldNotUse: {
@@ -1932,10 +1921,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Desempenho na prática.** A PromptQuorum não executou o app, então velocidade, consumo de bateria, qualidade das respostas e a força real dos controles parentais não foram avaliados.',
           '**Código-fonte e licença.** O app é de código fechado; o repositório de feedback contém apenas um README e um rastreador de problemas.',
-          '**Análises de uso e tráfego de rede.** O app é de código fechado e a PromptQuorum não auditou o tráfego de rede dele; os fluxos de dados descritos acima são, portanto, o relato do desenvolvedor e da política.',
-          '**Requisitos do Android.** O desenvolvedor informa Android 9 ou superior, o que o texto lido do Google Play não mostra; o mínimo no iOS é 16.4.',
-          '**Histórico.** O app está disponível há cerca de sete meses, com mais de 1 mil downloads no Google Play e sem avaliações na App Store ainda; as fontes não indicam nenhum compromisso de suporte.',
-          '**Não é para quem precisa de modelos muito grandes.** Os modelos para download são pequenos, então trabalhos mais pesados cabem melhor em um computador.',
+          '**Análises de uso e tráfego de rede.** A PromptQuorum não auditou o tráfego de rede; os fluxos de dados descritos acima são, portanto, o relato do desenvolvedor e da política.',
+          '**Versões mínimas.** A PromptQuorum não verificou em um aparelho os mínimos informados.',
+          '**Histórico.** O app está disponível há menos de nove meses, com 5K+ downloads no Google Play e uma avaliação na App Store dos EUA; as fontes não trazem compromisso de suporte.',
+          '**Não é para quem precisa de modelos muito grandes no celular.** Os modelos que rodam no aparelho são pequenos; tarefas pesadas vão além do que um celular sozinho consegue.',
         ],
       },
       vsAlternatives: {
@@ -1958,18 +1947,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'App': '[Off Grid](/pt/power-local-llm/off-grid-ai-review)',
-            'Plataformas': 'iOS, Android, Mac, Windows',
-            'Preço / licença': 'Freemium / MIT',
+            'Plataformas': 'iOS, Android, Mac, Windows, Linux',
+            'Preço / licença': 'Freemium / MIT / AGPL-3.0',
             'Diferença principal': 'Suíte de IA offline de código aberto para celulares e computadores',
           },
           {
             'App': '[Google AI Edge Gallery](/pt/power-local-llm/google-ai-edge-gallery-review)',
-            'Plataformas': 'iOS, Android',
+            'Plataformas': 'iOS, Android, Mac',
             'Preço / licença': 'Grátis / Apache 2.0',
             'Diferença principal': 'App de código aberto no dispositivo da equipe de AI Edge do Google',
           },
         ],
-        note: 'Os detalhes dos concorrentes mudam com frequência; confirme o preço, a licença e as plataformas atuais de cada app na ficha dele. Entre esses quatro, o MemoryAI é o único app de código fechado.',
+        note: 'Os detalhes dos concorrentes mudam com frequência; confirme o preço, a licença e as plataformas atuais de cada app na ficha dele.',
       },
       faq: {
         id: 'faq',
@@ -1977,23 +1966,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Quem faz o MemoryAI?',
-            a: 'Alessandro Facchini, que publica com o nome Facchinits; a política de privacidade nomeia a Facchinits como controladora dos dados.',
-          },
-          {
-            q: 'Posso editar o que a IA lembra?',
-            a: 'Sim. A Agent Memory é opcional, fica guardada no dispositivo em suas próprias palavras, e cada entrada pode ser vista, editada ou apagada. Ela precisa de um modelo de embedding para funcionar.',
-          },
-          {
-            q: 'Posso usar meus próprios modelos?',
-            a: 'Sim. Você pode importar arquivos GGUF compatíveis do Hugging Face e rodá-los no motor llama.cpp; o motor LiteRT roda o Gemma e, segundo o desenvolvedor, também Qwen 2.5 1.5B, DeepSeek R1 Distill 1.5B e Phi-4 Mini em formato LiteRT.',
+            a: 'A política de privacidade indica a Facchinits, o nome comercial do desenvolvedor, como controladora dos dados; as fontes não citam outra empresa.',
           },
           {
             q: 'Funciona em um Mac?',
-            a: 'A App Store lista Macs com Apple M1 ou posterior, mas marca o app como "Designed for iPhone. Not verified for macOS" ("Projetado para iPhone. Não verificado para macOS"), e não há versão separada para computador.',
+            a: 'A App Store lista Macs com macOS 13.3 ou posterior e Apple M1 ou posterior, mas marca o app como "Designed for iPhone. Not verified for macOS" ("Projetado para iPhone. Não verificado para macOS"), e não há versão separada para computador.',
           },
           {
             q: 'Onde relato um problema?',
-            a: 'No [repositório de feedback](https://github.com/alessandrofacchini/memoryai-feedback/issues) público do desenvolvedor no GitHub, ou pelo e-mail de suporte que consta na ficha do Google Play.',
+            a: 'A tabela de download traz o link do rastreador público de problemas; a ficha do Google Play informa também um e-mail de suporte.',
           },
         ],
       },
@@ -2001,16 +1982,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Veredito',
         content:
-          'O MemoryAI é um app de chat móvel offline e gratuito que mantém no dispositivo uma memória editável do usuário e oferece controles parentais, além de perguntas sobre documentos e imagens, voz com as mãos livres e dois motores de inferência. Ele também é atualizado com frequência, com uma versão no dia anterior à consulta desta análise. Em contrapartida, é de código fechado, recente, de alcance pequeno, limitado a modelos pequenos no dispositivo, e suas afirmações de privacidade não podem ser conferidas no código. Serve a quem quer esses recursos específicos e aceita um app jovem e fechado; quem quer código auditável pode comparar o [Private Mind](/pt/power-local-llm/private-mind-review) ou o [PocketPal AI](/pt/power-local-llm/pocketpal-ai-review).',
+          'O MemoryAI oferece muitos recursos para um app gratuito de celular e é atualizado ativamente, com uma versão no Google Play dois dias antes desta consulta. Em contrapartida, é jovem, de alcance pequeno, limitado a modelos pequenos no próprio aparelho, e suas promessas de privacidade não podem ser confirmadas de forma independente. Serve a quem quer esses recursos e aceita essa troca; quem quer código auditável pode comparar o [Private Mind](/pt/power-local-llm/private-mind-review) ou o [PocketPal AI](/pt/power-local-llm/pocketpal-ai-review).',
       },
       sources: {
         id: 'sources',
         title: 'Fontes',
         items: [
-          '[MemoryAI na App Store](https://apps.apple.com/us/app/memoryai-offline-private-ai/id6758719586) — preço, histórico de versões, requisitos, rótulo de privacidade e descrição, consultados em 23 de outubro de 2026.',
-          '[MemoryAI no Google Play](https://play.google.com/store/apps/details?id=com.ts.memoryai) — descrição, número de downloads, seção Segurança dos dados e data da última atualização, consultados em 23 de outubro de 2026.',
-          '[Site do MemoryAI](https://alessandrofacchini.github.io/memoryai/) — a página do produto do desenvolvedor, em inglês e italiano, sobre uso offline, modo infantil, recursos e modelos compatíveis, consultada em 20 de outubro de 2026.',
-          '[Site e política de privacidade do MemoryAI](https://alessandrofacchini.github.io/memoryai-privacy/) — tratamento de dados, uso da rede, permissões e serviços de terceiros, política atualizada em 20 de outubro de 2026.',
+          '[MemoryAI na App Store](https://apps.apple.com/us/app/memoryai-offline-private-ai/id6758719586) — preço, histórico de versões, requisitos, rótulo de privacidade e descrição.',
+          '[MemoryAI no Google Play](https://play.google.com/store/apps/details?id=com.ts.memoryai) — descrição, notas de versão, número de downloads, seção Segurança dos dados e data de atualização.',
+          '[Site do MemoryAI](https://alessandrofacchini.github.io/memoryai/) — a página do produto sobre uso offline, Modo Criança e recursos.',
+          '[Política de privacidade do MemoryAI](https://alessandrofacchini.github.io/memoryai-privacy/) — tratamento de dados, uso de rede, permissões e serviços de terceiros.',
+          '[Manual do usuário do MemoryAI](https://alessandrofacchini.github.io/memoryai/guide/) e [página de modelos](https://alessandrofacchini.github.io/memoryai/models/) — a descrição do desenvolvedor sobre instalação, voz, Modo Criança e escolha do modelo.',
           '[memoryai-feedback no GitHub](https://github.com/alessandrofacchini/memoryai-feedback) — o rastreador público de problemas do desenvolvedor.',
         ],
       },
@@ -2032,18 +2014,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-19',
-    dateModified: '2026-10-28',
-    next_refresh_due: '2027-04-19',
+    dateModified: '2026-12-18',
+    next_refresh_due: '2027-06-18',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/memoryai-review-hero-ar.webp',
     title: 'مراجعة MemoryAI: تطبيق دردشة ذكاء اصطناعي مجاني دون اتصال لـ iPhone وأندرويد',
     seoTitle: 'مراجعة MemoryAI: دردشة ذكاء اصطناعي مجانية دون اتصال',
     intro:
-      'MemoryAI تطبيق دردشة يعمل دون اتصال لأجهزة iPhone وأندرويد من أليساندرو فاكيني (باسم Facchinits)، وهو مطوّر مستقل في إيطاليا. يشغّل نماذج لغوية مفتوحة الأوزان على الهاتف عبر محرّكين هما llama.cpp و LiteRT من Google، وصدر أول إصدار منه على App Store في 30 مارس 2026. تعكس هذه المراجعة صفحتي المتجر والموقع وسياسة الخصوصية كما جرى التحقق منها في 23 أكتوبر 2026.',
+      'MemoryAI من تطوير Alessandro Facchini (الاسم التجاري Facchinits)، وهو مطوّر مستقل في إيطاليا، وصدر لأول مرة على App Store في 30 مارس 2026. تعكس هذه المراجعة صفحات المتاجر والموقع ودليل المستخدم وسياسة الخصوصية كما جرى التحقق منها في 18 ديسمبر 2026.',
     metaDescription:
-      'مراجعة MemoryAI: تطبيق دردشة مجاني ومغلق المصدر دون اتصال لـ iPhone وأندرويد مع أسئلة على المستندات وذاكرة قابلة للتعديل وصوت. الخصوصية والقيود.',
+      'مراجعة MemoryAI: دردشة ذكاء اصطناعي مجانية ومغلقة المصدر دون اتصال لـ iPhone وأندرويد، بذاكرة قابلة للتعديل وأسئلة المستندات وبحث ويب اختياري.',
     twitterDescription:
-      'مراجعة MemoryAI: تطبيق دردشة مجاني ومغلق المصدر دون اتصال لـ iPhone وأندرويد مع أسئلة على المستندات وذاكرة قابلة للتعديل على الجهاز ووضع صوتي دون لمس ورقابة أبوية. ما تقوله صفحتا المتجر وسياسة الخصوصية.',
+      'نظرة على MemoryAI من Facchinits: الميزات التي تؤكدها المصادر، واستخدام الشبكة، والرقابة الأبوية، والقيود.',
     audience:
       'مستخدمو iPhone وأندرويد الذين يريدون تطبيق دردشة مجانياً يشغّل النماذج اللغوية على الجهاز، ويحتاجون إلى معرفة ما يبقى دون اتصال، وما الذي يرسله إلى الخارج، وما الذي لا تؤكده المصادر.',
     readTime: '8 دقائق للقراءة',
@@ -2062,19 +2044,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Gemma', 'Llama', 'Phi', 'Qwen', 'DeepSeek'],
     current_hardware_mentioned: ['iPhone', 'Android', 'Apple M1'],
     leadAnswerBlock:
-      '**MemoryAI (الإصدار 1.0.60 على أندرويد وiPhone اعتباراً من 25 أكتوبر 2026) يجمع بين ذاكرة قابلة للتعديل على الجهاز ووضع للأطفال محمي برقم PIN في تطبيق دردشة مجاني لا يتطلب حساباً.** تُنزَّل النماذج مرة واحدة من Hugging Face ثم تعمل دون اتصال. لكن أحداث الاستخدام وتقارير الأعطال، دون محتوى المحادثات، تغادر الهاتف فعلاً، لذا اقرأ قسم الخصوصية قبل الاعتماد على عبارة «بلا تتبّع».',
+      '**MemoryAI تطبيق دردشة مجاني دون اتصال على iPhone وأندرويد، لا يتطلب حساباً، ويوفّر ذاكرة قابلة للتعديل على الجهاز ووضع أطفال محمياً برقم PIN.** بعد تنزيل نموذج يعمل دون إنترنت؛ لكن إحصاءات الاستخدام وتقارير الأعطال الخالية من محتوى المحادثات تغادر الهاتف.',
     quickAnswerTop: {
       ar: {
         question: 'هل يعمل MemoryAI فعلاً دون اتصال وبلا أي تكلفة؟',
         answer:
-          'بحسب صفحتيه، نعم بالنسبة للميزات الأساسية: فبعد تنزيل النموذج مرة واحدة تعمل الدردشة والأسئلة عن المستندات والصوت على الهاتف، ودون إعلانات أو مشتريات داخل التطبيق. وتضيف سياسة الخصوصية أن أحداث استخدام وتقارير أعطال، دون محتوى المحادثات، تُرسل إلى الخارج.',
+          'بحسب صفحتَي المتجرين والدليل، نعم في الأساسيات: تعمل الدردشة وأسئلة المستندات على الهاتف نفسه، بلا إعلانات ولا مشتريات داخل التطبيق. قد يعمل الإملاء على أندرويد عبر الإنترنت.',
         bullets: [
           'مجاني على [Google Play](https://play.google.com/store/apps/details?id=com.ts.memoryai) و[App Store](https://apps.apple.com/us/app/memoryai-offline-private-ai/id6758719586).',
           'دردشة مع نماذج GGUF و LiteRT مثل Gemma و Qwen و Llama و Phi و DeepSeek.',
-          'ميزة Agent Memory اختيارية يمكنك عرضها وتعديلها وحذفها، إضافة إلى أسئلة عن المستندات والصور.',
-          'رقابة أبوية برقم PIN ومرشّح محتوى ونموذج مقفل.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -2102,24 +2082,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'MemoryAI تطبيق مغلق المصدر لأجهزة iPhone وأندرويد، يحتفظ بميزة Agent Memory (ذاكرة الوكيل) القابلة للتعديل على الجهاز ويضيف أسئلة عن المستندات، وصوتاً دون لمس، ورقابة أبوية.',
+            text: 'MemoryAI تطبيق دردشة للهاتف مغلق المصدر، يوفّر أيضاً وضعاً صوتياً دون لمس.',
           },
           {
             type: 'plain-terms',
-            text: 'تثبّته وتنزّل نموذجاً مرة واحدة، ثم تدردش أو تتحدث أو تسأل عن ملفات PDF الخاصة بك دون حساب؛ أما الذاكرة الاختيارية التي يحتفظ بها عنك فتبقى على الهاتف، حيث يمكنك قراءتها وحذفها.',
+            text: 'باختصار: تثبّته، وتنزّل نموذجاً واحداً، ثم تكتب إليه أو تكلّمه.',
           },
         ],
         items: [
-          'المطوّر: أليساندرو فاكيني، مطوّر واحد ينشر باسم Facchinits، دون شركة وراءه غير ذلك ودون كود مصدري عام.',
-          'الصيانة: يُظهر App Store إصداراً في 22 أكتوبر 2026، وتُظهر Google Play تحديثاً في 25 أكتوبر 2026، لذا لا ينطبق تحذير المشروع المتوقف.',
-          'الانتشار: تُظهر Google Play أكثر من ألف تنزيل، ولا تُظهر App Store أي تقييمات بعد، لذا فسجلّ التطبيق العام قليل.',
-          'المنصات: iPhone (iOS 16.4 أو أحدث) وأندرويد؛ كما تدرج App Store أجهزة Mac بمعالج Apple M1 أو أحدث، مع عبارة «غير مجرَّب على macOS».',
+          'الصيانة: تعرض Google Play الإصدار 1.0.89 المحدَّث في 16 ديسمبر 2026، ويعرض App Store الإصدار 1.0.66 الصادر في 10 نوفمبر 2026، لذا لا ينطبق تحذير المشروع المتوقف.',
+          'الانتشار: تعرض Google Play أكثر من 5K من عمليات التنزيل، ويعرض App Store الأمريكي تقييماً واحداً، فسجل التطبيق العام لا يزال محدوداً.',
           'اللغات: التطبيق متاح بالإنجليزية والإيطالية والألمانية والفرنسية والإسبانية والبرتغالية.',
         ],
         callouts: [
           {
             type: 'note',
-            text: 'تستند هذه المراجعة إلى صفحتي App Store و Google Play وإلى موقع المطوّر وسياسة الخصوصية والمستودع العام للملاحظات، جرى التحقق منها في 23 أكتوبر 2026. لم تثبّت PromptQuorum التطبيق ولم تختبره ولم تقِس أداءه.',
+            text: 'لم تثبّت PromptQuorum التطبيق ولم تختبره ولم تقِس أداءه.',
           },
         ],
       },
@@ -2127,40 +2105,43 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'what-is-memoryai',
         title: 'ما هو MemoryAI؟',
         content: [
-          '**MemoryAI تطبيق دردشة للهاتف يشغّل نماذج لغوية مفتوحة الأوزان محلياً بدلاً من الاتصال بخدمة سحابية.** وبحسب صفحتيه، لا يتضمن التطبيق أي نموذج: بل تختار واحداً من القائمة داخل التطبيق أو تستورد أي ملف GGUF متوافق من Hugging Face، ويحتاج التشغيل الأول إلى اتصال بالشبكة لتنزيله. ويتوفر محرّكا استدلال: llama.cpp لنماذج GGUF، و LiteRT (MediaPipe) من Google للنماذج بصيغة LiteRT. ويقول المطوّر إن LiteRT لا يقتصر على Gemma، فهو يشغّل أيضاً Qwen 2.5 1.5B وDeepSeek R1 Distill 1.5B وPhi-4 Mini.',
-          'يحمل التطبيق على App Store العنوان «MemoryAI: Offline Private AI» في المتاجر الأمريكي والياباني والكوري، و«MemoryAI: Private Offline-KI» في ألمانيا، و«MemoryAI: a IA que lembra» في البرازيل؛ وحزمته على Google Play هي com.ts.memoryai. أما Agent Memory فهي ميزة في هذا التطبيق وليست منتجاً منفصلاً.',
+          '**MemoryAI تطبيق دردشة للهاتف يشغّل نماذج لغوية مفتوحة الأوزان على الجهاز بدلاً من استدعاء خدمة ذكاء اصطناعي سحابية.** ملف التطبيق نفسه لا يحتوي على أي نموذج (تذكر سياسة الخصوصية أن Google Play يسلّم النموذج الأول مع التثبيت على بعض هواتف أندرويد): يختار نموذجاً أول يناسب ذاكرة الهاتف، ويمكنك التبديل أو استيراد ملف GGUF متوافق من Hugging Face. يحتاج التشغيل الأول إلى اتصال. وهناك محرّكا استدلال، llama.cpp لنماذج GGUF وLiteRT (MediaPipe) من Google للنماذج بصيغة LiteRT. ويقول المطوّر إن LiteRT لا يقتصر على Gemma، بل يشغّل أيضاً Qwen 2.5 1.5B وDeepSeek R1 Distill 1.5B وPhi-4 Mini.',
+          'عنوان صفحة App Store هو «MemoryAI: Offline Private AI» في متاجر الولايات المتحدة واليابان وكوريا، و«MemoryAI: Private Offline-KI» في ألمانيا، و«MemoryAI: Chat IA Offline» في البرازيل وإسبانيا؛ واسم الحزمة على Google Play هو com.ts.memoryai. أما «Agent Memory» فهي ميزة في هذا التطبيق وليست منتجاً منفصلاً. وهو أيضاً ليس أياً من المنتجات الأخرى التي تحمل الاسم نفسه، مثل مسجّل الاجتماعات «MemoryAI» من ABMR Holdings على App Store، وتطبيق «Memory AI - Assistant & Chat» من Sizze Inc.، وخادم MemoryAI لمساعدي البرمجة على GitHub.',
         ],
       },
       getIt: {
         id: 'get-it',
         title: 'كيف تحصل عليه',
         content: [
-          '**يُثبَّت MemoryAI من متجري الهواتف؛ ولا تتوفر نسخة لسطح المكتب ولا كود مصدري ولا ملف للتثبيت الجانبي.** الرابطان أدناه هما اللذان يستخدمهما موقع المطوّر وصفحتا المتجر.',
+          '**يُثبَّت MemoryAI من متجري الهواتف؛ ولا تتوفر نسخة لسطح المكتب ولا ملف للتثبيت الجانبي.** الرابطان أدناه هما اللذان يستخدمهما موقع المطوّر وصفحتا المتجر.',
         ],
         columns: ['المنصة', 'مكان الحصول عليه'],
         rows: [
           {
             'المنصة': 'iPhone',
-            'مكان الحصول عليه': '[App Store](https://apps.apple.com/us/app/memoryai-offline-private-ai/id6758719586) (iOS 16.4 أو أحدث، 198.7 MB)',
+            'مكان الحصول عليه': '[App Store](https://apps.apple.com/us/app/memoryai-offline-private-ai/id6758719586) (iOS 16.4 أو أحدث، 200.4 ميغابايت)',
           },
           {
             'المنصة': 'أندرويد',
-            'مكان الحصول عليه': '[Google Play](https://play.google.com/store/apps/details?id=com.ts.memoryai)',
+            'مكان الحصول عليه': '[Google Play](https://play.google.com/store/apps/details?id=com.ts.memoryai) (أندرويد 9 أو أحدث، بحسب موقع المطوّر ودليله)',
           },
           {
             'المنصة': 'الموقع',
             'مكان الحصول عليه': '[alessandrofacchini.github.io/memoryai](https://alessandrofacchini.github.io/memoryai/)',
           },
           {
+            'المنصة': 'دليل المستخدم',
+            'مكان الحصول عليه': '[دليل MemoryAI](https://alessandrofacchini.github.io/memoryai/guide/) (يصف تطبيق أندرويد، الإصدار 1.0.85، مع ملاحظات على اختلافات iPhone)',
+          },
+          {
             'المنصة': 'سياسة الخصوصية',
-            'مكان الحصول عليه': '[memoryai-privacy](https://alessandrofacchini.github.io/memoryai-privacy/) (إنجليزية/إيطالية؛ آخر تحديث 20 أكتوبر 2026)',
+            'مكان الحصول عليه': '[memoryai-privacy](https://alessandrofacchini.github.io/memoryai-privacy/) (بالإنجليزية والإيطالية؛ آخر تحديث 4 ديسمبر 2026)',
           },
           {
             'المنصة': 'الإبلاغ عن الأخطاء',
-            'مكان الحصول عليه': '[مشكلات GitHub](https://github.com/alessandrofacchini/memoryai-feedback/issues) (للملاحظات فقط)',
+            'مكان الحصول عليه': '[مشكلات GitHub](https://github.com/alessandrofacchini/memoryai-feedback/issues)',
           },
         ],
-        note: 'الإصدارات المدرجة: 1.0.60 على أندرويد (صفحة Google Play، حُدّثت في 25 أكتوبر 2026) و1.0.60 على iOS (صفحة App Store، صدر في 25 أكتوبر 2026). كُتب نص المراجعة على أساس 1.0.56 وأُضيفت إليه ملاحظات 1.0.60 من Google Play. ويقول المطوّر إن أندرويد 9 أو أحدث مطلوب؛ ولا يظهر في نص Google Play الذي جرت قراءته حد أدنى لإصدار أندرويد.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -2171,19 +2152,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           {
             title: 'ثبّت التطبيق',
-            whyItMatters: 'نزّل MemoryAI من App Store أو Google Play؛ وتقول صفحتا المتجر إنه لا يلزم حساب، وإن ذاكرة الهاتف ينبغي أن تكون 4 جيجابايت أو أكثر.',
+            whyItMatters: 'نزّل MemoryAI من App Store أو Google Play؛ لا يلزم حساب؛ وتذكر صفحة Google Play أن ذاكرة الهاتف ينبغي أن تكون 4 جيجابايت أو أكثر.',
           },
           {
             title: 'نزّل نموذجاً عبر Wi-Fi',
-            whyItMatters: 'يبلغ حجم كل نموذج من 0.3 إلى 4 جيجابايت بحسب صفحتي المتجر. ويذكر تحديث 18 أكتوبر 2026 أن أول نموذج مقترح صار الأخف بين ما يعمل جيداً على هاتفك، وأن تنزيله يستمر إذا غادرت الشاشة. وتضيف ملاحظات الإصدار 1.0.56 أن التطبيق يعرض حجم النموذج والمدة التقريبية للتنزيل قبل أن تبدأ، ويعرض ما تبقّى أثناء التنزيل، ويستأنف التنزيل من تلقاء نفسه إذا انقطع الاتصال. وتضيف ملاحظات الإصدار 1.0.60 في Google Play وApp Store أن تنزيل النموذج الأول يبدأ الآن من تلقاء نفسه عبر Wi-Fi (يوقفه «تخطّي»)، وأن النماذج تُجمَّع بحسب ما يناسب جهازك مع إخفاء الأكبر من اللازم حتى تطلبها، وأن التنزيلات التي تقطعها الشبكة تستكمل من حيث توقفت',
+            whyItMatters: 'بحسب الدليل، يختار التطبيق النموذج وفق ذاكرة الهاتف: Gemma 4 E2B (2.58 غيغابايت) على هواتف أندرويد التي تُبلغ بأكثر من 8.5 غيغابايت من الذاكرة وعلى أجهزة iPhone بسعة 6 غيغابايت أو أكثر؛ وQwen 2.5 1.5B (1.6 غيغابايت) على هواتف أندرويد بين 4.5 و8.5 غيغابايت؛ وQwen3 0.6B (397 ميغابايت) على الهواتف الأصغر؛ وQwen3.5 0.8B (765 ميغابايت) على بقية أجهزة iPhone. على Wi-Fi يبدأ التنزيل تلقائياً ويستأنف بعد الانقطاع. تذكر صفحة Google Play نماذج من 0.3 إلى 4 غيغابايت، ويذكر الدليل حتى نحو 6 غيغابايت.',
           },
           {
             title: 'دردش أو تحدّث',
-            whyItMatters: 'اكتب، أو أملِ، أو فعّل الوضع الصوتي المستمر الذي يستمع فيه التطبيق ويجيب ويقرأ الإجابة بصوت مسموع دون لمس.',
+            whyItMatters: 'اكتب أو أملِ أو فعّل وضع الصوت المستمر. بحسب الدليل، يستخدم الإملاء على أندرويد خدمة التعرف على الكلام في أندرويد التي قد تعمل عبر الإنترنت، ويحتاج Voice Mode إلى هاتف بيع بذاكرة 6 غيغابايت على الأقل؛ أما على iPhone فيجري التعرف على الإملاء على الهاتف. يصف نصّا المتجرين الإدخال الصوتي بأنه تفريغ على الجهاز؛ أما الدليل فأكثر تحفظاً.',
           },
           {
             title: 'أضف مستندات أو صوراً',
-            whyItMatters: 'استورد ملفات PDF أو TXT أو Markdown، أو اختر صوراً، واسأل عنها.',
+            whyItMatters: 'أرفق ملف PDF أو ملفاً نصياً برسالة، أو أضف ملفات إلى مخزن المستندات لأسئلة متكررة (يتطلب نموذج تضمين)، أو اختر صوراً مع نموذج يحمل علامة Vision.',
           },
           {
             title: 'فعّل Agent Memory عند الرغبة',
@@ -2195,44 +2176,49 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-features',
         title: 'الميزات التي تؤكدها المصادر',
         content: [
-          '**كل بند أدناه مأخوذ من وصفَي App Store و Google Play أو من سياسة الخصوصية.**',
+          '**كل بند أدناه مأخوذ من وصف المتجرين أو دليل المطوّر أو سياسة الخصوصية.**',
         ],
         items: [
-          '**محرّكان ونماذج مخصصة.** اختر llama.cpp أو MediaPipe/LiteRT من Google لكل نموذج، واستورد أي ملف GGUF متوافق من Hugging Face، واحفظ رمز Hugging Face للنماذج المقيّدة، وأوقف التنزيلات مؤقتاً واستأنفها، واضبط درجة الحرارة و top-k و top-p والحد الأقصى للرموز لكل نموذج.',
+          '**التحكم في النماذج.** احفظ رمز Hugging Face للنماذج المقيّدة، وأوقف التنزيلات مؤقتاً واستأنفها، واضبط درجة الحرارة و top-k و top-p والحد الأقصى للرموز لكل نموذج.',
           '**Agent Memory.** اختيارية؛ يخزّن الذكاء الاصطناعي ما تخبره به بكلماتك على الجهاز، ويمكنك عرض كل ذاكرة أو تعديلها أو حذفها. وتذكر ملاحظات الإصدار 1.0.52 أن طلبات مثل «اكتب بريداً إلكترونياً» لم تعد تُحفظ كذكريات.',
-          '**المستندات والصور.** أسئلة عن ملفات PDF و TXT و Markdown، وتحليل الصور بنماذج الرؤية (عدة صور في آن واحد)، والتعرّف على النص في الصور عبر Google ML Kit.',
-          '**الصوت.** إدخال صوتي على الجهاز، وتحويل النص إلى كلام، ووضع مستمر دون لمس.',
+          '**المستندات والصور.** أسئلة عن ملفات PDF وTXT وMarkdown، وتحليل الصور بنماذج الرؤية (عدة صور معاً)، والتعرف على النص في الصور عبر Google ML Kit. وبحسب الدليل يُقرأ من الملف المرفق أول 120,000 حرف كحد أقصى، ولا تُقرأ ملفات PDF الممسوحة ضوئياً أو المحمية بكلمة مرور.',
+          '**الصوت.** إدخال صوتي وقراءة الردود بصوت عالٍ ووضع مستمر دون لمس؛ ومكان معالجة الإملاء مذكور في خطوات البدء.',
           '**أدوات يومية.** بحث في المحادثات، و20 قالب شخصية، واختبار سرعة بالرموز في الثانية، وعرض لنافذة السياق، وشاشة تبيّن إن كان النموذج المحمّل يعمل على GPU أو CPU، ونسخ احتياطي إلى Google Drive على أندرويد أو iCloud على iPhone.',
+          '**بحث الويب (اختياري ومتوقف افتراضياً).** مذكور لأندرويد: فعّله في الإعدادات ثم المس رمز الكرة الأرضية في المحادثة، فيبحث التطبيق ويجيب مع المصادر. وتقول سياسة الخصوصية إن كلمات رسالتك تُرسل إلى You.com، أو إلى Wikipedia عندما لا يستجيب.',
+          '**الأدوات والإجراءات.** تذكر صفحة أندرويد آلة حاسبة وساعة مع نماذج Qwen3.5. وتضيف ملاحظات Google Play للإصدار الحالي أحداث التقويم والمنبهات التي تؤكدها بلمسة (محرك llama.cpp ونموذج يحمل علامة Tools).',
+          '**نموذج أكبر على حاسوبك (أندرويد).** يمكن للتطبيق استخدام نماذج يقدّمها Ollama أو LM Studio على حاسوب PC أو Mac في شبكتك؛ ويقول الدليل إن تطبيق iPhone لا يملك هذه الميزة.',
         ],
-        note: 'وصفا المتجر متقاربان لكنهما غير متطابقين؛ فمثلاً يذكر نص iOS النسخ الاحتياطي إلى iCloud ويذكر نص أندرويد Google Drive. والنسخة المثبّتة هي المرجع الأخير.',
+        note: 'العناصر الثلاثة الأخيرة واردة في نص Google Play لا في نص App Store، كما تذكر صفحة أندرويد ميزات أخرى تغيب عن صفحة iPhone. والنسخة المثبتة هي المرجع النهائي.',
       },
       kidMode: {
         id: 'kid-mode',
         title: 'وضع الأطفال',
         content: [
-          '**يقدّم التطبيق ميزة محمية برقم PIN مخصصة للأطفال، وتعرضها أوصاف المتجر ميزة رئيسية.** كل ما يلي مصدره هذه الأوصاف؛ ولم تختبر PromptQuorum مدى صمود هذا الوضع.',
+          '**يقدّم التطبيق وضعاً للأطفال محمياً برقم PIN، ويعرضه وصف المتجرين بوصفه ميزة بارزة.** النقاط التالية مأخوذة من المصادر نفسها؛ ولم تختبر PromptQuorum مدى صمود هذا الوضع.',
         ],
         items: [
-          '**رقم PIN للوالدين.** يضبط أحد الوالدين رقم PIN يحمي هذه الميزة وإعداداتها.',
-          '**نموذج مقفل.** النموذج النشط ثابت، فلا يستطيع الطفل تبديل النماذج أو تغيير الإعدادات.',
-          '**مرشّح المحتوى.** تُحجب الكلمات غير اللائقة قبل وصولها إلى النموذج، وتوجّه تعليمات الأمان الردود لتناسب العمر.',
+          '**رقم PIN للوالدين.** يضبط أحد الوالدين رقماً من أربع خانات. ويحذّر الدليل من أن التطبيق لا يستطيع عرض رقم منسي أو إعادة ضبطه، وأن خمس محاولات خاطئة تستلزم الانتظار دقيقة.',
+          '**نموذج مقفل.** يبقى النموذج النشط ثابتاً، وبحسب الدليل لا تُفتح علامتا التبويب الخاصتان بالنماذج والإعدادات إلا برقم PIN.',
+          '**مرشّح المحتوى.** يتلقى السؤال الذي يحوي كلمات غير آمنة رداً ثابتاً يحيل الطفل إلى أحد والديه أو معلمه، ويوجّه تلقينٌ أمني الردود لتناسب العمر.',
           '**تحذيرات الاستيراد.** يحذّر التطبيق قبل تشغيل نموذج مستورد غير موثّق في هذا الوضع.',
           '**الفتح الوالدي.** يمكن فتح الإعدادات والمستندات مؤقتاً من شاشة الدردشة دون إنهاء الوضع.',
-          '**لا إشعارات.** بحسب سياسة الخصوصية، تكون الإشعارات متوقفة أثناء تفعيل وضع الأطفال، وعند إيقاف الوضع يعود اختيار الوالدين. وتضيف السياسة أنه قد يستمر جمع إحصاءات الاستخدام وتقارير الأعطال في هذا الوضع.',
+          '**لا إشعارات.** بحسب سياسة الخصوصية، تكون الإشعارات متوقفة أثناء تفعيل وضع الأطفال، وعند إيقاف الوضع يعود اختيار الوالدين. وتضيف السياسة أن التحليلات وإرسال الأعطال قد تستمر في هذا الوضع.',
+          '**ميزات أقل.** بحسب الدليل والموقع لا تتوفر الملفات ولا الصور ولا الميكروفون ولا بحث الويب، وتتوقف Agent Memory، ولا تظهر إلا مساعدات التعلم والأدوات المساعدة.',
+          '**الحدود.** يقول المطوّر إن الوضع يقلل المحتوى غير الآمن لكنه لا يمنعه تماماً، وتبقى المحادثات الموجودة على الهاتف في القائمة. تصنّف Google Play التطبيق «Teen» ويصنّفه App Store لعمر 13 فأكثر.',
         ],
       },
       privacy: {
         id: 'privacy',
         title: 'الخصوصية واستخدام الشبكة',
         content: [
-          '**تبقى المحادثات والمستندات والذكريات على الجهاز افتراضياً، ويقول المطوّر إن التطبيق لا يملك خوادم ذكاء اصطناعي ولا يرسل نص المحادثات.** ويصرّح قسم أمان البيانات في Google Play بعدم مشاركة أي بيانات مع أطراف ثالثة، مع احتمال جمع معلومات التطبيق والأداء ومعرّفات الجهاز أو غيرها، مشفّرة أثناء النقل. وتسرد بطاقة الخصوصية في App Store سجل البحث ومعرّف الجهاز والتفاعل مع المنتج لأغراض التحليلات، ومعرّف الجهاز وبيانات الأعطال والأداء لوظائف التطبيق، وكلها مصنّفة على أنها غير مرتبطة بهويتك.',
-          'تحدد [سياسة الخصوصية](https://alessandrofacchini.github.io/memoryai-privacy/)، المحدَّثة في 20 أكتوبر 2026، ما يغادر الهاتف فعلاً: أحداث استخدام إلى TelemetryDeck، وتقارير أعطال إلى Sentry، وتنزيلات النماذج من Hugging Face. ولا تبدأ الإشعارات الفورية عبر OneSignal إلا إذا قبلت نافذة «الإشعارات» داخل التطبيق، وإيقافها من الإعدادات يلغي تسجيل الجهاز. أما Google Analytics for Firebase، الذي كان يسجّل حدثين (إكمال التهيئة الأولية وإرسال رسالة) لقياس الحملات الإعلانية، فكان يعمل فقط على إصدارات أندرويد السابقة للإصدار 1.0.55 وفقط إذا قُبلت النافذة السابقة داخل التطبيق؛ والإصدار 1.0.55 وما بعده لا يتضمنه، وتقول السياسة إنه لا يُستخدم على iOS. والنسخ الاحتياطي إلى حسابك على Google Drive أو iCloud اختياري. ويضيف المطوّر أن أحداث الاستخدام لا تتضمن محتوى المحادثات (مثل «جرى تحميل نموذج»)، وأن تقارير الأعطال لا تتضمن محتوى المحادثات أو المستندات. وتقول السياسة أيضاً إن البيانات المحلية لا يشفّرها التطبيق بل يعتمد على حماية الجهاز نفسه، وإن المحادثات لا تغادر التطبيق إلا عندما تصدّرها أنت.',
-          'يقول وصفا المتجر «بلا مشتريات داخل التطبيق»، وقد أكد المطوّر لـ PromptQuorum أن التطبيق لا يتضمن أي مشتريات؛ أما فقرة سابقة عن المشتريات في سياسة الخصوصية فكانت قديمة وجرى تصحيحها. وعبارة «بلا تتبّع» لا تعني أنه لا يغادر الهاتف شيء: فالتحليلات وتقارير الأعطال المذكورة أعلاه ما زالت سارية.',
+          '**تُخزَّن المحادثات والمستندات والذكريات على الجهاز افتراضياً، ويقول المطوّر إنه لا يملك خوادم تستقبل محتواك.** ويصرّح قسم أمان البيانات في Google Play بعدم مشاركة أي بيانات مع أطراف ثالثة، مع احتمال جمع النشاط داخل التطبيق ومعلومات التطبيق والأداء ومعرّفات الجهاز أو غيرها، وتُشفَّر أثناء النقل. وتدرج بطاقة الخصوصية في App Store سجل البحث ومعرّف الجهاز والتفاعل مع المنتج للتحليلات، ومعرّف الجهاز وبيانات الأعطال والأداء وبيانات تشخيصية أخرى لعمل التطبيق، وكلها غير مرتبطة بك.',
+          'تسرد [سياسة الخصوصية](https://alessandrofacchini.github.io/memoryai-privacy/) ما يستخدم الشبكة: إحصاءات استخدام إلى TelemetryDeck (مرتبطة بمعرّف عشوائي للتطبيق يُرسل مجزّأً)، وتقارير الأعطال إلى Sentry، وتنزيل النماذج من Hugging Face أو من Google Play للنموذج الأول على أندرويد، وبيانات استخدام تقنية ترسلها Google ML Kit إلى Google، والتحقق من التحديثات. وفقط إذا فعّلتها: بحث الويب، والنسخ الاحتياطي إلى Google Drive أو iCloud، ونموذج على حاسوبك (تُرسل المحادثة وملفاتها إليه)، والإشعارات. وتذكر أيضاً الإبلاغ عن رد ترسله بنفسك (عبر Sentry)، وملفات إعدادات صغيرة تُقرأ من موقع المطوّر، وجلب صفحة تلصق عنوانها أثناء بحث الويب. تستخدم الإشعارات Firebase Cloud Messaging منذ الإصدار 1.0.70، أما الإصدارات الأقدم، ومنها إصدار iPhone ‏1.0.66، فتستخدم OneSignal التي تتلقى أيضاً ذلك المعرّف العشوائي واسم آخر نموذج جرى تحميله. ولم يعمل Google Analytics for Firebase إلا على إصدارات أندرويد السابقة لـ1.0.55 وبموافقتك. وتذكر السياسة أيضاً أن التطبيق لا يشفّر البيانات المحلية افتراضياً، ويعتمد على حماية الجهاز نفسه مثل تشفير الجهاز وقفل الشاشة.',
+          'يقول وصف المتجرين إنه «لا توجد مشتريات داخل التطبيق»، وأكد المطوّر لـPromptQuorum أنه لا توجد. ويذكر نص App Store أيضاً «لا تتبع»؛ وهذا لا يعني أن شيئاً لا يغادر الهاتف، كما تبيّن القائمة أعلاه.',
         ],
         callouts: [
           {
             type: 'note',
-            text: 'التطبيق مغلق المصدر، لذا لا يمكن التحقق من أي من هذه الادعاءات في الكود، ولم تدقق PromptQuorum حركة الشبكة. وينبغي لمن يتعامل مع بيانات سرية، أو يضبط الرقابة الأبوية لطفل، أن يتحقق من السلوك على جهازه.',
+            text: 'لا يمكن التحقق من أي من هذه الادعاءات في الكود، ولم تدقق PromptQuorum حركة الشبكة. وينبغي لمن يتعامل مع بيانات سرية، أو يضبط الرقابة الأبوية لطفل، أن يتحقق من السلوك على جهازه.',
           },
         ],
       },
@@ -2240,7 +2226,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'from-the-maker',
         title: 'من مطوّر التطبيق',
         content: [
-          'راجع Alessandro Facchini، مطوّر MemoryAI، مسودة هذه المراجعة وأرسل الملاحظة التالية. تُعرض بوصفها كلمات المطوّر نفسه، وليست تقييماً تحريرياً مستقلاً من PromptQuorum. وقد طُبّقت في هذه المراجعة التصحيحات الواردة في الرسالة نفسها بشأن المشتريات وتدفقات البيانات والمحرّكات وإصدار أندرويد:',
+          'راجع Alessandro Facchini، مطوّر MemoryAI، مسودة هذه المراجعة في 19 أكتوبر 2026 وأرسل الملاحظة أدناه التي تصف التطبيق في ذلك الوقت. وهي معروضة بوصفها كلام المطوّر نفسه، لا تقييماً تحريرياً مستقلاً من PromptQuorum. وقد طُبّقت على هذه المراجعة التصحيحات الواردة في الرسالة نفسها بشأن المشتريات وتدفق البيانات والمحرّكات وإصدار أندرويد:',
           '«بنيتُ MemoryAI لمن يريدون مساعداً بالذكاء الاصطناعي دون تسليم كلماتهم إلى خادم. فبعد تنزيل النموذج يجيب دون اتصال بالإنترنت، وتبقى المحادثة على الهاتف.',
           'تشكّله فكرتان. الأولى ذاكرة يمكنك رؤيتها: يستطيع التطبيق أن يتذكر ما تخبره به، بكلماتك أنت، ويمكنك فتح هذه الذاكرة وتصحيحها أو حذفها في أي وقت. والثانية الاستخدام العائلي: يقفل وضع الأطفال النموذج والإعدادات خلف رمز PIN للوالدين ويُبقي الردود مناسبة للعمر.',
           'التطبيق مجاني، بلا حساب ولا إعلانات، ويدعم ست لغات. أطوّره في إيطاليا مع فريق صغير، ويجرّب مختبِران الإصدارات الجديدة على هواتف أندرويد وiPhone حقيقية. وما يلي في القائمة: أدوات يستطيع النموذج استخدامها على الهاتف وهي قيد الاختبار الآن، وعلى iPhone الإجابة الأولى الأسرع التي يحصل عليها مستخدمو أندرويد بالفعل.»',
@@ -2251,10 +2237,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-use',
         title: 'لمن يناسب',
         items: [
-          '**من يريد مساعداً على الهاتف يتذكره دون حساب سحابي.** تُخزَّن Agent Memory محلياً وهي قابلة للتعديل.',
-          '**الآباء الذين يريدون دردشة دون اتصال موجّهة للأطفال.** تتوفر رقابة أبوية، مع التنبيه إلى أن قوتها غير مؤكدة.',
-          '**من يريد طرح أسئلة على ملفات PDF وصوره الخاصة بخصوصية.** تتوفر أسئلة المستندات والصور.',
-          '**المستخدمون الذين يحبون إحضار نماذجهم الخاصة.** يناسب استيراد GGUF ووجود محرّكين كل من لديه نموذج مفضّل.',
+          '**من يريد مساعداً على الهاتف يتذكره.** الذاكرة الاختيارية هي الميزة التي تستحق التجربة.',
+          '**الآباء الذين يريدون دردشة دون اتصال موجّهة للأطفال.** اقرأ أولاً حدود وضع الأطفال.',
+          '**من يريد طرح أسئلة على ملفات PDF وصوره الخاصة بخصوصية.** تجري المعالجة على الهاتف افتراضياً.',
+          '**المستخدمون الذين يحبون إحضار نماذجهم الخاصة.** يمكن استيراد ملفاتك الخاصة.',
         ],
       },
       whoShouldNotUse: {
@@ -2263,10 +2249,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**الأداء العملي.** لم تشغّل PromptQuorum التطبيق، لذا لم تُقيَّم السرعة واستهلاك البطارية وجودة الإجابات والقوة الفعلية للرقابة الأبوية.',
           '**الكود المصدري والترخيص.** التطبيق مغلق المصدر؛ ولا يحتوي مستودع الملاحظات إلا على ملف README ونظام تتبع للمشكلات.',
-          '**التحليلات وحركة الشبكة.** التطبيق مغلق المصدر ولم تدقّق PromptQuorum حركة الشبكة فيه، لذا فإن تدفقات البيانات المذكورة أعلاه هي رواية المطوّر والسياسة.',
-          '**متطلبات أندرويد.** يذكر المطوّر أندرويد 9 أو أحدث، وهو ما لا يعرضه نص Google Play الذي قرأناه؛ والحد الأدنى في iOS هو 16.4.',
-          '**السجل العام.** مضى على صدور التطبيق نحو سبعة أشهر، مع أكثر من ألف تنزيل على Google Play ودون تقييمات على App Store بعد؛ ولا تقدّم المصادر أي التزام بالدعم.',
-          '**لا يناسب من يحتاج إلى نماذج كبيرة جداً.** النماذج القابلة للتنزيل صغيرة، لذا فالأعمال الأثقل مكانها الحاسوب.',
+          '**التحليلات وحركة الشبكة.** لم تدقّق PromptQuorum حركة الشبكة، لذا فإن تدفقات البيانات المذكورة أعلاه هي رواية المطوّر والسياسة.',
+          '**الحد الأدنى للإصدارات.** لم تتحقق PromptQuorum على جهاز من الحدود الدنيا المذكورة.',
+          '**السجل.** التطبيق متاح منذ أقل من تسعة أشهر، مع أكثر من 5K من التنزيلات على Google Play وتقييم واحد على App Store الأمريكي؛ ولا تذكر المصادر التزاماً بالدعم.',
+          '**ليس مناسباً لمن يحتاج نماذج ضخمة جداً على الهاتف.** النماذج التي تعمل على الجهاز صغيرة؛ والمهام الثقيلة تفوق قدرة الهاتف وحده.',
         ],
       },
       vsAlternatives: {
@@ -2289,18 +2275,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'التطبيق': '[Off Grid](/ar/power-local-llm/off-grid-ai-review)',
-            'المنصات': 'iOS وأندرويد وMac وWindows',
-            'السعر / الترخيص': 'مجاني جزئياً (Freemium) / MIT',
+            'المنصات': 'iOS وأندرويد وMac وWindows وLinux',
+            'السعر / الترخيص': 'مجاني جزئياً (Freemium) / MIT / AGPL-3.0',
             'الفرق الرئيسي': 'مجموعة ذكاء اصطناعي مفتوحة المصدر تعمل دون اتصال على الهواتف وأجهزة سطح المكتب',
           },
           {
             'التطبيق': '[Google AI Edge Gallery](/ar/power-local-llm/google-ai-edge-gallery-review)',
-            'المنصات': 'iOS وأندرويد',
+            'المنصات': 'iOS وأندرويد وMac',
             'السعر / الترخيص': 'مجاني / Apache 2.0',
             'الفرق الرئيسي': 'تطبيق مفتوح المصدر على الجهاز من فريق AI Edge في Google',
           },
         ],
-        note: 'تتغير تفاصيل المنافسين كثيراً؛ فتأكد من السعر والترخيص والمنصات الحالية لكل تطبيق في صفحته. ومن بين هذه التطبيقات الأربعة، MemoryAI هو الوحيد المغلق المصدر.',
+        note: 'تتغير تفاصيل المنافسين كثيراً؛ فتأكد من السعر والترخيص والمنصات الحالية لكل تطبيق في صفحته.',
       },
       faq: {
         id: 'faq',
@@ -2308,23 +2294,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'من يصنع MemoryAI؟',
-            a: 'أليساندرو فاكيني، الذي ينشر باسم Facchinits؛ وتسمّي سياسة الخصوصية Facchinits بوصفه المسؤول عن معالجة البيانات.',
-          },
-          {
-            q: 'هل يمكنني تعديل ما يتذكره الذكاء الاصطناعي؟',
-            a: 'نعم. ميزة Agent Memory اختيارية، وتُخزَّن على الجهاز بكلماتك أنت، ويمكن عرض كل إدخال أو تعديله أو حذفه. وهي تحتاج إلى نموذج تضمين لتعمل.',
-          },
-          {
-            q: 'هل يمكنني استخدام نماذجي الخاصة؟',
-            a: 'نعم. يمكنك استيراد ملفات GGUF متوافقة من Hugging Face وتشغيلها على محرّك llama.cpp؛ ويشغّل محرّك LiteRT نموذج Gemma، وبحسب المطوّر أيضاً Qwen 2.5 1.5B وDeepSeek R1 Distill 1.5B وPhi-4 Mini بصيغة LiteRT.',
+            a: 'تسمّي سياسة الخصوصية Facchinits، وهو الاسم التجاري للمطوّر، بوصفها المتحكم في البيانات؛ ولا تذكر المصادر أي شركة أخرى.',
           },
           {
             q: 'هل يعمل على Mac؟',
-            a: 'تدرج App Store أجهزة Mac بمعالج Apple M1 أو أحدث لكنها تصف التطبيق بعبارة «مصمَّم لـ iPhone. غير مجرَّب على macOS»، ولا توجد نسخة منفصلة لسطح المكتب.',
+            a: 'يدرج App Store أجهزة Mac بنظام macOS 13.3 أو أحدث ومعالج Apple M1 أو أحدث، لكنه يصف التطبيق بعبارة «مصمَّم لـ iPhone. غير مجرَّب على macOS»، ولا توجد نسخة منفصلة لسطح المكتب.',
           },
           {
             q: 'أين أبلّغ عن مشكلة؟',
-            a: 'في [مستودع الملاحظات](https://github.com/alessandrofacchini/memoryai-feedback/issues) العام للمطوّر على GitHub، أو عبر البريد الإلكتروني للدعم المذكور في صفحة Google Play.',
+            a: 'يتضمن جدول التنزيل رابط متتبع المشكلات العام، وتذكر صفحة Google Play أيضاً بريداً للدعم.',
           },
         ],
       },
@@ -2332,16 +2310,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'الخلاصة',
         content:
-          'MemoryAI تطبيق دردشة مجاني على الهاتف يعمل دون اتصال، يحتفظ بذاكرة قابلة للتعديل عن المستخدم على الجهاز ويقدّم رقابة أبوية، إلى جانب أسئلة المستندات والصور وصوت دون لمس ومحرّكي استدلال. كما أنه يُحدَّث كثيراً، إذ صدر إصدار قبل يوم من التحقق من هذه المراجعة. في المقابل، هو مغلق المصدر وحديث وضيق الانتشار ومقتصر على نماذج صغيرة على الجهاز، ولا يمكن التحقق من ادعاءاته الخاصة بالخصوصية في الكود. وهو يناسب القراء الذين يريدون هذه الميزات تحديداً ويقبلون تطبيقاً حديثاً ومغلقاً؛ أما من يريد كوداً قابلاً للتدقيق فيمكنه مقارنة [Private Mind](/ar/power-local-llm/private-mind-review) أو [PocketPal AI](/ar/power-local-llm/pocketpal-ai-review).',
+          'يقدّم MemoryAI ميزات كثيرة لتطبيق هاتف مجاني، ويجري تحديثه بنشاط، إذ صدر تحديث على Google Play قبل يومين من هذا التحقق. في المقابل، فهو حديث ومحدود الانتشار ومقتصر على نماذج صغيرة على الهاتف نفسه، ولا يمكن تأكيد وعود الخصوصية بشكل مستقل. يناسب من يريد هذه الميزات ويقبل هذه المقايضة؛ ومن يريد شيفرة قابلة للتدقيق يمكنه المقارنة مع [Private Mind](/ar/power-local-llm/private-mind-review) أو [PocketPal AI](/ar/power-local-llm/pocketpal-ai-review).',
       },
       sources: {
         id: 'sources',
         title: 'المصادر',
         items: [
-          '[MemoryAI على App Store](https://apps.apple.com/us/app/memoryai-offline-private-ai/id6758719586) — السعر وسجل الإصدارات والمتطلبات وبطاقة الخصوصية والوصف، جرى التحقق منها في 23 أكتوبر 2026.',
-          '[MemoryAI على Google Play](https://play.google.com/store/apps/details?id=com.ts.memoryai) — الوصف وعدد التنزيلات وقسم أمان البيانات وتاريخ آخر تحديث، جرى التحقق منها في 23 أكتوبر 2026.',
-          '[موقع MemoryAI](https://alessandrofacchini.github.io/memoryai/) — صفحة المنتج التي أعدّها المطوّر بالإنجليزية والإيطالية عن الاستخدام دون اتصال ووضع الأطفال والميزات والنماذج المدعومة، اطُّلع عليها في 20 أكتوبر 2026.',
-          '[موقع MemoryAI وسياسة الخصوصية](https://alessandrofacchini.github.io/memoryai-privacy/) — التعامل مع البيانات واستخدام الشبكة والأذونات والخدمات الخارجية، وآخر تحديث للسياسة في 20 أكتوبر 2026.',
+          '[MemoryAI على App Store](https://apps.apple.com/us/app/memoryai-offline-private-ai/id6758719586) — السعر وسجل الإصدارات والمتطلبات وبطاقة الخصوصية والوصف.',
+          '[MemoryAI على Google Play](https://play.google.com/store/apps/details?id=com.ts.memoryai) — الوصف وملاحظات الإصدار وعدد التنزيلات وقسم أمان البيانات وتاريخ آخر تحديث.',
+          '[موقع MemoryAI](https://alessandrofacchini.github.io/memoryai/) — صفحة المنتج لدى المطوّر عن الاستخدام دون اتصال ووضع الأطفال والميزات.',
+          '[سياسة خصوصية MemoryAI](https://alessandrofacchini.github.io/memoryai-privacy/) — معالجة البيانات واستخدام الشبكة والأذونات وخدمات الأطراف الثالثة.',
+          '[دليل مستخدم MemoryAI](https://alessandrofacchini.github.io/memoryai/guide/) و[صفحة النماذج](https://alessandrofacchini.github.io/memoryai/models/) — وصف المطوّر للإعداد والصوت ووضع الأطفال واختيار النموذج.',
           '[memoryai-feedback على GitHub](https://github.com/alessandrofacchini/memoryai-feedback) — نظام تتبع المشكلات العام للمطوّر.',
         ],
       },
@@ -2363,18 +2342,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-19',
-    dateModified: '2026-10-28',
-    next_refresh_due: '2027-04-19',
+    dateModified: '2026-12-18',
+    next_refresh_due: '2027-06-18',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/memoryai-review-hero-zh.webp',
     title: 'MemoryAI 评测:适用于 iPhone 和 Android 的免费离线 AI 聊天应用',
     seoTitle: 'MemoryAI 评测:适用于手机的免费离线 AI 聊天应用',
     intro:
-      'MemoryAI 是一款适用于 iPhone 和 Android 的离线聊天应用,由意大利独立开发者 Alessandro Facchini(以 Facchinits 名义发布)开发。它通过 llama.cpp 和 Google 的 LiteRT 两个引擎在手机上运行开放权重语言模型,首次在 App Store 发布是在 2026 年 3 月 30 日。本评测反映其应用商店页面、网站和隐私政策在 2026 年 10 月 23 日的情况。',
+      'MemoryAI 由意大利独立开发者 Alessandro Facchini(商号 Facchinits)开发,2026 年 3 月 30 日首次在 App Store 上架。本评测依据应用商店页面、官网、用户手册和隐私政策,核实于 2026 年 12 月 18 日。',
     metaDescription:
-      'MemoryAI 评测:免费、闭源的 iPhone 和 Android 离线 AI 聊天应用,支持文档问答、可编辑 Agent Memory、语音模式与家长控制。涵盖隐私与局限。',
+      'MemoryAI 评测:面向 iPhone 和 Android 的免费闭源离线 AI 聊天应用,支持可编辑记忆、文档问答和可选网页搜索。介绍隐私与局限。',
     twitterDescription:
-      'MemoryAI 评测:免费、闭源的 iPhone 和 Android 离线 AI 聊天应用——文档问答、可编辑的设备端记忆、免动手语音和家长控制。应用商店页面与隐私政策怎么说。',
+      '详解 Facchinits 的 MemoryAI:来源确认的功能、网络使用、家长控制与局限。',
     audience:
       '希望使用免费聊天应用在设备上运行语言模型的 iPhone 和 Android 用户,并且需要了解哪些内容保持离线、应用会向外发送什么,以及哪些内容来源并未确认。',
     readTime: '阅读约8分钟',
@@ -2393,19 +2372,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Gemma', 'Llama', 'Phi', 'Qwen', 'DeepSeek'],
     current_hardware_mentioned: ['iPhone', 'Android', 'Apple M1'],
     leadAnswerBlock:
-      '**MemoryAI(截至 2026 年 10 月 25 日,Android 和 iPhone 版本均为 1.0.60)将可编辑的设备端记忆与带 PIN 锁的儿童模式结合在一款无需账号的免费聊天应用中。** 模型只需从 Hugging Face 下载一次,之后即可离线运行。不含聊天内容的使用事件和崩溃报告确实会离开手机,因此在依赖“无追踪”的说法之前,请先阅读隐私部分。',
+      '**MemoryAI 是一款免费、无需账号的 iPhone 和 Android 离线聊天应用,具备可编辑的设备端记忆和 PIN 锁定的儿童模式。** 下载模型后无需联网即可聊天;不含聊天内容的使用统计和崩溃报告仍会离开手机。',
     quickAnswerTop: {
       zh: {
         question: 'MemoryAI 真的能离线运行并且免费吗?',
         answer:
-          '根据其应用商店页面,核心功能确实如此:一次性下载模型后,聊天、文档问答和语音均在手机上运行,也没有广告和内购。其隐私政策补充说明,应用会发送不含聊天内容的使用事件和崩溃报告。',
+          '根据商店页面和手册,核心功能确实如此:聊天和文档问答就在手机本机运行,没有广告,也没有应用内购买。Android 上的听写可能联网。',
         bullets: [
           '可在 [Google Play](https://play.google.com/store/apps/details?id=com.ts.memoryai) 和 [App Store](https://apps.apple.com/us/app/memoryai-offline-private-ai/id6758719586) 免费获取。',
           '可与 Gemma、Qwen、Llama、Phi 和 DeepSeek 等 GGUF 和 LiteRT 模型聊天。',
-          '可选的 Agent Memory,可查看、编辑和删除,另支持文档和图片提问。',
-          '家长控制带 PIN、内容过滤器和锁定的模型。',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -2433,24 +2410,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'MemoryAI 是一款闭源的 iPhone 和 Android 应用,在设备上保存可编辑的 Agent Memory,并提供文档问答、免动手语音和家长控制。',
+            text: 'MemoryAI 是一款闭源的手机聊天应用,还提供免动手语音模式。',
           },
           {
             type: 'plain-terms',
-            text: '安装应用,下载一次模型,之后无需账号即可聊天、对话,或针对你自己的 PDF 提问;它为你保存的可选记忆存放在手机上,你可以查看并删除。',
+            text: '简单说:安装应用,下载一个模型,然后打字或说话即可。',
           },
         ],
         items: [
-          '开发者:Alessandro Facchini,以 Facchinits 名义发布的个人开发者,除此之外背后没有公司,也没有公开的源代码。',
-          '维护情况:App Store 显示 2026 年 10 月 22 日有新版本发布,Google Play 显示 2026 年 10 月 25 日有更新,因此不适用项目停滞警告。',
-          '影响范围:Google Play 显示下载量 1K+,App Store 暂无评分,因此该应用的公开口碑记录很少。',
-          '平台:iPhone(iOS 16.4 或更高版本)和 Android;App Store 还列出搭载 Apple M1 或更新芯片的 Mac,并标注“未针对 macOS 验证”。',
+          '维护情况:Google Play 显示版本 1.0.89(2026 年 12 月 16 日更新),App Store 显示版本 1.0.66(2026 年 11 月 10 日发布),因此不适用项目停滞警告。',
+          '传播范围:Google Play 显示 5K+ 次下载,美国区 App Store 仅有 1 个评分,公开记录仍然有限。',
           '语言:该应用提供英语、意大利语、德语、法语、西班牙语和葡萄牙语版本。',
         ],
         callouts: [
           {
             type: 'note',
-            text: '本评测基于 App Store 和 Google Play 页面、开发者网站与隐私政策,以及公开的反馈代码仓库,核实日期为 2026 年 10 月 23 日。PromptQuorum 并未安装、测试该应用,也未对其进行基准测试。',
+            text: 'PromptQuorum 未安装、测试或跑分该应用。',
           },
         ],
       },
@@ -2458,40 +2433,43 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'what-is-memoryai',
         title: 'MemoryAI 是什么?',
         content: [
-          '**MemoryAI 是一款在本地运行开放权重语言模型的手机聊天应用,而不是调用云服务。** 根据其应用商店页面,应用不内置任何模型:你可以从应用内列表中选择一个,或从 Hugging Face 导入任何兼容的 GGUF 文件,首次运行需要联网下载。应用提供两个推理引擎:用于 GGUF 模型的 llama.cpp,以及用于 LiteRT 格式模型的 Google LiteRT(MediaPipe)。开发者表示,LiteRT 不限于 Gemma,也能运行 Qwen 2.5 1.5B、DeepSeek R1 Distill 1.5B 和 Phi-4 Mini。',
-          'App Store 页面标题在美国、日本和韩国商店为“MemoryAI: Offline Private AI”,在德国为“MemoryAI: Private Offline-KI”,在巴西为“MemoryAI: a IA que lembra”;Google Play 包名为 com.ts.memoryai。其“Agent Memory”是该应用的一项功能,而不是单独的产品。',
+          '**MemoryAI 是一款在手机上运行开放权重语言模型的移动聊天应用,而不是调用云端 AI 服务。** 应用安装包本身不含模型(隐私政策称,在部分 Android 手机上,Google Play 会在安装时一并送达首个模型):它会按手机内存选择首个模型,你也可以切换,或从 Hugging Face 导入兼容的 GGUF 文件。首次运行需要联网。提供两个推理引擎:用于 GGUF 模型的 llama.cpp,以及用于 LiteRT 格式模型的 Google LiteRT(MediaPipe)。开发者称 LiteRT 不限于 Gemma,还可运行 Qwen 2.5 1.5B、DeepSeek R1 Distill 1.5B 和 Phi-4 Mini。',
+          'App Store 页面在美国、日本和韩国区名为“MemoryAI: Offline Private AI”,在德国名为“MemoryAI: Private Offline-KI”,在巴西和西班牙名为“MemoryAI: Chat IA Offline”;Google Play 包名为 com.ts.memoryai。“Agent Memory”是这款应用的功能,不是单独的产品。它也不是其他使用该名称的产品,例如 App Store 上 ABMR Holdings 的会议记录应用“MemoryAI”、Sizze Inc. 的“Memory AI - Assistant & Chat”,或 GitHub 上面向编程助手的 MemoryAI 服务器。',
         ],
       },
       getIt: {
         id: 'get-it',
         title: '获取方式',
         content: [
-          '**MemoryAI 通过两大手机应用商店安装;不提供桌面版、源代码或旁加载文件。** 下方两个商店链接均为开发者网站和应用商店页面所使用的链接。',
+          '**MemoryAI 通过两大手机应用商店安装;不提供桌面版或旁加载文件。** 下方两个商店链接均为开发者网站和应用商店页面所使用的链接。',
         ],
         columns: ['平台', '获取方式'],
         rows: [
           {
             '平台': 'iPhone',
-            '获取方式': '[App Store](https://apps.apple.com/us/app/memoryai-offline-private-ai/id6758719586)(iOS 16.4 或更高,198.7 MB)',
+            '获取方式': '[App Store](https://apps.apple.com/us/app/memoryai-offline-private-ai/id6758719586)(iOS 16.4 或更高版本,200.4 MB)',
           },
           {
             '平台': 'Android',
-            '获取方式': '[Google Play](https://play.google.com/store/apps/details?id=com.ts.memoryai)',
+            '获取方式': '[Google Play](https://play.google.com/store/apps/details?id=com.ts.memoryai)(开发者官网和手册称需要 Android 9 或更高版本)',
           },
           {
             '平台': '网站',
             '获取方式': '[alessandrofacchini.github.io/memoryai](https://alessandrofacchini.github.io/memoryai/)',
           },
           {
+            '平台': '用户手册',
+            '获取方式': '[MemoryAI 手册](https://alessandrofacchini.github.io/memoryai/guide/)(介绍 Android 版 1.0.85,并注明 iPhone 的差异)',
+          },
+          {
             '平台': '隐私政策',
-            '获取方式': '[memoryai-privacy](https://alessandrofacchini.github.io/memoryai-privacy/)(含英语,另链接意大利语版;最后更新于 2026 年 10 月 20 日)',
+            '获取方式': '[memoryai-privacy](https://alessandrofacchini.github.io/memoryai-privacy/)(英文和意大利文;2026 年 12 月 4 日更新)',
           },
           {
             '平台': '问题反馈',
-            '获取方式': '[GitHub issues](https://github.com/alessandrofacchini/memoryai-feedback/issues)(仅限反馈,无源代码)',
+            '获取方式': '[GitHub issues](https://github.com/alessandrofacchini/memoryai-feedback/issues)',
           },
         ],
-        note: '页面所列版本:Android 为 1.0.60(Google Play 页面,2026 年 10 月 25 日更新),iOS 为 1.0.60(App Store 页面,2026 年 10 月 25 日发布)。评测正文基于 1.0.56 撰写,并补充了 Google Play 上 1.0.60 的更新说明。开发者称需要 Android 9 或更高版本;所读取的 Google Play 页面文字中未显示最低 Android 版本。',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -2502,19 +2480,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           {
             title: '安装应用',
-            whyItMatters: '从 App Store 或 Google Play 下载 MemoryAI;页面称无需账号,且手机应有 4 GB 或更多内存。',
+            whyItMatters: '从 App Store 或 Google Play 下载 MemoryAI;无需账号;Google Play 页面称手机应有 4 GB 或更多内存。',
           },
           {
             title: '在 Wi-Fi 下下载模型',
-            whyItMatters: '据页面所述,每个模型为 0.3 至 4 GB。2026 年 10 月 18 日的更新称,首个推荐模型现在是最适合你手机运行的最轻量模型,并且即使离开该界面,下载仍会继续。1.0.56 的更新说明称,应用会在开始前显示模型大小和大致下载时间,下载过程中显示剩余量,并在连接中断后自动继续下载。Google Play 和 App Store 上 1.0.60 的更新说明补充称:首个模型的下载现在会在 Wi-Fi 下自动开始(点“跳过”可暂停),模型按设备能否运行分组,过大的模型在你要求之前保持隐藏,被网络中断的下载会从中断处继续。',
+            whyItMatters: '手册称应用按手机内存选择模型:报告内存超过 8.5 GB 的 Android 手机以及 6 GB 及以上的 iPhone 使用 Gemma 4 E2B(2.58 GB);4.5 到 8.5 GB 的 Android 手机使用 Qwen 2.5 1.5B(1.6 GB);更小的 Android 手机使用 Qwen3 0.6B(397 MB);其他 iPhone 使用 Qwen3.5 0.8B(765 MB)。连接 Wi-Fi 时下载自动开始,中断后可续传。Google Play 页面称模型为 0.3 到 4 GB,手册称最大约 6 GB。',
           },
           {
             title: '聊天或对话',
-            whyItMatters: '可以打字、听写,或开启连续语音模式,应用会在无需点按的情况下聆听、回答并朗读答案。',
+            whyItMatters: '打字、听写或开启连续语音模式。手册称,Android 上的听写使用 Android 语音识别,可能联网;Voice Mode 需要出厂内存至少 6 GB 的手机;iPhone 上的听写在手机上识别。两家商店的文字都称语音输入为设备端转写;手册的说法更为谨慎。',
           },
           {
             title: '添加文档或图片',
-            whyItMatters: '导入 PDF、TXT 或 Markdown 文件,或选择照片,然后针对它们提问。',
+            whyItMatters: '在消息中附加一个 PDF 或文本文件,把需要反复提问的文件加入文档库(需要嵌入模型),或使用带 Vision 标签的模型选择照片。',
           },
           {
             title: '可选:开启 Agent Memory',
@@ -2526,44 +2504,49 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-features',
         title: '来源已确认的功能',
         content: [
-          '**以下每一项均来自 App Store 和 Google Play 的描述或隐私政策。**',
+          '**以下各项均来自应用商店描述、开发者手册或隐私政策。**',
         ],
         items: [
-          '**两个引擎与自定义模型。** 可按模型选择 llama.cpp 或 Google 的 MediaPipe/LiteRT,从 Hugging Face 导入任何兼容的 GGUF 文件,为受限模型保存 Hugging Face 令牌,暂停和恢复下载,并按模型调整 temperature、top-k、top-p 和最大 token 数。',
+          '**模型控制。** 可为受限模型保存 Hugging Face 令牌,暂停和恢复下载,并按模型调整 temperature、top-k、top-p 和最大 token 数。',
           '**Agent Memory。** 可选;AI 会以你自己的话把你告诉它的内容存储在设备上,你可以查看、编辑或删除每一条记忆。1.0.52 版本的更新说明称,诸如“写一封邮件”之类的请求不再被保存为记忆。',
-          '**文档与图片。** 针对 PDF、TXT 和 Markdown 文件提问,使用视觉模型分析图片(可同时处理多张),并通过 Google ML Kit 识别照片中的文字。',
-          '**语音。** 设备端语音输入、文本转语音,以及连续的免动手模式。',
+          '**文档与图片。** 可就 PDF、TXT、Markdown 文件提问,用视觉模型分析图片(可同时多张),并通过 Google ML Kit 识别照片中的文字。手册称附件最多读取前 120,000 个字符,扫描版或加密的 PDF 无法读取。',
+          '**语音。** 支持语音输入、朗读和免动手的连续模式;听写在哪里处理,见上手步骤。',
           '**日常工具。** 聊天搜索、20 个角色模板、以每秒 token 数计的速度基准测试、上下文窗口显示、显示已加载模型运行在 GPU 还是 CPU 上的界面,以及备份(Android 上到 Google Drive,iPhone 上到 iCloud)。',
+          '**网页搜索(可选,默认关闭)。** Android 页面列出:在设置中开启后,在聊天中点击地球图标,应用会搜索并附来源作答。隐私政策称消息内容会发送给 You.com,若其无响应则发送给 Wikipedia。',
+          '**工具与操作。** Android 页面提到在 Qwen3.5 模型上提供计算器和时钟。当前版本的 Google Play 更新说明新增需点击确认的日历事件和闹钟(llama.cpp 引擎,带 Tools 标签的模型)。',
+          '**使用电脑上的更大模型(Android)。** 应用可使用你自己网络中 PC 或 Mac 上由 Ollama 或 LM Studio 提供的模型;手册称 iPhone 版没有此功能。',
         ],
-        note: '两个应用商店的描述几乎相同,但并不完全一致;例如,iOS 文字提到 iCloud 备份,而 Android 文字提到 Google Drive。最终以已安装的版本为准。',
+        note: '最后三项见于 Google Play 文字而不见于 App Store 文字,Android 页面还列出了 iPhone 页面没有的其他功能。以实际安装的版本为准。',
       },
       kidMode: {
         id: 'kid-mode',
         title: '儿童模式',
         content: [
-          '**该应用提供一种受 PIN 保护、面向孩子的模式,其应用商店描述将其作为主打功能。** 以下内容均来自这些描述;PromptQuorum 未测试该模式的实际防护效果。',
+          '**应用提供 PIN 保护的儿童模式,商店描述将其作为重点功能。** 以下内容来自同样的来源;PromptQuorum 未测试该模式的可靠程度。',
         ],
         items: [
-          '**家长 PIN。** 家长设置 PIN,用于保护该模式及其设置。',
-          '**锁定的模型。** 当前模型被固定,孩子无法切换模型或更改设置。',
-          '**内容过滤器。** 不当词语在到达模型之前被拦截,并由安全提示词引导生成适合该年龄的回复。',
+          '**家长 PIN。** 家长设置四位数 PIN。手册提醒,应用无法显示或重置忘记的 PIN,连续输错五次须等待一分钟。',
+          '**锁定模型。** 当前模型固定不变,手册称模型和设置页面只有输入 PIN 才能打开。',
+          '**内容过滤。** 含不安全词语的提问会收到固定回复,让孩子去找家长或老师,安全提示词引导适龄回答。',
           '**导入警告。** 在未经验证的导入模型于该模式下运行之前,应用会发出警告。',
           '**家长解锁。** 可在聊天界面临时打开设置和文档,而不会结束该模式。',
-          '**无通知。** 据隐私政策,儿童模式开启期间通知处于关闭状态,关闭该模式后将恢复家长的选择。政策还称,该模式下仍可能收集使用统计和崩溃报告。',
+          '**无通知。** 据隐私政策,儿童模式开启期间通知处于关闭状态,关闭该模式后将恢复家长的选择。政策还称,该模式下数据分析和崩溃上报仍可能继续。',
+          '**功能缩减。** 手册和官网称,该模式下不提供文件、照片、麦克风和网页搜索,Agent Memory 关闭,只列出学习类和实用类助手。',
+          '**局限。** 开发者称该模式只能减少、不能消除不安全内容,手机上已有的聊天仍在列表中。Google Play 将应用评为“Teen”,App Store 为 13 岁以上。',
         ],
       },
       privacy: {
         id: 'privacy',
         title: '隐私与网络使用',
         content: [
-          '**聊天、文档和记忆默认保存在设备上,开发者称该应用没有 AI 服务器,也不发送聊天文本。** Google Play 的数据安全部分声明未与第三方共享数据,可能收集应用信息、性能数据以及设备或其他 ID,且传输时加密。App Store 隐私标签列出:用于数据分析的搜索历史、设备 ID 和产品交互,以及用于应用功能的设备 ID、崩溃和性能数据,均标注为未与你关联。',
-          '[隐私政策](https://alessandrofacchini.github.io/memoryai-privacy/)(2026 年 10 月 20 日更新)列出了确实会离开手机的内容:发送至 TelemetryDeck 的使用事件、发送至 Sentry 的崩溃报告,以及来自 Hugging Face 的模型下载。通过 OneSignal 发送的推送通知,仅在你接受应用内的“通知”提示后才会启动,在设置中关闭后设备即被取消订阅。Google Analytics for Firebase 曾为衡量广告活动效果而记录两个事件(完成引导、发送消息),仅在 1.0.55 之前的 Android 版本中、且仅在接受过早先的应用内提示时运行;1.0.55 及之后的版本不再包含它,政策称它不用于 iOS。备份到你自己的 Google Drive 或 iCloud 是可选的。开发者补充说,使用事件不含聊天内容(例如“已加载模型”),崩溃报告也不含聊天或文档内容。政策还称,本地数据不由应用加密,而是依赖设备自身的保护,并且对话仅在你导出时才会离开应用。',
-          '应用商店描述称“无内购”,开发者也向 PromptQuorum 确认应用没有内购;隐私政策中此前关于内购的一段已过时,现已更正。“无追踪”的说法并不意味着没有任何数据离开手机:上述数据分析和崩溃报告依然适用。',
+          '**聊天、文档和记忆默认存储在设备上,开发者称没有接收你内容的服务器。** Google Play 的数据安全部分声明不与第三方共享数据,可能收集应用内活动、应用信息和性能数据以及设备或其他 ID,传输时加密。App Store 隐私标签列出用于分析的搜索历史、设备 ID 和产品交互,以及用于功能的设备 ID、崩溃、性能及其他诊断数据,均标注为未与你关联。',
+          '[隐私政策](https://alessandrofacchini.github.io/memoryai-privacy/)列出了会使用网络的项目:发送到 TelemetryDeck 的使用统计(关联应用生成的随机标识符,以哈希形式发送)、发送到 Sentry 的崩溃报告、从 Hugging Face 下载模型(Android 上的首个模型也可能通过 Google Play)、Google ML Kit 发送给 Google 的技术使用数据,以及更新检查。仅在你开启时才有:网页搜索、备份到 Google Drive 或 iCloud、使用你自己电脑上的模型(聊天和文件会发送到该电脑)和通知。政策还提到:你主动发送的回复举报(经由 Sentry)、从开发者网站读取的小型设置文件,以及网页搜索时抓取你粘贴网址对应的页面。1.0.70 起通知使用 Firebase Cloud Messaging;更早的版本(包括 iPhone 版 1.0.66)使用 OneSignal,它还会收到该随机标识符和最近加载的模型名称。Google Analytics for Firebase 仅在 1.0.55 之前的 Android 版本上经同意后运行。政策还说明,应用默认不加密本地数据,而是依靠设备自身的保护,例如设备加密和锁屏。',
+          '商店描述写明“无应用内购买”,开发者也向 PromptQuorum 确认没有。App Store 文字还称“无追踪”,但正如上面的列表所示,这并不表示没有任何数据离开手机。',
         ],
         callouts: [
           {
             type: 'note',
-            text: '该应用为闭源,因此这些说法均无法通过代码核查,PromptQuorum 也未审计其网络流量。处理机密数据的人,或为孩子配置家长控制的人,应在自己的设备上核实其行为。',
+            text: '这些说法均无法通过代码核查,PromptQuorum 也未审计其网络流量。处理机密数据的人,或为孩子配置家长控制的人,应在自己的设备上核实其行为。',
           },
         ],
       },
@@ -2571,7 +2554,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'from-the-maker',
         title: '来自开发者',
         content: [
-          'MemoryAI 的开发者 Alessandro Facchini 审阅了本评测的草稿,并发来以下说明。以下内容以开发者自己的话呈现,并非 PromptQuorum 独立的编辑评估。同一封邮件中关于内购、数据流向、引擎和 Android 版本的更正已体现在本评测中:',
+          'MemoryAI 的开发者 Alessandro Facchini 于 2026 年 10 月 19 日查看了本评测草稿,并发来以下说明,描述的是当时的应用。此处按开发者原话呈现,不代表 PromptQuorum 的独立编辑评价。同一消息中关于购买、数据流向、引擎和 Android 版本的更正已纳入本评测:',
           '“我做 MemoryAI,是为了那些想要 AI 助手、却不想把自己的话交给服务器的人。模型下载完成后,它无需联网即可回答,对话也留在手机上。',
           '它由两个理念塑造。第一是看得见的记忆:应用可以用你自己的话记住你告诉它的内容,你可以随时打开这份记忆,修改或删除它。第二是家庭使用:儿童模式把模型和设置锁在家长 PIN 之后,并让回复适合孩子的年龄。',
           '它免费,无需账号,没有广告,支持六种语言。我在意大利与一个小团队一起开发它,两位测试人员会在真实的 Android 手机和 iPhone 上试用新版本。接下来的计划:让模型在手机上使用的工具(目前在测试中),以及在 iPhone 上实现 Android 用户已经拥有的更快的首次回答。”',
@@ -2582,10 +2565,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-use',
         title: '适合哪些人使用',
         items: [
-          '**想要一个无需云账号就能记住自己的手机助手的人。** Agent Memory 存储在本地,且可编辑。',
-          '**想要面向孩子的离线聊天的家长。** 应用包含家长控制,但其强度未经验证。',
-          '**想要私密地查询自己的 PDF 和照片的人。** 已包含文档和图片提问。',
-          '**喜欢自带模型的用户。** GGUF 导入和两个引擎适合已经有喜爱模型的人。',
+          '**想要一个能记住自己的手机助手的人。** 可选的记忆功能值得一试。',
+          '**想要面向孩子的离线聊天的家长。** 请先阅读儿童模式的局限。',
+          '**想要私密地查询自己的 PDF 和照片的人。** 默认在手机上完成处理。',
+          '**喜欢自带模型的用户。** 支持导入自己的文件。',
         ],
       },
       whoShouldNotUse: {
@@ -2594,10 +2577,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**实际使用性能。** PromptQuorum 没有运行该应用,因此速度、耗电、回答质量以及家长控制的真实效果均未评估。',
           '**源代码与许可证。** 该应用为闭源;反馈代码仓库仅包含 README 和问题追踪器。',
-          '**数据分析与网络流量。** 该应用为闭源,PromptQuorum 未审计其网络流量,因此上述数据流来自开发者和隐私政策的说明。',
-          '**Android 要求。** 开发者称需要 Android 9 或更高版本,所读取的 Google Play 文字中未显示这一点;iOS 最低版本为 16.4。',
-          '**口碑记录。** 该应用上线约七个月,Google Play 下载量 1K+,App Store 暂无评分;来源未给出任何支持承诺。',
-          '**不适合需要超大模型的用户。** 可下载的模型都比较小,因此更重的工作应放在电脑上进行。',
+          '**数据分析与网络流量。** PromptQuorum 未审计其网络流量,因此上述数据流来自开发者和隐私政策的说明。',
+          '**最低系统版本。** PromptQuorum 未在设备上核实所列的最低要求。',
+          '**历史记录。** 应用上架不到九个月,Google Play 下载 5K+,美国区 App Store 有 1 个评分;资料中没有支持承诺。',
+          '**不适合需要在手机上运行超大模型的用户。** 在设备上运行的模型较小,繁重任务超出了单靠手机的能力。',
         ],
       },
       vsAlternatives: {
@@ -2620,18 +2603,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '应用': '[Off Grid](/zh/power-local-llm/off-grid-ai-review)',
-            '平台': 'iOS、Android、Mac、Windows',
-            '价格 / 许可证': '免费增值 / MIT',
+            '平台': 'iOS、Android、Mac、Windows、Linux',
+            '价格 / 许可证': '免费增值 / MIT / AGPL-3.0',
             '主要区别': '覆盖手机和桌面的开源离线 AI 套件',
           },
           {
             '应用': '[Google AI Edge Gallery](/zh/power-local-llm/google-ai-edge-gallery-review)',
-            '平台': 'iOS、Android',
+            '平台': 'iOS、Android、Mac',
             '价格 / 许可证': '免费 / Apache 2.0',
             '主要区别': '来自 Google AI Edge 团队的开源设备端应用',
           },
         ],
-        note: '竞品信息变化频繁;请在各应用自己的页面上确认其当前价格、许可证和平台。这四款应用中,MemoryAI 是唯一闭源的。',
+        note: '竞品信息变化频繁;请在各应用自己的页面上确认其当前价格、许可证和平台。',
       },
       faq: {
         id: 'faq',
@@ -2639,23 +2622,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'MemoryAI 是谁开发的?',
-            a: 'Alessandro Facchini,以 Facchinits 名义发布;隐私政策将 Facchinits 列为数据控制者。',
-          },
-          {
-            q: '我可以编辑 AI 记住的内容吗?',
-            a: '可以。Agent Memory 为可选功能,以你自己的话存储在设备上,每一条都可以查看、编辑或删除。它需要一个嵌入模型才能工作。',
-          },
-          {
-            q: '我可以使用自己的模型吗?',
-            a: '可以。你可以从 Hugging Face 导入兼容的 GGUF 文件,并在 llama.cpp 引擎上运行;LiteRT 引擎可运行 Gemma,据开发者称还能运行 LiteRT 格式的 Qwen 2.5 1.5B、DeepSeek R1 Distill 1.5B 和 Phi-4 Mini。',
+            a: '隐私政策将开发者的商号 Facchinits 列为数据控制者;资料中未提及其他公司。',
           },
           {
             q: '它能在 Mac 上使用吗?',
-            a: 'App Store 列出了搭载 Apple M1 或更新芯片的 Mac,但将该应用标注为“为 iPhone 设计。未针对 macOS 验证”,并且没有单独的桌面版。',
+            a: 'App Store 列出运行 macOS 13.3 或更高版本、搭载 Apple M1 或更新芯片的 Mac,但将应用标注为“为 iPhone 设计。未针对 macOS 验证”,并且没有单独的桌面版。',
           },
           {
             q: '在哪里报告问题?',
-            a: '可在开发者位于 GitHub 的公开[反馈代码仓库](https://github.com/alessandrofacchini/memoryai-feedback/issues)中提交,或通过 Google Play 页面上的支持邮箱联系。',
+            a: '“获取方式”表格链接了公开问题追踪器;Google Play 页面还提供支持邮箱。',
           },
         ],
       },
@@ -2663,16 +2638,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '结论',
         content:
-          'MemoryAI 是一款免费的离线手机聊天应用,在设备上保存用户的可编辑记忆,并提供家长控制,同时支持文档和图片提问、免动手语音以及两个推理引擎。它的更新也很频繁,在本评测核实的前一天还有一次发布。另一方面,它是闭源的、上线时间短、影响范围小、只能运行设备端的小型模型,因此无法通过代码核查其隐私说法。它适合想要这些特定功能并能接受一款年轻的闭源应用的读者;想要可审计代码的读者可以比较 [Private Mind](/zh/power-local-llm/private-mind-review) 或 [PocketPal AI](/zh/power-local-llm/pocketpal-ai-review)。',
+          '作为免费手机应用,MemoryAI 功能丰富且更新活跃,本次核实前两天刚在 Google Play 更新。不足是:上架时间短、用户量小、手机端只能运行小模型,隐私说法无法得到独立证实。适合需要这些功能并接受这一取舍的读者;重视代码可审计的读者可比较 [Private Mind](/zh/power-local-llm/private-mind-review) 或 [PocketPal AI](/zh/power-local-llm/pocketpal-ai-review)。',
       },
       sources: {
         id: 'sources',
         title: '来源',
         items: [
-          '[App Store 上的 MemoryAI](https://apps.apple.com/us/app/memoryai-offline-private-ai/id6758719586) — 价格、版本历史、系统要求、隐私标签和描述,核实于 2026 年 10 月 23 日。',
-          '[Google Play 上的 MemoryAI](https://play.google.com/store/apps/details?id=com.ts.memoryai) — 描述、下载量、数据安全部分和最后更新日期,核实于 2026 年 10 月 23 日。',
-          '[MemoryAI 网站](https://alessandrofacchini.github.io/memoryai/) — 开发者提供的英语和意大利语产品页面,介绍离线使用、儿童模式、功能和支持的模型,查阅于 2026 年 10 月 20 日。',
-          '[MemoryAI 网站与隐私政策](https://alessandrofacchini.github.io/memoryai-privacy/) — 数据处理、网络使用、权限和第三方服务,政策最后更新于 2026 年 10 月 20 日。',
+          '[App Store 上的 MemoryAI](https://apps.apple.com/us/app/memoryai-offline-private-ai/id6758719586) — 价格、版本历史、系统要求、隐私标签和描述。',
+          '[Google Play 上的 MemoryAI](https://play.google.com/store/apps/details?id=com.ts.memoryai) — 描述、更新说明、下载量、数据安全部分和更新日期。',
+          '[MemoryAI 官网](https://alessandrofacchini.github.io/memoryai/) — 开发者关于离线使用、儿童模式和功能的产品页面。',
+          '[MemoryAI 隐私政策](https://alessandrofacchini.github.io/memoryai-privacy/) — 数据处理、网络使用、权限和第三方服务。',
+          '[MemoryAI 用户手册](https://alessandrofacchini.github.io/memoryai/guide/)和[模型页面](https://alessandrofacchini.github.io/memoryai/models/) — 开发者关于设置、语音、儿童模式和模型选择的说明。',
           '[GitHub 上的 memoryai-feedback](https://github.com/alessandrofacchini/memoryai-feedback) — 开发者的公开问题追踪器。',
         ],
       },
@@ -2694,18 +2670,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-19',
-    dateModified: '2026-10-28',
-    next_refresh_due: '2027-04-19',
+    dateModified: '2026-12-18',
+    next_refresh_due: '2027-06-18',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/memoryai-review-hero-ko.webp',
     title: 'MemoryAI 리뷰: iPhone·Android용 무료 오프라인 AI 채팅 앱',
     seoTitle: 'MemoryAI 리뷰: 무료 오프라인 AI 채팅 앱',
     intro:
-      'MemoryAI는 이탈리아의 독립 개발자 Alessandro Facchini(Facchinits라는 이름으로 활동)가 만든 iPhone·Android용 오프라인 채팅 앱입니다. llama.cpp와 Google의 LiteRT라는 두 엔진으로 오픈 웨이트 언어 모델을 휴대폰에서 실행하며, App Store 첫 출시일은 2026년 3월 30일입니다. 이 리뷰는 2026년 10월 23일에 확인한 스토어 게재 정보, 웹사이트, 개인정보 처리방침을 반영합니다.',
+      'MemoryAI는 이탈리아의 독립 개발자 Alessandro Facchini(상호 Facchinits)가 만든 앱으로, 2026년 3월 30일 App Store에 처음 출시되었습니다. 이 리뷰는 스토어 게재 정보, 웹사이트, 사용 설명서, 개인정보 처리방침을 2026년 12월 18일에 확인한 내용입니다.',
     metaDescription:
-      'MemoryAI 리뷰: 문서 Q&A, 편집 가능한 Agent Memory, 음성 모드, 자녀 보호 기능을 갖춘 iPhone·Android용 무료 비공개 소스 오프라인 AI 앱. 개인정보와 한계.',
+      'MemoryAI 리뷰: iPhone·Android용 무료 비공개 소스 오프라인 AI 채팅 앱. 편집 가능한 메모리, 문서 질의응답, 선택형 웹 검색과 개인정보를 정리했습니다.',
     twitterDescription:
-      'MemoryAI 리뷰: 문서 Q&A, 편집 가능한 온디바이스 메모리, 핸즈프리 음성, 자녀 보호 기능을 갖춘 iPhone·Android용 무료 비공개 소스 오프라인 AI 채팅 앱. 스토어 게재 정보와 개인정보 처리방침의 내용을 다룹니다.',
+      'Facchinits의 MemoryAI 살펴보기: 출처로 확인되는 기능, 네트워크 사용, 자녀 보호, 한계.',
     audience:
       '기기에서 언어 모델을 실행하는 무료 채팅 앱을 찾는 iPhone·Android 이용자로, 무엇이 오프라인에 머무는지, 무엇을 외부로 보내는지, 출처가 무엇을 확인해 주지 않는지 알아야 하는 분들.',
     readTime: '8분 읽기',
@@ -2724,19 +2700,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Gemma', 'Llama', 'Phi', 'Qwen', 'DeepSeek'],
     current_hardware_mentioned: ['iPhone', 'Android', 'Apple M1'],
     leadAnswerBlock:
-      '**MemoryAI(2026년 10월 25일 기준 Android와 iPhone 모두 버전 1.0.60)는 편집 가능한 온디바이스 메모리와 PIN으로 잠그는 키즈 모드를 갖춘, 계정이 필요 없는 무료 채팅 앱입니다.** 모델은 Hugging Face에서 한 번 내려받은 뒤 오프라인으로 실행됩니다. 채팅 내용이 없는 사용 이벤트와 오류 보고서는 휴대폰 밖으로 전송되므로, "추적 없음"이라는 문구에 의존하기 전에 개인정보 항목을 읽어 보시기 바랍니다.',
+      '**MemoryAI는 계정 없이 쓰는 iPhone·Android용 무료 오프라인 채팅 앱으로, 편집 가능한 온디바이스 메모리와 PIN으로 잠그는 키즈 모드를 갖췄습니다.** 모델을 내려받은 뒤에는 인터넷 없이 대화하지만, 채팅 내용이 없는 사용 통계와 오류 보고서는 전송됩니다.',
     quickAnswerTop: {
       ko: {
         question: 'MemoryAI는 정말 오프라인으로 실행되며 무료입니까?',
         answer:
-          '게재 정보에 따르면 핵심 기능은 그렇습니다. 모델을 한 번 내려받은 뒤에는 채팅, 문서 질문, 음성이 휴대폰에서 실행되며 광고와 앱 내 구입이 없습니다. 개인정보 처리방침에는 채팅 내용이 없는 사용 이벤트와 오류 보고서가 외부로 전송된다고 적혀 있습니다.',
+          '게재 정보와 설명서에 따르면 핵심 기능은 그렇습니다. 채팅과 문서 질문이 휴대폰 자체에서 실행되며, 광고와 인앱 구매가 없습니다. Android 받아쓰기는 온라인으로 처리될 수 있습니다.',
         bullets: [
           '[Google Play](https://play.google.com/store/apps/details?id=com.ts.memoryai)와 [App Store](https://apps.apple.com/us/app/memoryai-offline-private-ai/id6758719586)에서 무료.',
           'Gemma, Qwen, Llama, Phi, DeepSeek 같은 GGUF·LiteRT 모델로 채팅할 수 있습니다.',
-          '이용자가 보고, 편집하고, 삭제할 수 있는 선택형 Agent Memory와 문서·이미지 질문.',
-          'PIN, 콘텐츠 필터, 잠긴 모델을 갖춘 자녀 보호 기능.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -2764,24 +2738,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'MemoryAI는 편집 가능한 Agent Memory를 기기에 보관하고 문서 질문, 핸즈프리 음성, 자녀 보호 기능을 더한 비공개 소스 iPhone·Android 앱입니다.',
+            text: 'MemoryAI는 핸즈프리 음성 모드도 제공하는 비공개 소스 모바일 채팅 앱입니다.',
           },
           {
             type: 'plain-terms',
-            text: '앱을 설치하고 모델을 한 번 내려받으면 계정 없이 채팅하고, 대화하고, 내 PDF에 대해 질문할 수 있습니다. 앱이 이용자에 관해 보관하는 선택형 메모리는 휴대폰에 저장되며, 직접 읽고 삭제할 수 있습니다.',
+            text: '요약하면, 설치하고 모델 하나를 내려받은 뒤 입력하거나 말하면 됩니다.',
           },
         ],
         items: [
-          '개발자: Facchinits라는 이름으로 배포하는 개인 개발자 Alessandro Facchini이며, 그 외에 뒤에 있는 회사는 없고 공개된 소스 코드도 없습니다.',
-          '유지보수: App Store에는 2026년 10월 22일 릴리스가, Google Play에는 2026년 10월 25일 업데이트가 표시되므로 방치된 프로젝트 경고는 해당되지 않습니다.',
-          '도달 범위: Google Play 다운로드는 1K+이고 App Store에는 아직 평점이 없어, 공개된 이력이 많지 않은 앱입니다.',
-          '플랫폼: iPhone(iOS 16.4 이상)과 Android이며, App Store에는 Apple M1 이상 Mac도 표시되어 있으나 "macOS용으로 검증되지 않음"이라고 되어 있습니다.',
+          '유지보수: Google Play에는 버전 1.0.89(2026년 12월 16일 업데이트), App Store에는 버전 1.0.66(2026년 11월 10일 출시)이 표시되므로 방치된 프로젝트 경고는 해당되지 않습니다.',
+          '이용 규모: Google Play는 5K+ 다운로드, 미국 App Store는 평점 1건이어서 공개된 이력이 아직 적습니다.',
           '언어: 앱은 영어, 이탈리아어, 독일어, 프랑스어, 스페인어, 포르투갈어로 제공됩니다.',
         ],
         callouts: [
           {
             type: 'note',
-            text: '이 리뷰는 App Store·Google Play 게재 정보, 개발자의 웹사이트와 개인정보 처리방침, 공개 피드백 저장소를 2026년 10월 23일에 확인한 내용을 근거로 합니다. PromptQuorum은 앱을 설치하거나 테스트하거나 벤치마크하지 않았습니다.',
+            text: 'PromptQuorum은 앱을 설치, 테스트, 벤치마크하지 않았습니다.',
           },
         ],
       },
@@ -2789,40 +2761,43 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'what-is-memoryai',
         title: 'MemoryAI란 무엇인가?',
         content: [
-          '**MemoryAI는 클라우드 서비스를 호출하는 대신 오픈 웨이트 언어 모델을 로컬에서 실행하는 모바일 채팅 앱입니다.** 게재 정보에 따르면 모델은 앱에 포함되어 있지 않으며, 앱 내 목록에서 고르거나 Hugging Face의 호환 GGUF 파일을 가져와야 하고, 처음 실행할 때는 내려받기 위해 네트워크 연결이 필요합니다. 추론 엔진은 두 가지로, GGUF 모델에는 llama.cpp, LiteRT 형식 모델에는 Google의 LiteRT(MediaPipe)를 제공합니다. 개발자에 따르면 LiteRT는 Gemma에 한정되지 않으며 Qwen 2.5 1.5B, DeepSeek R1 Distill 1.5B, Phi-4 Mini도 실행합니다.',
-          'App Store 게재 제목은 미국·일본·한국 스토어에서 "MemoryAI: Offline Private AI", 독일에서 "MemoryAI: Private Offline-KI", 브라질에서 "MemoryAI: a IA que lembra"이며, Google Play 패키지는 com.ts.memoryai입니다. 이 앱의 "Agent Memory"는 별도 제품이 아니라 이 앱의 기능입니다.',
+          '**MemoryAI는 클라우드 AI 서비스를 호출하지 않고 오픈 웨이트 언어 모델을 휴대폰에서 실행하는 모바일 채팅 앱입니다.** 앱 파일 자체에는 모델이 없습니다(개인정보 처리방침에 따르면 일부 Android 휴대폰에서는 Google Play가 설치와 함께 첫 모델을 전달합니다). 휴대폰 메모리에 맞춰 첫 모델을 골라 주며, 다른 모델로 바꾸거나 Hugging Face의 호환 GGUF 파일을 가져올 수 있습니다. 첫 실행에는 네트워크 연결이 필요합니다. 추론 엔진은 GGUF 모델용 llama.cpp와 LiteRT 형식 모델용 Google LiteRT(MediaPipe) 두 가지입니다. 개발자에 따르면 LiteRT는 Gemma에 한정되지 않고 Qwen 2.5 1.5B, DeepSeek R1 Distill 1.5B, Phi-4 Mini도 실행합니다.',
+          'App Store 게재명은 미국·일본·한국에서 "MemoryAI: Offline Private AI", 독일에서 "MemoryAI: Private Offline-KI", 브라질과 스페인에서 "MemoryAI: Chat IA Offline"이며, Google Play 패키지는 com.ts.memoryai입니다. "Agent Memory"는 이 앱의 기능이며 별도 제품이 아닙니다. 같은 이름을 쓰는 다른 제품, 예를 들어 App Store에 있는 ABMR Holdings의 회의 녹음 앱 "MemoryAI", Sizze Inc.의 "Memory AI - Assistant & Chat", GitHub의 코딩 도우미용 MemoryAI 서버와도 다릅니다.',
         ],
       },
       getIt: {
         id: 'get-it',
         title: '어디서 받나요?',
         content: [
-          '**MemoryAI는 두 모바일 스토어에서 설치하며, 데스크톱 빌드, 소스 코드, 사이드로드 파일은 제공되지 않습니다.** 아래 두 스토어 링크는 개발자의 사이트와 게재 정보가 사용하는 것입니다.',
+          '**MemoryAI는 두 모바일 스토어에서 설치하며, 데스크톱 빌드나 사이드로드 파일은 제공되지 않습니다.** 아래 두 스토어 링크는 개발자의 사이트와 게재 정보가 사용하는 것입니다.',
         ],
         columns: ['플랫폼', '받는 곳'],
         rows: [
           {
             '플랫폼': 'iPhone',
-            '받는 곳': '[App Store](https://apps.apple.com/us/app/memoryai-offline-private-ai/id6758719586) (iOS 16.4 이상, 198.7 MB)',
+            '받는 곳': '[App Store](https://apps.apple.com/us/app/memoryai-offline-private-ai/id6758719586)(iOS 16.4 이상, 200.4 MB)',
           },
           {
             '플랫폼': 'Android',
-            '받는 곳': '[Google Play](https://play.google.com/store/apps/details?id=com.ts.memoryai)',
+            '받는 곳': '[Google Play](https://play.google.com/store/apps/details?id=com.ts.memoryai) (개발자 웹사이트와 설명서 기준 Android 9 이상)',
           },
           {
             '플랫폼': '웹사이트',
             '받는 곳': '[alessandrofacchini.github.io/memoryai](https://alessandrofacchini.github.io/memoryai/)',
           },
           {
+            '플랫폼': '사용 설명서',
+            '받는 곳': '[MemoryAI 설명서](https://alessandrofacchini.github.io/memoryai/guide/)(Android 앱 1.0.85 기준, iPhone과의 차이 표기)',
+          },
+          {
             '플랫폼': '개인정보 처리방침',
-            '받는 곳': '[memoryai-privacy](https://alessandrofacchini.github.io/memoryai-privacy/) (영어, 이탈리아어판 링크 있음, 2026년 10월 20일 개정)',
+            '받는 곳': '[memoryai-privacy](https://alessandrofacchini.github.io/memoryai-privacy/)(영어·이탈리아어, 2026년 12월 4일 업데이트)',
           },
           {
             '플랫폼': '버그 신고',
-            '받는 곳': '[GitHub 이슈](https://github.com/alessandrofacchini/memoryai-feedback/issues) (피드백 전용, 소스 코드 없음)',
+            '받는 곳': '[GitHub 이슈](https://github.com/alessandrofacchini/memoryai-feedback/issues)',
           },
         ],
-        note: '게재된 버전은 Android 1.0.60(Google Play 게재 정보, 2026년 10월 25일 업데이트)과 iOS 1.0.60(App Store 게재 정보, 2026년 10월 25일 출시)입니다. 리뷰 본문은 1.0.56을 기준으로 작성했으며 Google Play의 1.0.60 업데이트 노트로 보완했습니다. 개발자는 Android 9 이상이 필요하다고 밝혔으나 확인한 Google Play 문구에는 최소 Android 버전이 표시되지 않습니다.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -2833,19 +2808,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           {
             title: '앱 설치',
-            whyItMatters: 'App Store 또는 Google Play에서 MemoryAI를 내려받습니다. 게재 정보에는 계정이 필요 없으며 휴대폰 RAM이 4 GB 이상이어야 한다고 되어 있습니다.',
+            whyItMatters: 'App Store 또는 Google Play에서 MemoryAI를 내려받습니다. 계정이 필요 없으며, Google Play 게재 정보에는 휴대폰 RAM이 4 GB 이상이어야 한다고 되어 있습니다.',
           },
           {
             title: 'Wi-Fi에서 모델 내려받기',
-            whyItMatters: '게재 정보에 따르면 모델은 각각 0.3~4 GB입니다. 2026년 10월 18일 업데이트 노트에는 처음 추천되는 모델이 이제 이용자의 휴대폰에서 잘 실행되는 가장 가벼운 모델이며, 화면을 벗어나도 다운로드가 계속된다고 적혀 있습니다. 1.0.56 업데이트 노트에는 시작 전에 모델 크기와 예상 소요 시간을, 내려받는 동안 남은 양을 보여 주고, 연결이 끊기면 앱이 스스로 이어서 받는다고 적혀 있습니다. Google Play와 App Store의 1.0.60 업데이트 노트에는 첫 모델 다운로드가 Wi-Fi에서 자동으로 시작되고(건너뛰기로 일시 중지), 모델이 기기에 맞는지에 따라 묶여 너무 큰 모델은 요청하기 전까지 숨겨지며, 네트워크로 끊긴 다운로드는 멈춘 지점부터 이어진다고 추가되어 있습니다.',
+            whyItMatters: '설명서에 따르면 앱은 휴대폰 메모리에 따라 모델을 고릅니다. RAM이 8.5 GB를 넘는 Android 폰과 6 GB 이상 iPhone은 Gemma 4 E2B(2.58 GB), 4.5~8.5 GB Android는 Qwen 2.5 1.5B(1.6 GB), 더 작은 Android는 Qwen3 0.6B(397 MB), 그 밖의 iPhone은 Qwen3.5 0.8B(765 MB)입니다. Wi-Fi에서는 다운로드가 자동으로 시작되고 끊겨도 이어받습니다. Google Play는 모델 크기를 0.3~4 GB, 설명서는 약 6 GB까지로 안내합니다.',
           },
           {
             title: '채팅 또는 대화',
-            whyItMatters: '입력하거나 받아쓰기를 하거나, 앱이 듣고 답하고 그 답을 소리 내어 읽어 주는 연속 음성 모드를 켜서 터치 없이 사용합니다.',
+            whyItMatters: '입력하거나 받아쓰거나 연속 음성 모드를 켭니다. 설명서에 따르면 Android 받아쓰기는 Android 음성 인식을 사용해 온라인으로 처리될 수 있으며, Voice Mode는 RAM 6 GB 이상으로 판매된 휴대폰이 필요합니다. iPhone에서는 휴대폰에서 인식합니다. 두 스토어 문구는 음성 입력을 기기 내 전사라고 설명하지만, 설명서의 안내가 더 신중합니다.',
           },
           {
             title: '문서나 이미지 추가',
-            whyItMatters: 'PDF, TXT, Markdown 파일을 가져오거나 사진을 골라 그에 대해 질문합니다.',
+            whyItMatters: '메시지에 PDF나 텍스트 파일 하나를 첨부하거나, 반복해서 물을 파일을 문서 저장소에 추가하거나(임베딩 모델 필요), Vision 표시가 있는 모델로 사진을 고릅니다.',
           },
           {
             title: '필요하면 Agent Memory 켜기',
@@ -2857,44 +2832,49 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-features',
         title: '출처로 확인되는 기능',
         content: [
-          '**아래 항목은 모두 App Store·Google Play 설명 또는 개인정보 처리방침에서 가져온 것입니다.**',
+          '**아래 항목은 모두 스토어 설명, 개발자의 설명서, 개인정보 처리방침에 근거합니다.**',
         ],
         items: [
-          '**두 엔진과 사용자 지정 모델.** 모델별로 llama.cpp 또는 Google의 MediaPipe/LiteRT를 선택하고, Hugging Face의 호환 GGUF 파일을 가져오며, 제한 접근 모델용 Hugging Face 토큰을 저장하고, 다운로드를 일시 중지·재개하며, 모델별로 temperature, top-k, top-p, 최대 토큰 수를 조절할 수 있습니다.',
+          '**모델 설정.** 제한 접근 모델용 Hugging Face 토큰을 저장하고, 다운로드를 일시 중지·재개하며, 모델별로 temperature, top-k, top-p, 최대 토큰 수를 조절할 수 있습니다.',
           '**Agent Memory.** 선택 사항이며, AI가 이용자가 말한 내용을 이용자 자신의 표현으로 기기에 저장하고, 각 메모리를 보고 편집하거나 삭제할 수 있습니다. 1.0.52 노트에는 "이메일 써 줘" 같은 요청은 더 이상 메모리로 저장되지 않는다고 되어 있습니다.',
-          '**문서와 이미지.** PDF, TXT, Markdown 파일에 대한 질문, 비전 모델을 이용한 이미지 분석(여러 장 동시 가능), Google ML Kit를 통한 사진 속 텍스트 인식.',
-          '**음성.** 온디바이스 음성 입력, 텍스트 음성 변환, 연속 핸즈프리 모드.',
+          '**문서와 이미지.** PDF, TXT, Markdown 파일에 대한 질문, 비전 모델을 통한 이미지 분석(여러 장 동시), Google ML Kit를 통한 사진 속 글자 인식을 지원합니다. 설명서에 따르면 첨부 파일은 앞부분 최대 120,000자까지 읽으며, 스캔본이나 암호가 걸린 PDF는 읽을 수 없습니다.',
+          '**음성.** 음성 입력, 소리 내어 읽기, 핸즈프리 연속 모드를 지원합니다. 받아쓰기가 어디에서 처리되는지는 시작 단계에 적었습니다.',
           '**일상 도구.** 채팅 검색, 페르소나 템플릿 20개, 초당 토큰 수로 보여 주는 속도 벤치마크, 컨텍스트 윈도우 표시, 불러온 모델이 GPU와 CPU 중 어디서 실행되는지 보여 주는 화면, Android의 Google Drive 또는 iPhone의 iCloud 백업.',
+          '**웹 검색(선택, 기본값 꺼짐).** Android용으로 안내됩니다. 설정에서 켠 뒤 채팅의 지구본을 누르면 검색해 출처와 함께 답합니다. 개인정보 처리방침에 따르면 메시지의 문구가 You.com으로, 응답이 없으면 Wikipedia로 전송됩니다.',
+          '**도구와 작업.** Android 게재 정보는 Qwen3.5 모델의 계산기와 시계를 언급합니다. 현재 버전의 Google Play 노트는 탭으로 확인하는 캘린더 일정과 알람을 추가했습니다(llama.cpp 엔진, Tools 표시 모델).',
+          '**내 컴퓨터의 더 큰 모델(Android).** 내 네트워크의 PC나 Mac에서 Ollama 또는 LM Studio가 제공하는 모델을 사용할 수 있습니다. 설명서에 따르면 iPhone 앱에는 이 기능이 없습니다.',
         ],
-        note: '두 스토어 설명은 거의 같지만 동일하지는 않습니다. 예를 들어 iOS 설명에는 iCloud 백업이, Android 설명에는 Google Drive가 언급됩니다. 최종 기준은 설치된 빌드입니다.',
+        note: '마지막 세 항목은 Google Play 문구에는 있고 App Store 문구에는 없으며, Android 게재 정보에는 iPhone에 없는 다른 기능도 언급됩니다. 설치한 버전이 최종 기준입니다.',
       },
       kidMode: {
         id: 'kid-mode',
         title: '키즈 모드',
         content: [
-          '**이 앱은 스토어 설명에서 핵심 기능으로 내세우는, PIN으로 보호되는 어린이용 모드를 제공합니다.** 아래 내용은 모두 그 설명에서 나온 것이며, PromptQuorum은 이 모드가 얼마나 견고한지 테스트하지 않았습니다.',
+          '**앱은 PIN으로 보호되는 어린이용 모드를 제공하며, 스토어 설명은 이를 주요 기능으로 소개합니다.** 아래 내용은 같은 출처에 근거합니다. PromptQuorum은 이 모드가 얼마나 견고한지 테스트하지 않았습니다.',
         ],
         items: [
-          '**부모 PIN.** 부모가 PIN을 설정하면 이 모드와 그 설정이 보호됩니다.',
-          '**잠긴 모델.** 사용 중인 모델이 고정되어 있어 아이가 모델을 바꾸거나 설정을 변경할 수 없습니다.',
-          '**콘텐츠 필터.** 부적절한 단어가 모델에 닿기 전에 걸러지며, 안전 프롬프트가 연령에 맞는 답변을 유도합니다.',
+          '**부모 PIN.** 부모가 네 자리 PIN을 설정합니다. 설명서는 잊은 PIN을 앱에서 보여 주거나 재설정할 수 없고, 다섯 번 틀리면 1분을 기다려야 한다고 안내합니다.',
+          '**모델 잠금.** 사용 중인 모델이 고정되며, 설명서에 따르면 모델 탭과 설정 탭은 PIN이 있어야 열립니다.',
+          '**콘텐츠 필터.** 안전하지 않은 단어가 있는 질문에는 부모나 선생님께 물어보라는 고정 답변이 나오고, 안전 프롬프트가 연령에 맞는 답변을 유도합니다.',
           '**가져오기 경고.** 검증되지 않은 가져온 모델이 이 모드에서 실행되기 전에 앱이 경고합니다.',
           '**부모 잠금 해제.** 모드를 끝내지 않고 채팅 화면에서 설정과 문서를 잠시 열 수 있습니다.',
-          '**알림 없음.** 개인정보 처리방침에 따르면 키즈 모드가 켜져 있는 동안 알림은 꺼지며, 모드를 끄면 부모의 선택으로 돌아갑니다. 정책은 이 모드에서도 사용 통계와 오류 보고서가 수집될 수 있다고 덧붙입니다.',
+          '**알림 없음.** 개인정보 처리방침에 따르면 키즈 모드가 켜져 있는 동안 알림은 꺼지며, 모드를 끄면 부모의 선택으로 돌아갑니다. 정책은 이 모드에서도 분석과 오류 전송이 계속될 수 있다고 덧붙입니다.',
+          '**기능 제한.** 설명서와 웹사이트에 따르면 파일, 사진, 마이크, 웹 검색이 제공되지 않고 Agent Memory는 꺼지며 학습·유틸리티 도우미만 표시됩니다.',
+          '**한계.** 개발자는 이 모드가 안전하지 않은 콘텐츠를 줄이지만 없애지는 못한다고 밝히며, 이미 있던 채팅은 목록에 남습니다. Google Play 등급은 "Teen", App Store는 13세 이상입니다.',
         ],
       },
       privacy: {
         id: 'privacy',
         title: '개인정보와 네트워크 사용',
         content: [
-          '**채팅, 문서, 메모리는 기본적으로 기기에 머물며, 개발자는 이 앱에 AI 서버가 없고 채팅 텍스트를 보내지 않는다고 밝힙니다.** Google Play 데이터 보안 항목에는 제3자와 공유하는 데이터가 없다고 되어 있고, 앱 정보와 성능, 기기 또는 기타 ID가 수집될 수 있으며 전송 중 암호화된다고 표시되어 있습니다. App Store 개인정보 보호 라벨에는 분석 목적으로 검색 기록, 기기 ID, 제품 상호작용이, 앱 기능 목적으로 기기 ID, 오류 및 성능 데이터가 나열되어 있으며 모두 이용자와 연결되지 않음으로 표시되어 있습니다.',
-          '[개인정보 처리방침](https://alessandrofacchini.github.io/memoryai-privacy/)(2026년 10월 20일 개정)은 휴대폰 밖으로 나가는 것을 명시합니다. TelemetryDeck로 보내는 사용 이벤트, Sentry로 보내는 오류 보고서, Hugging Face에서의 모델 내려받기입니다. OneSignal을 통한 푸시 알림은 이용자가 앱 내 "알림" 안내를 수락한 경우에만 시작되며, 설정에서 끄면 기기의 구독이 해지됩니다. 광고 캠페인 효과 측정을 위해 두 가지 이벤트(온보딩 완료, 메시지 전송)를 기록하던 Google Analytics for Firebase는 1.0.55 이전 Android 버전에서, 그리고 이전의 앱 내 안내를 수락한 경우에만 작동했습니다. 1.0.55 이후 버전에는 포함되어 있지 않으며, 정책에 따르면 iOS에서는 사용되지 않습니다. 이용자 본인의 Google Drive 또는 iCloud로의 백업은 선택 사항입니다. 개발자는 사용 이벤트에 채팅 내용이 포함되지 않으며(예: "모델을 불러왔음") 오류 보고서에도 채팅이나 문서 내용이 포함되지 않는다고 덧붙입니다. 또한 로컬 데이터는 앱이 암호화하지 않고 기기 자체의 보호에 의존하며, 대화는 이용자가 내보낼 때만 앱 밖으로 나간다고 밝힙니다.',
-          '스토어 설명에는 "앱 내 구입 없음"이라고 되어 있고, 개발자도 PromptQuorum에 앱 내 구입이 없다고 확인해 주었습니다. 처리방침에 있던 구입 관련 이전 단락은 오래된 내용이어서 수정되었습니다. "추적 없음"이라는 문구가 휴대폰 밖으로 아무것도 나가지 않는다는 뜻은 아닙니다. 위의 분석과 오류 보고는 여전히 적용됩니다.',
+          '**채팅, 문서, 메모리는 기본적으로 기기에 저장되며, 개발자는 콘텐츠를 받는 서버가 없다고 밝힙니다.** Google Play 데이터 보안 항목에는 제3자와 공유하는 데이터가 없고, 앱 활동, 앱 정보 및 성능, 기기 또는 기타 ID가 수집될 수 있으며 전송 중 암호화된다고 되어 있습니다. App Store 개인정보 라벨은 분석용으로 검색 기록, 기기 ID, 제품 상호작용을, 기능용으로 기기 ID, 오류, 성능 및 기타 진단 데이터를 열거하며 모두 사용자와 연결되지 않는다고 표시합니다.',
+          '[개인정보 처리방침](https://alessandrofacchini.github.io/memoryai-privacy/)은 네트워크를 쓰는 항목을 열거합니다. TelemetryDeck으로 가는 사용 통계(앱의 무작위 식별자를 해시로 전송), Sentry로 가는 오류 보고서, Hugging Face의 모델 다운로드(Android의 첫 모델은 Google Play 경유 가능), Google ML Kit가 Google에 보내는 기술 사용 데이터, 업데이트 확인입니다. 켠 경우에만 웹 검색, Google Drive 또는 iCloud 백업, 내 컴퓨터의 모델(채팅과 파일이 그 컴퓨터로 전송), 알림이 사용됩니다. 이 밖에 이용자가 직접 보내는 답변 신고(Sentry 경유), 개발자 사이트에서 읽는 작은 설정 파일, 웹 검색 시 붙여 넣은 주소의 페이지 가져오기도 언급합니다. 알림은 1.0.70부터 Firebase Cloud Messaging을 쓰며, iPhone 1.0.66을 포함한 이전 버전은 OneSignal을 사용해 그 무작위 식별자와 마지막으로 불러온 모델 이름도 전달됩니다. Google Analytics for Firebase는 1.0.55 이전 Android 버전에서 동의한 경우에만 작동했습니다. 방침은 앱이 기본적으로 로컬 데이터를 암호화하지 않으며 기기 암호화와 화면 잠금 같은 기기 자체의 보호에 의존한다고도 밝힙니다.',
+          '스토어 설명에는 "인앱 구매 없음"이라고 되어 있고 개발자도 PromptQuorum에 없다고 확인했습니다. App Store 문구에는 "추적 없음"도 있지만, 위 목록에서 보듯 휴대폰에서 아무것도 나가지 않는다는 뜻은 아닙니다.',
         ],
         callouts: [
           {
             type: 'note',
-            text: '이 앱은 소스 코드가 공개되어 있지 않아 위 주장은 어느 것도 코드에서 확인할 수 없으며, PromptQuorum은 네트워크 트래픽을 감사하지 않았습니다. 기밀 데이터를 다루는 분이나 자녀 보호 기능을 설정하는 분은 본인 기기에서 동작을 직접 확인해야 합니다.',
+            text: '위 주장은 어느 것도 코드에서 확인할 수 없으며, PromptQuorum은 네트워크 트래픽을 감사하지 않았습니다. 기밀 데이터를 다루는 분이나 자녀 보호 기능을 설정하는 분은 본인 기기에서 동작을 직접 확인해야 합니다.',
           },
         ],
       },
@@ -2902,7 +2882,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'from-the-maker',
         title: '개발자의 말',
         content: [
-          'MemoryAI의 개발자 Alessandro Facchini가 이 리뷰의 초안을 확인하고 아래 메모를 보내왔습니다. 개발자 본인의 말로 제시하는 것이며, PromptQuorum의 독립적인 편집 평가가 아닙니다. 같은 메시지에 담긴 결제, 데이터 흐름, 엔진, Android 버전에 관한 정정은 이 리뷰에 반영되었습니다:',
+          'MemoryAI 개발자 Alessandro Facchini는 2026년 10월 19일 이 리뷰 초안을 확인하고 당시 앱을 설명하는 아래 글을 보냈습니다. 개발자 본인의 말로 소개하며 PromptQuorum의 독립적인 편집 평가가 아닙니다. 같은 메시지의 구매, 데이터 흐름, 엔진, Android 버전에 관한 정정은 이 리뷰에 반영했습니다.',
           '"저는 자신의 말을 서버에 넘기지 않고 AI 어시스턴트를 쓰고 싶은 사람들을 위해 MemoryAI를 만들었습니다. 모델을 내려받고 나면 인터넷 연결 없이 답하며, 대화는 휴대폰에 남습니다.',
           '이 앱을 이루는 아이디어는 두 가지입니다. 첫째는 눈으로 볼 수 있는 메모리입니다. 앱은 여러분이 말한 내용을 여러분 자신의 표현으로 기억할 수 있고, 그 메모리를 언제든 열어 고치거나 삭제할 수 있습니다. 둘째는 가족 사용입니다. 키즈 모드는 모델과 설정을 부모 PIN 뒤에 잠그고 답변을 나이에 맞게 유지합니다.',
           '무료이며 계정과 광고가 없고 6개 언어를 지원합니다. 저는 이탈리아에서 작은 팀과 함께 개발하고 있으며, 테스터 두 명이 실제 Android 폰과 iPhone에서 새 빌드를 시험합니다. 다음 계획은 모델이 휴대폰에서 쓸 수 있는 도구(현재 테스트 중)와, Android 사용자가 이미 누리는 더 빠른 첫 답변을 iPhone에도 제공하는 것입니다."',
@@ -2913,10 +2893,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-use',
         title: '이런 분께 적합합니다',
         items: [
-          '**클라우드 계정 없이 자신을 기억하는 휴대폰 어시스턴트를 원하는 분.** Agent Memory는 로컬에 저장되며 편집할 수 있습니다.',
-          '**아이가 쓸 오프라인 채팅을 원하는 부모.** 자녀 보호 기능이 포함되어 있지만 그 강도는 검증되지 않았습니다.',
-          '**자신의 PDF와 사진에 대해 비공개로 질문하고 싶은 분.** 문서·이미지 질문이 포함되어 있습니다.',
-          '**자신의 모델을 가져와 쓰고 싶은 이용자.** GGUF 가져오기와 두 엔진은 이미 좋아하는 모델이 있는 분께 맞습니다.',
+          '**자신을 기억하는 휴대폰 어시스턴트를 원하는 분.** 선택형 메모리 기능을 써 볼 만합니다.',
+          '**아이가 쓸 오프라인 채팅을 원하는 부모.** 먼저 어린이용 모드의 한계를 읽어 보십시오.',
+          '**자신의 PDF와 사진에 대해 비공개로 질문하고 싶은 분.** 기본 설정에서는 처리가 휴대폰에서 이루어집니다.',
+          '**자신의 모델을 가져와 쓰고 싶은 이용자.** 직접 가진 파일을 가져올 수 있습니다.',
         ],
       },
       whoShouldNotUse: {
@@ -2925,10 +2905,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**직접 사용해 본 성능.** PromptQuorum은 앱을 실행하지 않았으므로 속도, 배터리 사용량, 답변 품질, 자녀 보호 기능의 실제 강도는 평가하지 않았습니다.',
           '**소스 코드와 라이선스.** 앱은 소스 코드가 공개되어 있지 않으며, 피드백 저장소에는 README와 이슈 트래커만 있습니다.',
-          '**분석과 네트워크 트래픽.** 앱은 소스 코드가 공개되어 있지 않고 PromptQuorum은 네트워크 트래픽을 감사하지 않았으므로, 위의 데이터 흐름은 개발자와 처리방침의 설명입니다.',
-          '**Android 요구 사항.** 개발자는 Android 9 이상이라고 밝혔으나 읽은 Google Play 설명에는 나와 있지 않으며, iOS 최소 버전은 16.4입니다.',
-          '**이력.** 앱이 나온 지 약 7개월이며, Google Play 다운로드는 1K+이고 App Store 평점은 아직 없습니다. 출처에는 지원 약속이 나와 있지 않습니다.',
-          '**매우 큰 모델이 필요한 분께는 맞지 않습니다.** 내려받는 모델은 작으므로, 더 무거운 작업은 컴퓨터에서 하는 편이 맞습니다.',
+          '**분석과 네트워크 트래픽.** PromptQuorum은 네트워크 트래픽을 감사하지 않았으므로, 위의 데이터 흐름은 개발자와 처리방침의 설명입니다.',
+          '**최소 지원 버전.** PromptQuorum은 안내된 최소 요구 사항을 기기에서 확인하지 않았습니다.',
+          '**이력.** 출시된 지 9개월이 안 되었고 Google Play 다운로드 5K+, 미국 App Store 평점 1건입니다. 지원 약속은 자료에 없습니다.',
+          '**휴대폰에서 아주 큰 모델이 필요한 분께는 맞지 않습니다.** 기기에서 실행되는 모델은 작으며, 무거운 작업은 휴대폰만으로는 어렵습니다.',
         ],
       },
       vsAlternatives: {
@@ -2951,18 +2931,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '앱': '[Off Grid](/ko/power-local-llm/off-grid-ai-review)',
-            '플랫폼': 'iOS, Android, Mac, Windows',
-            '가격 / 라이선스': '프리미엄 / MIT',
+            '플랫폼': 'iOS, Android, Mac, Windows, Linux',
+            '가격 / 라이선스': '프리미엄 / MIT / AGPL-3.0',
             '핵심 차이': '휴대폰과 데스크톱에서 쓰는 오픈 소스 오프라인 AI 모음',
           },
           {
             '앱': '[Google AI Edge Gallery](/ko/power-local-llm/google-ai-edge-gallery-review)',
-            '플랫폼': 'iOS, Android',
+            '플랫폼': 'iOS, Android, Mac',
             '가격 / 라이선스': '무료 / Apache 2.0',
             '핵심 차이': 'Google AI Edge 팀이 만든 오픈 소스 온디바이스 앱',
           },
         ],
-        note: '경쟁 앱의 세부 정보는 자주 바뀌므로 각 앱의 현재 가격, 라이선스, 플랫폼은 해당 앱의 게재 정보에서 확인하시기 바랍니다. 이 네 앱 중 MemoryAI만 소스 코드가 공개되어 있지 않습니다.',
+        note: '경쟁 앱의 세부 정보는 자주 바뀌므로 각 앱의 현재 가격, 라이선스, 플랫폼은 해당 앱의 게재 정보에서 확인하시기 바랍니다.',
       },
       faq: {
         id: 'faq',
@@ -2970,23 +2950,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'MemoryAI는 누가 만들었나요?',
-            a: 'Facchinits라는 이름으로 배포하는 Alessandro Facchini이며, 개인정보 처리방침은 Facchinits를 개인정보 처리자(data controller)로 명시합니다.',
-          },
-          {
-            q: 'AI가 기억하는 내용을 편집할 수 있나요?',
-            a: '예. Agent Memory는 선택 사항이며 이용자 자신의 표현으로 기기에 저장되고, 각 항목을 보고, 편집하고, 삭제할 수 있습니다. 작동하려면 임베딩 모델이 필요합니다.',
-          },
-          {
-            q: '내 모델을 쓸 수 있나요?',
-            a: '예. Hugging Face의 호환 GGUF 파일을 가져와 llama.cpp 엔진에서 실행할 수 있고, LiteRT 엔진은 Gemma와, 개발자에 따르면 LiteRT 형식의 Qwen 2.5 1.5B, DeepSeek R1 Distill 1.5B, Phi-4 Mini도 실행합니다.',
+            a: '개인정보 처리방침은 개발자의 상호인 Facchinits를 개인정보 처리자로 명시합니다. 자료에는 다른 회사가 언급되지 않습니다.',
           },
           {
             q: 'Mac에서도 작동하나요?',
-            a: 'App Store에는 Apple M1 이상 Mac이 표시되어 있지만 앱은 "iPhone용으로 설계됨. macOS용으로 검증되지 않음"으로 표시되어 있고, 별도의 데스크톱 빌드는 없습니다.',
+            a: 'App Store에는 macOS 13.3 이상 및 Apple M1 이상 Mac이 표시되어 있지만 앱은 "iPhone용으로 설계됨. macOS용으로 검증되지 않음"으로 표시되어 있고, 별도의 데스크톱 빌드는 없습니다.',
           },
           {
             q: '문제는 어디에 신고하나요?',
-            a: 'GitHub에 있는 개발자의 공개 [피드백 저장소](https://github.com/alessandrofacchini/memoryai-feedback/issues)나 Google Play 게재 정보에 있는 지원 이메일로 신고하시면 됩니다.',
+            a: '설치 표에 공개 이슈 트래커 링크가 있으며, Google Play 게재 정보에는 지원 이메일도 있습니다.',
           },
         ],
       },
@@ -2994,16 +2966,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '결론',
         content:
-          'MemoryAI는 이용자에 관한 편집 가능한 메모리를 기기에 보관하고 자녀 보호 기능을 제공하는 무료 오프라인 모바일 채팅 앱이며, 문서·이미지 질문, 핸즈프리 음성, 두 가지 추론 엔진도 갖추고 있습니다. 또한 업데이트가 잦아서, 이 리뷰를 확인하기 하루 전에도 릴리스가 있었습니다. 반면 소스 코드가 공개되어 있지 않고, 출시된 지 얼마 되지 않았으며, 도달 범위가 작고, 모델이 작은 온디바이스 모델로 제한되며, 개인정보 주장을 코드에서 확인할 수 없습니다. 이 특정 기능들을 원하고 젊은 비공개 소스 앱을 감수할 수 있는 분께 맞으며, 검증 가능한 코드를 원하는 분은 [Private Mind](/ko/power-local-llm/private-mind-review)나 [PocketPal AI](/ko/power-local-llm/pocketpal-ai-review)와 비교해 보시기 바랍니다.',
+          'MemoryAI는 무료 휴대폰 앱치고 기능이 많고 활발히 갱신됩니다. 확인 이틀 전에도 Google Play 업데이트가 있었습니다. 반면 출시가 오래되지 않았고, 이용 규모가 작으며, 휴대폰에서는 작은 모델만 실행되고, 개인정보 관련 설명을 독립적으로 확인할 수 없습니다. 이 기능들이 필요하고 이런 점을 감수할 수 있는 분께 맞습니다. 코드 감사가 중요하다면 [Private Mind](/ko/power-local-llm/private-mind-review)나 [PocketPal AI](/ko/power-local-llm/pocketpal-ai-review)와 비교하십시오.',
       },
       sources: {
         id: 'sources',
         title: '출처',
         items: [
-          '[App Store의 MemoryAI](https://apps.apple.com/us/app/memoryai-offline-private-ai/id6758719586) — 가격, 버전 기록, 요구 사항, 개인정보 보호 라벨, 설명. 2026년 10월 23일 확인.',
-          '[Google Play의 MemoryAI](https://play.google.com/store/apps/details?id=com.ts.memoryai) — 설명, 다운로드 수, 데이터 보안 항목, 마지막 업데이트 날짜. 2026년 10월 23일 확인.',
-          '[MemoryAI 웹사이트](https://alessandrofacchini.github.io/memoryai/) — 개발자가 제공하는 영어·이탈리아어 제품 페이지. 오프라인 사용, 키즈 모드, 기능, 지원 모델을 설명합니다. 2026년 10월 20일 확인.',
-          '[MemoryAI 웹사이트와 개인정보 처리방침](https://alessandrofacchini.github.io/memoryai-privacy/) — 데이터 처리, 네트워크 사용, 권한, 제3자 서비스. 처리방침은 2026년 10월 20일 개정.',
+          '[App Store의 MemoryAI](https://apps.apple.com/us/app/memoryai-offline-private-ai/id6758719586) — 가격, 버전 기록, 요구 사항, 개인정보 보호 라벨, 설명.',
+          '[Google Play의 MemoryAI](https://play.google.com/store/apps/details?id=com.ts.memoryai) — 설명, 업데이트 노트, 다운로드 수, 데이터 보안 항목, 업데이트 날짜.',
+          '[MemoryAI 웹사이트](https://alessandrofacchini.github.io/memoryai/) — 오프라인 사용, 키즈 모드, 기능에 관한 개발자의 제품 페이지.',
+          '[MemoryAI 개인정보 처리방침](https://alessandrofacchini.github.io/memoryai-privacy/) — 데이터 처리, 네트워크 사용, 권한, 제3자 서비스.',
+          '[MemoryAI 사용 설명서](https://alessandrofacchini.github.io/memoryai/guide/)와 [모델 페이지](https://alessandrofacchini.github.io/memoryai/models/) — 설정, 음성, 키즈 모드, 모델 선택에 관한 개발자의 설명.',
           '[GitHub의 memoryai-feedback](https://github.com/alessandrofacchini/memoryai-feedback) — 개발자의 공개 이슈 트래커.',
         ],
       },
