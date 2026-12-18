@@ -7,6 +7,7 @@
 // (godmodeai2025.github.io/AppleMCP) still returned 404 on 2026-12-18 and no source repository was found. Prices: read per storefront, never converted
 // (DE/ES/FR 4,99 €, JA ¥600, KO ₩6,600, PT R$ 24,90; EN/ZH/AR use the US price $3.99).
 
+import { authorPerson } from '@/lib/author'
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
 
@@ -44,7 +45,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Apple Intelligence'],
     current_hardware_mentioned: ['Mac'],
     leadAnswerBlock:
-      '**LocalMCP 2.0 (released 14 November 2026) is a $3.99 Mac App Store app that runs a local MCP server and gives your AI client only the Mac data you approve; it is a connector, not an assistant or a model.** PromptQuorum has not installed or tested it.',
+      '**LocalMCP 2.0 (14 November 2026) is a $3.99 Mac App Store app: a local MCP server giving your AI client only the Mac data you approve, not an assistant.** Every statement here comes from the listing and the developer; PromptQuorum has not installed or tested it.',
     quickAnswerTop: {
       en: {
         question: 'What does LocalMCP do?',
@@ -93,7 +94,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Maintenance: the App Store shows version 2.0, released 14 November 2026, so no stale-project warning applies.',
           'License: proprietary and closed source; no source repository was found.',
           'Cost: one-time purchase, $3.99 on the US store; the AI client you connect is separate.',
-          'Maturity: the version history starts on 3 October 2026, and there are no user ratings yet.',
+          'Maturity: first released on 18 October 2026 (the version history starts on 3 October), and there are no user ratings yet.',
           'Basis: the App Store listing and the developer\'s pages, read 18 December 2026, with no hands-on testing.',
         ],
         callouts: [
@@ -144,7 +145,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pricing',
         title: 'Pricing',
         content: [
-          '**LocalMCP costs $3.99 as a one-time purchase on the US Mac App Store, per the listing and the developer\'s page.**',
+          '**LocalMCP costs $3.99 on the US Mac App Store, per the listing; the developer\'s page calls it a one-time purchase.**',
         ],
         columns: ['Item', 'Cost (USD)'],
         rows: [
@@ -186,7 +187,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'data-access',
         title: 'What It Exposes to Your Client',
         content: [
-          '**Per the App Store description, a connected client can search eight kinds of Mac data, and every write is opt-in.** **Version 2.0 adds an optional knowledge graph source, and note creation and iMessage sending are opt-in as well.**',
+          '**Per the App Store description, a connected client can search seven kinds of Mac data, and every write is opt-in.** **Version 2.0 adds an optional knowledge graph source, and note creation and iMessage sending are opt-in as well.**',
         ],
         columns: ['Source', 'Access per the listing'],
         rows: [
@@ -225,7 +226,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**The listing says LocalMCP needs no extra login, uses sources already set up on your Mac and does not send content to a developer backend; its App Store privacy label reads "Data Not Collected".**',
           'The data still leaves LocalMCP: it passes content to the MCP client you connect, which, in the developer\'s words, may process it locally or send it to its own services. Your privacy therefore depends on the client. The listing adds that on macOS 27 an optional Apple cloud image dialog exists whose processing is not exclusively local.',
-          'The developer\'s privacy notice for LocalMCP, dated 3 October 2026, adds detail. The connection token is kept in the Keychain and stays there after uninstalling; a limited activity history can hold excerpts of requests and results in memory until the app quits; temporary work files and accepted images can remain in local storage. Recordings are transcribed locally with no cloud fallback, although Apple may be contacted to download language models, and the optional image dialog sends the image description to Apple\'s Private Cloud Compute.',
+          'The developer\'s privacy notice for LocalMCP, dated 3 October 2026, adds detail. The connection token is kept in the Keychain and stays there after uninstalling; a limited activity history can hold excerpts of requests and results in memory until the app quits; temporary work files and accepted images can remain in local storage. Recordings are transcribed locally with no cloud fallback, although Apple may be contacted to download language models, and the optional image dialog sends the image description to Apple\'s Private Cloud Compute. It predates versions 1.7 and 2.0.',
         ],
         callouts: [
           { type: 'note', text: 'PromptQuorum has not audited the code or the network traffic. Check the privacy terms of the client you connect.' },
@@ -246,7 +247,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Real behaviour.** PromptQuorum did not run LocalMCP, so search quality, speed and stability are unconfirmed.',
           '**Client compatibility.** The developer says support and setup differ per client; no client was tested here.',
-          '**Longevity and code.** The app is closed source, its version history starts on 3 October 2026, and it has no ratings yet.',
+          '**Longevity and code.** The app is closed source, was first released on 18 October 2026 (version history from 3 October) and has no ratings yet.',
           '**Documentation.** The setup page linked from the developer\'s website points to the github.io address that still returned a 404 page on 18 December 2026.',
         ],
       },
@@ -272,11 +273,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['Project', 'License', 'What it covers', 'Needs'],
         rows: [
           { 'Project': '[iMCP](https://github.com/mattt/iMCP)', 'License': 'MIT', 'What it covers': 'Calendar, Contacts, Mail, Notes, Messages history', 'Needs': 'macOS 15.3 or later' },
-          { 'Project': '[AirMCP](https://github.com/heznpc/AirMCP)', 'License': 'MIT', 'What it covers': 'Mail, Notes, Messages, Finder, Safari', 'Needs': 'macOS; Node 20+ or signed app' },
+          { 'Project': '[AirMCP](https://github.com/heznpc/AirMCP)', 'License': 'MIT', 'What it covers': 'Mail, Notes, Messages, Finder, Safari', 'Needs': 'macOS; Node 20+ (app only up to v2.16.5)' },
           { 'Project': '[apple-mail-mcp (sweetrb)](https://github.com/sweetrb/apple-mail-mcp)', 'License': 'MIT', 'What it covers': 'Apple Mail: read, search, send, manage', 'Needs': 'Node 20+; Automation permission' },
           { 'Project': '[apple-mail-mcp (imdinu)](https://github.com/imdinu/apple-mail-mcp)', 'License': 'GPL-3.0', 'What it covers': 'Apple Mail: list, read, search, extract', 'Needs': 'Full Disk Access' },
         ],
-        note: 'Read on each project\'s GitHub page on 18 December 2026; latest activity: iMCP and AirMCP 18 December, apple-mail-mcp by sweetrb 16 December and by imdinu 1 December 2026. Check write access before connecting: iMCP\'s "Allow tools that make changes" switch starts on for Mail, Calendar, Contacts, Reminders, Shortcuts, Home, Music and Phone. A cloud AI client receives whatever any of these servers return.',
+        note: 'Read on each project\'s GitHub page on 18 December 2026; latest activity: iMCP 18 December, AirMCP 14 December, apple-mail-mcp by sweetrb 16 December and by imdinu 1 December 2026. Check write access before connecting: iMCP\'s "Allow tools that make changes" switch starts on for Mail, Calendar, Contacts, Reminders, Shortcuts, Home, Music and Phone. A cloud AI client receives whatever any of these servers return. AirMCP can also change data (by default it asks before destructive or sensitive actions), and sweetrb\'s server can send real mail unless you set APPLE_MAIL_MCP_MODE to read_only or no_send. Text in an email or note can try to steer the AI, so enable write tools only if you need them.',
       },
       faq: {
         id: 'faq',
@@ -349,7 +350,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       inLanguage: 'en',
       datePublished: '2026-10-24',
       dateModified: '2026-12-18',
-      author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
+      author: authorPerson(),
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Beginner',
       proficiencyLevel: 'Beginner',
@@ -405,7 +406,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Apple Intelligence'],
     current_hardware_mentioned: ['Mac'],
     leadAnswerBlock:
-      '**LocalMCP 2.0 (Update vom 14. November 2026) ist eine Mac-App-Store-App für 4,99 €, die einen lokalen MCP-Server ausführt und Ihrem KI-Client nur freigegebene Mac-Daten gibt; sie ist ein Konnektor, kein Assistent und kein Modell.** PromptQuorum hat sie weder installiert noch getestet.',
+      '**LocalMCP 2.0 (14. November 2026) ist eine Mac-App-Store-App für 4,99 €: ein lokaler MCP-Server, der Ihrem KI-Client nur freigegebene Mac-Daten gibt, kein Assistent.** Jede Aussage stammt aus dem Eintrag und vom Entwickler; PromptQuorum hat die App weder installiert noch getestet.',
     quickAnswerTop: {
       de: {
         question: 'Was macht LocalMCP?',
@@ -454,7 +455,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Pflege: Der App Store zeigt Version 2.0 vom 14. November 2026, daher gilt keine Warnung vor einem verwaisten Projekt.',
           'Lizenz: proprietär und nicht quelloffen; ein Quellcode-Repository wurde nicht gefunden.',
           'Kosten: einmaliger Kauf, 4,99 € im deutschen Store; der angebundene KI-Client kommt separat hinzu.',
-          'Reife: Der Versionsverlauf beginnt am 3. Oktober 2026, und es gibt noch keine Nutzerbewertungen.',
+          'Reife: erstmals am 18. Oktober 2026 veröffentlicht (der Versionsverlauf beginnt am 3. Oktober), noch keine Nutzerbewertungen.',
           'Grundlage: App-Store-Eintrag und Entwicklerseiten, gelesen am 18. Dezember 2026, ohne Praxistest.',
         ],
         callouts: [
@@ -505,7 +506,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pricing',
         title: 'Preise',
         content: [
-          '**LocalMCP kostet laut Eintrag und Entwicklerseite 4,99 € als Einmalkauf im deutschen Mac App Store.**',
+          '**LocalMCP kostet laut Eintrag 4,99 € im deutschen Mac App Store; die Entwicklerseite nennt es einen Einmalkauf.**',
         ],
         columns: ['Posten', 'Kosten (EUR)'],
         rows: [
@@ -547,7 +548,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'data-access',
         title: 'Was Ihr Client sehen kann',
         content: [
-          '**Laut App-Store-Beschreibung kann ein angebundener Client acht Arten von Mac-Daten durchsuchen, und jeder Schreibzugriff ist optional.** **Version 2.0 ergänzt optional einen Wissensgraphen als Quelle, und auch Notizen anlegen und iMessages senden sind optional.**',
+          '**Laut App-Store-Beschreibung kann ein angebundener Client sieben Arten von Mac-Daten durchsuchen, und jeder Schreibzugriff ist optional.** **Version 2.0 ergänzt optional einen Wissensgraphen als Quelle, und auch Notizen anlegen und iMessages senden sind optional.**',
         ],
         columns: ['Quelle', 'Zugriff laut Eintrag'],
         rows: [
@@ -586,7 +587,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Laut Eintrag braucht LocalMCP keinen zusätzlichen Login, nutzt auf dem Mac bereits eingerichtete Quellen und sendet keine Inhalte an ein Entwickler-Backend; das App-Store-Datenschutzlabel lautet „Daten werden nicht erfasst“.**',
           'Die Daten verlassen LocalMCP dennoch: Die App gibt Inhalte an den angebundenen MCP-Client weiter, der sie nach Angaben des Entwicklers lokal verarbeiten oder an eigene Dienste senden kann. Ihr Datenschutz hängt daher vom Client ab. Der Eintrag nennt außerdem für macOS 27 einen optionalen Apple-Cloud-Bilddialog, dessen Verarbeitung nicht ausschließlich lokal erfolgt.',
-          'Die Datenschutzhinweise des Entwicklers zu LocalMCP vom 3. Oktober 2026 ergänzen Details. Das Verbindungstoken liegt im Schlüsselbund und bleibt auch nach der Deinstallation dort; ein begrenzter Aktivitätsverlauf kann Auszüge aus Anfragen und Ergebnissen bis zum Beenden der App im Speicher halten; temporäre Arbeitsdateien und übernommene Bilder können im lokalen Speicher bleiben. Aufnahmen werden lokal ohne Cloud-Ausweichweg transkribiert, für den Download von Sprachmodellen kann aber eine Verbindung zu Apple nötig sein, und der optionale Bilddialog sendet die Bildbeschreibung an Apples Private Cloud Compute.',
+          'Die Datenschutzhinweise des Entwicklers zu LocalMCP vom 3. Oktober 2026 ergänzen Details. Das Verbindungstoken liegt im Schlüsselbund und bleibt auch nach der Deinstallation dort; ein begrenzter Aktivitätsverlauf kann Auszüge aus Anfragen und Ergebnissen bis zum Beenden der App im Speicher halten; temporäre Arbeitsdateien und übernommene Bilder können im lokalen Speicher bleiben. Aufnahmen werden lokal ohne Cloud-Ausweichweg transkribiert, für den Download von Sprachmodellen kann aber eine Verbindung zu Apple nötig sein, und der optionale Bilddialog sendet die Bildbeschreibung an Apples Private Cloud Compute. Sie sind älter als die Versionen 1.7 und 2.0.',
         ],
         callouts: [
           { type: 'note', text: 'PromptQuorum hat weder den Code noch den Netzwerkverkehr geprüft. Lesen Sie die Datenschutzbedingungen des Clients, den Sie anbinden.' },
@@ -607,7 +608,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Tatsächliches Verhalten.** PromptQuorum hat LocalMCP nicht ausgeführt; Suchqualität, Geschwindigkeit und Stabilität sind unbestätigt.',
           '**Client-Kompatibilität.** Laut Entwickler unterscheiden sich Unterstützung und Einrichtung je Client; hier wurde kein Client getestet.',
-          '**Bestand und Code.** Die App ist nicht quelloffen, ihr Versionsverlauf beginnt am 3. Oktober 2026, und sie hat noch keine Bewertungen.',
+          '**Bestand und Code.** Die App ist nicht quelloffen, wurde erstmals am 18. Oktober 2026 veröffentlicht (Versionsverlauf ab 3. Oktober) und hat noch keine Bewertungen.',
           '**Dokumentation.** Die von der Website des Entwicklers verlinkte Einrichtungsseite zeigt auf die github.io-Adresse, die am 18. Dezember 2026 weiterhin eine 404-Seite lieferte.',
         ],
       },
@@ -633,11 +634,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['Projekt', 'Lizenz', 'Abdeckung', 'Voraussetzung'],
         rows: [
           { 'Projekt': '[iMCP](https://github.com/mattt/iMCP)', 'Lizenz': 'MIT', 'Abdeckung': 'Kalender, Kontakte, Mail, Notizen, Nachrichtenverlauf', 'Voraussetzung': 'macOS 15.3 oder neuer' },
-          { 'Projekt': '[AirMCP](https://github.com/heznpc/AirMCP)', 'Lizenz': 'MIT', 'Abdeckung': 'Mail, Notizen, Nachrichten, Finder, Safari', 'Voraussetzung': 'macOS; Node 20+ oder signierte App' },
+          { 'Projekt': '[AirMCP](https://github.com/heznpc/AirMCP)', 'Lizenz': 'MIT', 'Abdeckung': 'Mail, Notizen, Nachrichten, Finder, Safari', 'Voraussetzung': 'macOS; Node 20+ (App nur bis v2.16.5)' },
           { 'Projekt': '[apple-mail-mcp (sweetrb)](https://github.com/sweetrb/apple-mail-mcp)', 'Lizenz': 'MIT', 'Abdeckung': 'Apple Mail: lesen, suchen, senden, verwalten', 'Voraussetzung': 'Node 20+; Automationsfreigabe' },
           { 'Projekt': '[apple-mail-mcp (imdinu)](https://github.com/imdinu/apple-mail-mcp)', 'Lizenz': 'GPL-3.0', 'Abdeckung': 'Apple Mail: auflisten, lesen, suchen, extrahieren', 'Voraussetzung': 'Festplattenvollzugriff' },
         ],
-        note: 'Am 18. Dezember 2026 auf der jeweiligen GitHub-Seite gelesen; letzte Aktivität: iMCP und AirMCP am 18. Dezember, apple-mail-mcp von sweetrb am 16. Dezember und von imdinu am 1. Dezember 2026. Prüfen Sie vor dem Verbinden die Schreibrechte: Der Schalter „Allow tools that make changes“ von iMCP ist für Mail, Calendar, Contacts, Reminders, Shortcuts, Home, Music und Phone anfangs eingeschaltet. Ein Cloud-KI-Client erhält, was diese Server zurückgeben.',
+        note: 'Am 18. Dezember 2026 auf der jeweiligen GitHub-Seite gelesen; letzte Aktivität: iMCP am 18. Dezember, AirMCP am 14. Dezember, apple-mail-mcp von sweetrb am 16. Dezember und von imdinu am 1. Dezember 2026. Prüfen Sie vor dem Verbinden die Schreibrechte: Der Schalter „Allow tools that make changes“ von iMCP ist für Mail, Calendar, Contacts, Reminders, Shortcuts, Home, Music und Phone anfangs eingeschaltet. Ein Cloud-KI-Client erhält, was diese Server zurückgeben. Auch AirMCP kann Daten ändern (standardmäßig fragt es vor löschenden oder sensiblen Aktionen), und der Server von sweetrb kann echte E-Mails senden, solange APPLE_MAIL_MCP_MODE nicht auf read_only oder no_send steht. Text in einer E-Mail oder Notiz kann versuchen, die KI zu steuern; aktivieren Sie Schreibwerkzeuge nur bei Bedarf.',
       },
       faq: {
         id: 'faq',
@@ -734,7 +735,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Apple Intelligence'],
     current_hardware_mentioned: ['Mac'],
     leadAnswerBlock:
-      '**LocalMCP 2.0 (del 14 de noviembre de 2026) es una app de 4,99 € de Mac App Store con un servidor MCP local que entrega a tu cliente de IA solo los datos de Mac autorizados; conecta, no es asistente ni modelo.** PromptQuorum no la ha instalado ni probado.',
+      '**LocalMCP 2.0 (14 de noviembre de 2026), app de 4,99 € de Mac App Store, es un servidor MCP local que da a tu IA solo los datos autorizados, no un asistente.** Cada afirmación procede de la ficha y del desarrollador; PromptQuorum no la ha instalado ni probado.',
     quickAnswerTop: {
       es: {
         question: '¿Qué hace LocalMCP?',
@@ -783,7 +784,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Mantenimiento: la App Store muestra la versión 2.0, publicada el 14 de noviembre de 2026, así que no corresponde ningún aviso de proyecto abandonado.',
           'Licencia: propietaria y de código cerrado; no se encontró ningún repositorio de código.',
           'Coste: compra única, 4,99 € en la tienda española; el cliente de IA que conectes va aparte.',
-          'Madurez: el historial de versiones empieza el 3 de octubre de 2026 y todavía no hay valoraciones de usuarios.',
+          'Madurez: lanzada el 18 de octubre de 2026 (el historial de versiones empieza el 3 de octubre) y aún sin valoraciones de usuarios.',
           'Base: la ficha de la App Store y las páginas del desarrollador, leídas el 18 de diciembre de 2026, sin prueba práctica.',
         ],
         callouts: [
@@ -834,7 +835,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pricing',
         title: 'Precios',
         content: [
-          '**LocalMCP cuesta 4,99 € como compra única en la Mac App Store española, según la ficha y la página del desarrollador.**',
+          '**Según la ficha, LocalMCP cuesta 4,99 € en la Mac App Store española; la página del desarrollador lo describe como compra única.**',
         ],
         columns: ['Elemento', 'Coste (EUR)'],
         rows: [
@@ -876,7 +877,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'data-access',
         title: 'Qué ve tu cliente',
         content: [
-          '**Según la descripción de la App Store, un cliente conectado puede buscar en ocho tipos de datos del Mac, y toda escritura es opcional.** **La versión 2.0 añade como fuente opcional un grafo de conocimiento, y crear notas y enviar iMessage también son opcionales.**',
+          '**Según la descripción de la App Store, un cliente conectado puede buscar en siete tipos de datos del Mac, y toda escritura es opcional.** **La versión 2.0 añade como fuente opcional un grafo de conocimiento, y crear notas y enviar iMessage también son opcionales.**',
         ],
         columns: ['Fuente', 'Acceso según la ficha'],
         rows: [
@@ -915,7 +916,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Según la ficha, LocalMCP no necesita un inicio de sesión adicional, usa las fuentes ya configuradas en tu Mac y no envía contenido a un servidor del desarrollador; su etiqueta de privacidad de la App Store dice «Datos no recopilados».**',
           'Aun así, los datos salen de LocalMCP: la app pasa el contenido al cliente MCP que conectas, que, según el desarrollador, puede procesarlo en local o enviarlo a sus propios servicios. Tu privacidad depende, por tanto, del cliente. La ficha añade que en macOS 27 existe un diálogo opcional de imágenes en la nube de Apple cuyo procesamiento no es exclusivamente local.',
-          'El aviso de privacidad del desarrollador para LocalMCP, fechado el 3 de octubre de 2026, añade detalles. El token de conexión se guarda en el Llavero y permanece allí tras desinstalar; un historial de actividad limitado puede mantener en memoria fragmentos de solicitudes y resultados hasta que se cierra la app; pueden quedar en el almacenamiento local archivos temporales e imágenes aceptadas. Las grabaciones se transcriben en local sin recurrir a la nube, aunque puede ser necesario conectar con Apple para descargar modelos de idioma, y el diálogo de imágenes opcional envía la descripción de la imagen a Private Cloud Compute de Apple.',
+          'El aviso de privacidad del desarrollador para LocalMCP, fechado el 3 de octubre de 2026, añade detalles. El token de conexión se guarda en el Llavero y permanece allí tras desinstalar; un historial de actividad limitado puede mantener en memoria fragmentos de solicitudes y resultados hasta que se cierra la app; pueden quedar en el almacenamiento local archivos temporales e imágenes aceptadas. Las grabaciones se transcriben en local sin recurrir a la nube, aunque puede ser necesario conectar con Apple para descargar modelos de idioma, y el diálogo de imágenes opcional envía la descripción de la imagen a Private Cloud Compute de Apple. Es anterior a las versiones 1.7 y 2.0.',
         ],
         callouts: [
           { type: 'note', text: 'PromptQuorum no ha auditado el código ni el tráfico de red. Revisa las condiciones de privacidad del cliente que conectes.' },
@@ -936,7 +937,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Comportamiento real.** PromptQuorum no ejecutó LocalMCP, así que la calidad de búsqueda, la velocidad y la estabilidad no están confirmadas.',
           '**Compatibilidad de clientes.** Según el desarrollador, el soporte y la configuración varían según el cliente; aquí no se probó ninguno.',
-          '**Continuidad y código.** La app no es de código abierto, su historial de versiones empieza el 3 de octubre de 2026 y aún no tiene valoraciones.',
+          '**Continuidad y código.** La app no es de código abierto, se lanzó el 18 de octubre de 2026 (historial de versiones desde el 3 de octubre) y aún no tiene valoraciones.',
           '**Documentación.** La página de configuración enlazada desde el sitio del desarrollador apunta a la dirección github.io, que el 18 de diciembre de 2026 seguía devolviendo una página 404.',
         ],
       },
@@ -962,11 +963,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['Proyecto', 'Licencia', 'Qué cubre', 'Requiere'],
         rows: [
           { 'Proyecto': '[iMCP](https://github.com/mattt/iMCP)', 'Licencia': 'MIT', 'Qué cubre': 'Calendario, Contactos, Mail, Notas, historial de Mensajes', 'Requiere': 'macOS 15.3 o posterior' },
-          { 'Proyecto': '[AirMCP](https://github.com/heznpc/AirMCP)', 'Licencia': 'MIT', 'Qué cubre': 'Mail, Notas, Mensajes, Finder, Safari', 'Requiere': 'macOS; Node 20+ o app firmada' },
+          { 'Proyecto': '[AirMCP](https://github.com/heznpc/AirMCP)', 'Licencia': 'MIT', 'Qué cubre': 'Mail, Notas, Mensajes, Finder, Safari', 'Requiere': 'macOS; Node 20+ (app solo hasta v2.16.5)' },
           { 'Proyecto': '[apple-mail-mcp (sweetrb)](https://github.com/sweetrb/apple-mail-mcp)', 'Licencia': 'MIT', 'Qué cubre': 'Apple Mail: leer, buscar, enviar, gestionar', 'Requiere': 'Node 20+; permiso de Automatización' },
           { 'Proyecto': '[apple-mail-mcp (imdinu)](https://github.com/imdinu/apple-mail-mcp)', 'Licencia': 'GPL-3.0', 'Qué cubre': 'Apple Mail: listar, leer, buscar, extraer', 'Requiere': 'Acceso total al disco' },
         ],
-        note: 'Leído en la página de GitHub de cada proyecto el 18 de diciembre de 2026; última actividad: iMCP y AirMCP el 18 de diciembre, apple-mail-mcp de sweetrb el 16 de diciembre y el de imdinu el 1 de diciembre de 2026. Revisa los permisos de escritura antes de conectar: el interruptor «Allow tools that make changes» de iMCP viene activado para Mail, Calendar, Contacts, Reminders, Shortcuts, Home, Music y Phone. Un cliente de IA en la nube recibe lo que devuelva cualquiera de estos servidores.',
+        note: 'Leído en la página de GitHub de cada proyecto el 18 de diciembre de 2026; última actividad: iMCP el 18 de diciembre, AirMCP el 14 de diciembre, apple-mail-mcp de sweetrb el 16 de diciembre y el de imdinu el 1 de diciembre de 2026. Revisa los permisos de escritura antes de conectar: el interruptor «Allow tools that make changes» de iMCP viene activado para Mail, Calendar, Contacts, Reminders, Shortcuts, Home, Music y Phone. Un cliente de IA en la nube recibe lo que devuelva cualquiera de estos servidores. AirMCP también puede modificar datos (por defecto pide permiso antes de acciones destructivas o sensibles), y el servidor de sweetrb puede enviar correos reales si no se fija APPLE_MAIL_MCP_MODE en read_only o no_send. El texto de un correo o una nota puede intentar dirigir a la IA: activa la escritura solo si la necesitas.',
       },
       faq: {
         id: 'faq',
@@ -1063,7 +1064,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Apple Intelligence'],
     current_hardware_mentioned: ['Mac'],
     leadAnswerBlock:
-      '**LocalMCP 2.0 (version du 14 novembre 2026) est une app à 4,99 € du Mac App Store avec un serveur MCP local qui ne donne à votre client IA que les données Mac autorisées ; c\'est un connecteur, ni assistant ni modèle.** PromptQuorum ne l\'a ni installée ni testée.',
+      '**LocalMCP 2.0 (14 novembre 2026), app à 4,99 € du Mac App Store, est un serveur MCP local qui ne donne à votre IA que les données autorisées, pas un assistant.** Chaque affirmation provient de la fiche et du développeur ; PromptQuorum n\'a ni installé ni testé l\'application.',
     quickAnswerTop: {
       fr: {
         question: 'Que fait LocalMCP ?',
@@ -1112,7 +1113,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Maintenance : l\'App Store affiche la version 2.0 publiée le 14 novembre 2026 ; aucun avertissement de projet abandonné ne s\'applique.',
           'Licence : propriétaire et non open source ; aucun dépôt de code source n\'a été trouvé.',
           'Coût : achat unique, 4,99 € sur le store français ; le client IA connecté est à part.',
-          'Maturité : l\'historique des versions commence le 3 octobre 2026, et il n\'y a pas encore de notes d\'utilisateurs.',
+          'Maturité : première version le 18 octobre 2026 (l\'historique des versions commence le 3 octobre), pas encore de notes d\'utilisateurs.',
           'Base : la fiche de l\'App Store et les pages du développeur, lues le 18 décembre 2026, sans test pratique.',
         ],
         callouts: [
@@ -1163,7 +1164,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pricing',
         title: 'Tarifs',
         content: [
-          '**LocalMCP coûte 4,99 € en achat unique sur le Mac App Store français, selon la fiche et la page du développeur.**',
+          '**Selon la fiche, LocalMCP coûte 4,99 € sur le Mac App Store français ; la page du développeur parle d\'un achat unique.**',
         ],
         columns: ['Élément', 'Coût (EUR)'],
         rows: [
@@ -1205,7 +1206,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'data-access',
         title: 'Ce que voit votre client',
         content: [
-          '**Selon la description de l\'App Store, un client connecté peut rechercher dans huit types de données du Mac, et toute écriture est facultative.** **La version 2.0 ajoute en option un graphe de connaissances comme source, et la création de notes et l\'envoi d\'iMessages sont aussi facultatifs.**',
+          '**Selon la description de l\'App Store, un client connecté peut rechercher dans sept types de données du Mac, et toute écriture est facultative.** **La version 2.0 ajoute en option un graphe de connaissances comme source, et la création de notes et l\'envoi d\'iMessages sont aussi facultatifs.**',
         ],
         columns: ['Source', 'Accès selon la fiche'],
         rows: [
@@ -1244,7 +1245,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Selon la fiche, LocalMCP n\'exige aucune connexion supplémentaire, utilise les sources déjà configurées sur votre Mac et n\'envoie aucun contenu à un serveur du développeur ; son étiquette de confidentialité de l\'App Store indique « Données non collectées ».**',
           'Les données quittent tout de même LocalMCP : l\'app transmet le contenu au client MCP que vous connectez, qui, selon le développeur, peut le traiter localement ou l\'envoyer à ses propres services. Votre confidentialité dépend donc du client. La fiche ajoute que sous macOS 27 existe une boîte de dialogue facultative d\'images dans le cloud d\'Apple, dont le traitement n\'est pas exclusivement local.',
-          'La notice de confidentialité du développeur pour LocalMCP, datée du 3 octobre 2026, apporte des précisions. Le jeton de connexion est conservé dans le Trousseau et y reste après la désinstallation ; un historique d\'activité limité peut garder en mémoire des extraits de requêtes et de résultats jusqu\'à la fermeture de l\'app ; des fichiers de travail temporaires et des images acceptées peuvent rester dans le stockage local. Les enregistrements sont transcrits en local sans recours au cloud, mais une connexion à Apple peut être nécessaire pour télécharger les modèles de langue, et la boîte de dialogue d\'images facultative envoie la description de l\'image au Private Cloud Compute d\'Apple.',
+          'La notice de confidentialité du développeur pour LocalMCP, datée du 3 octobre 2026, apporte des précisions. Le jeton de connexion est conservé dans le Trousseau et y reste après la désinstallation ; un historique d\'activité limité peut garder en mémoire des extraits de requêtes et de résultats jusqu\'à la fermeture de l\'app ; des fichiers de travail temporaires et des images acceptées peuvent rester dans le stockage local. Les enregistrements sont transcrits en local sans recours au cloud, mais une connexion à Apple peut être nécessaire pour télécharger les modèles de langue, et la boîte de dialogue d\'images facultative envoie la description de l\'image au Private Cloud Compute d\'Apple. Elle est antérieure aux versions 1.7 et 2.0.',
         ],
         callouts: [
           { type: 'note', text: 'PromptQuorum n\'a audité ni le code ni le trafic réseau. Consultez les conditions de confidentialité du client que vous connectez.' },
@@ -1265,7 +1266,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Comportement réel.** PromptQuorum n\'a pas exécuté LocalMCP ; la qualité de recherche, la vitesse et la stabilité ne sont pas confirmées.',
           '**Compatibilité des clients.** Selon le développeur, la prise en charge et l\'installation varient selon le client ; aucun client n\'a été testé ici.',
-          '**Pérennité et code.** L\'app n\'est pas open source, son historique des versions commence le 3 octobre 2026 et elle n\'a pas encore de notes.',
+          '**Pérennité et code.** L\'app n\'est pas open source, est sortie le 18 octobre 2026 (historique des versions depuis le 3 octobre) et n\'a pas encore de notes.',
           '**Documentation.** La page d\'installation liée depuis le site du développeur pointe vers l\'adresse github.io, qui renvoyait encore une page 404 le 18 décembre 2026.',
         ],
       },
@@ -1291,11 +1292,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['Projet', 'Licence', 'Ce qu’il couvre', 'Prérequis'],
         rows: [
           { 'Projet': '[iMCP](https://github.com/mattt/iMCP)', 'Licence': 'MIT', 'Ce qu’il couvre': 'Calendrier, Contacts, Mail, Notes, historique Messages', 'Prérequis': 'macOS 15.3 ou ultérieur' },
-          { 'Projet': '[AirMCP](https://github.com/heznpc/AirMCP)', 'Licence': 'MIT', 'Ce qu’il couvre': 'Mail, Notes, Messages, Finder, Safari', 'Prérequis': 'macOS ; Node 20+ ou app signée' },
+          { 'Projet': '[AirMCP](https://github.com/heznpc/AirMCP)', 'Licence': 'MIT', 'Ce qu’il couvre': 'Mail, Notes, Messages, Finder, Safari', 'Prérequis': 'macOS ; Node 20+ (app jusqu\'à la v2.16.5)' },
           { 'Projet': '[apple-mail-mcp (sweetrb)](https://github.com/sweetrb/apple-mail-mcp)', 'Licence': 'MIT', 'Ce qu’il couvre': 'Apple Mail : lire, chercher, envoyer, gérer', 'Prérequis': 'Node 20+ ; autorisation Automatisation' },
           { 'Projet': '[apple-mail-mcp (imdinu)](https://github.com/imdinu/apple-mail-mcp)', 'Licence': 'GPL-3.0', 'Ce qu’il couvre': 'Apple Mail : lister, lire, chercher, extraire', 'Prérequis': 'Accès complet au disque' },
         ],
-        note: 'Lu sur la page GitHub de chaque projet le 18 décembre 2026 ; dernière activité : iMCP et AirMCP le 18 décembre, apple-mail-mcp de sweetrb le 16 décembre et celui d\'imdinu le 1er décembre 2026. Vérifiez les droits d\'écriture avant de connecter : le réglage « Allow tools that make changes » d\'iMCP est activé au départ pour Mail, Calendar, Contacts, Reminders, Shortcuts, Home, Music et Phone. Un client IA dans le cloud reçoit ce que renvoie l\'un de ces serveurs.',
+        note: 'Lu sur la page GitHub de chaque projet le 18 décembre 2026 ; dernière activité : iMCP le 18 décembre, AirMCP le 14 décembre, apple-mail-mcp de sweetrb le 16 décembre et celui d\'imdinu le 1er décembre 2026. Vérifiez les droits d\'écriture avant de connecter : le réglage « Allow tools that make changes » d\'iMCP est activé au départ pour Mail, Calendar, Contacts, Reminders, Shortcuts, Home, Music et Phone. Un client IA dans le cloud reçoit ce que renvoie l\'un de ces serveurs. AirMCP peut aussi modifier des données (par défaut, il demande confirmation avant les actions destructives ou sensibles), et le serveur de sweetrb peut envoyer de vrais e-mails tant que APPLE_MAIL_MCP_MODE n\'est pas réglé sur read_only ou no_send. Le texte d\'un e-mail ou d\'une note peut tenter de diriger l\'IA : n\'activez l\'écriture qu\'au besoin.',
       },
       faq: {
         id: 'faq',
@@ -1392,7 +1393,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Apple Intelligence'],
     current_hardware_mentioned: ['Mac'],
     leadAnswerBlock:
-      '**LocalMCP 2.0（2026年11月14日更新）は、ローカルMCPサーバーを動かすMac App Storeの¥600のアプリで、許可したMacのデータだけをAIクライアントに渡します。アシスタントでもモデルでもなく、接続役です。** PromptQuorumはインストールも検証もしていません。',
+      '**LocalMCP 2.0（2026年11月14日更新）は、ローカルMCPサーバーを動かすMac App Storeの¥600のアプリで、許可したMacのデータだけをAIクライアントに渡します。アシスタントではありません。** 記載内容はすべて掲載情報と開発元によるもので、PromptQuorumはインストールも検証もしていません。',
     quickAnswerTop: {
       ja: {
         question: 'LocalMCPは何をするアプリですか？',
@@ -1441,7 +1442,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'メンテナンス：App Storeには2026年11月14日公開のバージョン2.0が表示されており、更新停止の警告は該当しません。',
           'ライセンス：プロプライエタリのクローズドソースで、ソースコードのリポジトリは見つかりませんでした。',
           '費用：買い切りで、日本のストアでは¥600です。接続するAIクライアントは別料金です。',
-          '成熟度：バージョン履歴は2026年10月3日に始まり、ユーザー評価はまだありません。',
+          '成熟度：初公開は2026年10月18日（バージョン履歴は10月3日から）で、ユーザー評価はまだありません。',
           '根拠：2026年12月18日に確認したApp Storeの掲載情報と開発元のページで、実機での検証はありません。',
         ],
         callouts: [
@@ -1492,7 +1493,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pricing',
         title: '料金',
         content: [
-          '**LocalMCPは、掲載情報と開発元のページによると、日本のMac App Storeで買い切り¥600です。**',
+          '**掲載情報によると、LocalMCPは日本のMac App Storeで¥600です。開発元のページは買い切りと説明しています。**',
         ],
         columns: ['項目', '費用（JPY）'],
         rows: [
@@ -1534,7 +1535,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'data-access',
         title: 'クライアントに公開される内容',
         content: [
-          '**App Storeの説明によると、接続したクライアントは8種類のMacデータを検索でき、書き込みはすべて任意です。バージョン2.0では任意でナレッジグラフがソースに加わり、メモの作成とiMessageの送信も任意の機能です。**',
+          '**App Storeの説明によると、接続したクライアントは7種類のMacデータを検索でき、書き込みはすべて任意です。バージョン2.0では任意でナレッジグラフがソースに加わり、メモの作成とiMessageの送信も任意の機能です。**',
         ],
         columns: ['ソース', '掲載情報のアクセス内容'],
         rows: [
@@ -1573,7 +1574,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**掲載情報によると、LocalMCPは追加のログインが不要で、Macにすでに設定されたソースを使い、開発元のバックエンドにはコンテンツを送りません。App Storeのプライバシー表示は「データの収集なし」です。**',
           'ただし、データはLocalMCPの外に出ます。アプリは接続したMCPクライアントにコンテンツを渡し、開発元の説明ではクライアントがそれをローカルで処理することも、自社のサービスに送ることもあります。そのためプライバシーはクライアント次第です。掲載情報には、macOS 27向けにAppleのクラウドを使う任意の画像ダイアログがあり、その処理は完全にローカルではないとも記載されています。',
-          '開発元が2026年10月3日付で公開したLocalMCP向けのプライバシー通知には、次の詳細があります。接続トークンはキーチェーンに保存され、アンインストール後も残ります。件数を限ったアクティビティ履歴には、アプリを終了するまで依頼と結果の抜粋がメモリに保持されることがあります。一時作業ファイルや取り込んだ画像はローカルストレージに残ることがあります。録音の文字起こしはローカルで行われクラウドには切り替わりませんが、言語モデルのダウンロードにAppleへの接続が必要な場合があります。任意の画像ダイアログは、画像の説明文をAppleのPrivate Cloud Computeに送ります。',
+          '開発元が2026年10月3日付で公開したLocalMCP向けのプライバシー通知には、次の詳細があります。接続トークンはキーチェーンに保存され、アンインストール後も残ります。件数を限ったアクティビティ履歴には、アプリを終了するまで依頼と結果の抜粋がメモリに保持されることがあります。一時作業ファイルや取り込んだ画像はローカルストレージに残ることがあります。録音の文字起こしはローカルで行われクラウドには切り替わりませんが、言語モデルのダウンロードにAppleへの接続が必要な場合があります。任意の画像ダイアログは、画像の説明文をAppleのPrivate Cloud Computeに送ります。この通知はバージョン1.7と2.0より前のものです。',
         ],
         callouts: [
           { type: 'note', text: 'PromptQuorumはコードもネットワーク通信も監査していません。接続するクライアントのプライバシー条件をご確認ください。' },
@@ -1594,7 +1595,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**実際の動作。** PromptQuorumはLocalMCPを動かしていないため、検索の品質、速度、安定性は未確認です。',
           '**クライアントとの互換性。** 開発元によると、対応状況と設定はクライアントごとに異なります。ここではどのクライアントも検証していません。',
-          '**継続性とコード。** クローズドソースで、バージョン履歴は2026年10月3日に始まり、評価はまだありません。',
+          '**継続性とコード。** クローズドソースで、初公開は2026年10月18日（バージョン履歴は10月3日から）で、評価もまだありません。',
           '**ドキュメント。** 開発元のサイトからリンクされている設定ページは、2026年12月18日も404を返したgithub.ioのアドレスを指しています。',
         ],
       },
@@ -1620,11 +1621,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['プロジェクト', 'ライセンス', '対応範囲', '必要な環境'],
         rows: [
           { 'プロジェクト': '[iMCP](https://github.com/mattt/iMCP)', 'ライセンス': 'MIT', '対応範囲': 'カレンダー、連絡先、メール、メモ、メッセージ履歴', '必要な環境': 'macOS 15.3以降' },
-          { 'プロジェクト': '[AirMCP](https://github.com/heznpc/AirMCP)', 'ライセンス': 'MIT', '対応範囲': 'メール、メモ、メッセージ、Finder、Safari', '必要な環境': 'macOS。Node 20以上か署名済みアプリ' },
+          { 'プロジェクト': '[AirMCP](https://github.com/heznpc/AirMCP)', 'ライセンス': 'MIT', '対応範囲': 'メール、メモ、メッセージ、Finder、Safari', '必要な環境': 'macOS。Node 20以上（アプリはv2.16.5まで）' },
           { 'プロジェクト': '[apple-mail-mcp (sweetrb)](https://github.com/sweetrb/apple-mail-mcp)', 'ライセンス': 'MIT', '対応範囲': 'Apple Mail：閲覧・検索・送信・管理', '必要な環境': 'Node 20以上。オートメーション許可' },
           { 'プロジェクト': '[apple-mail-mcp (imdinu)](https://github.com/imdinu/apple-mail-mcp)', 'ライセンス': 'GPL-3.0', '対応範囲': 'Apple Mail：一覧・閲覧・検索・抽出', '必要な環境': 'フルディスクアクセス' },
         ],
-        note: '2026年12月18日に各プロジェクトのGitHubページで確認しました。最新の活動は、iMCPとAirMCPが12月18日、sweetrb版apple-mail-mcpが12月16日、imdinu版が2026年12月1日です。接続前に書き込み権限を確認してください。iMCPの「Allow tools that make changes」は、Mail、Calendar、Contacts、Reminders、Shortcuts、Home、Music、Phoneで最初からオンです。クラウド型のAIクライアントには、これらのサーバーが返した内容が渡ります。',
+        note: '2026年12月18日に各プロジェクトのGitHubページで確認しました。最新の活動は、iMCPが12月18日、AirMCPが12月14日、sweetrb版apple-mail-mcpが12月16日、imdinu版が2026年12月1日です。接続前に書き込み権限を確認してください。iMCPの「Allow tools that make changes」は、Mail、Calendar、Contacts、Reminders、Shortcuts、Home、Music、Phoneで最初からオンです。クラウド型のAIクライアントには、これらのサーバーが返した内容が渡ります。AirMCPもデータを変更できます（初期設定では破壊的または機密性の高い操作の前に確認します）。sweetrb版はAPPLE_MAIL_MCP_MODEをread_onlyかno_sendにしない限り実際にメールを送信できます。メールやメモ内の文章がAIを誘導することがあるため、書き込みは必要な場合だけ有効にしてください。',
       },
       faq: {
         id: 'faq',
@@ -1721,7 +1722,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Apple Intelligence'],
     current_hardware_mentioned: ['Mac'],
     leadAnswerBlock:
-      '**O LocalMCP 2.0 (versão de 14 de novembro de 2026) é um app de R$ 24,90 da Mac App Store com um servidor MCP local que entrega ao seu cliente de IA apenas os dados do Mac aprovados; conector, não assistente nem modelo.** A PromptQuorum não o instalou nem testou.',
+      '**O LocalMCP 2.0 (14 de novembro de 2026), app de R$ 24,90 da Mac App Store, é um servidor MCP local que entrega à IA só os dados aprovados, não um assistente.** Cada afirmação vem da página do app e do desenvolvedor; a PromptQuorum não instalou nem testou o app.',
     quickAnswerTop: {
       pt: {
         question: 'O que o LocalMCP faz?',
@@ -1770,7 +1771,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Manutenção: a App Store mostra a versão 2.0, publicada em 14 de novembro de 2026, então nenhum aviso de projeto abandonado se aplica.',
           'Licença: proprietária e de código fechado; nenhum repositório de código-fonte foi encontrado.',
           'Custo: compra única, R$ 24,90 na loja brasileira; o cliente de IA conectado é à parte.',
-          'Maturidade: o histórico de versões começa em 3 de outubro de 2026 e ainda não há avaliações de usuários.',
+          'Maturidade: lançado em 18 de outubro de 2026 (o histórico de versões começa em 3 de outubro) e ainda sem avaliações de usuários.',
           'Base: a página da App Store e as páginas do desenvolvedor, lidas em 18 de dezembro de 2026, sem teste prático.',
         ],
         callouts: [
@@ -1821,7 +1822,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pricing',
         title: 'Preços',
         content: [
-          '**O LocalMCP custa R$ 24,90 em compra única na Mac App Store brasileira, segundo a página do app e a do desenvolvedor.**',
+          '**Segundo a página do app, o LocalMCP custa R$ 24,90 na Mac App Store brasileira; a página do desenvolvedor o descreve como compra única.**',
         ],
         columns: ['Item', 'Custo (BRL)'],
         rows: [
@@ -1863,7 +1864,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'data-access',
         title: 'O que seu cliente enxerga',
         content: [
-          '**Segundo a descrição da App Store, um cliente conectado pode pesquisar oito tipos de dados do Mac, e toda escrita é opcional.** **A versão 2.0 acrescenta como fonte opcional um grafo de conhecimento, e criar notas e enviar iMessages também são opcionais.**',
+          '**Segundo a descrição da App Store, um cliente conectado pode pesquisar sete tipos de dados do Mac, e toda escrita é opcional.** **A versão 2.0 acrescenta como fonte opcional um grafo de conhecimento, e criar notas e enviar iMessages também são opcionais.**',
         ],
         columns: ['Fonte', 'Acesso segundo a página'],
         rows: [
@@ -1902,7 +1903,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Segundo a página do app, o LocalMCP não exige login adicional, usa fontes já configuradas no seu Mac e não envia conteúdo a um servidor do desenvolvedor; o rótulo de privacidade da App Store diz “Dados não coletados”.**',
           'Mesmo assim, os dados saem do LocalMCP: o app repassa o conteúdo ao cliente MCP que você conecta, que, nas palavras do desenvolvedor, pode processá-lo localmente ou enviá-lo a seus próprios serviços. Sua privacidade depende, portanto, do cliente. A página acrescenta que no macOS 27 existe uma caixa de diálogo opcional de imagens na nuvem da Apple, cujo processamento não é exclusivamente local.',
-          'O aviso de privacidade do desenvolvedor para o LocalMCP, datado de 3 de outubro de 2026, traz mais detalhes. O token de conexão fica no Chaveiro e permanece lá após a desinstalação; um histórico de atividade limitado pode manter na memória trechos de pedidos e resultados até o app ser encerrado; arquivos temporários e imagens aceitas podem ficar no armazenamento local. As gravações são transcritas localmente sem recorrer à nuvem, embora possa ser preciso conectar à Apple para baixar modelos de idioma, e a caixa de diálogo opcional de imagens envia a descrição da imagem ao Private Cloud Compute da Apple.',
+          'O aviso de privacidade do desenvolvedor para o LocalMCP, datado de 3 de outubro de 2026, traz mais detalhes. O token de conexão fica no Chaveiro e permanece lá após a desinstalação; um histórico de atividade limitado pode manter na memória trechos de pedidos e resultados até o app ser encerrado; arquivos temporários e imagens aceitas podem ficar no armazenamento local. As gravações são transcritas localmente sem recorrer à nuvem, embora possa ser preciso conectar à Apple para baixar modelos de idioma, e a caixa de diálogo opcional de imagens envia a descrição da imagem ao Private Cloud Compute da Apple. Ele é anterior às versões 1.7 e 2.0.',
         ],
         callouts: [
           { type: 'note', text: 'A PromptQuorum não auditou o código nem o tráfego de rede. Confira os termos de privacidade do cliente que você conectar.' },
@@ -1923,7 +1924,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Comportamento real.** A PromptQuorum não executou o LocalMCP, então qualidade de busca, velocidade e estabilidade não estão confirmadas.',
           '**Compatibilidade de clientes.** Segundo o desenvolvedor, suporte e configuração variam por cliente; nenhum foi testado aqui.',
-          '**Longevidade e código.** O app é de código fechado, seu histórico de versões começa em 3 de outubro de 2026 e ainda não há avaliações.',
+          '**Longevidade e código.** O app é de código fechado, foi lançado em 18 de outubro de 2026 (histórico de versões desde 3 de outubro) e ainda não tem avaliações.',
           '**Documentação.** A página de configuração linkada no site do desenvolvedor aponta para o endereço github.io, que em 18 de dezembro de 2026 ainda devolvia uma página 404.',
         ],
       },
@@ -1949,11 +1950,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['Projeto', 'Licença', 'O que cobre', 'Requer'],
         rows: [
           { 'Projeto': '[iMCP](https://github.com/mattt/iMCP)', 'Licença': 'MIT', 'O que cobre': 'Calendário, Contatos, Mail, Notas, histórico de Mensagens', 'Requer': 'macOS 15.3 ou posterior' },
-          { 'Projeto': '[AirMCP](https://github.com/heznpc/AirMCP)', 'Licença': 'MIT', 'O que cobre': 'Mail, Notas, Mensagens, Finder, Safari', 'Requer': 'macOS; Node 20+ ou app assinado' },
+          { 'Projeto': '[AirMCP](https://github.com/heznpc/AirMCP)', 'Licença': 'MIT', 'O que cobre': 'Mail, Notas, Mensagens, Finder, Safari', 'Requer': 'macOS; Node 20+ (app só até a v2.16.5)' },
           { 'Projeto': '[apple-mail-mcp (sweetrb)](https://github.com/sweetrb/apple-mail-mcp)', 'Licença': 'MIT', 'O que cobre': 'Apple Mail: ler, buscar, enviar, gerenciar', 'Requer': 'Node 20+; permissão de Automação' },
           { 'Projeto': '[apple-mail-mcp (imdinu)](https://github.com/imdinu/apple-mail-mcp)', 'Licença': 'GPL-3.0', 'O que cobre': 'Apple Mail: listar, ler, buscar, extrair', 'Requer': 'Acesso total ao disco' },
         ],
-        note: 'Lido na página do GitHub de cada projeto em 18 de dezembro de 2026; última atividade: iMCP e AirMCP em 18 de dezembro, apple-mail-mcp de sweetrb em 16 de dezembro e o de imdinu em 1º de dezembro de 2026. Confira as permissões de escrita antes de conectar: a chave “Allow tools that make changes” do iMCP vem ligada para Mail, Calendar, Contacts, Reminders, Shortcuts, Home, Music e Phone. Um cliente de IA na nuvem recebe o que qualquer um desses servidores devolver.',
+        note: 'Lido na página do GitHub de cada projeto em 18 de dezembro de 2026; última atividade: iMCP em 18 de dezembro, AirMCP em 14 de dezembro, apple-mail-mcp de sweetrb em 16 de dezembro e o de imdinu em 1º de dezembro de 2026. Confira as permissões de escrita antes de conectar: a chave “Allow tools that make changes” do iMCP vem ligada para Mail, Calendar, Contacts, Reminders, Shortcuts, Home, Music e Phone. Um cliente de IA na nuvem recebe o que qualquer um desses servidores devolver. O AirMCP também pode alterar dados (por padrão, pede confirmação antes de ações destrutivas ou sensíveis), e o servidor do sweetrb pode enviar e-mails reais se APPLE_MAIL_MCP_MODE não estiver em read_only ou no_send. O texto de um e-mail ou de uma nota pode tentar conduzir a IA: ative a escrita só se precisar.',
       },
       faq: {
         id: 'faq',
@@ -2050,7 +2051,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Apple Intelligence'],
     current_hardware_mentioned: ['Mac'],
     leadAnswerBlock:
-      '**LocalMCP 2.0 (حُدّث في 14 نوفمبر 2026) تطبيق من Mac App Store بسعر 3.99 دولارًا يشغّل خادم MCP محليًا ويمنح عميل الذكاء الاصطناعي لديك بيانات Mac التي توافق عليها فقط؛ وهو موصّل وليس مساعدًا ولا نموذجًا.** ولم تثبّت PromptQuorum التطبيق ولم تختبره.',
+      '**LocalMCP 2.0 (14 نوفمبر 2026) تطبيق بسعر 3.99 دولارًا من Mac App Store يشغّل خادم MCP محليًا يمنح الذكاء الاصطناعي بيانات Mac التي توافق عليها فقط، وليس مساعدًا.** كل عبارة هنا مصدرها صفحة التطبيق والمطوّر؛ ولم تثبّت PromptQuorum التطبيق ولم تختبره.',
     quickAnswerTop: {
       ar: {
         question: 'ماذا يفعل LocalMCP؟',
@@ -2099,7 +2100,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'الصيانة: يعرض App Store الإصدار 2.0 الصادر في 14 نوفمبر 2026، فلا ينطبق تحذير المشروع المتوقف.',
           'الترخيص: مملوك ومغلق المصدر؛ ولم يُعثر على مستودع للشيفرة المصدرية.',
           'التكلفة: شراء لمرة واحدة، 3.99 دولارًا في المتجر الأمريكي؛ وعميل الذكاء الاصطناعي المربوط يُحتسب بشكل منفصل.',
-          'النضج: يبدأ سجل الإصدارات في 3 أكتوبر 2026 ولا توجد تقييمات للمستخدمين بعد.',
+          'النضج: صدر لأول مرة في 18 أكتوبر 2026 (يبدأ سجل الإصدارات في 3 أكتوبر) ولا توجد تقييمات للمستخدمين بعد.',
           'الأساس: صفحة App Store وصفحات المطوّر كما قُرئت في 18 ديسمبر 2026، دون اختبار عملي.',
         ],
         callouts: [
@@ -2150,7 +2151,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pricing',
         title: 'الأسعار',
         content: [
-          '**يكلّف LocalMCP مبلغ 3.99 دولارًا كشراء لمرة واحدة في Mac App Store الأمريكي، بحسب صفحة التطبيق وصفحة المطوّر.**',
+          '**بحسب صفحة التطبيق، سعر LocalMCP هو 3.99 دولارًا في Mac App Store الأمريكي؛ وتصفه صفحة المطوّر بأنه شراء لمرة واحدة.**',
         ],
         columns: ['البند', 'التكلفة (USD)'],
         rows: [
@@ -2192,7 +2193,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'data-access',
         title: 'ما يراه عميلك',
         content: [
-          '**بحسب وصف App Store، يستطيع العميل المربوط البحث في ثمانية أنواع من بيانات Mac، وكل عملية كتابة اختيارية.** **يضيف الإصدار 2.0 مخطط معرفة كمصدر اختياري، كما أن إنشاء الملاحظات وإرسال iMessage اختياريان أيضًا.**',
+          '**بحسب وصف App Store، يستطيع العميل المربوط البحث في سبعة أنواع من بيانات Mac، وكل عملية كتابة اختيارية.** **يضيف الإصدار 2.0 مخطط معرفة كمصدر اختياري، كما أن إنشاء الملاحظات وإرسال iMessage اختياريان أيضًا.**',
         ],
         columns: ['المصدر', 'الوصول بحسب صفحة التطبيق'],
         rows: [
@@ -2231,7 +2232,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**بحسب صفحة التطبيق، لا يحتاج LocalMCP إلى تسجيل دخول إضافي، ويستخدم المصادر المعدّة أصلًا على جهاز Mac، ولا يرسل المحتوى إلى خادم لدى المطوّر؛ وتقول بطاقة الخصوصية في App Store «لا يتم جمع البيانات».**',
           'ومع ذلك تغادر البيانات LocalMCP: فالتطبيق يمرّر المحتوى إلى عميل MCP الذي تربطه، والذي قد يعالجه محليًا أو يرسله إلى خدماته الخاصة بحسب كلام المطوّر. وعليه تعتمد خصوصيتك على العميل. وتضيف الصفحة أنه في macOS 27 يوجد مربع حوار اختياري لصور سحابة Apple لا تتم معالجته محليًا بالكامل.',
-          'يضيف إشعار الخصوصية الخاص بـ LocalMCP لدى المطوّر، المؤرخ في 3 أكتوبر 2026، تفاصيل أخرى. يُحفظ رمز الاتصال في سلسلة المفاتيح ويبقى فيها بعد إلغاء التثبيت؛ وقد يحتفظ سجل نشاط محدود بمقتطفات من الطلبات والنتائج في الذاكرة حتى إغلاق التطبيق؛ وقد تبقى ملفات عمل مؤقتة وصور مقبولة في التخزين المحلي. يجري تفريغ التسجيلات محليًا دون اللجوء إلى السحابة، لكن قد يلزم الاتصال بـ Apple لتنزيل نماذج اللغة، ويرسل مربع حوار الصور الاختياري وصف الصورة إلى Private Cloud Compute لدى Apple.',
+          'يضيف إشعار الخصوصية الخاص بـ LocalMCP لدى المطوّر، المؤرخ في 3 أكتوبر 2026، تفاصيل أخرى. يُحفظ رمز الاتصال في سلسلة المفاتيح ويبقى فيها بعد إلغاء التثبيت؛ وقد يحتفظ سجل نشاط محدود بمقتطفات من الطلبات والنتائج في الذاكرة حتى إغلاق التطبيق؛ وقد تبقى ملفات عمل مؤقتة وصور مقبولة في التخزين المحلي. يجري تفريغ التسجيلات محليًا دون اللجوء إلى السحابة، لكن قد يلزم الاتصال بـ Apple لتنزيل نماذج اللغة، ويرسل مربع حوار الصور الاختياري وصف الصورة إلى Private Cloud Compute لدى Apple. وهو أقدم من الإصدارين 1.7 و2.0.',
         ],
         callouts: [
           { type: 'note', text: 'لم تدقق PromptQuorum الشيفرة ولا حركة الشبكة. راجع شروط الخصوصية لدى العميل الذي تربطه.' },
@@ -2252,7 +2253,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**السلوك الفعلي.** لم تشغّل PromptQuorum تطبيق LocalMCP، لذا فجودة البحث والسرعة والاستقرار غير مؤكدة.',
           '**توافق العملاء.** يقول المطوّر إن الدعم والإعداد يختلفان من عميل إلى آخر؛ ولم يُختبر أي عميل هنا.',
-          '**الاستمرارية والشيفرة.** التطبيق مغلق المصدر، ويبدأ سجل إصداراته في 3 أكتوبر 2026، ولا توجد له تقييمات بعد.',
+          '**الاستمرارية والشيفرة.** التطبيق مغلق المصدر، وصدر لأول مرة في 18 أكتوبر 2026 (يبدأ سجل الإصدارات في 3 أكتوبر)، ولا توجد له تقييمات بعد.',
           '**التوثيق.** صفحة الإعداد المرتبطة من موقع المطوّر تشير إلى عنوان github.io الذي ظل يعيد صفحة 404 في 18 ديسمبر 2026.',
         ],
       },
@@ -2278,11 +2279,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['المشروع', 'الرخصة', 'ما يغطيه', 'المتطلبات'],
         rows: [
           { 'المشروع': '[iMCP](https://github.com/mattt/iMCP)', 'الرخصة': 'MIT', 'ما يغطيه': 'التقويم وجهات الاتصال وMail والملاحظات وسجل الرسائل', 'المتطلبات': 'macOS 15.3 أو أحدث' },
-          { 'المشروع': '[AirMCP](https://github.com/heznpc/AirMCP)', 'الرخصة': 'MIT', 'ما يغطيه': 'Mail والملاحظات والرسائل وFinder وSafari', 'المتطلبات': 'macOS؛ Node 20+ أو تطبيق موقّع' },
+          { 'المشروع': '[AirMCP](https://github.com/heznpc/AirMCP)', 'الرخصة': 'MIT', 'ما يغطيه': 'Mail والملاحظات والرسائل وFinder وSafari', 'المتطلبات': 'macOS؛ Node 20+ (التطبيق حتى v2.16.5 فقط)' },
           { 'المشروع': '[apple-mail-mcp (sweetrb)](https://github.com/sweetrb/apple-mail-mcp)', 'الرخصة': 'MIT', 'ما يغطيه': 'Apple Mail: قراءة وبحث وإرسال وإدارة', 'المتطلبات': 'Node 20+؛ إذن الأتمتة' },
           { 'المشروع': '[apple-mail-mcp (imdinu)](https://github.com/imdinu/apple-mail-mcp)', 'الرخصة': 'GPL-3.0', 'ما يغطيه': 'Apple Mail: سرد وقراءة وبحث واستخراج', 'المتطلبات': 'الوصول الكامل إلى القرص' },
         ],
-        note: 'قُرئ من صفحة كل مشروع على GitHub في 18 ديسمبر 2026؛ آخر نشاط: iMCP وAirMCP في 18 ديسمبر، وapple-mail-mcp من sweetrb في 16 ديسمبر، ومن imdinu في 1 ديسمبر 2026. راجع أذونات الكتابة قبل الربط: مفتاح «Allow tools that make changes» في iMCP مفعّل من البداية في Mail وCalendar وContacts وReminders وShortcuts وHome وMusic وPhone. ويتلقى عميل الذكاء الاصطناعي السحابي ما يعيده أي من هذه الخوادم.',
+        note: 'قُرئ من صفحة كل مشروع على GitHub في 18 ديسمبر 2026؛ آخر نشاط: iMCP في 18 ديسمبر، وAirMCP في 14 ديسمبر، وapple-mail-mcp من sweetrb في 16 ديسمبر، ومن imdinu في 1 ديسمبر 2026. راجع أذونات الكتابة قبل الربط: مفتاح «Allow tools that make changes» في iMCP مفعّل من البداية في Mail وCalendar وContacts وReminders وShortcuts وHome وMusic وPhone. ويتلقى عميل الذكاء الاصطناعي السحابي ما يعيده أي من هذه الخوادم. يستطيع AirMCP أيضًا تغيير البيانات (ويطلب افتراضيًا التأكيد قبل الإجراءات المتلِفة أو الحساسة)، ويستطيع خادم sweetrb إرسال رسائل بريد حقيقية ما لم تضبط APPLE_MAIL_MCP_MODE على read_only أو no_send. وقد يحاول نص في رسالة أو ملاحظة توجيه الذكاء الاصطناعي، فلا تفعّل الكتابة إلا عند الحاجة.',
       },
       faq: {
         id: 'faq',
@@ -2379,7 +2380,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Apple Intelligence'],
     current_hardware_mentioned: ['Mac'],
     leadAnswerBlock:
-      '**LocalMCP 2.0（2026 年 11 月 14 日更新）是一款售价 $3.99 的 Mac App Store 应用，运行本地 MCP 服务器，只把你批准的 Mac 数据交给 AI 客户端；它是连接器，不是助手，也不是模型。** PromptQuorum 没有安装或测试过它。',
+      '**LocalMCP 2.0（2026 年 11 月 14 日更新）是一款售价 $3.99 的 Mac App Store 应用，运行本地 MCP 服务器，只把你批准的 Mac 数据交给 AI 客户端；它不是助手。** 这里的每项说法都来自商店页面和开发者；PromptQuorum 没有安装或测试过它。',
     quickAnswerTop: {
       zh: {
         question: 'LocalMCP 是做什么的？',
@@ -2428,7 +2429,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '维护情况：App Store 显示版本 2.0 发布于 2026 年 11 月 14 日，因此不适用停止维护的警告。',
           '许可证：专有闭源；未找到源代码仓库。',
           '费用：一次性购买，美国商店售价 $3.99；所连接的 AI 客户端另计。',
-          '成熟度：版本历史始于 2026 年 10 月 3 日，暂无用户评分。',
+          '成熟度：2026 年 10 月 18 日首次发布（版本历史始于 10 月 3 日），暂无用户评分。',
           '依据：2026 年 12 月 18 日查阅的 App Store 页面和开发者页面，未做实际测试。',
         ],
         callouts: [
@@ -2479,7 +2480,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pricing',
         title: '定价',
         content: [
-          '**据商店页面和开发者页面，LocalMCP 在美国 Mac App Store 一次性购买价为 $3.99。**',
+          '**据商店页面，LocalMCP 在美国 Mac App Store 售价 $3.99；开发者页面说明为一次性购买。**',
         ],
         columns: ['项目', '费用（USD）'],
         rows: [
@@ -2521,7 +2522,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'data-access',
         title: '向客户端开放的内容',
         content: [
-          '**据 App Store 描述，已连接的客户端可以搜索八类 Mac 数据，所有写入操作均为可选。2.0 版增加可选的知识图谱来源，新建备忘录和发送 iMessage 也是可选功能。**',
+          '**据 App Store 描述，已连接的客户端可以搜索七类 Mac 数据，所有写入操作均为可选。2.0 版增加可选的知识图谱来源，新建备忘录和发送 iMessage 也是可选功能。**',
         ],
         columns: ['来源', '据商店页面的访问方式'],
         rows: [
@@ -2560,7 +2561,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**据商店页面，LocalMCP 无需额外登录，使用 Mac 上已设置的来源，并且不会把内容发送到开发者的后端；其 App Store 隐私标签为“未收集数据”。**',
           '数据仍会离开 LocalMCP：应用会把内容交给你连接的 MCP 客户端，按开发者的说法，该客户端可能在本地处理，也可能发送到自己的服务。因此你的隐私取决于所用客户端。商店页面还提到，在 macOS 27 上有一个可选的 Apple 云端图像对话框，其处理并非完全在本地进行。',
-          '开发者日期为 2026 年 10 月 3 日的 LocalMCP 隐私说明还提供了细节。连接令牌保存在钥匙串中，卸载后仍然保留；有限的活动记录可能在应用退出前把请求和结果的片段保留在内存中；临时工作文件和接收的图像可能留在本地存储中。录音在本地转写，不会回退到云端，但下载语言模型可能需要连接 Apple；可选的图像对话框会把图像描述发送到 Apple 的 Private Cloud Compute。',
+          '开发者日期为 2026 年 10 月 3 日的 LocalMCP 隐私说明还提供了细节。连接令牌保存在钥匙串中，卸载后仍然保留；有限的活动记录可能在应用退出前把请求和结果的片段保留在内存中；临时工作文件和接收的图像可能留在本地存储中。录音在本地转写，不会回退到云端，但下载语言模型可能需要连接 Apple；可选的图像对话框会把图像描述发送到 Apple 的 Private Cloud Compute。该说明早于 1.7 和 2.0 版。',
         ],
         callouts: [
           { type: 'note', text: 'PromptQuorum 没有审计代码或网络流量。请查看你所连接客户端的隐私条款。' },
@@ -2581,7 +2582,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**实际表现。** PromptQuorum 没有运行 LocalMCP，因此搜索质量、速度和稳定性均未证实。',
           '**客户端兼容性。** 开发者称各客户端的支持和设置不同；这里没有测试任何客户端。',
-          '**长期维护与代码。** 应用闭源，版本历史始于 2026 年 10 月 3 日，尚无评分。',
+          '**长期维护与代码。** 应用闭源，2026 年 10 月 18 日首次发布（版本历史始于 10 月 3 日），尚无评分。',
           '**文档。** 开发者网站所链接的设置页指向的 github.io 地址，在 2026 年 12 月 18 日仍返回 404。',
         ],
       },
@@ -2607,11 +2608,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['项目', '许可证', '覆盖范围', '要求'],
         rows: [
           { '项目': '[iMCP](https://github.com/mattt/iMCP)', '许可证': 'MIT', '覆盖范围': '日历、通讯录、邮件、备忘录、信息历史', '要求': 'macOS 15.3 或更高' },
-          { '项目': '[AirMCP](https://github.com/heznpc/AirMCP)', '许可证': 'MIT', '覆盖范围': '邮件、备忘录、信息、Finder、Safari', '要求': 'macOS；Node 20+ 或已签名应用' },
+          { '项目': '[AirMCP](https://github.com/heznpc/AirMCP)', '许可证': 'MIT', '覆盖范围': '邮件、备忘录、信息、Finder、Safari', '要求': 'macOS；Node 20+（应用仅到 v2.16.5）' },
           { '项目': '[apple-mail-mcp (sweetrb)](https://github.com/sweetrb/apple-mail-mcp)', '许可证': 'MIT', '覆盖范围': 'Apple 邮件：读取、搜索、发送、管理', '要求': 'Node 20+；自动化权限' },
           { '项目': '[apple-mail-mcp (imdinu)](https://github.com/imdinu/apple-mail-mcp)', '许可证': 'GPL-3.0', '覆盖范围': 'Apple 邮件：列出、读取、搜索、提取', '要求': '完全磁盘访问权限' },
         ],
-        note: '2026 年 12 月 18 日读取自各项目的 GitHub 页面；最近活动：iMCP 和 AirMCP 为 12 月 18 日，sweetrb 的 apple-mail-mcp 为 12 月 16 日，imdinu 的为 2026 年 12 月 1 日。连接前请检查写入权限：iMCP 的 “Allow tools that make changes” 开关在 Mail、Calendar、Contacts、Reminders、Shortcuts、Home、Music 和 Phone 中默认开启。云端 AI 客户端会收到这些服务器返回的内容。',
+        note: '2026 年 12 月 18 日读取自各项目的 GitHub 页面；最近活动：iMCP 为 12 月 18 日，AirMCP 为 12 月 14 日，sweetrb 的 apple-mail-mcp 为 12 月 16 日，imdinu 的为 2026 年 12 月 1 日。连接前请检查写入权限：iMCP 的 “Allow tools that make changes” 开关在 Mail、Calendar、Contacts、Reminders、Shortcuts、Home、Music 和 Phone 中默认开启。云端 AI 客户端会收到这些服务器返回的内容。AirMCP 同样可以更改数据（默认在破坏性或敏感操作前请求确认）；sweetrb 的服务器除非把 APPLE_MAIL_MCP_MODE 设为 read_only 或 no_send，否则可以发送真实邮件。邮件或备忘录中的文字可能试图操控 AI，请仅在需要时启用写入工具。',
       },
       faq: {
         id: 'faq',
@@ -2708,7 +2709,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Apple Intelligence'],
     current_hardware_mentioned: ['Mac'],
     leadAnswerBlock:
-      '**LocalMCP 2.0(2026년 11월 14일 업데이트)은 로컬 MCP 서버를 실행하고 승인한 Mac 데이터만 AI 클라이언트에 전달하는 ₩6,600짜리 Mac App Store 앱이며, 어시스턴트나 모델이 아니라 연결 도구입니다.** PromptQuorum은 설치하거나 테스트하지 않았습니다.',
+      '**LocalMCP 2.0(2026년 11월 14일 업데이트)은 로컬 MCP 서버를 실행하고 승인한 Mac 데이터만 AI 클라이언트에 전달하는 ₩6,600짜리 Mac App Store 앱이며, 어시스턴트는 아닙니다.** 여기의 모든 내용은 스토어 정보와 개발사에서 나온 것이며, PromptQuorum은 앱을 설치하거나 테스트하지 않았습니다.',
     quickAnswerTop: {
       ko: {
         question: 'LocalMCP는 무엇을 하나요?',
@@ -2757,7 +2758,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '유지 관리: App Store에는 2026년 11월 14일에 공개된 버전 2.0이 표시되어 있어 방치 프로젝트 경고는 해당되지 않습니다.',
           '라이선스: 독점 라이선스의 비공개 소스이며, 소스 코드 저장소는 찾지 못했습니다.',
           '비용: 일회성 구매이며 한국 스토어 가격은 ₩6,600입니다. 연결하는 AI 클라이언트는 별도입니다.',
-          '성숙도: 버전 기록은 2026년 10월 3일에 시작되며 아직 사용자 평점이 없습니다.',
+          '성숙도: 2026년 10월 18일에 처음 출시되었고(버전 기록은 10월 3일부터) 아직 사용자 평점이 없습니다.',
           '근거: 2026년 12월 18일에 읽은 App Store 정보와 개발사 페이지이며, 직접 테스트는 하지 않았습니다.',
         ],
         callouts: [
@@ -2808,7 +2809,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pricing',
         title: '요금',
         content: [
-          '**스토어 정보와 개발사 페이지에 따르면 LocalMCP는 한국 Mac App Store에서 일회성 구매 ₩6,600입니다.**',
+          '**스토어 정보에 따르면 LocalMCP는 한국 Mac App Store에서 ₩6,600이며, 개발사 페이지는 일회성 구매라고 설명합니다.**',
         ],
         columns: ['항목', '비용(KRW)'],
         rows: [
@@ -2850,7 +2851,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'data-access',
         title: '클라이언트에 공개되는 내용',
         content: [
-          '**App Store 설명에 따르면 연결된 클라이언트는 여덟 종류의 Mac 데이터를 검색할 수 있으며, 모든 쓰기는 선택 사항입니다.** **버전 2.0은 선택 소스로 지식 그래프를 추가하며, 메모 작성과 iMessage 보내기도 선택 기능입니다.**',
+          '**App Store 설명에 따르면 연결된 클라이언트는 일곱 종류의 Mac 데이터를 검색할 수 있으며, 모든 쓰기는 선택 사항입니다.** **버전 2.0은 선택 소스로 지식 그래프를 추가하며, 메모 작성과 iMessage 보내기도 선택 기능입니다.**',
         ],
         columns: ['소스', '스토어 정보상 접근'],
         rows: [
@@ -2889,7 +2890,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**스토어 정보에 따르면 LocalMCP는 추가 로그인이 필요 없고, Mac에 이미 설정된 소스를 사용하며, 개발사 백엔드로 콘텐츠를 보내지 않습니다. App Store 개인정보 보호 표시는 “데이터 수집 안 함”입니다.**',
           '그래도 데이터는 LocalMCP 밖으로 나갑니다. 앱은 연결한 MCP 클라이언트에 콘텐츠를 전달하며, 개발사의 설명대로 이 클라이언트는 로컬에서 처리하거나 자체 서비스로 보낼 수 있습니다. 따라서 개인정보 보호 수준은 클라이언트에 달려 있습니다. 스토어 정보에는 macOS 27에서 Apple 클라우드를 쓰는 선택적 이미지 대화상자가 있고 그 처리는 전적으로 로컬이 아니라는 설명도 있습니다.',
-          '개발사의 2026년 10월 3일자 LocalMCP 개인정보 안내에는 추가 내용이 있습니다. 연결 토큰은 키체인에 저장되며 앱을 삭제해도 남습니다. 제한된 활동 기록에는 앱이 종료될 때까지 요청과 결과의 일부가 메모리에 남을 수 있고, 임시 작업 파일과 받아들인 이미지는 로컬 저장소에 남을 수 있습니다. 녹음은 클라우드로 넘기지 않고 로컬에서 받아쓰지만, 언어 모델을 내려받을 때 Apple에 연결해야 할 수 있으며, 선택적 이미지 대화상자는 이미지 설명을 Apple의 Private Cloud Compute로 보냅니다.',
+          '개발사의 2026년 10월 3일자 LocalMCP 개인정보 안내에는 추가 내용이 있습니다. 연결 토큰은 키체인에 저장되며 앱을 삭제해도 남습니다. 제한된 활동 기록에는 앱이 종료될 때까지 요청과 결과의 일부가 메모리에 남을 수 있고, 임시 작업 파일과 받아들인 이미지는 로컬 저장소에 남을 수 있습니다. 녹음은 클라우드로 넘기지 않고 로컬에서 받아쓰지만, 언어 모델을 내려받을 때 Apple에 연결해야 할 수 있으며, 선택적 이미지 대화상자는 이미지 설명을 Apple의 Private Cloud Compute로 보냅니다. 이 안내는 버전 1.7과 2.0보다 앞선 것입니다.',
         ],
         callouts: [
           { type: 'note', text: 'PromptQuorum은 코드나 네트워크 트래픽을 감사하지 않았습니다. 연결하는 클라이언트의 개인정보 약관을 확인하세요.' },
@@ -2910,7 +2911,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**실제 동작.** PromptQuorum은 LocalMCP를 실행하지 않았으므로 검색 품질, 속도, 안정성은 확인되지 않았습니다.',
           '**클라이언트 호환성.** 개발사에 따르면 지원과 설정은 클라이언트마다 다르며, 여기서는 어떤 클라이언트도 테스트하지 않았습니다.',
-          '**지속성과 코드.** 앱은 비공개 소스이고 버전 기록은 2026년 10월 3일에 시작되며 아직 평점이 없습니다.',
+          '**지속성과 코드.** 앱은 비공개 소스이고 2026년 10월 18일에 처음 출시되었고(버전 기록은 10월 3일부터) 아직 평점이 없습니다.',
           '**문서.** 개발사 사이트에서 링크된 설정 페이지는 2026년 12월 18일에도 404를 반환한 github.io 주소를 가리킵니다.',
         ],
       },
@@ -2923,7 +2924,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '앱': '[Jarvis](/ko/power-local-llm/jarvis-mac-review)', '플랫폼': 'macOS', '가격 / 라이선스': '무료 / 오픈소스', '핵심 차이': '오프라인 중심의 macOS 음성 어시스턴트' },
           { '앱': '[nanobot](/ko/power-local-llm/nanobot-review)', '플랫폼': 'Windows, macOS, Linux', '가격 / 라이선스': '무료 / MIT', '핵심 차이': '메모리와 MCP 도구를 갖춘 셀프호스팅 에이전트' },
           { '앱': '[Odysseus](/ko/power-local-llm/odysseus-review)', '플랫폼': 'Windows, macOS, Linux', '가격 / 라이선스': '무료 / AGPL-3.0', '핵심 차이': '채팅·에이전트·문서용 셀프호스팅 워크스페이스' },
-          { '앱': '[Atomic Bot](/ko/power-local-llm/atomic-bot-review)', '플랫폼': 'Windows, macOS, 웹', '가격 / 라이선스': '프리미엄 / 비상업용', '핵심 차이': 'OpenClaw 에이전트 스택 기반 AI 동료' },
+          { '앱': '[Atomic Bot](/ko/power-local-llm/atomic-bot-review)', '플랫폼': 'Windows, macOS, 웹', '가격 / 라이선스': '부분 유료 / 비상업용', '핵심 차이': 'OpenClaw 에이전트 스택 기반 AI 동료' },
         ],
         note: 'LocalMCP는 어시스턴트가 아니라 클라이언트에 데이터를 공급하는 도구이므로, 이 앱들은 인접한 제품이지 그대로 대체할 수 있는 제품이 아닙니다. 각 앱의 현재 가격, 라이선스, 플랫폼은 해당 앱의 페이지에서 확인하세요.',
       },
@@ -2936,11 +2937,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['프로젝트', '라이선스', '지원 범위', '필요 조건'],
         rows: [
           { '프로젝트': '[iMCP](https://github.com/mattt/iMCP)', '라이선스': 'MIT', '지원 범위': '캘린더, 연락처, 메일, 메모, 메시지 기록', '필요 조건': 'macOS 15.3 이상' },
-          { '프로젝트': '[AirMCP](https://github.com/heznpc/AirMCP)', '라이선스': 'MIT', '지원 범위': '메일, 메모, 메시지, Finder, Safari', '필요 조건': 'macOS. Node 20+ 또는 서명된 앱' },
+          { '프로젝트': '[AirMCP](https://github.com/heznpc/AirMCP)', '라이선스': 'MIT', '지원 범위': '메일, 메모, 메시지, Finder, Safari', '필요 조건': 'macOS. Node 20+ (앱은 v2.16.5까지)' },
           { '프로젝트': '[apple-mail-mcp (sweetrb)](https://github.com/sweetrb/apple-mail-mcp)', '라이선스': 'MIT', '지원 범위': 'Apple 메일: 읽기·검색·보내기·관리', '필요 조건': 'Node 20+. 자동화 권한' },
           { '프로젝트': '[apple-mail-mcp (imdinu)](https://github.com/imdinu/apple-mail-mcp)', '라이선스': 'GPL-3.0', '지원 범위': 'Apple 메일: 목록·읽기·검색·추출', '필요 조건': '전체 디스크 접근 권한' },
         ],
-        note: '2026년 12월 18일에 각 프로젝트의 GitHub 페이지에서 확인했습니다. 최근 활동: iMCP와 AirMCP는 12월 18일, sweetrb의 apple-mail-mcp는 12월 16일, imdinu의 것은 2026년 12월 1일입니다. 연결하기 전에 쓰기 권한을 확인하세요. iMCP의 “Allow tools that make changes” 스위치는 Mail, Calendar, Contacts, Reminders, Shortcuts, Home, Music, Phone에서 처음부터 켜져 있습니다. 클라우드 AI 클라이언트는 이 서버들이 돌려주는 내용을 받습니다.',
+        note: '2026년 12월 18일에 각 프로젝트의 GitHub 페이지에서 확인했습니다. 최근 활동: iMCP는 12월 18일, AirMCP는 12월 14일, sweetrb의 apple-mail-mcp는 12월 16일, imdinu의 것은 2026년 12월 1일입니다. 연결하기 전에 쓰기 권한을 확인하세요. iMCP의 “Allow tools that make changes” 스위치는 Mail, Calendar, Contacts, Reminders, Shortcuts, Home, Music, Phone에서 처음부터 켜져 있습니다. 클라우드 AI 클라이언트는 이 서버들이 돌려주는 내용을 받습니다. AirMCP도 데이터를 바꿀 수 있고(기본값은 파괴적이거나 민감한 작업 전에 확인), sweetrb의 서버는 APPLE_MAIL_MCP_MODE를 read_only나 no_send로 설정하지 않으면 실제 메일을 보낼 수 있습니다. 메일이나 메모 속 문구가 AI를 유도할 수 있으므로 쓰기 도구는 필요할 때만 켜세요.',
       },
       faq: {
         id: 'faq',
