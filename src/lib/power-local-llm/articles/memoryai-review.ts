@@ -411,7 +411,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         answer:
           'Laut Einträgen und Handbuch ja, für den Kern: Chat und Dokumentenfragen laufen auf dem Telefon selbst, ohne Werbung und In-App-Käufe. Das Diktieren unter Android kann online arbeiten.',
         bullets: [
-          'Kostenlos bei [Google Play](https://play.google.com/store/apps/details?id=com.ts.memoryai) und im [App Store](https://apps.apple.com/us/app/memoryai-offline-private-ai/id6758719586).',
+          'Kostenlos bei [Google Play](https://play.google.com/store/apps/details?id=com.ts.memoryai&hl=de) und im [App Store](https://apps.apple.com/de/app/memoryai-offline-private-ai/id6758719586).',
           'Chat mit GGUF- und LiteRT-Modellen wie Gemma, Qwen, Llama, Phi und DeepSeek.',
         ],
         updatedDate: '2026-12',
@@ -479,11 +479,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             'Plattform': 'iPhone',
-            'Bezugsquelle': '[App Store](https://apps.apple.com/us/app/memoryai-offline-private-ai/id6758719586) (iOS 16.4 oder neuer, 200,4 MB)',
+            'Bezugsquelle': '[App Store](https://apps.apple.com/de/app/memoryai-offline-private-ai/id6758719586) (iOS 16.4 oder neuer, 200,4 MB)',
           },
           {
             'Plattform': 'Android',
-            'Bezugsquelle': '[Google Play](https://play.google.com/store/apps/details?id=com.ts.memoryai) (Android 9 oder neuer, laut Website und Handbuch des Entwicklers)',
+            'Bezugsquelle': '[Google Play](https://play.google.com/store/apps/details?id=com.ts.memoryai&hl=de) (Android 9 oder neuer, laut Website und Handbuch des Entwicklers)',
           },
           {
             'Plattform': 'Website',
@@ -491,7 +491,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'Plattform': 'Benutzerhandbuch',
-            'Bezugsquelle': '[MemoryAI-Handbuch](https://alessandrofacchini.github.io/memoryai/guide/) (beschreibt die Android-App, Version 1.0.85, mit Hinweisen zu Abweichungen auf dem iPhone)',
+            'Bezugsquelle': '[MemoryAI-Handbuch](https://alessandrofacchini.github.io/memoryai/de/guide/) (beschreibt die Android-App, Version 1.0.85, mit Hinweisen zu Abweichungen auf dem iPhone)',
           },
           {
             'Plattform': 'Datenschutzerklärung',
@@ -564,7 +564,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Eltern-Entsperrung.** Einstellungen und Dokumente lassen sich vom Chatbildschirm aus vorübergehend öffnen, ohne den Modus zu beenden.',
           '**Keine Benachrichtigungen.** Laut Datenschutzerklärung sind Benachrichtigungen bei aktivem Kindermodus ausgeschaltet; beim Beenden des Modus gilt wieder die Wahl der Eltern. Laut Erklärung können Analyse und Absturzmeldungen dabei weiterlaufen.',
           '**Eingeschränkter Funktionsumfang.** Laut Handbuch und Website werden Dateien, Fotos, Mikrofon und Websuche nicht angeboten, Agent Memory ist ausgeschaltet und nur Lern- und Hilfsassistenten werden angezeigt.',
-          '**Grenzen.** Laut Entwickler verringert der Modus unsichere Inhalte, schließt sie aber nicht aus, und vorhandene Chats bleiben in der Liste. Google Play stuft die App als „Teen“ ein, der App Store ab 13 Jahren.',
+          '**Grenzen.** Laut Entwickler verringert der Modus unsichere Inhalte, schließt sie aber nicht aus, und vorhandene Chats bleiben in der Liste. In Deutschland stuft Google Play die App mit USK ab 16 Jahren ein, der App Store ab 13 Jahren.',
         ],
       },
       privacy: {
@@ -664,6 +664,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Wo melde ich ein Problem?',
             a: 'Die Tabelle unter Bezugsquelle verlinkt den öffentlichen Issue-Tracker; der Google-Play-Eintrag nennt außerdem eine Support-E-Mail.',
           },
+          {
+            q: 'Wie schnell und wie gut antwortet MemoryAI auf dem Telefon?',
+            a: 'Laut der [Modellseite des Entwicklers](https://alessandrofacchini.github.io/memoryai/de/models/) (Stand 8. Dezember 2026, aus anonymen Nutzungsstatistiken) liegt der Median bei 15,7 Token pro Sekunde für Gemma 4 E2B, 6,0 für Qwen 2.5 1.5B und 9,6 für Qwen3 0.6B; bei Gemma 4 E2B reicht die mittlere Hälfte von 4,4 bis 27,7, je nach Telefon. In einem eigenen Test mit 84 Antworten in den sechs App-Sprachen wertete der Entwickler 82 Antworten von Gemma 4 E2B, 71 von Qwen 2.5 1.5B und 63 bis 71 von Qwen3 0.6B als richtig. PromptQuorum hat diese Werte nicht nachgemessen.',
+          },
         ],
       },
       verdict: {
@@ -676,11 +680,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Quellen',
         items: [
-          '[MemoryAI im App Store](https://apps.apple.com/us/app/memoryai-offline-private-ai/id6758719586) — Preis, Versionshistorie, Anforderungen, Datenschutzlabel und Beschreibung.',
-          '[MemoryAI bei Google Play](https://play.google.com/store/apps/details?id=com.ts.memoryai) — Beschreibung, Versionshinweise, Download-Zahl, Abschnitt „Datensicherheit“ und Datum der letzten Aktualisierung.',
+          '[MemoryAI im App Store](https://apps.apple.com/de/app/memoryai-offline-private-ai/id6758719586) — Preis, Versionshistorie, Anforderungen, Datenschutzlabel und Beschreibung.',
+          '[MemoryAI bei Google Play](https://play.google.com/store/apps/details?id=com.ts.memoryai&hl=de) — Beschreibung, Versionshinweise, Download-Zahl, Abschnitt „Datensicherheit“ und Datum der letzten Aktualisierung.',
           '[MemoryAI-Website](https://alessandrofacchini.github.io/memoryai/) — die Produktseite des Entwicklers zu Offline-Nutzung, Kindermodus und Funktionen.',
           '[MemoryAI-Datenschutzerklärung](https://alessandrofacchini.github.io/memoryai-privacy/) — Datenverarbeitung, Netzwerknutzung, Berechtigungen und Drittanbieterdienste.',
-          '[MemoryAI-Benutzerhandbuch](https://alessandrofacchini.github.io/memoryai/guide/) und [Modellseite](https://alessandrofacchini.github.io/memoryai/models/) — die Angaben des Entwicklers zu Einrichtung, Sprache, Kindermodus und Modellwahl.',
+          '[MemoryAI-Benutzerhandbuch](https://alessandrofacchini.github.io/memoryai/de/guide/) und [Modellseite](https://alessandrofacchini.github.io/memoryai/de/models/) — die Angaben des Entwicklers zu Einrichtung, Sprache, Kindermodus und Modellwahl.',
           '[memoryai-feedback auf GitHub](https://github.com/alessandrofacchini/memoryai-feedback) — der öffentliche Issue-Tracker des Entwicklers.',
         ],
       },
@@ -1395,7 +1399,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         answer:
           '掲載情報とマニュアルによれば、基本機能は該当します。チャットと文書への質問は端末そのもので実行され、広告もアプリ内課金もありません。Androidの音声入力はオンラインで処理される場合があります。',
         bullets: [
-          '[Google Play](https://play.google.com/store/apps/details?id=com.ts.memoryai)と[App Store](https://apps.apple.com/us/app/memoryai-offline-private-ai/id6758719586)で無料。',
+          '[Google Play](https://play.google.com/store/apps/details?id=com.ts.memoryai&hl=ja)と[App Store](https://apps.apple.com/jp/app/memoryai-offline-private-ai/id6758719586)で無料。',
           'Gemma、Qwen、Llama、Phi、DeepSeekなどのGGUFおよびLiteRTモデルでチャットできる。',
         ],
         updatedDate: '2026-12',
@@ -1463,11 +1467,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             'プラットフォーム': 'iPhone',
-            '入手先': '[App Store](https://apps.apple.com/us/app/memoryai-offline-private-ai/id6758719586)(iOS 16.4以降、200.4 MB)',
+            '入手先': '[App Store](https://apps.apple.com/jp/app/memoryai-offline-private-ai/id6758719586)(iOS 16.4以降、200.4 MB)',
           },
           {
             'プラットフォーム': 'Android',
-            '入手先': '[Google Play](https://play.google.com/store/apps/details?id=com.ts.memoryai)(開発者の公式サイトとマニュアルによればAndroid 9以降)',
+            '入手先': '[Google Play](https://play.google.com/store/apps/details?id=com.ts.memoryai&hl=ja)(開発者の公式サイトとマニュアルによればAndroid 9以降)',
           },
           {
             'プラットフォーム': 'ウェブサイト',
@@ -1548,7 +1552,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**保護者用ロック解除。** チャット画面から、モードを終了せずに設定とドキュメントを一時的に開けます。',
           '**通知なし。** プライバシーポリシーによれば、キッズモードの間は通知がオフになり、モードをオフにすると保護者の選択に戻ります。同ポリシーは、このモードでも分析とクラッシュ送信が続く場合があるとしています。',
           '**機能の制限。** マニュアルと公式サイトによれば、ファイル、写真、マイク、Web検索は使えず、Agent Memoryはオフになり、学習系と実用系のアシスタントだけが表示されます。',
-          '**限界。** 開発者は、このモードは有害な内容を減らすものの完全には排除できないとしており、端末に既にあるチャットは一覧に残ります。Google Playの区分は「Teen」、App Storeは13歳以上です。',
+          '**限界。** 開発者は、このモードは有害な内容を減らすものの完全には排除できないとしており、端末に既にあるチャットは一覧に残ります。日本のストアの年齢区分は、Google Playが12歳以上、App Storeが13歳以上です。',
         ],
       },
       privacy: {
@@ -1648,6 +1652,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: '問題はどこに報告すればよいですか?',
             a: '入手方法の表に公開イシュートラッカーへのリンクがあり、Google Playの掲載情報にはサポート用メールアドレスも記載されています。',
           },
+          {
+            q: 'MemoryAIは日本語で使えますか?',
+            a: 'アプリの画面は日本語に対応していません。ストアに記載された言語は英語、イタリア語、ドイツ語、フランス語、スペイン語、ポルトガル語で、[開発者のマニュアル](https://alessandrofacchini.github.io/memoryai/guide/)によれば音声機能もアプリの言語に従います。[App Storeのバージョン履歴](https://apps.apple.com/jp/app/id6758719586)(1.0.52)では、iPhoneの言語が非対応の場合、アプリと音声認識は英語が既定になります。マニュアルには、使いたい言語などを指示文に書いた自分用のアシスタントを作る方法がありますが、日本語の回答品質は情報源で確認できません。Agent Memoryを使う場合、埋め込みモデルのGeckoは英語のみ、EmbeddingGemmaは100以上の言語に対応すると表示されます(2026年12月18日確認)。',
+          },
+          {
+            q: 'キッズモードのフィルターは日本語にも効きますか?',
+            a: '[開発者の公式サイト](https://alessandrofacchini.github.io/memoryai/)は、不適切な単語や話題のフィルターがアプリの6言語で働くと案内しており、日本語はその6言語に含まれません(2026年12月18日確認)。お子さまが日本語で入力する場合はフィルターに頼らず、そばで見守ってください。',
+          },
+          {
+            q: 'スマートフォンでの応答速度はどのくらいですか?',
+            a: '[開発者のモデルページ](https://alessandrofacchini.github.io/memoryai/models/)は、匿名の利用統計をもとにした中央値として、Gemma 4 E2Bが毎秒15.7トークン、Qwen 2.5 1.5Bが6.0トークン、Qwen3 0.6Bが9.6トークンと公開しています(2026年12月8日時点)。Gemma 4 E2Bは中央の半数が4.4〜27.7トークンと、端末による差が大きくなっています。開発者の公表値であり、PromptQuorumが測定したものではありません。',
+          },
         ],
       },
       verdict: {
@@ -1660,8 +1676,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: '出典',
         items: [
-          '[App StoreのMemoryAI](https://apps.apple.com/us/app/memoryai-offline-private-ai/id6758719586) — 価格、バージョン履歴、要件、プライバシーラベル、説明文。',
-          '[Google PlayのMemoryAI](https://play.google.com/store/apps/details?id=com.ts.memoryai) — 説明文、リリースノート、ダウンロード数、Data safety、更新日。',
+          '[App StoreのMemoryAI](https://apps.apple.com/jp/app/memoryai-offline-private-ai/id6758719586) — 価格、バージョン履歴、要件、プライバシーラベル、説明文。',
+          '[Google PlayのMemoryAI](https://play.google.com/store/apps/details?id=com.ts.memoryai&hl=ja) — 説明文、リリースノート、ダウンロード数、Data safety、更新日。',
           '[MemoryAI公式サイト](https://alessandrofacchini.github.io/memoryai/) — オフライン利用、キッズモード、機能に関する開発者の製品ページ。',
           '[MemoryAIのプライバシーポリシー](https://alessandrofacchini.github.io/memoryai-privacy/) — データの扱い、通信、権限、第三者サービス。',
           '[MemoryAIユーザーマニュアル](https://alessandrofacchini.github.io/memoryai/guide/)と[モデルページ](https://alessandrofacchini.github.io/memoryai/models/) — 設定、音声、キッズモード、モデル選択に関する開発者の説明。',
@@ -2707,7 +2723,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         answer:
           '게재 정보와 설명서에 따르면 핵심 기능은 그렇습니다. 채팅과 문서 질문이 휴대폰 자체에서 실행되며, 광고와 인앱 구매가 없습니다. Android 받아쓰기는 온라인으로 처리될 수 있습니다.',
         bullets: [
-          '[Google Play](https://play.google.com/store/apps/details?id=com.ts.memoryai)와 [App Store](https://apps.apple.com/us/app/memoryai-offline-private-ai/id6758719586)에서 무료.',
+          '[Google Play](https://play.google.com/store/apps/details?id=com.ts.memoryai&hl=ko)와 [App Store](https://apps.apple.com/kr/app/memoryai-offline-private-ai/id6758719586)에서 무료.',
           'Gemma, Qwen, Llama, Phi, DeepSeek 같은 GGUF·LiteRT 모델로 채팅할 수 있습니다.',
         ],
         updatedDate: '2026-12',
@@ -2775,11 +2791,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             '플랫폼': 'iPhone',
-            '받는 곳': '[App Store](https://apps.apple.com/us/app/memoryai-offline-private-ai/id6758719586)(iOS 16.4 이상, 200.4 MB)',
+            '받는 곳': '[App Store](https://apps.apple.com/kr/app/memoryai-offline-private-ai/id6758719586)(iOS 16.4 이상, 200.4 MB)',
           },
           {
             '플랫폼': 'Android',
-            '받는 곳': '[Google Play](https://play.google.com/store/apps/details?id=com.ts.memoryai) (개발자 웹사이트와 설명서 기준 Android 9 이상)',
+            '받는 곳': '[Google Play](https://play.google.com/store/apps/details?id=com.ts.memoryai&hl=ko) (개발자 웹사이트와 설명서 기준 Android 9 이상)',
           },
           {
             '플랫폼': '웹사이트',
@@ -2860,7 +2876,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**부모 잠금 해제.** 모드를 끝내지 않고 채팅 화면에서 설정과 문서를 잠시 열 수 있습니다.',
           '**알림 없음.** 개인정보 처리방침에 따르면 키즈 모드가 켜져 있는 동안 알림은 꺼지며, 모드를 끄면 부모의 선택으로 돌아갑니다. 정책은 이 모드에서도 분석과 오류 전송이 계속될 수 있다고 덧붙입니다.',
           '**기능 제한.** 설명서와 웹사이트에 따르면 파일, 사진, 마이크, 웹 검색이 제공되지 않고 Agent Memory는 꺼지며 학습·유틸리티 도우미만 표시됩니다.',
-          '**한계.** 개발자는 이 모드가 안전하지 않은 콘텐츠를 줄이지만 없애지는 못한다고 밝히며, 이미 있던 채팅은 목록에 남습니다. Google Play 등급은 "Teen", App Store는 13세 이상입니다.',
+          '**한계.** 개발자는 이 모드가 안전하지 않은 콘텐츠를 줄이지만 없애지는 못한다고 밝히며, 이미 있던 채팅은 목록에 남습니다. 한국 스토어의 연령 등급은 Google Play와 App Store 모두 12세 이상입니다.',
         ],
       },
       privacy: {
@@ -2960,6 +2976,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: '문제는 어디에 신고하나요?',
             a: '설치 표에 공개 이슈 트래커 링크가 있으며, Google Play 게재 정보에는 지원 이메일도 있습니다.',
           },
+          {
+            q: 'MemoryAI는 한국어를 지원합니까?',
+            a: '앱 화면은 한국어를 지원하지 않습니다. 스토어에 표시된 언어는 영어, 이탈리아어, 독일어, 프랑스어, 스페인어, 포르투갈어이며, [개발자 설명서](https://alessandrofacchini.github.io/memoryai/guide/)에 따르면 음성 기능도 앱 언어를 따릅니다. [App Store 버전 기록](https://apps.apple.com/kr/app/id6758719586)(1.0.52)에 따르면 iPhone 언어가 지원 대상이 아니면 앱과 음성 인식은 영어가 기본값입니다. 설명서에는 원하는 언어 등을 지시문에 적은 나만의 도우미를 만드는 방법이 있지만, 한국어 답변 품질은 출처에서 확인되지 않습니다. Agent Memory를 쓸 경우 임베딩 모델 가운데 Gecko는 영어 전용이고 EmbeddingGemma는 100개 이상의 언어를 지원한다고 표시됩니다(2026년 12월 18일 확인).',
+          },
+          {
+            q: '키즈 모드의 필터는 한국어에도 적용됩니까?',
+            a: '[개발자 웹사이트](https://alessandrofacchini.github.io/memoryai/)는 안전하지 않은 단어와 주제의 필터가 앱의 6개 언어에서 작동한다고 안내하며, 한국어는 그 6개에 포함되지 않습니다(2026년 12월 18일 확인). 따라서 아이가 한국어로 입력하는 경우 필터에 의존해서는 안 되며, 곁에서 함께 사용해야 합니다.',
+          },
+          {
+            q: '휴대폰에서 답변 속도는 어느 정도입니까?',
+            a: '[개발자의 모델 페이지](https://alessandrofacchini.github.io/memoryai/models/)는 익명 사용 통계를 바탕으로 중앙값을 Gemma 4 E2B 초당 15.7토큰, Qwen 2.5 1.5B 6.0토큰, Qwen3 0.6B 9.6토큰으로 공개합니다(2026년 12월 8일 기준). Gemma 4 E2B는 중간 절반의 범위가 4.4~27.7토큰으로 휴대폰에 따라 차이가 큽니다. 이는 개발자가 낸 수치이며 PromptQuorum이 측정한 값이 아닙니다.',
+          },
         ],
       },
       verdict: {
@@ -2972,8 +3000,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: '출처',
         items: [
-          '[App Store의 MemoryAI](https://apps.apple.com/us/app/memoryai-offline-private-ai/id6758719586) — 가격, 버전 기록, 요구 사항, 개인정보 보호 라벨, 설명.',
-          '[Google Play의 MemoryAI](https://play.google.com/store/apps/details?id=com.ts.memoryai) — 설명, 업데이트 노트, 다운로드 수, 데이터 보안 항목, 업데이트 날짜.',
+          '[App Store의 MemoryAI](https://apps.apple.com/kr/app/memoryai-offline-private-ai/id6758719586) — 가격, 버전 기록, 요구 사항, 개인정보 보호 라벨, 설명.',
+          '[Google Play의 MemoryAI](https://play.google.com/store/apps/details?id=com.ts.memoryai&hl=ko) — 설명, 업데이트 노트, 다운로드 수, 데이터 보안 항목, 업데이트 날짜.',
           '[MemoryAI 웹사이트](https://alessandrofacchini.github.io/memoryai/) — 오프라인 사용, 키즈 모드, 기능에 관한 개발자의 제품 페이지.',
           '[MemoryAI 개인정보 처리방침](https://alessandrofacchini.github.io/memoryai-privacy/) — 데이터 처리, 네트워크 사용, 권한, 제3자 서비스.',
           '[MemoryAI 사용 설명서](https://alessandrofacchini.github.io/memoryai/guide/)와 [모델 페이지](https://alessandrofacchini.github.io/memoryai/models/) — 설정, 음성, 키즈 모드, 모델 선택에 관한 개발자의 설명.',
