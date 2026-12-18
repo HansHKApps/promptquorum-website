@@ -108881,5 +108881,86 @@
       "period": "28 days to 2026-12-18 (de)"
     },
     "deployedAt": null
+  },
+  {
+    "id": "317b7135-c4fd-4244-b7ce-d93b50b91a8f",
+    "slug": "/power-local-llm/obscurify-review",
+    "date": "2026-12-18T12:04:52.251Z",
+    "fields": [
+      {
+        "field": "en.metaDescription",
+        "old": "Obscurify.ai review: anonymous AI chat with random account numbers, blind-voucher payments and an optional in-browser local mode. Plans and privacy claims.",
+        "new": "Is Obscurify.ai safe? It asks for no email, but model providers see cloud prompts. Review of free chat, paid plans, Android app and local mode."
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Obscurify.ai-Rezension: anonymer KI-Chat mit zufälliger Kontonummer, Blind-Gutscheinen und optionalem lokalem Modus im Browser. Tarife und Datenschutz.",
+        "new": "Ist Obscurify.ai sicher? Rezension zu kostenlosem Gast-Chat, Bezahltarifen, Android-App, lokalem Modus und dem, was laut Datenschutz protokolliert wird."
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Reseña de Obscurify.ai: chat de IA anónimo con número de cuenta aleatorio, vales ciegos y modo local opcional en el navegador. Planes y privacidad.",
+        "new": "¿Es seguro Obscurify.ai? Reseña del chat de invitado gratis, los planes de pago, la app Android, el modo local y lo que se registra según su política."
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Test d\\'Obscurify.ai : chat IA anonyme, compte aléatoire, bons aveugles et mode local optionnel dans le navigateur. Offres, confidentialité et limites.",
+        "new": "Obscurify.ai est-il sûr ? Avis sur le chat invité gratuit, les offres payantes, l\\'application Android, le mode local et les données journalisées."
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "Obscurify.aiレビュー：匿名AIチャットとローカルモード",
+        "new": "Obscurify.aiレビュー：匿名AIチャットの安全性"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "Obscurify.aiレビュー：ランダムなアカウント番号、ブラインドバウチャー決済、ブラウザ内ローカルモードを備えた匿名AIチャット。料金、プライバシー、未検証の点を解説します。",
+        "new": "Obscurify.aiは安全か。無料のゲストチャット、有料プラン、Androidアプリ、ローカルモード、プライバシーポリシーが記録すると述べる内容を解説します。"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Análise do Obscurify.ai: chat de IA anônimo com conta aleatória, vouchers cegos e modo local opcional no navegador. Planos, privacidade, limites.",
+        "new": "O Obscurify.ai é seguro? Análise do chat grátis para visitantes, planos pagos, app Android, modo local e o que a política de privacidade diz registrar."
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "مراجعة Obscurify.ai: دردشة ذكاء اصطناعي مجهولة مع وضع محلي",
+        "new": "مراجعة Obscurify.ai: دردشة مجهولة مع وضع محلي"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "مراجعة Obscurify.ai: دردشة ذكاء اصطناعي مجهولة برقم حساب عشوائي ودفع بقسائم عمياء ووضع محلي اختياري في المتصفح. الخطط والخصوصية وما لم يُتحقق منه.",
+        "new": "هل Obscurify.ai آمن؟ مراجعة للدردشة المجانية للضيوف والخطط المدفوعة وتطبيق Android والوضع المحلي وما تقول سياسة الخصوصية إنه يُسجَّل."
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "Obscurify.ai 评测：匿名 AI 聊天与可选的浏览器本地模式",
+        "new": "Obscurify.ai 评测：匿名 AI 聊天安全吗"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "Obscurify.ai 评测：随机账号、盲代金券付款、可选浏览器本地模式的匿名 AI 聊天。含套餐价格、隐私声明，并列出尚未核实的事项与潜在风险。",
+        "new": "Obscurify.ai 安全吗？本评测介绍其免费访客聊天、付费套餐、安卓应用、浏览器本地模式，以及隐私政策称会记录哪些内容，并指出哪些说法尚未经过核实。"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "Obscurify.ai 리뷰: 무작위 계정 번호, 블라인드 바우처 결제, 브라우저 로컬 모드를 갖춘 익명 AI 채팅. 요금제, 개인정보 보호, 미확인 사항을 정리했습니다.",
+        "new": "Obscurify.ai는 안전할까요? 무료 게스트 채팅, 유료 요금제, Android 앱, 브라우저 로컬 모드, 개인정보 처리방침이 기록한다는 내용을 정리합니다."
+      }
+    ],
+    "reason": "Full refresh: current plans, privacy and storage facts",
+    "queries": [
+      "obscurify ai",
+      "obscurify.ai",
+      "is obscurify safe to use"
+    ],
+    "baseline": {
+      "position": 5.67,
+      "impressions": 955,
+      "clicks": 6,
+      "ctr": 0.0062827225130890054,
+      "period": "21 Nov to 18 Dec 2026 (en)"
+    },
+    "deployedAt": null
   }
 ]
