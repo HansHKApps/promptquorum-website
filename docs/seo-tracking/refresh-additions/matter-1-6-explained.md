@@ -366,3 +366,14 @@
 | plain "csa-iot.org" | ja, zh | Made into a clickable link |
 
 Copy-overlap hits are URL words inside cited links, plus one sentence that already existed on origin/main.
+
+## 2026-12-18 (vs origin/main)
+- NFC vor dem Einbau: Laut [CSA](https://csa-iot.org/newsroom/matter-1-6-enables-more-intuitive-setup-multi-ecosystem-experiences-and-context-driven-control/) lässt sich ein Gerät schon koppeln, bevor es vollständig mit Strom versorgt ist – etwa eine Lampe vor dem Einschrauben oder ein Unterputzschalt
+- Samsung SmartThings: Samsung gibt an, dass SmartThings Matter 1.6 unterstützt und damit Stabilität und Gruppensteuerung verbessert ([Samsung Newsroom Deutschland](https://news.samsung.com/de/samsung-bringt-mit-smartthings-now-ein-app-update-fur-intuitive-nutzererlebnisse); weltweite Ankündigung vom 
+- Nein — dass ein Spezifikations-Release erscheint, heißt nicht, dass jeder Hub es am ersten Tag umsetzt. Der Matter Server von Home Assistant unterstützt Matter 1.6.0 seit Juli 2026 und Matter 1.6.1 seit Oktober 2026; Samsung meldet für SmartThings Unterstützung von Matter 1.6 (Ankündigung vom 6. Okt
+- 取り付け前のNFC設定：[CSAの発表](https://csa-iot.org/newsroom/matter-1-6-enables-more-intuitive-setup-multi-ecosystem-experiences-and-context-driven-control/)によると、機器が完全に通電する前でもコミッショニングできます。たとえば照明器具に取り付ける前の電球や、電源を入れる前の壁スイッチです。利用には機器とプラットフォームの両方の対応が必要で、製品に反映される時期は企業や製品の種類によって異なるとCSAは説明しています。屋内配線の工事は有資格の電気工事士に依頼して
+- Samsung SmartThings：Samsungは2026年10月6日の[発表](https://news.samsung.com/global/samsung-introduces-smartthings-now-in-new-platform-update-that-brings-more-intuitive-user-experiences)で、SmartThingsがMatter 1.6に対応し、安定性とグループ制御の性能が向上すると述べています。Joint FabricやNFC設定に対応するかどうかは、発表に記載がありません。
+- いいえ。仕様がリリースされても、すべてのハブが初日から実装するわけではありません。Home AssistantのMatter Serverは2026年7月にMatter 1.6.0、2026年10月にMatter 1.6.1に対応しました。SamsungはSmartThingsのMatter 1.6対応を2026年10月6日に発表しています。Apple HomeとGoogle Homeはそれぞれ独自の展開スケジュールを持ち、この記事では追跡していません。お使いのコントローラーの最新リリースノートを確認してください。
+- 설치 전 NFC 설정: [CSA 발표](https://csa-iot.org/newsroom/matter-1-6-enables-more-intuitive-setup-multi-ecosystem-experiences-and-context-driven-control/)에 따르면 기기에 전원이 완전히 들어오기 전에도 커미셔닝할 수 있습니다. 예를 들어 천장 조명에 끼우기 전의 전구나 전원을 넣기 전의 매립 스위치입니다. 기기와 플랫폼이 모두 지원해야 하며, CSA는 제품에 반영되는 과정이 회사와 제품 유형에 따라 다르다고 설명합니다. 전기
+- 삼성 스마트싱스: 삼성전자는 2026년 10월 6일 [발표](https://news.samsung.com/global/samsung-introduces-smartthings-now-in-new-platform-update-that-brings-more-intuitive-user-experiences)에서 SmartThings가 Matter 1.6을 지원해 안정성과 그룹 제어 성능이 향상된다고 밝혔습니다. Joint Fabric이나 NFC 설정까지 지원하는지는 발표에 명시되어 있지 않습니다.
+- 아니요. 사양이 공개되었다고 해서 모든 허브가 첫날부터 구현하는 것은 아닙니다. Home Assistant의 Matter Server는 2026년 7월부터 Matter 1.6.0을, 2026년 10월부터 Matter 1.6.1을 지원합니다. 삼성전자는 2026년 10월 6일 SmartThings의 Matter 1.6 지원을 발표했습니다. Apple Home과 Google Home은 각자 별도의 출시 일정이 있으며 이 글에서는 추적하지 않습니다. 사용 중인 컨트롤러의 최신 릴리스 노트를 확인하세요.
