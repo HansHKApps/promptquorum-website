@@ -346,3 +346,51 @@ Titles, meta descriptions and lead answers of the earlier draft were restored af
 97. "아니요 — 이는 데이터 모델 개념을 다루며, 시각적/공간적 표현이 아닙니다." - Schema-only short answer now carries the full visible answer (FAQ parity); nothing lost.
 98. "네 — 엔티티 목록에 접근할 수 있는 로컬 LLM은 이미 일부 결합된 집 전체 질문에 직접 답할 수 있습니다" - Schema-only short answer now carries the full visible answer (FAQ parity); nothing lost.
 99. "부분적으로 있습니다. 설정된 LLM API에 GetLiveContext가 포함되어 있으면 Home Assis" - FAQ answer (visible or schema): same outdated snapshot condition corrected; caveat kept.
+
+## Over-budget replacements (PAGE_UPDATER meta budgets are a mandatory gate; in-budget originals left alone; "over budget" means outside the locale range, too long or too short)
+
+- [en] title: "Home Digital Twin Explained (2026)" (34) -> "Home Digital Twin (2026): What Home Assistant Provides" (54) - over budget
+- [en] seoTitle: "Home Digital Twin Explained (2026)" (34) -> "Home Digital Twin (2026): What Home Assistant Provides" (54) - over budget
+- [en] headline (follows title): "Home Digital Twin Explained (2026)" (34) -> "Home Digital Twin (2026): What Home Assistant Provides" (54) - over budget
+- [en] metaDescription: "Home digital twin explained: a live, unified model of your home\'s state that automations and a local LLM can reason over, built on existing Home Assistant data." (161) -> "A home digital twin is a live model of your home\'s state. What Home Assistant already provides, where its limits are, and what to restrict first." (146) - over budget
+- [de] title: "Home Digital Twin erklärt (2026)" (32) -> "Home Digital Twin (2026): Was Home Assistant schon kann" (55) - over budget
+- [de] seoTitle: "Home Digital Twin erklärt (2026)" (32) -> "Home Digital Twin (2026): Was Home Assistant schon kann" (55) - over budget
+- [de] headline (follows title): "Home Digital Twin erklärt (2026)" (32) -> "Home Digital Twin (2026): Was Home Assistant schon kann" (55) - over budget
+- [de] metaDescription: "Home Digital Twin erklärt: ein live aktualisiertes, einheitliches Modell des Zustands deines Zuhauses, über das Automatisierungen und ein lokales LLM nachdenken können, aufbauend auf bestehenden Home-Assistant-Daten." (216) -> "Ein Home Digital Twin ist ein Live-Modell deines Zuhauses. Was Home Assistant schon mitbringt, wo Grenzen liegen und was du einschränken solltest." (146) - over budget
+- [fr] title: "Jumeau numérique de la maison expliqué (2026)" (45) -> "Jumeau numérique de la maison avec Home Assistant (2026)" (56) - over budget
+- [fr] seoTitle: "Jumeau numérique de la maison expliqué (2026)" (45) -> "Jumeau numérique de la maison avec Home Assistant (2026)" (56) - over budget
+- [fr] headline (follows title): "Jumeau numérique de la maison expliqué (2026)" (45) -> "Jumeau numérique de la maison avec Home Assistant (2026)" (56) - over budget
+- [fr] metaDescription: "Jumeau numérique de la maison expliqué : un modèle unifié et en temps réel de l'état de votre maison, que les automatisations et un LLM local peuvent exploiter, construit sur les données Home Assistant existantes." (213) -> "Un jumeau numérique de la maison est un modèle en direct de son état. Ce que Home Assistant fournit déjà, ses limites et les accès à restreindre." (145) - over budget
+- [ja] title: "ホームデジタルツインを解説（2026年）" (20) -> "ホームデジタルツインとHome Assistant（2026年）" (32) - over budget
+- [ja] seoTitle: "ホームデジタルツインを解説（2026年）" (20) -> "ホームデジタルツインとHome Assistant（2026年）" (32) - over budget
+- [ja] headline (follows title): "ホームデジタルツインを解説（2026年）" (20) -> "ホームデジタルツインとHome Assistant（2026年）" (32) - over budget
+- [zh] title: "家庭数字孪生详解（2026年）" (15) -> "家庭数字孪生：Home Assistant能做什么（2026年）" (32) - over budget
+- [zh] seoTitle: "家庭数字孪生详解（2026年）" (15) -> "家庭数字孪生：Home Assistant能做什么（2026年）" (32) - over budget
+- [zh] headline (follows title): "家庭数字孪生详解（2026年）" (15) -> "家庭数字孪生：Home Assistant能做什么（2026年）" (32) - over budget
+- [zh] metaDescription: "家庭数字孪生详解：一个实时统一的家庭状态模型，自动化和本地LLM可以据此推理，建立在现有的Home Assistant数据之上。" (64) -> "家庭数字孪生是一个实时的全屋状态模型。本文说明Home Assistant目前已经提供哪些基础功能、它的局限在哪里，以及接入AI客户端之前应当先限制哪些访问权限。" (81) - over budget
+- [es] title: "Gemelo digital del hogar explicado (2026)" (41) -> "Gemelo digital del hogar (2026) con Home Assistant" (50) - over budget
+- [es] seoTitle: "Gemelo digital del hogar explicado (2026)" (41) -> "Gemelo digital del hogar (2026) con Home Assistant" (50) - over budget
+- [es] headline (follows title): "Gemelo digital del hogar explicado (2026)" (41) -> "Gemelo digital del hogar (2026) con Home Assistant" (50) - over budget
+- [es] metaDescription: "Gemelo digital del hogar explicado: un modelo unificado y en vivo del estado de tu casa sobre el que las automatizaciones y un LLM local pueden razonar, construido sobre datos existentes de Home Assistant." (205) -> "Un gemelo digital del hogar es un modelo en vivo del estado de tu casa. Qué aporta ya Home Assistant, dónde están sus límites y qué restringir primero." (151) - over budget
+- [pt] title: "Gêmeo digital da casa explicado (2026)" (38) -> "Gêmeo digital da casa (2026) com o Home Assistant" (49) - over budget
+- [pt] seoTitle: "Gêmeo digital da casa explicado (2026)" (38) -> "Gêmeo digital da casa (2026) com o Home Assistant" (49) - over budget
+- [pt] headline (follows title): "Gêmeo digital da casa explicado (2026)" (38) -> "Gêmeo digital da casa (2026) com o Home Assistant" (49) - over budget
+- [pt] metaDescription: "Gêmeo digital da casa explicado: um modelo unificado e ao vivo do estado da sua casa sobre o qual automações e um LLM local podem raciocinar, construído sobre dados já existentes do Home Assistant." (197) -> "Um gêmeo digital da casa é um modelo ao vivo do estado do imóvel. O que o Home Assistant já oferece, onde estão os limites e o que restringir primeiro." (151) - over budget
+- [ar] title: "شرح التوأم الرقمي للمنزل (⁨2026⁩)" (33) -> "التوأم الرقمي للمنزل مع Home Assistant (⁨2026⁩)" (47) - over budget
+- [ar] seoTitle: "شرح التوأم الرقمي للمنزل (⁨2026⁩)" (33) -> "التوأم الرقمي للمنزل مع Home Assistant (⁨2026⁩)" (47) - over budget
+- [ar] headline (follows title): "شرح التوأم الرقمي للمنزل (⁨2026⁩)" (33) -> "التوأم الرقمي للمنزل مع Home Assistant (⁨2026⁩)" (47) - over budget
+- [ko] title: "홈 디지털 트윈 해설 (2026년)" (19) -> "홈 디지털 트윈과 Home Assistant (2026년)" (32) - over budget
+- [ko] seoTitle: "홈 디지털 트윈 해설 (2026년)" (19) -> "홈 디지털 트윈과 Home Assistant (2026년)" (32) - over budget
+- [ko] headline (follows title): "홈 디지털 트윈 해설 (2026년)" (19) -> "홈 디지털 트윈과 Home Assistant (2026년)" (32) - over budget
+
+## Read time (all 9 locales)
+
+- "6 min read" - read time updated for the longer article (7 min).
+- "6 Min. Lesezeit" - read time updated for the longer article (7 min).
+- "6 min de lecture" - read time updated for the longer article (7 min).
+- "読了時間6分" - read time updated for the longer article (7 min).
+- "阅读需6分钟" - read time updated for the longer article (7 min).
+- "6 min de lectura" - read time updated for the longer article (7 min).
+- "6 min de leitura" - read time updated for the longer article (7 min).
+- "6 دقائق للقراءة" - read time updated for the longer article (7 min).
+- "6분 소요" - read time updated for the longer article (7 min).
