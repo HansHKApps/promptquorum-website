@@ -1,0 +1,343 @@
+
+## 2026-12-18 (vs origin/main)
+- Mylio Photos is a closed-source photo, video and document library for Windows, macOS, iOS and Android that syncs your files between your own devices and, according to Mylio, runs its AI tools (SmartTag search, face recognition and text recognition) on those devices. It is free to download and sold a
+- **Mylio Photos is a closed-source photo library for Windows, macOS, iOS and Android whose AI search and face recognition run, according to Mylio, on your own devices.** The download is free, paid plans are subscriptions, and Mylio does not say where its help chatbot runs.
+- Mylio Photos is a closed-source photo, video and document library for Windows, macOS, iOS and Android that syncs your files between your devices and, per its maker, tags, searches and groups them with AI that runs on those devices. Mylio lists syncing between devices as a paid feature.
+- You install it on each device, sign in so they can sync, and let it scan your photos once; Mylio says its AI tools run on your devices, though cloud storage and shared albums are optional features that do use them.
+- Cost: free to download, with paid per-user and Family plans and a free trial; storefront prices are in the Get It note.
+- This review is based on Mylio\'s website, release notes, App Store listing and privacy policy. PromptQuorum has not installed Mylio Photos, so search quality, speed and face accuracy are not assessed.
+- [Sign-up page](https://mylio.com/signup-personal/): per-user plans with a free trial; [Family page](https://mylio.com/family/): family plans
+- [Sign-up page](https://mylio.com/signup-personal/): $25 monthly, $240 yearly or $360 for two years, currency not named
+- Version reviewed: Mylio Photos 24.8 (macOS and iOS build 7904, Windows and Android build 7905). The US App Store lists Mylio Premium at $25.00 a month or $239.99 a year. Mylio\'s sign-up page shows per-user prices of $25 a month, $240 a year or $360 for two years, and its Family page lists $480 a ye
+- **Mylio\'s support site lists minimum operating-system versions, and a manual page for version 24.3 lists RAM, GPU and disk figures.**
+- Windows (x64 and ARM64), macOS, iOS and iPadOS (16 or later per Mylio\'s support page, 13.0 per the App Store), visionOS 1.0 or later, Android
+- The download page lists no minimum version; Mylio\'s support page lists Windows 10 version 21H2 or later (64-bit) or Windows 11, macOS 11, iOS 16 and Android 11 (64-bit), while the US App Store listing shows iOS 13.0
+- The version 24.3 manual lists 8 GB of RAM (16 GB or more recommended) and 64 GB of free disk space for the app, plus a DirectX 12 GPU with 4 GB of GPU memory on Windows; Mylio\'s storage page says the 64 GB is for the app and its working files, not the library
+- These details come from Mylio\'s download page, support pages, a manual page for version 24.3 and the US App Store listing; PromptQuorum did not measure indexing time or memory use.
+- **Backup.** Mylio describes a Vault as a device that holds your complete, full-resolution library; its support pages suggest at least one Vault and a second for redundancy, with an external hard drive as the common starting point. For drive size, Mylio suggests 2-4 TB for a family archive of 10,000 
+- **Duplicates.** Mylio\'s FAQ says Mylio Photos+ can find and remove duplicate photos.
+- **Browsing.** Mylio\'s plans page names LifeCalendar (photos by year, month or event), a Map view for trip photos and SpaceSaver, which it says keeps a large library reachable on a phone or tablet without filling its storage.
+- **According to the sources, three things reach Mylio\'s servers or other parties, and none is described as AI processing.** Where the help chat runs is not stated. Devices sync through a Mylio account. Mylio Drive+, an optional paid feature, stores optimised copies of your files on servers powered b
+- **Households with several users:** Mylio\'s Family page lists a family license with guided setup for up to 5 family members.
+- **Free plan.** Mylio\'s FAQ and its announcement of the free version describe a free app, but the current sign-up page lists only paid plans with a free trial, so what stays free today is not confirmed.
+- **Minimums.** The RAM, GPU and disk figures come from a manual page for version 24.3 rather than the current release, and the App Store and the support page list different iOS minimums.
+- Mylio Photos pricing: is it free, and what does it cost?
+- Partly, according to Mylio. Its FAQ says the free Mylio Photos application works with the built-in storage on your device and any directly attached hard drives, and its announcement of the free version mentions no device or photo limit, while Mylio Photos+ adds device syncing, Protection Vaults, Pho
+- Yes: the sign-up page offers a "Free Trial" and says you will not be charged today. Mylio\'s FAQ says you can try all Mylio Photos+ benefits for 14 days; the sign-up page itself does not state a length, so confirm it at checkout.
+- Mylio says its AI tools run on your devices; where the help chat runs is not stated. Optional Mylio Drive+ storage and Shared Albums do store or publish files on servers, as described under Data Flow and Privacy.
+- [Mylio Photos home page](https://mylio.com/) — platforms, plans and AI feature descriptions, accessed 18 December 2026.
+- [Mylio download page](https://mylio.com/download/) — installers and store links, accessed 18 December 2026.
+- [Mylio sign-up page](https://mylio.com/signup-personal/) — plans and prices, accessed 18 December 2026.
+- [Mylio Family page](https://mylio.com/family/) — family plans and prices, accessed 18 December 2026.
+- [Mylio change log and release notes](https://support.mylio.com/change-log-and-release-notes) — versions 24.7 and 24.8 with build dates, accessed 18 December 2026.
+- [Mylio version 24 release notes](https://support.mylio.com/version-24-release-notes) — Dynamic Search, face scanning, Learn Panel chat and Mylio Drive+, accessed 18 December 2026.
+- [Mylio Photos on the US App Store](https://apps.apple.com/us/app/mylio-photos/id908787435) — version 24.8.7904, in-app purchases, AI statement and privacy label, accessed 18 December 2026.
+- [Mylio minimum system requirements](https://support.mylio.com/minimum-system-requirements) — supported operating-system versions.
+- [Mylio manual: install Mylio Photos](https://manual.mylio.com/topic/install-mylio-photos) — RAM, GPU and disk figures, shown for version 24.3.
+- [Mylio support FAQ](https://support.mylio.com/faq) — free application, Mylio Photos+ trial and duplicate finder.
+- [Mylio announcement of the free version](https://news.mylio.com/announcing-free-mylio-photos-software-without-file-limits-and-improved-mylio-photos-subscription/) — free version and Mylio Photos+ features.
+- [Mylio storage guidance](https://support.mylio.com/how-much-storage-do-i-need-for-mylio-photos) — drive sizes and Vaults.
+- [Mylio plans page](https://mylio.com/plans/) — LifeCalendar, Map view and SpaceSaver descriptions.
+- Mylio Photos ist eine nicht quelloffene Bibliothek für Fotos, Videos und Dokumente auf Windows, macOS, iOS und Android, die Ihre Dateien zwischen Ihren eigenen Geräten synchronisiert und ihre KI-Werkzeuge (SmartTag-Suche, Gesichtserkennung und Texterkennung) laut Mylio auf diesen Geräten ausführt. D
+- **Mylio Photos ist eine nicht quelloffene Foto-Bibliothek für Windows, macOS, iOS und Android, deren KI-Suche und Gesichtserkennung laut Mylio auf Ihren eigenen Geräten laufen.** Der Download ist kostenlos, Bezahltarife sind Abos, und Mylio nennt nicht, wo der Hilfe-Chatbot läuft.
+- Mylio Photos ist eine nicht quelloffene Bibliothek für Fotos, Videos und Dokumente auf Windows, macOS, iOS und Android, die Ihre Dateien zwischen Ihren Geräten synchronisiert und sie laut Hersteller mit KI taggt, durchsucht und gruppiert, die auf diesen Geräten läuft. Die Synchronisierung zwischen G
+- Sie installieren die App auf jedem Gerät, melden sich an, damit die Geräte synchronisieren, und lassen Ihre Fotos einmal scannen; laut Mylio laufen seine KI-Werkzeuge auf Ihren Geräten, Cloud-Speicher und geteilte Alben sind aber optionale Funktionen, die Server nutzen.
+- Kosten: kostenloser Download, bezahlte Tarife pro Nutzer und Family sowie eine Testphase; Preise je Store stehen in der Anmerkung unter „Bezugsquelle“.
+- Diese Rezension beruht auf Website, Versionshinweisen, App-Store-Eintrag und Datenschutzerklärung von Mylio. PromptQuorum hat Mylio Photos nicht installiert; Suchqualität, Geschwindigkeit und Gesichtsgenauigkeit sind daher nicht bewertet.
+- [Anmeldeseite](https://mylio.com/signup-personal/): Tarife pro Nutzer mit Testphase; [Family-Seite](https://mylio.com/family/): Familientarife
+- [Anmeldeseite](https://mylio.com/signup-personal/): 25 $ monatlich, 240 $ jährlich oder 360 $ für zwei Jahre, Währung nicht genannt
+- Geprüfte Version: Mylio Photos 24.8 (Build 7904 für macOS und iOS, Build 7905 für Windows und Android). Der deutsche App Store nennt Mylio Premium mit 29,00 € im Monat oder 249,99 € im Jahr. Mylios Anmeldeseite nennt Preise in Dollar, ohne die Währung zu bezeichnen, und eine ältere Mylio-Ankündigung
+- **Mylios Support-Seite nennt Mindestversionen der Betriebssysteme, und eine Handbuchseite zu Version 24.3 nennt Werte für RAM, GPU und Speicherplatz.**
+- Windows (x64 und ARM64), macOS, iOS und iPadOS (ab 16 laut Mylios Support-Seite, ab 13.0 laut App Store), visionOS 1.0 oder neuer, Android
+- Die Download-Seite nennt keine Mindestversion; Mylios Support-Seite nennt Windows 10 Version 21H2 oder neuer (64 Bit) oder Windows 11, macOS 11, iOS 16 und Android 11 (64 Bit), der US-App-Store-Eintrag dagegen iOS 13.0
+- Das Handbuch zu Version 24.3 nennt 8 GB RAM (16 GB oder mehr empfohlen) und 64 GB freien Speicherplatz für die App, unter Windows zudem eine DirectX-12-GPU mit 4 GB GPU-Speicher; laut Mylios Speicherseite gelten die 64 GB für die App und ihre Arbeitsdateien, nicht für die Bibliothek
+- Diese Angaben stammen von Mylios Download-Seite, den Support-Seiten, einer Handbuchseite zu Version 24.3 und dem US-App-Store-Eintrag; PromptQuorum hat weder Indexierungszeit noch Speicherverbrauch gemessen.
+- **Sicherung.** Mylio beschreibt einen Vault als Gerät, das Ihre vollständige Bibliothek in voller Auflösung enthält; die Support-Seiten empfehlen mindestens einen Vault und einen zweiten zur Redundanz, als üblichen Einstieg eine externe Festplatte. Zur Laufwerksgröße nennt Mylio 2 bis 4 TB für ein F
+- **Duplikate.** Laut Mylios FAQ kann Mylio Photos+ doppelte Fotos finden und entfernen.
+- **Durchsuchen.** Mylios Tarifseite nennt LifeCalendar (Fotos nach Jahr, Monat oder Ereignis), eine Kartenansicht für Reisefotos und SpaceSaver, das laut Mylio eine große Bibliothek auf Handy oder Tablet erreichbar hält, ohne deren Speicher zu füllen.
+- **Laut den Quellen erreichen drei Dinge Mylios Server oder Dritte, und keines wird als KI-Verarbeitung beschrieben.** Wo der Hilfe-Chat läuft, ist nicht angegeben. Geräte synchronisieren über ein Mylio-Konto. Mylio Drive+, eine optionale kostenpflichtige Funktion, speichert optimierte Kopien Ihrer D
+- **Haushalte mit mehreren Nutzern:** Mylios Family-Seite nennt eine Familienlizenz mit begleiteter Einrichtung für bis zu 5 Familienmitglieder.
+- **Kostenloser Tarif.** Mylios FAQ und die Ankündigung der kostenlosen Version beschreiben eine kostenlose App, die aktuelle Anmeldeseite listet aber nur bezahlte Tarife mit Testphase; was heute kostenlos bleibt, ist daher nicht bestätigt.
+- **Mindestanforderungen.** Die Werte für RAM, GPU und Speicherplatz stammen aus einer Handbuchseite zu Version 24.3 statt zur aktuellen Version, und App Store und Support-Seite nennen unterschiedliche iOS-Mindestversionen.
+- Ist Mylio Photos kostenlos, was bringt Plus und was kostet es?
+- Teilweise, laut Mylio. Die FAQ sagt, die kostenlose App Mylio Photos arbeite mit dem eingebauten Speicher Ihres Geräts und direkt angeschlossenen Festplatten; die Ankündigung der kostenlosen Version nennt kein Geräte- oder Fotolimit, während Mylio Photos+ Geräte-Synchronisierung, Protection Vaults, 
+- Ja: Die Anmeldeseite bietet „Free Trial“ und sagt, dass heute nichts berechnet wird. Mylios FAQ nennt 14 Tage, in denen Sie alle Vorteile von Mylio Photos+ testen können; die Anmeldeseite selbst nennt keine Dauer, bestätigen Sie sie daher an der Kasse.
+- Laut Mylio laufen die KI-Werkzeuge auf Ihren Geräten; wo der Hilfe-Chat läuft, ist nicht angegeben. Der optionale Speicher Mylio Drive+ und Shared Albums speichern oder veröffentlichen Dateien dagegen auf Servern, wie unter „Datenfluss und Datenschutz“ beschrieben.
+- [Mylio-Photos-Startseite](https://mylio.com/) — Plattformen, Tarife und Beschreibung der KI-Funktionen, abgerufen am 18. Dezember 2026.
+- [Mylio-Download-Seite](https://mylio.com/download/) — Installer und Store-Links, abgerufen am 18. Dezember 2026.
+- [Mylio-Anmeldeseite](https://mylio.com/signup-personal/) — Tarife und Preise, abgerufen am 18. Dezember 2026.
+- [Mylio-Family-Seite](https://mylio.com/family/) — Familientarife und Preise, abgerufen am 18. Dezember 2026.
+- [Mylio-Änderungsprotokoll und Versionshinweise](https://support.mylio.com/change-log-and-release-notes) — Versionen 24.7 und 24.8 mit Build-Daten, abgerufen am 18. Dezember 2026.
+- [Mylio-Versionshinweise zu Version 24](https://support.mylio.com/version-24-release-notes) — Dynamic Search, Gesichts-Scan, Chat im Learn Panel und Mylio Drive+, abgerufen am 18. Dezember 2026.
+- [Mylio Photos im US-App-Store](https://apps.apple.com/us/app/mylio-photos/id908787435) — Version 24.8.7904, In-App-Käufe, KI-Aussage und Datenschutzlabel, abgerufen am 18. Dezember 2026.
+- [Mylio: Mindestanforderungen](https://support.mylio.com/minimum-system-requirements) — unterstützte Betriebssystemversionen.
+- [Mylio-Handbuch: Mylio Photos installieren](https://manual.mylio.com/topic/install-mylio-photos) — Werte für RAM, GPU und Speicherplatz, angegeben für Version 24.3.
+- [Mylio-Support-FAQ](https://support.mylio.com/faq) — kostenlose App, Testphase von Mylio Photos+ und Duplikatsuche.
+- [Mylio: Ankündigung der kostenlosen Version](https://news.mylio.com/announcing-free-mylio-photos-software-without-file-limits-and-improved-mylio-photos-subscription/) — kostenlose Version und Funktionen von Mylio Photos+.
+- [Mylio: Speicherbedarf](https://support.mylio.com/how-much-storage-do-i-need-for-mylio-photos) — Laufwerksgrößen und Vaults.
+- [Mylio-Tarifseite](https://mylio.com/plans/) — Beschreibungen von LifeCalendar, Kartenansicht und SpaceSaver.
+- Mylio Photos es una biblioteca de fotos, vídeos y documentos de código cerrado para Windows, macOS, iOS y Android que sincroniza tus archivos entre tus propios dispositivos y que, según Mylio, ejecuta sus herramientas de IA (búsqueda con SmartTags, reconocimiento facial y reconocimiento de texto) en
+- **Mylio Photos es una biblioteca de fotos de código cerrado para Windows, macOS, iOS y Android cuya búsqueda con IA y reconocimiento facial funcionan, según Mylio, en tus dispositivos.** La descarga es gratis, los planes de pago son suscripciones y Mylio no indica dónde corre su chatbot de ayuda.
+- Mylio Photos es una biblioteca de fotos, vídeos y documentos de código cerrado para Windows, macOS, iOS y Android que sincroniza tus archivos entre tus dispositivos y, según su creador, los etiqueta, busca y agrupa con una IA que se ejecuta en esos dispositivos. Mylio indica la sincronización entre 
+- La instalas en cada dispositivo, inicias sesión para que se sincronicen y dejas que escanee tus fotos una vez; según Mylio sus herramientas de IA se ejecutan en tus dispositivos, aunque el almacenamiento en la nube y los álbumes compartidos son funciones opcionales que sí usan servidores.
+- Coste: descarga gratuita, con planes de pago por usuario y Family y una prueba gratuita; los precios por tienda están en la nota de «Dónde conseguirlo».
+- Esta reseña se basa en el sitio web, las notas de versión, la ficha de la App Store y la política de privacidad de Mylio. PromptQuorum no ha instalado Mylio Photos, así que la calidad de la búsqueda, la velocidad y la precisión facial no están evaluadas.
+- [Página de registro](https://mylio.com/signup-personal/): planes por usuario con prueba gratuita; [página Family](https://mylio.com/family/): planes familiares
+- [Página de registro](https://mylio.com/signup-personal/): $25 al mes, $240 al año o $360 por dos años, sin nombrar la moneda
+- Versión revisada: Mylio Photos 24.8 (compilación 7904 para macOS e iOS, 7905 para Windows y Android). La App Store de España indica Mylio Premium a €29.00 al mes o €249.99 al año. La página de registro de Mylio muestra precios en dólares sin nombrar la moneda y un anuncio anterior de Mylio (2024) in
+- **El sitio de soporte de Mylio indica versiones mínimas de sistema operativo, y una página del manual de la versión 24.3 indica cifras de RAM, GPU y disco.**
+- Windows (x64 y ARM64), macOS, iOS y iPadOS (16 o posterior según la página de soporte de Mylio, 13.0 según la App Store), visionOS 1.0 o posterior, Android
+- La página de descargas no indica una versión mínima; la página de soporte de Mylio indica Windows 10 versión 21H2 o posterior (64 bits) o Windows 11, macOS 11, iOS 16 y Android 11 (64 bits), mientras que la ficha de la App Store de EE. UU. indica iOS 13.0
+- El manual de la versión 24.3 indica 8 GB de RAM (se recomiendan 16 GB o más) y 64 GB de espacio libre en disco para la app, y en Windows una GPU compatible con DirectX 12 con 4 GB de memoria; según la página de almacenamiento de Mylio, los 64 GB son para la app y sus archivos de trabajo, no para la 
+- Estos datos proceden de la página de descargas de Mylio, de sus páginas de soporte, de una página del manual de la versión 24.3 y de la ficha de la App Store de EE. UU.; PromptQuorum no midió el tiempo de indexación ni el uso de memoria.
+- **Copia de seguridad.** Mylio describe un Vault como un dispositivo que guarda tu biblioteca completa en resolución total; sus páginas de soporte sugieren al menos un Vault y un segundo para tener redundancia, con un disco duro externo como punto de partida habitual. Como tamaño de disco, Mylio sugi
+- **Duplicados.** Según las preguntas frecuentes de Mylio, Mylio Photos+ puede encontrar y eliminar fotos duplicadas.
+- **Exploración.** La página de planes de Mylio menciona LifeCalendar (fotos por año, mes o evento), una vista de mapa para fotos de viajes y SpaceSaver, que según Mylio mantiene accesible una biblioteca grande en el móvil o la tableta sin llenar su almacenamiento.
+- **Según las fuentes, tres cosas llegan a los servidores de Mylio o a terceros, y ninguna se describe como procesamiento de IA.** No se indica dónde se ejecuta el chat de ayuda. Los dispositivos se sincronizan mediante una cuenta de Mylio. Mylio Drive+, una función de pago opcional, guarda copias opt
+- **Hogares con varios usuarios:** la página Family de Mylio indica una licencia familiar con configuración guiada para hasta 5 miembros de la familia.
+- **Plan gratuito.** Las preguntas frecuentes de Mylio y el anuncio de la versión gratuita describen una app gratuita, pero la página de registro actual lista solo planes de pago con prueba gratuita, así que no está confirmado qué sigue siendo gratis hoy.
+- **Mínimos.** Las cifras de RAM, GPU y disco proceden de una página del manual de la versión 24.3 y no de la versión actual, y la App Store y la página de soporte indican versiones mínimas de iOS distintas.
+- ¿Mylio Photos es gratis y cuánto cuesta?
+- En parte, según Mylio. Sus preguntas frecuentes dicen que la aplicación gratuita Mylio Photos funciona con el almacenamiento integrado del dispositivo y con los discos duros conectados directamente, y el anuncio de la versión gratuita no menciona límite de dispositivos ni de fotos, mientras que Myli
+- Sí: la página de registro ofrece «Free Trial» y dice que hoy no se te cobrará. Las preguntas frecuentes de Mylio dicen que puedes probar todas las ventajas de Mylio Photos+ durante 14 días; la propia página de registro no indica la duración, así que confírmala al pagar.
+- Según Mylio, sus herramientas de IA se ejecutan en tus dispositivos; no se indica dónde se ejecuta el chat de ayuda. El almacenamiento opcional Mylio Drive+ y los Shared Albums sí guardan o publican archivos en servidores, como se describe en «Flujo de datos y privacidad».
+- [Página de inicio de Mylio Photos](https://mylio.com/) — plataformas, planes y descripción de las funciones de IA, consultado el 18 de diciembre de 2026.
+- [Página de descargas de Mylio](https://mylio.com/download/) — instaladores y enlaces de tienda, consultado el 18 de diciembre de 2026.
+- [Página de registro de Mylio](https://mylio.com/signup-personal/) — planes y precios, consultado el 18 de diciembre de 2026.
+- [Página Family de Mylio](https://mylio.com/family/) — planes familiares y precios, consultado el 18 de diciembre de 2026.
+- [Registro de cambios y notas de versión de Mylio](https://support.mylio.com/change-log-and-release-notes) — versiones 24.7 y 24.8 con fechas de compilación, consultado el 18 de diciembre de 2026.
+- [Notas de versión de Mylio para la versión 24](https://support.mylio.com/version-24-release-notes) — Dynamic Search, escaneo de caras, chat del Learn Panel y Mylio Drive+, consultado el 18 de diciembre de 2026.
+- [Mylio Photos en la App Store de EE. UU.](https://apps.apple.com/us/app/mylio-photos/id908787435) — versión 24.8.7904, compras dentro de la app, afirmación sobre la IA y etiqueta de privacidad, consultado el 18 de diciembre de 2026.
+- [Requisitos mínimos del sistema de Mylio](https://support.mylio.com/minimum-system-requirements) — versiones de sistema operativo compatibles.
+- [Manual de Mylio: instalar Mylio Photos](https://manual.mylio.com/topic/install-mylio-photos) — cifras de RAM, GPU y disco, indicadas para la versión 24.3.
+- [Preguntas frecuentes de soporte de Mylio](https://support.mylio.com/faq) — aplicación gratuita, prueba de Mylio Photos+ y buscador de duplicados.
+- [Anuncio de Mylio sobre la versión gratuita](https://news.mylio.com/announcing-free-mylio-photos-software-without-file-limits-and-improved-mylio-photos-subscription/) — versión gratuita y funciones de Mylio Photos+.
+- [Guía de almacenamiento de Mylio](https://support.mylio.com/how-much-storage-do-i-need-for-mylio-photos) — tamaños de disco y Vaults.
+- [Página de planes de Mylio](https://mylio.com/plans/) — descripciones de LifeCalendar, la vista de mapa y SpaceSaver.
+- Mylio Photos est une bibliothèque de photos, de vidéos et de documents à code fermé pour Windows, macOS, iOS et Android, qui synchronise vos fichiers entre vos propres appareils et dont les outils d’IA (recherche par SmartTags, reconnaissance des visages et reconnaissance de texte) s’exécutent, selo
+- **Mylio Photos est une photothèque à code fermé pour Windows, macOS, iOS et Android dont la recherche IA et la reconnaissance faciale s’exécutent, selon Mylio, sur vos appareils.** Le téléchargement est gratuit, les offres payantes sont des abonnements, et Mylio n’indique pas où tourne son chatbot d
+- Mylio Photos est une bibliothèque de photos, de vidéos et de documents à code fermé pour Windows, macOS, iOS et Android qui synchronise vos fichiers entre vos appareils et, selon son éditeur, les étiquette, les recherche et les regroupe grâce à une IA exécutée sur ces appareils. Mylio présente la sy
+- Vous l’installez sur chaque appareil, vous vous connectez pour qu’ils se synchronisent et vous laissez analyser vos photos une fois ; selon Mylio, ses outils d’IA s’exécutent sur vos appareils, mais le stockage cloud et les albums partagés sont des fonctions optionnelles qui utilisent bien des serve
+- Coût : téléchargement gratuit, avec des offres payantes par utilisateur et Family et un essai gratuit ; les prix par store figurent dans la note de « Où l’obtenir ».
+- Ce test repose sur le site web, les notes de version, la fiche App Store et la politique de confidentialité de Mylio. PromptQuorum n’a pas installé Mylio Photos : la qualité de la recherche, la vitesse et la précision faciale ne sont donc pas évaluées.
+- [Page d’inscription](https://mylio.com/signup-personal/) : offres par utilisateur avec essai gratuit ; [page Family](https://mylio.com/family/) : offres familiales
+- [Page d’inscription](https://mylio.com/signup-personal/) : 25 $ par mois, 240 $ par an ou 360 $ pour deux ans, sans nommer la devise
+- Version testée : Mylio Photos 24.8 (build 7904 pour macOS et iOS, build 7905 pour Windows et Android). L’App Store français indique Mylio Premium à 29,00 € par mois ou 249,99 € par an. La page d’inscription de Mylio affiche des prix en dollars sans nommer la devise, et une annonce plus ancienne de M
+- **Le site d’assistance de Mylio indique des versions minimales des systèmes d’exploitation, et une page du manuel de la version 24.3 indique des valeurs de RAM, de GPU et d’espace disque.**
+- Windows (x64 et ARM64), macOS, iOS et iPadOS (16 ou ultérieur selon la page d’assistance de Mylio, 13.0 selon l’App Store), visionOS 1.0 ou ultérieur, Android
+- La page de téléchargement n’indique aucune version minimale ; la page d’assistance de Mylio indique Windows 10 version 21H2 ou ultérieure (64 bits) ou Windows 11, macOS 11, iOS 16 et Android 11 (64 bits), alors que la fiche App Store américaine indique iOS 13.0
+- Le manuel de la version 24.3 indique 8 Go de RAM (16 Go ou plus recommandés) et 64 Go d’espace disque libre pour l’application, ainsi que, sous Windows, un GPU compatible DirectX 12 avec 4 Go de mémoire ; selon la page de stockage de Mylio, les 64 Go concernent l’application et ses fichiers de trava
+- Ces informations proviennent de la page de téléchargement de Mylio, de ses pages d’assistance, d’une page du manuel de la version 24.3 et de la fiche App Store américaine ; PromptQuorum n’a mesuré ni le temps d’indexation ni l’utilisation de la mémoire.
+- **Sauvegarde.** Mylio décrit un Vault comme un appareil qui contient votre bibliothèque complète en pleine résolution ; ses pages d’assistance conseillent au moins un Vault et un second pour la redondance, avec un disque dur externe comme point de départ courant. Pour la taille du disque, Mylio sugg
+- **Doublons.** Selon la FAQ de Mylio, Mylio Photos+ peut trouver et supprimer les photos en double.
+- **Navigation.** La page des offres de Mylio cite LifeCalendar (photos par année, mois ou événement), une vue Carte pour les photos de voyage et SpaceSaver, qui, selon Mylio, garde une grande photothèque accessible sur un téléphone ou une tablette sans saturer son stockage.
+- **D’après les sources, trois éléments atteignent les serveurs de Mylio ou des tiers, et aucun n’est décrit comme un traitement par IA.** L’endroit où s’exécute le chat d’aide n’est pas indiqué. Les appareils se synchronisent via un compte Mylio. Mylio Drive+, une fonction payante optionnelle, stocke
+- **Les foyers à plusieurs utilisateurs :** la page Family de Mylio indique une licence familiale avec configuration guidée pour 5 membres de la famille au maximum.
+- **Offre gratuite.** La FAQ de Mylio et l’annonce de la version gratuite décrivent une application gratuite, mais la page d’inscription actuelle liste uniquement des offres payantes avec essai gratuit ; ce qui reste gratuit aujourd’hui n’est donc pas confirmé.
+- **Minimums.** Les valeurs de RAM, de GPU et d’espace disque proviennent d’une page du manuel de la version 24.3 et non de la version actuelle, et l’App Store et la page d’assistance indiquent des versions minimales d’iOS différentes.
+- Mylio Photos est-il gratuit, et combien coûte-t-il ?
+- En partie, selon Mylio. Sa FAQ indique que l’application gratuite Mylio Photos fonctionne avec le stockage intégré de votre appareil et les disques durs branchés directement, et l’annonce de la version gratuite ne mentionne aucune limite d’appareils ni de photos, tandis que Mylio Photos+ ajoute la s
+- Oui : la page d’inscription propose « Free Trial » et indique que rien ne sera débité aujourd’hui. La FAQ de Mylio indique que vous pouvez essayer tous les avantages de Mylio Photos+ pendant 14 jours ; la page d’inscription elle-même ne précise pas la durée, confirmez-la donc au moment du paiement.
+- Selon Mylio, ses outils d’IA s’exécutent sur vos appareils ; l’endroit où s’exécute le chat d’aide n’est pas indiqué. Le stockage optionnel Mylio Drive+ et les Shared Albums stockent ou publient en revanche des fichiers sur des serveurs, comme décrit dans « Flux de données et confidentialité ».
+- [Page d’accueil de Mylio Photos](https://mylio.com/) — plateformes, offres et description des fonctions d’IA, consulté le 18 décembre 2026.
+- [Page de téléchargement de Mylio](https://mylio.com/download/) — installateurs et liens de store, consulté le 18 décembre 2026.
+- [Page d’inscription de Mylio](https://mylio.com/signup-personal/) — offres et prix, consulté le 18 décembre 2026.
+- [Page Family de Mylio](https://mylio.com/family/) — offres familiales et prix, consulté le 18 décembre 2026.
+- [Journal des modifications et notes de version de Mylio](https://support.mylio.com/change-log-and-release-notes) — versions 24.7 et 24.8 avec dates de build, consulté le 18 décembre 2026.
+- [Notes de version de Mylio pour la version 24](https://support.mylio.com/version-24-release-notes) — Dynamic Search, analyse des visages, chat du Learn Panel et Mylio Drive+, consulté le 18 décembre 2026.
+- [Mylio Photos sur l’App Store américain](https://apps.apple.com/us/app/mylio-photos/id908787435) — version 24.8.7904, achats intégrés, affirmation sur l’IA et étiquette de confidentialité, consulté le 18 décembre 2026.
+- [Configuration minimale de Mylio](https://support.mylio.com/minimum-system-requirements) — versions de systèmes d’exploitation prises en charge.
+- [Manuel Mylio : installer Mylio Photos](https://manual.mylio.com/topic/install-mylio-photos) — valeurs de RAM, de GPU et d’espace disque, indiquées pour la version 24.3.
+- [FAQ d’assistance de Mylio](https://support.mylio.com/faq) — application gratuite, essai de Mylio Photos+ et recherche de doublons.
+- [Annonce de Mylio sur la version gratuite](https://news.mylio.com/announcing-free-mylio-photos-software-without-file-limits-and-improved-mylio-photos-subscription/) — version gratuite et fonctions de Mylio Photos+.
+- [Conseils de stockage de Mylio](https://support.mylio.com/how-much-storage-do-i-need-for-mylio-photos) — tailles de disque et Vaults.
+- [Page des offres de Mylio](https://mylio.com/plans/) — descriptions de LifeCalendar, de la vue Carte et de SpaceSaver.
+- Mylio Photosは、Windows・macOS・iOS・Android向けのクローズドソースの写真・動画・書類ライブラリで、自分の端末同士でファイルを同期します。Mylioによると、AIツール（SmartTag検索、顔認識、文字認識）はそれらの端末上で動作します。ダウンロードは無料で、有料プランはサブスクリプション制です。暗号化されたクラウドストレージもオプションで利用できます。このレビューは、Mylioのウェブサイト、リリースノート、App Storeの掲載情報、プライバシーポリシーに基づいており、現在のリリースはバージョン24.8です。
+- **Mylio Photosは、Windows・macOS・iOS・Android向けのクローズドソースの写真ライブラリで、Mylioによれば、AIツール（SmartTag検索、顔認識、文字認識）はお使いの端末上で動作します。** バージョン24.8の最新ビルドは2026年10月8日付です。ダウンロードは無料で、有料プランはサブスクリプション制です。アプリ内のヘルプ用チャットボットがどこで動くかについては、Mylioは明記していません。
+- Mylio Photosは、Windows・macOS・iOS・Android向けのクローズドソースの写真・動画・書類ライブラリで、端末間でファイルを同期し、開発元によれば、それらの端末上で動くAIでタグ付け・検索・グループ化を行います。端末間の同期は、Mylioでは有料機能とされています。
+- 各端末にインストールしてサインインすると同期され、写真は最初に一度スキャンされます。Mylioは、AIツールはお使いの端末上で動作すると説明していますが、クラウドストレージと共有アルバムはサーバーを使うオプション機能です。
+- 費用：ダウンロードは無料。有料のユーザー単位プランとFamilyプラン、無料トライアルがあり、ストアごとの価格は「入手方法」の注記にあります。
+- このレビューは、Mylioのウェブサイト、リリースノート、App Storeの掲載情報、プライバシーポリシーに基づいています。PromptQuorumはMylio Photosをインストールしていないため、検索品質、速度、顔認識の精度は評価していません。
+- [登録ページ](https://mylio.com/signup-personal/)：ユーザー単位のプランと無料トライアル。[Familyページ](https://mylio.com/family/)：家族向けプラン
+- [登録ページ](https://mylio.com/signup-personal/)：月額$25、年額$240、2年で$360。通貨名の記載はありません
+- 確認したバージョン：Mylio Photos 24.8（macOSとiOSはビルド7904、WindowsとAndroidはビルド7905）。日本のApp StoreではMylio Premiumが月額¥4,000、年額¥40,000と表示されています。Mylioの登録ページは通貨名を示さずにドル建ての価格を表示しており、以前のMylioの告知（2024年）ではMylio Photos+が年額$119.99とされていたため、現在の価格は購入時にご確認ください。 無料版の発表では、デバイス同期は有料のMylio Photos+の機能とされています。「Mylio Premium」とPhotos+の
+- **Mylioのサポートサイトには最小OSバージョンが載っており、バージョン24.3のマニュアルのページにはRAM・GPU・ディスクの数値が載っています。**
+- Windows（x64とARM64）、macOS、iOS・iPadOS（Mylioのサポートページでは16以降、App Storeでは13.0以降）、visionOS 1.0以降、Android
+- ダウンロードページには最小バージョンの記載がありませんが、Mylioのサポートページには、Windows 10バージョン21H2以降（64ビット）またはWindows 11、macOS 11、iOS 16、Android 11（64ビット）と記載されています。米国App Storeの掲載情報ではiOS 13.0です
+- バージョン24.3のマニュアルには、RAM 8 GB（16 GB以上を推奨）、アプリ用の空きディスク容量64 GB、Windowsではメモリ4 GBのDirectX 12対応GPUと記載されています。Mylioのストレージのページによると、64 GBはアプリと作業ファイル用で、ライブラリ用ではありません
+- これらの情報はMylioのダウンロードページ、サポートページ、バージョン24.3のマニュアルのページ、米国App Storeの掲載情報によるもので、PromptQuorumはインデックス作成にかかる時間やメモリ使用量を測定していません。
+- **バックアップ。** Mylioは、Vaultを完全な解像度のライブラリ全体を保持する端末と説明しています。サポートページでは、少なくとも1つのVaultと、冗長化のための2つ目のVaultを勧めており、外付けハードディスクが一般的な出発点とされています。ドライブ容量の目安として、Mylioは1万～5万枚の家族アーカイブには2～4 TB、RAWとJPEGが混在する場合は4～8 TBを挙げています。
+- **重複写真。** MylioのFAQによると、Mylio Photos+はライブラリ内の重複写真を見つけて削除できます。
+- **閲覧。** Mylioのプランのページには、LifeCalendar（年・月・イベント別の写真）、旅行の写真向けの地図ビュー、SpaceSaverが挙げられています。Mylioによると、SpaceSaverは端末の容量を使い切らずに、スマートフォンやタブレットから大きなライブラリを参照できるようにします。
+- **情報源によると、Mylioのサーバーや第三者に届くものは3つあり、いずれもAI処理とは説明されていません。**ヘルプチャットがどこで動くかは示されていません。 端末はMylioアカウントを通じて同期されます。オプションの有料機能Mylio Drive+は、ファイルの最適化されたコピーをBackblazeを基盤とするサーバーに保存し、アカウントにサインインした端末だけが読めるよう暗号化します（24.4のリリースノート）。Shared Albumsと共有リンクは、選んだ写真をMylioがホストするウェブページに公開します（2023年の発表資料）。
+- **複数人で使う世帯：** MylioのFamilyページには、家族最大5人向けの設定サポートが付くファミリーライセンスが記載されています。
+- **無料プラン。** MylioのFAQと無料版の発表には無料アプリの説明がありますが、現在の登録ページは無料トライアル付きの有料プランだけを掲載しており、現時点で何が無料のまま残るかは確認できていません。
+- **最小要件。** RAM・GPU・ディスクの数値は、現行版ではなくバージョン24.3のマニュアルのページによるもので、App StoreとサポートページではiOSの最小バージョンが異なります。
+- Mylio Photosは無料ですか？Mylio Photos+と料金は？
+- Mylioによれば、一部は無料です。FAQには、無料のMylio Photosアプリは端末の内蔵ストレージと直接接続したハードディスクで動作すると書かれており、無料版の発表には端末数や写真数の制限は記載されておらず、Mylio Photos+がデバイス同期、Protection Vaults、Photo DeDupe、Secure Sharingを追加するとされています。現在の登録ページは有料プランだけを掲載しているため、頼りにする前に何が無料のまま残るかをご確認ください。有料プランはサブスクリプションで（ストアごとの価格は「入手方法」の注記をご覧ください）、Mylioの登録ページには30日間
+- はい。登録ページでは「Free Trial」が提供され、今日は請求されないと書かれています。MylioのFAQには、Mylio Photos+のすべての特典を14日間試せると書かれていますが、登録ページ自体には期間の記載がないため、購入時にご確認ください。
+- Mylioによれば、AIツールは端末上で動作します。ヘルプチャットがどこで動くかは示されていません。また、オプションのMylio Drive+ストレージとShared Albumsは、「データの流れとプライバシー」で述べたとおり、ファイルをサーバーに保存または公開します。
+- [Mylio Photosトップページ](https://mylio.com/) — 対応プラットフォーム、プラン、AI機能の説明。2026年12月18日閲覧。
+- [Mylioダウンロードページ](https://mylio.com/download/) — インストーラーとストアのリンク。2026年12月18日閲覧。
+- [Mylio登録ページ](https://mylio.com/signup-personal/) — プランと価格。2026年12月18日閲覧。
+- [Mylio Familyページ](https://mylio.com/family/) — 家族向けプランと価格。2026年12月18日閲覧。
+- [Mylioの変更履歴とリリースノート](https://support.mylio.com/change-log-and-release-notes) — 24.7と24.8のバージョンとビルド日。2026年12月18日閲覧。
+- [Mylioのバージョン24リリースノート](https://support.mylio.com/version-24-release-notes) — Dynamic Search、顔スキャン、Learn Panelのチャット、Mylio Drive+。2026年12月18日閲覧。
+- [米国App StoreのMylio Photos](https://apps.apple.com/us/app/mylio-photos/id908787435) — バージョン24.8.7904、アプリ内課金、AIに関する記述、プライバシー表示。2026年12月18日閲覧。
+- [Mylioの最小システム要件](https://support.mylio.com/minimum-system-requirements) — 対応OSのバージョン。
+- [Mylioマニュアル：Mylio Photosのインストール](https://manual.mylio.com/topic/install-mylio-photos) — RAM・GPU・ディスクの数値。バージョン24.3向けの記載。
+- [MylioサポートFAQ](https://support.mylio.com/faq) — 無料アプリ、Mylio Photos+のトライアル、重複写真の検出。
+- [Mylioの無料版に関する発表](https://news.mylio.com/announcing-free-mylio-photos-software-without-file-limits-and-improved-mylio-photos-subscription/) — 無料版とMylio Photos+の機能。
+- [Mylioのストレージの目安](https://support.mylio.com/how-much-storage-do-i-need-for-mylio-photos) — ドライブ容量とVault。
+- [Mylioのプランページ](https://mylio.com/plans/) — LifeCalendar、地図ビュー、SpaceSaverの説明。
+- O Mylio Photos é uma biblioteca de fotos, vídeos e documentos de código fechado para Windows, macOS, iOS e Android que sincroniza seus arquivos entre os seus próprios dispositivos e, segundo a Mylio, executa suas ferramentas de IA (busca com SmartTags, reconhecimento facial e reconhecimento de texto
+- **Mylio Photos é uma biblioteca de fotos de código fechado para Windows, macOS, iOS e Android cuja busca com IA e reconhecimento facial rodam, segundo a Mylio, nos seus dispositivos.** O download é gratuito, os planos pagos são assinaturas e a Mylio não informa onde roda o chatbot de ajuda.
+- O Mylio Photos é uma biblioteca de fotos, vídeos e documentos de código fechado para Windows, macOS, iOS e Android que sincroniza seus arquivos entre seus dispositivos e, segundo a desenvolvedora, os marca, pesquisa e agrupa com uma IA que roda nesses dispositivos. A Mylio lista a sincronização entr
+- Você instala em cada dispositivo, entra na conta para que eles sincronizem e deixa o app escanear suas fotos uma vez; segundo a Mylio, as ferramentas de IA dela rodam nos seus dispositivos, mas o armazenamento em nuvem e os álbuns compartilhados são recursos opcionais que usam servidores.
+- Custo: download gratuito, com planos pagos por usuário e Family e um teste gratuito; os preços por loja estão na nota de «Onde obter».
+- Esta análise se baseia no site, nas notas de versão, na página da App Store e na política de privacidade da Mylio. A PromptQuorum não instalou o Mylio Photos, então qualidade da busca, velocidade e precisão facial não foram avaliadas.
+- [Página de cadastro](https://mylio.com/signup-personal/): planos por usuário com teste gratuito; [página Family](https://mylio.com/family/): planos familiares
+- [Página de cadastro](https://mylio.com/signup-personal/): $25 por mês, $240 por ano ou $360 por dois anos, sem nomear a moeda
+- Versão analisada: Mylio Photos 24.8 (build 7904 para macOS e iOS, build 7905 para Windows e Android). A App Store brasileira lista o Mylio Premium a R$ 129,90 por mês ou R$ 1.199,90 por ano. A página de cadastro da Mylio mostra preços em dólares sem nomear a moeda, e um anúncio anterior da Mylio (20
+- **O site de suporte da Mylio lista as versões mínimas dos sistemas operacionais, e uma página do manual da versão 24.3 lista valores de RAM, GPU e disco.**
+- Windows (x64 e ARM64), macOS, iOS e iPadOS (16 ou posterior segundo a página de suporte da Mylio, 13.0 segundo a App Store), visionOS 1.0 ou posterior, Android
+- A página de download não indica versão mínima; a página de suporte da Mylio lista Windows 10 versão 21H2 ou posterior (64 bits) ou Windows 11, macOS 11, iOS 16 e Android 11 (64 bits), enquanto a página da App Store dos EUA indica iOS 13.0
+- O manual da versão 24.3 lista 8 GB de RAM (recomendados 16 GB ou mais) e 64 GB de espaço livre em disco para o app, além de, no Windows, uma GPU compatível com DirectX 12 com 4 GB de memória; segundo a página de armazenamento da Mylio, os 64 GB são para o app e seus arquivos de trabalho, não para a 
+- Esses dados vêm da página de download da Mylio, de suas páginas de suporte, de uma página do manual da versão 24.3 e da página da App Store dos EUA; a PromptQuorum não mediu o tempo de indexação nem o uso de memória.
+- **Backup.** A Mylio descreve um Vault como um dispositivo que guarda sua biblioteca completa em resolução total; suas páginas de suporte sugerem pelo menos um Vault e um segundo para redundância, com um HD externo como ponto de partida comum. Para o tamanho do disco, a Mylio sugere de 2 a 4 TB para 
+- **Duplicatas.** Segundo as perguntas frequentes da Mylio, o Mylio Photos+ pode encontrar e remover fotos duplicadas.
+- **Navegação.** A página de planos da Mylio cita o LifeCalendar (fotos por ano, mês ou evento), uma visualização em mapa para fotos de viagem e o SpaceSaver, que, segundo a Mylio, mantém uma biblioteca grande acessível no celular ou tablet sem lotar o armazenamento.
+- **Segundo as fontes, três coisas chegam aos servidores da Mylio ou a terceiros, e nenhuma é descrita como processamento de IA.** Não se informa onde roda o chat de ajuda. Os dispositivos sincronizam por meio de uma conta Mylio. O Mylio Drive+, um recurso pago opcional, guarda cópias otimizadas dos s
+- **Casas com vários usuários:** a página Family da Mylio lista uma licença familiar com configuração guiada para até 5 membros da família.
+- **Plano gratuito.** As perguntas frequentes da Mylio e o anúncio da versão gratuita descrevem um app gratuito, mas a página de cadastro atual lista apenas planos pagos com teste gratuito, então o que continua grátis hoje não está confirmado.
+- **Mínimos.** Os valores de RAM, GPU e disco vêm de uma página do manual da versão 24.3, e não da versão atual, e a App Store e a página de suporte listam versões mínimas de iOS diferentes.
+- O Mylio Photos é gratuito e quanto custa?
+- Em parte, segundo a Mylio. As perguntas frequentes dizem que o aplicativo gratuito Mylio Photos funciona com o armazenamento interno do dispositivo e com HDs conectados diretamente, e o anúncio da versão gratuita não menciona limite de dispositivos nem de fotos, enquanto o Mylio Photos+ acrescenta s
+- Sim: a página de cadastro oferece «Free Trial» e diz que você não será cobrado hoje. As perguntas frequentes da Mylio dizem que você pode testar todos os benefícios do Mylio Photos+ por 14 dias; a própria página de cadastro não informa a duração, então confirme-a na hora do pagamento.
+- Segundo a Mylio, as ferramentas de IA rodam nos seus dispositivos; não se informa onde roda o chat de ajuda. O armazenamento opcional Mylio Drive+ e os Shared Albums guardam ou publicam arquivos em servidores, como descrito em «Fluxo de dados e privacidade».
+- [Página inicial do Mylio Photos](https://mylio.com/) — plataformas, planos e descrição dos recursos de IA, acessado em 18 de dezembro de 2026.
+- [Página de download da Mylio](https://mylio.com/download/) — instaladores e links das lojas, acessado em 18 de dezembro de 2026.
+- [Página de cadastro da Mylio](https://mylio.com/signup-personal/) — planos e preços, acessado em 18 de dezembro de 2026.
+- [Página Family da Mylio](https://mylio.com/family/) — planos familiares e preços, acessado em 18 de dezembro de 2026.
+- [Registro de alterações e notas de versão da Mylio](https://support.mylio.com/change-log-and-release-notes) — versões 24.7 e 24.8 com datas de build, acessado em 18 de dezembro de 2026.
+- [Notas de versão da Mylio para a versão 24](https://support.mylio.com/version-24-release-notes) — Dynamic Search, leitura de rostos, chat do Learn Panel e Mylio Drive+, acessado em 18 de dezembro de 2026.
+- [Mylio Photos na App Store dos EUA](https://apps.apple.com/us/app/mylio-photos/id908787435) — versão 24.8.7904, compras no app, afirmação sobre IA e rótulo de privacidade, acessado em 18 de dezembro de 2026.
+- [Requisitos mínimos do sistema da Mylio](https://support.mylio.com/minimum-system-requirements) — versões de sistema operacional compatíveis.
+- [Manual da Mylio: instalar o Mylio Photos](https://manual.mylio.com/topic/install-mylio-photos) — valores de RAM, GPU e disco, indicados para a versão 24.3.
+- [Perguntas frequentes de suporte da Mylio](https://support.mylio.com/faq) — aplicativo gratuito, teste do Mylio Photos+ e localizador de duplicatas.
+- [Anúncio da Mylio sobre a versão gratuita](https://news.mylio.com/announcing-free-mylio-photos-software-without-file-limits-and-improved-mylio-photos-subscription/) — versão gratuita e recursos do Mylio Photos+.
+- [Orientação de armazenamento da Mylio](https://support.mylio.com/how-much-storage-do-i-need-for-mylio-photos) — tamanhos de disco e Vaults.
+- [Página de planos da Mylio](https://mylio.com/plans/) — descrições do LifeCalendar, da visualização em mapa e do SpaceSaver.
+- Mylio Photos مكتبة مغلقة المصدر للصور ومقاطع الفيديو والمستندات على Windows وmacOS وiOS وAndroid، تزامن ملفاتك بين أجهزتك أنت، وتقول Mylio إنها تشغّل أدوات الذكاء الاصطناعي فيها (بحث SmartTag والتعرف على الوجوه والتعرف على النص) على هذه الأجهزة. التنزيل مجاني والخطط المدفوعة اشتراكات، مع تخزين سحابي
+- **Mylio Photos مكتبة صور مغلقة المصدر لأنظمة Windows وmacOS وiOS وAndroid، وتقول Mylio إن بحثها بالذكاء الاصطناعي والتعرف على الوجوه يعملان على أجهزتك.** التنزيل مجاني والخطط المدفوعة اشتراكات، ولا تذكر Mylio أين يعمل روبوت المساعدة.
+- Mylio Photos مكتبة مغلقة المصدر للصور والفيديو والمستندات على Windows وmacOS وiOS وAndroid، تزامن ملفاتك بين أجهزتك وتصنّفها وتبحث فيها وتجمّعها، بحسب الشركة، بذكاء اصطناعي يعمل على هذه الأجهزة. وتُدرج Mylio المزامنة بين الأجهزة كميزة مدفوعة.
+- تثبّته على كل جهاز وتسجّل الدخول ليتزامن، ثم يمسح صورك مرة واحدة؛ وتقول Mylio إن أدوات الذكاء الاصطناعي لديها تعمل على أجهزتك، لكن التخزين السحابي والألبومات المشتركة ميزتان اختياريتان تستخدمان الخوادم.
+- التكلفة: التنزيل مجاني، مع خطط مدفوعة لكل مستخدم وخطط Family وفترة تجريبية مجانية؛ وأسعار المتاجر في ملاحظة «كيف تحصل عليه».
+- تستند هذه المراجعة إلى موقع Mylio وملاحظات الإصدار وصفحة App Store وسياسة الخصوصية. لم تثبّت PromptQuorum تطبيق Mylio Photos، لذا لم تُقيَّم جودة البحث والسرعة ودقة الوجوه.
+- [صفحة التسجيل](https://mylio.com/signup-personal/): خطط لكل مستخدم مع فترة تجريبية مجانية؛ [صفحة Family](https://mylio.com/family/): خطط العائلة
+- [صفحة التسجيل](https://mylio.com/signup-personal/): $25 شهريًا أو $240 سنويًا أو $360 لسنتين، دون تسمية العملة
+- الإصدار الذي روجع: Mylio Photos 24.8 (البناء 7904 لـ macOS وiOS، والبناء 7905 لـ Windows وAndroid). يعرض App Store الأمريكي Mylio Premium بسعر $25.00 شهريًا أو $239.99 سنويًا. وتعرض صفحة التسجيل لدى Mylio أسعارًا لكل مستخدم: $25 شهريًا أو $240 سنويًا أو $360 لسنتين، وتسرد صفحة Family سعر $480 سنويًا
+- **يسرد موقع الدعم لدى Mylio الحد الأدنى لإصدارات أنظمة التشغيل، وتسرد صفحة من دليل الإصدار 24.3 أرقام الذاكرة وGPU والقرص.**
+- Windows (x64 وARM64) وmacOS وiOS وiPadOS (الإصدار 16 أو أحدث بحسب صفحة الدعم لدى Mylio، و13.0 بحسب App Store) وvisionOS الإصدار 1.0 أو أحدث وAndroid
+- لا تذكر صفحة التنزيل حدًّا أدنى للإصدارات، لكن صفحة الدعم لدى Mylio تسرد Windows 10 الإصدار 21H2 أو أحدث (64 بت) أو Windows 11 وmacOS 11 وiOS 16 وAndroid 11 (64 بت)، بينما تذكر صفحة App Store الأمريكي iOS 13.0
+- يسرد دليل الإصدار 24.3 ذاكرة RAM بسعة 8 GB (يُوصى بـ 16 GB أو أكثر) و64 GB من مساحة القرص الحرة للتطبيق، إضافةً إلى GPU يدعم DirectX 12 بذاكرة 4 GB على Windows؛ وبحسب صفحة التخزين لدى Mylio فإن 64 GB مخصصة للتطبيق وملفات عمله لا للمكتبة
+- تأتي هذه التفاصيل من صفحة التنزيل لدى Mylio وصفحات الدعم وصفحة من دليل الإصدار 24.3 وصفحة App Store الأمريكي؛ ولم تقِس PromptQuorum زمن الفهرسة ولا استخدام الذاكرة.
+- **النسخ الاحتياطي.** تصف Mylio الـ Vault بأنه جهاز يحتفظ بمكتبتك الكاملة بدقتها الأصلية؛ وتقترح صفحات الدعم لديها Vault واحدًا على الأقل وثانيًا للتكرار، مع قرص صلب خارجي كنقطة بداية شائعة. وعن حجم القرص، تقترح Mylio من 2 إلى 4 TB لأرشيف عائلي من 10,000 إلى 50,000 صورة، ومن 4 إلى 8 TB لخليط من RAW و
+- **الصور المكررة.** تقول الأسئلة الشائعة لدى Mylio إن Mylio Photos+ يستطيع العثور على الصور المكررة وإزالتها.
+- **التصفح.** تذكر صفحة الخطط لدى Mylio ميزة LifeCalendar (الصور بحسب السنة أو الشهر أو الحدث) وعرض الخريطة لصور الرحلات وSpaceSaver الذي تقول Mylio إنه يُبقي المكتبة الكبيرة متاحة على الهاتف أو الجهاز اللوحي دون ملء مساحة تخزينه.
+- **بحسب المصادر، تصل ثلاثة أشياء إلى خوادم Mylio أو أطراف أخرى، ولا يوصف أيٌّ منها بأنه معالجة بالذكاء الاصطناعي.** ولا يُذكر أين تعمل دردشة المساعدة. تتزامن الأجهزة عبر حساب Mylio. ويخزّن Mylio Drive+، وهو ميزة مدفوعة اختيارية، نسخًا محسّنة من ملفاتك على خوادم قائمة على Backblaze، مشفّرة بحيث لا تقر
+- **الأسر متعددة المستخدمين:** تذكر صفحة Family لدى Mylio رخصة عائلية مع إعداد موجَّه لما يصل إلى 5 أفراد من العائلة.
+- **الخطة المجانية.** تصف الأسئلة الشائعة لدى Mylio وإعلان النسخة المجانية تطبيقًا مجانيًا، لكن صفحة التسجيل الحالية تسرد خططًا مدفوعة فقط مع فترة تجريبية، لذا لم يتأكد ما الذي يبقى مجانيًا اليوم.
+- **الحد الأدنى.** أرقام الذاكرة وGPU والقرص مأخوذة من صفحة دليل للإصدار 24.3 لا للإصدار الحالي، وتذكر صفحة App Store وصفحة الدعم حدودًا دنيا مختلفة لنظام iOS.
+- هل Mylio Photos مجاني، وكم يكلّف؟
+- جزئيًا بحسب Mylio. تقول الأسئلة الشائعة لديها إن تطبيق Mylio Photos المجاني يعمل مع التخزين المدمج في جهازك والأقراص الصلبة الموصولة به مباشرة، ولا يذكر إعلان النسخة المجانية حدًّا للأجهزة أو الصور، بينما يضيف Mylio Photos+ مزامنة الأجهزة وProtection Vaults وPhoto DeDupe وSecure Sharing. وتسرد صفحة 
+- نعم: تعرض صفحة التسجيل «Free Trial» وتقول إنك لن تُحاسَب اليوم. وتقول الأسئلة الشائعة لدى Mylio إنك تستطيع تجربة كل مزايا Mylio Photos+ لمدة 14 يومًا؛ أما صفحة التسجيل نفسها فلا تذكر المدة، فتأكد منها عند الدفع.
+- تقول Mylio إن أدوات الذكاء الاصطناعي لديها تعمل على أجهزتك، ولا يُذكر أين تعمل دردشة المساعدة. أما تخزين Mylio Drive+ الاختياري وShared Albums فيخزّنان الملفات أو ينشرانها على الخوادم، كما هو موضح في «تدفق البيانات والخصوصية».
+- [الصفحة الرئيسية لـ Mylio Photos](https://mylio.com/) — المنصات والخطط ووصف ميزات الذكاء الاصطناعي، اطُّلع عليه في 18 ديسمبر 2026.
+- [صفحة التنزيل لدى Mylio](https://mylio.com/download/) — المثبّتات وروابط المتاجر، اطُّلع عليه في 18 ديسمبر 2026.
+- [صفحة التسجيل لدى Mylio](https://mylio.com/signup-personal/) — الخطط والأسعار، اطُّلع عليه في 18 ديسمبر 2026.
+- [صفحة Family لدى Mylio](https://mylio.com/family/) — خطط العائلة وأسعارها، اطُّلع عليه في 18 ديسمبر 2026.
+- [سجل التغييرات وملاحظات الإصدار لدى Mylio](https://support.mylio.com/change-log-and-release-notes) — الإصداران 24.7 و24.8 مع تواريخ البناء، اطُّلع عليه في 18 ديسمبر 2026.
+- [ملاحظات إصدار Mylio للإصدار 24](https://support.mylio.com/version-24-release-notes) — Dynamic Search ومسح الوجوه ودردشة Learn Panel وMylio Drive+، اطُّلع عليه في 18 ديسمبر 2026.
+- [Mylio Photos على App Store الأمريكي](https://apps.apple.com/us/app/mylio-photos/id908787435) — الإصدار 24.8.7904 وعمليات الشراء داخل التطبيق وعبارة الذكاء الاصطناعي وبطاقة الخصوصية، اطُّلع عليه في 18 ديسمبر 2026.
+- [الحد الأدنى لمتطلبات نظام Mylio](https://support.mylio.com/minimum-system-requirements) — إصدارات أنظمة التشغيل المدعومة.
+- [دليل Mylio: تثبيت Mylio Photos](https://manual.mylio.com/topic/install-mylio-photos) — أرقام الذاكرة وGPU والقرص، مذكورة للإصدار 24.3.
+- [الأسئلة الشائعة لدعم Mylio](https://support.mylio.com/faq) — التطبيق المجاني وتجربة Mylio Photos+ والبحث عن الصور المكررة.
+- [إعلان Mylio عن النسخة المجانية](https://news.mylio.com/announcing-free-mylio-photos-software-without-file-limits-and-improved-mylio-photos-subscription/) — النسخة المجانية ومزايا Mylio Photos+.
+- [إرشادات التخزين لدى Mylio](https://support.mylio.com/how-much-storage-do-i-need-for-mylio-photos) — أحجام الأقراص وVaults.
+- [صفحة الخطط لدى Mylio](https://mylio.com/plans/) — وصف LifeCalendar وعرض الخريطة وSpaceSaver.
+- Mylio Photos 是适用于 Windows、macOS、iOS 和 Android 的闭源照片、视频和文档库，可在你自己的设备之间同步文件；据 Mylio 称，其 AI 工具（SmartTag 搜索、人脸识别和文字识别）在这些设备上运行。下载免费，付费方案为订阅制，另有可选的加密云存储。本评测依据 Mylio 官网、版本说明、App Store 页面和隐私政策；当前版本为 24.8。
+- **Mylio Photos 是适用于 Windows、macOS、iOS 和 Android 的闭源照片库，据 Mylio 称，其 AI 工具（SmartTag 搜索、人脸识别和文字识别）在你自己的设备上运行。** 24.8 版的最新构建日期是 2026 年 10 月 8 日。下载免费，付费方案为订阅制，Mylio 没有说明应用内帮助聊天机器人在哪里运行。
+- Mylio Photos 是适用于 Windows、macOS、iOS 和 Android 的闭源照片、视频和文档库，在你的设备之间同步文件，并且据开发商称，用在这些设备上运行的 AI 对其打标签、搜索和分组。Mylio 将设备间同步列为付费功能。
+- 你在每台设备上安装并登录，让它们互相同步，然后让应用扫描一次照片；Mylio 称其 AI 工具在你的设备上运行，但云存储和共享相册是会使用服务器的可选功能。
+- 费用：下载免费，付费方案有按用户方案和 Family 方案，并提供免费试用；各商店价格见“获取方式”的备注。
+- 本评测依据 Mylio 官网、版本说明、App Store 页面和隐私政策。PromptQuorum 没有安装 Mylio Photos，因此搜索质量、速度和人脸识别准确度均未评估。
+- [注册页面](https://mylio.com/signup-personal/)：按用户方案，含免费试用；[Family 页面](https://mylio.com/family/)：家庭方案
+- [注册页面](https://mylio.com/signup-personal/)：每月 $25、每年 $240 或两年 $360，未标明货币
+- 评测版本：Mylio Photos 24.8（macOS 和 iOS 为构建 7904，Windows 和 Android 为构建 7905）。美国 App Store 列出的 Mylio Premium 为每月 $25.00 或每年 $239.99。Mylio 注册页面显示按用户计价：每月 $25、每年 $240 或两年 $360；Family 页面列出最多 5 位家庭成员每年 $480，或含 2 TB 云存储、最多 10 人每年 $732，但未标明货币；Mylio 较早的公告（2024 年）把 Mylio Photos+ 列为每年 $119.99，因此请在结账时确认当前价格。免费版公告把设
+- **Mylio 的支持网站列出了最低操作系统版本，版本 24.3 的手册页面列出了 RAM、GPU 和磁盘数值。**
+- Windows（x64 和 ARM64）、macOS、iOS 和 iPadOS（Mylio 支持页面称 16 或更高版本，App Store 称 13.0）、visionOS 1.0 或更高版本、Android
+- 下载页面未列出最低版本；Mylio 支持页面列出 Windows 10 21H2 或更高版本（64 位）或 Windows 11、macOS 11、iOS 16 和 Android 11（64 位），而美国 App Store 页面显示 iOS 13.0
+- 24.3 版手册列出 8 GB RAM（建议 16 GB 或更多）和应用所需的 64 GB 可用磁盘空间，Windows 上另需带 4 GB 显存、支持 DirectX 12 的 GPU；据 Mylio 的存储页面，64 GB 是应用及其工作文件的空间，不含照片库
+- 这些信息来自 Mylio 的下载页面、支持页面、24.3 版手册页面和美国 App Store 页面；PromptQuorum 没有测量索引耗时或内存占用。
+- **备份。** Mylio 把 Vault 描述为保存完整全分辨率照片库的设备；其支持页面建议至少设置一个 Vault，并再设第二个作冗余，外置硬盘是常见的起点。至于硬盘容量，Mylio 建议 1 万至 5 万张图片的家庭档案使用 2–4 TB，RAW 与 JPEG 混合则为 4–8 TB。
+- **重复照片。** 据 Mylio 的常见问题，Mylio Photos+ 可以查找并删除照片库中的重复照片。
+- **浏览。** Mylio 的方案页面提到 LifeCalendar（按年、月或事件查看照片）、用于旅行照片的地图视图，以及 SpaceSaver；据 Mylio 称，SpaceSaver 能让手机或平板访问大型照片库而不占满其存储空间。
+- **根据资料，有三类内容会到达 Mylio 的服务器或其他方，资料也没有把其中任何一项描述为 AI 处理。**帮助聊天在哪里运行并未说明。 设备通过 Mylio 账户同步。可选的付费功能 Mylio Drive+ 会把文件的优化副本存放在基于 Backblaze 的服务器上，并加密，使只有登录你账户的设备才能读取（24.4 版说明）。Shared Albums 和分享链接会把你选定的照片发布到由 Mylio 托管的网页上（2023 年发布公告）。
+- **多人使用的家庭：** Mylio 的 Family 页面列出家庭许可，并为最多 5 位家庭成员提供设置指导。
+- **免费方案。** Mylio 的常见问题和免费版公告描述了免费应用，但当前注册页面只列出带免费试用的付费方案，因此目前哪些功能仍然免费并未得到确认。
+- **最低要求。** RAM、GPU 和磁盘数值来自 24.3 版的手册页面而非当前版本，且 App Store 与支持页面列出的 iOS 最低版本不同。
+- 据 Mylio 称，部分免费。其常见问题说免费的 Mylio Photos 应用可使用设备内置存储和直接连接的硬盘；免费版公告没有提到设备数量或照片数量限制，而 Mylio Photos+ 增加设备同步、Protection Vaults、Photo DeDupe 和 Secure Sharing。当前注册页面只列出付费方案，因此在依赖之前请先确认哪些功能仍然免费。付费方案为订阅制（各商店价格见“获取方式”的备注），Mylio 注册页面显示 30 天退款保证。
+- 可以：注册页面提供“Free Trial”，并称今天不会扣费。Mylio 的常见问题称可以试用 Mylio Photos+ 的全部功能 14 天；注册页面本身未说明时长，请在结账时确认。
+- 据 Mylio 称，其 AI 工具在你的设备上运行；帮助聊天在哪里运行并未说明。可选的 Mylio Drive+ 存储和 Shared Albums 则会在服务器上存储或发布文件，详见“数据流向与隐私”。
+- [Mylio Photos 首页](https://mylio.com/) — 平台、方案和 AI 功能说明。2026 年 12 月 18 日访问。
+- [Mylio 下载页面](https://mylio.com/download/) — 安装包和商店链接。2026 年 12 月 18 日访问。
+- [Mylio 注册页面](https://mylio.com/signup-personal/) — 方案和价格。2026 年 12 月 18 日访问。
+- [Mylio Family 页面](https://mylio.com/family/) — 家庭方案和价格。2026 年 12 月 18 日访问。
+- [Mylio 更新日志与版本说明](https://support.mylio.com/change-log-and-release-notes) — 24.7 和 24.8 版及构建日期。2026 年 12 月 18 日访问。
+- [Mylio 版本 24 版本说明](https://support.mylio.com/version-24-release-notes) — Dynamic Search、人脸扫描、Learn Panel 聊天和 Mylio Drive+。2026 年 12 月 18 日访问。
+- [美国 App Store 上的 Mylio Photos](https://apps.apple.com/us/app/mylio-photos/id908787435) — 24.8.7904 版、应用内购买、AI 说法和隐私标签。2026 年 12 月 18 日访问。
+- [Mylio 最低系统要求](https://support.mylio.com/minimum-system-requirements) — 支持的操作系统版本。
+- [Mylio 手册：安装 Mylio Photos](https://manual.mylio.com/topic/install-mylio-photos) — RAM、GPU 和磁盘数值，对应 24.3 版。
+- [Mylio 支持常见问题](https://support.mylio.com/faq) — 免费应用、Mylio Photos+ 试用和重复照片查找。
+- [Mylio 免费版公告](https://news.mylio.com/announcing-free-mylio-photos-software-without-file-limits-and-improved-mylio-photos-subscription/) — 免费版和 Mylio Photos+ 的功能。
+- [Mylio 存储空间指南](https://support.mylio.com/how-much-storage-do-i-need-for-mylio-photos) — 硬盘容量和 Vault。
+- [Mylio 方案页面](https://mylio.com/plans/) — LifeCalendar、地图视图和 SpaceSaver 的说明。
+- Mylio Photos는 Windows, macOS, iOS, Android용 비공개 소스 사진·동영상·문서 라이브러리로, 사용자의 기기 사이에서 파일을 동기화합니다. Mylio에 따르면 AI 도구(SmartTag 검색, 얼굴 인식, 텍스트 인식)는 그 기기에서 실행됩니다. 다운로드는 무료이며 유료 요금제는 구독 방식이고, 암호화된 클라우드 저장소를 선택적으로 이용할 수 있습니다. 이 리뷰는 Mylio의 웹사이트, 릴리스 노트, App Store 페이지, 개인정보 처리방침을 바탕으로 하며, 현재 릴리스는 버전 24.8입니다.
+- **Mylio Photos는 Windows, macOS, iOS, Android용 비공개 소스 사진 라이브러리로, Mylio에 따르면 AI 도구(SmartTag 검색, 얼굴 인식, 텍스트 인식)는 사용자의 기기에서 실행됩니다.** 버전 24.8의 최신 빌드는 2026년 10월 8일자입니다. 다운로드는 무료이고 유료 요금제는 구독 방식이며, 앱 안의 도움말 챗봇이 어디에서 실행되는지는 Mylio가 밝히지 않았습니다.
+- Mylio Photos는 Windows, macOS, iOS, Android용 비공개 소스 사진·동영상·문서 라이브러리로, 기기 사이에서 파일을 동기화하고 개발사에 따르면 그 기기에서 실행되는 AI로 태그를 붙이고 검색하고 묶어 줍니다. Mylio는 기기 간 동기화를 유료 기능으로 안내합니다.
+- 각 기기에 설치하고 로그인하면 동기화되며 사진은 처음에 한 번 스캔됩니다. Mylio는 AI 도구가 사용자의 기기에서 실행된다고 설명하지만, 클라우드 저장소와 공유 앨범은 서버를 사용하는 선택 기능입니다.
+- 비용: 다운로드는 무료이고, 사용자당 유료 요금제, Family 요금제, 무료 체험이 있습니다. 스토어별 가격은 “입수 방법”의 주석에 있습니다.
+- 이 리뷰는 Mylio의 웹사이트, 릴리스 노트, App Store 페이지, 개인정보 처리방침을 바탕으로 합니다. PromptQuorum은 Mylio Photos를 설치하지 않았으므로 검색 품질, 속도, 얼굴 인식 정확도는 평가하지 않았습니다.
+- [가입 페이지](https://mylio.com/signup-personal/): 사용자당 요금제와 무료 체험; [Family 페이지](https://mylio.com/family/): 가족 요금제
+- [가입 페이지](https://mylio.com/signup-personal/): 월 $25, 연 $240 또는 2년 $360이며 통화는 밝히지 않았습니다
+- 확인한 버전: Mylio Photos 24.8(macOS와 iOS는 빌드 7904, Windows와 Android는 빌드 7905). 한국 App Store에는 Mylio Premium이 월 ₩33,000, 연 ₩349,000으로 표시됩니다. Mylio의 가입 페이지는 통화를 밝히지 않은 채 달러로 가격을 표시하고, 이전 Mylio 공지(2024년)는 Mylio Photos+를 연 $119.99로 안내했으므로 결제 시 현재 가격을 확인하십시오. 무료 버전 발표에서는 기기 동기화가 유료 Mylio Photos+ 기능으로 안내됩니다. 
+- **Mylio의 지원 사이트에는 최소 운영체제 버전이 나와 있고, 버전 24.3 매뉴얼 페이지에는 RAM, GPU, 디스크 수치가 나와 있습니다.**
+- Windows(x64 및 ARM64), macOS, iOS 및 iPadOS(Mylio 지원 페이지 기준 16 이상, App Store 기준 13.0), visionOS 1.0 이상, Android
+- 다운로드 페이지에는 최소 버전이 나와 있지 않지만, Mylio 지원 페이지에는 Windows 10 버전 21H2 이상(64비트) 또는 Windows 11, macOS 11, iOS 16, Android 11(64비트)이 나와 있고, 미국 App Store 페이지에는 iOS 13.0으로 표시됩니다
+- 버전 24.3 매뉴얼에는 RAM 8 GB(16 GB 이상 권장)와 앱용 여유 디스크 공간 64 GB, Windows에서는 GPU 메모리 4 GB의 DirectX 12 지원 GPU가 나와 있습니다. Mylio의 저장 공간 페이지에 따르면 64 GB는 앱과 작업 파일용이며 라이브러리용이 아닙니다
+- 이 정보는 Mylio의 다운로드 페이지, 지원 페이지, 버전 24.3 매뉴얼 페이지, 미국 App Store 페이지에서 가져왔으며, PromptQuorum은 인덱싱 시간이나 메모리 사용량을 측정하지 않았습니다.
+- **백업.** Mylio는 Vault를 전체 해상도 라이브러리를 모두 보관하는 기기로 설명합니다. 지원 페이지는 Vault를 최소 하나, 이중화를 위해 두 번째 Vault를 권하며, 외장 하드 드라이브를 흔한 출발점으로 듭니다. 드라이브 용량으로 Mylio는 이미지 1만~5만 장의 가족 아카이브에 2~4 TB, RAW와 JPEG가 섞인 경우 4~8 TB를 제안합니다.
+- **중복 사진.** Mylio의 FAQ에 따르면 Mylio Photos+는 라이브러리의 중복 사진을 찾아 삭제할 수 있습니다.
+- **탐색.** Mylio의 요금제 페이지는 LifeCalendar(연도, 월, 이벤트별 사진), 여행 사진용 지도 보기, SpaceSaver를 언급합니다. Mylio에 따르면 SpaceSaver는 휴대전화나 태블릿의 저장 공간을 채우지 않고도 큰 라이브러리를 이용할 수 있게 합니다.
+- **자료에 따르면 Mylio의 서버나 제3자에 도달하는 것은 세 가지이며, 그중 AI 처리로 설명된 것은 없습니다.** 도움말 채팅이 어디에서 실행되는지는 밝혀지지 않았습니다. 기기는 Mylio 계정으로 동기화됩니다. 선택형 유료 기능인 Mylio Drive+는 파일의 최적화된 사본을 Backblaze 기반 서버에 저장하며, 계정에 로그인한 기기만 읽을 수 있도록 암호화합니다(24.4 릴리스 노트). Shared Albums와 공유 링크는 사용자가 고른 사진을 Mylio가 호스팅하는 웹 페이지에 게시합니다(2023년 출시 안내문).
+- **여러 명이 쓰는 가정:** Mylio의 Family 페이지에는 가족 구성원 최대 5명을 위한 설정 안내가 포함된 가족 라이선스가 나와 있습니다.
+- **무료 요금제.** Mylio의 FAQ와 무료 버전 발표에는 무료 앱이 설명되어 있지만 현재 가입 페이지는 무료 체험이 있는 유료 요금제만 나열하므로, 지금 무엇이 계속 무료인지는 확인되지 않았습니다.
+- **최소 사양.** RAM, GPU, 디스크 수치는 현재 버전이 아닌 버전 24.3 매뉴얼 페이지에서 가져온 것이며, App Store와 지원 페이지는 iOS 최소 버전을 서로 다르게 표시합니다.
+- Mylio Photos는 무료이며 가격은 얼마입니까?
+- Mylio에 따르면 일부는 무료입니다. FAQ에는 무료 Mylio Photos 앱이 기기 내장 저장소와 직접 연결한 하드 드라이브로 작동한다고 되어 있고, 무료 버전 발표에는 기기 수나 사진 수 제한이 언급되지 않으며, Mylio Photos+가 기기 동기화, Protection Vaults, Photo DeDupe, Secure Sharing을 더합니다. 현재 가입 페이지는 유료 요금제만 나열하므로, 의존하기 전에 무엇이 계속 무료인지 확인하십시오. 유료 요금제는 구독이며(스토어별 가격은 “입수 방법”의 주석 참고), Mylio 
+- 네. 가입 페이지는 “Free Trial”를 제공하며 오늘은 결제되지 않는다고 안내합니다. Mylio의 FAQ는 Mylio Photos+의 모든 혜택을 14일간 체험할 수 있다고 밝히지만 가입 페이지 자체에는 기간이 없으므로 결제 시 확인하십시오.
+- Mylio에 따르면 AI 도구는 사용자의 기기에서 실행되며, 도움말 채팅이 어디에서 실행되는지는 밝혀지지 않았습니다. 다만 선택 사항인 Mylio Drive+ 저장소와 Shared Albums는 “데이터 흐름과 개인정보”에서 설명한 대로 서버에 파일을 저장하거나 게시합니다.
+- [Mylio Photos 홈페이지](https://mylio.com/) — 플랫폼, 요금제, AI 기능 설명. 2026년 12월 18일 접속.
+- [Mylio 다운로드 페이지](https://mylio.com/download/) — 설치 파일과 스토어 링크. 2026년 12월 18일 접속.
+- [Mylio 가입 페이지](https://mylio.com/signup-personal/) — 요금제와 가격. 2026년 12월 18일 접속.
+- [Mylio Family 페이지](https://mylio.com/family/) — 가족 요금제와 가격. 2026년 12월 18일 접속.
+- [Mylio 변경 기록 및 릴리스 노트](https://support.mylio.com/change-log-and-release-notes) — 24.7 및 24.8 버전과 빌드 날짜. 2026년 12월 18일 접속.
+- [Mylio 버전 24 릴리스 노트](https://support.mylio.com/version-24-release-notes) — Dynamic Search, 얼굴 스캔, Learn Panel 채팅, Mylio Drive+. 2026년 12월 18일 접속.
+- [미국 App Store의 Mylio Photos](https://apps.apple.com/us/app/mylio-photos/id908787435) — 버전 24.8.7904, 인앱 구입, AI 설명, 개인정보 라벨. 2026년 12월 18일 접속.
+- [Mylio 최소 시스템 요구 사항](https://support.mylio.com/minimum-system-requirements) — 지원되는 운영체제 버전.
+- [Mylio 매뉴얼: Mylio Photos 설치](https://manual.mylio.com/topic/install-mylio-photos) — RAM, GPU, 디스크 수치. 버전 24.3 기준.
+- [Mylio 지원 FAQ](https://support.mylio.com/faq) — 무료 앱, Mylio Photos+ 체험, 중복 사진 찾기.
+- [Mylio 무료 버전 발표](https://news.mylio.com/announcing-free-mylio-photos-software-without-file-limits-and-improved-mylio-photos-subscription/) — 무료 버전과 Mylio Photos+ 기능.
+- [Mylio 저장 공간 안내](https://support.mylio.com/how-much-storage-do-i-need-for-mylio-photos) — 드라이브 용량과 Vault.
+- [Mylio 요금제 페이지](https://mylio.com/plans/) — LifeCalendar, 지도 보기, SpaceSaver 설명.

@@ -60,6 +60,6 @@ export const app: ToolRecord = {
   verdict:
     'Best for people with photos on several phones, computers and drives who want one synced library with SmartTag, face and text search that Mylio says runs on their own devices; limited by closed source, the on-device claim being the vendor\'s own, an unstated location for the Learn Panel GPT chat, a 2018 privacy policy that does not mention AI, optional cloud storage and shared albums that use Mylio servers, an unclear free plan, and no hands-on testing by PromptQuorum.',
   lastVerifiedDate: '2026-10-30',
-  lastUpstreamUpdate: '2026-10-08', // support.mylio.com change log: 24.8 - 7905 (Windows and Android builds), updated October 8, 2026
+  lastUpstreamUpdate: '2026-10-08', // support.mylio.com change log: 24.8 - 7905 (Windows and Android builds), dated 2026-10-08; re-read 2026-12-18, no newer entry (71 days old, stale warning off)
   lastUpstreamUpdateSource: 'https://support.mylio.com/change-log-and-release-notes',
 }
