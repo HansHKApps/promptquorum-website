@@ -536,3 +536,22 @@
 - **초고와 퇴고에 같은 설정 쓰기.** 온도가 높은 한 번은 아이디어에는 좋지만 문법 수정에는 맞지 않습니다. 수정은 온도를 낮춘 두 번째로 하십시오.
 - [Ollama 설치 방법](/ko/local-llms/how-to-install-ollama) -- 이 가이드에서 쓰는 실행 환경 설정
 - [Ollama 명령어 가이드](/ko/local-llms/ollama-command-guide) -- 모델 실행, 목록 확인, 삭제를 위한 기본 명령어
+
+## 2026-12-18 (vs origin/main)
+- Muss ich bei Amazon KDP angeben, dass ein lokales Modell mitgeschrieben hat?
+- Ja, wenn die KI den Text selbst erzeugt hat. Die [KDP-Inhaltsrichtlinien](https://kdp.amazon.com/de_DE/help/topic/G200672390) verlangen die Angabe KI-generierter Texte, Bilder und Übersetzungen beim Veröffentlichen oder erneuten Veröffentlichen eines Buchs, auch wenn Sie den Entwurf danach umfangrei
+- [Amazon KDP: Inhaltsrichtlinien](https://kdp.amazon.com/de_DE/help/topic/G200672390) -- Angabepflicht für KI-generierte Inhalte (geprüft am 2026-12-18)
+- **日本語向けモデル Qwen3 Swallow（東京科学大学・産総研）:** Qwen3の日本語能力を強化したモデルで、8B・30B-A3B・32BがApache 2.0で公開されています。[開発チームの公表値](https://swallow-llm.github.io/qwen3-swallow.ja)では、日本語タスクの平均スコアは30B-A3Bが0.591、32Bが0.609です（2026年2月時点）。これは小説の文章力を測る指標ではありません。30B-A3Bは第三者が変換した[GGUF](https://huggingface.co/mmnga-o/Qwen3-Swallow-30
+- ローカルLLMで書いた小説を「小説家になろう」やカクヨムに投稿できますか？
+- ローカル実行でも投稿サイトのAIルールは適用されます。小説家になろうは[AI利用状況](https://syosetu.com/site/ai/)を「AI直接使用」「AI間接利用」「AI補助的利用」「AI不使用」の4区分で設定する必要があり、作者の加筆・修正がなく本文すべてがAI生成の作品は投稿禁止です。カクヨムは使用状況に応じた[タグ](https://kakuyomu.jp/info/entry/geneai_tag)（AI本文利用は本文の目安50%以上、AI本文一部利用は50%未満、AI補助利用）を推奨しています。コンテストは応募要項も確認してください（2026-12-18確認）。
+- [Swallow LLM: Qwen3 Swallow](https://swallow-llm.github.io/qwen3-swallow.ja) -- 日本語タスクの評価値とライセンス（2026-12-18確認）
+- [小説家になろう: AI利用状況に関して](https://syosetu.com/site/ai/) と [公式ブログのお知らせ](https://blog.syosetu.com/article/view/article_id/5164/) -- 区分と禁止事項（2026-12-18確認）
+- [カクヨム: 生成AI利用の推奨タグ](https://kakuyomu.jp/info/entry/geneai_tag) -- タグの目安（2026-12-18確認）
+- **한국어 모델 EXAONE 4.5 33B(LG AI연구원):** 언어 모델 파라미터는 31.7B이며, LG가 공개한 [공식 GGUF](https://huggingface.co/LGAI-EXAONE/EXAONE-4.5-33B-GGUF)의 Q4_K_M 파일은 약 20 GB이므로 24 GB GPU에서는 컨텍스트 여유가 크지 않습니다. 라이선스가 비상업용(EXAONE AI Model License 1.2 - NC)이며 모델뿐 아니라 출력물의 상업적 이용도 별도 계약 없이는 금지합니다. 유료 연재나 판매할 원고에는 사용하지 마십시오. 모델
+- **한국어 모델 Kanana-2 30B-A3B Instruct(카카오):** [모델 카드](https://huggingface.co/kakaocorp/kanana-2-30b-a3b-instruct-2601)는 한국어를 포함한 6개 언어와 32K 컨텍스트를 밝힙니다. 라이선스는 Apache 2.0이 아닌 Kanana License이며, 카카오는 출력물에 대한 권리를 주장하지 않지만 모델 재판매 등에는 별도 허락이 필요합니다. 제3자가 변환한 GGUF의 Q4_K_M 파일은 약 18.6 GB이며, 사용하는 실행 환경에서 불러와지는지 먼저
+- 소설 쓰기에 쓸 수 있는 한국어 로컬 LLM이 있나요?
+- LG의 EXAONE 4.5 33B와 카카오의 Kanana-2 30B-A3B를 시험해 볼 수 있으며, 4비트 파일은 각각 약 20 GB와 18.6 GB입니다. EXAONE 4.5는 비상업용 라이선스라 출력물도 상업적으로 쓸 수 없고, Kanana-2는 자체 Kanana License 조건을 확인해야 합니다. 두 모델의 창작 글쓰기 점수는 이 페이지에서 사용하는 EQ-Bench 자료로 비교하지 못했으므로 본인의 장면으로 직접 시험하십시오.
+- 로컬 AI로 쓴 웹소설을 공모전에 낼 수 있나요?
+- 공모전마다 다르므로 요강을 먼저 확인하십시오. 예를 들어 [문피아 고객센터 FAQ](https://nhelp.munpia.com/faq?page=2)는 해당 공모전에서 웹소설 본문과 표지에 AI 생성물을 직접 사용하는 것을 허용하지 않으며, 위반하면 심사에서 제외되거나 당선 후에도 취소될 수 있다고 안내합니다(2026-12-18 확인). 로컬에서 생성해도 AI 생성물이라는 점은 같습니다. 일반 연재 규정은 플랫폼의 최신 공지를 확인하십시오.
+- [Hugging Face: EXAONE 4.5 33B 라이선스](https://huggingface.co/LGAI-EXAONE/EXAONE-4.5-33B/blob/main/LICENSE) 및 [Kanana-2 30B-A3B 라이선스](https://huggingface.co/kakaocorp/kanana-2-30b-a3b-instruct-2601/blob/main/LICENSE) -- 상업적 이용 조건(2026-12-18 확인)
+- [문피아 고객센터 FAQ](https://nhelp.munpia.com/faq?page=2) -- 공모전의 AI 생성물 규정(2026-12-18 확인)
