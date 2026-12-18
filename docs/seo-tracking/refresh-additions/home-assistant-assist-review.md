@@ -1,0 +1,451 @@
+
+## 2026-12-18 (vs origin/main)
+- home assistant cloud price
+- **Assist, the voice assistant built into Home Assistant (version 2026.12.2, released 10 December 2026), can run fully on your own hardware.** The full local pipeline needs Home Assistant OS, and an AI agent is optional. This review rests on documentation, not testing.
+- According to the documentation, yes: speech recognition, speech output and wake word detection can all run on your own hardware, and the local guide says "Your spoken commands never leave your home." Home Assistant Link (formerly Home Assistant Cloud) and cloud LLMs are optional alternatives.
+- Home Assistant Link (Cloud)
+- Maintenance: version 2026.12.2 was released on 10 December 2026 and the repository was pushed to on 18 December 2026, so no stale-project warning applies.
+- License: Apache-2.0 open source, free to run; only Home Assistant Link, paid cloud LLM APIs and some voice hardware cost money.
+- LLM control of the home runs through the "Device control" tool set and works only with models that support tools.
+- Home Assistant Cloud is now called Home Assistant Link: same service, new name, per the 2026.12 release notes.
+- Security: update to 2026.12.2 or later, which fixes critical vulnerabilities the project announced on 11 December 2026.
+- This review is based on the Home Assistant documentation and release notes, the GitHub release page and the Nabu Casa pages as they stood on 18 December 2026. PromptQuorum has not installed or timed the pipeline, so recognition quality, latency and LLM reliability are not assessed.
+- [Nabu Casa](https://www.nabucasa.com/pricing/): $6.50/month or $65/year excl. tax; 31-day trial
+- Version reviewed: Home Assistant Core 2026.12.2, released on 10 December 2026 per GitHub; last upstream push 18 December 2026. It fixes [critical vulnerabilities](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/), so update. Prices are as listed on 
+- An Ollama server on the network; only models that support tools can use "Device control"
+- Expose only what you need; Ollama context window defaults to 8192 tokens, minimum 2048
+- Voice Preview Edition: on-device "Okay Nabu", "Hey Jarvis" or "Hey Mycroft"; openWakeWord runs over Wyoming
+- Under Settings, Voice assistants, choose the speech engines and the conversation agent: the built-in one or an LLM such as Ollama. With "Prefer handling commands locally" turned on, the built-in agent tries each command first.
+- **LLM conversation agents.** Ollama and OpenAI agents understand more freely worded requests; with the "Device control" tool set they can read and control the entities you expose.
+- **Local commands first.** "Prefer handling commands locally" sends only the commands the built-in agent does not understand to the AI agent.
+- **Next-generation voice (preview).** New in 2026.12 under Labs: a [Voice support](https://www.home-assistant.io/integrations/voice_support/) app on your own hardware double-checks the wake word, removes the wake sound and detects when you stop speaking. It verifies "Okay Nabu", "Hey Jarvis" and "Hey
+- **Voice timers.** Since 2026.12, timers on ESPHome voice satellites appear in Home Assistant, where you can add time, pause or cancel them.
+- **With Home Assistant Link, only the audio goes to the cloud, where it is turned into text and the spoken reply is generated, while the actions themselves still run on your own Home Assistant, per the documentation.** An Ollama agent talks to a server you host, and the Ollama page adds no privacy st
+- [Nabu Casa\'s privacy page](https://www.nabucasa.com/privacy/) says its speech services rely on Microsoft Azure, that Nabu Casa does not proxy the requests or have access to your audio and text, and that privacy for them ultimately depends on Azure\'s policies. Home Assistant\'s own privacy policy s
+- Home Assistant Link, Formerly Cloud: Price and What It Adds
+- **Home Assistant Link is Nabu Casa\'s optional subscription: $6.50 billed monthly or $65 billed yearly, before tax (€7.50 / €75 with tax), starting with a 31-day trial.** Assist does not require it.
+- **Voice processing.** Link can transcribe what you say and speak the replies for Assist, so a low-powered machine does not have to.
+- **Other benefits.** Remote access, off-site backups, Alexa and Google Home voice control, and better camera and music streaming, per the [pricing page](https://www.nabucasa.com/pricing/).
+- **Security note.** Nabu Casa [disabled Link remote access](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/) for versions 2026.12.1 and older; it works again on 2026.12.2.
+- The name changed with [Home Assistant 2026.12](https://www.home-assistant.io/blog/2026/12/02/release-202612/). Version 2026.11 and older may still show the Cloud name.
+- **People already running Ollama** who want to try an LLM agent on their home entities and accept that smaller models make more mistakes.
+- **Privacy claims.** The Nabu Casa and Microsoft Azure statements about voice data were read, not audited.
+- No. The built-in sentence matching handles device commands without one; an LLM agent is optional and needs a model that supports tools before it can control devices.
+- Yes. Home Assistant checks your sentence triggers first, and a matching trigger answers without involving the Ollama agent. For small models that chat poorly with tools selected, the Ollama page suggests a second agent on the same model without tools.
+- Language support is rated separately for local processing and for Home Assistant Link on a four-step scale from Not supported to Fully supported, so check the table for your language and engine first.
+- Yes on Android, as an experimental feature: detection runs on the phone, with "Hey Jarvis" or "Hey Nabu" as examples, and costs battery. For iPhone, the documentation describes triggering an Assist shortcut with iOS Voice Control instead.
+- How much does Home Assistant Cloud (Home Assistant Link) cost?
+- Nabu Casa lists a monthly plan at $6.50 and a yearly plan at $65, both before tax (€7.50 and €75 with tax included), after a 31-day trial. Home Assistant itself and local Assist are free.
+- Which speech-to-text option gives the best voice recognition?
+- The documentation publishes no accuracy ranking. It offers Speech-to-Phrase for fast home control with a fixed set of commands, Whisper for open-ended speech on powerful hardware, and Link for processing without extra hardware. Quality depends on your language.
+- What is next-generation voice?
+- A preview in Home Assistant Labs since 2026.12 that double-checks the wake word with a larger model on your own hardware and lets you say the wake word and command in one go.
+- Assist is an actively developed way to add voice control to a Home Assistant system, with an offline route described in the documentation plus optional cloud and LLM routes. Against that, it needs a Home Assistant installation, the full local pipeline needs Home Assistant OS, Whisper is slower on sm
+- [Home Assistant Link voice setup](https://www.home-assistant.io/voice_control/voice_remote_cloud_assistant/) — what is sent to the cloud.
+- [Nabu Casa pricing](https://www.nabucasa.com/pricing/) — Home Assistant Link price, benefits and trial.
+- [Home Assistant Core 2026.12.2](https://github.com/home-assistant/core/releases/tag/2026.12.2) — release date and license.
+- [Home Assistant 2026.12 release notes](https://www.home-assistant.io/blog/2026/12/02/release-202612/) — Link rename, next-generation voice, voice timers.
+- [Voice support integration](https://www.home-assistant.io/integrations/voice_support/) — next-generation voice preview.
+- [LLM integration](https://www.home-assistant.io/integrations/llm/) — tool sets for conversation agents.
+- [Critical security update 2026.12.2](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/) — affected versions and remote access.
+- [Nabu Casa privacy](https://www.nabucasa.com/privacy/) — voice data handling.
+- [Home Generative Agent Review](/power-local-llm/home-generative-agent-review) — an AI agent add-on for Home Assistant.
+- [OpenVoiceOS Review](/power-local-llm/openvoiceos-review) — a standalone open-source voice platform.
+- **Assist, der in Home Assistant eingebaute Sprachassistent (Version 2026.12.2 vom 10. Dezember 2026), kann vollständig auf Ihrer eigenen Hardware laufen.** Die komplette lokale Pipeline setzt Home Assistant OS voraus, ein KI-Agent ist optional. Diese Rezension stützt sich auf die Dokumentation, nich
+- Laut Dokumentation ja: Spracherkennung, Sprachausgabe und Wake-Word-Erkennung können auf Ihrer eigenen Hardware laufen, und die Anleitung für lokale Nutzung schreibt: „Your spoken commands never leave your home.“ Home Assistant Link (früher Home Assistant Cloud) und Cloud-LLMs sind optionale Alterna
+- Home Assistant Link (Cloud)
+- Pflege: Version 2026.12.2 erschien am 10. Dezember 2026, der letzte Push im Repository war am 18. Dezember 2026; ein Hinweis auf ein verwaistes Projekt entfällt.
+- Lizenz: Open Source unter Apache-2.0, kostenlos nutzbar; Geld kosten nur Home Assistant Link, kostenpflichtige Cloud-LLM-APIs und manche Sprach-Hardware.
+- Die LLM-Steuerung des Hauses läuft über das Werkzeugset „Device control“ und funktioniert nur mit Modellen, die Tools unterstützen.
+- Home Assistant Cloud heißt jetzt Home Assistant Link: derselbe Dienst unter neuem Namen, laut den Versionshinweisen zu 2026.12.
+- Sicherheit: Aktualisieren Sie auf 2026.12.2 oder neuer; die Version behebt kritische Schwachstellen, die das Projekt am 11. Dezember 2026 bekanntgab.
+- Diese Rezension stützt sich auf die Dokumentation und Versionshinweise von Home Assistant, die GitHub-Release-Seite und die Seiten von Nabu Casa, geprüft am 18. Dezember 2026. PromptQuorum hat die Pipeline weder installiert noch gemessen; Erkennungsqualität, Latenz und Zuverlässigkeit der LLMs werde
+- [Nabu Casa](https://www.nabucasa.com/pricing/): 7,50 €/Monat oder 75 €/Jahr inkl. Steuer; 31 Tage Test
+- Geprüfte Version: Home Assistant Core 2026.12.2, laut GitHub am 10. Dezember 2026 veröffentlicht; letzter Push im Projekt am 18. Dezember 2026. Sie behebt [kritische Schwachstellen](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/), also aktualisier
+- Ein Ollama-Server im Netzwerk; nur Modelle mit Tool-Unterstützung können „Device control“ nutzen
+- Nur Nötiges freigeben; Ollama-Kontextfenster standardmäßig 8192 Token, mindestens 2048
+- Voice Preview Edition: „Okay Nabu“, „Hey Jarvis“ oder „Hey Mycroft“ auf dem Gerät; openWakeWord läuft über Wyoming
+- Wählen Sie unter Einstellungen, Sprachassistenten die Sprach-Engines und den Konversationsagenten: den eingebauten oder ein LLM wie Ollama. Ist „Befehle bevorzugt lokal verarbeiten“ aktiv, versucht zuerst der eingebaute Agent jeden Befehl.
+- **LLM-Konversationsagenten.** Ollama- und OpenAI-Agenten verstehen freier formulierte Anfragen; mit dem Werkzeugset „Device control“ können sie die freigegebenen Entitäten abfragen und steuern.
+- **Lokale Befehle zuerst.** Mit der bevorzugt lokalen Verarbeitung gehen nur die Befehle an den KI-Agenten, die der eingebaute Agent nicht versteht.
+- **Sprachsteuerung der nächsten Generation (Vorschau).** Neu in 2026.12 unter Labs: Eine [Voice-Support](https://www.home-assistant.io/integrations/voice_support/)-App auf Ihrer Hardware prüft das Wake Word ein zweites Mal, der Signalton entfällt, und sie erkennt, wann Sie fertig gesprochen haben. Si
+- **Sprach-Timer.** Seit 2026.12 erscheinen Timer von ESPHome-Sprachsatelliten in Home Assistant und lassen sich dort verlängern, pausieren oder abbrechen.
+- **Bei Home Assistant Link wird laut Dokumentation nur das Audio zur Spracherkennung und Sprachausgabe in die Cloud gesendet, während die Aktionen weiter auf Ihrem eigenen Home Assistant laufen.** Ein Ollama-Agent spricht mit einem Server, den Sie selbst betreiben, und die Ollama-Seite enthält keine 
+- Die [Datenschutzseite von Nabu Casa](https://www.nabucasa.com/privacy/) gibt an, dass die Sprachdienste auf Microsoft Azure beruhen, Nabu Casa die Anfragen nicht selbst weiterleitet und keinen Zugriff auf Audio und Text hat und der Datenschutz dafür letztlich von den Azure-Richtlinien abhängt. Laut 
+- Home Assistant Link (früher Cloud): Preis und Zusatzfunktionen
+- **Home Assistant Link ist das optionale Abo von Nabu Casa für 7,50 € im Monat oder 75 € im Jahr inklusive Steuer, mit 31 Tagen Testzeit.** Assist setzt es nicht voraus.
+- **Sprachverarbeitung.** Spracherkennung und Sprachausgabe für Assist, damit ein schwacher Rechner sie nicht selbst leisten muss.
+- **Weitere Leistungen.** Fernzugriff, externe Backups, Sprachsteuerung per Alexa und Google Home sowie besseres Kamera- und Musik-Streaming, laut [Preisseite](https://www.nabucasa.com/pricing/).
+- **Sicherheitshinweis.** Nabu Casa hat den [Link-Fernzugriff abgeschaltet](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/) für Versionen bis 2026.12.1; mit 2026.12.2 funktioniert er wieder.
+- Der Name wechselte mit [Home Assistant 2026.12](https://www.home-assistant.io/blog/2026/12/02/release-202612/). Version 2026.11 und älter zeigen unter Umständen noch den Namen Cloud.
+- **Wer bereits Ollama betreibt**, einen LLM-Agenten an den eigenen Hausentitäten ausprobieren will und in Kauf nimmt, dass kleinere Modelle mehr Fehler machen.
+- **Datenschutzaussagen.** Die Angaben von Nabu Casa und Microsoft Azure zu Sprachdaten wurden gelesen, nicht geprüft.
+- Nein. Die eingebaute Satzerkennung verarbeitet Gerätebefehle auch ohne; ein LLM-Agent ist optional und braucht ein Modell mit Tool-Unterstützung, um Geräte zu steuern.
+- Ja. Home Assistant prüft zuerst Ihre Sentence-Trigger; passt einer, antwortet er, ohne den Ollama-Agenten einzubeziehen. Für kleine Modelle, die mit Werkzeugen schlecht plaudern, empfiehlt die Ollama-Seite einen zweiten Agenten mit demselben Modell ohne Werkzeuge.
+- Die Sprachunterstützung wird für lokale Verarbeitung und für Home Assistant Link getrennt auf einer vierstufigen Skala von „Nicht unterstützt“ bis „Vollständig unterstützt“ bewertet; prüfen Sie zuerst die Tabelle für Ihre Sprache und Engine.
+- Unter Android ja, als experimentelle Funktion: Die Erkennung läuft auf dem Telefon, Beispiele sind „Hey Jarvis“ und „Hey Nabu“, und sie kostet Akku. Fürs iPhone beschreibt die Dokumentation stattdessen, per iOS-Sprachsteuerung einen Assist-Kurzbefehl auszulösen.
+- Was kostet Home Assistant Cloud (Home Assistant Link)?
+- Nabu Casa nennt 7,50 € im Monat oder 75 € im Jahr inklusive Steuer, nach 31 Tagen Testzeit. Home Assistant selbst und das lokale Assist sind kostenlos.
+- Welche Spracherkennung liefert die besten Ergebnisse?
+- Die Dokumentation veröffentlicht keine Genauigkeitsrangliste. Speech-to-Phrase eignet sich für schnelle Haussteuerung mit festem Befehlssatz, Whisper für freie Sprache auf starker Hardware, Link für Verarbeitung ohne zusätzliche Hardware. Die Qualität hängt von der Sprache ab.
+- Was ist die Sprachsteuerung der nächsten Generation?
+- Eine Vorschau in Home Assistant Labs seit 2026.12, die das Wake Word mit einem größeren Modell auf Ihrer Hardware gegenprüft und Wake Word und Befehl in einem Zug erlaubt.
+- Assist ist ein aktiv weiterentwickelter Weg, ein Home-Assistant-System um Sprachsteuerung zu ergänzen, mit dokumentierter vollständig lokaler Route sowie optionalen Cloud- und LLM-Routen. Dem stehen gegenüber: Es braucht eine Home-Assistant-Installation, die komplette lokale Pipeline setzt Home Assi
+- [Sprach-Einrichtung mit Home Assistant Link](https://www.home-assistant.io/voice_control/voice_remote_cloud_assistant/) — was an die Cloud gesendet wird.
+- [Preise von Nabu Casa](https://www.nabucasa.com/pricing/) — Preis, Leistungen und Testzeitraum von Home Assistant Link.
+- [Home Assistant Core 2026.12.2](https://github.com/home-assistant/core/releases/tag/2026.12.2) — Veröffentlichungsdatum und Lizenz.
+- [Versionshinweise Home Assistant 2026.12](https://www.home-assistant.io/blog/2026/12/02/release-202612/) — Umbenennung in Link, neue Sprachsteuerung, Sprach-Timer.
+- [Voice-Support-Integration](https://www.home-assistant.io/integrations/voice_support/) — Vorschau der neuen Sprachsteuerung.
+- [LLM-Integration](https://www.home-assistant.io/integrations/llm/) — Werkzeugsets für Konversationsagenten.
+- [Kritisches Sicherheitsupdate 2026.12.2](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/) — betroffene Versionen und Fernzugriff.
+- [Datenschutz bei Nabu Casa](https://www.nabucasa.com/privacy/) — Umgang mit Sprachdaten.
+- [Home Generative Agent im Test](/de/power-local-llm/home-generative-agent-review) — ein KI-Agent als Ergänzung für Home Assistant.
+- [OpenVoiceOS im Test](/de/power-local-llm/openvoiceos-review) — eine eigenständige Open-Source-Sprachplattform.
+- **Assist, el asistente de voz integrado en Home Assistant (versión 2026.12.2, del 10 de diciembre de 2026), puede funcionar por completo en tu propio hardware.** La canalización local completa necesita Home Assistant OS y el agente de IA es opcional. Esta reseña se basa en la documentación, no en pr
+- Según la documentación, sí: el reconocimiento de voz, la voz de salida y la detección de la palabra de activación pueden ejecutarse en tu propio hardware, y la guía local dice: "Your spoken commands never leave your home." Home Assistant Link (antes Home Assistant Cloud) y los LLM en la nube son alt
+- Home Assistant Link (Cloud)
+- Mantenimiento: la versión 2026.12.2 salió el 10 de diciembre de 2026 y el repositorio recibió cambios el 18 de diciembre de 2026, así que no procede ningún aviso de proyecto abandonado.
+- Licencia: código abierto Apache-2.0, gratis de ejecutar; solo Home Assistant Link, las API de LLM de pago en la nube y algún hardware de voz cuestan dinero.
+- El control del hogar con un LLM usa el conjunto de herramientas "Device control" y solo funciona con modelos que admiten herramientas.
+- Home Assistant Cloud ahora se llama Home Assistant Link: el mismo servicio con otro nombre, según las notas de la versión 2026.12.
+- Seguridad: actualiza a 2026.12.2 o posterior, que corrige vulnerabilidades críticas anunciadas por el proyecto el 11 de diciembre de 2026.
+- Esta reseña se basa en la documentación y las notas de versión de Home Assistant, la página de lanzamientos de GitHub y las páginas de Nabu Casa, consultadas el 18 de diciembre de 2026. PromptQuorum no ha instalado ni cronometrado la canalización, por lo que no se valoran la calidad del reconocimien
+- [Nabu Casa](https://www.nabucasa.com/pricing/): 7,50 €/mes o 75 €/año con impuestos; 31 días de prueba
+- Versión analizada: Home Assistant Core 2026.12.2, publicada el 10 de diciembre de 2026 según GitHub; último envío de código el 18 de diciembre de 2026. Corrige [vulnerabilidades críticas](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/), así que ac
+- Un servidor Ollama en la red; solo los modelos que admiten herramientas usan "Device control"
+- Expón solo lo necesario; la ventana de contexto de Ollama es de 8192 tokens por defecto, mínimo 2048
+- Voice Preview Edition: "Okay Nabu", "Hey Jarvis" o "Hey Mycroft" en el dispositivo; openWakeWord funciona por Wyoming
+- En Ajustes, Asistentes de voz, elige los motores de voz y el agente de conversación: el integrado o un LLM como Ollama. Con la preferencia por procesar las órdenes localmente activada, el agente integrado prueba primero cada orden.
+- **Agentes de conversación LLM.** Los agentes de Ollama y OpenAI entienden peticiones formuladas con más libertad; con el conjunto "Device control" pueden consultar y controlar las entidades que expongas.
+- **Primero las órdenes locales.** Con el procesamiento local preferente, solo llegan al agente de IA las órdenes que el agente integrado no entiende.
+- **Voz de nueva generación (vista previa).** Novedad de 2026.12 en Labs: una app [Voice support](https://www.home-assistant.io/integrations/voice_support/) en tu hardware vuelve a comprobar la palabra de activación, elimina el sonido de aviso y detecta cuándo terminas de hablar. Verifica "Okay Nabu",
+- **Temporizadores por voz.** Desde 2026.12, los temporizadores de los satélites de voz ESPHome aparecen en Home Assistant, donde puedes ampliarlos, pausarlos o cancelarlos.
+- **Con Home Assistant Link solo se envía el audio a la nube para la transcripción y la síntesis de voz, mientras que las acciones siguen ejecutándose en tu propio Home Assistant, según la documentación.** Un agente de Ollama habla con un servidor que alojas tú, y la página de Ollama no añade ninguna 
+- La [página de privacidad de Nabu Casa](https://www.nabucasa.com/privacy/) indica que sus servicios de voz se apoyan en Microsoft Azure, que Nabu Casa no actúa de intermediario ni tiene acceso a tu audio y texto, y que la privacidad de esos servicios depende en último término de las políticas de Azur
+- Home Assistant Link, antes Cloud: precio y qué añade
+- **Home Assistant Link es la suscripción opcional de Nabu Casa, a 7,50 € al mes o 75 € al año con impuestos, con 31 días de prueba.** Assist no la necesita.
+- **Procesamiento de voz.** Transcripción y síntesis para Assist, para que un equipo modesto no tenga que ejecutarlas.
+- **Otras ventajas.** Acceso remoto, copias de seguridad externas, control por voz con Alexa y Google Home y mejor transmisión de cámaras y música, según la [página de precios](https://www.nabucasa.com/pricing/).
+- **Nota de seguridad.** Nabu Casa [desactivó el acceso remoto de Link](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/) en las versiones 2026.12.1 y anteriores; vuelve a funcionar con 2026.12.2.
+- El nombre cambió con [Home Assistant 2026.12](https://www.home-assistant.io/blog/2026/12/02/release-202612/). La versión 2026.11 y anteriores pueden seguir mostrando el nombre Cloud.
+- **Quienes ya usan Ollama** y quieren probar un agente LLM sobre las entidades de su casa, aceptando que los modelos pequeños se equivocan más.
+- **Declaraciones de privacidad.** Lo que dicen Nabu Casa y Microsoft Azure sobre los datos de voz se ha leído, no auditado.
+- No. El reconocimiento de frases integrado gestiona las órdenes de dispositivos sin él; el agente LLM es opcional y necesita un modelo que admita herramientas para controlar dispositivos.
+- Sí. Home Assistant comprueba primero tus activadores por frase, y si uno coincide responde sin intervenir el agente de Ollama. Para modelos pequeños que conversan peor con herramientas, la página de Ollama sugiere un segundo agente con el mismo modelo y sin herramientas.
+- La compatibilidad de idiomas se califica por separado para el procesamiento local y para Home Assistant Link, en una escala de cuatro niveles desde «No compatible» hasta «Totalmente compatible»; consulta primero la tabla para tu idioma y motor.
+- En Android sí, como función experimental: la detección se hace en el teléfono, con "Hey Jarvis" o "Hey Nabu" como ejemplos, y gasta batería. Para iPhone, la documentación describe lanzar un atajo de Assist con Control por voz de iOS.
+- ¿Cuánto cuesta Home Assistant Cloud (Home Assistant Link)?
+- Nabu Casa indica 7,50 € al mes o 75 € al año con impuestos, tras 31 días de prueba. Home Assistant y Assist en local son gratuitos.
+- ¿Qué opción de transcripción reconoce mejor la voz?
+- La documentación no publica una clasificación de precisión. Ofrece Speech-to-Phrase para control rápido con un conjunto fijo de órdenes, Whisper para habla libre en hardware potente y Link para procesar sin hardware adicional. La calidad depende de tu idioma.
+- ¿Qué es la voz de nueva generación?
+- Una vista previa en Home Assistant Labs desde 2026.12 que verifica la palabra de activación con un modelo mayor en tu hardware y permite decir la palabra y la orden seguidas.
+- Assist es una vía en desarrollo activo para añadir control por voz a un sistema Home Assistant, con una ruta sin conexión descrita en la documentación más rutas opcionales en la nube y con LLM. En contra: exige una instalación de Home Assistant, la canalización local completa necesita Home Assistant
+- [Configuración de voz con Home Assistant Link](https://www.home-assistant.io/voice_control/voice_remote_cloud_assistant/) — qué se envía a la nube.
+- [Precios de Nabu Casa](https://www.nabucasa.com/pricing/) — precio, ventajas y prueba de Home Assistant Link.
+- [Home Assistant Core 2026.12.2](https://github.com/home-assistant/core/releases/tag/2026.12.2) — fecha de lanzamiento y licencia.
+- [Notas de la versión Home Assistant 2026.12](https://www.home-assistant.io/blog/2026/12/02/release-202612/) — cambio a Link, nueva voz y temporizadores.
+- [Integración Voice support](https://www.home-assistant.io/integrations/voice_support/) — vista previa de la voz de nueva generación.
+- [Integración LLM](https://www.home-assistant.io/integrations/llm/) — conjuntos de herramientas para agentes.
+- [Actualización crítica de seguridad 2026.12.2](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/) — versiones afectadas y acceso remoto.
+- [Privacidad de Nabu Casa](https://www.nabucasa.com/privacy/) — tratamiento de los datos de voz.
+- [Reseña de Home Generative Agent](/es/power-local-llm/home-generative-agent-review) — un agente de IA que se añade a Home Assistant.
+- [Reseña de OpenVoiceOS](/es/power-local-llm/openvoiceos-review) — una plataforma de voz independiente y de código abierto.
+- Avis Home Assistant Assist : commande vocale locale avec Whisper et Piper, agents Ollama et prix de Home Assistant Cloud, devenu Link. Sans test.
+- home assistant cloud prix
+- **Assist, l’assistant vocal intégré à Home Assistant (version 2026.12.2 du 10 décembre 2026), peut fonctionner entièrement sur votre propre matériel.** Le pipeline local complet exige Home Assistant OS et l’agent d’IA est facultatif. Cet avis repose sur la documentation, pas sur des tests.
+- Selon la documentation, oui : la reconnaissance vocale, la synthèse vocale et la détection du mot d’activation peuvent s’exécuter sur votre matériel, et le guide local indique : « Your spoken commands never leave your home. » Home Assistant Link (ex-Home Assistant Cloud) et les LLM cloud sont des al
+- Home Assistant Link (Cloud)
+- Maintenance : la version 2026.12.2 est sortie le 10 décembre 2026 et le dépôt a reçu des envois le 18 décembre 2026 ; aucun avertissement de projet abandonné ne s’impose.
+- Licence : open source Apache-2.0, gratuit à exécuter ; seuls Home Assistant Link, les API LLM cloud payantes et certains appareils vocaux sont payants.
+- Le pilotage de la maison par un LLM passe par le jeu d’outils « Device control » et ne fonctionne qu’avec des modèles gérant les outils.
+- Home Assistant Cloud s’appelle désormais Home Assistant Link : même service, nouveau nom, selon les notes de la version 2026.12.
+- Sécurité : passez à la version 2026.12.2 ou ultérieure, qui corrige des vulnérabilités critiques annoncées par le projet le 11 décembre 2026.
+- Cet avis s’appuie sur la documentation et les notes de version de Home Assistant, la page des versions GitHub et les pages de Nabu Casa, consultées le 18 décembre 2026. PromptQuorum n’a ni installé ni chronométré le pipeline : la qualité de reconnaissance, la latence et la fiabilité du LLM ne sont d
+- [Nabu Casa](https://www.nabucasa.com/pricing/) : 7,50 €/mois ou 75 €/an TTC ; essai de 31 jours
+- Version examinée : Home Assistant Core 2026.12.2, publiée le 10 décembre 2026 selon GitHub ; dernier envoi de code le 18 décembre 2026. Elle corrige des [vulnérabilités critiques](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/), mettez donc à jour
+- Un serveur Ollama sur le réseau ; seuls les modèles gérant les outils utilisent « Device control »
+- N’exposez que le nécessaire ; contexte Ollama de 8192 jetons par défaut, minimum 2048
+- Voice Preview Edition : « Okay Nabu », « Hey Jarvis » ou « Hey Mycroft » sur l’appareil ; openWakeWord passe par Wyoming
+- Dans Paramètres, Assistants vocaux, choisissez les moteurs vocaux et l’agent de conversation : celui intégré ou un LLM comme Ollama. Avec la préférence pour le traitement local des commandes, l’agent intégré essaie d’abord chaque commande.
+- **Agents de conversation LLM.** Les agents Ollama et OpenAI comprennent des demandes formulées plus librement ; avec le jeu « Device control », ils peuvent lire et piloter les entités que vous exposez.
+- **Commandes locales d’abord.** Avec la préférence locale, seules les commandes que l’agent intégré ne comprend pas sont transmises à l’agent d’IA.
+- **Voix nouvelle génération (aperçu).** Nouveauté 2026.12 dans Labs : une application [Voice support](https://www.home-assistant.io/integrations/voice_support/) sur votre matériel revérifie le mot d’activation, supprime le signal sonore et détecte la fin de votre phrase. Elle vérifie « Okay Nabu », «
+- **Minuteurs vocaux.** Depuis 2026.12, les minuteurs des satellites vocaux ESPHome apparaissent dans Home Assistant, où vous pouvez les prolonger, les suspendre ou les annuler.
+- **Avec Home Assistant Link, seul l’audio est envoyé au cloud pour la transcription et la synthèse vocale, tandis que les actions continuent de s’exécuter sur votre propre Home Assistant, selon la documentation.** Un agent Ollama dialogue avec un serveur que vous hébergez, et la page Ollama n’ajoute 
+- La [page confidentialité de Nabu Casa](https://www.nabucasa.com/privacy/) indique que ses services vocaux reposent sur Microsoft Azure, que Nabu Casa ne relaie pas les requêtes et n’a pas accès à votre audio ni à vos textes, et que la confidentialité de ces services dépend en dernier ressort des règ
+- Home Assistant Cloud, devenu Link : prix et contenu de l’abonnement
+- **Home Assistant Link est l’abonnement facultatif de Nabu Casa, à 7,50 € par mois ou 75 € par an TTC, avec un essai de 31 jours.** Assist n’en a pas besoin.
+- **Traitement vocal.** Transcription et synthèse pour Assist, afin qu’une machine modeste n’ait pas à les exécuter.
+- **Autres avantages.** Accès à distance, sauvegardes externes, commande vocale via Alexa et Google Home, meilleure diffusion des caméras et de la musique, selon la [page tarifaire](https://www.nabucasa.com/pricing/).
+- **Note de sécurité.** Nabu Casa a [désactivé l’accès à distance Link](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/) pour les versions 2026.12.1 et antérieures ; il refonctionne avec la 2026.12.2.
+- Le nom a changé avec [Home Assistant 2026.12](https://www.home-assistant.io/blog/2026/12/02/release-202612/). Les versions 2026.11 et antérieures peuvent encore afficher le nom Cloud.
+- **Ceux qui font déjà tourner Ollama** et veulent essayer un agent LLM sur les entités de leur maison, en acceptant que les petits modèles se trompent davantage.
+- **Déclarations de confidentialité.** Les affirmations de Nabu Casa et de Microsoft Azure sur les données vocales ont été lues, pas auditées.
+- Non. La reconnaissance de phrases intégrée gère les commandes d’appareils sans LLM ; l’agent LLM est facultatif et a besoin d’un modèle gérant les outils pour piloter des appareils.
+- Oui. Home Assistant vérifie d’abord vos déclencheurs de phrase ; si l’un correspond, il répond sans solliciter l’agent Ollama. Pour les petits modèles qui conversent mal avec des outils, la page Ollama suggère un second agent avec le même modèle, sans outils.
+- La prise en charge des langues est évaluée séparément pour le traitement local et pour Home Assistant Link, sur une échelle à quatre niveaux allant de « Non pris en charge » à « Entièrement pris en charge » ; consultez d’abord le tableau pour votre langue et votre moteur.
+- Sur Android oui, en fonction expérimentale : la détection se fait sur le téléphone, avec « Hey Jarvis » ou « Hey Nabu » en exemples, et consomme de la batterie. Pour l’iPhone, la documentation décrit le déclenchement d’un raccourci Assist avec le Contrôle vocal d’iOS.
+- Quel est le prix de Home Assistant Cloud (Home Assistant Link) ?
+- Nabu Casa affiche 7,50 € par mois ou 75 € par an TTC, après un essai de 31 jours. Home Assistant et Assist en local sont gratuits.
+- Quelle option de transcription reconnaît le mieux la voix ?
+- La documentation ne publie aucun classement de précision. Elle propose Speech-to-Phrase pour un pilotage rapide avec un jeu de commandes fixe, Whisper pour la parole libre sur du matériel puissant et Link pour un traitement sans matériel supplémentaire. La qualité dépend de votre langue.
+- Qu’est-ce que la voix nouvelle génération ?
+- Un aperçu dans Home Assistant Labs depuis 2026.12 qui revérifie le mot d’activation avec un modèle plus grand sur votre matériel et permet d’enchaîner mot d’activation et commande.
+- Assist est une voie activement développée pour ajouter la commande vocale à un système Home Assistant, avec un parcours hors ligne décrit dans la documentation et des parcours cloud et LLM facultatifs. En contrepartie, il faut une installation Home Assistant, le pipeline local complet exige Home Ass
+- [Configuration vocale avec Home Assistant Link](https://www.home-assistant.io/voice_control/voice_remote_cloud_assistant/) — ce qui est envoyé au cloud.
+- [Tarifs de Nabu Casa](https://www.nabucasa.com/pricing/) — prix, avantages et essai de Home Assistant Link.
+- [Home Assistant Core 2026.12.2](https://github.com/home-assistant/core/releases/tag/2026.12.2) — date de sortie et licence.
+- [Notes de version Home Assistant 2026.12](https://www.home-assistant.io/blog/2026/12/02/release-202612/) — passage à Link, nouvelle voix, minuteurs.
+- [Intégration Voice support](https://www.home-assistant.io/integrations/voice_support/) — aperçu de la voix nouvelle génération.
+- [Intégration LLM](https://www.home-assistant.io/integrations/llm/) — jeux d’outils pour les agents.
+- [Mise à jour de sécurité critique 2026.12.2](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/) — versions concernées et accès à distance.
+- [Confidentialité chez Nabu Casa](https://www.nabucasa.com/privacy/) — traitement des données vocales.
+- [Avis sur Home Generative Agent](/fr/power-local-llm/home-generative-agent-review) — un agent d’IA à ajouter à Home Assistant.
+- [Avis sur OpenVoiceOS](/fr/power-local-llm/openvoiceos-review) — une plateforme vocale open source autonome.
+- Home Assistant Assistをドキュメントから検証。WhisperとPiperによるローカル音声操作、Ollama連携、Home Assistant Cloud（現Link）の料金を整理します。
+- **Home Assistant内蔵の音声アシスタントAssist（バージョン2026.12.2、2026年12月10日公開）は、すべて自分のハードウェア上で動かせます。** ローカル構成を完全に組むにはHome Assistant OSが必要で、AIエージェントは任意です。本稿はテストではなくドキュメントに基づきます。
+- ドキュメントによれば可能です。音声認識、読み上げ、ウェイクワード検出はすべて自分のハードウェアで実行でき、ローカル構成のガイドには「Your spoken commands never leave your home.」とあります。Home Assistant Link（旧Home Assistant Cloud）やクラウドLLMは任意の選択肢です。
+- Home Assistant Link（Cloud）
+- 保守状況：2026.12.2は2026年12月10日に公開され、リポジトリは2026年12月18日にも更新されているため、放置プロジェクトの警告は該当しません。
+- ライセンス：Apache-2.0のオープンソースで、利用は無料。有料なのはHome Assistant Link、有料のクラウドLLM API、一部の音声ハードウェアのみです。
+- LLMによる家の操作は「Device control」ツールセットを通じて行い、ツールに対応するモデルでのみ動作します。
+- Home Assistant Cloudは「Home Assistant Link」に改称されました。2026.12のリリースノートによれば、サービス内容は同じです。
+- セキュリティ：2026年12月11日に公表された重大な脆弱性を修正する2026.12.2以降へ更新してください。
+- 本稿はHome Assistantのドキュメントとリリースノート、GitHubのリリースページ、Nabu Casaのページ（2026年12月18日確認）に基づきます。PromptQuorumはパイプラインのインストールも計測もしていないため、認識品質、遅延、LLMの信頼性は評価していません。
+- [Nabu Casa](https://www.nabucasa.com/pricing/)：月$6.50または年$65（税別）、31日間の試用あり
+- 確認バージョン：Home Assistant Core 2026.12.2（GitHubによると2026年12月10日公開）、最終プッシュは2026年12月18日。[重大な脆弱性](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/)の修正を含むので更新してください。料金は2026年12月18日時点の掲載値で、Nabu Casaのページでは他の通貨も選べます。
+- ネットワーク上のOllamaサーバー。「Device control」はツール対応モデルのみ利用可能
+- 公開は必要最小限に。Ollamaのコンテキスト長は既定8192トークン、最小2048
+- Voice Preview Edition：本体で「Okay Nabu」「Hey Jarvis」「Hey Mycroft」を検出。openWakeWordはWyoming経由
+- 「設定」の「音声アシスタント」で、音声エンジンと会話エージェント（内蔵またはOllamaなどのLLM）を選びます。「コマンドをローカルで優先的に処理する」を有効にすると、内蔵エージェントが先に各コマンドを処理します。
+- **LLM会話エージェント。** OllamaとOpenAIのエージェントは、より自由な言い回しを理解します。「Device control」ツールセットを使うと、公開したエンティティの状態確認と操作ができます。
+- **ローカル処理を優先。** 優先設定を有効にすると、内蔵エージェントが理解できないコマンドだけがAIエージェントに渡ります。
+- **次世代音声（プレビュー）。** 2026.12でLabsに追加されました。自分のハードウェアで動く[Voice support](https://www.home-assistant.io/integrations/voice_support/)アプリがウェイクワードを再確認し、起動音をなくし、話し終わりを検出します。確認できるのは「Okay Nabu」「Hey Jarvis」「Hey Mycroft」で、Voice Preview Editionはベータ版ファームウェアが必要です。Home Assistantとアプリは暗号化なしのHTTPで通信し、サテライトのマイク音声もこの通信に含まれ
+- **音声タイマー。** 2026.12から、ESPHome音声サテライトのタイマーがHome Assistantに表示され、延長、一時停止、取り消しができます。
+- **ドキュメントによれば、Home Assistant Linkでは音声認識と読み上げのために音声だけがクラウドへ送られ、実際の操作は自分のHome Assistant上で実行されます。** Ollamaエージェントは自分で運用するサーバーと通信し、Ollamaのページに追加のプライバシー説明はありません。OpenAI統合は公式のOpenAIエンドポイントのみで動くクラウドサービスです。「Device control」だけならモデルが触れるのは公開したエンティティに限られますが、管理者向けの別のツールセット「Home Assistant」はすべてに届き、[確認なしで実行します](https:/
+- [Nabu Casaのプライバシーページ](https://www.nabucasa.com/privacy/)によれば、音声サービスはMicrosoft Azureを利用し、Nabu Casaはリクエストを中継せず、音声やテキストにもアクセスできず、その扱いは最終的にAzureのポリシーに依存します。Home Assistantのプライバシーポリシーは、同意しない限りAnalyticsには何も送らず、Linkのような商用サービスは提供事業者のポリシーに従うとしています。
+- Home Assistant Cloud（現Link）の料金とできること
+- **Home Assistant LinkはNabu Casaの任意の定期購読で、料金は税別で月$6.50または年$65、31日間の試用があります。** Assistの利用に必須ではありません。
+- **音声処理。** Assist向けの音声認識と読み上げを担うので、非力なマシンで実行せずに済みます。
+- **その他の特典。** [料金ページ](https://www.nabucasa.com/pricing/)によれば、リモートアクセス、オフサイトバックアップ、AlexaとGoogle Homeでの音声操作、カメラと音楽配信の改善があります。
+- **セキュリティ上の注意。** Nabu Casaは2026.12.1以前の[Linkのリモートアクセスを停止しました](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/)。2026.12.2では再び利用できます。
+- 名称は[Home Assistant 2026.12](https://www.home-assistant.io/blog/2026/12/02/release-202612/)で変わりました。2026.11以前ではCloudの名称が表示される場合があります。
+- **すでにOllamaを動かしている方**で、小さいモデルほど誤りが増えることを理解したうえで、自宅のエンティティにLLMエージェントを試したい方。
+- **プライバシーの説明。** 音声データに関するNabu CasaとMicrosoft Azureの説明は読んだだけで、監査していません。
+- いいえ。内蔵の文章認識がLLMなしで機器のコマンドを処理します。LLMエージェントは任意で、機器を操作するにはツール対応モデルが必要です。
+- はい。Home Assistantは先に文章トリガーを確認し、一致すればOllamaエージェントを使わずに応答します。ツールを選ぶと会話が苦手になる小型モデルには、同じモデルでツールなしの2つ目のエージェントをOllamaのページは勧めています。
+- 言語対応は、ローカル処理とHome Assistant Linkで別々に、「非対応」から「完全対応」までの4段階で評価されています。まず自分の言語とエンジンの表を確認してください。
+- Androidでは実験的機能として可能です。検出はスマートフォン上で行われ、例は「Hey Jarvis」と「Hey Nabu」で、電池を消費します。iPhoneについては、iOSの「音声コントロール」でAssistのショートカットを起動する方法が説明されています。
+- Home Assistant Cloud（Home Assistant Link）の料金はいくらですか？
+- Nabu Casaの掲載価格は税別で月$6.50または年$65で、31日間の試用後に課金されます。Home Assistant本体とローカルのAssistは無料です。
+- ドキュメントに精度の順位はありません。決まったコマンドで高速に家を操作するならSpeech-to-Phrase、高性能なハードウェアで自由な発話ならWhisper、追加ハードなしならLinkが選択肢です。品質は言語によって異なります。
+- 2026.12からHome Assistant Labsで試せるプレビュー機能です。自分のハードウェア上の大きなモデルでウェイクワードを再確認し、ウェイクワードと命令を続けて言えます。
+- Assistは、Home Assistant環境に音声操作を加える、開発が活発な手段です。ドキュメントにはオフラインの構成が示され、クラウドやLLMの経路は任意です。一方で、Home Assistantの導入が必要で、完全なローカル構成にはHome Assistant OSが要り、ドキュメントによれば小型ボードではWhisperが遅く、LLM操作はツールをうまく扱えるモデル次第です。音声を家の中にとどめたい既存のHome Assistantユーザーで、調整をいとわない人に向きます。単体の音声アシスタントを探す人は上の代替候補を見てください。
+- [Home Assistant Linkでの音声設定](https://www.home-assistant.io/voice_control/voice_remote_cloud_assistant/) — クラウドに送られる内容。
+- [Nabu Casaの料金](https://www.nabucasa.com/pricing/) — Home Assistant Linkの価格、特典、試用。
+- [Home Assistant Core 2026.12.2](https://github.com/home-assistant/core/releases/tag/2026.12.2) — 公開日とライセンス。
+- [Home Assistant 2026.12リリースノート](https://www.home-assistant.io/blog/2026/12/02/release-202612/) — Linkへの改称、次世代音声、音声タイマー。
+- [Voice support統合](https://www.home-assistant.io/integrations/voice_support/) — 次世代音声のプレビュー。
+- [LLM統合](https://www.home-assistant.io/integrations/llm/) — 会話エージェントのツールセット。
+- [2026.12.2の重大なセキュリティ更新](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/) — 対象バージョンとリモートアクセス。
+- [Nabu Casaのプライバシー](https://www.nabucasa.com/privacy/) — 音声データの扱い。
+- [Home Generative Agentレビュー](/ja/power-local-llm/home-generative-agent-review) — Home Assistantに追加するAIエージェント。
+- [OpenVoiceOSレビュー](/ja/power-local-llm/openvoiceos-review) — 単体で使えるオープンソースの音声基盤。
+- **O Assist, assistente de voz integrado ao Home Assistant (versão 2026.12.2, de 10 de dezembro de 2026), pode rodar totalmente no seu próprio hardware.** O pipeline local completo exige o Home Assistant OS, e o agente de IA é opcional. Esta análise se baseia na documentação, não em testes.
+- Segundo a documentação, sim: o reconhecimento de fala, a voz de saída e a detecção da palavra de ativação podem rodar no seu hardware, e o guia local diz: "Your spoken commands never leave your home." O Home Assistant Link (antes Home Assistant Cloud) e os LLMs na nuvem são alternativas opcionais.
+- Home Assistant Link (Cloud)
+- Manutenção: a versão 2026.12.2 saiu em 10 de dezembro de 2026 e o repositório recebeu envios em 18 de dezembro de 2026, então não se aplica aviso de projeto parado.
+- Licença: código aberto Apache-2.0, gratuito para executar; só o Home Assistant Link, APIs pagas de LLM na nuvem e alguns equipamentos de voz custam dinheiro.
+- O controle da casa por LLM usa o conjunto de ferramentas "Device control" e só funciona com modelos que suportam ferramentas.
+- O Home Assistant Cloud agora se chama Home Assistant Link: o mesmo serviço com novo nome, segundo as notas da versão 2026.12.
+- Segurança: atualize para a 2026.12.2 ou posterior, que corrige vulnerabilidades críticas anunciadas pelo projeto em 11 de dezembro de 2026.
+- Esta análise se baseia na documentação e nas notas de versão do Home Assistant, na página de lançamentos do GitHub e nas páginas da Nabu Casa, consultadas em 18 de dezembro de 2026. A PromptQuorum não instalou nem cronometrou o pipeline, portanto a qualidade do reconhecimento, a latência e a confiab
+- [Nabu Casa](https://www.nabucasa.com/pricing/): US$ 6,50/mês ou US$ 65/ano sem impostos; 31 dias de teste
+- Versão analisada: Home Assistant Core 2026.12.2, lançada em 10 de dezembro de 2026 segundo o GitHub; último envio de código em 18 de dezembro de 2026. Ela corrige [vulnerabilidades críticas](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/), então a
+- Um servidor Ollama na rede; só modelos com suporte a ferramentas usam "Device control"
+- Exponha só o necessário; contexto do Ollama padrão de 8192 tokens, mínimo 2048
+- Voice Preview Edition: "Okay Nabu", "Hey Jarvis" ou "Hey Mycroft" no aparelho; openWakeWord funciona via Wyoming
+- Em Configurações, Assistentes de voz, escolha os motores de fala e o agente de conversa: o integrado ou um LLM como o Ollama. Com a preferência por tratar comandos localmente ativada, o agente integrado tenta primeiro cada comando.
+- **Agentes de conversa com LLM.** Os agentes do Ollama e da OpenAI entendem pedidos formulados com mais liberdade; com o conjunto "Device control", podem consultar e controlar as entidades que você expõe.
+- **Comandos locais primeiro.** Com o tratamento local preferencial, só vão para o agente de IA os comandos que o agente integrado não entende.
+- **Voz de nova geração (prévia).** Novidade da 2026.12 no Labs: um app [Voice support](https://www.home-assistant.io/integrations/voice_support/) no seu hardware confere de novo a palavra de ativação, elimina o som de aviso e percebe quando você terminou de falar. Ele verifica "Okay Nabu", "Hey Jarvi
+- **Temporizadores por voz.** Desde a 2026.12, os temporizadores dos satélites de voz ESPHome aparecem no Home Assistant, onde dá para aumentar, pausar ou cancelar.
+- **Com o Home Assistant Link, só o áudio é enviado à nuvem para transcrição e síntese de voz, enquanto as ações continuam rodando no seu próprio Home Assistant, segundo a documentação.** Um agente do Ollama conversa com um servidor hospedado por você, e a página do Ollama não traz declaração de priva
+- A [página de privacidade da Nabu Casa](https://www.nabucasa.com/privacy/) informa que os serviços de voz usam o Microsoft Azure, que a Nabu Casa não intermedeia as solicitações nem tem acesso ao seu áudio e texto, e que a privacidade desses serviços depende, em última instância, das políticas do Azu
+- Home Assistant Link, antes Cloud: preço e o que acrescenta
+- **O Home Assistant Link é a assinatura opcional da Nabu Casa, por US$ 6,50 ao mês ou US$ 65 ao ano sem impostos, com 31 dias de teste.** O Assist não depende dele.
+- **Processamento de voz.** Transcrição e síntese para o Assist, para que uma máquina modesta não precise executá-las.
+- **Outros benefícios.** Acesso remoto, backups externos, controle por voz com Alexa e Google Home e melhor transmissão de câmeras e música, segundo a [página de preços](https://www.nabucasa.com/pricing/).
+- **Nota de segurança.** A Nabu Casa [desativou o acesso remoto do Link](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/) nas versões 2026.12.1 e anteriores; ele volta a funcionar na 2026.12.2.
+- O nome mudou com o [Home Assistant 2026.12](https://www.home-assistant.io/blog/2026/12/02/release-202612/). A versão 2026.11 e anteriores ainda podem mostrar o nome Cloud.
+- **Quem já roda o Ollama** e quer testar um agente LLM nas entidades da casa, aceitando que modelos menores erram mais.
+- **Declarações de privacidade.** O que a Nabu Casa e o Microsoft Azure afirmam sobre dados de voz foi lido, não auditado.
+- Não. O reconhecimento de frases integrado trata comandos de dispositivos sem ele; o agente LLM é opcional e precisa de um modelo com suporte a ferramentas para controlar dispositivos.
+- Sim. O Home Assistant confere primeiro os seus gatilhos de frase e, se um corresponder, ele responde sem acionar o agente do Ollama. Para modelos pequenos que conversam mal com ferramentas, a página do Ollama sugere um segundo agente com o mesmo modelo, sem ferramentas.
+- O suporte a idiomas é avaliado separadamente para o processamento local e para o Home Assistant Link, em uma escala de quatro níveis de «Sem suporte» a «Totalmente suportado»; consulte primeiro a tabela do seu idioma e motor.
+- No Android sim, como recurso experimental: a detecção acontece no telefone, com "Hey Jarvis" ou "Hey Nabu" como exemplos, e consome bateria. No iPhone, a documentação descreve acionar um atalho do Assist com o Controle por Voz do iOS.
+- Quanto custa o Home Assistant Cloud (Home Assistant Link)?
+- A Nabu Casa informa US$ 6,50 ao mês ou US$ 65 ao ano sem impostos, após 31 dias de teste. O Home Assistant e o Assist local são gratuitos.
+- Qual opção de transcrição reconhece melhor a voz?
+- A documentação não publica um ranking de precisão. Ela oferece o Speech-to-Phrase para controle rápido com um conjunto fixo de comandos, o Whisper para fala livre em hardware potente e o Link para processar sem hardware extra. A qualidade depende do idioma.
+- O que é a voz de nova geração?
+- Uma prévia no Home Assistant Labs desde a 2026.12 que confere a palavra de ativação com um modelo maior no seu hardware e permite dizer a palavra e o comando de uma vez.
+- O Assist é um caminho em desenvolvimento ativo para adicionar controle por voz a um sistema Home Assistant, com uma rota offline descrita na documentação e rotas opcionais na nuvem e com LLM. Em contrapartida, exige uma instalação do Home Assistant, o pipeline local completo precisa do Home Assistan
+- [Configuração de voz com o Home Assistant Link](https://www.home-assistant.io/voice_control/voice_remote_cloud_assistant/) — o que é enviado à nuvem.
+- [Preços da Nabu Casa](https://www.nabucasa.com/pricing/) — preço, benefícios e teste do Home Assistant Link.
+- [Home Assistant Core 2026.12.2](https://github.com/home-assistant/core/releases/tag/2026.12.2) — data de lançamento e licença.
+- [Notas da versão Home Assistant 2026.12](https://www.home-assistant.io/blog/2026/12/02/release-202612/) — mudança para Link, nova voz e temporizadores.
+- [Integração Voice support](https://www.home-assistant.io/integrations/voice_support/) — prévia da voz de nova geração.
+- [Integração LLM](https://www.home-assistant.io/integrations/llm/) — conjuntos de ferramentas para agentes.
+- [Atualização crítica de segurança 2026.12.2](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/) — versões afetadas e acesso remoto.
+- [Privacidade na Nabu Casa](https://www.nabucasa.com/privacy/) — tratamento dos dados de voz.
+- [Análise do Home Generative Agent](/pt/power-local-llm/home-generative-agent-review) — um agente de IA para acrescentar ao Home Assistant.
+- [Análise do OpenVoiceOS](/pt/power-local-llm/openvoiceos-review) — uma plataforma de voz independente e de código aberto.
+- **يمكن لمساعد Assist الصوتي المدمج في Home Assistant (الإصدار 2026.12.2 الصادر في 10 ديسمبر 2026) العمل بالكامل على جهازك.** يتطلب المسار المحلي الكامل Home Assistant OS، ووكيل الذكاء الاصطناعي اختياري. تستند هذه المراجعة إلى الوثائق لا إلى الاختبار.
+- بحسب الوثائق، نعم: يمكن تشغيل التعرف على الكلام وإخراج الصوت واكتشاف كلمة التنبيه على جهازك، ويقول الدليل المحلي: "Your spoken commands never leave your home." أما Home Assistant Link (المعروف سابقًا باسم Home Assistant Cloud) ونماذج LLM السحابية فبدائل اختيارية.
+- Home Assistant Link (Cloud)
+- الصيانة: صدر الإصدار 2026.12.2 في 10 ديسمبر 2026 وتلقى المستودع تحديثات في 18 ديسمبر 2026، لذلك لا ينطبق تحذير المشروع المهمل.
+- الرخصة: مفتوح المصدر بترخيص Apache-2.0 ومجاني التشغيل؛ يكلّف فقط Home Assistant Link وواجهات LLM السحابية المدفوعة وبعض أجهزة الصوت.
+- يجري التحكم في المنزل عبر LLM من خلال مجموعة الأدوات "Device control" ولا يعمل إلا مع النماذج التي تدعم الأدوات.
+- أصبح اسم Home Assistant Cloud الآن Home Assistant Link: الخدمة نفسها باسم جديد، وفق ملاحظات الإصدار 2026.12.
+- الأمان: حدّث إلى 2026.12.2 أو أحدث، إذ يعالج ثغرات حرجة أعلنها المشروع في 11 ديسمبر 2026.
+- تستند هذه المراجعة إلى وثائق Home Assistant وملاحظات الإصدار وصفحة الإصدارات على GitHub وصفحات Nabu Casa، وقد اطُّلع عليها في 18 ديسمبر 2026. لم يثبّت PromptQuorum المسار ولم يقس زمنه، لذا لا تُقيَّم جودة التعرف ولا زمن الاستجابة ولا موثوقية LLM.
+- [Nabu Casa](https://www.nabucasa.com/pricing/): ‏$6.50 شهريًا أو $65 سنويًا دون ضريبة؛ تجربة 31 يومًا
+- الإصدار المُراجَع: Home Assistant Core 2026.12.2، صدر في 10 ديسمبر 2026 بحسب GitHub، وآخر دفعة للشيفرة في 18 ديسمبر 2026. وهو يعالج [ثغرات حرجة](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/) فحدّث نظامك. الأسعار كما هي معروضة في 18 ديسمبر 2026، 
+- خادم Ollama على الشبكة؛ النماذج الداعمة للأدوات فقط تستخدم "Device control"
+- اكشف الضروري فقط؛ نافذة سياق Ollama افتراضيًا 8192 رمزًا وأدناها 2048
+- Voice Preview Edition: ‏"Okay Nabu" و"Hey Jarvis" و"Hey Mycroft" على الجهاز؛ وopenWakeWord عبر Wyoming
+- من الإعدادات ثم المساعدات الصوتية، اختر محركات الكلام ووكيل المحادثة: المدمج أو نموذج LLM مثل Ollama. وعند تفعيل تفضيل معالجة الأوامر محليًا يحاول الوكيل المدمج تنفيذ كل أمر أولًا.
+- **وكلاء المحادثة المعتمدون على LLM.** يفهم وكيلا Ollama وOpenAI طلبات بصياغة أكثر حرية، ومع مجموعة "Device control" يمكنهما قراءة الكيانات التي تكشفها والتحكم فيها.
+- **الأوامر المحلية أولًا.** مع تفضيل المعالجة المحلية لا يصل إلى وكيل الذكاء الاصطناعي إلا ما لا يفهمه الوكيل المدمج.
+- **الجيل الجديد من الصوت (معاينة).** جديد في 2026.12 ضمن Labs: تطبيق [Voice support](https://www.home-assistant.io/integrations/voice_support/) على جهازك يتحقق من كلمة التنبيه مرة ثانية ويلغي نغمة التنبيه ويكتشف متى تنتهي من الكلام. يتحقق من "Okay Nabu" و"Hey Jarvis" و"Hey Mycroft"، ويحتاج Voice Prev
+- **مؤقتات صوتية.** منذ 2026.12 تظهر مؤقتات أجهزة ESPHome الصوتية في Home Assistant، حيث يمكنك تمديدها أو إيقافها مؤقتًا أو إلغاؤها.
+- **بحسب الوثائق، لا يُرسَل مع Home Assistant Link إلى السحابة سوى الصوت لتحويله إلى نص وتوليد الكلام، بينما تظل الإجراءات منفَّذة على Home Assistant لديك.** يتصل وكيل Ollama بخادم تستضيفه أنت، ولا تضيف صفحة Ollama بيان خصوصية. أما تكامل OpenAI فخدمة سحابية لا تعمل إلا مع نقطة النهاية الرسمية. ومع "De
+- تذكر [صفحة الخصوصية لدى Nabu Casa](https://www.nabucasa.com/privacy/) أن خدمات الصوت تعتمد على Microsoft Azure، وأن Nabu Casa لا تمرّر الطلبات عبرها ولا تطّلع على صوتك أو نصك، وأن خصوصية هذه الخدمات مرهونة في النهاية بسياسات Azure. وتنص سياسة خصوصية Home Assistant على أنه لا يُرسَل شيء إلى Analytics
+- خدمة Home Assistant Link (سابقًا Cloud): السعر والمزايا
+- **Home Assistant Link اشتراك اختياري من Nabu Casa بسعر $6.50 شهريًا أو $65 سنويًا دون ضريبة، مع تجربة مدتها 31 يومًا.** ولا يشترط Assist وجوده.
+- **معالجة الصوت.** تحويل الكلام إلى نص وتوليد الكلام لمساعد Assist، فلا يضطر جهاز ضعيف إلى تشغيلهما.
+- **مزايا أخرى.** الوصول عن بُعد، ونسخ احتياطية خارج المنزل، والتحكم الصوتي عبر Alexa وGoogle Home، وبث أفضل للكاميرات والموسيقى، بحسب [صفحة الأسعار](https://www.nabucasa.com/pricing/).
+- **ملاحظة أمنية.** [عطّلت Nabu Casa الوصول عن بُعد عبر Link](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/) للإصدارات 2026.12.1 وما قبلها، ويعود العمل مع 2026.12.2.
+- تغيّر الاسم مع [Home Assistant 2026.12](https://www.home-assistant.io/blog/2026/12/02/release-202612/). وقد يظهر اسم Cloud في الإصدار 2026.11 وما قبله.
+- **من يشغّل Ollama بالفعل** ويريد تجربة وكيل LLM على كيانات منزله مع تقبّل أن النماذج الأصغر ترتكب أخطاء أكثر.
+- **بيانات الخصوصية.** قُرئت تصريحات Nabu Casa وMicrosoft Azure عن بيانات الصوت ولم تُدقَّق.
+- لا. تعالج مطابقة الجمل المدمجة أوامر الأجهزة دونه، ووكيل LLM اختياري ويحتاج إلى نموذج يدعم الأدوات كي يتحكم في الأجهزة.
+- نعم. يفحص Home Assistant محفزات الجمل أولًا، وإذا تطابق أحدها أجاب دون إشراك وكيل Ollama. وللنماذج الصغيرة التي تضعف محادثتها مع الأدوات تقترح صفحة Ollama وكيلًا ثانيًا بالنموذج نفسه دون أدوات.
+- يُقيَّم دعم اللغات بشكل منفصل للمعالجة المحلية ولـ Home Assistant Link على مقياس من أربع درجات من "غير مدعومة" إلى "مدعومة بالكامل"؛ فراجع أولًا الجدول الخاص بلغتك ومحركك.
+- على Android نعم، بوصفها ميزة تجريبية: يجري الاكتشاف على الهاتف، ومن الأمثلة "Hey Jarvis" و"Hey Nabu"، وتستهلك البطارية. أما على iPhone فتصف الوثائق تشغيل اختصار Assist عبر ميزة التحكم بالصوت في iOS.
+- كم سعر Home Assistant Cloud (أي Home Assistant Link)؟
+- تعرض Nabu Casa سعر $6.50 شهريًا أو $65 سنويًا دون ضريبة بعد تجربة 31 يومًا. أما Home Assistant وAssist المحلي فمجانيان.
+- أي خيار لتحويل الكلام إلى نص يتعرف على الصوت أفضل؟
+- لا تنشر الوثائق ترتيبًا للدقة. فهي تقدم Speech-to-Phrase للتحكم السريع بمجموعة أوامر ثابتة، وWhisper للكلام الحر على عتاد قوي، وLink للمعالجة دون عتاد إضافي. وتتوقف الجودة على لغتك.
+- ما الجيل الجديد من الصوت؟
+- معاينة في Home Assistant Labs منذ 2026.12 تتحقق من كلمة التنبيه بنموذج أكبر على جهازك، وتتيح قول كلمة التنبيه والأمر دفعة واحدة.
+- يمثل Assist طريقة يجري تطويرها بنشاط لإضافة التحكم الصوتي إلى نظام Home Assistant، مع مسار دون اتصال تصفه الوثائق ومسارات سحابية وLLM اختيارية. في المقابل يحتاج إلى تثبيت Home Assistant، ويتطلب المسار المحلي الكامل Home Assistant OS، وWhisper أبطأ على اللوحات الصغيرة بحسب الوثائق، ويتوقف التحكم عبر 
+- [إعداد الصوت مع Home Assistant Link](https://www.home-assistant.io/voice_control/voice_remote_cloud_assistant/) — ما الذي يُرسل إلى السحابة.
+- [أسعار Nabu Casa](https://www.nabucasa.com/pricing/) — سعر Home Assistant Link ومزاياه وتجربته.
+- [Home Assistant Core 2026.12.2](https://github.com/home-assistant/core/releases/tag/2026.12.2) — تاريخ الإصدار والرخصة.
+- [ملاحظات إصدار Home Assistant 2026.12](https://www.home-assistant.io/blog/2026/12/02/release-202612/) — التسمية Link والصوت الجديد والمؤقتات.
+- [تكامل Voice support](https://www.home-assistant.io/integrations/voice_support/) — معاينة الجيل الجديد من الصوت.
+- [تكامل LLM](https://www.home-assistant.io/integrations/llm/) — مجموعات أدوات الوكلاء.
+- [تحديث أمني حرج 2026.12.2](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/) — الإصدارات المتأثرة والوصول عن بُعد.
+- [خصوصية Nabu Casa](https://www.nabucasa.com/privacy/) — التعامل مع بيانات الصوت.
+- [مراجعة Home Generative Agent](/ar/power-local-llm/home-generative-agent-review) — وكيل ذكاء اصطناعي يضاف إلى Home Assistant.
+- [مراجعة OpenVoiceOS](/ar/power-local-llm/openvoiceos-review) — منصة صوتية مستقلة مفتوحة المصدر.
+- **Assist 是 Home Assistant 内置的语音助手（2026.12.2 版，2026 年 12 月 10 日发布），可以完全运行在你自己的硬件上。** 完整的本地流水线需要 Home Assistant OS，AI 智能体是可选项。本评测基于文档，而非实测。
+- 文档的说法是可以：语音识别、语音合成和唤醒词检测都能在你自己的硬件上运行，本地指南写道：“Your spoken commands never leave your home.”。Home Assistant Link（原 Home Assistant Cloud）和云端 LLM 是可选方案。
+- Home Assistant Link（Cloud）
+- 维护情况：2026.12.2 于 2026 年 12 月 10 日发布，代码仓库在 2026 年 12 月 18 日仍有推送，因此无需停更警告。
+- 许可证：Apache-2.0 开源，可免费运行；只有 Home Assistant Link、付费的云端 LLM API 和部分语音硬件需要付费。
+- 用 LLM 控制家居要通过 “Device control” 工具集，且只支持具备工具调用能力的模型。
+- Home Assistant Cloud 现已更名为 Home Assistant Link：据 2026.12 版本说明，服务不变，只改名称。
+- 安全：请升级到 2026.12.2 或更高版本，它修复了项目于 2026 年 12 月 11 日公告的严重漏洞。
+- 本评测依据 Home Assistant 文档和版本说明、GitHub 发布页以及 Nabu Casa 页面，查阅日期为 2026 年 12 月 18 日。PromptQuorum 未安装也未计时测试该流水线，因此不评价识别质量、延迟和 LLM 可靠性。
+- [Nabu Casa](https://www.nabucasa.com/pricing/)：每月 $6.50 或每年 $65（不含税）；试用 31 天
+- 评测版本：Home Assistant Core 2026.12.2，据 GitHub 于 2026 年 12 月 10 日发布；项目最近一次代码推送为 2026 年 12 月 18 日。该版本修复了[严重漏洞](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/)，请升级。价格为 2026 年 12 月 18 日页面所列；Nabu Casa 页面还提供其他币种。
+- 网络中的 Ollama 服务器；只有支持工具的模型能使用 “Device control”
+- 只公开必要实体；Ollama 上下文窗口默认 8192 token，最小 2048
+- Voice Preview Edition：设备端识别 “Okay Nabu”、“Hey Jarvis”、“Hey Mycroft”；openWakeWord 经 Wyoming 运行
+- 在“设置”的“语音助手”中选择语音引擎和对话代理：内置代理或 Ollama 等 LLM。开启“优先在本地处理命令”后，内置代理会先尝试处理每条命令。
+- **LLM 对话代理。** Ollama 和 OpenAI 代理能理解表达更自由的请求；启用 “Device control” 工具集后，可查询和控制你公开的实体。
+- **本地命令优先。** 开启本地优先后，只有内置代理听不懂的命令才交给 AI 代理。
+- **下一代语音（预览）。** 2026.12 在 Labs 中新增：运行在你硬件上的 [Voice support](https://www.home-assistant.io/integrations/voice_support/) 应用会二次核验唤醒词、取消提示音，并判断你何时说完。可核验 “Okay Nabu”、“Hey Jarvis” 和 “Hey Mycroft”；Voice Preview Edition 需要测试版固件。Home Assistant 与该应用之间是未加密的 HTTP 通信，其中包括语音终端麦克风采集的音频，文档要求放在可信网络中。
+- **语音定时器。** 自 2026.12 起，ESPHome 语音终端的定时器会显示在 Home Assistant 中，可加时、暂停或取消。
+- **据文档，使用 Home Assistant Link 时只有音频会发送到云端做语音识别和合成，实际操作仍在你自己的 Home Assistant 上执行。** Ollama 代理连接的是你自建的服务器，Ollama 页面没有另外的隐私声明。OpenAI 集成是云服务，只支持 OpenAI 官方接口。仅启用 “Device control” 时，模型只能触及公开的实体；面向管理员的另一个 “Home Assistant” 工具集可触及全部内容，并且[执行前不会询问](https://www.home-assistant.io/integrations/llm/)。
+- [Nabu Casa 隐私页面](https://www.nabucasa.com/privacy/)称其语音服务依托 Microsoft Azure，Nabu Casa 不代理这些请求，也无法访问你的音频和文本，相关隐私最终取决于 Azure 的政策。Home Assistant 隐私政策称，未经你同意不会向 Analytics 发送任何数据，Link 这类商业服务适用提供方自己的政策。
+- Home Assistant Link（原 Cloud）：价格与功能
+- **Home Assistant Link 是 Nabu Casa 的可选订阅，不含税每月 $6.50 或每年 $65，可试用 31 天。** 使用 Assist 并不需要它。
+- **语音处理。** 为 Assist 提供语音识别和合成，性能较弱的设备就不必自己运行。
+- **其他权益。** 据[价格页面](https://www.nabucasa.com/pricing/)，包括远程访问、异地备份、Alexa 与 Google Home 语音控制，以及更好的摄像头和音乐串流。
+- **安全提示。** Nabu Casa 对 2026.12.1 及更早版本[停用了 Link 远程访问](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/)；升级到 2026.12.2 后恢复。
+- 名称随 [Home Assistant 2026.12](https://www.home-assistant.io/blog/2026/12/02/release-202612/) 变更。2026.11 及更早版本可能仍显示 Cloud 名称。
+- **已经在运行 Ollama 的用户**，想在自家实体上试用 LLM 智能体，并接受小模型更容易出错。
+- **隐私声明。** Nabu Casa 与 Microsoft Azure 关于语音数据的说明只是查阅过，未经审计。
+- 不需要。内置的语句匹配无需 LLM 即可处理设备命令；LLM 代理是可选的，要控制设备还需支持工具调用的模型。
+- 能。Home Assistant 会先检查你的语句触发器，匹配时直接应答，不经过 Ollama 代理。对于启用工具后闲聊变差的小模型，Ollama 页面建议用同一模型另建一个不带工具的代理。
+- 语言支持分别针对本地处理和 Home Assistant Link 评级，分“不支持”到“完全支持”四档；请先查看你的语言与引擎对应的表格。
+- Android 上可以，但属于实验功能：检测在手机上完成，例如 “Hey Jarvis” 和 “Hey Nabu”，会增加耗电。iPhone 方面，文档介绍的是用 iOS“语音控制”触发 Assist 快捷指令。
+- Home Assistant Cloud（Home Assistant Link）多少钱？
+- Nabu Casa 标价为不含税每月 $6.50 或每年 $65，先试用 31 天。Home Assistant 本身和本地 Assist 免费。
+- 文档没有公布准确率排名。固定命令、追求速度可用 Speech-to-Phrase；硬件强、需要自由表达用 Whisper；不想添硬件可用 Link。效果因语言而异。
+- 自 2026.12 起在 Home Assistant Labs 提供的预览功能：用你硬件上的更大模型复核唤醒词，并支持把唤醒词和命令一口气说完。
+- Assist 是为 Home Assistant 系统增加语音控制的一条持续活跃开发的路径，文档给出了离线方案，云端和 LLM 路线为可选。代价是：需要先部署 Home Assistant，完整本地流水线要求 Home Assistant OS，据文档 Whisper 在小型开发板上较慢，LLM 控制效果取决于模型能否用好工具。适合希望语音数据留在家中、愿意动手调校的现有 Home Assistant 用户；想要独立语音助手的人应看看上面的替代品。
+- [使用 Home Assistant Link 设置语音](https://www.home-assistant.io/voice_control/voice_remote_cloud_assistant/) — 哪些内容发送到云端。
+- [Nabu Casa 价格](https://www.nabucasa.com/pricing/) — Home Assistant Link 的价格、权益与试用。
+- [Home Assistant Core 2026.12.2](https://github.com/home-assistant/core/releases/tag/2026.12.2) — 发布日期与许可证。
+- [Home Assistant 2026.12 版本说明](https://www.home-assistant.io/blog/2026/12/02/release-202612/) — 更名为 Link、下一代语音、语音定时器。
+- [Voice support 集成](https://www.home-assistant.io/integrations/voice_support/) — 下一代语音预览。
+- [LLM 集成](https://www.home-assistant.io/integrations/llm/) — 对话代理的工具集。
+- [2026.12.2 重要安全更新](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/) — 受影响版本与远程访问。
+- [Nabu Casa 隐私说明](https://www.nabucasa.com/privacy/) — 语音数据处理。
+- [Home Generative Agent 评测](/zh/power-local-llm/home-generative-agent-review) — 可为 Home Assistant 添加的 AI 代理。
+- [OpenVoiceOS 评测](/zh/power-local-llm/openvoiceos-review) — 独立运行的开源语音平台。
+- **Home Assistant에 내장된 음성 비서 Assist(버전 2026.12.2, 2026년 12월 10일 출시)는 모든 것을 내 하드웨어에서 실행할 수 있습니다.** 완전한 로컬 파이프라인에는 Home Assistant OS가 필요하고 AI 에이전트는 선택 사항입니다. 이 리뷰는 테스트가 아닌 문서를 근거로 합니다.
+- 문서에 따르면 가능합니다. 음성 인식, 음성 출력, 호출어 감지를 모두 내 하드웨어에서 실행할 수 있으며 로컬 가이드는 "Your spoken commands never leave your home."이라고 설명합니다. Home Assistant Link(이전 Home Assistant Cloud)와 클라우드 LLM은 선택 가능한 대안입니다.
+- Home Assistant Link(Cloud)
+- 유지 관리: 2026.12.2가 2026년 12월 10일에 출시되었고 저장소에는 2026년 12월 18일에도 푸시가 있었으므로 방치 프로젝트 경고는 해당하지 않습니다.
+- 라이선스: Apache-2.0 오픈소스로 무료로 실행할 수 있으며, 비용이 드는 것은 Home Assistant Link, 유료 클라우드 LLM API, 일부 음성 하드웨어뿐입니다.
+- LLM을 통한 가정 제어는 "Device control" 도구 세트를 사용하며 도구를 지원하는 모델에서만 작동합니다.
+- Home Assistant Cloud는 이제 Home Assistant Link입니다. 2026.12 릴리스 노트에 따르면 같은 서비스의 새 이름입니다.
+- 보안: 2026년 12월 11일 공지된 치명적 취약점을 수정한 2026.12.2 이상으로 업데이트하십시오.
+- 이 리뷰는 Home Assistant 문서와 릴리스 노트, GitHub 릴리스 페이지, Nabu Casa 페이지를 2026년 12월 18일에 확인하여 작성했습니다. PromptQuorum은 파이프라인을 설치하거나 시간을 측정하지 않았으므로 인식 품질, 지연 시간, LLM 신뢰성은 평가하지 않습니다.
+- [Nabu Casa](https://www.nabucasa.com/pricing/): 월 $6.50 또는 연 $65(세금 별도), 31일 체험
+- 검토 버전: Home Assistant Core 2026.12.2, GitHub 기준 2026년 12월 10일 출시, 마지막 코드 푸시는 2026년 12월 18일입니다. [치명적 취약점](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/)을 수정하므로 업데이트하십시오. 가격은 2026년 12월 18일 게시 기준이며 Nabu Casa 페이지에서는 다른 통화도 선택할 수 있습니다.
+- 네트워크의 Ollama 서버. 도구 지원 모델만 "Device control" 사용 가능
+- 필요한 것만 노출. Ollama 컨텍스트 창 기본 8192토큰, 최소 2048
+- Voice Preview Edition: 기기에서 "Okay Nabu", "Hey Jarvis", "Hey Mycroft" 감지. openWakeWord는 Wyoming으로 연동
+- 설정의 음성 비서에서 음성 엔진과 대화 에이전트(내장 에이전트 또는 Ollama 같은 LLM)를 선택합니다. "명령을 로컬에서 우선 처리"를 켜면 내장 에이전트가 각 명령을 먼저 시도합니다.
+- **LLM 대화 에이전트.** Ollama와 OpenAI 에이전트는 더 자유로운 표현을 이해하며, "Device control" 도구 세트를 켜면 노출한 엔터티를 조회하고 제어할 수 있습니다.
+- **로컬 명령 우선.** 로컬 우선 처리를 켜면 내장 에이전트가 이해하지 못하는 명령만 AI 에이전트로 전달됩니다.
+- **차세대 음성(미리보기).** 2026.12에 Labs에 추가되었습니다. 내 하드웨어의 [Voice support](https://www.home-assistant.io/integrations/voice_support/) 앱이 호출어를 다시 확인하고, 알림음을 없애며, 말이 끝난 시점을 감지합니다. "Okay Nabu", "Hey Jarvis", "Hey Mycroft"를 확인하며 Voice Preview Edition에는 베타 펌웨어가 필요합니다. Home Assistant와 앱은 위성 기기 마이크의 음성까지 암호화되지 않은 H
+- **음성 타이머.** 2026.12부터 ESPHome 음성 위성의 타이머가 Home Assistant에 표시되어 시간 추가, 일시 정지, 취소가 가능합니다.
+- **문서에 따르면 Home Assistant Link를 쓰면 음성 인식과 음성 합성을 위해 오디오만 클라우드로 전송되고 실제 동작은 내 Home Assistant에서 실행됩니다.** Ollama 에이전트는 직접 운영하는 서버와 통신하며 Ollama 페이지에는 별도의 개인정보 설명이 없습니다. OpenAI 통합은 공식 OpenAI 엔드포인트에서만 작동하는 클라우드 서비스입니다. "Device control"만 켜면 모델은 노출한 엔터티에만 접근하지만, 관리자용 별도 도구 세트 "Home Assistant"는 전체에 접근하며 [묻지 않
+- [Nabu Casa 개인정보 페이지](https://www.nabucasa.com/privacy/)는 음성 서비스가 Microsoft Azure를 사용하고, Nabu Casa는 요청을 중계하지 않으며 오디오와 텍스트에 접근할 수 없고, 해당 서비스의 개인정보 보호는 결국 Azure 정책에 달려 있다고 설명합니다. Home Assistant 개인정보 처리방침은 동의하지 않으면 Analytics로 아무것도 보내지 않으며 Link 같은 상용 서비스는 제공자의 정책을 따른다고 밝힙니다.
+- Home Assistant Link(구 Cloud): 가격과 추가 기능
+- **Home Assistant Link는 Nabu Casa의 선택형 구독으로, 세금 별도 월 $6.50 또는 연 $65이며 31일 체험이 있습니다.** Assist에 필수는 아닙니다.
+- **음성 처리.** Assist의 음성 인식과 합성을 맡아 성능이 낮은 기기에서 실행하지 않아도 됩니다.
+- **기타 혜택.** [가격 페이지](https://www.nabucasa.com/pricing/)에 따르면 원격 접속, 외부 백업, Alexa와 Google Home 음성 제어, 향상된 카메라 및 음악 스트리밍이 포함됩니다.
+- **보안 참고.** Nabu Casa는 2026.12.1 이하 버전의 [Link 원격 접속을 차단했습니다](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/). 2026.12.2에서는 다시 작동합니다.
+- 이름은 [Home Assistant 2026.12](https://www.home-assistant.io/blog/2026/12/02/release-202612/)에서 바뀌었습니다. 2026.11 이하 버전에는 Cloud 이름이 표시될 수 있습니다.
+- **이미 Ollama를 운영 중인 분**으로, 작은 모델일수록 실수가 많다는 점을 감수하고 집 안 엔티티에 LLM 에이전트를 시험해 보려는 분.
+- **개인정보 관련 설명.** 음성 데이터에 관한 Nabu Casa와 Microsoft Azure의 설명은 읽었을 뿐 감사하지 않았습니다.
+- 아닙니다. 내장 문장 인식이 LLM 없이 기기 명령을 처리합니다. LLM 에이전트는 선택 사항이며 기기를 제어하려면 도구를 지원하는 모델이 필요합니다.
+- 네. Home Assistant는 문장 트리거를 먼저 확인하며, 일치하면 Ollama 에이전트를 거치지 않고 응답합니다. 도구를 켜면 대화가 서툰 소형 모델에는 같은 모델로 도구 없는 두 번째 에이전트를 만들 것을 Ollama 페이지가 권합니다.
+- 언어 지원은 로컬 처리와 Home Assistant Link를 각각 따로 "지원 안 함"부터 "완전 지원"까지 4단계로 평가합니다. 먼저 내 언어와 엔진에 해당하는 표를 확인하세요.
+- Android에서는 실험 기능으로 가능합니다. 감지는 휴대전화에서 이루어지며 "Hey Jarvis", "Hey Nabu"가 예시이고 배터리를 소모합니다. iPhone은 문서에서 iOS 음성 명령(Voice Control)으로 Assist 단축어를 실행하는 방법을 설명합니다.
+- Home Assistant Cloud(Home Assistant Link) 가격은 얼마입니까?
+- Nabu Casa는 31일 체험 후 세금 별도 월 $6.50 또는 연 $65로 안내합니다. Home Assistant와 로컬 Assist는 무료입니다.
+- 어떤 음성 인식 방식이 가장 잘 알아듣습니까?
+- 문서는 정확도 순위를 공개하지 않습니다. 정해진 명령으로 빠르게 제어하려면 Speech-to-Phrase, 강력한 하드웨어에서 자유로운 발화는 Whisper, 추가 하드웨어 없이는 Link를 선택합니다. 품질은 언어에 따라 다릅니다.
+- 2026.12부터 Home Assistant Labs에서 제공하는 미리보기로, 내 하드웨어의 더 큰 모델로 호출어를 다시 확인하며 호출어와 명령을 한 번에 말할 수 있습니다.
+- Assist는 Home Assistant 시스템에 음성 제어를 더하는, 활발히 개발 중인 방법입니다. 문서에는 오프라인 구성이 설명되어 있고 클라우드와 LLM 경로는 선택 사항입니다. 반면 Home Assistant 설치가 필요하고 완전한 로컬 파이프라인에는 Home Assistant OS가 있어야 하며, 문서에 따르면 소형 보드에서는 Whisper가 느리고 LLM 제어는 도구를 잘 다루는 모델에 달려 있습니다. 음성을 집 안에 두고 싶고 조정을 감수할 기존 Home Assistant 사용자에게 적합합니다. 독립형 음성 비서를 원한
+- [Home Assistant Link 음성 설정](https://www.home-assistant.io/voice_control/voice_remote_cloud_assistant/) — 클라우드로 전송되는 내용.
+- [Nabu Casa 가격](https://www.nabucasa.com/pricing/) — Home Assistant Link 가격, 혜택, 체험.
+- [Home Assistant Core 2026.12.2](https://github.com/home-assistant/core/releases/tag/2026.12.2) — 출시일과 라이선스.
+- [Home Assistant 2026.12 릴리스 노트](https://www.home-assistant.io/blog/2026/12/02/release-202612/) — Link 개명, 차세대 음성, 음성 타이머.
+- [Voice support 통합](https://www.home-assistant.io/integrations/voice_support/) — 차세대 음성 미리보기.
+- [LLM 통합](https://www.home-assistant.io/integrations/llm/) — 대화 에이전트 도구 세트.
+- [2026.12.2 긴급 보안 업데이트](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/) — 영향 버전과 원격 접속.
+- [Nabu Casa 개인정보](https://www.nabucasa.com/privacy/) — 음성 데이터 처리.
+- [Home Generative Agent 리뷰](/ko/power-local-llm/home-generative-agent-review) — Home Assistant에 추가하는 AI 에이전트.
+- [OpenVoiceOS 리뷰](/ko/power-local-llm/openvoiceos-review) — 독립형 오픈소스 음성 플랫폼.
