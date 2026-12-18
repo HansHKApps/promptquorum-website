@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 337" width="800" height="337" role="img" aria-label="Matériel : quel modèle tient" lang="fr">
+<title>Matériel : quel modèle tient</title>
+<metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/"><rdf:Description><dc:creator>PromptQuorum</dc:creator><dc:rights>© PromptQuorum — promptquorum.com</dc:rights><dc:source>https://www.promptquorum.com/power-local-llm/local-coding-llm-without-internet</dc:source><dc:title>Matériel : quel modèle tient</dc:title></rdf:Description></rdf:RDF></metadata>
+<rect width="800" height="337" fill="#FFFFFF"/>
+<text x="400" y="30" font-size="20" font-weight="700" fill="#1C1B1F" text-anchor="middle" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">Matériel : quel modèle tient</text>
+<text x="400" y="54" font-size="13" font-weight="400" fill="#49454F" text-anchor="middle" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">Selon la mémoire ; puces et cartes pour portables</text>
+<text x="30" y="85" font-size="12" font-weight="700" fill="#79747E" text-anchor="start" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">Matériel</text>
+<text x="290" y="85" font-size="12" font-weight="700" fill="#79747E" text-anchor="start" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">Qwen3-Coder 30B (environ 19</text>
+<text x="290" y="100" font-size="12" font-weight="700" fill="#79747E" text-anchor="start" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">Go)</text>
+<text x="490" y="85" font-size="12" font-weight="700" fill="#79747E" text-anchor="start" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">À quoi s’attendre</text>
+<line x1="18" y1="111" x2="782" y2="111" stroke="#E8DEF8" stroke-width="1.5"/>
+<rect x="18" y="113" width="764" height="48" rx="3" fill="#F7F2FA"/>
+<text x="30" y="133" font-size="12" font-weight="700" fill="#6750A4" text-anchor="start" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">MacBook Pro M5 Pro ou Max, 64 Go</text>
+<text x="290" y="133" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="start" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">Tient</text>
+<text x="490" y="133" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="start" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">Le plus de marge pour Docker, éditeur et</text>
+<text x="490" y="149" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="start" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">navigateur</text>
+<line x1="18" y1="161" x2="782" y2="161" stroke="#E8DEF8" stroke-width="1"/>
+<text x="30" y="181" font-size="12" font-weight="700" fill="#1C1B1F" text-anchor="start" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">Mac Apple Silicon, 32 Go</text>
+<text x="290" y="181" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="start" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">Tient</text>
+<text x="490" y="181" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="start" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">Environ 4 à 6 Go restent pour le contexte</text>
+<line x1="18" y1="193" x2="782" y2="193" stroke="#E8DEF8" stroke-width="1"/>
+<text x="30" y="213" font-size="12" font-weight="700" fill="#1C1B1F" text-anchor="start" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">Mac Apple Silicon, 16 Go</text>
+<text x="290" y="213" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="start" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">Ne tient pas</text>
+<text x="490" y="213" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="start" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">Utiliser Qwen2.5-Coder 7B avec un contexte</text>
+<text x="490" y="229" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="start" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">court</text>
+<line x1="18" y1="241" x2="782" y2="241" stroke="#E8DEF8" stroke-width="1"/>
+<text x="30" y="261" font-size="12" font-weight="700" fill="#1C1B1F" text-anchor="start" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">GPU portable avec 24 Go de VRAM</text>
+<text x="290" y="261" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="start" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">Tient</text>
+<text x="490" y="261" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="start" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">Par exemple le RTX 5090 Laptop GPU</text>
+<line x1="18" y1="273" x2="782" y2="273" stroke="#E8DEF8" stroke-width="1"/>
+<text x="30" y="293" font-size="12" font-weight="700" fill="#1C1B1F" text-anchor="start" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">GPU portable avec 16 Go de VRAM</text>
+<text x="290" y="293" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="start" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">Ne tient pas en entier</text>
+<text x="490" y="293" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="start" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">Une partie passe dans la RAM, plus lente</text>
+<line x1="18" y1="305" x2="782" y2="305" stroke="#E8DEF8" stroke-width="1"/>
+<text x="782" y="325" font-size="10" fill="#79747E" text-anchor="end" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">promptquorum.com</text>
+</svg>

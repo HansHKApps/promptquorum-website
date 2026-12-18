@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 290" width="800" height="290" role="img" aria-label="ما يتعطل دون اتصال وحلّه" lang="ar">
+<title>ما يتعطل دون اتصال وحلّه</title>
+<metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/"><rdf:Description><dc:creator>PromptQuorum</dc:creator><dc:rights>© PromptQuorum — promptquorum.com</dc:rights><dc:source>https://www.promptquorum.com/power-local-llm/local-coding-llm-without-internet</dc:source><dc:title>ما يتعطل دون اتصال وحلّه</dc:title></rdf:Description></rdf:RDF></metadata>
+<rect width="800" height="290" fill="#FFFFFF"/>
+<text x="400" y="30" font-size="20" font-weight="700" fill="#1C1B1F" text-anchor="middle" direction="rtl" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">ما يتعطل دون اتصال وحلّه</text>
+<text x="400" y="54" font-size="13" font-weight="400" fill="#49454F" text-anchor="middle" direction="rtl" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">استعد قبل قطع الاتصال</text>
+<text x="770" y="85" font-size="12" font-weight="700" fill="#79747E" text-anchor="start" direction="rtl" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">ما يتعطل</text>
+<text x="490" y="85" font-size="12" font-weight="700" fill="#79747E" text-anchor="start" direction="rtl" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">الحل</text>
+<line x1="18" y1="96" x2="782" y2="96" stroke="#E8DEF8" stroke-width="1.5"/>
+<rect x="18" y="98" width="764" height="32" rx="3" fill="#F7F2FA"/>
+<text x="770" y="118" font-size="12" font-weight="700" fill="#6750A4" text-anchor="start" direction="rtl" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">تثبيت حزم جديدة</text>
+<text x="490" y="118" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="start" direction="rtl" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">خزّن التبعيات المحتملة مسبقًا</text>
+<line x1="18" y1="130" x2="782" y2="130" stroke="#E8DEF8" stroke-width="1"/>
+<text x="770" y="150" font-size="12" font-weight="700" fill="#1C1B1F" text-anchor="start" direction="rtl" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">واجهات أحدث من النموذج</text>
+<text x="490" y="150" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="start" direction="rtl" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">استنسخ الشفرة المصدرية وابحث فيها بـ⁦rg⁩</text>
+<line x1="18" y1="162" x2="782" y2="162" stroke="#E8DEF8" stroke-width="1"/>
+<text x="770" y="182" font-size="12" font-weight="700" fill="#1C1B1F" text-anchor="start" direction="rtl" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">تسجيل الدخول ⁦OAuth⁩ و⁦API⁩</text>
+<text x="490" y="182" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="start" direction="rtl" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">سجّل الدخول قبل المغادرة، وقد تنتهي الرموز</text>
+<line x1="18" y1="194" x2="782" y2="194" stroke="#E8DEF8" stroke-width="1"/>
+<text x="770" y="214" font-size="12" font-weight="700" fill="#1C1B1F" text-anchor="start" direction="rtl" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">اختبارات على خدمات بعيدة</text>
+<text x="490" y="214" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="start" direction="rtl" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">استخدم محاكيات محلية وبيانات مسجلة</text>
+<line x1="18" y1="226" x2="782" y2="226" stroke="#E8DEF8" stroke-width="1"/>
+<text x="770" y="246" font-size="12" font-weight="700" fill="#1C1B1F" text-anchor="start" direction="rtl" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">صور وخطوط وملفات ⁦CDN⁩</text>
+<text x="490" y="246" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="start" direction="rtl" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">احفظ الملفات الثابتة في المستودع</text>
+<line x1="18" y1="258" x2="782" y2="258" stroke="#E8DEF8" stroke-width="1"/>
+<text x="782" y="278" font-size="10" fill="#79747E" text-anchor="end" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">promptquorum.com</text>
+</svg>

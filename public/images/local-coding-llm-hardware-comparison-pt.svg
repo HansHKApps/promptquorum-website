@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 305" width="800" height="305" role="img" aria-label="Hardware: qual modelo cabe" lang="pt">
+<title>Hardware: qual modelo cabe</title>
+<metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/"><rdf:Description><dc:creator>PromptQuorum</dc:creator><dc:rights>© PromptQuorum — promptquorum.com</dc:rights><dc:source>https://www.promptquorum.com/power-local-llm/local-coding-llm-without-internet</dc:source><dc:title>Hardware: qual modelo cabe</dc:title></rdf:Description></rdf:RDF></metadata>
+<rect width="800" height="305" fill="#FFFFFF"/>
+<text x="400" y="30" font-size="20" font-weight="700" fill="#1C1B1F" text-anchor="middle" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">Hardware: qual modelo cabe</text>
+<text x="400" y="54" font-size="13" font-weight="400" fill="#49454F" text-anchor="middle" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">Por memória; chips e placas de notebook</text>
+<text x="30" y="85" font-size="12" font-weight="700" fill="#79747E" text-anchor="start" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">Hardware</text>
+<text x="290" y="85" font-size="12" font-weight="700" fill="#79747E" text-anchor="start" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">Qwen3-Coder 30B (cerca de 19</text>
+<text x="290" y="100" font-size="12" font-weight="700" fill="#79747E" text-anchor="start" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">GB)</text>
+<text x="490" y="85" font-size="12" font-weight="700" fill="#79747E" text-anchor="start" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">O que esperar</text>
+<line x1="18" y1="111" x2="782" y2="111" stroke="#E8DEF8" stroke-width="1.5"/>
+<rect x="18" y="113" width="764" height="32" rx="3" fill="#F7F2FA"/>
+<text x="30" y="133" font-size="12" font-weight="700" fill="#6750A4" text-anchor="start" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">MacBook Pro M5 Pro ou Max, 64 GB</text>
+<text x="290" y="133" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="start" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">Cabe</text>
+<text x="490" y="133" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="start" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">Mais folga para Docker, editor e navegador</text>
+<line x1="18" y1="145" x2="782" y2="145" stroke="#E8DEF8" stroke-width="1"/>
+<text x="30" y="165" font-size="12" font-weight="700" fill="#1C1B1F" text-anchor="start" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">Mac com Apple Silicon, 32 GB</text>
+<text x="290" y="165" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="start" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">Cabe</text>
+<text x="490" y="165" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="start" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">Sobram cerca de 4–6 GB para o contexto</text>
+<line x1="18" y1="177" x2="782" y2="177" stroke="#E8DEF8" stroke-width="1"/>
+<text x="30" y="197" font-size="12" font-weight="700" fill="#1C1B1F" text-anchor="start" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">Mac com Apple Silicon, 16 GB</text>
+<text x="290" y="197" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="start" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">Não cabe</text>
+<text x="490" y="197" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="start" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">Use Qwen2.5-Coder 7B com contexto curto</text>
+<line x1="18" y1="209" x2="782" y2="209" stroke="#E8DEF8" stroke-width="1"/>
+<text x="30" y="229" font-size="12" font-weight="700" fill="#1C1B1F" text-anchor="start" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">GPU de notebook com 24 GB de VRAM</text>
+<text x="290" y="229" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="start" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">Cabe</text>
+<text x="490" y="229" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="start" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">Por exemplo a RTX 5090 Laptop GPU</text>
+<line x1="18" y1="241" x2="782" y2="241" stroke="#E8DEF8" stroke-width="1"/>
+<text x="30" y="261" font-size="12" font-weight="700" fill="#1C1B1F" text-anchor="start" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">GPU de notebook com 16 GB de VRAM</text>
+<text x="290" y="261" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="start" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">Não cabe inteiro</text>
+<text x="490" y="261" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="start" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">Parte vai para a RAM, mais lenta</text>
+<line x1="18" y1="273" x2="782" y2="273" stroke="#E8DEF8" stroke-width="1"/>
+<text x="782" y="293" font-size="10" fill="#79747E" text-anchor="end" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">promptquorum.com</text>
+</svg>

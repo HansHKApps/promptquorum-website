@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 322" width="800" height="322" role="img" aria-label="قائمة التحقق قبل المغادرة" lang="ar">
+<title>قائمة التحقق قبل المغادرة</title>
+<metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/"><rdf:Description><dc:creator>PromptQuorum</dc:creator><dc:rights>© PromptQuorum — promptquorum.com</dc:rights><dc:source>https://www.promptquorum.com/power-local-llm/local-coding-llm-without-internet</dc:source><dc:title>قائمة التحقق قبل المغادرة</dc:title></rdf:Description></rdf:RDF></metadata>
+<rect width="800" height="322" fill="#FFFFFF"/>
+<text x="400" y="30" font-size="20" font-weight="700" fill="#1C1B1F" text-anchor="middle" direction="rtl" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">قائمة التحقق قبل المغادرة</text>
+<text x="400" y="54" font-size="13" font-weight="400" fill="#49454F" text-anchor="middle" direction="rtl" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">نفّذها قبل يوم من انقطاع الاتصال</text>
+<text x="740" y="85" font-size="12" font-weight="700" fill="#79747E" text-anchor="start" direction="rtl" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">الخطوة</text>
+<text x="510" y="85" font-size="12" font-weight="700" fill="#79747E" text-anchor="start" direction="rtl" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">ما يجب فعله</text>
+<line x1="18" y1="96" x2="782" y2="96" stroke="#E8DEF8" stroke-width="1.5"/>
+<circle cx="764" cy="114.0" r="12" fill="#6750A4"/>
+<text x="764" y="118.0" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">1</text>
+<text x="740" y="118" font-size="12" font-weight="700" fill="#1C1B1F" text-anchor="start" direction="rtl" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">تنزيل النموذج</text>
+<text x="510" y="118" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="start" direction="rtl" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">⁦ollama pull qwen3-coder:30b⁩ (لجهاز ⁦16 GB: qwen2.5-coder:7b⁩)</text>
+<line x1="18" y1="130" x2="782" y2="130" stroke="#E8DEF8" stroke-width="1"/>
+<circle cx="764" cy="146.0" r="12" fill="#6750A4"/>
+<text x="764" y="150.0" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">2</text>
+<text x="740" y="150" font-size="12" font-weight="700" fill="#1C1B1F" text-anchor="start" direction="rtl" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">إعداد أداة المحرر</text>
+<text x="510" y="150" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="start" direction="rtl" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">وجّه ⁦Cline⁩ أو ⁦Aider⁩ إلى ⁦http://localhost:11434⁩ وجرّب تعديلًا واحدًا</text>
+<line x1="18" y1="162" x2="782" y2="162" stroke="#E8DEF8" stroke-width="1"/>
+<circle cx="764" cy="178.0" r="12" fill="#6750A4"/>
+<text x="764" y="182.0" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">3</text>
+<text x="740" y="182" font-size="12" font-weight="700" fill="#1C1B1F" text-anchor="start" direction="rtl" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">ملء ذاكرة الحزم</text>
+<text x="510" y="182" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="start" direction="rtl" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">ثبّت تبعيات المشروع والاختيارية مرة واحدة</text>
+<line x1="18" y1="194" x2="782" y2="194" stroke="#E8DEF8" stroke-width="1"/>
+<circle cx="764" cy="210.0" r="12" fill="#6750A4"/>
+<text x="764" y="214.0" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">4</text>
+<text x="740" y="214" font-size="12" font-weight="700" fill="#1C1B1F" text-anchor="start" direction="rtl" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">تنزيل التوثيق والشفرة</text>
+<text x="510" y="214" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="start" direction="rtl" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">توثيق ⁦DevDocs⁩ أو ⁦Zeal⁩ و⁦git clone --mirror⁩ و⁦docker pull⁩</text>
+<line x1="18" y1="226" x2="782" y2="226" stroke="#E8DEF8" stroke-width="1"/>
+<circle cx="764" cy="242.0" r="12" fill="#6750A4"/>
+<text x="764" y="246.0" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">5</text>
+<text x="740" y="246" font-size="12" font-weight="700" fill="#1C1B1F" text-anchor="start" direction="rtl" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">إيقاف الاتصالات الخلفية</text>
+<text x="510" y="246" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="start" direction="rtl" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">اضبط ⁦OLLAMA_NO_CLOUD=1⁩ وعطّل القياس والتحديث التلقائي</text>
+<line x1="18" y1="258" x2="782" y2="258" stroke="#E8DEF8" stroke-width="1"/>
+<circle cx="764" cy="274.0" r="12" fill="#6750A4"/>
+<text x="764" y="278.0" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">6</text>
+<text x="740" y="278" font-size="12" font-weight="700" fill="#1C1B1F" text-anchor="start" direction="rtl" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">اختبار ⁦30⁩ دقيقة دون اتصال</text>
+<text x="510" y="278" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="start" direction="rtl" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">أوقف ⁦Wi-Fi⁩ وبيانات الهاتف وأصلح الأعطال واشحن كل شيء</text>
+<line x1="18" y1="290" x2="782" y2="290" stroke="#E8DEF8" stroke-width="1"/>
+<text x="782" y="310" font-size="10" fill="#79747E" text-anchor="end" font-family="system-ui,-apple-system,'Segoe UI','Hiragino Sans','Noto Sans CJK JP',sans-serif">promptquorum.com</text>
+</svg>
