@@ -2688,6 +2688,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Können lokale LLMs gute japanische, chinesische oder koreanische Fiktion schreiben?',
             a: 'Die Sprachabdeckung unterscheidet sich je Modellkarte: Gemma 4 nennt Unterstützung für mehr als 35 Sprachen ab Werk (Vortraining auf mehr als 140), Qwen3.5 9B 201 Sprachen und Dialekte, und Mistral Small 3 führt Chinesisch, Japanisch und Koreanisch auf; Llama 3.3 listet acht Sprachen, darunter keine dieser drei. Modellkarten beschreiben die Abdeckung, nicht die Prosaqualität, und einen Kreativwert für nicht englische Prosa haben wir nicht gefunden. Testen Sie vor der Entscheidung eine Szene von 300 Wörtern in Ihrer Sprache.',
           },
+          {
+            q: 'Muss ich bei Amazon KDP angeben, dass ein lokales Modell mitgeschrieben hat?',
+            a: 'Ja, wenn die KI den Text selbst erzeugt hat. Die [KDP-Inhaltsrichtlinien](https://kdp.amazon.com/de_DE/help/topic/G200672390) verlangen die Angabe KI-generierter Texte, Bilder und Übersetzungen beim Veröffentlichen oder erneuten Veröffentlichen eines Buchs, auch wenn Sie den Entwurf danach umfangreich überarbeitet haben. Haben Sie den Text selbst geschrieben und die KI nur zum Brainstorming, Lektorieren oder zur Fehlerkontrolle genutzt, gilt er als KI-assistiert und muss nicht angegeben werden. Ob das Modell lokal oder in der Cloud läuft, ändert daran nichts (Stand der Prüfung: 2026-12-18).',
+          },
         ],
       },
       sources: {
@@ -2707,6 +2711,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Ollama-Dokumentation: FAQ](https://docs.ollama.com/faq) -- Flash Attention und Quantisierung des K/V-Caches',
           '[Ollama-Dokumentation: Modelfile](https://docs.ollama.com/modelfile) -- PARAMETER-Standardwerte, SYSTEM und `ollama create`',
           '[Hugging Face: Modellkarten Qwen3.5 9B](https://huggingface.co/Qwen/Qwen3.5-9B), [Mistral Small 3 24B](https://huggingface.co/mistralai/Mistral-Small-24B-Instruct-2501) und [Llama 3.3 70B](https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct) -- unterstützte Sprachen und Lizenzen',
+          '[Amazon KDP: Inhaltsrichtlinien](https://kdp.amazon.com/de_DE/help/topic/G200672390) -- Angabepflicht für KI-generierte Inhalte (geprüft am 2026-12-18)',
         ],
       },
       commonMistakes: {
@@ -3631,6 +3636,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Qwen3.5 9B:** モデルカードによると、対応は201の言語と方言に拡大されています。Qwen3.8-27Bのカードには言語数の記載がありません。',
           '**Mistral Small 3 24B:** モデルカードには、中国語、日本語、韓国語を含む数十の言語が挙げられています。',
           '**Llama 3.3 70B:** Metaは対応言語を8つ（英語、ドイツ語、フランス語、イタリア語、ポルトガル語、ヒンディー語、スペイン語、タイ語）と記載し、ファインチューニングと安全対策なしでの他言語での利用は勧めていません。日本語、中国語、韓国語、アラビア語はこの一覧に含まれません。',
+          '**日本語向けモデル Qwen3 Swallow（東京科学大学・産総研）:** Qwen3の日本語能力を強化したモデルで、8B・30B-A3B・32BがApache 2.0で公開されています。[開発チームの公表値](https://swallow-llm.github.io/qwen3-swallow.ja)では、日本語タスクの平均スコアは30B-A3Bが0.591、32Bが0.609です（2026年2月時点）。これは小説の文章力を測る指標ではありません。30B-A3Bは第三者が変換した[GGUF](https://huggingface.co/mmnga-o/Qwen3-Swallow-30B-A3B-RL-v0.2-gguf)のQ4_K_Mが約18.6 GBで、24 GB GPUに収まる大きさです（2026-12-18確認）。',
           '**試し方:** システムプロンプトと300語（英単語換算）ほどの場面の依頼を対象言語で書き、表現が自然か、希望した丁寧さや文体の水準になっているかを確認します。',
         ],
       },
@@ -3766,6 +3772,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'ローカルLLMで日本語・中国語・韓国語の小説は書けますか？',
             a: '対応言語の範囲はモデルカードごとに異なります。Gemma 4は35以上の言語にそのまま対応（事前学習は140以上）、Qwen3.5 9Bは201の言語と方言、Mistral Small 3は中国語・日本語・韓国語を記載しています。Llama 3.3は8言語を挙げていますが、この3言語は含まれません。モデルカードは対応範囲を示すもので文章の質ではなく、英語以外の散文について創作スコアも見つかっていません。決める前に、自分の言語で300語（英単語換算）ほどの場面を試してください。',
           },
+          {
+            q: 'ローカルLLMで書いた小説を「小説家になろう」やカクヨムに投稿できますか？',
+            a: 'ローカル実行でも投稿サイトのAIルールは適用されます。小説家になろうは[AI利用状況](https://syosetu.com/site/ai/)を「AI直接使用」「AI間接利用」「AI補助的利用」「AI不使用」の4区分で設定する必要があり、作者の加筆・修正がなく本文すべてがAI生成の作品は投稿禁止です。カクヨムは使用状況に応じた[タグ](https://kakuyomu.jp/info/entry/geneai_tag)（AI本文利用は本文の目安50%以上、AI本文一部利用は50%未満、AI補助利用）を推奨しています。コンテストは応募要項も確認してください（2026-12-18確認）。',
+          },
         ],
       },
       sources: {
@@ -3785,6 +3795,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Ollamaドキュメント: FAQ](https://docs.ollama.com/faq) -- Flash AttentionとK/Vキャッシュの量子化',
           '[Ollamaドキュメント: Modelfile](https://docs.ollama.com/modelfile) -- PARAMETERの既定値、SYSTEM、`ollama create`',
           '[Hugging Face: Qwen3.5 9B](https://huggingface.co/Qwen/Qwen3.5-9B)、[Mistral Small 3 24B](https://huggingface.co/mistralai/Mistral-Small-24B-Instruct-2501)、[Llama 3.3 70B](https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct)のモデルカード -- 対応言語とライセンス',
+          '[Swallow LLM: Qwen3 Swallow](https://swallow-llm.github.io/qwen3-swallow.ja) -- 日本語タスクの評価値とライセンス（2026-12-18確認）',
+          '[小説家になろう: AI利用状況に関して](https://syosetu.com/site/ai/) と [公式ブログのお知らせ](https://blog.syosetu.com/article/view/article_id/5164/) -- 区分と禁止事項（2026-12-18確認）',
+          '[カクヨム: 生成AI利用の推奨タグ](https://kakuyomu.jp/info/entry/geneai_tag) -- タグの目安（2026-12-18確認）',
         ],
       },
       commonMistakes: {
@@ -4709,6 +4722,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Qwen3.5 9B:** 모델 카드에 따르면 지원이 201개 언어와 방언으로 확대되었습니다. Qwen3.8-27B 카드에는 언어 수가 적혀 있지 않습니다.',
           '**Mistral Small 3 24B:** 모델 카드에는 중국어, 일본어, 한국어를 포함한 수십 개 언어가 나열되어 있습니다.',
           '**Llama 3.3 70B:** Meta는 지원 언어를 여덟 개(영어, 독일어, 프랑스어, 이탈리아어, 포르투갈어, 힌디어, 스페인어, 태국어)로 밝히고, 파인튜닝과 안전장치 없이 다른 언어에 쓰는 것은 권하지 않습니다. 일본어, 중국어, 한국어, 아랍어는 이 목록에 없습니다.',
+          '**한국어 모델 EXAONE 4.5 33B(LG AI연구원):** 언어 모델 파라미터는 31.7B이며, LG가 공개한 [공식 GGUF](https://huggingface.co/LGAI-EXAONE/EXAONE-4.5-33B-GGUF)의 Q4_K_M 파일은 약 20 GB이므로 24 GB GPU에서는 컨텍스트 여유가 크지 않습니다. 라이선스가 비상업용(EXAONE AI Model License 1.2 - NC)이며 모델뿐 아니라 출력물의 상업적 이용도 별도 계약 없이는 금지합니다. 유료 연재나 판매할 원고에는 사용하지 마십시오. 모델 카드는 한국어 입력에 온도 0.6을 권장합니다(2026-12-18 확인).',
+          '**한국어 모델 Kanana-2 30B-A3B Instruct(카카오):** [모델 카드](https://huggingface.co/kakaocorp/kanana-2-30b-a3b-instruct-2601)는 한국어를 포함한 6개 언어와 32K 컨텍스트를 밝힙니다. 라이선스는 Apache 2.0이 아닌 Kanana License이며, 카카오는 출력물에 대한 권리를 주장하지 않지만 모델 재판매 등에는 별도 허락이 필요합니다. 제3자가 변환한 GGUF의 Q4_K_M 파일은 약 18.6 GB이며, 사용하는 실행 환경에서 불러와지는지 먼저 확인하십시오(2026-12-18 확인).',
           '**시험 방법:** 시스템 프롬프트와 300단어 안팎의 장면 요청을 대상 언어로 작성하고, 표현이 자연스러운지와 원하는 존대나 문체 수준이 맞는지 확인하십시오.',
         ],
       },
@@ -4844,6 +4859,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: '로컬 LLM으로 일본어, 중국어, 한국어 소설을 잘 쓸 수 있나요?',
             a: '지원 언어 범위는 모델 카드마다 다릅니다. Gemma 4는 35개 이상의 언어를 바로 지원(사전 학습은 140개 이상), Qwen3.5 9B는 201개 언어와 방언, Mistral Small 3는 중국어·일본어·한국어를 명시합니다. Llama 3.3은 여덟 개 언어를 나열하지만 이 세 언어는 없습니다. 모델 카드는 지원 범위를 설명할 뿐 문장 품질을 설명하지는 않으며, 영어 이외 산문에 대한 창작 점수는 찾지 못했습니다. 결정하기 전에 본인의 언어로 300단어 안팎의 장면을 시험하십시오.',
           },
+          {
+            q: '소설 쓰기에 쓸 수 있는 한국어 로컬 LLM이 있나요?',
+            a: 'LG의 EXAONE 4.5 33B와 카카오의 Kanana-2 30B-A3B를 시험해 볼 수 있으며, 4비트 파일은 각각 약 20 GB와 18.6 GB입니다. EXAONE 4.5는 비상업용 라이선스라 출력물도 상업적으로 쓸 수 없고, Kanana-2는 자체 Kanana License 조건을 확인해야 합니다. 두 모델의 창작 글쓰기 점수는 이 페이지에서 사용하는 EQ-Bench 자료로 비교하지 못했으므로 본인의 장면으로 직접 시험하십시오.',
+          },
+          {
+            q: '로컬 AI로 쓴 웹소설을 공모전에 낼 수 있나요?',
+            a: '공모전마다 다르므로 요강을 먼저 확인하십시오. 예를 들어 [문피아 고객센터 FAQ](https://nhelp.munpia.com/faq?page=2)는 해당 공모전에서 웹소설 본문과 표지에 AI 생성물을 직접 사용하는 것을 허용하지 않으며, 위반하면 심사에서 제외되거나 당선 후에도 취소될 수 있다고 안내합니다(2026-12-18 확인). 로컬에서 생성해도 AI 생성물이라는 점은 같습니다. 일반 연재 규정은 플랫폼의 최신 공지를 확인하십시오.',
+          },
         ],
       },
       sources: {
@@ -4863,6 +4886,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Ollama 문서: FAQ](https://docs.ollama.com/faq) -- Flash Attention과 K/V 캐시 양자화',
           '[Ollama 문서: Modelfile](https://docs.ollama.com/modelfile) -- PARAMETER 기본값, SYSTEM, `ollama create`',
           '[Hugging Face: Qwen3.5 9B](https://huggingface.co/Qwen/Qwen3.5-9B), [Mistral Small 3 24B](https://huggingface.co/mistralai/Mistral-Small-24B-Instruct-2501), [Llama 3.3 70B](https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct) 모델 카드 -- 지원 언어와 라이선스',
+          '[Hugging Face: EXAONE 4.5 33B 라이선스](https://huggingface.co/LGAI-EXAONE/EXAONE-4.5-33B/blob/main/LICENSE) 및 [Kanana-2 30B-A3B 라이선스](https://huggingface.co/kakaocorp/kanana-2-30b-a3b-instruct-2601/blob/main/LICENSE) -- 상업적 이용 조건(2026-12-18 확인)',
+          '[문피아 고객센터 FAQ](https://nhelp.munpia.com/faq?page=2) -- 공모전의 AI 생성물 규정(2026-12-18 확인)',
         ],
       },
       commonMistakes: {
