@@ -109184,5 +109184,161 @@
       "period": "28 days to 2026-12-18 (en)"
     },
     "deployedAt": null
+  },
+  {
+    "id": "d03e3bba-f3ad-4564-a5c4-5ed4e7438966",
+    "slug": "/prompt-bites/best-pii-redaction-tool-local-llm",
+    "date": "2026-12-18T12:51:08.894Z",
+    "fields": [
+      {
+        "field": "en.title",
+        "old": "Best Local PII Redaction Tool or Library for LLMs?",
+        "new": "PII Redaction Library for LLMs"
+      },
+      {
+        "field": "en.seoTitle",
+        "old": "Local PII Redaction Library for LLMs | Prompt Bites",
+        "new": "LLM PII Redaction: Local Redaction Library Guide"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "Which local redaction library to use for PII in LLM inputs and outputs, how to detect PII in model output, and where a local LLM fits. No cloud needed.",
+        "new": "LLM PII redaction on your own hardware: which redaction library fits your data, when to use regex, NER or an LLM, and how to check model output."
+      },
+      {
+        "field": "de.title",
+        "old": "Bestes lokales PII-Schwärzungs-Tool oder -Bibliothek für LLMs?",
+        "new": "PII im LLM schwärzen"
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "Lokale PII-Schwärzungs-Bibliothek für LLMs | Prompt Bites",
+        "new": "PII-Schwärzung für LLMs: lokale Bibliotheken wählen"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Welche lokale Schwärzungs-Bibliothek für PII in LLM-Ein- und -Ausgaben, wie PII in Modellausgaben erkannt wird und wo ein lokales LLM passt. Ohne Cloud.",
+        "new": "PII-Schwärzung für LLMs auf eigener Hardware: welche Bibliothek zu Ihren Daten passt, wann Regex, NER oder LLM, und wie Sie Modellausgaben prüfen."
+      },
+      {
+        "field": "fr.title",
+        "old": "Meilleur outil ou bibliothèque locale d'anonymisation des PII pour les LLM ?",
+        "new": "Masquer les PII en LLM"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Bibliothèque locale d'anonymisation PII | Prompt Bites",
+        "new": "Anonymisation PII pour LLM : bibliothèques locales"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Quelle bibliothèque locale d'anonymisation pour les PII dans les entrées et sorties LLM, comment détecter les PII dans la sortie d'un modèle, et où placer un LLM local. Sans cloud.",
+        "new": "Anonymisation des PII pour LLM sur votre matériel : quelle bibliothèque choisir, quand utiliser regex, NER ou un LLM, et comment vérifier la sortie."
+      },
+      {
+        "field": "ja.title",
+        "old": "LLM向けのローカルPIIマスキングツール／ライブラリのおすすめは？",
+        "new": "LLMのPIIマスキングツール"
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "LLM向けローカルPIIマスキングライブラリ | Prompt Bites",
+        "new": "LLMのPIIマスキング｜ローカルのライブラリ選び"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "LLMの入出力のPIIに使うローカルのマスキングライブラリの選び方、モデル出力でPIIを検出する方法、ローカルLLMの位置づけを解説。クラウド不要。",
+        "new": "自分のマシンで行うLLMのPIIマスキング。データに合うライブラリの選び方、正規表現・NER・LLMの使い分け、モデル出力を確認する方法を解説します。"
+      },
+      {
+        "field": "zh.title",
+        "old": "适用于LLM的最佳本地PII脱敏工具或库是什么？",
+        "new": "LLM的PII脱敏库与工具"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "适用于LLM的本地PII脱敏库 | Prompt Bites",
+        "new": "LLM PII脱敏指南：本地开源脱敏库与工具怎么选"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "LLM输入输出中的PII应选哪个本地脱敏库、如何检测模型输出中的PII，以及本地LLM的定位。无需云端。",
+        "new": "在自有硬件上做LLM PII脱敏：哪种脱敏库适合你的数据，何时用正则、NER或LLM，以及如何检查模型输出中的个人信息。附部分开源工具的许可与语言范围。"
+      },
+      {
+        "field": "es.title",
+        "old": "¿Mejor herramienta o biblioteca local de redacción de PII para LLM?",
+        "new": "Redactar PII en LLM"
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "Biblioteca local de redacción de PII para LLM | Prompt Bites",
+        "new": "Redacción de PII para LLM: guía de bibliotecas locales"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Qué biblioteca local de redacción usar para PII en entradas y salidas de LLM, cómo detectar PII en la salida del modelo y dónde encaja un LLM local. Sin nube.",
+        "new": "Redacción de PII para LLM en tu propio equipo: qué biblioteca de redacción elegir, cuándo usar regex, NER o un LLM y cómo revisar la salida del modelo."
+      },
+      {
+        "field": "pt.title",
+        "old": "Melhor ferramenta ou biblioteca local de redação de PII para LLMs?",
+        "new": "Redigir PII em LLMs"
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "Biblioteca local de redação de PII para LLMs | Prompt Bites",
+        "new": "Redação de PII para LLMs: guia de bibliotecas locais"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Qual biblioteca local de redação usar para PII em entradas e saídas de LLMs, como detectar PII na saída do modelo e onde um LLM local se encaixa. Sem nuvem.",
+        "new": "Redação de PII para LLMs no seu próprio hardware: qual biblioteca de redação escolher, quando usar regex, NER ou LLM e como verificar a saída do modelo."
+      },
+      {
+        "field": "ar.title",
+        "old": "ما أفضل أداة أو مكتبة محلية لحجب بيانات PII في نماذج LLM؟",
+        "new": "حجب PII لنماذج LLM"
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "مكتبة محلية لحجب PII لنماذج LLM | Prompt Bites",
+        "new": "حجب PII لنماذج LLM: دليل المكتبات المحلية"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "أي مكتبة حجب محلية تستخدم لبيانات PII في مدخلات ومخرجات LLM، وكيف تكتشف PII في مخرجات النموذج، وأين يناسب LLM المحلي. دون سحابة.",
+        "new": "حجب بيانات PII لنماذج LLM على جهازك: أي مكتبة حجب تناسب بياناتك، ومتى تستخدم التعبيرات النمطية أو NER أو LLM، وكيف تفحص مخرجات النموذج."
+      },
+      {
+        "field": "ko.title",
+        "old": "LLM용 최고의 로컬 PII 마스킹 도구 또는 라이브러리는?",
+        "new": "LLM용 PII 마스킹 라이브러리"
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "LLM용 로컬 PII 마스킹 라이브러리 | Prompt Bites",
+        "new": "LLM PII 마스킹: 로컬 라이브러리 선택 가이드"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "LLM 입출력의 PII에 쓸 로컬 마스킹 라이브러리 선택법, 모델 출력에서 PII를 탐지하는 방법, 로컬 LLM의 위치를 설명합니다. 클라우드 불필요.",
+        "new": "내 하드웨어에서 하는 LLM PII 마스킹: 데이터에 맞는 마스킹 라이브러리, 정규식·NER·LLM을 쓸 때, 모델 출력을 점검하는 방법을 설명합니다."
+      }
+    ],
+    "reason": "Full refresh: verified tool facts, shorter titles, 9 locales, inbound links",
+    "queries": [
+      "redaction library",
+      "llm pii redaction",
+      "pii redaction llm"
+    ],
+    "baseline": {
+      "position": 24.4,
+      "impressions": 444,
+      "clicks": 6,
+      "ctr": 0.013513513513513514,
+      "period": "28 days to 2026-12-18 (en)"
+    },
+    "deployedAt": null
   }
 ]
