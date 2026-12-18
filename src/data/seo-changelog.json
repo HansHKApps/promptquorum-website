@@ -108103,5 +108103,137 @@
       "period": "90 days to 2026-12-18 (de)"
     },
     "deployedAt": null
+  },
+  {
+    "id": "31f14b05-1142-4204-9585-face8e3da926",
+    "slug": "/power-local-llm/home-generative-agent-review",
+    "date": "2026-12-18T10:16:44.257Z",
+    "fields": [
+      {
+        "field": "en.metaDescription",
+        "old": "Home Generative Agent review: free MIT-licensed LangGraph agent for Home Assistant with Ollama or cloud models. Setup, privacy and what is untested.",
+        "new": "Home Generative Agent review: free MIT agent for Home Assistant with local AI via Ollama or cloud models. Version 3.46.2, setup, privacy, GPU needs."
+      },
+      {
+        "field": "de.title",
+        "old": "Home Generative Agent im Test: KI-Agent für Home Assistant",
+        "new": "Home Generative Agent: KI-Agent für Home Assistant"
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "Home Generative Agent im Test: KI-Agent für Home Assistant",
+        "new": "Home Generative Agent: KI-Agent für Home Assistant"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Home Generative Agent im Test: kostenloser LangGraph-Agent (MIT) für Home Assistant, mit Ollama oder Cloud-Modellen. Einrichtung, Datenschutz, Offenes.",
+        "new": "Home Generative Agent: kostenloser KI-Agent (MIT) für Home Assistant, lokale KI mit Ollama oder Cloud. Version 3.46.2, Einrichtung, GPU, Datenschutz."
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Reseña de Home Generative Agent: agente LangGraph gratuito (MIT) para Home Assistant con Ollama o la nube. Instalación, privacidad y lo no probado.",
+        "new": "Reseña de Home Generative Agent: agente gratis (MIT) para Home Assistant con IA local en Ollama o la nube. Versión 3.46.2, instalación, GPU y privacidad."
+      },
+      {
+        "field": "fr.title",
+        "old": "Test de Home Generative Agent : agent IA pour Home Assistant",
+        "new": "Avis Home Generative Agent : agent IA pour Home Assistant"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Home Generative Agent : test de l’agent IA pour HA",
+        "new": "Home Generative Agent : avis sur l’agent IA pour HA"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Test de Home Generative Agent : agent LangGraph gratuit (MIT) pour Home Assistant, avec Ollama ou cloud. Installation, vie privée, points non testés.",
+        "new": "Avis Home Generative Agent : agent gratuit (MIT) pour Home Assistant, IA locale via Ollama ou cloud. Version 3.46.2, installation, GPU, vie privée."
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "Home Generative Agentレビュー：HA用AIエージェント",
+        "new": "Home Generative Agentレビュー"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "Home Generative Agentレビュー：Home Assistant向けの無料MIT LangGraphエージェント。OllamaやクラウドLLMに対応。導入手順、プライバシー、未検証の点。",
+        "new": "Home Generative Agentレビュー：Home Assistant向け無料MITエージェント。OllamaのローカルAIかクラウド対応。バージョン3.46.2、必要GPU、プライバシー。"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Análise do Home Generative Agent: agente LangGraph gratuito (MIT) para o Home Assistant, com Ollama ou nuvem. Instalação, privacidade e o não testado.",
+        "new": "Análise do Home Generative Agent: agente grátis (MIT) para Home Assistant com IA local no Ollama ou nuvem. Versão 3.46.2, instalação, GPU e privacidade."
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "مراجعة Home Generative Agent: وكيل LangGraph مجاني بترخيص MIT لـ Home Assistant مع Ollama أو نماذج سحابية. التثبيت والخصوصية وما لم يُختبر في المصادر.",
+        "new": "مراجعة Home Generative Agent: وكيل مجاني بترخيص MIT لـ Home Assistant مع ذكاء اصطناعي محلي عبر Ollama أو السحابة. الإصدار 3.46.2 وGPU والخصوصية."
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "Home Generative Agent 评测：HA 的 AI 智能体",
+        "new": "Home Generative Agent 评测"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "Home Generative Agent 评测：面向 Home Assistant 的免费 MIT 许可 LangGraph 智能体，支持 Ollama 或云端模型。安装步骤、隐私与未经测试的部分。",
+        "new": "Home Generative Agent 评测：面向 Home Assistant 的免费 MIT 智能体，支持 Ollama 本地 AI 或云端模型。版本 3.46.2、安装、显存需求与隐私。"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "Home Generative Agent 리뷰: Home Assistant용 무료 MIT 라이선스 LangGraph 에이전트. Ollama와 클라우드 모델 지원. 설치, 개인정보, 미검증 사항.",
+        "new": "Home Generative Agent 리뷰: Home Assistant용 무료 MIT 에이전트, Ollama 로컬 AI 또는 클라우드. 버전 3.46.2, 설치, GPU 요구량, 개인정보."
+      }
+    ],
+    "reason": "Full refresh: v3.46.2 facts, GPU memory need, review fixes (backfilled)",
+    "queries": [
+      "home generative agent",
+      "home assistant ki agent",
+      "agent ia home assistant"
+    ],
+    "baseline": {
+      "position": 10.8,
+      "impressions": 449,
+      "clicks": 5,
+      "ctr": 0.011135857461024499,
+      "period": "28 days to 2026-12-18 (en)"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "9306a3f2-06c1-4fac-8118-df083a693b44",
+    "slug": "/power-local-llm/llama-cpp-explained",
+    "date": "2026-12-18T10:16:44.429Z",
+    "fields": [
+      {
+        "field": "ja.title",
+        "old": "llama.cpp とは？導入手順と最初のコマンド",
+        "new": "llama.cpp とは？使い方と導入手順・最初のコマンド"
+      },
+      {
+        "field": "zh.title",
+        "old": "llama.cpp是什么？安装方法与第一条运行命令",
+        "new": "llama.cpp是什么？下载安装方法与第一条运行命令"
+      },
+      {
+        "field": "ko.title",
+        "old": "llama.cpp란? 설치 방법과 첫 실행 명령어 정리",
+        "new": "llama.cpp란? 사용법과 설치 방법, 첫 실행 명령어"
+      }
+    ],
+    "reason": "Full refresh: ja/zh/ko page titles (backfilled)",
+    "queries": [
+      "llama.cpp 使い方",
+      "llama.cpp是什么",
+      "llama.cpp 사용법"
+    ],
+    "baseline": {
+      "position": 6,
+      "impressions": 4504,
+      "clicks": 72,
+      "ctr": 0.015985790408525755,
+      "period": "ja+zh+ko 28d 2026-11-21 to 2026-12-18"
+    },
+    "deployedAt": null
   }
 ]
