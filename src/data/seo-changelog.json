@@ -108654,5 +108654,161 @@
       "period": "21 Nov to 18 Dec 2026 (en)"
     },
     "deployedAt": null
+  },
+  {
+    "id": "fcb1afe8-d585-4624-9cb7-5204aaf07dc3",
+    "slug": "/smart-home/matter-solar-inverter-heat-pump-integration",
+    "date": "2026-12-18T11:23:52.520Z",
+    "fields": [
+      {
+        "field": "en.title",
+        "old": "Matter for Solar Inverters and Heat Pumps: What\\'s Coming (2026)",
+        "new": "Matter Solar and Heat Pump Support: Still Early (2026)"
+      },
+      {
+        "field": "en.seoTitle",
+        "old": "Matter for Solar Inverters + Heat Pumps: Not Yet (2026)",
+        "new": "Matter Solar + Heat Pumps: Still Early Days (2026)"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "Matter defines device types for solar inverters and heat pumps (Matter 1.4+), but no shipping certified products exist yet — what\\'s coming, not what works today.",
+        "new": "Matter solar and heat pump device types exist since 1.4, yet certified hardware is scarce and app support uneven. See what to check before you buy."
+      },
+      {
+        "field": "de.title",
+        "old": "Matter für Solarwechselrichter und Wärmepumpen: Was kommt (2026)",
+        "new": "Matter Solar und Wärmepumpe: noch am Anfang (2026)"
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "Matter für Wechselrichter + Wärmepumpen: Noch nicht (2026)",
+        "new": "Matter für Solar und Wärmepumpen: Noch früh (2026)"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Matter definiert Gerätetypen für Solarwechselrichter und Wärmepumpen (Matter 1.4+), aber es gibt noch keine ausgelieferten zertifizierten Produkte — was kommt, nicht was heute funktioniert.",
+        "new": "Matter-Gerätetypen für Solar und Wärmepumpen gibt es seit 1.4, doch zertifizierte Hardware ist selten, der App-Support lückenhaft. Was zu prüfen ist."
+      },
+      {
+        "field": "fr.title",
+        "old": "Matter pour onduleurs solaires et pompes à chaleur : ce qui arrive (2026)",
+        "new": "Matter solaire et pompe à chaleur : encore tôt (2026)"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Matter pour onduleurs + pompes à chaleur : pas encore (2026)",
+        "new": "Matter solaire et pompe à chaleur : encore tôt (2026)"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Matter définit des types d\\'appareils pour onduleurs solaires et pompes à chaleur (Matter 1.4+), mais aucun produit certifié commercialisé n\\'existe encore à ce jour — ce qui arrive, pas ce qui fonctionne aujourd\\'hui.",
+        "new": "Matter solaire et pompe à chaleur (Matter Solar) : types prévus depuis la version 1.4, mais matériel certifié encore rare. À vérifier avant d\\'acheter."
+      },
+      {
+        "field": "ja.title",
+        "old": "太陽光インバーターとヒートポンプ向けMatter：今後の展望（2026年）",
+        "new": "Matterの太陽光・ヒートポンプ対応はまだ初期（2026年）"
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "太陽光インバーター＋ヒートポンプのMatter：まだ先（2026年）",
+        "new": "Matter対応の太陽光・ヒートポンプはまだ初期（2026年）"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "Matterは太陽光インバーターとヒートポンプ向けにデバイスタイプを定義済み（Matter 1.4以降）ですが、現時点で出荷済みの認証製品はまだ存在しません — 今日動くものではなく、今後の展望です。",
+        "new": "Matterの太陽光・ヒートポンプ対応は1.4で仕様化されましたが、認証済み製品はまだ少なく、アプリ対応も不揃いです。購入前に確認すべき点を整理します。"
+      },
+      {
+        "field": "zh.title",
+        "old": "太阳能逆变器与热泵的Matter支持：即将到来（2026年）",
+        "new": "Matter 太阳能与热泵支持：仍处早期阶段（2026年）"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "太阳能逆变器＋热泵的Matter：尚未到来（2026年）",
+        "new": "Matter 太阳能和热泵设备支持：目前仍在早期（2026年）"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "Matter已为太阳能逆变器和热泵定义设备类型（Matter 1.4及以上），但截至目前尚无已上市的认证产品——这是即将到来的内容，而非今天就能用的功能。",
+        "new": "Matter太阳能与热泵设备类型自1.4版起已写入规范，但认证硬件仍然很少，各应用支持也不一致。了解购买前应核对的认证编号、设备类型和应用支持。"
+      },
+      {
+        "field": "es.title",
+        "old": "Matter para inversores solares y bombas de calor: lo que viene (2026)",
+        "new": "Matter para solar y bombas de calor: aún es pronto (2026)"
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "Matter para inversores + bombas de calor: aún no (2026)",
+        "new": "Matter solar y bombas de calor: todavía incipiente (2026)"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Matter define tipos de dispositivo para inversores solares y bombas de calor (Matter 1.4+), pero no existen productos certificados comercializados hasta la fecha — lo que viene, no lo que funciona hoy.",
+        "new": "Matter tiene tipos para solar y bombas de calor desde la 1.4, pero el hardware certificado escasea y el soporte es desigual. Qué mirar antes de comprar."
+      },
+      {
+        "field": "pt.title",
+        "old": "Matter para inversores solares e bombas de calor: o que está por vir (2026)",
+        "new": "Matter para solar e bomba de calor: ainda é cedo (2026)"
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "Matter para inversores + bombas de calor: ainda não (2026)",
+        "new": "Matter solar e bombas de calor: ainda no começo (2026)"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "O Matter define tipos de dispositivo para inversores solares e bombas de calor (Matter 1.4+), mas não há produtos certificados à venda até o momento — o que está por vir, não o que funciona hoje.",
+        "new": "O Matter tem tipos para solar e bomba de calor desde a 1.4, mas o hardware certificado é raro e o suporte é desigual. Veja o que checar antes de comprar."
+      },
+      {
+        "field": "ar.title",
+        "old": "معيار Matter للعاكسات الشمسية ومضخات الحرارة: ما القادم (⁨2026⁩)",
+        "new": "دعم Matter للطاقة الشمسية ومضخات الحرارة لا يزال مبكرا (⁨2026⁩)"
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "Matter للعاكسات + مضخات الحرارة: ليس بعد (⁨2026⁩)",
+        "new": "دعم Matter للطاقة الشمسية ومضخات الحرارة مبكر (⁨2026⁩)"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "يحدد Matter أنواع أجهزة للعاكسات الشمسية ومضخات الحرارة (Matter 1.4 وما بعدها)، لكن لا توجد منتجات معتمدة مطروحة بعد حتى الآن — ما هو قادم، وليس ما يعمل اليوم.",
+        "new": "أنواع أجهزة Matter للطاقة الشمسية ومضخات الحرارة موجودة منذ الإصدار 1.4، لكن العتاد المعتمد نادر والدعم متفاوت. إليك ما يجب فحصه قبل الشراء."
+      },
+      {
+        "field": "ko.title",
+        "old": "태양광 인버터와 히트펌프를 위한 Matter: 다가오는 것 (2026년)",
+        "new": "Matter 태양광·히트펌프 지원: 아직 초기 단계 (2026년)"
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "태양광 인버터 + 히트펌프용 Matter: 아직 아님 (2026년)",
+        "new": "Matter 태양광과 히트펌프 지원은 아직 시작 단계 (2026년)"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "Matter는 태양광 인버터와 히트펌프용 기기 유형을 정의했지만(Matter 1.4 이상), 현재 기준 출시된 인증 제품은 아직 없습니다 — 다가오는 것이지, 오늘 작동하는 것이 아닙니다.",
+        "new": "Matter 태양광·히트펌프 기기 유형은 1.4부터 사양에 있지만 인증 하드웨어는 아직 드물고 앱 지원도 제각각입니다. 구매 전에 확인할 항목을 정리했습니다."
+      }
+    ],
+    "reason": "Full refresh: corrected CSA claim, certification record, new titles",
+    "queries": [
+      "matter solar",
+      "matter energy management",
+      "matter solaire"
+    ],
+    "baseline": {
+      "position": 8.45,
+      "impressions": 254,
+      "clicks": 2,
+      "ctr": 0.007874015748031496,
+      "period": "21 Nov to 18 Dec 2026 (en)"
+    },
+    "deployedAt": null
   }
 ]
