@@ -59,7 +59,7 @@ export const app: ToolRecord = {
     version: '1.2',
     versionSourceUrl: 'https://apps.apple.com/us/app/phantasm/id6785720059',
   },
-  verdict: 'Best for iPhone owners who already run Ollama, vLLM or llama.cpp at home and want a free, account-free native chat client, if they accept that it is a young project with no licence file and that it runs no model on the phone.',
+  verdict: 'Best for iPhone owners who already run Ollama, vLLM or llama.cpp at home and want a free, account-free native chat client, if they accept that it has had no update since 16 August 2026, has no licence file and runs no model on the phone.',
   lastVerifiedDate: '2026-12-18',
   lastUpstreamUpdate: '2026-08-16', // newer of App Store v1.2 (2026-07-25) and the last GitHub commit (2026-08-16T17:23Z, "Bump version to 1.3 (4)"), read 2026-11-13, unchanged 2026-12-18
   lastUpstreamUpdateSource: 'https://github.com/benthecarman/phantasm/commits',
