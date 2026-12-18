@@ -19,6 +19,7 @@
 - Installs into a folder you choose
 - Set to 1 to uninstall Ollama
 - PowerShell example: `$env:OLLAMA_VERSION="0.5.7"; irm https://ollama.com/install.ps1 | iex`. On macOS and Linux, put `OLLAMA_VERSION` in front of `sh`: `curl -fsSL https://ollama.com/install.sh | OLLAMA_VERSION=0.5.7 sh`. Source: the headers of the two scripts and the [Ollama Linux docs](https://doc
+- Installing Ollama takes only a few minutes, but running your first model well can take 20–40 minutes if you hit GPU detection issues, driver mismatches, or RAM constraints.
 - How Do You Start Ollama at Login with Homebrew?
 - Homebrew has two Ollama packages. `brew install ollama` installs the command-line formula and `brew install --cask ollama-app` installs the desktop app, which needs macOS 14 or newer and updates itself ([formula page](https://formulae.brew.sh/formula/ollama), [cask page](https://formulae.brew.sh/cas
 - With the formula, `brew services start ollama` starts the server now and at every login, and `brew services stop ollama` stops it. To run the server once without registering it, run `ollama serve` in a terminal and stop it with Ctrl+C.
@@ -28,12 +29,13 @@
 - Install manually when you cannot pipe a script into `sh`, for example on a locked-down server. Download the archive for your CPU and extract it into /usr. The archive is compressed with zstd, so the `zstd` tool must be installed; use `ollama-linux-arm64.tar.zst` on ARM64.
 - AMD GPUs need a second archive, `ollama-linux-amd64-rocm.tar.zst`, extracted the same way, plus the ROCm v7 driver stack. To start Ollama at boot, create an `ollama` user and a systemd unit as shown in the [Linux docs](https://docs.ollama.com/linux).
 - To update, run the install script again. To pin a version, set `OLLAMA_VERSION` in front of `sh`. To set environment variables for the service, run `sudo systemctl edit ollama` and add `Environment="NAME=value"` lines under `[Service]`.
-- # x86-64 (use ollama-linux-arm64.tar.zst on ARM64)\ncurl -fsSL https://ollama.com/download/ollama-linux-amd64.tar.zst \\\n    | sudo tar x -C /usr\n\n# AMD GPUs only: add the ROCm package\ncurl -fsSL https://ollama.com/download/ollama-linux-amd64-rocm.tar.zst \\\n    | sudo tar x -C /usr\n\n# Start 
+- # x86-64 (use ollama-linux-arm64.tar.zst on ARM64)\ncurl -fsSL https://ollama.com/download/ollama-linux-amd64.tar.zst \\\n    | sudo tar --zstd -x -C /usr\n\n# AMD GPUs only: add the ROCm package\ncurl -fsSL https://ollama.com/download/ollama-linux-amd64-rocm.tar.zst \\\n    | sudo tar --zstd -x -C 
 - When you upgrade a manual install, remove the old libraries first with `sudo rm -rf /usr/lib/ollama`, as the Linux docs advise.
 - What Happens the First Time You Start Ollama?
 - Start the app, or type `ollama` in a terminal. According to the [Ollama quickstart](https://docs.ollama.com/quickstart), a short setup flow follows: you can sign in to use Ollama\'s cloud models, or choose a local model. Cloud models run on Ollama\'s servers and can have usage limits or paid plans, 
 - For a first run, these models cover different hardware profiles:
 - Model used in Ollama\'s quickstart
+- # Check Ollama is running\ncurl http://localhost:11434\n# Expected: "Ollama is running"\n\n# List downloaded models\nollama list\n\n# Send a prompt via API (native REST API)\ncurl http://localhost:11434/api/generate -d \'{\n  "model": "llama3.2",\n  "prompt": "What is 2+2?",\n  "stream": false\n}\'
 - Show the installed Ollama version
 - Unload a running model from memory now
 - Where Does Ollama Keep Its Files?
@@ -45,7 +47,7 @@
 - How Do You Uninstall Ollama?
 - **macOS:** delete /Applications/Ollama.app, /usr/local/bin/ollama and ~/.ollama; the last folder holds your models, so delete it only if you want them gone.
 - **Windows:** remove Ollama like any other app, through the Add or remove programs page of Windows Settings. The uninstaller keeps models stored in a custom `OLLAMA_MODELS` folder.
-- **Linux:** run `sudo systemctl stop ollama` and `sudo systemctl disable ollama`, delete /etc/systemd/system/ollama.service, the `ollama` binary and its libraries, then remove the `ollama` user and group and /usr/share/ollama. The [Linux docs](https://docs.ollama.com/linux) list each command.
+- **Linux:** run `sudo systemctl stop ollama` and `sudo systemctl disable ollama`, delete /etc/systemd/system/ollama.service, the `ollama` binary and its libraries, then remove the `ollama` user and group and /usr/share/ollama (that folder holds your downloaded models). The [Linux docs](https://docs.o
 - Table of five common Ollama installation errors and the fix command for each
 - Models are stored at ~/.ollama/models on macOS and at /usr/share/ollama/.ollama/models on Linux when the install script set Ollama up as a service. On Windows, the default path is C:\\Users\\<username>\\.ollama\\models. You can change the storage location by setting the OLLAMA_MODELS environment var
 - Run: ollama pull modelname. For example: ollama pull mistral or ollama pull qwen2.5:7b. Models are stored in the folder described under "Where are Ollama model files stored?". List downloaded models with ollama list.
@@ -77,6 +79,7 @@
 - Dónde guarda Ollama sus archivos
 - #files-logs-and-uninstall
 - Ollama se instala normalmente en menos de 2 minutos en macOS, Windows y Linux mediante un instalador descargable o un único comando curl, y después un comando `ollama run <modelo>` descarga y ejecuta modelos de su biblioteca que quepan en tu hardware, sin necesidad de entorno Python ni GPU.
+- Ollama expone una API REST de estilo OpenAI en `http://localhost:11434/v1` -- muchas apps con el SDK de OpenAI pueden usarla con pocos cambios; la compatibilidad completa no está garantizada.
 - what-the-install-commands-do
 - ¿Qué hacen los comandos de instalación de una línea?
 - Cada comando de una línea descarga un script de instalación desde ollama.com y lo ejecuta con los privilegios de tu cuenta de usuario: `irm https://ollama.com/install.ps1 | iex` en Windows PowerShell y `curl -fsSL https://ollama.com/install.sh | sh` en macOS y Linux. La [página oficial de descarga](
@@ -88,6 +91,7 @@
 - Instala en la carpeta que elijas
 - Con valor 1, desinstala Ollama
 - Ejemplo en PowerShell: `$env:OLLAMA_VERSION="0.5.7"; irm https://ollama.com/install.ps1 | iex`. En macOS y Linux, escribe `OLLAMA_VERSION` delante de `sh`: `curl -fsSL https://ollama.com/install.sh | OLLAMA_VERSION=0.5.7 sh`. Fuente: las cabeceras de ambos scripts y la [documentación de Ollama para 
+- Instalar Ollama tarda solo unos minutos, pero ejecutar correctamente tu primer modelo puede llevar 20-40 minutos si encuentras problemas de detección de GPU, incompatibilidades de controladores o limitaciones de RAM.
 - ¿Cómo se inicia Ollama al iniciar sesión con Homebrew?
 - Homebrew tiene dos paquetes de Ollama. `brew install ollama` instala la fórmula de línea de comandos y `brew install --cask ollama-app` instala la aplicación de escritorio, que requiere macOS 14 o posterior y se actualiza sola ([página de la fórmula](https://formulae.brew.sh/formula/ollama), [página
 - Con la fórmula, `brew services start ollama` inicia el servidor ahora y en cada inicio de sesión, y `brew services stop ollama` lo detiene. Para ejecutar el servidor una sola vez sin registrarlo, ejecuta `ollama serve` en un terminal y deténlo con Ctrl+C.
@@ -97,13 +101,14 @@
 - Instala manualmente cuando no puedas canalizar un script a `sh`, por ejemplo en un servidor restringido. Descarga el archivo para tu CPU y extráelo en /usr. El archivo está comprimido con zstd, así que la herramienta `zstd` debe estar instalada; en ARM64 usa `ollama-linux-arm64.tar.zst`.
 - Las GPU AMD necesitan un segundo archivo, `ollama-linux-amd64-rocm.tar.zst`, extraído igual, además de los controladores ROCm v7. Para iniciar Ollama en el arranque, crea un usuario `ollama` y una unidad systemd como se muestra en la [documentación de Linux](https://docs.ollama.com/linux).
 - Para actualizar, vuelve a ejecutar el script de instalación. Para fijar una versión, define `OLLAMA_VERSION` delante de `sh`. Para definir variables de entorno del servicio, ejecuta `sudo systemctl edit ollama` y añade líneas `Environment="NOMBRE=valor"` bajo `[Service]`.
-- # x86-64 (usa ollama-linux-arm64.tar.zst en ARM64)\ncurl -fsSL https://ollama.com/download/ollama-linux-amd64.tar.zst \\\n    | sudo tar x -C /usr\n\n# Solo GPU AMD: añade el paquete ROCm\ncurl -fsSL https://ollama.com/download/ollama-linux-amd64-rocm.tar.zst \\\n    | sudo tar x -C /usr\n\n# Inicia
+- # x86-64 (usa ollama-linux-arm64.tar.zst en ARM64)\ncurl -fsSL https://ollama.com/download/ollama-linux-amd64.tar.zst \\\n    | sudo tar --zstd -x -C /usr\n\n# Solo GPU AMD: añade el paquete ROCm\ncurl -fsSL https://ollama.com/download/ollama-linux-amd64-rocm.tar.zst \\\n    | sudo tar --zstd -x -C 
 - Al actualizar una instalación manual, elimina primero las bibliotecas antiguas con `sudo rm -rf /usr/lib/ollama`, como indica la documentación de Linux.
 - ¿Qué ocurre la primera vez que inicias Ollama?
 - Abre la app o escribe `ollama` en un terminal. Según el [inicio rápido de Ollama](https://docs.ollama.com/quickstart), aparece un breve asistente: puedes iniciar sesión para usar los modelos en la nube de Ollama o elegir un modelo local. Los modelos en la nube se ejecutan en los servidores de Ollama
 - Para una primera ejecución, estos modelos cubren diferentes perfiles de hardware:
 - 8 GB (VRAM o memoria unificada)
 - Modelo del inicio rápido de Ollama
+- # Check Ollama is running\ncurl http://localhost:11434\n# Expected: "Ollama is running"\n\n# List downloaded models\nollama list\n\n# Send a prompt via API (native REST API)\ncurl http://localhost:11434/api/generate -d \'{\n  "model": "llama3.2",\n  "prompt": "What is 2+2?",\n  "stream": false\n}\'
 - Muestra la versión de Ollama instalada
 - Descarga ahora de la memoria un modelo en ejecución
 - ¿Dónde guarda Ollama sus archivos?
@@ -115,7 +120,7 @@
 - ¿Cómo se desinstala Ollama?
 - **macOS:** elimina /Applications/Ollama.app, /usr/local/bin/ollama y ~/.ollama; esta última carpeta contiene tus modelos, así que bórrala solo si quieres eliminarlos.
 - **Windows:** desinstala Ollama en Agregar o quitar programas, dentro de la Configuración de Windows. El desinstalador conserva los modelos guardados en una carpeta `OLLAMA_MODELS` personalizada.
-- **Linux:** ejecuta `sudo systemctl stop ollama` y `sudo systemctl disable ollama`, elimina /etc/systemd/system/ollama.service, el binario `ollama` y sus bibliotecas, y luego borra el usuario y el grupo `ollama` y /usr/share/ollama. La [documentación de Linux](https://docs.ollama.com/linux) lista cad
+- **Linux:** ejecuta `sudo systemctl stop ollama` y `sudo systemctl disable ollama`, elimina /etc/systemd/system/ollama.service, el binario `ollama` y sus bibliotecas, y luego borra el usuario y el grupo `ollama` y /usr/share/ollama (esa carpeta contiene tus modelos descargados). La [documentación de 
 - Tabla de cinco errores comunes al instalar Ollama y el comando que corrige cada uno
 - Los modelos se almacenan en ~/.ollama/models en macOS y en /usr/share/ollama/.ollama/models en Linux cuando el script de instalación configuró Ollama como servicio. En Windows, la ruta predeterminada es C:\\Users\\<username>\\.ollama\\models. Puedes cambiar la ubicación de almacenamiento configurand
 - Ejecuta: ollama pull nombremodelo. Por ejemplo: ollama pull mistral o ollama pull qwen2.5:7b. Los modelos se almacenan en la carpeta descrita en «¿Dónde se almacenan los archivos de modelo de Ollama?». Lista los modelos descargados con ollama list.
@@ -146,15 +151,17 @@
 - التثبيت اليدوي على ⁨Linux⁩
 - #files-logs-and-uninstall
 - يتم تثبيت Ollama عادةً في أقل من دقيقتين على macOS وWindows وLinux عبر برنامج تثبيت قابل للتنزيل أو أمر curl واحد، ثم يقوم أمر `ollama run <model>` بتنزيل وتشغيل النماذج التي تناسب جهازك من مكتبته دون الحاجة إلى بيئة Python أو GPU.
+- يكشف Ollama واجهة REST API متوافقة مع OpenAI على `http://localhost:11434/v1` -- ويمكن لكثير من التطبيقات التي تستخدم SDK الخاص بـ OpenAI استخدامها بتغييرات قليلة، دون ضمان توافق كامل.
 - what-the-install-commands-do
 - ماذا تفعل أوامر التثبيت ذات السطر الواحد؟
 - ينزّل كل أمر من أوامر السطر الواحد سكربت تثبيت من ollama.com ويشغّله بصلاحيات حساب المستخدم لديك: `irm https://ollama.com/install.ps1 | iex` في ⁨Windows⁩ ⁨PowerShell⁩، و`curl -fsSL https://ollama.com/install.sh | sh` في ⁨macOS⁩ و⁨Linux⁩. تعرض [صفحة التنزيل الرسمية](https://ollama.com/download) الأمر
 - لقراءة السكربت قبل تشغيله، افتح [install.ps1](https://ollama.com/install.ps1) أو [install.sh](https://ollama.com/install.sh) في المتصفح. وفق الشيفرة المصدرية للسكربت نفسه، يتحقق سكربت ⁨Windows⁩ من أن ملف المثبّت المنزَّل يحمل توقيعًا رقميًا صالحًا من ⁨Ollama⁩ Inc. قبل تشغيل المثبّت.
-- في ⁨macOS⁩ ينسخ `install.sh` التطبيق ⁨Ollama⁩.app إلى /Applications ويربط الأمر `ollama` في /usr/local/bin ويشغّل التطبيق، ويحتاج إلى `curl` و`unzip`. في ⁨Linux⁩ يحتاج إلى صلاحيات root أو `sudo`، وينشئ مستخدم خدمة `ollama` وخدمة ⁨systemd⁩، وينزّل حزمة ⁨ROCm⁩ الإضافية عند اكتشاف بطاقة ⁨AMD⁩. أما بطاق
+- في ⁨macOS⁩ ينسخ `install.sh` التطبيق `Ollama.app` إلى `/Applications` ويربط الأمر `ollama` في `/usr/local/bin` ويشغّل التطبيق، ويحتاج إلى `curl` و`unzip`. في ⁨Linux⁩ يحتاج إلى صلاحيات root أو `sudo`، وينشئ مستخدم خدمة `ollama` وخدمة ⁨systemd⁩، وينزّل حزمة ⁨ROCm⁩ الإضافية عند اكتشاف بطاقة ⁨AMD⁩. وإذا
 - يقرأ سكربت ⁨Windows⁩ الإعدادات الموضحة في الجدول؛ اضبطها في ⁨PowerShell⁩ قبل الأمر.
 - stable (الافتراضي) أو preview
 - يثبّت في المجلد الذي تختاره
 - مثال في ⁨PowerShell⁩: `$env:OLLAMA_VERSION="0.5.7"; irm https://ollama.com/install.ps1 | iex`. في ⁨macOS⁩ و⁨Linux⁩ ضع `OLLAMA_VERSION` قبل `sh`: `curl -fsSL https://ollama.com/install.sh | OLLAMA_VERSION=0.5.7 sh`. المصدر: ترويسات السكربتين و[توثيق ⁨Ollama⁩ لنظام ⁨Linux⁩](https://docs.ollama.com/lin
+- يستغرق تثبيت Ollama بضع دقائق فقط، لكن تشغيل أول نموذج لديك بنجاح قد يستغرق 20-40 دقيقة إذا واجهت مشكلات في اكتشاف GPU أو عدم توافق التعريفات أو قيود RAM.
 - كيف تشغّل ⁨Ollama⁩ عند تسجيل الدخول باستخدام ⁨Homebrew⁩؟
 - تقدّم ⁨Homebrew⁩ حزمتين لـ ⁨Ollama⁩. يثبّت `brew install ollama` صيغة سطر الأوامر، ويثبّت `brew install --cask ollama-app` تطبيق سطح المكتب الذي يتطلب ⁨macOS⁩ 14 أو أحدث ويتحدّث تلقائيًا ([صفحة الصيغة](https://formulae.brew.sh/formula/ollama)، [صفحة الـ cask](https://formulae.brew.sh/cask/ollama-app
 - مع الصيغة، يشغّل الأمر `brew services start ollama` الخادم الآن وعند كل تسجيل دخول، ويوقفه `brew services stop ollama`. لتشغيل الخادم مرة واحدة دون تسجيله، نفّذ `ollama serve` في الطرفية وأوقفه بـ Ctrl+C.
@@ -164,13 +171,14 @@
 - ثبّت يدويًا عندما لا يمكنك تمرير سكربت إلى `sh`، كما في خادم مقيَّد. نزّل الأرشيف المناسب لمعالجك واستخرجه إلى /usr. الأرشيف مضغوط بـ ⁨zstd⁩، لذا يجب أن تكون أداة `zstd` مثبّتة؛ وعلى ⁨ARM64⁩ استخدم `ollama-linux-arm64.tar.zst`.
 - تحتاج بطاقات ⁨AMD⁩ إلى أرشيف ثانٍ هو `ollama-linux-amd64-rocm.tar.zst` يُستخرج بالطريقة نفسها، إضافةً إلى تعريفات ⁨ROCm⁩ v7. لتشغيل ⁨Ollama⁩ عند الإقلاع، أنشئ مستخدمًا باسم `ollama` ووحدة ⁨systemd⁩ كما في [توثيق ⁨Linux⁩](https://docs.ollama.com/linux).
 - للتحديث أعد تشغيل سكربت التثبيت. ولتثبيت إصدار محدد اضبط `OLLAMA_VERSION` قبل `sh`. ولضبط متغيرات بيئة الخدمة نفّذ `sudo systemctl edit ollama` وأضف أسطر `Environment="NAME=value"` تحت `[Service]`.
-- # x86-64 (على ARM64 استخدم ollama-linux-arm64.tar.zst)\ncurl -fsSL https://ollama.com/download/ollama-linux-amd64.tar.zst \\\n    | sudo tar x -C /usr\n\n# بطاقات AMD فقط: أضف حزمة ROCm\ncurl -fsSL https://ollama.com/download/ollama-linux-amd64-rocm.tar.zst \\\n    | sudo tar x -C /usr\n\n# شغّل الخ
+- # x86-64 (على ARM64 استخدم ollama-linux-arm64.tar.zst)\ncurl -fsSL https://ollama.com/download/ollama-linux-amd64.tar.zst \\\n    | sudo tar --zstd -x -C /usr\n\n# بطاقات AMD فقط: أضف حزمة ROCm\ncurl -fsSL https://ollama.com/download/ollama-linux-amd64-rocm.tar.zst \\\n    | sudo tar --zstd -x -C /u
 - عند تحديث تثبيت يدوي، احذف المكتبات القديمة أولًا بالأمر `sudo rm -rf /usr/lib/ollama` كما يذكر توثيق ⁨Linux⁩.
 - ماذا يحدث عند أول تشغيل لـ ⁨Ollama⁩؟
 - افتح التطبيق أو اكتب `ollama` في الطرفية. وفق [البدء السريع في ⁨Ollama⁩](https://docs.ollama.com/quickstart)، يظهر معالج قصير: يمكنك تسجيل الدخول لاستخدام نماذج ⁨Ollama⁩ السحابية أو اختيار نموذج محلي. تعمل النماذج السحابية على خوادم ⁨Ollama⁩ وقد تخضع لحدود استخدام أو خطط مدفوعة، لذا اختر نموذجًا محل
 - لأول تشغيل، تغطي هذه النماذج ملفات أجهزة مختلفة:
 - 8 GB (⁨VRAM⁩ أو ذاكرة موحدة)
 - نموذج البدء السريع في ⁨Ollama⁩
+- # Check Ollama is running\ncurl http://localhost:11434\n# Expected: "Ollama is running"\n\n# List downloaded models\nollama list\n\n# Send a prompt via API (native REST API)\ncurl http://localhost:11434/api/generate -d \'{\n  "model": "llama3.2",\n  "prompt": "What is 2+2?",\n  "stream": false\n}\'
 - يعرض إصدار ⁨Ollama⁩ المثبّت
 - يُفرغ نموذجًا قيد التشغيل من الذاكرة فورًا
 - أين يحفظ ⁨Ollama⁩ ملفاته؟
@@ -180,9 +188,9 @@
 - %HOMEPATH%\\.ollama\\models
 - %LOCALAPPDATA%\\Programs\\⁨Ollama⁩
 - /usr/share/ollama/.ollama/models
-- **⁨macOS⁩:** احذف /Applications/⁨Ollama⁩.app و/usr/local/bin/ollama و~/.ollama؛ يحتوي المجلد الأخير على نماذجك، فلا تحذفه إلا إذا أردت إزالتها.
+- **⁨macOS⁩:** احذف `/Applications/Ollama.app` و`/usr/local/bin/ollama` و`~/.ollama`؛ يحتوي المجلد الأخير على نماذجك، فلا تحذفه إلا إذا أردت إزالتها.
 - **⁨Windows⁩:** أزل ⁨Ollama⁩ من «التطبيقات المثبّتة» في إعدادات ⁨Windows⁩. تبقى النماذج المحفوظة في مجلد `OLLAMA_MODELS` مخصص بعد الإزالة.
-- **⁨Linux⁩:** نفّذ `sudo systemctl stop ollama` ثم `sudo systemctl disable ollama`، واحذف /etc/⁨systemd⁩/system/ollama.service وملف `ollama` التنفيذي ومكتباته، ثم احذف المستخدم والمجموعة `ollama` والمجلد /usr/share/ollama. يسرد [توثيق ⁨Linux⁩](https://docs.ollama.com/linux) كل أمر.
+- **⁨Linux⁩:** نفّذ `sudo systemctl stop ollama` ثم `sudo systemctl disable ollama`، واحذف `/etc/systemd/system/ollama.service` وملف `ollama` التنفيذي ومكتباته، ثم احذف المستخدم والمجموعة `ollama` والمجلد `/usr/share/ollama` (يحتوي هذا المجلد على النماذج التي نزّلتها). يسرد [توثيق ⁨Linux⁩](https://doc
 - جدول بخمسة أخطاء شائعة عند تثبيت Ollama وأمر الإصلاح لكل منها
 - تُخزَّن النماذج في ~/.ollama/models على macOS، وفي /usr/share/ollama/.ollama/models على Linux عندما يضبط سكربت التثبيت Ollama كخدمة. وعلى Windows، المسار الافتراضي هو C:\\Users\\<username>\\.ollama\\models. يمكنك تغيير موقع التخزين بضبط متغير البيئة OLLAMA_MODELS قبل بدء الخدمة.
 - شغّل: ollama pull اسم-النموذج. مثلًا: ollama pull mistral أو ollama pull qwen2.5:7b. تُخزَّن النماذج في المجلد الموضح في «أين تُخزَّن ملفات نماذج Ollama؟». اعرض النماذج المنزَّلة بـ ollama list.
@@ -193,7 +201,7 @@
 - ينزّل سكربت التثبيت الرسمي لـ ⁨Ollama⁩ على ⁨Windows⁩ من ollama.com ويشغّله في ⁨PowerShell⁩: يجلب `irm` نص السكربت وينفّذه `iex`. يثبّت السكربت ⁨Ollama⁩ لحسابك، ووفق شيفرته المصدرية يتحقق أولًا من التوقيع الرقمي لملف المثبّت. لقراءته أولًا افتح [install.ps1](https://ollama.com/install.ps1)، أو نزّل O
 - كيف أشغّل ⁨Ollama⁩ تلقائيًا عند تسجيل الدخول على Mac باستخدام ⁨Homebrew⁩؟
 - ثبّت الصيغة بـ `brew install ollama` ثم نفّذ `brew services start ollama`؛ يشغّل ذلك الخادم الآن وعند كل تسجيل دخول، ويوقفه `brew services stop ollama`. أما تطبيق سطح المكتب (`brew install --cask ollama-app` أو ملف .dmg) فتثبيت منفصل يعمل من شريط القوائم.
-- ⁨macOS⁩: احذف /Applications/⁨Ollama⁩.app و/usr/local/bin/ollama و~/.ollama (يحذف هذا نماذجك). ⁨Windows⁩: أزل ⁨Ollama⁩ من «التطبيقات المثبّتة»؛ تبقى نماذج مجلد OLLAMA_MODELS المخصص. ⁨Linux⁩: أوقف خدمة ⁨systemd⁩ وعطّلها، واحذف ملف الوحدة وملف ollama التنفيذي والمكتبات و/usr/share/ollama. الخطوات الكام
+- ⁨macOS⁩: احذف `/Applications/Ollama.app` و`/usr/local/bin/ollama` و`~/.ollama` (يحذف هذا نماذجك). ⁨Windows⁩: أزل ⁨Ollama⁩ من «التطبيقات المثبّتة»؛ تبقى نماذج مجلد OLLAMA_MODELS المخصص. ⁨Linux⁩: أوقف خدمة ⁨systemd⁩ وعطّلها، واحذف ملف الوحدة وملف ollama التنفيذي والمكتبات و`/usr/share/ollama` (يحتوي ه
 - كيف أعرف أي إصدار من ⁨Ollama⁩ لديّ؟
 - نفّذ `ollama -v` في الطرفية. وللمقارنة بأحدث إصدار راجع [صفحة إصدارات ⁨Ollama⁩](https://github.com/ollama/ollama/releases). على ⁨Linux⁩ تُحدّث إعادة تشغيل سكربت التثبيت ⁨Ollama⁩ في مكانه.
 - ما طول السياق الافتراضي في ⁨Ollama⁩ بحسب ⁨VRAM⁩ لديّ؟
@@ -226,6 +234,7 @@
 - Instala na pasta que você escolher
 - Com valor 1, desinstala o Ollama
 - Exemplo no PowerShell: `$env:OLLAMA_VERSION="0.5.7"; irm https://ollama.com/install.ps1 | iex`. No macOS e no Linux, coloque `OLLAMA_VERSION` antes de `sh`: `curl -fsSL https://ollama.com/install.sh | OLLAMA_VERSION=0.5.7 sh`. Fonte: os cabeçalhos dos dois scripts e a [documentação do Ollama para Li
+- Instalar o Ollama leva só alguns minutos, mas colocar o primeiro modelo para rodar bem pode levar de 20 a 40 minutos se você encontrar problemas de detecção de GPU, incompatibilidade de drivers ou limitação de RAM.
 - Como iniciar o Ollama no login com o Homebrew?
 - O Homebrew tem dois pacotes do Ollama. `brew install ollama` instala a fórmula de linha de comando e `brew install --cask ollama-app` instala o aplicativo de desktop, que exige macOS 14 ou posterior e se atualiza sozinho ([página da fórmula](https://formulae.brew.sh/formula/ollama), [página do cask]
 - Com a fórmula, `brew services start ollama` inicia o servidor agora e a cada login, e `brew services stop ollama` o interrompe. Para executar o servidor uma única vez sem registrá-lo, rode `ollama serve` em um terminal e pare com Ctrl+C.
@@ -235,12 +244,14 @@
 - Instale manualmente quando não puder canalizar um script para o `sh`, por exemplo em um servidor restrito. Baixe o arquivo para a sua CPU e extraia em /usr. O arquivo usa compressão zstd, então a ferramenta `zstd` precisa estar instalada; no ARM64, use `ollama-linux-arm64.tar.zst`.
 - GPUs AMD precisam de um segundo arquivo, `ollama-linux-amd64-rocm.tar.zst`, extraído da mesma forma, além dos drivers ROCm v7. Para iniciar o Ollama no boot, crie um usuário `ollama` e uma unidade systemd como mostra a [documentação do Linux](https://docs.ollama.com/linux).
 - Para atualizar, execute o script de instalação de novo. Para fixar uma versão, defina `OLLAMA_VERSION` antes do `sh`. Para definir variáveis de ambiente do serviço, rode `sudo systemctl edit ollama` e adicione linhas `Environment="NOME=valor"` em `[Service]`.
-- # x86-64 (no ARM64, use ollama-linux-arm64.tar.zst)\ncurl -fsSL https://ollama.com/download/ollama-linux-amd64.tar.zst \\\n    | sudo tar x -C /usr\n\n# Somente GPU AMD: adicione o pacote ROCm\ncurl -fsSL https://ollama.com/download/ollama-linux-amd64-rocm.tar.zst \\\n    | sudo tar x -C /usr\n\n# I
+- # x86-64 (no ARM64, use ollama-linux-arm64.tar.zst)\ncurl -fsSL https://ollama.com/download/ollama-linux-amd64.tar.zst \\\n    | sudo tar --zstd -x -C /usr\n\n# Somente GPU AMD: adicione o pacote ROCm\ncurl -fsSL https://ollama.com/download/ollama-linux-amd64-rocm.tar.zst \\\n    | sudo tar --zstd -
 - Ao atualizar uma instalação manual, remova antes as bibliotecas antigas com `sudo rm -rf /usr/lib/ollama`, como indica a documentação do Linux.
+- # Baixar e executar Llama 3.2 (padrão)\nollama run llama3.2\n\n# Outros modelos populares\nollama run phi4-mini      # 3.8B, rápido\nollama run qwen3:8b       # Qwen3 com PT-BR\nollama run aya:8b         # Multilíngue (23 idiomas)\n\n# Listar modelos instalados\nollama list\n\n# API REST nativa\ncur
 - O que acontece na primeira vez que você abre o Ollama?
 - Abra o app ou digite `ollama` em um terminal. Segundo o [início rápido do Ollama](https://docs.ollama.com/quickstart), aparece um assistente curto: você pode entrar na conta para usar os modelos em nuvem do Ollama ou escolher um modelo local. Os modelos em nuvem rodam nos servidores do Ollama e pode
 - 8 GB (VRAM ou memória unificada)
 - Modelo do início rápido do Ollama
+- # Verificar se o Ollama está em execução\ncurl http://localhost:11434\n# Esperado: "Ollama is running"\n\n# Listar modelos baixados\nollama list\n\n# Enviar um prompt via API (API REST nativa)\ncurl http://localhost:11434/api/generate -d \'{\n  "model": "llama3.2",\n  "prompt": "Quanto é 2+2?",\n  "
 - Mostra a versão instalada do Ollama
 - Descarrega da memória, na hora, um modelo em execução
 - Onde o Ollama guarda seus arquivos?
@@ -252,7 +263,7 @@
 - Como desinstalar o Ollama?
 - **macOS:** remova /Applications/Ollama.app, /usr/local/bin/ollama e ~/.ollama; essa última pasta contém seus modelos, então só a apague se quiser removê-los.
 - **Windows:** desinstale o Ollama em Aplicativos instalados, nas Configurações do Windows. O desinstalador mantém os modelos guardados em uma pasta `OLLAMA_MODELS` personalizada.
-- **Linux:** execute `sudo systemctl stop ollama` e `sudo systemctl disable ollama`, remova /etc/systemd/system/ollama.service, o binário `ollama` e suas bibliotecas, e depois apague o usuário e o grupo `ollama` e /usr/share/ollama. A [documentação do Linux](https://docs.ollama.com/linux) lista cada c
+- **Linux:** execute `sudo systemctl stop ollama` e `sudo systemctl disable ollama`, remova /etc/systemd/system/ollama.service, o binário `ollama` e suas bibliotecas, e depois apague o usuário e o grupo `ollama` e /usr/share/ollama (essa pasta contém os modelos que você baixou). A [documentação do Lin
 - Tabela com cinco erros comuns de instalação do Ollama e o comando que corrige cada um
 - Os modelos ficam em ~/.ollama/models no macOS e em /usr/share/ollama/.ollama/models no Linux, quando o script de instalação configurou o Ollama como serviço. No Windows, o caminho padrão é C:\\Users\\<usuário>\\.ollama\\models. Você pode mudar o local de armazenamento definindo a variável de ambient
 - Execute: ollama pull nomedomodelo. Por exemplo: ollama pull mistral ou ollama pull qwen2.5:7b. A pasta dos modelos está descrita em «Onde ficam armazenados os arquivos de modelo do Ollama?». Liste os modelos baixados com ollama list.
@@ -286,6 +297,7 @@
 - Wo Ollama Dateien speichert
 - #files-logs-and-uninstall
 - Ollama installiert sich meist in unter 2 Minuten auf macOS, Windows und Linux über einen herunterladbaren Installer oder einen einzigen curl-Befehl, und danach lädt ein `ollama run <Modell>`-Befehl zur Hardware passende Modelle aus der Bibliothek herunter und startet sie -- ohne Python-Umgebung oder
+- Ollama stellt eine OpenAI-ähnliche REST-API auf `http://localhost:11434/v1` bereit -- viele OpenAI-SDK-Apps lassen sich damit mit geringen Codeänderungen nutzen; vollständige Kompatibilität ist nicht garantiert.
 - 👉 **Prüfen Sie vor der Installation, ob lokales Ausführen zu Ihrem Anwendungsfall passt** — siehe [Lokales LLM vs. Cloud-API](/de/local-llms/local-llm-limitations), um zu erfahren, wann die Cloud lokale Inferenz übertrifft.
 - what-the-install-commands-do
 - Was machen die Einzeiler-Installationsbefehle?
@@ -298,6 +310,7 @@
 - Installiert in einen Ordner Ihrer Wahl
 - Mit Wert 1 wird Ollama entfernt
 - Beispiel in PowerShell: `$env:OLLAMA_VERSION="0.5.7"; irm https://ollama.com/install.ps1 | iex`. Unter macOS und Linux setzen Sie `OLLAMA_VERSION` vor `sh`: `curl -fsSL https://ollama.com/install.sh | OLLAMA_VERSION=0.5.7 sh`. Quelle: die Kopfzeilen beider Skripte und die [Ollama-Dokumentation für L
+- Ollama-Installation dauert nur wenige Minuten, aber das optimale Ausführen Ihres ersten Modells kann 20–40 Minuten dauern, wenn Sie auf GPU-Erkennungsprobleme, Treiberabstimmungen oder RAM-Engpässe stoßen.
 - Wie startet man Ollama mit Homebrew beim Login?
 - Homebrew bietet zwei Ollama-Pakete. `brew install ollama` installiert die Kommandozeilen-Formel, `brew install --cask ollama-app` die Desktop-App, die macOS 14 oder neuer voraussetzt und sich selbst aktualisiert ([Formel-Seite](https://formulae.brew.sh/formula/ollama), [Cask-Seite](https://formulae.
 - Bei der Formel startet `brew services start ollama` den Server jetzt und bei jedem Login, `brew services stop ollama` beendet ihn. Um den Server nur einmal ohne Registrierung zu starten, führen Sie `ollama serve` in einem Terminal aus und beenden ihn mit Strg+C.
@@ -307,13 +320,14 @@
 - Installieren Sie manuell, wenn Sie kein Skript an `sh` übergeben können, etwa auf einem abgesicherten Server. Laden Sie das Archiv für Ihre CPU herunter und entpacken Sie es nach /usr. Das Archiv ist mit zstd komprimiert, daher muss das Werkzeug `zstd` installiert sein; auf ARM64 verwenden Sie `olla
 - AMD-GPUs brauchen ein zweites Archiv, `ollama-linux-amd64-rocm.tar.zst`, das genauso entpackt wird, sowie die ROCm-v7-Treiber. Damit Ollama beim Booten startet, legen Sie einen Benutzer `ollama` und eine systemd-Unit an, wie in der [Linux-Dokumentation](https://docs.ollama.com/linux) gezeigt.
 - Zum Aktualisieren führen Sie das Installationsskript erneut aus. Um eine Version festzulegen, setzen Sie `OLLAMA_VERSION` vor `sh`. Für Umgebungsvariablen des Dienstes führen Sie `sudo systemctl edit ollama` aus und ergänzen unter `[Service]` Zeilen der Form `Environment="NAME=wert"`.
-- # x86-64 (auf ARM64 ollama-linux-arm64.tar.zst verwenden)\ncurl -fsSL https://ollama.com/download/ollama-linux-amd64.tar.zst \\\n    | sudo tar x -C /usr\n\n# Nur AMD-GPU: ROCm-Paket ergänzen\ncurl -fsSL https://ollama.com/download/ollama-linux-amd64-rocm.tar.zst \\\n    | sudo tar x -C /usr\n\n# Se
+- # x86-64 (auf ARM64 ollama-linux-arm64.tar.zst verwenden)\ncurl -fsSL https://ollama.com/download/ollama-linux-amd64.tar.zst \\\n    | sudo tar --zstd -x -C /usr\n\n# Nur AMD-GPU: ROCm-Paket ergänzen\ncurl -fsSL https://ollama.com/download/ollama-linux-amd64-rocm.tar.zst \\\n    | sudo tar --zstd -x
 - Entfernen Sie beim Aktualisieren einer manuellen Installation zuerst die alten Bibliotheken mit `sudo rm -rf /usr/lib/ollama`, wie die Linux-Dokumentation angibt.
 - Was passiert beim ersten Start von Ollama?
 - Öffnen Sie die App oder geben Sie `ollama` in ein Terminal ein. Laut [Ollama-Schnellstart](https://docs.ollama.com/quickstart) erscheint ein kurzer Assistent: Sie können sich anmelden, um die Cloud-Modelle von Ollama zu nutzen, oder ein lokales Modell wählen. Cloud-Modelle laufen auf Ollama-Servern 
 - Für einen ersten Durchlauf decken diese Modelle verschiedene Hardware-Profile ab:
 - 8 GB (VRAM oder Unified Memory)
 - Modell aus dem Ollama-Schnellstart
+- # Überprüfen Sie, ob Ollama läuft\ncurl http://localhost:11434\n# Erwartet: "Ollama is running"\n\n# Heruntergeladene Modelle auflisten\nollama list\n\n# Senden Sie eine Eingabeaufforderung über die API (native REST-API)\ncurl http://localhost:11434/api/generate -d \'{\n  "model": "llama3.2",\n  "pr
 - Zeigt die installierte Ollama-Version
 - Entlädt ein laufendes Modell sofort aus dem Speicher
 - Wo speichert Ollama seine Dateien?
@@ -325,7 +339,7 @@
 - Wie deinstalliert man Ollama?
 - **macOS:** Entfernen Sie /Applications/Ollama.app, /usr/local/bin/ollama und ~/.ollama; der letzte Ordner enthält Ihre Modelle, löschen Sie ihn also nur, wenn Sie diese entfernen wollen.
 - **Windows:** Deinstallieren Sie Ollama unter „Installierte Apps“ in den Windows-Einstellungen. Modelle in einem benutzerdefinierten `OLLAMA_MODELS`-Ordner bleiben erhalten.
-- **Linux:** Führen Sie `sudo systemctl stop ollama` und `sudo systemctl disable ollama` aus, entfernen Sie /etc/systemd/system/ollama.service, die Binärdatei `ollama` und ihre Bibliotheken, und löschen Sie dann Benutzer und Gruppe `ollama` sowie /usr/share/ollama. Die [Linux-Dokumentation](https://do
+- **Linux:** Führen Sie `sudo systemctl stop ollama` und `sudo systemctl disable ollama` aus, entfernen Sie /etc/systemd/system/ollama.service, die Binärdatei `ollama` und ihre Bibliotheken, und löschen Sie dann Benutzer und Gruppe `ollama` sowie /usr/share/ollama (dieser Ordner enthält Ihre herunterg
 - Tabelle mit fünf häufigen Fehlern bei der Ollama-Installation und dem jeweiligen Befehl
 - Modelle werden unter ~/.ollama/models auf macOS und unter /usr/share/ollama/.ollama/models auf Linux gespeichert, wenn das Installationsskript Ollama als Dienst eingerichtet hat. Unter Windows ist der Standardpfad C:\\Users\\<benutzername>\\.ollama\\models. Sie können den Speicherort ändern, indem S
 - [Ollama-Dokumentation: Schnellstart, macOS, Windows, Linux, Kontextlänge, FAQ](https://docs.ollama.com/quickstart) -- Offizielle Installation, Dateiorte, Deinstallation und Standard-Kontextlängen
@@ -357,6 +371,7 @@
 - Die aktuellen Ollama-Archive sind mit zstd komprimiert, und das Installationsskript bricht ab, wenn das Werkzeug fehlt. Installieren Sie es mit Ihrem Paketmanager, etwa `sudo apt-get install zstd` unter Debian und Ubuntu, `sudo dnf install zstd` unter Fedora und RHEL oder `sudo pacman -S zstd` unter
 - Wie setze ich Ollama-Umgebungsvariablen wie OLLAMA_HOST oder OLLAMA_MODELS?
 - macOS-App: Führen Sie `launchctl setenv OLLAMA_HOST "127.0.0.1:11435"` aus (ein Aufruf je Variable) und starten Sie die Ollama-App neu. Linux-Dienst: Führen Sie `sudo systemctl edit ollama` aus, ergänzen Sie unter `[Service]` die Zeile `Environment="OLLAMA_HOST=127.0.0.1:11435"`, danach `sudo system
+- Ollama stellt eine OpenAI-ähnliche REST-API auf `http://localhost:11434/v1` bereit -- viele OpenAI-SDK-Apps lassen sich damit mit geringen Codeänderungen nutzen; vollständige Kompatibilität ist nicht garantiert.
 - Téléchargez Ollama gratuitement sur [ollama.com/download](https://ollama.com/download) et installez-le généralement en moins de 2 minutes sous macOS, Windows ou Linux, avec une commande par système indiquée ci-dessous. Ensuite, une seule commande ollama run télécharge et lance un modèle adapté à vot
 - **Téléchargez Ollama gratuitement sur [ollama.com/download](https://ollama.com/download) et installez-le généralement en moins de 2 minutes sous macOS, Windows ou Linux, avec une commande par système indiquée ci-dessous. Ensuite, une seule commande ollama run télécharge et lance les modèles adaptés 
 - Ce que font les commandes d\'installation
@@ -365,6 +380,7 @@
 - Où Ollama enregistre ses fichiers
 - #files-logs-and-uninstall
 - Ollama s'installe généralement en moins de 2 minutes sur macOS, Windows et Linux via un installateur téléchargeable ou une seule commande curl, puis une commande `ollama run <modèle>` télécharge et exécute les modèles de sa bibliothèque adaptés à votre matériel, sans environnement Python ni GPU.
+- Ollama expose une API REST de style OpenAI sur `http://localhost:11434/v1` -- de nombreuses applications SDK OpenAI peuvent l\'utiliser avec peu de modifications ; une compatibilité complète n\'est pas garantie.
 - 👉 **Avant d\'installer, vérifiez que l\'exécution locale convient à votre cas d\'usage** — voir [LLM local vs API cloud](/fr/local-llms/local-llm-limitations) pour savoir quand le cloud l\'emporte sur l\'inférence locale.
 - what-the-install-commands-do
 - Que font les commandes d\'installation en une ligne ?
@@ -377,6 +393,7 @@
 - Installe dans le dossier de votre choix
 - Avec la valeur 1, désinstalle Ollama
 - Exemple dans PowerShell : `$env:OLLAMA_VERSION="0.5.7"; irm https://ollama.com/install.ps1 | iex`. Sous macOS et Linux, placez `OLLAMA_VERSION` avant `sh` : `curl -fsSL https://ollama.com/install.sh | OLLAMA_VERSION=0.5.7 sh`. Source : les en-têtes des deux scripts et la [documentation Ollama pour L
+- L\'installation d\'Ollama ne prend que quelques minutes, mais faire fonctionner correctement votre premier modèle peut prendre 20–40 minutes si vous rencontrez des problèmes de détection GPU, des incompatibilités de pilotes ou des contraintes de RAM.
 - Comment démarrer Ollama à l\'ouverture de session avec Homebrew ?
 - Homebrew propose deux paquets Ollama. `brew install ollama` installe la formule en ligne de commande, et `brew install --cask ollama-app` installe l\'application de bureau, qui exige macOS 14 ou plus récent et se met à jour seule ([page de la formule](https://formulae.brew.sh/formula/ollama), [page 
 - Avec la formule, `brew services start ollama` démarre le serveur maintenant et à chaque ouverture de session, et `brew services stop ollama` l\'arrête. Pour lancer le serveur une seule fois sans l\'enregistrer, exécutez `ollama serve` dans un terminal et arrêtez-le avec Ctrl+C.
@@ -386,13 +403,14 @@
 - Installez manuellement lorsque vous ne pouvez pas envoyer un script à `sh`, par exemple sur un serveur restreint. Téléchargez l\'archive correspondant à votre processeur et extrayez-la dans /usr. L\'archive est compressée avec zstd, l\'outil `zstd` doit donc être installé ; sur ARM64, utilisez `olla
 - Les GPU AMD ont besoin d\'une seconde archive, `ollama-linux-amd64-rocm.tar.zst`, extraite de la même façon, ainsi que des pilotes ROCm v7. Pour lancer Ollama au démarrage, créez un utilisateur `ollama` et une unité systemd comme indiqué dans la [documentation Linux](https://docs.ollama.com/linux).
 - Pour mettre à jour, relancez le script d\'installation. Pour figer une version, définissez `OLLAMA_VERSION` avant `sh`. Pour définir des variables d\'environnement du service, exécutez `sudo systemctl edit ollama` et ajoutez sous `[Service]` des lignes `Environment="NOM=valeur"`.
-- # x86-64 (sur ARM64, utilisez ollama-linux-arm64.tar.zst)\ncurl -fsSL https://ollama.com/download/ollama-linux-amd64.tar.zst \\\n    | sudo tar x -C /usr\n\n# GPU AMD uniquement : ajoutez le paquet ROCm\ncurl -fsSL https://ollama.com/download/ollama-linux-amd64-rocm.tar.zst \\\n    | sudo tar x -C /
+- # x86-64 (sur ARM64, utilisez ollama-linux-arm64.tar.zst)\ncurl -fsSL https://ollama.com/download/ollama-linux-amd64.tar.zst \\\n    | sudo tar --zstd -x -C /usr\n\n# GPU AMD uniquement : ajoutez le paquet ROCm\ncurl -fsSL https://ollama.com/download/ollama-linux-amd64-rocm.tar.zst \\\n    | sudo ta
 - Lors de la mise à jour d\'une installation manuelle, supprimez d\'abord les anciennes bibliothèques avec `sudo rm -rf /usr/lib/ollama`, comme l\'indique la documentation Linux.
 - Que se passe-t-il au premier lancement d\'Ollama ?
 - Ouvrez l\'application ou tapez `ollama` dans un terminal. Selon le [démarrage rapide d\'Ollama](https://docs.ollama.com/quickstart), un court assistant s\'affiche : vous pouvez vous connecter pour utiliser les modèles cloud d\'Ollama ou choisir un modèle local. Les modèles cloud s\'exécutent sur les
 - Pour un premier passage, ces modèles couvrent différents profils matériels :
 - 8 Go (VRAM ou mémoire unifiée)
 - Modèle du démarrage rapide d\'Ollama
+- # Vérifier qu\'Ollama s\'exécute\ncurl http://localhost:11434\n# Attendu: "Ollama is running"\n\n# Lister les modèles téléchargés\nollama list\n\n# Envoyer une invite via l\'API (API REST native)\ncurl http://localhost:11434/api/generate -d \'{\n  "model": "llama3.2",\n  "prompt": "Qu\'est-ce que 2+
 - Affiche la version d\'Ollama installée
 - Décharge immédiatement de la mémoire un modèle en cours d\'exécution
 - Où Ollama enregistre-t-il ses fichiers ?
@@ -404,7 +422,7 @@
 - Comment désinstaller Ollama ?
 - **macOS :** supprimez /Applications/Ollama.app, /usr/local/bin/ollama et ~/.ollama ; ce dernier dossier contient vos modèles, ne le supprimez donc que si vous voulez les effacer.
 - **Windows :** désinstallez Ollama dans Applications installées, dans les paramètres Windows. Les modèles stockés dans un dossier `OLLAMA_MODELS` personnalisé sont conservés.
-- **Linux :** exécutez `sudo systemctl stop ollama` et `sudo systemctl disable ollama`, supprimez /etc/systemd/system/ollama.service, le binaire `ollama` et ses bibliothèques, puis effacez l\'utilisateur et le groupe `ollama` ainsi que /usr/share/ollama. La [documentation Linux](https://docs.ollama.co
+- **Linux :** exécutez `sudo systemctl stop ollama` et `sudo systemctl disable ollama`, supprimez /etc/systemd/system/ollama.service, le binaire `ollama` et ses bibliothèques, puis effacez l\'utilisateur et le groupe `ollama` ainsi que /usr/share/ollama (ce dossier contient vos modèles téléchargés). L
 - Tableau de cinq erreurs courantes d\'installation d\'Ollama et la commande qui corrige chacune
 - Les modèles sont stockés dans ~/.ollama/models sur macOS et dans /usr/share/ollama/.ollama/models sous Linux lorsque le script d\'installation a configuré Ollama comme service. Sous Windows, le chemin par défaut est C:\\Users\\<username>\\.ollama\\models. Vous pouvez modifier l\'emplacement de stock
 - [Documentation Ollama : démarrage rapide, macOS, Windows, Linux, longueur de contexte, FAQ](https://docs.ollama.com/quickstart) -- Installation officielle, emplacements des fichiers, désinstallation et longueurs de contexte par défaut
@@ -436,19 +454,22 @@
 - Les archives actuelles d\'Ollama sont compressées avec zstd, et le script d\'installation s\'arrête si l\'outil manque. Installez-le avec votre gestionnaire de paquets, par exemple `sudo apt-get install zstd` sous Debian et Ubuntu, `sudo dnf install zstd` sous Fedora et RHEL ou `sudo pacman -S zstd`
 - Comment définir des variables d\'environnement Ollama comme OLLAMA_HOST ou OLLAMA_MODELS ?
 - Application macOS : exécutez `launchctl setenv OLLAMA_HOST "127.0.0.1:11435"` (un appel par variable) puis redémarrez l\'application Ollama. Service Linux : exécutez `sudo systemctl edit ollama`, ajoutez `Environment="OLLAMA_HOST=127.0.0.1:11435"` sous `[Service]`, puis `sudo systemctl daemon-reload
+- Ollama expose une API REST de style OpenAI sur `http://localhost:11434/v1` -- de nombreuses applications SDK OpenAI peuvent l\'utiliser avec peu de modifications ; une compatibilité complète n\'est pas garantie.
 - Ollamaは[ollama.com/download](https://ollama.com/download)から無料でダウンロードでき、macOS・Windows・Linuxのいずれでも通常2分以内にインストールできます。システムごとのコマンドは下記のとおりです。その後はollama runの1コマンドでハードウェアに合ったモデルをダウンロードして実行でき、Pythonの準備もGPUも不要です。お使いのグラフィックスカードに合うモデルは、下のGPU別の表で確認できます。
 - **Ollamaは[ollama.com/download](https://ollama.com/download)から無料でダウンロードでき、macOS・Windows・Linuxのいずれでも通常2分以内にインストールできます（システムごとのコマンドは下記のとおりです）。その後はollama runの1コマンドで、お使いのハードウェアに収まるモデルをダウンロードして実行でき、Pythonの設定も、始めるためのGPUも不要です。**
 - #what-the-install-commands-do
 - #files-logs-and-uninstall
 - Ollamaは、macOS、Windows、Linuxでダウンロード可能なインストーラーまたは1つのcurlコマンドを使って通常2分以内にインストールでき、その後は`ollama run <モデル>`コマンド1つでライブラリのうちお使いのハードウェアに収まるモデルをダウンロードして実行でき、Python環境もGPUも不要です。
+- Ollama は `http://localhost:11434/v1` で OpenAI 形式の REST API を公開 - 多くの OpenAI SDK アプリを少ない変更で利用できますが、完全な互換性は保証されません。
 - 👉 **インストール前に、ローカル実行が自分の用途に合っているか確認してください** — クラウドがローカル推論より優れる場面については、[ローカル LLM とクラウド API の比較](/ja/local-llms/local-llm-limitations)をご覧ください。
 - what-the-install-commands-do
 - ワンライナーのインストールコマンドは何をしますか？
 - 各ワンライナーは ollama.com からインストールスクリプトをダウンロードし、お使いのユーザーアカウントの権限で実行します。Windows PowerShell では `irm https://ollama.com/install.ps1 | iex`、macOS と Linux では `curl -fsSL https://ollama.com/install.sh | sh` です。[公式ダウンロードページ](https://ollama.com/download)に両方が掲載されています。PowerShell の `irm` はスクリプトの本文を取得する `Invoke-RestM
 - 実行前にスクリプトを読むには、ブラウザーで [install.ps1](https://ollama.com/install.ps1) または [install.sh](https://ollama.com/install.sh) を開きます。スクリプト自体のソースコードによると、Windows 用スクリプトはインストーラーを起動する前に、ダウンロードしたインストールファイルに Ollama Inc. の有効なデジタル署名があることを確認します。
-- macOS では `install.sh` が Ollama.app を /Applications にコピーし、`ollama` コマンドを /usr/local/bin にリンクしてアプリを起動します。`curl` と `unzip` が必要です。Linux では root または `sudo` が必要で、サービス用ユーザー `ollama` と systemd サービスを作成し、AMD GPU を検出すると追加の ROCm パッケージをダウンロードします。NVIDIA のカードでは NVIDIA ドライバーが必要です。`nvidia-smi` で確認してください。
+- macOS では `install.sh` が Ollama.app を /Applications にコピーし、`ollama` コマンドを /usr/local/bin にリンクしてアプリを起動します。`curl` と `unzip` が必要です。Linux では root または `sudo` が必要で、サービス用ユーザー `ollama` と systemd サービスを作成し、AMD GPU を検出すると追加の ROCm パッケージをダウンロードします。NVIDIA のカードでは NVIDIA ドライバーが必要です。NVIDIA GPU を検出し、かつ `nvidia-smi` がない
 - Windows 用スクリプトは表の設定を読み取ります。コマンドの前に PowerShell で設定してください。
 - PowerShell の例: `$env:OLLAMA_VERSION="0.5.7"; irm https://ollama.com/install.ps1 | iex`。macOS と Linux では `sh` の前に `OLLAMA_VERSION` を置きます: `curl -fsSL https://ollama.com/install.sh | OLLAMA_VERSION=0.5.7 sh`。出典: 両スクリプトのヘッダーと [Linux 向け Ollama ドキュメント](https://docs.ollama.com/linux)。
+- Ollamaのインストールは数分で済みますが、GPU検出の問題、ドライバーの不一致、またはRAM制約に遭遇すると、最初のモデルを正しく実行するのに20～40分かかる可能性があります。
 - Homebrew でログイン時に Ollama を起動するには？
 - Homebrew には Ollama のパッケージが 2 つあります。`brew install ollama` はコマンドライン用のフォーミュラをインストールし、`brew install --cask ollama-app` はデスクトップアプリをインストールします。後者は macOS 14 以降が必要で、自動で更新されます（[フォーミュラのページ](https://formulae.brew.sh/formula/ollama)、[cask のページ](https://formulae.brew.sh/cask/ollama-app)）。サーバーだけを使うならフォーミュラ、アプリが必要な
 - フォーミュラでは、`brew services start ollama` でサーバーを今すぐ、かつログインのたびに起動し、`brew services stop ollama` で停止します。登録せずに一度だけ起動するには、ターミナルで `ollama serve` を実行し、Ctrl+C で停止します。
@@ -458,11 +479,12 @@
 - 制限されたサーバーなど、スクリプトを `sh` に渡せない場合は手動でインストールします。お使いの CPU 用のアーカイブをダウンロードし、/usr に展開します。アーカイブは zstd で圧縮されているため `zstd` ツールが必要です。ARM64 では `ollama-linux-arm64.tar.zst` を使います。
 - AMD GPU には 2 つ目のアーカイブ `ollama-linux-amd64-rocm.tar.zst` を同じ方法で展開し、ROCm v7 ドライバーも必要です。起動時に Ollama を開始するには、[Linux ドキュメント](https://docs.ollama.com/linux)のとおり `ollama` ユーザーと systemd ユニットを作成します。
 - 更新するにはインストールスクリプトをもう一度実行します。バージョンを固定するには、`sh` の前に `OLLAMA_VERSION` を設定します。サービスの環境変数を設定するには `sudo systemctl edit ollama` を実行し、`[Service]` の下に `Environment="NAME=value"` の行を追加します。
-- # x86-64 (ARM64 では ollama-linux-arm64.tar.zst を使用)\ncurl -fsSL https://ollama.com/download/ollama-linux-amd64.tar.zst \\\n    | sudo tar x -C /usr\n\n# AMD GPU のみ: ROCm パッケージを追加\ncurl -fsSL https://ollama.com/download/ollama-linux-amd64-rocm.tar.zst \\\n    | sudo tar x -C /usr\n\n# サーバーを起動し、2 つ目のター
+- # x86-64 (ARM64 では ollama-linux-arm64.tar.zst を使用)\ncurl -fsSL https://ollama.com/download/ollama-linux-amd64.tar.zst \\\n    | sudo tar --zstd -x -C /usr\n\n# AMD GPU のみ: ROCm パッケージを追加\ncurl -fsSL https://ollama.com/download/ollama-linux-amd64-rocm.tar.zst \\\n    | sudo tar --zstd -x -C /usr\n\n# 
 - 手動インストールを更新するときは、Linux ドキュメントのとおり、先に `sudo rm -rf /usr/lib/ollama` で古いライブラリを削除してください。
 - Ollama を初めて起動すると何が起こりますか？
 - アプリを開くか、ターミナルで `ollama` と入力します。[Ollama のクイックスタート](https://docs.ollama.com/quickstart)によると、短いセットアップが表示され、サインインして Ollama のクラウドモデルを使うか、ローカルモデルを選べます。クラウドモデルは Ollama のサーバーで動作し、利用上限や有料プランがある場合があります。モデルを自分のコンピューターで動かしたい場合は、ローカルモデルを選んでください。インストール済みのバージョンは、いつでも `ollama -v` で確認できます。
 - 初回実行では、これらのモデルはさまざまなハードウェア プロファイルに対応:
+- # Ollama が実行中であることを確認\ncurl http://localhost:11434\n# 期待: "Ollama is running"\n\n# ダウンロードされたモデルをリスト\nollama list\n\n# API 経由でプロンプトを送信（ネイティブ REST API）\ncurl http://localhost:11434/api/generate -d \'{\n  "model": "llama3.2",\n  "prompt": "2+2 は何ですか？",\n  "stream": false\n}\'
 - インストール済みの Ollama のバージョンを表示
 - Ollama はモデル、ログ、プログラムを OS ごとに異なる場所に保存します（[macOS のドキュメント](https://docs.ollama.com/macos)、[Windows](https://docs.ollama.com/windows)、[Linux](https://docs.ollama.com/linux)）。1 つのモデルが数十 GB になることもあるため、大きなモデルをダウンロードする前にディスクの空き容量を確認してください。
 - Windows で Ollama をサービスとして実行するために、Windows のドキュメントでは、コマンドラインと NVIDIA GPU ライブラリだけを含む単体の `ollama-windows-amd64.zip` を紹介しています。AMD のカードでは、さらに `ollama-windows-amd64-rocm.zip` を上に重ねて展開する必要があります。
@@ -471,7 +493,7 @@
 - /usr/share/ollama/.ollama/models
 - **macOS:** /Applications/Ollama.app、/usr/local/bin/ollama、~/.ollama を削除します。最後のフォルダーにはモデルが入っているため、モデルも削除したい場合にのみ消してください。
 - **Windows:** Windows の設定の「インストールされているアプリ」から Ollama をアンインストールします。カスタムの `OLLAMA_MODELS` フォルダーに保存したモデルは残ります。
-- **Linux:** `sudo systemctl stop ollama` と `sudo systemctl disable ollama` を実行し、/etc/systemd/system/ollama.service、`ollama` バイナリとそのライブラリを削除してから、`ollama` ユーザーとグループ、/usr/share/ollama を削除します。各コマンドは [Linux ドキュメント](https://docs.ollama.com/linux)に記載されています。
+- **Linux:** `sudo systemctl stop ollama` と `sudo systemctl disable ollama` を実行し、/etc/systemd/system/ollama.service、`ollama` バイナリとそのライブラリを削除してから、`ollama` ユーザーとグループ、/usr/share/ollama を削除します（このフォルダーにはダウンロードしたモデルが入っています）。各コマンドは [Linux ドキュメント](https://docs.ollama.com/linux)に記載されています。
 - Ollamaのインストールでよくある5つのエラーと修正コマンドの表
 - モデルは macOS では ~/.ollama/models に、インストールスクリプトでサービスとして設定した Linux では /usr/share/ollama/.ollama/models に保存されます。Windows では既定のパスは C:\\Users\\<username>\\.ollama\\models。OLLAMA_MODELS 環境変数を設定してサービス開始前にストレージの場所を変更可能。
 - [Ollama ドキュメント: クイックスタート、macOS、Windows、Linux、コンテキスト長、FAQ](https://docs.ollama.com/quickstart) - 公式のインストール手順、ファイルの場所、アンインストール、既定のコンテキスト長
@@ -488,7 +510,7 @@
 - ollama.com から Ollama 公式の Windows 用インストールスクリプトをダウンロードし、PowerShell で実行します。`irm` がスクリプトの本文を取得し、`iex` が実行します。スクリプトはお使いのユーザーアカウント向けに Ollama をインストールし、ソースコードによると、事前にインストールファイルのデジタル署名を確認します。先に内容を読むには [install.ps1](https://ollama.com/install.ps1) を開くか、[ollama.com/download](https://ollama.com/download) から Oll
 - Homebrew を使う Mac で、ログイン時に Ollama を自動起動するには？
 - `brew install ollama` でフォーミュラをインストールし、`brew services start ollama` を実行します。サーバーが今すぐ、かつログインのたびに起動し、`brew services stop ollama` で停止します。デスクトップアプリ（`brew install --cask ollama-app` または .dmg）は別のインストールで、メニューバーから動作します。
-- macOS: /Applications/Ollama.app、/usr/local/bin/ollama、~/.ollama を削除します（モデルも削除されます）。Windows: 「インストールされているアプリ」から Ollama をアンインストールします。カスタムの OLLAMA_MODELS フォルダーのモデルは残ります。Linux: systemd サービスを停止して無効にし、ユニットファイル、ollama バイナリ、ライブラリ、/usr/share/ollama を削除します。詳しい手順は Ollama の [macOS](https://docs.ollama.com/macos
+- macOS: /Applications/Ollama.app、/usr/local/bin/ollama、~/.ollama を削除します（モデルも削除されます）。Windows: 「インストールされているアプリ」から Ollama をアンインストールします。カスタムの OLLAMA_MODELS フォルダーのモデルは残ります。Linux: systemd サービスを停止して無効にし、ユニットファイル、ollama バイナリ、ライブラリ、/usr/share/ollama を削除します（このフォルダーにはダウンロードしたモデルが入っています）。詳しい手順は Ollama の [macOS](
 - 使っている Ollama のバージョンを確認するには？
 - ターミナルで `ollama -v` を実行します。最新バージョンとの比較は [Ollama のリリースページ](https://github.com/ollama/ollama/releases)をご覧ください。Linux では、インストールスクリプトを再実行すると Ollama がその場で更新されます。
 - VRAM に応じた Ollama の既定のコンテキスト長は？
@@ -499,18 +521,21 @@
 - 現在の Ollama のアーカイブは zstd で圧縮されており、ツールがないとインストールスクリプトは停止します。パッケージマネージャーでインストールしてください。例えば Debian と Ubuntu では `sudo apt-get install zstd`、Fedora と RHEL では `sudo dnf install zstd`、Arch では `sudo pacman -S zstd` です。その後、インストールスクリプトを再実行します。
 - OLLAMA_HOST や OLLAMA_MODELS などの環境変数を設定するには？
 - macOS アプリ: `launchctl setenv OLLAMA_HOST "127.0.0.1:11435"` を実行し（変数ごとに 1 回）、Ollama アプリを再起動します。Linux サービス: `sudo systemctl edit ollama` を実行し、`[Service]` の下に `Environment="OLLAMA_HOST=127.0.0.1:11435"` を追加して、`sudo systemctl daemon-reload` と `sudo systemctl restart ollama` を実行します。Windows: Ollama を終了し、ア
+- Ollama は `http://localhost:11434/v1` で OpenAI 形式の REST API を公開 - 多くの OpenAI SDK アプリを少ない変更で利用できますが、完全な互換性は保証されません。
 - Ollama可从[ollama.com/download](https://ollama.com/download)免费下载，在macOS、Windows或Linux上通常2分钟内即可装好，每个系统各用一条命令（见下文）。之后只需一条ollama run命令即可下载并运行适合你硬件的模型，无需配置Python，入门也不需要GPU。想知道哪个模型适合你的显卡，请看下文的GPU对照表。
 - **Ollama可从[ollama.com/download](https://ollama.com/download)免费下载，在macOS、Windows或Linux上通常2分钟内即可装好，每个系统各用一条命令（见下文）。之后只需一条ollama run命令即可下载并运行适合你硬件的模型，无需配置Python，入门也不需要GPU。**
 - #what-the-install-commands-do
 - #files-logs-and-uninstall
 - Ollama可在macOS、Windows和Linux上通过可下载安装程序或一条curl命令在通常2分钟内完成安装，之后一条`ollama run <模型>`命令即可下载并运行库中适合你硬件的模型，无需Python环境或GPU。
+- Ollama 在 `http://localhost:11434/v1` 公开 OpenAI 风格的 REST API -- 许多 OpenAI SDK 应用只需少量修改即可使用，但不保证完全兼容。
 - 👉 **安装前，请先确认本地运行是否适合你的使用场景** — 云端何时胜过本地推理，请参阅[本地 LLM 与云端 API](/zh/local-llms/local-llm-limitations)。
 - what-the-install-commands-do
 - 每条一行命令都会从 ollama.com 下载安装脚本，并以你的用户账户权限运行：Windows PowerShell 中是 `irm https://ollama.com/install.ps1 | iex`，macOS 和 Linux 中是 `curl -fsSL https://ollama.com/install.sh | sh`。[官方下载页面](https://ollama.com/download)同时列出了这两条命令。在 PowerShell 中，`irm` 是 `Invoke-RestMethod` 的简称，用于获取脚本文本；`iex` 是 `Invoke-Expressio
 - 如需在运行前阅读脚本，请在浏览器中打开 [install.ps1](https://ollama.com/install.ps1) 或 [install.sh](https://ollama.com/install.sh)。根据脚本自身的源代码，Windows 脚本在启动安装程序之前，会检查下载的安装文件是否带有 Ollama Inc. 的有效数字签名。
-- 在 macOS 上，`install.sh` 会把 Ollama.app 复制到 /Applications，把 `ollama` 命令链接到 /usr/local/bin，并启动应用，需要 `curl` 和 `unzip`。在 Linux 上，它需要 root 或 `sudo`，会创建服务用户 `ollama` 和 systemd 服务，并在检测到 AMD GPU 时下载额外的 ROCm 软件包。NVIDIA 显卡需要已安装 NVIDIA 驱动，可用 `nvidia-smi` 检查。
+- 在 macOS 上，`install.sh` 会把 Ollama.app 复制到 /Applications，把 `ollama` 命令链接到 /usr/local/bin，并启动应用，需要 `curl` 和 `unzip`。在 Linux 上，它需要 root 或 `sudo`，会创建服务用户 `ollama` 和 systemd 服务，并在检测到 AMD GPU 时下载额外的 ROCm 软件包。如果检测到 NVIDIA GPU 且没有 `nvidia-smi`，在受支持的发行版上，脚本会添加 NVIDIA 软件源，并用 `sudo` 安装 `cuda-drivers`，必要时还会安装内核头
 - Windows 脚本会读取下表中的设置，请在命令之前于 PowerShell 中设置。
 - PowerShell 示例：`$env:OLLAMA_VERSION="0.5.7"; irm https://ollama.com/install.ps1 | iex`。在 macOS 和 Linux 上，把 `OLLAMA_VERSION` 放在 `sh` 之前：`curl -fsSL https://ollama.com/install.sh | OLLAMA_VERSION=0.5.7 sh`。来源：两个脚本的头部说明和 [Ollama Linux 文档](https://docs.ollama.com/linux)。
+- Ollama安装只需几分钟，但如果遇到GPU检测问题、驱动程序不匹配或RAM限制，第一个模型正常运行可能需要20～40分钟。
 - 如何用 Homebrew 在登录时启动 Ollama？
 - Homebrew 提供两个 Ollama 软件包。`brew install ollama` 安装命令行 formula，`brew install --cask ollama-app` 安装桌面应用，后者需要 macOS 14 或更高版本并会自动更新（[formula 页面](https://formulae.brew.sh/formula/ollama)、[cask 页面](https://formulae.brew.sh/cask/ollama-app)）。只需服务器时选 formula，想要应用时选 cask。
 - 使用 formula 时，`brew services start ollama` 会立即启动服务器，并在每次登录时启动；`brew services stop ollama` 用于停止。若只想运行一次而不注册服务，请在终端运行 `ollama serve`，并用 Ctrl+C 停止。
@@ -519,9 +544,10 @@
 - 当你无法把脚本通过管道交给 `sh`（例如在受限的服务器上）时，请手动安装。下载与你的 CPU 对应的压缩包并解压到 /usr。压缩包使用 zstd 压缩，因此必须安装 `zstd` 工具；ARM64 上请使用 `ollama-linux-arm64.tar.zst`。
 - AMD GPU 还需要第二个压缩包 `ollama-linux-amd64-rocm.tar.zst`（以同样方式解压）以及 ROCm v7 驱动。要让 Ollama 在开机时启动，请按 [Linux 文档](https://docs.ollama.com/linux)所示创建 `ollama` 用户和 systemd 单元。
 - 更新时重新运行安装脚本。要固定版本，请在 `sh` 之前设置 `OLLAMA_VERSION`。要为服务设置环境变量，运行 `sudo systemctl edit ollama`，并在 `[Service]` 下添加 `Environment="NAME=value"` 行。
-- # x86-64 (ARM64 上请使用 ollama-linux-arm64.tar.zst)\ncurl -fsSL https://ollama.com/download/ollama-linux-amd64.tar.zst \\\n    | sudo tar x -C /usr\n\n# 仅限 AMD GPU：添加 ROCm 软件包\ncurl -fsSL https://ollama.com/download/ollama-linux-amd64-rocm.tar.zst \\\n    | sudo tar x -C /usr\n\n# 启动服务器，并在第二个终端中检查版本\no
+- # x86-64 (ARM64 上请使用 ollama-linux-arm64.tar.zst)\ncurl -fsSL https://ollama.com/download/ollama-linux-amd64.tar.zst \\\n    | sudo tar --zstd -x -C /usr\n\n# 仅限 AMD GPU：添加 ROCm 软件包\ncurl -fsSL https://ollama.com/download/ollama-linux-amd64-rocm.tar.zst \\\n    | sudo tar --zstd -x -C /usr\n\n# 启动服务器
 - 更新手动安装时，请先用 `sudo rm -rf /usr/lib/ollama` 删除旧的库文件，Linux 文档对此有说明。
 - 打开应用，或在终端中输入 `ollama`。根据 [Ollama 快速入门](https://docs.ollama.com/quickstart)，会出现一个简短的设置向导：你可以登录以使用 Ollama 的云端模型，也可以选择本地模型。云端模型运行在 Ollama 的服务器上，可能有使用限额或付费方案；如果希望模型在自己的电脑上运行，请选择本地模型。随时可以用 `ollama -v` 查看已安装的版本。
+- # 检查 Ollama 是否运行\ncurl http://localhost:11434\n# 预期："Ollama is running"\n\n# 列出下载的模型\nollama list\n\n# 通过 API 发送提示（原生 REST API）\ncurl http://localhost:11434/api/generate -d \'{\n  "model": "llama3.2",\n  "prompt": "2+2 是多少？",\n  "stream": false\n}\'
 - Ollama 在不同系统上把模型、日志和程序放在不同位置（[macOS 文档](https://docs.ollama.com/macos)、[Windows](https://docs.ollama.com/windows)、[Linux](https://docs.ollama.com/linux)）。单个模型可能达到几十 GB，下载大型模型之前请先检查磁盘剩余空间。
 - 若要在 Windows 上把 Ollama 作为服务运行，Windows 文档介绍了一个独立的 `ollama-windows-amd64.zip`，其中只有命令行和 NVIDIA GPU 库；AMD 显卡还需要把 `ollama-windows-amd64-rocm.zip` 解压覆盖到其上。
 - %HOMEPATH%\\.ollama\\models
@@ -529,7 +555,7 @@
 - /usr/share/ollama/.ollama/models
 - **macOS：** 删除 /Applications/Ollama.app、/usr/local/bin/ollama 和 ~/.ollama；最后一个文件夹里保存着你的模型，只有想一并删除模型时才删除它。
 - **Windows：** 在 Windows 设置的“已安装的应用”中卸载 Ollama。保存在自定义 `OLLAMA_MODELS` 文件夹中的模型会保留。
-- **Linux：** 运行 `sudo systemctl stop ollama` 和 `sudo systemctl disable ollama`，删除 /etc/systemd/system/ollama.service、`ollama` 可执行文件及其库，然后删除 `ollama` 用户和用户组以及 /usr/share/ollama。[Linux 文档](https://docs.ollama.com/linux)列出了每条命令。
+- **Linux：** 运行 `sudo systemctl stop ollama` 和 `sudo systemctl disable ollama`，删除 /etc/systemd/system/ollama.service、`ollama` 可执行文件及其库，然后删除 `ollama` 用户和用户组以及 /usr/share/ollama（该文件夹中存放着你下载的模型）。[Linux 文档](https://docs.ollama.com/linux)列出了每条命令。
 - 模型在 macOS 上存储在 ~/.ollama/models；在 Linux 上，如果安装脚本将 Ollama 配置为服务，则存储在 /usr/share/ollama/.ollama/models。在 Windows 上，默认路径是 C:\\Users\\<username>\\.ollama\\models。在启动服务之前，可以通过设置 OLLAMA_MODELS 环境变量来更改存储位置。
 - [Ollama 文档：快速入门、macOS、Windows、Linux、上下文长度、FAQ](https://docs.ollama.com/quickstart) - 官方安装、文件位置、卸载和默认上下文长度
 - [安装脚本：install.ps1 和 install.sh](https://ollama.com/install.sh) - 一行安装命令背后的脚本（[install.ps1](https://ollama.com/install.ps1)）
@@ -543,7 +569,7 @@
 - 它从 ollama.com 下载 Ollama 官方的 Windows 安装脚本并在 PowerShell 中运行：`irm` 获取脚本文本，`iex` 执行它。脚本为你的用户账户安装 Ollama，并且根据其源代码，会先检查安装文件的数字签名。如需先阅读内容，请打开 [install.ps1](https://ollama.com/install.ps1)，或从 [ollama.com/download](https://ollama.com/download) 下载 OllamaSetup.exe。各选项见上文“一行安装命令具体做了什么？”。
 - 如何在使用 Homebrew 的 Mac 上让 Ollama 登录时自动启动？
 - 用 `brew install ollama` 安装 formula，然后运行 `brew services start ollama`；它会立即启动服务器，并在每次登录时启动，`brew services stop ollama` 用于停止。桌面应用（`brew install --cask ollama-app` 或 .dmg）是单独的安装，从菜单栏运行。
-- macOS：删除 /Applications/Ollama.app、/usr/local/bin/ollama 和 ~/.ollama（这会删除你的模型）。Windows：在“已安装的应用”中卸载 Ollama；自定义 OLLAMA_MODELS 文件夹中的模型会保留。Linux：停止并禁用 systemd 服务，删除单元文件、ollama 可执行文件、库文件和 /usr/share/ollama。完整步骤见 Ollama 的 [macOS](https://docs.ollama.com/macos)、[Windows](https://docs.ollama.com/windows) 和 
+- macOS：删除 /Applications/Ollama.app、/usr/local/bin/ollama 和 ~/.ollama（这会删除你的模型）。Windows：在“已安装的应用”中卸载 Ollama；自定义 OLLAMA_MODELS 文件夹中的模型会保留。Linux：停止并禁用 systemd 服务，删除单元文件、ollama 可执行文件、库文件和 /usr/share/ollama（该文件夹中存放着你下载的模型）。完整步骤见 Ollama 的 [macOS](https://docs.ollama.com/macos)、[Windows](https://docs.ollama
 - 在终端中运行 `ollama -v`。如需与最新版本对比，请查看 [Ollama 发布页面](https://github.com/ollama/ollama/releases)。在 Linux 上，重新运行安装脚本即可原地更新 Ollama。
 - 根据 [Ollama 文档](https://docs.ollama.com/context-length)，默认值在显存低于 24 GiB 时为 4k token，24 到 48 GiB 时为 32k token，48 GiB 及以上为 256k token。文档建议网页搜索、智能体和编程工具至少使用 64000 token。可通过应用设置中的滑块提高，或用 `OLLAMA_CONTEXT_LENGTH=64000 ollama serve` 启动服务器，并用 `ollama ps` 检查分配情况。窗口越大，需要的内存越多。
 - 终端提示无法识别 ollama 或找不到命令，怎么办？
@@ -551,17 +577,20 @@
 - 当前的 Ollama 压缩包使用 zstd 压缩，缺少该工具时安装脚本会停止。请用包管理器安装，例如 Debian 和 Ubuntu 上用 `sudo apt-get install zstd`，Fedora 和 RHEL 上用 `sudo dnf install zstd`，Arch 上用 `sudo pacman -S zstd`，然后重新运行安装脚本。
 - 如何设置 OLLAMA_HOST 或 OLLAMA_MODELS 等 Ollama 环境变量？
 - macOS 应用：运行 `launchctl setenv OLLAMA_HOST "127.0.0.1:11435"`（每个变量调用一次），然后重启 Ollama 应用。Linux 服务：运行 `sudo systemctl edit ollama`，在 `[Service]` 下添加 `Environment="OLLAMA_HOST=127.0.0.1:11435"`，再运行 `sudo systemctl daemon-reload` 和 `sudo systemctl restart ollama`。Windows：退出 Ollama，打开账户的环境变量设置，创建或编辑变量并保存，然
+- Ollama 在 `http://localhost:11434/v1` 公开 OpenAI 风格的 REST API -- 许多 OpenAI SDK 应用只需少量修改即可使用，但不保证完全兼容。
 - Ollama는 공식 사이트 ollama.com/download에서 다운로드해 macOS, Windows, Linux에서 보통 2분 안에 설치할 수 있습니다. 설치 후에는 명령어 한 줄로 Ollama 라이브러리의 모델을 다운로드해 실행할 수 있으며, Python 환경도 설정 파일도 필요 없고 시작하는 데 GPU도 필요하지 않습니다. 그래픽카드에 맞는 모델은 아래 GPU 표에서 확인하십시오.
 - **Ollama는 [ollama.com/download](https://ollama.com/download)에서 다운로드할 수 있으며, macOS, Windows, Linux 어디서든 보통 2분 안에 설치됩니다. 시스템별 명령어는 아래에 있습니다. 설치 후에는 ollama run 명령어 한 줄로 하드웨어에 맞는 모델을 다운로드해 실행할 수 있고, Python 설정도 GPU도 필요 없습니다.**
 - #what-the-install-commands-do
 - #files-logs-and-uninstall
 - Ollama는 다운로드 가능한 설치 프로그램이나 하나의 curl 명령어를 통해 macOS, Windows, Linux에서 보통 2분 이내에 설치되며, 이후 `ollama run <모델>` 명령어 하나로 라이브러리에서 하드웨어에 맞는 모델을 다운로드하고 실행할 수 있어 Python 환경이나 GPU가 필요 없습니다.
+- Ollama는 `http://localhost:11434/v1`에서 OpenAI 호환 REST API를 제공합니다 -- 많은 OpenAI SDK 앱은 적은 코드 변경으로 사용할 수 있지만, 완전한 호환성은 보장되지 않습니다.
 - what-the-install-commands-do
 - 한 줄 명령어는 각각 ollama.com에서 설치 스크립트를 내려받아 사용자 계정 권한으로 실행합니다. Windows PowerShell에서는 `irm https://ollama.com/install.ps1 | iex`, macOS와 Linux에서는 `curl -fsSL https://ollama.com/install.sh | sh`입니다. [공식 다운로드 페이지](https://ollama.com/download)에 두 명령어가 모두 나와 있습니다. PowerShell에서 `irm`은 스크립트 텍스트를 가져오는 `Invoke-Re
 - 스크립트를 실행하기 전에 읽어 보려면 브라우저에서 [install.ps1](https://ollama.com/install.ps1) 또는 [install.sh](https://ollama.com/install.sh)을 여십시오. 스크립트 자체의 소스 코드에 따르면, Windows 스크립트는 설치 프로그램을 시작하기 전에 내려받은 설치 파일에 Ollama Inc.의 유효한 디지털 서명이 있는지 확인합니다.
-- macOS에서 `install.sh`는 Ollama.app을 /Applications에 복사하고 `ollama` 명령을 /usr/local/bin에 연결한 뒤 앱을 실행하며, `curl`과 `unzip`이 필요합니다. Linux에서는 root 또는 `sudo`가 필요하고, 서비스 사용자 `ollama`와 systemd 서비스를 만들며, AMD GPU를 감지하면 추가 ROCm 패키지를 내려받습니다. NVIDIA 카드는 NVIDIA 드라이버가 설치되어 있어야 하며 `nvidia-smi`로 확인할 수 있습니다.
+- macOS에서 `install.sh`는 Ollama.app을 /Applications에 복사하고 `ollama` 명령을 /usr/local/bin에 연결한 뒤 앱을 실행하며, `curl`과 `unzip`이 필요합니다. Linux에서는 root 또는 `sudo`가 필요하고, 서비스 사용자 `ollama`와 systemd 서비스를 만들며, AMD GPU를 감지하면 추가 ROCm 패키지를 내려받습니다. NVIDIA GPU가 감지되었는데 `nvidia-smi`가 없으면, 지원되는 배포판에서 스크립트가 NVIDIA 저장소를 추가하고 `sud
 - Windows 스크립트는 표의 설정을 읽습니다. 명령어 앞에 PowerShell에서 설정하십시오.
 - PowerShell 예시: `$env:OLLAMA_VERSION="0.5.7"; irm https://ollama.com/install.ps1 | iex`. macOS와 Linux에서는 `sh` 앞에 `OLLAMA_VERSION`을 둡니다: `curl -fsSL https://ollama.com/install.sh | OLLAMA_VERSION=0.5.7 sh`. 출처: 두 스크립트의 헤더와 [Linux용 Ollama 문서](https://docs.ollama.com/linux).
+- Ollama 설치는 몇 분이면 되지만, GPU 감지 문제, 드라이버 불일치 또는 RAM 제약이 발생하면 첫 번째 모델을 제대로 실행하는 데 20~40분이 걸릴 수 있습니다.
 - Homebrew로 로그인할 때 Ollama를 시작하려면 어떻게 합니까?
 - Homebrew에는 Ollama 패키지가 두 가지 있습니다. `brew install ollama`는 명령줄용 formula를 설치하고, `brew install --cask ollama-app`은 데스크톱 앱을 설치하며 macOS 14 이상이 필요하고 자동으로 업데이트됩니다([formula 페이지](https://formulae.brew.sh/formula/ollama), [cask 페이지](https://formulae.brew.sh/cask/ollama-app)). 서버만 사용하려면 formula를, 앱이 필요하면 cask를 
 - formula에서는 `brew services start ollama`가 서버를 지금 시작하고 로그인할 때마다 시작하며, `brew services stop ollama`가 중지합니다. 등록 없이 한 번만 실행하려면 터미널에서 `ollama serve`를 실행하고 Ctrl+C로 중지하십시오.
@@ -571,9 +600,10 @@
 - 제한된 서버처럼 스크립트를 `sh`로 파이프할 수 없을 때는 수동으로 설치하십시오. CPU에 맞는 압축 파일을 내려받아 /usr에 풉니다. 압축 파일은 zstd로 압축되어 있으므로 `zstd` 도구가 설치되어 있어야 하며, ARM64에서는 `ollama-linux-arm64.tar.zst`를 사용합니다.
 - AMD GPU에는 같은 방식으로 푸는 두 번째 압축 파일 `ollama-linux-amd64-rocm.tar.zst`와 ROCm v7 드라이버가 필요합니다. 부팅 시 Ollama를 시작하려면 [Linux 문서](https://docs.ollama.com/linux)에 나온 대로 `ollama` 사용자와 systemd 유닛을 만드십시오.
 - 업데이트하려면 설치 스크립트를 다시 실행합니다. 버전을 고정하려면 `sh` 앞에 `OLLAMA_VERSION`을 지정합니다. 서비스 환경 변수를 설정하려면 `sudo systemctl edit ollama`를 실행하고 `[Service]` 아래에 `Environment="NAME=value"` 줄을 추가하십시오.
-- # x86-64 (ARM64에서는 ollama-linux-arm64.tar.zst 사용)\ncurl -fsSL https://ollama.com/download/ollama-linux-amd64.tar.zst \\\n    | sudo tar x -C /usr\n\n# AMD GPU 전용: ROCm 패키지 추가\ncurl -fsSL https://ollama.com/download/ollama-linux-amd64-rocm.tar.zst \\\n    | sudo tar x -C /usr\n\n# 서버를 시작하고 두 번째 터미널에서
+- # x86-64 (ARM64에서는 ollama-linux-arm64.tar.zst 사용)\ncurl -fsSL https://ollama.com/download/ollama-linux-amd64.tar.zst \\\n    | sudo tar --zstd -x -C /usr\n\n# AMD GPU 전용: ROCm 패키지 추가\ncurl -fsSL https://ollama.com/download/ollama-linux-amd64-rocm.tar.zst \\\n    | sudo tar --zstd -x -C /usr\n\n# 서버를
 - 수동 설치를 업데이트할 때는 Linux 문서에 따라 먼저 `sudo rm -rf /usr/lib/ollama`로 이전 라이브러리를 삭제하십시오.
 - 앱을 열거나 터미널에 `ollama`를 입력하십시오. [Ollama 빠른 시작](https://docs.ollama.com/quickstart)에 따르면 짧은 설정 안내가 나타나며, 로그인해서 Ollama 클라우드 모델을 사용하거나 로컬 모델을 선택할 수 있습니다. 클라우드 모델은 Ollama 서버에서 실행되며 사용 한도나 유료 요금제가 있을 수 있으므로, 모델을 자신의 컴퓨터에서 실행하려면 로컬 모델을 선택하십시오. 설치된 버전은 언제든 `ollama -v`로 확인할 수 있습니다.
+- # Check Ollama is running\ncurl http://localhost:11434\n# Expected: "Ollama is running"\n\n# List downloaded models\nollama list\n\n# Send a prompt via API (native REST API)\ncurl http://localhost:11434/api/generate -d \'{\n  "model": "llama3.2",\n  "prompt": "What is 2+2?",\n  "stream": false\n}\'
 - Ollama는 모델, 로그, 프로그램을 운영 체제에 따라 다른 위치에 저장합니다([macOS 문서](https://docs.ollama.com/macos), [Windows](https://docs.ollama.com/windows), [Linux](https://docs.ollama.com/linux)). 모델 하나가 수십 GB가 될 수 있으므로 큰 모델을 내려받기 전에 디스크 여유 공간을 확인하십시오.
 - Windows에서 Ollama를 서비스로 실행하려면, Windows 문서에 소개된 독립형 `ollama-windows-amd64.zip`을 사용할 수 있습니다. 여기에는 명령줄과 NVIDIA GPU 라이브러리만 들어 있으며, AMD 카드는 `ollama-windows-amd64-rocm.zip`을 그 위에 추가로 풀어야 합니다.
 - %HOMEPATH%\\.ollama\\models
@@ -581,7 +611,7 @@
 - /usr/share/ollama/.ollama/models
 - **macOS:** /Applications/Ollama.app, /usr/local/bin/ollama, ~/.ollama를 삭제하십시오. 마지막 폴더에는 모델이 들어 있으므로 모델도 지우려는 경우에만 삭제하십시오.
 - **Windows:** Windows 설정의 설치된 앱에서 Ollama를 제거하십시오. 사용자 지정 `OLLAMA_MODELS` 폴더에 저장된 모델은 남아 있습니다.
-- **Linux:** `sudo systemctl stop ollama`와 `sudo systemctl disable ollama`를 실행하고, /etc/systemd/system/ollama.service, `ollama` 바이너리와 라이브러리를 삭제한 다음 `ollama` 사용자와 그룹, /usr/share/ollama를 삭제하십시오. 각 명령어는 [Linux 문서](https://docs.ollama.com/linux)에 나와 있습니다.
+- **Linux:** `sudo systemctl stop ollama`와 `sudo systemctl disable ollama`를 실행하고, /etc/systemd/system/ollama.service, `ollama` 바이너리와 라이브러리를 삭제한 다음 `ollama` 사용자와 그룹, /usr/share/ollama를 삭제하십시오 (이 폴더에는 내려받은 모델이 들어 있습니다). 각 명령어는 [Linux 문서](https://docs.ollama.com/linux)에 나와 있습니다.
 - Ollama 설치 시 흔한 오류 5가지와 수정 명령어 표
 - 모델은 macOS에서는 ~/.ollama/models에, 설치 스크립트가 Ollama를 서비스로 설정한 Linux에서는 /usr/share/ollama/.ollama/models에 저장됩니다. Windows에서 기본 경로는 C:\\Users\\<username>\\.ollama\\models입니다. 서비스 시작 전에 OLLAMA_MODELS 환경 변수를 설정하여 저장 위치를 변경할 수 있습니다.
 - 다음을 실행하세요: ollama pull 모델이름. 예: ollama pull mistral 또는 ollama pull qwen2.5:7b. 모델 저장 위치는 "Ollama 모델 파일은 어디에 저장됩니까?"에 설명되어 있습니다. ollama list로 다운로드된 모델을 확인하세요.
@@ -591,7 +621,7 @@
 - ollama.com에서 Ollama 공식 Windows 설치 스크립트를 내려받아 PowerShell에서 실행합니다. `irm`이 스크립트 텍스트를 가져오고 `iex`가 실행합니다. 스크립트는 사용자 계정용으로 Ollama를 설치하며, 소스 코드에 따르면 먼저 설치 파일의 디지털 서명을 확인합니다. 미리 읽어 보려면 [install.ps1](https://ollama.com/install.ps1)을 열거나 [ollama.com/download](https://ollama.com/download)에서 OllamaSetup.exe를 내려
 - Homebrew를 쓰는 Mac에서 로그인할 때 Ollama를 자동으로 시작하려면 어떻게 합니까?
 - `brew install ollama`로 formula를 설치하고 `brew services start ollama`를 실행하십시오. 서버가 지금 시작되고 로그인할 때마다 시작되며, `brew services stop ollama`로 중지합니다. 데스크톱 앱(`brew install --cask ollama-app` 또는 .dmg)은 별도 설치이며 메뉴 막대에서 실행됩니다.
-- macOS: /Applications/Ollama.app, /usr/local/bin/ollama, ~/.ollama를 삭제합니다(모델도 삭제됩니다). Windows: 설치된 앱에서 Ollama를 제거합니다. 사용자 지정 OLLAMA_MODELS 폴더의 모델은 남습니다. Linux: systemd 서비스를 중지하고 비활성화한 뒤 유닛 파일, ollama 바이너리, 라이브러리, /usr/share/ollama를 삭제합니다. 전체 단계는 Ollama의 [macOS](https://docs.ollama.com/macos), [Window
+- macOS: /Applications/Ollama.app, /usr/local/bin/ollama, ~/.ollama를 삭제합니다(모델도 삭제됩니다). Windows: 설치된 앱에서 Ollama를 제거합니다. 사용자 지정 OLLAMA_MODELS 폴더의 모델은 남습니다. Linux: systemd 서비스를 중지하고 비활성화한 뒤 유닛 파일, ollama 바이너리, 라이브러리, /usr/share/ollama를 삭제합니다 (이 폴더에는 내려받은 모델이 들어 있습니다). 전체 단계는 Ollama의 [macOS](https://docs.
 - 설치된 Ollama 버전은 어떻게 확인합니까?
 - 터미널에서 `ollama -v`를 실행하십시오. 최신 버전과 비교하려면 [Ollama 릴리스 페이지](https://github.com/ollama/ollama/releases)를 확인하십시오. Linux에서는 설치 스크립트를 다시 실행하면 Ollama가 제자리에서 업데이트됩니다.
 - VRAM에 따른 Ollama 기본 컨텍스트 길이는 얼마입니까?
