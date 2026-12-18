@@ -1,0 +1,354 @@
+
+## 2026-12-18 (vs daaf96761)
+- deepseek distilled models
+- **Distillation copies DeepSeek-R1\'s reasoning behavior (chain-of-thought, self-verification, reflection) onto smaller Qwen or Llama base models, but not the full 671B model\'s raw capability or breadth.** For most local math and logic the gap is small; on frontier-difficulty and broad-knowledge wor
+- Full R1 vs DeepSeek\'s Distilled Models: Published Scores
+- A stronger base narrows the gap: DeepSeek-R1-0528-Qwen3-8B scores 86.0% on AIME 2024 according to DeepSeek\'s model card.
+- **Newest release: DeepSeek-V4.1-Flash.** DeepSeek released V4.1-Flash on 2026-09-10 and updated it on 2026-12-14. It is an MIT-licensed multimodal Mixture-of-Experts model with 552B backbone parameters (8B active during prefill, 16B during decode), so it is also server-class. It changes nothing abou
+- Diagram: full DeepSeek-R1 samples train the smaller distills
+- deepseek-r1:8b-llama-distill-q4_K_M (4.9 GB)
+- Chart comparing full R1 with the 32B and 7B distills
+- Full R1 vs DeepSeek\'s Distilled Models: Published Scores
+- **On DeepSeek\'s published benchmarks, the 32B distill trails the full R1 by 7.2 points on AIME 2024, 3.0 on MATH-500, 9.4 on GPQA Diamond and 8.7 on LiveCodeBench.** The 7B distill trails by 4.5 to 28.3 points. The 70B distill leads the 32B on MATH-500, GPQA Diamond and LiveCodeBench, but not on AI
+- Pass@1 as reported on DeepSeek\'s R1 model card for the original R1; not measured by PromptQuorum. The card lists the full model and the distills in separate tables and labels the full model\'s LiveCodeBench score pass@1-COT. The updated R1-0528 scores 91.4% on AIME 2024 on its own card; the six ori
+- **DeepSeek-R1-0528-Qwen3-8B shows that a stronger base shrinks the distillation gap: built on Qwen3 8B with reasoning from the updated R1-0528, DeepSeek\'s model card reports 86.0% on AIME 2024, about 10 points higher than the base Qwen3 8B.** Same size class as the original 8B distill, materially b
+- The lesson for choosing a distill: at the small end, prefer the model with the stronger, newer base over an older distill of the same parameter count. In this comparison, the better base counts for more than raw size.
+- **Run every DeepSeek-R1 distill at temperature 0.6 (0.5–0.7 is safe) with no system prompt — put all instructions in the user prompt.** DeepSeek\'s model card gives this temperature range to prevent endless repetition and incoherent output.
+- It uses a stronger Qwen3 8B base and reasoning from the updated R1-0528, and DeepSeek\'s model card reports 86.0% on AIME 2024, about 10 points above the base Qwen3 8B at the same size.
+- The 1.5b, 7b, 14b, 32b and 70b tags map to the matching Qwen- or Llama-based distills, and 671b is the full R1. The 8b tag — also what a bare `ollama run deepseek-r1` pulls — is DeepSeek-R1-0528-Qwen3-8B, not the original Llama-8B distill. The original Llama-8B distill has its own tag, deepseek-r1:8
+- No. DeepSeek\'s current generation is DeepSeek-V4 (Flash and Pro), published as open weights. R1 and V3 are previous-generation models, and DeepSeek\'s changelog scheduled the deepseek-chat and deepseek-reasoner API names for discontinuation on 2026-07-24. The R1 distills are separate open-weight re
+- Is DeepSeek-R1 itself a distilled model?
+- No. According to DeepSeek\'s model card, R1 was trained from DeepSeek-V3-Base in a pipeline with reinforcement learning stages and supervised fine-tuning stages. The models with Distill in their name are the ones fine-tuned on samples that R1 generated.
+- How far behind the full R1 are DeepSeek\'s distilled models on benchmarks?
+- On DeepSeek\'s published AIME 2024 scores, the full R1 reaches 79.8%, the 32B distill 72.6% and the 7B distill 55.5%. On GPQA Diamond the figures are 71.5%, 62.1% and 49.1%.
+- Should I run deepseek-r1:7b or deepseek-r1:8b?
+- The 7b tag is the Qwen2.5-Math-based distill (4.7 GB). The 8b tag is R1-0528-Qwen3-8B (5.2 GB), with a newer base and a newer reasoning source. DeepSeek reports 55.5% and 86.0% on AIME 2024, from separate evaluations, so read the gap as directional.
+- Can I use the DeepSeek-R1 distills commercially?
+- DeepSeek\'s model card says the R1 series supports commercial use and derivative works under the MIT license. The base model\'s license applies too: Apache 2.0 for the Qwen2.5 distills, and the Llama 3.1 or 3.3 license for the Llama ones. Check the base license before you ship.
+- [DeepSeek-R1 model card (Hugging Face)](https://huggingface.co/deepseek-ai/DeepSeek-R1) — Parameter counts, distill base models, benchmark tables, licenses and run settings.
+- [DeepSeek-R1-0528-Qwen3-8B model card](https://huggingface.co/deepseek-ai/DeepSeek-R1-0528-Qwen3-8B) — The Qwen3-8B distill, its evaluation table and system-prompt note.
+- [deepseek-r1 tags (Ollama library)](https://ollama.com/library/deepseek-r1/tags) — Tag names and download sizes.
+- [DeepSeek API change log](https://api-docs.deepseek.com/updates) — Release dates for V4, V4.1-Flash and the retirement notice for the old API names.
+- [DeepSeek-V4.1-Flash model card](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash) — Architecture, parameter counts and license of the newest release.
+- [Unsloth: dynamic 1.58-bit DeepSeek-R1](https://unsloth.ai/blog/deepseekr1-dynamic) — Size and speed of the 1.58-bit build of the full model.
+- Updated 2026-10-19: added the six-distill reference table and the current DeepSeek generation.
+- Updated 2026-12-18: added DeepSeek\'s published scores for the full R1 and the distills, the DeepSeek-V4.1-Flash release, the Llama-8B Ollama tag, four questions and a source list.
+- Das echte 671B-DeepSeek-R1 läuft nicht zu Hause, ein Distill schon. Was die Distillation behält, was sie verliert und ob die Lücke für Sie wirklich zählt.
+- **Die Distillation kopiert das Reasoning-Verhalten von DeepSeek-R1 (Chain-of-Thought, Selbstverifikation, Reflexion) auf kleinere Qwen- oder Llama-Basismodelle, nicht aber die rohe Leistungsfähigkeit und Breite des 671B-Modells.** Bei lokaler Mathe und Logik ist die Lücke meist klein, bei sehr schwi
+- Volles R1 gegen die Distillate von DeepSeek: veröffentlichte Werte
+- Eine stärkere Basis verkleinert die Lücke: DeepSeek-R1-0528-Qwen3-8B erreicht laut DeepSeeks Modellkarte 86,0 % bei AIME 2024.
+- Zur Hardware-Realität dahinter, warum das vollständige Modell zu Hause tabu ist, siehe [DeepSeek-V3 Lokale Hardware-Anforderungen](/de/prompt-bites/deepseek-v3-local-hardware-requirements) — V3 ist das Chat-Modell-Geschwister mit demselben 671B-Klassen-Fußabdruck.
+- **Neueste Veröffentlichung: DeepSeek-V4.1-Flash.** DeepSeek hat V4.1-Flash am 10.09.2026 veröffentlicht und am 14.12.2026 aktualisiert. Es ist ein multimodales Mixture-of-Experts-Modell unter MIT-Lizenz mit 552B Backbone-Parametern (8B aktiv beim Prefill, 16B beim Decode), gehört also ebenfalls zur 
+- Diagramm: Beispiele des vollen DeepSeek-R1 trainieren die Distills
+- deepseek-r1:8b-llama-distill-q4_K_M (4,9 GB)
+- Grafik: volles R1 im Vergleich mit 32B- und 7B-Distill
+- Volles R1 gegen die Distillate von DeepSeek: veröffentlichte Werte
+- **In DeepSeeks veröffentlichten Benchmarks liegt das 32B-Distill bei AIME 2024 um 7,2 Punkte hinter dem vollen R1, bei MATH-500 um 3,0, bei GPQA Diamond um 9,4 und bei LiveCodeBench um 8,7.** Das 7B-Distill liegt 4,5 bis 28,3 Punkte zurück. Das 70B-Distill führt vor dem 32B bei MATH-500, GPQA Diamon
+- Pass@1 laut DeepSeeks R1-Modellkarte für das ursprüngliche R1; nicht von PromptQuorum gemessen. Die Karte führt das volle Modell und die Distillate in getrennten Tabellen und kennzeichnet den LiveCodeBench-Wert des vollen Modells als pass@1-COT. Das aktualisierte R1-0528 erreicht laut eigener Karte 
+- **DeepSeek-R1-0528-Qwen3-8B zeigt, dass eine stärkere Basis die Distillation-Lücke verkleinert: Auf Qwen3 8B mit Reasoning aus dem aktualisierten R1-0528 aufgebaut, nennt DeepSeeks Modellkarte 86,0 % bei AIME 2024, etwa 10 Punkte über dem Basis-Qwen3 8B.** Dieselbe Größenklasse wie das ursprüngliche
+- Die Lehre für die Wahl eines Distills: Bevorzugen Sie am kleinen Ende das Modell mit der stärkeren, neueren Basis gegenüber einem älteren Distill mit derselben Parameterzahl. In diesem Vergleich zählt die bessere Basis mehr als die reine Größe.
+- **Führen Sie jedes DeepSeek-R1-Distill mit Temperatur 0,6 (0,5–0,7 ist sicher) und ohne System-Prompt aus — packen Sie alle Anweisungen in den User-Prompt.** DeepSeeks Modellkarte nennt diesen Temperaturbereich, um endlose Wiederholungen und unzusammenhängende Ausgaben zu vermeiden.
+- Es nutzt eine stärkere Qwen3-8B-Basis und Reasoning aus dem aktualisierten R1-0528, und DeepSeeks Modellkarte nennt 86,0 % bei AIME 2024, etwa 10 Punkte über dem Basis-Qwen3 8B bei gleicher Größe.
+- Die Tags 1.5b, 7b, 14b, 32b und 70b entsprechen den jeweiligen Qwen- oder Llama-basierten Distills, 671b ist das vollständige R1. Der Tag 8b — den auch ein bloßes `ollama run deepseek-r1` lädt — ist DeepSeek-R1-0528-Qwen3-8B, nicht das ursprüngliche Llama-8B-Distill. Das ursprüngliche Llama-8B-Disti
+- Nein. DeepSeeks aktuelle Generation ist DeepSeek-V4 (Flash und Pro), veröffentlicht als offene Gewichte. R1 und V3 sind Modelle der Vorgängergeneration; laut Changelog waren die API-Namen deepseek-chat und deepseek-reasoner zur Abschaltung am 2026-07-24 vorgesehen. Die R1-Distillate sind eigenständi
+- Ist DeepSeek-R1 selbst ein destilliertes Modell?
+- Nein. Laut DeepSeeks Modellkarte wurde R1 ausgehend von DeepSeek-V3-Base in einer Pipeline mit Reinforcement-Learning-Stufen und Stufen überwachten Fine-Tunings trainiert. Die Modelle mit Distill im Namen sind jene, die auf von R1 erzeugten Beispielen feinabgestimmt wurden.
+- Wie weit liegen die Distillate von DeepSeek in Benchmarks hinter dem vollen R1?
+- Nach DeepSeeks veröffentlichten AIME-2024-Werten erreicht das volle R1 79,8 %, das 32B-Distill 72,6 % und das 7B-Distill 55,5 %. Bei GPQA Diamond sind es 71,5 %, 62,1 % und 49,1 %.
+- Soll ich deepseek-r1:7b oder deepseek-r1:8b ausführen?
+- Der Tag 7b ist das Distill auf Qwen2.5-Math-Basis (4,7 GB). Der Tag 8b ist R1-0528-Qwen3-8B (5,2 GB) mit neuerer Basis und neuerer Reasoning-Quelle. DeepSeek nennt 55,5 % und 86,0 % bei AIME 2024, aus getrennten Auswertungen; der Abstand ist also nur ein Richtwert.
+- Darf ich die DeepSeek-R1-Distillate kommerziell nutzen?
+- Laut DeepSeeks Modellkarte erlaubt die R1-Serie unter MIT-Lizenz die kommerzielle Nutzung und abgeleitete Werke. Zusätzlich gilt die Lizenz des Basismodells: Apache 2.0 für die Qwen2.5-Distillate, die Llama-3.1- oder -3.3-Lizenz für die Llama-Varianten. Prüfen Sie die Basislizenz, bevor Sie ausliefe
+- [Modellkarte DeepSeek-R1 (Hugging Face)](https://huggingface.co/deepseek-ai/DeepSeek-R1) — Parameterzahlen, Basismodelle der Distills, Benchmark-Tabellen, Lizenzen und Betriebseinstellungen.
+- [Modellkarte DeepSeek-R1-0528-Qwen3-8B](https://huggingface.co/deepseek-ai/DeepSeek-R1-0528-Qwen3-8B) — Das Qwen3-8B-Distill, seine Auswertungstabelle und der Hinweis zum System-Prompt.
+- [Tags von deepseek-r1 (Ollama-Bibliothek)](https://ollama.com/library/deepseek-r1/tags) — Tag-Namen und Downloadgrößen.
+- [DeepSeek-API-Changelog](https://api-docs.deepseek.com/updates) — Veröffentlichungsdaten von V4 und V4.1-Flash sowie die Abschaltankündigung für die alten API-Namen.
+- [Modellkarte DeepSeek-V4.1-Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash) — Architektur, Parameterzahlen und Lizenz der neuesten Veröffentlichung.
+- [Unsloth: dynamisches 1,58-Bit-DeepSeek-R1](https://unsloth.ai/blog/deepseekr1-dynamic) — Größe und Geschwindigkeit des 1,58-Bit-Builds des vollen Modells.
+- [Bestes lokales Reasoning-Modell 2026: DeepSeek-R1 im Ranking](/de/local-llms/best-local-reasoning-model-deepseek-r1-2026) — die sechs Distills nach Hardware-Stufe mit Benchmarks
+- [Bestes DeepSeek-Distill für Ihre GPU](/de/prompt-bites/best-deepseek-distill-for-your-gpu) — passen Sie Ihre Karte zu einem Distill plus dem Ollama-Befehl
+- [DeepSeek-R1-Distill VRAM-Spickzettel](/de/prompt-bites/deepseek-r1-distill-vram-cheatsheet) — jedes Distill nach Quant mit VRAM und Mindest-GPU
+- [DeepSeek-V3 Lokale Hardware-Anforderungen](/de/prompt-bites/deepseek-v3-local-hardware-requirements) — warum auch das 671B-V3-Chat-Modell zu Hause tabu ist
+- [Löst lokales DeepSeek das China-Datenproblem?](/de/local-llms/deepseek-local-china-data-privacy-2026) — der Datenschutz-Blickwinkel beim Self-Hosting offener Gewichte
+- Aktualisiert am 19.10.2026: Referenztabelle der sechs Distills und die aktuelle DeepSeek-Generation ergänzt.
+- Aktualisiert am 18.12.2026: DeepSeeks veröffentlichte Werte für das volle R1 und die Distillate, die Veröffentlichung DeepSeek-V4.1-Flash, den Ollama-Tag für Llama-8B, vier Fragen und eine Quellenliste ergänzt.
+- Le vrai DeepSeek-R1 671B ne tourne pas chez vous, un distill oui. Ce que la distillation conserve, ce qu’elle perd et si cet écart compte pour vous.
+- **La distillation copie le raisonnement de DeepSeek-R1 (chaîne de pensée, auto-vérification, réflexion) sur de petits modèles Qwen ou Llama, mais pas la capacité brute ni l\'étendue du 671B.** En maths et logique locales, l\'écart est souvent faible ; en tâches très difficiles ou encyclopédiques, ré
+- R1 complet et modèles distillés de DeepSeek : scores publiés
+- Une base plus forte réduit l\'écart : DeepSeek-R1-0528-Qwen3-8B obtient 86.0 % sur AIME 2024 selon la fiche de modèle de DeepSeek.
+- Pour la réalité matérielle expliquant pourquoi le modèle complet est inaccessible chez soi, voir [Configuration matérielle locale de DeepSeek-V3](/fr/prompt-bites/deepseek-v3-local-hardware-requirements) — V3 est le frère modèle de chat avec la même empreinte de classe 671B.
+- **Version la plus récente : DeepSeek-V4.1-Flash.** DeepSeek a publié V4.1-Flash le 10/09/2026 et l\'a mis à jour le 14/12/2026. C\'est un modèle Mixture-of-Experts multimodal sous licence MIT avec 552B de paramètres dans le backbone (8B actifs au préremplissage, 16B au décodage), donc lui aussi de c
+- Schéma : les échantillons du R1 complet entraînent les distills
+- deepseek-r1:8b-llama-distill-q4_K_M (4.9 GB)
+- Graphique comparant le R1 complet aux distills 32B et 7B
+- R1 complet et modèles distillés de DeepSeek : scores publiés
+- **Sur les benchmarks publiés par DeepSeek, le distill 32B accuse un retard sur le R1 complet de 7.2 points sur AIME 2024, 3.0 sur MATH-500, 9.4 sur GPQA Diamond et 8.7 sur LiveCodeBench.** Le distill 7B est en retrait de 4.5 à 28.3 points. Le distill 70B devance le 32B sur MATH-500, GPQA Diamond et 
+- Scores pass@1 tels que publiés sur la fiche de modèle R1 de DeepSeek pour le R1 d\'origine ; non mesurés par PromptQuorum. La fiche présente le modèle complet et les distills dans des tableaux séparés et note le score LiveCodeBench du modèle complet en pass@1-COT. La version R1-0528 obtient 91.4 % s
+- **DeepSeek-R1-0528-Qwen3-8B montre qu\'une base plus forte réduit l\'écart de distillation : bâti sur Qwen3 8B avec le raisonnement du R1-0528 mis à jour, la fiche de modèle de DeepSeek lui attribue 86.0 % sur AIME 2024, environ 10 points de plus que la base Qwen3 8B.** Même classe de taille que le 
+- La leçon pour choisir un distill : du côté des petits modèles, préférez le modèle à la base plus forte et plus récente plutôt qu\'un distill plus ancien au même nombre de paramètres. Dans cette comparaison, une meilleure base compte plus que la taille brute.
+- **Exécutez chaque distill DeepSeek-R1 à une température de 0.6 (0.5–0.7 est sûr) sans prompt système — placez toutes les instructions dans le prompt utilisateur.** La fiche de modèle de DeepSeek indique cette plage de température pour éviter les répétitions sans fin et les sorties incohérentes.
+- Il utilise une base Qwen3 8B plus forte et le raisonnement du R1-0528 mis à jour, et la fiche de modèle de DeepSeek indique 86.0 % sur AIME 2024, environ 10 points au-dessus de la base Qwen3 8B à taille égale.
+- Les tags 1.5b, 7b, 14b, 32b et 70b correspondent aux distills Qwen ou Llama du même nom, et 671b est le R1 complet. Le tag 8b — que télécharge aussi un simple `ollama run deepseek-r1` — est DeepSeek-R1-0528-Qwen3-8B, pas le distill Llama-8B d\'origine. Le distill Llama-8B d\'origine a son propre tag
+- Non. La génération actuelle de DeepSeek est DeepSeek-V4 (Flash et Pro), publiée en poids ouverts. R1 et V3 sont des modèles de la génération précédente, et le journal des modifications de DeepSeek prévoyait l\'arrêt des noms d\'API deepseek-chat et deepseek-reasoner le 2026-07-24. Les distillations 
+- DeepSeek-R1 est-il lui-même un modèle distillé ?
+- Non. Selon la fiche de modèle de DeepSeek, R1 a été entraîné à partir de DeepSeek-V3-Base, avec des étapes d\'apprentissage par renforcement et des étapes d\'affinage supervisé. Les modèles dont le nom contient Distill sont ceux affinés sur des échantillons générés par R1.
+- Quel est l\'écart de benchmark entre le R1 complet et les modèles distillés de DeepSeek ?
+- Sur les scores AIME 2024 publiés par DeepSeek, le R1 complet atteint 79.8 %, le distill 32B 72.6 % et le distill 7B 55.5 %. Sur GPQA Diamond, les chiffres sont 71.5 %, 62.1 % et 49.1 %.
+- Faut-il exécuter deepseek-r1:7b ou deepseek-r1:8b ?
+- Le tag 7b est le distill sur base Qwen2.5-Math (4.7 GB). Le tag 8b est R1-0528-Qwen3-8B (5.2 GB), avec une base et une source de raisonnement plus récentes. DeepSeek annonce 55.5 % et 86.0 % sur AIME 2024, issus d\'évaluations distinctes : lisez l\'écart comme indicatif.
+- Puis-je utiliser les distills DeepSeek-R1 à des fins commerciales ?
+- La fiche de modèle de DeepSeek indique que la série R1 autorise l\'usage commercial et les œuvres dérivées sous licence MIT. La licence du modèle de base s\'applique aussi : Apache 2.0 pour les distills Qwen2.5, licence Llama 3.1 ou 3.3 pour ceux basés sur Llama. Vérifiez la licence de base avant de
+- [Fiche de modèle DeepSeek-R1 (Hugging Face)](https://huggingface.co/deepseek-ai/DeepSeek-R1) — Nombre de paramètres, modèles de base des distills, tableaux de benchmarks, licences et réglages.
+- [Fiche de modèle DeepSeek-R1-0528-Qwen3-8B](https://huggingface.co/deepseek-ai/DeepSeek-R1-0528-Qwen3-8B) — Le distill Qwen3-8B, son tableau d\'évaluation et la note sur le prompt système.
+- [Tags deepseek-r1 (bibliothèque Ollama)](https://ollama.com/library/deepseek-r1/tags) — Noms des tags et tailles de téléchargement.
+- [Journal des modifications de l\'API DeepSeek](https://api-docs.deepseek.com/updates) — Dates de publication de V4 et V4.1-Flash et annonce de retrait des anciens noms d\'API.
+- [Fiche de modèle DeepSeek-V4.1-Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash) — Architecture, nombre de paramètres et licence de la version la plus récente.
+- [Unsloth : DeepSeek-R1 dynamique en 1.58 bit](https://unsloth.ai/blog/deepseekr1-dynamic) — Taille et vitesse du build 1.58 bit du modèle complet.
+- [Meilleur modèle de raisonnement local 2026 : classement DeepSeek-R1](/fr/local-llms/best-local-reasoning-model-deepseek-r1-2026) — les six distills classés par palier matériel avec benchmarks
+- [Meilleur distill DeepSeek pour votre GPU](/fr/prompt-bites/best-deepseek-distill-for-your-gpu) — associez votre carte à un distill plus la commande Ollama
+- [Aide-mémoire VRAM des distills DeepSeek-R1](/fr/prompt-bites/deepseek-r1-distill-vram-cheatsheet) — chaque distill par quant avec VRAM et GPU minimal
+- [Configuration matérielle locale de DeepSeek-V3](/fr/prompt-bites/deepseek-v3-local-hardware-requirements) — pourquoi le modèle de chat V3 671B est aussi inaccessible chez soi
+- [DeepSeek local résout-il le problème des données chinoises ?](/fr/local-llms/deepseek-local-china-data-privacy-2026) — l\'angle confidentialité de l\'auto-hébergement de poids ouverts
+- Mis à jour le 19/10/2026 : ajout du tableau de référence des six distills et de la génération actuelle de DeepSeek.
+- Mis à jour le 18/12/2026 : ajout des scores publiés par DeepSeek pour le R1 complet et les distills, de la version DeepSeek-V4.1-Flash, du tag Ollama du Llama-8B, de quatre questions et d\'une liste de sources.
+- 本物の671BのDeepSeek-R1を自宅で動かすことはできません。動かせるのは、Qwen2.5またはLlama 3.1/3.3をベースに構築された蒸留版です。本記事では、蒸留が保持するもの（思考の連鎖、自己検証、再考）、失うもの（生の能力と知識の広さ）、そしてそのギャップがあなたの用途で問題になるかどうかを正確に解説します。DeepSeekの現行世代はDeepSeek-V4です。R1とその蒸留モデルは前世代ですが、蒸留モデルは引き続きローカルで利用できます。
+- **蒸留はDeepSeek-R1の推論の振る舞い（思考の連鎖、自己検証、再考）を小型のQwenまたはLlamaベースにコピーしますが、671Bモデルの生の能力と知識の広さはコピーできません。** ローカルの数学・論理では差は小さいことが多く、最難問や広い知識が必要な作業では実際の差になります。
+- 完全版R1とDeepSeek蒸留モデルの公開スコア比較
+- 「蒸留版」とは、完全版R1が生成した約800Kの推論トレースでファインチューニングされた、別個の小型モデル（Qwen2.5またはLlama 3.1/3.3ベース）です。
+- より強いベースがギャップを縮めます：DeepSeek-R1-0528-Qwen3-8BはDeepSeekのモデルカードによるとAIME 2024で86.0%です。
+- 完全版モデルが自宅では使えない背景にあるハードウェアの現実については、[DeepSeek-V3 ローカルハードウェア要件](/ja/prompt-bites/deepseek-v3-local-hardware-requirements)を参照してください。V3は同じ671Bクラスのフットプリントを持つチャットモデルの兄弟です。
+- **最新リリース：DeepSeek-V4.1-Flash。** DeepSeekは2026-09-10にV4.1-Flashを公開し、2026-12-14に更新しました。MITライセンスのマルチモーダルなMixture-of-Expertsモデルで、バックボーンは552Bパラメータ（プリフィル時は8B、デコード時は16Bがアクティブ）のため、これもサーバー級です。R1蒸留版の動かし方には何も影響しません。
+- DeepSeek-R1蒸留版とは、R1自体を縮小したコピーではなく、完全版R1の推論を模倣するようにファインチューニングされた既存の小型モデル（Qwen2.5またはLlama 3.1/3.3）です。
+- DeepSeekは、完全版R1が生成した約80万件の推論サンプルでQwen2.5とLlama 3.1/3.3のベースモデルをファインチューニングし、その推論スタイルを小型モデルへ移転しました。
+- 完全版R1のサンプルから小型の蒸留版を学習する流れ図
+- DeepSeek-R1蒸留ツリー：完全版671B R1が約80万件の推論サンプルを生成し、Qwen2.5ベース（1.5B〜32B）とLlama 3.1/3.3ベース（8B、70B）の6つの公式蒸留版をファインチューニング。すべてコンシューマーGPUで動作。
+- deepseek-r1:8b-llama-distill-q4_K_M (4.9 GB)
+- 完全版R1とDeepSeek蒸留モデルの公開スコア比較
+- **DeepSeekが公開したベンチマークでは、32B蒸留版は完全版R1に対し、AIME 2024で7.2ポイント、MATH-500で3.0、GPQA Diamondで9.4、LiveCodeBenchで8.7ポイント下回ります。** 7B蒸留版の差は4.5〜28.3ポイントです。70B蒸留版はMATH-500、GPQA Diamond、LiveCodeBenchで32Bを上回りますが、AIME 2024では下回ります。
+- 数値はDeepSeekのR1モデルカードに記載された元のR1のpass@1で、PromptQuorumの測定値ではありません。カードは完全版と蒸留版を別々の表に掲載し、完全版のLiveCodeBenchはpass@1-COTと表記しています。更新版のR1-0528は自身のカードでAIME 2024が91.4%です。元の6つの蒸留版は元のR1から作られました。これらは競技レベルの難しいテストです。日常的なタスクに関する本ページの記述はPromptQuorumの編集上の判断です。
+- **DeepSeek-R1-0528-Qwen3-8Bは、より強いベースが蒸留のギャップを縮めることを示します。更新版R1-0528の推論を備えたQwen3 8B上に構築され、DeepSeekのモデルカードではAIME 2024で86.0%と、ベースのQwen3 8Bより約10ポイント高いスコアです。** 元の8B蒸留版と同じサイズクラスでありながら、推論は明確に優れています。ベースがより良く、推論の出所がより新しいからです。
+- 蒸留版を選ぶ際の教訓：小型側では、同じパラメータ数の古い蒸留版よりも、より強く新しいベースのモデルを優先してください。この比較では、生のサイズよりも良いベースのほうが効いています。
+- **すべてのDeepSeek-R1蒸留版を温度0.6（0.5–0.7が安全）、システムプロンプトなしで実行し、すべての指示をユーザープロンプトに入れてください。** DeepSeekのモデルカードは、際限のない繰り返しや支離滅裂な出力を防ぐためにこの温度範囲を示しています。
+- いいえ。蒸留版は、R1の推論を約800Kのサンプルで模倣するようにファインチューニングされた別のベースモデル（Qwen2.5またはLlama 3.1/3.3）です。R1の推論スタイルは保持しますが、R1のパラメータは一切含みません。
+- より強いQwen3 8Bベースと更新版R1-0528の推論を用いるためです。DeepSeekのモデルカードではAIME 2024で86.0%と、同サイズのベースQwen3 8Bより約10ポイント上です。
+- 1.5b、7b、14b、32b、70bのタグは、それぞれ対応するQwenまたはLlamaベースの蒸留版に対応し、671bは完全版R1です。8bタグ（タグなしの`ollama run deepseek-r1`が取得するもの）は、元のLlama-8B蒸留版ではなくDeepSeek-R1-0528-Qwen3-8Bです。元のLlama-8B蒸留版には専用のタグ deepseek-r1:8b-llama-distill-q4_K_M があります。
+- いいえ。DeepSeekの現行世代は、オープンウェイトとして公開されたDeepSeek-V4（FlashとPro）です。R1とV3は前世代のモデルで、DeepSeekの変更履歴ではAPI名deepseek-chatとdeepseek-reasonerが2026-07-24に終了する予定とされていました。R1の蒸留モデルはこの通知で廃止されていない独立したオープンウェイトの公開物のため、引き続きローカルで動かせます。ただし、DeepSeekの最新ラインではなくなっています。この系列の最新リリースは、2026-12-14に更新されたDeepSeek-V4.1-Flashです。
+- いいえ。DeepSeekのモデルカードによると、R1はDeepSeek-V3-Baseを出発点に、強化学習の段階と教師ありファインチューニングの段階を含むパイプラインで学習されました。名前にDistillが付くモデルが、R1の生成したサンプルでファインチューニングされたものです。
+- DeepSeekの蒸留モデルはベンチマークで完全版R1にどれだけ及びませんか？
+- DeepSeekが公開したAIME 2024のスコアでは、完全版R1が79.8%、32B蒸留版が72.6%、7B蒸留版が55.5%です。GPQA Diamondではそれぞれ71.5%、62.1%、49.1%です。
+- deepseek-r1:7bと8bのどちらを動かすべきですか？
+- 7bタグはQwen2.5-Mathベースの蒸留版（4.7 GB）です。8bタグはR1-0528-Qwen3-8B（5.2 GB）で、ベースも推論の出所も新しいものです。DeepSeekはAIME 2024でそれぞれ55.5%と86.0%と報告していますが、別々の評価のため差は目安です。
+- DeepSeek-R1の蒸留版は商用利用できますか？
+- DeepSeekのモデルカードは、R1シリーズがMITライセンスで商用利用と派生物の作成を認めるとしています。ベースモデルのライセンスも適用されます。Qwen2.5系の蒸留版はApache 2.0、Llama系はLlama 3.1または3.3のライセンスです。出荷前にベースのライセンスを確認してください。
+- [DeepSeek-R1モデルカード（Hugging Face）](https://huggingface.co/deepseek-ai/DeepSeek-R1) — パラメータ数、蒸留版のベースモデル、ベンチマーク表、ライセンス、実行設定。
+- [DeepSeek-R1-0528-Qwen3-8Bモデルカード](https://huggingface.co/deepseek-ai/DeepSeek-R1-0528-Qwen3-8B) — Qwen3-8B蒸留版の評価表とシステムプロンプトに関する注記。
+- [deepseek-r1のタグ一覧（Ollamaライブラリ）](https://ollama.com/library/deepseek-r1/tags) — タグ名とダウンロードサイズ。
+- [DeepSeek APIの変更履歴](https://api-docs.deepseek.com/updates) — V4とV4.1-Flashの公開日、旧API名の終了告知。
+- [DeepSeek-V4.1-Flashモデルカード](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash) — 最新リリースの構造、パラメータ数、ライセンス。
+- [Unsloth：1.58ビット動的版DeepSeek-R1](https://unsloth.ai/blog/deepseekr1-dynamic) — 完全版モデルの1.58ビットビルドのサイズと速度。
+- [最良のローカル推論モデル2026：DeepSeek-R1ランキング](/ja/local-llms/best-local-reasoning-model-deepseek-r1-2026) — 6つの蒸留版をハードウェア階層別にベンチマーク付きでランク付け
+- [あなたのGPUに最適なDeepSeek蒸留版](/ja/prompt-bites/best-deepseek-distill-for-your-gpu) — お使いのカードを蒸留版に合わせ、Ollamaコマンドも紹介
+- [DeepSeek-R1蒸留版VRAMチートシート](/ja/prompt-bites/deepseek-r1-distill-vram-cheatsheet) — 各蒸留版を量子化別にVRAMと最小GPUで一覧
+- [DeepSeek-V3 ローカルハードウェア要件](/ja/prompt-bites/deepseek-v3-local-hardware-requirements) — 671BのV3チャットモデルも自宅では使えない理由
+- [ローカルのDeepSeekは中国データ問題を解決するか？](/ja/local-llms/deepseek-local-china-data-privacy-2026) — オープンウェイトをセルフホストするプライバシーの観点
+- 2026-10-19更新：6つの蒸留版の参照表と、DeepSeekの現行世代を追加しました。
+- 2026-12-18更新：DeepSeekが公開した完全版R1と蒸留版のスコア、DeepSeek-V4.1-Flashの公開、Llama-8BのOllamaタグ、4つの質問、出典一覧を追加しました。
+- 你无法在家运行真正的 671B DeepSeek-R1，能运行的是蒸馏版。本文准确说明蒸馏保留了什么、失去了什么，对比公开基准分数，并判断这一差距对你的使用场景是否重要。
+- **蒸馏把 DeepSeek-R1 的推理行为（思维链、自我验证、反思）复制到更小的 Qwen 或 Llama 基座上，但复制不了 671B 模型的原始能力与知识广度。** 本地数学和逻辑任务上差距通常很小，在前沿难度和需要广博知识的工作上则确实存在。
+- 完整 R1 与 DeepSeek 蒸馏模型：公开分数对比
+- 更强的基座会缩小差距：DeepSeek-R1-0528-Qwen3-8B 据 DeepSeek 的模型卡在 AIME 2024 上取得 86.0%。
+- 关于完整模型为何在家无法使用的硬件现实，参见 [DeepSeek-V3 本地硬件要求](/zh/prompt-bites/deepseek-v3-local-hardware-requirements)——V3 是同属 671B 级别占用的对话模型兄弟。
+- **最新发布：DeepSeek-V4.1-Flash。** DeepSeek 于 2026-09-10 发布 V4.1-Flash，并于 2026-12-14 更新。它是 MIT 许可的多模态混合专家模型，主干参数 552B（预填充时激活 8B，解码时激活 16B），因此同样属于服务器级。这对 R1 蒸馏版的运行方式没有任何影响。
+- deepseek-r1:8b-llama-distill-q4_K_M (4.9 GB)
+- 完整 R1 与 DeepSeek 蒸馏模型：公开分数对比
+- **在 DeepSeek 公布的基准上，32B 蒸馏版与完整 R1 相比，AIME 2024 低 7.2 分，MATH-500 低 3.0 分，GPQA Diamond 低 9.4 分，LiveCodeBench 低 8.7 分。** 7B 蒸馏版的差距为 4.5 至 28.3 分。70B 蒸馏版在 MATH-500、GPQA Diamond 和 LiveCodeBench 上高于 32B，但在 AIME 2024 上不如 32B。
+- 以上为 DeepSeek 的 R1 模型卡公布的原版 R1 pass@1 成绩，并非 PromptQuorum 实测。模型卡将完整模型与蒸馏版分列在不同表格中，完整模型的 LiveCodeBench 标为 pass@1-COT。更新版 R1-0528 在其自身模型卡上的 AIME 2024 为 91.4%；六个原始蒸馏版源自原版 R1。这些是竞赛级别的高难度测试；本页关于日常任务的说法是 PromptQuorum 的编辑判断。
+- **DeepSeek-R1-0528-Qwen3-8B 表明更强的基座会缩小蒸馏差距：它构建于 Qwen3 8B 之上，采用更新版 R1-0528 的推理，DeepSeek 的模型卡显示其 AIME 2024 为 86.0%，比基座 Qwen3 8B 高出约 10 分。** 与最初的 8B 蒸馏版同属一个尺寸级别，但推理明显更好——因为基座更好、推理来源更新。
+- 选择蒸馏版的启示：在小模型这一端，宁选基座更强、更新的模型，也不选同等参数量的较旧蒸馏版。在这组对比中，更好的基座比单纯的尺寸更重要。
+- **每个 DeepSeek-R1 蒸馏版都应在温度 0.6（0.5–0.7 安全）、不带系统提示词的情况下运行——把所有指令放进用户提示词。** DeepSeek 的模型卡给出这一温度范围，是为了防止无休止的重复和不连贯的输出。
+- 它使用更强的 Qwen3 8B 基座和更新版 R1-0528 的推理，DeepSeek 的模型卡显示其 AIME 2024 为 86.0%——在同等尺寸下比基座 Qwen3 8B 高出约 10 分。
+- 1.5b、7b、14b、32b 和 70b 标签对应相应的 Qwen 或 Llama 基座蒸馏版，671b 是完整 R1。8b 标签（不带标签的 `ollama run deepseek-r1` 拉取的也是它）是 DeepSeek-R1-0528-Qwen3-8B，而不是最初的 Llama-8B 蒸馏版。原版 Llama-8B 蒸馏版有单独的标签 deepseek-r1:8b-llama-distill-q4_K_M。
+- 不是。DeepSeek 当前一代是以开放权重发布的 DeepSeek-V4（Flash 与 Pro）。R1 与 V3 属于上一代模型，DeepSeek 的更新日志已将 API 名称 deepseek-chat 与 deepseek-reasoner 安排在 2026-07-24 停用。R1 蒸馏模型是独立发布的开放权重模型，该通知并未将其下线，因此仍可在本地运行，只是不再是 DeepSeek 最新一代产品。该系列的最新发布是 DeepSeek-V4.1-Flash，于 2026-12-14 更新。
+- DeepSeek是蒸馏的吗？R1 本身算蒸馏模型吗？
+- R1 本身不是。根据 DeepSeek 的模型卡，R1 以 DeepSeek-V3-Base 为起点，经由包含强化学习阶段和监督微调阶段的流程训练而成。名称中带 Distill 的模型才是在 R1 生成的样本上微调得到的。
+- DeepSeek 的蒸馏模型在基准上比完整 R1 落后多少？
+- 按 DeepSeek 公布的 AIME 2024 成绩，完整 R1 为 79.8%，32B 蒸馏版 72.6%，7B 蒸馏版 55.5%。GPQA Diamond 上依次为 71.5%、62.1% 和 49.1%。
+- 应该运行 deepseek-r1:7b 还是 deepseek-r1:8b？
+- 7b 标签是基于 Qwen2.5-Math 的蒸馏版（4.7 GB）。8b 标签是 R1-0528-Qwen3-8B（5.2 GB），基座和推理来源都更新。DeepSeek 报告二者在 AIME 2024 上分别为 55.5% 和 86.0%，但来自不同评测，差距仅供参考。
+- DeepSeek 的模型卡称 R1 系列在 MIT 许可下支持商业使用和衍生作品。基座模型的许可同样适用：Qwen2.5 蒸馏版为 Apache 2.0，基于 Llama 的版本适用 Llama 3.1 或 3.3 许可。发布产品前请核对基座许可。
+- [DeepSeek-R1 模型卡（Hugging Face）](https://huggingface.co/deepseek-ai/DeepSeek-R1) — 参数量、蒸馏版基座模型、基准表、许可与运行设置。
+- [DeepSeek-R1-0528-Qwen3-8B 模型卡](https://huggingface.co/deepseek-ai/DeepSeek-R1-0528-Qwen3-8B) — Qwen3-8B 蒸馏版及其评测表和系统提示词说明。
+- [deepseek-r1 标签列表（Ollama 模型库）](https://ollama.com/library/deepseek-r1/tags) — 标签名称与下载大小。
+- [DeepSeek API 更新日志](https://api-docs.deepseek.com/updates) — V4 与 V4.1-Flash 的发布日期及旧 API 名称的停用公告。
+- [DeepSeek-V4.1-Flash 模型卡](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash) — 最新发布版本的架构、参数量与许可。
+- [Unsloth：1.58 位动态量化 DeepSeek-R1](https://unsloth.ai/blog/deepseekr1-dynamic) — 完整模型 1.58 位版本的体积与速度。
+- [2026 最佳本地推理模型：DeepSeek-R1 排名](/zh/local-llms/best-local-reasoning-model-deepseek-r1-2026)——六个蒸馏版按硬件档次排名并附基准
+- [适合你 GPU 的最佳 DeepSeek 蒸馏版](/zh/prompt-bites/best-deepseek-distill-for-your-gpu)——把你的显卡匹配到一个蒸馏版并附 Ollama 命令
+- [DeepSeek-R1 蒸馏版显存速查表](/zh/prompt-bites/deepseek-r1-distill-vram-cheatsheet)——每个蒸馏版按量化列出显存与最低 GPU
+- [DeepSeek-V3 本地硬件要求](/zh/prompt-bites/deepseek-v3-local-hardware-requirements)——为什么 671B 的 V3 对话模型在家同样无法运行
+- [本地 DeepSeek 能解决中国数据问题吗？](/zh/local-llms/deepseek-local-china-data-privacy-2026)——自托管开源权重的隐私视角
+- 2026-10-19 更新：新增六个蒸馏版参考表与 DeepSeek 当前一代信息。
+- 2026-12-18 更新：新增 DeepSeek 公布的完整 R1 与蒸馏版分数、DeepSeek-V4.1-Flash 发布信息、Llama-8B 的 Ollama 标签、四个问题以及来源列表。
+- El DeepSeek-R1 671B real no corre en casa, pero un distill sí. Qué conserva la destilación, qué pierde y si esa brecha importa para tu caso de uso.
+- **La destilación copia el razonamiento de DeepSeek-R1 (cadena de pensamiento, autoverificación, reflexión) en modelos Qwen o Llama más pequeños, pero no la capacidad bruta ni la amplitud del 671B.** En matemáticas y lógica locales la brecha suele ser pequeña; en tareas de frontera y conocimiento amp
+- R1 completo y modelos destilados de DeepSeek: puntuaciones publicadas
+- Una base más fuerte reduce la brecha: DeepSeek-R1-0528-Qwen3-8B obtiene 86.0% en AIME 2024 según la ficha del modelo de DeepSeek.
+- Para la realidad de hardware detrás de por qué el modelo completo está fuera de alcance en casa, consulta [Requisitos de hardware local de DeepSeek-V3](/es/prompt-bites/deepseek-v3-local-hardware-requirements): V3 es el modelo de chat hermano con la misma huella de clase 671B.
+- **Lanzamiento más reciente: DeepSeek-V4.1-Flash.** DeepSeek publicó V4.1-Flash el 10-09-2026 y lo actualizó el 14-12-2026. Es un modelo Mixture-of-Experts multimodal con licencia MIT y 552B parámetros en el backbone (8B activos durante el prellenado y 16B durante la decodificación), así que también 
+- Diagrama: las muestras del R1 completo entrenan los distills
+- deepseek-r1:8b-llama-distill-q4_K_M (4.9 GB)
+- Gráfico que compara el R1 completo con los distills de 32B y 7B
+- R1 completo y modelos destilados de DeepSeek: puntuaciones publicadas
+- **En los benchmarks publicados por DeepSeek, el distill de 32B queda por detrás del R1 completo en 7.2 puntos en AIME 2024, 3.0 en MATH-500, 9.4 en GPQA Diamond y 8.7 en LiveCodeBench.** El distill de 7B queda entre 4.5 y 28.3 puntos por detrás. El distill de 70B supera al de 32B en MATH-500, GPQA D
+- Pass@1 según la ficha del modelo R1 de DeepSeek para el R1 original; no medido por PromptQuorum. La ficha presenta el modelo completo y los distills en tablas separadas y etiqueta el LiveCodeBench del modelo completo como pass@1-COT. El R1-0528 actualizado logra 91.4% en AIME 2024 según su propia fi
+- **DeepSeek-R1-0528-Qwen3-8B muestra que una base más fuerte reduce la brecha de destilación: construido sobre Qwen3 8B con razonamiento del R1-0528 actualizado, la ficha del modelo de DeepSeek le atribuye 86.0% en AIME 2024, unos 10 puntos por encima del Qwen3 8B base.** Misma clase de tamaño que el
+- La lección para elegir un distill: en el extremo pequeño, prefiere el modelo con la base más fuerte y nueva antes que un distill más antiguo del mismo número de parámetros. En esta comparación, una mejor base pesa más que el tamaño bruto.
+- **Ejecuta cada distill de DeepSeek-R1 a temperatura 0.6 (0.5–0.7 es seguro) sin prompt de sistema: pon todas las instrucciones en el prompt de usuario.** La ficha del modelo de DeepSeek indica este rango de temperatura para evitar repeticiones sin fin y salidas incoherentes.
+- Usa una base Qwen3 8B más fuerte y razonamiento del R1-0528 actualizado, y la ficha del modelo de DeepSeek indica 86.0% en AIME 2024: unos 10 puntos por encima del Qwen3 8B base con el mismo tamaño.
+- Las etiquetas 1.5b, 7b, 14b, 32b y 70b corresponden a los distills basados en Qwen o Llama del mismo tamaño, y 671b es el R1 completo. La etiqueta 8b —que también descarga un simple `ollama run deepseek-r1`— es DeepSeek-R1-0528-Qwen3-8B, no el distill Llama-8B original. El distill Llama-8B original 
+- No. La generación actual de DeepSeek es DeepSeek-V4 (Flash y Pro), publicada con pesos abiertos. R1 y V3 son modelos de la generación anterior, y el registro de cambios de DeepSeek programó para el 2026-07-24 la retirada de los nombres de API deepseek-chat y deepseek-reasoner. Las destilaciones de R
+- ¿Es DeepSeek-R1 en sí un modelo destilado?
+- No. Según la ficha del modelo de DeepSeek, R1 se entrenó a partir de DeepSeek-V3-Base en un proceso con fases de aprendizaje por refuerzo y fases de ajuste fino supervisado. Los modelos con Distill en el nombre son los ajustados con muestras generadas por R1.
+- ¿Cuánto se quedan atrás en benchmarks los modelos destilados de DeepSeek frente al R1 completo?
+- Según las puntuaciones de AIME 2024 publicadas por DeepSeek, el R1 completo alcanza 79.8%, el distill de 32B 72.6% y el de 7B 55.5%. En GPQA Diamond las cifras son 71.5%, 62.1% y 49.1%.
+- ¿Ejecuto deepseek-r1:7b o deepseek-r1:8b?
+- La etiqueta 7b es el distill basado en Qwen2.5-Math (4.7 GB). La etiqueta 8b es R1-0528-Qwen3-8B (5.2 GB), con una base y una fuente de razonamiento más nuevas. DeepSeek informa 55.5% y 86.0% en AIME 2024, de evaluaciones distintas, así que toma la diferencia como orientativa.
+- ¿Puedo usar comercialmente los distills de DeepSeek-R1?
+- La ficha del modelo de DeepSeek dice que la serie R1 permite el uso comercial y las obras derivadas bajo licencia MIT. También se aplica la licencia del modelo base: Apache 2.0 para los distills Qwen2.5 y la licencia Llama 3.1 o 3.3 para los basados en Llama. Revisa la licencia base antes de publica
+- [Ficha del modelo DeepSeek-R1 (Hugging Face)](https://huggingface.co/deepseek-ai/DeepSeek-R1) — Número de parámetros, modelos base de los distills, tablas de benchmarks, licencias y ajustes de ejecución.
+- [Ficha del modelo DeepSeek-R1-0528-Qwen3-8B](https://huggingface.co/deepseek-ai/DeepSeek-R1-0528-Qwen3-8B) — El distill Qwen3-8B, su tabla de evaluación y la nota sobre el prompt de sistema.
+- [Etiquetas de deepseek-r1 (biblioteca de Ollama)](https://ollama.com/library/deepseek-r1/tags) — Nombres de etiquetas y tamaños de descarga.
+- [Registro de cambios de la API de DeepSeek](https://api-docs.deepseek.com/updates) — Fechas de lanzamiento de V4 y V4.1-Flash y aviso de retirada de los antiguos nombres de API.
+- [Ficha del modelo DeepSeek-V4.1-Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash) — Arquitectura, número de parámetros y licencia del lanzamiento más reciente.
+- [Unsloth: DeepSeek-R1 dinámico de 1.58 bits](https://unsloth.ai/blog/deepseekr1-dynamic) — Tamaño y velocidad de la versión de 1.58 bits del modelo completo.
+- [Mejor modelo de razonamiento local 2026: DeepSeek-R1 clasificado](/es/local-llms/best-local-reasoning-model-deepseek-r1-2026): los seis distills clasificados por nivel de hardware con benchmarks
+- [Mejor distill de DeepSeek para tu GPU](/es/prompt-bites/best-deepseek-distill-for-your-gpu): empareja tu tarjeta con un distill más el comando de Ollama
+- [Chuleta de VRAM de los distills de DeepSeek-R1](/es/prompt-bites/deepseek-r1-distill-vram-cheatsheet): cada distill por cuantización con VRAM y GPU mínima
+- [Requisitos de hardware local de DeepSeek-V3](/es/prompt-bites/deepseek-v3-local-hardware-requirements): por qué el modelo de chat V3 671B también está fuera de alcance en casa
+- [¿Resuelve el DeepSeek local el problema de los datos de China?](/es/local-llms/deepseek-local-china-data-privacy-2026): el ángulo de privacidad de autoalojar pesos abiertos
+- Actualizado el 19-10-2026: se añadieron la tabla de referencia de los seis distills y la generación actual de DeepSeek.
+- Actualizado el 18-12-2026: se añadieron las puntuaciones publicadas por DeepSeek del R1 completo y los distills, el lanzamiento de DeepSeek-V4.1-Flash, la etiqueta de Ollama del Llama-8B, cuatro preguntas y una lista de fuentes.
+- DeepSeek-R1 vs distills 2026: o que você realmente perde
+- O DeepSeek-R1 671B real não roda em casa, mas um distill sim. Veja o que a destilação mantém, o que perde e se a diferença importa no seu caso.
+- **A destilação copia o raciocínio do DeepSeek-R1 (cadeia de pensamento, autoverificação, reflexão) para modelos Qwen ou Llama menores, mas não a capacidade bruta nem a amplitude do 671B.** Em matemática e lógica locais a diferença costuma ser pequena; em tarefas de fronteira e conhecimento amplo é r
+- R1 completo e modelos destilados da DeepSeek: notas publicadas
+- Uma base mais forte reduz a diferença: DeepSeek-R1-0528-Qwen3-8B alcança 86.0% no AIME 2024 segundo o cartão do modelo da DeepSeek.
+- Para a realidade de hardware por trás do motivo de o modelo completo ser inviável em casa, veja [Requisitos de hardware local do DeepSeek-V3](/pt/prompt-bites/deepseek-v3-local-hardware-requirements) — o V3 é o modelo de chat irmão com a mesma pegada de classe 671B.
+- **Lançamento mais recente: DeepSeek-V4.1-Flash.** A DeepSeek lançou o V4.1-Flash em 10/09/2026 e o atualizou em 14/12/2026. É um modelo Mixture-of-Experts multimodal com licença MIT e 552B parâmetros no backbone (8B ativos no preenchimento inicial e 16B na decodificação), portanto também é de classe
+- Diagrama: amostras do R1 completo treinam os distills menores
+- deepseek-r1:8b-llama-distill-q4_K_M (4.9 GB)
+- Gráfico comparando o R1 completo com os distills de 32B e 7B
+- R1 completo e modelos destilados da DeepSeek: notas publicadas
+- **Nos benchmarks publicados pela DeepSeek, o distill de 32B fica atrás do R1 completo em 7.2 pontos no AIME 2024, 3.0 no MATH-500, 9.4 no GPQA Diamond e 8.7 no LiveCodeBench.** O distill de 7B fica de 4.5 a 28.3 pontos atrás. O distill de 70B supera o de 32B no MATH-500, no GPQA Diamond e no LiveCod
+- Pass@1 conforme o cartão de modelo R1 da DeepSeek para o R1 original; não medido pela PromptQuorum. O cartão apresenta o modelo completo e os distills em tabelas separadas e rotula o LiveCodeBench do modelo completo como pass@1-COT. O R1-0528 atualizado marca 91.4% no AIME 2024 no próprio cartão; os
+- **O DeepSeek-R1-0528-Qwen3-8B mostra que uma base mais forte encolhe a diferença da destilação: construído sobre o Qwen3 8B com raciocínio do R1-0528 atualizado, o cartão do modelo da DeepSeek aponta 86.0% no AIME 2024, cerca de 10 pontos acima do Qwen3 8B base.** Mesma classe de tamanho do distill 
+- A lição para escolher um distill: na ponta pequena, prefira o modelo com a base mais forte e mais nova em vez de um distill mais antigo com a mesma contagem de parâmetros. Nesta comparação, uma base melhor pesa mais do que o tamanho bruto.
+- **Rode cada distill do DeepSeek-R1 em temperatura 0.6 (0.5–0.7 é seguro) sem prompt de sistema — coloque todas as instruções no prompt de usuário.** O cartão do modelo da DeepSeek indica essa faixa de temperatura para evitar repetições sem fim e saídas incoerentes.
+- Ele usa uma base Qwen3 8B mais forte e raciocínio do R1-0528 atualizado, e o cartão do modelo da DeepSeek aponta 86.0% no AIME 2024 — cerca de 10 pontos acima do Qwen3 8B base no mesmo tamanho.
+- As tags 1.5b, 7b, 14b, 32b e 70b correspondem aos distills baseados em Qwen ou Llama do mesmo tamanho, e 671b é o R1 completo. A tag 8b — que um simples `ollama run deepseek-r1` também baixa — é o DeepSeek-R1-0528-Qwen3-8B, não o distill Llama-8B original. O distill Llama-8B original tem a própria t
+- Não. A geração atual da DeepSeek é o DeepSeek-V4 (Flash e Pro), publicado com pesos abertos. R1 e V3 são modelos da geração anterior, e o changelog da DeepSeek programou para 2026-07-24 a descontinuação dos nomes de API deepseek-chat e deepseek-reasoner. As destilações do R1 são lançamentos de pesos
+- O próprio DeepSeek-R1 é um modelo destilado?
+- Não. Segundo o cartão de modelo da DeepSeek, o R1 foi treinado a partir do DeepSeek-V3-Base em um processo com etapas de aprendizado por reforço e etapas de ajuste fino supervisionado. Os modelos com Distill no nome são os ajustados com amostras geradas pelo R1.
+- Quanto os modelos destilados da DeepSeek ficam atrás do R1 completo nos benchmarks?
+- Nas notas do AIME 2024 publicadas pela DeepSeek, o R1 completo chega a 79.8%, o distill de 32B a 72.6% e o de 7B a 55.5%. No GPQA Diamond os números são 71.5%, 62.1% e 49.1%.
+- Devo rodar deepseek-r1:7b ou deepseek-r1:8b?
+- A tag 7b é o distill baseado no Qwen2.5-Math (4.7 GB). A tag 8b é o R1-0528-Qwen3-8B (5.2 GB), com base e fonte de raciocínio mais novas. A DeepSeek informa 55.5% e 86.0% no AIME 2024, de avaliações separadas, então leia a diferença como indicativa.
+- Posso usar comercialmente os distills do DeepSeek-R1?
+- O cartão de modelo da DeepSeek diz que a série R1 permite uso comercial e obras derivadas sob a licença MIT. A licença do modelo base também vale: Apache 2.0 para os distills Qwen2.5 e a licença Llama 3.1 ou 3.3 para os baseados em Llama. Confira a licença base antes de lançar o seu produto.
+- [Cartão do modelo DeepSeek-R1 (Hugging Face)](https://huggingface.co/deepseek-ai/DeepSeek-R1) — Contagem de parâmetros, modelos base dos distills, tabelas de benchmark, licenças e ajustes de execução.
+- [Cartão do modelo DeepSeek-R1-0528-Qwen3-8B](https://huggingface.co/deepseek-ai/DeepSeek-R1-0528-Qwen3-8B) — O distill Qwen3-8B, sua tabela de avaliação e a nota sobre o prompt de sistema.
+- [Tags do deepseek-r1 (biblioteca do Ollama)](https://ollama.com/library/deepseek-r1/tags) — Nomes das tags e tamanhos de download.
+- [Changelog da API da DeepSeek](https://api-docs.deepseek.com/updates) — Datas de lançamento do V4 e do V4.1-Flash e o aviso de descontinuação dos nomes antigos de API.
+- [Cartão do modelo DeepSeek-V4.1-Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash) — Arquitetura, contagem de parâmetros e licença do lançamento mais recente.
+- [Unsloth: DeepSeek-R1 dinâmico de 1.58 bits](https://unsloth.ai/blog/deepseekr1-dynamic) — Tamanho e velocidade da versão de 1.58 bits do modelo completo.
+- [Melhor modelo de raciocínio local 2026: DeepSeek-R1 no ranking](/pt/local-llms/best-local-reasoning-model-deepseek-r1-2026) — os seis distills classificados por nível de hardware com benchmarks
+- [Melhor distill do DeepSeek para a sua GPU](/pt/prompt-bites/best-deepseek-distill-for-your-gpu) — combine a sua placa de vídeo com um distill mais o comando do Ollama
+- [Tabela rápida de VRAM dos distills do DeepSeek-R1](/pt/prompt-bites/deepseek-r1-distill-vram-cheatsheet) — cada distill por quantização com VRAM e GPU mínima
+- [Requisitos de hardware local do DeepSeek-V3](/pt/prompt-bites/deepseek-v3-local-hardware-requirements) — por que o modelo de chat V3 671B também é inviável em casa
+- [O DeepSeek local resolve o problema dos dados da China?](/pt/local-llms/deepseek-local-china-data-privacy-2026) — o ângulo de privacidade de hospedar pesos abertos por conta própria
+- Atualizado em 19/10/2026: adicionadas a tabela de referência dos seis distills e a geração atual da DeepSeek.
+- Atualizado em 18/12/2026: adicionadas as notas publicadas pela DeepSeek para o R1 completo e os distills, o lançamento do DeepSeek-V4.1-Flash, a tag do Ollama do Llama-8B, quatro perguntas e uma lista de fontes.
+- **ينسخ التقطير سلوك التفكير لدى DeepSeek-R1 (سلسلة التفكير والتحقق الذاتي والتأمل) إلى نماذج أساسية أصغر من Qwen أو Llama، لكنه لا ينسخ القدرة الخام ولا اتساع النموذج الكامل بحجم 671B.** الفجوة صغيرة غالبًا في الرياضيات والمنطق محليًا، وحقيقية في المهام الأصعب والتي تتطلب معرفة واسعة.
+- R1 الكامل مقابل النماذج المقطّرة من DeepSeek: النتائج المنشورة
+- قاعدة أقوى تضيّق الفجوة: DeepSeek-R1-0528-Qwen3-8B يحقق 86.0% في AIME 2024 وفق بطاقة نموذج DeepSeek.
+- لمعرفة واقع العتاد وراء عدم إمكانية تشغيل النموذج الكامل في المنزل، راجع [متطلبات العتاد المحلي لـ DeepSeek-V3](/ar/prompt-bites/deepseek-v3-local-hardware-requirements) — V3 هو الشقيق نموذج المحادثة بالبصمة نفسها من فئة 671B.
+- **أحدث إصدار: DeepSeek-V4.1-Flash.** أصدرت DeepSeek نموذج V4.1-Flash في 2026-09-10 وحدّثته في 2026-12-14. وهو نموذج Mixture-of-Experts متعدد الوسائط برخصة MIT، بعمود فقري من 552B معامل (8B نشطة أثناء التعبئة المسبقة و16B أثناء فك الترميز)، لذا فهو أيضًا من فئة الخوادم. ولا يغيّر هذا شيئًا في طريقة ت
+- عايرت DeepSeek نماذج قاعدة Qwen2.5 وLlama 3.1/3.3 على نحو 800,000 عينة تفكير ولّدها R1 الكامل، ناقلةً أسلوب تفكيره إلى نماذج صغيرة.
+- مخطط: عينات R1 الكامل تدرّب النسخ المقطّرة الأصغر
+- شجرة تقطير DeepSeek-R1: يولّد النموذج الكامل R1 بحجم 671B نحو 800 ألف عينة استدلال تُستخدم لتحسين ست نسخ مقطّرة رسمية على قواعد Qwen2.5 (من 1.5B إلى 32B) وLlama 3.1/3.3 (8B و 70B)، وجميعها تعمل على وحدات معالجة رسومية استهلاكية.
+- deepseek-r1:8b-llama-distill-q4_K_M (4.9 GB)
+- رسم يقارن R1 الكامل بالنسختين المقطّرتين 32B و7B
+- R1 الكامل مقابل النماذج المقطّرة من DeepSeek: النتائج المنشورة
+- **في المعايير التي نشرتها DeepSeek، تتأخر نسخة 32B المقطّرة عن R1 الكامل بمقدار 7.2 نقطة في AIME 2024 و3.0 في MATH-500 و9.4 في GPQA Diamond و8.7 في LiveCodeBench.** وتتأخر نسخة 7B بما بين 4.5 و28.3 نقطة. وتتقدم نسخة 70B على 32B في MATH-500 وGPQA Diamond وLiveCodeBench، لكن ليس في AIME 2024.
+- قيم pass@1 كما وردت في بطاقة نموذج R1 من DeepSeek للإصدار الأصلي، وليست من قياس PromptQuorum. تعرض البطاقة النموذج الكامل والنسخ المقطّرة في جدولين منفصلين، وتصف نتيجة LiveCodeBench للنموذج الكامل بأنها pass@1-COT. يحقق الإصدار المحدَّث R1-0528 نسبة 91.4% في AIME 2024 وفق بطاقته؛ أما النسخ الست الأص
+- **يُظهر DeepSeek-R1-0528-Qwen3-8B أن قاعدة أقوى تقلّص فجوة التقطير: فهو مبني على Qwen3 8B مع تفكير من R1-0528 المُحدَّث، تذكر بطاقة نموذج DeepSeek أنه يحقق 86.0% في AIME 2024، أي نحو 10 نقاط فوق قاعدة Qwen3 8B.** الفئة نفسها من الحجم كالنسخة المقطّرة 8B الأصلية، مع تفكير أفضل بوضوح — لأن القاعدة أفض
+- الدرس عند اختيار نسخة مقطّرة: عند الطرف الصغير، فضّل النموذج ذا القاعدة الأقوى والأحدث على نسخة مقطّرة أقدم بالعدد نفسه من المعاملات. في هذه المقارنة، تهمّ القاعدة الأفضل أكثر من الحجم الخام.
+- **شغّل كل نسخة مقطّرة من DeepSeek-R1 عند درجة حرارة 0.6 (0.5–0.7 آمن) بدون مطالبة نظام — ضع كل التعليمات في مطالبة المستخدم.** تحدد بطاقة نموذج DeepSeek هذا النطاق لدرجة الحرارة لمنع التكرار اللانهائي والمخرجات غير المتماسكة.
+- يستخدم قاعدة Qwen3 8B أقوى وتفكيرًا من R1-0528 المُحدَّث، وتذكر بطاقة نموذج DeepSeek أنه يحقق 86.0% في AIME 2024 — نحو 10 نقاط فوق قاعدة Qwen3 8B بالحجم نفسه.
+- تقابل الوسوم 1.5b و7b و14b و32b و70b النسخ المقطّرة المبنية على Qwen أو Llama بالحجم نفسه، ويمثّل 671b نموذج R1 الكامل. أما الوسم 8b — وهو ما يسحبه أيضًا الأمر المجرّد `ollama run deepseek-r1` — فهو DeepSeek-R1-0528-Qwen3-8B، وليس النسخة المقطّرة الأصلية Llama-8B. ولنسخة Llama-8B المقطّرة الأصلية وس
+- لا. الجيل الحالي من DeepSeek هو DeepSeek-V4 (بنسختيه Flash وPro) المنشور بأوزان مفتوحة. R1 وV3 نموذجان من الجيل السابق، وقد أعلن سجل تغييرات DeepSeek عزمه إيقاف أسماء API‏ deepseek-chat وdeepseek-reasoner في 2026-07-24. أما نسخ R1 المقطّرة فهي إصدارات مفتوحة الأوزان مستقلة لم يُلغها هذا الإشعار، لذا
+- هل DeepSeek-R1 نفسه نموذج مقطَّر؟
+- لا. وفق بطاقة نموذج DeepSeek، دُرِّب R1 انطلاقًا من DeepSeek-V3-Base في مسار يضم مراحل تعلّم معزّز ومراحل معايرة مُشرف عليها. أما النماذج التي تحمل Distill في اسمها فهي التي عويرت على عينات ولّدها R1.
+- كم تتأخر النماذج المقطّرة من DeepSeek عن R1 الكامل في المعايير؟
+- وفق نتائج AIME 2024 التي نشرتها DeepSeek، يبلغ R1 الكامل 79.8%، ونسخة 32B المقطّرة 72.6%، ونسخة 7B المقطّرة 55.5%. وفي GPQA Diamond تكون الأرقام 71.5% و62.1% و49.1%.
+- هل أشغّل deepseek-r1:7b أم deepseek-r1:8b؟
+- الوسم 7b هو النسخة المقطّرة المبنية على Qwen2.5-Math (4.7 GB). والوسم 8b هو R1-0528-Qwen3-8B (5.2 GB) بقاعدة أحدث ومصدر تفكير أحدث. تذكر DeepSeek 55.5% و86.0% في AIME 2024 من تقييمين منفصلين، لذا اقرأ الفارق بوصفه تقريبيًا.
+- هل يمكنني استخدام نسخ DeepSeek-R1 المقطّرة تجاريًا؟
+- تذكر بطاقة نموذج DeepSeek أن سلسلة R1 تسمح بالاستخدام التجاري والأعمال المشتقة برخصة MIT. وتنطبق رخصة النموذج الأساسي أيضًا: Apache 2.0 للنسخ المبنية على Qwen2.5، ورخصة Llama 3.1 أو 3.3 للمبنية على Llama. تحقّق من رخصة القاعدة قبل إطلاق منتجك.
+- [بطاقة نموذج DeepSeek-R1 (Hugging Face)](https://huggingface.co/deepseek-ai/DeepSeek-R1) — أعداد المعاملات والنماذج الأساسية للنسخ المقطّرة وجداول المعايير والتراخيص وإعدادات التشغيل.
+- [بطاقة نموذج DeepSeek-R1-0528-Qwen3-8B](https://huggingface.co/deepseek-ai/DeepSeek-R1-0528-Qwen3-8B) — النسخة المقطّرة Qwen3-8B وجدول تقييمها وملاحظة مطالبة النظام.
+- [وسوم deepseek-r1 (مكتبة Ollama)](https://ollama.com/library/deepseek-r1/tags) — أسماء الوسوم وأحجام التنزيل.
+- [سجل تغييرات واجهة API من DeepSeek](https://api-docs.deepseek.com/updates) — تواريخ إصدار V4 وV4.1-Flash وإشعار إيقاف أسماء API القديمة.
+- [بطاقة نموذج DeepSeek-V4.1-Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash) — بنية أحدث إصدار وعدد معاملاته ورخصته.
+- [Unsloth: DeepSeek-R1 الديناميكي بدقة 1.58 بت](https://unsloth.ai/blog/deepseekr1-dynamic) — حجم وسرعة بناء 1.58 بت من النموذج الكامل.
+- [أفضل نموذج تفكير محلي 2026: تصنيف DeepSeek-R1](/ar/local-llms/best-local-reasoning-model-deepseek-r1-2026) — النسخ المقطّرة الست مصنّفة حسب فئة العتاد مع معايير
+- [أفضل نسخة DeepSeek مقطّرة لـ GPU لديك](/ar/prompt-bites/best-deepseek-distill-for-your-gpu) — طابق بطاقتك مع نسخة مقطّرة مع أمر Ollama
+- [ورقة VRAM المرجعية للنسخ المقطّرة من DeepSeek-R1](/ar/prompt-bites/deepseek-r1-distill-vram-cheatsheet) — كل نسخة مقطّرة حسب التكميم مع VRAM وأدنى GPU
+- [متطلبات العتاد المحلي لـ DeepSeek-V3](/ar/prompt-bites/deepseek-v3-local-hardware-requirements) — لماذا نموذج المحادثة V3 671B أيضًا غير متاح في المنزل
+- [هل يحل DeepSeek المحلي مشكلة بيانات الصين؟](/ar/local-llms/deepseek-local-china-data-privacy-2026) — زاوية الخصوصية في الاستضافة الذاتية للأوزان المفتوحة
+- حُدّثت في 2026-10-19: أُضيف جدول مرجعي للنسخ المقطّرة الست والجيل الحالي من DeepSeek.
+- حُدّثت في 2026-12-18: أُضيفت نتائج DeepSeek المنشورة لـ R1 الكامل والنسخ المقطّرة، وإصدار DeepSeek-V4.1-Flash، ووسم Ollama لنسخة Llama-8B، وأربعة أسئلة وقائمة مصادر.
+- **증류는 DeepSeek-R1의 추론 행동(사고의 연쇄, 자기 검증, 반성)을 더 작은 Qwen 또는 Llama 베이스 모델에 복사하지만, 671B 모델의 원시 역량과 폭까지는 복사하지 못합니다.** 로컬 수학·논리에서는 격차가 대개 작고, 최고 난도나 폭넓은 지식 작업에서는 분명합니다.
+- 완전 R1과 DeepSeek 증류 모델의 공개 점수 비교
+- 더 강한 베이스가 격차를 좁힙니다: DeepSeek-R1-0528-Qwen3-8B는 DeepSeek 모델 카드에 따르면 AIME 2024에서 86.0%를 기록합니다.
+- **최신 공개: DeepSeek-V4.1-Flash.** DeepSeek는 2026-09-10에 V4.1-Flash를 공개했고 2026-12-14에 업데이트했습니다. MIT 라이선스의 멀티모달 Mixture-of-Experts 모델로 백본 파라미터가 552B(프리필 시 8B, 디코딩 시 16B 활성)이므로 역시 서버급입니다. R1 증류 모델의 실행 방식에는 아무 변화가 없습니다.
+- 도식: 완전 R1의 샘플로 작은 디스틸을 학습
+- deepseek-r1:8b-llama-distill-q4_K_M (4.9 GB)
+- 완전 R1과 DeepSeek 증류 모델의 공개 점수 비교
+- **DeepSeek가 공개한 벤치마크에서 32B 디스틸은 완전 R1보다 AIME 2024에서 7.2점, MATH-500에서 3.0점, GPQA Diamond에서 9.4점, LiveCodeBench에서 8.7점 낮습니다.** 7B 디스틸의 격차는 4.5~28.3점입니다. 70B 디스틸은 MATH-500, GPQA Diamond, LiveCodeBench에서 32B를 앞서지만 AIME 2024에서는 그렇지 않습니다.
+- DeepSeek의 R1 모델 카드에 보고된 원래 R1의 pass@1 값이며 PromptQuorum의 측정값이 아닙니다. 카드는 완전 모델과 디스틸을 별도 표에 싣고, 완전 모델의 LiveCodeBench는 pass@1-COT로 표기합니다. 업데이트된 R1-0528은 자체 카드에서 AIME 2024 91.4%이며, 원래의 여섯 디스틸은 원래 R1에서 만들어졌습니다. 이는 경시 수준의 어려운 시험이며, 일상 작업에 대한 이 페이지의 설명은 PromptQuorum의 편집상 판단입니다.
+- **DeepSeek-R1-0528-Qwen3-8B는 더 강한 베이스가 증류 격차를 줄임을 보여줍니다. 업데이트된 R1-0528의 추론을 갖춘 Qwen3 8B 위에 만들어져 DeepSeek 모델 카드에 따르면 AIME 2024에서 86.0%로, 베이스 Qwen3 8B보다 약 10점 높습니다.** 원래 8B 디스틸과 같은 크기 등급이면서도 추론이 확연히 더 낫습니다 — 베이스가 더 좋고 추론 소스가 더 새롭기 때문입니다.
+- 디스틸 선택의 교훈: 소형 영역에서는 같은 파라미터 수의 오래된 디스틸보다 더 강하고 새로운 베이스의 모델을 택하십시오. 이 비교에서는 원시 크기보다 더 나은 베이스가 더 중요합니다.
+- **모든 DeepSeek-R1 디스틸을 온도 0.6(0.5–0.7이 안전)으로, 시스템 프롬프트 없이 실행하고 모든 지시는 사용자 프롬프트에 넣으십시오.** DeepSeek 모델 카드는 끝없는 반복과 일관성 없는 출력을 막기 위해 이 온도 범위를 제시합니다.
+- 더 강한 Qwen3 8B 베이스와 업데이트된 R1-0528의 추론을 사용하여 DeepSeek 모델 카드에 따르면 AIME 2024에서 86.0%입니다 — 같은 크기의 베이스 Qwen3 8B보다 약 10점 높습니다.
+- 1.5b, 7b, 14b, 32b, 70b 태그는 같은 크기의 Qwen 또는 Llama 기반 디스틸에 해당하고, 671b는 완전한 R1입니다. 8b 태그(태그 없는 `ollama run deepseek-r1`이 받는 것도 이것)는 원래의 Llama-8B 디스틸이 아니라 DeepSeek-R1-0528-Qwen3-8B입니다. 원래의 Llama-8B 디스틸에는 별도 태그 deepseek-r1:8b-llama-distill-q4_K_M이 있습니다.
+- 아닙니다. DeepSeek의 현재 세대는 오픈 웨이트로 공개된 DeepSeek-V4(Flash 및 Pro)입니다. R1과 V3는 이전 세대 모델이며, DeepSeek 변경 로그는 API 이름 deepseek-chat과 deepseek-reasoner를 2026-07-24에 종료하기로 예고했습니다. R1 증류 모델은 이 공지로 폐기되지 않은 별도의 오픈 웨이트 공개물이므로 계속 로컬에서 실행할 수 있으나, 더 이상 DeepSeek의 최신 라인은 아닙니다. 이 계열의 최신 공개는 2026-12-14에 업데이트된 DeepSeek-V4.1
+- DeepSeek-R1 자체도 증류 모델입니까?
+- 아닙니다. DeepSeek 모델 카드에 따르면 R1은 DeepSeek-V3-Base에서 출발해 강화 학습 단계와 지도 파인튜닝 단계를 포함한 파이프라인으로 학습되었습니다. 이름에 Distill이 붙은 모델이 R1이 생성한 샘플로 파인튜닝된 것입니다.
+- DeepSeek의 증류 모델은 벤치마크에서 완전 R1에 얼마나 뒤처집니까?
+- DeepSeek가 공개한 AIME 2024 점수에서 완전 R1은 79.8%, 32B 디스틸은 72.6%, 7B 디스틸은 55.5%입니다. GPQA Diamond에서는 각각 71.5%, 62.1%, 49.1%입니다.
+- deepseek-r1:7b와 8b 중 무엇을 실행해야 합니까?
+- 7b 태그는 Qwen2.5-Math 기반 디스틸(4.7 GB)입니다. 8b 태그는 R1-0528-Qwen3-8B(5.2 GB)로 베이스와 추론 소스가 더 새롭습니다. DeepSeek는 AIME 2024에서 각각 55.5%와 86.0%를 보고하지만 별도 평가이므로 격차는 참고용입니다.
+- DeepSeek-R1 증류 모델을 상업적으로 사용할 수 있습니까?
+- DeepSeek 모델 카드는 R1 시리즈가 MIT 라이선스로 상업적 사용과 파생물 제작을 허용한다고 밝힙니다. 베이스 모델의 라이선스도 적용됩니다. Qwen2.5 디스틸은 Apache 2.0, Llama 기반은 Llama 3.1 또는 3.3 라이선스입니다. 제품을 출시하기 전에 베이스 라이선스를 확인하십시오.
+- [DeepSeek-R1 모델 카드(Hugging Face)](https://huggingface.co/deepseek-ai/DeepSeek-R1) — 파라미터 수, 디스틸 베이스 모델, 벤치마크 표, 라이선스, 실행 설정.
+- [DeepSeek-R1-0528-Qwen3-8B 모델 카드](https://huggingface.co/deepseek-ai/DeepSeek-R1-0528-Qwen3-8B) — Qwen3-8B 디스틸의 평가 표와 시스템 프롬프트 안내.
+- [deepseek-r1 태그 목록(Ollama 라이브러리)](https://ollama.com/library/deepseek-r1/tags) — 태그 이름과 다운로드 크기.
+- [DeepSeek API 변경 로그](https://api-docs.deepseek.com/updates) — V4와 V4.1-Flash의 공개일 및 기존 API 이름 종료 공지.
+- [DeepSeek-V4.1-Flash 모델 카드](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash) — 최신 공개 모델의 구조, 파라미터 수, 라이선스.
+- [Unsloth: 1.58비트 동적 DeepSeek-R1](https://unsloth.ai/blog/deepseekr1-dynamic) — 완전 모델의 1.58비트 빌드 크기와 속도.
+- 2026-10-19 업데이트: 여섯 디스틸 참조 표와 DeepSeek의 현재 세대 정보를 추가했습니다.
+- 2026-12-18 업데이트: DeepSeek가 공개한 완전 R1과 디스틸의 점수, DeepSeek-V4.1-Flash 공개, Llama-8B의 Ollama 태그, 네 가지 질문과 출처 목록을 추가했습니다.
+
+## 2026-12-18: justification for removed or replaced lines (read line by line, same change in all 9 locales unless noted)
+- leadAnswerBlock: replaced because it was over the 25-50 word limit. Dropped "Qwen2.5 or Llama 3.1/3.3" versions and the sentence "You keep the way R1 thinks; you lose some of what it knows..."; the same points stay in the intro, TL;DR, FAQ and the kept/lost sections.
+- Llama-8B table cell "No dedicated tag (see note)": factually wrong. The Ollama library has deepseek-r1:8b-llama-distill-q4_K_M (4.9 GB). Replaced with the tag; the tag FAQ gained one sentence naming it.
+- Two updateLog entries dated 2026-10-19: they narrated corrections (PAGE_UPDATER anti-pattern 11). Replaced with one short additive entry for that date and one for 2026-12-18.
+- Last FAQ, Ollama-tag FAQ, coreConfusion: text only extended, nothing removed.
+- ja and ar: "Llama 3" changed to "Llama 3.1/3.3" for parity with EN.
+- de, fr, ja, zh, es, pt, ar: the six internal links gained the locale prefix (same targets, same anchor text). These account for most REMOVED lines in the script output.
+- dateModified, quickAnswerTop.updatedDate and current_models_mentioned: date and model-list updates.
+- Risk-gate fixes (all 9 locales, TL;DR, R1-0528 section, one FAQ): "leads open 8B models on AIME 2024" had no source and was replaced by the 86.0% figure from DeepSeek's model card; "capability per gigabyte is rising faster..." (unsourced trend) was narrowed to this comparison; unsourced temperature thresholds ("near 0 or above ~0.8") were replaced by the reason the model card itself gives; the benchmark note gained one sentence separating the test scores from the editorial judgment about everyday tasks.
+- seoTitle (pt): "o que você perde" became "o que você realmente perde" (46 to 56 characters, now matches the H1 and hero wording and the 48-58 budget).
+- metaDescription (de, fr, es, pt, zh): rewritten to fit the length budget; same claims (cannot run the full model, can run a distill, what is kept, lost, whether it matters).
+- Both diagrams gained a short imageAlt in all 9 locales; the captions are unchanged by this.
