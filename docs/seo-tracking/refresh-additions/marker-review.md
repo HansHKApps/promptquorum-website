@@ -535,3 +535,12 @@
 - [pypi.org/project/marker-pdf](https://pypi.org/project/marker-pdf/): 패키지 버전과 의존성(${formatDisplayDate('2026-12-18', 'ko')} 조회).
 - [datalab.to/pricing](https://www.datalab.to/pricing): 호스팅 API 요금(${formatDisplayDate('2026-12-18', 'ko')} 조회).
 - [datalab.to/terms/privacy](https://www.datalab.to/terms/privacy): 개인정보 처리방침(${formatDisplayDate('2026-12-18', 'ko')} 조회).
+
+## 2026-12-18 (vs origin/main)
+- Verarbeitet Marker deutschsprachige PDFs?
+- Laut README konvertiert Marker Dateien in allen Sprachen. Im Modus \`fast\` (Standard auf CPU) kommt Indra OCR zum Einsatz, das laut eigener README Sprachen mit lateinischer Schrift unterstützt und Deutsch nicht zu den Sprachen mit Diakritika-Problemen zählt; \`balanced\` und \`vllm\` nutzen das Mod
+- [Surya-Benchmarks](https://github.com/datalab-to/surya/blob/master/docs/benchmarks.md) und [Indra OCR](https://github.com/datalab-to/indra-ocr): Werte je Sprache und unterstützte Sprachen (abgerufen am ${formatDisplayDate('2026-12-18', 'de')}).
+- READMEでは、あらゆる言語のファイルを変換できるとされています。\`balanced\`モード（CUDA GPUの既定）は、日中韓などラテン文字以外のページをSurya 2.5モデルに送ります。CPUの\`fast\`モードはIndra OCRを使い、IndraのREADMEは対応言語に日本語を挙げています。現在のREADMEのオプション一覧に言語指定の\`--langs\`はないため、これを使う古い手順はそのまま使わないでください。PDFの文字が化ける場合は、\`--force_ocr\`で全ページをOCRします。開発元の91言語の社内ベンチマークでは、Surya 2.5の合格率は日本語
+- [Suryaのベンチマーク](https://github.com/datalab-to/surya/blob/master/docs/benchmarks.md)と[Indra OCR](https://github.com/datalab-to/indra-ocr)：言語別の数値と対応言語（${formatDisplayDate('2026-12-18', 'ja')}参照）。
+- README에 따르면 모든 언어의 파일을 변환합니다. \`balanced\` 모드(CUDA GPU 기본)는 한중일을 비롯한 비라틴 문자 페이지를 Surya 2.5 모델로 보냅니다. CPU의 \`fast\` 모드는 Indra OCR을 사용하며, Indra의 README에는 지원 언어에 한국어가 포함되어 있습니다. 현재 README의 옵션 목록에는 언어를 지정하는 \`--langs\`가 없으므로, 이 옵션을 쓰는 예전 안내는 그대로 따르지 마세요. PDF의 텍스트가 깨져 나오면 \`--force_ocr\`로 전체 페이지에 OCR을 적용
+- [Surya 벤치마크](https://github.com/datalab-to/surya/blob/master/docs/benchmarks.md) 및 [Indra OCR](https://github.com/datalab-to/indra-ocr): 언어별 수치와 지원 언어(${formatDisplayDate('2026-12-18', 'ko')} 조회).
