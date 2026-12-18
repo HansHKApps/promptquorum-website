@@ -6,7 +6,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     designSkin: 'hub',
     theme: 'Tool Comparisons',
     heroImage: '/images/best-pii-redaction-tool-local-llm-overview-hero-en.webp',
-    title: "Best Local PII Redaction Tool or Library for LLMs?",
+    title: 'PII Redaction Library for LLMs',
     seoTitle: 'LLM PII Redaction: Local Redaction Library Guide',
     metaDescription: 'LLM PII redaction on your own hardware: which redaction library fits your data, when to use regex, NER or an LLM, and how to check model output.',
     publishDate: '2026-07-15',
@@ -21,7 +21,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     affiliatePage: true,
     siblingBites: ['best-local-llm-legal-medical-privacy', 'can-local-llm-help-gdpr'],
     is_living_page: false,
-    leadAnswerBlock: '<strong>For local LLMs, run a dedicated redaction tool (pattern rules plus named-entity recognition) as its own step before the model, instead of relying on a system prompt.</strong> You can test that step separately, but no detector finds everything, so measure misses on your own data.',
+    leadAnswerBlock: '<strong>For a local LLM, cut PII out in a step of its own, before the model.</strong> No tool finds it all, so test it on your data.',
     quickAnswerTop: {
       en: {
         question: 'What is the best local tool for redacting PII from LLM inputs and outputs?',
@@ -39,6 +39,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
+          'Redact before the model sees text',
           'A dedicated redaction tool (pattern rules plus NER) is a safer default than a prompt instruction, because you can test it separately; no detector finds everything',
           'Structure redaction as a separate pipeline step — redact before the LLM sees sensitive text, not as part of the LLM\'s own task',
           'When redaction tool, LLM, mapping and logs all run on your own machine, personal data is not sent to a cloud provider',
@@ -99,15 +100,15 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { 'Data type': 'API keys, tokens', 'First detector': 'Secret scanner', 'Why': 'Not typical PII categories' },
           { 'Data type': 'Context-dependent details', 'First detector': 'LLM as a second pass', 'Why': 'Meaning depends on the sentence' },
         ],
-        content: ['For text in other languages, check the model and recognizers for each language. Chinese and Japanese input can produce full-width characters that ASCII patterns miss; Presidio documents a [text normalizer](https://github.com/data-privacy-stack/presidio/blob/main/docs/analyzer/text_normalization.md) for this.'],
+        content: ['For text in other languages, check the model and recognizers for each language. Chinese and Japanese input can produce full-width characters that ASCII patterns miss; Presidio documents an optional [text normalizer](https://github.com/data-privacy-stack/presidio/blob/main/docs/analyzer/text_normalization.md) for this.'],
       },
       redactionLibraries: {
         id: 'redaction-libraries',
         title: "Local Redaction Libraries to Evaluate",
         content: [
-          "<strong>Open-source redaction libraries that run on your own machine are the natural starting point for a local pipeline, because no text is sent to a cloud service.</strong> Three commonly used options take different approaches:",
+          "<strong>Open-source redaction libraries that run on your own machine are the natural starting point for a local pipeline, because, when configured to run locally, no text is sent to a cloud service.</strong> Three commonly used options take different approaches:",
           '**[Presidio](https://github.com/data-privacy-stack/presidio)** (MIT license) combines pattern-based recognizers (regular expressions and checksums) with a configurable NLP engine for names and locations, and includes an anonymizer that replaces detected spans with placeholders. It moved from Microsoft to community governance under Data Privacy Stack. Its default setup covers English, and the project warns that it cannot guarantee finding all sensitive data.',
-          '**[GLiNER](https://github.com/urchade/GLiNER)-based PII models** are named-entity models that accept a list of entity labels and can serve as the detection engine inside a pipeline. Licenses and languages differ: the [gliner_multi_pii-v1 card](https://huggingface.co/urchade/gliner_multi_pii-v1) lists Apache-2.0 and English, French, German, Spanish, Portuguese and Italian, while [NVIDIA\'s gliner-PII](https://huggingface.co/nvidia/gliner-PII) lists English under the NVIDIA Open Model License.',
+          '**[GLiNER](https://github.com/urchade/GLiNER)-based PII models** are named-entity models that accept a list of entity labels and can serve as the detection engine inside a pipeline. Licenses and languages differ: the [gliner_multi_pii-v1 card](https://huggingface.co/urchade/gliner_multi_pii-v1) lists Apache-2.0 and English, French, German, Spanish, Portuguese and Italian, while [NVIDIA\'s gliner-PII](https://huggingface.co/nvidia/gliner-PII) lists English under the NVIDIA Open Model License. Check each model card before commercial use.',
           '**[scrubadub](https://github.com/LeapBeyond/scrubadub)** is a Python library with a pluggable pipeline of detectors and post-processors for free text. PyPI has shown no newer release than 2.0.1 for more than three years, so check maintenance before you depend on it.',
           "Whichever you choose, measure recall on a sample of your own data — including partial addresses and unusual identifiers — before relying on it.",
         ],
@@ -118,7 +119,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '**Number the placeholders:** use tokens such as [PERSON_1] and [PERSON_2] so the model can tell people apart.',
           '**Keep one mapping per request or session:** if numbering restarts in a second call, restoring values can insert the wrong one.',
-          '**Protect the mapping like the original data:** it turns placeholders back into personal data.',
+          '**Protect the mapping like the original data:** it links placeholders back to real people.',
           '**Redact permanently when the value is never needed again:** then store no mapping at all.',
           '**Do not call reversible placeholders anonymous:** under [GDPR Recital 26](https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng), pseudonymised data that can be linked to a person with additional information is still personal data.',
         ],
@@ -208,7 +209,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: "Which redaction software works without the cloud?",
-            a: "Open-source libraries such as Presidio, scrubadub, and GLiNER-based models run on your own hardware. After the one-time download of their dependencies and models, they need no network connection — confirm this by running the pipeline with networking disabled.",
+            a: "Presidio, scrubadub and GLiNER-based models run on your own hardware (check each model\'s licence). After the one-time download of their dependencies and models, they need no network connection — confirm this by running the pipeline with networking disabled.",
           },
           {
             q: "How do I detect PII in LLM output?",
@@ -238,7 +239,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     designSkin: 'hub',
     theme: 'Tool Comparisons',
     heroImage: '/images/best-pii-redaction-tool-local-llm-overview-hero-de.webp',
-    title: "Bestes lokales PII-Schwärzungs-Tool oder -Bibliothek für LLMs?",
+    title: 'PII-Schwärzung im LLM',
     seoTitle: 'PII-Schwärzung für LLMs: lokale Bibliotheken wählen',
     metaDescription: 'PII-Schwärzung für LLMs auf eigener Hardware: welche Bibliothek zu Ihren Daten passt, wann Regex, NER oder LLM, und wie Sie Modellausgaben prüfen.',
     publishDate: '2026-07-15',
@@ -252,7 +253,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     affiliateDisclosure: true,
     siblingBites: ['best-local-llm-legal-medical-privacy', 'can-local-llm-help-gdpr'],
     is_living_page: false,
-    leadAnswerBlock: '<strong>Lassen Sie bei lokalen LLMs ein dediziertes Schwärzungs-Tool (Musterregeln plus Entitätserkennung) als eigenen Schritt vor dem Modell laufen, statt sich auf einen System-Prompt zu verlassen.</strong> Diesen Schritt können Sie separat testen; kein Detektor findet alles, also messen Sie Fehltreffer an eigenen Daten.',
+    leadAnswerBlock: '<strong>Bei lokalen LLMs gilt: erst die PII raus, dann der Text an das Modell.</strong> Kein Tool findet alles, also bitte gut mit eigenen Daten testen.',
     quickAnswerTop: {
       de: {
         question: 'Was ist das beste lokale Tool zur Schwärzung von PII aus LLM-Ein- und -Ausgaben?',
@@ -270,6 +271,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
+          'Vor dem Modell schwärzen',
           'Ein dediziertes Schwärzungs-Tool (Musterregeln plus NER) ist der sicherere Standard als eine Prompt-Anweisung, weil Sie es separat testen können; kein Detektor findet alles',
           'Schwärzung als separaten Pipeline-Schritt strukturieren — schwärzen, bevor das LLM sensiblen Text sieht, nicht als Teil der eigentlichen LLM-Aufgabe',
           'Laufen Schwärzungs-Tool, LLM, Zuordnung und Logs auf Ihrem eigenen Rechner, werden keine personenbezogenen Daten an einen Cloud-Anbieter gesendet',
@@ -312,7 +314,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         columns: ['Ihre Daten', 'Bibliothek zum Prüfen', 'Gut zu wissen'],
         rows: [
           { 'Ihre Daten': 'Freitext an ein LLM', 'Bibliothek zum Prüfen': '[Presidio](https://github.com/data-privacy-stack/presidio) / [GLiNER](https://github.com/urchade/GLiNER)', 'Gut zu wissen': 'Erkennt Entitäten; selbst testen' },
-          { 'Ihre Daten': 'API-Schlüssel, Passwörter', 'Bibliothek zum Prüfen': '[Gitleaks](https://github.com/gitleaks/gitleaks)', 'Gut zu wissen': 'Liest stdin; funktional fertig' },
+          { 'Ihre Daten': 'API-Schlüssel, Passwörter', 'Bibliothek zum Prüfen': '[Gitleaks](https://github.com/gitleaks/gitleaks)', 'Gut zu wissen': 'Liest stdin; keine neuen Funktionen' },
           { 'Ihre Daten': 'PDF-Dateien', 'Bibliothek zum Prüfen': '[PyMuPDF](https://pymupdf.readthedocs.io/page.html)', 'Gut zu wissen': 'Bereiche markieren; AGPL/kommerziell' },
           { 'Ihre Daten': 'Text in Bildern', 'Bibliothek zum Prüfen': '[Presidio Image Redactor](https://github.com/data-privacy-stack/presidio/tree/main/presidio-image-redactor)', 'Gut zu wissen': 'Eigenes Presidio-Modul' },
           { 'Ihre Daten': 'Logs von .NET-Anwendungen', 'Bibliothek zum Prüfen': '[Microsoft-Redaction-Paket](https://learn.microsoft.com/en-us/dotnet/core/extensions/data-redaction)', 'Gut zu wissen': 'Schwärzt, was Sie klassifizieren' },
@@ -330,15 +332,15 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { 'Datentyp': 'API-Schlüssel, Tokens', 'Erster Detektor': 'Secret-Scanner', 'Grund': 'Keine typischen PII-Kategorien' },
           { 'Datentyp': 'Kontextabhängige Details', 'Erster Detektor': 'LLM als zweiter Durchgang', 'Grund': 'Bedeutung hängt vom Satz ab' },
         ],
-        content: ['Prüfen Sie für Texte in anderen Sprachen Modell und Erkenner je Sprache. Chinesische und japanische Eingabemethoden können Zeichen voller Breite erzeugen, die ASCII-Muster übersehen; Presidio dokumentiert dafür einen [Textnormalisierer](https://github.com/data-privacy-stack/presidio/blob/main/docs/analyzer/text_normalization.md).'],
+        content: ['Prüfen Sie für Texte in anderen Sprachen Modell und Erkenner je Sprache. Chinesische und japanische Eingabemethoden können Zeichen voller Breite erzeugen, die ASCII-Muster übersehen; Presidio dokumentiert dafür einen optionalen [Textnormalisierer](https://github.com/data-privacy-stack/presidio/blob/main/docs/analyzer/text_normalization.md).'],
       },
       redactionLibraries: {
         id: 'redaction-libraries',
         title: "Lokale Schwärzungs-Bibliotheken zum Prüfen",
         content: [
-          "<strong>Open-Source-Schwärzungs-Bibliotheken, die auf dem eigenen Rechner laufen, sind der natürliche Ausgangspunkt für eine lokale Pipeline, weil kein Text an einen Cloud-Dienst gesendet wird.</strong> Drei häufig genutzte Optionen verfolgen unterschiedliche Ansätze:",
+          "<strong>Open-Source-Schwärzungs-Bibliotheken, die auf dem eigenen Rechner laufen, sind der natürliche Ausgangspunkt für eine lokale Pipeline, weil bei lokaler Konfiguration kein Text an einen Cloud-Dienst gesendet wird.</strong> Drei häufig genutzte Optionen verfolgen unterschiedliche Ansätze:",
           '**[Presidio](https://github.com/data-privacy-stack/presidio)** (MIT-Lizenz) kombiniert musterbasierte Erkenner (reguläre Ausdrücke und Prüfsummen) mit einer konfigurierbaren NLP-Engine für Namen und Orte und enthält einen Anonymisierer, der erkannte Textstellen durch Platzhalter ersetzt. Das Projekt ist von Microsoft in eine Community-Verwaltung unter Data Privacy Stack übergegangen. Die Standardkonfiguration deckt Englisch ab, und das Projekt warnt, dass es nicht garantieren kann, alle sensiblen Daten zu finden.',
-          '**[GLiNER](https://github.com/urchade/GLiNER)-basierte PII-Modelle** sind Entitätserkennungs-Modelle, die eine Liste von Entitätsbezeichnungen akzeptieren und in einer Pipeline als Erkennungs-Engine dienen können. Lizenzen und Sprachen unterscheiden sich: Die [Model Card von gliner_multi_pii-v1](https://huggingface.co/urchade/gliner_multi_pii-v1) nennt Apache-2.0 sowie Englisch, Französisch, Deutsch, Spanisch, Portugiesisch und Italienisch, [NVIDIAs gliner-PII](https://huggingface.co/nvidia/gliner-PII) nennt Englisch unter der NVIDIA Open Model License.',
+          '**[GLiNER](https://github.com/urchade/GLiNER)-basierte PII-Modelle** sind Entitätserkennungs-Modelle, die eine Liste von Entitätsbezeichnungen akzeptieren und in einer Pipeline als Erkennungs-Engine dienen können. Lizenzen und Sprachen unterscheiden sich: Die [Model Card von gliner_multi_pii-v1](https://huggingface.co/urchade/gliner_multi_pii-v1) nennt Apache-2.0 sowie Englisch, Französisch, Deutsch, Spanisch, Portugiesisch und Italienisch, [NVIDIAs gliner-PII](https://huggingface.co/nvidia/gliner-PII) nennt Englisch unter der NVIDIA Open Model License. Prüfen Sie vor kommerzieller Nutzung die jeweilige Model Card.',
           '**[scrubadub](https://github.com/LeapBeyond/scrubadub)** ist eine Python-Bibliothek mit einer erweiterbaren Pipeline aus Detektoren und Nachbearbeitern für Freitext. Auf PyPI ist seit mehr als drei Jahren keine neuere Version als 2.0.1 erschienen, prüfen Sie daher die Wartung, bevor Sie darauf aufbauen.',
           "Messen Sie unabhängig von Ihrer Wahl die Trefferquote an einer Stichprobe Ihrer eigenen Daten — einschließlich teilweiser Adressen und ungewöhnlicher Identifikatoren —, bevor Sie sich darauf verlassen.",
         ],
@@ -349,7 +351,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '**Platzhalter nummerieren:** Verwenden Sie Token wie [PERSON_1] und [PERSON_2], damit das Modell Personen unterscheiden kann.',
           '**Eine Zuordnung je Anfrage oder Sitzung führen:** Beginnt die Nummerierung bei einem zweiten Aufruf neu, kann beim Zurücksetzen der falsche Wert eingefügt werden.',
-          '**Die Zuordnung wie die Originaldaten schützen:** Sie macht aus Platzhaltern wieder personenbezogene Daten.',
+          '**Die Zuordnung wie die Originaldaten schützen:** Sie verknüpft Platzhalter wieder mit echten Personen.',
           '**Endgültig schwärzen, wenn der Wert nie wieder gebraucht wird:** Speichern Sie dann gar keine Zuordnung.',
           '**Umkehrbare Platzhalter nicht als anonym bezeichnen:** Nach [Erwägungsgrund 26 der DSGVO](https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng) bleiben pseudonymisierte Daten, die sich mit zusätzlichen Informationen einer Person zuordnen lassen, personenbezogene Daten.',
         ],
@@ -439,7 +441,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: "Welche Schwärzungs-Software funktioniert ohne Cloud?",
-            a: "Open-Source-Bibliotheken wie Presidio, scrubadub und GLiNER-basierte Modelle laufen auf Ihrer eigenen Hardware. Nach dem einmaligen Download ihrer Abhängigkeiten und Modelle benötigen sie keine Netzwerkverbindung — prüfen Sie das, indem Sie die Pipeline bei deaktiviertem Netzwerk ausführen.",
+            a: "Presidio, scrubadub und GLiNER-basierte Modelle laufen auf Ihrer eigenen Hardware (Modelllizenz jeweils prüfen). Nach dem einmaligen Download ihrer Abhängigkeiten und Modelle benötigen sie keine Netzwerkverbindung — prüfen Sie das, indem Sie die Pipeline bei deaktiviertem Netzwerk ausführen.",
           },
           {
             q: "Wie erkenne ich PII in LLM-Ausgaben?",
@@ -469,7 +471,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     designSkin: 'hub',
     theme: 'Tool Comparisons',
     heroImage: '/images/best-pii-redaction-tool-local-llm-overview-hero-fr.webp',
-    title: "Meilleur outil ou bibliothèque locale d'anonymisation des PII pour les LLM ?",
+    title: 'Masquer les PII en LLM',
     seoTitle: 'Anonymisation PII pour LLM : bibliothèques locales',
     metaDescription: 'Anonymisation des PII pour LLM sur votre matériel : quelle bibliothèque choisir, quand utiliser regex, NER ou un LLM, et comment vérifier la sortie.',
     publishDate: '2026-07-15',
@@ -483,7 +485,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     affiliateDisclosure: true,
     siblingBites: ['best-local-llm-legal-medical-privacy', 'can-local-llm-help-gdpr'],
     is_living_page: false,
-    leadAnswerBlock: '<strong>Avec un LLM local, exécutez un outil d\'anonymisation dédié (règles de motifs et reconnaissance d\'entités) comme étape à part avant le modèle, sans compter sur un system prompt.</strong> Cette étape se teste séparément ; aucun détecteur ne trouve tout, mesurez donc les oublis sur vos données.',
+    leadAnswerBlock: '<strong>Avec un LLM local, retirez d\'abord les PII à part, avant le modèle.</strong> Aucun outil ne voit tout : testez-le bien sur vos propres données.',
     quickAnswerTop: {
       fr: {
         question: "Quel est le meilleur outil local pour anonymiser les PII dans les entrées et sorties LLM ?",
@@ -501,6 +503,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
+          'Anonymisez avant le modèle',
           'Un outil d\'anonymisation dédié (règles de motifs et NER) est un choix par défaut plus sûr qu\'une consigne de prompt, car il se teste à part ; aucun détecteur ne trouve tout',
           'Structurez l\'anonymisation comme une étape de pipeline distincte — anonymisez avant que le LLM ne voie le texte sensible, pas dans le cadre de la tâche du LLM lui-même',
           'Quand l\'outil, le LLM, la table de correspondance et les journaux tournent sur votre machine, aucune donnée personnelle n\'est envoyée à un fournisseur cloud',
@@ -546,7 +549,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { 'Vos données': 'Clés d\'API, mots de passe', 'Bibliothèque à évaluer': '[Gitleaks](https://github.com/gitleaks/gitleaks)', 'À savoir': 'Lit stdin ; fonctions figées' },
           { 'Vos données': 'Fichiers PDF', 'Bibliothèque à évaluer': '[PyMuPDF](https://pymupdf.readthedocs.io/page.html)', 'À savoir': 'Zones à marquer ; AGPL/commercial' },
           { 'Vos données': 'Texte dans des images', 'Bibliothèque à évaluer': '[Presidio Image Redactor](https://github.com/data-privacy-stack/presidio/tree/main/presidio-image-redactor)', 'À savoir': 'Module Presidio distinct' },
-          { 'Vos données': 'Journaux d\'applications .NET', 'Bibliothèque à évaluer': '[Paquet de masquage Microsoft](https://learn.microsoft.com/en-us/dotnet/core/extensions/data-redaction)', 'À savoir': 'Masque les données classifiées' },
+          { 'Vos données': 'Journaux d\'applications .NET', 'Bibliothèque à évaluer': '[Paquet de masquage Microsoft](https://learn.microsoft.com/en-us/dotnet/core/extensions/data-redaction)', 'À savoir': 'Masque ce que vous étiquetez' },
         ],
       },
       detectorChoice: {
@@ -561,15 +564,15 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { 'Type de données': 'Clés d\'API, jetons', 'Premier détecteur': 'Scanner de secrets', 'Pourquoi': 'Hors catégories PII usuelles' },
           { 'Type de données': 'Détails liés au contexte', 'Premier détecteur': 'LLM en seconde passe', 'Pourquoi': 'Le sens dépend de la phrase' },
         ],
-        content: ['Pour les textes dans d\'autres langues, vérifiez le modèle et les détecteurs pour chaque langue. La saisie chinoise et japonaise peut produire des caractères pleine chasse que les motifs ASCII manquent ; Presidio documente un [normaliseur de texte](https://github.com/data-privacy-stack/presidio/blob/main/docs/analyzer/text_normalization.md) pour ce cas.'],
+        content: ['Pour les textes dans d\'autres langues, vérifiez le modèle et les détecteurs pour chaque langue. La saisie chinoise et japonaise peut produire des caractères pleine chasse que les motifs ASCII manquent ; Presidio documente un [normaliseur de texte](https://github.com/data-privacy-stack/presidio/blob/main/docs/analyzer/text_normalization.md) optionnel pour ce cas.'],
       },
       redactionLibraries: {
         id: 'redaction-libraries',
         title: "Bibliothèques locales d'anonymisation à évaluer",
         content: [
-          "<strong>Les bibliothèques d'anonymisation open source qui s'exécutent sur votre propre machine sont le point de départ naturel d'un pipeline local, car aucun texte n'est envoyé à un service cloud.</strong> Trois options courantes adoptent des approches différentes :",
+          "<strong>Les bibliothèques d'anonymisation open source qui s'exécutent sur votre propre machine sont le point de départ naturel d'un pipeline local, car, configurées pour fonctionner en local, elles n'envoient aucun texte à un service cloud.</strong> Trois options courantes adoptent des approches différentes :",
           '**[Presidio](https://github.com/data-privacy-stack/presidio)** (licence MIT) associe des détecteurs à base de motifs (expressions régulières et sommes de contrôle) à un moteur NLP configurable pour les noms et les lieux, et inclut un anonymiseur qui remplace les passages détectés par des espaces réservés. Le projet est passé de Microsoft à une gouvernance communautaire sous Data Privacy Stack. Sa configuration par défaut couvre l\'anglais, et le projet avertit qu\'il ne peut pas garantir de trouver toutes les données sensibles.',
-          '**Les modèles PII basés sur [GLiNER](https://github.com/urchade/GLiNER)** sont des modèles de reconnaissance d\'entités qui acceptent une liste d\'étiquettes et peuvent servir de moteur de détection dans un pipeline. Licences et langues varient : la [fiche de gliner_multi_pii-v1](https://huggingface.co/urchade/gliner_multi_pii-v1) indique Apache-2.0 et l\'anglais, le français, l\'allemand, l\'espagnol, le portugais et l\'italien, tandis que [gliner-PII de NVIDIA](https://huggingface.co/nvidia/gliner-PII) indique l\'anglais sous la NVIDIA Open Model License.',
+          '**Les modèles PII basés sur [GLiNER](https://github.com/urchade/GLiNER)** sont des modèles de reconnaissance d\'entités qui acceptent une liste d\'étiquettes et peuvent servir de moteur de détection dans un pipeline. Licences et langues varient : la [fiche de gliner_multi_pii-v1](https://huggingface.co/urchade/gliner_multi_pii-v1) indique Apache-2.0 et l\'anglais, le français, l\'allemand, l\'espagnol, le portugais et l\'italien, tandis que [gliner-PII de NVIDIA](https://huggingface.co/nvidia/gliner-PII) indique l\'anglais sous la NVIDIA Open Model License. Vérifiez la fiche de chaque modèle avant tout usage commercial.',
           '**[scrubadub](https://github.com/LeapBeyond/scrubadub)** est une bibliothèque Python dotée d\'un pipeline modulaire de détecteurs et de post-processeurs pour le texte libre. PyPI n\'affiche aucune version plus récente que la 2.0.1 depuis plus de trois ans : vérifiez sa maintenance avant d\'en dépendre.',
           "Quel que soit votre choix, mesurez le rappel sur un échantillon de vos propres données — y compris adresses partielles et identifiants inhabituels — avant de vous y fier.",
         ],
@@ -580,7 +583,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '**Numérotez les espaces réservés :** utilisez des jetons comme [PERSON_1] et [PERSON_2] pour que le modèle distingue les personnes.',
           '**Gardez une table de correspondance par requête ou session :** si la numérotation recommence au deuxième appel, la restauration peut insérer la mauvaise valeur.',
-          '**Protégez la table comme les données d\'origine :** elle retransforme les espaces réservés en données personnelles.',
+          '**Protégez la table comme les données d\'origine :** elle relie les espaces réservés à des personnes réelles.',
           '**Masquez définitivement si la valeur n\'est plus jamais nécessaire :** ne conservez alors aucune table.',
           '**Ne qualifiez pas d\'anonymes des espaces réservés réversibles :** selon le [considérant 26 du RGPD](https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng), des données pseudonymisées rattachables à une personne à l\'aide d\'informations supplémentaires restent des données personnelles.',
         ],
@@ -670,7 +673,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: "Quel logiciel d'anonymisation fonctionne sans cloud ?",
-            a: "Des bibliothèques open source comme Presidio, scrubadub et les modèles basés sur GLiNER s'exécutent sur votre propre matériel. Après le téléchargement initial de leurs dépendances et modèles, elles n'exigent aucune connexion réseau — vérifiez-le en exécutant le pipeline avec le réseau désactivé.",
+            a: "Presidio, scrubadub et les modèles basés sur GLiNER s'exécutent sur votre matériel (vérifiez la licence de chaque modèle). Après le téléchargement initial de leurs dépendances et modèles, elles n'exigent aucune connexion réseau — vérifiez-le en exécutant le pipeline avec le réseau désactivé.",
           },
           {
             q: "Comment détecter les PII dans la sortie d'un LLM ?",
@@ -700,7 +703,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     designSkin: 'hub',
     theme: 'Tool Comparisons',
     heroImage: '/images/best-pii-redaction-tool-local-llm-overview-hero-ja.webp',
-    title: "LLM向けのローカルPIIマスキングツール／ライブラリのおすすめは？",
+    title: 'LLMのPIIマスキングツール',
     seoTitle: 'LLMのPIIマスキング｜ローカルのライブラリ選び',
     metaDescription: '自分のマシンで行うLLMのPIIマスキング。データに合うライブラリの選び方、正規表現・NER・LLMの使い分け、モデル出力を確認する方法を解説します。',
     publishDate: '2026-07-15',
@@ -714,7 +717,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     affiliateDisclosure: true,
     siblingBites: ['best-local-llm-legal-medical-privacy', 'can-local-llm-help-gdpr'],
     is_living_page: false,
-    leadAnswerBlock: '<strong>ローカルLLMでは、システムプロンプトに頼らず、専用のマスキングツール（パターン規則と固有表現認識）をモデルの前の独立した工程として実行してください。</strong>この工程は単独でテストできます。ただし、すべてを検出できるツールはないため、自分のデータで見逃しを測定してください。',
+    leadAnswerBlock: '<strong>ローカルLLMでは、専用ツールでPIIをマスキングしてからモデルに渡します。</strong>見逃しはあるので、自分のデータで確認してください。',
     quickAnswerTop: {
       ja: {
         question: 'LLMの入出力からPIIをマスキングするのに最適なローカルツールは？',
@@ -732,6 +735,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
+          'モデルに渡す前にマスキングする',
           '専用のマスキングツール（パターン規則＋NER）は単独でテストできるため、プロンプト指示より安全な標準の選択肢。ただし、すべてを検出できる検出器はない',
           'マスキングは独立したパイプラインのステップとして構成する — LLMが機微なテキストを見る前にマスキングし、LLM自身のタスクの一部にはしない',
           'マスキングツール、LLM、対応表、ログがすべて自分のマシン上で動けば、個人データはクラウド事業者に送信されない',
@@ -792,15 +796,15 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { 'データの種類': 'APIキー、トークン', '最初の検出手段': 'シークレットスキャナー', '理由': '一般的なPII分類の外' },
           { 'データの種類': '文脈依存の情報', '最初の検出手段': '二次確認のLLM', '理由': '意味が文によって変わる' },
         ],
-        content: ['他の言語のテキストでは、言語ごとにモデルと検出器を確認してください。中国語や日本語の入力では全角文字が混ざり、ASCII向けのパターンが見逃すことがあります。Presidioはそのための[テキスト正規化](https://github.com/data-privacy-stack/presidio/blob/main/docs/analyzer/text_normalization.md)を文書化しています。'],
+        content: ['他の言語のテキストでは、言語ごとにモデルと検出器を確認してください。中国語や日本語の入力では全角文字が混ざり、ASCII向けのパターンが見逃すことがあります。Presidioはそのための、任意で有効にする[テキスト正規化](https://github.com/data-privacy-stack/presidio/blob/main/docs/analyzer/text_normalization.md)を文書化しています。'],
       },
       redactionLibraries: {
         id: 'redaction-libraries',
         title: "検討したいローカルのマスキングライブラリ",
         content: [
-          "<strong>自分のマシン上で動作するオープンソースのマスキングライブラリは、テキストをクラウドサービスに送らずに済むため、ローカルパイプラインの出発点として自然な選択肢です。</strong>よく使われる3つの選択肢は、アプローチが異なります。",
+          "<strong>自分のマシン上で動作するオープンソースのマスキングライブラリは、ローカルで動くよう設定すればテキストをクラウドサービスに送らずに済むため、ローカルパイプラインの出発点として自然な選択肢です。</strong>よく使われる3つの選択肢は、アプローチが異なります。",
           '**[Presidio](https://github.com/data-privacy-stack/presidio)**（MITライセンス）は、パターンベースの検出器（正規表現とチェックサム）と、名前や場所向けに設定可能なNLPエンジンを組み合わせ、検出箇所をプレースホルダーに置き換えるアノニマイザーも備えています。このプロジェクトはMicrosoftからData Privacy Stack配下のコミュニティ運営に移行しました。標準設定の対象は英語で、すべての機微データの検出は保証できないとプロジェクト自身が注意しています。',
-          '**[GLiNER](https://github.com/urchade/GLiNER)ベースのPIIモデル** は、エンティティラベルのリストを受け取る固有表現認識モデルで、パイプライン内の検出エンジンとして使えます。ライセンスと対応言語はモデルごとに異なります。[gliner_multi_pii-v1のモデルカード](https://huggingface.co/urchade/gliner_multi_pii-v1)はApache-2.0と英語・フランス語・ドイツ語・スペイン語・ポルトガル語・イタリア語を、[NVIDIAのgliner-PII](https://huggingface.co/nvidia/gliner-PII)はNVIDIA Open Model Licenseと英語を記載しています。',
+          '**[GLiNER](https://github.com/urchade/GLiNER)ベースのPIIモデル** は、エンティティラベルのリストを受け取る固有表現認識モデルで、パイプライン内の検出エンジンとして使えます。ライセンスと対応言語はモデルごとに異なります。[gliner_multi_pii-v1のモデルカード](https://huggingface.co/urchade/gliner_multi_pii-v1)はApache-2.0と英語・フランス語・ドイツ語・スペイン語・ポルトガル語・イタリア語を、[NVIDIAのgliner-PII](https://huggingface.co/nvidia/gliner-PII)はNVIDIA Open Model Licenseと英語を記載しています。商用利用の前に、各モデルカードを確認してください。',
           '**[scrubadub](https://github.com/LeapBeyond/scrubadub)** は、自由記述テキスト向けに検出器と後処理器を差し替え可能なパイプラインとして組み合わせられるPythonライブラリです。PyPIでは3年以上にわたり2.0.1より新しいリリースがないため、依存する前にメンテナンス状況を確認してください。',
           "どれを選ぶ場合でも、頼る前に、部分的な住所や珍しい識別子を含む自社データのサンプルで再現率を測定してください。",
         ],
@@ -811,7 +815,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '**プレースホルダーに番号を付ける：**[PERSON_1]、[PERSON_2]のようにして、モデルが人物を区別できるようにします。',
           '**対応表はリクエストかセッションごとに1つ：**2回目の呼び出しで番号が振り直されると、復元時に別の値が入ることがあります。',
-          '**対応表は元データと同じように保護する：**プレースホルダーを個人データに戻せるためです。',
+          '**対応表は元データと同じように保護する：**プレースホルダーを実在の人物に再び結び付けられるためです。',
           '**値が二度と要らないなら完全にマスキングする：**その場合は対応表を保存しません。',
           '**復元可能なプレースホルダーを匿名と呼ばない：**[GDPR前文26項](https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng)では、追加情報で個人に結び付けられる仮名化データは、引き続き個人データです。',
         ],
@@ -901,7 +905,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: "クラウドを使わずに動くマスキングソフトは？",
-            a: "Presidio、scrubadub、GLiNERベースのモデルなどのオープンソースライブラリは、自分のハードウェア上で動作します。依存関係とモデルを一度ダウンロードした後はネットワーク接続が不要です。ネットワークを無効にしてパイプラインを実行して確認してください。",
+            a: "Presidio、scrubadub、GLiNERベースのモデルは自分のハードウェアで動作します（モデルごとにライセンスを確認してください）。依存関係とモデルを一度ダウンロードした後はネットワーク接続が不要です。ネットワークを無効にしてパイプラインを実行して確認してください。",
           },
           {
             q: "LLMの出力でPIIを検出するには？",
@@ -931,9 +935,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     designSkin: 'hub',
     theme: 'Tool Comparisons',
     heroImage: '/images/best-pii-redaction-tool-local-llm-overview-hero-zh.webp',
-    title: "适用于LLM的最佳本地PII脱敏工具或库是什么？",
+    title: 'LLM的PII脱敏库与工具',
     seoTitle: 'LLM PII脱敏指南：本地开源脱敏库与工具怎么选',
-    metaDescription: '在自有硬件上做LLM PII脱敏：哪种脱敏库适合你的数据，何时用正则、NER或LLM，以及如何检查模型输出中的个人信息。附开源工具许可与语言范围。',
+    metaDescription: '在自有硬件上做LLM PII脱敏：哪种脱敏库适合你的数据，何时用正则、NER或LLM，以及如何检查模型输出中的个人信息。附部分开源工具的许可与语言范围。',
     publishDate: '2026-07-15',
     dateModified: '2026-12-18',
     freshness_tier: 'semi_annual',
@@ -945,7 +949,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     affiliateDisclosure: true,
     siblingBites: ['best-local-llm-legal-medical-privacy', 'can-local-llm-help-gdpr'],
     is_living_page: false,
-    leadAnswerBlock: '<strong>使用本地LLM时，应让专用脱敏工具（模式规则加命名实体识别）作为模型之前的独立步骤运行，而不是依赖系统提示词。</strong>这一步可以单独测试；但没有任何检测器能找出全部内容，请用自己的数据测量漏检。',
+    leadAnswerBlock: '<strong>使用本地LLM时，先用专用工具脱敏，再交给模型。</strong>任何工具都会漏检，请用自己的数据测试。',
     quickAnswerTop: {
       zh: {
         question: '对LLM输入输出进行PII脱敏，最好的本地工具是什么？',
@@ -963,6 +967,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
+          '在模型看到文本之前脱敏',
           '专用脱敏工具（模式规则加NER）可以单独测试，因此是比提示词指令更稳妥的默认选择；但没有检测器能找出全部内容',
           '把脱敏构建为独立的流水线步骤——在LLM看到敏感文本之前先脱敏，而不是作为LLM自身任务的一部分',
           '当脱敏工具、LLM、映射表和日志都在你自己的设备上运行时，个人数据不会发送给云服务商',
@@ -1023,15 +1028,15 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { '数据类型': 'API密钥、令牌', '首选检测器': '密钥扫描器', '原因': '不属于常见PII类别' },
           { '数据类型': '依赖语境的信息', '首选检测器': 'LLM二次检查', '原因': '含义取决于整句' },
         ],
-        content: ['处理其他语言的文本时，请逐一确认各语言的模型和识别器。中文和日文输入法可能产生全角字符，针对ASCII的模式会漏掉；Presidio为此提供了[文本归一化器](https://github.com/data-privacy-stack/presidio/blob/main/docs/analyzer/text_normalization.md)的说明。'],
+        content: ['处理其他语言的文本时，请逐一确认各语言的模型和识别器。中文和日文输入法可能产生全角字符，针对ASCII的模式会漏掉；Presidio为此提供了可选的[文本归一化器](https://github.com/data-privacy-stack/presidio/blob/main/docs/analyzer/text_normalization.md)的说明。'],
       },
       redactionLibraries: {
         id: 'redaction-libraries',
         title: "值得评估的本地脱敏库",
         content: [
-          "<strong>在自己机器上运行的开源脱敏库是本地流水线的自然起点，因为不会有任何文本发送到云服务。</strong>三种常用选择采用不同的方法：",
+          "<strong>在自己机器上运行的开源脱敏库是本地流水线的自然起点，因为在配置为本地运行时，不会有任何文本发送到云服务。</strong>三种常用选择采用不同的方法：",
           '**[Presidio](https://github.com/data-privacy-stack/presidio)**（MIT许可证）将基于模式的识别器（正则表达式和校验和）与针对姓名和地点的可配置NLP引擎结合，并提供将检测到的片段替换为占位符的匿名化器。该项目已从Microsoft转为Data Privacy Stack旗下的社区治理。默认配置面向英语，项目方也提醒无法保证找出所有敏感数据。',
-          '**基于[GLiNER](https://github.com/urchade/GLiNER)的PII模型** 是接受实体标签列表的命名实体识别模型，可作为流水线中的检测引擎。许可证和语言各不相同：[gliner_multi_pii-v1模型卡](https://huggingface.co/urchade/gliner_multi_pii-v1)标明Apache-2.0以及英语、法语、德语、西班牙语、葡萄牙语和意大利语，[NVIDIA的gliner-PII](https://huggingface.co/nvidia/gliner-PII)标明英语，采用NVIDIA Open Model License。',
+          '**基于[GLiNER](https://github.com/urchade/GLiNER)的PII模型** 是接受实体标签列表的命名实体识别模型，可作为流水线中的检测引擎。许可证和语言各不相同：[gliner_multi_pii-v1模型卡](https://huggingface.co/urchade/gliner_multi_pii-v1)标明Apache-2.0以及英语、法语、德语、西班牙语、葡萄牙语和意大利语，[NVIDIA的gliner-PII](https://huggingface.co/nvidia/gliner-PII)标明英语，采用NVIDIA Open Model License。商用前请查看各模型卡。',
           '**[scrubadub](https://github.com/LeapBeyond/scrubadub)** 是一个Python库，为自由文本提供可插拔的检测器与后处理器流水线。PyPI上已有三年多没有比2.0.1更新的版本，依赖它之前请确认维护情况。',
           "无论选择哪一个，在依赖它之前，都应使用自己的数据样本（包括不完整的地址和不常见的标识符）测量召回率。",
         ],
@@ -1042,7 +1047,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '**为占位符编号：**使用[PERSON_1]、[PERSON_2]这类标记，让模型能区分不同的人。',
           '**每个请求或会话只用一份映射表：**如果第二次调用时重新编号，还原时可能填入错误的值。',
-          '**像保护原始数据一样保护映射表：**它能把占位符变回个人数据。',
+          '**像保护原始数据一样保护映射表：**它能把占位符重新对应到真实的人。',
           '**如果该值以后不再需要，就永久脱敏：**此时不要保存任何映射表。',
           '**不要把可还原占位符称为匿名：**根据[GDPR序言第26条](https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng)，可借助额外信息关联到个人的假名化数据仍属于个人数据。',
         ],
@@ -1132,7 +1137,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: "哪些脱敏软件无需云端即可运行？",
-            a: "Presidio、scrubadub以及基于GLiNER的模型等开源库都在你自己的硬件上运行。一次性下载依赖和模型之后无需网络连接——可在禁用网络的情况下运行流水线加以确认。",
+            a: "Presidio、scrubadub和基于GLiNER的模型都可在自己的硬件上运行（请核对各模型许可证）。一次性下载依赖和模型之后无需网络连接——可在禁用网络的情况下运行流水线加以确认。",
           },
           {
             q: "如何检测LLM输出中的PII？",
@@ -1162,7 +1167,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     designSkin: 'hub',
     theme: 'Tool Comparisons',
     heroImage: '/images/best-pii-redaction-tool-local-llm-overview-hero-es.webp',
-    title: "¿Mejor herramienta o biblioteca local de redacción de PII para LLM?",
+    title: 'Redactar PII en LLM',
     seoTitle: 'Redacción de PII para LLM: guía de bibliotecas locales',
     metaDescription: 'Redacción de PII para LLM en tu propio equipo: qué biblioteca de redacción elegir, cuándo usar regex, NER o un LLM y cómo revisar la salida del modelo.',
     publishDate: '2026-07-15',
@@ -1176,7 +1181,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     affiliateDisclosure: true,
     siblingBites: ['best-local-llm-legal-medical-privacy', 'can-local-llm-help-gdpr'],
     is_living_page: false,
-    leadAnswerBlock: '<strong>Con un LLM local, ejecuta una herramienta de redacción dedicada (reglas de patrones más reconocimiento de entidades) como paso propio antes del modelo, sin depender de un system prompt.</strong> Ese paso se prueba por separado; ningún detector lo encuentra todo, así que mide los fallos con tus datos.',
+    leadAnswerBlock: '<strong>Con un LLM local, quita la PII en un paso aparte, antes del modelo.</strong> Ninguna herramienta lo ve todo: pruébala bien con tus propios datos.',
     quickAnswerTop: {
       es: {
         question: '¿Cuál es la mejor herramienta local para redactar PII de las entradas y salidas de un LLM?',
@@ -1194,6 +1199,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
+          'Redacta antes del modelo',
           'Una herramienta de redacción dedicada (reglas de patrones más NER) es una opción por defecto más segura que una instrucción de prompt, porque se prueba por separado; ningún detector lo encuentra todo',
           'Estructura la redacción como un paso de pipeline independiente — redacta antes de que el LLM vea el texto sensible, no como parte de la propia tarea del LLM',
           'Si la herramienta, el LLM, la tabla de correspondencia y los registros se ejecutan en tu equipo, los datos personales no se envían a un proveedor en la nube',
@@ -1236,7 +1242,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         columns: ['Tus datos', 'Biblioteca a evaluar', 'Conviene saber'],
         rows: [
           { 'Tus datos': 'Texto libre hacia un LLM', 'Biblioteca a evaluar': '[Presidio](https://github.com/data-privacy-stack/presidio) / [GLiNER](https://github.com/urchade/GLiNER)', 'Conviene saber': 'Detecta entidades; pruébalo' },
-          { 'Tus datos': 'Claves de API y contraseñas', 'Biblioteca a evaluar': '[Gitleaks](https://github.com/gitleaks/gitleaks)', 'Conviene saber': 'Lee stdin; sin más funciones' },
+          { 'Tus datos': 'Claves de API y contraseñas', 'Biblioteca a evaluar': '[Gitleaks](https://github.com/gitleaks/gitleaks)', 'Conviene saber': 'Lee stdin; sin funciones nuevas' },
           { 'Tus datos': 'Archivos PDF', 'Biblioteca a evaluar': '[PyMuPDF](https://pymupdf.readthedocs.io/page.html)', 'Conviene saber': 'Marcas zonas; AGPL o comercial' },
           { 'Tus datos': 'Texto dentro de imágenes', 'Biblioteca a evaluar': '[Presidio Image Redactor](https://github.com/data-privacy-stack/presidio/tree/main/presidio-image-redactor)', 'Conviene saber': 'Módulo aparte de Presidio' },
           { 'Tus datos': 'Registros de apps .NET', 'Biblioteca a evaluar': '[Paquete de redacción de Microsoft](https://learn.microsoft.com/en-us/dotnet/core/extensions/data-redaction)', 'Conviene saber': 'Redacta lo que clasifiques' },
@@ -1254,15 +1260,15 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { 'Tipo de dato': 'Claves de API y tokens', 'Primer detector': 'Escáner de secretos', 'Motivo': 'Fuera de las PII habituales' },
           { 'Tipo de dato': 'Detalles según contexto', 'Primer detector': 'LLM como segunda pasada', 'Motivo': 'El sentido depende de la frase' },
         ],
-        content: ['Para texto en otros idiomas, comprueba el modelo y los reconocedores de cada idioma. La entrada en chino y japonés puede producir caracteres de ancho completo que los patrones ASCII no detectan; Presidio documenta un [normalizador de texto](https://github.com/data-privacy-stack/presidio/blob/main/docs/analyzer/text_normalization.md) para ello.'],
+        content: ['Para texto en otros idiomas, comprueba el modelo y los reconocedores de cada idioma. La entrada en chino y japonés puede producir caracteres de ancho completo que los patrones ASCII no detectan; Presidio documenta un [normalizador de texto](https://github.com/data-privacy-stack/presidio/blob/main/docs/analyzer/text_normalization.md) opcional para ello.'],
       },
       redactionLibraries: {
         id: 'redaction-libraries',
         title: "Bibliotecas locales de redacción que conviene evaluar",
         content: [
-          "<strong>Las bibliotecas de redacción de código abierto que se ejecutan en tu propio equipo son el punto de partida natural de un pipeline local, porque ningún texto se envía a un servicio en la nube.</strong> Tres opciones habituales siguen enfoques distintos:",
+          "<strong>Las bibliotecas de redacción de código abierto que se ejecutan en tu propio equipo son el punto de partida natural de un pipeline local, porque, si se configuran para ejecutarse en local, ningún texto se envía a un servicio en la nube.</strong> Tres opciones habituales siguen enfoques distintos:",
           '**[Presidio](https://github.com/data-privacy-stack/presidio)** (licencia MIT) combina reconocedores basados en patrones (expresiones regulares y sumas de verificación) con un motor de PLN configurable para nombres y ubicaciones, e incluye un anonimizador que sustituye los fragmentos detectados por marcadores de posición. El proyecto pasó de Microsoft a una gobernanza comunitaria bajo Data Privacy Stack. Su configuración por defecto cubre el inglés, y el proyecto advierte que no puede garantizar que encuentre todos los datos sensibles.',
-          '**Los modelos de PII basados en [GLiNER](https://github.com/urchade/GLiNER)** son modelos de reconocimiento de entidades que aceptan una lista de etiquetas y pueden servir de motor de detección en un pipeline. Las licencias y los idiomas varían: la [ficha de gliner_multi_pii-v1](https://huggingface.co/urchade/gliner_multi_pii-v1) indica Apache-2.0 e inglés, francés, alemán, español, portugués e italiano, mientras que [gliner-PII de NVIDIA](https://huggingface.co/nvidia/gliner-PII) indica inglés bajo la NVIDIA Open Model License.',
+          '**Los modelos de PII basados en [GLiNER](https://github.com/urchade/GLiNER)** son modelos de reconocimiento de entidades que aceptan una lista de etiquetas y pueden servir de motor de detección en un pipeline. Las licencias y los idiomas varían: la [ficha de gliner_multi_pii-v1](https://huggingface.co/urchade/gliner_multi_pii-v1) indica Apache-2.0 e inglés, francés, alemán, español, portugués e italiano, mientras que [gliner-PII de NVIDIA](https://huggingface.co/nvidia/gliner-PII) indica inglés bajo la NVIDIA Open Model License. Revisa la ficha de cada modelo antes de un uso comercial.',
           '**[scrubadub](https://github.com/LeapBeyond/scrubadub)** es una biblioteca de Python con un pipeline modular de detectores y posprocesadores para texto libre. PyPI no muestra ninguna versión posterior a la 2.0.1 desde hace más de tres años, así que comprueba su mantenimiento antes de depender de ella.',
           "Elijas la que elijas, mide la exhaustividad (recall) con una muestra de tus propios datos —incluidas direcciones parciales e identificadores poco comunes— antes de confiar en ella.",
         ],
@@ -1273,7 +1279,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '**Numera los marcadores:** usa tokens como [PERSON_1] y [PERSON_2] para que el modelo distinga a las personas.',
           '**Mantén una tabla por solicitud o sesión:** si la numeración se reinicia en una segunda llamada, al restaurar se puede insertar el valor equivocado.',
-          '**Protege la tabla como los datos originales:** convierte los marcadores otra vez en datos personales.',
+          '**Protege la tabla como los datos originales:** vuelve a vincular los marcadores con personas reales.',
           '**Redacta de forma permanente si el valor no se necesita más:** en ese caso no guardes ninguna tabla.',
           '**No llames anónimos a los marcadores reversibles:** según el [considerando 26 del RGPD](https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng), los datos seudonimizados que pueden atribuirse a una persona con información adicional siguen siendo datos personales.',
         ],
@@ -1363,7 +1369,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: "¿Qué software de redacción funciona sin la nube?",
-            a: "Bibliotecas de código abierto como Presidio, scrubadub y los modelos basados en GLiNER se ejecutan en tu propio hardware. Tras la descarga única de sus dependencias y modelos, no necesitan conexión de red; compruébalo ejecutando el pipeline con la red desactivada.",
+            a: "Presidio, scrubadub y los modelos basados en GLiNER se ejecutan en tu hardware (revisa la licencia de cada modelo). Tras la descarga única de sus dependencias y modelos, no necesitan conexión de red; compruébalo ejecutando el pipeline con la red desactivada.",
           },
           {
             q: "¿Cómo detecto PII en la salida de un LLM?",
@@ -1393,7 +1399,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     designSkin: 'hub',
     theme: 'Tool Comparisons',
     heroImage: '/images/best-pii-redaction-tool-local-llm-overview-hero-pt.webp',
-    title: "Melhor ferramenta ou biblioteca local de redação de PII para LLMs?",
+    title: 'Redigir PII em LLMs',
     seoTitle: 'Redação de PII para LLMs: guia de bibliotecas locais',
     metaDescription: 'Redação de PII para LLMs no seu próprio hardware: qual biblioteca de redação escolher, quando usar regex, NER ou LLM e como verificar a saída do modelo.',
     publishDate: '2026-07-15',
@@ -1407,7 +1413,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     affiliateDisclosure: true,
     siblingBites: ['best-local-llm-legal-medical-privacy', 'can-local-llm-help-gdpr'],
     is_living_page: false,
-    leadAnswerBlock: '<strong>Com um LLM local, execute uma ferramenta de redação dedicada (regras de padrões mais reconhecimento de entidades) como etapa própria antes do modelo, sem depender de um prompt de sistema.</strong> Essa etapa pode ser testada à parte; nenhum detector encontra tudo, então meça as falhas nos seus dados.',
+    leadAnswerBlock: '<strong>Com um LLM local, remova a PII em uma etapa à parte, antes do modelo.</strong> Nenhuma ferramenta acha tudo: teste bem com os seus dados.',
     quickAnswerTop: {
       pt: {
         question: 'Qual é a melhor ferramenta local para redigir PII das entradas e saídas de um LLM?',
@@ -1425,6 +1431,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
+          'Redija antes do modelo',
           'Uma ferramenta de redação dedicada (regras de padrões mais NER) é um padrão mais seguro que uma instrução no prompt, porque pode ser testada à parte; nenhum detector encontra tudo',
           'Estruture a redação como uma etapa separada do pipeline — redija antes de o LLM ver o texto sensível, não como parte da própria tarefa do LLM',
           'Quando a ferramenta, o LLM, o mapeamento e os logs rodam na sua máquina, os dados pessoais não são enviados a um provedor de nuvem',
@@ -1485,15 +1492,15 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { 'Tipo de dado': 'Chaves de API e tokens', 'Primeiro detector': 'Scanner de segredos', 'Motivo': 'Fora das PII usuais' },
           { 'Tipo de dado': 'Detalhes de contexto', 'Primeiro detector': 'LLM na segunda passagem', 'Motivo': 'O sentido depende da frase' },
         ],
-        content: ['Para textos em outros idiomas, confira o modelo e os reconhecedores de cada idioma. A digitação em chinês e japonês pode gerar caracteres de largura total que padrões ASCII não detectam; o Presidio documenta um [normalizador de texto](https://github.com/data-privacy-stack/presidio/blob/main/docs/analyzer/text_normalization.md) para isso.'],
+        content: ['Para textos em outros idiomas, confira o modelo e os reconhecedores de cada idioma. A digitação em chinês e japonês pode gerar caracteres de largura total que padrões ASCII não detectam; o Presidio documenta um [normalizador de texto](https://github.com/data-privacy-stack/presidio/blob/main/docs/analyzer/text_normalization.md) opcional para isso.'],
       },
       redactionLibraries: {
         id: 'redaction-libraries',
         title: "Bibliotecas locais de redação para avaliar",
         content: [
-          "<strong>Bibliotecas de redação de código aberto que rodam na sua própria máquina são o ponto de partida natural para um pipeline local, pois nenhum texto é enviado a um serviço em nuvem.</strong> Três opções comuns seguem abordagens diferentes:",
+          "<strong>Bibliotecas de redação de código aberto que rodam na sua própria máquina são o ponto de partida natural para um pipeline local, pois, com a execução configurada como local, nenhum texto é enviado a um serviço em nuvem.</strong> Três opções comuns seguem abordagens diferentes:",
           '**[Presidio](https://github.com/data-privacy-stack/presidio)** (licença MIT) combina reconhecedores baseados em padrões (expressões regulares e somas de verificação) com um mecanismo de PLN configurável para nomes e locais, e inclui um anonimizador que substitui os trechos detectados por marcadores. O projeto passou da Microsoft para uma governança comunitária sob a Data Privacy Stack. A configuração padrão cobre o inglês, e o projeto avisa que não pode garantir que encontre todos os dados sensíveis.',
-          '**Os modelos de PII baseados em [GLiNER](https://github.com/urchade/GLiNER)** são modelos de reconhecimento de entidades que aceitam uma lista de rótulos e podem servir de mecanismo de detecção em um pipeline. Licenças e idiomas variam: o [model card do gliner_multi_pii-v1](https://huggingface.co/urchade/gliner_multi_pii-v1) indica Apache-2.0 e inglês, francês, alemão, espanhol, português e italiano, enquanto o [gliner-PII da NVIDIA](https://huggingface.co/nvidia/gliner-PII) indica inglês sob a NVIDIA Open Model License.',
+          '**Os modelos de PII baseados em [GLiNER](https://github.com/urchade/GLiNER)** são modelos de reconhecimento de entidades que aceitam uma lista de rótulos e podem servir de mecanismo de detecção em um pipeline. Licenças e idiomas variam: o [model card do gliner_multi_pii-v1](https://huggingface.co/urchade/gliner_multi_pii-v1) indica Apache-2.0 e inglês, francês, alemão, espanhol, português e italiano, enquanto o [gliner-PII da NVIDIA](https://huggingface.co/nvidia/gliner-PII) indica inglês sob a NVIDIA Open Model License. Verifique o model card de cada modelo antes do uso comercial.',
           '**[scrubadub](https://github.com/LeapBeyond/scrubadub)** é uma biblioteca Python com um pipeline modular de detectores e pós-processadores para texto livre. O PyPI não mostra nenhuma versão mais nova que a 2.0.1 há mais de três anos, então verifique a manutenção antes de depender dela.',
           "Qualquer que seja a escolha, meça o recall em uma amostra dos seus próprios dados — incluindo endereços parciais e identificadores incomuns — antes de confiar nela.",
         ],
@@ -1504,7 +1511,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '**Numere os marcadores:** use tokens como [PERSON_1] e [PERSON_2] para o modelo distinguir as pessoas.',
           '**Mantenha um mapeamento por solicitação ou sessão:** se a numeração reiniciar em uma segunda chamada, a restauração pode inserir o valor errado.',
-          '**Proteja o mapeamento como os dados originais:** ele transforma os marcadores de volta em dados pessoais.',
+          '**Proteja o mapeamento como os dados originais:** ele religa os marcadores a pessoas reais.',
           '**Redija de forma permanente quando o valor não for mais necessário:** nesse caso, não guarde mapeamento algum.',
           '**Não chame marcadores reversíveis de anônimos:** pelo [considerando 26 do GDPR](https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng), dados pseudonimizados que podem ser ligados a uma pessoa com informações adicionais continuam sendo dados pessoais.',
         ],
@@ -1594,7 +1601,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: "Qual software de redação funciona sem a nuvem?",
-            a: "Bibliotecas de código aberto como Presidio, scrubadub e modelos baseados em GLiNER rodam no seu próprio hardware. Depois do download único de dependências e modelos, não precisam de conexão de rede — confirme executando o pipeline com a rede desativada.",
+            a: "Presidio, scrubadub e modelos baseados em GLiNER rodam no seu hardware (confira a licença de cada modelo). Depois do download único de dependências e modelos, não precisam de conexão de rede — confirme executando o pipeline com a rede desativada.",
           },
           {
             q: "Como detectar PII na saída de um LLM?",
@@ -1624,7 +1631,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     designSkin: 'hub',
     theme: 'Tool Comparisons',
     heroImage: '/images/best-pii-redaction-tool-local-llm-overview-hero-ar.webp',
-    title: "ما أفضل أداة أو مكتبة محلية لحجب بيانات PII في نماذج LLM؟",
+    title: 'حجب PII لنماذج LLM',
     seoTitle: 'حجب PII لنماذج LLM: دليل المكتبات المحلية',
     metaDescription: 'حجب بيانات PII لنماذج LLM على جهازك: أي مكتبة حجب تناسب بياناتك، ومتى تستخدم التعبيرات النمطية أو NER أو LLM، وكيف تفحص مخرجات النموذج.',
     publishDate: '2026-07-15',
@@ -1638,7 +1645,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     affiliateDisclosure: true,
     siblingBites: ['best-local-llm-legal-medical-privacy', 'can-local-llm-help-gdpr'],
     is_living_page: false,
-    leadAnswerBlock: '<strong>مع LLM المحلي، شغّل أداة حجب مخصصة (قواعد أنماط مع التعرف على الكيانات) كخطوة مستقلة قبل النموذج، بدل الاعتماد على system prompt.</strong> يمكن اختبار هذه الخطوة وحدها، ولا يجد أي كاشف كل شيء، لذا قِس ما يفوته على بياناتك.',
+    leadAnswerBlock: '<strong>مع LLM المحلي، احجب PII في خطوة وحدها قبل أن يصل النص إلى النموذج.</strong> لا توجد أداة تجد كل شيء، لذا اختبرها على بياناتك أنت.',
     quickAnswerTop: {
       ar: {
         question: 'ما هي أفضل أداة محلية لإخفاء PII من مدخلات ومخرجات LLM؟',
@@ -1656,6 +1663,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
+          'احجب البيانات قبل النموذج',
           'أداة الحجب المخصصة (قواعد أنماط مع NER) خيار افتراضي أكثر أمانًا من تعليمة prompt لأنها تُختبر وحدها، ولا يوجد كاشف يجد كل شيء',
           'هيكِل الإخفاء كخطوة منفصلة ضمن خط الأنابيب — قم بالإخفاء قبل أن يرى LLM النص الحساس، وليس كجزء من مهمة LLM نفسه',
           'عندما تعمل أداة الحجب وLLM وجدول الربط والسجلات على جهازك، لا تُرسل البيانات الشخصية إلى مزود سحابي',
@@ -1716,15 +1724,15 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { 'نوع البيانات': 'مفاتيح API والرموز', 'الكاشف الأول': 'فاحص الأسرار', 'السبب': 'خارج فئات PII المعتادة' },
           { 'نوع البيانات': 'تفاصيل تعتمد على السياق', 'الكاشف الأول': 'LLM كجولة ثانية', 'السبب': 'المعنى يتوقف على الجملة' },
         ],
-        content: ['للنصوص بلغات أخرى، تحقق من النموذج والكواشف لكل لغة. قد ينتج الإدخال الصيني والياباني محارف كاملة العرض تفوتها أنماط ASCII، ويوثّق Presidio [مُطبِّع نصوص](https://github.com/data-privacy-stack/presidio/blob/main/docs/analyzer/text_normalization.md) لهذه الحالة.'],
+        content: ['للنصوص بلغات أخرى، تحقق من النموذج والكواشف لكل لغة. قد ينتج الإدخال الصيني والياباني محارف كاملة العرض تفوتها أنماط ASCII، ويوثّق Presidio [مُطبِّع نصوص](https://github.com/data-privacy-stack/presidio/blob/main/docs/analyzer/text_normalization.md) اختياري لهذه الحالة.'],
       },
       redactionLibraries: {
         id: 'redaction-libraries',
         title: "مكتبات حجب محلية تستحق التقييم",
         content: [
-          "<strong>مكتبات الحجب مفتوحة المصدر التي تعمل على جهازك هي نقطة البداية الطبيعية لخط معالجة محلي، لأن أي نص لا يُرسل إلى خدمة سحابية.</strong> هناك ثلاثة خيارات شائعة بأساليب مختلفة:",
+          "<strong>مكتبات الحجب مفتوحة المصدر التي تعمل على جهازك هي نقطة البداية الطبيعية لخط معالجة محلي، لأنه عند ضبطها للعمل محليًا لا يُرسل أي نص إلى خدمة سحابية.</strong> هناك ثلاثة خيارات شائعة بأساليب مختلفة:",
           '**[Presidio](https://github.com/data-privacy-stack/presidio)** (ترخيص MIT) يجمع بين كواشف قائمة على الأنماط (التعبيرات النمطية وأرقام التحقق) ومحرك معالجة لغة قابل للضبط للأسماء والأماكن، ويتضمن أداة إخفاء هوية تستبدل المقاطع المكتشفة بعناصر نائبة. انتقل المشروع من Microsoft إلى إدارة مجتمعية تحت Data Privacy Stack. يغطي إعداده الافتراضي الإنجليزية، ويحذّر المشروع من أنه لا يضمن العثور على كل البيانات الحساسة.',
-          '**نماذج PII المبنية على [GLiNER](https://github.com/urchade/GLiNER)** هي نماذج للتعرف على الكيانات تقبل قائمة بتسميات الكيانات ويمكن أن تعمل كمحرك كشف داخل خط المعالجة. تختلف التراخيص واللغات: تذكر [بطاقة gliner_multi_pii-v1](https://huggingface.co/urchade/gliner_multi_pii-v1) ترخيص Apache-2.0 والإنجليزية والفرنسية والألمانية والإسبانية والبرتغالية والإيطالية، بينما يذكر [gliner-PII من NVIDIA](https://huggingface.co/nvidia/gliner-PII) الإنجليزية بموجب NVIDIA Open Model License.',
+          '**نماذج PII المبنية على [GLiNER](https://github.com/urchade/GLiNER)** هي نماذج للتعرف على الكيانات تقبل قائمة بتسميات الكيانات ويمكن أن تعمل كمحرك كشف داخل خط المعالجة. تختلف التراخيص واللغات: تذكر [بطاقة gliner_multi_pii-v1](https://huggingface.co/urchade/gliner_multi_pii-v1) ترخيص Apache-2.0 والإنجليزية والفرنسية والألمانية والإسبانية والبرتغالية والإيطالية، بينما يذكر [gliner-PII من NVIDIA](https://huggingface.co/nvidia/gliner-PII) الإنجليزية بموجب NVIDIA Open Model License. راجع بطاقة كل نموذج قبل الاستخدام التجاري.',
           '**[scrubadub](https://github.com/LeapBeyond/scrubadub)** مكتبة Python بخط معالجة قابل للتوصيل من الكواشف والمعالجات اللاحقة للنص الحر. لم يظهر على PyPI إصدار أحدث من 2.0.1 منذ أكثر من ثلاث سنوات، لذا تحقق من صيانتها قبل الاعتماد عليها.',
           "أيًّا كان اختيارك، قِس معدل الاسترجاع (recall) على عينة من بياناتك الخاصة — بما فيها العناوين الجزئية والمعرّفات غير المعتادة — قبل الاعتماد عليها.",
         ],
@@ -1735,7 +1743,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '**رقّم العناصر النائبة:** استخدم رموزًا مثل [PERSON_1] و[PERSON_2] ليميّز النموذج بين الأشخاص.',
           '**احتفظ بجدول ربط واحد لكل طلب أو جلسة:** إذا بدأ الترقيم من جديد في استدعاء ثانٍ، فقد تُدرج القيمة الخطأ عند الاسترجاع.',
-          '**احمِ جدول الربط كما تحمي البيانات الأصلية:** فهو يعيد العناصر النائبة إلى بيانات شخصية.',
+          '**احمِ جدول الربط كما تحمي البيانات الأصلية:** فهو يعيد ربط العناصر النائبة بأشخاص حقيقيين.',
           '**احجب نهائيًا إذا لم تعد القيمة مطلوبة:** وعندها لا تحفظ أي جدول.',
           '**لا تصف العناصر النائبة القابلة للاسترجاع بأنها مجهولة الهوية:** وفق [الحيثية 26 من GDPR](https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng) تظل البيانات المستعارة التي يمكن ربطها بشخص بمعلومات إضافية بيانات شخصية.',
         ],
@@ -1825,7 +1833,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: "ما برامج الحجب التي تعمل دون سحابة؟",
-            a: "تعمل المكتبات مفتوحة المصدر مثل Presidio وscrubadub والنماذج المبنية على GLiNER على أجهزتك الخاصة. وبعد التنزيل لمرة واحدة للتبعيات والنماذج لا تحتاج إلى اتصال بالشبكة — تحقق من ذلك بتشغيل خط المعالجة مع تعطيل الشبكة.",
+            a: "تعمل Presidio وscrubadub والنماذج المبنية على GLiNER على أجهزتك (تحقق من ترخيص كل نموذج). وبعد التنزيل لمرة واحدة للتبعيات والنماذج لا تحتاج إلى اتصال بالشبكة — تحقق من ذلك بتشغيل خط المعالجة مع تعطيل الشبكة.",
           },
           {
             q: "كيف أكتشف PII في مخرجات LLM؟",
@@ -1855,7 +1863,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     designSkin: 'hub',
     theme: 'Tool Comparisons',
     heroImage: '/images/best-pii-redaction-tool-local-llm-overview-hero-ko.webp',
-    title: "LLM용 최고의 로컬 PII 마스킹 도구 또는 라이브러리는?",
+    title: 'LLM용 PII 마스킹 라이브러리',
     seoTitle: 'LLM PII 마스킹: 로컬 라이브러리 선택 가이드',
     metaDescription: '내 하드웨어에서 하는 LLM PII 마스킹: 데이터에 맞는 마스킹 라이브러리, 정규식·NER·LLM을 쓸 때, 모델 출력을 점검하는 방법을 설명합니다.',
     publishDate: '2026-07-15',
@@ -1869,7 +1877,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     affiliateDisclosure: true,
     siblingBites: ['best-local-llm-legal-medical-privacy', 'can-local-llm-help-gdpr'],
     is_living_page: false,
-    leadAnswerBlock: '<strong>로컬 LLM에서는 시스템 프롬프트에 의존하지 말고, 전용 마스킹 도구(패턴 규칙과 개체명 인식)를 모델 앞의 별도 단계로 실행하십시오.</strong> 이 단계는 따로 테스트할 수 있습니다. 다만 모든 것을 찾는 탐지기는 없으므로 자체 데이터로 누락을 측정하십시오.',
+    leadAnswerBlock: '<strong>로컬 LLM에서는 전용 도구로 PII를 먼저 마스킹한 뒤 모델에 전달하십시오.</strong> 다 찾지는 못하므로 자체 데이터로 확인하십시오.',
     quickAnswerTop: {
       ko: {
         question: 'LLM 입력과 출력에서 PII를 마스킹하는 데 가장 좋은 로컬 도구는 무엇입니까?',
@@ -1887,6 +1895,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
+          '모델 앞에서 먼저 마스킹',
           '전용 마스킹 도구(패턴 규칙 + NER)는 따로 테스트할 수 있으므로 프롬프트 지시보다 안전한 기본 선택입니다. 다만 모든 것을 찾는 탐지기는 없습니다',
           '마스킹을 별도의 파이프라인 단계로 구성하십시오 — LLM 자신의 작업 일부가 아니라, LLM이 민감한 텍스트를 보기 전에 마스킹하십시오',
           '마스킹 도구, LLM, 매핑표, 로그가 모두 내 기기에서 실행되면 개인 데이터는 클라우드 업체로 전송되지 않습니다',
@@ -1947,15 +1956,15 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { '데이터 유형': 'API 키, 토큰', '1차 탐지기': '시크릿 스캐너', '이유': '일반적인 PII 범주 밖' },
           { '데이터 유형': '문맥에 따른 정보', '1차 탐지기': '2차 점검용 LLM', '이유': '의미가 문장에 달려 있음' },
         ],
-        content: ['다른 언어의 텍스트는 언어별로 모델과 인식기를 확인하십시오. 중국어와 일본어 입력은 전각 문자를 만들 수 있어 ASCII용 패턴이 놓칠 수 있으며, Presidio는 이를 위한 [텍스트 정규화](https://github.com/data-privacy-stack/presidio/blob/main/docs/analyzer/text_normalization.md)를 문서화하고 있습니다.'],
+        content: ['다른 언어의 텍스트는 언어별로 모델과 인식기를 확인하십시오. 중국어와 일본어 입력은 전각 문자를 만들 수 있어 ASCII용 패턴이 놓칠 수 있으며, Presidio는 이를 위한 선택적 [텍스트 정규화](https://github.com/data-privacy-stack/presidio/blob/main/docs/analyzer/text_normalization.md)를 문서화하고 있습니다.'],
       },
       redactionLibraries: {
         id: 'redaction-libraries',
         title: "검토할 만한 로컬 마스킹 라이브러리",
         content: [
-          "<strong>내 컴퓨터에서 실행되는 오픈소스 마스킹 라이브러리는 텍스트가 클라우드 서비스로 전송되지 않으므로 로컬 파이프라인의 자연스러운 출발점입니다.</strong> 흔히 쓰이는 세 가지 옵션은 접근 방식이 서로 다릅니다.",
+          "<strong>내 컴퓨터에서 실행되는 오픈소스 마스킹 라이브러리는 로컬에서 실행하도록 설정하면 텍스트가 클라우드 서비스로 전송되지 않으므로 로컬 파이프라인의 자연스러운 출발점입니다.</strong> 흔히 쓰이는 세 가지 옵션은 접근 방식이 서로 다릅니다.",
           '**[Presidio](https://github.com/data-privacy-stack/presidio)** (MIT 라이선스)는 패턴 기반 인식기(정규식과 체크섬)와 이름·장소용으로 설정 가능한 NLP 엔진을 결합하고, 탐지된 구간을 자리표시자로 바꾸는 익명화 도구를 포함합니다. 이 프로젝트는 Microsoft에서 Data Privacy Stack 산하의 커뮤니티 운영으로 옮겼습니다. 기본 설정은 영어를 대상으로 하며, 모든 민감 데이터를 찾는다고 보장할 수 없다고 프로젝트가 밝히고 있습니다.',
-          '**[GLiNER](https://github.com/urchade/GLiNER) 기반 PII 모델** 은 엔터티 라벨 목록을 받는 개체명 인식 모델로, 파이프라인의 탐지 엔진으로 쓸 수 있습니다. 라이선스와 지원 언어는 모델마다 다릅니다. [gliner_multi_pii-v1 모델 카드](https://huggingface.co/urchade/gliner_multi_pii-v1)는 Apache-2.0과 영어·프랑스어·독일어·스페인어·포르투갈어·이탈리아어를, [NVIDIA의 gliner-PII](https://huggingface.co/nvidia/gliner-PII)는 NVIDIA Open Model License와 영어를 명시합니다.',
+          '**[GLiNER](https://github.com/urchade/GLiNER) 기반 PII 모델** 은 엔터티 라벨 목록을 받는 개체명 인식 모델로, 파이프라인의 탐지 엔진으로 쓸 수 있습니다. 라이선스와 지원 언어는 모델마다 다릅니다. [gliner_multi_pii-v1 모델 카드](https://huggingface.co/urchade/gliner_multi_pii-v1)는 Apache-2.0과 영어·프랑스어·독일어·스페인어·포르투갈어·이탈리아어를, [NVIDIA의 gliner-PII](https://huggingface.co/nvidia/gliner-PII)는 NVIDIA Open Model License와 영어를 명시합니다. 상업적으로 사용하기 전에 각 모델 카드를 확인하십시오.',
           '**[scrubadub](https://github.com/LeapBeyond/scrubadub)** 는 자유 형식 텍스트를 위해 탐지기와 후처리기를 플러그인 방식으로 구성하는 Python 라이브러리입니다. PyPI에는 3년 넘게 2.0.1보다 새로운 릴리스가 없으므로, 의존하기 전에 유지보수 상태를 확인하십시오.',
           "무엇을 선택하든, 의존하기 전에 부분 주소나 드문 식별자를 포함한 자체 데이터 샘플로 재현율을 측정하세요.",
         ],
@@ -1966,7 +1975,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '**자리표시자에 번호를 붙입니다:** [PERSON_1], [PERSON_2]처럼 써서 모델이 사람을 구분하게 합니다.',
           '**요청 또는 세션마다 매핑표를 하나만 둡니다:** 두 번째 호출에서 번호가 다시 시작되면 복원할 때 잘못된 값이 들어갈 수 있습니다.',
-          '**매핑표는 원본 데이터처럼 보호합니다:** 자리표시자를 다시 개인 데이터로 바꾸기 때문입니다.',
+          '**매핑표는 원본 데이터처럼 보호합니다:** 자리표시자를 실제 사람과 다시 연결하기 때문입니다.',
           '**값이 다시 필요 없다면 영구 마스킹합니다:** 이때는 매핑표를 저장하지 않습니다.',
           '**복원 가능한 자리표시자를 익명이라고 부르지 않습니다:** [GDPR 전문 26항](https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng)에 따르면 추가 정보로 개인과 연결할 수 있는 가명처리 데이터는 여전히 개인 데이터입니다.',
         ],
@@ -2056,7 +2065,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: "클라우드 없이 작동하는 마스킹 소프트웨어는?",
-            a: "Presidio, scrubadub, GLiNER 기반 모델 같은 오픈소스 라이브러리는 내 하드웨어에서 실행됩니다. 의존성과 모델을 한 번 내려받은 뒤에는 네트워크 연결이 필요 없으며, 네트워크를 끄고 파이프라인을 실행해 확인할 수 있습니다.",
+            a: "Presidio, scrubadub, GLiNER 기반 모델은 내 하드웨어에서 실행됩니다(모델별 라이선스를 확인하십시오). 의존성과 모델을 한 번 내려받은 뒤에는 네트워크 연결이 필요 없으며, 네트워크를 끄고 파이프라인을 실행해 확인할 수 있습니다.",
           },
           {
             q: "LLM 출력에서 PII를 어떻게 탐지하나요?",
