@@ -1,0 +1,539 @@
+
+## 2026-12-18 (vs 38d2ca457)
+- LocalMCP is a paid Mac App Store app that runs a local MCP server, so an AI client you connect can search your Mail, Calendar, Contacts, Reminders and Notes, only for the sources you approve. This review reflects the App Store listing and the developer\'s product page; PromptQuorum has not tested th
+- **LocalMCP 2.0 (released 14 November 2026) is a $3.99 Mac App Store app that runs a local MCP server and gives your AI client only the Mac data you approve; it is a connector, not an assistant or a model.** PromptQuorum has not installed or tested it.
+- From version 1.7, new notes and iMessages are optional too, each behind its own switch.
+- Version 2.0 can also offer a Personal Knowledge Graph as a source, with separate approval.
+- Open-source MCP servers for Apple apps
+- Maintenance: the App Store shows version 2.0, released 14 November 2026, so no stale-project warning applies.
+- Maturity: the version history starts on 3 October 2026, and there are no user ratings yet.
+- Basis: the App Store listing and the developer\'s pages, read 18 December 2026, with no hands-on testing.
+- It is not a chat app and it ships no model for chatting. The AI work happens in the client you connect, for example Claude Code or a client with a local model. LocalMCP\'s own text tools, such as summaries or bullet points, use Apple\'s on-device language model on supported Macs. A local MCP server 
+- Version reviewed: 2.0, released 14 November 2026 according to the App Store, the latest upstream update at the time of checking. The website named in the App Store listing (a github.io address) still returned a 404 page on 18 December 2026, so the table links the developer\'s own product page instea
+- Read on the US listing on 18 December 2026. The German, French, Spanish and Austrian stores show 4,99 €. The sources mention no subscription; check the store page for current terms.
+- Reminder changes, calendar changes and your own Shortcuts are separate switches, and each change to reminders needs your confirmation in the app. Since version 1.7, creating notes and sending iMessages are optional too; they need macOS Automation consent and your confirmation for each action.
+- **Per the App Store description, a connected client can search eight kinds of Mac data, and every write is opt-in.** **Version 2.0 adds an optional knowledge graph source, and note creation and iMessage sending are opt-in as well.**
+- Search; creating new text notes is off by default
+- Send single messages; off by default; no history
+- Read-only; separate approval (version 2.0)
+- Voice Memos needs an already accessible local folder, and iCloud files must be available locally. Availability depends on your permissions. A handoff to Messages does not confirm delivery, and there is no SMS or RCS, no attachments and no appending to existing notes.
+- **Optional notes and iMessage (1.7).** New text notes in folders you select and single iMessages, each enabled separately, with the destination and full text shown for approval.
+- **Knowledge graph source (2.0).** Read-only tools for search, facts with provenance and direct connections, from a live graph or a saved snapshot. No graph is bundled, and availability depends on macOS.
+- The developer\'s privacy notice for LocalMCP, dated 3 October 2026, adds detail. The connection token is kept in the Keychain and stays there after uninstalling; a limited activity history can hold excerpts of requests and results in memory until the app quits; temporary work files and accepted imag
+- **Longevity and code.** The app is closed source, its version history starts on 3 October 2026, and it has no ratings yet.
+- **Documentation.** The setup page linked from the developer\'s website points to the github.io address that still returned a 404 page on 18 December 2026.
+- Open-source MCP servers for Apple apps
+- **If you would rather have a free, open-source connector, iMCP, AirMCP and two Apple Mail MCP servers cover parts of the same job; PromptQuorum has not tested any of them.** Pick iMCP or AirMCP for several Apple apps, and an Apple Mail server if mail is all you need.
+- [iMCP](https://github.com/mattt/iMCP)
+- Calendar, Contacts, Mail, Notes, Messages history
+- [AirMCP](https://github.com/heznpc/AirMCP)
+- Mail, Notes, Messages, Finder, Safari
+- macOS; Node 20+ or signed app
+- [apple-mail-mcp (sweetrb)](https://github.com/sweetrb/apple-mail-mcp)
+- Apple Mail: read, search, send, manage
+- Node 20+; Automation permission
+- [apple-mail-mcp (imdinu)](https://github.com/imdinu/apple-mail-mcp)
+- Apple Mail: list, read, search, extract
+- Read on each project\'s GitHub page on 18 December 2026; latest activity: iMCP and AirMCP 18 December, apple-mail-mcp by sweetrb 16 December and by imdinu 1 December 2026. Check write access before connecting: iMCP\'s "Allow tools that make changes" switch starts on for Mail, Calendar, Contacts, Rem
+- Only if you allow it. Mail is read-only. Reminder changes need a separate switch plus confirmation in the app, and calendar changes and Shortcuts are off by default. New notes and iMessages are also off by default and ask for confirmation; existing Mail messages are never sent.
+- Can Claude read Apple Mail through LocalMCP?
+- The developer names Claude Code as a compatible client, and the listing says LocalMCP searches the mailboxes you select in Apple Mail, read-only. Results handed to Claude leave your Mac, because Claude is a cloud model. PromptQuorum has not tested this.
+- Is LocalMCP the same as LMCP (Local MCP)?
+- No. [LMCP, published as Local MCP](https://local-mcp.com/en), is a separate product from another developer that covers macOS and Windows and uses an account and a plan. LocalMCP, described here, is Mobile Box\'s Mac App Store app.
+- LocalMCP is a $3.99 Mac App Store app, version 2.0 of 14 November 2026, that exposes Mail, Calendar, Contacts, Reminders, Notes and more to an MCP client you choose, with optional writing and sending and no developer backend according to its listing. The trade-off: it is closed source, on the store 
+- [LocalMCP on the Mac App Store](https://apps.apple.com/us/app/localmcp/id6811374818?mt=12) — version and version history, price, requirements, description and App Privacy label.
+- [Mobile Box privacy policy](https://www.mobilebox-consulting.de/datenschutzerkl%C3%A4rung-privacy-policy/) — the developer\'s policy, including a LocalMCP section dated 3 October 2026.
+- [iMCP on GitHub](https://github.com/mattt/iMCP) — MIT license, features and write switches.
+- [AirMCP on GitHub](https://github.com/heznpc/AirMCP) — MIT license and requirements.
+- [apple-mail-mcp by sweetrb](https://github.com/sweetrb/apple-mail-mcp) and [apple-mail-mcp by imdinu](https://github.com/imdinu/apple-mail-mcp) — Apple Mail MCP servers.
+- [Local MCP (LMCP) website](https://local-mcp.com/en) — the separate product with the similar name.
+- https://www.promptquorum.com/power-local-llm/localmcp-review
+- https://www.promptquorum.com/power-local-llm/localmcp-review
+- https://www.promptquorum.com
+- https://www.promptquorum.com/power-local-llm
+- https://www.promptquorum.com/power-local-llm/localmcp-review
+- LocalMCP ist eine kostenpflichtige Mac-App-Store-App mit lokalem MCP-Server, über den ein verbundener KI-Client Mail, Kalender, Kontakte, Erinnerungen und Notizen durchsuchen kann, nur für die von Ihnen freigegebenen Quellen. Diese Rezension beruht auf dem App-Store-Eintrag und der Produktseite des 
+- **LocalMCP 2.0 (Update vom 14. November 2026) ist eine Mac-App-Store-App für 4,99 €, die einen lokalen MCP-Server ausführt und Ihrem KI-Client nur freigegebene Mac-Daten gibt; sie ist ein Konnektor, kein Assistent und kein Modell.** PromptQuorum hat sie weder installiert noch getestet.
+- Seit Version 1.7 sind auch neue Notizen und iMessages optional und einzeln zu aktivieren.
+- Version 2.0 kann zusätzlich einen Personal Knowledge Graph als Quelle anbieten, mit eigener Freigabe.
+- Open-Source-MCP-Server für Apple-Apps
+- Pflege: Der App Store zeigt Version 2.0 vom 14. November 2026, daher gilt keine Warnung vor einem verwaisten Projekt.
+- Reife: Der Versionsverlauf beginnt am 3. Oktober 2026, und es gibt noch keine Nutzerbewertungen.
+- Grundlage: App-Store-Eintrag und Entwicklerseiten, gelesen am 18. Dezember 2026, ohne Praxistest.
+- Es ist keine Chat-App und enthält kein Modell zum Chatten. Die KI-Arbeit findet im angebundenen Client statt, zum Beispiel in Claude Code oder einem Client mit lokalem Modell. Die eigenen Textwerkzeuge von LocalMCP, etwa Zusammenfassungen oder Stichpunkte, nutzen auf unterstützten Macs Apples Sprach
+- Geprüfte Version: 2.0, laut App Store am 14. November 2026 veröffentlicht, zum Prüfzeitpunkt das neueste Update des Herstellers. Die im App-Store-Eintrag genannte Website (eine github.io-Adresse) lieferte am 18. Dezember 2026 weiterhin eine 404-Seite, deshalb verlinkt die Tabelle die eigene Produkts
+- Am 18. Dezember 2026 im deutschen Eintrag gelesen. Die Quellen nennen kein Abonnement; aktuelle Bedingungen stehen auf der Store-Seite.
+- Änderungen an Erinnerungen und Kalender sowie eigene Kurzbefehle sind getrennte Schalter, und jede Änderung an Erinnerungen braucht Ihre Bestätigung in der App. Seit Version 1.7 sind auch das Anlegen von Notizen und das Senden von iMessages optional; sie brauchen die macOS-Automationsfreigabe und be
+- **Laut App-Store-Beschreibung kann ein angebundener Client acht Arten von Mac-Daten durchsuchen, und jeder Schreibzugriff ist optional.** **Version 2.0 ergänzt optional einen Wissensgraphen als Quelle, und auch Notizen anlegen und iMessages senden sind optional.**
+- Suche; neue Textnotizen standardmäßig aus
+- Einzelne Nachrichten senden; Standard: aus; kein Verlauf
+- Nur lesen; eigene Freigabe (Version 2.0)
+- Sprachmemos brauchen einen bereits zugänglichen lokalen Ordner, und iCloud-Dateien müssen lokal verfügbar sein. Die Verfügbarkeit hängt von Ihren Freigaben ab. Die Übergabe an Nachrichten bestätigt keine Zustellung, und es gibt weder SMS noch RCS, keine Anhänge und kein Anfügen an bestehende Notizen
+- **Optionale Notizen und iMessage (1.7).** Neue Textnotizen in ausgewählten Ordnern und einzelne iMessages, jeweils getrennt aktivierbar, mit Ziel und vollständigem Text zur Bestätigung.
+- **Wissensgraph als Quelle (2.0).** Nur lesende Werkzeuge für Suche, Fakten mit Herkunft und direkte Verbindungen, aus einem laufenden Graphen oder einem gespeicherten Schnappschuss. Ein Graph liegt nicht bei, und die Verfügbarkeit hängt von macOS ab.
+- Die Datenschutzhinweise des Entwicklers zu LocalMCP vom 3. Oktober 2026 ergänzen Details. Das Verbindungstoken liegt im Schlüsselbund und bleibt auch nach der Deinstallation dort; ein begrenzter Aktivitätsverlauf kann Auszüge aus Anfragen und Ergebnissen bis zum Beenden der App im Speicher halten; t
+- **Bestand und Code.** Die App ist nicht quelloffen, ihr Versionsverlauf beginnt am 3. Oktober 2026, und sie hat noch keine Bewertungen.
+- **Dokumentation.** Die von der Website des Entwicklers verlinkte Einrichtungsseite zeigt auf die github.io-Adresse, die am 18. Dezember 2026 weiterhin eine 404-Seite lieferte.
+- Freemium / nicht kommerziell
+- Open-Source-MCP-Server für Apple-Apps
+- **Wer lieber einen kostenlosen, quelloffenen Konnektor will: iMCP, AirMCP und zwei Apple-Mail-MCP-Server decken Teile derselben Aufgabe ab; PromptQuorum hat keinen davon getestet.** Für mehrere Apple-Apps passen iMCP oder AirMCP, für reine E-Mail ein Apple-Mail-Server.
+- [iMCP](https://github.com/mattt/iMCP)
+- Kalender, Kontakte, Mail, Notizen, Nachrichtenverlauf
+- [AirMCP](https://github.com/heznpc/AirMCP)
+- Mail, Notizen, Nachrichten, Finder, Safari
+- macOS; Node 20+ oder signierte App
+- [apple-mail-mcp (sweetrb)](https://github.com/sweetrb/apple-mail-mcp)
+- Apple Mail: lesen, suchen, senden, verwalten
+- Node 20+; Automationsfreigabe
+- [apple-mail-mcp (imdinu)](https://github.com/imdinu/apple-mail-mcp)
+- Apple Mail: auflisten, lesen, suchen, extrahieren
+- Am 18. Dezember 2026 auf der jeweiligen GitHub-Seite gelesen; letzte Aktivität: iMCP und AirMCP am 18. Dezember, apple-mail-mcp von sweetrb am 16. Dezember und von imdinu am 1. Dezember 2026. Prüfen Sie vor dem Verbinden die Schreibrechte: Der Schalter „Allow tools that make changes“ von iMCP ist fü
+- Nur wenn Sie es erlauben. Mail ist nur lesbar. Änderungen an Erinnerungen brauchen einen eigenen Schalter plus Bestätigung in der App, Kalenderänderungen und Kurzbefehle sind standardmäßig aus. Auch neue Notizen und iMessages sind standardmäßig aus und werden bestätigt; vorhandene Mail-Nachrichten w
+- Kann Claude über LocalMCP Apple Mail lesen?
+- Der Entwickler nennt Claude Code als kompatiblen Client, und laut Eintrag durchsucht LocalMCP die in Apple Mail ausgewählten Postfächer nur lesend. An Claude übergebene Ergebnisse verlassen Ihren Mac, weil Claude ein Cloud-Modell ist. PromptQuorum hat das nicht getestet.
+- Ist LocalMCP dasselbe wie LMCP (Local MCP)?
+- Nein. [LMCP, veröffentlicht als Local MCP](https://local-mcp.com/en), ist ein anderes Produkt eines anderen Anbieters für macOS und Windows mit Konto und Tarif. Das hier beschriebene LocalMCP ist die Mac-App-Store-App von Mobile Box.
+- LocalMCP ist eine Mac-App-Store-App für 4,99 €, Version 2.0 vom 14. November 2026, die Mail, Kalender, Kontakte, Erinnerungen, Notizen und mehr für einen MCP-Client Ihrer Wahl öffnet, mit optionalem Schreiben und Senden und laut Eintrag ohne Entwickler-Backend. Der Preis dafür: nicht quelloffen, ers
+- [LocalMCP im Mac App Store](https://apps.apple.com/us/app/localmcp/id6811374818?mt=12) — Version und Versionsverlauf, Preis, Voraussetzungen, Beschreibung und Datenschutzangabe.
+- [Produktseite zu LocalMCP](https://www.mobilebox-consulting.de/weitere-anwendungen/localmcp/) — Beschreibung des Entwicklers, Erklärung zu MCP und Voraussetzungen.
+- [Datenschutzerklärung von Mobile Box](https://www.mobilebox-consulting.de/datenschutzerkl%C3%A4rung-privacy-policy/) — Erklärung des Entwicklers mit einem LocalMCP-Abschnitt vom 3. Oktober 2026.
+- [iMCP auf GitHub](https://github.com/mattt/iMCP) — MIT-Lizenz, Funktionen und Schreibschalter.
+- [AirMCP auf GitHub](https://github.com/heznpc/AirMCP) — MIT-Lizenz und Voraussetzungen.
+- [apple-mail-mcp von sweetrb](https://github.com/sweetrb/apple-mail-mcp) und [apple-mail-mcp von imdinu](https://github.com/imdinu/apple-mail-mcp) — MCP-Server für Apple Mail.
+- [Website von Local MCP (LMCP)](https://local-mcp.com/en) — das andere Produkt mit ähnlichem Namen.
+- LocalMCP es una app de pago de la Mac App Store que ejecuta un servidor MCP local, para que un cliente de IA conectado pueda buscar en tu Mail, Calendario, Contactos, Recordatorios y Notas, solo en las fuentes que autorices. Esta reseña refleja la ficha de la App Store y la página de producto del de
+- **LocalMCP 2.0 (del 14 de noviembre de 2026) es una app de 4,99 € de Mac App Store con un servidor MCP local que entrega a tu cliente de IA solo los datos de Mac autorizados; conecta, no es asistente ni modelo.** PromptQuorum no la ha instalado ni probado.
+- Desde la versión 1.7, las notas nuevas y los iMessage también son opcionales, cada función con su interruptor.
+- La versión 2.0 también puede ofrecer un Personal Knowledge Graph como fuente, con aprobación aparte.
+- Servidores MCP de código abierto para apps de Apple
+- Mantenimiento: la App Store muestra la versión 2.0, publicada el 14 de noviembre de 2026, así que no corresponde ningún aviso de proyecto abandonado.
+- Madurez: el historial de versiones empieza el 3 de octubre de 2026 y todavía no hay valoraciones de usuarios.
+- Base: la ficha de la App Store y las páginas del desarrollador, leídas el 18 de diciembre de 2026, sin prueba práctica.
+- No es una app de chat ni incluye un modelo para conversar. El trabajo de IA ocurre en el cliente que conectas, por ejemplo Claude Code o un cliente con un modelo local. Las herramientas de texto propias de LocalMCP, como resúmenes o viñetas, usan el modelo de lenguaje de Apple en el dispositivo en l
+- Versión reseñada: 2.0, publicada el 14 de noviembre de 2026 según la App Store, la última actualización del proyecto al hacer la comprobación. El sitio que figura en la ficha de la App Store (una dirección github.io) seguía devolviendo una página 404 el 18 de diciembre de 2026, por lo que la tabla e
+- Leído en la ficha española el 18 de diciembre de 2026. Las fuentes no mencionan ninguna suscripción; consulta la página de la tienda para las condiciones actuales.
+- Los cambios en recordatorios y calendario y tus propios Atajos son interruptores separados, y cada cambio en recordatorios requiere tu confirmación en la app. Desde la versión 1.7, crear notas y enviar iMessage también son opcionales; requieren el permiso de Automatización de macOS y tu confirmación
+- **Según la descripción de la App Store, un cliente conectado puede buscar en ocho tipos de datos del Mac, y toda escritura es opcional.** **La versión 2.0 añade como fuente opcional un grafo de conocimiento, y crear notas y enviar iMessage también son opcionales.**
+- Búsqueda; crear notas de texto viene desactivado
+- Envío de mensajes sueltos; desactivado; sin historial
+- Solo lectura; aprobación aparte (versión 2.0)
+- Las notas de voz requieren una carpeta local ya accesible, y los archivos de iCloud deben estar disponibles en local. La disponibilidad depende de tus permisos. Pasar un mensaje a la app Mensajes no confirma la entrega, y no hay SMS ni RCS, ni adjuntos, ni añadidos a notas existentes.
+- **Notas e iMessage opcionales (1.7).** Notas de texto nuevas en las carpetas que elijas e iMessage sueltos, cada función activada por separado, con el destino y el texto completo a la vista para aprobarlos.
+- **Grafo de conocimiento como fuente (2.0).** Herramientas de solo lectura para búsqueda, datos con su procedencia y conexiones directas, desde un grafo activo o una copia guardada. La app no incluye ningún grafo y la disponibilidad depende de macOS.
+- El aviso de privacidad del desarrollador para LocalMCP, fechado el 3 de octubre de 2026, añade detalles. El token de conexión se guarda en el Llavero y permanece allí tras desinstalar; un historial de actividad limitado puede mantener en memoria fragmentos de solicitudes y resultados hasta que se ci
+- **Continuidad y código.** La app no es de código abierto, su historial de versiones empieza el 3 de octubre de 2026 y aún no tiene valoraciones.
+- **Documentación.** La página de configuración enlazada desde el sitio del desarrollador apunta a la dirección github.io, que el 18 de diciembre de 2026 seguía devolviendo una página 404.
+- Servidores MCP de código abierto para apps de Apple
+- **Si prefieres un conector gratuito y de código abierto, iMCP, AirMCP y dos servidores MCP para Apple Mail cubren parte de la misma tarea; PromptQuorum no ha probado ninguno.** Para varias apps de Apple, elige iMCP o AirMCP; si solo necesitas el correo, un servidor de Apple Mail.
+- [iMCP](https://github.com/mattt/iMCP)
+- Calendario, Contactos, Mail, Notas, historial de Mensajes
+- [AirMCP](https://github.com/heznpc/AirMCP)
+- Mail, Notas, Mensajes, Finder, Safari
+- macOS; Node 20+ o app firmada
+- [apple-mail-mcp (sweetrb)](https://github.com/sweetrb/apple-mail-mcp)
+- Apple Mail: leer, buscar, enviar, gestionar
+- Node 20+; permiso de Automatización
+- [apple-mail-mcp (imdinu)](https://github.com/imdinu/apple-mail-mcp)
+- Apple Mail: listar, leer, buscar, extraer
+- Leído en la página de GitHub de cada proyecto el 18 de diciembre de 2026; última actividad: iMCP y AirMCP el 18 de diciembre, apple-mail-mcp de sweetrb el 16 de diciembre y el de imdinu el 1 de diciembre de 2026. Revisa los permisos de escritura antes de conectar: el interruptor «Allow tools that ma
+- Solo si lo permites. Mail es de solo lectura. Los cambios en recordatorios requieren un interruptor aparte y confirmación en la app; los cambios de calendario y los Atajos están desactivados por defecto. Las notas nuevas y los iMessage también vienen desactivados y piden confirmación; los mensajes e
+- ¿Puede Claude leer Apple Mail a través de LocalMCP?
+- El desarrollador nombra Claude Code como cliente compatible y, según la ficha, LocalMCP busca en los buzones que elijas en Apple Mail, en modo de solo lectura. Los resultados entregados a Claude salen de tu Mac, porque Claude es un modelo en la nube. PromptQuorum no lo ha probado.
+- ¿LocalMCP es lo mismo que LMCP (Local MCP)?
+- No. [LMCP, publicado como Local MCP](https://local-mcp.com/en), es un producto distinto de otro desarrollador, para macOS y Windows, que usa cuenta y plan. El LocalMCP descrito aquí es la app de Mac App Store de Mobile Box.
+- LocalMCP es una app de la Mac App Store de 4,99 €, versión 2.0 del 14 de noviembre de 2026, que abre Mail, Calendario, Contactos, Recordatorios, Notas y más a un cliente MCP que tú elijas, con escritura y envío opcionales y sin backend del desarrollador según su ficha. La contrapartida: no es de cód
+- [LocalMCP en la Mac App Store](https://apps.apple.com/us/app/localmcp/id6811374818?mt=12) — versión e historial de versiones, precio, requisitos, descripción y etiqueta de privacidad.
+- [Página de producto de LocalMCP](https://www.mobilebox-consulting.de/weitere-anwendungen/localmcp/) — descripción del desarrollador, explicación de MCP y requisitos.
+- [Política de privacidad de Mobile Box](https://www.mobilebox-consulting.de/datenschutzerkl%C3%A4rung-privacy-policy/) — la política del desarrollador, con una sección sobre LocalMCP fechada el 3 de octubre de 2026.
+- [iMCP en GitHub](https://github.com/mattt/iMCP) — licencia MIT, funciones e interruptores de escritura.
+- [AirMCP en GitHub](https://github.com/heznpc/AirMCP) — licencia MIT y requisitos.
+- [apple-mail-mcp de sweetrb](https://github.com/sweetrb/apple-mail-mcp) y [apple-mail-mcp de imdinu](https://github.com/imdinu/apple-mail-mcp) — servidores MCP para Apple Mail.
+- [Sitio de Local MCP (LMCP)](https://local-mcp.com/en) — el otro producto de nombre parecido.
+- LocalMCP : un serveur MCP local pour les données de votre Mac
+- LocalMCP : avis sur le serveur MCP local pour Mac
+- LocalMCP est une app payante du Mac App Store qui exécute un serveur MCP local, afin qu\'un client IA connecté puisse rechercher dans votre Mail, votre Calendrier, vos Contacts, Rappels et Notes, uniquement dans les sources que vous autorisez. Cette présentation reflète la fiche de l\'App Store et l
+- LocalMCP, avis : app Mac avec serveur MCP local pour Mail, Calendrier et Notes. Prix de 4,99 €, prérequis, confidentialité et points non vérifiés.
+- LocalMCP : une app Mac à 4,99 € qui laisse votre client MCP chercher dans Mail, Calendrier et Notes, avec autorisation par source. Installation, confidentialité, questions ouvertes.
+- **LocalMCP 2.0 (version du 14 novembre 2026) est une app à 4,99 € du Mac App Store avec un serveur MCP local qui ne donne à votre client IA que les données Mac autorisées ; c\'est un connecteur, ni assistant ni modèle.** PromptQuorum ne l\'a ni installée ni testée.
+- Depuis la version 1.7, les nouvelles notes et les iMessages sont aussi facultatifs, chacun avec son réglage.
+- La version 2.0 peut aussi proposer un Personal Knowledge Graph comme source, avec une autorisation distincte.
+- Serveurs MCP open source pour les apps Apple
+- Maintenance : l\'App Store affiche la version 2.0 publiée le 14 novembre 2026 ; aucun avertissement de projet abandonné ne s\'applique.
+- Maturité : l\'historique des versions commence le 3 octobre 2026, et il n\'y a pas encore de notes d\'utilisateurs.
+- Base : la fiche de l\'App Store et les pages du développeur, lues le 18 décembre 2026, sans test pratique.
+- Ce n\'est pas une app de chat et elle n\'embarque aucun modèle pour discuter. Le travail d\'IA se fait dans le client connecté, par exemple Claude Code ou un client avec un modèle local. Les outils de texte propres à LocalMCP, comme les résumés ou les listes à puces, utilisent le modèle de langage d
+- Version examinée : 2.0, publiée le 14 novembre 2026 selon l\'App Store, soit la dernière mise à jour en amont au moment de la vérification. Le site indiqué dans la fiche de l\'App Store (une adresse github.io) renvoyait encore une page 404 le 18 décembre 2026 ; le tableau renvoie donc vers la page p
+- Lu sur la fiche française le 18 décembre 2026. Les sources ne mentionnent aucun abonnement ; consultez la page du store pour les conditions actuelles.
+- Les modifications des rappels et du calendrier ainsi que vos propres Raccourcis sont des réglages distincts, et chaque modification de rappel demande votre confirmation dans l\'app. Depuis la version 1.7, la création de notes et l\'envoi d\'iMessages sont aussi facultatifs ; ils exigent l\'autorisat
+- **Selon la description de l\'App Store, un client connecté peut rechercher dans huit types de données du Mac, et toute écriture est facultative.** **La version 2.0 ajoute en option un graphe de connaissances comme source, et la création de notes et l\'envoi d\'iMessages sont aussi facultatifs.**
+- Recherche ; création de notes désactivée par défaut
+- Envoi de messages un à un ; désactivé ; pas d\'historique
+- Lecture seule ; autorisation distincte (version 2.0)
+- Les mémos vocaux demandent un dossier local déjà accessible, et les fichiers iCloud doivent être disponibles en local. La disponibilité dépend de vos autorisations. La transmission à Messages ne confirme pas la distribution ; il n\'y a ni SMS ni RCS, ni pièces jointes, ni ajout à des notes existante
+- **Notes et iMessage facultatifs (1.7).** Nouvelles notes textuelles dans les dossiers choisis et iMessages un à un, activés séparément, avec la destination et le texte complet affichés pour approbation.
+- **Graphe de connaissances comme source (2.0).** Outils en lecture seule pour la recherche, les faits avec leur provenance et les connexions directes, à partir d\'un graphe actif ou d\'un instantané enregistré. Aucun graphe n\'est fourni et la disponibilité dépend de macOS.
+- La notice de confidentialité du développeur pour LocalMCP, datée du 3 octobre 2026, apporte des précisions. Le jeton de connexion est conservé dans le Trousseau et y reste après la désinstallation ; un historique d\'activité limité peut garder en mémoire des extraits de requêtes et de résultats jusq
+- **Pérennité et code.** L\'app n\'est pas open source, son historique des versions commence le 3 octobre 2026 et elle n\'a pas encore de notes.
+- **Documentation.** La page d\'installation liée depuis le site du développeur pointe vers l\'adresse github.io, qui renvoyait encore une page 404 le 18 décembre 2026.
+- Freemium / non commercial
+- Serveurs MCP open source pour les apps Apple
+- **Si vous préférez un connecteur gratuit et open source, iMCP, AirMCP et deux serveurs MCP pour Apple Mail couvrent une partie de la même tâche ; PromptQuorum n\'en a testé aucun.** Pour plusieurs apps Apple, prenez iMCP ou AirMCP ; pour le seul courrier, un serveur Apple Mail.
+- [iMCP](https://github.com/mattt/iMCP)
+- Calendrier, Contacts, Mail, Notes, historique Messages
+- [AirMCP](https://github.com/heznpc/AirMCP)
+- Mail, Notes, Messages, Finder, Safari
+- macOS ; Node 20+ ou app signée
+- [apple-mail-mcp (sweetrb)](https://github.com/sweetrb/apple-mail-mcp)
+- Apple Mail : lire, chercher, envoyer, gérer
+- Node 20+ ; autorisation Automatisation
+- [apple-mail-mcp (imdinu)](https://github.com/imdinu/apple-mail-mcp)
+- Apple Mail : lister, lire, chercher, extraire
+- Lu sur la page GitHub de chaque projet le 18 décembre 2026 ; dernière activité : iMCP et AirMCP le 18 décembre, apple-mail-mcp de sweetrb le 16 décembre et celui d\'imdinu le 1er décembre 2026. Vérifiez les droits d\'écriture avant de connecter : le réglage « Allow tools that make changes » d\'iMCP 
+- Seulement si vous l\'autorisez. Mail est en lecture seule. Les modifications de rappels demandent un réglage distinct et une confirmation dans l\'app ; les modifications du calendrier et les Raccourcis sont désactivés par défaut. Les nouvelles notes et les iMessages sont aussi désactivés par défaut 
+- Claude peut-il lire Apple Mail via LocalMCP ?
+- Le développeur cite Claude Code comme client compatible et, selon la fiche, LocalMCP recherche dans les boîtes que vous sélectionnez dans Apple Mail, en lecture seule. Les résultats remis à Claude quittent votre Mac, car Claude est un modèle dans le cloud. PromptQuorum ne l\'a pas testé.
+- LocalMCP est-il la même chose que LMCP (Local MCP) ?
+- Non. [LMCP, publié sous le nom Local MCP](https://local-mcp.com/en), est un produit distinct d\'un autre développeur, pour macOS et Windows, avec un compte et une formule. Le LocalMCP décrit ici est l\'app Mac App Store de Mobile Box.
+- LocalMCP est une app du Mac App Store à 4,99 €, version 2.0 du 14 novembre 2026, qui ouvre Mail, Calendrier, Contacts, Rappels, Notes et plus encore à un client MCP de votre choix, avec écriture et envoi facultatifs et sans serveur du développeur selon sa fiche. En contrepartie : non open source, pr
+- [LocalMCP sur le Mac App Store](https://apps.apple.com/us/app/localmcp/id6811374818?mt=12) — version et historique des versions, prix, prérequis, description et étiquette de confidentialité.
+- [Politique de confidentialité de Mobile Box](https://www.mobilebox-consulting.de/datenschutzerkl%C3%A4rung-privacy-policy/) — la politique du développeur, avec une section sur LocalMCP datée du 3 octobre 2026.
+- [iMCP sur GitHub](https://github.com/mattt/iMCP) — licence MIT, fonctions et réglages d\'écriture.
+- [AirMCP sur GitHub](https://github.com/heznpc/AirMCP) — licence MIT et prérequis.
+- [apple-mail-mcp de sweetrb](https://github.com/sweetrb/apple-mail-mcp) et [apple-mail-mcp d\'imdinu](https://github.com/imdinu/apple-mail-mcp) — serveurs MCP pour Apple Mail.
+- [Site de Local MCP (LMCP)](https://local-mcp.com/en) — l\'autre produit au nom proche.
+- LocalMCPは、ローカルのMCPサーバーを動かすMac App Storeの有料アプリです。接続したAIクライアントが、許可したソースに限ってメール・カレンダー・連絡先・リマインダー・メモを検索できます。このレビューはApp Storeの掲載情報と開発元の製品ページに基づいており、PromptQuorumはアプリを検証していません。
+- **LocalMCP 2.0（2026年11月14日更新）は、ローカルMCPサーバーを動かすMac App Storeの¥600のアプリで、許可したMacのデータだけをAIクライアントに渡します。アシスタントでもモデルでもなく、接続役です。** PromptQuorumはインストールも検証もしていません。
+- バージョン1.7以降は、メモの新規作成とiMessage送信も任意で、個別にオンにします。
+- バージョン2.0では、別途の許可を得てPersonal Knowledge Graphもソースとして提供できます。
+- Appleアプリ向けのオープンソースMCPサーバー
+- メンテナンス：App Storeには2026年11月14日公開のバージョン2.0が表示されており、更新停止の警告は該当しません。
+- 成熟度：バージョン履歴は2026年10月3日に始まり、ユーザー評価はまだありません。
+- 根拠：2026年12月18日に確認したApp Storeの掲載情報と開発元のページで、実機での検証はありません。
+- チャットアプリではなく、会話用のモデルも含みません。AIの処理は接続したクライアント（たとえばClaude Codeやローカルモデルのクライアント）で行われます。LocalMCP自身の要約や箇条書きなどのテキストツールは、対応Macでデバイス上のAppleの言語モデルを使います。ローカルMCPサーバーとは、サーバーが自分のコンピュータで動くという意味で、AIモデルがどこで動くかを示すものではありません。
+- 確認したバージョン：2.0。App Storeによると2026年11月14日公開で、確認時点での最新の上流アップデートです。App Storeの掲載情報に記載のウェブサイト（github.ioのアドレス）は2026年12月18日も404ページを返したため、表には開発元自身の製品ページをリンクしています。プライバシーポリシーは開発元の会社のページで、現在は2026年10月3日付のLocalMCPに関する項目があります。
+- 2026年12月18日に日本の掲載ページで確認しました。情報源にサブスクリプションの記載はありません。最新の条件はストアのページでご確認ください。
+- リマインダーとカレンダーの変更、自分のショートカットは個別のスイッチで、リマインダーの変更ごとにアプリでの確認が必要です。バージョン1.7以降は、メモの作成とiMessageの送信も任意です。macOSのオートメーション許可と、操作ごとの確認が必要です。
+- **App Storeの説明によると、接続したクライアントは8種類のMacデータを検索でき、書き込みはすべて任意です。バージョン2.0では任意でナレッジグラフがソースに加わり、メモの作成とiMessageの送信も任意の機能です。**
+- ボイスメモにはすでにアクセス可能なローカルフォルダが必要で、iCloudのファイルはローカルで利用できる状態である必要があります。利用可否は許可の内容によって変わります。「メッセージ」への受け渡しは配信の確認にはなりません。SMSやRCS、添付ファイル、既存メモへの追記には対応していません。
+- **任意のメモ作成とiMessage（1.7）。** 選んだフォルダへの新規テキストメモと1件ずつのiMessage送信は個別に有効化し、宛先と全文を確認してから実行します。
+- **ソースとしてのナレッジグラフ（2.0）。** 稼働中のグラフまたは保存したスナップショットから、検索、出所付きの事実、直接のつながりを読み取り専用で提供します。グラフは同梱されず、利用可否はmacOSに依存します。
+- 開発元が2026年10月3日付で公開したLocalMCP向けのプライバシー通知には、次の詳細があります。接続トークンはキーチェーンに保存され、アンインストール後も残ります。件数を限ったアクティビティ履歴には、アプリを終了するまで依頼と結果の抜粋がメモリに保持されることがあります。一時作業ファイルや取り込んだ画像はローカルストレージに残ることがあります。録音の文字起こしはローカルで行われクラウドには切り替わりませんが、言語モデルのダウンロードにAppleへの接続が必要な場合があります。任意の画像ダイアログは、画像の説明文をAppleのPrivate Cloud Computeに送ります。
+- **継続性とコード。** クローズドソースで、バージョン履歴は2026年10月3日に始まり、評価はまだありません。
+- **ドキュメント。** 開発元のサイトからリンクされている設定ページは、2026年12月18日も404を返したgithub.ioのアドレスを指しています。
+- Appleアプリ向けのオープンソースMCPサーバー
+- **無料のオープンソース接続ツールがよければ、iMCP、AirMCP、2つのApple Mail用MCPサーバーが同じ役割の一部を担います。PromptQuorumはどれも検証していません。** MacのAppleアプリを複数使うならiMCPかAirMCP、メールだけならApple Mail用サーバーです。
+- [iMCP](https://github.com/mattt/iMCP)
+- [AirMCP](https://github.com/heznpc/AirMCP)
+- メール、メモ、メッセージ、Finder、Safari
+- [apple-mail-mcp (sweetrb)](https://github.com/sweetrb/apple-mail-mcp)
+- [apple-mail-mcp (imdinu)](https://github.com/imdinu/apple-mail-mcp)
+- 2026年12月18日に各プロジェクトのGitHubページで確認しました。最新の活動は、iMCPとAirMCPが12月18日、sweetrb版apple-mail-mcpが12月16日、imdinu版が2026年12月1日です。接続前に書き込み権限を確認してください。iMCPの「Allow tools that make changes」は、Mail、Calendar、Contacts、Reminders、Shortcuts、Home、Music、Phoneで最初からオンです。クラウド型のAIクライアントには、これらのサーバーが返した内容が渡ります。
+- 許可した場合のみです。メールは読み取り専用です。リマインダーの変更は個別のスイッチとアプリでの確認が必要で、カレンダーの変更とショートカットはデフォルトでオフです。メモの新規作成とiMessageもデフォルトでオフで、実行前に確認があります。既存のメールが送信されることはありません。
+- ClaudeはLocalMCPでApple Mailを読めますか？
+- 開発元は対応クライアントとしてClaude Codeを挙げており、掲載情報によるとLocalMCPはApple Mailで選んだメールボックスを読み取り専用で検索します。Claudeはクラウドのモデルなので、渡した結果はMacの外に出ます。PromptQuorumは検証していません。
+- LocalMCPはLMCP（Local MCP）と同じものですか？
+- いいえ。[Local MCPとして公開されているLMCP](https://local-mcp.com/en)は、別の開発元によるmacOSとWindows向けの別製品で、アカウントと料金プランがあります。ここで扱うLocalMCPは、Mobile BoxのMac App Storeアプリです。
+- LocalMCPは¥600のMac App Storeアプリで、2026年11月14日のバージョン2.0では、掲載情報によれば開発元バックエンドなしで、書き込みと送信を任意としつつ、メール・カレンダー・連絡先・リマインダー・メモなどを選んだMCPクライアントに公開します。一方で、クローズドソースで、ストア公開は2026年10月からで評価もなく、プライバシーを自分で判断すべき別のMCPクライアントが必要で、PromptQuorumは何も検証していません。
+- [Mac App StoreのLocalMCP](https://apps.apple.com/us/app/localmcp/id6811374818?mt=12) — バージョンと更新履歴、価格、要件、説明、プライバシー表示。
+- [Mobile Boxのプライバシーポリシー](https://www.mobilebox-consulting.de/datenschutzerkl%C3%A4rung-privacy-policy/) — 開発元のポリシー。2026年10月3日付のLocalMCPの項目を含みます。
+- [GitHubのiMCP](https://github.com/mattt/iMCP) — MITライセンス、機能と書き込みスイッチ。
+- [GitHubのAirMCP](https://github.com/heznpc/AirMCP) — MITライセンスと要件。
+- [sweetrbのapple-mail-mcp](https://github.com/sweetrb/apple-mail-mcp)と[imdinuのapple-mail-mcp](https://github.com/imdinu/apple-mail-mcp) — Apple Mail用MCPサーバー。
+- [Local MCP（LMCP）のサイト](https://local-mcp.com/en) — 名前の似た別製品。
+- O LocalMCP é um app pago da Mac App Store que executa um servidor MCP local, para que um cliente de IA conectado possa pesquisar seu Mail, Calendário, Contatos, Lembretes e Notas, apenas nas fontes que você aprovar. Esta análise reflete a página da App Store e a página do produto do desenvolvedor; a
+- **O LocalMCP 2.0 (versão de 14 de novembro de 2026) é um app de R$ 24,90 da Mac App Store com um servidor MCP local que entrega ao seu cliente de IA apenas os dados do Mac aprovados; conector, não assistente nem modelo.** A PromptQuorum não o instalou nem testou.
+- Desde a versão 1.7, notas novas e iMessages também são opcionais, cada uma com sua chave.
+- A versão 2.0 também pode oferecer um Personal Knowledge Graph como fonte, com aprovação à parte.
+- Servidores MCP de código aberto para apps da Apple
+- Manutenção: a App Store mostra a versão 2.0, publicada em 14 de novembro de 2026, então nenhum aviso de projeto abandonado se aplica.
+- Maturidade: o histórico de versões começa em 3 de outubro de 2026 e ainda não há avaliações de usuários.
+- Base: a página da App Store e as páginas do desenvolvedor, lidas em 18 de dezembro de 2026, sem teste prático.
+- Não é um app de chat e não traz um modelo para conversar. O trabalho de IA acontece no cliente que você conecta, por exemplo o Claude Code ou um cliente com modelo local. As ferramentas de texto do próprio LocalMCP, como resumos ou tópicos, usam o modelo de linguagem da Apple no dispositivo em Macs 
+- Versão analisada: 2.0, publicada em 14 de novembro de 2026 segundo a App Store, a última atualização do projeto no momento da verificação. O site citado na página da App Store (um endereço github.io) ainda devolvia uma página 404 em 18 de dezembro de 2026, por isso a tabela aponta para a página do p
+- Lido na página brasileira em 18 de dezembro de 2026. As fontes não citam assinatura; consulte a página da loja para as condições atuais.
+- Alterações em lembretes e calendário e os seus próprios Atalhos são chaves separadas, e cada alteração em lembretes precisa da sua confirmação no app. Desde a versão 1.7, criar notas e enviar iMessages também são opcionais; exigem a permissão de Automação do macOS e a sua confirmação a cada ação.
+- **Segundo a descrição da App Store, um cliente conectado pode pesquisar oito tipos de dados do Mac, e toda escrita é opcional.** **A versão 2.0 acrescenta como fonte opcional um grafo de conhecimento, e criar notas e enviar iMessages também são opcionais.**
+- Pesquisa; criar notas de texto vem desativado
+- Envio de mensagens avulsas; desativado; sem histórico
+- Somente leitura; aprovação à parte (versão 2.0)
+- Os memorandos de voz exigem uma pasta local já acessível, e os arquivos do iCloud precisam estar disponíveis localmente. A disponibilidade depende das suas permissões. Passar uma mensagem ao app Mensagens não confirma a entrega, e não há SMS nem RCS, anexos nem acréscimo a notas existentes.
+- **Notas e iMessage opcionais (1.7).** Notas de texto novas em pastas escolhidas e iMessages avulsas, cada recurso ativado separadamente, com destino e texto completo mostrados para aprovação.
+- **Grafo de conhecimento como fonte (2.0).** Ferramentas somente leitura para busca, fatos com procedência e conexões diretas, a partir de um grafo ativo ou de um instantâneo salvo. Nenhum grafo vem incluído, e a disponibilidade depende do macOS.
+- O aviso de privacidade do desenvolvedor para o LocalMCP, datado de 3 de outubro de 2026, traz mais detalhes. O token de conexão fica no Chaveiro e permanece lá após a desinstalação; um histórico de atividade limitado pode manter na memória trechos de pedidos e resultados até o app ser encerrado; arq
+- **Longevidade e código.** O app é de código fechado, seu histórico de versões começa em 3 de outubro de 2026 e ainda não há avaliações.
+- **Documentação.** A página de configuração linkada no site do desenvolvedor aponta para o endereço github.io, que em 18 de dezembro de 2026 ainda devolvia uma página 404.
+- Servidores MCP de código aberto para apps da Apple
+- **Se você prefere um conector gratuito e de código aberto, iMCP, AirMCP e dois servidores MCP para Apple Mail cobrem parte da mesma tarefa; a PromptQuorum não testou nenhum deles.** Para vários apps da Apple, escolha iMCP ou AirMCP; se só precisa do e-mail, um servidor de Apple Mail.
+- [iMCP](https://github.com/mattt/iMCP)
+- Calendário, Contatos, Mail, Notas, histórico de Mensagens
+- [AirMCP](https://github.com/heznpc/AirMCP)
+- Mail, Notas, Mensagens, Finder, Safari
+- macOS; Node 20+ ou app assinado
+- [apple-mail-mcp (sweetrb)](https://github.com/sweetrb/apple-mail-mcp)
+- Apple Mail: ler, buscar, enviar, gerenciar
+- Node 20+; permissão de Automação
+- [apple-mail-mcp (imdinu)](https://github.com/imdinu/apple-mail-mcp)
+- Apple Mail: listar, ler, buscar, extrair
+- Lido na página do GitHub de cada projeto em 18 de dezembro de 2026; última atividade: iMCP e AirMCP em 18 de dezembro, apple-mail-mcp de sweetrb em 16 de dezembro e o de imdinu em 1º de dezembro de 2026. Confira as permissões de escrita antes de conectar: a chave “Allow tools that make changes” do i
+- Somente se você permitir. O Mail é somente leitura. Alterações em lembretes exigem uma chave separada e confirmação no app; alterações no calendário e Atalhos ficam desativados por padrão. Notas novas e iMessages também vêm desativados e pedem confirmação; mensagens existentes do Mail nunca são envi
+- O Claude consegue ler o Apple Mail pelo LocalMCP?
+- O desenvolvedor cita o Claude Code como cliente compatível e, segundo a página do app, o LocalMCP pesquisa as caixas que você seleciona no Apple Mail, somente leitura. Os resultados entregues ao Claude saem do seu Mac, porque o Claude é um modelo na nuvem. A PromptQuorum não testou isso.
+- O LocalMCP é o mesmo que o LMCP (Local MCP)?
+- Não. O [LMCP, publicado como Local MCP](https://local-mcp.com/en), é outro produto, de outro desenvolvedor, para macOS e Windows, com conta e plano. O LocalMCP descrito aqui é o app da Mac App Store da Mobile Box.
+- O LocalMCP é um app da Mac App Store de R$ 24,90, versão 2.0 de 14 de novembro de 2026, que abre Mail, Calendário, Contatos, Lembretes, Notas e mais a um cliente MCP de sua escolha, com escrita e envio opcionais e sem servidor do desenvolvedor segundo a página do app. Em contrapartida: é de código f
+- [LocalMCP na Mac App Store](https://apps.apple.com/us/app/localmcp/id6811374818?mt=12) — versão e histórico de versões, preço, requisitos, descrição e rótulo de privacidade.
+- [Política de privacidade da Mobile Box](https://www.mobilebox-consulting.de/datenschutzerkl%C3%A4rung-privacy-policy/) — a política do desenvolvedor, com uma seção sobre o LocalMCP datada de 3 de outubro de 2026.
+- [iMCP no GitHub](https://github.com/mattt/iMCP) — licença MIT, recursos e chaves de escrita.
+- [AirMCP no GitHub](https://github.com/heznpc/AirMCP) — licença MIT e requisitos.
+- [apple-mail-mcp de sweetrb](https://github.com/sweetrb/apple-mail-mcp) e [apple-mail-mcp de imdinu](https://github.com/imdinu/apple-mail-mcp) — servidores MCP para Apple Mail.
+- [Site do Local MCP (LMCP)](https://local-mcp.com/en) — o outro produto de nome parecido.
+- LocalMCP تطبيق مدفوع من Mac App Store يشغّل خادم MCP محليًا، فيتمكن عميل الذكاء الاصطناعي الذي تربطه من البحث في Mail والتقويم وجهات الاتصال والتذكيرات والملاحظات، في المصادر التي توافق عليها فقط. تعكس هذه المراجعة صفحة App Store وصفحة المنتج لدى المطوّر؛ ولم تختبر PromptQuorum التطبيق.
+- **LocalMCP 2.0 (حُدّث في 14 نوفمبر 2026) تطبيق من Mac App Store بسعر 3.99 دولارًا يشغّل خادم MCP محليًا ويمنح عميل الذكاء الاصطناعي لديك بيانات Mac التي توافق عليها فقط؛ وهو موصّل وليس مساعدًا ولا نموذجًا.** ولم تثبّت PromptQuorum التطبيق ولم تختبره.
+- ومنذ الإصدار 1.7 أصبح إنشاء الملاحظات وإرسال iMessage اختياريين أيضًا، ولكل منهما مفتاح مستقل.
+- ويمكن للإصدار 2.0 أيضًا تقديم Personal Knowledge Graph كمصدر بموافقة منفصلة.
+- خوادم MCP مفتوحة المصدر لتطبيقات Apple
+- الصيانة: يعرض App Store الإصدار 2.0 الصادر في 14 نوفمبر 2026، فلا ينطبق تحذير المشروع المتوقف.
+- النضج: يبدأ سجل الإصدارات في 3 أكتوبر 2026 ولا توجد تقييمات للمستخدمين بعد.
+- الأساس: صفحة App Store وصفحات المطوّر كما قُرئت في 18 ديسمبر 2026، دون اختبار عملي.
+- ليس تطبيق دردشة ولا يتضمن نموذجًا للمحادثة. يحدث عمل الذكاء الاصطناعي في العميل الذي تربطه، مثل Claude Code أو عميل بنموذج محلي. أما أدوات النص الخاصة بـ LocalMCP، مثل التلخيص والنقاط، فتستخدم نموذج Apple اللغوي على الجهاز في أجهزة Mac المدعومة. ويعني خادم MCP المحلي أن الخادم يعمل على حاسوبك، ولا ي
+- الإصدار الذي روجع: 2.0، صدر في 14 نوفمبر 2026 بحسب App Store، وهو آخر تحديث للمشروع وقت الفحص. الموقع المذكور في صفحة App Store (عنوان github.io) ظل يعيد صفحة 404 في 18 ديسمبر 2026، لذلك يربط الجدول بصفحة المنتج الخاصة بالمطوّر. سياسة الخصوصية هي صفحة شركة المطوّر، وتتضمن الآن قسمًا عن LocalMCP مؤرخ
+- قُرئ من الصفحة الأمريكية في 18 ديسمبر 2026. تعرض المتاجر الألمانية والفرنسية والإسبانية والنمساوية 4,99 €. لا تذكر المصادر اشتراكًا؛ راجع صفحة المتجر للشروط الحالية.
+- تغييرات التذكيرات والتقويم واختصاراتك الخاصة مفاتيح منفصلة، وكل تغيير في التذكيرات يحتاج إلى تأكيدك داخل التطبيق. ومنذ الإصدار 1.7 أصبح إنشاء الملاحظات وإرسال iMessage اختياريين أيضًا؛ ويتطلبان إذن الأتمتة في macOS وتأكيدك لكل إجراء.
+- **بحسب وصف App Store، يستطيع العميل المربوط البحث في ثمانية أنواع من بيانات Mac، وكل عملية كتابة اختيارية.** **يضيف الإصدار 2.0 مخطط معرفة كمصدر اختياري، كما أن إنشاء الملاحظات وإرسال iMessage اختياريان أيضًا.**
+- بحث؛ إنشاء ملاحظات نصية معطل افتراضيًا
+- إرسال رسائل مفردة؛ معطل افتراضيًا؛ دون سجل
+- للقراءة فقط؛ موافقة منفصلة (الإصدار 2.0)
+- تحتاج المذكرات الصوتية إلى مجلد محلي يمكن الوصول إليه أصلًا، ويجب أن تكون ملفات iCloud متاحة محليًا. ويعتمد التوفر على أذوناتك. وتمرير الرسالة إلى تطبيق الرسائل لا يؤكد تسليمها، ولا يوجد دعم لرسائل SMS أو RCS ولا للمرفقات ولا للإضافة إلى ملاحظات موجودة.
+- **ملاحظات وiMessage اختيارية (1.7).** ملاحظات نصية جديدة في مجلدات تختارها ورسائل iMessage مفردة، يُفعَّل كل منها على حدة، مع عرض الوجهة والنص الكامل للموافقة.
+- **مخطط المعرفة كمصدر (2.0).** أدوات للقراءة فقط للبحث والحقائق مع مصدرها والروابط المباشرة، من مخطط حي أو لقطة محفوظة. لا يأتي التطبيق بمخطط، ويعتمد التوفر على macOS.
+- يضيف إشعار الخصوصية الخاص بـ LocalMCP لدى المطوّر، المؤرخ في 3 أكتوبر 2026، تفاصيل أخرى. يُحفظ رمز الاتصال في سلسلة المفاتيح ويبقى فيها بعد إلغاء التثبيت؛ وقد يحتفظ سجل نشاط محدود بمقتطفات من الطلبات والنتائج في الذاكرة حتى إغلاق التطبيق؛ وقد تبقى ملفات عمل مؤقتة وصور مقبولة في التخزين المحلي. يجري 
+- **الاستمرارية والشيفرة.** التطبيق مغلق المصدر، ويبدأ سجل إصداراته في 3 أكتوبر 2026، ولا توجد له تقييمات بعد.
+- **التوثيق.** صفحة الإعداد المرتبطة من موقع المطوّر تشير إلى عنوان github.io الذي ظل يعيد صفحة 404 في 18 ديسمبر 2026.
+- خوادم MCP مفتوحة المصدر لتطبيقات Apple
+- **إذا كنت تفضّل موصّلًا مجانيًا مفتوح المصدر، فإن iMCP وAirMCP وخادمي MCP لـ Apple Mail تغطي جزءًا من المهمة نفسها؛ ولم تختبر PromptQuorum أيًّا منها.** اختر iMCP أو AirMCP لعدة تطبيقات من Apple، وخادم Apple Mail إن كان البريد كل ما تحتاجه.
+- [iMCP](https://github.com/mattt/iMCP)
+- التقويم وجهات الاتصال وMail والملاحظات وسجل الرسائل
+- [AirMCP](https://github.com/heznpc/AirMCP)
+- Mail والملاحظات والرسائل وFinder وSafari
+- macOS؛ Node 20+ أو تطبيق موقّع
+- [apple-mail-mcp (sweetrb)](https://github.com/sweetrb/apple-mail-mcp)
+- Apple Mail: قراءة وبحث وإرسال وإدارة
+- [apple-mail-mcp (imdinu)](https://github.com/imdinu/apple-mail-mcp)
+- Apple Mail: سرد وقراءة وبحث واستخراج
+- قُرئ من صفحة كل مشروع على GitHub في 18 ديسمبر 2026؛ آخر نشاط: iMCP وAirMCP في 18 ديسمبر، وapple-mail-mcp من sweetrb في 16 ديسمبر، ومن imdinu في 1 ديسمبر 2026. راجع أذونات الكتابة قبل الربط: مفتاح «Allow tools that make changes» في iMCP مفعّل من البداية في Mail وCalendar وContacts وReminders وShortcu
+- فقط إذا سمحت بذلك. Mail للقراءة فقط. وتغييرات التذكيرات تحتاج إلى مفتاح منفصل مع تأكيد داخل التطبيق، أما تغييرات التقويم والاختصارات فمعطلة افتراضيًا. كما أن الملاحظات الجديدة وiMessage معطلة افتراضيًا وتطلب التأكيد، ولا تُرسل رسائل Mail الموجودة أبدًا.
+- هل يستطيع Claude قراءة Apple Mail عبر LocalMCP؟
+- يذكر المطوّر Claude Code كعميل متوافق، وبحسب صفحة التطبيق يبحث LocalMCP في صناديق البريد التي تختارها في Apple Mail للقراءة فقط. وتغادر النتائج المسلَّمة إلى Claude جهاز Mac لأن Claude نموذج سحابي. ولم تختبر PromptQuorum ذلك.
+- هل LocalMCP هو نفسه LMCP (Local MCP)؟
+- لا. إن [LMCP المنشور باسم Local MCP](https://local-mcp.com/en) منتج منفصل من مطوّر آخر لنظامي macOS وWindows ويستخدم حسابًا وخطة. أما LocalMCP الموصوف هنا فهو تطبيق Mobile Box في Mac App Store.
+- LocalMCP تطبيق من Mac App Store بسعر 3.99 دولارًا، إصداره 2.0 بتاريخ 14 نوفمبر 2026، يتيح Mail والتقويم وجهات الاتصال والتذكيرات والملاحظات وغيرها لعميل MCP من اختيارك، مع كتابة وإرسال اختياريين ودون خادم لدى المطوّر بحسب صفحة التطبيق. في المقابل هو مغلق المصدر، ولم يظهر في المتجر إلا منذ أكتوبر 202
+- [LocalMCP على Mac App Store](https://apps.apple.com/us/app/localmcp/id6811374818?mt=12) — الإصدار وسجل الإصدارات والسعر والمتطلبات والوصف وبطاقة الخصوصية.
+- [سياسة الخصوصية لدى Mobile Box](https://www.mobilebox-consulting.de/datenschutzerkl%C3%A4rung-privacy-policy/) — سياسة المطوّر، وتتضمن قسمًا عن LocalMCP مؤرخًا في 3 أكتوبر 2026.
+- [iMCP على GitHub](https://github.com/mattt/iMCP) — رخصة MIT والوظائف ومفاتيح الكتابة.
+- [AirMCP على GitHub](https://github.com/heznpc/AirMCP) — رخصة MIT والمتطلبات.
+- [apple-mail-mcp من sweetrb](https://github.com/sweetrb/apple-mail-mcp) و[apple-mail-mcp من imdinu](https://github.com/imdinu/apple-mail-mcp) — خوادم MCP لـ Apple Mail.
+- [موقع Local MCP (LMCP)](https://local-mcp.com/en) — المنتج المنفصل ذو الاسم المشابه.
+- LocalMCP 解析：为 Mac 数据而生的本地 MCP 服务器
+- LocalMCP 解析：Mac 数据的本地 MCP 服务器
+- LocalMCP 是一款付费的 Mac App Store 应用，运行本地 MCP 服务器，让你连接的 AI 客户端只在你批准的来源中搜索邮件、日历、通讯录、提醒事项和备忘录。本文基于 App Store 页面和开发者产品页；PromptQuorum 没有测试过该应用。
+- LocalMCP 解析：自带本地 MCP 服务器、可搜索邮件、日历和备忘录的 Mac 应用。价格、要求、隐私以及我们未能核实的内容，购买前必读。
+- LocalMCP 解析：售价 $3.99 的 Mac 应用，让 MCP 客户端按来源授权搜索邮件、日历和备忘录。设置、隐私与未解答的问题。
+- **LocalMCP 2.0（2026 年 11 月 14 日更新）是一款售价 $3.99 的 Mac App Store 应用，运行本地 MCP 服务器，只把你批准的 Mac 数据交给 AI 客户端；它是连接器，不是助手，也不是模型。** PromptQuorum 没有安装或测试过它。
+- 自 1.7 版起，新建备忘录和发送 iMessage 也是可选的，各有单独开关。
+- 2.0 版还可在单独授权后把 Personal Knowledge Graph 作为数据来源。
+- 维护情况：App Store 显示版本 2.0 发布于 2026 年 11 月 14 日，因此不适用停止维护的警告。
+- 成熟度：版本历史始于 2026 年 10 月 3 日，暂无用户评分。
+- 依据：2026 年 12 月 18 日查阅的 App Store 页面和开发者页面，未做实际测试。
+- 它不是聊天应用，也不附带用于对话的模型。AI 的工作发生在你连接的客户端中，例如 Claude Code 或使用本地模型的客户端。LocalMCP 自带的文本工具（如摘要、要点）在受支持的 Mac 上使用 Apple 的设备端语言模型。本地 MCP 服务器指服务器运行在你自己的电脑上，并不说明 AI 模型在哪里运行。
+- 所查版本：2.0，据 App Store 发布于 2026 年 11 月 14 日，是核查时的最新上游更新。App Store 页面所列网站（一个 github.io 地址）在 2026 年 12 月 18 日仍返回 404 页面，因此表中链接的是开发者自己的产品页。隐私政策是开发者的公司页面，现已包含一节日期为 2026 年 10 月 3 日的 LocalMCP 说明。
+- 2026 年 12 月 18 日读取自美国商店页面。德国、法国、西班牙和奥地利商店显示 4,99 €。来源未提及订阅；当前条款请以商店页面为准。
+- 提醒事项和日历的更改以及你自己的快捷指令是分开的开关，每次更改提醒事项都需要你在应用中确认。自 1.7 版起，新建备忘录和发送 iMessage 同样可选，需要 macOS 的自动化授权，并且每次操作都要你确认。
+- **据 App Store 描述，已连接的客户端可以搜索八类 Mac 数据，所有写入操作均为可选。2.0 版增加可选的知识图谱来源，新建备忘录和发送 iMessage 也是可选功能。**
+- 语音备忘录需要一个已可访问的本地文件夹，iCloud 文件必须已下载到本地。可用性取决于你的权限。把内容交给“信息”应用并不代表送达，且不支持 SMS 或 RCS、附件，也不能向现有备忘录追加内容。
+- **可选的备忘录与 iMessage（1.7）。** 在所选文件夹中新建文本备忘录、逐条发送 iMessage，各自单独开启，执行前显示目标和完整文本供你批准。
+- **知识图谱来源（2.0）。** 从实时图谱或已保存的快照中，以只读方式提供搜索、带出处的事实和直接关联。应用不附带任何图谱，能否使用取决于 macOS。
+- 开发者日期为 2026 年 10 月 3 日的 LocalMCP 隐私说明还提供了细节。连接令牌保存在钥匙串中，卸载后仍然保留；有限的活动记录可能在应用退出前把请求和结果的片段保留在内存中；临时工作文件和接收的图像可能留在本地存储中。录音在本地转写，不会回退到云端，但下载语言模型可能需要连接 Apple；可选的图像对话框会把图像描述发送到 Apple 的 Private Cloud Compute。
+- **长期维护与代码。** 应用闭源，版本历史始于 2026 年 10 月 3 日，尚无评分。
+- **文档。** 开发者网站所链接的设置页指向的 github.io 地址，在 2026 年 12 月 18 日仍返回 404。
+- **如果你更想要免费的开源连接器，iMCP、AirMCP 和两个 Apple 邮件 MCP 服务器能完成部分相同的工作；PromptQuorum 没有测试其中任何一个。** 要连接多个 Apple 应用可选 iMCP 或 AirMCP，只需要邮件则选 Apple 邮件服务器。
+- [iMCP](https://github.com/mattt/iMCP)
+- [AirMCP](https://github.com/heznpc/AirMCP)
+- [apple-mail-mcp (sweetrb)](https://github.com/sweetrb/apple-mail-mcp)
+- [apple-mail-mcp (imdinu)](https://github.com/imdinu/apple-mail-mcp)
+- 2026 年 12 月 18 日读取自各项目的 GitHub 页面；最近活动：iMCP 和 AirMCP 为 12 月 18 日，sweetrb 的 apple-mail-mcp 为 12 月 16 日，imdinu 的为 2026 年 12 月 1 日。连接前请检查写入权限：iMCP 的 “Allow tools that make changes” 开关在 Mail、Calendar、Contacts、Reminders、Shortcuts、Home、Music 和 Phone 中默认开启。云端 AI 客户端会收到这些服务器返回的内容。
+- 只有在你允许时才可以。邮件是只读的。更改提醒事项需要单独的开关加上应用内确认，日历更改和快捷指令默认关闭。新建备忘录和 iMessage 默认也是关闭的，执行前需要确认；现有邮件绝不会被发送。
+- Claude 能通过 LocalMCP 读取 Apple 邮件吗？
+- 开发者把 Claude Code 列为兼容客户端；据商店页面，LocalMCP 以只读方式搜索你在 Apple 邮件中选定的邮箱。由于 Claude 是云端模型，交给它的结果会离开你的 Mac。PromptQuorum 没有测试过。
+- LocalMCP 和 LMCP（Local MCP）是同一个产品吗？
+- 不是。[以 Local MCP 名义发布的 LMCP](https://local-mcp.com/en) 是另一家开发者的独立产品，支持 macOS 和 Windows，需要账户和套餐。本文介绍的 LocalMCP 是 Mobile Box 的 Mac App Store 应用。
+- LocalMCP 是一款售价 $3.99 的 Mac App Store 应用，2026 年 11 月 14 日发布 2.0 版；据商店页面，它把邮件、日历、通讯录、提醒事项、备忘录等开放给你选定的 MCP 客户端，写入和发送为可选，且没有开发者后端。但它闭源、2026 年 10 月才上架、尚无评分，还需要另配 MCP 客户端，而该客户端的隐私要由你自己判断，PromptQuorum 也没有做任何测试。
+- [Mac App Store 上的 LocalMCP](https://apps.apple.com/us/app/localmcp/id6811374818?mt=12) — 版本及版本历史、价格、要求、描述和隐私标签。
+- [Mobile Box 隐私政策](https://www.mobilebox-consulting.de/datenschutzerkl%C3%A4rung-privacy-policy/) — 开发者的政策，含日期为 2026 年 10 月 3 日的 LocalMCP 章节。
+- [GitHub 上的 iMCP](https://github.com/mattt/iMCP) — MIT 许可证、功能和写入开关。
+- [GitHub 上的 AirMCP](https://github.com/heznpc/AirMCP) — MIT 许可证和要求。
+- [sweetrb 的 apple-mail-mcp](https://github.com/sweetrb/apple-mail-mcp) 和 [imdinu 的 apple-mail-mcp](https://github.com/imdinu/apple-mail-mcp) — Apple 邮件 MCP 服务器。
+- [Local MCP（LMCP）网站](https://local-mcp.com/en) — 名称相近的另一款产品。
+- LocalMCP는 로컬 MCP 서버를 실행하는 유료 Mac App Store 앱으로, 연결한 AI 클라이언트가 승인한 소스에 한해 메일, 캘린더, 연락처, 미리 알림, 메모를 검색할 수 있게 합니다. 이 리뷰는 App Store 정보와 개발사의 제품 페이지를 바탕으로 하며, PromptQuorum은 앱을 테스트하지 않았습니다.
+- **LocalMCP 2.0(2026년 11월 14일 업데이트)은 로컬 MCP 서버를 실행하고 승인한 Mac 데이터만 AI 클라이언트에 전달하는 ₩6,600짜리 Mac App Store 앱이며, 어시스턴트나 모델이 아니라 연결 도구입니다.** PromptQuorum은 설치하거나 테스트하지 않았습니다.
+- 버전 1.7부터는 새 메모 작성과 iMessage 보내기도 선택 사항이며 각각 따로 켭니다.
+- 버전 2.0은 별도 승인을 받아 Personal Knowledge Graph를 소스로 제공할 수도 있습니다.
+- 유지 관리: App Store에는 2026년 11월 14일에 공개된 버전 2.0이 표시되어 있어 방치 프로젝트 경고는 해당되지 않습니다.
+- 성숙도: 버전 기록은 2026년 10월 3일에 시작되며 아직 사용자 평점이 없습니다.
+- 근거: 2026년 12월 18일에 읽은 App Store 정보와 개발사 페이지이며, 직접 테스트는 하지 않았습니다.
+- 채팅 앱이 아니며 대화용 모델도 포함하지 않습니다. AI 작업은 연결한 클라이언트(예: Claude Code나 로컬 모델 클라이언트)에서 이루어집니다. 요약이나 글머리 기호 같은 LocalMCP 자체의 텍스트 도구는 지원되는 Mac에서 기기 내 Apple 언어 모델을 사용합니다. 로컬 MCP 서버란 서버가 내 컴퓨터에서 실행된다는 뜻이며, AI 모델이 어디에서 실행되는지를 말하지는 않습니다.
+- 확인한 버전: 2.0. App Store 기준 2026년 11월 14일에 공개되었으며, 확인 시점의 최신 업스트림 업데이트입니다. App Store 정보에 적힌 웹사이트(github.io 주소)는 2026년 12월 18일에도 404 페이지를 반환해, 표에는 개발사 자체의 제품 페이지를 연결했습니다. 개인정보 처리방침은 개발사의 회사 페이지이며, 지금은 2026년 10월 3일자 LocalMCP 항목이 있습니다.
+- 2026년 12월 18일에 한국 스토어 페이지에서 확인했습니다. 출처에는 구독이 언급되어 있지 않으며, 최신 조건은 스토어 페이지에서 확인하세요.
+- 미리 알림과 캘린더 변경, 본인의 단축어는 각각 별도 스위치이며, 미리 알림을 바꿀 때마다 앱에서 확인해야 합니다. 버전 1.7부터는 메모 작성과 iMessage 보내기도 선택 사항이며, macOS 자동화 권한과 작업마다의 확인이 필요합니다.
+- **App Store 설명에 따르면 연결된 클라이언트는 여덟 종류의 Mac 데이터를 검색할 수 있으며, 모든 쓰기는 선택 사항입니다.** **버전 2.0은 선택 소스로 지식 그래프를 추가하며, 메모 작성과 iMessage 보내기도 선택 기능입니다.**
+- 검색. 새 텍스트 메모 만들기는 기본값이 꺼짐
+- 메시지를 하나씩 보냄. 기본값 꺼짐. 기록 없음
+- 음성 메모에는 이미 접근 가능한 로컬 폴더가 필요하며, iCloud 파일은 로컬에서 사용할 수 있어야 합니다. 사용 가능 여부는 부여한 권한에 따라 달라집니다. 메시지 앱으로 넘기는 것은 전달 확인이 아니며, SMS나 RCS, 첨부 파일, 기존 메모에 덧붙이기는 지원하지 않습니다.
+- **선택 기능인 메모와 iMessage(1.7).** 선택한 폴더에 새 텍스트 메모를 만들고 iMessage를 하나씩 보내며, 각각 따로 켜고 대상과 전체 내용을 확인한 뒤 승인합니다.
+- **소스로서의 지식 그래프(2.0).** 실행 중인 그래프나 저장된 스냅샷에서 검색, 출처가 붙은 사실, 직접 연결을 읽기 전용으로 제공합니다. 그래프는 포함되지 않으며 사용 가능 여부는 macOS에 따라 다릅니다.
+- 개발사의 2026년 10월 3일자 LocalMCP 개인정보 안내에는 추가 내용이 있습니다. 연결 토큰은 키체인에 저장되며 앱을 삭제해도 남습니다. 제한된 활동 기록에는 앱이 종료될 때까지 요청과 결과의 일부가 메모리에 남을 수 있고, 임시 작업 파일과 받아들인 이미지는 로컬 저장소에 남을 수 있습니다. 녹음은 클라우드로 넘기지 않고 로컬에서 받아쓰지만, 언어 모델을 내려받을 때 Apple에 연결해야 할 수 있으며, 선택적 이미지 대화상자는 이미지 설명을 Apple의 Private Cloud Compute로 보냅니다.
+- **지속성과 코드.** 앱은 비공개 소스이고 버전 기록은 2026년 10월 3일에 시작되며 아직 평점이 없습니다.
+- **문서.** 개발사 사이트에서 링크된 설정 페이지는 2026년 12월 18일에도 404를 반환한 github.io 주소를 가리킵니다.
+- **무료 오픈소스 커넥터를 원한다면 iMCP, AirMCP, Apple 메일용 MCP 서버 두 개가 같은 작업의 일부를 처리합니다. PromptQuorum은 그중 어느 것도 테스트하지 않았습니다.** 여러 Apple 앱에는 iMCP나 AirMCP, 메일만 필요하면 Apple 메일 서버가 맞습니다.
+- [iMCP](https://github.com/mattt/iMCP)
+- [AirMCP](https://github.com/heznpc/AirMCP)
+- 메일, 메모, 메시지, Finder, Safari
+- [apple-mail-mcp (sweetrb)](https://github.com/sweetrb/apple-mail-mcp)
+- [apple-mail-mcp (imdinu)](https://github.com/imdinu/apple-mail-mcp)
+- 2026년 12월 18일에 각 프로젝트의 GitHub 페이지에서 확인했습니다. 최근 활동: iMCP와 AirMCP는 12월 18일, sweetrb의 apple-mail-mcp는 12월 16일, imdinu의 것은 2026년 12월 1일입니다. 연결하기 전에 쓰기 권한을 확인하세요. iMCP의 “Allow tools that make changes” 스위치는 Mail, Calendar, Contacts, Reminders, Shortcuts, Home, Music, Phone에서 처음부터 켜져 있습니다. 클라우드 AI 클라이언트는 이
+- 허용한 경우에만 가능합니다. 메일은 읽기 전용입니다. 미리 알림 변경에는 별도 스위치와 앱 안의 확인이 필요하고, 캘린더 변경과 단축어는 기본값이 꺼짐입니다. 새 메모와 iMessage도 기본값이 꺼짐이며 실행 전에 확인을 요청하고, 기존 메일 메시지는 보내지 않습니다.
+- Claude가 LocalMCP로 Apple 메일을 읽을 수 있나요?
+- 개발사는 호환 클라이언트로 Claude Code를 언급하며, 스토어 정보에 따르면 LocalMCP는 Apple 메일에서 선택한 사서함을 읽기 전용으로 검색합니다. Claude는 클라우드 모델이므로 전달된 결과는 Mac 밖으로 나갑니다. PromptQuorum은 이를 테스트하지 않았습니다.
+- LocalMCP는 LMCP(Local MCP)와 같은 제품인가요?
+- 아닙니다. [Local MCP라는 이름으로 공개된 LMCP](https://local-mcp.com/en)는 다른 개발사의 별도 제품으로 macOS와 Windows를 지원하며 계정과 요금제를 사용합니다. 여기서 설명하는 LocalMCP는 Mobile Box의 Mac App Store 앱입니다.
+- LocalMCP는 ₩6,600짜리 Mac App Store 앱으로, 2026년 11월 14일 버전 2.0은 스토어 정보에 따르면 개발사 백엔드 없이 선택적 쓰기와 보내기를 지원하며 메일, 캘린더, 연락처, 미리 알림, 메모 등을 선택한 MCP 클라이언트에 공개합니다. 반면 비공개 소스이고 2026년 10월에야 스토어에 올라왔으며 평점이 없고, 개인정보 보호 수준을 직접 판단해야 하는 별도 MCP 클라이언트가 필요하며, PromptQuorum은 아무것도 테스트하지 않았습니다.
+- [Mac App Store의 LocalMCP](https://apps.apple.com/us/app/localmcp/id6811374818?mt=12) — 버전과 버전 기록, 가격, 요구 사항, 설명, 개인정보 보호 표시.
+- [Mobile Box 개인정보 처리방침](https://www.mobilebox-consulting.de/datenschutzerkl%C3%A4rung-privacy-policy/) — 개발사의 방침으로, 2026년 10월 3일자 LocalMCP 항목이 있습니다.
+- [GitHub의 iMCP](https://github.com/mattt/iMCP) — MIT 라이선스, 기능과 쓰기 스위치.
+- [GitHub의 AirMCP](https://github.com/heznpc/AirMCP) — MIT 라이선스와 요구 사항.
+- [sweetrb의 apple-mail-mcp](https://github.com/sweetrb/apple-mail-mcp)와 [imdinu의 apple-mail-mcp](https://github.com/imdinu/apple-mail-mcp) — Apple 메일용 MCP 서버.
+- [Local MCP(LMCP) 웹사이트](https://local-mcp.com/en) — 이름이 비슷한 별도 제품.
+
+## Justification of removed or replaced text (one line per removed string)
+
+- en, , old line 25 ("LocalMCP is a paid Mac App Store app tha..."): intro: stale check date 24 October removed (sources re-read 18 December)
+- en, , old line 47 ("**LocalMCP (version 1.5.1, updated 22 Oc..."): lead: version 1.5.1 outdated (store shows 2.0, 14 November); shortened to Rule 31 length; listing/developer basis stays in the Key Takeaways basis bullet and note
+- en, tldr, old line 90 ("Maintenance: the App Store shows version..."): maintenance bullet: version outdated; "four days after first release" no longer true
+- en, tldr, old line 93 ("Maturity: first released on 18 October 2..."): maturity bullet: first-release date of 18 October was wrong; version history starts 3 October
+- en, tldr, old line 94 ("Basis: the App Store listing and the dev..."): basis bullet: research date updated
+- en, getIt, old line 121 ("Version reviewed: 1.5.1, released on 22 ..."): get-it note: version and 404 date updated; "no LocalMCP section in the privacy policy" is now false (section dated 3 October)
+- en, pricing, old line 151 ("Read from the US listing on 24 October 2..."): pricing note: check date updated
+- en, whoShouldNotUse, old line 241 ("**Longevity and code.** The app is close..."): longevity item: 18 October first release was wrong
+- en, whoShouldNotUse, old line 242 ("**Documentation.** The setup page linked..."): documentation item: 404 re-checked, date updated
+- en, verdict, old line 284 ("LocalMCP is a $3.99 Mac App Store app, v..."): verdict: version outdated; "days old" no longer true
+- en, sources, old line 290 ("[LocalMCP on the Mac App Store](https://..."): sources: stale check date removed; version history now part of the source
+- en, sources, old line 292 ("[Mobile Box privacy policy](https://www...."): sources: privacy policy now contains a LocalMCP section, so "company-wide policy" was wrong or incomplete
+- en, url, old line 313 ("https://promptquorum.com/power-local-llm..."): EN JSON-LD URL: apex host replaced by the canonical www host
+- en, mainEntityOfPage, old line 328 ("https://promptquorum.com/power-local-llm..."): EN JSON-LD URL: apex host replaced by the canonical www host
+- en, header fields, old line 335 ("https://promptquorum.com/power-local-llm..."): EN JSON-LD URL: apex host replaced by the canonical www host
+- en, header fields, old line 336 ("https://promptquorum.com/power-local-llm..."): EN JSON-LD URL: apex host replaced by the canonical www host
+- de, header fields, old line 351 ("LocalMCP ist eine kostenpflichtige App a..."): intro: stale check date 24 October removed (sources re-read 18 December)
+- de, header fields, old line 373 ("**LocalMCP (Version 1.5.1, aktualisiert ..."): lead: version 1.5.1 outdated (store shows 2.0, 14 November); shortened to Rule 31 length; listing/developer basis stays in the Key Takeaways basis bullet and note
+- de, tldr, old line 416 ("Pflege: Der App Store zeigt Version 1.5...."): maintenance bullet: version outdated; "four days after first release" no longer true
+- de, tldr, old line 419 ("Reife: erstmals am 18. Oktober 2026 verö..."): maturity bullet: first-release date of 18 October was wrong; version history starts 3 October
+- de, tldr, old line 420 ("Grundlage: der App-Store-Eintrag und die..."): basis bullet: research date updated
+- de, getIt, old line 447 ("Geprüfte Version: 1.5.1, laut App Store ..."): get-it note: version and 404 date updated; "no LocalMCP section in the privacy policy" is now false (section dated 3 October)
+- de, pricing, old line 477 ("Am 24. Oktober 2026 im deutschen Eintrag..."): pricing note: check date updated
+- de, whoShouldNotUse, old line 567 ("**Langlebigkeit und Code.** Die App ist ..."): longevity item: 18 October first release was wrong
+- de, whoShouldNotUse, old line 568 ("**Dokumentation.** Die auf der Entwickle..."): documentation item: 404 re-checked, date updated
+- de, verdict, old line 610 ("LocalMCP ist eine Mac-App aus dem Mac Ap..."): verdict: version outdated; "days old" no longer true
+- de, sources, old line 616 ("[LocalMCP im Mac App Store](https://apps..."): sources: stale check date removed; version history now part of the source
+- de, sources, old line 617 ("[LocalMCP-Produktseite](https://www.mobi..."): sources: product page line rewritten with the same content
+- de, sources, old line 618 ("[Datenschutzerklärung von Mobile Box](ht..."): sources: privacy policy now contains a LocalMCP section, so "company-wide policy" was wrong or incomplete
+- es, header fields, old line 645 ("LocalMCP es una app de pago de la Mac Ap..."): intro: stale check date 24 October removed (sources re-read 18 December)
+- es, header fields, old line 667 ("**LocalMCP (versión 1.5.1, actualizada e..."): lead: version 1.5.1 outdated (store shows 2.0, 14 November); shortened to Rule 31 length; listing/developer basis stays in the Key Takeaways basis bullet and note
+- es, tldr, old line 710 ("Mantenimiento: la App Store muestra la v..."): maintenance bullet: version outdated; "four days after first release" no longer true
+- es, tldr, old line 713 ("Madurez: lanzada el 18 de octubre de 202..."): maturity bullet: first-release date of 18 October was wrong; version history starts 3 October
+- es, tldr, old line 714 ("Base: la ficha de la App Store y la pági..."): basis bullet: research date updated
+- es, getIt, old line 741 ("Versión revisada: 1.5.1, publicada el 22..."): get-it note: version and 404 date updated; "no LocalMCP section in the privacy policy" is now false (section dated 3 October)
+- es, pricing, old line 771 ("Leído en la ficha española el 24 de octu..."): pricing note: check date updated
+- es, whoShouldNotUse, old line 861 ("**Longevidad y código.** La app es de có..."): longevity item: 18 October first release was wrong
+- es, whoShouldNotUse, old line 862 ("**Documentación.** La página de configur..."): documentation item: 404 re-checked, date updated
+- es, verdict, old line 904 ("LocalMCP es una app de la Mac App Store ..."): verdict: version outdated; "days old" no longer true
+- es, sources, old line 910 ("[LocalMCP en la Mac App Store](https://a..."): sources: stale check date removed; version history now part of the source
+- es, sources, old line 911 ("[Página del producto LocalMCP](https://w..."): sources: product page line rewritten with the same content
+- es, sources, old line 912 ("[Política de privacidad de Mobile Box](h..."): sources: privacy policy now contains a LocalMCP section, so "company-wide policy" was wrong or incomplete
+- fr, header fields, old line 936 ("Test de LocalMCP : un serveur MCP local ..."): FR title/meta: "Test de" implied hands-on testing that was not done
+- fr, header fields, old line 937 ("Test de LocalMCP : serveur MCP local pou..."): FR title/meta: "Test de" implied hands-on testing that was not done
+- fr, header fields, old line 939 ("LocalMCP est une application payante du ..."): FR title-area intro: stale check date removed
+- fr, header fields, old line 941 ("Test de LocalMCP : app Mac avec serveur ..."): FR title/meta: "Test de" implied hands-on testing that was not done
+- fr, header fields, old line 943 ("Test de LocalMCP : une app Mac à 4,99 € ..."): FR title/meta: "Test de" implied hands-on testing that was not done
+- fr, header fields, old line 961 ("**LocalMCP (version 1.5.1, mise à jour l..."): lead: version 1.5.1 outdated (store shows 2.0, 14 November); shortened to Rule 31 length; listing/developer basis stays in the Key Takeaways basis bullet and note
+- fr, tldr, old line 1004 ("Maintenance : l\'App Store affiche la ve..."): maintenance bullet: version outdated; "four days after first release" no longer true
+- fr, tldr, old line 1007 ("Maturité : première version le 18 octobr..."): maturity bullet: first-release date of 18 October was wrong; version history starts 3 October
+- fr, tldr, old line 1008 ("Base : la fiche de l\'App Store et la pa..."): basis bullet: research date updated
+- fr, getIt, old line 1035 ("Version examinée : 1.5.1, publiée le 22 ..."): get-it note: version and 404 date updated; "no LocalMCP section in the privacy policy" is now false (section dated 3 October)
+- fr, pricing, old line 1065 ("Lu sur la fiche française le 24 octobre ..."): pricing note: check date updated
+- fr, whoShouldNotUse, old line 1155 ("**Pérennité et code.** L\'app n\'est pas..."): longevity item: 18 October first release was wrong
+- fr, whoShouldNotUse, old line 1156 ("**Documentation.** La page d\'installati..."): documentation item: 404 re-checked, date updated
+- fr, verdict, old line 1198 ("LocalMCP est une app du Mac App Store à ..."): verdict: version outdated; "days old" no longer true
+- fr, sources, old line 1204 ("[LocalMCP sur le Mac App Store](https://..."): sources: stale check date removed; version history now part of the source
+- fr, sources, old line 1206 ("[Politique de confidentialité de Mobile ..."): sources: privacy policy now contains a LocalMCP section, so "company-wide policy" was wrong or incomplete
+- ja, header fields, old line 1233 ("LocalMCPは、ローカルのMCPサーバーを動かすMac App Storeの..."): intro: stale check date 24 October removed (sources re-read 18 December)
+- ja, header fields, old line 1255 ("**LocalMCP（バージョン1.5.1、2026年10月22日更新）は、ロー..."): lead: version 1.5.1 outdated (store shows 2.0, 14 November); shortened to Rule 31 length; listing/developer basis stays in the Key Takeaways basis bullet and note
+- ja, tldr, old line 1298 ("メンテナンス：App Storeには初回リリースの4日後にあたる2026年10月..."): maintenance bullet: version outdated; "four days after first release" no longer true
+- ja, tldr, old line 1301 ("成熟度：2026年10月18日に初公開されたばかりで、ユーザー評価はまだありませ..."): maturity bullet: first-release date of 18 October was wrong; version history starts 3 October
+- ja, tldr, old line 1302 ("根拠：2026年10月24日に確認したApp Storeの掲載情報と開発元のペー..."): basis bullet: research date updated
+- ja, getIt, old line 1329 ("確認したバージョン：1.5.1。App Storeによると2026年10月22日..."): get-it note: version and 404 date updated; "no LocalMCP section in the privacy policy" is now false (section dated 3 October)
+- ja, pricing, old line 1359 ("2026年10月24日に日本の掲載ページで確認しました。情報源にサブスクリプショ..."): pricing note: check date updated
+- ja, whoShouldNotUse, old line 1449 ("**継続性とコード。** クローズドソースで、2026年10月18日に初公開され..."): longevity item: 18 October first release was wrong
+- ja, whoShouldNotUse, old line 1450 ("**ドキュメント。** 開発元のサイトからリンクされている設定ページは、2026..."): documentation item: 404 re-checked, date updated
+- ja, verdict, old line 1492 ("LocalMCPは、2026年10月22日更新のバージョン1.5.1がある¥60..."): verdict: version outdated; "days old" no longer true
+- ja, sources, old line 1498 ("[Mac App StoreのLocalMCP](https://apps.ap..."): sources: stale check date removed; version history now part of the source
+- ja, sources, old line 1500 ("[Mobile Boxのプライバシーポリシー](https://www.mobi..."): sources: privacy policy now contains a LocalMCP section, so "company-wide policy" was wrong or incomplete
+- pt, header fields, old line 1527 ("O LocalMCP é um app pago da Mac App Stor..."): intro: stale check date 24 October removed (sources re-read 18 December)
+- pt, header fields, old line 1549 ("**O LocalMCP (versão 1.5.1, atualizada e..."): lead: version 1.5.1 outdated (store shows 2.0, 14 November); shortened to Rule 31 length; listing/developer basis stays in the Key Takeaways basis bullet and note
+- pt, tldr, old line 1592 ("Manutenção: a App Store mostra a versão ..."): maintenance bullet: version outdated; "four days after first release" no longer true
+- pt, tldr, old line 1595 ("Maturidade: lançado em 18 de outubro de ..."): maturity bullet: first-release date of 18 October was wrong; version history starts 3 October
+- pt, tldr, old line 1596 ("Base: a página da App Store e a página d..."): basis bullet: research date updated
+- pt, getIt, old line 1623 ("Versão analisada: 1.5.1, publicada em 22..."): get-it note: version and 404 date updated; "no LocalMCP section in the privacy policy" is now false (section dated 3 October)
+- pt, pricing, old line 1653 ("Lido na página brasileira em 24 de outub..."): pricing note: check date updated
+- pt, whoShouldNotUse, old line 1743 ("**Longevidade e código.** O app é de cód..."): longevity item: 18 October first release was wrong
+- pt, whoShouldNotUse, old line 1744 ("**Documentação.** A página de configuraç..."): documentation item: 404 re-checked, date updated
+- pt, verdict, old line 1786 ("O LocalMCP é um app da Mac App Store de ..."): verdict: version outdated; "days old" no longer true
+- pt, sources, old line 1792 ("[LocalMCP na Mac App Store](https://apps..."): sources: stale check date removed; version history now part of the source
+- pt, sources, old line 1794 ("[Política de privacidade da Mobile Box](..."): sources: privacy policy now contains a LocalMCP section, so "company-wide policy" was wrong or incomplete
+- ar, header fields, old line 1821 ("LocalMCP تطبيق مدفوع من Mac App Store يش..."): intro: stale check date 24 October removed (sources re-read 18 December)
+- ar, header fields, old line 1843 ("**LocalMCP (الإصدار 1.5.1، حُدّث في 22 أ..."): lead: version 1.5.1 outdated (store shows 2.0, 14 November); shortened to Rule 31 length; listing/developer basis stays in the Key Takeaways basis bullet and note
+- ar, tldr, old line 1886 ("الصيانة: يعرض App Store الإصدار 1.5.1 ال..."): maintenance bullet: version outdated; "four days after first release" no longer true
+- ar, tldr, old line 1889 ("النضج: صدر لأول مرة في 18 أكتوبر 2026 ول..."): maturity bullet: first-release date of 18 October was wrong; version history starts 3 October
+- ar, tldr, old line 1890 ("الأساس: صفحة App Store وصفحة المطوّر كما..."): basis bullet: research date updated
+- ar, getIt, old line 1917 ("الإصدار الذي روجع: 1.5.1، صدر في 22 أكتو..."): get-it note: version and 404 date updated; "no LocalMCP section in the privacy policy" is now false (section dated 3 October)
+- ar, pricing, old line 1947 ("قُرئ من الصفحة الأمريكية في 24 أكتوبر 20..."): pricing note: check date updated
+- ar, whoShouldNotUse, old line 2037 ("**الاستمرارية والشيفرة.** التطبيق مغلق ا..."): longevity item: 18 October first release was wrong
+- ar, whoShouldNotUse, old line 2038 ("**التوثيق.** صفحة الإعداد المرتبطة من مو..."): documentation item: 404 re-checked, date updated
+- ar, verdict, old line 2080 ("LocalMCP تطبيق من Mac App Store بسعر 3.9..."): verdict: version outdated; "days old" no longer true
+- ar, sources, old line 2086 ("[LocalMCP على Mac App Store](https://app..."): sources: stale check date removed; version history now part of the source
+- ar, sources, old line 2088 ("[سياسة الخصوصية لدى Mobile Box](https://..."): sources: privacy policy now contains a LocalMCP section, so "company-wide policy" was wrong or incomplete
+- zh, header fields, old line 2112 ("LocalMCP 评测：为 Mac 数据而生的本地 MCP 服务器..."): ZH title/meta: the word for "evaluation/test" implied testing that was not done
+- zh, header fields, old line 2113 ("LocalMCP 评测：Mac 数据的本地 MCP 服务器..."): ZH title/meta: the word for "evaluation/test" implied testing that was not done
+- zh, header fields, old line 2115 ("LocalMCP 是一款付费的 Mac App Store 应用，运行本地 MC..."): ZH intro: testing wording and stale check date removed
+- zh, header fields, old line 2117 ("LocalMCP 评测：自带本地 MCP 服务器、可搜索邮件、日历和备忘录的 M..."): ZH title/meta: the word for "evaluation/test" implied testing that was not done
+- zh, header fields, old line 2119 ("LocalMCP 评测：售价 $3.99 的 Mac 应用，让 MCP 客户端按..."): ZH title/meta: the word for "evaluation/test" implied testing that was not done
+- zh, header fields, old line 2137 ("**LocalMCP（版本 1.5.1，2026 年 10 月 22 日更新）是..."): lead: version 1.5.1 outdated (store shows 2.0, 14 November); shortened to Rule 31 length; listing/developer basis stays in the Key Takeaways basis bullet and note
+- zh, tldr, old line 2180 ("维护情况：App Store 显示版本 1.5.1 发布于 2026 年 10 ..."): maintenance bullet: version outdated; "four days after first release" no longer true
+- zh, tldr, old line 2183 ("成熟度：2026 年 10 月 18 日首次发布，暂无用户评分。..."): maturity bullet: first-release date of 18 October was wrong; version history starts 3 October
+- zh, tldr, old line 2184 ("依据：2026 年 10 月 24 日查阅的 App Store 页面和开发者页..."): basis bullet: research date updated
+- zh, getIt, old line 2211 ("评测版本：1.5.1，据 App Store 发布于 2026 年 10 月 2..."): get-it note: version and 404 date updated; "no LocalMCP section in the privacy policy" is now false (section dated 3 October)
+- zh, pricing, old line 2241 ("2026 年 10 月 24 日读取自美国商店页面。德国、法国、西班牙和奥地利商..."): pricing note: check date updated
+- zh, whoShouldNotUse, old line 2331 ("**长期维护与代码。** 应用闭源，2026 年 10 月 18 日才首次发布，..."): longevity item: 18 October first release was wrong
+- zh, whoShouldNotUse, old line 2332 ("**文档。** 开发者网站所链接的设置页指向的 github.io 地址，在 2..."): documentation item: 404 re-checked, date updated
+- zh, verdict, old line 2374 ("LocalMCP 是一款售价 $3.99 的 Mac App Store 应用，..."): verdict: version outdated; "days old" no longer true
+- zh, sources, old line 2380 ("[Mac App Store 上的 LocalMCP](https://apps..."): sources: stale check date removed; version history now part of the source
+- zh, sources, old line 2382 ("[Mobile Box 隐私政策](https://www.mobilebox-..."): sources: privacy policy now contains a LocalMCP section, so "company-wide policy" was wrong or incomplete
+- ko, header fields, old line 2409 ("LocalMCP는 로컬 MCP 서버를 실행하는 유료 Mac App Sto..."): intro: stale check date 24 October removed (sources re-read 18 December)
+- ko, header fields, old line 2431 ("**LocalMCP(버전 1.5.1, 2026년 10월 22일 업데이트)..."): lead: version 1.5.1 outdated (store shows 2.0, 14 November); shortened to Rule 31 length; listing/developer basis stays in the Key Takeaways basis bullet and note
+- ko, tldr, old line 2474 ("유지 관리: App Store에는 최초 출시 나흘 뒤인 2026년 10월..."): maintenance bullet: version outdated; "four days after first release" no longer true
+- ko, tldr, old line 2477 ("성숙도: 2026년 10월 18일에 처음 출시되었고 아직 사용자 평점이 ..."): maturity bullet: first-release date of 18 October was wrong; version history starts 3 October
+- ko, tldr, old line 2478 ("근거: 2026년 10월 24일에 읽은 App Store 정보와 개발사 ..."): basis bullet: research date updated
+- ko, getIt, old line 2505 ("확인한 버전: 1.5.1. App Store 기준 2026년 10월 22..."): get-it note: version and 404 date updated; "no LocalMCP section in the privacy policy" is now false (section dated 3 October)
+- ko, pricing, old line 2535 ("2026년 10월 24일에 한국 스토어 페이지에서 확인했습니다. 출처에는..."): pricing note: check date updated
+- ko, whoShouldNotUse, old line 2625 ("**지속성과 코드.** 앱은 비공개 소스이고 2026년 10월 18일에 ..."): longevity item: 18 October first release was wrong
+- ko, whoShouldNotUse, old line 2626 ("**문서.** 개발사 사이트에서 링크된 설정 페이지는 2026년 10월 ..."): documentation item: 404 re-checked, date updated
+- ko, verdict, old line 2668 ("LocalMCP는 2026년 10월 22일에 업데이트된 버전 1.5.1의..."): verdict: version outdated; "days old" no longer true
+- ko, sources, old line 2674 ("[Mac App Store의 LocalMCP](https://apps.a..."): sources: stale check date removed; version history now part of the source
+- ko, sources, old line 2676 ("[Mobile Box 개인정보 처리방침](https://www.mobil..."): sources: privacy policy now contains a LocalMCP section, so "company-wide policy" was wrong or incomplete
