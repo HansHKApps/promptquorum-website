@@ -172,7 +172,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     dateModified: '2026-12-18',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-04-17',
-    leadAnswerBlock: '<strong>mlx-lm liest den Ollama-Speicher nicht.</strong> Laden Sie ein MLX-Modell von mlx-community oder wandeln Sie die originalen Safetensors von Hugging Face am Mac mit mlx_lm.convert um.',
+    leadAnswerBlock: '<strong>mlx-lm liest den Ollama-Speicher nicht.</strong> Fertige MLX-Modelle gibt es bei mlx-community, oder Sie wandeln die originalen Safetensors von Hugging Face am Mac mit mlx_lm.convert um.',
     quickAnswerTop: {
       de: {
         question: 'Wie konvertiert man ein Ollama-Modell in das MLX-Format?',
@@ -323,7 +323,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     dateModified: '2026-12-18',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-04-17',
-    leadAnswerBlock: '<strong>mlx-lm ne lit pas le stock d’Ollama.</strong> Prenez un modèle MLX sur mlx-community, ou convertissez les safetensors d’origine de Hugging Face avec mlx_lm.convert sur Mac.',
+    leadAnswerBlock: '<strong>mlx-lm ne lit pas le stock d’Ollama.</strong> Prenez un modèle MLX prêt sur mlx-community, ou convertissez les safetensors d’origine de Hugging Face avec mlx_lm.convert sur Mac.',
     quickAnswerTop: {
       fr: {
         question: 'Comment convertir un modèle Ollama au format MLX ?',
@@ -783,7 +783,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     parentArticle: '/local-llms/apple-silicon-local-llm-guide-2026',
     siblingBites: ['mlx-vs-ollama-vs-llamacpp', 'ollama-mlx-apple-silicon', 'ollama-vs-lm-studio'],
     is_living_page: false,
-    leadAnswerBlock: '<strong>O mlx-lm não lê a pasta do Ollama.</strong> Baixe um modelo MLX da mlx-community ou converta os safetensors originais do Hugging Face com mlx_lm.convert no Mac.',
+    leadAnswerBlock: '<strong>O mlx-lm não lê a pasta do Ollama.</strong> Baixe um modelo MLX pronto da mlx-community ou converta os safetensors originais do Hugging Face com mlx_lm.convert no Mac.',
     quickAnswerTop: {
       pt: {
         question: 'Como você converte um modelo do Ollama para o formato MLX?',
@@ -1257,7 +1257,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     parentArticle: '/local-llms/apple-silicon-local-llm-guide-2026',
     siblingBites: ['mlx-vs-ollama-vs-llamacpp', 'ollama-mlx-apple-silicon', 'ollama-vs-lm-studio'],
     is_living_page: false,
-    leadAnswerBlock: '<strong>mlx-lm은 Ollama 저장소를 읽지 못합니다.</strong> mlx-community의 MLX 모델을 내려받거나 Hugging Face의 원본 safetensors를 Mac에서 mlx_lm.convert로 변환하십시오.',
+    leadAnswerBlock: '<strong>mlx-lm은 Ollama 저장소를 읽지 못합니다.</strong> mlx-community의 준비된 MLX 모델을 내려받거나 Hugging Face의 원본 safetensors를 Mac에서 mlx_lm.convert로 변환하십시오.',
     quickAnswerTop: {
       ko: {
         question: 'Ollama 모델을 MLX 형식으로 어떻게 변환합니까?',

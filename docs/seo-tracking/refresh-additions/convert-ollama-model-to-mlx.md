@@ -50,7 +50,7 @@
 - [Meta Llama 3 8B model card and licence](https://huggingface.co/meta-llama/Meta-Llama-3-8B)
 - Ollama, GGUF, Safetensors zu MLX konvertieren 2026
 - mlx-lm konvertiert Ollama- oder GGUF-Dateien nicht direkt. Laden Sie ein MLX-Modell von mlx-community oder wandeln Sie Safetensors mit mlx_lm.convert um.
-- <strong>mlx-lm liest den Ollama-Speicher nicht.</strong> Laden Sie ein MLX-Modell von mlx-community oder wandeln Sie die originalen Safetensors von Hugging Face am Mac mit mlx_lm.convert um.
+- <strong>mlx-lm liest den Ollama-Speicher nicht.</strong> Fertige MLX-Modelle gibt es bei mlx-community, oder Sie wandeln die originalen Safetensors von Hugging Face am Mac mit mlx_lm.convert um.
 - Sie können mlx-lm nicht auf ein Ollama-Modell richten. Suchen Sie stattdessen dasselbe Modell auf Hugging Face: Laden Sie eine vorkonvertierte MLX-Version der Organisation mlx-community herunter oder konvertieren Sie die originalen Safetensors-Gewichte mit mlx_lm.convert. Gängige Familien wie Llama 
 - mlx-lm kann den Modellspeicher von Ollama nicht lesen, beginnen Sie daher bei Hugging Face
 - Selbst konvertieren: mlx_lm.convert auf Safetensors-Gewichte anwenden (GGUF-Dateien werden nicht angenommen)
@@ -99,7 +99,7 @@
 - [Model Card und Lizenz von Meta Llama 3 8B](https://huggingface.co/meta-llama/Meta-Llama-3-8B)
 - Convertir Ollama, GGUF ou safetensors en MLX (2026)
 - mlx-lm ne convertit pas directement les fichiers Ollama ou GGUF. Prenez un modèle prêt sur mlx-community ou convertissez des safetensors Hugging Face.
-- <strong>mlx-lm ne lit pas le stock d’Ollama.</strong> Prenez un modèle MLX sur mlx-community, ou convertissez les safetensors d’origine de Hugging Face avec mlx_lm.convert sur Mac.
+- <strong>mlx-lm ne lit pas le stock d’Ollama.</strong> Prenez un modèle MLX prêt sur mlx-community, ou convertissez les safetensors d’origine de Hugging Face avec mlx_lm.convert sur Mac.
 - Vous ne pouvez pas pointer mlx-lm vers un modèle Ollama. Cherchez plutôt le même modèle sur Hugging Face : téléchargez une version MLX pré-convertie de l’organisation mlx-community, ou convertissez les poids safetensors d’origine avec mlx_lm.convert. Les familles populaires comme Llama 3, Qwen et Mi
 - mlx-lm ne peut pas lire le stockage de modèles d’Ollama : partez de Hugging Face
 - Pour convertir vous-même : lancez mlx_lm.convert sur des poids safetensors (les fichiers GGUF ne sont pas acceptés)
@@ -242,7 +242,7 @@
 - [Meta Llama 3 8B 模型卡与许可证](https://huggingface.co/meta-llama/Meta-Llama-3-8B)
 - Converter Ollama, GGUF ou safetensors em MLX (2026)
 - O mlx-lm não converte arquivos do Ollama ou GGUF diretamente. Use um modelo pronto da mlx-community ou converta safetensors do Hugging Face.
-- <strong>O mlx-lm não lê a pasta do Ollama.</strong> Baixe um modelo MLX da mlx-community ou converta os safetensors originais do Hugging Face com mlx_lm.convert no Mac.
+- <strong>O mlx-lm não lê a pasta do Ollama.</strong> Baixe um modelo MLX pronto da mlx-community ou converta os safetensors originais do Hugging Face com mlx_lm.convert no Mac.
 - Você não pode apontar o mlx-lm para um modelo do Ollama. Procure o mesmo modelo no Hugging Face: baixe uma versão MLX pré-convertida da organização mlx-community ou converta os pesos safetensors originais com mlx_lm.convert. Famílias populares como Llama 3, Qwen e Mistral já têm versões MLX lá.
 - O mlx-lm não lê o armazenamento de modelos do Ollama, então comece pelo Hugging Face
 - Há modelos MLX pré-convertidos em huggingface.co/mlx-community para a maioria dos modelos populares
@@ -395,7 +395,7 @@
 - [بطاقة نموذج Meta Llama 3 8B وترخيصه](https://huggingface.co/meta-llama/Meta-Llama-3-8B)
 - Ollama·GGUF 모델 MLX 변환 방법 (2026)
 - mlx-lm은 Ollama·GGUF 파일을 직접 변환하지 못합니다. mlx-community 모델을 쓰거나 safetensors를 변환하십시오.
-- <strong>mlx-lm은 Ollama 저장소를 읽지 못합니다.</strong> mlx-community의 MLX 모델을 내려받거나 Hugging Face의 원본 safetensors를 Mac에서 mlx_lm.convert로 변환하십시오.
+- <strong>mlx-lm은 Ollama 저장소를 읽지 못합니다.</strong> mlx-community의 준비된 MLX 모델을 내려받거나 Hugging Face의 원본 safetensors를 Mac에서 mlx_lm.convert로 변환하십시오.
 - mlx-lm이 Ollama 모델을 직접 읽게 할 수는 없습니다. 대신 Hugging Face에서 같은 모델을 찾으십시오. mlx-community 조직의 사전 변환 MLX 버전을 내려받거나 원본 safetensors 가중치를 mlx_lm.convert로 변환하면 됩니다. Llama 3, Qwen, Mistral 같은 인기 계열은 이미 MLX 버전이 있습니다.
 - mlx-lm은 Ollama의 모델 저장소를 읽지 못하므로 Hugging Face에서 시작하십시오
 - 직접 변환하려면: safetensors 가중치에 mlx_lm.convert를 실행하십시오(GGUF 파일은 받지 않습니다)
