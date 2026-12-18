@@ -109184,5 +109184,380 @@
       "period": "28 days to 2026-12-18 (en)"
     },
     "deployedAt": null
+  },
+  {
+    "id": "d03e3bba-f3ad-4564-a5c4-5ed4e7438966",
+    "slug": "/prompt-bites/best-pii-redaction-tool-local-llm",
+    "date": "2026-12-18T12:51:08.894Z",
+    "fields": [
+      {
+        "field": "en.title",
+        "old": "Best Local PII Redaction Tool or Library for LLMs?",
+        "new": "PII Redaction Library for LLMs"
+      },
+      {
+        "field": "en.seoTitle",
+        "old": "Local PII Redaction Library for LLMs | Prompt Bites",
+        "new": "LLM PII Redaction: Local Redaction Library Guide"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "Which local redaction library to use for PII in LLM inputs and outputs, how to detect PII in model output, and where a local LLM fits. No cloud needed.",
+        "new": "LLM PII redaction on your own hardware: which redaction library fits your data, when to use regex, NER or an LLM, and how to check model output."
+      },
+      {
+        "field": "de.title",
+        "old": "Bestes lokales PII-Schwärzungs-Tool oder -Bibliothek für LLMs?",
+        "new": "PII im LLM schwärzen"
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "Lokale PII-Schwärzungs-Bibliothek für LLMs | Prompt Bites",
+        "new": "PII-Schwärzung für LLMs: lokale Bibliotheken wählen"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Welche lokale Schwärzungs-Bibliothek für PII in LLM-Ein- und -Ausgaben, wie PII in Modellausgaben erkannt wird und wo ein lokales LLM passt. Ohne Cloud.",
+        "new": "PII-Schwärzung für LLMs auf eigener Hardware: welche Bibliothek zu Ihren Daten passt, wann Regex, NER oder LLM, und wie Sie Modellausgaben prüfen."
+      },
+      {
+        "field": "fr.title",
+        "old": "Meilleur outil ou bibliothèque locale d'anonymisation des PII pour les LLM ?",
+        "new": "Masquer les PII en LLM"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Bibliothèque locale d'anonymisation PII | Prompt Bites",
+        "new": "Anonymisation PII pour LLM : bibliothèques locales"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Quelle bibliothèque locale d'anonymisation pour les PII dans les entrées et sorties LLM, comment détecter les PII dans la sortie d'un modèle, et où placer un LLM local. Sans cloud.",
+        "new": "Anonymisation des PII pour LLM sur votre matériel : quelle bibliothèque choisir, quand utiliser regex, NER ou un LLM, et comment vérifier la sortie."
+      },
+      {
+        "field": "ja.title",
+        "old": "LLM向けのローカルPIIマスキングツール／ライブラリのおすすめは？",
+        "new": "LLMのPIIマスキングツール"
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "LLM向けローカルPIIマスキングライブラリ | Prompt Bites",
+        "new": "LLMのPIIマスキング｜ローカルのライブラリ選び"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "LLMの入出力のPIIに使うローカルのマスキングライブラリの選び方、モデル出力でPIIを検出する方法、ローカルLLMの位置づけを解説。クラウド不要。",
+        "new": "自分のマシンで行うLLMのPIIマスキング。データに合うライブラリの選び方、正規表現・NER・LLMの使い分け、モデル出力を確認する方法を解説します。"
+      },
+      {
+        "field": "zh.title",
+        "old": "适用于LLM的最佳本地PII脱敏工具或库是什么？",
+        "new": "LLM的PII脱敏库与工具"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "适用于LLM的本地PII脱敏库 | Prompt Bites",
+        "new": "LLM PII脱敏指南：本地开源脱敏库与工具怎么选"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "LLM输入输出中的PII应选哪个本地脱敏库、如何检测模型输出中的PII，以及本地LLM的定位。无需云端。",
+        "new": "在自有硬件上做LLM PII脱敏：哪种脱敏库适合你的数据，何时用正则、NER或LLM，以及如何检查模型输出中的个人信息。附部分开源工具的许可与语言范围。"
+      },
+      {
+        "field": "es.title",
+        "old": "¿Mejor herramienta o biblioteca local de redacción de PII para LLM?",
+        "new": "Redactar PII en LLM"
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "Biblioteca local de redacción de PII para LLM | Prompt Bites",
+        "new": "Redacción de PII para LLM: guía de bibliotecas locales"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Qué biblioteca local de redacción usar para PII en entradas y salidas de LLM, cómo detectar PII en la salida del modelo y dónde encaja un LLM local. Sin nube.",
+        "new": "Redacción de PII para LLM en tu propio equipo: qué biblioteca de redacción elegir, cuándo usar regex, NER o un LLM y cómo revisar la salida del modelo."
+      },
+      {
+        "field": "pt.title",
+        "old": "Melhor ferramenta ou biblioteca local de redação de PII para LLMs?",
+        "new": "Redigir PII em LLMs"
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "Biblioteca local de redação de PII para LLMs | Prompt Bites",
+        "new": "Redação de PII para LLMs: guia de bibliotecas locais"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Qual biblioteca local de redação usar para PII em entradas e saídas de LLMs, como detectar PII na saída do modelo e onde um LLM local se encaixa. Sem nuvem.",
+        "new": "Redação de PII para LLMs no seu próprio hardware: qual biblioteca de redação escolher, quando usar regex, NER ou LLM e como verificar a saída do modelo."
+      },
+      {
+        "field": "ar.title",
+        "old": "ما أفضل أداة أو مكتبة محلية لحجب بيانات PII في نماذج LLM؟",
+        "new": "حجب PII لنماذج LLM"
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "مكتبة محلية لحجب PII لنماذج LLM | Prompt Bites",
+        "new": "حجب PII لنماذج LLM: دليل المكتبات المحلية"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "أي مكتبة حجب محلية تستخدم لبيانات PII في مدخلات ومخرجات LLM، وكيف تكتشف PII في مخرجات النموذج، وأين يناسب LLM المحلي. دون سحابة.",
+        "new": "حجب بيانات PII لنماذج LLM على جهازك: أي مكتبة حجب تناسب بياناتك، ومتى تستخدم التعبيرات النمطية أو NER أو LLM، وكيف تفحص مخرجات النموذج."
+      },
+      {
+        "field": "ko.title",
+        "old": "LLM용 최고의 로컬 PII 마스킹 도구 또는 라이브러리는?",
+        "new": "LLM용 PII 마스킹 라이브러리"
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "LLM용 로컬 PII 마스킹 라이브러리 | Prompt Bites",
+        "new": "LLM PII 마스킹: 로컬 라이브러리 선택 가이드"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "LLM 입출력의 PII에 쓸 로컬 마스킹 라이브러리 선택법, 모델 출력에서 PII를 탐지하는 방법, 로컬 LLM의 위치를 설명합니다. 클라우드 불필요.",
+        "new": "내 하드웨어에서 하는 LLM PII 마스킹: 데이터에 맞는 마스킹 라이브러리, 정규식·NER·LLM을 쓸 때, 모델 출력을 점검하는 방법을 설명합니다."
+      }
+    ],
+    "reason": "Full refresh: verified tool facts, shorter titles, 9 locales, inbound links",
+    "queries": [
+      "redaction library",
+      "llm pii redaction",
+      "pii redaction llm"
+    ],
+    "baseline": {
+      "position": 24.4,
+      "impressions": 444,
+      "clicks": 6,
+      "ctr": 0.013513513513513514,
+      "period": "28 days to 2026-12-18 (en)"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "c2a55ee0-2bb6-4399-a13a-3af86ff2c395",
+    "slug": "/balcony-solar/balcony-solar-not-producing-power-fixes",
+    "date": "2026-12-18T12:58:25.963Z",
+    "fields": [
+      {
+        "field": "en.metaDescription",
+        "old": "Balcony solar not producing power? Step-by-step fixes in the order to check them: connection, shade, inverter status, outlet, grid shutdowns and limits.",
+        "new": "Balcony solar not producing power? Safe fixes in order: cables, shade, inverter light codes, socket and breaker, grid shutdowns, power limits and app."
+      },
+      {
+        "field": "de.title",
+        "old": "Balkonkraftwerk erzeugt keinen Strom? Häufige Ursachen und Lösungen",
+        "new": "Balkonkraftwerk liefert keinen Strom? Probleme und Lösungen"
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "Balkonkraftwerk funktioniert nicht? Anleitung zur Diagnose",
+        "new": "Balkonkraftwerk funktioniert nicht mehr? Ursachen & Hilfe"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Balkonkraftwerk erzeugt keinen Strom? Lösungen in der richtigen Prüfreihenfolge: Verbindung, Schatten, Wechselrichter, Steckdose, Netzabschaltung.",
+        "new": "Balkonkraftwerk liefert keinen Strom? Sicher prüfen: Kabel, Schatten, Wechselrichter-LED, Steckdose, Sicherung, Netzabschaltung, Drosselung und App."
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "¿Tu energía solar de balcón no genera energía? Soluciones paso a paso, en orden: conexión, sombra, inversor, toma, cortes de red y límites de potencia.",
+        "new": "¿Tu solar de balcón no produce? Revisa con seguridad: cables, sombras, luces del inversor, enchufe e interruptor, cortes de red, límites y la app."
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Energia solar de varanda não está gerando? Soluções passo a passo na ordem certa: conexão, sombra, status do inversor, tomada, quedas da rede e limites.",
+        "new": "Solar de varanda sem gerar? Verifique com segurança: cabos, sombra, luzes do inversor, tomada e disjuntor, queda da rede, limites de potência e app."
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "الطاقة الشمسية للشرفة لا تولّد طاقة؟ حلول خطوة بخطوة بترتيب الفحص: الاتصال، الظل، حالة الـ inverter، المقبس، انقطاعات الشبكة وحدود الإنتاج.",
+        "new": "منظومة الشرفة لا تنتج الكهرباء؟ افحص بأمان وبالترتيب: الكابلات والظل وأضواء العاكس والمقبس والقاطع وانقطاع الشبكة وتحديد القدرة والتطبيق."
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "バルコニー太陽光発電が発電しない時のトラブル対処ガイド",
+        "new": "ベランダ太陽光が発電しない原因と不具合の対処法まとめ"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "バルコニー太陽光発電が発電しない場合の対処法を、確認すべき順に解説します。接続、日陰、インバーターの状態、コンセント、停電時の自動停止や出力制限まで確認できます。",
+        "new": "ベランダ太陽光が発電しない原因と不具合の対処法。配線、日陰、インバーターのランプ表示、コンセントとブレーカー、系統停止、出力制限、アプリを安全に順番に確認する方法と、電気工事士に依頼すべきケースを解説します。"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "阳台光伏不发电？这份分步指南按实际检查顺序，逐一排查连接、遮挡、逆变器状态、插座，以及电网关断与功率限制等常见原因，帮你尽快找到问题所在。",
+        "new": "阳台光伏不发电？按顺序安全排查：线缆、遮挡、逆变器指示灯、插座与断路器、电网停机、功率限制和 App，并说明各类指示灯的含义，以及哪些情况需要联系持证电工处理。"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Le solaire de balcon ne produit plus d\\'électricité ? Solutions pas à pas, dans l\\'ordre : connexion, ombrage, onduleur, prise, coupures réseau et limites.",
+        "new": "Solaire de balcon sans production ? Vérifiez en sécurité : câbles, ombre, voyants de l\\'onduleur, prise, disjoncteur, coupure réseau, limites et appli."
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "베란다 태양광 작동 안 됨 문제 해결 가이드",
+        "new": "베란다 태양광 발전 안 됨? 원인과 안전한 문제 해결 가이드"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "베란다 태양광이 발전하지 않나요? 연결, 그늘, 인버터 상태, 콘센트, 계통 정전 차단과 출력 제한까지 확인할 순서대로 안내합니다.",
+        "new": "베란다 태양광이 발전하지 않습니까? 케이블, 그늘, 인버터 표시등, 콘센트와 차단기, 계통 정지, 출력 제한, 앱을 안전하게 순서대로 확인하고 전기 기술자를 불러야 하는 경우를 안내합니다."
+      }
+    ],
+    "reason": "Full refresh: electrical safety section, inverter light codes, verified manuals, 9 locales",
+    "queries": [
+      "balkonkraftwerk funktioniert nicht mehr",
+      "balkonkraftwerk liefert keinen strom"
+    ],
+    "baseline": {
+      "position": 6.43,
+      "impressions": 663,
+      "clicks": 9,
+      "ctr": 0.013574660633484163,
+      "period": "28 days to 2026-12-18 (de)"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "197bb0e6-3dce-44e2-b312-9f20f7baeec2",
+    "slug": "/power-local-llm/localmind-review",
+    "date": "2026-12-18T12:59:29.419Z",
+    "fields": [
+      {
+        "field": "en.metaDescription",
+        "old": "LocalMind review: free MIT-licensed Android and iPhone chat app for on-device models, Ollama, LM Studio and OpenRouter. Backends, privacy, limits.",
+        "new": "LocalMind app review: free MIT-licensed Android and iPhone chat for on-device models, Ollama and LM Studio. Code on GitHub, privacy, limits."
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "LocalMindレビュー:無料Android/iPhone LLMチャット",
+        "new": "LocalMindレビュー:無料Android/iPhone版"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "LocalMind 评测：免费 Android/iPhone 大模型聊天应用",
+        "new": "LocalMind 评测：免费 Android/iPhone应用"
+      }
+    ],
+    "reason": "Full refresh: current versions, privacy wording, backends, 9 locales",
+    "queries": [
+      "localmind",
+      "localmind app",
+      "localmind github",
+      "localmind android"
+    ],
+    "baseline": {
+      "position": 9.16,
+      "impressions": 542,
+      "clicks": 4,
+      "ctr": 0.007380073800738007,
+      "period": "28 days to 2026-12-18 (en)"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "837c2004-ff0a-4e69-b3dd-fca032df8a8e",
+    "slug": "/power-local-llm/on-device-ai-translator-review",
+    "date": "2026-12-18T13:02:11.046Z",
+    "fields": [
+      {
+        "field": "en.metaDescription",
+        "old": "On-Device AI Translator review: a closed-source iPhone app that translates with Hy-MT2, TranslateGemma and Qwen on the device. Plans and privacy.",
+        "new": "On-Device AI Translator review: on-device translation on iPhone with local AI models Hy-MT2, TranslateGemma and Qwen. Licenses, plans and privacy."
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "On-Device AI Translator im Test: nicht quelloffene iPhone-App, die mit Hy-MT2, TranslateGemma und Qwen auf dem Gerät übersetzt. Preise, Datenschutz.",
+        "new": "On-Device AI Translator Rezension: nicht quelloffene iPhone-App, die mit Hy-MT2, TranslateGemma und Qwen auf dem Gerät übersetzt. Bezahlpläne, Datenschutz."
+      }
+    ],
+    "reason": "Full refresh: rating, platforms, model licences, online-use wording, 9 locales",
+    "queries": [
+      "on device translation",
+      "apple ai translate",
+      "translategemma gguf"
+    ],
+    "baseline": {
+      "position": 8.56,
+      "impressions": 290,
+      "clicks": 6,
+      "ctr": 0.020689655172413793,
+      "period": "28 days to 2026-12-18 (en)"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "42e4d54f-a8a3-4b86-8291-5d0110b96a7a",
+    "slug": "/power-local-llm/ai-notebook-review",
+    "date": "2026-12-18T13:36:49.667Z",
+    "fields": [
+      {
+        "field": "en.metaDescription",
+        "old": "AI Notebook review: free MIT-licensed Mac and Windows notebook that answers over your documents with citations and can run on Ollama. Not hands-on tested.",
+        "new": "AI Notebook review: free, open-source NotebookLM alternative for Mac and Windows with cited answers and local AI via Ollama. Not hands-on tested."
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "AI Notebook Rezension: kostenloses Notizbuch (MIT) für Mac und Windows, das Dokumente mit Quellen beantwortet und lokal über Ollama läuft. Ungetestet.",
+        "new": "AI Notebook Rezension: freie NotebookLM-Alternative für Mac und Windows mit Quellenangaben und lokaler KI über Ollama. Nicht selbst getestet."
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Test d’AI Notebook : carnet gratuit (MIT) pour Mac et Windows qui répond sur vos documents avec citations et peut tourner en local avec Ollama. Non testé.",
+        "new": "Test d’AI Notebook : alternative libre à NotebookLM pour Mac et Windows, réponses avec citations et IA locale via Ollama. Non testé en pratique."
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Reseña de AI Notebook: cuaderno gratuito (MIT) para Mac y Windows que responde sobre tus documentos con citas y funciona en local con Ollama. Sin probar.",
+        "new": "Reseña de AI Notebook: alternativa abierta a NotebookLM para Mac y Windows con respuestas citadas e IA local mediante Ollama. Sin probar en práctica."
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Análise do AI Notebook: caderno gratuito (MIT) para Mac e Windows que responde sobre seus documentos com citações e roda local com Ollama. Não testado.",
+        "new": "Análise do AI Notebook: alternativa aberta ao NotebookLM para Mac e Windows, com respostas citadas e IA local via Ollama. Não testado na prática."
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "AI Notebookのレビュー。MacとWindows向けの無料ノートブック（MIT）で、文書への質問に引用つきで回答し、Ollamaでローカル実行も可能。実機テストは未実施です。",
+        "new": "AI Notebookレビュー：Mac・Windows向けの無料NotebookLM代替。引用つき回答とOllamaによるローカルAIに対応。実機テストは未実施です。"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "AI Notebook评测：适用于Mac和Windows的免费笔记本（MIT），基于你的文档带引用地回答，可通过Ollama在本地运行。未经实际测试。",
+        "new": "AI Notebook评测：面向Mac和Windows的免费开源NotebookLM替代品，回答附带引用，可借助Ollama运行本地AI。本站未做实际测试。"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "AI Notebook 리뷰: Mac·Windows용 무료 노트북 앱(MIT)으로 내 문서에 인용과 함께 답하며 Ollama로 로컬 실행도 가능합니다. 직접 테스트하지 않았습니다.",
+        "new": "AI Notebook 리뷰: Mac·Windows용 무료 NotebookLM 대안. 인용이 붙는 답변과 Ollama 로컬 AI를 지원합니다. 직접 테스트하지 않았습니다."
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "مراجعة AI Notebook: دفتر ملاحظات مجاني (MIT) لأجهزة Mac وWindows يجيب عن أسئلة مستنداتك مع استشهادات، ويمكن تشغيله محليًا عبر Ollama. لم يُختبر عمليًا بعد.",
+        "new": "مراجعة AI Notebook: بديل مفتوح المصدر لـ NotebookLM على Mac وWindows بإجابات موثّقة وذكاء اصطناعي محلي عبر Ollama. لم يُختبر عمليًا."
+      }
+    ],
+    "reason": "Full refresh: online-use wording, web search, alternatives, 9 locales",
+    "queries": [
+      "notebook ai",
+      "notebook llm",
+      "notebook ia"
+    ],
+    "baseline": {
+      "position": 14.4,
+      "impressions": 237,
+      "clicks": 2,
+      "ctr": 0.008438818565400843,
+      "period": "28 days to 2026-12-18 (en)"
+    },
+    "deployedAt": null
   }
 ]

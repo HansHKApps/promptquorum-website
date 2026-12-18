@@ -2059,6 +2059,21 @@
     "urlSlug": "llm-radar-review",
     "url": "/power-local-llm/llm-radar-review"
   },
+  "frigate": {
+    "cluster": "power-local-llm",
+    "urlSlug": "frigate-review",
+    "url": "/power-local-llm/frigate-review"
+  },
+  "gpt-researcher": {
+    "cluster": "power-local-llm",
+    "urlSlug": "gpt-researcher-review",
+    "url": "/power-local-llm/gpt-researcher-review"
+  },
+  "fish-speech": {
+    "cluster": "power-local-llm",
+    "urlSlug": "fish-speech-review",
+    "url": "/power-local-llm/fish-speech-review"
+  },
   "mtplx": {
     "cluster": "power-local-llm",
     "urlSlug": "mtplx-review",
