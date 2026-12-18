@@ -18,7 +18,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     educationalLevel: 'Beginner',
     audience: 'DPOs, legal ops, HR, and IT teams investigating AI compliance options',
     parentArticle: '/local-llms/qwen-local-gdpr-setup-guide-2026',
-    siblingBites: ['is-qwen-gdpr-compliant', 'is-deepseek-gdpr-safe'],
+    siblingBites: ['is-qwen-gdpr-compliant', 'is-deepseek-gdpr-safe', 'best-pii-redaction-tool-local-llm'],
     is_living_page: false,
     targetKeywords: ['gdpr compliant llm', 'local llm gdpr', 'gdpr compliant llm api'],
     leadAnswerBlock: '**A local LLM can help with GDPR compliance because prompts can stay on hardware you control. It removes a transfer problem, not your duties as controller.**',
@@ -152,6 +152,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
   },
   de: {
     designSkin: 'hub',
+    siblingBites: ['is-qwen-gdpr-compliant', 'is-deepseek-gdpr-safe', 'best-pii-redaction-tool-local-llm'],
     theme: 'Privacy & Security',
     heroImage: '/images/can-local-llm-help-gdpr-overview-hero-de.webp',
     title: 'Kann ein lokales LLM bei der DSGVO-Compliance helfen?',
@@ -292,6 +293,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
   },
   fr: {
     designSkin: 'hub',
+    siblingBites: ['is-qwen-gdpr-compliant', 'is-deepseek-gdpr-safe', 'best-pii-redaction-tool-local-llm'],
     theme: 'Privacy & Security',
     heroImage: '/images/can-local-llm-help-gdpr-overview-hero-fr.webp',
     title: 'Un LLM local peut-il aider à la conformité RGPD ?',
@@ -432,6 +434,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
   },
   ja: {
     designSkin: 'hub',
+    siblingBites: ['is-qwen-gdpr-compliant', 'is-deepseek-gdpr-safe', 'best-pii-redaction-tool-local-llm'],
     theme: 'Privacy & Security',
     heroImage: '/images/can-local-llm-help-gdpr-overview-hero-ja.webp',
     title: 'ローカルLLMはGDPRコンプライアンスに役立ちますか？',
@@ -572,6 +575,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
   },
   zh: {
     designSkin: 'hub',
+    siblingBites: ['is-qwen-gdpr-compliant', 'is-deepseek-gdpr-safe', 'best-pii-redaction-tool-local-llm'],
     theme: 'Privacy & Security',
     heroImage: '/images/can-local-llm-help-gdpr-overview-hero-zh.webp',
     title: '本地LLM能帮助GDPR合规吗？',
@@ -712,6 +716,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
   },
   pt: {
     designSkin: 'hub',
+    siblingBites: ['is-qwen-gdpr-compliant', 'is-deepseek-gdpr-safe', 'best-pii-redaction-tool-local-llm'],
     theme: 'Privacy & Security',
     heroImage: '/images/can-local-llm-help-gdpr-overview-hero-pt.webp',
     title: 'Um LLM local pode ajudar com a conformidade do RGPD?',
@@ -852,6 +857,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
   },
   es: {
     designSkin: 'hub',
+    siblingBites: ['is-qwen-gdpr-compliant', 'is-deepseek-gdpr-safe', 'best-pii-redaction-tool-local-llm'],
     theme: 'Privacy & Security',
     heroImage: '/images/can-local-llm-help-gdpr-overview-hero-es.webp',
     title: '¿Puede un LLM local ayudar con el cumplimiento del RGPD?',
@@ -992,6 +998,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
   },
   ar: {
     designSkin: 'hub',
+    siblingBites: ['is-qwen-gdpr-compliant', 'is-deepseek-gdpr-safe', 'best-pii-redaction-tool-local-llm'],
     theme: 'Privacy & Security',
     heroImage: '/images/can-local-llm-help-gdpr-overview-hero-ar.webp',
     title: 'هل يمكن لنموذج ⁨LLM⁩ المحلي المساعدة في الامتثال للائحة ⁨GDPR⁩؟',
@@ -1132,6 +1139,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
   },
   ko: {
     designSkin: 'hub',
+    siblingBites: ['is-qwen-gdpr-compliant', 'is-deepseek-gdpr-safe', 'best-pii-redaction-tool-local-llm'],
     theme: 'Privacy & Security',
     heroImage: '/images/can-local-llm-help-gdpr-overview-hero-ko.webp',
     title: '로컬 LLM이 GDPR 컴플라이언스에 도움이 됩니까?',
