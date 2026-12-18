@@ -5,11 +5,13 @@
 // Markdown / JSON / HTML / chunks out; uses Surya VLM for OCR; library + CLI.
 // MAKER: Datalab (datalab.to), which also runs the hosted API service. The repo moved from VikParuchuri/marker to github.com/datalab-to/marker.
 // LICENSE: the CODE is Apache-2.0 (GitHub API spdx_id + LICENSE file). The MODEL WEIGHTS use a modified AI Pubs Open RAIL-M licence (MODEL_LICENSE): free for research and personal use and for organisations with no more than USD 5M gross revenue in the prior year AND no more than USD 5M total funding raised; above either threshold commercial use needs a Datalab licence (datalab.to/pricing); it also bars use in products/services that compete with Datalab. Never describe Marker as free for commercial use. Verified 2026-11-16. The `license` field below stays the short code licence for the validator.
-// PRICE = freemium: local use is free within the weights-licence terms above; the datalab.to hosted API has a monthly free allowance (README cites about 5,000 convert pages; pricing page: $20/month on a work email, $10 on a personal one), see datalab.to/pricing.
+// PRICE = freemium: local use is free within the weights-licence terms above; the datalab.to hosted API has a monthly free allowance (README cites about 5,000 convert pages a month; pricing page lists a one-time credit, see note below), see datalab.to/pricing.
 // LOCALITY = hybrid: processes documents locally by default AND has a hosted API at datalab.to; the optional --use_llm mode can send content to the configured LLM provider.
-// HARDWARE: GPU optional; Surya VLM can use GPU or CPU; no RAM/VRAM figure published.
-// PLATFORMS: Python 3.10+, PyTorch required; mac/linux/win via PyPI.
-// RELEASES: v2.2.0 published 2026-11-12 (GitHub Releases API); repo pushed 2026-11-14.
+// HARDWARE: GPU optional; fast/no_ocr run on CPU in-process; no RAM/VRAM figure published.
+// PLATFORMS: Python 3.10+; mac/linux/win via PyPI. torch is no longer a dependency since v2.2.1 (CHANGELOG, pyproject, read 2026-12-18).
+// RELEASES: v2.2.1 (CHANGELOG 2026-11-27, GitHub release 2026-12-07); repo pushed 2026-12-17 (GitHub API, read 2026-12-18).
+// 2026-12-18 refresh: four modes (no_ocr, fast, balanced, vllm), marker_gui / marker_server local web viewer and REST API.
+// datalab.to/pricing: one-time signup credit, $25/$400 monthly plans, per-page rates (replaces the $20/$10 monthly allowance read 2026-11-16).
 // HQ FLAG: NOT SET — Datalab is described as "applied document intelligence R&D lab, Manhattan NY"
 // per datalab.to, but no primary-source privacy policy URL with governing law or data authority was confirmed;
 // left unset per owner rule 2026-11-15.
@@ -37,7 +39,7 @@ export const app: ToolRecord = {
   license: 'Apache-2.0', // CODE licence only (GitHub API spdx_id); model weights use a modified AI Pubs Open RAIL-M licence with USD 5M revenue/funding thresholds, see header
   price: 'freemium', // local use free within weights-licence terms; datalab.to hosted API has a monthly free allowance
   hardware: { ramGb: null, vramGb: null, cpuOnly: false }, // GPU optional; Surya VLM can use GPU or CPU; no RAM/VRAM figure published
-  stars: 40925, // github.com/datalab-to/marker, GitHub API 2026-11-15
+  stars: 41290, // github.com/datalab-to/marker, GitHub API 2026-12-18
   addedDate: '2026-11-15',
   status: 'listed',
   uses: ['build', 'docs'],
@@ -47,7 +49,7 @@ export const app: ToolRecord = {
     github: 'https://github.com/datalab-to/marker',
   },
   installEffort: 'one-command',
-  installEvidence: 'README (read 2026-11-15): pip install marker-pdf; Python 3.10+; PyTorch required. No GUI installer. README: marker-pdf[full] adds non-PDF formats; Surya spawns a local inference server on first use (Docker with vllm + NVIDIA Container Toolkit on NVIDIA GPUs, or llama.cpp llama-server on CPU/Apple Silicon). Hosted API at datalab.to has a monthly free allowance.',
+  installEvidence: 'README, CHANGELOG and pyproject (read 2026-12-18): pip install marker-pdf; Python 3.10+. No desktop installer; marker_gui opens a local web viewer. marker-pdf[full] adds non-PDF formats; balanced and vllm modes start a local Surya server (Docker with vllm and NVIDIA Container Toolkit on NVIDIA GPUs, otherwise llama.cpp llama-server); fast and no_ocr need no server.',
   // hqCountry not set: Datalab described as "applied document intelligence R&D lab, Manhattan NY" per datalab.to,
   // but no primary-source privacy policy URL with governing law or national authorities confirmed; left unset per owner rule 2026-11-15
   tagline: {
@@ -63,12 +65,12 @@ export const app: ToolRecord = {
   },
   reviewSlug: 'marker-review',
   pqReview: {
-    date: '2026-11-15',
-    version: 'v2.2.0',
-    versionSourceUrl: 'https://github.com/datalab-to/marker/releases/tag/v2.2.0',
+    date: '2026-12-18',
+    version: 'v2.2.1',
+    versionSourceUrl: 'https://github.com/datalab-to/marker/releases/tag/v2.2.1',
   },
   compare: { inputFormats: 'PDF, PPTX, DOCX, XLSX, HTML, EPUB, images', outputFormats: ['Markdown', 'JSON', 'HTML', 'chunks'], ocr: true, tableExtraction: true, boundingBoxes: true, languageBindings: 1 }, // verified 2026-11-15 from README, see header
-  lastVerifiedDate: '2026-11-15',
-  lastUpstreamUpdate: '2026-11-14', // GitHub API: pushed_at 2026-11-14 (latest release v2.2.0 on 2026-11-12), read 2026-11-15
+  lastVerifiedDate: '2026-12-18',
+  lastUpstreamUpdate: '2026-12-17', // GitHub API: pushed_at 2026-12-17 (latest release v2.2.1 on 2026-12-07), read 2026-12-18
   lastUpstreamUpdateSource: 'https://github.com/datalab-to/marker',
 }
