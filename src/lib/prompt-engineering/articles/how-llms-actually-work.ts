@@ -86,7 +86,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '@type': 'ListItem',
             position: 2,
             name: 'The model remembers our last conversation',
-            description: 'Each API call is stateless; history must be explicitly included in the context window. Include relevant prior context in the system prompt or conversation history.',
+            description: 'The model itself keeps no memory between calls; if the app or API does not store history, include it yourself. Include relevant prior context in the system prompt or conversation history.',
           },
           {
             '@type': 'ListItem',
@@ -139,8 +139,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
           items: [
             '**LLMs predict tokens, not answers.** They generate statistically probable text sequences — not retrieved facts, logical deductions, or verified information.',
             '**1 token ≈ 0.75 English words.** A 1,000-word document uses ~1,300 tokens. Other languages have different ratios.',
-            "**[Temperature](/prompt-engineering/prompt-engineering-glossary#temperature) controls creativity vs. determinism.** Temperature 0 = close to deterministic. Temperature 1.0 = proportional sampling. Above 1.5 = high hallucination risk. Many cloud models no longer accept it.",
-            '**[Context windows](/prompt-engineering/prompt-engineering-glossary#context-window) are not memory.** GPT-6.3 Astra: 1.05M tokens. Claude Opus 5.5: 1M tokens. Gemini 4 Carbon: 1M tokens. Nothing persists between sessions.',
+            "**[Temperature](/prompt-engineering/prompt-engineering-glossary#temperature) controls creativity vs. determinism.** Temperature 0 = close to deterministic. Temperature 1.0 = proportional sampling. Above 1.5, output becomes much more random and errors are more likely. Many cloud models no longer accept it.",
+            '**[Context windows](/prompt-engineering/prompt-engineering-glossary#context-window) are not memory.** GPT-6.3 Astra: 1.05M tokens. Claude Opus 5.5: 1M tokens. Gemini 4 Carbon: 1M tokens. The model itself keeps nothing between sessions.',
             "**Position matters.** Models tend to use information at the start and end of a long context better than information in the middle. Put critical instructions first and last.",
             '**[RLHF](/prompt-engineering/prompt-engineering-glossary#rlhf) shapes behavior, not capability.** Refusals, tone, and helpfulness come from post-training fine-tuning — not the base model architecture.',
           ],
@@ -207,7 +207,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         contextWindowSection: {
           title: '[Context Windows](/prompt-engineering/prompt-engineering-glossary#context-window): What the Model Can See',
           content: [
-            '**The [context window](/prompt-engineering/prompt-engineering-glossary#context-window) is the maximum number of tokens the model can process in a single inference call — combining the system prompt, conversation history, documents, and the current user message.** Nothing persists between sessions; the model starts fresh every time.',
+            '**The [context window](/prompt-engineering/prompt-engineering-glossary#context-window) sets how many tokens the model can handle in one inference call — combining the system prompt, conversation history, documents, and the current user message.** The model itself keeps nothing between calls; an app may store history and send it again.',
             'Context window size varies significantly by model and directly affects which use cases are practical:',
             "Word counts for GPT-6.3 Astra, Gemini 4 Carbon and Llama are estimates at about 0.75 English words per token (the Claude figure is Anthropic’s), and page counts are rough. The figures above are model maximums. A local AI runtime often loads less: Ollama defaults to 4k tokens below 24 GiB of VRAM, 32k at 24 to 48 GiB and 256k at 48 GiB or more, so raise the setting before you send long documents.",
           ],
@@ -228,8 +228,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
           items: [
             "**Place critical instructions first.** The system prompt is processed before any user message. Instructions buried in the middle of long prompts are more easily missed because of the \"lost in the middle\" effect. Put constraints and role definitions in the system prompt.",
-            '**Temperature is a dial, not a binary switch.** Where the model accepts it, use temperature 0 for code generation and factual tasks. Use 0.5–0.7 for content generation. Above 1.0 increases diversity but raises hallucination risk significantly.',
-            '**Token count affects cost and latency linearly.** API pricing is per token (input and output). A 10,000-token system prompt with 100 daily users costs 1,000,000 tokens/day in input alone — compress instructions ruthlessly.',
+            '**Temperature is a dial, not a binary switch.** Where the model accepts it, use temperature 0 for code generation and factual tasks. Use 0.5–0.7 for content generation. Above 1.0, output becomes more varied and errors are more likely.',
+            '**Token count affects cost and latency linearly.** API pricing is per token (input and output). A 10,000-token system prompt with 100 users sending one request a day costs 1,000,000 tokens/day in input alone — compress instructions ruthlessly.',
             '**Models do not "know" they are wrong.** Hallucination is a structural property of token prediction — the model outputs what is statistically probable, not what is verified. Always validate factual claims for high-stakes outputs.',
             '**Context window ≠ attention quality.** A 1,000,000-token context window does not mean the model attends equally to all 1,000,000 tokens. For very long documents, consider splitting them and retrieving only the relevant parts (RAG) instead of sending everything.',
           ],
@@ -242,7 +242,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           columns: ['Misconception', 'What actually happens', 'Prompt engineering implication'],
           rows: [
             { Misconception: '"The model reads and understands my document"', 'What actually happens': 'The model processes token sequences and predicts continuations — no reading comprehension occurs', 'Prompt engineering implication': 'Explicitly state what you want extracted; do not assume the model infers your goal' },
-            { Misconception: '"The model remembers our last conversation"', 'What actually happens': 'Each API call is stateless; history must be explicitly included in the context window', 'Prompt engineering implication': 'Include relevant prior context in the system prompt or conversation history' },
+            { Misconception: '"The model remembers our last conversation"', 'What actually happens': 'The model itself keeps no memory between calls; if the app or API does not store history, include it yourself', 'Prompt engineering implication': 'Include relevant prior context in the system prompt or conversation history' },
             { Misconception: '"The model knows the current date"', 'What actually happens': 'The model has a training cutoff and does not know what day it is unless told', 'Prompt engineering implication': 'Inject the current date in the system prompt for any date-sensitive task' },
             { Misconception: '"Higher temperature = smarter output"', 'What actually happens': 'Temperature controls sampling randomness, not capability or accuracy', 'Prompt engineering implication': 'Use low temperature (0.0–0.3) for analytical tasks; higher for creative variation' },
             { Misconception: '"The model can count characters reliably"', 'What actually happens': 'Token boundaries are sub-word units; precise character or word counting is not a native skill', 'Prompt engineering implication': 'Do not rely on the model to count words precisely; use post-processing or code' },
@@ -262,7 +262,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           content: [
             '**LLM families differ in training data and tokenization, and the rules for using them differ by market.** Understanding these differences is critical for teams deploying models globally.',
             "**Qwen publishes open-weight models such as Qwen4-35B-A3B**, whose model card lists a native context of 1,048,576 tokens and a hybrid linear and sparse attention design. Tokenizers differ between model families, so the same Chinese, Japanese or Korean text can produce different token counts. Count with the tokenizer of the model you actually use.",
-            "**Mistral AI, based in France, offers Mistral Small 4 and Mistral Large 4.** Its documentation describes Large 4 as an open-weight mixture-of-experts model with a 1M-token context and more than 160 languages. Mistral states that it does not disclose its training datasets, so check GDPR and EU AI Act compliance for your own deployment instead of inferring it from where the vendor is based.",
+            "**Mistral AI, based in France, offers Mistral Small 4 and Mistral Large 4.** Its documentation describes Large 4 as an open-weight mixture-of-experts model with a 1M-token context and more than 160 languages. Mistral states that it does not disclose the specific datasets used to train its models, so check GDPR and EU AI Act compliance for your own deployment instead of inferring it from where the vendor is based.",
             "**DeepSeek publishes DeepSeek-V4 as open weights.** The model card describes V4-Pro as a mixture-of-experts model with 1.6T total and 49B activated parameters, V4-Flash with 284B total and 13B activated, a 1M-token context and hybrid attention. A newer V4.1-Flash is also published.",
           ],
         },
@@ -283,7 +283,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**Start with tokens: understand that LLMs don\'t see letters or words, they see tokens (subword units), usually 1–2 tokens per word in English.** Use an online tokenizer (for example OpenAI\'s) to count tokens in sample text. See how \'ChatGPT\' becomes \'Chat\' + \'GPT\', and how that affects pricing and context windows.',
             '**Learn the transformer architecture\'s three core layers: embeddings, attention, and output projection.** You don\'t need to implement it, but know conceptually: embeddings convert tokens to vectors, attention compares all pairs of tokens to understand relationships, output projection maps back to vocabulary. This explains why LLMs understand context and why they hallucinate.',
             '**Understand why LLMs hallucinate: they predict \'likely next tokens\' based on training data patterns, not \'correct facts.\'** When training data has conflicting or scarce information on a topic, the model\'s best guess is sometimes wrong. This is a fundamental property, not a fixable bug. Set Temperature (T) low for factual tasks, high for creative ones.',
-            "**Experiment with temperature and top-p to see how they change output.** Generate text at T=0.0 (deterministic), T=0.7 (varied but coherent), and T=1.5 (random). See that higher T = more variation. Understand top-p (nucleus sampling) filters unlikely tokens, reducing nonsense. Run this on a local AI model, because many cloud models reject or ignore these settings.",
+            "**Experiment with temperature and top-p to see how they change output.** Generate text at T=0.0 (close to deterministic), T=0.7 (varied but coherent), and T=1.5 (random). See that higher T = more variation. Understand top-p (nucleus sampling) filters unlikely tokens, reducing nonsense. Run this on a local AI model, because many cloud models reject or ignore these settings.",
             '**Understand context windows: the model \'sees\' only a fixed window of recent tokens.** GPT-6.3 Astra\'s 1.05M-token window is ~790,000 words. Old information gets \'forgotten\' because it falls outside the window. This explains why LLMs sometimes contradict information earlier in a long conversation.',
           ],
         },
@@ -294,7 +294,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           faqs: [
             { q: 'Do LLMs understand text the way humans do?', a: 'No. LLMs do not understand text in the human sense. They predict the statistically most probable next token given the tokens before it, based on patterns learned during training. There is no comprehension, intent, or awareness — only weighted probability distributions over a vocabulary of roughly 100,000–200,000 tokens.' },
             { q: 'What is a token in an LLM?', a: 'A token is the smallest unit an LLM processes — roughly 0.75 words in English; the ratio differs in other languages. Words, sub-words, punctuation, and spaces all become tokens. OpenAI\'s published tiktoken tokenizers use BPE (Byte Pair Encoding) to split text into tokens. A 1,000-word document becomes approximately 1,300 tokens in English.' },
-            { q: 'What does temperature do in an LLM?', a: "Temperature controls how randomly the model samples from its probability distribution. Temperature 0 always picks the highest-probability next token (deterministic). Temperature 1.0 samples proportionally from the distribution. Temperature above 1.5 flattens the distribution and increases hallucination risk. Most production use cases work best between 0.1 and 0.7. Many cloud frontier models, including Claude Opus 5.5 and GPT-6.3 Astra, no longer accept a custom temperature; local AI runtimes do." },
+            { q: 'What does temperature do in an LLM?', a: "Temperature controls how randomly the model samples from its probability distribution. Temperature 0 always picks the highest-probability next token (close to deterministic). Temperature 1.0 samples proportionally from the distribution. Above 1.5, output becomes much more random and errors are more likely. 0.1–0.7 is a common starting range. Claude Opus 5.5 no longer accepts a custom temperature, and OpenAI says to remove it for GPT-6 Astra when reasoning is on; local AI runtimes accept it." },
             { q: 'Why does the position of information in a prompt matter?', a: "Models tend to use information near the beginning and end of a long context better than information in the middle — the \"lost in the middle\" effect documented by Liu et al. (2023). For long prompts, place the most critical instruction at the start and repeat key constraints at the end." },
             { q: 'What is RLHF and how does it affect model outputs?', a: 'Reinforcement Learning from Human Feedback (RLHF) is a post-training step where human raters score model outputs and a reward model is trained on those ratings. The base LLM is fine-tuned to maximize reward. RLHF shapes refusals, tone, helpfulness, and safety behavior — it is why models from different labs behave differently on the same prompt even with similar benchmark scores.' },
             { q: 'What is the difference between a context window and memory?', a: 'The context window is all text the model can see during one inference call — system prompt, history, and current message. It is not persistent: when the conversation ends, the model retains nothing. GPT-6.3 Astra: 1,050,000 tokens. Claude Opus 5.5: 1,000,000 tokens. Gemini 4 Carbon: 1,048,576 tokens.' },
@@ -302,7 +302,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             { q: 'How does RLHF differ from Constitutional AI?', a: 'RLHF (Reinforcement Learning from Human Feedback) uses human raters to score outputs, trains a reward model, and fine-tunes the LLM to maximize reward. Constitutional AI, described by Anthropic in 2022, has the model critique and revise its answers against written principles and then learns from AI preference judgments, which needs far fewer human labels for harmlessness.' },
             { q: 'What is the difference between GPT-6.3 Astra, Claude, and Gemini architecturally?', a: 'All three are transformer-based LLMs trained on massive text corpora but differ in scale and post-training. GPT-6.3 Astra (OpenAI) has a 1.05M-token context window. Claude Opus 5.5 (Anthropic) has 1M tokens and Anthropic says a written constitution shapes its training. Gemini 4 Carbon (Google DeepMind) has a 1M-token context window. Context windows are now roughly equal at the top tier, so the differences that matter are post-training, cost, latency, and suitability for different tasks.' },
             { q: 'How many tokens is 1000 words?', a: 'In English, 1,000 words ≈ 1,300–1,350 tokens with typical BPE tokenizers such as those of OpenAI\'s earlier GPT models. Roughly 1 token = 0.75 words. Other languages, including Chinese and Japanese, have different ratios, so count with your model\'s tokenizer. Token count directly affects API cost and context window consumption, so understanding the ratio is critical for budgeting. Tokenizers differ by vendor: Anthropic states that 1M tokens is roughly 555k words on its current tokenizer, i.e. about 1,800 tokens per 1,000 words.' },
-            { q: 'What is the difference between temperature and top-p?', a: "Temperature sharpens or flattens the entire probability distribution — temperature 0 is deterministic, 1.0 is the default, and 2.0 is very random. Top-p (nucleus sampling) instead restricts sampling to the smallest set of tokens whose cumulative probability reaches p. For most tasks, tune top-p (0.8–0.95) rather than temperature; temperature is best reserved for dialling creativity up or down. Many cloud frontier models, including Claude Opus 5.5 and GPT-6.3 Astra, no longer accept a custom temperature; local AI runtimes do." },
+            { q: 'What is the difference between temperature and top-p?', a: "Temperature sharpens or flattens the entire probability distribution — temperature 0 is close to deterministic, 1.0 is the default, and 2.0 is very random. Top-p (nucleus sampling) instead restricts sampling to the smallest set of tokens whose cumulative probability reaches p. For most tasks, tune top-p (0.8–0.95) rather than temperature; temperature is best reserved for dialling creativity up or down. Claude Opus 5.5 no longer accepts a custom temperature, and OpenAI says to remove it for GPT-6 Astra when reasoning is on; local AI runtimes accept it." },
             { q: "What does a 100 million token context window mean?", a: "It means a model could read 100 million tokens in a single request. Magic, which announced a research model called LTM-2-mini with such a window in August 2024, puts that at roughly 10 million lines of code or about 750 novels. GPT-6.3 Astra, Claude Opus 5.5 and Gemini 4 Carbon offer about 1M tokens, roughly 100 times less. Window size says how much fits, not how reliably the model uses every part." },
             { q: "How do tokens affect the quality and length of LLM answers?", a: "Your input and the answer share the context window, and each model also caps output length: 128,000 tokens for GPT-6.3 Astra and Claude Opus 5.5. A low max-tokens setting can cut an answer off mid-sentence. Long inputs cost more and respond more slowly, and accuracy can fall as the window fills, so send the relevant material rather than everything." },
             { q: "Are tokens vectors?", a: "Not by themselves. A token is a piece of text that the tokenizer maps to an integer ID. Inside the model each ID is looked up as an embedding, which is a vector of numbers, and the transformer layers work on those vectors. So tokens are represented by vectors." },
@@ -315,7 +315,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '[Vaswani et al., 2017. "Attention Is All You Need"](https://arxiv.org/abs/1706.03762) — the original transformer paper introducing the self-attention mechanism that underlies all modern LLMs',
             '[Liu et al., 2023. "Lost in the Middle: How Language Models Use Long Contexts"](https://arxiv.org/abs/2307.03172) — study showing that model performance depends on where relevant information sits in a long context',
             '[Ouyang et al., 2022. "Training language models to follow instructions with human feedback"](https://arxiv.org/abs/2203.02155) — the InstructGPT paper introducing RLHF as applied to GPT-3, the basis for ChatGPT and modern aligned LLMs',
-            '[OpenAI. Tokenizer Documentation](https://platform.openai.com/docs/guides/tokens) — interactive guide to token counting and how the Tokenizer encodes text for GPT models',
+            '[OpenAI. tiktoken](https://github.com/openai/tiktoken) — OpenAI’s open-source BPE tokenizer library',
             '[Grattafiori et al., 2024. "The Llama 3 Herd of Models"](https://arxiv.org/abs/2407.21783) — Meta\'s paper on the Llama 3 architecture, the ~15-trillion-token pretraining corpus, and the instruction-tuning pipeline',
             '[Anthropic. Constitutional AI: Harmlessness from AI Feedback](https://www.anthropic.com/research/constitutional-ai-harmlessness-from-ai-feedback) — Anthropic\'s research on using a "constitution" to guide model behavior as an alternative to pure RLHF',
             '[HuggingFace. Tokenizers Library & Summary](https://huggingface.co/docs/transformers/main/tokenizer_summary) — technical deep-dive into BPE, WordPiece, SentencePiece, and other tokenization algorithms used across modern LLMs',
@@ -324,6 +324,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '[Fu et al., 2023. "Hungry Hungry Hippos: Towards Language Modeling with State Space Models"](https://arxiv.org/abs/2212.14052) — Stanford research on state-space alternatives to pure transformer attention for efficient long-context processing',
             "[Magic. 100M Token Context Windows](https://magic.dev/blog/100m-token-context-windows) — the developer announcement of the 100M-token research model",
             "[Anthropic. Claude Models Overview](https://platform.claude.com/docs/en/models/overview) — current Claude context and output limits",
+            '[Anthropic. Model deprecations](https://platform.claude.com/docs/en/about-claude/model-deprecations) — sampling parameters rejected by current Claude models',
+            '[OpenAI. GPT-6 Astra guide](https://developers.openai.com/api/docs/guides/latest-model/gpt-6-astra) — when to remove temperature and top-p',
+            '[Google. What’s new in Gemini 3.6](https://ai.google.dev/gemini-api/docs/whats-new-gemini-3.6) — sampling parameters deprecated and ignored',
+            '[Mistral. Training datasets](https://help.mistral.ai/en/articles/347390-does-mistral-ai-communicate-on-the-training-datasets) — what Mistral discloses about training data',
             "[OpenAI. GPT-6.3 Astra](https://developers.openai.com/api/docs/models/gpt-6.3-astra) — GPT-6.3 Astra context and output limits",
             "[Google. Gemini 4 Carbon](https://aistudio.google.com/docs/models/gemini-4-carbon) — Gemini 4 Carbon context and output limits",
             "[Ollama. Context Length](https://docs.ollama.com/context-length) — default context lengths for local AI",
@@ -352,7 +356,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         description: 'Fünf verbreitete Missverständnisse darüber, wie große Sprachmodelle funktionieren und was sie können, mit Klarstellungen zum tatsächlichen Verhalten.',
         itemListElement: [
           { '@type': 'ListItem', position: 1, name: 'Das Modell liest und versteht mein Dokument', description: 'Das Modell verarbeitet Token-Sequenzen und sagt Fortsetzungen voraus — kein Leseverständnis. Explizit angeben, was extrahiert werden soll; nicht davon ausgehen, dass das Modell das Ziel ableitet.' },
-          { '@type': 'ListItem', position: 2, name: 'Das Modell erinnert sich an unser letztes Gespräch', description: 'Jeder API-Aufruf ist zustandslos; der Verlauf muss explizit im Kontextfenster eingeschlossen werden. Relevanten früheren Kontext im System-Prompt oder Gesprächsverlauf einbeziehen.' },
+          { '@type': 'ListItem', position: 2, name: 'Das Modell erinnert sich an unser letztes Gespräch', description: 'Das Modell selbst behält zwischen Aufrufen nichts; speichern App oder API den Verlauf nicht, müssen Sie ihn mitgeben. Relevanten früheren Kontext im System-Prompt oder Gesprächsverlauf einbeziehen.' },
           { '@type': 'ListItem', position: 3, name: 'Das Modell kennt das aktuelle Datum', description: 'Das Modell hat einen Trainings-Cutoff und weiß nicht, welcher Tag heute ist, wenn es nicht mitgeteilt wird. Aktuelles Datum im System-Prompt für datumssensitive Aufgaben einfügen.' },
           { '@type': 'ListItem', position: 4, name: 'Höhere Temperatur = klügere Ausgabe', description: 'Temperatur steuert Sampling-Zufälligkeit, nicht Leistungsfähigkeit oder Genauigkeit. Niedrige Temperatur (0,0–0,3) für analytische Aufgaben; höhere für kreative Variationen.' },
           { '@type': 'ListItem', position: 5, name: 'Das Modell kann Zeichen zuverlässig zählen', description: 'Token-Grenzen sind Subwort-Einheiten; präzises Zeichen- oder Wortzählen ist keine native Fähigkeit. Nicht auf das Modell für präzises Wortzählen verlassen; Nachbearbeitung oder Code verwenden.' },
@@ -407,8 +411,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
           items: [
             '**LLMs sagen Tokens voraus, keine Antworten.** Sie erzeugen statistisch wahrscheinliche Textsequenzen — keine abgerufenen Fakten, logischen Schlussfolgerungen oder verifizierten Informationen.',
             '**1 Token ≈ 0,75 englische Wörter.** Ein 1.000-Wort-Dokument verwendet ~1.300 Tokens. In anderen Sprachen gelten andere Verhältnisse.',
-            "**[Temperatur](/de/prompt-engineering/prompt-engineering-glossary#temperature) steuert Kreativität oder Determinismus.** Temperatur 0 = nahezu deterministisch. Temperatur 1,0 = proportionales Sampling. Über 1,5 = hohes Halluzinationsrisiko. Viele Cloud-Modelle nehmen sie nicht mehr an.",
-            '**[Kontextfenster](/de/prompt-engineering/prompt-engineering-glossary#context-window) sind kein Gedächtnis.** GPT-6.3 Astra: 1,05M Tokens. Claude Opus 5.5: 1M Tokens. Gemini 4 Carbon: 1 Mio. Tokens. Nichts bleibt zwischen Sitzungen erhalten.',
+            "**[Temperatur](/de/prompt-engineering/prompt-engineering-glossary#temperature) steuert Kreativität oder Determinismus.** Temperatur 0 = nahezu deterministisch. Temperatur 1,0 = proportionales Sampling. Über 1,5 wird die Ausgabe deutlich zufälliger; Fehler werden wahrscheinlicher. Viele Cloud-Modelle nehmen sie nicht mehr an.",
+            '**[Kontextfenster](/de/prompt-engineering/prompt-engineering-glossary#context-window) sind kein Gedächtnis.** GPT-6.3 Astra: 1,05M Tokens. Claude Opus 5.5: 1M Tokens. Gemini 4 Carbon: 1 Mio. Tokens. Das Modell selbst behält zwischen Sitzungen nichts.',
             "**Die Position zählt.** Modelle nutzen Informationen am Anfang und Ende eines langen Kontexts meist besser als solche in der Mitte. Setzen Sie kritische Anweisungen an den Anfang und ans Ende.",
             '**[RLHF](/de/prompt-engineering/prompt-engineering-glossary#rlhf) formt Verhalten, nicht Fähigkeiten.** Ablehnungen, Ton und Hilfsbereitschaft entstehen durch Post-Training-Fine-Tuning — nicht durch die Basisarchitektur.',
           ],
@@ -470,7 +474,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         contextWindowSection: {
           title: '[Kontextfenster](/de/prompt-engineering/prompt-engineering-glossary#context-window): Was das Modell sehen kann',
           content: [
-            '**Das [Kontextfenster](/de/prompt-engineering/prompt-engineering-glossary#context-window) ist die maximale Anzahl von Tokens, die das Modell in einem einzelnen Inferenzaufruf verarbeiten kann — kombiniert aus System-Prompt, Gesprächsverlauf, Dokumenten und der aktuellen Nutzernachricht.** Nichts bleibt zwischen Sitzungen erhalten; das Modell startet jedes Mal neu.',
+            '**Das [Kontextfenster](/de/prompt-engineering/prompt-engineering-glossary#context-window) ist die maximale Anzahl von Tokens, die das Modell in einem einzelnen Inferenzaufruf verarbeiten kann — kombiniert aus System-Prompt, Gesprächsverlauf, Dokumenten und der aktuellen Nutzernachricht.** Das Modell selbst behält zwischen Aufrufen nichts; eine App kann den Verlauf speichern und erneut mitsenden.',
             'Die Größe des Kontextfensters variiert je nach Modell erheblich und beeinflusst direkt, welche Anwendungsfälle praktikabel sind:',
             "Die Wortzahlen für GPT-6.3 Astra, Gemini 4 Carbon und Llama sind Schätzungen mit etwa 0,75 englischen Wörtern pro Token (der Claude-Wert stammt von Anthropic), die Seitenzahlen sind grobe Richtwerte. Die Werte oben sind Modell-Maxima. Lokale KI lädt oft weniger: Ollama nutzt standardmäßig 4k Tokens unter 24 GiB VRAM, 32k bei 24 bis 48 GiB und 256k ab 48 GiB. Erhöhen Sie die Einstellung, bevor Sie lange Dokumente senden.",
           ],
@@ -490,8 +494,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
           items: [
             "**Kritische Anweisungen zuerst.** Der System-Prompt wird vor jeder Nutzernachricht verarbeitet. Anweisungen in der Mitte langer Prompts werden wegen des „Lost in the Middle“-Effekts leichter übersehen. Vorgaben und Rollendefinitionen gehören in den System-Prompt.",
-            '**Temperatur ist kein An-/Ausschalter.** Wenn das Modell die Einstellung annimmt: Temperatur 0 für Code-Generierung und sachliche Aufgaben. 0,5–0,7 für Content-Generierung. Über 1,0 erhöht die Vielfalt, steigert aber das Halluzinationsrisiko erheblich.',
-            '**Token-Anzahl beeinflusst Kosten und Latenz linear.** API-Preisgestaltung erfolgt pro Token (Eingabe und Ausgabe). Ein 10.000-Token-System-Prompt mit 100 täglichen Nutzern kostet allein durch Eingaben 1.000.000 Tokens/Tag — Anweisungen kompromisslos komprimieren.',
+            '**Temperatur ist kein An-/Ausschalter.** Wenn das Modell die Einstellung annimmt: Temperatur 0 für Code-Generierung und sachliche Aufgaben. 0,5–0,7 für Content-Generierung. Über 1,0 wird die Ausgabe vielfältiger, und Fehler werden wahrscheinlicher.',
+            '**Token-Anzahl beeinflusst Kosten und Latenz linear.** API-Preisgestaltung erfolgt pro Token (Eingabe und Ausgabe). Ein 10.000-Token-System-Prompt mit 100 Nutzern, die je eine Anfrage pro Tag senden, kostet allein durch Eingaben 1.000.000 Tokens/Tag — Anweisungen kompromisslos komprimieren.',
             '**Modelle "wissen" nicht, dass sie falsch liegen.** Halluzination ist eine strukturelle Eigenschaft der Token-Vorhersage — das Modell gibt aus, was statistisch wahrscheinlich ist, nicht was verifiziert ist. Bei kritischen Anwendungen immer sachliche Behauptungen validieren.',
             '**Kontextfenster ≠ Aufmerksamkeitsqualität.** Ein 1.000.000-Token-Kontextfenster bedeutet nicht, dass das Modell alle 1.000.000 Tokens gleich stark beachtet. Erwägen Sie bei sehr langen Dokumenten, sie aufzuteilen und nur die relevanten Teile abzurufen (RAG), statt alles zu senden.',
           ],
@@ -503,7 +507,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           columns: ['Missverständnis', 'Was tatsächlich passiert', 'Bedeutung für Prompt Engineering'],
           rows: [
             { Missverständnis: '"Das Modell liest und versteht mein Dokument"', 'Was tatsächlich passiert': 'Das Modell verarbeitet Token-Sequenzen und sagt Fortsetzungen voraus — kein Leseverständnis', 'Bedeutung für Prompt Engineering': 'Explizit angeben, was extrahiert werden soll; nicht davon ausgehen, dass das Modell das Ziel ableitet' },
-            { Missverständnis: '"Das Modell erinnert sich an unser letztes Gespräch"', 'Was tatsächlich passiert': 'Jeder API-Aufruf ist zustandslos; der Verlauf muss explizit im Kontextfenster eingeschlossen werden', 'Bedeutung für Prompt Engineering': 'Relevanten früheren Kontext im System-Prompt oder Gesprächsverlauf einbeziehen' },
+            { Missverständnis: '"Das Modell erinnert sich an unser letztes Gespräch"', 'Was tatsächlich passiert': 'Das Modell selbst behält zwischen Aufrufen nichts; speichern App oder API den Verlauf nicht, müssen Sie ihn mitgeben', 'Bedeutung für Prompt Engineering': 'Relevanten früheren Kontext im System-Prompt oder Gesprächsverlauf einbeziehen' },
             { Missverständnis: '"Das Modell kennt das aktuelle Datum"', 'Was tatsächlich passiert': 'Das Modell hat einen Trainings-Cutoff und weiß nicht, welcher Tag heute ist, wenn es nicht mitgeteilt wird', 'Bedeutung für Prompt Engineering': 'Aktuelles Datum im System-Prompt für datumssensitive Aufgaben einfügen' },
             { Missverständnis: '"Höhere Temperatur = klügere Ausgabe"', 'Was tatsächlich passiert': 'Temperatur steuert Sampling-Zufälligkeit, nicht Leistungsfähigkeit oder Genauigkeit', 'Bedeutung für Prompt Engineering': 'Niedrige Temperatur (0,0–0,3) für analytische Aufgaben; höhere für kreative Variationen' },
             { Missverständnis: '"Das Modell kann Zeichen zuverlässig zählen"', 'Was tatsächlich passiert': 'Token-Grenzen sind Subwort-Einheiten; präzises Zeichen- oder Wortzählen ist keine native Fähigkeit', 'Bedeutung für Prompt Engineering': 'Nicht auf das Modell für präzises Wortzählen verlassen; Nachbearbeitung oder Code verwenden' },
@@ -521,7 +525,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           content: [
             '**LLM-Familien unterscheiden sich bei Trainingsdaten und Tokenisierung, und die Regeln für ihren Einsatz unterscheiden sich je nach Markt.** Das Verstehen dieser Unterschiede ist entscheidend für Teams, die Modelle global einsetzen.',
             "**Qwen veröffentlicht Modelle mit offenen Gewichten wie Qwen4-35B-A3B**, dessen Modellkarte einen nativen Kontext von 1.048.576 Tokens und eine Hybridarchitektur aus Linear- und Sparse-Attention nennt. Tokenizer unterscheiden sich je nach Modellfamilie, derselbe chinesische, japanische oder koreanische Text kann also unterschiedlich viele Tokens ergeben. Zählen Sie mit dem Tokenizer des Modells, das Sie tatsächlich nutzen.",
-            "**Mistral AI mit Sitz in Frankreich bietet Mistral Small 4 und Mistral Large 4 an.** Die Dokumentation beschreibt Large 4 als Mixture-of-Experts-Modell mit offenen Gewichten, 1 Mio. Tokens Kontext und mehr als 160 Sprachen. Mistral erklärt, seine Trainingsdatensätze nicht offenzulegen. Prüfen Sie DSGVO- und EU-KI-Verordnungs-Konformität deshalb für Ihren eigenen Einsatz, statt sie aus dem Firmensitz abzuleiten.",
+            "**Mistral AI mit Sitz in Frankreich bietet Mistral Small 4 und Mistral Large 4 an.** Die Dokumentation beschreibt Large 4 als Mixture-of-Experts-Modell mit offenen Gewichten, 1 Mio. Tokens Kontext und mehr als 160 Sprachen. Mistral erklärt, die konkreten Datensätze, mit denen die Modelle trainiert wurden, nicht offenzulegen. Prüfen Sie DSGVO- und EU-KI-Verordnungs-Konformität deshalb für Ihren eigenen Einsatz, statt sie aus dem Firmensitz abzuleiten.",
             "**DeepSeek veröffentlicht DeepSeek-V4 mit offenen Gewichten.** Laut Modellkarte ist V4-Pro ein Mixture-of-Experts-Modell mit 1,6 Billionen Parametern insgesamt und 49 Mrd. aktivierten, V4-Flash hat 284 Mrd. insgesamt und 13 Mrd. aktivierte, dazu 1 Mio. Tokens Kontext und hybride Attention. Ein neueres V4.1-Flash ist ebenfalls veröffentlicht.",
           ],
         },
@@ -532,6 +536,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '[Grundlagen: Kontextfenster erklärt — Warum KI vergisst](/de/prompt-engineering/context-windows-explained-why-ai-forgets) — Tiefgang zu Kontextfensterlimits und Retrieval-Strategien',
             '[Grundlagen: Tokens, Kosten & Limits: Die Ökonomie des KI-Promptings](/de/prompt-engineering/tokens-costs-limits-economics-of-ai-prompting) — Token-Preisgestaltung, Rate Limits und Kostenoptimierung über GPT-6.3 Astra, Claude und Gemini',
             '[Grundlagen: KI-Halluzinationen erklärt — Warum LLMs Dinge erfinden](/de/prompt-engineering/ai-hallucinations-why-ai-makes-things-up) — wie Token-Vorhersage und fehlende Faktenabrufung zu Konfidenzfehlern führen',
+            '[KI-Grenzen: Was LLMs nicht können](/de/prompt-engineering/ai-limitations-what-llms-cant-do) — die acht strukturellen Einschränkungen, die alle LLMs teilen, und der technische Workaround für jede',
           ],
         },
         howToStart: {
@@ -540,7 +545,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**Beginnen Sie mit Tokens: Verstehen Sie, dass LLMs keine Buchstaben oder Wörter sehen, sondern Tokens (Subwort-Einheiten), im Englischen meist 1–2 Tokens pro Wort.** Nutzen Sie einen Online-Tokenizer (zum Beispiel von OpenAI), um Tokens in einem Beispieltext zu zählen. Sehen Sie, wie „ChatGPT" zu „Chat" + „GPT" wird, und wie sich das auf Preise und Kontextfenster auswirkt.',
             '**Lernen Sie die drei Kernschichten der Transformer-Architektur: Embeddings, Attention und Output-Projektion.** Sie müssen sie nicht implementieren, aber konzeptionell verstehen: Embeddings wandeln Tokens in Vektoren um, Attention vergleicht alle Token-Paare, um Beziehungen zu verstehen, die Output-Projektion bildet wieder auf das Vokabular ab. Das erklärt, warum LLMs Kontext verstehen und warum sie halluzinieren.',
             '**Verstehen Sie, warum LLMs halluzinieren: Sie sagen „wahrscheinlich nächste Tokens" basierend auf Mustern der Trainingsdaten voraus, nicht „korrekte Fakten".** Wenn die Trainingsdaten zu einem Thema widersprüchlich oder spärlich sind, liegt die beste Schätzung des Modells manchmal falsch. Das ist eine fundamentale Eigenschaft, kein behebbarer Fehler. Setzen Sie die Temperature (T) niedrig für faktische Aufgaben, hoch für kreative.',
-            "**Experimentieren Sie mit Temperature und Top-p, um zu sehen, wie sie den Output verändern.** Erzeugen Sie Text bei T=0,0 (deterministisch), T=0,7 (variiert, aber kohärent) und T=1,5 (zufällig). Höheres T bedeutet mehr Variation. Top-p (Nucleus Sampling) filtert unwahrscheinliche Tokens heraus und reduziert Unsinn. Nutzen Sie dafür ein lokales KI-Modell, denn viele Cloud-Modelle lehnen diese Einstellungen ab oder ignorieren sie.",
+            "**Experimentieren Sie mit Temperature und Top-p, um zu sehen, wie sie den Output verändern.** Erzeugen Sie Text bei T=0,0 (nahezu deterministisch), T=0,7 (variiert, aber kohärent) und T=1,5 (zufällig). Höheres T bedeutet mehr Variation. Top-p (Nucleus Sampling) filtert unwahrscheinliche Tokens heraus und reduziert Unsinn. Nutzen Sie dafür ein lokales KI-Modell, denn viele Cloud-Modelle lehnen diese Einstellungen ab oder ignorieren sie.",
             '**Verstehen Sie Kontextfenster: Das Modell „sieht" nur ein festes Fenster der jüngsten Tokens.** Das 1,05M-Token-Fenster von GPT-6.3 Astra entspricht ~790.000 Wörtern. Ältere Informationen werden „vergessen", weil sie außerhalb des Fensters liegen. Das erklärt, warum LLMs sich manchmal in einem langen Gespräch selbst widersprechen.',
           ],
         },
@@ -558,7 +563,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               q: 'Was bewirkt die Temperatur in einem LLM?',
-              a: "Die Temperatur steuert, wie zufällig das Modell aus seiner Wahrscheinlichkeitsverteilung sampelt. Temperatur 0 wählt stets den Token mit der höchsten Wahrscheinlichkeit (deterministisch). Temperatur 1,0 sampelt proportional aus der Verteilung. Über 1,5 wird die Verteilung abgeflacht und das Halluzinationsrisiko steigt. Die meisten Produktionsanwendungen funktionieren am besten zwischen 0,1 und 0,7. Viele Cloud-Spitzenmodelle, darunter Claude Opus 5.5 und GPT-6.3 Astra, nehmen keine eigene Temperatur mehr an; lokale KI-Laufzeiten schon.",
+              a: "Die Temperatur steuert, wie zufällig das Modell aus seiner Wahrscheinlichkeitsverteilung sampelt. Temperatur 0 wählt stets den Token mit der höchsten Wahrscheinlichkeit (nahezu deterministisch). Temperatur 1,0 sampelt proportional aus der Verteilung. Über 1,5 wird die Ausgabe deutlich zufälliger; Fehler werden wahrscheinlicher. 0,1–0,7 ist ein üblicher Ausgangsbereich. Claude Opus 5.5 akzeptiert keine eigene Temperatur mehr, und laut OpenAI ist sie bei GPT-6 Astra mit aktiviertem Reasoning zu entfernen; lokale KI-Laufzeiten akzeptieren sie.",
             },
             {
               q: 'Warum ist die Position von Informationen in einem Prompt wichtig?',
@@ -590,7 +595,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               q: 'Was ist der Unterschied zwischen Temperatur und Top-p?',
-              a: "Die Temperatur schärft oder verflacht die gesamte Wahrscheinlichkeitsverteilung — Temperatur 0 = deterministisch, Temperatur 1,0 = Standard, Temperatur 2,0 = sehr zufällig. Top-p (Nucleus Sampling) beschränkt das Sampling auf die kleinste Menge von Tokens, deren kumulierte Wahrscheinlichkeit p erreicht. Für die meisten Aufgaben empfiehlt sich die Anpassung von Top-p (0,8–0,95) statt der Temperatur; die Temperatur eignet sich am besten zur Steuerung von Kreativität. Viele Cloud-Spitzenmodelle, darunter Claude Opus 5.5 und GPT-6.3 Astra, nehmen keine eigene Temperatur mehr an; lokale KI-Laufzeiten schon.",
+              a: "Die Temperatur schärft oder verflacht die gesamte Wahrscheinlichkeitsverteilung — Temperatur 0 = nahezu deterministisch, Temperatur 1,0 = Standard, Temperatur 2,0 = sehr zufällig. Top-p (Nucleus Sampling) beschränkt das Sampling auf die kleinste Menge von Tokens, deren kumulierte Wahrscheinlichkeit p erreicht. Für die meisten Aufgaben empfiehlt sich die Anpassung von Top-p (0,8–0,95) statt der Temperatur; die Temperatur eignet sich am besten zur Steuerung von Kreativität. Claude Opus 5.5 akzeptiert keine eigene Temperatur mehr, und laut OpenAI ist sie bei GPT-6 Astra mit aktiviertem Reasoning zu entfernen; lokale KI-Laufzeiten akzeptieren sie.",
             },
             { q: "Was bedeutet ein Kontextfenster von 100 Millionen Tokens?", a: "Ein Modell könnte 100 Millionen Tokens in einer einzigen Anfrage lesen. Magic kündigte im August 2024 mit LTM-2-mini ein Forschungsmodell mit diesem Fenster an und beziffert es auf rund 10 Millionen Zeilen Code oder etwa 750 Romane. GPT-6.3 Astra, Claude Opus 5.5 und Gemini 4 Carbon bieten etwa 1 Mio. Tokens, also rund 100-mal weniger. Die Größe sagt, wie viel hineinpasst, nicht wie zuverlässig das Modell jeden Teil nutzt." },
             { q: "Wie beeinflussen Tokens Qualität und Länge von LLM-Antworten?", a: "Eingabe und Antwort teilen sich das Kontextfenster, und jedes Modell begrenzt zusätzlich die Ausgabe: 128.000 Tokens bei GPT-6.3 Astra und Claude Opus 5.5. Ein niedriges Max-Tokens-Limit kann eine Antwort mitten im Satz abschneiden. Lange Eingaben kosten mehr und antworten langsamer, und die Genauigkeit kann sinken, je voller das Fenster ist. Senden Sie das Relevante statt alles." },
@@ -603,7 +608,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '[Vaswani et al., 2017. "Attention Is All You Need"](https://arxiv.org/abs/1706.03762) — das originale Transformer-Paper, das den Self-Attention-Mechanismus einführte, der allen modernen LLMs zugrunde liegt',
             '[Liu et al., 2023. "Lost in the Middle: How Language Models Use Long Contexts"](https://arxiv.org/abs/2307.03172) — Studie, die zeigt, dass die Leistung davon abhängt, wo die relevante Information in einem langen Kontext steht',
             '[Ouyang et al., 2022. "Training language models to follow instructions with human feedback"](https://arxiv.org/abs/2203.02155) — das InstructGPT-Paper, das RLHF für GPT-3 einführte, die Grundlage für ChatGPT und moderne ausgerichtete LLMs',
-            '[OpenAI. Tokenizer-Dokumentation](https://platform.openai.com/docs/guides/tokens) — interaktiver Leitfaden zur Token-Zählung und wie der Tokenizer Text für GPT-Modelle kodiert',
+            '[OpenAI. tiktoken](https://github.com/openai/tiktoken) — die quelloffene BPE-Tokenizer-Bibliothek von OpenAI',
             '[Grattafiori et al., 2024. "The Llama 3 Herd of Models"](https://arxiv.org/abs/2407.21783) — Metas Paper zur Llama-3-Architektur, zum Pretraining-Korpus von rund 15 Billionen Tokens und zur Instruction-Tuning-Pipeline',
             '[Anthropic. Constitutional AI: Harmlessness from AI Feedback](https://www.anthropic.com/research/constitutional-ai-harmlessness-from-ai-feedback) — Anthropics Forschung zur Verwendung einer "Verfassung" zur Steuerung des Modellverhaltens als Alternative zu reinem RLHF',
             '[HuggingFace. Tokenizers Library & Summary](https://huggingface.co/docs/transformers/main/tokenizer_summary) — technischer Tiefen-Einblick in BPE, WordPiece, SentencePiece und andere Tokenisierungsalgorithmen moderner LLMs',
@@ -612,6 +617,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '[Fu et al., 2023. "Hungry Hungry Hippos: Towards Language Modeling with State Space Models"](https://arxiv.org/abs/2212.14052) — Forschung zu Alternativen zur reinen Transformer-Attention für effiziente Long-Context-Verarbeitung',
             "[Magic. 100M Token Context Windows](https://magic.dev/blog/100m-token-context-windows) — Ankündigung des Entwicklers zum 100M-Token-Forschungsmodell",
             "[Anthropic. Claude Models Overview](https://platform.claude.com/docs/en/models/overview) — aktuelle Kontext- und Ausgabelimits von Claude",
+            '[Anthropic. Model deprecations](https://platform.claude.com/docs/en/about-claude/model-deprecations) — Sampling-Parameter, die aktuelle Claude-Modelle ablehnen',
+            '[OpenAI. GPT-6 Astra Leitfaden](https://developers.openai.com/api/docs/guides/latest-model/gpt-6-astra) — wann Temperatur und Top-p zu entfernen sind',
+            '[Google. Neu in Gemini 3.6](https://ai.google.dev/gemini-api/docs/whats-new-gemini-3.6) — veraltete und ignorierte Sampling-Parameter',
+            '[Mistral. Trainingsdatensätze](https://help.mistral.ai/en/articles/347390-does-mistral-ai-communicate-on-the-training-datasets) — was Mistral zu Trainingsdaten offenlegt',
             "[OpenAI. GPT-6.3 Astra](https://developers.openai.com/api/docs/models/gpt-6.3-astra) — Kontext- und Ausgabelimits von GPT-6.3 Astra",
             "[Google. Gemini 4 Carbon](https://aistudio.google.com/docs/models/gemini-4-carbon) — Kontext- und Ausgabelimits von Gemini 4 Carbon",
             "[Ollama. Context Length](https://docs.ollama.com/context-length) — Standard-Kontextlängen für lokale KI",
@@ -640,7 +649,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         description: 'Cinco conceptos erróneos extendidos sobre cómo funcionan los grandes modelos de lenguaje y qué pueden hacer, con aclaraciones sobre el comportamiento real.',
         itemListElement: [
           { '@type': 'ListItem', position: 1, name: 'El modelo lee y comprende mi documento', description: 'El modelo procesa secuencias de tokens y predice continuaciones — no hay comprensión lectora. Especifica explícitamente qué quieres extraer; no asumas que el modelo infiere tu objetivo.' },
-          { '@type': 'ListItem', position: 2, name: 'El modelo recuerda nuestra última conversación', description: 'Cada llamada a la API no tiene estado; el historial debe incluirse explícitamente en el context window. Incluye el contexto previo relevante en el system prompt o el historial de conversación.' },
+          { '@type': 'ListItem', position: 2, name: 'El modelo recuerda nuestra última conversación', description: 'El modelo en sí no recuerda nada entre llamadas; si la aplicación o la API no guardan el historial, inclúyelo tú. Incluye el contexto previo relevante en el system prompt o el historial de conversación.' },
           { '@type': 'ListItem', position: 3, name: 'El modelo sabe la fecha actual', description: 'El modelo tiene un corte de entrenamiento y no sabe qué día es a menos que se le diga. Inyecta la fecha actual en el system prompt para cualquier tarea sensible a la fecha.' },
           { '@type': 'ListItem', position: 4, name: 'Mayor temperatura = output más inteligente', description: 'La temperatura controla la aleatoriedad del muestreo, no la capacidad ni la precisión. Usa temperatura baja (0.0–0.3) para tareas analíticas; mayor para variación creativa.' },
           { '@type': 'ListItem', position: 5, name: 'El modelo puede contar caracteres de forma fiable', description: 'Los límites de token son unidades de subpalabra; contar caracteres o palabras con precisión no es una habilidad nativa. No confíes en el modelo para contar palabras con precisión; usa postprocesamiento o código.' },
@@ -697,8 +706,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
           items: [
             '**Los LLMs predicen tokens, no respuestas.** Generan secuencias de texto estadísticamente probables — no hechos recuperados, deducciones lógicas ni información verificada.',
             '**1 token ≈ 0.75 palabras en inglés.** Un documento de 1.000 palabras usa ~1.300 tokens. En otros idiomas la proporción es distinta.',
-            "**La [temperatura](/es/prompt-engineering/prompt-engineering-glossary#temperature) regula creatividad frente a determinismo.** Temperatura 0 = casi determinista. Temperatura 1,0 = muestreo proporcional. Por encima de 1,5 = alto riesgo de alucinación. Muchos modelos en la nube ya no la aceptan.",
-            '**Los [context windows](/es/prompt-engineering/prompt-engineering-glossary#context-window) no son memoria.** GPT-6.3 Astra: 1.05M tokens. Claude Opus 5.5: 1M tokens. Gemini 4 Carbon: 1M tokens. Nada persiste entre sesiones.',
+            "**La [temperatura](/es/prompt-engineering/prompt-engineering-glossary#temperature) regula creatividad frente a determinismo.** Temperatura 0 = casi determinista. Temperatura 1,0 = muestreo proporcional. Por encima de 1,5 la salida es mucho más aleatoria y los errores son más probables. Muchos modelos en la nube ya no la aceptan.",
+            '**Los [context windows](/es/prompt-engineering/prompt-engineering-glossary#context-window) no son memoria.** GPT-6.3 Astra: 1.05M tokens. Claude Opus 5.5: 1M tokens. Gemini 4 Carbon: 1M tokens. El modelo en sí no conserva nada entre sesiones.',
             "**La posición importa.** Los modelos suelen aprovechar mejor la información del principio y del final de un contexto largo que la del medio. Coloca las instrucciones críticas al principio y al final.",
             '**[RLHF](/es/prompt-engineering/prompt-engineering-glossary#rlhf) da forma al comportamiento, no a la capacidad.** Los rechazos, el tono y la utilidad vienen del fine-tuning post-entrenamiento — no de la arquitectura base.',
           ],
@@ -760,7 +769,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         contextWindowSection: {
           title: '[Context Windows](/es/prompt-engineering/prompt-engineering-glossary#context-window): Lo que el modelo puede ver',
           content: [
-            '**El [context window](/es/prompt-engineering/prompt-engineering-glossary#context-window) es el número máximo de tokens que el modelo puede procesar en una sola llamada de inferencia — combinando el system prompt, el historial de conversación, los documentos y el user message actual.** Nada persiste entre sesiones; el modelo empieza de cero cada vez.',
+            '**El [context window](/es/prompt-engineering/prompt-engineering-glossary#context-window) es el número máximo de tokens que el modelo puede procesar en una sola llamada de inferencia — combinando el system prompt, el historial de conversación, los documentos y el user message actual.** El modelo en sí no conserva nada entre llamadas; una aplicación puede guardar el historial y volver a enviarlo.',
             'El tamaño del context window varía significativamente según el modelo y afecta directamente a qué casos de uso son prácticos:',
             "Las palabras de GPT-6.3 Astra, Gemini 4 Carbon y Llama son estimaciones con unas 0,75 palabras en inglés por token (la cifra de Claude es de Anthropic) y las páginas son aproximadas. Las cifras anteriores son máximos del modelo. La IA local suele cargar menos: Ollama usa por defecto 4k tokens con menos de 24 GiB de VRAM, 32k entre 24 y 48 GiB y 256k con 48 GiB o más, así que sube el ajuste antes de enviar documentos largos.",
           ],
@@ -780,8 +789,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
           items: [
             "**Pon primero las instrucciones críticas.** El system prompt se procesa antes que cualquier mensaje del usuario. Las instrucciones enterradas en medio de prompts largos se pasan por alto con más facilidad por el efecto «lost in the middle». Pon las restricciones y la definición del rol en el system prompt.",
-            '**La temperatura es un dial, no un interruptor binario.** Si el modelo lo admite, usa temperatura 0 para generación de código y tareas de hechos. Usa 0.5–0.7 para generación de contenido. Por encima de 1.0 aumenta la diversidad pero eleva significativamente el riesgo de alucinación.',
-            '**El número de tokens afecta al coste y la latencia de forma lineal.** Los precios de la API son por token (input y output). Un system prompt de 10.000 tokens con 100 usuarios diarios cuesta 1.000.000 tokens/día solo en input — comprime las instrucciones sin piedad.',
+            '**La temperatura es un dial, no un interruptor binario.** Si el modelo lo admite, usa temperatura 0 para generación de código y tareas de hechos. Usa 0.5–0.7 para generación de contenido. Por encima de 1.0 la salida es más variada y los errores son más probables.',
+            '**El número de tokens afecta al coste y la latencia de forma lineal.** Los precios de la API son por token (input y output). Un system prompt de 10.000 tokens con 100 usuarios que envían una petición al día cuesta 1.000.000 tokens/día solo en input — comprime las instrucciones sin piedad.',
             '**Los modelos no "saben" que están equivocados.** La alucinación es una propiedad estructural de la predicción de tokens — el modelo produce lo que es estadísticamente probable, no lo que está verificado. Valida siempre las afirmaciones de hechos para outputs de alto riesgo.',
             '**Context window ≠ calidad de attention.** Un context window de 1.000.000 tokens no significa que el modelo preste igual atención a todos los 1.000.000 tokens. Con documentos muy largos, considera dividirlos y recuperar solo las partes relevantes (RAG) en lugar de enviarlo todo.',
           ],
@@ -794,7 +803,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           columns: ['Concepto erróneo', 'Qué ocurre realmente', 'Implicación para el prompt engineering'],
           rows: [
             { 'Concepto erróneo': '"El modelo lee y comprende mi documento"', 'Qué ocurre realmente': 'El modelo procesa secuencias de tokens y predice continuaciones — no hay comprensión lectora', 'Implicación para el prompt engineering': 'Especifica explícitamente qué quieres extraer; no asumas que el modelo infiere tu objetivo' },
-            { 'Concepto erróneo': '"El modelo recuerda nuestra última conversación"', 'Qué ocurre realmente': 'Cada llamada a la API no tiene estado; el historial debe incluirse explícitamente en el context window', 'Implicación para el prompt engineering': 'Incluye el contexto previo relevante en el system prompt o el historial de conversación' },
+            { 'Concepto erróneo': '"El modelo recuerda nuestra última conversación"', 'Qué ocurre realmente': 'El modelo en sí no recuerda nada entre llamadas; si la aplicación o la API no guardan el historial, inclúyelo tú', 'Implicación para el prompt engineering': 'Incluye el contexto previo relevante en el system prompt o el historial de conversación' },
             { 'Concepto erróneo': '"El modelo sabe la fecha actual"', 'Qué ocurre realmente': 'El modelo tiene un corte de entrenamiento y no sabe qué día es a menos que se le diga', 'Implicación para el prompt engineering': 'Inyecta la fecha actual en el system prompt para cualquier tarea sensible a la fecha' },
             { 'Concepto erróneo': '"Mayor temperatura = output más inteligente"', 'Qué ocurre realmente': 'La temperatura controla la aleatoriedad del muestreo, no la capacidad ni la precisión', 'Implicación para el prompt engineering': 'Usa temperatura baja (0.0–0.3) para tareas analíticas; mayor para variación creativa' },
             { 'Concepto erróneo': '"El modelo puede contar caracteres de forma fiable"', 'Qué ocurre realmente': 'Los límites de token son unidades de subpalabra; contar caracteres o palabras con precisión no es una habilidad nativa', 'Implicación para el prompt engineering': 'No confíes en el modelo para contar palabras con precisión; usa postprocesamiento o código' },
@@ -812,18 +821,18 @@ export const article: Partial<Record<Language, PEArticle>> = {
           content: [
             '**Las familias de LLM se diferencian en datos de entrenamiento y tokenización, y las normas para usarlas cambian según el mercado.** Entender estas diferencias es fundamental para los equipos que despliegan modelos globalmente.',
             "**Qwen publica modelos de pesos abiertos como Qwen4-35B-A3B**, cuya ficha indica un contexto nativo de 1.048.576 tokens y un diseño híbrido de atención lineal y dispersa. Los tokenizadores difieren entre familias de modelos, así que un mismo texto en chino, japonés o coreano puede dar recuentos distintos. Cuenta con el tokenizador del modelo que realmente uses.",
-            "**Mistral AI, con sede en Francia, ofrece Mistral Small 4 y Mistral Large 4.** Su documentación describe Large 4 como un modelo mixture-of-experts de pesos abiertos con 1 millón de tokens de contexto y más de 160 idiomas. Mistral declara que no divulga sus conjuntos de entrenamiento, así que comprueba el cumplimiento del RGPD y del Reglamento de IA de la UE en tu propio despliegue en lugar de deducirlo de la sede del proveedor.",
+            "**Mistral AI, con sede en Francia, ofrece Mistral Small 4 y Mistral Large 4.** Su documentación describe Large 4 como un modelo mixture-of-experts de pesos abiertos con 1 millón de tokens de contexto y más de 160 idiomas. Mistral declara que no divulga los conjuntos de datos concretos con los que entrena sus modelos, así que comprueba el cumplimiento del RGPD y del Reglamento de IA de la UE en tu propio despliegue en lugar de deducirlo de la sede del proveedor.",
             "**DeepSeek publica DeepSeek-V4 con pesos abiertos.** Su ficha describe V4-Pro como un modelo mixture-of-experts con 1,6 billones de parámetros en total y 49.000 millones activados, V4-Flash con 284.000 millones en total y 13.000 millones activados, 1 millón de tokens de contexto y atención híbrida. También está publicado un V4.1-Flash más reciente.",
           ],
         },
         relatedReading: {
           title: 'Lecturas relacionadas',
           items: [
-            '[Fundamentals: What Is Prompt Engineering?](/es/prompt-engineering/what-is-prompt-engineering) — cómo aplicar el conocimiento de la arquitectura LLM al diseño sistemático de prompts',
-            '[Fundamentals: Context Windows Explained — Why AI Forgets](/es/prompt-engineering/context-windows-explained-why-ai-forgets) — análisis profundo de los límites del context window y las estrategias de recuperación',
-            '[Fundamentals: Tokens, Costs & Limits: The Economics of AI Prompting](/es/prompt-engineering/tokens-costs-limits-economics-of-ai-prompting) — precios de tokens, límites de tasa y optimización de costes en GPT-6.3 Astra, Claude y Gemini',
-            '[Fundamentals: AI Hallucinations Explained — Why LLMs Make Things Up](/es/prompt-engineering/ai-hallucinations-why-ai-makes-things-up) — cómo la predicción de tokens y la falta de recuperación de hechos llevan a errores de confianza',
-            '[AI Limitations: What LLMs Can\'t Do](/es/prompt-engineering/ai-limitations-what-llms-cant-do) — las ocho restricciones estructurales que comparten todos los LLMs y el workaround de ingeniería para cada una',
+            '[Fundamentos: ¿Qué es el Prompt Engineering?](/es/prompt-engineering/what-is-prompt-engineering) — cómo aplicar el conocimiento de la arquitectura LLM al diseño sistemático de prompts',
+            '[Fundamentos: Las ventanas de contexto explicadas: por qué la IA olvida](/es/prompt-engineering/context-windows-explained-why-ai-forgets) — análisis profundo de los límites del context window y las estrategias de recuperación',
+            '[Fundamentos: Tokens, costes y límites: la economía del prompting con IA](/es/prompt-engineering/tokens-costs-limits-economics-of-ai-prompting) — precios de tokens, límites de tasa y optimización de costes en GPT-6.3 Astra, Claude y Gemini',
+            '[Fundamentos: Alucinaciones de la IA: por qué los LLMs inventan cosas](/es/prompt-engineering/ai-hallucinations-why-ai-makes-things-up) — cómo la predicción de tokens y la falta de recuperación de hechos llevan a errores de confianza',
+            '[Limitaciones de la IA: lo que los LLMs no pueden hacer](/es/prompt-engineering/ai-limitations-what-llms-cant-do) — las ocho restricciones estructurales que comparten todos los LLMs y el workaround de ingeniería para cada una',
           ],
         },
         howToStart: {
@@ -831,8 +840,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
           numberedItems: [
             '**Empieza con los tokens: entiende que los LLMs no ven letras ni palabras, ven tokens (unidades de subpalabra), normalmente 1–2 tokens por palabra en inglés.** Usa un tokenizador online (por ejemplo, el de OpenAI) para contar tokens en texto de muestra. Observa cómo "ChatGPT" se convierte en "Chat" + "GPT", y cómo eso afecta a los precios y los context windows.',
             '**Aprende las tres capas principales de la arquitectura transformer: embeddings, attention y proyección de output.** No necesitas implementarla, pero entiende conceptualmente: los embeddings convierten tokens en vectores, el attention compara todos los pares de tokens para entender relaciones, la proyección de output vuelve a mapear al vocabulario. Esto explica por qué los LLMs entienden el contexto y por qué alucinan.',
-            '**Entiende por qué los LLMs alucinan: predicen "tokens probables siguientes" basándose en patrones de datos de entrenamiento, no "hechos correctos".** Cuando los datos de entrenamiento tienen información conflictiva o escasa sobre un tema, la mejor estimación del modelo a veces es incorrecta. Esta es una propiedad fundamental, no un bug corregible.',
-            "**Experimenta con temperatura y top-p para ver cómo cambian el output.** Genera texto a T=0.0 (determinista), T=0.7 (variado pero coherente) y T=1.5 (aleatorio). Observa que mayor T = mayor variación. Entiende que top-p (nucleus sampling) filtra tokens poco probables, reduciendo el sinsentido. Hazlo con un modelo de IA local, porque muchos modelos en la nube rechazan o ignoran estos ajustes.",
+            '**Entiende por qué los LLMs alucinan: predicen "tokens probables siguientes" basándose en patrones de datos de entrenamiento, no "hechos correctos".** Cuando los datos de entrenamiento tienen información conflictiva o escasa sobre un tema, la mejor estimación del modelo a veces es incorrecta. Esta es una propiedad fundamental, no un bug corregible. Usa una temperatura (T) baja para tareas de hechos y alta para las creativas.',
+            "**Experimenta con temperatura y top-p para ver cómo cambian el output.** Genera texto a T=0.0 (casi determinista), T=0.7 (variado pero coherente) y T=1.5 (aleatorio). Observa que mayor T = mayor variación. Entiende que top-p (nucleus sampling) filtra tokens poco probables, reduciendo el sinsentido. Hazlo con un modelo de IA local, porque muchos modelos en la nube rechazan o ignoran estos ajustes.",
             '**Entiende los context windows: el modelo "ve" solo una ventana fija de tokens recientes.** La ventana de 1.05M tokens de GPT-6.3 Astra es ~790.000 palabras. La información antigua se "olvida" porque cae fuera de la ventana. Esto explica por qué los LLMs a veces contradicen información anterior en una conversación larga.',
           ],
         },
@@ -850,7 +859,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               q: '¿Qué hace la temperatura en un LLM?',
-              a: "La temperatura controla con qué aleatoriedad el modelo toma muestras de su distribución de probabilidad. Temperatura 0 siempre elige el token de mayor probabilidad (determinista). Temperatura 1.0 toma muestras proporcionalmente de la distribución. Por encima de 1.5 aplana la distribución y aumenta el riesgo de alucinación. La mayoría de casos de producción funcionan mejor entre 0.1 y 0.7. Muchos modelos punteros en la nube, como Claude Opus 5.5 y GPT-6.3 Astra, ya no aceptan una temperatura propia; los motores de IA local sí.",
+              a: "La temperatura controla con qué aleatoriedad el modelo toma muestras de su distribución de probabilidad. Temperatura 0 siempre elige el token de mayor probabilidad (casi determinista). Temperatura 1.0 toma muestras proporcionalmente de la distribución. Por encima de 1.5 la salida es mucho más aleatoria y los errores son más probables. Un rango inicial habitual es 0.1–0.7. Claude Opus 5.5 ya no admite una temperatura personalizada y OpenAI indica quitarla en GPT-6 Astra con el razonamiento activado; los motores de IA local sí la admiten.",
             },
             {
               q: '¿Por qué importa la posición de la información en un prompt?',
@@ -882,7 +891,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               q: '¿Cuál es la diferencia entre temperatura y top-p?',
-              a: "La temperatura aguza o aplana toda la distribución de probabilidad — temperatura 0 = determinista, temperatura 1.0 = estándar, temperatura 2.0 = muy aleatorio. Top-p (nucleus sampling) restringe el muestreo al conjunto más pequeño de tokens cuya probabilidad acumulada alcanza p — top-p 0.9 significa \"muestrea de los tokens que constituyen el 90% de la masa de probabilidad\". Para la mayoría de tareas, ajusta top-p (0.8–0.95) en lugar de la temperatura; la temperatura se reserva mejor para el control de creatividad. Muchos modelos punteros en la nube, como Claude Opus 5.5 y GPT-6.3 Astra, ya no aceptan una temperatura propia; los motores de IA local sí.",
+              a: "La temperatura aguza o aplana toda la distribución de probabilidad — temperatura 0 = casi determinista, temperatura 1.0 = estándar, temperatura 2.0 = muy aleatorio. Top-p (nucleus sampling) restringe el muestreo al conjunto más pequeño de tokens cuya probabilidad acumulada alcanza p — top-p 0.9 significa \"muestrea de los tokens que constituyen el 90% de la masa de probabilidad\". Para la mayoría de tareas, ajusta top-p (0.8–0.95) en lugar de la temperatura; la temperatura se reserva mejor para el control de creatividad. Claude Opus 5.5 ya no admite una temperatura personalizada y OpenAI indica quitarla en GPT-6 Astra con el razonamiento activado; los motores de IA local sí la admiten.",
             },
             { q: "¿Qué significa una ventana de contexto de 100 millones de tokens?", a: "Que un modelo podría leer 100 millones de tokens en una sola petición. Magic, que en agosto de 2024 anunció un modelo de investigación llamado LTM-2-mini con esa ventana, lo cifra en unos 10 millones de líneas de código o unas 750 novelas. GPT-6.3 Astra, Claude Opus 5.5 y Gemini 4 Carbon ofrecen alrededor de 1 millón de tokens, unas 100 veces menos. El tamaño dice cuánto cabe, no con qué fiabilidad usa el modelo cada parte." },
             { q: "¿Cómo afectan los tokens a la calidad y la longitud de las respuestas?", a: "La entrada y la respuesta comparten la ventana de contexto, y cada modelo limita además la salida: 128.000 tokens en GPT-6.3 Astra y Claude Opus 5.5. Un límite de tokens bajo puede cortar una respuesta a media frase. Las entradas largas cuestan más y responden más despacio, y la precisión puede bajar a medida que se llena la ventana, así que envía lo relevante y no todo." },
@@ -895,13 +904,19 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '[Vaswani et al., 2017. "Attention Is All You Need"](https://arxiv.org/abs/1706.03762) — el artículo original del transformer que introduce el mecanismo de self-attention que subyace en todos los LLMs modernos',
             '[Liu et al., 2023. "Lost in the Middle: How Language Models Use Long Contexts"](https://arxiv.org/abs/2307.03172) — estudio que muestra que el rendimiento depende de dónde está la información relevante en un contexto largo',
             '[Ouyang et al., 2022. "Training language models to follow instructions with human feedback"](https://arxiv.org/abs/2203.02155) — el artículo InstructGPT que introduce RLHF aplicado a GPT-3, la base para ChatGPT y los LLMs alineados modernos',
-            '[OpenAI. Tokenizer Documentation](https://platform.openai.com/docs/guides/tokens) — guía interactiva para contar tokens y cómo el tokenizador codifica texto para modelos GPT',
+            '[OpenAI. tiktoken](https://github.com/openai/tiktoken) — la biblioteca de tokenización BPE de código abierto de OpenAI',
             '[Grattafiori et al., 2024. "The Llama 3 Herd of Models"](https://arxiv.org/abs/2407.21783) — el artículo de Meta sobre la arquitectura de Llama 3, el corpus de pretraining de unos 15 billones de tokens y el pipeline de instruction-tuning',
             '[Anthropic. Constitutional AI: Harmlessness from AI Feedback](https://www.anthropic.com/research/constitutional-ai-harmlessness-from-ai-feedback) — investigación de Anthropic sobre el uso de una "constitución" para guiar el comportamiento del modelo como alternativa al RLHF puro',
             '[HuggingFace. Tokenizers Library & Summary](https://huggingface.co/docs/transformers/main/tokenizer_summary) — análisis técnico profundo de BPE, WordPiece, SentencePiece y otros algoritmos de tokenización usados en LLMs modernos',
             '[Google DeepMind. Gemini 1.5 Technical Report](https://storage.googleapis.com/deepmind-media/gemini/gemini_1_5_tech_report.pdf) — análisis de arquitectura y rendimiento de un modelo frontier con context window de 1M tokens',
+            '[EleutherAI. GPT-NeoX-20B: An Open-Source Autoregressive Language Model](https://arxiv.org/abs/2204.06745) — análisis de documentación de entrenamiento de un modelo de código abierto y sus decisiones de arquitectura',
+            '[Fu et al., 2023. "Hungry Hungry Hippos: Towards Language Modeling with State Space Models"](https://arxiv.org/abs/2212.14052) — investigación sobre alternativas de espacio de estados a la atención pura del transformer para contextos largos',
             "[Magic. 100M Token Context Windows](https://magic.dev/blog/100m-token-context-windows) — anuncio del desarrollador sobre el modelo de investigación de 100M de tokens",
             "[Anthropic. Claude Models Overview](https://platform.claude.com/docs/en/models/overview) — límites actuales de contexto y salida de Claude",
+            '[Anthropic. Model deprecations](https://platform.claude.com/docs/en/about-claude/model-deprecations) — parámetros de muestreo que rechazan los modelos Claude actuales',
+            '[OpenAI. Guía de GPT-6 Astra](https://developers.openai.com/api/docs/guides/latest-model/gpt-6-astra) — cuándo quitar temperature y top-p',
+            '[Google. Novedades de Gemini 3.6](https://ai.google.dev/gemini-api/docs/whats-new-gemini-3.6) — parámetros de muestreo obsoletos e ignorados',
+            '[Mistral. Datos de entrenamiento](https://help.mistral.ai/en/articles/347390-does-mistral-ai-communicate-on-the-training-datasets) — qué divulga Mistral sobre sus datos de entrenamiento',
             "[OpenAI. GPT-6.3 Astra](https://developers.openai.com/api/docs/models/gpt-6.3-astra) — límites de contexto y salida de GPT-6.3 Astra",
             "[Google. Gemini 4 Carbon](https://aistudio.google.com/docs/models/gemini-4-carbon) — límites de contexto y salida de Gemini 4 Carbon",
             "[Ollama. Context Length](https://docs.ollama.com/context-length) — contexto por defecto para IA local",
@@ -930,7 +945,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         description: 'خمسة مفاهيم خاطئة شائعة حول كيفية عمل نماذج اللغة الكبيرة وما يمكنها فعله، مع توضيحات للسلوك الفعلي.',
         itemListElement: [
           { '@type': 'ListItem', position: 1, name: 'النموذج يقرأ ويفهم مستندي', description: 'النموذج يعالج تسلسلات رموز ويتنبأ بالاستمرارات — لا توجد قراءة فهم. حدّد صراحةً ما تريد استخلاصه؛ لا تفترض أن النموذج يستنتج هدفك.' },
-          { '@type': 'ListItem', position: 2, name: 'النموذج يتذكر محادثتنا الأخيرة', description: 'كل استدعاء API لا حالة له؛ يجب تضمين التاريخ صراحةً في نافذة السياق. أدرج السياق السابق ذا الصلة في التلقيح النظامي أو تاريخ المحادثة.' },
+          { '@type': 'ListItem', position: 2, name: 'النموذج يتذكر محادثتنا الأخيرة', description: 'النموذج نفسه لا يحتفظ بذاكرة بين الاستدعاءات؛ وإذا لم يحفظ التطبيق أو الواجهة السجل فأرفقه بنفسك. أدرج السياق السابق ذا الصلة في التلقيح النظامي أو تاريخ المحادثة.' },
           { '@type': 'ListItem', position: 3, name: 'النموذج يعرف التاريخ الحالي', description: 'للنموذج تاريخ قطع تدريب ولا يعرف اليوم ما لم يُخبَر. أدرج التاريخ الحالي في التلقيح النظامي لأي مهمة حساسة للوقت.' },
           { '@type': 'ListItem', position: 4, name: 'درجة حرارة أعلى = مخرج أذكى', description: 'درجة الحرارة تتحكم في عشوائية أخذ العيّنات لا في القدرة أو الدقة. استخدم درجة حرارة منخفضة (0.0–0.3) للمهام التحليلية؛ أعلى للتنوع الإبداعي.' },
           { '@type': 'ListItem', position: 5, name: 'يستطيع النموذج عد الأحرف بموثوقية', description: 'حدود الرموز هي وحدات فرعية للكلمات؛ عد الأحرف أو الكلمات بدقة ليست مهارة أصيلة. لا تعتمد على النموذج لعد الكلمات بدقة؛ استخدم المعالجة اللاحقة أو الكود.' },
@@ -987,8 +1002,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
           items: [
             '**تتنبأ نماذج LLM بالرموز لا بالإجابات.** تُولّد تسلسلات نصية محتملة إحصائياً — لا حقائق مُسترجَعة أو استنتاجات منطقية أو معلومات مُتحقَّق منها.',
             '**1 رمز ≈ 0.75 كلمة بالإنجليزية.** مستند من 1,000 كلمة يستخدم ~1,300 رمز. وتختلف النسبة في اللغات الأخرى.',
-            "**[درجة الحرارة](/ar/prompt-engineering/prompt-engineering-glossary#temperature) توازن بين الإبداع والحتمية.** درجة الحرارة 0 قريبة من الحتمية، و1.0 أخذ عيّنات تناسبي، وما فوق 1.5 خطر هلوسة مرتفع. ولم تعد نماذج سحابية كثيرة تقبلها.",
-            '**[نوافذ السياق](/ar/prompt-engineering/prompt-engineering-glossary#context-window) ليست ذاكرة.** GPT-6.3 Astra: 1.05M رمز. Claude Opus 5.5: 1M رمز. Gemini 4 Carbon: 1M رمز. لا شيء يستمر بين الجلسات.',
+            "**[درجة الحرارة](/ar/prompt-engineering/prompt-engineering-glossary#temperature) توازن بين الإبداع والحتمية.** درجة الحرارة 0 قريبة من الحتمية، و1.0 أخذ عيّنات تناسبي، وفوق 1.5 يصبح المخرج أكثر عشوائية بكثير وتزداد احتمالية الأخطاء. ولم تعد نماذج سحابية كثيرة تقبلها.",
+            '**[نوافذ السياق](/ar/prompt-engineering/prompt-engineering-glossary#context-window) ليست ذاكرة.** GPT-6.3 Astra: 1.05M رمز. Claude Opus 5.5: 1M رمز. Gemini 4 Carbon: 1M رمز. النموذج نفسه لا يحتفظ بشيء بين الجلسات.',
             "**الموضع مهم.** تستفيد النماذج عادةً من معلومات بداية السياق الطويل ونهايته أكثر من معلومات وسطه. ضع التعليمات الحاسمة في البداية والنهاية.",
             '**[RLHF](/ar/prompt-engineering/prompt-engineering-glossary#rlhf) يُشكّل السلوك لا القدرة.** الرفض والنبرة والفائدة تأتي من الضبط الدقيق بعد التدريب — لا من البنية الأساسية.',
           ],
@@ -1050,7 +1065,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         contextWindowSection: {
           title: '[نوافذ السياق](/ar/prompt-engineering/prompt-engineering-glossary#context-window): ما يراه النموذج',
           content: [
-            '**[نافذة السياق](/ar/prompt-engineering/prompt-engineering-glossary#context-window) هي الحد الأقصى لعدد الرموز التي يستطيع النموذج معالجتها في استدعاء استدلال واحد — جامعةً التلقيح النظامي وتاريخ المحادثة والمستندات والرسالة الحالية للمستخدم.** لا شيء يستمر بين الجلسات؛ يبدأ النموذج من الصفر في كل مرة.',
+            '**[نافذة السياق](/ar/prompt-engineering/prompt-engineering-glossary#context-window) هي الحد الأقصى لعدد الرموز التي يستطيع النموذج معالجتها في استدعاء استدلال واحد — جامعةً التلقيح النظامي وتاريخ المحادثة والمستندات والرسالة الحالية للمستخدم.** النموذج نفسه لا يحتفظ بشيء بين الاستدعاءات؛ وقد يحفظ التطبيق السجل ويرسله من جديد.',
             'يتباين حجم نافذة السياق تبايناً ملحوظاً بين النماذج ويؤثر مباشرةً على حالات الاستخدام العملية:',
             "أعداد الكلمات لنماذج GPT-6.3 Astra وGemini 4 Carbon وLlama تقديرية بمعدل نحو 0.75 كلمة إنجليزية لكل رمز (رقم Claude صادر عن Anthropic)، وأعداد الصفحات تقريبية. الأرقام أعلاه هي الحدود القصوى للنماذج. وغالباً ما يحمّل الذكاء الاصطناعي المحلي أقل من ذلك: يستخدم Ollama افتراضياً 4k رمز عند أقل من 24 GiB من VRAM، و32k بين 24 و48 GiB، و256k عند 48 GiB فأكثر، لذا ارفع الإعداد قبل إرسال المستندات الطويلة.",
           ],
@@ -1070,8 +1085,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
           items: [
             "**ضع التعليمات الحاسمة أولاً.** يُعالَج التلقيح النظامي قبل أي رسالة من المستخدم. والتعليمات المدفونة في وسط تلقيح طويل يسهل إغفالها بسبب تأثير \"الضياع في المنتصف\". ضع القيود وتعريف الدور في التلقيح النظامي.",
-            '**درجة الحرارة مقياس تدريجي لا مفتاح ثنائي.** إذا كان النموذج يقبلها، استخدم درجة الحرارة 0 لتوليد الكود والمهام الواقعية. استخدم 0.5–0.7 لتوليد المحتوى. فوق 1.0 يزيد التنوع لكن يرفع مخاطر الهلوسة بشكل ملحوظ.',
-            '**عدد الرموز يؤثر على التكلفة والكمون خطياً.** أسعار الواجهة البرمجية لكل رمز (مدخل ومخرج). تلقيح نظامي من 10,000 رمز مع 100 مستخدم يومياً يُكلّف 1,000,000 رمز/يوم من المدخلات فقط — اضغط التعليمات بلا رحمة.',
+            '**درجة الحرارة مقياس تدريجي لا مفتاح ثنائي.** إذا كان النموذج يقبلها، استخدم درجة الحرارة 0 لتوليد الكود والمهام الواقعية. استخدم 0.5–0.7 لتوليد المحتوى. فوق 1.0 يصبح المخرج أكثر تنوعاً وتزداد احتمالية الأخطاء.',
+            '**عدد الرموز يؤثر على التكلفة والكمون خطياً.** أسعار الواجهة البرمجية لكل رمز (مدخل ومخرج). تلقيح نظامي من 10,000 رمز مع 100 مستخدم يرسل كل منهم طلباً واحداً يومياً يُكلّف 1,000,000 رمز/يوم من المدخلات فقط — اضغط التعليمات بلا رحمة.',
             '**النماذج "لا تعرف" أنها مخطئة.** الهلوسة خاصية بنيوية للتنبؤ بالرموز — النموذج يُنتج ما هو محتمل إحصائياً لا ما هو مُتحقَّق منه. دائماً تحقق من ادعاءات الحقائق في المخرجات عالية المخاطر.',
             '**نافذة السياق ≠ جودة الانتباه.** نافذة سياق من 1,000,000 رمز لا تعني انتباه النموذج المتساوي لجميع الرموز. مع المستندات الطويلة جداً فكّر في تقسيمها واسترجاع الأجزاء ذات الصلة فقط (RAG) بدلاً من إرسال كل شيء.',
           ],
@@ -1083,7 +1098,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           columns: ['المفهوم الخاطئ', 'ما يحدث فعلاً', 'الانعكاس على هندسة التلقيح'],
           rows: [
             { 'المفهوم الخاطئ': '"النموذج يقرأ ويفهم مستندي"', 'ما يحدث فعلاً': 'النموذج يعالج تسلسلات رموز ويتنبأ بالاستمرارات — لا توجد قراءة فهم', 'الانعكاس على هندسة التلقيح': 'حدّد صراحةً ما تريد استخلاصه؛ لا تفترض أن النموذج يستنتج هدفك' },
-            { 'المفهوم الخاطئ': '"النموذج يتذكر محادثتنا الأخيرة"', 'ما يحدث فعلاً': 'كل استدعاء API لا حالة له؛ يجب تضمين التاريخ صراحةً في نافذة السياق', 'الانعكاس على هندسة التلقيح': 'أدرج السياق السابق ذا الصلة في التلقيح النظامي أو تاريخ المحادثة' },
+            { 'المفهوم الخاطئ': '"النموذج يتذكر محادثتنا الأخيرة"', 'ما يحدث فعلاً': 'النموذج نفسه لا يحتفظ بذاكرة بين الاستدعاءات؛ وإذا لم يحفظ التطبيق أو الواجهة السجل فأرفقه بنفسك', 'الانعكاس على هندسة التلقيح': 'أدرج السياق السابق ذا الصلة في التلقيح النظامي أو تاريخ المحادثة' },
             { 'المفهوم الخاطئ': '"النموذج يعرف التاريخ الحالي"', 'ما يحدث فعلاً': 'للنموذج تاريخ قطع تدريب ولا يعرف اليوم ما لم يُخبَر', 'الانعكاس على هندسة التلقيح': 'أدرج التاريخ الحالي في التلقيح النظامي لأي مهمة حساسة للوقت' },
             { 'المفهوم الخاطئ': '"درجة حرارة أعلى = مخرج أذكى"', 'ما يحدث فعلاً': 'درجة الحرارة تتحكم في عشوائية أخذ العيّنات لا في القدرة أو الدقة', 'الانعكاس على هندسة التلقيح': 'استخدم درجة حرارة منخفضة (0.0–0.3) للمهام التحليلية؛ أعلى للتنوع الإبداعي' },
             { 'المفهوم الخاطئ': '"يستطيع النموذج عد الأحرف بموثوقية"', 'ما يحدث فعلاً': 'حدود الرموز هي وحدات فرعية للكلمات؛ عد الأحرف أو الكلمات بدقة ليست مهارة أصيلة', 'الانعكاس على هندسة التلقيح': 'لا تعتمد على النموذج لعد الكلمات بدقة؛ استخدم المعالجة اللاحقة أو الكود' },
@@ -1101,7 +1116,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           content: [
             '**تختلف عائلات نماذج LLM في بيانات التدريب والتحليل إلى رموز، وتختلف قواعد استخدامها من سوق إلى آخر.** إن فهم هذه الاختلافات جوهري للفرق التي تنشر نماذج عالمياً.',
             "**تنشر Qwen نماذج مفتوحة الأوزان مثل Qwen4-35B-A3B**، وتذكر بطاقة النموذج سياقاً أصلياً من 1,048,576 رمزاً وتصميماً هجيناً يجمع الانتباه الخطي والمتناثر. تختلف محلّلات الرموز بين عائلات النماذج، فقد يختلف عدد الرموز للنص الصيني أو الياباني أو الكوري نفسه. احسب بمحلّل النموذج الذي تستخدمه فعلاً.",
-            "**تقدّم Mistral AI، ومقرها فرنسا، نموذجَي Mistral Small 4 وMistral Large 4.** تصف وثائقها Large 4 بأنه نموذج mixture-of-experts مفتوح الأوزان بسياق من مليون رمز وأكثر من 160 لغة. وتصرّح Mistral بأنها لا تكشف عن مجموعات بيانات التدريب، لذا تحقق من الامتثال للائحة GDPR وقانون الذكاء الاصطناعي الأوروبي في استخدامك أنت بدل استنتاجه من مقر الشركة.",
+            "**تقدّم Mistral AI، ومقرها فرنسا، نموذجَي Mistral Small 4 وMistral Large 4.** تصف وثائقها Large 4 بأنه نموذج mixture-of-experts مفتوح الأوزان بسياق من مليون رمز وأكثر من 160 لغة. وتصرّح Mistral بأنها لا تكشف عن مجموعات البيانات المحددة المستخدمة في تدريب نماذجها، لذا تحقق من الامتثال للائحة GDPR وقانون الذكاء الاصطناعي الأوروبي في استخدامك أنت بدل استنتاجه من مقر الشركة.",
             "**تنشر DeepSeek نموذج DeepSeek-V4 بأوزان مفتوحة.** تصف بطاقة النموذج V4-Pro بأنه mixture-of-experts بإجمالي 1.6 تريليون معامل منها 49 ملياراً نشطة، وV4-Flash بإجمالي 284 ملياراً منها 13 ملياراً نشطة، مع سياق من مليون رمز وانتباه هجين. ونُشر أيضاً إصدار أحدث هو V4.1-Flash.",
           ],
         },
@@ -1109,7 +1124,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'قراءات ذات صلة',
           items: [
             '[الأساسيات: ما هي هندسة التلقيح؟](/ar/prompt-engineering/what-is-prompt-engineering) — كيفية تطبيق معرفة بنية LLM في التصميم المنهجي للتلقيحات',
-            '[الأساسيات: نوافذ السياق — لماذا تنسى الذكاء الاصطناعي](/ar/prompt-engineering/context-windows-explained-why-ai-forgets) — تحليل معمّق لحدود نافذة السياق واستراتيجيات الاسترداد',
+            '[الأساسيات: نوافذ السياق — لماذا ينسى الذكاء الاصطناعي](/ar/prompt-engineering/context-windows-explained-why-ai-forgets) — تحليل معمّق لحدود نافذة السياق واستراتيجيات الاسترداد',
             '[الأساسيات: الرموز والتكاليف والحدود: اقتصاديات تلقيح الذكاء الاصطناعي](/ar/prompt-engineering/tokens-costs-limits-economics-of-ai-prompting) — أسعار الرموز وحدود المعدل وتحسين التكاليف في GPT-6.3 Astra وClaude وGemini',
             '[الأساسيات: هلوسة الذكاء الاصطناعي — لماذا تخترع نماذج LLM الأشياء](/ar/prompt-engineering/ai-hallucinations-why-ai-makes-things-up) — كيف يُؤدي التنبؤ بالرموز وعدم استرجاع الحقائق إلى أخطاء الثقة',
             '[قيود الذكاء الاصطناعي: ما لا تستطيع نماذج LLM فعله](/ar/prompt-engineering/ai-limitations-what-llms-cant-do) — القيود البنيوية الثمانية المشتركة بين جميع نماذج LLM والحل الهندسي لكل منها',
@@ -1120,8 +1135,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
           numberedItems: [
             '**ابدأ بالرموز: افهم أن نماذج LLM لا ترى حروفاً أو كلمات، بل ترى رموزاً (وحدات فرعية للكلمات)، عادةً 1–2 رمز لكل كلمة إنجليزية.** استخدم أداة تحليل رموز عبر الإنترنت (OpenAI) لعد الرموز في نص نموذجي. لاحظ كيف تتحول "ChatGPT" إلى "Chat" + "GPT"، وكيف يؤثر ذلك على الأسعار ونوافذ السياق.',
             '**تعلّم الطبقات الثلاث الرئيسية لبنية المحوّل: التضمينات والانتباه وإسقاط المخرج.** لا تحتاج إلى تطبيقها، لكن افهم مفاهيمياً: التضمينات تحوّل الرموز إلى متجهات، والانتباه يقارن جميع أزواج الرموز لفهم العلاقات، وإسقاط المخرج يُعيد التعيين إلى المفردات. يُفسّر هذا لماذا تفهم نماذج LLM السياق ولماذا تُهلوس.',
-            '**افهم لماذا تُهلوس نماذج LLM: إنها تتنبأ بـ"الرموز التالية المحتملة" بناءً على أنماط بيانات التدريب لا "الحقائق الصحيحة".** عندما تحتوي بيانات التدريب على معلومات متضاربة أو شحيحة حول موضوع ما، قد يكون أفضل تخمين النموذج خاطئاً في بعض الأحيان. هذه خاصية أصيلة لا ثغرة قابلة للإصلاح.',
-            "**جرّب درجة الحرارة وtop-p لترى كيف تُغيّر المخرج.** ولّد نصاً عند T=0.0 (حتمي) وT=0.7 (متنوع لكن متماسك) وT=1.5 (عشوائي). لاحظ أن T أعلى = تنوع أكبر. افهم أن top-p (أخذ عيّنات النواة) يُصفّي الرموز قليلة الاحتمال مما يُقلّل الهراء. جرّب ذلك على نموذج ذكاء اصطناعي محلي، لأن نماذج سحابية كثيرة ترفض هذه الإعدادات أو تتجاهلها.",
+            '**افهم لماذا تُهلوس نماذج LLM: إنها تتنبأ بـ"الرموز التالية المحتملة" بناءً على أنماط بيانات التدريب لا "الحقائق الصحيحة".** عندما تحتوي بيانات التدريب على معلومات متضاربة أو شحيحة حول موضوع ما، قد يكون أفضل تخمين النموذج خاطئاً في بعض الأحيان. هذه خاصية أصيلة لا ثغرة قابلة للإصلاح. اضبط درجة الحرارة (T) منخفضة للمهام الواقعية وعالية للمهام الإبداعية.',
+            "**جرّب درجة الحرارة وtop-p لترى كيف تُغيّر المخرج.** ولّد نصاً عند T=0.0 (قريب من الحتمية) وT=0.7 (متنوع لكن متماسك) وT=1.5 (عشوائي). لاحظ أن T أعلى = تنوع أكبر. افهم أن top-p (أخذ عيّنات النواة) يُصفّي الرموز قليلة الاحتمال مما يُقلّل الهراء. جرّب ذلك على نموذج ذكاء اصطناعي محلي، لأن نماذج سحابية كثيرة ترفض هذه الإعدادات أو تتجاهلها.",
             '**افهم نوافذ السياق: النموذج "يرى" فقط نافذة ثابتة من الرموز الأخيرة.** نافذة 1.05M رمز لـGPT-6.3 Astra هي ~790,000 كلمة. المعلومات القديمة "تُنسى" لأنها تسقط خارج النافذة. يُفسّر هذا لماذا تتناقض نماذج LLM أحياناً مع معلومات سابقة في محادثة طويلة.',
           ],
         },
@@ -1139,7 +1154,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               q: 'ما الذي تفعله درجة الحرارة في نموذج LLM؟',
-              a: "درجة الحرارة تتحكم في مدى عشوائية أخذ النموذج عيّنات من توزيع احتمالاته. درجة الحرارة 0 دائماً تختار الرمز الأعلى احتمالاً (حتمي). درجة الحرارة 1.0 تأخذ عيّنات تناسبياً من التوزيع. فوق 1.5 تُسطّح التوزيع وتزيد مخاطر الهلوسة. معظم حالات الإنتاج تعمل بشكل أفضل بين 0.1 و0.7. لم تعد نماذج سحابية متقدمة كثيرة، منها Claude Opus 5.5 وGPT-6.3 Astra، تقبل درجة حرارة مخصصة، بينما تقبلها برامج الذكاء الاصطناعي المحلي.",
+              a: "درجة الحرارة تتحكم في مدى عشوائية أخذ النموذج عيّنات من توزيع احتمالاته. درجة الحرارة 0 دائماً تختار الرمز الأعلى احتمالاً (قريب من الحتمية). درجة الحرارة 1.0 تأخذ عيّنات تناسبياً من التوزيع. فوق 1.5 يصبح المخرج أكثر عشوائية بكثير وتزداد احتمالية الأخطاء. والنطاق 0.1–0.7 نقطة بداية شائعة. لم يعد Claude Opus 5.5 يقبل درجة حرارة مخصصة، وتوصي OpenAI بإزالتها في GPT-6 Astra عند تفعيل الاستدلال؛ أما برامج الذكاء الاصطناعي المحلي فتقبلها.",
             },
             {
               q: 'لماذا يهم موضع المعلومات في التلقيح؟',
@@ -1171,7 +1186,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               q: 'ما الفرق بين درجة الحرارة وtop-p؟',
-              a: "درجة الحرارة تُحدّد أو تُسطّح توزيع الاحتمالات بأكمله — درجة الحرارة 0 = حتمي، 1.0 = قياسي، 2.0 = عشوائي جداً. Top-p (أخذ عيّنات النواة) يقصر أخذ العيّنات على أصغر مجموعة من الرموز التي يبلغ احتمالها التراكمي p — top-p 0.9 يعني \"أخذ عيّنات من الرموز التي تُشكّل 90% من كتلة الاحتمال\". لمعظم المهام، اضبط top-p (0.8–0.95) بدلاً من درجة الحرارة؛ درجة الحرارة أفضل تحفّظ للتحكم في الإبداع. لم تعد نماذج سحابية متقدمة كثيرة، منها Claude Opus 5.5 وGPT-6.3 Astra، تقبل درجة حرارة مخصصة، بينما تقبلها برامج الذكاء الاصطناعي المحلي.",
+              a: "درجة الحرارة تُحدّد أو تُسطّح توزيع الاحتمالات بأكمله — درجة الحرارة 0 = قريب من الحتمية، 1.0 = قياسي، 2.0 = عشوائي جداً. Top-p (أخذ عيّنات النواة) يقصر أخذ العيّنات على أصغر مجموعة من الرموز التي يبلغ احتمالها التراكمي p — top-p 0.9 يعني \"أخذ عيّنات من الرموز التي تُشكّل 90% من كتلة الاحتمال\". لمعظم المهام، اضبط top-p (0.8–0.95) بدلاً من درجة الحرارة؛ درجة الحرارة أفضل تحفّظ للتحكم في الإبداع. لم يعد Claude Opus 5.5 يقبل درجة حرارة مخصصة، وتوصي OpenAI بإزالتها في GPT-6 Astra عند تفعيل الاستدلال؛ أما برامج الذكاء الاصطناعي المحلي فتقبلها.",
             },
             { q: "ماذا تعني نافذة سياق من 100 مليون رمز؟", a: "تعني أن النموذج يستطيع قراءة 100 مليون رمز في طلب واحد. وقد أعلنت Magic في أغسطس 2024 عن نموذج بحثي اسمه LTM-2-mini بهذه النافذة، وتقدّرها بنحو 10 ملايين سطر برمجي أو نحو 750 رواية. أما GPT-6.3 Astra وClaude Opus 5.5 وGemini 4 Carbon فتوفر نحو مليون رمز، أي أقل بنحو 100 مرة. حجم النافذة يبيّن مقدار ما يتسع فيها لا مدى موثوقية استفادة النموذج من كل جزء." },
             { q: "كيف تؤثر الرموز في جودة الإجابات وطولها؟", a: "يتقاسم المدخل والإجابة نافذة السياق، ولكل نموذج أيضاً حد لطول المخرج: 128,000 رمز في GPT-6.3 Astra وClaude Opus 5.5. وقد يقطع الحد المنخفض للرموز الإجابة في منتصف الجملة. المدخلات الطويلة تكلّف أكثر وتستجيب أبطأ، وقد تتراجع الدقة مع امتلاء النافذة، لذا أرسل ما يلزم بدل كل شيء." },
@@ -1184,13 +1199,19 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '[Vaswani et al., 2017. "Attention Is All You Need"](https://arxiv.org/abs/1706.03762) — الورقة الأصلية للمحوّل التي تُقدّم آلية الانتباه الذاتي الكامنة في جميع نماذج LLM الحديثة',
             '[Liu et al., 2023. "Lost in the Middle: How Language Models Use Long Contexts"](https://arxiv.org/abs/2307.03172) — دراسة تبيّن أن أداء النموذج يعتمد على موضع المعلومة المطلوبة في السياق الطويل',
             '[Ouyang et al., 2022. "Training language models to follow instructions with human feedback"](https://arxiv.org/abs/2203.02155) — ورقة InstructGPT التي تُقدّم RLHF المطبّق على GPT-3، الأساس لـChatGPT ونماذج LLM المُوافقة الحديثة',
-            '[OpenAI. Tokenizer Documentation](https://platform.openai.com/docs/guides/tokens) — دليل تفاعلي لعد الرموز وكيفية ترميز المُرمِّز للنص لنماذج GPT',
+            '[OpenAI. tiktoken](https://github.com/openai/tiktoken) — مكتبة OpenAI مفتوحة المصدر للتحليل إلى رموز بطريقة BPE',
             '[Grattafiori et al., 2024. "The Llama 3 Herd of Models"](https://arxiv.org/abs/2407.21783) — ورقة Meta حول بنية Llama 3 ومجموعة التدريب المسبق البالغة نحو 15 تريليون رمز وخط ضبط التعليمات',
             '[Anthropic. Constitutional AI: Harmlessness from AI Feedback](https://www.anthropic.com/research/constitutional-ai-harmlessness-from-ai-feedback) — بحث Anthropic حول استخدام "دستور" لتوجيه سلوك النموذج كبديل لـRLHF الخالص',
             '[HuggingFace. Tokenizers Library & Summary](https://huggingface.co/docs/transformers/main/tokenizer_summary) — تحليل تقني معمّق لـBPE وWordPiece وSentencePiece وخوارزميات التحليل إلى رموز الأخرى المستخدمة في نماذج LLM الحديثة',
             '[Google DeepMind. Gemini 1.5 Technical Report](https://storage.googleapis.com/deepmind-media/gemini/gemini_1_5_tech_report.pdf) — تحليل بنية وأداء نموذج حدّي بنافذة سياق 1M رمز',
+            '[EleutherAI. GPT-NeoX-20B: An Open-Source Autoregressive Language Model](https://arxiv.org/abs/2204.06745) — توثيق تدريب نموذج مفتوح المصدر وتحليل خياراته المعمارية',
+            '[Fu et al., 2023. "Hungry Hungry Hippos: Towards Language Modeling with State Space Models"](https://arxiv.org/abs/2212.14052) — بحث في بدائل فضاء الحالة للانتباه الخالص في المحوّل لمعالجة السياقات الطويلة',
             "[Magic. 100M Token Context Windows](https://magic.dev/blog/100m-token-context-windows) — إعلان المطوّر عن النموذج البحثي ذي المئة مليون رمز",
             "[Anthropic. Claude Models Overview](https://platform.claude.com/docs/en/models/overview) — حدود السياق والمخرج الحالية في Claude",
+            '[Anthropic. Model deprecations](https://platform.claude.com/docs/en/about-claude/model-deprecations) — معاملات أخذ العيّنات التي ترفضها نماذج Claude الحالية',
+            '[OpenAI. دليل GPT-6 Astra](https://developers.openai.com/api/docs/guides/latest-model/gpt-6-astra) — متى تُحذف درجة الحرارة وtop-p',
+            '[Google. الجديد في Gemini 3.6](https://ai.google.dev/gemini-api/docs/whats-new-gemini-3.6) — معاملات أخذ العيّنات المهملة والمتجاهلة',
+            '[Mistral. بيانات التدريب](https://help.mistral.ai/en/articles/347390-does-mistral-ai-communicate-on-the-training-datasets) — ما تفصح عنه Mistral بشأن بيانات التدريب',
             "[OpenAI. GPT-6.3 Astra](https://developers.openai.com/api/docs/models/gpt-6.3-astra) — حدود السياق والمخرج في GPT-6.3 Astra",
             "[Google. Gemini 4 Carbon](https://aistudio.google.com/docs/models/gemini-4-carbon) — حدود السياق والمخرج في Gemini 4 Carbon",
             "[Ollama. Context Length](https://docs.ollama.com/context-length) — أطوال السياق الافتراضية للذكاء الاصطناعي المحلي",
@@ -1219,7 +1240,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         description: 'Cinq idées reçues répandues sur le fonctionnement des grands modèles de langage et sur leurs capacités, avec des clarifications sur leur comportement réel.',
         itemListElement: [
           { '@type': 'ListItem', position: 1, name: 'Le modèle lit et comprend mon document', description: 'Le modèle traite des séquences de tokens et prédit des continuations — pas de compréhension de lecture. Indiquez explicitement ce que vous voulez extraire ; ne supposez pas que le modèle infère votre objectif.' },
-          { '@type': 'ListItem', position: 2, name: 'Le modèle se souvient de notre dernière conversation', description: 'Chaque appel API est sans état ; l\'historique doit être explicitement inclus dans la fenêtre de contexte. Incluez le contexte précédent pertinent dans le system prompt ou l\'historique de conversation.' },
+          { '@type': 'ListItem', position: 2, name: 'Le modèle se souvient de notre dernière conversation', description: 'Le modèle lui-même ne retient rien d’un appel à l’autre ; si l’application ou l’API ne conserve pas l’historique, fournissez-le. Incluez le contexte précédent pertinent dans le system prompt ou l\'historique de conversation.' },
           { '@type': 'ListItem', position: 3, name: 'Le modèle connaît la date actuelle', description: 'Le modèle a une date de coupure d\'entraînement et ne sait pas quelle date il est sauf si on le lui dit. Injectez la date actuelle dans le system prompt pour les tâches sensibles à la date.' },
           { '@type': 'ListItem', position: 4, name: 'Température plus élevée = sortie plus intelligente', description: 'La température contrôle l\'aléatoire de l\'échantillonnage, pas la capacité ou la précision. Utilisez une température basse (0,0–0,3) pour les tâches analytiques ; plus élevée pour les variations créatives.' },
           { '@type': 'ListItem', position: 5, name: 'Le modèle peut compter les caractères de façon fiable', description: 'Les frontières des tokens sont des unités de sous-mots ; compter précisément les caractères ou les mots n\'est pas une compétence native. Ne vous fiez pas au modèle pour compter les mots précisément ; utilisez un post-traitement ou du code.' },
@@ -1274,8 +1295,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
           items: [
             '**Les LLMs prédisent des tokens, pas des réponses.** Ils génèrent des séquences de texte statistiquement probables — pas des faits récupérés, des déductions logiques ou des informations vérifiées.',
             '**1 token ≈ 0,75 mot en anglais.** Un document de 1 000 mots utilise ~1 300 tokens. Le ratio diffère dans les autres langues.',
-            "**La [température](/fr/prompt-engineering/prompt-engineering-glossary#temperature) arbitre entre créativité et déterminisme.** Température 0 = quasi déterministe. Température 1,0 = échantillonnage proportionnel. Au-delà de 1,5 = risque élevé d’hallucination. Beaucoup de modèles cloud ne l’acceptent plus.",
-            '**Les [fenêtres de contexte](/fr/prompt-engineering/prompt-engineering-glossary#context-window) ne sont pas de la mémoire.** GPT-6.3 Astra : 1,05M tokens. Claude Opus 5.5 : 1M tokens. Gemini 4 Carbon : 1 M de tokens. Rien ne persiste entre les sessions.',
+            "**La [température](/fr/prompt-engineering/prompt-engineering-glossary#temperature) arbitre entre créativité et déterminisme.** Température 0 = quasi déterministe. Température 1,0 = échantillonnage proportionnel. Au-delà de 1,5, la sortie devient bien plus aléatoire et les erreurs plus probables. Beaucoup de modèles cloud ne l’acceptent plus.",
+            '**Les [fenêtres de contexte](/fr/prompt-engineering/prompt-engineering-glossary#context-window) ne sont pas de la mémoire.** GPT-6.3 Astra : 1,05M tokens. Claude Opus 5.5 : 1M tokens. Gemini 4 Carbon : 1 M de tokens. Le modèle lui-même ne retient rien d’une session à l’autre.',
             "**La position compte.** Les modèles exploitent généralement mieux le début et la fin d’un long contexte que le milieu. Placez les consignes critiques au début et à la fin.",
             '**Le [RLHF](/fr/prompt-engineering/prompt-engineering-glossary#rlhf) façonne le comportement, pas les capacités.** Les refus, le ton et la serviabilité proviennent du fine-tuning post-entraînement — pas de l\'architecture de base.',
           ],
@@ -1337,7 +1358,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         contextWindowSection: {
           title: '[Fenêtres de contexte](/fr/prompt-engineering/prompt-engineering-glossary#context-window) : ce que le modèle peut voir',
           content: [
-            '**La [fenêtre de contexte](/fr/prompt-engineering/prompt-engineering-glossary#context-window) est le nombre maximum de tokens que le modèle peut traiter en un seul appel d\'inférence — combinant le system prompt, l\'historique de conversation, les documents et le message utilisateur actuel.** Rien ne persiste entre les sessions ; le modèle repart à zéro à chaque fois.',
+            '**La [fenêtre de contexte](/fr/prompt-engineering/prompt-engineering-glossary#context-window) est le nombre maximum de tokens que le modèle peut traiter en un seul appel d\'inférence — combinant le system prompt, l\'historique de conversation, les documents et le message utilisateur actuel.** Le modèle lui-même ne retient rien d’un appel à l’autre ; une application peut conserver l’historique et le renvoyer.',
             'La taille de la fenêtre de contexte varie considérablement selon les modèles et affecte directement quels cas d\'usage sont pratiques :',
             "Les nombres de mots pour GPT-6.3 Astra, Gemini 4 Carbon et Llama sont des estimations à environ 0,75 mot anglais par token (le chiffre de Claude vient d’Anthropic) et les nombres de pages sont indicatifs. Les valeurs ci-dessus sont des maximums. En IA locale, on charge souvent moins : Ollama utilise par défaut 4k tokens sous 24 Gio de VRAM, 32k entre 24 et 48 Gio et 256k à partir de 48 Gio. Augmentez ce réglage avant d’envoyer de longs documents.",
           ],
@@ -1357,8 +1378,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
           items: [
             "**Placez les consignes critiques en premier.** Le system prompt est traité avant tout message utilisateur. Une consigne enfouie au milieu d’un long prompt risque davantage d’être ignorée à cause de l’effet « lost in the middle ». Mettez contraintes et définition du rôle dans le system prompt.",
-            '**La température est un réglage graduel, pas un interrupteur.** Si le modèle l’accepte : température 0 pour la génération de code et les tâches factuelles. 0,5–0,7 pour la génération de contenu. Au-dessus de 1,0, la diversité augmente mais le risque d\'hallucination aussi.',
-            '**Le nombre de tokens affecte le coût et la latence de façon linéaire.** La tarification API est par token (entrée et sortie). Un system prompt de 10 000 tokens avec 100 utilisateurs quotidiens coûte 1 000 000 tokens/jour en entrée seule — compressez les instructions sans compromis.',
+            '**La température est un réglage graduel, pas un interrupteur.** Si le modèle l’accepte : température 0 pour la génération de code et les tâches factuelles. 0,5–0,7 pour la génération de contenu. Au-dessus de 1,0, la sortie est plus variée et les erreurs plus probables.',
+            '**Le nombre de tokens affecte le coût et la latence de façon linéaire.** La tarification API est par token (entrée et sortie). Un system prompt de 10 000 tokens avec 100 utilisateurs envoyant chacun une requête par jour coûte 1 000 000 tokens/jour en entrée seule — compressez les instructions sans compromis.',
             '**Les modèles ne « savent » pas qu\'ils ont tort.** L\'hallucination est une propriété structurelle de la prédiction de tokens — le modèle produit ce qui est statistiquement probable, pas ce qui est vérifié. Validez toujours les affirmations factuelles pour les cas d\'usage à enjeux élevés.',
             '**Fenêtre de contexte ≠ qualité d\'attention.** Une fenêtre de contexte de 1 000 000 tokens ne signifie pas que le modèle accorde une attention égale aux 1 000 000 tokens. Pour les documents très longs, envisagez de les découper et de ne récupérer que les passages utiles (RAG) au lieu de tout envoyer.',
           ],
@@ -1371,7 +1392,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           columns: ['Idée reçue', 'Ce qui se passe réellement', 'Implication pour l\'ingénierie de prompt'],
           rows: [
             { 'Idée reçue': '"Le modèle lit et comprend mon document"', 'Ce qui se passe réellement': 'Le modèle traite des séquences de tokens et prédit des continuations — pas de compréhension de lecture', 'Implication pour l\'ingénierie de prompt': 'Indiquez explicitement ce que vous voulez extraire ; ne supposez pas que le modèle infère votre objectif' },
-            { 'Idée reçue': '"Le modèle se souvient de notre dernière conversation"', 'Ce qui se passe réellement': 'Chaque appel API est sans état ; l\'historique doit être explicitement inclus dans la fenêtre de contexte', 'Implication pour l\'ingénierie de prompt': 'Incluez le contexte précédent pertinent dans le system prompt ou l\'historique de conversation' },
+            { 'Idée reçue': '"Le modèle se souvient de notre dernière conversation"', 'Ce qui se passe réellement': 'Le modèle lui-même ne retient rien d’un appel à l’autre ; si l’application ou l’API ne conserve pas l’historique, fournissez-le', 'Implication pour l\'ingénierie de prompt': 'Incluez le contexte précédent pertinent dans le system prompt ou l\'historique de conversation' },
             { 'Idée reçue': '"Le modèle connaît la date actuelle"', 'Ce qui se passe réellement': 'Le modèle a une date de coupure d\'entraînement et ne sait pas quelle date il est sauf si on le lui dit', 'Implication pour l\'ingénierie de prompt': 'Injectez la date actuelle dans le system prompt pour les tâches sensibles à la date' },
             { 'Idée reçue': '"Température plus élevée = sortie plus intelligente"', 'Ce qui se passe réellement': 'La température contrôle l\'aléatoire de l\'échantillonnage, pas la capacité ou la précision', 'Implication pour l\'ingénierie de prompt': 'Utilisez une température basse (0,0–0,3) pour les tâches analytiques ; plus élevée pour les variations créatives' },
             { 'Idée reçue': '"Le modèle peut compter les caractères de façon fiable"', 'Ce qui se passe réellement': 'Les frontières des tokens sont des unités de sous-mots ; compter précisément les caractères ou les mots n\'est pas une compétence native', 'Implication pour l\'ingénierie de prompt': 'Ne vous fiez pas au modèle pour compter les mots précisément ; utilisez un post-traitement ou du code' },
@@ -1389,7 +1410,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           content: [
             '**Les familles de LLM diffèrent par leurs données d\'entraînement et leur tokenisation, et les règles qui encadrent leur usage varient selon le marché.** Comprendre ces différences est crucial pour les équipes déployant des modèles à l\'échelle mondiale.',
             "**Qwen publie des modèles à poids ouverts comme Qwen4-35B-A3B**, dont la fiche indique un contexte natif de 1 048 576 tokens et une attention hybride linéaire et clairsemée. Les tokenizers diffèrent d’une famille à l’autre : un même texte chinois, japonais ou coréen peut donner des décomptes différents. Comptez avec le tokenizer du modèle que vous utilisez réellement.",
-            "**Mistral AI, établie en France, propose Mistral Small 4 et Mistral Large 4.** Sa documentation décrit Large 4 comme un modèle mixture-of-experts à poids ouverts, avec 1 million de tokens de contexte et plus de 160 langues. Mistral indique ne pas divulguer ses jeux de données d’entraînement : vérifiez la conformité au RGPD et au règlement européen sur l’IA pour votre propre déploiement au lieu de la déduire du siège du fournisseur.",
+            "**Mistral AI, établie en France, propose Mistral Small 4 et Mistral Large 4.** Sa documentation décrit Large 4 comme un modèle mixture-of-experts à poids ouverts, avec 1 million de tokens de contexte et plus de 160 langues. Mistral indique ne pas divulguer les jeux de données précis utilisés pour entraîner ses modèles : vérifiez la conformité au RGPD et au règlement européen sur l’IA pour votre propre déploiement au lieu de la déduire du siège du fournisseur.",
             "**DeepSeek publie DeepSeek-V4 en poids ouverts.** Sa fiche décrit V4-Pro comme un modèle mixture-of-experts de 1 600 milliards de paramètres au total dont 49 milliards activés, V4-Flash avec 284 milliards au total et 13 milliards activés, 1 million de tokens de contexte et une attention hybride. Un V4.1-Flash plus récent est aussi publié.",
           ],
         },
@@ -1400,6 +1421,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '[Fondamentaux : Fenêtres de contexte expliquées — Pourquoi l\'IA oublie](/fr/prompt-engineering/context-windows-explained-why-ai-forgets) — exploration approfondie des limites des fenêtres de contexte et des stratégies de récupération',
             '[Fondamentaux : Tokens, coûts et limites : l\'économie du prompting IA](/fr/prompt-engineering/tokens-costs-limits-economics-of-ai-prompting) — tarification des tokens, limites de débit et optimisation des coûts pour GPT-6.3 Astra, Claude et Gemini',
             '[Fondamentaux : Hallucinations IA expliquées — Pourquoi les LLMs inventent](/fr/prompt-engineering/ai-hallucinations-why-ai-makes-things-up) — comment la prédiction de tokens et l\'absence de récupération de faits conduisent à des erreurs de confiance',
+            '[Limites de l’IA : ce que les LLMs ne peuvent pas faire](/fr/prompt-engineering/ai-limitations-what-llms-cant-do) — les huit contraintes structurelles communes à tous les LLMs et la parade technique pour chacune',
           ],
         },
         howToStart: {
@@ -1408,7 +1430,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**Commencez par les tokens : comprenez que les LLMs ne voient pas de lettres ni de mots, mais des tokens (unités de sous-mots), généralement 1 à 2 tokens par mot en anglais.** Utilisez un tokenizer en ligne (par exemple celui d\'OpenAI) pour compter les tokens dans un texte d\'exemple. Observez comment « ChatGPT » devient « Chat » + « GPT », et comment cela affecte la tarification et les fenêtres de contexte.',
             '**Apprenez les trois couches principales de l\'architecture transformer : embeddings, attention et projection de sortie.** Vous n\'avez pas besoin de l\'implémenter, mais comprenez conceptuellement : les embeddings convertissent les tokens en vecteurs, l\'attention compare toutes les paires de tokens pour comprendre les relations, la projection de sortie remappe vers le vocabulaire. Cela explique pourquoi les LLMs comprennent le contexte et pourquoi ils hallucinent.',
             '**Comprenez pourquoi les LLMs hallucinent : ils prédisent les « tokens suivants probables » à partir des motifs des données d\'entraînement, pas des « faits corrects ».** Lorsque les données d\'entraînement sont contradictoires ou rares sur un sujet, la meilleure estimation du modèle est parfois erronée. C\'est une propriété fondamentale, pas un bug corrigible. Réglez la température (T) basse pour les tâches factuelles, haute pour les tâches créatives.',
-            "**Expérimentez avec la température et le top-p pour voir comment ils modifient la sortie.** Générez du texte à T=0.0 (déterministe), T=0.7 (varié mais cohérent) et T=1.5 (aléatoire). Un T plus élevé signifie plus de variation. Le top-p (nucleus sampling) filtre les tokens peu probables, réduisant les incohérences. Faites-le avec un modèle d’IA locale, car beaucoup de modèles cloud refusent ou ignorent ces réglages.",
+            "**Expérimentez avec la température et le top-p pour voir comment ils modifient la sortie.** Générez du texte à T=0.0 (quasi déterministe), T=0.7 (varié mais cohérent) et T=1.5 (aléatoire). Un T plus élevé signifie plus de variation. Le top-p (nucleus sampling) filtre les tokens peu probables, réduisant les incohérences. Faites-le avec un modèle d’IA locale, car beaucoup de modèles cloud refusent ou ignorent ces réglages.",
             '**Comprenez les fenêtres de contexte : le modèle ne « voit » qu\'une fenêtre fixe des tokens les plus récents.** La fenêtre de 1,05M tokens de GPT-6.3 Astra équivaut à environ 790 000 mots. Les informations anciennes sont « oubliées » car elles tombent hors de la fenêtre. Cela explique pourquoi les LLMs contredisent parfois des informations antérieures dans une longue conversation.',
           ],
         },
@@ -1426,7 +1448,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               q: 'Que fait la température dans un LLM ?',
-              a: "La température contrôle avec quelle aléatoire le modèle échantillonne dans sa distribution de probabilités. Température 0 sélectionne toujours le token de probabilité maximale (déterministe). Température 1,0 échantillonne proportionnellement à la distribution. Au-dessus de 1,5, la distribution s'aplatit et le risque d'hallucination augmente. La plupart des cas d'usage en production fonctionnent mieux entre 0,1 et 0,7. Beaucoup de modèles cloud de pointe, dont Claude Opus 5.5 et GPT-6.3 Astra, n’acceptent plus de température personnalisée ; les moteurs d’IA locale, si.",
+              a: "La température contrôle à quel point le modèle échantillonne au hasard dans sa distribution de probabilités. Température 0 sélectionne toujours le token de probabilité maximale (quasi déterministe). Température 1,0 échantillonne proportionnellement à la distribution. Au-delà de 1,5, la sortie devient bien plus aléatoire et les erreurs plus probables. La plage 0,1–0,7 est un point de départ courant. Claude Opus 5.5 n’accepte plus de température personnalisée, et OpenAI demande de la retirer pour GPT-6 Astra quand le raisonnement est activé ; les moteurs d’IA locale l’acceptent.",
             },
             {
               q: 'Pourquoi la position des informations dans un prompt est-elle importante ?',
@@ -1458,7 +1480,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               q: 'Quelle est la différence entre la température et le top-p ?',
-              a: "La température affûte ou aplatit l'ensemble de la distribution de probabilités — température 0 = déterministe, température 1,0 = standard, température 2,0 = très aléatoire. Le top-p (nucleus sampling) ne tire que parmi les tokens les plus probables, jusqu’à ce que leurs probabilités additionnées atteignent p. Pour la plupart des tâches, ajustez le top-p (0,8–0,95) plutôt que la température ; la température est mieux réservée au contrôle de la créativité. Beaucoup de modèles cloud de pointe, dont Claude Opus 5.5 et GPT-6.3 Astra, n’acceptent plus de température personnalisée ; les moteurs d’IA locale, si.",
+              a: "La température affûte ou aplatit l'ensemble de la distribution de probabilités — température 0 = quasi déterministe, température 1,0 = standard, température 2,0 = très aléatoire. Le top-p (nucleus sampling) ne tire que parmi les tokens les plus probables, jusqu’à ce que leurs probabilités additionnées atteignent p. Pour la plupart des tâches, ajustez le top-p (0,8–0,95) plutôt que la température ; la température est mieux réservée au contrôle de la créativité. Claude Opus 5.5 n’accepte plus de température personnalisée, et OpenAI demande de la retirer pour GPT-6 Astra quand le raisonnement est activé ; les moteurs d’IA locale l’acceptent.",
             },
             { q: "Que signifie une fenêtre de contexte de 100 millions de tokens ?", a: "Qu’un modèle pourrait lire 100 millions de tokens en une seule requête. Magic, qui a annoncé en août 2024 un modèle de recherche nommé LTM-2-mini doté d’une telle fenêtre, l’évalue à environ 10 millions de lignes de code ou 750 romans. GPT-6.3 Astra, Claude Opus 5.5 et Gemini 4 Carbon offrent environ 1 million de tokens, soit 100 fois moins. La taille indique ce qui tient dans la fenêtre, pas la fiabilité avec laquelle le modèle en exploite chaque partie." },
             { q: "Comment les tokens influencent-ils la qualité et la longueur des réponses des LLM ?", a: "L’entrée et la réponse partagent la fenêtre de contexte, et chaque modèle plafonne aussi la sortie : 128 000 tokens pour GPT-6.3 Astra et Claude Opus 5.5. Une limite de tokens trop basse peut couper une réponse en pleine phrase. Les entrées longues coûtent plus cher et répondent plus lentement, et la précision peut baisser à mesure que la fenêtre se remplit : envoyez l’utile plutôt que tout." },
@@ -1471,7 +1493,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '[Vaswani et al., 2017. « Attention Is All You Need »](https://arxiv.org/abs/1706.03762) — le paper original sur le transformer introduisant le mécanisme de self-attention qui sous-tend tous les LLMs modernes',
             '[Liu et al., 2023. « Lost in the Middle: How Language Models Use Long Contexts »](https://arxiv.org/abs/2307.03172) — étude montrant que les performances dépendent de la place de l’information utile dans un long contexte',
             '[Ouyang et al., 2022. « Training language models to follow instructions with human feedback »](https://arxiv.org/abs/2203.02155) — le paper InstructGPT introduisant le RLHF appliqué à GPT-3, base de ChatGPT et des LLMs alignés modernes',
-            '[OpenAI. Documentation du tokeniseur](https://platform.openai.com/docs/guides/tokens) — guide interactif sur le comptage des tokens et la façon dont le tokeniseur encode le texte pour les modèles GPT',
+            '[OpenAI. tiktoken](https://github.com/openai/tiktoken) — la bibliothèque de tokenisation BPE open source d’OpenAI',
             '[Grattafiori et al., 2024. « The Llama 3 Herd of Models »](https://arxiv.org/abs/2407.21783) — paper de Meta sur l\'architecture Llama 3, le corpus de pré-entraînement d\'environ 15 billions de tokens et le pipeline d\'instruction-tuning',
             '[Anthropic. Constitutional AI: Harmlessness from AI Feedback](https://www.anthropic.com/research/constitutional-ai-harmlessness-from-ai-feedback) — recherche d\'Anthropic sur l\'utilisation d\'une « constitution » pour guider le comportement du modèle comme alternative au RLHF pur',
             '[HuggingFace. Tokenizers Library & Summary](https://huggingface.co/docs/transformers/main/tokenizer_summary) — plongée technique dans BPE, WordPiece, SentencePiece et autres algorithmes de tokenisation des LLMs modernes',
@@ -1480,6 +1502,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '[Fu et al., 2023. "Hungry Hungry Hippos: Towards Language Modeling with State Space Models"](https://arxiv.org/abs/2212.14052) — recherche sur les alternatives à l\'attention transformer pure pour le traitement efficace des longs contextes',
             "[Magic. 100M Token Context Windows](https://magic.dev/blog/100m-token-context-windows) — annonce du développeur sur le modèle de recherche à 100M de tokens",
             "[Anthropic. Claude Models Overview](https://platform.claude.com/docs/en/models/overview) — limites actuelles de contexte et de sortie de Claude",
+            '[Anthropic. Model deprecations](https://platform.claude.com/docs/en/about-claude/model-deprecations) — paramètres d’échantillonnage refusés par les modèles Claude actuels',
+            '[OpenAI. Guide GPT-6 Astra](https://developers.openai.com/api/docs/guides/latest-model/gpt-6-astra) — quand retirer température et top-p',
+            '[Google. Nouveautés de Gemini 3.6](https://ai.google.dev/gemini-api/docs/whats-new-gemini-3.6) — paramètres d’échantillonnage obsolètes et ignorés',
+            '[Mistral. Données d’entraînement](https://help.mistral.ai/en/articles/347390-does-mistral-ai-communicate-on-the-training-datasets) — ce que Mistral divulgue sur ses données d’entraînement',
             "[OpenAI. GPT-6.3 Astra](https://developers.openai.com/api/docs/models/gpt-6.3-astra) — limites de contexte et de sortie de GPT-6.3 Astra",
             "[Google. Gemini 4 Carbon](https://aistudio.google.com/docs/models/gemini-4-carbon) — limites de contexte et de sortie de Gemini 4 Carbon",
             "[Ollama. Context Length](https://docs.ollama.com/context-length) — longueurs de contexte par défaut en IA locale",
@@ -1508,7 +1534,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         description: '大規模言語モデルの仕組みとその能力についてよくある5つの誤解と、実際の挙動についての説明。',
         itemListElement: [
           { '@type': 'ListItem', position: 1, name: 'モデルが私のドキュメントを読んで理解します', description: 'モデルはトークンシーケンスを処理し、継続を予測します — 読解は行われません。何を抽出するかを明示的に述べてください；モデルが目的を推測することを想定しないでください。' },
-          { '@type': 'ListItem', position: 2, name: 'モデルは私たちの最後の会話を覚えています', description: 'すべてのAPI呼び出しはステートレスです；履歴はコンテキストウィンドウに明示的に含める必要があります。システムプロンプトまたは会話履歴に関連する以前のコンテキストを含めてください。' },
+          { '@type': 'ListItem', position: 2, name: 'モデルは私たちの最後の会話を覚えています', description: 'モデル自体は呼び出し間で何も記憶しません。アプリやAPIが履歴を保存しない場合は、自分で含めてください。システムプロンプトまたは会話履歴に関連する以前のコンテキストを含めてください。' },
           { '@type': 'ListItem', position: 3, name: 'モデルは今日の日付を知っています', description: 'モデルにはトレーニングカットオフがあり、伝えられない限り今日の日付を知りません。日付に敏感なタスクのシステムプロンプトに現在の日付を挿入してください。' },
           { '@type': 'ListItem', position: 4, name: 'より高い温度＝より賢い出力', description: '温度はサンプリングのランダム性を制御するものであり、能力や精度ではありません。分析タスクには低い温度（0.0～0.3）を、創造的なバリエーションにはより高い温度を使用してください。' },
           { '@type': 'ListItem', position: 5, name: 'モデルは確実に文字数を数えられる', description: 'トークン境界はサブワード単位です；正確な文字または単語数の計算はネイティブの能力ではありません。正確な単語数のカウントをモデルに依存せず、後処理またはコードを使用してください。' },
@@ -1562,12 +1588,12 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: '重要なポイント',
           isTldr: true,
           items: [
-            '**LLMはトークンを予測し、回答を予測しません。** これらは統計的に可能性の高いテキストシーケンスを生成します — 取得された事実、論理的推論、または検証された情報ではありません。',
+            '**LLMが予測するのは回答ではなくトークンです。** 統計的にもっともらしい文章を生成するのであって、取得した事実、論理的な推論、検証済みの情報ではありません。',
             '**1トークン≈0.75英語単語。** 1,000語のドキュメントは〜1,300トークンを使用します。他の言語では比率が異なります。',
-            "**[温度](/ja/prompt-engineering/prompt-engineering-glossary#temperature)は創造性と決定性のバランスを決めます。** 温度0はほぼ決定的、温度1.0は確率に比例したサンプリング、1.5超は幻覚のリスクが高くなります。多くのクラウドモデルは温度指定を受け付けなくなっています。",
-            '**[コンテキストウィンドウ](/ja/prompt-engineering/prompt-engineering-glossary#context-window)はメモリではありません。** GPT-6.3 Astra：105万トークン。Claude Opus 5.5：100万トークン。Gemini 4 Carbon：100万トークン。セッション間で何も保持されません。',
+            "**[温度](/ja/prompt-engineering/prompt-engineering-glossary#temperature)は創造性と決定性のバランスを決めます。** 温度0はほぼ決定的、温度1.0は確率に比例したサンプリング、1.5を超えると出力のランダム性が大きく高まり、誤りが起きやすくなります。多くのクラウドモデルは温度指定を受け付けなくなっています。",
+            '**[コンテキストウィンドウ](/ja/prompt-engineering/prompt-engineering-glossary#context-window)はメモリではありません。** GPT-6.3 Astra：105万トークン。Claude Opus 5.5：100万トークン。Gemini 4 Carbon：100万トークン。モデル自体はセッション間で何も保持しません。',
             "**位置が重要です。** モデルは一般に、長いコンテキストの中央よりも先頭と末尾の情報をうまく使います。重要な指示は最初と最後に置いてください。",
-            '**[RLHF](/ja/prompt-engineering/prompt-engineering-glossary#rlhf)は動作を形作る、機能ではない。** 拒否、トーン、有用性はポストトレーニングの微調整から生じます — ベースアーキテクチャではなく。',
+            '**[RLHF](/ja/prompt-engineering/prompt-engineering-glossary#rlhf)が形作るのは能力ではなく振る舞いです。** 拒否、トーン、有用性は、ベースのアーキテクチャではなく学習後のファインチューニングから生まれます。',
           ],
         },
 
@@ -1601,7 +1627,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           content: [
             '**LLMトレーニングは2つの明確に分離された段階で行われます。事前トレーニング（生のテキストから言語パターンを学習する）およびポストトレーニングアライメント（人的フィードバックを通じて動作を調整する）。** これらの段階は異なる機能を作成し、異なるラボからのモデルが同様のベンチマーク結果でも異なる反応をする理由を説明します。',
             '事前トレーニング中、モデルは大量のコーパスを処理します — MetaはLlama 3ファミリーについて約15兆トークンという数値を公表しています。OpenAI、Anthropic、Google DeepMindはクローズドなフロンティアモデルのコーパス規模を公開していないため、GPT-6.3 Astra、Claude Opus 5.5、Gemini 4 Carbonについて挙げられる数値は公表値ではなく推定値です。目標は単純です。次のトークンを予測することです。明示的な知識は保存されません；すべての情報がモデルウェイトの統計的パターンとしてエンコードされます。',
-            'ポストトレーニングアライメント — 通常、強化学習から人的フィードバック（RLHF）またはその変種（RLAIF、DPO） — がモデルを有用なアシスタントに形作ります。人間の評価者は、有用性、無害性、誠実さの出力を評価します。報酬モデルはこれらの評価で訓練され、ベースLLMはその後、報酬を最大化するために微調整されます。RLHFは拒否動作、トーン、セキュリティメカニズムを決定します — ベースアーキテクチャではなく。',
+            'ポストトレーニングアライメント — 通常、人間のフィードバックによる強化学習（RLHF）またはその変種（RLAIF、DPO） — がモデルを有用なアシスタントに形作ります。人間の評価者は、有用性、無害性、誠実さの出力を評価します。報酬モデルはこれらの評価で訓練され、ベースLLMはその後、報酬を最大化するために微調整されます。RLHFは拒否動作、トーン、セキュリティメカニズムを決定します — ベースアーキテクチャではなく。',
           ],
           items: [
             "**事前学習：** ウェブ規模のデータで次のトークンを教師なしで予測します。言語のパターン、世界知識、推論の近道がモデルの重みに蓄えられます。オープンウェイトモデルは約10億から1兆超のパラメータまであります。Mixture-of-Expertsモデルはトークンごとに稼働する数よりはるかに大きい総数を掲げるため、コストとハードウェアは稼働パラメータで比較してください。",
@@ -1622,7 +1648,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           columns: ['パラメータ', '範囲', '効果', '推奨される用途'],
           rows: [
             { 'パラメータ': '温度', '範囲': '0.0 – 2.0', '効果': '確率分布を鋭くする（低）または平坦化する（高）', '推奨される用途': 'コード/事実については0；テキストについては0.7；創造的なタスクについては1.0' },
-            { 'パラメータ': 'トップp（核）', '範囲': '0.0 – 1.0', '効果': 'サンプリングを、累積確率がpに達するトークンに制限', '推奨される用途': 'ほとんどのタスク0.9–0.95；非常に制限された出力については0.5' },
+            { 'パラメータ': 'トップp（核）', '範囲': '0.0 – 1.0', '効果': 'サンプリングを、累積確率がpに達するトークンに制限', '推奨される用途': 'ほとんどのタスクは0.9–0.95；非常に制限された出力については0.5' },
             { 'パラメータ': 'トップk', '範囲': '1 –ボキャブラリーサイズ', '効果': 'サンプリングを最も可能性の高い次のkトークンに制限', '推奨される用途': 'めったに使用されない；トップpは一般的に好まれます' },
             { 'パラメータ': '最大トークン', '範囲': '1 –コンテキスト制限', '効果': '出力長のハードストップ', '推奨される用途': '切断を避けるために、予想出力長の2×に設定' },
             { 'パラメータ': '頻度ペナルティ', '範囲': '-2.0 – 2.0', '効果': 'すでに生成されたトークンの繰り返しを低減', '推奨される用途': '長いドキュメント0.1–0.3；コード0' },
@@ -1632,7 +1658,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         contextWindowSection: {
           title: '[コンテキストウィンドウ](/ja/prompt-engineering/prompt-engineering-glossary#context-window)：モデルが見ることができるもの',
           content: [
-            '**[コンテキストウィンドウ](/ja/prompt-engineering/prompt-engineering-glossary#context-window)は、単一の推論呼び出しでモデルが処理できる最大トークン数です — システムプロンプト、会話履歴、ドキュメント、現在のユーザーメッセージを組み合わせたもの。** セッション間で何も保持されません；モデルは毎回最初からリセットされます。',
+            '**[コンテキストウィンドウ](/ja/prompt-engineering/prompt-engineering-glossary#context-window)は、単一の推論呼び出しでモデルが処理できる最大トークン数です — システムプロンプト、会話履歴、ドキュメント、現在のユーザーメッセージを組み合わせたもの。** モデル自体は呼び出し間で何も保持しません。アプリが履歴を保存して再送する場合があります。',
             'コンテキストウィンドウのサイズはモデルによって大きく異なり、どのユースケースが実践的であるかに直接影響します。',
             "GPT-6.3 Astra、Gemini 4 Carbon、Llamaの単語数は1トークン約0.75英単語で見積もった値で（Claudeの値はAnthropicによる）、ページ数は目安です。上の数値はモデルの上限です。ローカルAIではより小さく読み込まれることが多く、Ollamaの既定値はVRAMが24 GiB未満で4k、24〜48 GiBで32k、48 GiB以上で256kトークンです。長い文書を送る前に設定を引き上げてください。",
           ],
@@ -1653,9 +1679,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
           items: [
             "**重要な指示を最初に置いてください。** システムプロンプトはユーザーのメッセージより前に処理されます。長いプロンプトの中央に埋もれた指示は、「Lost in the Middle」効果で見落とされやすくなります。制約や役割の定義はシステムプロンプトに書きましょう。",
-            '**温度はオンオフスイッチではありません。** モデルが指定を受け付ける場合、コード生成と事実関連タスクには0。コンテンツ生成については0.5〜0.7。1.0を超えると、多様性が増加しますが、幻覚リスクは大幅に増加します。',
-            '**トークン数はコストと遅延に線形に影響します。** APIの価格設定はトークンごとに行われます（入力と出力）。毎日100人が使う10,000トークンのシステムプロンプトは、入力だけで100万トークン/日かかります — 指示を容赦なく圧縮します。',
-            '**モデルは彼らが間違っていることを「知らない」。** 幻覚はトークン予測の構造的特性です — モデルは統計的に可能性の高いもの、検証されたもの、ではなく、出力します。重要なアプリケーションでは、常に事実的な主張を検証します。',
+            '**温度はオンオフスイッチではありません。** モデルが指定を受け付ける場合、コード生成と事実関連タスクには0。コンテンツ生成については0.5〜0.7。1.0を超えると出力の多様性が増し、誤りも起きやすくなります。',
+            '**トークン数はコストと遅延に線形に影響します。** APIの価格設定はトークンごとに行われます（入力と出力）。100人がそれぞれ1日1回リクエストする場合、10,000トークンのシステムプロンプトは、入力だけで100万トークン/日かかります — 指示を容赦なく圧縮します。',
+            '**モデルは彼らが間違っていることを「知らない」。** 幻覚はトークン予測の構造的特性です — モデルは検証された内容ではなく、統計的にもっともらしい内容を出力します。重要なアプリケーションでは、常に事実的な主張を検証します。',
             '**コンテキストウィンドウ≠注意品質。** 1,000,000トークンのコンテキストウィンドウは、モデルが同じように1,000,000トークンすべてに注意を払っていることを意味しません。非常に長いドキュメントでは、すべてを送るのではなく、分割して関連部分だけを取得する方法（RAG）を検討してください。',
           ],
         },
@@ -1667,7 +1693,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           columns: ['誤解', '実際に何が起こるか', 'プロンプトエンジニアリングへの影響'],
           rows: [
             { '誤解': '"モデルが私のドキュメントを読んで理解します"', '実際に何が起こるか': 'モデルはトークンシーケンスを処理し、継続を予測します — 読む理解はありません', 'プロンプトエンジニアリングへの影響': '何を抽出するかを明示的に述べます；モデルが目的を推測することを想定しないでください' },
-            { '誤解': '"モデルは私たちの最後の会話を覚えています"', '実際に何が起こるか': 'すべてのAPI呼び出しはステートレスです；履歴はコンテキストウィンドウに明示的に含まれる必要があります', 'プロンプトエンジニアリングへの影響': 'システムプロンプトまたは会話履歴に関連する以前のコンテキストを含めます' },
+            { '誤解': '"モデルは私たちの最後の会話を覚えています"', '実際に何が起こるか': 'モデル自体は呼び出し間で何も記憶しません。アプリやAPIが履歴を保存しない場合は、自分で含めてください', 'プロンプトエンジニアリングへの影響': 'システムプロンプトまたは会話履歴に関連する以前のコンテキストを含めます' },
             { '誤解': '"モデルは今日の日付を知っています"', '実際に何が起こるか': 'モデルにはトレーニングカットオフがあり、今日の日付が伝えられない限り知りません', 'プロンプトエンジニアリングへの影響': '日付に敏感なタスクのシステムプロンプトに現在の日付を挿入してください' },
             { '誤解': '"より高い温度=より賢い出力"', '実際に何が起こるか': '温度はサンプリングのランダム性を制御し、能力やパフォーマンスではありません', 'プロンプトエンジニアリングへの影響': '分析タスクには低い温度（0.0–0.3）、創造的なバリエーションには高い温度を使用してください' },
             { '誤解': '"モデルは確実に文字を数えることができます"', '実際に何が起こるか': 'トークン境界はサブワードユニットです；正確な文字またはワード数はネイティブ機能ではありません', 'プロンプトエンジニアリングへの影響': 'モデルに正確なワード数を信頼しないでください；後処理またはコードを使用してください' },
@@ -1687,7 +1713,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           content: [
             '**LLMのモデル系列は学習データやトークン化の方法が異なり、利用に適用されるルールも市場ごとに異なります。** グローバルモデルを展開するチームにとって、これらの違いを理解することは重要です。',
             "**QwenはQwen4-35B-A3Bなどのオープンウェイトモデルを公開しています。** モデルカードには1,048,576トークンのネイティブコンテキストと、線形アテンションとスパースアテンションのハイブリッド構成が記載されています。トークナイザーはモデルファミリーごとに異なるため、同じ中国語、日本語、韓国語の文章でもトークン数は変わります。実際に使うモデルのトークナイザーで数えてください。",
-            "**フランスに拠点を置くMistral AIは、Mistral Small 4とMistral Large 4を提供しています。** 公式ドキュメントはLarge 4を、100万トークンのコンテキストと160以上の言語に対応するオープンウェイトのMixture-of-Expertsモデルと説明しています。Mistralは学習データセットを開示しないと述べているため、GDPRやEU AI法への適合は所在地から推測せず、自社の運用ごとに確認してください。",
+            "**フランスに拠点を置くMistral AIは、Mistral Small 4とMistral Large 4を提供しています。** 公式ドキュメントはLarge 4を、100万トークンのコンテキストと160以上の言語に対応するオープンウェイトのMixture-of-Expertsモデルと説明しています。Mistralはモデルの学習に使った具体的なデータセットを開示しないと述べているため、GDPRやEU AI法への適合は所在地から推測せず、自社の運用ごとに確認してください。",
             "**DeepSeekはDeepSeek-V4をオープンウェイトで公開しています。** モデルカードによると、V4-Proは総パラメータ1.6兆、稼働490億のMixture-of-Expertsモデル、V4-Flashは総数2,840億、稼働130億で、100万トークンのコンテキストとハイブリッドアテンションを備えます。より新しいV4.1-Flashも公開されています。",
           ],
         },
@@ -1699,6 +1725,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '[基礎：コンテキストウィンドウの説明 — AIが忘れる理由](/ja/prompt-engineering/context-windows-explained-why-ai-forgets) — コンテキストウィンドウの制限と検索戦略への詳しい解説',
             '[基礎：トークン、コスト＆制限：AIプロンプティングの経済学](/ja/prompt-engineering/tokens-costs-limits-economics-of-ai-prompting) — トークン価格設定、レート制限、およびGPT-6.3 Astra、Claude、Gemini全体のコスト最適化',
             '[基礎：AI幻覚が説明 — LLMなぜ物を作る](/ja/prompt-engineering/ai-hallucinations-why-ai-makes-things-up) — トークン予測と不足した事実検索がどのように信頼エラーに導くか',
+            '[AIの限界：LLMにできないこと](/ja/prompt-engineering/ai-limitations-what-llms-cant-do) — すべてのLLMに共通する8つの構造的な制約と、それぞれの技術的な回避策',
           ],
         },
 
@@ -1708,7 +1735,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**トークンから始める：LLMは文字や単語ではなく、トークン（サブワード単位）を見ていることを理解してください。英語では通常1単語あたり1〜2トークンです。** オンラインのトークナイザー（OpenAIのものなど）を使ってサンプルテキストのトークン数を数えてください。「ChatGPT」が「Chat」＋「GPT」になる様子と、それが料金やコンテキストウィンドウにどう影響するかを確認してください。',
             '**Transformerアーキテクチャの3つの中核層（埋め込み、注意、出力射影）を学ぶ。** 実装する必要はありませんが、概念として理解してください：埋め込みはトークンをベクトルに変換し、注意はすべてのトークンペアを比較して関係性を理解し、出力射影は語彙に再マッピングします。これにより、LLMがなぜ文脈を理解し、なぜ幻覚を起こすのかが説明できます。',
             '**LLMがなぜ幻覚を起こすのかを理解する：訓練データのパターンに基づいて「起こりそうな次のトークン」を予測しているのであり、「正しい事実」を予測しているのではありません。** あるトピックについて訓練データが矛盾していたり乏しかったりすると、モデルの最良の推測が時に誤ることがあります。これは修正可能なバグではなく、根本的な性質です。事実に基づくタスクでは温度（T）を低く、創造的なタスクでは高く設定してください。',
-            "**温度とtop-pを実験して、出力がどう変化するかを確認する。** T=0.0（決定的）、T=0.7（多様だが一貫性あり）、T=1.5（ランダム）でテキストを生成してください。Tが高いほど変動が大きくなります。top-p（核サンプリング）は起こりにくいトークンを除外し、無意味な出力を減らします。多くのクラウドモデルはこれらの設定を拒否するか無視するため、ローカルAIモデルで試してください。",
+            "**温度とtop-pを実験して、出力がどう変化するかを確認する。** T=0.0（ほぼ決定的）、T=0.7（多様だが一貫性あり）、T=1.5（ランダム）でテキストを生成してください。Tが高いほど変動が大きくなります。top-p（核サンプリング）は起こりにくいトークンを除外し、無意味な出力を減らします。多くのクラウドモデルはこれらの設定を拒否するか無視するため、ローカルAIモデルで試してください。",
             '**コンテキストウィンドウを理解する：モデルは最近のトークンの固定されたウィンドウしか「見て」いません。** GPT-6.3 Astraの105万トークンウィンドウは約790,000語に相当します。古い情報はウィンドウの外に出るため「忘れられ」ます。これにより、LLMが長い会話の中で以前の情報と矛盾することがある理由が説明できます。',
           ],
         },
@@ -1727,7 +1754,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               q: 'LLMの温度は何をしますか？',
-              a: "温度はモデルが確率分布からサンプリングする方法をランダムに制御します。温度0は最高確率トークンを常に選択します（決定的）。温度1.0は分布に比例してサンプル。1.5を超えると、分布が平坦化され、幻覚リスクが増加します。ほとんどの本番アプリケーションは0.1から0.7の間で最適に機能します。Claude Opus 5.5やGPT-6.3 Astraなど、多くのクラウドの最新モデルは独自の温度指定を受け付けません。ローカルAIの実行環境では指定できます。",
+              a: "温度は、モデルが確率分布からサンプリングするときのランダムさを制御します。温度0は最高確率トークンを常に選択します（ほぼ決定的）。温度1.0は分布に比例してサンプル。1.5を超えると出力のランダム性が大きく高まり、誤りが起きやすくなります。0.1〜0.7は出発点としてよく使われる範囲です。Claude Opus 5.5は独自の温度指定を受け付けません。OpenAIは、推論を有効にしたGPT-6 Astraでは指定を外すよう案内しています。ローカルAIの実行環境では指定できます。",
             },
             {
               q: 'プロンプトで情報の位置が重要なのはなぜですか？',
@@ -1735,7 +1762,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               q: 'RLHFは何ですか、そしてそれはモデル出力にどのように影響しますか？',
-              a: '強化学習から人的フィードバック（RLHF）は、人間の評価者がモデル出力を評価し、報酬モデルがこれらの評価で訓練されるポストトレーニングステップです。ベースLLMはその後、報酬を最大化するために微調整されます。RLHFは拒否の挙動、トーン、有用性、安全性を形作ります。そのため、ベンチマーク結果が似ていても、ラボが異なるモデルは同じプロンプトに違う反応をします。',
+              a: '人間のフィードバックによる強化学習（RLHF）は、人間の評価者がモデル出力を評価し、報酬モデルがこれらの評価で訓練されるポストトレーニングステップです。ベースLLMはその後、報酬を最大化するために微調整されます。RLHFは拒否の挙動、トーン、有用性、安全性を形作ります。そのため、ベンチマーク結果が似ていても、ラボが異なるモデルは同じプロンプトに違う反応をします。',
             },
             {
               q: 'コンテキストウィンドウとメモリの違いは何ですか？',
@@ -1750,7 +1777,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
               a: 'RLHFは、人間の評価者がモデル出力を評価し、報酬モデルを訓練して、その報酬を最大化するようにLLMを微調整する事後学習の手法です。2022年にAnthropicが発表したConstitutional AIでは、モデルが書面の原則に照らして自分の回答を批評・修正し、その後AIによる選好判断から学習します。有害性に関する人間のラベルは大幅に少なくて済みます。',
             },
             {
-              q: 'アーキテクチャのGPT-6.3 Astra、Claude、Geminiはどのように異なりますか？',
+              q: 'GPT-6.3 Astra、Claude、Geminiはアーキテクチャの面でどう違いますか？',
               a: '3つはすべてトランスフォーマーベースのLLMですが、スケールとポストトレーニングが異なります。GPT-6.3 Astra（OpenAI）：1,050,000トークン。Claude Opus 5.5（Anthropic）：1,000,000トークン、Anthropicは書面の「憲法」が訓練を方向づけるとしています。Gemini 4 Carbon（Google DeepMind）：1,048,576トークン。最上位クラスではコンテキストウィンドウが同程度になったため、重要な違いはポストトレーニング、コスト、遅延、タスクへの適合性です。',
             },
             {
@@ -1759,7 +1786,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               q: '温度とトップpの違いは何ですか？',
-              a: "温度は全体の確率分布を鋭くまたは平坦化します — 温度0 =決定的、温度1.0 =標準、温度2.0 =非常にランダム。トップp（核サンプリング）は、累積確率がpに達する最小の トークン集合にサンプリングを制限します。ほとんどのタスク場合は温度ではなくトップpを調整することをお勧めします（0.8–0.95）；温度は創造性を制御するのに最適です。Claude Opus 5.5やGPT-6.3 Astraなど、多くのクラウドの最新モデルは独自の温度指定を受け付けません。ローカルAIの実行環境では指定できます。",
+              a: "温度は全体の確率分布を鋭くまたは平坦化します — 温度0 =ほぼ決定的、温度1.0 =標準、温度2.0 =非常にランダム。トップp（核サンプリング）は、累積確率がpに達する最小の トークン集合にサンプリングを制限します。ほとんどのタスクでは温度ではなくトップpを調整することをお勧めします（0.8–0.95）；温度は創造性を制御するのに最適です。Claude Opus 5.5は独自の温度指定を受け付けません。OpenAIは、推論を有効にしたGPT-6 Astraでは指定を外すよう案内しています。ローカルAIの実行環境では指定できます。",
             },
             { q: "1億トークンのコンテキストウィンドウとはどういう意味ですか？", a: "1回のリクエストで1億トークンを読み込めるという意味です。2024年8月にこの規模の研究モデルLTM-2-miniを発表したMagicは、約1,000万行のコード、または小説約750冊分としています。GPT-6.3 Astra、Claude Opus 5.5、Gemini 4 Carbonは約100万トークンで、およそ100分の1です。ウィンドウの大きさは入る量を示すもので、すべての部分を確実に活用できることは示しません。" },
             { q: "トークンは回答の品質や長さにどう影響しますか？", a: "入力と回答はコンテキストウィンドウを共有し、出力長にもモデルごとの上限があります。GPT-6.3 AstraとClaude Opus 5.5は128,000トークンです。最大トークン数を低く設定すると、回答が文の途中で切れることがあります。入力が長いほど費用がかかり応答も遅くなり、ウィンドウが埋まるにつれて精度が下がることもあるため、すべてではなく必要な内容を送ってください。" },
@@ -1773,7 +1800,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '[Vaswani et al.、2017。「注意はすべてが必要です」](https://arxiv.org/abs/1706.03762) — セルフアテンションメカニズムを導入した元のTransformerペーパー。すべての現代的なLLMの基礎',
             '[Liu et al.、2023。「Lost in the Middle：言語モデルが長いコンテキストをどのように使用するか」](https://arxiv.org/abs/2307.03172) — 長いコンテキスト内で必要な情報がどこにあるかによって性能が変わることを示した研究',
             '[Ouyang et al.、2022。「人的フィードバックで指示に従うようにモデルをトレーニングすること」](https://arxiv.org/abs/2203.02155) — GPT-3にRLHFを導入したInstructGPTペーパー。ChatGPTと最新のアライン済みLLMの基礎',
-            '[OpenAI。トークナイザードキュメンテーション](https://platform.openai.com/docs/guides/tokens) — トークン計数とGPTモデルのトークン化の仕組みへの対話的なガイド',
+            '[OpenAI. tiktoken](https://github.com/openai/tiktoken) — OpenAIのオープンソースBPEトークナイザーライブラリ',
             '[Grattafiori et al.、2024。「The Llama 3 Herd of Models」](https://arxiv.org/abs/2407.21783) — Llama 3アーキテクチャ、約15兆トークンの事前学習コーパス、Instruction-TuningパイプラインについてのMetaのペーパー',
             '[Anthropic。Constitutional AI：AIフィードバックからの無害性](https://www.anthropic.com/research/constitutional-ai-harmlessness-from-ai-feedback) — 純粋なRLHFの代替として、モデル動作をガイドするための「憲法」を使用することについてのAnthropicの研究',
             '[HuggingFace。トークナイザーライブラリ＆要約](https://huggingface.co/docs/transformers/main/tokenizer_summary) — BPE、WordPiece、SentencePiece、その他の最新LLMトークン化アルゴリズムへの技術的な深い洞察',
@@ -1782,6 +1809,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '[Fu et al.、2023。「Hungry Hungry Hippos: Towards Language Modeling with State Space Models」](https://arxiv.org/abs/2212.14052) — 効率的な長コンテキスト処理のための純粋なTransformer注意への別案についての研究',
             "[Magic. 100M Token Context Windows](https://magic.dev/blog/100m-token-context-windows) — 1億トークンの研究モデルに関する開発元の発表",
             "[Anthropic. Claude Models Overview](https://platform.claude.com/docs/en/models/overview) — Claudeの現行のコンテキストと出力の上限",
+            '[Anthropic. Model deprecations](https://platform.claude.com/docs/en/about-claude/model-deprecations) — 現行のClaudeモデルが受け付けないサンプリングパラメータ',
+            '[OpenAI. GPT-6 Astraガイド](https://developers.openai.com/api/docs/guides/latest-model/gpt-6-astra) — 温度とtop-pを外す条件',
+            '[Google. Gemini 3.6の新機能](https://ai.google.dev/gemini-api/docs/whats-new-gemini-3.6) — 非推奨となり無視されるサンプリングパラメータ',
+            '[Mistral. 学習データセット](https://help.mistral.ai/en/articles/347390-does-mistral-ai-communicate-on-the-training-datasets) — Mistralが学習データについて開示している内容',
             "[OpenAI. GPT-6.3 Astra](https://developers.openai.com/api/docs/models/gpt-6.3-astra) — GPT-6.3 Astraのコンテキストと出力の上限",
             "[Google. Gemini 4 Carbon](https://aistudio.google.com/docs/models/gemini-4-carbon) — Gemini 4 Carbonのコンテキストと出力の上限",
             "[Ollama. Context Length](https://docs.ollama.com/context-length) — ローカルAIの既定コンテキスト長",
@@ -1810,7 +1841,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         description: '关于大型语言模型工作原理及其能力的五个常见误解，并附有对实际行为的澄清说明。',
         itemListElement: [
           { '@type': 'ListItem', position: 1, name: '模型读取并理解我的文档', description: '模型处理令牌序列并预测延续——没有阅读理解。明确说明需要提取什么；不要假设模型会推断目标。' },
-          { '@type': 'ListItem', position: 2, name: '模型记得我们上次的对话', description: '每个API调用都是无状态的；历史记录必须明确包含在上下文窗口中。在系统提示或对话历史中包含相关的先前上下文。' },
+          { '@type': 'ListItem', position: 2, name: '模型记得我们上次的对话', description: '模型本身不会在调用之间保留记忆；如果应用或API不保存历史记录，需要自行附上。在系统提示或对话历史中包含相关的先前上下文。' },
           { '@type': 'ListItem', position: 3, name: '模型知道今天的日期', description: '模型有训练截止日期，除非被告知否则不知道今天的日期。在系统提示中插入当前日期用于日期敏感任务。' },
           { '@type': 'ListItem', position: 4, name: '更高的温度=更聪明的输出', description: '温度控制采样随机性，而非能力或准确性。分析任务使用低温度（0.0–0.3）；创意变体使用较高温度。' },
           { '@type': 'ListItem', position: 5, name: '模型可以可靠地计算字符数', description: '令牌边界是子词单元；精确的字符或单词计数不是原生能力。不要依赖模型进行精确的字数统计；使用后处理或代码。' },
@@ -1866,8 +1897,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
           items: [
             '**LLM预测令牌，而非答案。** 它们生成统计上可能的文本序列——不是检索到的事实、逻辑推理或经过验证的信息。',
             '**1个令牌≈0.75个英语单词。** 1,000词的文档使用约1,300个令牌。其他语言的比例有所不同。',
-            "**[温度](/zh/prompt-engineering/prompt-engineering-glossary#temperature)决定创意与确定性的取舍。** 温度0接近确定性，温度1.0按概率比例采样，超过1.5幻觉风险很高。许多云端模型已不再接受该设置。",
-            '**[上下文窗口](/zh/prompt-engineering/prompt-engineering-glossary#context-window)不是记忆。** GPT-6.3 Astra：105万令牌。Claude Opus 5.5：100万令牌。Gemini 4 Carbon：100万令牌。会话之间不保留任何内容。',
+            "**[温度](/zh/prompt-engineering/prompt-engineering-glossary#temperature)决定创意与确定性的取舍。** 温度0接近确定性，温度1.0按概率比例采样，超过1.5后输出随机性明显增大，更容易出错。许多云端模型已不再接受该设置。",
+            '**[上下文窗口](/zh/prompt-engineering/prompt-engineering-glossary#context-window)不是记忆。** GPT-6.3 Astra：105万令牌。Claude Opus 5.5：100万令牌。Gemini 4 Carbon：100万令牌。模型本身在会话之间不保留任何内容。',
             "**位置很重要。** 模型通常更善于利用长上下文开头和结尾的信息，而不是中间部分。请把关键指令放在开头和结尾。",
             '**[RLHF](/zh/prompt-engineering/prompt-engineering-glossary#rlhf)塑造行为，而非能力。** 拒绝、语气和有用性来自训练后微调——而非基础架构。',
           ],
@@ -1934,7 +1965,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         contextWindowSection: {
           title: '[上下文窗口](/zh/prompt-engineering/prompt-engineering-glossary#context-window)：模型能看到什么',
           content: [
-            '**[上下文窗口](/zh/prompt-engineering/prompt-engineering-glossary#context-window)是模型在单次推理调用中能处理的最大令牌数——包括系统提示、对话历史、文档和当前用户消息的组合。** 会话之间不保留任何内容；模型每次都从头开始。',
+            '**[上下文窗口](/zh/prompt-engineering/prompt-engineering-glossary#context-window)是模型在单次推理调用中能处理的最大令牌数——包括系统提示、对话历史、文档和当前用户消息的组合。** 模型本身在调用之间不保留任何内容；应用可能保存历史记录并再次发送。',
             '上下文窗口大小因模型而异，直接影响哪些使用场景是可行的：',
             "GPT-6.3 Astra、Gemini 4 Carbon 和 Llama 的词数按每个令牌约0.75个英语单词估算（Claude 的数字来自 Anthropic），页数仅为粗略参考。以上数值是模型上限。本地AI实际加载的往往更小：Ollama默认在显存低于24 GiB时使用4k令牌，24至48 GiB时为32k，48 GiB及以上为256k。发送长文档前请调高该设置。",
           ],
@@ -1955,8 +1986,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
           items: [
             "**把关键指令放在最前面。** 系统提示在任何用户消息之前处理。由于\"Lost in the Middle\"效应，埋在长提示中间的指令更容易被忽略。请把约束和角色定义写进系统提示。",
-            '**温度不是开关。** 在模型支持该设置时，代码生成和事实性任务用0。内容生成为0.5–0.7。超过1.0会增加多样性，但会显著提高幻觉风险。',
-            '**令牌数量对成本和延迟有线性影响。** API定价按令牌计算（输入和输出）。拥有100名日常用户的10,000令牌系统提示仅输入每天花费100万令牌——无情地压缩指令。',
+            '**温度不是开关。** 在模型支持该设置时，代码生成和事实性任务用0。内容生成为0.5–0.7。超过1.0后输出更多样，也更容易出错。',
+            '**令牌数量对成本和延迟有线性影响。** API定价按令牌计算（输入和输出）。10,000令牌的系统提示，如果100名用户每人每天发送一次请求，仅输入部分每天就要消耗100万令牌——请尽量精简指令。',
             '**模型"不知道"自己是错的。** 幻觉是令牌预测的结构性特征——模型输出统计上可能的内容，而非经过验证的内容。对于关键应用，始终验证事实性声明。',
             '**上下文窗口≠注意力质量。** 1,000,000令牌的上下文窗口并不意味着模型对所有1,000,000个令牌给予同等的注意力。对于很长的文档，可考虑分块并只检索相关部分（RAG），而不是全部发送。',
           ],
@@ -1969,7 +2000,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           columns: ['误解', '实际发生的情况', '对提示工程的影响'],
           rows: [
             { '误解': '"模型读取并理解我的文档"', '实际发生的情况': '模型处理令牌序列并预测延续——没有阅读理解', '对提示工程的影响': '明确说明需要提取什么；不要假设模型会推断目标' },
-            { '误解': '"模型记得我们上次的对话"', '实际发生的情况': '每个API调用都是无状态的；历史记录必须明确包含在上下文窗口中', '对提示工程的影响': '在系统提示或对话历史中包含相关的先前上下文' },
+            { '误解': '"模型记得我们上次的对话"', '实际发生的情况': '模型本身不会在调用之间保留记忆；如果应用或API不保存历史记录，需要自行附上', '对提示工程的影响': '在系统提示或对话历史中包含相关的先前上下文' },
             { '误解': '"模型知道今天的日期"', '实际发生的情况': '模型有训练截止日期，除非被告知否则不知道今天的日期', '对提示工程的影响': '在系统提示中插入当前日期用于日期敏感任务' },
             { '误解': '"更高的温度=更聪明的输出"', '实际发生的情况': '温度控制采样随机性，而非能力或准确性', '对提示工程的影响': '分析任务使用低温度（0.0–0.3）；创意变体使用较高温度' },
             { '误解': '"模型可以可靠地计算字符数"', '实际发生的情况': '令牌边界是子词单元；精确的字符或单词计数不是原生能力', '对提示工程的影响': '不要依赖模型进行精确的字数统计；使用后处理或代码' },
@@ -1989,7 +2020,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           content: [
             '**不同LLM系列在训练数据和令牌化方式上有所不同，各市场对其使用的规定也不相同。** 对于全球部署模型的团队来说，理解这些差异至关重要。',
             "**Qwen发布了Qwen4-35B-A3B等开放权重模型。** 其模型卡列出原生1,048,576令牌的上下文，以及线性与稀疏注意力结合的混合设计。不同模型家族的分词器不同，同一段中文、日文或韩文的令牌数可能不一样，请用实际使用的模型的分词器计数。",
-            "**总部位于法国的Mistral AI提供Mistral Small 4和Mistral Large 4。** 其文档将Large 4描述为开放权重的混合专家模型，支持100万令牌上下文和160多种语言。Mistral表示不披露其训练数据集，因此请针对自己的部署核查是否符合GDPR和欧盟《人工智能法案》，不要仅凭厂商所在地推断。",
+            "**总部位于法国的Mistral AI提供Mistral Small 4和Mistral Large 4。** 其文档将Large 4描述为开放权重的混合专家模型，支持100万令牌上下文和160多种语言。Mistral表示不披露其模型训练所用的具体数据集，因此请针对自己的部署核查是否符合GDPR和欧盟《人工智能法案》，不要仅凭厂商所在地推断。",
             "**DeepSeek以开放权重发布DeepSeek-V4。** 模型卡称V4-Pro是混合专家模型，总参数1.6万亿、激活490亿；V4-Flash总参数2840亿、激活130亿；支持100万令牌上下文和混合注意力。更新的V4.1-Flash也已发布。",
           ],
         },
@@ -2001,6 +2032,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '[基础：上下文窗口解析——AI为何遗忘](/zh/prompt-engineering/context-windows-explained-why-ai-forgets) — 深入探讨上下文窗口限制和检索策略',
             '[基础：令牌、成本与限制：AI提示的经济学](/zh/prompt-engineering/tokens-costs-limits-economics-of-ai-prompting) — 令牌定价、速率限制以及GPT-6.3 Astra、Claude和Gemini的成本优化',
             '[基础：AI幻觉解析——LLM为何编造内容](/zh/prompt-engineering/ai-hallucinations-why-ai-makes-things-up) — 令牌预测和缺乏事实检索如何导致置信度错误',
+            '[AI的局限：LLM做不到什么](/zh/prompt-engineering/ai-limitations-what-llms-cant-do) — 所有LLM共有的八项结构性限制及各自的工程应对方法',
           ],
         },
 
@@ -2010,7 +2042,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**从令牌开始：理解LLM看到的不是字母或单词，而是令牌（子词单元），英语中通常每个单词对应1-2个令牌。** 使用在线令牌化工具（如OpenAI提供的工具）计算示例文本中的令牌数。观察"ChatGPT"如何变为"Chat" + "GPT"，以及这如何影响定价和上下文窗口。',
             '**学习Transformer架构的三个核心层：嵌入、注意力和输出投影。** 你不需要自己实现它，但要从概念上理解：嵌入将令牌转换为向量，注意力比较所有令牌对以理解关系，输出投影再映射回词汇表。这解释了LLM为什么能理解上下文，也解释了它们为什么会产生幻觉。',
             '**理解LLM为什么会产生幻觉：它们基于训练数据中的模式预测"可能的下一个令牌"，而不是"正确的事实"。** 当训练数据在某个主题上存在冲突或稀缺时，模型的最佳猜测有时会出错。这是一种根本属性，而非可修复的缺陷。事实性任务将温度（T）设低，创意性任务设高。',
-            "**尝试调整温度和top-p，观察输出的变化。** 在T=0.0（确定性）、T=0.7（多样但连贯）和T=1.5（随机）下生成文本。观察到T越高变化越大。理解top-p（核采样）会过滤掉不太可能的令牌，减少无意义输出。请用本地AI模型做这项实验，因为许多云端模型会拒绝或忽略这些设置。",
+            "**尝试调整温度和top-p，观察输出的变化。** 在T=0.0（接近确定性）、T=0.7（多样但连贯）和T=1.5（随机）下生成文本。观察到T越高变化越大。理解top-p（核采样）会过滤掉不太可能的令牌，减少无意义输出。请用本地AI模型做这项实验，因为许多云端模型会拒绝或忽略这些设置。",
             '**理解上下文窗口：模型只能"看到"最近令牌的固定窗口。** GPT-6.3 Astra的105万令牌窗口约等于790,000个单词。较旧的信息因落在窗口之外而被"遗忘"。这解释了为什么LLM有时会在长对话中与之前的信息相矛盾。',
           ],
         },
@@ -2029,7 +2061,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               q: 'LLM中的温度有什么作用？',
-              a: "温度控制模型从其概率分布中采样的随机程度。温度0始终选择概率最高的令牌（确定性）。温度1.0按比例从分布中采样。超过1.5，分布变平，幻觉风险增加。大多数生产应用在0.1到0.7之间效果最佳。包括Claude Opus 5.5和GPT-6.3 Astra在内的许多云端前沿模型已不接受自定义温度；本地AI运行时仍可设置。",
+              a: "温度控制模型从其概率分布中采样的随机程度。温度0始终选择概率最高的令牌（接近确定性）。温度1.0按比例从分布中采样。超过1.5后输出随机性明显增大，更容易出错。0.1–0.7是常见的起始范围。Claude Opus 5.5不再接受自定义温度；OpenAI要求在GPT-6 Astra开启推理时移除该参数；本地AI运行时仍可设置。",
             },
             {
               q: '为什么提示中信息的位置很重要？',
@@ -2061,7 +2093,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               q: '温度和Top-p有什么区别？',
-              a: "温度锐化或平坦化整个概率分布——温度0=确定性，温度1.0=标准，温度2.0=非常随机。Top-p（核采样）将采样限制在累积概率达到p的最小令牌集合上。对于大多数任务，建议调整Top-p（0.8–0.95）而非温度；温度最适合控制创意程度。包括Claude Opus 5.5和GPT-6.3 Astra在内的许多云端前沿模型已不接受自定义温度；本地AI运行时仍可设置。",
+              a: "温度锐化或平坦化整个概率分布——温度0=接近确定性，温度1.0=标准，温度2.0=非常随机。Top-p（核采样）将采样限制在累积概率达到p的最小令牌集合上。对于大多数任务，建议调整Top-p（0.8–0.95）而非温度；温度最适合控制创意程度。Claude Opus 5.5不再接受自定义温度；OpenAI要求在GPT-6 Astra开启推理时移除该参数；本地AI运行时仍可设置。",
             },
             { q: "1亿令牌的上下文窗口是什么意思？", a: "意思是模型在一次请求中可以读入1亿个令牌。Magic于2024年8月发布了具备这一窗口的研究模型LTM-2-mini，并称其约相当于1000万行代码或750本小说。GPT-6.3 Astra、Claude Opus 5.5和Gemini 4 Carbon提供约100万令牌，大约是它的百分之一。窗口大小说明能放下多少内容，并不代表模型能可靠地利用每一部分。" },
             { q: "令牌如何影响回答的质量和长度？", a: "输入和回答共用上下文窗口，每个模型还限制输出长度：GPT-6.3 Astra和Claude Opus 5.5为128,000令牌。最大令牌数设得太低，回答可能在句子中途被截断。输入越长，费用越高、响应越慢，而且随着窗口被填满准确度可能下降，所以应发送相关内容而不是全部内容。" },
@@ -2075,7 +2107,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '[Vaswani et al., 2017. "Attention Is All You Need"](https://arxiv.org/abs/1706.03762) — 引入自注意力机制的原始Transformer论文，是所有现代LLM的基础',
             '[Liu et al., 2023. "Lost in the Middle: How Language Models Use Long Contexts"](https://arxiv.org/abs/2307.03172) — 该研究表明模型表现取决于相关信息在长上下文中的位置',
             '[Ouyang et al., 2022. "Training language models to follow instructions with human feedback"](https://arxiv.org/abs/2203.02155) — 将RLHF引入GPT-3的InstructGPT论文，是ChatGPT和现代对齐LLM的基础',
-            '[OpenAI. 令牌化器文档](https://platform.openai.com/docs/guides/tokens) — 关于令牌计数及GPT模型令牌化编码方式的交互式指南',
+            '[OpenAI. tiktoken](https://github.com/openai/tiktoken) — OpenAI开源的BPE分词库',
             '[Grattafiori et al., 2024. "The Llama 3 Herd of Models"](https://arxiv.org/abs/2407.21783) — Meta 关于 Llama 3 架构、约 15 万亿令牌预训练语料和指令微调流程的论文',
             '[Anthropic. Constitutional AI: Harmlessness from AI Feedback](https://www.anthropic.com/research/constitutional-ai-harmlessness-from-ai-feedback) — Anthropic关于使用"宪法"指导模型行为作为纯RLHF替代方案的研究',
             '[HuggingFace. Tokenizers Library & Summary](https://huggingface.co/docs/transformers/main/tokenizer_summary) — 对现代LLM中BPE、WordPiece、SentencePiece和其他令牌化算法的技术深入分析',
@@ -2084,6 +2116,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '[Fu et al., 2023. "Hungry Hungry Hippos: Towards Language Modeling with State Space Models"](https://arxiv.org/abs/2212.14052) — 关于高效长上下文处理的纯Transformer注意力替代方案的研究',
             "[Magic. 100M Token Context Windows](https://magic.dev/blog/100m-token-context-windows) — 开发方关于1亿令牌研究模型的公告",
             "[Anthropic. Claude Models Overview](https://platform.claude.com/docs/en/models/overview) — Claude当前的上下文与输出上限",
+            '[Anthropic. Model deprecations](https://platform.claude.com/docs/en/about-claude/model-deprecations) — 当前Claude模型拒绝的采样参数',
+            '[OpenAI. GPT-6 Astra指南](https://developers.openai.com/api/docs/guides/latest-model/gpt-6-astra) — 何时移除温度和top-p',
+            '[Google. Gemini 3.6新功能](https://ai.google.dev/gemini-api/docs/whats-new-gemini-3.6) — 已弃用并被忽略的采样参数',
+            '[Mistral. 训练数据集](https://help.mistral.ai/en/articles/347390-does-mistral-ai-communicate-on-the-training-datasets) — Mistral对训练数据的披露情况',
             "[OpenAI. GPT-6.3 Astra](https://developers.openai.com/api/docs/models/gpt-6.3-astra) — GPT-6.3 Astra的上下文与输出上限",
             "[Google. Gemini 4 Carbon](https://aistudio.google.com/docs/models/gemini-4-carbon) — Gemini 4 Carbon的上下文与输出上限",
             "[Ollama. Context Length](https://docs.ollama.com/context-length) — 本地AI的默认上下文长度",
@@ -2112,7 +2148,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         description: 'Cinco equívocos amplamente difundidos sobre como os grandes modelos de linguagem funcionam e o que podem fazer, com esclarecimentos sobre o comportamento real.',
         itemListElement: [
           { '@type': 'ListItem', position: 1, name: 'O modelo lê e entende meu documento', description: 'O modelo processa sequências de tokens e prevê continuações — nenhuma compreensão de leitura ocorre. Especifique explicitamente o que você quer extrair; não assuma que o modelo infere seu objetivo.' },
-          { '@type': 'ListItem', position: 2, name: 'O modelo lembra da nossa última conversa', description: 'Cada chamada à API é stateless; o histórico deve ser incluído explicitamente no context window. Inclua o contexto anterior relevante no system prompt ou no histórico de conversa.' },
+          { '@type': 'ListItem', position: 2, name: 'O modelo lembra da nossa última conversa', description: 'O modelo em si não retém nada entre chamadas; se o app ou a API não guardarem o histórico, inclua-o você. Inclua o contexto anterior relevante no system prompt ou no histórico de conversa.' },
           { '@type': 'ListItem', position: 3, name: 'O modelo sabe a data atual', description: 'O modelo tem um corte de treinamento e não sabe que dia é a menos que seja informado. Injete a data atual no system prompt para qualquer tarefa sensível à data.' },
           { '@type': 'ListItem', position: 4, name: 'Temperatura mais alta = saída mais inteligente', description: 'A temperatura controla a aleatoriedade da amostragem, não a capacidade ou a precisão. Use temperatura baixa (0,0–0,3) para tarefas analíticas; mais alta para variação criativa.' },
           { '@type': 'ListItem', position: 5, name: 'O modelo pode contar caracteres de forma confiável', description: 'Os limites de token são unidades de subpalavra; contagem precisa de caracteres ou palavras não é uma habilidade nativa. Não confie no modelo para contar palavras com precisão; use pós-processamento ou código.' },
@@ -2169,8 +2205,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
           items: [
             '**LLMs preveem tokens, não respostas.** Geram sequências de texto estatisticamente prováveis — não fatos recuperados, deduções lógicas ou informações verificadas.',
             '**1 token ≈ 0,75 palavras em inglês.** Um documento de 1.000 palavras usa ~1.300 tokens. Em outros idiomas a proporção é diferente.',
-            "**A [temperatura](/pt/prompt-engineering/prompt-engineering-glossary#temperature) regula criatividade ou determinismo.** Temperatura 0 = quase determinístico. Temperatura 1,0 = amostragem proporcional. Acima de 1,5 = alto risco de alucinação. Muitos modelos em nuvem já não a aceitam.",
-            '**Os [context windows](/pt/prompt-engineering/prompt-engineering-glossary#context-window) não são memória.** GPT-6.3 Astra: 1,05M tokens. Claude Opus 5.5: 1M tokens. Gemini 4 Carbon: 1M tokens. Nada persiste entre sessões.',
+            "**A [temperatura](/pt/prompt-engineering/prompt-engineering-glossary#temperature) regula criatividade ou determinismo.** Temperatura 0 = quase determinístico. Temperatura 1,0 = amostragem proporcional. Acima de 1,5 a saída fica muito mais aleatória e os erros mais prováveis. Muitos modelos em nuvem já não a aceitam.",
+            '**Os [context windows](/pt/prompt-engineering/prompt-engineering-glossary#context-window) não são memória.** GPT-6.3 Astra: 1,05M tokens. Claude Opus 5.5: 1M tokens. Gemini 4 Carbon: 1M tokens. O modelo em si não retém nada entre sessões.',
             "**A posição importa.** Os modelos costumam aproveitar melhor as informações do início e do fim de um contexto longo do que as do meio. Coloque as instruções críticas no início e no fim.",
             '**O [RLHF](/pt/prompt-engineering/prompt-engineering-glossary#rlhf) molda o comportamento, não a capacidade.** Recusas, tom e utilidade vêm do fine-tuning pós-treinamento — não da arquitetura base.',
           ],
@@ -2232,7 +2268,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         contextWindowSection: {
           title: '[Context Windows](/pt/prompt-engineering/prompt-engineering-glossary#context-window): O Que o Modelo Pode Ver',
           content: [
-            '**O [context window](/pt/prompt-engineering/prompt-engineering-glossary#context-window) é o número máximo de tokens que o modelo pode processar em uma única chamada de inferência — combinando o system prompt, o histórico de conversa, documentos e a mensagem atual do usuário.** Nada persiste entre sessões; o modelo começa do zero a cada vez.',
+            '**O [context window](/pt/prompt-engineering/prompt-engineering-glossary#context-window) é o número máximo de tokens que o modelo pode processar em uma única chamada de inferência — combinando o system prompt, o histórico de conversa, documentos e a mensagem atual do usuário.** O modelo em si não retém nada entre chamadas; um app pode guardar o histórico e reenviá-lo.',
             'O tamanho do context window varia significativamente por modelo e afeta diretamente quais casos de uso são práticos:',
             "As contagens de palavras de GPT-6.3 Astra, Gemini 4 Carbon e Llama são estimativas com cerca de 0,75 palavra em inglês por token (o número do Claude é da Anthropic) e as páginas são aproximadas. Os valores acima são máximos do modelo. A IA local costuma carregar menos: o Ollama usa por padrão 4k tokens abaixo de 24 GiB de VRAM, 32k de 24 a 48 GiB e 256k a partir de 48 GiB. Aumente o ajuste antes de enviar documentos longos.",
           ],
@@ -2252,8 +2288,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
           items: [
             "**Coloque as instruções críticas primeiro.** O system prompt é processado antes de qualquer mensagem do usuário. Instruções enterradas no meio de prompts longos são ignoradas com mais facilidade por causa do efeito \"lost in the middle\". Coloque restrições e definição de papel no system prompt.",
-            '**A temperatura é um controle gradual, não um interruptor binário.** Se o modelo aceitar, use temperatura 0 para geração de código e tarefas factuais. Use 0,5–0,7 para geração de conteúdo. Acima de 1,0, a diversidade aumenta mas o risco de alucinação sobe significativamente.',
-            '**O número de tokens afeta custo e latência de forma linear.** O preço da API é por token (entrada e saída). Um system prompt de 10.000 tokens com 100 usuários diários custa 1.000.000 tokens/dia só em entrada — comprima as instruções sem piedade.',
+            '**A temperatura é um controle gradual, não um interruptor binário.** Se o modelo aceitar, use temperatura 0 para geração de código e tarefas factuais. Use 0,5–0,7 para geração de conteúdo. Acima de 1,0 a saída fica mais variada e os erros mais prováveis.',
+            '**O número de tokens afeta custo e latência de forma linear.** O preço da API é por token (entrada e saída). Um system prompt de 10.000 tokens com 100 usuários que enviam uma requisição por dia custa 1.000.000 tokens/dia só em entrada — comprima as instruções sem piedade.',
             '**Os modelos não "sabem" que estão errados.** A alucinação é uma propriedade estrutural da previsão de tokens — o modelo produz o que é estatisticamente provável, não o que é verificado. Sempre valide afirmações factuais para saídas de alto risco.',
             '**Context window ≠ qualidade de atenção.** Um context window de 1.000.000 tokens não significa que o modelo presta atenção igualmente a todos os 1.000.000 tokens. Em documentos muito longos, considere dividi-los e recuperar apenas os trechos relevantes (RAG) em vez de enviar tudo.',
           ],
@@ -2266,7 +2302,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           columns: ['Equívoco', 'O que realmente acontece', 'Implicação para prompt engineering'],
           rows: [
             { Equívoco: '"O modelo lê e entende meu documento"', 'O que realmente acontece': 'O modelo processa sequências de tokens e prevê continuações — nenhuma compreensão de leitura ocorre', 'Implicação para prompt engineering': 'Especifique explicitamente o que você quer extrair; não assuma que o modelo infere seu objetivo' },
-            { Equívoco: '"O modelo lembra da nossa última conversa"', 'O que realmente acontece': 'Cada chamada à API é stateless; o histórico deve ser incluído explicitamente no context window', 'Implicação para prompt engineering': 'Inclua o contexto anterior relevante no system prompt ou no histórico de conversa' },
+            { Equívoco: '"O modelo lembra da nossa última conversa"', 'O que realmente acontece': 'O modelo em si não retém nada entre chamadas; se o app ou a API não guardarem o histórico, inclua-o você', 'Implicação para prompt engineering': 'Inclua o contexto anterior relevante no system prompt ou no histórico de conversa' },
             { Equívoco: '"O modelo sabe a data atual"', 'O que realmente acontece': 'O modelo tem um corte de treinamento e não sabe que dia é a menos que seja informado', 'Implicação para prompt engineering': 'Injete a data atual no system prompt para qualquer tarefa sensível à data' },
             { Equívoco: '"Temperatura mais alta = saída mais inteligente"', 'O que realmente acontece': 'A temperatura controla a aleatoriedade da amostragem, não a capacidade ou a precisão', 'Implicação para prompt engineering': 'Use temperatura baixa (0,0–0,3) para tarefas analíticas; mais alta para variação criativa' },
             { Equívoco: '"O modelo pode contar caracteres de forma confiável"', 'O que realmente acontece': 'Os limites de token são unidades de subpalavra; contagem precisa de caracteres ou palavras não é uma habilidade nativa', 'Implicação para prompt engineering': 'Não confie no modelo para contar palavras com precisão; use pós-processamento ou código' },
@@ -2284,7 +2320,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           content: [
             '**As famílias de LLM diferem nos dados de treinamento e na tokenização, e as regras de uso mudam conforme o mercado.** Compreender essas diferenças é fundamental para equipes que implantam modelos globalmente.',
             "**A Qwen publica modelos de pesos abertos como o Qwen4-35B-A3B**, cuja ficha indica contexto nativo de 1.048.576 tokens e atenção híbrida linear e esparsa. Os tokenizadores variam entre famílias de modelos, então o mesmo texto em chinês, japonês ou coreano pode gerar contagens diferentes. Conte com o tokenizador do modelo que você realmente usa.",
-            "**A Mistral AI, sediada na França, oferece o Mistral Small 4 e o Mistral Large 4.** A documentação descreve o Large 4 como um modelo mixture-of-experts de pesos abertos com 1 milhão de tokens de contexto e mais de 160 idiomas. A Mistral declara que não divulga seus conjuntos de treinamento, então verifique a conformidade com o GDPR e a Lei de IA da UE na sua própria implantação em vez de deduzi-la da sede do fornecedor.",
+            "**A Mistral AI, sediada na França, oferece o Mistral Small 4 e o Mistral Large 4.** A documentação descreve o Large 4 como um modelo mixture-of-experts de pesos abertos com 1 milhão de tokens de contexto e mais de 160 idiomas. A Mistral declara que não divulga os conjuntos de dados específicos usados para treinar seus modelos, então verifique a conformidade com o GDPR e a Lei de IA da UE na sua própria implantação em vez de deduzi-la da sede do fornecedor.",
             "**A DeepSeek publica o DeepSeek-V4 com pesos abertos.** A ficha descreve o V4-Pro como um modelo mixture-of-experts com 1,6 trilhão de parâmetros no total e 49 bilhões ativados, o V4-Flash com 284 bilhões no total e 13 bilhões ativados, contexto de 1 milhão de tokens e atenção híbrida. Um V4.1-Flash mais novo também foi publicado.",
           ],
         },
@@ -2304,7 +2340,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**Comece com os tokens: entenda que os LLMs não veem letras ou palavras, mas tokens (unidades de subpalavra), geralmente 1–2 tokens por palavra em inglês.** Use um tokenizador online (por exemplo, o da OpenAI) para contar tokens em texto de exemplo. Veja como "ChatGPT" vira "Chat" + "GPT", e como isso afeta os preços e os context windows.',
             '**Aprenda as três camadas principais da arquitetura transformer: embeddings, attention e projeção de saída.** Você não precisa implementar, mas entenda conceitualmente: embeddings convertem tokens em vetores, o attention compara todos os pares de tokens para entender relações, a projeção de saída mapeia de volta ao vocabulário. Isso explica por que os LLMs entendem contexto e por que alucinam.',
             '**Entenda por que os LLMs alucinam: eles preveem "próximos tokens prováveis" com base em padrões de dados de treinamento, não "fatos corretos".** Quando os dados de treinamento têm informações conflitantes ou escassas sobre um tópico, a melhor estimativa do modelo às vezes está errada. Esta é uma propriedade fundamental, não um bug corrigível. Defina a temperatura (T) baixa para tarefas factuais, alta para as criativas.',
-            "**Experimente temperatura e top-p para ver como eles alteram a saída.** Gere texto a T=0,0 (determinístico), T=0,7 (variado mas coerente) e T=1,5 (aleatório). Veja que T mais alto = mais variação. Entenda que o top-p (nucleus sampling) filtra tokens improváveis, reduzindo o nonsense. Faça isso com um modelo de IA local, porque muitos modelos em nuvem rejeitam ou ignoram esses ajustes.",
+            "**Experimente temperatura e top-p para ver como eles alteram a saída.** Gere texto a T=0,0 (quase determinístico), T=0,7 (variado mas coerente) e T=1,5 (aleatório). Veja que T mais alto = mais variação. Entenda que o top-p (nucleus sampling) filtra tokens improváveis, reduzindo o nonsense. Faça isso com um modelo de IA local, porque muitos modelos em nuvem rejeitam ou ignoram esses ajustes.",
             '**Entenda os context windows: o modelo "vê" apenas uma janela fixa de tokens recentes.** A janela de 1,05M tokens do GPT-6.3 Astra equivale a ~790.000 palavras. Informações antigas são "esquecidas" porque ficam fora da janela. Isso explica por que os LLMs às vezes contradizem informações anteriores em uma conversa longa.',
           ],
         },
@@ -2322,7 +2358,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               q: 'O que a temperatura faz em um LLM?',
-              a: "A temperatura controla com que aleatoriedade o modelo faz amostragem da sua distribuição de probabilidade. Temperatura 0 sempre escolhe o token de maior probabilidade (determinístico). Temperatura 1,0 faz amostragem proporcionalmente à distribuição. Acima de 1,5, a distribuição se achata e o risco de alucinação aumenta. A maioria dos casos de produção funciona melhor entre 0,1 e 0,7. Muitos modelos de ponta em nuvem, como Claude Opus 5.5 e GPT-6.3 Astra, já não aceitam temperatura personalizada; os programas de IA local aceitam.",
+              a: "A temperatura controla com que aleatoriedade o modelo faz amostragem da sua distribuição de probabilidade. Temperatura 0 sempre escolhe o token de maior probabilidade (quase determinístico). Temperatura 1,0 faz amostragem proporcionalmente à distribuição. Acima de 1,5 a saída fica muito mais aleatória e os erros mais prováveis. 0,1–0,7 é uma faixa inicial comum. O Claude Opus 5.5 não aceita mais temperatura personalizada, e a OpenAI orienta removê-la no GPT-6 Astra com raciocínio ativado; os programas de IA local aceitam.",
             },
             {
               q: 'Por que a posição das informações em um prompt importa?',
@@ -2354,7 +2390,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               q: 'Qual é a diferença entre temperatura e top-p?',
-              a: "A temperatura aguça ou achata toda a distribuição de probabilidade — temperatura 0 = determinístico, temperatura 1,0 = padrão, temperatura 2,0 = muito aleatório. Top-p (nucleus sampling) restringe a amostragem ao menor conjunto de tokens cuja probabilidade acumulada atinge p — top-p 0,9 significa \"amostrar dos tokens que constituem 90% da massa de probabilidade\". Para a maioria das tarefas, ajuste o top-p (0,8–0,95) em vez da temperatura; a temperatura é mais adequada para controle de criatividade. Muitos modelos de ponta em nuvem, como Claude Opus 5.5 e GPT-6.3 Astra, já não aceitam temperatura personalizada; os programas de IA local aceitam.",
+              a: "A temperatura aguça ou achata toda a distribuição de probabilidade — temperatura 0 = quase determinístico, temperatura 1,0 = padrão, temperatura 2,0 = muito aleatório. Top-p (nucleus sampling) restringe a amostragem ao menor conjunto de tokens cuja probabilidade acumulada atinge p — top-p 0,9 significa \"amostrar dos tokens que constituem 90% da massa de probabilidade\". Para a maioria das tarefas, ajuste o top-p (0,8–0,95) em vez da temperatura; a temperatura é mais adequada para controle de criatividade. O Claude Opus 5.5 não aceita mais temperatura personalizada, e a OpenAI orienta removê-la no GPT-6 Astra com raciocínio ativado; os programas de IA local aceitam.",
             },
             { q: "O que significa uma janela de contexto de 100 milhões de tokens?", a: "Que um modelo poderia ler 100 milhões de tokens em uma única requisição. A Magic, que anunciou em agosto de 2024 um modelo de pesquisa chamado LTM-2-mini com essa janela, estima isso em cerca de 10 milhões de linhas de código ou 750 romances. GPT-6.3 Astra, Claude Opus 5.5 e Gemini 4 Carbon oferecem cerca de 1 milhão de tokens, umas 100 vezes menos. O tamanho diz quanto cabe, não com que confiabilidade o modelo usa cada parte." },
             { q: "Como os tokens afetam a qualidade e o tamanho das respostas?", a: "A entrada e a resposta dividem a janela de contexto, e cada modelo ainda limita a saída: 128.000 tokens no GPT-6.3 Astra e no Claude Opus 5.5. Um limite de tokens baixo pode cortar a resposta no meio da frase. Entradas longas custam mais e respondem mais devagar, e a precisão pode cair conforme a janela enche, então envie o que é relevante em vez de tudo." },
@@ -2367,7 +2403,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '[Vaswani et al., 2017. "Attention Is All You Need"](https://arxiv.org/abs/1706.03762) — o artigo original do transformer que introduz o mecanismo de self-attention que fundamenta todos os LLMs modernos',
             '[Liu et al., 2023. "Lost in the Middle: How Language Models Use Long Contexts"](https://arxiv.org/abs/2307.03172) — estudo que mostra que o desempenho depende de onde está a informação relevante em um contexto longo',
             '[Ouyang et al., 2022. "Training language models to follow instructions with human feedback"](https://arxiv.org/abs/2203.02155) — o artigo InstructGPT introduzindo RLHF aplicado ao GPT-3, a base para o ChatGPT e os LLMs alinhados modernos',
-            '[OpenAI. Documentação do Tokenizador](https://platform.openai.com/docs/guides/tokens) — guia interativo para contagem de tokens e como o tokenizador codifica texto para modelos GPT',
+            '[OpenAI. tiktoken](https://github.com/openai/tiktoken) — a biblioteca de tokenização BPE de código aberto da OpenAI',
             '[Grattafiori et al., 2024. "The Llama 3 Herd of Models"](https://arxiv.org/abs/2407.21783) — artigo da Meta sobre a arquitetura do Llama 3, o corpus de pré-treinamento de cerca de 15 trilhões de tokens e o pipeline de instruction-tuning',
             '[Anthropic. Constitutional AI: Harmlessness from AI Feedback](https://www.anthropic.com/research/constitutional-ai-harmlessness-from-ai-feedback) — pesquisa da Anthropic sobre o uso de uma "constituição" para guiar o comportamento do modelo como alternativa ao RLHF puro',
             '[HuggingFace. Tokenizers Library & Summary](https://huggingface.co/docs/transformers/main/tokenizer_summary) — análise técnica profunda de BPE, WordPiece, SentencePiece e outros algoritmos de tokenização usados em LLMs modernos',
@@ -2376,6 +2412,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '[Fu et al., 2023. "Hungry Hungry Hippos: Towards Language Modeling with State Space Models"](https://arxiv.org/abs/2212.14052) — pesquisa sobre alternativas ao transformer attention puro para processamento eficiente de contextos longos',
             "[Magic. 100M Token Context Windows](https://magic.dev/blog/100m-token-context-windows) — anúncio do desenvolvedor sobre o modelo de pesquisa de 100M de tokens",
             "[Anthropic. Claude Models Overview](https://platform.claude.com/docs/en/models/overview) — limites atuais de contexto e saída do Claude",
+            '[Anthropic. Model deprecations](https://platform.claude.com/docs/en/about-claude/model-deprecations) — parâmetros de amostragem recusados pelos modelos Claude atuais',
+            '[OpenAI. Guia do GPT-6 Astra](https://developers.openai.com/api/docs/guides/latest-model/gpt-6-astra) — quando remover temperature e top-p',
+            '[Google. Novidades do Gemini 3.6](https://ai.google.dev/gemini-api/docs/whats-new-gemini-3.6) — parâmetros de amostragem obsoletos e ignorados',
+            '[Mistral. Dados de treinamento](https://help.mistral.ai/en/articles/347390-does-mistral-ai-communicate-on-the-training-datasets) — o que a Mistral divulga sobre os dados de treinamento',
             "[OpenAI. GPT-6.3 Astra](https://developers.openai.com/api/docs/models/gpt-6.3-astra) — limites de contexto e saída do GPT-6.3 Astra",
             "[Google. Gemini 4 Carbon](https://aistudio.google.com/docs/models/gemini-4-carbon) — limites de contexto e saída do Gemini 4 Carbon",
             "[Ollama. Context Length](https://docs.ollama.com/context-length) — contexto padrão para IA local",
@@ -2404,7 +2444,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         description: '대규모 언어 모델의 작동 방식과 할 수 있는 일에 대한 다섯 가지 널리 퍼진 오해와 실제 동작에 대한 설명.',
         itemListElement: [
           { '@type': 'ListItem', position: 1, name: '모델이 내 문서를 읽고 이해한다', description: '모델은 토큰 시퀀스를 처리하고 연속을 예측합니다 — 독해가 이루어지지 않습니다. 추출하고자 하는 것을 명시적으로 지정하십시오; 모델이 목표를 추론한다고 가정하지 마십시오.' },
-          { '@type': 'ListItem', position: 2, name: '모델이 지난 대화를 기억한다', description: '각 API 호출은 무상태입니다; 기록은 컨텍스트 윈도우에 명시적으로 포함해야 합니다. 관련 이전 컨텍스트를 시스템 프롬프트 또는 대화 기록에 포함시키십시오.' },
+          { '@type': 'ListItem', position: 2, name: '모델이 지난 대화를 기억한다', description: '모델 자체는 호출 사이에 아무것도 기억하지 않습니다. 앱이나 API가 기록을 저장하지 않으면 직접 포함해야 합니다. 관련 이전 컨텍스트를 시스템 프롬프트 또는 대화 기록에 포함시키십시오.' },
           { '@type': 'ListItem', position: 3, name: '모델이 현재 날짜를 안다', description: '모델에는 학습 종료일이 있으며 알려주지 않으면 오늘 날짜를 모릅니다. 날짜에 민감한 과제의 경우 시스템 프롬프트에 현재 날짜를 주입하십시오.' },
           { '@type': 'ListItem', position: 4, name: '온도가 높을수록 더 똑똑한 출력이 나온다', description: '온도는 능력이나 정확도가 아닌 샘플링 무작위성을 제어합니다. 분석 과제에는 낮은 온도(0.0–0.3)를 사용하십시오; 창의적 변형에는 높은 온도를 사용하십시오.' },
           { '@type': 'ListItem', position: 5, name: '모델이 문자 수를 안정적으로 셀 수 있다', description: '토큰 경계는 서브워드 단위입니다; 정확한 문자 또는 단어 계산은 기본 기능이 아닙니다. 정확한 단어 세기를 모델에 의존하지 마십시오; 후처리 또는 코드를 사용하십시오.' },
@@ -2461,8 +2501,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
           items: [
             '**LLM은 답변이 아닌 토큰을 예측합니다.** 통계적으로 확률이 높은 텍스트 시퀀스를 생성합니다 — 검색된 사실, 논리적 추론, 또는 검증된 정보가 아닙니다.',
             '**1 토큰 ≈ 영어 단어 0.75개.** 1,000단어 문서는 약 1,300개의 토큰을 사용합니다. 다른 언어에서는 비율이 다릅니다.',
-            "**[온도](/ko/prompt-engineering/prompt-engineering-glossary#temperature)는 창의성과 결정성의 균형을 조절합니다.** 온도 0은 거의 결정적이고, 1.0은 확률에 비례한 샘플링이며, 1.5를 넘으면 환각 위험이 커집니다. 많은 클라우드 모델은 이 설정을 더 이상 받지 않습니다.",
-            '**[컨텍스트 윈도우](/ko/prompt-engineering/prompt-engineering-glossary#context-window)는 메모리가 아닙니다.** GPT-6.3 Astra: 105만 토큰. Claude Opus 5.5: 100만 토큰. Gemini 4 Carbon: 100만 토큰. 세션 간에는 아무것도 유지되지 않습니다.',
+            "**[온도](/ko/prompt-engineering/prompt-engineering-glossary#temperature)는 창의성과 결정성의 균형을 조절합니다.** 온도 0은 거의 결정적이고, 1.0은 확률에 비례한 샘플링이며, 1.5를 넘으면 출력의 무작위성이 크게 늘어 오류가 생기기 쉽습니다. 많은 클라우드 모델은 이 설정을 더 이상 받지 않습니다.",
+            '**[컨텍스트 윈도우](/ko/prompt-engineering/prompt-engineering-glossary#context-window)는 메모리가 아닙니다.** GPT-6.3 Astra: 105만 토큰. Claude Opus 5.5: 100만 토큰. Gemini 4 Carbon: 100만 토큰. 모델 자체는 세션 간에 아무것도 유지하지 않습니다.',
             "**위치가 중요합니다.** 모델은 대체로 긴 컨텍스트의 중간보다 처음과 끝의 정보를 더 잘 활용합니다. 핵심 지시는 처음과 끝에 두십시오.",
             '**[RLHF](/ko/prompt-engineering/prompt-engineering-glossary#rlhf)는 능력이 아닌 행동을 형성합니다.** 거절, 어조, 유용성은 기본 아키텍처가 아닌 학습 후 파인튜닝에서 비롯됩니다.',
           ],
@@ -2494,7 +2534,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'LLM 학습 방법: 사전 학습과 RLHF',
           content: [
             '**LLM 학습은 두 가지 뚜렷한 단계로 이루어집니다: 사전 학습(원시 텍스트에서 언어 패턴 학습)과 학습 후 정렬(인간 피드백으로 행동 형성).** 이 두 단계는 서로 다른 능력을 만들어 내며, 유사한 벤치마크 점수에도 불구하고 서로 다른 연구소의 모델이 왜 다르게 행동하는지를 설명합니다.',
-            '사전 학습 중에 모델은 대규모 코퍼스를 처리합니다 — Meta는 Llama 3 제품군에 대해 약 15조 개의 토큰이라는 수치를 공개했습니다. OpenAI, Anthropic, Google DeepMind는 비공개 최신 모델의 코퍼스 규모를 공개하지 않으므로, GPT-6.3 Astra이나 Claude Opus 5.5, Gemini 4 Carbon에 대해 인용되는 수치는 공개된 값이 아니라 추정치입니다. 목표는 단순합니다: 다음 토큰을 예측하는 것입니다. 명시적인 지식은 저장되지 않으며, 모든 정보는 통계적 패턴으로 모델 가중치에 인코딩됩니다.',
+            '사전 학습 중에 모델은 대규모 코퍼스를 처리합니다 — Meta는 Llama 3 제품군에 대해 약 15조 개의 토큰이라는 수치를 공개했습니다. OpenAI, Anthropic, Google DeepMind는 비공개 최신 모델의 코퍼스 규모를 공개하지 않으므로, GPT-6.3 Astra나 Claude Opus 5.5, Gemini 4 Carbon에 대해 인용되는 수치는 공개된 값이 아니라 추정치입니다. 목표는 단순합니다: 다음 토큰을 예측하는 것입니다. 명시적인 지식은 저장되지 않으며, 모든 정보는 통계적 패턴으로 모델 가중치에 인코딩됩니다.',
             '학습 후 정렬 — 일반적으로 인간 피드백 강화 학습(RLHF) 또는 그 변형(RLAIF, DPO) — 은 모델을 유용한 어시스턴트로 만들어 줍니다. 인간 평가자가 유용성, 무해성, 정직성을 기준으로 출력을 평가합니다. 그 평가를 바탕으로 보상 모델이 학습되고, 기반 LLM은 보상을 최대화하도록 파인튜닝됩니다. RLHF는 거절 행동, 어조, 안전 가이드라인을 결정하며 — 기본 아키텍처가 아닙니다.',
           ],
           items: [
@@ -2524,7 +2564,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         contextWindowSection: {
           title: '[컨텍스트 윈도우](/ko/prompt-engineering/prompt-engineering-glossary#context-window): 모델이 볼 수 있는 것',
           content: [
-            '**[컨텍스트 윈도우](/ko/prompt-engineering/prompt-engineering-glossary#context-window)는 모델이 단일 추론 호출에서 처리할 수 있는 최대 토큰 수입니다 — 시스템 프롬프트, 대화 기록, 문서, 현재 사용자 메시지를 모두 합한 것입니다.** 세션 간에는 아무것도 유지되지 않으며, 모델은 매번 새롭게 시작합니다.',
+            '**[컨텍스트 윈도우](/ko/prompt-engineering/prompt-engineering-glossary#context-window)는 모델이 단일 추론 호출에서 처리할 수 있는 최대 토큰 수입니다 — 시스템 프롬프트, 대화 기록, 문서, 현재 사용자 메시지를 모두 합한 것입니다.** 모델 자체는 호출 사이에 아무것도 유지하지 않으며, 앱이 기록을 저장해 다시 보낼 수 있습니다.',
             '컨텍스트 윈도우 크기는 모델에 따라 크게 다르며, 어떤 사용 사례가 실용적인지에 직접적으로 영향을 미칩니다:',
             "GPT-6.3 Astra, Gemini 4 Carbon, Llama의 단어 수는 토큰당 영어 단어 약 0.75개로 추정한 값이며(Claude 수치는 Anthropic 자료), 페이지 수는 대략적인 값입니다. 위 수치는 모델의 최대치입니다. 로컬 AI는 더 작게 불러오는 경우가 많습니다. Ollama의 기본값은 VRAM 24 GiB 미만에서 4k, 24~48 GiB에서 32k, 48 GiB 이상에서 256k 토큰이므로 긴 문서를 보내기 전에 설정을 올리십시오.",
           ],
@@ -2544,8 +2584,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
           items: [
             "**핵심 지시를 먼저 배치하십시오.** 시스템 프롬프트는 모든 사용자 메시지보다 먼저 처리됩니다. 긴 프롬프트 중간에 묻힌 지시는 \"중간 손실\" 효과 때문에 놓치기 쉽습니다. 제약과 역할 정의는 시스템 프롬프트에 두십시오.",
-            '**온도는 이진 스위치가 아닌 조절 다이얼입니다.** 모델이 이 설정을 받는다면 코드 생성과 사실 기반 과제에는 온도 0을 사용하십시오. 콘텐츠 생성에는 0.5–0.7을 사용하십시오. 1.0 초과는 다양성을 높이지만 환각 위험도 크게 증가합니다.',
-            '**토큰 수는 비용과 지연 시간에 선형적으로 영향을 미칩니다.** API 가격은 토큰당(입력 및 출력) 책정됩니다. 일일 사용자 100명의 10,000 토큰 시스템 프롬프트는 입력만으로도 하루 100만 토큰의 비용이 발생합니다 — 지시사항을 철저하게 압축하십시오.',
+            '**온도는 이진 스위치가 아닌 조절 다이얼입니다.** 모델이 이 설정을 받는다면 코드 생성과 사실 기반 과제에는 온도 0을 사용하십시오. 콘텐츠 생성에는 0.5–0.7을 사용하십시오. 1.0을 넘으면 출력이 더 다양해지고 오류도 생기기 쉽습니다.',
+            '**토큰 수는 비용과 지연 시간에 선형적으로 영향을 미칩니다.** API 가격은 토큰당(입력 및 출력) 책정됩니다. 하루 한 번씩 요청하는 사용자 100명에게 10,000 토큰 시스템 프롬프트는 입력만으로도 하루 100만 토큰의 비용이 발생합니다 — 지시사항을 철저하게 압축하십시오.',
             '**모델은 자신이 틀렸다는 것을 "알지" 못합니다.** 환각은 토큰 예측의 구조적 특성입니다 — 모델은 검증된 정보가 아닌 통계적으로 확률이 높은 것을 출력합니다. 중요한 응용 프로그램에서는 항상 사실 주장을 검증하십시오.',
             '**컨텍스트 윈도우 ≠ 어텐션 품질.** 1,000,000 토큰 컨텍스트 윈도우가 모델이 모든 1,000,000 토큰에 동등하게 주의를 기울인다는 의미는 아닙니다. 매우 긴 문서는 모두 보내기보다 나누어 관련 부분만 검색하는 방식(RAG)을 고려하십시오.',
           ],
@@ -2557,7 +2597,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           columns: ['오해', '실제로 일어나는 일', '프롬프트 엔지니어링에 대한 시사점'],
           rows: [
             { '오해': '"모델이 내 문서를 읽고 이해한다"', '실제로 일어나는 일': '모델은 토큰 시퀀스를 처리하고 연속을 예측합니다 — 독해가 이루어지지 않습니다', '프롬프트 엔지니어링에 대한 시사점': '추출하고자 하는 것을 명시적으로 지정하십시오; 모델이 목표를 추론한다고 가정하지 마십시오' },
-            { '오해': '"모델이 지난 대화를 기억한다"', '실제로 일어나는 일': '각 API 호출은 무상태입니다; 기록은 컨텍스트 윈도우에 명시적으로 포함해야 합니다', '프롬프트 엔지니어링에 대한 시사점': '관련 이전 컨텍스트를 시스템 프롬프트 또는 대화 기록에 포함시키십시오' },
+            { '오해': '"모델이 지난 대화를 기억한다"', '실제로 일어나는 일': '모델 자체는 호출 사이에 아무것도 기억하지 않습니다. 앱이나 API가 기록을 저장하지 않으면 직접 포함해야 합니다', '프롬프트 엔지니어링에 대한 시사점': '관련 이전 컨텍스트를 시스템 프롬프트 또는 대화 기록에 포함시키십시오' },
             { '오해': '"모델이 현재 날짜를 안다"', '실제로 일어나는 일': '모델에는 학습 종료일이 있으며 알려주지 않으면 오늘 날짜를 모릅니다', '프롬프트 엔지니어링에 대한 시사점': '날짜에 민감한 과제의 경우 시스템 프롬프트에 현재 날짜를 주입하십시오' },
             { '오해': '"온도가 높을수록 더 똑똑한 출력이 나온다"', '실제로 일어나는 일': '온도는 능력이나 정확도가 아닌 샘플링 무작위성을 제어합니다', '프롬프트 엔지니어링에 대한 시사점': '분석 과제에는 낮은 온도(0.0–0.3)를 사용하십시오; 창의적 변형에는 높은 온도를 사용하십시오' },
             { '오해': '"모델이 문자 수를 안정적으로 셀 수 있다"', '실제로 일어나는 일': '토큰 경계는 서브워드 단위입니다; 정확한 문자 또는 단어 계산은 기본 기능이 아닙니다', '프롬프트 엔지니어링에 대한 시사점': '정확한 단어 세기를 모델에 의존하지 마십시오; 후처리 또는 코드를 사용하십시오' },
@@ -2575,7 +2615,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           content: [
             '**LLM 계열마다 학습 데이터와 토크나이제이션이 다르며, 사용에 적용되는 규정도 시장마다 다릅니다.** 이러한 차이를 이해하는 것은 모델을 전 세계적으로 배포하는 팀에게 매우 중요합니다.',
             "**Qwen은 Qwen4-35B-A3B 같은 공개 가중치 모델을 배포합니다.** 모델 카드에는 1,048,576 토큰의 기본 컨텍스트와 선형 어텐션과 희소 어텐션을 결합한 하이브리드 구조가 적혀 있습니다. 모델 계열마다 토크나이저가 달라 같은 중국어, 일본어, 한국어 글도 토큰 수가 다를 수 있으므로 실제로 쓰는 모델의 토크나이저로 세십시오.",
-            "**프랑스에 본사를 둔 Mistral AI는 Mistral Small 4와 Mistral Large 4를 제공합니다.** 공식 문서는 Large 4를 100만 토큰 컨텍스트와 160개 이상의 언어를 지원하는 공개 가중치 전문가 혼합 모델로 설명합니다. Mistral은 학습 데이터셋을 공개하지 않는다고 밝히고 있으므로, GDPR과 EU AI 법 준수 여부는 업체 소재지로 추정하지 말고 자체 배포 환경에서 확인하십시오.",
+            "**프랑스에 본사를 둔 Mistral AI는 Mistral Small 4와 Mistral Large 4를 제공합니다.** 공식 문서는 Large 4를 100만 토큰 컨텍스트와 160개 이상의 언어를 지원하는 공개 가중치 전문가 혼합 모델로 설명합니다. Mistral은 모델 학습에 사용한 구체적인 데이터셋을 공개하지 않는다고 밝히고 있으므로, GDPR과 EU AI 법 준수 여부는 업체 소재지로 추정하지 말고 자체 배포 환경에서 확인하십시오.",
             "**DeepSeek은 DeepSeek-V4를 공개 가중치로 배포합니다.** 모델 카드에 따르면 V4-Pro는 총 1.6조 개, 활성 490억 개 파라미터의 전문가 혼합 모델이고, V4-Flash는 총 2,840억 개, 활성 130억 개이며, 100만 토큰 컨텍스트와 하이브리드 어텐션을 갖춥니다. 더 새로운 V4.1-Flash도 공개되어 있습니다.",
           ],
         },
@@ -2595,7 +2635,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**토큰부터 시작하십시오: LLM이 글자나 단어가 아닌 토큰(서브워드 단위)을 보며, 영어에서는 일반적으로 단어당 1–2 토큰임을 이해하십시오.** 온라인 토크나이저(OpenAI 제공 도구 등)를 사용하여 샘플 텍스트의 토큰을 세어 보십시오. "ChatGPT"가 어떻게 "Chat" + "GPT"로 분할되는지, 그리고 이것이 가격 책정과 컨텍스트 윈도우에 어떤 영향을 미치는지 확인하십시오.',
             '**트랜스포머 아키텍처의 세 가지 핵심 레이어를 학습하십시오: 임베딩, 어텐션, 출력 프로젝션.** 직접 구현할 필요는 없지만 개념적으로 이해하십시오: 임베딩은 토큰을 벡터로 변환하고, 어텐션은 모든 토큰 쌍을 비교하여 관계를 파악하며, 출력 프로젝션은 다시 어휘로 매핑합니다. 이것이 LLM이 맥락을 이해하는 이유와 환각을 일으키는 이유를 설명합니다.',
             '**LLM이 환각을 일으키는 이유를 이해하십시오: "올바른 사실"이 아닌 학습 데이터 패턴을 기반으로 "확률적으로 그럴듯한 다음 토큰"을 예측합니다.** 학습 데이터에 특정 주제에 대한 상충되거나 부족한 정보가 있으면 모델의 최선의 추측이 틀릴 수도 있습니다. 이는 수정 가능한 버그가 아닌 근본적인 특성입니다. 사실 기반 과제에는 온도(T)를 낮게, 창의적인 과제에는 높게 설정하십시오.',
-            "**온도와 top-p를 실험하여 출력이 어떻게 변하는지 확인하십시오.** T=0.0(결정론적), T=0.7(다양하지만 일관성 있음), T=1.5(무작위)에서 텍스트를 생성하십시오. 더 높은 T = 더 많은 변형임을 확인하십시오. top-p(핵 샘플링)이 확률이 낮은 토큰을 필터링하여 의미 없는 출력을 줄인다는 것을 이해하십시오. 많은 클라우드 모델이 이 설정을 거부하거나 무시하므로 로컬 AI 모델로 실험하십시오.",
+            "**온도와 top-p를 실험하여 출력이 어떻게 변하는지 확인하십시오.** T=0.0(거의 결정론적), T=0.7(다양하지만 일관성 있음), T=1.5(무작위)에서 텍스트를 생성하십시오. 더 높은 T = 더 많은 변형임을 확인하십시오. top-p(핵 샘플링)이 확률이 낮은 토큰을 필터링하여 의미 없는 출력을 줄인다는 것을 이해하십시오. 많은 클라우드 모델이 이 설정을 거부하거나 무시하므로 로컬 AI 모델로 실험하십시오.",
             '**컨텍스트 윈도우를 이해하십시오: 모델은 최근 토큰의 고정된 윈도우만 "봅니다".** GPT-6.3 Astra의 105만 토큰 윈도우는 약 790,000단어에 해당합니다. 오래된 정보는 윈도우 밖으로 벗어나기 때문에 "잊혀집니다". 이것이 LLM이 긴 대화에서 이전 정보와 모순되는 발언을 하는 이유를 설명합니다.',
           ],
         },
@@ -2613,7 +2653,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               q: 'LLM에서 온도는 무엇을 합니까?',
-              a: "온도는 모델이 확률 분포에서 얼마나 무작위로 샘플링하는지를 제어합니다. 온도 0은 항상 가장 높은 확률의 다음 토큰을 선택합니다(결정론적). 온도 1.0은 분포에서 비례적으로 샘플링합니다. 1.5 초과는 분포를 평탄하게 만들고 환각 위험을 높입니다. 대부분의 프로덕션 사용 사례에서는 0.1에서 0.7 사이가 가장 효과적입니다. Claude Opus 5.5와 GPT-6.3 Astra를 비롯한 여러 클라우드 최신 모델은 사용자 지정 온도를 받지 않지만, 로컬 AI 런타임에서는 설정할 수 있습니다.",
+              a: "온도는 모델이 확률 분포에서 얼마나 무작위로 샘플링하는지를 제어합니다. 온도 0은 항상 가장 높은 확률의 다음 토큰을 선택합니다(거의 결정론적). 온도 1.0은 분포에서 비례적으로 샘플링합니다. 1.5를 넘으면 출력의 무작위성이 크게 늘어 오류가 생기기 쉽습니다. 0.1–0.7은 흔히 쓰는 시작 범위입니다. Claude Opus 5.5는 더 이상 사용자 지정 온도를 받지 않으며, OpenAI는 추론을 켠 GPT-6 Astra에서는 이를 제거하라고 안내합니다. 로컬 AI 런타임에서는 설정할 수 있습니다.",
             },
             {
               q: '프롬프트에서 정보의 위치가 왜 중요합니까?',
@@ -2645,7 +2685,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               q: '온도와 top-p의 차이는 무엇입니까?',
-              a: "온도는 전체 확률 분포를 날카롭게 하거나 평탄하게 합니다 — 온도 0 = 결정론적, 온도 1.0 = 표준, 온도 2.0 = 매우 무작위적. Top-p(핵 샘플링)는 샘플링을 누적 확률이 p에 도달하는 가장 작은 토큰 집합으로 제한합니다 — top-p 0.9는 \"확률 질량의 90%를 구성하는 토큰에서 샘플링\"을 의미합니다. 대부분의 과제에서는 온도가 아닌 top-p(0.8–0.95)를 조정하십시오; 온도는 창의성 제어를 위해 가장 효과적입니다. Claude Opus 5.5와 GPT-6.3 Astra를 비롯한 여러 클라우드 최신 모델은 사용자 지정 온도를 받지 않지만, 로컬 AI 런타임에서는 설정할 수 있습니다.",
+              a: "온도는 전체 확률 분포를 날카롭게 하거나 평탄하게 합니다 — 온도 0 = 거의 결정론적, 온도 1.0 = 표준, 온도 2.0 = 매우 무작위적. Top-p(핵 샘플링)는 샘플링을 누적 확률이 p에 도달하는 가장 작은 토큰 집합으로 제한합니다 — top-p 0.9는 \"확률 질량의 90%를 구성하는 토큰에서 샘플링\"을 의미합니다. 대부분의 과제에서는 온도가 아닌 top-p(0.8–0.95)를 조정하십시오; 온도는 창의성 제어를 위해 가장 효과적입니다. Claude Opus 5.5는 더 이상 사용자 지정 온도를 받지 않으며, OpenAI는 추론을 켠 GPT-6 Astra에서는 이를 제거하라고 안내합니다. 로컬 AI 런타임에서는 설정할 수 있습니다.",
             },
             { q: "1억 토큰 컨텍스트 윈도우는 무슨 뜻인가요?", a: "한 번의 요청에서 1억 토큰을 읽을 수 있다는 뜻입니다. 2024년 8월 이 크기의 연구 모델 LTM-2-mini를 발표한 Magic은 약 1,000만 줄의 코드 또는 소설 약 750권 분량이라고 설명합니다. GPT-6.3 Astra, Claude Opus 5.5, Gemini 4 Carbon은 약 100만 토큰으로 대략 100분의 1입니다. 윈도우 크기는 얼마나 담을 수 있는지를 말할 뿐, 모든 부분을 안정적으로 활용한다는 뜻은 아닙니다." },
             { q: "토큰은 답변의 품질과 길이에 어떤 영향을 주나요?", a: "입력과 답변은 컨텍스트 윈도우를 함께 쓰며, 모델마다 출력 길이 상한도 있습니다. GPT-6.3 Astra와 Claude Opus 5.5는 128,000 토큰입니다. 최대 토큰 수를 낮게 잡으면 답변이 문장 중간에서 끊길 수 있습니다. 입력이 길수록 비용이 늘고 응답이 느려지며 윈도우가 찰수록 정확도가 떨어질 수 있으므로, 전부가 아니라 관련 있는 내용을 보내십시오." },
@@ -2658,7 +2698,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '[Vaswani et al., 2017. "Attention Is All You Need"](https://arxiv.org/abs/1706.03762) — 모든 현대 LLM의 기반이 되는 셀프 어텐션 메커니즘을 소개한 원본 트랜스포머 논문',
             '[Liu et al., 2023. "Lost in the Middle: How Language Models Use Long Contexts"](https://arxiv.org/abs/2307.03172) — 긴 컨텍스트에서 필요한 정보의 위치에 따라 성능이 달라짐을 보인 연구',
             '[Ouyang et al., 2022. "Training language models to follow instructions with human feedback"](https://arxiv.org/abs/2203.02155) — GPT-3에 RLHF를 도입한 InstructGPT 논문, ChatGPT 및 현대 정렬된 LLM의 기반',
-            '[OpenAI. 토크나이저 문서](https://platform.openai.com/docs/guides/tokens) — 토큰 계산 및 GPT 모델용 텍스트 인코딩 방법에 대한 대화형 가이드',
+            '[OpenAI. tiktoken](https://github.com/openai/tiktoken) — OpenAI의 오픈 소스 BPE 토크나이저 라이브러리',
             '[Grattafiori et al., 2024. "The Llama 3 Herd of Models"](https://arxiv.org/abs/2407.21783) — Llama 3 아키텍처, 약 15조 토큰 규모의 사전 학습 코퍼스, 지시 튜닝 파이프라인에 관한 Meta의 논문',
             '[Anthropic. Constitutional AI: Harmlessness from AI Feedback](https://www.anthropic.com/research/constitutional-ai-harmlessness-from-ai-feedback) — 순수 RLHF의 대안으로 모델 행동을 안내하기 위해 "헌법"을 사용하는 것에 관한 Anthropic 연구',
             '[HuggingFace. Tokenizers Library & Summary](https://huggingface.co/docs/transformers/main/tokenizer_summary) — 현대 LLM에서 사용되는 BPE, WordPiece, SentencePiece 및 기타 토크나이제이션 알고리즘에 대한 기술적 심층 분석',
@@ -2667,6 +2707,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '[Fu et al., 2023. "Hungry Hungry Hippos: Towards Language Modeling with State Space Models"](https://arxiv.org/abs/2212.14052) — 효율적인 장문 컨텍스트 처리를 위한 순수 트랜스포머 어텐션의 대안에 관한 연구',
             "[Magic. 100M Token Context Windows](https://magic.dev/blog/100m-token-context-windows) — 1억 토큰 연구 모델에 대한 개발사 발표",
             "[Anthropic. Claude Models Overview](https://platform.claude.com/docs/en/models/overview) — Claude의 현재 컨텍스트 및 출력 한도",
+            '[Anthropic. Model deprecations](https://platform.claude.com/docs/en/about-claude/model-deprecations) — 현재 Claude 모델이 거부하는 샘플링 매개변수',
+            '[OpenAI. GPT-6 Astra 가이드](https://developers.openai.com/api/docs/guides/latest-model/gpt-6-astra) — 온도와 top-p를 제거해야 하는 경우',
+            '[Google. Gemini 3.6의 새로운 기능](https://ai.google.dev/gemini-api/docs/whats-new-gemini-3.6) — 지원 중단되어 무시되는 샘플링 매개변수',
+            '[Mistral. 학습 데이터셋](https://help.mistral.ai/en/articles/347390-does-mistral-ai-communicate-on-the-training-datasets) — Mistral이 학습 데이터에 대해 공개하는 내용',
             "[OpenAI. GPT-6.3 Astra](https://developers.openai.com/api/docs/models/gpt-6.3-astra) — GPT-6.3 Astra의 컨텍스트 및 출력 한도",
             "[Google. Gemini 4 Carbon](https://aistudio.google.com/docs/models/gemini-4-carbon) — Gemini 4 Carbon의 컨텍스트 및 출력 한도",
             "[Ollama. Context Length](https://docs.ollama.com/context-length) — 로컬 AI의 기본 컨텍스트 길이",
