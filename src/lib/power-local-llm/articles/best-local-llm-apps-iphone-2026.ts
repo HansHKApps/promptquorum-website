@@ -104,6 +104,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Vanta: Your Server, On-Device Models and API Keys (Not Benchmarked)', anchor: '#vanta' },
       { label: "Local AI: Offline Private Chat: Free to Try, One-Time Unlock (Not Benchmarked)", anchor: '#local-ai-huaxiaoman' },
       { label: 'OpenClient: Open-Source Chat App for Your Server or On-Device MLX (Not Benchmarked)', anchor: '#openclient' },
+      { label: 'On-Device AI Translator: Offline Translation with Local AI (Not Benchmarked)', anchor: '#on-device-ai-translator' },
       { label: 'Models by iPhone Tier', anchor: '#models-by-tier' },
       { label: 'Battery Drain and Thermal Throttling', anchor: '#battery-heat' },
       { label: 'iOS Shortcuts, Siri, and Sideloading', anchor: '#ios-integration' },
@@ -598,6 +599,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+      onDeviceAiTranslator: {
+        id: 'on-device-ai-translator',
+        title: 'On-Device AI Translator: Offline Translation with Local AI (Not Benchmarked)',
+        content:
+          '**On-Device AI Translator is an iPhone translation app, not a chat app: it translates with downloadable local AI models or with Apple\'s built-in system translation.** It was added after the main comparison, so it is not in the comparison table and was not part of our testing.',
+        items: [
+          '**Models:** Tencent Hy-MT2 1.8B and 7B, Google TranslateGemma 4B, Qwen3 and Qwen2.5, as named in the listing.',
+          '**Features:** 20 languages, can be set as the default translation app, and version 1.2 added two-way voice conversations.',
+          '**Requirements and price:** iOS 18.4 or later. Free download with Apple system translation; the AI models need a Lifetime or Pro in-app purchase (3-day trial), with no price shown in the sources we read.',
+          '**Privacy and licence:** According to the developer, translated text never leaves the device and the app goes online to download models. Closed source.',
+          '**Install path:** [App Store](https://apps.apple.com/us/app/on-device-ai-translator/id6759458075). The App Store lists version 1.2, released on 19 October 2026.',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: 'The details above come from the App Store listing and the developer\'s privacy policy; we have not timed this app on our test phones. Full notes: [On-Device AI Translator review](/power-local-llm/on-device-ai-translator-review).',
+          },
+        ],
+      },
       modelsByDevice: {
         id: 'models-by-tier',
         title: 'Models by iPhone Tier',
@@ -900,6 +920,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Vanta: Eigener Server, Modelle auf dem Gerät und API-Schlüssel (nicht gemessen)', anchor: '#vanta' },
       { label: "Local AI: Offline Private Chat: Gratis testen, Einmalkauf (nicht gemessen)", anchor: '#local-ai-huaxiaoman' },
       { label: 'OpenClient: Open-Source-Chat-App für Ihren Server oder MLX auf dem Gerät (nicht gemessen)', anchor: '#openclient' },
+      { label: 'On-Device AI Translator: Offline-Übersetzen mit lokaler KI (nicht gemessen)', anchor: '#on-device-ai-translator' },
       { label: 'Modelle nach iPhone-Modell', anchor: '#models-by-tier' },
       { label: 'Akkuverbrauch und thermisches Throttling', anchor: '#battery-heat' },
       { label: 'iOS Kurzbefehle, Siri und Sideloading', anchor: '#ios-integration' },
@@ -1394,6 +1415,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+      onDeviceAiTranslator: {
+        id: 'on-device-ai-translator',
+        title: 'On-Device AI Translator: Offline-Übersetzen mit lokaler KI (nicht gemessen)',
+        content:
+          '**On-Device AI Translator ist eine Übersetzungs-App für das iPhone, keine Chat-App: Sie übersetzt mit herunterladbaren lokalen KI-Modellen oder mit der in iOS eingebauten Übersetzung von Apple.** Sie kam nach dem Hauptvergleich hinzu, steht daher nicht in der Vergleichstabelle und war nicht Teil unserer Tests.',
+        items: [
+          '**Modelle:** Laut Store-Eintrag Tencent Hy-MT2 1.8B und 7B, Google TranslateGemma 4B, Qwen3 und Qwen2.5.',
+          '**Funktionen:** 20 Sprachen, als Standard-Übersetzungs-App einstellbar; Version 1.2 ergänzte Sprachgespräche in beide Richtungen.',
+          '**Voraussetzungen und Preis:** iOS 18.4 oder neuer. Kostenloser Download mit Apples Systemübersetzung; die KI-Modelle erfordern den In-App-Kauf Lifetime oder Pro (3 Tage Test), ein Preis steht in den gelesenen Quellen nicht.',
+          '**Datenschutz und Lizenz:** Laut Anbieter verlässt der übersetzte Text das Gerät nicht; online geht die App zum Herunterladen von Modellen. Closed Source.',
+          '**Installation:** [App Store](https://apps.apple.com/us/app/on-device-ai-translator/id6759458075). Der App Store führt Version 1.2 vom 19. Oktober 2026.',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: 'Die Angaben stammen aus dem App-Store-Eintrag und der Datenschutzerklärung des Anbieters; wir haben diese App nicht auf unseren Test-Handys gemessen. Ausführliche Notizen: [Test-Notizen zu On-Device AI Translator](/de/power-local-llm/on-device-ai-translator-review).',
+          },
+        ],
+      },
       modelsByDevice: {
         id: 'models-by-tier',
         title: 'Modelle nach iPhone-Modell',
@@ -1704,6 +1744,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Vanta：自分のサーバー、端末上のモデル、APIキー（未計測）', anchor: '#vanta' },
       { label: "Local AI: Offline Private Chat：無料で試せる買い切り型（未計測）", anchor: '#local-ai-huaxiaoman' },
       { label: 'OpenClient：自分のサーバーにも端末上のMLXにも対応するオープンソースチャット（未計測）', anchor: '#openclient' },
+      { label: 'On-Device AI Translator：ローカルAIでオフライン翻訳（未計測）', anchor: '#on-device-ai-translator' },
       { label: 'iPhoneモデル別推奨モデル', anchor: '#models-by-tier' },
       { label: 'バッテリー消耗と熱スロットリング', anchor: '#battery-heat' },
       { label: 'iOS Shortcuts、Siri、サイドローディング', anchor: '#ios-integration' },
@@ -2198,6 +2239,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+      onDeviceAiTranslator: {
+        id: 'on-device-ai-translator',
+        title: 'On-Device AI Translator：ローカルAIでオフライン翻訳（未計測）',
+        content:
+          '**On-Device AI Translatorはチャットではなく翻訳用のiPhoneアプリで、ダウンロードするローカルAIモデルか、Apple標準のシステム翻訳で翻訳します。**主要な比較の後に追加したため比較表には含まれず、当方のテスト対象でもありません。',
+        items: [
+          '**モデル：**掲載情報ではTencent Hy-MT2 1.8Bと7B、Google TranslateGemma 4B、Qwen3、Qwen2.5です。',
+          '**機能：**20言語に対応し、既定の翻訳アプリに設定できます。バージョン1.2で双方向の音声会話が追加されました。',
+          '**動作条件と価格：**iOS 18.4以降。ダウンロードは無料でAppleのシステム翻訳が使えます。AIモデルにはアプリ内購入のLifetimeまたはPro（3日間の試用あり）が必要で、確認した情報源に価格の記載はありません。',
+          '**プライバシーとライセンス：**開発者によると翻訳する文章は端末外に送られず、通信するのはモデルのダウンロード時です。ソースは非公開です。',
+          '**インストール：**[App Store](https://apps.apple.com/us/app/on-device-ai-translator/id6759458075)。App Storeの掲載バージョンは1.2（2026年10月19日公開）です。',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: '上記はApp Storeの掲載情報と開発者のプライバシーポリシーに基づく内容で、当方のテスト用端末で計測してはいません。詳細は[On-Device AI Translatorレビュー](/ja/power-local-llm/on-device-ai-translator-review)をご覧ください。',
+          },
+        ],
+      },
       modelsByDevice: {
         id: 'models-by-tier',
         title: 'iPhoneモデル別推奨モデル',
@@ -2500,6 +2560,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Vanta : votre serveur, des modèles embarqués et vos clés d’API (non mesurée)', anchor: '#vanta' },
       { label: "Local AI: Offline Private Chat : essai gratuit, achat unique (non mesuré)", anchor: '#local-ai-huaxiaoman' },
       { label: 'OpenClient : chat open source pour votre serveur ou MLX sur l’appareil (non mesuré)', anchor: '#openclient' },
+      { label: 'On-Device AI Translator : traduction hors ligne avec l’IA locale (non mesuré)', anchor: '#on-device-ai-translator' },
       { label: 'Modèles par génération d\'iPhone', anchor: '#models-by-tier' },
       { label: 'Autonomie et surchauffe', anchor: '#battery-heat' },
       { label: 'Raccourcis iOS, Siri et chargement latéral', anchor: '#ios-integration' },
@@ -2994,6 +3055,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+      onDeviceAiTranslator: {
+        id: 'on-device-ai-translator',
+        title: 'On-Device AI Translator : traduction hors ligne avec l’IA locale (non mesuré)',
+        content:
+          '**On-Device AI Translator est une application de traduction pour iPhone, pas une application de chat : elle traduit avec des modèles d’IA locale à télécharger ou avec la traduction système intégrée d’Apple.** Ajoutée après la comparaison principale, elle ne figure pas dans le tableau et n’a pas fait partie de nos tests.',
+        items: [
+          '**Modèles :** Tencent Hy-MT2 1.8B et 7B, Google TranslateGemma 4B, Qwen3 et Qwen2.5, selon la fiche.',
+          '**Fonctions :** 20 langues, utilisable comme application de traduction par défaut ; la version 1.2 a ajouté les conversations vocales dans les deux sens.',
+          '**Configuration et prix :** iOS 18.4 ou ultérieur. Téléchargement gratuit avec la traduction système d’Apple ; les modèles d’IA exigent l’achat intégré Lifetime ou Pro (essai de 3 jours), sans prix indiqué dans les sources consultées.',
+          '**Confidentialité et licence :** Selon le développeur, le texte traduit ne quitte pas l’appareil et l’application se connecte pour télécharger les modèles. Code fermé.',
+          '**Installation :** [App Store](https://apps.apple.com/us/app/on-device-ai-translator/id6759458075). L’App Store indique la version 1.2, publiée le 19 octobre 2026.',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: 'Ces informations viennent de la fiche de l’App Store et de la politique de confidentialité du développeur ; nous n’avons pas chronométré cette application sur nos téléphones de test. Notes complètes : [avis sur On-Device AI Translator](/fr/power-local-llm/on-device-ai-translator-review).',
+          },
+        ],
+      },
       modelsByDevice: {
         id: 'models-by-tier',
         title: 'Modèles par génération d\'iPhone',
@@ -3296,6 +3376,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Vanta：自建服务器、设备端模型与API密钥（未实测）', anchor: '#vanta' },
       { label: "Local AI: Offline Private Chat：免费试用、一次性解锁（未测速）", anchor: '#local-ai-huaxiaoman' },
       { label: 'OpenClient：可连接自建服务器或在设备上运行 MLX 的开源聊天应用（未实测）', anchor: '#openclient' },
+      { label: 'On-Device AI Translator：用本地AI离线翻译（未实测）', anchor: '#on-device-ai-translator' },
       { label: '按iPhone档次推荐模型', anchor: '#models-by-tier' },
       { label: '电池消耗与过热问题', anchor: '#battery-heat' },
       { label: 'iOS快捷指令、Siri与侧载', anchor: '#ios-integration' },
@@ -3790,6 +3871,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+      onDeviceAiTranslator: {
+        id: 'on-device-ai-translator',
+        title: 'On-Device AI Translator：用本地AI离线翻译（未实测）',
+        content:
+          '**On-Device AI Translator 是 iPhone 翻译应用而非聊天应用：它用可下载的本地 AI 模型或 Apple 内置的系统翻译来翻译。**它是在主要对比之后添加的，因此不在对比表中，也未参与我们的测试。',
+        items: [
+          '**模型：**据商店页面，包括腾讯 Hy-MT2 1.8B 和 7B、Google TranslateGemma 4B、Qwen3 和 Qwen2.5。',
+          '**功能：**支持 20 种语言，可设为默认翻译应用；1.2 版新增双向语音对话。',
+          '**要求与价格：**需要 iOS 18.4 或更高版本。免费下载并可使用 Apple 系统翻译；AI 模型需内购 Lifetime 或 Pro（3 天试用），我们查阅的来源未显示价格。',
+          '**隐私与许可：**开发者称翻译的文本不会离开设备，应用联网用于下载模型。闭源。',
+          '**安装方式：**[App Store](https://apps.apple.com/us/app/on-device-ai-translator/id6759458075)。App Store 显示版本 1.2，发布于 2026 年 10 月 19 日。',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: '以上信息来自 App Store 页面和开发者的隐私政策；我们没有在测试手机上对该应用计时。详情见 [On-Device AI Translator 评测](/zh/power-local-llm/on-device-ai-translator-review)。',
+          },
+        ],
+      },
       modelsByDevice: {
         id: 'models-by-tier',
         title: '按iPhone档次推荐模型',
@@ -4092,6 +4192,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Vanta: tu servidor, modelos en el dispositivo y claves de API (sin medir)', anchor: '#vanta' },
       { label: "Local AI: Offline Private Chat: prueba gratis, compra única (sin medir)", anchor: '#local-ai-huaxiaoman' },
       { label: 'OpenClient: chat open source para tu servidor o MLX en el dispositivo (sin medir)', anchor: '#openclient' },
+      { label: 'On-Device AI Translator: traducción sin conexión con IA local (sin medir)', anchor: '#on-device-ai-translator' },
       { label: 'Modelos según el modelo de iPhone', anchor: '#models-by-tier' },
       { label: 'Consumo de batería y throttling térmico', anchor: '#battery-heat' },
       { label: 'iOS Shortcuts, Siri y carga lateral', anchor: '#ios-integration' },
@@ -4586,6 +4687,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+      onDeviceAiTranslator: {
+        id: 'on-device-ai-translator',
+        title: 'On-Device AI Translator: traducción sin conexión con IA local (sin medir)',
+        content:
+          '**On-Device AI Translator es una app de traducción para iPhone, no de chat: traduce con modelos de IA local descargables o con la traducción del sistema de Apple.** Se añadió después de la comparativa principal, así que no está en la tabla y no formó parte de nuestras pruebas.',
+        items: [
+          '**Modelos:** Tencent Hy-MT2 1.8B y 7B, Google TranslateGemma 4B, Qwen3 y Qwen2.5, según la ficha.',
+          '**Funciones:** 20 idiomas, se puede fijar como app de traducción predeterminada y la versión 1.2 añadió conversaciones de voz en ambos sentidos.',
+          '**Requisitos y precio:** iOS 18.4 o posterior. Descarga gratuita con la traducción del sistema de Apple; los modelos de IA requieren la compra Lifetime o Pro (prueba de 3 días), sin precio visible en las fuentes consultadas.',
+          '**Privacidad y licencia:** Según el desarrollador, el texto traducido no sale del dispositivo y la app se conecta para descargar modelos. Código cerrado.',
+          '**Instalación:** [App Store](https://apps.apple.com/us/app/on-device-ai-translator/id6759458075). La App Store muestra la versión 1.2, publicada el 19 de octubre de 2026.',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: 'Los datos anteriores proceden de la ficha de la App Store y de la política de privacidad del desarrollador; no hemos cronometrado esta app en nuestros móviles de prueba. Notas completas: [análisis de On-Device AI Translator](/es/power-local-llm/on-device-ai-translator-review).',
+          },
+        ],
+      },
       modelsByDevice: {
         id: 'models-by-tier',
         title: 'Modelos según el modelo de iPhone',
@@ -4888,6 +5008,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Vanta: 자체 서버, 기기 내 모델, API 키(미측정)', anchor: '#vanta' },
       { label: "Local AI: Offline Private Chat: 무료 체험, 일회성 해제 (미측정)", anchor: '#local-ai-huaxiaoman' },
       { label: 'OpenClient: 내 서버 또는 기기 내 MLX를 쓰는 오픈소스 채팅 앱(미측정)', anchor: '#openclient' },
+      { label: 'On-Device AI Translator: 로컬 AI로 오프라인 번역(미측정)', anchor: '#on-device-ai-translator' },
       { label: 'iPhone 등급별 모델', anchor: '#models-by-tier' },
       { label: '배터리 소모와 열 제한', anchor: '#battery-heat' },
       { label: 'iOS Shortcuts, Siri 및 사이드로딩', anchor: '#ios-integration' },
@@ -5384,6 +5505,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+      onDeviceAiTranslator: {
+        id: 'on-device-ai-translator',
+        title: 'On-Device AI Translator: 로컬 AI로 오프라인 번역(미측정)',
+        content:
+          '**On-Device AI Translator는 채팅 앱이 아니라 iPhone 번역 앱으로, 내려받는 로컬 AI 모델이나 Apple의 내장 시스템 번역으로 번역합니다.** 주요 비교 이후에 추가되어 비교표에 없으며 당사 테스트 대상도 아니었습니다.',
+        items: [
+          '**모델:** 스토어 정보에 따르면 Tencent Hy-MT2 1.8B와 7B, Google TranslateGemma 4B, Qwen3, Qwen2.5입니다.',
+          '**기능:** 20개 언어를 지원하고 기본 번역 앱으로 설정할 수 있으며, 1.2 버전에서 양방향 음성 대화가 추가되었습니다.',
+          '**요구 사항과 가격:** iOS 18.4 이상. 무료로 내려받아 Apple 시스템 번역을 쓸 수 있고, AI 모델은 인앱 구매 Lifetime 또는 Pro(3일 체험)가 필요하며 확인한 출처에는 가격이 없습니다.',
+          '**개인정보와 라이선스:** 개발자에 따르면 번역하는 텍스트는 기기를 벗어나지 않고, 앱은 모델을 내려받을 때 온라인에 접속합니다. 비공개 소스입니다.',
+          '**설치:** [App Store](https://apps.apple.com/us/app/on-device-ai-translator/id6759458075). App Store에 표시된 버전은 1.2(2026년 10월 19일 출시)입니다.',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: '위 내용은 App Store 정보와 개발자의 개인정보 처리방침을 바탕으로 하며, 당사 테스트 휴대폰에서 측정하지는 않았습니다. 자세한 내용: [On-Device AI Translator 리뷰](/ko/power-local-llm/on-device-ai-translator-review).',
+          },
+        ],
+      },
       modelsByDevice: {
         id: 'models-by-tier',
         title: 'iPhone 등급별 모델',
@@ -5689,6 +5829,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Vanta: seu servidor, modelos no aparelho e chaves de API (não medido)', anchor: '#vanta' },
       { label: "Local AI: Offline Private Chat: teste grátis, compra única (sem medição)", anchor: '#local-ai-huaxiaoman' },
       { label: 'OpenClient: chat open source para o seu servidor ou MLX no aparelho (sem medição)', anchor: '#openclient' },
+      { label: 'On-Device AI Translator: tradução offline com IA local (sem medição)', anchor: '#on-device-ai-translator' },
       { label: 'Modelos conforme o modelo de iPhone', anchor: '#models-by-tier' },
       { label: 'Consumo de bateria e limitação térmica', anchor: '#battery-heat' },
       { label: 'iOS Shortcuts, Siri e sideloading', anchor: '#ios-integration' },
@@ -6183,6 +6324,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+      onDeviceAiTranslator: {
+        id: 'on-device-ai-translator',
+        title: 'On-Device AI Translator: tradução offline com IA local (sem medição)',
+        content:
+          '**On-Device AI Translator é um app de tradução para iPhone, não de chat: traduz com modelos de IA local baixáveis ou com a tradução do sistema da Apple.** Foi adicionado depois da comparação principal, por isso não está na tabela nem fez parte dos nossos testes.',
+        items: [
+          '**Modelos:** Tencent Hy-MT2 1.8B e 7B, Google TranslateGemma 4B, Qwen3 e Qwen2.5, conforme a página da loja.',
+          '**Recursos:** 20 idiomas, pode ser definido como app de tradução padrão e a versão 1.2 adicionou conversas por voz nos dois sentidos.',
+          '**Requisitos e preço:** iOS 18.4 ou posterior. Download gratuito com a tradução do sistema da Apple; os modelos de IA exigem a compra Lifetime ou Pro (teste de 3 dias), sem preço informado nas fontes consultadas.',
+          '**Privacidade e licença:** Segundo o desenvolvedor, o texto traduzido não sai do aparelho e o app se conecta para baixar modelos. Código fechado.',
+          '**Instalação:** [App Store](https://apps.apple.com/us/app/on-device-ai-translator/id6759458075). A App Store mostra a versão 1.2, lançada em 19 de outubro de 2026.',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: 'As informações acima vêm da página da App Store e da política de privacidade do desenvolvedor; não cronometramos este app nos nossos celulares de teste. Notas completas: [análise do On-Device AI Translator](/pt/power-local-llm/on-device-ai-translator-review).',
+          },
+        ],
+      },
       modelsByDevice: {
         id: 'models-by-tier',
         title: 'Modelos conforme o modelo de iPhone',
@@ -6485,6 +6645,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Vanta: خادمك ونماذج على الجهاز ومفاتيح API (لم يُقَس)', anchor: '#vanta' },
       { label: "Local AI: Offline Private Chat: تجربة مجانية وشراء لمرة واحدة (دون قياس)", anchor: '#local-ai-huaxiaoman' },
       { label: 'OpenClient: دردشة مفتوحة المصدر لخادمك أو لنماذج MLX على الجهاز (دون قياس)', anchor: '#openclient' },
+      { label: 'On-Device AI Translator: ترجمة دون اتصال بالذكاء الاصطناعي المحلي (دون قياس)', anchor: '#on-device-ai-translator' },
       { label: 'النماذج حسب فئة iPhone', anchor: '#models-by-tier' },
       { label: 'استنزاف البطارية والتباطؤ الحراري', anchor: '#battery-heat' },
       { label: 'iOS Shortcuts وSiri والتحميل الجانبي', anchor: '#ios-integration' },
@@ -6976,6 +7137,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             type: 'tip',
             text: 'تستند المعلومات أعلاه إلى صفحة App Store وموقع المطوّر وسياسة الخصوصية ومستودع GitHub؛ ولم نقِس أداء OpenClient على هواتف الاختبار لدينا. التفاصيل: [مراجعة OpenClient](/ar/power-local-llm/openclient-review).',
+          },
+        ],
+      },
+      onDeviceAiTranslator: {
+        id: 'on-device-ai-translator',
+        title: 'On-Device AI Translator: ترجمة دون اتصال بالذكاء الاصطناعي المحلي (دون قياس)',
+        content:
+          '**On-Device AI Translator تطبيق ترجمة لهاتف iPhone وليس تطبيق دردشة: يترجم بنماذج ذكاء اصطناعي محلي قابلة للتنزيل أو بترجمة النظام المدمجة من Apple.** أُضيف بعد المقارنة الرئيسية، لذا لا يظهر في جدول المقارنة ولم يكن ضمن اختباراتنا.',
+        items: [
+          '**النماذج:** وفق صفحة المتجر: Tencent Hy-MT2 1.8B و7B وGoogle TranslateGemma 4B وQwen3 وQwen2.5.',
+          '**الميزات:** 20 لغة، ويمكن تعيينه تطبيق الترجمة الافتراضي، وأضاف الإصدار 1.2 محادثات صوتية في الاتجاهين.',
+          '**المتطلبات والسعر:** iOS 18.4 أو أحدث. التنزيل مجاني مع ترجمة نظام Apple؛ وتتطلب نماذج الذكاء الاصطناعي شراء Lifetime أو Pro داخل التطبيق (تجربة 3 أيام)، ولا يظهر سعر في المصادر التي قرأناها.',
+          '**الخصوصية والترخيص:** وفق المطوّر لا يغادر النص المترجَم الجهاز، ويتصل التطبيق بالشبكة لتنزيل النماذج. مغلق المصدر.',
+          '**التثبيت:** [App Store](https://apps.apple.com/us/app/on-device-ai-translator/id6759458075). يعرض App Store الإصدار 1.2 الصادر في 19 أكتوبر 2026.',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: 'تستند المعلومات أعلاه إلى صفحة App Store وسياسة خصوصية المطوّر؛ ولم نقِس أداء هذا التطبيق على هواتف الاختبار لدينا. التفاصيل: [مراجعة On-Device AI Translator](/ar/power-local-llm/on-device-ai-translator-review).',
           },
         ],
       },
