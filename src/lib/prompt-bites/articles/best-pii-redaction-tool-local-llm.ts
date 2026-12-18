@@ -239,7 +239,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     designSkin: 'hub',
     theme: 'Tool Comparisons',
     heroImage: '/images/best-pii-redaction-tool-local-llm-overview-hero-de.webp',
-    title: 'PII-Schwärzung im LLM',
+    title: 'PII im LLM schwärzen',
     seoTitle: 'PII-Schwärzung für LLMs: lokale Bibliotheken wählen',
     metaDescription: 'PII-Schwärzung für LLMs auf eigener Hardware: welche Bibliothek zu Ihren Daten passt, wann Regex, NER oder LLM, und wie Sie Modellausgaben prüfen.',
     publishDate: '2026-07-15',

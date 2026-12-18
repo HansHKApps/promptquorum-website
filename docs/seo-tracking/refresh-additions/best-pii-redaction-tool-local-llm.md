@@ -1377,3 +1377,9 @@
 - 전송하거나 색인하기 전에 텍스트를 검사합니다. API 키와 비밀번호에는 시크릿 스캐너를, 개인정보에는 PII 도구를 씁니다. 내부 ID용 패턴을 추가하고 로그도 마스킹합니다.
 - 애플리케이션에서 호출할 수 있는 PII 마스킹 SDK가 있습니까?
 - Presidio는 Python 패키지로 배포되며 Docker 서비스로도 실행할 수 있어, 애플리케이션이 별도 구성 요소로 호출할 수 있습니다. GLiNER와 scrubadub는 Python 라이브러리입니다.
+
+## Alt-text fix (de H1)
+
+| Removed or replaced line | Justification |
+|---|---|
+| `title: 'PII-Schwärzung im LLM',` | The hero alt is the H1; three words failed SEO gate C1c (under 4 words). Replaced by "PII im LLM schwärzen"; de hero regenerated. No claim changed. |
