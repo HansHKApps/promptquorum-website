@@ -409,6 +409,8 @@
 - 405 [ko] "Sony Xperia AI Agent (베타)는 클라우드 AI 서버를 통해 요청을 처리합니다 — 사용자의 프" - FAQ answer describing the unverified "Xperia AI Agent" and absolute "data never leaves" privacy wording; removed.
 - [code] Unused de/fr/ja/zh sub-keys inside the EN quickAnswerTop: never rendered for those locales; removed.
 - [code] Section body2 old prose (setup): rebuilt as numbered steps; MLC Chat, battery and privacy points moved to the alternatives and safety sections.
+- 406 [ar] "هل يمكنك تشغيل نموذج لغة محلي على هاتف Xperia؟" (old title with bidi isolate marks) - Retitled: the old word order rendered broken in the hero image.
+- 407 [ar] "هل يمكنك تشغيل نموذج لغة محلي على هاتف Xperia؟" (old question field) - Replaced to match the new title.
 
 ## 2026-12-18 (vs 95b2d8afa~1)
 - Local LLM on Xperia (2026): Which Models Fit Your RAM
