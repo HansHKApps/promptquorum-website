@@ -285,9 +285,10 @@
               "Offline replacement",
               "Cache size"
             ],
+            "note": "Cline and Aider handle chat and edits; neither offers inline Tab completion. For that, add llama.vscode, and download its model before you leave.",
             "rows": [
               [
-                "AI code completion",
+                "AI coding assistant",
                 "GitHub Copilot, Cursor Tab",
                 "Cline or Aider + Ollama + Qwen3-Coder 30B",
                 "~19 GB (model only)"
@@ -338,7 +339,7 @@
               "Run the test suite once on the project.",
               "Disconnect for 30 minutes and re-test.",
               "Charge everything.",
-              "Stop background calls. Set <code>OLLAMA_NO_CLOUD=1</code> and restart Ollama, turn off telemetry and automatic updates in your editor tools, then check with a firewall or network monitor if nothing should leave the machine."
+              "Stop background calls. Set <code>OLLAMA_NO_CLOUD=1</code> (macOS app: <code>launchctl setenv OLLAMA_NO_CLOUD 1</code>) and restart Ollama; on macOS and Windows Ollama also downloads updates automatically. Turn off telemetry and automatic updates in your editor tools, then check with a firewall or network monitor if nothing should leave the machine."
             ]
           },
           {
@@ -365,7 +366,7 @@
             "type": "list",
             "h2": "Caching Dependencies: npm, pip, cargo, go",
             "items": [
-              "<strong>npm (Node.js):</strong> install Verdaccio (<code>npm install -g verdaccio</code>), point npm at it (<code>npm config set registry http://localhost:4873/</code>), run <code>npm install</code> once on each project. Verdaccio caches every package locally; subsequent installs work offline.",
+              "<strong>npm (Node.js):</strong> install Verdaccio (<code>npm install -g verdaccio</code>), start it with <code>verdaccio</code> and leave it running, point npm at it (<code>npm config set registry http://localhost:4873/</code>), run <code>npm install</code> once on each project. For that run, delete <code>node_modules</code> and add <code>--cache ../npm-empty</code>, because packages npm already holds never reach Verdaccio. Verdaccio caches every package locally; subsequent installs work offline.",
               "<strong>pip (Python):</strong> the simplest pattern is <code>pip download -r requirements.txt -d ~/wheelhouse</code>, then install with <code>pip install --no-index --find-links ~/wheelhouse -r requirements.txt</code>. For multi-project use, devpi is the more powerful option — same shape as Verdaccio for Python.",
               "<strong>cargo (Rust):</strong> <code>cargo vendor</code> writes every dependency into a <code>vendor/</code> directory in the project and prints a config snippet to add to <code>.cargo/config.toml</code>. With both committed, the project builds without the registry.",
               "<strong>go (Go):</strong> the simplest pattern is <code>go mod vendor</code> per project (Go writes a <code>vendor/</code> directory like Cargo). For global caching, run a local Athens proxy and set <code>GOPROXY=http://localhost:3000</code>."
@@ -386,7 +387,7 @@
             "h2": "Local Search Without Google",
             "items": [
               "<strong>ripgrep (<code>rg</code>): fast text search for code.</strong> A much faster alternative to <code>grep -r</code> on large repositories that respects <code>.gitignore</code> by default.",
-              "<strong>rga (<code>ripgrep-all</code>) — ripgrep for PDFs, archives, and other binary formats.</strong> Searches inside PDFs, zip files, gzipped logs, SQLite databases, and Office documents transparently.",
+              "<strong>rga (<code>ripgrep-all</code>) — ripgrep for PDFs, archives, and other binary formats.</strong> Searches inside PDFs, zip files, gzipped logs, SQLite databases, and Office documents transparently. Install poppler and pandoc before you leave.",
               "<strong>Use case 1 — \"I need an example of how to use this API.\"</strong> Pre-clone a few repositories that use it; <code>rg \"api_function_name\" ~/code/examples</code> returns every actual call site in a fraction of a second. Better than docs for usage patterns.",
               "<strong>For questions about your own codebase, ask the editor assistant.</strong> A tool such as Cline can read the project files and point you to the place where, for example, the sign-in flow is handled."
             ]
@@ -482,9 +483,10 @@
               "Offline-Ersatz",
               "Cache-Größe"
             ],
+            "note": "Cline und Aider übernehmen Chat und Änderungen; Inline-Tab-Vervollständigung bieten beide nicht. Dafür ergänzen Sie llama.vscode und laden dessen Modell vor der Abreise herunter.",
             "rows": [
               [
-                "KI-Code-Vervollständigung",
+                "KI-Coding-Assistent",
                 "GitHub Copilot, Cursor Tab",
                 "Cline oder Aider + Ollama + Qwen3-Coder 30B",
                 "~19 GB (nur Modell)"
@@ -535,7 +537,7 @@
               "Führen Sie die Test-Suite des Projekts einmal aus.",
               "Trennen Sie 30 Minuten lang die Verbindung und testen Sie erneut.",
               "Laden Sie alles auf.",
-              "Unterbinden Sie Hintergrundaufrufe. Setzen Sie <code>OLLAMA_NO_CLOUD=1</code> und starten Sie Ollama neu, schalten Sie Telemetrie und automatische Updates in Ihren Editor-Werkzeugen ab und prüfen Sie mit Firewall oder Netzwerkmonitor, wenn nichts den Rechner verlassen soll."
+              "Unterbinden Sie Hintergrundaufrufe. Setzen Sie <code>OLLAMA_NO_CLOUD=1</code> (macOS-App: <code>launchctl setenv OLLAMA_NO_CLOUD 1</code>) und starten Sie Ollama neu; unter macOS und Windows lädt Ollama außerdem Updates automatisch. Dann schalten Sie Telemetrie und automatische Updates in Ihren Editor-Werkzeugen ab und prüfen Sie mit Firewall oder Netzwerkmonitor, wenn nichts den Rechner verlassen soll."
             ]
           },
           {
@@ -562,7 +564,7 @@
             "type": "list",
             "h2": "Caching von Abhängigkeiten: npm, pip, cargo, go",
             "items": [
-              "<strong>npm (Node.js):</strong> Installieren Sie Verdaccio (<code>npm install -g verdaccio</code>), richten Sie npm darauf aus (<code>npm config set registry http://localhost:4873/</code>) und führen Sie in jedem Projekt einmal <code>npm install</code> aus. Verdaccio speichert jedes Paket lokal; spätere Installationen funktionieren offline.",
+              "<strong>npm (Node.js):</strong> Installieren Sie Verdaccio (<code>npm install -g verdaccio</code>), starten Sie es mit <code>verdaccio</code> und lassen Sie es laufen, richten Sie npm darauf aus (<code>npm config set registry http://localhost:4873/</code>) und führen Sie in jedem Projekt einmal <code>npm install</code> aus. Löschen Sie für diesen Lauf <code>node_modules</code> und ergänzen Sie <code>--cache ../npm-empty</code>, denn Pakete, die npm schon hat, erreichen Verdaccio nie. Verdaccio speichert jedes Paket lokal; spätere Installationen funktionieren offline.",
               "<strong>pip (Python):</strong> das einfachste Muster ist <code>pip download -r requirements.txt -d ~/wheelhouse</code>, dann Installieren mit <code>pip install --no-index --find-links ~/wheelhouse -r requirements.txt</code>. Für Multi-Projekt-Nutzung ist devpi die leistungsstärkere Option – gleiche Form wie Verdaccio für Python.",
               "<strong>cargo (Rust):</strong> <code>cargo vendor</code> schreibt alle Abhängigkeiten in ein <code>vendor/</code>-Verzeichnis im Projekt und gibt einen Konfigurationsausschnitt aus, den Sie in <code>.cargo/config.toml</code> eintragen. Sind beide eingecheckt, baut das Projekt ohne das Register.",
               "<strong>go (Go):</strong> Am einfachsten ist <code>go mod vendor</code> pro Projekt (Go legt wie Cargo ein <code>vendor/</code>-Verzeichnis an). Für einen globalen Cache betreiben Sie einen lokalen Athens-Proxy und setzen <code>GOPROXY=http://localhost:3000</code>."
@@ -583,7 +585,7 @@
             "h2": "Lokale Suche ohne Google",
             "items": [
               "<strong>ripgrep (<code>rg</code>): schnelle Textsuche im Code.</strong> Eine deutlich schnellere Alternative zu <code>grep -r</code> in großen Repositorys, die <code>.gitignore</code> standardmäßig beachtet.",
-              "<strong>rga (<code>ripgrep-all</code>) – ripgrep für PDFs, Archive und andere Binärformate.</strong> Durchsucht PDFs, Zip-Dateien, gzippte Logs, SQLite-Datenbanken und Office-Dokumente transparent.",
+              "<strong>rga (<code>ripgrep-all</code>) – ripgrep für PDFs, Archive und andere Binärformate.</strong> Durchsucht PDFs, Zip-Dateien, gzippte Logs, SQLite-Datenbanken und Office-Dokumente transparent. Installieren Sie vorab poppler und pandoc.",
               "<strong>Anwendungsfall 1 – „Ich brauche ein Beispiel für diese API.\"</strong> Klonen Sie vorab einige Repositorys, die sie nutzen; <code>rg \"api_function_name\" ~/code/examples</code> findet jede echte Aufrufstelle in Sekundenbruchteilen. Für Nutzungsmuster besser als die Dokumentation.",
               "<strong>Für Fragen zum eigenen Code fragen Sie den Editor-Assistenten.</strong> Ein Werkzeug wie Cline kann die Projektdateien lesen und zeigen, wo zum Beispiel der Anmeldeablauf behandelt wird."
             ]
@@ -679,9 +681,10 @@
               "Remplacement Hors Ligne",
               "Taille du Cache"
             ],
+            "note": "Cline et Aider gèrent le chat et les modifications ; aucun n’offre la complétion Tab en ligne. Pour cela, ajoutez llama.vscode et téléchargez son modèle avant de partir.",
             "rows": [
               [
-                "Achèvement de Code IA",
+                "Assistant de code IA",
                 "GitHub Copilot, Cursor Tab",
                 "Cline ou Aider + Ollama + Qwen3-Coder 30B",
                 "~19 Go (modèle seul)"
@@ -732,7 +735,7 @@
               "Exécutez la suite de tests une fois sur le projet.",
               "Déconnectez-vous 30 minutes et retestez.",
               "Chargez tout.",
-              "Coupez les appels en arrière-plan. Définissez <code>OLLAMA_NO_CLOUD=1</code> et redémarrez Ollama, désactivez la télémétrie et les mises à jour automatiques dans vos outils d'éditeur, et si rien ne doit quitter la machine, vérifiez avec un pare-feu ou un moniteur réseau."
+              "Coupez les appels en arrière-plan. Définissez <code>OLLAMA_NO_CLOUD=1</code> (application macOS : <code>launchctl setenv OLLAMA_NO_CLOUD 1</code>) et redémarrez Ollama ; sous macOS et Windows, Ollama télécharge aussi les mises à jour automatiquement. Ensuite, désactivez la télémétrie et les mises à jour automatiques dans vos outils d'éditeur, et si rien ne doit quitter la machine, vérifiez avec un pare-feu ou un moniteur réseau."
             ]
           },
           {
@@ -759,7 +762,7 @@
             "type": "list",
             "h2": "Mise en Cache des Dépendances : npm, pip, cargo, go",
             "items": [
-              "<strong>npm (Node.js) :</strong> installez Verdaccio (<code>npm install -g verdaccio</code>), pointez npm dessus (<code>npm config set registry http://localhost:4873/</code>), exécutez <code>npm install</code> une fois sur chaque projet. Verdaccio met en cache chaque paquet localement ; les installations suivantes fonctionnent hors ligne.",
+              "<strong>npm (Node.js) :</strong> installez Verdaccio (<code>npm install -g verdaccio</code>), lancez-le avec <code>verdaccio</code> et laissez-le tourner, pointez npm dessus (<code>npm config set registry http://localhost:4873/</code>), exécutez <code>npm install</code> une fois sur chaque projet. Pour ce passage, supprimez <code>node_modules</code> et ajoutez <code>--cache ../npm-empty</code>, car les paquets que npm possède déjà n’atteignent jamais Verdaccio. Verdaccio met en cache chaque paquet localement ; les installations suivantes fonctionnent hors ligne.",
               "<strong>pip (Python) :</strong> le motif le plus simple est <code>pip download -r requirements.txt -d ~/wheelhouse</code>, puis installer avec <code>pip install --no-index --find-links ~/wheelhouse -r requirements.txt</code>. Pour l'utilisation multi-projets, devpi est l'option la plus puissante – même forme que Verdaccio pour Python.",
               "<strong>cargo (Rust) :</strong> <code>cargo vendor</code> écrit toutes les dépendances dans un répertoire <code>vendor/</code> du projet et affiche un extrait de configuration à ajouter dans <code>.cargo/config.toml</code>. Les deux étant versionnés, le projet se compile sans le registre.",
               "<strong>go (Go) :</strong> le plus simple est <code>go mod vendor</code> par projet (Go crée un répertoire <code>vendor/</code> comme Cargo). Pour un cache global, lancez un proxy Athens local et définissez <code>GOPROXY=http://localhost:3000</code>."
@@ -780,7 +783,7 @@
             "h2": "Recherche Locale Sans Google",
             "items": [
               "<strong>ripgrep (<code>rg</code>) : recherche de texte rapide dans le code.</strong> Une alternative bien plus rapide que <code>grep -r</code> sur les gros dépôts, qui respecte <code>.gitignore</code> par défaut.",
-              "<strong>rga (<code>ripgrep-all</code>) – ripgrep pour les PDFs, archives et autres formats binaires.</strong> Recherche à l'intérieur des PDFs, fichiers zip, logs gzippés, bases de données SQLite et documents Office de manière transparente.",
+              "<strong>rga (<code>ripgrep-all</code>) – ripgrep pour les PDFs, archives et autres formats binaires.</strong> Recherche à l'intérieur des PDFs, fichiers zip, logs gzippés, bases de données SQLite et documents Office de manière transparente. Installez poppler et pandoc avant de partir.",
               "<strong>Cas d'utilisation 1 – « J'ai besoin d'un exemple de comment utiliser cette API. »</strong> Clonez quelques dépôts d'avance qui l'utilisent ; <code>rg \"api_function_name\" ~/code/examples</code> retourne chaque site d'appel réel en une fraction de seconde.",
               "<strong>Pour les questions sur votre propre code, interrogez l'assistant de l'éditeur.</strong> Un outil comme Cline peut lire les fichiers du projet et indiquer où, par exemple, le flux de connexion est géré."
             ]
@@ -862,9 +865,9 @@
             "type": "list",
             "h2": "要点 (2)",
             "items": [
-              "<strong>ClineとAiderはどちらもローカルのOllamaまたはllama.cppエンドポイントで動作します。</strong>Clineは既定で利用状況のテレメトリーを送信するためオフにしてください。Aiderは同意した場合のみ分析データを収集します。",
+              "<strong>ClineとAiderはどちらもローカルのOllamaまたはllama.cppエンドポイントで動作します。</strong>Clineは既定で利用状況のテレメトリーを送信するためオフにしてください。Aiderは同意した場合のみ分析データを収集します。下のフライト検証で使ったContinue.devは2026年6月に最終版2.0.0を公開し、保守は終了しています。",
               "<strong>実際に失敗する2つ:</strong> 新しいサードパーティ製パッケージのインストール(キャッシュになく代替手段もない)と、学習データより新しいAPIをモデルに尋ねることです。出発前にパッケージをキャッシュし、ライブラリのソースをクローンして両方に備えます。",
-              "<strong>14時間のフライト検証は成功しました。</strong>実際の機能を1つ出荷し、バグを2件修正し、テストスイート全体を実行しました。"
+              "<strong>14時間のフライト検証は成功しました。</strong>実際の機能を1つ出荷し、バグを2件修正し、テストスイート全体を実行しました。ネットワーク通信は一度もありません。"
             ]
           },
           {
@@ -876,9 +879,10 @@
               "オフライン置換",
               "キャッシュサイズ"
             ],
+            "note": "ClineとAiderはチャットと編集を担いますが、インラインのTab補完はありません。必要ならllama.vscodeを追加し、出発前にそのモデルをダウンロードします。",
             "rows": [
               [
-                "AIコード補完",
+                "AIコーディング支援",
                 "GitHub Copilot, Cursor Tab",
                 "ClineまたはAider + Ollama + Qwen3-Coder 30B",
                 "約19 GB(モデルのみ)"
@@ -929,7 +933,7 @@
               "プロジェクトのテストスイートを一度実行します。",
               "30分間切断して再テストします。",
               "すべて充電します。",
-              "バックグラウンド通信を止めます。<code>OLLAMA_NO_CLOUD=1</code>を設定してOllamaを再起動し、エディタ用ツールのテレメトリーと自動更新をオフにします。"
+              "バックグラウンド通信を止めます。<code>OLLAMA_NO_CLOUD=1</code>を設定して(macOSアプリでは<code>launchctl setenv OLLAMA_NO_CLOUD 1</code>)Ollamaを再起動します。macOSとWindowsのOllamaは更新を自動でダウンロードする点にも注意してください。さらにエディタ用ツールのテレメトリーと自動更新をオフにします。マシンから何も出してはいけない場合は、ファイアウォールやネットワークモニターで確認してください。"
             ]
           },
           {
@@ -956,7 +960,7 @@
             "type": "list",
             "h2": "依存関係のキャッシュ:npm、pip、cargo、go",
             "items": [
-              "<strong>npm(Node.js):</strong> Verdaccioをインストールし(<code>npm install -g verdaccio</code>)、npmの参照先をそこに向け(<code>npm config set registry http://localhost:4873/</code>)、各プロジェクトで一度<code>npm install</code>を実行します。Verdaccioがすべてのパッケージをローカルにキャッシュし、以降はオフラインでインストールできます。",
+              "<strong>npm(Node.js):</strong> Verdaccioをインストールし(<code>npm install -g verdaccio</code>)、<code>verdaccio</code>で起動したままにし、npmの参照先をそこに向け(<code>npm config set registry http://localhost:4873/</code>)、各プロジェクトで一度<code>npm install</code>を実行します。この実行では<code>node_modules</code>を削除し、<code>--cache ../npm-empty</code>を付けます。npmがすでに持つパッケージはVerdaccioを通らないためです。Verdaccioがすべてのパッケージをローカルにキャッシュし、以降はオフラインでインストールできます。",
               "<strong>pip(Python):</strong> 最も簡単な方法は<code>pip download -r requirements.txt -d ~/wheelhouse</code>のあと、<code>pip install --no-index --find-links ~/wheelhouse -r requirements.txt</code>でインストールすることです。複数プロジェクトではdevpiがより強力で、Python版のVerdaccioにあたります。",
               "<strong>cargo(Rust):</strong> <code>cargo vendor</code>はすべての依存関係をプロジェクトの<code>vendor/</code>ディレクトリに書き出し、<code>.cargo/config.toml</code>に追加する設定を表示します。両方をコミットすれば、レジストリなしでビルドできます。",
               "<strong>go(Go):</strong> 最も簡単な方法はプロジェクトごとの<code>go mod vendor</code>です(CargoのようにGoが<code>vendor/</code>ディレクトリを作ります)。全体で共有するキャッシュには、ローカルのAthensプロキシを動かして<code>GOPROXY=http://localhost:3000</code>を設定します。"
@@ -977,7 +981,7 @@
             "h2": "Google なしローカル検索",
             "items": [
               "<strong>ripgrep(<code>rg</code>):コードの高速テキスト検索。</strong>大きなリポジトリでは<code>grep -r</code>よりはるかに速い代替で、既定で<code>.gitignore</code>を尊重します。",
-              "<strong>rga(<code>ripgrep-all</code>):PDFやアーカイブなどのバイナリ形式向けripgrep。</strong>PDF、zipファイル、gzip圧縮ログ、SQLiteデータベース、Office文書の中を透過的に検索します。",
+              "<strong>rga(<code>ripgrep-all</code>):PDFやアーカイブなどのバイナリ形式向けripgrep。</strong>PDF、zipファイル、gzip圧縮ログ、SQLiteデータベース、Office文書の中を透過的に検索します。出発前にpopplerとpandocを入れておきます。",
               "<strong>用途1:「このAPIの使用例が欲しい」。</strong>そのAPIを使うリポジトリをいくつか事前にクローンしておけば、<code>rg \"api_function_name\" ~/code/examples</code>が実際の呼び出し箇所を一瞬で返します。",
               "<strong>自分のコードについては、エディタのアシスタントに尋ねます。</strong>Clineのようなツールはプロジェクトのファイルを読み、たとえばログイン処理がどこにあるかを示せます。"
             ]
@@ -1073,9 +1077,10 @@
               "离线替换",
               "缓存大小"
             ],
+            "note": "Cline和Aider负责对话和修改,两者都不提供行内Tab补全。如需该功能,请添加llama.vscode,并在出发前下载其模型。",
             "rows": [
               [
-                "AI代码补全",
+                "AI编程助手",
                 "GitHub Copilot, Cursor Tab",
                 "Cline或Aider + Ollama + Qwen3-Coder 30B",
                 "约19 GB(仅模型)"
@@ -1126,7 +1131,7 @@
               "在项目上运行一次测试套件。",
               "断网30分钟再测一次。",
               "全部充满电。",
-              "停止后台请求。设置<code>OLLAMA_NO_CLOUD=1</code>并重启Ollama,关闭编辑器工具中的遥测和自动更新;若不允许任何数据离开本机,请用防火墙或网络监控工具核实。"
+              "停止后台请求。设置<code>OLLAMA_NO_CLOUD=1</code>(macOS应用使用<code>launchctl setenv OLLAMA_NO_CLOUD 1</code>)并重启Ollama;在macOS和Windows上,Ollama还会自动下载更新。然后关闭编辑器工具中的遥测和自动更新;若不允许任何数据离开本机,请用防火墙或网络监控工具核实。"
             ]
           },
           {
@@ -1153,7 +1158,7 @@
             "type": "list",
             "h2": "缓存依赖:npm、pip、cargo、go",
             "items": [
-              "<strong>npm(Node.js):</strong> 安装Verdaccio(<code>npm install -g verdaccio</code>),让npm指向它(<code>npm config set registry http://localhost:4873/</code>),在每个项目运行一次<code>npm install</code>。Verdaccio在本地缓存每个包,之后可离线安装。",
+              "<strong>npm(Node.js):</strong> 安装Verdaccio(<code>npm install -g verdaccio</code>),用<code>verdaccio</code>启动并保持运行,让npm指向它(<code>npm config set registry http://localhost:4873/</code>),在每个项目运行一次<code>npm install</code>。这次运行前删除<code>node_modules</code>并加上<code>--cache ../npm-empty</code>,因为npm已有的包不会经过Verdaccio。Verdaccio在本地缓存每个包,之后可离线安装。",
               "<strong>pip(Python):</strong> 最简单的做法是<code>pip download -r requirements.txt -d ~/wheelhouse</code>,再用<code>pip install --no-index --find-links ~/wheelhouse -r requirements.txt</code>安装。多项目场景下devpi更强大——相当于Python版的Verdaccio。",
               "<strong>cargo(Rust):</strong> <code>cargo vendor</code>把全部依赖写入项目的<code>vendor/</code>目录,并打印一段配置,添加到<code>.cargo/config.toml</code>。两者都提交后,项目无需仓库即可构建。",
               "<strong>go(Go):</strong> 最简单的做法是每个项目执行<code>go mod vendor</code>(Go像Cargo一样生成<code>vendor/</code>目录)。如需全局缓存,运行本地Athens代理并设置<code>GOPROXY=http://localhost:3000</code>。"
@@ -1174,7 +1179,7 @@
             "h2": "无Google的本地搜索",
             "items": [
               "<strong>ripgrep(<code>rg</code>):快速的代码文本搜索。</strong>在大型仓库上远快于<code>grep -r</code>,默认遵守<code>.gitignore</code>。",
-              "<strong>rga(<code>ripgrep-all</code>):面向PDF、压缩包及其他二进制格式的ripgrep。</strong>可透明地搜索PDF、zip文件、gzip日志、SQLite数据库和Office文档内部。",
+              "<strong>rga(<code>ripgrep-all</code>):面向PDF、压缩包及其他二进制格式的ripgrep。</strong>可透明地搜索PDF、zip文件、gzip日志、SQLite数据库和Office文档内部。出发前安装poppler和pandoc。",
               "<strong>用例1:\"我需要一个如何使用这个API的示例\"。</strong>预先克隆几个使用它的仓库;<code>rg \"api_function_name\" ~/code/examples</code>瞬间返回所有真实调用处。",
               "<strong>关于自己代码的问题,问编辑器助手。</strong>Cline这类工具可以读取项目文件,指出例如登录流程在哪里处理。"
             ]
@@ -1286,6 +1291,7 @@
             html += '</tr>';
           });
           html += '</tbody></table>';
+          if (slide.note) html += '<p>' + slide.note + '</p>';
           html += footerLink;
           break;
 

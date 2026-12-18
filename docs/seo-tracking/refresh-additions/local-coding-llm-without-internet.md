@@ -2522,3 +2522,65 @@ EN reasons were written per line from the old text. For the other 8 locales ever
 - Slide deck: restored at its old address with all five deck languages (en, de, fr, ja, zh) regenerated from the refreshed article text; correct sizes and tools. es, pt, ar, ko see the English deck, as before.
 - The 10 deleted SVGs are referenced only by this article (old image fields), its image-dimensions entries, generated content metadata and reports/image-localization-gaps.csv; no other page uses them, so none restored.
 - Deck also: closing slide tail about online or offline workflows removed (unverified offline claim); article links now use locale path prefixes instead of ?lang=; print page setup and a small-height layout rule added.
+
+### Independent review round
+
+- en sections.offlineStack.rows.0.Component: row named code completion, but Cline and Aider give no inline completion; renamed to coding assistant and the gap is explained under the table
+- es sections.offlineStack.rows.0.Componente: row named code completion, but Cline and Aider give no inline completion; renamed to coding assistant and the gap is explained under the table
+- pt sections.offlineStack.rows.0.Componente: row named code completion, but Cline and Aider give no inline completion; renamed to coding assistant and the gap is explained under the table
+- ko sections.offlineStack.rows.0.구성 요소: row named code completion, but Cline and Aider give no inline completion; renamed to coding assistant and the gap is explained under the table
+- de sections.offlineStack.rows.0.Komponente: row named code completion, but Cline and Aider give no inline completion; renamed to coding assistant and the gap is explained under the table
+- fr sections.offlineStack.rows.0.Composant: row named code completion, but Cline and Aider give no inline completion; renamed to coding assistant and the gap is explained under the table
+- ja sections.offlineStack.rows.0.コンポーネント: row named code completion, but Cline and Aider give no inline completion; renamed to coding assistant and the gap is explained under the table
+- zh sections.offlineStack.rows.0.组件: row named code completion, but Cline and Aider give no inline completion; renamed to coding assistant and the gap is explained under the table
+- ar sections.offlineStack.rows.0.المكوّن: row named code completion, but Cline and Aider give no inline completion; renamed to coding assistant and the gap is explained under the table
+- en sections.offlineStack.snippetBlocks.1.text: called a missing package the only failure mode; now the main one
+- es sections.offlineStack.snippetBlocks.1.text: llamaba único modo de fallo a lo que es el principal
+- pt sections.offlineStack.snippetBlocks.1.text: chamava de único modo de falha o que é o principal
+- ar sections.offlineStack.snippetBlocks.1.text: "only failure mode" was absolute; now "main"
+- ko sections.offlineStack.snippetBlocks.1.text: "only failure mode" was absolute; now "main"
+- en sections.preFlightChecklist.numberedItems.0: `:7b` alone is not a pullable name; replaced by qwen2.5-coder:7b
+- en sections.preFlightChecklist.numberedItems.2: said devpi would cache a plain pip install, which no step configures; now pip download, and Verdaccio must be running
+- en sections.modelChoice.items.4: "fail in obvious ways" was an unsourced absolute; softened
+- es sections.preFlightChecklist.numberedItems.0: `:7b` alone is not a pullable name; replaced by qwen2.5-coder:7b
+- es sections.preFlightChecklist.numberedItems.2: said devpi would cache a plain pip install, which no step configures; now pip download, and Verdaccio must be running
+- es sections.modelChoice.items.4: "fail in obvious ways" was an unsourced absolute; softened
+- pt sections.preFlightChecklist.numberedItems.0: `:7b` alone is not a pullable name; replaced by qwen2.5-coder:7b
+- pt sections.preFlightChecklist.numberedItems.2: said devpi would cache a plain pip install, which no step configures; now pip download, and Verdaccio must be running
+- pt sections.modelChoice.items.4: "fail in obvious ways" was an unsourced absolute; softened
+- ar sections.preFlightChecklist.numberedItems.0: `:7b` alone is not a pullable name; replaced by qwen2.5-coder:7b
+- ar sections.preFlightChecklist.numberedItems.2: said devpi would cache a plain pip install, which no step configures; now pip download, and Verdaccio must be running
+- ar sections.modelChoice.items.4: "fail in obvious ways" was an unsourced absolute; softened
+- ko sections.preFlightChecklist.numberedItems.0: `:7b` alone is not a pullable name; replaced by qwen2.5-coder:7b
+- ko sections.preFlightChecklist.numberedItems.2: said devpi would cache a plain pip install, which no step configures; now pip download, and Verdaccio must be running
+- ko sections.modelChoice.items.4: "fail in obvious ways" was an unsourced absolute; softened
+- en sections.dependencyCache.items.0: Verdaccio was never started and already-cached packages bypass it; both steps added
+- en sections.dependencyCache.items.5: apt-get download is not a dnf command and skips dependencies; brew bundle dump only lists packages
+- es sections.dependencyCache.items.0: Verdaccio was never started and already-cached packages bypass it; both steps added
+- es sections.dependencyCache.items.5: apt-get download is not a dnf command and skips dependencies; brew bundle dump only lists packages
+- pt sections.dependencyCache.items.0: Verdaccio was never started and already-cached packages bypass it; both steps added
+- pt sections.dependencyCache.items.5: apt-get download is not a dnf command and skips dependencies; brew bundle dump only lists packages
+- ar sections.dependencyCache.items.0: Verdaccio was never started and already-cached packages bypass it; both steps added
+- ar sections.dependencyCache.items.5: apt-get download is not a dnf command and skips dependencies; brew bundle dump only lists packages
+- ko sections.dependencyCache.items.0: Verdaccio was never started and already-cached packages bypass it; both steps added
+- ko sections.dependencyCache.items.5: apt-get download is not a dnf command and skips dependencies; brew bundle dump only lists packages
+- fr sections.dependencyCache.items.0: Verdaccio was never started and already-cached packages bypass it; both steps added
+- fr sections.dependencyCache.items.5: apt-get download is not a dnf command and skips dependencies; brew bundle dump only lists packages
+- en sections.localSearch.items.1: rga needs poppler and pandoc installed for PDF and Office files; prerequisite added
+- es sections.localSearch.items.1: rga needs poppler and pandoc installed for PDF and Office files; prerequisite added
+- pt sections.localSearch.items.1: rga needs poppler and pandoc installed for PDF and Office files; prerequisite added
+- ar sections.localSearch.items.1: rga needs poppler and pandoc installed for PDF and Office files; prerequisite added
+- ko sections.localSearch.items.1: rga needs poppler and pandoc installed for PDF and Office files; prerequisite added
+- fr sections.localSearch.items.1: rga needs poppler and pandoc installed for PDF and Office files; prerequisite added
+- de sections.localSearch.items.1: rga needs poppler and pandoc installed for PDF and Office files; prerequisite added
+- es sections.flightTest.items.5: grammar only (Al test runner)
+- pt sections.faq.faqs.1.a: grammar only (repeated word)
+- ar sections.flightTest.items.6: garbled phrase for local-first Git; claim unchanged
+- ar sections.dependencyCache.items.4: direction was reversed (point pnpm and yarn at Verdaccio)
+- ar sections.whatBreaks.items.3: "local mock" was mistranslated as a local model; conditional fixed
+- ar sections.teamCache.items.3: meant access from the office without internet, not without a connection to the office
+
+- All locales, added: note under the offline-stack list that Cline and Aider have no inline Tab completion and llama.vscode (MIT, v0.0.82, 16 December 2026) adds it through llama.cpp; matching source link.
+- All locales, added: Aider environment variable and model flag, how to raise the Ollama context window, macOS launchctl command and Ollama auto-update note, poppler and pandoc prerequisite, npm cache step.
+- Deck: same row rename and note, Verdaccio and rga sentences, step 11, two Japanese parity sentences restored.
+- src/generated/content-metadata.json: only this article's entry regenerated (removes the five deleted SVG references).
