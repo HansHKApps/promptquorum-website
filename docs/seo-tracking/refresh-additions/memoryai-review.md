@@ -876,3 +876,19 @@ Reason for all entries: repetition budget (each fact once in the top summary and
 | FAQ answers: repeated developer name and issue link | Intro, Get It table |
 | Sources: repeated check dates and policy date | Intro (check date), Get It table (policy date) |
 | Twitter and schema descriptions: reworded | Meta description and page body |
+
+## 2026-12-18 independent review fixes (all affected locales): replaced lines, with justification
+
+Primary sources rechecked (App Store description via iTunes lookup, Google Play listing, privacy policy of 4 December 2026).
+
+| Replaced | Justification |
+|---|---|
+| Get Started steps 1 and 2: "the listings" for 4 GB RAM and 0.3 to 4 GB models | Verified wrong: only Google Play states them |
+| es, fr, pt: decimal points and "120,000" | Wrong number format (read as 120); locale decimal and thousands marks |
+| FAQ: "no company stands behind the app" | Unverifiable absolute; now "the sources name no other company" |
+| What Is MemoryAI: "No model ships inside the app" | Policy: Google Play can deliver the first model with the installation on some Android phones |
+| Privacy: App Store label list | Added "other diagnostic data", shown on the App Store page |
+| Privacy: network list | Added reply report, settings files, pasted-address fetch (policy) |
+| Quick answer, step 3 | Added Android dictation caveat and the store-versus-manual difference |
+| ja, ar, zh, ko twitter descriptions | Parity with the shortened other locales |
+| Tile code comment (hardware) | Attribution corrected to Google Play |

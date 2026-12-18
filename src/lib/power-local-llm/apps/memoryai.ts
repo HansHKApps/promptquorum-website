@@ -34,7 +34,7 @@ export const app: ToolRecord = {
   engine: 'builtin',
   license: 'Closed source', // no source repository; github.com/alessandrofacchini/memoryai-feedback holds issues and a README only
   price: 'free', // free on both stores; listings and the developer say no ads, subscriptions or in-app purchases
-  hardware: { ramGb: 4, vramGb: null, cpuOnly: null, variesByModel: true }, // both listings: "works on devices with 4 GB+ RAM"; models are 0.3–4 GB downloads
+  hardware: { ramGb: 4, vramGb: null, cpuOnly: null, variesByModel: true }, // Google Play listing: "works on devices with 4 GB+ RAM", models 0.3–4 GB (App Store text gives neither)
   stars: null,
   addedDate: '2026-10-19',
   status: 'listed',

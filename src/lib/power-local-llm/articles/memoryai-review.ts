@@ -49,7 +49,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       en: {
         question: 'Is MemoryAI really offline and free?',
         answer:
-          'Per its listings and manual, yes for the core: chat and document questions run locally on the device, and there are no ads or in-app purchases.',
+          'Per its listings and manual, yes for the core: chat and document questions run locally on the device, and there are no ads or in-app purchases. Android dictation may work online.',
         bullets: [
           'Free on [Google Play](https://play.google.com/store/apps/details?id=com.ts.memoryai) and the [App Store](https://apps.apple.com/us/app/memoryai-offline-private-ai/id6758719586).',
           'Chat with GGUF and LiteRT models such as Gemma, Qwen, Llama, Phi and DeepSeek.',
@@ -105,7 +105,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'what-is-memoryai',
         title: 'What Is MemoryAI?',
         content: [
-          '**MemoryAI is a mobile chat app that runs open-weight language models on the phone instead of calling a cloud AI service.** No model ships inside the app: it picks a first one to suit the phone\'s memory, and you can switch to another or import a compatible GGUF file from Hugging Face. The first run needs a network connection. Two inference engines are offered, llama.cpp for GGUF models and Google\'s LiteRT (MediaPipe) for models in LiteRT format. The developer says LiteRT is not limited to Gemma: it also runs Qwen 2.5 1.5B, DeepSeek R1 Distill 1.5B and Phi-4 Mini.',
+          '**MemoryAI is a mobile chat app that runs open-weight language models on the phone instead of calling a cloud AI service.** The app file itself carries no model (the privacy policy says that on some Android phones Google Play delivers the first one together with the installation): it picks a first one to suit the phone\'s memory, and you can switch to another or import a compatible GGUF file from Hugging Face. The first run needs a network connection. Two inference engines are offered, llama.cpp for GGUF models and Google\'s LiteRT (MediaPipe) for models in LiteRT format. The developer says LiteRT is not limited to Gemma: it also runs Qwen 2.5 1.5B, DeepSeek R1 Distill 1.5B and Phi-4 Mini.',
           'The App Store listing is titled "MemoryAI: Offline Private AI" in the US, Japanese and Korean storefronts, "MemoryAI: Private Offline-KI" in Germany and "MemoryAI: Chat IA Offline" in Brazil and Spain; the Google Play package is com.ts.memoryai. Its "Agent Memory" is a feature of this app, not a separate product. It is also not the other products that use the name, such as ABMR Holdings’ "MemoryAI" meeting recorder on the App Store, "Memory AI - Assistant & Chat" from Sizze Inc. or the MemoryAI server for coding assistants on GitHub.',
         ],
       },
@@ -152,15 +152,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           {
             title: 'Install the app',
-            whyItMatters: 'Download MemoryAI from the App Store or Google Play; the listings say no account is required and the phone should have 4 GB of RAM or more.',
+            whyItMatters: 'Download MemoryAI from the App Store or Google Play; no account is required; the Google Play listing says the phone should have 4 GB of RAM or more.',
           },
           {
             title: 'Download a model on Wi-Fi',
-            whyItMatters: 'The manual says the app picks one by the phone\'s memory: Gemma 4 E2B (2.58 GB) on Android phones reporting more than 8.5 GB of RAM and on iPhones with 6 GB or more; Qwen 2.5 1.5B (1.6 GB) on Android phones between 4.5 and 8.5 GB; Qwen3 0.6B (397 MB) on smaller Android phones; and Qwen3.5 0.8B (765 MB) on other iPhones. On Wi-Fi the download starts by itself and resumes after an interruption. The store listings put models at 0.3 to 4 GB; the manual says up to about 6 GB.',
+            whyItMatters: 'The manual says the app picks one by the phone\'s memory: Gemma 4 E2B (2.58 GB) on Android phones reporting more than 8.5 GB of RAM and on iPhones with 6 GB or more; Qwen 2.5 1.5B (1.6 GB) on Android phones between 4.5 and 8.5 GB; Qwen3 0.6B (397 MB) on smaller Android phones; and Qwen3.5 0.8B (765 MB) on other iPhones. On Wi-Fi the download starts by itself and resumes after an interruption. Google Play puts models at 0.3 to 4 GB; the manual says up to about 6 GB.',
           },
           {
             title: 'Chat or talk',
-            whyItMatters: 'Type, dictate, or switch on the continuous voice mode. The manual says that on Android, dictation uses Android\'s speech recognition, which may work online, and Voice Mode needs a phone sold with at least 6 GB of RAM; on iPhone, dictation is recognized on the phone.',
+            whyItMatters: 'Type, dictate, or switch on the continuous voice mode. The manual says that on Android, dictation uses Android\'s speech recognition, which may work online, and Voice Mode needs a phone sold with at least 6 GB of RAM; on iPhone, dictation is recognized on the phone. Both store texts call the voice input on-device transcription; the manual is the more cautious account.',
           },
           {
             title: 'Add documents or images',
@@ -211,8 +211,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'Privacy and Network Use',
         content: [
-          '**Chats, documents and memories are stored on the device by default, and the developer says it has no servers that receive your content.** The Google Play Data safety section declares no data shared with third parties, with possible collection of app activity, app info and performance, and device or other IDs, encrypted in transit. The App Store privacy label lists search history, device ID and product interaction for analytics, and device ID, crash and performance data for app functionality, all marked not linked to you.',
-          'The [privacy policy](https://alessandrofacchini.github.io/memoryai-privacy/) lists what uses the network: usage statistics to TelemetryDeck (tied to a random app identifier, sent as a hash), crash reports to Sentry, model downloads from Hugging Face or, for the first model on Android, Google Play, technical usage data that Google ML Kit sends to Google, and update checks. Only if you turn them on: web search, a backup to Google Drive or iCloud, a model on your own computer (the chat and its files go to that computer) and notifications. Notifications use Firebase Cloud Messaging from version 1.0.70; earlier versions, including iPhone version 1.0.66, use OneSignal, which also receives that random identifier and the name of the last loaded model. Google Analytics for Firebase ran only on Android versions before 1.0.55, with consent. The policy also says the app does not encrypt local data by default and relies on the device’s own protection, such as device encryption and the screen lock.',
+          '**Chats, documents and memories are stored on the device by default, and the developer says it has no servers that receive your content.** The Google Play Data safety section declares no data shared with third parties, with possible collection of app activity, app info and performance, and device or other IDs, encrypted in transit. The App Store privacy label lists search history, device ID and product interaction for analytics, and device ID, crash, performance and other diagnostic data for app functionality, all marked not linked to you.',
+          'The [privacy policy](https://alessandrofacchini.github.io/memoryai-privacy/) lists what uses the network: usage statistics to TelemetryDeck (tied to a random app identifier, sent as a hash), crash reports to Sentry, model downloads from Hugging Face or, for the first model on Android, Google Play, technical usage data that Google ML Kit sends to Google, and update checks. Only if you turn them on: web search, a backup to Google Drive or iCloud, a model on your own computer (the chat and its files go to that computer) and notifications. It also covers a reply report you choose to send (via Sentry), small settings files read from the developer\'s site, and, in web search, fetching a page whose address you paste. Notifications use Firebase Cloud Messaging from version 1.0.70; earlier versions, including iPhone version 1.0.66, use OneSignal, which also receives that random identifier and the name of the last loaded model. Google Analytics for Firebase ran only on Android versions before 1.0.55, with consent. The policy also says the app does not encrypt local data by default and relies on the device’s own protection, such as device encryption and the screen lock.',
           'The store descriptions say "no in-app purchases", and the developer confirmed to PromptQuorum that the app has none. The App Store text also says "no tracking"; that does not mean nothing leaves the phone, as the list above shows.',
         ],
         callouts: [
@@ -294,7 +294,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Who makes MemoryAI?',
-            a: 'The privacy policy names Facchinits, the developer\'s trading name, as data controller; no company stands behind the app beyond that.',
+            a: 'The privacy policy names Facchinits, the developer\'s trading name, as data controller; the sources name no other company.',
           },
           {
             q: 'Does it work on a Mac?',
@@ -409,7 +409,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       de: {
         question: 'Läuft MemoryAI wirklich offline und kostenlos?',
         answer:
-          'Laut Einträgen und Handbuch ja, für den Kern: Chat und Dokumentenfragen laufen auf dem Telefon selbst, ohne Werbung und In-App-Käufe.',
+          'Laut Einträgen und Handbuch ja, für den Kern: Chat und Dokumentenfragen laufen auf dem Telefon selbst, ohne Werbung und In-App-Käufe. Das Diktieren unter Android kann online arbeiten.',
         bullets: [
           'Kostenlos bei [Google Play](https://play.google.com/store/apps/details?id=com.ts.memoryai) und im [App Store](https://apps.apple.com/us/app/memoryai-offline-private-ai/id6758719586).',
           'Chat mit GGUF- und LiteRT-Modellen wie Gemma, Qwen, Llama, Phi und DeepSeek.',
@@ -465,7 +465,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'what-is-memoryai',
         title: 'Was ist MemoryAI?',
         content: [
-          '**MemoryAI ist eine mobile Chat-App, die Open-Weight-Sprachmodelle auf dem Telefon ausführt, statt einen Cloud-KI-Dienst aufzurufen.** In der App steckt kein Modell: Sie wählt ein erstes passend zum Arbeitsspeicher des Telefons, und Sie können wechseln oder eine kompatible GGUF-Datei von Hugging Face importieren. Der erste Start braucht eine Netzwerkverbindung. Angeboten werden zwei Inferenz-Engines, llama.cpp für GGUF-Modelle und Googles LiteRT (MediaPipe) für Modelle im LiteRT-Format. Laut Entwickler ist LiteRT nicht auf Gemma beschränkt: Es führt auch Qwen 2.5 1.5B, DeepSeek R1 Distill 1.5B und Phi-4 Mini aus.',
+          '**MemoryAI ist eine mobile Chat-App, die Open-Weight-Sprachmodelle auf dem Telefon ausführt, statt einen Cloud-KI-Dienst aufzurufen.** Die App-Datei selbst enthält kein Modell (laut Datenschutzerklärung liefert Google Play auf manchen Android-Telefonen das erste zusammen mit der Installation): Sie wählt ein erstes passend zum Arbeitsspeicher des Telefons, und Sie können wechseln oder eine kompatible GGUF-Datei von Hugging Face importieren. Der erste Start braucht eine Netzwerkverbindung. Angeboten werden zwei Inferenz-Engines, llama.cpp für GGUF-Modelle und Googles LiteRT (MediaPipe) für Modelle im LiteRT-Format. Laut Entwickler ist LiteRT nicht auf Gemma beschränkt: Es führt auch Qwen 2.5 1.5B, DeepSeek R1 Distill 1.5B und Phi-4 Mini aus.',
           'Der App-Store-Eintrag heißt in den Stores für die USA, Japan und Korea „MemoryAI: Offline Private AI“, in Deutschland „MemoryAI: Private Offline-KI“ und in Brasilien und Spanien „MemoryAI: Chat IA Offline“; das Google-Play-Paket lautet com.ts.memoryai. Der „Agent Memory“ (Agentengedächtnis) ist eine Funktion dieser App, kein eigenes Produkt. Ebenso wenig ist sie mit anderen Produkten dieses Namens zu verwechseln, etwa dem Meeting-Rekorder „MemoryAI“ von ABMR Holdings im App Store, „Memory AI - Assistant & Chat“ von Sizze Inc. oder dem MemoryAI-Server für Programmierassistenten auf GitHub.',
         ],
       },
@@ -512,15 +512,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           {
             title: 'App installieren',
-            whyItMatters: 'Laden Sie MemoryAI aus dem App Store oder von Google Play herunter; laut Einträgen ist kein Konto nötig, und das Telefon sollte 4 GB RAM oder mehr haben.',
+            whyItMatters: 'Laden Sie MemoryAI aus dem App Store oder von Google Play herunter; kein Konto ist nötig; laut Google-Play-Eintrag sollte das Telefon 4 GB RAM oder mehr haben.',
           },
           {
             title: 'Modell per WLAN herunterladen',
-            whyItMatters: 'Laut Handbuch wählt die App nach dem Arbeitsspeicher: Gemma 4 E2B (2,58 GB) auf Android-Telefonen, die mehr als 8,5 GB RAM melden, und auf iPhones mit 6 GB oder mehr; Qwen 2.5 1.5B (1,6 GB) auf Android-Telefonen zwischen 4,5 und 8,5 GB; Qwen3 0.6B (397 MB) auf kleineren Android-Telefonen; Qwen3.5 0.8B (765 MB) auf den übrigen iPhones. Im WLAN startet der Download von selbst und setzt nach einer Unterbrechung fort. Die Store-Einträge nennen 0,3 bis 4 GB je Modell, das Handbuch bis etwa 6 GB.',
+            whyItMatters: 'Laut Handbuch wählt die App nach dem Arbeitsspeicher: Gemma 4 E2B (2,58 GB) auf Android-Telefonen, die mehr als 8,5 GB RAM melden, und auf iPhones mit 6 GB oder mehr; Qwen 2.5 1.5B (1,6 GB) auf Android-Telefonen zwischen 4,5 und 8,5 GB; Qwen3 0.6B (397 MB) auf kleineren Android-Telefonen; Qwen3.5 0.8B (765 MB) auf den übrigen iPhones. Im WLAN startet der Download von selbst und setzt nach einer Unterbrechung fort. Google Play nennt 0,3 bis 4 GB je Modell, das Handbuch bis etwa 6 GB.',
           },
           {
             title: 'Chatten oder sprechen',
-            whyItMatters: 'Tippen Sie, diktieren Sie oder schalten Sie den kontinuierlichen Sprachmodus ein. Laut Handbuch nutzt das Diktieren unter Android die Spracherkennung von Android, die online arbeiten kann, und der Sprachmodus braucht dort ein Telefon, das mit mindestens 6 GB RAM verkauft wurde; auf dem iPhone wird das Diktat auf dem Telefon erkannt.',
+            whyItMatters: 'Tippen Sie, diktieren Sie oder schalten Sie den kontinuierlichen Sprachmodus ein. Laut Handbuch nutzt das Diktieren unter Android die Spracherkennung von Android, die online arbeiten kann, und der Sprachmodus braucht dort ein Telefon, das mit mindestens 6 GB RAM verkauft wurde; auf dem iPhone wird das Diktat auf dem Telefon erkannt. Beide Store-Texte nennen die Spracheingabe eine Transkription auf dem Gerät; das Handbuch ist hier vorsichtiger.',
           },
           {
             title: 'Dokumente oder Bilder hinzufügen',
@@ -571,8 +571,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'Datenschutz und Netzwerknutzung',
         content: [
-          '**Chats, Dokumente und Erinnerungen werden standardmäßig auf dem Gerät gespeichert, und laut Entwickler gibt es keine Server, die Ihre Inhalte empfangen.** Der Abschnitt „Datensicherheit“ bei Google Play erklärt, dass keine Daten an Dritte weitergegeben werden, mit möglicher Erhebung von App-Aktivitäten, App-Informationen und Leistungsdaten sowie Geräte- oder anderen Kennungen, verschlüsselt übertragen. Das Datenschutzlabel im App Store führt Suchverlauf, Geräte-ID und Produktinteraktion für Analysen sowie Geräte-ID, Absturz- und Leistungsdaten für die App-Funktionalität auf, jeweils als nicht mit Ihnen verknüpft markiert.',
-          'Die [Datenschutzerklärung](https://alessandrofacchini.github.io/memoryai-privacy/) nennt, was das Netzwerk nutzt: Nutzungsstatistiken an TelemetryDeck (an eine zufällige App-Kennung gebunden, als Hash gesendet), Absturzberichte an Sentry, Modell-Downloads von Hugging Face oder beim ersten Android-Modell über Google Play, technische Nutzungsdaten, die Google ML Kit an Google sendet, und Update-Prüfungen. Nur nach dem Einschalten: Websuche, Backup in Google Drive oder iCloud, ein Modell auf dem eigenen Computer (Chat und Dateien gehen an diesen Computer) und Benachrichtigungen. Benachrichtigungen laufen ab Version 1.0.70 über Firebase Cloud Messaging; frühere Versionen, auch die iPhone-Version 1.0.66, nutzen OneSignal, das zusätzlich die zufällige Kennung und den Namen des zuletzt geladenen Modells erhält. Google Analytics for Firebase lief nur unter Android-Versionen vor 1.0.55 und mit Einwilligung. Laut Erklärung verschlüsselt die App lokale Daten standardmäßig nicht selbst und verlässt sich auf den Schutz des Geräts, etwa Geräteverschlüsselung und Bildschirmsperre.',
+          '**Chats, Dokumente und Erinnerungen werden standardmäßig auf dem Gerät gespeichert, und laut Entwickler gibt es keine Server, die Ihre Inhalte empfangen.** Der Abschnitt „Datensicherheit“ bei Google Play erklärt, dass keine Daten an Dritte weitergegeben werden, mit möglicher Erhebung von App-Aktivitäten, App-Informationen und Leistungsdaten sowie Geräte- oder anderen Kennungen, verschlüsselt übertragen. Das Datenschutzlabel im App Store führt Suchverlauf, Geräte-ID und Produktinteraktion für Analysen sowie Geräte-ID, Absturz-, Leistungs- und sonstige Diagnosedaten für die App-Funktionalität auf, jeweils als nicht mit Ihnen verknüpft markiert.',
+          'Die [Datenschutzerklärung](https://alessandrofacchini.github.io/memoryai-privacy/) nennt, was das Netzwerk nutzt: Nutzungsstatistiken an TelemetryDeck (an eine zufällige App-Kennung gebunden, als Hash gesendet), Absturzberichte an Sentry, Modell-Downloads von Hugging Face oder beim ersten Android-Modell über Google Play, technische Nutzungsdaten, die Google ML Kit an Google sendet, und Update-Prüfungen. Nur nach dem Einschalten: Websuche, Backup in Google Drive oder iCloud, ein Modell auf dem eigenen Computer (Chat und Dateien gehen an diesen Computer) und Benachrichtigungen. Außerdem nennt sie eine Antwortmeldung, die Sie selbst senden (über Sentry), kleine Einstellungsdateien von der Website des Entwicklers und bei der Websuche den Abruf einer eingefügten Adresse. Benachrichtigungen laufen ab Version 1.0.70 über Firebase Cloud Messaging; frühere Versionen, auch die iPhone-Version 1.0.66, nutzen OneSignal, das zusätzlich die zufällige Kennung und den Namen des zuletzt geladenen Modells erhält. Google Analytics for Firebase lief nur unter Android-Versionen vor 1.0.55 und mit Einwilligung. Laut Erklärung verschlüsselt die App lokale Daten standardmäßig nicht selbst und verlässt sich auf den Schutz des Geräts, etwa Geräteverschlüsselung und Bildschirmsperre.',
           'Die Store-Beschreibungen sagen „keine In-App-Käufe“, und der Entwickler hat PromptQuorum bestätigt, dass die App keine hat. Der App-Store-Text sagt zudem „kein Tracking“; das heißt nicht, dass nichts das Telefon verlässt, wie die Liste oben zeigt.',
         ],
         callouts: [
@@ -654,7 +654,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Wer entwickelt MemoryAI?',
-            a: 'Die Datenschutzerklärung nennt Facchinits, den Handelsnamen des Entwicklers, als Verantwortlichen für die Datenverarbeitung; ein Unternehmen darüber hinaus steht nicht hinter der App.',
+            a: 'Die Datenschutzerklärung nennt Facchinits, den Handelsnamen des Entwicklers, als Verantwortlichen für die Datenverarbeitung; die Quellen nennen kein weiteres Unternehmen.',
           },
           {
             q: 'Funktioniert sie auf einem Mac?',
@@ -737,7 +737,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       es: {
         question: '¿MemoryAI es realmente offline y gratuita?',
         answer:
-          'Según sus fichas y su manual, sí en lo esencial: el chat y las preguntas sobre documentos se ejecutan localmente en el dispositivo, sin anuncios ni compras integradas.',
+          'Según sus fichas y su manual, sí en lo esencial: el chat y las preguntas sobre documentos se ejecutan localmente en el dispositivo, sin anuncios ni compras integradas. El dictado en Android puede funcionar en línea.',
         bullets: [
           'Gratis en [Google Play](https://play.google.com/store/apps/details?id=com.ts.memoryai) y en la [App Store](https://apps.apple.com/us/app/memoryai-offline-private-ai/id6758719586).',
           'Chat con modelos GGUF y LiteRT como Gemma, Qwen, Llama, Phi y DeepSeek.',
@@ -793,7 +793,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'what-is-memoryai',
         title: '¿Qué es MemoryAI?',
         content: [
-          '**MemoryAI es una app de chat móvil que ejecuta modelos de lenguaje de pesos abiertos en el teléfono en lugar de llamar a un servicio de IA en la nube.** La app no trae ningún modelo dentro: elige uno inicial según la memoria del teléfono, y puedes cambiarlo o importar un archivo GGUF compatible de Hugging Face. El primer arranque necesita conexión. Ofrece dos motores de inferencia, llama.cpp para modelos GGUF y LiteRT (MediaPipe) de Google para modelos en formato LiteRT. El desarrollador dice que LiteRT no se limita a Gemma: también ejecuta Qwen 2.5 1.5B, DeepSeek R1 Distill 1.5B y Phi-4 Mini.',
+          '**MemoryAI es una app de chat móvil que ejecuta modelos de lenguaje de pesos abiertos en el teléfono en lugar de llamar a un servicio de IA en la nube.** El archivo de la app no incluye ningún modelo (según la política de privacidad, en algunos teléfonos Android Google Play entrega el primero junto con la instalación): elige uno inicial según la memoria del teléfono, y puedes cambiarlo o importar un archivo GGUF compatible de Hugging Face. El primer arranque necesita conexión. Ofrece dos motores de inferencia, llama.cpp para modelos GGUF y LiteRT (MediaPipe) de Google para modelos en formato LiteRT. El desarrollador dice que LiteRT no se limita a Gemma: también ejecuta Qwen 2.5 1.5B, DeepSeek R1 Distill 1.5B y Phi-4 Mini.',
           'La ficha de la App Store se titula «MemoryAI: Offline Private AI» en las tiendas de EE. UU., Japón y Corea, «MemoryAI: Private Offline-KI» en Alemania y «MemoryAI: Chat IA Offline» en Brasil y España; el paquete de Google Play es com.ts.memoryai. Su «Agent Memory» es una función de esta app, no un producto aparte. Tampoco es ninguno de los otros productos que usan el nombre, como la grabadora de reuniones «MemoryAI» de ABMR Holdings en la App Store, «Memory AI - Assistant & Chat» de Sizze Inc. o el servidor MemoryAI para asistentes de programación en GitHub.',
         ],
       },
@@ -807,7 +807,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             'Plataforma': 'iPhone',
-            'Dónde obtenerla': '[App Store](https://apps.apple.com/us/app/memoryai-offline-private-ai/id6758719586) (iOS 16.4 o posterior, 200.4 MB)',
+            'Dónde obtenerla': '[App Store](https://apps.apple.com/us/app/memoryai-offline-private-ai/id6758719586) (iOS 16.4 o posterior, 200,4 MB)',
           },
           {
             'Plataforma': 'Android',
@@ -840,15 +840,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           {
             title: 'Instala la app',
-            whyItMatters: 'Descarga MemoryAI desde la App Store o Google Play; las fichas dicen que no hace falta cuenta y que el teléfono debería tener 4 GB de RAM o más.',
+            whyItMatters: 'Descarga MemoryAI desde la App Store o Google Play; no hace falta cuenta; según Google Play, el teléfono debería tener 4 GB de RAM o más.',
           },
           {
             title: 'Descarga un modelo con Wi-Fi',
-            whyItMatters: 'Según el manual, la app lo elige según la memoria del teléfono: Gemma 4 E2B (2.58 GB) en los Android que indican más de 8.5 GB de RAM y en los iPhone con 6 GB o más; Qwen 2.5 1.5B (1.6 GB) en los Android de entre 4.5 y 8.5 GB; Qwen3 0.6B (397 MB) en los Android más pequeños, y Qwen3.5 0.8B (765 MB) en los demás iPhone. Con wifi la descarga empieza sola y se reanuda tras una interrupción. Las fichas hablan de modelos de 0.3 a 4 GB; el manual, de hasta unos 6 GB.',
+            whyItMatters: 'Según el manual, la app lo elige según la memoria del teléfono: Gemma 4 E2B (2,58 GB) en los Android que indican más de 8,5 GB de RAM y en los iPhone con 6 GB o más; Qwen 2.5 1.5B (1,6 GB) en los Android de entre 4,5 y 8,5 GB; Qwen3 0.6B (397 MB) en los Android más pequeños, y Qwen3.5 0.8B (765 MB) en los demás iPhone. Con wifi la descarga empieza sola y se reanuda tras una interrupción. Google Play habla de modelos de 0,3 a 4 GB; el manual, de hasta unos 6 GB.',
           },
           {
             title: 'Chatea o habla',
-            whyItMatters: 'Escribe, dicta o activa el modo de voz continuo. Según el manual, en Android el dictado usa el reconocimiento de voz de Android, que puede funcionar en línea, y Voice Mode necesita un teléfono vendido con al menos 6 GB de RAM; en iPhone el dictado se reconoce en el teléfono.',
+            whyItMatters: 'Escribe, dicta o activa el modo de voz continuo. Según el manual, en Android el dictado usa el reconocimiento de voz de Android, que puede funcionar en línea, y Voice Mode necesita un teléfono vendido con al menos 6 GB de RAM; en iPhone el dictado se reconoce en el teléfono. Los textos de ambas tiendas describen la entrada de voz como transcripción en el dispositivo; el manual es más prudente.',
           },
           {
             title: 'Añade documentos o imágenes',
@@ -869,7 +869,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Ajustes de modelos.** Guarda un token de Hugging Face para modelos restringidos, pausa y reanuda descargas, y ajusta la temperatura, top-k, top-p y el máximo de tokens por modelo.',
           '**Agent Memory.** Opcional; la IA guarda en el dispositivo, con tus propias palabras, lo que le cuentas, y puedes ver, editar o borrar cada recuerdo. Las notas de la versión 1.0.52 dicen que peticiones como «escribe un correo» ya no se guardan como recuerdos.',
-          '**Documentos e imágenes.** Preguntas sobre archivos PDF, TXT y Markdown, análisis de imágenes con modelos de visión (varias a la vez) y reconocimiento de texto en fotos con Google ML Kit. Según el manual, de un archivo adjunto se leen como máximo los primeros 120,000 caracteres, y los PDF escaneados o protegidos con contraseña no se pueden leer.',
+          '**Documentos e imágenes.** Preguntas sobre archivos PDF, TXT y Markdown, análisis de imágenes con modelos de visión (varias a la vez) y reconocimiento de texto en fotos con Google ML Kit. Según el manual, de un archivo adjunto se leen como máximo los primeros 120.000 caracteres, y los PDF escaneados o protegidos con contraseña no se pueden leer.',
           '**Voz.** Entrada de voz, lectura en voz alta y un modo continuo con manos libres; dónde se procesa el dictado se indica en los pasos de inicio.',
           '**Herramientas del día a día.** Búsqueda en los chats, 20 plantillas de personaje, una prueba de velocidad en tokens por segundo, una vista de la ventana de contexto, una pantalla que indica si el modelo cargado se ejecuta en la GPU o en la CPU, y copia de seguridad en Google Drive en Android o en iCloud en iPhone.',
           '**Búsqueda web (opcional, desactivada por defecto).** Incluida para Android: actívala en Ajustes y toca el globo en un chat, y la app busca y responde con fuentes. La política de privacidad dice que las palabras de tu mensaje van a You.com, o a Wikipedia cuando ese servicio no responde.',
@@ -899,8 +899,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'Privacidad y uso de la red',
         content: [
-          '**Los chats, los documentos y los recuerdos se guardan en el dispositivo por defecto, y el desarrollador dice que no tiene servidores que reciban tu contenido.** La sección Seguridad de los datos de Google Play declara que no se comparten datos con terceros, con posible recogida de actividad en la app, información y rendimiento de la app e identificadores de dispositivo u otros, cifrados en tránsito. La etiqueta de privacidad de la App Store indica historial de búsqueda, ID de dispositivo e interacción con el producto para analítica, e ID de dispositivo, datos de fallos y de rendimiento para el funcionamiento, todo marcado como no vinculado a ti.',
-          'La [política de privacidad](https://alessandrofacchini.github.io/memoryai-privacy/) enumera qué usa la red: estadísticas de uso a TelemetryDeck (ligadas a un identificador aleatorio de la app, enviado como hash), informes de fallos a Sentry, descargas de modelos desde Hugging Face o, para el primer modelo en Android, desde Google Play, datos técnicos de uso que Google ML Kit envía a Google y comprobaciones de actualizaciones. Solo si los activas: búsqueda web, copia en Google Drive o iCloud, un modelo en tu propio ordenador (el chat y sus archivos van a ese ordenador) y notificaciones. Las notificaciones usan Firebase Cloud Messaging desde la versión 1.0.70; las anteriores, incluida la 1.0.66 de iPhone, usan OneSignal, que además recibe ese identificador aleatorio y el nombre del último modelo cargado. Google Analytics for Firebase solo funcionó en versiones de Android anteriores a la 1.0.55 y con consentimiento. La política indica además que la app no cifra los datos locales por defecto y depende de la protección del propio dispositivo, como el cifrado y el bloqueo de pantalla.',
+          '**Los chats, los documentos y los recuerdos se guardan en el dispositivo por defecto, y el desarrollador dice que no tiene servidores que reciban tu contenido.** La sección Seguridad de los datos de Google Play declara que no se comparten datos con terceros, con posible recogida de actividad en la app, información y rendimiento de la app e identificadores de dispositivo u otros, cifrados en tránsito. La etiqueta de privacidad de la App Store indica historial de búsqueda, ID de dispositivo e interacción con el producto para analítica, e ID de dispositivo, datos de fallos, de rendimiento y otros datos de diagnóstico para el funcionamiento, todo marcado como no vinculado a ti.',
+          'La [política de privacidad](https://alessandrofacchini.github.io/memoryai-privacy/) enumera qué usa la red: estadísticas de uso a TelemetryDeck (ligadas a un identificador aleatorio de la app, enviado como hash), informes de fallos a Sentry, descargas de modelos desde Hugging Face o, para el primer modelo en Android, desde Google Play, datos técnicos de uso que Google ML Kit envía a Google y comprobaciones de actualizaciones. Solo si los activas: búsqueda web, copia en Google Drive o iCloud, un modelo en tu propio ordenador (el chat y sus archivos van a ese ordenador) y notificaciones. También menciona el aviso sobre una respuesta que envíes (vía Sentry), pequeños archivos de ajustes leídos de la web del desarrollador y, en la búsqueda web, la descarga de una página cuya dirección pegues. Las notificaciones usan Firebase Cloud Messaging desde la versión 1.0.70; las anteriores, incluida la 1.0.66 de iPhone, usan OneSignal, que además recibe ese identificador aleatorio y el nombre del último modelo cargado. Google Analytics for Firebase solo funcionó en versiones de Android anteriores a la 1.0.55 y con consentimiento. La política indica además que la app no cifra los datos locales por defecto y depende de la protección del propio dispositivo, como el cifrado y el bloqueo de pantalla.',
           'Las descripciones de las tiendas dicen «sin compras dentro de la app», y el desarrollador confirmó a PromptQuorum que no hay ninguna. El texto de la App Store dice además «sin seguimiento»; eso no significa que nada salga del teléfono, como muestra la lista anterior.',
         ],
         callouts: [
@@ -982,7 +982,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: '¿Quién hace MemoryAI?',
-            a: 'La política de privacidad nombra a Facchinits, el nombre comercial del desarrollador, como responsable del tratamiento; no hay ninguna empresa detrás de la app más allá de eso.',
+            a: 'La política de privacidad nombra a Facchinits, el nombre comercial del desarrollador, como responsable del tratamiento; las fuentes no nombran ninguna otra empresa.',
           },
           {
             q: '¿Funciona en un Mac?',
@@ -1065,7 +1065,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       fr: {
         question: 'MemoryAI fonctionne-t-elle vraiment hors ligne et gratuitement ?',
         answer:
-          'Selon ses fiches et son manuel, oui pour l’essentiel : le chat et les questions sur des documents s’exécutent sur le téléphone lui-même, sans publicité ni achat intégré.',
+          'Selon ses fiches et son manuel, oui pour l’essentiel : le chat et les questions sur des documents s’exécutent sur le téléphone lui-même, sans publicité ni achat intégré. La dictée sous Android peut fonctionner en ligne.',
         bullets: [
           'Gratuite sur [Google Play](https://play.google.com/store/apps/details?id=com.ts.memoryai) et l\'[App Store](https://apps.apple.com/us/app/memoryai-offline-private-ai/id6758719586).',
           'Chat avec des modèles GGUF et LiteRT tels que Gemma, Qwen, Llama, Phi et DeepSeek.',
@@ -1121,7 +1121,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'what-is-memoryai',
         title: 'Qu\'est-ce que MemoryAI ?',
         content: [
-          '**MemoryAI est une application de chat mobile qui exécute des modèles de langage à poids ouverts sur le téléphone au lieu d’appeler un service d’IA dans le cloud.** Aucun modèle n’est fourni dans l’application : elle en choisit un premier selon la mémoire du téléphone, et vous pouvez en changer ou importer un fichier GGUF compatible depuis Hugging Face. Le premier lancement nécessite une connexion. Deux moteurs d’inférence sont proposés, llama.cpp pour les modèles GGUF et LiteRT (MediaPipe) de Google pour les modèles au format LiteRT. Le développeur indique que LiteRT ne se limite pas à Gemma : il exécute aussi Qwen 2.5 1.5B, DeepSeek R1 Distill 1.5B et Phi-4 Mini.',
+          '**MemoryAI est une application de chat mobile qui exécute des modèles de langage à poids ouverts sur le téléphone au lieu d’appeler un service d’IA dans le cloud.** Le fichier de l’application ne contient aucun modèle (selon la politique de confidentialité, sur certains téléphones Android, Google Play livre le premier avec l’installation) : elle en choisit un premier selon la mémoire du téléphone, et vous pouvez en changer ou importer un fichier GGUF compatible depuis Hugging Face. Le premier lancement nécessite une connexion. Deux moteurs d’inférence sont proposés, llama.cpp pour les modèles GGUF et LiteRT (MediaPipe) de Google pour les modèles au format LiteRT. Le développeur indique que LiteRT ne se limite pas à Gemma : il exécute aussi Qwen 2.5 1.5B, DeepSeek R1 Distill 1.5B et Phi-4 Mini.',
           'La fiche App Store s’intitule « MemoryAI: Offline Private AI » dans les boutiques américaine, japonaise et coréenne, « MemoryAI: Private Offline-KI » en Allemagne et « MemoryAI: Chat IA Offline » au Brésil et en Espagne ; le paquet Google Play est com.ts.memoryai. Son « Agent Memory » est une fonction de cette application, pas un produit distinct. Ce n’est pas non plus l’un des autres produits portant ce nom, comme l’enregistreur de réunions « MemoryAI » d’ABMR Holdings sur l’App Store, « Memory AI - Assistant & Chat » de Sizze Inc. ou le serveur MemoryAI pour assistants de code sur GitHub.',
         ],
       },
@@ -1135,7 +1135,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             'Plateforme': 'iPhone',
-            'Où la trouver': '[App Store](https://apps.apple.com/us/app/memoryai-offline-private-ai/id6758719586) (iOS 16.4 ou ultérieur, 200.4 Mo)',
+            'Où la trouver': '[App Store](https://apps.apple.com/us/app/memoryai-offline-private-ai/id6758719586) (iOS 16.4 ou ultérieur, 200,4 Mo)',
           },
           {
             'Plateforme': 'Android',
@@ -1168,15 +1168,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           {
             title: 'Installer l\'application',
-            whyItMatters: 'Téléchargez MemoryAI depuis l\'App Store ou Google Play ; selon les fiches, aucun compte n\'est requis et le téléphone doit disposer de 4 Go de RAM ou plus.',
+            whyItMatters: 'Téléchargez MemoryAI depuis l\'App Store ou Google Play ; aucun compte n\'est requis ; selon Google Play, le téléphone doit disposer de 4 Go de RAM ou plus.',
           },
           {
             title: 'Télécharger un modèle en Wi-Fi',
-            whyItMatters: 'Selon le manuel, l’application le choisit d’après la mémoire du téléphone : Gemma 4 E2B (2.58 Go) sur les Android déclarant plus de 8.5 Go de RAM et les iPhone de 6 Go ou plus ; Qwen 2.5 1.5B (1.6 Go) sur les Android de 4.5 à 8.5 Go ; Qwen3 0.6B (397 Mo) sur les Android plus modestes ; Qwen3.5 0.8B (765 Mo) sur les autres iPhone. En Wi-Fi, le téléchargement démarre seul et reprend après une coupure. Les fiches indiquent des modèles de 0.3 à 4 Go, le manuel jusqu’à environ 6 Go.',
+            whyItMatters: 'Selon le manuel, l’application le choisit d’après la mémoire du téléphone : Gemma 4 E2B (2,58 Go) sur les Android déclarant plus de 8,5 Go de RAM et les iPhone de 6 Go ou plus ; Qwen 2.5 1.5B (1,6 Go) sur les Android de 4,5 à 8,5 Go ; Qwen3 0.6B (397 Mo) sur les Android plus modestes ; Qwen3.5 0.8B (765 Mo) sur les autres iPhone. En Wi-Fi, le téléchargement démarre seul et reprend après une coupure. Google Play indique des modèles de 0,3 à 4 Go, le manuel jusqu’à environ 6 Go.',
           },
           {
             title: 'Discuter ou parler',
-            whyItMatters: 'Saisissez, dictez ou activez le mode vocal continu. Selon le manuel, la dictée sous Android utilise la reconnaissance vocale d’Android, qui peut fonctionner en ligne, et Voice Mode exige un téléphone vendu avec au moins 6 Go de RAM ; sur iPhone, la dictée est reconnue sur le téléphone.',
+            whyItMatters: 'Saisissez, dictez ou activez le mode vocal continu. Selon le manuel, la dictée sous Android utilise la reconnaissance vocale d’Android, qui peut fonctionner en ligne, et Voice Mode exige un téléphone vendu avec au moins 6 Go de RAM ; sur iPhone, la dictée est reconnue sur le téléphone. Les textes des deux boutiques présentent la saisie vocale comme une transcription sur l’appareil ; le manuel est plus prudent.',
           },
           {
             title: 'Ajouter des documents ou des images',
@@ -1227,8 +1227,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'Confidentialité et usage du réseau',
         content: [
-          '**Les conversations, documents et souvenirs sont stockés par défaut sur l’appareil, et le développeur affirme n’avoir aucun serveur qui reçoive vos contenus.** La section Sécurité des données de Google Play déclare qu’aucune donnée n’est partagée avec des tiers, avec une collecte possible de l’activité dans l’application, d’informations et de performances et d’identifiants d’appareil ou autres, chiffrés en transit. L’étiquette de confidentialité de l’App Store indique l’historique de recherche, l’identifiant d’appareil et les interactions produit pour l’analyse, ainsi que l’identifiant d’appareil, les données de plantage et de performance pour le fonctionnement, le tout non relié à vous.',
-          'La [politique de confidentialité](https://alessandrofacchini.github.io/memoryai-privacy/) liste ce qui utilise le réseau : statistiques d’usage vers TelemetryDeck (liées à un identifiant aléatoire de l’application, envoyé haché), rapports de plantage vers Sentry, modèles téléchargés depuis Hugging Face ou, pour le premier modèle sous Android, Google Play, données techniques d’usage que Google ML Kit envoie à Google et vérifications de mise à jour. Seulement si vous les activez : la recherche web, une sauvegarde sur Google Drive ou iCloud, un modèle sur votre ordinateur (la conversation et ses fichiers partent vers cet ordinateur) et les notifications. Celles-ci passent par Firebase Cloud Messaging depuis la version 1.0.70 ; les versions antérieures, dont la 1.0.66 sur iPhone, utilisent OneSignal, qui reçoit aussi cet identifiant aléatoire et le nom du dernier modèle chargé. Google Analytics for Firebase n’a fonctionné que sur les versions Android antérieures à la 1.0.55, avec consentement. La politique indique aussi que l’application ne chiffre pas les données locales par défaut et s’appuie sur la protection de l’appareil, comme son chiffrement et le verrouillage de l’écran.',
+          '**Les conversations, documents et souvenirs sont stockés par défaut sur l’appareil, et le développeur affirme n’avoir aucun serveur qui reçoive vos contenus.** La section Sécurité des données de Google Play déclare qu’aucune donnée n’est partagée avec des tiers, avec une collecte possible de l’activité dans l’application, d’informations et de performances et d’identifiants d’appareil ou autres, chiffrés en transit. L’étiquette de confidentialité de l’App Store indique l’historique de recherche, l’identifiant d’appareil et les interactions produit pour l’analyse, ainsi que l’identifiant d’appareil, les données de plantage, de performance et d’autres données de diagnostic pour le fonctionnement, le tout non relié à vous.',
+          'La [politique de confidentialité](https://alessandrofacchini.github.io/memoryai-privacy/) liste ce qui utilise le réseau : statistiques d’usage vers TelemetryDeck (liées à un identifiant aléatoire de l’application, envoyé haché), rapports de plantage vers Sentry, modèles téléchargés depuis Hugging Face ou, pour le premier modèle sous Android, Google Play, données techniques d’usage que Google ML Kit envoie à Google et vérifications de mise à jour. Seulement si vous les activez : la recherche web, une sauvegarde sur Google Drive ou iCloud, un modèle sur votre ordinateur (la conversation et ses fichiers partent vers cet ordinateur) et les notifications. Elle mentionne aussi le signalement d\'une réponse que vous envoyez (via Sentry), de petits fichiers de réglages lus sur le site du développeur et, lors d\'une recherche web, la récupération d\'une page dont vous collez l\'adresse. Les notifications passent par Firebase Cloud Messaging depuis la version 1.0.70 ; les versions antérieures, dont la 1.0.66 sur iPhone, utilisent OneSignal, qui reçoit aussi cet identifiant aléatoire et le nom du dernier modèle chargé. Google Analytics for Firebase n’a fonctionné que sur les versions Android antérieures à la 1.0.55, avec consentement. La politique indique aussi que l’application ne chiffre pas les données locales par défaut et s’appuie sur la protection de l’appareil, comme son chiffrement et le verrouillage de l’écran.',
           'Les descriptions des boutiques indiquent « aucun achat intégré », et le développeur a confirmé à PromptQuorum que l’application n’en a pas. Le texte de l’App Store dit aussi « pas de suivi » ; cela ne signifie pas que rien ne quitte le téléphone, comme le montre la liste ci-dessus.',
         ],
         callouts: [
@@ -1310,7 +1310,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Qui développe MemoryAI ?',
-            a: 'La politique de confidentialité désigne Facchinits, le nom commercial du développeur, comme responsable du traitement ; aucune société ne se trouve derrière l’application au-delà de cela.',
+            a: 'La politique de confidentialité désigne Facchinits, le nom commercial du développeur, comme responsable du traitement ; les sources ne nomment aucune autre société.',
           },
           {
             q: 'Fonctionne-t-elle sur Mac ?',
@@ -1369,7 +1369,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     metaDescription:
       'MemoryAIレビュー:iPhone・Android向けの無料オフラインAIチャット(非公開ソース)。編集できるメモリ、文書Q&A、任意のWeb検索に対応。プライバシーと制限も解説します。',
     twitterDescription:
-      'MemoryAIレビュー:ドキュメントQ&A、編集可能な端末内メモリ、ハンズフリー音声、ペアレンタルコントロールを備えた、iPhone・Android向けの無料・ソース非公開のオフラインAIチャットアプリ。ストアの掲載情報とプライバシーポリシーの内容を解説します。',
+      'Facchinits製MemoryAIを詳しく解説:情報源で確認できる機能、通信、ペアレンタルコントロール、制限。',
     audience:
       '言語モデルを端末上で動かす無料のチャットアプリを求めるiPhoneとAndroidのユーザーで、何がオフラインのままなのか、何が外部に送信されるのか、情報源が何を確認していないのかを知りたい方向け。',
     readTime: '8分で読める',
@@ -1393,7 +1393,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ja: {
         question: 'MemoryAIは本当にオフラインで動き、無料で使えますか?',
         answer:
-          '掲載情報とマニュアルによれば、基本機能は該当します。チャットと文書への質問は端末そのもので実行され、広告もアプリ内課金もありません。',
+          '掲載情報とマニュアルによれば、基本機能は該当します。チャットと文書への質問は端末そのもので実行され、広告もアプリ内課金もありません。Androidの音声入力はオンラインで処理される場合があります。',
         bullets: [
           '[Google Play](https://play.google.com/store/apps/details?id=com.ts.memoryai)と[App Store](https://apps.apple.com/us/app/memoryai-offline-private-ai/id6758719586)で無料。',
           'Gemma、Qwen、Llama、Phi、DeepSeekなどのGGUFおよびLiteRTモデルでチャットできる。',
@@ -1449,7 +1449,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'what-is-memoryai',
         title: 'MemoryAIとは?',
         content: [
-          '**MemoryAIは、クラウドのAIサービスを呼び出さず、オープンウェイトの言語モデルを端末上で実行するモバイルチャットアプリです。** モデルはアプリに同梱されていません。端末のメモリに合わせて最初の1つが自動で選ばれ、別のモデルへの切り替えや、Hugging Faceの対応GGUFファイルの取り込みもできます。初回起動にはネット接続が必要です。推論エンジンは2つで、GGUFモデル用のllama.cppと、LiteRT形式のモデル用のGoogleのLiteRT(MediaPipe)があります。開発者によれば、LiteRTはGemma専用ではなく、Qwen 2.5 1.5B、DeepSeek R1 Distill 1.5B、Phi-4 Miniも動作します。',
+          '**MemoryAIは、クラウドのAIサービスを呼び出さず、オープンウェイトの言語モデルを端末上で実行するモバイルチャットアプリです。** アプリ本体にモデルは含まれていません(プライバシーポリシーによれば、一部のAndroid端末ではGoogle Playがインストールと同時に最初のモデルを配信します)。端末のメモリに合わせて最初の1つが自動で選ばれ、別のモデルへの切り替えや、Hugging Faceの対応GGUFファイルの取り込みもできます。初回起動にはネット接続が必要です。推論エンジンは2つで、GGUFモデル用のllama.cppと、LiteRT形式のモデル用のGoogleのLiteRT(MediaPipe)があります。開発者によれば、LiteRTはGemma専用ではなく、Qwen 2.5 1.5B、DeepSeek R1 Distill 1.5B、Phi-4 Miniも動作します。',
           'App Storeの名称は、米国・日本・韓国では「MemoryAI: Offline Private AI」、ドイツでは「MemoryAI: Private Offline-KI」、ブラジルとスペインでは「MemoryAI: Chat IA Offline」です。Google Playのパッケージ名はcom.ts.memoryaiです。「Agent Memory」はこのアプリの一機能で、別の製品ではありません。同じ名前の別の製品、たとえばApp StoreにあるABMR Holdingsの会議録音アプリ「MemoryAI」、Sizze Inc.の「Memory AI - Assistant & Chat」、GitHubにあるコーディング支援向けのMemoryAIサーバーとも異なります。',
         ],
       },
@@ -1496,15 +1496,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           {
             title: 'アプリをインストールする',
-            whyItMatters: 'App StoreまたはGoogle PlayからMemoryAIをダウンロードします。掲載情報によれば、アカウントは不要で、端末のRAMは4 GB以上が望ましいとされています。',
+            whyItMatters: 'App StoreまたはGoogle PlayからMemoryAIをダウンロードします。アカウントは不要です。Google Playの掲載情報では、端末のRAMは4 GB以上が望ましいとされています。',
           },
           {
             title: 'Wi-Fiでモデルをダウンロードする',
-            whyItMatters: 'マニュアルによれば、アプリは端末のメモリで最初のモデルを選びます。RAMが8.5 GBを超えるAndroid端末と6 GB以上のiPhoneはGemma 4 E2B(2.58 GB)、4.5〜8.5 GBのAndroidはQwen 2.5 1.5B(1.6 GB)、それ以下のAndroidはQwen3 0.6B(397 MB)、その他のiPhoneはQwen3.5 0.8B(765 MB)です。Wi-Fiではダウンロードが自動で始まり、中断しても再開します。ストアの掲載情報はモデルを0.3〜4 GB、マニュアルは約6 GBまでとしています。',
+            whyItMatters: 'マニュアルによれば、アプリは端末のメモリで最初のモデルを選びます。RAMが8.5 GBを超えるAndroid端末と6 GB以上のiPhoneはGemma 4 E2B(2.58 GB)、4.5〜8.5 GBのAndroidはQwen 2.5 1.5B(1.6 GB)、それ以下のAndroidはQwen3 0.6B(397 MB)、その他のiPhoneはQwen3.5 0.8B(765 MB)です。Wi-Fiではダウンロードが自動で始まり、中断しても再開します。Google Playの掲載情報はモデルを0.3〜4 GB、マニュアルは約6 GBまでとしています。',
           },
           {
             title: 'チャットまたは会話する',
-            whyItMatters: '入力、音声入力、または連続音声モードを使います。マニュアルによれば、Androidの音声入力はAndroidの音声認識を使うためオンラインで処理される場合があり、Voice ModeにはRAM 6 GB以上で販売された端末が必要です。iPhoneでは端末上で認識されます。',
+            whyItMatters: '入力、音声入力、または連続音声モードを使います。マニュアルによれば、Androidの音声入力はAndroidの音声認識を使うためオンラインで処理される場合があり、Voice ModeにはRAM 6 GB以上で販売された端末が必要です。iPhoneでは端末上で認識されます。両ストアの説明文は音声入力を端末上の文字起こしとしていますが、マニュアルの説明のほうが慎重です。',
           },
           {
             title: 'ドキュメントや画像を追加する',
@@ -1555,8 +1555,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'プライバシーとネットワーク利用',
         content: [
-          '**チャット、文書、メモリは既定で端末に保存され、開発者によれば内容を受け取るサーバーはありません。** Google PlayのData safetyでは、第三者と共有するデータはなく、アプリ内の操作、アプリ情報とパフォーマンス、デバイスなどのIDを収集する可能性があり、通信は暗号化されると申告されています。App Storeのプライバシーラベルは、分析用に検索履歴・デバイスID・製品の操作を、機能用にデバイスID・クラッシュと性能のデータを挙げ、いずれもユーザーに紐づかないとしています。',
-          '[プライバシーポリシー](https://alessandrofacchini.github.io/memoryai-privacy/)は、ネットワークを使うものとして次を挙げています。TelemetryDeckへの利用統計(アプリのランダムな識別子をハッシュ化して送信)、Sentryへのクラッシュレポート、Hugging Faceからのモデル取得(Androidの最初のモデルはGoogle Play経由の場合あり)、Google ML KitがGoogleに送る技術的な利用データ、更新確認です。有効にした場合のみ、Web検索、Google DriveまたはiCloudへのバックアップ、自分のパソコンのモデル(チャットと添付ファイルがそのパソコンに送られます)、通知が使われます。通知はバージョン1.0.70以降はFirebase Cloud Messaging、iPhone版1.0.66を含む旧版はOneSignalを使い、OneSignalはそのランダム識別子と最後に読み込んだモデル名も受け取ります。Google Analytics for Firebaseは1.0.55より前のAndroid版で、同意した場合にのみ動作しました。ポリシーは、端末内のデータを既定ではアプリ側で暗号化せず、端末の暗号化や画面ロックなどの保護に依存するとも述べています。',
+          '**チャット、文書、メモリは既定で端末に保存され、開発者によれば内容を受け取るサーバーはありません。** Google PlayのData safetyでは、第三者と共有するデータはなく、アプリ内の操作、アプリ情報とパフォーマンス、デバイスなどのIDを収集する可能性があり、通信は暗号化されると申告されています。App Storeのプライバシーラベルは、分析用に検索履歴・デバイスID・製品の操作を、機能用にデバイスID・クラッシュ、性能、その他の診断データを挙げ、いずれもユーザーに紐づかないとしています。',
+          '[プライバシーポリシー](https://alessandrofacchini.github.io/memoryai-privacy/)は、ネットワークを使うものとして次を挙げています。TelemetryDeckへの利用統計(アプリのランダムな識別子をハッシュ化して送信)、Sentryへのクラッシュレポート、Hugging Faceからのモデル取得(Androidの最初のモデルはGoogle Play経由の場合あり)、Google ML KitがGoogleに送る技術的な利用データ、更新確認です。有効にした場合のみ、Web検索、Google DriveまたはiCloudへのバックアップ、自分のパソコンのモデル(チャットと添付ファイルがそのパソコンに送られます)、通知が使われます。このほか、利用者が送る回答の報告(Sentry経由)、開発者サイトから読み込む小さな設定ファイル、Web検索で貼り付けたアドレスのページ取得も記載されています。通知はバージョン1.0.70以降はFirebase Cloud Messaging、iPhone版1.0.66を含む旧版はOneSignalを使い、OneSignalはそのランダム識別子と最後に読み込んだモデル名も受け取ります。Google Analytics for Firebaseは1.0.55より前のAndroid版で、同意した場合にのみ動作しました。ポリシーは、端末内のデータを既定ではアプリ側で暗号化せず、端末の暗号化や画面ロックなどの保護に依存するとも述べています。',
           'ストアの説明文には「アプリ内課金なし」とあり、開発者もPromptQuorumにそう確認しています。App Storeの文面には「トラッキングなし」ともありますが、上の一覧のとおり、端末から何も出ないという意味ではありません。',
         ],
         callouts: [
@@ -1638,7 +1638,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'MemoryAIは誰が作っていますか?',
-            a: 'プライバシーポリシーは、開発者の屋号Facchinitsをデータ管理者としています。それ以上の企業がアプリの背後にあるわけではありません。',
+            a: 'プライバシーポリシーは、開発者の屋号Facchinitsをデータ管理者としています。情報源にはほかの企業名はありません。',
           },
           {
             q: 'Macでも動きますか?',
@@ -1721,7 +1721,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       pt: {
         question: 'O MemoryAI é mesmo offline e gratuito?',
         answer:
-          'Segundo as fichas e o manual, sim no essencial: o chat e as perguntas sobre documentos rodam no próprio celular, sem anúncios nem compras integradas.',
+          'Segundo as fichas e o manual, sim no essencial: o chat e as perguntas sobre documentos rodam no próprio celular, sem anúncios nem compras integradas. O ditado no Android pode funcionar online.',
         bullets: [
           'Gratuito no [Google Play](https://play.google.com/store/apps/details?id=com.ts.memoryai) e na [App Store](https://apps.apple.com/us/app/memoryai-offline-private-ai/id6758719586).',
           'Chat com modelos GGUF e LiteRT como Gemma, Qwen, Llama, Phi e DeepSeek.',
@@ -1777,7 +1777,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'what-is-memoryai',
         title: 'O que é o MemoryAI?',
         content: [
-          '**O MemoryAI é um app de chat para celular que executa modelos de linguagem de pesos abertos no próprio aparelho em vez de chamar um serviço de IA na nuvem.** Nenhum modelo vem dentro do app: ele escolhe um primeiro conforme a memória do celular, e você pode trocar ou importar um arquivo GGUF compatível do Hugging Face. A primeira execução precisa de conexão. Há dois motores de inferência, llama.cpp para modelos GGUF e LiteRT (MediaPipe) do Google para modelos no formato LiteRT. O desenvolvedor diz que o LiteRT não se limita ao Gemma: também roda Qwen 2.5 1.5B, DeepSeek R1 Distill 1.5B e Phi-4 Mini.',
+          '**O MemoryAI é um app de chat para celular que executa modelos de linguagem de pesos abertos no próprio aparelho em vez de chamar um serviço de IA na nuvem.** O arquivo do app não traz nenhum modelo (segundo a política de privacidade, em alguns celulares Android o Google Play entrega o primeiro junto com a instalação): ele escolhe um primeiro conforme a memória do celular, e você pode trocar ou importar um arquivo GGUF compatível do Hugging Face. A primeira execução precisa de conexão. Há dois motores de inferência, llama.cpp para modelos GGUF e LiteRT (MediaPipe) do Google para modelos no formato LiteRT. O desenvolvedor diz que o LiteRT não se limita ao Gemma: também roda Qwen 2.5 1.5B, DeepSeek R1 Distill 1.5B e Phi-4 Mini.',
           'A ficha na App Store se chama "MemoryAI: Offline Private AI" nas lojas dos EUA, Japão e Coreia, "MemoryAI: Private Offline-KI" na Alemanha e "MemoryAI: Chat IA Offline" no Brasil e na Espanha; o pacote no Google Play é com.ts.memoryai. O "Agent Memory" é um recurso deste app, não um produto separado. Também não é nenhum dos outros produtos que usam o nome, como o gravador de reuniões "MemoryAI" da ABMR Holdings na App Store, o "Memory AI - Assistant & Chat" da Sizze Inc. ou o servidor MemoryAI para assistentes de programação no GitHub.',
         ],
       },
@@ -1791,7 +1791,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             'Plataforma': 'iPhone',
-            'Onde obter': '[App Store](https://apps.apple.com/us/app/memoryai-offline-private-ai/id6758719586) (iOS 16.4 ou posterior, 200.4 MB)',
+            'Onde obter': '[App Store](https://apps.apple.com/us/app/memoryai-offline-private-ai/id6758719586) (iOS 16.4 ou posterior, 200,4 MB)',
           },
           {
             'Plataforma': 'Android',
@@ -1824,15 +1824,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           {
             title: 'Instalar o app',
-            whyItMatters: 'Baixe o MemoryAI na App Store ou no Google Play; segundo as fichas, não é necessário conta e o celular deve ter 4 GB de RAM ou mais.',
+            whyItMatters: 'Baixe o MemoryAI na App Store ou no Google Play; não é necessário conta; segundo o Google Play, o celular deve ter 4 GB de RAM ou mais.',
           },
           {
             title: 'Baixar um modelo no Wi-Fi',
-            whyItMatters: 'Segundo o manual, o app escolhe conforme a memória do celular: Gemma 4 E2B (2.58 GB) em Androids que informam mais de 8.5 GB de RAM e em iPhones com 6 GB ou mais; Qwen 2.5 1.5B (1.6 GB) em Androids entre 4.5 e 8.5 GB; Qwen3 0.6B (397 MB) em Androids menores; e Qwen3.5 0.8B (765 MB) nos demais iPhones. No Wi-Fi o download começa sozinho e é retomado após interrupções. As fichas citam modelos de 0.3 a 4 GB; o manual, até cerca de 6 GB.',
+            whyItMatters: 'Segundo o manual, o app escolhe conforme a memória do celular: Gemma 4 E2B (2,58 GB) em Androids que informam mais de 8,5 GB de RAM e em iPhones com 6 GB ou mais; Qwen 2.5 1.5B (1,6 GB) em Androids entre 4,5 e 8,5 GB; Qwen3 0.6B (397 MB) em Androids menores; e Qwen3.5 0.8B (765 MB) nos demais iPhones. No Wi-Fi o download começa sozinho e é retomado após interrupções. O Google Play cita modelos de 0,3 a 4 GB; o manual, até cerca de 6 GB.',
           },
           {
             title: 'Conversar ou falar',
-            whyItMatters: 'Digite, dite ou ligue o modo de voz contínuo. Segundo o manual, no Android o ditado usa o reconhecimento de voz do Android, que pode funcionar online, e o Voice Mode exige um celular vendido com pelo menos 6 GB de RAM; no iPhone o ditado é reconhecido no aparelho.',
+            whyItMatters: 'Digite, dite ou ligue o modo de voz contínuo. Segundo o manual, no Android o ditado usa o reconhecimento de voz do Android, que pode funcionar online, e o Voice Mode exige um celular vendido com pelo menos 6 GB de RAM; no iPhone o ditado é reconhecido no aparelho. Os textos das duas lojas descrevem a entrada de voz como transcrição no aparelho; o manual é mais cauteloso.',
           },
           {
             title: 'Adicionar documentos ou imagens',
@@ -1853,7 +1853,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Controles de modelo.** Salve um token do Hugging Face para modelos com acesso restrito, pause e retome downloads e ajuste temperatura, top-k, top-p e o máximo de tokens por modelo.',
           '**Agent Memory.** Opcional; a IA guarda no dispositivo, em suas próprias palavras, o que você conta a ela, e você pode ver, editar ou apagar cada memória. As notas da versão 1.0.52 dizem que pedidos como "escreva um e-mail" deixaram de ser salvos como memórias.',
-          '**Documentos e imagens.** Perguntas sobre arquivos PDF, TXT e Markdown, análise de imagens com modelos de visão (várias de uma vez) e reconhecimento de texto em fotos pelo Google ML Kit. Segundo o manual, um arquivo anexado é lido até os primeiros 120,000 caracteres, e PDFs digitalizados ou protegidos por senha não podem ser lidos.',
+          '**Documentos e imagens.** Perguntas sobre arquivos PDF, TXT e Markdown, análise de imagens com modelos de visão (várias de uma vez) e reconhecimento de texto em fotos pelo Google ML Kit. Segundo o manual, um arquivo anexado é lido até os primeiros 120.000 caracteres, e PDFs digitalizados ou protegidos por senha não podem ser lidos.',
           '**Voz.** Entrada de voz, leitura em voz alta e um modo contínuo com as mãos livres; onde o ditado é processado está indicado nos passos iniciais.',
           '**Ferramentas do dia a dia.** Busca nas conversas, 20 modelos de persona, um benchmark de velocidade em tokens por segundo, a exibição da janela de contexto, uma tela que mostra se o modelo carregado roda na GPU ou na CPU e backup no Google Drive no Android ou no iCloud no iPhone.',
           '**Busca na web (opcional, desativada por padrão).** Listada para Android: ligue nas configurações e toque no globo em uma conversa, e o app pesquisa e responde com fontes. A política de privacidade diz que as palavras da sua mensagem vão para o You.com, ou para a Wikipédia quando ele não responde.',
@@ -1883,8 +1883,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'Privacidade e uso da rede',
         content: [
-          '**Conversas, documentos e memórias ficam armazenados no dispositivo por padrão, e o desenvolvedor diz que não tem servidores que recebam o seu conteúdo.** A seção Segurança dos dados do Google Play declara que nenhum dado é compartilhado com terceiros, com possível coleta de atividade no app, informações e desempenho do app e IDs do dispositivo ou outros, criptografados em trânsito. O rótulo de privacidade da App Store lista histórico de pesquisa, ID do dispositivo e interação com o produto para análise, e ID do dispositivo, dados de falhas e de desempenho para o funcionamento, tudo marcado como não vinculado a você.',
-          'A [política de privacidade](https://alessandrofacchini.github.io/memoryai-privacy/) lista o que usa a rede: estatísticas de uso para a TelemetryDeck (ligadas a um identificador aleatório do app, enviado como hash), relatórios de falhas para a Sentry, downloads de modelos do Hugging Face ou, para o primeiro modelo no Android, do Google Play, dados técnicos de uso que o Google ML Kit envia ao Google e verificações de atualização. Só se você ativar: busca na web, backup no Google Drive ou iCloud, um modelo no seu próprio computador (a conversa e os arquivos vão para ele) e notificações. As notificações usam o Firebase Cloud Messaging a partir da versão 1.0.70; versões anteriores, incluindo a 1.0.66 do iPhone, usam o OneSignal, que também recebe esse identificador aleatório e o nome do último modelo carregado. O Google Analytics for Firebase rodou apenas em versões Android anteriores à 1.0.55, com consentimento. A política informa ainda que o app não criptografa os dados locais por padrão e depende da proteção do próprio aparelho, como a criptografia e o bloqueio de tela.',
+          '**Conversas, documentos e memórias ficam armazenados no dispositivo por padrão, e o desenvolvedor diz que não tem servidores que recebam o seu conteúdo.** A seção Segurança dos dados do Google Play declara que nenhum dado é compartilhado com terceiros, com possível coleta de atividade no app, informações e desempenho do app e IDs do dispositivo ou outros, criptografados em trânsito. O rótulo de privacidade da App Store lista histórico de pesquisa, ID do dispositivo e interação com o produto para análise, e ID do dispositivo, dados de falhas, de desempenho e outros dados de diagnóstico para o funcionamento, tudo marcado como não vinculado a você.',
+          'A [política de privacidade](https://alessandrofacchini.github.io/memoryai-privacy/) lista o que usa a rede: estatísticas de uso para a TelemetryDeck (ligadas a um identificador aleatório do app, enviado como hash), relatórios de falhas para a Sentry, downloads de modelos do Hugging Face ou, para o primeiro modelo no Android, do Google Play, dados técnicos de uso que o Google ML Kit envia ao Google e verificações de atualização. Só se você ativar: busca na web, backup no Google Drive ou iCloud, um modelo no seu próprio computador (a conversa e os arquivos vão para ele) e notificações. Ela também cita a denúncia de uma resposta que você envia (via Sentry), pequenos arquivos de configuração lidos do site do desenvolvedor e, na busca na web, o acesso a uma página cujo endereço você cola. As notificações usam o Firebase Cloud Messaging a partir da versão 1.0.70; versões anteriores, incluindo a 1.0.66 do iPhone, usam o OneSignal, que também recebe esse identificador aleatório e o nome do último modelo carregado. O Google Analytics for Firebase rodou apenas em versões Android anteriores à 1.0.55, com consentimento. A política informa ainda que o app não criptografa os dados locais por padrão e depende da proteção do próprio aparelho, como a criptografia e o bloqueio de tela.',
           'As descrições das lojas dizem "sem compras no app", e o desenvolvedor confirmou à PromptQuorum que não há nenhuma. O texto da App Store também diz "sem rastreamento"; isso não significa que nada saia do celular, como mostra a lista acima.',
         ],
         callouts: [
@@ -1966,7 +1966,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Quem faz o MemoryAI?',
-            a: 'A política de privacidade indica a Facchinits, o nome comercial do desenvolvedor, como controladora dos dados; não há empresa por trás do app além disso.',
+            a: 'A política de privacidade indica a Facchinits, o nome comercial do desenvolvedor, como controladora dos dados; as fontes não citam outra empresa.',
           },
           {
             q: 'Funciona em um Mac?',
@@ -2025,7 +2025,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     metaDescription:
       'مراجعة MemoryAI: دردشة ذكاء اصطناعي مجانية ومغلقة المصدر دون اتصال لـ iPhone وأندرويد، بذاكرة قابلة للتعديل وأسئلة المستندات وبحث ويب اختياري.',
     twitterDescription:
-      'مراجعة MemoryAI: تطبيق دردشة مجاني ومغلق المصدر دون اتصال لـ iPhone وأندرويد مع أسئلة على المستندات وذاكرة قابلة للتعديل على الجهاز ووضع صوتي دون لمس ورقابة أبوية. ما تقوله صفحتا المتجر وسياسة الخصوصية.',
+      'نظرة على MemoryAI من Facchinits: الميزات التي تؤكدها المصادر، واستخدام الشبكة، والرقابة الأبوية، والقيود.',
     audience:
       'مستخدمو iPhone وأندرويد الذين يريدون تطبيق دردشة مجانياً يشغّل النماذج اللغوية على الجهاز، ويحتاجون إلى معرفة ما يبقى دون اتصال، وما الذي يرسله إلى الخارج، وما الذي لا تؤكده المصادر.',
     readTime: '8 دقائق للقراءة',
@@ -2049,7 +2049,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ar: {
         question: 'هل يعمل MemoryAI فعلاً دون اتصال وبلا أي تكلفة؟',
         answer:
-          'بحسب صفحتَي المتجرين والدليل، نعم في الأساسيات: تعمل الدردشة وأسئلة المستندات على الهاتف نفسه، بلا إعلانات ولا مشتريات داخل التطبيق.',
+          'بحسب صفحتَي المتجرين والدليل، نعم في الأساسيات: تعمل الدردشة وأسئلة المستندات على الهاتف نفسه، بلا إعلانات ولا مشتريات داخل التطبيق. قد يعمل الإملاء على أندرويد عبر الإنترنت.',
         bullets: [
           'مجاني على [Google Play](https://play.google.com/store/apps/details?id=com.ts.memoryai) و[App Store](https://apps.apple.com/us/app/memoryai-offline-private-ai/id6758719586).',
           'دردشة مع نماذج GGUF و LiteRT مثل Gemma و Qwen و Llama و Phi و DeepSeek.',
@@ -2105,7 +2105,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'what-is-memoryai',
         title: 'ما هو MemoryAI؟',
         content: [
-          '**MemoryAI تطبيق دردشة للهاتف يشغّل نماذج لغوية مفتوحة الأوزان على الجهاز بدلاً من استدعاء خدمة ذكاء اصطناعي سحابية.** لا يأتي أي نموذج داخل التطبيق: يختار نموذجاً أول يناسب ذاكرة الهاتف، ويمكنك التبديل أو استيراد ملف GGUF متوافق من Hugging Face. يحتاج التشغيل الأول إلى اتصال. وهناك محرّكا استدلال، llama.cpp لنماذج GGUF وLiteRT (MediaPipe) من Google للنماذج بصيغة LiteRT. ويقول المطوّر إن LiteRT لا يقتصر على Gemma، بل يشغّل أيضاً Qwen 2.5 1.5B وDeepSeek R1 Distill 1.5B وPhi-4 Mini.',
+          '**MemoryAI تطبيق دردشة للهاتف يشغّل نماذج لغوية مفتوحة الأوزان على الجهاز بدلاً من استدعاء خدمة ذكاء اصطناعي سحابية.** ملف التطبيق نفسه لا يحتوي على أي نموذج (تذكر سياسة الخصوصية أن Google Play يسلّم النموذج الأول مع التثبيت على بعض هواتف أندرويد): يختار نموذجاً أول يناسب ذاكرة الهاتف، ويمكنك التبديل أو استيراد ملف GGUF متوافق من Hugging Face. يحتاج التشغيل الأول إلى اتصال. وهناك محرّكا استدلال، llama.cpp لنماذج GGUF وLiteRT (MediaPipe) من Google للنماذج بصيغة LiteRT. ويقول المطوّر إن LiteRT لا يقتصر على Gemma، بل يشغّل أيضاً Qwen 2.5 1.5B وDeepSeek R1 Distill 1.5B وPhi-4 Mini.',
           'عنوان صفحة App Store هو «MemoryAI: Offline Private AI» في متاجر الولايات المتحدة واليابان وكوريا، و«MemoryAI: Private Offline-KI» في ألمانيا، و«MemoryAI: Chat IA Offline» في البرازيل وإسبانيا؛ واسم الحزمة على Google Play هو com.ts.memoryai. أما «Agent Memory» فهي ميزة في هذا التطبيق وليست منتجاً منفصلاً. وهو أيضاً ليس أياً من المنتجات الأخرى التي تحمل الاسم نفسه، مثل مسجّل الاجتماعات «MemoryAI» من ABMR Holdings على App Store، وتطبيق «Memory AI - Assistant & Chat» من Sizze Inc.، وخادم MemoryAI لمساعدي البرمجة على GitHub.',
         ],
       },
@@ -2152,15 +2152,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           {
             title: 'ثبّت التطبيق',
-            whyItMatters: 'نزّل MemoryAI من App Store أو Google Play؛ وتقول صفحتا المتجر إنه لا يلزم حساب، وإن ذاكرة الهاتف ينبغي أن تكون 4 جيجابايت أو أكثر.',
+            whyItMatters: 'نزّل MemoryAI من App Store أو Google Play؛ لا يلزم حساب؛ وتذكر صفحة Google Play أن ذاكرة الهاتف ينبغي أن تكون 4 جيجابايت أو أكثر.',
           },
           {
             title: 'نزّل نموذجاً عبر Wi-Fi',
-            whyItMatters: 'بحسب الدليل، يختار التطبيق النموذج وفق ذاكرة الهاتف: Gemma 4 E2B (2.58 غيغابايت) على هواتف أندرويد التي تُبلغ بأكثر من 8.5 غيغابايت من الذاكرة وعلى أجهزة iPhone بسعة 6 غيغابايت أو أكثر؛ وQwen 2.5 1.5B (1.6 غيغابايت) على هواتف أندرويد بين 4.5 و8.5 غيغابايت؛ وQwen3 0.6B (397 ميغابايت) على الهواتف الأصغر؛ وQwen3.5 0.8B (765 ميغابايت) على بقية أجهزة iPhone. على Wi-Fi يبدأ التنزيل تلقائياً ويستأنف بعد الانقطاع. تذكر صفحتا المتجرين نماذج من 0.3 إلى 4 غيغابايت، ويذكر الدليل حتى نحو 6 غيغابايت.',
+            whyItMatters: 'بحسب الدليل، يختار التطبيق النموذج وفق ذاكرة الهاتف: Gemma 4 E2B (2.58 غيغابايت) على هواتف أندرويد التي تُبلغ بأكثر من 8.5 غيغابايت من الذاكرة وعلى أجهزة iPhone بسعة 6 غيغابايت أو أكثر؛ وQwen 2.5 1.5B (1.6 غيغابايت) على هواتف أندرويد بين 4.5 و8.5 غيغابايت؛ وQwen3 0.6B (397 ميغابايت) على الهواتف الأصغر؛ وQwen3.5 0.8B (765 ميغابايت) على بقية أجهزة iPhone. على Wi-Fi يبدأ التنزيل تلقائياً ويستأنف بعد الانقطاع. تذكر صفحة Google Play نماذج من 0.3 إلى 4 غيغابايت، ويذكر الدليل حتى نحو 6 غيغابايت.',
           },
           {
             title: 'دردش أو تحدّث',
-            whyItMatters: 'اكتب أو أملِ أو فعّل وضع الصوت المستمر. بحسب الدليل، يستخدم الإملاء على أندرويد خدمة التعرف على الكلام في أندرويد التي قد تعمل عبر الإنترنت، ويحتاج Voice Mode إلى هاتف بيع بذاكرة 6 غيغابايت على الأقل؛ أما على iPhone فيجري التعرف على الإملاء على الهاتف.',
+            whyItMatters: 'اكتب أو أملِ أو فعّل وضع الصوت المستمر. بحسب الدليل، يستخدم الإملاء على أندرويد خدمة التعرف على الكلام في أندرويد التي قد تعمل عبر الإنترنت، ويحتاج Voice Mode إلى هاتف بيع بذاكرة 6 غيغابايت على الأقل؛ أما على iPhone فيجري التعرف على الإملاء على الهاتف. يصف نصّا المتجرين الإدخال الصوتي بأنه تفريغ على الجهاز؛ أما الدليل فأكثر تحفظاً.',
           },
           {
             title: 'أضف مستندات أو صوراً',
@@ -2211,8 +2211,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'الخصوصية واستخدام الشبكة',
         content: [
-          '**تُخزَّن المحادثات والمستندات والذكريات على الجهاز افتراضياً، ويقول المطوّر إنه لا يملك خوادم تستقبل محتواك.** ويصرّح قسم أمان البيانات في Google Play بعدم مشاركة أي بيانات مع أطراف ثالثة، مع احتمال جمع النشاط داخل التطبيق ومعلومات التطبيق والأداء ومعرّفات الجهاز أو غيرها، وتُشفَّر أثناء النقل. وتدرج بطاقة الخصوصية في App Store سجل البحث ومعرّف الجهاز والتفاعل مع المنتج للتحليلات، ومعرّف الجهاز وبيانات الأعطال والأداء لعمل التطبيق، وكلها غير مرتبطة بك.',
-          'تسرد [سياسة الخصوصية](https://alessandrofacchini.github.io/memoryai-privacy/) ما يستخدم الشبكة: إحصاءات استخدام إلى TelemetryDeck (مرتبطة بمعرّف عشوائي للتطبيق يُرسل مجزّأً)، وتقارير الأعطال إلى Sentry، وتنزيل النماذج من Hugging Face أو من Google Play للنموذج الأول على أندرويد، وبيانات استخدام تقنية ترسلها Google ML Kit إلى Google، والتحقق من التحديثات. وفقط إذا فعّلتها: بحث الويب، والنسخ الاحتياطي إلى Google Drive أو iCloud، ونموذج على حاسوبك (تُرسل المحادثة وملفاتها إليه)، والإشعارات. تستخدم الإشعارات Firebase Cloud Messaging منذ الإصدار 1.0.70، أما الإصدارات الأقدم، ومنها إصدار iPhone ‏1.0.66، فتستخدم OneSignal التي تتلقى أيضاً ذلك المعرّف العشوائي واسم آخر نموذج جرى تحميله. ولم يعمل Google Analytics for Firebase إلا على إصدارات أندرويد السابقة لـ1.0.55 وبموافقتك. وتذكر السياسة أيضاً أن التطبيق لا يشفّر البيانات المحلية افتراضياً، ويعتمد على حماية الجهاز نفسه مثل تشفير الجهاز وقفل الشاشة.',
+          '**تُخزَّن المحادثات والمستندات والذكريات على الجهاز افتراضياً، ويقول المطوّر إنه لا يملك خوادم تستقبل محتواك.** ويصرّح قسم أمان البيانات في Google Play بعدم مشاركة أي بيانات مع أطراف ثالثة، مع احتمال جمع النشاط داخل التطبيق ومعلومات التطبيق والأداء ومعرّفات الجهاز أو غيرها، وتُشفَّر أثناء النقل. وتدرج بطاقة الخصوصية في App Store سجل البحث ومعرّف الجهاز والتفاعل مع المنتج للتحليلات، ومعرّف الجهاز وبيانات الأعطال والأداء وبيانات تشخيصية أخرى لعمل التطبيق، وكلها غير مرتبطة بك.',
+          'تسرد [سياسة الخصوصية](https://alessandrofacchini.github.io/memoryai-privacy/) ما يستخدم الشبكة: إحصاءات استخدام إلى TelemetryDeck (مرتبطة بمعرّف عشوائي للتطبيق يُرسل مجزّأً)، وتقارير الأعطال إلى Sentry، وتنزيل النماذج من Hugging Face أو من Google Play للنموذج الأول على أندرويد، وبيانات استخدام تقنية ترسلها Google ML Kit إلى Google، والتحقق من التحديثات. وفقط إذا فعّلتها: بحث الويب، والنسخ الاحتياطي إلى Google Drive أو iCloud، ونموذج على حاسوبك (تُرسل المحادثة وملفاتها إليه)، والإشعارات. وتذكر أيضاً الإبلاغ عن رد ترسله بنفسك (عبر Sentry)، وملفات إعدادات صغيرة تُقرأ من موقع المطوّر، وجلب صفحة تلصق عنوانها أثناء بحث الويب. تستخدم الإشعارات Firebase Cloud Messaging منذ الإصدار 1.0.70، أما الإصدارات الأقدم، ومنها إصدار iPhone ‏1.0.66، فتستخدم OneSignal التي تتلقى أيضاً ذلك المعرّف العشوائي واسم آخر نموذج جرى تحميله. ولم يعمل Google Analytics for Firebase إلا على إصدارات أندرويد السابقة لـ1.0.55 وبموافقتك. وتذكر السياسة أيضاً أن التطبيق لا يشفّر البيانات المحلية افتراضياً، ويعتمد على حماية الجهاز نفسه مثل تشفير الجهاز وقفل الشاشة.',
           'يقول وصف المتجرين إنه «لا توجد مشتريات داخل التطبيق»، وأكد المطوّر لـPromptQuorum أنه لا توجد. ويذكر نص App Store أيضاً «لا تتبع»؛ وهذا لا يعني أن شيئاً لا يغادر الهاتف، كما تبيّن القائمة أعلاه.',
         ],
         callouts: [
@@ -2294,7 +2294,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'من يصنع MemoryAI؟',
-            a: 'تسمّي سياسة الخصوصية Facchinits، وهو الاسم التجاري للمطوّر، بوصفها المتحكم في البيانات؛ ولا توجد شركة وراء التطبيق غير ذلك.',
+            a: 'تسمّي سياسة الخصوصية Facchinits، وهو الاسم التجاري للمطوّر، بوصفها المتحكم في البيانات؛ ولا تذكر المصادر أي شركة أخرى.',
           },
           {
             q: 'هل يعمل على Mac؟',
@@ -2353,7 +2353,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     metaDescription:
       'MemoryAI 评测:面向 iPhone 和 Android 的免费闭源离线 AI 聊天应用,支持可编辑记忆、文档问答和可选网页搜索。介绍隐私与局限。',
     twitterDescription:
-      'MemoryAI 评测:免费、闭源的 iPhone 和 Android 离线 AI 聊天应用——文档问答、可编辑的设备端记忆、免动手语音和家长控制。应用商店页面与隐私政策怎么说。',
+      '详解 Facchinits 的 MemoryAI:来源确认的功能、网络使用、家长控制与局限。',
     audience:
       '希望使用免费聊天应用在设备上运行语言模型的 iPhone 和 Android 用户,并且需要了解哪些内容保持离线、应用会向外发送什么,以及哪些内容来源并未确认。',
     readTime: '阅读约8分钟',
@@ -2377,7 +2377,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       zh: {
         question: 'MemoryAI 真的能离线运行并且免费吗?',
         answer:
-          '根据商店页面和手册,核心功能确实如此:聊天和文档问答就在手机本机运行,没有广告,也没有应用内购买。',
+          '根据商店页面和手册,核心功能确实如此:聊天和文档问答就在手机本机运行,没有广告,也没有应用内购买。Android 上的听写可能联网。',
         bullets: [
           '可在 [Google Play](https://play.google.com/store/apps/details?id=com.ts.memoryai) 和 [App Store](https://apps.apple.com/us/app/memoryai-offline-private-ai/id6758719586) 免费获取。',
           '可与 Gemma、Qwen、Llama、Phi 和 DeepSeek 等 GGUF 和 LiteRT 模型聊天。',
@@ -2433,7 +2433,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'what-is-memoryai',
         title: 'MemoryAI 是什么?',
         content: [
-          '**MemoryAI 是一款在手机上运行开放权重语言模型的移动聊天应用,而不是调用云端 AI 服务。** 应用内不附带模型:它会按手机内存选择首个模型,你也可以切换,或从 Hugging Face 导入兼容的 GGUF 文件。首次运行需要联网。提供两个推理引擎:用于 GGUF 模型的 llama.cpp,以及用于 LiteRT 格式模型的 Google LiteRT(MediaPipe)。开发者称 LiteRT 不限于 Gemma,还可运行 Qwen 2.5 1.5B、DeepSeek R1 Distill 1.5B 和 Phi-4 Mini。',
+          '**MemoryAI 是一款在手机上运行开放权重语言模型的移动聊天应用,而不是调用云端 AI 服务。** 应用安装包本身不含模型(隐私政策称,在部分 Android 手机上,Google Play 会在安装时一并送达首个模型):它会按手机内存选择首个模型,你也可以切换,或从 Hugging Face 导入兼容的 GGUF 文件。首次运行需要联网。提供两个推理引擎:用于 GGUF 模型的 llama.cpp,以及用于 LiteRT 格式模型的 Google LiteRT(MediaPipe)。开发者称 LiteRT 不限于 Gemma,还可运行 Qwen 2.5 1.5B、DeepSeek R1 Distill 1.5B 和 Phi-4 Mini。',
           'App Store 页面在美国、日本和韩国区名为“MemoryAI: Offline Private AI”,在德国名为“MemoryAI: Private Offline-KI”,在巴西和西班牙名为“MemoryAI: Chat IA Offline”;Google Play 包名为 com.ts.memoryai。“Agent Memory”是这款应用的功能,不是单独的产品。它也不是其他使用该名称的产品,例如 App Store 上 ABMR Holdings 的会议记录应用“MemoryAI”、Sizze Inc. 的“Memory AI - Assistant & Chat”,或 GitHub 上面向编程助手的 MemoryAI 服务器。',
         ],
       },
@@ -2480,15 +2480,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           {
             title: '安装应用',
-            whyItMatters: '从 App Store 或 Google Play 下载 MemoryAI;页面称无需账号,且手机应有 4 GB 或更多内存。',
+            whyItMatters: '从 App Store 或 Google Play 下载 MemoryAI;无需账号;Google Play 页面称手机应有 4 GB 或更多内存。',
           },
           {
             title: '在 Wi-Fi 下下载模型',
-            whyItMatters: '手册称应用按手机内存选择模型:报告内存超过 8.5 GB 的 Android 手机以及 6 GB 及以上的 iPhone 使用 Gemma 4 E2B(2.58 GB);4.5 到 8.5 GB 的 Android 手机使用 Qwen 2.5 1.5B(1.6 GB);更小的 Android 手机使用 Qwen3 0.6B(397 MB);其他 iPhone 使用 Qwen3.5 0.8B(765 MB)。连接 Wi-Fi 时下载自动开始,中断后可续传。商店页面称模型为 0.3 到 4 GB,手册称最大约 6 GB。',
+            whyItMatters: '手册称应用按手机内存选择模型:报告内存超过 8.5 GB 的 Android 手机以及 6 GB 及以上的 iPhone 使用 Gemma 4 E2B(2.58 GB);4.5 到 8.5 GB 的 Android 手机使用 Qwen 2.5 1.5B(1.6 GB);更小的 Android 手机使用 Qwen3 0.6B(397 MB);其他 iPhone 使用 Qwen3.5 0.8B(765 MB)。连接 Wi-Fi 时下载自动开始,中断后可续传。Google Play 页面称模型为 0.3 到 4 GB,手册称最大约 6 GB。',
           },
           {
             title: '聊天或对话',
-            whyItMatters: '打字、听写或开启连续语音模式。手册称,Android 上的听写使用 Android 语音识别,可能联网;Voice Mode 需要出厂内存至少 6 GB 的手机;iPhone 上的听写在手机上识别。',
+            whyItMatters: '打字、听写或开启连续语音模式。手册称,Android 上的听写使用 Android 语音识别,可能联网;Voice Mode 需要出厂内存至少 6 GB 的手机;iPhone 上的听写在手机上识别。两家商店的文字都称语音输入为设备端转写;手册的说法更为谨慎。',
           },
           {
             title: '添加文档或图片',
@@ -2539,8 +2539,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: '隐私与网络使用',
         content: [
-          '**聊天、文档和记忆默认存储在设备上,开发者称没有接收你内容的服务器。** Google Play 的数据安全部分声明不与第三方共享数据,可能收集应用内活动、应用信息和性能数据以及设备或其他 ID,传输时加密。App Store 隐私标签列出用于分析的搜索历史、设备 ID 和产品交互,以及用于功能的设备 ID、崩溃和性能数据,均标注为未与你关联。',
-          '[隐私政策](https://alessandrofacchini.github.io/memoryai-privacy/)列出了会使用网络的项目:发送到 TelemetryDeck 的使用统计(关联应用生成的随机标识符,以哈希形式发送)、发送到 Sentry 的崩溃报告、从 Hugging Face 下载模型(Android 上的首个模型也可能通过 Google Play)、Google ML Kit 发送给 Google 的技术使用数据,以及更新检查。仅在你开启时才有:网页搜索、备份到 Google Drive 或 iCloud、使用你自己电脑上的模型(聊天和文件会发送到该电脑)和通知。1.0.70 起通知使用 Firebase Cloud Messaging;更早的版本(包括 iPhone 版 1.0.66)使用 OneSignal,它还会收到该随机标识符和最近加载的模型名称。Google Analytics for Firebase 仅在 1.0.55 之前的 Android 版本上经同意后运行。政策还说明,应用默认不加密本地数据,而是依靠设备自身的保护,例如设备加密和锁屏。',
+          '**聊天、文档和记忆默认存储在设备上,开发者称没有接收你内容的服务器。** Google Play 的数据安全部分声明不与第三方共享数据,可能收集应用内活动、应用信息和性能数据以及设备或其他 ID,传输时加密。App Store 隐私标签列出用于分析的搜索历史、设备 ID 和产品交互,以及用于功能的设备 ID、崩溃、性能及其他诊断数据,均标注为未与你关联。',
+          '[隐私政策](https://alessandrofacchini.github.io/memoryai-privacy/)列出了会使用网络的项目:发送到 TelemetryDeck 的使用统计(关联应用生成的随机标识符,以哈希形式发送)、发送到 Sentry 的崩溃报告、从 Hugging Face 下载模型(Android 上的首个模型也可能通过 Google Play)、Google ML Kit 发送给 Google 的技术使用数据,以及更新检查。仅在你开启时才有:网页搜索、备份到 Google Drive 或 iCloud、使用你自己电脑上的模型(聊天和文件会发送到该电脑)和通知。政策还提到:你主动发送的回复举报(经由 Sentry)、从开发者网站读取的小型设置文件,以及网页搜索时抓取你粘贴网址对应的页面。1.0.70 起通知使用 Firebase Cloud Messaging;更早的版本(包括 iPhone 版 1.0.66)使用 OneSignal,它还会收到该随机标识符和最近加载的模型名称。Google Analytics for Firebase 仅在 1.0.55 之前的 Android 版本上经同意后运行。政策还说明,应用默认不加密本地数据,而是依靠设备自身的保护,例如设备加密和锁屏。',
           '商店描述写明“无应用内购买”,开发者也向 PromptQuorum 确认没有。App Store 文字还称“无追踪”,但正如上面的列表所示,这并不表示没有任何数据离开手机。',
         ],
         callouts: [
@@ -2622,7 +2622,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'MemoryAI 是谁开发的?',
-            a: '隐私政策将开发者的商号 Facchinits 列为数据控制者;除此之外,应用背后没有公司。',
+            a: '隐私政策将开发者的商号 Facchinits 列为数据控制者;资料中未提及其他公司。',
           },
           {
             q: '它能在 Mac 上使用吗?',
@@ -2681,7 +2681,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     metaDescription:
       'MemoryAI 리뷰: iPhone·Android용 무료 비공개 소스 오프라인 AI 채팅 앱. 편집 가능한 메모리, 문서 질의응답, 선택형 웹 검색과 개인정보를 정리했습니다.',
     twitterDescription:
-      'MemoryAI 리뷰: 문서 Q&A, 편집 가능한 온디바이스 메모리, 핸즈프리 음성, 자녀 보호 기능을 갖춘 iPhone·Android용 무료 비공개 소스 오프라인 AI 채팅 앱. 스토어 게재 정보와 개인정보 처리방침의 내용을 다룹니다.',
+      'Facchinits의 MemoryAI 살펴보기: 출처로 확인되는 기능, 네트워크 사용, 자녀 보호, 한계.',
     audience:
       '기기에서 언어 모델을 실행하는 무료 채팅 앱을 찾는 iPhone·Android 이용자로, 무엇이 오프라인에 머무는지, 무엇을 외부로 보내는지, 출처가 무엇을 확인해 주지 않는지 알아야 하는 분들.',
     readTime: '8분 읽기',
@@ -2705,7 +2705,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ko: {
         question: 'MemoryAI는 정말 오프라인으로 실행되며 무료입니까?',
         answer:
-          '게재 정보와 설명서에 따르면 핵심 기능은 그렇습니다. 채팅과 문서 질문이 휴대폰 자체에서 실행되며, 광고와 인앱 구매가 없습니다.',
+          '게재 정보와 설명서에 따르면 핵심 기능은 그렇습니다. 채팅과 문서 질문이 휴대폰 자체에서 실행되며, 광고와 인앱 구매가 없습니다. Android 받아쓰기는 온라인으로 처리될 수 있습니다.',
         bullets: [
           '[Google Play](https://play.google.com/store/apps/details?id=com.ts.memoryai)와 [App Store](https://apps.apple.com/us/app/memoryai-offline-private-ai/id6758719586)에서 무료.',
           'Gemma, Qwen, Llama, Phi, DeepSeek 같은 GGUF·LiteRT 모델로 채팅할 수 있습니다.',
@@ -2761,7 +2761,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'what-is-memoryai',
         title: 'MemoryAI란 무엇인가?',
         content: [
-          '**MemoryAI는 클라우드 AI 서비스를 호출하지 않고 오픈 웨이트 언어 모델을 휴대폰에서 실행하는 모바일 채팅 앱입니다.** 앱에는 모델이 들어 있지 않습니다. 휴대폰 메모리에 맞춰 첫 모델을 골라 주며, 다른 모델로 바꾸거나 Hugging Face의 호환 GGUF 파일을 가져올 수 있습니다. 첫 실행에는 네트워크 연결이 필요합니다. 추론 엔진은 GGUF 모델용 llama.cpp와 LiteRT 형식 모델용 Google LiteRT(MediaPipe) 두 가지입니다. 개발자에 따르면 LiteRT는 Gemma에 한정되지 않고 Qwen 2.5 1.5B, DeepSeek R1 Distill 1.5B, Phi-4 Mini도 실행합니다.',
+          '**MemoryAI는 클라우드 AI 서비스를 호출하지 않고 오픈 웨이트 언어 모델을 휴대폰에서 실행하는 모바일 채팅 앱입니다.** 앱 파일 자체에는 모델이 없습니다(개인정보 처리방침에 따르면 일부 Android 휴대폰에서는 Google Play가 설치와 함께 첫 모델을 전달합니다). 휴대폰 메모리에 맞춰 첫 모델을 골라 주며, 다른 모델로 바꾸거나 Hugging Face의 호환 GGUF 파일을 가져올 수 있습니다. 첫 실행에는 네트워크 연결이 필요합니다. 추론 엔진은 GGUF 모델용 llama.cpp와 LiteRT 형식 모델용 Google LiteRT(MediaPipe) 두 가지입니다. 개발자에 따르면 LiteRT는 Gemma에 한정되지 않고 Qwen 2.5 1.5B, DeepSeek R1 Distill 1.5B, Phi-4 Mini도 실행합니다.',
           'App Store 게재명은 미국·일본·한국에서 "MemoryAI: Offline Private AI", 독일에서 "MemoryAI: Private Offline-KI", 브라질과 스페인에서 "MemoryAI: Chat IA Offline"이며, Google Play 패키지는 com.ts.memoryai입니다. "Agent Memory"는 이 앱의 기능이며 별도 제품이 아닙니다. 같은 이름을 쓰는 다른 제품, 예를 들어 App Store에 있는 ABMR Holdings의 회의 녹음 앱 "MemoryAI", Sizze Inc.의 "Memory AI - Assistant & Chat", GitHub의 코딩 도우미용 MemoryAI 서버와도 다릅니다.',
         ],
       },
@@ -2808,15 +2808,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           {
             title: '앱 설치',
-            whyItMatters: 'App Store 또는 Google Play에서 MemoryAI를 내려받습니다. 게재 정보에는 계정이 필요 없으며 휴대폰 RAM이 4 GB 이상이어야 한다고 되어 있습니다.',
+            whyItMatters: 'App Store 또는 Google Play에서 MemoryAI를 내려받습니다. 계정이 필요 없으며, Google Play 게재 정보에는 휴대폰 RAM이 4 GB 이상이어야 한다고 되어 있습니다.',
           },
           {
             title: 'Wi-Fi에서 모델 내려받기',
-            whyItMatters: '설명서에 따르면 앱은 휴대폰 메모리에 따라 모델을 고릅니다. RAM이 8.5 GB를 넘는 Android 폰과 6 GB 이상 iPhone은 Gemma 4 E2B(2.58 GB), 4.5~8.5 GB Android는 Qwen 2.5 1.5B(1.6 GB), 더 작은 Android는 Qwen3 0.6B(397 MB), 그 밖의 iPhone은 Qwen3.5 0.8B(765 MB)입니다. Wi-Fi에서는 다운로드가 자동으로 시작되고 끊겨도 이어받습니다. 스토어 게재 정보는 모델 크기를 0.3~4 GB, 설명서는 약 6 GB까지로 안내합니다.',
+            whyItMatters: '설명서에 따르면 앱은 휴대폰 메모리에 따라 모델을 고릅니다. RAM이 8.5 GB를 넘는 Android 폰과 6 GB 이상 iPhone은 Gemma 4 E2B(2.58 GB), 4.5~8.5 GB Android는 Qwen 2.5 1.5B(1.6 GB), 더 작은 Android는 Qwen3 0.6B(397 MB), 그 밖의 iPhone은 Qwen3.5 0.8B(765 MB)입니다. Wi-Fi에서는 다운로드가 자동으로 시작되고 끊겨도 이어받습니다. Google Play는 모델 크기를 0.3~4 GB, 설명서는 약 6 GB까지로 안내합니다.',
           },
           {
             title: '채팅 또는 대화',
-            whyItMatters: '입력하거나 받아쓰거나 연속 음성 모드를 켭니다. 설명서에 따르면 Android 받아쓰기는 Android 음성 인식을 사용해 온라인으로 처리될 수 있으며, Voice Mode는 RAM 6 GB 이상으로 판매된 휴대폰이 필요합니다. iPhone에서는 휴대폰에서 인식합니다.',
+            whyItMatters: '입력하거나 받아쓰거나 연속 음성 모드를 켭니다. 설명서에 따르면 Android 받아쓰기는 Android 음성 인식을 사용해 온라인으로 처리될 수 있으며, Voice Mode는 RAM 6 GB 이상으로 판매된 휴대폰이 필요합니다. iPhone에서는 휴대폰에서 인식합니다. 두 스토어 문구는 음성 입력을 기기 내 전사라고 설명하지만, 설명서의 안내가 더 신중합니다.',
           },
           {
             title: '문서나 이미지 추가',
@@ -2867,8 +2867,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: '개인정보와 네트워크 사용',
         content: [
-          '**채팅, 문서, 메모리는 기본적으로 기기에 저장되며, 개발자는 콘텐츠를 받는 서버가 없다고 밝힙니다.** Google Play 데이터 보안 항목에는 제3자와 공유하는 데이터가 없고, 앱 활동, 앱 정보 및 성능, 기기 또는 기타 ID가 수집될 수 있으며 전송 중 암호화된다고 되어 있습니다. App Store 개인정보 라벨은 분석용으로 검색 기록, 기기 ID, 제품 상호작용을, 기능용으로 기기 ID, 오류 및 성능 데이터를 열거하며 모두 사용자와 연결되지 않는다고 표시합니다.',
-          '[개인정보 처리방침](https://alessandrofacchini.github.io/memoryai-privacy/)은 네트워크를 쓰는 항목을 열거합니다. TelemetryDeck으로 가는 사용 통계(앱의 무작위 식별자를 해시로 전송), Sentry로 가는 오류 보고서, Hugging Face의 모델 다운로드(Android의 첫 모델은 Google Play 경유 가능), Google ML Kit가 Google에 보내는 기술 사용 데이터, 업데이트 확인입니다. 켠 경우에만 웹 검색, Google Drive 또는 iCloud 백업, 내 컴퓨터의 모델(채팅과 파일이 그 컴퓨터로 전송), 알림이 사용됩니다. 알림은 1.0.70부터 Firebase Cloud Messaging을 쓰며, iPhone 1.0.66을 포함한 이전 버전은 OneSignal을 사용해 그 무작위 식별자와 마지막으로 불러온 모델 이름도 전달됩니다. Google Analytics for Firebase는 1.0.55 이전 Android 버전에서 동의한 경우에만 작동했습니다. 방침은 앱이 기본적으로 로컬 데이터를 암호화하지 않으며 기기 암호화와 화면 잠금 같은 기기 자체의 보호에 의존한다고도 밝힙니다.',
+          '**채팅, 문서, 메모리는 기본적으로 기기에 저장되며, 개발자는 콘텐츠를 받는 서버가 없다고 밝힙니다.** Google Play 데이터 보안 항목에는 제3자와 공유하는 데이터가 없고, 앱 활동, 앱 정보 및 성능, 기기 또는 기타 ID가 수집될 수 있으며 전송 중 암호화된다고 되어 있습니다. App Store 개인정보 라벨은 분석용으로 검색 기록, 기기 ID, 제품 상호작용을, 기능용으로 기기 ID, 오류, 성능 및 기타 진단 데이터를 열거하며 모두 사용자와 연결되지 않는다고 표시합니다.',
+          '[개인정보 처리방침](https://alessandrofacchini.github.io/memoryai-privacy/)은 네트워크를 쓰는 항목을 열거합니다. TelemetryDeck으로 가는 사용 통계(앱의 무작위 식별자를 해시로 전송), Sentry로 가는 오류 보고서, Hugging Face의 모델 다운로드(Android의 첫 모델은 Google Play 경유 가능), Google ML Kit가 Google에 보내는 기술 사용 데이터, 업데이트 확인입니다. 켠 경우에만 웹 검색, Google Drive 또는 iCloud 백업, 내 컴퓨터의 모델(채팅과 파일이 그 컴퓨터로 전송), 알림이 사용됩니다. 이 밖에 이용자가 직접 보내는 답변 신고(Sentry 경유), 개발자 사이트에서 읽는 작은 설정 파일, 웹 검색 시 붙여 넣은 주소의 페이지 가져오기도 언급합니다. 알림은 1.0.70부터 Firebase Cloud Messaging을 쓰며, iPhone 1.0.66을 포함한 이전 버전은 OneSignal을 사용해 그 무작위 식별자와 마지막으로 불러온 모델 이름도 전달됩니다. Google Analytics for Firebase는 1.0.55 이전 Android 버전에서 동의한 경우에만 작동했습니다. 방침은 앱이 기본적으로 로컬 데이터를 암호화하지 않으며 기기 암호화와 화면 잠금 같은 기기 자체의 보호에 의존한다고도 밝힙니다.',
           '스토어 설명에는 "인앱 구매 없음"이라고 되어 있고 개발자도 PromptQuorum에 없다고 확인했습니다. App Store 문구에는 "추적 없음"도 있지만, 위 목록에서 보듯 휴대폰에서 아무것도 나가지 않는다는 뜻은 아닙니다.',
         ],
         callouts: [
@@ -2950,7 +2950,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'MemoryAI는 누가 만들었나요?',
-            a: '개인정보 처리방침은 개발자의 상호인 Facchinits를 개인정보 처리자로 명시합니다. 그 밖에 앱 뒤에 있는 회사는 없습니다.',
+            a: '개인정보 처리방침은 개발자의 상호인 Facchinits를 개인정보 처리자로 명시합니다. 자료에는 다른 회사가 언급되지 않습니다.',
           },
           {
             q: 'Mac에서도 작동하나요?',
