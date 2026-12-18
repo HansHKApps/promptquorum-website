@@ -1334,6 +1334,7 @@ const HUB_THEMES: Array<{
       'fluidvoice-review',
       'openwhispr-review',
       'voicebox-review',
+      'fish-speech-review',
       'yovoice-review',
       'voicestudio-review',
       'xtts-v2-review',
