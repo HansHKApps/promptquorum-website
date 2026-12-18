@@ -108962,5 +108962,66 @@
       "period": "21 Nov to 18 Dec 2026 (en)"
     },
     "deployedAt": null
+  },
+  {
+    "id": "e449e602-e2c6-4d6b-955a-5efe410c7229",
+    "slug": "/power-local-llm/llm-vision-review",
+    "date": "2026-12-18T12:05:42.502Z",
+    "fields": [
+      {
+        "field": "en.seoTitle",
+        "old": "LLM Vision Review: Home Assistant Camera Analysis",
+        "new": "LLM Vision Home Assistant Review: Camera Analysis"
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "LLM-Vision-Rezension: Kameraanalyse für Home Assistant",
+        "new": "LLM Vision Home Assistant: Rezension zur Kameraanalyse"
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "Reseña de LLM Vision: cámaras con IA en Home Assistant",
+        "new": "Reseña de LLM Vision para Home Assistant: cámaras"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Test de LLM Vision : analyse caméra pour Home Assistant",
+        "new": "LLM Vision pour Home Assistant : analyse des caméras"
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "LLM Visionレビュー：Home Assistant連携",
+        "new": "LLM Vision Home Assistant解析レビュー"
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "Análise do LLM Vision: câmeras no Home Assistant",
+        "new": "LLM Vision no Home Assistant: análise das câmeras"
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "مراجعة LLM Vision: تحليل الكاميرات في Home Assistant",
+        "new": "LLM Vision مع Home Assistant: مراجعة الكاميرات"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "LLM Vision评测：Home Assistant摄像头分析",
+        "new": "LLM Vision评测：Home Assistant摄像头"
+      }
+    ],
+    "reason": "Full refresh: data-flow exceptions, memory privacy, local models",
+    "queries": [
+      "llm vision",
+      "llm vision home assistant",
+      "llm camera app"
+    ],
+    "baseline": {
+      "position": 9.4,
+      "impressions": 701,
+      "clicks": 6,
+      "ctr": 0.008559201141226819,
+      "period": "21 Nov to 18 Dec 2026 (en)"
+    },
+    "deployedAt": null
   }
 ]
