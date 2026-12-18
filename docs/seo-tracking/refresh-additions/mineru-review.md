@@ -263,241 +263,196 @@ Competitor titles that imply hands-on testing (実測, 검증, review by testing
 | ar | مراجعة MinerU: تحويل PDF إلى Markdown محليًا / MinerU: من PDF إلى Markdown، الترخيص والتثبيت / مراجعة MinerU: محلل PDF محلي لنماذج LLM |
 | ko | MinerU 리뷰: PDF를 Markdown으로 변환, 무료 조건 / MinerU 리뷰: PDF 마크다운 변환과 설치 방법 / MinerU: 로컬 PDF 파서, 라이선스와 설치 |
 
-## Removed or replaced strings, one line per string per locale (vs 6d4e1de8b)
+## Removed or replaced lines, one entry per line counted by check:refresh-integrity (vs 6d4e1de8b, 183 lines)
 
-- [en] "2026-11-17" -- stale check/release/modified date
-- [en] "MinerU Review: Document Parser, Apache 2.0 Plus Terms" -- SEO title: old one named only the licence, not what the tool does; new one from query/SERP wording (table above)
-- [en] "MinerU is a document parsing library with public source code, maintained by OpenDataLab and licensed under the" -- stale check/release/modified date
-- [en] "MinerU review: document parser under a custom Apache 2.0-based licence with OCR, cross-page tables and GPU sup" -- meta description rewritten: EN adds searched licence/install terms and the desktop client, AR was under the 110 minimum
-- [en] "MinerU review: document parser for RAG under a custom Apache 2.0-based licence. Local by default, cross-page t" -- "facts from the official README" no longer true: sources now include docs and mineru.net
-- [en] "**MinerU (${st.en('mineru')} GitHub stars) converts PDF, DOCX, PPTX, XLSX, HTML, EPUB and images into Markdown" -- backticks not allowed in page text; "no desktop installer" no longer true (mineru.net/client); lead answer replaced: over the 25-50 word rule (first-screen test)
-- [en] "Cross-page table merging and block-level locators for citation, per the README." -- README text no longer words it this way; credit moved to project documentation or changelog, or fact updated
-- [en] "GPU auto-detected (NVIDIA, AMD, Intel, Apple Silicon); README states ~2–3× CPU speed on representative workloa" -- speed figure moved from README to changelog, credit corrected
-- [en] "`pip install mineru` — Python 3.11–3.14 required." -- backticks not allowed in page text
-- [en] "GPU auto-detected on NVIDIA, AMD, Intel and Apple Silicon; ~2–3× CPU speed on representative inference workloa" -- speed figure moved from README to changelog, credit corrected
-- [en] "PromptQuorum has not tested MinerU hands-on. All facts are from github.com/opendatalab/MinerU and opendatalab." -- stale check/release/modified date
-- [en] "**Input formats:** PDF, DOCX, PPTX, XLSX, HTML, EPUB, images and additional formats (per README, 2026-11-15)." -- stale check/release/modified date
-- [en] "**Output formats:** Markdown (default), HTML, LaTeX, DOCX and EPUB (among the export targets listed in the REA" -- README text no longer words it this way; credit moved to project documentation or changelog, or fact updated
-- [en] "**Cross-page table merging:** tables that span multiple PDF pages are detected and stitched together — documen" -- README text no longer words it this way; credit moved to project documentation or changelog, or fact updated
-- [en] "**GPU acceleration:** auto-detected on NVIDIA, AMD, Intel and Apple Silicon; README states approximately 2–3× " -- speed figure moved from README to changelog, credit corrected
-- [en] "MinerU requires Python 3.11–3.14. MinerU is a Python library and CLI. The project also links a hosted web vers" -- "no desktop installer" no longer true (mineru.net/client)
-- [en] "**Install:** `pip install mineru`" -- backticks not allowed in page text
-- [en] "**Virtual environment:** recommended — `python -m venv .venv && source .venv/bin/activate`" -- backticks not allowed in page text
-- [en] "**CLI:** `mineru parse document.pdf` (command shown in the current README)" -- backticks not allowed in page text; old CLI command: mineru parse now reads 10 pages and needs a server
-- [en] "Setting up local parsing may require model downloads (the README lists roughly 0.8–3 GB depending on tier), so" -- backticks not allowed in page text
-- [en] "What does MinerU offer that is distinctive in its README?" -- README text no longer words it this way; credit moved to project documentation or changelog, or fact updated
-- [en] "MinerU\'s README documents LaTeX output and cross-page table merging; check the Docling and Marker documentati" -- README text no longer words it this way; credit moved to project documentation or changelog, or fact updated
-- [en] "No. MinerU runs on CPU. GPU acceleration is auto-detected on NVIDIA, AMD, Intel and Apple Silicon. The README " -- speed figure moved from README to changelog, credit corrected
-- [en] "Run `pip install mineru` in a Python 3.11–3.14 environment. A virtual environment is recommended. The README d" -- backticks not allowed in page text; "no desktop installer" no longer true (mineru.net/client)
-- [en] "Markdown (default), HTML, LaTeX, DOCX and EPUB (among the export targets listed in the README; the README says" -- README text no longer words it this way; credit moved to project documentation or changelog, or fact updated
-- [en] "The README describes no MCP server as of v4.2.2. For MCP integration, consider Docling\'s separate docling-mcp" -- stale version 4.2.2 (verified wrong: latest is 4.4.6)
-- [en] "v4.2.2, released 2026-11-13 (GitHub Releases). PromptQuorum verified this on 2026-11-15." -- stale version 4.2.2 (verified wrong: latest is 4.4.6); stale check/release/modified date
-- [en] "What does MinerU offer that is distinctive in its README?" -- README text no longer words it this way; credit moved to project documentation or changelog, or fact updated
-- [en] "MinerU\'s README documents LaTeX output and cross-page table merging; check the Docling and Marker documentati" -- README text no longer words it this way; credit moved to project documentation or changelog, or fact updated
-- [en] "No. CPU works; the README states about 2–3× CPU speed on representative inference workloads, depending on hard" -- speed figure moved from README to changelog, credit corrected
-- [en] "The README describes no MCP server as of v4.2.2; for MCP, consider Docling\'s separate docling-mcp package." -- stale version 4.2.2 (verified wrong: latest is 4.4.6)
-- [en] "[github.com/opendatalab/MinerU](https://github.com/opendatalab/MinerU) — README and release history, read 2026" -- stale check/release/modified date
-- [en] "[opendatalab.com](https://opendatalab.com) — project website, read 2026-11-15." -- stale check/release/modified date
-- [en] "GitHub Releases: v4.2.2 published 2026-11-13; repository last pushed 2026-11-13." -- stale version 4.2.2 (verified wrong: latest is 4.4.6); stale check/release/modified date
-- [en] "2026-11-17" -- stale check/release/modified date
-- [de] "2026-11-17" -- stale check/release/modified date
-- [de] "MinerU Rezension: Parser, Apache 2.0 mit Zusatzbedingungen" -- SEO title: old one named only the licence, not what the tool does; new one from query/SERP wording (table above)
-- [de] "MinerU ist eine Python-Bibliothek von OpenDataLab mit einsehbarem Quellcode unter der MinerU Open Source Licen" -- stale check/release/modified date
-- [de] "**MinerU (${st.de('mineru')} GitHub-Sterne) wandelt PDF, DOCX, PPTX, XLSX, HTML, EPUB und Bilder in Markdown, " -- backticks not allowed in page text; "no desktop installer" no longer true (mineru.net/client); lead answer replaced: over the 25-50 word rule (first-screen test)
-- [de] "GPU auto-erkannt (NVIDIA, AMD, Intel, Apple Silicon); ~2–3× schneller als nur CPU bei repräsentativen Inferenz" -- speed figure moved from README to changelog, credit corrected
-- [de] "`pip install mineru` — Python 3.11–3.14 erforderlich." -- backticks not allowed in page text
-- [de] "GPU auto-erkannt (NVIDIA, AMD, Intel, Apple Silicon); ~2–3× schneller als CPU-only bei repräsentativen Inferen" -- speed figure moved from README to changelog, credit corrected
-- [de] "PromptQuorum hat MinerU nicht selbst getestet. Alle Angaben stammen aus github.com/opendatalab/MinerU und open" -- stale check/release/modified date
-- [de] "**Eingabeformate:** PDF, DOCX, PPTX, XLSX, HTML, EPUB und Bilder." -- input formats extended per documentation
-- [de] "**Ausgabeformate:** Markdown (Standard), HTML, LaTeX, DOCX und EPUB (unter den im README aufgeführten Exportzi" -- README text no longer words it this way; credit moved to project documentation or changelog, or fact updated
-- [de] "**Seitenübergreifende Tabellen:** Tabellen über mehrere Seiten werden zusammengeführt — im README dokumentiert" -- README text no longer words it this way; credit moved to project documentation or changelog, or fact updated
-- [de] "**GPU:** auto-erkannt; ~2–3× schneller als CPU-only bei repräsentativen Inferenz-Workloads, laut README." -- speed figure moved from README to changelog, credit corrected
-- [de] "Erfordert Python 3.11–3.14. MinerU ist eine Python-Bibliothek und CLI. Das Projekt verlinkt zusätzlich eine ge" -- "no desktop installer" no longer true (mineru.net/client)
-- [de] "**Installation:** `pip install mineru`" -- backticks not allowed in page text
-- [de] "**CLI:** `mineru parse dokument.pdf` (Befehl laut aktuellem README)" -- backticks not allowed in page text; old CLI command: mineru parse now reads 10 pages and needs a server
-- [de] "Laut README enthält die Doclib-Komponente Nutzungs- und Diagnosetelemetrie (zunächst aktiviert, ohne Dokumenti" -- backticks not allowed in page text
-- [de] "Laut README gibt MinerU LaTeX aus und führt seitenübergreifende Tabellen zusammen; prüfen Sie die Dokumentatio" -- README text no longer words it this way; credit moved to project documentation or changelog, or fact updated
-- [de] "Nein. MinerU läuft auf der CPU. GPU-Beschleunigung wird auf NVIDIA, AMD, Intel und Apple Silicon auto-erkannt;" -- repeated speed figure removed (repetition budget; kept in Quick Answer and features)
-- [de] "`pip install mineru` in einer Python-3.11–3.14-Umgebung; virtuelle Umgebung empfohlen." -- backticks not allowed in page text
-- [de] "Markdown (Standard), HTML, LaTeX, DOCX und EPUB (unter den im README aufgeführten Exportzielen; laut README bi" -- README text no longer words it this way; credit moved to project documentation or changelog, or fact updated
-- [de] "Das README beschreibt für v4.2.2 keinen MCP-Server. Für MCP-Integration eignet sich Docling (separates Paket d" -- stale version 4.2.2 (verified wrong: latest is 4.4.6)
-- [de] "v4.2.2, veröffentlicht am 13. November 2026 (GitHub Releases). PromptQuorum hat dies am 15. November 2026 gepr" -- stale version 4.2.2 (verified wrong: latest is 4.4.6); stale check/release/modified date
-- [de] "Der lokale Modus verarbeitet Dokumente auf der eigenen Hardware. Python 3.11–3.14 muss in der IT-Infrastruktur" -- repeated speed figure removed (repetition budget; kept in Quick Answer and features)
-- [de] "[github.com/opendatalab/MinerU](https://github.com/opendatalab/MinerU) — README und Release-Verlauf, gelesen 2" -- stale check/release/modified date
-- [de] "[opendatalab.com](https://opendatalab.com) — Projektwebsite, gelesen 2026-11-15." -- stale check/release/modified date
-- [fr] "2026-11-17" -- stale check/release/modified date
-- [fr] "Avis MinerU\u00a0: analyseur, Apache 2.0 avec conditions" -- SEO title: old one named only the licence, not what the tool does; new one from query/SERP wording (table above)
-- [fr] "MinerU est une bibliothèque Python au code source public, maintenue par OpenDataLab sous la MinerU Open Source" -- stale check/release/modified date
-- [fr] "**MinerU (${st.fr('mineru')} étoiles GitHub) convertit PDF, DOCX, PPTX, XLSX, HTML, EPUB et images en Markdown" -- backticks not allowed in page text; lead answer replaced: over the 25-50 word rule (first-screen test)
-- [fr] "GPU auto-détecté (NVIDIA, AMD, Intel, Apple Silicon)\u00a0; ~2–3× plus rapide que CPU seul sur des charges d\u" -- speed figure moved from README to changelog, credit corrected
-- [fr] "`pip install mineru` — Python 3.11–3.14 requis." -- backticks not allowed in page text
-- [fr] "GPU auto-détecté (NVIDIA, AMD, Intel, Apple Silicon)\u00a0; ~2–3× plus rapide sur des charges d\u2019inférence" -- speed figure moved from README to changelog, credit corrected
-- [fr] "PromptQuorum n\u2019a pas testé MinerU en conditions réelles. Toutes les informations proviennent de github.co" -- stale check/release/modified date
-- [fr] "**Formats d\u2019entrée\u00a0:** PDF, DOCX, PPTX, XLSX, HTML, EPUB et images." -- input formats extended per documentation
-- [fr] "**Formats de sortie\u00a0:** Markdown (par défaut), HTML, LaTeX, DOCX et EPUB (parmi les cibles d\u2019export " -- README text no longer words it this way; credit moved to project documentation or changelog, or fact updated
-- [fr] "**GPU\u00a0:** auto-détecté\u00a0; ~2–3× plus rapide que CPU seul sur des charges d\u2019inférence représentat" -- speed figure moved from README to changelog, credit corrected
-- [fr] "Nécessite Python 3.11–3.14. MinerU est une bibliothèque Python et une CLI. Le projet renvoie aussi vers une ve" -- "no desktop installer" no longer true (mineru.net/client)
-- [fr] "**Installation\u00a0:** `pip install mineru`" -- backticks not allowed in page text
-- [fr] "Selon le README, le composant Doclib inclut une télémétrie d\u2019usage et de diagnostic (activée au départ, s" -- backticks not allowed in page text
-- [fr] "Selon son README, MinerU produit du LaTeX et fusionne les tableaux inter-pages\u00a0; consultez la documentati" -- README text no longer words it this way; credit moved to project documentation or changelog, or fact updated
-- [fr] "Non. MinerU fonctionne sur CPU. Le GPU est détecté automatiquement sur NVIDIA, AMD, Intel et Apple Silicon\u00" -- repeated speed figure removed (repetition budget; kept in Quick Answer and features)
-- [fr] "`pip install mineru` dans un environnement Python 3.11–3.14." -- backticks not allowed in page text
-- [fr] "Markdown (par défaut), HTML, LaTeX, DOCX et EPUB (parmi les cibles d\u2019export citées dans le README\u00a0; " -- README text no longer words it this way; credit moved to project documentation or changelog, or fact updated
-- [fr] "Le README ne décrit aucun serveur MCP pour la v4.2.2. Pour le MCP, envisagez Docling (paquet séparé docling-mc" -- stale version 4.2.2 (verified wrong: latest is 4.4.6)
-- [fr] "v4.2.2, publiée le 13 novembre 2026 (GitHub Releases). Vérifié le 15 novembre 2026." -- stale version 4.2.2 (verified wrong: latest is 4.4.6); stale check/release/modified date
-- [fr] "[github.com/opendatalab/MinerU](https://github.com/opendatalab/MinerU) (lu le 15 novembre 2026)." -- stale check/release/modified date
-- [fr] "[opendatalab.com](https://opendatalab.com) (lu le 15 novembre 2026)." -- stale check/release/modified date
-- [ja] "2026-11-17" -- stale check/release/modified date
-- [ja] "MinerUレビュー：Apache 2.0ベースの独自ライセンス" -- SEO title: old one named only the licence, not what the tool does; new one from query/SERP wording (table above)
-- [ja] "MinerUはOpenDataLabが開発するソースコード公開のPython製ライブラリで、MinerU Open Source License（Apache 2.0に追加条件を加えたもの）で提供されており、PDF・DO" -- stale check/release/modified date
-- [ja] "**MinerU（GitHub星${st.ja('mineru')}）はPDF・DOCX・PPTX・XLSX・HTML・EPUB・画像をMarkdown・HTML・LaTeX・DOCX・EPUBに変換します；デフォルトで" -- backticks not allowed in page text; lead install sentence: backticks removed, web UI and desktop client added
-- [ja] "ページをまたぐ表結合とブロック単位の位置情報（引用用、README記載）。" -- README text no longer words it this way; credit moved to project documentation or changelog, or fact updated
-- [ja] "GPU自動検出（NVIDIA/AMD/Intel/Apple Silicon）；READMEによると代表的な推論ワークロードでCPU比約2–3倍速。" -- README text no longer words it this way; credit moved to project documentation or changelog, or fact updated
-- [ja] "`pip install mineru`：Python 3.11–3.14が必要。" -- backticks not allowed in page text
-- [ja] "GPU自動検出；READMEによると代表的な推論ワークロードでCPU比約2–3倍速。" -- README text no longer words it this way; credit moved to project documentation or changelog, or fact updated
-- [ja] "PromptQuorumはMinerUを実機テストしていません。すべての情報はgithub.com/opendatalab/MinerUおよびopendatalab.com（2026年11月15日参照）に基づいています。" -- stale check/release/modified date
-- [ja] "**入力形式：** PDF・DOCX・PPTX・XLSX・HTML・EPUB・画像。" -- input formats extended per project documentation (flash-tier note added)
-- [ja] "**出力形式：** Markdown（デフォルト）・HTML・LaTeX・DOCX・EPUB（READMEに記載のエクスポート対象の一部。READMEによると各CLI/APIが提供するのは一部のみ）。" -- README text no longer words it this way; credit moved to project documentation or changelog, or fact updated
-- [ja] "**ページをまたぐ表結合：** 複数ページにまたがる表を1つに結合（README記載）。" -- README text no longer words it this way; credit moved to project documentation or changelog, or fact updated
-- [ja] "**GPU自動検出：** NVIDIA/AMD/Intel/Apple Siliconで、READMEによると代表的な推論ワークロードでCPU比約2–3倍速。" -- README text no longer words it this way; credit moved to project documentation or changelog, or fact updated
-- [ja] "Python 3.11–3.14が必要。MinerUはPythonライブラリとCLIです。プロジェクトはホスト版Webサービス（mineru.net）も案内していますが、READMEにデスクトップ用インストーラーの記載は" -- "no desktop installer" no longer true (mineru.net/client)
-- [ja] "**インストール：** `pip install mineru`" -- backticks not allowed in page text
-- [ja] "READMEによると、Doclibコンポーネントには利用状況・診断テレメトリ（初期状態は有効、文書内容・抽出テキスト・ファイル名・検索クエリは含まれない）があり、`mineru telemetry disable`または" -- backticks not allowed in page text
-- [ja] "MinerUのREADMEにはLaTeX出力とページをまたぐ表結合が記載されています。DoclingとMarkerの同等機能は、選ぶ前にそれぞれのドキュメントでご確認ください。DoclingはMCPを別パッケージ（doc" -- README text no longer words it this way; credit moved to project documentation or changelog, or fact updated
-- [ja] "いいえ。CPUで動作します。GPU（NVIDIA/AMD/Intel/Apple Silicon）は自動検出されます。READMEでは代表的な推論ワークロードでCPUの約2–3倍の速度とされ、実際の速度はハードウェアと文" -- README text no longer words it this way; credit moved to project documentation or changelog, or fact updated
+- [en] "MinerU Review: Document Parser, Apache 2.0 Plus Terms" -- SEO title now names what the tool does (title-variant table)
+- [en] "MinerU is a document parsing library with public source code, maintained by OpenDataLab and licensed under the MinerU Op" -- stale check/release date
+- [en] "MinerU review: document parser under a custom Apache 2.0-based licence with OCR, cross-page tables and GPU support. pip " -- meta description rewritten for search wording and length budget
+- [en] "MinerU review: document parser for RAG under a custom Apache 2.0-based licence. Local by default, cross-page tables, OCR" -- sources are no longer only the README
+- [en] "**MinerU (${st.en('mineru')} GitHub stars) converts PDF, DOCX, PPTX, XLSX, HTML, EPUB and images into Markdown, HTML, La" -- lead rewritten: 25-50 word first-screen rule; desktop client now carries its data-handling caveat; backticks not allowed in page text; "no desktop installer" is wrong (mineru.net/client)
+- [en] "MinerU fits if you need a locally-running parser (free below the licence thresholds) that outputs Markdown and LaTeX wit" -- misleading MCP advice: OpenDataLab ships mineru-open-mcp (cloud API)
+- [en] "Cross-page table merging and block-level locators for citation, per the README." -- attribution corrected: README text no longer words it this way (now docs/changelog/project)
+- [en] "GPU auto-detected (NVIDIA, AMD, Intel, Apple Silicon); README states ~2–3× CPU speed on representative workloads." -- speed claim: credit corrected to changelog, "CPU speed" wording, or repeat removed
+- [en] "GPU auto-detected on NVIDIA, AMD, Intel and Apple Silicon; ~2–3× CPU speed on representative inference workloads, per th" -- speed claim: credit corrected to changelog, "CPU speed" wording, or repeat removed
+- [en] "PromptQuorum has not tested MinerU hands-on. All facts are from github.com/opendatalab/MinerU and opendatalab.com, read " -- stale check/release date
+- [en] "**Input formats:** PDF, DOCX, PPTX, XLSX, HTML, EPUB, images and additional formats (per README, 2026-11-15)." -- stale check/release date; input formats extended, flash-tier limit added
+- [en] "**Output formats:** Markdown (default), HTML, LaTeX, DOCX and EPUB (among the export targets listed in the README; the R" -- attribution corrected: README text no longer words it this way (now docs/changelog/project)
+- [en] "**Cross-page table merging:** tables that span multiple PDF pages are detected and stitched together — documented in REA" -- attribution corrected: README text no longer words it this way (now docs/changelog/project)
+- [en] "**GPU acceleration:** auto-detected on NVIDIA, AMD, Intel and Apple Silicon; README states approximately 2–3× speed incr" -- speed claim: credit corrected to changelog, "CPU speed" wording, or repeat removed
+- [en] "MinerU requires Python 3.11–3.14. MinerU is a Python library and CLI. The project also links a hosted web version (miner" -- "no desktop installer" is wrong (mineru.net/client)
+- [en] "**CLI:** `mineru parse document.pdf` (command shown in the current README)" -- backticks not allowed in page text; old CLI command (mineru parse now reads 10 pages and needs a server)
+- [en] "What does MinerU offer that is distinctive in its README?" -- attribution corrected: README text no longer words it this way (now docs/changelog/project)
+- [en] "MinerU\'s README documents LaTeX output and cross-page table merging; check the Docling and Marker documentation for the" -- attribution corrected: README text no longer words it this way (now docs/changelog/project)
+- [en] "No. MinerU runs on CPU. GPU acceleration is auto-detected on NVIDIA, AMD, Intel and Apple Silicon. The README states app" -- speed claim: credit corrected to changelog, "CPU speed" wording, or repeat removed
+- [en] "Run `pip install mineru` in a Python 3.11–3.14 environment. A virtual environment is recommended. The README does not de" -- backticks not allowed in page text; "no desktop installer" is wrong (mineru.net/client)
+- [en] "Markdown (default), HTML, LaTeX, DOCX and EPUB (among the export targets listed in the README; the README says each CLI/" -- attribution corrected: README text no longer words it this way (now docs/changelog/project)
+- [en] "The README describes no MCP server as of v4.2.2. For MCP integration, consider Docling\'s separate docling-mcp package." -- stale version 4.2.2 (latest 4.4.6); misleading MCP advice: OpenDataLab ships mineru-open-mcp (cloud API)
+- [en] "v4.2.2, released 2026-11-13 (GitHub Releases). PromptQuorum verified this on 2026-11-15." -- stale version 4.2.2 (latest 4.4.6); stale check/release date
+- [en] "What does MinerU offer that is distinctive in its README?" -- attribution corrected: README text no longer words it this way (now docs/changelog/project)
+- [en] "MinerU\'s README documents LaTeX output and cross-page table merging; check the Docling and Marker documentation for the" -- attribution corrected: README text no longer words it this way (now docs/changelog/project)
+- [en] "No. CPU works; the README states about 2–3× CPU speed on representative inference workloads, depending on hardware." -- speed claim: credit corrected to changelog, "CPU speed" wording, or repeat removed
+- [en] "The README describes no MCP server as of v4.2.2; for MCP, consider Docling\'s separate docling-mcp package." -- stale version 4.2.2 (latest 4.4.6); misleading MCP advice: OpenDataLab ships mineru-open-mcp (cloud API)
+- [en] "[github.com/opendatalab/MinerU](https://github.com/opendatalab/MinerU) — README and release history, read 2026-11-15." -- stale check/release date
+- [en] "[opendatalab.com](https://opendatalab.com) — project website, read 2026-11-15." -- stale check/release date; description corrected to organisation website
+- [en] "GitHub Releases: v4.2.2 published 2026-11-13; repository last pushed 2026-11-13." -- stale version 4.2.2 (latest 4.4.6); stale check/release date
+- [de] "MinerU Rezension: Parser, Apache 2.0 mit Zusatzbedingungen" -- SEO title now names what the tool does (title-variant table)
+- [de] "MinerU ist eine Python-Bibliothek von OpenDataLab mit einsehbarem Quellcode unter der MinerU Open Source License (Apache" -- stale check/release date
+- [de] "**MinerU (${st.de('mineru')} GitHub-Sterne) wandelt PDF, DOCX, PPTX, XLSX, HTML, EPUB und Bilder in Markdown, HTML, LaTe" -- lead rewritten: 25-50 word first-screen rule; desktop client now carries its data-handling caveat; backticks not allowed in page text; "no desktop installer" is wrong (mineru.net/client)
+- [de] "MinerU eignet sich, wenn Sie Markdown und LaTeX mit seitenübergreifender Tabellenzusammenführung benötigen. Es läuft lok" -- misleading MCP advice: OpenDataLab ships mineru-open-mcp (cloud API)
+- [de] "GPU auto-erkannt (NVIDIA, AMD, Intel, Apple Silicon); ~2–3× schneller als nur CPU bei repräsentativen Inferenz-Workloads" -- speed claim: credit corrected to changelog, "CPU speed" wording, or repeat removed
+- [de] "GPU auto-erkannt (NVIDIA, AMD, Intel, Apple Silicon); ~2–3× schneller als CPU-only bei repräsentativen Inferenz-Workload" -- speed claim: credit corrected to changelog, "CPU speed" wording, or repeat removed
+- [de] "PromptQuorum hat MinerU nicht selbst getestet. Alle Angaben stammen aus github.com/opendatalab/MinerU und opendatalab.co" -- stale check/release date
+- [de] "**Eingabeformate:** PDF, DOCX, PPTX, XLSX, HTML, EPUB und Bilder." -- input formats extended per documentation, flash-tier limit added
+- [de] "**Ausgabeformate:** Markdown (Standard), HTML, LaTeX, DOCX und EPUB (unter den im README aufgeführten Exportzielen; laut" -- attribution corrected: README text no longer words it this way (now docs/changelog/project)
+- [de] "**Seitenübergreifende Tabellen:** Tabellen über mehrere Seiten werden zusammengeführt — im README dokumentiert." -- attribution corrected: README text no longer words it this way (now docs/changelog/project)
+- [de] "**GPU:** auto-erkannt; ~2–3× schneller als CPU-only bei repräsentativen Inferenz-Workloads, laut README." -- speed claim: credit corrected to changelog, "CPU speed" wording, or repeat removed
+- [de] "Erfordert Python 3.11–3.14. MinerU ist eine Python-Bibliothek und CLI. Das Projekt verlinkt zusätzlich eine gehostete We" -- "no desktop installer" is wrong (mineru.net/client)
+- [de] "**CLI:** `mineru parse dokument.pdf` (Befehl laut aktuellem README)" -- backticks not allowed in page text; old CLI command (mineru parse now reads 10 pages and needs a server)
+- [de] "Laut README gibt MinerU LaTeX aus und führt seitenübergreifende Tabellen zusammen; prüfen Sie die Dokumentation von Docl" -- misleading MCP advice: OpenDataLab ships mineru-open-mcp (cloud API); attribution corrected (README does not say this)
+- [de] "Nein. MinerU läuft auf der CPU. GPU-Beschleunigung wird auf NVIDIA, AMD, Intel und Apple Silicon auto-erkannt; das READM" -- speed claim: credit corrected to changelog, "CPU speed" wording, or repeat removed
+- [de] "Markdown (Standard), HTML, LaTeX, DOCX und EPUB (unter den im README aufgeführten Exportzielen; laut README bietet jede " -- attribution corrected: README text no longer words it this way (now docs/changelog/project)
+- [de] "Das README beschreibt für v4.2.2 keinen MCP-Server. Für MCP-Integration eignet sich Docling (separates Paket docling-mcp" -- stale version 4.2.2 (latest 4.4.6); misleading MCP advice: OpenDataLab ships mineru-open-mcp (cloud API)
+- [de] "v4.2.2, veröffentlicht am 13. November 2026 (GitHub Releases). PromptQuorum hat dies am 15. November 2026 geprüft." -- stale version 4.2.2 (latest 4.4.6); stale check/release date
+- [de] "Der lokale Modus verarbeitet Dokumente auf der eigenen Hardware. Python 3.11–3.14 muss in der IT-Infrastruktur vorhanden" -- speed claim: credit corrected to changelog, "CPU speed" wording, or repeat removed
+- [de] "[github.com/opendatalab/MinerU](https://github.com/opendatalab/MinerU) — README und Release-Verlauf, gelesen 2026-11-15." -- stale check/release date
+- [de] "[opendatalab.com](https://opendatalab.com) — Projektwebsite, gelesen 2026-11-15." -- stale check/release date; description corrected to organisation website
+- [fr] "Avis MinerU\u00a0: analyseur, Apache 2.0 avec conditions" -- SEO title now names what the tool does (title-variant table)
+- [fr] "MinerU est une bibliothèque Python au code source public, maintenue par OpenDataLab sous la MinerU Open Source License (" -- stale check/release date
+- [fr] "**MinerU (${st.fr('mineru')} étoiles GitHub) convertit PDF, DOCX, PPTX, XLSX, HTML, EPUB et images en Markdown, HTML, La" -- lead rewritten: 25-50 word first-screen rule; desktop client now carries its data-handling caveat; backticks not allowed in page text
+- [fr] "MinerU est un choix solide si vous avez besoin de Markdown et de LaTeX avec fusion de tableaux inter-pages. Il fonctionn" -- misleading MCP advice: OpenDataLab ships mineru-open-mcp (cloud API)
+- [fr] "GPU auto-détecté (NVIDIA, AMD, Intel, Apple Silicon)\u00a0; ~2–3× plus rapide que CPU seul sur des charges d\u2019infére" -- speed claim: credit corrected to changelog, "CPU speed" wording, or repeat removed
+- [fr] "GPU auto-détecté (NVIDIA, AMD, Intel, Apple Silicon)\u00a0; ~2–3× plus rapide sur des charges d\u2019inférence représent" -- speed claim: credit corrected to changelog, "CPU speed" wording, or repeat removed
+- [fr] "PromptQuorum n\u2019a pas testé MinerU en conditions réelles. Toutes les informations proviennent de github.com/opendata" -- stale check/release date
+- [fr] "**Formats d\u2019entrée\u00a0:** PDF, DOCX, PPTX, XLSX, HTML, EPUB et images." -- input formats extended per documentation, flash-tier limit added
+- [fr] "**Formats de sortie\u00a0:** Markdown (par défaut), HTML, LaTeX, DOCX et EPUB (parmi les cibles d\u2019export citées dan" -- attribution corrected: README text no longer words it this way (now docs/changelog/project)
+- [fr] "**GPU\u00a0:** auto-détecté\u00a0; ~2–3× plus rapide que CPU seul sur des charges d\u2019inférence représentatives, selo" -- speed claim: credit corrected to changelog, "CPU speed" wording, or repeat removed
+- [fr] "Nécessite Python 3.11–3.14. MinerU est une bibliothèque Python et une CLI. Le projet renvoie aussi vers une version web " -- "no desktop installer" is wrong (mineru.net/client)
+- [fr] "Selon son README, MinerU produit du LaTeX et fusionne les tableaux inter-pages\u00a0; consultez la documentation de Docl" -- misleading MCP advice: OpenDataLab ships mineru-open-mcp (cloud API); attribution corrected (README does not say this)
+- [fr] "Non. MinerU fonctionne sur CPU. Le GPU est détecté automatiquement sur NVIDIA, AMD, Intel et Apple Silicon\u00a0; le REA" -- speed claim: credit corrected to changelog, "CPU speed" wording, or repeat removed
+- [fr] "Markdown (par défaut), HTML, LaTeX, DOCX et EPUB (parmi les cibles d\u2019export citées dans le README\u00a0; selon le R" -- attribution corrected: README text no longer words it this way (now docs/changelog/project)
+- [fr] "Le README ne décrit aucun serveur MCP pour la v4.2.2. Pour le MCP, envisagez Docling (paquet séparé docling-mcp)." -- stale version 4.2.2 (latest 4.4.6); misleading MCP advice: OpenDataLab ships mineru-open-mcp (cloud API)
+- [fr] "v4.2.2, publiée le 13 novembre 2026 (GitHub Releases). Vérifié le 15 novembre 2026." -- stale version 4.2.2 (latest 4.4.6); stale check/release date
+- [fr] "[github.com/opendatalab/MinerU](https://github.com/opendatalab/MinerU) (lu le 15 novembre 2026)." -- stale check/release date
+- [fr] "[opendatalab.com](https://opendatalab.com) (lu le 15 novembre 2026)." -- stale check/release date; description corrected to organisation website
+- [ja] "MinerUレビュー：Apache 2.0ベースの独自ライセンス" -- SEO title now names what the tool does (title-variant table)
+- [ja] "MinerUはOpenDataLabが開発するソースコード公開のPython製ライブラリで、MinerU Open Source License（Apache 2.0に追加条件を加えたもの）で提供されており、PDF・DOCX・PPTX・XL" -- stale check/release date
+- [ja] "**MinerU（GitHub星${st.ja('mineru')}）はPDF・DOCX・PPTX・XLSX・HTML・EPUB・画像をMarkdown・HTML・LaTeX・DOCX・EPUBに変換します；デフォルトでローカル動作し、Mi" -- lead rewritten: 25-50 word first-screen rule; desktop client now carries its data-handling caveat; backticks not allowed in page text
+- [ja] "ページをまたぐ表結合とLaTeX出力が必要な場合、MinerUが適しています。ローカル動作、GPU加速対応、ライセンス上限未満なら無料（MinerU Open Source License、Apache 2.0＋追加条件）。Doclingは" -- misleading MCP advice: OpenDataLab ships mineru-open-mcp (cloud API)
+- [ja] "ページをまたぐ表結合とブロック単位の位置情報（引用用、README記載）。" -- attribution corrected: README text no longer words it this way (now docs/changelog/project)
+- [ja] "GPU自動検出（NVIDIA/AMD/Intel/Apple Silicon）；READMEによると代表的な推論ワークロードでCPU比約2–3倍速。" -- speed claim: credit corrected to changelog, "CPU speed" wording, or repeat removed
+- [ja] "GPU自動検出；READMEによると代表的な推論ワークロードでCPU比約2–3倍速。" -- speed claim: credit corrected to changelog, "CPU speed" wording, or repeat removed
+- [ja] "PromptQuorumはMinerUを実機テストしていません。すべての情報はgithub.com/opendatalab/MinerUおよびopendatalab.com（2026年11月15日参照）に基づいています。" -- stale check/release date
+- [ja] "**出力形式：** Markdown（デフォルト）・HTML・LaTeX・DOCX・EPUB（READMEに記載のエクスポート対象の一部。READMEによると各CLI/APIが提供するのは一部のみ）。" -- attribution corrected: README text no longer words it this way (now docs/changelog/project)
+- [ja] "**ページをまたぐ表結合：** 複数ページにまたがる表を1つに結合（README記載）。" -- attribution corrected: README text no longer words it this way (now docs/changelog/project)
+- [ja] "**GPU自動検出：** NVIDIA/AMD/Intel/Apple Siliconで、READMEによると代表的な推論ワークロードでCPU比約2–3倍速。" -- speed claim: credit corrected to changelog, "CPU speed" wording, or repeat removed
+- [ja] "Python 3.11–3.14が必要。MinerUはPythonライブラリとCLIです。プロジェクトはホスト版Webサービス（mineru.net）も案内していますが、READMEにデスクトップ用インストーラーの記載はありません。仮想環境" -- "no desktop installer" is wrong (mineru.net/client)
+- [ja] "READMEによると、Doclibコンポーネントには利用状況・診断テレメトリ（初期状態は有効、文書内容・抽出テキスト・ファイル名・検索クエリは含まれない）があり、`mineru telemetry disable`またはDoclibサーバー" -- backticks not allowed in page text
+- [ja] "MinerUのREADMEにはLaTeX出力とページをまたぐ表結合が記載されています。DoclingとMarkerの同等機能は、選ぶ前にそれぞれのドキュメントでご確認ください。DoclingはMCPを別パッケージ（docling-mcp）で" -- misleading MCP advice: OpenDataLab ships mineru-open-mcp (cloud API); attribution corrected (README does not say this)
+- [ja] "いいえ。CPUで動作します。GPU（NVIDIA/AMD/Intel/Apple Silicon）は自動検出されます。READMEでは代表的な推論ワークロードでCPUの約2–3倍の速度とされ、実際の速度はハードウェアと文書の種類によります。" -- speed claim: credit corrected to changelog, "CPU speed" wording, or repeat removed
 - [ja] "Python 3.11–3.14環境で`pip install mineru`を実行してください。" -- backticks not allowed in page text
-- [ja] "Markdown（デフォルト）・HTML・LaTeX・DOCX・EPUB（READMEに記載のエクスポート対象の一部。READMEによると各CLI/APIが提供するのは一部のみ）。" -- README text no longer words it this way; credit moved to project documentation or changelog, or fact updated
-- [ja] "READMEにはv4.2.2のMCPサーバーの記載がありません。MCP統合にはDocling（別パッケージdocling-mcp）を検討してください。" -- stale version 4.2.2 (verified wrong: latest is 4.4.6)
-- [ja] "複数のPDFページにまたがる表を検出し、出力で1つの表として再構成します（README記載機能）。" -- README text no longer words it this way; credit moved to project documentation or changelog, or fact updated
-- [ja] "v4.2.2（2026年11月13日リリース、GitHub Releases）。2026年11月15日確認。" -- stale version 4.2.2 (verified wrong: latest is 4.4.6); stale check/release/modified date
-- [ja] "[github.com/opendatalab/MinerU](https://github.com/opendatalab/MinerU)（2026-11-15参照）。" -- stale check/release/modified date
-- [ja] "[opendatalab.com](https://opendatalab.com)（2026-11-15参照）。" -- stale check/release/modified date
-- [zh] "2026-11-17" -- stale check/release/modified date
-- [zh] "MinerU 评测：基于 Apache 2.0 的自定义许可证" -- SEO title: old one named only the licence, not what the tool does; new one from query/SERP wording (table above)
-- [zh] "MinerU 是由 OpenDataLab 维护、源码公开的 Python 库，采用 MinerU Open Source License（在 Apache 2.0 基础上增加附加条款），可将 PDF、DOCX、PPTX" -- stale check/release/modified date
-- [zh] "**MinerU（GitHub ${st.zh('mineru')} 星）将 PDF、DOCX、PPTX、XLSX、HTML、EPUB 和图片转换为 Markdown、HTML、LaTeX、DOCX 和 EPUB；默认在" -- backticks not allowed in page text; lead install sentence: backticks removed, web UI and desktop client added
-- [zh] "跨页表格合并和用于引用的块级定位信息（README 记录）。" -- README text no longer words it this way; credit moved to project documentation or changelog, or fact updated
-- [zh] "GPU 自动检测（NVIDIA/AMD/Intel/Apple Silicon）；README 称在代表性推理工作负载上约比 CPU 快 2–3 倍。" -- README text no longer words it this way; credit moved to project documentation or changelog, or fact updated
-- [zh] "`pip install mineru`：需要 Python 3.11–3.14。" -- backticks not allowed in page text
-- [zh] "GPU 自动检测；README 称在代表性推理工作负载上约比 CPU 快 2–3 倍。" -- README text no longer words it this way; credit moved to project documentation or changelog, or fact updated
-- [zh] "PromptQuorum 未对 MinerU 进行实机测试。所有信息来自 github.com/opendatalab/MinerU 和 opendatalab.com（2026 年 11 月 15 日查阅）。" -- stale check/release/modified date
-- [zh] "**输入格式：** PDF、DOCX、PPTX、XLSX、HTML、EPUB 及常见图片格式。" -- input formats extended per project documentation (flash-tier note added)
-- [zh] "**输出格式：** Markdown（默认）、HTML、LaTeX、DOCX 和 EPUB（为 README 所列导出目标中的一部分；README 称各 CLI/API 仅提供其中一个子集）。" -- README text no longer words it this way; credit moved to project documentation or changelog, or fact updated
-- [zh] "**GPU 自动检测：** NVIDIA/AMD/Intel/Apple Silicon，README 称在代表性推理工作负载上约快 2–3 倍。" -- README text no longer words it this way; credit moved to project documentation or changelog, or fact updated
-- [zh] "需要 Python 3.11–3.14。MinerU 是 Python 库和命令行工具；项目还链接了托管网页版（mineru.net），README 未描述桌面安装程序。推荐使用虚拟环境。" -- "no desktop installer" no longer true (mineru.net/client)
-- [zh] "**安装：** `pip install mineru`" -- backticks not allowed in page text
-- [zh] "README 称 Doclib 组件包含使用情况和诊断遥测（初始启用，不含文档内容、提取的文本、文件名和搜索查询）；可通过 `mineru telemetry disable` 或在 Doclib 服务器环境中设置 MI" -- backticks not allowed in page text
-- [zh] "MinerU 的 README 记载了 LaTeX 输出和跨页表格合并；选择前请查阅 Docling 和 Marker 的文档，确认是否具备相同功能。Docling 通过独立软件包 docling-mcp 提供 MCP " -- README text no longer words it this way; credit moved to project documentation or changelog, or fact updated
-- [zh] "不需要。MinerU 可在 CPU 上运行。GPU 会被自动检测；README 称在代表性推理工作负载上约为 CPU 速度的 2–3 倍，实际速度取决于您的硬件和文档类型。" -- README text no longer words it this way; credit moved to project documentation or changelog, or fact updated
-- [zh] "在 Python 3.11–3.14 环境中运行 `pip install mineru`，推荐使用虚拟环境。" -- backticks not allowed in page text
-- [zh] "Markdown（默认）、HTML、LaTeX、DOCX 和 EPUB（为 README 所列导出目标中的一部分；README 称各 CLI/API 仅提供其中一个子集）。" -- README text no longer words it this way; credit moved to project documentation or changelog, or fact updated
-- [zh] "README 未描述 v4.2.2 的 MCP 服务器。需要 MCP 集成时请考虑 Docling（独立软件包 docling-mcp）。" -- stale version 4.2.2 (verified wrong: latest is 4.4.6)
-- [zh] "能。跨多页的表格会被检测并合并为单个表格（README 记录功能）。" -- README text no longer words it this way; credit moved to project documentation or changelog, or fact updated
-- [zh] "v4.2.2，2026 年 11 月 13 日发布（GitHub Releases），2026 年 11 月 15 日确认。" -- stale version 4.2.2 (verified wrong: latest is 4.4.6); stale check/release/modified date
-- [zh] "[github.com/opendatalab/MinerU](https://github.com/opendatalab/MinerU)（2026-11-15 查阅）。" -- stale check/release/modified date
-- [zh] "[opendatalab.com](https://opendatalab.com)（2026-11-15 查阅）。" -- stale check/release/modified date
-- [es] "2026-11-17" -- stale check/release/modified date
-- [es] "Reseña MinerU: analizador, Apache 2.0 con condiciones" -- SEO title: old one named only the licence, not what the tool does; new one from query/SERP wording (table above)
-- [es] "MinerU es una biblioteca Python con código fuente público, mantenida por OpenDataLab y distribuida bajo la Min" -- stale check/release/modified date
-- [es] "**MinerU (${st.es('mineru')} estrellas en GitHub) convierte PDF, DOCX, PPTX, XLSX, HTML, EPUB e imágenes a Mar" -- backticks not allowed in page text; lead answer replaced: over the 25-50 word rule (first-screen test)
-- [es] "GPU auto-detectada (NVIDIA, AMD, Intel, Apple Silicon); ~2–3× más rápido que CPU en cargas de inferencia repre" -- speed figure moved from README to changelog, credit corrected
-- [es] "`pip install mineru` — Python 3.11–3.14 requerido." -- backticks not allowed in page text
-- [es] "GPU auto-detectada; ~2–3× más rápido que CPU solo en cargas de inferencia representativas, según el README." -- speed figure moved from README to changelog, credit corrected
-- [es] "PromptQuorum no ha probado MinerU en condiciones reales. Toda la información proviene de github.com/opendatala" -- stale check/release/modified date
-- [es] "**Formatos de entrada:** PDF, DOCX, PPTX, XLSX, HTML, EPUB e imágenes." -- input formats extended per documentation
-- [es] "**Formatos de salida:** Markdown, HTML, LaTeX, DOCX y EPUB (entre los destinos de exportación citados en el RE" -- README text no longer words it this way; credit moved to project documentation or changelog, or fact updated
-- [es] "**GPU auto-detectada:** NVIDIA, AMD, Intel, Apple Silicon; ~2–3× la velocidad de la CPU en cargas de inferenci" -- speed figure moved from README to changelog, credit corrected
-- [es] "Requiere Python 3.11–3.14. MinerU es una biblioteca Python y CLI. El proyecto también enlaza una versión web a" -- "no desktop installer" no longer true (mineru.net/client)
-- [es] "**Instalación:** `pip install mineru`" -- backticks not allowed in page text
-- [es] "Según el README, el componente Doclib incluye telemetría de uso y diagnóstico (activada al inicio, sin conteni" -- backticks not allowed in page text
-- [es] "Según su README, MinerU produce LaTeX y fusiona tablas inter-página; consulta la documentación de Docling y Ma" -- README text no longer words it this way; credit moved to project documentation or changelog, or fact updated
-- [es] "No. Funciona en CPU. La GPU se detecta automáticamente en NVIDIA, AMD, Intel y Apple Silicon; el README indica" -- speed figure moved from README to changelog, credit corrected
-- [es] "`pip install mineru` en un entorno Python 3.11–3.14." -- backticks not allowed in page text
-- [es] "Markdown, HTML, LaTeX, DOCX y EPUB (entre los destinos de exportación citados en el README; según el README, c" -- README text no longer words it this way; credit moved to project documentation or changelog, or fact updated
-- [es] "El README no describe un servidor MCP para v4.2.2. Para MCP, considera Docling (paquete independiente docling-" -- stale version 4.2.2 (verified wrong: latest is 4.4.6)
-- [es] "v4.2.2, lanzada el 13 de noviembre de 2026 (GitHub Releases). Verificado el 15 de noviembre de 2026." -- stale version 4.2.2 (verified wrong: latest is 4.4.6); stale check/release/modified date
-- [es] "[github.com/opendatalab/MinerU](https://github.com/opendatalab/MinerU) (consultado 2026-11-15)." -- stale check/release/modified date
-- [es] "[opendatalab.com](https://opendatalab.com) (consultado 2026-11-15)." -- stale check/release/modified date
-- [pt] "2026-11-17" -- stale check/release/modified date
-- [pt] "Avaliação MinerU: analisador, Apache 2.0 com condições" -- SEO title: old one named only the licence, not what the tool does; new one from query/SERP wording (table above)
-- [pt] "MinerU é uma biblioteca Python com código-fonte público, mantida pelo OpenDataLab e distribuída sob a MinerU O" -- stale check/release/modified date
-- [pt] "**MinerU (${st.pt('mineru')} estrelas no GitHub) converte PDF, DOCX, PPTX, XLSX, HTML, EPUB e imagens para Mar" -- backticks not allowed in page text; lead answer replaced: over the 25-50 word rule (first-screen test)
-- [pt] "GPU auto-detectada (NVIDIA, AMD, Intel, Apple Silicon); ~2–3× mais rápido que CPU em cargas de inferência repr" -- speed figure moved from README to changelog, credit corrected
-- [pt] "`pip install mineru` — Python 3.11–3.14 necessário." -- backticks not allowed in page text
-- [pt] "GPU auto-detectada; ~2–3× mais rápido que apenas CPU em cargas de inferência representativas, segundo o README" -- speed figure moved from README to changelog, credit corrected
-- [pt] "O PromptQuorum não testou o MinerU. Todas as informações provêm de github.com/opendatalab/MinerU e opendatalab" -- stale check/release/modified date
-- [pt] "**Formatos de entrada:** PDF, DOCX, PPTX, XLSX, HTML, EPUB e imagens." -- input formats extended per documentation
-- [pt] "**Formatos de saída:** Markdown, HTML, LaTeX, DOCX e EPUB (entre os destinos de exportação citados no README; " -- README text no longer words it this way; credit moved to project documentation or changelog, or fact updated
-- [pt] "**GPU auto-detectada:** NVIDIA, AMD, Intel, Apple Silicon; ~2–3× a velocidade da CPU em cargas de inferência r" -- speed figure moved from README to changelog, credit corrected
-- [pt] "Requer Python 3.11–3.14. MinerU é uma biblioteca Python e CLI. O projeto também aponta uma versão web hospedad" -- "no desktop installer" no longer true (mineru.net/client)
-- [pt] "**Instalação:** `pip install mineru`" -- backticks not allowed in page text
-- [pt] "Segundo o README, o componente Doclib inclui telemetria de uso e diagnóstico (ativada inicialmente, sem conteú" -- backticks not allowed in page text
-- [pt] "Segundo o README, o MinerU produz LaTeX e funde tabelas entre páginas; consulte a documentação do Docling e do" -- README text no longer words it this way; credit moved to project documentation or changelog, or fact updated
-- [pt] "Não. Funciona em CPU. A GPU é detectada automaticamente em NVIDIA, AMD, Intel e Apple Silicon; o README indica" -- speed figure moved from README to changelog, credit corrected
-- [pt] "`pip install mineru` em um ambiente Python 3.11–3.14." -- backticks not allowed in page text
-- [pt] "Markdown, HTML, LaTeX, DOCX e EPUB (entre os destinos de exportação citados no README; segundo o README, cada " -- README text no longer words it this way; credit moved to project documentation or changelog, or fact updated
-- [pt] "O README não descreve um servidor MCP para a v4.2.2. Para MCP, considere o Docling (pacote separado docling-mc" -- stale version 4.2.2 (verified wrong: latest is 4.4.6)
-- [pt] "v4.2.2, lançada em 13 de novembro de 2026 (GitHub Releases). Verificado em 15/11/2026." -- stale version 4.2.2 (verified wrong: latest is 4.4.6); stale check/release/modified date
-- [pt] "[github.com/opendatalab/MinerU](https://github.com/opendatalab/MinerU) (consultado 15/11/2026)." -- stale check/release/modified date
-- [pt] "[opendatalab.com](https://opendatalab.com) (consultado 15/11/2026)." -- stale check/release/modified date
-- [ar] "2026-11-17" -- stale check/release/modified date
-- [ar] "مراجعة MinerU: محلّل بترخيص Apache 2.0 وشروط إضافية" -- SEO title: old one named only the licence, not what the tool does; new one from query/SERP wording (table above)
-- [ar] "MinerU مكتبة Python ذات شيفرة مصدرية متاحة يصونها OpenDataLab وتُوزَّع بموجب MinerU Open Source License (مبنية" -- stale check/release/modified date
-- [ar] "مراجعة MinerU: محلّل بترخيص Apache 2.0 مع شروط إضافية وOCR ودمج الجداول عبر الصفحات وGPU. pip install mineru." -- meta description rewritten: EN adds searched licence/install terms and the desktop client, AR was under the 110 minimum
-- [ar] "**MinerU (${st.ar('mineru')} نجمة على GitHub) يحوّل PDF وDOCX وPPTX وXLSX وHTML وEPUB والصور إلى Markdown وHTM" -- backticks not allowed in page text; lead answer replaced: over the 25-50 word rule (first-screen test)
-- [ar] "GPU تلقائي (NVIDIA/AMD/Intel/Apple Silicon)؛ ~2–3× أسرع من CPU فقط في أحمال استدلال تمثيلية، بحسب README." -- speed figure moved from README to changelog, credit corrected
-- [ar] "`pip install mineru` — يتطلب Python 3.11–3.14." -- backticks not allowed in page text
-- [ar] "GPU تلقائي (NVIDIA/AMD/Intel/Apple Silicon)؛ ~2–3× أسرع من CPU في أحمال استدلال تمثيلية، بحسب README." -- speed figure moved from README to changelog, credit corrected
-- [ar] "لم يختبر PromptQuorum MinerU بشكل عملي. جميع المعلومات مصدرها github.com/opendatalab/MinerU وopendatalab.com، " -- stale check/release/modified date
-- [ar] "**صيغ الإدخال:** PDF وDOCX وPPTX وXLSX وHTML وEPUB والصور." -- input formats extended per project documentation (flash-tier note added)
-- [ar] "**صيغ الإخراج:** Markdown وHTML وLaTeX وDOCX وEPUB (من بين أهداف التصدير المذكورة في README؛ ويذكر README أن ك" -- README text no longer words it this way; credit moved to project documentation or changelog, or fact updated
-- [ar] "**GPU تلقائي:** NVIDIA/AMD/Intel/Apple Silicon؛ ~2–3× أسرع من CPU في أحمال استدلال تمثيلية، بحسب README." -- speed figure moved from README to changelog, credit corrected
-- [ar] "يتطلب Python 3.11–3.14. MinerU مكتبة Python وأداة CLI. يشير المشروع أيضًا إلى نسخة ويب مستضافة (mineru.net)، و" -- "no desktop installer" no longer true (mineru.net/client)
-- [ar] "**التثبيت:** `pip install mineru`" -- backticks not allowed in page text
-- [ar] "يذكر README أن مكوّن Doclib يتضمن قياسًا عن بُعد للاستخدام والتشخيص (مفعّل مبدئيًا، ولا يشمل محتوى المستندات و" -- backticks not allowed in page text
-- [ar] "يذكر README الخاص بـ MinerU إخراج LaTeX ودمج الجداول عبر الصفحات؛ راجع وثائق Docling وMarker للتحقق من الميزات" -- README text no longer words it this way; credit moved to project documentation or changelog, or fact updated
-- [ar] "لا. يعمل على CPU. يُكتشف GPU تلقائيًا على NVIDIA وAMD وIntel وApple Silicon؛ ويذكر README نحو 2–3× سرعة CPU في" -- repeated speed figure removed (repetition budget; kept in Quick Answer and features)
-- [ar] "`pip install mineru` في بيئة Python 3.11–3.14." -- backticks not allowed in page text
-- [ar] "Markdown وHTML وLaTeX وDOCX وEPUB (من بين أهداف التصدير المذكورة في README؛ ويذكر README أن كل CLI/API يتيح مج" -- README text no longer words it this way; credit moved to project documentation or changelog, or fact updated
-- [ar] "لا يصف README خادم MCP للإصدار v4.2.2. للتكامل مع MCP فكِّر في Docling (حزمة docling-mcp المنفصلة)." -- stale version 4.2.2 (verified wrong: latest is 4.4.6)
-- [ar] "v4.2.2، صدر 13 نوفمبر 2026 (GitHub Releases). تم التحقق في 15 نوفمبر 2026." -- stale version 4.2.2 (verified wrong: latest is 4.4.6); stale check/release/modified date
-- [ar] "[github.com/opendatalab/MinerU](https://github.com/opendatalab/MinerU) (تاريخ المراجعة 2026-11-15)." -- stale check/release/modified date
-- [ar] "[opendatalab.com](https://opendatalab.com) (تاريخ المراجعة 2026-11-15)." -- stale check/release/modified date
-- [ko] "2026-11-17" -- stale check/release/modified date
-- [ko] "MinerU 리뷰: Apache 2.0 기반 맞춤 라이선스" -- SEO title: old one named only the licence, not what the tool does; new one from query/SERP wording (table above)
-- [ko] "MinerU는 OpenDataLab이 유지 관리하는 소스 공개 Python 라이브러리로, MinerU Open Source License(Apache 2.0에 추가 조건을 더한 라이선스)로 배포되며" -- stale check/release/modified date
-- [ko] "**MinerU(GitHub 별 ${st.ko('mineru')}개)는 PDF·DOCX·PPTX·XLSX·HTML·EPUB·이미지를 Markdown·HTML·LaTeX·DOCX·EPUB으로 변환합니" -- backticks not allowed in page text; lead install sentence: backticks removed, web UI and desktop client added
-- [ko] "페이지 간 표 병합 및 인용용 블록 수준 위치 정보(README 기재)." -- README text no longer words it this way; credit moved to project documentation or changelog, or fact updated
-- [ko] "GPU 자동 감지(NVIDIA/AMD/Intel/Apple Silicon); README에 따르면 대표적인 추론 워크로드에서 CPU 대비 약 2–3배 속도." -- README text no longer words it this way; credit moved to project documentation or changelog, or fact updated
-- [ko] "`pip install mineru`: Python 3.11–3.14 필요." -- backticks not allowed in page text
-- [ko] "GPU 자동 감지; README에 따르면 대표적인 추론 워크로드에서 CPU 대비 약 2–3배 속도." -- README text no longer words it this way; credit moved to project documentation or changelog, or fact updated
-- [ko] "PromptQuorum은 MinerU를 직접 테스트하지 않았습니다. 모든 정보는 github.com/opendatalab/MinerU와 opendatalab.com(2026년 11월 15일 조회)을" -- stale check/release/modified date
-- [ko] "**입력 형식:** PDF·DOCX·PPTX·XLSX·HTML·EPUB 및 이미지." -- input formats extended per project documentation (flash-tier note added)
-- [ko] "**출력 형식:** Markdown(기본)·HTML·LaTeX·DOCX·EPUB(README에 기재된 내보내기 대상 중 일부이며, README에 따르면 각 CLI/API는 그중 일부만 제공)." -- README text no longer words it this way; credit moved to project documentation or changelog, or fact updated
-- [ko] "**GPU 자동 감지:** NVIDIA/AMD/Intel/Apple Silicon; README에 따르면 대표적인 추론 워크로드에서 CPU 대비 약 2–3배 속도." -- README text no longer words it this way; credit moved to project documentation or changelog, or fact updated
-- [ko] "Python 3.11–3.14 필요. MinerU는 Python 라이브러리 및 CLI입니다. 프로젝트는 호스팅 웹 버전(mineru.net)도 안내하지만, README에는 데스크톱 설치 프로그램에 " -- "no desktop installer" no longer true (mineru.net/client)
-- [ko] "**설치:** `pip install mineru`" -- backticks not allowed in page text
-- [ko] "README에 따르면 Doclib 구성 요소에는 사용 및 진단 텔레메트리가 포함되어 있습니다(초기 활성화, 문서 내용·추출 텍스트·파일 이름·검색어는 제외). `mineru telemetry dis" -- backticks not allowed in page text
-- [ko] "MinerU의 README에는 LaTeX 출력과 페이지 간 표 병합이 기재되어 있습니다. 선택하기 전에 Docling과 Marker 문서에서 같은 기능이 있는지 확인하세요. Docling은 별도 패" -- README text no longer words it this way; credit moved to project documentation or changelog, or fact updated
-- [ko] "아니요. CPU에서 동작하며, GPU는 NVIDIA/AMD/Intel/Apple Silicon에서 자동 감지됩니다. README는 대표적인 추론 워크로드에서 CPU 대비 약 2–3배 속도라고 밝히며" -- README text no longer words it this way; credit moved to project documentation or changelog, or fact updated
+- [ja] "Markdown（デフォルト）・HTML・LaTeX・DOCX・EPUB（READMEに記載のエクスポート対象の一部。READMEによると各CLI/APIが提供するのは一部のみ）。" -- attribution corrected: README text no longer words it this way (now docs/changelog/project)
+- [ja] "READMEにはv4.2.2のMCPサーバーの記載がありません。MCP統合にはDocling（別パッケージdocling-mcp）を検討してください。" -- stale version 4.2.2 (latest 4.4.6); misleading MCP advice: OpenDataLab ships mineru-open-mcp (cloud API)
+- [ja] "複数のPDFページにまたがる表を検出し、出力で1つの表として再構成します（README記載機能）。" -- attribution corrected: README text no longer words it this way (now docs/changelog/project)
+- [ja] "v4.2.2（2026年11月13日リリース、GitHub Releases）。2026年11月15日確認。" -- stale version 4.2.2 (latest 4.4.6); stale check/release date
+- [ja] "[github.com/opendatalab/MinerU](https://github.com/opendatalab/MinerU)（2026-11-15参照）。" -- stale check/release date
+- [ja] "[opendatalab.com](https://opendatalab.com)（2026-11-15参照）。" -- stale check/release date; description corrected to organisation website
+- [zh] "MinerU 评测：基于 Apache 2.0 的自定义许可证" -- SEO title now names what the tool does (title-variant table)
+- [zh] "MinerU 是由 OpenDataLab 维护、源码公开的 Python 库，采用 MinerU Open Source License（在 Apache 2.0 基础上增加附加条款），可将 PDF、DOCX、PPTX、XLSX、HTML" -- stale check/release date
+- [zh] "**MinerU（GitHub ${st.zh('mineru')} 星）将 PDF、DOCX、PPTX、XLSX、HTML、EPUB 和图片转换为 Markdown、HTML、LaTeX、DOCX 和 EPUB；默认在本地运行，在 Min" -- lead rewritten: 25-50 word first-screen rule; desktop client now carries its data-handling caveat; backticks not allowed in page text
+- [zh] "如果需要 Markdown 和 LaTeX 输出、跨页表格合并和边界框，MinerU 比较合适。本地运行，支持 GPU，在许可证阈值以下免费（MinerU Open Source License，Apache 2.0 加附加条款）。Docl" -- misleading MCP advice: OpenDataLab ships mineru-open-mcp (cloud API)
+- [zh] "跨页表格合并和用于引用的块级定位信息（README 记录）。" -- attribution corrected: README text no longer words it this way (now docs/changelog/project)
+- [zh] "GPU 自动检测（NVIDIA/AMD/Intel/Apple Silicon）；README 称在代表性推理工作负载上约比 CPU 快 2–3 倍。" -- speed claim: credit corrected to changelog, "CPU speed" wording, or repeat removed
+- [zh] "GPU 自动检测；README 称在代表性推理工作负载上约比 CPU 快 2–3 倍。" -- speed claim: credit corrected to changelog, "CPU speed" wording, or repeat removed
+- [zh] "PromptQuorum 未对 MinerU 进行实机测试。所有信息来自 github.com/opendatalab/MinerU 和 opendatalab.com（2026 年 11 月 15 日查阅）。" -- stale check/release date
+- [zh] "**输出格式：** Markdown（默认）、HTML、LaTeX、DOCX 和 EPUB（为 README 所列导出目标中的一部分；README 称各 CLI/API 仅提供其中一个子集）。" -- attribution corrected: README text no longer words it this way (now docs/changelog/project)
+- [zh] "**GPU 自动检测：** NVIDIA/AMD/Intel/Apple Silicon，README 称在代表性推理工作负载上约快 2–3 倍。" -- speed claim: credit corrected to changelog, "CPU speed" wording, or repeat removed
+- [zh] "需要 Python 3.11–3.14。MinerU 是 Python 库和命令行工具；项目还链接了托管网页版（mineru.net），README 未描述桌面安装程序。推荐使用虚拟环境。" -- "no desktop installer" is wrong (mineru.net/client)
+- [zh] "MinerU 的 README 记载了 LaTeX 输出和跨页表格合并；选择前请查阅 Docling 和 Marker 的文档，确认是否具备相同功能。Docling 通过独立软件包 docling-mcp 提供 MCP 支持；Marker " -- misleading MCP advice: OpenDataLab ships mineru-open-mcp (cloud API); attribution corrected (README does not say this)
+- [zh] "不需要。MinerU 可在 CPU 上运行。GPU 会被自动检测；README 称在代表性推理工作负载上约为 CPU 速度的 2–3 倍，实际速度取决于您的硬件和文档类型。" -- speed claim: credit corrected to changelog, "CPU speed" wording, or repeat removed
+- [zh] "Markdown（默认）、HTML、LaTeX、DOCX 和 EPUB（为 README 所列导出目标中的一部分；README 称各 CLI/API 仅提供其中一个子集）。" -- attribution corrected: README text no longer words it this way (now docs/changelog/project)
+- [zh] "README 未描述 v4.2.2 的 MCP 服务器。需要 MCP 集成时请考虑 Docling（独立软件包 docling-mcp）。" -- stale version 4.2.2 (latest 4.4.6); misleading MCP advice: OpenDataLab ships mineru-open-mcp (cloud API)
+- [zh] "能。跨多页的表格会被检测并合并为单个表格（README 记录功能）。" -- attribution corrected: README text no longer words it this way (now docs/changelog/project)
+- [zh] "v4.2.2，2026 年 11 月 13 日发布（GitHub Releases），2026 年 11 月 15 日确认。" -- stale version 4.2.2 (latest 4.4.6); stale check/release date
+- [zh] "[github.com/opendatalab/MinerU](https://github.com/opendatalab/MinerU)（2026-11-15 查阅）。" -- stale check/release date
+- [zh] "[opendatalab.com](https://opendatalab.com)（2026-11-15 查阅）。" -- stale check/release date; description corrected to organisation website
+- [es] "Reseña MinerU: analizador, Apache 2.0 con condiciones" -- SEO title now names what the tool does (title-variant table)
+- [es] "MinerU es una biblioteca Python con código fuente público, mantenida por OpenDataLab y distribuida bajo la MinerU Open S" -- stale check/release date
+- [es] "**MinerU (${st.es('mineru')} estrellas en GitHub) convierte PDF, DOCX, PPTX, XLSX, HTML, EPUB e imágenes a Markdown, HTM" -- lead rewritten: 25-50 word first-screen rule; desktop client now carries its data-handling caveat; backticks not allowed in page text
+- [es] "MinerU es una opción sólida si necesitas Markdown y LaTeX con fusión de tablas inter-página. Funciona en local, admite G" -- misleading MCP advice: OpenDataLab ships mineru-open-mcp (cloud API)
+- [es] "GPU auto-detectada (NVIDIA, AMD, Intel, Apple Silicon); ~2–3× más rápido que CPU en cargas de inferencia representativas" -- speed claim: credit corrected to changelog, "CPU speed" wording, or repeat removed
+- [es] "GPU auto-detectada; ~2–3× más rápido que CPU solo en cargas de inferencia representativas, según el README." -- speed claim: credit corrected to changelog, "CPU speed" wording, or repeat removed
+- [es] "PromptQuorum no ha probado MinerU en condiciones reales. Toda la información proviene de github.com/opendatalab/MinerU y" -- stale check/release date
+- [es] "**Formatos de entrada:** PDF, DOCX, PPTX, XLSX, HTML, EPUB e imágenes." -- input formats extended per documentation, flash-tier limit added
+- [es] "**Formatos de salida:** Markdown, HTML, LaTeX, DOCX y EPUB (entre los destinos de exportación citados en el README; segú" -- attribution corrected: README text no longer words it this way (now docs/changelog/project)
+- [es] "**GPU auto-detectada:** NVIDIA, AMD, Intel, Apple Silicon; ~2–3× la velocidad de la CPU en cargas de inferencia represen" -- speed claim: credit corrected to changelog, "CPU speed" wording, or repeat removed
+- [es] "Requiere Python 3.11–3.14. MinerU es una biblioteca Python y CLI. El proyecto también enlaza una versión web alojada (mi" -- "no desktop installer" is wrong (mineru.net/client)
+- [es] "Según su README, MinerU produce LaTeX y fusiona tablas inter-página; consulta la documentación de Docling y Marker para " -- misleading MCP advice: OpenDataLab ships mineru-open-mcp (cloud API); attribution corrected (README does not say this)
+- [es] "No. Funciona en CPU. La GPU se detecta automáticamente en NVIDIA, AMD, Intel y Apple Silicon; el README indica aproximad" -- speed claim: credit corrected to changelog, "CPU speed" wording, or repeat removed
+- [es] "Markdown, HTML, LaTeX, DOCX y EPUB (entre los destinos de exportación citados en el README; según el README, cada CLI/AP" -- attribution corrected: README text no longer words it this way (now docs/changelog/project)
+- [es] "El README no describe un servidor MCP para v4.2.2. Para MCP, considera Docling (paquete independiente docling-mcp)." -- stale version 4.2.2 (latest 4.4.6); misleading MCP advice: OpenDataLab ships mineru-open-mcp (cloud API)
+- [es] "v4.2.2, lanzada el 13 de noviembre de 2026 (GitHub Releases). Verificado el 15 de noviembre de 2026." -- stale version 4.2.2 (latest 4.4.6); stale check/release date
+- [es] "[github.com/opendatalab/MinerU](https://github.com/opendatalab/MinerU) (consultado 2026-11-15)." -- stale check/release date
+- [es] "[opendatalab.com](https://opendatalab.com) (consultado 2026-11-15)." -- stale check/release date; description corrected to organisation website
+- [pt] "Avaliação MinerU: analisador, Apache 2.0 com condições" -- SEO title now names what the tool does (title-variant table)
+- [pt] "MinerU é uma biblioteca Python com código-fonte público, mantida pelo OpenDataLab e distribuída sob a MinerU Open Source" -- stale check/release date
+- [pt] "**MinerU (${st.pt('mineru')} estrelas no GitHub) converte PDF, DOCX, PPTX, XLSX, HTML, EPUB e imagens para Markdown, HTM" -- lead rewritten: 25-50 word first-screen rule; desktop client now carries its data-handling caveat; backticks not allowed in page text
+- [pt] "MinerU é uma escolha sólida se precisar de Markdown e LaTeX com fusão de tabelas entre páginas. Funciona localmente, sup" -- misleading MCP advice: OpenDataLab ships mineru-open-mcp (cloud API)
+- [pt] "GPU auto-detectada (NVIDIA, AMD, Intel, Apple Silicon); ~2–3× mais rápido que CPU em cargas de inferência representativa" -- speed claim: credit corrected to changelog, "CPU speed" wording, or repeat removed
+- [pt] "GPU auto-detectada; ~2–3× mais rápido que apenas CPU em cargas de inferência representativas, segundo o README." -- speed claim: credit corrected to changelog, "CPU speed" wording, or repeat removed
+- [pt] "O PromptQuorum não testou o MinerU. Todas as informações provêm de github.com/opendatalab/MinerU e opendatalab.com, cons" -- stale check/release date
+- [pt] "**Formatos de entrada:** PDF, DOCX, PPTX, XLSX, HTML, EPUB e imagens." -- input formats extended per documentation, flash-tier limit added
+- [pt] "**Formatos de saída:** Markdown, HTML, LaTeX, DOCX e EPUB (entre os destinos de exportação citados no README; segundo o " -- attribution corrected: README text no longer words it this way (now docs/changelog/project)
+- [pt] "**GPU auto-detectada:** NVIDIA, AMD, Intel, Apple Silicon; ~2–3× a velocidade da CPU em cargas de inferência representat" -- speed claim: credit corrected to changelog, "CPU speed" wording, or repeat removed
+- [pt] "Requer Python 3.11–3.14. MinerU é uma biblioteca Python e CLI. O projeto também aponta uma versão web hospedada (mineru." -- "no desktop installer" is wrong (mineru.net/client)
+- [pt] "Segundo o README, o MinerU produz LaTeX e funde tabelas entre páginas; consulte a documentação do Docling e do Marker pa" -- misleading MCP advice: OpenDataLab ships mineru-open-mcp (cloud API); attribution corrected (README does not say this)
+- [pt] "Não. Funciona em CPU. A GPU é detectada automaticamente em NVIDIA, AMD, Intel e Apple Silicon; o README indica aproximad" -- speed claim: credit corrected to changelog, "CPU speed" wording, or repeat removed
+- [pt] "Markdown, HTML, LaTeX, DOCX e EPUB (entre os destinos de exportação citados no README; segundo o README, cada CLI/API of" -- attribution corrected: README text no longer words it this way (now docs/changelog/project)
+- [pt] "O README não descreve um servidor MCP para a v4.2.2. Para MCP, considere o Docling (pacote separado docling-mcp)." -- stale version 4.2.2 (latest 4.4.6); misleading MCP advice: OpenDataLab ships mineru-open-mcp (cloud API)
+- [pt] "v4.2.2, lançada em 13 de novembro de 2026 (GitHub Releases). Verificado em 15/11/2026." -- stale version 4.2.2 (latest 4.4.6); stale check/release date
+- [pt] "[github.com/opendatalab/MinerU](https://github.com/opendatalab/MinerU) (consultado 15/11/2026)." -- stale check/release date
+- [pt] "[opendatalab.com](https://opendatalab.com) (consultado 15/11/2026)." -- stale check/release date; description corrected to organisation website
+- [ar] "مراجعة MinerU: محلّل بترخيص Apache 2.0 وشروط إضافية" -- SEO title now names what the tool does (title-variant table)
+- [ar] "MinerU مكتبة Python ذات شيفرة مصدرية متاحة يصونها OpenDataLab وتُوزَّع بموجب MinerU Open Source License (مبنية على Apach" -- stale check/release date
+- [ar] "**MinerU (${st.ar('mineru')} نجمة على GitHub) يحوّل PDF وDOCX وPPTX وXLSX وHTML وEPUB والصور إلى Markdown وHTML وLaTeX و" -- lead rewritten: 25-50 word first-screen rule; desktop client now carries its data-handling caveat; backticks not allowed in page text
+- [ar] "MinerU مناسب إذا احتجت إلى Markdown وLaTeX مع دمج الجداول عبر الصفحات. يعمل محليًا، يدعم GPU، ومجاني ما دام استخدامك ضمن" -- misleading MCP advice: OpenDataLab ships mineru-open-mcp (cloud API)
+- [ar] "GPU تلقائي (NVIDIA/AMD/Intel/Apple Silicon)؛ ~2–3× أسرع من CPU فقط في أحمال استدلال تمثيلية، بحسب README." -- speed claim: credit corrected to changelog, "CPU speed" wording, or repeat removed
+- [ar] "GPU تلقائي (NVIDIA/AMD/Intel/Apple Silicon)؛ ~2–3× أسرع من CPU في أحمال استدلال تمثيلية، بحسب README." -- speed claim: credit corrected to changelog, "CPU speed" wording, or repeat removed
+- [ar] "لم يختبر PromptQuorum MinerU بشكل عملي. جميع المعلومات مصدرها github.com/opendatalab/MinerU وopendatalab.com، تاريخ المر" -- stale check/release date
+- [ar] "**صيغ الإخراج:** Markdown وHTML وLaTeX وDOCX وEPUB (من بين أهداف التصدير المذكورة في README؛ ويذكر README أن كل CLI/API " -- attribution corrected: README text no longer words it this way (now docs/changelog/project)
+- [ar] "**GPU تلقائي:** NVIDIA/AMD/Intel/Apple Silicon؛ ~2–3× أسرع من CPU في أحمال استدلال تمثيلية، بحسب README." -- speed claim: credit corrected to changelog, "CPU speed" wording, or repeat removed
+- [ar] "يتطلب Python 3.11–3.14. MinerU مكتبة Python وأداة CLI. يشير المشروع أيضًا إلى نسخة ويب مستضافة (mineru.net)، ولا يصف REA" -- "no desktop installer" is wrong (mineru.net/client)
+- [ar] "يذكر README الخاص بـ MinerU إخراج LaTeX ودمج الجداول عبر الصفحات؛ راجع وثائق Docling وMarker للتحقق من الميزات نفسها قبل" -- misleading MCP advice: OpenDataLab ships mineru-open-mcp (cloud API); attribution corrected (README does not say this)
+- [ar] "لا. يعمل على CPU. يُكتشف GPU تلقائيًا على NVIDIA وAMD وIntel وApple Silicon؛ ويذكر README نحو 2–3× سرعة CPU في أحمال است" -- speed claim: credit corrected to changelog, "CPU speed" wording, or repeat removed
+- [ar] "Markdown وHTML وLaTeX وDOCX وEPUB (من بين أهداف التصدير المذكورة في README؛ ويذكر README أن كل CLI/API يتيح مجموعة فرعية" -- attribution corrected: README text no longer words it this way (now docs/changelog/project)
+- [ar] "لا يصف README خادم MCP للإصدار v4.2.2. للتكامل مع MCP فكِّر في Docling (حزمة docling-mcp المنفصلة)." -- stale version 4.2.2 (latest 4.4.6); misleading MCP advice: OpenDataLab ships mineru-open-mcp (cloud API)
+- [ar] "v4.2.2، صدر 13 نوفمبر 2026 (GitHub Releases). تم التحقق في 15 نوفمبر 2026." -- stale version 4.2.2 (latest 4.4.6); stale check/release date
+- [ar] "[github.com/opendatalab/MinerU](https://github.com/opendatalab/MinerU) (تاريخ المراجعة 2026-11-15)." -- stale check/release date
+- [ar] "[opendatalab.com](https://opendatalab.com) (تاريخ المراجعة 2026-11-15)." -- stale check/release date; description corrected to organisation website
+- [ko] "MinerU 리뷰: Apache 2.0 기반 맞춤 라이선스" -- SEO title now names what the tool does (title-variant table)
+- [ko] "MinerU는 OpenDataLab이 유지 관리하는 소스 공개 Python 라이브러리로, MinerU Open Source License(Apache 2.0에 추가 조건을 더한 라이선스)로 배포되며, PDF·DOCX" -- stale check/release date
+- [ko] "**MinerU(GitHub 별 ${st.ko('mineru')}개)는 PDF·DOCX·PPTX·XLSX·HTML·EPUB·이미지를 Markdown·HTML·LaTeX·DOCX·EPUB으로 변환합니다; 기본적으로 로" -- lead rewritten: 25-50 word first-screen rule; desktop client now carries its data-handling caveat; backticks not allowed in page text
+- [ko] "Markdown과 LaTeX 출력 및 페이지 간 표 병합이 필요하다면 MinerU가 적합합니다. 로컬 실행, GPU 지원, 라이선스 기준치 이하에서는 무료(MinerU Open Source License, Apach" -- misleading MCP advice: OpenDataLab ships mineru-open-mcp (cloud API)
+- [ko] "페이지 간 표 병합 및 인용용 블록 수준 위치 정보(README 기재)." -- attribution corrected: README text no longer words it this way (now docs/changelog/project)
+- [ko] "GPU 자동 감지(NVIDIA/AMD/Intel/Apple Silicon); README에 따르면 대표적인 추론 워크로드에서 CPU 대비 약 2–3배 속도." -- speed claim: credit corrected to changelog, "CPU speed" wording, or repeat removed
+- [ko] "GPU 자동 감지; README에 따르면 대표적인 추론 워크로드에서 CPU 대비 약 2–3배 속도." -- speed claim: credit corrected to changelog, "CPU speed" wording, or repeat removed
+- [ko] "PromptQuorum은 MinerU를 직접 테스트하지 않았습니다. 모든 정보는 github.com/opendatalab/MinerU와 opendatalab.com(2026년 11월 15일 조회)을 기반으로 합니다." -- stale check/release date
+- [ko] "**출력 형식:** Markdown(기본)·HTML·LaTeX·DOCX·EPUB(README에 기재된 내보내기 대상 중 일부이며, README에 따르면 각 CLI/API는 그중 일부만 제공)." -- attribution corrected: README text no longer words it this way (now docs/changelog/project)
+- [ko] "**GPU 자동 감지:** NVIDIA/AMD/Intel/Apple Silicon; README에 따르면 대표적인 추론 워크로드에서 CPU 대비 약 2–3배 속도." -- speed claim: credit corrected to changelog, "CPU speed" wording, or repeat removed
+- [ko] "Python 3.11–3.14 필요. MinerU는 Python 라이브러리 및 CLI입니다. 프로젝트는 호스팅 웹 버전(mineru.net)도 안내하지만, README에는 데스크톱 설치 프로그램에 대한 설명이 없습니" -- "no desktop installer" is wrong (mineru.net/client)
+- [ko] "MinerU의 README에는 LaTeX 출력과 페이지 간 표 병합이 기재되어 있습니다. 선택하기 전에 Docling과 Marker 문서에서 같은 기능이 있는지 확인하세요. Docling은 별도 패키지 docling" -- misleading MCP advice: OpenDataLab ships mineru-open-mcp (cloud API); attribution corrected (README does not say this)
+- [ko] "아니요. CPU에서 동작하며, GPU는 NVIDIA/AMD/Intel/Apple Silicon에서 자동 감지됩니다. README는 대표적인 추론 워크로드에서 CPU 대비 약 2–3배 속도라고 밝히며, 실제 속도는 하" -- speed claim: credit corrected to changelog, "CPU speed" wording, or repeat removed
 - [ko] "Python 3.11–3.14 환경에서 `pip install mineru` 실행. 가상 환경 권장." -- backticks not allowed in page text
-- [ko] "Markdown(기본)·HTML·LaTeX·DOCX·EPUB(README에 기재된 내보내기 대상 중 일부이며, README에 따르면 각 CLI/API는 그중 일부만 제공)." -- README text no longer words it this way; credit moved to project documentation or changelog, or fact updated
-- [ko] "README에는 v4.2.2의 MCP 서버에 대한 설명이 없습니다. MCP 통합은 Docling(별도 패키지 docling-mcp)을 고려하세요." -- stale version 4.2.2 (verified wrong: latest is 4.4.6)
-- [ko] "여러 PDF 페이지에 걸친 표를 감지해 출력에서 하나의 표로 재구성합니다(README 기재)." -- README text no longer words it this way; credit moved to project documentation or changelog, or fact updated
-- [ko] "v4.2.2, 2026년 11월 13일 릴리스(GitHub Releases). 2026년 11월 15일 확인." -- stale version 4.2.2 (verified wrong: latest is 4.4.6); stale check/release/modified date
-- [ko] "[github.com/opendatalab/MinerU](https://github.com/opendatalab/MinerU) (2026-11-15 조회)." -- stale check/release/modified date
-- [ko] "[opendatalab.com](https://opendatalab.com) (2026-11-15 조회)." -- stale check/release/modified date
-- [header comment] "// Facts from ... README + opendatalab.com, read 2026-11-15" -- stale sources and read date
-- [de, fr, ja, zh, es, pt, ar, ko] TL;DR "items: [" plus licence line (16 diff lines) -- layout only: the first item moved onto the "items: [" line, text unchanged
+- [ko] "Markdown(기본)·HTML·LaTeX·DOCX·EPUB(README에 기재된 내보내기 대상 중 일부이며, README에 따르면 각 CLI/API는 그중 일부만 제공)." -- attribution corrected: README text no longer words it this way (now docs/changelog/project)
+- [ko] "README에는 v4.2.2의 MCP 서버에 대한 설명이 없습니다. MCP 통합은 Docling(별도 패키지 docling-mcp)을 고려하세요." -- stale version 4.2.2 (latest 4.4.6); misleading MCP advice: OpenDataLab ships mineru-open-mcp (cloud API)
+- [ko] "여러 PDF 페이지에 걸친 표를 감지해 출력에서 하나의 표로 재구성합니다(README 기재)." -- attribution corrected: README text no longer words it this way (now docs/changelog/project)
+- [ko] "v4.2.2, 2026년 11월 13일 릴리스(GitHub Releases). 2026년 11월 15일 확인." -- stale version 4.2.2 (latest 4.4.6); stale check/release date
+- [ko] "[github.com/opendatalab/MinerU](https://github.com/opendatalab/MinerU) (2026-11-15 조회)." -- stale check/release date
+- [ko] "[opendatalab.com](https://opendatalab.com) (2026-11-15 조회)." -- stale check/release date; description corrected to organisation website
 
 ## Query coverage (local build, 2026-12-18, 27 queries, 8 locales; ar has no queries)
 
 Gaps left, all on queries too thin to drive a change: en "mineru llm", "mineru vs docling"; de "mineru macos"; ko "mineru 유료야"; zh "mineru marker docling 对比 pdf解析". Weak (B): en github/local/ocr, fr license, ja python.
 
-## Review fixes (2026-12-18): removed or replaced text, all 9 locales
-- [all 9] "no MCP server, use Docling's docling-mcp" (quickAnswer, FAQ, EN JSON-LD, comparison FAQ sentence) -- misleading: OpenDataLab ships mineru-open-mcp in MinerU-Ecosystem (cloud API)
-- [all 9] lead clause "or use the desktop client" -- sat next to "parses locally" without the data-handling caveat
-- [de, fr, es, pt, ar, zh] "2-3x faster" wording -- changelog says about 2-3x CPU speed
-- [8 non-EN] opendatalab.com "project website" description -- it is the organisation's data platform
-- [zh] demo link moved to the /zh/ demo
-- [all 9, local-pdf-parsers-compared] MinerU last update 2026-11-13 -- stale; number-only check, no verdict depends on it
+## Other changes not counted as removed lines (short strings or links)
+- [zh] demo link "https://opendatalab.github.io/MinerU/demo/" -> "/MinerU/zh/demo/" -- Chinese demo exists
+- [all 9, local-pdf-parsers-compared] MinerU last update 2026-11-13 -> 2026-12-18 -- stale date; number-only
