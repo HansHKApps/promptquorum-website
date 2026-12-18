@@ -16,18 +16,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-22',
-    dateModified: '2026-11-09',
-    next_refresh_due: '2027-04-19',
+    dateModified: '2026-12-18',
+    next_refresh_due: '2027-06-18',
     theme: 'Overview & Reference',
     title: 'Best Laptops for Running Local LLMs: Buying Guide 2026',
     seoTitle: 'Best Laptop for Local LLMs 2026: MacBook to ThinkPad',
     intro:
-      'Most laptop advice for local LLMs starts with the GPU and stops there. The number that actually decides which model fits is memory: VRAM on a Windows gaming laptop, or unified memory on Apple Silicon — and a model that does not fit in memory either fails to load or crawls on swap. This guide compares four laptop families across three buying styles: an Apple MacBook Pro for the most memory in a portable body, a Lenovo ThinkPad or ASUS ROG gaming laptop for NVIDIA GPU speed, and a Framework Laptop 16 for repairability and upgrades. Expect a portable machine to run 20-30% slower than a desktop with the same chip because of thermal limits. Memory shortages have pushed laptop prices up through 2026, so treat every price here as a range and confirm the current price before you buy.',
+      'Most laptop advice for local LLMs starts with the GPU and stops there. The number that actually decides which model fits is memory: VRAM on a Windows gaming laptop, or unified memory on Apple Silicon — and a model that does not fit in memory either fails to load or crawls on swap. This guide compares five laptop families across three buying styles: an Apple MacBook Pro for the most memory in a portable body, a Lenovo ThinkPad or ASUS ROG gaming laptop for NVIDIA GPU speed, and a Framework Laptop 16 for repairability and upgrades. Expect a portable machine to run 20-30% slower than a desktop with the same chip because of thermal limits. Memory shortages have pushed laptop prices up through 2026, so treat every price here as a range and confirm the current price before you buy. NVIDIA RTX Spark laptops, on sale since October 2026, are covered as a fifth family: Windows laptops with up to 128 GB of unified memory.',
     metaDescription:
       'Best laptop for local LLMs in 2026: MacBook Pro M5 Pro/Max, ThinkPad, ASUS ROG, Framework 16. RAM, VRAM and unified memory needs, compared by buying style.',
     heroImage: '/images/best-laptops-local-llm-2026-comparison-table-hero-en.webp',
     twitterDescription:
-      'MacBook Pro, ThinkPad, ASUS ROG, Framework 16 — four laptop families for local LLMs, one rule: buy for memory. VRAM or unified memory decides the model that fits, not the GPU name.',
+      'MacBook Pro, ThinkPad, ASUS ROG, Framework 16 — five laptop families for local LLMs, one rule: buy for memory. VRAM or unified memory decides the model that fits, not the GPU name.',
     affiliateDisclosure: true,
     affiliatePage: true,
     current_models_mentioned: [
@@ -36,12 +36,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Qwen3 8B',
       'Llama 3.1 8B',
       'Gemma 3 12B',
+      'gpt-oss:20b',
+      'Qwen3.6-35B-A3B',
     ],
     current_hardware_mentioned: [
       'Apple MacBook Pro (Apple Silicon)',
       'Lenovo ThinkPad with NVIDIA RTX GPU',
       'ASUS ROG gaming laptop with NVIDIA RTX GPU',
       'Framework Laptop 16',
+      'NVIDIA RTX Spark laptop (up to 128 GB unified memory)',
     ],
     audience:
       'Buyers choosing a laptop specifically to run local LLMs, deciding by buying style — most portable memory, NVIDIA GPU speed, or repairable hardware — and by the largest model they need to run.',
@@ -56,19 +59,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'framework laptop 16 local llm',
     ],
     leadAnswerBlock:
-      '**The best laptop for local LLMs is the one with enough memory for your target model, not the one with the fastest GPU. A MacBook Pro with large unified memory runs the biggest models portably, a high-VRAM gaming laptop is among the faster options for 7B-13B models, and a Framework Laptop 16 is the repairable choice.**',
+      '**The best laptop for local LLMs has enough memory for your target model, not the fastest GPU. A MacBook Pro fits the biggest models portably, a high-VRAM gaming laptop is among the faster 7B-13B options.**',
     quickAnswerTop: {
       en: {
         question: 'What laptop should I buy for running local LLMs in 2026?',
         answer:
           'Buy for memory first, then speed. An Apple MacBook Pro with large unified memory fits the biggest models in a portable, efficient body. A Lenovo ThinkPad or ASUS ROG gaming laptop with a high-VRAM NVIDIA RTX GPU is among the faster options for 7B-13B inference when plugged in, depending on the exact GPU and cooling. A Framework Laptop 16 is the pick for repairability and upgrades. Expect 20-30% less speed than a desktop. Laptop prices change with model cycles, so check the current price.',
         bullets: [
-          'Most portable memory: Apple MacBook Pro with large unified memory — biggest models, best battery',
+          'Most portable memory: Apple MacBook Pro with large unified memory — biggest models, long battery life',
           'Faster 7B-13B option: gaming laptop (ThinkPad or ASUS ROG) with a high-VRAM NVIDIA RTX GPU',
           'Repairable pick: Framework Laptop 16 — upgradeable RAM and storage',
           'Plan for 8 GB minimum, 16 GB+ recommended; expect 20-30% less speed than a desktop',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -80,6 +83,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Apple MacBook Pro', anchor: '#family-macbook' },
       { label: 'Lenovo ThinkPad and Workstation Laptops', anchor: '#family-thinkpad' },
       { label: 'ASUS ROG and Gaming Laptops', anchor: '#family-rog' },
+      { label: 'RTX Spark and Ryzen AI Max+', anchor: '#family-rtx-spark' },
       { label: 'Framework Laptop 16', anchor: '#family-framework' },
       { label: 'How Much Memory Do You Need?', anchor: '#memory-needs' },
       { label: 'Decision Flowchart', anchor: '#decision-flowchart' },
@@ -94,10 +98,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          '**Memory is the binding constraint, not the GPU name.** A model that does not fit in VRAM or unified memory either fails to load or spills to swap and becomes too slow for interactive use. Buy for the memory your target model needs, then optimize speed.',
+          '**Memory is the binding constraint, not the GPU name.** A model that does not fit in VRAM or unified memory fails to load or crawls on swap. Buy for the memory your target model needs first, then speed.',
           '**Most portable memory: an Apple MacBook Pro.** Apple Silicon shares one unified memory pool between CPU and GPU, so a configuration with large memory fits bigger models than a comparable gaming laptop — typically with better battery efficiency than a comparable gaming laptop (vendor figures vary by workload).',
           '**Faster 7B-13B: a high-VRAM NVIDIA gaming laptop.** A Lenovo ThinkPad workstation or ASUS ROG laptop with an RTX GPU is among the faster options for 7B-13B inference when plugged in, depending on the exact GPU and cooling. The current RTX 50-series laptop GPUs carry 8 GB (RTX 5070), 12 GB (RTX 5070 Ti), 16 GB (RTX 5080) or 24 GB (RTX 5090) of VRAM; a previous-generation RTX 4060 (8 GB) laptop has an estimated 34-44 tok/s on an 8B model such as Qwen3 8B (PromptQuorum estimate derived from memory bandwidth, not a lab measurement; see our laptop guide).',
           '**Repairable pick: the Framework Laptop 16.** It has upgradeable RAM and storage and a modular design, so you can raise memory later instead of replacing the whole machine — a hedge against outgrowing your first configuration.',
+          '**Large models on Windows: RTX Spark and Ryzen AI Max+.** Since October 2026, NVIDIA RTX Spark laptops (up to 128 GB of unified memory, from $2,599 per NVIDIA) and AMD Ryzen AI Max+ laptops (up to 96 GB assignable on the HP ZBook Ultra G1a 14) give Windows buyers a unified-memory option for models that do not fit in 24 GB of laptop VRAM.',
           '**Memory minimums:** 8 GB runs 7B models at Q4_K_M, 16 GB runs 13B comfortably, and large MacBook Pro configurations reach much larger models. Always leave 2-4 GB of headroom for the operating system. On a Mac, macOS needs at least 8 GB of the shared pool, so a 16 GB MacBook leaves about 8 GB for the model and a 13B model wants 24 GB.',
           '**Expect a desktop gap.** A laptop runs roughly 20-30% slower than a desktop with the same chip because thermal limits keep clock speeds down under sustained load.',
           '**Battery changes everything on Windows.** A gaming laptop typically disables or throttles the discrete GPU on battery, dropping inference to a crawl — plan to run plugged in. Apple Silicon stays usable on battery and is far more efficient.',
@@ -112,6 +117,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Lenovo ThinkPad / workstation:** durable build with an NVIDIA RTX GPU option — strong for plugged-in 7B-13B inference.',
           '**ASUS ROG gaming laptop:** high-VRAM RTX GPU with gaming-grade cooling — among the faster 7B-13B options when on AC power, depending on the exact GPU and cooling.',
           '**Framework Laptop 16:** modular, repairable design with upgradeable RAM and storage — buy memory you can raise later.',
+          '**NVIDIA RTX Spark / Ryzen AI Max+ laptop:** unified memory up to 128 GB on Windows — the alternative to a MacBook Pro for models beyond 24 GB.',
           '**Memory rule at Q4_K_M:** 8 GB runs 7B models, 16 GB runs 13B; always keep 2-4 GB free for the OS (on a Mac: 8 GB for macOS, so 13B wants 24 GB).',
           '**Speed reference:** an 8B model (Qwen3 8B, 5.2 GB file) runs an estimated 8-15 tok/s on a laptop CPU with dual-channel RAM, 13-26 tok/s on an Apple M3 to M5 and 34-44 tok/s on a previous-generation RTX 4060 laptop GPU (PromptQuorum estimates derived from memory bandwidth, not lab measurements).',
           '**Desktop gap:** expect roughly 20-30% lower sustained speed on a laptop than a desktop with the same chip, due to thermal throttling.',
@@ -145,7 +151,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       comparisonTable: {
         id: 'comparison-table',
-        title: 'How the Four Laptop Families Compare for Local LLMs',
+        title: 'How the Five Laptop Families Compare for Local LLMs',
         content:
           'Speed figures are estimates reused from our on-site laptop guide, derived from memory bandwidth and not lab measurements — an 8B model (Qwen3 8B) runs an estimated 8-15 tok/s on a laptop CPU, 13-26 tok/s on an Apple M3 to M5, and 34-44 tok/s on a previous-generation RTX 4060 laptop GPU. The "best for" column reflects buying style, not a single SKU. Prices are expressed as ranges — a DRAM shortage has pushed laptop prices up through 2026, so confirm before buying.',
         snippetBlocks: [
@@ -164,7 +170,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Laptop family': 'Apple MacBook Pro',
             'Memory model': 'Unified memory (CPU + GPU shared)',
             '8B speed (est., reused)': '13-26 tok/s on Apple M3 to M5 (est.)',
-            'Best for': 'Biggest models portably, best battery life',
+            'Best for': 'Biggest models portably, long battery life',
             'Price range': 'Mid to premium; check current price',
           },
           {
@@ -180,6 +186,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '8B speed (est., reused)': '34-44 tok/s on a previous-gen RTX 4060 GPU (est.)',
             'Best for': 'Among the faster 7B-13B options on AC power',
             'Price range': 'Mid range; check current price',
+          },
+          {
+            'Laptop family': 'NVIDIA RTX Spark / Ryzen AI Max+ laptop',
+            'Memory model': 'Unified memory (CPU + GPU shared), up to 128 GB',
+            '8B speed (est., reused)': 'No 8B figure; StorageReview: 89.5 tok/s on Qwen3.6-35B-A3B (different test suite)',
+            'Best for': 'Large models on Windows',
+            'Price range': 'From $2,599 (NVIDIA); check current price',
           },
           {
             'Laptop family': 'Framework Laptop 16',
@@ -205,6 +218,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Your situation': 'I want to repair and upgrade the laptop myself over time', 'Buy this': 'Framework Laptop 16' },
           { 'Your situation': 'I mostly run 7B models and want a balanced everyday laptop', 'Buy this': 'MacBook Pro with mid-range unified memory' },
           { 'Your situation': 'I am unsure and want the safest first laptop', 'Buy this': 'Apple MacBook Pro — best balance of memory, efficiency, and battery' },
+          { 'Your situation': 'I want large models on Windows instead of a Mac', 'Buy this': 'NVIDIA RTX Spark or Ryzen AI Max+ laptop with 64-128 GB of unified memory' },
         ],
       },
       familyMacbook: {
@@ -217,6 +231,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Use a MacBook Pro if** you want one portable laptop for the biggest models, value battery life, and prefer a quiet machine that does not need to be plugged in to run inference.',
           '**Reused speed data:** an 8B model runs an estimated 13-26 tok/s on an Apple M3 to M5 (100 to 153 GB/s unified-memory bandwidth, per Apple; PromptQuorum estimate, not a lab measurement), and an M5 Pro (307 GB/s) or M5 Max (up to 614 GB/s) is faster; a configuration with large unified memory fits 13B models entirely in fast memory.',
           '**Know the chip tiers:** per Apple\'s specifications, the M5 Pro tops out at 64 GB of unified memory (307 GB/s bandwidth) and the M5 Max reaches 128 GB (460-614 GB/s depending on GPU cores) — the M5 Max 128 GB is the configuration for 70B-class models. Base-chip M5 models stop at 32 GB.',
+          '**New base chip, M6:** per Apple\'s 27 October 2026 announcement, the 14-inch MacBook Pro with M6 starts at $1,999 and ships from 6 November 2026; Apple\'s specifications list 16, 24 or 32 GB of unified memory at up to 170 GB/s, and Apple claims up to 1.3x faster LLM prompt processing than the 14-inch M5 model (Apple\'s own test). For more than 32 GB you still choose an M5 Pro (up to 64 GB) or an M5 Max (up to 128 GB).',
           '**Configure carefully:** unified memory cannot be upgraded after purchase. Buy as much memory as your budget allows — it is the spec that decides your largest model permanently.',
           '**Why skip it:** for faster 7B-13B inference on AC power, a high-VRAM NVIDIA gaming laptop is often quicker; and a MacBook Pro is not user-repairable.',
         ],
@@ -285,6 +300,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Reused speed data:** a previous-generation RTX 4060 (8 GB) laptop has an estimated 34-44 tok/s on an 8B model such as Qwen3 8B (PromptQuorum estimate derived from memory bandwidth, not a lab measurement); current RTX 50-series laptops range from 8 GB (RTX 5070) to 24 GB (RTX 5090) of VRAM, and a 12 GB card runs 13B comfortably. Better cooling delays thermal throttling, which sets in after sustained generation (how soon depends on the laptop\'s cooling design).',
           '**Configure for memory:** choose at least 16 GB of system RAM and a 12 GB-VRAM GPU for 13B headroom; an 8 GB-VRAM model is fine if 7B is your ceiling.',
           '**Large-model alternative:** the ASUS ROG Flow Z13 uses an AMD Ryzen AI Max+ 395 with up to 128 GB of unified memory, so it can load models far larger than any 24 GB-VRAM laptop GPU — but its memory bandwidth is lower than an M5 Max, so expect slower generation; community reports of a 120B-class model at only a few tokens per second are not independent benchmarks.',
+          '**Power mode matters:** Computing for Geeks reports, citing a public CUDA benchmark scoreboard, that on the HP Omen Max 16 (RTX 5090), token generation at 140-160 W stayed within 1 to 4 percent of the 175 W result, while the 95 W power mode was about 28 percent slower. Check the laptop\'s power setting before you compare speeds.',
           '**Why skip it:** the discrete GPU is disabled or throttled on battery, dropping inference to a crawl; and fan noise and battery drain are noticeably higher than a MacBook Pro.',
         ],
         callouts: [
@@ -308,6 +324,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+      familyRtxSpark: {
+        id: 'family-rtx-spark',
+        title: 'NVIDIA RTX Spark and Ryzen AI Max+ Laptops: Large Memory on Windows',
+        content:
+          '**NVIDIA RTX Spark laptops, on sale since October 2026, and AMD Ryzen AI Max+ laptops are the Windows route to models that do not fit in a 24 GB laptop GPU.** Both share one pool of unified memory between CPU and GPU, so the model size is limited by that pool and not by a separate VRAM figure.',
+        items: [
+          '**What it is:** per NVIDIA\'s 16 October 2026 announcement, RTX Spark combines a Blackwell RTX GPU and a Grace CPU with up to 128 GB of unified memory; laptops come from ASUS, Dell, HP, Lenovo, Microsoft and MSI. NVIDIA lists Windows 11 as the supported operating system and does not mention Linux for the laptops.',
+          '**Price:** NVIDIA says laptops start at $2,599, with pricing and configurations varying by region. In StorageReview\'s review the HP OmniBook Ultra 16 with 128 GB cost $6,229.99 on HP.com on 14 October 2026 and the 32 GB version $3,199.99.',
+          '**Measured speed:** StorageReview measured the 128 GB HP OmniBook Ultra 16 (RTX Spark) at 89.5 tok/s on Qwen3.6-35B-A3B and 58.0 tok/s on gpt-oss:20b, using its own RTX Spark test suite; the numbers are not comparable with its other laptop tests.',
+          '**Ryzen AI Max+ alternative:** the HP ZBook Ultra G1a 14 with a Ryzen AI Max+ PRO 395 offers up to 96 GB of assignable unified memory; StorageReview measured Gemma 3 27B at 8.96 tok/s on it. The ASUS ROG Flow Z13 covered above uses the Ryzen AI Max+ 395.',
+          '**Linux:** NVIDIA\'s pages list Windows 11 only. Computing for Geeks reports that one tested RTX Spark laptop decoded about 79 percent slower on native Linux while Windows Subsystem for Linux matched Windows speed; that is a single secondary report, so check support before you plan a Linux setup.',
+          '**Why skip it:** a 128 GB configuration is among the most expensive laptops in this guide (see the prices above), NVIDIA lists only Windows 11 for these laptops, and we found no benchmark that compares RTX Spark, Ryzen AI Max+ and MacBook Pro M5 Max on the same model and settings.',
+        ],
+        callouts: [
+          {
+            type: 'note',
+            text: 'Treat speed figures from different test suites separately: the StorageReview numbers above come from different tools and models, so they show what each laptop can do, not which one is faster.',
+          },
+        ],
+      },
       familyFramework: {
         id: 'family-framework',
         title: 'Framework Laptop 16: The Repairable, Upgradeable Pick',
@@ -319,6 +355,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Memory advantage:** because the RAM is upgradeable, you can start with a smaller configuration for 7B models and add memory later for 13B work. Many gaming laptops and ThinkPad workstations also have socketed RAM, but the Framework Laptop 16 also has a replaceable GPU module; check the exact model\'s RAM slots.',
           '**Configure for now, plan for later:** buy enough memory for your current target model, knowing you can raise it. The graphics module is replaceable: Framework sells Laptop 16 GPU modules, so you can start with a smaller module and swap it later. Check module options, VRAM and current prices on the [Framework Laptop 16 page](https://frame.work/laptop16) before buying.',
           '**Why skip it:** if you want the absolute most unified memory in a portable body, a high-memory MacBook Pro fits larger models; and gaming laptops may offer more raw GPU speed per dollar.',
+          '**Graphics module (RTX 5070):** Framework sells the Laptop 16 RTX 5070 module with 8 GB or 12 GB of GDDR7 (up to 100 W TGP); on Framework\'s German store it was listed at €779 and €1,329 including VAT and sold out on 18 December 2026.',
         ],
         callouts: [
           {
@@ -356,6 +393,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**8 GB VRAM (RTX 5070 laptop, earlier RTX 4060 laptop):** fits any 7B model comfortably. 13B at Q4_K_M needs ~9 GB and will not fit. The practical VRAM floor for a no-frustration Windows gaming laptop AI setup.',
           '**12–16 GB VRAM (RTX 5070 Ti 12 GB, RTX 5080 16 GB):** 13B models fit comfortably; roughly 30B is possible at aggressive quantization.',
           '**24 GB VRAM (RTX 5090 laptop):** the largest VRAM on any laptop GPU — fits models up to roughly 32B at Q4_K_M, but the whole laptop is heavy, expensive and still loses a large share of its speed on battery.',
+          '**Mixture-of-experts models (about 21-22 GB at Q4):** a model such as Qwen3.6-35B-A3B has a Q4_K_M file of roughly 21-22 GB, so plan for 24 GB of VRAM or unified memory at a short context and about 32 GB for headroom (third-party calculators; estimates, not Qwen figures). That is too much for a 16 GB laptop; a 24 GB RTX 5090 laptop is borderline, and a Mac or RTX Spark laptop with 48 GB or more of unified memory fits it comfortably (32 GB is tight once the context grows).',
         ],
         snippetBlocks: [
           {
@@ -464,6 +502,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Apple MacBook Pro specifications](https://www.apple.com/macbook-pro/specs/) — official reference for Apple Silicon unified memory configurations.',
           '[Framework Laptop 16](https://frame.work/laptop16) — official reference for the modular, upgradeable RAM and GPU module design.',
           '[Notebookcheck: RAMageddon is hitting laptops](https://www.notebookcheck.net/RAMageddon-is-hitting-laptops-now-how-much-more-will-your-next-PC-cost-in-2026.1322551.0.html) — trade-press reporting on DRAM-driven laptop price increases.',
+          '[NVIDIA RTX Spark PCs Available Today](https://nvidianews.nvidia.com/news/nvidia-rtx-spark-pcs-available-today-a-new-beginning-for-windows-pcs) — NVIDIA press release of 16 October 2026: laptop makers, up to 128 GB unified memory, from $2,599, Windows.',
+          '[Apple debuts M5 Pro and M5 Max](https://www.apple.com/newsroom/2026/03/apple-debuts-m5-pro-and-m5-max-to-supercharge-the-most-demanding-pro-workflows/) — Apple newsroom, 3 March 2026: up to 64 GB and 307 GB/s (M5 Pro), up to 128 GB and 614 GB/s (M5 Max).',
+          '[StorageReview: Best laptops for local AI](https://www.storagereview.com/best/laptops-local-ai) — lab-tested laptops with tok/s and prices (page dated 12 November 2026).',
+          '[Framework Laptop 16 RTX 5070 graphics module](https://frame.work/products/laptop16-graphics-module-nvidia-geforce-rtx-5070) — official listing of the 8 GB and 12 GB modules.',
+          '[MacBook Neo technical specifications](https://www.apple.com/macbook-neo/specs/) — Apple: 8 GB unified memory.',
+          '[Apple MacBook Neo review (Tom\'s Hardware)](https://www.tomshardware.com/laptops/macbooks/apple-macbook-neo-a18-pro-review) — review with a $599 starting price.',
+          '[Best Laptops for Local LLMs (Computing for Geeks)](https://computingforgeeks.com/best-laptop-for-local-llm/) — independent guide with a model-to-memory table, a bandwidth-based speed table and power-mode notes.',
+          '[Apple introduces the new 14-inch MacBook Pro with M6](https://www.apple.com/newsroom/2026/10/apple-introduces-the-new-14-inch-macbook-pro-with-m6/) — Apple newsroom, 27 October 2026: M6 chip, $1,999 starting price, 16 GB starting unified memory.',
         ],
       },
       faq: {
@@ -472,7 +518,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'What is the best laptop for running local LLMs in 2026?',
-            a: 'There is no single best laptop — it depends on your buying style. An Apple MacBook Pro with large unified memory fits the biggest models in a portable, efficient body and is the best all-round pick. A high-VRAM NVIDIA gaming laptop, such as an ASUS ROG or a Lenovo ThinkPad workstation, is among the faster options for 7B-13B inference when plugged in, depending on the exact GPU and cooling. A Framework Laptop 16 is the pick if you want repairable, upgradeable hardware. Buy for memory first, then speed.',
+            a: 'There is no single best laptop — it depends on your buying style. An Apple MacBook Pro with large unified memory fits the biggest models in a portable, efficient body and is a strong all-round pick. A high-VRAM NVIDIA gaming laptop, such as an ASUS ROG or a Lenovo ThinkPad workstation, is among the faster options for 7B-13B inference when plugged in, depending on the exact GPU and cooling. A Framework Laptop 16 is the pick if you want repairable, upgradeable hardware. Buy for memory first, then speed.',
           },
           {
             q: 'How much RAM do I need in a laptop for local LLMs?',
@@ -504,13 +550,33 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Why are laptops for local LLMs more expensive in 2026?',
-            a: 'A DRAM shortage, driven by memory makers shifting capacity to AI data centers, has pushed laptop prices up through 2026. Trade-press reports describe price increases of roughly 15-30 percent on some Dell, Lenovo, Acer and ASUS models, and some analysts expect tight supply to last into 2027. Because memory is the spec that decides which models fit, prioritize the memory you need over other upgrades, and confirm the live price before you buy.',
+            a: 'A DRAM shortage, driven by memory makers shifting capacity to AI data centers, has pushed laptop prices up through 2026. Notebookcheck reports describe price increases of roughly 15-30 percent on some Dell, Lenovo, Acer and ASUS models, and some analysts expect tight supply to last into 2027. Because memory is the spec that decides which models fit, prioritize the memory you need over other upgrades, and confirm the live price before you buy.',
           },
           {
             q: 'Can a laptop with 128 GB of unified memory run 70B models?',
             a: 'Yes. A 70B model at Q4 quantization needs roughly 40-45 GB, so it needs a laptop with more memory than a 24 GB GPU offers. The MacBook Pro 16-inch and 14-inch with M5 Max reach 128 GB of unified memory, and AMD Ryzen AI Max+ laptops such as the ASUS ROG Flow Z13 reach 128 GB as well, with lower memory bandwidth. Expect usable but not fast generation, and check independent benchmarks for your exact model.',
           },
             { q: 'What is the best computer for running AI models locally — laptop or desktop?', a: 'A desktop wins on raw capability for the same money: you can put a 24GB card in one, run it at full power, and cool it properly. A laptop wins when the machine has to travel, at the cost of roughly 20-30% lower sustained speed. If you want one computer for running AI models locally and it must be portable, the deciding number is unified memory or VRAM, not the CPU; the family picks above are organised around that.' },
+          {
+            q: 'What is an NVIDIA RTX Spark laptop and is it good for local LLMs?',
+            a: 'RTX Spark is NVIDIA\'s Windows platform for laptops and desktops that pairs a Blackwell RTX GPU with a Grace CPU and up to 128 GB of unified memory; on 16 October 2026 NVIDIA announced laptops from ASUS, Dell, HP, Lenovo, Microsoft and MSI starting at $2,599. The large shared memory pool lets it load models that do not fit in a 24 GB laptop GPU. StorageReview measured 89.5 tok/s on Qwen3.6-35B-A3B on a 128 GB HP OmniBook Ultra 16. It runs Windows 11 only per NVIDIA, and 128 GB configurations cost far more than the starting price ($6,229.99 on HP.com on 14 October 2026).',
+          },
+          {
+            q: 'Is the MacBook Neo enough for local LLMs?',
+            a: 'Only for very small models. Apple lists the MacBook Neo with 8 GB of unified memory and 60 GB/s of memory bandwidth, and Tom\'s Hardware reports a starting price of $599. The 8 GB is shared with macOS and your apps, so only very small models are realistic; we have not measured the MacBook Neo. For 7B-13B models choose 16-24 GB or more.',
+          },
+          {
+            q: 'Which MacBook Pro is best for running local LLMs?',
+            a: 'Choose by unified memory first, then by chip. Per Apple, the M6 14-inch tops out at 32 GB, the M5 Pro at 64 GB (up to 307 GB/s) and the M5 Max at 128 GB (up to 614 GB/s). A 70B model at Q4 needs roughly 40-45 GB, so it needs an M5 Pro with 64 GB or an M5 Max; the M5 Max has about twice the memory bandwidth, which typically means faster generation. Memory cannot be upgraded after purchase, so buy the largest configuration your budget allows.',
+          },
+          {
+            q: 'What limits tokens per second on a laptop?',
+            a: 'Mostly memory bandwidth. Generating each token reads the active model weights from memory once, so the speed is capped at roughly the memory bandwidth divided by the model file size. As arithmetic, a 40 GB model file tops out near 15 tok/s on 614 GB/s (M5 Max) and near 4 tok/s on 170 GB/s (M6); real speeds are lower. That is why high-bandwidth memory and mixture-of-experts models, which read only their active experts per token, matter more than raw GPU compute.',
+          },
+          {
+            q: 'Does a longer context window use more memory on a laptop?',
+            a: 'Yes. The KV cache grows with every token of context and sits in memory next to the model. For Qwen3-8B (36 layers, 8 key-value heads and a head dimension of 128 in its Hugging Face configuration) at 16-bit precision, each token needs 2 x 36 x 8 x 128 x 2 bytes, about 144 KiB, so a 32,768-token context adds roughly 4.5 GiB on top of the model weights. Leave extra memory when you raise the context length.',
+          },
         ],
       },
       relatedReading: {
@@ -530,18 +596,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-22',
-    dateModified: '2026-11-09',
-    next_refresh_due: '2027-04-19',
+    dateModified: '2026-12-18',
+    next_refresh_due: '2027-06-18',
     theme: 'Overview & Reference',
     title: 'Die besten Laptops für lokale LLMs: Kaufberatung 2026',
     seoTitle: 'Bester Laptop für lokale LLMs 2026: MacBook bis ThinkPad',
     intro:
-      'Die meisten Laptop-Empfehlungen für lokale LLMs beginnen bei der GPU und hören dort auch wieder auf. Die Kennzahl, die tatsächlich darüber entscheidet, welches Modell passt, ist der Arbeitsspeicher: VRAM bei einem Windows-Gaming-Laptop oder Unified Memory bei Apple Silicon — und ein Modell, das nicht in den Speicher passt, lädt entweder gar nicht erst oder kriecht über Swap dahin. Dieser Leitfaden vergleicht vier Laptop-Familien anhand von drei Kaufstilen: ein Apple MacBook Pro für den meisten Arbeitsspeicher in einem portablen Gehäuse, ein Lenovo ThinkPad oder ein ASUS-ROG-Gaming-Laptop für NVIDIA-GPU-Geschwindigkeit und ein Framework Laptop 16 für Reparierbarkeit und Aufrüstbarkeit. Rechnen Sie damit, dass ein portables Gerät 20-30 % langsamer läuft als ein Desktop mit demselben Chip, weil thermische Grenzen es ausbremsen. Speicherknappheit hat die Laptop-Preise im Verlauf von 2026 nach oben getrieben, behandeln Sie daher jeden Preis hier als Spanne und prüfen Sie den aktuellen Preis, bevor Sie kaufen.',
+      'Die meisten Laptop-Empfehlungen für lokale LLMs beginnen bei der GPU und hören dort auch wieder auf. Die Kennzahl, die tatsächlich darüber entscheidet, welches Modell passt, ist der Arbeitsspeicher: VRAM bei einem Windows-Gaming-Laptop oder Unified Memory bei Apple Silicon — und ein Modell, das nicht in den Speicher passt, lädt entweder gar nicht erst oder kriecht über Swap dahin. Dieser Leitfaden vergleicht fünf Laptop-Familien anhand von drei Kaufstilen: ein Apple MacBook Pro für den meisten Arbeitsspeicher in einem portablen Gehäuse, ein Lenovo ThinkPad oder ein ASUS-ROG-Gaming-Laptop für NVIDIA-GPU-Geschwindigkeit und ein Framework Laptop 16 für Reparierbarkeit und Aufrüstbarkeit. Rechnen Sie damit, dass ein portables Gerät 20-30 % langsamer läuft als ein Desktop mit demselben Chip, weil thermische Grenzen es ausbremsen. Speicherknappheit hat die Laptop-Preise im Verlauf von 2026 nach oben getrieben, behandeln Sie daher jeden Preis hier als Spanne und prüfen Sie den aktuellen Preis, bevor Sie kaufen. NVIDIA-RTX-Spark-Laptops, seit Oktober 2026 erhältlich, werden als fünfte Familie behandelt: Windows-Laptops mit bis zu 128 GB Unified Memory.',
     metaDescription:
       'Bester Laptop für lokale LLMs 2026: MacBook Pro M5 Pro/Max, ThinkPad, ASUS ROG, Framework 16. RAM, VRAM und Unified Memory nach Kaufstil im Vergleich.',
     heroImage: '/images/best-laptops-local-llm-2026-comparison-table-hero-de.webp',
     twitterDescription:
-      'MacBook Pro, ThinkPad, ASUS ROG, Framework 16 — vier Laptop-Familien für lokale LLMs, eine Regel: nach Speicher kaufen. VRAM oder Unified Memory entscheidet über das passende Modell, nicht der GPU-Name.',
+      'MacBook Pro, ThinkPad, ASUS ROG, Framework 16 — fünf Laptop-Familien für lokale LLMs, eine Regel: nach Speicher kaufen. VRAM oder Unified Memory entscheidet über das passende Modell, nicht der GPU-Name.',
     affiliateDisclosure: true,
     current_models_mentioned: [
       'Llama 3.2 3B',
@@ -549,12 +615,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Qwen3 8B',
       'Llama 3.1 8B',
       'Gemma 3 12B',
+      'gpt-oss:20b',
+      'Qwen3.6-35B-A3B',
     ],
     current_hardware_mentioned: [
       'Apple MacBook Pro (Apple Silicon)',
       'Lenovo ThinkPad with NVIDIA RTX GPU',
       'ASUS ROG gaming laptop with NVIDIA RTX GPU',
       'Framework Laptop 16',
+      'NVIDIA RTX Spark laptop (up to 128 GB unified memory)',
     ],
     audience:
       'Käuferinnen und Käufer, die gezielt einen Laptop zum Betrieb lokaler LLMs auswählen — anhand des Kaufstils (meiste portable Speicherkapazität, NVIDIA-GPU-Geschwindigkeit oder reparierbare Hardware) und des größten Modells, das sie ausführen müssen.',
@@ -569,19 +638,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'framework laptop 16 lokales llm',
     ],
     leadAnswerBlock:
-      '**Der beste Laptop für lokale LLMs ist der mit genug Speicher für Ihr Zielmodell, nicht der mit der schnellsten GPU. Ein MacBook Pro mit großem Unified Memory führt die größten Modelle portabel aus, ein Gaming-Laptop mit viel VRAM zählt für 7B-13B-Modelle zu den schnelleren Optionen, und ein Framework Laptop 16 ist die reparierbare Wahl.**',
+      '**Der beste Laptop für lokale LLMs hat genug Speicher für Ihr Zielmodell, nicht die schnellste GPU. Ein MacBook Pro fasst die größten Modelle portabel, ein Gaming-Laptop mit viel VRAM zählt bei 7B-13B zu den schnelleren.**',
     quickAnswerTop: {
       de: {
         question: 'Welchen Laptop sollte ich 2026 für den Betrieb lokaler LLMs kaufen?',
         answer:
           'Kaufen Sie zuerst nach Speicher, dann nach Geschwindigkeit. Ein Apple MacBook Pro mit großem Unified Memory bringt die größten Modelle in ein portables, effizientes Gehäuse. Ein Lenovo ThinkPad oder ein ASUS-ROG-Gaming-Laptop mit einer NVIDIA-RTX-GPU mit viel VRAM zählt zu den schnelleren Optionen für 7B-13B-Inferenz, sofern es am Netzteil hängt (je nach genauer GPU und Kühlung). Ein Framework Laptop 16 ist die Wahl für Reparierbarkeit und Aufrüstung. Rechnen Sie mit 20-30 % weniger Geschwindigkeit als bei einem Desktop. Laptop-Preise ändern sich mit Modellzyklen, prüfen Sie also den aktuellen Preis.',
         bullets: [
-          'Meiste portable Speicherkapazität: Apple MacBook Pro mit großem Unified Memory — größte Modelle, beste Akkulaufzeit',
-          'Schnellste 7B-13B-Leistung: Gaming-Laptop (ThinkPad oder ASUS ROG) mit einer NVIDIA-RTX-GPU mit viel VRAM',
+          'Meiste portable Speicherkapazität: Apple MacBook Pro mit großem Unified Memory — größte Modelle, lange Akkulaufzeit',
+          'Eine der schnelleren 7B-13B-Optionen: Gaming-Laptop (ThinkPad oder ASUS ROG) mit einer NVIDIA-RTX-GPU mit viel VRAM',
           'Reparierbare Wahl: Framework Laptop 16 — aufrüstbarer RAM und Speicher',
           'Planen Sie mit mindestens 8 GB, empfohlen sind 16 GB+; rechnen Sie mit 20-30 % weniger Geschwindigkeit als bei einem Desktop',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -593,6 +662,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Apple MacBook Pro', anchor: '#family-macbook' },
       { label: 'Lenovo ThinkPad und Workstation-Laptops', anchor: '#family-thinkpad' },
       { label: 'ASUS ROG und Gaming-Laptops', anchor: '#family-rog' },
+      { label: 'RTX Spark und Ryzen AI Max+', anchor: '#family-rtx-spark' },
       { label: 'Framework Laptop 16', anchor: '#family-framework' },
       { label: 'Wie viel Speicher brauchen Sie?', anchor: '#memory-needs' },
       { label: 'Entscheidungsdiagramm', anchor: '#decision-flowchart' },
@@ -607,10 +677,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          '**Der Speicher ist die bindende Restriktion, nicht der GPU-Name.** Ein Modell, das nicht in den VRAM oder Unified Memory passt, lädt entweder gar nicht erst oder weicht auf Swap aus und wird zu langsam für die interaktive Nutzung. Kaufen Sie nach dem Speicher, den Ihr Zielmodell braucht, und optimieren Sie dann die Geschwindigkeit.',
+          '**Der Speicher ist die bindende Restriktion, nicht der GPU-Name.** Passt ein Modell nicht in VRAM oder Unified Memory, lädt es nicht oder wird auf Swap zu langsam. Kaufen Sie erst nach Speicher, dann nach Tempo.',
           '**Meiste portable Speicherkapazität: ein Apple MacBook Pro.** Apple Silicon teilt einen einzigen Unified-Memory-Pool zwischen CPU und GPU, sodass eine Konfiguration mit viel Speicher größere Modelle aufnimmt als ein vergleichbarer Gaming-Laptop — bei typischerweise besserer Energieeffizienz als ein vergleichbarer Gaming-Laptop (Herstellerangaben variieren je nach Arbeitslast).',
           '**Schnellere 7B-13B-Leistung: ein NVIDIA-Gaming-Laptop mit viel VRAM.** Eine Lenovo-ThinkPad-Workstation oder ein ASUS-ROG-Laptop mit einer RTX-GPU zählt zu den schnelleren Optionen für 7B-13B-Inferenz, sofern er am Netzteil hängt (je nach genauer GPU und Kühlung). Die aktuellen Laptop-GPUs der RTX-50-Serie bieten 8 GB (RTX 5070), 12 GB (RTX 5070 Ti), 16 GB (RTX 5080) oder 24 GB (RTX 5090) VRAM; ein Laptop mit der Vorgängergeneration RTX 4060 (8 GB) erreicht bei einem 8B-Modell wie Qwen3 8B geschätzt 34-44 Tok/s (PromptQuorum-Schätzung auf Basis der Speicherbandbreite, keine Labormessung; siehe unseren Laptop-Leitfaden).',
           '**Reparierbare Wahl: das Framework Laptop 16.** Es verfügt über aufrüstbaren RAM und Speicher sowie ein modulares Design, sodass Sie den Speicher später erhöhen können, statt das ganze Gerät zu ersetzen — eine Absicherung dagegen, der ersten Konfiguration zu entwachsen.',
+          '**Große Modelle unter Windows: RTX Spark und Ryzen AI Max+.** Seit Oktober 2026 bieten NVIDIA-RTX-Spark-Laptops (bis zu 128 GB Unified Memory, laut NVIDIA ab 2.599 US-Dollar) und AMD-Ryzen-AI-Max+-Laptops (beim HP ZBook Ultra G1a 14 bis zu 96 GB zuweisbar) Windows-Käufern eine Unified-Memory-Option für Modelle, die nicht in 24 GB Laptop-VRAM passen.',
           '**Speicher-Mindestwerte:** 8 GB führen 7B-Modelle bei Q4_K_M aus, 16 GB führen 13B mühelos aus, und große MacBook-Pro-Konfigurationen erreichen deutlich größere Modelle. Lassen Sie stets 2-4 GB Reserve für das Betriebssystem. Auf einem Mac benötigt macOS mindestens 8 GB des gemeinsamen Speichers: Bei einem MacBook mit 16 GB bleiben etwa 8 GB für das Modell, ein 13B-Modell braucht 24 GB.',
           '**Rechnen Sie mit einem Abstand zum Desktop.** Ein Laptop läuft etwa 20-30 % langsamer als ein Desktop mit demselben Chip, weil thermische Grenzen die Taktraten unter Dauerlast niedrig halten.',
           '**Der Akku ändert unter Windows alles.** Ein Gaming-Laptop deaktiert oder drosselt die dedizierte GPU im Akkubetrieb typischerweise, was die Inferenz auf ein Kriechtempo drückt — planen Sie den Betrieb am Netzteil ein. Apple Silicon bleibt im Akkubetrieb nutzbar und ist weitaus effizienter.',
@@ -625,6 +696,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Lenovo ThinkPad / Workstation:** robuste Bauweise mit optionaler NVIDIA-RTX-GPU — stark für 7B-13B-Inferenz am Netzteil.',
           '**ASUS-ROG-Gaming-Laptop:** RTX-GPU mit viel VRAM und Gaming-Kühlung — eine der schnelleren 7B-13B-Optionen im Netzbetrieb, je nach genauer GPU und Kühlung.',
           '**Framework Laptop 16:** modulares, reparierbares Design mit aufrüstbarem RAM und Speicher — kaufen Sie Speicher, den Sie später erhöhen können.',
+          '**NVIDIA RTX Spark / Ryzen-AI-Max+-Laptop:** Unified Memory bis 128 GB unter Windows — die Alternative zum MacBook Pro für Modelle jenseits von 24 GB.',
           '**Speicherregel bei Q4_K_M:** 8 GB führen 7B-Modelle aus, 16 GB führen 13B aus; halten Sie stets 2-4 GB für das Betriebssystem frei (beim Mac: 8 GB für macOS, ein 13B-Modell braucht also 24 GB).',
           '**Geschwindigkeitsreferenz:** ein 8B-Modell (Qwen3 8B, 5,2 GB Datei) läuft geschätzt mit 8-15 Tok/s auf einer Laptop-CPU mit Dual-Channel-RAM, 13-26 Tok/s auf einem Apple M3 bis M5 und 34-44 Tok/s auf einer Laptop-GPU der Vorgängergeneration RTX 4060 (PromptQuorum-Schätzungen auf Basis der Speicherbandbreite, keine Labormessungen).',
           '**Abstand zum Desktop:** rechnen Sie auf einem Laptop mit einer rund 20-30 % geringeren Dauergeschwindigkeit als bei einem Desktop mit demselben Chip, bedingt durch thermische Drosselung.',
@@ -634,7 +706,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'editors-choice',
         title: 'Empfehlung der Redaktion: Ein Apple MacBook Pro mit großem Unified Memory',
         content:
-          '**Für die meisten Käuferinnen und Käufer, die einen Laptop wollen, der lokale LLMs gut ausführt und dabei portabel bleibt, ist ein Apple MacBook Pro mit großem Unified Memory die ausgewogene Wahl.** Apple Silicon teilt einen einzigen Speicherpool zwischen CPU und GPU, sodass eine Konfiguration mit viel Speicher größere Modelle aufnimmt als ein Gaming-Laptop mit demselben, in VRAM und Systemspeicher aufgeteilten Speicher. Es bleibt zudem im Akkubetrieb nutzbar, während ein Gaming-Laptop seine dedizierte GPU dort typischerweise drosselt. Falls Sie gezielt eine schnellere 7B-13B-Inferenz brauchen und den Laptop am Netzteil betreiben, ist ein NVIDIA-Gaming-Laptop mit viel VRAM schneller. Falls Sie Hardware wünschen, die Sie reparieren und aufrüsten können, wählen Sie das Framework Laptop 16. Konfigurieren Sie das MacBook Pro mit so viel Unified Memory, wie Ihr Budget zulässt — der Speicher lässt sich nach dem Kauf nicht aufrüsten. Die Preise umspannen eine weite Bandbreite, prüfen Sie also den aktuellen Preis vor dem Kauf.',
+          '**Für die meisten Käuferinnen und Käufer, die einen Laptop wollen, der lokale LLMs gut ausführt und dabei portabel bleibt, ist ein Apple MacBook Pro mit großem Unified Memory die ausgewogene Wahl.** Apple Silicon teilt einen einzigen Speicherpool zwischen CPU und GPU, sodass eine Konfiguration mit viel Speicher größere Modelle aufnimmt als ein Gaming-Laptop mit demselben, in VRAM und Systemspeicher aufgeteilten Speicher. Es bleibt zudem im Akkubetrieb nutzbar, während ein Gaming-Laptop seine dedizierte GPU dort typischerweise drosselt. Falls Sie gezielt eine schnellere 7B-13B-Inferenz brauchen und den Laptop am Netzteil betreiben, ist ein NVIDIA-Gaming-Laptop mit viel VRAM oft schneller. Falls Sie Hardware wünschen, die Sie reparieren und aufrüsten können, wählen Sie das Framework Laptop 16. Konfigurieren Sie das MacBook Pro mit so viel Unified Memory, wie Ihr Budget zulässt — der Speicher lässt sich nach dem Kauf nicht aufrüsten. Die Preise umspannen eine weite Bandbreite, prüfen Sie also den aktuellen Preis vor dem Kauf.',
         callouts: [
           {
             type: 'note',
@@ -658,7 +730,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       comparisonTable: {
         id: 'comparison-table',
-        title: 'So vergleichen sich die vier Laptop-Familien für lokale LLMs',
+        title: 'So vergleichen sich die fünf Laptop-Familien für lokale LLMs',
         content:
           'Die Geschwindigkeitsangaben sind Schätzungen aus unserem Laptop-Leitfaden auf der Website, abgeleitet aus der Speicherbandbreite und keine Labormessungen — ein 8B-Modell (Qwen3 8B) läuft geschätzt mit 8-15 Tok/s auf einer Laptop-CPU, 13-26 Tok/s auf einem Apple M3 bis M5 und 34-44 Tok/s auf einer Laptop-GPU der Vorgängergeneration RTX 4060. Die Spalte „Am besten für“ spiegelt den Kaufstil wider, nicht eine einzelne SKU. Die Preise sind als Spannen angegeben — ein DRAM-Mangel hat die Laptop-Preise im Verlauf von 2026 nach oben getrieben, prüfen Sie sie also vor dem Kauf.',
         snippetBlocks: [
@@ -677,7 +749,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Laptop-Familie': 'Apple MacBook Pro',
             'Speichermodell': 'Unified Memory (CPU + GPU gemeinsam)',
             '8B-Tempo (Schätzung)': '13-26 Tok/s auf Apple M3 bis M5 (gesch.)',
-            'Am besten für': 'Größte Modelle portabel, beste Akkulaufzeit',
+            'Am besten für': 'Größte Modelle portabel, lange Akkulaufzeit',
             'Preisspanne': 'Mittel bis Premium; aktuellen Preis prüfen',
           },
           {
@@ -691,8 +763,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Laptop-Familie': 'ASUS-ROG-Gaming-Laptop',
             'Speichermodell': 'NVIDIA-RTX-VRAM + Systemspeicher',
             '8B-Tempo (Schätzung)': '34-44 Tok/s auf RTX-4060-GPU der Vorgängergen. (gesch.)',
-            'Am besten für': 'Schnellste 7B-13B-Leistung im Netzbetrieb',
+            'Am besten für': 'Eine der schnelleren 7B-13B-Optionen im Netzbetrieb',
             'Preisspanne': 'Mittlere Preisklasse; aktuellen Preis prüfen',
+          },
+          {
+            'Laptop-Familie': 'NVIDIA RTX Spark / Ryzen-AI-Max+-Laptop',
+            'Speichermodell': 'Unified Memory (CPU + GPU gemeinsam), bis 128 GB',
+            '8B-Tempo (Schätzung)': 'Kein 8B-Wert; StorageReview: 89,5 Tok/s bei Qwen3.6-35B-A3B (anderer Testaufbau)',
+            'Am besten für': 'Große Modelle unter Windows',
+            'Preisspanne': 'Ab 2.599 US-Dollar (NVIDIA); aktuellen Preis prüfen',
           },
           {
             'Laptop-Familie': 'Framework Laptop 16',
@@ -718,6 +797,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Ihre Situation': 'Ich möchte den Laptop mit der Zeit selbst reparieren und aufrüsten', 'Das sollten Sie kaufen': 'Framework Laptop 16' },
           { 'Ihre Situation': 'Ich führe überwiegend 7B-Modelle aus und möchte einen ausgewogenen Alltags-Laptop', 'Das sollten Sie kaufen': 'MacBook Pro mit mittlerem Unified Memory' },
           { 'Ihre Situation': 'Ich bin unsicher und möchte den sichersten ersten Laptop', 'Das sollten Sie kaufen': 'Apple MacBook Pro — beste Balance aus Speicher, Effizienz und Akku' },
+          { 'Ihre Situation': 'Ich möchte große Modelle unter Windows statt auf einem Mac', 'Das sollten Sie kaufen': 'NVIDIA-RTX-Spark- oder Ryzen-AI-Max+-Laptop mit 64-128 GB Unified Memory' },
         ],
       },
       familyMacbook: {
@@ -730,8 +810,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Nutzen Sie ein MacBook Pro, wenn** Sie einen portablen Laptop für die größten Modelle wünschen, Wert auf Akkulaufzeit legen und ein leises Gerät bevorzugen, das für die Inferenz nicht am Netzteil hängen muss.',
           '**Übernommene Geschwindigkeitsdaten:** ein 8B-Modell läuft geschätzt mit 13-26 Tok/s auf einem Apple M3 bis M5 (100 bis 153 GB/s Unified-Memory-Bandbreite laut Apple; PromptQuorum-Schätzung, keine Labormessung), ein M5 Pro (307 GB/s) oder M5 Max (bis zu 614 GB/s) ist schneller; eine Konfiguration mit großem Unified Memory bringt 13B-Modelle vollständig in den schnellen Speicher.',
           '**Die Chip-Stufen kennen:** Laut Apples Spezifikationen reicht der M5 Pro bis 64 GB Unified Memory (307 GB/s Speicherbandbreite) und der M5 Max bis 128 GB (460-614 GB/s je nach GPU-Kernen) — der M5 Max mit 128 GB ist die Konfiguration für Modelle der 70B-Klasse. Modelle mit dem Basischip M5 enden bei 32 GB.',
+          '**Neuer Basischip M6:** Laut Apples Ankündigung vom 27. Oktober 2026 startet das 14-Zoll-MacBook-Pro mit M6 bei 1.999 US-Dollar und wird ab dem 6. November 2026 ausgeliefert; Apples Spezifikationen nennen 16, 24 oder 32 GB Unified Memory mit bis zu 170 GB/s, und Apple gibt an, dass die Verarbeitung von LLM-Prompts bis zu 1,3-mal schneller ist als beim 14-Zoll-Modell mit M5 (Apples eigener Test). Für mehr als 32 GB wählen Sie weiterhin einen M5 Pro (bis 64 GB) oder einen M5 Max (bis 128 GB).',
           '**Sorgfältig konfigurieren:** Unified Memory lässt sich nach dem Kauf nicht aufrüsten. Kaufen Sie so viel Speicher, wie Ihr Budget zulässt — es ist die Spezifikation, die dauerhaft über Ihr größtes Modell entscheidet.',
-          '**Warum überspringen:** für die schnellstmögliche 7B-13B-Inferenz im Netzbetrieb ist ein NVIDIA-Gaming-Laptop mit viel VRAM schneller; und ein MacBook Pro ist nicht durch den Nutzer reparierbar.',
+          '**Warum überspringen:** für besonders schnelle 7B-13B-Inferenz im Netzbetrieb ist ein NVIDIA-Gaming-Laptop mit viel VRAM oft schneller; und ein MacBook Pro ist nicht durch den Nutzer reparierbar.',
         ],
         callouts: [
           {
@@ -798,6 +879,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Übernommene Geschwindigkeitsdaten:** ein Laptop mit der Vorgängergeneration RTX 4060 (8 GB) erreicht bei einem 8B-Modell wie Qwen3 8B geschätzt 34-44 Tok/s (PromptQuorum-Schätzung auf Basis der Speicherbandbreite, keine Labormessung); aktuelle Laptops der RTX-50-Serie reichen von 8 GB (RTX 5070) bis 24 GB (RTX 5090) VRAM, und eine 12-GB-Karte führt 13B mühelos aus. Eine bessere Kühlung verzögert die thermische Drosselung, die nach dauerhafter Generierung einsetzt (wann, hängt vom Kühlkonzept des Laptops ab).',
           '**Auf Speicher hin konfigurieren:** wählen Sie mindestens 16 GB Systemspeicher und eine GPU mit 12 GB VRAM für 13B-Reserve; ein Modell mit 8 GB VRAM genügt, wenn 7B Ihre Obergrenze ist.',
           '**Alternative für große Modelle:** Das ASUS ROG Flow Z13 nutzt einen AMD Ryzen AI Max+ 395 mit bis zu 128 GB Unified Memory und kann damit weitaus größere Modelle laden als jede Laptop-GPU mit 24 GB VRAM — seine Speicherbandbreite liegt jedoch unter der eines M5 Max, rechnen Sie also mit langsamerer Generierung; Community-Berichte über ein Modell der 120B-Klasse mit nur wenigen Token pro Sekunde sind keine unabhängigen Benchmarks.',
+          '**Der Energiemodus zählt:** Computing for Geeks berichtet unter Verweis auf eine öffentliche CUDA-Benchmark-Rangliste, dass ein HP Omen Max 16 mit RTX 5090 bei 140-160 W bis auf 1 bis 4 Prozent an sein Tempo bei 175 W herankam, im 95-W-Modus aber etwa 28 Prozent langsamer war. Prüfen Sie die Energieeinstellung des Laptops, bevor Sie Geschwindigkeiten vergleichen.',
           '**Warum überspringen:** die dedizierte GPU wird im Akkubetrieb deaktiviert oder gedrosselt, was die Inferenz auf ein Kriechtempo drückt; und Lüftergeräusch sowie Akkuverbrauch liegen merklich höher als bei einem MacBook Pro.',
         ],
         callouts: [
@@ -821,6 +903,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+      familyRtxSpark: {
+        id: 'family-rtx-spark',
+        title: 'NVIDIA-RTX-Spark- und Ryzen-AI-Max+-Laptops: Großer Speicher unter Windows',
+        content:
+          '**NVIDIA-RTX-Spark-Laptops, seit Oktober 2026 erhältlich, und AMD-Ryzen-AI-Max+-Laptops sind der Windows-Weg zu Modellen, die nicht in eine Laptop-GPU mit 24 GB passen.** Beide teilen sich für CPU und GPU einen gemeinsamen Pool aus Unified Memory, sodass die Modellgröße durch diesen Pool begrenzt wird und nicht durch einen separaten VRAM-Wert.',
+        items: [
+          '**Was es ist:** Laut NVIDIA-Ankündigung vom 16. Oktober 2026 kombiniert RTX Spark eine Blackwell-RTX-GPU mit einer Grace-CPU und bis zu 128 GB Unified Memory; die Laptops stammen von ASUS, Dell, HP, Lenovo, Microsoft und MSI. NVIDIA nennt Windows 11 als unterstütztes Betriebssystem und erwähnt für die Laptops kein Linux.',
+          '**Preis:** NVIDIA nennt für Laptops einen Startpreis von 2.599 US-Dollar; Preise und Konfigurationen variieren je nach Region. In der Besprechung von StorageReview kostete das HP OmniBook Ultra 16 mit 128 GB 6.229,99 US-Dollar bei HP.com (Stand 14. Oktober 2026), die Version mit 32 GB 3.199,99 US-Dollar.',
+          '**Gemessene Geschwindigkeit:** StorageReview maß das HP OmniBook Ultra 16 mit 128 GB (RTX Spark) mit 89,5 Tok/s bei Qwen3.6-35B-A3B und 58,0 Tok/s bei gpt-oss:20b, mit einer eigenen Testumgebung für RTX Spark; die Werte sind nicht mit den übrigen Laptop-Tests vergleichbar.',
+          '**Alternative Ryzen AI Max+:** Das HP ZBook Ultra G1a 14 mit Ryzen AI Max+ PRO 395 bietet bis zu 96 GB zuweisbaren Unified Memory; StorageReview maß darauf Gemma 3 27B mit 8,96 Tok/s. Das oben beschriebene ASUS ROG Flow Z13 nutzt den Ryzen AI Max+ 395.',
+          '**Linux:** NVIDIAs Seiten nennen nur Windows 11. Computing for Geeks berichtet, dass ein getesteter RTX-Spark-Laptop unter nativem Linux etwa 79 Prozent langsamer generierte, während das Windows-Subsystem für Linux die Windows-Geschwindigkeit erreichte; das ist ein einzelner Sekundärbericht, prüfen Sie die Unterstützung also, bevor Sie ein Linux-Setup planen.',
+          '**Warum verzichten:** Eine Konfiguration mit 128 GB gehört zu den teuersten Laptops dieses Ratgebers (siehe Preise oben), NVIDIA nennt für diese Laptops nur Windows 11, und uns ist kein Benchmark bekannt, der RTX Spark, Ryzen AI Max+ und MacBook Pro M5 Max mit demselben Modell und denselben Einstellungen vergleicht.',
+        ],
+        callouts: [
+          {
+            type: 'note',
+            text: 'Betrachten Sie Geschwindigkeitswerte aus unterschiedlichen Testumgebungen getrennt: Die StorageReview-Werte oben stammen aus verschiedenen Tools und Modellen, sie zeigen also, was jeder Laptop leistet, nicht welcher schneller ist.',
+          },
+        ],
+      },
       familyFramework: {
         id: 'family-framework',
         title: 'Framework Laptop 16: Die reparierbare, aufrüstbare Wahl',
@@ -832,6 +934,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Speichervorteil:** weil der RAM aufrüstbar ist, können Sie mit einer kleineren Konfiguration für 7B-Modelle beginnen und später Speicher für 13B-Arbeit hinzufügen. Viele Gaming-Laptops und ThinkPad-Workstations haben ebenfalls steckbaren RAM, doch das Framework Laptop 16 hat zusätzlich ein austauschbares GPU-Modul; prüfen Sie die RAM-Steckplätze des konkreten Modells.',
           '**Für jetzt konfigurieren, für später planen:** kaufen Sie genug Speicher für Ihr aktuelles Zielmodell, im Wissen, dass Sie ihn erhöhen können. Das Grafikmodul ist austauschbar: Framework verkauft GPU-Module für das Laptop 16, sodass Sie mit einem kleineren Modul beginnen und es später tauschen können. Prüfen Sie Modul-Optionen, VRAM und aktuelle Preise auf der [Framework-Laptop-16-Seite](https://frame.work/laptop16), bevor Sie kaufen.',
           '**Warum überspringen:** wenn Sie das absolut meiste Unified Memory in einem portablen Gehäuse wünschen, bringt ein MacBook Pro mit viel Speicher größere Modelle unter; und Gaming-Laptops bieten womöglich mehr reine GPU-Geschwindigkeit pro Euro.',
+          '**Grafikmodul (RTX 5070):** Framework bietet für das Laptop 16 das RTX-5070-Modul mit 8 GB oder 12 GB GDDR7 an (bis 100 W TGP); im deutschen Framework-Shop stand es am 18. Dezember 2026 mit 779 € bzw. 1.329 € inklusive MwSt. gelistet und war ausverkauft.',
         ],
         callouts: [
           {
@@ -865,6 +968,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**32 GB+ — 13B mit intensivem Multitasking oder größere Modelle:** komfortabel für 13B neben anderen Apps und der Einstiegspunkt, um über 13B hinauszugehen.',
           '**Großes Unified Memory im MacBook Pro — größte portable Modelle:** weil die GPU den vollen Speicherpool teilt, bringt ein MacBook Pro mit viel Speicher Modelle unter, die weit über einen Windows-Laptop mit 16 GB hinausgehen.',
           '**Nutzen Sie 8 GB, wenn** 7B-Modelle Ihre Arbeit abdecken; **wählen Sie 16 GB+, wenn** Sie 13B-Modelle wünschen oder neben der Inferenz einen Browser und einen Editor betreiben.',
+          '**Mixture-of-Experts-Modelle (etwa 21-22 GB bei Q4):** Ein Modell wie Qwen3.6-35B-A3B hat eine Q4_K_M-Datei von etwa 21-22 GB; planen Sie bei kurzem Kontext 24 GB VRAM oder Unified Memory ein und für Reserve etwa 32 GB (Drittanbieter-Rechner; Schätzungen, keine Qwen-Angaben). Das ist zu viel für einen Laptop mit 16 GB; ein RTX-5090-Laptop mit 24 GB ist grenzwertig, ein Mac oder RTX-Spark-Laptop mit 48 GB oder mehr Unified Memory passt komfortabel (32 GB sind bei wachsendem Kontext knapp).',
         ],
         snippetBlocks: [
           {
@@ -967,6 +1071,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Apple MacBook Pro – Technische Daten](https://www.apple.com/macbook-pro/specs/) — offizielle Referenz für die Unified-Memory-Konfigurationen von Apple Silicon.',
           '[Framework Laptop 16](https://frame.work/laptop16) — offizielle Referenz für das modulare Design mit aufrüstbarem RAM und GPU-Modul.',
           '[Notebookcheck: RAMageddon is hitting laptops](https://www.notebookcheck.net/RAMageddon-is-hitting-laptops-now-how-much-more-will-your-next-PC-cost-in-2026.1322551.0.html) — Fachpresse-Bericht zu DRAM-bedingten Preiserhöhungen bei Laptops.',
+          '[NVIDIA RTX Spark PCs Available Today](https://nvidianews.nvidia.com/news/nvidia-rtx-spark-pcs-available-today-a-new-beginning-for-windows-pcs) — NVIDIA-Pressemitteilung vom 16. Oktober 2026: Laptop-Hersteller, bis zu 128 GB Unified Memory, ab 2.599 US-Dollar, Windows.',
+          '[Apple debuts M5 Pro and M5 Max](https://www.apple.com/newsroom/2026/03/apple-debuts-m5-pro-and-m5-max-to-supercharge-the-most-demanding-pro-workflows/) — Apple Newsroom, 3. März 2026: bis zu 64 GB und 307 GB/s (M5 Pro), bis zu 128 GB und 614 GB/s (M5 Max).',
+          '[StorageReview: Best laptops for local AI](https://www.storagereview.com/best/laptops-local-ai) — im Labor getestete Laptops mit Tok/s und Preisen (aktualisiert am 12. November 2026).',
+          '[Framework Laptop 16 RTX 5070 graphics module](https://frame.work/products/laptop16-graphics-module-nvidia-geforce-rtx-5070) — offizielle Listung der 8-GB- und 12-GB-Module.',
+          '[MacBook Neo technical specifications](https://www.apple.com/macbook-neo/specs/) — Apple: 8 GB Unified Memory.',
+          '[Apple MacBook Neo review (Tom\'s Hardware)](https://www.tomshardware.com/laptops/macbooks/apple-macbook-neo-a18-pro-review) — Testbericht mit Startpreis von 599 US-Dollar.',
+          '[Best Laptops for Local LLMs (Computing for Geeks)](https://computingforgeeks.com/best-laptop-for-local-llm/) — unabhängiger Ratgeber mit Modell-Speicher-Tabelle, bandbreitenbasierter Geschwindigkeitstabelle und Hinweisen zum Energiemodus.',
+          '[Apple introduces the new 14-inch MacBook Pro with M6](https://www.apple.com/newsroom/2026/10/apple-introduces-the-new-14-inch-macbook-pro-with-m6/) — Apple Newsroom, 27. Oktober 2026: M6-Chip, Startpreis 1.999 US-Dollar, 16 GB Unified Memory als Einstieg.',
         ],
       },
       faq: {
@@ -975,7 +1087,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Was ist der beste Laptop für den Betrieb lokaler LLMs im Jahr 2026?',
-            a: 'Es gibt nicht den einen besten Laptop — es hängt von Ihrem Kaufstil ab. Ein Apple MacBook Pro mit großem Unified Memory bringt die größten Modelle in ein portables, effizientes Gehäuse und ist die beste Allround-Wahl. Ein NVIDIA-Gaming-Laptop mit viel VRAM, etwa ein ASUS ROG oder eine Lenovo-ThinkPad-Workstation, zählt zu den schnelleren Optionen für 7B-13B-Inferenz, wenn er am Netzteil hängt (je nach genauer GPU und Kühlung). Ein Framework Laptop 16 ist die Wahl, wenn Sie reparierbare, aufrüstbare Hardware wünschen. Kaufen Sie zuerst nach Speicher, dann nach Geschwindigkeit.',
+            a: 'Es gibt nicht den einen besten Laptop — es hängt von Ihrem Kaufstil ab. Ein Apple MacBook Pro mit großem Unified Memory bringt die größten Modelle in ein portables, effizientes Gehäuse und ist eine starke Allround-Wahl. Ein NVIDIA-Gaming-Laptop mit viel VRAM, etwa ein ASUS ROG oder eine Lenovo-ThinkPad-Workstation, zählt zu den schnelleren Optionen für 7B-13B-Inferenz, wenn er am Netzteil hängt (je nach genauer GPU und Kühlung). Ein Framework Laptop 16 ist die Wahl, wenn Sie reparierbare, aufrüstbare Hardware wünschen. Kaufen Sie zuerst nach Speicher, dann nach Geschwindigkeit.',
           },
           {
             q: 'Wie viel RAM brauche ich in einem Laptop für lokale LLMs?',
@@ -983,7 +1095,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Ist ein MacBook Pro oder ein Gaming-Laptop besser für lokale LLMs?',
-            a: 'Das hängt von Ihrer Priorität ab. Ein MacBook Pro teilt einen einzigen Unified-Memory-Pool zwischen CPU und GPU, sodass es größere Modelle aufnimmt, weitaus effizienter arbeitet und im Akkubetrieb nutzbar bleibt. Ein Gaming-Laptop mit einer NVIDIA-RTX-GPU mit viel VRAM führt 7B-13B-Modelle schneller aus, wenn er am Netzteil hängt. Wählen Sie das MacBook Pro für Portabilität und große Modelle, den Gaming-Laptop für reine Geschwindigkeit im Netzbetrieb.',
+            a: 'Das hängt von Ihrer Priorität ab. Ein MacBook Pro teilt einen einzigen Unified-Memory-Pool zwischen CPU und GPU, sodass es größere Modelle aufnimmt, weitaus effizienter arbeitet und im Akkubetrieb nutzbar bleibt. Ein Gaming-Laptop mit einer NVIDIA-RTX-GPU mit viel VRAM führt 7B-13B-Modelle oft schneller aus, wenn er am Netzteil hängt (je nach genauer GPU und Kühlung). Wählen Sie das MacBook Pro für Portabilität und große Modelle, den Gaming-Laptop für reine Geschwindigkeit im Netzbetrieb.',
           },
           {
             q: 'Kann ein Laptop lokale LLMs so schnell ausführen wie ein Desktop?',
@@ -1007,7 +1119,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Warum sind Laptops für lokale LLMs 2026 teurer geworden?',
-            a: 'Ein DRAM-Mangel, ausgelöst dadurch, dass Speicherhersteller Kapazitäten in KI-Rechenzentren verlagern, hat die Laptop-Preise im Verlauf von 2026 nach oben getrieben. Berichte der Fachpresse nennen Preiserhöhungen von grob 15-30 Prozent bei einzelnen Modellen von Dell, Lenovo, Acer und ASUS, und einige Analysten erwarten, dass die knappe Versorgung bis 2027 anhält. Da der Speicher die Spezifikation ist, die darüber entscheidet, welche Modelle passen, sollten Sie den benötigten Speicher vor anderen Upgrades priorisieren und den aktuellen Preis vor dem Kauf prüfen.',
+            a: 'Ein DRAM-Mangel, ausgelöst dadurch, dass Speicherhersteller Kapazitäten in KI-Rechenzentren verlagern, hat die Laptop-Preise im Verlauf von 2026 nach oben getrieben. Notebookcheck nennt Preiserhöhungen von grob 15-30 Prozent bei einzelnen Modellen von Dell, Lenovo, Acer und ASUS, und einige Analysten erwarten, dass die knappe Versorgung bis 2027 anhält. Da der Speicher die Spezifikation ist, die darüber entscheidet, welche Modelle passen, sollten Sie den benötigten Speicher vor anderen Upgrades priorisieren und den aktuellen Preis vor dem Kauf prüfen.',
           },
           {
             q: 'Kann ein Laptop mit 128 GB Unified Memory 70B-Modelle ausführen?',
@@ -1019,7 +1131,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Eignet sich ein Laptop für lokale LLMs für den deutschen Mittelstand?',
-            a: 'Ja. Für mittelständische Unternehmen ist ein Laptop für lokale LLMs oft die pragmatischste Einstiegslösung in KI: Die einmaligen Anschaffungskosten ersetzen laufende Cloud-API-Gebühren, sensible Mandanten-, Kunden- oder Produktionsdaten können lokal verarbeitet werden, sofern keine Tools Daten übermitteln, und das Gerät lässt sich Mitarbeitenden im Außendienst oder im Homeoffice mitgeben. Ein MacBook Pro mit großem Unified Memory deckt 13B-Modelle für Dokumentenanalyse, Entwurfstexte und interne Wissensabfragen ab. Für Betriebe, die Hardware lange im Bestand halten, ist das Framework Laptop 16 wegen der austauschbaren Teile und des aufrüstbaren Speichers besonders interessant.',
+            a: 'Häufig ja. Für mittelständische Unternehmen ist ein Laptop für lokale LLMs oft die pragmatischste Einstiegslösung in KI: Die einmaligen Anschaffungskosten ersetzen laufende Cloud-API-Gebühren, sensible Mandanten-, Kunden- oder Produktionsdaten können lokal verarbeitet werden, sofern keine Tools Daten übermitteln, und das Gerät lässt sich Mitarbeitenden im Außendienst oder im Homeoffice mitgeben. Ein MacBook Pro mit großem Unified Memory deckt 13B-Modelle für Dokumentenanalyse, Entwurfstexte und interne Wissensabfragen ab. Für Betriebe, die Hardware lange im Bestand halten, ist das Framework Laptop 16 wegen der austauschbaren Teile und des aufrüstbaren Speichers besonders interessant. Ob das für Ihre Daten zulässig ist, hängt von Rechtsgrundlage und Berufsgeheimnispflichten ab; das ist keine Rechtsberatung.',
+          },
+          {
+            q: 'Was ist ein NVIDIA-RTX-Spark-Laptop, und eignet er sich für lokale LLMs?',
+            a: 'RTX Spark ist NVIDIAs Windows-Plattform für Laptops und Desktops, die eine Blackwell-RTX-GPU mit einer Grace-CPU und bis zu 128 GB Unified Memory kombiniert; NVIDIA kündigte am 16. Oktober 2026 Laptops von ASUS, Dell, HP, Lenovo, Microsoft und MSI ab 2.599 US-Dollar an. Der große gemeinsame Speicherpool erlaubt Modelle, die nicht in eine Laptop-GPU mit 24 GB passen. StorageReview maß auf einem HP OmniBook Ultra 16 mit 128 GB 89,5 Tok/s bei Qwen3.6-35B-A3B. Laut NVIDIA läuft RTX Spark nur unter Windows 11, und Konfigurationen mit 128 GB kosten deutlich mehr als der Startpreis (6.229,99 US-Dollar bei HP.com, Stand 14. Oktober 2026).',
+          },
+          {
+            q: 'Reicht das MacBook Neo für lokale LLMs?',
+            a: 'Nur für sehr kleine Modelle. Apple nennt für das MacBook Neo 8 GB Unified Memory und 60 GB/s Speicherbandbreite, Tom\'s Hardware nennt einen Startpreis von 599 US-Dollar. Die 8 GB teilen sich macOS und Ihre Apps, daher sind nur sehr kleine Modelle realistisch; wir haben das MacBook Neo nicht gemessen. Für 7B-13B-Modelle wählen Sie 16-24 GB oder mehr.',
+          },
+          {
+            q: 'Welches MacBook Pro eignet sich am besten für lokale LLMs?',
+            a: 'Wählen Sie zuerst nach Unified Memory, dann nach Chip. Laut Apple reicht das 14-Zoll-Modell mit M6 bis 32 GB, der M5 Pro bis 64 GB (bis zu 307 GB/s) und der M5 Max bis 128 GB (bis zu 614 GB/s). Ein 70B-Modell bei Q4 braucht grob 40-45 GB, passt also auf einen M5 Pro mit 64 GB oder einen M5 Max; der M5 Max hat etwa die doppelte Speicherbandbreite, was typischerweise schnellere Generierung bedeutet. Der Speicher lässt sich nach dem Kauf nicht erweitern, kaufen Sie daher die größte Konfiguration, die Ihr Budget erlaubt.',
+          },
+          {
+            q: 'Was begrenzt die Tokens pro Sekunde bei einem Laptop?',
+            a: 'Vor allem die Speicherbandbreite. Für jedes erzeugte Token werden die aktiven Modellgewichte einmal aus dem Speicher gelesen, daher ist die Geschwindigkeit grob auf die Speicherbandbreite geteilt durch die Modelldateigröße begrenzt. Rechnerisch erreicht eine 40-GB-Modelldatei höchstens etwa 15 Tok/s bei 614 GB/s (M5 Max) und etwa 4 Tok/s bei 170 GB/s (M6); reale Werte liegen darunter. Deshalb zählen Speicher mit hoher Bandbreite und Mixture-of-Experts-Modelle, die pro Token nur ihre aktiven Experten lesen, mehr als reine GPU-Rechenleistung.',
+          },
+          {
+            q: 'Braucht ein längeres Kontextfenster auf dem Laptop mehr Speicher?',
+            a: 'Ja. Der KV-Cache wächst mit jedem Token Kontext und liegt neben dem Modell im Speicher. Bei Qwen3-8B (laut Hugging-Face-Konfiguration 36 Schichten, 8 Key-Value-Köpfe und Kopfdimension 128) mit 16-Bit-Genauigkeit braucht jedes Token 2 x 36 x 8 x 128 x 2 Byte, also etwa 144 KiB; ein Kontext von 32.768 Token benötigt damit rund 4,5 GiB zusätzlich zu den Modellgewichten. Planen Sie mehr Speicher ein, wenn Sie die Kontextlänge erhöhen.',
           },
         ],
       },
@@ -1040,18 +1172,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-22',
-    dateModified: '2026-11-09',
-    next_refresh_due: '2027-04-19',
+    dateModified: '2026-12-18',
+    next_refresh_due: '2027-06-18',
     theme: 'Overview & Reference',
     title: 'Les meilleurs ordinateurs portables pour LLM locaux : guide d\'achat 2026',
     seoTitle: 'Meilleurs portables pour LLM locaux 2026 : Mac à ThinkPad',
     intro:
-      'La plupart des conseils sur les ordinateurs portables pour LLM locaux commencent par le GPU et s\'arrêtent là. Le chiffre qui décide réellement du modèle qui tient, c\'est la mémoire : la VRAM sur un portable de jeu Windows, ou la mémoire unifiée sur Apple Silicon — et un modèle qui ne tient pas en mémoire échoue à se charger ou rampe via le swap. Ce guide compare quatre familles de portables selon trois styles d\'achat : un Apple MacBook Pro pour le plus de mémoire dans un châssis portable, un Lenovo ThinkPad ou un portable de jeu ASUS ROG pour la vitesse du GPU NVIDIA, et un Framework Laptop 16 pour la réparabilité et les évolutions. Attendez-vous à ce qu\'une machine portable tourne 20-30 % plus lentement qu\'un poste fixe équipé de la même puce, en raison des limites thermiques. La pénurie de mémoire a fait grimper les prix des portables tout au long de 2026 : considérez chaque prix indiqué ici comme une fourchette et vérifiez le prix actuel avant d\'acheter.',
+      'La plupart des conseils sur les ordinateurs portables pour LLM locaux commencent par le GPU et s\'arrêtent là. Le chiffre qui décide réellement du modèle qui tient, c\'est la mémoire : la VRAM sur un portable de jeu Windows, ou la mémoire unifiée sur Apple Silicon — et un modèle qui ne tient pas en mémoire échoue à se charger ou rampe via le swap. Ce guide compare cinq familles de portables selon trois styles d\'achat : un Apple MacBook Pro pour le plus de mémoire dans un châssis portable, un Lenovo ThinkPad ou un portable de jeu ASUS ROG pour la vitesse du GPU NVIDIA, et un Framework Laptop 16 pour la réparabilité et les évolutions. Attendez-vous à ce qu\'une machine portable tourne 20-30 % plus lentement qu\'un poste fixe équipé de la même puce, en raison des limites thermiques. La pénurie de mémoire a fait grimper les prix des portables tout au long de 2026 : considérez chaque prix indiqué ici comme une fourchette et vérifiez le prix actuel avant d\'acheter. Les portables NVIDIA RTX Spark, en vente depuis octobre 2026, sont traités comme cinquième famille : des portables Windows avec jusqu\'à 128 Go de mémoire unifiée.',
     metaDescription:
       'Meilleurs portables pour LLM locaux 2026 : MacBook Pro M5 Pro/Max, ThinkPad, ASUS ROG, Framework 16. RAM, VRAM et mémoire unifiée par style d\'achat.',
     heroImage: '/images/best-laptops-local-llm-2026-comparison-table-hero-fr.webp',
     twitterDescription:
-      'MacBook Pro, ThinkPad, ASUS ROG, Framework 16 — quatre familles de portables pour LLM locaux, une règle : acheter pour la mémoire. La VRAM ou la mémoire unifiée décide du modèle qui tient, pas le nom du GPU.',
+      'MacBook Pro, ThinkPad, ASUS ROG, Framework 16 — cinq familles de portables pour LLM locaux, une règle : acheter pour la mémoire. La VRAM ou la mémoire unifiée décide du modèle qui tient, pas le nom du GPU.',
     affiliateDisclosure: true,
     current_models_mentioned: [
       'Llama 3.2 3B',
@@ -1059,12 +1191,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Qwen3 8B',
       'Llama 3.1 8B',
       'Gemma 3 12B',
+      'gpt-oss:20b',
+      'Qwen3.6-35B-A3B',
     ],
     current_hardware_mentioned: [
       'Apple MacBook Pro (Apple Silicon)',
       'Lenovo ThinkPad with NVIDIA RTX GPU',
       'ASUS ROG gaming laptop with NVIDIA RTX GPU',
       'Framework Laptop 16',
+      'NVIDIA RTX Spark laptop (up to 128 GB unified memory)',
     ],
     audience:
       'Acheteurs choisissant un ordinateur portable spécifiquement pour exécuter des LLM locaux, en décidant selon le style d\'achat — le plus de mémoire portable, la vitesse du GPU NVIDIA ou un matériel réparable — et selon le plus grand modèle qu\'ils doivent exécuter.',
@@ -1079,19 +1214,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'framework laptop 16 llm local',
     ],
     leadAnswerBlock:
-      '**Le meilleur portable pour LLM locaux est celui qui dispose d\'assez de mémoire pour votre modèle cible, pas celui qui a le GPU le plus rapide. Un MacBook Pro doté d\'une grande mémoire unifiée exécute les plus grands modèles de façon portable, un portable de jeu à forte VRAM figure parmi les options les plus rapides pour les modèles 7B-13B, et un Framework Laptop 16 est le choix réparable.**',
+      '**Le meilleur portable pour LLM locaux a assez de mémoire pour votre modèle, pas le GPU le plus rapide. Un MacBook Pro fait tenir les gros modèles en mobilité, un portable à forte VRAM est parmi les plus rapides en 7B-13B.**',
     quickAnswerTop: {
       fr: {
         question: 'Quel ordinateur portable acheter pour exécuter des LLM locaux en 2026 ?',
         answer:
           'Achetez d\'abord pour la mémoire, puis pour la vitesse. Un Apple MacBook Pro doté d\'une grande mémoire unifiée fait tenir les plus grands modèles dans un châssis portable et efficace. Un Lenovo ThinkPad ou un portable de jeu ASUS ROG équipé d\'un GPU NVIDIA RTX à forte VRAM figure parmi les options les plus rapides pour l\'inférence 7B-13B lorsqu\'il est branché, selon le GPU exact et le refroidissement. Un Framework Laptop 16 est le choix pour la réparabilité et les évolutions. Attendez-vous à 20-30 % de vitesse en moins par rapport à un poste fixe. Les prix des portables changent avec les cycles de modèles, vérifiez donc le prix actuel.',
         bullets: [
-          'Le plus de mémoire portable : Apple MacBook Pro à grande mémoire unifiée — plus grands modèles, meilleure autonomie',
+          'Le plus de mémoire portable : Apple MacBook Pro à grande mémoire unifiée — plus grands modèles, longue autonomie',
           'Parmi les plus rapides en 7B-13B : portable de jeu (ThinkPad ou ASUS ROG) avec un GPU NVIDIA RTX à forte VRAM',
           'Choix réparable : Framework Laptop 16 — RAM et stockage évolutifs',
           'Prévoyez 8 Go au minimum, 16 Go+ recommandés ; attendez-vous à 20-30 % de vitesse en moins par rapport à un poste fixe',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1103,6 +1238,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Apple MacBook Pro', anchor: '#family-macbook' },
       { label: 'Lenovo ThinkPad et portables station de travail', anchor: '#family-thinkpad' },
       { label: 'ASUS ROG et portables de jeu', anchor: '#family-rog' },
+      { label: 'RTX Spark et Ryzen AI Max+', anchor: '#family-rtx-spark' },
       { label: 'Framework Laptop 16', anchor: '#family-framework' },
       { label: 'De combien de mémoire avez-vous besoin ?', anchor: '#memory-needs' },
       { label: 'Arbre de décision', anchor: '#decision-flowchart' },
@@ -1117,10 +1253,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          '**La mémoire est la contrainte déterminante, pas le nom du GPU.** Un modèle qui ne tient pas dans la VRAM ou la mémoire unifiée échoue à se charger ou déborde sur le swap et devient trop lent pour un usage interactif. Achetez pour la mémoire dont votre modèle cible a besoin, puis optimisez la vitesse.',
+          '**La mémoire est la contrainte déterminante, pas le nom du GPU.** Un modèle qui ne tient pas dans la VRAM ou la mémoire unifiée ne se charge pas ou rame sur le swap. Achetez selon la mémoire, puis la vitesse.',
           '**Le plus de mémoire portable : un Apple MacBook Pro.** Apple Silicon partage un même pool de mémoire unifiée entre le CPU et le GPU, si bien qu\'une configuration à grande mémoire fait tenir de plus grands modèles qu\'un portable de jeu comparable — généralement avec une meilleure efficacité énergétique qu\'un portable de jeu comparable (les chiffres des fabricants varient selon la charge de travail).',
-          '**Parmi les plus rapides en 7B-13B : un portable de jeu NVIDIA à forte VRAM.** Une station de travail Lenovo ThinkPad ou un portable ASUS ROG équipé d\'un GPU RTX exécute les modèles 7B-13B le plus vite une fois branché. Les GPU de portable RTX série 50 actuels offrent 8 Go (RTX 5070), 12 Go (RTX 5070 Ti), 16 Go (RTX 5080) ou 24 Go (RTX 5090) de VRAM ; un portable RTX 4060 (8 Go) de génération précédente atteint environ 34-44 tok/s (estimation) sur un modèle 8B tel que Qwen3 8B (estimation PromptQuorum dérivée de la bande passante mémoire, pas une mesure de laboratoire ; voir notre guide des portables).',
+          '**Parmi les plus rapides en 7B-13B : un portable de jeu NVIDIA à forte VRAM.** Une station de travail Lenovo ThinkPad ou un portable ASUS ROG équipé d\'un GPU RTX figure parmi les options les plus rapides pour les modèles 7B-13B une fois branché, selon le GPU exact et le refroidissement. Les GPU de portable RTX série 50 actuels offrent 8 Go (RTX 5070), 12 Go (RTX 5070 Ti), 16 Go (RTX 5080) ou 24 Go (RTX 5090) de VRAM ; un portable RTX 4060 (8 Go) de génération précédente atteint environ 34-44 tok/s (estimation) sur un modèle 8B tel que Qwen3 8B (estimation PromptQuorum dérivée de la bande passante mémoire, pas une mesure de laboratoire ; voir notre guide des portables).',
           '**Choix réparable : le Framework Laptop 16.** Il dispose d\'une RAM et d\'un stockage évolutifs et d\'une conception modulaire, vous pouvez donc augmenter la mémoire plus tard au lieu de remplacer toute la machine — une couverture contre le risque de dépasser votre première configuration.',
+          '**Grands modèles sous Windows : RTX Spark et Ryzen AI Max+.** Depuis octobre 2026, les portables NVIDIA RTX Spark (jusqu\'à 128 Go de mémoire unifiée, à partir de 2 599 $ US selon NVIDIA) et AMD Ryzen AI Max+ (jusqu\'à 96 Go attribuables sur le HP ZBook Ultra G1a 14) offrent aux acheteurs Windows une option à mémoire unifiée pour les modèles qui ne tiennent pas dans 24 Go de VRAM de portable.',
           '**Mémoire minimale :** 8 Go exécutent les modèles 7B en Q4_K_M, 16 Go exécutent le 13B sans difficulté, et les grandes configurations de MacBook Pro atteignent des modèles bien plus volumineux. Laissez toujours 2-4 Go de marge pour le système d\'exploitation. Sur un Mac, macOS a besoin d\'au moins 8 Go de la mémoire partagée : un MacBook de 16 Go laisse environ 8 Go au modèle, et un modèle 13B demande 24 Go.',
           '**Attendez-vous à un écart avec le poste fixe.** Un portable tourne environ 20-30 % plus lentement qu\'un poste fixe équipé de la même puce, car les limites thermiques maintiennent les fréquences basses sous charge soutenue.',
           '**La batterie change tout sous Windows.** Un portable de jeu désactive ou bride généralement le GPU dédié sur batterie, ramenant l\'inférence à un rythme d\'escargot — prévoyez de l\'utiliser branché. Apple Silicon reste utilisable sur batterie et est bien plus efficace.',
@@ -1135,6 +1272,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Lenovo ThinkPad / station de travail :** construction durable avec une option GPU NVIDIA RTX — solide pour l\'inférence 7B-13B branchée.',
           '**Portable de jeu ASUS ROG :** GPU RTX à forte VRAM avec un refroidissement de niveau jeu — l\'une des options 7B-13B les plus rapides sur secteur, selon le GPU exact et le refroidissement.',
           '**Framework Laptop 16 :** conception modulaire et réparable avec RAM et stockage évolutifs — achetez une mémoire que vous pourrez augmenter plus tard.',
+          '**Portable NVIDIA RTX Spark / Ryzen AI Max+ :** mémoire unifiée jusqu\'à 128 Go sous Windows — l\'alternative au MacBook Pro pour les modèles au-delà de 24 Go.',
           '**Règle de mémoire en Q4_K_M :** 8 Go exécutent les modèles 7B, 16 Go exécutent le 13B ; gardez toujours 2-4 Go libres pour le système (sur un Mac : 8 Go pour macOS, donc le 13B demande 24 Go).',
           '**Référence de vitesse :** un modèle 8B (Qwen3 8B, fichier de 5.2 Go) tourne à environ 8-15 tok/s (estimation) sur un CPU de portable avec RAM bicanal, 13-26 tok/s sur un Apple M3 à M5 et 34-44 tok/s sur un GPU de portable RTX 4060 de génération précédente (estimations PromptQuorum dérivées de la bande passante mémoire, pas des mesures de laboratoire).',
           '**Écart avec le poste fixe :** attendez-vous à une vitesse soutenue environ 20-30 % inférieure sur un portable par rapport à un poste fixe équipé de la même puce, en raison du throttling thermique.',
@@ -1168,7 +1306,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       comparisonTable: {
         id: 'comparison-table',
-        title: 'Comment les quatre familles de portables se comparent pour les LLM locaux',
+        title: 'Comment les cinq familles de portables se comparent pour les LLM locaux',
         content:
           'Les chiffres de vitesse sont des estimations reprises de notre guide des portables sur site, dérivées de la bande passante mémoire et non de mesures de laboratoire — un modèle 8B (Qwen3 8B) tourne à environ 8-15 tok/s (estimation) sur un CPU de portable, 13-26 tok/s sur un Apple M3 à M5 et 34-44 tok/s sur un GPU de portable RTX 4060 de génération précédente. La colonne « Idéal pour » reflète un style d\'achat, pas une référence unique. Les prix sont exprimés en fourchettes — une pénurie de DRAM a fait grimper les prix des portables tout au long de 2026, vérifiez donc avant d\'acheter.',
         snippetBlocks: [
@@ -1187,7 +1325,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Famille de portables': 'Apple MacBook Pro',
             'Modèle de mémoire': 'Mémoire unifiée (CPU + GPU partagée)',
             'Vitesse 8B (estimation)': '13-26 tok/s sur Apple M3 à M5 (est.)',
-            'Idéal pour': 'Plus grands modèles de façon portable, meilleure autonomie',
+            'Idéal pour': 'Plus grands modèles de façon portable, longue autonomie',
             'Fourchette de prix': 'Milieu à premium ; vérifier le prix actuel',
           },
           {
@@ -1203,6 +1341,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Vitesse 8B (estimation)': '34-44 tok/s sur GPU RTX 4060 gén. préc. (est.)',
             'Idéal pour': 'Parmi les plus rapides en 7B-13B sur secteur',
             'Fourchette de prix': 'Milieu de gamme ; vérifier le prix actuel',
+          },
+          {
+            'Famille de portables': 'Portable NVIDIA RTX Spark / Ryzen AI Max+',
+            'Modèle de mémoire': 'Mémoire unifiée (CPU + GPU partagés), jusqu\'à 128 Go',
+            'Vitesse 8B (estimation)': 'Pas de valeur 8B ; StorageReview : 89.5 tok/s avec Qwen3.6-35B-A3B (autre suite de tests)',
+            'Idéal pour': 'Grands modèles sous Windows',
+            'Fourchette de prix': 'À partir de 2 599 $ US (NVIDIA) ; vérifier le prix actuel',
           },
           {
             'Famille de portables': 'Framework Laptop 16',
@@ -1228,6 +1373,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Votre situation': 'Je veux réparer et faire évoluer le portable moi-même au fil du temps', 'Achetez ceci': 'Framework Laptop 16' },
           { 'Votre situation': 'J\'exécute surtout des modèles 7B et je veux un portable polyvalent du quotidien', 'Achetez ceci': 'MacBook Pro à mémoire unifiée moyenne' },
           { 'Votre situation': 'Je suis indécis et je veux le premier portable le plus sûr', 'Achetez ceci': 'Apple MacBook Pro — le meilleur équilibre entre mémoire, efficacité et autonomie' },
+          { 'Votre situation': 'Je veux de grands modèles sous Windows plutôt que sur un Mac', 'Achetez ceci': 'Portable NVIDIA RTX Spark ou Ryzen AI Max+ avec 64-128 Go de mémoire unifiée' },
         ],
       },
       familyMacbook: {
@@ -1240,6 +1386,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Utilisez un MacBook Pro si** vous voulez un seul portable pour les plus grands modèles, accordez de la valeur à l\'autonomie et préférez une machine silencieuse qui n\'a pas besoin d\'être branchée pour l\'inférence.',
           '**Données de vitesse reprises :** un modèle 8B tourne à environ 13-26 tok/s (estimation) sur un Apple M3 à M5 (bande passante de mémoire unifiée de 100 à 153 GB/s, selon Apple ; estimation PromptQuorum, pas une mesure de laboratoire), et un M5 Pro (307 GB/s) ou un M5 Max (jusqu\'à 614 GB/s) est plus rapide ; une configuration à grande mémoire unifiée fait tenir les modèles 13B entièrement en mémoire rapide.',
           '**Connaître les paliers de puce :** selon les spécifications d\'Apple, la M5 Pro plafonne à 64 Go de mémoire unifiée (307 Go/s de bande passante) et la M5 Max atteint 128 Go (460-614 Go/s selon le nombre de cœurs GPU) — la M5 Max avec 128 Go est la configuration pour les modèles de classe 70B. Les modèles à puce M5 de base s\'arrêtent à 32 Go.',
+          '**Nouvelle puce d\'entrée M6 :** selon l\'annonce d\'Apple du 27 octobre 2026, le MacBook Pro 14 pouces avec M6 démarre à 1 999 $ US et est livré à partir du 6 novembre 2026 ; les caractéristiques d\'Apple indiquent 16, 24 ou 32 Go de mémoire unifiée jusqu\'à 170 Go/s, et Apple annonce un traitement des prompts de LLM jusqu\'à 1.3 fois plus rapide que sur le modèle 14 pouces M5 (test d\'Apple). Au-delà de 32 Go, il faut toujours choisir un M5 Pro (jusqu\'à 64 Go) ou un M5 Max (jusqu\'à 128 Go).',
           '**Configurez avec soin :** la mémoire unifiée ne peut pas être augmentée après l\'achat. Achetez autant de mémoire que votre budget le permet — c\'est la caractéristique qui décide définitivement de votre plus grand modèle.',
           '**Pourquoi le laisser de côté :** pour une inférence 7B-13B plus rapide sur secteur, un portable de jeu NVIDIA à forte VRAM est souvent plus rapide ; et un MacBook Pro n\'est pas réparable par l\'utilisateur.',
         ],
@@ -1308,6 +1455,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Données de vitesse reprises :** un portable RTX 4060 (8 Go) de génération précédente atteint environ 34-44 tok/s (estimation) sur un modèle 8B tel que Qwen3 8B (estimation PromptQuorum dérivée de la bande passante mémoire, pas une mesure de laboratoire) ; les portables RTX série 50 actuels vont de 8 Go (RTX 5070) à 24 Go (RTX 5090) de VRAM, et une carte de 12 Go exécute le 13B sans difficulté. Un meilleur refroidissement retarde le throttling thermique, qui s\'installe après une génération soutenue (plus ou moins vite selon la conception du refroidissement du portable).',
           '**Configurez pour la mémoire :** choisissez au moins 16 Go de RAM système et un GPU à 12 Go de VRAM pour de la marge en 13B ; un modèle à 8 Go de VRAM convient si le 7B est votre plafond.',
           '**Alternative pour les grands modèles :** l\'ASUS ROG Flow Z13 utilise un AMD Ryzen AI Max+ 395 avec jusqu\'à 128 Go de mémoire unifiée, et peut donc charger des modèles bien plus grands que n\'importe quel GPU de portable à 24 Go de VRAM — mais sa bande passante mémoire est inférieure à celle d\'une M5 Max, attendez-vous donc à une génération plus lente ; les retours de la communauté faisant état d\'un modèle de classe 120B à seulement quelques tokens par seconde ne sont pas des benchmarks indépendants.',
+          '**Le mode d\'alimentation compte :** Computing for Geeks rapporte, en citant un classement public de benchmarks CUDA, que sur le HP Omen Max 16 (RTX 5090), la génération de tokens à 140-160 W est restée à 1 à 4 pour cent près du résultat à 175 W, alors que le mode 95 W était environ 28 pour cent plus lent. Vérifiez le réglage d\'alimentation du portable avant de comparer des vitesses.',
           '**Pourquoi le laisser de côté :** le GPU dédié est désactivé ou bridé sur batterie, ramenant l\'inférence à un rythme d\'escargot ; et le bruit des ventilateurs et la décharge de la batterie sont nettement plus élevés que sur un MacBook Pro.',
         ],
         callouts: [
@@ -1331,6 +1479,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+      familyRtxSpark: {
+        id: 'family-rtx-spark',
+        title: 'Portables NVIDIA RTX Spark et Ryzen AI Max+ : beaucoup de mémoire sous Windows',
+        content:
+          '**Les portables NVIDIA RTX Spark, en vente depuis octobre 2026, et les portables AMD Ryzen AI Max+ sont la voie Windows vers les modèles qui ne tiennent pas dans un GPU de portable de 24 Go.** Les deux partagent un seul pool de mémoire unifiée entre le CPU et le GPU : la taille du modèle est limitée par ce pool, et non par une valeur de VRAM distincte.',
+        items: [
+          '**De quoi s\'agit-il :** selon l\'annonce de NVIDIA du 16 octobre 2026, RTX Spark associe un GPU Blackwell RTX et un CPU Grace avec jusqu\'à 128 Go de mémoire unifiée ; les portables viennent d\'ASUS, Dell, HP, Lenovo, Microsoft et MSI. NVIDIA indique Windows 11 comme système pris en charge et ne mentionne pas Linux pour ces portables.',
+          '**Prix :** NVIDIA annonce des portables à partir de 2 599 $ US, les prix et configurations variant selon les régions. Dans le test de StorageReview, le HP OmniBook Ultra 16 avec 128 Go coûtait 6 229,99 $ US sur HP.com (au 14 octobre 2026), et la version 32 Go 3 199,99 $ US.',
+          '**Vitesse mesurée :** StorageReview a mesuré le HP OmniBook Ultra 16 de 128 Go (RTX Spark) à 89.5 tok/s avec Qwen3.6-35B-A3B et 58.0 tok/s avec gpt-oss:20b, selon sa propre suite de tests RTX Spark ; ces chiffres ne sont pas comparables à ses autres tests de portables.',
+          '**Alternative Ryzen AI Max+ :** le HP ZBook Ultra G1a 14 avec Ryzen AI Max+ PRO 395 offre jusqu\'à 96 Go de mémoire unifiée attribuable ; StorageReview y a mesuré Gemma 3 27B à 8.96 tok/s. L\'ASUS ROG Flow Z13 évoqué plus haut utilise le Ryzen AI Max+ 395.',
+          '**Linux :** les pages de NVIDIA n\'indiquent que Windows 11. Computing for Geeks rapporte qu\'un portable RTX Spark testé décodait environ 79 pour cent plus lentement sous Linux natif, tandis que le sous-système Windows pour Linux égalait la vitesse de Windows ; il s\'agit d\'un seul rapport secondaire, vérifiez donc la prise en charge avant de prévoir une installation Linux.',
+          '**Pourquoi s\'en passer :** une configuration de 128 Go figure parmi les portables les plus chers de ce guide (voir les prix ci-dessus), NVIDIA n\'indique que Windows 11 pour ces portables, et nous n\'avons trouvé aucun benchmark comparant RTX Spark, Ryzen AI Max+ et MacBook Pro M5 Max avec le même modèle et les mêmes réglages.',
+        ],
+        callouts: [
+          {
+            type: 'note',
+            text: 'Considérez séparément les vitesses issues de suites de tests différentes : les chiffres de StorageReview ci-dessus proviennent d\'outils et de modèles différents ; ils montrent ce que chaque portable peut faire, pas lequel est le plus rapide.',
+          },
+        ],
+      },
       familyFramework: {
         id: 'family-framework',
         title: 'Framework Laptop 16 : le choix réparable et évolutif',
@@ -1342,6 +1510,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Avantage mémoire :** comme la RAM est évolutive, vous pouvez commencer avec une configuration plus modeste pour les modèles 7B et ajouter de la mémoire plus tard pour le travail 13B . De nombreux portables de jeu et stations de travail ThinkPad ont aussi de la RAM sur barrette, mais le Framework Laptop 16 dispose en plus d\'un module GPU remplaçable ; vérifiez les emplacements RAM du modèle exact.',
           '**Configurez pour maintenant, planifiez pour plus tard :** achetez assez de mémoire pour votre modèle cible actuel, en sachant que vous pourrez l\'augmenter. Le module graphique est remplaçable : Framework vend des modules GPU pour le Laptop 16, vous pouvez donc commencer avec un module plus petit et le remplacer plus tard. Vérifiez les options de module, la VRAM et les prix actuels sur la [page du Framework Laptop 16](https://frame.work/laptop16) avant d\'acheter.',
           '**Pourquoi le laisser de côté :** si vous voulez la plus grande mémoire unifiée possible dans un châssis portable, un MacBook Pro à grande mémoire fait tenir de plus grands modèles ; et les portables de jeu peuvent offrir plus de vitesse GPU brute par euro.',
+          '**Module graphique (RTX 5070) :** Framework vend pour le Laptop 16 un module RTX 5070 de 8 Go ou 12 Go de GDDR7 (jusqu\'à 100 W de TGP) ; sur la boutique allemande de Framework, il était affiché à 779 € et 1 329 € TVA comprise, et épuisé, le 18 décembre 2026.',
         ],
         callouts: [
           {
@@ -1375,6 +1544,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**32 Go+ — 13B avec multitâche intensif, ou modèles plus volumineux :** confortable pour le 13B aux côtés d\'autres applications, et le point d\'entrée pour dépasser le 13B.',
           '**Grande mémoire unifiée de MacBook Pro — plus grands modèles portables :** comme le GPU partage l\'ensemble du pool de mémoire, un MacBook Pro à grande mémoire fait tenir des modèles bien au-delà d\'un portable Windows de 16 Go.',
           '**Utilisez 8 Go si** les modèles 7B couvrent votre travail ; **choisissez 16 Go+ si** vous voulez des modèles 13B ou faites tourner un navigateur et un éditeur en parallèle de l\'inférence.',
+          '**Modèles à mélange d\'experts (environ 21-22 Go en Q4) :** un modèle comme Qwen3.6-35B-A3B a un fichier Q4_K_M d\'environ 21-22 Go ; prévoyez 24 Go de VRAM ou de mémoire unifiée avec un contexte court et environ 32 Go pour avoir de la marge (calculateurs tiers ; estimations, pas des chiffres de Qwen). C\'est trop pour un portable de 16 Go ; un portable RTX 5090 de 24 Go est limite, un Mac ou un portable RTX Spark avec 48 Go ou plus de mémoire unifiée convient confortablement (32 Go est juste quand le contexte grandit).',
         ],
         snippetBlocks: [
           {
@@ -1477,6 +1647,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Caractéristiques de l\'Apple MacBook Pro](https://www.apple.com/macbook-pro/specs/) — référence officielle des configurations de mémoire unifiée Apple Silicon.',
           '[Framework Laptop 16](https://frame.work/laptop16) — référence officielle de la conception modulaire à RAM et module GPU évolutifs.',
           '[Notebookcheck: RAMageddon is hitting laptops](https://www.notebookcheck.net/RAMageddon-is-hitting-laptops-now-how-much-more-will-your-next-PC-cost-in-2026.1322551.0.html) — reportage de la presse spécialisée sur les hausses de prix des portables liées à la DRAM.',
+          '[NVIDIA RTX Spark PCs Available Today](https://nvidianews.nvidia.com/news/nvidia-rtx-spark-pcs-available-today-a-new-beginning-for-windows-pcs) — communiqué de NVIDIA du 16 octobre 2026 : fabricants de portables, jusqu\'à 128 Go de mémoire unifiée, à partir de 2 599 $ US, Windows.',
+          '[Apple debuts M5 Pro and M5 Max](https://www.apple.com/newsroom/2026/03/apple-debuts-m5-pro-and-m5-max-to-supercharge-the-most-demanding-pro-workflows/) — Apple Newsroom, 3 mars 2026 : jusqu\'à 64 Go et 307 Go/s (M5 Pro), jusqu\'à 128 Go et 614 Go/s (M5 Max).',
+          '[StorageReview: Best laptops for local AI](https://www.storagereview.com/best/laptops-local-ai) — portables testés en laboratoire avec tok/s et prix (mis à jour le 12 novembre 2026).',
+          '[Framework Laptop 16 RTX 5070 graphics module](https://frame.work/products/laptop16-graphics-module-nvidia-geforce-rtx-5070) — fiche officielle des modules de 8 Go et 12 Go.',
+          '[MacBook Neo technical specifications](https://www.apple.com/macbook-neo/specs/) — Apple : 8 Go de mémoire unifiée.',
+          '[Apple MacBook Neo review (Tom\'s Hardware)](https://www.tomshardware.com/laptops/macbooks/apple-macbook-neo-a18-pro-review) — test avec prix de départ de 599 $ US.',
+          '[Best Laptops for Local LLMs (Computing for Geeks)](https://computingforgeeks.com/best-laptop-for-local-llm/) — guide indépendant avec tableau modèle-mémoire, tableau de vitesse selon la bande passante et notes sur le mode d\'alimentation.',
+          '[Apple introduces the new 14-inch MacBook Pro with M6](https://www.apple.com/newsroom/2026/10/apple-introduces-the-new-14-inch-macbook-pro-with-m6/) — Apple Newsroom, 27 octobre 2026 : puce M6, prix de départ 1 999 $ US, 16 Go de mémoire unifiée au minimum.',
         ],
       },
       faq: {
@@ -1485,7 +1663,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Quel est le meilleur portable pour exécuter des LLM locaux en 2026 ?',
-            a: 'Il n\'existe pas un seul meilleur portable — cela dépend de votre style d\'achat. Un Apple MacBook Pro à grande mémoire unifiée fait tenir les plus grands modèles dans un châssis portable et efficace et constitue le meilleur choix polyvalent. Un portable de jeu NVIDIA à forte VRAM, comme un ASUS ROG ou une station de travail Lenovo ThinkPad, figure parmi les options les plus rapides pour l\'inférence 7B-13B lorsqu\'il est branché, selon le GPU exact et le refroidissement. Un Framework Laptop 16 est le choix si vous voulez un matériel réparable et évolutif. Achetez d\'abord pour la mémoire, puis pour la vitesse.',
+            a: 'Il n\'existe pas un seul meilleur portable — cela dépend de votre style d\'achat. Un Apple MacBook Pro à grande mémoire unifiée fait tenir les plus grands modèles dans un châssis portable et efficace et constitue un excellent choix polyvalent. Un portable de jeu NVIDIA à forte VRAM, comme un ASUS ROG ou une station de travail Lenovo ThinkPad, figure parmi les options les plus rapides pour l\'inférence 7B-13B lorsqu\'il est branché, selon le GPU exact et le refroidissement. Un Framework Laptop 16 est le choix si vous voulez un matériel réparable et évolutif. Achetez d\'abord pour la mémoire, puis pour la vitesse.',
           },
           {
             q: 'De combien de RAM ai-je besoin dans un portable pour LLM locaux ?',
@@ -1517,11 +1695,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Pourquoi les portables pour LLM locaux sont-ils plus chers en 2026 ?',
-            a: 'Une pénurie de DRAM, due au fait que les fabricants de mémoire réorientent leur capacité vers les centres de données d\'IA, a fait grimper les prix des portables tout au long de 2026. La presse spécialisée fait état de hausses d\'environ 15 à 30 % sur certains modèles Dell, Lenovo, Acer et ASUS, et certains analystes s\'attendent à ce que l\'offre reste tendue jusqu\'en 2027. Comme la mémoire est la caractéristique qui décide des modèles qui tiennent, privilégiez la mémoire dont vous avez besoin plutôt que d\'autres options, et vérifiez le prix actuel avant d\'acheter.',
+            a: 'Une pénurie de DRAM, due au fait que les fabricants de mémoire réorientent leur capacité vers les centres de données d\'IA, a fait grimper les prix des portables tout au long de 2026. Notebookcheck fait état de hausses d\'environ 15 à 30 % sur certains modèles Dell, Lenovo, Acer et ASUS, et certains analystes s\'attendent à ce que l\'offre reste tendue jusqu\'en 2027. Comme la mémoire est la caractéristique qui décide des modèles qui tiennent, privilégiez la mémoire dont vous avez besoin plutôt que d\'autres options, et vérifiez le prix actuel avant d\'acheter.',
           },
           {
             q: 'Un portable avec 128 Go de mémoire unifiée peut-il exécuter des modèles 70B ?',
             a: 'Oui. Un modèle 70B en quantification Q4 a besoin d\'environ 40-45 Go, il faut donc un portable disposant de plus de mémoire que ce qu\'offre un GPU de 24 Go. Les MacBook Pro 16 pouces et 14 pouces avec M5 Max atteignent 128 Go de mémoire unifiée, et les portables AMD Ryzen AI Max+ comme l\'ASUS ROG Flow Z13 atteignent également 128 Go, avec une bande passante mémoire plus faible. Attendez-vous à une génération utilisable mais pas rapide, et consultez des benchmarks indépendants pour votre modèle exact.',
+          },
+          {
+            q: 'Qu\'est-ce qu\'un portable NVIDIA RTX Spark, et convient-il aux LLM locaux ?',
+            a: 'RTX Spark est la plateforme Windows de NVIDIA pour portables et ordinateurs de bureau, qui associe un GPU Blackwell RTX et un CPU Grace avec jusqu\'à 128 Go de mémoire unifiée ; NVIDIA a annoncé le 16 octobre 2026 des portables d\'ASUS, Dell, HP, Lenovo, Microsoft et MSI à partir de 2 599 $ US. Le grand pool de mémoire partagée permet de charger des modèles qui ne tiennent pas dans un GPU de portable de 24 Go. StorageReview a mesuré 89.5 tok/s avec Qwen3.6-35B-A3B sur un HP OmniBook Ultra 16 de 128 Go. Selon NVIDIA, RTX Spark ne fonctionne que sous Windows 11, et les configurations de 128 Go coûtent bien plus que le prix de départ (6 229,99 $ US sur HP.com au 14 octobre 2026).',
+          },
+          {
+            q: 'Le MacBook Neo suffit-il pour les LLM locaux ?',
+            a: 'Seulement pour de très petits modèles. Apple indique 8 Go de mémoire unifiée et 60 Go/s de bande passante pour le MacBook Neo, et Tom\'s Hardware cite un prix de départ de 599 $ US. Ces 8 Go sont partagés avec macOS et vos applications, donc seuls de très petits modèles sont réalistes ; nous n\'avons pas mesuré le MacBook Neo. Pour des modèles 7B-13B, choisissez 16-24 Go ou plus.',
+          },
+          {
+            q: 'Quel MacBook Pro choisir pour faire tourner des LLM en local ?',
+            a: 'Choisissez d\'abord selon la mémoire unifiée, puis selon la puce. D\'après Apple, le modèle 14 pouces M6 monte à 32 Go, le M5 Pro à 64 Go (jusqu\'à 307 Go/s) et le M5 Max à 128 Go (jusqu\'à 614 Go/s). Un modèle 70B en Q4 demande environ 40-45 Go : il faut donc un M5 Pro de 64 Go ou un M5 Max ; le M5 Max offre environ le double de bande passante mémoire, ce qui donne en général une génération plus rapide. La mémoire n\'est pas évolutive après l\'achat : prenez la plus grande configuration que votre budget permet.',
+          },
+          {
+            q: 'Qu\'est-ce qui limite les tokens par seconde sur un portable ?',
+            a: 'Surtout la bande passante mémoire. Pour chaque token généré, les poids actifs du modèle sont lus une fois en mémoire ; la vitesse est donc plafonnée à peu près à la bande passante divisée par la taille du fichier du modèle. En calcul, un fichier de 40 Go plafonne vers 15 tok/s à 614 Go/s (M5 Max) et vers 4 tok/s à 170 Go/s (M6) ; les vitesses réelles sont inférieures. C\'est pourquoi une mémoire à forte bande passante et les modèles à mélange d\'experts, qui ne lisent que leurs experts actifs par token, comptent plus que la puissance de calcul brute du GPU.',
+          },
+          {
+            q: 'Une fenêtre de contexte plus longue consomme-t-elle plus de mémoire sur un portable ?',
+            a: 'Oui. Le cache KV grandit avec chaque token de contexte et se trouve en mémoire à côté du modèle. Pour Qwen3-8B (36 couches, 8 têtes clé-valeur et une dimension de tête de 128 selon sa configuration Hugging Face) en précision 16 bits, chaque token demande 2 x 36 x 8 x 128 x 2 octets, soit environ 144 Kio ; un contexte de 32 768 tokens ajoute donc environ 4.5 Gio aux poids du modèle. Prévoyez de la mémoire supplémentaire si vous augmentez la longueur de contexte.',
           },
         ],
       },
@@ -1542,18 +1740,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-22',
-    dateModified: '2026-11-22',
-    next_refresh_due: '2027-04-19',
+    dateModified: '2026-12-18',
+    next_refresh_due: '2027-06-18',
     theme: 'Overview & Reference',
     title: 'ローカルLLM向けノートパソコンのおすすめ：購入ガイド2026',
-    seoTitle: 'ローカルLLM向けノートPCおすすめ2026：MacとThinkPad',
+    seoTitle: 'ローカルLLMノートPCおすすめ：Mac・ThinkPad',
     intro:
-      'ローカルLLM向けのノートパソコン選びのアドバイスの多くは、GPUから始まってそこで終わってしまいます。どのモデルが収まるかを実際に決める数値はメモリです。WindowsゲーミングノートパソコンであればVRAM、Apple Siliconであればunified memoryであり、メモリに収まらないモデルは読み込みに失敗するか、スワップに頼って這うように遅くなります。本ガイドでは、3つの購入スタイルにわたって4つのノートパソコン系統を比較します。携帯できる筐体で最大のメモリを得るためのApple MacBook Pro、NVIDIA GPUの速度を求めるためのLenovo ThinkPadまたはASUS ROGゲーミングノートパソコン、修理性とアップグレード性のためのFramework Laptop 16です。携帯機は熱的な制約により、同じチップを搭載したデスクトップより20～30%遅く動作すると考えてください。2026年を通じてメモリ不足によりノートパソコンの価格が上昇しているため、ここに記載した価格はすべて幅として扱い、購入前に現在の価格を確認してください。',
+      'ローカルLLM向けのノートパソコン選びのアドバイスの多くは、GPUから始まってそこで終わってしまいます。どのモデルが収まるかを実際に決める数値はメモリです。WindowsゲーミングノートパソコンであればVRAM、Apple Siliconであればunified memoryであり、メモリに収まらないモデルは読み込みに失敗するか、スワップに頼って這うように遅くなります。本ガイドでは、3つの購入スタイルにわたって5つのノートパソコン系統を比較します。携帯できる筐体で最大のメモリを得るためのApple MacBook Pro、NVIDIA GPUの速度を求めるためのLenovo ThinkPadまたはASUS ROGゲーミングノートパソコン、修理性とアップグレード性のためのFramework Laptop 16です。携帯機は熱的な制約により、同じチップを搭載したデスクトップより20～30%遅く動作すると考えてください。2026年を通じてメモリ不足によりノートパソコンの価格が上昇しているため、ここに記載した価格はすべて幅として扱い、購入前に現在の価格を確認してください。また、2026年10月に発売されたNVIDIA RTX Sparkノート（最大128 GBのunified memoryを備えたWindowsノートPC）を5つ目の系統として取り上げます。',
     metaDescription:
-      'ローカルLLM向けノートPCのおすすめ：MacBook Pro M5 Pro/Max、ThinkPad、ASUS ROG、Framework 16。必要なRAM・VRAM・unified memoryを購入スタイル別に比較します。',
+      'ローカルLLM向けノートPCのおすすめ：MacBook Pro M5 Pro/Max、ThinkPad、ASUS ROG、Framework 16。RAM・VRAM・unified memoryを購入スタイル別に比較。',
     heroImage: '/images/best-laptops-local-llm-2026-comparison-table-hero-ja.webp',
     twitterDescription:
-      'MacBook Pro、ThinkPad、ASUS ROG、Framework 16 — ローカルLLM向けの4つのノートパソコン系統、ルールは1つ：メモリで選ぶ。どのモデルが収まるかを決めるのはGPU名ではなく、VRAMまたはunified memoryです。',
+      'MacBook Pro、ThinkPad、ASUS ROG、Framework 16 — ローカルLLM向けの5つのノートパソコン系統、ルールは1つ：メモリで選ぶ。どのモデルが収まるかを決めるのはGPU名ではなく、VRAMまたはunified memoryです。',
     affiliateDisclosure: true,
     current_models_mentioned: [
       'Llama 3.2 3B',
@@ -1561,12 +1759,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Qwen3 8B',
       'Llama 3.1 8B',
       'Gemma 3 12B',
+      'gpt-oss:20b',
+      'Qwen3.6-35B-A3B',
     ],
     current_hardware_mentioned: [
       'Apple MacBook Pro (Apple Silicon)',
       'Lenovo ThinkPad with NVIDIA RTX GPU',
       'ASUS ROG gaming laptop with NVIDIA RTX GPU',
       'Framework Laptop 16',
+      'NVIDIA RTX Spark laptop (up to 128 GB unified memory)',
     ],
     audience:
       'ローカルLLMの実行を目的にノートパソコンを選ぶ購入者向け。購入スタイル（携帯性の高いメモリ、NVIDIA GPUの速度、修理可能なハードウェア）と、実行する必要がある最大のモデルによって判断します。',
@@ -1581,19 +1782,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'framework laptop 16 ローカルllm',
     ],
     leadAnswerBlock:
-      '**ローカルLLMに最適なノートパソコンは、GPUが最も速いものではなく、対象モデルに十分なメモリを備えたものです。大容量のunified memoryを搭載したMacBook Proは最大のモデルを携帯して実行でき、VRAMの大きいゲーミングノートパソコンは7B～13Bモデルで速い部類の選択肢で、Framework Laptop 16は修理可能な選択肢です。**',
+      '**ローカルLLMに最適なノートPCは、最速のGPUではなく、対象モデルに十分なメモリを備えたものです。MacBook Proは最大のモデルを携帯して実行でき、VRAMの大きいゲーミングノートは7B～13Bで速い部類です。**',
     quickAnswerTop: {
       ja: {
         question: '2026年にローカルLLMを実行するために、どのノートパソコンを買うべきですか？',
         answer:
           'まずメモリ、次に速度で選んでください。大容量のunified memoryを搭載したApple MacBook Proは、携帯できる効率的な筐体に最大のモデルを収めます。VRAMの大きいNVIDIA RTX GPUを搭載したLenovo ThinkPadまたはASUS ROGゲーミングノートパソコンは、電源に接続したときの7B～13B推論で速い部類に入ります（正確なGPUと冷却によります）。Framework Laptop 16は修理性とアップグレードのための選択肢です。デスクトップより20～30%遅くなると考えてください。2026年はメモリ不足でノートパソコンの価格が上がっているため、現在の価格を確認してください。',
         bullets: [
-          '携帯性の高いメモリ：大容量のunified memoryを搭載したApple MacBook Pro — 最大のモデル、最良のバッテリー',
+          '携帯性の高いメモリ：大容量のunified memoryを搭載したApple MacBook Pro — 最大のモデル、長いバッテリー駆動時間',
           '7B～13Bで速い部類：VRAMの大きいNVIDIA RTX GPUを搭載したゲーミングノートパソコン（ThinkPadまたはASUS ROG）',
           '修理可能な選択肢：Framework Laptop 16 — アップグレード可能なRAMとストレージ',
           '最低8 GB、推奨16 GB以上を見込む。デスクトップより20～30%遅くなると考える',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1605,6 +1806,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Apple MacBook Pro', anchor: '#family-macbook' },
       { label: 'Lenovo ThinkPadとワークステーションノートパソコン', anchor: '#family-thinkpad' },
       { label: 'ASUS ROGとゲーミングノートパソコン', anchor: '#family-rog' },
+      { label: 'RTX SparkとRyzen AI Max+', anchor: '#family-rtx-spark' },
       { label: 'Framework Laptop 16', anchor: '#family-framework' },
       { label: 'どれくらいのメモリが必要か？', anchor: '#memory-needs' },
       { label: '意思決定フローチャート', anchor: '#decision-flowchart' },
@@ -1619,10 +1821,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          '**制約となるのはメモリであり、GPU名ではありません。** VRAMやunified memoryに収まらないモデルは、読み込みに失敗するか、スワップにあふれて対話的な利用には遅すぎる状態になります。対象モデルが必要とするメモリで選び、その後に速度を最適化してください。',
+          '**制約となるのはメモリであり、GPU名ではありません。** VRAMやunified memoryに収まらないモデルは、読み込みに失敗するかスワップで遅くなりすぎます。対象モデルが必要とするメモリで選び、その後に速度を最適化してください。',
           '**携帯性の高いメモリ：Apple MacBook Pro。** Apple SiliconはCPUとGPUの間で1つのunified memoryプールを共有するため、大容量メモリの構成は同等のゲーミングノートパソコンよりも大きなモデルを収め、しかも一般に同等のゲーミングノートパソコンより電力効率が高い傾向があります（メーカーの公表値は作業負荷によって異なります）。',
           '**7B～13Bで速い部類：VRAMの大きいNVIDIAゲーミングノートパソコン。** RTX GPUを搭載したLenovo ThinkPadワークステーションやASUS ROGノートパソコンは、電源に接続したときの7B～13B推論で速い部類に入ります（正確なGPUと冷却によります）。現行のRTX 50シリーズ搭載ノートパソコンのGPUは、VRAMが8 GB（RTX 5070）、12 GB（RTX 5070 Ti）、16 GB（RTX 5080）、24 GB（RTX 5090）で、旧世代のRTX 4060（8 GB）搭載ノートパソコンは、Qwen3 8Bのような8Bモデルで推定34～44トークン/秒です（メモリ帯域幅から導いたPromptQuorumの推定値であり、ラボでの実測ではありません。詳しくは当サイトのノートパソコンガイドをご覧ください）。',
           '**修理可能な選択肢：Framework Laptop 16。** アップグレード可能なRAMとストレージ、そしてモジュール式の設計を備えているため、機器全体を買い替える代わりに後からメモリを増やせます — 最初の構成では足りなくなる事態への備えになります。',
+          '**Windowsで大きなモデルを動かす：RTX SparkとRyzen AI Max+。** 2026年10月以降、NVIDIA RTX Sparkノート（最大128 GBのunified memory、NVIDIAによると$2,599から）とAMD Ryzen AI Max+ノート（HP ZBook Ultra G1a 14では最大96 GBを割り当て可能）が、24 GBのノートPC用VRAMに収まらないモデル向けのunified memoryという選択肢をWindowsユーザーに提供しています。',
           '**メモリの最低ライン：** 8 GBはQ4_K_Mで7Bモデルを実行し、16 GBは13Bを余裕をもって実行し、大容量のMacBook Pro構成ははるかに大きなモデルに届きます。OS用に常に2～4 GBの余裕を残してください。Macでは共有メモリのうちmacOSに少なくとも8 GBが必要なため、16 GBのMacBookでモデルに使えるのは約8 GBで、13Bモデルには24 GBが必要です。',
           '**デスクトップとの差を見込んでください。** ノートパソコンは、熱的な制約により持続的な負荷でクロックが下がるため、同じチップを搭載したデスクトップよりおよそ20～30%遅く動作します。',
           '**Windowsではバッテリーがすべてを変えます。** ゲーミングノートパソコンは通常、バッテリー駆動時に専用GPUを無効化または抑制し、推論を這うような速度まで落とします — 電源に接続して使う前提で計画してください。Apple Siliconはバッテリー駆動でも使用でき、はるかに効率的です。',
@@ -1637,6 +1840,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Lenovo ThinkPad / ワークステーション：** NVIDIA RTX GPUオプションを備えた堅牢な作り — 電源接続での7B～13B推論に強いです。',
           '**ASUS ROGゲーミングノートパソコン：** VRAMの大きいRTX GPUとゲーミング水準の冷却 — 電源接続時に速い部類の7B～13B向け選択肢です（正確なGPUと冷却によります）。',
           '**Framework Laptop 16：** アップグレード可能なRAMとストレージを備えたモジュール式・修理可能な設計 — 後から増やせるメモリを買えます。',
+          '**NVIDIA RTX Spark / Ryzen AI Max+ ノートPC：** Windowsで最大128 GBのunified memory — 24 GBを超えるモデル向けのMacBook Proの代替です。',
           '**Q4_K_Mでのメモリの目安：** 8 GBは7Bモデルを実行し、16 GBは13Bを実行します。OS用に常に2～4 GBを空けておいてください（Macではシステム用に8 GB、つまり13Bには24 GBが必要）。',
           '**速度の目安：** 8Bモデル（Qwen3 8B、ファイルサイズ5.2 GB）は、デュアルチャネルRAMを備えたノートパソコンのCPUで推定8～15トークン/秒、Apple M3～M5で13～26トークン/秒、旧世代のRTX 4060搭載ノートパソコンのGPUで34～44トークン/秒で動作します（メモリ帯域幅から導いたPromptQuorumの推定値であり、ラボでの実測ではありません）。',
           '**デスクトップとの差：** 熱によるスロットリングのため、ノートパソコンの持続速度は同じチップのデスクトップよりおよそ20～30%低いと見込んでください。',
@@ -1676,7 +1880,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       comparisonTable: {
         id: 'comparison-table',
-        title: 'ローカルLLM向けに4つのノートパソコン系統を比較する',
+        title: 'ローカルLLM向けに5つのノートパソコン系統を比較する',
         content:
           '速度の数値は、当サイトのノートパソコンガイドから引用した推定値であり、メモリ帯域幅から導いたもので、ラボでの実測ではありません — 8Bモデル（Qwen3 8B）は、ノートパソコンのCPUで推定8～15トークン/秒、Apple M3～M5で13～26トークン/秒、旧世代のRTX 4060搭載ノートパソコンのGPUで34～44トークン/秒で動作します。「最適な用途」の列は購入スタイルを反映しており、単一のSKUではありません。価格は幅で表しています — DRAM不足により2026年を通じてノートパソコンの価格が上昇しているため、購入前に確認してください。',
         snippetBlocks: [
@@ -1695,7 +1899,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'ノートパソコン系統': 'Apple MacBook Pro',
             'メモリモデル': 'unified memory（CPU + GPU共有）',
             '8B速度（推定、引用データ）': 'Apple M3～M5で13～26トークン/秒（推定）',
-            '最適な用途': '最大のモデルを携帯、最良のバッテリー寿命',
+            '最適な用途': '最大のモデルを携帯、長いバッテリー寿命',
             '価格帯': '中位～プレミアム。現在の価格を確認',
           },
           {
@@ -1711,6 +1915,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '8B速度（推定、引用データ）': '旧世代のRTX 4060 GPUで34～44トークン/秒（推定）',
             '最適な用途': '電源接続時に速い部類の7B～13B向け選択肢',
             '価格帯': '中位の価格帯。現在の価格を確認',
+          },
+          {
+            'ノートパソコン系統': 'NVIDIA RTX Spark / Ryzen AI Max+ ノートPC',
+            'メモリモデル': 'unified memory（CPU+GPU共有）、最大128 GB',
+            '8B速度（推定、引用データ）': '8Bの値なし。StorageReview：Qwen3.6-35B-A3Bで89.5 tok/s（別のテスト条件）',
+            '最適な用途': 'Windowsで大きなモデル',
+            '価格帯': '$2,599から（NVIDIA）；現在の価格を確認',
           },
           {
             'ノートパソコン系統': 'Framework Laptop 16',
@@ -1736,6 +1947,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'あなたの状況': '時間をかけてノートパソコンを自分で修理・アップグレードしたい', 'これを買う': 'Framework Laptop 16' },
           { 'あなたの状況': 'おもに7Bモデルを実行し、バランスの取れた日常用ノートパソコンがほしい', 'これを買う': '中容量のunified memoryを搭載したMacBook Pro' },
           { 'あなたの状況': '迷っていて、最も無難な最初の1台がほしい', 'これを買う': 'Apple MacBook Pro — メモリ・効率・バッテリーの最良のバランス' },
+          { 'あなたの状況': 'Macではなく、Windowsで大きなモデルを動かしたい', 'これを買う': '64〜128 GBのunified memoryを備えたNVIDIA RTX SparkまたはRyzen AI Max+ノートPC' },
         ],
       },
       familyMacbook: {
@@ -1748,8 +1960,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**MacBook Proを使うべき場合：** 最大のモデル向けに携帯できるノートパソコンを1台ほしい、バッテリー寿命を重視する、推論のために電源に接続する必要のない静かな機器を好む場合です。',
           '**引用した速度データ：** 8Bモデルは、Apple M3～M5（Appleによるとunified memory帯域幅は100～153 GB/s）で推定13～26トークン/秒で動作します（PromptQuorumの推定値であり、ラボでの実測ではありません）。M5 Pro（307 GB/s）やM5 Max（最大614 GB/s）ではさらに速くなります。大容量のunified memory構成は13Bモデルを高速メモリに完全に収めます。',
           '**慎重に構成する：** unified memoryは購入後にアップグレードできません。予算が許す限り多くのメモリを買ってください — それはあなたの最大のモデルを恒久的に決める仕様です。',
+          '**新しいベースチップM6：** Appleの2026年10月27日の発表によると、M6搭載の14インチMacBook Proは$1,999からで、2026年11月6日から出荷されます。Appleの仕様では、unified memoryは16・24・32 GBで最大170 GB/s、LLMのプロンプト処理はM5搭載の14インチモデルより最大1.3倍高速とされています（Apple自身のテスト）。32 GBを超える場合は、引き続きM5 Pro（最大64 GB）またはM5 Max（最大128 GB）を選びます。',
           '**チップの段階を把握する：** Appleの仕様によると、M5 Proは最大64 GBのunified memory（帯域幅307 GB/s）、M5 Maxは最大128 GB（GPUコア数により460～614 GB/s）まで対応します — 70Bクラスのモデルには128 GBのM5 Maxが適した構成です。ベースのM5チップのモデルは32 GBまでです。',
-          '**見送る理由：** 電源接続で可能な限り速い7B～13B推論には、VRAMの大きいNVIDIAゲーミングノートパソコンの方が速く、またMacBook Proはユーザー自身が修理できません。',
+          '**見送る理由：** 電源接続で可能な限り速い7B～13B推論には、VRAMの大きいNVIDIAゲーミングノートパソコンの方が速い傾向があり（GPUと冷却により異なります）、またMacBook Proはユーザー自身が修理できません。',
         ],
         callouts: [
           {
@@ -1822,6 +2035,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**引用した速度データ：** 旧世代のRTX 4060（8 GB）搭載ノートパソコンは、Qwen3 8Bのような8Bモデルで推定34～44トークン/秒です（メモリ帯域幅から導いたPromptQuorumの推定値であり、ラボでの実測ではありません）。現行のRTX 50シリーズ搭載ノートパソコンはVRAMが8 GB（RTX 5070）から24 GB（RTX 5090）まであり、12 GBのGPUなら13Bを余裕をもって実行します。冷却が優れていると熱スロットリングが遅れます。熱スロットリングは持続的な生成の後に始まり、その時期はノートパソコンの冷却設計によって異なります。',
           '**メモリ重視で構成する：** 13Bの余裕のために、システムRAMを少なくとも16 GB、GPUは12 GBのVRAMを選んでください。7Bが上限であれば、8 GBのVRAMのモデルでも問題ありません。',
           '**大型モデル向けの代替案：** ASUS ROG Flow Z13はAMD Ryzen AI Max+ 395を搭載し、最大128 GBのunified memoryを備えるため、24 GB VRAMのどのノートパソコン用GPUよりもはるかに大きなモデルを読み込めます — ただしメモリ帯域幅はM5 Maxより低いため、生成は遅くなります。120Bクラスのモデルが毎秒数トークンにとどまるというコミュニティの報告は、独立したベンチマークではありません。',
+          '**電源モードも影響します：** Computing for Geeksは、公開されているCUDAベンチマークの一覧を引用し、RTX 5090搭載のHP Omen Max 16が140〜160 Wで175 W時の速度の1〜4%以内に収まった一方、95 Wモードでは約28%遅くなったと報告しています。速度を比較する前に、ノートPCの電源設定を確認してください。',
           '**見送る理由：** 専用GPUはバッテリー駆動時に無効化または抑制され、推論を這うような速度まで落とします。またファンの音とバッテリーの消耗はMacBook Proより明らかに大きくなります。',
         ],
         callouts: [
@@ -1851,6 +2065,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+      familyRtxSpark: {
+        id: 'family-rtx-spark',
+        title: 'NVIDIA RTX SparkとRyzen AI Max+搭載ノートPC：Windowsで大容量メモリ',
+        content:
+          '**2026年10月に発売されたNVIDIA RTX Sparkノートと、AMD Ryzen AI Max+ノートは、24 GBのノートPC用GPUに収まらないモデルを動かすためのWindows側の選択肢です。** どちらもCPUとGPUで1つのunified memoryプールを共有するため、モデルのサイズは別個のVRAM値ではなく、このプールによって制限されます。',
+        items: [
+          '**概要：** NVIDIAの2026年10月16日の発表によると、RTX SparkはBlackwell RTX GPUとGrace CPUを組み合わせ、最大128 GBのunified memoryを備えます。ノートはASUS、Dell、HP、Lenovo、Microsoft、MSIから登場しています。NVIDIAは対応OSとしてWindows 11を挙げており、これらのノートについてLinuxには触れていません。',
+          '**価格：** NVIDIAはノートの開始価格を$2,599としており、価格と構成は地域によって異なります。StorageReviewのレビューでは、128 GBのHP OmniBook Ultra 16はHP.comで$6,229.99（2026年10月14日時点）、32 GB版は$3,199.99でした。',
+          '**実測速度：** StorageReviewは、128 GBのHP OmniBook Ultra 16（RTX Spark）でQwen3.6-35B-A3Bを89.5 tok/s、gpt-oss:20bを58.0 tok/sと計測しました。RTX Spark用の独自テストスイートによるもので、他のノートPCのテストとは比較できません。',
+          '**Ryzen AI Max+という選択肢：** Ryzen AI Max+ PRO 395搭載のHP ZBook Ultra G1a 14は、最大96 GBの割り当て可能なunified memoryを備えます。StorageReviewはこの機種でGemma 3 27Bを8.96 tok/sと計測しました。上で紹介したASUS ROG Flow Z13もRyzen AI Max+ 395を搭載しています。',
+          '**Linux：** NVIDIAのページが挙げているのはWindows 11のみです。Computing for Geeksは、テストされたRTX Sparkノートが、ネイティブLinuxでは約79%遅くデコードした一方、Windows Subsystem for LinuxではWindowsと同等だったと報告しています。これは単一の二次情報なので、Linux環境を計画する前に対応状況を確認してください。',
+          '**見送る理由：** 128 GB構成は本ガイドの中でも特に高価なノートPCに入ること（上記の価格を参照）、NVIDIAがこれらのノートPCで案内しているのはWindows 11のみであること、そしてRTX Spark・Ryzen AI Max+・MacBook Pro M5 Maxを同じモデル・同じ設定で比較したベンチマークを私たちは確認できていないことです。',
+        ],
+        callouts: [
+          {
+            type: 'note',
+            text: '異なるテストスイートの速度は別々に扱ってください。上記のStorageReviewの数値はツールもモデルも異なるため、各ノートPCに何ができるかを示すもので、どれが速いかを示すものではありません。',
+          },
+        ],
+      },
       familyFramework: {
         id: 'family-framework',
         title: 'Framework Laptop 16：修理可能でアップグレードできる選択肢',
@@ -1862,6 +2096,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**メモリの利点：** RAMがアップグレード可能なため、7Bモデル向けの小さめの構成で始め、後から13B作業のためにメモリを追加できます 。多くのゲーミングノートパソコンやThinkPadワークステーションもソケット式のRAMを備えていますが、Framework Laptop 16にはさらに交換可能なGPUモジュールがあります。実際のモデルのRAMスロットを確認してください。',
           '**今のために構成し、将来のために計画する：** 増やせると分かったうえで、現在の対象モデルに十分なメモリを買ってください。グラフィックスモジュールは交換可能です。FrameworkはLaptop 16用のGPUモジュールを販売しているため、小さめのモジュールから始めて後で交換できます。購入前に、モジュールの選択肢、VRAM、現在の価格を[Framework Laptop 16のページ](https://frame.work/laptop16)で確認してください。',
           '**見送る理由：** 携帯できる筐体で絶対的に最大のunified memoryがほしい場合は、大容量メモリのMacBook Proの方が大きなモデルを収めます。またゲーミングノートパソコンは1ドルあたりの純粋なGPU速度がより高いことがあります。',
+          '**グラフィックスモジュール（RTX 5070）：** FrameworkはLaptop 16向けに、8 GBまたは12 GBのGDDR7を備えたRTX 5070モジュール（最大100 W TGP）を販売しています。2026年12月18日時点で、ドイツのFrameworkストアでは税込779 €と1,329 €で掲載され、売り切れでした。',
         ],
         callouts: [
           {
@@ -1901,6 +2136,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**32 GB以上 — マルチタスクの多い13B、またはより大きなモデル：** 他のアプリと並行しての13Bに余裕があり、13Bを超えて踏み出すための入り口です。',
           '**大容量のMacBook Pro unified memory — 携帯できる最大のモデル：** GPUがメモリプール全体を共有するため、大容量メモリのMacBook Proは16 GBのWindowsノートパソコンをはるかに超えるモデルを収めます。',
           '**8 GBを使うべき場合：** 7Bモデルがあなたの作業をカバーする場合。**16 GB以上を選ぶべき場合：** 13Bモデルを使いたい、または推論と並行してブラウザとエディタを動かす場合です。',
+          '**Mixture-of-Experts（MoE）モデル（Q4で約21〜22 GB）：** Qwen3.6-35B-A3Bのようなモデルは、Q4_K_Mのファイルが約21〜22 GBです。短いコンテキストなら24 GBのVRAMまたはunified memory、余裕を持たせるなら約32 GBを見込んでください（第三者の計算ツールによる推定で、Qwenの公表値ではありません）。16 GBのノートPCには大きすぎ、24 GBのRTX 5090ノートはぎりぎりで、48 GB以上のunified memoryを持つMacやRTX Sparkノートなら余裕を持って収まります（コンテキストが長くなると32 GBはぎりぎりです）。',
         ],
         snippetBlocks: [
           {
@@ -2003,6 +2239,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Apple MacBook Pro 技術仕様](https://www.apple.com/macbook-pro/specs/) — Apple Siliconのunified memory構成の公式リファレンス。',
           '[Framework Laptop 16](https://frame.work/laptop16) — アップグレード可能なRAMとGPUモジュールのモジュール式設計の公式リファレンス。',
           '[Notebookcheck: RAMageddon is hitting laptops](https://www.notebookcheck.net/RAMageddon-is-hitting-laptops-now-how-much-more-will-your-next-PC-cost-in-2026.1322551.0.html) — DRAM高騰に伴うノートパソコン価格上昇に関する専門メディアの報道。',
+          '[NVIDIA RTX Spark PCs Available Today](https://nvidianews.nvidia.com/news/nvidia-rtx-spark-pcs-available-today-a-new-beginning-for-windows-pcs) — NVIDIAの2026年10月16日のプレスリリース：ノートPCメーカー、最大128 GBのunified memory、$2,599から、Windows。',
+          '[Apple debuts M5 Pro and M5 Max](https://www.apple.com/newsroom/2026/03/apple-debuts-m5-pro-and-m5-max-to-supercharge-the-most-demanding-pro-workflows/) — Apple Newsroom、2026年3月3日：M5 Proは最大64 GB・307 GB/s、M5 Maxは最大128 GB・614 GB/s。',
+          '[StorageReview: Best laptops for local AI](https://www.storagereview.com/best/laptops-local-ai) — tok/sと価格付きのラボテスト済みノートPC（2026年11月12日更新）。',
+          '[Framework Laptop 16 RTX 5070 graphics module](https://frame.work/products/laptop16-graphics-module-nvidia-geforce-rtx-5070) — 8 GBと12 GBモジュールの公式掲載ページ。',
+          '[MacBook Neo technical specifications](https://www.apple.com/macbook-neo/specs/) — Apple：unified memory 8 GB。',
+          '[Apple MacBook Neo review (Tom\'s Hardware)](https://www.tomshardware.com/laptops/macbooks/apple-macbook-neo-a18-pro-review) — 開始価格$599を伝えるレビュー。',
+          '[Best Laptops for Local LLMs (Computing for Geeks)](https://computingforgeeks.com/best-laptop-for-local-llm/) — モデルとメモリの対応表、帯域幅に基づく速度表、電源モードの注記を含む独立ガイド。',
+          '[Apple introduces the new 14-inch MacBook Pro with M6](https://www.apple.com/newsroom/2026/10/apple-introduces-the-new-14-inch-macbook-pro-with-m6/) — Apple Newsroom、2026年10月27日：M6チップ、開始価格$1,999、unified memoryは16 GBから。',
         ],
       },
       faq: {
@@ -2011,7 +2255,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: '2026年にローカルLLMを実行するのに最適なノートパソコンは何ですか？',
-            a: '唯一の最適なノートパソコンというものはなく、あなたの購入スタイルによります。大容量のunified memoryを搭載したApple MacBook Proは、携帯できる効率的な筐体に最大のモデルを収め、最良の万能な選択肢です。VRAMの大きいNVIDIAゲーミングノートパソコン、たとえばASUS ROGやLenovo ThinkPadワークステーションは、電源に接続したときの7B～13B推論で速い部類に入ります（正確なGPUと冷却によります）。Framework Laptop 16は、修理・アップグレードできるハードウェアがほしい場合の選択肢です。まずメモリ、次に速度で選んでください。',
+            a: '唯一の最適なノートパソコンというものはなく、あなたの購入スタイルによります。大容量のunified memoryを搭載したApple MacBook Proは、携帯できる効率的な筐体に最大のモデルを収め、有力な万能の選択肢です。VRAMの大きいNVIDIAゲーミングノートパソコン、たとえばASUS ROGやLenovo ThinkPadワークステーションは、電源に接続したときの7B～13B推論で速い部類に入ります（正確なGPUと冷却によります）。Framework Laptop 16は、修理・アップグレードできるハードウェアがほしい場合の選択肢です。まずメモリ、次に速度で選んでください。',
           },
           {
             q: 'ローカルLLM向けのノートパソコンにはどれくらいのRAMが必要ですか？',
@@ -2043,7 +2287,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '2026年にローカルLLM向けのノートパソコンが高くなっているのはなぜですか？',
-            a: 'メモリメーカーがAIデータセンター向けに生産能力を振り向けたことによるDRAM不足で、2026年を通じてノートパソコンの価格が上昇しています。専門メディアの報道では、Dell、Lenovo、Acer、ASUSの一部のモデルでおよそ15～30%の値上げが伝えられており、一部のアナリストは供給の逼迫が2027年まで続くと見ています。どのモデルが収まるかを決めるのはメモリの仕様なので、他のアップグレードよりも必要なメモリを優先し、購入前にリアルタイムの価格を確認してください。',
+            a: 'メモリメーカーがAIデータセンター向けに生産能力を振り向けたことによるDRAM不足で、2026年を通じてノートパソコンの価格が上昇しています。Notebookcheckの報道では、Dell、Lenovo、Acer、ASUSの一部のモデルでおよそ15～30%の値上げが伝えられており、一部のアナリストは供給の逼迫が2027年まで続くと見ています。どのモデルが収まるかを決めるのはメモリの仕様なので、他のアップグレードよりも必要なメモリを優先し、購入前にリアルタイムの価格を確認してください。',
           },
           {
             q: 'unified memoryが128 GBのノートパソコンで70Bモデルは動かせますか？',
@@ -2052,6 +2296,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             q: 'ローカルAIモデルを実行するには、ノートパソコンとデスクトップのどちらが良いですか？',
             a: '同じ予算ならデスクトップの方が性能面で有利です。24 GBのカードを載せ、フルパワーで動かし、しっかり冷却できるためです。持ち運びが必要な場合はノートパソコンが向いていますが、持続的な速度は約20～30%低くなります。ローカルでAIモデルを動かすPCを1台だけ持ち、しかも持ち運べる必要があるなら、決め手になるのはCPUではなくunified memoryまたはVRAMです。上で紹介した各ノートパソコン系統はこの数値を軸に整理しています。',
+          },
+          {
+            q: 'NVIDIA RTX Sparkノートとは何ですか？ローカルLLMに向いていますか？',
+            a: 'RTX Sparkは、Blackwell RTX GPUとGrace CPU、最大128 GBのunified memoryを組み合わせた、NVIDIAのノートPC・デスクトップ向けWindowsプラットフォームです。NVIDIAは2026年10月16日に、ASUS、Dell、HP、Lenovo、Microsoft、MSIのノートを$2,599からと発表しました。共有メモリプールが大きいため、24 GBのノートPC用GPUに収まらないモデルも読み込めます。StorageReviewは128 GBのHP OmniBook Ultra 16でQwen3.6-35B-A3Bを89.5 tok/sと計測しました。NVIDIAによるとRTX SparkはWindows 11のみ対応で、128 GB構成は開始価格よりかなり高くなります（HP.comで$6,229.99、2026年10月14日時点）。',
+          },
+          {
+            q: 'MacBook NeoはローカルLLMに十分ですか？',
+            a: '非常に小さなモデルに限られます。AppleはMacBook Neoのunified memoryを8 GB、メモリ帯域幅を60 GB/sとしており、Tom\'s Hardwareは開始価格を$599と伝えています。この8 GBはmacOSやアプリと共有されるため、現実的なのは非常に小さなモデルだけです。MacBook Neoは私たちでは計測していません。7B〜13Bのモデルには16〜24 GB以上を選んでください。',
+          },
+          {
+            q: 'ローカルLLMに最適なMacBook Proはどれですか？',
+            a: 'まずunified memory、次にチップで選びます。Appleによると、M6搭載の14インチは最大32 GB、M5 Proは最大64 GB（最大307 GB/s）、M5 Maxは最大128 GB（最大614 GB/s）です。70BモデルのQ4は約40〜45 GBを必要とするため、64 GBのM5 ProかM5 Maxが必要で、M5 Maxはメモリ帯域幅が約2倍あり、一般に生成が速くなります。購入後にメモリは増設できないため、予算の許す最大構成を選んでください。',
+          },
+          {
+            q: 'ノートPCで1秒あたりのトークン数を決めるものは何ですか？',
+            a: '主にメモリ帯域幅です。1トークンを生成するたびに、アクティブなモデルの重みをメモリから1回読み込むため、速度はおおむねメモリ帯域幅÷モデルのファイルサイズで頭打ちになります。計算上、40 GBのモデルファイルは614 GB/s（M5 Max）で約15 tok/s、170 GB/s（M6）で約4 tok/sが上限で、実際の速度はそれより低くなります。そのため、GPUの演算性能そのものよりも、高帯域のメモリや、トークンごとにアクティブなエキスパートだけを読むMixture-of-Expertsモデルのほうが重要です。',
+          },
+          {
+            q: 'コンテキストを長くすると、ノートPCではメモリをより多く使いますか？',
+            a: 'はい。KVキャッシュはコンテキストのトークンごとに増え、モデルと並んでメモリに載ります。Qwen3-8B（Hugging Faceの設定では36層、8個のキー・バリューヘッド、ヘッド次元128）を16ビット精度で使う場合、1トークンあたり2 x 36 x 8 x 128 x 2バイト、約144 KiBが必要で、32,768トークンのコンテキストではモデルの重みに加えて約4.5 GiBが必要です。コンテキスト長を伸ばすときは、メモリに余裕を持たせてください。',
           },
         ],
       },
@@ -2072,18 +2336,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-22',
-    dateModified: '2026-11-09',
-    next_refresh_due: '2027-04-19',
+    dateModified: '2026-12-18',
+    next_refresh_due: '2027-06-18',
     theme: 'Overview & Reference',
     title: '运行本地大语言模型的最佳笔记本电脑：2026 购买指南',
     seoTitle: '2026本地LLM最佳笔记本：从MacBook到ThinkPad',
     intro:
-      '大多数关于本地大语言模型笔记本的建议都从 GPU 说起，也止于 GPU。真正决定哪个模型能装下的数字是内存：Windows 游戏本上的 VRAM，或 Apple Silicon 上的统一内存——装不进内存的模型要么加载失败，要么靠交换分区慢得像爬。本指南按三种购买取向对比四个笔记本系列：追求便携机身中最大内存的 Apple MacBook Pro，追求 NVIDIA GPU 速度的 Lenovo ThinkPad 或 ASUS ROG 游戏本，以及追求可维修与可升级的 Framework Laptop 16。受散热限制，便携机型的运行速度通常比搭载同款芯片的台式机慢 20-30%。2026 年内存短缺推高了笔记本价格，因此请把这里的每个价格都视为一个区间，并在购买前确认当前价格。',
+      '大多数关于本地大语言模型笔记本的建议都从 GPU 说起，也止于 GPU。真正决定哪个模型能装下的数字是内存：Windows 游戏本上的 VRAM，或 Apple Silicon 上的统一内存——装不进内存的模型要么加载失败，要么靠交换分区慢得像爬。本指南按三种购买取向对比五个笔记本系列：追求便携机身中最大内存的 Apple MacBook Pro，追求 NVIDIA GPU 速度的 Lenovo ThinkPad 或 ASUS ROG 游戏本，以及追求可维修与可升级的 Framework Laptop 16。受散热限制，便携机型的运行速度通常比搭载同款芯片的台式机慢 20-30%。2026 年内存短缺推高了笔记本价格，因此请把这里的每个价格都视为一个区间，并在购买前确认当前价格。此外，自 2026 年 10 月起上市的 NVIDIA RTX Spark 笔记本（统一内存最高 128 GB 的 Windows 笔记本）作为第五个系列一并介绍。',
     metaDescription:
       '2026 年运行本地大语言模型的最佳笔记本：MacBook Pro M5 Pro/Max、ThinkPad、ASUS ROG、Framework 16。需要多少 RAM、VRAM 和统一内存，按购买取向对比。',
     heroImage: '/images/best-laptops-local-llm-2026-comparison-table-hero-zh.webp',
     twitterDescription:
-      'MacBook Pro、ThinkPad、ASUS ROG、Framework 16——四个运行本地大语言模型的笔记本系列，一条准则：按内存选购。决定能装下哪个模型的是 VRAM 或统一内存，而非 GPU 名称。',
+      'MacBook Pro、ThinkPad、ASUS ROG、Framework 16——五个运行本地大语言模型的笔记本系列，一条准则：按内存选购。决定能装下哪个模型的是 VRAM 或统一内存，而非 GPU 名称。',
     affiliateDisclosure: true,
     current_models_mentioned: [
       'Llama 3.2 3B',
@@ -2091,12 +2355,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Qwen3 8B',
       'Llama 3.1 8B',
       'Gemma 3 12B',
+      'gpt-oss:20b',
+      'Qwen3.6-35B-A3B',
     ],
     current_hardware_mentioned: [
       'Apple MacBook Pro (Apple Silicon)',
       'Lenovo ThinkPad with NVIDIA RTX GPU',
       'ASUS ROG gaming laptop with NVIDIA RTX GPU',
       'Framework Laptop 16',
+      'NVIDIA RTX Spark laptop (up to 128 GB unified memory)',
     ],
     audience:
       '专门为运行本地大语言模型而挑选笔记本的买家，按购买取向（便携机身中最大内存、NVIDIA GPU 速度，或可维修硬件）以及需要运行的最大模型来做决定。',
@@ -2111,19 +2378,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'framework laptop 16 本地大语言模型',
     ],
     leadAnswerBlock:
-      '**运行本地大语言模型的最佳笔记本，是拥有足够内存装下你目标模型的那一台，而不是 GPU 最快的那一台。配备大容量统一内存的 MacBook Pro 能便携地运行最大的模型，高 VRAM 的游戏本是运行 7B-13B 模型较快的选择之一，而 Framework Laptop 16 是可维修的选择。**',
+      '**运行本地大语言模型的最佳笔记本，是拥有足够内存装下你目标模型的那一台，而不是 GPU 最快的那一台。配备大容量统一内存的 MacBook Pro 能便携地运行最大的模型，高 VRAM 的游戏本是运行 7B-13B 模型较快的选择之一。**',
     quickAnswerTop: {
       zh: {
         question: '2026 年运行本地大语言模型应该买哪台笔记本？',
         answer:
           '先按内存、再按速度选购。配备大容量统一内存的 Apple MacBook Pro 能在便携高效的机身中装下最大的模型。配备高 VRAM NVIDIA RTX GPU 的 Lenovo ThinkPad 或 ASUS ROG 游戏本在接通电源时属于运行 7B-13B 推理较快的选择（视具体 GPU 与散热而定）。Framework Laptop 16 是追求可维修与可升级的选择。预计速度比台式机慢 20-30%。笔记本价格会随机型周期变动，请查看当前价格。',
         bullets: [
-          '便携内存最大：配备大容量统一内存的 Apple MacBook Pro——最大的模型、最佳的续航',
+          '便携内存最大：配备大容量统一内存的 Apple MacBook Pro——最大的模型、续航时间长',
           '7B-13B 较快：配备高 VRAM NVIDIA RTX GPU 的游戏本（ThinkPad 或 ASUS ROG）',
           '可维修之选：Framework Laptop 16——可升级的 RAM 与存储',
           '至少按 8 GB 规划，推荐 16 GB 以上；预计速度比台式机慢 20-30%',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -2135,6 +2402,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Apple MacBook Pro', anchor: '#family-macbook' },
       { label: 'Lenovo ThinkPad 与工作站笔记本', anchor: '#family-thinkpad' },
       { label: 'ASUS ROG 与游戏本', anchor: '#family-rog' },
+      { label: 'RTX Spark 与 Ryzen AI Max+', anchor: '#family-rtx-spark' },
       { label: 'Framework Laptop 16', anchor: '#family-framework' },
       { label: '你需要多少内存？', anchor: '#memory-needs' },
       { label: '决策流程图', anchor: '#decision-flowchart' },
@@ -2153,6 +2421,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**便携内存最大：Apple MacBook Pro。** Apple Silicon 在 CPU 与 GPU 之间共享同一个统一内存池，因此大容量内存配置能装下比同级游戏本更大的模型——同时通常比同级游戏本能效更高（厂商给出的数据因工作负载而异）。',
           '**7B-13B 较快：高 VRAM 的 NVIDIA 游戏本。** 配备 RTX GPU 的 Lenovo ThinkPad 工作站或 ASUS ROG 笔记本在接通电源时属于运行 7B-13B 推理较快的选择（视具体 GPU 与散热而定）。当前 RTX 50 系列笔记本 GPU 的 VRAM 为 8 GB（RTX 5070）、12 GB（RTX 5070 Ti）、16 GB（RTX 5080）或 24 GB（RTX 5090）；上一代 RTX 4060（8 GB）笔记本运行 Qwen3 8B 等 8B 模型的估算速度为 34-44 tok/s（PromptQuorum 根据内存带宽推算的估算值，并非实验室实测；详见我们的笔记本指南）。',
           '**可维修之选：Framework Laptop 16。** 它拥有可升级的 RAM 与存储以及模块化设计，因此可以日后增加内存，而无需更换整台机器——是对首次配置不够用的一种对冲。',
+          '**Windows 上的大模型：RTX Spark 与 Ryzen AI Max+。** 自 2026 年 10 月起，NVIDIA RTX Spark 笔记本（统一内存最高 128 GB，据 NVIDIA 称 $2,599 起）和 AMD Ryzen AI Max+ 笔记本（HP ZBook Ultra G1a 14 最高可分配 96 GB）为 Windows 用户提供了统一内存方案，用于装不进 24 GB 笔记本 VRAM 的模型。',
           '**内存下限：** 8 GB 可在 Q4_K_M 下运行 7B 模型，16 GB 可从容运行 13B，而大容量 MacBook Pro 配置可达到大得多的模型。始终为操作系统留出 2-4 GB 余量。在 Mac 上，macOS 至少需要共享内存中的 8 GB，因此 16 GB 的 MacBook 留给模型的只有约 8 GB，13B 模型需要 24 GB。',
           '**预期与台式机存在差距。** 笔记本的运行速度比搭载同款芯片的台式机大约慢 20-30%，因为散热限制会在持续负载下压低主频。',
           '**在 Windows 上电池改变一切。** 游戏本在电池供电时通常会禁用或限制独立 GPU，使推理慢得像爬——请规划在接通电源下运行。Apple Silicon 在电池供电时仍可使用，且能效高得多。',
@@ -2167,6 +2436,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Lenovo ThinkPad / 工作站：** 坚固的做工，可选 NVIDIA RTX GPU——在接通电源的 7B-13B 推理中表现出色。',
           '**ASUS ROG 游戏本：** 高 VRAM RTX GPU，配游戏级散热——交流供电时较快的 7B-13B 选择之一（视具体 GPU 与散热而定）。',
           '**Framework Laptop 16：** 模块化、可维修的设计，配可升级的 RAM 与存储——买下日后可增加的内存。',
+          '**NVIDIA RTX Spark / Ryzen AI Max+ 笔记本：** Windows 上最高 128 GB 统一内存——超过 24 GB 的模型可替代 MacBook Pro。',
           '**Q4_K_M 下的内存准则：** 8 GB 运行 7B 模型，16 GB 运行 13B；始终为操作系统留出 2-4 GB（Mac 上为 macOS 留 8 GB，因此 13B 需要 24 GB）。',
           '**速度参考：** 8B 模型（Qwen3 8B，文件大小 5.2 GB）在配备双通道内存的笔记本 CPU 上估算为 8-15 tok/s，在 Apple M3 至 M5 上为 13-26 tok/s，在上一代 RTX 4060 笔记本 GPU 上为 34-44 tok/s（PromptQuorum 根据内存带宽推算的估算值，并非实验室实测）。',
           '**与台式机的差距：** 由于热降频，笔记本的持续速度预计比搭载同款芯片的台式机大约低 20-30%。',
@@ -2200,7 +2470,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       comparisonTable: {
         id: 'comparison-table',
-        title: '四个笔记本系列在本地大语言模型上的对比',
+        title: '五个笔记本系列在本地大语言模型上的对比',
         content:
           '速度数据是沿用我们站内笔记本指南的估算值，根据内存带宽推算，并非实验室实测——8B 模型（Qwen3 8B）在笔记本 CPU 上估算为 8-15 tok/s，在 Apple M3 至 M5 上为 13-26 tok/s，在上一代 RTX 4060 笔记本 GPU 上为 34-44 tok/s。「最适合」一列反映的是购买取向，而非单一型号。价格以区间表示——2026 年 DRAM 短缺推高了笔记本价格，请在购买前确认。',
         snippetBlocks: [
@@ -2219,7 +2489,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '笔记本系列': 'Apple MacBook Pro',
             '内存模型': '统一内存（CPU + GPU 共享）',
             '8B 速度（估算，引用数据）': 'Apple M3 至 M5 上 13-26 tok/s（估算）',
-            '最适合': '便携运行最大的模型，最佳续航',
+            '最适合': '便携运行最大的模型，续航时间长',
             '价格区间': '中端至高端；查看当前价格',
           },
           {
@@ -2235,6 +2505,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '8B 速度（估算，引用数据）': '上一代 RTX 4060 GPU 上 34-44 tok/s（估算）',
             '最适合': '交流供电下较快的 7B-13B 选择之一',
             '价格区间': '中端价位；查看当前价格',
+          },
+          {
+            '笔记本系列': 'NVIDIA RTX Spark / Ryzen AI Max+ 笔记本',
+            '内存模型': '统一内存（CPU + GPU 共用），最高 128 GB',
+            '8B 速度（估算，引用数据）': '无 8B 数据；StorageReview：Qwen3.6-35B-A3B 上 89.5 tok/s（测试条件不同）',
+            '最适合': '在 Windows 上运行大模型',
+            '价格区间': '$2,599 起（NVIDIA）；请核实当前价格',
           },
           {
             '笔记本系列': 'Framework Laptop 16',
@@ -2260,6 +2537,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '你的情况': '我想随时间自行维修和升级笔记本', '买这台': 'Framework Laptop 16' },
           { '你的情况': '我主要运行 7B 模型，想要一台均衡的日常笔记本', '买这台': '配备中等统一内存的 MacBook Pro' },
           { '你的情况': '我拿不定主意，想要最稳妥的第一台笔记本', '买这台': 'Apple MacBook Pro——内存、能效与续航的最佳平衡' },
+          { '你的情况': '我想在 Windows 而不是 Mac 上运行大模型', '买这台': '配备 64-128 GB 统一内存的 NVIDIA RTX Spark 或 Ryzen AI Max+ 笔记本' },
         ],
       },
       familyMacbook: {
@@ -2272,6 +2550,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**适合使用 MacBook Pro 的情况：** 你想要一台便携笔记本运行最大的模型，看重续航，并偏好一台无需接通电源即可推理的安静机器。',
           '**引用的速度数据：** 8B 模型在 Apple M3 至 M5 上估算为 13-26 tok/s（统一内存带宽 100 至 153 GB/s，据 Apple；PromptQuorum 估算值，并非实验室实测），M5 Pro（307 GB/s）或 M5 Max（最高 614 GB/s）更快；配备大容量统一内存的配置能将 13B 模型完整装入快速内存。',
           '**了解芯片档次：** 据 Apple 官方规格，M5 Pro 最高提供 64 GB 统一内存（带宽 307 GB/s），M5 Max 最高可达 128 GB（带宽 460-614 GB/s，视 GPU 核心数而定）——M5 Max 128 GB 是运行 70B 级模型的配置。基础款 M5 机型最高为 32 GB。',
+          '**新的入门芯片 M6：** 据 Apple 2026 年 10 月 27 日的发布，搭载 M6 的 14 英寸 MacBook Pro 起售价 $1,999，自 2026 年 11 月 6 日起发货；Apple 的规格列出 16、24 或 32 GB 统一内存，带宽最高 170 GB/s，并称其 LLM 提示词处理速度最高比搭载 M5 的 14 英寸机型快 1.3 倍（Apple 自行测试）。需要超过 32 GB 时，仍须选择 M5 Pro（最高 64 GB）或 M5 Max（最高 128 GB）。',
           '**谨慎配置：** 统一内存在购买后无法升级。请在预算允许范围内尽量多买内存——它是永久决定你最大模型的规格。',
           '**为何跳过：** 对交流供电下更快的 7B-13B 推理而言，高 VRAM 的 NVIDIA 游戏本通常更快；而且 MacBook Pro 不可由用户维修。',
         ],
@@ -2340,6 +2619,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**引用的速度数据：** 上一代 RTX 4060（8 GB）笔记本运行 Qwen3 8B 等 8B 模型的估算速度为 34-44 tok/s（PromptQuorum 根据内存带宽推算的估算值，并非实验室实测）；当前 RTX 50 系列笔记本的 VRAM 从 8 GB（RTX 5070）到 24 GB（RTX 5090）不等，12 GB 的显卡可从容运行 13B。更好的散热会推迟热降频，而热降频在持续生成后出现（出现时间取决于笔记本的散热设计）。',
           '**大模型替代方案：** ASUS ROG Flow Z13 采用 AMD Ryzen AI Max+ 395，最高 128 GB 统一内存，因此能加载比任何 24 GB VRAM 笔记本 GPU 大得多的模型——但其内存带宽低于 M5 Max，生成速度会更慢；社区报告称 120B 级模型每秒仅几个 token，这并非独立基准测试。',
           '**面向内存配置：** 为 13B 余量选择至少 16 GB 系统 RAM 和 12 GB VRAM 的 GPU；如果 7B 是你的上限，8 GB VRAM 的型号即可。',
+          '**电源模式很重要：** Computing for Geeks 引用公开的 CUDA 基准排行榜报告称，搭载 RTX 5090 的 HP Omen Max 16 在 140-160 W 下的解码速度与 175 W 时相差 1% 至 4%，但在 95 W 模式下慢了约 28%。比较速度前，请先确认笔记本的电源设置。',
           '**为何跳过：** 独立 GPU 在电池供电时会被禁用或限制，使推理慢得像爬；而且风扇噪音和电量消耗都明显高于 MacBook Pro。',
         ],
         callouts: [
@@ -2363,6 +2643,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+      familyRtxSpark: {
+        id: 'family-rtx-spark',
+        title: 'NVIDIA RTX Spark 与 Ryzen AI Max+ 笔记本：Windows 上的大内存方案',
+        content:
+          '**自 2026 年 10 月起上市的 NVIDIA RTX Spark 笔记本，以及 AMD Ryzen AI Max+ 笔记本，是在 Windows 上运行装不进 24 GB 笔记本 GPU 的模型的途径。** 两者都让 CPU 和 GPU 共用同一块统一内存，因此模型大小受这块内存限制，而不是受单独的 VRAM 数值限制。',
+        items: [
+          '**是什么：** 根据 NVIDIA 2026 年 10 月 16 日的发布，RTX Spark 将 Blackwell RTX GPU 与 Grace CPU 结合，统一内存最高 128 GB；笔记本来自华硕、戴尔、惠普、联想、微软和 MSI。NVIDIA 列出的支持系统为 Windows 11，未提及这些笔记本支持 Linux。',
+          '**价格：** NVIDIA 称笔记本起售价为 $2,599，价格与配置因地区而异。在 StorageReview 的评测中，128 GB 的 HP OmniBook Ultra 16 在 HP.com 上售价 $6,229.99（截至 2026 年 10 月 14 日），32 GB 版本为 $3,199.99。',
+          '**实测速度：** StorageReview 在 128 GB 的 HP OmniBook Ultra 16（RTX Spark）上测得 Qwen3.6-35B-A3B 为 89.5 tok/s，gpt-oss:20b 为 58.0 tok/s，使用的是其专为 RTX Spark 设计的测试套件，数据与其他笔记本测试不可直接比较。',
+          '**Ryzen AI Max+ 的选择：** 搭载 Ryzen AI Max+ PRO 395 的 HP ZBook Ultra G1a 14 最高提供 96 GB 可分配统一内存；StorageReview 在其上测得 Gemma 3 27B 为 8.96 tok/s。上文介绍的华硕 ROG Flow Z13 同样采用 Ryzen AI Max+ 395。',
+          '**Linux：** NVIDIA 的页面只列出 Windows 11。Computing for Geeks 报告称，一台受测的 RTX Spark 笔记本在原生 Linux 下解码速度慢了约 79%，而 Windows Subsystem for Linux 与 Windows 速度相当；这只是单一的二手报道，因此在规划 Linux 环境前请先确认是否受支持。',
+          '**为什么不选：** 128 GB 配置属于本指南中最贵的笔记本之一（见上文价格），NVIDIA 对这些笔记本仅列出 Windows 11，而且我们没有找到用同一模型、同一设置对比 RTX Spark、Ryzen AI Max+ 和 MacBook Pro M5 Max 的基准测试。',
+        ],
+        callouts: [
+          {
+            type: 'note',
+            text: '请把不同测试套件得出的速度分开看待：上文 StorageReview 的数字来自不同的工具和模型，只能说明每台笔记本能做到什么，不能说明哪台更快。',
+          },
+        ],
+      },
       familyFramework: {
         id: 'family-framework',
         title: 'Framework Laptop 16：可维修、可升级之选',
@@ -2374,6 +2674,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**内存优势：** 由于 RAM 可升级，你可以先以较小配置起步运行 7B 模型，日后再为 13B 工作增加内存。许多游戏本和 ThinkPad 工作站也采用可插拔 RAM，但 Framework Laptop 16 还拥有可更换的 GPU 模块；请确认具体型号的 RAM 插槽情况。',
           '**为当下配置，为日后规划：** 在知道日后可增加的前提下，为你当前的目标模型购买足够的内存。其显卡模块可更换：Framework 销售 Laptop 16 的 GPU 模块，因此你可以先选较小的模块，日后再更换。购买前请在 [Framework Laptop 16 页面](https://frame.work/laptop16)确认模块选项、VRAM 和当前价格。',
           '**为何跳过：** 如果你想在便携机身中获得绝对最大的统一内存，大容量内存的 MacBook Pro 能装下更大的模型；而游戏本每美元可能提供更高的纯 GPU 速度。',
+          '**显卡模块（RTX 5070）：** Framework 为 Laptop 16 提供 8 GB 或 12 GB GDDR7 的 RTX 5070 模块（最高 100 W TGP）；2026 年 12 月 18 日，Framework 德国商店将其标价为含税 779 € 和 1,329 €，并显示已售罄。',
         ],
         callouts: [
           {
@@ -2407,6 +2708,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**32 GB 以上——多任务繁重的 13B，或更大的模型：** 在运行其他应用的同时从容应对 13B，也是迈过 13B 的入门点。',
           '**大容量 MacBook Pro 统一内存——最大的便携模型：** 由于 GPU 共享整个内存池，大容量内存的 MacBook Pro 能装下远超 16 GB Windows 笔记本的模型。',
           '**适合用 8 GB 的情况：** 7B 模型能覆盖你的工作；**应选 16 GB 以上的情况：** 你想要 13B 模型，或在推理的同时运行浏览器和编辑器。',
+          '**混合专家（MoE）模型（Q4 下约 21-22 GB）：** 像 Qwen3.6-35B-A3B 这样的模型，Q4_K_M 文件约 21-22 GB；上下文较短时请预留 24 GB VRAM 或统一内存，想要余量则约 32 GB（第三方计算器的估算值，并非 Qwen 官方数据）。这超出了 16 GB 笔记本的能力；24 GB 的 RTX 5090 笔记本处于临界，48 GB 及以上统一内存的 Mac 或 RTX Spark 笔记本可以从容容纳（上下文变长后 32 GB 会比较紧张）。',
         ],
         snippetBlocks: [
           {
@@ -2509,6 +2811,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Apple MacBook Pro 技术规格](https://www.apple.com/macbook-pro/specs/) — Apple Silicon 统一内存配置的官方参考。',
           '[Framework Laptop 16](https://frame.work/laptop16) — 可升级 RAM 与 GPU 模块的模块化设计的官方参考。',
           '[Notebookcheck: RAMageddon is hitting laptops](https://www.notebookcheck.net/RAMageddon-is-hitting-laptops-now-how-much-more-will-your-next-PC-cost-in-2026.1322551.0.html) — 行业媒体关于 DRAM 短缺推高笔记本价格的报道。',
+          '[NVIDIA RTX Spark PCs Available Today](https://nvidianews.nvidia.com/news/nvidia-rtx-spark-pcs-available-today-a-new-beginning-for-windows-pcs) — NVIDIA 2026 年 10 月 16 日新闻稿：笔记本厂商、统一内存最高 128 GB、$2,599 起、Windows。',
+          '[Apple debuts M5 Pro and M5 Max](https://www.apple.com/newsroom/2026/03/apple-debuts-m5-pro-and-m5-max-to-supercharge-the-most-demanding-pro-workflows/) — Apple 新闻中心，2026 年 3 月 3 日：M5 Pro 最高 64 GB、307 GB/s，M5 Max 最高 128 GB、614 GB/s。',
+          '[StorageReview: Best laptops for local AI](https://www.storagereview.com/best/laptops-local-ai) — 经实验室测试的笔记本，含 tok/s 与价格（2026 年 11 月 12 日更新）。',
+          '[Framework Laptop 16 RTX 5070 graphics module](https://frame.work/products/laptop16-graphics-module-nvidia-geforce-rtx-5070) — 8 GB 与 12 GB 模块的官方页面。',
+          '[MacBook Neo technical specifications](https://www.apple.com/macbook-neo/specs/) — Apple：8 GB 统一内存。',
+          '[Apple MacBook Neo review (Tom\'s Hardware)](https://www.tomshardware.com/laptops/macbooks/apple-macbook-neo-a18-pro-review) — 评测文章，起售价 $599。',
+          '[Best Laptops for Local LLMs (Computing for Geeks)](https://computingforgeeks.com/best-laptop-for-local-llm/) — 独立指南，含模型与内存对照表、基于带宽的速度表及电源模式说明。',
+          '[Apple introduces the new 14-inch MacBook Pro with M6](https://www.apple.com/newsroom/2026/10/apple-introduces-the-new-14-inch-macbook-pro-with-m6/) — Apple 新闻中心，2026 年 10 月 27 日：M6 芯片，起售价 $1,999，统一内存起步 16 GB。',
         ],
       },
       faq: {
@@ -2517,7 +2827,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: '2026 年运行本地大语言模型的最佳笔记本是什么？',
-            a: '不存在唯一的最佳笔记本——这取决于你的购买取向。配备大容量统一内存的 Apple MacBook Pro 能在便携高效的机身中装下最大的模型，是最佳的全能之选。高 VRAM 的 NVIDIA 游戏本，例如 ASUS ROG 或 Lenovo ThinkPad 工作站，在接通电源时属于运行 7B-13B 推理较快的选择（视具体 GPU 与散热而定）。如果你想要可维修、可升级的硬件，Framework Laptop 16 是你的选择。先按内存、再按速度选购。',
+            a: '不存在唯一的最佳笔记本——这取决于你的购买取向。配备大容量统一内存的 Apple MacBook Pro 能在便携高效的机身中装下最大的模型，是实力很强的全能之选。高 VRAM 的 NVIDIA 游戏本，例如 ASUS ROG 或 Lenovo ThinkPad 工作站，在接通电源时属于运行 7B-13B 推理较快的选择（视具体 GPU 与散热而定）。如果你想要可维修、可升级的硬件，Framework Laptop 16 是你的选择。先按内存、再按速度选购。',
           },
           {
             q: '运行本地大语言模型的笔记本需要多少 RAM？',
@@ -2549,11 +2859,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '为什么 2026 年运行本地大语言模型的笔记本更贵了？',
-            a: '由于内存厂商把产能转向 AI 数据中心，DRAM 短缺在 2026 年推高了笔记本价格。据行业媒体报道，戴尔、联想、宏碁和华硕的部分机型涨幅约为 15-30%，一部分分析师预计供应紧张将持续到 2027 年。因为内存正是决定能装下哪些模型的规格，请把预算优先用在你所需的内存上，而不是其他升级，并在购买前确认实时价格。',
+            a: '由于内存厂商把产能转向 AI 数据中心，DRAM 短缺在 2026 年推高了笔记本价格。据 Notebookcheck 报道，戴尔、联想、宏碁和华硕的部分机型涨幅约为 15-30%，一部分分析师预计供应紧张将持续到 2027 年。因为内存正是决定能装下哪些模型的规格，请把预算优先用在你所需的内存上，而不是其他升级，并在购买前确认实时价格。',
           },
           {
             q: '配备 128 GB 统一内存的笔记本能运行 70B 模型吗？',
             a: '可以。Q4 量化的 70B 模型大约需要 40-45 GB，因此需要内存比 24 GB GPU 更大的笔记本。搭载 M5 Max 的 16 英寸和 14 英寸 MacBook Pro 最高可达 128 GB 统一内存，AMD Ryzen AI Max+ 笔记本（如 ASUS ROG Flow Z13）同样可达 128 GB，只是内存带宽更低。预计可用但不算快，请针对你的具体模型查阅独立基准测试。',
+          },
+          {
+            q: '什么是 NVIDIA RTX Spark 笔记本？适合运行本地大语言模型吗？',
+            a: 'RTX Spark 是 NVIDIA 面向笔记本和台式机的 Windows 平台，将 Blackwell RTX GPU 与 Grace CPU 结合，统一内存最高 128 GB；NVIDIA 于 2026 年 10 月 16 日宣布了来自华硕、戴尔、惠普、联想、微软和 MSI的笔记本，起售价 $2,599。庞大的共享内存池让它能加载装不进 24 GB 笔记本 GPU 的模型。StorageReview 在 128 GB 的 HP OmniBook Ultra 16 上测得 Qwen3.6-35B-A3B 为 89.5 tok/s。据 NVIDIA 称，RTX Spark 仅支持 Windows 11，128 GB 配置的价格远高于起售价（HP.com 上为 $6,229.99，截至 2026 年 10 月 14 日）。',
+          },
+          {
+            q: 'MacBook Neo 够用来运行本地大语言模型吗？',
+            a: '只够运行非常小的模型。Apple 给出的 MacBook Neo 统一内存为 8 GB、内存带宽为 60 GB/s，Tom\'s Hardware 报道起售价为 $599。这 8 GB 要与 macOS 和其他应用共用，因此只有非常小的模型才现实；我们没有实测过 MacBook Neo。运行 7B-13B 模型请选择 16-24 GB 或更大内存。',
+          },
+          {
+            q: '运行本地大语言模型，哪款 MacBook Pro 最合适？',
+            a: '先按统一内存选，再按芯片选。据 Apple 称，搭载 M6 的 14 英寸机型最高 32 GB，M5 Pro 最高 64 GB（带宽最高 307 GB/s），M5 Max 最高 128 GB（带宽最高 614 GB/s）。Q4 量化的 70B 模型约需 40-45 GB，因此需要 64 GB 的 M5 Pro 或 M5 Max；M5 Max 的内存带宽约为前者的两倍，通常意味着生成更快。内存在购买后无法升级，请按预算买下尽可能大的配置。',
+          },
+          {
+            q: '笔记本上每秒生成多少 token，主要受什么限制？',
+            a: '主要受内存带宽限制。每生成一个 token，都要从内存读取一次活跃的模型权重，所以速度上限大致是内存带宽除以模型文件大小。按算术计算，40 GB 的模型文件在 614 GB/s（M5 Max）下上限约 15 tok/s，在 170 GB/s（M6）下约 4 tok/s；实际速度更低。因此，高带宽内存，以及每个 token 只读取活跃专家的混合专家模型，比单纯的 GPU 算力更重要。',
+          },
+          {
+            q: '更长的上下文窗口在笔记本上会占用更多内存吗？',
+            a: '会。KV 缓存随每个上下文 token 增长，并与模型一起放在内存中。以 Qwen3-8B 为例（据其 Hugging Face 配置为 36 层、8 个键值头、头维度 128），在 16 位精度下每个 token 需要 2 x 36 x 8 x 128 x 2 字节，约 144 KiB，因此 32,768 个 token 的上下文会在模型权重之外多占约 4.5 GiB。提高上下文长度时请预留更多内存。',
           },
         ],
       },
@@ -2574,18 +2904,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-22',
-    dateModified: '2026-11-09',
-    next_refresh_due: '2027-04-19',
+    dateModified: '2026-12-18',
+    next_refresh_due: '2027-06-18',
     theme: 'Overview & Reference',
     title: 'Los mejores portátiles para ejecutar LLMs locales: guía de compra 2026',
     seoTitle: 'Mejor portátil para LLMs locales 2026: MacBook a ThinkPad',
     intro:
-      'La mayoría de los consejos sobre portátiles para LLMs locales empiezan por la GPU y terminan ahí. El número que realmente decide qué modelo cabe es la memoria: la VRAM en un portátil gaming de Windows, o la memoria unificada en Apple Silicon — y un modelo que no cabe en memoria no logra cargarse o va arrastrándose en swap. Esta guía compara cuatro familias de portátiles según tres estilos de compra: un Apple MacBook Pro para tener la mayor memoria en un cuerpo portátil, un Lenovo ThinkPad o un portátil gaming ASUS ROG para velocidad de GPU NVIDIA, y un Framework Laptop 16 para reparabilidad y actualizaciones. Espera que una máquina portátil funcione entre un 20 y un 30 % más lento que un escritorio con el mismo chip debido a los límites térmicos. La escasez de memoria ha encarecido los portátiles a lo largo de 2026, así que trata cada precio de aquí como un rango y confirma el precio actual antes de comprar.',
+      'La mayoría de los consejos sobre portátiles para LLMs locales empiezan por la GPU y terminan ahí. El número que realmente decide qué modelo cabe es la memoria: la VRAM en un portátil gaming de Windows, o la memoria unificada en Apple Silicon — y un modelo que no cabe en memoria no logra cargarse o va arrastrándose en swap. Esta guía compara cinco familias de portátiles según tres estilos de compra: un Apple MacBook Pro para tener la mayor memoria en un cuerpo portátil, un Lenovo ThinkPad o un portátil gaming ASUS ROG para velocidad de GPU NVIDIA, y un Framework Laptop 16 para reparabilidad y actualizaciones. Espera que una máquina portátil funcione entre un 20 y un 30 % más lento que un escritorio con el mismo chip debido a los límites térmicos. La escasez de memoria ha encarecido los portátiles a lo largo de 2026, así que trata cada precio de aquí como un rango y confirma el precio actual antes de comprar. Los portátiles NVIDIA RTX Spark, a la venta desde octubre de 2026, se tratan como quinta familia: portátiles Windows con hasta 128 GB de memoria unificada.',
     metaDescription:
       'Mejor portátil para LLMs locales en 2026: MacBook Pro M5 Pro/Max, ThinkPad, ASUS ROG y Framework 16. RAM, VRAM y memoria unificada, por estilo de compra.',
     heroImage: '/images/best-laptops-local-llm-2026-comparison-table-hero-es.webp',
     twitterDescription:
-      'MacBook Pro, ThinkPad, ASUS ROG, Framework 16 — cuatro familias de portátiles para LLMs locales, una regla: compra por memoria. La VRAM o la memoria unificada decide el modelo que cabe, no el nombre de la GPU.',
+      'MacBook Pro, ThinkPad, ASUS ROG, Framework 16 — cinco familias de portátiles para LLMs locales, una regla: compra por memoria. La VRAM o la memoria unificada decide el modelo que cabe, no el nombre de la GPU.',
     affiliateDisclosure: true,
     current_models_mentioned: [
       'Llama 3.2 3B',
@@ -2593,12 +2923,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Qwen3 8B',
       'Llama 3.1 8B',
       'Gemma 3 12B',
+      'gpt-oss:20b',
+      'Qwen3.6-35B-A3B',
     ],
     current_hardware_mentioned: [
       'Apple MacBook Pro (Apple Silicon)',
       'Lenovo ThinkPad with NVIDIA RTX GPU',
       'ASUS ROG gaming laptop with NVIDIA RTX GPU',
       'Framework Laptop 16',
+      'NVIDIA RTX Spark laptop (up to 128 GB unified memory)',
     ],
     audience:
       'Compradores que eligen un portátil específicamente para ejecutar LLMs locales, decidiendo según el estilo de compra — mayor memoria portátil, velocidad de GPU NVIDIA o hardware reparable — y según el modelo más grande que necesitan ejecutar.',
@@ -2613,19 +2946,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'framework laptop 16 llm local',
     ],
     leadAnswerBlock:
-      '**El mejor portátil para LLMs locales es el que tiene suficiente memoria para tu modelo objetivo, no el que tiene la GPU más rápida. Un MacBook Pro con gran memoria unificada ejecuta los modelos más grandes de forma portátil, un portátil gaming con mucha VRAM es una de las opciones más rápidas para modelos de 7B-13B, y un Framework Laptop 16 es la opción reparable.**',
+      '**El mejor portátil para LLMs locales tiene memoria suficiente para tu modelo, no la GPU más rápida. Un MacBook Pro aloja los mayores modelos en movilidad, uno gaming con mucha VRAM está entre los más rápidos en 7B-13B.**',
     quickAnswerTop: {
       es: {
         question: '¿Qué portátil debo comprar para ejecutar LLMs locales en 2026?',
         answer:
           'Compra primero por memoria, luego por velocidad. Un Apple MacBook Pro con gran memoria unificada encaja los modelos más grandes en un cuerpo portátil y eficiente. Un Lenovo ThinkPad o portátil gaming ASUS ROG con GPU NVIDIA RTX de alta VRAM es una de las opciones más rápidas para inferencia de 7B-13B cuando está enchufado, según la GPU y la refrigeración concretas. Un Framework Laptop 16 es la opción para reparabilidad y actualizaciones. Espera entre un 20 y un 30 % menos de velocidad que un escritorio. Los precios de los portátiles cambian con los ciclos de modelo, así que consulta el precio actual.',
         bullets: [
-          'Mayor memoria portátil: Apple MacBook Pro con gran memoria unificada — modelos más grandes, mejor batería',
+          'Mayor memoria portátil: Apple MacBook Pro con gran memoria unificada — modelos más grandes, buena autonomía',
           'Entre los más rápidos en 7B-13B: portátil gaming (ThinkPad o ASUS ROG) con GPU NVIDIA RTX de alta VRAM',
           'Opción reparable: Framework Laptop 16 — RAM y almacenamiento actualizables',
           'Planifica un mínimo de 8 GB, se recomiendan 16 GB o más; espera entre un 20 y un 30 % menos de velocidad que un escritorio',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -2637,6 +2970,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Apple MacBook Pro', anchor: '#family-macbook' },
       { label: 'Lenovo ThinkPad y portátiles workstation', anchor: '#family-thinkpad' },
       { label: 'ASUS ROG y portátiles gaming', anchor: '#family-rog' },
+      { label: 'RTX Spark y Ryzen AI Max+', anchor: '#family-rtx-spark' },
       { label: 'Framework Laptop 16', anchor: '#family-framework' },
       { label: '¿Cuánta memoria necesitas?', anchor: '#memory-needs' },
       { label: 'Diagrama de decisión', anchor: '#decision-flowchart' },
@@ -2651,10 +2985,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          '**La memoria es la restricción determinante, no el nombre de la GPU.** Un modelo que no cabe en la VRAM o en la memoria unificada no logra cargarse o se desborda al swap y se vuelve demasiado lento para uso interactivo. Compra según la memoria que necesita tu modelo objetivo y luego optimiza la velocidad.',
+          '**La memoria es la restricción determinante, no el nombre de la GPU.** Un modelo que no cabe en la VRAM o en la memoria unificada no carga o va lento con swap. Compra según la memoria y luego la velocidad.',
           '**Mayor memoria portátil: un Apple MacBook Pro.** Apple Silicon comparte un único pool de memoria unificada entre CPU y GPU, por lo que una configuración de gran memoria encaja modelos más grandes que un portátil gaming comparable — normalmente con mejor eficiencia energética que un portátil gaming comparable (las cifras de los fabricantes varían según la carga de trabajo).',
           '**Entre los más rápidos en 7B-13B: un portátil gaming NVIDIA de alta VRAM.** Una workstation Lenovo ThinkPad o un portátil ASUS ROG con GPU RTX es una de las opciones más rápidas para inferencia de 7B-13B cuando está enchufado, según la GPU y la refrigeración concretas. Las GPU de portátil RTX serie 50 actuales traen 8 GB (RTX 5070), 12 GB (RTX 5070 Ti), 16 GB (RTX 5080) o 24 GB (RTX 5090) de VRAM; un portátil RTX 4060 (8 GB) de la generación anterior alcanza una estimación de 34-44 tok/s con un modelo de 8B como Qwen3 8B (estimación de PromptQuorum derivada del ancho de banda de memoria, no una medición de laboratorio; consulta nuestra guía de portátiles).',
           '**Opción reparable: el Framework Laptop 16.** Tiene RAM y almacenamiento actualizables y un diseño modular, por lo que puedes aumentar la memoria más adelante en lugar de reemplazar toda la máquina — una cobertura frente al riesgo de quedarte corto con tu primera configuración.',
+          '**Modelos grandes en Windows: RTX Spark y Ryzen AI Max+.** Desde octubre de 2026, los portátiles NVIDIA RTX Spark (hasta 128 GB de memoria unificada, desde $2,599 según NVIDIA) y AMD Ryzen AI Max+ (hasta 96 GB asignables en el HP ZBook Ultra G1a 14) ofrecen a quien compra en Windows una opción de memoria unificada para modelos que no caben en 24 GB de VRAM de portátil.',
           '**Mínimos de memoria:** 8 GB ejecuta modelos de 7B con Q4_K_M, 16 GB ejecuta el 13B con comodidad, y las configuraciones grandes de MacBook Pro alcanzan modelos mucho mayores. Deja siempre 2-4 GB de margen para el sistema operativo. En un Mac, macOS necesita al menos 8 GB de la memoria compartida: un MacBook de 16 GB deja unos 8 GB para el modelo y un modelo de 13B requiere 24 GB.',
           '**Espera una brecha con el escritorio.** Un portátil funciona aproximadamente entre un 20 y un 30 % más lento que un escritorio con el mismo chip porque los límites térmicos mantienen bajas las frecuencias de reloj bajo carga sostenida.',
           '**La batería lo cambia todo en Windows.** Un portátil gaming normalmente deshabilita o limita la GPU discreta con batería, reduciendo la inferencia a paso de tortuga — planifica usarlo enchufado. Apple Silicon sigue siendo usable con batería y es mucho más eficiente.',
@@ -2669,6 +3004,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Lenovo ThinkPad / workstation:** construcción duradera con opción de GPU NVIDIA RTX — sólido para inferencia de 7B-13B enchufado.',
           '**Portátil gaming ASUS ROG:** GPU RTX de alta VRAM con refrigeración de nivel gaming — una de las opciones más rápidas para 7B-13B con corriente alterna, según la GPU y la refrigeración concretas.',
           '**Framework Laptop 16:** diseño modular y reparable con RAM y almacenamiento actualizables — compra la memoria que puedas aumentar más tarde.',
+          '**Portátil NVIDIA RTX Spark / Ryzen AI Max+:** memoria unificada de hasta 128 GB en Windows — la alternativa al MacBook Pro para modelos de más de 24 GB.',
           '**Regla de memoria en Q4_K_M:** 8 GB ejecuta modelos de 7B, 16 GB ejecuta el 13B; mantén siempre 2-4 GB libres para el sistema operativo (en un Mac: 8 GB para macOS, así que el 13B requiere 24 GB).',
           '**Referencia de velocidad:** un modelo de 8B (Qwen3 8B, archivo de 5.2 GB) funciona a una estimación de 8-15 tok/s en una CPU de portátil con RAM de doble canal, a 13-26 tok/s en un Apple M3 a M5 y a 34-44 tok/s en una GPU de portátil RTX 4060 de la generación anterior (estimaciones de PromptQuorum derivadas del ancho de banda de memoria, no mediciones de laboratorio).',
           '**Brecha con el escritorio:** espera una velocidad sostenida aproximadamente un 20-30 % menor en un portátil que en un escritorio con el mismo chip, debido al throttling térmico.',
@@ -2702,7 +3038,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       comparisonTable: {
         id: 'comparison-table',
-        title: 'Cómo se comparan las cuatro familias de portátiles para LLMs locales',
+        title: 'Cómo se comparan las cinco familias de portátiles para LLMs locales',
         content:
           'Las cifras de velocidad son estimaciones reutilizadas de nuestra guía de portátiles del sitio, derivadas del ancho de banda de memoria y no de mediciones de laboratorio — un modelo de 8B (Qwen3 8B) funciona a una estimación de 8-15 tok/s en una CPU de portátil, 13-26 tok/s en un Apple M3 a M5 y 34-44 tok/s en una GPU de portátil RTX 4060 de la generación anterior. La columna «mejor para» refleja el estilo de compra, no un SKU concreto. Los precios se expresan como rangos — la escasez de DRAM ha encarecido los portátiles a lo largo de 2026, así que confirma antes de comprar.',
         snippetBlocks: [
@@ -2721,7 +3057,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Familia de portátiles': 'Apple MacBook Pro',
             'Modelo de memoria': 'Memoria unificada (CPU + GPU compartida)',
             'Velocidad 8B (est.)': '13-26 tok/s en Apple M3 a M5 (est.)',
-            'Mejor para': 'Modelos más grandes de forma portátil, mejor batería',
+            'Mejor para': 'Modelos más grandes de forma portátil, buena autonomía',
             'Rango de precio': 'Gama media a premium; consultar precio actual',
           },
           {
@@ -2737,6 +3073,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Velocidad 8B (est.)': '34-44 tok/s en GPU RTX 4060 anterior (est.)',
             'Mejor para': 'Entre los más rápidos en 7B-13B con corriente alterna',
             'Rango de precio': 'Gama media; consultar precio actual',
+          },
+          {
+            'Familia de portátiles': 'Portátil NVIDIA RTX Spark / Ryzen AI Max+',
+            'Modelo de memoria': 'Memoria unificada (CPU + GPU compartidas), hasta 128 GB',
+            'Velocidad 8B (est.)': 'Sin dato de 8B; StorageReview: 89.5 tok/s con Qwen3.6-35B-A3B (otro conjunto de pruebas)',
+            'Mejor para': 'Modelos grandes en Windows',
+            'Rango de precio': 'Desde $2,599 (NVIDIA); comprueba el precio actual',
           },
           {
             'Familia de portátiles': 'Framework Laptop 16',
@@ -2762,6 +3105,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Tu situación': 'Quiero reparar y actualizar el portátil yo mismo con el tiempo', 'Compra este': 'Framework Laptop 16' },
           { 'Tu situación': 'Principalmente ejecuto modelos de 7B y quiero un portátil cotidiano equilibrado', 'Compra este': 'MacBook Pro con memoria unificada de gama media' },
           { 'Tu situación': 'No tengo claro qué elegir y quiero el primer portátil más seguro', 'Compra este': 'Apple MacBook Pro — el mejor equilibrio de memoria, eficiencia y batería' },
+          { 'Tu situación': 'Quiero modelos grandes en Windows en lugar de en un Mac', 'Compra este': 'Portátil NVIDIA RTX Spark o Ryzen AI Max+ con 64-128 GB de memoria unificada' },
         ],
       },
       familyMacbook: {
@@ -2774,6 +3118,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Usa un MacBook Pro si** quieres un portátil para los modelos más grandes, valoras la duración de la batería y prefieres una máquina silenciosa que no necesita estar enchufada para ejecutar inferencia.',
           '**Datos de velocidad reutilizados:** un modelo de 8B funciona a una estimación de 13-26 tok/s en un Apple M3 a M5 (100 a 153 GB/s de ancho de banda de memoria unificada, según Apple; estimación de PromptQuorum, no una medición de laboratorio), y un M5 Pro (307 GB/s) o un M5 Max (hasta 614 GB/s) es más rápido; una configuración con gran memoria unificada encaja modelos de 13B completamente en memoria rápida.',
           '**Conoce los niveles de chip:** según las especificaciones de Apple, el M5 Pro llega como máximo a 64 GB de memoria unificada (307 GB/s de ancho de banda) y el M5 Max alcanza 128 GB (460-614 GB/s según los núcleos de GPU) — el M5 Max con 128 GB es la configuración para modelos de la clase 70B. Los modelos con el chip M5 base se quedan en 32 GB.',
+          '**Nuevo chip base M6:** según el anuncio de Apple del 27 de octubre de 2026, el MacBook Pro de 14 pulgadas con M6 empieza en $1,999 y se envía desde el 6 de noviembre de 2026; las especificaciones de Apple indican 16, 24 o 32 GB de memoria unificada con hasta 170 GB/s, y Apple afirma un procesamiento de prompts de LLM hasta 1.3 veces más rápido que el modelo de 14 pulgadas con M5 (prueba de Apple). Para más de 32 GB sigues eligiendo un M5 Pro (hasta 64 GB) o un M5 Max (hasta 128 GB).',
           '**Configura con cuidado:** la memoria unificada no se puede actualizar después de la compra. Compra tanta memoria como tu presupuesto permita — es la especificación que decide permanentemente tu modelo más grande.',
           '**Por qué descartarlo:** para una inferencia más rápida de 7B-13B con corriente alterna, un portátil gaming NVIDIA de alta VRAM suele ser más rápido; y un MacBook Pro no es reparable por el usuario.',
         ],
@@ -2842,6 +3187,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Datos de velocidad reutilizados:** un portátil con RTX 4060 (8 GB) de la generación anterior alcanza una estimación de 34-44 tok/s con un modelo de 8B como Qwen3 8B (estimación de PromptQuorum derivada del ancho de banda de memoria, no una medición de laboratorio); los portátiles RTX serie 50 actuales van de 8 GB (RTX 5070) a 24 GB (RTX 5090) de VRAM, y una tarjeta de 12 GB ejecuta el 13B con comodidad. Una mejor refrigeración retrasa el throttling térmico, que aparece tras una generación sostenida (cuándo depende del diseño de refrigeración del portátil).',
           '**Configura para la memoria:** elige al menos 16 GB de RAM del sistema y una GPU de 12 GB de VRAM para margen en 13B; un modelo de 8 GB de VRAM es suficiente si el 7B es tu techo.',
           '**Alternativa para modelos grandes:** el ASUS ROG Flow Z13 usa un AMD Ryzen AI Max+ 395 con hasta 128 GB de memoria unificada, por lo que puede cargar modelos mucho mayores que cualquier GPU de portátil de 24 GB de VRAM — pero su ancho de banda de memoria es menor que el de un M5 Max, así que espera una generación más lenta; los informes de la comunidad de un modelo de la clase 120B a solo unos pocos tokens por segundo no son benchmarks independientes.',
+          '**El modo de energía importa:** Computing for Geeks informa, citando un ranking público de benchmarks CUDA, que en el HP Omen Max 16 (RTX 5090) la generación de tokens a 140-160 W quedó a solo un 1-4 por ciento del resultado a 175 W, mientras que el modo de 95 W fue un 28 por ciento más lento. Revisa el ajuste de energía del portátil antes de comparar velocidades.',
           '**Por qué descartarlo:** la GPU discreta se deshabilita o limita con batería, reduciendo la inferencia a paso de tortuga; y el ruido del ventilador y el consumo de batería son notablemente mayores que en un MacBook Pro.',
         ],
         callouts: [
@@ -2865,6 +3211,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+      familyRtxSpark: {
+        id: 'family-rtx-spark',
+        title: 'Portátiles NVIDIA RTX Spark y Ryzen AI Max+: mucha memoria en Windows',
+        content:
+          '**Los portátiles NVIDIA RTX Spark, a la venta desde octubre de 2026, y los portátiles AMD Ryzen AI Max+ son el camino en Windows hacia modelos que no caben en una GPU de portátil de 24 GB.** Ambos comparten un único pool de memoria unificada entre CPU y GPU, así que el tamaño del modelo lo limita ese pool y no un valor de VRAM aparte.',
+        items: [
+          '**Qué es:** según el anuncio de NVIDIA del 16 de octubre de 2026, RTX Spark combina una GPU Blackwell RTX y una CPU Grace con hasta 128 GB de memoria unificada; los portátiles son de ASUS, Dell, HP, Lenovo, Microsoft y MSI. NVIDIA indica Windows 11 como sistema operativo compatible y no menciona Linux para estos portátiles.',
+          '**Precio:** NVIDIA indica que los portátiles empiezan en $2,599, y que los precios y configuraciones varían según la región. En el análisis de StorageReview, el HP OmniBook Ultra 16 con 128 GB costaba $6,229.99 en HP.com (a 14 de octubre de 2026) y la versión de 32 GB, $3,199.99.',
+          '**Velocidad medida:** StorageReview midió el HP OmniBook Ultra 16 de 128 GB (RTX Spark) en 89.5 tok/s con Qwen3.6-35B-A3B y 58.0 tok/s con gpt-oss:20b, con su propio conjunto de pruebas para RTX Spark; las cifras no son comparables con sus otras pruebas de portátiles.',
+          '**Alternativa Ryzen AI Max+:** el HP ZBook Ultra G1a 14 con Ryzen AI Max+ PRO 395 ofrece hasta 96 GB de memoria unificada asignable; StorageReview midió en él Gemma 3 27B a 8.96 tok/s. El ASUS ROG Flow Z13 descrito arriba usa el Ryzen AI Max+ 395.',
+          '**Linux:** las páginas de NVIDIA solo indican Windows 11. Computing for Geeks informa de que un portátil RTX Spark probado decodificaba un 79 por ciento más lento en Linux nativo, mientras que el Subsistema de Windows para Linux igualaba la velocidad de Windows; es un único informe secundario, así que comprueba la compatibilidad antes de planear una instalación en Linux.',
+          '**Por qué descartarlo:** una configuración de 128 GB está entre los portátiles más caros de esta guía (ver los precios arriba), NVIDIA solo indica Windows 11 para estos portátiles y no hemos encontrado ningún benchmark que compare RTX Spark, Ryzen AI Max+ y MacBook Pro M5 Max con el mismo modelo y los mismos ajustes.',
+        ],
+        callouts: [
+          {
+            type: 'note',
+            text: 'Trata por separado las velocidades de distintos conjuntos de pruebas: las cifras de StorageReview de arriba proceden de herramientas y modelos distintos, así que muestran lo que puede hacer cada portátil, no cuál es más rápido.',
+          },
+        ],
+      },
       familyFramework: {
         id: 'family-framework',
         title: 'Framework Laptop 16: la opción reparable y actualizable',
@@ -2876,6 +3242,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Ventaja de memoria:** como la RAM es actualizable, puedes empezar con una configuración más pequeña para modelos de 7B y añadir memoria más tarde para trabajo de 13B . Muchos portátiles gaming y workstations ThinkPad también tienen RAM con zócalo, pero el Framework Laptop 16 además tiene un módulo de GPU reemplazable; comprueba los zócalos de RAM del modelo exacto.',
           '**Configura para ahora, planifica para después:** compra suficiente memoria para tu modelo objetivo actual, sabiendo que puedes aumentarla. El módulo gráfico es reemplazable: Framework vende módulos GPU para el Laptop 16, así que puedes empezar con un módulo más pequeño y cambiarlo después. Consulta las opciones de módulo, la VRAM y los precios actuales en la [página del Framework Laptop 16](https://frame.work/laptop16) antes de comprar.',
           '**Por qué descartarlo:** si quieres la mayor memoria unificada posible en un cuerpo portátil, un MacBook Pro de gran memoria encaja modelos más grandes; y los portátiles gaming pueden ofrecer más velocidad de GPU bruta por euro.',
+          '**Módulo gráfico (RTX 5070):** Framework vende para el Laptop 16 un módulo RTX 5070 de 8 GB o 12 GB de GDDR7 (hasta 100 W de TGP); en la tienda alemana de Framework figuraba a 779 € y 1.329 € con IVA incluido, y agotado, el 18 de diciembre de 2026.',
         ],
         callouts: [
           {
@@ -2909,6 +3276,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**32 GB o más — 13B con multitarea intensa, o modelos más grandes:** cómodo para el 13B junto a otras aplicaciones, y el punto de entrada para ir más allá del 13B.',
           '**Gran memoria unificada del MacBook Pro — modelos portátiles más grandes:** como la GPU comparte el pool de memoria completo, un MacBook Pro de gran memoria encaja modelos muy por encima de un portátil Windows de 16 GB.',
           '**Usa 8 GB si** los modelos de 7B cubren tu trabajo; **elige 16 GB o más si** quieres modelos de 13B o ejecutas un navegador y un editor junto a la inferencia.',
+          '**Modelos de mezcla de expertos (unos 21-22 GB en Q4):** un modelo como Qwen3.6-35B-A3B tiene un archivo Q4_K_M de unos 21-22 GB; cuenta con 24 GB de VRAM o memoria unificada con contexto corto y unos 32 GB para tener margen (calculadoras de terceros; estimaciones, no cifras de Qwen). Es demasiado para un portátil de 16 GB; un portátil RTX 5090 de 24 GB está al límite, y un Mac o un portátil RTX Spark con 48 GB o más de memoria unificada lo acomoda con holgura (32 GB queda justo cuando crece el contexto).',
         ],
         snippetBlocks: [
           {
@@ -3011,6 +3379,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Especificaciones del Apple MacBook Pro](https://www.apple.com/macbook-pro/specs/) — referencia oficial para las configuraciones de memoria unificada de Apple Silicon.',
           '[Framework Laptop 16](https://frame.work/laptop16) — referencia oficial para el diseño modular con RAM y módulo GPU actualizables.',
           '[Notebookcheck: RAMageddon is hitting laptops](https://www.notebookcheck.net/RAMageddon-is-hitting-laptops-now-how-much-more-will-your-next-PC-cost-in-2026.1322551.0.html) — reportaje de prensa especializada sobre las subidas de precio de los portátiles por la DRAM.',
+          '[NVIDIA RTX Spark PCs Available Today](https://nvidianews.nvidia.com/news/nvidia-rtx-spark-pcs-available-today-a-new-beginning-for-windows-pcs) — comunicado de NVIDIA del 16 de octubre de 2026: fabricantes de portátiles, hasta 128 GB de memoria unificada, desde $2,599, Windows.',
+          '[Apple debuts M5 Pro and M5 Max](https://www.apple.com/newsroom/2026/03/apple-debuts-m5-pro-and-m5-max-to-supercharge-the-most-demanding-pro-workflows/) — Apple Newsroom, 3 de marzo de 2026: hasta 64 GB y 307 GB/s (M5 Pro), hasta 128 GB y 614 GB/s (M5 Max).',
+          '[StorageReview: Best laptops for local AI](https://www.storagereview.com/best/laptops-local-ai) — portátiles probados en laboratorio con tok/s y precios (actualizado el 12 de noviembre de 2026).',
+          '[Framework Laptop 16 RTX 5070 graphics module](https://frame.work/products/laptop16-graphics-module-nvidia-geforce-rtx-5070) — ficha oficial de los módulos de 8 GB y 12 GB.',
+          '[MacBook Neo technical specifications](https://www.apple.com/macbook-neo/specs/) — Apple: 8 GB de memoria unificada.',
+          '[Apple MacBook Neo review (Tom\'s Hardware)](https://www.tomshardware.com/laptops/macbooks/apple-macbook-neo-a18-pro-review) — análisis con un precio inicial de $599.',
+          '[Best Laptops for Local LLMs (Computing for Geeks)](https://computingforgeeks.com/best-laptop-for-local-llm/) — guía independiente con tabla modelo-memoria, tabla de velocidad según ancho de banda y notas sobre el modo de energía.',
+          '[Apple introduces the new 14-inch MacBook Pro with M6](https://www.apple.com/newsroom/2026/10/apple-introduces-the-new-14-inch-macbook-pro-with-m6/) — Apple Newsroom, 27 de octubre de 2026: chip M6, precio inicial de $1,999, 16 GB de memoria unificada de partida.',
         ],
       },
       faq: {
@@ -3019,7 +3395,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: '¿Cuál es el mejor portátil para ejecutar LLMs locales en 2026?',
-            a: 'No existe un único mejor portátil — depende de tu estilo de compra. Un Apple MacBook Pro con gran memoria unificada encaja los modelos más grandes en un cuerpo portátil y eficiente y es la mejor opción polivalente. Un portátil gaming NVIDIA de alta VRAM, como un ASUS ROG o una workstation Lenovo ThinkPad, es una de las opciones más rápidas para inferencia de 7B-13B cuando está enchufado, según la GPU y la refrigeración concretas. Un Framework Laptop 16 es la opción si quieres hardware reparable y actualizable. Compra primero por memoria, luego por velocidad.',
+            a: 'No existe un único mejor portátil — depende de tu estilo de compra. Un Apple MacBook Pro con gran memoria unificada encaja los modelos más grandes en un cuerpo portátil y eficiente y es una opción polivalente muy sólida. Un portátil gaming NVIDIA de alta VRAM, como un ASUS ROG o una workstation Lenovo ThinkPad, es una de las opciones más rápidas para inferencia de 7B-13B cuando está enchufado, según la GPU y la refrigeración concretas. Un Framework Laptop 16 es la opción si quieres hardware reparable y actualizable. Compra primero por memoria, luego por velocidad.',
           },
           {
             q: '¿Cuánta RAM necesito en un portátil para LLMs locales?',
@@ -3051,11 +3427,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Por qué los portátiles para LLMs locales son más caros en 2026?',
-            a: 'Una escasez de DRAM, provocada por los fabricantes de memoria que destinan capacidad a los centros de datos de IA, ha encarecido los portátiles a lo largo de 2026. Según la prensa especializada, las subidas rondan el 15-30 % en algunos modelos de Dell, Lenovo, Acer y ASUS, y algunos analistas esperan que el suministro ajustado continúe hasta 2027. Como la memoria es la especificación que decide qué modelos caben, prioriza la memoria que necesitas frente a otras mejoras y confirma el precio actual antes de comprar.',
+            a: 'Una escasez de DRAM, provocada por los fabricantes de memoria que destinan capacidad a los centros de datos de IA, ha encarecido los portátiles a lo largo de 2026. Según Notebookcheck, las subidas rondan el 15-30 % en algunos modelos de Dell, Lenovo, Acer y ASUS, y algunos analistas esperan que el suministro ajustado continúe hasta 2027. Como la memoria es la especificación que decide qué modelos caben, prioriza la memoria que necesitas frente a otras mejoras y confirma el precio actual antes de comprar.',
           },
           {
             q: '¿Puede un portátil con 128 GB de memoria unificada ejecutar modelos de 70B?',
             a: 'Sí. Un modelo de 70B con cuantización Q4 necesita aproximadamente 40-45 GB, por lo que requiere un portátil con más memoria de la que ofrece una GPU de 24 GB. El MacBook Pro de 16 y 14 pulgadas con M5 Max alcanza 128 GB de memoria unificada, y los portátiles AMD Ryzen AI Max+ como el ASUS ROG Flow Z13 también llegan a 128 GB, con menor ancho de banda de memoria. Espera una generación utilizable pero no rápida, y consulta benchmarks independientes para tu modelo exacto.',
+          },
+          {
+            q: '¿Qué es un portátil NVIDIA RTX Spark y sirve para LLMs locales?',
+            a: 'RTX Spark es la plataforma Windows de NVIDIA para portátiles y sobremesas, que combina una GPU Blackwell RTX y una CPU Grace con hasta 128 GB de memoria unificada; NVIDIA anunció el 16 de octubre de 2026 portátiles de ASUS, Dell, HP, Lenovo, Microsoft y MSI desde $2,599. El gran pool de memoria compartida permite cargar modelos que no caben en una GPU de portátil de 24 GB. StorageReview midió 89.5 tok/s con Qwen3.6-35B-A3B en un HP OmniBook Ultra 16 de 128 GB. Según NVIDIA, RTX Spark solo funciona con Windows 11, y las configuraciones de 128 GB cuestan mucho más que el precio de partida ($6,229.99 en HP.com a 14 de octubre de 2026).',
+          },
+          {
+            q: '¿Basta el MacBook Neo para LLMs locales?',
+            a: 'Solo para modelos muy pequeños. Apple indica para el MacBook Neo 8 GB de memoria unificada y 60 GB/s de ancho de banda, y Tom\'s Hardware cita un precio inicial de $599. Esos 8 GB se comparten con macOS y tus apps, así que solo son realistas modelos muy pequeños; no hemos medido el MacBook Neo. Para modelos de 7B-13B elige 16-24 GB o más.',
+          },
+          {
+            q: '¿Qué MacBook Pro es mejor para ejecutar LLMs locales?',
+            a: 'Elige primero por memoria unificada y después por chip. Según Apple, el modelo de 14 pulgadas con M6 llega a 32 GB, el M5 Pro a 64 GB (hasta 307 GB/s) y el M5 Max a 128 GB (hasta 614 GB/s). Un modelo de 70B en Q4 necesita unos 40-45 GB, así que requiere un M5 Pro de 64 GB o un M5 Max; el M5 Max tiene aproximadamente el doble de ancho de banda de memoria, lo que suele significar una generación más rápida. La memoria no se puede ampliar después de la compra, así que compra la mayor configuración que permita tu presupuesto.',
+          },
+          {
+            q: '¿Qué limita los tokens por segundo en un portátil?',
+            a: 'Sobre todo el ancho de banda de memoria. Para generar cada token se leen una vez los pesos activos del modelo, así que la velocidad queda limitada aproximadamente por el ancho de banda dividido entre el tamaño del archivo del modelo. Como cálculo, un archivo de 40 GB llega como máximo a unos 15 tok/s con 614 GB/s (M5 Max) y a unos 4 tok/s con 170 GB/s (M6); las velocidades reales son menores. Por eso la memoria de alto ancho de banda y los modelos de mezcla de expertos, que solo leen sus expertos activos por token, importan más que la potencia bruta de la GPU.',
+          },
+          {
+            q: '¿Una ventana de contexto más larga usa más memoria en un portátil?',
+            a: 'Sí. La caché KV crece con cada token de contexto y vive en la memoria junto al modelo. Para Qwen3-8B (36 capas, 8 cabezas clave-valor y dimensión de cabeza de 128 según su configuración en Hugging Face) con precisión de 16 bits, cada token necesita 2 x 36 x 8 x 128 x 2 bytes, unos 144 KiB, así que un contexto de 32,768 tokens añade cerca de 4.5 GiB a los pesos del modelo. Deja memoria extra cuando aumentes la longitud de contexto.',
           },
         ],
       },
@@ -3078,8 +3474,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       description: 'Mejor portátil para LLMs locales en 2026: MacBook Pro M5 Pro/Max, ThinkPad, ASUS ROG, Framework 16. Cuánta RAM, VRAM y memoria unificada necesitas, comparados por estilo de compra.',
       url: 'https://www.promptquorum.com/es/power-local-llm/best-laptop-for-local-llm',
       inLanguage: 'es',
-      datePublished: '2026-05-24',
-      dateModified: '2026-11-09',
+      datePublished: '2026-05-22',
+      dateModified: '2026-12-18',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       'proficiencyLevel': 'Intermediate',
@@ -3090,18 +3486,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-22',
-    dateModified: '2026-11-09',
-    next_refresh_due: '2027-04-19',
+    dateModified: '2026-12-18',
+    next_refresh_due: '2027-06-18',
     theme: 'Overview & Reference',
     title: 'Os melhores notebooks para rodar LLMs locais: guia de compra 2026',
     seoTitle: 'Melhor notebook para LLMs locais 2026: MacBook a ThinkPad',
     intro:
-      'A maioria dos conselhos sobre notebooks para LLMs locais começa pela GPU e para por aí. O número que realmente decide qual modelo cabe é a memória: a VRAM em um notebook gamer Windows, ou a memória unificada no Apple Silicon — e um modelo que não cabe na memória ou não consegue carregar ou se arrasta no swap. Este guia compara quatro famílias de notebooks por três estilos de compra: um Apple MacBook Pro para a maior memória em um corpo portátil, um Lenovo ThinkPad ou notebook gamer ASUS ROG para velocidade de GPU NVIDIA, e um Framework Laptop 16 para reparabilidade e upgrades. Espere que uma máquina portátil rode de 20 a 30% mais devagar que um desktop com o mesmo chip por causa dos limites térmicos. A escassez de memória pressionou os preços dos notebooks ao longo de 2026, então trate cada preço aqui como uma faixa e confirme o preço atual antes de comprar.',
+      'A maioria dos conselhos sobre notebooks para LLMs locais começa pela GPU e para por aí. O número que realmente decide qual modelo cabe é a memória: a VRAM em um notebook gamer Windows, ou a memória unificada no Apple Silicon — e um modelo que não cabe na memória ou não consegue carregar ou se arrasta no swap. Este guia compara cinco famílias de notebooks por três estilos de compra: um Apple MacBook Pro para a maior memória em um corpo portátil, um Lenovo ThinkPad ou notebook gamer ASUS ROG para velocidade de GPU NVIDIA, e um Framework Laptop 16 para reparabilidade e upgrades. Espere que uma máquina portátil rode de 20 a 30% mais devagar que um desktop com o mesmo chip por causa dos limites térmicos. A escassez de memória pressionou os preços dos notebooks ao longo de 2026, então trate cada preço aqui como uma faixa e confirme o preço atual antes de comprar. Os notebooks NVIDIA RTX Spark, à venda desde outubro de 2026, são tratados como a quinta família: notebooks Windows com até 128 GB de memória unificada.',
     metaDescription:
       'Melhor notebook para LLMs locais em 2026: MacBook Pro M5 Pro/Max, ThinkPad, ASUS ROG, Framework 16. RAM, VRAM e memória unificada por estilo de compra.',
     heroImage: '/images/best-laptops-local-llm-2026-comparison-table-hero-pt.webp',
     twitterDescription:
-      'MacBook Pro, ThinkPad, ASUS ROG, Framework 16 — quatro famílias de notebooks para LLMs locais, uma regra: compre por memória. A VRAM ou a memória unificada decide o modelo que cabe, não o nome da GPU.',
+      'MacBook Pro, ThinkPad, ASUS ROG, Framework 16 — cinco famílias de notebooks para LLMs locais, uma regra: compre por memória. A VRAM ou a memória unificada decide o modelo que cabe, não o nome da GPU.',
     affiliateDisclosure: true,
     current_models_mentioned: [
       'Llama 3.2 3B',
@@ -3109,12 +3505,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Qwen3 8B',
       'Llama 3.1 8B',
       'Gemma 3 12B',
+      'gpt-oss:20b',
+      'Qwen3.6-35B-A3B',
     ],
     current_hardware_mentioned: [
       'Apple MacBook Pro (Apple Silicon)',
       'Lenovo ThinkPad with NVIDIA RTX GPU',
       'ASUS ROG gaming laptop with NVIDIA RTX GPU',
       'Framework Laptop 16',
+      'NVIDIA RTX Spark laptop (up to 128 GB unified memory)',
     ],
     audience:
       'Compradores escolhendo um notebook especificamente para rodar LLMs locais, decidindo por estilo de compra — maior memória portátil, velocidade de GPU NVIDIA ou hardware reparável — e pelo maior modelo que precisam rodar.',
@@ -3129,19 +3528,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'framework laptop 16 llm local',
     ],
     leadAnswerBlock:
-      '**O melhor notebook para LLMs locais é o que tem memória suficiente para o seu modelo-alvo, não o que tem a GPU mais rápida. Um MacBook Pro com grande memória unificada roda os maiores modelos de forma portátil, um notebook gamer com muita VRAM está entre as opções mais rápidas para modelos de 7B-13B, e um Framework Laptop 16 é a escolha reparável.**',
+      '**O melhor notebook para LLMs locais tem memória suficiente para o modelo, não a GPU mais rápida. Um MacBook Pro roda os maiores modelos em mobilidade, um gamer com muita VRAM está entre os mais rápidos em 7B-13B.**',
     quickAnswerTop: {
       pt: {
         question: 'Qual notebook devo comprar para rodar LLMs locais em 2026?',
         answer:
           'Compre primeiro por memória, depois por velocidade. Um Apple MacBook Pro com grande memória unificada encaixa os maiores modelos em um corpo portátil e eficiente. Um Lenovo ThinkPad ou notebook gamer ASUS ROG com GPU NVIDIA RTX de alta VRAM está entre as opções mais rápidas para inferência de 7B-13B quando ligado na tomada, dependendo da GPU e da refrigeração exatas. Um Framework Laptop 16 é a escolha para reparabilidade e upgrades. Espere de 20 a 30% menos velocidade que um desktop. Os preços de notebooks mudam com os ciclos de modelo, então verifique o preço atual.',
         bullets: [
-          'Maior memória portátil: Apple MacBook Pro com grande memória unificada — maiores modelos, melhor bateria',
+          'Maior memória portátil: Apple MacBook Pro com grande memória unificada — maiores modelos, boa autonomia',
           'Entre os mais rápidos em 7B-13B: notebook gamer (ThinkPad ou ASUS ROG) com GPU NVIDIA RTX de alta VRAM',
           'Escolha reparável: Framework Laptop 16 — RAM e armazenamento atualizáveis',
           'Planeje 8 GB no mínimo, 16 GB+ recomendado; espere de 20 a 30% menos velocidade que um desktop',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -3153,6 +3552,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Apple MacBook Pro', anchor: '#family-macbook' },
       { label: 'Lenovo ThinkPad e notebooks workstation', anchor: '#family-thinkpad' },
       { label: 'ASUS ROG e notebooks gamer', anchor: '#family-rog' },
+      { label: 'RTX Spark e Ryzen AI Max+', anchor: '#family-rtx-spark' },
       { label: 'Framework Laptop 16', anchor: '#family-framework' },
       { label: 'Quanta memória você precisa?', anchor: '#memory-needs' },
       { label: 'Fluxograma de decisão', anchor: '#decision-flowchart' },
@@ -3167,10 +3567,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          '**A memória é a restrição determinante, não o nome da GPU.** Um modelo que não cabe na VRAM ou na memória unificada ou não consegue carregar ou transborda para o swap e fica lento demais para uso interativo. Compre pela memória que o seu modelo-alvo precisa, depois otimize a velocidade.',
+          '**A memória é a restrição determinante, não o nome da GPU.** Um modelo que não cabe na VRAM ou na memória unificada não carrega ou fica lento no swap. Compre pela memória e depois pela velocidade.',
           '**Maior memória portátil: um Apple MacBook Pro.** O Apple Silicon compartilha um único pool de memória unificada entre CPU e GPU, então uma configuração com grande memória encaixa modelos maiores que um notebook gamer comparável — normalmente com melhor eficiência de bateria que um notebook gamer comparável (os números dos fabricantes variam conforme a carga de trabalho).',
           '**Entre os mais rápidos em 7B-13B: um notebook gamer NVIDIA de alta VRAM.** Uma workstation Lenovo ThinkPad ou um notebook ASUS ROG com GPU RTX está entre as opções mais rápidas para inferência de 7B-13B quando ligado na tomada, dependendo da GPU e da refrigeração exatas. As GPUs de notebook atuais da série RTX 50 trazem 8 GB (RTX 5070), 12 GB (RTX 5070 Ti), 16 GB (RTX 5080) ou 24 GB (RTX 5090) de VRAM; um notebook RTX 4060 (8 GB) da geração anterior tem uma estimativa de 34-44 tok/s em um modelo de 8B como o Qwen3 8B (estimativa da PromptQuorum derivada da largura de banda da memória, não uma medição de laboratório; veja nosso guia de notebooks).',
           '**Escolha reparável: o Framework Laptop 16.** Ele tem RAM e armazenamento atualizáveis e um design modular, então você pode aumentar a memória depois em vez de substituir a máquina inteira — uma proteção contra ficar sem espaço na sua primeira configuração.',
+          '**Modelos grandes no Windows: RTX Spark e Ryzen AI Max+.** Desde outubro de 2026, os notebooks NVIDIA RTX Spark (até 128 GB de memória unificada, a partir de US$ 2.599 segundo a NVIDIA) e AMD Ryzen AI Max+ (até 96 GB atribuíveis no HP ZBook Ultra G1a 14) dão a quem compra no Windows uma opção de memória unificada para modelos que não cabem em 24 GB de VRAM de notebook.',
           '**Mínimos de memória:** 8 GB roda modelos de 7B em Q4_K_M, 16 GB roda o 13B confortavelmente, e configurações grandes de MacBook Pro alcançam modelos muito maiores. Deixe sempre 2-4 GB de folga para o sistema operacional. Em um Mac, o macOS precisa de pelo menos 8 GB da memória compartilhada: um MacBook de 16 GB deixa cerca de 8 GB para o modelo e um modelo de 13B exige 24 GB.',
           '**Espere uma diferença para o desktop.** Um notebook roda aproximadamente de 20 a 30% mais devagar que um desktop com o mesmo chip porque os limites térmicos mantêm as frequências de clock baixas sob carga sustentada.',
           '**A bateria muda tudo no Windows.** Um notebook gamer normalmente desativa ou limita a GPU dedicada na bateria, derrubando a inferência a passo de tartaruga — planeje rodar ligado na tomada. O Apple Silicon continua utilizável na bateria e é muito mais eficiente.',
@@ -3185,6 +3586,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Lenovo ThinkPad / workstation:** construção durável com opção de GPU NVIDIA RTX — forte para inferência 7B-13B na tomada.',
           '**Notebook gamer ASUS ROG:** GPU RTX de alta VRAM com refrigeração de nível gamer — uma das opções mais rápidas para 7B-13B na tomada, dependendo da GPU e da refrigeração exatas.',
           '**Framework Laptop 16:** design modular e reparável com RAM e armazenamento atualizáveis — compre memória que você pode aumentar depois.',
+          '**Notebook NVIDIA RTX Spark / Ryzen AI Max+:** memória unificada de até 128 GB no Windows — a alternativa ao MacBook Pro para modelos acima de 24 GB.',
           '**Regra de memória em Q4_K_M:** 8 GB roda modelos de 7B, 16 GB roda o 13B; mantenha sempre 2-4 GB livres para o SO (em um Mac: 8 GB para o macOS, então o 13B exige 24 GB).',
           '**Referência de velocidade:** um modelo de 8B (Qwen3 8B, arquivo de 5.2 GB) roda a uma estimativa de 8-15 tok/s em uma CPU de notebook com RAM dual-channel, 13-26 tok/s em um Apple M3 a M5 e 34-44 tok/s em uma GPU de notebook RTX 4060 da geração anterior (estimativas da PromptQuorum derivadas da largura de banda da memória, não medições de laboratório).',
           '**Diferença para o desktop:** espere uma velocidade sustentada aproximadamente de 20 a 30% menor em um notebook que em um desktop com o mesmo chip, por causa do throttling térmico.',
@@ -3218,7 +3620,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       comparisonTable: {
         id: 'comparison-table',
-        title: 'Como as quatro famílias de notebooks se comparam para LLMs locais',
+        title: 'Como as cinco famílias de notebooks se comparam para LLMs locais',
         content:
           'As cifras de velocidade são estimativas reaproveitadas do nosso guia de notebooks no site, derivadas da largura de banda da memória e não de medições de laboratório — um modelo de 8B (Qwen3 8B) roda a uma estimativa de 8-15 tok/s em uma CPU de notebook, 13-26 tok/s em um Apple M3 a M5 e 34-44 tok/s em uma GPU de notebook RTX 4060 da geração anterior. A coluna "melhor para" reflete o estilo de compra, não um único SKU. Os preços são expressos como faixas — uma escassez de DRAM pressionou os preços dos notebooks ao longo de 2026, então confirme antes de comprar.',
         snippetBlocks: [
@@ -3237,7 +3639,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Família de notebooks': 'Apple MacBook Pro',
             'Modelo de memória': 'Memória unificada (CPU + GPU compartilhada)',
             'Velocidade 8B (estimada)': '13-26 tok/s em Apple M3 a M5 (est.)',
-            'Melhor para': 'Maiores modelos de forma portátil, melhor bateria',
+            'Melhor para': 'Maiores modelos de forma portátil, boa autonomia',
             'Faixa de preço': 'Médio a premium; verificar preço atual',
           },
           {
@@ -3251,8 +3653,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Família de notebooks': 'Notebook gamer ASUS ROG',
             'Modelo de memória': 'VRAM NVIDIA RTX + RAM do sistema',
             'Velocidade 8B (estimada)': '34-44 tok/s em GPU RTX 4060 anterior (est.)',
-            'Melhor para': 'Mais rápido em 7B-13B na tomada',
+            'Melhor para': 'Entre os mais rápidos em 7B-13B na tomada',
             'Faixa de preço': 'Médio; verificar preço atual',
+          },
+          {
+            'Família de notebooks': 'Notebook NVIDIA RTX Spark / Ryzen AI Max+',
+            'Modelo de memória': 'Memória unificada (CPU + GPU compartilhadas), até 128 GB',
+            'Velocidade 8B (estimada)': 'Sem dado de 8B; StorageReview: 89.5 tok/s com Qwen3.6-35B-A3B (outro conjunto de testes)',
+            'Melhor para': 'Modelos grandes no Windows',
+            'Faixa de preço': 'A partir de US$ 2.599 (NVIDIA); confira o preço atual',
           },
           {
             'Família de notebooks': 'Framework Laptop 16',
@@ -3278,6 +3687,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Sua situação': 'Quero reparar e atualizar o notebook eu mesmo ao longo do tempo', 'Compre este': 'Framework Laptop 16' },
           { 'Sua situação': 'Rodo principalmente modelos de 7B e quero um notebook equilibrado para o dia a dia', 'Compre este': 'MacBook Pro com memória unificada intermediária' },
           { 'Sua situação': 'Estou em dúvida e quero o primeiro notebook mais seguro', 'Compre este': 'Apple MacBook Pro — o melhor equilíbrio de memória, eficiência e bateria' },
+          { 'Sua situação': 'Quero modelos grandes no Windows em vez de em um Mac', 'Compre este': 'Notebook NVIDIA RTX Spark ou Ryzen AI Max+ com 64-128 GB de memória unificada' },
         ],
       },
       familyMacbook: {
@@ -3290,6 +3700,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Use um MacBook Pro se** você quer um notebook portátil para os maiores modelos, valoriza a duração da bateria e prefere uma máquina silenciosa que não precisa estar na tomada para rodar inferência.',
           '**Dados de velocidade reaproveitados:** um modelo de 8B roda a uma estimativa de 13-26 tok/s em um Apple M3 a M5 (100 a 153 GB/s de largura de banda de memória unificada, segundo a Apple; estimativa da PromptQuorum, não uma medição de laboratório), e um M5 Pro (307 GB/s) ou M5 Max (até 614 GB/s) é mais rápido; uma configuração com grande memória unificada encaixa modelos de 13B inteiramente em memória rápida.',
           '**Conheça os níveis de chip:** segundo as especificações da Apple, o M5 Pro chega a 64 GB de memória unificada (307 GB/s de largura de banda) e o M5 Max chega a 128 GB (460-614 GB/s, dependendo dos núcleos de GPU) — o M5 Max com 128 GB é a configuração para modelos da classe 70B. Os modelos com o chip M5 básico param em 32 GB.',
+          '**Novo chip de entrada M6:** segundo o anúncio da Apple de 27 de outubro de 2026, o MacBook Pro de 14 polegadas com M6 começa em US$ 1.999 e é entregue a partir de 6 de novembro de 2026; as especificações da Apple listam 16, 24 ou 32 GB de memória unificada com até 170 GB/s, e a Apple afirma um processamento de prompts de LLM até 1.3 vez mais rápido que o modelo de 14 polegadas com M5 (teste da própria Apple). Para mais de 32 GB, você continua escolhendo um M5 Pro (até 64 GB) ou um M5 Max (até 128 GB).',
           '**Configure com cuidado:** a memória unificada não pode ser atualizada após a compra. Compre tanta memória quanto seu orçamento permitir — é a especificação que decide permanentemente o seu maior modelo.',
           '**Por que descartar:** para uma inferência 7B-13B mais rápida na tomada, um notebook gamer NVIDIA de alta VRAM costuma ser mais rápido; e um MacBook Pro não é reparável pelo usuário.',
         ],
@@ -3357,6 +3768,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Use um notebook ASUS ROG se** você quer velocidade máxima de 7B-13B, vai manter o notebook na tomada e aceita ventoinhas mais barulhentas e uma estética gamer.',
           '**Dados de velocidade reaproveitados:** um notebook com RTX 4060 (8 GB) da geração anterior tem uma estimativa de 34-44 tok/s em um modelo de 8B como o Qwen3 8B (estimativa da PromptQuorum derivada da largura de banda da memória, não uma medição de laboratório); os notebooks atuais da série RTX 50 vão de 8 GB (RTX 5070) a 24 GB (RTX 5090) de VRAM, e uma placa de 12 GB roda o 13B confortavelmente. Uma refrigeração melhor adia o throttling térmico, que surge após geração sustentada (quanto antes depende do projeto de refrigeração do notebook).',
           '**Configure para a memória:** escolha pelo menos 16 GB de RAM do sistema e uma GPU de 12 GB de VRAM para folga no 13B; um modelo de 8 GB de VRAM serve se o 7B for o seu teto.',
+          '**O modo de energia importa:** o Computing for Geeks relata, citando um ranking público de benchmarks CUDA, que no HP Omen Max 16 (RTX 5090) a geração de tokens a 140-160 W ficou a apenas 1 a 4 por cento do resultado a 175 W, enquanto o modo de 95 W foi cerca de 28 por cento mais lento. Confira a configuração de energia do notebook antes de comparar velocidades.',
           '**Por que descartar:** a GPU dedicada é desativada ou limitada na bateria, derrubando a inferência a passo de tartaruga; e o ruído da ventoinha e o consumo de bateria são visivelmente maiores que em um MacBook Pro.',
         ],
         callouts: [
@@ -3380,6 +3792,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+      familyRtxSpark: {
+        id: 'family-rtx-spark',
+        title: 'Notebooks NVIDIA RTX Spark e Ryzen AI Max+: muita memória no Windows',
+        content:
+          '**Os notebooks NVIDIA RTX Spark, à venda desde outubro de 2026, e os notebooks AMD Ryzen AI Max+ são o caminho no Windows para modelos que não cabem em uma GPU de notebook de 24 GB.** Os dois compartilham um único pool de memória unificada entre CPU e GPU, então o tamanho do modelo é limitado por esse pool e não por um valor de VRAM separado.',
+        items: [
+          '**O que é:** segundo o anúncio da NVIDIA de 16 de outubro de 2026, o RTX Spark combina uma GPU Blackwell RTX e uma CPU Grace com até 128 GB de memória unificada; os notebooks vêm de ASUS, Dell, HP, Lenovo, Microsoft e MSI. A NVIDIA indica o Windows 11 como sistema compatível e não menciona Linux para esses notebooks.',
+          '**Preço:** a NVIDIA informa que os notebooks começam em US$ 2.599, com preços e configurações variando por região. Na análise da StorageReview, o HP OmniBook Ultra 16 com 128 GB custava US$ 6.229,99 em HP.com (em 14 de outubro de 2026) e a versão de 32 GB, US$ 3.199,99.',
+          '**Velocidade medida:** a StorageReview mediu o HP OmniBook Ultra 16 de 128 GB (RTX Spark) em 89.5 tok/s com Qwen3.6-35B-A3B e 58.0 tok/s com gpt-oss:20b, usando seu próprio conjunto de testes para RTX Spark; os números não são comparáveis com seus outros testes de notebooks.',
+          '**Alternativa Ryzen AI Max+:** o HP ZBook Ultra G1a 14 com Ryzen AI Max+ PRO 395 oferece até 96 GB de memória unificada atribuível; a StorageReview mediu nele o Gemma 3 27B a 8.96 tok/s. O ASUS ROG Flow Z13 descrito acima usa o Ryzen AI Max+ 395.',
+          '**Linux:** as páginas da NVIDIA listam apenas o Windows 11. O Computing for Geeks relata que um notebook RTX Spark testado decodificava cerca de 79 por cento mais devagar no Linux nativo, enquanto o Subsistema do Windows para Linux igualava a velocidade do Windows; é um único relato secundário, então confira o suporte antes de planejar uma instalação Linux.',
+          '**Por que evitar:** uma configuração de 128 GB está entre os notebooks mais caros deste guia (veja os preços acima), a NVIDIA indica apenas o Windows 11 para esses notebooks e não encontramos nenhum benchmark que compare RTX Spark, Ryzen AI Max+ e MacBook Pro M5 Max com o mesmo modelo e as mesmas configurações.',
+        ],
+        callouts: [
+          {
+            type: 'note',
+            text: 'Trate separadamente as velocidades de conjuntos de testes diferentes: os números da StorageReview acima vêm de ferramentas e modelos diferentes, por isso mostram o que cada notebook consegue fazer, não qual é mais rápido.',
+          },
+        ],
+      },
       familyFramework: {
         id: 'family-framework',
         title: 'Framework Laptop 16: a escolha reparável e atualizável',
@@ -3391,6 +3823,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Vantagem de memória:** como a RAM é atualizável, você pode começar com uma configuração menor para modelos de 7B e adicionar memória depois para trabalho de 13B . Muitos notebooks gamer e workstations ThinkPad também têm RAM com soquete, mas o Framework Laptop 16 também tem um módulo de GPU substituível; verifique os slots de RAM do modelo exato.',
           '**Configure para agora, planeje para depois:** compre memória suficiente para o seu modelo-alvo atual, sabendo que pode aumentá-la. O módulo gráfico é substituível: a Framework vende módulos de GPU para o Laptop 16, então você pode começar com um módulo menor e trocá-lo depois. Confira as opções de módulo, a VRAM e os preços atuais na [página do Framework Laptop 16](https://frame.work/laptop16) antes de comprar.',
           '**Por que descartar:** se você quer a maior memória unificada possível em um corpo portátil, um MacBook Pro de grande memória encaixa modelos maiores; e os notebooks gamer podem oferecer mais velocidade bruta de GPU por real.',
+          '**Módulo gráfico (RTX 5070):** a Framework vende para o Laptop 16 um módulo RTX 5070 com 8 GB ou 12 GB de GDDR7 (até 100 W de TGP); na loja alemã da Framework ele aparecia a € 779 e € 1.329 com impostos incluídos, e esgotado, em 18 de dezembro de 2026.',
         ],
         callouts: [
           {
@@ -3424,6 +3857,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**32 GB+ — 13B com multitarefa intensa, ou modelos maiores:** confortável para o 13B junto a outros apps, e o ponto de entrada para ir além do 13B.',
           '**Grande memória unificada do MacBook Pro — maiores modelos portáteis:** como a GPU compartilha o pool de memória inteiro, um MacBook Pro de grande memória encaixa modelos muito acima de um notebook Windows de 16 GB.',
           '**Use 8 GB se** modelos de 7B cobrem o seu trabalho; **escolha 16 GB+ se** você quer modelos de 13B ou roda um navegador e um editor junto da inferência.',
+          '**Modelos de mistura de especialistas (cerca de 21-22 GB em Q4):** um modelo como o Qwen3.6-35B-A3B tem um arquivo Q4_K_M de cerca de 21-22 GB; conte com 24 GB de VRAM ou memória unificada com contexto curto e cerca de 32 GB para ter folga (calculadoras de terceiros; estimativas, não números da Qwen). É demais para um notebook de 16 GB; um notebook RTX 5090 de 24 GB fica no limite, e um Mac ou notebook RTX Spark com 48 GB ou mais de memória unificada comporta o modelo com folga (32 GB fica apertado quando o contexto cresce).',
         ],
         snippetBlocks: [
           {
@@ -3526,6 +3960,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Especificações do Apple MacBook Pro](https://www.apple.com/macbook-pro/specs/) — referência oficial para as configurações de memória unificada do Apple Silicon.',
           '[Framework Laptop 16](https://frame.work/laptop16) — referência oficial para o design modular com RAM e módulo de GPU atualizáveis.',
           '[Notebookcheck: RAMageddon is hitting laptops](https://www.notebookcheck.net/RAMageddon-is-hitting-laptops-now-how-much-more-will-your-next-PC-cost-in-2026.1322551.0.html) — reportagem da imprensa especializada sobre os aumentos de preço de notebooks causados pela DRAM.',
+          '[NVIDIA RTX Spark PCs Available Today](https://nvidianews.nvidia.com/news/nvidia-rtx-spark-pcs-available-today-a-new-beginning-for-windows-pcs) — comunicado da NVIDIA de 16 de outubro de 2026: fabricantes de notebooks, até 128 GB de memória unificada, a partir de US$ 2.599, Windows.',
+          '[Apple debuts M5 Pro and M5 Max](https://www.apple.com/newsroom/2026/03/apple-debuts-m5-pro-and-m5-max-to-supercharge-the-most-demanding-pro-workflows/) — Apple Newsroom, 3 de março de 2026: até 64 GB e 307 GB/s (M5 Pro), até 128 GB e 614 GB/s (M5 Max).',
+          '[StorageReview: Best laptops for local AI](https://www.storagereview.com/best/laptops-local-ai) — notebooks testados em laboratório com tok/s e preços (atualizado em 12 de novembro de 2026).',
+          '[Framework Laptop 16 RTX 5070 graphics module](https://frame.work/products/laptop16-graphics-module-nvidia-geforce-rtx-5070) — listagem oficial dos módulos de 8 GB e 12 GB.',
+          '[MacBook Neo technical specifications](https://www.apple.com/macbook-neo/specs/) — Apple: 8 GB de memória unificada.',
+          '[Apple MacBook Neo review (Tom\'s Hardware)](https://www.tomshardware.com/laptops/macbooks/apple-macbook-neo-a18-pro-review) — análise com preço inicial de US$ 599.',
+          '[Best Laptops for Local LLMs (Computing for Geeks)](https://computingforgeeks.com/best-laptop-for-local-llm/) — guia independente com tabela modelo-memória, tabela de velocidade por largura de banda e notas sobre o modo de energia.',
+          '[Apple introduces the new 14-inch MacBook Pro with M6](https://www.apple.com/newsroom/2026/10/apple-introduces-the-new-14-inch-macbook-pro-with-m6/) — Apple Newsroom, 27 de outubro de 2026: chip M6, preço inicial de US$ 1.999, 16 GB de memória unificada de partida.',
         ],
       },
       faq: {
@@ -3534,7 +3976,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Qual é o melhor notebook para rodar LLMs locais em 2026?',
-            a: 'Não existe um único melhor notebook — depende do seu estilo de compra. Um Apple MacBook Pro com grande memória unificada encaixa os maiores modelos em um corpo portátil e eficiente e é a melhor escolha versátil. Um notebook gamer NVIDIA de alta VRAM, como um ASUS ROG ou uma workstation Lenovo ThinkPad, está entre as opções mais rápidas para inferência de 7B-13B quando ligado na tomada, dependendo da GPU e da refrigeração exatas. Um Framework Laptop 16 é a escolha se você quer hardware reparável e atualizável. Compre primeiro por memória, depois por velocidade.',
+            a: 'Não existe um único melhor notebook — depende do seu estilo de compra. Um Apple MacBook Pro com grande memória unificada encaixa os maiores modelos em um corpo portátil e eficiente e é uma escolha versátil muito sólida. Um notebook gamer NVIDIA de alta VRAM, como um ASUS ROG ou uma workstation Lenovo ThinkPad, está entre as opções mais rápidas para inferência de 7B-13B quando ligado na tomada, dependendo da GPU e da refrigeração exatas. Um Framework Laptop 16 é a escolha se você quer hardware reparável e atualizável. Compre primeiro por memória, depois por velocidade.',
           },
           {
             q: 'Quanta RAM eu preciso em um notebook para LLMs locais?',
@@ -3566,11 +4008,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Por que os notebooks para LLMs locais estão mais caros em 2026?',
-            a: 'Uma escassez de DRAM, causada por fabricantes de memória que deslocam capacidade para data centers de IA, pressionou os preços dos notebooks ao longo de 2026. Relatos da imprensa especializada descrevem aumentos de cerca de 15-30% em alguns modelos da Dell, Lenovo, Acer e ASUS, e alguns analistas esperam que a oferta apertada continue em 2027. Como a memória é a especificação que decide quais modelos cabem, priorize a memória de que você precisa em vez de outros upgrades e confirme o preço atual antes de comprar.',
+            a: 'Uma escassez de DRAM, causada por fabricantes de memória que deslocam capacidade para data centers de IA, pressionou os preços dos notebooks ao longo de 2026. A Notebookcheck descreve aumentos de cerca de 15-30% em alguns modelos da Dell, Lenovo, Acer e ASUS, e alguns analistas esperam que a oferta apertada continue em 2027. Como a memória é a especificação que decide quais modelos cabem, priorize a memória de que você precisa em vez de outros upgrades e confirme o preço atual antes de comprar.',
           },
           {
             q: 'Um notebook com 128 GB de memória unificada roda modelos de 70B?',
             a: 'Sim. Um modelo de 70B com quantização Q4 precisa de cerca de 40-45 GB, então exige um notebook com mais memória do que uma GPU de 24 GB oferece. O MacBook Pro de 16 e de 14 polegadas com M5 Max chega a 128 GB de memória unificada, e notebooks AMD Ryzen AI Max+ como o ASUS ROG Flow Z13 também chegam a 128 GB, com menor largura de banda de memória. Espere uma geração utilizável, mas não rápida, e consulte benchmarks independentes para o seu modelo exato.',
+          },
+          {
+            q: 'O que é um notebook NVIDIA RTX Spark e ele serve para LLMs locais?',
+            a: 'RTX Spark é a plataforma Windows da NVIDIA para notebooks e desktops, que combina uma GPU Blackwell RTX e uma CPU Grace com até 128 GB de memória unificada; em 16 de outubro de 2026 a NVIDIA anunciou notebooks de ASUS, Dell, HP, Lenovo, Microsoft e MSI a partir de US$ 2.599. O grande pool de memória compartilhada permite carregar modelos que não cabem em uma GPU de notebook de 24 GB. A StorageReview mediu 89.5 tok/s com Qwen3.6-35B-A3B em um HP OmniBook Ultra 16 de 128 GB. Segundo a NVIDIA, o RTX Spark roda apenas no Windows 11, e as configurações de 128 GB custam bem mais que o preço inicial (US$ 6.229,99 em HP.com, em 14 de outubro de 2026).',
+          },
+          {
+            q: 'O MacBook Neo é suficiente para LLMs locais?',
+            a: 'Apenas para modelos muito pequenos. A Apple informa para o MacBook Neo 8 GB de memória unificada e 60 GB/s de largura de banda, e a Tom\'s Hardware cita um preço inicial de US$ 599. Esses 8 GB são divididos com o macOS e seus apps, então só modelos muito pequenos são realistas; não medimos o MacBook Neo. Para modelos de 7B-13B, escolha 16-24 GB ou mais.',
+          },
+          {
+            q: 'Qual MacBook Pro é o melhor para rodar LLMs locais?',
+            a: 'Escolha primeiro pela memória unificada e depois pelo chip. Segundo a Apple, o modelo de 14 polegadas com M6 vai até 32 GB, o M5 Pro até 64 GB (até 307 GB/s) e o M5 Max até 128 GB (até 614 GB/s). Um modelo de 70B em Q4 precisa de cerca de 40-45 GB, então exige um M5 Pro de 64 GB ou um M5 Max; o M5 Max tem cerca do dobro da largura de banda de memória, o que costuma significar geração mais rápida. A memória não pode ser ampliada depois da compra, então compre a maior configuração que seu orçamento permitir.',
+          },
+          {
+            q: 'O que limita os tokens por segundo em um notebook?',
+            a: 'Principalmente a largura de banda da memória. Para gerar cada token, os pesos ativos do modelo são lidos uma vez da memória, então a velocidade fica limitada aproximadamente à largura de banda dividida pelo tamanho do arquivo do modelo. Em conta, um arquivo de 40 GB chega no máximo a cerca de 15 tok/s com 614 GB/s (M5 Max) e a cerca de 4 tok/s com 170 GB/s (M6); as velocidades reais são menores. Por isso memória de alta largura de banda e modelos de mistura de especialistas, que leem só seus especialistas ativos por token, importam mais que o poder bruto da GPU.',
+          },
+          {
+            q: 'Uma janela de contexto maior usa mais memória em um notebook?',
+            a: 'Sim. O cache KV cresce a cada token de contexto e fica na memória ao lado do modelo. Para o Qwen3-8B (36 camadas, 8 cabeças chave-valor e dimensão de cabeça 128 na configuração do Hugging Face) com precisão de 16 bits, cada token precisa de 2 x 36 x 8 x 128 x 2 bytes, cerca de 144 KiB, então um contexto de 32.768 tokens soma aproximadamente 4.5 GiB aos pesos do modelo. Deixe memória extra ao aumentar o tamanho do contexto.',
           },
         ],
       },
@@ -3593,8 +4055,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       description: 'Melhor notebook para LLMs locais em 2026: MacBook Pro M5 Pro/Max, ThinkPad, ASUS ROG, Framework 16. RAM, VRAM e memória unificada por estilo de compra.',
       url: 'https://www.promptquorum.com/pt/power-local-llm/best-laptop-for-local-llm',
       inLanguage: 'pt-BR',
-      datePublished: '2026-05-24',
-      dateModified: '2026-11-09',
+      datePublished: '2026-05-22',
+      dateModified: '2026-12-18',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       'proficiencyLevel': 'Intermediate',
@@ -3604,18 +4066,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-22',
-    dateModified: '2026-11-09',
-    next_refresh_due: '2027-04-19',
+    dateModified: '2026-12-18',
+    next_refresh_due: '2027-06-18',
     theme: 'Overview & Reference',
     title: 'أفضل أجهزة الكمبيوتر المحمولة لتشغيل النماذج اللغوية المحلية: دليل الشراء ⁨2026⁩',
     seoTitle: 'لابتوب لـ⁨LLMs⁩ المحلية ⁨2026⁩: ⁨MacBook⁩ و⁨ThinkPad⁩',
     intro:
-      'معظم النصائح المتعلقة بأجهزة الكمبيوتر المحمولة للنماذج اللغوية المحلية تبدأ بوحدة معالجة الرسومات وتتوقف عند ذلك. الرقم الذي يحدد حجم النموذج الذي يناسب الجهاز هو الذاكرة: VRAM في أجهزة Windows للألعاب، أو الذاكرة الموحدة في Apple Silicon — ونموذج لا يناسب الذاكرة إما لا يُحمَّل أو يفيض إلى swap ويصبح بطيئاً جداً للاستخدام التفاعلي. يقارن هذا الدليل أربع عائلات من أجهزة الكمبيوتر المحمولة بثلاثة أساليب شراء: Apple MacBook Pro للذاكرة الأكبر في جسم محمول، وLenovo ThinkPad أو ASUS ROG للألعاب لسرعة GPU من NVIDIA، وFramework Laptop 16 للقابلية للإصلاح والترقية. توقع أن يعمل الجهاز المحمول بسرعة أقل بنسبة 20-30% مقارنةً بسطح المكتب الذي يحمل نفس الرقاقة بسبب حدود الحرارة. ارتفعت أسعار أجهزة الكمبيوتر المحمولة خلال 2026 بسبب نقص الذاكرة، لذا تعامل مع كل سعر هنا كنطاق وتأكد من السعر الحالي قبل الشراء.',
+      'معظم النصائح المتعلقة بأجهزة الكمبيوتر المحمولة للنماذج اللغوية المحلية تبدأ بوحدة معالجة الرسومات وتتوقف عند ذلك. الرقم الذي يحدد حجم النموذج الذي يناسب الجهاز هو الذاكرة: VRAM في أجهزة Windows للألعاب، أو الذاكرة الموحدة في Apple Silicon — ونموذج لا يناسب الذاكرة إما لا يُحمَّل أو يفيض إلى swap ويصبح بطيئاً جداً للاستخدام التفاعلي. يقارن هذا الدليل خمس عائلات من أجهزة الكمبيوتر المحمولة بثلاثة أساليب شراء: Apple MacBook Pro للذاكرة الأكبر في جسم محمول، وLenovo ThinkPad أو ASUS ROG للألعاب لسرعة GPU من NVIDIA، وFramework Laptop 16 للقابلية للإصلاح والترقية. توقع أن يعمل الجهاز المحمول بسرعة أقل بنسبة 20-30% مقارنةً بسطح المكتب الذي يحمل نفس الرقاقة بسبب حدود الحرارة. ارتفعت أسعار أجهزة الكمبيوتر المحمولة خلال 2026 بسبب نقص الذاكرة، لذا تعامل مع كل سعر هنا كنطاق وتأكد من السعر الحالي قبل الشراء. ونتناول أيضًا لابتوبات NVIDIA RTX Spark المتوفرة منذ أكتوبر 2026 بوصفها عائلة خامسة: لابتوبات Windows بذاكرة موحدة تصل إلى 128 GB.',
     metaDescription:
       'أفضل لابتوب لتشغيل LLMs محلياً 2026: MacBook Pro M5 Pro/Max وThinkPad وASUS ROG وFramework 16. كم RAM وVRAM وذاكرة موحدة تحتاج، حسب أسلوب الشراء.',
     heroImage: '/images/best-laptops-local-llm-2026-comparison-table-hero-ar.webp',
     twitterDescription:
-      'MacBook Pro وThinkPad وASUS ROG وFramework 16 — أربع عائلات لابتوب للنماذج اللغوية المحلية، قاعدة واحدة: اشترِ بحسب الذاكرة. VRAM أو الذاكرة الموحدة تحدد النموذج الذي يناسب، لا اسم GPU.',
+      'MacBook Pro وThinkPad وASUS ROG وFramework 16 — خمس عائلات لابتوب للنماذج اللغوية المحلية، قاعدة واحدة: اشترِ بحسب الذاكرة. VRAM أو الذاكرة الموحدة تحدد النموذج الذي يناسب، لا اسم GPU.',
     affiliateDisclosure: true,
     current_models_mentioned: [
       'Llama 3.2 3B',
@@ -3623,12 +4085,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Qwen3 8B',
       'Llama 3.1 8B',
       'Gemma 3 12B',
+      'gpt-oss:20b',
+      'Qwen3.6-35B-A3B',
     ],
     current_hardware_mentioned: [
       'Apple MacBook Pro (Apple Silicon)',
       'Lenovo ThinkPad with NVIDIA RTX GPU',
       'ASUS ROG gaming laptop with NVIDIA RTX GPU',
       'Framework Laptop 16',
+      'NVIDIA RTX Spark laptop (up to 128 GB unified memory)',
     ],
     audience:
       'مشترون يختارون جهاز كمبيوتر محمول تحديداً لتشغيل النماذج اللغوية المحلية، يقررون بحسب أسلوب الشراء — أكبر ذاكرة محمولة، أو سرعة GPU من NVIDIA، أو أجهزة قابلة للإصلاح — وحجم أكبر نموذج يحتاجون تشغيله.',
@@ -3643,19 +4108,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Framework Laptop 16 نموذج لغوي محلي',
     ],
     leadAnswerBlock:
-      '**أفضل لابتوب للنماذج اللغوية المحلية هو ما يحمل ذاكرة كافية لنموذجك المستهدف، لا الأسرع GPU. MacBook Pro بذاكرة موحدة كبيرة يُشغّل أكبر النماذج بشكل محمول، ولابتوب الألعاب بـVRAM وفيرة من الخيارات الأسرع لنماذج 7B-13B، وFramework Laptop 16 هو الخيار القابل للإصلاح.**',
+      '**أفضل لابتوب للنماذج اللغوية المحلية هو ما يحمل ذاكرة كافية لنموذجك المستهدف، لا الأسرع GPU. MacBook Pro بذاكرة موحدة كبيرة يُشغّل أكبر النماذج بشكل محمول، ولابتوب الألعاب بـVRAM وفيرة من الخيارات الأسرع لنماذج 7B-13B.**',
     quickAnswerTop: {
       ar: {
         question: 'أي لابتوب يجب أن أشتري لتشغيل النماذج اللغوية المحلية في 2026؟',
         answer:
           'اشترِ بحسب الذاكرة أولاً ثم بحسب السرعة. Apple MacBook Pro بذاكرة موحدة كبيرة يتسع لأكبر النماذج في جسم محمول وكفء. Lenovo ThinkPad أو لابتوب ASUS ROG بـGPU من NVIDIA RTX وVRAM عالية يُعدّ من الخيارات الأسرع لاستدلال 7B-13B عند الاتصال بالكهرباء، بحسب GPU والتبريد المحددين. Framework Laptop 16 هو الخيار للقابلية للإصلاح والترقية. توقع سرعة أقل بـ20-30% من سطح المكتب. أسعار اللابتوب تتغير مع دورات الطرازات، تحقق من السعر الحالي.',
         bullets: [
-          'أكبر ذاكرة محمولة: Apple MacBook Pro بذاكرة موحدة كبيرة — أكبر نماذج وأفضل بطارية',
+          'أكبر ذاكرة محمولة: Apple MacBook Pro بذاكرة موحدة كبيرة — أكبر نماذج وعمر بطارية طويل',
           'من الأسرع في 7B-13B: لابتوب ألعاب (ThinkPad أو ASUS ROG) بـGPU NVIDIA RTX وVRAM عالية',
           'الخيار القابل للإصلاح: Framework Laptop 16 — RAM وتخزين قابلان للترقية',
           'خطط بحد أدنى 8 GB، يُوصى بـ16 GB+؛ توقع سرعة أقل بـ20-30% من سطح المكتب',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -3667,6 +4132,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Apple MacBook Pro', anchor: '#family-macbook' },
       { label: 'Lenovo ThinkPad وأجهزة الورك ستيشن', anchor: '#family-thinkpad' },
       { label: 'ASUS ROG وأجهزة الألعاب', anchor: '#family-rog' },
+      { label: 'RTX Spark وRyzen AI Max+', anchor: '#family-rtx-spark' },
       { label: 'Framework Laptop 16', anchor: '#family-framework' },
       { label: 'كم ذاكرة تحتاج؟', anchor: '#memory-needs' },
       { label: 'مخطط قرار', anchor: '#decision-flowchart' },
@@ -3685,6 +4151,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**أكبر ذاكرة محمولة: Apple MacBook Pro.** يشترك Apple Silicon في مجمع واحد من الذاكرة الموحدة بين CPU وGPU، لذا تكوين بذاكرة كبيرة يُشغّل نماذج أكبر مما يستطيع لابتوب الألعاب المقارَن — وعادةً بكفاءة بطارية أفضل من لابتوب الألعاب المقارَن (تختلف أرقام الشركات المصنّعة بحسب حجم العمل).',
           '**من الأسرع في 7B-13B: لابتوب NVIDIA بـVRAM عالية.** ورك ستيشن Lenovo ThinkPad أو لابتوب ASUS ROG بـGPU RTX يُعدّ من الخيارات الأسرع لاستدلال 7B-13B عند الاتصال بالكهرباء، بحسب GPU والتبريد المحددين. تحمل أجهزة RTX 50 الحالية للابتوب 8 GB (RTX 5070) أو 12 GB (RTX 5070 Ti) أو 16 GB (RTX 5080) أو 24 GB (RTX 5090) من VRAM؛ ويُقدَّر أن يبلغ لابتوب RTX 4060 (8 GB) من الجيل السابق نحو 34-44 رمز/ثانية على نموذج 8B مثل Qwen3 8B (تقدير من PromptQuorum مشتق من عرض نطاق الذاكرة، وليس قياساً مخبرياً؛ راجع دليل اللابتوب لدينا).',
           '**الخيار القابل للإصلاح: Framework Laptop 16.** لديه RAM وتخزين قابلان للترقية وتصميم معياري، لذا يمكنك زيادة الذاكرة لاحقاً بدلاً من استبدال الجهاز بالكامل — حماية من نفاد المساحة في تكوينك الأول.',
+          '**النماذج الكبيرة على Windows: RTX Spark وRyzen AI Max+.** منذ أكتوبر 2026 توفر لابتوبات NVIDIA RTX Spark (ذاكرة موحدة حتى 128 GB، ومن $2,599 بحسب NVIDIA) ولابتوبات AMD Ryzen AI Max+ (حتى 96 GB قابلة للتخصيص في HP ZBook Ultra G1a 14) لمشتري Windows خيار ذاكرة موحدة للنماذج التي لا تتسع في 24 GB من VRAM اللابتوب.',
           '**الحد الأدنى للذاكرة:** 8 GB يُشغّل نماذج 7B بـQ4_K_M، و16 GB يُشغّل 13B براحة، وتكوينات MacBook Pro الكبيرة تصل إلى نماذج أكبر بكثير. اترك دائماً 2-4 GB هامش لنظام التشغيل. على Mac يحتاج macOS إلى 8 GB على الأقل من الذاكرة المشتركة، فيتبقى لنموذج على MacBook بذاكرة 16 GB نحو 8 GB، ويحتاج نموذج 13B إلى 24 GB.',
           '**توقع فجوة مع سطح المكتب.** اللابتوب يعمل بسرعة أقل بنحو 20-30% من سطح المكتب بنفس الرقاقة لأن حدود الحرارة تُبقي الترددات منخفضة تحت الحمل المستمر.',
           '**البطارية تغير كل شيء في Windows.** لابتوب الألعاب عادةً يعطّل أو يُقيّد GPU المخصصة على البطارية مما يُسقط الاستدلال إلى سرعة بطيئة جداً — خطط للتشغيل عند الاتصال بالكهرباء. Apple Silicon يبقى قابلاً للاستخدام على البطارية وأكثر كفاءة بكثير.',
@@ -3699,6 +4166,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Lenovo ThinkPad / ورك ستيشن:** بناء متين مع خيار GPU NVIDIA RTX — قوي للاستدلال 7B-13B عند الاتصال بالكهرباء.',
           '**لابتوب ASUS ROG للألعاب:** GPU RTX بـVRAM عالية مع تبريد بمستوى الألعاب — من الخيارات الأسرع لـ7B-13B عند الاتصال بالكهرباء، بحسب GPU والتبريد المحددين.',
           '**Framework Laptop 16:** تصميم معياري قابل للإصلاح مع RAM وتخزين قابلَين للترقية — اشترِ ذاكرة يمكن زيادتها لاحقاً.',
+          '**لابتوب NVIDIA RTX Spark / Ryzen AI Max+:** ذاكرة موحدة حتى 128 GB على Windows — بديل MacBook Pro للنماذج التي تتجاوز 24 GB.',
           '**قاعدة الذاكرة بـQ4_K_M:** 8 GB يُشغّل نماذج 7B، و16 GB يُشغّل 13B؛ احتفظ دائماً بـ2-4 GB خالية لنظام التشغيل (على Mac: 8 GB لـmacOS، لذا يحتاج 13B إلى 24 GB).',
           '**مرجع السرعة:** نموذج 8B (Qwen3 8B، ملف بحجم 5.2 GB) يعمل بنحو 8-15 رمز/ثانية (تقدير) على CPU اللابتوب مع ذاكرة RAM ثنائية القناة، و13-26 رمز/ثانية على Apple M3 إلى M5، و34-44 رمز/ثانية على GPU اللابتوب RTX 4060 من الجيل السابق (تقديرات PromptQuorum مشتقة من عرض نطاق الذاكرة، وليست قياسات مخبرية).',
           '**فجوة مع سطح المكتب:** توقع سرعة مستدامة أقل بنحو 20-30% على اللابتوب مقارنةً بسطح المكتب بنفس الرقاقة، بسبب الخنق الحراري.',
@@ -3732,7 +4200,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       comparisonTable: {
         id: 'comparison-table',
-        title: 'كيف تتقارن الأربع عائلات من اللابتوب للنماذج اللغوية المحلية',
+        title: 'كيف تتقارن الخمس عائلات من اللابتوب للنماذج اللغوية المحلية',
         content:
           'أرقام السرعة تقديرات معاد استخدامها من دليل اللابتوب على موقعنا، مشتقة من عرض نطاق الذاكرة وليست قياسات مخبرية — نموذج 8B (Qwen3 8B) يعمل بنحو 8-15 رمز/ثانية (تقدير) على CPU اللابتوب، و13-26 رمز/ثانية على Apple M3 إلى M5، و34-44 رمز/ثانية على GPU اللابتوب RTX 4060 من الجيل السابق. عمود "الأفضل لـ" يعكس أسلوب الشراء لا SKU واحداً. الأسعار كنطاقات — نقص DRAM رفع أسعار اللابتوب خلال 2026، تأكد من السعر قبل الشراء.',
         snippetBlocks: [
@@ -3751,7 +4219,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'عائلة اللابتوب': 'Apple MacBook Pro',
             'نموذج الذاكرة': 'ذاكرة موحدة (CPU + GPU مشتركة)',
             'سرعة 8B (تقدير)': '13-26 رمز/ثانية على Apple M3 إلى M5 (تقدير)',
-            'الأفضل لـ': 'أكبر نماذج بشكل محمول وأفضل بطارية',
+            'الأفضل لـ': 'أكبر نماذج بشكل محمول وعمر بطارية طويل',
             'نطاق السعر': 'متوسط إلى متميز؛ تحقق من السعر الحالي',
           },
           {
@@ -3767,6 +4235,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'سرعة 8B (تقدير)': '34-44 رمز/ثانية على GPU RTX 4060 من الجيل السابق (تقدير)',
             'الأفضل لـ': 'من الأسرع في 7B-13B عند الاتصال بالكهرباء',
             'نطاق السعر': 'متوسط؛ تحقق من السعر الحالي',
+          },
+          {
+            'عائلة اللابتوب': 'لابتوب NVIDIA RTX Spark / Ryzen AI Max+',
+            'نموذج الذاكرة': 'ذاكرة موحدة (مشتركة بين CPU وGPU)، حتى 128 GB',
+            'سرعة 8B (تقدير)': 'لا رقم لـ 8B؛ StorageReview: ‏89.5 tok/s مع Qwen3.6-35B-A3B (مجموعة اختبار مختلفة)',
+            'الأفضل لـ': 'النماذج الكبيرة على Windows',
+            'نطاق السعر': 'من $2,599 (NVIDIA)؛ تحقق من السعر الحالي',
           },
           {
             'عائلة اللابتوب': 'Framework Laptop 16',
@@ -3792,6 +4267,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'وضعك': 'أريد إصلاح وترقية اللابتوب بنفسي مع الوقت', 'اشترِ هذا': 'Framework Laptop 16' },
           { 'وضعك': 'أُشغّل أساساً نماذج 7B وأريد لابتوب متوازن للاستخدام اليومي', 'اشترِ هذا': 'MacBook Pro بذاكرة موحدة متوسطة' },
           { 'وضعك': 'غير متأكد وأريد أأمن لابتوب أول', 'اشترِ هذا': 'Apple MacBook Pro — أفضل توازن بين الذاكرة والكفاءة والبطارية' },
+          { 'وضعك': 'أريد نماذج كبيرة على Windows بدلًا من Mac', 'اشترِ هذا': 'لابتوب NVIDIA RTX Spark أو Ryzen AI Max+ بذاكرة موحدة 64-128 GB' },
         ],
       },
       familyMacbook: {
@@ -3804,6 +4280,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**استخدم MacBook Pro إذا** أردت لابتوباً محمولاً لأكبر النماذج، وتقدّر عمر البطارية، وتفضّل جهازاً هادئاً لا يحتاج إلى الاتصال بالكهرباء لتشغيل الاستدلال.',
           '**بيانات السرعة:** نموذج 8B يعمل بنحو 13-26 رمز/ثانية (تقدير) على Apple M3 إلى M5 (عرض نطاق الذاكرة الموحدة من 100 إلى 153 GB/s بحسب Apple؛ تقدير من PromptQuorum وليس قياساً مخبرياً)، ويكون M5 Pro (307 GB/s) أو M5 Max (حتى 614 GB/s) أسرع؛ تكوين بذاكرة موحدة كبيرة يستوعب نماذج 13B كلياً في ذاكرة سريعة.',
           '**اعرف مستويات الرقاقة:** وفق مواصفات Apple، يصل M5 Pro إلى 64 GB كحد أقصى من الذاكرة الموحدة (عرض نطاق 307 GB/s) ويصل M5 Max إلى 128 GB (460-614 GB/s بحسب عدد أنوية GPU) — وM5 Max بذاكرة 128 GB هو التكوين المناسب لنماذج فئة 70B. أما طرازات M5 الأساسية فتتوقف عند 32 GB.',
+          '**شريحة الدخول الجديدة M6:** بحسب إعلان Apple في 27 أكتوبر 2026، يبدأ MacBook Pro مقاس 14 بوصة بشريحة M6 من $1,999 ويبدأ شحنه في 6 نوفمبر 2026؛ وتذكر مواصفات Apple ذاكرة موحدة بسعة 16 أو 24 أو 32 GB بنطاق يصل إلى 170 GB/s، وتقول Apple إن معالجة موجّهات LLM أسرع بما يصل إلى 1.3 مرة من طراز 14 بوصة بشريحة M5 (اختبار Apple نفسها). وإذا احتجت إلى أكثر من 32 GB فما زال عليك اختيار M5 Pro (حتى 64 GB) أو M5 Max (حتى 128 GB).',
           '**كوّن بعناية:** الذاكرة الموحدة لا يمكن ترقيتها بعد الشراء. اشترِ أكبر ذاكرة تسمح بها ميزانيتك — هي المواصفة التي تحدد نموذجك الأكبر بشكل دائم.',
           '**لماذا تتجاهله:** لاستدلال 7B-13B أسرع عند الاتصال بالكهرباء، لابتوب NVIDIA بـVRAM عالية غالباً أسرع؛ وMacBook Pro ليس قابلاً للإصلاح من قِبل المستخدم.',
         ],
@@ -3872,12 +4349,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**بيانات السرعة:** لابتوب RTX 4060 (8 GB) من الجيل السابق يبلغ نحو 34-44 رمز/ثانية (تقدير) على نموذج 8B مثل Qwen3 8B (تقدير من PromptQuorum مشتق من عرض نطاق الذاكرة، وليس قياساً مخبرياً)؛ وتتراوح أجهزة RTX 50 الحالية من 8 GB (RTX 5070) إلى 24 GB (RTX 5090) من VRAM، وبطاقة 12 GB تُشغّل 13B براحة. تبريد أفضل يُؤخّر الخنق الحراري الذي يبدأ بعد التوليد المستمر (ويتوقف توقيته على تصميم التبريد في اللابتوب).',
           '**كوّن للذاكرة:** اختر ما لا يقل عن 16 GB من RAM النظام وGPU بـ12 GB VRAM لهامش في 13B؛ طراز بـ8 GB VRAM يكفي إذا كان 7B هو حدك الأقصى.',
           '**بديل للنماذج الكبيرة:** يستخدم ASUS ROG Flow Z13 معالج AMD Ryzen AI Max+ 395 بذاكرة موحدة تصل إلى 128 GB، فيستطيع تحميل نماذج أكبر بكثير مما تتسع له أي GPU للابتوب بـ24 GB VRAM — لكن عرض نطاق ذاكرته أقل من M5 Max، لذا توقع توليداً أبطأ؛ والتقارير المجتمعية عن نموذج من فئة 120B بنحو بضعة رموز فقط في الثانية ليست اختبارات مستقلة.',
+          '**وضع الطاقة مهم:** يذكر موقع Computing for Geeks، نقلًا عن لوحة نتائج CUDA عامة، أن HP Omen Max 16 مع RTX 5090 كان يفك الترميز عند 140-160 W بفارق 1 إلى 4 بالمئة عن سرعته عند 175 W، لكنه كان أبطأ بنحو 28 بالمئة في وضع 95 W. تحقق من إعداد الطاقة في اللابتوب قبل مقارنة السرعات.',
           '**لماذا تتجاهله:** GPU المخصصة تُعطَّل أو تُقيَّد على البطارية مما يُسقط الاستدلال إلى سرعة بطيئة جداً؛ وصوت المراوح واستهلاك البطارية أعلى بوضوح من MacBook Pro.',
         ],
         callouts: [
           {
             type: 'warning',
-            text: 'لابتوب الألعاب Windows عادةً يعطّل GPU المخصصة على البطارية توفيراً للطاقة، لذا ينخفض الاستدلال إلى سرعة CPU فقط. إذا احتجت تشغيل نماذج بعيداً عن مقبس الكهرباء، فـApple MacBook Pro هو الخيار الأفضل.',
+            text: 'لابتوب الألعاب Windows عادةً يعطّل GPU المخصصة على البطارية توفيراً للطاقة، لذا ينخفض الاستدلال إلى سرعة CPU فقط. إذا احتجت تشغيل نماذج بعيداً عن مقبس الكهرباء، فـApple MacBook Pro خيار قوي لذلك.',
           },
         ],
         affiliateLinks: [
@@ -3895,6 +4373,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+      familyRtxSpark: {
+        id: 'family-rtx-spark',
+        title: 'لابتوبات NVIDIA RTX Spark وRyzen AI Max+: ذاكرة كبيرة على Windows',
+        content:
+          '**لابتوبات NVIDIA RTX Spark المتوفرة منذ أكتوبر 2026 ولابتوبات AMD Ryzen AI Max+ هي طريق Windows إلى النماذج التي لا تتسع في وحدة رسومات لابتوب بسعة 24 GB.** كلاهما يجعل المعالج ووحدة الرسومات يتشاركان مجموعة واحدة من الذاكرة الموحدة، فيتحدد حجم النموذج بهذه المجموعة لا بقيمة VRAM منفصلة.',
+        items: [
+          '**ما هو:** بحسب إعلان NVIDIA في 16 أكتوبر 2026، يجمع RTX Spark بين وحدة رسومات Blackwell RTX ومعالج Grace مع ذاكرة موحدة تصل إلى 128 GB؛ والأجهزة من ASUS وDell وHP وLenovo وMicrosoft وMSI. تذكر NVIDIA نظام Windows 11 نظام تشغيل مدعومًا ولا تذكر Linux لهذه الأجهزة.',
+          '**السعر:** تذكر NVIDIA أن اللابتوبات تبدأ من $2,599، وأن الأسعار والتكوينات تختلف بحسب المنطقة. في مراجعة StorageReview، بلغ سعر HP OmniBook Ultra 16 بسعة 128 GB مبلغ $6,229.99 على HP.com (حتى 14 أكتوبر 2026)، ونسخة 32 GB مبلغ $3,199.99.',
+          '**السرعة المقيسة:** قاسَت StorageReview جهاز HP OmniBook Ultra 16 بسعة 128 GB (RTX Spark) فسجّل 89.5 tok/s مع Qwen3.6-35B-A3B و58.0 tok/s مع gpt-oss:20b، باستخدام مجموعة اختبارات خاصة بها لـ RTX Spark؛ والأرقام غير قابلة للمقارنة مع اختباراتها الأخرى للابتوبات.',
+          '**بديل Ryzen AI Max+:** يوفّر HP ZBook Ultra G1a 14 مع Ryzen AI Max+ PRO 395 ما يصل إلى 96 GB من الذاكرة الموحدة القابلة للتخصيص؛ وقاست StorageReview عليه Gemma 3 27B بسرعة 8.96 tok/s. ويستخدم ASUS ROG Flow Z13 المذكور أعلاه Ryzen AI Max+ 395.',
+          '**Linux:** تذكر صفحات NVIDIA نظام Windows 11 فقط. ويذكر Computing for Geeks أن لابتوب RTX Spark واحدًا خضع للاختبار فك الترميز أبطأ بنحو 79 بالمئة على Linux الأصلي، بينما ساوى Windows Subsystem for Linux سرعة Windows؛ وهذا تقرير ثانوي واحد، فتحقق من الدعم قبل التخطيط لإعداد Linux.',
+          '**لماذا قد تتجاوزه:** تكوين 128 GB من أغلى اللابتوبات في هذا الدليل (انظر الأسعار أعلاه)، وNVIDIA تذكر Windows 11 فقط لهذه اللابتوبات، ولم نجد اختبار أداء يقارن RTX Spark وRyzen AI Max+ وMacBook Pro M5 Max بالنموذج نفسه والإعدادات نفسها.',
+        ],
+        callouts: [
+          {
+            type: 'note',
+            text: 'تعامل مع السرعات الصادرة عن مجموعات اختبار مختلفة على حدة: أرقام StorageReview أعلاه من أدوات ونماذج مختلفة، فهي تُظهر ما يستطيع كل لابتوب فعله لا أيها أسرع.',
+          },
+        ],
+      },
       familyFramework: {
         id: 'family-framework',
         title: 'Framework Laptop 16: الخيار القابل للإصلاح والترقية',
@@ -3906,6 +4404,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**ميزة الذاكرة:** بما أن RAM قابلة للترقية، يمكنك البدء بتكوين أصغر لنماذج 7B وإضافة ذاكرة لاحقاً للعمل بـ13B . تحتوي كثير من لابتوبات الألعاب ومحطات ThinkPad أيضاً على RAM بفتحات، لكن Framework Laptop 16 يتميز بوحدة GPU قابلة للاستبدال؛ تحقق من فتحات RAM في الطراز المحدد.',
           '**كوّن للحاضر وخطط للمستقبل:** اشترِ ذاكرة كافية لنموذجك المستهدف الحالي، مع العلم أنه يمكن زيادتها. وحدة الرسوميات قابلة للاستبدال: تبيع Framework وحدات GPU لجهاز Laptop 16، فيمكنك البدء بوحدة أصغر واستبدالها لاحقاً. تحقق من خيارات الوحدة وVRAM والأسعار الحالية في [صفحة Framework Laptop 16](https://frame.work/laptop16) قبل الشراء.',
           '**لماذا تتجاهله:** إذا أردت أكبر ذاكرة موحدة ممكنة في جسم محمول، MacBook Pro بذاكرة كبيرة يستوعب نماذج أكبر؛ ولابتوبات الألعاب قد تُقدّم سرعة GPU خام أعلى.',
+          '**وحدة الرسومات (RTX 5070):** تبيع Framework لجهاز Laptop 16 وحدة RTX 5070 بذاكرة GDDR7 سعة 8 GB أو 12 GB (حتى 100 W TGP)؛ وفي متجر Framework الألماني ظهرت بسعر 779 € و1,329 € شاملة الضريبة ونافدة في 18 ديسمبر 2026.',
         ],
         callouts: [
           {
@@ -3939,6 +4438,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**32 GB+ — 13B مع تعدد مهام مكثّف، أو نماذج أكبر:** مريح لـ13B جنباً إلى جنب مع تطبيقات أخرى، ونقطة الدخول للتجاوز فوق 13B.',
           '**الذاكرة الموحدة الكبيرة في MacBook Pro — أكبر نماذج محمولة:** بما أن GPU يشترك في مجمع الذاكرة الكامل، MacBook Pro بذاكرة كبيرة يستوعب نماذج أكبر بكثير من لابتوب Windows بـ16 GB.',
           '**استخدم 8 GB إذا** كانت نماذج 7B تغطي عملك؛ **اختر 16 GB+ إذا** أردت نماذج 13B أو تُشغّل متصفحاً ومحرراً جنباً إلى جنب مع الاستدلال.',
+          '**نماذج خليط الخبراء (نحو 21-22 GB عند Q4):** نموذج مثل Qwen3.6-35B-A3B حجم ملف Q4_K_M فيه نحو 21-22 GB؛ خطّط لـ 24 GB من VRAM أو الذاكرة الموحدة مع سياق قصير ونحو 32 GB لهامش مريح (تقديرات من حاسبات طرف ثالث وليست أرقام Qwen). هذا أكبر من لابتوب 16 GB؛ ولابتوب RTX 5090 بسعة 24 GB على الحد، أما Mac أو لابتوب RTX Spark بذاكرة موحدة 48 GB أو أكثر فيتسع له براحة (32 GB ضيقة عندما يكبر السياق).',
         ],
         snippetBlocks: [
           {
@@ -4041,6 +4541,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[مواصفات Apple MacBook Pro](https://www.apple.com/macbook-pro/specs/) — المرجع الرسمي لتكوينات الذاكرة الموحدة في Apple Silicon.',
           '[Framework Laptop 16](https://frame.work/laptop16) — المرجع الرسمي للتصميم المعياري مع RAM ووحدة GPU قابلَين للترقية.',
           '[Notebookcheck: RAMageddon is hitting laptops](https://www.notebookcheck.net/RAMageddon-is-hitting-laptops-now-how-much-more-will-your-next-PC-cost-in-2026.1322551.0.html) — تقرير من الصحافة التقنية حول ارتفاع أسعار اللابتوب بسبب نقص DRAM.',
+          '[NVIDIA RTX Spark PCs Available Today](https://nvidianews.nvidia.com/news/nvidia-rtx-spark-pcs-available-today-a-new-beginning-for-windows-pcs) — بيان NVIDIA الصحفي في 16 أكتوبر 2026: الشركات المصنّعة للابتوبات، ذاكرة موحدة حتى 128 GB، من $2,599، Windows.',
+          '[Apple debuts M5 Pro and M5 Max](https://www.apple.com/newsroom/2026/03/apple-debuts-m5-pro-and-m5-max-to-supercharge-the-most-demanding-pro-workflows/) — مركز أخبار Apple، 3 مارس 2026: حتى 64 GB و307 GB/s (M5 Pro)، وحتى 128 GB و614 GB/s (M5 Max).',
+          '[StorageReview: Best laptops for local AI](https://www.storagereview.com/best/laptops-local-ai) — لابتوبات اختُبرت في المختبر مع tok/s والأسعار (حُدّثت في 12 نوفمبر 2026).',
+          '[Framework Laptop 16 RTX 5070 graphics module](https://frame.work/products/laptop16-graphics-module-nvidia-geforce-rtx-5070) — الصفحة الرسمية لوحدتي 8 GB و12 GB.',
+          '[MacBook Neo technical specifications](https://www.apple.com/macbook-neo/specs/) — Apple: ذاكرة موحدة 8 GB.',
+          '[Apple MacBook Neo review (Tom\'s Hardware)](https://www.tomshardware.com/laptops/macbooks/apple-macbook-neo-a18-pro-review) — مراجعة بسعر بداية $599.',
+          '[Best Laptops for Local LLMs (Computing for Geeks)](https://computingforgeeks.com/best-laptop-for-local-llm/) — دليل مستقل يضم جدول النموذج والذاكرة وجدول سرعة قائمًا على عرض النطاق وملاحظات عن وضع الطاقة.',
+          '[Apple introduces the new 14-inch MacBook Pro with M6](https://www.apple.com/newsroom/2026/10/apple-introduces-the-new-14-inch-macbook-pro-with-m6/) — مركز أخبار Apple، 27 أكتوبر 2026: شريحة M6، سعر البداية $1,999، ذاكرة موحدة تبدأ من 16 GB.',
         ],
       },
       faq: {
@@ -4049,7 +4557,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'ما أفضل لابتوب لتشغيل النماذج اللغوية المحلية في 2026؟',
-            a: 'لا يوجد أفضل لابتوب واحد — يعتمد على أسلوب الشراء. Apple MacBook Pro بذاكرة موحدة كبيرة يستوعب أكبر النماذج في جسم محمول وكفء وهو الخيار المتوازن الأفضل. لابتوب NVIDIA بـVRAM عالية مثل ASUS ROG أو ورك ستيشن Lenovo ThinkPad يُعدّ من الخيارات الأسرع لاستدلال 7B-13B عند الاتصال بالكهرباء، بحسب GPU والتبريد المحددين. Framework Laptop 16 هو الخيار لأجهزة قابلة للإصلاح والترقية. اشترِ بحسب الذاكرة أولاً ثم بحسب السرعة.',
+            a: 'لا يوجد أفضل لابتوب واحد — يعتمد على أسلوب الشراء. Apple MacBook Pro بذاكرة موحدة كبيرة يستوعب أكبر النماذج في جسم محمول وكفء وهو خيار متوازن قوي. لابتوب NVIDIA بـVRAM عالية مثل ASUS ROG أو ورك ستيشن Lenovo ThinkPad يُعدّ من الخيارات الأسرع لاستدلال 7B-13B عند الاتصال بالكهرباء، بحسب GPU والتبريد المحددين. Framework Laptop 16 هو الخيار لأجهزة قابلة للإصلاح والترقية. اشترِ بحسب الذاكرة أولاً ثم بحسب السرعة.',
           },
           {
             q: 'كم RAM أحتاج في لابتوب للنماذج اللغوية المحلية؟',
@@ -4081,11 +4589,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'لماذا أصبحت أجهزة اللابتوب للنماذج اللغوية المحلية أغلى في 2026؟',
-            a: 'نقص DRAM، بسبب تحويل مصنّعي الذاكرة طاقتهم الإنتاجية إلى مراكز بيانات الذكاء الاصطناعي، رفع أسعار اللابتوب خلال 2026. تتحدث تقارير الصحافة التقنية عن زيادات تقارب 15-30 بالمئة في بعض طرازات Dell وLenovo وAcer وASUS، ويتوقع بعض المحللين استمرار شح الإمداد حتى 2027. ولأن الذاكرة هي المواصفة التي تحدد النماذج التي تناسب جهازك، أعطِ الأولوية للذاكرة التي تحتاجها قبل أي ترقية أخرى، وتأكد من السعر الحالي قبل الشراء.',
+            a: 'نقص DRAM، بسبب تحويل مصنّعي الذاكرة طاقتهم الإنتاجية إلى مراكز بيانات الذكاء الاصطناعي، رفع أسعار اللابتوب خلال 2026. تتحدث Notebookcheck عن زيادات تقارب 15-30 بالمئة في بعض طرازات Dell وLenovo وAcer وASUS، ويتوقع بعض المحللين استمرار شح الإمداد حتى 2027. ولأن الذاكرة هي المواصفة التي تحدد النماذج التي تناسب جهازك، أعطِ الأولوية للذاكرة التي تحتاجها قبل أي ترقية أخرى، وتأكد من السعر الحالي قبل الشراء.',
           },
           {
             q: 'هل يستطيع لابتوب بذاكرة موحدة 128 GB تشغيل نماذج 70B؟',
             a: 'نعم. نموذج 70B بتكمية Q4 يحتاج نحو 40-45 GB، فيحتاج لابتوباً بذاكرة أكبر مما تقدمه GPU بـ24 GB. يصل MacBook Pro مقاس 16 و14 بوصة بمعالج M5 Max إلى 128 GB من الذاكرة الموحدة، وتصل أجهزة AMD Ryzen AI Max+ مثل ASUS ROG Flow Z13 إلى 128 GB أيضاً مع عرض نطاق ذاكرة أقل. توقع توليداً قابلاً للاستخدام لكن ليس سريعاً، وراجع اختبارات مستقلة لنموذجك تحديداً.',
+          },
+          {
+            q: 'ما هو لابتوب NVIDIA RTX Spark وهل يناسب النماذج اللغوية المحلية؟',
+            a: 'RTX Spark منصة Windows من NVIDIA للابتوبات وأجهزة سطح المكتب، تجمع وحدة رسومات Blackwell RTX ومعالج Grace مع ذاكرة موحدة حتى 128 GB؛ وأعلنت NVIDIA في 16 أكتوبر 2026 عن لابتوبات من ASUS وDell وHP وLenovo وMicrosoft وMSI بدءًا من $2,599. تتيح مجموعة الذاكرة المشتركة الكبيرة تحميل نماذج لا تتسع في وحدة رسومات لابتوب بسعة 24 GB. وقاست StorageReview سرعة 89.5 tok/s مع Qwen3.6-35B-A3B على HP OmniBook Ultra 16 بسعة 128 GB. وبحسب NVIDIA يعمل RTX Spark على Windows 11 فقط، وتكلّف تكوينات 128 GB أكثر بكثير من سعر البداية ($6,229.99 على HP.com حتى 14 أكتوبر 2026).',
+          },
+          {
+            q: 'هل يكفي MacBook Neo للنماذج اللغوية المحلية؟',
+            a: 'للنماذج الصغيرة جدًا فقط. تذكر Apple أن MacBook Neo بذاكرة موحدة 8 GB وعرض نطاق ذاكرة 60 GB/s، وتذكر Tom\'s Hardware سعر بداية $599. تتشارك هذه الـ 8 GB مع macOS وتطبيقاتك، لذا لا يناسب الواقع إلا النماذج الصغيرة جدًا؛ ولم نقس أداء MacBook Neo بأنفسنا. لنماذج 7B-13B اختر 16-24 GB أو أكثر.',
+          },
+          {
+            q: 'ما أفضل MacBook Pro لتشغيل النماذج اللغوية المحلية؟',
+            a: 'اختر أولًا بحسب الذاكرة الموحدة ثم بحسب الشريحة. بحسب Apple، يصل طراز 14 بوصة بشريحة M6 إلى 32 GB، وM5 Pro إلى 64 GB (حتى 307 GB/s)، وM5 Max إلى 128 GB (حتى 614 GB/s). يحتاج نموذج 70B بتكميم Q4 إلى نحو 40-45 GB، لذا يتطلب M5 Pro بسعة 64 GB أو M5 Max؛ ولدى M5 Max نحو ضعف عرض نطاق الذاكرة، ما يعني عادةً توليدًا أسرع. لا يمكن ترقية الذاكرة بعد الشراء، فاشترِ أكبر تكوين تسمح به ميزانيتك.',
+          },
+          {
+            q: 'ما الذي يحدّ من عدد الرموز في الثانية على اللابتوب؟',
+            a: 'في الغالب عرض نطاق الذاكرة. يُقرأ أثناء توليد كل رمز وزن النموذج النشط من الذاكرة مرة واحدة، فتكون السرعة محدودة تقريبًا بعرض نطاق الذاكرة مقسومًا على حجم ملف النموذج. حسابيًا، يبلغ سقف ملف نموذج بحجم 40 GB نحو 15 tok/s عند 614 GB/s (M5 Max) ونحو 4 tok/s عند 170 GB/s (M6)؛ والسرعات الفعلية أقل. لذلك تهم الذاكرة عالية النطاق ونماذج خليط الخبراء، التي تقرأ خبراءها النشطين فقط لكل رمز، أكثر من قوة معالجة GPU الخام.',
+          },
+          {
+            q: 'هل تستهلك نافذة السياق الأطول ذاكرة أكثر على اللابتوب؟',
+            a: 'نعم. تنمو ذاكرة KV cache مع كل رمز من السياق وتبقى في الذاكرة بجانب النموذج. بالنسبة إلى Qwen3-8B (36 طبقة و8 رؤوس مفتاح-قيمة وبُعد رأس 128 بحسب إعداداته في Hugging Face) بدقة 16 بت، يحتاج كل رمز إلى 2 x 36 x 8 x 128 x 2 بايت، أي نحو 144 KiB، فيضيف سياق من 32,768 رمزًا نحو 4.5 GiB فوق أوزان النموذج. اترك ذاكرة إضافية عندما ترفع طول السياق.',
           },
         ],
       },
@@ -4109,7 +4637,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/ar/power-local-llm/best-laptop-for-local-llm',
       inLanguage: 'ar',
       datePublished: '2026-05-22',
-      dateModified: '2026-11-09',
+      dateModified: '2026-12-18',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       'proficiencyLevel': 'Intermediate',
@@ -4119,18 +4647,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-22',
-    dateModified: '2026-11-22',
-    next_refresh_due: '2027-04-19',
+    dateModified: '2026-12-18',
+    next_refresh_due: '2027-06-18',
     theme: 'Overview & Reference',
     title: '로컬 LLM 실행을 위한 노트북 추천: 2026년 구매 가이드',
-    seoTitle: '로컬 LLM 노트북 추천 2026: MacBook부터 ThinkPad까지',
+    seoTitle: '로컬 LLM 노트북 추천 2026: MacBook·ThinkPad',
     intro:
-      '로컬 LLM을 위한 노트북 추천의 대부분은 GPU로 시작해서 거기서 끝납니다. 실제로 어떤 모델이 들어갈 수 있는지를 결정하는 수치는 메모리입니다. Windows 게이밍 노트북의 VRAM, 또는 Apple Silicon의 통합 메모리 — 메모리에 맞지 않는 모델은 로드되지 않거나 swap에서 느리게 실행됩니다. 이 가이드는 세 가지 구매 스타일에 따라 네 가지 노트북 제품군을 비교합니다: 휴대 가능한 폼팩터에서 가장 많은 메모리를 원하는 경우 Apple MacBook Pro, NVIDIA GPU 속도를 원하는 경우 Lenovo ThinkPad 또는 ASUS ROG 게이밍 노트북, 수리 및 업그레이드를 원하는 경우 Framework Laptop 16. 동일한 칩이 탑재된 데스크톱에 비해 노트북은 열 제한으로 인해 약 20~30% 느리게 동작합니다. 메모리 부족 사태로 노트북 가격이 2026년 내내 상승했으므로, 이 가이드의 모든 가격을 범위로 취급하고 구매 전에 현재 가격을 확인하십시오.',
+      '로컬 LLM을 위한 노트북 추천의 대부분은 GPU로 시작해서 거기서 끝납니다. 실제로 어떤 모델이 들어갈 수 있는지를 결정하는 수치는 메모리입니다. Windows 게이밍 노트북의 VRAM, 또는 Apple Silicon의 통합 메모리 — 메모리에 맞지 않는 모델은 로드되지 않거나 swap에서 느리게 실행됩니다. 이 가이드는 세 가지 구매 스타일에 따라 다섯 가지 노트북 제품군을 비교합니다: 휴대 가능한 폼팩터에서 가장 많은 메모리를 원하는 경우 Apple MacBook Pro, NVIDIA GPU 속도를 원하는 경우 Lenovo ThinkPad 또는 ASUS ROG 게이밍 노트북, 수리 및 업그레이드를 원하는 경우 Framework Laptop 16. 동일한 칩이 탑재된 데스크톱에 비해 노트북은 열 제한으로 인해 약 20~30% 느리게 동작합니다. 메모리 부족 사태로 노트북 가격이 2026년 내내 상승했으므로, 이 가이드의 모든 가격을 범위로 취급하고 구매 전에 현재 가격을 확인하십시오. 또한 2026년 10월부터 판매 중인 NVIDIA RTX Spark 노트북(최대 128 GB 통합 메모리의 Windows 노트북)을 다섯 번째 제품군으로 다룹니다.',
     metaDescription:
       '2026년 로컬 LLM용 노트북 추천: MacBook Pro M5 Pro/Max, ThinkPad, ASUS ROG, Framework 16. RAM·VRAM·통합 메모리를 구매 스타일별 비교.',
     heroImage: '/images/best-laptops-local-llm-2026-comparison-table-hero-ko.webp',
     twitterDescription:
-      'MacBook Pro, ThinkPad, ASUS ROG, Framework 16 — 로컬 LLM을 위한 네 가지 노트북 제품군, 원칙은 하나: 메모리로 구매하십시오. VRAM 또는 통합 메모리가 어떤 모델이 들어가는지를 결정하며, GPU 이름이 아닙니다.',
+      'MacBook Pro, ThinkPad, ASUS ROG, Framework 16 — 로컬 LLM을 위한 다섯 가지 노트북 제품군, 원칙은 하나: 메모리로 구매하십시오. VRAM 또는 통합 메모리가 어떤 모델이 들어가는지를 결정하며, GPU 이름이 아닙니다.',
     affiliateDisclosure: true,
     current_models_mentioned: [
       'Llama 3.2 3B',
@@ -4138,12 +4666,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Qwen3 8B',
       'Llama 3.1 8B',
       'Gemma 3 12B',
+      'gpt-oss:20b',
+      'Qwen3.6-35B-A3B',
     ],
     current_hardware_mentioned: [
       'Apple MacBook Pro (Apple Silicon)',
       'Lenovo ThinkPad with NVIDIA RTX GPU',
       'ASUS ROG gaming laptop with NVIDIA RTX GPU',
       'Framework Laptop 16',
+      'NVIDIA RTX Spark laptop (up to 128 GB unified memory)',
     ],
     audience:
       '로컬 LLM 실행을 목적으로 노트북을 선택하는 구매자로, 구매 스타일(최대 휴대용 메모리, NVIDIA GPU 속도, 수리 가능한 하드웨어)과 실행해야 하는 가장 큰 모델에 따라 결정하는 분들.',
@@ -4158,19 +4689,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '프레임워크 노트북 16 로컬 llm',
     ],
     leadAnswerBlock:
-      '**로컬 LLM을 위한 최고의 노트북은 가장 빠른 GPU가 장착된 것이 아니라 목표 모델에 충분한 메모리가 있는 것입니다. 대용량 통합 메모리가 탑재된 MacBook Pro는 휴대 가능한 형태로 가장 큰 모델을 실행할 수 있으며, 높은 VRAM의 게이밍 노트북은 7B-13B 모델에서 빠른 편에 속하고, Framework Laptop 16은 수리 가능한 선택지입니다.**',
+      '**로컬 LLM을 위한 최고의 노트북은 가장 빠른 GPU가 장착된 것이 아니라 목표 모델에 충분한 메모리가 있는 것입니다. 대용량 통합 메모리가 탑재된 MacBook Pro는 휴대 가능한 형태로 가장 큰 모델을 실행할 수 있으며, 높은 VRAM의 게이밍 노트북은 7B-13B 모델에서 빠른 편에 속합니다.**',
     quickAnswerTop: {
       ko: {
         question: '2026년 로컬 LLM 실행을 위해 어떤 노트북을 구매해야 합니까?',
         answer:
           '먼저 메모리를 기준으로 구매하고, 그 다음에 속도를 고려하십시오. 대용량 통합 메모리를 갖춘 Apple MacBook Pro는 효율적이고 휴대 가능한 폼팩터에서 가장 큰 모델을 수용합니다. 높은 VRAM의 NVIDIA RTX GPU를 탑재한 Lenovo ThinkPad 또는 ASUS ROG 게이밍 노트북은 전원을 연결했을 때 7B~13B 추론에서 빠른 편에 속합니다(정확한 GPU와 냉각에 따라 다름). Framework Laptop 16은 수리 및 업그레이드를 위한 선택지입니다. 데스크톱보다 약 20~30% 낮은 속도를 예상하십시오. 메모리 부족으로 노트북 가격이 2026년 내내 상승했으므로 현재 가격을 확인하십시오.',
         bullets: [
-          '최대 휴대용 메모리: 대용량 통합 메모리를 갖춘 Apple MacBook Pro — 더 큰 모델, 더 나은 배터리',
+          '최대 휴대용 메모리: 대용량 통합 메모리를 갖춘 Apple MacBook Pro — 더 큰 모델, 긴 배터리 사용 시간',
           '7B-13B에서 빠른 편: 높은 VRAM의 NVIDIA RTX GPU를 갖춘 게이밍 노트북 (ThinkPad 또는 ASUS ROG)',
           '수리 가능한 선택지: Framework Laptop 16 — 업그레이드 가능한 RAM 및 저장소',
           '최소 8GB를 계획하고 16GB 이상 권장, 데스크톱보다 약 20~30% 낮은 속도 예상',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -4182,6 +4713,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Apple MacBook Pro', anchor: '#family-macbook' },
       { label: 'Lenovo ThinkPad 및 워크스테이션 노트북', anchor: '#family-thinkpad' },
       { label: 'ASUS ROG 및 게이밍 노트북', anchor: '#family-rog' },
+      { label: 'RTX Spark와 Ryzen AI Max+', anchor: '#family-rtx-spark' },
       { label: 'Framework Laptop 16', anchor: '#family-framework' },
       { label: '얼마나 많은 메모리가 필요합니까?', anchor: '#memory-needs' },
       { label: '의사 결정 흐름도', anchor: '#decision-flowchart' },
@@ -4200,6 +4732,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**최대 휴대용 메모리: Apple MacBook Pro.** Apple Silicon은 CPU와 GPU 사이에 단일 통합 메모리 풀을 공유하므로, 대용량 메모리 구성은 동급 게이밍 노트북보다 더 큰 모델을 수용합니다 — 일반적으로 동급 게이밍 노트북보다 에너지 효율이 더 좋습니다(제조사 수치는 작업 부하에 따라 다릅니다).',
           '**7B-13B에서 빠른 편: 높은 VRAM의 NVIDIA 게이밍 노트북.** RTX GPU를 탑재한 Lenovo ThinkPad 워크스테이션 또는 ASUS ROG 노트북은 전원을 연결했을 때 7B~13B 추론에서 빠른 편에 속합니다(정확한 GPU와 냉각에 따라 다름). 현재 RTX 50 시리즈 노트북 GPU의 VRAM은 8GB (RTX 5070), 12GB (RTX 5070 Ti), 16GB (RTX 5080), 24GB (RTX 5090)이며, 이전 세대인 RTX 4060 (8GB) 노트북은 Qwen3 8B 같은 8B 모델에서 약 34~44 tok/s로 추정됩니다 (메모리 대역폭에서 도출한 PromptQuorum 추정치이며 실험실 측정값이 아닙니다. 당사 노트북 가이드 참조).',
           '**수리 가능한 선택지: Framework Laptop 16.** 업그레이드 가능한 RAM과 저장소, 모듈식 설계를 갖추고 있어 전체 기기를 교체하는 대신 나중에 메모리를 늘릴 수 있습니다 — 첫 번째 구성에서 메모리가 부족할 위험에 대한 완충장치입니다.',
+          '**Windows에서 대형 모델: RTX Spark와 Ryzen AI Max+.** 2026년 10월부터 NVIDIA RTX Spark 노트북(최대 128 GB 통합 메모리, NVIDIA 발표 기준 $2,599부터)과 AMD Ryzen AI Max+ 노트북(HP ZBook Ultra G1a 14는 최대 96 GB 할당 가능)이 24 GB 노트북 VRAM에 들어가지 않는 모델을 위한 통합 메모리 선택지를 Windows 구매자에게 제공합니다.',
           '**메모리 최소 요구사항:** Q4_K_M으로 8GB는 7B 모델을 실행하고, 16GB는 13B를 편안하게 실행하며, 대용량 MacBook Pro 구성은 훨씬 더 큰 모델에 도달합니다. 운영체제를 위해 항상 2~4GB의 여유를 남겨 두십시오. Mac에서는 macOS가 공유 메모리 중 최소 8GB를 필요로 하므로 16GB MacBook에서 모델에 쓸 수 있는 메모리는 약 8GB이며, 13B 모델에는 24GB가 필요합니다.',
           '**데스크톱과의 속도 차이를 예상하십시오.** 노트북은 열 제한이 지속적인 부하 하에서 클록 주파수를 낮게 유지하기 때문에 동일한 칩이 탑재된 데스크톱보다 약 20~30% 느리게 동작합니다.',
           '**Windows에서는 배터리가 모든 것을 바꿉니다.** 게이밍 노트북은 일반적으로 배터리 사용 시 외장 GPU를 비활성화하거나 제한하여 추론 속도를 매우 낮춥니다 — 전원을 연결하여 사용하도록 계획하십시오. Apple Silicon은 배터리로도 사용 가능하며 훨씬 더 효율적입니다.',
@@ -4214,6 +4747,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Lenovo ThinkPad / 워크스테이션:** NVIDIA RTX GPU 옵션을 갖춘 견고한 빌드 — 전원 연결 시 7B-13B 추론에 탁월합니다.',
           '**ASUS ROG 게이밍 노트북:** 게이밍 수준의 냉각을 갖춘 높은 VRAM의 RTX GPU — 전원 연결 시 7B-13B에서 빠른 편에 속하는 옵션입니다(정확한 GPU와 냉각에 따라 다름).',
           '**Framework Laptop 16:** 업그레이드 가능한 RAM과 저장소를 갖춘 모듈식 수리 가능 설계 — 나중에 늘릴 수 있는 메모리로 구매하십시오.',
+          '**NVIDIA RTX Spark / Ryzen AI Max+ 노트북:** Windows에서 최대 128 GB 통합 메모리 — 24 GB를 넘는 모델을 위한 MacBook Pro의 대안입니다.',
           '**Q4_K_M 메모리 규칙:** 8GB는 7B 모델 실행, 16GB는 13B 실행, 운영체제를 위해 항상 2~4GB를 여유로 남겨 두십시오(Mac에서는 macOS용 8GB, 따라서 13B에는 24GB 필요).',
           '**속도 기준:** 8B 모델 (Qwen3 8B, 5.2GB 파일)은 듀얼 채널 RAM을 갖춘 노트북 CPU에서 약 8~15 tok/s, Apple M3~M5에서 13~26 tok/s, 이전 세대 RTX 4060 노트북 GPU에서 34~44 tok/s로 추정됩니다 (메모리 대역폭에서 도출한 PromptQuorum 추정치이며, 실험실 측정값이 아닙니다).',
           '**데스크톱과의 속도 차이:** 열 스로틀링으로 인해 동일한 칩이 탑재된 데스크톱보다 노트북에서 약 20~30% 느린 지속 속도를 예상하십시오.',
@@ -4253,7 +4787,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       comparisonTable: {
         id: 'comparison-table',
-        title: '로컬 LLM을 위한 네 가지 노트북 제품군 비교',
+        title: '로컬 LLM을 위한 다섯 가지 노트북 제품군 비교',
         content:
           '속도 수치는 당사 사이트 노트북 가이드에서 가져온 추정치로, 메모리 대역폭에서 도출한 것이며 실험실 측정값이 아닙니다 — 8B 모델 (Qwen3 8B)은 노트북 CPU에서 약 8~15 tok/s, Apple M3~M5에서 13~26 tok/s, 이전 세대 RTX 4060 노트북 GPU에서 34~44 tok/s로 추정됩니다. "최적 용도" 열은 특정 SKU가 아닌 구매 스타일을 반영합니다. 가격은 범위로 표시됩니다 — DRAM 부족으로 노트북 가격이 2026년 내내 상승했으므로 구매 전에 확인하십시오.',
         snippetBlocks: [
@@ -4272,7 +4806,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '노트북 제품군': 'Apple MacBook Pro',
             '메모리 모델': '통합 메모리 (CPU + GPU 공유)',
             '8B 속도 (추정, 재사용 데이터)': 'Apple M3~M5에서 13-26 tok/s (추정)',
-            '최적 용도': '휴대 가능한 형태로 더 큰 모델, 더 나은 배터리',
+            '최적 용도': '휴대 가능한 형태로 더 큰 모델, 긴 배터리 사용 시간',
             '가격 범위': '중고가~프리미엄, 현재 가격 확인 필요',
           },
           {
@@ -4288,6 +4822,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '8B 속도 (추정, 재사용 데이터)': '이전 세대 RTX 4060 GPU에서 34-44 tok/s (추정)',
             '최적 용도': '전원 연결 시 7B-13B에서 빠른 편',
             '가격 범위': '중간 가격대, 현재 가격 확인 필요',
+          },
+          {
+            '노트북 제품군': 'NVIDIA RTX Spark / Ryzen AI Max+ 노트북',
+            '메모리 모델': '통합 메모리(CPU + GPU 공유), 최대 128 GB',
+            '8B 속도 (추정, 재사용 데이터)': '8B 수치 없음; StorageReview: Qwen3.6-35B-A3B에서 89.5 tok/s (다른 테스트 환경)',
+            '최적 용도': 'Windows에서 대형 모델',
+            '가격 범위': '$2,599부터(NVIDIA); 현재 가격 확인',
           },
           {
             '노트북 제품군': 'Framework Laptop 16',
@@ -4313,6 +4854,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '상황': '노트북을 직접 수리하고 시간이 지남에 따라 업그레이드하고 싶습니다', '이것을 구매하십시오': 'Framework Laptop 16' },
           { '상황': '주로 7B 모델을 실행하고 균형 잡힌 일상 노트북을 원합니다', '이것을 구매하십시오': '중간 수준의 통합 메모리를 갖춘 MacBook Pro' },
           { '상황': '무엇을 선택할지 모르고 가장 안전한 첫 번째 노트북을 원합니다', '이것을 구매하십시오': 'Apple MacBook Pro — 메모리, 효율성, 배터리의 최고 균형' },
+          { '상황': 'Mac이 아닌 Windows에서 대형 모델을 돌리고 싶습니다', '이것을 구매하십시오': '64-128 GB 통합 메모리를 갖춘 NVIDIA RTX Spark 또는 Ryzen AI Max+ 노트북' },
         ],
       },
       familyMacbook: {
@@ -4325,6 +4867,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**MacBook Pro를 선택하는 경우:** 가장 큰 모델을 위한 노트북을 원하고, 배터리 수명을 중시하며, 추론 실행을 위해 전원에 연결할 필요가 없는 조용한 기기를 선호하는 경우.',
           '**재사용된 속도 데이터:** 8B 모델은 Apple M3~M5 (Apple 발표 기준 통합 메모리 대역폭 100~153GB/s)에서 약 13~26 tok/s로 추정되며 (PromptQuorum 추정치이며, 실험실 측정값이 아닙니다), M5 Pro (307GB/s)나 M5 Max (최대 614GB/s)는 더 빠릅니다; 대용량 통합 메모리 구성은 13B 모델을 빠른 메모리에 완전히 수용합니다.',
           '**칩 등급을 알아 두십시오:** Apple 사양에 따르면 M5 Pro는 통합 메모리가 최대 64GB (대역폭 307GB/s), M5 Max는 최대 128GB (GPU 코어 수에 따라 460~614GB/s)이며, 70B급 모델에는 M5 Max 128GB 구성이 해당합니다. 기본 M5 칩 모델은 32GB까지입니다.',
+          '**새 기본 칩 M6:** Apple의 2026년 10월 27일 발표에 따르면 M6 탑재 14인치 MacBook Pro는 $1,999부터 시작하며 2026년 11월 6일부터 배송됩니다. Apple 사양에는 통합 메모리가 16, 24 또는 32 GB이며 최대 170 GB/s로 표기되어 있고, Apple은 LLM 프롬프트 처리가 M5 탑재 14인치 모델보다 최대 1.3배 빠르다고 밝혔습니다(Apple 자체 테스트). 32 GB를 넘는 메모리가 필요하면 여전히 M5 Pro(최대 64 GB) 또는 M5 Max(최대 128 GB)를 선택해야 합니다.',
           '**신중하게 구성하십시오:** 통합 메모리는 구매 후 업그레이드할 수 없습니다. 예산이 허용하는 한 최대한 많은 메모리를 구매하십시오 — 이것이 가장 큰 모델을 영구적으로 결정하는 사양입니다.',
           '**선택하지 않아야 하는 경우:** 전원 연결 시 더 빠른 7B-13B 추론을 위해서는 높은 VRAM의 NVIDIA 게이밍 노트북이 보통 더 빠르며, MacBook Pro는 사용자가 수리할 수 없습니다.',
         ],
@@ -4399,6 +4942,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**재사용된 속도 데이터:** 이전 세대 RTX 4060 (8GB) 노트북은 Qwen3 8B 같은 8B 모델에서 약 34~44 tok/s로 추정됩니다 (메모리 대역폭에서 도출한 PromptQuorum 추정치이며, 실험실 측정값이 아닙니다); 현재 RTX 50 시리즈 노트북의 VRAM은 8GB (RTX 5070)에서 24GB (RTX 5090)까지이며, 12GB 카드면 13B를 편안하게 실행합니다. 더 나은 냉각 시스템은 열 스로틀링을 지연시키며, 이는 지속적인 생성 후에 발생하며, 발생 시점은 노트북의 냉각 설계에 따라 다릅니다.',
           '**메모리를 위해 구성하십시오:** 13B 여유를 위해 최소 16GB 시스템 RAM과 12GB VRAM GPU를 선택하십시오; 7B가 한계라면 8GB VRAM 모델로 충분합니다.',
           '**대형 모델 대안:** ASUS ROG Flow Z13은 최대 128GB 통합 메모리를 갖춘 AMD Ryzen AI Max+ 395를 사용하므로, 24GB VRAM 노트북 GPU로는 불가능한 훨씬 큰 모델도 로드할 수 있습니다. 다만 메모리 대역폭이 M5 Max보다 낮아 생성 속도는 느립니다. 120B급 모델이 초당 몇 토큰에 그친다는 커뮤니티 보고가 있으나 독립적인 벤치마크는 아닙니다.',
+          '**전원 모드도 중요합니다:** Computing for Geeks는 공개 CUDA 벤치마크 순위표를 인용해, RTX 5090을 탑재한 HP Omen Max 16이 140-160 W에서 175 W 속도의 1~4% 이내로 디코딩했지만 95 W 모드에서는 약 28% 느려졌다고 보고합니다. 속도를 비교하기 전에 노트북의 전원 설정을 확인하십시오.',
           '**선택하지 않아야 하는 경우:** 외장 GPU는 배터리 사용 시 비활성화되거나 제한되어 추론 속도가 크게 떨어집니다; 팬 소음과 배터리 소모는 MacBook Pro보다 현저히 높습니다.',
         ],
         callouts: [
@@ -4428,6 +4972,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+      familyRtxSpark: {
+        id: 'family-rtx-spark',
+        title: 'NVIDIA RTX Spark 및 Ryzen AI Max+ 노트북: Windows에서 큰 메모리 확보',
+        content:
+          '**2026년 10월부터 판매 중인 NVIDIA RTX Spark 노트북과 AMD Ryzen AI Max+ 노트북은 24 GB 노트북 GPU에 들어가지 않는 모델을 Windows에서 실행하는 방법입니다.** 두 제품 모두 CPU와 GPU가 하나의 통합 메모리 풀을 공유하므로, 모델 크기는 별도의 VRAM 수치가 아니라 이 풀에 의해 제한됩니다.',
+        items: [
+          '**개요:** NVIDIA의 2026년 10월 16일 발표에 따르면 RTX Spark는 Blackwell RTX GPU와 Grace CPU를 결합하고 최대 128 GB의 통합 메모리를 제공합니다. 노트북은 ASUS, Dell, HP, Lenovo, Microsoft, MSI에서 나옵니다. NVIDIA는 지원 운영체제로 Windows 11을 명시했으며, 이 노트북에 대해 Linux는 언급하지 않습니다.',
+          '**가격:** NVIDIA는 노트북 시작 가격을 $2,599로 밝혔으며, 가격과 구성은 지역에 따라 다릅니다. StorageReview 리뷰에서 128 GB HP OmniBook Ultra 16은 HP.com에서 $6,229.99(2026년 10월 14일 기준), 32 GB 버전은 $3,199.99였습니다.',
+          '**실측 속도:** StorageReview는 128 GB HP OmniBook Ultra 16(RTX Spark)에서 Qwen3.6-35B-A3B를 89.5 tok/s, gpt-oss:20b를 58.0 tok/s로 측정했습니다. RTX Spark 전용 자체 테스트 스위트를 사용했으며, 다른 노트북 테스트와는 직접 비교할 수 없습니다.',
+          '**Ryzen AI Max+ 대안:** Ryzen AI Max+ PRO 395를 탑재한 HP ZBook Ultra G1a 14는 최대 96 GB의 할당 가능한 통합 메모리를 제공하며, StorageReview는 이 기기에서 Gemma 3 27B를 8.96 tok/s로 측정했습니다. 위에서 다룬 ASUS ROG Flow Z13도 Ryzen AI Max+ 395를 사용합니다.',
+          '**Linux:** NVIDIA 페이지에는 Windows 11만 명시되어 있습니다. Computing for Geeks는 테스트한 RTX Spark 노트북이 네이티브 Linux에서 약 79% 느리게 디코딩했고, Windows Subsystem for Linux에서는 Windows와 같은 속도였다고 보고합니다. 이는 단일 2차 보고이므로 Linux 환경을 계획하기 전에 지원 여부를 확인하십시오.',
+          '**제외해야 할 이유:** 128 GB 구성은 이 가이드의 노트북 중 가장 비싼 축에 속하고(위 가격 참고), NVIDIA는 이 노트북에 Windows 11만 안내하며, RTX Spark·Ryzen AI Max+·MacBook Pro M5 Max를 같은 모델과 같은 설정으로 비교한 벤치마크는 찾지 못했습니다.',
+        ],
+        callouts: [
+          {
+            type: 'note',
+            text: '서로 다른 테스트 스위트에서 나온 속도는 따로 보십시오. 위의 StorageReview 수치는 도구와 모델이 달라 각 노트북이 무엇을 할 수 있는지만 보여 줄 뿐, 어느 쪽이 더 빠른지는 보여 주지 않습니다.',
+          },
+        ],
+      },
       familyFramework: {
         id: 'family-framework',
         title: 'Framework Laptop 16: 수리 가능하고 업그레이드 가능한 선택지',
@@ -4439,6 +5003,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**메모리 장점:** RAM이 업그레이드 가능하므로 7B 모델을 위한 더 작은 구성으로 시작해서 13B 작업을 위해 나중에 메모리를 추가할 수 있습니다 . 많은 게이밍 노트북과 ThinkPad 워크스테이션도 소켓식 RAM을 사용하지만, Framework Laptop 16은 교체 가능한 GPU 모듈도 갖추고 있습니다. 정확한 모델의 RAM 슬롯을 확인하십시오.',
           '**지금을 위해 구성하고, 나중을 위해 계획하십시오:** 현재 목표 모델에 충분한 메모리를 구매하되, 나중에 늘릴 수 있다는 것을 알고 구매하십시오. 그래픽 모듈은 교체할 수 있습니다: Framework는 Laptop 16용 GPU 모듈을 판매하므로, 더 작은 모듈로 시작해 나중에 교체할 수 있습니다. 구매 전에 [Framework Laptop 16 페이지](https://frame.work/laptop16)에서 모듈 옵션, VRAM, 현재 가격을 확인하십시오.',
           '**선택하지 않아야 하는 경우:** 휴대 가능한 폼팩터에서 가능한 가장 많은 통합 메모리를 원한다면 대용량 메모리 MacBook Pro가 더 큰 모델을 수용합니다; 게이밍 노트북은 유로당 더 높은 GPU 속도를 제공할 수 있습니다.',
+          '**그래픽 모듈(RTX 5070):** Framework는 Laptop 16용으로 8 GB 또는 12 GB GDDR7의 RTX 5070 모듈(최대 100 W TGP)을 판매합니다. 2026년 12월 18일 확인 시 독일 Framework 스토어에는 부가세 포함 779 €와 1,329 €로 표시되었고 품절 상태였습니다.',
         ],
         callouts: [
           {
@@ -4481,6 +5046,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**8GB VRAM (RTX 5070 노트북, 이전 세대 RTX 4060 노트북):** 모든 7B 모델이 여유 있게 들어갑니다. Q4_K_M의 13B는 약 9GB가 필요해 들어가지 않습니다. 불편 없는 Windows 게이밍 노트북 AI 환경을 위한 실질적인 VRAM 최소 기준입니다.',
           '**12~16GB VRAM (RTX 5070 Ti 12GB, RTX 5080 16GB):** 13B 모델이 편안하게 들어가며, 공격적인 양자화를 쓰면 약 30B까지 가능합니다.',
           '**24GB VRAM (RTX 5090 노트북):** 노트북 GPU 중 가장 큰 VRAM으로, Q4_K_M 기준 약 32B까지의 모델이 들어갑니다. 다만 기기 전체가 무겁고 비싸며 배터리 사용 시에는 여전히 속도가 크게 떨어집니다.',
+          '**전문가 혼합(MoE) 모델(Q4에서 약 21-22 GB):** Qwen3.6-35B-A3B 같은 모델은 Q4_K_M 파일이 약 21-22 GB입니다. 짧은 컨텍스트에서는 24 GB의 VRAM 또는 통합 메모리를, 여유를 두려면 약 32 GB를 계획하십시오(서드파티 계산기의 추정치이며 Qwen 공식 수치가 아닙니다). 16 GB 노트북에는 너무 크고, 24 GB RTX 5090 노트북은 아슬아슬하며, 통합 메모리 48 GB 이상의 Mac이나 RTX Spark 노트북이라면 여유 있게 들어갑니다(컨텍스트가 길어지면 32 GB는 빠듯합니다).',
         ],
         snippetBlocks: [
           {
@@ -4584,6 +5150,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Apple MacBook Pro 사양](https://www.apple.com/macbook-pro/specs/) — Apple Silicon 통합 메모리 구성에 대한 공식 참조.',
           '[Framework Laptop 16](https://frame.work/laptop16) — 업그레이드 가능한 RAM과 GPU 모듈을 갖춘 모듈식 설계에 대한 공식 참조.',
           '[Notebookcheck: RAMageddon is hitting laptops](https://www.notebookcheck.net/RAMageddon-is-hitting-laptops-now-how-much-more-will-your-next-PC-cost-in-2026.1322551.0.html) — DRAM 부족으로 인한 노트북 가격 상승에 대한 전문 매체 보도.',
+          '[NVIDIA RTX Spark PCs Available Today](https://nvidianews.nvidia.com/news/nvidia-rtx-spark-pcs-available-today-a-new-beginning-for-windows-pcs) — NVIDIA의 2026년 10월 16일 보도자료: 노트북 제조사, 최대 128 GB 통합 메모리, $2,599부터, Windows.',
+          '[Apple debuts M5 Pro and M5 Max](https://www.apple.com/newsroom/2026/03/apple-debuts-m5-pro-and-m5-max-to-supercharge-the-most-demanding-pro-workflows/) — Apple 뉴스룸, 2026년 3월 3일: M5 Pro 최대 64 GB·307 GB/s, M5 Max 최대 128 GB·614 GB/s.',
+          '[StorageReview: Best laptops for local AI](https://www.storagereview.com/best/laptops-local-ai) — tok/s와 가격이 포함된 실험실 테스트 노트북(2026년 11월 12일 업데이트).',
+          '[Framework Laptop 16 RTX 5070 graphics module](https://frame.work/products/laptop16-graphics-module-nvidia-geforce-rtx-5070) — 8 GB 및 12 GB 모듈의 공식 제품 페이지.',
+          '[MacBook Neo technical specifications](https://www.apple.com/macbook-neo/specs/) — Apple: 통합 메모리 8 GB.',
+          '[Apple MacBook Neo review (Tom\'s Hardware)](https://www.tomshardware.com/laptops/macbooks/apple-macbook-neo-a18-pro-review) — 시작 가격 $599를 보도한 리뷰.',
+          '[Best Laptops for Local LLMs (Computing for Geeks)](https://computingforgeeks.com/best-laptop-for-local-llm/) — 모델-메모리 표, 대역폭 기반 속도 표, 전원 모드 메모가 담긴 독립 가이드.',
+          '[Apple introduces the new 14-inch MacBook Pro with M6](https://www.apple.com/newsroom/2026/10/apple-introduces-the-new-14-inch-macbook-pro-with-m6/) — Apple 뉴스룸, 2026년 10월 27일: M6 칩, 시작 가격 $1,999, 통합 메모리 16 GB부터.',
         ],
       },
       faq: {
@@ -4592,7 +5166,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: '2026년 로컬 LLM 실행을 위한 최고의 노트북은 무엇입니까?',
-            a: '하나의 최고 노트북은 없습니다 — 구매 스타일에 따라 다릅니다. 대용량 통합 메모리를 갖춘 Apple MacBook Pro는 가장 큰 모델을 휴대 가능하고 효율적인 폼팩터에 수용하며, 다목적으로 가장 좋은 선택입니다. ASUS ROG 또는 Lenovo ThinkPad 워크스테이션과 같은 높은 VRAM NVIDIA 게이밍 노트북은 전원 연결 시 7B~13B 추론에서 빠른 편에 속합니다(정확한 GPU와 냉각에 따라 다름). Framework Laptop 16은 수리 및 업그레이드 가능한 하드웨어를 원한다면 선택하십시오. 먼저 메모리를 기준으로 구매하고, 그 다음에 속도를 고려하십시오.',
+            a: '하나의 최고 노트북은 없습니다 — 구매 스타일에 따라 다릅니다. 대용량 통합 메모리를 갖춘 Apple MacBook Pro는 가장 큰 모델을 휴대 가능하고 효율적인 폼팩터에 수용하며, 다목적으로 강력한 선택입니다. ASUS ROG 또는 Lenovo ThinkPad 워크스테이션과 같은 높은 VRAM NVIDIA 게이밍 노트북은 전원 연결 시 7B~13B 추론에서 빠른 편에 속합니다(정확한 GPU와 냉각에 따라 다름). Framework Laptop 16은 수리 및 업그레이드 가능한 하드웨어를 원한다면 선택하십시오. 먼저 메모리를 기준으로 구매하고, 그 다음에 속도를 고려하십시오.',
           },
           {
             q: '로컬 LLM을 위한 노트북에는 얼마나 많은 RAM이 필요합니까?',
@@ -4624,7 +5198,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '2026년에 로컬 LLM용 노트북이 더 비싼 이유는 무엇입니까?',
-            a: '메모리 제조사가 생산 능력을 AI 데이터센터로 돌리면서 생긴 DRAM 부족으로 노트북 가격이 2026년 내내 올랐습니다. 전문 매체 보도에 따르면 Dell, Lenovo, Acer, ASUS의 일부 모델이 약 15~30% 인상되었으며, 일부 애널리스트는 공급 부족이 2027년까지 이어질 것으로 예상합니다. 메모리가 어떤 모델이 들어갈지를 결정하는 사양이므로 다른 업그레이드보다 필요한 메모리를 우선하고, 구매 전에 실시간 가격을 확인하십시오.',
+            a: '메모리 제조사가 생산 능력을 AI 데이터센터로 돌리면서 생긴 DRAM 부족으로 노트북 가격이 2026년 내내 올랐습니다. Notebookcheck 보도에 따르면 Dell, Lenovo, Acer, ASUS의 일부 모델이 약 15~30% 인상되었으며, 일부 애널리스트는 공급 부족이 2027년까지 이어질 것으로 예상합니다. 메모리가 어떤 모델이 들어갈지를 결정하는 사양이므로 다른 업그레이드보다 필요한 메모리를 우선하고, 구매 전에 실시간 가격을 확인하십시오.',
           },
           {
             q: '통합 메모리 128GB 노트북으로 70B 모델을 실행할 수 있습니까?',
@@ -4633,6 +5207,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             q: '로컬 AI 모델을 실행하기에 노트북과 데스크톱 중 어느 쪽이 더 좋습니까?',
             a: '같은 예산이라면 데스크톱이 성능 면에서 유리합니다. 24GB 카드를 장착해 최대 성능으로 돌리고 충분히 냉각할 수 있기 때문입니다. 이동이 필요하다면 노트북이 맞지만, 지속 속도는 약 20~30% 낮아집니다. 로컬 AI 모델을 돌릴 컴퓨터를 한 대만 두고 휴대성까지 필요하다면 결정적인 수치는 CPU가 아니라 통합 메모리 또는 VRAM입니다. 위에서 소개한 제품군도 이 기준으로 구성했습니다.',
+          },
+          {
+            q: 'NVIDIA RTX Spark 노트북이란 무엇이며 로컬 LLM에 적합한가요?',
+            a: 'RTX Spark는 Blackwell RTX GPU와 Grace CPU, 최대 128 GB 통합 메모리를 결합한 NVIDIA의 노트북·데스크톱용 Windows 플랫폼입니다. NVIDIA는 2026년 10월 16일 ASUS, Dell, HP, Lenovo, Microsoft, MSI의 노트북을 $2,599부터 발표했습니다. 큰 공유 메모리 풀 덕분에 24 GB 노트북 GPU에 들어가지 않는 모델도 불러올 수 있습니다. StorageReview는 128 GB HP OmniBook Ultra 16에서 Qwen3.6-35B-A3B를 89.5 tok/s로 측정했습니다. NVIDIA에 따르면 RTX Spark는 Windows 11만 지원하며, 128 GB 구성은 시작 가격보다 훨씬 비쌉니다(HP.com에서 $6,229.99, 2026년 10월 14일 기준).',
+          },
+          {
+            q: 'MacBook Neo로 로컬 LLM을 돌리기에 충분한가요?',
+            a: '아주 작은 모델에 한해서만 가능합니다. Apple은 MacBook Neo의 통합 메모리를 8 GB, 메모리 대역폭을 60 GB/s로 밝혔고, Tom\'s Hardware는 시작 가격을 $599로 보도했습니다. 이 8 GB는 macOS 및 앱과 함께 사용하므로 현실적으로는 아주 작은 모델만 가능하며, MacBook Neo는 직접 측정하지 않았습니다. 7B-13B 모델에는 16-24 GB 이상을 선택하십시오.',
+          },
+          {
+            q: '로컬 LLM 실행에 가장 적합한 MacBook Pro는 무엇인가요?',
+            a: '먼저 통합 메모리로, 그다음 칩으로 고르십시오. Apple에 따르면 M6 14인치는 최대 32 GB, M5 Pro는 최대 64 GB(최대 307 GB/s), M5 Max는 최대 128 GB(최대 614 GB/s)입니다. Q4 70B 모델은 대략 40-45 GB가 필요하므로 64 GB M5 Pro 또는 M5 Max가 필요하며, M5 Max는 메모리 대역폭이 약 두 배라 일반적으로 생성이 더 빠릅니다. 구매 후에는 메모리를 늘릴 수 없으므로 예산이 허락하는 가장 큰 구성을 선택하십시오.',
+          },
+          {
+            q: '노트북에서 초당 토큰 수를 제한하는 것은 무엇인가요?',
+            a: '주로 메모리 대역폭입니다. 토큰 하나를 생성할 때마다 활성 모델 가중치를 메모리에서 한 번 읽으므로, 속도는 대략 메모리 대역폭을 모델 파일 크기로 나눈 값이 상한입니다. 계산상 40 GB 모델 파일은 614 GB/s(M5 Max)에서 약 15 tok/s, 170 GB/s(M6)에서 약 4 tok/s가 상한이며 실제 속도는 이보다 낮습니다. 그래서 순수 GPU 연산 성능보다 고대역폭 메모리와, 토큰마다 활성 전문가만 읽는 전문가 혼합(MoE) 모델이 더 중요합니다.',
+          },
+          {
+            q: '컨텍스트 창이 길어지면 노트북에서 메모리를 더 쓰나요?',
+            a: '네. KV 캐시는 컨텍스트 토큰마다 커지며 모델과 함께 메모리에 올라갑니다. Qwen3-8B(Hugging Face 설정 기준 36개 레이어, 8개의 키-값 헤드, 헤드 차원 128)를 16비트 정밀도로 쓰면 토큰당 2 x 36 x 8 x 128 x 2바이트, 약 144 KiB가 필요하므로 32,768토큰 컨텍스트는 모델 가중치 외에 약 4.5 GiB를 더 사용합니다. 컨텍스트 길이를 늘릴 때는 메모리 여유를 두십시오.',
           },
         ],
       },
@@ -4656,7 +5250,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/ko/power-local-llm/best-laptop-for-local-llm',
       inLanguage: 'ko',
       datePublished: '2026-05-22',
-      dateModified: '2026-11-22',
+      dateModified: '2026-12-18',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       'proficiencyLevel': 'Intermediate',

@@ -1,0 +1,1150 @@
+
+## 2026-12-18 (vs origin/main)
+- Most laptop advice for local LLMs starts with the GPU and stops there. The number that actually decides which model fits is memory: VRAM on a Windows gaming laptop, or unified memory on Apple Silicon — and a model that does not fit in memory either fails to load or crawls on swap. This guide compare
+- MacBook Pro, ThinkPad, ASUS ROG, Framework 16 — five laptop families for local LLMs, one rule: buy for memory. VRAM or unified memory decides the model that fits, not the GPU name.
+- NVIDIA RTX Spark laptop (up to 128 GB unified memory)
+- RTX Spark and Ryzen AI Max+
+- **Large models on Windows: RTX Spark and Ryzen AI Max+.** Since October 2026, NVIDIA RTX Spark laptops (up to 128 GB of unified memory, from $2,599 per NVIDIA) and AMD Ryzen AI Max+ laptops (up to 96 GB assignable on the HP ZBook Ultra G1a 14) give Windows buyers a unified-memory option for models t
+- **NVIDIA RTX Spark / Ryzen AI Max+ laptop:** unified memory up to 128 GB on Windows — the alternative to a MacBook Pro for models beyond 24 GB.
+- How the Five Laptop Families Compare for Local LLMs
+- NVIDIA RTX Spark / Ryzen AI Max+ laptop
+- Unified memory (CPU + GPU shared), up to 128 GB
+- 89.5 tok/s on Qwen3.6-35B-A3B (RTX Spark, StorageReview)
+- From $2,599 (NVIDIA); check current price
+- I want large models on Windows instead of a Mac
+- NVIDIA RTX Spark or Ryzen AI Max+ laptop with 64-128 GB of unified memory
+- NVIDIA RTX Spark and Ryzen AI Max+ Laptops: Large Memory on Windows
+- **NVIDIA RTX Spark laptops, on sale since October 2026, and AMD Ryzen AI Max+ laptops are the Windows route to models that do not fit in a 24 GB laptop GPU.** Both share one pool of unified memory between CPU and GPU, so the model size is limited by that pool and not by a separate VRAM figure.
+- **What it is:** per NVIDIA\'s 16 October 2026 announcement, RTX Spark combines a Blackwell RTX GPU and a Grace CPU with up to 128 GB of unified memory; laptops come from ASUS, Dell, HP, Lenovo, Microsoft and MSI. NVIDIA lists Windows 11 as the supported operating system and does not mention Linux fo
+- **Price:** NVIDIA says laptops start at $2,599, with pricing and configurations varying by region. In StorageReview\'s review the HP OmniBook Ultra 16 with 128 GB cost $6,229.99 on HP.com on 14 October 2026 and the 32 GB version $3,199.99.
+- **Measured speed:** StorageReview measured the 128 GB HP OmniBook Ultra 16 (RTX Spark) at 89.5 tok/s on Qwen3.6-35B-A3B and 58.0 tok/s on gpt-oss:20b, using its own RTX Spark test suite; the numbers are not comparable with its other laptop tests.
+- **Ryzen AI Max+ alternative:** the HP ZBook Ultra G1a 14 with a Ryzen AI Max+ PRO 395 offers up to 96 GB of assignable unified memory; StorageReview measured Gemma 3 27B at 8.96 tok/s on it. The ASUS ROG Flow Z13 covered above uses the Ryzen AI Max+ 395.
+- **Why skip it:** a 128 GB configuration is among the most expensive laptops in this guide (see the prices above), RTX Spark runs Windows only, and we found no benchmark that compares RTX Spark, Ryzen AI Max+ and MacBook Pro M5 Max on the same model and settings.
+- Treat speed figures from different test suites separately: the StorageReview numbers above come from different tools and models, so they show what each laptop can do, not which one is faster.
+- **Graphics module (RTX 5070):** Framework sells the Laptop 16 RTX 5070 module with 8 GB or 12 GB of GDDR7 (up to 100 W TGP); on Framework\'s German store it was listed at €779 and €1,329 including VAT and sold out on 18 December 2026. Press reports quoted $699 and $1,199 at the April 2026 launch of 
+- **Mixture-of-experts models (about 21-22 GB at Q4):** a model such as Qwen3.6-35B-A3B has a Q4_K_M file of roughly 21-22 GB, so plan for 24 GB of VRAM or unified memory at a short context and about 32 GB for headroom (third-party calculators; estimates, not Qwen figures). That is too much for a 16 G
+- [NVIDIA RTX Spark PCs Available Today](https://nvidianews.nvidia.com/news/nvidia-rtx-spark-pcs-available-today-a-new-beginning-for-windows-pcs) — NVIDIA press release of 16 October 2026: laptop makers, up to 128 GB unified memory, from $2,599, Windows.
+- [Apple debuts M5 Pro and M5 Max](https://www.apple.com/newsroom/2026/03/apple-debuts-m5-pro-and-m5-max-to-supercharge-the-most-demanding-pro-workflows/) — Apple newsroom, 3 March 2026: up to 64 GB and 307 GB/s (M5 Pro), up to 128 GB and 614 GB/s (M5 Max).
+- [StorageReview: Best laptops for local AI](https://www.storagereview.com/best/laptops-local-ai) — lab-tested laptops with tok/s and prices (page dated 12 November 2026).
+- [Framework Laptop 16 RTX 5070 graphics module](https://frame.work/products/laptop16-graphics-module-nvidia-geforce-rtx-5070) — official listing of the 8 GB and 12 GB modules.
+- [MacBook Neo technical specifications](https://www.apple.com/macbook-neo/specs/) — Apple: 8 GB unified memory.
+- [Apple MacBook Neo review (Tom\'s Hardware)](https://www.tomshardware.com/laptops/macbooks/apple-macbook-neo-a18-pro-review) — review with a $599 starting price.
+- What is an NVIDIA RTX Spark laptop and is it good for local LLMs?
+- RTX Spark is NVIDIA\'s Windows platform for laptops and desktops that pairs a Blackwell RTX GPU with a Grace CPU and up to 128 GB of unified memory; on 16 October 2026 NVIDIA announced laptops from ASUS, Dell, HP, Lenovo, Microsoft and MSI starting at $2,599. The large shared memory pool lets it loa
+- Is the MacBook Neo enough for local LLMs?
+- Only for very small models. Apple lists the MacBook Neo with 8 GB of unified memory and 60 GB/s of memory bandwidth, and Tom\'s Hardware reports a starting price of $599. The 8 GB is shared with macOS and your apps, so only very small models are realistic; we have not measured the MacBook Neo. For 7
+- Die meisten Laptop-Empfehlungen für lokale LLMs beginnen bei der GPU und hören dort auch wieder auf. Die Kennzahl, die tatsächlich darüber entscheidet, welches Modell passt, ist der Arbeitsspeicher: VRAM bei einem Windows-Gaming-Laptop oder Unified Memory bei Apple Silicon — und ein Modell, das nich
+- MacBook Pro, ThinkPad, ASUS ROG, Framework 16 — fünf Laptop-Familien für lokale LLMs, eine Regel: nach Speicher kaufen. VRAM oder Unified Memory entscheidet über das passende Modell, nicht der GPU-Name.
+- NVIDIA RTX Spark laptop (up to 128 GB unified memory)
+- RTX Spark und Ryzen AI Max+
+- **Große Modelle unter Windows: RTX Spark und Ryzen AI Max+.** Seit Oktober 2026 bieten NVIDIA-RTX-Spark-Laptops (bis zu 128 GB Unified Memory, laut NVIDIA ab 2.599 US-Dollar) und AMD-Ryzen-AI-Max+-Laptops (beim HP ZBook Ultra G1a 14 bis zu 96 GB zuweisbar) Windows-Käufern eine Unified-Memory-Option 
+- **NVIDIA RTX Spark / Ryzen-AI-Max+-Laptop:** Unified Memory bis 128 GB unter Windows — die Alternative zum MacBook Pro für Modelle jenseits von 24 GB.
+- So vergleichen sich die fünf Laptop-Familien für lokale LLMs
+- NVIDIA RTX Spark / Ryzen-AI-Max+-Laptop
+- Unified Memory (CPU + GPU gemeinsam), bis 128 GB
+- 89,5 Tok/s bei Qwen3.6-35B-A3B (RTX Spark, StorageReview)
+- Große Modelle unter Windows
+- Ab 2.599 US-Dollar (NVIDIA); aktuellen Preis prüfen
+- Ich möchte große Modelle unter Windows statt auf einem Mac
+- NVIDIA-RTX-Spark- oder Ryzen-AI-Max+-Laptop mit 64-128 GB Unified Memory
+- NVIDIA-RTX-Spark- und Ryzen-AI-Max+-Laptops: Großer Speicher unter Windows
+- **NVIDIA-RTX-Spark-Laptops, seit Oktober 2026 erhältlich, und AMD-Ryzen-AI-Max+-Laptops sind der Windows-Weg zu Modellen, die nicht in eine Laptop-GPU mit 24 GB passen.** Beide teilen sich für CPU und GPU einen gemeinsamen Pool aus Unified Memory, sodass die Modellgröße durch diesen Pool begrenzt wi
+- **Was es ist:** Laut NVIDIA-Ankündigung vom 16. Oktober 2026 kombiniert RTX Spark eine Blackwell-RTX-GPU mit einer Grace-CPU und bis zu 128 GB Unified Memory; die Laptops stammen von ASUS, Dell, HP, Lenovo, Microsoft und MSI. NVIDIA nennt Windows 11 als unterstütztes Betriebssystem und erwähnt für d
+- **Preis:** NVIDIA nennt für Laptops einen Startpreis von 2.599 US-Dollar; Preise und Konfigurationen variieren je nach Region. In der Besprechung von StorageReview kostete das HP OmniBook Ultra 16 mit 128 GB 6.229,99 US-Dollar bei HP.com (Stand 14. Oktober 2026), die Version mit 32 GB 3.199,99 US-Do
+- **Gemessene Geschwindigkeit:** StorageReview maß das HP OmniBook Ultra 16 mit 128 GB (RTX Spark) mit 89,5 Tok/s bei Qwen3.6-35B-A3B und 58,0 Tok/s bei gpt-oss:20b, mit einer eigenen Testumgebung für RTX Spark; die Werte sind nicht mit den übrigen Laptop-Tests vergleichbar.
+- **Alternative Ryzen AI Max+:** Das HP ZBook Ultra G1a 14 mit Ryzen AI Max+ PRO 395 bietet bis zu 96 GB zuweisbaren Unified Memory; StorageReview maß darauf Gemma 3 27B mit 8,96 Tok/s. Das oben beschriebene ASUS ROG Flow Z13 nutzt den Ryzen AI Max+ 395.
+- **Warum verzichten:** Eine Konfiguration mit 128 GB gehört zu den teuersten Laptops dieses Ratgebers (siehe Preise oben), RTX Spark läuft nur unter Windows, und uns ist kein Benchmark bekannt, der RTX Spark, Ryzen AI Max+ und MacBook Pro M5 Max mit demselben Modell und denselben Einstellungen vergle
+- Betrachten Sie Geschwindigkeitswerte aus unterschiedlichen Testumgebungen getrennt: Die StorageReview-Werte oben stammen aus verschiedenen Tools und Modellen, sie zeigen also, was jeder Laptop leistet, nicht welcher schneller ist.
+- **Grafikmodul (RTX 5070):** Framework bietet für das Laptop 16 das RTX-5070-Modul mit 8 GB oder 12 GB GDDR7 an (bis 100 W TGP); im deutschen Framework-Shop stand es am 18. Dezember 2026 mit 779 € bzw. 1.329 € inklusive MwSt. gelistet und war ausverkauft. Presseberichte nannten zum Start der 12-GB-Ve
+- **Mixture-of-Experts-Modelle (etwa 21-22 GB bei Q4):** Ein Modell wie Qwen3.6-35B-A3B hat eine Q4_K_M-Datei von etwa 21-22 GB; planen Sie bei kurzem Kontext 24 GB VRAM oder Unified Memory ein und für Reserve etwa 32 GB (Drittanbieter-Rechner; Schätzungen, keine Qwen-Angaben). Das ist zu viel für ein
+- [NVIDIA RTX Spark PCs Available Today](https://nvidianews.nvidia.com/news/nvidia-rtx-spark-pcs-available-today-a-new-beginning-for-windows-pcs) — NVIDIA-Pressemitteilung vom 16. Oktober 2026: Laptop-Hersteller, bis zu 128 GB Unified Memory, ab 2.599 US-Dollar, Windows.
+- [Apple debuts M5 Pro and M5 Max](https://www.apple.com/newsroom/2026/03/apple-debuts-m5-pro-and-m5-max-to-supercharge-the-most-demanding-pro-workflows/) — Apple Newsroom, 3. März 2026: bis zu 64 GB und 307 GB/s (M5 Pro), bis zu 128 GB und 614 GB/s (M5 Max).
+- [StorageReview: Best laptops for local AI](https://www.storagereview.com/best/laptops-local-ai) — im Labor getestete Laptops mit Tok/s und Preisen (aktualisiert am 12. November 2026).
+- [Framework Laptop 16 RTX 5070 graphics module](https://frame.work/products/laptop16-graphics-module-nvidia-geforce-rtx-5070) — offizielle Listung der 8-GB- und 12-GB-Module.
+- [MacBook Neo technical specifications](https://www.apple.com/macbook-neo/specs/) — Apple: 8 GB Unified Memory.
+- [Apple MacBook Neo review (Tom\'s Hardware)](https://www.tomshardware.com/laptops/macbooks/apple-macbook-neo-a18-pro-review) — Testbericht mit Startpreis von 599 US-Dollar.
+- Was ist ein NVIDIA-RTX-Spark-Laptop, und eignet er sich für lokale LLMs?
+- RTX Spark ist NVIDIAs Windows-Plattform für Laptops und Desktops, die eine Blackwell-RTX-GPU mit einer Grace-CPU und bis zu 128 GB Unified Memory kombiniert; NVIDIA kündigte am 16. Oktober 2026 Laptops von ASUS, Dell, HP, Lenovo, Microsoft und MSI ab 2.599 US-Dollar an. Der große gemeinsame Speicher
+- Reicht das MacBook Neo für lokale LLMs?
+- Nur für sehr kleine Modelle. Apple nennt für das MacBook Neo 8 GB Unified Memory und 60 GB/s Speicherbandbreite, Tom\'s Hardware nennt einen Startpreis von 599 US-Dollar. Die 8 GB teilen sich macOS und Ihre Apps, daher sind nur sehr kleine Modelle realistisch; wir haben das MacBook Neo nicht gemesse
+- La plupart des conseils sur les ordinateurs portables pour LLM locaux commencent par le GPU et s\'arrêtent là. Le chiffre qui décide réellement du modèle qui tient, c\'est la mémoire : la VRAM sur un portable de jeu Windows, ou la mémoire unifiée sur Apple Silicon — et un modèle qui ne tient pas en 
+- MacBook Pro, ThinkPad, ASUS ROG, Framework 16 — cinq familles de portables pour LLM locaux, une règle : acheter pour la mémoire. La VRAM ou la mémoire unifiée décide du modèle qui tient, pas le nom du GPU.
+- NVIDIA RTX Spark laptop (up to 128 GB unified memory)
+- RTX Spark et Ryzen AI Max+
+- **Grands modèles sous Windows : RTX Spark et Ryzen AI Max+.** Depuis octobre 2026, les portables NVIDIA RTX Spark (jusqu\'à 128 Go de mémoire unifiée, à partir de 2 599 $ US selon NVIDIA) et AMD Ryzen AI Max+ (jusqu\'à 96 Go attribuables sur le HP ZBook Ultra G1a 14) offrent aux acheteurs Windows un
+- **Portable NVIDIA RTX Spark / Ryzen AI Max+ :** mémoire unifiée jusqu\'à 128 Go sous Windows — l\'alternative au MacBook Pro pour les modèles au-delà de 24 Go.
+- Comment les cinq familles de portables se comparent pour les LLM locaux
+- Portable NVIDIA RTX Spark / Ryzen AI Max+
+- Mémoire unifiée (CPU + GPU partagés), jusqu\'à 128 Go
+- 89.5 tok/s avec Qwen3.6-35B-A3B (RTX Spark, StorageReview)
+- Grands modèles sous Windows
+- À partir de 2 599 $ US (NVIDIA) ; vérifier le prix actuel
+- Je veux de grands modèles sous Windows plutôt que sur un Mac
+- Portable NVIDIA RTX Spark ou Ryzen AI Max+ avec 64-128 Go de mémoire unifiée
+- Portables NVIDIA RTX Spark et Ryzen AI Max+ : beaucoup de mémoire sous Windows
+- **Les portables NVIDIA RTX Spark, en vente depuis octobre 2026, et les portables AMD Ryzen AI Max+ sont la voie Windows vers les modèles qui ne tiennent pas dans un GPU de portable de 24 Go.** Les deux partagent un seul pool de mémoire unifiée entre le CPU et le GPU : la taille du modèle est limitée
+- **De quoi s\'agit-il :** selon l\'annonce de NVIDIA du 16 octobre 2026, RTX Spark associe un GPU Blackwell RTX et un CPU Grace avec jusqu\'à 128 Go de mémoire unifiée ; les portables viennent d\'ASUS, Dell, HP, Lenovo, Microsoft et MSI. NVIDIA indique Windows 11 comme système pris en charge et ne me
+- **Prix :** NVIDIA annonce des portables à partir de 2 599 $ US, les prix et configurations variant selon les régions. Dans le test de StorageReview, le HP OmniBook Ultra 16 avec 128 Go coûtait 6 229,99 $ US sur HP.com (au 14 octobre 2026), et la version 32 Go 3 199,99 $ US.
+- **Vitesse mesurée :** StorageReview a mesuré le HP OmniBook Ultra 16 de 128 Go (RTX Spark) à 89.5 tok/s avec Qwen3.6-35B-A3B et 58.0 tok/s avec gpt-oss:20b, selon sa propre suite de tests RTX Spark ; ces chiffres ne sont pas comparables à ses autres tests de portables.
+- **Alternative Ryzen AI Max+ :** le HP ZBook Ultra G1a 14 avec Ryzen AI Max+ PRO 395 offre jusqu\'à 96 Go de mémoire unifiée attribuable ; StorageReview y a mesuré Gemma 3 27B à 8.96 tok/s. L\'ASUS ROG Flow Z13 évoqué plus haut utilise le Ryzen AI Max+ 395.
+- **Pourquoi s\'en passer :** une configuration de 128 Go figure parmi les portables les plus chers de ce guide (voir les prix ci-dessus), RTX Spark ne fonctionne que sous Windows, et nous n\'avons trouvé aucun benchmark comparant RTX Spark, Ryzen AI Max+ et MacBook Pro M5 Max avec le même modèle et l
+- Considérez séparément les vitesses issues de suites de tests différentes : les chiffres de StorageReview ci-dessus proviennent d\'outils et de modèles différents ; ils montrent ce que chaque portable peut faire, pas lequel est le plus rapide.
+- **Module graphique (RTX 5070) :** Framework vend pour le Laptop 16 un module RTX 5070 de 8 Go ou 12 Go de GDDR7 (jusqu\'à 100 W de TGP) ; sur la boutique allemande de Framework, il était affiché à 779 € et 1 329 € TVA comprise, et épuisé, le 18 décembre 2026. La presse a cité 699 $ et 1 199 $ US au 
+- **Modèles à mélange d\'experts (environ 21-22 Go en Q4) :** un modèle comme Qwen3.6-35B-A3B a un fichier Q4_K_M d\'environ 21-22 Go ; prévoyez 24 Go de VRAM ou de mémoire unifiée avec un contexte court et environ 32 Go pour avoir de la marge (calculateurs tiers ; estimations, pas des chiffres de Qwe
+- [NVIDIA RTX Spark PCs Available Today](https://nvidianews.nvidia.com/news/nvidia-rtx-spark-pcs-available-today-a-new-beginning-for-windows-pcs) — communiqué de NVIDIA du 16 octobre 2026 : fabricants de portables, jusqu\'à 128 Go de mémoire unifiée, à partir de 2 599 $ US, Windows.
+- [Apple debuts M5 Pro and M5 Max](https://www.apple.com/newsroom/2026/03/apple-debuts-m5-pro-and-m5-max-to-supercharge-the-most-demanding-pro-workflows/) — Apple Newsroom, 3 mars 2026 : jusqu\'à 64 Go et 307 Go/s (M5 Pro), jusqu\'à 128 Go et 614 Go/s (M5 Max).
+- [StorageReview: Best laptops for local AI](https://www.storagereview.com/best/laptops-local-ai) — portables testés en laboratoire avec tok/s et prix (mis à jour le 12 novembre 2026).
+- [Framework Laptop 16 RTX 5070 graphics module](https://frame.work/products/laptop16-graphics-module-nvidia-geforce-rtx-5070) — fiche officielle des modules de 8 Go et 12 Go.
+- [MacBook Neo technical specifications](https://www.apple.com/macbook-neo/specs/) — Apple : 8 Go de mémoire unifiée.
+- [Apple MacBook Neo review (Tom\'s Hardware)](https://www.tomshardware.com/laptops/macbooks/apple-macbook-neo-a18-pro-review) — test avec prix de départ de 599 $ US.
+- Qu\'est-ce qu\'un portable NVIDIA RTX Spark, et convient-il aux LLM locaux ?
+- RTX Spark est la plateforme Windows de NVIDIA pour portables et ordinateurs de bureau, qui associe un GPU Blackwell RTX et un CPU Grace avec jusqu\'à 128 Go de mémoire unifiée ; NVIDIA a annoncé le 16 octobre 2026 des portables d\'ASUS, Dell, HP, Lenovo, Microsoft et MSI à partir de 2 599 $ US. Le g
+- Le MacBook Neo suffit-il pour les LLM locaux ?
+- Seulement pour de très petits modèles. Apple indique 8 Go de mémoire unifiée et 60 Go/s de bande passante pour le MacBook Neo, et Tom\'s Hardware cite un prix de départ de 599 $ US. Ces 8 Go sont partagés avec macOS et vos applications, donc seuls de très petits modèles sont réalistes ; nous n\'avon
+- ローカルLLMノートPCおすすめ：Mac・ThinkPad
+- ローカルLLM向けのノートパソコン選びのアドバイスの多くは、GPUから始まってそこで終わってしまいます。どのモデルが収まるかを実際に決める数値はメモリです。WindowsゲーミングノートパソコンであればVRAM、Apple Siliconであればunified memoryであり、メモリに収まらないモデルは読み込みに失敗するか、スワップに頼って這うように遅くなります。本ガイドでは、3つの購入スタイルにわたって5つのノートパソコン系統を比較します。携帯できる筐体で最大のメモリを得るためのApple MacBook Pro、NVIDIA GPUの速度を求めるためのLenovo ThinkPadまた
+- ローカルLLM向けノートPCのおすすめ：MacBook Pro M5 Pro/Max、ThinkPad、ASUS ROG、Framework 16。RAM・VRAM・unified memoryを購入スタイル別に比較。
+- MacBook Pro、ThinkPad、ASUS ROG、Framework 16 — ローカルLLM向けの5つのノートパソコン系統、ルールは1つ：メモリで選ぶ。どのモデルが収まるかを決めるのはGPU名ではなく、VRAMまたはunified memoryです。
+- NVIDIA RTX Spark laptop (up to 128 GB unified memory)
+- **Windowsで大きなモデルを動かす：RTX SparkとRyzen AI Max+。** 2026年10月以降、NVIDIA RTX Sparkノート（最大128 GBのunified memory、NVIDIAによると$2,599から）とAMD Ryzen AI Max+ノート（HP ZBook Ultra G1a 14では最大96 GBを割り当て可能）が、24 GBのノートPC用VRAMに収まらないモデル向けのunified memoryという選択肢をWindowsユーザーに提供しています。
+- **NVIDIA RTX Spark / Ryzen AI Max+ ノートPC：** Windowsで最大128 GBのunified memory — 24 GBを超えるモデル向けのMacBook Proの代替です。
+- ローカルLLM向けに5つのノートパソコン系統を比較する
+- NVIDIA RTX Spark / Ryzen AI Max+ ノートPC
+- unified memory（CPU+GPU共有）、最大128 GB
+- Qwen3.6-35B-A3Bで89.5 tok/s（RTX Spark、StorageReview）
+- $2,599から（NVIDIA）；現在の価格を確認
+- Macではなく、Windowsで大きなモデルを動かしたい
+- 64〜128 GBのunified memoryを備えたNVIDIA RTX SparkまたはRyzen AI Max+ノートPC
+- NVIDIA RTX SparkとRyzen AI Max+搭載ノートPC：Windowsで大容量メモリ
+- **2026年10月に発売されたNVIDIA RTX Sparkノートと、AMD Ryzen AI Max+ノートは、24 GBのノートPC用GPUに収まらないモデルを動かすためのWindows側の選択肢です。** どちらもCPUとGPUで1つのunified memoryプールを共有するため、モデルのサイズは別個のVRAM値ではなく、このプールによって制限されます。
+- **概要：** NVIDIAの2026年10月16日の発表によると、RTX SparkはBlackwell RTX GPUとGrace CPUを組み合わせ、最大128 GBのunified memoryを備えます。ノートはASUS、Dell、HP、Lenovo、Microsoft、MSIから登場しています。NVIDIAは対応OSとしてWindows 11を挙げており、これらのノートについてLinuxには触れていません。
+- **価格：** NVIDIAはノートの開始価格を$2,599としており、価格と構成は地域によって異なります。StorageReviewのレビューでは、128 GBのHP OmniBook Ultra 16はHP.comで$6,229.99（2026年10月14日時点）、32 GB版は$3,199.99でした。
+- **実測速度：** StorageReviewは、128 GBのHP OmniBook Ultra 16（RTX Spark）でQwen3.6-35B-A3Bを89.5 tok/s、gpt-oss:20bを58.0 tok/sと計測しました。RTX Spark用の独自テストスイートによるもので、他のノートPCのテストとは比較できません。
+- **Ryzen AI Max+という選択肢：** Ryzen AI Max+ PRO 395搭載のHP ZBook Ultra G1a 14は、最大96 GBの割り当て可能なunified memoryを備えます。StorageReviewはこの機種でGemma 3 27Bを8.96 tok/sと計測しました。上で紹介したASUS ROG Flow Z13もRyzen AI Max+ 395を搭載しています。
+- **見送る理由：** 128 GB構成は本ガイドの中でも特に高価なノートPCに入ること（上記の価格を参照）、RTX SparkはWindows専用であること、そしてRTX Spark・Ryzen AI Max+・MacBook Pro M5 Maxを同じモデル・同じ設定で比較したベンチマークを私たちは確認できていないことです。
+- 異なるテストスイートの速度は別々に扱ってください。上記のStorageReviewの数値はツールもモデルも異なるため、各ノートPCに何ができるかを示すもので、どれが速いかを示すものではありません。
+- **グラフィックスモジュール（RTX 5070）：** FrameworkはLaptop 16向けに、8 GBまたは12 GBのGDDR7を備えたRTX 5070モジュール（最大100 W TGP）を販売しています。2026年12月18日時点で、ドイツのFrameworkストアでは税込779 €と1,329 €で掲載され、売り切れでした。報道では、12 GB版が登場した2026年4月に$699と$1,199と伝えられました。
+- **Mixture-of-Experts（MoE）モデル（Q4で約21〜22 GB）：** Qwen3.6-35B-A3Bのようなモデルは、Q4_K_Mのファイルが約21〜22 GBです。短いコンテキストなら24 GBのVRAMまたはunified memory、余裕を持たせるなら約32 GBを見込んでください（第三者の計算ツールによる推定で、Qwenの公表値ではありません）。16 GBのノートPCには大きすぎ、24 GBのRTX 5090ノートはぎりぎりで、32 GB以上のunified memoryを持つMacやRTX Sparkノートなら収まります。
+- [NVIDIA RTX Spark PCs Available Today](https://nvidianews.nvidia.com/news/nvidia-rtx-spark-pcs-available-today-a-new-beginning-for-windows-pcs) — NVIDIAの2026年10月16日のプレスリリース：ノートPCメーカー、最大128 GBのunified memory、$2,599から、Windows。
+- [Apple debuts M5 Pro and M5 Max](https://www.apple.com/newsroom/2026/03/apple-debuts-m5-pro-and-m5-max-to-supercharge-the-most-demanding-pro-workflows/) — Apple Newsroom、2026年3月3日：M5 Proは最大64 GB・307 GB/s、M5 Maxは最大128 GB・614 GB/s。
+- [StorageReview: Best laptops for local AI](https://www.storagereview.com/best/laptops-local-ai) — tok/sと価格付きのラボテスト済みノートPC（2026年11月12日更新）。
+- [Framework Laptop 16 RTX 5070 graphics module](https://frame.work/products/laptop16-graphics-module-nvidia-geforce-rtx-5070) — 8 GBと12 GBモジュールの公式掲載ページ。
+- [MacBook Neo technical specifications](https://www.apple.com/macbook-neo/specs/) — Apple：unified memory 8 GB。
+- [Apple MacBook Neo review (Tom\'s Hardware)](https://www.tomshardware.com/laptops/macbooks/apple-macbook-neo-a18-pro-review) — 開始価格$599を伝えるレビュー。
+- NVIDIA RTX Sparkノートとは何ですか？ローカルLLMに向いていますか？
+- RTX Sparkは、Blackwell RTX GPUとGrace CPU、最大128 GBのunified memoryを組み合わせた、NVIDIAのノートPC・デスクトップ向けWindowsプラットフォームです。NVIDIAは2026年10月16日に、ASUS、Dell、HP、Lenovo、Microsoft、MSIのノートを$2,599からと発表しました。共有メモリプールが大きいため、24 GBのノートPC用GPUに収まらないモデルも読み込めます。StorageReviewは128 GBのHP OmniBook Ultra 16でQwen3.6-35B-A3Bを89.5 tok/sと計
+- MacBook NeoはローカルLLMに十分ですか？
+- 非常に小さなモデルに限られます。AppleはMacBook Neoのunified memoryを8 GB、メモリ帯域幅を60 GB/sとしており、Tom\'s Hardwareは開始価格を$599と伝えています。この8 GBはmacOSやアプリと共有されるため、現実的なのは非常に小さなモデルだけです。MacBook Neoは私たちでは計測していません。7B〜13Bのモデルには16〜24 GB以上を選んでください。
+- 大多数关于本地大语言模型笔记本的建议都从 GPU 说起，也止于 GPU。真正决定哪个模型能装下的数字是内存：Windows 游戏本上的 VRAM，或 Apple Silicon 上的统一内存——装不进内存的模型要么加载失败，要么靠交换分区慢得像爬。本指南按三种购买取向对比五个笔记本系列：追求便携机身中最大内存的 Apple MacBook Pro，追求 NVIDIA GPU 速度的 Lenovo ThinkPad 或 ASUS ROG 游戏本，以及追求可维修与可升级的 Framework Laptop 16。受散热限制，便携机型的运行速度通常比搭载同款芯片的台式机慢 20-30%。2026 年
+- MacBook Pro、ThinkPad、ASUS ROG、Framework 16——五个运行本地大语言模型的笔记本系列，一条准则：按内存选购。决定能装下哪个模型的是 VRAM 或统一内存，而非 GPU 名称。
+- NVIDIA RTX Spark laptop (up to 128 GB unified memory)
+- RTX Spark 与 Ryzen AI Max+
+- **Windows 上的大模型：RTX Spark 与 Ryzen AI Max+。** 自 2026 年 10 月起，NVIDIA RTX Spark 笔记本（统一内存最高 128 GB，据 NVIDIA 称 $2,599 起）和 AMD Ryzen AI Max+ 笔记本（HP ZBook Ultra G1a 14 最高可分配 96 GB）为 Windows 用户提供了统一内存方案，用于装不进 24 GB 笔记本 VRAM 的模型。
+- **NVIDIA RTX Spark / Ryzen AI Max+ 笔记本：** Windows 上最高 128 GB 统一内存——超过 24 GB 的模型可替代 MacBook Pro。
+- NVIDIA RTX Spark / Ryzen AI Max+ 笔记本
+- 统一内存（CPU + GPU 共用），最高 128 GB
+- Qwen3.6-35B-A3B 上 89.5 tok/s（RTX Spark，StorageReview）
+- 我想在 Windows 而不是 Mac 上运行大模型
+- 配备 64-128 GB 统一内存的 NVIDIA RTX Spark 或 Ryzen AI Max+ 笔记本
+- NVIDIA RTX Spark 与 Ryzen AI Max+ 笔记本：Windows 上的大内存方案
+- **自 2026 年 10 月起上市的 NVIDIA RTX Spark 笔记本，以及 AMD Ryzen AI Max+ 笔记本，是在 Windows 上运行装不进 24 GB 笔记本 GPU 的模型的途径。** 两者都让 CPU 和 GPU 共用同一块统一内存，因此模型大小受这块内存限制，而不是受单独的 VRAM 数值限制。
+- **是什么：** 根据 NVIDIA 2026 年 10 月 16 日的发布，RTX Spark 将 Blackwell RTX GPU 与 Grace CPU 结合，统一内存最高 128 GB；笔记本来自华硕、戴尔、惠普、联想、微软和 MSI。NVIDIA 列出的支持系统为 Windows 11，未提及这些笔记本支持 Linux。
+- **价格：** NVIDIA 称笔记本起售价为 $2,599，价格与配置因地区而异。在 StorageReview 的评测中，128 GB 的 HP OmniBook Ultra 16 在 HP.com 上售价 $6,229.99（截至 2026 年 10 月 14 日），32 GB 版本为 $3,199.99。
+- **实测速度：** StorageReview 在 128 GB 的 HP OmniBook Ultra 16（RTX Spark）上测得 Qwen3.6-35B-A3B 为 89.5 tok/s，gpt-oss:20b 为 58.0 tok/s，使用的是其专为 RTX Spark 设计的测试套件，数据与其他笔记本测试不可直接比较。
+- **Ryzen AI Max+ 的选择：** 搭载 Ryzen AI Max+ PRO 395 的 HP ZBook Ultra G1a 14 最高提供 96 GB 可分配统一内存；StorageReview 在其上测得 Gemma 3 27B 为 8.96 tok/s。上文介绍的华硕 ROG Flow Z13 同样采用 Ryzen AI Max+ 395。
+- **为什么不选：** 128 GB 配置属于本指南中最贵的笔记本之一（见上文价格），RTX Spark 仅支持 Windows，而且我们没有找到用同一模型、同一设置对比 RTX Spark、Ryzen AI Max+ 和 MacBook Pro M5 Max 的基准测试。
+- 请把不同测试套件得出的速度分开看待：上文 StorageReview 的数字来自不同的工具和模型，只能说明每台笔记本能做到什么，不能说明哪台更快。
+- **显卡模块（RTX 5070）：** Framework 为 Laptop 16 提供 8 GB 或 12 GB GDDR7 的 RTX 5070 模块（最高 100 W TGP）；2026 年 12 月 18 日，Framework 德国商店将其标价为含税 779 € 和 1,329 €，并显示已售罄。媒体在 2026 年 4 月 12 GB 版本发布时报道的价格为 $699 和 $1,199。
+- **混合专家（MoE）模型（Q4 下约 21-22 GB）：** 像 Qwen3.6-35B-A3B 这样的模型，Q4_K_M 文件约 21-22 GB；上下文较短时请预留 24 GB VRAM 或统一内存，想要余量则约 32 GB（第三方计算器的估算值，并非 Qwen 官方数据）。这超出了 16 GB 笔记本的能力；24 GB 的 RTX 5090 笔记本处于临界，32 GB 及以上统一内存的 Mac 或 RTX Spark 笔记本则可以容纳。
+- [NVIDIA RTX Spark PCs Available Today](https://nvidianews.nvidia.com/news/nvidia-rtx-spark-pcs-available-today-a-new-beginning-for-windows-pcs) — NVIDIA 2026 年 10 月 16 日新闻稿：笔记本厂商、统一内存最高 128 GB、$2,599 起、Windows。
+- [Apple debuts M5 Pro and M5 Max](https://www.apple.com/newsroom/2026/03/apple-debuts-m5-pro-and-m5-max-to-supercharge-the-most-demanding-pro-workflows/) — Apple 新闻中心，2026 年 3 月 3 日：M5 Pro 最高 64 GB、307 GB/s，M5 Max 最高 128 GB、614 GB/s。
+- [StorageReview: Best laptops for local AI](https://www.storagereview.com/best/laptops-local-ai) — 经实验室测试的笔记本，含 tok/s 与价格（2026 年 11 月 12 日更新）。
+- [Framework Laptop 16 RTX 5070 graphics module](https://frame.work/products/laptop16-graphics-module-nvidia-geforce-rtx-5070) — 8 GB 与 12 GB 模块的官方页面。
+- [MacBook Neo technical specifications](https://www.apple.com/macbook-neo/specs/) — Apple：8 GB 统一内存。
+- [Apple MacBook Neo review (Tom\'s Hardware)](https://www.tomshardware.com/laptops/macbooks/apple-macbook-neo-a18-pro-review) — 评测文章，起售价 $599。
+- 什么是 NVIDIA RTX Spark 笔记本？适合运行本地大语言模型吗？
+- RTX Spark 是 NVIDIA 面向笔记本和台式机的 Windows 平台，将 Blackwell RTX GPU 与 Grace CPU 结合，统一内存最高 128 GB；NVIDIA 于 2026 年 10 月 16 日宣布了来自华硕、戴尔、惠普、联想、微软和 MSI的笔记本，起售价 $2,599。庞大的共享内存池让它能加载装不进 24 GB 笔记本 GPU 的模型。StorageReview 在 128 GB 的 HP OmniBook Ultra 16 上测得 Qwen3.6-35B-A3B 为 89.5 tok/s。据 NVIDIA 称，RTX Spark 仅支持 Window
+- MacBook Neo 够用来运行本地大语言模型吗？
+- 只够运行非常小的模型。Apple 给出的 MacBook Neo 统一内存为 8 GB、内存带宽为 60 GB/s，Tom\'s Hardware 报道起售价为 $599。这 8 GB 要与 macOS 和其他应用共用，因此只有非常小的模型才现实；我们没有实测过 MacBook Neo。运行 7B-13B 模型请选择 16-24 GB 或更大内存。
+- La mayoría de los consejos sobre portátiles para LLMs locales empiezan por la GPU y terminan ahí. El número que realmente decide qué modelo cabe es la memoria: la VRAM en un portátil gaming de Windows, o la memoria unificada en Apple Silicon — y un modelo que no cabe en memoria no logra cargarse o v
+- MacBook Pro, ThinkPad, ASUS ROG, Framework 16 — cinco familias de portátiles para LLMs locales, una regla: compra por memoria. La VRAM o la memoria unificada decide el modelo que cabe, no el nombre de la GPU.
+- NVIDIA RTX Spark laptop (up to 128 GB unified memory)
+- RTX Spark y Ryzen AI Max+
+- **Modelos grandes en Windows: RTX Spark y Ryzen AI Max+.** Desde octubre de 2026, los portátiles NVIDIA RTX Spark (hasta 128 GB de memoria unificada, desde $2,599 según NVIDIA) y AMD Ryzen AI Max+ (hasta 96 GB asignables en el HP ZBook Ultra G1a 14) ofrecen a quien compra en Windows una opción de me
+- **Portátil NVIDIA RTX Spark / Ryzen AI Max+:** memoria unificada de hasta 128 GB en Windows — la alternativa al MacBook Pro para modelos de más de 24 GB.
+- Cómo se comparan las cinco familias de portátiles para LLMs locales
+- Portátil NVIDIA RTX Spark / Ryzen AI Max+
+- Memoria unificada (CPU + GPU compartidas), hasta 128 GB
+- 89.5 tok/s con Qwen3.6-35B-A3B (RTX Spark, StorageReview)
+- Modelos grandes en Windows
+- Desde $2,599 (NVIDIA); comprueba el precio actual
+- Quiero modelos grandes en Windows en lugar de en un Mac
+- Portátil NVIDIA RTX Spark o Ryzen AI Max+ con 64-128 GB de memoria unificada
+- Portátiles NVIDIA RTX Spark y Ryzen AI Max+: mucha memoria en Windows
+- **Los portátiles NVIDIA RTX Spark, a la venta desde octubre de 2026, y los portátiles AMD Ryzen AI Max+ son el camino en Windows hacia modelos que no caben en una GPU de portátil de 24 GB.** Ambos comparten un único pool de memoria unificada entre CPU y GPU, así que el tamaño del modelo lo limita es
+- **Qué es:** según el anuncio de NVIDIA del 16 de octubre de 2026, RTX Spark combina una GPU Blackwell RTX y una CPU Grace con hasta 128 GB de memoria unificada; los portátiles son de ASUS, Dell, HP, Lenovo, Microsoft y MSI. NVIDIA indica Windows 11 como sistema operativo compatible y no menciona Lin
+- **Precio:** NVIDIA indica que los portátiles empiezan en $2,599, y que los precios y configuraciones varían según la región. En el análisis de StorageReview, el HP OmniBook Ultra 16 con 128 GB costaba $6,229.99 en HP.com (a 14 de octubre de 2026) y la versión de 32 GB, $3,199.99.
+- **Velocidad medida:** StorageReview midió el HP OmniBook Ultra 16 de 128 GB (RTX Spark) en 89.5 tok/s con Qwen3.6-35B-A3B y 58.0 tok/s con gpt-oss:20b, con su propio conjunto de pruebas para RTX Spark; las cifras no son comparables con sus otras pruebas de portátiles.
+- **Alternativa Ryzen AI Max+:** el HP ZBook Ultra G1a 14 con Ryzen AI Max+ PRO 395 ofrece hasta 96 GB de memoria unificada asignable; StorageReview midió en él Gemma 3 27B a 8.96 tok/s. El ASUS ROG Flow Z13 descrito arriba usa el Ryzen AI Max+ 395.
+- **Por qué descartarlo:** una configuración de 128 GB está entre los portátiles más caros de esta guía (ver los precios arriba), RTX Spark solo funciona con Windows y no hemos encontrado ningún benchmark que compare RTX Spark, Ryzen AI Max+ y MacBook Pro M5 Max con el mismo modelo y los mismos ajuste
+- Trata por separado las velocidades de distintos conjuntos de pruebas: las cifras de StorageReview de arriba proceden de herramientas y modelos distintos, así que muestran lo que puede hacer cada portátil, no cuál es más rápido.
+- **Módulo gráfico (RTX 5070):** Framework vende para el Laptop 16 un módulo RTX 5070 de 8 GB o 12 GB de GDDR7 (hasta 100 W de TGP); en la tienda alemana de Framework figuraba a 779 € y 1.329 € con IVA incluido, y agotado, el 18 de diciembre de 2026. La prensa citó $699 y $1,199 en el lanzamiento de l
+- **Modelos de mezcla de expertos (unos 21-22 GB en Q4):** un modelo como Qwen3.6-35B-A3B tiene un archivo Q4_K_M de unos 21-22 GB; cuenta con 24 GB de VRAM o memoria unificada con contexto corto y unos 32 GB para tener margen (calculadoras de terceros; estimaciones, no cifras de Qwen). Es demasiado p
+- [NVIDIA RTX Spark PCs Available Today](https://nvidianews.nvidia.com/news/nvidia-rtx-spark-pcs-available-today-a-new-beginning-for-windows-pcs) — comunicado de NVIDIA del 16 de octubre de 2026: fabricantes de portátiles, hasta 128 GB de memoria unificada, desde $2,599, Windows.
+- [Apple debuts M5 Pro and M5 Max](https://www.apple.com/newsroom/2026/03/apple-debuts-m5-pro-and-m5-max-to-supercharge-the-most-demanding-pro-workflows/) — Apple Newsroom, 3 de marzo de 2026: hasta 64 GB y 307 GB/s (M5 Pro), hasta 128 GB y 614 GB/s (M5 Max).
+- [StorageReview: Best laptops for local AI](https://www.storagereview.com/best/laptops-local-ai) — portátiles probados en laboratorio con tok/s y precios (actualizado el 12 de noviembre de 2026).
+- [Framework Laptop 16 RTX 5070 graphics module](https://frame.work/products/laptop16-graphics-module-nvidia-geforce-rtx-5070) — ficha oficial de los módulos de 8 GB y 12 GB.
+- [MacBook Neo technical specifications](https://www.apple.com/macbook-neo/specs/) — Apple: 8 GB de memoria unificada.
+- [Apple MacBook Neo review (Tom\'s Hardware)](https://www.tomshardware.com/laptops/macbooks/apple-macbook-neo-a18-pro-review) — análisis con un precio inicial de $599.
+- ¿Qué es un portátil NVIDIA RTX Spark y sirve para LLMs locales?
+- RTX Spark es la plataforma Windows de NVIDIA para portátiles y sobremesas, que combina una GPU Blackwell RTX y una CPU Grace con hasta 128 GB de memoria unificada; NVIDIA anunció el 16 de octubre de 2026 portátiles de ASUS, Dell, HP, Lenovo, Microsoft y MSI desde $2,599. El gran pool de memoria comp
+- ¿Basta el MacBook Neo para LLMs locales?
+- Solo para modelos muy pequeños. Apple indica para el MacBook Neo 8 GB de memoria unificada y 60 GB/s de ancho de banda, y Tom\'s Hardware cita un precio inicial de $599. Esos 8 GB se comparten con macOS y tus apps, así que solo son realistas modelos muy pequeños; no hemos medido el MacBook Neo. Para
+- A maioria dos conselhos sobre notebooks para LLMs locais começa pela GPU e para por aí. O número que realmente decide qual modelo cabe é a memória: a VRAM em um notebook gamer Windows, ou a memória unificada no Apple Silicon — e um modelo que não cabe na memória ou não consegue carregar ou se arrast
+- MacBook Pro, ThinkPad, ASUS ROG, Framework 16 — cinco famílias de notebooks para LLMs locais, uma regra: compre por memória. A VRAM ou a memória unificada decide o modelo que cabe, não o nome da GPU.
+- NVIDIA RTX Spark laptop (up to 128 GB unified memory)
+- RTX Spark e Ryzen AI Max+
+- **Modelos grandes no Windows: RTX Spark e Ryzen AI Max+.** Desde outubro de 2026, os notebooks NVIDIA RTX Spark (até 128 GB de memória unificada, a partir de US$ 2.599 segundo a NVIDIA) e AMD Ryzen AI Max+ (até 96 GB atribuíveis no HP ZBook Ultra G1a 14) dão a quem compra no Windows uma opção de mem
+- **Notebook NVIDIA RTX Spark / Ryzen AI Max+:** memória unificada de até 128 GB no Windows — a alternativa ao MacBook Pro para modelos acima de 24 GB.
+- Como as cinco famílias de notebooks se comparam para LLMs locais
+- Notebook NVIDIA RTX Spark / Ryzen AI Max+
+- Memória unificada (CPU + GPU compartilhadas), até 128 GB
+- 89.5 tok/s com Qwen3.6-35B-A3B (RTX Spark, StorageReview)
+- Modelos grandes no Windows
+- A partir de US$ 2.599 (NVIDIA); confira o preço atual
+- Quero modelos grandes no Windows em vez de em um Mac
+- Notebook NVIDIA RTX Spark ou Ryzen AI Max+ com 64-128 GB de memória unificada
+- Notebooks NVIDIA RTX Spark e Ryzen AI Max+: muita memória no Windows
+- **Os notebooks NVIDIA RTX Spark, à venda desde outubro de 2026, e os notebooks AMD Ryzen AI Max+ são o caminho no Windows para modelos que não cabem em uma GPU de notebook de 24 GB.** Os dois compartilham um único pool de memória unificada entre CPU e GPU, então o tamanho do modelo é limitado por es
+- **O que é:** segundo o anúncio da NVIDIA de 16 de outubro de 2026, o RTX Spark combina uma GPU Blackwell RTX e uma CPU Grace com até 128 GB de memória unificada; os notebooks vêm de ASUS, Dell, HP, Lenovo, Microsoft e MSI. A NVIDIA indica o Windows 11 como sistema compatível e não menciona Linux par
+- **Preço:** a NVIDIA informa que os notebooks começam em US$ 2.599, com preços e configurações variando por região. Na análise da StorageReview, o HP OmniBook Ultra 16 com 128 GB custava US$ 6.229,99 em HP.com (em 14 de outubro de 2026) e a versão de 32 GB, US$ 3.199,99.
+- **Velocidade medida:** a StorageReview mediu o HP OmniBook Ultra 16 de 128 GB (RTX Spark) em 89.5 tok/s com Qwen3.6-35B-A3B e 58.0 tok/s com gpt-oss:20b, usando seu próprio conjunto de testes para RTX Spark; os números não são comparáveis com seus outros testes de notebooks.
+- **Alternativa Ryzen AI Max+:** o HP ZBook Ultra G1a 14 com Ryzen AI Max+ PRO 395 oferece até 96 GB de memória unificada atribuível; a StorageReview mediu nele o Gemma 3 27B a 8.96 tok/s. O ASUS ROG Flow Z13 descrito acima usa o Ryzen AI Max+ 395.
+- **Por que evitar:** uma configuração de 128 GB está entre os notebooks mais caros deste guia (veja os preços acima), o RTX Spark roda apenas no Windows e não encontramos nenhum benchmark que compare RTX Spark, Ryzen AI Max+ e MacBook Pro M5 Max com o mesmo modelo e as mesmas configurações.
+- Trate separadamente as velocidades de conjuntos de testes diferentes: os números da StorageReview acima vêm de ferramentas e modelos diferentes, por isso mostram o que cada notebook consegue fazer, não qual é mais rápido.
+- **Módulo gráfico (RTX 5070):** a Framework vende para o Laptop 16 um módulo RTX 5070 com 8 GB ou 12 GB de GDDR7 (até 100 W de TGP); na loja alemã da Framework ele aparecia a € 779 e € 1.329 com impostos incluídos, e esgotado, em 18 de dezembro de 2026. A imprensa citou US$ 699 e US$ 1.199 no lançame
+- **Modelos de mistura de especialistas (cerca de 21-22 GB em Q4):** um modelo como o Qwen3.6-35B-A3B tem um arquivo Q4_K_M de cerca de 21-22 GB; conte com 24 GB de VRAM ou memória unificada com contexto curto e cerca de 32 GB para ter folga (calculadoras de terceiros; estimativas, não números da Qwen
+- [NVIDIA RTX Spark PCs Available Today](https://nvidianews.nvidia.com/news/nvidia-rtx-spark-pcs-available-today-a-new-beginning-for-windows-pcs) — comunicado da NVIDIA de 16 de outubro de 2026: fabricantes de notebooks, até 128 GB de memória unificada, a partir de US$ 2.599, Windows.
+- [Apple debuts M5 Pro and M5 Max](https://www.apple.com/newsroom/2026/03/apple-debuts-m5-pro-and-m5-max-to-supercharge-the-most-demanding-pro-workflows/) — Apple Newsroom, 3 de março de 2026: até 64 GB e 307 GB/s (M5 Pro), até 128 GB e 614 GB/s (M5 Max).
+- [StorageReview: Best laptops for local AI](https://www.storagereview.com/best/laptops-local-ai) — notebooks testados em laboratório com tok/s e preços (atualizado em 12 de novembro de 2026).
+- [Framework Laptop 16 RTX 5070 graphics module](https://frame.work/products/laptop16-graphics-module-nvidia-geforce-rtx-5070) — listagem oficial dos módulos de 8 GB e 12 GB.
+- [MacBook Neo technical specifications](https://www.apple.com/macbook-neo/specs/) — Apple: 8 GB de memória unificada.
+- [Apple MacBook Neo review (Tom\'s Hardware)](https://www.tomshardware.com/laptops/macbooks/apple-macbook-neo-a18-pro-review) — análise com preço inicial de US$ 599.
+- O que é um notebook NVIDIA RTX Spark e ele serve para LLMs locais?
+- RTX Spark é a plataforma Windows da NVIDIA para notebooks e desktops, que combina uma GPU Blackwell RTX e uma CPU Grace com até 128 GB de memória unificada; em 16 de outubro de 2026 a NVIDIA anunciou notebooks de ASUS, Dell, HP, Lenovo, Microsoft e MSI a partir de US$ 2.599. O grande pool de memória
+- O MacBook Neo é suficiente para LLMs locais?
+- Apenas para modelos muito pequenos. A Apple informa para o MacBook Neo 8 GB de memória unificada e 60 GB/s de largura de banda, e a Tom\'s Hardware cita um preço inicial de US$ 599. Esses 8 GB são divididos com o macOS e seus apps, então só modelos muito pequenos são realistas; não medimos o MacBook
+- معظم النصائح المتعلقة بأجهزة الكمبيوتر المحمولة للنماذج اللغوية المحلية تبدأ بوحدة معالجة الرسومات وتتوقف عند ذلك. الرقم الذي يحدد حجم النموذج الذي يناسب الجهاز هو الذاكرة: VRAM في أجهزة Windows للألعاب، أو الذاكرة الموحدة في Apple Silicon — ونموذج لا يناسب الذاكرة إما لا يُحمَّل أو يفيض إلى swap وي
+- MacBook Pro وThinkPad وASUS ROG وFramework 16 — خمس عائلات لابتوب للنماذج اللغوية المحلية، قاعدة واحدة: اشترِ بحسب الذاكرة. VRAM أو الذاكرة الموحدة تحدد النموذج الذي يناسب، لا اسم GPU.
+- NVIDIA RTX Spark laptop (up to 128 GB unified memory)
+- **النماذج الكبيرة على Windows: RTX Spark وRyzen AI Max+.** منذ أكتوبر 2026 توفر لابتوبات NVIDIA RTX Spark (ذاكرة موحدة حتى 128 GB، ومن $2,599 بحسب NVIDIA) ولابتوبات AMD Ryzen AI Max+ (حتى 96 GB قابلة للتخصيص في HP ZBook Ultra G1a 14) لمشتري Windows خيار ذاكرة موحدة للنماذج التي لا تتسع في 24 GB من V
+- **لابتوب NVIDIA RTX Spark / Ryzen AI Max+:** ذاكرة موحدة حتى 128 GB على Windows — بديل MacBook Pro للنماذج التي تتجاوز 24 GB.
+- كيف تتقارن الخمس عائلات من اللابتوب للنماذج اللغوية المحلية
+- لابتوب NVIDIA RTX Spark / Ryzen AI Max+
+- ذاكرة موحدة (مشتركة بين CPU وGPU)، حتى 128 GB
+- 89.5 tok/s مع Qwen3.6-35B-A3B (RTX Spark، StorageReview)
+- النماذج الكبيرة على Windows
+- من $2,599 (NVIDIA)؛ تحقق من السعر الحالي
+- أريد نماذج كبيرة على Windows بدلًا من Mac
+- لابتوب NVIDIA RTX Spark أو Ryzen AI Max+ بذاكرة موحدة 64-128 GB
+- لابتوبات NVIDIA RTX Spark وRyzen AI Max+: ذاكرة كبيرة على Windows
+- **لابتوبات NVIDIA RTX Spark المتوفرة منذ أكتوبر 2026 ولابتوبات AMD Ryzen AI Max+ هي طريق Windows إلى النماذج التي لا تتسع في وحدة رسومات لابتوب بسعة 24 GB.** كلاهما يجعل المعالج ووحدة الرسومات يتشاركان مجموعة واحدة من الذاكرة الموحدة، فيتحدد حجم النموذج بهذه المجموعة لا بقيمة VRAM منفصلة.
+- **ما هو:** بحسب إعلان NVIDIA في 16 أكتوبر 2026، يجمع RTX Spark بين وحدة رسومات Blackwell RTX ومعالج Grace مع ذاكرة موحدة تصل إلى 128 GB؛ والأجهزة من ASUS وDell وHP وLenovo وMicrosoft وMSI. تذكر NVIDIA نظام Windows 11 نظام تشغيل مدعومًا ولا تذكر Linux لهذه الأجهزة.
+- **السعر:** تذكر NVIDIA أن اللابتوبات تبدأ من $2,599، وأن الأسعار والتكوينات تختلف بحسب المنطقة. في مراجعة StorageReview، بلغ سعر HP OmniBook Ultra 16 بسعة 128 GB مبلغ $6,229.99 على HP.com (حتى 14 أكتوبر 2026)، ونسخة 32 GB مبلغ $3,199.99.
+- **السرعة المقيسة:** قاسَت StorageReview جهاز HP OmniBook Ultra 16 بسعة 128 GB (RTX Spark) فسجّل 89.5 tok/s مع Qwen3.6-35B-A3B و58.0 tok/s مع gpt-oss:20b، باستخدام مجموعة اختبارات خاصة بها لـ RTX Spark؛ والأرقام غير قابلة للمقارنة مع اختباراتها الأخرى للابتوبات.
+- **بديل Ryzen AI Max+:** يوفّر HP ZBook Ultra G1a 14 مع Ryzen AI Max+ PRO 395 ما يصل إلى 96 GB من الذاكرة الموحدة القابلة للتخصيص؛ وقاست StorageReview عليه Gemma 3 27B بسرعة 8.96 tok/s. ويستخدم ASUS ROG Flow Z13 المذكور أعلاه Ryzen AI Max+ 395.
+- **لماذا قد تتجاوزه:** تكوين 128 GB من أغلى اللابتوبات في هذا الدليل (انظر الأسعار أعلاه)، وRTX Spark يعمل على Windows فقط، ولم نجد اختبار أداء يقارن RTX Spark وRyzen AI Max+ وMacBook Pro M5 Max بالنموذج نفسه والإعدادات نفسها.
+- تعامل مع السرعات الصادرة عن مجموعات اختبار مختلفة على حدة: أرقام StorageReview أعلاه من أدوات ونماذج مختلفة، فهي تُظهر ما يستطيع كل لابتوب فعله لا أيها أسرع.
+- **وحدة الرسومات (RTX 5070):** تبيع Framework لجهاز Laptop 16 وحدة RTX 5070 بذاكرة GDDR7 سعة 8 GB أو 12 GB (حتى 100 W TGP)؛ وفي متجر Framework الألماني ظهرت بسعر 779 € و1,329 € شاملة الضريبة ونافدة في 18 ديسمبر 2026. وذكرت الصحافة $699 و$1,199 عند إطلاق نسخة 12 GB في أبريل 2026.
+- **نماذج خليط الخبراء (نحو 21-22 GB عند Q4):** نموذج مثل Qwen3.6-35B-A3B حجم ملف Q4_K_M فيه نحو 21-22 GB؛ خطّط لـ 24 GB من VRAM أو الذاكرة الموحدة مع سياق قصير ونحو 32 GB لهامش مريح (تقديرات من حاسبات طرف ثالث وليست أرقام Qwen). هذا أكبر من لابتوب 16 GB؛ ولابتوب RTX 5090 بسعة 24 GB على الحد، أما Mac 
+- [NVIDIA RTX Spark PCs Available Today](https://nvidianews.nvidia.com/news/nvidia-rtx-spark-pcs-available-today-a-new-beginning-for-windows-pcs) — بيان NVIDIA الصحفي في 16 أكتوبر 2026: الشركات المصنّعة للابتوبات، ذاكرة موحدة حتى 128 GB، من $2,599، Windows.
+- [Apple debuts M5 Pro and M5 Max](https://www.apple.com/newsroom/2026/03/apple-debuts-m5-pro-and-m5-max-to-supercharge-the-most-demanding-pro-workflows/) — مركز أخبار Apple، 3 مارس 2026: حتى 64 GB و307 GB/s (M5 Pro)، وحتى 128 GB و614 GB/s (M5 Max).
+- [StorageReview: Best laptops for local AI](https://www.storagereview.com/best/laptops-local-ai) — لابتوبات اختُبرت في المختبر مع tok/s والأسعار (حُدّثت في 12 نوفمبر 2026).
+- [Framework Laptop 16 RTX 5070 graphics module](https://frame.work/products/laptop16-graphics-module-nvidia-geforce-rtx-5070) — الصفحة الرسمية لوحدتي 8 GB و12 GB.
+- [MacBook Neo technical specifications](https://www.apple.com/macbook-neo/specs/) — Apple: ذاكرة موحدة 8 GB.
+- [Apple MacBook Neo review (Tom\'s Hardware)](https://www.tomshardware.com/laptops/macbooks/apple-macbook-neo-a18-pro-review) — مراجعة بسعر بداية $599.
+- ما هو لابتوب NVIDIA RTX Spark وهل يناسب النماذج اللغوية المحلية؟
+- RTX Spark منصة Windows من NVIDIA للابتوبات وأجهزة سطح المكتب، تجمع وحدة رسومات Blackwell RTX ومعالج Grace مع ذاكرة موحدة حتى 128 GB؛ وأعلنت NVIDIA في 16 أكتوبر 2026 عن لابتوبات من ASUS وDell وHP وLenovo وMicrosoft وMSI بدءًا من $2,599. تتيح مجموعة الذاكرة المشتركة الكبيرة تحميل نماذج لا تتسع في وحدة
+- هل يكفي MacBook Neo للنماذج اللغوية المحلية؟
+- للنماذج الصغيرة جدًا فقط. تذكر Apple أن MacBook Neo بذاكرة موحدة 8 GB وعرض نطاق ذاكرة 60 GB/s، وتذكر Tom\'s Hardware سعر بداية $599. تتشارك هذه الـ 8 GB مع macOS وتطبيقاتك، لذا لا يناسب الواقع إلا النماذج الصغيرة جدًا؛ ولم نقس أداء MacBook Neo بأنفسنا. لنماذج 7B-13B اختر 16-24 GB أو أكثر.
+- 로컬 LLM 노트북 추천 2026: MacBook·ThinkPad
+- 로컬 LLM을 위한 노트북 추천의 대부분은 GPU로 시작해서 거기서 끝납니다. 실제로 어떤 모델이 들어갈 수 있는지를 결정하는 수치는 메모리입니다. Windows 게이밍 노트북의 VRAM, 또는 Apple Silicon의 통합 메모리 — 메모리에 맞지 않는 모델은 로드되지 않거나 swap에서 느리게 실행됩니다. 이 가이드는 세 가지 구매 스타일에 따라 다섯 가지 노트북 제품군을 비교합니다: 휴대 가능한 폼팩터에서 가장 많은 메모리를 원하는 경우 Apple MacBook Pro, NVIDIA GPU 속도를 원하는 경우 Lenovo T
+- MacBook Pro, ThinkPad, ASUS ROG, Framework 16 — 로컬 LLM을 위한 다섯 가지 노트북 제품군, 원칙은 하나: 메모리로 구매하십시오. VRAM 또는 통합 메모리가 어떤 모델이 들어가는지를 결정하며, GPU 이름이 아닙니다.
+- NVIDIA RTX Spark laptop (up to 128 GB unified memory)
+- **Windows에서 대형 모델: RTX Spark와 Ryzen AI Max+.** 2026년 10월부터 NVIDIA RTX Spark 노트북(최대 128 GB 통합 메모리, NVIDIA 발표 기준 $2,599부터)과 AMD Ryzen AI Max+ 노트북(HP ZBook Ultra G1a 14는 최대 96 GB 할당 가능)이 24 GB 노트북 VRAM에 들어가지 않는 모델을 위한 통합 메모리 선택지를 Windows 구매자에게 제공합니다.
+- **NVIDIA RTX Spark / Ryzen AI Max+ 노트북:** Windows에서 최대 128 GB 통합 메모리 — 24 GB를 넘는 모델을 위한 MacBook Pro의 대안입니다.
+- 로컬 LLM을 위한 다섯 가지 노트북 제품군 비교
+- NVIDIA RTX Spark / Ryzen AI Max+ 노트북
+- 통합 메모리(CPU + GPU 공유), 최대 128 GB
+- Qwen3.6-35B-A3B에서 89.5 tok/s (RTX Spark, StorageReview)
+- $2,599부터(NVIDIA); 현재 가격 확인
+- Mac이 아닌 Windows에서 대형 모델을 돌리고 싶습니다
+- 64-128 GB 통합 메모리를 갖춘 NVIDIA RTX Spark 또는 Ryzen AI Max+ 노트북
+- NVIDIA RTX Spark 및 Ryzen AI Max+ 노트북: Windows에서 큰 메모리 확보
+- **2026년 10월부터 판매 중인 NVIDIA RTX Spark 노트북과 AMD Ryzen AI Max+ 노트북은 24 GB 노트북 GPU에 들어가지 않는 모델을 Windows에서 실행하는 방법입니다.** 두 제품 모두 CPU와 GPU가 하나의 통합 메모리 풀을 공유하므로, 모델 크기는 별도의 VRAM 수치가 아니라 이 풀에 의해 제한됩니다.
+- **개요:** NVIDIA의 2026년 10월 16일 발표에 따르면 RTX Spark는 Blackwell RTX GPU와 Grace CPU를 결합하고 최대 128 GB의 통합 메모리를 제공합니다. 노트북은 ASUS, Dell, HP, Lenovo, Microsoft, MSI에서 나옵니다. NVIDIA는 지원 운영체제로 Windows 11을 명시했으며, 이 노트북에 대해 Linux는 언급하지 않습니다.
+- **가격:** NVIDIA는 노트북 시작 가격을 $2,599로 밝혔으며, 가격과 구성은 지역에 따라 다릅니다. StorageReview 리뷰에서 128 GB HP OmniBook Ultra 16은 HP.com에서 $6,229.99(2026년 10월 14일 기준), 32 GB 버전은 $3,199.99였습니다.
+- **실측 속도:** StorageReview는 128 GB HP OmniBook Ultra 16(RTX Spark)에서 Qwen3.6-35B-A3B를 89.5 tok/s, gpt-oss:20b를 58.0 tok/s로 측정했습니다. RTX Spark 전용 자체 테스트 스위트를 사용했으며, 다른 노트북 테스트와는 직접 비교할 수 없습니다.
+- **Ryzen AI Max+ 대안:** Ryzen AI Max+ PRO 395를 탑재한 HP ZBook Ultra G1a 14는 최대 96 GB의 할당 가능한 통합 메모리를 제공하며, StorageReview는 이 기기에서 Gemma 3 27B를 8.96 tok/s로 측정했습니다. 위에서 다룬 ASUS ROG Flow Z13도 Ryzen AI Max+ 395를 사용합니다.
+- **제외해야 할 이유:** 128 GB 구성은 이 가이드의 노트북 중 가장 비싼 축에 속하고(위 가격 참고), RTX Spark는 Windows 전용이며, RTX Spark·Ryzen AI Max+·MacBook Pro M5 Max를 같은 모델과 같은 설정으로 비교한 벤치마크는 찾지 못했습니다.
+- 서로 다른 테스트 스위트에서 나온 속도는 따로 보십시오. 위의 StorageReview 수치는 도구와 모델이 달라 각 노트북이 무엇을 할 수 있는지만 보여 줄 뿐, 어느 쪽이 더 빠른지는 보여 주지 않습니다.
+- **그래픽 모듈(RTX 5070):** Framework는 Laptop 16용으로 8 GB 또는 12 GB GDDR7의 RTX 5070 모듈(최대 100 W TGP)을 판매합니다. 2026년 12월 18일 확인 시 독일 Framework 스토어에는 부가세 포함 779 €와 1,329 €로 표시되었고 품절 상태였습니다. 언론은 12 GB 버전이 나온 2026년 4월에 $699와 $1,199로 보도했습니다.
+- **전문가 혼합(MoE) 모델(Q4에서 약 21-22 GB):** Qwen3.6-35B-A3B 같은 모델은 Q4_K_M 파일이 약 21-22 GB입니다. 짧은 컨텍스트에서는 24 GB의 VRAM 또는 통합 메모리를, 여유를 두려면 약 32 GB를 계획하십시오(서드파티 계산기의 추정치이며 Qwen 공식 수치가 아닙니다). 16 GB 노트북에는 너무 크고, 24 GB RTX 5090 노트북은 아슬아슬하며, 통합 메모리 32 GB 이상의 Mac이나 RTX Spark 노트북이라면 들어갑니다.
+- [NVIDIA RTX Spark PCs Available Today](https://nvidianews.nvidia.com/news/nvidia-rtx-spark-pcs-available-today-a-new-beginning-for-windows-pcs) — NVIDIA의 2026년 10월 16일 보도자료: 노트북 제조사, 최대 128 GB 통합 메모리, $2,599부터, Windows.
+- [Apple debuts M5 Pro and M5 Max](https://www.apple.com/newsroom/2026/03/apple-debuts-m5-pro-and-m5-max-to-supercharge-the-most-demanding-pro-workflows/) — Apple 뉴스룸, 2026년 3월 3일: M5 Pro 최대 64 GB·307 GB/s, M5 Max 최대 128 GB·614 GB/s.
+- [StorageReview: Best laptops for local AI](https://www.storagereview.com/best/laptops-local-ai) — tok/s와 가격이 포함된 실험실 테스트 노트북(2026년 11월 12일 업데이트).
+- [Framework Laptop 16 RTX 5070 graphics module](https://frame.work/products/laptop16-graphics-module-nvidia-geforce-rtx-5070) — 8 GB 및 12 GB 모듈의 공식 제품 페이지.
+- [MacBook Neo technical specifications](https://www.apple.com/macbook-neo/specs/) — Apple: 통합 메모리 8 GB.
+- [Apple MacBook Neo review (Tom\'s Hardware)](https://www.tomshardware.com/laptops/macbooks/apple-macbook-neo-a18-pro-review) — 시작 가격 $599를 보도한 리뷰.
+- NVIDIA RTX Spark 노트북이란 무엇이며 로컬 LLM에 적합한가요?
+- RTX Spark는 Blackwell RTX GPU와 Grace CPU, 최대 128 GB 통합 메모리를 결합한 NVIDIA의 노트북·데스크톱용 Windows 플랫폼입니다. NVIDIA는 2026년 10월 16일 ASUS, Dell, HP, Lenovo, Microsoft, MSI의 노트북을 $2,599부터 발표했습니다. 큰 공유 메모리 풀 덕분에 24 GB 노트북 GPU에 들어가지 않는 모델도 불러올 수 있습니다. StorageReview는 128 GB HP OmniBook Ultra 16에서 Qwen3.6-35B-A3B를 89.
+- MacBook Neo로 로컬 LLM을 돌리기에 충분한가요?
+- 아주 작은 모델에 한해서만 가능합니다. Apple은 MacBook Neo의 통합 메모리를 8 GB, 메모리 대역폭을 60 GB/s로 밝혔고, Tom\'s Hardware는 시작 가격을 $599로 보도했습니다. 이 8 GB는 macOS 및 앱과 함께 사용하므로 현실적으로는 아주 작은 모델만 가능하며, MacBook Neo는 직접 측정하지 않았습니다. 7B-13B 모델에는 16-24 GB 이상을 선택하십시오.
+
+## 2026-12-18 (vs origin/main)
+- Most laptop advice for local LLMs starts with the GPU and stops there. The number that actually decides which model fits is memory: VRAM on a Windows gaming laptop, or unified memory on Apple Silicon — and a model that does not fit in memory either fails to load or crawls on swap. This guide compare
+- MacBook Pro, ThinkPad, ASUS ROG, Framework 16 — five laptop families for local LLMs, one rule: buy for memory. VRAM or unified memory decides the model that fits, not the GPU name.
+- NVIDIA RTX Spark laptop (up to 128 GB unified memory)
+- Most portable memory: Apple MacBook Pro with large unified memory — biggest models, long battery life
+- RTX Spark and Ryzen AI Max+
+- **Large models on Windows: RTX Spark and Ryzen AI Max+.** Since October 2026, NVIDIA RTX Spark laptops (up to 128 GB of unified memory, from $2,599 per NVIDIA) and AMD Ryzen AI Max+ laptops (up to 96 GB assignable on the HP ZBook Ultra G1a 14) give Windows buyers a unified-memory option for models t
+- **NVIDIA RTX Spark / Ryzen AI Max+ laptop:** unified memory up to 128 GB on Windows — the alternative to a MacBook Pro for models beyond 24 GB.
+- How the Five Laptop Families Compare for Local LLMs
+- Biggest models portably, long battery life
+- NVIDIA RTX Spark / Ryzen AI Max+ laptop
+- Unified memory (CPU + GPU shared), up to 128 GB
+- No 8B figure; StorageReview: 89.5 tok/s on Qwen3.6-35B-A3B (different test suite)
+- From $2,599 (NVIDIA); check current price
+- I want large models on Windows instead of a Mac
+- NVIDIA RTX Spark or Ryzen AI Max+ laptop with 64-128 GB of unified memory
+- **New base chip, M6:** per Apple\'s 27 October 2026 announcement, the 14-inch MacBook Pro with M6 starts at $1,999 and ships from 6 November 2026; Apple\'s specifications list 16, 24 or 32 GB of unified memory at up to 170 GB/s, and Apple claims up to 1.3x faster LLM prompt processing than the 14-in
+- **Power mode matters:** Computing for Geeks reports, citing a public CUDA benchmark scoreboard, that an HP Omen Max 16 with an RTX 5090 decoded within 1 to 4 percent of its 175 W speed at 140-160 W, but about 28 percent slower in its 95 W power mode. Check the laptop\'s power setting before you comp
+- NVIDIA RTX Spark and Ryzen AI Max+ Laptops: Large Memory on Windows
+- **NVIDIA RTX Spark laptops, on sale since October 2026, and AMD Ryzen AI Max+ laptops are the Windows route to models that do not fit in a 24 GB laptop GPU.** Both share one pool of unified memory between CPU and GPU, so the model size is limited by that pool and not by a separate VRAM figure.
+- **What it is:** per NVIDIA\'s 16 October 2026 announcement, RTX Spark combines a Blackwell RTX GPU and a Grace CPU with up to 128 GB of unified memory; laptops come from ASUS, Dell, HP, Lenovo, Microsoft and MSI. NVIDIA lists Windows 11 as the supported operating system and does not mention Linux fo
+- **Price:** NVIDIA says laptops start at $2,599, with pricing and configurations varying by region. In StorageReview\'s review the HP OmniBook Ultra 16 with 128 GB cost $6,229.99 on HP.com on 14 October 2026 and the 32 GB version $3,199.99.
+- **Measured speed:** StorageReview measured the 128 GB HP OmniBook Ultra 16 (RTX Spark) at 89.5 tok/s on Qwen3.6-35B-A3B and 58.0 tok/s on gpt-oss:20b, using its own RTX Spark test suite; the numbers are not comparable with its other laptop tests.
+- **Ryzen AI Max+ alternative:** the HP ZBook Ultra G1a 14 with a Ryzen AI Max+ PRO 395 offers up to 96 GB of assignable unified memory; StorageReview measured Gemma 3 27B at 8.96 tok/s on it. The ASUS ROG Flow Z13 covered above uses the Ryzen AI Max+ 395.
+- **Linux:** NVIDIA\'s pages list Windows 11 only. Computing for Geeks reports that one tested RTX Spark laptop decoded about 79 percent slower on native Linux while Windows Subsystem for Linux matched Windows speed; that is a single secondary report, so check support before you plan a Linux setup.
+- **Why skip it:** a 128 GB configuration is among the most expensive laptops in this guide (see the prices above), NVIDIA lists only Windows 11 for these laptops, and we found no benchmark that compares RTX Spark, Ryzen AI Max+ and MacBook Pro M5 Max on the same model and settings.
+- Treat speed figures from different test suites separately: the StorageReview numbers above come from different tools and models, so they show what each laptop can do, not which one is faster.
+- **Graphics module (RTX 5070):** Framework sells the Laptop 16 RTX 5070 module with 8 GB or 12 GB of GDDR7 (up to 100 W TGP); on Framework\'s German store it was listed at €779 and €1,329 including VAT and sold out on 18 December 2026.
+- **Mixture-of-experts models (about 21-22 GB at Q4):** a model such as Qwen3.6-35B-A3B has a Q4_K_M file of roughly 21-22 GB, so plan for 24 GB of VRAM or unified memory at a short context and about 32 GB for headroom (third-party calculators; estimates, not Qwen figures). That is too much for a 16 G
+- [NVIDIA RTX Spark PCs Available Today](https://nvidianews.nvidia.com/news/nvidia-rtx-spark-pcs-available-today-a-new-beginning-for-windows-pcs) — NVIDIA press release of 16 October 2026: laptop makers, up to 128 GB unified memory, from $2,599, Windows.
+- [Apple debuts M5 Pro and M5 Max](https://www.apple.com/newsroom/2026/03/apple-debuts-m5-pro-and-m5-max-to-supercharge-the-most-demanding-pro-workflows/) — Apple newsroom, 3 March 2026: up to 64 GB and 307 GB/s (M5 Pro), up to 128 GB and 614 GB/s (M5 Max).
+- [StorageReview: Best laptops for local AI](https://www.storagereview.com/best/laptops-local-ai) — lab-tested laptops with tok/s and prices (page dated 12 November 2026).
+- [Framework Laptop 16 RTX 5070 graphics module](https://frame.work/products/laptop16-graphics-module-nvidia-geforce-rtx-5070) — official listing of the 8 GB and 12 GB modules.
+- [MacBook Neo technical specifications](https://www.apple.com/macbook-neo/specs/) — Apple: 8 GB unified memory.
+- [Apple MacBook Neo review (Tom\'s Hardware)](https://www.tomshardware.com/laptops/macbooks/apple-macbook-neo-a18-pro-review) — review with a $599 starting price.
+- [Best Laptops for Local LLMs (Computing for Geeks)](https://computingforgeeks.com/best-laptop-for-local-llm/) — independent guide with a model-to-memory table, a bandwidth-based speed table and power-mode notes.
+- [Apple introduces the new 14-inch MacBook Pro with M6](https://www.apple.com/newsroom/2026/10/apple-introduces-the-new-14-inch-macbook-pro-with-m6/) — Apple newsroom, 27 October 2026: M6 chip, $1,999 starting price, 16 GB starting unified memory.
+- A DRAM shortage, driven by memory makers shifting capacity to AI data centers, has pushed laptop prices up through 2026. Notebookcheck reports describe price increases of roughly 15-30 percent on some Dell, Lenovo, Acer and ASUS models, and some analysts expect tight supply to last into 2027. Becaus
+- What is an NVIDIA RTX Spark laptop and is it good for local LLMs?
+- RTX Spark is NVIDIA\'s Windows platform for laptops and desktops that pairs a Blackwell RTX GPU with a Grace CPU and up to 128 GB of unified memory; on 16 October 2026 NVIDIA announced laptops from ASUS, Dell, HP, Lenovo, Microsoft and MSI starting at $2,599. The large shared memory pool lets it loa
+- Is the MacBook Neo enough for local LLMs?
+- Only for very small models. Apple lists the MacBook Neo with 8 GB of unified memory and 60 GB/s of memory bandwidth, and Tom\'s Hardware reports a starting price of $599. The 8 GB is shared with macOS and your apps, so only very small models are realistic; we have not measured the MacBook Neo. For 7
+- Which MacBook Pro is best for running local LLMs?
+- Choose by unified memory first, then by chip. Per Apple, the M6 14-inch tops out at 32 GB, the M5 Pro at 64 GB (up to 307 GB/s) and the M5 Max at 128 GB (up to 614 GB/s). A 70B model at Q4 needs roughly 40-45 GB, so it needs an M5 Pro with 64 GB or an M5 Max; the M5 Max has about twice the memory ba
+- What limits tokens per second on a laptop?
+- Mostly memory bandwidth. Generating each token reads the active model weights from memory once, so the speed is capped at roughly the memory bandwidth divided by the model file size. As arithmetic, a 40 GB model file tops out near 15 tok/s on 614 GB/s (M5 Max) and near 4 tok/s on 170 GB/s (M6); real
+- Does a longer context window use more memory on a laptop?
+- Yes. The KV cache grows with every token of context and sits in memory next to the model. For Qwen3-8B (36 layers, 8 key-value heads and a head dimension of 128 in its Hugging Face configuration) at 16-bit precision, each token needs 2 x 36 x 8 x 128 x 2 bytes, about 144 KiB, so a 32,768-token conte
+- Die meisten Laptop-Empfehlungen für lokale LLMs beginnen bei der GPU und hören dort auch wieder auf. Die Kennzahl, die tatsächlich darüber entscheidet, welches Modell passt, ist der Arbeitsspeicher: VRAM bei einem Windows-Gaming-Laptop oder Unified Memory bei Apple Silicon — und ein Modell, das nich
+- MacBook Pro, ThinkPad, ASUS ROG, Framework 16 — fünf Laptop-Familien für lokale LLMs, eine Regel: nach Speicher kaufen. VRAM oder Unified Memory entscheidet über das passende Modell, nicht der GPU-Name.
+- NVIDIA RTX Spark laptop (up to 128 GB unified memory)
+- Meiste portable Speicherkapazität: Apple MacBook Pro mit großem Unified Memory — größte Modelle, lange Akkulaufzeit
+- Eine der schnelleren 7B-13B-Optionen: Gaming-Laptop (ThinkPad oder ASUS ROG) mit einer NVIDIA-RTX-GPU mit viel VRAM
+- RTX Spark und Ryzen AI Max+
+- **Große Modelle unter Windows: RTX Spark und Ryzen AI Max+.** Seit Oktober 2026 bieten NVIDIA-RTX-Spark-Laptops (bis zu 128 GB Unified Memory, laut NVIDIA ab 2.599 US-Dollar) und AMD-Ryzen-AI-Max+-Laptops (beim HP ZBook Ultra G1a 14 bis zu 96 GB zuweisbar) Windows-Käufern eine Unified-Memory-Option 
+- **NVIDIA RTX Spark / Ryzen-AI-Max+-Laptop:** Unified Memory bis 128 GB unter Windows — die Alternative zum MacBook Pro für Modelle jenseits von 24 GB.
+- So vergleichen sich die fünf Laptop-Familien für lokale LLMs
+- Größte Modelle portabel, lange Akkulaufzeit
+- Eine der schnelleren 7B-13B-Optionen im Netzbetrieb
+- NVIDIA RTX Spark / Ryzen-AI-Max+-Laptop
+- Unified Memory (CPU + GPU gemeinsam), bis 128 GB
+- Kein 8B-Wert; StorageReview: 89,5 Tok/s bei Qwen3.6-35B-A3B (anderer Testaufbau)
+- Große Modelle unter Windows
+- Ab 2.599 US-Dollar (NVIDIA); aktuellen Preis prüfen
+- Ich möchte große Modelle unter Windows statt auf einem Mac
+- NVIDIA-RTX-Spark- oder Ryzen-AI-Max+-Laptop mit 64-128 GB Unified Memory
+- **Neuer Basischip M6:** Laut Apples Ankündigung vom 27. Oktober 2026 startet das 14-Zoll-MacBook-Pro mit M6 bei 1.999 US-Dollar und wird ab dem 6. November 2026 ausgeliefert; Apples Spezifikationen nennen 16, 24 oder 32 GB Unified Memory mit bis zu 170 GB/s, und Apple gibt an, dass die Verarbeitung 
+- **Warum überspringen:** für besonders schnelle 7B-13B-Inferenz im Netzbetrieb ist ein NVIDIA-Gaming-Laptop mit viel VRAM oft schneller; und ein MacBook Pro ist nicht durch den Nutzer reparierbar.
+- **Der Energiemodus zählt:** Computing for Geeks berichtet unter Verweis auf eine öffentliche CUDA-Benchmark-Rangliste, dass ein HP Omen Max 16 mit RTX 5090 bei 140-160 W bis auf 1 bis 4 Prozent an sein Tempo bei 175 W herankam, im 95-W-Modus aber etwa 28 Prozent langsamer war. Prüfen Sie die Energie
+- NVIDIA-RTX-Spark- und Ryzen-AI-Max+-Laptops: Großer Speicher unter Windows
+- **NVIDIA-RTX-Spark-Laptops, seit Oktober 2026 erhältlich, und AMD-Ryzen-AI-Max+-Laptops sind der Windows-Weg zu Modellen, die nicht in eine Laptop-GPU mit 24 GB passen.** Beide teilen sich für CPU und GPU einen gemeinsamen Pool aus Unified Memory, sodass die Modellgröße durch diesen Pool begrenzt wi
+- **Was es ist:** Laut NVIDIA-Ankündigung vom 16. Oktober 2026 kombiniert RTX Spark eine Blackwell-RTX-GPU mit einer Grace-CPU und bis zu 128 GB Unified Memory; die Laptops stammen von ASUS, Dell, HP, Lenovo, Microsoft und MSI. NVIDIA nennt Windows 11 als unterstütztes Betriebssystem und erwähnt für d
+- **Preis:** NVIDIA nennt für Laptops einen Startpreis von 2.599 US-Dollar; Preise und Konfigurationen variieren je nach Region. In der Besprechung von StorageReview kostete das HP OmniBook Ultra 16 mit 128 GB 6.229,99 US-Dollar bei HP.com (Stand 14. Oktober 2026), die Version mit 32 GB 3.199,99 US-Do
+- **Gemessene Geschwindigkeit:** StorageReview maß das HP OmniBook Ultra 16 mit 128 GB (RTX Spark) mit 89,5 Tok/s bei Qwen3.6-35B-A3B und 58,0 Tok/s bei gpt-oss:20b, mit einer eigenen Testumgebung für RTX Spark; die Werte sind nicht mit den übrigen Laptop-Tests vergleichbar.
+- **Alternative Ryzen AI Max+:** Das HP ZBook Ultra G1a 14 mit Ryzen AI Max+ PRO 395 bietet bis zu 96 GB zuweisbaren Unified Memory; StorageReview maß darauf Gemma 3 27B mit 8,96 Tok/s. Das oben beschriebene ASUS ROG Flow Z13 nutzt den Ryzen AI Max+ 395.
+- **Linux:** NVIDIAs Seiten nennen nur Windows 11. Computing for Geeks berichtet, dass ein getesteter RTX-Spark-Laptop unter nativem Linux etwa 79 Prozent langsamer generierte, während das Windows-Subsystem für Linux die Windows-Geschwindigkeit erreichte; das ist ein einzelner Sekundärbericht, prüfen 
+- **Warum verzichten:** Eine Konfiguration mit 128 GB gehört zu den teuersten Laptops dieses Ratgebers (siehe Preise oben), NVIDIA nennt für diese Laptops nur Windows 11, und uns ist kein Benchmark bekannt, der RTX Spark, Ryzen AI Max+ und MacBook Pro M5 Max mit demselben Modell und denselben Einstell
+- Betrachten Sie Geschwindigkeitswerte aus unterschiedlichen Testumgebungen getrennt: Die StorageReview-Werte oben stammen aus verschiedenen Tools und Modellen, sie zeigen also, was jeder Laptop leistet, nicht welcher schneller ist.
+- **Grafikmodul (RTX 5070):** Framework bietet für das Laptop 16 das RTX-5070-Modul mit 8 GB oder 12 GB GDDR7 an (bis 100 W TGP); im deutschen Framework-Shop stand es am 18. Dezember 2026 mit 779 € bzw. 1.329 € inklusive MwSt. gelistet und war ausverkauft.
+- **Mixture-of-Experts-Modelle (etwa 21-22 GB bei Q4):** Ein Modell wie Qwen3.6-35B-A3B hat eine Q4_K_M-Datei von etwa 21-22 GB; planen Sie bei kurzem Kontext 24 GB VRAM oder Unified Memory ein und für Reserve etwa 32 GB (Drittanbieter-Rechner; Schätzungen, keine Qwen-Angaben). Das ist zu viel für ein
+- [NVIDIA RTX Spark PCs Available Today](https://nvidianews.nvidia.com/news/nvidia-rtx-spark-pcs-available-today-a-new-beginning-for-windows-pcs) — NVIDIA-Pressemitteilung vom 16. Oktober 2026: Laptop-Hersteller, bis zu 128 GB Unified Memory, ab 2.599 US-Dollar, Windows.
+- [Apple debuts M5 Pro and M5 Max](https://www.apple.com/newsroom/2026/03/apple-debuts-m5-pro-and-m5-max-to-supercharge-the-most-demanding-pro-workflows/) — Apple Newsroom, 3. März 2026: bis zu 64 GB und 307 GB/s (M5 Pro), bis zu 128 GB und 614 GB/s (M5 Max).
+- [StorageReview: Best laptops for local AI](https://www.storagereview.com/best/laptops-local-ai) — im Labor getestete Laptops mit Tok/s und Preisen (aktualisiert am 12. November 2026).
+- [Framework Laptop 16 RTX 5070 graphics module](https://frame.work/products/laptop16-graphics-module-nvidia-geforce-rtx-5070) — offizielle Listung der 8-GB- und 12-GB-Module.
+- [MacBook Neo technical specifications](https://www.apple.com/macbook-neo/specs/) — Apple: 8 GB Unified Memory.
+- [Apple MacBook Neo review (Tom\'s Hardware)](https://www.tomshardware.com/laptops/macbooks/apple-macbook-neo-a18-pro-review) — Testbericht mit Startpreis von 599 US-Dollar.
+- [Best Laptops for Local LLMs (Computing for Geeks)](https://computingforgeeks.com/best-laptop-for-local-llm/) — unabhängiger Ratgeber mit Modell-Speicher-Tabelle, bandbreitenbasierter Geschwindigkeitstabelle und Hinweisen zum Energiemodus.
+- [Apple introduces the new 14-inch MacBook Pro with M6](https://www.apple.com/newsroom/2026/10/apple-introduces-the-new-14-inch-macbook-pro-with-m6/) — Apple Newsroom, 27. Oktober 2026: M6-Chip, Startpreis 1.999 US-Dollar, 16 GB Unified Memory als Einstieg.
+- Das hängt von Ihrer Priorität ab. Ein MacBook Pro teilt einen einzigen Unified-Memory-Pool zwischen CPU und GPU, sodass es größere Modelle aufnimmt, weitaus effizienter arbeitet und im Akkubetrieb nutzbar bleibt. Ein Gaming-Laptop mit einer NVIDIA-RTX-GPU mit viel VRAM führt 7B-13B-Modelle oft schne
+- Ein DRAM-Mangel, ausgelöst dadurch, dass Speicherhersteller Kapazitäten in KI-Rechenzentren verlagern, hat die Laptop-Preise im Verlauf von 2026 nach oben getrieben. Notebookcheck nennt Preiserhöhungen von grob 15-30 Prozent bei einzelnen Modellen von Dell, Lenovo, Acer und ASUS, und einige Analyste
+- Häufig ja. Für mittelständische Unternehmen ist ein Laptop für lokale LLMs oft die pragmatischste Einstiegslösung in KI: Die einmaligen Anschaffungskosten ersetzen laufende Cloud-API-Gebühren, sensible Mandanten-, Kunden- oder Produktionsdaten können lokal verarbeitet werden, sofern keine Tools Date
+- Was ist ein NVIDIA-RTX-Spark-Laptop, und eignet er sich für lokale LLMs?
+- RTX Spark ist NVIDIAs Windows-Plattform für Laptops und Desktops, die eine Blackwell-RTX-GPU mit einer Grace-CPU und bis zu 128 GB Unified Memory kombiniert; NVIDIA kündigte am 16. Oktober 2026 Laptops von ASUS, Dell, HP, Lenovo, Microsoft und MSI ab 2.599 US-Dollar an. Der große gemeinsame Speicher
+- Reicht das MacBook Neo für lokale LLMs?
+- Nur für sehr kleine Modelle. Apple nennt für das MacBook Neo 8 GB Unified Memory und 60 GB/s Speicherbandbreite, Tom\'s Hardware nennt einen Startpreis von 599 US-Dollar. Die 8 GB teilen sich macOS und Ihre Apps, daher sind nur sehr kleine Modelle realistisch; wir haben das MacBook Neo nicht gemesse
+- Welches MacBook Pro eignet sich am besten für lokale LLMs?
+- Wählen Sie zuerst nach Unified Memory, dann nach Chip. Laut Apple reicht das 14-Zoll-Modell mit M6 bis 32 GB, der M5 Pro bis 64 GB (bis zu 307 GB/s) und der M5 Max bis 128 GB (bis zu 614 GB/s). Ein 70B-Modell bei Q4 braucht grob 40-45 GB, passt also auf einen M5 Pro mit 64 GB oder einen M5 Max; der 
+- Was begrenzt die Tokens pro Sekunde bei einem Laptop?
+- Vor allem die Speicherbandbreite. Für jedes erzeugte Token werden die aktiven Modellgewichte einmal aus dem Speicher gelesen, daher ist die Geschwindigkeit grob auf die Speicherbandbreite geteilt durch die Modelldateigröße begrenzt. Rechnerisch erreicht eine 40-GB-Modelldatei höchstens etwa 15 Tok/s
+- Braucht ein längeres Kontextfenster auf dem Laptop mehr Speicher?
+- Ja. Der KV-Cache wächst mit jedem Token Kontext und liegt neben dem Modell im Speicher. Bei Qwen3-8B (laut Hugging-Face-Konfiguration 36 Schichten, 8 Key-Value-Köpfe und Kopfdimension 128) mit 16-Bit-Genauigkeit braucht jedes Token 2 x 36 x 8 x 128 x 2 Byte, also etwa 144 KiB; ein Kontext von 32.768
+- La plupart des conseils sur les ordinateurs portables pour LLM locaux commencent par le GPU et s\'arrêtent là. Le chiffre qui décide réellement du modèle qui tient, c\'est la mémoire : la VRAM sur un portable de jeu Windows, ou la mémoire unifiée sur Apple Silicon — et un modèle qui ne tient pas en 
+- MacBook Pro, ThinkPad, ASUS ROG, Framework 16 — cinq familles de portables pour LLM locaux, une règle : acheter pour la mémoire. La VRAM ou la mémoire unifiée décide du modèle qui tient, pas le nom du GPU.
+- NVIDIA RTX Spark laptop (up to 128 GB unified memory)
+- Le plus de mémoire portable : Apple MacBook Pro à grande mémoire unifiée — plus grands modèles, longue autonomie
+- RTX Spark et Ryzen AI Max+
+- **Parmi les plus rapides en 7B-13B : un portable de jeu NVIDIA à forte VRAM.** Une station de travail Lenovo ThinkPad ou un portable ASUS ROG équipé d\'un GPU RTX figure parmi les options les plus rapides pour les modèles 7B-13B une fois branché, selon le GPU exact et le refroidissement. Les GPU de 
+- **Grands modèles sous Windows : RTX Spark et Ryzen AI Max+.** Depuis octobre 2026, les portables NVIDIA RTX Spark (jusqu\'à 128 Go de mémoire unifiée, à partir de 2 599 $ US selon NVIDIA) et AMD Ryzen AI Max+ (jusqu\'à 96 Go attribuables sur le HP ZBook Ultra G1a 14) offrent aux acheteurs Windows un
+- **Portable NVIDIA RTX Spark / Ryzen AI Max+ :** mémoire unifiée jusqu\'à 128 Go sous Windows — l\'alternative au MacBook Pro pour les modèles au-delà de 24 Go.
+- Comment les cinq familles de portables se comparent pour les LLM locaux
+- Plus grands modèles de façon portable, longue autonomie
+- Portable NVIDIA RTX Spark / Ryzen AI Max+
+- Mémoire unifiée (CPU + GPU partagés), jusqu\'à 128 Go
+- Pas de valeur 8B ; StorageReview : 89.5 tok/s avec Qwen3.6-35B-A3B (autre suite de tests)
+- Grands modèles sous Windows
+- À partir de 2 599 $ US (NVIDIA) ; vérifier le prix actuel
+- Je veux de grands modèles sous Windows plutôt que sur un Mac
+- Portable NVIDIA RTX Spark ou Ryzen AI Max+ avec 64-128 Go de mémoire unifiée
+- **Nouvelle puce d\'entrée M6 :** selon l\'annonce d\'Apple du 27 octobre 2026, le MacBook Pro 14 pouces avec M6 démarre à 1 999 $ US et est livré à partir du 6 novembre 2026 ; les caractéristiques d\'Apple indiquent 16, 24 ou 32 Go de mémoire unifiée jusqu\'à 170 Go/s, et Apple annonce un traitement
+- **Le mode d\'alimentation compte :** Computing for Geeks rapporte, en citant un classement public de benchmarks CUDA, qu\'un HP Omen Max 16 avec RTX 5090 décodait à 1 à 4 pour cent de sa vitesse à 175 W entre 140 et 160 W, mais environ 28 pour cent plus lentement en mode 95 W. Vérifiez le réglage d\
+- Portables NVIDIA RTX Spark et Ryzen AI Max+ : beaucoup de mémoire sous Windows
+- **Les portables NVIDIA RTX Spark, en vente depuis octobre 2026, et les portables AMD Ryzen AI Max+ sont la voie Windows vers les modèles qui ne tiennent pas dans un GPU de portable de 24 Go.** Les deux partagent un seul pool de mémoire unifiée entre le CPU et le GPU : la taille du modèle est limitée
+- **De quoi s\'agit-il :** selon l\'annonce de NVIDIA du 16 octobre 2026, RTX Spark associe un GPU Blackwell RTX et un CPU Grace avec jusqu\'à 128 Go de mémoire unifiée ; les portables viennent d\'ASUS, Dell, HP, Lenovo, Microsoft et MSI. NVIDIA indique Windows 11 comme système pris en charge et ne me
+- **Prix :** NVIDIA annonce des portables à partir de 2 599 $ US, les prix et configurations variant selon les régions. Dans le test de StorageReview, le HP OmniBook Ultra 16 avec 128 Go coûtait 6 229,99 $ US sur HP.com (au 14 octobre 2026), et la version 32 Go 3 199,99 $ US.
+- **Vitesse mesurée :** StorageReview a mesuré le HP OmniBook Ultra 16 de 128 Go (RTX Spark) à 89.5 tok/s avec Qwen3.6-35B-A3B et 58.0 tok/s avec gpt-oss:20b, selon sa propre suite de tests RTX Spark ; ces chiffres ne sont pas comparables à ses autres tests de portables.
+- **Alternative Ryzen AI Max+ :** le HP ZBook Ultra G1a 14 avec Ryzen AI Max+ PRO 395 offre jusqu\'à 96 Go de mémoire unifiée attribuable ; StorageReview y a mesuré Gemma 3 27B à 8.96 tok/s. L\'ASUS ROG Flow Z13 évoqué plus haut utilise le Ryzen AI Max+ 395.
+- **Linux :** les pages de NVIDIA n\'indiquent que Windows 11. Computing for Geeks rapporte qu\'un portable RTX Spark testé décodait environ 79 pour cent plus lentement sous Linux natif, tandis que le sous-système Windows pour Linux égalait la vitesse de Windows ; il s\'agit d\'un seul rapport seconda
+- **Pourquoi s\'en passer :** une configuration de 128 Go figure parmi les portables les plus chers de ce guide (voir les prix ci-dessus), NVIDIA n
+- avons trouvé aucun benchmark comparant RTX Spark, Ryzen AI Max+ et MacBook Pro M5 Max avec le même modèle et les mêmes réglages.
+- Considérez séparément les vitesses issues de suites de tests différentes : les chiffres de StorageReview ci-dessus proviennent d\'outils et de modèles différents ; ils montrent ce que chaque portable peut faire, pas lequel est le plus rapide.
+- **Module graphique (RTX 5070) :** Framework vend pour le Laptop 16 un module RTX 5070 de 8 Go ou 12 Go de GDDR7 (jusqu\'à 100 W de TGP) ; sur la boutique allemande de Framework, il était affiché à 779 € et 1 329 € TVA comprise, et épuisé, le 18 décembre 2026.
+- **Modèles à mélange d\'experts (environ 21-22 Go en Q4) :** un modèle comme Qwen3.6-35B-A3B a un fichier Q4_K_M d\'environ 21-22 Go ; prévoyez 24 Go de VRAM ou de mémoire unifiée avec un contexte court et environ 32 Go pour avoir de la marge (calculateurs tiers ; estimations, pas des chiffres de Qwe
+- [NVIDIA RTX Spark PCs Available Today](https://nvidianews.nvidia.com/news/nvidia-rtx-spark-pcs-available-today-a-new-beginning-for-windows-pcs) — communiqué de NVIDIA du 16 octobre 2026 : fabricants de portables, jusqu\'à 128 Go de mémoire unifiée, à partir de 2 599 $ US, Windows.
+- [Apple debuts M5 Pro and M5 Max](https://www.apple.com/newsroom/2026/03/apple-debuts-m5-pro-and-m5-max-to-supercharge-the-most-demanding-pro-workflows/) — Apple Newsroom, 3 mars 2026 : jusqu\'à 64 Go et 307 Go/s (M5 Pro), jusqu\'à 128 Go et 614 Go/s (M5 Max).
+- [StorageReview: Best laptops for local AI](https://www.storagereview.com/best/laptops-local-ai) — portables testés en laboratoire avec tok/s et prix (mis à jour le 12 novembre 2026).
+- [Framework Laptop 16 RTX 5070 graphics module](https://frame.work/products/laptop16-graphics-module-nvidia-geforce-rtx-5070) — fiche officielle des modules de 8 Go et 12 Go.
+- [MacBook Neo technical specifications](https://www.apple.com/macbook-neo/specs/) — Apple : 8 Go de mémoire unifiée.
+- [Apple MacBook Neo review (Tom\'s Hardware)](https://www.tomshardware.com/laptops/macbooks/apple-macbook-neo-a18-pro-review) — test avec prix de départ de 599 $ US.
+- [Best Laptops for Local LLMs (Computing for Geeks)](https://computingforgeeks.com/best-laptop-for-local-llm/) — guide indépendant avec tableau modèle-mémoire, tableau de vitesse selon la bande passante et notes sur le mode d\'alimentation.
+- [Apple introduces the new 14-inch MacBook Pro with M6](https://www.apple.com/newsroom/2026/10/apple-introduces-the-new-14-inch-macbook-pro-with-m6/) — Apple Newsroom, 27 octobre 2026 : puce M6, prix de départ 1 999 $ US, 16 Go de mémoire unifiée au minimum.
+- Une pénurie de DRAM, due au fait que les fabricants de mémoire réorientent leur capacité vers les centres de données d\'IA, a fait grimper les prix des portables tout au long de 2026. Notebookcheck fait état de hausses d\'environ 15 à 30 % sur certains modèles Dell, Lenovo, Acer et ASUS, et certains
+- Qu\'est-ce qu\'un portable NVIDIA RTX Spark, et convient-il aux LLM locaux ?
+- RTX Spark est la plateforme Windows de NVIDIA pour portables et ordinateurs de bureau, qui associe un GPU Blackwell RTX et un CPU Grace avec jusqu\'à 128 Go de mémoire unifiée ; NVIDIA a annoncé le 16 octobre 2026 des portables d\'ASUS, Dell, HP, Lenovo, Microsoft et MSI à partir de 2 599 $ US. Le g
+- Le MacBook Neo suffit-il pour les LLM locaux ?
+- Seulement pour de très petits modèles. Apple indique 8 Go de mémoire unifiée et 60 Go/s de bande passante pour le MacBook Neo, et Tom\'s Hardware cite un prix de départ de 599 $ US. Ces 8 Go sont partagés avec macOS et vos applications, donc seuls de très petits modèles sont réalistes ; nous n\'avon
+- Quel MacBook Pro choisir pour faire tourner des LLM en local ?
+- Choisissez d\'abord selon la mémoire unifiée, puis selon la puce. D\'après Apple, le modèle 14 pouces M6 monte à 32 Go, le M5 Pro à 64 Go (jusqu\'à 307 Go/s) et le M5 Max à 128 Go (jusqu\'à 614 Go/s). Un modèle 70B en Q4 demande environ 40-45 Go : il faut donc un M5 Pro de 64 Go ou un M5 Max ; le M5
+- Qu\'est-ce qui limite les tokens par seconde sur un portable ?
+- Surtout la bande passante mémoire. Pour chaque token généré, les poids actifs du modèle sont lus une fois en mémoire ; la vitesse est donc plafonnée à peu près à la bande passante divisée par la taille du fichier du modèle. En calcul, un fichier de 40 Go plafonne vers 15 tok/s à 614 Go/s (M5 Max) et
+- Une fenêtre de contexte plus longue consomme-t-elle plus de mémoire sur un portable ?
+- Oui. Le cache KV grandit avec chaque token de contexte et se trouve en mémoire à côté du modèle. Pour Qwen3-8B (36 couches, 8 têtes clé-valeur et une dimension de tête de 128 selon sa configuration Hugging Face) en précision 16 bits, chaque token demande 2 x 36 x 8 x 128 x 2 octets, soit environ 144
+- ローカルLLMノートPCおすすめ：Mac・ThinkPad
+- ローカルLLM向けのノートパソコン選びのアドバイスの多くは、GPUから始まってそこで終わってしまいます。どのモデルが収まるかを実際に決める数値はメモリです。WindowsゲーミングノートパソコンであればVRAM、Apple Siliconであればunified memoryであり、メモリに収まらないモデルは読み込みに失敗するか、スワップに頼って這うように遅くなります。本ガイドでは、3つの購入スタイルにわたって5つのノートパソコン系統を比較します。携帯できる筐体で最大のメモリを得るためのApple MacBook Pro、NVIDIA GPUの速度を求めるためのLenovo ThinkPadまた
+- ローカルLLM向けノートPCのおすすめ：MacBook Pro M5 Pro/Max、ThinkPad、ASUS ROG、Framework 16。RAM・VRAM・unified memoryを購入スタイル別に比較。
+- MacBook Pro、ThinkPad、ASUS ROG、Framework 16 — ローカルLLM向けの5つのノートパソコン系統、ルールは1つ：メモリで選ぶ。どのモデルが収まるかを決めるのはGPU名ではなく、VRAMまたはunified memoryです。
+- NVIDIA RTX Spark laptop (up to 128 GB unified memory)
+- **Windowsで大きなモデルを動かす：RTX SparkとRyzen AI Max+。** 2026年10月以降、NVIDIA RTX Sparkノート（最大128 GBのunified memory、NVIDIAによると$2,599から）とAMD Ryzen AI Max+ノート（HP ZBook Ultra G1a 14では最大96 GBを割り当て可能）が、24 GBのノートPC用VRAMに収まらないモデル向けのunified memoryという選択肢をWindowsユーザーに提供しています。
+- **NVIDIA RTX Spark / Ryzen AI Max+ ノートPC：** Windowsで最大128 GBのunified memory — 24 GBを超えるモデル向けのMacBook Proの代替です。
+- ローカルLLM向けに5つのノートパソコン系統を比較する
+- NVIDIA RTX Spark / Ryzen AI Max+ ノートPC
+- unified memory（CPU+GPU共有）、最大128 GB
+- 8Bの値なし。StorageReview：Qwen3.6-35B-A3Bで89.5 tok/s（別のテスト条件）
+- $2,599から（NVIDIA）；現在の価格を確認
+- Macではなく、Windowsで大きなモデルを動かしたい
+- 64〜128 GBのunified memoryを備えたNVIDIA RTX SparkまたはRyzen AI Max+ノートPC
+- **新しいベースチップM6：** Appleの2026年10月27日の発表によると、M6搭載の14インチMacBook Proは$1,999からで、2026年11月6日から出荷されます。Appleの仕様では、unified memoryは16・24・32 GBで最大170 GB/s、LLMのプロンプト処理はM5搭載の14インチモデルより最大1.3倍高速とされています（Apple自身のテスト）。32 GBを超える場合は、引き続きM5 Pro（最大64 GB）またはM5 Max（最大128 GB）を選びます。
+- **見送る理由：** 電源接続で可能な限り速い7B～13B推論には、VRAMの大きいNVIDIAゲーミングノートパソコンの方が速い傾向があり（GPUと冷却により異なります）、またMacBook Proはユーザー自身が修理できません。
+- **電源モードも影響します：** Computing for Geeksは、公開されているCUDAベンチマークの一覧を引用し、RTX 5090搭載のHP Omen Max 16が140〜160 Wで175 W時の速度の1〜4%以内に収まった一方、95 Wモードでは約28%遅くなったと報告しています。速度を比較する前に、ノートPCの電源設定を確認してください。
+- NVIDIA RTX SparkとRyzen AI Max+搭載ノートPC：Windowsで大容量メモリ
+- **2026年10月に発売されたNVIDIA RTX Sparkノートと、AMD Ryzen AI Max+ノートは、24 GBのノートPC用GPUに収まらないモデルを動かすためのWindows側の選択肢です。** どちらもCPUとGPUで1つのunified memoryプールを共有するため、モデルのサイズは別個のVRAM値ではなく、このプールによって制限されます。
+- **概要：** NVIDIAの2026年10月16日の発表によると、RTX SparkはBlackwell RTX GPUとGrace CPUを組み合わせ、最大128 GBのunified memoryを備えます。ノートはASUS、Dell、HP、Lenovo、Microsoft、MSIから登場しています。NVIDIAは対応OSとしてWindows 11を挙げており、これらのノートについてLinuxには触れていません。
+- **価格：** NVIDIAはノートの開始価格を$2,599としており、価格と構成は地域によって異なります。StorageReviewのレビューでは、128 GBのHP OmniBook Ultra 16はHP.comで$6,229.99（2026年10月14日時点）、32 GB版は$3,199.99でした。
+- **実測速度：** StorageReviewは、128 GBのHP OmniBook Ultra 16（RTX Spark）でQwen3.6-35B-A3Bを89.5 tok/s、gpt-oss:20bを58.0 tok/sと計測しました。RTX Spark用の独自テストスイートによるもので、他のノートPCのテストとは比較できません。
+- **Ryzen AI Max+という選択肢：** Ryzen AI Max+ PRO 395搭載のHP ZBook Ultra G1a 14は、最大96 GBの割り当て可能なunified memoryを備えます。StorageReviewはこの機種でGemma 3 27Bを8.96 tok/sと計測しました。上で紹介したASUS ROG Flow Z13もRyzen AI Max+ 395を搭載しています。
+- **Linux：** NVIDIAのページが挙げているのはWindows 11のみです。Computing for Geeksは、テストされたRTX Sparkノートが、ネイティブLinuxでは約79%遅くデコードした一方、Windows Subsystem for LinuxではWindowsと同等だったと報告しています。これは単一の二次情報なので、Linux環境を計画する前に対応状況を確認してください。
+- **見送る理由：** 128 GB構成は本ガイドの中でも特に高価なノートPCに入ること（上記の価格を参照）、NVIDIAがこれらのノートPCで案内しているのはWindows 11のみであること、そしてRTX Spark・Ryzen AI Max+・MacBook Pro M5 Maxを同じモデル・同じ設定で比較したベンチマークを私たちは確認できていないことです。
+- 異なるテストスイートの速度は別々に扱ってください。上記のStorageReviewの数値はツールもモデルも異なるため、各ノートPCに何ができるかを示すもので、どれが速いかを示すものではありません。
+- **グラフィックスモジュール（RTX 5070）：** FrameworkはLaptop 16向けに、8 GBまたは12 GBのGDDR7を備えたRTX 5070モジュール（最大100 W TGP）を販売しています。2026年12月18日時点で、ドイツのFrameworkストアでは税込779 €と1,329 €で掲載され、売り切れでした。
+- **Mixture-of-Experts（MoE）モデル（Q4で約21〜22 GB）：** Qwen3.6-35B-A3Bのようなモデルは、Q4_K_Mのファイルが約21〜22 GBです。短いコンテキストなら24 GBのVRAMまたはunified memory、余裕を持たせるなら約32 GBを見込んでください（第三者の計算ツールによる推定で、Qwenの公表値ではありません）。16 GBのノートPCには大きすぎ、24 GBのRTX 5090ノートはぎりぎりで、48 GB以上のunified memoryを持つMacやRTX Sparkノートなら余裕を持って収まります（コンテキストが長くなると3
+- [NVIDIA RTX Spark PCs Available Today](https://nvidianews.nvidia.com/news/nvidia-rtx-spark-pcs-available-today-a-new-beginning-for-windows-pcs) — NVIDIAの2026年10月16日のプレスリリース：ノートPCメーカー、最大128 GBのunified memory、$2,599から、Windows。
+- [Apple debuts M5 Pro and M5 Max](https://www.apple.com/newsroom/2026/03/apple-debuts-m5-pro-and-m5-max-to-supercharge-the-most-demanding-pro-workflows/) — Apple Newsroom、2026年3月3日：M5 Proは最大64 GB・307 GB/s、M5 Maxは最大128 GB・614 GB/s。
+- [StorageReview: Best laptops for local AI](https://www.storagereview.com/best/laptops-local-ai) — tok/sと価格付きのラボテスト済みノートPC（2026年11月12日更新）。
+- [Framework Laptop 16 RTX 5070 graphics module](https://frame.work/products/laptop16-graphics-module-nvidia-geforce-rtx-5070) — 8 GBと12 GBモジュールの公式掲載ページ。
+- [MacBook Neo technical specifications](https://www.apple.com/macbook-neo/specs/) — Apple：unified memory 8 GB。
+- [Apple MacBook Neo review (Tom\'s Hardware)](https://www.tomshardware.com/laptops/macbooks/apple-macbook-neo-a18-pro-review) — 開始価格$599を伝えるレビュー。
+- [Best Laptops for Local LLMs (Computing for Geeks)](https://computingforgeeks.com/best-laptop-for-local-llm/) — モデルとメモリの対応表、帯域幅に基づく速度表、電源モードの注記を含む独立ガイド。
+- [Apple introduces the new 14-inch MacBook Pro with M6](https://www.apple.com/newsroom/2026/10/apple-introduces-the-new-14-inch-macbook-pro-with-m6/) — Apple Newsroom、2026年10月27日：M6チップ、開始価格$1,999、unified memoryは16 GBから。
+- メモリメーカーがAIデータセンター向けに生産能力を振り向けたことによるDRAM不足で、2026年を通じてノートパソコンの価格が上昇しています。Notebookcheckの報道では、Dell、Lenovo、Acer、ASUSの一部のモデルでおよそ15～30%の値上げが伝えられており、一部のアナリストは供給の逼迫が2027年まで続くと見ています。どのモデルが収まるかを決めるのはメモリの仕様なので、他のアップグレードよりも必要なメモリを優先し、購入前にリアルタイムの価格を確認してください。
+- NVIDIA RTX Sparkノートとは何ですか？ローカルLLMに向いていますか？
+- RTX Sparkは、Blackwell RTX GPUとGrace CPU、最大128 GBのunified memoryを組み合わせた、NVIDIAのノートPC・デスクトップ向けWindowsプラットフォームです。NVIDIAは2026年10月16日に、ASUS、Dell、HP、Lenovo、Microsoft、MSIのノートを$2,599からと発表しました。共有メモリプールが大きいため、24 GBのノートPC用GPUに収まらないモデルも読み込めます。StorageReviewは128 GBのHP OmniBook Ultra 16でQwen3.6-35B-A3Bを89.5 tok/sと計
+- MacBook NeoはローカルLLMに十分ですか？
+- 非常に小さなモデルに限られます。AppleはMacBook Neoのunified memoryを8 GB、メモリ帯域幅を60 GB/sとしており、Tom\'s Hardwareは開始価格を$599と伝えています。この8 GBはmacOSやアプリと共有されるため、現実的なのは非常に小さなモデルだけです。MacBook Neoは私たちでは計測していません。7B〜13Bのモデルには16〜24 GB以上を選んでください。
+- ローカルLLMに最適なMacBook Proはどれですか？
+- まずunified memory、次にチップで選びます。Appleによると、M6搭載の14インチは最大32 GB、M5 Proは最大64 GB（最大307 GB/s）、M5 Maxは最大128 GB（最大614 GB/s）です。70BモデルのQ4は約40〜45 GBを必要とするため、64 GBのM5 ProかM5 Maxが必要で、M5 Maxはメモリ帯域幅が約2倍あり、一般に生成が速くなります。購入後にメモリは増設できないため、予算の許す最大構成を選んでください。
+- ノートPCで1秒あたりのトークン数を決めるものは何ですか？
+- 主にメモリ帯域幅です。1トークンを生成するたびに、アクティブなモデルの重みをメモリから1回読み込むため、速度はおおむねメモリ帯域幅÷モデルのファイルサイズで頭打ちになります。計算上、40 GBのモデルファイルは614 GB/s（M5 Max）で約15 tok/s、170 GB/s（M6）で約4 tok/sが上限で、実際の速度はそれより低くなります。そのため、GPUの演算性能そのものよりも、高帯域のメモリや、トークンごとにアクティブなエキスパートだけを読むMixture-of-Expertsモデルのほうが重要です。
+- コンテキストを長くすると、ノートPCではメモリをより多く使いますか？
+- はい。KVキャッシュはコンテキストのトークンごとに増え、モデルと並んでメモリに載ります。Qwen3-8B（Hugging Faceの設定では36層、8個のキー・バリューヘッド、ヘッド次元128）を16ビット精度で使う場合、1トークンあたり2 x 36 x 8 x 128 x 2バイト、約144 KiBが必要で、32,768トークンのコンテキストではモデルの重みに加えて約4.5 GiBが必要です。コンテキスト長を伸ばすときは、メモリに余裕を持たせてください。
+- 大多数关于本地大语言模型笔记本的建议都从 GPU 说起，也止于 GPU。真正决定哪个模型能装下的数字是内存：Windows 游戏本上的 VRAM，或 Apple Silicon 上的统一内存——装不进内存的模型要么加载失败，要么靠交换分区慢得像爬。本指南按三种购买取向对比五个笔记本系列：追求便携机身中最大内存的 Apple MacBook Pro，追求 NVIDIA GPU 速度的 Lenovo ThinkPad 或 ASUS ROG 游戏本，以及追求可维修与可升级的 Framework Laptop 16。受散热限制，便携机型的运行速度通常比搭载同款芯片的台式机慢 20-30%。2026 年
+- MacBook Pro、ThinkPad、ASUS ROG、Framework 16——五个运行本地大语言模型的笔记本系列，一条准则：按内存选购。决定能装下哪个模型的是 VRAM 或统一内存，而非 GPU 名称。
+- NVIDIA RTX Spark laptop (up to 128 GB unified memory)
+- RTX Spark 与 Ryzen AI Max+
+- **Windows 上的大模型：RTX Spark 与 Ryzen AI Max+。** 自 2026 年 10 月起，NVIDIA RTX Spark 笔记本（统一内存最高 128 GB，据 NVIDIA 称 $2,599 起）和 AMD Ryzen AI Max+ 笔记本（HP ZBook Ultra G1a 14 最高可分配 96 GB）为 Windows 用户提供了统一内存方案，用于装不进 24 GB 笔记本 VRAM 的模型。
+- **NVIDIA RTX Spark / Ryzen AI Max+ 笔记本：** Windows 上最高 128 GB 统一内存——超过 24 GB 的模型可替代 MacBook Pro。
+- NVIDIA RTX Spark / Ryzen AI Max+ 笔记本
+- 统一内存（CPU + GPU 共用），最高 128 GB
+- 无 8B 数据；StorageReview：Qwen3.6-35B-A3B 上 89.5 tok/s（测试条件不同）
+- 我想在 Windows 而不是 Mac 上运行大模型
+- 配备 64-128 GB 统一内存的 NVIDIA RTX Spark 或 Ryzen AI Max+ 笔记本
+- **新的入门芯片 M6：** 据 Apple 2026 年 10 月 27 日的发布，搭载 M6 的 14 英寸 MacBook Pro 起售价 $1,999，自 2026 年 11 月 6 日起发货；Apple 的规格列出 16、24 或 32 GB 统一内存，带宽最高 170 GB/s，并称其 LLM 提示词处理速度最高比搭载 M5 的 14 英寸机型快 1.3 倍（Apple 自行测试）。需要超过 32 GB 时，仍须选择 M5 Pro（最高 64 GB）或 M5 Max（最高 128 GB）。
+- **电源模式很重要：** Computing for Geeks 引用公开的 CUDA 基准排行榜报告称，搭载 RTX 5090 的 HP Omen Max 16 在 140-160 W 下的解码速度与 175 W 时相差 1% 至 4%，但在 95 W 模式下慢了约 28%。比较速度前，请先确认笔记本的电源设置。
+- NVIDIA RTX Spark 与 Ryzen AI Max+ 笔记本：Windows 上的大内存方案
+- **自 2026 年 10 月起上市的 NVIDIA RTX Spark 笔记本，以及 AMD Ryzen AI Max+ 笔记本，是在 Windows 上运行装不进 24 GB 笔记本 GPU 的模型的途径。** 两者都让 CPU 和 GPU 共用同一块统一内存，因此模型大小受这块内存限制，而不是受单独的 VRAM 数值限制。
+- **是什么：** 根据 NVIDIA 2026 年 10 月 16 日的发布，RTX Spark 将 Blackwell RTX GPU 与 Grace CPU 结合，统一内存最高 128 GB；笔记本来自华硕、戴尔、惠普、联想、微软和 MSI。NVIDIA 列出的支持系统为 Windows 11，未提及这些笔记本支持 Linux。
+- **价格：** NVIDIA 称笔记本起售价为 $2,599，价格与配置因地区而异。在 StorageReview 的评测中，128 GB 的 HP OmniBook Ultra 16 在 HP.com 上售价 $6,229.99（截至 2026 年 10 月 14 日），32 GB 版本为 $3,199.99。
+- **实测速度：** StorageReview 在 128 GB 的 HP OmniBook Ultra 16（RTX Spark）上测得 Qwen3.6-35B-A3B 为 89.5 tok/s，gpt-oss:20b 为 58.0 tok/s，使用的是其专为 RTX Spark 设计的测试套件，数据与其他笔记本测试不可直接比较。
+- **Ryzen AI Max+ 的选择：** 搭载 Ryzen AI Max+ PRO 395 的 HP ZBook Ultra G1a 14 最高提供 96 GB 可分配统一内存；StorageReview 在其上测得 Gemma 3 27B 为 8.96 tok/s。上文介绍的华硕 ROG Flow Z13 同样采用 Ryzen AI Max+ 395。
+- **Linux：** NVIDIA 的页面只列出 Windows 11。Computing for Geeks 报告称，一台受测的 RTX Spark 笔记本在原生 Linux 下解码速度慢了约 79%，而 Windows Subsystem for Linux 与 Windows 速度相当；这只是单一的二手报道，因此在规划 Linux 环境前请先确认是否受支持。
+- **为什么不选：** 128 GB 配置属于本指南中最贵的笔记本之一（见上文价格），NVIDIA 对这些笔记本仅列出 Windows 11，而且我们没有找到用同一模型、同一设置对比 RTX Spark、Ryzen AI Max+ 和 MacBook Pro M5 Max 的基准测试。
+- 请把不同测试套件得出的速度分开看待：上文 StorageReview 的数字来自不同的工具和模型，只能说明每台笔记本能做到什么，不能说明哪台更快。
+- **显卡模块（RTX 5070）：** Framework 为 Laptop 16 提供 8 GB 或 12 GB GDDR7 的 RTX 5070 模块（最高 100 W TGP）；2026 年 12 月 18 日，Framework 德国商店将其标价为含税 779 € 和 1,329 €，并显示已售罄。
+- **混合专家（MoE）模型（Q4 下约 21-22 GB）：** 像 Qwen3.6-35B-A3B 这样的模型，Q4_K_M 文件约 21-22 GB；上下文较短时请预留 24 GB VRAM 或统一内存，想要余量则约 32 GB（第三方计算器的估算值，并非 Qwen 官方数据）。这超出了 16 GB 笔记本的能力；24 GB 的 RTX 5090 笔记本处于临界，48 GB 及以上统一内存的 Mac 或 RTX Spark 笔记本可以从容容纳（上下文变长后 32 GB 会比较紧张）。
+- [NVIDIA RTX Spark PCs Available Today](https://nvidianews.nvidia.com/news/nvidia-rtx-spark-pcs-available-today-a-new-beginning-for-windows-pcs) — NVIDIA 2026 年 10 月 16 日新闻稿：笔记本厂商、统一内存最高 128 GB、$2,599 起、Windows。
+- [Apple debuts M5 Pro and M5 Max](https://www.apple.com/newsroom/2026/03/apple-debuts-m5-pro-and-m5-max-to-supercharge-the-most-demanding-pro-workflows/) — Apple 新闻中心，2026 年 3 月 3 日：M5 Pro 最高 64 GB、307 GB/s，M5 Max 最高 128 GB、614 GB/s。
+- [StorageReview: Best laptops for local AI](https://www.storagereview.com/best/laptops-local-ai) — 经实验室测试的笔记本，含 tok/s 与价格（2026 年 11 月 12 日更新）。
+- [Framework Laptop 16 RTX 5070 graphics module](https://frame.work/products/laptop16-graphics-module-nvidia-geforce-rtx-5070) — 8 GB 与 12 GB 模块的官方页面。
+- [MacBook Neo technical specifications](https://www.apple.com/macbook-neo/specs/) — Apple：8 GB 统一内存。
+- [Apple MacBook Neo review (Tom\'s Hardware)](https://www.tomshardware.com/laptops/macbooks/apple-macbook-neo-a18-pro-review) — 评测文章，起售价 $599。
+- [Best Laptops for Local LLMs (Computing for Geeks)](https://computingforgeeks.com/best-laptop-for-local-llm/) — 独立指南，含模型与内存对照表、基于带宽的速度表及电源模式说明。
+- [Apple introduces the new 14-inch MacBook Pro with M6](https://www.apple.com/newsroom/2026/10/apple-introduces-the-new-14-inch-macbook-pro-with-m6/) — Apple 新闻中心，2026 年 10 月 27 日：M6 芯片，起售价 $1,999，统一内存起步 16 GB。
+- 由于内存厂商把产能转向 AI 数据中心，DRAM 短缺在 2026 年推高了笔记本价格。据 Notebookcheck 报道，戴尔、联想、宏碁和华硕的部分机型涨幅约为 15-30%，一部分分析师预计供应紧张将持续到 2027 年。因为内存正是决定能装下哪些模型的规格，请把预算优先用在你所需的内存上，而不是其他升级，并在购买前确认实时价格。
+- 什么是 NVIDIA RTX Spark 笔记本？适合运行本地大语言模型吗？
+- RTX Spark 是 NVIDIA 面向笔记本和台式机的 Windows 平台，将 Blackwell RTX GPU 与 Grace CPU 结合，统一内存最高 128 GB；NVIDIA 于 2026 年 10 月 16 日宣布了来自华硕、戴尔、惠普、联想、微软和 MSI的笔记本，起售价 $2,599。庞大的共享内存池让它能加载装不进 24 GB 笔记本 GPU 的模型。StorageReview 在 128 GB 的 HP OmniBook Ultra 16 上测得 Qwen3.6-35B-A3B 为 89.5 tok/s。据 NVIDIA 称，RTX Spark 仅支持 Window
+- MacBook Neo 够用来运行本地大语言模型吗？
+- 只够运行非常小的模型。Apple 给出的 MacBook Neo 统一内存为 8 GB、内存带宽为 60 GB/s，Tom\'s Hardware 报道起售价为 $599。这 8 GB 要与 macOS 和其他应用共用，因此只有非常小的模型才现实；我们没有实测过 MacBook Neo。运行 7B-13B 模型请选择 16-24 GB 或更大内存。
+- 运行本地大语言模型，哪款 MacBook Pro 最合适？
+- 先按统一内存选，再按芯片选。据 Apple 称，搭载 M6 的 14 英寸机型最高 32 GB，M5 Pro 最高 64 GB（带宽最高 307 GB/s），M5 Max 最高 128 GB（带宽最高 614 GB/s）。Q4 量化的 70B 模型约需 40-45 GB，因此需要 64 GB 的 M5 Pro 或 M5 Max；M5 Max 的内存带宽约为前者的两倍，通常意味着生成更快。内存在购买后无法升级，请按预算买下尽可能大的配置。
+- 笔记本上每秒生成多少 token，主要受什么限制？
+- 主要受内存带宽限制。每生成一个 token，都要从内存读取一次活跃的模型权重，所以速度上限大致是内存带宽除以模型文件大小。按算术计算，40 GB 的模型文件在 614 GB/s（M5 Max）下上限约 15 tok/s，在 170 GB/s（M6）下约 4 tok/s；实际速度更低。因此，高带宽内存，以及每个 token 只读取活跃专家的混合专家模型，比单纯的 GPU 算力更重要。
+- 会。KV 缓存随每个上下文 token 增长，并与模型一起放在内存中。以 Qwen3-8B 为例（据其 Hugging Face 配置为 36 层、8 个键值头、头维度 128），在 16 位精度下每个 token 需要 2 x 36 x 8 x 128 x 2 字节，约 144 KiB，因此 32,768 个 token 的上下文会在模型权重之外多占约 4.5 GiB。提高上下文长度时请预留更多内存。
+- La mayoría de los consejos sobre portátiles para LLMs locales empiezan por la GPU y terminan ahí. El número que realmente decide qué modelo cabe es la memoria: la VRAM en un portátil gaming de Windows, o la memoria unificada en Apple Silicon — y un modelo que no cabe en memoria no logra cargarse o v
+- MacBook Pro, ThinkPad, ASUS ROG, Framework 16 — cinco familias de portátiles para LLMs locales, una regla: compra por memoria. La VRAM o la memoria unificada decide el modelo que cabe, no el nombre de la GPU.
+- NVIDIA RTX Spark laptop (up to 128 GB unified memory)
+- RTX Spark y Ryzen AI Max+
+- **Modelos grandes en Windows: RTX Spark y Ryzen AI Max+.** Desde octubre de 2026, los portátiles NVIDIA RTX Spark (hasta 128 GB de memoria unificada, desde $2,599 según NVIDIA) y AMD Ryzen AI Max+ (hasta 96 GB asignables en el HP ZBook Ultra G1a 14) ofrecen a quien compra en Windows una opción de me
+- **Portátil NVIDIA RTX Spark / Ryzen AI Max+:** memoria unificada de hasta 128 GB en Windows — la alternativa al MacBook Pro para modelos de más de 24 GB.
+- Cómo se comparan las cinco familias de portátiles para LLMs locales
+- Portátil NVIDIA RTX Spark / Ryzen AI Max+
+- Memoria unificada (CPU + GPU compartidas), hasta 128 GB
+- Sin dato de 8B; StorageReview: 89.5 tok/s con Qwen3.6-35B-A3B (otro conjunto de pruebas)
+- Modelos grandes en Windows
+- Desde $2,599 (NVIDIA); comprueba el precio actual
+- Quiero modelos grandes en Windows en lugar de en un Mac
+- Portátil NVIDIA RTX Spark o Ryzen AI Max+ con 64-128 GB de memoria unificada
+- **Nuevo chip base M6:** según el anuncio de Apple del 27 de octubre de 2026, el MacBook Pro de 14 pulgadas con M6 empieza en $1,999 y se envía desde el 6 de noviembre de 2026; las especificaciones de Apple indican 16, 24 o 32 GB de memoria unificada con hasta 170 GB/s, y Apple afirma un procesamient
+- **El modo de energía importa:** Computing for Geeks informa, citando un ranking público de benchmarks CUDA, que un HP Omen Max 16 con RTX 5090 decodificaba entre un 1 y un 4 por ciento de su velocidad a 175 W con 140-160 W, pero un 28 por ciento más lento en su modo de 95 W. Revisa el ajuste de ener
+- Portátiles NVIDIA RTX Spark y Ryzen AI Max+: mucha memoria en Windows
+- **Los portátiles NVIDIA RTX Spark, a la venta desde octubre de 2026, y los portátiles AMD Ryzen AI Max+ son el camino en Windows hacia modelos que no caben en una GPU de portátil de 24 GB.** Ambos comparten un único pool de memoria unificada entre CPU y GPU, así que el tamaño del modelo lo limita es
+- **Qué es:** según el anuncio de NVIDIA del 16 de octubre de 2026, RTX Spark combina una GPU Blackwell RTX y una CPU Grace con hasta 128 GB de memoria unificada; los portátiles son de ASUS, Dell, HP, Lenovo, Microsoft y MSI. NVIDIA indica Windows 11 como sistema operativo compatible y no menciona Lin
+- **Precio:** NVIDIA indica que los portátiles empiezan en $2,599, y que los precios y configuraciones varían según la región. En el análisis de StorageReview, el HP OmniBook Ultra 16 con 128 GB costaba $6,229.99 en HP.com (a 14 de octubre de 2026) y la versión de 32 GB, $3,199.99.
+- **Velocidad medida:** StorageReview midió el HP OmniBook Ultra 16 de 128 GB (RTX Spark) en 89.5 tok/s con Qwen3.6-35B-A3B y 58.0 tok/s con gpt-oss:20b, con su propio conjunto de pruebas para RTX Spark; las cifras no son comparables con sus otras pruebas de portátiles.
+- **Alternativa Ryzen AI Max+:** el HP ZBook Ultra G1a 14 con Ryzen AI Max+ PRO 395 ofrece hasta 96 GB de memoria unificada asignable; StorageReview midió en él Gemma 3 27B a 8.96 tok/s. El ASUS ROG Flow Z13 descrito arriba usa el Ryzen AI Max+ 395.
+- **Linux:** las páginas de NVIDIA solo indican Windows 11. Computing for Geeks informa de que un portátil RTX Spark probado decodificaba un 79 por ciento más lento en Linux nativo, mientras que el Subsistema de Windows para Linux igualaba la velocidad de Windows; es un único informe secundario, así q
+- **Por qué descartarlo:** una configuración de 128 GB está entre los portátiles más caros de esta guía (ver los precios arriba), NVIDIA solo indica Windows 11 para estos portátiles y no hemos encontrado ningún benchmark que compare RTX Spark, Ryzen AI Max+ y MacBook Pro M5 Max con el mismo modelo y l
+- Trata por separado las velocidades de distintos conjuntos de pruebas: las cifras de StorageReview de arriba proceden de herramientas y modelos distintos, así que muestran lo que puede hacer cada portátil, no cuál es más rápido.
+- **Módulo gráfico (RTX 5070):** Framework vende para el Laptop 16 un módulo RTX 5070 de 8 GB o 12 GB de GDDR7 (hasta 100 W de TGP); en la tienda alemana de Framework figuraba a 779 € y 1.329 € con IVA incluido, y agotado, el 18 de diciembre de 2026.
+- **Modelos de mezcla de expertos (unos 21-22 GB en Q4):** un modelo como Qwen3.6-35B-A3B tiene un archivo Q4_K_M de unos 21-22 GB; cuenta con 24 GB de VRAM o memoria unificada con contexto corto y unos 32 GB para tener margen (calculadoras de terceros; estimaciones, no cifras de Qwen). Es demasiado p
+- [NVIDIA RTX Spark PCs Available Today](https://nvidianews.nvidia.com/news/nvidia-rtx-spark-pcs-available-today-a-new-beginning-for-windows-pcs) — comunicado de NVIDIA del 16 de octubre de 2026: fabricantes de portátiles, hasta 128 GB de memoria unificada, desde $2,599, Windows.
+- [Apple debuts M5 Pro and M5 Max](https://www.apple.com/newsroom/2026/03/apple-debuts-m5-pro-and-m5-max-to-supercharge-the-most-demanding-pro-workflows/) — Apple Newsroom, 3 de marzo de 2026: hasta 64 GB y 307 GB/s (M5 Pro), hasta 128 GB y 614 GB/s (M5 Max).
+- [StorageReview: Best laptops for local AI](https://www.storagereview.com/best/laptops-local-ai) — portátiles probados en laboratorio con tok/s y precios (actualizado el 12 de noviembre de 2026).
+- [Framework Laptop 16 RTX 5070 graphics module](https://frame.work/products/laptop16-graphics-module-nvidia-geforce-rtx-5070) — ficha oficial de los módulos de 8 GB y 12 GB.
+- [MacBook Neo technical specifications](https://www.apple.com/macbook-neo/specs/) — Apple: 8 GB de memoria unificada.
+- [Apple MacBook Neo review (Tom\'s Hardware)](https://www.tomshardware.com/laptops/macbooks/apple-macbook-neo-a18-pro-review) — análisis con un precio inicial de $599.
+- [Best Laptops for Local LLMs (Computing for Geeks)](https://computingforgeeks.com/best-laptop-for-local-llm/) — guía independiente con tabla modelo-memoria, tabla de velocidad según ancho de banda y notas sobre el modo de energía.
+- [Apple introduces the new 14-inch MacBook Pro with M6](https://www.apple.com/newsroom/2026/10/apple-introduces-the-new-14-inch-macbook-pro-with-m6/) — Apple Newsroom, 27 de octubre de 2026: chip M6, precio inicial de $1,999, 16 GB de memoria unificada de partida.
+- Una escasez de DRAM, provocada por los fabricantes de memoria que destinan capacidad a los centros de datos de IA, ha encarecido los portátiles a lo largo de 2026. Según Notebookcheck, las subidas rondan el 15-30 % en algunos modelos de Dell, Lenovo, Acer y ASUS, y algunos analistas esperan que el s
+- ¿Qué es un portátil NVIDIA RTX Spark y sirve para LLMs locales?
+- RTX Spark es la plataforma Windows de NVIDIA para portátiles y sobremesas, que combina una GPU Blackwell RTX y una CPU Grace con hasta 128 GB de memoria unificada; NVIDIA anunció el 16 de octubre de 2026 portátiles de ASUS, Dell, HP, Lenovo, Microsoft y MSI desde $2,599. El gran pool de memoria comp
+- ¿Basta el MacBook Neo para LLMs locales?
+- Solo para modelos muy pequeños. Apple indica para el MacBook Neo 8 GB de memoria unificada y 60 GB/s de ancho de banda, y Tom\'s Hardware cita un precio inicial de $599. Esos 8 GB se comparten con macOS y tus apps, así que solo son realistas modelos muy pequeños; no hemos medido el MacBook Neo. Para
+- ¿Qué MacBook Pro es mejor para ejecutar LLMs locales?
+- Elige primero por memoria unificada y después por chip. Según Apple, el modelo de 14 pulgadas con M6 llega a 32 GB, el M5 Pro a 64 GB (hasta 307 GB/s) y el M5 Max a 128 GB (hasta 614 GB/s). Un modelo de 70B en Q4 necesita unos 40-45 GB, así que requiere un M5 Pro de 64 GB o un M5 Max; el M5 Max tien
+- ¿Qué limita los tokens por segundo en un portátil?
+- Sobre todo el ancho de banda de memoria. Para generar cada token se leen una vez los pesos activos del modelo, así que la velocidad queda limitada aproximadamente por el ancho de banda dividido entre el tamaño del archivo del modelo. Como cálculo, un archivo de 40 GB llega como máximo a unos 15 tok/
+- ¿Una ventana de contexto más larga usa más memoria en un portátil?
+- Sí. La caché KV crece con cada token de contexto y vive en la memoria junto al modelo. Para Qwen3-8B (36 capas, 8 cabezas clave-valor y dimensión de cabeza de 128 según su configuración en Hugging Face) con precisión de 16 bits, cada token necesita 2 x 36 x 8 x 128 x 2 bytes, unos 144 KiB, así que u
+- A maioria dos conselhos sobre notebooks para LLMs locais começa pela GPU e para por aí. O número que realmente decide qual modelo cabe é a memória: a VRAM em um notebook gamer Windows, ou a memória unificada no Apple Silicon — e um modelo que não cabe na memória ou não consegue carregar ou se arrast
+- MacBook Pro, ThinkPad, ASUS ROG, Framework 16 — cinco famílias de notebooks para LLMs locais, uma regra: compre por memória. A VRAM ou a memória unificada decide o modelo que cabe, não o nome da GPU.
+- NVIDIA RTX Spark laptop (up to 128 GB unified memory)
+- RTX Spark e Ryzen AI Max+
+- **Modelos grandes no Windows: RTX Spark e Ryzen AI Max+.** Desde outubro de 2026, os notebooks NVIDIA RTX Spark (até 128 GB de memória unificada, a partir de US$ 2.599 segundo a NVIDIA) e AMD Ryzen AI Max+ (até 96 GB atribuíveis no HP ZBook Ultra G1a 14) dão a quem compra no Windows uma opção de mem
+- **Notebook NVIDIA RTX Spark / Ryzen AI Max+:** memória unificada de até 128 GB no Windows — a alternativa ao MacBook Pro para modelos acima de 24 GB.
+- Como as cinco famílias de notebooks se comparam para LLMs locais
+- Entre os mais rápidos em 7B-13B na tomada
+- Notebook NVIDIA RTX Spark / Ryzen AI Max+
+- Memória unificada (CPU + GPU compartilhadas), até 128 GB
+- Sem dado de 8B; StorageReview: 89.5 tok/s com Qwen3.6-35B-A3B (outro conjunto de testes)
+- Modelos grandes no Windows
+- A partir de US$ 2.599 (NVIDIA); confira o preço atual
+- Quero modelos grandes no Windows em vez de em um Mac
+- Notebook NVIDIA RTX Spark ou Ryzen AI Max+ com 64-128 GB de memória unificada
+- **Novo chip de entrada M6:** segundo o anúncio da Apple de 27 de outubro de 2026, o MacBook Pro de 14 polegadas com M6 começa em US$ 1.999 e é entregue a partir de 6 de novembro de 2026; as especificações da Apple listam 16, 24 ou 32 GB de memória unificada com até 170 GB/s, e a Apple afirma um proc
+- **O modo de energia importa:** o Computing for Geeks relata, citando um ranking público de benchmarks CUDA, que um HP Omen Max 16 com RTX 5090 decodificava a 1 a 4 por cento da sua velocidade a 175 W com 140-160 W, mas cerca de 28 por cento mais devagar no modo de 95 W. Confira a configuração de ene
+- Notebooks NVIDIA RTX Spark e Ryzen AI Max+: muita memória no Windows
+- **Os notebooks NVIDIA RTX Spark, à venda desde outubro de 2026, e os notebooks AMD Ryzen AI Max+ são o caminho no Windows para modelos que não cabem em uma GPU de notebook de 24 GB.** Os dois compartilham um único pool de memória unificada entre CPU e GPU, então o tamanho do modelo é limitado por es
+- **O que é:** segundo o anúncio da NVIDIA de 16 de outubro de 2026, o RTX Spark combina uma GPU Blackwell RTX e uma CPU Grace com até 128 GB de memória unificada; os notebooks vêm de ASUS, Dell, HP, Lenovo, Microsoft e MSI. A NVIDIA indica o Windows 11 como sistema compatível e não menciona Linux par
+- **Preço:** a NVIDIA informa que os notebooks começam em US$ 2.599, com preços e configurações variando por região. Na análise da StorageReview, o HP OmniBook Ultra 16 com 128 GB custava US$ 6.229,99 em HP.com (em 14 de outubro de 2026) e a versão de 32 GB, US$ 3.199,99.
+- **Velocidade medida:** a StorageReview mediu o HP OmniBook Ultra 16 de 128 GB (RTX Spark) em 89.5 tok/s com Qwen3.6-35B-A3B e 58.0 tok/s com gpt-oss:20b, usando seu próprio conjunto de testes para RTX Spark; os números não são comparáveis com seus outros testes de notebooks.
+- **Alternativa Ryzen AI Max+:** o HP ZBook Ultra G1a 14 com Ryzen AI Max+ PRO 395 oferece até 96 GB de memória unificada atribuível; a StorageReview mediu nele o Gemma 3 27B a 8.96 tok/s. O ASUS ROG Flow Z13 descrito acima usa o Ryzen AI Max+ 395.
+- **Linux:** as páginas da NVIDIA listam apenas o Windows 11. O Computing for Geeks relata que um notebook RTX Spark testado decodificava cerca de 79 por cento mais devagar no Linux nativo, enquanto o Subsistema do Windows para Linux igualava a velocidade do Windows; é um único relato secundário, entã
+- **Por que evitar:** uma configuração de 128 GB está entre os notebooks mais caros deste guia (veja os preços acima), a NVIDIA indica apenas o Windows 11 para esses notebooks e não encontramos nenhum benchmark que compare RTX Spark, Ryzen AI Max+ e MacBook Pro M5 Max com o mesmo modelo e as mesmas co
+- Trate separadamente as velocidades de conjuntos de testes diferentes: os números da StorageReview acima vêm de ferramentas e modelos diferentes, por isso mostram o que cada notebook consegue fazer, não qual é mais rápido.
+- **Módulo gráfico (RTX 5070):** a Framework vende para o Laptop 16 um módulo RTX 5070 com 8 GB ou 12 GB de GDDR7 (até 100 W de TGP); na loja alemã da Framework ele aparecia a € 779 e € 1.329 com impostos incluídos, e esgotado, em 18 de dezembro de 2026.
+- **Modelos de mistura de especialistas (cerca de 21-22 GB em Q4):** um modelo como o Qwen3.6-35B-A3B tem um arquivo Q4_K_M de cerca de 21-22 GB; conte com 24 GB de VRAM ou memória unificada com contexto curto e cerca de 32 GB para ter folga (calculadoras de terceiros; estimativas, não números da Qwen
+- [NVIDIA RTX Spark PCs Available Today](https://nvidianews.nvidia.com/news/nvidia-rtx-spark-pcs-available-today-a-new-beginning-for-windows-pcs) — comunicado da NVIDIA de 16 de outubro de 2026: fabricantes de notebooks, até 128 GB de memória unificada, a partir de US$ 2.599, Windows.
+- [Apple debuts M5 Pro and M5 Max](https://www.apple.com/newsroom/2026/03/apple-debuts-m5-pro-and-m5-max-to-supercharge-the-most-demanding-pro-workflows/) — Apple Newsroom, 3 de março de 2026: até 64 GB e 307 GB/s (M5 Pro), até 128 GB e 614 GB/s (M5 Max).
+- [StorageReview: Best laptops for local AI](https://www.storagereview.com/best/laptops-local-ai) — notebooks testados em laboratório com tok/s e preços (atualizado em 12 de novembro de 2026).
+- [Framework Laptop 16 RTX 5070 graphics module](https://frame.work/products/laptop16-graphics-module-nvidia-geforce-rtx-5070) — listagem oficial dos módulos de 8 GB e 12 GB.
+- [MacBook Neo technical specifications](https://www.apple.com/macbook-neo/specs/) — Apple: 8 GB de memória unificada.
+- [Apple MacBook Neo review (Tom\'s Hardware)](https://www.tomshardware.com/laptops/macbooks/apple-macbook-neo-a18-pro-review) — análise com preço inicial de US$ 599.
+- [Best Laptops for Local LLMs (Computing for Geeks)](https://computingforgeeks.com/best-laptop-for-local-llm/) — guia independente com tabela modelo-memória, tabela de velocidade por largura de banda e notas sobre o modo de energia.
+- [Apple introduces the new 14-inch MacBook Pro with M6](https://www.apple.com/newsroom/2026/10/apple-introduces-the-new-14-inch-macbook-pro-with-m6/) — Apple Newsroom, 27 de outubro de 2026: chip M6, preço inicial de US$ 1.999, 16 GB de memória unificada de partida.
+- Uma escassez de DRAM, causada por fabricantes de memória que deslocam capacidade para data centers de IA, pressionou os preços dos notebooks ao longo de 2026. A Notebookcheck descreve aumentos de cerca de 15-30% em alguns modelos da Dell, Lenovo, Acer e ASUS, e alguns analistas esperam que a oferta 
+- O que é um notebook NVIDIA RTX Spark e ele serve para LLMs locais?
+- RTX Spark é a plataforma Windows da NVIDIA para notebooks e desktops, que combina uma GPU Blackwell RTX e uma CPU Grace com até 128 GB de memória unificada; em 16 de outubro de 2026 a NVIDIA anunciou notebooks de ASUS, Dell, HP, Lenovo, Microsoft e MSI a partir de US$ 2.599. O grande pool de memória
+- O MacBook Neo é suficiente para LLMs locais?
+- Apenas para modelos muito pequenos. A Apple informa para o MacBook Neo 8 GB de memória unificada e 60 GB/s de largura de banda, e a Tom\'s Hardware cita um preço inicial de US$ 599. Esses 8 GB são divididos com o macOS e seus apps, então só modelos muito pequenos são realistas; não medimos o MacBook
+- Qual MacBook Pro é o melhor para rodar LLMs locais?
+- Escolha primeiro pela memória unificada e depois pelo chip. Segundo a Apple, o modelo de 14 polegadas com M6 vai até 32 GB, o M5 Pro até 64 GB (até 307 GB/s) e o M5 Max até 128 GB (até 614 GB/s). Um modelo de 70B em Q4 precisa de cerca de 40-45 GB, então exige um M5 Pro de 64 GB ou um M5 Max; o M5 M
+- O que limita os tokens por segundo em um notebook?
+- Principalmente a largura de banda da memória. Para gerar cada token, os pesos ativos do modelo são lidos uma vez da memória, então a velocidade fica limitada aproximadamente à largura de banda dividida pelo tamanho do arquivo do modelo. Em conta, um arquivo de 40 GB chega no máximo a cerca de 15 tok
+- Uma janela de contexto maior usa mais memória em um notebook?
+- Sim. O cache KV cresce a cada token de contexto e fica na memória ao lado do modelo. Para o Qwen3-8B (36 camadas, 8 cabeças chave-valor e dimensão de cabeça 128 na configuração do Hugging Face) com precisão de 16 bits, cada token precisa de 2 x 36 x 8 x 128 x 2 bytes, cerca de 144 KiB, então um cont
+- معظم النصائح المتعلقة بأجهزة الكمبيوتر المحمولة للنماذج اللغوية المحلية تبدأ بوحدة معالجة الرسومات وتتوقف عند ذلك. الرقم الذي يحدد حجم النموذج الذي يناسب الجهاز هو الذاكرة: VRAM في أجهزة Windows للألعاب، أو الذاكرة الموحدة في Apple Silicon — ونموذج لا يناسب الذاكرة إما لا يُحمَّل أو يفيض إلى swap وي
+- MacBook Pro وThinkPad وASUS ROG وFramework 16 — خمس عائلات لابتوب للنماذج اللغوية المحلية، قاعدة واحدة: اشترِ بحسب الذاكرة. VRAM أو الذاكرة الموحدة تحدد النموذج الذي يناسب، لا اسم GPU.
+- NVIDIA RTX Spark laptop (up to 128 GB unified memory)
+- **النماذج الكبيرة على Windows: RTX Spark وRyzen AI Max+.** منذ أكتوبر 2026 توفر لابتوبات NVIDIA RTX Spark (ذاكرة موحدة حتى 128 GB، ومن $2,599 بحسب NVIDIA) ولابتوبات AMD Ryzen AI Max+ (حتى 96 GB قابلة للتخصيص في HP ZBook Ultra G1a 14) لمشتري Windows خيار ذاكرة موحدة للنماذج التي لا تتسع في 24 GB من V
+- **لابتوب NVIDIA RTX Spark / Ryzen AI Max+:** ذاكرة موحدة حتى 128 GB على Windows — بديل MacBook Pro للنماذج التي تتجاوز 24 GB.
+- كيف تتقارن الخمس عائلات من اللابتوب للنماذج اللغوية المحلية
+- لابتوب NVIDIA RTX Spark / Ryzen AI Max+
+- ذاكرة موحدة (مشتركة بين CPU وGPU)، حتى 128 GB
+- لا رقم لـ 8B؛ StorageReview: ‏89.5 tok/s مع Qwen3.6-35B-A3B (مجموعة اختبار مختلفة)
+- النماذج الكبيرة على Windows
+- من $2,599 (NVIDIA)؛ تحقق من السعر الحالي
+- أريد نماذج كبيرة على Windows بدلًا من Mac
+- لابتوب NVIDIA RTX Spark أو Ryzen AI Max+ بذاكرة موحدة 64-128 GB
+- **شريحة الدخول الجديدة M6:** بحسب إعلان Apple في 27 أكتوبر 2026، يبدأ MacBook Pro مقاس 14 بوصة بشريحة M6 من $1,999 ويبدأ شحنه في 6 نوفمبر 2026؛ وتذكر مواصفات Apple ذاكرة موحدة بسعة 16 أو 24 أو 32 GB بنطاق يصل إلى 170 GB/s، وتقول Apple إن معالجة موجّهات LLM أسرع بما يصل إلى 1.3 مرة من طراز 14 بوصة بش
+- **وضع الطاقة مهم:** يذكر موقع Computing for Geeks، نقلًا عن لوحة نتائج CUDA عامة، أن HP Omen Max 16 مع RTX 5090 كان يفك الترميز عند 140-160 W بفارق 1 إلى 4 بالمئة عن سرعته عند 175 W، لكنه كان أبطأ بنحو 28 بالمئة في وضع 95 W. تحقق من إعداد الطاقة في اللابتوب قبل مقارنة السرعات.
+- لابتوبات NVIDIA RTX Spark وRyzen AI Max+: ذاكرة كبيرة على Windows
+- **لابتوبات NVIDIA RTX Spark المتوفرة منذ أكتوبر 2026 ولابتوبات AMD Ryzen AI Max+ هي طريق Windows إلى النماذج التي لا تتسع في وحدة رسومات لابتوب بسعة 24 GB.** كلاهما يجعل المعالج ووحدة الرسومات يتشاركان مجموعة واحدة من الذاكرة الموحدة، فيتحدد حجم النموذج بهذه المجموعة لا بقيمة VRAM منفصلة.
+- **ما هو:** بحسب إعلان NVIDIA في 16 أكتوبر 2026، يجمع RTX Spark بين وحدة رسومات Blackwell RTX ومعالج Grace مع ذاكرة موحدة تصل إلى 128 GB؛ والأجهزة من ASUS وDell وHP وLenovo وMicrosoft وMSI. تذكر NVIDIA نظام Windows 11 نظام تشغيل مدعومًا ولا تذكر Linux لهذه الأجهزة.
+- **السعر:** تذكر NVIDIA أن اللابتوبات تبدأ من $2,599، وأن الأسعار والتكوينات تختلف بحسب المنطقة. في مراجعة StorageReview، بلغ سعر HP OmniBook Ultra 16 بسعة 128 GB مبلغ $6,229.99 على HP.com (حتى 14 أكتوبر 2026)، ونسخة 32 GB مبلغ $3,199.99.
+- **السرعة المقيسة:** قاسَت StorageReview جهاز HP OmniBook Ultra 16 بسعة 128 GB (RTX Spark) فسجّل 89.5 tok/s مع Qwen3.6-35B-A3B و58.0 tok/s مع gpt-oss:20b، باستخدام مجموعة اختبارات خاصة بها لـ RTX Spark؛ والأرقام غير قابلة للمقارنة مع اختباراتها الأخرى للابتوبات.
+- **بديل Ryzen AI Max+:** يوفّر HP ZBook Ultra G1a 14 مع Ryzen AI Max+ PRO 395 ما يصل إلى 96 GB من الذاكرة الموحدة القابلة للتخصيص؛ وقاست StorageReview عليه Gemma 3 27B بسرعة 8.96 tok/s. ويستخدم ASUS ROG Flow Z13 المذكور أعلاه Ryzen AI Max+ 395.
+- **Linux:** تذكر صفحات NVIDIA نظام Windows 11 فقط. ويذكر Computing for Geeks أن لابتوب RTX Spark واحدًا خضع للاختبار فك الترميز أبطأ بنحو 79 بالمئة على Linux الأصلي، بينما ساوى Windows Subsystem for Linux سرعة Windows؛ وهذا تقرير ثانوي واحد، فتحقق من الدعم قبل التخطيط لإعداد Linux.
+- **لماذا قد تتجاوزه:** تكوين 128 GB من أغلى اللابتوبات في هذا الدليل (انظر الأسعار أعلاه)، وNVIDIA تذكر Windows 11 فقط لهذه اللابتوبات، ولم نجد اختبار أداء يقارن RTX Spark وRyzen AI Max+ وMacBook Pro M5 Max بالنموذج نفسه والإعدادات نفسها.
+- تعامل مع السرعات الصادرة عن مجموعات اختبار مختلفة على حدة: أرقام StorageReview أعلاه من أدوات ونماذج مختلفة، فهي تُظهر ما يستطيع كل لابتوب فعله لا أيها أسرع.
+- **وحدة الرسومات (RTX 5070):** تبيع Framework لجهاز Laptop 16 وحدة RTX 5070 بذاكرة GDDR7 سعة 8 GB أو 12 GB (حتى 100 W TGP)؛ وفي متجر Framework الألماني ظهرت بسعر 779 € و1,329 € شاملة الضريبة ونافدة في 18 ديسمبر 2026.
+- **نماذج خليط الخبراء (نحو 21-22 GB عند Q4):** نموذج مثل Qwen3.6-35B-A3B حجم ملف Q4_K_M فيه نحو 21-22 GB؛ خطّط لـ 24 GB من VRAM أو الذاكرة الموحدة مع سياق قصير ونحو 32 GB لهامش مريح (تقديرات من حاسبات طرف ثالث وليست أرقام Qwen). هذا أكبر من لابتوب 16 GB؛ ولابتوب RTX 5090 بسعة 24 GB على الحد، أما Mac 
+- [NVIDIA RTX Spark PCs Available Today](https://nvidianews.nvidia.com/news/nvidia-rtx-spark-pcs-available-today-a-new-beginning-for-windows-pcs) — بيان NVIDIA الصحفي في 16 أكتوبر 2026: الشركات المصنّعة للابتوبات، ذاكرة موحدة حتى 128 GB، من $2,599، Windows.
+- [Apple debuts M5 Pro and M5 Max](https://www.apple.com/newsroom/2026/03/apple-debuts-m5-pro-and-m5-max-to-supercharge-the-most-demanding-pro-workflows/) — مركز أخبار Apple، 3 مارس 2026: حتى 64 GB و307 GB/s (M5 Pro)، وحتى 128 GB و614 GB/s (M5 Max).
+- [StorageReview: Best laptops for local AI](https://www.storagereview.com/best/laptops-local-ai) — لابتوبات اختُبرت في المختبر مع tok/s والأسعار (حُدّثت في 12 نوفمبر 2026).
+- [Framework Laptop 16 RTX 5070 graphics module](https://frame.work/products/laptop16-graphics-module-nvidia-geforce-rtx-5070) — الصفحة الرسمية لوحدتي 8 GB و12 GB.
+- [MacBook Neo technical specifications](https://www.apple.com/macbook-neo/specs/) — Apple: ذاكرة موحدة 8 GB.
+- [Apple MacBook Neo review (Tom\'s Hardware)](https://www.tomshardware.com/laptops/macbooks/apple-macbook-neo-a18-pro-review) — مراجعة بسعر بداية $599.
+- [Best Laptops for Local LLMs (Computing for Geeks)](https://computingforgeeks.com/best-laptop-for-local-llm/) — دليل مستقل يضم جدول النموذج والذاكرة وجدول سرعة قائمًا على عرض النطاق وملاحظات عن وضع الطاقة.
+- [Apple introduces the new 14-inch MacBook Pro with M6](https://www.apple.com/newsroom/2026/10/apple-introduces-the-new-14-inch-macbook-pro-with-m6/) — مركز أخبار Apple، 27 أكتوبر 2026: شريحة M6، سعر البداية $1,999، ذاكرة موحدة تبدأ من 16 GB.
+- نقص DRAM، بسبب تحويل مصنّعي الذاكرة طاقتهم الإنتاجية إلى مراكز بيانات الذكاء الاصطناعي، رفع أسعار اللابتوب خلال 2026. تتحدث Notebookcheck عن زيادات تقارب 15-30 بالمئة في بعض طرازات Dell وLenovo وAcer وASUS، ويتوقع بعض المحللين استمرار شح الإمداد حتى 2027. ولأن الذاكرة هي المواصفة التي تحدد النماذج ا
+- ما هو لابتوب NVIDIA RTX Spark وهل يناسب النماذج اللغوية المحلية؟
+- RTX Spark منصة Windows من NVIDIA للابتوبات وأجهزة سطح المكتب، تجمع وحدة رسومات Blackwell RTX ومعالج Grace مع ذاكرة موحدة حتى 128 GB؛ وأعلنت NVIDIA في 16 أكتوبر 2026 عن لابتوبات من ASUS وDell وHP وLenovo وMicrosoft وMSI بدءًا من $2,599. تتيح مجموعة الذاكرة المشتركة الكبيرة تحميل نماذج لا تتسع في وحدة
+- هل يكفي MacBook Neo للنماذج اللغوية المحلية؟
+- للنماذج الصغيرة جدًا فقط. تذكر Apple أن MacBook Neo بذاكرة موحدة 8 GB وعرض نطاق ذاكرة 60 GB/s، وتذكر Tom\'s Hardware سعر بداية $599. تتشارك هذه الـ 8 GB مع macOS وتطبيقاتك، لذا لا يناسب الواقع إلا النماذج الصغيرة جدًا؛ ولم نقس أداء MacBook Neo بأنفسنا. لنماذج 7B-13B اختر 16-24 GB أو أكثر.
+- ما أفضل MacBook Pro لتشغيل النماذج اللغوية المحلية؟
+- اختر أولًا بحسب الذاكرة الموحدة ثم بحسب الشريحة. بحسب Apple، يصل طراز 14 بوصة بشريحة M6 إلى 32 GB، وM5 Pro إلى 64 GB (حتى 307 GB/s)، وM5 Max إلى 128 GB (حتى 614 GB/s). يحتاج نموذج 70B بتكميم Q4 إلى نحو 40-45 GB، لذا يتطلب M5 Pro بسعة 64 GB أو M5 Max؛ ولدى M5 Max نحو ضعف عرض نطاق الذاكرة، ما يعني عاد
+- ما الذي يحدّ من عدد الرموز في الثانية على اللابتوب؟
+- في الغالب عرض نطاق الذاكرة. يُقرأ أثناء توليد كل رمز وزن النموذج النشط من الذاكرة مرة واحدة، فتكون السرعة محدودة تقريبًا بعرض نطاق الذاكرة مقسومًا على حجم ملف النموذج. حسابيًا، يبلغ سقف ملف نموذج بحجم 40 GB نحو 15 tok/s عند 614 GB/s (M5 Max) ونحو 4 tok/s عند 170 GB/s (M6)؛ والسرعات الفعلية أقل. لذلك
+- هل تستهلك نافذة السياق الأطول ذاكرة أكثر على اللابتوب؟
+- نعم. تنمو ذاكرة KV cache مع كل رمز من السياق وتبقى في الذاكرة بجانب النموذج. بالنسبة إلى Qwen3-8B (36 طبقة و8 رؤوس مفتاح-قيمة وبُعد رأس 128 بحسب إعداداته في Hugging Face) بدقة 16 بت، يحتاج كل رمز إلى 2 x 36 x 8 x 128 x 2 بايت، أي نحو 144 KiB، فيضيف سياق من 32,768 رمزًا نحو 4.5 GiB فوق أوزان النموذج.
+- 로컬 LLM 노트북 추천 2026: MacBook·ThinkPad
+- 로컬 LLM을 위한 노트북 추천의 대부분은 GPU로 시작해서 거기서 끝납니다. 실제로 어떤 모델이 들어갈 수 있는지를 결정하는 수치는 메모리입니다. Windows 게이밍 노트북의 VRAM, 또는 Apple Silicon의 통합 메모리 — 메모리에 맞지 않는 모델은 로드되지 않거나 swap에서 느리게 실행됩니다. 이 가이드는 세 가지 구매 스타일에 따라 다섯 가지 노트북 제품군을 비교합니다: 휴대 가능한 폼팩터에서 가장 많은 메모리를 원하는 경우 Apple MacBook Pro, NVIDIA GPU 속도를 원하는 경우 Lenovo T
+- MacBook Pro, ThinkPad, ASUS ROG, Framework 16 — 로컬 LLM을 위한 다섯 가지 노트북 제품군, 원칙은 하나: 메모리로 구매하십시오. VRAM 또는 통합 메모리가 어떤 모델이 들어가는지를 결정하며, GPU 이름이 아닙니다.
+- NVIDIA RTX Spark laptop (up to 128 GB unified memory)
+- **Windows에서 대형 모델: RTX Spark와 Ryzen AI Max+.** 2026년 10월부터 NVIDIA RTX Spark 노트북(최대 128 GB 통합 메모리, NVIDIA 발표 기준 $2,599부터)과 AMD Ryzen AI Max+ 노트북(HP ZBook Ultra G1a 14는 최대 96 GB 할당 가능)이 24 GB 노트북 VRAM에 들어가지 않는 모델을 위한 통합 메모리 선택지를 Windows 구매자에게 제공합니다.
+- **NVIDIA RTX Spark / Ryzen AI Max+ 노트북:** Windows에서 최대 128 GB 통합 메모리 — 24 GB를 넘는 모델을 위한 MacBook Pro의 대안입니다.
+- 로컬 LLM을 위한 다섯 가지 노트북 제품군 비교
+- NVIDIA RTX Spark / Ryzen AI Max+ 노트북
+- 통합 메모리(CPU + GPU 공유), 최대 128 GB
+- 8B 수치 없음; StorageReview: Qwen3.6-35B-A3B에서 89.5 tok/s (다른 테스트 환경)
+- $2,599부터(NVIDIA); 현재 가격 확인
+- Mac이 아닌 Windows에서 대형 모델을 돌리고 싶습니다
+- 64-128 GB 통합 메모리를 갖춘 NVIDIA RTX Spark 또는 Ryzen AI Max+ 노트북
+- **새 기본 칩 M6:** Apple의 2026년 10월 27일 발표에 따르면 M6 탑재 14인치 MacBook Pro는 $1,999부터 시작하며 2026년 11월 6일부터 배송됩니다. Apple 사양에는 통합 메모리가 16, 24 또는 32 GB이며 최대 170 GB/s로 표기되어 있고, Apple은 LLM 프롬프트 처리가 M5 탑재 14인치 모델보다 최대 1.3배 빠르다고 밝혔습니다(Apple 자체 테스트). 32 GB를 넘는 메모리가 필요하면 여전히 M5 Pro(최대 64 GB) 또는 M5 Max(최대 128 GB)를 선택해야
+- **전원 모드도 중요합니다:** Computing for Geeks는 공개 CUDA 벤치마크 순위표를 인용해, RTX 5090을 탑재한 HP Omen Max 16이 140-160 W에서 175 W 속도의 1~4% 이내로 디코딩했지만 95 W 모드에서는 약 28% 느려졌다고 보고합니다. 속도를 비교하기 전에 노트북의 전원 설정을 확인하십시오.
+- NVIDIA RTX Spark 및 Ryzen AI Max+ 노트북: Windows에서 큰 메모리 확보
+- **2026년 10월부터 판매 중인 NVIDIA RTX Spark 노트북과 AMD Ryzen AI Max+ 노트북은 24 GB 노트북 GPU에 들어가지 않는 모델을 Windows에서 실행하는 방법입니다.** 두 제품 모두 CPU와 GPU가 하나의 통합 메모리 풀을 공유하므로, 모델 크기는 별도의 VRAM 수치가 아니라 이 풀에 의해 제한됩니다.
+- **개요:** NVIDIA의 2026년 10월 16일 발표에 따르면 RTX Spark는 Blackwell RTX GPU와 Grace CPU를 결합하고 최대 128 GB의 통합 메모리를 제공합니다. 노트북은 ASUS, Dell, HP, Lenovo, Microsoft, MSI에서 나옵니다. NVIDIA는 지원 운영체제로 Windows 11을 명시했으며, 이 노트북에 대해 Linux는 언급하지 않습니다.
+- **가격:** NVIDIA는 노트북 시작 가격을 $2,599로 밝혔으며, 가격과 구성은 지역에 따라 다릅니다. StorageReview 리뷰에서 128 GB HP OmniBook Ultra 16은 HP.com에서 $6,229.99(2026년 10월 14일 기준), 32 GB 버전은 $3,199.99였습니다.
+- **실측 속도:** StorageReview는 128 GB HP OmniBook Ultra 16(RTX Spark)에서 Qwen3.6-35B-A3B를 89.5 tok/s, gpt-oss:20b를 58.0 tok/s로 측정했습니다. RTX Spark 전용 자체 테스트 스위트를 사용했으며, 다른 노트북 테스트와는 직접 비교할 수 없습니다.
+- **Ryzen AI Max+ 대안:** Ryzen AI Max+ PRO 395를 탑재한 HP ZBook Ultra G1a 14는 최대 96 GB의 할당 가능한 통합 메모리를 제공하며, StorageReview는 이 기기에서 Gemma 3 27B를 8.96 tok/s로 측정했습니다. 위에서 다룬 ASUS ROG Flow Z13도 Ryzen AI Max+ 395를 사용합니다.
+- **Linux:** NVIDIA 페이지에는 Windows 11만 명시되어 있습니다. Computing for Geeks는 테스트한 RTX Spark 노트북이 네이티브 Linux에서 약 79% 느리게 디코딩했고, Windows Subsystem for Linux에서는 Windows와 같은 속도였다고 보고합니다. 이는 단일 2차 보고이므로 Linux 환경을 계획하기 전에 지원 여부를 확인하십시오.
+- **제외해야 할 이유:** 128 GB 구성은 이 가이드의 노트북 중 가장 비싼 축에 속하고(위 가격 참고), NVIDIA는 이 노트북에 Windows 11만 안내하며, RTX Spark·Ryzen AI Max+·MacBook Pro M5 Max를 같은 모델과 같은 설정으로 비교한 벤치마크는 찾지 못했습니다.
+- 서로 다른 테스트 스위트에서 나온 속도는 따로 보십시오. 위의 StorageReview 수치는 도구와 모델이 달라 각 노트북이 무엇을 할 수 있는지만 보여 줄 뿐, 어느 쪽이 더 빠른지는 보여 주지 않습니다.
+- **그래픽 모듈(RTX 5070):** Framework는 Laptop 16용으로 8 GB 또는 12 GB GDDR7의 RTX 5070 모듈(최대 100 W TGP)을 판매합니다. 2026년 12월 18일 확인 시 독일 Framework 스토어에는 부가세 포함 779 €와 1,329 €로 표시되었고 품절 상태였습니다.
+- **전문가 혼합(MoE) 모델(Q4에서 약 21-22 GB):** Qwen3.6-35B-A3B 같은 모델은 Q4_K_M 파일이 약 21-22 GB입니다. 짧은 컨텍스트에서는 24 GB의 VRAM 또는 통합 메모리를, 여유를 두려면 약 32 GB를 계획하십시오(서드파티 계산기의 추정치이며 Qwen 공식 수치가 아닙니다). 16 GB 노트북에는 너무 크고, 24 GB RTX 5090 노트북은 아슬아슬하며, 통합 메모리 48 GB 이상의 Mac이나 RTX Spark 노트북이라면 여유 있게 들어갑니다(컨텍스트가 길어지면 32 GB는 빠듯합
+- [NVIDIA RTX Spark PCs Available Today](https://nvidianews.nvidia.com/news/nvidia-rtx-spark-pcs-available-today-a-new-beginning-for-windows-pcs) — NVIDIA의 2026년 10월 16일 보도자료: 노트북 제조사, 최대 128 GB 통합 메모리, $2,599부터, Windows.
+- [Apple debuts M5 Pro and M5 Max](https://www.apple.com/newsroom/2026/03/apple-debuts-m5-pro-and-m5-max-to-supercharge-the-most-demanding-pro-workflows/) — Apple 뉴스룸, 2026년 3월 3일: M5 Pro 최대 64 GB·307 GB/s, M5 Max 최대 128 GB·614 GB/s.
+- [StorageReview: Best laptops for local AI](https://www.storagereview.com/best/laptops-local-ai) — tok/s와 가격이 포함된 실험실 테스트 노트북(2026년 11월 12일 업데이트).
+- [Framework Laptop 16 RTX 5070 graphics module](https://frame.work/products/laptop16-graphics-module-nvidia-geforce-rtx-5070) — 8 GB 및 12 GB 모듈의 공식 제품 페이지.
+- [MacBook Neo technical specifications](https://www.apple.com/macbook-neo/specs/) — Apple: 통합 메모리 8 GB.
+- [Apple MacBook Neo review (Tom\'s Hardware)](https://www.tomshardware.com/laptops/macbooks/apple-macbook-neo-a18-pro-review) — 시작 가격 $599를 보도한 리뷰.
+- [Best Laptops for Local LLMs (Computing for Geeks)](https://computingforgeeks.com/best-laptop-for-local-llm/) — 모델-메모리 표, 대역폭 기반 속도 표, 전원 모드 메모가 담긴 독립 가이드.
+- [Apple introduces the new 14-inch MacBook Pro with M6](https://www.apple.com/newsroom/2026/10/apple-introduces-the-new-14-inch-macbook-pro-with-m6/) — Apple 뉴스룸, 2026년 10월 27일: M6 칩, 시작 가격 $1,999, 통합 메모리 16 GB부터.
+- 메모리 제조사가 생산 능력을 AI 데이터센터로 돌리면서 생긴 DRAM 부족으로 노트북 가격이 2026년 내내 올랐습니다. Notebookcheck 보도에 따르면 Dell, Lenovo, Acer, ASUS의 일부 모델이 약 15~30% 인상되었으며, 일부 애널리스트는 공급 부족이 2027년까지 이어질 것으로 예상합니다. 메모리가 어떤 모델이 들어갈지를 결정하는 사양이므로 다른 업그레이드보다 필요한 메모리를 우선하고, 구매 전에 실시간 가격을 확인하십시오.
+- NVIDIA RTX Spark 노트북이란 무엇이며 로컬 LLM에 적합한가요?
+- RTX Spark는 Blackwell RTX GPU와 Grace CPU, 최대 128 GB 통합 메모리를 결합한 NVIDIA의 노트북·데스크톱용 Windows 플랫폼입니다. NVIDIA는 2026년 10월 16일 ASUS, Dell, HP, Lenovo, Microsoft, MSI의 노트북을 $2,599부터 발표했습니다. 큰 공유 메모리 풀 덕분에 24 GB 노트북 GPU에 들어가지 않는 모델도 불러올 수 있습니다. StorageReview는 128 GB HP OmniBook Ultra 16에서 Qwen3.6-35B-A3B를 89.
+- MacBook Neo로 로컬 LLM을 돌리기에 충분한가요?
+- 아주 작은 모델에 한해서만 가능합니다. Apple은 MacBook Neo의 통합 메모리를 8 GB, 메모리 대역폭을 60 GB/s로 밝혔고, Tom\'s Hardware는 시작 가격을 $599로 보도했습니다. 이 8 GB는 macOS 및 앱과 함께 사용하므로 현실적으로는 아주 작은 모델만 가능하며, MacBook Neo는 직접 측정하지 않았습니다. 7B-13B 모델에는 16-24 GB 이상을 선택하십시오.
+- 로컬 LLM 실행에 가장 적합한 MacBook Pro는 무엇인가요?
+- 먼저 통합 메모리로, 그다음 칩으로 고르십시오. Apple에 따르면 M6 14인치는 최대 32 GB, M5 Pro는 최대 64 GB(최대 307 GB/s), M5 Max는 최대 128 GB(최대 614 GB/s)입니다. Q4 70B 모델은 대략 40-45 GB가 필요하므로 64 GB M5 Pro 또는 M5 Max가 필요하며, M5 Max는 메모리 대역폭이 약 두 배라 일반적으로 생성이 더 빠릅니다. 구매 후에는 메모리를 늘릴 수 없으므로 예산이 허락하는 가장 큰 구성을 선택하십시오.
+- 노트북에서 초당 토큰 수를 제한하는 것은 무엇인가요?
+- 주로 메모리 대역폭입니다. 토큰 하나를 생성할 때마다 활성 모델 가중치를 메모리에서 한 번 읽으므로, 속도는 대략 메모리 대역폭을 모델 파일 크기로 나눈 값이 상한입니다. 계산상 40 GB 모델 파일은 614 GB/s(M5 Max)에서 약 15 tok/s, 170 GB/s(M6)에서 약 4 tok/s가 상한이며 실제 속도는 이보다 낮습니다. 그래서 순수 GPU 연산 성능보다 고대역폭 메모리와, 토큰마다 활성 전문가만 읽는 전문가 혼합(MoE) 모델이 더 중요합니다.
+- 컨텍스트 창이 길어지면 노트북에서 메모리를 더 쓰나요?
+- 네. KV 캐시는 컨텍스트 토큰마다 커지며 모델과 함께 메모리에 올라갑니다. Qwen3-8B(Hugging Face 설정 기준 36개 레이어, 8개의 키-값 헤드, 헤드 차원 128)를 16비트 정밀도로 쓰면 토큰당 2 x 36 x 8 x 128 x 2바이트, 약 144 KiB가 필요하므로 32,768토큰 컨텍스트는 모델 가중치 외에 약 4.5 GiB를 더 사용합니다. 컨텍스트 길이를 늘릴 때는 메모리 여유를 두십시오.
+
+## 2026-12-18 (vs origin/main)
+- Most laptop advice for local LLMs starts with the GPU and stops there. The number that actually decides which model fits is memory: VRAM on a Windows gaming laptop, or unified memory on Apple Silicon — and a model that does not fit in memory either fails to load or crawls on swap. This guide compare
+- MacBook Pro, ThinkPad, ASUS ROG, Framework 16 — five laptop families for local LLMs, one rule: buy for memory. VRAM or unified memory decides the model that fits, not the GPU name.
+- NVIDIA RTX Spark laptop (up to 128 GB unified memory)
+- Most portable memory: Apple MacBook Pro with large unified memory — biggest models, long battery life
+- RTX Spark and Ryzen AI Max+
+- **Large models on Windows: RTX Spark and Ryzen AI Max+.** Since October 2026, NVIDIA RTX Spark laptops (up to 128 GB of unified memory, from $2,599 per NVIDIA) and AMD Ryzen AI Max+ laptops (up to 96 GB assignable on the HP ZBook Ultra G1a 14) give Windows buyers a unified-memory option for models t
+- **NVIDIA RTX Spark / Ryzen AI Max+ laptop:** unified memory up to 128 GB on Windows — the alternative to a MacBook Pro for models beyond 24 GB.
+- How the Five Laptop Families Compare for Local LLMs
+- Biggest models portably, long battery life
+- NVIDIA RTX Spark / Ryzen AI Max+ laptop
+- Unified memory (CPU + GPU shared), up to 128 GB
+- No 8B figure; StorageReview: 89.5 tok/s on Qwen3.6-35B-A3B (different test suite)
+- From $2,599 (NVIDIA); check current price
+- I want large models on Windows instead of a Mac
+- NVIDIA RTX Spark or Ryzen AI Max+ laptop with 64-128 GB of unified memory
+- **New base chip, M6:** per Apple\'s 27 October 2026 announcement, the 14-inch MacBook Pro with M6 starts at $1,999 and ships from 6 November 2026; Apple\'s specifications list 16, 24 or 32 GB of unified memory at up to 170 GB/s, and Apple claims up to 1.3x faster LLM prompt processing than the 14-in
+- **Power mode matters:** Computing for Geeks reports, citing a public CUDA benchmark scoreboard, that on the HP Omen Max 16 (RTX 5090), token generation at 140-160 W stayed within 1 to 4 percent of the 175 W result, while the 95 W power mode was about 28 percent slower. Check the laptop\'s power sett
+- NVIDIA RTX Spark and Ryzen AI Max+ Laptops: Large Memory on Windows
+- **NVIDIA RTX Spark laptops, on sale since October 2026, and AMD Ryzen AI Max+ laptops are the Windows route to models that do not fit in a 24 GB laptop GPU.** Both share one pool of unified memory between CPU and GPU, so the model size is limited by that pool and not by a separate VRAM figure.
+- **What it is:** per NVIDIA\'s 16 October 2026 announcement, RTX Spark combines a Blackwell RTX GPU and a Grace CPU with up to 128 GB of unified memory; laptops come from ASUS, Dell, HP, Lenovo, Microsoft and MSI. NVIDIA lists Windows 11 as the supported operating system and does not mention Linux fo
+- **Price:** NVIDIA says laptops start at $2,599, with pricing and configurations varying by region. In StorageReview\'s review the HP OmniBook Ultra 16 with 128 GB cost $6,229.99 on HP.com on 14 October 2026 and the 32 GB version $3,199.99.
+- **Measured speed:** StorageReview measured the 128 GB HP OmniBook Ultra 16 (RTX Spark) at 89.5 tok/s on Qwen3.6-35B-A3B and 58.0 tok/s on gpt-oss:20b, using its own RTX Spark test suite; the numbers are not comparable with its other laptop tests.
+- **Ryzen AI Max+ alternative:** the HP ZBook Ultra G1a 14 with a Ryzen AI Max+ PRO 395 offers up to 96 GB of assignable unified memory; StorageReview measured Gemma 3 27B at 8.96 tok/s on it. The ASUS ROG Flow Z13 covered above uses the Ryzen AI Max+ 395.
+- **Linux:** NVIDIA\'s pages list Windows 11 only. Computing for Geeks reports that one tested RTX Spark laptop decoded about 79 percent slower on native Linux while Windows Subsystem for Linux matched Windows speed; that is a single secondary report, so check support before you plan a Linux setup.
+- **Why skip it:** a 128 GB configuration is among the most expensive laptops in this guide (see the prices above), NVIDIA lists only Windows 11 for these laptops, and we found no benchmark that compares RTX Spark, Ryzen AI Max+ and MacBook Pro M5 Max on the same model and settings.
+- Treat speed figures from different test suites separately: the StorageReview numbers above come from different tools and models, so they show what each laptop can do, not which one is faster.
+- **Graphics module (RTX 5070):** Framework sells the Laptop 16 RTX 5070 module with 8 GB or 12 GB of GDDR7 (up to 100 W TGP); on Framework\'s German store it was listed at €779 and €1,329 including VAT and sold out on 18 December 2026.
+- **Mixture-of-experts models (about 21-22 GB at Q4):** a model such as Qwen3.6-35B-A3B has a Q4_K_M file of roughly 21-22 GB, so plan for 24 GB of VRAM or unified memory at a short context and about 32 GB for headroom (third-party calculators; estimates, not Qwen figures). That is too much for a 16 G
+- [NVIDIA RTX Spark PCs Available Today](https://nvidianews.nvidia.com/news/nvidia-rtx-spark-pcs-available-today-a-new-beginning-for-windows-pcs) — NVIDIA press release of 16 October 2026: laptop makers, up to 128 GB unified memory, from $2,599, Windows.
+- [Apple debuts M5 Pro and M5 Max](https://www.apple.com/newsroom/2026/03/apple-debuts-m5-pro-and-m5-max-to-supercharge-the-most-demanding-pro-workflows/) — Apple newsroom, 3 March 2026: up to 64 GB and 307 GB/s (M5 Pro), up to 128 GB and 614 GB/s (M5 Max).
+- [StorageReview: Best laptops for local AI](https://www.storagereview.com/best/laptops-local-ai) — lab-tested laptops with tok/s and prices (page dated 12 November 2026).
+- [Framework Laptop 16 RTX 5070 graphics module](https://frame.work/products/laptop16-graphics-module-nvidia-geforce-rtx-5070) — official listing of the 8 GB and 12 GB modules.
+- [MacBook Neo technical specifications](https://www.apple.com/macbook-neo/specs/) — Apple: 8 GB unified memory.
+- [Apple MacBook Neo review (Tom\'s Hardware)](https://www.tomshardware.com/laptops/macbooks/apple-macbook-neo-a18-pro-review) — review with a $599 starting price.
+- [Best Laptops for Local LLMs (Computing for Geeks)](https://computingforgeeks.com/best-laptop-for-local-llm/) — independent guide with a model-to-memory table, a bandwidth-based speed table and power-mode notes.
+- [Apple introduces the new 14-inch MacBook Pro with M6](https://www.apple.com/newsroom/2026/10/apple-introduces-the-new-14-inch-macbook-pro-with-m6/) — Apple newsroom, 27 October 2026: M6 chip, $1,999 starting price, 16 GB starting unified memory.
+- A DRAM shortage, driven by memory makers shifting capacity to AI data centers, has pushed laptop prices up through 2026. Notebookcheck reports describe price increases of roughly 15-30 percent on some Dell, Lenovo, Acer and ASUS models, and some analysts expect tight supply to last into 2027. Becaus
+- What is an NVIDIA RTX Spark laptop and is it good for local LLMs?
+- RTX Spark is NVIDIA\'s Windows platform for laptops and desktops that pairs a Blackwell RTX GPU with a Grace CPU and up to 128 GB of unified memory; on 16 October 2026 NVIDIA announced laptops from ASUS, Dell, HP, Lenovo, Microsoft and MSI starting at $2,599. The large shared memory pool lets it loa
+- Is the MacBook Neo enough for local LLMs?
+- Only for very small models. Apple lists the MacBook Neo with 8 GB of unified memory and 60 GB/s of memory bandwidth, and Tom\'s Hardware reports a starting price of $599. The 8 GB is shared with macOS and your apps, so only very small models are realistic; we have not measured the MacBook Neo. For 7
+- Which MacBook Pro is best for running local LLMs?
+- Choose by unified memory first, then by chip. Per Apple, the M6 14-inch tops out at 32 GB, the M5 Pro at 64 GB (up to 307 GB/s) and the M5 Max at 128 GB (up to 614 GB/s). A 70B model at Q4 needs roughly 40-45 GB, so it needs an M5 Pro with 64 GB or an M5 Max; the M5 Max has about twice the memory ba
+- What limits tokens per second on a laptop?
+- Mostly memory bandwidth. Generating each token reads the active model weights from memory once, so the speed is capped at roughly the memory bandwidth divided by the model file size. As arithmetic, a 40 GB model file tops out near 15 tok/s on 614 GB/s (M5 Max) and near 4 tok/s on 170 GB/s (M6); real
+- Does a longer context window use more memory on a laptop?
+- Yes. The KV cache grows with every token of context and sits in memory next to the model. For Qwen3-8B (36 layers, 8 key-value heads and a head dimension of 128 in its Hugging Face configuration) at 16-bit precision, each token needs 2 x 36 x 8 x 128 x 2 bytes, about 144 KiB, so a 32,768-token conte
+- Die meisten Laptop-Empfehlungen für lokale LLMs beginnen bei der GPU und hören dort auch wieder auf. Die Kennzahl, die tatsächlich darüber entscheidet, welches Modell passt, ist der Arbeitsspeicher: VRAM bei einem Windows-Gaming-Laptop oder Unified Memory bei Apple Silicon — und ein Modell, das nich
+- MacBook Pro, ThinkPad, ASUS ROG, Framework 16 — fünf Laptop-Familien für lokale LLMs, eine Regel: nach Speicher kaufen. VRAM oder Unified Memory entscheidet über das passende Modell, nicht der GPU-Name.
+- NVIDIA RTX Spark laptop (up to 128 GB unified memory)
+- Meiste portable Speicherkapazität: Apple MacBook Pro mit großem Unified Memory — größte Modelle, lange Akkulaufzeit
+- Eine der schnelleren 7B-13B-Optionen: Gaming-Laptop (ThinkPad oder ASUS ROG) mit einer NVIDIA-RTX-GPU mit viel VRAM
+- RTX Spark und Ryzen AI Max+
+- **Große Modelle unter Windows: RTX Spark und Ryzen AI Max+.** Seit Oktober 2026 bieten NVIDIA-RTX-Spark-Laptops (bis zu 128 GB Unified Memory, laut NVIDIA ab 2.599 US-Dollar) und AMD-Ryzen-AI-Max+-Laptops (beim HP ZBook Ultra G1a 14 bis zu 96 GB zuweisbar) Windows-Käufern eine Unified-Memory-Option 
+- **NVIDIA RTX Spark / Ryzen-AI-Max+-Laptop:** Unified Memory bis 128 GB unter Windows — die Alternative zum MacBook Pro für Modelle jenseits von 24 GB.
+- So vergleichen sich die fünf Laptop-Familien für lokale LLMs
+- Größte Modelle portabel, lange Akkulaufzeit
+- Eine der schnelleren 7B-13B-Optionen im Netzbetrieb
+- NVIDIA RTX Spark / Ryzen-AI-Max+-Laptop
+- Unified Memory (CPU + GPU gemeinsam), bis 128 GB
+- Kein 8B-Wert; StorageReview: 89,5 Tok/s bei Qwen3.6-35B-A3B (anderer Testaufbau)
+- Große Modelle unter Windows
+- Ab 2.599 US-Dollar (NVIDIA); aktuellen Preis prüfen
+- Ich möchte große Modelle unter Windows statt auf einem Mac
+- NVIDIA-RTX-Spark- oder Ryzen-AI-Max+-Laptop mit 64-128 GB Unified Memory
+- **Neuer Basischip M6:** Laut Apples Ankündigung vom 27. Oktober 2026 startet das 14-Zoll-MacBook-Pro mit M6 bei 1.999 US-Dollar und wird ab dem 6. November 2026 ausgeliefert; Apples Spezifikationen nennen 16, 24 oder 32 GB Unified Memory mit bis zu 170 GB/s, und Apple gibt an, dass die Verarbeitung 
+- **Warum überspringen:** für besonders schnelle 7B-13B-Inferenz im Netzbetrieb ist ein NVIDIA-Gaming-Laptop mit viel VRAM oft schneller; und ein MacBook Pro ist nicht durch den Nutzer reparierbar.
+- **Der Energiemodus zählt:** Computing for Geeks berichtet unter Verweis auf eine öffentliche CUDA-Benchmark-Rangliste, dass ein HP Omen Max 16 mit RTX 5090 bei 140-160 W bis auf 1 bis 4 Prozent an sein Tempo bei 175 W herankam, im 95-W-Modus aber etwa 28 Prozent langsamer war. Prüfen Sie die Energie
+- NVIDIA-RTX-Spark- und Ryzen-AI-Max+-Laptops: Großer Speicher unter Windows
+- **NVIDIA-RTX-Spark-Laptops, seit Oktober 2026 erhältlich, und AMD-Ryzen-AI-Max+-Laptops sind der Windows-Weg zu Modellen, die nicht in eine Laptop-GPU mit 24 GB passen.** Beide teilen sich für CPU und GPU einen gemeinsamen Pool aus Unified Memory, sodass die Modellgröße durch diesen Pool begrenzt wi
+- **Was es ist:** Laut NVIDIA-Ankündigung vom 16. Oktober 2026 kombiniert RTX Spark eine Blackwell-RTX-GPU mit einer Grace-CPU und bis zu 128 GB Unified Memory; die Laptops stammen von ASUS, Dell, HP, Lenovo, Microsoft und MSI. NVIDIA nennt Windows 11 als unterstütztes Betriebssystem und erwähnt für d
+- **Preis:** NVIDIA nennt für Laptops einen Startpreis von 2.599 US-Dollar; Preise und Konfigurationen variieren je nach Region. In der Besprechung von StorageReview kostete das HP OmniBook Ultra 16 mit 128 GB 6.229,99 US-Dollar bei HP.com (Stand 14. Oktober 2026), die Version mit 32 GB 3.199,99 US-Do
+- **Gemessene Geschwindigkeit:** StorageReview maß das HP OmniBook Ultra 16 mit 128 GB (RTX Spark) mit 89,5 Tok/s bei Qwen3.6-35B-A3B und 58,0 Tok/s bei gpt-oss:20b, mit einer eigenen Testumgebung für RTX Spark; die Werte sind nicht mit den übrigen Laptop-Tests vergleichbar.
+- **Alternative Ryzen AI Max+:** Das HP ZBook Ultra G1a 14 mit Ryzen AI Max+ PRO 395 bietet bis zu 96 GB zuweisbaren Unified Memory; StorageReview maß darauf Gemma 3 27B mit 8,96 Tok/s. Das oben beschriebene ASUS ROG Flow Z13 nutzt den Ryzen AI Max+ 395.
+- **Linux:** NVIDIAs Seiten nennen nur Windows 11. Computing for Geeks berichtet, dass ein getesteter RTX-Spark-Laptop unter nativem Linux etwa 79 Prozent langsamer generierte, während das Windows-Subsystem für Linux die Windows-Geschwindigkeit erreichte; das ist ein einzelner Sekundärbericht, prüfen 
+- **Warum verzichten:** Eine Konfiguration mit 128 GB gehört zu den teuersten Laptops dieses Ratgebers (siehe Preise oben), NVIDIA nennt für diese Laptops nur Windows 11, und uns ist kein Benchmark bekannt, der RTX Spark, Ryzen AI Max+ und MacBook Pro M5 Max mit demselben Modell und denselben Einstell
+- Betrachten Sie Geschwindigkeitswerte aus unterschiedlichen Testumgebungen getrennt: Die StorageReview-Werte oben stammen aus verschiedenen Tools und Modellen, sie zeigen also, was jeder Laptop leistet, nicht welcher schneller ist.
+- **Grafikmodul (RTX 5070):** Framework bietet für das Laptop 16 das RTX-5070-Modul mit 8 GB oder 12 GB GDDR7 an (bis 100 W TGP); im deutschen Framework-Shop stand es am 18. Dezember 2026 mit 779 € bzw. 1.329 € inklusive MwSt. gelistet und war ausverkauft.
+- **Mixture-of-Experts-Modelle (etwa 21-22 GB bei Q4):** Ein Modell wie Qwen3.6-35B-A3B hat eine Q4_K_M-Datei von etwa 21-22 GB; planen Sie bei kurzem Kontext 24 GB VRAM oder Unified Memory ein und für Reserve etwa 32 GB (Drittanbieter-Rechner; Schätzungen, keine Qwen-Angaben). Das ist zu viel für ein
+- [NVIDIA RTX Spark PCs Available Today](https://nvidianews.nvidia.com/news/nvidia-rtx-spark-pcs-available-today-a-new-beginning-for-windows-pcs) — NVIDIA-Pressemitteilung vom 16. Oktober 2026: Laptop-Hersteller, bis zu 128 GB Unified Memory, ab 2.599 US-Dollar, Windows.
+- [Apple debuts M5 Pro and M5 Max](https://www.apple.com/newsroom/2026/03/apple-debuts-m5-pro-and-m5-max-to-supercharge-the-most-demanding-pro-workflows/) — Apple Newsroom, 3. März 2026: bis zu 64 GB und 307 GB/s (M5 Pro), bis zu 128 GB und 614 GB/s (M5 Max).
+- [StorageReview: Best laptops for local AI](https://www.storagereview.com/best/laptops-local-ai) — im Labor getestete Laptops mit Tok/s und Preisen (aktualisiert am 12. November 2026).
+- [Framework Laptop 16 RTX 5070 graphics module](https://frame.work/products/laptop16-graphics-module-nvidia-geforce-rtx-5070) — offizielle Listung der 8-GB- und 12-GB-Module.
+- [MacBook Neo technical specifications](https://www.apple.com/macbook-neo/specs/) — Apple: 8 GB Unified Memory.
+- [Apple MacBook Neo review (Tom\'s Hardware)](https://www.tomshardware.com/laptops/macbooks/apple-macbook-neo-a18-pro-review) — Testbericht mit Startpreis von 599 US-Dollar.
+- [Best Laptops for Local LLMs (Computing for Geeks)](https://computingforgeeks.com/best-laptop-for-local-llm/) — unabhängiger Ratgeber mit Modell-Speicher-Tabelle, bandbreitenbasierter Geschwindigkeitstabelle und Hinweisen zum Energiemodus.
+- [Apple introduces the new 14-inch MacBook Pro with M6](https://www.apple.com/newsroom/2026/10/apple-introduces-the-new-14-inch-macbook-pro-with-m6/) — Apple Newsroom, 27. Oktober 2026: M6-Chip, Startpreis 1.999 US-Dollar, 16 GB Unified Memory als Einstieg.
+- Das hängt von Ihrer Priorität ab. Ein MacBook Pro teilt einen einzigen Unified-Memory-Pool zwischen CPU und GPU, sodass es größere Modelle aufnimmt, weitaus effizienter arbeitet und im Akkubetrieb nutzbar bleibt. Ein Gaming-Laptop mit einer NVIDIA-RTX-GPU mit viel VRAM führt 7B-13B-Modelle oft schne
+- Ein DRAM-Mangel, ausgelöst dadurch, dass Speicherhersteller Kapazitäten in KI-Rechenzentren verlagern, hat die Laptop-Preise im Verlauf von 2026 nach oben getrieben. Notebookcheck nennt Preiserhöhungen von grob 15-30 Prozent bei einzelnen Modellen von Dell, Lenovo, Acer und ASUS, und einige Analyste
+- Häufig ja. Für mittelständische Unternehmen ist ein Laptop für lokale LLMs oft die pragmatischste Einstiegslösung in KI: Die einmaligen Anschaffungskosten ersetzen laufende Cloud-API-Gebühren, sensible Mandanten-, Kunden- oder Produktionsdaten können lokal verarbeitet werden, sofern keine Tools Date
+- Was ist ein NVIDIA-RTX-Spark-Laptop, und eignet er sich für lokale LLMs?
+- RTX Spark ist NVIDIAs Windows-Plattform für Laptops und Desktops, die eine Blackwell-RTX-GPU mit einer Grace-CPU und bis zu 128 GB Unified Memory kombiniert; NVIDIA kündigte am 16. Oktober 2026 Laptops von ASUS, Dell, HP, Lenovo, Microsoft und MSI ab 2.599 US-Dollar an. Der große gemeinsame Speicher
+- Reicht das MacBook Neo für lokale LLMs?
+- Nur für sehr kleine Modelle. Apple nennt für das MacBook Neo 8 GB Unified Memory und 60 GB/s Speicherbandbreite, Tom\'s Hardware nennt einen Startpreis von 599 US-Dollar. Die 8 GB teilen sich macOS und Ihre Apps, daher sind nur sehr kleine Modelle realistisch; wir haben das MacBook Neo nicht gemesse
+- Welches MacBook Pro eignet sich am besten für lokale LLMs?
+- Wählen Sie zuerst nach Unified Memory, dann nach Chip. Laut Apple reicht das 14-Zoll-Modell mit M6 bis 32 GB, der M5 Pro bis 64 GB (bis zu 307 GB/s) und der M5 Max bis 128 GB (bis zu 614 GB/s). Ein 70B-Modell bei Q4 braucht grob 40-45 GB, passt also auf einen M5 Pro mit 64 GB oder einen M5 Max; der 
+- Was begrenzt die Tokens pro Sekunde bei einem Laptop?
+- Vor allem die Speicherbandbreite. Für jedes erzeugte Token werden die aktiven Modellgewichte einmal aus dem Speicher gelesen, daher ist die Geschwindigkeit grob auf die Speicherbandbreite geteilt durch die Modelldateigröße begrenzt. Rechnerisch erreicht eine 40-GB-Modelldatei höchstens etwa 15 Tok/s
+- Braucht ein längeres Kontextfenster auf dem Laptop mehr Speicher?
+- Ja. Der KV-Cache wächst mit jedem Token Kontext und liegt neben dem Modell im Speicher. Bei Qwen3-8B (laut Hugging-Face-Konfiguration 36 Schichten, 8 Key-Value-Köpfe und Kopfdimension 128) mit 16-Bit-Genauigkeit braucht jedes Token 2 x 36 x 8 x 128 x 2 Byte, also etwa 144 KiB; ein Kontext von 32.768
+- La plupart des conseils sur les ordinateurs portables pour LLM locaux commencent par le GPU et s\'arrêtent là. Le chiffre qui décide réellement du modèle qui tient, c\'est la mémoire : la VRAM sur un portable de jeu Windows, ou la mémoire unifiée sur Apple Silicon — et un modèle qui ne tient pas en 
+- MacBook Pro, ThinkPad, ASUS ROG, Framework 16 — cinq familles de portables pour LLM locaux, une règle : acheter pour la mémoire. La VRAM ou la mémoire unifiée décide du modèle qui tient, pas le nom du GPU.
+- NVIDIA RTX Spark laptop (up to 128 GB unified memory)
+- Le plus de mémoire portable : Apple MacBook Pro à grande mémoire unifiée — plus grands modèles, longue autonomie
+- RTX Spark et Ryzen AI Max+
+- **Parmi les plus rapides en 7B-13B : un portable de jeu NVIDIA à forte VRAM.** Une station de travail Lenovo ThinkPad ou un portable ASUS ROG équipé d\'un GPU RTX figure parmi les options les plus rapides pour les modèles 7B-13B une fois branché, selon le GPU exact et le refroidissement. Les GPU de 
+- **Grands modèles sous Windows : RTX Spark et Ryzen AI Max+.** Depuis octobre 2026, les portables NVIDIA RTX Spark (jusqu\'à 128 Go de mémoire unifiée, à partir de 2 599 $ US selon NVIDIA) et AMD Ryzen AI Max+ (jusqu\'à 96 Go attribuables sur le HP ZBook Ultra G1a 14) offrent aux acheteurs Windows un
+- **Portable NVIDIA RTX Spark / Ryzen AI Max+ :** mémoire unifiée jusqu\'à 128 Go sous Windows — l\'alternative au MacBook Pro pour les modèles au-delà de 24 Go.
+- Comment les cinq familles de portables se comparent pour les LLM locaux
+- Plus grands modèles de façon portable, longue autonomie
+- Portable NVIDIA RTX Spark / Ryzen AI Max+
+- Mémoire unifiée (CPU + GPU partagés), jusqu\'à 128 Go
+- Pas de valeur 8B ; StorageReview : 89.5 tok/s avec Qwen3.6-35B-A3B (autre suite de tests)
+- Grands modèles sous Windows
+- À partir de 2 599 $ US (NVIDIA) ; vérifier le prix actuel
+- Je veux de grands modèles sous Windows plutôt que sur un Mac
+- Portable NVIDIA RTX Spark ou Ryzen AI Max+ avec 64-128 Go de mémoire unifiée
+- **Nouvelle puce d\'entrée M6 :** selon l\'annonce d\'Apple du 27 octobre 2026, le MacBook Pro 14 pouces avec M6 démarre à 1 999 $ US et est livré à partir du 6 novembre 2026 ; les caractéristiques d\'Apple indiquent 16, 24 ou 32 Go de mémoire unifiée jusqu\'à 170 Go/s, et Apple annonce un traitement
+- **Le mode d\'alimentation compte :** Computing for Geeks rapporte, en citant un classement public de benchmarks CUDA, qu\'un HP Omen Max 16 avec RTX 5090 décodait à 1 à 4 pour cent de sa vitesse à 175 W entre 140 et 160 W, mais environ 28 pour cent plus lentement en mode 95 W. Vérifiez le réglage d\
+- Portables NVIDIA RTX Spark et Ryzen AI Max+ : beaucoup de mémoire sous Windows
+- **Les portables NVIDIA RTX Spark, en vente depuis octobre 2026, et les portables AMD Ryzen AI Max+ sont la voie Windows vers les modèles qui ne tiennent pas dans un GPU de portable de 24 Go.** Les deux partagent un seul pool de mémoire unifiée entre le CPU et le GPU : la taille du modèle est limitée
+- **De quoi s\'agit-il :** selon l\'annonce de NVIDIA du 16 octobre 2026, RTX Spark associe un GPU Blackwell RTX et un CPU Grace avec jusqu\'à 128 Go de mémoire unifiée ; les portables viennent d\'ASUS, Dell, HP, Lenovo, Microsoft et MSI. NVIDIA indique Windows 11 comme système pris en charge et ne me
+- **Prix :** NVIDIA annonce des portables à partir de 2 599 $ US, les prix et configurations variant selon les régions. Dans le test de StorageReview, le HP OmniBook Ultra 16 avec 128 Go coûtait 6 229,99 $ US sur HP.com (au 14 octobre 2026), et la version 32 Go 3 199,99 $ US.
+- **Vitesse mesurée :** StorageReview a mesuré le HP OmniBook Ultra 16 de 128 Go (RTX Spark) à 89.5 tok/s avec Qwen3.6-35B-A3B et 58.0 tok/s avec gpt-oss:20b, selon sa propre suite de tests RTX Spark ; ces chiffres ne sont pas comparables à ses autres tests de portables.
+- **Alternative Ryzen AI Max+ :** le HP ZBook Ultra G1a 14 avec Ryzen AI Max+ PRO 395 offre jusqu\'à 96 Go de mémoire unifiée attribuable ; StorageReview y a mesuré Gemma 3 27B à 8.96 tok/s. L\'ASUS ROG Flow Z13 évoqué plus haut utilise le Ryzen AI Max+ 395.
+- **Linux :** les pages de NVIDIA n\'indiquent que Windows 11. Computing for Geeks rapporte qu\'un portable RTX Spark testé décodait environ 79 pour cent plus lentement sous Linux natif, tandis que le sous-système Windows pour Linux égalait la vitesse de Windows ; il s\'agit d\'un seul rapport seconda
+- **Pourquoi s\'en passer :** une configuration de 128 Go figure parmi les portables les plus chers de ce guide (voir les prix ci-dessus), NVIDIA n
+- avons trouvé aucun benchmark comparant RTX Spark, Ryzen AI Max+ et MacBook Pro M5 Max avec le même modèle et les mêmes réglages.
+- Considérez séparément les vitesses issues de suites de tests différentes : les chiffres de StorageReview ci-dessus proviennent d\'outils et de modèles différents ; ils montrent ce que chaque portable peut faire, pas lequel est le plus rapide.
+- **Module graphique (RTX 5070) :** Framework vend pour le Laptop 16 un module RTX 5070 de 8 Go ou 12 Go de GDDR7 (jusqu\'à 100 W de TGP) ; sur la boutique allemande de Framework, il était affiché à 779 € et 1 329 € TVA comprise, et épuisé, le 18 décembre 2026.
+- **Modèles à mélange d\'experts (environ 21-22 Go en Q4) :** un modèle comme Qwen3.6-35B-A3B a un fichier Q4_K_M d\'environ 21-22 Go ; prévoyez 24 Go de VRAM ou de mémoire unifiée avec un contexte court et environ 32 Go pour avoir de la marge (calculateurs tiers ; estimations, pas des chiffres de Qwe
+- [NVIDIA RTX Spark PCs Available Today](https://nvidianews.nvidia.com/news/nvidia-rtx-spark-pcs-available-today-a-new-beginning-for-windows-pcs) — communiqué de NVIDIA du 16 octobre 2026 : fabricants de portables, jusqu\'à 128 Go de mémoire unifiée, à partir de 2 599 $ US, Windows.
+- [Apple debuts M5 Pro and M5 Max](https://www.apple.com/newsroom/2026/03/apple-debuts-m5-pro-and-m5-max-to-supercharge-the-most-demanding-pro-workflows/) — Apple Newsroom, 3 mars 2026 : jusqu\'à 64 Go et 307 Go/s (M5 Pro), jusqu\'à 128 Go et 614 Go/s (M5 Max).
+- [StorageReview: Best laptops for local AI](https://www.storagereview.com/best/laptops-local-ai) — portables testés en laboratoire avec tok/s et prix (mis à jour le 12 novembre 2026).
+- [Framework Laptop 16 RTX 5070 graphics module](https://frame.work/products/laptop16-graphics-module-nvidia-geforce-rtx-5070) — fiche officielle des modules de 8 Go et 12 Go.
+- [MacBook Neo technical specifications](https://www.apple.com/macbook-neo/specs/) — Apple : 8 Go de mémoire unifiée.
+- [Apple MacBook Neo review (Tom\'s Hardware)](https://www.tomshardware.com/laptops/macbooks/apple-macbook-neo-a18-pro-review) — test avec prix de départ de 599 $ US.
+- [Best Laptops for Local LLMs (Computing for Geeks)](https://computingforgeeks.com/best-laptop-for-local-llm/) — guide indépendant avec tableau modèle-mémoire, tableau de vitesse selon la bande passante et notes sur le mode d\'alimentation.
+- [Apple introduces the new 14-inch MacBook Pro with M6](https://www.apple.com/newsroom/2026/10/apple-introduces-the-new-14-inch-macbook-pro-with-m6/) — Apple Newsroom, 27 octobre 2026 : puce M6, prix de départ 1 999 $ US, 16 Go de mémoire unifiée au minimum.
+- Une pénurie de DRAM, due au fait que les fabricants de mémoire réorientent leur capacité vers les centres de données d\'IA, a fait grimper les prix des portables tout au long de 2026. Notebookcheck fait état de hausses d\'environ 15 à 30 % sur certains modèles Dell, Lenovo, Acer et ASUS, et certains
+- Qu\'est-ce qu\'un portable NVIDIA RTX Spark, et convient-il aux LLM locaux ?
+- RTX Spark est la plateforme Windows de NVIDIA pour portables et ordinateurs de bureau, qui associe un GPU Blackwell RTX et un CPU Grace avec jusqu\'à 128 Go de mémoire unifiée ; NVIDIA a annoncé le 16 octobre 2026 des portables d\'ASUS, Dell, HP, Lenovo, Microsoft et MSI à partir de 2 599 $ US. Le g
+- Le MacBook Neo suffit-il pour les LLM locaux ?
+- Seulement pour de très petits modèles. Apple indique 8 Go de mémoire unifiée et 60 Go/s de bande passante pour le MacBook Neo, et Tom\'s Hardware cite un prix de départ de 599 $ US. Ces 8 Go sont partagés avec macOS et vos applications, donc seuls de très petits modèles sont réalistes ; nous n\'avon
+- Quel MacBook Pro choisir pour faire tourner des LLM en local ?
+- Choisissez d\'abord selon la mémoire unifiée, puis selon la puce. D\'après Apple, le modèle 14 pouces M6 monte à 32 Go, le M5 Pro à 64 Go (jusqu\'à 307 Go/s) et le M5 Max à 128 Go (jusqu\'à 614 Go/s). Un modèle 70B en Q4 demande environ 40-45 Go : il faut donc un M5 Pro de 64 Go ou un M5 Max ; le M5
+- Qu\'est-ce qui limite les tokens par seconde sur un portable ?
+- Surtout la bande passante mémoire. Pour chaque token généré, les poids actifs du modèle sont lus une fois en mémoire ; la vitesse est donc plafonnée à peu près à la bande passante divisée par la taille du fichier du modèle. En calcul, un fichier de 40 Go plafonne vers 15 tok/s à 614 Go/s (M5 Max) et
+- Une fenêtre de contexte plus longue consomme-t-elle plus de mémoire sur un portable ?
+- Oui. Le cache KV grandit avec chaque token de contexte et se trouve en mémoire à côté du modèle. Pour Qwen3-8B (36 couches, 8 têtes clé-valeur et une dimension de tête de 128 selon sa configuration Hugging Face) en précision 16 bits, chaque token demande 2 x 36 x 8 x 128 x 2 octets, soit environ 144
+- ローカルLLMノートPCおすすめ：Mac・ThinkPad
+- ローカルLLM向けのノートパソコン選びのアドバイスの多くは、GPUから始まってそこで終わってしまいます。どのモデルが収まるかを実際に決める数値はメモリです。WindowsゲーミングノートパソコンであればVRAM、Apple Siliconであればunified memoryであり、メモリに収まらないモデルは読み込みに失敗するか、スワップに頼って這うように遅くなります。本ガイドでは、3つの購入スタイルにわたって5つのノートパソコン系統を比較します。携帯できる筐体で最大のメモリを得るためのApple MacBook Pro、NVIDIA GPUの速度を求めるためのLenovo ThinkPadまた
+- ローカルLLM向けノートPCのおすすめ：MacBook Pro M5 Pro/Max、ThinkPad、ASUS ROG、Framework 16。RAM・VRAM・unified memoryを購入スタイル別に比較。
+- MacBook Pro、ThinkPad、ASUS ROG、Framework 16 — ローカルLLM向けの5つのノートパソコン系統、ルールは1つ：メモリで選ぶ。どのモデルが収まるかを決めるのはGPU名ではなく、VRAMまたはunified memoryです。
+- NVIDIA RTX Spark laptop (up to 128 GB unified memory)
+- **Windowsで大きなモデルを動かす：RTX SparkとRyzen AI Max+。** 2026年10月以降、NVIDIA RTX Sparkノート（最大128 GBのunified memory、NVIDIAによると$2,599から）とAMD Ryzen AI Max+ノート（HP ZBook Ultra G1a 14では最大96 GBを割り当て可能）が、24 GBのノートPC用VRAMに収まらないモデル向けのunified memoryという選択肢をWindowsユーザーに提供しています。
+- **NVIDIA RTX Spark / Ryzen AI Max+ ノートPC：** Windowsで最大128 GBのunified memory — 24 GBを超えるモデル向けのMacBook Proの代替です。
+- ローカルLLM向けに5つのノートパソコン系統を比較する
+- NVIDIA RTX Spark / Ryzen AI Max+ ノートPC
+- unified memory（CPU+GPU共有）、最大128 GB
+- 8Bの値なし。StorageReview：Qwen3.6-35B-A3Bで89.5 tok/s（別のテスト条件）
+- $2,599から（NVIDIA）；現在の価格を確認
+- Macではなく、Windowsで大きなモデルを動かしたい
+- 64〜128 GBのunified memoryを備えたNVIDIA RTX SparkまたはRyzen AI Max+ノートPC
+- **新しいベースチップM6：** Appleの2026年10月27日の発表によると、M6搭載の14インチMacBook Proは$1,999からで、2026年11月6日から出荷されます。Appleの仕様では、unified memoryは16・24・32 GBで最大170 GB/s、LLMのプロンプト処理はM5搭載の14インチモデルより最大1.3倍高速とされています（Apple自身のテスト）。32 GBを超える場合は、引き続きM5 Pro（最大64 GB）またはM5 Max（最大128 GB）を選びます。
+- **見送る理由：** 電源接続で可能な限り速い7B～13B推論には、VRAMの大きいNVIDIAゲーミングノートパソコンの方が速い傾向があり（GPUと冷却により異なります）、またMacBook Proはユーザー自身が修理できません。
+- **電源モードも影響します：** Computing for Geeksは、公開されているCUDAベンチマークの一覧を引用し、RTX 5090搭載のHP Omen Max 16が140〜160 Wで175 W時の速度の1〜4%以内に収まった一方、95 Wモードでは約28%遅くなったと報告しています。速度を比較する前に、ノートPCの電源設定を確認してください。
+- NVIDIA RTX SparkとRyzen AI Max+搭載ノートPC：Windowsで大容量メモリ
+- **2026年10月に発売されたNVIDIA RTX Sparkノートと、AMD Ryzen AI Max+ノートは、24 GBのノートPC用GPUに収まらないモデルを動かすためのWindows側の選択肢です。** どちらもCPUとGPUで1つのunified memoryプールを共有するため、モデルのサイズは別個のVRAM値ではなく、このプールによって制限されます。
+- **概要：** NVIDIAの2026年10月16日の発表によると、RTX SparkはBlackwell RTX GPUとGrace CPUを組み合わせ、最大128 GBのunified memoryを備えます。ノートはASUS、Dell、HP、Lenovo、Microsoft、MSIから登場しています。NVIDIAは対応OSとしてWindows 11を挙げており、これらのノートについてLinuxには触れていません。
+- **価格：** NVIDIAはノートの開始価格を$2,599としており、価格と構成は地域によって異なります。StorageReviewのレビューでは、128 GBのHP OmniBook Ultra 16はHP.comで$6,229.99（2026年10月14日時点）、32 GB版は$3,199.99でした。
+- **実測速度：** StorageReviewは、128 GBのHP OmniBook Ultra 16（RTX Spark）でQwen3.6-35B-A3Bを89.5 tok/s、gpt-oss:20bを58.0 tok/sと計測しました。RTX Spark用の独自テストスイートによるもので、他のノートPCのテストとは比較できません。
+- **Ryzen AI Max+という選択肢：** Ryzen AI Max+ PRO 395搭載のHP ZBook Ultra G1a 14は、最大96 GBの割り当て可能なunified memoryを備えます。StorageReviewはこの機種でGemma 3 27Bを8.96 tok/sと計測しました。上で紹介したASUS ROG Flow Z13もRyzen AI Max+ 395を搭載しています。
+- **Linux：** NVIDIAのページが挙げているのはWindows 11のみです。Computing for Geeksは、テストされたRTX Sparkノートが、ネイティブLinuxでは約79%遅くデコードした一方、Windows Subsystem for LinuxではWindowsと同等だったと報告しています。これは単一の二次情報なので、Linux環境を計画する前に対応状況を確認してください。
+- **見送る理由：** 128 GB構成は本ガイドの中でも特に高価なノートPCに入ること（上記の価格を参照）、NVIDIAがこれらのノートPCで案内しているのはWindows 11のみであること、そしてRTX Spark・Ryzen AI Max+・MacBook Pro M5 Maxを同じモデル・同じ設定で比較したベンチマークを私たちは確認できていないことです。
+- 異なるテストスイートの速度は別々に扱ってください。上記のStorageReviewの数値はツールもモデルも異なるため、各ノートPCに何ができるかを示すもので、どれが速いかを示すものではありません。
+- **グラフィックスモジュール（RTX 5070）：** FrameworkはLaptop 16向けに、8 GBまたは12 GBのGDDR7を備えたRTX 5070モジュール（最大100 W TGP）を販売しています。2026年12月18日時点で、ドイツのFrameworkストアでは税込779 €と1,329 €で掲載され、売り切れでした。
+- **Mixture-of-Experts（MoE）モデル（Q4で約21〜22 GB）：** Qwen3.6-35B-A3Bのようなモデルは、Q4_K_Mのファイルが約21〜22 GBです。短いコンテキストなら24 GBのVRAMまたはunified memory、余裕を持たせるなら約32 GBを見込んでください（第三者の計算ツールによる推定で、Qwenの公表値ではありません）。16 GBのノートPCには大きすぎ、24 GBのRTX 5090ノートはぎりぎりで、48 GB以上のunified memoryを持つMacやRTX Sparkノートなら余裕を持って収まります（コンテキストが長くなると3
+- [NVIDIA RTX Spark PCs Available Today](https://nvidianews.nvidia.com/news/nvidia-rtx-spark-pcs-available-today-a-new-beginning-for-windows-pcs) — NVIDIAの2026年10月16日のプレスリリース：ノートPCメーカー、最大128 GBのunified memory、$2,599から、Windows。
+- [Apple debuts M5 Pro and M5 Max](https://www.apple.com/newsroom/2026/03/apple-debuts-m5-pro-and-m5-max-to-supercharge-the-most-demanding-pro-workflows/) — Apple Newsroom、2026年3月3日：M5 Proは最大64 GB・307 GB/s、M5 Maxは最大128 GB・614 GB/s。
+- [StorageReview: Best laptops for local AI](https://www.storagereview.com/best/laptops-local-ai) — tok/sと価格付きのラボテスト済みノートPC（2026年11月12日更新）。
+- [Framework Laptop 16 RTX 5070 graphics module](https://frame.work/products/laptop16-graphics-module-nvidia-geforce-rtx-5070) — 8 GBと12 GBモジュールの公式掲載ページ。
+- [MacBook Neo technical specifications](https://www.apple.com/macbook-neo/specs/) — Apple：unified memory 8 GB。
+- [Apple MacBook Neo review (Tom\'s Hardware)](https://www.tomshardware.com/laptops/macbooks/apple-macbook-neo-a18-pro-review) — 開始価格$599を伝えるレビュー。
+- [Best Laptops for Local LLMs (Computing for Geeks)](https://computingforgeeks.com/best-laptop-for-local-llm/) — モデルとメモリの対応表、帯域幅に基づく速度表、電源モードの注記を含む独立ガイド。
+- [Apple introduces the new 14-inch MacBook Pro with M6](https://www.apple.com/newsroom/2026/10/apple-introduces-the-new-14-inch-macbook-pro-with-m6/) — Apple Newsroom、2026年10月27日：M6チップ、開始価格$1,999、unified memoryは16 GBから。
+- メモリメーカーがAIデータセンター向けに生産能力を振り向けたことによるDRAM不足で、2026年を通じてノートパソコンの価格が上昇しています。Notebookcheckの報道では、Dell、Lenovo、Acer、ASUSの一部のモデルでおよそ15～30%の値上げが伝えられており、一部のアナリストは供給の逼迫が2027年まで続くと見ています。どのモデルが収まるかを決めるのはメモリの仕様なので、他のアップグレードよりも必要なメモリを優先し、購入前にリアルタイムの価格を確認してください。
+- NVIDIA RTX Sparkノートとは何ですか？ローカルLLMに向いていますか？
+- RTX Sparkは、Blackwell RTX GPUとGrace CPU、最大128 GBのunified memoryを組み合わせた、NVIDIAのノートPC・デスクトップ向けWindowsプラットフォームです。NVIDIAは2026年10月16日に、ASUS、Dell、HP、Lenovo、Microsoft、MSIのノートを$2,599からと発表しました。共有メモリプールが大きいため、24 GBのノートPC用GPUに収まらないモデルも読み込めます。StorageReviewは128 GBのHP OmniBook Ultra 16でQwen3.6-35B-A3Bを89.5 tok/sと計
+- MacBook NeoはローカルLLMに十分ですか？
+- 非常に小さなモデルに限られます。AppleはMacBook Neoのunified memoryを8 GB、メモリ帯域幅を60 GB/sとしており、Tom\'s Hardwareは開始価格を$599と伝えています。この8 GBはmacOSやアプリと共有されるため、現実的なのは非常に小さなモデルだけです。MacBook Neoは私たちでは計測していません。7B〜13Bのモデルには16〜24 GB以上を選んでください。
+- ローカルLLMに最適なMacBook Proはどれですか？
+- まずunified memory、次にチップで選びます。Appleによると、M6搭載の14インチは最大32 GB、M5 Proは最大64 GB（最大307 GB/s）、M5 Maxは最大128 GB（最大614 GB/s）です。70BモデルのQ4は約40〜45 GBを必要とするため、64 GBのM5 ProかM5 Maxが必要で、M5 Maxはメモリ帯域幅が約2倍あり、一般に生成が速くなります。購入後にメモリは増設できないため、予算の許す最大構成を選んでください。
+- ノートPCで1秒あたりのトークン数を決めるものは何ですか？
+- 主にメモリ帯域幅です。1トークンを生成するたびに、アクティブなモデルの重みをメモリから1回読み込むため、速度はおおむねメモリ帯域幅÷モデルのファイルサイズで頭打ちになります。計算上、40 GBのモデルファイルは614 GB/s（M5 Max）で約15 tok/s、170 GB/s（M6）で約4 tok/sが上限で、実際の速度はそれより低くなります。そのため、GPUの演算性能そのものよりも、高帯域のメモリや、トークンごとにアクティブなエキスパートだけを読むMixture-of-Expertsモデルのほうが重要です。
+- コンテキストを長くすると、ノートPCではメモリをより多く使いますか？
+- はい。KVキャッシュはコンテキストのトークンごとに増え、モデルと並んでメモリに載ります。Qwen3-8B（Hugging Faceの設定では36層、8個のキー・バリューヘッド、ヘッド次元128）を16ビット精度で使う場合、1トークンあたり2 x 36 x 8 x 128 x 2バイト、約144 KiBが必要で、32,768トークンのコンテキストではモデルの重みに加えて約4.5 GiBが必要です。コンテキスト長を伸ばすときは、メモリに余裕を持たせてください。
+- 大多数关于本地大语言模型笔记本的建议都从 GPU 说起，也止于 GPU。真正决定哪个模型能装下的数字是内存：Windows 游戏本上的 VRAM，或 Apple Silicon 上的统一内存——装不进内存的模型要么加载失败，要么靠交换分区慢得像爬。本指南按三种购买取向对比五个笔记本系列：追求便携机身中最大内存的 Apple MacBook Pro，追求 NVIDIA GPU 速度的 Lenovo ThinkPad 或 ASUS ROG 游戏本，以及追求可维修与可升级的 Framework Laptop 16。受散热限制，便携机型的运行速度通常比搭载同款芯片的台式机慢 20-30%。2026 年
+- MacBook Pro、ThinkPad、ASUS ROG、Framework 16——五个运行本地大语言模型的笔记本系列，一条准则：按内存选购。决定能装下哪个模型的是 VRAM 或统一内存，而非 GPU 名称。
+- NVIDIA RTX Spark laptop (up to 128 GB unified memory)
+- RTX Spark 与 Ryzen AI Max+
+- **Windows 上的大模型：RTX Spark 与 Ryzen AI Max+。** 自 2026 年 10 月起，NVIDIA RTX Spark 笔记本（统一内存最高 128 GB，据 NVIDIA 称 $2,599 起）和 AMD Ryzen AI Max+ 笔记本（HP ZBook Ultra G1a 14 最高可分配 96 GB）为 Windows 用户提供了统一内存方案，用于装不进 24 GB 笔记本 VRAM 的模型。
+- **NVIDIA RTX Spark / Ryzen AI Max+ 笔记本：** Windows 上最高 128 GB 统一内存——超过 24 GB 的模型可替代 MacBook Pro。
+- NVIDIA RTX Spark / Ryzen AI Max+ 笔记本
+- 统一内存（CPU + GPU 共用），最高 128 GB
+- 无 8B 数据；StorageReview：Qwen3.6-35B-A3B 上 89.5 tok/s（测试条件不同）
+- 我想在 Windows 而不是 Mac 上运行大模型
+- 配备 64-128 GB 统一内存的 NVIDIA RTX Spark 或 Ryzen AI Max+ 笔记本
+- **新的入门芯片 M6：** 据 Apple 2026 年 10 月 27 日的发布，搭载 M6 的 14 英寸 MacBook Pro 起售价 $1,999，自 2026 年 11 月 6 日起发货；Apple 的规格列出 16、24 或 32 GB 统一内存，带宽最高 170 GB/s，并称其 LLM 提示词处理速度最高比搭载 M5 的 14 英寸机型快 1.3 倍（Apple 自行测试）。需要超过 32 GB 时，仍须选择 M5 Pro（最高 64 GB）或 M5 Max（最高 128 GB）。
+- **电源模式很重要：** Computing for Geeks 引用公开的 CUDA 基准排行榜报告称，搭载 RTX 5090 的 HP Omen Max 16 在 140-160 W 下的解码速度与 175 W 时相差 1% 至 4%，但在 95 W 模式下慢了约 28%。比较速度前，请先确认笔记本的电源设置。
+- NVIDIA RTX Spark 与 Ryzen AI Max+ 笔记本：Windows 上的大内存方案
+- **自 2026 年 10 月起上市的 NVIDIA RTX Spark 笔记本，以及 AMD Ryzen AI Max+ 笔记本，是在 Windows 上运行装不进 24 GB 笔记本 GPU 的模型的途径。** 两者都让 CPU 和 GPU 共用同一块统一内存，因此模型大小受这块内存限制，而不是受单独的 VRAM 数值限制。
+- **是什么：** 根据 NVIDIA 2026 年 10 月 16 日的发布，RTX Spark 将 Blackwell RTX GPU 与 Grace CPU 结合，统一内存最高 128 GB；笔记本来自华硕、戴尔、惠普、联想、微软和 MSI。NVIDIA 列出的支持系统为 Windows 11，未提及这些笔记本支持 Linux。
+- **价格：** NVIDIA 称笔记本起售价为 $2,599，价格与配置因地区而异。在 StorageReview 的评测中，128 GB 的 HP OmniBook Ultra 16 在 HP.com 上售价 $6,229.99（截至 2026 年 10 月 14 日），32 GB 版本为 $3,199.99。
+- **实测速度：** StorageReview 在 128 GB 的 HP OmniBook Ultra 16（RTX Spark）上测得 Qwen3.6-35B-A3B 为 89.5 tok/s，gpt-oss:20b 为 58.0 tok/s，使用的是其专为 RTX Spark 设计的测试套件，数据与其他笔记本测试不可直接比较。
+- **Ryzen AI Max+ 的选择：** 搭载 Ryzen AI Max+ PRO 395 的 HP ZBook Ultra G1a 14 最高提供 96 GB 可分配统一内存；StorageReview 在其上测得 Gemma 3 27B 为 8.96 tok/s。上文介绍的华硕 ROG Flow Z13 同样采用 Ryzen AI Max+ 395。
+- **Linux：** NVIDIA 的页面只列出 Windows 11。Computing for Geeks 报告称，一台受测的 RTX Spark 笔记本在原生 Linux 下解码速度慢了约 79%，而 Windows Subsystem for Linux 与 Windows 速度相当；这只是单一的二手报道，因此在规划 Linux 环境前请先确认是否受支持。
+- **为什么不选：** 128 GB 配置属于本指南中最贵的笔记本之一（见上文价格），NVIDIA 对这些笔记本仅列出 Windows 11，而且我们没有找到用同一模型、同一设置对比 RTX Spark、Ryzen AI Max+ 和 MacBook Pro M5 Max 的基准测试。
+- 请把不同测试套件得出的速度分开看待：上文 StorageReview 的数字来自不同的工具和模型，只能说明每台笔记本能做到什么，不能说明哪台更快。
+- **显卡模块（RTX 5070）：** Framework 为 Laptop 16 提供 8 GB 或 12 GB GDDR7 的 RTX 5070 模块（最高 100 W TGP）；2026 年 12 月 18 日，Framework 德国商店将其标价为含税 779 € 和 1,329 €，并显示已售罄。
+- **混合专家（MoE）模型（Q4 下约 21-22 GB）：** 像 Qwen3.6-35B-A3B 这样的模型，Q4_K_M 文件约 21-22 GB；上下文较短时请预留 24 GB VRAM 或统一内存，想要余量则约 32 GB（第三方计算器的估算值，并非 Qwen 官方数据）。这超出了 16 GB 笔记本的能力；24 GB 的 RTX 5090 笔记本处于临界，48 GB 及以上统一内存的 Mac 或 RTX Spark 笔记本可以从容容纳（上下文变长后 32 GB 会比较紧张）。
+- [NVIDIA RTX Spark PCs Available Today](https://nvidianews.nvidia.com/news/nvidia-rtx-spark-pcs-available-today-a-new-beginning-for-windows-pcs) — NVIDIA 2026 年 10 月 16 日新闻稿：笔记本厂商、统一内存最高 128 GB、$2,599 起、Windows。
+- [Apple debuts M5 Pro and M5 Max](https://www.apple.com/newsroom/2026/03/apple-debuts-m5-pro-and-m5-max-to-supercharge-the-most-demanding-pro-workflows/) — Apple 新闻中心，2026 年 3 月 3 日：M5 Pro 最高 64 GB、307 GB/s，M5 Max 最高 128 GB、614 GB/s。
+- [StorageReview: Best laptops for local AI](https://www.storagereview.com/best/laptops-local-ai) — 经实验室测试的笔记本，含 tok/s 与价格（2026 年 11 月 12 日更新）。
+- [Framework Laptop 16 RTX 5070 graphics module](https://frame.work/products/laptop16-graphics-module-nvidia-geforce-rtx-5070) — 8 GB 与 12 GB 模块的官方页面。
+- [MacBook Neo technical specifications](https://www.apple.com/macbook-neo/specs/) — Apple：8 GB 统一内存。
+- [Apple MacBook Neo review (Tom\'s Hardware)](https://www.tomshardware.com/laptops/macbooks/apple-macbook-neo-a18-pro-review) — 评测文章，起售价 $599。
+- [Best Laptops for Local LLMs (Computing for Geeks)](https://computingforgeeks.com/best-laptop-for-local-llm/) — 独立指南，含模型与内存对照表、基于带宽的速度表及电源模式说明。
+- [Apple introduces the new 14-inch MacBook Pro with M6](https://www.apple.com/newsroom/2026/10/apple-introduces-the-new-14-inch-macbook-pro-with-m6/) — Apple 新闻中心，2026 年 10 月 27 日：M6 芯片，起售价 $1,999，统一内存起步 16 GB。
+- 由于内存厂商把产能转向 AI 数据中心，DRAM 短缺在 2026 年推高了笔记本价格。据 Notebookcheck 报道，戴尔、联想、宏碁和华硕的部分机型涨幅约为 15-30%，一部分分析师预计供应紧张将持续到 2027 年。因为内存正是决定能装下哪些模型的规格，请把预算优先用在你所需的内存上，而不是其他升级，并在购买前确认实时价格。
+- 什么是 NVIDIA RTX Spark 笔记本？适合运行本地大语言模型吗？
+- RTX Spark 是 NVIDIA 面向笔记本和台式机的 Windows 平台，将 Blackwell RTX GPU 与 Grace CPU 结合，统一内存最高 128 GB；NVIDIA 于 2026 年 10 月 16 日宣布了来自华硕、戴尔、惠普、联想、微软和 MSI的笔记本，起售价 $2,599。庞大的共享内存池让它能加载装不进 24 GB 笔记本 GPU 的模型。StorageReview 在 128 GB 的 HP OmniBook Ultra 16 上测得 Qwen3.6-35B-A3B 为 89.5 tok/s。据 NVIDIA 称，RTX Spark 仅支持 Window
+- MacBook Neo 够用来运行本地大语言模型吗？
+- 只够运行非常小的模型。Apple 给出的 MacBook Neo 统一内存为 8 GB、内存带宽为 60 GB/s，Tom\'s Hardware 报道起售价为 $599。这 8 GB 要与 macOS 和其他应用共用，因此只有非常小的模型才现实；我们没有实测过 MacBook Neo。运行 7B-13B 模型请选择 16-24 GB 或更大内存。
+- 运行本地大语言模型，哪款 MacBook Pro 最合适？
+- 先按统一内存选，再按芯片选。据 Apple 称，搭载 M6 的 14 英寸机型最高 32 GB，M5 Pro 最高 64 GB（带宽最高 307 GB/s），M5 Max 最高 128 GB（带宽最高 614 GB/s）。Q4 量化的 70B 模型约需 40-45 GB，因此需要 64 GB 的 M5 Pro 或 M5 Max；M5 Max 的内存带宽约为前者的两倍，通常意味着生成更快。内存在购买后无法升级，请按预算买下尽可能大的配置。
+- 笔记本上每秒生成多少 token，主要受什么限制？
+- 主要受内存带宽限制。每生成一个 token，都要从内存读取一次活跃的模型权重，所以速度上限大致是内存带宽除以模型文件大小。按算术计算，40 GB 的模型文件在 614 GB/s（M5 Max）下上限约 15 tok/s，在 170 GB/s（M6）下约 4 tok/s；实际速度更低。因此，高带宽内存，以及每个 token 只读取活跃专家的混合专家模型，比单纯的 GPU 算力更重要。
+- 会。KV 缓存随每个上下文 token 增长，并与模型一起放在内存中。以 Qwen3-8B 为例（据其 Hugging Face 配置为 36 层、8 个键值头、头维度 128），在 16 位精度下每个 token 需要 2 x 36 x 8 x 128 x 2 字节，约 144 KiB，因此 32,768 个 token 的上下文会在模型权重之外多占约 4.5 GiB。提高上下文长度时请预留更多内存。
+- La mayoría de los consejos sobre portátiles para LLMs locales empiezan por la GPU y terminan ahí. El número que realmente decide qué modelo cabe es la memoria: la VRAM en un portátil gaming de Windows, o la memoria unificada en Apple Silicon — y un modelo que no cabe en memoria no logra cargarse o v
+- MacBook Pro, ThinkPad, ASUS ROG, Framework 16 — cinco familias de portátiles para LLMs locales, una regla: compra por memoria. La VRAM o la memoria unificada decide el modelo que cabe, no el nombre de la GPU.
+- NVIDIA RTX Spark laptop (up to 128 GB unified memory)
+- RTX Spark y Ryzen AI Max+
+- **Modelos grandes en Windows: RTX Spark y Ryzen AI Max+.** Desde octubre de 2026, los portátiles NVIDIA RTX Spark (hasta 128 GB de memoria unificada, desde $2,599 según NVIDIA) y AMD Ryzen AI Max+ (hasta 96 GB asignables en el HP ZBook Ultra G1a 14) ofrecen a quien compra en Windows una opción de me
+- **Portátil NVIDIA RTX Spark / Ryzen AI Max+:** memoria unificada de hasta 128 GB en Windows — la alternativa al MacBook Pro para modelos de más de 24 GB.
+- Cómo se comparan las cinco familias de portátiles para LLMs locales
+- Portátil NVIDIA RTX Spark / Ryzen AI Max+
+- Memoria unificada (CPU + GPU compartidas), hasta 128 GB
+- Sin dato de 8B; StorageReview: 89.5 tok/s con Qwen3.6-35B-A3B (otro conjunto de pruebas)
+- Modelos grandes en Windows
+- Desde $2,599 (NVIDIA); comprueba el precio actual
+- Quiero modelos grandes en Windows en lugar de en un Mac
+- Portátil NVIDIA RTX Spark o Ryzen AI Max+ con 64-128 GB de memoria unificada
+- **Nuevo chip base M6:** según el anuncio de Apple del 27 de octubre de 2026, el MacBook Pro de 14 pulgadas con M6 empieza en $1,999 y se envía desde el 6 de noviembre de 2026; las especificaciones de Apple indican 16, 24 o 32 GB de memoria unificada con hasta 170 GB/s, y Apple afirma un procesamient
+- **El modo de energía importa:** Computing for Geeks informa, citando un ranking público de benchmarks CUDA, que un HP Omen Max 16 con RTX 5090 decodificaba entre un 1 y un 4 por ciento de su velocidad a 175 W con 140-160 W, pero un 28 por ciento más lento en su modo de 95 W. Revisa el ajuste de ener
+- Portátiles NVIDIA RTX Spark y Ryzen AI Max+: mucha memoria en Windows
+- **Los portátiles NVIDIA RTX Spark, a la venta desde octubre de 2026, y los portátiles AMD Ryzen AI Max+ son el camino en Windows hacia modelos que no caben en una GPU de portátil de 24 GB.** Ambos comparten un único pool de memoria unificada entre CPU y GPU, así que el tamaño del modelo lo limita es
+- **Qué es:** según el anuncio de NVIDIA del 16 de octubre de 2026, RTX Spark combina una GPU Blackwell RTX y una CPU Grace con hasta 128 GB de memoria unificada; los portátiles son de ASUS, Dell, HP, Lenovo, Microsoft y MSI. NVIDIA indica Windows 11 como sistema operativo compatible y no menciona Lin
+- **Precio:** NVIDIA indica que los portátiles empiezan en $2,599, y que los precios y configuraciones varían según la región. En el análisis de StorageReview, el HP OmniBook Ultra 16 con 128 GB costaba $6,229.99 en HP.com (a 14 de octubre de 2026) y la versión de 32 GB, $3,199.99.
+- **Velocidad medida:** StorageReview midió el HP OmniBook Ultra 16 de 128 GB (RTX Spark) en 89.5 tok/s con Qwen3.6-35B-A3B y 58.0 tok/s con gpt-oss:20b, con su propio conjunto de pruebas para RTX Spark; las cifras no son comparables con sus otras pruebas de portátiles.
+- **Alternativa Ryzen AI Max+:** el HP ZBook Ultra G1a 14 con Ryzen AI Max+ PRO 395 ofrece hasta 96 GB de memoria unificada asignable; StorageReview midió en él Gemma 3 27B a 8.96 tok/s. El ASUS ROG Flow Z13 descrito arriba usa el Ryzen AI Max+ 395.
+- **Linux:** las páginas de NVIDIA solo indican Windows 11. Computing for Geeks informa de que un portátil RTX Spark probado decodificaba un 79 por ciento más lento en Linux nativo, mientras que el Subsistema de Windows para Linux igualaba la velocidad de Windows; es un único informe secundario, así q
+- **Por qué descartarlo:** una configuración de 128 GB está entre los portátiles más caros de esta guía (ver los precios arriba), NVIDIA solo indica Windows 11 para estos portátiles y no hemos encontrado ningún benchmark que compare RTX Spark, Ryzen AI Max+ y MacBook Pro M5 Max con el mismo modelo y l
+- Trata por separado las velocidades de distintos conjuntos de pruebas: las cifras de StorageReview de arriba proceden de herramientas y modelos distintos, así que muestran lo que puede hacer cada portátil, no cuál es más rápido.
+- **Módulo gráfico (RTX 5070):** Framework vende para el Laptop 16 un módulo RTX 5070 de 8 GB o 12 GB de GDDR7 (hasta 100 W de TGP); en la tienda alemana de Framework figuraba a 779 € y 1.329 € con IVA incluido, y agotado, el 18 de diciembre de 2026.
+- **Modelos de mezcla de expertos (unos 21-22 GB en Q4):** un modelo como Qwen3.6-35B-A3B tiene un archivo Q4_K_M de unos 21-22 GB; cuenta con 24 GB de VRAM o memoria unificada con contexto corto y unos 32 GB para tener margen (calculadoras de terceros; estimaciones, no cifras de Qwen). Es demasiado p
+- [NVIDIA RTX Spark PCs Available Today](https://nvidianews.nvidia.com/news/nvidia-rtx-spark-pcs-available-today-a-new-beginning-for-windows-pcs) — comunicado de NVIDIA del 16 de octubre de 2026: fabricantes de portátiles, hasta 128 GB de memoria unificada, desde $2,599, Windows.
+- [Apple debuts M5 Pro and M5 Max](https://www.apple.com/newsroom/2026/03/apple-debuts-m5-pro-and-m5-max-to-supercharge-the-most-demanding-pro-workflows/) — Apple Newsroom, 3 de marzo de 2026: hasta 64 GB y 307 GB/s (M5 Pro), hasta 128 GB y 614 GB/s (M5 Max).
+- [StorageReview: Best laptops for local AI](https://www.storagereview.com/best/laptops-local-ai) — portátiles probados en laboratorio con tok/s y precios (actualizado el 12 de noviembre de 2026).
+- [Framework Laptop 16 RTX 5070 graphics module](https://frame.work/products/laptop16-graphics-module-nvidia-geforce-rtx-5070) — ficha oficial de los módulos de 8 GB y 12 GB.
+- [MacBook Neo technical specifications](https://www.apple.com/macbook-neo/specs/) — Apple: 8 GB de memoria unificada.
+- [Apple MacBook Neo review (Tom\'s Hardware)](https://www.tomshardware.com/laptops/macbooks/apple-macbook-neo-a18-pro-review) — análisis con un precio inicial de $599.
+- [Best Laptops for Local LLMs (Computing for Geeks)](https://computingforgeeks.com/best-laptop-for-local-llm/) — guía independiente con tabla modelo-memoria, tabla de velocidad según ancho de banda y notas sobre el modo de energía.
+- [Apple introduces the new 14-inch MacBook Pro with M6](https://www.apple.com/newsroom/2026/10/apple-introduces-the-new-14-inch-macbook-pro-with-m6/) — Apple Newsroom, 27 de octubre de 2026: chip M6, precio inicial de $1,999, 16 GB de memoria unificada de partida.
+- Una escasez de DRAM, provocada por los fabricantes de memoria que destinan capacidad a los centros de datos de IA, ha encarecido los portátiles a lo largo de 2026. Según Notebookcheck, las subidas rondan el 15-30 % en algunos modelos de Dell, Lenovo, Acer y ASUS, y algunos analistas esperan que el s
+- ¿Qué es un portátil NVIDIA RTX Spark y sirve para LLMs locales?
+- RTX Spark es la plataforma Windows de NVIDIA para portátiles y sobremesas, que combina una GPU Blackwell RTX y una CPU Grace con hasta 128 GB de memoria unificada; NVIDIA anunció el 16 de octubre de 2026 portátiles de ASUS, Dell, HP, Lenovo, Microsoft y MSI desde $2,599. El gran pool de memoria comp
+- ¿Basta el MacBook Neo para LLMs locales?
+- Solo para modelos muy pequeños. Apple indica para el MacBook Neo 8 GB de memoria unificada y 60 GB/s de ancho de banda, y Tom\'s Hardware cita un precio inicial de $599. Esos 8 GB se comparten con macOS y tus apps, así que solo son realistas modelos muy pequeños; no hemos medido el MacBook Neo. Para
+- ¿Qué MacBook Pro es mejor para ejecutar LLMs locales?
+- Elige primero por memoria unificada y después por chip. Según Apple, el modelo de 14 pulgadas con M6 llega a 32 GB, el M5 Pro a 64 GB (hasta 307 GB/s) y el M5 Max a 128 GB (hasta 614 GB/s). Un modelo de 70B en Q4 necesita unos 40-45 GB, así que requiere un M5 Pro de 64 GB o un M5 Max; el M5 Max tien
+- ¿Qué limita los tokens por segundo en un portátil?
+- Sobre todo el ancho de banda de memoria. Para generar cada token se leen una vez los pesos activos del modelo, así que la velocidad queda limitada aproximadamente por el ancho de banda dividido entre el tamaño del archivo del modelo. Como cálculo, un archivo de 40 GB llega como máximo a unos 15 tok/
+- ¿Una ventana de contexto más larga usa más memoria en un portátil?
+- Sí. La caché KV crece con cada token de contexto y vive en la memoria junto al modelo. Para Qwen3-8B (36 capas, 8 cabezas clave-valor y dimensión de cabeza de 128 según su configuración en Hugging Face) con precisión de 16 bits, cada token necesita 2 x 36 x 8 x 128 x 2 bytes, unos 144 KiB, así que u
+- A maioria dos conselhos sobre notebooks para LLMs locais começa pela GPU e para por aí. O número que realmente decide qual modelo cabe é a memória: a VRAM em um notebook gamer Windows, ou a memória unificada no Apple Silicon — e um modelo que não cabe na memória ou não consegue carregar ou se arrast
+- MacBook Pro, ThinkPad, ASUS ROG, Framework 16 — cinco famílias de notebooks para LLMs locais, uma regra: compre por memória. A VRAM ou a memória unificada decide o modelo que cabe, não o nome da GPU.
+- NVIDIA RTX Spark laptop (up to 128 GB unified memory)
+- RTX Spark e Ryzen AI Max+
+- **Modelos grandes no Windows: RTX Spark e Ryzen AI Max+.** Desde outubro de 2026, os notebooks NVIDIA RTX Spark (até 128 GB de memória unificada, a partir de US$ 2.599 segundo a NVIDIA) e AMD Ryzen AI Max+ (até 96 GB atribuíveis no HP ZBook Ultra G1a 14) dão a quem compra no Windows uma opção de mem
+- **Notebook NVIDIA RTX Spark / Ryzen AI Max+:** memória unificada de até 128 GB no Windows — a alternativa ao MacBook Pro para modelos acima de 24 GB.
+- Como as cinco famílias de notebooks se comparam para LLMs locais
+- Entre os mais rápidos em 7B-13B na tomada
+- Notebook NVIDIA RTX Spark / Ryzen AI Max+
+- Memória unificada (CPU + GPU compartilhadas), até 128 GB
+- Sem dado de 8B; StorageReview: 89.5 tok/s com Qwen3.6-35B-A3B (outro conjunto de testes)
+- Modelos grandes no Windows
+- A partir de US$ 2.599 (NVIDIA); confira o preço atual
+- Quero modelos grandes no Windows em vez de em um Mac
+- Notebook NVIDIA RTX Spark ou Ryzen AI Max+ com 64-128 GB de memória unificada
+- **Novo chip de entrada M6:** segundo o anúncio da Apple de 27 de outubro de 2026, o MacBook Pro de 14 polegadas com M6 começa em US$ 1.999 e é entregue a partir de 6 de novembro de 2026; as especificações da Apple listam 16, 24 ou 32 GB de memória unificada com até 170 GB/s, e a Apple afirma um proc
+- **O modo de energia importa:** o Computing for Geeks relata, citando um ranking público de benchmarks CUDA, que um HP Omen Max 16 com RTX 5090 decodificava a 1 a 4 por cento da sua velocidade a 175 W com 140-160 W, mas cerca de 28 por cento mais devagar no modo de 95 W. Confira a configuração de ene
+- Notebooks NVIDIA RTX Spark e Ryzen AI Max+: muita memória no Windows
+- **Os notebooks NVIDIA RTX Spark, à venda desde outubro de 2026, e os notebooks AMD Ryzen AI Max+ são o caminho no Windows para modelos que não cabem em uma GPU de notebook de 24 GB.** Os dois compartilham um único pool de memória unificada entre CPU e GPU, então o tamanho do modelo é limitado por es
+- **O que é:** segundo o anúncio da NVIDIA de 16 de outubro de 2026, o RTX Spark combina uma GPU Blackwell RTX e uma CPU Grace com até 128 GB de memória unificada; os notebooks vêm de ASUS, Dell, HP, Lenovo, Microsoft e MSI. A NVIDIA indica o Windows 11 como sistema compatível e não menciona Linux par
+- **Preço:** a NVIDIA informa que os notebooks começam em US$ 2.599, com preços e configurações variando por região. Na análise da StorageReview, o HP OmniBook Ultra 16 com 128 GB custava US$ 6.229,99 em HP.com (em 14 de outubro de 2026) e a versão de 32 GB, US$ 3.199,99.
+- **Velocidade medida:** a StorageReview mediu o HP OmniBook Ultra 16 de 128 GB (RTX Spark) em 89.5 tok/s com Qwen3.6-35B-A3B e 58.0 tok/s com gpt-oss:20b, usando seu próprio conjunto de testes para RTX Spark; os números não são comparáveis com seus outros testes de notebooks.
+- **Alternativa Ryzen AI Max+:** o HP ZBook Ultra G1a 14 com Ryzen AI Max+ PRO 395 oferece até 96 GB de memória unificada atribuível; a StorageReview mediu nele o Gemma 3 27B a 8.96 tok/s. O ASUS ROG Flow Z13 descrito acima usa o Ryzen AI Max+ 395.
+- **Linux:** as páginas da NVIDIA listam apenas o Windows 11. O Computing for Geeks relata que um notebook RTX Spark testado decodificava cerca de 79 por cento mais devagar no Linux nativo, enquanto o Subsistema do Windows para Linux igualava a velocidade do Windows; é um único relato secundário, entã
+- **Por que evitar:** uma configuração de 128 GB está entre os notebooks mais caros deste guia (veja os preços acima), a NVIDIA indica apenas o Windows 11 para esses notebooks e não encontramos nenhum benchmark que compare RTX Spark, Ryzen AI Max+ e MacBook Pro M5 Max com o mesmo modelo e as mesmas co
+- Trate separadamente as velocidades de conjuntos de testes diferentes: os números da StorageReview acima vêm de ferramentas e modelos diferentes, por isso mostram o que cada notebook consegue fazer, não qual é mais rápido.
+- **Módulo gráfico (RTX 5070):** a Framework vende para o Laptop 16 um módulo RTX 5070 com 8 GB ou 12 GB de GDDR7 (até 100 W de TGP); na loja alemã da Framework ele aparecia a € 779 e € 1.329 com impostos incluídos, e esgotado, em 18 de dezembro de 2026.
+- **Modelos de mistura de especialistas (cerca de 21-22 GB em Q4):** um modelo como o Qwen3.6-35B-A3B tem um arquivo Q4_K_M de cerca de 21-22 GB; conte com 24 GB de VRAM ou memória unificada com contexto curto e cerca de 32 GB para ter folga (calculadoras de terceiros; estimativas, não números da Qwen
+- [NVIDIA RTX Spark PCs Available Today](https://nvidianews.nvidia.com/news/nvidia-rtx-spark-pcs-available-today-a-new-beginning-for-windows-pcs) — comunicado da NVIDIA de 16 de outubro de 2026: fabricantes de notebooks, até 128 GB de memória unificada, a partir de US$ 2.599, Windows.
+- [Apple debuts M5 Pro and M5 Max](https://www.apple.com/newsroom/2026/03/apple-debuts-m5-pro-and-m5-max-to-supercharge-the-most-demanding-pro-workflows/) — Apple Newsroom, 3 de março de 2026: até 64 GB e 307 GB/s (M5 Pro), até 128 GB e 614 GB/s (M5 Max).
+- [StorageReview: Best laptops for local AI](https://www.storagereview.com/best/laptops-local-ai) — notebooks testados em laboratório com tok/s e preços (atualizado em 12 de novembro de 2026).
+- [Framework Laptop 16 RTX 5070 graphics module](https://frame.work/products/laptop16-graphics-module-nvidia-geforce-rtx-5070) — listagem oficial dos módulos de 8 GB e 12 GB.
+- [MacBook Neo technical specifications](https://www.apple.com/macbook-neo/specs/) — Apple: 8 GB de memória unificada.
+- [Apple MacBook Neo review (Tom\'s Hardware)](https://www.tomshardware.com/laptops/macbooks/apple-macbook-neo-a18-pro-review) — análise com preço inicial de US$ 599.
+- [Best Laptops for Local LLMs (Computing for Geeks)](https://computingforgeeks.com/best-laptop-for-local-llm/) — guia independente com tabela modelo-memória, tabela de velocidade por largura de banda e notas sobre o modo de energia.
+- [Apple introduces the new 14-inch MacBook Pro with M6](https://www.apple.com/newsroom/2026/10/apple-introduces-the-new-14-inch-macbook-pro-with-m6/) — Apple Newsroom, 27 de outubro de 2026: chip M6, preço inicial de US$ 1.999, 16 GB de memória unificada de partida.
+- Uma escassez de DRAM, causada por fabricantes de memória que deslocam capacidade para data centers de IA, pressionou os preços dos notebooks ao longo de 2026. A Notebookcheck descreve aumentos de cerca de 15-30% em alguns modelos da Dell, Lenovo, Acer e ASUS, e alguns analistas esperam que a oferta 
+- O que é um notebook NVIDIA RTX Spark e ele serve para LLMs locais?
+- RTX Spark é a plataforma Windows da NVIDIA para notebooks e desktops, que combina uma GPU Blackwell RTX e uma CPU Grace com até 128 GB de memória unificada; em 16 de outubro de 2026 a NVIDIA anunciou notebooks de ASUS, Dell, HP, Lenovo, Microsoft e MSI a partir de US$ 2.599. O grande pool de memória
+- O MacBook Neo é suficiente para LLMs locais?
+- Apenas para modelos muito pequenos. A Apple informa para o MacBook Neo 8 GB de memória unificada e 60 GB/s de largura de banda, e a Tom\'s Hardware cita um preço inicial de US$ 599. Esses 8 GB são divididos com o macOS e seus apps, então só modelos muito pequenos são realistas; não medimos o MacBook
+- Qual MacBook Pro é o melhor para rodar LLMs locais?
+- Escolha primeiro pela memória unificada e depois pelo chip. Segundo a Apple, o modelo de 14 polegadas com M6 vai até 32 GB, o M5 Pro até 64 GB (até 307 GB/s) e o M5 Max até 128 GB (até 614 GB/s). Um modelo de 70B em Q4 precisa de cerca de 40-45 GB, então exige um M5 Pro de 64 GB ou um M5 Max; o M5 M
+- O que limita os tokens por segundo em um notebook?
+- Principalmente a largura de banda da memória. Para gerar cada token, os pesos ativos do modelo são lidos uma vez da memória, então a velocidade fica limitada aproximadamente à largura de banda dividida pelo tamanho do arquivo do modelo. Em conta, um arquivo de 40 GB chega no máximo a cerca de 15 tok
+- Uma janela de contexto maior usa mais memória em um notebook?
+- Sim. O cache KV cresce a cada token de contexto e fica na memória ao lado do modelo. Para o Qwen3-8B (36 camadas, 8 cabeças chave-valor e dimensão de cabeça 128 na configuração do Hugging Face) com precisão de 16 bits, cada token precisa de 2 x 36 x 8 x 128 x 2 bytes, cerca de 144 KiB, então um cont
+- معظم النصائح المتعلقة بأجهزة الكمبيوتر المحمولة للنماذج اللغوية المحلية تبدأ بوحدة معالجة الرسومات وتتوقف عند ذلك. الرقم الذي يحدد حجم النموذج الذي يناسب الجهاز هو الذاكرة: VRAM في أجهزة Windows للألعاب، أو الذاكرة الموحدة في Apple Silicon — ونموذج لا يناسب الذاكرة إما لا يُحمَّل أو يفيض إلى swap وي
+- MacBook Pro وThinkPad وASUS ROG وFramework 16 — خمس عائلات لابتوب للنماذج اللغوية المحلية، قاعدة واحدة: اشترِ بحسب الذاكرة. VRAM أو الذاكرة الموحدة تحدد النموذج الذي يناسب، لا اسم GPU.
+- NVIDIA RTX Spark laptop (up to 128 GB unified memory)
+- **النماذج الكبيرة على Windows: RTX Spark وRyzen AI Max+.** منذ أكتوبر 2026 توفر لابتوبات NVIDIA RTX Spark (ذاكرة موحدة حتى 128 GB، ومن $2,599 بحسب NVIDIA) ولابتوبات AMD Ryzen AI Max+ (حتى 96 GB قابلة للتخصيص في HP ZBook Ultra G1a 14) لمشتري Windows خيار ذاكرة موحدة للنماذج التي لا تتسع في 24 GB من V
+- **لابتوب NVIDIA RTX Spark / Ryzen AI Max+:** ذاكرة موحدة حتى 128 GB على Windows — بديل MacBook Pro للنماذج التي تتجاوز 24 GB.
+- كيف تتقارن الخمس عائلات من اللابتوب للنماذج اللغوية المحلية
+- لابتوب NVIDIA RTX Spark / Ryzen AI Max+
+- ذاكرة موحدة (مشتركة بين CPU وGPU)، حتى 128 GB
+- لا رقم لـ 8B؛ StorageReview: ‏89.5 tok/s مع Qwen3.6-35B-A3B (مجموعة اختبار مختلفة)
+- النماذج الكبيرة على Windows
+- من $2,599 (NVIDIA)؛ تحقق من السعر الحالي
+- أريد نماذج كبيرة على Windows بدلًا من Mac
+- لابتوب NVIDIA RTX Spark أو Ryzen AI Max+ بذاكرة موحدة 64-128 GB
+- **شريحة الدخول الجديدة M6:** بحسب إعلان Apple في 27 أكتوبر 2026، يبدأ MacBook Pro مقاس 14 بوصة بشريحة M6 من $1,999 ويبدأ شحنه في 6 نوفمبر 2026؛ وتذكر مواصفات Apple ذاكرة موحدة بسعة 16 أو 24 أو 32 GB بنطاق يصل إلى 170 GB/s، وتقول Apple إن معالجة موجّهات LLM أسرع بما يصل إلى 1.3 مرة من طراز 14 بوصة بش
+- **وضع الطاقة مهم:** يذكر موقع Computing for Geeks، نقلًا عن لوحة نتائج CUDA عامة، أن HP Omen Max 16 مع RTX 5090 كان يفك الترميز عند 140-160 W بفارق 1 إلى 4 بالمئة عن سرعته عند 175 W، لكنه كان أبطأ بنحو 28 بالمئة في وضع 95 W. تحقق من إعداد الطاقة في اللابتوب قبل مقارنة السرعات.
+- لابتوبات NVIDIA RTX Spark وRyzen AI Max+: ذاكرة كبيرة على Windows
+- **لابتوبات NVIDIA RTX Spark المتوفرة منذ أكتوبر 2026 ولابتوبات AMD Ryzen AI Max+ هي طريق Windows إلى النماذج التي لا تتسع في وحدة رسومات لابتوب بسعة 24 GB.** كلاهما يجعل المعالج ووحدة الرسومات يتشاركان مجموعة واحدة من الذاكرة الموحدة، فيتحدد حجم النموذج بهذه المجموعة لا بقيمة VRAM منفصلة.
+- **ما هو:** بحسب إعلان NVIDIA في 16 أكتوبر 2026، يجمع RTX Spark بين وحدة رسومات Blackwell RTX ومعالج Grace مع ذاكرة موحدة تصل إلى 128 GB؛ والأجهزة من ASUS وDell وHP وLenovo وMicrosoft وMSI. تذكر NVIDIA نظام Windows 11 نظام تشغيل مدعومًا ولا تذكر Linux لهذه الأجهزة.
+- **السعر:** تذكر NVIDIA أن اللابتوبات تبدأ من $2,599، وأن الأسعار والتكوينات تختلف بحسب المنطقة. في مراجعة StorageReview، بلغ سعر HP OmniBook Ultra 16 بسعة 128 GB مبلغ $6,229.99 على HP.com (حتى 14 أكتوبر 2026)، ونسخة 32 GB مبلغ $3,199.99.
+- **السرعة المقيسة:** قاسَت StorageReview جهاز HP OmniBook Ultra 16 بسعة 128 GB (RTX Spark) فسجّل 89.5 tok/s مع Qwen3.6-35B-A3B و58.0 tok/s مع gpt-oss:20b، باستخدام مجموعة اختبارات خاصة بها لـ RTX Spark؛ والأرقام غير قابلة للمقارنة مع اختباراتها الأخرى للابتوبات.
+- **بديل Ryzen AI Max+:** يوفّر HP ZBook Ultra G1a 14 مع Ryzen AI Max+ PRO 395 ما يصل إلى 96 GB من الذاكرة الموحدة القابلة للتخصيص؛ وقاست StorageReview عليه Gemma 3 27B بسرعة 8.96 tok/s. ويستخدم ASUS ROG Flow Z13 المذكور أعلاه Ryzen AI Max+ 395.
+- **Linux:** تذكر صفحات NVIDIA نظام Windows 11 فقط. ويذكر Computing for Geeks أن لابتوب RTX Spark واحدًا خضع للاختبار فك الترميز أبطأ بنحو 79 بالمئة على Linux الأصلي، بينما ساوى Windows Subsystem for Linux سرعة Windows؛ وهذا تقرير ثانوي واحد، فتحقق من الدعم قبل التخطيط لإعداد Linux.
+- **لماذا قد تتجاوزه:** تكوين 128 GB من أغلى اللابتوبات في هذا الدليل (انظر الأسعار أعلاه)، وNVIDIA تذكر Windows 11 فقط لهذه اللابتوبات، ولم نجد اختبار أداء يقارن RTX Spark وRyzen AI Max+ وMacBook Pro M5 Max بالنموذج نفسه والإعدادات نفسها.
+- تعامل مع السرعات الصادرة عن مجموعات اختبار مختلفة على حدة: أرقام StorageReview أعلاه من أدوات ونماذج مختلفة، فهي تُظهر ما يستطيع كل لابتوب فعله لا أيها أسرع.
+- **وحدة الرسومات (RTX 5070):** تبيع Framework لجهاز Laptop 16 وحدة RTX 5070 بذاكرة GDDR7 سعة 8 GB أو 12 GB (حتى 100 W TGP)؛ وفي متجر Framework الألماني ظهرت بسعر 779 € و1,329 € شاملة الضريبة ونافدة في 18 ديسمبر 2026.
+- **نماذج خليط الخبراء (نحو 21-22 GB عند Q4):** نموذج مثل Qwen3.6-35B-A3B حجم ملف Q4_K_M فيه نحو 21-22 GB؛ خطّط لـ 24 GB من VRAM أو الذاكرة الموحدة مع سياق قصير ونحو 32 GB لهامش مريح (تقديرات من حاسبات طرف ثالث وليست أرقام Qwen). هذا أكبر من لابتوب 16 GB؛ ولابتوب RTX 5090 بسعة 24 GB على الحد، أما Mac 
+- [NVIDIA RTX Spark PCs Available Today](https://nvidianews.nvidia.com/news/nvidia-rtx-spark-pcs-available-today-a-new-beginning-for-windows-pcs) — بيان NVIDIA الصحفي في 16 أكتوبر 2026: الشركات المصنّعة للابتوبات، ذاكرة موحدة حتى 128 GB، من $2,599، Windows.
+- [Apple debuts M5 Pro and M5 Max](https://www.apple.com/newsroom/2026/03/apple-debuts-m5-pro-and-m5-max-to-supercharge-the-most-demanding-pro-workflows/) — مركز أخبار Apple، 3 مارس 2026: حتى 64 GB و307 GB/s (M5 Pro)، وحتى 128 GB و614 GB/s (M5 Max).
+- [StorageReview: Best laptops for local AI](https://www.storagereview.com/best/laptops-local-ai) — لابتوبات اختُبرت في المختبر مع tok/s والأسعار (حُدّثت في 12 نوفمبر 2026).
+- [Framework Laptop 16 RTX 5070 graphics module](https://frame.work/products/laptop16-graphics-module-nvidia-geforce-rtx-5070) — الصفحة الرسمية لوحدتي 8 GB و12 GB.
+- [MacBook Neo technical specifications](https://www.apple.com/macbook-neo/specs/) — Apple: ذاكرة موحدة 8 GB.
+- [Apple MacBook Neo review (Tom\'s Hardware)](https://www.tomshardware.com/laptops/macbooks/apple-macbook-neo-a18-pro-review) — مراجعة بسعر بداية $599.
+- [Best Laptops for Local LLMs (Computing for Geeks)](https://computingforgeeks.com/best-laptop-for-local-llm/) — دليل مستقل يضم جدول النموذج والذاكرة وجدول سرعة قائمًا على عرض النطاق وملاحظات عن وضع الطاقة.
+- [Apple introduces the new 14-inch MacBook Pro with M6](https://www.apple.com/newsroom/2026/10/apple-introduces-the-new-14-inch-macbook-pro-with-m6/) — مركز أخبار Apple، 27 أكتوبر 2026: شريحة M6، سعر البداية $1,999، ذاكرة موحدة تبدأ من 16 GB.
+- نقص DRAM، بسبب تحويل مصنّعي الذاكرة طاقتهم الإنتاجية إلى مراكز بيانات الذكاء الاصطناعي، رفع أسعار اللابتوب خلال 2026. تتحدث Notebookcheck عن زيادات تقارب 15-30 بالمئة في بعض طرازات Dell وLenovo وAcer وASUS، ويتوقع بعض المحللين استمرار شح الإمداد حتى 2027. ولأن الذاكرة هي المواصفة التي تحدد النماذج ا
+- ما هو لابتوب NVIDIA RTX Spark وهل يناسب النماذج اللغوية المحلية؟
+- RTX Spark منصة Windows من NVIDIA للابتوبات وأجهزة سطح المكتب، تجمع وحدة رسومات Blackwell RTX ومعالج Grace مع ذاكرة موحدة حتى 128 GB؛ وأعلنت NVIDIA في 16 أكتوبر 2026 عن لابتوبات من ASUS وDell وHP وLenovo وMicrosoft وMSI بدءًا من $2,599. تتيح مجموعة الذاكرة المشتركة الكبيرة تحميل نماذج لا تتسع في وحدة
+- هل يكفي MacBook Neo للنماذج اللغوية المحلية؟
+- للنماذج الصغيرة جدًا فقط. تذكر Apple أن MacBook Neo بذاكرة موحدة 8 GB وعرض نطاق ذاكرة 60 GB/s، وتذكر Tom\'s Hardware سعر بداية $599. تتشارك هذه الـ 8 GB مع macOS وتطبيقاتك، لذا لا يناسب الواقع إلا النماذج الصغيرة جدًا؛ ولم نقس أداء MacBook Neo بأنفسنا. لنماذج 7B-13B اختر 16-24 GB أو أكثر.
+- ما أفضل MacBook Pro لتشغيل النماذج اللغوية المحلية؟
+- اختر أولًا بحسب الذاكرة الموحدة ثم بحسب الشريحة. بحسب Apple، يصل طراز 14 بوصة بشريحة M6 إلى 32 GB، وM5 Pro إلى 64 GB (حتى 307 GB/s)، وM5 Max إلى 128 GB (حتى 614 GB/s). يحتاج نموذج 70B بتكميم Q4 إلى نحو 40-45 GB، لذا يتطلب M5 Pro بسعة 64 GB أو M5 Max؛ ولدى M5 Max نحو ضعف عرض نطاق الذاكرة، ما يعني عاد
+- ما الذي يحدّ من عدد الرموز في الثانية على اللابتوب؟
+- في الغالب عرض نطاق الذاكرة. يُقرأ أثناء توليد كل رمز وزن النموذج النشط من الذاكرة مرة واحدة، فتكون السرعة محدودة تقريبًا بعرض نطاق الذاكرة مقسومًا على حجم ملف النموذج. حسابيًا، يبلغ سقف ملف نموذج بحجم 40 GB نحو 15 tok/s عند 614 GB/s (M5 Max) ونحو 4 tok/s عند 170 GB/s (M6)؛ والسرعات الفعلية أقل. لذلك
+- هل تستهلك نافذة السياق الأطول ذاكرة أكثر على اللابتوب؟
+- نعم. تنمو ذاكرة KV cache مع كل رمز من السياق وتبقى في الذاكرة بجانب النموذج. بالنسبة إلى Qwen3-8B (36 طبقة و8 رؤوس مفتاح-قيمة وبُعد رأس 128 بحسب إعداداته في Hugging Face) بدقة 16 بت، يحتاج كل رمز إلى 2 x 36 x 8 x 128 x 2 بايت، أي نحو 144 KiB، فيضيف سياق من 32,768 رمزًا نحو 4.5 GiB فوق أوزان النموذج.
+- 로컬 LLM 노트북 추천 2026: MacBook·ThinkPad
+- 로컬 LLM을 위한 노트북 추천의 대부분은 GPU로 시작해서 거기서 끝납니다. 실제로 어떤 모델이 들어갈 수 있는지를 결정하는 수치는 메모리입니다. Windows 게이밍 노트북의 VRAM, 또는 Apple Silicon의 통합 메모리 — 메모리에 맞지 않는 모델은 로드되지 않거나 swap에서 느리게 실행됩니다. 이 가이드는 세 가지 구매 스타일에 따라 다섯 가지 노트북 제품군을 비교합니다: 휴대 가능한 폼팩터에서 가장 많은 메모리를 원하는 경우 Apple MacBook Pro, NVIDIA GPU 속도를 원하는 경우 Lenovo T
+- MacBook Pro, ThinkPad, ASUS ROG, Framework 16 — 로컬 LLM을 위한 다섯 가지 노트북 제품군, 원칙은 하나: 메모리로 구매하십시오. VRAM 또는 통합 메모리가 어떤 모델이 들어가는지를 결정하며, GPU 이름이 아닙니다.
+- NVIDIA RTX Spark laptop (up to 128 GB unified memory)
+- **Windows에서 대형 모델: RTX Spark와 Ryzen AI Max+.** 2026년 10월부터 NVIDIA RTX Spark 노트북(최대 128 GB 통합 메모리, NVIDIA 발표 기준 $2,599부터)과 AMD Ryzen AI Max+ 노트북(HP ZBook Ultra G1a 14는 최대 96 GB 할당 가능)이 24 GB 노트북 VRAM에 들어가지 않는 모델을 위한 통합 메모리 선택지를 Windows 구매자에게 제공합니다.
+- **NVIDIA RTX Spark / Ryzen AI Max+ 노트북:** Windows에서 최대 128 GB 통합 메모리 — 24 GB를 넘는 모델을 위한 MacBook Pro의 대안입니다.
+- 로컬 LLM을 위한 다섯 가지 노트북 제품군 비교
+- NVIDIA RTX Spark / Ryzen AI Max+ 노트북
+- 통합 메모리(CPU + GPU 공유), 최대 128 GB
+- 8B 수치 없음; StorageReview: Qwen3.6-35B-A3B에서 89.5 tok/s (다른 테스트 환경)
+- $2,599부터(NVIDIA); 현재 가격 확인
+- Mac이 아닌 Windows에서 대형 모델을 돌리고 싶습니다
+- 64-128 GB 통합 메모리를 갖춘 NVIDIA RTX Spark 또는 Ryzen AI Max+ 노트북
+- **새 기본 칩 M6:** Apple의 2026년 10월 27일 발표에 따르면 M6 탑재 14인치 MacBook Pro는 $1,999부터 시작하며 2026년 11월 6일부터 배송됩니다. Apple 사양에는 통합 메모리가 16, 24 또는 32 GB이며 최대 170 GB/s로 표기되어 있고, Apple은 LLM 프롬프트 처리가 M5 탑재 14인치 모델보다 최대 1.3배 빠르다고 밝혔습니다(Apple 자체 테스트). 32 GB를 넘는 메모리가 필요하면 여전히 M5 Pro(최대 64 GB) 또는 M5 Max(최대 128 GB)를 선택해야
+- **전원 모드도 중요합니다:** Computing for Geeks는 공개 CUDA 벤치마크 순위표를 인용해, RTX 5090을 탑재한 HP Omen Max 16이 140-160 W에서 175 W 속도의 1~4% 이내로 디코딩했지만 95 W 모드에서는 약 28% 느려졌다고 보고합니다. 속도를 비교하기 전에 노트북의 전원 설정을 확인하십시오.
+- NVIDIA RTX Spark 및 Ryzen AI Max+ 노트북: Windows에서 큰 메모리 확보
+- **2026년 10월부터 판매 중인 NVIDIA RTX Spark 노트북과 AMD Ryzen AI Max+ 노트북은 24 GB 노트북 GPU에 들어가지 않는 모델을 Windows에서 실행하는 방법입니다.** 두 제품 모두 CPU와 GPU가 하나의 통합 메모리 풀을 공유하므로, 모델 크기는 별도의 VRAM 수치가 아니라 이 풀에 의해 제한됩니다.
+- **개요:** NVIDIA의 2026년 10월 16일 발표에 따르면 RTX Spark는 Blackwell RTX GPU와 Grace CPU를 결합하고 최대 128 GB의 통합 메모리를 제공합니다. 노트북은 ASUS, Dell, HP, Lenovo, Microsoft, MSI에서 나옵니다. NVIDIA는 지원 운영체제로 Windows 11을 명시했으며, 이 노트북에 대해 Linux는 언급하지 않습니다.
+- **가격:** NVIDIA는 노트북 시작 가격을 $2,599로 밝혔으며, 가격과 구성은 지역에 따라 다릅니다. StorageReview 리뷰에서 128 GB HP OmniBook Ultra 16은 HP.com에서 $6,229.99(2026년 10월 14일 기준), 32 GB 버전은 $3,199.99였습니다.
+- **실측 속도:** StorageReview는 128 GB HP OmniBook Ultra 16(RTX Spark)에서 Qwen3.6-35B-A3B를 89.5 tok/s, gpt-oss:20b를 58.0 tok/s로 측정했습니다. RTX Spark 전용 자체 테스트 스위트를 사용했으며, 다른 노트북 테스트와는 직접 비교할 수 없습니다.
+- **Ryzen AI Max+ 대안:** Ryzen AI Max+ PRO 395를 탑재한 HP ZBook Ultra G1a 14는 최대 96 GB의 할당 가능한 통합 메모리를 제공하며, StorageReview는 이 기기에서 Gemma 3 27B를 8.96 tok/s로 측정했습니다. 위에서 다룬 ASUS ROG Flow Z13도 Ryzen AI Max+ 395를 사용합니다.
+- **Linux:** NVIDIA 페이지에는 Windows 11만 명시되어 있습니다. Computing for Geeks는 테스트한 RTX Spark 노트북이 네이티브 Linux에서 약 79% 느리게 디코딩했고, Windows Subsystem for Linux에서는 Windows와 같은 속도였다고 보고합니다. 이는 단일 2차 보고이므로 Linux 환경을 계획하기 전에 지원 여부를 확인하십시오.
+- **제외해야 할 이유:** 128 GB 구성은 이 가이드의 노트북 중 가장 비싼 축에 속하고(위 가격 참고), NVIDIA는 이 노트북에 Windows 11만 안내하며, RTX Spark·Ryzen AI Max+·MacBook Pro M5 Max를 같은 모델과 같은 설정으로 비교한 벤치마크는 찾지 못했습니다.
+- 서로 다른 테스트 스위트에서 나온 속도는 따로 보십시오. 위의 StorageReview 수치는 도구와 모델이 달라 각 노트북이 무엇을 할 수 있는지만 보여 줄 뿐, 어느 쪽이 더 빠른지는 보여 주지 않습니다.
+- **그래픽 모듈(RTX 5070):** Framework는 Laptop 16용으로 8 GB 또는 12 GB GDDR7의 RTX 5070 모듈(최대 100 W TGP)을 판매합니다. 2026년 12월 18일 확인 시 독일 Framework 스토어에는 부가세 포함 779 €와 1,329 €로 표시되었고 품절 상태였습니다.
+- **전문가 혼합(MoE) 모델(Q4에서 약 21-22 GB):** Qwen3.6-35B-A3B 같은 모델은 Q4_K_M 파일이 약 21-22 GB입니다. 짧은 컨텍스트에서는 24 GB의 VRAM 또는 통합 메모리를, 여유를 두려면 약 32 GB를 계획하십시오(서드파티 계산기의 추정치이며 Qwen 공식 수치가 아닙니다). 16 GB 노트북에는 너무 크고, 24 GB RTX 5090 노트북은 아슬아슬하며, 통합 메모리 48 GB 이상의 Mac이나 RTX Spark 노트북이라면 여유 있게 들어갑니다(컨텍스트가 길어지면 32 GB는 빠듯합
+- [NVIDIA RTX Spark PCs Available Today](https://nvidianews.nvidia.com/news/nvidia-rtx-spark-pcs-available-today-a-new-beginning-for-windows-pcs) — NVIDIA의 2026년 10월 16일 보도자료: 노트북 제조사, 최대 128 GB 통합 메모리, $2,599부터, Windows.
+- [Apple debuts M5 Pro and M5 Max](https://www.apple.com/newsroom/2026/03/apple-debuts-m5-pro-and-m5-max-to-supercharge-the-most-demanding-pro-workflows/) — Apple 뉴스룸, 2026년 3월 3일: M5 Pro 최대 64 GB·307 GB/s, M5 Max 최대 128 GB·614 GB/s.
+- [StorageReview: Best laptops for local AI](https://www.storagereview.com/best/laptops-local-ai) — tok/s와 가격이 포함된 실험실 테스트 노트북(2026년 11월 12일 업데이트).
+- [Framework Laptop 16 RTX 5070 graphics module](https://frame.work/products/laptop16-graphics-module-nvidia-geforce-rtx-5070) — 8 GB 및 12 GB 모듈의 공식 제품 페이지.
+- [MacBook Neo technical specifications](https://www.apple.com/macbook-neo/specs/) — Apple: 통합 메모리 8 GB.
+- [Apple MacBook Neo review (Tom\'s Hardware)](https://www.tomshardware.com/laptops/macbooks/apple-macbook-neo-a18-pro-review) — 시작 가격 $599를 보도한 리뷰.
+- [Best Laptops for Local LLMs (Computing for Geeks)](https://computingforgeeks.com/best-laptop-for-local-llm/) — 모델-메모리 표, 대역폭 기반 속도 표, 전원 모드 메모가 담긴 독립 가이드.
+- [Apple introduces the new 14-inch MacBook Pro with M6](https://www.apple.com/newsroom/2026/10/apple-introduces-the-new-14-inch-macbook-pro-with-m6/) — Apple 뉴스룸, 2026년 10월 27일: M6 칩, 시작 가격 $1,999, 통합 메모리 16 GB부터.
+- 메모리 제조사가 생산 능력을 AI 데이터센터로 돌리면서 생긴 DRAM 부족으로 노트북 가격이 2026년 내내 올랐습니다. Notebookcheck 보도에 따르면 Dell, Lenovo, Acer, ASUS의 일부 모델이 약 15~30% 인상되었으며, 일부 애널리스트는 공급 부족이 2027년까지 이어질 것으로 예상합니다. 메모리가 어떤 모델이 들어갈지를 결정하는 사양이므로 다른 업그레이드보다 필요한 메모리를 우선하고, 구매 전에 실시간 가격을 확인하십시오.
+- NVIDIA RTX Spark 노트북이란 무엇이며 로컬 LLM에 적합한가요?
+- RTX Spark는 Blackwell RTX GPU와 Grace CPU, 최대 128 GB 통합 메모리를 결합한 NVIDIA의 노트북·데스크톱용 Windows 플랫폼입니다. NVIDIA는 2026년 10월 16일 ASUS, Dell, HP, Lenovo, Microsoft, MSI의 노트북을 $2,599부터 발표했습니다. 큰 공유 메모리 풀 덕분에 24 GB 노트북 GPU에 들어가지 않는 모델도 불러올 수 있습니다. StorageReview는 128 GB HP OmniBook Ultra 16에서 Qwen3.6-35B-A3B를 89.
+- MacBook Neo로 로컬 LLM을 돌리기에 충분한가요?
+- 아주 작은 모델에 한해서만 가능합니다. Apple은 MacBook Neo의 통합 메모리를 8 GB, 메모리 대역폭을 60 GB/s로 밝혔고, Tom\'s Hardware는 시작 가격을 $599로 보도했습니다. 이 8 GB는 macOS 및 앱과 함께 사용하므로 현실적으로는 아주 작은 모델만 가능하며, MacBook Neo는 직접 측정하지 않았습니다. 7B-13B 모델에는 16-24 GB 이상을 선택하십시오.
+- 로컬 LLM 실행에 가장 적합한 MacBook Pro는 무엇인가요?
+- 먼저 통합 메모리로, 그다음 칩으로 고르십시오. Apple에 따르면 M6 14인치는 최대 32 GB, M5 Pro는 최대 64 GB(최대 307 GB/s), M5 Max는 최대 128 GB(최대 614 GB/s)입니다. Q4 70B 모델은 대략 40-45 GB가 필요하므로 64 GB M5 Pro 또는 M5 Max가 필요하며, M5 Max는 메모리 대역폭이 약 두 배라 일반적으로 생성이 더 빠릅니다. 구매 후에는 메모리를 늘릴 수 없으므로 예산이 허락하는 가장 큰 구성을 선택하십시오.
+- 노트북에서 초당 토큰 수를 제한하는 것은 무엇인가요?
+- 주로 메모리 대역폭입니다. 토큰 하나를 생성할 때마다 활성 모델 가중치를 메모리에서 한 번 읽으므로, 속도는 대략 메모리 대역폭을 모델 파일 크기로 나눈 값이 상한입니다. 계산상 40 GB 모델 파일은 614 GB/s(M5 Max)에서 약 15 tok/s, 170 GB/s(M6)에서 약 4 tok/s가 상한이며 실제 속도는 이보다 낮습니다. 그래서 순수 GPU 연산 성능보다 고대역폭 메모리와, 토큰마다 활성 전문가만 읽는 전문가 혼합(MoE) 모델이 더 중요합니다.
+- 컨텍스트 창이 길어지면 노트북에서 메모리를 더 쓰나요?
+- 네. KV 캐시는 컨텍스트 토큰마다 커지며 모델과 함께 메모리에 올라갑니다. Qwen3-8B(Hugging Face 설정 기준 36개 레이어, 8개의 키-값 헤드, 헤드 차원 128)를 16비트 정밀도로 쓰면 토큰당 2 x 36 x 8 x 128 x 2바이트, 약 144 KiB가 필요하므로 32,768토큰 컨텍스트는 모델 가중치 외에 약 4.5 GiB를 더 사용합니다. 컨텍스트 길이를 늘릴 때는 메모리 여유를 두십시오.
