@@ -51,7 +51,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       en: {
         question: 'Does On-Device AI Translator really translate offline?',
         answer:
-          'Per its listing and privacy policy, yes once a model is downloaded: translating with an AI model makes no network requests, and the app works in airplane mode. The only online steps are model downloads and an optional update check.',
+          'Per its listing and privacy policy, yes once a model is downloaded: translating with an AI model makes no network requests, and the app works in airplane mode. For the AI models, the sources name model downloads and an optional update check as online steps; System Translation also downloads language packs, and purchases go through Apple.',
         bullets: [
           'Free download on the [App Store](https://apps.apple.com/us/app/id6759458075), with no account.',
           'Can be set as the default translation app, so selected text in any app opens in it.',
@@ -96,7 +96,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Developer: a single developer listed on the App Store as Changwen Li, with no company behind it and no public app source code.',
           'Maintenance: the last App Store update is version 1.2 of 19 October 2026, so no stale-project warning applies.',
           'Reach: the US App Store shows 2.3 out of 5 from four ratings, so the app has little public track record.',
-          'Platforms: designed for iPhone with iOS 18.4 or later; the listing also shows iPad and Apple-silicon Macs as compatible, the latter not verified for macOS. There is no Android version.',
+          'Platforms: designed for iPhone with iOS 18.4 or later; the listing also shows Apple-silicon Macs as compatible (not verified for macOS), and Apple\'s lookup data includes iPad models. There is no Android version.',
           'Languages: 20 translation languages, while the app\'s own interface is listed in English and Chinese.',
         ],
         callouts: [
@@ -111,7 +111,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'What Is On-Device AI Translator?',
         content: [
           '**On-Device AI Translator is an iPhone app that translates text with models running locally instead of calling a cloud translation service.** According to its App Store listing it has two engines: System Translation, which uses Apple\'s built-in translation with language packs that the system downloads on first use, and on-device AI models (Tencent Hy-MT2 in 1.8B and 7B sizes, Google TranslateGemma 4B, Qwen3 and Qwen2.5) that the app downloads once and then runs offline. The privacy policy names llama.cpp as the inference engine.',
-          'The name varies by place. The US App Store title is "On-Device AI Translator", the description calls it "AI Translator", the developer\'s support page and privacy policy say "Local AI Translate", and the Austrian, German, Japanese, Korean and Brazilian storefronts all title it "本地 AI 翻译". The App Store ID (6759458075) is the same on every storefront checked.',
+          'The name varies by place. The US App Store title is "On-Device AI Translator", the description calls it "AI Translator", the developer\'s support page and privacy policy say "Local AI Translate", and the Austrian, German, Spanish, French, Japanese, Korean and Brazilian storefronts all title it "本地 AI 翻译". The App Store ID (6759458075) is the same on every storefront checked.',
         ],
       },
       getIt: {
@@ -388,7 +388,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       de: {
         question: 'Übersetzt On-Device AI Translator wirklich offline?',
         answer:
-          'Laut Eintrag und Datenschutzerklärung ja, sobald ein Modell geladen ist: Beim Übersetzen mit einem KI-Modell entstehen keine Netzwerkanfragen, und die App funktioniert im Flugmodus. Online ist sie nur für Modell-Downloads und eine optionale Update-Prüfung.',
+          'Laut Eintrag und Datenschutzerklärung ja, sobald ein Modell geladen ist: Beim Übersetzen mit einem KI-Modell entstehen keine Netzwerkanfragen, und die App funktioniert im Flugmodus. Für die KI-Modelle nennen die Quellen Modell-Downloads und eine optionale Update-Prüfung als Online-Schritte; die Systemübersetzung lädt außerdem Sprachpakete, und Käufe laufen über Apple.',
         bullets: [
           'Kostenloser Download im [App Store](https://apps.apple.com/de/app/id6759458075), ohne Konto.',
           'Lässt sich als Standard-Übersetzungs-App festlegen, sodass markierter Text aus jeder App darin geöffnet wird.',
@@ -432,8 +432,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Entwickler: ein Einzelentwickler, der im App Store als Changwen Li geführt wird, ohne Unternehmen dahinter und ohne öffentlichen Quellcode der App.',
           'Pflege: Das letzte App-Store-Update ist Version 1.2 vom 19. Oktober 2026, daher gilt keine Warnung vor einem veralteten Projekt.',
-          'Reichweite: Der US-App-Store zeigt 2,3 von 5 bei vier Bewertungen, die App hat also kaum öffentliche Erfolgsbilanz.',
-          'Plattformen: für das iPhone mit iOS 18.4 oder neuer entwickelt; der Eintrag führt auch iPad und Macs mit Apple Silicon als kompatibel, Letztere nicht für macOS verifiziert. Eine Android-Version gibt es nicht.',
+          'Reichweite: Der US-App-Store zeigt 2,3 von 5 bei vier Bewertungen, die App hat also kaum öffentliche Vorgeschichte.',
+          'Plattformen: für das iPhone mit iOS 18.4 oder neuer entwickelt; der Eintrag führt auch Macs mit Apple Silicon als kompatibel (nicht für macOS verifiziert), und Apples Abfragedaten nennen iPad-Modelle. Eine Android-Version gibt es nicht.',
           'Sprachen: 20 Übersetzungssprachen, während die Oberfläche der App auf Englisch und Chinesisch geführt wird.',
         ],
         callouts: [
@@ -448,7 +448,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Was ist On-Device AI Translator?',
         content: [
           '**On-Device AI Translator ist eine iPhone-App, die Text mit lokal laufenden Modellen übersetzt, statt einen Cloud-Übersetzungsdienst aufzurufen.** Laut App-Store-Eintrag hat sie zwei Engines: die Systemübersetzung (System Translation), die die integrierte Übersetzung von Apple mit Sprachpaketen nutzt, welche das System beim ersten Gebrauch lädt, und KI-Modelle auf dem Gerät (Tencent Hy-MT2 in den Größen 1.8B und 7B, Google TranslateGemma 4B, Qwen3 und Qwen2.5), die die App einmal herunterlädt und dann offline ausführt. Die Datenschutzerklärung nennt llama.cpp als Inferenz-Engine.',
-          'Der Name variiert je nach Ort. Der Titel im US-App-Store lautet „On-Device AI Translator“, die Beschreibung nennt sie „AI Translator“, die Support-Seite des Entwicklers und die Datenschutzerklärung sagen „Local AI Translate“, und die Stores in Österreich, Deutschland, Japan, Korea und Brasilien führen sie alle als „本地 AI 翻译“. Die App-Store-ID (6759458075) ist in allen geprüften Stores dieselbe.',
+          'Der Name variiert je nach Ort. Der Titel im US-App-Store lautet „On-Device AI Translator“, die Beschreibung nennt sie „AI Translator“, die Support-Seite des Entwicklers und die Datenschutzerklärung sagen „Local AI Translate“, und die Stores in Österreich, Deutschland, Spanien, Frankreich, Japan, Korea und Brasilien führen sie alle als „本地 AI 翻译“. Die App-Store-ID (6759458075) ist in allen geprüften Stores dieselbe.',
         ],
       },
       getIt: {
@@ -557,7 +557,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Qualität im Praxiseinsatz.** PromptQuorum hat die App nicht ausgeführt; Übersetzungsqualität, Geschwindigkeit, Akkuverbrauch und Sprachfunktionen sind daher nicht bewertet, und es wird kein Modell-Benchmark behauptet.',
           '**Preise und kostenloser Umfang.** Der Eintragstext nennt keinen Preis für Lifetime oder Pro und sagt nicht, ob ein KI-Modell ohne Kauf funktioniert.',
           '**Quellcode und Lizenz.** Die App ist nicht quelloffen; die GitHub-Organisation des Entwicklers enthält nur seine Website-Repositories.',
-          '**Erfolgsbilanz.** Vier Bewertungen im US-App-Store und ein Einzelentwickler, ohne dass die Quellen ein Unternehmen oder eine Support-Zusage nennen. Eine schriftliche US-Rezension vom 18. November 2026 berichtet von Fehlern, fehlender Tablet-Oberfläche und Upgrade-Optionen, die sich nicht kaufen ließen; PromptQuorum hat diese Punkte nicht geprüft.',
+          '**Bisherige Historie.** Vier Bewertungen im US-App-Store und ein Einzelentwickler, ohne dass die Quellen ein Unternehmen oder eine Support-Zusage nennen. Eine schriftliche US-Rezension vom 18. November 2026 berichtet von Fehlern, fehlender Tablet-Oberfläche und Upgrade-Optionen, die sich nicht kaufen ließen; PromptQuorum hat diese Punkte nicht geprüft.',
         ],
       },
       vsAlternatives: {
@@ -693,7 +693,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       es: {
         question: '¿On-Device AI Translator traduce de verdad sin conexión?',
         answer:
-          'Según su ficha y su política de privacidad, sí una vez descargado un modelo: traducir con un modelo de IA no genera peticiones de red y la app funciona en modo avión. Solo se conecta para descargar modelos y, de forma opcional, para comprobar actualizaciones.',
+          'Según su ficha y su política de privacidad, sí una vez descargado un modelo: traducir con un modelo de IA no genera peticiones de red y la app funciona en modo avión. Para los modelos de IA, las fuentes citan como pasos en línea la descarga de modelos y una comprobación opcional de actualizaciones; la traducción del sistema descarga además paquetes de idioma y las compras pasan por Apple.',
         bullets: [
           'Descarga gratuita en la [App Store](https://apps.apple.com/es/app/id6759458075), sin cuenta.',
           'Se puede fijar como app de traducción predeterminada, de modo que el texto seleccionado en cualquier app se abra en ella.',
@@ -738,7 +738,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Desarrollador: un desarrollador individual que figura en la App Store como Changwen Li, sin empresa detrás y sin código fuente público de la app.',
           'Mantenimiento: la última actualización en la App Store es la versión 1.2 del 19 de octubre de 2026, así que no se aplica ninguna advertencia de proyecto abandonado.',
           'Alcance: la App Store de EE. UU. muestra 2,3 sobre 5 con cuatro valoraciones, por lo que la app tiene poco historial público.',
-          'Plataformas: diseñada para iPhone con iOS 18.4 o posterior; la ficha también indica como compatibles el iPad y los Mac con Apple Silicon, estos últimos sin verificar para macOS. No hay versión para Android.',
+          'Plataformas: diseñada para iPhone con iOS 18.4 o posterior; la ficha también indica como compatibles los Mac con Apple Silicon (sin verificar para macOS), y los datos de consulta de Apple incluyen modelos de iPad. No hay versión para Android.',
           'Idiomas: 20 idiomas de traducción, mientras que la interfaz de la propia app figura en inglés y chino.',
         ],
         callouts: [
@@ -753,7 +753,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '¿Qué es On-Device AI Translator?',
         content: [
           '**On-Device AI Translator es una app para iPhone que traduce texto con modelos que se ejecutan en local en lugar de llamar a un servicio de traducción en la nube.** Según su ficha de la App Store, tiene dos motores: la traducción del sistema (System Translation), que usa la traducción integrada de Apple con paquetes de idioma que el sistema descarga la primera vez, y modelos de IA en el dispositivo (Tencent Hy-MT2 en tamaños 1.8B y 7B, Google TranslateGemma 4B, Qwen3 y Qwen2.5) que la app descarga una vez y ejecuta después sin conexión. La política de privacidad nombra llama.cpp como motor de inferencia.',
-          'El nombre varía según el lugar. El título en la App Store de EE. UU. es «On-Device AI Translator», la descripción la llama «AI Translator», la página de soporte del desarrollador y la política de privacidad dicen «Local AI Translate», y las tiendas de Austria, Alemania, Japón, Corea y Brasil la titulan «本地 AI 翻译». El ID de la App Store (6759458075) es el mismo en todas las tiendas comprobadas.',
+          'El nombre varía según el lugar. El título en la App Store de EE. UU. es «On-Device AI Translator», la descripción la llama «AI Translator», la página de soporte del desarrollador y la política de privacidad dicen «Local AI Translate», y las tiendas de Austria, Alemania, España, Francia, Japón, Corea y Brasil la titulan «本地 AI 翻译». El ID de la App Store (6759458075) es el mismo en todas las tiendas comprobadas.',
         ],
       },
       getIt: {
@@ -998,7 +998,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       fr: {
         question: 'On-Device AI Translator traduit-elle vraiment hors ligne ?',
         answer:
-          'D\'après sa fiche et sa politique de confidentialité, oui une fois un modèle téléchargé : traduire avec un modèle d\'IA ne génère aucune requête réseau, et l\'application fonctionne en mode avion. Elle ne se connecte que pour télécharger des modèles et, en option, vérifier les mises à jour.',
+          'D\'après sa fiche et sa politique de confidentialité, oui une fois un modèle téléchargé : traduire avec un modèle d\'IA ne génère aucune requête réseau, et l\'application fonctionne en mode avion. Pour les modèles d\'IA, les sources citent comme étapes en ligne le téléchargement des modèles et une vérification facultative des mises à jour ; la traduction système télécharge aussi des packs de langue, et les achats passent par Apple.',
         bullets: [
           'Téléchargement gratuit sur l\'[App Store](https://apps.apple.com/fr/app/id6759458075), sans compte.',
           'Peut être définie comme application de traduction par défaut : le texte sélectionné dans n\'importe quelle appli s\'y ouvre.',
@@ -1043,7 +1043,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Développeur : un développeur indépendant que l\'App Store nomme Changwen Li, sans entreprise derrière lui et sans code source public de l\'application.',
           'Maintenance : la dernière mise à jour App Store est la version 1.2 du 19 octobre 2026 ; aucun avertissement de projet abandonné ne s\'applique.',
           'Portée : l\'App Store américain affiche 2,3 sur 5 pour quatre notes, l\'application a donc peu d\'historique public.',
-          'Plateformes : conçue pour l\'iPhone avec iOS 18.4 ou version ultérieure ; la fiche indique aussi l\'iPad et les Mac Apple Silicon comme compatibles, ces derniers non vérifiés pour macOS. Il n\'existe pas de version Android.',
+          'Plateformes : conçue pour l\'iPhone avec iOS 18.4 ou version ultérieure ; la fiche indique aussi les Mac Apple Silicon comme compatibles (non vérifiés pour macOS), et les données de recherche d\'Apple incluent des modèles d\'iPad. Il n\'existe pas de version Android.',
           'Langues : 20 langues de traduction, tandis que l\'interface de l\'application est indiquée en anglais et en chinois.',
         ],
         callouts: [
@@ -1058,7 +1058,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Qu\'est-ce que On-Device AI Translator ?',
         content: [
           '**On-Device AI Translator est une application iPhone qui traduit du texte avec des modèles exécutés en local, au lieu d\'appeler un service de traduction cloud.** D\'après sa fiche App Store, elle propose deux moteurs : la traduction système (System Translation), qui utilise la traduction intégrée d\'Apple avec des packs de langue que le système télécharge à la première utilisation, et des modèles d\'IA sur l\'appareil (Tencent Hy-MT2 en tailles 1.8B et 7B, Google TranslateGemma 4B, Qwen3 et Qwen2.5) que l\'application télécharge une fois, puis exécute hors ligne. La politique de confidentialité cite llama.cpp comme moteur d\'inférence.',
-          'Le nom varie selon l\'endroit. Le titre sur l\'App Store américain est « On-Device AI Translator », la description l\'appelle « AI Translator », la page d\'assistance du développeur et la politique de confidentialité disent « Local AI Translate », et les boutiques d\'Autriche, d\'Allemagne, du Japon, de Corée et du Brésil la titrent toutes « 本地 AI 翻译 ». L\'identifiant App Store (6759458075) est le même dans toutes les boutiques vérifiées.',
+          'Le nom varie selon l\'endroit. Le titre sur l\'App Store américain est « On-Device AI Translator », la description l\'appelle « AI Translator », la page d\'assistance du développeur et la politique de confidentialité disent « Local AI Translate », et les boutiques d\'Autriche, d\'Allemagne, d\'Espagne, de France, du Japon, de Corée et du Brésil la titrent toutes « 本地 AI 翻译 ». L\'identifiant App Store (6759458075) est le même dans toutes les boutiques vérifiées.',
         ],
       },
       getIt: {
@@ -1303,7 +1303,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ja: {
         question: 'On-Device AI Translatorは本当にオフラインで翻訳できますか？',
         answer:
-          '掲載情報とプライバシーポリシーによれば、モデルをダウンロードしたあとはその通りです。AIモデルでの翻訳はネットワーク通信を行わず、機内モードでも動作します。オンラインになるのは、モデルのダウンロードと、任意のアップデート確認のときだけです。',
+          '掲載情報とプライバシーポリシーによれば、モデルをダウンロードしたあとはその通りです。AIモデルでの翻訳はネットワーク通信を行わず、機内モードでも動作します。AIモデルについて情報源が挙げる通信は、モデルのダウンロードと任意のアップデート確認です。このほか、システム翻訳は言語パックをダウンロードし、購入はApple経由で行われます。',
         bullets: [
           '[App Store](https://apps.apple.com/jp/app/id6759458075)で無料ダウンロード。アカウントは不要です。',
           'デフォルトの翻訳アプリに設定でき、どのアプリで選択したテキストもこのアプリで開けます。',
@@ -1348,7 +1348,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '開発者：App Storeで「Changwen Li」と表示される個人開発者です。背後に企業はなく、アプリのソースコードも公開されていません。',
           'メンテナンス：App Storeでの最新の更新は2026年10月19日のバージョン1.2です。放置プロジェクトの警告は該当しません。',
           '実績：米国のApp Storeの評価は4件で2.3（5段階）です。公開されている実績はまだ多くありません。',
-          '対応環境：iOS 18.4以降のiPhone向けに設計されています。掲載情報ではiPadとApple silicon搭載Macも対応と表示されますが、MacはmacOSで未検証です。Android版はありません。',
+          '対応環境：iOS 18.4以降のiPhone向けに設計されています。掲載情報ではApple silicon搭載Macも対応と表示され（macOSでは未検証）、Appleの検索データにはiPadの機種も含まれます。Android版はありません。',
           '言語：翻訳は20言語に対応し、アプリ自体の表示言語は英語と中国語と記載されています。',
         ],
         callouts: [
@@ -1363,7 +1363,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'On-Device AI Translatorとは？',
         content: [
           '**On-Device AI Translatorは、クラウドの翻訳サービスを呼び出さず、端末上で動くモデルでテキストを翻訳するiPhoneアプリです。** App Storeの掲載情報によると、エンジンは2つあります。1つは「システム翻訳（System Translation）」で、Appleの標準翻訳を使い、言語パックは初回利用時にOSがダウンロードします。もう1つは端末内のAIモデル（Tencent Hy-MT2の1.8Bと7B、Google TranslateGemma 4B、Qwen3、Qwen2.5）で、アプリが一度ダウンロードすると、その後はオフラインで動きます。プライバシーポリシーには、推論エンジンとしてllama.cppが挙げられています。',
-          '名称は場所によって異なります。米国のApp Storeでは「On-Device AI Translator」、説明文では「AI Translator」、開発者のサポートページとプライバシーポリシーでは「Local AI Translate」、オーストリア・ドイツ・日本・韓国・ブラジルのストアではいずれも「本地 AI 翻译」です。App StoreのID（6759458075）は、確認したすべてのストアで共通でした。',
+          '名称は場所によって異なります。米国のApp Storeでは「On-Device AI Translator」、説明文では「AI Translator」、開発者のサポートページとプライバシーポリシーでは「Local AI Translate」、オーストリア・ドイツ・スペイン・フランス・日本・韓国・ブラジルのストアではいずれも「本地 AI 翻译」です。App StoreのID（6759458075）は、確認したすべてのストアで共通でした。',
         ],
       },
       getIt: {
@@ -1451,7 +1451,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'offline-without-app',
         title: 'このアプリを使わないオフライン翻訳',
         content: [
-          '**Appleの「翻訳」アプリは追加のアプリなしでiPhone上で翻訳できるので、モデルに課金する前に試してください。** [Appleの設定ガイド](https://support.apple.com/ja-jp/guide/iphone/iphddb6e7264/ios)によると、「設定」＞「アプリ」＞「翻訳」＞「言語」で言語をダウンロードし、「デバイス上で翻訳」を「常に共有」にします。「自動」の場合、言語がダウンロードされていなければ、翻訳はAppleのサーバで処理されることがあります。',
+          '**Appleの「翻訳」アプリは追加のアプリなしでiPhone上で翻訳できるので、モデルに課金する前に試してください。** [Appleの設定ガイド](https://support.apple.com/ja-jp/guide/iphone/iphddb6e7264/ios)によると、「設定」＞「アプリ」＞「翻訳」＞「言語」で言語をダウンロードし、「デバイス上で翻訳」を「常に共有」にします（Appleのガイドの表記のままで、翻訳を常にデバイス上で処理する設定です）。「自動」の場合、言語がダウンロードされていなければ、翻訳はAppleのサーバで処理されることがあります。',
           'On-Device AI Translatorでは、これに加えてHy-MT2・TranslateGemma・Qwenのモデルを使えます。PromptQuorumは、Appleの「翻訳」アプリとの翻訳品質の比較はしていません。',
         ],
       },
@@ -1608,7 +1608,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       pt: {
         question: 'O On-Device AI Translator traduz mesmo offline?',
         answer:
-          'Segundo a página da loja e a política de privacidade, sim, depois que um modelo é baixado: traduzir com um modelo de IA não faz nenhuma requisição de rede, e o app funciona em modo avião. Ele só fica online para baixar modelos e, opcionalmente, verificar atualizações.',
+          'Segundo a página da loja e a política de privacidade, sim, depois que um modelo é baixado: traduzir com um modelo de IA não faz nenhuma requisição de rede, e o app funciona em modo avião. Para os modelos de IA, as fontes citam como etapas online o download de modelos e uma verificação opcional de atualizações; a tradução do sistema também baixa pacotes de idioma, e as compras passam pela Apple.',
         bullets: [
           'Download gratuito na [App Store](https://apps.apple.com/br/app/id6759458075), sem conta.',
           'Pode ser definido como app de tradução padrão, e o texto selecionado em qualquer app abre nele.',
@@ -1653,7 +1653,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Desenvolvedor: um desenvolvedor individual que aparece na App Store como Changwen Li, sem empresa por trás e sem código-fonte público do app.',
           'Manutenção: a última atualização na App Store é a versão 1.2, de 19 de outubro de 2026, então nenhum aviso de projeto abandonado se aplica.',
           'Alcance: a App Store dos EUA mostra 2,3 de 5 com quatro avaliações, então o app tem pouco histórico público.',
-          'Plataformas: projetado para iPhone com iOS 18.4 ou posterior; a página também lista iPad e Macs com Apple Silicon como compatíveis, estes não verificados para macOS. Não há versão para Android.',
+          'Plataformas: projetado para iPhone com iOS 18.4 ou posterior; a página também lista Macs com Apple Silicon como compatíveis (não verificados para macOS), e os dados de consulta da Apple incluem modelos de iPad. Não há versão para Android.',
           'Idiomas: 20 idiomas de tradução, enquanto a interface do próprio app é listada em inglês e chinês.',
         ],
         callouts: [
@@ -1668,7 +1668,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'O que é o On-Device AI Translator?',
         content: [
           '**O On-Device AI Translator é um app para iPhone que traduz texto com modelos executados localmente, em vez de chamar um serviço de tradução na nuvem.** Segundo a página da App Store, ele tem dois mecanismos: a tradução do sistema (System Translation), que usa a tradução integrada da Apple com pacotes de idioma que o sistema baixa no primeiro uso, e modelos de IA no aparelho (Tencent Hy-MT2 nos tamanhos 1.8B e 7B, Google TranslateGemma 4B, Qwen3 e Qwen2.5) que o app baixa uma vez e depois executa offline. A política de privacidade cita o llama.cpp como mecanismo de inferência.',
-          'O nome varia conforme o lugar. O título na App Store dos EUA é "On-Device AI Translator", a descrição o chama de "AI Translator", a página de suporte do desenvolvedor e a política de privacidade dizem "Local AI Translate", e as lojas da Áustria, Alemanha, Japão, Coreia e Brasil o intitulam "本地 AI 翻译". O ID na App Store (6759458075) é o mesmo em todas as lojas verificadas.',
+          'O nome varia conforme o lugar. O título na App Store dos EUA é "On-Device AI Translator", a descrição o chama de "AI Translator", a página de suporte do desenvolvedor e a política de privacidade dizem "Local AI Translate", e as lojas da Áustria, Alemanha, Espanha, França, Japão, Coreia e Brasil o intitulam "本地 AI 翻译". O ID na App Store (6759458075) é o mesmo em todas as lojas verificadas.',
         ],
       },
       getIt: {
@@ -1913,7 +1913,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ar: {
         question: 'هل يترجم On-Device AI Translator دون اتصال فعلاً؟',
         answer:
-          'بحسب صفحة المتجر وسياسة الخصوصية، نعم بعد تنزيل نموذج: الترجمة بنموذج ذكاء اصطناعي لا تُجري أي طلبات شبكة، ويعمل التطبيق في وضع الطيران. ولا يتصل بالإنترنت إلا لتنزيل النماذج ولفحص اختياري للتحديثات.',
+          'بحسب صفحة المتجر وسياسة الخصوصية، نعم بعد تنزيل نموذج: الترجمة بنموذج ذكاء اصطناعي لا تُجري أي طلبات شبكة، ويعمل التطبيق في وضع الطيران. وفيما يخص نماذج الذكاء الاصطناعي، تذكر المصادر تنزيل النماذج وفحصاً اختيارياً للتحديثات بوصفهما خطوتين عبر الإنترنت؛ كما تنزّل ترجمة النظام حزم اللغات، وتتم المشتريات عبر Apple.',
         bullets: [
           'تنزيل مجاني من [App Store](https://apps.apple.com/sa/app/id6759458075) دون حساب.',
           'يمكن تعيينه تطبيق الترجمة الافتراضي، فيُفتح فيه النص المحدد في أي تطبيق.',
@@ -1958,7 +1958,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'المطوّر: مطوّر فردي يظهر في App Store باسم Changwen Li، دون شركة وراءه ودون شيفرة مصدرية عامة للتطبيق.',
           'الصيانة: آخر تحديث في App Store هو الإصدار 1.2 بتاريخ 19 أكتوبر 2026، فلا ينطبق تحذير المشروع المتوقف.',
           'الانتشار: يعرض App Store الأمريكي تقييم 2.3 من 5 من أربعة تقييمات، فسجل التطبيق العلني محدود.',
-          'المنصات: مصمَّم لـ iPhone بنظام iOS 18.4 أو أحدث؛ وتدرج صفحة المتجر أيضاً iPad وأجهزة Mac بمعالج Apple ضمن المتوافقة، والأخيرة غير مجرَّبة على macOS. ولا توجد نسخة لأندرويد.',
+          'المنصات: مصمَّم لـ iPhone بنظام iOS 18.4 أو أحدث؛ وتدرج صفحة المتجر أيضاً أجهزة Mac بمعالج Apple ضمن المتوافقة (غير مجرَّبة على macOS)، وتتضمن بيانات البحث لدى Apple طرازات iPad. ولا توجد نسخة لأندرويد.',
           'اللغات: 20 لغة ترجمة، بينما تُدرج واجهة التطبيق نفسه بالإنجليزية والصينية.',
         ],
         callouts: [
@@ -1973,7 +1973,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'ما هو On-Device AI Translator؟',
         content: [
           '**On-Device AI Translator تطبيق iPhone يترجم النصوص بنماذج تعمل محلياً بدلاً من استدعاء خدمة ترجمة سحابية.** بحسب صفحته في App Store، له محركان: ترجمة النظام (System Translation) التي تستخدم الترجمة المدمجة من Apple مع حزم لغات ينزّلها النظام عند أول استخدام، ونماذج ذكاء اصطناعي على الجهاز (Tencent Hy-MT2 بحجمي 1.8B و7B، وGoogle TranslateGemma 4B، وQwen3 وQwen2.5) ينزّلها التطبيق مرة واحدة ثم يشغّلها دون اتصال. وتذكر سياسة الخصوصية أن محرك الاستدلال هو llama.cpp.',
-          'يختلف الاسم باختلاف المكان. العنوان في App Store الأمريكي هو «On-Device AI Translator»، ويسمّيه الوصف «AI Translator»، وتقول صفحة دعم المطوّر وسياسة الخصوصية «Local AI Translate»، وتعنونه متاجر النمسا وألمانيا واليابان وكوريا والبرازيل جميعاً «本地 AI 翻译». ومعرّف التطبيق في App Store (6759458075) واحد في كل المتاجر التي جرى فحصها.',
+          'يختلف الاسم باختلاف المكان. العنوان في App Store الأمريكي هو «On-Device AI Translator»، ويسمّيه الوصف «AI Translator»، وتقول صفحة دعم المطوّر وسياسة الخصوصية «Local AI Translate»، وتعنونه متاجر النمسا وألمانيا وإسبانيا وفرنسا واليابان وكوريا والبرازيل جميعاً «本地 AI 翻译». ومعرّف التطبيق في App Store (6759458075) واحد في كل المتاجر التي جرى فحصها.',
         ],
       },
       getIt: {
@@ -2046,7 +2046,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'الخصوصية واستخدام الشبكة',
         content: [
-          '**تقول صفحة المتجر وسياسة الخصوصية معاً إن النص لا يغادر الجهاز حين يترجمه نموذج ذكاء اصطناعي.** تقرأ بطاقة الخصوصية في App Store «لا يتم جمع أي بيانات»، وتنبّه Apple إلى أن المطوّر هو من صرّح بها وأنها لم تُتحقق. وتضيف السياسة أنه لا يوجد حساب، ولا استدعاء لخدمات ذكاء اصطناعي خارجية، ولا جمع لبيانات التحليلات، ولا حزمة SDK مستقلة لتقارير الأعطال؛ فتقارير الأعطال تذهب إلى Apple فقط، وبشرط موافقتك.',
+          '**تقول صفحة المتجر وسياسة الخصوصية معاً إن النص لا يغادر الجهاز حين يترجمه نموذج ذكاء اصطناعي.** تقرأ بطاقة الخصوصية في App Store «لا يتم جمع أي بيانات»، وتنبّه Apple إلى أن المطوّر هو من صرّح بها وأنه لم يجرِ التحقق منها. وتضيف السياسة أنه لا يوجد حساب، ولا استدعاء لخدمات ذكاء اصطناعي خارجية، ولا جمع لبيانات التحليلات، ولا حزمة SDK مستقلة لتقارير الأعطال؛ فتقارير الأعطال تذهب إلى Apple فقط، وبشرط موافقتك.',
           'أما ما يستخدم الشبكة بحسب السياسة فهو: تنزيل ملفات نماذج GGUF عند الإعداد أو عند اختيار نموذج جديد، وفحص اختياري لتحديثات التطبيق أو النماذج. ولا تذكر السياسة المصدر الذي تُنزَّل منه النماذج.',
           'هناك تفصيلان يستحقان الحذر. فالسياسة سارية منذ 1 يناير 2025، أي قبل أول إصدار للتطبيق، وتسمّي التطبيق «Local AI Translate». وتقول أيضاً إن نص الترجمة يُحفظ في الذاكرة فقط ولا يُكتب أبداً في تخزين دائم، بينما يحفظ الإصدار 1.2 النصوص المفرّغة والتسجيلات على الجهاز؛ ولا يصف نص السياسة ذلك ولا المشتريات داخل التطبيق. ولا تذكر السياسة ولا صفحة المتجر هل يعمل التعرّف على الكلام في المحادثات الصوتية على الجهاز.',
         ],
@@ -2218,7 +2218,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       zh: {
         question: 'On-Device AI Translator 真的能离线翻译吗?',
         answer:
-          '根据商店页面和隐私政策,下载模型之后可以:使用 AI 模型翻译不会产生任何网络请求,应用在飞行模式下也能工作。只有下载模型和可选的更新检查会联网。',
+          '根据商店页面和隐私政策,下载模型之后可以:使用 AI 模型翻译不会产生任何网络请求,应用在飞行模式下也能工作。就 AI 模型而言,来源提到的联网步骤是下载模型和可选的更新检查;此外,系统翻译会下载语言包,购买通过 Apple 完成。',
         bullets: [
           '在 [App Store](https://apps.apple.com/us/app/id6759458075) 免费下载,无需账号。',
           '可设为默认翻译应用,在任意应用中选中的文本会在其中打开。',
@@ -2263,7 +2263,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '开发者:在 App Store 中署名为 Changwen Li 的个人开发者,背后没有公司,应用源代码也未公开。',
           '维护状况:App Store 上最近一次更新是 2026 年 10 月 19 日发布的 1.2 版,因此不适用“项目疑似停更”警告。',
           '口碑:美国 App Store 显示 4 条评分、平均 2.3 分(满分 5 分),公开的使用记录还很少。',
-          '平台:面向 iOS 18.4 或更高版本的 iPhone 设计;商店页面还将 iPad 和 Apple 芯片 Mac 列为兼容,后者未针对 macOS 验证。没有 Android 版本。',
+          '平台:面向 iOS 18.4 或更高版本的 iPhone 设计;商店页面还将 Apple 芯片 Mac 列为兼容(未针对 macOS 验证),Apple 的查询数据中也包含 iPad 机型。没有 Android 版本。',
           '语言:支持 20 种翻译语言,而应用自身界面标注为英语和中文。',
         ],
         callouts: [
@@ -2278,7 +2278,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'On-Device AI Translator 是什么?',
         content: [
           '**On-Device AI Translator 是一款 iPhone 应用,用在本地运行的模型翻译文本,而不是调用云端翻译服务。** 根据其 App Store 页面,它有两个引擎:系统翻译(System Translation),使用 Apple 内置翻译,语言包由系统在首次使用时下载;以及设备端 AI 模型(腾讯 Hy-MT2 的 1.8B 和 7B 版本、Google TranslateGemma 4B、Qwen3 和 Qwen2.5),应用下载一次后即可离线运行。隐私政策中写明推理引擎为 llama.cpp。',
-          '名称因地而异。美国 App Store 标题为“On-Device AI Translator”,描述中称“AI Translator”,开发者支持页面和隐私政策称“Local AI Translate”,奥地利、德国、日本、韩国和巴西的商店则都显示为“本地 AI 翻译”。在所有核对过的商店中,App Store ID(6759458075)都相同。',
+          '名称因地而异。美国 App Store 标题为“On-Device AI Translator”,描述中称“AI Translator”,开发者支持页面和隐私政策称“Local AI Translate”,奥地利、德国、西班牙、法国、日本、韩国和巴西的商店则都显示为“本地 AI 翻译”。在所有核对过的商店中,App Store ID(6759458075)都相同。',
         ],
       },
       getIt: {
@@ -2352,7 +2352,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '隐私与网络使用',
         content: [
           '**商店页面和隐私政策都称,AI 模型翻译时文本不会离开设备。** App Store 隐私标签显示“未收集数据”,Apple 注明该标签由开发者自行声明,未经验证。政策还补充说,应用没有账号,不调用外部 AI 服务,不收集使用分析数据,也没有独立的崩溃报告 SDK;崩溃报告只会发送给 Apple,且仅在你选择加入时发送。',
-          '据政策,会用到网络的只有:在初始设置或选择新模型时下载 GGUF 模型文件,以及可选的应用或模型更新检查。政策没有说明模型从哪里下载。',
+          '据政策,会用到网络的是:在初始设置或选择新模型时下载 GGUF 模型文件,以及可选的应用或模型更新检查。政策没有说明模型从哪里下载。',
           '有两点需要留意。政策自 2025 年 1 月 1 日起生效,早于应用的首次发布,并且称该应用为“Local AI Translate”。政策还说翻译文本只保存在内存中、绝不写入持久存储,而 1.2 版会把转写文本和录音保存在设备上;政策正文既没有描述这一点,也没有提到应用内购买。政策和商店页面都没有说明语音对话的语音识别是否在设备上运行。',
         ],
         callouts: [
@@ -2465,7 +2465,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[App Store 上的 On-Device AI Translator](https://apps.apple.com/us/app/on-device-ai-translator/id6759458075) — 描述、版本历史、系统要求、评分、应用内购买和隐私标签,核对于 2026 年 12 月 18 日。',
           '[开发者支持页面](https://on-device-ai-application.github.io/translator-site/) — 开发者的英语和中文支持页面,核对于 2026 年 12 月 18 日。',
-          '[隐私政策](https://on-device-ai-application.github.io/translator-site/privacy_en.html) — 数据处理与网络使用,自 2025 年 1 月 1 日起生效,核对于 2026 年 12 月 18 日。',
+          '[隐私政策](https://on-device-ai-application.github.io/translator-site/privacy_zh.html) — 数据处理与网络使用,自 2025 年 1 月 1 日起生效,核对于 2026 年 12 月 18 日。',
           '[Apple:在 iPhone 上更改“翻译”设置](https://support.apple.com/zh-cn/guide/iphone/iphddb6e7264/ios) — 语言下载和设备端翻译设置,核对于 2026 年 12 月 18 日。',
           'Hugging Face 模型卡:[Hy-MT2 1.8B](https://huggingface.co/tencent/Hy-MT2-1.8B)、[TranslateGemma 4B](https://huggingface.co/google/translategemma-4b-it)、[Qwen3 0.6B](https://huggingface.co/Qwen/Qwen3-0.6B) 和 [Qwen2.5 3B](https://huggingface.co/Qwen/Qwen2.5-3B-Instruct) — 许可证,核对于 2026 年 12 月 18 日。',
         ],
@@ -2523,7 +2523,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ko: {
         question: 'On-Device AI Translator는 정말 오프라인으로 번역하나요?',
         answer:
-          '앱 목록과 개인정보 처리방침에 따르면 모델을 내려받은 뒤에는 그렇습니다. AI 모델로 번역할 때는 네트워크 요청이 없고 비행기 모드에서도 동작합니다. 온라인이 되는 경우는 모델 다운로드와 선택적인 업데이트 확인뿐입니다.',
+          '앱 목록과 개인정보 처리방침에 따르면 모델을 내려받은 뒤에는 그렇습니다. AI 모델로 번역할 때는 네트워크 요청이 없고 비행기 모드에서도 동작합니다. AI 모델과 관련해 출처가 언급하는 온라인 단계는 모델 다운로드와 선택적인 업데이트 확인입니다. 이 밖에 시스템 번역은 언어 팩을 내려받고, 구매는 Apple을 통해 이루어집니다.',
         bullets: [
           '[App Store](https://apps.apple.com/kr/app/id6759458075)에서 무료로 내려받을 수 있으며 계정이 필요 없습니다.',
           '기본 번역 앱으로 지정할 수 있어, 어떤 앱에서든 선택한 텍스트가 이 앱에서 열립니다.',
@@ -2568,7 +2568,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '개발자: App Store에 Changwen Li로 등록된 개인 개발자이며, 뒤에 회사는 없고 앱의 소스 코드도 공개되어 있지 않습니다.',
           '유지 관리: App Store의 최신 업데이트는 2026년 10월 19일의 버전 1.2이므로, 방치된 프로젝트 경고는 해당되지 않습니다.',
           '이용 실적: 미국 App Store 평점은 4건에 2.3점(5점 만점)이어서 공개된 이용 실적이 많지 않습니다.',
-          '플랫폼: iOS 18.4 이상의 iPhone용으로 설계되었습니다. 앱 목록에는 iPad와 Apple 실리콘 Mac도 호환 기기로 표시되지만, Mac은 macOS용으로 검증되지 않았습니다. Android 버전은 없습니다.',
+          '플랫폼: iOS 18.4 이상의 iPhone용으로 설계되었습니다. 앱 목록에는 Apple 실리콘 Mac도 호환 기기로 표시되고(macOS용 미검증), Apple의 조회 데이터에는 iPad 기종도 포함됩니다. Android 버전은 없습니다.',
           '언어: 번역 언어는 20개이고, 앱 자체의 인터페이스 언어는 영어와 중국어로 표시되어 있습니다.',
         ],
         callouts: [
@@ -2583,7 +2583,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'On-Device AI Translator란 무엇인가?',
         content: [
           '**On-Device AI Translator는 클라우드 번역 서비스를 호출하는 대신, 로컬에서 실행되는 모델로 텍스트를 번역하는 iPhone 앱입니다.** App Store 목록에 따르면 엔진은 두 가지입니다. 하나는 Apple의 기본 번역을 쓰는 시스템 번역(System Translation)으로, 언어 팩은 처음 사용할 때 시스템이 내려받습니다. 다른 하나는 기기 내 AI 모델(Tencent Hy-MT2 1.8B와 7B, Google TranslateGemma 4B, Qwen3, Qwen2.5)로, 앱이 한 번 내려받으면 이후 오프라인으로 실행됩니다. 개인정보 처리방침은 추론 엔진으로 llama.cpp를 명시하고 있습니다.',
-          '이름은 장소에 따라 다릅니다. 미국 App Store 제목은 "On-Device AI Translator", 설명문은 "AI Translator", 개발자 지원 페이지와 개인정보 처리방침은 "Local AI Translate", 오스트리아·독일·일본·한국·브라질 스토어에서는 모두 "本地 AI 翻译"입니다. App Store ID(6759458075)는 확인한 모든 스토어에서 같았습니다.',
+          '이름은 장소에 따라 다릅니다. 미국 App Store 제목은 "On-Device AI Translator", 설명문은 "AI Translator", 개발자 지원 페이지와 개인정보 처리방침은 "Local AI Translate", 오스트리아·독일·스페인·프랑스·일본·한국·브라질 스토어에서는 모두 "本地 AI 翻译"입니다. App Store ID(6759458075)는 확인한 모든 스토어에서 같았습니다.',
         ],
       },
       getIt: {

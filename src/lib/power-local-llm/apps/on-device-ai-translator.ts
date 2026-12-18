@@ -9,7 +9,7 @@
 //     (effective 1 January 2025; names only "Local AI Translate"; says llama.cpp inference, no analytics, text never leaves the device, model downloads only).
 //     The GitHub org On-Device-AI-Application holds only website repos (no app source, no licence) -> licence recorded as closed source.
 //   - The app name differs by place: "On-Device AI Translator" (US App Store), "AI Translator" (description), "Local AI Translate" (developer site and policy), "本地 AI 翻译" (other storefronts).
-// Re-read 2026-12-18: still 1.2; US rating 2.3 from 4 (one written review reports bugs and unbuyable upgrades); iPhone design, iPad/Mac listed as compatible.
+// Re-read 2026-12-18: still 1.2; US rating 2.3 from 4 (one written review reports bugs and unbuyable upgrades); iPhone design, Mac listed as compatible; iPad models appear in Apple's lookup data.
 // No hands-on testing. Not a general chat client: it only translates (plus voice conversations as of 1.2), hence personal-assistants, like Local AI Mail.
 
 import type { ToolRecord } from './types'
@@ -60,5 +60,5 @@ export const app: ToolRecord = {
     version: '1.2',
     versionSourceUrl: 'https://apps.apple.com/us/app/on-device-ai-translator/id6759458075',
   },
-  verdict: 'Best for iPhone users on iOS 18.4 or later who want text translated by downloadable on-device models (Hy-MT2, TranslateGemma, Qwen) instead of a cloud service, with 20 languages and a free Apple-translation fallback; limited by being closed source and young (4 US App Store ratings, 2.3 average), by a privacy policy dated before the app existed, and by unpublished prices for the Lifetime and Pro purchases that unlock the larger models.',
+  verdict: 'Best for iPhone users on iOS 18.4 or later who want text translated by downloadable on-device models (Hy-MT2, TranslateGemma, Qwen) instead of a cloud service, with 20 languages and a free Apple-translation engine; limited by being closed source and young (4 US App Store ratings, 2.3 average), by a privacy policy dated before the app existed, and by unpublished prices for the Lifetime and Pro purchases that unlock the larger models.',
 }
