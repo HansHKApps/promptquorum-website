@@ -109134,5 +109134,55 @@
       "period": "21 Nov to 18 Dec 2026 (en)"
     },
     "deployedAt": null
+  },
+  {
+    "id": "6c39979f-cc32-4707-8884-770903682ec7",
+    "slug": "/power-local-llm/deepseek-r1-vs-distills-explained-2026",
+    "date": "2026-12-18T12:43:53.909Z",
+    "fields": [
+      {
+        "field": "de.metaDescription",
+        "old": "Das echte 671B-DeepSeek-R1 läuft nicht zu Hause — Sie führen ein Distill aus. Hier steht genau, was die Distillation behält, was sie verliert und ob die Lücke für Sie zählt.",
+        "new": "Das echte 671B-DeepSeek-R1 läuft nicht zu Hause, ein Distill schon. Was die Distillation behält, was sie verliert und ob die Lücke für Sie wirklich zählt."
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Impossible de faire tourner le vrai DeepSeek-R1 671B chez vous — vous exécutez un distill. Voici précisément ce que la distillation conserve, ce qu\\'elle perd et si l\\'écart compte pour vous.",
+        "new": "Le vrai DeepSeek-R1 671B ne tourne pas chez vous, un distill oui. Ce que la distillation conserve, ce qu’elle perd et si cet écart compte pour vous."
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "你无法在家运行真正的 671B DeepSeek-R1，运行的是蒸馏版。本文准确说明蒸馏保留什么、失去什么，以及差距对你是否重要。",
+        "new": "你无法在家运行真正的 671B DeepSeek-R1，能运行的是蒸馏版。本文准确说明蒸馏保留了什么、失去了什么，对比公开基准分数，并判断这一差距对你的使用场景是否重要。"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "No puedes ejecutar el DeepSeek-R1 671B real en casa: ejecutas un distill. Aquí está exactamente qué conserva la destilación, qué pierde y si la brecha te importa.",
+        "new": "El DeepSeek-R1 671B real no corre en casa, pero un distill sí. Qué conserva la destilación, qué pierde y si esa brecha importa para tu caso de uso."
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "DeepSeek-R1 vs distills 2026: o que você perde",
+        "new": "DeepSeek-R1 vs distills 2026: o que você realmente perde"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Você não consegue rodar o DeepSeek-R1 671B real em casa — você roda um distill. Veja exatamente o que a destilação mantém, o que perde e se a diferença importa para você.",
+        "new": "O DeepSeek-R1 671B real não roda em casa, mas um distill sim. Veja o que a destilação mantém, o que perde e se a diferença importa no seu caso."
+      }
+    ],
+    "reason": "Full refresh: V4.1-Flash, verified distill specs, meta budgets, 9 locales",
+    "queries": [
+      "deepseek r1 distill",
+      "deepseek r1 vs distill"
+    ],
+    "baseline": {
+      "position": 19.7,
+      "impressions": 877,
+      "clicks": 2,
+      "ctr": 0.002280501710376283,
+      "period": "28 days to 2026-12-18 (en)"
+    },
+    "deployedAt": null
   }
 ]
