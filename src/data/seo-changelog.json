@@ -108420,5 +108420,139 @@
       "period": "21 Nov to 18 Dec 2026 (en)"
     },
     "deployedAt": null
+  },
+  {
+    "id": "0ec000a4-fa39-4230-a470-2abae6b1c403",
+    "slug": "/prompt-engineering/how-llms-actually-work",
+    "date": "2026-12-18T11:20:45.231Z",
+    "fields": [
+      {
+        "field": "en.seoTitle",
+        "old": "How LLMs Actually Work: Tokens, Attention, and Inference (2026)",
+        "new": "How LLMs Work: Tokens, Attention, Context, Inference"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "LLMs predict tokens via probability distributions — not meaning. Learn tokenization, transformer attention, RLHF, and inference parameters with specific model benchmarks and regional context.",
+        "new": "How LLMs work: tokens, transformer attention, context windows, training and inference, and why many cloud models no longer accept a temperature setting."
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "LLMs: Tokens, Attention & Inferenz (2026) – Wirklich erklärt",
+        "new": "Wie LLMs funktionieren: Tokens, Attention und Kontext"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "LLMs sagen Tokens per Wahrscheinlichkeitsverteilung voraus – nicht aus Verständnis. Tokenisierung, Transformer-Attention, RLHF und Inferenzparameter erklärt.",
+        "new": "Wie LLMs funktionieren: Tokens, Attention, Kontextfenster, Training und Inferenz – und warum viele Cloud-Modelle keine Temperatur mehr annehmen."
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Los LLMs predicen tokens por probabilidad, no por significado. Aprende tokenización, transformer attention, RLHF y parámetros de inferencia con benchmarks.",
+        "new": "Cómo funcionan los LLMs: tokens, attention, ventana de contexto, entrenamiento e inferencia, y por qué muchos modelos en la nube ya no aceptan temperatura."
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "كيف تعمل نماذج ⁨LLMs⁩: الرموز والانتباه والاستدلال",
+        "new": "كيف تعمل نماذج LLMs: الرموز والانتباه والسياق"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "نماذج ⁨LLMs⁩ تتنبأ بالرموز عبر توزيعات الاحتمال لا بالفهم. تعلّم التحليل إلى رموز، وانتباه المحوّل، و⁨RLHF⁩، ومعاملات الاستدلال مع معايير الأداء.",
+        "new": "كيف تعمل نماذج LLMs: الرموز، والانتباه، ونافذة السياق، والتدريب والاستدلال، ولماذا لم تعد نماذج سحابية كثيرة تقبل ضبط درجة الحرارة."
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Comment fonctionnent les LLM : tokens, attention et inférence 2026",
+        "new": "LLM : tokens, contexte et inférence, comment ça marche"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Les LLM prédisent les tokens par distribution probabiliste, pas par compréhension. Apprenez la tokenisation, l\\'attention transformer, RLHF et les paramètres d\\'inférence.",
+        "new": "Comment fonctionne un LLM : tokens, attention, fenêtre de contexte, entraînement, inférence, et pourquoi bien des modèles cloud refusent la température."
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "LLMの実装：トークン・注意・推論の仕組み（2026年版）",
+        "new": "LLMの仕組み：トークン・注意・推論をわかりやすく解説"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "LLMはトークンを確率分布で予測します（理解ではなく）。トークン化、Transformer注意メカニズム、RLHF、推論パラメータ、モデルベンチマークを学びます。",
+        "new": "LLMの仕組みを解説。トークン化、アテンション、コンテキストウィンドウ、学習と推論の流れに加え、多くのクラウドモデルが温度指定を受け付けなくなった理由も整理します。"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "LLM工作原理解析：令牌、注意力与推理（2026年版）",
+        "new": "LLM工作原理详解：令牌、注意力、上下文与推理机制"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "LLM通过概率分布预测令牌，并非真实理解。学习令牌化、Transformer注意力机制、RLHF和推理参数，参考主流模型基准数据，掌握提示工程最佳实践。",
+        "new": "全面解析大语言模型如何工作：令牌化、注意力机制、上下文窗口、训练与推理，并说明为什么许多云端模型已不再接受温度设置，以及本地AI运行时的默认上下文长度和常见误区。"
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "Como os LLMs Funcionam: Tokens, Atenção e Inferência (2026)",
+        "new": "Como os LLMs Funcionam: Tokens, Atenção e Inferência"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "LLMs preveem tokens por distribuições de probabilidade — não por significado. Aprenda tokenização, transformer attention, RLHF e parâmetros de inferência com benchmarks específicos de modelos.",
+        "new": "Como funcionam os LLMs: tokens, atenção, janela de contexto, treinamento e inferência, e por que muitos modelos em nuvem já não aceitam temperatura."
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "LLM 작동 원리: 토큰, 어텐션, 추론 (2026)",
+        "new": "LLM 작동 원리: 토큰, 어텐션, 컨텍스트, 추론 방식"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "LLM은 의미 이해가 아닌 확률 분포를 통해 토큰을 예측합니다. 토크나이제이션, 트랜스포머 어텐션, RLHF, 추론 매개변수를 주요 모델 벤치마크와 함께 학습하십시오.",
+        "new": "LLM 작동 원리를 정리합니다. 토큰화, 어텐션, 컨텍스트 윈도우, 학습과 추론 단계, KV 캐시를 살펴보고 많은 클라우드 모델이 더 이상 온도 설정을 받지 않는 이유도 함께 설명합니다."
+      }
+    ],
+    "reason": "Full refresh: current models, lead answer, new titles/meta (backfilled)",
+    "queries": [
+      "how llms work",
+      "comment fonctionne un llm",
+      "llm 작동 원리"
+    ],
+    "baseline": {
+      "position": 6.61,
+      "impressions": 491,
+      "clicks": 3,
+      "ctr": 0.006109979633401222,
+      "period": "28 days to 2026-12-18 (fr)"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "c926b213-f7f9-4fd1-9630-885971b7981e",
+    "slug": "/local-llms/local-llm-security-privacy-checklist",
+    "date": "2026-12-18T11:20:45.437Z",
+    "fields": [
+      {
+        "field": "en.metaDescription",
+        "old": "Is LM Studio safe? Is Ollama? 12-step local LLM security checklist: what each tool sends, the Ollama CVE-2026-7482 fix, telemetry and port 11434.",
+        "new": "Is LM Studio safe? What LM Studio, Ollama, Jan and GPT4All send, the llama.cpp CVE-2026-43632 flaw, the Ollama CVE-2026-7482 fix and a 12-step checklist."
+      }
+    ],
+    "reason": "Full refresh: EN meta description (backfilled)",
+    "queries": [
+      "lm studio privacy",
+      "lm studio 安全性",
+      "ローカルllm セキュリティ対策",
+      "ローカルllm 危険性",
+      "로컬 llm 보안"
+    ],
+    "baseline": {
+      "position": 6.8,
+      "impressions": 4226,
+      "clicks": 87,
+      "ctr": 0.020586843350686227,
+      "period": "es+de+ja+ko 28d 2026-11-21 to 2026-12-18"
+    },
+    "deployedAt": null
   }
 ]
