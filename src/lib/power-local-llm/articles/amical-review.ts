@@ -19,8 +19,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Amical Review: Free Open-Source Dictation for Mac and Windows',
     seoTitle: 'Amical Review: Free Open-Source Dictation for Mac, Windows',
     intro: "Amical is a free, MIT-licensed dictation app for Mac and Windows: you hold a shortcut, speak, and it types the text into whatever app has the cursor, running a Whisper or Parakeet speech model on your own computer. This review covers what the maker's website, documentation and GitHub repository say, where the local path ends and the optional cloud begins, and how Amical compares with other dictation tools in the directory.",
-    metaDescription: 'Amical review: free MIT-licensed dictation for Mac and Windows that runs Whisper on your PC and works offline after a model download. Not tested.',
-    twitterDescription: 'Amical review: free open-source push-to-talk dictation for Mac and Windows with local Whisper. Price, privacy, limits and alternatives.',
+    metaDescription: 'Amical review: free MIT-licensed dictation for Mac and Windows that runs Whisper or Parakeet on your PC, offline after a model download. Not tested.',
+    twitterDescription: 'Amical review: free open-source push-to-talk dictation for Mac and Windows with local Whisper or Parakeet. Price, privacy, limits and alternatives.',
     audience: 'Mac and Windows users who want free, open-source dictation into any app without sending their voice to a cloud service — covers price, install, models, privacy, limits and alternatives.',
     readTime: '8 min read',
     educationalLevel: 'Beginner',
@@ -46,7 +46,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       en: {
         question: 'Is Amical a local dictation app?',
-        answer: 'For the desktop app, yes by default: the documentation says transcription runs locally with Whisper or Parakeet, or in the cloud if you sign in, and that it works offline once a local model is set up. Cloud speech and cloud formatting send the audio of that request to the maker. The code is open, but PromptQuorum did not inspect network traffic, so the privacy claims remain the maker\'s own.',
+        answer: 'For the desktop app, yes by default: the documentation says transcription runs locally with Whisper or Parakeet, or in the cloud if you sign in, and that it works offline once a local model is set up. Amical Cloud dictation sends more than audio: the version 1.14.2 source code also sends your custom vocabulary, the previous transcription, the active app’s name, ID and URL, and the text around the cursor, including selected text. The code is open, but PromptQuorum did not inspect network traffic, so the privacy claims remain the maker\'s own.',
         bullets: [
           'Hold a shortcut, speak, release: the text appears at the cursor in apps such as email, chat or an editor, formatted to suit the app.',
           'Pricing: free with unlimited local dictation; Premium adds unlimited cloud dictation for $7 a month billed yearly or $10 a month billed monthly.',
@@ -197,8 +197,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Dictation anywhere.** Text is pasted into the focused app via a push-to-talk shortcut or the floating widget.',
           '**Context-aware formatting.** An optional AI pass, marked Alpha, shapes output to the active app. Since version 1.14.0 it can run on a built-in local model (Gemma 4 E2B, about 2.8 GB download); Ollama, an OpenAI-compatible server, an OpenRouter key or Amical Cloud also work.',
-          '**Languages.** 99 languages with Whisper per the README and 25 European languages with Parakeet v3, with automatic language detection; version 1.13.0 added regional variants and Cantonese.',
-          '**Personalization.** Custom vocabulary (including words learned from your corrections), snippets, a transcription history and per-app presets with polishing and tone settings (Beta); editable custom prompts are marked coming soon.',
+          '**Languages.** 99 languages with Whisper per the README and 25 European languages with Parakeet v3, with automatic language detection; version 1.13.0 added regional variants, which apply to cloud dictation only, and Cantonese.',
+          '**Personalization.** Custom vocabulary (Amical Cloud dictation can also learn words from your corrections), snippets, a transcription history and per-app presets with polishing and tone settings (Beta); editable custom prompts are marked coming soon.',
           '**Notes.** A built-in notes window that you can dictate or type into, with Markdown formatting.',
           '**Draft (Alpha).** Speak an instruction, review the generated text, then insert it. The 1.14.0 release added running Draft on a language model; the documentation page still describes it as Amical Cloud only.',
         ],
@@ -208,14 +208,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Models and Hardware',
         content: [
           '**Amical runs seven speech models on your computer.** Six are Whisper variants: Tiny (about 78 MB), Base (about 148 MB), Small (about 488 MB), Medium (about 1.5 GB), Large v3 (about 3.1 GB) and Large v3 Turbo (about 1.5 GB). The seventh is Parakeet v3 (about 640 MB) for 25 European languages, with punctuation.',
-          'The README says local speech models need macOS 15 or later on a Mac; it runs them with whisper.cpp, using Metal on macOS and Vulkan on Windows. No RAM or GPU requirement is stated, so pick a model that fits your machine. For formatting, the app downloads Gemma 4 E2B (about 2.8 GB) or connects to Ollama, an OpenAI-compatible server or the hosted service OpenRouter. No speed or accuracy figures were reproduced here.',
+          'The README says local speech models need macOS 15 or later on a Mac; it runs them with whisper.cpp, using Metal on macOS and Vulkan on Windows. No RAM or GPU requirement is stated for the speech models, so pick a model that fits your machine. For formatting, you can download Gemma 4 E2B (about 2.8 GB) in the app, which needs about 3 GB of memory while in use, or connect Ollama, an OpenAI-compatible server or the hosted service OpenRouter. The Settings page shows speed and accuracy ratings for each speech model. No speed or accuracy figures were reproduced here.',
         ],
       },
       privacy: {
         id: 'privacy',
         title: 'Privacy, License and Cost',
         content: [
-          '**The documentation says Amical can run entirely on your machine, with no data leaving the computer and no account required.** Transcripts, notes, vocabulary and audio files are stored in the app-data folder. Per the documentation, recorded audio is kept by default until you delete it or set a retention period. Cloud speech, cloud formatting and sign-in send the audio for that request and nothing else, per the FAQ.',
+          '**The documentation says Amical can run entirely on your machine, with no data leaving the computer and no account required.** Transcripts, notes, vocabulary and audio files are stored in the app-data folder. Per the documentation, recorded audio is kept by default until you delete it or set a retention period. The maker’s FAQ says cloud speech, cloud formatting and sign-in send the audio for that request and nothing else. The source code of version 1.14.2 shows more: an Amical Cloud dictation request also carries your custom vocabulary, the previous transcription, the active app’s name, bundle ID and URL where available, and the text around the cursor, including selected text. The formatting prompt for a local or own-key model such as OpenRouter also contains vocabulary and the text around the cursor.',
           'Telemetry is a separate matter. Per the documentation, anonymous telemetry covers app launches, errors and performance, is off until you choose during setup, is turned on by signing in and can be switched off under Settings, Advanced. The Report flag on a history entry, available for cloud transcripts while telemetry is on, also sends that audio and transcript. The mobile privacy policy lists product analytics and ad measurement. The code is open and PromptQuorum did not examine network traffic, so these statements are the maker\'s own.',
           'The license is MIT. Local dictation is free and unlimited; the free plan adds 2,000 words a week of cloud dictation, and Premium is $7 a month billed yearly ($84) or $10 a month billed monthly. Enterprise is custom.',
         ],
@@ -227,7 +227,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['Benefit', 'What it means in real use', 'Limitation / caveat'],
         rows: [
           {
-            Benefit: 'Whisper on your computer',
+            Benefit: 'Whisper or Parakeet locally',
             'What it means in real use': 'Dictation can run offline once a model is downloaded, with no account.',
             'Limitation / caveat': 'Cloud options and telemetry exist; PromptQuorum did not inspect network traffic.',
           },
@@ -310,7 +310,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Who Should Use Amical',
         items: [
           '**Writers and office workers on Mac or Windows.** One shortcut dictates into email, chat and documents.',
-          '**People who avoid cloud dictation.** Local Whisper keeps speech recognition on the computer, per the documentation.',
+          '**People who avoid cloud dictation.** A local Whisper or Parakeet model keeps speech recognition on the computer, per the documentation.',
           '**Open-source users.** The MIT code is public and local dictation is free.',
           '**Multilingual users.** 100+ languages per the maker, with automatic detection.',
         ],
@@ -335,7 +335,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Is my voice sent to the cloud?',
-            a: 'Only if you choose the cloud model or cloud formatting, per the FAQ, which says those send the audio for that request. The code is open and PromptQuorum did not inspect network traffic.',
+            a: 'Audio is sent only if you choose the cloud model or cloud formatting, per the FAQ, which says nothing else is sent. The version 1.14.2 source code shows that Amical Cloud requests also include custom vocabulary, the previous transcription, the active app’s name, ID and URL, and the text around the cursor, including selected text. PromptQuorum did not inspect network traffic.',
           },
           {
             q: 'Is Amical really free?',
@@ -404,8 +404,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Amical Rezension: Kostenloses Open-Source-Diktat für Mac und Windows',
     seoTitle: 'Amical Rezension: Kostenlose Open-Source-Diktier-App',
     intro: 'Amical ist eine kostenlose, MIT-lizenzierte Diktier-App für Mac und Windows: Sie halten ein Tastenkürzel gedrückt, sprechen, und die App tippt den Text in die App, in der gerade der Cursor steht. Dabei läuft ein Whisper- oder Parakeet-Sprachmodell auf Ihrem eigenen Computer. Diese Rezension fasst zusammen, was Website, Dokumentation und GitHub-Repository des Herstellers sagen, wo der lokale Weg endet und die optionale Cloud beginnt und wie Amical im Vergleich zu anderen Diktier-Werkzeugen im Verzeichnis abschneidet.',
-    metaDescription: 'Amical Rezension: kostenloses, MIT-lizenziertes Diktat für Mac und Windows, Whisper läuft auf Ihrem PC, offline nach Modell-Download. Nicht getestet.',
-    twitterDescription: 'Amical Rezension: kostenloses Open-Source-Diktat per Tastenkürzel für Mac und Windows mit lokalem Whisper. Preis, Datenschutz, Grenzen und Alternativen.',
+    metaDescription: 'Amical Rezension: kostenloses, MIT-lizenziertes Diktat für Mac und Windows, Whisper oder Parakeet lokal, offline nach Modell-Download. Nicht getestet.',
+    twitterDescription: 'Amical Rezension: kostenloses Open-Source-Diktat per Tastenkürzel für Mac und Windows mit lokalem Whisper oder Parakeet. Preis, Datenschutz, Grenzen und Alternativen.',
     audience: 'Mac- und Windows-Nutzer, die kostenlos und quelloffen in jede App diktieren möchten, ohne ihre Stimme an einen Cloud-Dienst zu senden — behandelt Preis, Installation, Modelle, Datenschutz, Grenzen und Alternativen.',
     readTime: '8 Min. Lesezeit',
     educationalLevel: 'Beginner',
@@ -430,7 +430,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       de: {
         question: 'Ist Amical eine lokale Diktier-App?',
-        answer: 'Für die Desktop-App ja, standardmäßig: Laut Dokumentation läuft die Transkription lokal mit Whisper oder Parakeet oder, wenn Sie sich anmelden, in der Cloud, und sie funktioniert offline, sobald ein lokales Modell eingerichtet ist. Cloud-Spracherkennung und Cloud-Formatierung senden das Audio der jeweiligen Anfrage an den Hersteller. Der Code ist offen, aber PromptQuorum hat den Netzwerkverkehr nicht untersucht; die Datenschutzaussagen stammen also vom Hersteller selbst.',
+        answer: 'Für die Desktop-App ja, standardmäßig: Laut Dokumentation läuft die Transkription lokal mit Whisper oder Parakeet oder, wenn Sie sich anmelden, in der Cloud, und sie funktioniert offline, sobald ein lokales Modell eingerichtet ist. Das Diktat über Amical Cloud überträgt mehr als Audio: Laut Quellcode der Version 1.14.2 gehen auch Ihr eigenes Vokabular, die vorherige Transkription, Name, Kennung und URL der aktiven App und der Text rund um den Cursor einschließlich markierten Texts mit. Der Code ist offen, aber PromptQuorum hat den Netzwerkverkehr nicht untersucht; die Datenschutzaussagen stammen also vom Hersteller selbst.',
         bullets: [
           'Kürzel halten, sprechen, loslassen: Der Text erscheint am Cursor, etwa in E-Mail, Chat oder Editor, passend zur jeweiligen App formatiert.',
           'Preise: kostenlos mit unbegrenztem lokalem Diktat; Premium erweitert das Cloud-Diktat auf unbegrenzt für 7 $ im Monat bei jährlicher Zahlung oder 10 $ im Monat bei monatlicher Zahlung.',
@@ -581,8 +581,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Diktat überall.** Der Text wird per Diktier-Kürzel oder über das schwebende Widget in die App mit Fokus eingefügt.',
           '**Kontextbezogene Formatierung.** Ein optionaler KI-Schritt, als Alpha gekennzeichnet, passt die Ausgabe an die aktive App an. Seit Version 1.14.0 kann er auf einem eingebauten lokalen Modell laufen (Gemma 4 E2B, etwa 2,8 GB Download); auch Ollama, ein OpenAI-kompatibler Server, ein OpenRouter-Schlüssel oder die Amical Cloud funktionieren.',
-          '**Sprachen.** Laut README 99 Sprachen mit Whisper und 25 europäische Sprachen mit Parakeet v3, mit automatischer Spracherkennung; Version 1.13.0 ergänzte regionale Varianten und Kantonesisch.',
-          '**Anpassung.** Eigenes Vokabular (auch aus Ihren Korrekturen gelernte Wörter), Textbausteine, ein Transkriptionsverlauf und Vorlagen je App mit Einstellungen für Glättung und Ton (Beta); frei editierbare Prompts sind als bald verfügbar gekennzeichnet.',
+          '**Sprachen.** Laut README 99 Sprachen mit Whisper und 25 europäische Sprachen mit Parakeet v3, mit automatischer Spracherkennung; Version 1.13.0 ergänzte regionale Varianten, die nur beim Cloud-Diktat greifen, sowie Kantonesisch.',
+          '**Anpassung.** Eigenes Vokabular (beim Diktat über Amical Cloud auch aus Ihren Korrekturen gelernte Wörter), Textbausteine, ein Transkriptionsverlauf und Vorlagen je App mit Einstellungen für Glättung und Ton (Beta); frei editierbare Prompts sind als bald verfügbar gekennzeichnet.',
           '**Notizen.** Ein eingebautes Notizfenster zum Diktieren oder Tippen, mit Markdown-Formatierung.',
           '**Draft (Alpha).** Anweisung sprechen, den erzeugten Text prüfen, dann einfügen. Version 1.14.0 ergänzte, dass Draft auf einem Sprachmodell laufen kann; die Dokumentationsseite beschreibt die Funktion noch als reine Amical-Cloud-Funktion.',
         ],
@@ -592,14 +592,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Modelle und Hardware',
         content: [
           '**Amical führt sieben Sprachmodelle auf Ihrem Computer aus.** Sechs sind Whisper-Varianten: Tiny (etwa 78 MB), Base (etwa 148 MB), Small (etwa 488 MB), Medium (etwa 1,5 GB), Large v3 (etwa 3,1 GB) und Large v3 Turbo (etwa 1,5 GB). Das siebte ist Parakeet v3 (etwa 640 MB) für 25 europäische Sprachen, mit Zeichensetzung.',
-          'Laut README brauchen lokale Sprachmodelle auf dem Mac macOS 15 oder neuer; ausgeführt werden sie mit whisper.cpp, unter macOS über Metal und unter Windows über Vulkan. Anforderungen an RAM oder GPU werden nicht genannt; wählen Sie also ein Modell, das zu Ihrem Rechner passt. Für die Formatierung lädt die App Gemma 4 E2B (etwa 2,8 GB) herunter oder verbindet sich mit Ollama, einem OpenAI-kompatiblen Server oder dem gehosteten Dienst OpenRouter. Geschwindigkeits- oder Genauigkeitswerte wurden hier nicht nachgestellt.',
+          'Laut README brauchen lokale Sprachmodelle auf dem Mac macOS 15 oder neuer; ausgeführt werden sie mit whisper.cpp, unter macOS über Metal und unter Windows über Vulkan. Für die Sprachmodelle werden keine Anforderungen an RAM oder GPU genannt; wählen Sie also ein Modell, das zu Ihrem Rechner passt. Für die Formatierung können Sie in der App Gemma 4 E2B (etwa 2,8 GB) herunterladen, das während der Nutzung rund 3 GB Arbeitsspeicher braucht, oder Ollama, einen OpenAI-kompatiblen Server oder den gehosteten Dienst OpenRouter verbinden. Die Einstellungen zeigen zu jedem Sprachmodell Bewertungen für Tempo und Genauigkeit. Geschwindigkeits- oder Genauigkeitswerte wurden hier nicht nachgestellt.',
         ],
       },
       privacy: {
         id: 'privacy',
         title: 'Datenschutz, Lizenz und Kosten',
         content: [
-          '**Laut Dokumentation kann Amical vollständig auf Ihrem Rechner laufen, ohne dass Daten den Computer verlassen und ohne Konto.** Transkripte, Notizen, Vokabular und Audiodateien liegen im App-Datenordner. Laut Dokumentation werden Audioaufnahmen standardmäßig behalten, bis Sie sie löschen oder eine Aufbewahrungsfrist festlegen. Cloud-Spracherkennung, Cloud-Formatierung und Anmeldung senden laut FAQ das Audio der jeweiligen Anfrage und nichts darüber hinaus.',
+          '**Laut Dokumentation kann Amical vollständig auf Ihrem Rechner laufen, ohne dass Daten den Computer verlassen und ohne Konto.** Transkripte, Notizen, Vokabular und Audiodateien liegen im App-Datenordner. Laut Dokumentation werden Audioaufnahmen standardmäßig behalten, bis Sie sie löschen oder eine Aufbewahrungsfrist festlegen. Laut FAQ des Herstellers senden Cloud-Spracherkennung, Cloud-Formatierung und Anmeldung das Audio der jeweiligen Anfrage und nichts darüber hinaus. Der Quellcode der Version 1.14.2 zeigt mehr: Eine Diktat-Anfrage an Amical Cloud enthält auch Ihr eigenes Vokabular, die vorherige Transkription, Name, Bundle-ID und URL der aktiven App, soweit verfügbar, und den Text rund um den Cursor einschließlich markierten Texts. Auch der Formatierungs-Prompt für ein lokales Modell oder einen Dienst mit eigenem Schlüssel wie OpenRouter enthält Vokabular und den Text rund um den Cursor.',
           'Die Telemetrie ist ein eigenes Thema. Laut Dokumentation umfasst die anonyme Telemetrie App-Starts, Fehler und Leistungsdaten, ist aus, bis Sie bei der Einrichtung wählen, wird durch eine Anmeldung eingeschaltet und lässt sich unter Einstellungen, Erweitert ausschalten. Die Melden-Flagge bei einem Verlaufseintrag, verfügbar für Cloud-Transkripte bei aktiver Telemetrie, sendet außerdem dieses Audio und das Transkript. Die Datenschutzerklärung der mobilen App nennt Produktanalyse und Werbemessung. Der Code ist offen, und PromptQuorum hat den Netzwerkverkehr nicht untersucht; diese Aussagen stammen also vom Hersteller selbst.',
           'Die Lizenz ist MIT. Lokales Diktat ist kostenlos und unbegrenzt; der kostenlose Tarif enthält zusätzlich 2.000 Wörter pro Woche Cloud-Diktat, und Premium kostet 7 $ im Monat bei jährlicher Zahlung (84 $) oder 10 $ im Monat bei monatlicher Zahlung. Enterprise gibt es nach Vereinbarung.',
         ],
@@ -611,7 +611,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['Vorteil', 'Was das im Alltag bedeutet', 'Einschränkung / Hinweis'],
         rows: [
           {
-            Vorteil: 'Whisper auf Ihrem Computer',
+            Vorteil: 'Whisper oder Parakeet lokal',
             'Was das im Alltag bedeutet': 'Das Diktat kann nach dem Modell-Download offline laufen, ohne Konto.',
             'Einschränkung / Hinweis': 'Cloud-Optionen und Telemetrie existieren; PromptQuorum hat den Netzwerkverkehr nicht untersucht.',
           },
@@ -694,7 +694,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Für wen Amical geeignet ist',
         items: [
           '**Schreibende und Büroangestellte unter Mac oder Windows.** Ein Kürzel diktiert in E-Mails, Chats und Dokumente.',
-          '**Menschen, die Cloud-Diktat meiden.** Lokales Whisper hält die Spracherkennung laut Dokumentation auf dem Computer.',
+          '**Menschen, die Cloud-Diktat meiden.** Ein lokales Whisper- oder Parakeet-Modell hält die Spracherkennung laut Dokumentation auf dem Computer.',
           '**Open-Source-Nutzer.** Der MIT-Code ist öffentlich und lokales Diktat ist kostenlos.',
           '**Mehrsprachige Nutzer.** 100+ Sprachen laut Hersteller, mit automatischer Erkennung.',
         ],
@@ -719,7 +719,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Wird meine Stimme in die Cloud gesendet?',
-            a: 'Laut FAQ nur, wenn Sie das Cloud-Modell oder die Cloud-Formatierung wählen; beide senden das Audio der jeweiligen Anfrage. Der Code ist offen, und PromptQuorum hat den Netzwerkverkehr nicht untersucht.',
+            a: 'Audio wird laut FAQ nur gesendet, wenn Sie das Cloud-Modell oder die Cloud-Formatierung wählen; sonst werde nichts übertragen. Der Quellcode der Version 1.14.2 zeigt, dass Anfragen an Amical Cloud auch Ihr eigenes Vokabular, die vorherige Transkription, Name, Kennung und URL der aktiven App und den Text rund um den Cursor einschließlich markierten Texts enthalten. PromptQuorum hat den Netzwerkverkehr nicht untersucht.',
           },
           {
             q: 'Ist Amical wirklich kostenlos?',
@@ -788,8 +788,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: "Test d'Amical : dictée libre et gratuite pour Mac et Windows",
     seoTitle: "Test d'Amical : dictée libre et gratuite Mac/Windows",
     intro: "Amical est une application de dictée gratuite, sous licence MIT, pour Mac et Windows : vous maintenez un raccourci, vous parlez, et elle saisit le texte dans l'application où se trouve le curseur, en exécutant un modèle vocal Whisper ou Parakeet sur votre propre ordinateur. Ce test résume ce que disent le site de l'éditeur, sa documentation et son dépôt GitHub, le point où s'arrête le traitement local et où commence le cloud optionnel, et comment Amical se compare aux autres outils de dictée du répertoire.",
-    metaDescription: "Test d'Amical : dictée gratuite sous licence MIT pour Mac et Windows, avec Whisper sur votre PC, hors ligne après téléchargement d'un modèle. Non testée.",
-    twitterDescription: "Test d'Amical : dictée par raccourci libre et gratuite pour Mac et Windows avec Whisper en local. Prix, confidentialité, limites et alternatives.",
+    metaDescription: 'Test d\'Amical : dictée MIT gratuite pour Mac et Windows, avec Whisper ou Parakeet en local, hors ligne après téléchargement d\'un modèle. Non testée.',
+    twitterDescription: 'Test d\'Amical : dictée par raccourci libre et gratuite pour Mac et Windows avec Whisper ou Parakeet en local. Prix, confidentialité, limites et alternatives.',
     audience: "Utilisateurs de Mac et de Windows qui veulent une dictée libre et gratuite dans n'importe quelle application sans envoyer leur voix à un service cloud — couvre le prix, l'installation, les modèles, la confidentialité, les limites et les alternatives.",
     readTime: '8 min de lecture',
     educationalLevel: 'Beginner',
@@ -813,7 +813,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       fr: {
         question: 'Amical est-elle une application de dictée locale ?',
-        answer: 'Pour l\'application de bureau, oui par défaut : la documentation indique que la transcription s\'exécute localement avec Whisper ou Parakeet, ou dans le cloud si vous vous connectez, et qu\'elle fonctionne hors ligne une fois un modèle local installé. La reconnaissance vocale et la mise en forme dans le cloud envoient l\'audio de la requête concernée à l\'éditeur. Le code est ouvert, mais PromptQuorum n\'a pas inspecté le trafic réseau : les affirmations de confidentialité restent celles de l\'éditeur.',
+        answer: 'Pour l\'application de bureau, oui par défaut : la documentation indique que la transcription s\'exécute localement avec Whisper ou Parakeet, ou dans le cloud si vous vous connectez, et qu\'elle fonctionne hors ligne une fois un modèle local installé. La dictée via Amical Cloud envoie plus que l’audio : le code source de la version 1.14.2 transmet aussi votre vocabulaire personnalisé, la transcription précédente, le nom, l’identifiant et l’URL de l’application active, ainsi que le texte autour du curseur, texte sélectionné compris. Le code est ouvert, mais PromptQuorum n\'a pas inspecté le trafic réseau : les affirmations de confidentialité restent celles de l\'éditeur.',
         bullets: [
           "Maintenez un raccourci, parlez, relâchez : le texte apparaît au curseur dans des applications comme la messagerie, le chat ou un éditeur, mis en forme selon l'application.",
           "Tarifs : gratuit avec dictée locale illimitée ; Premium ajoute la dictée cloud illimitée pour 7 $ par mois facturés annuellement ou 10 $ par mois facturés mensuellement.",
@@ -964,8 +964,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           "**Dictée partout.** Le texte est collé dans l'application active via un raccourci à maintenir ou le widget flottant.",
           '**Mise en forme contextuelle.** Une passe d\'IA optionnelle, marquée Alpha, adapte le résultat à l\'application active. Depuis la version 1.14.0, elle peut s\'exécuter sur un modèle local intégré (Gemma 4 E2B, téléchargement d\'environ 2,8 Go) ; Ollama, un serveur compatible OpenAI, une clé OpenRouter ou Amical Cloud conviennent aussi.',
-          '**Langues.** 99 langues avec Whisper selon le README et 25 langues européennes avec Parakeet v3, avec détection automatique ; la version 1.13.0 a ajouté des variantes régionales et le cantonais.',
-          '**Personnalisation.** Un vocabulaire personnalisé (y compris les mots appris de vos corrections), des extraits de texte, un historique des transcriptions et des préréglages par application avec réglages de polissage et de ton (Bêta) ; les prompts modifiables sont annoncés comme à venir.',
+          '**Langues.** 99 langues avec Whisper selon le README et 25 langues européennes avec Parakeet v3, avec détection automatique ; la version 1.13.0 a ajouté des variantes régionales, valables uniquement pour la dictée cloud, et le cantonais.',
+          '**Personnalisation.** Un vocabulaire personnalisé (avec la dictée Amical Cloud, des mots peuvent aussi être appris de vos corrections), des extraits de texte, un historique des transcriptions et des préréglages par application avec réglages de polissage et de ton (Bêta) ; les prompts modifiables sont annoncés comme à venir.',
           '**Notes.** Une fenêtre de notes intégrée, à dicter ou à saisir, avec mise en forme Markdown.',
           '**Draft (Alpha).** Dictez une instruction, relisez le texte généré, puis insérez-le. La version 1.14.0 permet d\'exécuter Draft sur un modèle de langage ; la page de documentation le décrit encore comme réservé à Amical Cloud.',
         ],
@@ -975,14 +975,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Modèles et matériel',
         content: [
           '**Amical exécute sept modèles vocaux sur votre ordinateur.** Six sont des variantes de Whisper : Tiny (environ 78 Mo), Base (environ 148 Mo), Small (environ 488 Mo), Medium (environ 1,5 Go), Large v3 (environ 3,1 Go) et Large v3 Turbo (environ 1,5 Go). Le septième est Parakeet v3 (environ 640 Mo), pour 25 langues européennes, avec ponctuation.',
-          'Le README indique que les modèles vocaux locaux exigent macOS 15 ou ultérieur sur Mac ; ils tournent avec whisper.cpp, via Metal sur macOS et Vulkan sur Windows. Aucune exigence de RAM ou de GPU n\'est précisée : choisissez un modèle adapté à votre machine. Pour la mise en forme, l\'application télécharge Gemma 4 E2B (environ 2,8 Go) ou se connecte à Ollama, à un serveur compatible OpenAI ou au service hébergé OpenRouter. Aucune mesure de vitesse ou de précision n\'a été reproduite ici.',
+          'Le README indique que les modèles vocaux locaux exigent macOS 15 ou ultérieur sur Mac ; ils tournent avec whisper.cpp, via Metal sur macOS et Vulkan sur Windows. Aucune exigence de RAM ou de GPU n’est précisée pour les modèles vocaux : choisissez un modèle adapté à votre machine. Pour la mise en forme, vous pouvez télécharger Gemma 4 E2B (environ 2,8 Go) dans l’application, qui demande environ 3 Go de mémoire pendant l’utilisation, ou connecter Ollama, un serveur compatible OpenAI ou le service hébergé OpenRouter. La page des réglages affiche pour chaque modèle vocal des notes de vitesse et de précision. Aucune mesure de vitesse ou de précision n\'a été reproduite ici.',
         ],
       },
       privacy: {
         id: 'privacy',
         title: 'Confidentialité, licence et coût',
         content: [
-          '**La documentation indique qu\'Amical peut fonctionner entièrement sur votre machine, sans aucune donnée qui quitte l\'ordinateur et sans compte.** Les transcriptions, notes, vocabulaire et fichiers audio sont stockés dans le dossier de données de l\'application. Selon la documentation, l\'audio enregistré est conservé par défaut jusqu\'à ce que vous le supprimiez ou fixiez une durée de conservation. La reconnaissance vocale cloud, la mise en forme cloud et la connexion envoient l\'audio de la requête concernée et rien d\'autre, selon la FAQ.',
+          '**La documentation indique qu\'Amical peut fonctionner entièrement sur votre machine, sans aucune donnée qui quitte l\'ordinateur et sans compte.** Les transcriptions, notes, vocabulaire et fichiers audio sont stockés dans le dossier de données de l\'application. Selon la documentation, l\'audio enregistré est conservé par défaut jusqu\'à ce que vous le supprimiez ou fixiez une durée de conservation. Selon la FAQ de l’éditeur, la reconnaissance vocale cloud, la mise en forme cloud et la connexion envoient l’audio de la requête concernée et rien d’autre. Le code source de la version 1.14.2 montre davantage : une requête de dictée vers Amical Cloud contient aussi votre vocabulaire personnalisé, la transcription précédente, le nom, l’identifiant de paquet et l’URL de l’application active lorsqu’ils sont disponibles, et le texte autour du curseur, texte sélectionné compris. L’invite de mise en forme destinée à un modèle local ou à un service avec votre propre clé, comme OpenRouter, contient elle aussi le vocabulaire et le texte autour du curseur.',
           'La télémétrie est un sujet distinct. Selon la documentation, la télémétrie anonyme couvre les lancements, les erreurs et les performances, reste désactivée tant que vous n\'avez pas choisi lors de la configuration, est activée par la connexion à un compte et peut être désactivée dans Paramètres, Avancé. Le drapeau Signaler d\'une entrée de l\'historique, disponible pour les transcriptions cloud quand la télémétrie est active, envoie aussi cet audio et cette transcription. La politique de confidentialité mobile mentionne des analyses de produit et de la mesure publicitaire. Le code est ouvert et PromptQuorum n\'a pas examiné le trafic réseau : ces déclarations sont celles de l\'éditeur.',
           "La licence est MIT. La dictée locale est gratuite et illimitée ; l'offre gratuite ajoute 2 000 mots par semaine de dictée cloud, et Premium coûte 7 $ par mois facturés annuellement (84 $) ou 10 $ par mois facturés mensuellement. L'offre Enterprise est sur mesure.",
         ],
@@ -994,7 +994,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['Avantage', "Ce que cela donne à l'usage", 'Limite / réserve'],
         rows: [
           {
-            Avantage: 'Whisper sur votre ordinateur',
+            Avantage: 'Whisper ou Parakeet en local',
             "Ce que cela donne à l'usage": 'La dictée peut fonctionner hors ligne une fois un modèle téléchargé, sans compte.',
             'Limite / réserve': "Des options cloud et la télémétrie existent ; PromptQuorum n'a pas inspecté le trafic réseau.",
           },
@@ -1077,7 +1077,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Pour qui Amical est adaptée',
         items: [
           "**Rédacteurs et employés de bureau sous Mac ou Windows.** Un seul raccourci dicte dans les e-mails, les messageries et les documents.",
-          "**Personnes qui évitent la dictée cloud.** Whisper local garde la reconnaissance vocale sur l'ordinateur, selon la documentation.",
+          '**Personnes qui évitent la dictée cloud.** Un modèle Whisper ou Parakeet local garde la reconnaissance vocale sur l\'ordinateur, selon la documentation.',
           "**Utilisateurs de logiciels libres.** Le code MIT est public et la dictée locale est gratuite.",
           "**Utilisateurs multilingues.** Plus de 100 langues selon l'éditeur, avec détection automatique.",
         ],
@@ -1102,7 +1102,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Ma voix est-elle envoyée dans le cloud ?',
-            a: "Seulement si vous choisissez le modèle cloud ou la mise en forme cloud, selon la FAQ, qui précise que ceux-ci envoient l'audio de la requête concernée. Le code est ouvert et PromptQuorum n'a pas inspecté le trafic réseau.",
+            a: 'L’audio n’est envoyé que si vous choisissez le modèle cloud ou la mise en forme cloud, selon la FAQ, qui indique que rien d’autre n’est transmis. Le code source de la version 1.14.2 montre que les requêtes vers Amical Cloud contiennent aussi le vocabulaire personnalisé, la transcription précédente, le nom, l’identifiant et l’URL de l’application active et le texte autour du curseur, texte sélectionné compris. PromptQuorum n’a pas inspecté le trafic réseau.',
           },
           {
             q: 'Amical est-elle vraiment gratuite ?',
@@ -1172,7 +1172,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     seoTitle: 'Amical レビュー：Mac・Windows向け無料音声入力',
     intro: 'Amicalは、Mac・Windows向けの無料でMITライセンスの音声入力アプリです。ショートカットを押したまま話すと、お使いのコンピューター上でWhisperまたはParakeetの音声モデルを実行し、カーソルのあるアプリにテキストを入力します。このレビューでは、開発元の公式サイト、ドキュメント、GitHubリポジトリが示している点、ローカル処理が終わりオプションのクラウドが始まる境界、ディレクトリ内の他の音声入力ツールとの比較をまとめます。',
     metaDescription: 'Amical（アミカル）のレビュー：Mac・Windows向け無料音声入力アプリ。ダウンロード方法、ローカルモデル、料金、プライバシーを解説。実機検証なし。',
-    twitterDescription: 'Amicalのレビュー：Mac・Windows向けの無料オープンソースのプッシュトゥトーク音声入力アプリ。ローカルWhisperの価格、プライバシー、制限、代替ツールを解説します。',
+    twitterDescription: 'Amicalのレビュー：Mac・Windows向けの無料オープンソースのプッシュトゥトーク音声入力アプリ。ローカルのWhisper・Parakeet、価格、プライバシー、制限、代替ツールを解説します。',
     audience: '音声をクラウドサービスに送らずに、あらゆるアプリへ無料のオープンソース音声入力をしたいMac・Windowsユーザー向け。価格、インストール、モデル、プライバシー、制限、代替ツールを扱います。',
     readTime: '8分で読める',
     educationalLevel: 'Beginner',
@@ -1200,7 +1200,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       ja: {
         question: 'Amicalはローカルで動く音声入力アプリですか？',
-        answer: 'デスクトップアプリは、既定ではそうです。ドキュメントによると、文字起こしはWhisperまたはParakeetによりローカルで実行され、サインインした場合はクラウドで実行されます。ローカルモデルを設定すればオフラインで動作します。クラウド音声認識とクラウドでの整形では、そのリクエストの音声が開発元に送信されます。コードは公開されていますが、PromptQuorumはネットワーク通信を調べていないため、プライバシーに関する主張は開発元自身によるものです。',
+        answer: 'デスクトップアプリは、既定ではそうです。ドキュメントによると、文字起こしはWhisperまたはParakeetによりローカルで実行され、サインインした場合はクラウドで実行されます。ローカルモデルを設定すればオフラインで動作します。Amical Cloudでの音声入力では、音声以外も送信されます。バージョン1.14.2のソースコードでは、カスタム辞書、直前の文字起こし、使用中のアプリの名前・ID・URL、選択中のテキストを含むカーソル周辺の文章も送られます。コードは公開されていますが、PromptQuorumはネットワーク通信を調べていないため、プライバシーに関する主張は開発元自身によるものです。',
         bullets: [
           'ショートカットを押したまま話して離すと、メール、チャット、エディターなどのカーソル位置に、アプリに合わせて整えたテキストが入力されます。',
           '価格：ローカルでの音声入力は無制限で無料です。Premiumはクラウド音声入力が無制限になり、年払いで月$7、月払いで月$10です。',
@@ -1357,8 +1357,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**どこでも音声入力。** プッシュトゥトークのショートカットまたはフローティングウィジェットで、フォーカスのあるアプリにテキストが貼り付けられます。',
           '**コンテキストに応じた整形。** Alpha版と表示されているオプションのAI処理が、出力をアクティブなアプリに合わせて整えます。バージョン1.14.0以降は内蔵のローカルモデル（Gemma 4 E2B、ダウンロード約2.8GB）で実行でき、Ollama、OpenAI互換サーバー、OpenRouterのキー、Amical Cloudも利用できます。',
-          '**言語。** READMEによるとWhisperで99言語、Parakeet v3で欧州の25言語に対応し、言語を自動検出します。バージョン1.13.0で地域ごとのバリエーションと広東語が追加されました。',
-          '**カスタマイズ。** カスタム辞書（修正内容から学習した語を含む）、スニペット、文字起こしの履歴に加え、アプリごとの仕上げ度合いと口調のプリセット（Beta）があります。自由に編集できるカスタムプロンプトは「近日公開」です。',
+          '**言語。** READMEによるとWhisperで99言語、Parakeet v3で欧州の25言語に対応し、言語を自動検出します。バージョン1.13.0で地域ごとのバリエーション（クラウドでの音声入力のみ有効）と広東語が追加されました。',
+          '**カスタマイズ。** カスタム辞書（Amical Cloudでの音声入力では、修正内容からの学習にも対応）、スニペット、文字起こしの履歴に加え、アプリごとの仕上げ度合いと口調のプリセット（Beta）があります。自由に編集できるカスタムプロンプトは「近日公開」です。',
           '**ノート。** 音声でもキーボードでも入力できる内蔵のノート画面で、Markdown形式の整形に対応します。',
           '**Draft（Alpha）。** 指示を話し、生成された文章を確認してから挿入します。バージョン1.14.0で言語モデル上でもDraftを実行できるようになりました。ドキュメントのページは、まだAmical Cloud専用と説明しています。',
         ],
@@ -1368,14 +1368,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'モデルとハードウェア',
         content: [
           '**Amicalは、7種類の音声モデルをお使いのPC上で実行します。** 6種類はWhisperで、Tiny（約78MB）、Base（約148MB）、Small（約488MB）、Medium（約1.5GB）、Large v3（約3.1GB）、Large v3 Turbo（約1.5GB）です。7つ目は欧州の25言語向けで句読点も付くParakeet v3（約640MB）です。',
-          'READMEによると、Macでローカル音声モデルを使うにはmacOS 15以降が必要です。実行にはwhisper.cppを使い、macOSではMetal、WindowsではVulkanを利用します。RAMやGPUの要件は記載されていないため、お使いのマシンに合ったモデルを選んでください。整形には、アプリがGemma 4 E2B（約2.8GB）をダウンロードするか、Ollama、OpenAI互換サーバー、またはホスト型サービスのOpenRouterに接続します。速度や精度の数値は、ここでは再現していません。',
+          'READMEによると、Macでローカル音声モデルを使うにはmacOS 15以降が必要です。実行にはwhisper.cppを使い、macOSではMetal、WindowsではVulkanを利用します。音声モデルのRAMやGPUの要件は記載されていないため、お使いのマシンに合ったモデルを選んでください。整形には、アプリ内でGemma 4 E2B（約2.8GB、使用中は約3GBのメモリが必要）をダウンロードするか、Ollama、OpenAI互換サーバー、またはホスト型サービスのOpenRouterに接続します。設定画面には、各音声モデルの速度と精度の評価が表示されます。速度や精度の数値は、ここでは再現していません。',
         ],
       },
       privacy: {
         id: 'privacy',
         title: 'プライバシー・ライセンス・費用',
         content: [
-          '**ドキュメントには、Amicalはお使いのマシン上だけで動作でき、データがコンピューターの外に出ることも、アカウントも不要だと記載されています。** 文字起こし結果、ノート、語彙、音声ファイルはアプリのデータフォルダーに保存されます。ドキュメントによると、録音した音声は、削除するか保存期間を設定するまで、既定で保持されます。FAQによると、クラウド音声認識、クラウドでの整形、サインインでは、そのリクエストの音声だけが送信され、それ以外は送信されません。',
+          '**ドキュメントには、Amicalはお使いのマシン上だけで動作でき、データがコンピューターの外に出ることも、アカウントも不要だと記載されています。** 文字起こし結果、ノート、語彙、音声ファイルはアプリのデータフォルダーに保存されます。ドキュメントによると、録音した音声は、削除するか保存期間を設定するまで、既定で保持されます。開発元のFAQには、クラウド音声認識、クラウドでの整形、サインインではそのリクエストの音声が送信され、それ以外は送信されないと書かれています。しかしバージョン1.14.2のソースコードを見ると、Amical Cloudへの音声入力リクエストには、カスタム辞書、直前の文字起こし、使用中のアプリの名前・バンドルID・URL（取得できる場合）、選択中のテキストを含むカーソル周辺の文章も含まれます。ローカルモデルや、OpenRouterのような自分のキーで使うサービス向けの整形プロンプトにも、辞書とカーソル周辺の文章が入ります。',
           'テレメトリーは別の話です。ドキュメントによると、匿名のテレメトリーはアプリの起動、エラー、パフォーマンスを対象とし、セットアップで選ぶまではオフで、サインインするとオンになり、設定の詳細設定からオフにできます。履歴のReportフラグは、テレメトリーがオンのときにクラウドの文字起こしで使え、押すとその音声と文字起こし結果も送信されます。モバイル版のプライバシーポリシーには、製品分析と広告効果測定が挙げられています。コードは公開されており、PromptQuorumはネットワーク通信を調べていないため、これらの記述は開発元自身によるものです。',
           'ライセンスはMITです。ローカルでの音声入力は無制限で無料です。無料プランでは週2,000語までのクラウド音声入力も使え、Premiumは年払いで月$7（年$84）、月払いで月$10です。Enterpriseは個別見積もりです。',
         ],
@@ -1391,7 +1391,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         rows: [
           {
-            'メリット': 'お使いのPC上のWhisper',
+            'メリット': 'WhisperやParakeetをPC上で実行',
             '実際の使い勝手': 'モデルのダウンロード後はオフラインで音声入力でき、アカウントも不要です。',
             '制限・注意点': 'クラウドのオプションとテレメトリーがあります。PromptQuorumはネットワーク通信を調べていません。',
           },
@@ -1480,7 +1480,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Amicalが向いている人',
         items: [
           '**MacまたはWindowsで作業する書き手やオフィスワーカー。** 1つのショートカットで、メール、チャット、文書に音声入力できます。',
-          '**クラウドの音声入力を避けたい人。** ドキュメントによると、ローカルのWhisperなら音声認識はコンピューター上にとどまります。',
+          '**クラウドの音声入力を避けたい人。** ドキュメントによると、ローカルのWhisperまたはParakeetなら音声認識はコンピューター上にとどまります。',
           '**オープンソースを好む人。** MITライセンスのコードは公開されており、ローカルでの音声入力は無料です。',
           '**多言語で作業する人。** 開発元によると100以上の言語に対応し、自動検出もあります。',
         ],
@@ -1505,7 +1505,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '音声はクラウドに送信されますか？',
-            a: 'FAQによると、クラウドモデルまたはクラウドでの整形を選んだ場合のみで、その場合はそのリクエストの音声が送信されます。コードは公開されていますが、PromptQuorumはネットワーク通信を調べていません。',
+            a: 'FAQによると、音声が送信されるのはクラウドモデルまたはクラウドでの整形を選んだ場合のみで、ほかには何も送信されないとされています。一方、バージョン1.14.2のソースコードでは、Amical Cloudへのリクエストにカスタム辞書、直前の文字起こし、使用中のアプリの名前・ID・URL、選択中のテキストを含むカーソル周辺の文章も含まれます。PromptQuorumはネットワーク通信を調べていません。',
           },
           {
             q: 'Amicalは本当に無料ですか？',
@@ -1574,8 +1574,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Amical评测：适用于Mac和Windows的免费开源听写应用',
     seoTitle: 'Amical评测：适用于Mac和Windows的免费开源听写应用',
     intro: 'Amical是一款适用于Mac和Windows的免费听写应用，采用MIT许可证：按住快捷键说话，它就把文字输入到光标所在的任意应用中，并在你自己的电脑上运行Whisper或Parakeet语音模型。本评测梳理其官网、文档和GitHub仓库记载的内容、本地运行与可选云端之间的界线，以及它与目录中其他听写工具的对比。',
-    metaDescription: 'Amical评测：适用于Mac和Windows的免费MIT开源听写应用，在你的电脑上运行Whisper，下载模型后可离线使用。价格、隐私与限制，未经实测。',
-    twitterDescription: 'Amical评测：适用于Mac和Windows的免费开源按键听写工具，本地运行Whisper。价格、隐私、限制与替代方案。',
+    metaDescription: 'Amical评测：适用于Mac和Windows的免费MIT开源听写应用，在你的电脑上运行Whisper或Parakeet，下载模型后可离线使用。价格、隐私与限制，未经实测。',
+    twitterDescription: 'Amical评测：适用于Mac和Windows的免费开源按键听写工具，本地运行Whisper或Parakeet。价格、隐私、限制与替代方案。',
     audience: '希望在任意应用中使用免费开源听写、又不想把语音发送到云服务的Mac和Windows用户——涵盖价格、安装、模型、隐私、限制和替代方案。',
     readTime: '阅读约8分钟',
     educationalLevel: 'Beginner',
@@ -1599,7 +1599,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       zh: {
         question: 'Amical是本地听写应用吗？',
-        answer: '就桌面应用而言，默认是：文档称转录用Whisper或Parakeet在本地运行，登录后也可使用云端，并且设置好本地模型后可离线使用。云端语音和云端格式化会把该次请求的音频发送给开发者。代码是开源的，但PromptQuorum没有检查网络流量，因此隐私说法仍出自开发者自己。',
+        answer: '就桌面应用而言，默认是：文档称转录用Whisper或Parakeet在本地运行，登录后也可使用云端，并且设置好本地模型后可离线使用。通过Amical Cloud听写时发送的不只是音频：版本1.14.2的源代码还会发送自定义词汇、之前的转录文字、当前应用的名称、ID和网址，以及光标前后的文字（包括选中的文字）。代码是开源的，但PromptQuorum没有检查网络流量，因此隐私说法仍出自开发者自己。',
         bullets: [
           '按住快捷键、说话、松开：文字出现在邮件、聊天或编辑器等应用的光标处，并按应用调整格式。',
           '价格：免费，本地听写不限量；Premium提供不限量的云端听写，按年付费每月$7，按月付费每月$10。',
@@ -1750,8 +1750,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**随处听写。** 通过按键说话的快捷键或悬浮小组件，把文字粘贴到当前获得焦点的应用中。',
           '**上下文感知格式化。** 可选的AI处理（标注为Alpha）会按当前应用调整输出。自版本1.14.0起，它可以在内置的本地模型（Gemma 4 E2B，下载约2.8 GB）上运行；Ollama、兼容OpenAI的服务器、OpenRouter密钥或Amical Cloud也可以。',
-          '**语言。** README称Whisper支持99种语言，Parakeet v3支持25种欧洲语言，并可自动检测语言；版本1.13.0新增了地区变体和粤语。',
-          '**个性化。** 自定义词汇（包括从你的修改中学到的词）、文本片段、转录历史，以及按应用设置润色程度和语气的预设（Beta）；可编辑的自定义提示词标注为即将推出。',
+          '**语言。** README称Whisper支持99种语言，Parakeet v3支持25种欧洲语言，并可自动检测语言；版本1.13.0新增了地区变体（仅适用于云端听写）和粤语。',
+          '**个性化。** 自定义词汇（使用Amical Cloud听写时还能从你的修改中学习词语）、文本片段、转录历史，以及按应用设置润色程度和语气的预设（Beta）；可编辑的自定义提示词标注为即将推出。',
           '**笔记。** 内置笔记窗口，可听写或打字输入，支持Markdown格式。',
           '**Draft（Alpha）。** 说出指令、检查生成的文字，然后插入。版本1.14.0支持在语言模型上运行Draft；文档页面仍称其仅限Amical Cloud。',
         ],
@@ -1761,14 +1761,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '模型与硬件',
         content: [
           '**Amical在你的电脑上运行七个语音模型。** 其中六个是Whisper版本：Tiny（约78 MB）、Base（约148 MB）、Small（约488 MB）、Medium（约1.5 GB）、Large v3（约3.1 GB）和Large v3 Turbo（约1.5 GB）。第七个是Parakeet v3（约640 MB），支持25种欧洲语言并自动加标点。',
-          'README称，在Mac上本地语音模型需要macOS 15或更高版本；模型通过whisper.cpp运行，macOS上使用Metal，Windows上使用Vulkan。没有说明内存或GPU要求，因此请选择适合你电脑的模型。用于格式化时，应用可下载Gemma 4 E2B（约2.8 GB），或连接Ollama、兼容OpenAI的服务器或托管服务OpenRouter。这里没有复现任何速度或准确度数据。',
+          'README称，在Mac上本地语音模型需要macOS 15或更高版本；模型通过whisper.cpp运行，macOS上使用Metal，Windows上使用Vulkan。语音模型没有说明内存或GPU要求，因此请选择适合你电脑的模型。用于格式化时，你可以在应用内下载Gemma 4 E2B（约2.8 GB，运行时约需3 GB内存），或连接Ollama、兼容OpenAI的服务器或托管服务OpenRouter。设置页面会显示每个语音模型的速度和准确度评分。这里没有复现任何速度或准确度数据。',
         ],
       },
       privacy: {
         id: 'privacy',
         title: '隐私、许可与费用',
         content: [
-          '**文档称，Amical可以完全在你的电脑上运行，没有数据离开电脑，也无需账号。** 转录、笔记、词汇和音频文件存放在应用数据文件夹中。文档称，录音默认一直保留，直到你删除或设定保留期限。据常见问题，云端语音、云端格式化和登录只会发送该次请求的音频，不会发送其他内容。',
+          '**文档称，Amical可以完全在你的电脑上运行，没有数据离开电脑，也无需账号。** 转录、笔记、词汇和音频文件存放在应用数据文件夹中。文档称，录音默认一直保留，直到你删除或设定保留期限。开发者的常见问题称，云端语音、云端格式化和登录只会发送该次请求的音频，不会发送其他内容。但版本1.14.2的源代码显示的内容更多：发往Amical Cloud的听写请求还包含自定义词汇、之前的转录文字、当前应用的名称、包标识符和网址（如可获取），以及光标前后的文字（包括选中的文字）。为本地模型或使用自有密钥的服务（如OpenRouter）生成的格式化提示词同样包含词汇和光标前后的文字。',
           '遥测则是另一回事。文档称，匿名遥测涵盖应用启动、错误和性能，在设置流程中做出选择之前处于关闭状态，登录账号会将其开启，可在“设置”“高级”中关闭。历史记录中的“报告”标记在遥测开启时可用于云端转录，点击后还会发送该条音频和转写文字。移动端隐私政策列出了产品分析和广告效果衡量。代码是开源的，PromptQuorum没有检查网络流量，因此这些说法出自开发者自己。',
           '许可证为MIT。本地听写免费且不限量；免费方案每周另含2,000词的云端听写，Premium按年付费每月$7（共$84），按月付费每月$10。企业版为定制。',
         ],
@@ -1780,7 +1780,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['优势', '实际使用中的意义', '局限 / 注意事项'],
         rows: [
           {
-            '优势': 'Whisper在你的电脑上运行',
+            '优势': '本地运行Whisper或Parakeet',
             '实际使用中的意义': '下载模型后听写可离线运行，无需账号。',
             '局限 / 注意事项': '存在云端选项和遥测；PromptQuorum没有检查网络流量。',
           },
@@ -1863,7 +1863,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '适合使用Amical的人',
         items: [
           '**Mac或Windows上的写作者和办公人员。** 一个快捷键即可在邮件、聊天和文档中听写。',
-          '**回避云端听写的人。** 据文档称，本地Whisper让语音识别保留在电脑上。',
+          '**回避云端听写的人。** 据文档称，本地的Whisper或Parakeet让语音识别保留在电脑上。',
           '**开源软件用户。** MIT代码公开，本地听写免费。',
           '**使用多种语言的用户。** 开发者称支持100多种语言，并可自动检测。',
         ],
@@ -1888,7 +1888,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '我的声音会被发送到云端吗？',
-            a: '据常见问题，只有在你选择云端模型或云端格式化时才会，它称这些会发送该次请求的音频。代码是开源的，PromptQuorum没有检查网络流量。',
+            a: '据常见问题，只有在你选择云端模型或云端格式化时才会发送音频，并称不会发送其他内容。但版本1.14.2的源代码显示，发往Amical Cloud的请求还包含自定义词汇、之前的转录文字、当前应用的名称、ID和网址，以及光标前后的文字（包括选中的文字）。PromptQuorum没有检查网络流量。',
           },
           {
             q: 'Amical真的免费吗？',
@@ -1957,8 +1957,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Reseña de Amical: dictado gratuito y de código abierto para Mac y Windows',
     seoTitle: 'Reseña de Amical: dictado gratuito de código abierto',
     intro: 'Amical es una app de dictado gratuita con licencia MIT para Mac y Windows: mantienes pulsado un atajo, hablas y la app escribe el texto en la aplicación que tenga el cursor, con un modelo de voz Whisper o Parakeet ejecutándose en tu propio ordenador. Esta reseña resume lo que dicen la web, la documentación y el repositorio de GitHub del fabricante, dónde termina la ruta local y empieza la nube opcional, y cómo se compara Amical con otras herramientas de dictado del directorio.',
-    metaDescription: 'Reseña de Amical: dictado gratuito con licencia MIT para Mac y Windows, con Whisper en tu PC y sin conexión tras descargar un modelo. No probada.',
-    twitterDescription: 'Reseña de Amical: dictado por atajo gratuito y de código abierto para Mac y Windows con Whisper local. Precio, privacidad, límites y alternativas.',
+    metaDescription: 'Reseña de Amical: dictado MIT gratuito para Mac y Windows, con Whisper o Parakeet en tu PC y sin conexión tras descargar un modelo. No probada.',
+    twitterDescription: 'Reseña de Amical: dictado por atajo gratuito y de código abierto para Mac y Windows con Whisper o Parakeet en local. Precio, privacidad, límites y alternativas.',
     audience: 'Usuarios de Mac y Windows que quieren dictar gratis y con código abierto en cualquier app sin enviar su voz a un servicio en la nube — cubre precio, instalación, modelos, privacidad, límites y alternativas.',
     readTime: '8 min de lectura',
     educationalLevel: 'Beginner',
@@ -1982,7 +1982,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       es: {
         question: '¿Es Amical una app de dictado local?',
-        answer: 'En la app de escritorio, sí por defecto: la documentación dice que la transcripción se ejecuta en local con Whisper o Parakeet, o en la nube si inicias sesión, y que funciona sin conexión una vez configurado un modelo local. El reconocimiento de voz y el formato en la nube envían al fabricante el audio de esa solicitud. El código es abierto, pero PromptQuorum no inspeccionó el tráfico de red, así que las afirmaciones de privacidad son del propio fabricante.',
+        answer: 'En la app de escritorio, sí por defecto: la documentación dice que la transcripción se ejecuta en local con Whisper o Parakeet, o en la nube si inicias sesión, y que funciona sin conexión una vez configurado un modelo local. El dictado con Amical Cloud envía más que audio: según el código fuente de la versión 1.14.2 también envía tu vocabulario personalizado, la transcripción anterior, el nombre, el identificador y la URL de la app activa, y el texto que rodea al cursor, incluido el texto seleccionado. El código es abierto, pero PromptQuorum no inspeccionó el tráfico de red, así que las afirmaciones de privacidad son del propio fabricante.',
         bullets: [
           'Mantén pulsado un atajo, habla y suéltalo: el texto aparece en el cursor en apps como el correo, el chat o un editor, con el formato adaptado a la app.',
           'Precio: gratis con dictado local ilimitado; Premium añade dictado ilimitado en la nube por 7 $ al mes facturados anualmente o 10 $ al mes facturados mensualmente.',
@@ -2133,8 +2133,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Dictado en cualquier sitio.** El texto se pega en la app con el foco mediante un atajo de pulsar para hablar o el widget flotante.',
           '**Formato según el contexto.** Un paso opcional de IA, marcado como Alpha, adapta el resultado a la app activa. Desde la versión 1.14.0 puede ejecutarse en un modelo local integrado (Gemma 4 E2B, descarga de unos 2,8 GB); también valen Ollama, un servidor compatible con OpenAI, una clave de OpenRouter o Amical Cloud.',
-          '**Idiomas.** Según el README, 99 idiomas con Whisper y 25 idiomas europeos con Parakeet v3, con detección automática; la versión 1.13.0 añadió variantes regionales y cantonés.',
-          '**Personalización.** Vocabulario personalizado (incluidas palabras aprendidas de tus correcciones), fragmentos de texto, historial de transcripciones y ajustes por app de pulido y tono (Beta); los prompts editables figuran como próximos.',
+          '**Idiomas.** Según el README, 99 idiomas con Whisper y 25 idiomas europeos con Parakeet v3, con detección automática; la versión 1.13.0 añadió variantes regionales, válidas solo para el dictado en la nube, y cantonés.',
+          '**Personalización.** Vocabulario personalizado (con el dictado de Amical Cloud también aprende palabras de tus correcciones), fragmentos de texto, historial de transcripciones y ajustes por app de pulido y tono (Beta); los prompts editables figuran como próximos.',
           '**Notas.** Una ventana de notas integrada en la que puedes dictar o escribir, con formato Markdown.',
           '**Draft (Alpha).** Dicta una instrucción, revisa el texto generado e insértalo. La versión 1.14.0 permite ejecutar Draft en un modelo de lenguaje; la página de documentación aún lo describe como exclusivo de Amical Cloud.',
         ],
@@ -2144,14 +2144,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Modelos y hardware',
         content: [
           '**Amical ejecuta siete modelos de voz en tu ordenador.** Seis son variantes de Whisper: Tiny (unos 78 MB), Base (unos 148 MB), Small (unos 488 MB), Medium (unos 1,5 GB), Large v3 (unos 3,1 GB) y Large v3 Turbo (unos 1,5 GB). El séptimo es Parakeet v3 (unos 640 MB), para 25 idiomas europeos, con puntuación.',
-          'El README dice que los modelos de voz locales requieren macOS 15 o posterior en un Mac; se ejecutan con whisper.cpp, mediante Metal en macOS y Vulkan en Windows. No se indica ningún requisito de RAM ni de GPU, así que elige un modelo que se ajuste a tu equipo. Para el formato, la app descarga Gemma 4 E2B (unos 2,8 GB) o se conecta a Ollama, a un servidor compatible con OpenAI o al servicio alojado OpenRouter. Aquí no se reprodujo ninguna cifra de velocidad ni de precisión.',
+          'El README dice que los modelos de voz locales requieren macOS 15 o posterior en un Mac; se ejecutan con whisper.cpp, mediante Metal en macOS y Vulkan en Windows. No se indica ningún requisito de RAM ni de GPU para los modelos de voz, así que elige un modelo que se ajuste a tu equipo. Para el formato puedes descargar en la app Gemma 4 E2B (unos 2,8 GB), que necesita unos 3 GB de memoria mientras se usa, o conectar Ollama, un servidor compatible con OpenAI o el servicio alojado OpenRouter. La página de ajustes muestra valoraciones de velocidad y precisión de cada modelo de voz. Aquí no se reprodujo ninguna cifra de velocidad ni de precisión.',
         ],
       },
       privacy: {
         id: 'privacy',
         title: 'Privacidad, licencia y coste',
         content: [
-          '**La documentación dice que Amical puede ejecutarse por completo en tu equipo, sin que salgan datos del ordenador y sin necesidad de cuenta.** Las transcripciones, las notas, el vocabulario y los archivos de audio se guardan en la carpeta de datos de la app. Según la documentación, el audio grabado se conserva por defecto hasta que lo borres o fijes un plazo de retención. El reconocimiento de voz en la nube, el formato en la nube y el inicio de sesión envían el audio de esa solicitud y nada más, según las preguntas frecuentes.',
+          '**La documentación dice que Amical puede ejecutarse por completo en tu equipo, sin que salgan datos del ordenador y sin necesidad de cuenta.** Las transcripciones, las notas, el vocabulario y los archivos de audio se guardan en la carpeta de datos de la app. Según la documentación, el audio grabado se conserva por defecto hasta que lo borres o fijes un plazo de retención. Las preguntas frecuentes del fabricante dicen que el reconocimiento de voz en la nube, el formato en la nube y el inicio de sesión envían el audio de esa solicitud y nada más. El código fuente de la versión 1.14.2 muestra algo más: una solicitud de dictado a Amical Cloud incluye además tu vocabulario personalizado, la transcripción anterior, el nombre, el identificador de paquete y la URL de la app activa cuando están disponibles, y el texto que rodea al cursor, incluido el seleccionado. El prompt de formato para un modelo local o un servicio con tu propia clave, como OpenRouter, también contiene el vocabulario y el texto que rodea al cursor.',
           'La telemetría es un asunto aparte. Según la documentación, la telemetría anónima cubre los inicios de la app, los errores y el rendimiento, está desactivada hasta que eliges durante la configuración, se activa al iniciar sesión y se puede desactivar en Ajustes, Avanzado. La bandera de Informar de una entrada del historial, disponible para transcripciones en la nube con la telemetría activa, envía además ese audio y esa transcripción. La política de privacidad móvil menciona analítica de producto y medición publicitaria. El código es abierto y PromptQuorum no examinó el tráfico de red, así que estas afirmaciones son del propio fabricante.',
           'La licencia es MIT. El dictado local es gratuito e ilimitado; el plan gratuito añade 2.000 palabras por semana de dictado en la nube, y Premium cuesta 7 $ al mes facturados anualmente (84 $) o 10 $ al mes facturados mensualmente. Enterprise es a medida.',
         ],
@@ -2163,7 +2163,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['Ventaja', 'Qué significa en el uso real', 'Limitación / advertencia'],
         rows: [
           {
-            Ventaja: 'Whisper en tu ordenador',
+            Ventaja: 'Whisper o Parakeet en local',
             'Qué significa en el uso real': 'El dictado puede funcionar sin conexión una vez descargado un modelo, sin cuenta.',
             'Limitación / advertencia': 'Existen opciones en la nube y telemetría; PromptQuorum no inspeccionó el tráfico de red.',
           },
@@ -2246,7 +2246,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Quién debería usar Amical',
         items: [
           '**Redactores y personal de oficina en Mac o Windows.** Un solo atajo dicta en correo, chat y documentos.',
-          '**Personas que evitan el dictado en la nube.** El Whisper local mantiene el reconocimiento de voz en el ordenador, según la documentación.',
+          '**Personas que evitan el dictado en la nube.** Un modelo Whisper o Parakeet local mantiene el reconocimiento de voz en el ordenador, según la documentación.',
           '**Usuarios de código abierto.** El código MIT es público y el dictado local es gratuito.',
           '**Usuarios multilingües.** Más de 100 idiomas según el fabricante, con detección automática.',
         ],
@@ -2271,7 +2271,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Se envía mi voz a la nube?',
-            a: 'Solo si eliges el modelo en la nube o el formato en la nube, según las preguntas frecuentes, que dicen que estos envían el audio de esa solicitud. El código es abierto y PromptQuorum no inspeccionó el tráfico de red.',
+            a: 'El audio solo se envía si eliges el modelo en la nube o el formato en la nube, según las preguntas frecuentes, que dicen que no se envía nada más. El código fuente de la versión 1.14.2 muestra que las solicitudes a Amical Cloud incluyen también el vocabulario personalizado, la transcripción anterior, el nombre, el identificador y la URL de la app activa y el texto que rodea al cursor, incluido el seleccionado. PromptQuorum no inspeccionó el tráfico de red.',
           },
           {
             q: '¿Es Amical realmente gratis?',
@@ -2340,8 +2340,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Análise do Amical: ditado gratuito e de código aberto para Mac e Windows',
     seoTitle: 'Análise do Amical: ditado gratuito e open source',
     intro: 'O Amical é um app de ditado gratuito, com licença MIT, para Mac e Windows: você segura um atalho, fala, e ele digita o texto no app em que estiver o cursor, executando um modelo de fala Whisper ou Parakeet no seu próprio computador. Esta análise resume o que o site, a documentação e o repositório do GitHub do fabricante dizem, onde termina o caminho local e começa a nuvem opcional, e como o Amical se compara a outras ferramentas de ditado do diretório.',
-    metaDescription: 'Análise do Amical: ditado gratuito com licença MIT para Mac e Windows que roda o Whisper no seu PC e funciona offline após baixar um modelo. Não testado.',
-    twitterDescription: 'Análise do Amical: ditado por atalho, gratuito e de código aberto, para Mac e Windows com Whisper local. Preço, privacidade, limites e alternativas.',
+    metaDescription: 'Análise do Amical: ditado MIT gratuito para Mac e Windows que roda Whisper ou Parakeet no seu PC e funciona offline após baixar um modelo. Não testado.',
+    twitterDescription: 'Análise do Amical: ditado por atalho, gratuito e de código aberto, para Mac e Windows com Whisper ou Parakeet local. Preço, privacidade, limites e alternativas.',
     audience: 'Usuários de Mac e Windows que querem ditado gratuito e de código aberto em qualquer app sem enviar a voz para um serviço na nuvem — cobre preço, instalação, modelos, privacidade, limites e alternativas.',
     readTime: '8 min de leitura',
     educationalLevel: 'Beginner',
@@ -2365,7 +2365,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       pt: {
         question: 'O Amical é um app de ditado local?',
-        answer: 'No app de desktop, sim, por padrão: a documentação diz que a transcrição roda localmente com o Whisper ou o Parakeet, ou na nuvem se você fizer login, e que funciona offline depois que um modelo local é configurado. A fala na nuvem e a formatação na nuvem enviam ao fabricante o áudio daquela solicitação. O código é aberto, mas o PromptQuorum não inspecionou o tráfego de rede, então as afirmações de privacidade continuam sendo do próprio fabricante.',
+        answer: 'No app de desktop, sim, por padrão: a documentação diz que a transcrição roda localmente com o Whisper ou o Parakeet, ou na nuvem se você fizer login, e que funciona offline depois que um modelo local é configurado. O ditado pelo Amical Cloud envia mais do que áudio: segundo o código-fonte da versão 1.14.2, também envia seu vocabulário personalizado, a transcrição anterior, o nome, o identificador e a URL do app ativo e o texto em volta do cursor, inclusive o texto selecionado. O código é aberto, mas o PromptQuorum não inspecionou o tráfego de rede, então as afirmações de privacidade continuam sendo do próprio fabricante.',
         bullets: [
           'Segure um atalho, fale, solte: o texto aparece no cursor em apps como e-mail, chat ou um editor, formatado de acordo com o app.',
           'Preço: grátis com ditado local ilimitado; o Premium adiciona ditado ilimitado na nuvem por $7 por mês na cobrança anual ou $10 por mês na cobrança mensal.',
@@ -2516,8 +2516,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Ditado em qualquer lugar.** O texto é colado no app em foco por um atalho de pressionar para falar ou pelo widget flutuante.',
           '**Formatação com base no contexto.** Uma etapa opcional de IA, marcada como Alpha, adapta o resultado ao app ativo. Desde a versão 1.14.0 ela pode rodar em um modelo local integrado (Gemma 4 E2B, download de cerca de 2.8 GB); Ollama, um servidor compatível com a OpenAI, uma chave do OpenRouter ou o Amical Cloud também servem.',
-          '**Idiomas.** Segundo o README, 99 idiomas com o Whisper e 25 idiomas europeus com o Parakeet v3, com detecção automática; a versão 1.13.0 adicionou variantes regionais e o cantonês.',
-          '**Personalização.** Vocabulário personalizado (incluindo palavras aprendidas com suas correções), atalhos de texto, histórico de transcrições e predefinições por app de polimento e tom (Beta); os prompts editáveis constam como em breve.',
+          '**Idiomas.** Segundo o README, 99 idiomas com o Whisper e 25 idiomas europeus com o Parakeet v3, com detecção automática; a versão 1.13.0 adicionou variantes regionais, válidas apenas no ditado na nuvem, e o cantonês.',
+          '**Personalização.** Vocabulário personalizado (no ditado pelo Amical Cloud, também aprende palavras com suas correções), atalhos de texto, histórico de transcrições e predefinições por app de polimento e tom (Beta); os prompts editáveis constam como em breve.',
           '**Notas.** Uma janela de notas integrada, para ditar ou digitar, com formatação Markdown.',
           '**Draft (Alpha).** Fale uma instrução, revise o texto gerado e insira. A versão 1.14.0 permite rodar o Draft em um modelo de linguagem; a página da documentação ainda o descreve como exclusivo do Amical Cloud.',
         ],
@@ -2527,14 +2527,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Modelos e hardware',
         content: [
           '**O Amical executa sete modelos de fala no seu computador.** Seis são variantes do Whisper: Tiny (cerca de 78 MB), Base (cerca de 148 MB), Small (cerca de 488 MB), Medium (cerca de 1.5 GB), Large v3 (cerca de 3.1 GB) e Large v3 Turbo (cerca de 1.5 GB). O sétimo é o Parakeet v3 (cerca de 640 MB), para 25 idiomas europeus, com pontuação.',
-          'O README diz que os modelos de fala locais exigem macOS 15 ou mais recente em um Mac; eles rodam com o whisper.cpp, usando Metal no macOS e Vulkan no Windows. Nenhum requisito de RAM ou de GPU é informado, então escolha um modelo que caiba na sua máquina. Para a formatação, o app baixa o Gemma 4 E2B (cerca de 2.8 GB) ou se conecta ao Ollama, a um servidor compatível com a OpenAI ou ao serviço hospedado OpenRouter. Nenhum número de velocidade ou precisão foi reproduzido aqui.',
+          'O README diz que os modelos de fala locais exigem macOS 15 ou mais recente em um Mac; eles rodam com o whisper.cpp, usando Metal no macOS e Vulkan no Windows. Nenhum requisito de RAM ou de GPU é informado para os modelos de fala, então escolha um modelo que caiba na sua máquina. Para a formatação, você pode baixar no app o Gemma 4 E2B (cerca de 2.8 GB), que precisa de cerca de 3 GB de memória durante o uso, ou conectar o Ollama, um servidor compatível com a OpenAI ou o serviço hospedado OpenRouter. A página de configurações mostra notas de velocidade e precisão para cada modelo de fala. Nenhum número de velocidade ou precisão foi reproduzido aqui.',
         ],
       },
       privacy: {
         id: 'privacy',
         title: 'Privacidade, licença e custo',
         content: [
-          '**A documentação diz que o Amical pode rodar inteiramente na sua máquina, sem que nenhum dado saia do computador e sem exigir conta.** Transcrições, notas, vocabulário e arquivos de áudio ficam armazenados na pasta de dados do app. Segundo a documentação, o áudio gravado é mantido por padrão até você excluí-lo ou definir um prazo de retenção. A fala na nuvem, a formatação na nuvem e o login enviam o áudio daquela solicitação e nada além disso, segundo o FAQ.',
+          '**A documentação diz que o Amical pode rodar inteiramente na sua máquina, sem que nenhum dado saia do computador e sem exigir conta.** Transcrições, notas, vocabulário e arquivos de áudio ficam armazenados na pasta de dados do app. Segundo a documentação, o áudio gravado é mantido por padrão até você excluí-lo ou definir um prazo de retenção. O FAQ do fabricante diz que a fala na nuvem, a formatação na nuvem e o login enviam o áudio daquela solicitação e nada além disso. O código-fonte da versão 1.14.2 mostra mais: uma solicitação de ditado ao Amical Cloud também leva seu vocabulário personalizado, a transcrição anterior, o nome, o identificador de pacote e a URL do app ativo, quando disponíveis, e o texto em volta do cursor, inclusive o selecionado. O prompt de formatação para um modelo local ou um serviço com chave própria, como o OpenRouter, também contém o vocabulário e o texto em volta do cursor.',
           'A telemetria é um assunto à parte. Segundo a documentação, a telemetria anônima cobre aberturas do app, erros e desempenho, fica desativada até você escolher na configuração inicial, é ativada pelo login e pode ser desativada em Configurações, Avançado. O sinalizador Reportar de um item do histórico, disponível para transcrições na nuvem com a telemetria ativa, também envia o áudio e a transcrição. A política de privacidade do app para celular lista análises de produto e medição de anúncios. O código é aberto e o PromptQuorum não examinou o tráfego de rede, então essas afirmações são do próprio fabricante.',
           'A licença é MIT. O ditado local é gratuito e ilimitado; o plano grátis acrescenta 2.000 palavras por semana de ditado na nuvem, e o Premium custa $7 por mês na cobrança anual ($84) ou $10 por mês na cobrança mensal. O Enterprise é sob consulta.',
         ],
@@ -2546,7 +2546,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['Vantagem', 'O que significa na prática', 'Limitação / ressalva'],
         rows: [
           {
-            Vantagem: 'Whisper no seu computador',
+            Vantagem: 'Whisper ou Parakeet local',
             'O que significa na prática': 'O ditado pode rodar offline depois de baixar um modelo, sem conta.',
             'Limitação / ressalva': 'Existem opções de nuvem e telemetria; o PromptQuorum não inspecionou o tráfego de rede.',
           },
@@ -2629,7 +2629,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Para quem o Amical serve',
         items: [
           '**Quem escreve e trabalha em escritório com Mac ou Windows.** Um único atalho dita em e-mail, chat e documentos.',
-          '**Quem evita o ditado na nuvem.** O Whisper local mantém o reconhecimento de fala no computador, segundo a documentação.',
+          '**Quem evita o ditado na nuvem.** Um modelo Whisper ou Parakeet local mantém o reconhecimento de fala no computador, segundo a documentação.',
           '**Usuários de código aberto.** O código MIT é público e o ditado local é gratuito.',
           '**Usuários multilíngues.** Mais de 100 idiomas segundo o fabricante, com detecção automática.',
         ],
@@ -2654,7 +2654,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Minha voz é enviada para a nuvem?',
-            a: 'Somente se você escolher o modelo na nuvem ou a formatação na nuvem, segundo o FAQ, que diz que ambos enviam o áudio daquela solicitação. O código é aberto e o PromptQuorum não inspecionou o tráfego de rede.',
+            a: 'O áudio só é enviado se você escolher o modelo na nuvem ou a formatação na nuvem, segundo o FAQ, que diz que nada mais é enviado. O código-fonte da versão 1.14.2 mostra que as solicitações ao Amical Cloud também incluem o vocabulário personalizado, a transcrição anterior, o nome, o identificador e a URL do app ativo e o texto em volta do cursor, inclusive o selecionado. O PromptQuorum não inspecionou o tráfego de rede.',
           },
           {
             q: 'O Amical é realmente gratuito?',
@@ -2723,8 +2723,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'مراجعة Amical: إملاء مجاني ومفتوح المصدر لأجهزة Mac وWindows',
     seoTitle: 'مراجعة Amical: إملاء مجاني مفتوح المصدر لـ Mac وWindows',
     intro: 'Amical تطبيق إملاء مجاني برخصة MIT لأجهزة Mac وWindows: تضغط على اختصار وتتحدث، فيكتب النص في أي تطبيق يوجد فيه المؤشر، مشغّلًا نموذج كلام Whisper أو Parakeet على حاسوبك. تلخّص هذه المراجعة ما يذكره موقع المطوّر ووثائقه ومستودع GitHub، وأين ينتهي المسار المحلي وتبدأ السحابة الاختيارية، وكيف يقارن Amical بأدوات الإملاء الأخرى في الدليل.',
-    metaDescription: 'مراجعة Amical: إملاء مجاني برخصة MIT لأجهزة Mac وWindows يشغّل Whisper على حاسوبك ويعمل دون اتصال بعد تنزيل نموذج بحسب مطوّره. لم تختبره PromptQuorum.',
-    twitterDescription: 'مراجعة Amical: إملاء مجاني ومفتوح المصدر بالضغط والتحدث لأجهزة Mac وWindows مع Whisper محلي. السعر والخصوصية والحدود والبدائل.',
+    metaDescription: 'مراجعة Amical: إملاء مجاني MIT لـ Mac وWindows يشغّل Whisper أو Parakeet على حاسوبك ويعمل دون اتصال بعد تنزيل نموذج بحسب مطوّره. لم نختبره.',
+    twitterDescription: 'مراجعة Amical: إملاء مجاني ومفتوح المصدر بالضغط والتحدث لأجهزة Mac وWindows مع Whisper أو Parakeet محليًا. السعر والخصوصية والحدود والبدائل.',
     audience: 'مستخدمو Mac وWindows الذين يريدون إملاءً مجانيًا ومفتوح المصدر في أي تطبيق دون إرسال أصواتهم إلى خدمة سحابية — يغطي السعر والتثبيت والنماذج والخصوصية والحدود والبدائل.',
     readTime: '8 دقائق للقراءة',
     educationalLevel: 'Beginner',
@@ -2748,7 +2748,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       ar: {
         question: 'هل Amical تطبيق إملاء محلي؟',
-        answer: 'بالنسبة إلى تطبيق سطح المكتب نعم افتراضيًا: تقول الوثائق إن التحويل يجري محليًا بنموذج Whisper أو Parakeet، أو في السحابة إذا سجّلت الدخول، وإنه يعمل دون اتصال بعد إعداد نموذج محلي. أما الكلام السحابي والتنسيق السحابي فيرسلان صوت ذلك الطلب إلى المطوّر. الشيفرة مفتوحة، لكن PromptQuorum لم تفحص حركة الشبكة، لذا تبقى ادعاءات الخصوصية من المطوّر نفسه.',
+        answer: 'بالنسبة إلى تطبيق سطح المكتب نعم افتراضيًا: تقول الوثائق إن التحويل يجري محليًا بنموذج Whisper أو Parakeet، أو في السحابة إذا سجّلت الدخول، وإنه يعمل دون اتصال بعد إعداد نموذج محلي. أما الإملاء عبر Amical Cloud فيرسل أكثر من الصوت: تُظهر الشيفرة المصدرية للإصدار 1.14.2 أنه يرسل أيضًا قاموسك المخصص والنص المحوّل السابق واسم التطبيق النشط ومعرّفه وعنوان URL، والنص المحيط بالمؤشر بما فيه النص المحدد. الشيفرة مفتوحة، لكن PromptQuorum لم تفحص حركة الشبكة، لذا تبقى ادعاءات الخصوصية من المطوّر نفسه.',
         bullets: [
           'اضغط على الاختصار وتحدث ثم اتركه: يظهر النص عند المؤشر في تطبيقات مثل البريد أو الدردشة أو المحرر، منسّقًا بما يناسب التطبيق.',
           'الأسعار: مجاني مع إملاء محلي غير محدود؛ وتضيف Premium إملاءً سحابيًا غير محدود مقابل $7 شهريًا بفوترة سنوية أو $10 شهريًا بفوترة شهرية.',
@@ -2980,8 +2980,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**الإملاء في أي مكان.** يُلصق النص في التطبيق الذي عليه التركيز عبر اختصار الضغط والتحدث أو الأداة العائمة.',
           '**تنسيق واعٍ بالسياق.** مرحلة اختيارية بالذكاء الاصطناعي، موسومة بأنها Alpha، تشكّل المخرجات بحسب التطبيق النشط. ومنذ الإصدار 1.14.0 يمكن تشغيلها على نموذج محلي مدمج (Gemma 4 E2B، تنزيل بنحو 2.8 GB)؛ ويعمل أيضًا Ollama أو خادم متوافق مع OpenAI أو مفتاح OpenRouter أو Amical Cloud.',
-          '**اللغات.** بحسب README: 99 لغة مع Whisper و25 لغة أوروبية مع Parakeet v3، مع كشف تلقائي للغة؛ وأضاف الإصدار 1.13.0 متغيرات إقليمية واللغة الكانتونية.',
-          '**التخصيص.** قاموس مخصص (يشمل كلمات تُتعلَّم من تصحيحاتك) واختصارات نصية وسجل للتفريغ وإعدادات جاهزة لكل تطبيق للصقل والنبرة (Beta)؛ أما الموجّهات القابلة للتعديل فمعلَّمة بأنها قريبًا.',
+          '**اللغات.** بحسب README: 99 لغة مع Whisper و25 لغة أوروبية مع Parakeet v3، مع كشف تلقائي للغة؛ وأضاف الإصدار 1.13.0 متغيرات إقليمية تسري على الإملاء السحابي فقط، واللغة الكانتونية.',
+          '**التخصيص.** قاموس مخصص (ومع الإملاء عبر Amical Cloud يتعلّم أيضًا كلمات من تصحيحاتك) واختصارات نصية وسجل للتفريغ وإعدادات جاهزة لكل تطبيق للصقل والنبرة (Beta)؛ أما الموجّهات القابلة للتعديل فمعلَّمة بأنها قريبًا.',
           '**الملاحظات.** نافذة ملاحظات مدمجة يمكنك الإملاء أو الكتابة فيها، مع تنسيق Markdown.',
           '**Draft (Alpha).** أملِ تعليمة وراجع النص المولَّد ثم أدرجه. أضاف الإصدار 1.14.0 تشغيل Draft على نموذج لغوي؛ وما زالت صفحة الوثائق تصفه بأنه خاص بـ Amical Cloud.',
         ],
@@ -2991,14 +2991,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'النماذج والعتاد',
         content: [
           '**يشغّل Amical سبعة نماذج كلام على حاسوبك.** ستة منها إصدارات Whisper: Tiny (نحو 78 MB) وBase (نحو 148 MB) وSmall (نحو 488 MB) وMedium (نحو 1.5 GB) وLarge v3 (نحو 3.1 GB) وLarge v3 Turbo (نحو 1.5 GB). والسابع هو Parakeet v3 (نحو 640 MB) لـ 25 لغة أوروبية، مع علامات الترقيم.',
-          'يقول ملف README إن نماذج الكلام المحلية تتطلب macOS 15 أو أحدث على Mac؛ وهي تعمل عبر whisper.cpp باستخدام Metal على macOS وVulkan على Windows. ولم يُذكر أي متطلب للذاكرة أو لبطاقة الرسوميات، لذا اختر نموذجًا يناسب جهازك. وللتنسيق ينزّل التطبيق Gemma 4 E2B (نحو 2.8 GB) أو يتصل بـ Ollama أو بخادم متوافق مع OpenAI أو بالخدمة المستضافة OpenRouter. ولم يُعَد إنتاج أي أرقام للسرعة أو الدقة هنا.',
+          'يقول ملف README إن نماذج الكلام المحلية تتطلب macOS 15 أو أحدث على Mac؛ وهي تعمل عبر whisper.cpp باستخدام Metal على macOS وVulkan على Windows. ولم يُذكر لنماذج الكلام أي متطلب للذاكرة أو لبطاقة الرسوميات، لذا اختر نموذجًا يناسب جهازك. وللتنسيق يمكنك تنزيل Gemma 4 E2B (نحو 2.8 GB) من داخل التطبيق، ويحتاج إلى نحو 3 GB من الذاكرة أثناء استخدامه، أو ربط Ollama أو خادم متوافق مع OpenAI أو الخدمة المستضافة OpenRouter. وتعرض صفحة الإعدادات تقييمات السرعة والدقة لكل نموذج كلام. ولم يُعَد إنتاج أي أرقام للسرعة أو الدقة هنا.',
         ],
       },
       privacy: {
         id: 'privacy',
         title: 'الخصوصية والترخيص والتكلفة',
         content: [
-          '**تقول الوثائق إن Amical يمكنه العمل بالكامل على جهازك، دون خروج أي بيانات من الحاسوب ودون حاجة إلى حساب.** وتُخزَّن النصوص المحوّلة والملاحظات والمفردات وملفات الصوت في مجلد بيانات التطبيق. وبحسب الوثائق يُحتفظ بالصوت المسجَّل افتراضيًا إلى أن تحذفه أو تحدد مدة للاحتفاظ. ويرسل الكلام السحابي والتنسيق السحابي وتسجيل الدخول صوت ذلك الطلب دون سواه، بحسب الأسئلة الشائعة.',
+          '**تقول الوثائق إن Amical يمكنه العمل بالكامل على جهازك، دون خروج أي بيانات من الحاسوب ودون حاجة إلى حساب.** وتُخزَّن النصوص المحوّلة والملاحظات والمفردات وملفات الصوت في مجلد بيانات التطبيق. وبحسب الوثائق يُحتفظ بالصوت المسجَّل افتراضيًا إلى أن تحذفه أو تحدد مدة للاحتفاظ. تقول الأسئلة الشائعة للمطوّر إن الكلام السحابي والتنسيق السحابي وتسجيل الدخول ترسل صوت ذلك الطلب دون سواه. لكن الشيفرة المصدرية للإصدار 1.14.2 تُظهر أكثر من ذلك: طلب الإملاء إلى Amical Cloud يحمل أيضًا قاموسك المخصص والنص المحوّل السابق واسم التطبيق النشط ومعرّف حزمته وعنوان URL عند توفرها، والنص المحيط بالمؤشر بما فيه النص المحدد. كما يتضمن موجّه التنسيق الخاص بنموذج محلي أو خدمة بمفتاحك الخاص مثل OpenRouter القاموس والنص المحيط بالمؤشر.',
           'القياس عن بُعد مسألة منفصلة. بحسب الوثائق يشمل القياس المجهول تشغيل التطبيق والأخطاء والأداء، وهو متوقف إلى أن تختار أثناء الإعداد، ويشغّله تسجيل الدخول، ويمكن إيقافه من الإعدادات ثم متقدم. وعلامة الإبلاغ في إدخال بالسجل، المتاحة للتفريغ السحابي عند تشغيل القياس، ترسل أيضًا ذلك الصوت والنص المحوّل. وتذكر سياسة خصوصية تطبيق الجوال تحليلات المنتج وقياس الإعلانات. الشيفرة مفتوحة ولم تفحص PromptQuorum حركة الشبكة، لذا فهذه الأقوال من المطوّر نفسه.',
           'الترخيص هو MIT. الإملاء المحلي مجاني وغير محدود؛ وتضيف الخطة المجانية 2,000 كلمة أسبوعيًا من الإملاء السحابي، وPremium بسعر $7 شهريًا بفوترة سنوية ($84) أو $10 شهريًا بفوترة شهرية. أما Enterprise فبسعر مخصص.',
         ],
@@ -3014,7 +3014,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         rows: [
           {
-            'الميزة': 'Whisper على حاسوبك',
+            'الميزة': 'Whisper أو Parakeet محليًا',
             'ما تعنيه في الاستخدام الفعلي': 'يمكن أن يعمل الإملاء دون اتصال بعد تنزيل نموذج، ودون حساب.',
             'القيد / تنبيه': 'توجد خيارات سحابية وقياس عن بُعد؛ ولم تفحص PromptQuorum حركة الشبكة.',
           },
@@ -3103,7 +3103,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'لمن يناسب Amical',
         items: [
           '**الكتّاب وموظفو المكاتب على Mac أو Windows.** اختصار واحد يملي في البريد والدردشة والمستندات.',
-          '**من يتجنبون الإملاء السحابي.** يبقى التعرف على الكلام على الحاسوب بنموذج Whisper المحلي، بحسب الوثائق.',
+          '**من يتجنبون الإملاء السحابي.** يبقى التعرف على الكلام على الحاسوب بنموذج Whisper أو Parakeet المحلي، بحسب الوثائق.',
           '**مستخدمو البرمجيات مفتوحة المصدر.** شيفرة MIT عامة والإملاء المحلي مجاني.',
           '**المستخدمون متعددو اللغات.** أكثر من 100 لغة بحسب المطوّر، مع كشف تلقائي.',
         ],
@@ -3128,7 +3128,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'هل يُرسل صوتي إلى السحابة؟',
-            a: 'فقط إذا اخترت النموذج السحابي أو التنسيق السحابي، بحسب الأسئلة الشائعة التي تقول إنهما يرسلان صوت ذلك الطلب. الشيفرة مفتوحة ولم تفحص PromptQuorum حركة الشبكة.',
+            a: 'لا يُرسل الصوت إلا إذا اخترت النموذج السحابي أو التنسيق السحابي، بحسب الأسئلة الشائعة التي تقول إنه لا يُرسل شيء آخر. لكن الشيفرة المصدرية للإصدار 1.14.2 تُظهر أن الطلبات إلى Amical Cloud تتضمن أيضًا القاموس المخصص والنص المحوّل السابق واسم التطبيق النشط ومعرّفه وعنوان URL، والنص المحيط بالمؤشر بما فيه النص المحدد. ولم تفحص PromptQuorum حركة الشبكة.',
           },
           {
             q: 'هل Amical مجاني فعلًا؟',
@@ -3197,8 +3197,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Amical 리뷰: Mac·Windows용 무료 오픈 소스 받아쓰기 앱',
     seoTitle: 'Amical 리뷰: Mac·Windows 무료 오픈 소스 받아쓰기',
     intro: 'Amical은 Mac과 Windows용 무료 MIT 라이선스 받아쓰기 앱입니다. 단축키를 누른 채 말하면 커서가 있는 앱에 텍스트를 입력해 주며, Whisper 또는 Parakeet 음성 모델을 사용자의 컴퓨터에서 실행합니다. 이 리뷰는 개발사의 웹사이트, 문서, GitHub 저장소가 밝히는 내용, 로컬 방식이 끝나고 선택형 클라우드가 시작되는 지점, 그리고 디렉터리의 다른 받아쓰기 도구와의 비교를 정리합니다.',
-    metaDescription: 'Amical 리뷰: PC에서 Whisper를 실행하는 Mac·Windows용 무료 MIT 받아쓰기 앱. 모델 다운로드 후 오프라인 작동. 직접 테스트하지 않았습니다.',
-    twitterDescription: 'Amical 리뷰: 로컬 Whisper를 쓰는 Mac·Windows용 무료 오픈 소스 단축키 받아쓰기 앱. 가격, 개인정보 보호, 한계, 대안을 정리했습니다.',
+    metaDescription: 'Amical 리뷰: PC에서 Whisper·Parakeet을 실행하는 Mac·Windows용 무료 MIT 받아쓰기 앱. 모델 다운로드 후 오프라인 작동. 직접 테스트하지 않았습니다.',
+    twitterDescription: 'Amical 리뷰: 로컬 Whisper·Parakeet을 쓰는 Mac·Windows용 무료 오픈 소스 단축키 받아쓰기 앱. 가격, 개인정보 보호, 한계, 대안을 정리했습니다.',
     audience: '음성을 클라우드 서비스로 보내지 않고 어떤 앱에든 무료 오픈 소스 받아쓰기를 하려는 Mac·Windows 사용자를 위한 글입니다. 가격, 설치, 모델, 개인정보 보호, 한계, 대안을 다룹니다.',
     readTime: '8분 읽기',
     educationalLevel: 'Beginner',
@@ -3222,7 +3222,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       ko: {
         question: 'Amical은 로컬 받아쓰기 앱입니까?',
-        answer: '데스크톱 앱은 기본적으로 그렇습니다. 문서에 따르면 전사는 Whisper 또는 Parakeet으로 로컬에서 실행되거나, 로그인하면 클라우드에서 실행되며, 로컬 모델을 설정하고 나면 오프라인으로 작동합니다. 클라우드 음성 인식과 클라우드 서식 정리는 해당 요청의 오디오를 개발사로 보냅니다. 코드는 공개되어 있지만 PromptQuorum은 네트워크 트래픽을 확인하지 않았으므로, 개인정보 보호 주장은 개발사 자체의 설명입니다.',
+        answer: '데스크톱 앱은 기본적으로 그렇습니다. 문서에 따르면 전사는 Whisper 또는 Parakeet으로 로컬에서 실행되거나, 로그인하면 클라우드에서 실행되며, 로컬 모델을 설정하고 나면 오프라인으로 작동합니다. Amical Cloud 받아쓰기는 오디오만 보내지 않습니다. 버전 1.14.2 소스 코드를 보면 사용자 사전, 이전 전사문, 활성 앱의 이름·ID·URL, 그리고 선택한 텍스트를 포함한 커서 주변 글도 함께 보냅니다. 코드는 공개되어 있지만 PromptQuorum은 네트워크 트래픽을 확인하지 않았으므로, 개인정보 보호 주장은 개발사 자체의 설명입니다.',
         bullets: [
           '단축키를 누른 채 말하고 놓으면, 이메일, 채팅, 편집기 같은 앱의 커서 위치에 앱에 맞게 정리된 텍스트가 나타납니다.',
           '가격: 로컬 받아쓰기는 무료·무제한이며, Premium은 클라우드 받아쓰기를 무제한으로 제공하고 연간 결제 시 월 $7, 월간 결제 시 월 $10입니다.',
@@ -3373,8 +3373,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**어디서나 받아쓰기.** 단축키 또는 떠 있는 위젯으로 포커스가 있는 앱에 텍스트를 붙여 넣습니다.',
           '**맥락 인식 서식 정리.** Alpha로 표시된 선택형 AI 단계가 출력을 활성 앱에 맞게 다듬습니다. 버전 1.14.0부터는 내장 로컬 모델(Gemma 4 E2B, 약 2.8 GB 다운로드)에서 실행할 수 있으며, Ollama, OpenAI 호환 서버, OpenRouter 키, Amical Cloud도 사용할 수 있습니다.',
-          '**언어.** README에 따르면 Whisper로 99개 언어, Parakeet v3로 유럽 언어 25개를 지원하고 언어를 자동 감지하며, 버전 1.13.0에서 지역별 변형과 광둥어가 추가되었습니다.',
-          '**개인화.** 사용자 사전(수정 내용에서 학습한 단어 포함), 텍스트 단축 입력, 전사 기록, 앱별 다듬기 정도와 어조 설정(Beta)을 제공합니다. 직접 편집하는 사용자 지정 프롬프트는 출시 예정입니다.',
+          '**언어.** README에 따르면 Whisper로 99개 언어, Parakeet v3로 유럽 언어 25개를 지원하고 언어를 자동 감지하며, 버전 1.13.0에서 지역별 변형(클라우드 받아쓰기에만 적용)과 광둥어가 추가되었습니다.',
+          '**개인화.** 사용자 사전(Amical Cloud 받아쓰기에서는 수정 내용에서 단어를 학습), 텍스트 단축 입력, 전사 기록, 앱별 다듬기 정도와 어조 설정(Beta)을 제공합니다. 직접 편집하는 사용자 지정 프롬프트는 출시 예정입니다.',
           '**메모.** 받아쓰거나 직접 입력할 수 있는 내장 메모 창이며 Markdown 서식을 지원합니다.',
           '**Draft(Alpha).** 지시를 말하고 생성된 글을 확인한 뒤 삽입합니다. 버전 1.14.0에서 언어 모델로도 Draft를 실행할 수 있게 되었으며, 문서 페이지는 아직 Amical Cloud 전용이라고 설명합니다.',
         ],
@@ -3384,14 +3384,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '모델과 하드웨어',
         content: [
           '**Amical은 7종의 음성 모델을 내 컴퓨터에서 실행합니다.** 6종은 Whisper 변형으로 Tiny(약 78 MB), Base(약 148 MB), Small(약 488 MB), Medium(약 1.5 GB), Large v3(약 3.1 GB), Large v3 Turbo(약 1.5 GB)입니다. 일곱 번째는 유럽 언어 25개용이며 문장 부호를 붙이는 Parakeet v3(약 640 MB)입니다.',
-          'README에 따르면 Mac에서 로컬 음성 모델을 쓰려면 macOS 15 이상이 필요합니다. 모델은 whisper.cpp로 실행되며 macOS에서는 Metal, Windows에서는 Vulkan을 사용합니다. RAM이나 GPU 요구 사항은 명시되어 있지 않으므로 컴퓨터에 맞는 모델을 고르십시오. 서식 정리용으로는 앱이 Gemma 4 E2B(약 2.8 GB)를 내려받거나 Ollama, OpenAI 호환 서버, 호스팅 서비스인 OpenRouter에 연결합니다. 속도나 정확도 수치는 여기서 재현하지 않았습니다.',
+          'README에 따르면 Mac에서 로컬 음성 모델을 쓰려면 macOS 15 이상이 필요합니다. 모델은 whisper.cpp로 실행되며 macOS에서는 Metal, Windows에서는 Vulkan을 사용합니다. 음성 모델의 RAM이나 GPU 요구 사항은 명시되어 있지 않으므로 컴퓨터에 맞는 모델을 고르십시오. 서식 정리용으로는 앱에서 Gemma 4 E2B(약 2.8 GB, 사용 중 약 3 GB 메모리 필요)를 내려받거나 Ollama, OpenAI 호환 서버, 호스팅 서비스인 OpenRouter를 연결할 수 있습니다. 설정 화면에는 음성 모델마다 속도와 정확도 평점이 표시됩니다. 속도나 정확도 수치는 여기서 재현하지 않았습니다.',
         ],
       },
       privacy: {
         id: 'privacy',
         title: '개인정보 보호, 라이선스, 비용',
         content: [
-          '**문서에 따르면 Amical은 데이터가 컴퓨터 밖으로 나가지 않고 계정 없이도 전적으로 내 컴퓨터에서 실행할 수 있습니다.** 전사본, 메모, 어휘, 오디오 파일은 앱 데이터 폴더에 저장됩니다. 문서에 따르면 녹음된 오디오는 삭제하거나 보관 기간을 정하기 전까지 기본적으로 보관됩니다. FAQ에 따르면 클라우드 음성 인식, 클라우드 서식 정리, 로그인은 해당 요청의 오디오만 전송합니다.',
+          '**문서에 따르면 Amical은 데이터가 컴퓨터 밖으로 나가지 않고 계정 없이도 전적으로 내 컴퓨터에서 실행할 수 있습니다.** 전사본, 메모, 어휘, 오디오 파일은 앱 데이터 폴더에 저장됩니다. 문서에 따르면 녹음된 오디오는 삭제하거나 보관 기간을 정하기 전까지 기본적으로 보관됩니다. 개발사 FAQ는 클라우드 음성 인식, 클라우드 서식 정리, 로그인이 해당 요청의 오디오만 전송하고 그 밖의 것은 보내지 않는다고 설명합니다. 그러나 버전 1.14.2 소스 코드에는 더 많은 내용이 있습니다. Amical Cloud로 보내는 받아쓰기 요청에는 사용자 사전, 이전 전사문, 활성 앱의 이름·번들 ID·URL(확인 가능한 경우), 선택한 텍스트를 포함한 커서 주변 글도 담깁니다. 로컬 모델이나 OpenRouter처럼 자신의 키로 쓰는 서비스에 보내는 서식 정리 프롬프트에도 사전과 커서 주변 글이 들어갑니다.',
           '원격 측정은 별개의 문제입니다. 문서에 따르면 익명 원격 측정은 앱 실행, 오류, 성능을 대상으로 하며, 설정 과정에서 선택하기 전까지 꺼져 있고, 로그인하면 켜지며, 설정의 고급 항목에서 끌 수 있습니다. 기록 항목의 신고 플래그는 원격 측정이 켜져 있을 때 클라우드 전사본에서 쓸 수 있으며, 누르면 해당 오디오와 전사본도 전송됩니다. 모바일 개인정보 처리방침에는 제품 분석과 광고 측정이 나열되어 있습니다. 코드는 공개되어 있지만 PromptQuorum은 네트워크 트래픽을 조사하지 않았으므로, 이런 진술은 개발사 자체의 설명입니다.',
           '라이선스는 MIT입니다. 로컬 받아쓰기는 무료·무제한이며, 무료 플랜에는 주당 2,000단어의 클라우드 받아쓰기가 포함됩니다. Premium은 연간 결제 시 월 $7(연 $84), 월간 결제 시 월 $10입니다. Enterprise는 맞춤 가격입니다.',
         ],
@@ -3403,7 +3403,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['장점', '실제 사용에서의 의미', '한계 / 주의점'],
         rows: [
           {
-            '장점': '내 컴퓨터에서 실행되는 Whisper',
+            '장점': '로컬에서 실행되는 Whisper·Parakeet',
             '실제 사용에서의 의미': '모델을 내려받고 나면 계정 없이 오프라인으로 받아쓸 수 있습니다.',
             '한계 / 주의점': '클라우드 옵션과 원격 측정이 있으며, PromptQuorum은 네트워크 트래픽을 확인하지 않았습니다.',
           },
@@ -3486,7 +3486,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Amical을 쓰면 좋은 사용자',
         items: [
           '**Mac이나 Windows를 쓰는 작성자와 사무직 종사자.** 단축키 하나로 이메일, 채팅, 문서에 받아쓸 수 있습니다.',
-          '**클라우드 받아쓰기를 피하려는 사람.** 문서에 따르면 로컬 Whisper는 음성 인식을 컴퓨터 안에 둡니다.',
+          '**클라우드 받아쓰기를 피하려는 사람.** 문서에 따르면 로컬 Whisper 또는 Parakeet은 음성 인식을 컴퓨터 안에 둡니다.',
           '**오픈 소스 사용자.** MIT 코드가 공개되어 있고 로컬 받아쓰기는 무료입니다.',
           '**여러 언어를 쓰는 사용자.** 개발사에 따르면 100개 이상의 언어를 지원하며 자동 감지를 제공합니다.',
         ],
@@ -3511,7 +3511,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '내 음성이 클라우드로 전송됩니까?',
-            a: 'FAQ에 따르면 클라우드 모델이나 클라우드 서식 정리를 선택한 경우에만 해당 요청의 오디오가 전송됩니다. 코드는 공개되어 있지만 PromptQuorum은 네트워크 트래픽을 확인하지 않았습니다.',
+            a: 'FAQ에 따르면 클라우드 모델이나 클라우드 서식 정리를 선택한 경우에만 오디오가 전송되며 그 밖의 것은 보내지 않습니다. 그러나 버전 1.14.2 소스 코드를 보면 Amical Cloud 요청에는 사용자 사전, 이전 전사문, 활성 앱의 이름·ID·URL, 선택한 텍스트를 포함한 커서 주변 글도 포함됩니다. PromptQuorum은 네트워크 트래픽을 확인하지 않았습니다.',
           },
           {
             q: 'Amical은 정말 무료입니까?',
