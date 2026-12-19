@@ -745,3 +745,19 @@ Not counted by the script (strings under 25 characters): two JA section headings
 187. "**패널 커넥터를 분리하거나 다시 끼우거나 점검하기 전에, 먼저 마이크로인버터를 AC 콘센트에서 뽑으세요 — 패널에 햇빛이 비..." : Review finding A1 (critical): the paragraph allowed disconnecting DC connectors after unplugging AC. The panel stays live in light (Hoymiles: never disconnect a DC connector with modules in the sun; EZ1: never under load). Replaced by unplug, wait five minutes, look only, call an installer.
 188. "패널의 표시등이 정상 작동을 보여주는 것을 직접 눈으로 확인할 수 있는데 앱에서는 오류나 발전량 0을 표시한다면, 문제는 실제..." : Review finding D1: the light is on the inverter, not the panel.
 189. "네 — 패널 입장에서는 콘센트 고장이나 차단기 내려감이 인버터 고장과 완전히 동일하게 보입니다. 항상 다른 기기로 콘센트를 직..." : Review finding C1: "always test the outlet directly" with no warning. Now hot, discoloured, wet or burnt sockets are not used, and the inverter is unplugged before testing.
+
+## 2026-12-18 (vs origin/main)
+- Wechselrichter defekt: Was gilt bei Gewährleistung?
+- Gegenüber dem Verkäufer verjähren Mängelansprüche bei neu gekaufter Ware nach § 438 BGB in der Regel zwei Jahre nach Lieferung. Beim Kauf als Verbraucher von einem Unternehmer wird nach § 477 BGB vermutet, dass ein Mangel, der sich innerhalb eines Jahres zeigt, schon bei Übergabe vorlag, sofern das 
+- [§ 438 BGB: Verjährung der Mängelansprüche](https://www.gesetze-im-internet.de/bgb/__438.html) und [§ 477 BGB: Beweislastumkehr](https://www.gesetze-im-internet.de/bgb/__477.html), geprüft am 18.12.2026
+- 日本でのコンセント接続：自然エネルギー財団の2026年6月の報告書によると、現行制度は太陽光発電を家庭用コンセントに直接接続する形を想定しておらず、専用配線と電気工事士による施工が前提です。電力会社との系統連系の手続きをしていない機器をコンセントに挿している場合は、プラグを抜いたままにし、再接続する前に電力会社と電気工事士に相談してください（[日本の制度の現状](/ja/balcony-solar/balcony-solar-japan-status-2027)）。
+- 接続の手続きと工事が済んだ構成でも、テーブルタップは使わないでください。ドイツの消費者団体Verbraucherzentraleは、プラグ式太陽光でのテーブルタップ使用は危険で、規格でも認められていないとしています。
+- 系統連系の手続きが済んだ構成で、プラグ、ケーブル、コンセントが乾いていて損傷がなければ、交流側のプラグを抜き、数分待ってから差し直せます。その後は再起動の待ち時間を見込んでください。再起動のために直流コネクタを外さず、不具合が再発したら作業を中止してください。
+- ポータブル電源につないだソーラーパネルで充電できないときは？
+- コンセントにつながない構成では、まずケーブルの抜けや緩み、パネルに直射日光が当たっているか、影や汚れがないかを確認します。次に、パネルとポータブル電源が組み合わせて使えるか、入力の仕様を両方の説明書で確認してください。EcoFlowの日本向け解説は、同じメーカーでも機種によって互換性がない場合があるとしています。濡れや損傷がある機器は使わず、メーカーに問い合わせてください。
+- [自然エネルギー財団：日本におけるプラグインソーラー導入への道筋（2026年6月）](https://www.renewable-ei.org/pdfdownload/activities/REI_Japan_PlugInSolar_Roadmap_20260601.pdf)：コンセント接続の現行制度上の扱い、2026年12月18日確認
+- [EcoFlow：ポータブル電源がソーラーパネルで充電できない原因](https://www.ecoflow.com/jp/blog/portable-power-solar-charging-issues)：互換性、日射、ケーブルの確認、2026年12月18日確認
+- 정부지원사업으로 설치한 설비라면 먼저 명판에 적힌 시공기업에 A/S를 요청하십시오. 시공기업과 연락이 어려우면 [한국에너지공단 고장접수지원센터](https://www.knrec.or.kr/biz/faq/faq_list02.do?depth_1=A050000&depth_2=A050600)(1544-0940)에서 A/S 업체를 연결해 줍니다. 지방자치단체 사업 등으로 설치해 대상인지 불분명하면 해당 지자체 담당 부서에도 확인하십시오.
+- 설치업체와 연락이 되지 않으면 A/S는 어디에 문의합니까?
+- 정부지원을 받은 설비는 시공기업 A/S가 우선이며, 연락이 어려우면 한국에너지공단 고장접수지원센터(1544-0940)에 연락하면 A/S 업체를 연결해 준다고 공단 FAQ가 안내합니다. 연락 전에 설치계약서, 명판의 시공기업과 모델명, 오류 표시 사진을 준비하십시오. 수리 비용과 보증 조건은 업체에 확인해야 합니다.
+- [한국에너지공단 재생에너지센터 FAQ](https://www.knrec.or.kr/biz/faq/faq_list02.do?depth_1=A050000&depth_2=A050600): 정부지원 설비의 A/S 연락 순서와 고장접수지원센터, 2026년 12월 18일 확인

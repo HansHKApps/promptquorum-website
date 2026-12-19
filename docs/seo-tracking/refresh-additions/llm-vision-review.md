@@ -529,3 +529,54 @@ The 49 further removed lines (207 + 49 = 256):
 Independent review follow-up, other changes: the reference-image transfer with Memory is stated (v1.7.2 providers.py, settings documentation); the model-card limit now reads "without human review"; ZH "open source" corrected to open weights; ES, KO and AR say unlock, not open, doors; "no accounts" is limited to the maker. These edit lines that were new in this refresh or already listed above.
 
 The integrity script (`check:refresh-integrity`) counts removed or replaced text lines its own way and reports 163 for this state (134 before the review follow-up); the 256 above is the raw count of `-` lines in the article diff. Copy overlap: 0.
+
+## 2026-12-18 (vs origin/main)
+- Geprüfte Version: 1.7.2 (3. September 2026, GitHub). Das Integrations-Manifest im Repository nennt noch 1.7.1 und die Website v1.7.0, beide hinken dem Release also hinterher. Für die Integration selbst nennen Manifest und HACS-Datei keine Mindestversion von Home Assistant, der Blueprint Event Summar
+- **Home-Assistant-Version.** Manifest und HACS-Datei der Integration nennen keine; der Blueprint Event Summary verlangt 2024.10.0 oder neuer.
+- Kann LLM Vision Ereignisse auf Deutsch beschreiben?
+- Einstellbar ist es, getestet haben wir es nicht. In Version 1.7.2 gibt es eine deutsche Oberfläche für die Einrichtung und „German“ als Timeline-Sprache. System-Prompt, Titel-Prompt und der Prompt im Blueprint sind ab Werk englisch und lassen sich ändern; schreiben Sie dort dazu, dass das Modell auf
+- Warum kommen Meldungen, obwohl nichts passiert ist („No activity observed“)?
+- Der Standard-Prompt des Blueprints weist das Modell an, genau diesen Satz zu antworten, wenn es keine Bewegung erkennt. Gegensteuern können Sie im Blueprint mit „Condition to Notify“ (eigene Bedingung für Benachrichtigungen) und mit dem Cooldown. Die experimentelle Option „Important“ lässt die KI Er
+- LLM Vision macht aus Kamerabildern, Videos und Frigate-Ereignissen in Home Assistant Text mithilfe eines Vision-Modells Ihrer Wahl, ist unter Apache-2.0 kostenlos, und ein Beta-Branch zu 1.7.3 erhielt am 12. November 2026 Commits. Dagegen bringt es kein eigenes Modell mit, Cloud-Anbieter erhalten Ih
+- [Blueprint Event Summary (v1.7.2)](https://github.com/valentinfrlch/ha-llmvision/blob/v1.7.2/blueprints/event_summary.yaml) — Standard-Prompts, Benachrichtigungsoptionen, Home-Assistant-Mindestversion.
+- [Konfigurationscode (v1.7.2)](https://github.com/valentinfrlch/ha-llmvision/blob/v1.7.2/custom_components/llmvision/config_flow.py) — System-Prompts und Timeline-Sprachen.
+- 確認したバージョン：1.7.2（2026年9月3日、GitHub）。リポジトリ内の連携マニフェストはまだ1.7.1、サイトはv1.7.0と記載しており、どちらもリリースより遅れています。連携本体のマニフェストとHACS設定にはHome Assistantの最小バージョンの記載がありません（ブループリントEvent Summaryは2024.10.0以降が必要です）。また、Home Assistant Containerでは/mediaフォルダーのマウントが必要な場合があります。2026年11月6日にはプレリリース版[1.7.3-beta.1](https://github.com/valent
+- **Home Assistantのバージョン。** 連携本体には最小バージョンの記載がありませんが、ブループリントEvent Summaryは2024.10.0以降を必要とします。
+- LLM Visionの通知や要約は日本語にできますか？
+- プロンプトは書き換えられますが、PromptQuorumは日本語出力を試していません。バージョン1.7.2では設定画面に日本語の翻訳がある一方、タイムライン言語（イベントのアイコン付けに使う言語）の選択肢に日本語はありません。システムプロンプト、タイトルプロンプト、ブループリントのプロンプトは初期状態が英語なので、日本語で答えるよう指示を書き足してください。結果はモデル次第で、Glimpse-v1は英語のみです。ブループリントが最初に送る通知文「… has detected activity.」は英語で固定されています。
+- LLM Visionは、Home Assistantのカメラ画像・動画・Frigateイベントを、選んだビジョンモデルでテキストに変換する無料のApache-2.0連携で、1.7.3のベータ版ブランチには2026年11月12日にコミットがありました。一方で、独自のモデルは付属せず、クラウドプロバイダーにはフレームが送られ、連携本体にはHome Assistantの最小バージョン（ブループリントは2024.10.0以降）やハードウェア要件の記載はなく、開発者のGlimpse-v1は英語のみで、精度と速度は未検証です。Ollama、Open WebUI、LocalAIを自分で動かせるHome As
+- [ブループリントEvent Summary（v1.7.2）](https://github.com/valentinfrlch/ha-llmvision/blob/v1.7.2/blueprints/event_summary.yaml) — 初期プロンプト、通知文、Home Assistantの最小バージョン。
+- [設定画面のコード（v1.7.2）](https://github.com/valentinfrlch/ha-llmvision/blob/v1.7.2/custom_components/llmvision/config_flow.py) — システムプロンプトとタイムライン言語。
+- 확인한 버전: 1.7.2(2026년 9월 3일, GitHub). 저장소의 통합 매니페스트는 아직 1.7.1, 웹사이트는 v1.7.0으로 표기해 둘 다 릴리스보다 뒤처져 있습니다. 통합 자체의 매니페스트와 HACS 파일에는 Home Assistant 최소 버전이 없고(Event Summary 블루프린트는 2024.10.0 이상 필요), Home Assistant Container 사용자는 /media 폴더를 마운트해야 할 수 있습니다. 2026년 11월 6일에는 사전 릴리스 [1.7.3-beta.1](https://github.com
+- **Home Assistant 버전.** 통합 자체에는 최소 버전이 명시되어 있지 않지만, Event Summary 블루프린트는 2024.10.0 이상이 필요합니다.
+- LLM Vision의 알림과 요약을 한국어로 받을 수 있나요?
+- 프롬프트는 고칠 수 있지만 PromptQuorum은 한국어 출력을 시험하지 않았습니다. 1.7.2 버전에는 설정 화면의 한국어 번역 파일이 없고, 타임라인 언어(이벤트 아이콘을 정하는 데 쓰는 언어) 선택지에도 한국어가 없습니다. 시스템 프롬프트, 제목 프롬프트, 블루프린트의 프롬프트는 기본값이 영어이므로 한국어로 답하라는 지시를 직접 넣으세요. 결과는 모델에 따라 다르며 Glimpse-v1은 영어만 지원합니다. 블루프린트가 처음 보내는 알림 문구 \"… has detected activity.\"는 영어로 고정되어 있습니다.
+- LLM Vision은 선택한 비전 모델로 Home Assistant의 카메라 이미지, 영상, Frigate 이벤트를 텍스트로 바꿔 주고, Apache-2.0 라이선스로 무료이며, 1.7.3 베타 브랜치에는 2026년 11월 12일에 커밋이 있었습니다. 반면 자체 모델이 없고, 클라우드 제공업체는 프레임을 받으며, 통합 자체의 Home Assistant 최소 버전(블루프린트는 2024.10.0 이상)이나 하드웨어 요구 사항이 명시되어 있지 않고, 개발자의 Glimpse-v1은 영어만 지원하며, 정확도와 속도는 테스트되지 않았습니다. 
+- [Event Summary 블루프린트(v1.7.2)](https://github.com/valentinfrlch/ha-llmvision/blob/v1.7.2/blueprints/event_summary.yaml) — 기본 프롬프트, 알림 문구, Home Assistant 최소 버전.
+- [설정 코드(v1.7.2)](https://github.com/valentinfrlch/ha-llmvision/blob/v1.7.2/custom_components/llmvision/config_flow.py) — 시스템 프롬프트와 타임라인 언어.
+
+## 2026-12-18 (vs HEAD)
+- Version reviewed: 1.7.2 (3 September 2026, GitHub). The integration manifest in the repository still says 1.7.1 and the website says v1.7.0, so both lag the release. For the integration itself, the manifest and HACS file state no minimum Home Assistant version; the Event Summary blueprint requires 2
+- **Home Assistant version.** The integration manifest and HACS file state none; the Event Summary blueprint requires 2024.10.0 or later.
+- LLM Vision turns Home Assistant camera images, video and Frigate events into text through a vision model you choose, it is free under Apache-2.0, and a 1.7.3 beta branch received commits on 12 November 2026. Against that, it brings no model of its own, cloud providers receive your frames, the integr
+- [Event Summary blueprint (v1.7.2)](https://github.com/valentinfrlch/ha-llmvision/blob/v1.7.2/blueprints/event_summary.yaml) — minimum Home Assistant version.
+- Versión revisada: 1.7.2 (3 de septiembre de 2026, GitHub). El manifiesto de la integración en el repositorio sigue indicando 1.7.1 y el sitio web v1.7.0, así que ambos van por detrás de la versión publicada. Para la integración en sí, ni el manifiesto ni el archivo de HACS indican una versión mínima
+- **Versión de Home Assistant.** El manifiesto y el archivo de HACS de la integración no indican ninguna; el blueprint Event Summary requiere 2024.10.0 o posterior.
+- LLM Vision convierte en texto las imágenes de cámara, los vídeos y los eventos de Frigate de Home Assistant mediante un modelo de visión que tú eliges, es gratuito bajo Apache-2.0 y una rama beta de la 1.7.3 recibió commits el 12 de noviembre de 2026. En contra, no trae un modelo propio, los proveed
+- [Blueprint Event Summary (v1.7.2)](https://github.com/valentinfrlch/ha-llmvision/blob/v1.7.2/blueprints/event_summary.yaml) — versión mínima de Home Assistant.
+- Version testée : 1.7.2 (3 septembre 2026, GitHub). Le manifeste de l’intégration dans le dépôt indique encore 1.7.1 et le site v1.7.0 : tous deux sont en retard sur la version publiée. Pour l’intégration elle-même, ni le manifeste ni le fichier HACS n’indiquent de version minimale de Home Assistant 
+- **Version de Home Assistant.** Le manifeste et le fichier HACS de l’intégration n’en indiquent aucune ; le blueprint Event Summary exige la 2024.10.0 ou une version ultérieure.
+- LLM Vision transforme les images de caméra, les vidéos et les événements Frigate de Home Assistant en texte grâce à un modèle de vision de votre choix, il est gratuit sous Apache-2.0 et une branche bêta de la 1.7.3 a reçu des commits le 12 novembre 2026. En contrepartie, il n’apporte aucun modèle pr
+- [Blueprint Event Summary (v1.7.2)](https://github.com/valentinfrlch/ha-llmvision/blob/v1.7.2/blueprints/event_summary.yaml) — version minimale de Home Assistant.
+- Versão analisada: 1.7.2 (3 de setembro de 2026, GitHub). O manifesto da integração no repositório ainda indica 1.7.1 e o site indica v1.7.0, então ambos estão atrasados em relação ao lançamento. Para a integração em si, nem o manifesto nem o arquivo do HACS informam uma versão mínima do Home Assista
+- **Versão do Home Assistant.** O manifesto e o arquivo do HACS da integração não informam nenhuma; o blueprint Event Summary exige a 2024.10.0 ou posterior.
+- O LLM Vision transforma imagens de câmera, vídeos e eventos do Frigate no Home Assistant em texto por meio de um modelo de visão que você escolhe, é gratuito sob Apache-2.0 e um branch beta da 1.7.3 recebeu commits em 12 de novembro de 2026. Em contrapartida, não traz modelo próprio, provedores na n
+- [Blueprint Event Summary (v1.7.2)](https://github.com/valentinfrlch/ha-llmvision/blob/v1.7.2/blueprints/event_summary.yaml) — versão mínima do Home Assistant.
+- الإصدار المراجَع: 1.7.2 (3 سبتمبر 2026، GitHub). لا يزال ملف manifest للتكامل في المستودع يذكر 1.7.1، ويذكر الموقع v1.7.0، فكلاهما متأخر عن الإصدار المنشور. لا يذكر ملف manifest ولا ملف HACS للتكامل نفسه حدًّا أدنى لإصدار Home Assistant، أما المخطط الجاهز (blueprint) Event Summary فيتطلب الإصدار 202
+- **إصدار Home Assistant.** لا يذكر ملف manifest ولا ملف HACS للتكامل حدًّا أدنى، أما المخطط الجاهز Event Summary فيتطلب الإصدار 2024.10.0 أو أحدث.
+- يحوّل LLM Vision صور كاميرات Home Assistant ومقاطع الفيديو وأحداث Frigate إلى نص عبر نموذج بصري تختاره، وهو مجاني بترخيص Apache-2.0، وقد تلقى فرع تجريبي للإصدار 1.7.3 تعديلات في 12 نوفمبر 2026. في المقابل، لا يأتي بنموذج خاص، وتتلقى المزوّدات السحابية إطاراتك، ولم يُذكر للتكامل نفسه حد أدنى لإصدار H
+- [المخطط الجاهز Event Summary (v1.7.2)](https://github.com/valentinfrlch/ha-llmvision/blob/v1.7.2/blueprints/event_summary.yaml) — الحد الأدنى لإصدار Home Assistant.
+- 核查的版本：1.7.2（2026 年 9 月 3 日，GitHub）。仓库中的集成清单仍写 1.7.1，官网写 v1.7.0，二者都落后于正式发布。集成本身的清单文件和 HACS 文件没有给出 Home Assistant 的最低版本，但 Event Summary 蓝图要求 2024.10.0 或更高版本。使用 Home Assistant Container 的用户可能需要挂载 /media 文件夹。2026 年 11 月 6 日发布了预发布版 [1.7.3-beta.1](https://github.com/valentinfrlch/ha-llmvision/releases/tag
+- **Home Assistant 版本。** 集成的清单文件和 HACS 文件没有给出；Event Summary 蓝图要求 2024.10.0 或更高版本。
+- LLM Vision 通过你选择的视觉模型，把 Home Assistant 的摄像头图像、视频和 Frigate 事件转成文字，采用 Apache-2.0 许可免费使用，1.7.3 测试版分支在 2026 年 11 月 12 日有提交。但它不自带模型，云端提供方会收到你的画面帧，集成本身没有给出 Home Assistant 最低版本（蓝图要求 2024.10.0）或硬件要求，开发者自家的 Glimpse-v1 只支持英语，准确度和速度也未经测试。它适合能自己运行 Ollama、Open WebUI 或 LocalAI 的 Home Assistant 用户；如果要把画面帧发给云端提供方，请
+- [Event Summary 蓝图（v1.7.2）](https://github.com/valentinfrlch/ha-llmvision/blob/v1.7.2/blueprints/event_summary.yaml) — Home Assistant 最低版本。

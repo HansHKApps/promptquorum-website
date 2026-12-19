@@ -660,6 +660,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Bibliothek und Erinnerungen.** Importieren Sie Text-, Markdown-, Code- und PDF-Dateien, die Chats auf dem Smartphone durchsuchen können, und behalten Sie Erinnerungen über Chats hinweg (neu in Version 1.12.0).',
           '**Modellverwaltung.** Hugging Face durchsuchen, ein Modell per URL hinzufügen oder GGUF- und LiteRT-Dateien importieren, mit pausierbaren Downloads im Hintergrund (neu in Version 1.11).',
           '**Lokale API und Bilder.** Unter Android kann die App ein geladenes Modell über einen OpenAI-kompatiblen Endpunkt für andere Apps bereitstellen; Antworten können außerdem Bilder enthalten, die Ihr eigener Stable-Diffusion-Server erzeugt.',
+          '**Oberflächensprache und Vorlesestimmen.** Die [Übersetzungsdateien](https://github.com/abdulmominsakib/localmind/tree/main/lib/l10n) enthalten Deutsch, in den Einstellungen lässt sich die Sprache wählen oder vom Gerät übernehmen. Die Übersetzung ist aber lückenhaft: Am 18. Dezember 2026 war in Version 1.12.2 und im main-Zweig in der deutschen Datei mehr als die Hälfte der Texte ab drei Wörtern noch wortgleich mit dem Englischen. Die Stimmen zum Herunterladen (Kitten, Piper, Kokoro) sind laut Quellcode ausschließlich englisch; für deutsches Vorlesen wählen Sie die Sprachausgabe des Geräts (System TTS).',
         ],
       },
       privacy: {
@@ -793,6 +794,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             q: 'Kann LocalMind meine Dokumente lesen oder im Web suchen?',
             a: 'Ja, laut Release Notes: Version 1.12.0 brachte eine Bibliothek für Text-, Markdown-, Code- und PDF-Dateien, und Version 1.11 eine optionale Websuche über SearXNG, Brave Search oder Tavily, die standardmäßig aus ist.',
+          },
+          {
+            q: 'Gibt es LocalMind auf Deutsch?',
+            a: 'Teilweise. Die [Übersetzungsdateien](https://github.com/abdulmominsakib/localmind/tree/main/lib/l10n) auf GitHub enthalten Deutsch, doch beim Stand vom 18. Dezember 2026 waren viele Texte noch englisch, und der App Store nennt als Sprache nur Englisch. Die herunterladbaren Stimmen sind englisch; zum Vorlesen auf Deutsch dient die Sprachausgabe des Geräts. Wie gut die Antworten auf Deutsch ausfallen, hängt vom gewählten Modell ab; PromptQuorum hat das nicht geprüft.',
           },
         ],
       },
@@ -1836,6 +1841,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**ライブラリとメモリ。** テキスト、Markdown、コード、PDFを取り込むとチャットがスマートフォン上で検索でき、チャットをまたぐ記憶も保持できます（1.12.0で追加）。',
           '**モデル管理。** Hugging Faceの検索、URLからの追加、GGUFやLiteRTファイルの取り込みに対応し、バックグラウンドのダウンロードは一時停止できます（1.11で追加）。',
           '**ローカルAPIと画像。** Androidでは、読み込んだモデルをOpenAI互換エンドポイント経由で他のアプリに提供できます。自分のStable Diffusionサーバーが描いた画像を返信に含めることもできます。',
+          '**表示言語と読み上げ音声。** [翻訳ファイル](https://github.com/abdulmominsakib/localmind/tree/main/lib/l10n)には日本語があり、設定の言語項目は端末の言語に合わせる指定にもできます。一方、アプリがダウンロード用に用意するKitten、Piper、Kokoroの音声はソースコード上すべて英語です。日本語で読み上げる場合は端末標準の音声合成（System TTS）を使います（2026年12月18日確認）。',
         ],
       },
       privacy: {
@@ -1969,6 +1975,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             q: 'LocalMindはドキュメントの読み込みやウェブ検索ができますか？',
             a: 'リリースノートによると可能です。1.12.0でテキスト、Markdown、コード、PDF向けのライブラリが、1.11でSearXNG、Brave Search、Tavilyによる任意のウェブ検索が追加されました。検索は初期状態でオフです。',
+          },
+          {
+            q: 'LocalMindは日本語で使えますか？',
+            a: 'GitHubの[翻訳ファイル](https://github.com/abdulmominsakib/localmind/tree/main/lib/l10n)には日本語の表示があります。2026年12月18日に1.12.2とmainブランチを確認したところ、長めの文言の1割強は英語のままでした。App Storeの言語欄は英語のみです。内蔵のダウンロード音声は英語なので、日本語の読み上げには端末の音声合成を使います。日本語の回答品質は選ぶモデルによって異なり、PromptQuorumは検証していません。',
           },
         ],
       },
@@ -3404,6 +3414,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**라이브러리와 메모리.** 텍스트, Markdown, 코드, PDF 파일을 가져오면 채팅이 휴대폰에서 검색할 수 있고, 채팅 간 기억을 유지합니다(1.12.0에서 추가).',
           '**모델 관리자.** Hugging Face 검색, URL로 모델 추가, GGUF·LiteRT 파일 가져오기를 지원하며 백그라운드 다운로드는 일시 중지할 수 있습니다(1.11에서 추가).',
           '**로컬 API와 이미지.** Android에서는 불러온 모델을 OpenAI 호환 엔드포인트로 다른 앱에 제공할 수 있습니다. 직접 운영하는 Stable Diffusion 서버가 그린 이미지를 답변에 포함할 수도 있습니다.',
+          '**표시 언어와 읽어 주기 음성.** [번역 파일](https://github.com/abdulmominsakib/localmind/tree/main/lib/l10n)에 한국어가 있으며, 설정의 언어 항목에서 기기 언어를 따르도록 둘 수 있습니다. 다만 소스 코드상 앱이 내려받기로 제공하는 Kitten, Piper, Kokoro 음성은 모두 영어입니다. 한국어로 읽어 주려면 기기 기본 음성 합성(System TTS)을 사용해야 합니다(2026년 12월 18일 확인).',
         ],
       },
       privacy: {
@@ -3537,6 +3548,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             q: 'LocalMind가 문서를 읽거나 웹을 검색할 수 있습니까?',
             a: '릴리스 노트에 따르면 가능합니다. 1.12.0에서 텍스트, Markdown, 코드, PDF용 라이브러리가, 1.11에서 SearXNG, Brave Search, Tavily를 통한 선택적 웹 검색이 추가되었으며 검색은 기본값이 꺼짐입니다.',
+          },
+          {
+            q: 'LocalMind를 한국어로 쓸 수 있습니까?',
+            a: 'GitHub의 [번역 파일](https://github.com/abdulmominsakib/localmind/tree/main/lib/l10n)에 한국어 인터페이스가 있습니다. 2026년 12월 18일에 1.12.2와 main 브랜치를 확인했을 때 긴 문구의 대부분이 번역되어 있었고 영어로 남은 것은 일부였습니다. App Store의 언어 항목에는 영어만 표시됩니다. 내려받는 음성은 영어이므로 한국어 읽어 주기에는 기기 음성 합성을 사용합니다. 한국어 답변 품질은 선택한 모델에 따라 다르며 PromptQuorum은 검증하지 않았습니다.',
           },
         ],
       },
