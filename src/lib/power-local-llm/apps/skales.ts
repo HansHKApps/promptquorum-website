@@ -1,18 +1,18 @@
 // Local AI App Directory — Skales by Mario Simic (sole proprietorship, Vienna, Austria) (layer: personal AI agent harness for desktop and phone)
 // Added 2026-11-17 from the owner's request (not hands-on tested). No maker outreach — independent PromptQuorum entry; no founder-review badge.
-// Sources read 2026-11-17: skales.app (home, /download, /models, /mobile, /business, /compare, /licence, /privacy, /imprint), github.com/skalesapp/skales
+// Sources read 2026-11-17 and re-read 2026-12-19: skales.app (home, /download, /models, /mobile, /business, /compare, /licence, /privacy, /imprint), github.com/skalesapp/skales
 // (README, GitHub API repo + releases, updates/latest.json), App Store listing title.
 // Notes:
 // - License: proprietary. The Skales End User Licence Agreement v1.3 (2026-11-09) says "not open source and not source-available". Free for private use, education,
 //   freelancers and businesses of up to two people; larger teams need a written licence (30-day evaluation). Releases up to 12.9.27 were under the Business Source Licence 1.1.
 //   The GitHub repository is a distribution repo (releases, changelog, install guides, issues); the source snapshot was removed at 12.9.30.
-// - Stars: GitHub API 2241 on 2026-11-17 (the homepage shows 2,231).
-// - Version 12.9.65: latest GitHub release (published 2026-11-10); skales.app/updates/latest.json says 12.9.65 dated 2026-11-09. The homepage still shows older strings (12.9.60 / 12.9.50).
+// - Stars: GitHub API 2255 on 2026-12-19 (the homepage shows 2,231).
+// - Version 12.9.70: latest GitHub release (published 2026-11-24); skales.app/updates/latest.json says 12.9.70 dated 2026-11-24. The download page still shows 12.9.60.
 // - Maker figures differ: providers 29 (site) vs 26 (repo description) vs 15+ (README); tools 400+ (site) vs 260+ (README architecture table). The review says so instead of picking one.
 // - Install: per-OS installers on the download page and the release assets; Windows EXE not code-signed (maker statement), macOS DMG signed and notarized (maker statement, not verified).
 // - HQ country AT: the imprint (skales.app/imprint) names Mario Simic, trading as Skales, Zachgasse 10/8, 1220 Vienna, Austria; the privacy notice names the same controller.
 // - hardware.ramGb stays null: the download page states about 300 MB in normal operation and no GPU for the app itself; real needs depend on the model used (Skales Local or a connected provider).
-// Last upstream update: 2026-11-10 (latest release v12.9.65; last push the same day) → NOT stale (3-month rule).
+// Last upstream update: 2026-11-24 (latest release v12.9.70; last push the same day) → NOT stale (3-month rule).
 
 import type { ToolRecord } from './types'
 
@@ -28,7 +28,7 @@ export const app: ToolRecord = {
   license: 'Proprietary (Skales End User Licence Agreement v1.3; free for private use, education and businesses of up to two people)',
   price: 'free', // free for private use, education and businesses of up to two people; larger teams need a written licence (price not published); model usage is the user's own key or plan
   hardware: { ramGb: null, vramGb: null, cpuOnly: null, variesByModel: true }, // download page: about 300 MB in normal operation, no GPU for the app; model needs vary
-  stars: 2241, // GitHub API 2026-11-17
+  stars: 2255, // GitHub API 2026-12-19
   addedDate: '2026-11-17',
   status: 'listed',
   uses: ['agent', 'chat', 'code'],
@@ -40,7 +40,7 @@ export const app: ToolRecord = {
     googlePlay: 'https://play.google.com/store/apps/details?id=app.skales.mobile',
   },
   installEffort: 'installer',
-  installEvidence: 'On 2026-11-17 the download page offered a Windows x64 EXE, macOS Apple Silicon and Intel DMGs, a Linux .deb and an AppImage, plus Google Play and App Store apps. GitHub release v12.9.65 lists Skales-Setup-12.9.65.exe, Skales-Setup-12.9.65-arm64.exe, Skales-12.9.65-arm64.dmg, Skales-12.9.65-x64.dmg, Skales-12.9.65-amd64.deb and Skales-12.9.65-x86_64.AppImage. The maker says the Windows build is not code-signed yet. Installers not run.',
+  installEvidence: 'On 2026-12-19 the download page offered a Windows x64 EXE, macOS Apple Silicon and Intel DMGs, a Linux .deb and an AppImage, plus Google Play and App Store apps. GitHub release v12.9.70 lists Skales-Setup-12.9.70.exe, Skales-Setup-12.9.70-arm64.exe, Skales-12.9.70-arm64.dmg, Skales-12.9.70-x64.dmg, Skales-12.9.70-amd64.deb and Skales-12.9.70-x86_64.AppImage. The maker says the Windows build is not code-signed yet. Installers not run.',
   tagline: {
     en: 'Desktop and phone AI agent that works through goals, coding, voice and browser tasks, using your own provider key, a free trial model or models on your machine.',
     de: 'KI-Agent für Desktop und Smartphone, der Ziele, Programmieraufgaben, Sprache und Browser-Aufgaben abarbeitet, mit eigenem Anbieter-Schlüssel, einem kostenlosen Testmodell oder Modellen auf Ihrem Rechner.',
@@ -55,13 +55,13 @@ export const app: ToolRecord = {
   compare: { localLlm: true, ollama: true, webBrowsing: true, memory: true }, // skales.app/models, README providers table, home page (browsing, memory); verified 2026-11-17, not tested
   reviewSlug: 'skales-review',
   pqReview: {
-    date: '2026-11-17',
-    version: '12.9.65',
-    versionSourceUrl: 'https://github.com/skalesapp/skales/releases/tag/v12.9.65',
+    date: '2026-12-19',
+    version: '12.9.70',
+    versionSourceUrl: 'https://github.com/skalesapp/skales/releases/tag/v12.9.70',
   },
   hqCountry: 'AT',
   hqCountrySource: 'https://skales.app/imprint/', // Mario Simic, trading as Skales, Zachgasse 10/8, 1220 Vienna, Austria
-  lastVerifiedDate: '2026-11-17',
-  lastUpstreamUpdate: '2026-11-10', // GitHub API 2026-11-17: latest release v12.9.65 published 2026-11-10T06:00Z; pushed_at 2026-11-10T06:00Z
-  lastUpstreamUpdateSource: 'https://github.com/skalesapp/skales/releases/tag/v12.9.65',
+  lastVerifiedDate: '2026-12-19',
+  lastUpstreamUpdate: '2026-11-24', // GitHub API 2026-12-19: latest release v12.9.70 published 2026-11-24; pushed_at the same day
+  lastUpstreamUpdateSource: 'https://github.com/skalesapp/skales/releases/tag/v12.9.70',
 }

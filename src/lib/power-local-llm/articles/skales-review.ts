@@ -1,9 +1,9 @@
 // Skales Review: Agent App for Desktop and Phone With Your Own Key, a Trial Model or Local Models
 // Slug: skales-review
 // Companion to: hermes-agent-review, openclaw-review, openmausbot-review, open-interpreter-review
-// Sources (all read 2026-11-17, no hands-on testing): skales.app (home, download, models, mobile, license, privacy notice, imprint), github.com/skalesapp/skales
+// Sources (all read 2026-11-17 and re-read 2026-12-19 incl. Google Play, itunes lookup and business page; no hands-on testing): skales.app (home, download, models, mobile, license, privacy notice, imprint), github.com/skalesapp/skales
 // (README, GitHub API repository and releases, updates/latest.json) and the App Store listing title. The request came from the site owner, not from the maker.
-// Last upstream update 2026-11-10 (release v12.9.65) => no stale warning.
+// Last upstream update 2026-11-24 (release v12.9.70) => no stale warning.
 // Theme: 'Local AI Agents & Tool Use' (same as the other personal-agent reviews).
 
 import type { Language } from '@/lib/blog/blogContent'
@@ -20,14 +20,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-17',
-    dateModified: '2026-11-17',
-    next_refresh_due: '2027-05-18',
+    dateModified: '2026-12-19',
+    next_refresh_due: '2027-06-19',
     theme: 'Local AI Agents & Tool Use',
     heroImage: '/images/skales-review-hero-en.webp',
     title: 'Skales Review: AI Agent App With Your Own Key or Local Models',
     seoTitle: 'Skales Review: AI Agent App, Own Key or Local Models',
     intro:
-      'Skales is a desktop and phone app that works as an AI agent: you give it a goal, a coding task or a voice request, and it carries out the steps with its own tools, asking for approval before risky actions. It is made by Mario Simic, a sole proprietor in Vienna, Austria. This review is based on the maker\'s website, the GitHub distribution repository, the license and privacy pages and the release assets, checked on 17 November 2026. PromptQuorum has not installed or tested the app.',
+      'Skales is a desktop and phone app that works as an AI agent: you give it a goal, a coding task or a voice request, and it carries out the steps with its own tools, asking for approval before risky actions. It is made by Mario Simic, a sole proprietor in Vienna, Austria. This review is based on the maker\'s website, the GitHub distribution repository, the license and privacy pages and the release assets, checked on 19 December 2026. PromptQuorum has not installed or tested the app.',
     metaDescription:
       'Skales is a proprietary AI agent app for Windows, Mac, Linux, Android and iOS. Review of install, models, privacy and license, free for up to two people.',
     twitterDescription:
@@ -48,20 +48,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     leadAnswerBlock:
-      '**Skales is a proprietary AI agent app for Windows, macOS, Linux, Android and iOS that keeps its data on your device and lets you choose the model: your own provider key, a free trial model or a local model.** It is free for private use, education and businesses of up to two people. The source code is not published, so its approval gates and privacy claims cannot be audited independently.',
+      '**Skales is a proprietary AI agent app for desktop and phone that keeps data on your device and works with your own key, a trial or local models.** Free for private use and businesses of up to two people. Closed source, so its safeguards cannot be audited.',
     quickAnswerTop: {
       en: {
         question: 'What is Skales and who is it for?',
         answer:
           'Skales is an AI agent app that plans and carries out multi-step tasks on your computer or phone, using a model you choose. It suits people who want one agent for chat, coding and background goals and accept closed-source software.',
         bullets: [
-          'Version 12.9.65, released on 10 November 2026; no stale-project warning.',
+          'Version 12.9.70, released on 24 November 2026; no stale-project warning.',
           'Installers: .exe, .dmg, .deb and AppImage, plus Google Play and App Store apps.',
           'Models: a free trial model, your own provider keys, Skales Local, Ollama or LM Studio.',
           'License: Skales End User Licence Agreement 1.3, free for up to two people.',
           'Maker: a sole proprietorship in Vienna, Austria.',
         ],
-        updatedDate: '2026-11',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -114,8 +114,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Overview',
         content: [
           '**Skales is an agent harness: a desktop and phone app that wraps an AI model with tools, memory, planning and approval prompts.**',
-          `Skales is made by Mario Simic, who trades as Skales as a sole proprietorship in Vienna, Austria, according to the imprint. The GitHub repository was created on 8 March 2026 and shows ${ST.en('skales')} stars. Version 12.9.65 is the latest release, published on 10 November 2026, so development is ongoing and no stale-project warning applies.`,
-          'Per the maker, you type a goal with /goal and Skales plans the steps and works on them in the background. Other parts named on the site and in the README are a Code mode for working inside a folder, a Studio for images, video and design, the Iris voice surface with a wake word that runs on the device, a Desktop Buddy on your screen, and Scout (beta), long-lived agents that can optionally get a virtual machine of their own.',
+          `Skales is made by Mario Simic, who trades as Skales as a sole proprietorship in Vienna, Austria, according to the imprint. The GitHub repository was created on 8 March 2026 and shows ${ST.en('skales')} stars. Version 12.9.70 is the latest release, published on 24 November 2026, so development is ongoing and no stale-project warning applies.`,
+          'Per the maker, you type a goal with /goal and Skales plans the steps and works on them in the background. Other parts named on the site and in the README are a Code mode for working inside a folder, a Studio for images, video and design, the Iris voice surface with a wake word that runs on the device, a Desktop Buddy on your screen, and Scout, long-lived agents that can optionally get a virtual machine of their own. The release notes for 12.9.70 say Scout has left beta.',
           'Skales Mobile is a separate app for Android and iOS. The maker says it runs on its own or pairs with the desktop over an end-to-end encrypted relay. The site also describes MCP servers, Agent Skills import, and a DevKit that is a separate MIT-licensed repository.',
           'These are maker descriptions. PromptQuorum has not run Skales and has not measured its reliability, speed or output quality.',
         ],
@@ -125,7 +125,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'How to Get It',
         content: [
           '**Skales installs like a normal app: per-OS installers from the maker\'s download page, with no terminal needed.**',
-          'The maker says the Windows build is not code-signed, so Windows SmartScreen shows a one-time notice. The macOS build is described as signed with an Apple Developer ID and notarized. GitHub release v12.9.65 lists the same installer types as the download page.',
+          'The maker says the Windows build is not code-signed, so Windows SmartScreen shows a one-time notice. The macOS build is described as signed with an Apple Developer ID and notarized. GitHub release v12.9.70 lists the same installer types as the download page.',
         ],
         columns: ['Platform', 'How to get it'],
         rows: [
@@ -151,7 +151,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Item': 'RAM in use', 'Stated figure': 'About 300 MB in normal operation (download page)' },
           { 'Item': 'GPU', 'Stated figure': 'Not required for the app (download page)' },
           { 'Item': 'Operating system', 'Stated figure': 'Windows 10/11 64-bit; macOS 11+; Linux x64' },
-          { 'Item': 'Phone', 'Stated figure': 'Android 10+; iOS 16+' },
+          { 'Item': 'Phone', 'Stated figure': 'Android 10+; iOS 16+ (App Store: 15.1+)' },
           { 'Item': 'Scout virtual machine', 'Stated figure': 'About 2 CPUs, 2 GB memory, 12 GB disk' },
           { 'Item': 'Network', 'Stated figure': 'Cloud providers need internet; local models can run offline' },
         ],
@@ -165,12 +165,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Goals: /goal starts multi-step work that continues in the background, with schedules and approval gates that are on by default.',
-          'Code mode and the Skales Code window bind a chat to a folder, with Plan, Code and Auto modes, change review hunk by hunk and git inside the window.',
+          'Code mode and the Skales Code window bind a chat to a folder, with Plan, Code, Edits and Auto modes, change review hunk by hunk and git inside the window.',
           'Model choice: the Skales IQ trial, your own keys for many providers, sign-in with a ChatGPT subscription, Ollama, LM Studio, KoboldCpp, vLLM and custom endpoints.',
           'Skales Local: a built-in inference server with a curated catalog of text, vision, speech and image models that run on your hardware.',
           'Studio: images, video, voice, music and design drafts, through cloud services or a local ComfyUI.',
           'Iris voice surface: wake word on the device, with the same tools as a chat turn.',
-          'Scout (beta): long-lived agents that can run in their own virtual machine, which you can watch and take over.',
+          'Scout: long-lived agents that can run in their own virtual machine, which you can watch and take over. One control sets Asks first, Balanced or Auto; per the maker, sending, deleting, paying and vault logins always ask.',
+          'Cost controls: per the maker, a running price per conversation and an optional ceiling at which Skales stops and asks whether to carry on.',
           'Integrations: WordPress, calendars, email, Notion, GitHub, Telegram, Discord, WhatsApp, Slack, Signal, Home Assistant, MCP servers and Agent Skills (SKILL.md).',
           'Extras: Office add-ins, a Chrome extension, and an importer for ChatGPT, Claude, OpenClaw and Hermes Agent data.',
         ],
@@ -184,6 +185,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'What does leave the device: the update check (every four hours on desktop) sends the program name, version, operating system, architecture, build identifier and an integrity-check result, and bug reports go out only when you send them. Usage statistics and the public Discover feed are optional and off by default. The relay used for phone pairing encrypts messages end to end, but it can see device names and identifiers, connection times and message sizes.',
           'The Skales IQ trial is the one model path that runs through the maker. The notice says it stores your email address and hashed identifiers, forwards requests to OpenRouter, Inc. in the United States with a zero-data-retention instruction, and does not store prompts or answers. With your own key, requests go from your device straight to that provider.',
           'The README adds a Privacy Mode that keeps memory out of prompts sent to cloud models. PromptQuorum did not inspect network traffic and has not verified any of these statements.',
+          '**Remote access is off by default.** Per the maker, switching it on under Settings, Security makes Skales reachable over your network or Tailscale, protected by an access token, with an optional six-digit authenticator code for browser sessions. Leave it off unless you need it, do not expose it to the internet, and issue a new token if a link leaks.',
         ],
       },
       license: {
@@ -191,7 +193,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'License and Cost',
         content: [
           '**Skales is proprietary software under the Skales End User Licence Agreement, free for private use, education and businesses of up to two people.**',
-          'Version 1.3 of the agreement, dated 9 November 2026, says Skales is not open source and not source-available. Larger teams, companies and public bodies need a written commercial license after a 30-day evaluation, and hosting or white-labelling needs a separate agreement. Per the README, releases up to 12.9.27 were supplied under the Business Source License 1.1.',
+          'Version 1.3 of the agreement, dated 9 November 2026, says Skales is not open source and not source-available. Larger teams, companies and public bodies need a written commercial license after a 30-day evaluation, and hosting or white-labelling needs a separate agreement. Per the README, releases up to 12.9.27 were supplied under the Business Source License 1.1. The agreement also says that handing your own workflows, plugins or automations to a client requires prior written permission; an email from Skales is enough.',
           'The license pages publish no price for commercial licenses. Model costs are separate: you pay your own provider, or use the free Skales IQ trial, whose allowance is not stated in the sources read here.',
         ],
       },
@@ -216,11 +218,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Not a fit: anyone who needs open-source code or an independent source audit; no source is published.',
           'Not a fit: companies above two people that have no commercial license.',
-          'Unverified: the maker\'s own figures disagree. Providers are 15+ in the README, 26 in the repository description and 29 on the website; built-in tools are 400+ on the website and 260+ in the README.',
+          'Unverified: the maker\'s own figures disagree. Providers are 15+ in the README, 26 in the repository description and 29 on the website; built-in tools are 400+ on the website and 260+ in the README. Native phone tools are 289 on the website and 62 in the README.',
           'Unverified: macOS signing and notarization and the antivirus scan result on the download page are maker statements; the Windows installer is unsigned.',
-          'Unverified: Scout is labelled beta, and its virtual-machine isolation was not tested.',
+          'Unverified: the release notes say Scout has left beta, while the Google Play description still calls it beta; its virtual-machine isolation was not tested.',
           'Unverified: approval gates, the file sandbox and the privacy statements were not tested, and the closed source means they cannot be checked in code.',
-          'Unverified: the Google Play listing renders only with JavaScript and was not read; the App Store listing was seen by title only.',
+          'Unverified: Google Play\'s data safety note (no data shared with third parties) is declared by the developer, and the App Store lists iOS 15.1 or later while the website says iOS 16+.',
           'Unverified: install, country and download counts on the homepage, and whether Skales Local models are good enough for agent work; no benchmarks were run.',
         ],
       },
@@ -264,6 +266,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'What happens when the free trial model runs out?',
             a: 'The site says you can paste your own provider key or switch to a local model and keep going at no cost from Skales. The size of the trial allowance is not stated in the sources read here.',
           },
+          {
+            q: 'Is Skales safe to use?',
+            a: 'PromptQuorum has not tested it, and the closed code cannot be audited. The maker says approval gates and a killswitch are on by default. Keep them on, start with a non-sensitive folder, and note that the Windows installer is not code-signed.',
+          },
+          {
+            q: 'How much RAM does Skales need?',
+            a: 'By the maker\'s figures the app uses about 300 MB of RAM and needs no GPU. Local models need more, depending on the model you choose.',
+          },
+          {
+            q: 'Can Skales make images?',
+            a: 'The maker says yes: its Studio creates images, video, voice, music and design drafts through cloud services or a local ComfyUI. PromptQuorum has not tested the output.',
+          },
         ],
       },
       verdict: {
@@ -271,24 +285,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Verdict',
         content: [
           '**Skales is worth a look if you want an agent app on your own devices where you pick the model, and you accept closed-source software.**',
-          'On paper it covers a lot: installers for five platforms, a free tier for small businesses, local data storage, options for local models, approval prompts on by default, and an active release history with version 12.9.65 on 10 November 2026.',
-          'The trade-offs are real. The code cannot be audited, the Windows installer is unsigned, Scout is beta, and the maker\'s own counts disagree. PromptQuorum has not tested the app. Try it on a non-sensitive folder, keep approval prompts on, and check which provider receives your prompts before you rely on it.',
+          'On paper it covers a lot: installers for five platforms, a free tier for small businesses, local data storage, options for local models, approval prompts on by default, and an active release history with version 12.9.70 on 24 November 2026.',
+          'The trade-offs are real. The code cannot be audited, the Windows installer is unsigned, Scout only recently left beta, and the maker\'s own counts disagree. PromptQuorum has not tested the app. Try it on a non-sensitive folder, keep approval prompts on, and check which provider receives your prompts before you rely on it.',
         ],
       },
       sources: {
         id: 'sources',
         title: 'Sources',
         items: [
-          '[Skales website](https://skales.app) — maker\'s description of the agent, goals, Studio, Scout and voice, checked 17 November 2026.',
-          '[Download page](https://skales.app/download/) — per-OS installers, system requirements and first-launch notes, checked 17 November 2026.',
-          '[Models page](https://skales.app/models/) — Skales IQ, Skales Local and the provider list, checked 17 November 2026.',
-          '[Mobile page](https://skales.app/mobile/) — Android and iOS app, standalone and paired modes, checked 17 November 2026.',
-          '[License page](https://skales.app/licence/) — End User Licence Agreement 1.3, checked 17 November 2026.',
-          '[Privacy notice](https://skales.app/privacy/) — controller, data paths, Skales IQ and relay, checked 17 November 2026.',
-          '[Imprint](https://skales.app/imprint/) — maker, sole proprietorship in Vienna, checked 17 November 2026.',
-          '[Skales GitHub repository](https://github.com/skalesapp/skales) — README, license history, repository creation date and star count, checked 17 November 2026.',
-          '[Release v12.9.65](https://github.com/skalesapp/skales/releases/tag/v12.9.65) — latest release, date and installer assets, checked 17 November 2026.',
-          '[Skales on the App Store](https://apps.apple.com/us/app/skales/id6763328966) — iOS listing, checked 17 November 2026.',
+          '[Skales website](https://skales.app) — maker\'s description of the agent, goals, Studio, Scout and voice, checked 19 December 2026.',
+          '[Download page](https://skales.app/download/) — per-OS installers, system requirements and first-launch notes, checked 19 December 2026.',
+          '[Models page](https://skales.app/models/) — Skales IQ, Skales Local and the provider list, checked 19 December 2026.',
+          '[Mobile page](https://skales.app/mobile/) — Android and iOS app, standalone and paired modes, checked 19 December 2026.',
+          '[License page](https://skales.app/licence/) — End User Licence Agreement 1.3, checked 19 December 2026.',
+          '[Privacy notice](https://skales.app/privacy/) — controller, data paths, Skales IQ and relay, checked 19 December 2026.',
+          '[Imprint](https://skales.app/imprint/) — maker, sole proprietorship in Vienna, checked 19 December 2026.',
+          '[Skales GitHub repository](https://github.com/skalesapp/skales) — README, license history, repository creation date and star count, checked 19 December 2026.',
+          '[Release v12.9.70](https://github.com/skalesapp/skales/releases/tag/v12.9.70) — latest release, date and installer assets, checked 19 December 2026.',
+          '[Skales on the App Store](https://apps.apple.com/us/app/skales/id6763328966) — iOS listing, checked 19 December 2026.',
+          '[Skales on Google Play](https://play.google.com/store/apps/details?id=app.skales.mobile) — Android listing and data safety section, checked 19 December 2026.',
         ],
       },
       relatedReading: {
@@ -308,14 +323,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-17',
-    dateModified: '2026-11-17',
-    next_refresh_due: '2027-05-18',
+    dateModified: '2026-12-19',
+    next_refresh_due: '2027-06-19',
     theme: 'Local AI Agents & Tool Use',
     heroImage: '/images/skales-review-hero-de.webp',
     title: 'Skales im Test: KI-Agent mit eigenem Schlüssel oder lokalen Modellen',
     seoTitle: 'Skales im Test: KI-Agent mit eigenem Schlüssel, lokal',
     intro:
-      'Skales ist eine Desktop- und Smartphone-App, die als KI-Agent arbeitet: Sie geben ein Ziel, eine Programmieraufgabe oder eine Sprachanfrage vor, und die App führt die Schritte mit eigenen Werkzeugen aus und fragt bei riskanten Aktionen um Freigabe. Entwickelt wird sie von Mario Simic, einem Einzelunternehmer in Wien, Österreich. Dieser Test stützt sich auf die Website des Entwicklers, das GitHub-Verteilungs-Repository, die Lizenz- und Datenschutzseiten und die Release-Dateien, geprüft am 17. November 2026. PromptQuorum hat die App weder installiert noch getestet.',
+      'Skales ist eine Desktop- und Smartphone-App, die als KI-Agent arbeitet: Sie geben ein Ziel, eine Programmieraufgabe oder eine Sprachanfrage vor, und die App führt die Schritte mit eigenen Werkzeugen aus und fragt bei riskanten Aktionen um Freigabe. Entwickelt wird sie von Mario Simic, einem Einzelunternehmer in Wien, Österreich. Dieser Test stützt sich auf die Website des Entwicklers, das GitHub-Verteilungs-Repository, die Lizenz- und Datenschutzseiten und die Release-Dateien, geprüft am 19. Dezember 2026. PromptQuorum hat die App weder installiert noch getestet.',
     metaDescription:
       'Skales ist eine proprietäre KI-Agent-App für Windows, Mac, Linux, Android und iOS. Test zu Installation, Modellen, Datenschutz und Lizenz der App.',
     twitterDescription:
@@ -336,20 +351,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     leadAnswerBlock:
-      '**Skales ist eine proprietäre KI-Agent-App für Windows, macOS, Linux, Android und iOS, die ihre Daten auf Ihrem Gerät hält und Ihnen die Modellwahl lässt: eigener Anbieter-Schlüssel, kostenloses Testmodell oder lokales Modell.** Sie ist für die private Nutzung, die Bildung und Unternehmen bis zu zwei Personen kostenlos. Der Quellcode ist nicht veröffentlicht, daher lassen sich Freigabeabfragen und Datenschutzangaben nicht unabhängig prüfen.',
+      '**Skales ist eine proprietäre KI-Agent-App für Desktop und Smartphone, die Daten auf Ihrem Gerät hält und mit eigenem Schlüssel, Testmodell oder lokalen Modellen läuft.** Kostenlos für Privatnutzung und Unternehmen bis zwei Personen. Closed Source: Schutzfunktionen sind nicht prüfbar.',
     quickAnswerTop: {
       de: {
         question: 'Was ist Skales und für wen ist es gedacht?',
         answer:
           'Skales ist eine KI-Agent-App, die mehrstufige Aufgaben auf Ihrem Computer oder Smartphone plant und ausführt, mit einem Modell Ihrer Wahl. Sie eignet sich für Menschen, die einen Agenten für Chat, Programmieren und Hintergrundziele wollen und Closed-Source-Software akzeptieren.',
         bullets: [
-          'Version 12.9.65, veröffentlicht am 10. November 2026; keine Warnung vor einem veralteten Projekt.',
+          'Version 12.9.70, veröffentlicht am 24. November 2026; keine Warnung vor einem veralteten Projekt.',
           'Installationsdateien: .exe, .dmg, .deb und AppImage sowie Apps bei Google Play und im App Store.',
           'Modelle: ein kostenloses Testmodell, eigene Anbieter-Schlüssel, Skales Local, Ollama oder LM Studio.',
           'Lizenz: Skales End User Licence Agreement 1.3, kostenlos bis zwei Personen.',
           'Hersteller: ein Einzelunternehmen in Wien, Österreich.',
         ],
-        updatedDate: '2026-11',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -402,8 +417,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Überblick',
         content: [
           '**Skales ist ein Agent-Rahmen: eine Desktop- und Smartphone-App, die ein KI-Modell mit Werkzeugen, Gedächtnis, Planung und Freigabeabfragen ausstattet.**',
-          `Skales stammt von Mario Simic, der laut Impressum als Einzelunternehmen unter dem Namen Skales in Wien, Österreich, auftritt. Das GitHub-Repository wurde am 8. März 2026 angelegt und zeigt ${ST.de('skales')} Sterne. Version 12.9.65 ist die neueste Version, veröffentlicht am 10. November 2026; die Entwicklung läuft also weiter, und eine Warnung vor einem veralteten Projekt entfällt.`,
-          'Laut Hersteller geben Sie mit /goal ein Ziel ein, und Skales plant die Schritte und arbeitet sie im Hintergrund ab. Weitere Bestandteile laut Website und README sind ein Code-Modus für die Arbeit in einem Ordner, ein Studio für Bilder, Video und Design, die Sprachoberfläche Iris mit einem Weckwort, das auf dem Gerät läuft, ein Desktop Buddy auf dem Bildschirm sowie Scout (Beta), langlebige Agenten, die optional eine eigene virtuelle Maschine erhalten können.',
+          `Skales stammt von Mario Simic, der laut Impressum als Einzelunternehmen unter dem Namen Skales in Wien, Österreich, auftritt. Das GitHub-Repository wurde am 8. März 2026 angelegt und zeigt ${ST.de('skales')} Sterne. Version 12.9.70 ist die neueste Version, veröffentlicht am 24. November 2026; die Entwicklung läuft also weiter, und eine Warnung vor einem veralteten Projekt entfällt.`,
+          'Laut Hersteller geben Sie mit /goal ein Ziel ein, und Skales plant die Schritte und arbeitet sie im Hintergrund ab. Weitere Bestandteile laut Website und README sind ein Code-Modus für die Arbeit in einem Ordner, ein Studio für Bilder, Video und Design, die Sprachoberfläche Iris mit einem Weckwort, das auf dem Gerät läuft, ein Desktop Buddy auf dem Bildschirm sowie Scout, langlebige Agenten, die optional eine eigene virtuelle Maschine erhalten können. Laut den Release Notes zu 12.9.70 hat Scout die Beta verlassen.',
           'Skales Mobile ist eine eigene App für Android und iOS. Laut Hersteller läuft sie allein oder wird über ein Ende-zu-Ende-verschlüsseltes Relay mit dem Desktop gekoppelt. Die Website beschreibt außerdem MCP-Server, den Import von Agent Skills und ein DevKit, das ein separates MIT-lizenziertes Repository ist.',
           'Das sind Herstellerbeschreibungen. PromptQuorum hat Skales nicht ausgeführt und weder Zuverlässigkeit noch Geschwindigkeit oder Ausgabequalität gemessen.',
         ],
@@ -413,7 +428,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'So erhalten Sie die App',
         content: [
           '**Skales wird wie eine normale App installiert: Installer je Betriebssystem von der Download-Seite des Herstellers, ohne Terminal.**',
-          'Laut Hersteller ist der Windows-Build nicht code-signiert, weshalb Windows SmartScreen einmalig einen Hinweis zeigt. Der macOS-Build wird als mit einer Apple-Developer-ID signiert und notarisiert beschrieben. Das GitHub-Release v12.9.65 listet dieselben Installer-Typen wie die Download-Seite.',
+          'Laut Hersteller ist der Windows-Build nicht code-signiert, weshalb Windows SmartScreen einmalig einen Hinweis zeigt. Der macOS-Build wird als mit einer Apple-Developer-ID signiert und notarisiert beschrieben. Das GitHub-Release v12.9.70 listet dieselben Installer-Typen wie die Download-Seite.',
         ],
         columns: ['Plattform', 'So erhalten Sie sie'],
         rows: [
@@ -439,7 +454,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Punkt': 'RAM im Betrieb', 'Angegebener Wert': 'Etwa 300 MB im Normalbetrieb (Download-Seite)' },
           { 'Punkt': 'GPU', 'Angegebener Wert': 'Für die App nicht nötig (Download-Seite)' },
           { 'Punkt': 'Betriebssystem', 'Angegebener Wert': 'Windows 10/11 64-Bit; macOS 11+; Linux x64' },
-          { 'Punkt': 'Smartphone', 'Angegebener Wert': 'Android 10+; iOS 16+' },
+          { 'Punkt': 'Smartphone', 'Angegebener Wert': 'Android 10+; iOS 16+ (App Store: 15.1+)' },
           { 'Punkt': 'Virtuelle Maschine (Scout)', 'Angegebener Wert': 'Etwa 2 CPUs, 2 GB RAM, 12 GB Speicher' },
           { 'Punkt': 'Netzwerk', 'Angegebener Wert': 'Cloud-Anbieter brauchen Internet; lokale Modelle laufen offline' },
         ],
@@ -453,12 +468,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Ziele: /goal startet mehrstufige Arbeit, die im Hintergrund weiterläuft, mit Zeitplänen und standardmäßig aktiven Freigabeabfragen.',
-          'Der Code-Modus und das Fenster Skales Code binden einen Chat an einen Ordner, mit den Modi Plan, Code und Auto, Änderungsprüfung Block für Block und Git im Fenster.',
+          'Der Code-Modus und das Fenster Skales Code binden einen Chat an einen Ordner, mit den Modi Plan, Code, Edits und Auto, Änderungsprüfung Block für Block und Git im Fenster.',
           'Modellwahl: die Skales-IQ-Testversion, eigene Schlüssel für viele Anbieter, Anmeldung mit einem ChatGPT-Abonnement, Ollama, LM Studio, KoboldCpp, vLLM und eigene Endpunkte.',
           'Skales Local: ein eingebauter Inferenzserver mit einem kuratierten Katalog aus Text-, Bild-, Sprach- und Bildgenerierungsmodellen, die auf Ihrer Hardware laufen.',
           'Studio: Bilder, Video, Stimme, Musik und Designentwürfe, über Cloud-Dienste oder ein lokales ComfyUI.',
           'Sprachoberfläche Iris: Weckwort auf dem Gerät, mit denselben Werkzeugen wie ein Chat-Zug.',
-          'Scout (Beta): langlebige Agenten, die in einer eigenen virtuellen Maschine laufen können, der Sie zusehen und die Sie übernehmen können.',
+          'Scout: langlebige Agenten, die in einer eigenen virtuellen Maschine laufen können, der Sie zusehen und die Sie übernehmen können. Ein Regler stellt Asks first, Balanced oder Auto ein; laut Hersteller fragen Senden, Löschen, Bezahlen und Logins aus dem Tresor immer nach.',
+          'Kostenkontrolle: laut Hersteller ein laufender Preis pro Unterhaltung und ein optionales Limit, bei dem Skales anhält und fragt, ob es weitermachen soll.',
           'Integrationen: WordPress, Kalender, E-Mail, Notion, GitHub, Telegram, Discord, WhatsApp, Slack, Signal, Home Assistant, MCP-Server und Agent Skills (SKILL.md).',
           'Extras: Office-Add-ins, eine Chrome-Erweiterung und ein Importer für Daten aus ChatGPT, Claude, OpenClaw und Hermes Agent.',
         ],
@@ -472,6 +488,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Was das Gerät verlässt: Die Update-Abfrage (auf dem Desktop alle vier Stunden) sendet Programmname, Version, Betriebssystem, Architektur, Build-Kennung und ein Ergebnis der Integritätsprüfung, und Fehlerberichte gehen nur ab, wenn Sie sie senden. Nutzungsstatistiken und der öffentliche Discover-Feed sind optional und standardmäßig aus. Das Relay für die Smartphone-Kopplung verschlüsselt Nachrichten Ende-zu-Ende, sieht aber Gerätenamen und Kennungen, Verbindungszeiten und Nachrichtengrößen.',
           'Die Testversion Skales IQ ist der eine Modellweg, der über den Hersteller läuft. Laut Hinweis speichert sie Ihre E-Mail-Adresse und gehashte Kennungen, leitet Anfragen mit einer Anweisung zur Nulldatenspeicherung an OpenRouter, Inc. in den USA weiter und speichert weder Eingaben noch Antworten. Mit eigenem Schlüssel gehen Anfragen direkt von Ihrem Gerät an diesen Anbieter.',
           'Die README ergänzt einen Privatsphäre-Modus, der das Gedächtnis aus Eingaben an Cloud-Modelle heraushält. PromptQuorum hat den Netzwerkverkehr nicht untersucht und keine dieser Angaben überprüft.',
+          '**Der Fernzugriff ist standardmäßig aus.** Laut Hersteller macht der Schalter unter Settings, Security Skales über Ihr Netzwerk oder Tailscale erreichbar, geschützt durch ein Zugriffstoken, auf Wunsch mit sechsstelligem Authenticator-Code für Browser-Sitzungen. Lassen Sie ihn aus, solange Sie ihn nicht brauchen, geben Sie Skales nicht ins Internet frei und erzeugen Sie ein neues Token, falls ein Link abhandenkommt.',
         ],
       },
       license: {
@@ -479,7 +496,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Lizenz und Kosten',
         content: [
           '**Skales ist proprietäre Software unter dem Skales End User Licence Agreement, kostenlos für die private Nutzung, die Bildung und Unternehmen bis zu zwei Personen.**',
-          'Version 1.3 der Vereinbarung vom 9. November 2026 sagt, Skales sei weder Open Source noch quellverfügbar. Größere Teams, Unternehmen und Behörden brauchen nach 30 Tagen Testzeit eine schriftliche kommerzielle Lizenz, und Hosting oder White-Labeling erfordern eine eigene Vereinbarung. Laut README wurden Versionen bis einschließlich 12.9.27 unter der Business Source License 1.1 geliefert.',
+          'Version 1.3 der Vereinbarung vom 9. November 2026 sagt, Skales sei weder Open Source noch quellverfügbar. Größere Teams, Unternehmen und Behörden brauchen nach 30 Tagen Testzeit eine schriftliche kommerzielle Lizenz, und Hosting oder White-Labeling erfordern eine eigene Vereinbarung. Laut README wurden Versionen bis einschließlich 12.9.27 unter der Business Source License 1.1 geliefert. Die Vereinbarung sagt außerdem, dass die Weitergabe eigener Workflows, Plugins oder Automatisierungen an Kunden eine vorherige schriftliche Erlaubnis braucht; eine E-Mail von Skales genügt.',
           'Die Lizenzseiten nennen keinen Preis für kommerzielle Lizenzen. Modellkosten kommen separat hinzu: Sie zahlen Ihren eigenen Anbieter oder nutzen die kostenlose Testversion Skales IQ, deren Kontingent in den hier gelesenen Quellen nicht genannt wird.',
         ],
       },
@@ -504,11 +521,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Nicht geeignet: wer Open-Source-Code oder eine unabhängige Quellcode-Prüfung braucht; es ist kein Quellcode veröffentlicht.',
           'Nicht geeignet: Unternehmen mit mehr als zwei Personen ohne kommerzielle Lizenz.',
-          'Ungeprüft: Die Angaben des Herstellers widersprechen sich. Anbieter sind 15+ in der README, 26 in der Repository-Beschreibung und 29 auf der Website; eingebaute Werkzeuge sind 400+ auf der Website und 260+ in der README.',
+          'Ungeprüft: Die Angaben des Herstellers widersprechen sich. Anbieter sind 15+ in der README, 26 in der Repository-Beschreibung und 29 auf der Website; eingebaute Werkzeuge sind 400+ auf der Website und 260+ in der README. Native Smartphone-Werkzeuge sind es 289 auf der Website und 62 in der README.',
           'Ungeprüft: macOS-Signierung und Notarisierung sowie das Virenscan-Ergebnis auf der Download-Seite sind Herstellerangaben; der Windows-Installer ist unsigniert.',
-          'Ungeprüft: Scout ist als Beta gekennzeichnet, und die Isolation seiner virtuellen Maschine wurde nicht getestet.',
+          'Ungeprüft: Laut Release Notes hat Scout die Beta verlassen, die Beschreibung bei Google Play nennt es noch Beta; die Isolation seiner virtuellen Maschine wurde nicht getestet.',
           'Ungeprüft: Freigabeabfragen, Datei-Sandbox und Datenschutzangaben wurden nicht getestet, und wegen des geschlossenen Quellcodes lassen sie sich nicht im Code prüfen.',
-          'Ungeprüft: Der Eintrag bei Google Play wird nur mit JavaScript dargestellt und wurde nicht gelesen; den App-Store-Eintrag haben wir nur am Titel gesehen.',
+          'Ungeprüft: Die Angabe zur Datensicherheit bei Google Play (keine Weitergabe an Dritte) stammt vom Entwickler selbst, und der App Store nennt iOS 15.1 oder neuer, die Website iOS 16+.',
           'Ungeprüft: Installations-, Länder- und Download-Zahlen auf der Startseite sowie ob Skales-Local-Modelle für Agentenarbeit gut genug sind; es wurden keine Benchmarks ausgeführt.',
         ],
       },
@@ -552,6 +569,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Was passiert, wenn das kostenlose Testmodell aufgebraucht ist?',
             a: 'Die Website sagt, Sie könnten Ihren eigenen Anbieter-Schlüssel eintragen oder zu einem lokalen Modell wechseln und ohne Kosten von Skales weiterarbeiten. Die Größe des Testkontingents wird in den hier gelesenen Quellen nicht genannt.',
           },
+          {
+            q: 'Ist Skales sicher?',
+            a: 'PromptQuorum hat die App nicht getestet, und der geschlossene Code lässt sich nicht prüfen. Laut Hersteller sind Freigabeabfragen und ein Notausschalter standardmäßig aktiv. Lassen Sie sie an, beginnen Sie mit einem unkritischen Ordner und beachten Sie, dass der Windows-Installer unsigniert ist.',
+          },
+          {
+            q: 'Wie viel RAM braucht Skales?',
+            a: 'Laut Hersteller belegt die App etwa 300 MB RAM und braucht keine GPU. Lokale Modelle brauchen mehr, je nach gewähltem Modell.',
+          },
+          {
+            q: 'Kann Skales Bilder erzeugen?',
+            a: 'Laut Hersteller ja: Das Studio erzeugt Bilder, Video, Sprache, Musik und Design-Entwürfe über Cloud-Dienste oder ein lokales ComfyUI. PromptQuorum hat die Ergebnisse nicht getestet.',
+          },
         ],
       },
       verdict: {
@@ -559,24 +588,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Fazit',
         content: [
           '**Skales ist einen Blick wert, wenn Sie eine Agent-App auf eigenen Geräten wollen, in der Sie das Modell wählen, und Closed-Source-Software akzeptieren.**',
-          'Auf dem Papier deckt es viel ab: Installer für fünf Plattformen, einen kostenlosen Tarif für kleine Unternehmen, lokale Datenspeicherung, Optionen für lokale Modelle, standardmäßig aktive Freigabeabfragen und eine aktive Release-Historie mit Version 12.9.65 vom 10. November 2026.',
-          'Die Abstriche sind real. Der Code lässt sich nicht prüfen, der Windows-Installer ist unsigniert, Scout ist Beta, und die Zahlen des Herstellers widersprechen sich. PromptQuorum hat die App nicht getestet. Probieren Sie sie an einem unkritischen Ordner aus, lassen Sie die Freigabeabfragen an und prüfen Sie, welcher Anbieter Ihre Eingaben erhält, bevor Sie sich darauf verlassen.',
+          'Auf dem Papier deckt es viel ab: Installer für fünf Plattformen, einen kostenlosen Tarif für kleine Unternehmen, lokale Datenspeicherung, Optionen für lokale Modelle, standardmäßig aktive Freigabeabfragen und eine aktive Release-Historie mit Version 12.9.70 vom 24. November 2026.',
+          'Die Abstriche sind real. Der Code lässt sich nicht prüfen, der Windows-Installer ist unsigniert, Scout hat die Beta erst kürzlich verlassen, und die Zahlen des Herstellers widersprechen sich. PromptQuorum hat die App nicht getestet. Probieren Sie sie an einem unkritischen Ordner aus, lassen Sie die Freigabeabfragen an und prüfen Sie, welcher Anbieter Ihre Eingaben erhält, bevor Sie sich darauf verlassen.',
         ],
       },
       sources: {
         id: 'sources',
         title: 'Quellen',
         items: [
-          '[Skales-Website](https://skales.app) — Beschreibung des Herstellers zu Agent, Zielen, Studio, Scout und Sprache, geprüft am 17. November 2026.',
-          '[Download-Seite](https://skales.app/download/) — Installer je Betriebssystem, Systemanforderungen und Hinweise zum ersten Start, geprüft am 17. November 2026.',
-          '[Modelle-Seite](https://skales.app/models/) — Skales IQ, Skales Local und Anbieterliste, geprüft am 17. November 2026.',
-          '[Mobil-Seite](https://skales.app/mobile/) — Android- und iOS-App, eigenständiger und gekoppelter Betrieb, geprüft am 17. November 2026.',
-          '[Lizenzseite](https://skales.app/licence/) — End User Licence Agreement 1.3, geprüft am 17. November 2026.',
-          '[Datenschutzhinweis](https://skales.app/privacy/) — Verantwortlicher, Datenwege, Skales IQ und Relay, geprüft am 17. November 2026.',
-          '[Impressum](https://skales.app/imprint/) — Hersteller, Einzelunternehmen in Wien, geprüft am 17. November 2026.',
-          '[Skales-GitHub-Repository](https://github.com/skalesapp/skales) — README, Lizenzgeschichte, Anlagedatum des Repositorys und Sternezahl, geprüft am 17. November 2026.',
-          '[Release v12.9.65](https://github.com/skalesapp/skales/releases/tag/v12.9.65) — neueste Version, Datum und Installationsdateien, geprüft am 17. November 2026.',
-          '[Skales im App Store](https://apps.apple.com/us/app/skales/id6763328966) — iOS-Eintrag, geprüft am 17. November 2026.',
+          '[Skales-Website](https://skales.app) — Beschreibung des Herstellers zu Agent, Zielen, Studio, Scout und Sprache, geprüft am 19. Dezember 2026.',
+          '[Download-Seite](https://skales.app/download/) — Installer je Betriebssystem, Systemanforderungen und Hinweise zum ersten Start, geprüft am 19. Dezember 2026.',
+          '[Modelle-Seite](https://skales.app/models/) — Skales IQ, Skales Local und Anbieterliste, geprüft am 19. Dezember 2026.',
+          '[Mobil-Seite](https://skales.app/mobile/) — Android- und iOS-App, eigenständiger und gekoppelter Betrieb, geprüft am 19. Dezember 2026.',
+          '[Lizenzseite](https://skales.app/licence/) — End User Licence Agreement 1.3, geprüft am 19. Dezember 2026.',
+          '[Datenschutzhinweis](https://skales.app/privacy/) — Verantwortlicher, Datenwege, Skales IQ und Relay, geprüft am 19. Dezember 2026.',
+          '[Impressum](https://skales.app/imprint/) — Hersteller, Einzelunternehmen in Wien, geprüft am 19. Dezember 2026.',
+          '[Skales-GitHub-Repository](https://github.com/skalesapp/skales) — README, Lizenzgeschichte, Anlagedatum des Repositorys und Sternezahl, geprüft am 19. Dezember 2026.',
+          '[Release v12.9.70](https://github.com/skalesapp/skales/releases/tag/v12.9.70) — neueste Version, Datum und Installationsdateien, geprüft am 19. Dezember 2026.',
+          '[Skales im App Store](https://apps.apple.com/us/app/skales/id6763328966) — iOS-Eintrag, geprüft am 19. Dezember 2026.',
+          '[Skales bei Google Play](https://play.google.com/store/apps/details?id=app.skales.mobile) — Android-Eintrag und Datensicherheit, geprüft am 19. Dezember 2026.',
         ],
       },
       relatedReading: {
@@ -596,14 +626,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-17',
-    dateModified: '2026-11-17',
-    next_refresh_due: '2027-05-18',
+    dateModified: '2026-12-19',
+    next_refresh_due: '2027-06-19',
     theme: 'Local AI Agents & Tool Use',
     heroImage: '/images/skales-review-hero-es.webp',
     title: 'Reseña de Skales: agente de IA con tu clave o modelos locales',
     seoTitle: 'Reseña de Skales: agente de IA con tu clave o local',
     intro:
-      'Skales es una app de escritorio y móvil que funciona como agente de IA: le das un objetivo, una tarea de programación o una petición de voz, y ejecuta los pasos con sus propias herramientas, pidiendo aprobación antes de las acciones arriesgadas. La crea Mario Simic, autónomo en Viena, Austria. Esta reseña se basa en el sitio web del creador, el repositorio de distribución en GitHub, las páginas de licencia y privacidad y los archivos de la versión, comprobados el 17 de noviembre de 2026. PromptQuorum no ha instalado ni probado la app.',
+      'Skales es una app de escritorio y móvil que funciona como agente de IA: le das un objetivo, una tarea de programación o una petición de voz, y ejecuta los pasos con sus propias herramientas, pidiendo aprobación antes de las acciones arriesgadas. La crea Mario Simic, autónomo en Viena, Austria. Esta reseña se basa en el sitio web del creador, el repositorio de distribución en GitHub, las páginas de licencia y privacidad y los archivos de la versión, comprobados el 19 de diciembre de 2026. PromptQuorum no ha instalado ni probado la app.',
     metaDescription:
       'Skales es una app de agente de IA propietaria para Windows, Mac, Linux, Android e iOS. Reseña de instalación, modelos, privacidad y licencia.',
     twitterDescription:
@@ -624,20 +654,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     leadAnswerBlock:
-      '**Skales es una app de agente de IA propietaria para Windows, macOS, Linux, Android e iOS que guarda sus datos en tu dispositivo y te deja elegir el modelo: tu propia clave de proveedor, un modelo de prueba gratuito o un modelo local.** Es gratis para uso privado, educación y empresas de hasta dos personas. El código fuente no está publicado, así que sus avisos de aprobación y sus afirmaciones de privacidad no pueden auditarse de forma independiente.',
+      '**Skales es una app de agente de IA propietaria para escritorio y móvil que guarda los datos en tu dispositivo y funciona con tu clave, una prueba o modelos locales.** Gratis para uso privado y empresas de hasta dos personas. Código cerrado: sus protecciones no pueden auditarse.',
     quickAnswerTop: {
       es: {
         question: '¿Qué es Skales y para quién es?',
         answer:
           'Skales es una app de agente de IA que planifica y ejecuta tareas de varios pasos en tu ordenador o móvil, con el modelo que elijas. Encaja con quien quiere un solo agente para chat, programación y objetivos en segundo plano y acepta software de código cerrado.',
         bullets: [
-          'Versión 12.9.65, publicada el 10 de noviembre de 2026; sin aviso de proyecto abandonado.',
+          'Versión 12.9.70, publicada el 24 de noviembre de 2026; sin aviso de proyecto abandonado.',
           'Instaladores: .exe, .dmg, .deb y AppImage, más apps en Google Play y App Store.',
           'Modelos: un modelo de prueba gratuito, tus propias claves de proveedor, Skales Local, Ollama o LM Studio.',
           'Licencia: Skales End User Licence Agreement 1.3, gratis hasta dos personas.',
           'Creador: un autónomo en Viena, Austria.',
         ],
-        updatedDate: '2026-11',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -690,8 +720,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Resumen general',
         content: [
           '**Skales es un marco de agente: una app de escritorio y móvil que dota a un modelo de IA de herramientas, memoria, planificación y avisos de aprobación.**',
-          `Skales la crea Mario Simic, que según el aviso legal opera como autónomo bajo el nombre Skales en Viena, Austria. El repositorio de GitHub se creó el 8 de marzo de 2026 y muestra ${ST.es('skales')} estrellas. La versión 12.9.65 es la más reciente, publicada el 10 de noviembre de 2026, de modo que el desarrollo continúa y no se aplica ningún aviso de proyecto abandonado.`,
-          'Según el creador, escribes un objetivo con /goal y Skales planifica los pasos y trabaja en ellos en segundo plano. Otras partes que citan el sitio y el README son un modo de código para trabajar dentro de una carpeta, un estudio para imágenes, vídeo y diseño, la superficie de voz Iris con una palabra de activación que se ejecuta en el dispositivo, un Desktop Buddy en tu pantalla y Scout (beta), agentes de larga duración que pueden recibir opcionalmente una máquina virtual propia.',
+          `Skales la crea Mario Simic, que según el aviso legal opera como autónomo bajo el nombre Skales en Viena, Austria. El repositorio de GitHub se creó el 8 de marzo de 2026 y muestra ${ST.es('skales')} estrellas. La versión 12.9.70 es la más reciente, publicada el 24 de noviembre de 2026, de modo que el desarrollo continúa y no se aplica ningún aviso de proyecto abandonado.`,
+          'Según el creador, escribes un objetivo con /goal y Skales planifica los pasos y trabaja en ellos en segundo plano. Otras partes que citan el sitio y el README son un modo de código para trabajar dentro de una carpeta, un estudio para imágenes, vídeo y diseño, la superficie de voz Iris con una palabra de activación que se ejecuta en el dispositivo, un Desktop Buddy en tu pantalla y Scout, agentes de larga duración que pueden recibir opcionalmente una máquina virtual propia. Según las notas de la versión 12.9.70, Scout ha salido de la beta.',
           'Skales Mobile es una app aparte para Android e iOS. El creador dice que funciona por sí sola o se empareja con el escritorio mediante un relé cifrado de extremo a extremo. El sitio describe además servidores MCP, importación de Agent Skills y un DevKit que es un repositorio aparte con licencia MIT.',
           'Son descripciones del creador. PromptQuorum no ha ejecutado Skales y no ha medido su fiabilidad, velocidad ni calidad de resultados.',
         ],
@@ -701,7 +731,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Cómo conseguirla',
         content: [
           '**Skales se instala como una app normal: instaladores por sistema operativo desde la página de descargas del creador, sin terminal.**',
-          'El creador dice que la compilación de Windows no está firmada con certificado de código, por lo que Windows SmartScreen muestra un aviso una sola vez. La de macOS se describe como firmada con un Apple Developer ID y notarizada. La versión v12.9.65 en GitHub lista los mismos tipos de instalador que la página de descargas.',
+          'El creador dice que la compilación de Windows no está firmada con certificado de código, por lo que Windows SmartScreen muestra un aviso una sola vez. La de macOS se describe como firmada con un Apple Developer ID y notarizada. La versión v12.9.70 en GitHub lista los mismos tipos de instalador que la página de descargas.',
         ],
         columns: ['Plataforma', 'Cómo conseguirla'],
         rows: [
@@ -727,7 +757,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Elemento': 'RAM en uso', 'Cifra indicada': 'Unos 300 MB en uso normal (página de descargas)' },
           { 'Elemento': 'GPU', 'Cifra indicada': 'No necesaria para la app (página de descargas)' },
           { 'Elemento': 'Sistema operativo', 'Cifra indicada': 'Windows 10/11 de 64 bits; macOS 11+; Linux x64' },
-          { 'Elemento': 'Móvil', 'Cifra indicada': 'Android 10+; iOS 16+' },
+          { 'Elemento': 'Móvil', 'Cifra indicada': 'Android 10+; iOS 16+ (App Store: 15.1+)' },
           { 'Elemento': 'Máquina virtual de Scout', 'Cifra indicada': 'Unas 2 CPU, 2 GB de memoria, 12 GB de disco' },
           { 'Elemento': 'Red', 'Cifra indicada': 'Los proveedores en la nube necesitan internet; los locales, no' },
         ],
@@ -741,12 +771,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Objetivos: /goal inicia trabajo de varios pasos que continúa en segundo plano, con programaciones y avisos de aprobación activados por defecto.',
-          'El modo de código y la ventana Skales Code vinculan un chat a una carpeta, con modos Plan, Code y Auto, revisión de cambios bloque por bloque y git dentro de la ventana.',
+          'El modo de código y la ventana Skales Code vinculan un chat a una carpeta, con modos Plan, Code, Edits y Auto, revisión de cambios bloque por bloque y git dentro de la ventana.',
           'Elección de modelo: la prueba Skales IQ, tus propias claves de muchos proveedores, inicio de sesión con una suscripción de ChatGPT, Ollama, LM Studio, KoboldCpp, vLLM y endpoints propios.',
           'Skales Local: un servidor de inferencia integrado con un catálogo seleccionado de modelos de texto, visión, voz e imagen que se ejecutan en tu hardware.',
           'Studio: imágenes, vídeo, voz, música y borradores de diseño, mediante servicios en la nube o un ComfyUI local.',
           'Superficie de voz Iris: palabra de activación en el dispositivo, con las mismas herramientas que un turno de chat.',
-          'Scout (beta): agentes de larga duración que pueden ejecutarse en su propia máquina virtual, que puedes observar y de la que puedes tomar el control.',
+          'Scout: agentes de larga duración que pueden ejecutarse en su propia máquina virtual, que puedes observar y de la que puedes tomar el control. Un ajuste fija Asks first, Balanced o Auto; según el creador, enviar, borrar, pagar y usar accesos de la bóveda siempre piden permiso.',
+          'Control de costes: según el creador, un precio acumulado por conversación y un tope opcional en el que Skales se detiene y pregunta si continuar.',
           'Integraciones: WordPress, calendarios, correo, Notion, GitHub, Telegram, Discord, WhatsApp, Slack, Signal, Home Assistant, servidores MCP y Agent Skills (SKILL.md).',
           'Extras: complementos de Office, una extensión de Chrome y un importador de datos de ChatGPT, Claude, OpenClaw y Hermes Agent.',
         ],
@@ -760,6 +791,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Lo que sí sale del dispositivo: la comprobación de actualizaciones (cada cuatro horas en el escritorio) envía el nombre del programa, la versión, el sistema operativo, la arquitectura, el identificador de compilación y el resultado de una comprobación de integridad, y los informes de errores solo salen cuando tú los envías. Las estadísticas de uso y el feed público Discover son opcionales y están desactivados por defecto. El relé que se usa para emparejar el móvil cifra los mensajes de extremo a extremo, pero puede ver nombres e identificadores de dispositivo, horas de conexión y tamaños de mensaje.',
           'La prueba Skales IQ es la única vía de modelo que pasa por el creador. El aviso dice que guarda tu dirección de correo y identificadores con hash, reenvía las peticiones a OpenRouter, Inc., en Estados Unidos, con una instrucción de cero retención de datos, y no guarda prompts ni respuestas. Con tu propia clave, las peticiones van de tu dispositivo directamente a ese proveedor.',
           'El README añade un Modo de privacidad que mantiene la memoria fuera de los prompts enviados a modelos en la nube. PromptQuorum no inspeccionó el tráfico de red y no ha verificado ninguna de estas afirmaciones.',
+          '**El acceso remoto está desactivado por defecto.** Según el creador, activarlo en Settings, Security hace que Skales sea accesible por tu red o Tailscale, protegido por un token de acceso y, si quieres, un código de seis dígitos de autenticador para sesiones de navegador. Déjalo apagado si no lo necesitas, no lo expongas a internet y genera un token nuevo si se filtra un enlace.',
         ],
       },
       license: {
@@ -767,7 +799,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Licencia y coste',
         content: [
           '**Skales es software propietario bajo el Skales End User Licence Agreement, gratis para uso privado, educación y empresas de hasta dos personas.**',
-          'La versión 1.3 del acuerdo, del 9 de noviembre de 2026, dice que Skales no es de código abierto ni de código disponible. Los equipos más grandes, las empresas y los organismos públicos necesitan una licencia comercial por escrito tras 30 días de evaluación, y el alojamiento o la marca blanca requieren un acuerdo aparte. Según el README, las versiones hasta la 12.9.27 se suministraron bajo la Business Source License 1.1.',
+          'La versión 1.3 del acuerdo, del 9 de noviembre de 2026, dice que Skales no es de código abierto ni de código disponible. Los equipos más grandes, las empresas y los organismos públicos necesitan una licencia comercial por escrito tras 30 días de evaluación, y el alojamiento o la marca blanca requieren un acuerdo aparte. Según el README, las versiones hasta la 12.9.27 se suministraron bajo la Business Source License 1.1. El acuerdo dice además que entregar tus propios flujos, plugins o automatizaciones a un cliente requiere permiso previo por escrito; basta un correo de Skales.',
           'Las páginas de licencia no publican precio para las licencias comerciales. Los costes del modelo van aparte: pagas a tu propio proveedor o usas la prueba gratuita Skales IQ, cuya cuota no se indica en las fuentes leídas aquí.',
         ],
       },
@@ -792,11 +824,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'No encaja: quien necesite código abierto o una auditoría independiente del código; no hay código publicado.',
           'No encaja: empresas de más de dos personas sin licencia comercial.',
-          'Sin verificar: las cifras del propio creador no coinciden. Los proveedores son 15+ en el README, 26 en la descripción del repositorio y 29 en el sitio; las herramientas integradas son 400+ en el sitio y 260+ en el README.',
+          'Sin verificar: las cifras del propio creador no coinciden. Los proveedores son 15+ en el README, 26 en la descripción del repositorio y 29 en el sitio; las herramientas integradas son 400+ en el sitio y 260+ en el README. Las herramientas nativas del móvil son 289 en el sitio y 62 en el README.',
           'Sin verificar: la firma y notarización en macOS y el resultado del análisis antivirus de la página de descargas son afirmaciones del creador; el instalador de Windows no está firmado.',
-          'Sin verificar: Scout está marcado como beta y no se probó el aislamiento de su máquina virtual.',
+          'Sin verificar: las notas de la versión dicen que Scout salió de la beta, pero la descripción de Google Play aún lo llama beta; no se probó el aislamiento de su máquina virtual.',
           'Sin verificar: los avisos de aprobación, el sandbox de archivos y las afirmaciones de privacidad no se probaron, y al ser código cerrado no pueden comprobarse en el código.',
-          'Sin verificar: la ficha de Google Play solo se muestra con JavaScript y no se leyó; la ficha de App Store solo se vio por su título.',
+          'Sin verificar: la nota de seguridad de datos de Google Play (no se comparten datos con terceros) la declara el desarrollador, y App Store indica iOS 15.1 o posterior mientras el sitio dice iOS 16+.',
           'Sin verificar: las cifras de instalaciones, países y descargas de la página de inicio, y si los modelos de Skales Local bastan para trabajo de agente; no se ejecutaron pruebas comparativas.',
         ],
       },
@@ -840,6 +872,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: '¿Qué pasa cuando se agota el modelo de prueba gratuito?',
             a: 'El sitio dice que puedes pegar tu propia clave de proveedor o cambiar a un modelo local y seguir sin coste por parte de Skales. El tamaño de la cuota de prueba no se indica en las fuentes leídas aquí.',
           },
+          {
+            q: '¿Es seguro usar Skales?',
+            a: 'PromptQuorum no lo ha probado y el código cerrado no puede auditarse. El creador dice que los avisos de aprobación y un interruptor de parada vienen activados. Mantenlos, empieza con una carpeta no sensible y recuerda que el instalador de Windows no está firmado.',
+          },
+          {
+            q: '¿Cuánta RAM necesita Skales?',
+            a: 'Según el creador, la app usa unos 300 MB de RAM y no necesita GPU. Los modelos locales piden más, según el modelo elegido.',
+          },
+          {
+            q: '¿Puede Skales crear imágenes?',
+            a: 'Según el creador, sí: su Studio genera imágenes, vídeo, voz, música y bocetos de diseño mediante servicios en la nube o un ComfyUI local. PromptQuorum no ha probado los resultados.',
+          },
         ],
       },
       verdict: {
@@ -847,24 +891,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Veredicto',
         content: [
           '**Skales merece una mirada si quieres una app de agente en tus propios dispositivos donde elijas el modelo, y aceptas software de código cerrado.**',
-          'Sobre el papel cubre mucho: instaladores para cinco plataformas, un nivel gratuito para pequeñas empresas, almacenamiento local de datos, opciones de modelos locales, avisos de aprobación activados por defecto y un historial de versiones activo, con la 12.9.65 del 10 de noviembre de 2026.',
-          'Las contrapartidas son reales. El código no puede auditarse, el instalador de Windows no está firmado, Scout está en beta y las cifras del propio creador no coinciden. PromptQuorum no ha probado la app. Pruébala en una carpeta no sensible, mantén activados los avisos de aprobación y comprueba qué proveedor recibe tus prompts antes de depender de ella.',
+          'Sobre el papel cubre mucho: instaladores para cinco plataformas, un nivel gratuito para pequeñas empresas, almacenamiento local de datos, opciones de modelos locales, avisos de aprobación activados por defecto y un historial de versiones activo, con la 12.9.70 del 24 de noviembre de 2026.',
+          'Las contrapartidas son reales. El código no puede auditarse, el instalador de Windows no está firmado, Scout salió de la beta hace muy poco y las cifras del propio creador no coinciden. PromptQuorum no ha probado la app. Pruébala en una carpeta no sensible, mantén activados los avisos de aprobación y comprueba qué proveedor recibe tus prompts antes de depender de ella.',
         ],
       },
       sources: {
         id: 'sources',
         title: 'Fuentes',
         items: [
-          '[Sitio web de Skales](https://skales.app) — descripción del creador sobre el agente, los objetivos, Studio, Scout y la voz, comprobado el 17 de noviembre de 2026.',
-          '[Página de descargas](https://skales.app/download/) — instaladores por sistema operativo, requisitos del sistema y notas del primer arranque, comprobado el 17 de noviembre de 2026.',
-          '[Página de modelos](https://skales.app/models/) — Skales IQ, Skales Local y lista de proveedores, comprobado el 17 de noviembre de 2026.',
-          '[Página móvil](https://skales.app/mobile/) — app para Android e iOS, modos independiente y emparejado, comprobado el 17 de noviembre de 2026.',
-          '[Página de licencia](https://skales.app/licence/) — End User Licence Agreement 1.3, comprobado el 17 de noviembre de 2026.',
-          '[Aviso de privacidad](https://skales.app/privacy/) — responsable, vías de datos, Skales IQ y relé, comprobado el 17 de noviembre de 2026.',
-          '[Aviso legal](https://skales.app/imprint/) — creador, autónomo en Viena, comprobado el 17 de noviembre de 2026.',
-          '[Repositorio de Skales en GitHub](https://github.com/skalesapp/skales) — README, historial de licencias, fecha de creación del repositorio y número de estrellas, comprobado el 17 de noviembre de 2026.',
-          '[Versión v12.9.65](https://github.com/skalesapp/skales/releases/tag/v12.9.65) — última versión, fecha y archivos de instalación, comprobado el 17 de noviembre de 2026.',
-          '[Skales en App Store](https://apps.apple.com/us/app/skales/id6763328966) — ficha de iOS, comprobado el 17 de noviembre de 2026.',
+          '[Sitio web de Skales](https://skales.app) — descripción del creador sobre el agente, los objetivos, Studio, Scout y la voz, comprobado el 19 de diciembre de 2026.',
+          '[Página de descargas](https://skales.app/download/) — instaladores por sistema operativo, requisitos del sistema y notas del primer arranque, comprobado el 19 de diciembre de 2026.',
+          '[Página de modelos](https://skales.app/models/) — Skales IQ, Skales Local y lista de proveedores, comprobado el 19 de diciembre de 2026.',
+          '[Página móvil](https://skales.app/mobile/) — app para Android e iOS, modos independiente y emparejado, comprobado el 19 de diciembre de 2026.',
+          '[Página de licencia](https://skales.app/licence/) — End User Licence Agreement 1.3, comprobado el 19 de diciembre de 2026.',
+          '[Aviso de privacidad](https://skales.app/privacy/) — responsable, vías de datos, Skales IQ y relé, comprobado el 19 de diciembre de 2026.',
+          '[Aviso legal](https://skales.app/imprint/) — creador, autónomo en Viena, comprobado el 19 de diciembre de 2026.',
+          '[Repositorio de Skales en GitHub](https://github.com/skalesapp/skales) — README, historial de licencias, fecha de creación del repositorio y número de estrellas, comprobado el 19 de diciembre de 2026.',
+          '[Versión v12.9.70](https://github.com/skalesapp/skales/releases/tag/v12.9.70) — última versión, fecha y archivos de instalación, comprobado el 19 de diciembre de 2026.',
+          '[Skales en App Store](https://apps.apple.com/us/app/skales/id6763328966) — ficha de iOS, comprobado el 19 de diciembre de 2026.',
+          '[Skales en Google Play](https://play.google.com/store/apps/details?id=app.skales.mobile) — ficha de Android y seguridad de datos, comprobado el 19 de diciembre de 2026.',
         ],
       },
       relatedReading: {
@@ -884,14 +929,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-17',
-    dateModified: '2026-11-17',
-    next_refresh_due: '2027-05-18',
+    dateModified: '2026-12-19',
+    next_refresh_due: '2027-06-19',
     theme: 'Local AI Agents & Tool Use',
     heroImage: '/images/skales-review-hero-fr.webp',
     title: 'Test de Skales : agent IA avec votre clé ou des modèles locaux',
     seoTitle: 'Test de Skales : agent IA avec votre clé ou en local',
     intro:
-      'Skales est une application de bureau et mobile qui fonctionne comme un agent IA : vous lui donnez un objectif, une tâche de programmation ou une demande vocale, et il exécute les étapes avec ses propres outils, en demandant votre accord avant les actions risquées. Elle est éditée par Mario Simic, entrepreneur individuel à Vienne, en Autriche. Ce test s\'appuie sur le site de l\'éditeur, le dépôt de distribution GitHub, les pages de licence et de confidentialité et les fichiers de la version, vérifiés le 17 novembre 2026. PromptQuorum n\'a ni installé ni testé l\'application.',
+      'Skales est une application de bureau et mobile qui fonctionne comme un agent IA : vous lui donnez un objectif, une tâche de programmation ou une demande vocale, et il exécute les étapes avec ses propres outils, en demandant votre accord avant les actions risquées. Elle est éditée par Mario Simic, entrepreneur individuel à Vienne, en Autriche. Ce test s\'appuie sur le site de l\'éditeur, le dépôt de distribution GitHub, les pages de licence et de confidentialité et les fichiers de la version, vérifiés le 19 décembre 2026. PromptQuorum n\'a ni installé ni testé l\'application.',
     metaDescription:
       'Skales est une application d\'agent IA propriétaire pour Windows, Mac, Linux, Android et iOS. Test de l\'installation, des modèles et de la licence.',
     twitterDescription:
@@ -912,20 +957,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     leadAnswerBlock:
-      '**Skales est une application d\'agent IA propriétaire pour Windows, macOS, Linux, Android et iOS qui garde ses données sur votre appareil et vous laisse choisir le modèle : votre propre clé de fournisseur, un modèle d\'essai gratuit ou un modèle local.** Elle est gratuite pour un usage privé, l\'enseignement et les entreprises de deux personnes au plus. Le code source n\'est pas publié : ses demandes d\'approbation et ses déclarations de confidentialité ne peuvent donc pas être auditées de façon indépendante.',
+      '**Skales est une application d\'agent IA propriétaire pour ordinateur et téléphone qui garde les données sur l\'appareil et utilise votre clé, un essai ou des modèles locaux.** Gratuite pour l\'usage privé et les entreprises de deux personnes au plus. Code fermé : ses protections ne sont pas auditables.',
     quickAnswerTop: {
       fr: {
         question: 'Qu\'est-ce que Skales et à qui s\'adresse-t-il ?',
         answer:
           'Skales est une application d\'agent IA qui planifie et exécute des tâches en plusieurs étapes sur votre ordinateur ou votre téléphone, avec le modèle de votre choix. Elle convient à ceux qui veulent un seul agent pour le chat, la programmation et les objectifs en arrière-plan et qui acceptent un logiciel à code fermé.',
         bullets: [
-          'Version 12.9.65, publiée le 10 novembre 2026 ; pas d\'avertissement de projet abandonné.',
+          'Version 12.9.70, publiée le 24 novembre 2026 ; pas d\'avertissement de projet abandonné.',
           'Installateurs : .exe, .dmg, .deb et AppImage, plus des applications sur Google Play et l\'App Store.',
           'Modèles : un modèle d\'essai gratuit, vos propres clés de fournisseur, Skales Local, Ollama ou LM Studio.',
           'Licence : Skales End User Licence Agreement 1.3, gratuite jusqu\'à deux personnes.',
           'Éditeur : une entreprise individuelle à Vienne, en Autriche.',
         ],
-        updatedDate: '2026-11',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -978,8 +1023,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Vue d\'ensemble',
         content: [
           '**Skales est un cadre d\'agent : une application de bureau et mobile qui dote un modèle d\'IA d\'outils, de mémoire, de planification et de demandes d\'approbation.**',
-          `Skales est éditée par Mario Simic, qui exerce sous le nom Skales en entreprise individuelle à Vienne, en Autriche, d\'après les mentions légales. Le dépôt GitHub a été créé le 8 mars 2026 et affiche ${ST.fr('skales')} étoiles. La version 12.9.65 est la plus récente, publiée le 10 novembre 2026 : le développement se poursuit et aucun avertissement de projet abandonné ne s\'applique.`,
-          'Selon l\'éditeur, vous saisissez un objectif avec /goal et Skales planifie les étapes et les traite en arrière-plan. D\'autres éléments cités sur le site et dans le README sont un mode Code pour travailler dans un dossier, un Studio pour les images, la vidéo et le design, la surface vocale Iris avec un mot d\'éveil exécuté sur l\'appareil, un Desktop Buddy à l\'écran et Scout (bêta), des agents de longue durée qui peuvent recevoir en option leur propre machine virtuelle.',
+          `Skales est éditée par Mario Simic, qui exerce sous le nom Skales en entreprise individuelle à Vienne, en Autriche, d\'après les mentions légales. Le dépôt GitHub a été créé le 8 mars 2026 et affiche ${ST.fr('skales')} étoiles. La version 12.9.70 est la plus récente, publiée le 24 novembre 2026 : le développement se poursuit et aucun avertissement de projet abandonné ne s\'applique.`,
+          'Selon l\'éditeur, vous saisissez un objectif avec /goal et Skales planifie les étapes et les traite en arrière-plan. D\'autres éléments cités sur le site et dans le README sont un mode Code pour travailler dans un dossier, un Studio pour les images, la vidéo et le design, la surface vocale Iris avec un mot d\'éveil exécuté sur l\'appareil, un Desktop Buddy à l\'écran et Scout, des agents de longue durée qui peuvent recevoir en option leur propre machine virtuelle. Selon les notes de la version 12.9.70, Scout est sorti de la bêta.',
           'Skales Mobile est une application distincte pour Android et iOS. L\'éditeur indique qu\'elle fonctionne seule ou s\'appaire au bureau via un relais chiffré de bout en bout. Le site décrit aussi des serveurs MCP, l\'import d\'Agent Skills et un DevKit qui est un dépôt distinct sous licence MIT.',
           'Ce sont des descriptions de l\'éditeur. PromptQuorum n\'a pas exécuté Skales et n\'a mesuré ni sa fiabilité, ni sa vitesse, ni la qualité de ses résultats.',
         ],
@@ -989,7 +1034,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Comment l\'obtenir',
         content: [
           '**Skales s\'installe comme une application ordinaire : des installateurs par système depuis la page de téléchargement de l\'éditeur, sans terminal.**',
-          'L\'éditeur indique que la version Windows n\'est pas signée par certificat de code, si bien que Windows SmartScreen affiche un avis une seule fois. La version macOS est décrite comme signée avec un Apple Developer ID et notariée. La version v12.9.65 sur GitHub liste les mêmes types d\'installateurs que la page de téléchargement.',
+          'L\'éditeur indique que la version Windows n\'est pas signée par certificat de code, si bien que Windows SmartScreen affiche un avis une seule fois. La version macOS est décrite comme signée avec un Apple Developer ID et notariée. La version v12.9.70 sur GitHub liste les mêmes types d\'installateurs que la page de téléchargement.',
         ],
         columns: ['Plateforme', 'Comment l\'obtenir'],
         rows: [
@@ -1015,7 +1060,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Élément': 'RAM utilisée', 'Valeur indiquée': 'Environ 300 Mo en usage normal (page de téléchargement)' },
           { 'Élément': 'GPU', 'Valeur indiquée': 'Non requis pour l\'application (page de téléchargement)' },
           { 'Élément': 'Système', 'Valeur indiquée': 'Windows 10/11 64 bits ; macOS 11+ ; Linux x64' },
-          { 'Élément': 'Téléphone', 'Valeur indiquée': 'Android 10+ ; iOS 16+' },
+          { 'Élément': 'Téléphone', 'Valeur indiquée': 'Android 10+ ; iOS 16+ (App Store : 15.1+)' },
           { 'Élément': 'Machine virtuelle Scout', 'Valeur indiquée': 'Environ 2 CPU, 2 Go de mémoire, 12 Go de disque' },
           { 'Élément': 'Réseau', 'Valeur indiquée': 'Les fournisseurs cloud demandent internet ; les modèles locaux, non' },
         ],
@@ -1029,12 +1074,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Objectifs : /goal lance un travail en plusieurs étapes qui se poursuit en arrière-plan, avec des planifications et des demandes d\'approbation activées par défaut.',
-          'Le mode Code et la fenêtre Skales Code lient une conversation à un dossier, avec les modes Plan, Code et Auto, une relecture des changements bloc par bloc et git dans la fenêtre.',
+          'Le mode Code et la fenêtre Skales Code lient une conversation à un dossier, avec les modes Plan, Code, Edits et Auto, une relecture des changements bloc par bloc et git dans la fenêtre.',
           'Choix du modèle : l\'essai Skales IQ, vos propres clés pour de nombreux fournisseurs, connexion avec un abonnement ChatGPT, Ollama, LM Studio, KoboldCpp, vLLM et points d\'accès personnalisés.',
           'Skales Local : un serveur d\'inférence intégré avec un catalogue sélectionné de modèles de texte, de vision, de voix et d\'image qui tournent sur votre matériel.',
           'Studio : images, vidéo, voix, musique et ébauches de design, via des services cloud ou un ComfyUI local.',
           'Surface vocale Iris : mot d\'éveil sur l\'appareil, avec les mêmes outils qu\'un tour de conversation.',
-          'Scout (bêta) : des agents de longue durée qui peuvent tourner dans leur propre machine virtuelle, que vous pouvez observer et dont vous pouvez prendre la main.',
+          'Scout : des agents de longue durée qui peuvent tourner dans leur propre machine virtuelle, que vous pouvez observer et dont vous pouvez prendre la main. Un réglage choisit Asks first, Balanced ou Auto ; selon l\'éditeur, envoyer, supprimer, payer et les identifiants du coffre demandent toujours votre accord.',
+          'Maîtrise des coûts : selon l\'éditeur, un prix cumulé par conversation et un plafond facultatif auquel Skales s\'arrête et demande s\'il doit continuer.',
           'Intégrations : WordPress, agendas, e-mail, Notion, GitHub, Telegram, Discord, WhatsApp, Slack, Signal, Home Assistant, serveurs MCP et Agent Skills (SKILL.md).',
           'Extras : compléments Office, une extension Chrome et un outil d\'import des données de ChatGPT, Claude, OpenClaw et Hermes Agent.',
         ],
@@ -1048,6 +1094,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Ce qui quitte l\'appareil : la vérification des mises à jour (toutes les quatre heures sur le bureau) envoie le nom du programme, la version, le système, l\'architecture, l\'identifiant de build et un résultat de contrôle d\'intégrité, et les rapports de bogues ne partent que si vous les envoyez. Les statistiques d\'usage et le fil public Discover sont optionnels et désactivés par défaut. Le relais utilisé pour appairer le téléphone chiffre les messages de bout en bout, mais il voit les noms et identifiants d\'appareils, les heures de connexion et la taille des messages.',
           'L\'essai Skales IQ est le seul chemin de modèle qui passe par l\'éditeur. L\'avis indique qu\'il stocke votre adresse e-mail et des identifiants hachés, transmet les requêtes à OpenRouter, Inc., aux États-Unis, avec une consigne de rétention zéro des données, et ne stocke ni les invites ni les réponses. Avec votre propre clé, les requêtes vont directement de votre appareil à ce fournisseur.',
           'Le README ajoute un mode Confidentialité qui tient la mémoire hors des invites envoyées aux modèles cloud. PromptQuorum n\'a pas inspecté le trafic réseau et n\'a vérifié aucune de ces déclarations.',
+          '**L\'accès à distance est désactivé par défaut.** Selon l\'éditeur, l\'activer dans Settings, Security rend Skales joignable via votre réseau ou Tailscale, protégé par un jeton d\'accès, avec en option un code à six chiffres d\'authentificateur pour les sessions navigateur. Laissez-le désactivé si vous n\'en avez pas besoin, ne l\'exposez pas à internet et créez un nouveau jeton si un lien fuite.',
         ],
       },
       license: {
@@ -1055,7 +1102,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Licence et coût',
         content: [
           '**Skales est un logiciel propriétaire sous le Skales End User Licence Agreement, gratuit pour un usage privé, l\'enseignement et les entreprises de deux personnes au plus.**',
-          'La version 1.3 de l\'accord, datée du 9 novembre 2026, indique que Skales n\'est ni open source ni à code source disponible. Les équipes plus grandes, les entreprises et les organismes publics ont besoin d\'une licence commerciale écrite après 30 jours d\'évaluation, et l\'hébergement ou la marque blanche exigent un accord distinct. Selon le README, les versions jusqu\'à la 12.9.27 étaient fournies sous la Business Source License 1.1.',
+          'La version 1.3 de l\'accord, datée du 9 novembre 2026, indique que Skales n\'est ni open source ni à code source disponible. Les équipes plus grandes, les entreprises et les organismes publics ont besoin d\'une licence commerciale écrite après 30 jours d\'évaluation, et l\'hébergement ou la marque blanche exigent un accord distinct. Selon le README, les versions jusqu\'à la 12.9.27 étaient fournies sous la Business Source License 1.1. L\'accord précise aussi que remettre vos propres workflows, plugins ou automatisations à un client exige une autorisation écrite préalable ; un e-mail de Skales suffit.',
           'Les pages de licence ne publient aucun prix pour les licences commerciales. Les coûts du modèle sont à part : vous payez votre propre fournisseur ou utilisez l\'essai gratuit Skales IQ, dont le quota n\'est pas indiqué dans les sources lues ici.',
         ],
       },
@@ -1080,11 +1127,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Ne convient pas : qui a besoin d\'un code open source ou d\'un audit indépendant du code ; aucun code source n\'est publié.',
           'Ne convient pas : les entreprises de plus de deux personnes sans licence commerciale.',
-          'Non vérifié : les chiffres de l\'éditeur se contredisent. Les fournisseurs sont 15+ dans le README, 26 dans la description du dépôt et 29 sur le site ; les outils intégrés sont 400+ sur le site et 260+ dans le README.',
+          'Non vérifié : les chiffres de l\'éditeur se contredisent. Les fournisseurs sont 15+ dans le README, 26 dans la description du dépôt et 29 sur le site ; les outils intégrés sont 400+ sur le site et 260+ dans le README. Les outils natifs du téléphone sont 289 sur le site et 62 dans le README.',
           'Non vérifié : la signature et la notarisation macOS ainsi que le résultat de l\'analyse antivirus de la page de téléchargement sont des déclarations de l\'éditeur ; l\'installateur Windows n\'est pas signé.',
-          'Non vérifié : Scout est marqué bêta et l\'isolation de sa machine virtuelle n\'a pas été testée.',
+          'Non vérifié : les notes de version disent que Scout est sorti de la bêta, mais la description Google Play le dit encore en bêta ; l\'isolation de sa machine virtuelle n\'a pas été testée.',
           'Non vérifié : les demandes d\'approbation, le bac à sable de fichiers et les déclarations de confidentialité n\'ont pas été testés, et le code fermé empêche de les vérifier dans le code.',
-          'Non vérifié : la fiche Google Play ne s\'affiche qu\'avec JavaScript et n\'a pas été lue ; la fiche de l\'App Store n\'a été vue que par son titre.',
+          'Non vérifié : la déclaration de sécurité des données sur Google Play (aucun partage avec des tiers) émane du développeur, et l\'App Store indique iOS 15.1 ou ultérieur alors que le site dit iOS 16+.',
           'Non vérifié : les chiffres d\'installations, de pays et de téléchargements de la page d\'accueil, et la capacité des modèles de Skales Local à suffire pour un travail d\'agent ; aucun test comparatif n\'a été mené.',
         ],
       },
@@ -1128,6 +1175,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Que se passe-t-il quand le modèle d\'essai gratuit est épuisé ?',
             a: 'Le site indique que vous pouvez coller votre propre clé de fournisseur ou passer à un modèle local et continuer sans frais de la part de Skales. La taille du quota d\'essai n\'est pas indiquée dans les sources lues ici.',
           },
+          {
+            q: 'Skales est-il sûr ?',
+            a: 'PromptQuorum ne l\'a pas testé et le code fermé ne peut pas être audité. L\'éditeur dit que les demandes d\'approbation et un coupe-circuit sont activés par défaut. Gardez-les, commencez par un dossier non sensible et notez que l\'installateur Windows n\'est pas signé.',
+          },
+          {
+            q: 'De combien de RAM Skales a-t-il besoin ?',
+            a: 'Selon l\'éditeur, l\'application utilise environ 300 Mo de RAM et n\'a pas besoin de GPU. Les modèles locaux en demandent davantage, selon le modèle choisi.',
+          },
+          {
+            q: 'Skales peut-il créer des images ?',
+            a: 'Selon l\'éditeur, oui : son Studio produit images, vidéo, voix, musique et maquettes via des services cloud ou un ComfyUI local. PromptQuorum n\'a pas testé les résultats.',
+          },
         ],
       },
       verdict: {
@@ -1135,24 +1194,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Verdict',
         content: [
           '**Skales mérite un coup d\'œil si vous voulez une application d\'agent sur vos propres appareils où vous choisissez le modèle, et acceptez un logiciel à code fermé.**',
-          'Sur le papier, il couvre beaucoup : des installateurs pour cinq plateformes, une offre gratuite pour les petites entreprises, un stockage local des données, des options de modèles locaux, des demandes d\'approbation activées par défaut et un historique de versions actif, avec la 12.9.65 du 10 novembre 2026.',
-          'Les compromis sont réels. Le code ne peut pas être audité, l\'installateur Windows n\'est pas signé, Scout est en bêta et les chiffres de l\'éditeur se contredisent. PromptQuorum n\'a pas testé l\'application. Essayez-la sur un dossier non sensible, gardez les demandes d\'approbation activées et vérifiez quel fournisseur reçoit vos invites avant de vous y fier.',
+          'Sur le papier, il couvre beaucoup : des installateurs pour cinq plateformes, une offre gratuite pour les petites entreprises, un stockage local des données, des options de modèles locaux, des demandes d\'approbation activées par défaut et un historique de versions actif, avec la 12.9.70 du 24 novembre 2026.',
+          'Les compromis sont réels. Le code ne peut pas être audité, l\'installateur Windows n\'est pas signé, Scout ne sort de la bêta que depuis peu et les chiffres de l\'éditeur se contredisent. PromptQuorum n\'a pas testé l\'application. Essayez-la sur un dossier non sensible, gardez les demandes d\'approbation activées et vérifiez quel fournisseur reçoit vos invites avant de vous y fier.',
         ],
       },
       sources: {
         id: 'sources',
         title: 'Sources',
         items: [
-          '[Site web de Skales](https://skales.app) — description de l\'éditeur de l\'agent, des objectifs, de Studio, de Scout et de la voix, vérifiée le 17 novembre 2026.',
-          '[Page de téléchargement](https://skales.app/download/) — installateurs par système, configuration requise et notes de premier lancement, vérifiés le 17 novembre 2026.',
-          '[Page des modèles](https://skales.app/models/) — Skales IQ, Skales Local et liste des fournisseurs, vérifiés le 17 novembre 2026.',
-          '[Page mobile](https://skales.app/mobile/) — application Android et iOS, modes autonome et appairé, vérifiés le 17 novembre 2026.',
-          '[Page de licence](https://skales.app/licence/) — End User Licence Agreement 1.3, vérifié le 17 novembre 2026.',
-          '[Avis de confidentialité](https://skales.app/privacy/) — responsable, flux de données, Skales IQ et relais, vérifiés le 17 novembre 2026.',
-          '[Mentions légales](https://skales.app/imprint/) — éditeur, entreprise individuelle à Vienne, vérifiées le 17 novembre 2026.',
-          '[Dépôt GitHub de Skales](https://github.com/skalesapp/skales) — README, historique des licences, date de création du dépôt et nombre d\'étoiles, vérifiés le 17 novembre 2026.',
-          '[Version v12.9.65](https://github.com/skalesapp/skales/releases/tag/v12.9.65) — dernière version, date et fichiers d\'installation, vérifiés le 17 novembre 2026.',
-          '[Skales sur l\'App Store](https://apps.apple.com/us/app/skales/id6763328966) — fiche iOS, vérifiée le 17 novembre 2026.',
+          '[Site web de Skales](https://skales.app) — description de l\'éditeur de l\'agent, des objectifs, de Studio, de Scout et de la voix, vérifiée le 19 décembre 2026.',
+          '[Page de téléchargement](https://skales.app/download/) — installateurs par système, configuration requise et notes de premier lancement, vérifiés le 19 décembre 2026.',
+          '[Page des modèles](https://skales.app/models/) — Skales IQ, Skales Local et liste des fournisseurs, vérifiés le 19 décembre 2026.',
+          '[Page mobile](https://skales.app/mobile/) — application Android et iOS, modes autonome et appairé, vérifiés le 19 décembre 2026.',
+          '[Page de licence](https://skales.app/licence/) — End User Licence Agreement 1.3, vérifié le 19 décembre 2026.',
+          '[Avis de confidentialité](https://skales.app/privacy/) — responsable, flux de données, Skales IQ et relais, vérifiés le 19 décembre 2026.',
+          '[Mentions légales](https://skales.app/imprint/) — éditeur, entreprise individuelle à Vienne, vérifiées le 19 décembre 2026.',
+          '[Dépôt GitHub de Skales](https://github.com/skalesapp/skales) — README, historique des licences, date de création du dépôt et nombre d\'étoiles, vérifiés le 19 décembre 2026.',
+          '[Version v12.9.70](https://github.com/skalesapp/skales/releases/tag/v12.9.70) — dernière version, date et fichiers d\'installation, vérifiés le 19 décembre 2026.',
+          '[Skales sur l\'App Store](https://apps.apple.com/us/app/skales/id6763328966) — fiche iOS, vérifiée le 19 décembre 2026.',
+          '[Skales sur Google Play](https://play.google.com/store/apps/details?id=app.skales.mobile) — fiche Android et sécurité des données, vérifiée le 19 décembre 2026.',
         ],
       },
       relatedReading: {
@@ -1172,14 +1232,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-17',
-    dateModified: '2026-11-17',
-    next_refresh_due: '2027-05-18',
+    dateModified: '2026-12-19',
+    next_refresh_due: '2027-06-19',
     theme: 'Local AI Agents & Tool Use',
     heroImage: '/images/skales-review-hero-ja.webp',
     title: 'Skales レビュー：自分のキーやローカルモデルで使えるAIエージェントアプリ',
     seoTitle: 'Skalesレビュー：自分のキーやローカルで使うAIエージェント',
     intro:
-      'Skalesは、AIエージェントとして動くデスクトップ／スマートフォン用アプリです。目標、コーディング作業、音声での依頼を伝えると、独自のツールで手順を実行し、リスクのある操作の前には承認を求めます。開発者はオーストリア・ウィーンの個人事業主Mario Simic氏です。このレビューは、開発元のウェブサイト、GitHubの配布用リポジトリ、ライセンスとプライバシーのページ、リリースファイルに基づき、2026年11月17日に確認しました。PromptQuorumはこのアプリをインストールも検証もしていません。',
+      'Skalesは、AIエージェントとして動くデスクトップ／スマートフォン用アプリです。目標、コーディング作業、音声での依頼を伝えると、独自のツールで手順を実行し、リスクのある操作の前には承認を求めます。開発者はオーストリア・ウィーンの個人事業主Mario Simic氏です。このレビューは、開発元のウェブサイト、GitHubの配布用リポジトリ、ライセンスとプライバシーのページ、リリースファイルに基づき、2026年12月19日に確認しました。PromptQuorumはこのアプリをインストールも検証もしていません。',
     metaDescription:
       'Skalesは独自ライセンスのAIエージェントアプリ（Windows・Mac・Linux・Android・iOS）。導入、モデル、プライバシー、ライセンスを解説。2人まで無料。',
     twitterDescription:
@@ -1200,20 +1260,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     leadAnswerBlock:
-      '**Skalesは、Windows、macOS、Linux、Android、iOS向けの独自ライセンスのAIエージェントアプリで、データを端末内に保持し、モデルは自分のプロバイダーキー、無料の試用モデル、ローカルモデルから選べます。** 個人利用、教育、2人までの事業者は無料です。ソースコードは公開されていないため、承認ゲートやプライバシーに関する説明を第三者が検証することはできません。',
+      '**Skalesは、デスクトップとスマホ向けの独自ライセンスのAIエージェントアプリで、データを端末に保持し、自分のキー、試用モデル、ローカルモデルで動きます。** 個人利用と2人までの事業者は無料。ソース非公開のため、安全機能は第三者が検証できません。',
     quickAnswerTop: {
       ja: {
         question: 'Skalesとは何で、誰に向いていますか？',
         answer:
           'Skalesは、選んだモデルを使って、パソコンやスマートフォン上で複数ステップの作業を計画・実行するAIエージェントアプリです。チャット、コーディング、バックグラウンドの目標処理を1つのエージェントで行いたく、クローズドソースを許容できる方に向いています。',
         bullets: [
-          'バージョン12.9.65、2026年11月10日リリース。放置プロジェクトの警告なし。',
+          'バージョン12.9.70、2026年11月24日リリース。放置プロジェクトの警告なし。',
           'インストーラー：.exe、.dmg、.deb、AppImage。Google PlayとApp Storeのアプリもあります。',
           'モデル：無料の試用モデル、自分のプロバイダーキー、Skales Local、Ollama、LM Studio。',
           'ライセンス：Skales End User Licence Agreement 1.3。2人まで無料。',
           '提供元：オーストリア・ウィーンの個人事業。',
         ],
-        updatedDate: '2026-11',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1266,8 +1326,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '概要',
         content: [
           '**Skalesはエージェントのハーネスです。AIモデルにツール、メモリ、計画、承認の確認を加えるデスクトップ／スマートフォン用アプリです。**',
-          `Skalesを開発しているのはMario Simic氏で、法的表示（Imprint）によると、ウィーン（オーストリア）でSkalesの名で個人事業を営んでいます。GitHubリポジトリは2026年3月8日に作成され、スターは${ST.ja('skales')}個です。バージョン12.9.65が最新リリースで、2026年11月10日に公開されたため、開発は継続しており、放置プロジェクトの警告は該当しません。`,
-          '開発元によると、/goalで目標を入力すると、Skalesが手順を計画してバックグラウンドで処理します。サイトとREADMEには、フォルダー内で作業するCodeモード、画像・動画・デザインのためのStudio、端末上で動作するウェイクワード付きの音声インターフェースIris、画面上のDesktop Buddy、そして専用の仮想マシンを任意で持てる長期稼働エージェントScout（ベータ）が挙げられています。',
+          `Skalesを開発しているのはMario Simic氏で、法的表示（Imprint）によると、ウィーン（オーストリア）でSkalesの名で個人事業を営んでいます。GitHubリポジトリは2026年3月8日に作成され、スターは${ST.ja('skales')}個です。バージョン12.9.70が最新リリースで、2026年11月24日に公開されたため、開発は継続しており、放置プロジェクトの警告は該当しません。`,
+          '開発元によると、/goalで目標を入力すると、Skalesが手順を計画してバックグラウンドで処理します。サイトとREADMEには、フォルダー内で作業するCodeモード、画像・動画・デザインのためのStudio、端末上で動作するウェイクワード付きの音声インターフェースIris、画面上のDesktop Buddy、そして専用の仮想マシンを任意で持てる長期稼働エージェントScoutが挙げられています。12.9.70のリリースノートでは、Scoutはベータを終えたとされています。',
           'Skales MobileはAndroidとiOS向けの別アプリです。開発元によると、単体でも動作し、エンドツーエンド暗号化のリレー経由でデスクトップとペアリングもできます。サイトにはMCPサーバー、Agent Skillsのインポート、別リポジトリでMITライセンスのDevKitも記載されています。',
           'これらは開発元の説明です。PromptQuorumはSkalesを実行しておらず、信頼性、速度、出力品質を測定していません。',
         ],
@@ -1277,7 +1337,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '入手方法',
         content: [
           '**Skalesは通常のアプリと同じようにインストールできます。開発元のダウンロードページにOSごとのインストーラーがあり、ターミナルは不要です。**',
-          '開発元によると、Windows版はコード署名されていないため、Windows SmartScreenの通知が一度表示されます。macOS版はApple Developer IDで署名され、公証済みと説明されています。GitHubのリリースv12.9.65には、ダウンロードページと同じ種類のインストーラーが掲載されています。',
+          '開発元によると、Windows版はコード署名されていないため、Windows SmartScreenの通知が一度表示されます。macOS版はApple Developer IDで署名され、公証済みと説明されています。GitHubのリリースv12.9.70には、ダウンロードページと同じ種類のインストーラーが掲載されています。',
         ],
         columns: ['プラットフォーム', '入手方法'],
         rows: [
@@ -1303,7 +1363,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '項目': '使用RAM', '記載されている数値': '通常動作で約300 MB（ダウンロードページ）' },
           { '項目': 'GPU', '記載されている数値': 'アプリ本体には不要（ダウンロードページ）' },
           { '項目': 'OS', '記載されている数値': 'Windows 10/11 64ビット、macOS 11以降、Linux x64' },
-          { '項目': 'スマートフォン', '記載されている数値': 'Android 10以降、iOS 16以降' },
+          { '項目': 'スマートフォン', '記載されている数値': 'Android 10以降、iOS 16以降（App Storeは15.1以降）' },
           { '項目': 'Scoutの仮想マシン', '記載されている数値': '約2 CPU、メモリ2 GB、ディスク12 GB' },
           { '項目': 'ネットワーク', '記載されている数値': 'クラウドは接続が必要、ローカルモデルはオフライン可' },
         ],
@@ -1317,12 +1377,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '目標：/goalで複数ステップの作業を開始し、バックグラウンドで継続します。スケジュールと、既定でオンの承認ゲートがあります。',
-          'CodeモードとSkales Codeウィンドウは、チャットをフォルダーに結び付けます。Plan、Code、Autoのモード、変更のハンクごとのレビュー、ウィンドウ内のgitを備えます。',
+          'CodeモードとSkales Codeウィンドウは、チャットをフォルダーに結び付けます。Plan、Code、Edits、Autoのモード、変更のハンクごとのレビュー、ウィンドウ内のgitを備えます。',
           'モデルの選択：Skales IQの試用、多数のプロバイダー用の自分のキー、ChatGPTサブスクリプションでのサインイン、Ollama、LM Studio、KoboldCpp、vLLM、カスタムエンドポイント。',
           'Skales Local：内蔵の推論サーバーと、お使いのハードウェアで動くテキスト、画像認識、音声、画像生成モデルの厳選カタログ。',
           'Studio：画像、動画、音声、音楽、デザイン案。クラウドサービスまたはローカルのComfyUIを利用します。',
           '音声インターフェースIris：端末上で動作するウェイクワードと、チャットと同じツール。',
-          'Scout（ベータ）：専用の仮想マシンで動作でき、その様子を見たり操作を引き継いだりできる長期稼働エージェント。',
+          'Scout：専用の仮想マシンで動作でき、その様子を見たり操作を引き継いだりできる長期稼働エージェント。1つの設定でAsks first、Balanced、Autoを選べます。開発元によると、送信、削除、支払い、Vault内のログイン利用は常に確認されます。',
+          'コスト管理：開発元によると、会話ごとの累計料金が表示され、任意の上限に達するとSkalesが停止して続行するかを尋ねます。',
           '連携：WordPress、カレンダー、メール、Notion、GitHub、Telegram、Discord、WhatsApp、Slack、Signal、Home Assistant、MCPサーバー、Agent Skills（SKILL.md）。',
           'その他：Officeアドイン、Chrome拡張機能、ChatGPT・Claude・OpenClaw・Hermes Agentのデータのインポーター。',
         ],
@@ -1336,6 +1397,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '端末の外に出るもの：更新確認（デスクトップは4時間ごと）はプログラム名、バージョン、OS、アーキテクチャ、ビルド識別子、整合性チェックの結果を送信します。不具合報告は、ユーザーが送信したときだけ送られます。利用統計と公開のDiscoverフィードは任意で、既定ではオフです。スマートフォンのペアリングに使うリレーはメッセージをエンドツーエンドで暗号化しますが、デバイス名と識別子、接続時刻、メッセージサイズは見えます。',
           'Skales IQの試用は、開発元を経由する唯一のモデル経路です。通知によると、メールアドレスとハッシュ化した識別子を保存し、データ保持ゼロの指示を付けて米国のOpenRouter, Inc.へリクエストを転送し、プロンプトと回答は保存しません。自分のキーを使う場合、リクエストは端末からそのプロバイダーへ直接送られます。',
           'READMEには、クラウドモデルに送るプロンプトからメモリを除外するプライバシーモードも記載されています。PromptQuorumはネットワークトラフィックを調べておらず、これらの説明を検証していません。',
+          '**リモートアクセスは既定でオフです。** 開発元によると、Settings、Securityで有効にすると、アクセストークンで保護された状態でネットワークまたはTailscale経由で接続でき、ブラウザーのセッションには6桁の認証アプリコードも任意で使えます。不要ならオフのままにし、インターネットに公開せず、リンクが漏れた場合はトークンを再発行してください。',
         ],
       },
       license: {
@@ -1343,7 +1405,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'ライセンスと費用',
         content: [
           '**Skalesは、Skales End User Licence Agreementに基づく独自ライセンスのソフトウェアで、個人利用、教育、2人までの事業者は無料です。**',
-          '2026年11月9日付の同意書バージョン1.3は、Skalesがオープンソースでもソース公開型でもないとしています。より大きなチーム、企業、公的機関には30日間の評価の後に書面の商用ライセンスが必要で、ホスティングやホワイトラベルには別途契約が必要です。READMEによると、12.9.27までのリリースはBusiness Source License 1.1で提供されていました。',
+          '2026年11月9日付の同意書バージョン1.3は、Skalesがオープンソースでもソース公開型でもないとしています。より大きなチーム、企業、公的機関には30日間の評価の後に書面の商用ライセンスが必要で、ホスティングやホワイトラベルには別途契約が必要です。READMEによると、12.9.27までのリリースはBusiness Source License 1.1で提供されていました。また同意書には、自作のワークフロー、プラグイン、自動化を顧客に渡すには事前の書面による許可が必要とあり、Skalesからのメールで足ります。',
           'ライセンスのページには商用ライセンスの価格が掲載されていません。モデルの費用は別で、ご自身のプロバイダーに支払うか、無料のSkales IQ試用を使います。試用の利用枠は、ここで読んだ情報源には記載がありません。',
         ],
       },
@@ -1368,11 +1430,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '向かない：オープンソースのコードや第三者によるソース監査が必要な方。ソースは公開されていません。',
           '向かない：3人以上で、商用ライセンスのない企業。',
-          '未確認：開発元の数値が食い違っています。プロバイダー数はREADMEで15以上、リポジトリの説明で26、ウェブサイトで29。内蔵ツール数はウェブサイトで400以上、READMEで260以上です。',
+          '未確認：開発元の数値が食い違っています。プロバイダー数はREADMEで15以上、リポジトリの説明で26、ウェブサイトで29。内蔵ツール数はウェブサイトで400以上、READMEで260以上です。スマートフォンのネイティブツール数は、ウェブサイトで289、READMEで62です。',
           '未確認：macOSの署名と公証、およびダウンロードページのウイルススキャン結果は開発元の説明です。Windows版インストーラーは未署名です。',
-          '未確認：Scoutはベータと表示されており、その仮想マシンの分離は検証していません。',
+          '未確認：リリースノートはScoutがベータを終えたとしていますが、Google Playの説明ではまだベータです。仮想マシンの分離は検証していません。',
           '未確認：承認ゲート、ファイルのサンドボックス、プライバシーに関する説明は検証しておらず、ソースが非公開のためコードでは確認できません。',
-          '未確認：Google Playのページは JavaScript でのみ表示されるため読めていません。App Storeのページはタイトルのみ確認しました。',
+          '未確認：Google Playのデータセーフティ（第三者と共有しない）は開発者の申告です。App StoreはiOS 15.1以降、ウェブサイトはiOS 16以降としています。',
           '未確認：ホームページ上のインストール数、国数、ダウンロード数、およびSkales Localのモデルがエージェント作業に十分かどうか。ベンチマークは実施していません。',
         ],
       },
@@ -1416,6 +1478,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: '無料の試用モデルを使い切るとどうなりますか？',
             a: 'サイトによると、自分のプロバイダーキーを貼り付けるかローカルモデルに切り替えれば、Skales側の費用なしで使い続けられます。試用の利用枠の大きさは、ここで読んだ情報源には記載がありません。',
           },
+          {
+            q: 'Skalesは安全ですか？',
+            a: 'PromptQuorumは検証しておらず、非公開のコードは監査できません。開発元は、承認の確認とキルスイッチが既定で有効だとしています。オンのまま、機密性のないフォルダーから始めてください。Windows版インストーラーは未署名です。',
+          },
+          {
+            q: 'Skalesに必要なRAMはどれくらいですか？',
+            a: '開発元の数値では、アプリの使用量は約300MBでGPUは不要です。ローカルモデルには、選ぶモデルに応じてそれ以上が必要です。',
+          },
+          {
+            q: 'Skalesで画像を作れますか？',
+            a: '開発元はできるとしています。Studioはクラウドサービスまたはローカルの ComfyUI を使って画像、動画、音声、音楽、デザイン案を作ります。PromptQuorumは出力を検証していません。',
+          },
         ],
       },
       verdict: {
@@ -1423,24 +1497,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '総評',
         content: [
           '**Skalesは、自分の端末でモデルを選べるエージェントアプリを求め、クローズドソースを許容できる方なら試す価値があります。**',
-          '仕様上は多くをカバーしています。5つのプラットフォーム向けインストーラー、小規模事業者向けの無料枠、ローカルでのデータ保存、ローカルモデルの選択肢、既定でオンの承認確認、そして2026年11月10日のバージョン12.9.65に至る活発なリリース履歴です。',
-          'トレードオフは現実的です。コードは監査できず、Windows版インストーラーは未署名で、Scoutはベータ、開発元自身の数値も食い違っています。PromptQuorumはこのアプリを検証していません。機密性のないフォルダーで試し、承認の確認をオンのままにして、頼る前にどのプロバイダーがプロンプトを受け取るかを確認してください。',
+          '仕様上は多くをカバーしています。5つのプラットフォーム向けインストーラー、小規模事業者向けの無料枠、ローカルでのデータ保存、ローカルモデルの選択肢、既定でオンの承認確認、そして2026年11月24日のバージョン12.9.70に至る活発なリリース履歴です。',
+          'トレードオフは現実的です。コードは監査できず、Windows版インストーラーは未署名で、Scoutはベータを終えたばかりで、開発元自身の数値も食い違っています。PromptQuorumはこのアプリを検証していません。機密性のないフォルダーで試し、承認の確認をオンのままにして、頼る前にどのプロバイダーがプロンプトを受け取るかを確認してください。',
         ],
       },
       sources: {
         id: 'sources',
         title: '出典',
         items: [
-          '[Skalesのウェブサイト](https://skales.app) — エージェント、目標、Studio、Scout、音声に関する開発元の説明。2026年11月17日確認。',
-          '[ダウンロードページ](https://skales.app/download/) — OSごとのインストーラー、システム要件、初回起動時の注意。2026年11月17日確認。',
-          '[モデルのページ](https://skales.app/models/) — Skales IQ、Skales Local、プロバイダー一覧。2026年11月17日確認。',
-          '[モバイルのページ](https://skales.app/mobile/) — AndroidとiOSのアプリ、単体モードとペアリングモード。2026年11月17日確認。',
-          '[ライセンスのページ](https://skales.app/licence/) — End User Licence Agreement 1.3。2026年11月17日確認。',
-          '[プライバシー通知](https://skales.app/privacy/) — 管理者、データ経路、Skales IQ、リレー。2026年11月17日確認。',
-          '[法的表示（Imprint）](https://skales.app/imprint/) — 提供元、ウィーンの個人事業。2026年11月17日確認。',
-          '[SkalesのGitHubリポジトリ](https://github.com/skalesapp/skales) — README、ライセンスの変遷、リポジトリ作成日、スター数。2026年11月17日確認。',
-          '[リリースv12.9.65](https://github.com/skalesapp/skales/releases/tag/v12.9.65) — 最新リリース、日付、インストーラーファイル。2026年11月17日確認。',
-          '[App StoreのSkales](https://apps.apple.com/us/app/skales/id6763328966) — iOS版のページ。2026年11月17日確認。',
+          '[Skalesのウェブサイト](https://skales.app) — エージェント、目標、Studio、Scout、音声に関する開発元の説明。2026年12月19日確認。',
+          '[ダウンロードページ](https://skales.app/download/) — OSごとのインストーラー、システム要件、初回起動時の注意。2026年12月19日確認。',
+          '[モデルのページ](https://skales.app/models/) — Skales IQ、Skales Local、プロバイダー一覧。2026年12月19日確認。',
+          '[モバイルのページ](https://skales.app/mobile/) — AndroidとiOSのアプリ、単体モードとペアリングモード。2026年12月19日確認。',
+          '[ライセンスのページ](https://skales.app/licence/) — End User Licence Agreement 1.3。2026年12月19日確認。',
+          '[プライバシー通知](https://skales.app/privacy/) — 管理者、データ経路、Skales IQ、リレー。2026年12月19日確認。',
+          '[法的表示（Imprint）](https://skales.app/imprint/) — 提供元、ウィーンの個人事業。2026年12月19日確認。',
+          '[SkalesのGitHubリポジトリ](https://github.com/skalesapp/skales) — README、ライセンスの変遷、リポジトリ作成日、スター数。2026年12月19日確認。',
+          '[リリースv12.9.70](https://github.com/skalesapp/skales/releases/tag/v12.9.70) — 最新リリース、日付、インストーラーファイル。2026年12月19日確認。',
+          '[App StoreのSkales](https://apps.apple.com/us/app/skales/id6763328966) — iOS版のページ。2026年12月19日確認。',
+          '[Google PlayのSkales](https://play.google.com/store/apps/details?id=app.skales.mobile) — Android版のページとデータセーフティ。2026年12月19日確認。',
         ],
       },
       relatedReading: {
@@ -1460,14 +1535,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-17',
-    dateModified: '2026-11-17',
-    next_refresh_due: '2027-05-18',
+    dateModified: '2026-12-19',
+    next_refresh_due: '2027-06-19',
     theme: 'Local AI Agents & Tool Use',
     heroImage: '/images/skales-review-hero-pt.webp',
     title: 'Análise do Skales: agente de IA com sua chave ou modelos locais',
     seoTitle: 'Análise do Skales: agente de IA com sua chave ou local',
     intro:
-      'O Skales é um app de desktop e celular que funciona como agente de IA: você dá uma meta, uma tarefa de programação ou um pedido de voz, e ele executa os passos com suas próprias ferramentas, pedindo aprovação antes de ações arriscadas. Ele é feito por Mario Simic, empresário individual em Viena, na Áustria. Esta análise se baseia no site do criador, no repositório de distribuição no GitHub, nas páginas de licença e de privacidade e nos arquivos da versão, verificados em 17 de novembro de 2026. A PromptQuorum não instalou nem testou o app.',
+      'O Skales é um app de desktop e celular que funciona como agente de IA: você dá uma meta, uma tarefa de programação ou um pedido de voz, e ele executa os passos com suas próprias ferramentas, pedindo aprovação antes de ações arriscadas. Ele é feito por Mario Simic, empresário individual em Viena, na Áustria. Esta análise se baseia no site do criador, no repositório de distribuição no GitHub, nas páginas de licença e de privacidade e nos arquivos da versão, verificados em 19 de dezembro de 2026. A PromptQuorum não instalou nem testou o app.',
     metaDescription:
       'O Skales é um app de agente de IA proprietário para Windows, Mac, Linux, Android e iOS. Análise de instalação, modelos, privacidade e licença.',
     twitterDescription:
@@ -1488,20 +1563,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     leadAnswerBlock:
-      '**O Skales é um app de agente de IA proprietário para Windows, macOS, Linux, Android e iOS que mantém seus dados no seu dispositivo e deixa você escolher o modelo: sua própria chave de provedor, um modelo de teste gratuito ou um modelo local.** É gratuito para uso privado, educação e empresas de até duas pessoas. O código-fonte não é publicado, então os avisos de aprovação e as declarações de privacidade não podem ser auditados de forma independente.',
+      '**O Skales é um app de agente de IA proprietário para computador e celular que mantém os dados no dispositivo e usa sua chave, um teste ou modelos locais.** Gratuito para uso privado e empresas de até duas pessoas. Código fechado: as proteções não podem ser auditadas.',
     quickAnswerTop: {
       pt: {
         question: 'O que é o Skales e para quem ele serve?',
         answer:
           'O Skales é um app de agente de IA que planeja e executa tarefas de vários passos no seu computador ou celular, com o modelo que você escolher. Serve para quem quer um único agente para chat, programação e metas em segundo plano e aceita software de código fechado.',
         bullets: [
-          'Versão 12.9.65, lançada em 10 de novembro de 2026; sem aviso de projeto abandonado.',
+          'Versão 12.9.70, lançada em 24 de novembro de 2026; sem aviso de projeto abandonado.',
           'Instaladores: .exe, .dmg, .deb e AppImage, além de apps no Google Play e na App Store.',
           'Modelos: um modelo de teste gratuito, suas próprias chaves de provedor, Skales Local, Ollama ou LM Studio.',
           'Licença: Skales End User Licence Agreement 1.3, gratuita até duas pessoas.',
           'Criador: um empresário individual em Viena, na Áustria.',
         ],
-        updatedDate: '2026-11',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1554,8 +1629,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Visão geral',
         content: [
           '**O Skales é uma estrutura de agente: um app de desktop e celular que dota um modelo de IA de ferramentas, memória, planejamento e avisos de aprovação.**',
-          `O Skales é feito por Mario Simic, que, segundo o aviso legal, atua como empresário individual sob o nome Skales em Viena, na Áustria. O repositório no GitHub foi criado em 8 de março de 2026 e mostra ${ST.pt('skales')} estrelas. A versão 12.9.65 é a mais recente, publicada em 10 de novembro de 2026, então o desenvolvimento continua e nenhum aviso de projeto abandonado se aplica.`,
-          'Segundo o criador, você digita uma meta com /goal e o Skales planeja os passos e trabalha neles em segundo plano. Outras partes citadas no site e no README são um modo Code para trabalhar dentro de uma pasta, um Studio para imagens, vídeo e design, a superfície de voz Iris com uma palavra de ativação que roda no dispositivo, um Desktop Buddy na tela e o Scout (beta), agentes de longa duração que podem receber opcionalmente uma máquina virtual própria.',
+          `O Skales é feito por Mario Simic, que, segundo o aviso legal, atua como empresário individual sob o nome Skales em Viena, na Áustria. O repositório no GitHub foi criado em 8 de março de 2026 e mostra ${ST.pt('skales')} estrelas. A versão 12.9.70 é a mais recente, publicada em 24 de novembro de 2026, então o desenvolvimento continua e nenhum aviso de projeto abandonado se aplica.`,
+          'Segundo o criador, você digita uma meta com /goal e o Skales planeja os passos e trabalha neles em segundo plano. Outras partes citadas no site e no README são um modo Code para trabalhar dentro de uma pasta, um Studio para imagens, vídeo e design, a superfície de voz Iris com uma palavra de ativação que roda no dispositivo, um Desktop Buddy na tela e o Scout, agentes de longa duração que podem receber opcionalmente uma máquina virtual própria. Segundo as notas da versão 12.9.70, o Scout saiu do beta.',
           'O Skales Mobile é um app separado para Android e iOS. O criador diz que ele funciona sozinho ou é pareado com o desktop por um relay com criptografia de ponta a ponta. O site também descreve servidores MCP, importação de Agent Skills e um DevKit que é um repositório separado com licença MIT.',
           'Estas são descrições do criador. A PromptQuorum não executou o Skales e não mediu sua confiabilidade, velocidade nem qualidade de saída.',
         ],
@@ -1565,7 +1640,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Como obter',
         content: [
           '**O Skales se instala como um app comum: instaladores por sistema operacional na página de download do criador, sem terminal.**',
-          'O criador diz que a versão para Windows não tem assinatura de código, então o Windows SmartScreen mostra um aviso uma única vez. A versão para macOS é descrita como assinada com um Apple Developer ID e notarizada. A versão v12.9.65 no GitHub lista os mesmos tipos de instalador da página de download.',
+          'O criador diz que a versão para Windows não tem assinatura de código, então o Windows SmartScreen mostra um aviso uma única vez. A versão para macOS é descrita como assinada com um Apple Developer ID e notarizada. A versão v12.9.70 no GitHub lista os mesmos tipos de instalador da página de download.',
         ],
         columns: ['Plataforma', 'Como obter'],
         rows: [
@@ -1591,7 +1666,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Item': 'RAM em uso', 'Valor informado': 'Cerca de 300 MB em uso normal (página de download)' },
           { 'Item': 'GPU', 'Valor informado': 'Não exigida para o app (página de download)' },
           { 'Item': 'Sistema operacional', 'Valor informado': 'Windows 10/11 64 bits; macOS 11+; Linux x64' },
-          { 'Item': 'Celular', 'Valor informado': 'Android 10+; iOS 16+' },
+          { 'Item': 'Celular', 'Valor informado': 'Android 10+; iOS 16+ (App Store: 15.1+)' },
           { 'Item': 'Máquina virtual do Scout', 'Valor informado': 'Cerca de 2 CPUs, 2 GB de memória, 12 GB de disco' },
           { 'Item': 'Rede', 'Valor informado': 'Provedores na nuvem exigem internet; modelos locais, não' },
         ],
@@ -1605,12 +1680,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Metas: /goal inicia um trabalho de vários passos que continua em segundo plano, com agendamentos e avisos de aprovação ligados por padrão.',
-          'O modo Code e a janela Skales Code vinculam um chat a uma pasta, com os modos Plan, Code e Auto, revisão das alterações bloco a bloco e git dentro da janela.',
+          'O modo Code e a janela Skales Code vinculam um chat a uma pasta, com os modos Plan, Code, Edits e Auto, revisão das alterações bloco a bloco e git dentro da janela.',
           'Escolha de modelo: o teste Skales IQ, suas próprias chaves de muitos provedores, login com uma assinatura do ChatGPT, Ollama, LM Studio, KoboldCpp, vLLM e endpoints próprios.',
           'Skales Local: um servidor de inferência embutido com um catálogo selecionado de modelos de texto, visão, fala e imagem que rodam no seu hardware.',
           'Studio: imagens, vídeo, voz, música e rascunhos de design, por serviços na nuvem ou um ComfyUI local.',
           'Superfície de voz Iris: palavra de ativação no dispositivo, com as mesmas ferramentas de uma rodada de chat.',
-          'Scout (beta): agentes de longa duração que podem rodar em uma máquina virtual própria, que você pode observar e assumir.',
+          'Scout: agentes de longa duração que podem rodar em uma máquina virtual própria, que você pode observar e assumir. Um controle define Asks first, Balanced ou Auto; segundo o criador, enviar, excluir, pagar e usar logins do cofre sempre pedem confirmação.',
+          'Controle de custos: segundo o criador, um preço acumulado por conversa e um teto opcional no qual o Skales para e pergunta se deve continuar.',
           'Integrações: WordPress, agendas, e-mail, Notion, GitHub, Telegram, Discord, WhatsApp, Slack, Signal, Home Assistant, servidores MCP e Agent Skills (SKILL.md).',
           'Extras: complementos do Office, uma extensão do Chrome e um importador de dados do ChatGPT, Claude, OpenClaw e Hermes Agent.',
         ],
@@ -1624,6 +1700,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'O que sai do dispositivo: a verificação de atualizações (a cada quatro horas no desktop) envia o nome do programa, a versão, o sistema operacional, a arquitetura, o identificador da compilação e o resultado de uma verificação de integridade, e os relatórios de erro só saem quando você os envia. Estatísticas de uso e o feed público Discover são opcionais e vêm desligados por padrão. O relay usado para parear o celular criptografa as mensagens de ponta a ponta, mas enxerga nomes e identificadores de dispositivos, horários de conexão e tamanhos de mensagem.',
           'O teste Skales IQ é o único caminho de modelo que passa pelo criador. O aviso diz que ele guarda seu endereço de e-mail e identificadores com hash, encaminha as solicitações à OpenRouter, Inc., nos Estados Unidos, com uma instrução de retenção zero de dados, e não guarda prompts nem respostas. Com sua própria chave, as solicitações vão do seu dispositivo direto para esse provedor.',
           'O README acrescenta um Modo de privacidade que mantém a memória fora dos prompts enviados a modelos na nuvem. A PromptQuorum não inspecionou o tráfego de rede e não verificou nenhuma dessas declarações.',
+          '**O acesso remoto vem desligado.** Segundo o criador, ligá-lo em Settings, Security torna o Skales acessível pela sua rede ou Tailscale, protegido por um token de acesso, com um código opcional de seis dígitos de autenticador para sessões no navegador. Deixe-o desligado se não precisar, não o exponha à internet e gere um novo token se um link vazar.',
         ],
       },
       license: {
@@ -1631,7 +1708,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Licença e custo',
         content: [
           '**O Skales é software proprietário sob o Skales End User Licence Agreement, gratuito para uso privado, educação e empresas de até duas pessoas.**',
-          'A versão 1.3 do contrato, de 9 de novembro de 2026, diz que o Skales não é de código aberto nem de código disponível. Equipes maiores, empresas e órgãos públicos precisam de uma licença comercial por escrito após 30 dias de avaliação, e hospedagem ou marca branca exigem um contrato separado. Segundo o README, as versões até a 12.9.27 foram fornecidas sob a Business Source License 1.1.',
+          'A versão 1.3 do contrato, de 9 de novembro de 2026, diz que o Skales não é de código aberto nem de código disponível. Equipes maiores, empresas e órgãos públicos precisam de uma licença comercial por escrito após 30 dias de avaliação, e hospedagem ou marca branca exigem um contrato separado. Segundo o README, as versões até a 12.9.27 foram fornecidas sob a Business Source License 1.1. O contrato também diz que entregar seus próprios workflows, plugins ou automações a um cliente exige permissão prévia por escrito; um e-mail da Skales basta.',
           'As páginas de licença não publicam preço para licenças comerciais. Os custos do modelo são à parte: você paga seu próprio provedor ou usa o teste gratuito Skales IQ, cuja cota não é informada nas fontes lidas aqui.',
         ],
       },
@@ -1656,11 +1733,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Não serve: quem precisa de código aberto ou de uma auditoria independente do código; nenhum código-fonte é publicado.',
           'Não serve: empresas com mais de duas pessoas sem licença comercial.',
-          'Não verificado: os números do próprio criador divergem. Provedores são 15+ no README, 26 na descrição do repositório e 29 no site; ferramentas integradas são 400+ no site e 260+ no README.',
+          'Não verificado: os números do próprio criador divergem. Provedores são 15+ no README, 26 na descrição do repositório e 29 no site; ferramentas integradas são 400+ no site e 260+ no README. As ferramentas nativas do celular são 289 no site e 62 no README.',
           'Não verificado: a assinatura e a notarização no macOS e o resultado do antivírus na página de download são declarações do criador; o instalador do Windows não é assinado.',
-          'Não verificado: o Scout está marcado como beta, e o isolamento de sua máquina virtual não foi testado.',
+          'Não verificado: as notas da versão dizem que o Scout saiu do beta, mas a descrição no Google Play ainda o chama de beta; o isolamento da máquina virtual não foi testado.',
           'Não verificado: os avisos de aprovação, o sandbox de arquivos e as declarações de privacidade não foram testados e, com o código fechado, não podem ser conferidos no código.',
-          'Não verificado: a página do Google Play só é exibida com JavaScript e não foi lida; a página da App Store foi vista apenas pelo título.',
+          'Não verificado: a informação de segurança de dados do Google Play (sem compartilhamento com terceiros) é declarada pelo desenvolvedor, e a App Store indica iOS 15.1 ou superior, enquanto o site diz iOS 16+.',
           'Não verificado: os números de instalações, países e downloads da página inicial e se os modelos do Skales Local bastam para trabalho de agente; nenhum benchmark foi executado.',
         ],
       },
@@ -1704,6 +1781,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'O que acontece quando o modelo de teste gratuito acaba?',
             a: 'O site diz que você pode colar sua própria chave de provedor ou trocar para um modelo local e continuar sem custo do Skales. O tamanho da cota de teste não é informado nas fontes lidas aqui.',
           },
+          {
+            q: 'O Skales é seguro?',
+            a: 'A PromptQuorum não o testou, e o código fechado não pode ser auditado. O criador diz que os avisos de aprovação e um botão de parada vêm ligados. Mantenha-os, comece por uma pasta sem dados sensíveis e lembre que o instalador do Windows não é assinado.',
+          },
+          {
+            q: 'De quanta RAM o Skales precisa?',
+            a: 'Segundo o criador, o app usa cerca de 300 MB de RAM e não precisa de GPU. Modelos locais exigem mais, conforme o modelo escolhido.',
+          },
+          {
+            q: 'O Skales cria imagens?',
+            a: 'Segundo o criador, sim: o Studio gera imagens, vídeo, voz, música e rascunhos de design por serviços em nuvem ou um ComfyUI local. A PromptQuorum não testou os resultados.',
+          },
         ],
       },
       verdict: {
@@ -1711,24 +1800,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Veredito',
         content: [
           '**O Skales vale uma olhada se você quer um app de agente nos próprios dispositivos em que você escolhe o modelo e aceita software de código fechado.**',
-          'No papel, ele cobre muito: instaladores para cinco plataformas, um nível gratuito para pequenas empresas, armazenamento local de dados, opções de modelos locais, avisos de aprovação ligados por padrão e um histórico de versões ativo, com a 12.9.65 de 10 de novembro de 2026.',
-          'As contrapartidas são reais. O código não pode ser auditado, o instalador do Windows não é assinado, o Scout está em beta e os números do próprio criador divergem. A PromptQuorum não testou o app. Experimente em uma pasta sem dados sensíveis, mantenha os avisos de aprovação ligados e confira qual provedor recebe seus prompts antes de depender dele.',
+          'No papel, ele cobre muito: instaladores para cinco plataformas, um nível gratuito para pequenas empresas, armazenamento local de dados, opções de modelos locais, avisos de aprovação ligados por padrão e um histórico de versões ativo, com a 12.9.70 de 24 de novembro de 2026.',
+          'As contrapartidas são reais. O código não pode ser auditado, o instalador do Windows não é assinado, o Scout saiu do beta há pouco e os números do próprio criador divergem. A PromptQuorum não testou o app. Experimente em uma pasta sem dados sensíveis, mantenha os avisos de aprovação ligados e confira qual provedor recebe seus prompts antes de depender dele.',
         ],
       },
       sources: {
         id: 'sources',
         title: 'Fontes',
         items: [
-          '[Site do Skales](https://skales.app) — descrição do criador sobre o agente, metas, Studio, Scout e voz, verificado em 17 de novembro de 2026.',
-          '[Página de download](https://skales.app/download/) — instaladores por sistema, requisitos e avisos da primeira execução, verificados em 17 de novembro de 2026.',
-          '[Página de modelos](https://skales.app/models/) — Skales IQ, Skales Local e lista de provedores, verificados em 17 de novembro de 2026.',
-          '[Página mobile](https://skales.app/mobile/) — app para Android e iOS, modos independente e pareado, verificados em 17 de novembro de 2026.',
-          '[Página de licença](https://skales.app/licence/) — End User Licence Agreement 1.3, verificado em 17 de novembro de 2026.',
-          '[Aviso de privacidade](https://skales.app/privacy/) — controlador, caminhos de dados, Skales IQ e relay, verificados em 17 de novembro de 2026.',
-          '[Aviso legal](https://skales.app/imprint/) — criador, empresário individual em Viena, verificado em 17 de novembro de 2026.',
-          '[Repositório do Skales no GitHub](https://github.com/skalesapp/skales) — README, histórico de licenças, data de criação do repositório e número de estrelas, verificados em 17 de novembro de 2026.',
-          '[Versão v12.9.65](https://github.com/skalesapp/skales/releases/tag/v12.9.65) — última versão, data e arquivos de instalação, verificados em 17 de novembro de 2026.',
-          '[Skales na App Store](https://apps.apple.com/us/app/skales/id6763328966) — página do iOS, verificada em 17 de novembro de 2026.',
+          '[Site do Skales](https://skales.app) — descrição do criador sobre o agente, metas, Studio, Scout e voz, verificado em 19 de dezembro de 2026.',
+          '[Página de download](https://skales.app/download/) — instaladores por sistema, requisitos e avisos da primeira execução, verificados em 19 de dezembro de 2026.',
+          '[Página de modelos](https://skales.app/models/) — Skales IQ, Skales Local e lista de provedores, verificados em 19 de dezembro de 2026.',
+          '[Página mobile](https://skales.app/mobile/) — app para Android e iOS, modos independente e pareado, verificados em 19 de dezembro de 2026.',
+          '[Página de licença](https://skales.app/licence/) — End User Licence Agreement 1.3, verificado em 19 de dezembro de 2026.',
+          '[Aviso de privacidade](https://skales.app/privacy/) — controlador, caminhos de dados, Skales IQ e relay, verificados em 19 de dezembro de 2026.',
+          '[Aviso legal](https://skales.app/imprint/) — criador, empresário individual em Viena, verificado em 19 de dezembro de 2026.',
+          '[Repositório do Skales no GitHub](https://github.com/skalesapp/skales) — README, histórico de licenças, data de criação do repositório e número de estrelas, verificados em 19 de dezembro de 2026.',
+          '[Versão v12.9.70](https://github.com/skalesapp/skales/releases/tag/v12.9.70) — última versão, data e arquivos de instalação, verificados em 19 de dezembro de 2026.',
+          '[Skales na App Store](https://apps.apple.com/us/app/skales/id6763328966) — página do iOS, verificada em 19 de dezembro de 2026.',
+          '[Skales no Google Play](https://play.google.com/store/apps/details?id=app.skales.mobile) — página do Android e segurança de dados, verificada em 19 de dezembro de 2026.',
         ],
       },
       relatedReading: {
@@ -1748,14 +1838,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-17',
-    dateModified: '2026-11-17',
-    next_refresh_due: '2027-05-18',
+    dateModified: '2026-12-19',
+    next_refresh_due: '2027-06-19',
     theme: 'Local AI Agents & Tool Use',
     heroImage: '/images/skales-review-hero-zh.webp',
     title: 'Skales 评测：可用自己的密钥或本地模型的 AI 智能体应用',
     seoTitle: 'Skales 评测：自带密钥或本地模型的 AI 智能体应用',
     intro:
-      'Skales 是一款桌面和手机应用，以 AI 智能体的方式工作：你给出目标、编程任务或语音请求，它用自带的工具执行各个步骤，并在高风险操作前请求你批准。它由奥地利维也纳的个体经营者 Mario Simic 开发。本评测基于开发者网站、GitHub 分发仓库、许可和隐私页面以及发布文件，核查日期为 2026 年 11 月 17 日。PromptQuorum 没有安装或测试过该应用。',
+      'Skales 是一款桌面和手机应用，以 AI 智能体的方式工作：你给出目标、编程任务或语音请求，它用自带的工具执行各个步骤，并在高风险操作前请求你批准。它由奥地利维也纳的个体经营者 Mario Simic 开发。本评测基于开发者网站、GitHub 分发仓库、许可和隐私页面以及发布文件，核查日期为 2026 年 12 月 19 日。PromptQuorum 没有安装或测试过该应用。',
     metaDescription:
       'Skales 是专有许可的 AI 智能体应用，支持 Windows、Mac、Linux、Android 和 iOS。评测安装、模型、隐私和许可，两人以内免费。',
     twitterDescription:
@@ -1776,20 +1866,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     leadAnswerBlock:
-      '**Skales 是一款面向 Windows、macOS、Linux、Android 和 iOS 的专有许可 AI 智能体应用，数据保存在你的设备上，模型由你选择：自己的服务商密钥、免费试用模型或本地模型。** 个人使用、教育以及两人以内的企业可免费使用。源代码未公开，因此其批准机制和隐私说明无法被独立审计。',
+      '**Skales 是一款面向电脑和手机的专有许可 AI 智能体应用，数据保存在设备上，可用自己的密钥、试用模型或本地模型。** 个人使用和两人以内的企业免费。源代码未公开，其安全机制无法独立审计。',
     quickAnswerTop: {
       zh: {
         question: 'Skales 是什么，适合谁？',
         answer:
           'Skales 是一款 AI 智能体应用，用你选择的模型在电脑或手机上规划并执行多步骤任务。适合想用一个智能体处理聊天、编程和后台目标，并能接受闭源软件的人。',
         bullets: [
-          '版本 12.9.65，发布于 2026 年 11 月 10 日；无项目停更警告。',
+          '版本 12.9.70，发布于 2026 年 11 月 24 日；无项目停更警告。',
           '安装包：.exe、.dmg、.deb 和 AppImage，另有 Google Play 和 App Store 应用。',
           '模型：免费试用模型、你自己的服务商密钥、Skales Local、Ollama 或 LM Studio。',
           '许可：Skales End User Licence Agreement 1.3，两人以内免费。',
           '开发方：奥地利维也纳的个体经营者。',
         ],
-        updatedDate: '2026-11',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1842,8 +1932,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '概览',
         content: [
           '**Skales 是一个智能体框架：一款为 AI 模型配上工具、记忆、规划和批准提示的桌面和手机应用。**',
-          `Skales 由 Mario Simic 开发，根据其法律声明（Imprint），他以个体经营者身份在奥地利维也纳使用 Skales 名称经营。GitHub 仓库创建于 2026 年 3 月 8 日，显示有${ST.zh('skales')}个星标。版本 12.9.65 是最新发布版本，发布于 2026 年 11 月 10 日，因此开发仍在进行，不适用项目停更警告。`,
-          '据开发者称，你用 /goal 输入一个目标，Skales 会规划步骤并在后台处理。网站和 README 提到的其他部分包括：在文件夹内工作的 Code 模式、用于图像、视频和设计的 Studio、带有在设备上运行的唤醒词的语音界面 Iris、屏幕上的 Desktop Buddy，以及 Scout（测试版）——可选择获得独立虚拟机的长期运行智能体。',
+          `Skales 由 Mario Simic 开发，根据其法律声明（Imprint），他以个体经营者身份在奥地利维也纳使用 Skales 名称经营。GitHub 仓库创建于 2026 年 3 月 8 日，显示有${ST.zh('skales')}个星标。版本 12.9.70 是最新发布版本，发布于 2026 年 11 月 24 日，因此开发仍在进行，不适用项目停更警告。`,
+          '据开发者称，你用 /goal 输入一个目标，Skales 会规划步骤并在后台处理。网站和 README 提到的其他部分包括：在文件夹内工作的 Code 模式、用于图像、视频和设计的 Studio、带有在设备上运行的唤醒词的语音界面 Iris、屏幕上的 Desktop Buddy，以及 Scout——可选择获得独立虚拟机的长期运行智能体。12.9.70 版的发布说明称 Scout 已结束测试阶段。',
           'Skales Mobile 是面向 Android 和 iOS 的独立应用。开发者称它可单独运行，也可通过端到端加密的中继与桌面端配对。网站还介绍了 MCP 服务器、Agent Skills 导入，以及作为独立 MIT 许可仓库的 DevKit。',
           '以上是开发者的描述。PromptQuorum 没有运行过 Skales，也没有测量其可靠性、速度或输出质量。',
         ],
@@ -1853,7 +1943,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '获取方式',
         content: [
           '**Skales 像普通应用一样安装：开发者下载页提供各操作系统的安装程序，无需终端。**',
-          '开发者称，Windows 版本未进行代码签名，因此 Windows SmartScreen 会显示一次性提示。macOS 版本被描述为使用 Apple Developer ID 签名并通过公证。GitHub 发布版本 v12.9.65 列出的安装程序类型与下载页一致。',
+          '开发者称，Windows 版本未进行代码签名，因此 Windows SmartScreen 会显示一次性提示。macOS 版本被描述为使用 Apple Developer ID 签名并通过公证。GitHub 发布版本 v12.9.70 列出的安装程序类型与下载页一致。',
         ],
         columns: ['平台', '获取方式'],
         rows: [
@@ -1879,7 +1969,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '项目': '运行时内存', '声明的数值': '正常使用约 300 MB（下载页）' },
           { '项目': 'GPU', '声明的数值': '应用本身无需 GPU（下载页）' },
           { '项目': '操作系统', '声明的数值': 'Windows 10/11 64 位；macOS 11+；Linux x64' },
-          { '项目': '手机', '声明的数值': 'Android 10+；iOS 16+' },
+          { '项目': '手机', '声明的数值': 'Android 10+；iOS 16+（App Store：15.1+）' },
           { '项目': 'Scout 虚拟机', '声明的数值': '约 2 个 CPU、2 GB 内存、12 GB 磁盘' },
           { '项目': '网络', '声明的数值': '云服务商需联网；本地模型可离线运行' },
         ],
@@ -1893,12 +1983,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '目标：/goal 启动可在后台继续的多步骤工作，带有日程安排和默认开启的批准机制。',
-          'Code 模式和 Skales Code 窗口把对话绑定到某个文件夹，提供 Plan、Code 和 Auto 模式、逐块审查更改，并在窗口内使用 git。',
+          'Code 模式和 Skales Code 窗口把对话绑定到某个文件夹，提供 Plan、Code、Edits 和 Auto 模式、逐块审查更改，并在窗口内使用 git。',
           '模型选择：Skales IQ 试用、多家服务商的自有密钥、使用 ChatGPT 订阅登录、Ollama、LM Studio、KoboldCpp、vLLM 和自定义端点。',
           'Skales Local：内置推理服务器，提供经过挑选的文本、视觉、语音和图像模型目录，在你的硬件上运行。',
           'Studio：图像、视频、语音、音乐和设计草稿，通过云服务或本地 ComfyUI 完成。',
           '语音界面 Iris：唤醒词在设备上运行，使用与聊天回合相同的工具。',
-          'Scout（测试版）：可在自己的虚拟机中运行的长期智能体，你可以观看并接管。',
+          'Scout：可在自己的虚拟机中运行的长期智能体，你可以观看并接管。一个设置项可选 Asks first、Balanced 或 Auto；开发者称，发送、删除、付款和使用密码库登录信息始终会先询问。',
+          '费用控制：开发者称，每段对话显示累计费用，还可设置上限，达到后 Skales 会暂停并询问是否继续。',
           '集成：WordPress、日历、邮件、Notion、GitHub、Telegram、Discord、WhatsApp、Slack、Signal、Home Assistant、MCP 服务器和 Agent Skills（SKILL.md）。',
           '其他：Office 加载项、Chrome 扩展，以及可导入 ChatGPT、Claude、OpenClaw 和 Hermes Agent 数据的导入器。',
         ],
@@ -1912,6 +2003,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '会离开设备的内容：更新检查（桌面端每四小时一次）会发送程序名称、版本、操作系统、架构、构建标识和完整性检查结果；错误报告只在你发送时才会发出。使用统计和公开的 Discover 信息流是可选的，默认关闭。用于手机配对的中继对消息做端到端加密，但能看到设备名称和标识、连接时间和消息大小。',
           'Skales IQ 试用是唯一经过开发者的模型路径。声明称，它会保存你的电子邮件地址和哈希后的标识，并附带零数据保留指令，把请求转发给美国的 OpenRouter, Inc.，且不保存提示词和回答。使用你自己的密钥时，请求直接从你的设备发往该服务商。',
           'README 还提到一个隐私模式，可让记忆不出现在发送给云模型的提示词中。PromptQuorum 没有检查网络流量，也没有核实上述任何说法。',
+          '**远程访问默认关闭。** 开发者称，在 Settings、Security 中开启后，可通过局域网或 Tailscale 访问 Skales，并由访问令牌保护，浏览器会话还可选用六位身份验证器代码。不需要时请保持关闭，不要暴露到互联网，链接泄露后请重新生成令牌。',
         ],
       },
       license: {
@@ -1919,7 +2011,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '许可与费用',
         content: [
           '**Skales 是依据 Skales End User Licence Agreement 授权的专有软件，个人使用、教育以及两人以内的企业可免费使用。**',
-          '该协议 2026 年 11 月 9 日的 1.3 版称，Skales 既不是开源软件，也不是源码可见软件。更大的团队、公司和公共机构在 30 天评估期后需要书面商业许可，托管或贴牌则需单独协议。据 README，12.9.27 及之前的版本是按 Business Source License 1.1 提供的。',
+          '该协议 2026 年 11 月 9 日的 1.3 版称，Skales 既不是开源软件，也不是源码可见软件。更大的团队、公司和公共机构在 30 天评估期后需要书面商业许可，托管或贴牌则需单独协议。据 README，12.9.27 及之前的版本是按 Business Source License 1.1 提供的。协议还规定，把自建的工作流、插件或自动化交给客户需事先获得书面许可，Skales 的电子邮件即可。',
           '许可页面没有公布商业许可的价格。模型费用另算：你向自己的服务商付费，或使用免费的 Skales IQ 试用，其额度在此处读到的来源中没有说明。',
         ],
       },
@@ -1944,11 +2036,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '不适合：需要开源代码或独立源码审计的人；没有公开任何源码。',
           '不适合：超过两人且没有商业许可的公司。',
-          '未核实：开发者自己的数字互相矛盾。服务商数量在 README 中为 15 家以上，在仓库描述中为 26 家，在网站上为 29 家；内置工具在网站上为 400 个以上，在 README 中为 260 个以上。',
+          '未核实：开发者自己的数字互相矛盾。服务商数量在 README 中为 15 家以上，在仓库描述中为 26 家，在网站上为 29 家；内置工具在网站上为 400 个以上，在 README 中为 260 个以上。手机原生工具数量在网站上为 289 个，在 README 中为 62 个。',
           '未核实：macOS 签名与公证，以及下载页上的杀毒扫描结果，都是开发者的说法；Windows 安装程序未签名。',
-          '未核实：Scout 标注为测试版，其虚拟机隔离未经测试。',
+          '未核实：发布说明称 Scout 已结束测试，但 Google Play 的描述仍称其为测试版；其虚拟机隔离未经测试。',
           '未核实：批准机制、文件沙箱和隐私说明均未测试，且因为闭源，无法在代码中核对。',
-          '未核实：Google Play 页面只有启用 JavaScript 才能显示，未能阅读；App Store 页面只看到了标题。',
+          '未核实：Google Play 的数据安全说明（不与第三方共享数据）由开发者自行声明；App Store 标注支持 iOS 15.1 及以上，网站写的是 iOS 16+。2026 年 12 月 19 日查询时，中国大陆区 App Store 未查到该应用。',
           '未核实：首页上的安装数、国家数和下载数，以及 Skales Local 的模型是否足以胜任智能体工作；没有运行任何基准测试。',
         ],
       },
@@ -1992,6 +2084,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: '免费试用模型用完后会怎样？',
             a: '网站称，你可以粘贴自己的服务商密钥，或切换到本地模型，在无需向 Skales 付费的情况下继续使用。试用额度的大小在此处读到的来源中没有说明。',
           },
+          {
+            q: 'Skales 安全吗？',
+            a: 'PromptQuorum 未测试该应用，闭源代码也无法审计。开发者称批准提示和紧急停止开关默认开启。请保持开启，先从不敏感的文件夹开始，并注意 Windows 安装程序未签名。',
+          },
+          {
+            q: 'Skales 需要多少内存？',
+            a: '按开发者的数据，应用约占用 300 MB 内存，不需要 GPU。本地模型需要更多，取决于所选模型。',
+          },
+          {
+            q: 'Skales 能生成图片吗？',
+            a: '开发者称可以：Studio 通过云服务或本地 ComfyUI 生成图片、视频、语音、音乐和设计草稿。PromptQuorum 未测试生成结果。',
+          },
         ],
       },
       verdict: {
@@ -1999,24 +2103,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '结论',
         content: [
           '**如果你想要一款在自己设备上、由自己选择模型的智能体应用，并且能接受闭源软件，Skales 值得一看。**',
-          '从纸面上看，它覆盖面很广：五个平台的安装程序、面向小型企业的免费档、本地数据存储、本地模型选项、默认开启的批准提示，以及活跃的发布记录——2026 年 11 月 10 日发布了 12.9.65 版。',
-          '代价也是实实在在的。代码无法审计，Windows 安装程序未签名，Scout 还是测试版，开发者自己的数字也互相矛盾。PromptQuorum 没有测试该应用。请先在不敏感的文件夹里试用，保持批准提示开启，并在依赖它之前确认哪个服务商会收到你的提示词。',
+          '从纸面上看，它覆盖面很广：五个平台的安装程序、面向小型企业的免费档、本地数据存储、本地模型选项、默认开启的批准提示，以及活跃的发布记录——2026 年 11 月 24 日发布了 12.9.70 版。',
+          '代价也是实实在在的。代码无法审计，Windows 安装程序未签名，Scout 刚结束测试不久，开发者自己的数字也互相矛盾。PromptQuorum 没有测试该应用。请先在不敏感的文件夹里试用，保持批准提示开启，并在依赖它之前确认哪个服务商会收到你的提示词。',
         ],
       },
       sources: {
         id: 'sources',
         title: '来源',
         items: [
-          '[Skales 网站](https://skales.app) — 开发者对智能体、目标、Studio、Scout 和语音的说明，核查于 2026 年 11 月 17 日。',
-          '[下载页](https://skales.app/download/) — 各操作系统的安装程序、系统要求和首次启动说明，核查于 2026 年 11 月 17 日。',
-          '[模型页](https://skales.app/models/) — Skales IQ、Skales Local 和服务商列表，核查于 2026 年 11 月 17 日。',
-          '[移动端页面](https://skales.app/mobile/) — Android 和 iOS 应用、独立模式与配对模式，核查于 2026 年 11 月 17 日。',
-          '[许可页面](https://skales.app/licence/) — End User Licence Agreement 1.3，核查于 2026 年 11 月 17 日。',
-          '[隐私声明](https://skales.app/privacy/) — 数据控制方、数据路径、Skales IQ 和中继，核查于 2026 年 11 月 17 日。',
-          '[法律声明（Imprint）](https://skales.app/imprint/) — 开发方，维也纳的个体经营者，核查于 2026 年 11 月 17 日。',
-          '[Skales GitHub 仓库](https://github.com/skalesapp/skales) — README、许可变更历史、仓库创建日期和星标数，核查于 2026 年 11 月 17 日。',
-          '[发布版本 v12.9.65](https://github.com/skalesapp/skales/releases/tag/v12.9.65) — 最新发布版本、日期和安装文件，核查于 2026 年 11 月 17 日。',
-          '[App Store 上的 Skales](https://apps.apple.com/us/app/skales/id6763328966) — iOS 页面，核查于 2026 年 11 月 17 日。',
+          '[Skales 网站](https://skales.app) — 开发者对智能体、目标、Studio、Scout 和语音的说明，核查于 2026 年 12 月 19 日。',
+          '[下载页](https://skales.app/download/) — 各操作系统的安装程序、系统要求和首次启动说明，核查于 2026 年 12 月 19 日。',
+          '[模型页](https://skales.app/models/) — Skales IQ、Skales Local 和服务商列表，核查于 2026 年 12 月 19 日。',
+          '[移动端页面](https://skales.app/mobile/) — Android 和 iOS 应用、独立模式与配对模式，核查于 2026 年 12 月 19 日。',
+          '[许可页面](https://skales.app/licence/) — End User Licence Agreement 1.3，核查于 2026 年 12 月 19 日。',
+          '[隐私声明](https://skales.app/privacy/) — 数据控制方、数据路径、Skales IQ 和中继，核查于 2026 年 12 月 19 日。',
+          '[法律声明（Imprint）](https://skales.app/imprint/) — 开发方，维也纳的个体经营者，核查于 2026 年 12 月 19 日。',
+          '[Skales GitHub 仓库](https://github.com/skalesapp/skales) — README、许可变更历史、仓库创建日期和星标数，核查于 2026 年 12 月 19 日。',
+          '[发布版本 v12.9.70](https://github.com/skalesapp/skales/releases/tag/v12.9.70) — 最新发布版本、日期和安装文件，核查于 2026 年 12 月 19 日。',
+          '[App Store 上的 Skales](https://apps.apple.com/us/app/skales/id6763328966) — iOS 页面，核查于 2026 年 12 月 19 日。',
+          '[Google Play 上的 Skales](https://play.google.com/store/apps/details?id=app.skales.mobile) — Android 页面与数据安全说明，核查于 2026 年 12 月 19 日。',
         ],
       },
       relatedReading: {
@@ -2036,14 +2141,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-17',
-    dateModified: '2026-11-17',
-    next_refresh_due: '2027-05-18',
+    dateModified: '2026-12-19',
+    next_refresh_due: '2027-06-19',
     theme: 'Local AI Agents & Tool Use',
     heroImage: '/images/skales-review-hero-ar.webp',
     title: 'مراجعة Skales: تطبيق وكيل ذكاء اصطناعي بمفتاحك أو بنماذج محلية',
     seoTitle: 'مراجعة Skales: وكيل ذكاء اصطناعي بمفتاحك أو محليًا',
     intro:
-      'Skales تطبيق لسطح المكتب والهاتف يعمل كوكيل ذكاء اصطناعي: تعطيه هدفًا أو مهمة برمجة أو طلبًا صوتيًا، فينفّذ الخطوات بأدواته الخاصة ويطلب موافقتك قبل الإجراءات الخطرة. يقف وراءه Mario Simic، صاحب نشاط فردي في فيينا بالنمسا. تستند هذه المراجعة إلى موقع الشركة المطوّرة ومستودع التوزيع على GitHub وصفحتي الترخيص والخصوصية وملفات الإصدار، وقد تم التحقق منها في 17 نوفمبر 2026. لم تثبّت PromptQuorum التطبيق ولم تختبره.',
+      'Skales تطبيق لسطح المكتب والهاتف يعمل كوكيل ذكاء اصطناعي: تعطيه هدفًا أو مهمة برمجة أو طلبًا صوتيًا، فينفّذ الخطوات بأدواته الخاصة ويطلب موافقتك قبل الإجراءات الخطرة. يقف وراءه Mario Simic، صاحب نشاط فردي في فيينا بالنمسا. تستند هذه المراجعة إلى موقع الشركة المطوّرة ومستودع التوزيع على GitHub وصفحتي الترخيص والخصوصية وملفات الإصدار، وقد تم التحقق منها في 19 ديسمبر 2026. لم تثبّت PromptQuorum التطبيق ولم تختبره.',
     metaDescription:
       'Skales تطبيق وكيل ذكاء اصطناعي بترخيص مملوك لأنظمة Windows وMac وLinux وAndroid وiOS. مراجعة التثبيت والنماذج والخصوصية والترخيص، مجاني لشخصين.',
     twitterDescription:
@@ -2064,20 +2169,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     leadAnswerBlock:
-      '**Skales تطبيق وكيل ذكاء اصطناعي بترخيص مملوك لأنظمة Windows وmacOS وLinux وAndroid وiOS، يحتفظ ببياناته على جهازك ويتيح لك اختيار النموذج: مفتاح مزوّدك الخاص أو نموذج تجريبي مجاني أو نموذج محلي.** وهو مجاني للاستخدام الخاص والتعليم والشركات التي لا يزيد عدد العاملين فيها على شخصين. الشيفرة المصدرية غير منشورة، لذا لا يمكن تدقيق مطالبات الموافقة والخصوصية بشكل مستقل.',
+      '**Skales تطبيق وكيل ذكاء اصطناعي بترخيص مملوك للحاسوب والهاتف، يحفظ البيانات على جهازك ويعمل بمفتاحك أو بنموذج تجريبي أو بنماذج محلية.** مجاني للاستخدام الخاص ولشركات لا تتجاوز شخصين. الشيفرة مغلقة، فلا يمكن تدقيق وسائل الحماية.',
     quickAnswerTop: {
       ar: {
         question: 'ما هو Skales ولمن هو؟',
         answer:
           'Skales تطبيق وكيل ذكاء اصطناعي يخطط للمهام متعددة الخطوات وينفذها على حاسوبك أو هاتفك بنموذج تختاره. يناسب من يريدون وكيلًا واحدًا للدردشة والبرمجة والأهداف الخلفية ويقبلون البرمجيات مغلقة المصدر.',
         bullets: [
-          'الإصدار 12.9.65، نُشر في 10 نوفمبر 2026؛ بلا تحذير من مشروع متوقف.',
+          'الإصدار 12.9.70، نُشر في 24 نوفمبر 2026؛ بلا تحذير من مشروع متوقف.',
           'ملفات التثبيت: .exe و.dmg و.deb وAppImage، إضافة إلى تطبيقين في Google Play وApp Store.',
           'النماذج: نموذج تجريبي مجاني أو مفاتيح مزوّديك أو Skales Local أو Ollama أو LM Studio.',
           'الترخيص: Skales End User Licence Agreement 1.3، مجاني حتى شخصين.',
           'الجهة المطوّرة: نشاط فردي في فيينا بالنمسا.',
         ],
-        updatedDate: '2026-11',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -2130,8 +2235,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'نظرة عامة',
         content: [
           '**Skales إطار وكيل: تطبيق لسطح المكتب والهاتف يزوّد نموذج ذكاء اصطناعي بأدوات وذاكرة وتخطيط وتنبيهات موافقة.**',
-          `يطوّر Skales الشخص Mario Simic، الذي يعمل بحسب بيانات الإفصاح القانوني (Imprint) كنشاط فردي باسم Skales في فيينا بالنمسا. أُنشئ مستودع GitHub في 8 مارس 2026 ويعرض ${ST.ar('skales')} نجمة. الإصدار 12.9.65 هو الأحدث، ونُشر في 10 نوفمبر 2026، لذا فالتطوير مستمر ولا ينطبق تحذير المشروع المتوقف.`,
-          'بحسب الجهة المطوّرة، تكتب هدفًا بالأمر /goal فيخطط Skales للخطوات ويعمل عليها في الخلفية. ومن الأجزاء الأخرى المذكورة في الموقع وملف README: وضع Code للعمل داخل مجلد، واستوديو Studio للصور والفيديو والتصميم، وواجهة الصوت Iris بكلمة تنبيه تعمل على الجهاز، وDesktop Buddy على شاشتك، وScout (تجريبي)، وهي وكلاء طويلو العمر يمكن أن يحصلوا اختياريًا على آلة افتراضية خاصة بهم.',
+          `يطوّر Skales الشخص Mario Simic، الذي يعمل بحسب بيانات الإفصاح القانوني (Imprint) كنشاط فردي باسم Skales في فيينا بالنمسا. أُنشئ مستودع GitHub في 8 مارس 2026 ويعرض ${ST.ar('skales')} نجمة. الإصدار 12.9.70 هو الأحدث، ونُشر في 24 نوفمبر 2026، لذا فالتطوير مستمر ولا ينطبق تحذير المشروع المتوقف.`,
+          'بحسب الجهة المطوّرة، تكتب هدفًا بالأمر /goal فيخطط Skales للخطوات ويعمل عليها في الخلفية. ومن الأجزاء الأخرى المذكورة في الموقع وملف README: وضع Code للعمل داخل مجلد، واستوديو Studio للصور والفيديو والتصميم، وواجهة الصوت Iris بكلمة تنبيه تعمل على الجهاز، وDesktop Buddy على شاشتك، وScout، وهم وكلاء طويلو العمر يمكن أن يحصلوا اختياريًا على آلة افتراضية خاصة بهم. وتقول ملاحظات الإصدار 12.9.70 إن Scout خرج من المرحلة التجريبية.',
           'Skales Mobile تطبيق منفصل لـ Android وiOS. تقول الجهة المطوّرة إنه يعمل منفردًا أو يُقرن بسطح المكتب عبر وسيط مشفّر من طرف إلى طرف. ويصف الموقع أيضًا خوادم MCP واستيراد Agent Skills وحزمة DevKit وهي مستودع منفصل بترخيص MIT.',
           'هذه أوصاف الجهة المطوّرة. لم تشغّل PromptQuorum تطبيق Skales ولم تقِس موثوقيته أو سرعته أو جودة مخرجاته.',
         ],
@@ -2141,7 +2246,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'كيفية الحصول عليه',
         content: [
           '**يُثبَّت Skales كأي تطبيق عادي: ملفات تثبيت لكل نظام تشغيل من صفحة التنزيل لدى الجهة المطوّرة، دون الحاجة إلى طرفية.**',
-          'تقول الجهة المطوّرة إن إصدار Windows غير موقَّع رقميًا، لذلك يعرض Windows SmartScreen تنبيهًا لمرة واحدة. ويوصف إصدار macOS بأنه موقَّع بمعرّف Apple Developer ID وموثَّق. ويسرد إصدار GitHub رقم v12.9.65 أنواع المثبّتات نفسها المذكورة في صفحة التنزيل.',
+          'تقول الجهة المطوّرة إن إصدار Windows غير موقَّع رقميًا، لذلك يعرض Windows SmartScreen تنبيهًا لمرة واحدة. ويوصف إصدار macOS بأنه موقَّع بمعرّف Apple Developer ID وموثَّق. ويسرد إصدار GitHub رقم v12.9.70 أنواع المثبّتات نفسها المذكورة في صفحة التنزيل.',
         ],
         columns: ['المنصة', 'كيفية الحصول عليه'],
         rows: [
@@ -2167,7 +2272,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'البند': 'الذاكرة المستخدمة', 'الرقم المعلن': 'نحو 300 MB في الاستخدام العادي (صفحة التنزيل)' },
           { 'البند': 'GPU', 'الرقم المعلن': 'غير مطلوب للتطبيق (صفحة التنزيل)' },
           { 'البند': 'نظام التشغيل', 'الرقم المعلن': 'Windows 10/11 بنظام 64 بت؛ macOS 11+؛ Linux x64' },
-          { 'البند': 'الهاتف', 'الرقم المعلن': 'Android 10+؛ iOS 16+' },
+          { 'البند': 'الهاتف', 'الرقم المعلن': 'Android 10+؛ iOS 16+ (App Store: 15.1+)' },
           { 'البند': 'الآلة الافتراضية لـ Scout', 'الرقم المعلن': 'نحو معالجين و2 GB ذاكرة و12 GB قرص' },
           { 'البند': 'الشبكة', 'الرقم المعلن': 'المزودون السحابيون يحتاجون إنترنت؛ والمحلية تعمل دون اتصال' },
         ],
@@ -2181,12 +2286,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'الأهداف: يبدأ الأمر /goal عملًا متعدد الخطوات يستمر في الخلفية، مع جداول زمنية وتنبيهات موافقة مفعّلة افتراضيًا.',
-          'يربط وضع Code ونافذة Skales Code محادثة بمجلد، مع أوضاع Plan وCode وAuto ومراجعة التغييرات كتلة بكتلة وgit داخل النافذة.',
+          'يربط وضع Code ونافذة Skales Code محادثة بمجلد، مع أوضاع Plan وCode وEdits وAuto ومراجعة التغييرات كتلة بكتلة وgit داخل النافذة.',
           'اختيار النموذج: تجربة Skales IQ، ومفاتيحك لدى مزودين كثيرين، وتسجيل الدخول باشتراك ChatGPT، وOllama وLM Studio وKoboldCpp وvLLM ونقاط نهاية مخصصة.',
           'Skales Local: خادم استدلال مدمج مع فهرس مختار من نماذج النص والرؤية والكلام والصور تعمل على عتادك.',
           'Studio: صور وفيديو وصوت وموسيقى ومسودات تصميم، عبر خدمات سحابية أو ComfyUI محلي.',
           'واجهة الصوت Iris: كلمة تنبيه على الجهاز، بالأدوات نفسها المتاحة في جولة الدردشة.',
-          'Scout (تجريبي): وكلاء طويلو العمر يمكن أن يعملوا في آلة افتراضية خاصة بهم، تستطيع مشاهدتها وتولّي التحكم.',
+          'Scout: وكلاء طويلو العمر يمكن أن يعملوا في آلة افتراضية خاصة بهم، تستطيع مشاهدتها وتولّي التحكم. ويحدد إعداد واحد Asks first أو Balanced أو Auto؛ وبحسب الجهة المطوّرة يُطلب الإذن دائمًا قبل الإرسال والحذف والدفع واستخدام بيانات الدخول المخزنة.',
+          'ضبط التكلفة: بحسب الجهة المطوّرة، سعر تراكمي لكل محادثة وحد اختياري يتوقف عنده Skales ويسأل هل يتابع.',
           'التكاملات: WordPress والتقاويم والبريد وNotion وGitHub وTelegram وDiscord وWhatsApp وSlack وSignal وHome Assistant وخوادم MCP وAgent Skills (SKILL.md).',
           'إضافات: إضافات Office وامتداد Chrome وأداة استيراد لبيانات ChatGPT وClaude وOpenClaw وHermes Agent.',
         ],
@@ -2200,6 +2306,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'ما يغادر الجهاز: فحص التحديثات (كل أربع ساعات على سطح المكتب) يرسل اسم البرنامج والإصدار ونظام التشغيل والمعمارية ومعرّف البناء ونتيجة فحص سلامة، ولا تُرسل تقارير الأخطاء إلا عندما ترسلها أنت. إحصاءات الاستخدام وخلاصة Discover العامة اختياريتان ومعطّلتان افتراضيًا. أما الوسيط المستخدم لإقران الهاتف فيشفّر الرسائل من طرف إلى طرف، لكنه يرى أسماء الأجهزة ومعرّفاتها وأوقات الاتصال وأحجام الرسائل.',
           'تجربة Skales IQ هي مسار النموذج الوحيد الذي يمر عبر الجهة المطوّرة. يقول الإشعار إنها تخزّن عنوان بريدك ومعرّفات مشفّرة بالتجزئة، وتمرّر الطلبات إلى OpenRouter, Inc. في الولايات المتحدة مع تعليمات بعدم الاحتفاظ بالبيانات، ولا تخزّن المطالبات ولا الإجابات. أما مع مفتاحك الخاص فتذهب الطلبات من جهازك مباشرة إلى ذلك المزوّد.',
           'يضيف ملف README وضع خصوصية يُبقي الذاكرة خارج المطالبات المرسلة إلى النماذج السحابية. لم تفحص PromptQuorum حركة الشبكة ولم تتحقق من أي من هذه الأقوال.',
+          '**الوصول عن بُعد معطّل افتراضيًا.** بحسب الجهة المطوّرة، يجعل تفعيله من Settings ثم Security تطبيق Skales متاحًا عبر شبكتك أو Tailscale، محميًا برمز وصول، مع رمز اختياري من ستة أرقام من تطبيق المصادقة لجلسات المتصفح. أبقِه معطّلًا ما لم تحتج إليه، ولا تعرّضه للإنترنت، وأنشئ رمزًا جديدًا إذا تسرّب رابط.',
         ],
       },
       license: {
@@ -2207,7 +2314,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'الترخيص والتكلفة',
         content: [
           '**Skales برنامج مملوك بموجب Skales End User Licence Agreement، مجاني للاستخدام الخاص والتعليم والشركات التي لا يزيد عدد العاملين فيها على شخصين.**',
-          'تقول النسخة 1.3 من الاتفاقية، المؤرخة في 9 نوفمبر 2026، إن Skales ليس مفتوح المصدر ولا متاح المصدر. تحتاج الفرق الأكبر والشركات والجهات العامة إلى ترخيص تجاري مكتوب بعد 30 يومًا من التقييم، ويتطلب الاستضافة أو إعادة العلامة اتفاقًا منفصلًا. وبحسب README، وُزّعت الإصدارات حتى 12.9.27 بموجب Business Source License 1.1.',
+          'تقول النسخة 1.3 من الاتفاقية، المؤرخة في 9 نوفمبر 2026، إن Skales ليس مفتوح المصدر ولا متاح المصدر. تحتاج الفرق الأكبر والشركات والجهات العامة إلى ترخيص تجاري مكتوب بعد 30 يومًا من التقييم، ويتطلب الاستضافة أو إعادة العلامة اتفاقًا منفصلًا. وبحسب README، وُزّعت الإصدارات حتى 12.9.27 بموجب Business Source License 1.1. وتنص الاتفاقية أيضًا على أن تسليم سير العمل أو الإضافات أو الأتمتة التي أعددتها إلى عميل يتطلب إذنًا كتابيًا مسبقًا، ويكفي بريد إلكتروني من Skales.',
           'لا تنشر صفحات الترخيص سعرًا للتراخيص التجارية. وتكاليف النموذج منفصلة: تدفع لمزوّدك الخاص أو تستخدم تجربة Skales IQ المجانية التي لا تذكر المصادر المقروءة هنا حصتها.',
         ],
       },
@@ -2232,11 +2339,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'لا يناسب: من يحتاج إلى شيفرة مفتوحة المصدر أو تدقيق مستقل للشيفرة؛ فلا شيفرة مصدرية منشورة.',
           'لا يناسب: الشركات التي يزيد عدد العاملين فيها على شخصين وليس لديها ترخيص تجاري.',
-          'غير متحقق منه: أرقام الجهة المطوّرة نفسها متعارضة. فعدد المزودين 15+ في README و26 في وصف المستودع و29 في الموقع؛ وعدد الأدوات المدمجة 400+ في الموقع و260+ في README.',
+          'غير متحقق منه: أرقام الجهة المطوّرة نفسها متعارضة. فعدد المزودين 15+ في README و26 في وصف المستودع و29 في الموقع؛ وعدد الأدوات المدمجة 400+ في الموقع و260+ في README. وأدوات الهاتف الأصلية 289 في الموقع و62 في README.',
           'غير متحقق منه: التوقيع والتوثيق على macOS ونتيجة فحص مضادات الفيروسات في صفحة التنزيل أقوال من الجهة المطوّرة؛ ومثبّت Windows غير موقَّع.',
-          'غير متحقق منه: Scout موسوم بأنه تجريبي، ولم يُختبر عزل آلته الافتراضية.',
+          'غير متحقق منه: تقول ملاحظات الإصدار إن Scout خرج من المرحلة التجريبية، لكن وصف Google Play ما زال يصفه بالتجريبي؛ ولم يُختبر عزل آلته الافتراضية.',
           'غير متحقق منه: لم تُختبر تنبيهات الموافقة ولا صندوق الملفات المعزول ولا أقوال الخصوصية، ولأن الشيفرة مغلقة لا يمكن فحصها في الشيفرة.',
-          'غير متحقق منه: صفحة Google Play لا تُعرض إلا بتفعيل JavaScript ولم تُقرأ؛ وصفحة App Store اطّلعنا على عنوانها فقط.',
+          'غير متحقق منه: بيان أمان البيانات في Google Play (عدم مشاركة البيانات مع أطراف ثالثة) يصرّح به المطوّر، ويذكر App Store إصدار iOS 15.1 أو أحدث بينما يقول الموقع iOS 16+.',
           'غير متحقق منه: أرقام التثبيت والدول والتنزيل في الصفحة الرئيسية، وما إذا كانت نماذج Skales Local كافية لعمل الوكلاء؛ ولم تُجرَ أي اختبارات أداء.',
         ],
       },
@@ -2280,6 +2387,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'ماذا يحدث عندما ينفد النموذج التجريبي المجاني؟',
             a: 'يقول الموقع إنه يمكنك لصق مفتاح مزوّدك الخاص أو التحويل إلى نموذج محلي ومواصلة العمل دون تكلفة من Skales. أما حجم حصة التجربة فلا تذكره المصادر المقروءة هنا.',
           },
+          {
+            q: 'هل Skales آمن؟',
+            a: 'لم تختبره PromptQuorum، ولا يمكن تدقيق الشيفرة المغلقة. تقول الجهة المطوّرة إن تنبيهات الموافقة ومفتاح الإيقاف مفعّلان افتراضيًا. أبقِهما كذلك، وابدأ بمجلد غير حساس، وانتبه إلى أن مثبّت Windows غير موقَّع.',
+          },
+          {
+            q: 'كم يحتاج Skales من الذاكرة؟',
+            a: 'بحسب أرقام الجهة المطوّرة يستهلك التطبيق نحو 300 MB من RAM ولا يحتاج إلى GPU. وتحتاج النماذج المحلية إلى أكثر بحسب النموذج المختار.',
+          },
+          {
+            q: 'هل يستطيع Skales إنشاء الصور؟',
+            a: 'تقول الجهة المطوّرة نعم: ينشئ Studio الصور والفيديو والصوت والموسيقى ومسودات التصميم عبر خدمات سحابية أو ComfyUI محلي. لم تختبر PromptQuorum النتائج.',
+          },
         ],
       },
       verdict: {
@@ -2287,24 +2406,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'الخلاصة',
         content: [
           '**يستحق Skales نظرة إن كنت تريد تطبيق وكيل على أجهزتك الخاصة تختار فيه النموذج، وتقبل البرمجيات مغلقة المصدر.**',
-          'على الورق يغطي الكثير: ملفات تثبيت لخمس منصات، وفئة مجانية للشركات الصغيرة، وتخزين محلي للبيانات، وخيارات للنماذج المحلية، وتنبيهات موافقة مفعّلة افتراضيًا، وسجل إصدارات نشط بالإصدار 12.9.65 في 10 نوفمبر 2026.',
-          'والمقايضات حقيقية. لا يمكن تدقيق الشيفرة، ومثبّت Windows غير موقَّع، وScout تجريبي، وأرقام الجهة المطوّرة نفسها متعارضة. لم تختبر PromptQuorum التطبيق. جرّبه على مجلد غير حساس، وأبقِ تنبيهات الموافقة مفعّلة، وتحقق من المزوّد الذي يتلقى مطالباتك قبل أن تعتمد عليه.',
+          'على الورق يغطي الكثير: ملفات تثبيت لخمس منصات، وفئة مجانية للشركات الصغيرة، وتخزين محلي للبيانات، وخيارات للنماذج المحلية، وتنبيهات موافقة مفعّلة افتراضيًا، وسجل إصدارات نشط بالإصدار 12.9.70 في 24 نوفمبر 2026.',
+          'والمقايضات حقيقية. لا يمكن تدقيق الشيفرة، ومثبّت Windows غير موقَّع، وScout لم يخرج من المرحلة التجريبية إلا مؤخرًا، وأرقام الجهة المطوّرة نفسها متعارضة. لم تختبر PromptQuorum التطبيق. جرّبه على مجلد غير حساس، وأبقِ تنبيهات الموافقة مفعّلة، وتحقق من المزوّد الذي يتلقى مطالباتك قبل أن تعتمد عليه.',
         ],
       },
       sources: {
         id: 'sources',
         title: 'المصادر',
         items: [
-          '[موقع Skales](https://skales.app) — وصف الجهة المطوّرة للوكيل والأهداف وStudio وScout والصوت، تم التحقق في 17 نوفمبر 2026.',
-          '[صفحة التنزيل](https://skales.app/download/) — مثبّتات كل نظام ومتطلبات النظام وملاحظات التشغيل الأول، تم التحقق في 17 نوفمبر 2026.',
-          '[صفحة النماذج](https://skales.app/models/) — Skales IQ وSkales Local وقائمة المزودين، تم التحقق في 17 نوفمبر 2026.',
-          '[صفحة الهاتف](https://skales.app/mobile/) — تطبيق Android وiOS والوضعان المنفرد والمقترن، تم التحقق في 17 نوفمبر 2026.',
-          '[صفحة الترخيص](https://skales.app/licence/) — End User Licence Agreement 1.3، تم التحقق في 17 نوفمبر 2026.',
-          '[إشعار الخصوصية](https://skales.app/privacy/) — الجهة المسؤولة ومسارات البيانات وSkales IQ والوسيط، تم التحقق في 17 نوفمبر 2026.',
-          '[الإفصاح القانوني (Imprint)](https://skales.app/imprint/) — الجهة المطوّرة، نشاط فردي في فيينا، تم التحقق في 17 نوفمبر 2026.',
-          '[مستودع Skales على GitHub](https://github.com/skalesapp/skales) — README وتاريخ التراخيص وتاريخ إنشاء المستودع وعدد النجوم، تم التحقق في 17 نوفمبر 2026.',
-          '[الإصدار v12.9.65](https://github.com/skalesapp/skales/releases/tag/v12.9.65) — أحدث إصدار وتاريخه وملفات التثبيت، تم التحقق في 17 نوفمبر 2026.',
-          '[Skales على App Store](https://apps.apple.com/us/app/skales/id6763328966) — صفحة iOS، تم التحقق في 17 نوفمبر 2026.',
+          '[موقع Skales](https://skales.app) — وصف الجهة المطوّرة للوكيل والأهداف وStudio وScout والصوت، تم التحقق في 19 ديسمبر 2026.',
+          '[صفحة التنزيل](https://skales.app/download/) — مثبّتات كل نظام ومتطلبات النظام وملاحظات التشغيل الأول، تم التحقق في 19 ديسمبر 2026.',
+          '[صفحة النماذج](https://skales.app/models/) — Skales IQ وSkales Local وقائمة المزودين، تم التحقق في 19 ديسمبر 2026.',
+          '[صفحة الهاتف](https://skales.app/mobile/) — تطبيق Android وiOS والوضعان المنفرد والمقترن، تم التحقق في 19 ديسمبر 2026.',
+          '[صفحة الترخيص](https://skales.app/licence/) — End User Licence Agreement 1.3، تم التحقق في 19 ديسمبر 2026.',
+          '[إشعار الخصوصية](https://skales.app/privacy/) — الجهة المسؤولة ومسارات البيانات وSkales IQ والوسيط، تم التحقق في 19 ديسمبر 2026.',
+          '[الإفصاح القانوني (Imprint)](https://skales.app/imprint/) — الجهة المطوّرة، نشاط فردي في فيينا، تم التحقق في 19 ديسمبر 2026.',
+          '[مستودع Skales على GitHub](https://github.com/skalesapp/skales) — README وتاريخ التراخيص وتاريخ إنشاء المستودع وعدد النجوم، تم التحقق في 19 ديسمبر 2026.',
+          '[الإصدار v12.9.70](https://github.com/skalesapp/skales/releases/tag/v12.9.70) — أحدث إصدار وتاريخه وملفات التثبيت، تم التحقق في 19 ديسمبر 2026.',
+          '[Skales على App Store](https://apps.apple.com/us/app/skales/id6763328966) — صفحة iOS، تم التحقق في 19 ديسمبر 2026.',
+          '[Skales على Google Play](https://play.google.com/store/apps/details?id=app.skales.mobile) — صفحة Android وبيان أمان البيانات، تم التحقق في 19 ديسمبر 2026.',
         ],
       },
       relatedReading: {
@@ -2324,14 +2444,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-17',
-    dateModified: '2026-11-17',
-    next_refresh_due: '2027-05-18',
+    dateModified: '2026-12-19',
+    next_refresh_due: '2027-06-19',
     theme: 'Local AI Agents & Tool Use',
     heroImage: '/images/skales-review-hero-ko.webp',
     title: 'Skales 리뷰: 내 키나 로컬 모델로 쓰는 AI 에이전트 앱',
     seoTitle: 'Skales 리뷰: 내 키·로컬 모델 AI 에이전트 앱',
     intro:
-      'Skales는 AI 에이전트로 동작하는 데스크톱·휴대폰 앱입니다. 목표, 코딩 작업, 음성 요청을 전달하면 자체 도구로 단계를 실행하고, 위험한 작업 전에는 승인을 요청합니다. 오스트리아 빈의 개인사업자 Mario Simic이 만들었습니다. 이 리뷰는 제작자의 웹사이트, GitHub 배포용 저장소, 라이선스·개인정보 페이지, 릴리스 파일을 바탕으로 2026년 11월 17일에 확인한 내용입니다. PromptQuorum은 이 앱을 설치하거나 테스트하지 않았습니다.',
+      'Skales는 AI 에이전트로 동작하는 데스크톱·휴대폰 앱입니다. 목표, 코딩 작업, 음성 요청을 전달하면 자체 도구로 단계를 실행하고, 위험한 작업 전에는 승인을 요청합니다. 오스트리아 빈의 개인사업자 Mario Simic이 만들었습니다. 이 리뷰는 제작자의 웹사이트, GitHub 배포용 저장소, 라이선스·개인정보 페이지, 릴리스 파일을 바탕으로 2026년 12월 19일에 확인한 내용입니다. PromptQuorum은 이 앱을 설치하거나 테스트하지 않았습니다.',
     metaDescription:
       'Skales는 독점 라이선스 AI 에이전트 앱(Windows·Mac·Linux·Android·iOS)입니다. 설치, 모델, 개인정보, 라이선스를 살펴봅니다. 2인까지 무료.',
     twitterDescription:
@@ -2352,20 +2472,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     leadAnswerBlock:
-      '**Skales는 Windows, macOS, Linux, Android, iOS용 독점 라이선스 AI 에이전트 앱으로, 데이터를 기기에 보관하고 모델은 내 제공업체 키, 무료 체험 모델, 로컬 모델 중에서 고를 수 있습니다.** 개인 사용, 교육, 2인 이하 사업체는 무료입니다. 소스 코드가 공개되어 있지 않아 승인 절차와 개인정보 관련 설명을 독립적으로 검증할 수 없습니다.',
+      '**Skales는 데스크톱과 휴대폰용 독점 라이선스 AI 에이전트 앱으로, 데이터를 기기에 보관하고 내 키, 체험 모델 또는 로컬 모델로 동작합니다.** 개인 사용과 2인 이하 사업체는 무료입니다. 소스가 비공개라 보호 기능을 검증할 수 없습니다.',
     quickAnswerTop: {
       ko: {
         question: 'Skales는 무엇이며 누구에게 맞나요?',
         answer:
           'Skales는 선택한 모델로 컴퓨터나 휴대폰에서 여러 단계의 작업을 계획하고 실행하는 AI 에이전트 앱입니다. 채팅, 코딩, 백그라운드 목표를 하나의 에이전트로 처리하고 싶고 비공개 소스 소프트웨어를 받아들일 수 있는 분에게 맞습니다.',
         bullets: [
-          '버전 12.9.65, 2026년 11월 10일 출시. 방치된 프로젝트 경고 없음.',
+          '버전 12.9.70, 2026년 11월 24일 출시. 방치된 프로젝트 경고 없음.',
           '설치 파일: .exe, .dmg, .deb, AppImage와 Google Play·App Store 앱.',
           '모델: 무료 체험 모델, 내 제공업체 키, Skales Local, Ollama, LM Studio.',
           '라이선스: Skales End User Licence Agreement 1.3, 2인까지 무료.',
           '제작 주체: 오스트리아 빈의 개인사업자.',
         ],
-        updatedDate: '2026-11',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -2418,8 +2538,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '개요',
         content: [
           '**Skales는 에이전트 하네스입니다. AI 모델에 도구, 메모리, 계획, 승인 요청을 더하는 데스크톱·휴대폰 앱입니다.**',
-          `Skales는 Mario Simic이 만들었으며, 법적 고지(Imprint)에 따르면 오스트리아 빈에서 Skales라는 이름으로 개인사업자로 활동합니다. GitHub 저장소는 2026년 3월 8일에 만들어졌고 스타가 ${ST.ko('skales')}개 표시됩니다. 버전 12.9.65가 2026년 11월 10일에 공개된 최신 릴리스이므로 개발이 계속되고 있으며 방치된 프로젝트 경고는 해당되지 않습니다.`,
-          '제작자에 따르면 /goal로 목표를 입력하면 Skales가 단계를 계획하고 백그라운드에서 처리합니다. 사이트와 README에 언급된 다른 구성 요소로는 폴더 안에서 작업하는 Code 모드, 이미지·동영상·디자인용 Studio, 기기에서 동작하는 호출어를 갖춘 음성 인터페이스 Iris, 화면 위의 Desktop Buddy, 그리고 선택적으로 전용 가상 머신을 가질 수 있는 장기 실행 에이전트 Scout(베타)가 있습니다.',
+          `Skales는 Mario Simic이 만들었으며, 법적 고지(Imprint)에 따르면 오스트리아 빈에서 Skales라는 이름으로 개인사업자로 활동합니다. GitHub 저장소는 2026년 3월 8일에 만들어졌고 스타가 ${ST.ko('skales')}개 표시됩니다. 버전 12.9.70가 2026년 11월 24일에 공개된 최신 릴리스이므로 개발이 계속되고 있으며 방치된 프로젝트 경고는 해당되지 않습니다.`,
+          '제작자에 따르면 /goal로 목표를 입력하면 Skales가 단계를 계획하고 백그라운드에서 처리합니다. 사이트와 README에 언급된 다른 구성 요소로는 폴더 안에서 작업하는 Code 모드, 이미지·동영상·디자인용 Studio, 기기에서 동작하는 호출어를 갖춘 음성 인터페이스 Iris, 화면 위의 Desktop Buddy, 그리고 선택적으로 전용 가상 머신을 가질 수 있는 장기 실행 에이전트 Scout가 있습니다. 12.9.70 릴리스 노트에 따르면 Scout는 베타를 마쳤습니다.',
           'Skales Mobile은 Android와 iOS용 별도 앱입니다. 제작자는 단독으로 동작하거나 종단 간 암호화 릴레이를 통해 데스크톱과 페어링할 수 있다고 설명합니다. 사이트에는 MCP 서버, Agent Skills 가져오기, 별도 MIT 라이선스 저장소인 DevKit도 소개되어 있습니다.',
           '이는 제작자의 설명입니다. PromptQuorum은 Skales를 실행하지 않았으며 신뢰성, 속도, 출력 품질을 측정하지 않았습니다.',
         ],
@@ -2429,7 +2549,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '구하는 방법',
         content: [
           '**Skales는 일반 앱처럼 설치합니다. 제작자의 다운로드 페이지에서 운영체제별 설치 파일을 받으며 터미널은 필요 없습니다.**',
-          '제작자에 따르면 Windows 빌드는 코드 서명이 되어 있지 않아 Windows SmartScreen이 한 번 안내를 표시합니다. macOS 빌드는 Apple Developer ID로 서명되고 공증된 것으로 설명됩니다. GitHub 릴리스 v12.9.65에는 다운로드 페이지와 같은 종류의 설치 파일이 올라와 있습니다.',
+          '제작자에 따르면 Windows 빌드는 코드 서명이 되어 있지 않아 Windows SmartScreen이 한 번 안내를 표시합니다. macOS 빌드는 Apple Developer ID로 서명되고 공증된 것으로 설명됩니다. GitHub 릴리스 v12.9.70에는 다운로드 페이지와 같은 종류의 설치 파일이 올라와 있습니다.',
         ],
         columns: ['플랫폼', '구하는 방법'],
         rows: [
@@ -2455,7 +2575,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '항목': '사용 RAM', '명시된 수치': '일반 사용 시 약 300 MB(다운로드 페이지)' },
           { '항목': 'GPU', '명시된 수치': '앱 자체에는 불필요(다운로드 페이지)' },
           { '항목': '운영체제', '명시된 수치': 'Windows 10/11 64비트, macOS 11 이상, Linux x64' },
-          { '항목': '휴대폰', '명시된 수치': 'Android 10 이상, iOS 16 이상' },
+          { '항목': '휴대폰', '명시된 수치': 'Android 10 이상, iOS 16 이상(App Store: 15.1 이상)' },
           { '항목': 'Scout 가상 머신', '명시된 수치': '약 CPU 2개, 메모리 2 GB, 디스크 12 GB' },
           { '항목': '네트워크', '명시된 수치': '클라우드는 인터넷 필요, 로컬 모델은 오프라인 가능' },
         ],
@@ -2469,12 +2589,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '목표: /goal로 여러 단계의 작업을 시작하면 백그라운드에서 계속되며, 일정과 기본으로 켜진 승인 절차가 있습니다.',
-          'Code 모드와 Skales Code 창은 대화를 폴더에 연결하며, Plan·Code·Auto 모드, 변경 사항의 블록 단위 검토, 창 안의 git을 제공합니다.',
+          'Code 모드와 Skales Code 창은 대화를 폴더에 연결하며, Plan·Code·Edits·Auto 모드, 변경 사항의 블록 단위 검토, 창 안의 git을 제공합니다.',
           '모델 선택: Skales IQ 체험, 여러 제공업체의 내 키, ChatGPT 구독으로 로그인, Ollama, LM Studio, KoboldCpp, vLLM, 사용자 지정 엔드포인트.',
           'Skales Local: 내장 추론 서버와, 내 하드웨어에서 실행되는 텍스트·비전·음성·이미지 모델의 선별된 카탈로그.',
           'Studio: 이미지, 동영상, 음성, 음악, 디자인 초안. 클라우드 서비스 또는 로컬 ComfyUI를 사용합니다.',
           '음성 인터페이스 Iris: 기기에서 동작하는 호출어와 채팅 턴과 같은 도구.',
-          'Scout(베타): 전용 가상 머신에서 실행할 수 있는 장기 에이전트로, 지켜보다가 직접 넘겨받을 수 있습니다.',
+          'Scout: 전용 가상 머신에서 실행할 수 있는 장기 에이전트로, 지켜보다가 직접 넘겨받을 수 있습니다. 하나의 설정에서 Asks first, Balanced, Auto를 고르며, 제작자에 따르면 전송, 삭제, 결제, 금고의 로그인 정보 사용은 항상 확인을 요청합니다.',
+          '비용 관리: 제작자에 따르면 대화별 누적 비용이 표시되고, 선택 사항인 한도에 도달하면 Skales가 멈추고 계속할지 묻습니다.',
           '연동: WordPress, 캘린더, 이메일, Notion, GitHub, Telegram, Discord, WhatsApp, Slack, Signal, Home Assistant, MCP 서버, Agent Skills(SKILL.md).',
           '부가 기능: Office 추가 기능, Chrome 확장 프로그램, ChatGPT·Claude·OpenClaw·Hermes Agent 데이터 가져오기 도구.',
         ],
@@ -2488,6 +2609,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '기기를 떠나는 것: 업데이트 확인(데스크톱은 4시간마다)은 프로그램 이름, 버전, 운영체제, 아키텍처, 빌드 식별자, 무결성 검사 결과를 전송하며, 버그 보고서는 사용자가 보낼 때만 전송됩니다. 사용 통계와 공개 Discover 피드는 선택 사항이며 기본값은 꺼짐입니다. 휴대폰 페어링에 쓰이는 릴레이는 메시지를 종단 간 암호화하지만, 기기 이름과 식별자, 연결 시각, 메시지 크기는 볼 수 있습니다.',
           'Skales IQ 체험은 제작자를 거치는 유일한 모델 경로입니다. 고지에 따르면 이메일 주소와 해시된 식별자를 저장하고, 데이터 보존 제로 지시를 붙여 요청을 미국의 OpenRouter, Inc.로 전달하며, 프롬프트와 응답은 저장하지 않습니다. 내 키를 쓰면 요청은 내 기기에서 해당 제공업체로 바로 전송됩니다.',
           'README에는 클라우드 모델로 보내는 프롬프트에서 메모리를 제외하는 개인정보 보호 모드도 나와 있습니다. PromptQuorum은 네트워크 트래픽을 점검하지 않았으며 이 설명들을 검증하지 않았습니다.',
+          '**원격 접속은 기본적으로 꺼져 있습니다.** 제작자에 따르면 Settings, Security에서 켜면 접근 토큰으로 보호된 상태로 네트워크나 Tailscale을 통해 Skales에 접속할 수 있고, 브라우저 세션에는 인증 앱의 6자리 코드를 선택적으로 쓸 수 있습니다. 필요하지 않으면 꺼 두고, 인터넷에 노출하지 말며, 링크가 유출되면 토큰을 새로 발급하십시오.',
         ],
       },
       license: {
@@ -2495,7 +2617,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '라이선스와 비용',
         content: [
           '**Skales는 Skales End User Licence Agreement에 따른 독점 소프트웨어로, 개인 사용, 교육, 2인 이하 사업체는 무료입니다.**',
-          '2026년 11월 9일자 약관 버전 1.3은 Skales가 오픈 소스도, 소스 공개형도 아니라고 밝힙니다. 더 큰 팀, 기업, 공공기관은 30일 평가 후 서면 상용 라이선스가 필요하고, 호스팅이나 화이트라벨은 별도 계약이 필요합니다. README에 따르면 12.9.27까지의 릴리스는 Business Source License 1.1로 제공되었습니다.',
+          '2026년 11월 9일자 약관 버전 1.3은 Skales가 오픈 소스도, 소스 공개형도 아니라고 밝힙니다. 더 큰 팀, 기업, 공공기관은 30일 평가 후 서면 상용 라이선스가 필요하고, 호스팅이나 화이트라벨은 별도 계약이 필요합니다. README에 따르면 12.9.27까지의 릴리스는 Business Source License 1.1로 제공되었습니다. 약관은 또한 직접 만든 워크플로, 플러그인, 자동화를 고객에게 넘기려면 사전 서면 허가가 필요하며 Skales의 이메일로 충분하다고 밝힙니다.',
           '라이선스 페이지에는 상용 라이선스 가격이 공개되어 있지 않습니다. 모델 비용은 별도입니다. 내 제공업체에 직접 지불하거나 무료 Skales IQ 체험을 쓰며, 체험 한도는 여기서 읽은 출처에 명시되어 있지 않습니다.',
         ],
       },
@@ -2520,11 +2642,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '맞지 않음: 오픈 소스 코드나 독립적인 소스 감사가 필요한 분. 공개된 소스가 없습니다.',
           '맞지 않음: 상용 라이선스 없이 3인 이상으로 운영하는 기업.',
-          '미확인: 제작자 자신의 수치가 서로 다릅니다. 제공업체 수는 README에서 15개 이상, 저장소 설명에서 26개, 웹사이트에서 29개이며, 내장 도구는 웹사이트에서 400개 이상, README에서 260개 이상입니다.',
+          '미확인: 제작자 자신의 수치가 서로 다릅니다. 제공업체 수는 README에서 15개 이상, 저장소 설명에서 26개, 웹사이트에서 29개이며, 내장 도구는 웹사이트에서 400개 이상, README에서 260개 이상입니다. 휴대폰 네이티브 도구는 웹사이트에서 289개, README에서 62개입니다.',
           '미확인: macOS 서명과 공증, 다운로드 페이지의 백신 검사 결과는 제작자의 설명입니다. Windows 설치 프로그램은 서명되어 있지 않습니다.',
-          '미확인: Scout는 베타로 표시되어 있으며 가상 머신의 격리는 테스트하지 않았습니다.',
+          '미확인: 릴리스 노트는 Scout가 베타를 마쳤다고 하지만 Google Play 설명에는 아직 베타로 되어 있으며, 가상 머신의 격리는 테스트하지 않았습니다.',
           '미확인: 승인 절차, 파일 샌드박스, 개인정보 관련 설명은 테스트하지 않았고, 소스가 비공개라 코드로 확인할 수도 없습니다.',
-          '미확인: Google Play 페이지는 JavaScript로만 표시되어 읽지 못했고, App Store 페이지는 제목만 확인했습니다.',
+          '미확인: Google Play의 데이터 보안 항목(제3자와 공유 없음)은 개발자가 신고한 내용이며, App Store는 iOS 15.1 이상, 웹사이트는 iOS 16 이상이라고 안내합니다.',
           '미확인: 홈페이지의 설치 수, 국가 수, 다운로드 수와 Skales Local 모델이 에이전트 작업에 충분한지 여부. 벤치마크는 실행하지 않았습니다.',
         ],
       },
@@ -2568,6 +2690,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: '무료 체험 모델을 다 쓰면 어떻게 되나요?',
             a: '사이트에 따르면 내 제공업체 키를 붙여 넣거나 로컬 모델로 전환해 Skales 측 비용 없이 계속 쓸 수 있습니다. 체험 한도의 크기는 여기서 읽은 출처에 명시되어 있지 않습니다.',
           },
+          {
+            q: 'Skales는 안전한가요?',
+            a: 'PromptQuorum은 테스트하지 않았으며 비공개 코드는 감사할 수 없습니다. 제작자는 승인 요청과 킬 스위치가 기본으로 켜져 있다고 밝힙니다. 켜 둔 채 민감하지 않은 폴더부터 시작하고, Windows 설치 파일이 서명되지 않은 점을 확인하십시오.',
+          },
+          {
+            q: 'Skales에는 RAM이 얼마나 필요한가요?',
+            a: '제작자 수치로는 앱이 약 300 MB의 RAM을 쓰며 GPU가 필요 없습니다. 로컬 모델은 선택한 모델에 따라 더 필요합니다.',
+          },
+          {
+            q: 'Skales로 이미지를 만들 수 있나요?',
+            a: '제작자는 가능하다고 밝힙니다. Studio는 클라우드 서비스나 로컬 ComfyUI로 이미지, 동영상, 음성, 음악, 디자인 초안을 만듭니다. PromptQuorum은 결과물을 테스트하지 않았습니다.',
+          },
         ],
       },
       verdict: {
@@ -2575,24 +2709,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '총평',
         content: [
           '**내 기기에서 모델을 직접 고를 수 있는 에이전트 앱을 원하고 비공개 소스 소프트웨어를 받아들일 수 있다면 Skales는 살펴볼 만합니다.**',
-          '사양상으로는 많은 것을 갖췄습니다. 5개 플랫폼용 설치 파일, 소규모 사업체를 위한 무료 구간, 로컬 데이터 저장, 로컬 모델 선택지, 기본으로 켜진 승인 요청, 그리고 2026년 11월 10일 버전 12.9.65로 이어지는 활발한 릴리스 이력입니다.',
-          '단점도 분명합니다. 코드를 감사할 수 없고, Windows 설치 프로그램은 서명되어 있지 않으며, Scout는 베타이고, 제작자 자신의 수치도 서로 다릅니다. PromptQuorum은 이 앱을 테스트하지 않았습니다. 민감하지 않은 폴더에서 시험해 보고, 승인 요청을 켜 두며, 의존하기 전에 어떤 제공업체가 프롬프트를 받는지 확인하십시오.',
+          '사양상으로는 많은 것을 갖췄습니다. 5개 플랫폼용 설치 파일, 소규모 사업체를 위한 무료 구간, 로컬 데이터 저장, 로컬 모델 선택지, 기본으로 켜진 승인 요청, 그리고 2026년 11월 24일 버전 12.9.70로 이어지는 활발한 릴리스 이력입니다.',
+          '단점도 분명합니다. 코드를 감사할 수 없고, Windows 설치 프로그램은 서명되어 있지 않으며, Scout는 베타를 마친 지 얼마 되지 않았고, 제작자 자신의 수치도 서로 다릅니다. PromptQuorum은 이 앱을 테스트하지 않았습니다. 민감하지 않은 폴더에서 시험해 보고, 승인 요청을 켜 두며, 의존하기 전에 어떤 제공업체가 프롬프트를 받는지 확인하십시오.',
         ],
       },
       sources: {
         id: 'sources',
         title: '출처',
         items: [
-          '[Skales 웹사이트](https://skales.app) — 에이전트, 목표, Studio, Scout, 음성에 대한 제작자의 설명. 2026년 11월 17일 확인.',
-          '[다운로드 페이지](https://skales.app/download/) — 운영체제별 설치 파일, 시스템 요구 사항, 첫 실행 안내. 2026년 11월 17일 확인.',
-          '[모델 페이지](https://skales.app/models/) — Skales IQ, Skales Local, 제공업체 목록. 2026년 11월 17일 확인.',
-          '[모바일 페이지](https://skales.app/mobile/) — Android·iOS 앱, 단독 모드와 페어링 모드. 2026년 11월 17일 확인.',
-          '[라이선스 페이지](https://skales.app/licence/) — End User Licence Agreement 1.3. 2026년 11월 17일 확인.',
-          '[개인정보 고지](https://skales.app/privacy/) — 관리자, 데이터 경로, Skales IQ, 릴레이. 2026년 11월 17일 확인.',
-          '[법적 고지(Imprint)](https://skales.app/imprint/) — 제작 주체, 빈의 개인사업자. 2026년 11월 17일 확인.',
-          '[Skales GitHub 저장소](https://github.com/skalesapp/skales) — README, 라이선스 변천, 저장소 생성일, 스타 수. 2026년 11월 17일 확인.',
-          '[릴리스 v12.9.65](https://github.com/skalesapp/skales/releases/tag/v12.9.65) — 최신 릴리스, 날짜, 설치 파일. 2026년 11월 17일 확인.',
-          '[App Store의 Skales](https://apps.apple.com/us/app/skales/id6763328966) — iOS 페이지. 2026년 11월 17일 확인.',
+          '[Skales 웹사이트](https://skales.app) — 에이전트, 목표, Studio, Scout, 음성에 대한 제작자의 설명. 2026년 12월 19일 확인.',
+          '[다운로드 페이지](https://skales.app/download/) — 운영체제별 설치 파일, 시스템 요구 사항, 첫 실행 안내. 2026년 12월 19일 확인.',
+          '[모델 페이지](https://skales.app/models/) — Skales IQ, Skales Local, 제공업체 목록. 2026년 12월 19일 확인.',
+          '[모바일 페이지](https://skales.app/mobile/) — Android·iOS 앱, 단독 모드와 페어링 모드. 2026년 12월 19일 확인.',
+          '[라이선스 페이지](https://skales.app/licence/) — End User Licence Agreement 1.3. 2026년 12월 19일 확인.',
+          '[개인정보 고지](https://skales.app/privacy/) — 관리자, 데이터 경로, Skales IQ, 릴레이. 2026년 12월 19일 확인.',
+          '[법적 고지(Imprint)](https://skales.app/imprint/) — 제작 주체, 빈의 개인사업자. 2026년 12월 19일 확인.',
+          '[Skales GitHub 저장소](https://github.com/skalesapp/skales) — README, 라이선스 변천, 저장소 생성일, 스타 수. 2026년 12월 19일 확인.',
+          '[릴리스 v12.9.70](https://github.com/skalesapp/skales/releases/tag/v12.9.70) — 최신 릴리스, 날짜, 설치 파일. 2026년 12월 19일 확인.',
+          '[App Store의 Skales](https://apps.apple.com/us/app/skales/id6763328966) — iOS 페이지. 2026년 12월 19일 확인.',
+          '[Google Play의 Skales](https://play.google.com/store/apps/details?id=app.skales.mobile) — Android 페이지와 데이터 보안 항목. 2026년 12월 19일 확인.',
         ],
       },
       relatedReading: {
