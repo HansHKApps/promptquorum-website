@@ -22,7 +22,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       en: {
         question: 'How do I build a WeChat bot with a local LLM?',
-        answer: 'Use WeChatFerry (Windows-only) to hook into the WeChat PC client, connect it to Ollama over its local HTTP API, and route incoming messages to a Qwen3 model. Total setup time is roughly 30–60 minutes for someone comfortable with Python. The hardware decision matters more than the software: a budget N150 mini PC is enough for a lightweight assistant; a Ryzen-class box is the right call if you want this to grow into a real always-on local AI server. Tencent\'s official ClawBot plugin is now a second route, and WeChatFerry\'s repository is archived, so compare both first.',
+        answer: 'Try Tencent\'s ClawBot plugin first; WeChatFerry is archived and carries more account risk. For the WeChatFerry route: use WeChatFerry (Windows-only) to hook into the WeChat PC client, connect it to Ollama over its local HTTP API, and route incoming messages to a Qwen3 model. Total setup time is roughly 30–60 minutes for someone comfortable with Python. The hardware decision matters more than the software: a budget N150 mini PC is enough for a lightweight assistant; a Ryzen-class box is the right call if you want this to grow into a real always-on local AI server.',
         bullets: [
           'WeChatFerry: a Windows hook library for WeChat. Its repository is archived (last update July 10, 2026); the last GitHub release pairs with WeChat client 3.9.12.51',
           'Ollama: local LLM backend (Qwen3 8B is the recommended starting model for Chinese)',
@@ -36,7 +36,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     snippetBlocks: [
       {
         type: 'one-sentence',
-        text: 'Build a WeChat personal assistant with WeChatFerry and Ollama on Windows — the LLM runs locally, message content never reaches a cloud AI API.',
+        text: 'Try Tencent\'s ClawBot plugin first; WeChatFerry is archived and carries more account risk. Build a WeChat personal assistant with WeChatFerry and Ollama on Windows — the LLM runs locally, message content never reaches a cloud AI API.',
       },
       {
         type: 'plain-terms',
@@ -60,7 +60,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     sections: {
       disclosure: {
         heading: 'Disclosure',
-        body: 'This page contains product links, not affiliate links — PromptQuorum is not enrolled in any affiliate program and the links on this page carry no affiliate tags; they earn no commission from clicks or purchases. We link to the manufacturer store and to major retailers because they are the actual purchase channels for this hardware. WeChatFerry, Ollama, and Qwen are free, open-source software — nothing on this page is a paid placement. Nothing below describes hands-on testing of this exact setup by PromptQuorum — hardware performance figures are estimates from published specifications and independent benchmarks, not a PromptQuorum-measured result.',
+        body: 'This page contains product links, not affiliate links — PromptQuorum is not enrolled in any affiliate program and the links on this page carry no affiliate tags; they earn no commission from clicks or purchases. We link to the manufacturer store and to major retailers because they are the actual purchase channels for this hardware. WeChatFerry, Ollama, and Qwen are free, open-source software — nothing on this page is a paid placement. Nothing below describes hands-on testing of this exact setup by PromptQuorum — hardware performance figures are unverified rough estimates, not measured by PromptQuorum.',
       },
       tldr: {
         isTldr: true,
@@ -87,9 +87,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       overview: {
         heading: 'What This Guide Builds',
-        body: 'This guide walks through building a personal AI assistant inside WeChat that:\n\n1. Monitors your WeChat messages in real time\n2. Passes incoming messages to a local Ollama model\n3. Returns AI-generated replies within roughly 3–15 seconds depending on hardware\n4. Maintains conversation context across multiple turns\n5. Responds only when triggered by a keyword (e.g., "@ai") to avoid answering every message, especially in group chats\n\nThe setup runs on a Windows PC or a Windows virtual machine — WeChatFerry hooks into the Windows WeChat client specifically, so macOS is not supported natively. The local LLM runs via Ollama; no cloud API keys are required, and the stack itself (WeChatFerry, Ollama, Qwen) is free and open source. The only real cost is the computer.',
+        body: 'This guide walks through building a personal AI assistant inside WeChat that:\n\n1. Monitors your WeChat messages in real time\n2. Passes incoming messages to a local Ollama model\n3. Returns AI-generated replies within roughly 3–15 seconds depending on hardware\n4. Maintains conversation context across multiple turns\n5. Responds only when triggered by a keyword (e.g., "@ai") to avoid answering every message, especially in group chats\n\nThe setup runs on a Windows PC or a Windows virtual machine — WeChatFerry hooks into the Windows WeChat client specifically, so macOS is not supported natively. The local LLM runs via Ollama; no cloud API keys are required, and the stack itself (WeChatFerry, Ollama, Qwen) is free and open source. The only real cost is the computer.\n\nThese speeds are unmeasured estimates; long replies can take a minute or more on CPU.',
         image: '/images/wechat-bot-architecture-flow-en.svg',
-        imageCaption: 'WeChat bot architecture: a WeChat message triggers WeChatFerry (Windows DLL injection), routed through a Python bridge to Ollama running Qwen3:8b, with a reply in roughly 3–15 seconds depending on hardware — every stage runs locally, with no cloud API call.',
+        imageCaption: 'WeChat bot architecture: a WeChat message triggers WeChatFerry (Windows DLL injection), routed through a Python bridge to Ollama running Qwen3:8b, with a reply in roughly 3–15 seconds depending on hardware — every stage runs locally, with no cloud API call. These speeds are unmeasured estimates; long replies can take a minute or more on CPU.',
       },
       officialRoute: {
         heading: 'The official route: WeChat ClawBot with a local model',
@@ -97,7 +97,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         codeBlock: 'ollama pull qwen3:8b\nollama launch openclaw\nopenclaw plugins install "@tencent-weixin/openclaw-weixin"\nopenclaw channels login --channel openclaw-weixin\nopenclaw gateway restart',
         items: [
           '**One-to-one chats only:** the [OpenClaw WeChat page](https://docs.openclaw.ai/channels/wechat) advertises direct chats, not group chats.',
-          '**Lock down who can message it:** the same page warns that plugin 2.4.8 does not register OpenClaw\'s pairing adapter, so the pairing commands cannot control who sends direct messages. Check this for your version and test from a second account.',
+          '**Lock down who can message it:** the same page warns that plugin 2.4.8 does not register OpenClaw\'s pairing adapter, so the pairing commands cannot control who sends direct messages. Check this for your version and test from a second account. The latest release is 2.4.10; the OpenClaw warning names 2.4.8, so test your own version.',
           '**Memory:** [Ollama recommends at least 64k tokens of context](https://docs.ollama.com/integrations/openclaw) for OpenClaw with local models, which needs far more memory than plain chat. Test this before relying on a 16 GB machine.',
           '**Ollama URL:** use the native address without `/v1`; [OpenClaw warns](https://docs.openclaw.ai/providers/ollama) that the OpenAI-compatible path breaks tool calling.',
           '**Alternative agent:** [CowAgent](https://docs.cowagent.ai/channels/weixin) also connects through the official WeChat channel (WeChat 8.0.69 or later, one-to-one). It can send proactive messages only within 24 hours of your last message, and it supports local Ollama models.',
@@ -132,7 +132,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         affiliateLinks: [
           { label: 'Check Minisforum UM890 Pro price — official store', url: 'https://store.minisforum.com/products/minisforum-um890pro-mini-pc', productName: 'Minisforum UM890 Pro', productCategory: 'hardware', priceRange: '$479–1,039' },
-          { label: 'Check Minisforum UM890 Pro price — Amazon', url: 'https://www.amazon.com/MINISFORUM-UM890-Pro-Computers-5600MHz/dp/B0D9YJLZP6', productName: 'Minisforum UM890 Pro', productCategory: 'hardware', priceRange: '$479–1,039' },
+          { label: 'Check Minisforum UM890 Pro price — Amazon', url: 'https://www.amazon.com/MINISFORUM-UM890-Pro-Computers-5600MHz/dp/B0D9YJLZP6', productName: 'Minisforum UM890 Pro', productCategory: 'hardware' },
         ],
       },
       budgetAlternative: {
@@ -161,7 +161,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Install WeChatFerry',
-            whyItMatters: 'Install via pip: `pip install wcferry`. WeChatFerry injects into the WeChat process to expose a message API — check its GitHub repo for the WeChat client version it currently supports before you proceed.',
+            whyItMatters: 'Install the pinned version: `pip install wcferry==39.5.2.0`, and use it with WeChat PC 3.9.12.51. PyPI also has a newer 39.6.0.0 with no matching GitHub release; the version strings inside its DLL files suggest it targets WeChat 3.9.12.56. Without the version pin, pip installs that one.',
           },
           {
             title: 'Create the Python message handler',
@@ -169,7 +169,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Test with a self-message',
-            whyItMatters: 'Send a WeChat message to yourself starting with "@ai" and verify the bot responds within roughly 10–15 seconds on CPU.',
+            whyItMatters: 'Send a WeChat message to yourself starting with "@ai" and verify the bot responds within roughly 10–15 seconds on CPU. These speeds are unmeasured estimates; long replies can take a minute or more on CPU.',
           },
           {
             title: 'Add conversation history',
@@ -183,13 +183,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       codeExample: {
         heading: 'Core Python Code',
-        body: 'The minimal working bot code uses WeChatFerry to receive messages and Ollama\'s HTTP API to generate responses, with basic multi-turn memory and a trigger keyword so the bot does not answer every message:\n\n```python\nimport requests\nfrom queue import Empty\nfrom wcferry import Wcf, WxMsg\n\nOLLAMA_URL = "http://localhost:11434/api/chat"\nMODEL = "qwen3:8b"\nTRIGGER = "@ai"\n\nconversation_history: dict[str, list] = {}\n\ndef ask_ollama(contact_id: str, user_message: str) -> str:\n    history = conversation_history.setdefault(contact_id, [])\n    history.append({"role": "user", "content": user_message})\n    if len(history) > 20:  # keep roughly the last 10 turns\n        history[:] = history[-20:]\n    response = requests.post(OLLAMA_URL, json={\n        "model": MODEL,\n        "messages": history,\n        "stream": False\n    })\n    reply = response.json()["message"]["content"]\n    history.append({"role": "assistant", "content": reply})\n    return reply\n\ndef on_message(msg: WxMsg):\n    if msg.type == 1 and msg.content.startswith(TRIGGER):\n        user_text = msg.content[len(TRIGGER):].strip()\n        reply = ask_ollama(msg.roomid or msg.sender, user_text)\n        wcf.send_text(reply, msg.roomid or msg.sender)\n\nwcf = Wcf()\nwcf.enable_receiving_msg()\nwhile wcf.is_receiving_msg():\n    try:\n        on_message(wcf.get_msg())\n    except Empty:\n        continue\n```\n\nThis is deliberately a minimal example. A production-quality assistant should add message filtering, error handling, rate limiting, timeouts, logging, group-chat controls, a model fallback, and automatic restart if the service crashes.',
+        body: 'The minimal working bot code uses WeChatFerry to receive messages and Ollama\'s HTTP API to generate responses, with basic multi-turn memory and a trigger keyword so the bot does not answer every message:\n\n```python\nimport requests\nfrom queue import Empty\nfrom wcferry import Wcf, WxMsg\n\nOLLAMA_URL = "http://localhost:11434/api/chat"\nMODEL = "qwen3:8b"\nTRIGGER = "@ai"\nALLOWED = {"wxid_your_own_id"}\n\nconversation_history: dict[str, list] = {}\n\ndef ask_ollama(contact_id: str, user_message: str) -> str:\n    history = conversation_history.setdefault(contact_id, [])\n    history.append({"role": "user", "content": user_message})\n    if len(history) > 20:  # keep roughly the last 10 turns\n        history[:] = history[-20:]\n    response = requests.post(OLLAMA_URL, json={\n        "model": MODEL,\n        "messages": history,\n        "stream": False,\n        "think": False\n    }, timeout=300)\n    reply = response.json()["message"]["content"]\n    history.append({"role": "assistant", "content": reply})\n    return reply\n\ndef on_message(msg: WxMsg):\n    if msg.type == 1 and msg.sender in ALLOWED and msg.content.startswith(TRIGGER):\n        user_text = msg.content[len(TRIGGER):].strip()\n        reply = ask_ollama(msg.roomid or msg.sender, user_text)\n        wcf.send_text(reply, msg.roomid or msg.sender)\n\nwcf = Wcf()\nwcf.enable_receiving_msg()\nwhile wcf.is_receiving_msg():\n    try:\n        on_message(wcf.get_msg())\n    except Empty:\n        continue\n```\n\nThis is deliberately a minimal example. A production-quality assistant should add message filtering, error handling, rate limiting, timeouts, logging, group-chat controls, a model fallback, and automatic restart if the service crashes.',
+        callouts: [
+          { type: 'warning', text: 'Allow only your own IDs. Before connecting scripts, files or smart-home control, restrict who can message the bot: anyone who reaches it can trigger those actions.' },
+        ],
       },
       modelChoice: {
         heading: 'Which Qwen Model Should You Use?',
-        body: 'For Chinese-language WeChat conversations, the Qwen family is the obvious starting point. Model choice significantly affects response quality and speed — these figures are estimates based on typical hardware and quantization, not a PromptQuorum-measured benchmark on a physical unit.',
+        body: 'For Chinese-language WeChat conversations, the Qwen family is the obvious starting point. Model choice significantly affects response quality and speed — these figures are estimates based on typical hardware and quantization, not a PromptQuorum-measured benchmark on a physical unit. These speeds are unmeasured estimates; long replies can take a minute or more on CPU.',
         image: '/images/wechat-bot-model-speed-chinese-en.svg',
-        imageCaption: 'Estimated CPU speed by model for Chinese WeChat replies: Qwen3:4b is the lightest option, Qwen3:8b balances quality and speed at roughly 3–5 tok/s, Llama3.1:8b runs at a similar speed with weaker Chinese support, and Qwen3:14b is highest quality at roughly 1–2 tok/s on CPU.',
+        imageCaption: 'Estimated CPU speed by model for Chinese WeChat replies: Qwen3:4b is the lightest option, Qwen3:8b balances quality and speed at roughly 3–5 tok/s, Llama3.1:8b runs at a similar speed with weaker Chinese support, and Qwen3:14b is highest quality at roughly 1–2 tok/s on CPU. These speeds are unmeasured estimates; long replies can take a minute or more on CPU.',
         columns: ['Model', 'Approx. size (Q4)', 'Chinese quality', 'Speed (CPU)', 'Speed (8GB VRAM)'],
         rows: [
           { Model: 'Qwen3:4b', 'Approx. size (Q4)': '~2.5 GB', 'Chinese quality': 'Varies by device', 'Speed (CPU)': 'Varies by device', 'Speed (8GB VRAM)': 'Varies by device' },
@@ -230,7 +233,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Windows-only:** WeChatFerry uses Windows DLL injection to hook into the WeChat process. It does not work natively on macOS or Linux; running Windows in a VM (Parallels, VMware Fusion) is a possible workaround with added complexity.',
           '**WeChat client version dependency:** WeChatFerry works only with specific WeChat PC client versions (3.9.12.51 for the last GitHub release, v39.5.2). The repository is archived, so do not expect support for newer clients.',
           '**What the terms say:** the [Weixin software license for mainland China accounts](https://weixin.qq.com/cgi-bin/readtemplate?t=weixin_agreement&s=default&cc=CN) bans logging in or automating through software or plugins Tencent has not authorized (clause 8.2.1.6) and allows warnings, feature limits or account bans (8.5.1). The [WeChat Acceptable Use Policy](https://www.wechat.com/en/acceptable_use_policy.html) for international accounts also bans automated bots and unauthorized third-party software.',
-          '**Latency:** CPU-only inference on an 8B model takes roughly 5–15 seconds per response, which can feel slow in a chat context. An 8 GB-class GPU or a Ryzen-class iGPU brings this down meaningfully.',
+          '**Latency:** CPU-only inference on an 8B model takes roughly 5–15 seconds per response, which can feel slow in a chat context. An 8 GB-class GPU or a Ryzen-class iGPU brings this down meaningfully. These speeds are unmeasured estimates; long replies can take a minute or more on CPU.',
           '**Account risk is real, not theoretical.** Keep message volume low and personal, and understand you are accepting some risk by using an unofficial automation approach — this is not an official, sanctioned integration.',
         ],
       },
@@ -262,15 +265,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         faqs: [
             { q: 'Does this WeChat bot work on Mac?', a: 'Not natively. WeChatFerry requires Windows and hooks into the WeChat Windows PC client via DLL injection. macOS users can run Windows in a virtual machine (Parallels or VMware Fusion) to use this setup, at the cost of added complexity. The official ClawBot route runs through OpenClaw instead, which also installs on macOS and Linux.' },
-            { q: 'Will my WeChat account get banned for using a bot?', a: 'WeChat\'s Terms of Service prohibit automated bots. Accounts detected using automation tools risk temporary suspension or a permanent ban. Use this only for personal productivity at low message volumes — the account risk is real, and this is not an officially sanctioned integration. Tencent\\\'s license for mainland accounts allows warnings, feature limits or bans for unauthorized software.' },
+            { q: 'Will my WeChat account get banned for using a bot?', a: 'WeChat\'s Terms of Service prohibit automated bots. Accounts detected using automation tools risk temporary suspension or a permanent ban. Use this only for personal productivity at low message volumes — the account risk is real, and this is not an officially sanctioned integration. Tencent\'s license for mainland accounts allows warnings, feature limits or bans for unauthorized software.' },
             { q: 'What is the best Ollama model for Chinese WeChat messages?', a: 'Qwen3 8B is the best balance of quality and speed for Chinese-language WeChat responses for most users — strong Chinese comprehension, and the roughly 5.2 GB (Q4) model fits in 8 GB of VRAM or runs at an acceptable pace on 16 GB of CPU RAM.' },
             { q: 'Can the bot handle group chats?', a: 'Yes. WeChatFerry exposes group messages with a room ID. Filter which groups the bot responds in via `msg.roomid`, and require an explicit trigger keyword (e.g. "@ai") so the bot doesn\'t reply to every message in a group. The official ClawBot plugin advertises one-to-one chats only.' },
             { q: 'What hardware do I actually need for this?', a: 'For a light Qwen3 4B assistant, any modern 16 GB Windows PC is enough — a budget N150 mini PC like the GMKtec G3 Plus ($329.99 with 16 GB, checked December 19, 2026) covers this. For Qwen3 8B to feel responsive and for 24/7 always-on operation, 32 GB RAM and a Ryzen-class CPU is the better spend — the Minisforum UM890 Pro ($1,039 with 32 GB and 1 TB, checked December 19, 2026) is our pick for that tier.' },
             { q: 'Is the Minisforum UM890 Pro overkill for a WeChat bot?', a: 'For a simple WeChat bot running Qwen3 4B, yes — a budget N150 box is enough and roughly a third of the price. For a general-purpose local AI server with 32–96 GB RAM, multiple models, RAG, and other services running alongside the bot, the UM890 Pro is much easier to justify.' },
             { q: 'Does running the LLM locally make WeChat private?', a: 'No, and this is an important distinction. Local inference means your message content is not sent to a third-party cloud LLM provider for processing. It does not make WeChat itself a private communications platform — WeChat still operates through Tencent\'s own infrastructure regardless of where the AI model runs.' },
-            { q: 'Is this an official WeChat integration?', a: 'No. WeChatFerry is an unofficial automation/integration approach, not an official WeChat bot API. Use it cautiously, keep message volume low and personal, and understand the account risk that comes with any unofficial automation tool. Tencent\\\'s official option is the ClawBot plugin, described above.' },
-            { q: 'How do I build a WeChat bot with a local LLM?', a: 'Use WeChatFerry (Windows) to hook into the WeChat PC client, connect to Ollama via its local HTTP API, and route incoming messages to a Qwen3 model. Total setup time is roughly 30–60 minutes for someone comfortable with Python.' },
-            { q: 'Can I connect WeChat to a local model without WeChatFerry?', a: 'Yes, where Tencent\\\'s ClawBot plugin is available on your account. It connects WeChat to OpenClaw, which can run a model in Ollama on your own computer. It covers one-to-one chats, and messages still pass through Tencent\\\'s servers.' },
+            { q: 'Is this an official WeChat integration?', a: 'No. WeChatFerry is an unofficial automation/integration approach, not an official WeChat bot API. Use it cautiously, keep message volume low and personal, and understand the account risk that comes with any unofficial automation tool. Tencent\'s official option is the ClawBot plugin, described above.' },
+            { q: 'How do I build a WeChat bot with a local LLM?', a: 'Try Tencent\'s ClawBot plugin first; WeChatFerry is archived and carries more account risk. For the WeChatFerry route: use WeChatFerry (Windows) to hook into the WeChat PC client, connect to Ollama via its local HTTP API, and route incoming messages to a Qwen3 model. Total setup time is roughly 30–60 minutes for someone comfortable with Python.' },
+            { q: 'Can I connect WeChat to a local model without WeChatFerry?', a: 'Yes, where Tencent\'s ClawBot plugin is available on your account. It connects WeChat to OpenClaw, which can run a model in Ollama on your own computer. It covers one-to-one chats, and messages still pass through Tencent\'s servers.' },
           ],
       },
     },
@@ -291,7 +294,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'Will my WeChat account get banned for using a bot?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'WeChat\'s Terms of Service prohibit automated bots. Accounts detected using automation tools risk temporary suspension or a permanent ban. Use this only for personal productivity at low message volumes — the account risk is real, and this is not an officially sanctioned integration. Tencent\\\'s license for mainland accounts allows warnings, feature limits or bans for unauthorized software.',
+              'text': 'WeChat\'s Terms of Service prohibit automated bots. Accounts detected using automation tools risk temporary suspension or a permanent ban. Use this only for personal productivity at low message volumes — the account risk is real, and this is not an officially sanctioned integration. Tencent\'s license for mainland accounts allows warnings, feature limits or bans for unauthorized software.',
             },
           },
           {
@@ -339,7 +342,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'Is this an official WeChat integration?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'No. WeChatFerry is an unofficial automation/integration approach, not an official WeChat bot API. Use it cautiously, keep message volume low and personal, and understand the account risk that comes with any unofficial automation tool. Tencent\\\'s official option is the ClawBot plugin, described above.',
+              'text': 'No. WeChatFerry is an unofficial automation/integration approach, not an official WeChat bot API. Use it cautiously, keep message volume low and personal, and understand the account risk that comes with any unofficial automation tool. Tencent\'s official option is the ClawBot plugin, described above.',
             },
           },
           {
@@ -347,7 +350,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'How do I build a WeChat bot with a local LLM?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Use WeChatFerry (Windows) to hook into the WeChat PC client, connect to Ollama via its local HTTP API, and route incoming messages to a Qwen3 model. Total setup time is roughly 30–60 minutes for someone comfortable with Python.',
+              'text': 'Try Tencent\'s ClawBot plugin first; WeChatFerry is archived and carries more account risk. For the WeChatFerry route: use WeChatFerry (Windows) to hook into the WeChat PC client, connect to Ollama via its local HTTP API, and route incoming messages to a Qwen3 model. Total setup time is roughly 30–60 minutes for someone comfortable with Python.',
             },
           },
           {
@@ -355,7 +358,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'Can I connect WeChat to a local model without WeChatFerry?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Yes, where Tencent\\\'s ClawBot plugin is available on your account. It connects WeChat to OpenClaw, which can run a model in Ollama on your own computer. It covers one-to-one chats, and messages still pass through Tencent\\\'s servers.',
+              'text': 'Yes, where Tencent\'s ClawBot plugin is available on your account. It connects WeChat to OpenClaw, which can run a model in Ollama on your own computer. It covers one-to-one chats, and messages still pass through Tencent\'s servers.',
             },
           },
         ],
@@ -367,7 +370,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       step: [
         { '@type': 'HowToStep', name: 'Install Ollama and pull Qwen3 8B', text: 'Download Ollama and run: ollama pull qwen3:8b' },
         { '@type': 'HowToStep', name: 'Log in to WeChat PC', text: 'Open WeChat on Windows and keep it logged in' },
-        { '@type': 'HowToStep', name: 'Install WeChatFerry', text: 'pip install wcferry' },
+        { '@type': 'HowToStep', name: 'Install WeChatFerry', text: 'pip install wcferry==39.5.2.0' },
         { '@type': 'HowToStep', name: 'Create Python message handler', text: 'Write bot code to route WeChat messages to the Ollama API, with a trigger keyword and conversation history' },
         { '@type': 'HowToStep', name: 'Test and run as service', text: 'Test with a self-message, then run as a Windows background service via NSSM' },
       ],
@@ -411,7 +414,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       de: {
         question: 'Wie baue ich einen WeChat-Bot mit einem lokalen LLM?',
-        answer: 'WeChatFerry (nur Windows) nutzen, um in den WeChat-PC-Client einzuhaken, über die lokale HTTP-API mit Ollama verbinden und eingehende Nachrichten an ein Qwen3-Modell weiterleiten. Die Einrichtung dauert für jemanden mit Python-Kenntnissen etwa 30–60 Minuten. Wichtiger als der Code ist die Hardware-Entscheidung: Ein günstiger N150-Mini-PC reicht für einen leichten Assistenten; eine Ryzen-Box lohnt sich, wenn daraus ein echter, dauerhaft laufender lokaler KI-Server werden soll. Inzwischen gibt es mit Tencents offiziellem ClawBot-Plugin einen zweiten Weg, und das WeChatFerry-Repository ist archiviert. Vergleichen Sie beide zuerst.',
+        answer: 'Probieren Sie zuerst Tencents ClawBot-Plugin; WeChatFerry ist archiviert und birgt mehr Kontorisiko. Für den WeChatFerry-Weg: WeChatFerry (nur Windows) nutzen, um in den WeChat-PC-Client einzuhaken, über die lokale HTTP-API mit Ollama verbinden und eingehende Nachrichten an ein Qwen3-Modell weiterleiten. Die Einrichtung dauert für jemanden mit Python-Kenntnissen etwa 30–60 Minuten. Wichtiger als der Code ist die Hardware-Entscheidung: Ein günstiger N150-Mini-PC reicht für einen leichten Assistenten; eine Ryzen-Box lohnt sich, wenn daraus ein echter, dauerhaft laufender lokaler KI-Server werden soll.',
         bullets: [
           'WeChatFerry: eine Hook-Bibliothek für WeChat unter Windows. Das Repository ist archiviert (letzte Aktualisierung 10. Juli 2026); das letzte GitHub-Release passt zum WeChat-Client 3.9.12.51',
           'Ollama: lokales LLM-Backend (Qwen3 8B ist das empfohlene Startmodell für Chinesisch)',
@@ -423,7 +426,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
     },
     snippetBlocks: [
-      { type: 'one-sentence', text: 'WeChat-Persönlichkeitsassistent mit WeChatFerry und Ollama unter Windows bauen — das LLM läuft lokal, Nachrichteninhalte erreichen keine Cloud-KI-API.' },
+      { type: 'one-sentence', text: 'Probieren Sie zuerst Tencents ClawBot-Plugin; WeChatFerry ist archiviert und birgt mehr Kontorisiko. WeChat-Persönlichkeitsassistent mit WeChatFerry und Ollama unter Windows bauen — das LLM läuft lokal, Nachrichteninhalte erreichen keine Cloud-KI-API.' },
       { type: 'plain-terms', text: 'Diese Anleitung zeigt, wie WeChat mit einem lokalen KI-Modell verbunden wird, das automatisch auf Nachrichten antwortet, Fragen beantwortet und als persönlicher Assistent innerhalb der WeChat-App agiert — mit einem Modell, das auf Ihrem eigenen Rechner läuft statt auf den Cloud-Servern eines Unternehmens.' },
     ],
     affiliateLinks: [
@@ -433,7 +436,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     sections: {
       disclosure: {
         heading: 'Offenlegung',
-        body: 'Diese Seite enthält Produktlinks, keine Affiliate-Links — PromptQuorum ist in keinem Affiliate-Programm angemeldet, und die Links auf dieser Seite tragen keine Affiliate-Kennzeichnung; sie erzielen keine Provision aus Klicks oder Käufen. Wir verlinken auf den Hersteller-Store und große Händler, weil dies die tatsächlichen Kaufkanäle für diese Hardware sind. WeChatFerry, Ollama und Qwen sind kostenlose Open-Source-Software — nichts auf dieser Seite ist eine bezahlte Platzierung. Nichts weiter unten beschreibt einen praktischen Test dieses konkreten Aufbaus durch PromptQuorum — Leistungsangaben zur Hardware sind Schätzungen aus veröffentlichten Spezifikationen und unabhängigen Benchmarks, kein von PromptQuorum gemessenes Ergebnis.',
+        body: 'Diese Seite enthält Produktlinks, keine Affiliate-Links — PromptQuorum ist in keinem Affiliate-Programm angemeldet, und die Links auf dieser Seite tragen keine Affiliate-Kennzeichnung; sie erzielen keine Provision aus Klicks oder Käufen. Wir verlinken auf den Hersteller-Store und große Händler, weil dies die tatsächlichen Kaufkanäle für diese Hardware sind. WeChatFerry, Ollama und Qwen sind kostenlose Open-Source-Software — nichts auf dieser Seite ist eine bezahlte Platzierung. Nichts weiter unten beschreibt einen praktischen Test dieses konkreten Aufbaus durch PromptQuorum — die Angaben zur Hardwareleistung sind ungeprüfte grobe Schätzungen und wurden nicht von PromptQuorum gemessen.',
       },
       tldr: {
         isTldr: true,
@@ -460,9 +463,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       overview: {
         heading: 'Was diese Anleitung baut',
-        body: 'Diese Anleitung zeigt Schritt für Schritt, wie ein persönlicher KI-Assistent innerhalb von WeChat entsteht, der:\n\n1. WeChat-Nachrichten in Echtzeit überwacht\n2. eingehende Nachrichten an ein lokales Ollama-Modell weiterleitet\n3. KI-generierte Antworten je nach Hardware in etwa 3–15 Sekunden zurückgibt\n4. den Gesprächskontext über mehrere Runden hinweg beibehält\n5. nur bei einem Auslöse-Schlüsselwort (z. B. „@ai") antwortet, um nicht auf jede Nachricht zu reagieren, insbesondere in Gruppenchats\n\nDas Setup läuft auf einem Windows-PC oder einer Windows-VM — WeChatFerry hakt sich speziell in den Windows-WeChat-Client ein, macOS wird also nicht nativ unterstützt. Das lokale LLM läuft über Ollama; keine Cloud-API-Schlüssel erforderlich, und der Stack selbst (WeChatFerry, Ollama, Qwen) ist kostenlos und quelloffen. Die einzigen echten Kosten sind der Rechner.',
+        body: 'Diese Anleitung zeigt Schritt für Schritt, wie ein persönlicher KI-Assistent innerhalb von WeChat entsteht, der:\n\n1. WeChat-Nachrichten in Echtzeit überwacht\n2. eingehende Nachrichten an ein lokales Ollama-Modell weiterleitet\n3. KI-generierte Antworten je nach Hardware in etwa 3–15 Sekunden zurückgibt\n4. den Gesprächskontext über mehrere Runden hinweg beibehält\n5. nur bei einem Auslöse-Schlüsselwort (z. B. „@ai") antwortet, um nicht auf jede Nachricht zu reagieren, insbesondere in Gruppenchats\n\nDas Setup läuft auf einem Windows-PC oder einer Windows-VM — WeChatFerry hakt sich speziell in den Windows-WeChat-Client ein, macOS wird also nicht nativ unterstützt. Das lokale LLM läuft über Ollama; keine Cloud-API-Schlüssel erforderlich, und der Stack selbst (WeChatFerry, Ollama, Qwen) ist kostenlos und quelloffen. Die einzigen echten Kosten sind der Rechner.\n\nDiese Geschwindigkeiten sind nicht gemessene Schätzungen; lange Antworten können auf der CPU eine Minute oder länger dauern.',
         image: '/images/wechat-bot-architecture-flow-en.svg',
-        imageCaption: 'WeChat-Bot-Architektur: Eine WeChat-Nachricht löst WeChatFerry (Windows-DLL-Injektion) aus, geleitet über eine Python-Brücke an Ollama mit Qwen3:8b, mit einer Antwort in etwa 3–15 Sekunden je nach Hardware — jede Stufe läuft lokal, ohne Cloud-API-Aufruf.',
+        imageCaption: 'WeChat-Bot-Architektur: Eine WeChat-Nachricht löst WeChatFerry (Windows-DLL-Injektion) aus, geleitet über eine Python-Brücke an Ollama mit Qwen3:8b, mit einer Antwort in etwa 3–15 Sekunden je nach Hardware — jede Stufe läuft lokal, ohne Cloud-API-Aufruf. Diese Geschwindigkeiten sind nicht gemessene Schätzungen; lange Antworten können auf der CPU eine Minute oder länger dauern.',
       },
       officialRoute: {
         heading: 'Der offizielle Weg: WeChat ClawBot mit lokalem Modell',
@@ -470,7 +473,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         codeBlock: 'ollama pull qwen3:8b\nollama launch openclaw\nopenclaw plugins install "@tencent-weixin/openclaw-weixin"\nopenclaw channels login --channel openclaw-weixin\nopenclaw gateway restart',
         items: [
           '**Nur Einzelchats:** Die [OpenClaw-Seite zu WeChat](https://docs.openclaw.ai/channels/wechat) (Englisch) nennt Direktchats, keine Gruppenchats.',
-          '**Zugriff absichern:** Dieselbe Seite warnt, dass Plugin 2.4.8 keinen Pairing-Adapter von OpenClaw registriert. Die Pairing-Befehle steuern also nicht, wer Direktnachrichten senden darf. Prüfen Sie das für Ihre Version und testen Sie mit einem Zweitkonto.',
+          '**Zugriff absichern:** Dieselbe Seite warnt, dass Plugin 2.4.8 keinen Pairing-Adapter von OpenClaw registriert. Die Pairing-Befehle steuern also nicht, wer Direktnachrichten senden darf. Prüfen Sie das für Ihre Version und testen Sie mit einem Zweitkonto. Die neueste Version ist 2.4.10; die Warnung von OpenClaw nennt 2.4.8, testen Sie daher Ihre eigene Version.',
           '**Speicher:** [Ollama empfiehlt für OpenClaw mit lokalen Modellen mindestens 64k Token Kontext](https://docs.ollama.com/integrations/openclaw). Das braucht deutlich mehr Arbeitsspeicher als ein einfacher Chat. Testen Sie das, bevor Sie sich auf einen 16-GB-Rechner verlassen.',
           '**Ollama-Adresse:** Verwenden Sie die native URL ohne `/v1`; [OpenClaw warnt](https://docs.openclaw.ai/providers/ollama), dass der OpenAI-kompatible Pfad Tool-Aufrufe stört.',
           '**Alternativer Agent:** [CowAgent](https://docs.cowagent.ai/channels/weixin) nutzt ebenfalls den offiziellen WeChat-Kanal (WeChat ab 8.0.69, Einzelchats). Von sich aus kann er nur innerhalb von 24 Stunden nach Ihrer letzten Nachricht schreiben und unterstützt lokale Ollama-Modelle.',
@@ -505,7 +508,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         affiliateLinks: [
           { label: 'Minisforum-UM890-Pro-Preis prüfen — offizieller Store', url: 'https://store.minisforum.com/products/minisforum-um890pro-mini-pc', productName: 'Minisforum UM890 Pro', productCategory: 'hardware', priceRange: '489–1.079 €' },
-          { label: 'Minisforum-UM890-Pro-Preis prüfen — Amazon.de', url: 'https://www.amazon.de/s?k=Minisforum+UM890+Pro', productName: 'Minisforum UM890 Pro', productCategory: 'hardware', priceRange: '489–1.079 €' },
+          { label: 'Minisforum-UM890-Pro-Preis prüfen — Amazon.de', url: 'https://www.amazon.de/s?k=Minisforum+UM890+Pro', productName: 'Minisforum UM890 Pro', productCategory: 'hardware' },
         ],
       },
       budgetAlternative: {
@@ -526,22 +529,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           { title: 'Ollama installieren und Qwen3 8B laden', whyItMatters: 'Ollama von ollama.com herunterladen und ausführen: `ollama pull qwen3:8b`' },
           { title: 'Bei WeChat PC anmelden', whyItMatters: 'WeChat unter Windows öffnen und den QR-Code zum Anmelden scannen. Im Hintergrund angemeldet und laufend halten.' },
-          { title: 'WeChatFerry installieren', whyItMatters: 'Installation über pip: `pip install wcferry`. WeChatFerry klinkt sich in den WeChat-Prozess ein, um eine Nachrichten-API bereitzustellen — vor dem Fortfahren im GitHub-Repository prüfen, welche WeChat-Client-Version aktuell unterstützt wird.' },
+          { title: 'WeChatFerry installieren', whyItMatters: 'Installieren Sie die festgelegte Version: `pip install wcferry==39.5.2.0`, und nutzen Sie sie mit WeChat PC 3.9.12.51. Auf PyPI gibt es außerdem eine neuere 39.6.0.0 ohne passendes GitHub-Release; die Versionsangaben in ihren DLL-Dateien deuten auf WeChat 3.9.12.56 hin. Ohne Versionsangabe installiert pip diese.' },
           { title: 'Python-Nachrichtenhandler erstellen', whyItMatters: '`wechat_bot.py` mit WeChatFerry-Client, Ollama-HTTP-API-Aufrufen und Nachrichtenrouting-Logik inklusive Prüfung des Auslöse-Schlüsselworts anlegen.' },
-          { title: 'Mit einer Selbstnachricht testen', whyItMatters: 'Eine WeChat-Nachricht beginnend mit „@ai" an sich selbst senden und prüfen, ob der Bot innerhalb von etwa 10–15 Sekunden auf der CPU antwortet.' },
+          { title: 'Mit einer Selbstnachricht testen', whyItMatters: 'Eine WeChat-Nachricht beginnend mit „@ai" an sich selbst senden und prüfen, ob der Bot innerhalb von etwa 10–15 Sekunden auf der CPU antwortet. Diese Geschwindigkeiten sind nicht gemessene Schätzungen; lange Antworten können auf der CPU eine Minute oder länger dauern.' },
           { title: 'Gesprächsverlauf hinzufügen', whyItMatters: 'Die letzten 10–20 Nachrichten pro Kontakt speichern, um mehrstufigen Gesprächskontext zu ermöglichen.' },
           { title: 'Als Hintergrunddienst ausführen', whyItMatters: 'NSSM (Non-Sucking Service Manager) nutzen, um das Python-Skript als Windows-Dienst mit automatischem Start auszuführen, damit der Bot Neustarts übersteht.' },
         ],
       },
       codeExample: {
         heading: 'Zentraler Python-Code',
-        body: 'Der minimal funktionsfähige Bot-Code nutzt WeChatFerry zum Empfangen von Nachrichten und die Ollama-HTTP-API zur Antwortgenerierung, mit einfachem Mehrschritt-Gedächtnis und einem Auslöse-Schlüsselwort, damit der Bot nicht auf jede Nachricht antwortet:\n\n```python\nimport requests\nfrom queue import Empty\nfrom wcferry import Wcf, WxMsg\n\nOLLAMA_URL = "http://localhost:11434/api/chat"\nMODEL = "qwen3:8b"\nTRIGGER = "@ai"\n\nconversation_history: dict[str, list] = {}\n\ndef ask_ollama(contact_id: str, user_message: str) -> str:\n    history = conversation_history.setdefault(contact_id, [])\n    history.append({"role": "user", "content": user_message})\n    if len(history) > 20:  # etwa die letzten 10 Runden behalten\n        history[:] = history[-20:]\n    response = requests.post(OLLAMA_URL, json={\n        "model": MODEL,\n        "messages": history,\n        "stream": False\n    })\n    reply = response.json()["message"]["content"]\n    history.append({"role": "assistant", "content": reply})\n    return reply\n\ndef on_message(msg: WxMsg):\n    if msg.type == 1 and msg.content.startswith(TRIGGER):\n        user_text = msg.content[len(TRIGGER):].strip()\n        reply = ask_ollama(msg.roomid or msg.sender, user_text)\n        wcf.send_text(reply, msg.roomid or msg.sender)\n\nwcf = Wcf()\nwcf.enable_receiving_msg()\nwhile wcf.is_receiving_msg():\n    try:\n        on_message(wcf.get_msg())\n    except Empty:\n        continue\n```\n\nDies ist bewusst ein minimales Beispiel. Ein produktionsreifer Assistent sollte Nachrichtenfilterung, Fehlerbehandlung, Ratenbegrenzung, Timeouts, Logging, Gruppenchat-Kontrollen, ein Modell-Fallback und automatischen Neustart bei Absturz ergänzen.',
+        body: 'Der minimal funktionsfähige Bot-Code nutzt WeChatFerry zum Empfangen von Nachrichten und die Ollama-HTTP-API zur Antwortgenerierung, mit einfachem Mehrschritt-Gedächtnis und einem Auslöse-Schlüsselwort, damit der Bot nicht auf jede Nachricht antwortet:\n\n```python\nimport requests\nfrom queue import Empty\nfrom wcferry import Wcf, WxMsg\n\nOLLAMA_URL = "http://localhost:11434/api/chat"\nMODEL = "qwen3:8b"\nTRIGGER = "@ai"\nALLOWED = {"wxid_your_own_id"}\n\nconversation_history: dict[str, list] = {}\n\ndef ask_ollama(contact_id: str, user_message: str) -> str:\n    history = conversation_history.setdefault(contact_id, [])\n    history.append({"role": "user", "content": user_message})\n    if len(history) > 20:  # etwa die letzten 10 Runden behalten\n        history[:] = history[-20:]\n    response = requests.post(OLLAMA_URL, json={\n        "model": MODEL,\n        "messages": history,\n        "stream": False,\n        "think": False\n    }, timeout=300)\n    reply = response.json()["message"]["content"]\n    history.append({"role": "assistant", "content": reply})\n    return reply\n\ndef on_message(msg: WxMsg):\n    if msg.type == 1 and msg.sender in ALLOWED and msg.content.startswith(TRIGGER):\n        user_text = msg.content[len(TRIGGER):].strip()\n        reply = ask_ollama(msg.roomid or msg.sender, user_text)\n        wcf.send_text(reply, msg.roomid or msg.sender)\n\nwcf = Wcf()\nwcf.enable_receiving_msg()\nwhile wcf.is_receiving_msg():\n    try:\n        on_message(wcf.get_msg())\n    except Empty:\n        continue\n```\n\nDies ist bewusst ein minimales Beispiel. Ein produktionsreifer Assistent sollte Nachrichtenfilterung, Fehlerbehandlung, Ratenbegrenzung, Timeouts, Logging, Gruppenchat-Kontrollen, ein Modell-Fallback und automatischen Neustart bei Absturz ergänzen.',
+        callouts: [
+          { type: 'warning', text: 'Lassen Sie nur Ihre eigenen IDs zu. Bevor Sie Skripte, Dateien oder die Smart-Home-Steuerung anbinden, beschränken Sie, wer dem Bot schreiben kann: Jeder, der ihn erreicht, kann diese Aktionen auslösen.' },
+        ],
       },
       modelChoice: {
         heading: 'Welches Qwen-Modell sollten Sie verwenden?',
-        body: 'Für chinesischsprachige WeChat-Gespräche ist die Qwen-Familie der naheliegende Startpunkt. Die Modellwahl beeinflusst Antwortqualität und -geschwindigkeit erheblich — diese Angaben sind Schätzungen basierend auf typischer Hardware und Quantisierung, kein von PromptQuorum gemessener Benchmark auf einem physischen Gerät.',
+        body: 'Für chinesischsprachige WeChat-Gespräche ist die Qwen-Familie der naheliegende Startpunkt. Die Modellwahl beeinflusst Antwortqualität und -geschwindigkeit erheblich — diese Angaben sind Schätzungen basierend auf typischer Hardware und Quantisierung, kein von PromptQuorum gemessener Benchmark auf einem physischen Gerät. Diese Geschwindigkeiten sind nicht gemessene Schätzungen; lange Antworten können auf der CPU eine Minute oder länger dauern.',
         image: '/images/wechat-bot-model-speed-chinese-en.svg',
-        imageCaption: 'Geschätzte CPU-Geschwindigkeit je Modell für chinesische WeChat-Antworten: Qwen3:4b ist die leichteste Option, Qwen3:8b balanciert Qualität und Geschwindigkeit mit etwa 3–5 Tok/s, Llama3.1:8b läuft ähnlich schnell mit schwächerem Chinesisch, und Qwen3:14b liefert die beste Qualität mit etwa 1–2 Tok/s auf der CPU.',
+        imageCaption: 'Geschätzte CPU-Geschwindigkeit je Modell für chinesische WeChat-Antworten: Qwen3:4b ist die leichteste Option, Qwen3:8b balanciert Qualität und Geschwindigkeit mit etwa 3–5 Tok/s, Llama3.1:8b läuft ähnlich schnell mit schwächerem Chinesisch, und Qwen3:14b liefert die beste Qualität mit etwa 1–2 Tok/s auf der CPU. Diese Geschwindigkeiten sind nicht gemessene Schätzungen; lange Antworten können auf der CPU eine Minute oder länger dauern.',
         columns: ['Modell', 'Ca. Größe (Q4)', 'Chinesisch-Qualität', 'Geschwindigkeit (CPU)', 'Geschwindigkeit (8 GB VRAM)'],
         rows: [
           { Modell: 'Qwen3:4b', 'Ca. Größe (Q4)': '~2,5 GB', 'Chinesisch-Qualität': 'Je nach Gerät unterschiedlich', 'Geschwindigkeit (CPU)': 'Je nach Gerät unterschiedlich', 'Geschwindigkeit (8 GB VRAM)': 'Je nach Gerät unterschiedlich' },
@@ -582,7 +588,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Nur Windows:** WeChatFerry nutzt Windows-DLL-Injection, um sich in den WeChat-Prozess einzuklinken. Es funktioniert nicht nativ unter macOS oder Linux; Windows in einer VM (Parallels, VMware Fusion) ist ein möglicher Workaround mit zusätzlicher Komplexität.',
           '**Abhängigkeit von der WeChat-Client-Version:** WeChatFerry funktioniert nur mit bestimmten WeChat-PC-Client-Versionen (3.9.12.51 beim letzten GitHub-Release v39.5.2). Das Repository ist archiviert, mit Unterstützung neuerer Clients ist nicht zu rechnen.',
           '**Was die Bedingungen sagen:** Die [Weixin-Softwarelizenz für Konten aus Festlandchina](https://weixin.qq.com/cgi-bin/readtemplate?t=weixin_agreement&s=default&cc=CN) untersagt Anmeldung oder Automatisierung über nicht von Tencent autorisierte Software oder Plugins (Ziffer 8.2.1.6) und erlaubt Verwarnungen, Funktionsbeschränkungen oder Sperren (8.5.1). Die [Richtlinie zur zulässigen Nutzung von WeChat](https://www.wechat.com/de/acceptable_use_policy.html) für internationale Konten verbietet ebenfalls automatisierte Bots und nicht autorisierte Drittsoftware.',
-          '**Latenz:** Reine CPU-Inferenz mit einem 8B-Modell dauert etwa 5–15 Sekunden pro Antwort, was im Chat-Kontext langsam wirken kann. Eine GPU der 8-GB-Klasse oder eine Ryzen-iGPU senkt dies spürbar.',
+          '**Latenz:** Reine CPU-Inferenz mit einem 8B-Modell dauert etwa 5–15 Sekunden pro Antwort, was im Chat-Kontext langsam wirken kann. Eine GPU der 8-GB-Klasse oder eine Ryzen-iGPU senkt dies spürbar. Diese Geschwindigkeiten sind nicht gemessene Schätzungen; lange Antworten können auf der CPU eine Minute oder länger dauern.',
           '**Das Kontenrisiko ist real, nicht theoretisch.** Halten Sie das Nachrichtenvolumen niedrig und persönlich, und seien Sie sich bewusst, dass Sie mit einer inoffiziellen Automatisierung ein gewisses Risiko eingehen — dies ist keine offizielle, sanktionierte Integration.',
         ],
       },
@@ -621,9 +627,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             { q: 'Ist der Minisforum UM890 Pro für einen WeChat-Bot überdimensioniert?', a: 'Für einen einfachen WeChat-Bot mit Qwen3 4B ja — eine günstige N150-Box reicht und kostet etwa ein Drittel. Für einen universellen lokalen KI-Server mit 32–96 GB RAM, mehreren Modellen, RAG und weiteren Diensten neben dem Bot ist der UM890 Pro deutlich leichter zu rechtfertigen.' },
             { q: 'Macht lokale LLM-Inferenz WeChat privat?', a: 'Nein, und diese Unterscheidung ist wichtig. Lokale Inferenz bedeutet, dass Ihre Nachrichteninhalte nicht zur Verarbeitung an einen Cloud-LLM-Anbieter gesendet werden. Sie macht WeChat selbst nicht zu einer privaten Kommunikationsplattform — WeChat läuft weiterhin über die eigene Infrastruktur von Tencent, unabhängig davon, wo das KI-Modell läuft.' },
             { q: 'Ist dies eine offizielle WeChat-Integration?', a: 'Nein. WeChatFerry ist ein inoffizieller Automatisierungs-/Integrationsansatz, keine offizielle WeChat-Bot-API. Nutzen Sie es vorsichtig, halten Sie das Nachrichtenvolumen niedrig und persönlich, und seien Sie sich des Kontenrisikos jeder inoffiziellen Automatisierung bewusst. Tencents offizieller Weg ist das oben beschriebene ClawBot-Plugin.' },
-            { q: 'Muss ich bei diesem Setup die DSGVO beachten?', a: 'Die lokale Verarbeitung durch Ollama und das Qwen-Modell erleichtert die DSGVO-Konformität, weil Nachrichteninhalte zur KI-Verarbeitung nicht an einen Drittanbieter außerhalb Ihres Netzwerks übermittelt werden — das unterstützt die Datenresidenz- und Verarbeitungspflichten nach DSGVO-Artikel 28. Das ändert jedoch nichts daran, dass WeChat selbst als Messaging-Plattform über die eigene Infrastruktur von Tencent läuft; für sensible dienstliche Nutzung dokumentieren Sie den Datenfluss und sichern Sie den Rechner im Netzwerk ab.' },
-            { q: 'Ist dieses Setup für den deutschen Mittelstand geeignet?', a: 'Als produktiver Geschäftsprozess eher nicht — WeChatFerry ist eine inoffizielle Integration mit echtem Kontenrisiko, was für den geschäftlichen Einsatz ein reales Problem ist. Für IT-Verantwortliche, die das Konzept lokaler LLM-Automatisierung intern evaluieren wollen (z. B. für andere Messaging-Kanäle mit offizieller API), ist der Aufbau als technischer Proof-of-Concept auf Basis der BSI-Grundschutz-Kataloge (Netzsegmentierung, Zugriffskontrolle) durchaus lehrreich — für den produktiven WeChat-Einsatz im Mittelstand raten wir davon ab.' },
-            { q: 'Wie baue ich einen WeChat-Bot mit einem lokalen LLM?', a: 'WeChatFerry (Windows) zum Einhaken in den WeChat-PC-Client nutzen, über die lokale HTTP-API mit Ollama verbinden und Nachrichten an ein Qwen3-Modell weiterleiten. Einrichtungszeit: etwa 30–60 Minuten mit Python-Kenntnissen.' },
+            { q: 'Muss ich bei diesem Setup die DSGVO beachten?', a: 'Ja, sobald Sie das Setup nicht rein privat oder familiär nutzen. Die lokale Verarbeitung mit Ollama und Qwen hat einen Vorteil: Nachrichteninhalte werden zur KI-Verarbeitung nicht an einen Cloud-LLM-Anbieter übermittelt. Damit allein ist die Verarbeitung aber nicht DSGVO-konform; unter anderem brauchen Sie eine Rechtsgrundlage, Informationen für die Betroffenen und geeignete technische und organisatorische Maßnahmen. WeChat selbst läuft weiterhin über die Infrastruktur von Tencent. Dies ist keine Rechtsberatung; klären Sie eine dienstliche Nutzung mit Ihrer Datenschutzbeauftragten oder Ihrem Datenschutzbeauftragten.' },
+            { q: 'Ist dieses Setup für den deutschen Mittelstand geeignet?', a: 'Als produktiver Geschäftsprozess eher nicht: WeChatFerry ist eine inoffizielle, inzwischen archivierte Integration mit echtem Kontenrisiko. IT-Verantwortliche können den Aufbau als technischen Proof-of-Concept nutzen und sich bei Netzsegmentierung und Zugriffskontrolle am IT-Grundschutz-Kompendium des BSI orientieren. Vom produktiven WeChat-Einsatz mit WeChatFerry raten wir ab.' },
+            { q: 'Wie baue ich einen WeChat-Bot mit einem lokalen LLM?', a: 'Probieren Sie zuerst Tencents ClawBot-Plugin; WeChatFerry ist archiviert und birgt mehr Kontorisiko. Für den WeChatFerry-Weg: WeChatFerry (Windows) zum Einhaken in den WeChat-PC-Client nutzen, über die lokale HTTP-API mit Ollama verbinden und Nachrichten an ein Qwen3-Modell weiterleiten. Einrichtungszeit: etwa 30–60 Minuten mit Python-Kenntnissen.' },
             { q: 'Kann ich WeChat auch ohne WeChatFerry mit einem lokalen Modell verbinden?', a: 'Ja, sofern Tencents ClawBot-Plugin für Ihr Konto verfügbar ist. Es verbindet WeChat mit OpenClaw, das ein Modell in Ollama auf Ihrem eigenen Rechner nutzen kann. Es deckt Einzelchats ab, und die Nachrichten laufen weiterhin über die Server von Tencent.' },
           ],
       },
@@ -701,7 +707,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'Muss ich bei diesem Setup die DSGVO beachten?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Die lokale Verarbeitung durch Ollama und das Qwen-Modell erleichtert die DSGVO-Konformität, weil Nachrichteninhalte zur KI-Verarbeitung nicht an einen Drittanbieter außerhalb Ihres Netzwerks übermittelt werden — das unterstützt die Datenresidenz- und Verarbeitungspflichten nach DSGVO-Artikel 28. Das ändert jedoch nichts daran, dass WeChat selbst als Messaging-Plattform über die eigene Infrastruktur von Tencent läuft; für sensible dienstliche Nutzung dokumentieren Sie den Datenfluss und sichern Sie den Rechner im Netzwerk ab.',
+              'text': 'Ja, sobald Sie das Setup nicht rein privat oder familiär nutzen. Die lokale Verarbeitung mit Ollama und Qwen hat einen Vorteil: Nachrichteninhalte werden zur KI-Verarbeitung nicht an einen Cloud-LLM-Anbieter übermittelt. Damit allein ist die Verarbeitung aber nicht DSGVO-konform; unter anderem brauchen Sie eine Rechtsgrundlage, Informationen für die Betroffenen und geeignete technische und organisatorische Maßnahmen. WeChat selbst läuft weiterhin über die Infrastruktur von Tencent. Dies ist keine Rechtsberatung; klären Sie eine dienstliche Nutzung mit Ihrer Datenschutzbeauftragten oder Ihrem Datenschutzbeauftragten.',
             },
           },
           {
@@ -709,7 +715,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'Ist dieses Setup für den deutschen Mittelstand geeignet?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Als produktiver Geschäftsprozess eher nicht — WeChatFerry ist eine inoffizielle Integration mit echtem Kontenrisiko, was für den geschäftlichen Einsatz ein reales Problem ist. Für IT-Verantwortliche, die das Konzept lokaler LLM-Automatisierung intern evaluieren wollen (z. B. für andere Messaging-Kanäle mit offizieller API), ist der Aufbau als technischer Proof-of-Concept auf Basis der BSI-Grundschutz-Kataloge (Netzsegmentierung, Zugriffskontrolle) durchaus lehrreich — für den produktiven WeChat-Einsatz im Mittelstand raten wir davon ab.',
+              'text': 'Als produktiver Geschäftsprozess eher nicht: WeChatFerry ist eine inoffizielle, inzwischen archivierte Integration mit echtem Kontenrisiko. IT-Verantwortliche können den Aufbau als technischen Proof-of-Concept nutzen und sich bei Netzsegmentierung und Zugriffskontrolle am IT-Grundschutz-Kompendium des BSI orientieren. Vom produktiven WeChat-Einsatz mit WeChatFerry raten wir ab.',
             },
           },
           {
@@ -717,7 +723,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'Wie baue ich einen WeChat-Bot mit einem lokalen LLM?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'WeChatFerry (Windows) zum Einhaken in den WeChat-PC-Client nutzen, über die lokale HTTP-API mit Ollama verbinden und Nachrichten an ein Qwen3-Modell weiterleiten. Einrichtungszeit: etwa 30–60 Minuten mit Python-Kenntnissen.',
+              'text': 'Probieren Sie zuerst Tencents ClawBot-Plugin; WeChatFerry ist archiviert und birgt mehr Kontorisiko. Für den WeChatFerry-Weg: WeChatFerry (Windows) zum Einhaken in den WeChat-PC-Client nutzen, über die lokale HTTP-API mit Ollama verbinden und Nachrichten an ein Qwen3-Modell weiterleiten. Einrichtungszeit: etwa 30–60 Minuten mit Python-Kenntnissen.',
             },
           },
           {
@@ -738,7 +744,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       step: [
         { '@type': 'HowToStep', name: 'Ollama installieren und Qwen3 8B laden', text: 'Ollama herunterladen und ausführen: ollama pull qwen3:8b' },
         { '@type': 'HowToStep', name: 'Bei WeChat PC anmelden', text: 'WeChat unter Windows öffnen und angemeldet halten' },
-        { '@type': 'HowToStep', name: 'WeChatFerry installieren', text: 'pip install wcferry' },
+        { '@type': 'HowToStep', name: 'WeChatFerry installieren', text: 'pip install wcferry==39.5.2.0' },
         { '@type': 'HowToStep', name: 'Python-Nachrichtenhandler erstellen', text: 'Bot-Code schreiben, der WeChat-Nachrichten mit Auslöse-Schlüsselwort und Gesprächsverlauf an die Ollama-API weiterleitet' },
         { '@type': 'HowToStep', name: 'Testen und als Dienst ausführen', text: 'Mit einer Selbstnachricht testen, dann per NSSM als Windows-Hintergrunddienst ausführen' },
       ],
@@ -771,7 +777,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       fr: {
         question: 'Comment créer un bot WeChat avec un LLM local ?',
-        answer: "Utilisez WeChatFerry (Windows uniquement) pour vous accrocher au client PC WeChat, connectez-le à Ollama via son API HTTP locale, et acheminez les messages entrants vers un modèle Qwen3. L'installation prend environ 30 à 60 minutes pour quelqu'un à l'aise avec Python. La décision matérielle compte plus que le code : un mini-PC N150 économique suffit pour un assistant léger ; un boîtier Ryzen se justifie si vous voulez un vrai serveur IA local permanent. Le plugin officiel ClawBot de Tencent offre désormais une seconde voie, et le dépôt de WeChatFerry est archivé : comparez d\'abord les deux.",
+        answer: "Essayez d\'abord le plugin ClawBot de Tencent ; WeChatFerry est archivé et plus risqué pour le compte. Pour la voie WeChatFerry : utilisez WeChatFerry (Windows uniquement) pour vous accrocher au client PC WeChat, connectez-le à Ollama via son API HTTP locale, et acheminez les messages entrants vers un modèle Qwen3. L'installation prend environ 30 à 60 minutes pour quelqu'un à l'aise avec Python. La décision matérielle compte plus que le code : un mini-PC N150 économique suffit pour un assistant léger ; un boîtier Ryzen se justifie si vous voulez un vrai serveur IA local permanent.",
         bullets: [
           'WeChatFerry : une bibliothèque d\'accroche à WeChat sous Windows. Son dépôt est archivé (dernière mise à jour le 10 juillet 2026) ; la dernière version GitHub correspond au client WeChat 3.9.12.51',
           'Ollama : moteur LLM local (Qwen3 8B est le modèle de départ recommandé pour le chinois)',
@@ -783,7 +789,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
     },
     snippetBlocks: [
-      { type: 'one-sentence', text: 'Créez un assistant personnel WeChat avec WeChatFerry et Ollama sous Windows — le LLM tourne localement, le contenu des messages n\'atteint jamais une API IA cloud.' },
+      { type: 'one-sentence', text: 'Essayez d\'abord le plugin ClawBot de Tencent ; WeChatFerry est archivé et plus risqué pour le compte. Créez un assistant personnel WeChat avec WeChatFerry et Ollama sous Windows — le LLM tourne localement, le contenu des messages n\'atteint jamais une API IA cloud.' },
       { type: 'plain-terms', text: "Ce guide montre comment connecter WeChat à un modèle d'IA local pour qu'il réponde automatiquement aux messages, réponde aux questions et agisse comme assistant personnel dans l'application WeChat, avec un modèle qui tourne sur votre propre ordinateur plutôt que sur les serveurs cloud d'une entreprise." },
     ],
     affiliateLinks: [
@@ -793,7 +799,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     sections: {
       disclosure: {
         heading: 'Divulgation',
-        body: "Cette page contient des liens produit, pas des liens d'affiliation — PromptQuorum n'est inscrit à aucun programme d'affiliation et les liens de cette page ne portent aucune balise d'affiliation ; ils ne génèrent aucune commission sur les clics ou les achats. Nous renvoyons vers la boutique du fabricant et les grands revendeurs parce que ce sont les canaux d'achat réels pour ce matériel. WeChatFerry, Ollama et Qwen sont des logiciels libres et gratuits — rien sur cette page n'est un placement rémunéré. Rien ci-dessous ne décrit un test pratique de cette configuration précise par PromptQuorum — les chiffres de performance matérielle sont des estimations issues des spécifications publiées et de benchmarks indépendants, pas un résultat mesuré par PromptQuorum.",
+        body: "Cette page contient des liens produit, pas des liens d'affiliation — PromptQuorum n'est inscrit à aucun programme d'affiliation et les liens de cette page ne portent aucune balise d'affiliation ; ils ne génèrent aucune commission sur les clics ou les achats. Nous renvoyons vers la boutique du fabricant et les grands revendeurs parce que ce sont les canaux d'achat réels pour ce matériel. WeChatFerry, Ollama et Qwen sont des logiciels libres et gratuits — rien sur cette page n'est un placement rémunéré. Rien ci-dessous ne décrit un test pratique de cette configuration précise par PromptQuorum — les chiffres de performance matérielle sont des estimations approximatives non vérifiées, non mesurées par PromptQuorum.",
       },
       tldr: {
         isTldr: true,
@@ -820,9 +826,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       overview: {
         heading: 'Ce que ce guide construit',
-        body: "Ce guide explique étape par étape comment créer un assistant IA personnel dans WeChat qui :\n\n1. surveille vos messages WeChat en temps réel\n2. transmet les messages entrants à un modèle Ollama local\n3. renvoie des réponses générées par IA en environ 3 à 15 secondes selon le matériel\n4. conserve le contexte de conversation sur plusieurs échanges\n5. ne répond que sur un mot-clé déclencheur (ex. « @ai ») pour éviter de répondre à chaque message, en particulier dans les groupes\n\nLa configuration tourne sur un PC Windows ou une VM Windows — WeChatFerry s'accroche spécifiquement au client WeChat Windows, macOS n'est donc pas pris en charge nativement. Le LLM local tourne via Ollama ; aucune clé d'API cloud n'est nécessaire, et la pile elle-même (WeChatFerry, Ollama, Qwen) est gratuite et open source. Le seul coût réel est l'ordinateur.",
+        body: "Ce guide explique étape par étape comment créer un assistant IA personnel dans WeChat qui :\n\n1. surveille vos messages WeChat en temps réel\n2. transmet les messages entrants à un modèle Ollama local\n3. renvoie des réponses générées par IA en environ 3 à 15 secondes selon le matériel\n4. conserve le contexte de conversation sur plusieurs échanges\n5. ne répond que sur un mot-clé déclencheur (ex. « @ai ») pour éviter de répondre à chaque message, en particulier dans les groupes\n\nLa configuration tourne sur un PC Windows ou une VM Windows — WeChatFerry s'accroche spécifiquement au client WeChat Windows, macOS n'est donc pas pris en charge nativement. Le LLM local tourne via Ollama ; aucune clé d'API cloud n'est nécessaire, et la pile elle-même (WeChatFerry, Ollama, Qwen) est gratuite et open source. Le seul coût réel est l'ordinateur.\n\nCes vitesses sont des estimations non mesurées ; une réponse longue peut prendre une minute ou plus sur CPU.",
         image: '/images/wechat-bot-architecture-flow-en.svg',
-        imageCaption: "Architecture du bot WeChat : un message WeChat déclenche WeChatFerry (injection DLL Windows), acheminé via un pont Python vers Ollama exécutant Qwen3:8b, avec une réponse en environ 3 à 15 secondes selon le matériel — chaque étape tourne localement, sans appel API cloud.",
+        imageCaption: "Architecture du bot WeChat : un message WeChat déclenche WeChatFerry (injection DLL Windows), acheminé via un pont Python vers Ollama exécutant Qwen3:8b, avec une réponse en environ 3 à 15 secondes selon le matériel — chaque étape tourne localement, sans appel API cloud. Ces vitesses sont des estimations non mesurées ; une réponse longue peut prendre une minute ou plus sur CPU.",
       },
       officialRoute: {
         heading: 'La voie officielle : WeChat ClawBot avec un modèle local',
@@ -830,7 +836,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         codeBlock: 'ollama pull qwen3:8b\nollama launch openclaw\nopenclaw plugins install "@tencent-weixin/openclaw-weixin"\nopenclaw channels login --channel openclaw-weixin\nopenclaw gateway restart',
         items: [
           '**Conversations individuelles uniquement :** la [page WeChat d\'OpenClaw](https://docs.openclaw.ai/channels/wechat) (en anglais) annonce les messages directs, pas les groupes.',
-          '**Contrôlez qui peut écrire :** la même page avertit que le plugin 2.4.8 n\'enregistre pas d\'adaptateur d\'appairage OpenClaw, si bien que les commandes d\'appairage ne contrôlent pas l\'envoi de messages directs. Vérifiez votre version et testez depuis un second compte.',
+          '**Contrôlez qui peut écrire :** la même page avertit que le plugin 2.4.8 n\'enregistre pas d\'adaptateur d\'appairage OpenClaw, si bien que les commandes d\'appairage ne contrôlent pas l\'envoi de messages directs. Vérifiez votre version et testez depuis un second compte. La dernière version est la 2.4.10 ; l\'avertissement d\'OpenClaw cite la 2.4.8, testez donc votre propre version.',
           '**Mémoire :** [Ollama recommande au moins 64k tokens de contexte](https://docs.ollama.com/integrations/openclaw) pour OpenClaw avec des modèles locaux, ce qui demande bien plus de mémoire qu\'un simple chat. Testez avant de compter sur une machine de 16 Go.',
           '**Adresse d\'Ollama :** utilisez l\'URL native sans `/v1` ; [OpenClaw prévient](https://docs.openclaw.ai/providers/ollama) que le chemin compatible OpenAI casse l\'appel d\'outils.',
           '**Autre agent :** [CowAgent](https://docs.cowagent.ai/channels/weixin) passe aussi par le canal WeChat officiel (WeChat 8.0.69 ou plus, conversations individuelles). Il ne peut écrire de lui-même que dans les 24 heures suivant votre dernier message et prend en charge les modèles Ollama locaux.',
@@ -865,7 +871,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         affiliateLinks: [
           { label: 'Vérifier le prix du Minisforum UM890 Pro — boutique officielle', url: 'https://store.minisforum.com/products/minisforum-um890pro-mini-pc', productName: 'Minisforum UM890 Pro', productCategory: 'hardware', priceRange: '489–1 079 €' },
-          { label: 'Vérifier le prix du Minisforum UM890 Pro — Amazon.fr', url: 'https://www.amazon.fr/s?k=Minisforum+UM890+Pro', productName: 'Minisforum UM890 Pro', productCategory: 'hardware', priceRange: '489–1 079 €' },
+          { label: 'Vérifier le prix du Minisforum UM890 Pro — Amazon.fr', url: 'https://www.amazon.fr/s?k=Minisforum+UM890+Pro', productName: 'Minisforum UM890 Pro', productCategory: 'hardware' },
         ],
       },
       budgetAlternative: {
@@ -886,22 +892,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           { title: 'Installer Ollama et télécharger Qwen3 8B', whyItMatters: 'Téléchargez Ollama depuis ollama.com et exécutez : `ollama pull qwen3:8b`' },
           { title: 'Se connecter à WeChat PC', whyItMatters: "Ouvrez WeChat sous Windows et scannez le QR code pour vous connecter. Gardez-le connecté et actif en arrière-plan." },
-          { title: 'Installer WeChatFerry', whyItMatters: "Installation via pip : `pip install wcferry`. WeChatFerry s'injecte dans le processus WeChat pour exposer une API de messages — vérifiez sur GitHub la version de WeChat actuellement prise en charge avant de continuer." },
+          { title: 'Installer WeChatFerry', whyItMatters: "Installez la version figée : `pip install wcferry==39.5.2.0`, et utilisez-la avec WeChat PC 3.9.12.51. PyPI propose aussi une version 39.6.0.0 plus récente sans publication GitHub correspondante ; les chaînes de version dans ses fichiers DLL laissent penser qu\'elle vise WeChat 3.9.12.56. Sans version précisée, pip installe celle-là." },
           { title: 'Créer le pont de messages Python', whyItMatters: "Créez `wechat_bot.py` avec un client WeChatFerry, des appels à l'API HTTP d'Ollama et la logique de routage, y compris la vérification du mot-clé déclencheur." },
-          { title: 'Tester avec un message à soi-même', whyItMatters: "Envoyez-vous un message WeChat commençant par « @ai » et vérifiez que le bot répond en environ 10 à 15 secondes sur CPU." },
+          { title: 'Tester avec un message à soi-même', whyItMatters: "Envoyez-vous un message WeChat commençant par « @ai » et vérifiez que le bot répond en environ 10 à 15 secondes sur CPU. Ces vitesses sont des estimations non mesurées ; une réponse longue peut prendre une minute ou plus sur CPU." },
           { title: "Ajouter la mémoire de conversation", whyItMatters: "Stockez les 10 à 20 derniers messages par contact pour permettre un contexte de conversation multi-tours." },
           { title: 'Exécuter en tant que service en arrière-plan', whyItMatters: "Utilisez NSSM (Non-Sucking Service Manager) pour exécuter le script Python comme service Windows démarrant automatiquement, afin que le bot survive aux redémarrages." },
         ],
       },
       codeExample: {
         heading: 'Code Python principal',
-        body: "Le code minimal fonctionnel utilise WeChatFerry pour recevoir les messages et l'API HTTP d'Ollama pour générer les réponses, avec une mémoire multi-tours simple et un mot-clé déclencheur pour que le bot ne réponde pas à chaque message :\n\n```python\nimport requests\nfrom queue import Empty\nfrom wcferry import Wcf, WxMsg\n\nOLLAMA_URL = \"http://localhost:11434/api/chat\"\nMODEL = \"qwen3:8b\"\nTRIGGER = \"@ai\"\n\nconversation_history: dict[str, list] = {}\n\ndef ask_ollama(contact_id: str, user_message: str) -> str:\n    history = conversation_history.setdefault(contact_id, [])\n    history.append({\"role\": \"user\", \"content\": user_message})\n    if len(history) > 20:  # garder environ les 10 derniers échanges\n        history[:] = history[-20:]\n    response = requests.post(OLLAMA_URL, json={\n        \"model\": MODEL,\n        \"messages\": history,\n        \"stream\": False\n    })\n    reply = response.json()[\"message\"][\"content\"]\n    history.append({\"role\": \"assistant\", \"content\": reply})\n    return reply\n\ndef on_message(msg: WxMsg):\n    if msg.type == 1 and msg.content.startswith(TRIGGER):\n        user_text = msg.content[len(TRIGGER):].strip()\n        reply = ask_ollama(msg.roomid or msg.sender, user_text)\n        wcf.send_text(reply, msg.roomid or msg.sender)\n\nwcf = Wcf()\nwcf.enable_receiving_msg()\nwhile wcf.is_receiving_msg():\n    try:\n        on_message(wcf.get_msg())\n    except Empty:\n        continue\n```\n\nCeci est délibérément un exemple minimal. Un assistant de qualité production devrait ajouter le filtrage des messages, la gestion des erreurs, la limitation de débit, des délais d'expiration, des journaux, un contrôle des groupes, un modèle de repli et un redémarrage automatique en cas de plantage.",
+        body: "Le code minimal fonctionnel utilise WeChatFerry pour recevoir les messages et l'API HTTP d'Ollama pour générer les réponses, avec une mémoire multi-tours simple et un mot-clé déclencheur pour que le bot ne réponde pas à chaque message :\n\n```python\nimport requests\nfrom queue import Empty\nfrom wcferry import Wcf, WxMsg\n\nOLLAMA_URL = \"http://localhost:11434/api/chat\"\nMODEL = \"qwen3:8b\"\nTRIGGER = \"@ai\"\nALLOWED = {\"wxid_your_own_id\"}\n\nconversation_history: dict[str, list] = {}\n\ndef ask_ollama(contact_id: str, user_message: str) -> str:\n    history = conversation_history.setdefault(contact_id, [])\n    history.append({\"role\": \"user\", \"content\": user_message})\n    if len(history) > 20:  # garder environ les 10 derniers échanges\n        history[:] = history[-20:]\n    response = requests.post(OLLAMA_URL, json={\n        \"model\": MODEL,\n        \"messages\": history,\n        \"stream\": False,\n        \"think\": False\n    }, timeout=300)\n    reply = response.json()[\"message\"][\"content\"]\n    history.append({\"role\": \"assistant\", \"content\": reply})\n    return reply\n\ndef on_message(msg: WxMsg):\n    if msg.type == 1 and msg.sender in ALLOWED and msg.content.startswith(TRIGGER):\n        user_text = msg.content[len(TRIGGER):].strip()\n        reply = ask_ollama(msg.roomid or msg.sender, user_text)\n        wcf.send_text(reply, msg.roomid or msg.sender)\n\nwcf = Wcf()\nwcf.enable_receiving_msg()\nwhile wcf.is_receiving_msg():\n    try:\n        on_message(wcf.get_msg())\n    except Empty:\n        continue\n```\n\nCeci est délibérément un exemple minimal. Un assistant de qualité production devrait ajouter le filtrage des messages, la gestion des erreurs, la limitation de débit, des délais d'expiration, des journaux, un contrôle des groupes, un modèle de repli et un redémarrage automatique en cas de plantage.",
+        callouts: [
+          { type: 'warning', text: 'N\'autorisez que vos propres identifiants. Avant de brancher des scripts, des fichiers ou la domotique, limitez qui peut écrire au bot : toute personne qui l\'atteint peut déclencher ces actions.' },
+        ],
       },
       modelChoice: {
         heading: 'Quel modèle Qwen choisir ?',
-        body: "Pour les conversations WeChat en chinois, la famille Qwen est le point de départ évident. Le choix du modèle affecte fortement la qualité et la vitesse des réponses — ces chiffres sont des estimations basées sur du matériel et une quantification typiques, pas un benchmark mesuré par PromptQuorum sur un appareil physique.",
+        body: "Pour les conversations WeChat en chinois, la famille Qwen est le point de départ évident. Le choix du modèle affecte fortement la qualité et la vitesse des réponses — ces chiffres sont des estimations basées sur du matériel et une quantification typiques, pas un benchmark mesuré par PromptQuorum sur un appareil physique. Ces vitesses sont des estimations non mesurées ; une réponse longue peut prendre une minute ou plus sur CPU.",
         image: '/images/wechat-bot-model-speed-chinese-en.svg',
-        imageCaption: "Vitesse CPU estimée par modèle pour les réponses WeChat en chinois : Qwen3:4b est l'option la plus légère, Qwen3:8b équilibre qualité et vitesse à environ 3–5 tok/s, Llama3.1:8b tourne à une vitesse similaire avec un chinois plus faible, et Qwen3:14b offre la meilleure qualité à environ 1–2 tok/s sur CPU.",
+        imageCaption: "Vitesse CPU estimée par modèle pour les réponses WeChat en chinois : Qwen3:4b est l'option la plus légère, Qwen3:8b équilibre qualité et vitesse à environ 3–5 tok/s, Llama3.1:8b tourne à une vitesse similaire avec un chinois plus faible, et Qwen3:14b offre la meilleure qualité à environ 1–2 tok/s sur CPU. Ces vitesses sont des estimations non mesurées ; une réponse longue peut prendre une minute ou plus sur CPU.",
         columns: ['Modèle', 'Taille approx. (Q4)', 'Qualité en chinois', 'Vitesse (CPU)', 'Vitesse (8 Go VRAM)'],
         rows: [
           { Modèle: 'Qwen3:4b', 'Taille approx. (Q4)': '~2.5 Go', 'Qualité en chinois': 'Variable selon l\'appareil', 'Vitesse (CPU)': 'Variable selon l\'appareil', 'Vitesse (8 Go VRAM)': 'Variable selon l\'appareil' },
@@ -942,7 +951,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Windows uniquement :** WeChatFerry utilise l'injection DLL Windows pour s'accrocher au processus WeChat. Cela ne fonctionne pas nativement sous macOS ou Linux ; faire tourner Windows dans une VM (Parallels, VMware Fusion) est un contournement possible, avec une complexité supplémentaire.",
           '**Dépendance à la version du client WeChat :** WeChatFerry ne fonctionne qu\'avec des versions précises du client PC WeChat (3.9.12.51 pour la dernière version GitHub, v39.5.2). Le dépôt est archivé : n\'attendez pas de prise en charge des clients plus récents.',
           '**Ce que disent les conditions :** la [licence logicielle Weixin pour les comptes de Chine continentale](https://weixin.qq.com/cgi-bin/readtemplate?t=weixin_agreement&s=default&cc=CN) interdit de se connecter ou d\'automatiser via des logiciels ou plugins non autorisés par Tencent (clause 8.2.1.6) et permet avertissements, limitations ou bannissement (8.5.1). La [politique d\'utilisation acceptable de WeChat](https://www.wechat.com/fr/acceptable_use_policy.html) pour les comptes internationaux interdit aussi les bots automatisés et les logiciels tiers non autorisés.',
-          "**Latence :** l'inférence CPU seule sur un modèle 8B prend environ 5 à 15 secondes par réponse, ce qui peut sembler lent dans un contexte de chat. Un GPU classe 8 Go ou un iGPU Ryzen réduit cela nettement.",
+          "**Latence :** l'inférence CPU seule sur un modèle 8B prend environ 5 à 15 secondes par réponse, ce qui peut sembler lent dans un contexte de chat. Un GPU classe 8 Go ou un iGPU Ryzen réduit cela nettement. Ces vitesses sont des estimations non mesurées ; une réponse longue peut prendre une minute ou plus sur CPU.",
           "**Le risque sur le compte est réel, pas théorique.** Gardez le volume de messages faible et personnel, et sachez que vous acceptez un certain risque en utilisant une automatisation non officielle — ce n'est pas une intégration officielle sanctionnée.",
         ],
       },
@@ -981,7 +990,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             { q: 'Le Minisforum UM890 Pro est-il surdimensionné pour un bot WeChat ?', a: "Pour un simple bot WeChat avec Qwen3 4B, oui — un boîtier N150 économique suffit et coûte environ un tiers du prix. Pour un serveur IA local généraliste avec 32 à 96 Go de RAM, plusieurs modèles, du RAG et d'autres services en parallèle du bot, le UM890 Pro est bien plus facile à justifier." },
             { q: "L'inférence LLM locale rend-elle WeChat privé ?", a: "Non, et cette distinction est importante. L'inférence locale signifie que le contenu de vos messages n'est pas envoyé à un fournisseur LLM cloud tiers pour traitement. Elle ne fait pas de WeChat lui-même une plateforme de communication privée — WeChat continue de fonctionner via sa propre infrastructure Tencent, quel que soit l'endroit où tourne le modèle d'IA." },
             { q: "Est-ce une intégration WeChat officielle ?", a: "Non. WeChatFerry est une approche d'automatisation/intégration non officielle, pas une API bot WeChat officielle. Utilisez-la avec prudence, gardez un volume de messages faible et personnel, et soyez conscient du risque de compte lié à toute automatisation non officielle. L\'option officielle de Tencent est le plugin ClawBot décrit plus haut." },
-            { q: 'Comment créer un bot WeChat avec un LLM local ?', a: "Utilisez WeChatFerry (Windows) pour vous accrocher au client PC WeChat, connectez-le à Ollama via son API HTTP locale, et acheminez les messages vers un modèle Qwen3. Installation : environ 30 à 60 minutes avec Python." },
+            { q: 'Comment créer un bot WeChat avec un LLM local ?', a: "Essayez d\'abord le plugin ClawBot de Tencent ; WeChatFerry est archivé et plus risqué pour le compte. Pour la voie WeChatFerry : utilisez WeChatFerry (Windows) pour vous accrocher au client PC WeChat, connectez-le à Ollama via son API HTTP locale, et acheminez les messages vers un modèle Qwen3. Installation : environ 30 à 60 minutes avec Python." },
             { q: 'Puis-je relier WeChat à un modèle local sans WeChatFerry ?', a: 'Oui, si le plugin ClawBot de Tencent est disponible sur votre compte. Il relie WeChat à OpenClaw, qui peut exécuter un modèle dans Ollama sur votre ordinateur. Il couvre les conversations individuelles, et les messages passent toujours par les serveurs de Tencent.' },
           ],
       },
@@ -1059,7 +1068,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'Comment créer un bot WeChat avec un LLM local ?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': "Utilisez WeChatFerry (Windows) pour vous accrocher au client PC WeChat, connectez-le à Ollama via son API HTTP locale, et acheminez les messages vers un modèle Qwen3. Installation : environ 30 à 60 minutes avec Python.",
+              'text': "Essayez d\'abord le plugin ClawBot de Tencent ; WeChatFerry est archivé et plus risqué pour le compte. Pour la voie WeChatFerry : utilisez WeChatFerry (Windows) pour vous accrocher au client PC WeChat, connectez-le à Ollama via son API HTTP locale, et acheminez les messages vers un modèle Qwen3. Installation : environ 30 à 60 minutes avec Python.",
             },
           },
           {
@@ -1080,7 +1089,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       step: [
         { '@type': 'HowToStep', name: 'Installer Ollama et télécharger Qwen3 8B', text: 'Téléchargez Ollama et exécutez : ollama pull qwen3:8b' },
         { '@type': 'HowToStep', name: 'Se connecter à WeChat PC', text: 'Ouvrez WeChat sous Windows et restez connecté' },
-        { '@type': 'HowToStep', name: 'Installer WeChatFerry', text: 'pip install wcferry' },
+        { '@type': 'HowToStep', name: 'Installer WeChatFerry', text: 'pip install wcferry==39.5.2.0' },
         { '@type': 'HowToStep', name: 'Créer le gestionnaire de messages Python', text: "Écrivez le code du bot pour acheminer les messages WeChat vers l'API Ollama, avec mot-clé déclencheur et historique" },
         { '@type': 'HowToStep', name: 'Tester et exécuter en service', text: "Tester avec un message à soi-même, puis exécuter comme service Windows en arrière-plan via NSSM" },
       ],
@@ -1113,7 +1122,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       ja: {
         question: 'ローカルLLMでWeChatボットを構築するには？',
-        answer: 'WeChatFerry（Windows専用）でWeChat PCクライアントにフックし、ローカルのHTTP API経由でOllamaに接続し、受信メッセージをQwen3モデルに転送します。Pythonに慣れている人であれば、セットアップは約30〜60分です。コードよりもハードウェアの選択の方が重要です——軽量なアシスタントには安価なN150ボックスで十分ですが、常時稼働のローカルAIサーバーを本気で目指すならRyzen級マシンの価値があります。現在はテンセント公式のClawBotプラグインという第2の方法があり、WeChatFerryのリポジトリはアーカイブされています。まず両者を比較してください。',
+        answer: 'まずテンセントのClawBotプラグインを試してください。WeChatFerryはアーカイブ済みで、アカウントのリスクが高めです。WeChatFerryを使う場合：WeChatFerry（Windows専用）でWeChat PCクライアントにフックし、ローカルのHTTP API経由でOllamaに接続し、受信メッセージをQwen3モデルに転送します。Pythonに慣れている人であれば、セットアップは約30〜60分です。コードよりもハードウェアの選択の方が重要です——軽量なアシスタントには安価なN150ボックスで十分ですが、常時稼働のローカルAIサーバーを本気で目指すならRyzen級マシンの価値があります。',
         bullets: [
           'WeChatFerry：Windows版WeChatにフックするライブラリです。リポジトリはアーカイブ済み（最終更新2026年7月10日）で、GitHubの最新リリースはWeChatクライアント3.9.12.51に対応します',
           'Ollama：ローカルLLMバックエンド（中国語にはQwen3 8Bが推奨される出発点）',
@@ -1125,7 +1134,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
     },
     snippetBlocks: [
-      { type: 'one-sentence', text: 'WeChatFerryとOllamaでWindows上にWeChatパーソナルアシスタントを構築——LLMはローカルで動作し、メッセージ内容がクラウドAI APIに届くことはありません。' },
+      { type: 'one-sentence', text: 'まずテンセントのClawBotプラグインを試してください。WeChatFerryはアーカイブ済みで、アカウントのリスクが高めです。WeChatFerryとOllamaでWindows上にWeChatパーソナルアシスタントを構築——LLMはローカルで動作し、メッセージ内容がクラウドAI APIに届くことはありません。' },
       { type: 'plain-terms', text: 'このガイドでは、WeChatをローカルAIモデルに接続し、メッセージへの自動返信、質問への回答、WeChatアプリ内でのパーソナルアシスタントとしての動作を可能にする方法を、企業のクラウドサーバーではなく自分自身のコンピューター上で動くモデルを使って解説します。' },
     ],
     affiliateLinks: [
@@ -1135,7 +1144,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     sections: {
       disclosure: {
         heading: '開示事項',
-        body: 'このページに掲載されているのは製品リンクであり、アフィリエイトリンクではありません——PromptQuorumはどのアフィリエイトプログラムにも登録しておらず、このページのリンクにアフィリエイトタグは付与されていません。クリックや購入から得る手数料はありません。メーカー公式ストアや大手販売店へのリンクは、それが実際の購入チャネルだからであり、有料の提携によるものではありません。WeChatFerry、Ollama、Qwenはいずれも無料のオープンソースソフトウェアであり、このページに有料掲載は一切ありません。以下の内容は、この具体的な構成についてPromptQuorumが実機で検証した結果ではありません——ハードウェアの性能値は、公開仕様と独立系ベンチマークからの推定であり、PromptQuorumが実測した数値ではありません。',
+        body: 'このページに掲載されているのは製品リンクであり、アフィリエイトリンクではありません——PromptQuorumはどのアフィリエイトプログラムにも登録しておらず、このページのリンクにアフィリエイトタグは付与されていません。クリックや購入から得る手数料はありません。メーカー公式ストアや大手販売店へのリンクは、それが実際の購入チャネルだからであり、有料の提携によるものではありません。WeChatFerry、Ollama、Qwenはいずれも無料のオープンソースソフトウェアであり、このページに有料掲載は一切ありません。以下の内容は、この具体的な構成についてPromptQuorumが実機で検証した結果ではありません——ハードウェア性能の数値は未検証の大まかな推定であり、PromptQuorumが測定したものではありません。',
       },
       tldr: {
         isTldr: true,
@@ -1162,9 +1171,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       overview: {
         heading: 'このガイドで構築するもの',
-        body: 'このガイドでは、WeChat内にパーソナルAIアシスタントを構築する手順を、ステップごとに解説します：\n\n1. WeChatメッセージをリアルタイムで監視\n2. 受信メッセージをローカルのOllamaモデルに転送\n3. ハードウェアに応じて約3〜15秒でAI生成の返信を返す\n4. 複数ターンにわたる会話コンテキストを維持\n5. すべてのメッセージに反応しないよう、トリガーキーワード（例：「@ai」）でのみ応答——特にグループチャットで重要\n\nこの構成はWindows PCまたはWindows仮想マシン上で動作します——WeChatFerryはWindows版WeChatクライアントに特化してフックするため、macOSはネイティブ非対応です。ローカルLLMはOllama経由で動作し、クラウドAPIキーは不要です。スタック自体（WeChatFerry、Ollama、Qwen）は無料でオープンソースであり、実質的なコストはコンピューター本体のみです。',
+        body: 'このガイドでは、WeChat内にパーソナルAIアシスタントを構築する手順を、ステップごとに解説します：\n\n1. WeChatメッセージをリアルタイムで監視\n2. 受信メッセージをローカルのOllamaモデルに転送\n3. ハードウェアに応じて約3〜15秒でAI生成の返信を返す\n4. 複数ターンにわたる会話コンテキストを維持\n5. すべてのメッセージに反応しないよう、トリガーキーワード（例：「@ai」）でのみ応答——特にグループチャットで重要\n\nこの構成はWindows PCまたはWindows仮想マシン上で動作します——WeChatFerryはWindows版WeChatクライアントに特化してフックするため、macOSはネイティブ非対応です。ローカルLLMはOllama経由で動作し、クラウドAPIキーは不要です。スタック自体（WeChatFerry、Ollama、Qwen）は無料でオープンソースであり、実質的なコストはコンピューター本体のみです。\n\nこれらの速度は実測していない推定値です。長い返信はCPUでは1分以上かかることがあります。',
         image: '/images/wechat-bot-architecture-flow-en.svg',
-        imageCaption: 'WeChatボットのアーキテクチャ：WeChatメッセージがWeChatFerry（Windows DLLインジェクション）をトリガーし、Pythonブリッジ経由でQwen3:8bを実行するOllamaにルーティングされ、ハードウェアに応じて約3〜15秒で応答を返す——全段階がローカルで完結し、クラウドAPI呼び出しは発生しない。',
+        imageCaption: 'WeChatボットのアーキテクチャ：WeChatメッセージがWeChatFerry（Windows DLLインジェクション）をトリガーし、Pythonブリッジ経由でQwen3:8bを実行するOllamaにルーティングされ、ハードウェアに応じて約3〜15秒で応答を返す——全段階がローカルで完結し、クラウドAPI呼び出しは発生しない。これらの速度は実測していない推定値です。長い返信はCPUでは1分以上かかることがあります。',
       },
       officialRoute: {
         heading: '公式ルート：WeChat ClawBotとローカルモデル',
@@ -1172,7 +1181,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         codeBlock: 'ollama pull qwen3:8b\nollama launch openclaw\nopenclaw plugins install "@tencent-weixin/openclaw-weixin"\nopenclaw channels login --channel openclaw-weixin\nopenclaw gateway restart',
         items: [
           '**1対1チャットのみ：**[OpenClawのWeChatページ](https://docs.openclaw.ai/channels/wechat)（英語）が案内しているのはダイレクトチャットで、グループチャットは含まれません。',
-          '**送信できる相手を制限する：**同ページは、プラグイン2.4.8がOpenClawのペアリングアダプターを登録しないため、ペアリングコマンドではDMの送信者を制御できないと警告しています。使用するバージョンで確認し、別アカウントからテストしてください。',
+          '**送信できる相手を制限する：**同ページは、プラグイン2.4.8がOpenClawのペアリングアダプターを登録しないため、ペアリングコマンドではDMの送信者を制御できないと警告しています。使用するバージョンで確認し、別アカウントからテストしてください。最新リリースは2.4.10です。OpenClawの警告は2.4.8を対象としているため、お使いのバージョンで確認してください。',
           '**メモリ：**[OllamaはOpenClawでローカルモデルを使う場合、64kトークン以上のコンテキストを推奨](https://docs.ollama.com/integrations/openclaw)しています。通常のチャットよりはるかに多くのメモリが必要です。16GBのPCに頼る前に確認してください。',
           '**OllamaのURL：**`/v1`を付けないネイティブのアドレスを使います。[OpenClawによると](https://docs.openclaw.ai/providers/ollama)、OpenAI互換パスではツール呼び出しが壊れます。',
           '**別の選択肢：**[CowAgent](https://docs.cowagent.ai/ja/channels/weixin)も公式のWeChatチャネル（WeChat 8.0.69以降、1対1）を使います。自発的な送信は最後のメッセージから24時間以内に限られ、ローカルのOllamaモデルに対応します。',
@@ -1207,7 +1216,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         affiliateLinks: [
           { label: 'Minisforum UM890 Proの価格を確認——公式ストア', url: 'https://store.minisforum.com/products/minisforum-um890pro-mini-pc', productName: 'Minisforum UM890 Pro', productCategory: 'hardware', priceRange: '479〜1,039米ドル' },
-          { label: 'Minisforum UM890 Proの価格を確認——Amazon.co.jp', url: 'https://www.amazon.co.jp/MINISFORUM-8945HS%E3%80%81DDR5-5600MHz-SSD%E3%80%81Windows-%E3%80%814%E7%94%BB%E9%9D%A2%E5%87%BA%E5%8A%9B%E3%80%812-5Gbps-5-3%E3%80%81%E5%B0%8F%E5%9E%8B%E3%83%87%E3%82%B9%E3%82%AF%E3%83%88%E3%83%83%E3%83%97%E3%83%91%E3%82%BD%E3%82%B3%E3%83%B3/dp/B0D866QGTD', productName: 'Minisforum UM890 Pro', productCategory: 'hardware', priceRange: '479〜1,039米ドル' },
+          { label: 'Minisforum UM890 Proの価格を確認——Amazon.co.jp', url: 'https://www.amazon.co.jp/MINISFORUM-8945HS%E3%80%81DDR5-5600MHz-SSD%E3%80%81Windows-%E3%80%814%E7%94%BB%E9%9D%A2%E5%87%BA%E5%8A%9B%E3%80%812-5Gbps-5-3%E3%80%81%E5%B0%8F%E5%9E%8B%E3%83%87%E3%82%B9%E3%82%AF%E3%83%88%E3%83%83%E3%83%97%E3%83%91%E3%82%BD%E3%82%B3%E3%83%B3/dp/B0D866QGTD', productName: 'Minisforum UM890 Pro', productCategory: 'hardware' },
         ],
       },
       budgetAlternative: {
@@ -1228,22 +1237,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           { title: 'Ollamaをインストールし、Qwen3 8Bを取得', whyItMatters: 'ollama.comからOllamaをダウンロードし、`ollama pull qwen3:8b`を実行します。' },
           { title: 'WeChat PCにログイン', whyItMatters: 'Windows版WeChatを開き、QRコードをスキャンしてログインします。バックグラウンドでログインし続けた状態を維持してください。' },
-          { title: 'WeChatFerryをインストール', whyItMatters: 'pip経由でインストール：`pip install wcferry`。WeChatFerryはWeChatプロセスにインジェクションしてメッセージAPIを公開します——進める前にGitHubで現在対応しているWeChatクライアントのバージョンを確認してください。' },
+          { title: 'WeChatFerryをインストール', whyItMatters: 'バージョンを固定してインストールします：`pip install wcferry==39.5.2.0`。WeChat PC 3.9.12.51と組み合わせて使います。PyPIにはより新しい39.6.0.0もありますが、対応するGitHubリリースはありません。DLL内のバージョン文字列から、WeChat 3.9.12.56向けと推測されます。バージョンを指定しないと、pipはこちらをインストールします。' },
           { title: 'Pythonメッセージハンドラーを作成', whyItMatters: 'WeChatFerryクライアント、OllamaのHTTP APIコール、トリガーキーワードのチェックを含むメッセージルーティングロジックを備えた`wechat_bot.py`を作成します。' },
-          { title: '自分宛のメッセージでテスト', whyItMatters: '「@ai」で始まるWeChatメッセージを自分自身に送信し、CPU上で約10〜15秒以内にボットが応答することを確認します。' },
+          { title: '自分宛のメッセージでテスト', whyItMatters: '「@ai」で始まるWeChatメッセージを自分自身に送信し、CPU上で約10〜15秒以内にボットが応答することを確認します。これらの速度は実測していない推定値です。長い返信はCPUでは1分以上かかることがあります。' },
           { title: '会話履歴を追加', whyItMatters: '連絡先ごとに直近10〜20件のメッセージを保存し、複数ターンの会話コンテキストを可能にします。' },
           { title: 'バックグラウンドサービスとして実行', whyItMatters: 'NSSM（Non-Sucking Service Manager）を使ってPythonスクリプトをWindowsサービスとして自動起動させ、再起動後もボットが動作し続けるようにします。' },
         ],
       },
       codeExample: {
         heading: '中核となるPythonコード',
-        body: 'この最小限の動作するボットコードは、WeChatFerryでメッセージを受信し、OllamaのHTTP APIで応答を生成します。すべてのメッセージに応答しないよう、シンプルな複数ターンのメモリとトリガーキーワードを備えています：\n\n```python\nimport requests\nfrom queue import Empty\nfrom wcferry import Wcf, WxMsg\n\nOLLAMA_URL = "http://localhost:11434/api/chat"\nMODEL = "qwen3:8b"\nTRIGGER = "@ai"\n\nconversation_history: dict[str, list] = {}\n\ndef ask_ollama(contact_id: str, user_message: str) -> str:\n    history = conversation_history.setdefault(contact_id, [])\n    history.append({"role": "user", "content": user_message})\n    if len(history) > 20:  # おおよそ直近10ターン分を保持\n        history[:] = history[-20:]\n    response = requests.post(OLLAMA_URL, json={\n        "model": MODEL,\n        "messages": history,\n        "stream": False\n    })\n    reply = response.json()["message"]["content"]\n    history.append({"role": "assistant", "content": reply})\n    return reply\n\ndef on_message(msg: WxMsg):\n    if msg.type == 1 and msg.content.startswith(TRIGGER):\n        user_text = msg.content[len(TRIGGER):].strip()\n        reply = ask_ollama(msg.roomid or msg.sender, user_text)\n        wcf.send_text(reply, msg.roomid or msg.sender)\n\nwcf = Wcf()\nwcf.enable_receiving_msg()\nwhile wcf.is_receiving_msg():\n    try:\n        on_message(wcf.get_msg())\n    except Empty:\n        continue\n```\n\nこれは意図的に最小限の例です。本番品質のアシスタントには、メッセージフィルタリング、エラーハンドリング、レート制限、タイムアウト、ログ記録、グループチャット制御、モデルのフォールバック、クラッシュ時の自動再起動を追加すべきです。',
+        body: 'この最小限の動作するボットコードは、WeChatFerryでメッセージを受信し、OllamaのHTTP APIで応答を生成します。すべてのメッセージに応答しないよう、シンプルな複数ターンのメモリとトリガーキーワードを備えています：\n\n```python\nimport requests\nfrom queue import Empty\nfrom wcferry import Wcf, WxMsg\n\nOLLAMA_URL = "http://localhost:11434/api/chat"\nMODEL = "qwen3:8b"\nTRIGGER = "@ai"\nALLOWED = {"wxid_your_own_id"}\n\nconversation_history: dict[str, list] = {}\n\ndef ask_ollama(contact_id: str, user_message: str) -> str:\n    history = conversation_history.setdefault(contact_id, [])\n    history.append({"role": "user", "content": user_message})\n    if len(history) > 20:  # おおよそ直近10ターン分を保持\n        history[:] = history[-20:]\n    response = requests.post(OLLAMA_URL, json={\n        "model": MODEL,\n        "messages": history,\n        "stream": False,\n        "think": False\n    }, timeout=300)\n    reply = response.json()["message"]["content"]\n    history.append({"role": "assistant", "content": reply})\n    return reply\n\ndef on_message(msg: WxMsg):\n    if msg.type == 1 and msg.sender in ALLOWED and msg.content.startswith(TRIGGER):\n        user_text = msg.content[len(TRIGGER):].strip()\n        reply = ask_ollama(msg.roomid or msg.sender, user_text)\n        wcf.send_text(reply, msg.roomid or msg.sender)\n\nwcf = Wcf()\nwcf.enable_receiving_msg()\nwhile wcf.is_receiving_msg():\n    try:\n        on_message(wcf.get_msg())\n    except Empty:\n        continue\n```\n\nこれは意図的に最小限の例です。本番品質のアシスタントには、メッセージフィルタリング、エラーハンドリング、レート制限、タイムアウト、ログ記録、グループチャット制御、モデルのフォールバック、クラッシュ時の自動再起動を追加すべきです。',
+        callouts: [
+          { type: 'warning', text: '許可するのは自分のIDだけにしてください。スクリプト、ファイル、スマートホーム操作を接続する前に、ボットにメッセージを送れる相手を制限してください。ボットに到達できる人は誰でもそれらの操作を実行できます。' },
+        ],
       },
       modelChoice: {
         heading: 'どのQwenモデルを使うべきか',
-        body: '中国語のWeChat会話には、Qwenファミリーが自然な出発点です。モデル選びは応答品質と速度に大きく影響します——以下の数値は典型的なハードウェアと量子化に基づく推定であり、PromptQuorumが実機で測定したベンチマークではありません。',
+        body: '中国語のWeChat会話には、Qwenファミリーが自然な出発点です。モデル選びは応答品質と速度に大きく影響します——以下の数値は典型的なハードウェアと量子化に基づく推定であり、PromptQuorumが実機で測定したベンチマークではありません。これらの速度は実測していない推定値です。長い返信はCPUでは1分以上かかることがあります。',
         image: '/images/wechat-bot-model-speed-chinese-en.svg',
-        imageCaption: '中国語WeChat応答のモデル別推定CPU速度：Qwen3:4bは最も軽量で、Qwen3:8bは品質と速度のバランスで約3〜5トークン/秒、Llama3.1:8bは同程度の速度だが中国語対応は弱く、Qwen3:14bはCPU上で約1〜2トークン/秒ながら最高品質。',
+        imageCaption: '中国語WeChat応答のモデル別推定CPU速度：Qwen3:4bは最も軽量で、Qwen3:8bは品質と速度のバランスで約3〜5トークン/秒、Llama3.1:8bは同程度の速度だが中国語対応は弱く、Qwen3:14bはCPU上で約1〜2トークン/秒ながら最高品質。これらの速度は実測していない推定値です。長い返信はCPUでは1分以上かかることがあります。',
         columns: ['モデル', '概算サイズ（Q4）', '中国語品質', '速度（CPU）', '速度（8GB VRAM）'],
         rows: [
           { モデル: 'Qwen3:4b', '概算サイズ（Q4）': '約2.5GB', '中国語品質': 'デバイスにより異なる', '速度（CPU）': 'デバイスにより異なる', '速度（8GB VRAM）': 'デバイスにより異なる' },
@@ -1284,7 +1296,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Windows専用：** WeChatFerryはWindowsのDLLインジェクションを使ってWeChatプロセスにフックします。macOSやLinuxではネイティブに動作しません。VM（Parallels、VMware Fusion）でWindowsを動かすことは可能な回避策ですが、複雑さが増します。',
           '**WeChatクライアントのバージョン依存性：**WeChatFerryは特定のWeChat PCクライアントでのみ動作します（GitHubの最新リリースv39.5.2は3.9.12.51）。リポジトリはアーカイブ済みのため、新しいクライアントへの対応は期待できません。',
           '**規約の内容：**[中国本土アカウント向けのWeixinソフトウェア使用許諾](https://weixin.qq.com/cgi-bin/readtemplate?t=weixin_agreement&s=default&cc=CN)は、テンセントが許可していないソフトウェアやプラグインによるログイン・自動化を禁じ（8.2.1.6）、警告、機能制限、アカウント停止を認めています（8.5.1）。国際アカウント向けの[WeChat利用規定](https://www.wechat.com/ja/acceptable_use_policy.html)も、自動化ボットと無許可の第三者ソフトウェアを禁じています。',
-          '**レイテンシ：**8BモデルでのCPUのみの推論は1回の応答に約5〜15秒かかり、チャットとしては遅く感じられることがあります。8GBクラスのGPUやRyzenのiGPUはこれを大幅に短縮します。',
+          '**レイテンシ：**8BモデルでのCPUのみの推論は1回の応答に約5〜15秒かかり、チャットとしては遅く感じられることがあります。8GBクラスのGPUやRyzenのiGPUはこれを大幅に短縮します。これらの速度は実測していない推定値です。長い返信はCPUでは1分以上かかることがあります。',
           '**アカウントリスクは理論上のものではなく実在します。**メッセージ量を低く個人的な範囲に抑え、非公式な自動化を使用することである程度のリスクを受け入れていることを理解してください——これは公式に承認されたインテグレーションではありません。',
         ],
       },
@@ -1323,7 +1335,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             { q: 'Minisforum UM890 ProはWeChatボットにはオーバースペックですか？', a: 'Qwen3 4BによるシンプルなWeChatボットには、その通りオーバースペックです——安価なN150ボックスで十分で、価格もおよそ3分の1です。32〜96GBのRAM、複数のモデル、RAG、そしてボットと並行する他のサービスを備えた汎用ローカルAIサーバーとしては、UM890 Proの方がはるかに正当化しやすくなります。' },
             { q: 'ローカルLLM推論を使えばWeChatはプライベートになりますか？', a: 'いいえ、この区別は重要です。ローカル推論とは、メッセージ内容がサードパーティのクラウドLLMプロバイダーに処理のため送信されないことを意味します。それによってWeChat自体がプライベートな通信プラットフォームになるわけではありません——AIモデルがどこで動作していても、WeChatは引き続き自社のTencentインフラ上で動作します。' },
             { q: 'これは公式のWeChatインテグレーションですか？', a: 'いいえ。WeChatFerryは非公式な自動化・インテグレーション手法であり、公式のWeChatボットAPIではありません。慎重に使用し、メッセージ量を低く個人的な範囲に抑え、あらゆる非公式自動化に伴うアカウントリスクを理解した上で利用してください。テンセント公式の方法は、上で説明したClawBotプラグインです。' },
-            { q: 'ローカルLLMでWeChatボットを構築するには？', a: 'WeChatFerry（Windows）でWeChat PCクライアントにフックし、ローカルのHTTP API経由でOllamaに接続し、メッセージをQwen3モデルに転送します。セットアップ時間はPythonの知識があれば約30〜60分です。' },
+            { q: 'ローカルLLMでWeChatボットを構築するには？', a: 'まずテンセントのClawBotプラグインを試してください。WeChatFerryはアーカイブ済みで、アカウントのリスクが高めです。WeChatFerryを使う場合：WeChatFerry（Windows）でWeChat PCクライアントにフックし、ローカルのHTTP API経由でOllamaに接続し、メッセージをQwen3モデルに転送します。セットアップ時間はPythonの知識があれば約30〜60分です。' },
             { q: 'WeChatFerryを使わずにWeChatをローカルモデルに接続できますか？', a: 'はい、テンセントのClawBotプラグインがお使いのアカウントで利用できる場合は可能です。WeChatをOpenClawに接続し、OpenClawは自分のPCのOllamaでモデルを実行できます。対象は1対1チャットで、メッセージはテンセントのサーバーを経由します。' },
           ],
       },
@@ -1401,7 +1413,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'ローカルLLMでWeChatボットを構築するには？',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'WeChatFerry（Windows）でWeChat PCクライアントにフックし、ローカルのHTTP API経由でOllamaに接続し、メッセージをQwen3モデルに転送します。セットアップ時間はPythonの知識があれば約30〜60分です。',
+              'text': 'まずテンセントのClawBotプラグインを試してください。WeChatFerryはアーカイブ済みで、アカウントのリスクが高めです。WeChatFerryを使う場合：WeChatFerry（Windows）でWeChat PCクライアントにフックし、ローカルのHTTP API経由でOllamaに接続し、メッセージをQwen3モデルに転送します。セットアップ時間はPythonの知識があれば約30〜60分です。',
             },
           },
           {
@@ -1422,7 +1434,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       step: [
         { '@type': 'HowToStep', name: 'Ollamaをインストールし、Qwen3 8Bを取得', text: 'Ollamaをダウンロードして実行：ollama pull qwen3:8b' },
         { '@type': 'HowToStep', name: 'WeChat PCにログイン', text: 'Windows版WeChatを開き、ログイン状態を維持' },
-        { '@type': 'HowToStep', name: 'WeChatFerryをインストール', text: 'pip install wcferry' },
+        { '@type': 'HowToStep', name: 'WeChatFerryをインストール', text: 'pip install wcferry==39.5.2.0' },
         { '@type': 'HowToStep', name: 'Pythonメッセージハンドラーを作成', text: 'トリガーキーワードと会話履歴を備えたWeChatメッセージをOllama APIにルーティングするボットコードを作成' },
         { '@type': 'HowToStep', name: 'テストしてサービスとして実行', text: '自分宛のメッセージでテストし、NSSM経由でWindowsバックグラウンドサービスとして実行' },
       ],
@@ -1455,7 +1467,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       zh: {
         question: '如何用本地LLM搭建微信机器人？',
-        answer: '使用WeChatFerry（仅支持Windows）挂接微信PC客户端，通过本地HTTP API连接Ollama，并将收到的消息转发给Qwen3模型。对熟悉Python的人来说，整个搭建过程大约需要30–60分钟。硬件选择比代码本身更重要——预算款N150主机足以支撑一个轻量助手；如果你想要一台真正常驻运行的本地AI服务器，Ryzen级主机则更值得投入。现在还有腾讯官方ClawBot插件这条路线，而WeChatFerry仓库已归档，建议先比较两者。',
+        answer: '建议先试腾讯的ClawBot插件；WeChatFerry已归档，账号风险更高。如走WeChatFerry路线：使用WeChatFerry（仅支持Windows）挂接微信PC客户端，通过本地HTTP API连接Ollama，并将收到的消息转发给Qwen3模型。对熟悉Python的人来说，整个搭建过程大约需要30–60分钟。硬件选择比代码本身更重要——预算款N150主机足以支撑一个轻量助手；如果你想要一台真正常驻运行的本地AI服务器，Ryzen级主机则更值得投入。',
         bullets: [
           'WeChatFerry：Windows下挂接微信的开源库——仓库已归档（最后更新2026年7月10日），GitHub最新发行版对应微信客户端3.9.12.51',
           'Ollama：本地LLM后端（中文场景推荐从Qwen3 8B开始）',
@@ -1467,7 +1479,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
     },
     snippetBlocks: [
-      { type: 'one-sentence', text: '用WeChatFerry和Ollama在Windows上搭建微信个人助手——LLM完全本地运行，消息内容不会流向任何云端AI API。' },
+      { type: 'one-sentence', text: '建议先试腾讯的ClawBot插件；WeChatFerry已归档，账号风险更高。用WeChatFerry和Ollama在Windows上搭建微信个人助手——LLM完全本地运行，消息内容不会流向任何云端AI API。' },
       { type: 'plain-terms', text: '本指南介绍如何将微信连接到本地AI模型，实现自动回复消息、回答问题，并在微信应用内充当个人助手——使用运行在你自己电脑上的模型，而不是某家公司的云服务器。' },
     ],
     affiliateLinks: [
@@ -1477,7 +1489,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     sections: {
       disclosure: {
         heading: '披露声明',
-        body: '本页包含的是产品链接，而非联盟营销链接——PromptQuorum未加入任何联盟营销计划，本页链接不带任何联盟标签，不会从点击或购买中获得任何佣金。我们链接到厂商官方商店和主流零售商，是因为它们是这类硬件的实际购买渠道，而非任何付费合作关系。WeChatFerry、Ollama和Qwen均为免费开源软件——本页没有任何付费推广内容。以下内容并非PromptQuorum对这套具体方案进行实机测试的结果——硬件性能数据是基于已公开规格和独立基准测试的估算，不是PromptQuorum实测得出的数字。',
+        body: '本页包含的是产品链接，而非联盟营销链接——PromptQuorum未加入任何联盟营销计划，本页链接不带任何联盟标签，不会从点击或购买中获得任何佣金。我们链接到厂商官方商店和主流零售商，是因为它们是这类硬件的实际购买渠道，而非任何付费合作关系。WeChatFerry、Ollama和Qwen均为免费开源软件——本页没有任何付费推广内容。以下内容并非PromptQuorum对这套具体方案进行实机测试的结果——硬件性能数据是未经核实的粗略估算，并非PromptQuorum实测所得。',
       },
       tldr: {
         isTldr: true,
@@ -1504,9 +1516,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       overview: {
         heading: '这份指南要构建什么',
-        body: '本指南将逐步介绍如何在微信内搭建一个个人AI助手，它能够：\n\n1. 实时监控你的微信消息\n2. 将收到的消息转发给本地Ollama模型\n3. 根据硬件不同，在大约3–15秒内返回AI生成的回复\n4. 在多轮对话中保持上下文\n5. 只在触发关键词（如"@ai"）出现时才回复，避免对每条消息都做出响应——这在群聊中尤为重要\n\n该方案运行在Windows电脑或Windows虚拟机上——WeChatFerry专门挂接Windows版微信客户端，因此macOS没有原生支持。本地LLM通过Ollama运行，不需要任何云端API密钥；整个技术栈（WeChatFerry、Ollama、Qwen）都是免费开源的，真正的成本只有这台电脑本身。',
+        body: '本指南将逐步介绍如何在微信内搭建一个个人AI助手，它能够：\n\n1. 实时监控你的微信消息\n2. 将收到的消息转发给本地Ollama模型\n3. 根据硬件不同，在大约3–15秒内返回AI生成的回复\n4. 在多轮对话中保持上下文\n5. 只在触发关键词（如"@ai"）出现时才回复，避免对每条消息都做出响应——这在群聊中尤为重要\n\n该方案运行在Windows电脑或Windows虚拟机上——WeChatFerry专门挂接Windows版微信客户端，因此macOS没有原生支持。本地LLM通过Ollama运行，不需要任何云端API密钥；整个技术栈（WeChatFerry、Ollama、Qwen）都是免费开源的，真正的成本只有这台电脑本身。\n\n这些速度是未经实测的估算；较长的回复在CPU上可能需要一分钟甚至更久。',
         image: '/images/wechat-bot-architecture-flow-en.svg',
-        imageCaption: '微信机器人架构：一条微信消息触发WeChatFerry（Windows DLL注入），通过Python桥接程序路由到运行Qwen3:8b的Ollama，根据硬件不同在大约3–15秒内返回回复——每个环节都在本地完成，没有任何云端API调用。',
+        imageCaption: '微信机器人架构：一条微信消息触发WeChatFerry（Windows DLL注入），通过Python桥接程序路由到运行Qwen3:8b的Ollama，根据硬件不同在大约3–15秒内返回回复——每个环节都在本地完成，没有任何云端API调用。这些速度是未经实测的估算；较长的回复在CPU上可能需要一分钟甚至更久。',
       },
       officialRoute: {
         heading: '官方路线：微信ClawBot配合本地模型',
@@ -1514,7 +1526,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         codeBlock: 'ollama pull qwen3:8b\nollama launch openclaw\nopenclaw plugins install "@tencent-weixin/openclaw-weixin"\nopenclaw channels login --channel openclaw-weixin\nopenclaw gateway restart',
         items: [
           '**仅支持私聊：**[OpenClaw的微信文档](https://docs.openclaw.ai/channels/wechat)（英文）只说明支持私聊，不包括群聊。',
-          '**限制谁能发消息：**该页面提醒，插件2.4.8没有注册OpenClaw配对适配器，因此配对命令无法控制谁能私聊机器人。请按你的版本核实，并用第二个账号测试。',
+          '**限制谁能发消息：**该页面提醒，插件2.4.8没有注册OpenClaw配对适配器，因此配对命令无法控制谁能私聊机器人。请按你的版本核实，并用第二个账号测试。最新版本是2.4.10；OpenClaw的提醒针对的是2.4.8，请用你的版本实测。',
           '**内存：**[Ollama建议OpenClaw搭配本地模型时至少使用64k上下文](https://docs.ollama.com/integrations/openclaw)，内存需求远高于普通聊天。不要未经测试就依赖16GB机器。',
           '**Ollama地址：**使用不带`/v1`的原生地址；[OpenClaw提示](https://docs.openclaw.ai/providers/ollama)，OpenAI兼容路径会导致工具调用失效。',
           '**另一种代理：**[CowAgent](https://docs.cowagent.ai/zh/channels/weixin)同样走官方微信通道（微信8.0.69及以上，仅私聊）。主动发送消息仅限于你最后一条消息后的24小时内，并支持本地Ollama模型。',
@@ -1549,7 +1561,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         affiliateLinks: [
           { label: '查看Minisforum UM890 Pro价格——官方商店', url: 'https://store.minisforum.com/products/minisforum-um890pro-mini-pc', productName: 'Minisforum UM890 Pro', productCategory: 'hardware', priceRange: '$479–1,039' },
-          { label: '查看Minisforum UM890 Pro价格——Amazon', url: 'https://www.amazon.com/MINISFORUM-UM890-Pro-Computers-5600MHz/dp/B0D9YJLZP6', productName: 'Minisforum UM890 Pro', productCategory: 'hardware', priceRange: '$479–1,039' },
+          { label: '查看Minisforum UM890 Pro价格——Amazon', url: 'https://www.amazon.com/MINISFORUM-UM890-Pro-Computers-5600MHz/dp/B0D9YJLZP6', productName: 'Minisforum UM890 Pro', productCategory: 'hardware' },
         ],
       },
       budgetAlternative: {
@@ -1570,22 +1582,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           { title: '安装Ollama并拉取Qwen3 8B', whyItMatters: '从ollama.com下载Ollama，然后运行：`ollama pull qwen3:8b`' },
           { title: '登录微信PC版', whyItMatters: '在Windows上打开微信，扫码登录，并保持后台登录运行状态。' },
-          { title: '安装WeChatFerry', whyItMatters: '通过pip安装：`pip install wcferry`。WeChatFerry会注入微信进程以暴露一个消息API——继续之前请先在GitHub上确认当前支持的微信客户端版本。' },
+          { title: '安装WeChatFerry', whyItMatters: '请安装固定版本：`pip install wcferry==39.5.2.0`，并搭配微信PC版3.9.12.51使用。PyPI上还有更新的39.6.0.0，但没有对应的GitHub发行版；从其DLL文件中的版本字符串推测，它面向微信3.9.12.56。如果不指定版本，pip会安装这个版本。' },
           { title: '创建Python消息处理程序', whyItMatters: '创建`wechat_bot.py`，包含WeChatFerry客户端、Ollama HTTP API调用，以及包括触发关键词检查在内的消息路由逻辑。' },
-          { title: '发送自测消息', whyItMatters: '给自己发送一条以"@ai"开头的微信消息，确认机器人在CPU上大约10–15秒内做出回复。' },
+          { title: '发送自测消息', whyItMatters: '给自己发送一条以"@ai"开头的微信消息，确认机器人在CPU上大约10–15秒内做出回复。这些速度是未经实测的估算；较长的回复在CPU上可能需要一分钟甚至更久。' },
           { title: '添加对话记忆', whyItMatters: '为每个联系人保存最近10–20条消息，以实现多轮对话上下文。' },
           { title: '作为后台服务运行', whyItMatters: '使用NSSM（Non-Sucking Service Manager）将Python脚本作为Windows服务运行并设置为自动启动，让机器人在重启后依然存活。' },
         ],
       },
       codeExample: {
         heading: '核心Python代码',
-        body: '这段最小可运行的机器人代码使用WeChatFerry接收消息，并调用Ollama的HTTP API生成回复，同时具备简单的多轮记忆和触发关键词，避免机器人回复每一条消息：\n\n```python\nimport requests\nfrom queue import Empty\nfrom wcferry import Wcf, WxMsg\n\nOLLAMA_URL = "http://localhost:11434/api/chat"\nMODEL = "qwen3:8b"\nTRIGGER = "@ai"\n\nconversation_history: dict[str, list] = {}\n\ndef ask_ollama(contact_id: str, user_message: str) -> str:\n    history = conversation_history.setdefault(contact_id, [])\n    history.append({"role": "user", "content": user_message})\n    if len(history) > 20:  # 大致保留最近10轮对话\n        history[:] = history[-20:]\n    response = requests.post(OLLAMA_URL, json={\n        "model": MODEL,\n        "messages": history,\n        "stream": False\n    })\n    reply = response.json()["message"]["content"]\n    history.append({"role": "assistant", "content": reply})\n    return reply\n\ndef on_message(msg: WxMsg):\n    if msg.type == 1 and msg.content.startswith(TRIGGER):\n        user_text = msg.content[len(TRIGGER):].strip()\n        reply = ask_ollama(msg.roomid or msg.sender, user_text)\n        wcf.send_text(reply, msg.roomid or msg.sender)\n\nwcf = Wcf()\nwcf.enable_receiving_msg()\nwhile wcf.is_receiving_msg():\n    try:\n        on_message(wcf.get_msg())\n    except Empty:\n        continue\n```\n\n这是一个刻意保持最小化的示例。生产级助手还应加入消息过滤、错误处理、限速、超时、日志记录、群聊控制、模型降级方案，以及崩溃后的自动重启。',
+        body: '这段最小可运行的机器人代码使用WeChatFerry接收消息，并调用Ollama的HTTP API生成回复，同时具备简单的多轮记忆和触发关键词，避免机器人回复每一条消息：\n\n```python\nimport requests\nfrom queue import Empty\nfrom wcferry import Wcf, WxMsg\n\nOLLAMA_URL = "http://localhost:11434/api/chat"\nMODEL = "qwen3:8b"\nTRIGGER = "@ai"\nALLOWED = {"wxid_your_own_id"}\n\nconversation_history: dict[str, list] = {}\n\ndef ask_ollama(contact_id: str, user_message: str) -> str:\n    history = conversation_history.setdefault(contact_id, [])\n    history.append({"role": "user", "content": user_message})\n    if len(history) > 20:  # 大致保留最近10轮对话\n        history[:] = history[-20:]\n    response = requests.post(OLLAMA_URL, json={\n        "model": MODEL,\n        "messages": history,\n        "stream": False,\n        "think": False\n    }, timeout=300)\n    reply = response.json()["message"]["content"]\n    history.append({"role": "assistant", "content": reply})\n    return reply\n\ndef on_message(msg: WxMsg):\n    if msg.type == 1 and msg.sender in ALLOWED and msg.content.startswith(TRIGGER):\n        user_text = msg.content[len(TRIGGER):].strip()\n        reply = ask_ollama(msg.roomid or msg.sender, user_text)\n        wcf.send_text(reply, msg.roomid or msg.sender)\n\nwcf = Wcf()\nwcf.enable_receiving_msg()\nwhile wcf.is_receiving_msg():\n    try:\n        on_message(wcf.get_msg())\n    except Empty:\n        continue\n```\n\n这是一个刻意保持最小化的示例。生产级助手还应加入消息过滤、错误处理、限速、超时、日志记录、群聊控制、模型降级方案，以及崩溃后的自动重启。',
+        callouts: [
+          { type: 'warning', text: '只允许你自己的ID。在接入脚本、文件或智能家居控制之前，请限制谁能给机器人发消息：任何能联系到它的人都可以触发这些操作。' },
+        ],
       },
       modelChoice: {
         heading: '应该使用哪个Qwen模型？',
-        body: '对于中文微信对话，Qwen系列是显而易见的起点。模型选择对回复质量和速度影响很大——以下数据是基于典型硬件和量化方式的估算，不是PromptQuorum在实体设备上测得的基准测试。',
+        body: '对于中文微信对话，Qwen系列是显而易见的起点。模型选择对回复质量和速度影响很大——以下数据是基于典型硬件和量化方式的估算，不是PromptQuorum在实体设备上测得的基准测试。这些速度是未经实测的估算；较长的回复在CPU上可能需要一分钟甚至更久。',
         image: '/images/wechat-bot-model-speed-chinese-en.svg',
-        imageCaption: '中文微信回复各模型的估计CPU速度：Qwen3:4b最轻量；Qwen3:8b在质量和速度之间取得平衡，约3–5 tok/s；Llama3.1:8b速度相近但中文能力较弱；Qwen3:14b质量最高，但CPU上约为1–2 tok/s。',
+        imageCaption: '中文微信回复各模型的估计CPU速度：Qwen3:4b最轻量；Qwen3:8b在质量和速度之间取得平衡，约3–5 tok/s；Llama3.1:8b速度相近但中文能力较弱；Qwen3:14b质量最高，但CPU上约为1–2 tok/s。这些速度是未经实测的估算；较长的回复在CPU上可能需要一分钟甚至更久。',
         columns: ['模型', '大致体积（Q4）', '中文质量', '速度（CPU）', '速度（8GB显存）'],
         rows: [
           { 模型: 'Qwen3:4b', '大致体积（Q4）': '约2.5GB', '中文质量': '因设备而异', '速度（CPU）': '因设备而异', '速度（8GB显存）': '因设备而异' },
@@ -1626,7 +1641,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**仅限Windows：** WeChatFerry使用Windows DLL注入来挂接微信进程，无法在macOS或Linux上原生运行；在虚拟机（Parallels、VMware Fusion）中运行Windows是一种可行的变通方案，但会增加复杂度。',
           '**依赖微信客户端版本：**WeChatFerry只能配合特定版本的微信PC客户端（GitHub最新发行版v39.5.2对应3.9.12.51）。仓库已归档，不要指望支持更新的客户端。',
           '**条款怎么说：**[《腾讯微信软件许可及服务协议》](https://weixin.qq.com/cgi-bin/readtemplate?t=weixin_agreement&s=default&cc=CN)禁止通过非腾讯授权的第三方软件、插件登录或自动化操作微信（8.2.1.6），违规可被警告、限制功能或封号（8.5.1）。面向国际账号的[WeChat可接受使用政策](https://www.wechat.com/zh_CN/acceptable_use_policy.html)同样禁止自动化机器人和未经授权的第三方软件。',
-          '**延迟：**在8B模型上纯CPU推理每次回复大约需要5–15秒，在聊天场景中可能显得较慢。8GB级别的GPU或Ryzen的核显能显著缩短这一时间。',
+          '**延迟：**在8B模型上纯CPU推理每次回复大约需要5–15秒，在聊天场景中可能显得较慢。8GB级别的GPU或Ryzen的核显能显著缩短这一时间。这些速度是未经实测的估算；较长的回复在CPU上可能需要一分钟甚至更久。',
           '**账号风险是真实存在的，不是理论上的。**请将消息量控制在较低且个人化的范围内，并意识到使用非官方自动化方案时你正在承担一定风险——这不是一项官方认可的集成。',
         ],
       },
@@ -1665,7 +1680,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             { q: 'Minisforum UM890 Pro对一个微信机器人来说是不是配置过高？', a: '如果只是运行Qwen3 4B的简单微信机器人，确实如此——预算款N150主机就够用，价格大约只是它的三分之一。但如果目标是一台配备32–96GB内存、运行多个模型、支持RAG，并在机器人之外运行其他服务的通用本地AI服务器，UM890 Pro就容易站得住脚得多。' },
             { q: '本地LLM推理能让微信变得私密吗？', a: '不能，这个区别很重要。本地推理意味着你的消息内容不会被发送给第三方云LLM提供商进行处理。它并不会让微信本身变成一个私密的通信平台——无论AI模型运行在哪里，微信依然运行在腾讯自己的基础设施之上。' },
             { q: '这是官方的微信集成方式吗？', a: '不是。WeChatFerry是一种非官方的自动化/集成方案，不是官方的微信机器人API。请谨慎使用，将消息量控制在较低且个人化的范围内，并了解任何非官方自动化方案都伴随着账号风险。腾讯的官方方案是上文介绍的ClawBot插件。' },
-            { q: '如何用本地LLM搭建微信机器人？', a: '使用WeChatFerry（Windows）挂接微信PC客户端，通过本地HTTP API连接Ollama，并将消息转发给Qwen3模型。使用Python的话，搭建时间大约30–60分钟。' },
+            { q: '如何用本地LLM搭建微信机器人？', a: '建议先试腾讯的ClawBot插件；WeChatFerry已归档，账号风险更高。如走WeChatFerry路线：使用WeChatFerry（Windows）挂接微信PC客户端，通过本地HTTP API连接Ollama，并将消息转发给Qwen3模型。使用Python的话，搭建时间大约30–60分钟。' },
             { q: '不用WeChatFerry，能把微信接到本地模型吗？', a: '可以，前提是你的账号已开放腾讯ClawBot插件。它把微信接入OpenClaw，OpenClaw可在你自己的电脑上用Ollama运行模型。该方式仅支持私聊，消息仍经过腾讯服务器。' },
           ],
       },
@@ -1743,7 +1758,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': '如何用本地LLM搭建微信机器人？',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': '使用WeChatFerry（Windows）挂接微信PC客户端，通过本地HTTP API连接Ollama，并将消息转发给Qwen3模型。使用Python的话，搭建时间大约30–60分钟。',
+              'text': '建议先试腾讯的ClawBot插件；WeChatFerry已归档，账号风险更高。如走WeChatFerry路线：使用WeChatFerry（Windows）挂接微信PC客户端，通过本地HTTP API连接Ollama，并将消息转发给Qwen3模型。使用Python的话，搭建时间大约30–60分钟。',
             },
           },
           {
@@ -1764,7 +1779,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       step: [
         { '@type': 'HowToStep', name: '安装Ollama并拉取Qwen3 8B', text: '下载Ollama并运行：ollama pull qwen3:8b' },
         { '@type': 'HowToStep', name: '登录微信PC版', text: '在Windows上打开微信并保持登录状态' },
-        { '@type': 'HowToStep', name: '安装WeChatFerry', text: 'pip install wcferry' },
+        { '@type': 'HowToStep', name: '安装WeChatFerry', text: 'pip install wcferry==39.5.2.0' },
         { '@type': 'HowToStep', name: '创建Python消息处理程序', text: '编写机器人代码，将带触发关键词和对话历史的微信消息路由到Ollama API' },
         { '@type': 'HowToStep', name: '测试并作为服务运行', text: '发送自测消息进行测试，然后通过NSSM作为Windows后台服务运行' },
       ],
@@ -1797,7 +1812,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       es: {
         question: '¿Cómo creo un bot de WeChat con un LLM local?',
-        answer: 'Usa WeChatFerry (solo Windows) para conectarte al cliente de WeChat, conéctalo a Ollama mediante su API HTTP local y enruta los mensajes entrantes a un modelo Qwen3. La configuración toma entre 30 y 60 minutos para alguien cómodo con Python. La decisión de hardware importa más que el código: un mini PC N150 económico basta para un asistente ligero; un equipo de clase Ryzen se justifica si quieres un verdadero servidor de IA local siempre activo. El plugin oficial ClawBot de Tencent ofrece ahora una segunda vía y el repositorio de WeChatFerry está archivado: compara ambas primero.',
+        answer: 'Prueba primero el plugin ClawBot de Tencent; WeChatFerry está archivado y supone más riesgo para la cuenta. Para la vía WeChatFerry: usa WeChatFerry (solo Windows) para conectarte al cliente de WeChat, conéctalo a Ollama mediante su API HTTP local y enruta los mensajes entrantes a un modelo Qwen3. La configuración toma entre 30 y 60 minutos para alguien cómodo con Python. La decisión de hardware importa más que el código: un mini PC N150 económico basta para un asistente ligero; un equipo de clase Ryzen se justifica si quieres un verdadero servidor de IA local siempre activo.',
         bullets: [
           'WeChatFerry: una biblioteca para engancharse a WeChat en Windows. Su repositorio está archivado (última actualización el 10 de julio de 2026); la última versión de GitHub corresponde al cliente de WeChat 3.9.12.51',
           'Ollama: motor de LLM local (Qwen3 8B es el modelo de partida recomendado para chino)',
@@ -1809,7 +1824,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
     },
     snippetBlocks: [
-      { type: 'one-sentence', text: 'Crea un asistente personal de WeChat con WeChatFerry y Ollama en Windows — el LLM funciona en local, el contenido de los mensajes nunca llega a una API de IA en la nube.' },
+      { type: 'one-sentence', text: 'Prueba primero el plugin ClawBot de Tencent; WeChatFerry está archivado y supone más riesgo para la cuenta. Crea un asistente personal de WeChat con WeChatFerry y Ollama en Windows — el LLM funciona en local, el contenido de los mensajes nunca llega a una API de IA en la nube.' },
       { type: 'plain-terms', text: 'Esta guía muestra cómo conectar WeChat a un modelo de IA local para que responda automáticamente a mensajes, conteste preguntas y actúe como asistente personal dentro de la app de WeChat, usando un modelo que se ejecuta en tu propio ordenador en lugar de en los servidores en la nube de una empresa.' },
     ],
     affiliateLinks: [
@@ -1819,7 +1834,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     sections: {
       disclosure: {
         heading: 'Divulgación',
-        body: 'Esta página contiene enlaces de producto, no enlaces de afiliado — PromptQuorum no está inscrito en ningún programa de afiliados y los enlaces de esta página no llevan etiqueta de afiliado; no generan ninguna comisión por clics o compras. Enlazamos a la tienda del fabricante y a grandes minoristas porque son los canales de compra reales para este hardware. WeChatFerry, Ollama y Qwen son software gratuito y de código abierto — nada en esta página es contenido pagado. Nada de lo que sigue describe una prueba práctica de esta configuración concreta por parte de PromptQuorum — las cifras de rendimiento del hardware son estimaciones basadas en especificaciones publicadas y benchmarks independientes, no un resultado medido por PromptQuorum.',
+        body: 'Esta página contiene enlaces de producto, no enlaces de afiliado — PromptQuorum no está inscrito en ningún programa de afiliados y los enlaces de esta página no llevan etiqueta de afiliado; no generan ninguna comisión por clics o compras. Enlazamos a la tienda del fabricante y a grandes minoristas porque son los canales de compra reales para este hardware. WeChatFerry, Ollama y Qwen son software gratuito y de código abierto — nada en esta página es contenido pagado. Nada de lo que sigue describe una prueba práctica de esta configuración concreta por parte de PromptQuorum — las cifras de rendimiento del hardware son estimaciones aproximadas sin verificar, no medidas por PromptQuorum.',
       },
       tldr: {
         isTldr: true,
@@ -1846,9 +1861,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       overview: {
         heading: 'Qué construye esta guía',
-        body: 'Esta guía explica paso a paso cómo crear un asistente de IA personal dentro de WeChat que:\n\n1. supervisa tus mensajes de WeChat en tiempo real\n2. transmite los mensajes entrantes a un modelo local de Ollama\n3. devuelve respuestas generadas por IA en aproximadamente 3 a 15 segundos según el hardware\n4. mantiene el contexto de la conversación a lo largo de varios turnos\n5. solo responde cuando se activa con una palabra clave (p. ej. "@ai"), para evitar contestar cada mensaje, especialmente en chats grupales\n\nLa configuración funciona en un PC con Windows o una máquina virtual Windows — WeChatFerry se conecta específicamente al cliente de WeChat para Windows, por lo que macOS no tiene soporte nativo. El LLM local funciona a través de Ollama; no se necesitan claves de API en la nube, y toda la pila (WeChatFerry, Ollama, Qwen) es gratuita y de código abierto. El único coste real es el ordenador.',
+        body: 'Esta guía explica paso a paso cómo crear un asistente de IA personal dentro de WeChat que:\n\n1. supervisa tus mensajes de WeChat en tiempo real\n2. transmite los mensajes entrantes a un modelo local de Ollama\n3. devuelve respuestas generadas por IA en aproximadamente 3 a 15 segundos según el hardware\n4. mantiene el contexto de la conversación a lo largo de varios turnos\n5. solo responde cuando se activa con una palabra clave (p. ej. "@ai"), para evitar contestar cada mensaje, especialmente en chats grupales\n\nLa configuración funciona en un PC con Windows o una máquina virtual Windows — WeChatFerry se conecta específicamente al cliente de WeChat para Windows, por lo que macOS no tiene soporte nativo. El LLM local funciona a través de Ollama; no se necesitan claves de API en la nube, y toda la pila (WeChatFerry, Ollama, Qwen) es gratuita y de código abierto. El único coste real es el ordenador.\n\nEstas velocidades son estimaciones no medidas; las respuestas largas pueden tardar un minuto o más en CPU.',
         image: '/images/wechat-bot-architecture-flow-en.svg',
-        imageCaption: 'Arquitectura del bot de WeChat: un mensaje de WeChat activa WeChatFerry (inyección de DLL en Windows), enrutado a través de un puente en Python hacia Ollama ejecutando Qwen3:8b, con una respuesta en aproximadamente 3 a 15 segundos según el hardware — cada etapa funciona en local, sin ninguna llamada a una API en la nube.',
+        imageCaption: 'Arquitectura del bot de WeChat: un mensaje de WeChat activa WeChatFerry (inyección de DLL en Windows), enrutado a través de un puente en Python hacia Ollama ejecutando Qwen3:8b, con una respuesta en aproximadamente 3 a 15 segundos según el hardware — cada etapa funciona en local, sin ninguna llamada a una API en la nube. Estas velocidades son estimaciones no medidas; las respuestas largas pueden tardar un minuto o más en CPU.',
       },
       officialRoute: {
         heading: 'La vía oficial: WeChat ClawBot con un modelo local',
@@ -1856,7 +1871,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         codeBlock: 'ollama pull qwen3:8b\nollama launch openclaw\nopenclaw plugins install "@tencent-weixin/openclaw-weixin"\nopenclaw channels login --channel openclaw-weixin\nopenclaw gateway restart',
         items: [
           '**Solo chats individuales:** la [página de WeChat de OpenClaw](https://docs.openclaw.ai/channels/wechat) (en inglés) anuncia mensajes directos, no grupos.',
-          '**Limita quién puede escribir:** la misma página avisa de que el plugin 2.4.8 no registra un adaptador de emparejamiento de OpenClaw, así que esos comandos no controlan quién envía mensajes directos. Compruébalo en tu versión y prueba desde una segunda cuenta.',
+          '**Limita quién puede escribir:** la misma página avisa de que el plugin 2.4.8 no registra un adaptador de emparejamiento de OpenClaw, así que esos comandos no controlan quién envía mensajes directos. Compruébalo en tu versión y prueba desde una segunda cuenta. La última versión es la 2.4.10; el aviso de OpenClaw menciona la 2.4.8, así que prueba tu propia versión.',
           '**Memoria:** [Ollama recomienda al menos 64k tokens de contexto](https://docs.ollama.com/integrations/openclaw) para OpenClaw con modelos locales, lo que exige mucha más memoria que un chat simple. Pruébalo antes de fiarte de un equipo de 16 GB.',
           '**URL de Ollama:** usa la dirección nativa sin `/v1`; [OpenClaw advierte](https://docs.openclaw.ai/providers/ollama) de que la ruta compatible con OpenAI rompe las llamadas a herramientas.',
           '**Agente alternativo:** [CowAgent](https://docs.cowagent.ai/channels/weixin) también usa el canal oficial de WeChat (8.0.69 o posterior, chats individuales). Solo puede escribir por iniciativa propia en las 24 horas siguientes a tu último mensaje y admite modelos locales de Ollama.',
@@ -1891,7 +1906,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         affiliateLinks: [
           { label: 'Ver precio del Minisforum UM890 Pro — tienda oficial', url: 'https://store.minisforum.com/products/minisforum-um890pro-mini-pc', productName: 'Minisforum UM890 Pro', productCategory: 'hardware', priceRange: '$479–1.039 / 489–1.079 €' },
-          { label: 'Ver precio del Minisforum UM890 Pro — Amazon', url: 'https://www.amazon.com/MINISFORUM-UM890-Pro-Computers-5600MHz/dp/B0D9YJLZP6', productName: 'Minisforum UM890 Pro', productCategory: 'hardware', priceRange: '$479–1.039' },
+          { label: 'Ver precio del Minisforum UM890 Pro — Amazon', url: 'https://www.amazon.com/MINISFORUM-UM890-Pro-Computers-5600MHz/dp/B0D9YJLZP6', productName: 'Minisforum UM890 Pro', productCategory: 'hardware' },
         ],
       },
       budgetAlternative: {
@@ -1912,22 +1927,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           { title: 'Instalar Ollama y descargar Qwen3 8B', whyItMatters: 'Descarga Ollama desde ollama.com y ejecuta: `ollama pull qwen3:8b`' },
           { title: 'Iniciar sesión en WeChat para PC', whyItMatters: 'Abre WeChat en Windows y escanea el código QR para iniciar sesión. Mantenlo conectado y en ejecución en segundo plano.' },
-          { title: 'Instalar WeChatFerry', whyItMatters: 'Instálalo con pip: `pip install wcferry`. WeChatFerry se inyecta en el proceso de WeChat para exponer una API de mensajes — comprueba en GitHub qué versión de WeChat es compatible actualmente antes de continuar.' },
+          { title: 'Instalar WeChatFerry', whyItMatters: 'Instala la versión fijada: `pip install wcferry==39.5.2.0`, y úsala con WeChat para PC 3.9.12.51. PyPI tiene además una 39.6.0.0 más nueva sin versión correspondiente en GitHub; las cadenas de versión de sus archivos DLL sugieren que apunta a WeChat 3.9.12.56. Sin fijar la versión, pip instala esa.' },
           { title: 'Crear el gestor de mensajes en Python', whyItMatters: 'Crea `wechat_bot.py` con un cliente de WeChatFerry, llamadas a la API HTTP de Ollama y la lógica de enrutamiento, incluida la comprobación de la palabra clave de activación.' },
-          { title: 'Probar con un mensaje a ti mismo', whyItMatters: 'Envíate un mensaje de WeChat que empiece por "@ai" y comprueba que el bot responde en unos 10–15 segundos en CPU.' },
+          { title: 'Probar con un mensaje a ti mismo', whyItMatters: 'Envíate un mensaje de WeChat que empiece por "@ai" y comprueba que el bot responde en unos 10–15 segundos en CPU. Estas velocidades son estimaciones no medidas; las respuestas largas pueden tardar un minuto o más en CPU.' },
           { title: 'Añadir memoria de conversación', whyItMatters: 'Guarda los últimos 10–20 mensajes por contacto para permitir contexto de conversación de varios turnos.' },
           { title: 'Ejecutarlo como servicio en segundo plano', whyItMatters: 'Usa NSSM (Non-Sucking Service Manager) para ejecutar el script de Python como un servicio de Windows que se inicia automáticamente, de modo que el bot sobreviva a los reinicios.' },
         ],
       },
       codeExample: {
         heading: 'Código Python principal',
-        body: 'El código mínimo funcional usa WeChatFerry para recibir mensajes y la API HTTP de Ollama para generar respuestas, con memoria básica de varios turnos y una palabra clave de activación para que el bot no responda a cada mensaje:\n\n```python\nimport requests\nfrom queue import Empty\nfrom wcferry import Wcf, WxMsg\n\nOLLAMA_URL = "http://localhost:11434/api/chat"\nMODEL = "qwen3:8b"\nTRIGGER = "@ai"\n\nconversation_history: dict[str, list] = {}\n\ndef ask_ollama(contact_id: str, user_message: str) -> str:\n    history = conversation_history.setdefault(contact_id, [])\n    history.append({"role": "user", "content": user_message})\n    if len(history) > 20:  # conservar aproximadamente los últimos 10 turnos\n        history[:] = history[-20:]\n    response = requests.post(OLLAMA_URL, json={\n        "model": MODEL,\n        "messages": history,\n        "stream": False\n    })\n    reply = response.json()["message"]["content"]\n    history.append({"role": "assistant", "content": reply})\n    return reply\n\ndef on_message(msg: WxMsg):\n    if msg.type == 1 and msg.content.startswith(TRIGGER):\n        user_text = msg.content[len(TRIGGER):].strip()\n        reply = ask_ollama(msg.roomid or msg.sender, user_text)\n        wcf.send_text(reply, msg.roomid or msg.sender)\n\nwcf = Wcf()\nwcf.enable_receiving_msg()\nwhile wcf.is_receiving_msg():\n    try:\n        on_message(wcf.get_msg())\n    except Empty:\n        continue\n```\n\nEste es deliberadamente un ejemplo mínimo. Un asistente de calidad de producción debería añadir filtrado de mensajes, manejo de errores, limitación de velocidad, tiempos de espera, registro, controles de chat grupal, un modelo de reserva y reinicio automático si el servicio falla.',
+        body: 'El código mínimo funcional usa WeChatFerry para recibir mensajes y la API HTTP de Ollama para generar respuestas, con memoria básica de varios turnos y una palabra clave de activación para que el bot no responda a cada mensaje:\n\n```python\nimport requests\nfrom queue import Empty\nfrom wcferry import Wcf, WxMsg\n\nOLLAMA_URL = "http://localhost:11434/api/chat"\nMODEL = "qwen3:8b"\nTRIGGER = "@ai"\nALLOWED = {"wxid_your_own_id"}\n\nconversation_history: dict[str, list] = {}\n\ndef ask_ollama(contact_id: str, user_message: str) -> str:\n    history = conversation_history.setdefault(contact_id, [])\n    history.append({"role": "user", "content": user_message})\n    if len(history) > 20:  # conservar aproximadamente los últimos 10 turnos\n        history[:] = history[-20:]\n    response = requests.post(OLLAMA_URL, json={\n        "model": MODEL,\n        "messages": history,\n        "stream": False,\n        "think": False\n    }, timeout=300)\n    reply = response.json()["message"]["content"]\n    history.append({"role": "assistant", "content": reply})\n    return reply\n\ndef on_message(msg: WxMsg):\n    if msg.type == 1 and msg.sender in ALLOWED and msg.content.startswith(TRIGGER):\n        user_text = msg.content[len(TRIGGER):].strip()\n        reply = ask_ollama(msg.roomid or msg.sender, user_text)\n        wcf.send_text(reply, msg.roomid or msg.sender)\n\nwcf = Wcf()\nwcf.enable_receiving_msg()\nwhile wcf.is_receiving_msg():\n    try:\n        on_message(wcf.get_msg())\n    except Empty:\n        continue\n```\n\nEste es deliberadamente un ejemplo mínimo. Un asistente de calidad de producción debería añadir filtrado de mensajes, manejo de errores, limitación de velocidad, tiempos de espera, registro, controles de chat grupal, un modelo de reserva y reinicio automático si el servicio falla.',
+        callouts: [
+          { type: 'warning', text: 'Permite solo tus propios ID. Antes de conectar scripts, archivos o el control domótico, limita quién puede escribir al bot: cualquiera que llegue a él puede activar esas acciones.' },
+        ],
       },
       modelChoice: {
         heading: '¿Qué modelo Qwen deberías usar?',
-        body: 'Para conversaciones de WeChat en chino, la familia Qwen es el punto de partida evidente. La elección del modelo afecta mucho a la calidad y velocidad de las respuestas — estas cifras son estimaciones basadas en hardware y cuantización típicos, no un benchmark medido por PromptQuorum en un equipo físico.',
+        body: 'Para conversaciones de WeChat en chino, la familia Qwen es el punto de partida evidente. La elección del modelo afecta mucho a la calidad y velocidad de las respuestas — estas cifras son estimaciones basadas en hardware y cuantización típicos, no un benchmark medido por PromptQuorum en un equipo físico. Estas velocidades son estimaciones no medidas; las respuestas largas pueden tardar un minuto o más en CPU.',
         image: '/images/wechat-bot-model-speed-chinese-en.svg',
-        imageCaption: 'Velocidad estimada en CPU por modelo para respuestas de WeChat en chino: Qwen3:4b es la opción más ligera; Qwen3:8b equilibra calidad y velocidad con unos 3–5 tok/s; Llama3.1:8b funciona a una velocidad similar con peor soporte de chino; y Qwen3:14b ofrece la mejor calidad con unos 1–2 tok/s en CPU.',
+        imageCaption: 'Velocidad estimada en CPU por modelo para respuestas de WeChat en chino: Qwen3:4b es la opción más ligera; Qwen3:8b equilibra calidad y velocidad con unos 3–5 tok/s; Llama3.1:8b funciona a una velocidad similar con peor soporte de chino; y Qwen3:14b ofrece la mejor calidad con unos 1–2 tok/s en CPU. Estas velocidades son estimaciones no medidas; las respuestas largas pueden tardar un minuto o más en CPU.',
         columns: ['Modelo', 'Tamaño aprox. (Q4)', 'Calidad en chino', 'Velocidad (CPU)', 'Velocidad (8 GB VRAM)'],
         rows: [
           { Modelo: 'Qwen3:4b', 'Tamaño aprox. (Q4)': '~2.5 GB', 'Calidad en chino': 'Varía según el dispositivo', 'Velocidad (CPU)': 'Varía según el dispositivo', 'Velocidad (8 GB VRAM)': 'Varía según el dispositivo' },
@@ -1968,7 +1986,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Solo Windows:** WeChatFerry usa inyección de DLL en Windows para conectarse al proceso de WeChat. No funciona de forma nativa en macOS ni Linux; ejecutar Windows en una máquina virtual (Parallels, VMware Fusion) es una alternativa posible, con complejidad añadida.',
           '**Dependencia de la versión del cliente de WeChat:** WeChatFerry solo funciona con versiones concretas del cliente para PC (3.9.12.51 en la última versión de GitHub, v39.5.2). El repositorio está archivado, así que no esperes compatibilidad con clientes más nuevos.',
           '**Qué dicen las condiciones:** la [licencia de software de Weixin para cuentas de China continental](https://weixin.qq.com/cgi-bin/readtemplate?t=weixin_agreement&s=default&cc=CN) prohíbe iniciar sesión o automatizar mediante software o plugins no autorizados por Tencent (cláusula 8.2.1.6) y permite avisos, limitaciones o bloqueo de la cuenta (8.5.1). La [política de uso aceptable de WeChat](https://www.wechat.com/es/acceptable_use_policy.html) para cuentas internacionales también prohíbe los bots automatizados y el software de terceros no autorizado.',
-          '**Latencia:** la inferencia solo con CPU en un modelo de 8B tarda entre 5 y 15 segundos por respuesta, lo que puede sentirse lento en un contexto de chat. Una GPU de clase 8 GB o una iGPU de Ryzen reduce esto de forma notable.',
+          '**Latencia:** la inferencia solo con CPU en un modelo de 8B tarda entre 5 y 15 segundos por respuesta, lo que puede sentirse lento en un contexto de chat. Una GPU de clase 8 GB o una iGPU de Ryzen reduce esto de forma notable. Estas velocidades son estimaciones no medidas; las respuestas largas pueden tardar un minuto o más en CPU.',
           '**El riesgo de cuenta es real, no teórico.** Mantén el volumen de mensajes bajo y personal, y ten en cuenta que estás asumiendo cierto riesgo al usar una automatización no oficial — no es una integración oficial ni sancionada.',
         ],
       },
@@ -2007,7 +2025,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             { q: '¿Es excesivo el Minisforum UM890 Pro para un bot de WeChat?', a: 'Para un bot de WeChat sencillo con Qwen3 4B, sí — un equipo N150 económico basta y cuesta aproximadamente un tercio. Para un servidor de IA local de propósito general con 32–96 GB de RAM, varios modelos, RAG y otros servicios además del bot, el UM890 Pro es mucho más fácil de justificar.' },
             { q: '¿La inferencia de LLM local hace que WeChat sea privado?', a: 'No, y esta distinción es importante. La inferencia local significa que el contenido de tus mensajes no se envía a un proveedor de LLM en la nube de terceros para su procesamiento. No convierte a WeChat en sí en una plataforma de comunicación privada — WeChat sigue funcionando a través de su propia infraestructura de Tencent, sin importar dónde se ejecute el modelo de IA.' },
             { q: '¿Es esta una integración oficial de WeChat?', a: 'No. WeChatFerry es un enfoque de automatización/integración no oficial, no una API oficial de bots de WeChat. Úsalo con precaución, mantén el volumen de mensajes bajo y personal, y sé consciente del riesgo de cuenta que conlleva cualquier automatización no oficial. La opción oficial de Tencent es el plugin ClawBot descrito arriba.' },
-            { q: '¿Cómo creo un bot de WeChat con un LLM local?', a: 'Usa WeChatFerry (Windows) para conectarte al cliente de WeChat, conéctalo a Ollama mediante su API HTTP local y enruta los mensajes a un modelo Qwen3. La configuración toma entre 30 y 60 minutos con Python.' },
+            { q: '¿Cómo creo un bot de WeChat con un LLM local?', a: 'Prueba primero el plugin ClawBot de Tencent; WeChatFerry está archivado y supone más riesgo para la cuenta. Para la vía WeChatFerry: usa WeChatFerry (Windows) para conectarte al cliente de WeChat, conéctalo a Ollama mediante su API HTTP local y enruta los mensajes a un modelo Qwen3. La configuración toma entre 30 y 60 minutos con Python.' },
             { q: '¿Puedo conectar WeChat a un modelo local sin WeChatFerry?', a: 'Sí, si el plugin ClawBot de Tencent está disponible en tu cuenta. Conecta WeChat con OpenClaw, que puede ejecutar un modelo en Ollama en tu propio ordenador. Cubre chats individuales y los mensajes siguen pasando por los servidores de Tencent.' },
           ],
       },
@@ -2085,7 +2103,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': '¿Cómo creo un bot de WeChat con un LLM local?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Usa WeChatFerry (Windows) para conectarte al cliente de WeChat, conéctalo a Ollama mediante su API HTTP local y enruta los mensajes a un modelo Qwen3. La configuración toma entre 30 y 60 minutos con Python.',
+              'text': 'Prueba primero el plugin ClawBot de Tencent; WeChatFerry está archivado y supone más riesgo para la cuenta. Para la vía WeChatFerry: usa WeChatFerry (Windows) para conectarte al cliente de WeChat, conéctalo a Ollama mediante su API HTTP local y enruta los mensajes a un modelo Qwen3. La configuración toma entre 30 y 60 minutos con Python.',
             },
           },
           {
@@ -2106,7 +2124,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       step: [
         { '@type': 'HowToStep', name: 'Instalar Ollama y descargar Qwen3 8B', text: 'Descarga Ollama y ejecuta: ollama pull qwen3:8b' },
         { '@type': 'HowToStep', name: 'Iniciar sesión en WeChat para PC', text: 'Abre WeChat en Windows y mantén la sesión iniciada' },
-        { '@type': 'HowToStep', name: 'Instalar WeChatFerry', text: 'pip install wcferry' },
+        { '@type': 'HowToStep', name: 'Instalar WeChatFerry', text: 'pip install wcferry==39.5.2.0' },
         { '@type': 'HowToStep', name: 'Crear el gestor de mensajes en Python', text: 'Escribe el código del bot para enrutar mensajes de WeChat a la API de Ollama, con palabra clave de activación e historial' },
         { '@type': 'HowToStep', name: 'Probar y ejecutar como servicio', text: 'Prueba con un mensaje a ti mismo, luego ejecútalo como servicio de Windows en segundo plano mediante NSSM' },
       ],
@@ -2139,7 +2157,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       ko: {
         question: '로컬 LLM으로 위챗 봇을 만들려면 어떻게 해야 하나요?',
-        answer: 'WeChatFerry(Windows 전용)로 위챗 PC 클라이언트에 연결하고, 로컬 HTTP API를 통해 Ollama에 연결한 뒤, 수신 메시지를 Qwen3 모델로 전달합니다. Python에 익숙한 사람이라면 설정에 약 30~60분이 걸립니다. 코드보다 중요한 것은 하드웨어 선택입니다 — 가벼운 비서라면 저가형 N150 박스로 충분하지만, 진짜 상시 가동되는 로컬 AI 서버를 원한다면 Ryzen급 기기에 투자할 가치가 있습니다. 이제 텐센트 공식 ClawBot 플러그인이라는 두 번째 방법이 있고 WeChatFerry 저장소는 보관 처리되었으니 먼저 두 방법을 비교하세요.',
+        answer: '먼저 텐센트의 ClawBot 플러그인을 사용해 보세요. WeChatFerry는 보관 처리되었고 계정 위험이 더 큽니다. WeChatFerry 방식의 경우: WeChatFerry(Windows 전용)로 위챗 PC 클라이언트에 연결하고, 로컬 HTTP API를 통해 Ollama에 연결한 뒤, 수신 메시지를 Qwen3 모델로 전달합니다. Python에 익숙한 사람이라면 설정에 약 30~60분이 걸립니다. 코드보다 중요한 것은 하드웨어 선택입니다 — 가벼운 비서라면 저가형 N150 박스로 충분하지만, 진짜 상시 가동되는 로컬 AI 서버를 원한다면 Ryzen급 기기에 투자할 가치가 있습니다.',
         bullets: [
           'WeChatFerry: Windows 위챗에 연결하는 라이브러리. 저장소는 보관 처리되었으며(마지막 업데이트 2026년 7월 10일), GitHub 최신 릴리스는 위챗 클라이언트 3.9.12.51에 맞춰져 있습니다',
           'Ollama: 로컬 LLM 백엔드 (중국어에는 Qwen3 8B가 추천되는 시작 모델)',
@@ -2151,7 +2169,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
     },
     snippetBlocks: [
-      { type: 'one-sentence', text: 'Windows에서 WeChatFerry와 Ollama로 위챗 개인 비서를 구축하세요 — LLM은 로컬에서 동작하며, 메시지 내용이 클라우드 AI API에 도달하는 일은 없습니다.' },
+      { type: 'one-sentence', text: '먼저 텐센트의 ClawBot 플러그인을 사용해 보세요. WeChatFerry는 보관 처리되었고 계정 위험이 더 큽니다. Windows에서 WeChatFerry와 Ollama로 위챗 개인 비서를 구축하세요 — LLM은 로컬에서 동작하며, 메시지 내용이 클라우드 AI API에 도달하는 일은 없습니다.' },
       { type: 'plain-terms', text: '이 가이드는 회사의 클라우드 서버가 아닌 자신의 컴퓨터에서 동작하는 모델을 사용하여, 위챗을 로컬 AI 모델에 연결해 메시지에 자동으로 응답하고 질문에 답하며 위챗 앱 내에서 개인 비서로 동작하게 만드는 방법을 보여줍니다.' },
     ],
     affiliateLinks: [
@@ -2161,7 +2179,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     sections: {
       disclosure: {
         heading: '공개 사항',
-        body: '이 페이지에는 제휴 링크가 아닌 제품 링크가 포함되어 있습니다 — PromptQuorum은 어떤 제휴 프로그램에도 가입되어 있지 않으며, 이 페이지의 링크에는 제휴 태그가 없습니다. 클릭이나 구매로부터 어떤 수수료도 발생하지 않습니다. 제조사 공식 스토어와 주요 소매업체로 연결하는 이유는 그것이 이 하드웨어의 실제 구매 채널이기 때문이며, 유료 제휴 때문이 아닙니다. WeChatFerry, Ollama, Qwen은 모두 무료 오픈소스 소프트웨어입니다 — 이 페이지에 유료 게재 항목은 없습니다. 아래 내용은 PromptQuorum이 이 구체적인 구성을 직접 테스트한 결과를 설명하는 것이 아닙니다 — 하드웨어 성능 수치는 공개된 사양과 독립적인 벤치마크에 기반한 추정치이며, PromptQuorum이 측정한 결과가 아닙니다.',
+        body: '이 페이지에는 제휴 링크가 아닌 제품 링크가 포함되어 있습니다 — PromptQuorum은 어떤 제휴 프로그램에도 가입되어 있지 않으며, 이 페이지의 링크에는 제휴 태그가 없습니다. 클릭이나 구매로부터 어떤 수수료도 발생하지 않습니다. 제조사 공식 스토어와 주요 소매업체로 연결하는 이유는 그것이 이 하드웨어의 실제 구매 채널이기 때문이며, 유료 제휴 때문이 아닙니다. WeChatFerry, Ollama, Qwen은 모두 무료 오픈소스 소프트웨어입니다 — 이 페이지에 유료 게재 항목은 없습니다. 아래 내용은 PromptQuorum이 이 구체적인 구성을 직접 테스트한 결과를 설명하는 것이 아닙니다 — 하드웨어 성능 수치는 검증되지 않은 대략적인 추정치이며 PromptQuorum이 측정한 것이 아닙니다.',
       },
       tldr: {
         isTldr: true,
@@ -2188,9 +2206,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       overview: {
         heading: '이 가이드로 무엇을 만드는가',
-        body: '이 가이드는 위챗 내에서 개인 AI 비서를 구축하는 과정을 단계별로 설명합니다. 이 비서는:\n\n1. 위챗 메시지를 실시간으로 모니터링하고\n2. 수신 메시지를 로컬 Ollama 모델로 전달하며\n3. 하드웨어에 따라 약 3~15초 내에 AI가 생성한 답변을 반환하고\n4. 여러 턴에 걸쳐 대화 맥락을 유지하며\n5. 모든 메시지에 응답하지 않도록 트리거 키워드(예: "@ai")로만 응답합니다 — 특히 그룹 채팅에서 중요합니다\n\n이 구성은 Windows PC 또는 Windows 가상머신에서 동작합니다 — WeChatFerry는 Windows용 위챗 클라이언트에 특화되어 연결되므로 macOS는 네이티브로 지원되지 않습니다. 로컬 LLM은 Ollama를 통해 동작하며 클라우드 API 키가 필요 없습니다. 스택 자체(WeChatFerry, Ollama, Qwen)는 무료이며 오픈소스이므로, 실질적인 비용은 컴퓨터 자체뿐입니다.',
+        body: '이 가이드는 위챗 내에서 개인 AI 비서를 구축하는 과정을 단계별로 설명합니다. 이 비서는:\n\n1. 위챗 메시지를 실시간으로 모니터링하고\n2. 수신 메시지를 로컬 Ollama 모델로 전달하며\n3. 하드웨어에 따라 약 3~15초 내에 AI가 생성한 답변을 반환하고\n4. 여러 턴에 걸쳐 대화 맥락을 유지하며\n5. 모든 메시지에 응답하지 않도록 트리거 키워드(예: "@ai")로만 응답합니다 — 특히 그룹 채팅에서 중요합니다\n\n이 구성은 Windows PC 또는 Windows 가상머신에서 동작합니다 — WeChatFerry는 Windows용 위챗 클라이언트에 특화되어 연결되므로 macOS는 네이티브로 지원되지 않습니다. 로컬 LLM은 Ollama를 통해 동작하며 클라우드 API 키가 필요 없습니다. 스택 자체(WeChatFerry, Ollama, Qwen)는 무료이며 오픈소스이므로, 실질적인 비용은 컴퓨터 자체뿐입니다.\n\n이 속도는 실측하지 않은 추정치이며, 긴 답변은 CPU에서 1분 이상 걸릴 수 있습니다.',
         image: '/images/wechat-bot-architecture-flow-en.svg',
-        imageCaption: '위챗 봇 아키텍처: 위챗 메시지가 WeChatFerry(Windows DLL 인젝션)를 트리거하고, Python 브리지를 거쳐 Qwen3:8b를 실행하는 Ollama로 라우팅되어, 하드웨어에 따라 약 3~15초 내에 응답합니다 — 모든 단계가 로컬에서 실행되며 클라우드 API 호출은 없습니다.',
+        imageCaption: '위챗 봇 아키텍처: 위챗 메시지가 WeChatFerry(Windows DLL 인젝션)를 트리거하고, Python 브리지를 거쳐 Qwen3:8b를 실행하는 Ollama로 라우팅되어, 하드웨어에 따라 약 3~15초 내에 응답합니다 — 모든 단계가 로컬에서 실행되며 클라우드 API 호출은 없습니다. 이 속도는 실측하지 않은 추정치이며, 긴 답변은 CPU에서 1분 이상 걸릴 수 있습니다.',
       },
       officialRoute: {
         heading: '공식 방법: WeChat ClawBot과 로컬 모델',
@@ -2198,7 +2216,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         codeBlock: 'ollama pull qwen3:8b\nollama launch openclaw\nopenclaw plugins install "@tencent-weixin/openclaw-weixin"\nopenclaw channels login --channel openclaw-weixin\nopenclaw gateway restart',
         items: [
           '**1:1 채팅 전용:** [OpenClaw의 위챗 문서](https://docs.openclaw.ai/channels/wechat)(영어)는 다이렉트 채팅만 안내하며 그룹 채팅은 포함되지 않습니다.',
-          '**메시지를 보낼 수 있는 사람 제한:** 같은 문서는 플러그인 2.4.8이 OpenClaw 페어링 어댑터를 등록하지 않아 페어링 명령으로 DM 발신자를 통제할 수 없다고 경고합니다. 사용 중인 버전에서 확인하고 두 번째 계정으로 테스트하세요.',
+          '**메시지를 보낼 수 있는 사람 제한:** 같은 문서는 플러그인 2.4.8이 OpenClaw 페어링 어댑터를 등록하지 않아 페어링 명령으로 DM 발신자를 통제할 수 없다고 경고합니다. 사용 중인 버전에서 확인하고 두 번째 계정으로 테스트하세요. 최신 릴리스는 2.4.10이며 OpenClaw의 경고는 2.4.8을 가리키므로 사용 중인 버전에서 직접 확인하세요.',
           '**메모리:** [Ollama는 로컬 모델로 OpenClaw를 쓸 때 컨텍스트 64k 토큰 이상을 권장](https://docs.ollama.com/integrations/openclaw)합니다. 일반 채팅보다 훨씬 많은 메모리가 필요하므로 16GB 기기를 믿기 전에 시험하세요.',
           '**Ollama URL:** `/v1` 없는 기본 주소를 사용하세요. [OpenClaw에 따르면](https://docs.openclaw.ai/providers/ollama) OpenAI 호환 경로는 도구 호출을 깨뜨립니다.',
           '**다른 에이전트:** [CowAgent](https://docs.cowagent.ai/channels/weixin)도 공식 위챗 채널(8.0.69 이상, 1:1)을 사용합니다. 먼저 메시지를 보내는 것은 사용자의 마지막 메시지 후 24시간 이내로 제한되며 로컬 Ollama 모델을 지원합니다.',
@@ -2233,7 +2251,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         affiliateLinks: [
           { label: 'Minisforum UM890 Pro 가격 확인 — 공식 스토어', url: 'https://store.minisforum.com/products/minisforum-um890pro-mini-pc', productName: 'Minisforum UM890 Pro', productCategory: 'hardware', priceRange: '$479–1,039' },
-          { label: 'Minisforum UM890 Pro 가격 확인 — Amazon', url: 'https://www.amazon.com/MINISFORUM-UM890-Pro-Computers-5600MHz/dp/B0D9YJLZP6', productName: 'Minisforum UM890 Pro', productCategory: 'hardware', priceRange: '$479–1,039' },
+          { label: 'Minisforum UM890 Pro 가격 확인 — Amazon', url: 'https://www.amazon.com/MINISFORUM-UM890-Pro-Computers-5600MHz/dp/B0D9YJLZP6', productName: 'Minisforum UM890 Pro', productCategory: 'hardware' },
         ],
       },
       budgetAlternative: {
@@ -2254,22 +2272,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           { title: 'Ollama 설치 및 Qwen3 8B 다운로드', whyItMatters: 'ollama.com에서 Ollama를 다운로드하고 실행: `ollama pull qwen3:8b`' },
           { title: '위챗 PC에 로그인', whyItMatters: 'Windows에서 위챗을 열고 QR 코드를 스캔해 로그인합니다. 백그라운드에서 로그인 상태와 실행 상태를 유지하세요.' },
-          { title: 'WeChatFerry 설치', whyItMatters: 'pip으로 설치: `pip install wcferry`. WeChatFerry는 위챗 프로세스에 주입되어 메시지 API를 노출합니다 — 진행하기 전에 GitHub에서 현재 지원되는 위챗 클라이언트 버전을 확인하세요.' },
+          { title: 'WeChatFerry 설치', whyItMatters: '버전을 고정해 설치하세요: `pip install wcferry==39.5.2.0`. 위챗 PC 3.9.12.51과 함께 사용합니다. PyPI에는 대응하는 GitHub 릴리스가 없는 더 새로운 39.6.0.0도 있으며, DLL 파일 안의 버전 문자열로 볼 때 위챗 3.9.12.56용으로 추정됩니다. 버전을 지정하지 않으면 pip은 이 버전을 설치합니다.' },
           { title: 'Python 메시지 핸들러 생성', whyItMatters: 'WeChatFerry 클라이언트, Ollama HTTP API 호출, 트리거 키워드 확인을 포함한 메시지 라우팅 로직을 갖춘 `wechat_bot.py`를 작성합니다.' },
-          { title: '자신에게 보내는 메시지로 테스트', whyItMatters: '"@ai"로 시작하는 위챗 메시지를 자신에게 보내고, CPU에서 약 10~15초 이내에 봇이 응답하는지 확인합니다.' },
+          { title: '자신에게 보내는 메시지로 테스트', whyItMatters: '"@ai"로 시작하는 위챗 메시지를 자신에게 보내고, CPU에서 약 10~15초 이내에 봇이 응답하는지 확인합니다. 이 속도는 실측하지 않은 추정치이며, 긴 답변은 CPU에서 1분 이상 걸릴 수 있습니다.' },
           { title: '대화 기록 추가', whyItMatters: '연락처별로 최근 10~20개 메시지를 저장하여 다중 턴 대화 맥락을 가능하게 합니다.' },
           { title: '백그라운드 서비스로 실행', whyItMatters: 'NSSM(Non-Sucking Service Manager)을 사용해 Python 스크립트를 자동 시작되는 Windows 서비스로 실행하여, 재부팅 후에도 봇이 계속 동작하게 합니다.' },
         ],
       },
       codeExample: {
         heading: '핵심 Python 코드',
-        body: '이 최소한의 동작하는 봇 코드는 WeChatFerry로 메시지를 수신하고 Ollama의 HTTP API로 응답을 생성하며, 모든 메시지에 응답하지 않도록 간단한 다중 턴 메모리와 트리거 키워드를 갖추고 있습니다:\n\n```python\nimport requests\nfrom queue import Empty\nfrom wcferry import Wcf, WxMsg\n\nOLLAMA_URL = "http://localhost:11434/api/chat"\nMODEL = "qwen3:8b"\nTRIGGER = "@ai"\n\nconversation_history: dict[str, list] = {}\n\ndef ask_ollama(contact_id: str, user_message: str) -> str:\n    history = conversation_history.setdefault(contact_id, [])\n    history.append({"role": "user", "content": user_message})\n    if len(history) > 20:  # 대략 최근 10턴만 유지\n        history[:] = history[-20:]\n    response = requests.post(OLLAMA_URL, json={\n        "model": MODEL,\n        "messages": history,\n        "stream": False\n    })\n    reply = response.json()["message"]["content"]\n    history.append({"role": "assistant", "content": reply})\n    return reply\n\ndef on_message(msg: WxMsg):\n    if msg.type == 1 and msg.content.startswith(TRIGGER):\n        user_text = msg.content[len(TRIGGER):].strip()\n        reply = ask_ollama(msg.roomid or msg.sender, user_text)\n        wcf.send_text(reply, msg.roomid or msg.sender)\n\nwcf = Wcf()\nwcf.enable_receiving_msg()\nwhile wcf.is_receiving_msg():\n    try:\n        on_message(wcf.get_msg())\n    except Empty:\n        continue\n```\n\n이는 의도적으로 최소화한 예제입니다. 프로덕션 수준의 비서라면 메시지 필터링, 오류 처리, 속도 제한, 타임아웃, 로깅, 그룹 채팅 제어, 모델 대체(fallback), 서비스 충돌 시 자동 재시작을 추가해야 합니다.',
+        body: '이 최소한의 동작하는 봇 코드는 WeChatFerry로 메시지를 수신하고 Ollama의 HTTP API로 응답을 생성하며, 모든 메시지에 응답하지 않도록 간단한 다중 턴 메모리와 트리거 키워드를 갖추고 있습니다:\n\n```python\nimport requests\nfrom queue import Empty\nfrom wcferry import Wcf, WxMsg\n\nOLLAMA_URL = "http://localhost:11434/api/chat"\nMODEL = "qwen3:8b"\nTRIGGER = "@ai"\nALLOWED = {"wxid_your_own_id"}\n\nconversation_history: dict[str, list] = {}\n\ndef ask_ollama(contact_id: str, user_message: str) -> str:\n    history = conversation_history.setdefault(contact_id, [])\n    history.append({"role": "user", "content": user_message})\n    if len(history) > 20:  # 대략 최근 10턴만 유지\n        history[:] = history[-20:]\n    response = requests.post(OLLAMA_URL, json={\n        "model": MODEL,\n        "messages": history,\n        "stream": False,\n        "think": False\n    }, timeout=300)\n    reply = response.json()["message"]["content"]\n    history.append({"role": "assistant", "content": reply})\n    return reply\n\ndef on_message(msg: WxMsg):\n    if msg.type == 1 and msg.sender in ALLOWED and msg.content.startswith(TRIGGER):\n        user_text = msg.content[len(TRIGGER):].strip()\n        reply = ask_ollama(msg.roomid or msg.sender, user_text)\n        wcf.send_text(reply, msg.roomid or msg.sender)\n\nwcf = Wcf()\nwcf.enable_receiving_msg()\nwhile wcf.is_receiving_msg():\n    try:\n        on_message(wcf.get_msg())\n    except Empty:\n        continue\n```\n\n이는 의도적으로 최소화한 예제입니다. 프로덕션 수준의 비서라면 메시지 필터링, 오류 처리, 속도 제한, 타임아웃, 로깅, 그룹 채팅 제어, 모델 대체(fallback), 서비스 충돌 시 자동 재시작을 추가해야 합니다.',
+        callouts: [
+          { type: 'warning', text: '본인의 ID만 허용하세요. 스크립트, 파일, 스마트홈 제어를 연결하기 전에 봇에게 메시지를 보낼 수 있는 사람을 제한하세요. 봇에 접근할 수 있는 사람은 누구나 해당 동작을 실행할 수 있습니다.' },
+        ],
       },
       modelChoice: {
         heading: '어떤 Qwen 모델을 사용해야 하는가',
-        body: '중국어 위챗 대화에는 Qwen 계열이 자연스러운 출발점입니다. 모델 선택은 응답 품질과 속도에 큰 영향을 미칩니다 — 아래 수치는 일반적인 하드웨어와 양자화에 기반한 추정치이며, PromptQuorum이 실제 기기에서 측정한 벤치마크가 아닙니다.',
+        body: '중국어 위챗 대화에는 Qwen 계열이 자연스러운 출발점입니다. 모델 선택은 응답 품질과 속도에 큰 영향을 미칩니다 — 아래 수치는 일반적인 하드웨어와 양자화에 기반한 추정치이며, PromptQuorum이 실제 기기에서 측정한 벤치마크가 아닙니다. 이 속도는 실측하지 않은 추정치이며, 긴 답변은 CPU에서 1분 이상 걸릴 수 있습니다.',
         image: '/images/wechat-bot-model-speed-chinese-en.svg',
-        imageCaption: '중국어 위챗 응답의 모델별 추정 CPU 속도: Qwen3:4b는 가장 가볍고, Qwen3:8b는 품질과 속도의 균형으로 약 3~5 tok/s, Llama3.1:8b는 비슷한 속도지만 중국어는 더 약하고, Qwen3:14b는 CPU에서 약 1~2 tok/s로 가장 높은 품질을 보입니다.',
+        imageCaption: '중국어 위챗 응답의 모델별 추정 CPU 속도: Qwen3:4b는 가장 가볍고, Qwen3:8b는 품질과 속도의 균형으로 약 3~5 tok/s, Llama3.1:8b는 비슷한 속도지만 중국어는 더 약하고, Qwen3:14b는 CPU에서 약 1~2 tok/s로 가장 높은 품질을 보입니다. 이 속도는 실측하지 않은 추정치이며, 긴 답변은 CPU에서 1분 이상 걸릴 수 있습니다.',
         columns: ['모델', '대략적 크기 (Q4)', '중국어 품질', '속도 (CPU)', '속도 (8GB VRAM)'],
         rows: [
           { 모델: 'Qwen3:4b', '대략적 크기 (Q4)': '~2.5GB', '중국어 품질': '기기에 따라 다름', '속도 (CPU)': '기기에 따라 다름', '속도 (8GB VRAM)': '기기에 따라 다름' },
@@ -2310,7 +2331,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Windows 전용:** WeChatFerry는 Windows DLL 인젝션을 사용해 위챗 프로세스에 연결합니다. macOS나 Linux에서는 네이티브로 동작하지 않습니다. VM(Parallels, VMware Fusion)에서 Windows를 실행하는 것은 가능한 우회 방법이지만 복잡성이 추가됩니다.',
           '**위챗 클라이언트 버전 의존성:** WeChatFerry는 특정 위챗 PC 클라이언트 버전에서만 동작합니다(GitHub 최신 릴리스 v39.5.2 기준 3.9.12.51). 저장소가 보관 처리되었으므로 새 클라이언트 지원은 기대하기 어렵습니다.',
           '**약관 내용:** [중국 본토 계정용 Weixin 소프트웨어 라이선스](https://weixin.qq.com/cgi-bin/readtemplate?t=weixin_agreement&s=default&cc=CN)는 텐센트가 승인하지 않은 소프트웨어나 플러그인으로 로그인·자동화하는 것을 금지하고(8.2.1.6), 경고, 기능 제한, 계정 정지를 허용합니다(8.5.1). 국제 계정용 [WeChat 이용 제한 정책](https://www.wechat.com/ko/acceptable_use_policy.html)도 자동화 봇과 무단 서드파티 소프트웨어를 금지합니다.',
-          '**지연 시간:** 8B 모델의 CPU 전용 추론은 응답당 약 5~15초가 걸리며, 채팅 맥락에서는 느리게 느껴질 수 있습니다. 8GB급 GPU나 Ryzen의 iGPU는 이를 상당히 줄여줍니다.',
+          '**지연 시간:** 8B 모델의 CPU 전용 추론은 응답당 약 5~15초가 걸리며, 채팅 맥락에서는 느리게 느껴질 수 있습니다. 8GB급 GPU나 Ryzen의 iGPU는 이를 상당히 줄여줍니다. 이 속도는 실측하지 않은 추정치이며, 긴 답변은 CPU에서 1분 이상 걸릴 수 있습니다.',
           '**계정 위험은 이론이 아니라 실재합니다.** 메시지량을 낮고 개인적인 수준으로 유지하고, 비공식 자동화를 사용함으로써 어느 정도의 위험을 감수하고 있다는 점을 이해하세요 — 이는 공식적으로 승인된 통합이 아닙니다.',
         ],
       },
@@ -2349,7 +2370,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             { q: 'Minisforum UM890 Pro는 위챗 봇에 과잉 사양인가요?', a: 'Qwen3 4B로 동작하는 단순한 위챗 봇이라면 그렇습니다 — 저가형 N150 기기로 충분하며 가격도 약 3분의 1입니다. 32~96GB RAM, 여러 모델, RAG, 봇 외 다른 서비스를 갖춘 범용 로컬 AI 서버로는 UM890 Pro가 훨씬 정당화하기 쉽습니다.' },
             { q: '로컬 LLM 추론이 위챗을 프라이빗하게 만들어주나요?', a: '아닙니다. 그리고 이 구분은 중요합니다. 로컬 추론은 메시지 내용이 처리를 위해 제3자 클라우드 LLM 제공업체로 전송되지 않는다는 것을 의미합니다. 이것이 위챗 자체를 프라이빗 통신 플랫폼으로 만들어주지는 않습니다 — AI 모델이 어디서 동작하든 위챗은 여전히 텐센트 자체 인프라를 통해 동작합니다.' },
             { q: '이것은 공식 위챗 통합인가요?', a: '아닙니다. WeChatFerry는 비공식 자동화/통합 방식이며 공식 위챗 봇 API가 아닙니다. 신중하게 사용하고, 메시지량을 낮고 개인적인 수준으로 유지하며, 모든 비공식 자동화에 따르는 계정 위험을 이해하세요. 텐센트의 공식 방법은 위에서 설명한 ClawBot 플러그인입니다.' },
-            { q: '로컬 LLM으로 위챗 봇을 만들려면 어떻게 해야 하나요?', a: 'WeChatFerry(Windows)로 위챗 PC 클라이언트에 연결하고, 로컬 HTTP API를 통해 Ollama에 연결한 뒤, 메시지를 Qwen3 모델로 전달합니다. Python 사용 시 설정에 약 30~60분이 걸립니다.' },
+            { q: '로컬 LLM으로 위챗 봇을 만들려면 어떻게 해야 하나요?', a: '먼저 텐센트의 ClawBot 플러그인을 사용해 보세요. WeChatFerry는 보관 처리되었고 계정 위험이 더 큽니다. WeChatFerry 방식의 경우: WeChatFerry(Windows)로 위챗 PC 클라이언트에 연결하고, 로컬 HTTP API를 통해 Ollama에 연결한 뒤, 메시지를 Qwen3 모델로 전달합니다. Python 사용 시 설정에 약 30~60분이 걸립니다.' },
             { q: 'WeChatFerry 없이 위챗을 로컬 모델에 연결할 수 있나요?', a: '네, 계정에서 텐센트 ClawBot 플러그인을 사용할 수 있다면 가능합니다. 위챗을 OpenClaw에 연결하고 OpenClaw는 내 컴퓨터의 Ollama에서 모델을 실행할 수 있습니다. 1:1 채팅이 대상이며 메시지는 여전히 텐센트 서버를 거칩니다.' },
           ],
       },
@@ -2427,7 +2448,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': '로컬 LLM으로 위챗 봇을 만들려면 어떻게 해야 하나요?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'WeChatFerry(Windows)로 위챗 PC 클라이언트에 연결하고, 로컬 HTTP API를 통해 Ollama에 연결한 뒤, 메시지를 Qwen3 모델로 전달합니다. Python 사용 시 설정에 약 30~60분이 걸립니다.',
+              'text': '먼저 텐센트의 ClawBot 플러그인을 사용해 보세요. WeChatFerry는 보관 처리되었고 계정 위험이 더 큽니다. WeChatFerry 방식의 경우: WeChatFerry(Windows)로 위챗 PC 클라이언트에 연결하고, 로컬 HTTP API를 통해 Ollama에 연결한 뒤, 메시지를 Qwen3 모델로 전달합니다. Python 사용 시 설정에 약 30~60분이 걸립니다.',
             },
           },
           {
@@ -2448,7 +2469,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       step: [
         { '@type': 'HowToStep', name: 'Ollama 설치 및 Qwen3 8B 다운로드', text: 'Ollama를 다운로드하고 실행: ollama pull qwen3:8b' },
         { '@type': 'HowToStep', name: '위챗 PC에 로그인', text: 'Windows에서 위챗을 열고 로그인 상태를 유지' },
-        { '@type': 'HowToStep', name: 'WeChatFerry 설치', text: 'pip install wcferry' },
+        { '@type': 'HowToStep', name: 'WeChatFerry 설치', text: 'pip install wcferry==39.5.2.0' },
         { '@type': 'HowToStep', name: 'Python 메시지 핸들러 생성', text: '트리거 키워드와 대화 기록을 갖춘 위챗 메시지를 Ollama API로 라우팅하는 봇 코드 작성' },
         { '@type': 'HowToStep', name: '테스트 및 서비스로 실행', text: '자신에게 보내는 메시지로 테스트한 뒤 NSSM으로 Windows 백그라운드 서비스로 실행' },
       ],
@@ -2481,7 +2502,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       pt: {
         question: 'Como eu crio um bot do WeChat com um LLM local?',
-        answer: 'Use o WeChatFerry (somente Windows) para se conectar ao cliente do WeChat no PC, conecte-o ao Ollama via API HTTP local e encaminhe as mensagens recebidas para um modelo Qwen3. A configuração leva de 30 a 60 minutos para quem tem familiaridade com Python. A decisão de hardware importa mais que o código: um mini PC N150 econômico basta para um assistente leve; uma máquina classe Ryzen vale a pena se você quer um verdadeiro servidor de IA local sempre ativo. O plugin oficial ClawBot da Tencent agora é uma segunda opção e o repositório do WeChatFerry está arquivado: compare os dois primeiro.',
+        answer: 'Experimente primeiro o plugin ClawBot da Tencent; o WeChatFerry está arquivado e traz mais risco para a conta. No caminho WeChatFerry: use o WeChatFerry (somente Windows) para se conectar ao cliente do WeChat no PC, conecte-o ao Ollama via API HTTP local e encaminhe as mensagens recebidas para um modelo Qwen3. A configuração leva de 30 a 60 minutos para quem tem familiaridade com Python. A decisão de hardware importa mais que o código: um mini PC N150 econômico basta para um assistente leve; uma máquina classe Ryzen vale a pena se você quer um verdadeiro servidor de IA local sempre ativo.',
         bullets: [
           'WeChatFerry: uma biblioteca que se conecta ao WeChat no Windows. O repositório está arquivado (última atualização em 10 de julho de 2026); a última versão no GitHub corresponde ao cliente WeChat 3.9.12.51',
           'Ollama: mecanismo de LLM local (o Qwen3 8B é o modelo inicial recomendado para chinês)',
@@ -2493,7 +2514,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
     },
     snippetBlocks: [
-      { type: 'one-sentence', text: 'Crie um assistente pessoal do WeChat com WeChatFerry e Ollama no Windows — o LLM roda localmente, e o conteúdo das mensagens nunca chega a uma API de IA na nuvem.' },
+      { type: 'one-sentence', text: 'Experimente primeiro o plugin ClawBot da Tencent; o WeChatFerry está arquivado e traz mais risco para a conta. Crie um assistente pessoal do WeChat com WeChatFerry e Ollama no Windows — o LLM roda localmente, e o conteúdo das mensagens nunca chega a uma API de IA na nuvem.' },
       { type: 'plain-terms', text: 'Este guia mostra como conectar o WeChat a um modelo de IA local para que ele responda automaticamente a mensagens, responda perguntas e atue como assistente pessoal dentro do aplicativo do WeChat, usando um modelo que roda no seu próprio computador em vez dos servidores em nuvem de uma empresa.' },
     ],
     affiliateLinks: [
@@ -2503,7 +2524,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     sections: {
       disclosure: {
         heading: 'Divulgação',
-        body: 'Esta página contém links de produtos, não links de afiliados — a PromptQuorum não está inscrita em nenhum programa de afiliados, e os links desta página não carregam nenhuma tag de afiliado; eles não geram nenhuma comissão sobre cliques ou compras. Linkamos para a loja do fabricante e para grandes varejistas porque são os canais de compra reais para este hardware. WeChatFerry, Ollama e Qwen são softwares gratuitos e de código aberto — nada nesta página é conteúdo pago. Nada abaixo descreve um teste prático desta configuração específica pela PromptQuorum — os números de desempenho de hardware são estimativas baseadas em especificações publicadas e benchmarks independentes, não um resultado medido pela PromptQuorum.',
+        body: 'Esta página contém links de produtos, não links de afiliados — a PromptQuorum não está inscrita em nenhum programa de afiliados, e os links desta página não carregam nenhuma tag de afiliado; eles não geram nenhuma comissão sobre cliques ou compras. Linkamos para a loja do fabricante e para grandes varejistas porque são os canais de compra reais para este hardware. WeChatFerry, Ollama e Qwen são softwares gratuitos e de código aberto — nada nesta página é conteúdo pago. Nada abaixo descreve um teste prático desta configuração específica pela PromptQuorum — os números de desempenho de hardware são estimativas aproximadas não verificadas, não medidas pela PromptQuorum.',
       },
       tldr: {
         isTldr: true,
@@ -2530,9 +2551,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       overview: {
         heading: 'O que este guia constrói',
-        body: 'Este guia explica passo a passo como construir um assistente pessoal de IA dentro do WeChat que:\n\n1. monitora suas mensagens do WeChat em tempo real\n2. encaminha as mensagens recebidas para um modelo local do Ollama\n3. devolve respostas geradas por IA em cerca de 3 a 15 segundos, dependendo do hardware\n4. mantém o contexto da conversa ao longo de múltiplas interações\n5. só responde quando ativado por uma palavra-chave (ex.: "@ai"), para evitar responder a toda mensagem, especialmente em grupos\n\nA configuração roda em um PC com Windows ou em uma máquina virtual Windows — o WeChatFerry se conecta especificamente ao cliente do WeChat para Windows, então o macOS não tem suporte nativo. O LLM local roda via Ollama; nenhuma chave de API na nuvem é necessária, e o stack em si (WeChatFerry, Ollama, Qwen) é gratuito e de código aberto. O único custo real é o computador.',
+        body: 'Este guia explica passo a passo como construir um assistente pessoal de IA dentro do WeChat que:\n\n1. monitora suas mensagens do WeChat em tempo real\n2. encaminha as mensagens recebidas para um modelo local do Ollama\n3. devolve respostas geradas por IA em cerca de 3 a 15 segundos, dependendo do hardware\n4. mantém o contexto da conversa ao longo de múltiplas interações\n5. só responde quando ativado por uma palavra-chave (ex.: "@ai"), para evitar responder a toda mensagem, especialmente em grupos\n\nA configuração roda em um PC com Windows ou em uma máquina virtual Windows — o WeChatFerry se conecta especificamente ao cliente do WeChat para Windows, então o macOS não tem suporte nativo. O LLM local roda via Ollama; nenhuma chave de API na nuvem é necessária, e o stack em si (WeChatFerry, Ollama, Qwen) é gratuito e de código aberto. O único custo real é o computador.\n\nEssas velocidades são estimativas não medidas; respostas longas podem levar um minuto ou mais na CPU.',
         image: '/images/wechat-bot-architecture-flow-en.svg',
-        imageCaption: 'Arquitetura do bot do WeChat: uma mensagem do WeChat aciona o WeChatFerry (injeção de DLL no Windows), roteada por uma ponte em Python até o Ollama executando o Qwen3:8b, com resposta em cerca de 3 a 15 segundos dependendo do hardware — cada etapa roda localmente, sem nenhuma chamada de API na nuvem.',
+        imageCaption: 'Arquitetura do bot do WeChat: uma mensagem do WeChat aciona o WeChatFerry (injeção de DLL no Windows), roteada por uma ponte em Python até o Ollama executando o Qwen3:8b, com resposta em cerca de 3 a 15 segundos dependendo do hardware — cada etapa roda localmente, sem nenhuma chamada de API na nuvem. Essas velocidades são estimativas não medidas; respostas longas podem levar um minuto ou mais na CPU.',
       },
       officialRoute: {
         heading: 'O caminho oficial: WeChat ClawBot com um modelo local',
@@ -2540,7 +2561,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         codeBlock: 'ollama pull qwen3:8b\nollama launch openclaw\nopenclaw plugins install "@tencent-weixin/openclaw-weixin"\nopenclaw channels login --channel openclaw-weixin\nopenclaw gateway restart',
         items: [
           '**Só conversas individuais:** a [página do WeChat no OpenClaw](https://docs.openclaw.ai/channels/wechat) (em inglês) anuncia mensagens diretas, não grupos.',
-          '**Limite quem pode escrever:** a mesma página avisa que o plugin 2.4.8 não registra um adaptador de pareamento do OpenClaw, então esses comandos não controlam quem envia mensagens diretas. Confira na sua versão e teste de uma segunda conta.',
+          '**Limite quem pode escrever:** a mesma página avisa que o plugin 2.4.8 não registra um adaptador de pareamento do OpenClaw, então esses comandos não controlam quem envia mensagens diretas. Confira na sua versão e teste de uma segunda conta. A versão mais recente é a 2.4.10; o aviso do OpenClaw cita a 2.4.8, então teste a sua versão.',
           '**Memória:** o [Ollama recomenda pelo menos 64k tokens de contexto](https://docs.ollama.com/integrations/openclaw) para o OpenClaw com modelos locais, o que exige bem mais memória que um chat simples. Teste antes de contar com uma máquina de 16 GB.',
           '**URL do Ollama:** use o endereço nativo sem `/v1`; o [OpenClaw avisa](https://docs.openclaw.ai/providers/ollama) que o caminho compatível com OpenAI quebra a chamada de ferramentas.',
           '**Agente alternativo:** o [CowAgent](https://docs.cowagent.ai/channels/weixin) também usa o canal oficial do WeChat (8.0.69 ou superior, conversas individuais). Só envia mensagens por conta própria nas 24 horas após a sua última mensagem e aceita modelos locais do Ollama.',
@@ -2575,7 +2596,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         affiliateLinks: [
           { label: 'Ver preço do Minisforum UM890 Pro — loja oficial', url: 'https://store.minisforum.com/products/minisforum-um890pro-mini-pc', productName: 'Minisforum UM890 Pro', productCategory: 'hardware', priceRange: 'US$ 479–1.039' },
-          { label: 'Ver preço do Minisforum UM890 Pro — Amazon', url: 'https://www.amazon.com/MINISFORUM-UM890-Pro-Computers-5600MHz/dp/B0D9YJLZP6', productName: 'Minisforum UM890 Pro', productCategory: 'hardware', priceRange: 'US$ 479–1.039' },
+          { label: 'Ver preço do Minisforum UM890 Pro — Amazon', url: 'https://www.amazon.com/MINISFORUM-UM890-Pro-Computers-5600MHz/dp/B0D9YJLZP6', productName: 'Minisforum UM890 Pro', productCategory: 'hardware' },
         ],
       },
       budgetAlternative: {
@@ -2596,22 +2617,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           { title: 'Instalar o Ollama e baixar o Qwen3 8B', whyItMatters: 'Baixe o Ollama em ollama.com e execute: `ollama pull qwen3:8b`' },
           { title: 'Fazer login no WeChat PC', whyItMatters: 'Abra o WeChat no Windows e escaneie o código QR para fazer login. Mantenha-o logado e rodando em segundo plano.' },
-          { title: 'Instalar o WeChatFerry', whyItMatters: 'Instale via pip: `pip install wcferry`. O WeChatFerry se injeta no processo do WeChat para expor uma API de mensagens — confira no GitHub qual versão do WeChat é compatível atualmente antes de continuar.' },
+          { title: 'Instalar o WeChatFerry', whyItMatters: 'Instale a versão fixada: `pip install wcferry==39.5.2.0`, e use-a com o WeChat para PC 3.9.12.51. O PyPI também tem uma 39.6.0.0 mais nova sem versão correspondente no GitHub; as strings de versão nos arquivos DLL sugerem que ela se destina ao WeChat 3.9.12.56. Sem fixar a versão, o pip instala essa.' },
           { title: 'Criar o manipulador de mensagens em Python', whyItMatters: 'Crie `wechat_bot.py` com um cliente WeChatFerry, chamadas à API HTTP do Ollama e a lógica de roteamento, incluindo a verificação da palavra-chave de gatilho.' },
-          { title: 'Testar com uma mensagem para si mesmo', whyItMatters: 'Envie uma mensagem do WeChat começando com "@ai" para você mesmo e verifique se o bot responde em cerca de 10 a 15 segundos na CPU.' },
+          { title: 'Testar com uma mensagem para si mesmo', whyItMatters: 'Envie uma mensagem do WeChat começando com "@ai" para você mesmo e verifique se o bot responde em cerca de 10 a 15 segundos na CPU. Essas velocidades são estimativas não medidas; respostas longas podem levar um minuto ou mais na CPU.' },
           { title: 'Adicionar memória de conversa', whyItMatters: 'Armazene as últimas 10 a 20 mensagens por contato para permitir contexto de conversa em múltiplas interações.' },
           { title: 'Rodar como serviço em segundo plano', whyItMatters: 'Use o NSSM (Non-Sucking Service Manager) para rodar o script em Python como um serviço do Windows que inicia automaticamente, para que o bot sobreviva a reinicializações.' },
         ],
       },
       codeExample: {
         heading: 'Código Python principal',
-        body: 'O código mínimo funcional usa o WeChatFerry para receber mensagens e a API HTTP do Ollama para gerar respostas, com memória básica de múltiplas interações e uma palavra-chave de gatilho para que o bot não responda a toda mensagem:\n\n```python\nimport requests\nfrom queue import Empty\nfrom wcferry import Wcf, WxMsg\n\nOLLAMA_URL = "http://localhost:11434/api/chat"\nMODEL = "qwen3:8b"\nTRIGGER = "@ai"\n\nconversation_history: dict[str, list] = {}\n\ndef ask_ollama(contact_id: str, user_message: str) -> str:\n    history = conversation_history.setdefault(contact_id, [])\n    history.append({"role": "user", "content": user_message})\n    if len(history) > 20:  # mantém aproximadamente as últimas 10 interações\n        history[:] = history[-20:]\n    response = requests.post(OLLAMA_URL, json={\n        "model": MODEL,\n        "messages": history,\n        "stream": False\n    })\n    reply = response.json()["message"]["content"]\n    history.append({"role": "assistant", "content": reply})\n    return reply\n\ndef on_message(msg: WxMsg):\n    if msg.type == 1 and msg.content.startswith(TRIGGER):\n        user_text = msg.content[len(TRIGGER):].strip()\n        reply = ask_ollama(msg.roomid or msg.sender, user_text)\n        wcf.send_text(reply, msg.roomid or msg.sender)\n\nwcf = Wcf()\nwcf.enable_receiving_msg()\nwhile wcf.is_receiving_msg():\n    try:\n        on_message(wcf.get_msg())\n    except Empty:\n        continue\n```\n\nEste é deliberadamente um exemplo mínimo. Um assistente de qualidade de produção deveria adicionar filtragem de mensagens, tratamento de erros, limitação de taxa, timeouts, registro de logs, controles de grupo, um modelo de fallback e reinício automático em caso de falha.',
+        body: 'O código mínimo funcional usa o WeChatFerry para receber mensagens e a API HTTP do Ollama para gerar respostas, com memória básica de múltiplas interações e uma palavra-chave de gatilho para que o bot não responda a toda mensagem:\n\n```python\nimport requests\nfrom queue import Empty\nfrom wcferry import Wcf, WxMsg\n\nOLLAMA_URL = "http://localhost:11434/api/chat"\nMODEL = "qwen3:8b"\nTRIGGER = "@ai"\nALLOWED = {"wxid_your_own_id"}\n\nconversation_history: dict[str, list] = {}\n\ndef ask_ollama(contact_id: str, user_message: str) -> str:\n    history = conversation_history.setdefault(contact_id, [])\n    history.append({"role": "user", "content": user_message})\n    if len(history) > 20:  # mantém aproximadamente as últimas 10 interações\n        history[:] = history[-20:]\n    response = requests.post(OLLAMA_URL, json={\n        "model": MODEL,\n        "messages": history,\n        "stream": False,\n        "think": False\n    }, timeout=300)\n    reply = response.json()["message"]["content"]\n    history.append({"role": "assistant", "content": reply})\n    return reply\n\ndef on_message(msg: WxMsg):\n    if msg.type == 1 and msg.sender in ALLOWED and msg.content.startswith(TRIGGER):\n        user_text = msg.content[len(TRIGGER):].strip()\n        reply = ask_ollama(msg.roomid or msg.sender, user_text)\n        wcf.send_text(reply, msg.roomid or msg.sender)\n\nwcf = Wcf()\nwcf.enable_receiving_msg()\nwhile wcf.is_receiving_msg():\n    try:\n        on_message(wcf.get_msg())\n    except Empty:\n        continue\n```\n\nEste é deliberadamente um exemplo mínimo. Um assistente de qualidade de produção deveria adicionar filtragem de mensagens, tratamento de erros, limitação de taxa, timeouts, registro de logs, controles de grupo, um modelo de fallback e reinício automático em caso de falha.',
+        callouts: [
+          { type: 'warning', text: 'Permita apenas os seus próprios IDs. Antes de conectar scripts, arquivos ou o controle da casa inteligente, limite quem pode escrever ao bot: qualquer pessoa que chegue até ele pode acionar essas ações.' },
+        ],
       },
       modelChoice: {
         heading: 'Qual modelo Qwen você deve usar?',
-        body: 'Para conversas em chinês no WeChat, a família Qwen é o ponto de partida óbvio. A escolha do modelo afeta bastante a qualidade e a velocidade das respostas — esses números são estimativas baseadas em hardware e quantização típicos, não um benchmark medido pela PromptQuorum em um aparelho físico.',
+        body: 'Para conversas em chinês no WeChat, a família Qwen é o ponto de partida óbvio. A escolha do modelo afeta bastante a qualidade e a velocidade das respostas — esses números são estimativas baseadas em hardware e quantização típicos, não um benchmark medido pela PromptQuorum em um aparelho físico. Essas velocidades são estimativas não medidas; respostas longas podem levar um minuto ou mais na CPU.',
         image: '/images/wechat-bot-model-speed-chinese-en.svg',
-        imageCaption: 'Velocidade estimada em CPU por modelo para respostas em chinês no WeChat: o Qwen3:4b é a opção mais leve; o Qwen3:8b equilibra qualidade e velocidade com cerca de 3–5 tok/s; o Llama3.1:8b roda em velocidade parecida com chinês mais fraco; e o Qwen3:14b tem a melhor qualidade, com cerca de 1–2 tok/s na CPU.',
+        imageCaption: 'Velocidade estimada em CPU por modelo para respostas em chinês no WeChat: o Qwen3:4b é a opção mais leve; o Qwen3:8b equilibra qualidade e velocidade com cerca de 3–5 tok/s; o Llama3.1:8b roda em velocidade parecida com chinês mais fraco; e o Qwen3:14b tem a melhor qualidade, com cerca de 1–2 tok/s na CPU. Essas velocidades são estimativas não medidas; respostas longas podem levar um minuto ou mais na CPU.',
         columns: ['Modelo', 'Tamanho aprox. (Q4)', 'Qualidade em chinês', 'Velocidade (CPU)', 'Velocidade (8 GB VRAM)'],
         rows: [
           { Modelo: 'Qwen3:4b', 'Tamanho aprox. (Q4)': '~2.5 GB', 'Qualidade em chinês': 'Varia conforme o dispositivo', 'Velocidade (CPU)': 'Varia conforme o dispositivo', 'Velocidade (8 GB VRAM)': 'Varia conforme o dispositivo' },
@@ -2652,7 +2676,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Somente Windows:** o WeChatFerry usa injeção de DLL no Windows para se conectar ao processo do WeChat. Não funciona nativamente em macOS ou Linux; rodar o Windows em uma VM (Parallels, VMware Fusion) é uma alternativa possível, com complexidade adicional.',
           '**Dependência da versão do cliente do WeChat:** o WeChatFerry só funciona com versões específicas do cliente para PC (3.9.12.51 na última versão no GitHub, v39.5.2). O repositório está arquivado, então não espere suporte a clientes mais novos.',
           '**O que dizem os termos:** a [licença de software do Weixin para contas da China continental](https://weixin.qq.com/cgi-bin/readtemplate?t=weixin_agreement&s=default&cc=CN) proíbe entrar ou automatizar por software ou plugins não autorizados pela Tencent (cláusula 8.2.1.6) e permite advertência, limitação ou banimento (8.5.1). A [política de uso aceitável do WeChat](https://www.wechat.com/pt_BR/acceptable_use_policy.html) para contas internacionais também proíbe bots automatizados e software de terceiros não autorizado.',
-          '**Latência:** a inferência somente em CPU em um modelo de 8B leva cerca de 5 a 15 segundos por resposta, o que pode parecer lento em um contexto de chat. Uma GPU classe 8 GB ou uma iGPU Ryzen reduz isso de forma significativa.',
+          '**Latência:** a inferência somente em CPU em um modelo de 8B leva cerca de 5 a 15 segundos por resposta, o que pode parecer lento em um contexto de chat. Uma GPU classe 8 GB ou uma iGPU Ryzen reduz isso de forma significativa. Essas velocidades são estimativas não medidas; respostas longas podem levar um minuto ou mais na CPU.',
           '**O risco de conta é real, não teórico.** Mantenha o volume de mensagens baixo e pessoal, e saiba que você está aceitando algum risco ao usar uma automação não oficial — isso não é uma integração oficialmente sancionada.',
         ],
       },
@@ -2691,7 +2715,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             { q: 'O Minisforum UM890 Pro é superdimensionado para um bot do WeChat?', a: 'Para um bot simples do WeChat com Qwen3 4B, sim — uma máquina N150 econômica basta e custa uma fração do preço. Para um servidor de IA local de uso geral com 32–96 GB de RAM, vários modelos, RAG e outros serviços além do bot, o UM890 Pro fica muito mais fácil de justificar.' },
             { q: 'A inferência de LLM local torna o WeChat privado?', a: 'Não, e essa distinção é importante. A inferência local significa que o conteúdo das suas mensagens não é enviado a um provedor de LLM na nuvem de terceiros para processamento. Ela não transforma o WeChat em si em uma plataforma de comunicação privada — o WeChat continua rodando pela própria infraestrutura da Tencent, não importa onde o modelo de IA rode.' },
             { q: 'Essa é uma integração oficial do WeChat?', a: 'Não. O WeChatFerry é uma abordagem de automação/integração não oficial, não uma API oficial de bots do WeChat. Use com cautela, mantenha o volume de mensagens baixo e pessoal, e esteja ciente do risco de conta que acompanha qualquer automação não oficial. A opção oficial da Tencent é o plugin ClawBot descrito acima.' },
-            { q: 'Como eu crio um bot do WeChat com um LLM local?', a: 'Use o WeChatFerry (Windows) para se conectar ao cliente do WeChat no PC, conecte-o ao Ollama via API HTTP local e encaminhe as mensagens para um modelo Qwen3. A configuração leva de 30 a 60 minutos com Python.' },
+            { q: 'Como eu crio um bot do WeChat com um LLM local?', a: 'Experimente primeiro o plugin ClawBot da Tencent; o WeChatFerry está arquivado e traz mais risco para a conta. No caminho WeChatFerry: use o WeChatFerry (Windows) para se conectar ao cliente do WeChat no PC, conecte-o ao Ollama via API HTTP local e encaminhe as mensagens para um modelo Qwen3. A configuração leva de 30 a 60 minutos com Python.' },
             { q: 'Posso conectar o WeChat a um modelo local sem o WeChatFerry?', a: 'Sim, se o plugin ClawBot da Tencent estiver disponível na sua conta. Ele conecta o WeChat ao OpenClaw, que pode rodar um modelo no Ollama do seu próprio computador. Cobre conversas individuais, e as mensagens continuam passando pelos servidores da Tencent.' },
           ],
       },
@@ -2769,7 +2793,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'Como eu crio um bot do WeChat com um LLM local?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Use o WeChatFerry (Windows) para se conectar ao cliente do WeChat no PC, conecte-o ao Ollama via API HTTP local e encaminhe as mensagens para um modelo Qwen3. A configuração leva de 30 a 60 minutos com Python.',
+              'text': 'Experimente primeiro o plugin ClawBot da Tencent; o WeChatFerry está arquivado e traz mais risco para a conta. No caminho WeChatFerry: use o WeChatFerry (Windows) para se conectar ao cliente do WeChat no PC, conecte-o ao Ollama via API HTTP local e encaminhe as mensagens para um modelo Qwen3. A configuração leva de 30 a 60 minutos com Python.',
             },
           },
           {
@@ -2790,7 +2814,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       step: [
         { '@type': 'HowToStep', name: 'Instalar o Ollama e baixar o Qwen3 8B', text: 'Baixe o Ollama e execute: ollama pull qwen3:8b' },
         { '@type': 'HowToStep', name: 'Fazer login no WeChat PC', text: 'Abra o WeChat no Windows e mantenha-se logado' },
-        { '@type': 'HowToStep', name: 'Instalar o WeChatFerry', text: 'pip install wcferry' },
+        { '@type': 'HowToStep', name: 'Instalar o WeChatFerry', text: 'pip install wcferry==39.5.2.0' },
         { '@type': 'HowToStep', name: 'Criar o manipulador de mensagens em Python', text: 'Escreva o código do bot para rotear mensagens do WeChat para a API do Ollama, com palavra-chave de gatilho e histórico' },
         { '@type': 'HowToStep', name: 'Testar e rodar como serviço', text: 'Teste com uma mensagem para si mesmo, depois rode como serviço do Windows em segundo plano via NSSM' },
       ],
@@ -2823,7 +2847,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       ar: {
         question: 'كيف أبني بوت WeChat بنموذج LLM محلي؟',
-        answer: 'استخدم WeChatFerry (يعمل على Windows فقط) للاتصال بعميل WeChat لسطح المكتب، ثم اربطه بـ Ollama عبر واجهة HTTP محلية، ووجّه الرسائل الواردة إلى نموذج Qwen3. يستغرق الإعداد نحو 30 إلى 60 دقيقة لمن لديه إلمام بلغة Python. قرار الأجهزة أهم من الكود نفسه: جهاز N150 اقتصادي يكفي لمساعد خفيف؛ أما جهاز من فئة Ryzen فيستحق الاستثمار إذا أردت خادم ذكاء اصطناعي محلي يعمل باستمرار فعلًا. أصبحت إضافة ClawBot الرسمية من Tencent طريقًا ثانيًا، ومستودع WeChatFerry مؤرشف، لذا قارن بين الطريقين أولًا.',
+        answer: 'جرّب أولًا إضافة ClawBot من Tencent؛ فمشروع WeChatFerry مؤرشف ومخاطره على الحساب أعلى. لطريق WeChatFerry: استخدم WeChatFerry (يعمل على Windows فقط) للاتصال بعميل WeChat لسطح المكتب، ثم اربطه بـ Ollama عبر واجهة HTTP محلية، ووجّه الرسائل الواردة إلى نموذج Qwen3. يستغرق الإعداد نحو 30 إلى 60 دقيقة لمن لديه إلمام بلغة Python. قرار الأجهزة أهم من الكود نفسه: جهاز N150 اقتصادي يكفي لمساعد خفيف؛ أما جهاز من فئة Ryzen فيستحق الاستثمار إذا أردت خادم ذكاء اصطناعي محلي يعمل باستمرار فعلًا.',
         bullets: [
           'WeChatFerry: مكتبة للربط بعميل WeChat على Windows. مستودعها مؤرشف (آخر تحديث 10 يوليو 2026)، وآخر إصدار على GitHub يطابق عميل WeChat رقم 3.9.12.51',
           'Ollama: محرّك LLM محلي (يُنصح بالبدء بـ Qwen3 8B للغة الصينية)',
@@ -2835,7 +2859,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
     },
     snippetBlocks: [
-      { type: 'one-sentence', text: 'ابنِ مساعدًا شخصيًا على WeChat باستخدام WeChatFerry وOllama على Windows — يعمل النموذج محليًا، ولا يصل محتوى الرسائل أبدًا إلى أي واجهة برمجة تطبيقات ذكاء اصطناعي سحابية.' },
+      { type: 'one-sentence', text: 'جرّب أولًا إضافة ClawBot من Tencent؛ فمشروع WeChatFerry مؤرشف ومخاطره على الحساب أعلى. ابنِ مساعدًا شخصيًا على WeChat باستخدام WeChatFerry وOllama على Windows — يعمل النموذج محليًا، ولا يصل محتوى الرسائل أبدًا إلى أي واجهة برمجة تطبيقات ذكاء اصطناعي سحابية.' },
       { type: 'plain-terms', text: 'يوضح هذا الدليل كيفية ربط WeChat بنموذج ذكاء اصطناعي محلي بحيث يرد تلقائيًا على الرسائل، ويجيب عن الأسئلة، ويعمل كمساعد شخصي داخل تطبيق WeChat، باستخدام نموذج يعمل على جهازك الخاص بدلًا من خوادم شركة في السحابة.' },
     ],
     affiliateLinks: [
@@ -2845,7 +2869,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     sections: {
       disclosure: {
         heading: 'إفصاح',
-        body: 'تحتوي هذه الصفحة على روابط منتجات، وليست روابط تسويق بالعمولة — PromptQuorum غير مسجّلة في أي برنامج تسويق بالعمولة، والروابط في هذه الصفحة لا تحمل أي علامة عمولة؛ ولا تُحقق أي عمولة من النقرات أو المشتريات. نربط بمتجر الشركة المصنّعة وكبار تجار التجزئة لأنها قنوات الشراء الفعلية لهذه الأجهزة. WeChatFerry وOllama وQwen جميعها برمجيات مجانية ومفتوحة المصدر — لا يوجد على هذه الصفحة أي محتوى مدفوع. لا شيء أدناه يصف اختبارًا عمليًا لهذا الإعداد بالتحديد من قِبل PromptQuorum — أرقام أداء الأجهزة هي تقديرات مبنية على المواصفات المنشورة واختبارات معيارية مستقلة، وليست نتيجة قياس من PromptQuorum.',
+        body: 'تحتوي هذه الصفحة على روابط منتجات، وليست روابط تسويق بالعمولة — PromptQuorum غير مسجّلة في أي برنامج تسويق بالعمولة، والروابط في هذه الصفحة لا تحمل أي علامة عمولة؛ ولا تُحقق أي عمولة من النقرات أو المشتريات. نربط بمتجر الشركة المصنّعة وكبار تجار التجزئة لأنها قنوات الشراء الفعلية لهذه الأجهزة. WeChatFerry وOllama وQwen جميعها برمجيات مجانية ومفتوحة المصدر — لا يوجد على هذه الصفحة أي محتوى مدفوع. لا شيء أدناه يصف اختبارًا عمليًا لهذا الإعداد بالتحديد من قِبل PromptQuorum — أرقام أداء الأجهزة تقديرات تقريبية غير متحقق منها، ولم تقِسها PromptQuorum.',
       },
       tldr: {
         isTldr: true,
@@ -2872,9 +2896,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       overview: {
         heading: 'ما الذي يبنيه هذا الدليل',
-        body: 'يشرح هذا الدليل خطوة بخطوة كيفية بناء مساعد ذكاء اصطناعي شخصي داخل WeChat يقوم بما يلي:\n\n1. مراقبة رسائل WeChat الخاصة بك في الوقت الفعلي\n2. تمرير الرسائل الواردة إلى نموذج Ollama المحلي\n3. إرجاع ردود مولّدة بالذكاء الاصطناعي خلال نحو 3 إلى 15 ثانية حسب الجهاز\n4. الحفاظ على سياق المحادثة عبر عدة أدوار\n5. الرد فقط عند تفعيل كلمة محفّزة (مثل "@ai") لتجنّب الرد على كل رسالة، خصوصًا في الدردشات الجماعية\n\nيعمل هذا الإعداد على جهاز Windows أو جهاز افتراضي بنظام Windows — يتصل WeChatFerry تحديدًا بعميل WeChat لنظام Windows، لذا لا يوجد دعم أصلي لنظام macOS. يعمل نموذج LLM المحلي عبر Ollama؛ ولا حاجة لأي مفاتيح واجهة برمجة تطبيقات سحابية، والحزمة نفسها (WeChatFerry وOllama وQwen) مجانية ومفتوحة المصدر. التكلفة الحقيقية الوحيدة هي الجهاز نفسه.',
+        body: 'يشرح هذا الدليل خطوة بخطوة كيفية بناء مساعد ذكاء اصطناعي شخصي داخل WeChat يقوم بما يلي:\n\n1. مراقبة رسائل WeChat الخاصة بك في الوقت الفعلي\n2. تمرير الرسائل الواردة إلى نموذج Ollama المحلي\n3. إرجاع ردود مولّدة بالذكاء الاصطناعي خلال نحو 3 إلى 15 ثانية حسب الجهاز\n4. الحفاظ على سياق المحادثة عبر عدة أدوار\n5. الرد فقط عند تفعيل كلمة محفّزة (مثل "@ai") لتجنّب الرد على كل رسالة، خصوصًا في الدردشات الجماعية\n\nيعمل هذا الإعداد على جهاز Windows أو جهاز افتراضي بنظام Windows — يتصل WeChatFerry تحديدًا بعميل WeChat لنظام Windows، لذا لا يوجد دعم أصلي لنظام macOS. يعمل نموذج LLM المحلي عبر Ollama؛ ولا حاجة لأي مفاتيح واجهة برمجة تطبيقات سحابية، والحزمة نفسها (WeChatFerry وOllama وQwen) مجانية ومفتوحة المصدر. التكلفة الحقيقية الوحيدة هي الجهاز نفسه.\n\nهذه السرعات تقديرات غير مقيسة، وقد تستغرق الردود الطويلة دقيقة أو أكثر على المعالج.',
         image: '/images/wechat-bot-architecture-flow-en.svg',
-        imageCaption: 'بنية بوت WeChat: تُطلق رسالة WeChat عملية WeChatFerry (حقن DLL في Windows)، تُوجَّه عبر جسر بايثون إلى Ollama الذي يشغّل Qwen3:8b، مع رد خلال نحو 3 إلى 15 ثانية حسب الجهاز — كل مرحلة تعمل محليًا، دون أي استدعاء لواجهة برمجة تطبيقات سحابية.',
+        imageCaption: 'بنية بوت WeChat: تُطلق رسالة WeChat عملية WeChatFerry (حقن DLL في Windows)، تُوجَّه عبر جسر بايثون إلى Ollama الذي يشغّل Qwen3:8b، مع رد خلال نحو 3 إلى 15 ثانية حسب الجهاز — كل مرحلة تعمل محليًا، دون أي استدعاء لواجهة برمجة تطبيقات سحابية. هذه السرعات تقديرات غير مقيسة، وقد تستغرق الردود الطويلة دقيقة أو أكثر على المعالج.',
       },
       officialRoute: {
         heading: 'الطريق الرسمي: WeChat ClawBot مع نموذج محلي',
@@ -2882,7 +2906,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         codeBlock: 'ollama pull qwen3:8b\nollama launch openclaw\nopenclaw plugins install "@tencent-weixin/openclaw-weixin"\nopenclaw channels login --channel openclaw-weixin\nopenclaw gateway restart',
         items: [
           '**محادثات فردية فقط:** تذكر [صفحة WeChat في OpenClaw](https://docs.openclaw.ai/channels/wechat) (بالإنجليزية) المحادثات المباشرة لا المجموعات.',
-          '**قيّد من يستطيع المراسلة:** تحذّر الصفحة نفسها من أن الإضافة 2.4.8 لا تسجّل مُهايئ الإقران في OpenClaw، فلا تتحكم أوامر الإقران فيمن يرسل رسائل مباشرة. تحقق من إصدارك واختبر من حساب ثانٍ.',
+          '**قيّد من يستطيع المراسلة:** تحذّر الصفحة نفسها من أن الإضافة 2.4.8 لا تسجّل مُهايئ الإقران في OpenClaw، فلا تتحكم أوامر الإقران فيمن يرسل رسائل مباشرة. تحقق من إصدارك واختبر من حساب ثانٍ. أحدث إصدار هو 2.4.10، وتحذير OpenClaw يذكر 2.4.8، لذا اختبر إصدارك.',
           '**الذاكرة:** [يوصي Ollama بسياق لا يقل عن 64k رمز](https://docs.ollama.com/integrations/openclaw) لـ OpenClaw مع النماذج المحلية، وهذا يتطلب ذاكرة أكبر بكثير من الدردشة العادية. اختبر قبل الاعتماد على جهاز بذاكرة 16GB.',
           '**عنوان Ollama:** استخدم العنوان الأصلي دون `/v1`؛ [تحذّر OpenClaw](https://docs.openclaw.ai/providers/ollama) من أن المسار المتوافق مع OpenAI يعطّل استدعاء الأدوات.',
           '**وكيل بديل:** يستخدم [CowAgent](https://docs.cowagent.ai/channels/weixin) أيضًا قناة WeChat الرسمية (8.0.69 أو أحدث، محادثات فردية). لا يرسل من تلقاء نفسه إلا خلال 24 ساعة من آخر رسالة منك، ويدعم نماذج Ollama المحلية.',
@@ -2917,7 +2941,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         affiliateLinks: [
           { label: 'تحقق من سعر Minisforum UM890 Pro — المتجر الرسمي', url: 'https://store.minisforum.com/products/minisforum-um890pro-mini-pc', productName: 'Minisforum UM890 Pro', productCategory: 'hardware', priceRange: '$479–1,039' },
-          { label: 'تحقق من سعر Minisforum UM890 Pro — أمازون', url: 'https://www.amazon.com/MINISFORUM-UM890-Pro-Computers-5600MHz/dp/B0D9YJLZP6', productName: 'Minisforum UM890 Pro', productCategory: 'hardware', priceRange: '$479–1,039' },
+          { label: 'تحقق من سعر Minisforum UM890 Pro — أمازون', url: 'https://www.amazon.com/MINISFORUM-UM890-Pro-Computers-5600MHz/dp/B0D9YJLZP6', productName: 'Minisforum UM890 Pro', productCategory: 'hardware' },
         ],
       },
       budgetAlternative: {
@@ -2938,22 +2962,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           { title: 'تثبيت Ollama وسحب Qwen3 8B', whyItMatters: 'نزّل Ollama من ollama.com وشغّل: `ollama pull qwen3:8b`' },
           { title: 'تسجيل الدخول إلى WeChat لسطح المكتب', whyItMatters: 'افتح WeChat على Windows وامسح رمز QR لتسجيل الدخول. أبقِه مسجّلًا الدخول ويعمل في الخلفية.' },
-          { title: 'تثبيت WeChatFerry', whyItMatters: 'ثبّته عبر pip: `pip install wcferry`. يحقن WeChatFerry نفسه في عملية WeChat لكشف واجهة برمجة تطبيقات للرسائل — تحقق على GitHub من إصدار WeChat المدعوم حاليًا قبل المتابعة.' },
+          { title: 'تثبيت WeChatFerry', whyItMatters: 'ثبّت الإصدار المحدد: `pip install wcferry==39.5.2.0` واستخدمه مع WeChat لسطح المكتب 3.9.12.51. يوجد على PyPI أيضًا إصدار أحدث 39.6.0.0 دون إصدار مطابق على GitHub، وتشير سلاسل الإصدار داخل ملفات DLL فيه إلى أنه يستهدف WeChat 3.9.12.56. دون تحديد الإصدار يثبّت pip ذلك الإصدار.' },
           { title: 'إنشاء معالج الرسائل بلغة Python', whyItMatters: 'أنشئ ملف `wechat_bot.py` يحتوي على عميل WeChatFerry، واستدعاءات واجهة برمجة تطبيقات HTTP الخاصة بـ Ollama، ومنطق توجيه الرسائل بما في ذلك التحقق من كلمة التفعيل المحفّزة.' },
-          { title: 'الاختبار برسالة موجّهة لنفسك', whyItMatters: 'أرسل رسالة WeChat تبدأ بـ "@ai" إلى نفسك وتحقق من أن البوت يستجيب خلال نحو 10 إلى 15 ثانية على المعالج.' },
+          { title: 'الاختبار برسالة موجّهة لنفسك', whyItMatters: 'أرسل رسالة WeChat تبدأ بـ "@ai" إلى نفسك وتحقق من أن البوت يستجيب خلال نحو 10 إلى 15 ثانية على المعالج. هذه السرعات تقديرات غير مقيسة، وقد تستغرق الردود الطويلة دقيقة أو أكثر على المعالج.' },
           { title: 'إضافة ذاكرة المحادثة', whyItMatters: 'احفظ آخر 10 إلى 20 رسالة لكل جهة اتصال لتمكين سياق محادثة متعدد الأدوار.' },
           { title: 'التشغيل كخدمة في الخلفية', whyItMatters: 'استخدم NSSM (‏Non-Sucking Service Manager) لتشغيل نص بايثون كخدمة Windows تبدأ تلقائيًا، لكي يستمر عمل البوت بعد إعادة التشغيل.' },
         ],
       },
       codeExample: {
         heading: 'كود بايثون الأساسي',
-        body: 'يستخدم هذا الكود الأدنى العامل WeChatFerry لاستقبال الرسائل وواجهة برمجة تطبيقات HTTP الخاصة بـ Ollama لتوليد الردود، مع ذاكرة بسيطة متعددة الأدوار وكلمة تفعيل محفّزة كي لا يرد البوت على كل رسالة:\n\n```python\nimport requests\nfrom queue import Empty\nfrom wcferry import Wcf, WxMsg\n\nOLLAMA_URL = "http://localhost:11434/api/chat"\nMODEL = "qwen3:8b"\nTRIGGER = "@ai"\n\nconversation_history: dict[str, list] = {}\n\ndef ask_ollama(contact_id: str, user_message: str) -> str:\n    history = conversation_history.setdefault(contact_id, [])\n    history.append({"role": "user", "content": user_message})\n    if len(history) > 20:  # الاحتفاظ بآخر 10 أدوار تقريبًا\n        history[:] = history[-20:]\n    response = requests.post(OLLAMA_URL, json={\n        "model": MODEL,\n        "messages": history,\n        "stream": False\n    })\n    reply = response.json()["message"]["content"]\n    history.append({"role": "assistant", "content": reply})\n    return reply\n\ndef on_message(msg: WxMsg):\n    if msg.type == 1 and msg.content.startswith(TRIGGER):\n        user_text = msg.content[len(TRIGGER):].strip()\n        reply = ask_ollama(msg.roomid or msg.sender, user_text)\n        wcf.send_text(reply, msg.roomid or msg.sender)\n\nwcf = Wcf()\nwcf.enable_receiving_msg()\nwhile wcf.is_receiving_msg():\n    try:\n        on_message(wcf.get_msg())\n    except Empty:\n        continue\n```\n\nهذا مثال مبسّط عن قصد. يجب أن يضيف أي مساعد بجودة إنتاجية تصفية الرسائل، ومعالجة الأخطاء، وتحديد المعدل، ومهل الانتظار، وتسجيل السجلات، وضوابط الدردشة الجماعية، ونموذجًا احتياطيًا، وإعادة تشغيل تلقائية عند التعطل.',
+        body: 'يستخدم هذا الكود الأدنى العامل WeChatFerry لاستقبال الرسائل وواجهة برمجة تطبيقات HTTP الخاصة بـ Ollama لتوليد الردود، مع ذاكرة بسيطة متعددة الأدوار وكلمة تفعيل محفّزة كي لا يرد البوت على كل رسالة:\n\n```python\nimport requests\nfrom queue import Empty\nfrom wcferry import Wcf, WxMsg\n\nOLLAMA_URL = "http://localhost:11434/api/chat"\nMODEL = "qwen3:8b"\nTRIGGER = "@ai"\nALLOWED = {"wxid_your_own_id"}\n\nconversation_history: dict[str, list] = {}\n\ndef ask_ollama(contact_id: str, user_message: str) -> str:\n    history = conversation_history.setdefault(contact_id, [])\n    history.append({"role": "user", "content": user_message})\n    if len(history) > 20:  # الاحتفاظ بآخر 10 أدوار تقريبًا\n        history[:] = history[-20:]\n    response = requests.post(OLLAMA_URL, json={\n        "model": MODEL,\n        "messages": history,\n        "stream": False,\n        "think": False\n    }, timeout=300)\n    reply = response.json()["message"]["content"]\n    history.append({"role": "assistant", "content": reply})\n    return reply\n\ndef on_message(msg: WxMsg):\n    if msg.type == 1 and msg.sender in ALLOWED and msg.content.startswith(TRIGGER):\n        user_text = msg.content[len(TRIGGER):].strip()\n        reply = ask_ollama(msg.roomid or msg.sender, user_text)\n        wcf.send_text(reply, msg.roomid or msg.sender)\n\nwcf = Wcf()\nwcf.enable_receiving_msg()\nwhile wcf.is_receiving_msg():\n    try:\n        on_message(wcf.get_msg())\n    except Empty:\n        continue\n```\n\nهذا مثال مبسّط عن قصد. يجب أن يضيف أي مساعد بجودة إنتاجية تصفية الرسائل، ومعالجة الأخطاء، وتحديد المعدل، ومهل الانتظار، وتسجيل السجلات، وضوابط الدردشة الجماعية، ونموذجًا احتياطيًا، وإعادة تشغيل تلقائية عند التعطل.',
+        callouts: [
+          { type: 'warning', text: 'اسمح بمعرّفاتك أنت فقط. قبل ربط النصوص البرمجية أو الملفات أو التحكم بالمنزل الذكي، قيّد من يمكنه مراسلة البوت: كل من يصل إليه يمكنه تشغيل تلك الإجراءات.' },
+        ],
       },
       modelChoice: {
         heading: 'أي نموذج Qwen يجب أن تستخدم؟',
-        body: 'بالنسبة لمحادثات WeChat باللغة الصينية، تُعد عائلة Qwen نقطة البداية الواضحة. يؤثر اختيار النموذج كثيرًا على جودة الردود وسرعتها — الأرقام التالية تقديرات مبنية على أجهزة وتكميم نموذجيين، وليست اختبارًا معياريًا قاسته PromptQuorum على جهاز فعلي.',
+        body: 'بالنسبة لمحادثات WeChat باللغة الصينية، تُعد عائلة Qwen نقطة البداية الواضحة. يؤثر اختيار النموذج كثيرًا على جودة الردود وسرعتها — الأرقام التالية تقديرات مبنية على أجهزة وتكميم نموذجيين، وليست اختبارًا معياريًا قاسته PromptQuorum على جهاز فعلي. هذه السرعات تقديرات غير مقيسة، وقد تستغرق الردود الطويلة دقيقة أو أكثر على المعالج.',
         image: '/images/wechat-bot-model-speed-chinese-en.svg',
-        imageCaption: 'سرعة المعالج التقديرية لكل نموذج في ردود WeChat بالصينية: Qwen3:4b هو الأخف، وQwen3:8b يوازن بين الجودة والسرعة بنحو 3–5 رموز/ثانية، وLlama3.1:8b بسرعة مماثلة لكن بدعم أضعف للصينية، وQwen3:14b يقدّم أفضل جودة بنحو 1–2 رمز/ثانية على المعالج.',
+        imageCaption: 'سرعة المعالج التقديرية لكل نموذج في ردود WeChat بالصينية: Qwen3:4b هو الأخف، وQwen3:8b يوازن بين الجودة والسرعة بنحو 3–5 رموز/ثانية، وLlama3.1:8b بسرعة مماثلة لكن بدعم أضعف للصينية، وQwen3:14b يقدّم أفضل جودة بنحو 1–2 رمز/ثانية على المعالج. هذه السرعات تقديرات غير مقيسة، وقد تستغرق الردود الطويلة دقيقة أو أكثر على المعالج.',
         columns: ['النموذج', 'الحجم التقريبي (Q4)', 'جودة اللغة الصينية', 'السرعة (المعالج)', 'السرعة (8GB VRAM)'],
         rows: [
           { النموذج: 'Qwen3:4b', 'الحجم التقريبي (Q4)': '~2.5GB', 'جودة اللغة الصينية': 'تختلف حسب الجهاز', 'السرعة (المعالج)': 'تختلف حسب الجهاز', 'السرعة (8GB VRAM)': 'تختلف حسب الجهاز' },
@@ -2994,7 +3021,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Windows فقط:** يستخدم WeChatFerry حقن DLL في Windows للاتصال بعملية WeChat. لا يعمل بشكل أصلي على macOS أو Linux؛ يُعد تشغيل Windows داخل جهاز افتراضي (Parallels أو VMware Fusion) حلًا بديلًا ممكنًا، لكنه يضيف تعقيدًا.',
           '**الاعتماد على إصدار عميل WeChat:** لا يعمل WeChatFerry إلا مع إصدارات محددة من عميل سطح المكتب (3.9.12.51 لآخر إصدار على GitHub ‏v39.5.2). المستودع مؤرشف، فلا تتوقع دعم الإصدارات الأحدث.',
           '**ما تنص عليه الشروط:** يحظر [ترخيص برنامج Weixin لحسابات البر الرئيسي الصيني](https://weixin.qq.com/cgi-bin/readtemplate?t=weixin_agreement&s=default&cc=CN) تسجيل الدخول أو الأتمتة عبر برامج أو إضافات لم تصرّح بها Tencent (البند 8.2.1.6)، ويجيز التحذير أو تقييد الوظائف أو حظر الحساب (8.5.1). كما تحظر [سياسة الاستخدام المقبول في WeChat](https://www.wechat.com/ar/acceptable_use_policy.html) للحسابات الدولية البوتات الآلية وبرامج الجهات الخارجية غير المصرّح بها.',
-          '**زمن الاستجابة:** يستغرق الاستدلال على المعالج فقط لنموذج 8B نحو 5 إلى 15 ثانية لكل رد، وهو ما قد يبدو بطيئًا في سياق الدردشة. تقلّص وحدة معالجة رسومات من فئة 8GB أو رسومات Ryzen المدمجة هذا الوقت بشكل ملحوظ.',
+          '**زمن الاستجابة:** يستغرق الاستدلال على المعالج فقط لنموذج 8B نحو 5 إلى 15 ثانية لكل رد، وهو ما قد يبدو بطيئًا في سياق الدردشة. تقلّص وحدة معالجة رسومات من فئة 8GB أو رسومات Ryzen المدمجة هذا الوقت بشكل ملحوظ. هذه السرعات تقديرات غير مقيسة، وقد تستغرق الردود الطويلة دقيقة أو أكثر على المعالج.',
           '**خطر الحساب حقيقي، وليس نظريًا.** حافظ على حجم رسائل منخفض وشخصي، وأدرك أنك تقبل بعض المخاطر باستخدام أتمتة غير رسمية — هذا ليس تكاملًا معتمدًا رسميًا.',
         ],
       },
@@ -3033,7 +3060,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             { q: 'هل Minisforum UM890 Pro مبالغ فيه لبوت WeChat؟', a: 'بالنسبة لبوت WeChat بسيط يعمل بنموذج Qwen3 4B، نعم — يكفي جهاز N150 اقتصادي بسعر يقارب ثلث السعر. أما بالنسبة لخادم ذكاء اصطناعي محلي عام بذاكرة 32–96GB وعدة نماذج وRAG وخدمات أخرى إلى جانب البوت، فيصبح تبرير UM890 Pro أسهل بكثير.' },
             { q: 'هل يجعل الاستدلال المحلي لنموذج LLM WeChat خاصًا؟', a: 'لا، وهذا التمييز مهم. يعني الاستدلال المحلي أن محتوى رسائلك لا يُرسل إلى مزوّد LLM سحابي تابع لجهة خارجية لمعالجته. لكنه لا يجعل WeChat نفسه منصة اتصال خاصة — يظل WeChat يعمل عبر بنية Tencent التحتية الخاصة به، بصرف النظر عن مكان تشغيل نموذج الذكاء الاصطناعي.' },
             { q: 'هل هذا تكامل رسمي مع WeChat؟', a: 'لا. WeChatFerry نهج أتمتة/تكامل غير رسمي، وليس واجهة برمجة تطبيقات رسمية لبوتات WeChat. استخدمه بحذر، وحافظ على حجم رسائل منخفض وشخصي، وكن على دراية بمخاطر الحساب المصاحبة لأي أتمتة غير رسمية. أما خيار Tencent الرسمي فهو إضافة ClawBot الموصوفة أعلاه.' },
-            { q: 'كيف أبني بوت WeChat بنموذج LLM محلي؟', a: 'استخدم WeChatFerry (Windows) للاتصال بعميل WeChat لسطح المكتب، واربطه بـ Ollama عبر واجهة HTTP محلية، ووجّه الرسائل إلى نموذج Qwen3. يستغرق الإعداد نحو 30 إلى 60 دقيقة باستخدام بايثون.' },
+            { q: 'كيف أبني بوت WeChat بنموذج LLM محلي؟', a: 'جرّب أولًا إضافة ClawBot من Tencent؛ فمشروع WeChatFerry مؤرشف ومخاطره على الحساب أعلى. لطريق WeChatFerry: استخدم WeChatFerry (Windows) للاتصال بعميل WeChat لسطح المكتب، واربطه بـ Ollama عبر واجهة HTTP محلية، ووجّه الرسائل إلى نموذج Qwen3. يستغرق الإعداد نحو 30 إلى 60 دقيقة باستخدام بايثون.' },
             { q: 'هل يمكنني ربط WeChat بنموذج محلي دون WeChatFerry؟', a: 'نعم، إذا كانت إضافة ClawBot من Tencent متاحة لحسابك. فهي تربط WeChat بـ OpenClaw الذي يمكنه تشغيل نموذج في Ollama على جهازك. تغطي المحادثات الفردية، وتظل الرسائل تمر عبر خوادم Tencent.' },
           ],
       },
@@ -3111,7 +3138,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'كيف أبني بوت WeChat بنموذج LLM محلي؟',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'استخدم WeChatFerry (Windows) للاتصال بعميل WeChat لسطح المكتب، واربطه بـ Ollama عبر واجهة HTTP محلية، ووجّه الرسائل إلى نموذج Qwen3. يستغرق الإعداد نحو 30 إلى 60 دقيقة باستخدام بايثون.',
+              'text': 'جرّب أولًا إضافة ClawBot من Tencent؛ فمشروع WeChatFerry مؤرشف ومخاطره على الحساب أعلى. لطريق WeChatFerry: استخدم WeChatFerry (Windows) للاتصال بعميل WeChat لسطح المكتب، واربطه بـ Ollama عبر واجهة HTTP محلية، ووجّه الرسائل إلى نموذج Qwen3. يستغرق الإعداد نحو 30 إلى 60 دقيقة باستخدام بايثون.',
             },
           },
           {
@@ -3132,7 +3159,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       step: [
         { '@type': 'HowToStep', name: 'تثبيت Ollama وسحب Qwen3 8B', text: 'نزّل Ollama وشغّل: ollama pull qwen3:8b' },
         { '@type': 'HowToStep', name: 'تسجيل الدخول إلى WeChat لسطح المكتب', text: 'افتح WeChat على Windows وحافظ على تسجيل الدخول' },
-        { '@type': 'HowToStep', name: 'تثبيت WeChatFerry', text: 'pip install wcferry' },
+        { '@type': 'HowToStep', name: 'تثبيت WeChatFerry', text: 'pip install wcferry==39.5.2.0' },
         { '@type': 'HowToStep', name: 'إنشاء معالج الرسائل بلغة Python', text: 'اكتب كود البوت لتوجيه رسائل WeChat إلى واجهة برمجة تطبيقات Ollama، مع كلمة تفعيل محفّزة وسجل محادثة' },
         { '@type': 'HowToStep', name: 'الاختبار والتشغيل كخدمة', text: 'اختبر برسالة موجّهة لنفسك، ثم شغّله كخدمة Windows في الخلفية عبر NSSM' },
       ],
