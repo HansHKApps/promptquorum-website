@@ -112530,5 +112530,94 @@
       "period": "2026-11-22..2026-12-19 (EN)"
     },
     "deployedAt": null
+  },
+  {
+    "id": "73f8ee1e-c520-428f-b6e0-6943d5310ddc",
+    "slug": "best-local-llm-legal-medical-privacy",
+    "date": "2026-12-19T12:32:13.813Z",
+    "fields": [
+      {
+        "field": "en.seoTitle",
+        "old": "Best Local LLM Setup for Legal/Medical Privacy 2026",
+        "new": "Private Local LLM for Law Firms and Medical Data 2026"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "An RTX 4090 24GB workstation or Mac Studio with 32GB+ unified memory, running Qwen3 14B offline, keeps privileged legal and PHI data off any cloud API.",
+        "new": "Private local LLM setup for law firms and medical records: hardware, Ollama models and their licences, cloud features off, and the checks you still need."
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "محطة عمل RTX 4090 24GB أو Mac Studio بذاكرة موحدة 32GB+ تشغّل Qwen3 14B دون اتصال، تُبقي المستندات القانونية والملفات الطبية بعيدًا عن أي واجهة سحابية.",
+        "new": "LLM محلي لمكاتب المحاماة والسجلات الطبية: العتاد ونماذج Ollama وتراخيصها وإيقاف الميزات السحابية والتحققات المطلوبة."
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "Bestes lokales LLM-Setup für Recht/Medizin-Datenschutz 2026",
+        "new": "Lokales LLM für Kanzlei und Praxis: Datenschutz 2026"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Eine RTX-4090-24GB-Workstation oder ein Mac Studio mit 32GB+ Speicher, mit offline laufendem Qwen3 14B, hält Rechtsdaten und PHI von Cloud-APIs fern.",
+        "new": "Lokales LLM für Kanzlei und Praxis: Hardware, Ollama-Modelle und Lizenzen, Cloud-Funktionen aus und die Prüfungen, die vor echten Daten nötig sind."
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "Mejor Configuración de LLM Local para Privacidad Legal/Médica 2026",
+        "new": "LLM local para privacidad legal y médica: guía 2026"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Una estación RTX 4090 24GB o Mac Studio con 32GB+ de memoria, con Qwen3 14B sin conexión, mantiene datos legales y PHI fuera de cualquier API en la nube.",
+        "new": "LLM local para despachos e historiales médicos: hardware, modelos de Ollama y licencias, nube desactivada y las revisiones antes de usar datos reales."
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Une station RTX 4090 24 Go ou Mac Studio 32 Go+ exécutant Qwen3 14B hors ligne garde les documents juridiques et médicaux hors de tout cloud.",
+        "new": "LLM local pour cabinets et dossiers médicaux : matériel, modèles Ollama et licences, cloud désactivé et vérifications avant toute donnée réelle."
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "2026年版 法務/医療プライバシーに最適なローカルLLMセットアップ",
+        "new": "2026年版 法務・医療向けローカルLLM構成ガイド"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "RTX 4090 24GBワークステーションか32GB以上の統合メモリを持つMac Studioで、Qwen3 14Bを完全オフラインで実行すれば、機密の法務文書やPHIをクラウドAPIから遠ざけられます。",
+        "new": "法律事務所と医療記録向けのローカルLLM構成。ハードウェア、Ollamaモデルとライセンス、クラウド機能の無効化、実データを入れる前に必要な確認事項を解説します。"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "RTX 4090 24GB 워크스테이션이나 Mac Studio(32GB+ 메모리)에서 Qwen3 14B를 오프라인으로 구동하면 법률 문서와 PHI가 클라우드 API를 벗어나지 않습니다.",
+        "new": "로펌과 의료 기록용 로컬 LLM 구성: 하드웨어, Ollama 모델과 라이선스, 클라우드 기능 끄기, 실제 데이터 입력 전 확인 사항을 정리했습니다."
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "Melhor Configuração de LLM Local para Privacidade Jurídica/Médica 2026",
+        "new": "LLM local para privacidade jurídica e médica 2026"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Uma workstation RTX 4090 24GB ou Mac Studio com 32GB+ de memória, com Qwen3 14B offline, mantém documentos jurídicos e PHI fora de qualquer API na nuvem.",
+        "new": "LLM local para escritórios e prontuários: hardware, modelos do Ollama e licenças, nuvem desativada e as conferências antes de usar dados reais."
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "RTX 4090 24GB 工作站或配备 32GB+ 统一内存的 Mac Studio，完全离线运行 Qwen3 14B，使受保护的法律和 PHI 文档不接触任何云端 API。",
+        "new": "面向律所和病历的本地 LLM 配置：硬件、Ollama 模型及许可、关闭云功能，以及在放入真实客户或患者数据之前仍需完成的各项设置与检查，并附来源链接。"
+      }
+    ],
+    "reason": "batch 2 refresh: cloud-off setup, licences, data checks, new hero images",
+    "queries": [
+      "best ollama models for legal assistance; private llm for law firms"
+    ],
+    "baseline": {
+      "position": 12.03,
+      "impressions": 430,
+      "clicks": 4,
+      "ctr": 0.009302325581395349,
+      "period": "2026-11-22..2026-12-19 (EN)"
+    },
+    "deployedAt": null
   }
 ]
