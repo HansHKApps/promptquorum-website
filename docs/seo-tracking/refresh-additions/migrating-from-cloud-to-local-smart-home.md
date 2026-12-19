@@ -1,0 +1,312 @@
+
+## 2026-12-19 (vs origin/main)
+- Move from Alexa or Google to Home Assistant: audit cloud dependencies, keep your devices, rebuild routines and add local voice. Step by step.
+- A Matter device already set up in Apple Home or Google Home can be shared to Home Assistant without removing it first — see [the Home Assistant Matter documentation](https://www.home-assistant.io/integrations/matter/). The Matter Server app is officially supported only on Home Assistant OS.
+- You do not always have to re-pair: a Philips Hue Bridge can stay in place and connect through the [Hue integration](https://www.home-assistant.io/integrations/hue/), which works locally.
+- Z-Wave devices are built for one radio region and end devices cannot be switched, so check the region before reusing or buying them — see [Home Assistant on Z-Wave](https://www.home-assistant.io/docs/z-wave/).
+- Rebuild Your Alexa or Google Routines
+- **Plan on rebuilding routines by hand: moving a device to a new hub does not bring its cloud routines with it.** Home Assistant automations are the replacement.
+- Before changing anything, write down each routine: what triggers it, what it does, and at what time.
+- Rebuild one routine at a time as a Home Assistant automation and test it with the real devices.
+- Switch off the old routine only after the new one works; delete it later.
+- If you close down Alexa, delete the voice history first: in the Alexa app open Alexa Privacy and review your history — see [Amazon help](https://www.amazon.com/gp/help/customer/display.html?nodeId=GHXNJNLTRWCTBBGW).
+- Apple Home: Matter pairings sync through iCloud Keychain, so sign in with the same Apple Account; iPhone 15 Pro or later can control Thread accessories without a hub, but a home hub such as a HomePod mini or Apple TV is still the recommended setup — see [Apple: pair and manage Matter accessories](ht
+- It varies with the size of your setup, but migrating room by room spreads the work and avoids downtime. As a rough estimate, a small setup can move its core hub and a few rooms in a weekend, then replace cloud-only devices gradually over weeks.
+- If I switch from Alexa to Google Home or Apple Home instead, can I keep my devices?
+- Often, but nothing moves on its own. A Matter device can be shared from one app to another with a setup code. Other devices work only if the new platform supports their brand, after you link that account again. Rooms and routines have to be set up again.
+- I am leaving Alexa for a HomePod mini 2. How do I move my devices?
+- HomePod mini 2 (announced October 2026, $149 in the US) is an Apple Home speaker, so devices need to support Apple Home or Matter. Add Matter devices with a setup code from their current app, then rebuild scenes and automations in the Home app. Home Assistant can bridge other devices into Apple Home
+- Do my routines transfer automatically to a new hub or assistant?
+- Do not count on it. Write down each routine, rebuild it in the new system, test it, and only then switch off the old one.
+- Can I keep using Alexa while I migrate to Home Assistant?
+- Yes. Home Assistant can expose devices to Alexa, either through the paid Home Assistant Link service (formerly Home Assistant Cloud) or a self-built skill, which takes considerable effort. Voice commands still go through Amazon, so treat this as a bridge, not the local end state.
+- [Home Assistant: Matter integration](https://www.home-assistant.io/integrations/matter/)
+- [Home Assistant: Z-Wave](https://www.home-assistant.io/docs/z-wave/)
+- [Home Assistant: Philips Hue integration](https://www.home-assistant.io/integrations/hue/)
+- [Home Assistant: Alexa Smart Home skill](https://www.home-assistant.io/integrations/alexa.smart_home/)
+- [Home Assistant: HomeKit Bridge](https://www.home-assistant.io/integrations/homekit/)
+- [Home Assistant 2026.12 release notes](https://www.home-assistant.io/blog/2026/12/02/release-202612/)
+- [Companion app: getting started](https://companion.home-assistant.io/docs/getting_started/)
+- [Apple: pair and manage Matter accessories](https://support.apple.com/en-us/102135)
+- [Apple: HomePod mini 2 announcement](https://www.apple.com/newsroom/2026/10/apple-announces-the-next-generation-of-homepod-mini/)
+- [Amazon: manage Alexa voice recordings](https://www.amazon.com/gp/help/customer/display.html?nodeId=GHXNJNLTRWCTBBGW)
+- [Smart Home Ecosystems Compared](/smart-home/smart-home-ecosystems-compared) — choose the platform you are moving to
+- ضع علامة على الأجهزة التي تتطلب حسابًا سحابيًا للتحكم الأساسي.
+- أجهزة Zigbee وZ-Wave يُعاد إقرانها بمنسِّق على مركزك.
+- يمكن مشاركة جهاز Matter المضبوط في Apple Home أو Google Home مع Home Assistant دون حذفه أولًا — راجع [توثيق Matter في Home Assistant](https://www.home-assistant.io/integrations/matter/). ولا يُدعم تطبيق Matter Server رسميًا إلا على Home Assistant OS.
+- لا يلزم دائمًا إعادة الإقران: يمكن أن يبقى جسر Philips Hue ويتصل عبر [تكامل Hue](https://www.home-assistant.io/integrations/hue/) الذي يعمل محليًا.
+- أجهزة Z-Wave مصنوعة لنطاق لاسلكي إقليمي لا يمكن تغييره في الأجهزة الطرفية، فتحقق من المنطقة قبل إعادة استخدامها أو شرائها — راجع [Home Assistant حول Z-Wave](https://www.home-assistant.io/docs/z-wave/).
+- **أعِد إقران الأجهزة القادرة على العمل محليًا بمركزك؛ استبدل الأجهزة السحابية فقط تدريجيًا حسب الميزانية.** أعطِ الأولوية لاستبدال الأجهزة السحابية الأعلى خطرًا على الخصوصية.
+- أعد بناء إجراءات Alexa أو Google الروتينية
+- **توقّع أن تعيد بناء الإجراءات الروتينية يدويًا: الجهاز الذي ينتقل إلى مركز جديد لا يأخذ معه إجراءاته السحابية.** وتحل محلها أتمتة Home Assistant.
+- قبل أي تغيير، دوّن كل إجراء: ما الذي يشغّله وماذا يفعل ومتى.
+- أعد بناء إجراء واحد في كل مرة كأتمتة في Home Assistant واختبره على الأجهزة الفعلية.
+- عطّل الإجراء القديم بعد أن يعمل الجديد فقط، ثم احذفه لاحقًا.
+- إن كنت ستترك Alexa فاحذف سجل الصوت أولًا من إعدادات خصوصية Alexa في التطبيق — راجع [مساعدة Amazon (بالإنجليزية)](https://www.amazon.com/gp/help/customer/display.html?nodeId=GHXNJNLTRWCTBBGW).
+- Apple Home: تتم مزامنة اقترانات Matter عبر سلسلة مفاتيح iCloud، لذا سجّل الدخول بحساب Apple نفسه؛ ويستطيع iPhone 15 Pro أو أحدث التحكم في ملحقات Thread دون محور، لكن يبقى المحور المنزلي مثل HomePod mini أو Apple TV هو الإعداد الموصى به — راجع [Apple: اقتران ملحقات Matter وإدارتها](https://support.ap
+- الانتقال من iPhone إلى Android مختلف: تطبيق Apple Home غير متاح على Android، ونقل جهاز Matter إلى منظومة أخرى يعني إنشاء رمز اقتران جديد من التطبيق الحالي أو حذف الجهاز وإعادة إعداده. ويتجنب إعداد قائم على محور مثل Home Assistant هذه المشكلة.
+- كثيرًا منها، نعم. الأجهزة التي تستخدم Zigbee أو Z-Wave أو Matter أو واجهة برمجية محلية لـ Wi-Fi يمكن إعادة إقرانها بمركز محلي مثل Home Assistant. الأجهزة السحابية وحدها التي تتطلب حساب مورِّد للتحكم الأساسي تحتاج الاستبدال تدريجيًا.
+- يتفاوت بحسب حجم إعدادك، لكن الانتقال غرفةً تلو الأخرى يوزع العمل ويتجنب الانقطاع. وكتقدير تقريبي يمكن في إعداد صغير نقل المركز الأساسي وبضع غرف في عطلة نهاية أسبوع، ثم تُستبدل الأجهزة السحابية فقط تدريجيًا على مدى أسابيع.
+- عادةً لا. الأجهزة مقترنة بالمحور أو بحساب المنزل وليس بالهاتف: تثبّت التطبيق على الهاتف الجديد وتسجّل الدخول من جديد. مع Home Assistant تمنح أيضًا أذونات الموقع والإشعارات مرة أخرى وتحذف إدخال الهاتف القديم؛ أما الانتقال بين iPhone وAndroid فقد يتطلب إعادة إعداد الأجهزة.
+- إذا انتقلت من Alexa إلى Google Home أو Apple Home، هل أحتفظ بأجهزتي؟
+- غالبًا نعم، لكن لا شيء ينتقل من تلقاء نفسه. يمكن مشاركة جهاز Matter من تطبيق إلى آخر برمز إعداد. أما الأجهزة الأخرى فتعمل فقط إذا دعمت المنصة الجديدة علامتها بعد ربط الحساب من جديد. وتحتاج الغرف والإجراءات إلى إعداد جديد.
+- سأترك Alexa إلى HomePod mini 2: كيف أنقل أجهزتي؟
+- HomePod mini 2 (أُعلن عنه في أكتوبر 2026) مكبر صوت لمنصة Apple Home، لذا يجب أن تدعم الأجهزة Apple Home أو Matter. أضف أجهزة Matter برمز من تطبيقها الحالي، ثم أعد بناء المشاهد والأتمتة في تطبيق المنزل. ويستطيع Home Assistant إيصال أجهزة أخرى إلى Apple Home عبر HomeKit Bridge. ويبقى Siri مساعدًا تابع
+- هل تنتقل الإجراءات الروتينية تلقائيًا إلى مركز أو مساعد جديد؟
+- لا تعتمد على ذلك. دوّن كل إجراء وأعد بناءه في النظام الجديد واختبره ثم عطّل القديم.
+- هل يمكنني الاستمرار في استخدام Alexa أثناء الانتقال إلى Home Assistant؟
+- نعم. يستطيع Home Assistant إتاحة الأجهزة لـ Alexa إما عبر خدمة Home Assistant Link المدفوعة (Home Assistant Cloud سابقًا) أو عبر skill تبنيها بنفسك وتتطلب جهدًا كبيرًا. وتمر الأوامر الصوتية عبر Amazon، فهي جسر مؤقت لا الهدف المحلي.
+- [Home Assistant: تكامل Matter (بالإنجليزية)](https://www.home-assistant.io/integrations/matter/)
+- [Home Assistant: ‏Z-Wave (بالإنجليزية)](https://www.home-assistant.io/docs/z-wave/)
+- [Home Assistant: تكامل Philips Hue (بالإنجليزية)](https://www.home-assistant.io/integrations/hue/)
+- [Home Assistant: مهارة Alexa Smart Home (بالإنجليزية)](https://www.home-assistant.io/integrations/alexa.smart_home/)
+- [Home Assistant: ‏HomeKit Bridge (بالإنجليزية)](https://www.home-assistant.io/integrations/homekit/)
+- [ملاحظات إصدار Home Assistant 2026.12 (بالإنجليزية)](https://www.home-assistant.io/blog/2026/12/02/release-202612/)
+- [تطبيق Companion: البدء (بالإنجليزية)](https://companion.home-assistant.io/docs/getting_started/)
+- [Apple: إقران ملحقات Matter (بالإنجليزية)](https://support.apple.com/en-us/102135)
+- [Apple: الإعلان عن HomePod mini 2 (بالإنجليزية)](https://www.apple.com/newsroom/2026/10/apple-announces-the-next-generation-of-homepod-mini/)
+- [Amazon: إدارة تسجيلات Alexa الصوتية (بالإنجليزية)](https://www.amazon.com/gp/help/customer/display.html?nodeId=GHXNJNLTRWCTBBGW)
+- [مقارنة منظومات المنزل الذكي](/ar/smart-home/smart-home-ecosystems-compared) — اختر المنصة التي ستنتقل إليها
+- Alexa zu Home Assistant migrieren: lokal steuern (2026)
+- Von Alexa oder Google zu Home Assistant wechseln: Geräte behalten, Routinen neu anlegen, lokale Sprachsteuerung einrichten. Schritt für Schritt.
+- Von Alexa/Google zu einem lokalen Smart Home wechseln: Cloud-Abhängigkeiten prüfen, Geräte neu koppeln oder ersetzen, zu Home Assistant wechseln, lokale Sprachsteuerung hinzufügen.
+- Lokale Sprachsteuerung als Ersatz für Alexa/Google hinzufügen
+- Lokale Sprachsteuerung hinzufügen
+- Migrieren Sie zu lokal, indem Sie Cloud-Abhängigkeiten prüfen, lokal-fähige Geräte neu mit Home Assistant koppeln, nur-Cloud-Geräte ersetzen und lokale Sprachsteuerung hinzufügen.
+- Ein Matter-Gerät, das bereits in Apple Home oder Google Home eingerichtet ist, lässt sich für Home Assistant freigeben, ohne es vorher zu entfernen – siehe die [Matter-Dokumentation von Home Assistant](https://www.home-assistant.io/integrations/matter/). Die Matter-Server-App wird offiziell nur unte
+- Neu koppeln ist nicht immer nötig: Eine Philips Hue Bridge kann bleiben und über die lokal arbeitende [Hue-Integration](https://www.home-assistant.io/integrations/hue/) eingebunden werden.
+- Z-Wave-Geräte sind für eine Funkregion gebaut, und bei Endgeräten lässt sie sich nicht umstellen. Prüfen Sie die Region vor dem Weiterverwenden oder Kaufen (Importe aus den USA funken auf anderen Frequenzen) – siehe [Home Assistant zu Z-Wave](https://www.home-assistant.io/docs/z-wave/).
+- Alexa- oder Google-Routinen neu anlegen
+- **Planen Sie ein, Routinen von Hand neu anzulegen: Ein Gerät, das zu einem neuen Hub umzieht, nimmt seine Cloud-Routinen nicht mit.** Automatisierungen in Home Assistant ersetzen sie.
+- Notieren Sie vor jeder Änderung jede Routine: Auslöser, Aktionen und Uhrzeit.
+- Bauen Sie eine Routine nach der anderen als Home-Assistant-Automatisierung nach und testen Sie sie mit den echten Geräten.
+- Deaktivieren Sie die alte Routine erst, wenn die neue funktioniert; löschen Sie sie später.
+- Wenn Sie Alexa stilllegen, löschen Sie zuerst den Sprachverlauf: in der Alexa-App unter Alexa-Datenschutz – siehe [Amazon-Hilfe (englisch)](https://www.amazon.com/gp/help/customer/display.html?nodeId=GHXNJNLTRWCTBBGW).
+- Lokale Sprachsteuerung hinzufügen
+- **Ersetzen Sie die Cloud-Sprachsteuerung durch einen lokalen Assistenten, damit Sie freihändige Steuerung ohne die Cloud behalten.** Das ist der letzte Schritt einer vollständigen Migration.
+- Apple Home: Matter-Kopplungen werden über den iCloud-Schlüsselbund synchronisiert, melden Sie sich daher mit demselben Apple-Account an; ein iPhone 15 Pro oder neuer kann Thread-Zubehör auch ohne Hub steuern, empfohlen bleibt aber ein Home-Hub wie HomePod mini oder Apple TV – siehe [Apple: Matter-Zu
+- Viele davon, ja. Geräte mit Zigbee, Z-Wave, Matter oder einer lokalen WLAN-API lassen sich neu mit einem lokalen Hub wie Home Assistant koppeln. Nur Geräte, die ausschließlich über die Cloud laufen, und für die Grundsteuerung ein Hersteller-Konto verlangen, müssen mit der Zeit ersetzt werden.
+- Das hängt von der Größe Ihres Setups ab, aber Raum für Raum zu migrieren verteilt die Arbeit und vermeidet Ausfälle. Grob geschätzt lassen sich bei kleinen Setups der Kern-Hub und ein paar Räume an einem Wochenende umziehen; die Nur-Cloud-Geräte ersetzen Sie dann über Wochen schrittweise.
+- Von Alexa zu Google wechseln: Kann ich meine Smart-Home-Geräte behalten?
+- Oft ja, aber nichts zieht von selbst um. Ein Matter-Gerät lässt sich mit einem Einrichtungscode von einer App für eine andere freigeben, etwa für Google Home oder Apple Home. Andere Geräte funktionieren nur, wenn die neue Plattform die Marke unterstützt und Sie das Konto erneut verknüpfen. Räume und
+- Ich wechsle von Alexa zum HomePod mini 2: Wie übertrage ich meine Geräte?
+- Der HomePod mini 2 (im Oktober 2026 vorgestellt, 169 € in Deutschland) ist ein Lautsprecher für Apple Home. Die Geräte müssen also Apple Home oder Matter unterstützen. Fügen Sie Matter-Geräte mit einem Code aus der bisherigen App hinzu und bauen Sie Szenen und Automationen in der Home-App neu. Ander
+- Wie übertrage ich Einstellungen und Routinen auf einen neuen Smart Speaker?
+- Rechnen Sie nicht mit einer automatischen Übernahme. Notieren Sie jede Routine, legen Sie sie im neuen System an, testen Sie sie und schalten Sie erst dann die alte ab.
+- Kann ich Alexa während der Umstellung auf Home Assistant weiter nutzen?
+- Ja. Home Assistant kann Geräte für Alexa freigeben, entweder über den kostenpflichtigen Dienst Home Assistant Link (früher Home Assistant Cloud) oder über einen selbst gebauten Skill, der erheblichen Aufwand bedeutet. Sprachbefehle laufen dabei weiter über Amazon: Das ist eine Brücke, nicht das loka
+- [Home Assistant: Matter-Integration (englisch)](https://www.home-assistant.io/integrations/matter/)
+- [Home Assistant: Z-Wave (englisch)](https://www.home-assistant.io/docs/z-wave/)
+- [Home Assistant: Philips-Hue-Integration (englisch)](https://www.home-assistant.io/integrations/hue/)
+- [Home Assistant: Alexa Smart Home Skill (englisch)](https://www.home-assistant.io/integrations/alexa.smart_home/)
+- [Home Assistant: HomeKit Bridge (englisch)](https://www.home-assistant.io/integrations/homekit/)
+- [Home Assistant 2026.12, Versionshinweise (englisch)](https://www.home-assistant.io/blog/2026/12/02/release-202612/)
+- [Companion-App: erste Schritte (englisch)](https://companion.home-assistant.io/docs/getting_started/)
+- [Apple: Matter-Zubehör koppeln (englisch)](https://support.apple.com/en-us/102135)
+- [Apple: Vorstellung des HomePod mini 2](https://www.apple.com/de/newsroom/2026/10/apple-announces-the-next-generation-of-homepod-mini/)
+- [Amazon: Alexa-Sprachaufzeichnungen verwalten (englisch)](https://www.amazon.com/gp/help/customer/display.html?nodeId=GHXNJNLTRWCTBBGW)
+- [Smart-Home-Ökosysteme im Vergleich](/de/smart-home/smart-home-ecosystems-compared) – die Zielplattform wählen
+- Migra de Alexa o Google a Home Assistant: audita las dependencias de la nube, conserva tus dispositivos, rehaz las rutinas y añade voz local.
+- Un dispositivo Matter ya configurado en Apple Home o Google Home puede compartirse con Home Assistant sin quitarlo antes; consulta la [documentación de Matter de Home Assistant](https://www.home-assistant.io/integrations/matter/). La app Matter Server solo tiene soporte oficial en Home Assistant OS.
+- No siempre hay que volver a emparejar: un puente Philips Hue puede quedarse y conectarse mediante la [integración de Hue](https://www.home-assistant.io/integrations/hue/), que funciona en local.
+- Los dispositivos Z-Wave se fabrican para una región de radio que no se puede cambiar en ellos, así que comprueba la región antes de reutilizarlos o comprarlos; consulta [Home Assistant sobre Z-Wave](https://www.home-assistant.io/docs/z-wave/).
+- Vuelve a crear tus rutinas de Alexa o Google
+- **Cuenta con rehacer las rutinas a mano: un dispositivo que pasa a un hub nuevo no se lleva sus rutinas en la nube.** Las automatizaciones de Home Assistant las sustituyen.
+- Antes de cambiar nada, anota cada rutina: qué la activa, qué hace y a qué hora.
+- Recrea las rutinas una a una como automatizaciones de Home Assistant y pruébalas con los dispositivos reales.
+- Desactiva la rutina antigua solo cuando la nueva funcione; bórrala más tarde.
+- Si vas a abandonar Alexa, borra antes el historial de voz en el apartado de privacidad de la app; consulta la [ayuda de Amazon (en inglés)](https://www.amazon.com/gp/help/customer/display.html?nodeId=GHXNJNLTRWCTBBGW).
+- Apple Home: los emparejamientos Matter se sincronizan mediante el llavero de iCloud, así que inicia sesión con la misma cuenta de Apple; un iPhone 15 Pro o posterior puede controlar accesorios Thread sin hub, aunque lo recomendable sigue siendo un hub doméstico como un HomePod mini o Apple TV; consu
+- Varía con el tamaño de tu configuración, pero migrar habitación por habitación reparte el trabajo y evita caídas. Como estimación aproximada, en una instalación pequeña el hub principal y unas pocas habitaciones caben en un fin de semana, y luego puedes reemplazar los dispositivos solo-nube de forma
+- Si cambio de Alexa a Google Home o Apple Home, ¿puedo conservar mis dispositivos?
+- A menudo sí, pero nada se traslada solo. Un dispositivo Matter se puede compartir de una app a otra con un código de configuración. Los demás solo funcionan si la nueva plataforma admite su marca, tras vincular de nuevo la cuenta. Habitaciones y rutinas hay que crearlas otra vez.
+- Dejo Alexa por un HomePod mini 2: ¿cómo paso mis dispositivos?
+- El HomePod mini 2 (anunciado en octubre de 2026, 169 € en España) es un altavoz de Apple Home, así que los dispositivos deben ser compatibles con Apple Home o Matter. Añade los de Matter con un código desde su app actual y vuelve a crear escenas y automatizaciones en la app Casa. Home Assistant pued
+- ¿Se transfieren las rutinas automáticamente a un hub o asistente nuevo?
+- No cuentes con ello. Anota cada rutina, créala en el sistema nuevo, pruébala y solo entonces desactiva la antigua.
+- ¿Puedo seguir usando Alexa mientras migro a Home Assistant?
+- Sí. Home Assistant puede exponer dispositivos a Alexa mediante el servicio de pago Home Assistant Link (antes Home Assistant Cloud) o con una skill propia, que exige bastante trabajo. Las órdenes de voz siguen pasando por Amazon: es un puente, no el destino local.
+- [Home Assistant: integración Matter (en inglés)](https://www.home-assistant.io/integrations/matter/)
+- [Home Assistant: Z-Wave (en inglés)](https://www.home-assistant.io/docs/z-wave/)
+- [Home Assistant: integración Philips Hue (en inglés)](https://www.home-assistant.io/integrations/hue/)
+- [Home Assistant: skill Alexa Smart Home (en inglés)](https://www.home-assistant.io/integrations/alexa.smart_home/)
+- [Home Assistant: HomeKit Bridge (en inglés)](https://www.home-assistant.io/integrations/homekit/)
+- [Home Assistant 2026.12, notas de la versión (en inglés)](https://www.home-assistant.io/blog/2026/12/02/release-202612/)
+- [App Companion: primeros pasos (en inglés)](https://companion.home-assistant.io/docs/getting_started/)
+- [Apple: emparejar accesorios Matter (en inglés)](https://support.apple.com/en-us/102135)
+- [Apple: anuncio del HomePod mini 2](https://www.apple.com/es/newsroom/2026/10/apple-announces-the-next-generation-of-homepod-mini/)
+- [Amazon: gestionar las grabaciones de voz de Alexa (en inglés)](https://www.amazon.com/gp/help/customer/display.html?nodeId=GHXNJNLTRWCTBBGW)
+- [Ecosistemas de smart home comparados](/es/smart-home/smart-home-ecosystems-compared) — elige la plataforma de destino
+- Alexa에서 Home Assistant로 이전하기 (2026)
+- Apple 홈이나 Google Home에 등록한 Matter 기기는 먼저 삭제하지 않고도 Home Assistant와 공유할 수 있습니다. [Home Assistant Matter 문서](https://www.home-assistant.io/integrations/matter/)를 참조하십시오. Matter Server 앱은 Home Assistant OS에서만 공식 지원됩니다.
+- 재페어링이 항상 필요한 것은 아닙니다. Philips Hue 브리지는 그대로 두고 로컬로 작동하는 [Hue 통합](https://www.home-assistant.io/integrations/hue/)으로 연결할 수 있습니다.
+- Z-Wave 기기는 지역별 무선 주파수용으로 제작되며 말단 기기는 바꿀 수 없습니다. 재사용하거나 구매하기 전에 지역을 확인하십시오. [Home Assistant의 Z-Wave 설명](https://www.home-assistant.io/docs/z-wave/)을 참조하십시오.
+- 국내에서 Zigbee·Z-Wave 동글 같은 무선기기를 구매할 때는 전파법에 따른 적합성평가(KC) 표시를 확인하십시오. 다만 판매 목적 없이 개인이 사용하려고 반입하는 1대는 면제 대상입니다([전파법 시행령 별표 6의2](https://www.law.go.kr/flDownload.do?gubun=&flSeq=107844923&bylClsCd=110201), [국립전파연구원 안내](https://www.rra.go.kr/ko/license/A_a_about.do)).
+- SwitchBot 기기 상당수는 Home Assistant의 [SwitchBot Bluetooth 통합](https://www.home-assistant.io/integrations/switchbot/)으로 Bluetooth 범위 안에서는 허브 없이 로컬 연결할 수 있습니다.
+- Alexa 또는 Google 루틴 다시 만들기
+- **루틴은 직접 다시 만든다고 계획하십시오. 기기를 새 허브로 옮겨도 클라우드의 루틴은 따라오지 않습니다.** Home Assistant 자동화가 이를 대신합니다.
+- 변경하기 전에 각 루틴의 실행 조건, 동작, 시간을 적어 두십시오.
+- Home Assistant 자동화로 하나씩 다시 만들고 실제 기기로 시험하십시오.
+- 새 자동화가 작동하는 것을 확인한 뒤에 이전 루틴을 끄고, 삭제는 나중에 하십시오.
+- 안전 관련 자동화는 로컬 허브에서 결정론적으로 유지하십시오.
+- Alexa를 정리한다면 먼저 앱의 개인정보 설정에서 음성 기록을 삭제하십시오([Amazon 도움말(영문)](https://www.amazon.com/gp/help/customer/display.html?nodeId=GHXNJNLTRWCTBBGW)).
+- Apple 홈: Matter 페어링은 iCloud 키체인으로 동기화되므로 같은 Apple 계정으로 로그인하세요. iPhone 15 Pro 이상은 허브 없이도 Thread 액세서리를 제어할 수 있지만, HomePod mini나 Apple TV 같은 홈 허브를 두는 것이 권장됩니다. [Apple: Matter 액세서리 페어링 및 관리](https://support.apple.com/en-us/102135)를 참고하세요.
+- 설정 규모에 따라 다르지만, 방 단위로 이전하면 작업이 분산되어 다운타임을 피할 수 있습니다. 대략적인 추정으로, 소규모 구성은 메인 허브와 몇 개의 방을 주말에 이전할 수 있고, 이후 몇 주에 걸쳐 클라우드 전용 기기를 점진적으로 교체합니다.
+- Alexa에서 Google Home이나 Apple 홈으로 바꾸면 기기를 계속 쓸 수 있습니까?
+- 대체로 가능하지만 자동으로 옮겨지지는 않습니다. Matter 기기는 설정 코드로 앱 간에 공유할 수 있습니다. 그 밖의 기기는 새 플랫폼이 해당 브랜드를 지원해야 하며 계정을 다시 연결해야 합니다. 방과 루틴은 새로 설정합니다.
+- Alexa를 떠나 HomePod mini 2를 쓰려고 합니다. 기기는 어떻게 옮깁니까?
+- HomePod mini 2(2026년 10월 발표)는 Apple 홈용 스피커이므로 기기가 Apple 홈이나 Matter를 지원해야 합니다. Matter 기기는 현재 앱에서 받은 코드로 추가하고, 장면과 자동화는 홈 앱에서 다시 만드십시오. 그 밖의 기기는 Home Assistant의 HomeKit Bridge로 Apple 홈에 연결할 수 있습니다. Siri는 제조사 어시스턴트이며 로컬 어시스턴트가 아닙니다.
+- 루틴은 새 허브나 어시스턴트로 자동 이전됩니까?
+- 자동 이전을 기대하지 마십시오. 각 루틴을 적어 두고 새 시스템에서 다시 만들어 시험한 뒤 이전 것을 끄십시오.
+- Home Assistant로 이전하는 동안 Alexa를 계속 쓸 수 있습니까?
+- 가능합니다. 유료 서비스인 Home Assistant Link(이전 명칭 Home Assistant Cloud)나 손이 많이 가는 자체 제작 스킬로 기기를 Alexa에 공개할 수 있습니다. 음성 명령은 여전히 Amazon을 거치므로 임시 연결일 뿐 로컬 최종 상태는 아닙니다.
+- [Home Assistant: Matter 통합(영문)](https://www.home-assistant.io/integrations/matter/)
+- [Home Assistant: Z-Wave(영문)](https://www.home-assistant.io/docs/z-wave/)
+- [Home Assistant: Philips Hue 통합(영문)](https://www.home-assistant.io/integrations/hue/)
+- [Home Assistant: Alexa Smart Home 스킬(영문)](https://www.home-assistant.io/integrations/alexa.smart_home/)
+- [Home Assistant: HomeKit Bridge(영문)](https://www.home-assistant.io/integrations/homekit/)
+- [Home Assistant: SwitchBot Bluetooth 통합(영문)](https://www.home-assistant.io/integrations/switchbot/)
+- [Home Assistant 2026.12 릴리스 노트(영문)](https://www.home-assistant.io/blog/2026/12/02/release-202612/)
+- [국립전파연구원: 적합성평가 제도](https://www.rra.go.kr/ko/license/A_a_about.do)
+- [Companion 앱: 시작하기(영문)](https://companion.home-assistant.io/docs/getting_started/)
+- [Apple: Matter 액세서리 페어링(영문)](https://support.apple.com/en-us/102135)
+- [Apple: HomePod mini 2 발표(영문)](https://www.apple.com/newsroom/2026/10/apple-announces-the-next-generation-of-homepod-mini/)
+- [Amazon: Alexa 음성 녹음 관리(영문)](https://www.amazon.com/gp/help/customer/display.html?nodeId=GHXNJNLTRWCTBBGW)
+- [스마트홈 생태계 비교](/ko/smart-home/smart-home-ecosystems-compared) — 옮겨 갈 플랫폼 고르기
+- Quitter Alexa : transférez vos appareils vers Home Assistant, recréez les routines et ajoutez une commande vocale locale. Guide complet pas à pas.
+- **Migrez en auditant vos dépendances cloud, en passant les appareils à capacité locale vers Home Assistant (réappairage ou remplacement) et en remplaçant Alexa ou Google par un assistant vocal local.** Procédez pièce par pièce pour que la maison continue de fonctionner.
+- Un appareil Matter déjà installé dans Apple Maison ou Google Home peut être partagé avec Home Assistant sans être retiré au préalable — voir la [documentation Matter de Home Assistant](https://www.home-assistant.io/integrations/matter/). L\'application Matter Server n\'est officiellement prise en ch
+- Le réappairage n\'est pas toujours nécessaire : un pont Philips Hue peut rester en place et se connecter par l\'[intégration Hue](https://www.home-assistant.io/integrations/hue/), qui fonctionne en local.
+- Les appareils Z-Wave sont conçus pour une région radio, non modifiable sur les périphériques : vérifiez la région avant d\'en réutiliser ou d\'en acheter — voir [Home Assistant et Z-Wave](https://www.home-assistant.io/docs/z-wave/).
+- Recréer vos routines Alexa ou Google
+- **Prévoyez de recréer vos routines à la main : un appareil qui passe sur un nouveau hub n\'emporte pas ses routines cloud.** Les automatisations Home Assistant les remplacent.
+- Avant toute modification, notez chaque routine : déclencheur, actions et horaire.
+- Recréez les routines une par une sous forme d\'automatisations Home Assistant et testez-les avec les vrais appareils.
+- Désactivez l\'ancienne routine seulement quand la nouvelle fonctionne ; supprimez-la plus tard.
+- Si vous arrêtez Alexa, effacez d\'abord l\'historique vocal, dans la rubrique de confidentialité d\'Alexa de l\'application — voir l\'[aide Amazon (en anglais)](https://www.amazon.com/gp/help/customer/display.html?nodeId=GHXNJNLTRWCTBBGW).
+- Apple Maison : les appairages Matter se synchronisent via le Trousseau iCloud ; connectez-vous donc avec le même compte Apple ; un iPhone 15 Pro ou plus récent peut piloter des accessoires Thread sans hub, mais un hub domestique comme un HomePod mini ou une Apple TV reste recommandé — voir [Apple : 
+- Cela varie avec la taille de votre installation, mais migrer pièce par pièce répartit le travail et évite les coupures. À titre indicatif, une petite installation peut déplacer son hub principal et quelques pièces en un week-end, puis les appareils tout-cloud se remplacent progressivement sur des se
+- Passer d\'Alexa à un autre assistant vocal, est-ce compliqué ?
+- Pas forcément, mais rien ne se transfère tout seul. Un appareil Matter se partage d\'une application à une autre avec un code de configuration. Les autres ne fonctionnent que si la nouvelle plateforme prend en charge leur marque, après avoir relié de nouveau le compte. Pièces et routines sont à recr
+- Je quitte Alexa : comment transférer mes appareils vers le HomePod mini 2 ?
+- Le HomePod mini 2 (annoncé en octobre 2026, 169 € en France) est une enceinte Apple Maison : les appareils doivent être compatibles Apple Maison ou Matter. Ajoutez les appareils Matter avec un code issu de leur application actuelle, puis recréez scènes et automatisations dans l\'app Maison. Home Ass
+- Comment passer d\'un ancien assistant vocal à un nouveau sans tout reconfigurer ?
+- Une partie est à refaire. Gardez le même hub, comme Home Assistant, pour les appareils et les automatisations : l\'assistant vocal devient alors une couche qu\'on peut changer. Les routines créées chez le fabricant sont à recréer.
+- Puis-je continuer à utiliser Alexa pendant la migration vers Home Assistant ?
+- Oui. Home Assistant peut exposer des appareils à Alexa, soit via le service payant Home Assistant Link (ex-Home Assistant Cloud), soit via une skill à créer soi-même, qui demande beaucoup de travail. Les commandes vocales passent toujours par Amazon : c\'est une passerelle, pas l\'objectif local.
+- [Home Assistant : intégration Matter (en anglais)](https://www.home-assistant.io/integrations/matter/)
+- [Home Assistant : Z-Wave (en anglais)](https://www.home-assistant.io/docs/z-wave/)
+- [Home Assistant : intégration Philips Hue (en anglais)](https://www.home-assistant.io/integrations/hue/)
+- [Home Assistant : skill Alexa Smart Home (en anglais)](https://www.home-assistant.io/integrations/alexa.smart_home/)
+- [Home Assistant : HomeKit Bridge (en anglais)](https://www.home-assistant.io/integrations/homekit/)
+- [Home Assistant 2026.12, notes de version (en anglais)](https://www.home-assistant.io/blog/2026/12/02/release-202612/)
+- [Application Companion : premiers pas (en anglais)](https://companion.home-assistant.io/docs/getting_started/)
+- [Apple : appairer des accessoires Matter (en anglais)](https://support.apple.com/en-us/102135)
+- [Apple : annonce du HomePod mini 2](https://www.apple.com/fr/newsroom/2026/10/apple-announces-the-next-generation-of-homepod-mini/)
+- [Amazon : gérer les enregistrements vocaux Alexa (en anglais)](https://www.amazon.com/gp/help/customer/display.html?nodeId=GHXNJNLTRWCTBBGW)
+- [Les écosystèmes domotiques comparés](/fr/smart-home/smart-home-ecosystems-compared) — choisir la plateforme d\'arrivée
+- Alexa→Home Assistant移行ガイド（2026）
+- クラウドのスマートホームからローカル制御へ移行するとは、クラウド依存を棚卸しし、機器をローカルハブへ移し、クラウドアシスタントの利用をやめることです。本ステップバイステップのガイドは、棚卸しの方法、どの機器がローカル化できるか、交換と再ペアリングのどちらにすべきか、Home Assistant への移行方法、そして Alexa や Google の代わりにローカル音声アシスタントを追加する方法を示します。
+- Alexa や Google から Home Assistant へ移る手順：クラウド依存の棚卸し、使える機器の引き継ぎ、定型アクションの作り直し、ローカル音声の追加を解説します。
+- **クラウド依存を棚卸しし、ローカル対応機器を Home Assistant へ移し（可能なら再ペアリング、無理なら交換）、Alexa や Google をローカル音声アシスタントに置き換えることで移行します。** 家が一貫して機能し続けるよう、部屋ごとに進めましょう。
+- 機器とそのうちどれがクラウドに依存するかを一覧にし、ローカル対応機器（Zigbee、Z-Wave、Matter、ローカル Wi-Fi）を再ペアリングして Home Assistant へ移し、クラウド専用機器を時間をかけて交換し、ローカル音声アシスタントを追加して Alexa や Google の利用をやめます。部屋ごとに、段階的に移行しましょう。
+- ローカル音声アシスタントを追加して Alexa/Google の利用をやめる
+- Apple ホームや Google Home に登録済みの Matter 機器は、削除せずに Home Assistant へ共有できます。[Home Assistant の Matter ドキュメント](https://www.home-assistant.io/integrations/matter/)を参照してください。Matter Server アプリの公式サポートは Home Assistant OS のみです。
+- 再ペアリングが不要な場合もあります。Philips Hue ブリッジはそのまま残し、ローカルで動く [Hue 連携](https://www.home-assistant.io/integrations/hue/)で接続できます。
+- Z-Wave 機器は地域ごとの無線周波数向けに作られ、端末側は変更できません。流用や購入の前に対応地域を確認してください。[Home Assistant の Z-Wave 解説](https://www.home-assistant.io/docs/z-wave/)を参照。
+- 日本の場合、Zigbee や Z-Wave のドングルなど無線機器は技適マークを確認してから購入してください。マークのない機器は使用すると電波法違反になる場合があります（[総務省の Q&A](https://www.tele.soumu.go.jp/j/adm/monitoring/summary/qa/giteki_mark/)）。
+- SwitchBot 機器の多くは Home Assistant の [SwitchBot Bluetooth 連携](https://www.home-assistant.io/integrations/switchbot/)でBluetooth の届く範囲であればハブなしにローカル接続できます。一方、公式の [Nature Remo 連携](https://www.home-assistant.io/integrations/nature_remo/)は Nature のクラウド API を使うため、完全なローカル制御にはなりません。
+- クラウドサービスの利用をやめる前に、すべてがオフラインで動くことを確認します。
+- Alexa・Google の定型アクションを作り直す
+- **定型アクション（ルーティン）は手作業で作り直す前提で計画してください。機器を新しいハブへ移しても、クラウド上の定型アクションは一緒に移りません。** Home Assistant のオートメーションで置き換えます。
+- 何かを変える前に、各定型アクションのきっかけ、動作、時刻を書き出します。
+- Home Assistant のオートメーションとして一つずつ作り直し、実際の機器で確かめます。
+- 新しいほうが動くことを確認してから古いものを無効にし、削除は後で行います。
+- **ローカル制御とローカル音声アシスタントが動いたら、クラウドアシスタントとアカウントの利用をやめましょう。** 移行中も音声制御を保つため、これは最後に行います。
+- Alexa をやめる場合は、先にアプリのプライバシー設定で音声履歴を削除してください（[Amazon ヘルプ（英語）](https://www.amazon.com/gp/help/customer/display.html?nodeId=GHXNJNLTRWCTBBGW)）。
+- Apple ホーム：Matter のペアリングは iCloud キーチェーンで同期されるため、同じ Apple アカウントでサインインします。iPhone 15 Pro 以降はハブがなくても Thread アクセサリを操作できますが、HomePod mini や Apple TV などのホームハブの利用が推奨されます。[Apple：Matter アクセサリのペアリングと管理](https://support.apple.com/en-us/102135)を参照してください。
+- 構成の規模によりますが、部屋ごとに移行すれば作業が分散し、ダウンタイムを避けられます。目安として、小規模な構成なら中心となるハブと数部屋は週末に移せます。その後クラウド専用機器を数週間かけて段階的に交換します。
+- いいえ、クラウドのものの利用をやめる前にローカル音声アシスタントを追加すれば失いません。Assist、Whisper、Piper のローカルスタック（任意でローカル LLM を加える）が、クラウドなしのハンズフリー制御で Alexa や Google を置き換えます。
+- Alexa から Google Home や Apple ホームに乗り換える場合、機器はそのまま使えますか？
+- 使えることは多いですが、自動では移りません。Matter 機器はセットアップコードでアプリ間の共有ができます。その他の機器は、新しいプラットフォームがそのメーカーに対応していれば、アカウントを再連携して使います。部屋と定型アクションは作り直しです。
+- Alexa をやめて HomePod mini 2 にします。機器はどう移しますか？
+- HomePod mini 2（2026年10月発表、日本では24,800円）は Apple ホーム向けのスピーカーです。機器は Apple ホームか Matter に対応している必要があります。Matter 機器は現在のアプリで発行したコードで追加し、シーンとオートメーションをホームアプリで作り直します。その他の機器は Home Assistant の HomeKit Bridge で Apple ホームに出せます。Siri はメーカーのアシスタントで、ローカルではありません。
+- 定型アクションは新しいハブやアシスタントに自動で引き継がれますか？
+- 引き継がれる前提にしないでください。内容を書き出し、新しい環境で作り直して確認してから、古いものを無効にします。
+- Home Assistant への移行中も Alexa は使えますか？連携できますか？
+- 使えます。Home Assistant は、有料の Home Assistant Link（旧 Home Assistant Cloud）か、手間のかかる自作スキルで機器を Alexa に公開できます。音声は引き続き Amazon を経由するため、移行中のつなぎと考えてください。
+- [Home Assistant：Matter 連携（英語）](https://www.home-assistant.io/integrations/matter/)
+- [Home Assistant：Z-Wave（英語）](https://www.home-assistant.io/docs/z-wave/)
+- [Home Assistant：Philips Hue 連携（英語）](https://www.home-assistant.io/integrations/hue/)
+- [Home Assistant：Alexa Smart Home スキル（英語）](https://www.home-assistant.io/integrations/alexa.smart_home/)
+- [Home Assistant：HomeKit Bridge（英語）](https://www.home-assistant.io/integrations/homekit/)
+- [Home Assistant：SwitchBot Bluetooth 連携（英語）](https://www.home-assistant.io/integrations/switchbot/)
+- [Home Assistant：Nature Remo 連携（英語）](https://www.home-assistant.io/integrations/nature_remo/)
+- [Home Assistant 2026.12 リリースノート（英語）](https://www.home-assistant.io/blog/2026/12/02/release-202612/)
+- [総務省：技適マークの Q&A](https://www.tele.soumu.go.jp/j/adm/monitoring/summary/qa/giteki_mark/)
+- [Companion アプリ：はじめに（英語）](https://companion.home-assistant.io/docs/getting_started/)
+- [Apple：Matter アクセサリのペアリング（英語）](https://support.apple.com/en-us/102135)
+- [Apple：HomePod mini 2 の発表](https://www.apple.com/jp/newsroom/2026/10/apple-announces-the-next-generation-of-homepod-mini/)
+- [Amazon：Alexa の音声録音の管理（英語）](https://www.amazon.com/gp/help/customer/display.html?nodeId=GHXNJNLTRWCTBBGW)
+- [スマートホームのエコシステム比較](/ja/smart-home/smart-home-ecosystems-compared) — 移行先を選ぶ
+- Migrar da Alexa para Home Assistant: Controle Local (2026)
+- **Migre auditando as dependências da nuvem, levando os dispositivos com capacidade local para o Home Assistant (repareando ou substituindo) e trocando a Alexa ou o Google por um assistente de voz local.** Faça isso cômodo por cômodo para a casa continuar funcionando.
+- Um dispositivo Matter já configurado no Apple Casa ou no Google Home pode ser compartilhado com o Home Assistant sem ser removido antes — veja a [documentação de Matter do Home Assistant](https://www.home-assistant.io/integrations/matter/). O app Matter Server só tem suporte oficial no Home Assistan
+- Nem sempre é preciso parear de novo: uma ponte Philips Hue pode continuar e se conectar pela [integração Hue](https://www.home-assistant.io/integrations/hue/), que funciona localmente.
+- Dispositivos Z-Wave são feitos para uma região de rádio que não pode ser trocada neles, então confira a região antes de reaproveitar ou comprar — veja [Home Assistant sobre Z-Wave](https://www.home-assistant.io/docs/z-wave/).
+- Recrie suas rotinas da Alexa ou do Google
+- **Conte com refazer as rotinas à mão: um dispositivo que passa para um hub novo não leva junto as rotinas da nuvem.** As automações do Home Assistant as substituem.
+- Antes de mudar qualquer coisa, anote cada rotina: o que a dispara, o que faz e em que horário.
+- Recrie uma rotina por vez como automação do Home Assistant e teste com os dispositivos reais.
+- Desative a rotina antiga só depois que a nova funcionar; apague mais tarde.
+- Se for desativar a Alexa, apague antes o histórico de voz na área de privacidade do app — veja a [ajuda da Amazon (em inglês)](https://www.amazon.com/gp/help/customer/display.html?nodeId=GHXNJNLTRWCTBBGW).
+- Apple Casa: os pareamentos Matter são sincronizados pelo Chaveiro do iCloud, então entre com a mesma conta Apple; um iPhone 15 Pro ou mais novo controla acessórios Thread sem hub, mas o recomendado continua sendo um hub residencial, como um HomePod mini ou Apple TV — veja [Apple: parear e gerenciar 
+- Varia com o tamanho da sua configuração, mas migrar cômodo por cômodo distribui o trabalho e evita interrupções. Como estimativa aproximada, numa instalação pequena o hub principal e alguns cômodos cabem em um fim de semana, e depois você substitui os dispositivos só-nuvem gradualmente ao longo de s
+- Se eu trocar a Alexa pelo Google Home ou Apple Casa, posso manter meus dispositivos?
+- Muitas vezes sim, mas nada migra sozinho. Um dispositivo Matter pode ser compartilhado de um app para outro com um código de configuração. Os demais só funcionam se a nova plataforma suportar a marca, depois de vincular a conta de novo. Cômodos e rotinas precisam ser refeitos.
+- Vou trocar a Alexa por um HomePod mini 2: como passo meus dispositivos?
+- O HomePod mini 2 (anunciado em outubro de 2026) é uma caixa de som do Apple Casa, então os dispositivos precisam ser compatíveis com Apple Casa ou Matter. Adicione os de Matter com um código do app atual e recrie cenas e automações no app Casa. O Home Assistant pode levar outros dispositivos ao Appl
+- As rotinas são transferidas automaticamente para um hub ou assistente novo?
+- Não conte com isso. Anote cada rotina, recrie no sistema novo, teste e só então desative a antiga.
+- Posso continuar usando a Alexa enquanto migro para o Home Assistant?
+- Sim. O Home Assistant pode expor dispositivos à Alexa pelo serviço pago Home Assistant Link (antes Home Assistant Cloud) ou por uma skill própria, que dá bastante trabalho. Os comandos de voz continuam passando pela Amazon: é uma ponte, não o destino local.
+- [Home Assistant: integração Matter (em inglês)](https://www.home-assistant.io/integrations/matter/)
+- [Home Assistant: Z-Wave (em inglês)](https://www.home-assistant.io/docs/z-wave/)
+- [Home Assistant: integração Philips Hue (em inglês)](https://www.home-assistant.io/integrations/hue/)
+- [Home Assistant: skill Alexa Smart Home (em inglês)](https://www.home-assistant.io/integrations/alexa.smart_home/)
+- [Home Assistant: HomeKit Bridge (em inglês)](https://www.home-assistant.io/integrations/homekit/)
+- [Home Assistant 2026.12, notas da versão (em inglês)](https://www.home-assistant.io/blog/2026/12/02/release-202612/)
+- [App Companion: primeiros passos (em inglês)](https://companion.home-assistant.io/docs/getting_started/)
+- [Apple: parear acessórios Matter (em inglês)](https://support.apple.com/en-us/102135)
+- [Apple: anúncio do HomePod mini 2 (em inglês)](https://www.apple.com/newsroom/2026/10/apple-announces-the-next-generation-of-homepod-mini/)
+- [Amazon: gerenciar gravações de voz da Alexa (em inglês)](https://www.amazon.com/gp/help/customer/display.html?nodeId=GHXNJNLTRWCTBBGW)
+- [Ecossistemas de casa inteligente comparados](/pt/smart-home/smart-home-ecosystems-compared) — escolha a plataforma de destino
+- 从 Alexa 迁移到 Home Assistant（2026）
+- 从 Alexa 或 Google 迁移到 Home Assistant：审查云端依赖，保留可用的设备，重建日常程序，再添加本地语音控制。按房间分步进行，附常见问题解答与官方资料来源链接。
+- 已在 Apple 家庭或 Google Home 中设置好的 Matter 设备，可以直接共享给 Home Assistant，无需先删除——参见 [Home Assistant 的 Matter 文档](https://www.home-assistant.io/integrations/matter/)。Matter Server 应用仅在 Home Assistant OS 上获得官方支持。
+- 并非总要重新配对：Philips Hue 网桥可以保留，通过本地运行的 [Hue 集成](https://www.home-assistant.io/integrations/hue/)接入。
+- Z-Wave 设备按无线频段地区生产，终端设备无法切换，复用或购买前请确认地区——参见 [Home Assistant 的 Z-Wave 说明](https://www.home-assistant.io/docs/z-wave/)。
+- **请按需要手动重建日常程序来做计划：设备迁到新中枢时，云端的日常程序不会跟着走。** 用 Home Assistant 自动化来替代。
+- 在改动之前，记下每个日常程序的触发条件、动作和时间。
+- 逐个用 Home Assistant 自动化重建，并用真实设备测试。
+- 如果要停用 Alexa，请先在应用的隐私设置中删除语音历史——参见 [Amazon 帮助（英文）](https://www.amazon.com/gp/help/customer/display.html?nodeId=GHXNJNLTRWCTBBGW)。
+- Apple 家庭：Matter 配对通过 iCloud 钥匙串同步，因此请使用同一个 Apple 账户登录；iPhone 15 Pro 及更新机型即使没有中枢也能控制 Thread 配件，但仍建议使用 HomePod mini 或 Apple TV 等家庭中枢——参见[Apple：配对和管理 Matter 配件](https://support.apple.com/en-us/102135)。
+- 这取决于你配置的规模，但按房间迁移能分摊工作并避免停摆。粗略估计，小型配置可以在一个周末迁移核心中枢和几个房间，然后在数周内逐步替换仅限云端的设备。
+- 如果改用 Google Home 或 Apple 家庭，我能保留原有设备吗？
+- 多数情况下可以，但不会自动迁移。Matter 设备可用设置代码在应用之间共享。其他设备只有在新平台支持该品牌时才能使用，需要重新关联账号。房间和日常程序要重新设置。
+- 我要从 Alexa 换到 HomePod mini 2，设备怎么迁移？
+- HomePod mini 2（2026 年 10 月发布，中国大陆售价 RMB 1,099）是 Apple 家庭音箱，设备需支持 Apple 家庭或 Matter。用现有应用生成的代码添加 Matter 设备，然后在“家庭”应用中重建场景和自动化。其他设备可由 Home Assistant 通过 HomeKit Bridge 接入 Apple 家庭。Siri 仍是厂商助手，并非本地助手。
+- 不要指望自动转移。记下每个程序，在新系统中重建并测试，然后再停用旧的。
+- 迁移到 Home Assistant 期间还能继续用 Alexa 吗？
+- 可以。Home Assistant 可以通过付费的 Home Assistant Link（原 Home Assistant Cloud），或自建 skill（工作量不小），把设备开放给 Alexa。语音指令仍经由 Amazon，所以这只是过渡方案，而不是本地化的终点。
+- [Home Assistant：Matter 集成（英文）](https://www.home-assistant.io/integrations/matter/)
+- [Home Assistant：Z-Wave（英文）](https://www.home-assistant.io/docs/z-wave/)
+- [Home Assistant：Philips Hue 集成（英文）](https://www.home-assistant.io/integrations/hue/)
+- [Home Assistant：Alexa Smart Home skill（英文）](https://www.home-assistant.io/integrations/alexa.smart_home/)
+- [Home Assistant：HomeKit Bridge（英文）](https://www.home-assistant.io/integrations/homekit/)
+- [Home Assistant 2026.12 版本说明（英文）](https://www.home-assistant.io/blog/2026/12/02/release-202612/)
+- [Companion 应用：入门（英文）](https://companion.home-assistant.io/docs/getting_started/)
+- [Apple：配对 Matter 配件（英文）](https://support.apple.com/en-us/102135)
+- [Apple：HomePod mini 2 发布（中国大陆）](https://www.apple.com.cn/newsroom/2026/10/apple-announces-the-next-generation-of-homepod-mini/)
+- [Amazon：管理 Alexa 语音录音（英文）](https://www.amazon.com/gp/help/customer/display.html?nodeId=GHXNJNLTRWCTBBGW)
+- [智能家居生态系统对比](/zh/smart-home/smart-home-ecosystems-compared) — 选择要迁往的平台

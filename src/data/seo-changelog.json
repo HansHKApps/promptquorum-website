@@ -111825,5 +111825,79 @@
       "period": "2026-11-22..2026-12-19"
     },
     "deployedAt": null
+  },
+  {
+    "id": "8130520d-2027-48ba-8a6c-0b675650bacc",
+    "slug": "/smart-home/migrating-from-cloud-to-local-smart-home",
+    "date": "2026-12-19T07:45:08.189Z",
+    "fields": [
+      {
+        "field": "en.metaDescription",
+        "old": "Migrate from a cloud smart home to local control: audit dependencies, move devices to Home Assistant, retire Alexa/Google, and add local voice. Step by step.",
+        "new": "Move from Alexa or Google to Home Assistant: audit cloud dependencies, keep your devices, rebuild routines and add local voice. Step by step."
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "Alexa zu Home Assistant migrieren: lokal (2026)",
+        "new": "Alexa zu Home Assistant migrieren: lokal steuern (2026)"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Cloud-Smart-Home zu Home Assistant migrieren 2026: Abhängigkeiten prüfen, Geräte verschieben, Alexa/Google ersetzen, lokale Sprache hinzufügen.",
+        "new": "Von Alexa oder Google zu Home Assistant wechseln: Geräte behalten, Routinen neu anlegen, lokale Sprachsteuerung einrichten. Schritt für Schritt."
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Migra de smart home en la nube al control local 2026: audita dependencias, pasa a Home Assistant, retira Alexa/Google, añade voz local.",
+        "new": "Migra de Alexa o Google a Home Assistant: audita las dependencias de la nube, conserva tus dispositivos, rehaz las rutinas y añade voz local."
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "Alexa에서 Home Assistant로: 로컬 제어 이전 (2026)",
+        "new": "Alexa에서 Home Assistant로 이전하기 (2026)"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Migrez vers le contrôle local 2026 : auditez les dépendances cloud, déplacez vos appareils vers Home Assistant, retirez Alexa/Google et ajoutez la voix locale.",
+        "new": "Quitter Alexa : transférez vos appareils vers Home Assistant, recréez les routines et ajoutez une commande vocale locale. Guide complet pas à pas."
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "Alexa から Home Assistant へ移行：ローカル制御（2026）",
+        "new": "Alexa→Home Assistant移行ガイド（2026）"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "クラウドスマートホームからローカル制御へ移行する手順（2026）：クラウド依存関係の見直し、機器の Home Assistant への移行、Alexa/Google の退役、ローカル音声システムの追加。部屋ごとに段階的に進める移行方法を詳解。",
+        "new": "Alexa や Google から Home Assistant へ移る手順：クラウド依存の棚卸し、使える機器の引き継ぎ、定型アクションの作り直し、ローカル音声の追加を解説します。"
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "Migrar da Alexa para o Home Assistant: Controle Local (2026)",
+        "new": "Migrar da Alexa para Home Assistant: Controle Local (2026)"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "从 Alexa 迁移到 Home Assistant：本地控制（2026）",
+        "new": "从 Alexa 迁移到 Home Assistant（2026）"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "从云端智能家居全面迁移到本地控制（2026）：系统审查云端依赖关系、将所有设备迁移到 Home Assistant、退役 Alexa 和 Google 助手，并添加本地语音控制系统。含设备配对决策与按房间分阶段推进的详细迁移策略。",
+        "new": "从 Alexa 或 Google 迁移到 Home Assistant：审查云端依赖，保留可用的设备，重建日常程序，再添加本地语音控制。按房间分步进行，附常见问题解答与官方资料来源链接。"
+      }
+    ],
+    "reason": "batch 2 full refresh",
+    "queries": [
+      "local alexa"
+    ],
+    "baseline": {
+      "position": 13.5,
+      "impressions": 102,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-11-22..2026-12-19"
+    },
+    "deployedAt": null
   }
 ]
