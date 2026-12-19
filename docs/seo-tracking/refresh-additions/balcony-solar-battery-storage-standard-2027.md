@@ -924,3 +924,14 @@ The reason belongs to the field; the nine language blocks are parallel, so the s
 ## Copy-overlap hits reviewed
 
 - "und sofern vorhanden einem hinter demselben Wechselrichter betriebenen": wording of the statutory definition (Drucksache 21/9691), attributed in the text.
+
+## 2026-12-19 (vs origin/main)
+- Welche neuen Regeln gelten 2027 insgesamt für Balkonkraftwerke?
+- Das EEG 2027 behält die Schwellen von 2 kW Solarleistung und 800 VA Wechselrichterleistung bei und zählt neu einen Speicher hinter demselben Wechselrichter zum Steckersolargerät. Neue Geräte innerhalb dieser Schwellen erhalten keine Einspeisevergütung, sind aber auch von der 50-%-Kappung ausgenommen
+- Sind 1.200 Watt Modulleistung beim Balkonkraftwerk 2027 erlaubt?
+- Nach der EEG-Definition ja: Dort liegen die Schwellen bei 2 kW Solarleistung und 800 VA Wechselrichterleistung. Für den sicheren Anschluss ist aber zusätzlich die Vornorm DIN VDE V 0126-95 maßgebend: Mit normalem Haushaltsstecker sind bis zu 960 W Modulleistung vorgesehen, darüber bis 2.000 Wp ein s
+- [自然エネルギー財団 — 日本におけるプラグインソーラー導入への道筋](https://www.renewable-ei.org/pdfdownload/activities/REI_Japan_PlugInSolar_Roadmap_20260601.pdf) — 日本の現行制度と課題に関する政策提言（2026年6月、PDF。2026年12月19日確認）
+- 日本でも蓄電池付きのプラグインソーラーは使えますか？
+- このページのルールはドイツのもので、日本には適用されません。自然エネルギー財団の提言「日本におけるプラグインソーラー導入への道筋」（2026年6月）によると、日本には壁のコンセントへ差し込む小型ソーラーを想定した制度がまだ整っていません。現状では屋根設置型と同じように扱われ、専用の配線と有資格者（電気工事士）の工事が必要になるという整理です。これは政策提言であり、法律ではありません。蓄電池付き機器向けの日本のルールは、2026年12月19日の調査では確認できませんでした。海外向けの製品を日本のコンセントに差して使わないでください。詳しくは[日本のプラグインソーラーの現状](/ja/balcon
+- 한국의 베란다 태양광에도 이 배터리 규정이 적용됩니까?
+- 아니요. 이 글의 등록 규정, 800 VA 한도, DIN VDE 표준에 대한 설명은 독일 기준입니다. 한국의 베란다 태양광에 배터리를 추가하는 것을 다루는 공식 규정은 2026년 12월 19일 조사에서 확인하지 못했습니다. 확인하지 못했다는 것이 허용된다는 뜻은 아니므로, 설치 전에 지원 사업 운영 기관이나 한국전력에 문의하십시오. 한국의 보급 계획과 지원 현황은 [한국의 베란다 태양광](/ko/balcony-solar/balcony-solar-south-korea)에서 다룹니다.

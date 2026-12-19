@@ -380,7 +380,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro: 'Batteriespeicher sind für Balkonkraftwerke in Deutschland und der EU ein wachsendes Zubehör, aber weder vorgeschrieben noch für jeden Haushalt sinnvoll. Der Bundesrat hat die EEG-Novelle (EEG 2027) am 18. Dezember 2026 passieren lassen, die technischen Normen für Speicher sind aber noch unvollständig. Diese Seite fasst den Regelungsstand, die Preise für Zusatzspeicher und die Aussagekraft der Forschung zur Tarifarbitrage zusammen. Sie ist ein Marktüberblick, keine Kaufempfehlung und keine Rechts- oder Elektroberatung.',
     metaDescription: 'Neue Regelung 2027: Das EEG nimmt Speicher in die Steckersolar-Definition auf, die Norm schließt sie noch aus. Änderungen, Preise und wann es sich lohnt.',
     publishDate: '2026-07-18',
-    dateModified: '2026-12-18',
+    dateModified: '2026-12-19',
     readTime: '7 Min. Lesezeit',
     educationalLevel: 'Beginner',
     audience: 'Balkonkraftwerk-Käufer, die 2027 die Anschaffung eines Batteriespeichers abwägen',
@@ -535,6 +535,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             q: 'Kann mein Vermieter einen Balkonspeicher verbieten?',
             a: 'Nicht automatisch, aber Details sind offen. § 554 BGB gibt Mietern einen Anspruch auf Erlaubnis für Steckersolargeräte, sofern diese dem Vermieter nicht unzumutbar ist; das BGH-Urteil vom 25. November 2026 betraf Module, keine Speicher. Ein Bericht von drweb.de vom 17. Juli 2026 zitiert unter Berufung auf inside digital die technische Richtlinie von Vonovia mit einem Verbot von Batteriespeichern an Balkonanlagen aus Brandschutzgründen und gibt an, Vonovia habe die Echtheit des Dokuments bestätigt; die Deutsche Umwelthilfe und die Verbraucherzentrale NRW halten ein pauschales Verbot für problematisch. Demselben Bericht zufolge verweist Vonovia auch auf Versicherungsfragen und den Schutz der Bausubstanz und bezeichnet den Leitfaden als geprüft und gesetzeskonform. Fragen Sie schriftlich nach und holen Sie Rat ein; dies ist keine Rechtsberatung.',
+          },
+          {
+            q: 'Welche neuen Regeln gelten 2027 insgesamt für Balkonkraftwerke?',
+            a: 'Das EEG 2027 behält die Schwellen von 2 kW Solarleistung und 800 VA Wechselrichterleistung bei und zählt neu einen Speicher hinter demselben Wechselrichter zum Steckersolargerät. Neue Geräte innerhalb dieser Schwellen erhalten keine Einspeisevergütung, sind aber auch von der 50-%-Kappung ausgenommen. Der Anschluss ohne zusätzliche Meldung an den Netzbetreiber bleibt bei unentgeltlicher Abnahme und unter Beachtung der Netzanschlussregeln möglich (§ 8 Abs. 5a EEG), ebenso der Eintrag ins Marktstammdatenregister. Die technischen Normen gelten daneben weiter. Grundlage: Drucksache 21/9691 und Bundesratsbeschluss vom 18. Dezember 2026; maßgeblich ist der verkündete Gesetzestext. Dies ist keine Rechtsberatung.',
+          },
+          {
+            q: 'Sind 1.200 Watt Modulleistung beim Balkonkraftwerk 2027 erlaubt?',
+            a: 'Nach der EEG-Definition ja: Dort liegen die Schwellen bei 2 kW Solarleistung und 800 VA Wechselrichterleistung. Für den sicheren Anschluss ist aber zusätzlich die Vornorm DIN VDE V 0126-95 maßgebend: Mit normalem Haushaltsstecker sind bis zu 960 W Modulleistung vorgesehen, darüber bis 2.000 Wp ein spezieller Energiestecker (DIN VDE V 0628-1) mit von einer Elektrofachkraft installierter Steckdose. Geräte mit Speicher deckt diese Norm laut DKE nicht ab (Stand der Prüfung: 19. Dezember 2026). Lassen Sie im Zweifel eine Elektrofachkraft prüfen.',
           },
         ],
       },
@@ -920,7 +928,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro: '蓄電池は、ドイツやEUのバルコニーソーラーで増えつつあるオプションですが、必須ではなく、すべての世帯に向くわけでもありません。ドイツの改正再生可能エネルギー法（EEG 2027）は2026年12月18日に連邦参議院を通過しましたが、蓄電池の技術規格はまだ不十分です。このページでは、ルールの現状、増設用バッテリーの価格、料金裁定に関する研究が示すことと示さないことをまとめます。市場の概観であり、購入の推奨でも、法律・電気工事上の助言でもありません。',
     metaDescription: 'ドイツのEEG 2027は蓄電池をプラグイン式ソーラーの定義に加えましたが、安全規格はまだ対象外です。新ルール、登録、価格、蓄電池が元を取れる条件を整理します。',
     publishDate: '2026-07-18',
-    dateModified: '2026-12-18',
+    dateModified: '2026-12-19',
     readTime: '約7分',
     educationalLevel: 'Beginner',
     audience: '2027年に蓄電池の追加を検討しているバルコニーソーラー購入者',
@@ -1021,6 +1029,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[§ 554 BGB — gesetze-im-internet.de](https://www.gesetze-im-internet.de/bgb/__554.html) — プラグイン式機器の許可を求める借主の権利（ドイツ語）',
           '[beck-aktuell — BGH VIII ZR 248/25](https://www.beck-aktuell.de/heute-im-recht/rechtsprechung/bgh-viiizr24825-wohnungsgenossenschaft-muss-solarpeneels-an-balkon-dulden-2026-11-26) — バルコニーのパネルに関する2026年11月25日の判決の報道（ドイツ語）',
           '[drweb.de — Vonovia とバルコニーソーラーの蓄電池](https://www.drweb.de/vonovia-balkonkraftwerk-speicher-verbot/) — Vonoviaの蓄電池禁止ガイドラインと、争いのある法的評価に関する報道',
+          '[自然エネルギー財団 — 日本におけるプラグインソーラー導入への道筋](https://www.renewable-ei.org/pdfdownload/activities/REI_Japan_PlugInSolar_Roadmap_20260601.pdf) — 日本の現行制度と課題に関する政策提言（2026年6月、PDF。2026年12月19日確認）',
         ],
       },
       faqSection: {
@@ -1071,6 +1080,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: '貸主はバルコニー用蓄電池を禁止できますか？',
             a: '自動的に禁止できるわけではありませんが、不明な点が残ります。BGB第554条は、貸主に受忍を期待できない場合を除き、借主にプラグイン式ソーラー機器の許可を求める権利を認めています。2026年11月25日の連邦通常裁判所の判決はパネルに関するもので、蓄電池ではありません。drweb.deの2026年7月17日付の報道は、inside digitalを引用して、Vonoviaの技術ガイドラインが防火上の理由からバルコニー設備への蓄電池の設置を禁止していると伝え、Vonoviaがこの文書の真正性を認めたとしています。Deutsche UmwelthilfeとVerbraucherzentrale NRWは一律の禁止には問題があるとしています。同じ報道によると、Vonoviaは保険上の問題や建物本体の保護も理由に挙げ、このガイドラインは確認済みで適法だとしています。書面で問い合わせ、助言を受けてください。これは法的助言ではありません。',
           },
+          {
+            q: '日本でも蓄電池付きのプラグインソーラーは使えますか？',
+            a: 'このページのルールはドイツのもので、日本には適用されません。自然エネルギー財団の提言「日本におけるプラグインソーラー導入への道筋」（2026年6月）によると、日本には壁のコンセントへ差し込む小型ソーラーを想定した制度がまだ整っていません。現状では屋根設置型と同じように扱われ、専用の配線と有資格者（電気工事士）の工事が必要になるという整理です。これは政策提言であり、法律ではありません。蓄電池付き機器向けの日本のルールは、2026年12月19日の調査では確認できませんでした。海外向けの製品を日本のコンセントに差して使わないでください。詳しくは[日本のプラグインソーラーの現状](/ja/balcony-solar/balcony-solar-japan-status-2027)をご覧ください。',
+          },
         ],
       },
       relatedReading: {
@@ -1095,7 +1108,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro: '배터리 저장장치는 독일과 EU의 발코니 태양광에서 점점 늘어나는 추가 옵션이지만, 필수가 아니며 모든 가구에 맞는 것도 아닙니다. 독일의 개정 재생에너지법(EEG 2027)은 2026년 12월 18일 연방상원을 통과했지만, 저장장치에 관한 기술 표준은 아직 미비합니다. 이 글은 규정 현황, 추가용 배터리 가격, 요금 차익 연구가 보여 주는 것과 보여 주지 않는 것을 정리합니다. 시장 개관이며 구매 권유나 법률·전기 관련 자문이 아닙니다.',
     metaDescription: '독일 EEG 2027은 배터리를 플러그인 태양광 정의에 포함했지만 안전 표준은 아직 저장장치를 제외합니다. 새 규정, 등록, 가격, 배터리가 이득이 되는 조건을 정리합니다.',
     publishDate: '2026-07-18',
-    dateModified: '2026-12-18',
+    dateModified: '2026-12-19',
     readTime: '7분 읽기',
     educationalLevel: 'Beginner',
     audience: '2027년 배터리 저장장치 추가 여부를 검토 중인 발코니 태양광 구매자',
@@ -1245,6 +1258,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             q: '임대인이 발코니 배터리를 금지할 수 있습니까?',
             a: '당연히 금지할 수 있는 것은 아니지만 불분명한 부분이 남아 있습니다. BGB 제554조는 임대인에게 수인을 기대할 수 없는 경우가 아니면 세입자에게 플러그인 태양광 장치의 허가를 요청할 권리를 줍니다. 2026년 11월 25일 연방대법원 판결은 배터리가 아닌 패널에 관한 것입니다. drweb.de의 2026년 7월 17일 보도는 inside digital을 인용하여 Vonovia의 기술 지침이 화재 방지를 이유로 발코니 설비에 배터리 저장장치를 금지한다고 전하며 Vonovia가 해당 문서가 진본임을 확인했다고 밝힙니다. Deutsche Umwelthilfe와 Verbraucherzentrale NRW는 일괄 금지가 문제라고 봅니다. 같은 보도에 따르면 Vonovia는 보험 문제와 건물 구조 보호도 이유로 들며, 해당 지침이 검토를 거쳤고 법에 부합한다고 밝힙니다. 서면으로 문의하고 조언을 구하십시오. 이는 법률 자문이 아닙니다.',
+          },
+          {
+            q: '한국의 베란다 태양광에도 이 배터리 규정이 적용됩니까?',
+            a: '아니요. 이 글의 등록 규정, 800 VA 한도, DIN VDE 표준에 대한 설명은 독일 기준입니다. 한국의 베란다 태양광에 배터리를 추가하는 것을 다루는 공식 규정은 2026년 12월 19일 조사에서 확인하지 못했습니다. 확인하지 못했다는 것이 허용된다는 뜻은 아니므로, 설치 전에 지원 사업 운영 기관이나 한국전력에 문의하십시오. 한국의 보급 계획과 지원 현황은 [한국의 베란다 태양광](/ko/balcony-solar/balcony-solar-south-korea)에서 다룹니다.',
           },
         ],
       },
