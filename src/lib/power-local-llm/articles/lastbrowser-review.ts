@@ -12,8 +12,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-11-06",
-    "dateModified": "2026-11-06",
-    "next_refresh_due": "2027-05-06",
+    "dateModified": "2026-12-19",
+    "next_refresh_due": "2027-06-19",
     "theme": "Easiest Desktop Apps",
     "heroImage": "/images/lastbrowser-review-hero-en.webp",
     "title": "LastBrowser Review: Free AI Browser With a Local Ollama Sidekick",
@@ -40,7 +40,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Windows PC",
       "Linux PC"
     ],
-    "leadAnswerBlock": "**LastBrowser (version 0.1.60 beta, released on 26 October 2026) is a free desktop browser for Windows 10 and 11, with a Linux preview build, that includes the Sidekick AI sidebar, which can use a local Ollama model or a cloud provider you configure.** The decisive caveat is that Sidekick sends the task context, such as selected tab content, to whichever provider you choose, so only a local Ollama setup keeps that data on your machine.",
+    "leadAnswerBlock": "**LastBrowser 0.1.60 beta is a free Windows browser (Linux preview) whose Sidekick sidebar uses a local Ollama model or a cloud provider.** Task context goes to that provider, so only local Ollama keeps it on your machine.",
     "quickAnswerTop": {
       "en": {
         "question": "Can LastBrowser's Sidekick run on a local Ollama model?",
@@ -48,9 +48,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "Ollama and a model are a separate installation; the browser does not bundle one.",
           "The features page lists built-in on-device inference as not yet released.",
-          "Free for personal use, education and research; commercial use in companies needs a paid licence, and no prices are published."
+          "Free for personal use, education and research; commercial use in companies needs a paid licence, and no prices are published (website terms; a press report differs)."
         ],
-        "updatedDate": "2026-11"
+        "updatedDate": "2026-12"
       }
     },
     "toc": [
@@ -127,7 +127,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Maintenance: version 0.1.60 was released on 26 October 2026 and the repository was updated on 3 November 2026, so no stale-project warning applies; the project is young, with beta releases.",
+          "Maintenance: version 0.1.60 was released on 26 October 2026 and the repository was updated on 10 December 2026, so no stale-project warning applies; the project is young, with beta releases. An unsigned Windows beta candidate (0.1.62 RC2) followed on 20 November 2026.",
           "Cost: free for personal use, education and research; commercial use needs a paid licence, and the sources publish no prices.",
           "Platforms: Windows 10 and 11 (64-bit) as the main target, Linux x64 as a preview, no macOS version.",
           "AI: bring your own provider credentials or use local Ollama models; the on-device model that would ship inside the browser is not yet released.",
@@ -136,7 +136,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "This review is based on lastbrowser.com, its privacy policy and imprint, and the GitHub releases and repository data, checked on 6 November 2026. PromptQuorum has not installed, run or benchmarked the app, so speed, stability and answer quality are not assessed. LastBrowser's Sidekick is unrelated to the macOS app Sidekick reviewed elsewhere on this site."
+            "text": "This review is based on lastbrowser.com, its privacy policy and imprint, and the GitHub releases and repository data, checked on 6 November and 19 December 2026, plus one IT Brief UK article. PromptQuorum has not installed, run or benchmarked the app, so speed, stability and answer quality are not assessed. LastBrowser's Sidekick is unrelated to the macOS app Sidekick reviewed elsewhere on this site."
           }
         ]
       },
@@ -145,7 +145,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "What Is LastBrowser?",
         "content": [
           "**LastBrowser is an Electron-based desktop browser with an AI assistant, Sidekick, integrated as a sidebar rather than added as an extension.** The GitHub repository describes it as a Windows desktop browser built with Electron, React and TypeScript plus a local Python backend that runs Sidekick; the README calls it Windows-first.",
-          "The maker presents Sidekick with three personas (pragmatic, researching and developer), a terminal feature and workspaces called Spaces, and lists a comparison against Chrome, Edge, Brave and Arc; those comparisons are marketing claims that PromptQuorum has not verified. The project is published as \"LastBrowser Project\" and the repository was created on 18 September 2026."
+          "The maker presents Sidekick with three personas (pragmatic, researching and developer), a terminal feature and workspaces called Spaces, and lists a comparison against Chrome, Edge, Brave and Arc; those comparisons are marketing claims that PromptQuorum has not verified. The project is published as \"LastBrowser Project\" and the repository was created on 18 September 2026.",
+          "[IT Brief UK reported on 3 November 2026](https://itbrief.co.uk/story/lastbrowser-launches-open-source-browser-with-sidekick) that the project is developed in Innsbruck, Austria, as an independent project."
         ]
       },
       "getIt": {
@@ -192,7 +193,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "How to get it": "[GitHub, GPL-3.0](https://github.com/Loggableim/lastbrowser)"
           }
         ],
-        "note": "Version reviewed: 0.1.60 beta (26 October 2026). The release notes say the Windows installer and portable build are signed with a Certum certificate and list checksums in a SHA256SUMS file; the Linux build is new in this release. The download page also explains how to proceed if Windows SmartScreen warns about a new release."
+        "note": "Version reviewed: 0.1.60 beta (26 October 2026). The release notes say the Windows installer and portable build are signed with a Certum certificate and list checksums in a SHA256SUMS file; the Linux build is new in this release. The download page also explains how to proceed if Windows SmartScreen warns about a new release. A 0.1.62 RC2 beta candidate (20 November 2026, unsigned MSIX package) is listed on GitHub as a pre-release and is not covered here."
       },
       "requirements": {
         "id": "requirements",
@@ -238,7 +239,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "title": "Install Ollama and a model",
-            "whyItMatters": "For local answers, install Ollama separately and pull a model; the browser does not include one."
+            "whyItMatters": "For local answers, install Ollama separately and pull a model; the browser does not include one. Ollama uses 4k tokens of context below 24 GiB of VRAM by default, which long pages can exceed."
           },
           {
             "title": "Choose a provider in Sidekick",
@@ -246,7 +247,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "title": "Keep an eye on updates",
-            "whyItMatters": "The download page describes automatic background updates for the Setup installer, and releases arrive every few days at this stage."
+            "whyItMatters": "The download page describes automatic background updates for the Setup installer. On 19 December 2026 the latest stable release was still 0.1.60 of 26 October."
           }
         ]
       },
@@ -261,16 +262,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**No account.** The site and privacy policy state there is no registration, no sync service and no central profile storage.",
           "**Local profile data.** Browsing history, tabs and saved passwords are stored on the PC in the LastBrowser folder under AppData, protected with Windows DPAPI according to the site.",
           "**Open source.** The source code is public on GitHub under GPL-3.0.",
-          "**Frequent releases.** Versions 0.1.55 to 0.1.60 appeared between 12 and 26 October 2026."
+          "**Frequent releases.** Versions 0.1.55 to 0.1.60 appeared between 12 and 26 October 2026.",
+          "**Spaces and vertical tabs.** The maker says Spaces keep cookies, caches and logins apart, so work and private accounts can run side by side, next to a vertical tab sidebar.",
+          "**Built-in terminal.** A PowerShell or CMD terminal sits in the sidebar; according to the maker, commands Sidekick suggests need manual approval by default.",
+          "**Workflows, MCP and streaming.** The website lists 48 agentic workflows, connections to MCP servers and Widevine L3 playback for services such as Netflix and Spotify."
         ],
-        "note": "The features page says local inference built into the browser is not yet released and that downloading a model does not by itself mean usable inference; this is separate from using Ollama."
+        "note": "The features page says local inference built into the browser is not yet released and that downloading a model does not by itself mean usable inference; this is separate from using Ollama. The 0.1.60 release notes, however, say “Local AI is included again”, so treat inference built into the browser as unconfirmed."
       },
       "privacy": {
         "id": "privacy",
         "title": "Data Flow and Privacy",
         "content": [
           "**The maker states that the browser contains no Google Analytics code, tracking pixels or advertising IDs, and that no IP addresses or hardware fingerprints are sent to its servers.** There is no account, and the privacy policy says LastBrowser runs no central service for synchronising profiles. Profiles, browser history and API keys are stored locally, with the keys encrypted through Windows DPAPI according to the download page FAQ.",
-          "The privacy policy says inference with Ollama on your own machine is local. A remotely reachable Ollama endpoint or a cloud model can process requests outside your computer. For Ollama Cloud and external AI providers, your requests and the context provided for the task, such as selected tab content, are sent to the provider you chose, and a deletion in LastBrowser does not undo what a provider has already received. The policy states plainly that a cloud connection is not offline processing."
+          "The privacy policy says inference with Ollama on your own machine is local. A remotely reachable Ollama endpoint or a cloud model can process requests outside your computer. For Ollama Cloud and external AI providers, your requests and the context provided for the task, such as selected tab content, are sent to the provider you chose, and a deletion in LastBrowser does not undo what a provider has already received. The policy states plainly that a cloud connection is not offline processing.",
+          "**Default page access, according to the maker:** [IT Brief UK](https://itbrief.co.uk/story/lastbrowser-launches-open-source-browser-with-sidekick) reports that Sidekick can by default read only the selected text, the page title and the URL; full page text is available only after you allow it for the current Space, and that permission ends after a short time or when you leave the page. The privacy policy does not describe this default, and PromptQuorum did not test it."
         ],
         "callouts": [
           {
@@ -295,7 +300,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Performance and stability.** Speed, memory use, crashes and Sidekick answer quality with local models are untested.",
           "**Default page access.** The privacy policy says selected tab content is sent to the chosen provider; how much of a page Sidekick can read by default was not tested.",
           "**Linux.** The Linux build is a preview that first appeared in version 0.1.60; it was not run.",
-          "**Licence terms.** The source is GPL-3.0, while commercial use needs a paid licence; the sources we read do not explain how the two fit together, and no prices are published.",
+          "**Licence terms.** The source is GPL-3.0, while commercial use needs a paid licence; the sources we read do not explain how the two fit together, and no prices are published. A press report differs: IT Brief UK wrote on 3 November 2026 that it is free for private and commercial use under GPL-3.0.",
           "**Operator details.** The imprint lists \"LastBrowser Project\" with a contact person and no street address, legal form or register number.",
           "**Browser security.** Update speed for Chromium security fixes and the effect of the early beta status were not assessed."
         ]
@@ -322,6 +327,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Platforms": "Mac (Apple silicon)",
             "Price / license": "Free / MIT",
             "Key difference": "Unrelated native macOS chat app with built-in local inference; not a browser"
+          },
+          {
+            "App": "[BrowserOS](/power-local-llm/browseros-review)",
+            "Platforms": "Mac, Windows, Linux",
+            "Price / license": "Free / AGPL-3.0",
+            "Key difference": "Chat mode runs on local Ollama or LM Studio models"
+          },
+          {
+            "App": "[Brave (Leo)](https://support.brave.app/hc/en-us/articles/34070140231821-How-do-I-use-the-Bring-Your-Own-Model-BYOM-with-Brave-Leo)",
+            "Platforms": "Windows, Mac, Linux",
+            "Price / license": "Free / MPL-2.0",
+            "Key difference": "Leo sidebar can use your own local Ollama model"
           }
         ],
         "note": "Confirm each app's current price, license and platforms on its own page before choosing."
@@ -336,7 +353,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Is LastBrowser free for commercial use?",
-            "a": "No. The site says LastBrowser is free for personal use, education and research, and that commercial use in companies needs a paid licence. No prices are published; the enterprise page points to contacting the project."
+            "a": "The sources disagree. The website, checked on 19 December 2026, says it is free for personal use, education and research and that commercial use in companies needs a paid licence, with no published prices. [IT Brief UK reported on 3 November 2026](https://itbrief.co.uk/story/lastbrowser-launches-open-source-browser-with-sidekick) that it is free for private and commercial use under GPL-3.0, and quoted the founder saying a commercial licence had been considered first. Ask the project in writing before using it at work."
           },
           {
             "q": "Is LastBrowser's Sidekick the same as the macOS app Sidekick?",
@@ -348,26 +365,33 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "How often is LastBrowser released?",
-            "a": "The GitHub releases show versions 0.1.55 on 12 October, 0.1.56 on 13 October, 0.1.58 on 17 October, 0.1.59 on 22 October and 0.1.60 on 26 October 2026, so releases arrive every few days."
+            "a": "The GitHub releases show versions 0.1.55 on 12 October, 0.1.56 on 13 October, 0.1.58 on 17 October, 0.1.59 on 22 October and 0.1.60 on 26 October 2026. By 19 December 2026 no newer stable release had appeared; a Windows beta candidate, 0.1.62 RC2, was published on 20 November."
+          },
+          {
+            "q": "What if a long web page does not fit into the local Ollama model?",
+            "a": "Raise the context length. [Ollama's documentation](https://docs.ollama.com/context-length) gives a default of 4k tokens below 24 GiB of VRAM and 32k from 24 to 48 GiB. Change it with the slider in the Ollama app settings or with OLLAMA_CONTEXT_LENGTH; more context needs more memory, and ollama ps shows the value in use. The LastBrowser sources do not say whether it sets its own value."
           }
         ]
       },
       "verdict": {
         "id": "verdict",
         "title": "Verdict",
-        "content": "LastBrowser offers a free desktop browser for Windows with a Linux preview and a built-in Sidekick sidebar that can use local Ollama models, an open GPL-3.0 codebase and no account. Against that, the project is only weeks old and in beta, the Linux build is a preview, commercial use needs a paid licence with unpublished prices, the privacy policy sends task context to any cloud provider you pick, and speed, stability and answer quality are untested. It suits Windows users who already run Ollama and want to try an AI browser; anyone who needs a mature, audited browser should treat the documentation as a declaration, not proof."
+        "content": "LastBrowser offers a free desktop browser for Windows with a Linux preview and a built-in Sidekick sidebar that can use local Ollama models, an open GPL-3.0 codebase and no account. Against that, the project is only weeks old and in beta, the Linux build is a preview, the website requires a paid licence for commercial use with unpublished prices, the privacy policy sends task context to any cloud provider you pick, and speed, stability and answer quality are untested. It suits Windows users who already run Ollama and want to try an AI browser; anyone who needs a mature, audited browser should treat the documentation as a declaration, not proof."
       },
       "sources": {
         "id": "sources",
         "title": "Sources",
         "items": [
-          "[LastBrowser website](https://lastbrowser.com) — features, platforms, price and Sidekick summary, checked 6 November 2026.",
-          "[LastBrowser download page](https://lastbrowser.com/download/) — builds, version, signing and FAQ, checked 6 November 2026.",
-          "[LastBrowser privacy policy](https://lastbrowser.com/privacy/) — telemetry statement and data flow per provider type, checked 6 November 2026.",
-          "[LastBrowser features page](https://lastbrowser.com/features/) — Ollama support and status of built-in local inference, checked 6 November 2026.",
-          "[LastBrowser enterprise page](https://lastbrowser.com/enterprise/) — community and commercial plans, checked 6 November 2026.",
-          "[LastBrowser imprint](https://lastbrowser.com/imprint/) — operator details and licence statement, checked 6 November 2026.",
-          "[LastBrowser on GitHub](https://github.com/Loggableim/lastbrowser) — releases, assets, release notes and licence, checked 6 November 2026."
+          "[LastBrowser website](https://lastbrowser.com) — features, platforms, price and Sidekick summary, checked 19 December 2026.",
+          "[LastBrowser download page](https://lastbrowser.com/download/) — builds, version, signing and FAQ, checked 19 December 2026.",
+          "[LastBrowser privacy policy](https://lastbrowser.com/privacy/) — telemetry statement and data flow per provider type, checked 19 December 2026.",
+          "[LastBrowser features page](https://lastbrowser.com/features/) — Ollama support and status of built-in local inference, checked 19 December 2026.",
+          "[LastBrowser enterprise page](https://lastbrowser.com/enterprise/) — community and commercial plans, checked 19 December 2026.",
+          "[LastBrowser imprint](https://lastbrowser.com/imprint/) — operator details and licence statement, checked 19 December 2026.",
+          "[LastBrowser on GitHub](https://github.com/Loggableim/lastbrowser) — releases, assets, release notes and licence, checked 19 December 2026.",
+          "[IT Brief UK: LastBrowser launches open-source browser with Sidekick](https://itbrief.co.uk/story/lastbrowser-launches-open-source-browser-with-sidekick) — report of 3 November 2026 with the maker's statements on origin, licence and page access.",
+          "[Ollama documentation: context length](https://docs.ollama.com/context-length) — default values and how to change them, checked 19 December 2026.",
+          "[Brave Help Center: Bring Your Own Model](https://support.brave.app/hc/en-us/articles/34070140231821-How-do-I-use-the-Bring-Your-Own-Model-BYOM-with-Brave-Leo) — local models in Brave Leo, checked 19 December 2026."
         ]
       },
       "relatedReading": {
@@ -377,7 +401,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Page Assist Review](/local-llms/page-assist-review) — a browser-extension sidebar that works with Ollama.",
           "[Sidekick Review](/power-local-llm/sidekick-review) — an unrelated, native macOS app for chatting with a local LLM.",
           "[Local LLM Software Directory](/directory) — the full catalogue of local AI tools.",
-          "[Nanobrowser Review](/power-local-llm/nanobrowser-review) — a free open-source Chrome and Edge extension whose agent clicks and types in your own browser, with a cloud model or a local Ollama or LM Studio model."
+          "[Nanobrowser Review](/power-local-llm/nanobrowser-review) — a free open-source Chrome and Edge extension whose agent clicks and types in your own browser, with a cloud model or a local Ollama or LM Studio model.",
+          "[BrowserOS Review](/power-local-llm/browseros-review) — an open-source AI browser that can chat with local models."
         ]
       }
     },
@@ -389,7 +414,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "url": "https://www.promptquorum.com/power-local-llm/lastbrowser-review",
       "inLanguage": "en",
       "datePublished": "2026-11-06",
-      "dateModified": "2026-11-06",
+      "dateModified": "2026-12-19",
       "author": {
         "@type": "Person",
         "name": "Hans Kuepper",
@@ -458,7 +483,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-11-06",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-19",
     "next_refresh_due": "2027-05-06",
     "theme": "Easiest Desktop Apps",
     "heroImage": "/images/lastbrowser-review-hero-de.webp",
@@ -486,7 +511,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Windows PC",
       "Linux PC"
     ],
-    "leadAnswerBlock": "**LastBrowser (Version 0.1.60 Beta, veröffentlicht am 26. Oktober 2026) ist ein kostenloser Desktop-Browser für Windows 10 und 11, mit einem Linux-Vorschau-Build, der die KI-Seitenleiste Sidekick enthält, die ein lokales Ollama-Modell oder einen von Ihnen eingerichteten Cloud-Anbieter nutzen kann.** Der entscheidende Vorbehalt: Sidekick sendet den Aufgabenkontext, etwa ausgewählte Tab-Inhalte, an den Anbieter Ihrer Wahl, daher hält nur ein lokales Ollama-Setup diese Daten auf Ihrem Rechner.",
+    "leadAnswerBlock": "**LastBrowser 0.1.60 Beta ist ein Gratis-Browser für Windows (Linux-Vorschau), dessen Sidekick-Leiste lokales Ollama oder die Cloud nutzt.** Der Aufgabenkontext geht an diesen Anbieter; nur lokal bleibt er bei Ihnen.",
     "quickAnswerTop": {
       "de": {
         "question": "Kann Sidekick von LastBrowser mit einem lokalen Ollama-Modell laufen?",
@@ -494,9 +519,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "Ollama und ein Modell sind eine separate Installation; der Browser bringt keines mit.",
           "Die Funktionsseite führt die eingebaute Inferenz auf dem Gerät als noch nicht veröffentlicht auf.",
-          "Kostenlos für private Nutzung, Ausbildung und Forschung; für die gewerbliche Nutzung in Unternehmen ist eine kostenpflichtige Lizenz nötig, und Preise sind nicht veröffentlicht."
+          "Kostenlos für private Nutzung, Ausbildung und Forschung; für die gewerbliche Nutzung in Unternehmen ist eine kostenpflichtige Lizenz nötig, und Preise sind nicht veröffentlicht (Bedingungen der Website; ein Pressebericht weicht ab)."
         ],
-        "updatedDate": "2026-11"
+        "updatedDate": "2026-12"
       }
     },
     "toc": [
@@ -573,7 +598,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Pflege: Version 0.1.60 erschien am 26. Oktober 2026 und das Repository wurde am 3. November 2026 aktualisiert; eine Warnung vor veralteten Projekten entfällt, das Projekt ist jedoch jung und liefert Beta-Versionen.",
+          "Pflege: Version 0.1.60 erschien am 26. Oktober 2026 und das Repository wurde am 10. Dezember 2026 aktualisiert; eine Warnung vor veralteten Projekten entfällt, das Projekt ist jedoch jung und liefert Beta-Versionen. Am 20. November 2026 folgte ein unsignierter Windows-Beta-Kandidat (0.1.62 RC2).",
           "Kosten: kostenlos für private Nutzung, Ausbildung und Forschung; die gewerbliche Nutzung braucht eine kostenpflichtige Lizenz, und die Quellen nennen keine Preise.",
           "Plattformen: Windows 10 und 11 (64 Bit) als Hauptziel, Linux x64 als Vorschau, keine macOS-Version.",
           "KI: eigene Zugangsdaten eines Anbieters mitbringen oder lokale Ollama-Modelle nutzen; das Modell auf dem Gerät, das im Browser mitgeliefert würde, ist noch nicht veröffentlicht.",
@@ -582,7 +607,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Diese Rezension stützt sich auf lastbrowser.com, die Datenschutzerklärung und das Impressum sowie die GitHub-Releases und Repository-Daten, geprüft am 6. November 2026. PromptQuorum hat die App weder installiert noch ausgeführt oder gemessen; Geschwindigkeit, Stabilität und Antwortqualität werden daher nicht bewertet. Sidekick von LastBrowser hat nichts mit der macOS-App Sidekick zu tun, die an anderer Stelle auf dieser Website rezensiert wird."
+            "text": "Diese Rezension stützt sich auf lastbrowser.com, die Datenschutzerklärung und das Impressum sowie die GitHub-Releases und Repository-Daten, geprüft am 6. November und 19. Dezember 2026, dazu ein Artikel von IT Brief UK. PromptQuorum hat die App weder installiert noch ausgeführt oder gemessen; Geschwindigkeit, Stabilität und Antwortqualität werden daher nicht bewertet. Sidekick von LastBrowser hat nichts mit der macOS-App Sidekick zu tun, die an anderer Stelle auf dieser Website rezensiert wird."
           }
         ]
       },
@@ -591,7 +616,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Was ist LastBrowser?",
         "content": [
           "**LastBrowser ist ein Electron-basierter Desktop-Browser mit einem KI-Assistenten, Sidekick, der als Seitenleiste integriert ist und nicht als Erweiterung hinzukommt.** Das GitHub-Repository beschreibt ihn als Windows-Desktop-Browser, gebaut mit Electron, React und TypeScript sowie einem lokalen Python-Backend, auf dem Sidekick läuft; die README nennt ihn Windows-first.",
-          "Der Hersteller stellt Sidekick mit drei Personas (pragmatisch, recherchierend und Entwickler), einer Terminal-Funktion und Arbeitsbereichen namens Spaces vor und führt einen Vergleich mit Chrome, Edge, Brave und Arc auf; diese Vergleiche sind Marketingaussagen, die PromptQuorum nicht überprüft hat. Das Projekt wird als \"LastBrowser Project\" veröffentlicht, und das Repository wurde am 18. September 2026 angelegt."
+          "Der Hersteller stellt Sidekick mit drei Personas (pragmatisch, recherchierend und Entwickler), einer Terminal-Funktion und Arbeitsbereichen namens Spaces vor und führt einen Vergleich mit Chrome, Edge, Brave und Arc auf; diese Vergleiche sind Marketingaussagen, die PromptQuorum nicht überprüft hat. Das Projekt wird als \"LastBrowser Project\" veröffentlicht, und das Repository wurde am 18. September 2026 angelegt.",
+          "[IT Brief UK berichtete am 3. November 2026](https://itbrief.co.uk/story/lastbrowser-launches-open-source-browser-with-sidekick), dass das Projekt als unabhängiges Vorhaben in Innsbruck (Österreich) entwickelt wird."
         ]
       },
       "getIt": {
@@ -638,7 +664,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Bezug": "[GitHub, GPL-3.0](https://github.com/Loggableim/lastbrowser)"
           }
         ],
-        "note": "Geprüfte Version: 0.1.60 Beta (26. Oktober 2026). Die Release-Hinweise sagen, dass der Windows-Installer und die portable Version mit einem Certum-Zertifikat signiert sind und Prüfsummen in einer SHA256SUMS-Datei aufgeführt werden; der Linux-Build ist in diesem Release neu. Die Download-Seite erklärt auch, wie Sie vorgehen, wenn Windows SmartScreen vor einem neuen Release warnt."
+        "note": "Geprüfte Version: 0.1.60 Beta (26. Oktober 2026). Die Release-Hinweise sagen, dass der Windows-Installer und die portable Version mit einem Certum-Zertifikat signiert sind und Prüfsummen in einer SHA256SUMS-Datei aufgeführt werden; der Linux-Build ist in diesem Release neu. Die Download-Seite erklärt auch, wie Sie vorgehen, wenn Windows SmartScreen vor einem neuen Release warnt. Ein Beta-Kandidat 0.1.62 RC2 (20. November 2026, unsigniertes MSIX-Paket) steht auf GitHub als Vorabversion und wird hier nicht behandelt."
       },
       "requirements": {
         "id": "requirements",
@@ -684,7 +710,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "title": "Ollama und ein Modell installieren",
-            "whyItMatters": "Für lokale Antworten installieren Sie Ollama separat und laden ein Modell; der Browser enthält keines."
+            "whyItMatters": "Für lokale Antworten installieren Sie Ollama separat und laden ein Modell; der Browser enthält keines. Ollama nutzt unter 24 GiB VRAM standardmäßig 4k Tokens Kontext, was lange Seiten überschreiten können."
           },
           {
             "title": "In Sidekick einen Anbieter wählen",
@@ -692,7 +718,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "title": "Updates im Blick behalten",
-            "whyItMatters": "Die Download-Seite beschreibt automatische Hintergrund-Updates für den Setup-Installer, und in diesem Stadium erscheinen alle paar Tage neue Releases."
+            "whyItMatters": "Die Download-Seite beschreibt automatische Hintergrund-Updates für den Setup-Installer. Am 19. Dezember 2026 war die neueste stabile Version noch immer 0.1.60 vom 26. Oktober."
           }
         ]
       },
@@ -707,16 +733,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Kein Konto.** Die Website und die Datenschutzerklärung geben an, dass es keine Registrierung, keinen Sync-Dienst und keine zentrale Profilspeicherung gibt.",
           "**Lokale Profildaten.** Browserverlauf, Tabs und gespeicherte Passwörter liegen laut Website auf dem PC im LastBrowser-Ordner unter AppData und sind mit Windows DPAPI geschützt.",
           "**Quelloffen.** Der Quellcode ist auf GitHub unter GPL-3.0 öffentlich.",
-          "**Häufige Releases.** Die Versionen 0.1.55 bis 0.1.60 erschienen zwischen dem 12. und 26. Oktober 2026."
+          "**Häufige Releases.** Die Versionen 0.1.55 bis 0.1.60 erschienen zwischen dem 12. und 26. Oktober 2026.",
+          "**Spaces und vertikale Tabs.** Laut Hersteller trennen Spaces Cookies, Caches und Logins, sodass Arbeits- und Privatkonten nebeneinander laufen; dazu kommt eine vertikale Tab-Leiste.",
+          "**Eingebautes Terminal.** In der Seitenleiste läuft ein PowerShell- oder CMD-Terminal; von Sidekick vorgeschlagene Befehle müssen laut Hersteller standardmäßig von Hand freigegeben werden.",
+          "**Workflows, MCP und Streaming.** Die Website nennt 48 agentische Workflows, Anbindungen an MCP-Server und Widevine-L3-Wiedergabe für Dienste wie Netflix und Spotify."
         ],
-        "note": "Die Funktionsseite sagt, dass die im Browser eingebaute lokale Inferenz noch nicht veröffentlicht ist und dass das Herunterladen eines Modells für sich genommen keine nutzbare Inferenz bedeutet; das ist von der Nutzung von Ollama getrennt."
+        "note": "Die Funktionsseite sagt, dass die im Browser eingebaute lokale Inferenz noch nicht veröffentlicht ist und dass das Herunterladen eines Modells für sich genommen keine nutzbare Inferenz bedeutet; das ist von der Nutzung von Ollama getrennt. Die Release-Hinweise zu 0.1.60 sagen dagegen, die lokale KI sei wieder enthalten; die im Browser eingebaute Inferenz gilt deshalb als unbestätigt."
       },
       "privacy": {
         "id": "privacy",
         "title": "Datenfluss und Datenschutz",
         "content": [
           "**Der Hersteller gibt an, dass der Browser keinen Google-Analytics-Code, keine Tracking-Pixel und keine Werbe-IDs enthält und dass keine IP-Adressen oder Hardware-Fingerabdrücke an seine Server gesendet werden.** Es gibt kein Konto, und die Datenschutzerklärung sagt, dass LastBrowser keinen zentralen Dienst zur Synchronisierung von Profilen betreibt. Profile, Browserverlauf und API-Schlüssel liegen lokal, wobei die Schlüssel laut FAQ der Download-Seite über Windows DPAPI verschlüsselt sind.",
-          "Die Datenschutzerklärung besagt, dass die Inferenz mit Ollama auf Ihrem eigenen Rechner lokal ist. Ein von außen erreichbarer Ollama-Endpunkt oder ein Cloud-Modell kann Anfragen außerhalb Ihres Computers verarbeiten. Bei Ollama Cloud und externen KI-Anbietern werden Ihre Anfragen und der für die Aufgabe bereitgestellte Kontext, etwa ausgewählte Tab-Inhalte, an den von Ihnen gewählten Anbieter gesendet, und ein Löschen in LastBrowser macht nicht rückgängig, was ein Anbieter bereits erhalten hat. Die Erklärung hält ausdrücklich fest, dass eine Cloud-Verbindung keine Offline-Verarbeitung ist."
+          "Die Datenschutzerklärung besagt, dass die Inferenz mit Ollama auf Ihrem eigenen Rechner lokal ist. Ein von außen erreichbarer Ollama-Endpunkt oder ein Cloud-Modell kann Anfragen außerhalb Ihres Computers verarbeiten. Bei Ollama Cloud und externen KI-Anbietern werden Ihre Anfragen und der für die Aufgabe bereitgestellte Kontext, etwa ausgewählte Tab-Inhalte, an den von Ihnen gewählten Anbieter gesendet, und ein Löschen in LastBrowser macht nicht rückgängig, was ein Anbieter bereits erhalten hat. Die Erklärung hält ausdrücklich fest, dass eine Cloud-Verbindung keine Offline-Verarbeitung ist.",
+          "**Standardzugriff auf Seiten laut Hersteller:** Nach [IT Brief UK](https://itbrief.co.uk/story/lastbrowser-launches-open-source-browser-with-sidekick) kann Sidekick standardmäßig nur den markierten Text, den Seitentitel und die URL lesen; den ganzen Seitentext erst, wenn Sie das für den aktuellen Space erlauben. Die Erlaubnis endet nach kurzer Zeit oder beim Verlassen der Seite. Die Datenschutzerklärung beschreibt diese Voreinstellung nicht, und PromptQuorum hat sie nicht getestet."
         ],
         "callouts": [
           {
@@ -741,7 +771,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Leistung und Stabilität.** Geschwindigkeit, Speicherverbrauch, Abstürze und die Qualität der Sidekick-Antworten mit lokalen Modellen sind ungetestet.",
           "**Standardzugriff auf Seiten.** Die Datenschutzerklärung sagt, dass ausgewählte Tab-Inhalte an den gewählten Anbieter gesendet werden; wie viel einer Seite Sidekick standardmäßig lesen kann, wurde nicht getestet.",
           "**Linux.** Der Linux-Build ist eine Vorschau, die erstmals in Version 0.1.60 erschien; er wurde nicht ausgeführt.",
-          "**Lizenzbedingungen.** Der Quellcode steht unter GPL-3.0, während die gewerbliche Nutzung eine kostenpflichtige Lizenz braucht; die von uns gelesenen Quellen erklären nicht, wie beides zusammenpasst, und Preise sind nicht veröffentlicht.",
+          "**Lizenzbedingungen.** Der Quellcode steht unter GPL-3.0, während die gewerbliche Nutzung eine kostenpflichtige Lizenz braucht; die von uns gelesenen Quellen erklären nicht, wie beides zusammenpasst, und Preise sind nicht veröffentlicht. Ein Pressebericht weicht ab: Laut IT Brief UK vom 3. November 2026 ist die App unter GPL-3.0 privat und gewerblich kostenlos.",
           "**Angaben zum Betreiber.** Das Impressum nennt \"LastBrowser Project\" mit einer Kontaktperson, aber ohne Straßenadresse, Rechtsform oder Registernummer.",
           "**Browsersicherheit.** Die Geschwindigkeit von Chromium-Sicherheitsupdates und die Folgen des frühen Beta-Status wurden nicht bewertet."
         ]
@@ -768,6 +798,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Plattformen": "Mac (Apple Silicon)",
             "Preis / Lizenz": "Gratis / MIT",
             "Hauptunterschied": "Unabhängige native macOS-Chat-App mit eingebauter lokaler Inferenz; kein Browser"
+          },
+          {
+            "App": "[BrowserOS](/de/power-local-llm/browseros-review)",
+            "Plattformen": "Mac, Windows, Linux",
+            "Preis / Lizenz": "Gratis / AGPL-3.0",
+            "Hauptunterschied": "Chat-Modus läuft mit lokalen Ollama- oder LM-Studio-Modellen"
+          },
+          {
+            "App": "[Brave (Leo)](https://support.brave.app/hc/en-us/articles/34070140231821-How-do-I-use-the-Bring-Your-Own-Model-BYOM-with-Brave-Leo)",
+            "Plattformen": "Windows, Mac, Linux",
+            "Preis / Lizenz": "Gratis / MPL-2.0",
+            "Hauptunterschied": "Seitenleiste Leo nutzt auch ein eigenes lokales Ollama-Modell"
           }
         ],
         "note": "Prüfen Sie Preis, Lizenz und Plattformen jeder App vor der Entscheidung auf deren eigener Seite."
@@ -782,7 +824,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Ist LastBrowser für die gewerbliche Nutzung kostenlos?",
-            "a": "Nein. Die Website sagt, dass LastBrowser für private Nutzung, Ausbildung und Forschung kostenlos ist und die gewerbliche Nutzung in Unternehmen eine kostenpflichtige Lizenz braucht. Preise sind nicht veröffentlicht; die Enterprise-Seite verweist auf die Kontaktaufnahme mit dem Projekt."
+            "a": "Die Quellen widersprechen sich. Die Website (geprüft am 19. Dezember 2026) nennt private Nutzung, Ausbildung und Forschung kostenlos und verlangt für die gewerbliche Nutzung in Unternehmen eine kostenpflichtige Lizenz ohne veröffentlichte Preise. [IT Brief UK berichtete am 3. November 2026](https://itbrief.co.uk/story/lastbrowser-launches-open-source-browser-with-sidekick), die App sei unter GPL-3.0 privat und gewerblich kostenlos, und zitierte den Gründer, man habe zunächst eine kommerzielle Lizenz erwogen. Klären Sie das vor dem Einsatz im Betrieb schriftlich mit dem Projekt."
           },
           {
             "q": "Ist Sidekick von LastBrowser dasselbe wie die macOS-App Sidekick?",
@@ -794,26 +836,33 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Wie oft erscheint LastBrowser?",
-            "a": "Die GitHub-Releases zeigen die Versionen 0.1.55 am 12. Oktober, 0.1.56 am 13. Oktober, 0.1.58 am 17. Oktober, 0.1.59 am 22. Oktober und 0.1.60 am 26. Oktober 2026, also erscheinen Releases alle paar Tage."
+            "a": "Die GitHub-Releases zeigen die Versionen 0.1.55 am 12. Oktober, 0.1.56 am 13. Oktober, 0.1.58 am 17. Oktober, 0.1.59 am 22. Oktober und 0.1.60 am 26. Oktober 2026. Bis zum 19. Dezember 2026 folgte keine neuere stabile Version; am 20. November erschien der Windows-Beta-Kandidat 0.1.62 RC2."
+          },
+          {
+            "q": "Was tun, wenn eine lange Webseite nicht in das lokale Ollama-Modell passt?",
+            "a": "Erhöhen Sie die Kontextlänge. Die [Ollama-Dokumentation](https://docs.ollama.com/context-length) nennt als Vorgabe 4k Tokens unter 24 GiB VRAM und 32k bei 24 bis 48 GiB. Ändern lässt sich der Wert per Schieberegler in den Einstellungen der Ollama-App oder über OLLAMA_CONTEXT_LENGTH; mehr Kontext braucht mehr Speicher, und ollama ps zeigt den aktiven Wert. Ob LastBrowser einen eigenen Wert setzt, sagen dessen Quellen nicht."
           }
         ]
       },
       "verdict": {
         "id": "verdict",
         "title": "Fazit",
-        "content": "LastBrowser bietet einen kostenlosen Desktop-Browser für Windows mit Linux-Vorschau und eingebauter Sidekick-Seitenleiste, die lokale Ollama-Modelle nutzen kann, dazu eine offene GPL-3.0-Codebasis und kein Konto. Dagegen ist das Projekt erst wenige Wochen alt und in der Beta, der Linux-Build ist eine Vorschau, die gewerbliche Nutzung braucht eine kostenpflichtige Lizenz mit unveröffentlichten Preisen, die Datenschutzerklärung schickt den Aufgabenkontext an jeden Cloud-Anbieter, den Sie wählen, und Geschwindigkeit, Stabilität und Antwortqualität sind ungetestet. Die App passt zu Windows-Nutzern, die bereits Ollama betreiben und einen KI-Browser ausprobieren wollen; wer einen ausgereiften, geprüften Browser braucht, sollte die Dokumentation als Aussage, nicht als Beweis lesen."
+        "content": "LastBrowser bietet einen kostenlosen Desktop-Browser für Windows mit Linux-Vorschau und eingebauter Sidekick-Seitenleiste, die lokale Ollama-Modelle nutzen kann, dazu eine offene GPL-3.0-Codebasis und kein Konto. Dagegen ist das Projekt erst wenige Wochen alt und in der Beta, der Linux-Build ist eine Vorschau, die Website verlangt für die gewerbliche Nutzung eine kostenpflichtige Lizenz mit unveröffentlichten Preisen, die Datenschutzerklärung schickt den Aufgabenkontext an jeden Cloud-Anbieter, den Sie wählen, und Geschwindigkeit, Stabilität und Antwortqualität sind ungetestet. Die App passt zu Windows-Nutzern, die bereits Ollama betreiben und einen KI-Browser ausprobieren wollen; wer einen ausgereiften, geprüften Browser braucht, sollte die Dokumentation als Aussage, nicht als Beweis lesen."
       },
       "sources": {
         "id": "sources",
         "title": "Quellen",
         "items": [
-          "[LastBrowser-Website](https://lastbrowser.com) — Funktionen, Plattformen, Preis und Sidekick-Überblick, geprüft am 6. November 2026.",
-          "[LastBrowser-Download-Seite](https://lastbrowser.com/download/) — Builds, Version, Signierung und FAQ, geprüft am 6. November 2026.",
-          "[LastBrowser-Datenschutzerklärung](https://lastbrowser.com/privacy/) — Telemetrie-Angabe und Datenfluss je Anbietertyp, geprüft am 6. November 2026.",
-          "[LastBrowser-Funktionsseite](https://lastbrowser.com/features/) — Ollama-Unterstützung und Status der eingebauten lokalen Inferenz, geprüft am 6. November 2026.",
-          "[LastBrowser-Enterprise-Seite](https://lastbrowser.com/enterprise/) — Community- und kommerzielle Tarife, geprüft am 6. November 2026.",
-          "[LastBrowser-Impressum](https://lastbrowser.com/imprint/) — Angaben zum Betreiber und Lizenzaussage, geprüft am 6. November 2026.",
-          "[LastBrowser auf GitHub](https://github.com/Loggableim/lastbrowser) — Releases, Dateien, Release-Hinweise und Lizenz, geprüft am 6. November 2026."
+          "[LastBrowser-Website](https://lastbrowser.com) — Funktionen, Plattformen, Preis und Sidekick-Überblick, geprüft am 19. Dezember 2026.",
+          "[LastBrowser-Download-Seite](https://lastbrowser.com/download/) — Builds, Version, Signierung und FAQ, geprüft am 19. Dezember 2026.",
+          "[LastBrowser-Datenschutzerklärung](https://lastbrowser.com/privacy/) — Telemetrie-Angabe und Datenfluss je Anbietertyp, geprüft am 19. Dezember 2026.",
+          "[LastBrowser-Funktionsseite](https://lastbrowser.com/features/) — Ollama-Unterstützung und Status der eingebauten lokalen Inferenz, geprüft am 19. Dezember 2026.",
+          "[LastBrowser-Enterprise-Seite](https://lastbrowser.com/enterprise/) — Community- und kommerzielle Tarife, geprüft am 19. Dezember 2026.",
+          "[LastBrowser-Impressum](https://lastbrowser.com/imprint/) — Angaben zum Betreiber und Lizenzaussage, geprüft am 19. Dezember 2026.",
+          "[LastBrowser auf GitHub](https://github.com/Loggableim/lastbrowser) — Releases, Dateien, Release-Hinweise und Lizenz, geprüft am 19. Dezember 2026.",
+          "[IT Brief UK: LastBrowser launches open-source browser with Sidekick](https://itbrief.co.uk/story/lastbrowser-launches-open-source-browser-with-sidekick) — Bericht vom 3. November 2026 mit Herstellerangaben zu Herkunft, Lizenz und Seitenzugriff (Englisch).",
+          "[Ollama-Dokumentation: Kontextlänge](https://docs.ollama.com/context-length) — Vorgabewerte und wie man sie ändert, geprüft am 19. Dezember 2026.",
+          "[Brave-Hilfe: Bring Your Own Model](https://support.brave.app/hc/en-us/articles/34070140231821-How-do-I-use-the-Bring-Your-Own-Model-BYOM-with-Brave-Leo) — lokale Modelle in Brave Leo, geprüft am 19. Dezember 2026."
         ]
       },
       "relatedReading": {
@@ -823,7 +872,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Page-Assist-Rezension](/de/local-llms/page-assist-review) — eine Browser-Erweiterung mit Seitenleiste, die mit Ollama funktioniert.",
           "[Sidekick-Rezension](/de/power-local-llm/sidekick-review) — eine unabhängige, native macOS-App zum Chatten mit einem lokalen LLM.",
           "[Verzeichnis lokaler LLM-Software](/de/directory) — der vollständige Katalog lokaler KI-Tools.",
-          "[Nanobrowser Rezension](/de/power-local-llm/nanobrowser-review) — eine kostenlose, quelloffene Chrome- und Edge-Erweiterung, deren Agent in Ihrem eigenen Browser klickt und tippt, mit Cloud-Modell oder lokalem Ollama- bzw. LM-Studio-Modell."
+          "[Nanobrowser Rezension](/de/power-local-llm/nanobrowser-review) — eine kostenlose, quelloffene Chrome- und Edge-Erweiterung, deren Agent in Ihrem eigenen Browser klickt und tippt, mit Cloud-Modell oder lokalem Ollama- bzw. LM-Studio-Modell.",
+          "[BrowserOS-Rezension](/de/power-local-llm/browseros-review) — ein quelloffener KI-Browser, der mit lokalen Modellen chatten kann."
         ]
       }
     }
@@ -832,7 +882,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-11-06",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-19",
     "next_refresh_due": "2027-05-06",
     "theme": "Easiest Desktop Apps",
     "heroImage": "/images/lastbrowser-review-hero-es.webp",
@@ -860,7 +910,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Windows PC",
       "Linux PC"
     ],
-    "leadAnswerBlock": "**LastBrowser (versión 0.1.60 beta, publicada el 26 de octubre de 2026) es un navegador de escritorio gratuito para Windows 10 y 11, con una versión preliminar para Linux, que incluye la barra lateral de IA Sidekick, la cual puede usar un modelo local de Ollama o un proveedor en la nube que configures.** La advertencia decisiva es que Sidekick envía el contexto de la tarea, como el contenido seleccionado de una pestaña, al proveedor que elijas, así que solo una configuración local con Ollama mantiene esos datos en tu equipo.",
+    "leadAnswerBlock": "**LastBrowser 0.1.60 beta es un navegador gratuito para Windows (Linux preliminar) cuya barra Sidekick usa Ollama local o la nube.** El contexto de la tarea va a ese proveedor; solo en local se queda en tu equipo.",
     "quickAnswerTop": {
       "es": {
         "question": "¿Puede Sidekick de LastBrowser funcionar con un modelo local de Ollama?",
@@ -868,9 +918,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "Ollama y un modelo son una instalación aparte; el navegador no incluye ninguno.",
           "La página de funciones indica que la inferencia integrada en el dispositivo aún no se ha publicado.",
-          "Gratis para uso personal, educación e investigación; el uso comercial en empresas requiere una licencia de pago y no se publican precios."
+          "Gratis para uso personal, educación e investigación; el uso comercial en empresas requiere una licencia de pago y no se publican precios (condiciones del sitio web; una noticia difiere)."
         ],
-        "updatedDate": "2026-11"
+        "updatedDate": "2026-12"
       }
     },
     "toc": [
@@ -947,7 +997,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Mantenimiento: la versión 0.1.60 se publicó el 26 de octubre de 2026 y el repositorio se actualizó el 3 de noviembre de 2026, así que no se aplica ninguna advertencia de proyecto abandonado; el proyecto es joven y publica versiones beta.",
+          "Mantenimiento: la versión 0.1.60 se publicó el 26 de octubre de 2026 y el repositorio se actualizó el 10 de diciembre de 2026, así que no se aplica ninguna advertencia de proyecto abandonado; el proyecto es joven y publica versiones beta. El 20 de noviembre de 2026 apareció una beta candidata para Windows sin firmar (0.1.62 RC2).",
           "Coste: gratis para uso personal, educación e investigación; el uso comercial requiere una licencia de pago y las fuentes no publican precios.",
           "Plataformas: Windows 10 y 11 (64 bits) como objetivo principal, Linux x64 como versión preliminar, sin versión para macOS.",
           "IA: aporta las credenciales de tu propio proveedor o usa modelos locales de Ollama; el modelo en el dispositivo que se incluiría dentro del navegador aún no se ha publicado.",
@@ -956,7 +1006,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Esta reseña se basa en lastbrowser.com, su política de privacidad y su aviso legal, y en las versiones y los datos del repositorio de GitHub, consultados el 6 de noviembre de 2026. PromptQuorum no ha instalado, ejecutado ni medido la app, así que no se evalúan la velocidad, la estabilidad ni la calidad de las respuestas. El Sidekick de LastBrowser no tiene relación con la app para macOS Sidekick que se reseña en otra parte de este sitio."
+            "text": "Esta reseña se basa en lastbrowser.com, su política de privacidad y su aviso legal, y en las versiones y los datos del repositorio de GitHub, consultados el 6 de noviembre y el 19 de diciembre de 2026, además de un artículo de IT Brief UK. PromptQuorum no ha instalado, ejecutado ni medido la app, así que no se evalúan la velocidad, la estabilidad ni la calidad de las respuestas. El Sidekick de LastBrowser no tiene relación con la app para macOS Sidekick que se reseña en otra parte de este sitio."
           }
         ]
       },
@@ -965,7 +1015,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "¿Qué es LastBrowser?",
         "content": [
           "**LastBrowser es un navegador de escritorio basado en Electron con un asistente de IA, Sidekick, integrado como barra lateral en lugar de añadido como extensión.** El repositorio de GitHub lo describe como un navegador de escritorio para Windows construido con Electron, React y TypeScript, más un backend local en Python que ejecuta Sidekick; el README lo llama \"Windows-first\".",
-          "El creador presenta Sidekick con tres personalidades (pragmática, investigadora y de desarrollador), una función de terminal y espacios de trabajo llamados Spaces, y enumera una comparación con Chrome, Edge, Brave y Arc; esas comparaciones son afirmaciones de marketing que PromptQuorum no ha verificado. El proyecto se publica como \"LastBrowser Project\" y el repositorio se creó el 18 de septiembre de 2026."
+          "El creador presenta Sidekick con tres personalidades (pragmática, investigadora y de desarrollador), una función de terminal y espacios de trabajo llamados Spaces, y enumera una comparación con Chrome, Edge, Brave y Arc; esas comparaciones son afirmaciones de marketing que PromptQuorum no ha verificado. El proyecto se publica como \"LastBrowser Project\" y el repositorio se creó el 18 de septiembre de 2026.",
+          "[IT Brief UK informó el 3 de noviembre de 2026](https://itbrief.co.uk/story/lastbrowser-launches-open-source-browser-with-sidekick) de que el proyecto se desarrolla de forma independiente en Innsbruck (Austria)."
         ]
       },
       "getIt": {
@@ -1012,7 +1063,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Cómo conseguirlo": "[GitHub, GPL-3.0](https://github.com/Loggableim/lastbrowser)"
           }
         ],
-        "note": "Versión revisada: 0.1.60 beta (26 de octubre de 2026). Las notas de la versión dicen que el instalador de Windows y la compilación portable están firmados con un certificado de Certum y enumeran las sumas de verificación en un archivo SHA256SUMS; la compilación para Linux es nueva en esta versión. La página de descarga también explica cómo proceder si Windows SmartScreen avisa sobre una versión nueva."
+        "note": "Versión revisada: 0.1.60 beta (26 de octubre de 2026). Las notas de la versión dicen que el instalador de Windows y la compilación portable están firmados con un certificado de Certum y enumeran las sumas de verificación en un archivo SHA256SUMS; la compilación para Linux es nueva en esta versión. La página de descarga también explica cómo proceder si Windows SmartScreen avisa sobre una versión nueva. Una beta candidata 0.1.62 RC2 (20 de noviembre de 2026, paquete MSIX sin firmar) figura en GitHub como prelanzamiento y no se cubre aquí."
       },
       "requirements": {
         "id": "requirements",
@@ -1058,7 +1109,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "title": "Instala Ollama y un modelo",
-            "whyItMatters": "Para respuestas locales, instala Ollama por separado y descarga un modelo; el navegador no incluye ninguno."
+            "whyItMatters": "Para respuestas locales, instala Ollama por separado y descarga un modelo; el navegador no incluye ninguno. Por defecto, Ollama usa 4k tokens de contexto con menos de 24 GiB de VRAM, y una página larga puede superarlos."
           },
           {
             "title": "Elige un proveedor en Sidekick",
@@ -1066,7 +1117,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "title": "Está pendiente de las actualizaciones",
-            "whyItMatters": "La página de descarga describe actualizaciones automáticas en segundo plano para el instalador Setup, y en esta etapa las versiones llegan cada pocos días."
+            "whyItMatters": "La página de descarga describe actualizaciones automáticas en segundo plano para el instalador Setup. El 19 de diciembre de 2026 la última versión estable seguía siendo la 0.1.60 del 26 de octubre."
           }
         ]
       },
@@ -1081,16 +1132,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Sin cuenta.** El sitio y la política de privacidad afirman que no hay registro, ni servicio de sincronización, ni almacenamiento central de perfiles.",
           "**Datos de perfil locales.** El historial de navegación, las pestañas y las contraseñas guardadas se almacenan en el PC, en la carpeta LastBrowser dentro de AppData, protegidos con Windows DPAPI según el sitio.",
           "**Código abierto.** El código fuente es público en GitHub bajo GPL-3.0.",
-          "**Versiones frecuentes.** Las versiones 0.1.55 a 0.1.60 aparecieron entre el 12 y el 26 de octubre de 2026."
+          "**Versiones frecuentes.** Las versiones 0.1.55 a 0.1.60 aparecieron entre el 12 y el 26 de octubre de 2026.",
+          "**Spaces y pestañas verticales.** Según el creador, los Spaces separan cookies, cachés e inicios de sesión para usar cuentas de trabajo y personales a la vez, junto a una barra de pestañas vertical.",
+          "**Terminal integrada.** La barra lateral incluye una terminal PowerShell o CMD; según el creador, las órdenes que sugiere Sidekick requieren por defecto aprobación manual.",
+          "**Flujos de trabajo, MCP y streaming.** El sitio enumera 48 flujos de trabajo agénticos, conexión con servidores MCP y reproducción Widevine L3 para servicios como Netflix y Spotify."
         ],
-        "note": "La página de funciones dice que la inferencia local integrada en el navegador aún no se ha publicado y que descargar un modelo no implica por sí solo una inferencia utilizable; esto es independiente de usar Ollama."
+        "note": "La página de funciones dice que la inferencia local integrada en el navegador aún no se ha publicado y que descargar un modelo no implica por sí solo una inferencia utilizable; esto es independiente de usar Ollama. Las notas de la versión 0.1.60 dicen en cambio que la IA local vuelve a estar incluida, así que la inferencia integrada en el navegador queda sin confirmar."
       },
       "privacy": {
         "id": "privacy",
         "title": "Flujo de datos y privacidad",
         "content": [
           "**El creador afirma que el navegador no contiene código de Google Analytics, píxeles de seguimiento ni identificadores publicitarios, y que no se envían direcciones IP ni huellas de hardware a sus servidores.** No hay cuenta, y la política de privacidad dice que LastBrowser no ejecuta ningún servicio central para sincronizar perfiles. Los perfiles, el historial de navegación y las claves de API se almacenan en local, y las claves se cifran mediante Windows DPAPI según las preguntas frecuentes de la página de descarga.",
-          "La política de privacidad dice que la inferencia con Ollama en tu propio equipo es local. Un endpoint de Ollama accesible de forma remota o un modelo en la nube pueden procesar las solicitudes fuera de tu ordenador. Con Ollama Cloud y proveedores de IA externos, tus solicitudes y el contexto aportado para la tarea, como el contenido seleccionado de una pestaña, se envían al proveedor que elegiste, y borrar algo en LastBrowser no deshace lo que un proveedor ya ha recibido. La política afirma con claridad que una conexión a la nube no es procesamiento sin conexión."
+          "La política de privacidad dice que la inferencia con Ollama en tu propio equipo es local. Un endpoint de Ollama accesible de forma remota o un modelo en la nube pueden procesar las solicitudes fuera de tu ordenador. Con Ollama Cloud y proveedores de IA externos, tus solicitudes y el contexto aportado para la tarea, como el contenido seleccionado de una pestaña, se envían al proveedor que elegiste, y borrar algo en LastBrowser no deshace lo que un proveedor ya ha recibido. La política afirma con claridad que una conexión a la nube no es procesamiento sin conexión.",
+          "**Acceso a la página por defecto, según el creador:** según [IT Brief UK](https://itbrief.co.uk/story/lastbrowser-launches-open-source-browser-with-sidekick), Sidekick solo puede leer por defecto el texto seleccionado, el título de la página y la URL; el texto completo solo cuando lo autorizas para el Space actual, y el permiso caduca al poco tiempo o al salir de la página. La política de privacidad no describe este ajuste y PromptQuorum no lo ha probado."
         ],
         "callouts": [
           {
@@ -1115,7 +1170,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Rendimiento y estabilidad.** La velocidad, el uso de memoria, los fallos y la calidad de las respuestas de Sidekick con modelos locales no se han probado.",
           "**Acceso a la página por defecto.** La política de privacidad dice que el contenido seleccionado de una pestaña se envía al proveedor elegido; no se probó cuánto de una página puede leer Sidekick por defecto.",
           "**Linux.** La compilación para Linux es una versión preliminar que apareció por primera vez en la versión 0.1.60; no se ejecutó.",
-          "**Términos de la licencia.** El código fuente es GPL-3.0, mientras que el uso comercial requiere una licencia de pago; las fuentes que leímos no explican cómo encajan ambas cosas, y no se publican precios.",
+          "**Términos de la licencia.** El código fuente es GPL-3.0, mientras que el uso comercial requiere una licencia de pago; las fuentes que leímos no explican cómo encajan ambas cosas, y no se publican precios. Una noticia difiere: IT Brief UK escribió el 3 de noviembre de 2026 que es gratis para uso privado y comercial bajo GPL-3.0.",
           "**Datos del operador.** El aviso legal indica \"LastBrowser Project\" con una persona de contacto, sin dirección postal, forma jurídica ni número de registro.",
           "**Seguridad del navegador.** No se evaluaron la rapidez con la que se aplican las correcciones de seguridad de Chromium ni el efecto del estado beta temprano."
         ]
@@ -1142,6 +1197,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Plataformas": "Mac (Apple silicon)",
             "Precio / licencia": "Gratis / MIT",
             "Diferencia clave": "App de chat nativa de macOS sin relación, con inferencia local integrada; no es un navegador"
+          },
+          {
+            "App": "[BrowserOS](/es/power-local-llm/browseros-review)",
+            "Plataformas": "Mac, Windows, Linux",
+            "Precio / licencia": "Gratis / AGPL-3.0",
+            "Diferencia clave": "El modo chat usa modelos locales de Ollama o LM Studio"
+          },
+          {
+            "App": "[Brave (Leo)](https://support.brave.app/hc/en-us/articles/34070140231821-How-do-I-use-the-Bring-Your-Own-Model-BYOM-with-Brave-Leo)",
+            "Plataformas": "Windows, Mac, Linux",
+            "Precio / licencia": "Gratis / MPL-2.0",
+            "Diferencia clave": "La barra Leo admite tu propio modelo local de Ollama"
           }
         ],
         "note": "Confirma el precio, la licencia y las plataformas actuales de cada app en su propia página antes de elegir."
@@ -1156,7 +1223,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "¿LastBrowser es gratis para uso comercial?",
-            "a": "No. El sitio dice que LastBrowser es gratis para uso personal, educación e investigación, y que el uso comercial en empresas requiere una licencia de pago. No se publican precios; la página para empresas remite a contactar con el proyecto."
+            "a": "Las fuentes se contradicen. El sitio web, consultado el 19 de diciembre de 2026, dice que es gratis para uso personal, educación e investigación y que el uso comercial en empresas requiere una licencia de pago, sin precios publicados. [IT Brief UK informó el 3 de noviembre de 2026](https://itbrief.co.uk/story/lastbrowser-launches-open-source-browser-with-sidekick) de que es gratis para uso privado y comercial bajo GPL-3.0, y citó al fundador diciendo que antes se había planteado una licencia comercial. Pregunta por escrito al proyecto antes de usarlo en el trabajo."
           },
           {
             "q": "¿El Sidekick de LastBrowser es lo mismo que la app de macOS Sidekick?",
@@ -1168,26 +1235,33 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "¿Cada cuánto se publica una versión de LastBrowser?",
-            "a": "Las versiones de GitHub muestran la 0.1.55 el 12 de octubre, la 0.1.56 el 13 de octubre, la 0.1.58 el 17 de octubre, la 0.1.59 el 22 de octubre y la 0.1.60 el 26 de octubre de 2026, es decir, llegan versiones cada pocos días."
+            "a": "Las versiones de GitHub muestran la 0.1.55 el 12 de octubre, la 0.1.56 el 13 de octubre, la 0.1.58 el 17 de octubre, la 0.1.59 el 22 de octubre y la 0.1.60 el 26 de octubre de 2026. Hasta el 19 de diciembre de 2026 no había aparecido otra versión estable; el 20 de noviembre se publicó la beta candidata para Windows 0.1.62 RC2."
+          },
+          {
+            "q": "¿Qué hago si una página larga no cabe en el modelo local de Ollama?",
+            "a": "Aumenta la longitud de contexto. La [documentación de Ollama](https://docs.ollama.com/context-length) indica por defecto 4k tokens con menos de 24 GiB de VRAM y 32k entre 24 y 48 GiB. Se cambia con el control deslizante en los ajustes de la app de Ollama o con OLLAMA_CONTEXT_LENGTH; más contexto exige más memoria, y ollama ps muestra el valor en uso. Las fuentes de LastBrowser no dicen si fija un valor propio."
           }
         ]
       },
       "verdict": {
         "id": "verdict",
         "title": "Veredicto",
-        "content": "LastBrowser ofrece un navegador de escritorio gratuito para Windows con una versión preliminar para Linux y una barra lateral Sidekick integrada que puede usar modelos locales de Ollama, una base de código abierta bajo GPL-3.0 y ninguna cuenta. En contra, el proyecto tiene solo unas semanas y está en beta, la compilación para Linux es preliminar, el uso comercial requiere una licencia de pago con precios sin publicar, la política de privacidad envía el contexto de la tarea a cualquier proveedor en la nube que elijas, y la velocidad, la estabilidad y la calidad de las respuestas no se han probado. Encaja con usuarios de Windows que ya ejecutan Ollama y quieren probar un navegador con IA; quien necesite un navegador maduro y auditado debería tratar la documentación como una declaración, no como una prueba."
+        "content": "LastBrowser ofrece un navegador de escritorio gratuito para Windows con una versión preliminar para Linux y una barra lateral Sidekick integrada que puede usar modelos locales de Ollama, una base de código abierta bajo GPL-3.0 y ninguna cuenta. En contra, el proyecto tiene solo unas semanas y está en beta, la compilación para Linux es preliminar, el sitio web exige una licencia de pago para el uso comercial con precios sin publicar, la política de privacidad envía el contexto de la tarea a cualquier proveedor en la nube que elijas, y la velocidad, la estabilidad y la calidad de las respuestas no se han probado. Encaja con usuarios de Windows que ya ejecutan Ollama y quieren probar un navegador con IA; quien necesite un navegador maduro y auditado debería tratar la documentación como una declaración, no como una prueba."
       },
       "sources": {
         "id": "sources",
         "title": "Fuentes",
         "items": [
-          "[Sitio web de LastBrowser](https://lastbrowser.com) — funciones, plataformas, precio y resumen de Sidekick, consultado el 6 de noviembre de 2026.",
-          "[Página de descarga de LastBrowser](https://lastbrowser.com/download/) — compilaciones, versión, firma y preguntas frecuentes, consultado el 6 de noviembre de 2026.",
-          "[Política de privacidad de LastBrowser](https://lastbrowser.com/privacy/) — declaración sobre telemetría y flujo de datos según el tipo de proveedor, consultado el 6 de noviembre de 2026.",
-          "[Página de funciones de LastBrowser](https://lastbrowser.com/features/) — compatibilidad con Ollama y estado de la inferencia local integrada, consultado el 6 de noviembre de 2026.",
-          "[Página para empresas de LastBrowser](https://lastbrowser.com/enterprise/) — planes comunitario y comercial, consultado el 6 de noviembre de 2026.",
-          "[Aviso legal de LastBrowser](https://lastbrowser.com/imprint/) — datos del operador y declaración de licencia, consultado el 6 de noviembre de 2026.",
-          "[LastBrowser en GitHub](https://github.com/Loggableim/lastbrowser) — versiones, archivos, notas de versión y licencia, consultado el 6 de noviembre de 2026."
+          "[Sitio web de LastBrowser](https://lastbrowser.com) — funciones, plataformas, precio y resumen de Sidekick, consultado el 19 de diciembre de 2026.",
+          "[Página de descarga de LastBrowser](https://lastbrowser.com/download/) — compilaciones, versión, firma y preguntas frecuentes, consultado el 19 de diciembre de 2026.",
+          "[Política de privacidad de LastBrowser](https://lastbrowser.com/privacy/) — declaración sobre telemetría y flujo de datos según el tipo de proveedor, consultado el 19 de diciembre de 2026.",
+          "[Página de funciones de LastBrowser](https://lastbrowser.com/features/) — compatibilidad con Ollama y estado de la inferencia local integrada, consultado el 19 de diciembre de 2026.",
+          "[Página para empresas de LastBrowser](https://lastbrowser.com/enterprise/) — planes comunitario y comercial, consultado el 19 de diciembre de 2026.",
+          "[Aviso legal de LastBrowser](https://lastbrowser.com/imprint/) — datos del operador y declaración de licencia, consultado el 19 de diciembre de 2026.",
+          "[LastBrowser en GitHub](https://github.com/Loggableim/lastbrowser) — versiones, archivos, notas de versión y licencia, consultado el 19 de diciembre de 2026.",
+          "[IT Brief UK: LastBrowser launches open-source browser with Sidekick](https://itbrief.co.uk/story/lastbrowser-launches-open-source-browser-with-sidekick) — noticia del 3 de noviembre de 2026 con las declaraciones del creador sobre origen, licencia y acceso a la página (en inglés).",
+          "[Documentación de Ollama: longitud de contexto](https://docs.ollama.com/context-length) — valores por defecto y cómo cambiarlos, consultado el 19 de diciembre de 2026.",
+          "[Ayuda de Brave: Bring Your Own Model](https://support.brave.app/hc/en-us/articles/34070140231821-How-do-I-use-the-Bring-Your-Own-Model-BYOM-with-Brave-Leo) — modelos locales en Brave Leo, consultado el 19 de diciembre de 2026."
         ]
       },
       "relatedReading": {
@@ -1197,7 +1271,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Reseña de Page Assist](/es/local-llms/page-assist-review) — una barra lateral en forma de extensión de navegador que funciona con Ollama.",
           "[Reseña de Sidekick](/es/power-local-llm/sidekick-review) — una app nativa de macOS, sin relación, para chatear con un LLM local.",
           "[Directorio de software LLM local](/es/directory) — el catálogo completo de herramientas de IA local.",
-          "[Reseña de Nanobrowser](/es/power-local-llm/nanobrowser-review) — una extensión gratuita y de código abierto para Chrome y Edge cuyo agente hace clic y escribe en tu propio navegador, con un modelo en la nube o un modelo local de Ollama o LM Studio."
+          "[Reseña de Nanobrowser](/es/power-local-llm/nanobrowser-review) — una extensión gratuita y de código abierto para Chrome y Edge cuyo agente hace clic y escribe en tu propio navegador, con un modelo en la nube o un modelo local de Ollama o LM Studio.",
+          "[Reseña de BrowserOS](/es/power-local-llm/browseros-review) — un navegador con IA de código abierto que puede chatear con modelos locales."
         ]
       }
     }
@@ -1206,7 +1281,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-11-06",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-19",
     "next_refresh_due": "2027-05-06",
     "theme": "Easiest Desktop Apps",
     "heroImage": "/images/lastbrowser-review-hero-fr.webp",
@@ -1234,7 +1309,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Windows PC",
       "Linux PC"
     ],
-    "leadAnswerBlock": "**LastBrowser (version 0.1.60 bêta, publiée le 26 octobre 2026) est un navigateur de bureau gratuit pour Windows 10 et 11, avec un aperçu Linux, qui inclut la barre latérale IA Sidekick, laquelle peut utiliser un modèle Ollama local ou un fournisseur cloud que vous configurez.** La réserve décisive : Sidekick envoie le contexte de la tâche, par exemple le contenu d’un onglet sélectionné, au fournisseur que vous choisissez, de sorte que seule une configuration Ollama locale garde ces données sur votre machine.",
+    "leadAnswerBlock": "**LastBrowser 0.1.60 bêta est un navigateur gratuit pour Windows (aperçu Linux) dont la barre Sidekick utilise Ollama local ou le cloud.** Le contexte part chez ce fournisseur ; seul le local le garde chez vous.",
     "quickAnswerTop": {
       "fr": {
         "question": "Sidekick de LastBrowser peut-il utiliser un modèle Ollama local ?",
@@ -1242,9 +1317,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "Ollama et un modèle sont une installation distincte ; le navigateur n’en fournit pas.",
           "La page des fonctions indique que l’inférence intégrée sur l’appareil n’est pas encore disponible.",
-          "Gratuit pour un usage personnel, pédagogique et de recherche ; l’usage commercial en entreprise exige une licence payante, et aucun prix n’est publié."
+          "Gratuit pour un usage personnel, pédagogique et de recherche ; l’usage commercial en entreprise exige une licence payante, et aucun prix n’est publié (conditions du site ; un article de presse diverge)."
         ],
-        "updatedDate": "2026-11"
+        "updatedDate": "2026-12"
       }
     },
     "toc": [
@@ -1321,7 +1396,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Maintenance : la version 0.1.60 est sortie le 26 octobre 2026 et le dépôt a été mis à jour le 3 novembre 2026, donc aucun avertissement de projet inactif ne s’applique ; le projet est jeune, avec des versions bêta.",
+          "Maintenance : la version 0.1.60 est sortie le 26 octobre 2026 et le dépôt a été mis à jour le 10 décembre 2026, donc aucun avertissement de projet inactif ne s’applique ; le projet est jeune, avec des versions bêta. Une version bêta candidate Windows non signée (0.1.62 RC2) a suivi le 20 novembre 2026.",
           "Coût : gratuit pour un usage personnel, pédagogique et de recherche ; l’usage commercial exige une licence payante, et les sources ne publient aucun prix.",
           "Plateformes : Windows 10 et 11 (64 bits) comme cible principale, Linux x64 en aperçu, pas de version macOS.",
           "IA : apportez les identifiants de votre fournisseur ou utilisez des modèles Ollama locaux ; le modèle sur l’appareil qui serait livré dans le navigateur n’est pas encore disponible.",
@@ -1330,7 +1405,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Cette analyse repose sur lastbrowser.com, sa politique de confidentialité et ses mentions légales, ainsi que sur les versions GitHub et les données du dépôt, consultés le 6 novembre 2026. PromptQuorum n’a ni installé, ni exécuté, ni mesuré l’appli : la vitesse, la stabilité et la qualité des réponses ne sont pas évaluées. Le Sidekick de LastBrowser n’a aucun lien avec l’appli macOS Sidekick testée ailleurs sur ce site."
+            "text": "Cette analyse repose sur lastbrowser.com, sa politique de confidentialité et ses mentions légales, ainsi que sur les versions GitHub et les données du dépôt, consultés le 6 novembre et le 19 décembre 2026, ainsi qu’un article d’IT Brief UK. PromptQuorum n’a ni installé, ni exécuté, ni mesuré l’appli : la vitesse, la stabilité et la qualité des réponses ne sont pas évaluées. Le Sidekick de LastBrowser n’a aucun lien avec l’appli macOS Sidekick testée ailleurs sur ce site."
           }
         ]
       },
@@ -1339,7 +1414,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Qu’est-ce que LastBrowser ?",
         "content": [
           "**LastBrowser est un navigateur de bureau basé sur Electron, avec un assistant IA, Sidekick, intégré comme barre latérale plutôt qu’ajouté comme extension.** Le dépôt GitHub le décrit comme un navigateur de bureau pour Windows construit avec Electron, React et TypeScript, plus un backend Python local qui exécute Sidekick ; le README le qualifie de Windows d’abord.",
-          "Le créateur présente Sidekick avec trois personas (pragmatique, chercheur et développeur), une fonction de terminal et des espaces de travail appelés Spaces, et liste une comparaison avec Chrome, Edge, Brave et Arc ; ces comparaisons sont des affirmations marketing que PromptQuorum n’a pas vérifiées. Le projet est publié sous le nom « LastBrowser Project » et le dépôt a été créé le 18 septembre 2026."
+          "Le créateur présente Sidekick avec trois personas (pragmatique, chercheur et développeur), une fonction de terminal et des espaces de travail appelés Spaces, et liste une comparaison avec Chrome, Edge, Brave et Arc ; ces comparaisons sont des affirmations marketing que PromptQuorum n’a pas vérifiées. Le projet est publié sous le nom « LastBrowser Project » et le dépôt a été créé le 18 septembre 2026.",
+          "[IT Brief UK a indiqué le 3 novembre 2026](https://itbrief.co.uk/story/lastbrowser-launches-open-source-browser-with-sidekick) que le projet est développé de façon indépendante à Innsbruck, en Autriche."
         ]
       },
       "getIt": {
@@ -1386,7 +1462,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Comment l’obtenir": "[GitHub, GPL-3.0](https://github.com/Loggableim/lastbrowser)"
           }
         ],
-        "note": "Version examinée : 0.1.60 bêta (26 octobre 2026). Les notes de version indiquent que l’installateur Windows et la version portable sont signés avec un certificat Certum et listent des sommes de contrôle dans un fichier SHA256SUMS ; la version Linux est nouvelle dans cette publication. La page de téléchargement explique aussi comment procéder si Windows SmartScreen affiche un avertissement pour une nouvelle version."
+        "note": "Version examinée : 0.1.60 bêta (26 octobre 2026). Les notes de version indiquent que l’installateur Windows et la version portable sont signés avec un certificat Certum et listent des sommes de contrôle dans un fichier SHA256SUMS ; la version Linux est nouvelle dans cette publication. La page de téléchargement explique aussi comment procéder si Windows SmartScreen affiche un avertissement pour une nouvelle version. Une version candidate 0.1.62 RC2 (20 novembre 2026, paquet MSIX non signé) figure sur GitHub en préversion et n’est pas traitée ici."
       },
       "requirements": {
         "id": "requirements",
@@ -1432,7 +1508,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "title": "Installer Ollama et un modèle",
-            "whyItMatters": "Pour des réponses locales, installez Ollama séparément et téléchargez un modèle ; le navigateur n’en inclut pas."
+            "whyItMatters": "Pour des réponses locales, installez Ollama séparément et téléchargez un modèle ; le navigateur n’en inclut pas. Par défaut, Ollama utilise 4k tokens de contexte sous 24 Gio de VRAM, ce qu’une longue page peut dépasser."
           },
           {
             "title": "Choisir un fournisseur dans Sidekick",
@@ -1440,7 +1516,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "title": "Surveiller les mises à jour",
-            "whyItMatters": "La page de téléchargement décrit des mises à jour automatiques en arrière-plan pour l’installateur Setup, et les versions arrivent tous les quelques jours à ce stade."
+            "whyItMatters": "La page de téléchargement décrit des mises à jour automatiques en arrière-plan pour l’installateur Setup. Au 19 décembre 2026, la dernière version stable était toujours la 0.1.60 du 26 octobre."
           }
         ]
       },
@@ -1455,16 +1531,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Sans compte.** Le site et la politique de confidentialité indiquent qu’il n’y a ni inscription, ni service de synchronisation, ni stockage central des profils.",
           "**Données de profil locales.** L’historique de navigation, les onglets et les mots de passe enregistrés sont stockés sur le PC dans le dossier LastBrowser sous AppData, protégés par Windows DPAPI selon le site.",
           "**Open source.** Le code source est public sur GitHub sous licence GPL-3.0.",
-          "**Versions fréquentes.** Les versions 0.1.55 à 0.1.60 sont apparues entre le 12 et le 26 octobre 2026."
+          "**Versions fréquentes.** Les versions 0.1.55 à 0.1.60 sont apparues entre le 12 et le 26 octobre 2026.",
+          "**Spaces et onglets verticaux.** Selon le créateur, les Spaces séparent cookies, caches et connexions pour utiliser côte à côte comptes professionnels et personnels, avec une barre d’onglets verticale.",
+          "**Terminal intégré.** La barre latérale contient un terminal PowerShell ou CMD ; selon le créateur, les commandes suggérées par Sidekick demandent par défaut une validation manuelle.",
+          "**Workflows, MCP et streaming.** Le site annonce 48 workflows agentiques, la connexion à des serveurs MCP et la lecture Widevine L3 pour des services comme Netflix et Spotify."
         ],
-        "note": "La page des fonctions indique que l’inférence locale intégrée au navigateur n’est pas encore disponible et que télécharger un modèle ne signifie pas à lui seul une inférence utilisable ; cela est distinct de l’utilisation d’Ollama."
+        "note": "La page des fonctions indique que l’inférence locale intégrée au navigateur n’est pas encore disponible et que télécharger un modèle ne signifie pas à lui seul une inférence utilisable ; cela est distinct de l’utilisation d’Ollama. Les notes de la version 0.1.60 indiquent au contraire que l’IA locale est de nouveau incluse : l’inférence intégrée au navigateur reste donc non confirmée."
       },
       "privacy": {
         "id": "privacy",
         "title": "Flux de données et confidentialité",
         "content": [
           "**Le créateur indique que le navigateur ne contient ni code Google Analytics, ni pixels de suivi, ni identifiants publicitaires, et qu’aucune adresse IP ni empreinte matérielle n’est envoyée à ses serveurs.** Il n’y a pas de compte, et la politique de confidentialité précise que LastBrowser n’exploite aucun service central de synchronisation des profils. Les profils, l’historique de navigation et les clés d’API sont stockés localement, les clés étant chiffrées via Windows DPAPI d’après la FAQ de la page de téléchargement.",
-          "La politique de confidentialité indique que l’inférence avec Ollama sur votre propre machine est locale. Un point d’accès Ollama accessible à distance ou un modèle cloud peut traiter les requêtes en dehors de votre ordinateur. Pour Ollama Cloud et les fournisseurs d’IA externes, vos requêtes et le contexte fourni pour la tâche, par exemple le contenu d’un onglet sélectionné, sont envoyés au fournisseur que vous avez choisi, et une suppression dans LastBrowser n’annule pas ce qu’un fournisseur a déjà reçu. La politique précise sans détour qu’une connexion cloud n’est pas un traitement hors ligne."
+          "La politique de confidentialité indique que l’inférence avec Ollama sur votre propre machine est locale. Un point d’accès Ollama accessible à distance ou un modèle cloud peut traiter les requêtes en dehors de votre ordinateur. Pour Ollama Cloud et les fournisseurs d’IA externes, vos requêtes et le contexte fourni pour la tâche, par exemple le contenu d’un onglet sélectionné, sont envoyés au fournisseur que vous avez choisi, et une suppression dans LastBrowser n’annule pas ce qu’un fournisseur a déjà reçu. La politique précise sans détour qu’une connexion cloud n’est pas un traitement hors ligne.",
+          "**Accès aux pages par défaut, selon le créateur :** d’après [IT Brief UK](https://itbrief.co.uk/story/lastbrowser-launches-open-source-browser-with-sidekick), Sidekick ne lit par défaut que le texte sélectionné, le titre de la page et l’URL ; le texte complet seulement après votre autorisation pour le Space en cours, et ce droit expire au bout d’un court moment ou quand vous quittez la page. La politique de confidentialité ne décrit pas ce réglage et PromptQuorum ne l’a pas testé."
         ],
         "callouts": [
           {
@@ -1489,7 +1569,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Performances et stabilité.** La vitesse, l’utilisation de la mémoire, les plantages et la qualité des réponses de Sidekick avec des modèles locaux n’ont pas été testés.",
           "**Accès aux pages par défaut.** La politique de confidentialité indique que le contenu des onglets sélectionnés est envoyé au fournisseur choisi ; la part d’une page que Sidekick peut lire par défaut n’a pas été testée.",
           "**Linux.** La version Linux est un aperçu apparu avec la version 0.1.60 ; elle n’a pas été exécutée.",
-          "**Conditions de licence.** Le code source est sous GPL-3.0, alors que l’usage commercial exige une licence payante ; les sources que nous avons lues n’expliquent pas comment les deux s’articulent, et aucun prix n’est publié.",
+          "**Conditions de licence.** Le code source est sous GPL-3.0, alors que l’usage commercial exige une licence payante ; les sources que nous avons lues n’expliquent pas comment les deux s’articulent, et aucun prix n’est publié. Un article de presse diverge : IT Brief UK a écrit le 3 novembre 2026 que le logiciel est gratuit pour un usage privé et commercial sous GPL-3.0.",
           "**Informations sur l’exploitant.** Les mentions légales indiquent « LastBrowser Project » avec une personne de contact, sans adresse postale, forme juridique ni numéro de registre.",
           "**Sécurité du navigateur.** La rapidité des correctifs de sécurité de Chromium et l’effet du statut de bêta précoce n’ont pas été évalués."
         ]
@@ -1516,6 +1596,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Plateformes": "Mac (Apple silicon)",
             "Prix / licence": "Gratuit / MIT",
             "Différence clé": "Appli de chat native pour macOS sans rapport, avec inférence locale intégrée ; pas un navigateur"
+          },
+          {
+            "Appli": "[BrowserOS](/fr/power-local-llm/browseros-review)",
+            "Plateformes": "Mac, Windows, Linux",
+            "Prix / licence": "Gratuit / AGPL-3.0",
+            "Différence clé": "Le mode chat tourne avec des modèles Ollama ou LM Studio"
+          },
+          {
+            "Appli": "[Brave (Leo)](https://support.brave.app/hc/en-us/articles/34070140231821-How-do-I-use-the-Bring-Your-Own-Model-BYOM-with-Brave-Leo)",
+            "Plateformes": "Windows, Mac, Linux",
+            "Prix / licence": "Gratuit / MPL-2.0",
+            "Différence clé": "La barre Leo accepte votre propre modèle Ollama local"
           }
         ],
         "note": "Vérifiez le prix, la licence et les plateformes de chaque appli sur sa propre page avant de choisir."
@@ -1530,7 +1622,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "LastBrowser est-il gratuit pour un usage commercial ?",
-            "a": "Non. Le site indique que LastBrowser est gratuit pour un usage personnel, pédagogique et de recherche, et que l’usage commercial en entreprise exige une licence payante. Aucun prix n’est publié ; la page entreprise renvoie vers un contact avec le projet."
+            "a": "Les sources se contredisent. Le site, consulté le 19 décembre 2026, indique la gratuité pour un usage personnel, pédagogique et de recherche et exige une licence payante pour l’usage commercial en entreprise, sans prix publié. [IT Brief UK a rapporté le 3 novembre 2026](https://itbrief.co.uk/story/lastbrowser-launches-open-source-browser-with-sidekick) qu’il est gratuit pour un usage privé et commercial sous GPL-3.0, citant le fondateur selon qui une licence commerciale avait d’abord été envisagée. Demandez une réponse écrite au projet avant un usage professionnel."
           },
           {
             "q": "Le Sidekick de LastBrowser est-il le même que l’appli macOS Sidekick ?",
@@ -1542,26 +1634,33 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "À quel rythme LastBrowser publie-t-il des versions ?",
-            "a": "Les versions GitHub montrent 0.1.55 le 12 octobre, 0.1.56 le 13 octobre, 0.1.58 le 17 octobre, 0.1.59 le 22 octobre et 0.1.60 le 26 octobre 2026, soit une version tous les quelques jours."
+            "a": "Les versions GitHub montrent 0.1.55 le 12 octobre, 0.1.56 le 13 octobre, 0.1.58 le 17 octobre, 0.1.59 le 22 octobre et 0.1.60 le 26 octobre 2026. Au 19 décembre 2026, aucune version stable plus récente n’était parue ; la version candidate Windows 0.1.62 RC2 a été publiée le 20 novembre."
+          },
+          {
+            "q": "Que faire si une longue page web ne tient pas dans le modèle Ollama local ?",
+            "a": "Augmentez la longueur de contexte. La [documentation d’Ollama](https://docs.ollama.com/context-length) donne par défaut 4k tokens sous 24 Gio de VRAM et 32k entre 24 et 48 Gio. Elle se règle avec le curseur des paramètres de l’application Ollama ou via OLLAMA_CONTEXT_LENGTH ; plus de contexte demande plus de mémoire, et ollama ps affiche la valeur active. Les sources de LastBrowser ne disent pas s’il impose sa propre valeur."
           }
         ]
       },
       "verdict": {
         "id": "verdict",
         "title": "Verdict",
-        "content": "LastBrowser propose un navigateur de bureau gratuit pour Windows, avec un aperçu Linux et une barre latérale Sidekick intégrée qui peut utiliser des modèles Ollama locaux, un code ouvert sous GPL-3.0 et aucun compte. En contrepartie, le projet n’a que quelques semaines et reste en bêta, la version Linux est un aperçu, l’usage commercial exige une licence payante dont les prix ne sont pas publiés, la politique de confidentialité envoie le contexte de la tâche à tout fournisseur cloud que vous choisissez, et la vitesse, la stabilité et la qualité des réponses n’ont pas été testées. L’appli convient aux utilisateurs de Windows qui font déjà tourner Ollama et veulent essayer un navigateur IA ; qui a besoin d’un navigateur mature et audité doit considérer la documentation comme une déclaration, pas comme une preuve."
+        "content": "LastBrowser propose un navigateur de bureau gratuit pour Windows, avec un aperçu Linux et une barre latérale Sidekick intégrée qui peut utiliser des modèles Ollama locaux, un code ouvert sous GPL-3.0 et aucun compte. En contrepartie, le projet n’a que quelques semaines et reste en bêta, la version Linux est un aperçu, le site exige une licence payante pour l’usage commercial dont les prix ne sont pas publiés, la politique de confidentialité envoie le contexte de la tâche à tout fournisseur cloud que vous choisissez, et la vitesse, la stabilité et la qualité des réponses n’ont pas été testées. L’appli convient aux utilisateurs de Windows qui font déjà tourner Ollama et veulent essayer un navigateur IA ; qui a besoin d’un navigateur mature et audité doit considérer la documentation comme une déclaration, pas comme une preuve."
       },
       "sources": {
         "id": "sources",
         "title": "Sources",
         "items": [
-          "[Site web de LastBrowser](https://lastbrowser.com) — fonctions, plateformes, prix et résumé de Sidekick, consulté le 6 novembre 2026.",
-          "[Page de téléchargement de LastBrowser](https://lastbrowser.com/download/) — versions, numéro de version, signature et FAQ, consultée le 6 novembre 2026.",
-          "[Politique de confidentialité de LastBrowser](https://lastbrowser.com/privacy/) — déclaration sur la télémétrie et flux de données par type de fournisseur, consultée le 6 novembre 2026.",
-          "[Page des fonctions de LastBrowser](https://lastbrowser.com/features/) — prise en charge d’Ollama et état de l’inférence locale intégrée, consultée le 6 novembre 2026.",
-          "[Page entreprise de LastBrowser](https://lastbrowser.com/enterprise/) — offres communautaire et commerciale, consultée le 6 novembre 2026.",
-          "[Mentions légales de LastBrowser](https://lastbrowser.com/imprint/) — informations sur l’exploitant et déclaration de licence, consultées le 6 novembre 2026.",
-          "[LastBrowser sur GitHub](https://github.com/Loggableim/lastbrowser) — versions, fichiers, notes de version et licence, consultés le 6 novembre 2026."
+          "[Site web de LastBrowser](https://lastbrowser.com) — fonctions, plateformes, prix et résumé de Sidekick, consulté le 19 décembre 2026.",
+          "[Page de téléchargement de LastBrowser](https://lastbrowser.com/download/) — versions, numéro de version, signature et FAQ, consultée le 19 décembre 2026.",
+          "[Politique de confidentialité de LastBrowser](https://lastbrowser.com/privacy/) — déclaration sur la télémétrie et flux de données par type de fournisseur, consultée le 19 décembre 2026.",
+          "[Page des fonctions de LastBrowser](https://lastbrowser.com/features/) — prise en charge d’Ollama et état de l’inférence locale intégrée, consultée le 19 décembre 2026.",
+          "[Page entreprise de LastBrowser](https://lastbrowser.com/enterprise/) — offres communautaire et commerciale, consultée le 19 décembre 2026.",
+          "[Mentions légales de LastBrowser](https://lastbrowser.com/imprint/) — informations sur l’exploitant et déclaration de licence, consultées le 19 décembre 2026.",
+          "[LastBrowser sur GitHub](https://github.com/Loggableim/lastbrowser) — versions, fichiers, notes de version et licence, consultés le 19 décembre 2026.",
+          "[IT Brief UK : LastBrowser launches open-source browser with Sidekick](https://itbrief.co.uk/story/lastbrowser-launches-open-source-browser-with-sidekick) — article du 3 novembre 2026 avec les déclarations du créateur sur l’origine, la licence et l’accès aux pages (en anglais).",
+          "[Documentation Ollama : longueur de contexte](https://docs.ollama.com/context-length) — valeurs par défaut et réglage, consulté le 19 décembre 2026.",
+          "[Aide Brave : Bring Your Own Model](https://support.brave.app/hc/en-us/articles/34070140231821-How-do-I-use-the-Bring-Your-Own-Model-BYOM-with-Brave-Leo) — modèles locaux dans Brave Leo, consulté le 19 décembre 2026."
         ]
       },
       "relatedReading": {
@@ -1571,7 +1670,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Test de Page Assist](/fr/local-llms/page-assist-review) — une barre latérale en extension de navigateur qui fonctionne avec Ollama.",
           "[Test de Sidekick](/fr/power-local-llm/sidekick-review) — une appli macOS native, sans rapport, pour discuter avec un LLM local.",
           "[Répertoire des logiciels LLM locaux](/fr/directory) — le catalogue complet des outils d’IA locale.",
-          "[Test de Nanobrowser](/fr/power-local-llm/nanobrowser-review) — une extension gratuite et open source pour Chrome et Edge dont l'agent clique et saisit du texte dans votre propre navigateur, avec un modèle cloud ou un modèle local Ollama ou LM Studio."
+          "[Test de Nanobrowser](/fr/power-local-llm/nanobrowser-review) — une extension gratuite et open source pour Chrome et Edge dont l'agent clique et saisit du texte dans votre propre navigateur, avec un modèle cloud ou un modèle local Ollama ou LM Studio.",
+          "[Test de BrowserOS](/fr/power-local-llm/browseros-review) — un navigateur IA open source capable de discuter avec des modèles locaux."
         ]
       }
     }
@@ -1580,7 +1680,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-11-06",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-19",
     "next_refresh_due": "2027-05-06",
     "theme": "Easiest Desktop Apps",
     "heroImage": "/images/lastbrowser-review-hero-ja.webp",
@@ -1608,7 +1708,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Windows PC",
       "Linux PC"
     ],
-    "leadAnswerBlock": "**LastBrowser（バージョン0.1.60ベータ、2026年10月26日公開）は、Windows 10と11向けの無料デスクトップブラウザで、Linux向けにはプレビュー版があり、ローカルのOllamaモデルまたは自分で設定したクラウドプロバイダーを使えるSidekick AIサイドバーを備えています。**最大の注意点は、Sidekickが選択したタブの内容などのタスクコンテキストを、選んだプロバイダーに送ることです。そのため、データがマシンの外に出ないのはローカルのOllama構成だけです。",
+    "leadAnswerBlock": "**LastBrowser 0.1.60ベータは、Windows 10／11向け（Linuxはプレビュー）の無料ブラウザで、ローカルのOllamaや任意のクラウドを使えるAIサイドバーSidekickを内蔵します。**選択中のタブ内容などはそのプロバイダーに送られ、手元に残るのはローカルのOllamaだけです。",
     "quickAnswerTop": {
       "ja": {
         "question": "LastBrowserのSidekickはローカルのOllamaモデルで動きますか？",
@@ -1616,9 +1716,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "Ollamaとモデルは別途インストールが必要で、ブラウザには同梱されていません。",
           "機能ページでは、ブラウザ内蔵のオンデバイス推論は未公開と記載されています。",
-          "個人利用、教育、研究は無料。企業での商用利用は有料ライセンスが必要で、価格は公表されていません。"
+          "個人利用、教育、研究は無料。企業での商用利用は有料ライセンスが必要で、価格は公表されていません（公式サイトの条件。異なる報道もあります）。"
         ],
-        "updatedDate": "2026-11"
+        "updatedDate": "2026-12"
       }
     },
     "toc": [
@@ -1695,7 +1795,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "メンテナンス：バージョン0.1.60は2026年10月26日に公開され、リポジトリは2026年11月3日に更新されたため、更新停止の警告は付きません。ただしプロジェクトは新しく、ベータ版のリリースです。",
+          "メンテナンス：バージョン0.1.60は2026年10月26日に公開され、リポジトリは2026年12月10日に更新されたため、更新停止の警告は付きません。ただしプロジェクトは新しく、ベータ版のリリースです。2026年11月20日には署名なしのWindows向けベータ候補（0.1.62 RC2）が出ています。",
           "費用：個人利用、教育、研究は無料です。商用利用は有料ライセンスが必要で、情報源に価格は載っていません。",
           "対応環境：主な対象はWindows 10と11（64ビット）、Linux x64はプレビュー、macOS版はありません。",
           "AI：自分のプロバイダーの認証情報を使うか、ローカルのOllamaモデルを使います。ブラウザ内に収める予定のオンデバイスモデルは未公開です。",
@@ -1704,7 +1804,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "このレビューは、2026年11月6日に確認したlastbrowser.com、そのプライバシーポリシーと運営者情報、GitHubのリリースとリポジトリのデータに基づきます。PromptQuorumはアプリをインストール・実行・計測していないため、速度、安定性、回答品質は評価していません。LastBrowserのSidekickは、このサイトで別に取り上げているmacOSアプリのSidekickとは無関係です。"
+            "text": "このレビューは、2026年11月6日と12月19日に確認したlastbrowser.com、そのプライバシーポリシーと運営者情報、GitHubのリリースとリポジトリのデータに基づきます。PromptQuorumはアプリをインストール・実行・計測していないため、速度、安定性、回答品質は評価していません。LastBrowserのSidekickは、このサイトで別に取り上げているmacOSアプリのSidekickとは無関係です。"
           }
         ]
       },
@@ -1713,7 +1813,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "LastBrowserとは",
         "content": [
           "**LastBrowserは、AIアシスタントのSidekickを拡張機能としてではなくサイドバーとして統合した、Electronベースのデスクトップブラウザです。**GitHubのリポジトリでは、Electron、React、TypeScriptで作られたWindows向けデスクトップブラウザと、Sidekickを動かすローカルのPythonバックエンドから成るとされ、READMEはWindows優先と説明しています。",
-          "開発者はSidekickを、3つのペルソナ（実務的、調査向け、開発者向け）、ターミナル機能、Spacesと呼ぶワークスペースとともに紹介し、Chrome、Edge、Brave、Arcとの比較も掲載しています。これらの比較はマーケティング上の主張で、PromptQuorumは検証していません。プロジェクトは「LastBrowser Project」の名義で公開され、リポジトリは2026年9月18日に作られました。"
+          "開発者はSidekickを、3つのペルソナ（実務的、調査向け、開発者向け）、ターミナル機能、Spacesと呼ぶワークスペースとともに紹介し、Chrome、Edge、Brave、Arcとの比較も掲載しています。これらの比較はマーケティング上の主張で、PromptQuorumは検証していません。プロジェクトは「LastBrowser Project」の名義で公開され、リポジトリは2026年9月18日に作られました。",
+          "[IT Brief UKは2026年11月3日](https://itbrief.co.uk/story/lastbrowser-launches-open-source-browser-with-sidekick)、このプロジェクトがオーストリアのインスブルックで独立して開発されていると報じました。"
         ]
       },
       "getIt": {
@@ -1760,7 +1861,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "入手方法": "[GitHub、GPL-3.0](https://github.com/Loggableim/lastbrowser)"
           }
         ],
-        "note": "確認したバージョン：0.1.60ベータ（2026年10月26日）。リリースノートによると、Windows用のインストーラーとポータブル版にはCertumの証明書で署名があり、チェックサムはSHA256SUMSファイルに記載されています。Linux版はこのリリースで新しく加わりました。ダウンロードページには、新しいリリースでWindows SmartScreenが警告を出した場合の進め方も説明されています。"
+        "note": "確認したバージョン：0.1.60ベータ（2026年10月26日）。リリースノートによると、Windows用のインストーラーとポータブル版にはCertumの証明書で署名があり、チェックサムはSHA256SUMSファイルに記載されています。Linux版はこのリリースで新しく加わりました。ダウンロードページには、新しいリリースでWindows SmartScreenが警告を出した場合の進め方も説明されています。ベータ候補の0.1.62 RC2（2026年11月20日、署名なしのMSIXパッケージ）はGitHubにプレリリースとして掲載されていますが、本レビューの対象外です。"
       },
       "requirements": {
         "id": "requirements",
@@ -1806,7 +1907,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "title": "Ollamaとモデルをインストールする",
-            "whyItMatters": "ローカルで回答させるには、Ollamaを別途インストールしてモデルを取得します。ブラウザにモデルは含まれていません。"
+            "whyItMatters": "ローカルで回答させるには、Ollamaを別途インストールしてモデルを取得します。ブラウザにモデルは含まれていません。Ollamaの既定のコンテキスト長は、VRAMが24 GiB未満では4kトークンで、長いページは超えることがあります。"
           },
           {
             "title": "Sidekickでプロバイダーを選ぶ",
@@ -1814,7 +1915,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "title": "更新に注意する",
-            "whyItMatters": "ダウンロードページによると、セットアップ版のインストーラーはバックグラウンドで自動更新され、現時点では数日ごとにリリースが出ています。"
+            "whyItMatters": "ダウンロードページによると、セットアップ版はバックグラウンドで自動更新されます。2026年12月19日時点でも、最新の安定版は10月26日の0.1.60でした。"
           }
         ]
       },
@@ -1829,16 +1930,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**アカウント不要。**サイトとプライバシーポリシーによると、登録も、同期サービスも、プロフィールの一元保存もありません。",
           "**ローカルのプロファイルデータ。**閲覧履歴、タブ、保存したパスワードは、サイトによるとPC上のAppData内のLastBrowserフォルダに保存され、Windows DPAPIで保護されます。",
           "**オープンソース。**ソースコードはGitHubでGPL-3.0のもと公開されています。",
-          "**頻繁なリリース。**バージョン0.1.55から0.1.60までが、2026年10月12日から26日の間に出ています。"
+          "**頻繁なリリース。**バージョン0.1.55から0.1.60までが、2026年10月12日から26日の間に出ています。",
+          "**Spacesと縦型タブ。**開発者によると、SpacesはCookie、キャッシュ、ログインを分けるため、仕事用と個人用のアカウントを併用できます。縦型のタブサイドバーもあります。",
+          "**内蔵ターミナル。**サイドバーでPowerShellやCMDのターミナルが使えます。開発者によると、Sidekickが提案するコマンドは標準で手動の承認が必要です。",
+          "**ワークフロー、MCP、動画配信。**公式サイトは48のエージェントワークフロー、MCPサーバーとの接続、NetflixやSpotifyなどに使うWidevine L3再生を挙げています。"
         ],
-        "note": "機能ページによると、ブラウザ内蔵のローカル推論は未公開で、モデルをダウンロードしただけでは使える推論にはなりません。これはOllamaを使う場合とは別の話です。"
+        "note": "機能ページによると、ブラウザ内蔵のローカル推論は未公開で、モデルをダウンロードしただけでは使える推論にはなりません。これはOllamaを使う場合とは別の話です。一方で0.1.60のリリースノートには「ローカルAIが再び同梱された」とあるため、ブラウザ内蔵の推論は未確認として扱ってください。"
       },
       "privacy": {
         "id": "privacy",
         "title": "データの流れとプライバシー",
         "content": [
           "**開発者によると、ブラウザにはGoogle Analyticsのコード、トラッキングピクセル、広告IDが含まれず、IPアドレスやハードウェアのフィンガープリントも同社のサーバーに送られません。**アカウントはなく、プライバシーポリシーによるとLastBrowserにはプロファイルを同期する中央サービスもありません。プロファイル、閲覧履歴、APIキーはローカルに保存され、ダウンロードページのFAQによるとキーはWindows DPAPIで暗号化されます。",
-          "プライバシーポリシーによると、自分のマシン上のOllamaによる推論はローカルです。外部から到達できるOllamaエンドポイントやクラウドモデルでは、リクエストがお使いのコンピューターの外で処理される可能性があります。Ollama Cloudや外部のAIプロバイダーでは、リクエストと、選択したタブの内容などタスクのために渡したコンテキストが、選んだプロバイダーに送られ、LastBrowser側で削除しても、プロバイダーがすでに受け取ったものは取り消せません。ポリシーは、クラウド接続はオフライン処理ではないとはっきり述べています。"
+          "プライバシーポリシーによると、自分のマシン上のOllamaによる推論はローカルです。外部から到達できるOllamaエンドポイントやクラウドモデルでは、リクエストがお使いのコンピューターの外で処理される可能性があります。Ollama Cloudや外部のAIプロバイダーでは、リクエストと、選択したタブの内容などタスクのために渡したコンテキストが、選んだプロバイダーに送られ、LastBrowser側で削除しても、プロバイダーがすでに受け取ったものは取り消せません。ポリシーは、クラウド接続はオフライン処理ではないとはっきり述べています。",
+          "**ページへの標準のアクセス範囲（開発者の説明）：**[IT Brief UK](https://itbrief.co.uk/story/lastbrowser-launches-open-source-browser-with-sidekick)によると、Sidekickが標準で読めるのは選択したテキスト、ページのタイトル、URLだけです。ページ全文は現在のSpaceで許可した場合に限られ、その許可は短時間で切れるか、ページを離れると終了します。プライバシーポリシーにはこの標準設定の記載がなく、PromptQuorumは検証していません。"
         ],
         "callouts": [
           {
@@ -1863,7 +1968,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**性能と安定性。**速度、メモリ使用量、クラッシュ、ローカルモデルでのSidekickの回答品質は未検証です。",
           "**ページへの標準のアクセス範囲。**プライバシーポリシーでは、選択したタブの内容が選んだプロバイダーに送られるとされていますが、Sidekickが標準でページのどこまで読めるかは検証していません。",
           "**Linux。**Linux版はバージョン0.1.60で初めて登場したプレビューで、実行していません。",
-          "**ライセンス条件。**ソースはGPL-3.0ですが、商用利用には有料ライセンスが必要とされています。確認した情報源には両者がどう両立するのか説明がなく、価格も公表されていません。",
+          "**ライセンス条件。**ソースはGPL-3.0ですが、商用利用には有料ライセンスが必要とされています。確認した情報源には両者がどう両立するのか説明がなく、価格も公表されていません。報道には異なる記述もあります。IT Brief UKは2026年11月3日、GPL-3.0のもとで個人利用も商用利用も無料と伝えました。",
           "**運営者の情報。**運営者情報には「LastBrowser Project」と担当者の連絡先が記載されていますが、番地、法的形態、登記番号はありません。",
           "**ブラウザのセキュリティ。**Chromiumのセキュリティ修正の反映の速さと、初期のベータ段階であることの影響は評価していません。"
         ]
@@ -1890,6 +1995,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "対応環境": "Mac（Apple silicon）",
             "価格／ライセンス": "無料／MIT",
             "主な違い": "無関係のネイティブmacOSチャットアプリで、ローカル推論を内蔵。ブラウザではありません"
+          },
+          {
+            "アプリ": "[BrowserOS](/ja/power-local-llm/browseros-review)",
+            "対応環境": "Mac、Windows、Linux",
+            "価格／ライセンス": "無料／AGPL-3.0",
+            "主な違い": "チャットモードはローカルのOllama・LM Studioモデルに対応"
+          },
+          {
+            "アプリ": "[Brave (Leo)](https://support.brave.app/hc/en-us/articles/34070140231821-How-do-I-use-the-Bring-Your-Own-Model-BYOM-with-Brave-Leo)",
+            "対応環境": "Windows、Mac、Linux",
+            "価格／ライセンス": "無料／MPL-2.0",
+            "主な違い": "サイドバーのLeoで自前のローカルOllamaモデルも利用可能"
           }
         ],
         "note": "選ぶ前に、各アプリの現在の価格、ライセンス、対応環境を、それぞれのページで確認してください。"
@@ -1904,7 +2021,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "LastBrowserは商用利用でも無料ですか？",
-            "a": "いいえ。サイトによると、LastBrowserは個人利用、教育、研究では無料で、企業での商用利用には有料ライセンスが必要です。価格は公表されておらず、企業向けページはプロジェクトへの問い合わせを案内しています。"
+            "a": "情報源が一致していません。2026年12月19日に確認した公式サイトは、個人利用、教育、研究は無料で、企業の商用利用には有料ライセンスが必要（価格は非公開）としています。一方、[IT Brief UKは2026年11月3日](https://itbrief.co.uk/story/lastbrowser-launches-open-source-browser-with-sidekick)、GPL-3.0のもとで個人利用も商用利用も無料と報じ、当初は商用ライセンスを検討したという創業者の発言を引用しています。業務で使う前に、プロジェクトに書面で確認してください。"
           },
           {
             "q": "LastBrowserのSidekickは、macOSアプリのSidekickと同じものですか？",
@@ -1916,26 +2033,33 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "LastBrowserはどのくらいの頻度でリリースされますか？",
-            "a": "GitHubのリリースでは、0.1.55が10月12日、0.1.56が10月13日、0.1.58が10月17日、0.1.59が10月22日、0.1.60が2026年10月26日で、数日ごとにリリースが出ています。"
+            "a": "GitHubのリリースでは、0.1.55が10月12日、0.1.56が10月13日、0.1.58が10月17日、0.1.59が10月22日、0.1.60が2026年10月26日に公開されました。2026年12月19日までにそれより新しい安定版はなく、11月20日にWindows向けベータ候補の0.1.62 RC2が公開されました。"
+          },
+          {
+            "q": "長いWebページがローカルのOllamaモデルに収まらない場合は？",
+            "a": "コンテキスト長を増やします。[Ollamaのドキュメント](https://docs.ollama.com/context-length)によると、既定値はVRAM 24 GiB未満で4kトークン、24〜48 GiBで32kです。Ollamaアプリの設定のスライダーか、環境変数OLLAMA_CONTEXT_LENGTHで変更できます。コンテキストを増やすほどメモリが必要で、実際の値はollama psで確認できます。LastBrowserが独自の値を指定するかは、情報源に記載がありません。"
           }
         ]
       },
       "verdict": {
         "id": "verdict",
         "title": "総評",
-        "content": "LastBrowserは、Windows向けの無料デスクトップブラウザ（Linuxはプレビュー）で、ローカルのOllamaモデルを使えるSidekickサイドバーを内蔵し、公開されたGPL-3.0のコードベースとアカウント不要という利点があります。一方で、プロジェクトはまだ数週間でベータ版にとどまり、Linux版はプレビューで、商用利用には価格非公開の有料ライセンスが必要で、プライバシーポリシーでは選んだクラウドプロバイダーにタスクコンテキストが送られ、速度、安定性、回答品質は未検証です。すでにOllamaを使っていてAIブラウザを試したいWindowsユーザーに向いています。成熟して監査されたブラウザが必要な方は、ドキュメントを証拠ではなく申告として扱ってください。"
+        "content": "LastBrowserは、Windows向けの無料デスクトップブラウザ（Linuxはプレビュー）で、ローカルのOllamaモデルを使えるSidekickサイドバーを内蔵し、公開されたGPL-3.0のコードベースとアカウント不要という利点があります。一方で、プロジェクトはまだ数週間でベータ版にとどまり、Linux版はプレビューで、公式サイトでは商用利用に価格非公開の有料ライセンスが必要とされ、プライバシーポリシーでは選んだクラウドプロバイダーにタスクコンテキストが送られ、速度、安定性、回答品質は未検証です。すでにOllamaを使っていてAIブラウザを試したいWindowsユーザーに向いています。成熟して監査されたブラウザが必要な方は、ドキュメントを証拠ではなく申告として扱ってください。"
       },
       "sources": {
         "id": "sources",
         "title": "情報源",
         "items": [
-          "[LastBrowserのウェブサイト](https://lastbrowser.com) — 機能、対応環境、価格、Sidekickの概要。2026年11月6日確認。",
-          "[LastBrowserのダウンロードページ](https://lastbrowser.com/download/) — ビルド、バージョン、署名、FAQ。2026年11月6日確認。",
-          "[LastBrowserのプライバシーポリシー](https://lastbrowser.com/privacy/) — テレメトリに関する説明と、プロバイダー種別ごとのデータの流れ。2026年11月6日確認。",
-          "[LastBrowserの機能ページ](https://lastbrowser.com/features/) — Ollamaへの対応と、内蔵ローカル推論の状況。2026年11月6日確認。",
-          "[LastBrowserの企業向けページ](https://lastbrowser.com/enterprise/) — コミュニティ向けと商用のプラン。2026年11月6日確認。",
-          "[LastBrowserの運営者情報](https://lastbrowser.com/imprint/) — 運営者の詳細とライセンスに関する記載。2026年11月6日確認。",
-          "[GitHubのLastBrowser](https://github.com/Loggableim/lastbrowser) — リリース、アセット、リリースノート、ライセンス。2026年11月6日確認。"
+          "[LastBrowserのウェブサイト](https://lastbrowser.com) — 機能、対応環境、価格、Sidekickの概要。2026年12月19日確認。",
+          "[LastBrowserのダウンロードページ](https://lastbrowser.com/download/) — ビルド、バージョン、署名、FAQ。2026年12月19日確認。",
+          "[LastBrowserのプライバシーポリシー](https://lastbrowser.com/privacy/) — テレメトリに関する説明と、プロバイダー種別ごとのデータの流れ。2026年12月19日確認。",
+          "[LastBrowserの機能ページ](https://lastbrowser.com/features/) — Ollamaへの対応と、内蔵ローカル推論の状況。2026年12月19日確認。",
+          "[LastBrowserの企業向けページ](https://lastbrowser.com/enterprise/) — コミュニティ向けと商用のプラン。2026年12月19日確認。",
+          "[LastBrowserの運営者情報](https://lastbrowser.com/imprint/) — 運営者の詳細とライセンスに関する記載。2026年12月19日確認。",
+          "[GitHubのLastBrowser](https://github.com/Loggableim/lastbrowser) — リリース、アセット、リリースノート、ライセンス。2026年12月19日確認。",
+          "[IT Brief UK：LastBrowser launches open-source browser with Sidekick](https://itbrief.co.uk/story/lastbrowser-launches-open-source-browser-with-sidekick) — 開発元、ライセンス、ページへのアクセスに関する開発者の説明を伝える2026年11月3日の記事（英語）。",
+          "[Ollamaドキュメント：コンテキスト長](https://docs.ollama.com/context-length) — 既定値と変更方法。2026年12月19日確認。",
+          "[Braveヘルプ：Bring Your Own Model](https://support.brave.app/hc/en-us/articles/34070140231821-How-do-I-use-the-Bring-Your-Own-Model-BYOM-with-Brave-Leo) — Brave Leoでのローカルモデル利用。2026年12月19日確認。"
         ]
       },
       "relatedReading": {
@@ -1945,7 +2069,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Page Assistレビュー](/ja/local-llms/page-assist-review) — Ollamaに対応する、ブラウザ拡張機能のサイドバー。",
           "[Sidekickレビュー](/ja/power-local-llm/sidekick-review) — ローカルLLMとチャットする、無関係なネイティブのmacOSアプリ。",
           "[ローカルLLMソフトウェアディレクトリ](/ja/directory) — ローカルAIツールの全カタログ。",
-          "[Nanobrowserレビュー](/ja/power-local-llm/nanobrowser-review) — ご自身のブラウザー内でエージェントがクリックや入力を行う、ChromeとEdge向けの無料オープンソース拡張機能。クラウドモデルまたはローカルのOllama・LM Studioモデルを使えます。"
+          "[Nanobrowserレビュー](/ja/power-local-llm/nanobrowser-review) — ご自身のブラウザー内でエージェントがクリックや入力を行う、ChromeとEdge向けの無料オープンソース拡張機能。クラウドモデルまたはローカルのOllama・LM Studioモデルを使えます。",
+          "[BrowserOSレビュー](/ja/power-local-llm/browseros-review) — ローカルモデルとチャットできるオープンソースのAIブラウザ。"
         ]
       }
     }
@@ -1954,7 +2079,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-11-06",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-19",
     "next_refresh_due": "2027-05-06",
     "theme": "Easiest Desktop Apps",
     "heroImage": "/images/lastbrowser-review-hero-pt.webp",
@@ -1982,7 +2107,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "PC com Windows",
       "PC com Linux"
     ],
-    "leadAnswerBlock": "**O LastBrowser (versão 0.1.60 beta, lançada em 26 de outubro de 2026) é um navegador gratuito para computador com Windows 10 e 11, com uma versão prévia para Linux, que inclui a barra lateral de IA Sidekick, capaz de usar um modelo local do Ollama ou um provedor na nuvem que você configura.** O alerta decisivo é que o Sidekick envia o contexto da tarefa, como o conteúdo da aba selecionada, ao provedor que você escolher, então só uma configuração com Ollama local mantém esses dados na sua máquina.",
+    "leadAnswerBlock": "**O LastBrowser 0.1.60 beta é um navegador grátis para Windows (prévia Linux) cuja barra Sidekick usa Ollama local ou a nuvem.** O contexto da tarefa vai para esse provedor; só no local ele fica com você.",
     "quickAnswerTop": {
       "pt": {
         "question": "O Sidekick do LastBrowser consegue usar um modelo local do Ollama?",
@@ -1990,9 +2115,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "O Ollama e um modelo são uma instalação à parte; o navegador não inclui nenhum.",
           "A página de recursos lista a inferência embutida no próprio dispositivo como ainda não lançada.",
-          "Grátis para uso pessoal, educação e pesquisa; o uso comercial em empresas exige uma licença paga, e nenhum preço é publicado."
+          "Grátis para uso pessoal, educação e pesquisa; o uso comercial em empresas exige uma licença paga, e nenhum preço é publicado (termos do site; uma reportagem diverge)."
         ],
-        "updatedDate": "2026-11"
+        "updatedDate": "2026-12"
       }
     },
     "toc": [
@@ -2069,7 +2194,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Manutenção: a versão 0.1.60 foi lançada em 26 de outubro de 2026 e o repositório foi atualizado em 3 de novembro de 2026, então não há aviso de projeto parado; o projeto é jovem, com versões beta.",
+          "Manutenção: a versão 0.1.60 foi lançada em 26 de outubro de 2026 e o repositório foi atualizado em 10 de dezembro de 2026, então não há aviso de projeto parado; o projeto é jovem, com versões beta. Em 20 de novembro de 2026 saiu uma versão candidata beta para Windows sem assinatura (0.1.62 RC2).",
           "Custo: grátis para uso pessoal, educação e pesquisa; o uso comercial exige uma licença paga, e as fontes não publicam preços.",
           "Plataformas: Windows 10 e 11 (64 bits) como alvo principal, Linux x64 como prévia, sem versão para macOS.",
           "IA: traga as credenciais do seu provedor ou use modelos locais do Ollama; o modelo no próprio dispositivo que viria dentro do navegador ainda não foi lançado.",
@@ -2078,7 +2203,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Esta análise se baseia em lastbrowser.com, na política de privacidade e no aviso legal do site, e nas versões e nos dados do repositório no GitHub, conferidos em 6 de novembro de 2026. A PromptQuorum não instalou, executou nem mediu o desempenho do app, então velocidade, estabilidade e qualidade das respostas não foram avaliadas. O Sidekick do LastBrowser não tem relação com o app Sidekick para macOS analisado em outra parte deste site."
+            "text": "Esta análise se baseia em lastbrowser.com, na política de privacidade e no aviso legal do site, e nas versões e nos dados do repositório no GitHub, conferidos em 6 de novembro e 19 de dezembro de 2026, além de um artigo do IT Brief UK. A PromptQuorum não instalou, executou nem mediu o desempenho do app, então velocidade, estabilidade e qualidade das respostas não foram avaliadas. O Sidekick do LastBrowser não tem relação com o app Sidekick para macOS analisado em outra parte deste site."
           }
         ]
       },
@@ -2087,7 +2212,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "O que é o LastBrowser?",
         "content": [
           "**O LastBrowser é um navegador de computador baseado em Electron, com um assistente de IA, o Sidekick, integrado como barra lateral em vez de adicionado como extensão.** O repositório do GitHub o descreve como um navegador de computador para Windows construído com Electron, React e TypeScript, mais um backend local em Python que executa o Sidekick; o README o chama de Windows em primeiro lugar.",
-          "O criador apresenta o Sidekick com três personas (pragmática, pesquisadora e desenvolvedora), um recurso de terminal e espaços de trabalho chamados Spaces, e lista uma comparação com Chrome, Edge, Brave e Arc; essas comparações são afirmações de marketing que a PromptQuorum não verificou. O projeto é publicado como \"LastBrowser Project\" e o repositório foi criado em 18 de setembro de 2026."
+          "O criador apresenta o Sidekick com três personas (pragmática, pesquisadora e desenvolvedora), um recurso de terminal e espaços de trabalho chamados Spaces, e lista uma comparação com Chrome, Edge, Brave e Arc; essas comparações são afirmações de marketing que a PromptQuorum não verificou. O projeto é publicado como \"LastBrowser Project\" e o repositório foi criado em 18 de setembro de 2026.",
+          "O [IT Brief UK informou em 3 de novembro de 2026](https://itbrief.co.uk/story/lastbrowser-launches-open-source-browser-with-sidekick) que o projeto é desenvolvido de forma independente em Innsbruck, na Áustria."
         ]
       },
       "getIt": {
@@ -2134,7 +2260,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Como obter": "[GitHub, GPL-3.0](https://github.com/Loggableim/lastbrowser)"
           }
         ],
-        "note": "Versão analisada: 0.1.60 beta (26 de outubro de 2026). As notas da versão dizem que o instalador e a versão portátil para Windows são assinados com um certificado Certum e listam somas de verificação em um arquivo SHA256SUMS; a versão para Linux é nova nesta atualização. A página de download também explica como proceder se o Windows SmartScreen exibir um aviso sobre uma versão nova."
+        "note": "Versão analisada: 0.1.60 beta (26 de outubro de 2026). As notas da versão dizem que o instalador e a versão portátil para Windows são assinados com um certificado Certum e listam somas de verificação em um arquivo SHA256SUMS; a versão para Linux é nova nesta atualização. A página de download também explica como proceder se o Windows SmartScreen exibir um aviso sobre uma versão nova. Uma candidata beta 0.1.62 RC2 (20 de novembro de 2026, pacote MSIX sem assinatura) aparece no GitHub como pré-lançamento e não é tratada aqui."
       },
       "requirements": {
         "id": "requirements",
@@ -2180,7 +2306,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "title": "Instale o Ollama e um modelo",
-            "whyItMatters": "Para respostas locais, instale o Ollama separadamente e baixe um modelo; o navegador não inclui nenhum."
+            "whyItMatters": "Para respostas locais, instale o Ollama separadamente e baixe um modelo; o navegador não inclui nenhum. Por padrão, o Ollama usa 4k tokens de contexto com menos de 24 GiB de VRAM, e uma página longa pode passar disso."
           },
           {
             "title": "Escolha um provedor no Sidekick",
@@ -2188,7 +2314,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "title": "Acompanhe as atualizações",
-            "whyItMatters": "A página de download descreve atualizações automáticas em segundo plano para o instalador Setup, e nesta fase as versões saem a cada poucos dias."
+            "whyItMatters": "A página de download descreve atualizações automáticas em segundo plano para o instalador Setup. Em 19 de dezembro de 2026, a versão estável mais recente ainda era a 0.1.60, de 26 de outubro."
           }
         ]
       },
@@ -2203,16 +2329,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Sem conta.** O site e a política de privacidade afirmam que não há cadastro, serviço de sincronização nem armazenamento central de perfis.",
           "**Dados de perfil locais.** O histórico de navegação, as abas e as senhas salvas ficam no PC, na pasta LastBrowser em AppData, protegidos com o Windows DPAPI, segundo o site.",
           "**Código aberto.** O código-fonte é público no GitHub sob GPL-3.0.",
-          "**Versões frequentes.** As versões 0.1.55 a 0.1.60 apareceram entre 12 e 26 de outubro de 2026."
+          "**Versões frequentes.** As versões 0.1.55 a 0.1.60 apareceram entre 12 e 26 de outubro de 2026.",
+          "**Spaces e abas verticais.** Segundo o criador, os Spaces separam cookies, caches e logins para usar contas de trabalho e pessoais lado a lado, junto de uma barra de abas vertical.",
+          "**Terminal embutido.** A barra lateral tem um terminal PowerShell ou CMD; segundo o criador, comandos sugeridos pelo Sidekick exigem aprovação manual por padrão.",
+          "**Fluxos de trabalho, MCP e streaming.** O site lista 48 fluxos de trabalho agênticos, conexão com servidores MCP e reprodução Widevine L3 para serviços como Netflix e Spotify."
         ],
-        "note": "A página de recursos diz que a inferência local embutida no navegador ainda não foi lançada e que baixar um modelo não significa, por si só, ter uma inferência utilizável; isso é diferente de usar o Ollama."
+        "note": "A página de recursos diz que a inferência local embutida no navegador ainda não foi lançada e que baixar um modelo não significa, por si só, ter uma inferência utilizável; isso é diferente de usar o Ollama. Já as notas da versão 0.1.60 dizem que a IA local voltou a ser incluída, então considere a inferência embutida no navegador não confirmada."
       },
       "privacy": {
         "id": "privacy",
         "title": "Fluxo de dados e privacidade",
         "content": [
           "**O criador afirma que o navegador não contém código do Google Analytics, pixels de rastreamento nem identificadores de publicidade, e que nenhum endereço IP nem impressão digital de hardware é enviado aos servidores dele.** Não há conta, e a política de privacidade diz que o LastBrowser não opera nenhum serviço central de sincronização de perfis. Perfis, histórico de navegação e chaves de API ficam armazenados localmente, com as chaves criptografadas por meio do Windows DPAPI, segundo o FAQ da página de download.",
-          "A política de privacidade diz que a inferência com o Ollama na sua própria máquina é local. Um endpoint do Ollama acessível remotamente ou um modelo na nuvem pode processar solicitações fora do seu computador. No caso do Ollama Cloud e de provedores de IA externos, as suas solicitações e o contexto fornecido para a tarefa, como o conteúdo da aba selecionada, são enviados ao provedor que você escolheu, e apagar algo no LastBrowser não desfaz o que um provedor já recebeu. A política afirma de forma direta que uma conexão com a nuvem não é processamento offline."
+          "A política de privacidade diz que a inferência com o Ollama na sua própria máquina é local. Um endpoint do Ollama acessível remotamente ou um modelo na nuvem pode processar solicitações fora do seu computador. No caso do Ollama Cloud e de provedores de IA externos, as suas solicitações e o contexto fornecido para a tarefa, como o conteúdo da aba selecionada, são enviados ao provedor que você escolheu, e apagar algo no LastBrowser não desfaz o que um provedor já recebeu. A política afirma de forma direta que uma conexão com a nuvem não é processamento offline.",
+          "**Acesso padrão às páginas, segundo o criador:** conforme o [IT Brief UK](https://itbrief.co.uk/story/lastbrowser-launches-open-source-browser-with-sidekick), por padrão o Sidekick lê apenas o texto selecionado, o título da página e a URL; o texto completo só depois que você autoriza para o Space atual, e a permissão expira em pouco tempo ou quando você sai da página. A política de privacidade não descreve esse padrão, e a PromptQuorum não o testou."
         ],
         "callouts": [
           {
@@ -2237,7 +2367,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Desempenho e estabilidade.** Velocidade, uso de memória, travamentos e qualidade das respostas do Sidekick com modelos locais não foram testados.",
           "**Acesso padrão às páginas.** A política de privacidade diz que o conteúdo da aba selecionada é enviado ao provedor escolhido; quanto de uma página o Sidekick consegue ler por padrão não foi testado.",
           "**Linux.** A versão para Linux é uma prévia que apareceu pela primeira vez na versão 0.1.60; ela não foi executada.",
-          "**Termos de licença.** O código-fonte é GPL-3.0, enquanto o uso comercial exige uma licença paga; as fontes que lemos não explicam como as duas coisas se encaixam, e nenhum preço é publicado.",
+          "**Termos de licença.** O código-fonte é GPL-3.0, enquanto o uso comercial exige uma licença paga; as fontes que lemos não explicam como as duas coisas se encaixam, e nenhum preço é publicado. Uma reportagem diverge: o IT Brief UK escreveu em 3 de novembro de 2026 que ele é grátis para uso pessoal e comercial sob GPL-3.0.",
           "**Dados do operador.** O aviso legal lista \"LastBrowser Project\" com uma pessoa de contato e sem endereço, forma jurídica nem número de registro.",
           "**Segurança do navegador.** A rapidez das correções de segurança do Chromium e o efeito do status beta inicial não foram avaliados."
         ]
@@ -2264,6 +2394,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Plataformas": "Mac (Apple silicon)",
             "Preço / licença": "Grátis / MIT",
             "Diferença principal": "App de chat nativo para macOS, sem relação com o LastBrowser, com inferência local embutida; não é um navegador"
+          },
+          {
+            "App": "[BrowserOS](/pt/power-local-llm/browseros-review)",
+            "Plataformas": "Mac, Windows, Linux",
+            "Preço / licença": "Grátis / AGPL-3.0",
+            "Diferença principal": "O modo chat usa modelos locais do Ollama ou LM Studio"
+          },
+          {
+            "App": "[Brave (Leo)](https://support.brave.app/hc/en-us/articles/34070140231821-How-do-I-use-the-Bring-Your-Own-Model-BYOM-with-Brave-Leo)",
+            "Plataformas": "Windows, Mac, Linux",
+            "Preço / licença": "Grátis / MPL-2.0",
+            "Diferença principal": "A barra Leo aceita o seu próprio modelo local do Ollama"
           }
         ],
         "note": "Confirme o preço, a licença e as plataformas de cada app na página dele antes de escolher."
@@ -2278,7 +2420,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "O LastBrowser é grátis para uso comercial?",
-            "a": "Não. O site diz que o LastBrowser é grátis para uso pessoal, educação e pesquisa, e que o uso comercial em empresas exige uma licença paga. Nenhum preço é publicado; a página para empresas orienta a entrar em contato com o projeto."
+            "a": "As fontes se contradizem. O site, conferido em 19 de dezembro de 2026, diz que é grátis para uso pessoal, educação e pesquisa e que o uso comercial em empresas exige licença paga, sem preços publicados. O [IT Brief UK informou em 3 de novembro de 2026](https://itbrief.co.uk/story/lastbrowser-launches-open-source-browser-with-sidekick) que é grátis para uso pessoal e comercial sob GPL-3.0 e citou o fundador dizendo que antes havia cogitado uma licença comercial. Peça uma resposta por escrito ao projeto antes de usar no trabalho."
           },
           {
             "q": "O Sidekick do LastBrowser é o mesmo app Sidekick para macOS?",
@@ -2290,26 +2432,33 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Com que frequência o LastBrowser recebe versões novas?",
-            "a": "As versões do GitHub mostram a 0.1.55 em 12 de outubro, a 0.1.56 em 13 de outubro, a 0.1.58 em 17 de outubro, a 0.1.59 em 22 de outubro e a 0.1.60 em 26 de outubro de 2026, ou seja, as versões saem a cada poucos dias."
+            "a": "As versões do GitHub mostram a 0.1.55 em 12 de outubro, a 0.1.56 em 13 de outubro, a 0.1.58 em 17 de outubro, a 0.1.59 em 22 de outubro e a 0.1.60 em 26 de outubro de 2026. Até 19 de dezembro de 2026 não havia saído versão estável mais nova; em 20 de novembro foi publicada a candidata beta para Windows 0.1.62 RC2."
+          },
+          {
+            "q": "O que fazer se uma página longa não couber no modelo local do Ollama?",
+            "a": "Aumente o tamanho do contexto. A [documentação do Ollama](https://docs.ollama.com/context-length) indica como padrão 4k tokens com menos de 24 GiB de VRAM e 32k entre 24 e 48 GiB. Altere pelo controle deslizante nas configurações do app do Ollama ou com OLLAMA_CONTEXT_LENGTH; mais contexto exige mais memória, e ollama ps mostra o valor em uso. As fontes do LastBrowser não dizem se ele define um valor próprio."
           }
         ]
       },
       "verdict": {
         "id": "verdict",
         "title": "Veredito",
-        "content": "O LastBrowser oferece um navegador gratuito para computador com Windows, com uma prévia para Linux e uma barra lateral Sidekick embutida que pode usar modelos locais do Ollama, um código aberto sob GPL-3.0 e nenhuma conta. Em contrapartida, o projeto tem só algumas semanas e está em beta, a versão para Linux é uma prévia, o uso comercial exige uma licença paga com preços não publicados, a política de privacidade envia o contexto da tarefa a qualquer provedor na nuvem que você escolher, e velocidade, estabilidade e qualidade das respostas não foram testadas. Serve para usuários de Windows que já rodam o Ollama e querem experimentar um navegador com IA; quem precisa de um navegador maduro e auditado deve tratar a documentação como uma declaração, não como prova."
+        "content": "O LastBrowser oferece um navegador gratuito para computador com Windows, com uma prévia para Linux e uma barra lateral Sidekick embutida que pode usar modelos locais do Ollama, um código aberto sob GPL-3.0 e nenhuma conta. Em contrapartida, o projeto tem só algumas semanas e está em beta, a versão para Linux é uma prévia, o site exige licença paga para uso comercial com preços não publicados, a política de privacidade envia o contexto da tarefa a qualquer provedor na nuvem que você escolher, e velocidade, estabilidade e qualidade das respostas não foram testadas. Serve para usuários de Windows que já rodam o Ollama e querem experimentar um navegador com IA; quem precisa de um navegador maduro e auditado deve tratar a documentação como uma declaração, não como prova."
       },
       "sources": {
         "id": "sources",
         "title": "Fontes",
         "items": [
-          "[Site do LastBrowser](https://lastbrowser.com) — recursos, plataformas, preço e resumo do Sidekick, conferido em 6 de novembro de 2026.",
-          "[Página de download do LastBrowser](https://lastbrowser.com/download/) — versões, número da versão, assinatura e FAQ, conferido em 6 de novembro de 2026.",
-          "[Política de privacidade do LastBrowser](https://lastbrowser.com/privacy/) — declaração sobre telemetria e fluxo de dados por tipo de provedor, conferido em 6 de novembro de 2026.",
-          "[Página de recursos do LastBrowser](https://lastbrowser.com/features/) — suporte ao Ollama e status da inferência local embutida, conferido em 6 de novembro de 2026.",
-          "[Página para empresas do LastBrowser](https://lastbrowser.com/enterprise/) — planos comunitário e comercial, conferido em 6 de novembro de 2026.",
-          "[Aviso legal do LastBrowser](https://lastbrowser.com/imprint/) — dados do operador e declaração de licença, conferido em 6 de novembro de 2026.",
-          "[LastBrowser no GitHub](https://github.com/Loggableim/lastbrowser) — versões, arquivos, notas de versão e licença, conferido em 6 de novembro de 2026."
+          "[Site do LastBrowser](https://lastbrowser.com) — recursos, plataformas, preço e resumo do Sidekick, conferido em 19 de dezembro de 2026.",
+          "[Página de download do LastBrowser](https://lastbrowser.com/download/) — versões, número da versão, assinatura e FAQ, conferido em 19 de dezembro de 2026.",
+          "[Política de privacidade do LastBrowser](https://lastbrowser.com/privacy/) — declaração sobre telemetria e fluxo de dados por tipo de provedor, conferido em 19 de dezembro de 2026.",
+          "[Página de recursos do LastBrowser](https://lastbrowser.com/features/) — suporte ao Ollama e status da inferência local embutida, conferido em 19 de dezembro de 2026.",
+          "[Página para empresas do LastBrowser](https://lastbrowser.com/enterprise/) — planos comunitário e comercial, conferido em 19 de dezembro de 2026.",
+          "[Aviso legal do LastBrowser](https://lastbrowser.com/imprint/) — dados do operador e declaração de licença, conferido em 19 de dezembro de 2026.",
+          "[LastBrowser no GitHub](https://github.com/Loggableim/lastbrowser) — versões, arquivos, notas de versão e licença, conferido em 19 de dezembro de 2026.",
+          "[IT Brief UK: LastBrowser launches open-source browser with Sidekick](https://itbrief.co.uk/story/lastbrowser-launches-open-source-browser-with-sidekick) — reportagem de 3 de novembro de 2026 com declarações do criador sobre origem, licença e acesso às páginas (em inglês).",
+          "[Documentação do Ollama: tamanho do contexto](https://docs.ollama.com/context-length) — valores padrão e como alterá-los, conferido em 19 de dezembro de 2026.",
+          "[Ajuda do Brave: Bring Your Own Model](https://support.brave.app/hc/en-us/articles/34070140231821-How-do-I-use-the-Bring-Your-Own-Model-BYOM-with-Brave-Leo) — modelos locais no Brave Leo, conferido em 19 de dezembro de 2026."
         ]
       },
       "relatedReading": {
@@ -2319,7 +2468,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Análise do Page Assist](/pt/local-llms/page-assist-review) — uma barra lateral em extensão de navegador que funciona com o Ollama.",
           "[Análise do Sidekick](/pt/power-local-llm/sidekick-review) — um app nativo para macOS, sem relação com o LastBrowser, para conversar com um LLM local.",
           "[Diretório de software LLM local](/pt/directory) — o catálogo completo de ferramentas de IA local.",
-          "[Análise do Nanobrowser](/pt/power-local-llm/nanobrowser-review) — uma extensão gratuita e de código aberto para Chrome e Edge cujo agente clica e digita no seu próprio navegador, com um modelo na nuvem ou um modelo local do Ollama ou do LM Studio."
+          "[Análise do Nanobrowser](/pt/power-local-llm/nanobrowser-review) — uma extensão gratuita e de código aberto para Chrome e Edge cujo agente clica e digita no seu próprio navegador, com um modelo na nuvem ou um modelo local do Ollama ou do LM Studio.",
+          "[Análise do BrowserOS](/pt/power-local-llm/browseros-review) — um navegador com IA de código aberto que conversa com modelos locais."
         ]
       }
     }
@@ -2328,7 +2478,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-11-06",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-19",
     "next_refresh_due": "2027-05-06",
     "theme": "Easiest Desktop Apps",
     "heroImage": "/images/lastbrowser-review-hero-ar.webp",
@@ -2356,7 +2506,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "حاسوب Windows",
       "حاسوب Linux"
     ],
-    "leadAnswerBlock": "**LastBrowser (الإصدار 0.1.60 التجريبي، صدر في 26 أكتوبر 2026) متصفح مجاني لسطح المكتب على Windows 10 و11، مع نسخة Linux تجريبية، ويتضمن شريط Sidekick الجانبي للذكاء الاصطناعي الذي يستطيع استخدام نموذج Ollama محلي أو مزوّدًا سحابيًا تضبطه.** والتحفظ الحاسم أن Sidekick يرسل سياق المهمة، مثل محتوى علامة التبويب المحددة، إلى المزوّد الذي تختاره، فلا يُبقي البيانات على جهازك إلا إعداد Ollama محلي.",
+    "leadAnswerBlock": "**LastBrowser 0.1.60 التجريبي متصفح مجاني لـ Windows 10 و11 (ومعاينة لـ Linux) بشريط Sidekick الجانبي للذكاء الاصطناعي مع نموذج Ollama محلي أو مزوّد سحابي تختاره.** يرسل Sidekick سياق المهمة إلى ذلك المزوّد، ولا يبقيه على جهازك إلا Ollama المحلي.",
     "quickAnswerTop": {
       "ar": {
         "question": "هل يستطيع Sidekick في LastBrowser العمل بنموذج Ollama محلي؟",
@@ -2364,9 +2514,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "Ollama والنموذج يُثبَّتان بشكل منفصل؛ فالمتصفح لا يضمّ أيًّا منهما.",
           "تذكر صفحة الميزات أن الاستدلال المدمج على الجهاز لم يصدر بعد.",
-          "مجاني للاستخدام الشخصي والتعليم والبحث؛ أما الاستخدام التجاري في الشركات فيتطلب ترخيصًا مدفوعًا، ولا تُنشر أسعار."
+          "مجاني للاستخدام الشخصي والتعليم والبحث؛ أما الاستخدام التجاري في الشركات فيتطلب ترخيصًا مدفوعًا، ولا تُنشر أسعار (شروط الموقع؛ ويختلف عنها خبر صحفي)."
         ],
-        "updatedDate": "2026-11"
+        "updatedDate": "2026-12"
       }
     },
     "toc": [
@@ -2443,7 +2593,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "الصيانة: صدر الإصدار 0.1.60 في 26 أكتوبر 2026 وحُدّث المستودع في 3 نوفمبر 2026، فلا ينطبق تحذير المشروع المتوقف؛ والمشروع فتي ويصدر إصدارات تجريبية.",
+          "الصيانة: صدر الإصدار 0.1.60 في 26 أكتوبر 2026 وحُدّث المستودع في 10 ديسمبر 2026، فلا ينطبق تحذير المشروع المتوقف؛ والمشروع فتي ويصدر إصدارات تجريبية. ثم نُشر في 20 نوفمبر 2026 إصدار تجريبي مرشح لـ Windows غير موقّع (0.1.62 RC2).",
           "التكلفة: مجاني للاستخدام الشخصي والتعليم والبحث؛ أما الاستخدام التجاري فيتطلب ترخيصًا مدفوعًا، ولا تنشر المصادر أسعارًا.",
           "المنصات: Windows 10 و11 (64 بت) هدف رئيسي، وLinux x64 معاينة تجريبية، ولا توجد نسخة macOS.",
           "الذكاء الاصطناعي: أحضر بيانات اعتماد مزوّدك أو استخدم نماذج Ollama المحلية؛ أما النموذج المدمج على الجهاز الذي سيأتي داخل المتصفح فلم يصدر بعد.",
@@ -2452,7 +2602,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "تستند هذه المراجعة إلى lastbrowser.com وسياسة الخصوصية وبيانات الجهة المشغّلة (imprint) وإصدارات GitHub وبيانات المستودع، وقد روجعت في 6 نوفمبر 2026. لم تثبّت PromptQuorum التطبيق ولم تشغّله ولم تقِس أداءه، لذلك لا تُقيَّم السرعة ولا الاستقرار ولا جودة الإجابات. وSidekick في LastBrowser لا علاقة له بتطبيق macOS المسمى Sidekick الذي نراجعه في مكان آخر من هذا الموقع."
+            "text": "تستند هذه المراجعة إلى lastbrowser.com وسياسة الخصوصية وبيانات الجهة المشغّلة (imprint) وإصدارات GitHub وبيانات المستودع، وقد روجعت في 6 نوفمبر و19 ديسمبر 2026، إضافة إلى مقال في IT Brief UK. لم تثبّت PromptQuorum التطبيق ولم تشغّله ولم تقِس أداءه، لذلك لا تُقيَّم السرعة ولا الاستقرار ولا جودة الإجابات. وSidekick في LastBrowser لا علاقة له بتطبيق macOS المسمى Sidekick الذي نراجعه في مكان آخر من هذا الموقع."
           }
         ]
       },
@@ -2461,7 +2611,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "ما هو LastBrowser؟",
         "content": [
           "**LastBrowser متصفح لسطح المكتب مبني على Electron، ومعه مساعد الذكاء الاصطناعي Sidekick مدمجًا في شريط جانبي لا بوصفه إضافة.** يصفه مستودع GitHub بأنه متصفح لسطح المكتب على Windows مبني بـ Electron وReact وTypeScript مع خلفية Python محلية تشغّل Sidekick؛ ويصفه ملف README بأنه يبدأ من Windows أولًا.",
-          "يقدّم المطوّر Sidekick بثلاث شخصيات (عملية وبحثية ومطوّر)، وميزة طرفية (terminal)، ومساحات عمل تسمى Spaces، ويورد مقارنة مع Chrome وEdge وBrave وArc؛ وهذه المقارنات ادعاءات تسويقية لم تتحقق منها PromptQuorum. ويُنشر المشروع باسم «LastBrowser Project»، وقد أُنشئ المستودع في 18 سبتمبر 2026."
+          "يقدّم المطوّر Sidekick بثلاث شخصيات (عملية وبحثية ومطوّر)، وميزة طرفية (terminal)، ومساحات عمل تسمى Spaces، ويورد مقارنة مع Chrome وEdge وBrave وArc؛ وهذه المقارنات ادعاءات تسويقية لم تتحقق منها PromptQuorum. ويُنشر المشروع باسم «LastBrowser Project»، وقد أُنشئ المستودع في 18 سبتمبر 2026.",
+          "ذكر [IT Brief UK في 3 نوفمبر 2026](https://itbrief.co.uk/story/lastbrowser-launches-open-source-browser-with-sidekick) أن المشروع يُطوَّر بشكل مستقل في إنسبروك بالنمسا."
         ]
       },
       "getIt": {
@@ -2508,7 +2659,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "مصدر الحصول عليه": "[GitHub، ترخيص GPL-3.0](https://github.com/Loggableim/lastbrowser)"
           }
         ],
-        "note": "الإصدار الذي روجع: 0.1.60 تجريبي (26 أكتوبر 2026). تقول ملاحظات الإصدار إن مثبّت Windows والنسخة المحمولة موقّعان بشهادة Certum، وإن مجاميع التحقق (checksums) مدرجة في ملف SHA256SUMS؛ وإن نسخة Linux جديدة في هذا الإصدار. كما تشرح صفحة التنزيل كيف تتصرف إذا حذّر Windows SmartScreen من إصدار جديد."
+        "note": "الإصدار الذي روجع: 0.1.60 تجريبي (26 أكتوبر 2026). تقول ملاحظات الإصدار إن مثبّت Windows والنسخة المحمولة موقّعان بشهادة Certum، وإن مجاميع التحقق (checksums) مدرجة في ملف SHA256SUMS؛ وإن نسخة Linux جديدة في هذا الإصدار. كما تشرح صفحة التنزيل كيف تتصرف إذا حذّر Windows SmartScreen من إصدار جديد. يظهر على GitHub إصدار مرشح تجريبي 0.1.62 RC2 (20 نوفمبر 2026، حزمة MSIX غير موقّعة) بوصفه إصدارًا أوليًا، ولا تشمله هذه المراجعة."
       },
       "requirements": {
         "id": "requirements",
@@ -2554,7 +2705,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "title": "ثبّت Ollama ونموذجًا",
-            "whyItMatters": "للإجابات المحلية ثبّت Ollama بشكل منفصل ونزّل نموذجًا؛ فالمتصفح لا يتضمن نموذجًا."
+            "whyItMatters": "للإجابات المحلية ثبّت Ollama بشكل منفصل ونزّل نموذجًا؛ فالمتصفح لا يتضمن نموذجًا. يستخدم Ollama افتراضيًا سياقًا من 4k رمز عندما تقل ذاكرة VRAM عن 24 GiB، وقد تتجاوزه الصفحات الطويلة."
           },
           {
             "title": "اختر مزوّدًا في Sidekick",
@@ -2562,7 +2713,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "title": "تابع التحديثات",
-            "whyItMatters": "تصف صفحة التنزيل تحديثات تلقائية في الخلفية لمثبّت Setup، وتصدر الإصدارات كل بضعة أيام في هذه المرحلة."
+            "whyItMatters": "تصف صفحة التنزيل تحديثات تلقائية في الخلفية لمثبّت Setup. وفي 19 ديسمبر 2026 كان أحدث إصدار مستقر ما زال 0.1.60 الصادر في 26 أكتوبر."
           }
         ]
       },
@@ -2577,16 +2728,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**بلا حساب.** يذكر الموقع وسياسة الخصوصية أنه لا تسجيل ولا خدمة مزامنة ولا تخزين مركزي للملفات الشخصية.",
           "**بيانات الملف الشخصي محلية.** يُخزَّن سجل التصفح وعلامات التبويب وكلمات المرور المحفوظة على الحاسوب في مجلد LastBrowser ضمن AppData، ومحمية بـ Windows DPAPI بحسب الموقع.",
           "**مفتوح المصدر.** الشيفرة المصدرية عامة على GitHub بترخيص GPL-3.0.",
-          "**إصدارات متكررة.** ظهرت الإصدارات من 0.1.55 إلى 0.1.60 بين 12 و26 أكتوبر 2026."
+          "**إصدارات متكررة.** ظهرت الإصدارات من 0.1.55 إلى 0.1.60 بين 12 و26 أكتوبر 2026.",
+          "**المساحات Spaces وعلامات التبويب العمودية.** بحسب المطوّر، تفصل Spaces ملفات تعريف الارتباط والذاكرة المؤقتة وجلسات الدخول، فيمكن استخدام حسابات العمل والحسابات الشخصية معًا، مع شريط عمودي لعلامات التبويب.",
+          "**طرفية مدمجة.** يحتوي الشريط الجانبي على طرفية PowerShell أو CMD؛ وبحسب المطوّر تتطلب الأوامر التي يقترحها Sidekick موافقة يدوية افتراضيًا.",
+          "**سير العمل وMCP والبث.** يذكر الموقع 48 سير عمل وكيليًا واتصالًا بخوادم MCP وتشغيل Widevine L3 لخدمات مثل Netflix وSpotify."
         ],
-        "note": "تقول صفحة الميزات إن الاستدلال المحلي المدمج في المتصفح لم يصدر بعد، وإن تنزيل نموذج لا يعني وحده وجود استدلال قابل للاستخدام؛ وهذا منفصل عن استخدام Ollama."
+        "note": "تقول صفحة الميزات إن الاستدلال المحلي المدمج في المتصفح لم يصدر بعد، وإن تنزيل نموذج لا يعني وحده وجود استدلال قابل للاستخدام؛ وهذا منفصل عن استخدام Ollama. أما ملاحظات الإصدار 0.1.60 فتقول إن الذكاء الاصطناعي المحلي أُعيد تضمينه، لذا يبقى الاستدلال المدمج في المتصفح غير مؤكد."
       },
       "privacy": {
         "id": "privacy",
         "title": "تدفق البيانات والخصوصية",
         "content": [
           "**يذكر المطوّر أن المتصفح لا يحتوي شيفرة Google Analytics ولا بكسلات تتبع ولا معرّفات إعلانية، وأنه لا تُرسل عناوين IP ولا بصمات العتاد إلى خوادمه.** لا يوجد حساب، وتقول سياسة الخصوصية إن LastBrowser لا يشغّل خدمة مركزية لمزامنة الملفات الشخصية. تُخزَّن الملفات الشخصية وسجل التصفح ومفاتيح API محليًا، وتُشفَّر المفاتيح عبر Windows DPAPI بحسب الأسئلة الشائعة في صفحة التنزيل.",
-          "تقول سياسة الخصوصية إن الاستدلال عبر Ollama على جهازك محلي. أما نقطة نهاية Ollama يمكن الوصول إليها عن بُعد أو نموذج سحابي فقد يعالجان الطلبات خارج حاسوبك. ومع Ollama Cloud ومزوّدي الذكاء الاصطناعي الخارجيين تُرسل طلباتك والسياق المقدَّم للمهمة، مثل محتوى علامة التبويب المحددة، إلى المزوّد الذي اخترته، ولا يلغي الحذف في LastBrowser ما تلقّاه المزوّد فعلًا. وتنص السياسة صراحةً على أن الاتصال السحابي ليس معالجة دون اتصال."
+          "تقول سياسة الخصوصية إن الاستدلال عبر Ollama على جهازك محلي. أما نقطة نهاية Ollama يمكن الوصول إليها عن بُعد أو نموذج سحابي فقد يعالجان الطلبات خارج حاسوبك. ومع Ollama Cloud ومزوّدي الذكاء الاصطناعي الخارجيين تُرسل طلباتك والسياق المقدَّم للمهمة، مثل محتوى علامة التبويب المحددة، إلى المزوّد الذي اخترته، ولا يلغي الحذف في LastBrowser ما تلقّاه المزوّد فعلًا. وتنص السياسة صراحةً على أن الاتصال السحابي ليس معالجة دون اتصال.",
+          "**الوصول الافتراضي إلى الصفحات بحسب المطوّر:** يذكر [IT Brief UK](https://itbrief.co.uk/story/lastbrowser-launches-open-source-browser-with-sidekick) أن Sidekick لا يقرأ افتراضيًا سوى النص المحدد وعنوان الصفحة والرابط؛ أما النص الكامل فلا يتاح إلا بعد أن تسمح به في المساحة الحالية، وينتهي الإذن بعد وقت قصير أو عند مغادرة الصفحة. ولا تصف سياسة الخصوصية هذا الإعداد، ولم تختبره PromptQuorum."
         ],
         "callouts": [
           {
@@ -2611,7 +2766,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**الأداء والاستقرار.** السرعة واستهلاك الذاكرة والأعطال وجودة إجابات Sidekick مع النماذج المحلية لم تُختبر.",
           "**الوصول الافتراضي إلى الصفحات.** تقول سياسة الخصوصية إن محتوى علامة التبويب المحددة يُرسل إلى المزوّد المختار؛ ولم يُختبر مقدار ما يستطيع Sidekick قراءته من الصفحة افتراضيًا.",
           "**Linux.** نسخة Linux معاينة ظهرت أول مرة في الإصدار 0.1.60؛ ولم تُشغَّل.",
-          "**شروط الترخيص.** الشيفرة المصدرية بترخيص GPL-3.0 بينما يتطلب الاستخدام التجاري ترخيصًا مدفوعًا؛ ولا تشرح المصادر التي قرأناها كيف يتوافق الأمران، ولا تُنشر أسعار.",
+          "**شروط الترخيص.** الشيفرة المصدرية بترخيص GPL-3.0 بينما يتطلب الاستخدام التجاري ترخيصًا مدفوعًا؛ ولا تشرح المصادر التي قرأناها كيف يتوافق الأمران، ولا تُنشر أسعار. ويختلف خبر صحفي: كتب IT Brief UK في 3 نوفمبر 2026 أنه مجاني للاستخدام الخاص والتجاري بترخيص GPL-3.0.",
           "**بيانات الجهة المشغّلة.** تذكر بيانات imprint «LastBrowser Project» مع شخص للتواصل، دون عنوان شارع أو شكل قانوني أو رقم سجل.",
           "**أمان المتصفح.** لم تُقيَّم سرعة وصول إصلاحات Chromium الأمنية ولا أثر حالة النسخة التجريبية المبكرة."
         ]
@@ -2638,6 +2793,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "المنصات": "Mac (Apple silicon)",
             "السعر / الترخيص": "مجاني / MIT",
             "الفرق الرئيسي": "تطبيق دردشة أصلي لـ macOS لا علاقة له بما سبق، باستدلال محلي مدمج؛ وليس متصفحًا"
+          },
+          {
+            "التطبيق": "[BrowserOS](/ar/power-local-llm/browseros-review)",
+            "المنصات": "Mac وWindows وLinux",
+            "السعر / الترخيص": "مجاني / AGPL-3.0",
+            "الفرق الرئيسي": "وضع الدردشة يعمل بنماذج Ollama أو LM Studio المحلية"
+          },
+          {
+            "التطبيق": "[Brave (Leo)](https://support.brave.app/hc/en-us/articles/34070140231821-How-do-I-use-the-Bring-Your-Own-Model-BYOM-with-Brave-Leo)",
+            "المنصات": "Windows وMac وLinux",
+            "السعر / الترخيص": "مجاني / MPL-2.0",
+            "الفرق الرئيسي": "شريط Leo الجانبي يعمل أيضًا مع نموذج Ollama محلي"
           }
         ],
         "note": "تحقق من السعر الحالي والترخيص والمنصات لكل تطبيق في صفحته الخاصة قبل الاختيار."
@@ -2652,7 +2819,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "هل LastBrowser مجاني للاستخدام التجاري؟",
-            "a": "لا. يقول الموقع إن LastBrowser مجاني للاستخدام الشخصي والتعليم والبحث، وإن الاستخدام التجاري في الشركات يتطلب ترخيصًا مدفوعًا. لا تُنشر أسعار؛ وتحيل صفحة المؤسسات إلى التواصل مع المشروع."
+            "a": "المصادر متعارضة. يقول الموقع، الذي روجع في 19 ديسمبر 2026، إنه مجاني للاستخدام الشخصي والتعليم والبحث، وإن الاستخدام التجاري في الشركات يتطلب ترخيصًا مدفوعًا دون أسعار منشورة. بينما [ذكر IT Brief UK في 3 نوفمبر 2026](https://itbrief.co.uk/story/lastbrowser-launches-open-source-browser-with-sidekick) أنه مجاني للاستخدام الخاص والتجاري بترخيص GPL-3.0، ونقل عن المؤسس أنه فكّر أولًا في ترخيص تجاري. اطلب من المشروع ردًا مكتوبًا قبل استخدامه في العمل."
           },
           {
             "q": "هل Sidekick في LastBrowser هو نفسه تطبيق Sidekick لـ macOS؟",
@@ -2664,26 +2831,33 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "كم مرة يصدر LastBrowser؟",
-            "a": "تُظهر إصدارات GitHub الإصدار 0.1.55 في 12 أكتوبر، و0.1.56 في 13 أكتوبر، و0.1.58 في 17 أكتوبر، و0.1.59 في 22 أكتوبر، و0.1.60 في 26 أكتوبر 2026، أي أن الإصدارات تصدر كل بضعة أيام."
+            "a": "تُظهر إصدارات GitHub الإصدار 0.1.55 في 12 أكتوبر، و0.1.56 في 13 أكتوبر، و0.1.58 في 17 أكتوبر، و0.1.59 في 22 أكتوبر، و0.1.60 في 26 أكتوبر 2026. وحتى 19 ديسمبر 2026 لم يظهر إصدار مستقر أحدث؛ وفي 20 نوفمبر نُشر الإصدار المرشح 0.1.62 RC2 لـ Windows."
+          },
+          {
+            "q": "ماذا أفعل إذا لم تتسع نافذة نموذج Ollama المحلي لصفحة ويب طويلة؟",
+            "a": "زد طول السياق. تذكر [وثائق Ollama](https://docs.ollama.com/context-length) أن القيمة الافتراضية 4k رمز عندما تقل VRAM عن 24 GiB و32k بين 24 و48 GiB. يمكنك تغييرها بشريط التمرير في إعدادات تطبيق Ollama أو بالمتغير OLLAMA_CONTEXT_LENGTH؛ ويحتاج السياق الأكبر إلى ذاكرة أكبر، ويعرض الأمر ollama ps القيمة المستخدمة. ولا تذكر مصادر LastBrowser إن كان يضبط قيمة خاصة به."
           }
         ]
       },
       "verdict": {
         "id": "verdict",
         "title": "الخلاصة",
-        "content": "يقدّم LastBrowser متصفحًا مجانيًا لسطح المكتب على Windows مع نسخة Linux تجريبية وشريط Sidekick جانبيًا مدمجًا يستطيع استخدام نماذج Ollama المحلية، وشيفرة مفتوحة بترخيص GPL-3.0، ودون حساب. في المقابل، عمر المشروع أسابيع فقط وهو في مرحلة تجريبية، ونسخة Linux معاينة، والاستخدام التجاري يتطلب ترخيصًا مدفوعًا بأسعار غير منشورة، وسياسة الخصوصية ترسل سياق المهمة إلى أي مزوّد سحابي تختاره، والسرعة والاستقرار وجودة الإجابات لم تُختبر. يناسب مستخدمي Windows الذين يشغّلون Ollama أصلًا ويريدون تجربة متصفح بذكاء اصطناعي؛ ومن يحتاج إلى متصفح ناضج ومدقَّق فعليه أن يعدّ الوثائق إقرارًا لا دليلًا."
+        "content": "يقدّم LastBrowser متصفحًا مجانيًا لسطح المكتب على Windows مع نسخة Linux تجريبية وشريط Sidekick جانبيًا مدمجًا يستطيع استخدام نماذج Ollama المحلية، وشيفرة مفتوحة بترخيص GPL-3.0، ودون حساب. في المقابل، عمر المشروع أسابيع فقط وهو في مرحلة تجريبية، ونسخة Linux معاينة، والموقع يشترط للاستخدام التجاري ترخيصًا مدفوعًا بأسعار غير منشورة، وسياسة الخصوصية ترسل سياق المهمة إلى أي مزوّد سحابي تختاره، والسرعة والاستقرار وجودة الإجابات لم تُختبر. يناسب مستخدمي Windows الذين يشغّلون Ollama أصلًا ويريدون تجربة متصفح بذكاء اصطناعي؛ ومن يحتاج إلى متصفح ناضج ومدقَّق فعليه أن يعدّ الوثائق إقرارًا لا دليلًا."
       },
       "sources": {
         "id": "sources",
         "title": "المصادر",
         "items": [
-          "[موقع LastBrowser](https://lastbrowser.com) — الميزات والمنصات والسعر وملخص Sidekick، روجع في 6 نوفمبر 2026.",
-          "[صفحة تنزيل LastBrowser](https://lastbrowser.com/download/) — النسخ والإصدار والتوقيع والأسئلة الشائعة، روجعت في 6 نوفمبر 2026.",
-          "[سياسة الخصوصية في LastBrowser](https://lastbrowser.com/privacy/) — إفادة القياس عن بُعد وتدفق البيانات بحسب نوع المزوّد، روجعت في 6 نوفمبر 2026.",
-          "[صفحة ميزات LastBrowser](https://lastbrowser.com/features/) — دعم Ollama وحالة الاستدلال المحلي المدمج، روجعت في 6 نوفمبر 2026.",
-          "[صفحة المؤسسات في LastBrowser](https://lastbrowser.com/enterprise/) — الخطط المجتمعية والتجارية، روجعت في 6 نوفمبر 2026.",
-          "[بيانات الجهة المشغّلة في LastBrowser](https://lastbrowser.com/imprint/) — تفاصيل الجهة المشغّلة وإفادة الترخيص، روجعت في 6 نوفمبر 2026.",
-          "[LastBrowser على GitHub](https://github.com/Loggableim/lastbrowser) — الإصدارات والملفات وملاحظات الإصدار والترخيص، روجع في 6 نوفمبر 2026."
+          "[موقع LastBrowser](https://lastbrowser.com) — الميزات والمنصات والسعر وملخص Sidekick، روجع في 19 ديسمبر 2026.",
+          "[صفحة تنزيل LastBrowser](https://lastbrowser.com/download/) — النسخ والإصدار والتوقيع والأسئلة الشائعة، روجعت في 19 ديسمبر 2026.",
+          "[سياسة الخصوصية في LastBrowser](https://lastbrowser.com/privacy/) — إفادة القياس عن بُعد وتدفق البيانات بحسب نوع المزوّد، روجعت في 19 ديسمبر 2026.",
+          "[صفحة ميزات LastBrowser](https://lastbrowser.com/features/) — دعم Ollama وحالة الاستدلال المحلي المدمج، روجعت في 19 ديسمبر 2026.",
+          "[صفحة المؤسسات في LastBrowser](https://lastbrowser.com/enterprise/) — الخطط المجتمعية والتجارية، روجعت في 19 ديسمبر 2026.",
+          "[بيانات الجهة المشغّلة في LastBrowser](https://lastbrowser.com/imprint/) — تفاصيل الجهة المشغّلة وإفادة الترخيص، روجعت في 19 ديسمبر 2026.",
+          "[LastBrowser على GitHub](https://github.com/Loggableim/lastbrowser) — الإصدارات والملفات وملاحظات الإصدار والترخيص، روجع في 19 ديسمبر 2026.",
+          "[IT Brief UK: LastBrowser launches open-source browser with Sidekick](https://itbrief.co.uk/story/lastbrowser-launches-open-source-browser-with-sidekick) — خبر بتاريخ 3 نوفمبر 2026 ينقل إفادات المطوّر عن المنشأ والترخيص والوصول إلى الصفحات (بالإنجليزية).",
+          "[وثائق Ollama: طول السياق](https://docs.ollama.com/context-length) — القيم الافتراضية وطريقة تغييرها، روجعت في 19 ديسمبر 2026.",
+          "[مساعدة Brave: Bring Your Own Model](https://support.brave.app/hc/en-us/articles/34070140231821-How-do-I-use-the-Bring-Your-Own-Model-BYOM-with-Brave-Leo) — النماذج المحلية في Brave Leo، روجعت في 19 ديسمبر 2026."
         ]
       },
       "relatedReading": {
@@ -2693,7 +2867,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[مراجعة Page Assist](/ar/local-llms/page-assist-review) — شريط جانبي على شكل إضافة للمتصفح يعمل مع Ollama.",
           "[مراجعة Sidekick](/ar/power-local-llm/sidekick-review) — تطبيق macOS أصلي لا علاقة له بما سبق للدردشة مع نموذج لغوي محلي.",
           "[دليل برمجيات النماذج المحلية](/ar/directory) — الفهرس الكامل لأدوات الذكاء الاصطناعي المحلية.",
-          "[مراجعة Nanobrowser](/ar/power-local-llm/nanobrowser-review) — إضافة مجانية ومفتوحة المصدر لمتصفحي Chrome وEdge يقوم وكيلها بالنقر والكتابة في متصفحك أنت، بنموذج سحابي أو نموذج Ollama أو LM Studio محلي."
+          "[مراجعة Nanobrowser](/ar/power-local-llm/nanobrowser-review) — إضافة مجانية ومفتوحة المصدر لمتصفحي Chrome وEdge يقوم وكيلها بالنقر والكتابة في متصفحك أنت، بنموذج سحابي أو نموذج Ollama أو LM Studio محلي.",
+          "[مراجعة BrowserOS](/ar/power-local-llm/browseros-review) — متصفح ذكاء اصطناعي مفتوح المصدر يدردش مع النماذج المحلية."
         ]
       }
     }
@@ -2702,7 +2877,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-11-06",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-19",
     "next_refresh_due": "2027-05-06",
     "theme": "Easiest Desktop Apps",
     "heroImage": "/images/lastbrowser-review-hero-zh.webp",
@@ -2730,7 +2905,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Windows PC",
       "Linux PC"
     ],
-    "leadAnswerBlock": "**LastBrowser（0.1.60 测试版，2026 年 10 月 26 日发布）是面向 Windows 10 和 11 的免费桌面浏览器，另有 Linux 预览版，内置 Sidekick AI 侧边栏，可使用本地 Ollama 模型或你配置的云端提供商。**关键提醒是：Sidekick 会把任务上下文（例如所选标签页内容）发送给你选择的提供商，因此只有本地 Ollama 方案才能让这些数据留在你的机器上。",
+    "leadAnswerBlock": "**LastBrowser 0.1.60 测试版是适用于 Windows 10 和 11 的免费浏览器（另有 Linux 预览版），内置 Sidekick AI 侧边栏，可用本地 Ollama 模型或你选择的云端提供商。** 任务上下文会发给该提供商，只有本地 Ollama 才能让数据留在本机。",
     "quickAnswerTop": {
       "zh": {
         "question": "LastBrowser 的 Sidekick 可以运行在本地 Ollama 模型上吗？",
@@ -2738,9 +2913,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "Ollama 和模型需要另行安装；浏览器本身不附带。",
           "功能页面将内置的设备端推理列为尚未发布。",
-          "个人使用、教育和研究免费；公司的商业使用需要付费许可，且没有公布价格。"
+          "个人使用、教育和研究免费；公司的商业使用需要付费许可，且没有公布价格（官网条款；另有报道说法不同）。"
         ],
-        "updatedDate": "2026-11"
+        "updatedDate": "2026-12"
       }
     },
     "toc": [
@@ -2817,7 +2992,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "维护情况：0.1.60 版于 2026 年 10 月 26 日发布，代码仓库于 2026 年 11 月 3 日更新，因此不适用停更警告；项目还很年轻，发布的是测试版。",
+          "维护情况：0.1.60 版于 2026 年 10 月 26 日发布，代码仓库于 2026 年 12 月 10 日更新，因此不适用停更警告；项目还很年轻，发布的是测试版。2026 年 11 月 20 日又发布了未签名的 Windows 测试候选版（0.1.62 RC2）。",
           "费用：个人使用、教育和研究免费；商业使用需要付费许可，资料没有公布价格。",
           "平台：以 Windows 10 和 11（64 位）为主要目标，Linux x64 为预览版，没有 macOS 版本。",
           "AI：自带提供商凭据或使用本地 Ollama 模型；将内置在浏览器中的设备端模型尚未发布。",
@@ -2826,7 +3001,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "本评测基于 lastbrowser.com、其隐私政策和公司信息页面，以及 GitHub 发布版本和仓库数据，核查于 2026 年 11 月 6 日。PromptQuorum 没有安装、运行或测试该应用，因此不评估速度、稳定性和回答质量。LastBrowser 的 Sidekick 与本站另行评测的 macOS 应用 Sidekick 无关。"
+            "text": "本评测基于 lastbrowser.com、其隐私政策和公司信息页面，以及 GitHub 发布版本和仓库数据，核查于 2026 年 11 月 6 日和 12 月 19 日，另参考了 IT Brief UK 的一篇报道。PromptQuorum 没有安装、运行或测试该应用，因此不评估速度、稳定性和回答质量。LastBrowser 的 Sidekick 与本站另行评测的 macOS 应用 Sidekick 无关。"
           }
         ]
       },
@@ -2835,7 +3010,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "LastBrowser 是什么？",
         "content": [
           "**LastBrowser 是基于 Electron 的桌面浏览器，AI 助手 Sidekick 以侧边栏的形式集成在其中，而不是作为扩展添加。**GitHub 仓库将其描述为使用 Electron、React 和 TypeScript 构建的 Windows 桌面浏览器，并配有运行 Sidekick 的本地 Python 后端；README 称其以 Windows 为先。",
-          "开发者为 Sidekick 提供三种人设（务实型、研究型和开发者型）、终端功能以及名为 Spaces 的工作区，并列出了与 Chrome、Edge、Brave 和 Arc 的对比；这些对比属于营销说法，PromptQuorum 未予核实。该项目以“LastBrowser Project”的名义发布，代码仓库创建于 2026 年 9 月 18 日。"
+          "开发者为 Sidekick 提供三种人设（务实型、研究型和开发者型）、终端功能以及名为 Spaces 的工作区，并列出了与 Chrome、Edge、Brave 和 Arc 的对比；这些对比属于营销说法，PromptQuorum 未予核实。该项目以“LastBrowser Project”的名义发布，代码仓库创建于 2026 年 9 月 18 日。",
+          "[IT Brief UK 于 2026 年 11 月 3 日报道](https://itbrief.co.uk/story/lastbrowser-launches-open-source-browser-with-sidekick)称，该项目是在奥地利因斯布鲁克独立开发的。"
         ]
       },
       "getIt": {
@@ -2882,7 +3058,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "获取方式": "[GitHub，GPL-3.0](https://github.com/Loggableim/lastbrowser)"
           }
         ],
-        "note": "核查的版本：0.1.60 测试版（2026 年 10 月 26 日）。发布说明称 Windows 安装程序和便携版使用 Certum 证书签名，并在 SHA256SUMS 文件中列出校验和；Linux 版本为此版本新增。如果 Windows SmartScreen 对新版本发出警告，下载页面还说明了如何继续。"
+        "note": "核查的版本：0.1.60 测试版（2026 年 10 月 26 日）。发布说明称 Windows 安装程序和便携版使用 Certum 证书签名，并在 SHA256SUMS 文件中列出校验和；Linux 版本为此版本新增。如果 Windows SmartScreen 对新版本发出警告，下载页面还说明了如何继续。GitHub 上另有 0.1.62 RC2 测试候选版（2026 年 11 月 20 日，未签名的 MSIX 安装包），标记为预发布版，本文不作评测。"
       },
       "requirements": {
         "id": "requirements",
@@ -2928,7 +3104,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "title": "安装 Ollama 和模型",
-            "whyItMatters": "若要获得本地回答，请单独安装 Ollama 并拉取一个模型；浏览器不包含模型。"
+            "whyItMatters": "若要获得本地回答，请单独安装 Ollama 并拉取一个模型；浏览器不包含模型。当显存低于 24 GiB 时，Ollama 默认上下文为 4k tokens，长网页可能超出。"
           },
           {
             "title": "在 Sidekick 中选择提供商",
@@ -2936,7 +3112,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "title": "留意更新",
-            "whyItMatters": "下载页面介绍了 Setup 安装程序的后台自动更新，现阶段每隔几天就会有新版本发布。"
+            "whyItMatters": "下载页面介绍了 Setup 安装程序的后台自动更新。截至 2026 年 12 月 19 日，最新稳定版仍是 10 月 26 日的 0.1.60。"
           }
         ]
       },
@@ -2951,16 +3127,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**无需账号。**网站和隐私政策称没有注册、没有同步服务，也没有集中的个人资料存储。",
           "**本地个人资料数据。**据网站所述，浏览历史、标签页和保存的密码存储在电脑上 AppData 下的 LastBrowser 文件夹中，并由 Windows DPAPI 保护。",
           "**开源。**源代码以 GPL-3.0 许可在 GitHub 上公开。",
-          "**发布频繁。**0.1.55 至 0.1.60 版本在 2026 年 10 月 12 日至 26 日之间陆续发布。"
+          "**发布频繁。**0.1.55 至 0.1.60 版本在 2026 年 10 月 12 日至 26 日之间陆续发布。",
+          "**Spaces 与垂直标签页。**开发者称，Spaces 将 Cookie、缓存和登录会话分开，工作账号与个人账号可以并用；另有垂直标签栏。",
+          "**内置终端。**侧边栏提供 PowerShell 或 CMD 终端；据开发者称，Sidekick 建议的命令默认需要手动批准。",
+          "**工作流、MCP 与流媒体。**网站列出 48 个智能体工作流、MCP 服务器连接，以及用于 Netflix、Spotify 等服务的 Widevine L3 播放。"
         ],
-        "note": "功能页面称，内置于浏览器的本地推理尚未发布，且下载模型本身并不等于可用的推理；这与使用 Ollama 是两回事。"
+        "note": "功能页面称，内置于浏览器的本地推理尚未发布，且下载模型本身并不等于可用的推理；这与使用 Ollama 是两回事。但 0.1.60 的发布说明称“本地 AI 重新包含在内”，因此浏览器内置推理应视为尚未证实。"
       },
       "privacy": {
         "id": "privacy",
         "title": "数据流向与隐私",
         "content": [
           "**开发者称，浏览器中不含 Google Analytics 代码、跟踪像素或广告 ID，也不会向其服务器发送 IP 地址或硬件指纹。**没有账号，隐私政策称 LastBrowser 不运行用于同步个人资料的集中服务。据下载页面的常见问题，个人资料、浏览历史和 API 密钥存储在本地，密钥通过 Windows DPAPI 加密。",
-          "隐私政策称，在你自己的机器上用 Ollama 做推理是本地的。可远程访问的 Ollama 端点或云端模型可能在你的电脑之外处理请求。对于 Ollama Cloud 和外部 AI 提供商，你的请求以及为任务提供的上下文（例如所选标签页内容）会发送给你选择的提供商，在 LastBrowser 中删除内容并不能撤销提供商已经收到的数据。政策明确指出，云端连接不等于离线处理。"
+          "隐私政策称，在你自己的机器上用 Ollama 做推理是本地的。可远程访问的 Ollama 端点或云端模型可能在你的电脑之外处理请求。对于 Ollama Cloud 和外部 AI 提供商，你的请求以及为任务提供的上下文（例如所选标签页内容）会发送给你选择的提供商，在 LastBrowser 中删除内容并不能撤销提供商已经收到的数据。政策明确指出，云端连接不等于离线处理。",
+          "**默认页面访问范围（开发者说法）：**据 [IT Brief UK](https://itbrief.co.uk/story/lastbrowser-launches-open-source-browser-with-sidekick) 报道，Sidekick 默认只能读取所选文本、页面标题和网址；只有在你为当前 Space 授权后才能读取整页文字，且该授权在短时间后或离开页面时失效。隐私政策没有说明这一默认设置，PromptQuorum 也未测试。"
         ],
         "callouts": [
           {
@@ -2985,7 +3165,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**性能与稳定性。**速度、内存占用、崩溃情况以及 Sidekick 使用本地模型时的回答质量均未测试。",
           "**默认页面访问。**隐私政策称所选标签页内容会发送给所选提供商；Sidekick 默认能读取页面的多少内容未经测试。",
           "**Linux。**Linux 版本是预览版，首次出现在 0.1.60 版中；未运行过。",
-          "**许可条款。**源代码为 GPL-3.0，而商业使用需要付费许可；我们阅读的资料没有说明两者如何并存，也没有公布价格。",
+          "**许可条款。**源代码为 GPL-3.0，而商业使用需要付费许可；我们阅读的资料没有说明两者如何并存，也没有公布价格。有报道说法不同：IT Brief UK 于 2026 年 11 月 3 日称其依据 GPL-3.0 对个人和商业使用均免费。",
           "**运营方信息。**公司信息页面列出“LastBrowser Project”及一名联系人，没有街道地址、法律形式或注册号。",
           "**浏览器安全。**Chromium 安全修复的跟进速度，以及早期测试版状态的影响，均未评估。"
         ]
@@ -3012,6 +3192,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "平台": "Mac（Apple silicon）",
             "价格 / 许可": "免费 / MIT",
             "主要区别": "无关的原生 macOS 聊天应用，内置本地推理；不是浏览器"
+          },
+          {
+            "应用": "[BrowserOS](/zh/power-local-llm/browseros-review)",
+            "平台": "Mac、Windows、Linux",
+            "价格 / 许可": "免费 / AGPL-3.0",
+            "主要区别": "聊天模式支持本地 Ollama 或 LM Studio 模型"
+          },
+          {
+            "应用": "[Brave (Leo)](https://support.brave.app/hc/en-us/articles/34070140231821-How-do-I-use-the-Bring-Your-Own-Model-BYOM-with-Brave-Leo)",
+            "平台": "Windows、Mac、Linux",
+            "价格 / 许可": "免费 / MPL-2.0",
+            "主要区别": "侧边栏 Leo 也可接入自己的本地 Ollama 模型"
           }
         ],
         "note": "选择之前，请在各应用自己的页面确认其当前价格、许可证和支持平台。"
@@ -3026,7 +3218,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "LastBrowser 商业使用免费吗？",
-            "a": "不免费。网站称 LastBrowser 对个人使用、教育和研究免费，公司的商业使用需要付费许可。没有公布价格；企业页面引导你联系项目方。"
+            "a": "资料说法不一致。2026 年 12 月 19 日核查的官网称个人使用、教育和研究免费，公司的商业使用需要付费许可，且未公布价格。而 [IT Brief UK 于 2026 年 11 月 3 日报道](https://itbrief.co.uk/story/lastbrowser-launches-open-source-browser-with-sidekick)称其依据 GPL-3.0 对个人和商业使用均免费，并引述创始人说曾先考虑过商业许可。用于工作之前，请向项目方索取书面确认。"
           },
           {
             "q": "LastBrowser 的 Sidekick 与 macOS 应用 Sidekick 是同一个产品吗？",
@@ -3038,26 +3230,33 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "LastBrowser 多久发布一次版本？",
-            "a": "GitHub 发布记录显示：2026 年 10 月 12 日 0.1.55、13 日 0.1.56、17 日 0.1.58、22 日 0.1.59、26 日 0.1.60，大约每隔几天就有新版本。"
+            "a": "GitHub 发布记录显示：2026 年 10 月 12 日 0.1.55、13 日 0.1.56、17 日 0.1.58、22 日 0.1.59、26 日 0.1.60。截至 2026 年 12 月 19 日没有更新的稳定版；11 月 20 日发布了 Windows 测试候选版 0.1.62 RC2。"
+          },
+          {
+            "q": "长网页超出本地 Ollama 模型的上下文怎么办？",
+            "a": "调大上下文长度。据 [Ollama 文档](https://docs.ollama.com/context-length)，显存低于 24 GiB 时默认 4k tokens，24 至 48 GiB 时默认 32k。可在 Ollama 应用设置中拖动滑块，或使用 OLLAMA_CONTEXT_LENGTH 修改；上下文越大占用内存越多，ollama ps 可查看实际值。LastBrowser 的资料没有说明它是否自行设定该值。"
           }
         ]
       },
       "verdict": {
         "id": "verdict",
         "title": "结论",
-        "content": "LastBrowser 提供免费的 Windows 桌面浏览器（另有 Linux 预览版），内置可使用本地 Ollama 模型的 Sidekick 侧边栏，代码以 GPL-3.0 开放，且无需账号。另一方面，该项目只有几周历史且处于测试阶段，Linux 版本是预览版，商业使用需要付费许可且价格未公布，隐私政策会把任务上下文发送给你选择的任何云端提供商，速度、稳定性和回答质量也未经测试。它适合已在运行 Ollama、想尝试 AI 浏览器的 Windows 用户；需要成熟且经过审计的浏览器的人，应把文档当作声明而不是证明。"
+        "content": "LastBrowser 提供免费的 Windows 桌面浏览器（另有 Linux 预览版），内置可使用本地 Ollama 模型的 Sidekick 侧边栏，代码以 GPL-3.0 开放，且无需账号。另一方面，该项目只有几周历史且处于测试阶段，Linux 版本是预览版，官网称商业使用需要付费许可且价格未公布，隐私政策会把任务上下文发送给你选择的任何云端提供商，速度、稳定性和回答质量也未经测试。它适合已在运行 Ollama、想尝试 AI 浏览器的 Windows 用户；需要成熟且经过审计的浏览器的人，应把文档当作声明而不是证明。"
       },
       "sources": {
         "id": "sources",
         "title": "资料来源",
         "items": [
-          "[LastBrowser 网站](https://lastbrowser.com) — 功能、平台、价格和 Sidekick 概述，核查于 2026 年 11 月 6 日。",
-          "[LastBrowser 下载页面](https://lastbrowser.com/download/) — 构建版本、版本号、签名和常见问题，核查于 2026 年 11 月 6 日。",
-          "[LastBrowser 隐私政策](https://lastbrowser.com/privacy/) — 遥测声明以及各类提供商的数据流向，核查于 2026 年 11 月 6 日。",
-          "[LastBrowser 功能页面](https://lastbrowser.com/features/) — Ollama 支持以及内置本地推理的状态，核查于 2026 年 11 月 6 日。",
-          "[LastBrowser 企业页面](https://lastbrowser.com/enterprise/) — 社区版与商业方案，核查于 2026 年 11 月 6 日。",
-          "[LastBrowser 公司信息页面](https://lastbrowser.com/imprint/) — 运营方信息和许可声明，核查于 2026 年 11 月 6 日。",
-          "[GitHub 上的 LastBrowser](https://github.com/Loggableim/lastbrowser) — 发布版本、文件、发布说明和许可证，核查于 2026 年 11 月 6 日。"
+          "[LastBrowser 网站](https://lastbrowser.com) — 功能、平台、价格和 Sidekick 概述，核查于 2026 年 12 月 19 日。",
+          "[LastBrowser 下载页面](https://lastbrowser.com/download/) — 构建版本、版本号、签名和常见问题，核查于 2026 年 12 月 19 日。",
+          "[LastBrowser 隐私政策](https://lastbrowser.com/privacy/) — 遥测声明以及各类提供商的数据流向，核查于 2026 年 12 月 19 日。",
+          "[LastBrowser 功能页面](https://lastbrowser.com/features/) — Ollama 支持以及内置本地推理的状态，核查于 2026 年 12 月 19 日。",
+          "[LastBrowser 企业页面](https://lastbrowser.com/enterprise/) — 社区版与商业方案，核查于 2026 年 12 月 19 日。",
+          "[LastBrowser 公司信息页面](https://lastbrowser.com/imprint/) — 运营方信息和许可声明，核查于 2026 年 12 月 19 日。",
+          "[GitHub 上的 LastBrowser](https://github.com/Loggableim/lastbrowser) — 发布版本、文件、发布说明和许可证，核查于 2026 年 12 月 19 日。",
+          "[IT Brief UK：LastBrowser launches open-source browser with Sidekick](https://itbrief.co.uk/story/lastbrowser-launches-open-source-browser-with-sidekick) — 2026 年 11 月 3 日的报道，含开发者关于来源、许可和页面访问的说法（英文）。",
+          "[Ollama 文档：上下文长度](https://docs.ollama.com/context-length) — 默认值与修改方法，核查于 2026 年 12 月 19 日。",
+          "[Brave 帮助中心：Bring Your Own Model](https://support.brave.app/hc/en-us/articles/34070140231821-How-do-I-use-the-Bring-Your-Own-Model-BYOM-with-Brave-Leo) — Brave Leo 中的本地模型，核查于 2026 年 12 月 19 日。"
         ]
       },
       "relatedReading": {
@@ -3067,7 +3266,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Page Assist 评测](/zh/local-llms/page-assist-review) — 可配合 Ollama 使用的浏览器扩展侧边栏。",
           "[Sidekick 评测](/zh/power-local-llm/sidekick-review) — 与之无关的原生 macOS 应用，用于与本地 LLM 聊天。",
           "[本地 LLM 软件目录](/zh/directory) — 本地 AI 工具的完整目录。",
-          "[Nanobrowser评测](/zh/power-local-llm/nanobrowser-review) — 适用于 Chrome 和 Edge 的免费开源扩展，其智能体在您自己的浏览器中点击和输入，可搭配云端模型或本地 Ollama、LM Studio 模型。"
+          "[Nanobrowser评测](/zh/power-local-llm/nanobrowser-review) — 适用于 Chrome 和 Edge 的免费开源扩展，其智能体在您自己的浏览器中点击和输入，可搭配云端模型或本地 Ollama、LM Studio 模型。",
+          "[BrowserOS 评测](/zh/power-local-llm/browseros-review) — 可与本地模型聊天的开源 AI 浏览器。"
         ]
       }
     }
@@ -3076,7 +3276,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-11-06",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-19",
     "next_refresh_due": "2027-05-06",
     "theme": "Easiest Desktop Apps",
     "heroImage": "/images/lastbrowser-review-hero-ko.webp",
@@ -3104,7 +3304,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Windows PC",
       "Linux PC"
     ],
-    "leadAnswerBlock": "**LastBrowser(버전 0.1.60 베타, 2026년 10월 26일 출시)는 Windows 10 및 11용 무료 데스크톱 브라우저(Linux 미리보기 빌드 포함)이며, 로컬 Ollama 모델 또는 직접 설정한 클라우드 제공업체를 쓸 수 있는 Sidekick AI 사이드바를 갖추고 있습니다.** 가장 중요한 주의점은 Sidekick이 선택한 탭 내용 같은 작업 컨텍스트를 고른 제공업체로 보낸다는 것이므로, 로컬 Ollama 설정만이 그 데이터를 내 컴퓨터 안에 둡니다.",
+    "leadAnswerBlock": "**LastBrowser 0.1.60 베타는 Windows 10·11용 무료 브라우저(Linux 미리보기)로, 로컬 Ollama 모델이나 선택한 클라우드 제공업체를 쓰는 AI 사이드바 Sidekick을 내장합니다.** 작업 컨텍스트는 그 제공업체로 전송되며, 로컬 Ollama만 내 컴퓨터에 남깁니다.",
     "quickAnswerTop": {
       "ko": {
         "question": "LastBrowser의 Sidekick을 로컬 Ollama 모델로 쓸 수 있습니까?",
@@ -3112,9 +3312,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "Ollama와 모델은 별도로 설치해야 하며, 브라우저에는 포함되어 있지 않습니다.",
           "기능 페이지는 내장 온디바이스 추론을 아직 출시되지 않은 것으로 나열합니다.",
-          "개인 사용, 교육, 연구에는 무료이며, 기업의 상업적 사용에는 유료 라이선스가 필요하고 가격은 공개되어 있지 않습니다."
+          "개인 사용, 교육, 연구에는 무료이며, 기업의 상업적 사용에는 유료 라이선스가 필요하고 가격은 공개되어 있지 않습니다(웹사이트 조건 기준이며 다른 보도도 있습니다)."
         ],
-        "updatedDate": "2026-11"
+        "updatedDate": "2026-12"
       }
     },
     "toc": [
@@ -3191,7 +3391,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "유지보수: 버전 0.1.60은 2026년 10월 26일에 출시되었고 저장소는 2026년 11월 3일에 업데이트되어 업데이트 중단 경고는 해당되지 않습니다. 프로젝트는 아직 어리며 베타 릴리스 단계입니다.",
+          "유지보수: 버전 0.1.60은 2026년 10월 26일에 출시되었고 저장소는 2026년 12월 10일에 업데이트되어 업데이트 중단 경고는 해당되지 않습니다. 프로젝트는 아직 어리며 베타 릴리스 단계입니다. 2026년 11월 20일에는 서명되지 않은 Windows 베타 후보(0.1.62 RC2)가 나왔습니다.",
           "비용: 개인 사용, 교육, 연구에는 무료이며, 상업적 사용에는 유료 라이선스가 필요하고 출처는 가격을 공개하지 않습니다.",
           "플랫폼: 주요 대상은 Windows 10 및 11(64비트), Linux x64는 미리보기이며 macOS 버전은 없습니다.",
           "AI: 직접 제공업체 자격 증명을 가져오거나 로컬 Ollama 모델을 쓸 수 있으며, 브라우저 안에 들어갈 온디바이스 모델은 아직 출시되지 않았습니다.",
@@ -3200,7 +3400,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "이 리뷰는 2026년 11월 6일에 확인한 lastbrowser.com, 개인정보 처리방침, 사업자 정보(imprint), GitHub 릴리스 및 저장소 데이터를 바탕으로 합니다. PromptQuorum은 앱을 설치·실행·측정하지 않았으므로 속도, 안정성, 답변 품질은 평가하지 않습니다. LastBrowser의 Sidekick은 이 사이트의 다른 곳에서 리뷰한 macOS 앱 Sidekick과 관련이 없습니다."
+            "text": "이 리뷰는 2026년 11월 6일과 12월 19일에 확인한 lastbrowser.com, 개인정보 처리방침, 사업자 정보(imprint), GitHub 릴리스 및 저장소 데이터를 바탕으로 합니다. PromptQuorum은 앱을 설치·실행·측정하지 않았으므로 속도, 안정성, 답변 품질은 평가하지 않습니다. LastBrowser의 Sidekick은 이 사이트의 다른 곳에서 리뷰한 macOS 앱 Sidekick과 관련이 없습니다."
           }
         ]
       },
@@ -3209,7 +3409,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "LastBrowser란?",
         "content": [
           "**LastBrowser는 Electron 기반 데스크톱 브라우저이며, AI 어시스턴트 Sidekick이 확장 프로그램이 아니라 사이드바로 통합되어 있습니다.** GitHub 저장소는 이를 Electron, React, TypeScript로 만든 Windows 데스크톱 브라우저에 Sidekick을 실행하는 로컬 Python 백엔드를 더한 것으로 설명하며, README는 Windows 우선이라고 밝힙니다.",
-          "개발자는 Sidekick을 세 가지 페르소나(실용형, 리서치형, 개발자형), 터미널 기능, Spaces라는 작업 공간과 함께 소개하고 Chrome, Edge, Brave, Arc와의 비교를 나열하지만, 이 비교는 PromptQuorum이 검증하지 않은 마케팅 주장입니다. 프로젝트는 \"LastBrowser Project\"라는 이름으로 공개되어 있으며 저장소는 2026년 9월 18일에 만들어졌습니다."
+          "개발자는 Sidekick을 세 가지 페르소나(실용형, 리서치형, 개발자형), 터미널 기능, Spaces라는 작업 공간과 함께 소개하고 Chrome, Edge, Brave, Arc와의 비교를 나열하지만, 이 비교는 PromptQuorum이 검증하지 않은 마케팅 주장입니다. 프로젝트는 \"LastBrowser Project\"라는 이름으로 공개되어 있으며 저장소는 2026년 9월 18일에 만들어졌습니다.",
+          "[IT Brief UK는 2026년 11월 3일](https://itbrief.co.uk/story/lastbrowser-launches-open-source-browser-with-sidekick) 이 프로젝트가 오스트리아 인스브루크에서 독립적으로 개발되고 있다고 보도했습니다."
         ]
       },
       "getIt": {
@@ -3256,7 +3457,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "입수 방법": "[GitHub, GPL-3.0](https://github.com/Loggableim/lastbrowser)"
           }
         ],
-        "note": "리뷰한 버전: 0.1.60 베타(2026년 10월 26일). 릴리스 노트에 따르면 Windows 설치 파일과 포터블 빌드는 Certum 인증서로 서명되어 있고 체크섬은 SHA256SUMS 파일에 나열되어 있으며, Linux 빌드는 이 릴리스에서 처음 나왔습니다. 다운로드 페이지는 새 릴리스에 대해 Windows SmartScreen이 경고할 때 어떻게 진행하는지도 설명합니다."
+        "note": "리뷰한 버전: 0.1.60 베타(2026년 10월 26일). 릴리스 노트에 따르면 Windows 설치 파일과 포터블 빌드는 Certum 인증서로 서명되어 있고 체크섬은 SHA256SUMS 파일에 나열되어 있으며, Linux 빌드는 이 릴리스에서 처음 나왔습니다. 다운로드 페이지는 새 릴리스에 대해 Windows SmartScreen이 경고할 때 어떻게 진행하는지도 설명합니다. 베타 후보 0.1.62 RC2(2026년 11월 20일, 서명되지 않은 MSIX 패키지)는 GitHub에 사전 릴리스로 올라와 있으며 이 리뷰의 대상이 아닙니다."
       },
       "requirements": {
         "id": "requirements",
@@ -3302,7 +3503,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "title": "Ollama와 모델 설치하기",
-            "whyItMatters": "로컬 답변을 쓰려면 Ollama를 별도로 설치하고 모델을 받으십시오. 브라우저에는 모델이 포함되어 있지 않습니다."
+            "whyItMatters": "로컬 답변을 쓰려면 Ollama를 별도로 설치하고 모델을 받으십시오. 브라우저에는 모델이 포함되어 있지 않습니다. Ollama의 기본 컨텍스트 길이는 VRAM 24 GiB 미만에서 4k 토큰이라 긴 페이지는 넘칠 수 있습니다."
           },
           {
             "title": "Sidekick에서 제공업체 고르기",
@@ -3310,7 +3511,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "title": "업데이트 확인하기",
-            "whyItMatters": "다운로드 페이지는 Setup 설치 파일의 자동 백그라운드 업데이트를 설명하며, 현재 단계에서는 릴리스가 며칠마다 나옵니다."
+            "whyItMatters": "다운로드 페이지는 Setup 설치 파일의 자동 백그라운드 업데이트를 설명합니다. 2026년 12월 19일에도 최신 안정 버전은 10월 26일의 0.1.60이었습니다."
           }
         ]
       },
@@ -3325,16 +3526,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**계정 없음.** 사이트와 개인정보 처리방침은 등록, 동기화 서비스, 중앙 프로필 저장소가 없다고 밝힙니다.",
           "**로컬 프로필 데이터.** 사이트에 따르면 방문 기록, 탭, 저장된 비밀번호는 AppData 아래 LastBrowser 폴더에 PC 안에 저장되며 Windows DPAPI로 보호됩니다.",
           "**오픈소스.** 소스 코드는 GitHub에서 GPL-3.0으로 공개되어 있습니다.",
-          "**잦은 릴리스.** 버전 0.1.55부터 0.1.60까지가 2026년 10월 12일부터 26일 사이에 나왔습니다."
+          "**잦은 릴리스.** 버전 0.1.55부터 0.1.60까지가 2026년 10월 12일부터 26일 사이에 나왔습니다.",
+          "**Spaces와 세로 탭.** 개발자에 따르면 Spaces는 쿠키, 캐시, 로그인을 분리해 업무용과 개인용 계정을 함께 쓸 수 있으며, 세로 탭 사이드바도 있습니다.",
+          "**내장 터미널.** 사이드바에 PowerShell 또는 CMD 터미널이 있으며, 개발자에 따르면 Sidekick이 제안한 명령은 기본적으로 직접 승인해야 합니다.",
+          "**워크플로, MCP, 스트리밍.** 웹사이트는 48개의 에이전트 워크플로, MCP 서버 연결, Netflix와 Spotify 같은 서비스용 Widevine L3 재생을 안내합니다."
         ],
-        "note": "기능 페이지는 브라우저에 내장된 로컬 추론이 아직 출시되지 않았으며 모델을 내려받는 것만으로 쓸 수 있는 추론이 되는 것은 아니라고 밝히는데, 이는 Ollama를 사용하는 것과는 별개입니다."
+        "note": "기능 페이지는 브라우저에 내장된 로컬 추론이 아직 출시되지 않았으며 모델을 내려받는 것만으로 쓸 수 있는 추론이 되는 것은 아니라고 밝히는데, 이는 Ollama를 사용하는 것과는 별개입니다. 반면 0.1.60 릴리스 노트는 로컬 AI가 다시 포함되었다고 밝히므로, 브라우저 내장 추론은 확인되지 않은 것으로 보아야 합니다."
       },
       "privacy": {
         "id": "privacy",
         "title": "데이터 흐름과 개인정보",
         "content": [
           "**개발자는 브라우저에 Google Analytics 코드, 추적 픽셀, 광고 ID가 없으며 IP 주소나 하드웨어 지문이 자사 서버로 전송되지 않는다고 밝힙니다.** 계정이 없고, 개인정보 처리방침은 LastBrowser가 프로필 동기화용 중앙 서비스를 운영하지 않는다고 밝힙니다. 다운로드 페이지 FAQ에 따르면 프로필, 방문 기록, API 키는 로컬에 저장되며 키는 Windows DPAPI로 암호화됩니다.",
-          "개인정보 처리방침은 내 컴퓨터에서 Ollama로 수행하는 추론은 로컬이라고 밝힙니다. 원격으로 접근 가능한 Ollama 엔드포인트나 클라우드 모델은 요청을 내 컴퓨터 밖에서 처리할 수 있습니다. Ollama Cloud와 외부 AI 제공업체의 경우 요청과 선택한 탭 내용 같은 작업용 컨텍스트가 고른 제공업체로 전송되며, LastBrowser에서 삭제하더라도 제공업체가 이미 받은 내용은 되돌려지지 않습니다. 방침은 클라우드 연결이 오프라인 처리가 아니라고 분명히 밝힙니다."
+          "개인정보 처리방침은 내 컴퓨터에서 Ollama로 수행하는 추론은 로컬이라고 밝힙니다. 원격으로 접근 가능한 Ollama 엔드포인트나 클라우드 모델은 요청을 내 컴퓨터 밖에서 처리할 수 있습니다. Ollama Cloud와 외부 AI 제공업체의 경우 요청과 선택한 탭 내용 같은 작업용 컨텍스트가 고른 제공업체로 전송되며, LastBrowser에서 삭제하더라도 제공업체가 이미 받은 내용은 되돌려지지 않습니다. 방침은 클라우드 연결이 오프라인 처리가 아니라고 분명히 밝힙니다.",
+          "**개발자가 설명하는 기본 페이지 접근 범위:** [IT Brief UK](https://itbrief.co.uk/story/lastbrowser-launches-open-source-browser-with-sidekick)에 따르면 Sidekick은 기본적으로 선택한 텍스트, 페이지 제목, URL만 읽습니다. 전체 본문은 현재 Space에서 허용한 경우에만 읽을 수 있고, 허용은 잠시 뒤 또는 페이지를 벗어나면 끝납니다. 개인정보 처리방침에는 이 기본값 설명이 없으며 PromptQuorum은 테스트하지 않았습니다."
         ],
         "callouts": [
           {
@@ -3359,7 +3564,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**성능과 안정성.** 속도, 메모리 사용량, 충돌, 로컬 모델을 쓴 Sidekick 답변 품질은 테스트하지 않았습니다.",
           "**기본 페이지 접근 범위.** 개인정보 처리방침은 선택한 탭 내용이 고른 제공업체로 전송된다고 밝히며, Sidekick이 기본적으로 페이지의 얼마만큼을 읽을 수 있는지는 테스트하지 않았습니다.",
           "**Linux.** Linux 빌드는 버전 0.1.60에서 처음 나온 미리보기이며 실행해 보지 않았습니다.",
-          "**라이선스 조건.** 소스는 GPL-3.0인 반면 상업적 사용에는 유료 라이선스가 필요한데, 우리가 읽은 출처는 이 둘이 어떻게 양립하는지 설명하지 않으며 가격도 공개되어 있지 않습니다.",
+          "**라이선스 조건.** 소스는 GPL-3.0인 반면 상업적 사용에는 유료 라이선스가 필요한데, 우리가 읽은 출처는 이 둘이 어떻게 양립하는지 설명하지 않으며 가격도 공개되어 있지 않습니다. 보도 내용은 다릅니다. IT Brief UK는 2026년 11월 3일 GPL-3.0에 따라 개인과 상업적 사용 모두 무료라고 전했습니다.",
           "**운영 주체 정보.** 사업자 정보(imprint)에는 \"LastBrowser Project\"와 담당자 연락처가 나열되어 있으며 도로명 주소, 법적 형태, 등록 번호는 없습니다.",
           "**브라우저 보안.** Chromium 보안 수정의 반영 속도와 초기 베타 상태의 영향은 평가하지 않았습니다."
         ]
@@ -3386,6 +3591,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "플랫폼": "Mac(Apple silicon)",
             "가격 / 라이선스": "무료 / MIT",
             "핵심 차이": "관련 없는 네이티브 macOS 채팅 앱, 내장 로컬 추론 제공, 브라우저 아님"
+          },
+          {
+            "앱": "[BrowserOS](/ko/power-local-llm/browseros-review)",
+            "플랫폼": "Mac, Windows, Linux",
+            "가격 / 라이선스": "무료 / AGPL-3.0",
+            "핵심 차이": "채팅 모드가 로컬 Ollama·LM Studio 모델 지원"
+          },
+          {
+            "앱": "[Brave (Leo)](https://support.brave.app/hc/en-us/articles/34070140231821-How-do-I-use-the-Bring-Your-Own-Model-BYOM-with-Brave-Leo)",
+            "플랫폼": "Windows, Mac, Linux",
+            "가격 / 라이선스": "무료 / MPL-2.0",
+            "핵심 차이": "사이드바 Leo에서 로컬 Ollama 모델도 사용 가능"
           }
         ],
         "note": "선택하기 전에 각 앱의 현재 가격, 라이선스, 지원 플랫폼을 해당 앱 페이지에서 확인하십시오."
@@ -3400,7 +3617,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "LastBrowser는 상업적 사용에도 무료입니까?",
-            "a": "아닙니다. 사이트는 LastBrowser가 개인 사용, 교육, 연구에는 무료이며 기업의 상업적 사용에는 유료 라이선스가 필요하다고 밝힙니다. 가격은 공개되어 있지 않으며 엔터프라이즈 페이지는 프로젝트에 문의하도록 안내합니다."
+            "a": "출처가 서로 다릅니다. 2026년 12월 19일에 확인한 웹사이트는 개인 사용, 교육, 연구는 무료이고 기업의 상업적 사용에는 유료 라이선스가 필요하다고 하며 가격은 공개하지 않습니다. 반면 [IT Brief UK는 2026년 11월 3일](https://itbrief.co.uk/story/lastbrowser-launches-open-source-browser-with-sidekick) GPL-3.0에 따라 개인과 상업적 사용 모두 무료라고 보도하면서, 처음에는 상업용 라이선스를 검토했다는 창업자의 말을 인용했습니다. 업무에 쓰기 전에 프로젝트에 서면으로 확인하십시오."
           },
           {
             "q": "LastBrowser의 Sidekick은 macOS 앱 Sidekick과 같은 것입니까?",
@@ -3412,26 +3629,33 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "LastBrowser는 얼마나 자주 릴리스됩니까?",
-            "a": "GitHub 릴리스에는 10월 12일 0.1.55, 10월 13일 0.1.56, 10월 17일 0.1.58, 10월 22일 0.1.59, 2026년 10월 26일 0.1.60이 있어 릴리스가 며칠마다 나옵니다."
+            "a": "GitHub 릴리스에는 10월 12일 0.1.55, 10월 13일 0.1.56, 10월 17일 0.1.58, 10월 22일 0.1.59, 2026년 10월 26일 0.1.60이 공개되었습니다. 2026년 12월 19일까지 더 새로운 안정 버전은 없었으며, 11월 20일에 Windows 베타 후보 0.1.62 RC2가 공개되었습니다."
+          },
+          {
+            "q": "긴 웹 페이지가 로컬 Ollama 모델에 다 들어가지 않으면 어떻게 합니까?",
+            "a": "컨텍스트 길이를 늘리십시오. [Ollama 문서](https://docs.ollama.com/context-length)에 따르면 기본값은 VRAM 24 GiB 미만에서 4k 토큰, 24~48 GiB에서 32k입니다. Ollama 앱 설정의 슬라이더나 OLLAMA_CONTEXT_LENGTH로 바꿀 수 있고, 컨텍스트가 클수록 메모리가 더 필요하며 ollama ps에서 실제 값을 확인할 수 있습니다. LastBrowser가 자체 값을 지정하는지는 출처에 나와 있지 않습니다."
           }
         ]
       },
       "verdict": {
         "id": "verdict",
         "title": "총평",
-        "content": "LastBrowser는 로컬 Ollama 모델을 쓸 수 있는 Sidekick 사이드바를 내장한 Windows용 무료 데스크톱 브라우저(Linux 미리보기 포함)를 제공하며, 공개된 GPL-3.0 코드베이스와 계정 없는 사용 방식을 갖추고 있습니다. 반면 프로젝트는 생긴 지 몇 주밖에 되지 않은 베타이고, Linux 빌드는 미리보기이며, 상업적 사용에는 가격이 공개되지 않은 유료 라이선스가 필요하고, 개인정보 처리방침에 따라 작업 컨텍스트가 고른 클라우드 제공업체로 전송되며, 속도와 안정성과 답변 품질은 테스트하지 않았습니다. 이미 Ollama를 쓰면서 AI 브라우저를 시험해 보려는 Windows 사용자에게 적합하며, 성숙하고 감사를 거친 브라우저가 필요한 분은 문서를 증거가 아닌 개발자의 선언으로 보아야 합니다."
+        "content": "LastBrowser는 로컬 Ollama 모델을 쓸 수 있는 Sidekick 사이드바를 내장한 Windows용 무료 데스크톱 브라우저(Linux 미리보기 포함)를 제공하며, 공개된 GPL-3.0 코드베이스와 계정 없는 사용 방식을 갖추고 있습니다. 반면 프로젝트는 생긴 지 몇 주밖에 되지 않은 베타이고, Linux 빌드는 미리보기이며, 웹사이트 기준으로 상업적 사용에는 가격이 공개되지 않은 유료 라이선스가 필요하고, 개인정보 처리방침에 따라 작업 컨텍스트가 고른 클라우드 제공업체로 전송되며, 속도와 안정성과 답변 품질은 테스트하지 않았습니다. 이미 Ollama를 쓰면서 AI 브라우저를 시험해 보려는 Windows 사용자에게 적합하며, 성숙하고 감사를 거친 브라우저가 필요한 분은 문서를 증거가 아닌 개발자의 선언으로 보아야 합니다."
       },
       "sources": {
         "id": "sources",
         "title": "출처",
         "items": [
-          "[LastBrowser 웹사이트](https://lastbrowser.com) — 기능, 플랫폼, 가격, Sidekick 요약. 2026년 11월 6일 확인.",
-          "[LastBrowser 다운로드 페이지](https://lastbrowser.com/download/) — 빌드, 버전, 서명, FAQ. 2026년 11월 6일 확인.",
-          "[LastBrowser 개인정보 처리방침](https://lastbrowser.com/privacy/) — 텔레메트리 설명과 제공업체 유형별 데이터 흐름. 2026년 11월 6일 확인.",
-          "[LastBrowser 기능 페이지](https://lastbrowser.com/features/) — Ollama 지원과 내장 로컬 추론의 상태. 2026년 11월 6일 확인.",
-          "[LastBrowser 엔터프라이즈 페이지](https://lastbrowser.com/enterprise/) — 커뮤니티 및 상업용 요금제. 2026년 11월 6일 확인.",
-          "[LastBrowser 사업자 정보](https://lastbrowser.com/imprint/) — 운영 주체 정보와 라이선스 설명. 2026년 11월 6일 확인.",
-          "[GitHub의 LastBrowser](https://github.com/Loggableim/lastbrowser) — 릴리스, 파일, 릴리스 노트, 라이선스. 2026년 11월 6일 확인."
+          "[LastBrowser 웹사이트](https://lastbrowser.com) — 기능, 플랫폼, 가격, Sidekick 요약. 2026년 12월 19일 확인.",
+          "[LastBrowser 다운로드 페이지](https://lastbrowser.com/download/) — 빌드, 버전, 서명, FAQ. 2026년 12월 19일 확인.",
+          "[LastBrowser 개인정보 처리방침](https://lastbrowser.com/privacy/) — 텔레메트리 설명과 제공업체 유형별 데이터 흐름. 2026년 12월 19일 확인.",
+          "[LastBrowser 기능 페이지](https://lastbrowser.com/features/) — Ollama 지원과 내장 로컬 추론의 상태. 2026년 12월 19일 확인.",
+          "[LastBrowser 엔터프라이즈 페이지](https://lastbrowser.com/enterprise/) — 커뮤니티 및 상업용 요금제. 2026년 12월 19일 확인.",
+          "[LastBrowser 사업자 정보](https://lastbrowser.com/imprint/) — 운영 주체 정보와 라이선스 설명. 2026년 12월 19일 확인.",
+          "[GitHub의 LastBrowser](https://github.com/Loggableim/lastbrowser) — 릴리스, 파일, 릴리스 노트, 라이선스. 2026년 12월 19일 확인.",
+          "[IT Brief UK: LastBrowser launches open-source browser with Sidekick](https://itbrief.co.uk/story/lastbrowser-launches-open-source-browser-with-sidekick) — 개발 지역, 라이선스, 페이지 접근에 관한 개발자 설명을 담은 2026년 11월 3일 기사(영어).",
+          "[Ollama 문서: 컨텍스트 길이](https://docs.ollama.com/context-length) — 기본값과 변경 방법. 2026년 12월 19일 확인.",
+          "[Brave 도움말: Bring Your Own Model](https://support.brave.app/hc/en-us/articles/34070140231821-How-do-I-use-the-Bring-Your-Own-Model-BYOM-with-Brave-Leo) — Brave Leo의 로컬 모델. 2026년 12월 19일 확인."
         ]
       },
       "relatedReading": {
@@ -3441,7 +3665,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Page Assist 리뷰](/ko/local-llms/page-assist-review) — Ollama와 함께 작동하는 브라우저 확장 프로그램 사이드바.",
           "[Sidekick 리뷰](/ko/power-local-llm/sidekick-review) — 로컬 LLM과 채팅하는, 관련 없는 네이티브 macOS 앱.",
           "[로컬 LLM 소프트웨어 디렉터리](/ko/directory) — 로컬 AI 도구 전체 카탈로그.",
-          "[Nanobrowser 리뷰](/ko/power-local-llm/nanobrowser-review) — 에이전트가 내 브라우저에서 직접 클릭하고 입력하는 Chrome·Edge용 무료 오픈소스 확장으로, 클라우드 모델이나 로컬 Ollama·LM Studio 모델을 쓸 수 있습니다."
+          "[Nanobrowser 리뷰](/ko/power-local-llm/nanobrowser-review) — 에이전트가 내 브라우저에서 직접 클릭하고 입력하는 Chrome·Edge용 무료 오픈소스 확장으로, 클라우드 모델이나 로컬 Ollama·LM Studio 모델을 쓸 수 있습니다.",
+          "[BrowserOS 리뷰](/ko/power-local-llm/browseros-review) — 로컬 모델과 채팅할 수 있는 오픈소스 AI 브라우저."
         ]
       }
     }
