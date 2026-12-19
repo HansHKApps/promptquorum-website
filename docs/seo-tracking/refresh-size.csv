@@ -64,3 +64,4 @@ date,batch,page,words_before,words_after,words_added,words_removed,added_pct,rem
 2026-12-19,batch2,/prompt-bites/best-local-llm-legal-medical-privacy,1104,1728,935,311,84.7,28.2,6,00a0587d0,f43918021
 2026-12-19,batch2,/power-local-llm/local-ai-behind-firewall-offline-2026,2189,2488,1617,1318,73.9,60.2,6,00a0587d0,f43918021
 2026-12-19,batch2,/power-local-llm/halo-review,2561,2904,447,104,17.5,4.1,6,00a0587d0,f43918021
+2026-12-19,batch2,/power-local-llm/yovoice-review,2928,3298,517,147,17.7,5.0,6,1039725ea,e947c0751
