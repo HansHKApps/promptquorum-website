@@ -760,3 +760,18 @@
 - [llama.cpp: 빌드 문서](https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md)
 - [AnythingLLM: 내장 로컬 제공자 문서](https://docs.anythingllm.com/setup/llm-configuration/local/built-in)
 - [TechEdgeAI: Gartner의 2026년 3분기 PC 출하량 추정(2026년 10월 12일, 보도)](https://techedgeai.com/?p=40343)
+
+## 2026-12-19 (vs origin/main)
+- Wie viele TOPS braucht ein KI-Laptop, und reicht die NPU für lokale KI?
+- Die Copilot+-PC-Funktionen von Windows setzen auf der NPU 40 oder mehr TOPS voraus, dazu 16 GB RAM und 256 GB Speicher. Für lokale LLMs ist dieser Wert kein Maß für das Tempo: Ollamas Dokumentation (geprüft am 19. Dezember 2026) nennt zur Beschleunigung GPUs von NVIDIA, AMD, Apple (Metal) und Vul
+- Es hat Erneuerungsdruck erzeugt, aber keine NPU-Pflicht. Windows 10 erreichte am 14. Oktober 2025 das Supportende, und Microsoft hat die erweiterten Sicherheitsupdates (ESU) für Privatkunden inzwischen bis zum 12. Oktober 2027 verlängert (im Europäischen Wirtschaftsraum kostenlos, solange man auf de
+- [Microsoft: Windows 10 Extended Security Updates (deutsche Seite, geprüft am 19. Dezember 2026)](https://www.microsoft.com/de-de/windows/extended-security-updates)
+- [Ollama: FAQ (Laden von Modellen auf die GPU, ollama ps)](https://docs.ollama.com/faq)
+- 日本の状況は世界の数値とは別に見る必要があります。MM総研の2026年5月28日の発表では、2025年度の国内パソコン出荷は1805.9万台で1995年の統計開始以来の最大でしたが、2026年度は37.8%減の1123万台(個人向け316万台、法人向け807万台)と予測されています。同社はOS更新需要の一巡と、メモリなどの部品高騰に伴う価格上昇を要因に挙げています。これはAI PCに限らないパソコン全体の予測で、年度(4月〜翌年3月)の集計です。
+- ローカルLLMにはNPU搭載PCとGPU搭載PCのどちらを選ぶべきですか?
+- ローカルLLMが主な目的なら、NPUのTOPS値より先に、使うツールが対応するGPUとそのメモリ容量を確認してください。2026年12月19日に確認したOllamaの資料で高速化の対象はNVIDIA、AMD、Apple(Metal)、VulkanのGPUで、NPUはありません。OllamaのFAQによると、モデル全体が1枚のGPUに収まる場合はそのGPUに読み込まれます。通常は複数のGPUに分けるより高い性能になります。実行中にollama psのProcessor列を見れば、100% GPUか、CPUと分担しているかを確認できます。NPUは、Copilot+ PCの機能などNPU対応のソフトウェアを使う場
+- [Ollama: FAQ(モデルのGPUへの読み込みとollama ps)](https://docs.ollama.com/faq)
+- [MM総研: 2025年度通期 国内パソコン出荷台数調査(2026年5月28日)](https://www.m2ri.jp/release/detail.html?id=717)
+- 로컬 LLM용으로는 NPU PC와 GPU PC 중 무엇을 골라야 하나요?
+- 로컬 LLM이 주목적이라면 NPU의 TOPS보다 도구가 지원하는 GPU와 그 메모리를 먼저 확인하십시오. 2026년 12월 19일에 확인한 Ollama 문서의 가속 대상은 NVIDIA, AMD, Apple(Metal), Vulkan GPU이며 NPU는 없습니다. Ollama FAQ에 따르면 모델 전체가 GPU 한 장에 들어가면 그 GPU에 올리며, 일반적으로 여러 GPU에 나누는 것보다 성능이 좋습니다. 모델을 실행한 뒤 ollama ps의 Processor 열이 100% GPU인지, CPU와 나뉘었는지 확인할 수 있습니다. NPU는 Cop
+- [Ollama: FAQ(모델의 GPU 적재와 ollama ps)](https://docs.ollama.com/faq)
