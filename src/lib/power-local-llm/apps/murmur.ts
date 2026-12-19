@@ -1,14 +1,13 @@
 // Local AI App Directory — Murmur: On-Device AI Music (layer: iPhone music generator, Music & audio)
-// Added 2026-10-24. Facts verified 2026-10-24 against the App Store listing (apps.apple.com/us/app/id6776807467 and the iTunes
-// lookup API: v2.2.5, currentVersionReleaseDate 2026-10-22, first release 2026-06-16, minimum OS 26.0, 75.9 MB, seller Konstantin
-// Tabakov, free with one in-app purchase "Murmur Pro Lifetime Unlock"), murmurapps.com (feature list, FAQ, engines) and
-// murmurapps.com/privacy (last updated 2026-10-16).
-// Per-storefront Pro price (App Store listings, checked 2026-10-24): US $17.99, DE/ES/FR 19,99 EUR, JP JPY 3,000, KR KRW 29,000, BR R$ 79,90.
+// Added 2026-10-24. Facts re-verified 2026-12-19 against the App Store listing (apps.apple.com/us/app/id6776807467 and the iTunes
+// lookup API: v2.2.11, currentVersionReleaseDate 2026-12-01, first release 2026-06-16, minimum OS 26.0, 76 MB, seller Konstantin
+// Tabakov, free with one in-app purchase "Murmur Pro Lifetime Unlock"), murmurapps.com (feature list, FAQ, engines),
+// murmurapps.com/privacy (last updated 2026-10-16) and murmurapps.com/terms (last updated 2026-10-04).
+// Per-storefront Pro price (App Store listings, checked 2026-12-19): US $12.99, DE/ES/FR 14,99 EUR, JP JPY 2,000, KR KRW 22,000, BR R$ 79,90.
 // Storefront titles differ: "Murmur: KI-Musik-Generator" (DE), "Murmur: AI作曲・BGMメーカー" (JP), "Murmur: AI 음악 작곡 & BGM" (KR),
 // "Murmur: Música IA sem internet" (BR); US title "Murmur: On-Device AI Music".
 // Source-code repo and licence: none found; the maker's site is hosted on GitHub Pages but no app repository is linked.
-// Conflicts between sources, stated in the review rather than resolved: the site says the Orpheus engine needs iOS 18, the App Store
-// lists iOS 26.0 as the minimum; the site describes an iPhone app while the listing also shows iPad, Mac (Apple silicon) and Vision.
+// The site describes an iPhone app while the listing also shows iPad, Mac (Apple silicon) and Vision compatibility.
 // No `compare` block: the music-audio sub-category has no comparison segment defined yet in compare-schema.ts.
 
 import type { ToolRecord } from './types'
@@ -23,7 +22,7 @@ export const app: ToolRecord = {
   worksWith: ['Photos', 'Instagram', 'Final Cut Pro', 'Adobe Premiere', 'Unity'], // export targets named on murmurapps.com (WAV and video with new music)
   engine: 'builtin', // Orpheus (described as powered by Stability AI) and Google's Magenta RT (Live mode), per the maker
   license: 'Closed source', // no repository or licence text found
-  price: 'freemium', // free with daily limits; Murmur Pro is a one-time Lifetime Unlock (US $17.99), no subscription
+  price: 'freemium', // free with daily limits; Murmur Pro is a one-time Lifetime Unlock (US $12.99), no subscription
   hardware: { ramGb: null, vramGb: null, cpuOnly: null }, // no RAM requirement stated; model download about 2.1 GB (iPhone 15 Pro and newer) or 1.2 GB (older)
   stars: null, // no public repository
   addedDate: '2026-10-24',
@@ -35,7 +34,7 @@ export const app: ToolRecord = {
     web: 'https://murmurapps.com',
   },
   installEffort: 'installer',
-  installEvidence: 'App Store listing id6776807467 checked 2026-10-24: standard App Store install, no terminal step; v2.2.5 released 2026-10-22, 75.9 MB, iOS 26.0 or later, models download on first run (about 1.2-2.1 GB)',
+  installEvidence: 'App Store listing id6776807467 checked 2026-12-19: standard App Store install, no terminal step; v2.2.11 released 2026-12-01, 76 MB, iOS 26.0 or later, models download on first run (about 1.2-2.1 GB)',
   tagline: {
     en: 'iPhone app that composes instrumental music for photos, videos and games on the device, with a one-time Pro unlock instead of a subscription',
     de: 'iPhone-App, die instrumentale Musik für Fotos, Videos und Spiele direkt auf dem Gerät komponiert, mit einmaligem Pro-Kauf statt Abo',
@@ -49,12 +48,12 @@ export const app: ToolRecord = {
   },
   reviewSlug: 'murmur-review',
   pqReview: {
-    date: '2026-10-24',
-    version: '2.2.5',
+    date: '2026-12-19',
+    version: '2.2.11',
     versionSourceUrl: 'https://apps.apple.com/us/app/id6776807467',
   },
   verdict: 'Best for creators who want fast, instrumental background tracks for clips from an iPhone and can try the free tier first; limited by closed source, a single independent developer, an iOS 26 minimum, a large first model download and music-quality and licensing claims PromptQuorum could not check.',
-  lastVerifiedDate: '2026-10-24',
-  lastUpstreamUpdate: '2026-10-22', // App Store currentVersionReleaseDate 2026-10-22 (v2.2.5), read 2026-10-24
+  lastVerifiedDate: '2026-12-19',
+  lastUpstreamUpdate: '2026-12-01', // App Store currentVersionReleaseDate 2026-12-01 (v2.2.11), read 2026-12-19
   lastUpstreamUpdateSource: 'https://apps.apple.com/us/app/id6776807467',
 }
