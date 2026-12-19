@@ -847,6 +847,8 @@ const HUB_THEMES: Array<{
       'smart-connections-review',
       'langfuse-review',
       'omlx-review',
+      'splash-review',
+      'basalt-review',
       'mtplx-review',
       'weaviate-review',
       'openllm-review',

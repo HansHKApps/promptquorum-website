@@ -319,6 +319,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Related Reading',
         items: [
+          "[All eight local AI inference engines compared](/local-llms/local-ai-engines-compared)",
+          "[Splash Review: Fast Local AI Engine for Apple Silicon](/power-local-llm/splash-review)",
           '[Local LLM Software Directory 2026](/directory) — the full catalog of local AI tools this article belongs to, including oMLX\'s directory entry alongside other inference engines covered above.',
           '[mlx-lm Explained](/power-local-llm/mlx-lm-explained) — a deeper look at the Python library and CLI that oMLX itself is built on top of.',
           '[mlx-serve Review](/power-local-llm/mlx-serve-review) — a free, open-source Zig inference server for Apple Silicon that serves OpenAI-, Anthropic-, and Ollama-compatible APIs and runs GGUF models through llama.cpp.',
@@ -641,6 +643,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Weiterführende Artikel',
         items: [
+          "[Alle acht Inferenz-Engines für lokale KI im Vergleich](/de/local-llms/local-ai-engines-compared)",
+          "[Splash im Test: Schnelle lokale KI auf Apple Silicon](/de/power-local-llm/splash-review)",
           '[Lokales KI-Software-Verzeichnis 2026](/de/directory) — der vollständige Katalog lokaler KI-Tools, zu dem dieser Artikel gehört, einschließlich oMLXs Verzeichniseintrag neben anderen oben behandelten Inferenz-Engines.',
           '[mlx-lm erklärt](/de/power-local-llm/mlx-lm-explained) — ein tieferer Blick auf die Python-Bibliothek und CLI, auf der oMLX selbst aufbaut.',
           '[mlx-serve Review](/de/power-local-llm/mlx-serve-review) — ein kostenloser, quelloffener Zig-Inferenzserver für Apple Silicon mit OpenAI-, Anthropic- und Ollama-kompatiblen APIs, der GGUF-Modelle über llama.cpp ausführt.',
@@ -961,6 +965,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Lectures complémentaires',
         items: [
+          "[Les huit moteurs d'inférence d'IA locale comparés](/fr/local-llms/local-ai-engines-compared)",
+          "[Test de Splash : une IA locale rapide sur Apple Silicon](/fr/power-local-llm/splash-review)",
           '[Répertoire de logiciels IA locale 2026](/fr/directory) — le catalogue complet d\'outils d\'IA locale auquel appartient cet article, incluant l\'entrée d\'oMLX dans le répertoire aux côtés d\'autres moteurs d\'inférence couverts ci-dessus.',
           '[mlx-lm expliqué](/fr/power-local-llm/mlx-lm-explained) — un regard plus approfondi sur la bibliothèque Python et le CLI sur lesquels oMLX lui-même est construit.',
           '[Review de mlx-serve](/fr/power-local-llm/mlx-serve-review) — un serveur d\'inférence Zig gratuit et open source pour Apple Silicon, avec des API compatibles OpenAI, Anthropic et Ollama, qui exécute des modèles GGUF via llama.cpp.',
@@ -1281,6 +1287,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '関連記事',
         items: [
+          "[ローカルAI推論エンジン8種の比較](/ja/local-llms/local-ai-engines-compared)",
+          "[Splashレビュー：Apple Siliconの高速エンジン](/ja/power-local-llm/splash-review)",
           '[ローカルLLMソフトウェアディレクトリ2026](/ja/directory) — この記事が属するローカルAIツールの全カタログ。上記で扱った他の推論エンジンと並ぶoMLXのディレクトリエントリーを含みます。',
           '[mlx-lm解説](/ja/power-local-llm/mlx-lm-explained) — oMLX自体がその上に構築されているPythonライブラリとCLIをより深く掘り下げた記事。',
           '[mlx-serveレビュー](/ja/power-local-llm/mlx-serve-review) — Apple Silicon向けの無料・オープンソースのZig製推論サーバー。OpenAI・Anthropic・Ollama互換APIを備え、llama.cpp経由でGGUFモデルを実行します。',
@@ -1601,6 +1609,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '延伸阅读',
         items: [
+          "[8 个本地 AI 推理引擎对比](/zh/local-llms/local-ai-engines-compared)",
+          "[Splash 评测：Apple Silicon 上的快速引擎](/zh/power-local-llm/splash-review)",
           '[本地LLM软件目录2026](/zh/directory) — 本文所属的本地AI工具完整目录，包含oMLX的目录条目，以及上文涉及的其他推理引擎。',
           '[mlx-lm详解](/zh/power-local-llm/mlx-lm-explained) — 深入介绍oMLX自身所构建的Python库和CLI。',
           '[mlx-serve评测](/zh/power-local-llm/mlx-serve-review) — 面向Apple Silicon的免费开源Zig推理服务器，提供兼容OpenAI、Anthropic和Ollama的API，并通过llama.cpp运行GGUF模型。',
@@ -1921,6 +1931,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Lecturas relacionadas',
         items: [
+          "[Los ocho motores de inferencia de IA local comparados](/es/local-llms/local-ai-engines-compared)",
+          "[Splash, reseña: IA local rápida en Apple Silicon](/es/power-local-llm/splash-review)",
           '[Directorio de software de LLM local 2026](/es/directory) — el catálogo completo de herramientas de IA local al que pertenece este artículo, incluyendo la entrada de oMLX en el directorio junto a otros motores de inferencia cubiertos arriba.',
           '[mlx-lm explicado](/es/power-local-llm/mlx-lm-explained) — una mirada más profunda a la librería de Python y el CLI sobre los que oMLX mismo está construido.',
           '[Review de mlx-serve](/es/power-local-llm/mlx-serve-review) — un servidor de inferencia en Zig, gratuito y de código abierto, para Apple Silicon, con APIs compatibles con OpenAI, Anthropic y Ollama, que ejecuta modelos GGUF mediante llama.cpp.',
@@ -2241,6 +2253,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Leituras relacionadas',
         items: [
+          "[Os oito motores de inferência de IA local comparados](/pt/local-llms/local-ai-engines-compared)",
+          "[Análise do Splash: IA local rápida no Apple Silicon](/pt/power-local-llm/splash-review)",
           '[Diretório de software de LLM local 2026](/pt/directory) — o catálogo completo de ferramentas de IA local ao qual este artigo pertence, incluindo a entrada do oMLX no diretório junto a outros motores de inferência abordados acima.',
           '[mlx-lm explicado](/pt/power-local-llm/mlx-lm-explained) — um olhar mais aprofundado sobre a biblioteca Python e a CLI sobre as quais o próprio oMLX é construído.',
           '[Review do mlx-serve](/pt/power-local-llm/mlx-serve-review) — um servidor de inferência em Zig, gratuito e de código aberto, para Apple Silicon, com APIs compatíveis com OpenAI, Anthropic e Ollama, que executa modelos GGUF via llama.cpp.',
@@ -2561,6 +2575,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'قراءات ذات صلة',
         items: [
+          "[مقارنة محركات استدلال الذكاء الاصطناعي المحلي الثمانية](/ar/local-llms/local-ai-engines-compared)",
+          "[مراجعة Splash: محرك سريع على Apple Silicon](/ar/power-local-llm/splash-review)",
           '[دليل برمجيات LLM المحلية 2026](/ar/directory) — الكتالوج الكامل لأدوات الذكاء الاصطناعي المحلية الذي ينتمي إليه هذا المقال، بما في ذلك مدخل oMLX في الدليل إلى جانب محركات استدلال أخرى تم تناولها أعلاه.',
           '[شرح mlx-lm](/ar/power-local-llm/mlx-lm-explained) — نظرة أعمق على مكتبة Python وواجهة سطر الأوامر التي بُني oMLX نفسه فوقها.',
           '[مراجعة mlx-serve](/ar/power-local-llm/mlx-serve-review) — خادم استدلال مجاني ومفتوح المصدر مكتوب بلغة Zig لـ Apple Silicon، بواجهات متوافقة مع OpenAI وAnthropic وOllama، ويشغّل نماذج GGUF عبر llama.cpp.',
@@ -2881,6 +2897,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '관련 읽을거리',
         items: [
+          "[로컬 AI 추론 엔진 8종 비교](/ko/local-llms/local-ai-engines-compared)",
+          "[Splash 리뷰: Apple Silicon용 빠른 로컬 AI 엔진](/ko/power-local-llm/splash-review)",
           '[로컬 LLM 소프트웨어 디렉터리 2026](/ko/directory) — 이 기사가 속한 로컬 AI 도구의 전체 카탈로그로, 위에서 다룬 다른 추론 엔진들과 함께 oMLX의 디렉터리 항목을 포함합니다.',
           '[mlx-lm 설명](/ko/power-local-llm/mlx-lm-explained) — oMLX 자체가 그 위에 구축된 Python 라이브러리와 CLI를 더 깊이 살펴봅니다.',
           '[mlx-serve 리뷰](/ko/power-local-llm/mlx-serve-review) — OpenAI·Anthropic·Ollama 호환 API를 제공하고 llama.cpp로 GGUF 모델을 실행하는 Apple Silicon용 무료 오픈소스 Zig 추론 서버.',

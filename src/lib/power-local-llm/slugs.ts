@@ -626,6 +626,8 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'haplo-ai-review':                          'haplo-ai-review',
   'surfsense-review':                         'surfsense-review',
   'strata-review':                            'strata-review',
+  'basalt-review':                       'basalt-review',
+  'splash-review':                       'splash-review',
   'coil-review':                              'coil-review',
   'phone-harness-review':                     'phone-harness-review',
   'kruvo-review':                             'kruvo-review',

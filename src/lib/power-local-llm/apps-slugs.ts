@@ -276,6 +276,8 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'obscurify':                               'obscurify',
   'genva':                                   'genva',
   'strata':                                  'strata',
+  'basalt':                                  'basalt',
+  'splash':                                  'splash',
   'coil':                                    'coil',
   'phone-harness':                           'phone-harness',
   'kruvo':                                   'kruvo',

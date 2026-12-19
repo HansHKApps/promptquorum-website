@@ -301,6 +301,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-articles',
         title: 'Related Articles',
         items: [
+          "[All eight local AI inference engines compared](/local-llms/local-ai-engines-compared)",
+          "[Splash Review: Fast Local AI Engine for Apple Silicon](/power-local-llm/splash-review)",
           '[Apple Silicon for Local LLMs: Complete Guide](/local-llms/apple-silicon-local-llm-guide-2026)',
           '[M5 Pro vs M5 Max Benchmarks 2026](/local-llms/m5-pro-max-llm-benchmarks-2026)',
           '[Ollama on Mac: Complete Setup Guide](/local-llms/ollama-on-mac-apple-silicon-setup-2026)',
@@ -624,6 +626,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-articles',
         title: 'Verwandte Artikel',
         items: [
+          "[Alle acht Inferenz-Engines für lokale KI im Vergleich](/de/local-llms/local-ai-engines-compared)",
+          "[Splash im Test: Schnelle lokale KI auf Apple Silicon](/de/power-local-llm/splash-review)",
           '[Apple Silicon für lokale LLMs: Vollständiger Leitfaden](/de/local-llms/apple-silicon-local-llm-guide-2026)',
           '[M5 Pro vs. M5 Max Benchmarks 2026](/de/local-llms/m5-pro-max-llm-benchmarks-2026)',
           '[Ollama auf dem Mac: Vollständige Einrichtungsanleitung](/de/local-llms/ollama-on-mac-apple-silicon-setup-2026)',
@@ -958,6 +962,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-articles',
         title: 'Articles associés',
         items: [
+          "[Les huit moteurs d'inférence d'IA locale comparés](/fr/local-llms/local-ai-engines-compared)",
+          "[Test de Splash : une IA locale rapide sur Apple Silicon](/fr/power-local-llm/splash-review)",
           '[Apple Silicon pour LLM locaux : guide complet](/fr/local-llms/apple-silicon-local-llm-guide-2026)',
           '[Benchmarks M5 Pro vs M5 Max 2026](/fr/local-llms/m5-pro-max-llm-benchmarks-2026)',
           "[Ollama sur Mac : guide d'installation complet](/fr/local-llms/ollama-on-mac-apple-silicon-setup-2026)",
@@ -1293,6 +1299,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-articles',
         title: '関連記事',
         items: [
+          "[ローカルAI推論エンジン8種の比較](/ja/local-llms/local-ai-engines-compared)",
+          "[Splashレビュー：Apple Siliconの高速エンジン](/ja/power-local-llm/splash-review)",
           '[Apple Siliconでローカルに動かすLLM：完全ガイド](/ja/local-llms/apple-silicon-local-llm-guide-2026)',
           '[M5 Pro対M5 Maxベンチマーク2026](/ja/local-llms/m5-pro-max-llm-benchmarks-2026)',
           '[MacでのOllama：完全セットアップガイド](/ja/local-llms/ollama-on-mac-apple-silicon-setup-2026)',
@@ -1629,6 +1637,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-articles',
         title: '相关文章',
         items: [
+          "[8 个本地 AI 推理引擎对比](/zh/local-llms/local-ai-engines-compared)",
+          "[Splash 评测：Apple Silicon 上的快速引擎](/zh/power-local-llm/splash-review)",
           '[Apple Silicon本地LLM完整指南](/zh/local-llms/apple-silicon-local-llm-guide-2026)',
           '[M5 Pro对比M5 Max基准测试2026](/zh/local-llms/m5-pro-max-llm-benchmarks-2026)',
           '[Mac上安装Ollama完整指南](/zh/local-llms/ollama-on-mac-apple-silicon-setup-2026)',
@@ -1938,6 +1948,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-articles',
         title: 'Artículos relacionados',
         items: [
+          "[Los ocho motores de inferencia de IA local comparados](/es/local-llms/local-ai-engines-compared)",
+          "[Splash, reseña: IA local rápida en Apple Silicon](/es/power-local-llm/splash-review)",
           '[Apple Silicon para LLMs locales: guía completa](/es/local-llms/apple-silicon-local-llm-guide-2026)',
           '[Benchmarks M5 Pro vs M5 Max 2026](/es/local-llms/m5-pro-max-llm-benchmarks-2026)',
           '[Ollama en Mac: guía completa de instalación](/es/local-llms/ollama-on-mac-apple-silicon-setup-2026)',
@@ -2243,6 +2255,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-articles',
         title: 'مقالات ذات صلة',
         items: [
+          "[مقارنة محركات استدلال الذكاء الاصطناعي المحلي الثمانية](/ar/local-llms/local-ai-engines-compared)",
+          "[مراجعة Splash: محرك سريع على Apple Silicon](/ar/power-local-llm/splash-review)",
           '[Apple Silicon لنماذج LLM المحلية: دليل شامل](/ar/local-llms/apple-silicon-local-llm-guide-2026)',
           '[اختبارات أداء M5 Pro مقابل M5 Max 2026](/ar/local-llms/m5-pro-max-llm-benchmarks-2026)',
           '[Ollama على Mac: دليل التثبيت الكامل](/ar/local-llms/ollama-on-mac-apple-silicon-setup-2026)',
@@ -2571,6 +2585,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-articles',
         title: 'Artigos relacionados',
         items: [
+          "[Os oito motores de inferência de IA local comparados](/pt/local-llms/local-ai-engines-compared)",
+          "[Análise do Splash: IA local rápida no Apple Silicon](/pt/power-local-llm/splash-review)",
           '[Benchmarks LLM M5 Pro vs M5 Max 2026](/pt/local-llms/m5-pro-max-llm-benchmarks-2026) — Medições detalhadas de velocidade tok/s por hardware',
           '[Mac Mini M5 como Servidor de IA Local](/pt/local-llms/mac-mini-m5-local-ai-server) — Usar Mac Mini M5 como servidor LLM sempre ativo',
           '[Guia de Comandos Ollama](/pt/local-llms/ollama-command-guide) — Todos os comandos Ollama explicados',
@@ -2891,6 +2907,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-articles',
         title: '관련 아티클',
         items: [
+          "[로컬 AI 추론 엔진 8종 비교](/ko/local-llms/local-ai-engines-compared)",
+          "[Splash 리뷰: Apple Silicon용 빠른 로컬 AI 엔진](/ko/power-local-llm/splash-review)",
           '[로컬 LLM을 위한 Apple Silicon: 완전 가이드](/ko/local-llms/apple-silicon-local-llm-guide-2026)',
           '[M5 Pro vs M5 Max 벤치마크 2026](/ko/local-llms/m5-pro-max-llm-benchmarks-2026)',
           '[Mac에서 Ollama: 완전 설치 가이드](/ko/local-llms/ollama-on-mac-apple-silicon-setup-2026)',

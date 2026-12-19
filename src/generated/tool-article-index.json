@@ -10,6 +10,14 @@
         "tier": "about"
       },
       {
+        "cluster": "power-local-llm",
+        "slug": "best-local-llms-customer-support-call-centers-enterprise",
+        "title": "Best Local LLMs for Customer Support & Call Centers (2026)",
+        "url": "/power-local-llm/best-local-llms-customer-support-call-centers-enterprise",
+        "dateModified": "2026-12-19",
+        "tier": "about"
+      },
+      {
         "cluster": "local-llms",
         "slug": "best-local-llms-for-creative-writing",
         "title": "Best Local LLMs for Creative Writing in 2026: Fiction, Poetry and Long-Form Picks by VRAM",
@@ -70,14 +78,6 @@
         "slug": "best-local-llm-apps-iphone-2026",
         "title": "Best Local AI Apps for iPhone in 2026 (Run LLMs Without WiFi)",
         "url": "/power-local-llm/best-local-llm-apps-iphone-2026",
-        "dateModified": "2026-12-18",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-llm-creative-writing",
-        "title": "Best Local LLMs for Creative Writing (2026): Fiction, Dialogue & Worldbuilding",
-        "url": "/power-local-llm/best-local-llm-creative-writing",
         "dateModified": "2026-12-18",
         "tier": "about"
       }
@@ -191,6 +191,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-llms-customer-support-call-centers-enterprise",
+        "title": "Best Local LLMs for Customer Support & Call Centers (2026)",
+        "url": "/power-local-llm/best-local-llms-customer-support-call-centers-enterprise",
+        "dateModified": "2026-12-19",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-llm-apps-iphone-2026",
         "title": "Best Local AI Apps for iPhone in 2026 (Run LLMs Without WiFi)",
         "url": "/power-local-llm/best-local-llm-apps-iphone-2026",
@@ -242,14 +250,6 @@
         "slug": "lmdeploy-review",
         "title": "LMDeploy Review: High-Throughput LLM Serving and Quantization",
         "url": "/power-local-llm/lmdeploy-review",
-        "dateModified": "2026-12-15",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "openllm-review",
-        "title": "OpenLLM Review: BentoML's Self-Hostable LLM API Server",
-        "url": "/power-local-llm/openllm-review",
         "dateModified": "2026-12-15",
         "tier": "about"
       }
@@ -535,6 +535,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-llms-customer-support-call-centers-enterprise",
+        "title": "Best Local LLMs for Customer Support & Call Centers (2026)",
+        "url": "/power-local-llm/best-local-llms-customer-support-call-centers-enterprise",
+        "dateModified": "2026-12-19",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "kilo-code-review",
         "title": "Kilo Code Review: The Open-Source Coding Agent Now Owned by Anaconda",
         "url": "/power-local-llm/kilo-code-review",
@@ -579,14 +587,6 @@
         "title": "Enterprise LLM Inference Servers 2026: vLLM vs TGI vs NVIDIA NIM vs Ollama",
         "url": "/power-local-llm/enterprise-llm-inference-servers-vllm-tgi-nim",
         "dateModified": "2026-11-22",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-llms-customer-support-call-centers-enterprise",
-        "title": "Best Local LLM Solutions for Enterprise Customer Support & Call Centers (2026)",
-        "url": "/power-local-llm/best-local-llms-customer-support-call-centers-enterprise",
-        "dateModified": "2026-11-06",
         "tier": "about"
       },
       {
@@ -3498,7 +3498,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 48,
+    "totalCount": 49,
     "capped": true
   },
   "ShellGPT": {
@@ -8968,7 +8968,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 34,
+    "totalCount": 35,
     "capped": true
   },
   "MaxKB": {
@@ -10092,7 +10092,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 17,
+    "totalCount": 18,
     "capped": true
   },
   "LLaMA-Factory": {
@@ -10584,9 +10584,125 @@
         "url": "/power-local-llm/local-llm-run-serve-compared",
         "dateModified": "2026-12-12",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "basalt-review",
+        "title": "Basalt Review: Local AI Engine for Nvidia Blackwell",
+        "url": "/power-local-llm/basalt-review",
+        "dateModified": "2026-12-19",
+        "tier": "mentioned"
       }
     ],
-    "totalCount": 3,
+    "totalCount": 4,
+    "capped": false
+  },
+  "Basalt": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "basalt-review",
+        "title": "Basalt Review: Local AI Engine for Nvidia Blackwell",
+        "url": "/power-local-llm/basalt-review",
+        "dateModified": "2026-12-19",
+        "tier": "about"
+      },
+      {
+        "cluster": "local-llms",
+        "slug": "local-ai-engines-compared",
+        "title": "Local AI Engines 2026: llama.cpp, MLX, vLLM and More",
+        "url": "/local-llms/local-ai-engines-compared",
+        "dateModified": "2026-12-19",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "splash-review",
+        "title": "Splash Review: Fast Local AI Engine for Apple Silicon",
+        "url": "/power-local-llm/splash-review",
+        "dateModified": "2026-12-19",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-run-serve-compared",
+        "title": "Local Inference Engines, Runtimes & Gateways Compared (2026): Run and Serve Models",
+        "url": "/power-local-llm/local-llm-run-serve-compared",
+        "dateModified": "2026-12-12",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 4,
+    "capped": false
+  },
+  "Splash": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "splash-review",
+        "title": "Splash Review: Fast Local AI Engine for Apple Silicon",
+        "url": "/power-local-llm/splash-review",
+        "dateModified": "2026-12-19",
+        "tier": "about"
+      },
+      {
+        "cluster": "local-llms",
+        "slug": "local-ai-engines-compared",
+        "title": "Local AI Engines 2026: llama.cpp, MLX, vLLM and More",
+        "url": "/local-llms/local-ai-engines-compared",
+        "dateModified": "2026-12-19",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "basalt-review",
+        "title": "Basalt Review: Local AI Engine for Nvidia Blackwell",
+        "url": "/power-local-llm/basalt-review",
+        "dateModified": "2026-12-19",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-run-serve-compared",
+        "title": "Local Inference Engines, Runtimes & Gateways Compared (2026): Run and Serve Models",
+        "url": "/power-local-llm/local-llm-run-serve-compared",
+        "dateModified": "2026-12-12",
+        "tier": "about"
+      },
+      {
+        "cluster": "local-llms",
+        "slug": "mlx-vs-ollama-vs-llama-cpp-mac",
+        "title": "MLX vs Ollama vs llama.cpp on Mac 2026: Which Framework for Apple Silicon LLMs?",
+        "url": "/local-llms/mlx-vs-ollama-vs-llama-cpp-mac",
+        "dateModified": "2026-12-12",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "lm-studio-review",
+        "title": "LM Studio Review: The GUI-First Local AI Desktop App",
+        "url": "/power-local-llm/lm-studio-review",
+        "dateModified": "2026-12-11",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "omlx-review",
+        "title": "oMLX Review: Apple Silicon Inference Server With SSD Caching",
+        "url": "/power-local-llm/omlx-review",
+        "dateModified": "2026-12-11",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "local-llms",
+        "slug": "apple-silicon-local-llm-guide-2026",
+        "title": "Apple Silicon for Local LLMs 2026: M1 to M6 Complete Guide",
+        "url": "/local-llms/apple-silicon-local-llm-guide-2026",
+        "dateModified": "2026-11-28",
+        "tier": "mentioned"
+      }
+    ],
+    "totalCount": 8,
     "capped": false
   },
   "Coil": {

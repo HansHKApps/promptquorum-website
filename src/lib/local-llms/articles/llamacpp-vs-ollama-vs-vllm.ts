@@ -226,6 +226,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         relatedReading: {
           title: "Related Reading",
           items: [
+            "[All eight local AI inference engines compared](/local-llms/local-ai-engines-compared)",
             "[Ollama vs LM Studio](/local-llms/ollama-vs-lm-studio)",
             "[How to install Ollama](/local-llms/how-to-install-ollama)",
             "[Local OpenAI-compatible API guide](/local-llms/local-llm-openai-compatible-api)",
@@ -467,6 +468,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         relatedReading: {
           title: "Lecturas relacionadas",
           items: [
+            "[Los ocho motores de inferencia de IA local comparados](/es/local-llms/local-ai-engines-compared)",
             "[Ollama vs LM Studio](/es/local-llms/ollama-vs-lm-studio)",
             "[Cómo instalar Ollama](/es/local-llms/how-to-install-ollama)",
             "[API local compatible con OpenAI](/es/local-llms/local-llm-openai-compatible-api)",
@@ -708,6 +710,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         relatedReading: {
           title: "قراءات ذات صلة",
           items: [
+            "[مقارنة محركات استدلال الذكاء الاصطناعي المحلي الثمانية](/ar/local-llms/local-ai-engines-compared)",
             "[مقارنة Ollama وLM Studio](/ar/local-llms/ollama-vs-lm-studio)",
             "[طريقة تثبيت Ollama](/ar/local-llms/how-to-install-ollama)",
             "[واجهة API محلية متوافقة مع OpenAI](/ar/local-llms/local-llm-openai-compatible-api)",
@@ -949,6 +952,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         relatedReading: {
           title: "Leituras relacionadas",
           items: [
+            "[Os oito motores de inferência de IA local comparados](/pt/local-llms/local-ai-engines-compared)",
             "[Ollama vs LM Studio](/pt/local-llms/ollama-vs-lm-studio)",
             "[Como instalar o Ollama](/pt/local-llms/how-to-install-ollama)",
             "[API local compatível com a OpenAI](/pt/local-llms/local-llm-openai-compatible-api)",
@@ -1190,6 +1194,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         relatedReading: {
           title: "Weiterlesen",
           items: [
+            "[Alle acht Inferenz-Engines für lokale KI im Vergleich](/de/local-llms/local-ai-engines-compared)",
             "[Ollama vs LM Studio](/de/local-llms/ollama-vs-lm-studio)",
             "[Ollama installieren](/de/local-llms/how-to-install-ollama)",
             "[Lokale OpenAI-kompatible API](/de/local-llms/local-llm-openai-compatible-api)",
@@ -1431,6 +1436,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         relatedReading: {
           title: "À lire aussi",
           items: [
+            "[Les huit moteurs d'inférence d'IA locale comparés](/fr/local-llms/local-ai-engines-compared)",
             "[Ollama vs LM Studio](/fr/local-llms/ollama-vs-lm-studio)",
             "[Installer Ollama](/fr/local-llms/how-to-install-ollama)",
             "[API locale compatible OpenAI](/fr/local-llms/local-llm-openai-compatible-api)",
@@ -1681,6 +1687,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         relatedReading: {
           title: "関連記事",
           items: [
+            "[ローカルAI推論エンジン8種の比較](/ja/local-llms/local-ai-engines-compared)",
             "[OllamaとLM Studioの比較](/ja/local-llms/ollama-vs-lm-studio)",
             "[Ollamaのインストール方法](/ja/local-llms/how-to-install-ollama)",
             "[OpenAI互換のローカルAPI](/ja/local-llms/local-llm-openai-compatible-api)",
@@ -1922,6 +1929,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         relatedReading: {
           title: "相关阅读",
           items: [
+            "[8 个本地 AI 推理引擎对比](/zh/local-llms/local-ai-engines-compared)",
             "[Ollama 与 LM Studio 对比](/zh/local-llms/ollama-vs-lm-studio)",
             "[如何安装 Ollama](/zh/local-llms/how-to-install-ollama)",
             "[兼容 OpenAI 的本地 API](/zh/local-llms/local-llm-openai-compatible-api)",
@@ -2172,6 +2180,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         relatedReading: {
           title: "관련 글",
           items: [
+            "[로컬 AI 추론 엔진 8종 비교](/ko/local-llms/local-ai-engines-compared)",
             "[Ollama와 LM Studio 비교](/ko/local-llms/ollama-vs-lm-studio)",
             "[Ollama 설치 방법](/ko/local-llms/how-to-install-ollama)",
             "[OpenAI 호환 로컬 API](/ko/local-llms/local-llm-openai-compatible-api)",

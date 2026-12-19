@@ -290,6 +290,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-articles',
         title: 'Related Articles',
         items: [
+          "[All eight local AI inference engines compared](/local-llms/local-ai-engines-compared)",
+          "[Splash Review: Fast Local AI Engine for Apple Silicon](/power-local-llm/splash-review)",
           '[M5 Pro vs M5 Max for Local LLMs: Specs and Speed Estimates](/local-llms/m5-pro-max-llm-benchmarks-2026) — estimated (not measured) tok/s by model size, calculated from memory bandwidth and model file size',
           '[How Much Unified Memory for Local LLMs?](/local-llms/how-much-unified-memory-for-local-llm) — memory sizing guide (16GB vs 36GB vs 64GB vs 128GB)',
           '[MLX vs Ollama vs llama.cpp on Mac](/local-llms/mlx-vs-ollama-vs-llama-cpp-mac) — framework speed comparison and setup guide',
@@ -594,6 +596,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-articles',
         title: 'Artículos relacionados',
         items: [
+          "[Los ocho motores de inferencia de IA local comparados](/es/local-llms/local-ai-engines-compared)",
+          "[Splash, reseña: IA local rápida en Apple Silicon](/es/power-local-llm/splash-review)",
           '[M5 Pro vs M5 Max para LLM locales: especificaciones y velocidades estimadas](/es/local-llms/m5-pro-max-llm-benchmarks-2026) — tok/s estimados (no medidos) por tamaño de modelo, calculados a partir del ancho de banda y el tamaño del archivo',
           '[¿Cuánta memoria unificada necesito para LLMs locales?](/es/local-llms/how-much-unified-memory-for-local-llm) — guía de dimensionamiento de memoria (16GB vs 36GB vs 64GB vs 128GB)',
           '[MLX vs Ollama vs llama.cpp en Mac](/es/local-llms/mlx-vs-ollama-vs-llama-cpp-mac) — comparación de velocidad de frameworks y guía de configuración',
@@ -909,6 +913,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-articles',
         title: 'مقالات ذات صلة',
         items: [
+          "[مقارنة محركات استدلال الذكاء الاصطناعي المحلي الثمانية](/ar/local-llms/local-ai-engines-compared)",
+          "[مراجعة Splash: محرك سريع على Apple Silicon](/ar/power-local-llm/splash-review)",
           '[M5 Pro مقابل M5 Max لنماذج LLM المحلية: المواصفات والسرعات التقديرية](/ar/local-llms/m5-pro-max-llm-benchmarks-2026) — تقديرات tok/s حسب حجم النموذج (غير مقاسة)، محسوبة من عرض نطاق الذاكرة وحجم ملف النموذج',
           '[كم من الذاكرة الموحدة أحتاج لنماذج LLM المحلية؟](/ar/local-llms/how-much-unified-memory-for-local-llm) — دليل تحديد حجم الذاكرة (16GB مقابل 36GB مقابل 64GB مقابل 128GB)',
           '[MLX مقابل Ollama مقابل llama.cpp على Mac](/ar/local-llms/mlx-vs-ollama-vs-llama-cpp-mac) — مقارنة سرعة الأطر ودليل الإعداد',
@@ -1225,6 +1231,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-articles',
         title: 'Artigos relacionados',
         items: [
+          "[Os oito motores de inferência de IA local comparados](/pt/local-llms/local-ai-engines-compared)",
+          "[Análise do Splash: IA local rápida no Apple Silicon](/pt/power-local-llm/splash-review)",
           '[M5 Pro vs M5 Max para LLMs locais: especificações e velocidades estimadas](/pt/local-llms/m5-pro-max-llm-benchmarks-2026) -- tok/s estimados (não medidos) por tamanho de modelo, calculados a partir da largura de banda de memória e do tamanho do arquivo',
           '[Quanta memória unificada preciso para LLMs locais?](/pt/local-llms/how-much-unified-memory-for-local-llm) -- guia de dimensionamento de memória (16 GB vs 36 GB vs 64 GB vs 128 GB)',
           '[MLX vs Ollama vs llama.cpp no Mac](/pt/local-llms/mlx-vs-ollama-vs-llama-cpp-mac) -- comparação de velocidade de frameworks e guia de configuração',
@@ -1496,6 +1504,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-articles',
         title: 'Verwandte Artikel',
         items: [
+          "[Alle acht Inferenz-Engines für lokale KI im Vergleich](/de/local-llms/local-ai-engines-compared)",
+          "[Splash im Test: Schnelle lokale KI auf Apple Silicon](/de/power-local-llm/splash-review)",
           '[M5 Pro vs. M5 Max für lokale LLMs: Spezifikationen und Geschwindigkeitsschätzungen](/de/local-llms/m5-pro-max-llm-benchmarks-2026) — geschätzte (nicht gemessene) tok/s je Modellgröße, berechnet aus Speicherbandbreite und Modelldateigröße',
           '[Wie viel vereinigten Speicher für lokale LLMs?](/de/local-llms/how-much-unified-memory-for-local-llm) — Speicherdimensionierungshandbuch',
           '[MLX vs Ollama vs llama.cpp auf Mac](/de/local-llms/mlx-vs-ollama-vs-llama-cpp-mac) — Framework-Geschwindigkeitsvergleich',
@@ -1748,6 +1758,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-articles',
         title: 'Articles associés',
         items: [
+          "[Les huit moteurs d'inférence d'IA locale comparés](/fr/local-llms/local-ai-engines-compared)",
+          "[Test de Splash : une IA locale rapide sur Apple Silicon](/fr/power-local-llm/splash-review)",
           '[M5 Pro vs M5 Max pour les LLM locaux : caractéristiques et vitesses estimées](/fr/local-llms/m5-pro-max-llm-benchmarks-2026) — tok/s estimés (non mesurés) selon la taille du modèle, calculés à partir de la bande passante mémoire et de la taille du fichier',
           '[Quelle mémoire unifiée pour les LLM locaux ?](/fr/local-llms/how-much-unified-memory-for-local-llm) — guide de dimensionnement mémoire',
           '[MLX vs Ollama vs llama.cpp sur Mac](/fr/local-llms/mlx-vs-ollama-vs-llama-cpp-mac) — comparaison vitesse frameworks',
@@ -1995,6 +2007,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-articles',
         title: '関連記事',
         items: [
+          "[ローカルAI推論エンジン8種の比較](/ja/local-llms/local-ai-engines-compared)",
+          "[Splashレビュー：Apple Siliconの高速エンジン](/ja/power-local-llm/splash-review)",
           '[ローカルLLM向けM5 Pro対M5 Max：仕様と推定速度](/ja/local-llms/m5-pro-max-llm-benchmarks-2026) — モデルサイズ別の推定tok/s（実測ではありません）。メモリ帯域幅とモデルのファイルサイズから算出',
           '[ローカルLLMにはどのくらい統一メモリ？](/ja/local-llms/how-much-unified-memory-for-local-llm) — メモリサイズ決定ガイド（16GB vs 36GB vs 64GB vs 128GB）',
           '[Mac上のMLX vs Ollama vs llama.cpp](/ja/local-llms/mlx-vs-ollama-vs-llama-cpp-mac) — フレームワーク速度比較とセットアップガイド',
@@ -2271,6 +2285,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-articles',
         title: '相关文章',
         items: [
+          "[8 个本地 AI 推理引擎对比](/zh/local-llms/local-ai-engines-compared)",
+          "[Splash 评测：Apple Silicon 上的快速引擎](/zh/power-local-llm/splash-review)",
           '[本地 LLM：M5 Pro 与 M5 Max 规格和速度估算](/zh/local-llms/m5-pro-max-llm-benchmarks-2026) — 按模型大小估算的 tok/s（非实测），根据内存带宽和模型文件大小计算',
           '[本地LLM需要多少统一内存](/zh/local-llms/how-much-unified-memory-for-local-llm) — 内存容量调整指南（16GB vs 36GB vs 64GB vs 128GB）',
           '[Mac上的MLX vs Ollama vs llama.cpp](/zh/local-llms/mlx-vs-ollama-vs-llama-cpp-mac) — 框架速度对比与设置指南',
@@ -2574,6 +2590,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-articles',
         title: '관련 문서',
         items: [
+          "[로컬 AI 추론 엔진 8종 비교](/ko/local-llms/local-ai-engines-compared)",
+          "[Splash 리뷰: Apple Silicon용 빠른 로컬 AI 엔진](/ko/power-local-llm/splash-review)",
           '[로컬 LLM용 M5 Pro vs M5 Max: 사양과 속도 추정치](/ko/local-llms/m5-pro-max-llm-benchmarks-2026) — 모델 크기별 tok/s 추정치(실측 아님). 메모리 대역폭과 모델 파일 크기로 계산',
           '[로컬 LLM에 통합 메모리가 얼마나 필요합니까?](/ko/local-llms/how-much-unified-memory-for-local-llm) — 메모리 크기 가이드 (16GB vs 36GB vs 64GB vs 128GB)',
           '[Mac에서 MLX vs Ollama vs llama.cpp](/ko/local-llms/mlx-vs-ollama-vs-llama-cpp-mac) — 프레임워크 속도 비교 및 설정 가이드',

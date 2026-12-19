@@ -129,6 +129,8 @@ import { article as a_frankly_ai_review } from './articles/frankly-ai-review'
 import { article as a_haplo_ai_review } from './articles/haplo-ai-review'
 import { article as a_surfsense_review } from './articles/surfsense-review'
 import { article as a_strata_review } from './articles/strata-review'
+import { article as a_basalt_review } from './articles/basalt-review'
+import { article as a_splash_review } from './articles/splash-review'
 import { article as a_coil_review } from './articles/coil-review'
 import { article as a_phone_harness_review } from './articles/phone-harness-review'
 import { article as a_kruvo_review } from './articles/kruvo-review'
@@ -958,6 +960,8 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'haplo-ai-review':                              a_haplo_ai_review,
   'surfsense-review':                              a_surfsense_review,
   'strata-review':                                 a_strata_review,
+  'basalt-review': a_basalt_review,
+  'splash-review': a_splash_review,
   'coil-review':                                   a_coil_review,
   'phone-harness-review':                          a_phone_harness_review,
   'kruvo-review':                                  a_kruvo_review,
