@@ -16,7 +16,9 @@
 //   address for the DMCA agent; the README and a Y Combinator profile also place it in San Francisco. Older README names Mediar, Inc.; no primary source confirms a rename.
 // - Version taken from the release GitHub marks as latest (app-v2.7.145, 2026-11-06). The release feed also contains a v0.4.55 tag whose relation to the desktop app was not established.
 // - Free plan limits are described only as limited history and limited scheduled workflows, with no numbers.
-// Last upstream update: 2026-11-15 (last commit; latest release 2026-11-06) → NOT stale (3-month rule).
+// Refresh 2026-12-19: the maker's site moved from screenpi.pe to screenpipe.com; Basic is now called Personal ($250/year, shown as $21/month);
+// the README states product analytics (PostHog) is on by default and the privacy policy is at screenpipe.com/privacy; release app-v2.7.221.
+// Last upstream update: 2026-12-19 (last commit; latest release 2026-12-18) → NOT stale (3-month rule).
 
 import type { ToolRecord } from './types'
 
@@ -30,19 +32,19 @@ export const app: ToolRecord = {
   worksWith: ['Claude', 'Codex', 'Cursor'],
   engine: 'external', // AI provider/model is selectable and plan-dependent (pricing page, privacy checklist); no built-in local engine is claimed
   license: 'LicenseRef-Screenpipe-Commercial', // custom identifier for the Screenpipe Commercial License (source-available, not OSI)
-  price: 'freemium', // free plan on one device with limited history; Basic $21/month, Business $42/seat/month, Enterprise custom (pricing page, 2026-11-16)
+  price: 'freemium', // free plan on one device (recent-activity search); Personal $250/year (shown as $21/month), Business $500/seat/year, Enterprise custom (pricing page, 2026-12-19)
   hardware: { ramGb: 8, vramGb: null, cpuOnly: null, variesByModel: false }, // README recommends 8 GB system RAM; no GPU requirement stated
-  stars: 22393,
+  stars: 22812,
   addedDate: '2026-11-16',
   status: 'listed',
   uses: ['chat', 'agent'],
-  url: 'screenpi.pe',
+  url: 'screenpipe.com',
   storeLinks: {
     github: 'https://github.com/screenpipe/screenpipe',
-    web: 'https://screenpi.pe',
+    web: 'https://screenpipe.com',
   },
   installEffort: 'installer',
-  installEvidence: 'On 2026-11-16 the install page offered per-OS downloads for Mac (Apple Silicon and Intel), Windows, Windows ARM and Linux. The README names a .dmg, a .exe and an AppImage. A CLI route (npx screenpipe record) also exists but needs a terminal.',
+  installEvidence: 'On 2026-12-19 the install page offered per-OS downloads for Mac (Apple Silicon and Intel), Windows, Windows ARM and Linux. The README names a .dmg, a .exe and an AppImage. A CLI route (npx screenpipe record) also exists but needs a terminal.',
   tagline: {
     en: 'Desktop app that records your screen and audio locally and lets you and AI agents search that history through a timeline, a local REST API and an MCP server.',
     de: 'Desktop-App, die Bildschirm und Audio lokal aufzeichnet und es Ihnen und KI-Agenten ermöglicht, diesen Verlauf über eine Zeitleiste, eine lokale REST-API und einen MCP-Server zu durchsuchen.',
@@ -56,13 +58,13 @@ export const app: ToolRecord = {
   },
   reviewSlug: 'screenpipe-review',
   pqReview: {
-    date: '2026-11-16',
-    version: '2.7.145',
-    versionSourceUrl: 'https://github.com/screenpipe/screenpipe/releases/tag/app-v2.7.145',
+    date: '2026-12-19',
+    version: '2.7.221',
+    versionSourceUrl: 'https://github.com/screenpipe/screenpipe/releases/tag/app-v2.7.221',
   },
   hqCountry: 'US',
-  hqCountrySource: 'https://screenpi.pe/privacy',
-  lastVerifiedDate: '2026-11-16',
-  lastUpstreamUpdate: '2026-11-15', // GitHub pushed_at 2026-11-15T22:51Z (API, 2026-11-16); latest release app-v2.7.145 published 2026-11-06
-  lastUpstreamUpdateSource: 'https://github.com/screenpipe/screenpipe (last commit 2026-11-15; latest release 2026-11-06)',
+  hqCountrySource: 'https://screenpipe.com/privacy',
+  lastVerifiedDate: '2026-12-19',
+  lastUpstreamUpdate: '2026-12-19', // GitHub pushed_at 2026-12-19 (API, 2026-12-19); latest release app-v2.7.221 published 2026-12-18
+  lastUpstreamUpdateSource: 'https://github.com/screenpipe/screenpipe (last commit 2026-12-19; latest release 2026-12-18)',
 }
