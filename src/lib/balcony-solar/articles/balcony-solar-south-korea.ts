@@ -972,7 +972,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: '¿Qué garantía puedo esperar?', a: 'El Gobierno prevé una garantía mínima obligatoria de cinco años con servicio posventa específico. El programa de Jeju indica de tres a cinco años según el componente y al menos una inspección al año.' },
           { q: '¿Por qué tuvieron problemas los programas anteriores?', a: 'La prensa cita fijaciones deficientes y riesgo por presión del viento, averías de inversores, mantenimiento deficiente e instaladores que cerraron y pusieron fin al servicio posventa.' },
           { q: '¿Puedo instalar fuera de un programa de ayudas?', a: 'No encontramos ninguna fuente que lo aborde. Se aplican las mismas preguntas de red y seguridad, y no tendrías un instalador designado que las gestione, así que confirma las normas con KEPCO y con la administración de tu edificio.' },
-          { q: '¿Hay puntos de neutralidad de carbono?', a: 'El ministerio anunció desde enero de 2026 un pago de 10 000 wones por instalación por instalar un panel de balcón de hasta 1 kW. Comprueba que sigue vigente.' },
+          { q: '¿Hay puntos de neutralidad de carbono?', a: 'El ministerio anunció desde enero de 2026 un pago de 10 000 wones por cada instalación de un panel de balcón de hasta 1 kW. Comprueba que sigue vigente.' },
         ],
       },
       relatedReading: {
