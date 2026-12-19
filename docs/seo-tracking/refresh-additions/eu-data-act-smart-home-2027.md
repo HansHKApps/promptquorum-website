@@ -17,15 +17,15 @@
 - Micro and small manufacturers: the Chapter II duties generally do not apply to products of micro or small enterprises, unless they are linked to larger firms or made under subcontract. Some medium-sized enterprises get a one-year grace period (Article 7(1)).
 - Inferred or derived data, such as insights produced by proprietary algorithms, is outside the scope (recital 15).
 - Content such as video, audio or films you record, play or transmit is generally not covered (recital 16).
-- Data holders can restrict sharing to protect product security (Article 4(2)) and can protect trade secrets, in exceptional cases by refusing specific data (Article 4(6)-(8)).
+- Contracts can restrict access or sharing where it could undermine legal security requirements and seriously harm health, safety or security (Article 4(2)), and data holders can protect trade secrets, in exceptional cases by refusing specific data (Article 4(6)-(8)).
 - You may not use the data to build a competing device (Article 4(10)), and companies designated as gatekeepers under the Digital Markets Act cannot receive it (Article 5(3)).
 - Personal data about other people, for example guests in your home, is shared only with a valid GDPR legal basis (Articles 4(12) and 5(7)).
 - The user rights are tied to connected products placed on the EU market and to users in the EU, and the Regulation covers recipients of shared data that are in the EU (Article 1(3)). According to Germany's [Bundesnetzagentur](https://www.bundesnetzagentur.de/DE/Fachthemen/Digitales/DataAct/Hintergrun
 - **Start with the maker's app, website or privacy settings; if you cannot get the data there, send the data holder a request, electronically where that is possible (Article 4(1)).**
 - You can ask if you own, rent or lease the device, including as a second-hand owner (Article 2(12)). The data holder may not ask for more information than needed to check that (Article 4(5)).
-- Say which device you mean, which data you want and, if it should go to someone else, which third party (Article 5(1)). Access and sharing are free of charge to you.
+- Say which device you mean, which data you want and, if it should go to someone else, which third party (the right to sharing is in Article 5(1)). Access and sharing are free of charge to you.
 - Before buying, ask what data the product produces, where it is stored and how you get it; sellers and service providers must tell you (Article 3(2)-(3)).
-- If a request is refused or ignored, you can complain to the competent authority in your EU country (Articles 37 and 38), use a certified dispute settlement body (Article 10) or go to court.
+- If a request is refused or ignored, you can complain to the competent authority in your EU country (Articles 37 and 38), for certain disputes, use a certified dispute settlement body (Article 10) or go to court.
 - A third party that receives your data may use it only for the purposes and on the terms agreed with you, and must erase it once it is no longer needed for that purpose, unless you agree otherwise for non-personal data (Article 6(1)). The data holder may use readily available non-personal data only o
 - Main obligations have applied since 12 September 2025 (per the European Commission's own Data Act pages). One related step is still ahead: from 12 January 2027, providers of cloud and other data-processing services may no longer charge switching fees (Article 29).
 - It can apply to companies outside the EU: the Data Act covers makers of connected products placed on the EU market and providers of related services, wherever they are established (Article 1(3)). The user rights are for users in the EU. A company based in Japan, Korea, the US or elsewhere that sells
@@ -56,16 +56,16 @@
 - Kleinst- und Kleinunternehmen: Die Pflichten aus Kapitel II gelten für deren Produkte grundsätzlich nicht, außer bei Verflechtung mit größeren Firmen oder bei Auftragsfertigung. Für manche mittlere Unternehmen gilt eine Schonfrist von einem Jahr (Artikel 7 Absatz 1).
 - Abgeleitete Daten, etwa Erkenntnisse aus proprietären Algorithmen, fallen nicht darunter (Erwägungsgrund 15).
 - Inhalte wie Video, Audio oder Filme, die du aufnimmst, abspielst oder überträgst, sind grundsätzlich nicht erfasst (Erwägungsgrund 16).
-- Dateninhaber können die Weitergabe zum Schutz der Produktsicherheit einschränken (Artikel 4 Absatz 2) und Geschäftsgeheimnisse schützen, in Ausnahmefällen durch Ablehnung bestimmter Daten (Artikel 4 Absätze 6–8).
+- Vertraglich kann der Zugang oder die Weitergabe eingeschränkt werden, wenn sonst gesetzliche Sicherheitsanforderungen untergraben würden und schwere Folgen für Gesundheit oder Sicherheit von Menschen drohen (Artikel 4 Absatz 2), und Dateninhaber können Geschäftsgeheimnisse schützen, in Ausnahmefälle
 - Du darfst die Daten nicht nutzen, um ein konkurrierendes Gerät zu entwickeln (Artikel 4 Absatz 10), und Torwächter nach dem Digital Markets Act dürfen sie nicht erhalten (Artikel 5 Absatz 3).
 - Personenbezogene Daten anderer, etwa von Gästen, werden nur mit gültiger Rechtsgrundlage nach DSGVO weitergegeben (Artikel 4 Absatz 12 und Artikel 5 Absatz 7).
 - Die Nutzerrechte knüpfen an vernetzte Produkte an, die in der EU in Verkehr gebracht wurden, und an Nutzer in der EU; bei Datenempfängern erfasst die Verordnung solche in der EU (Artikel 1 Absatz 3). Nach Angaben der [Bundesnetzagentur](https://www.bundesnetzagentur.de/DE/Fachthemen/Digitales/DataAc
 - So forderst du deine Daten an
 - **Beginne in der App, auf der Website oder in den Datenschutzeinstellungen des Herstellers; kommst du dort nicht an die Daten, stelle beim Dateninhaber einen Antrag, soweit möglich elektronisch (Artikel 4 Absatz 1).**
 - Anfragen darfst du als Eigentümer, Mieter oder Leasingnehmer, auch als Zweitbesitzer (Artikel 2 Nummer 12). Der Dateninhaber darf nicht mehr Angaben verlangen als zur Prüfung nötig (Artikel 4 Absatz 5).
-- Nenne das Gerät, die gewünschten Daten und, falls sie an jemand anderen gehen sollen, den Dritten (Artikel 5 Absatz 1). Zugang und Weitergabe sind für dich kostenlos.
+- Nenne das Gerät, die gewünschten Daten und, falls sie an jemand anderen gehen sollen, den Dritten (das Recht auf Weitergabe steht in Artikel 5 Absatz 1). Zugang und Weitergabe sind für dich kostenlos.
 - Frage vor dem Kauf, welche Daten das Produkt erzeugt, wo sie gespeichert werden und wie du sie bekommst; Verkäufer und Diensteanbieter müssen dich informieren (Artikel 3 Absätze 2–3).
-- Wird ein Antrag abgelehnt oder ignoriert, kannst du dich bei der zuständigen Behörde beschweren (Artikel 37 und 38), eine zugelassene Streitbeilegungsstelle nutzen (Artikel 10) oder klagen. In Deutschland ist seit dem 30. Mai 2026 die [Bundesnetzagentur](https://www.bundesnetzagentur.de/SharedDocs/P
+- Wird ein Antrag abgelehnt oder ignoriert, kannst du dich bei der zuständigen Behörde beschweren (Artikel 37 und 38), bei bestimmten Streitfällen eine zugelassene Streitbeilegungsstelle nutzen (Artikel 10) oder klagen. In Deutschland ist seit dem 30. Mai 2026 die [Bundesnetzagentur](https://www.bunde
 - Ein Dritter, der deine Daten erhält, darf sie nur zu den mit dir vereinbarten Zwecken und Bedingungen nutzen und muss sie löschen, sobald sie dafür nicht mehr nötig sind, außer du vereinbarst für nicht personenbezogene Daten etwas anderes (Artikel 6 Absatz 1). Der Dateninhaber darf ohne Weiteres ver
 - Die Hauptpflichten gelten seit dem 12. September 2025 (laut den Data-Act-Seiten der Europäischen Kommission). Ein verwandter Schritt steht noch an: Ab dem 12. Januar 2027 dürfen Anbieter von Cloud- und anderen Datenverarbeitungsdiensten keine Wechselentgelte mehr verlangen (Artikel 29).
 - Er kann auch Unternehmen außerhalb der EU treffen: Erfasst sind Hersteller vernetzter Produkte, die in der EU in Verkehr gebracht werden, und Anbieter verbundener Dienste, egal wo sie niedergelassen sind (Artikel 1 Absatz 3). Die Nutzerrechte gelten für Nutzer in der EU. Ein Anbieter aus den USA, Ja
@@ -96,16 +96,16 @@
 - Micro et petites entreprises : les obligations du chapitre II ne s'appliquent en principe pas à leurs produits, sauf lien avec des entreprises plus grandes ou fabrication en sous-traitance. Certaines entreprises moyennes bénéficient d'un délai d'un an (article 7, paragraphe 1).
 - Les données déduites ou dérivées, par exemple les analyses issues d'algorithmes propriétaires, sont hors champ (considérant 15).
 - Les contenus (vidéo, audio, films) que vous enregistrez, lisez ou transmettez ne sont en principe pas couverts (considérant 16).
-- Le détenteur peut restreindre le partage pour la sécurité du produit (article 4, paragraphe 2) et protéger ses secrets d'affaires, en refusant exceptionnellement certaines données (article 4, paragraphes 6 à 8).
+- Un contrat peut limiter l'accès ou le partage s'ils risquent de compromettre des exigences légales de sécurité, avec des effets graves sur la santé ou la sécurité des personnes (article 4, paragraphe 2), et le détenteur peut protéger ses secrets d'affaires, en refusant exceptionnellement certaines d
 - Vous ne pouvez pas utiliser les données pour créer un appareil concurrent (article 4, paragraphe 10), et les contrôleurs d'accès au titre du Digital Markets Act ne peuvent pas les recevoir (article 5, paragraphe 3).
 - Les données personnelles d'autres personnes, par exemple vos invités, ne sont partagées qu'avec une base légale RGPD valable (article 4, paragraphe 12, et article 5, paragraphe 7).
 - Les droits des utilisateurs concernent les produits connectés mis sur le marché de l'UE et les utilisateurs établis dans l'UE ; pour les destinataires des données, le règlement vise ceux situés dans l'UE (article 1er, paragraphe 3). Selon la [Bundesnetzagentur](https://www.bundesnetzagentur.de/DE/Fa
 - Comment demander vos données
 - **Commencez par l'application, le site ou les réglages de confidentialité du fabricant ; si les données n'y sont pas, adressez une demande au détenteur, par voie électronique lorsque c'est possible (article 4, paragraphe 1).**
 - Vous pouvez demander si vous possédez, louez ou prenez en leasing l'appareil, y compris d'occasion (article 2, point 12). Le détenteur ne peut exiger plus d'informations que nécessaire pour le vérifier (article 4, paragraphe 5).
-- Indiquez l'appareil, les données voulues et, s'il faut les transmettre, le tiers destinataire (article 5, paragraphe 1). L'accès et le partage sont gratuits pour vous.
+- Indiquez l'appareil, les données voulues et, s'il faut les transmettre, le tiers destinataire (le droit au partage figure à l'article 5, paragraphe 1). L'accès et le partage sont gratuits pour vous.
 - Avant d'acheter, demandez quelles données le produit génère, où elles sont stockées et comment les obtenir : vendeurs et prestataires doivent vous l'indiquer (article 3, paragraphes 2 et 3).
-- En cas de refus ou de silence, vous pouvez saisir l'autorité compétente de votre pays (articles 37 et 38), un organisme de règlement des litiges certifié (article 10) ou un tribunal.
+- En cas de refus ou de silence, vous pouvez saisir l'autorité compétente de votre pays (articles 37 et 38), pour certains litiges, un organisme certifié (article 10) ou un tribunal.
 - Le tiers qui reçoit vos données ne peut les utiliser qu'aux fins et aux conditions convenues avec vous et doit les effacer dès qu'elles ne sont plus nécessaires, sauf accord contraire pour les données non personnelles (article 6, paragraphe 1). Le détenteur ne peut utiliser les données non personnel
 - Les principales obligations s'appliquent depuis le 12 septembre 2025 (selon les pages Data Act de la Commission européenne). Une étape connexe reste à venir : à partir du 12 janvier 2027, les fournisseurs de services cloud et de traitement de données ne pourront plus facturer de frais de changement 
 - Il peut s'appliquer à des entreprises hors UE : il vise les fabricants de produits connectés mis sur le marché de l'UE et les fournisseurs de services connexes, où qu'ils soient établis (article 1, paragraphe 3). Les droits des utilisateurs concernent les utilisateurs dans l'UE. Une entreprise améri
@@ -134,15 +134,15 @@
 - 零細・小規模企業：第II章の義務は、原則としてその製品には適用されません。大企業との資本関係がある場合や下請けで製造する場合は除きます。一部の中規模企業には1年の猶予があります(第7条第1項)。
 - 独自アルゴリズムによる分析結果などの推定・派生データは対象外です(前文15)。
 - 録画・再生・送信する映像、音声、映画などのコンテンツは原則として対象外です(前文16)。
-- データ保有者は製品の安全のために共有を制限でき(第4条第2項)、営業秘密を守るため例外的に特定データを拒否できます(第4条第6項〜第8項)。
+- 法定の安全要件を損ない、人の健康や安全に重大な悪影響が生じるおそれがある場合は、契約でアクセスや共有を制限できます(第4条第2項)。データ保有者は営業秘密を守るため、例外的に特定データを拒否できます(第4条第6項〜第8項)。
 - 取得したデータを競合機器の開発に使うことはできません(第4条第10項)。デジタル市場法の「ゲートキーパー」はこのデータを受け取れません(第5条第3項)。
 - 来客など他人の個人データは、GDPR上の適法な根拠がある場合のみ提供されます(第4条第12項、第5条第7項)。
 - 利用者の権利は、EU市場に投入されたコネクテッド製品と、EU域内の利用者が対象です。データの受領者については、EU域内の受領者が対象です(第1条第3項)。ドイツの[Bundesnetzagentur](https://www.bundesnetzagentur.de/DE/Fachthemen/Digitales/DataAct/Hintergrund/1-Daten/artikel.html)(ドイツ語)によると、EU域外で購入して後から持ち込んだ機器は、EU市場に投入されたものとは扱われません。
 - **まずメーカーのアプリ、ウェブサイト、プライバシー設定を確認し、そこで取得できない場合はデータ保有者に請求します。可能な場合は電子的な方法で行えます(第4条第1項)。**
 - 所有者、賃借人、リース利用者が請求できます。中古で入手した所有者も含まれます(第2条第12号)。データ保有者は、確認に必要な範囲を超える情報を求められません(第4条第5項)。
-- 対象の機器、欲しいデータ、他者に渡す場合はその第三者を伝えます(第5条第1項)。アクセスと共有は利用者には無料です。
+- 対象の機器、欲しいデータ、他者に渡す場合はその第三者を伝えます(共有の権利は第5条第1項に定められています)。アクセスと共有は利用者には無料です。
 - 購入前に、製品がどんなデータを生成し、どこに保存され、どう取得するかを確認してください。販売者やサービス提供者には説明義務があります(第3条第2項・第3項)。
-- 請求が拒否または無視された場合は、居住国などの所管当局に苦情を申し立てる(第37条・第38条)、認定された紛争解決機関を利用する(第10条)、裁判所に訴える方法があります。
+- 請求が拒否または無視された場合は、居住国などの所管当局に苦情を申し立てる(第37条・第38条)、一定の紛争については認定された紛争解決機関を利用する(第10条)、裁判所に訴える方法があります。
 - データを受け取る第三者は、利用者と合意した目的と条件の範囲でのみ使用でき、不要になれば削除しなければなりません。非個人データについては別の合意も可能です(第6条第1項)。データ保有者は、容易に入手できる非個人データを、利用者との契約に基づいてのみ使用できます(第4条第13項)。
 - 主な義務は2025年9月12日から適用されています（欧州委員会のデータ法ページによる）。関連する予定が一つ残っています。2027年1月12日以降、クラウドなどのデータ処理サービス事業者は切り替え料金を請求できなくなります(第29条)。
 - EU域外の企業にも適用され得ます。EU市場に投入されるコネクテッド製品の製造者と関連サービス提供者は、所在地を問わず対象です(第1条第3項)。利用者の権利はEU内の利用者向けです。日本のメーカーがEUで接続機器を販売する場合も、小規模企業の例外に当たらなければ対象になります。
@@ -170,15 +170,15 @@
 - 微型和小型企业:第二章的义务原则上不适用于其产品,但与较大企业有关联或以分包方式生产的除外。部分中型企业有一年宽限期(第7条第1款)。
 - 由专有算法得出的推断或衍生数据不在范围内(序言第15段)。
 - 你录制、播放或传输的视频、音频、影片等内容原则上不在范围内(序言第16段)。
-- 数据持有者可为产品安全限制共享(第4条第2款),并可保护商业秘密,在例外情况下拒绝提供特定数据(第4条第6至8款)。
+- 若访问或共享可能破坏法定安全要求,并对人身健康或安全造成严重不利影响,可以通过合同加以限制(第4条第2款);数据持有者还可保护商业秘密,在例外情况下拒绝提供特定数据(第4条第6至8款)。
 - 不得用这些数据开发竞争性设备(第4条第10款);《数字市场法案》下的\"守门人\"企业不得接收(第5条第3款)。
 - 其他人的个人数据(例如访客),仅在具备GDPR合法依据时才会提供(第4条第12款、第5条第7款)。
 - 用户权利针对投放到欧盟市场的联网产品以及欧盟境内的用户;就数据接收方而言,条例涵盖欧盟境内的接收方(第1条第3款)。据德国[联邦网络管理局](https://www.bundesnetzagentur.de/DE/Fachthemen/Digitales/DataAct/Hintergrund/1-Daten/artikel.html)(德语)说明,在欧盟以外购买、之后带入欧盟的设备不视为投放到欧盟市场。
 - **先查看制造商的应用、网站或隐私设置;若无法获取,向数据持有者提出请求,在可行时可以电子方式进行(第4条第1款)。**
 - 设备所有者、承租人或租赁使用者均可提出,二手设备所有者也包括在内(第2条第12项)。数据持有者索要的信息不得超过核实所需(第4条第5款)。
-- 说明是哪台设备、需要哪些数据;如需交给他人,指明第三方(第5条第1款)。访问和共享对你免费。
+- 说明是哪台设备、需要哪些数据;如需交给他人,指明第三方(共享权利见第5条第1款)。访问和共享对你免费。
 - 购买前询问产品会产生哪些数据、存储在哪里、如何获取;销售方和服务提供方必须告知(第3条第2至3款)。
-- 若请求被拒绝或无人理会,可向所在欧盟国家的主管机关投诉(第37条、第38条),选择经认证的争议解决机构(第10条),或向法院起诉。
+- 若请求被拒绝或无人理会,可向所在欧盟国家的主管机关投诉(第37条、第38条),特定争议可提交经认证的争议解决机构(第10条),或向法院起诉。
 - 接收你数据的第三方只能按与你约定的目的和条件使用,并在该目的不再需要时删除;对非个人数据可另行约定(第6条第1款)。数据持有者只有依据与你的合同,才能使用易于获取的非个人数据(第4条第13款)。
 - 主要义务自2025年9月12日起适用（依据欧盟委员会的数据法案页面）。还有一项相关节点:自2027年1月12日起,云服务等数据处理服务商不得再收取转换费用(第29条)。
 - 它可能适用于欧盟以外的企业:向欧盟市场投放联网产品的制造商和相关服务提供方,无论设立在何处都在范围内(第1条第3款)。用户权利面向欧盟境内的用户。中国、美国、日本或韩国企业在欧盟销售联网设备,除非属于小型企业豁免,也在范围内。
@@ -206,20 +206,20 @@
 - Microempresas y pequeñas empresas: las obligaciones del Capítulo II en general no se aplican a sus productos, salvo vínculos con empresas mayores o fabricación subcontratada. Algunas medianas empresas tienen un año de margen (artículo 7, apartado 1).
 - Los datos inferidos o derivados, como conclusiones de algoritmos propios, quedan fuera (considerando 15).
 - Los contenidos como vídeo, audio o películas que grabas, reproduces o transmites en general no están cubiertos (considerando 16).
-- El titular puede restringir el uso compartido por la seguridad del producto (artículo 4, apartado 2) y proteger secretos comerciales, en casos excepcionales negando datos concretos (artículo 4, apartados 6 a 8).
+- Un contrato puede limitar el acceso o el envío si pueden menoscabar requisitos legales de seguridad y causar efectos graves en la salud o la seguridad de las personas (artículo 4, apartado 2), y el titular puede proteger secretos comerciales, en casos excepcionales negando datos concretos (artículo 
 - No puedes usar los datos para desarrollar un aparato competidor (artículo 4, apartado 10), y los guardianes de acceso del Reglamento de Mercados Digitales no pueden recibirlos (artículo 5, apartado 3).
 - Los datos personales de otras personas, como tus invitados, solo se comparten con una base jurídica válida del RGPD (artículo 4, apartado 12, y artículo 5, apartado 7).
 - Los derechos de usuario se refieren a productos conectados introducidos en el mercado de la UE y a usuarios en la UE; en cuanto a los destinatarios de los datos, el Reglamento abarca a los que están en la UE (artículo 1, apartado 3). Según la [Bundesnetzagentur](https://www.bundesnetzagentur.de/DE/F
 - **Empieza por la app, la web o los ajustes de privacidad del fabricante; si allí no puedes obtener los datos, envía una solicitud al titular de los datos, por vía electrónica cuando sea posible (artículo 4, apartado 1).**
 - Puedes pedirlos si eres propietario, arrendatario o usas el aparato en leasing, también si es de segunda mano (artículo 2, punto 12). El titular no puede exigir más información de la necesaria para comprobarlo (artículo 4, apartado 5).
-- Indica el aparato, los datos que quieres y, si deben ir a otra parte, el tercero (artículo 5, apartado 1). El acceso y el envío son gratuitos para ti.
+- Indica el aparato, los datos que quieres y, si deben ir a otra parte, el tercero (el derecho a compartir figura en el artículo 5, apartado 1). El acceso y el envío son gratuitos para ti.
 - Antes de comprar, pregunta qué datos genera el producto, dónde se guardan y cómo obtenerlos; vendedores y proveedores de servicios deben informarte (artículo 3, apartados 2 y 3).
-- Si deniegan o ignoran tu solicitud, puedes reclamar ante la autoridad competente de tu país (artículos 37 y 38), acudir a un órgano de resolución de litigios certificado (artículo 10) o a los tribunales.
+- Si deniegan o ignoran tu solicitud, puedes reclamar ante la autoridad competente de tu país (artículos 37 y 38), acudir, para ciertos litigios, a un órgano certificado (artículo 10) o a los tribunales.
 - El tercero que recibe tus datos solo puede usarlos para los fines y en las condiciones acordados contigo, y debe borrarlos cuando ya no sean necesarios, salvo que acordéis otra cosa para datos no personales (artículo 6, apartado 1). El titular solo puede usar los datos no personales fácilmente dispo
 - Las principales obligaciones se aplican desde el 12 de septiembre de 2025 (según las páginas de la Ley de Datos de la Comisión Europea). Queda un paso relacionado: a partir del 12 de enero de 2027, los proveedores de servicios en la nube y de tratamiento de datos no podrán cobrar cargos por cambio d
 - Puede aplicarse a empresas de fuera de la UE: abarca a los fabricantes de productos conectados introducidos en el mercado de la UE y a los proveedores de servicios relacionados, estén donde estén (artículo 1, apartado 3). Los derechos son para usuarios de la UE. Una empresa de EE. UU., Japón o Corea
 - ¿Es legal que un tercero gestione mi termostato para ahorrarme dinero?
-- La Ley de Datos te permite pedir que los datos fácilmente disponibles de tu termostato se envíen a un tercero que elijas, como un servicio de ahorro energético (artículo 5). Ese derecho cubre los datos, no el control del aparato: que el tercero pueda manejarlo depende de lo que permita el fabricante
+- La Ley de Datos no decide quién puede manejar tu termostato ni si vas a ahorrar; decide sobre el acceso a sus datos. Te permite pedir que los datos fácilmente disponibles de tu termostato se envíen a un tercero que elijas, como un servicio de ahorro energético (artículo 5). Que el tercero pueda mane
 - Los productos conectados introducidos en el mercado de la UE después de esa fecha deben diseñarse para que los usuarios accedan por defecto a los datos que generan, directamente cuando sea pertinente y técnicamente viable (artículo 3, apartado 1). Los productos vendidos antes se rigen por el acceso 
 - ¿Están cubiertos los electrodomésticos de cocina conectados?
 - Por lo general sí, si son productos conectados: el Reglamento menciona el equipamiento del hogar y los bienes de consumo (considerando 14), y un frigorífico, una lavadora o una cafetera que recoge datos de uso y puede transmitirlos puede entrar. Los productos de microempresas y pequeñas empresas que
@@ -244,15 +244,15 @@
 - Micro e pequenas empresas: as obrigações do Capítulo II em regra não se aplicam a seus produtos, salvo vínculo com empresas maiores ou fabricação sob subcontratação. Algumas empresas médias têm um ano de prazo (artigo 7, item 1).
 - Dados inferidos ou derivados, como conclusões de algoritmos proprietários, ficam fora do escopo (considerando 15).
 - Conteúdos como vídeo, áudio ou filmes que você grava, reproduz ou transmite em regra não estão cobertos (considerando 16).
-- O detentor pode restringir o compartilhamento pela segurança do produto (artigo 4, item 2) e proteger segredos comerciais, em casos excepcionais recusando dados específicos (artigo 4, itens 6 a 8).
+- Um contrato pode restringir o acesso ou o envio se isso puder comprometer requisitos legais de segurança, com efeitos graves na saúde ou segurança das pessoas (artigo 4, item 2), e o detentor pode proteger segredos comerciais, em casos excepcionais recusando dados específicos (artigo 4, itens 6 a 8)
 - Você não pode usar os dados para criar um aparelho concorrente (artigo 4, item 10), e os controladores de acesso do Digital Markets Act não podem recebê-los (artigo 5, item 3).
 - Dados pessoais de outras pessoas, como visitantes, só são compartilhados com base legal válida do RGPD (artigo 4, item 12, e artigo 5, item 7).
 - Os direitos do usuário valem para produtos conectados colocados no mercado da UE e para usuários na UE; quanto aos destinatários dos dados, o regulamento abrange os que estão na UE (artigo 1, item 3). Segundo a [Bundesnetzagentur](https://www.bundesnetzagentur.de/DE/Fachthemen/Digitales/DataAct/Hint
 - **Comece pelo app, site ou configurações de privacidade do fabricante; se não conseguir os dados ali, envie um pedido ao detentor, por meio eletrônico quando possível (artigo 4, item 1).**
 - Você pode pedir se é dono, locatário ou usa o aparelho em leasing, inclusive como segundo dono (artigo 2, item 12). O detentor não pode exigir mais informações do que o necessário para conferir (artigo 4, item 5).
-- Diga qual é o aparelho, quais dados quer e, se forem para outra parte, qual terceiro (artigo 5, item 1). O acesso e o envio são gratuitos para você.
+- Diga qual é o aparelho, quais dados quer e, se forem para outra parte, qual terceiro (o direito de compartilhar está no artigo 5, item 1). O acesso e o envio são gratuitos para você.
 - Antes de comprar, pergunte que dados o produto gera, onde ficam e como obtê-los; vendedores e provedores de serviços precisam informar (artigo 3, itens 2 e 3).
-- Se o pedido for recusado ou ignorado, você pode reclamar à autoridade competente do país da UE (artigos 37 e 38), recorrer a um órgão certificado de solução de disputas (artigo 10) ou à Justiça.
+- Se o pedido for recusado ou ignorado, você pode reclamar à autoridade competente do país da UE (artigos 37 e 38), recorrer, para certas disputas, a um órgão certificado (artigo 10) ou à Justiça.
 - O terceiro que recebe seus dados só pode usá-los para as finalidades e nas condições combinadas com você e deve apagá-los quando deixarem de ser necessários, salvo acordo diferente para dados não pessoais (artigo 6, item 1). O detentor só pode usar dados não pessoais prontamente disponíveis com base
 - As principais obrigações se aplicam desde 12 de setembro de 2025 (segundo as páginas da Lei de Dados da Comissão Europeia). Falta uma etapa relacionada: a partir de 12 de janeiro de 2027, provedores de serviços de nuvem e de processamento de dados não poderão cobrar taxas de troca (artigo 29).
 - Pode se aplicar a empresas de fora da UE: abrange fabricantes de produtos conectados colocados no mercado da UE e prestadores de serviços relacionados, estejam onde estiverem (artigo 1, item 3). Os direitos são para usuários na UE. Uma empresa dos EUA, do Japão ou da Coreia que venda aparelhos conec
@@ -281,15 +281,15 @@
 - المؤسسات متناهية الصغر والصغيرة: لا تنطبق التزامات الفصل الثاني على منتجاتها من حيث المبدأ، إلا إذا ارتبطت بمؤسسات أكبر أو صُنعت بالتعاقد من الباطن. ولبعض المؤسسات المتوسطة مهلة سنة (المادة 7(1)).
 - البيانات المستنتجة أو المشتقة، مثل نتائج الخوارزميات الخاصة، خارج النطاق (الحيثية 15).
 - المحتوى كالفيديو والصوت والأفلام الذي تسجله أو تشغله أو ترسله غير مشمول من حيث المبدأ (الحيثية 16).
-- يمكن لحائز البيانات تقييد المشاركة لأمن المنتج (المادة 4(2)) وحماية الأسرار التجارية، وفي حالات استثنائية رفض بيانات محددة (المادة 4(6)-(8)).
+- يمكن تقييد الوصول أو المشاركة بموجب عقد إذا كان ذلك قد يخلّ بمتطلبات الأمن القانونية بما يضر ضرراً جسيماً بصحة الأشخاص أو سلامتهم (المادة 4(2))، ويمكن لحائز البيانات حماية الأسرار التجارية، وفي حالات استثنائية رفض بيانات محددة (المادة 4(6)-(8)).
 - لا يجوز استخدام البيانات لتطوير جهاز منافس (المادة 4(10))، ولا يجوز لـ\"حراس البوابة\" بموجب قانون الأسواق الرقمية استلامها (المادة 5(3)).
 - البيانات الشخصية لغيرك، كالضيوف، لا تُشارك إلا بأساس قانوني صحيح وفق GDPR (المادتان 4(12) و5(7)).
 - ترتبط حقوق المستخدمين بالمنتجات المتصلة المطروحة في سوق الاتحاد الأوروبي وبالمستخدمين في الاتحاد، وتشمل اللائحة متلقي البيانات الموجودين فيه (المادة 1(3)). ووفق [الوكالة الاتحادية للشبكات الألمانية Bundesnetzagentur](https://www.bundesnetzagentur.de/DE/Fachthemen/Digitales/DataAct/Hintergrund/1-Date
 - **ابدأ بتطبيق المصنّع أو موقعه أو إعدادات الخصوصية؛ وإذا لم تجد البيانات هناك فأرسل طلبًا إلى حائز البيانات، إلكترونيًا متى أمكن (المادة 4(1)).**
 - يمكنك الطلب إذا كنت مالك الجهاز أو مستأجره أو تستخدمه بالتأجير التمويلي، بما يشمل المالك الثاني (المادة 2(12)). ولا يجوز لحائز البيانات طلب معلومات تزيد عما يلزم للتحقق (المادة 4(5)).
-- حدّد الجهاز والبيانات التي تريدها، والطرف الثالث إن كانت ستُرسل إليه (المادة 5(1)). الوصول والمشاركة مجانيان بالنسبة لك.
+- حدّد الجهاز والبيانات التي تريدها، والطرف الثالث إن كانت ستُرسل إليه (حق المشاركة منصوص عليه في المادة 5(1)). الوصول والمشاركة مجانيان بالنسبة لك.
 - قبل الشراء اسأل عن البيانات التي ينتجها المنتج وأين تُخزَّن وكيف تحصل عليها؛ على البائع ومقدّم الخدمة إبلاغك (المادة 3(2)-(3)).
-- إذا رُفض الطلب أو أُهمل، يمكنك تقديم شكوى إلى السلطة المختصة في بلدك الأوروبي (المادتان 37 و38) أو اللجوء إلى جهة معتمدة لتسوية النزاعات (المادة 10) أو إلى القضاء.
+- إذا رُفض الطلب أو أُهمل، يمكنك تقديم شكوى إلى السلطة المختصة في بلدك الأوروبي (المادتان 37 و38) أو اللجوء في نزاعات معينة إلى جهة معتمدة (المادة 10) أو إلى القضاء.
 - لا يجوز للطرف الثالث الذي يتلقى بياناتك استخدامها إلا للأغراض وبالشروط المتفق عليها معك، وعليه محوها عندما لا تعود لازمة لذلك، ما لم تتفقا على غير ذلك بشأن البيانات غير الشخصية (المادة 6(1)). ولا يجوز لحائز البيانات استخدام البيانات غير الشخصية المتاحة بسهولة إلا بناءً على عقد معك (المادة 4(13)).
 - تُطبَّق الالتزامات الرئيسية منذ 12 سبتمبر 2025 (وفق صفحات المفوضية الأوروبية). وتبقى خطوة ذات صلة: بدءًا من 12 يناير 2027 لا يجوز لمزوّدي الخدمات السحابية ومعالجة البيانات فرض رسوم تبديل (المادة 29).
 - قد ينطبق على شركات خارج الاتحاد الأوروبي: فهو يشمل مصنّعي المنتجات المتصلة المطروحة في سوق الاتحاد ومزوّدي الخدمات ذات الصلة أينما كانوا (المادة 1(3)). أما حقوق المستخدم فهي للمستخدمين داخل الاتحاد. فالشركة التي تبيع أجهزة متصلة في الاتحاد من أي بلد، ومنها دول الخليج، تدخل في النطاق ما لم يشملها إعف
@@ -318,15 +318,15 @@
 - 소기업·영세기업: 제2장의 의무는 원칙적으로 이들의 제품에는 적용되지 않습니다. 더 큰 기업과 연결되어 있거나 하청 생산인 경우는 예외이며, 일부 중견기업에는 1년 유예가 있습니다(제7조 제1항).
 - 자체 알고리즘으로 도출한 분석 결과 같은 추론·파생 데이터는 제외됩니다(전문 15항).
 - 녹화·재생·전송하는 영상, 음성, 영화 같은 콘텐츠는 원칙적으로 대상이 아닙니다(전문 16항).
-- 데이터 보유자는 제품 보안을 위해 공유를 제한할 수 있고(제4조 제2항), 영업비밀 보호를 위해 예외적으로 특정 데이터를 거부할 수 있습니다(제4조 제6~8항).
+- 법정 보안 요건을 훼손해 사람의 건강이나 안전에 심각한 악영향을 줄 수 있는 경우 계약으로 접근·공유를 제한할 수 있습니다(제4조 제2항). 데이터 보유자는 영업비밀 보호를 위해 예외적으로 특정 데이터를 거부할 수 있습니다(제4조 제6~8항).
 - 받은 데이터를 경쟁 기기 개발에 사용할 수 없으며(제4조 제10항), 디지털시장법상 게이트키퍼는 이 데이터를 받을 수 없습니다(제5조 제3항).
 - 방문객 등 타인의 개인정보는 GDPR상 적법한 근거가 있을 때만 제공됩니다(제4조 제12항, 제5조 제7항).
 - 사용자 권리는 EU 시장에 출시된 커넥티드 제품과 EU 내 사용자를 대상으로 하며, 데이터 수령자의 경우 EU 내 수령자가 적용 대상입니다(제1조 제3항). 독일 [Bundesnetzagentur](https://www.bundesnetzagentur.de/DE/Fachthemen/Digitales/DataAct/Hintergrund/1-Daten/artikel.html)(독일어)에 따르면, EU 밖에서 구매해 나중에 반입한 기기는 EU 시장에 출시된 것으로 보지 않습니다.
 - **먼저 제조사의 앱, 웹사이트, 개인정보 설정을 확인하고, 그곳에서 받을 수 없으면 데이터 보유자에게 요청하세요. 가능한 경우 전자적으로 할 수 있습니다(제4조 제1항).**
 - 소유자, 임차인, 리스 이용자가 요청할 수 있으며 중고 소유자도 포함됩니다(제2조 제12호). 데이터 보유자는 확인에 필요한 것 이상의 정보를 요구할 수 없습니다(제4조 제5항).
-- 어떤 기기의 어떤 데이터를 원하는지, 다른 곳으로 보낼 경우 어느 제3자인지 밝히세요(제5조 제1항). 접근과 공유는 사용자에게 무료입니다.
+- 어떤 기기의 어떤 데이터를 원하는지, 다른 곳으로 보낼 경우 어느 제3자인지 밝히세요(공유 권리는 제5조 제1항에 있습니다). 접근과 공유는 사용자에게 무료입니다.
 - 구매 전에 제품이 어떤 데이터를 만들고 어디에 저장하며 어떻게 받는지 확인하세요. 판매자와 서비스 제공자는 알려야 합니다(제3조 제2~3항).
-- 요청이 거부되거나 무시되면 해당 EU 국가의 관할 당국에 신고하거나(제37조, 제38조), 인증된 분쟁 해결 기관(제10조) 또는 법원을 이용할 수 있습니다.
+- 요청이 거부되거나 무시되면 해당 EU 국가의 관할 당국에 신고하거나(제37조, 제38조), 일부 분쟁은 인증된 분쟁 해결 기관(제10조)을 이용하거나, 법원에 갈 수 있습니다.
 - 데이터를 받는 제3자는 사용자와 합의한 목적과 조건에 따라서만 이용할 수 있고, 그 목적에 더 이상 필요하지 않으면 삭제해야 합니다. 비개인 데이터는 달리 합의할 수 있습니다(제6조 제1항). 데이터 보유자는 쉽게 이용할 수 있는 비개인 데이터를 사용자와의 계약에 근거해서만 이용할 수 있습니다(제4조 제13항).
 - 주요 의무는 2025년 9월 12일부터 적용됩니다(유럽위원회 데이터법 페이지 기준). 관련 일정 하나가 남아 있습니다. 2027년 1월 12일부터 클라우드 등 데이터 처리 서비스 제공자는 전환 수수료를 부과할 수 없습니다(제29조).
 - EU 밖의 기업에도 적용될 수 있습니다. EU 시장에 출시되는 연결 제품의 제조사와 관련 서비스 제공자는 사업장 위치와 관계없이 대상입니다(제1조 제3항). 사용자 권리는 EU 내 사용자에게 주어집니다. 국내 제조사가 EU에서 연결 기기를 판매하는 경우에도 소기업 예외에 해당하지 않으면 대상이 됩니다.
