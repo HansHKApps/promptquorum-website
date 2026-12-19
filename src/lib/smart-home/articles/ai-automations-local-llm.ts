@@ -12,7 +12,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Smarter Home Automations with a Local LLM (2026)',
     seoTitle: 'AI Home Automations 2026: Local LLM Beyond IFTTT',
     intro:
-      'A local LLM enables context-aware home automations described in plain language — going beyond rigid if-this-then-that rules. This guide explains the limits of rule-based automation, what an LLM adds, real example automations with their prompts, the architecture, and the guardrails that keep it reliable, all running locally with no cloud.',
+      'A local LLM enables context-aware home automations described in plain language — going beyond rigid if-this-then-that rules. This guide explains the limits of rule-based automation, what an LLM adds, real example automations with their prompts, the architecture, and the guardrails that keep it reliable, with the model running locally, no cloud needed for it.',
     metaDescription:
       'Local AI automation in Home Assistant: AI Task or conversation agent, examples with prompts, Ollama setup and guardrails that keep locks deterministic.',
     twitterDescription:
@@ -29,7 +29,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'local llm automations',
     ],
     leadAnswerBlock:
-      '**A local LLM lets you write automations as plain-language goals and reason over context — time, presence, and sensor states — instead of wiring rigid triggers.** It runs through Ollama and Home Assistant on your own hardware, so context-aware automation needs no cloud.',
+      '**A local LLM lets you write automations as plain-language goals and reason over context — time, presence, and sensor states — instead of wiring rigid triggers.** It runs through Ollama and Home Assistant on your own hardware, so the model needs no cloud.',
     quickAnswerTop: {
       en: {
         question: 'How does a local LLM improve home automation?',
@@ -205,7 +205,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'أتمتة المنزل الذكي بنموذج لغوي محلي (⁨2026⁩)',
     seoTitle: 'أتمتة المنزل بـ ⁨LLM⁩ محلي ⁨2026⁩: تجاوز ⁨IFTTT⁩',
     intro:
-      'يتيح النموذج اللغوي المحلي أتمتةً منزليةً تدرك السياق وتُوصَف بلغة طبيعية، متخطيًا القواعد الصارمة من نمط "إذا حدث هذا افعل ذاك". يشرح هذا الدليل حدود الأتمتة القائمة على القواعد، وما يضيفه النموذج اللغوي، وأمثلة أتمتة حقيقية مع صياغة التعليمات، والبنية التقنية، والضمانات التي تجعلها موثوقة — كل ذلك يعمل محليًا دون أي سحابة.',
+      'يتيح النموذج اللغوي المحلي أتمتةً منزليةً تدرك السياق وتُوصَف بلغة طبيعية، متخطيًا القواعد الصارمة من نمط "إذا حدث هذا افعل ذاك". يشرح هذا الدليل حدود الأتمتة القائمة على القواعد، وما يضيفه النموذج اللغوي، وأمثلة أتمتة حقيقية مع صياغة التعليمات، والبنية التقنية، والضمانات التي تجعلها موثوقة — ويعمل النموذج محليًا دون حاجة إلى السحابة.',
     metaDescription:
       'نموذج LLM محلي في Home Assistant يُحوّل الأتمتة من قواعد صارمة إلى أهداف بلغة طبيعية. أمثلة وتعليمات وبنية تقنية وضمانات.',
     twitterDescription:
@@ -222,7 +222,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'أتمتة نموذج llm المحلي',
     ],
     leadAnswerBlock:
-      '**النموذج اللغوي المحلي يتيح لك كتابة قواعد الأتمتة كأهداف بلغة طبيعية والاستدلال على السياق — الوقت والتواجد وحالات المستشعرات — بدلًا من برمجة محفزات صارمة.** يعمل عبر Ollama و Home Assistant على جهازك الخاص، فلا تحتاج الأتمتة الواعية بالسياق إلى أي سحابة.',
+      '**النموذج اللغوي المحلي يتيح لك كتابة قواعد الأتمتة كأهداف بلغة طبيعية والاستدلال على السياق — الوقت والتواجد وحالات المستشعرات — بدلًا من برمجة محفزات صارمة.** يعمل عبر Ollama و Home Assistant على جهازك الخاص، فلا يحتاج النموذج إلى أي سحابة.',
     quickAnswerTop: {
       ar: {
         question: 'كيف يُحسّن النموذج اللغوي المحلي أتمتة المنزل؟',
@@ -398,7 +398,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Smartere Heim-Automatisierungen mit einem lokalen LLM (2026)',
     seoTitle: 'KI-Heimautomatisierung 2026: Lokales LLM statt IFTTT',
     intro:
-      'Ein lokales LLM ermöglicht kontextbewusste Heim-Automatisierungen, die in natürlicher Sprache beschrieben werden – über starre Wenn-dann-Regeln hinaus. Dieser Leitfaden erklärt die Grenzen regelbasierter Automatisierung, was ein LLM hinzufügt, echte Beispiel-Automatisierungen mit ihren Prompts, die Architektur und die Leitplanken, die sie zuverlässig halten – alles lokal, ohne Cloud.',
+      'Ein lokales LLM ermöglicht kontextbewusste Heim-Automatisierungen, die in natürlicher Sprache beschrieben werden – über starre Wenn-dann-Regeln hinaus. Dieser Leitfaden erklärt die Grenzen regelbasierter Automatisierung, was ein LLM hinzufügt, echte Beispiel-Automatisierungen mit ihren Prompts, die Architektur und die Leitplanken, die sie zuverlässig halten – mit lokal laufendem Modell, das keine Cloud braucht.',
     metaDescription:
       'Heim-Automatisierungen 2026 mit lokalem LLM: natürlichsprachliche Regeln gehen über starre Wenn-Dann-Regeln hinaus. Mit Beispielen, Prompts, Architektur.',
     twitterDescription:
@@ -415,7 +415,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'lokale llm automatisierungen',
     ],
     leadAnswerBlock:
-      '**Ein lokales LLM lässt Sie Automatisierungen als natürlichsprachliche Ziele schreiben und über Kontext schlussfolgern – Zeit, Anwesenheit und Sensorzustände – statt starre Auslöser zu verdrahten.** Es läuft über Ollama und Home Assistant auf Ihrer eigenen Hardware, sodass kontextbewusste Automatisierung keine Cloud braucht.',
+      '**Ein lokales LLM lässt Sie Automatisierungen als natürlichsprachliche Ziele schreiben und über Kontext schlussfolgern – Zeit, Anwesenheit und Sensorzustände – statt starre Auslöser zu verdrahten.** Es läuft über Ollama und Home Assistant auf Ihrer eigenen Hardware, sodass das Modell keine Cloud braucht.',
     quickAnswerTop: {
       de: {
         question: 'Wie verbessert ein lokales LLM die Heimautomatisierung?',
@@ -591,7 +591,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Automatizaciones del Hogar Más Inteligentes con un LLM Local (2026)',
     seoTitle: 'Automatización con IA 2026: LLM Local más allá de IFTTT',
     intro:
-      'Un LLM local permite automatizaciones del hogar conscientes del contexto descritas en lenguaje natural, yendo más allá de las rígidas reglas si-esto-entonces-aquello. Esta guía explica los límites de la automatización basada en reglas, qué añade un LLM, automatizaciones de ejemplo reales con sus prompts, la arquitectura y las salvaguardas que la mantienen fiable, todo ejecutándose en local sin nube.',
+      'Un LLM local permite automatizaciones del hogar conscientes del contexto descritas en lenguaje natural, yendo más allá de las rígidas reglas si-esto-entonces-aquello. Esta guía explica los límites de la automatización basada en reglas, qué añade un LLM, automatizaciones de ejemplo reales con sus prompts, la arquitectura y las salvaguardas que la mantienen fiable, con el modelo ejecutándose en local, sin necesidad de nube.',
     metaDescription:
       'Automatizaciones del hogar con IA 2026: LLM local más allá de si-esto-entonces. Reglas en lenguaje natural, ejemplos, prompts y salvaguardas.',
     twitterDescription:
@@ -608,7 +608,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'automatizaciones llm local',
     ],
     leadAnswerBlock:
-      '**Un LLM local te deja escribir automatizaciones como objetivos en lenguaje natural y razonar sobre el contexto —hora, presencia y estados de sensores— en lugar de cablear disparadores rígidos.** Se ejecuta mediante Ollama y Home Assistant en tu propio hardware, así que la automatización consciente del contexto no necesita nube.',
+      '**Un LLM local te deja escribir automatizaciones como objetivos en lenguaje natural y razonar sobre el contexto —hora, presencia y estados de sensores— en lugar de cablear disparadores rígidos.** Se ejecuta mediante Ollama y Home Assistant en tu propio hardware, así que el modelo no necesita nube.',
     quickAnswerTop: {
       es: {
         question: '¿Cómo mejora un LLM local la automatización del hogar?',
@@ -784,7 +784,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: '로컬 LLM으로 더 스마트한 홈 자동화 (2026)',
     seoTitle: 'AI 홈 자동화 2026: 로컬 LLM으로 IFTTT를 넘어서십시오',
     intro:
-      '로컬 LLM은 IFTTT식 경직된 규칙을 넘어 자연어로 기술된 상황 인식형 홈 자동화를 가능하게 합니다. 이 가이드는 규칙 기반 자동화의 한계, LLM이 추가하는 기능, 프롬프트를 포함한 실제 자동화 예시, 아키텍처, 신뢰성을 유지하는 안전장치를 설명합니다. 모든 것이 클라우드 없이 로컬에서 실행됩니다.',
+      '로컬 LLM은 IFTTT식 경직된 규칙을 넘어 자연어로 기술된 상황 인식형 홈 자동화를 가능하게 합니다. 이 가이드는 규칙 기반 자동화의 한계, LLM이 추가하는 기능, 프롬프트를 포함한 실제 자동화 예시, 아키텍처, 신뢰성을 유지하는 안전장치를 설명합니다. 모델은 클라우드 없이 로컬에서 실행됩니다.',
     metaDescription:
       '로컬 LLM으로 상황 인식형 홈 자동화를 구축하십시오. IFTTT를 넘어서는 자연어 규칙, 예시, 프롬프트, 아키텍처 및 안전장치.',
     twitterDescription:
@@ -801,7 +801,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '로컬 LLM 자동화',
     ],
     leadAnswerBlock:
-      '**로컬 LLM을 사용하면 자동화를 자연어 목표로 작성하고 시간, 재실 여부, 센서 상태 등의 컨텍스트를 추론할 수 있습니다. 경직된 트리거를 배선할 필요가 없습니다.** Ollama와 Home Assistant를 통해 자신의 하드웨어에서 실행되므로 상황 인식형 자동화에 클라우드가 필요하지 않습니다.',
+      '**로컬 LLM을 사용하면 자동화를 자연어 목표로 작성하고 시간, 재실 여부, 센서 상태 등의 컨텍스트를 추론할 수 있습니다. 경직된 트리거를 배선할 필요가 없습니다.** Ollama와 Home Assistant를 통해 자신의 하드웨어에서 실행되므로 모델에는 클라우드가 필요하지 않습니다.',
     quickAnswerTop: {
       ko: {
         question: '로컬 LLM은 홈 자동화를 어떻게 개선합니까?',
@@ -977,7 +977,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Des Automatisations Maison Plus Intelligentes avec un LLM Local (2026)',
     seoTitle: 'Automatisation IA 2026 : LLM Local au-delà d\'IFTTT',
     intro:
-      'Un LLM local permet des automatisations maison conscientes du contexte décrites en langage naturel — au-delà des règles rigides si-ceci-alors-cela. Ce guide explique les limites de l\'automatisation par règles, ce qu\'ajoute un LLM, de vrais exemples d\'automatisations avec leurs prompts, l\'architecture et les garde-fous qui la gardent fiable, le tout tournant en local sans cloud.',
+      'Un LLM local permet des automatisations maison conscientes du contexte décrites en langage naturel — au-delà des règles rigides si-ceci-alors-cela. Ce guide explique les limites de l\'automatisation par règles, ce qu\'ajoute un LLM, de vrais exemples d\'automatisations avec leurs prompts, l\'architecture et les garde-fous qui la gardent fiable, avec un modèle tournant en local, sans cloud pour celui-ci.',
     metaDescription:
       'Automatisations maison IA 2026 : LLM local, règles en langage naturel, exemples avec leurs prompts et garde-fous. Dépasse le si-ceci-alors-cela.',
     twitterDescription:
@@ -994,7 +994,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'automatisations llm local',
     ],
     leadAnswerBlock:
-      '**Un LLM local vous laisse écrire des automatisations comme des objectifs en langage naturel et raisonner sur le contexte — heure, présence et états de capteurs — au lieu de câbler des déclencheurs rigides.** Il tourne via Ollama et Home Assistant sur votre propre matériel, donc aucun cloud n\'est nécessaire.',
+      '**Un LLM local vous laisse écrire des automatisations comme des objectifs en langage naturel et raisonner sur le contexte — heure, présence et états de capteurs — au lieu de câbler des déclencheurs rigides.** Il tourne via Ollama et Home Assistant sur votre propre matériel, donc le modèle n\'a besoin d\'aucun cloud.',
     quickAnswerTop: {
       fr: {
         question: 'Comment un LLM local améliore-t-il l\'automatisation de la maison ?',
@@ -1170,7 +1170,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'ローカルLLMでより賢い家の自動化（2026）',
     seoTitle: 'AI ホーム自動化 2026：IFTTT を超えるローカルLLM',
     intro:
-      'ローカルLLMは、自然言語で記述する文脈を理解した家の自動化を可能にします——硬直した「もし〜なら」ルールを超えて。本ガイドは、ルールベース自動化の限界、LLM が加えるもの、プロンプト付きの実例自動化、アーキテクチャ、そして信頼性を保つガードレールを説明します——すべてローカルで、クラウドなしに動きます。',
+      'ローカルLLMは、自然言語で記述する文脈を理解した家の自動化を可能にします——硬直した「もし〜なら」ルールを超えて。本ガイドは、ルールベース自動化の限界、LLM が加えるもの、プロンプト付きの実例自動化、アーキテクチャ、そして信頼性を保つガードレールを説明します——モデルはローカルで動き、クラウドは不要です。',
     metaDescription:
       'ローカルLLMで自宅の自動化を状況対応型に。Home AssistantのAI Taskと会話エージェントの使い分け、例、ガードレールを解説します。',
     twitterDescription:
@@ -1187,7 +1187,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'ローカルllm 自動化',
     ],
     leadAnswerBlock:
-      '**ローカルLLMを使えば、硬直したトリガーを配線する代わりに、自動化を自然言語の目標として書き、文脈——時刻、在宅、センサー状態——を踏まえて推論できます。** Ollama と Home Assistant を介して自分のハードウェアで動くため、文脈対応の自動化にクラウドは不要です。',
+      '**ローカルLLMを使えば、硬直したトリガーを配線する代わりに、自動化を自然言語の目標として書き、文脈——時刻、在宅、センサー状態——を踏まえて推論できます。** Ollama と Home Assistant を介して自分のハードウェアで動くため、モデルにクラウドは不要です。',
     quickAnswerTop: {
       ja: {
         question: 'ローカルLLMは家の自動化をどう改善しますか？',
@@ -1363,7 +1363,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Automações Domésticas Mais Inteligentes com um LLM Local (2026)',
     seoTitle: 'Automação com IA 2026: um LLM local além do IFTTT',
     intro:
-      'Um LLM local permite automações domésticas conscientes do contexto descritas em linguagem natural — indo além das rígidas regras se-isto-então-aquilo. Este guia explica os limites da automação baseada em regras, o que um LLM acrescenta, automações de exemplo reais com seus prompts, a arquitetura e as salvaguardas que a mantêm confiável, tudo rodando localmente sem nuvem.',
+      'Um LLM local permite automações domésticas conscientes do contexto descritas em linguagem natural — indo além das rígidas regras se-isto-então-aquilo. Este guia explica os limites da automação baseada em regras, o que um LLM acrescenta, automações de exemplo reais com seus prompts, a arquitetura e as salvaguardas que a mantêm confiável, com o modelo rodando localmente, sem precisar de nuvem.',
     metaDescription:
       'Automações domésticas com IA 2026: LLM local além do se-isto-então. Regras em linguagem natural, exemplos, prompts, arquitetura e salvaguardas.',
     twitterDescription:
@@ -1556,7 +1556,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: '用本地 LLM 实现更聪明的家庭自动化（2026）',
     seoTitle: 'AI 家庭自动化 2026：超越 IFTTT 的本地 LLM',
     intro:
-      '本地 LLM 让你用自然语言描述具备情境感知的家庭自动化——超越僵化的“如果-那么”规则。本指南讲解基于规则的自动化的局限、LLM 带来了什么、带提示词的真实示例自动化、架构，以及保持其可靠的护栏，全部在本地运行、无需云端。',
+      '本地 LLM 让你用自然语言描述具备情境感知的家庭自动化——超越僵化的“如果-那么”规则。本指南讲解基于规则的自动化的局限、LLM 带来了什么、带提示词的真实示例自动化、架构，以及保持其可靠的护栏，模型在本地运行，无需云端。',
     metaDescription:
       '用本地LLM让家居自动化读懂情境：Home Assistant中AI Task与对话代理如何分工、附带提示词示例、整体架构以及保证可靠运行的安全护栏。',
     twitterDescription:
@@ -1573,7 +1573,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '本地llm 自动化',
     ],
     leadAnswerBlock:
-      '**本地 LLM 让你把自动化写成自然语言目标，并就情境——时间、在家情况和传感器状态——进行推理，而不是去连线僵化的触发器。** 它经由 Ollama 和 Home Assistant 在你自己的硬件上运行，因此情境感知自动化无需云端。',
+      '**本地 LLM 让你把自动化写成自然语言目标，并就情境——时间、在家情况和传感器状态——进行推理，而不是去连线僵化的触发器。** 它经由 Ollama 和 Home Assistant 在你自己的硬件上运行，因此模型无需云端。',
     quickAnswerTop: {
       zh: {
         question: '本地 LLM 如何改进家庭自动化？',
