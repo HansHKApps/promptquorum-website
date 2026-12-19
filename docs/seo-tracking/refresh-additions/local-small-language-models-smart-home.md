@@ -1063,3 +1063,11 @@ Each removed line was read in its own language; the nine locales are parallel, s
 - [Ollama 모델 라이브러리](https://ollama.com/library)
 
 Copy-overlap flags (4, fr/es/pt/ar): the only shared run is the link address github.com/acon96/home-llm with its anchor text "Home-LLM", not prose from the competitor page. No rewrite needed.
+
+## 2026-12-19 (vs origin/main)
+- Die Werte sagen nichts über deutsche Befehle: Die von uns geprüften [Testsätze](https://github.com/allenporter/home-assistant-datasets/tree/main/datasets/assist-mini) sind englisch. Prüfen Sie die Trefferquote mit Ihren eigenen Gerätenamen und Formulierungen auf Deutsch.
+- Für deutsche Befehle stehen lokale Bausteine bereit: Home Assistants [Sprachdaten](https://github.com/home-assistant/intents/blob/main/languages.yaml) führen für Deutsch Speech-to-Phrase, Whisper und Piper als lokal unterstützt (Stand: 19.12.2026). [Speech-to-Phrase](https://github.com/OHF-Voice/app
+- この数値は日本語の性能ではありません。確認した[テストの指示文](https://github.com/allenporter/home-assistant-datasets/tree/main/datasets/assist-mini)は英語です。日本語の指示での精度は、ご自身の機器名と言い回しで別に確かめてください。
+- 日本語で使う場合の注意点です。[Speech-to-Phraseの対応言語](https://github.com/OHF-Voice/apps/blob/main/speech-to-phrase/DOCS.md)に日本語は含まれません（2026-12-19確認）。ローカルで音声認識を行うならWhisperが候補です。速度と認識精度は、ご自宅の機器と実際の言い回しで確認してください。
+- 위 점수는 한국어 성능이 아닙니다. 확인한 [테스트 명령 예시](https://github.com/allenporter/home-assistant-datasets/tree/main/datasets/assist-mini)는 영어 문장이므로, 한국어 명령의 정확도는 내 기기 이름과 표현으로 따로 확인해야 합니다.
+- 한국어로 쓸 때 주의할 점: [Speech-to-Phrase의 지원 언어](https://github.com/OHF-Voice/apps/blob/main/speech-to-phrase/DOCS.md)에는 한국어가 없습니다(2026-12-19 확인). Home Assistant의 [언어 지원 데이터](https://github.com/home-assistant/intents/blob/main/languages.yaml)도 한국어에는 Speech-to-Phrase, Whisper, Piper를 모두 로컬 미지원으로, 클라우드만 지원으로
