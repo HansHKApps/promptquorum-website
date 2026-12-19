@@ -113039,5 +113039,114 @@
       "period": "2026-09-21..2026-12-19"
     },
     "deployedAt": null
+  },
+  {
+    "id": "333fe857-c9d9-4749-8ee8-83c33b1f01a0",
+    "slug": "lora-vs-full-fine-tuning",
+    "date": "2026-12-19T16:26:10.004Z",
+    "fields": [
+      {
+        "field": "en.seoTitle",
+        "old": "LoRA vs Full Fine-Tuning: Which to Use? | Prompt Bites",
+        "new": "LoRA vs Full Fine-Tuning: VRAM and Example | Prompt Bites"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "LoRA trains a small set of added weights and needs far less VRAM than full fine-tuning, which updates every parameter in the model.",
+        "new": "LoRA vs full fine-tuning: LoRA trains small added weights and needs far less VRAM. With VRAM figures per method and a Hugging Face PEFT example."
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "LoRA vs. vollständiges Fine-Tuning | Prompt Bites",
+        "new": "LoRA Fine-Tuning: Beispiel und Vergleich | Prompt Bites"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "LoRA trainiert eine kleine Menge zusätzlicher Gewichte und benötigt deutlich weniger VRAM als vollständiges Fine-Tuning, bei dem jeder Parameter des Modells aktualisiert wird.",
+        "new": "LoRA vs. vollständiges Fine-Tuning: LoRA braucht deutlich weniger VRAM. Mit VRAM-Werten je Methode und einem Beispiel mit Hugging Face PEFT."
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "LoRA vs Fine-Tuning complet : lequel choisir ? | Prompt Bites",
+        "new": "LoRA : exemple de fine-tuning et comparatif | Prompt Bites"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "LoRA entraîne un petit ensemble de poids ajoutés et nécessite beaucoup moins de VRAM que le fine-tuning complet, qui met à jour chaque paramètre du modèle.",
+        "new": "LoRA ou fine-tuning complet : LoRA demande beaucoup moins de VRAM. Avec les besoins en VRAM de chaque méthode et un exemple Hugging Face PEFT."
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "LoRA vs 完全なFine-Tuning | Prompt Bites",
+        "new": "LoRAファインチューニング実装例 | Prompt Bites"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "LoRAは追加された少数の重みだけを学習するため、モデルのすべてのパラメータを更新する完全なFine-Tuningよりも必要なVRAMがはるかに少なくて済みます。",
+        "new": "LoRAとフルファインチューニングの違いを解説。必要VRAMの目安（全体更新・LoRA・QLoRA）と、Hugging Face PEFTを使った実装例を掲載しています。"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "LoRA 与全量微调对比 | Prompt Bites",
+        "new": "LoRA 与全量微调:显存与示例 | Prompt Bites"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "LoRA 只训练少量新增权重,所需 VRAM 远低于会更新模型每个参数的全量微调。",
+        "new": "LoRA 只训练少量新增权重,所需 VRAM 远低于更新每个参数的全量微调。本页比较两种方法与 QLoRA 的显存估计,说明何时选择哪一种,并给出使用 Hugging Face PEFT 的微调示例代码。"
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "LoRA vs fine-tuning completo: ¿cuál usar? | Prompt Bites",
+        "new": "LoRA: ejemplo de ajuste fino y comparación | Prompt Bites"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "LoRA entrena un pequeño conjunto de pesos añadidos y necesita mucha menos VRAM que el fine-tuning completo, que actualiza todos los parámetros del modelo.",
+        "new": "LoRA frente a fine-tuning completo: LoRA necesita mucha menos VRAM. Con cifras de VRAM para cada método y un ejemplo de código con Hugging Face PEFT."
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "LoRA vs fine-tuning completo: qual usar? | Prompt Bites",
+        "new": "LoRA: exemplo de ajuste fino e comparação | Prompt Bites"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "O LoRA treina um pequeno conjunto de pesos adicionados e precisa de muito menos VRAM do que o fine-tuning completo, que atualiza todos os parâmetros do modelo.",
+        "new": "LoRA vs fine-tuning completo: o LoRA precisa de muito menos VRAM. Com números de VRAM para cada método e um exemplo de código com Hugging Face PEFT."
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "LoRA مقابل الضبط الدقيق الكامل | Prompt Bites",
+        "new": "LoRA والضبط الدقيق الكامل مع مثال | Prompt Bites"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "يدرّب LoRA مجموعة صغيرة من الأوزان المضافة ويحتاج إلى ذاكرة VRAM أقل بكثير من الضبط الدقيق الكامل، الذي يحدّث كل معامل في النموذج.",
+        "new": "LoRA مقابل الضبط الدقيق الكامل: يحتاج LoRA إلى ذاكرة VRAM أقل بكثير. مع أرقام VRAM لكل طريقة ومثال عملي باستخدام مكتبة Hugging Face PEFT."
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "LoRA vs 전체 파인튜닝: 무엇을 사용할까? | Prompt Bites",
+        "new": "LoRA 파인튜닝 예제와 전체 파인튜닝 | Prompt Bites"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "LoRA는 소수의 추가된 가중치만 학습하므로, 모델의 모든 파라미터를 업데이트하는 전체 파인튜닝보다 필요한 VRAM이 훨씬 적습니다.",
+        "new": "LoRA와 전체 파인튜닝의 차이를 정리했습니다. 방식별 필요 VRAM(전체·LoRA·QLoRA)과 Hugging Face PEFT를 사용한 파인튜닝 예제 코드를 담았습니다."
+      }
+    ],
+    "reason": "Full refresh: VRAM table, PEFT code example, sources, two FAQs, titles rewritten; wrong VRAM factor removed",
+    "queries": [
+      "lora vs full fine tuning; lora fine tuning vs full fine tuning; lora vs fine tuning"
+    ],
+    "baseline": {
+      "position": 11.7,
+      "impressions": 191,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-11-22..2026-12-19"
+    },
+    "deployedAt": null
   }
 ]
