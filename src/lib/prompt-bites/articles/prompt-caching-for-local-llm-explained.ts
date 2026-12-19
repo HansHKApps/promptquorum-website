@@ -1257,7 +1257,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '**llama.cpp:** القيمة `timings.cache_n` هي عدد tokens المعاد استخدامها، و`prompt_n` عدد المعالَجة.',
           '**Ollama:** الحقل `prompt_eval_cached_count` [يبيّن عدد tokens الـ prompt المقروءة من الذاكرة المؤقتة](https://docs.ollama.com/api/usage).',
           '**vLLM:** شغّله مع `--enable-prompt-tokens-details` واقرأ `usage.prompt_tokens_details.cached_tokens`، أو قارن المقياسين `vllm:prefix_cache_hits` و`vllm:prefix_cache_queries`.',
-          '**إن لم توجد إصابات:** ابحث عن طابع زمني أو معرّف عشوائي قرب البداية، أو رسالة سابقة معدّلة، أو تغيير النموذج، أو تفريغ النموذج بين الطلبين (ما يمسح ذاكرته المؤقتة).',
+          '**إن لم توجد إصابات:** ابحث عن طابع زمني أو معرّف عشوائي قرب البداية، أو رسالة سابقة معدّلة، أو تغيير النموذج، أو تفريغ النموذج بين الطلبين (ما يمسح ذاكرته المؤقتة الموجودة في الذاكرة العشوائية أو VRAM).',
         ],
       },
       structuringPrompts: {
