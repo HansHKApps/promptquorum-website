@@ -159,7 +159,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Coding with Claude Code, Codex or the Halo SDK, a changes view, and one-click or multi-role review.',
           'A real browser and terminal as you look on, driven by the AI and yours to take over; web control is on by default in new conversations.',
           'A knowledge base that cites imported files, and layered memory shared by chats in the same space.',
-          'Digital Humans: persistent AI agents that can work in teams, scheduled or event-driven, installable from a store, created from one sentence, or grouped into teams that can include colleagues\' Digital Humans on other computers without a central server.',
+          'Digital Humans: persistent AI agents that can work in teams, scheduled or event-driven, installable from a store, created from one sentence, with teams that can include colleagues\' Digital Humans on other computers without a central server.',
           'Browser Actions: reusable scripts for platform operations, where the AI decides what to do and the script carries it out.',
           'MCP servers and Skills from the Claude Code ecosystem, 7 interface languages, and light and dark themes.',
           'Since 3.2: model groups with an in-order or spread-across-accounts strategy, separate models for subagents, and one library for Skills, MCP servers and command-line tools.',
