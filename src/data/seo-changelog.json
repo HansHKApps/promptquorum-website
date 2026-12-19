@@ -113425,5 +113425,79 @@
       "period": "2026-11-22..2026-12-19"
     },
     "deployedAt": null
+  },
+  {
+    "id": "cfa5077a-95f6-4129-aba9-aa35ebebf524",
+    "slug": "compass-local-ai-review",
+    "date": "2026-12-19T18:24:54.094Z",
+    "fields": [
+      {
+        "field": "en.metaDescription",
+        "old": "Compass - Local AI review: free iPhone chat app that answers on the device with Apple Intelligence, reads screenshots by OCR and has optional web search.",
+        "new": "Compass - Local AI review: the free iPhone chat app for Apple Intelligence was not found in the App Store on 19 December 2026. Facts and alternatives."
+      },
+      {
+        "field": "de.title",
+        "old": "Compass - Local AI im Test: Kostenloser KI-Chat auf dem iPhone",
+        "new": "Compass - Local AI vorgestellt: KI-Chat auf dem iPhone"
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "Compass - Local AI im Test: KI-Chat auf dem iPhone",
+        "new": "Compass - Local AI: KI-Chat auf dem iPhone im Überblick"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Compass - Local AI im Test: kostenlose iPhone-Chat-App mit Apple Intelligence auf dem Gerät, liest Screenshots per OCR. Websuche ist optional.",
+        "new": "Compass - Local AI im Überblick: Die kostenlose iPhone-Chat-App mit Apple Intelligence war am 19.12.2026 nicht im App Store. Fakten und Alternativen."
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Reseña de Compass - Local AI: chat gratuito para iPhone que responde en el dispositivo con Apple Intelligence y lee capturas por OCR. Búsqueda opcional.",
+        "new": "Reseña de Compass - Local AI: el chat gratuito para iPhone con Apple Intelligence no aparecía en la App Store el 19/12/2026. Datos y alternativas."
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Test de Compass - Local AI : chat gratuit pour iPhone qui répond sur l’appareil avec Apple Intelligence, lit les captures par OCR. Recherche web en option.",
+        "new": "Test de Compass - Local AI : le chat gratuit pour iPhone avec Apple Intelligence était introuvable sur l’App Store le 19/12/2026. Faits et alternatives."
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "Compass - Local AIレビュー:Apple Intelligenceで端末内に回答し、スクリーンショットをOCRで読み取る無料のiPhoneチャットアプリ。Web検索は任意です。",
+        "new": "Compass - Local AIレビュー:Apple Intelligenceで端末内に答える無料iPhoneチャットは、2026年12月19日時点でApp Storeにありません。事実と代替アプリを紹介します。"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Análise do Compass - Local AI: chat gratuito para iPhone que responde no aparelho com Apple Intelligence e lê capturas por OCR. Busca na web opcional.",
+        "new": "Análise do Compass - Local AI: o chat gratuito para iPhone com Apple Intelligence não estava na App Store em 19/12/2026. Fatos e alternativas."
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "مراجعة Compass - Local AI: تطبيق دردشة مجاني لـ iPhone يجيب على الجهاز عبر Apple Intelligence، ويقرأ لقطات الشاشة بتقنية OCR، مع بحث ويب اختياري.",
+        "new": "مراجعة Compass - Local AI: تطبيق الدردشة المجاني لـ iPhone مع Apple Intelligence لم يُعثر عليه في App Store يوم 19 ديسمبر 2026. الحقائق والبدائل."
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "Compass - Local AI 评测:免费 iPhone 聊天应用,借助 Apple Intelligence 在设备上作答,用 OCR 读取截图,网页搜索可选。",
+        "new": "Compass - Local AI 评测:借助 Apple Intelligence 作答的免费 iPhone 聊天应用,2026 年 12 月 19 日在 App Store 中已找不到。附事实与替代应用。"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "Compass - Local AI 리뷰: Apple Intelligence로 기기에서 답하고 스크린샷을 OCR로 읽는 무료 iPhone 채팅 앱. 웹 검색은 선택 사항입니다.",
+        "new": "Compass - Local AI 리뷰: Apple Intelligence 무료 iPhone 채팅 앱은 2026년 12월 19일 App Store에 없었습니다. 사실과 대안 앱을 정리합니다."
+      }
+    ],
+    "reason": "Full refresh: app delisted from App Store, stale warning, alternatives, launch date and storefront fixes",
+    "queries": [
+      "compass ai; compass apple; compass ai app"
+    ],
+    "baseline": {
+      "position": 9.87,
+      "impressions": 134,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-11-22..2026-12-19"
+    },
+    "deployedAt": null
   }
 ]
