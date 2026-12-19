@@ -45,7 +45,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_hardware_mentioned: ['NVIDIA CUDA', 'Apple silicon', 'AMD Vulkan', 'Intel Vulkan', 'CPU'],
     leadAnswerBlock:
-      '**TranscriptionSuite is a free, GPL-3.0 speech-to-text app that runs speech models on your own computer and adds live transcription, speaker labels, a calendar-based audio notebook and an OpenAI-compatible API.** Its README says audio and transcripts never leave your machine. This review covers version 1.3.10 and is based on the public website, README and GitHub releases, not on hands-on testing.',
+      '**TranscriptionSuite is a free GPL-3.0 app that turns speech into text on your own computer, with live mode, speaker labels, an audio notebook and an API.** Its README says audio never leaves your machine. This review of version 1.3.10 uses public sources, not hands-on testing.',
     quickAnswerTop: {
       en: {
         question: 'Is TranscriptionSuite worth trying for private, local transcription?',
@@ -413,7 +413,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_hardware_mentioned: ['NVIDIA CUDA', 'Apple silicon', 'AMD Vulkan', 'Intel Vulkan', 'CPU'],
     leadAnswerBlock:
-      '**TranscriptionSuite ist eine kostenlose Spracherkennungs-App unter GPL-3.0, die Sprachmodelle auf Ihrem eigenen Rechner ausführt und Live-Transkription, Sprecherzuordnung, ein kalenderbasiertes Audio-Notizbuch und eine OpenAI-kompatible API ergänzt.** Laut README verlassen Audio und Transkripte Ihren Rechner nie. Diese Rezension bezieht sich auf Version 1.3.10 und stützt sich auf die öffentliche Website, das README und die GitHub-Releases, nicht auf einen eigenen Praxistest.',
+      '**TranscriptionSuite ist eine kostenlose GPL-3.0-App, die Sprache auf Ihrem Rechner in Text wandelt, mit Live-Modus, Sprecherzuordnung, Audio-Notizbuch und API.** Laut README verlässt kein Audio das Gerät. Diese Rezension zu Version 1.3.10 nutzt öffentliche Quellen, keinen Praxistest.',
     quickAnswerTop: {
       de: {
         question: 'Lohnt sich TranscriptionSuite für private, lokale Transkription?',
@@ -781,7 +781,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_hardware_mentioned: ['NVIDIA CUDA', 'Apple silicon', 'AMD Vulkan', 'Intel Vulkan', 'CPU'],
     leadAnswerBlock:
-      '**TranscriptionSuite est une application de reconnaissance vocale gratuite, sous licence GPL-3.0, qui exécute des modèles vocaux sur votre propre ordinateur et ajoute la transcription en direct, des étiquettes de locuteurs, un carnet audio à calendrier et une API compatible OpenAI.** Selon son README, l’audio et les transcriptions ne quittent jamais votre machine. Ce test porte sur la version 1.3.10 et s’appuie sur le site public, le README et les versions GitHub, non sur un essai pratique.',
+      '**TranscriptionSuite est une application gratuite (GPL-3.0) qui transcrit la parole sur votre ordinateur, avec mode direct, étiquettes de locuteurs, carnet audio et API.** Selon le README, l’audio reste sur votre machine. Ce test de la version 1.3.10 repose sur des sources publiques, sans essai pratique.',
     quickAnswerTop: {
       fr: {
         question: 'TranscriptionSuite vaut-il la peine pour une transcription locale et privée ?',
@@ -1885,7 +1885,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_hardware_mentioned: ['NVIDIA CUDA', 'Apple silicon', 'AMD Vulkan', 'Intel Vulkan', 'CPU'],
     leadAnswerBlock:
-      '**TranscriptionSuite es una app gratuita de voz a texto con licencia GPL-3.0 que ejecuta modelos de voz en tu propio equipo y añade transcripción en vivo, etiquetas de hablante, un cuaderno de audio con calendario y una API compatible con OpenAI.** Según su README, el audio y las transcripciones nunca salen de tu máquina. Esta reseña cubre la versión 1.3.10 y se basa en el sitio web público, el README y las versiones de GitHub, no en una prueba práctica.',
+      '**TranscriptionSuite es una app gratuita (GPL-3.0) que convierte la voz en texto en tu equipo, con modo en vivo, etiquetas de hablante, cuaderno de audio y API.** Según su README, el audio no sale de tu máquina. Esta reseña de la versión 1.3.10 usa fuentes públicas, sin prueba práctica.',
     quickAnswerTop: {
       es: {
         question: '¿Vale la pena probar TranscriptionSuite para transcribir de forma local y privada?',
@@ -2253,7 +2253,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_hardware_mentioned: ['NVIDIA CUDA', 'Apple silicon', 'AMD Vulkan', 'Intel Vulkan', 'CPU'],
     leadAnswerBlock:
-      '**O TranscriptionSuite é um app gratuito de voz para texto, com licença GPL-3.0, que executa modelos de voz no seu próprio computador e acrescenta transcrição ao vivo, rótulos de falante, um caderno de áudio com calendário e uma API compatível com OpenAI.** Segundo o README, o áudio e as transcrições nunca saem da sua máquina. Esta análise cobre a versão 1.3.10 e se baseia no site público, no README e nas versões do GitHub, não em um teste prático.',
+      '**O TranscriptionSuite é um app gratuito (GPL-3.0) que transforma fala em texto no seu computador, com modo ao vivo, rótulos de falante, caderno de áudio e API.** Segundo o README, o áudio não sai da máquina. Esta análise da versão 1.3.10 usa fontes públicas, sem teste prático.',
     quickAnswerTop: {
       pt: {
         question: 'Vale a pena testar o TranscriptionSuite para transcrição local e privada?',
@@ -2621,7 +2621,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_hardware_mentioned: ['NVIDIA CUDA', 'Apple silicon', 'AMD Vulkan', 'Intel Vulkan', 'CPU'],
     leadAnswerBlock:
-      '**TranscriptionSuite تطبيق مجاني بترخيص GPL-3.0 لتحويل الكلام إلى نص، يشغّل نماذج صوتية على حاسوبك أنت ويضيف نسخًا مباشرًا وتمييزًا للمتحدثين ودفترًا صوتيًا بتقويم وAPI متوافقًا مع OpenAI.** يقول ملف README إن الصوت والنصوص لا تغادر جهازك أبدًا. تغطي هذه المراجعة الإصدار 1.3.10، وتستند إلى الموقع العام وREADME وإصدارات GitHub، لا إلى اختبار عملي.',
+      '**TranscriptionSuite تطبيق مجاني بترخيص GPL-3.0 يحوّل الكلام إلى نص على حاسوبك، مع وضع مباشر وتمييز المتحدثين ودفتر صوتي وAPI.** يقول README إن الصوت لا يغادر جهازك. تعتمد مراجعة الإصدار 1.3.10 على مصادر عامة دون اختبار عملي.',
     quickAnswerTop: {
       ar: {
         question: 'هل يستحق TranscriptionSuite التجربة للنسخ المحلي الخاص؟',
