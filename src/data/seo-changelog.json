@@ -113227,5 +113227,114 @@
       "period": "2026-11-22..2026-12-19"
     },
     "deployedAt": null
+  },
+  {
+    "id": "4a258ef8-8777-4e3d-8d47-176d80015189",
+    "slug": "local-llm-with-logseq-and-joplin",
+    "date": "2026-12-19T17:35:57.908Z",
+    "fields": [
+      {
+        "field": "en.seoTitle",
+        "old": "Logseq LLM vs Joplin LLM: Local AI Setup Guide 2026",
+        "new": "Logseq vs Joplin: Local LLM Setup With Ollama (2026)"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "Logseq LLM (logseq-copilot) vs Joplin LLM (Jarvis) with Ollama: RAG support, cloud-free sync, mobile gaps, and Notion AI migration compared. 2026.",
+        "new": "Logseq vs Joplin for local AI: Joplin\\'s built-in AI chat, the Jarvis plugin, Logseq plugin limits, Ollama setup and sync without a vendor cloud."
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "Logseq + Ollama: LLM local, RAG y Joplin (2026)",
+        "new": "Logseq vs Joplin: LLM local privado con Ollama (2026)"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Logseq + Ollama en LLM local: plugin logseq-copilot, límites de RAG frente a Joplin + Jarvis, sync sin nube y comparación con Obsidian. 2026.",
+        "new": "Logseq vs Joplin para IA local: IA integrada de Joplin, el complemento Jarvis, límites de los plugins de Logseq, ajustes de Ollama y sincronización."
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "Logseq + Ollama: LLM local, RAG e Joplin (2026)",
+        "new": "Logseq vs Joplin: LLM local privado com Ollama (2026)"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Logseq + Ollama em LLM local: plugin logseq-copilot, limites de RAG vs. Joplin + Jarvis, sync sem nuvem e comparação com o Obsidian. 2026.",
+        "new": "Logseq vs Joplin para IA local: IA integrada do Joplin, plugin Jarvis, limites dos plugins do Logseq, ajustes do Ollama e formas de sincronização."
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "Logseq + Ollama: Lokales LLM, RAG & Joplin (2026)",
+        "new": "Logseq vs Joplin: Lokales LLM mit Ollama nutzen (2026)"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Logseq + Ollama als lokales LLM: logseq-copilot-Plugin, RAG-Grenzen vs. Joplin + Jarvis, cloudfreie Synchronisierung und Vergleich mit Obsidian. 2026.",
+        "new": "Logseq vs Joplin für lokale KI: eingebaute Joplin-KI, das Jarvis-Plugin, Grenzen der Logseq-Plugins, Ollama-Einrichtung und Sync ohne Anbieter-Cloud."
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Logseq + Ollama : LLM local, RAG et Joplin (2026)",
+        "new": "Logseq vs Joplin : un LLM local avec Ollama (2026)"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Logseq + Ollama en LLM local : plugin logseq-copilot, limites RAG face à Joplin + Jarvis, synchronisation sans cloud et comparaison avec Obsidian. 2026.",
+        "new": "Logseq vs Joplin pour l\\'IA locale : IA intégrée de Joplin, plugin Jarvis, limites des plugins Logseq, réglages Ollama et sync sans cloud éditeur."
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "Logseq + Ollamaローカル LLM：RAGとJoplin比較 2026",
+        "new": "Logseq vs Joplin：ローカルLLM設定（2026）"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "Logseq + Ollamaでローカル LLM：logseq-copilotとRAGの限界、Joplin + Jarvis比較、クラウド不要同期。Obsidianとの比較も。2026年版。",
+        "new": "Logseq vs JoplinをローカルAIで比較。内蔵AI、Jarvis、Logseqプラグインの制限、Ollama設定、同期方法まで解説。"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "Logseq + Ollama 本地LLM：RAG与Joplin对比 2026",
+        "new": "Logseq与Joplin本地大模型配置（2026）"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "Logseq + Ollama 本地LLM指南：logseq-copilot 插件、RAG 局限对比 Joplin + Jarvis、无云同步及与 Obsidian 的对比。2026 年。",
+        "new": "对比Logseq与Joplin的本地AI：Joplin内置AI和Jarvis插件、Logseq插件的限制、Ollama设置与不依赖厂商云的同步方式。"
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "⁨Logseq⁩ مع ⁨Ollama⁩: ⁨LLM⁩ محلي و⁨RAG⁩ مقابل ⁨Joplin⁩ (⁨2026⁩)",
+        "new": "⁨Logseq⁩ أم ⁨Joplin⁩: نموذج محلي مع ⁨Ollama⁩ (⁨2026⁩)"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "⁨Logseq⁩ مع ⁨Ollama⁩ كنموذج لغوي محلي: ملحق ⁨logseq-copilot⁩، وحدود ⁨RAG⁩ مقارنة بـ ⁨Joplin⁩ + ⁨Jarvis⁩، ومزامنة بلا سحابة، ومقارنة بـ ⁨Obsidian⁩. 2026.",
+        "new": "⁨Logseq⁩ مقابل ⁨Joplin⁩ للذكاء الاصطناعي المحلي: ميزات ⁨Joplin⁩ المدمجة وملحق ⁨Jarvis⁩، حدود ملحقات ⁨Logseq⁩، إعدادات ⁨Ollama⁩ والمزامنة."
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "Logseq + Ollama 로컬 LLM: RAG와 Joplin 비교 2026",
+        "new": "Logseq vs Joplin: Ollama 로컬 LLM (2026)"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "Logseq + Ollama 로컬 LLM 가이드: logseq-copilot 플러그인, RAG 한계 대비 Joplin + Jarvis, 클라우드 없는 동기화, Obsidian과의 비교를 다룹니다. 2026년.",
+        "new": "Logseq와 Joplin의 로컬 AI 비교: Joplin 내장 AI와 Jarvis, Logseq 플러그인의 한계, Ollama 설정과 동기화 방법."
+      }
+    ],
+    "reason": "Full rewrite of outdated AI claims: built-in Joplin AI, Logseq MCP, non-AI comparison section, titles rewritten",
+    "queries": [
+      "logseq vs joplin; joplin vs logseq; logseq llm"
+    ],
+    "baseline": {
+      "position": 13.63,
+      "impressions": 659,
+      "clicks": 5,
+      "ctr": 0.007587253414264037,
+      "period": "2026-11-22..2026-12-19"
+    },
+    "deployedAt": null
   }
 ]
