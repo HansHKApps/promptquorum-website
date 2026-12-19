@@ -112866,5 +112866,69 @@
       "period": "2026-11-22..2026-12-19"
     },
     "deployedAt": null
+  },
+  {
+    "id": "bb7bd886-f435-45a5-9893-c69d0496ad34",
+    "slug": "ai-automations-local-llm",
+    "date": "2026-12-19T14:57:38.536Z",
+    "fields": [
+      {
+        "field": "en.seoTitle",
+        "old": "AI Home Automation 2026: Local LLM Beyond IFTTT",
+        "new": "AI Home Automations 2026: Local LLM Beyond IFTTT"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "Build context-aware home automations with a local LLM: plain-language rules that beat if-this-then-that. Examples, prompts, architecture, and guardrails.",
+        "new": "Local AI automation in Home Assistant: AI Task or conversation agent, examples with prompts, Ollama setup and guardrails that keep locks deterministic."
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Heim-Automatisierungen 2026 mit lokalem LLM: natürlichsprachliche Regeln schlagen starre Wenn-Dann-Regeln. Beispiele, Prompts, Architektur.",
+        "new": "Heim-Automatisierungen 2026 mit lokalem LLM: natürlichsprachliche Regeln gehen über starre Wenn-Dann-Regeln hinaus. Mit Beispielen, Prompts, Architektur."
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "로컬 LLM으로 상황 인식형 홈 자동화를 구축하십시오. IFTTT를 능가하는 자연어 규칙, 예시, 프롬프트, 아키텍처 및 안전장치.",
+        "new": "로컬 LLM으로 상황 인식형 홈 자동화를 구축하십시오. IFTTT를 넘어서는 자연어 규칙, 예시, 프롬프트, 아키텍처 및 안전장치."
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Automatisations maison IA 2026 : LLM local, règles en langage naturel, exemples avec prompts et garde-fous. Dépasse le si-ceci-alors-cela.",
+        "new": "Automatisations maison IA 2026 : LLM local, règles en langage naturel, exemples avec leurs prompts et garde-fous. Dépasse le si-ceci-alors-cela."
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "ローカルLLM（2026）でコンテキスト対応のホームオートメーション構築：自然言語ルールが固定のif-thenを超える。例、プロンプト、アーキテクチャ、ガードレールを解説。Home Assistantとの連携方法と実際の設定手順も紹介。",
+        "new": "ローカルLLMで自宅の自動化を状況対応型に。Home AssistantのAI Taskと会話エージェントの使い分け、例、ガードレールを解説します。"
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "Automação com IA 2026: LLM Local além do IFTTT",
+        "new": "Automação com IA 2026: um LLM local além do IFTTT"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Automações domésticas com IA 2026: LLM local além do se-isto-então. Regras em linguagem natural, exemplos, prompts e salvaguardas.",
+        "new": "Automações domésticas com IA 2026: LLM local além do se-isto-então. Regras em linguagem natural, exemplos, prompts, arquitetura e salvaguardas."
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "用本地LLM构建情境感知家庭自动化（2026年）：自然语言规则替代僵硬触发条件，包含真实使用示例、提示词设计思路、系统架构说明和可靠性护栏，全程本地运行无需任何云端服务。",
+        "new": "用本地LLM让家居自动化读懂情境：Home Assistant中AI Task与对话代理如何分工、附带提示词示例、整体架构以及保证可靠运行的安全护栏。"
+      }
+    ],
+    "reason": "Full refresh: AI Task vs conversation agent, Ollama setup, sentence triggers, camera privacy note, sources; EN title and description updated",
+    "queries": [
+      "local automation; llm automation; 의도 기반 자동화"
+    ],
+    "baseline": {
+      "position": 18.6,
+      "impressions": 218,
+      "clicks": 2,
+      "ctr": 0.009174311926605505,
+      "period": "2026-11-22..2026-12-19"
+    },
+    "deployedAt": null
   }
 ]
