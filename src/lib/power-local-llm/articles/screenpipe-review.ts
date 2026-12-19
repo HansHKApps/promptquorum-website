@@ -108,7 +108,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Overview',
         content: [
           '**Screenpipe is a desktop recorder that turns your screen and audio into a searchable local history.**',
-          'The app is made by Negentropy Labs, Inc. (doing business as Screenpipe). The README places the company in San Francisco, CA, and the maker\'s homepage and README state Y Combinator backing (S26). Version 2.7.221, released on 18 December 2026, is the latest GitHub release. The repository had a commit on 19 December 2026, so development is ongoing and no stale-project warning applies.',
+          'The app is made by Negentropy Labs, Inc. (doing business as Screenpipe). The README places the company in San Francisco, CA, and the maker\'s homepage and README state Y Combinator backing. Version 2.7.221, released on 18 December 2026, is the latest GitHub release. The repository had a commit on 19 December 2026, so development is ongoing and no stale-project warning applies.',
           'Per the README, capture uses the accessibility tree first, with OCR as a fallback. It also records audio transcription, speaker information, keyboard inputs and app switches. The result is stored in a local database. You can browse it in a timeline view to scroll back to a past screen, document or conversation.',
           'The feature that separates it from a plain screen recorder is agent access. Screenpipe provides a local REST API and an MCP server, so AI agents and assistants that support these interfaces can query your history. The README shows adding it to an MCP-capable assistant with an npx command. The README now leads with finding repeatable work in the recording and handing it to an agent, and the maker also describes an Enterprise workspace.',
           'These descriptions are maker statements. PromptQuorum has not run the app and has not benchmarked its search quality, resource use or accuracy.',
@@ -404,7 +404,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Überblick',
         content: [
           '**Screenpipe ist ein Desktop-Rekorder, der Bildschirm und Audio in einen durchsuchbaren lokalen Verlauf verwandelt.**',
-          'Die App stammt von Negentropy Labs, Inc. (Geschäftsname Screenpipe). Laut README sitzt das Unternehmen in San Francisco, Kalifornien; Startseite und README nennen eine Förderung durch Y Combinator (S26). Version 2.7.221 vom 18. Dezember 2026 ist das neueste GitHub-Release. Im Repository gab es am 19. Dezember 2026 einen Commit, die Entwicklung läuft also weiter und eine Veraltet-Warnung ist nicht nötig.',
+          'Die App stammt von Negentropy Labs, Inc. (Geschäftsname Screenpipe). Laut README sitzt das Unternehmen in San Francisco, Kalifornien; Startseite und README nennen eine Förderung durch Y Combinator. Version 2.7.221 vom 18. Dezember 2026 ist das neueste GitHub-Release. Im Repository gab es am 19. Dezember 2026 einen Commit, die Entwicklung läuft also weiter und eine Veraltet-Warnung ist nicht nötig.',
           'Laut README nutzt die Erfassung zuerst den Accessibility-Baum und greift auf OCR zurück, wenn dieser nicht reicht. Außerdem werden Audiotranskription, Sprecherinformationen, Tastatureingaben und App-Wechsel aufgezeichnet. Das Ergebnis liegt in einer lokalen Datenbank. In einer Zeitleistenansicht können Sie zu einem früheren Bildschirm, Dokument oder Gespräch zurückscrollen.',
           'Von einem einfachen Bildschirmrekorder unterscheidet sich Screenpipe durch den Zugriff für Agenten: Eine lokale REST-API und ein MCP-Server lassen KI-Agenten und Assistenten, die diese Schnittstellen unterstützen, Ihren Verlauf abfragen. Die README zeigt die Einbindung in einen MCP-fähigen Assistenten per npx-Befehl. Die README stellt inzwischen voran, wiederholbare Arbeit in der Aufzeichnung zu finden und an einen Agenten zu übergeben; außerdem beschreibt der Anbieter einen Enterprise-Arbeitsbereich.',
           'Diese Beschreibungen sind Aussagen des Herstellers. PromptQuorum hat die App nicht ausgeführt und weder Suchqualität noch Ressourcenverbrauch oder Genauigkeit gemessen.',
@@ -700,7 +700,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Resumen',
         content: [
           '**Screenpipe es un grabador de escritorio que convierte tu pantalla y tu audio en un historial local con búsqueda.**',
-          'La app la desarrolla Negentropy Labs, Inc. (que opera como Screenpipe). El README sitúa la empresa en San Francisco, CA, y la web y el README indican respaldo de Y Combinator (S26). La versión 2.7.221, publicada el 18 de diciembre de 2026, es la última en GitHub. El repositorio tuvo un commit el 19 de diciembre de 2026, así que el desarrollo sigue activo y no corresponde un aviso de proyecto abandonado.',
+          'La app la desarrolla Negentropy Labs, Inc. (que opera como Screenpipe). El README sitúa la empresa en San Francisco, CA, y la web y el README indican respaldo de Y Combinator. La versión 2.7.221, publicada el 18 de diciembre de 2026, es la última en GitHub. El repositorio tuvo un commit el 19 de diciembre de 2026, así que el desarrollo sigue activo y no corresponde un aviso de proyecto abandonado.',
           'Según el README, la captura usa primero el árbol de accesibilidad, con OCR como alternativa. También registra la transcripción del audio, información de hablantes, entradas de teclado y cambios de aplicación. El resultado se guarda en una base de datos local. Puedes explorarlo en una vista de línea de tiempo para volver a una pantalla, un documento o una conversación del pasado.',
           'Lo que la distingue de un grabador de pantalla corriente es el acceso para agentes. Screenpipe ofrece una API REST local y un servidor MCP, de modo que los agentes y asistentes de IA compatibles pueden consultar tu historial. El README muestra cómo añadirlo a un asistente compatible con MCP con un comando npx. El README ahora pone delante la idea de encontrar trabajo repetible en la grabación y pasárselo a un agente, y el desarrollador también describe un espacio de trabajo Enterprise.',
           'Estas descripciones son afirmaciones del fabricante. PromptQuorum no ha ejecutado la app ni ha medido la calidad de su búsqueda, su consumo de recursos o su precisión.',
@@ -996,7 +996,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Présentation',
         content: [
           "**Screenpipe est un enregistreur de bureau qui transforme votre écran et votre audio en un historique local consultable.**",
-          'L\'application est éditée par Negentropy Labs, Inc. (sous le nom Screenpipe). Le README situe l\'entreprise à San Francisco, en Californie ; le site et le README mentionnent le soutien de Y Combinator (S26). La version 2.7.221, publiée le 18 décembre 2026, est la dernière sur GitHub. Le dépôt a reçu un commit le 19 décembre 2026 : le développement se poursuit et aucun avertissement de projet abandonné ne s\'applique.',
+          'L\'application est éditée par Negentropy Labs, Inc. (sous le nom Screenpipe). Le README situe l\'entreprise à San Francisco, en Californie ; le site et le README mentionnent le soutien de Y Combinator. La version 2.7.221, publiée le 18 décembre 2026, est la dernière sur GitHub. Le dépôt a reçu un commit le 19 décembre 2026 : le développement se poursuit et aucun avertissement de projet abandonné ne s\'applique.',
           "Selon le README, la capture utilise d'abord l'arbre d'accessibilité, avec l'OCR en secours. Elle enregistre aussi la transcription audio, des informations sur les locuteurs, les saisies au clavier et les changements d'application. Le résultat est stocké dans une base de données locale. Une vue chronologique permet de remonter à un écran, un document ou une conversation passés.",
           'Ce qui la distingue d\'un simple enregistreur d\'écran, c\'est l\'accès pour les agents. Screenpipe fournit une API REST locale et un serveur MCP, pour que les agents et assistants IA compatibles interrogent votre historique. Le README montre comment l\'ajouter à un assistant compatible MCP avec une commande npx. Le README met désormais en avant le repérage du travail répétable dans l\'enregistrement, à confier à un agent, et l\'éditeur décrit aussi un espace Enterprise.',
           "Ces descriptions sont des déclarations de l'éditeur. PromptQuorum n'a pas exécuté l'application et n'a mesuré ni la qualité de sa recherche, ni sa consommation de ressources, ni sa précision.",
@@ -1292,7 +1292,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '概要',
         content: [
           '**Screenpipeは、画面と音声を検索できるローカルの履歴に変えるデスクトップレコーダーです。**',
-          '開発元はNegentropy Labs, Inc.（屋号Screenpipe）です。READMEは同社をカリフォルニア州サンフランシスコとし、公式サイトとREADMEはY Combinator（S26）の支援を記載しています。GitHubの最新版は2026年12月18日公開のバージョン2.7.221です。2026年12月19日にもコミットがあり、開発は継続中のため、放置プロジェクトの警告は不要です。',
+          '開発元はNegentropy Labs, Inc.（屋号Screenpipe）です。READMEは同社をカリフォルニア州サンフランシスコとし、公式サイトとREADMEはY Combinatorの支援を記載しています。GitHubの最新版は2026年12月18日公開のバージョン2.7.221です。2026年12月19日にもコミットがあり、開発は継続中のため、放置プロジェクトの警告は不要です。',
           'READMEによると、取得はまずアクセシビリティツリーを使い、代替としてOCRを使います。音声の文字起こし、話者の情報、キー入力、アプリの切り替えも記録します。結果はローカルのデータベースに保存されます。タイムライン表示で、過去の画面、ドキュメント、会話までさかのぼれます。',
           '単なる画面録画ソフトと違うのは、エージェントからアクセスできる点です。ローカルのREST APIとMCPサーバーにより、対応するAIエージェントやアシスタントが履歴を検索できます。READMEには、npxコマンドでMCP対応アシスタントに追加する方法があります。現在のREADMEは、記録から繰り返し作業を見つけてエージェントに任せることを前面に出しており、開発元はEnterprise向けワークスペースも案内しています。',
           'これらは開発元の説明です。PromptQuorumはアプリを実行しておらず、検索品質、リソース使用量、精度の検証もしていません。',
@@ -1588,7 +1588,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Visão geral',
         content: [
           '**O Screenpipe é um gravador de desktop que transforma sua tela e seu áudio em um histórico local pesquisável.**',
-          'O app é da Negentropy Labs, Inc. (que opera como Screenpipe). O README situa a empresa em San Francisco, CA, e o site e o README citam apoio da Y Combinator (S26). A versão 2.7.221, lançada em 18 de dezembro de 2026, é a mais recente no GitHub. O repositório teve um commit em 19 de dezembro de 2026, portanto o desenvolvimento continua e não cabe aviso de projeto parado.',
+          'O app é da Negentropy Labs, Inc. (que opera como Screenpipe). O README situa a empresa em San Francisco, CA, e o site e o README citam apoio da Y Combinator. A versão 2.7.221, lançada em 18 de dezembro de 2026, é a mais recente no GitHub. O repositório teve um commit em 19 de dezembro de 2026, portanto o desenvolvimento continua e não cabe aviso de projeto parado.',
           'Segundo o README, a captura usa primeiro a árvore de acessibilidade, com OCR como alternativa. Ele também registra transcrição de áudio, informações de falantes, entradas de teclado e trocas de app. O resultado fica em um banco de dados local. Você pode navegar por ele em uma linha do tempo para voltar a uma tela, um documento ou uma conversa do passado.',
           'O que o diferencia de um gravador de tela comum é o acesso para agentes. O Screenpipe oferece uma API REST local e um servidor MCP, para que agentes e assistentes de IA compatíveis consultem seu histórico. O README mostra como adicioná-lo a um assistente com MCP por um comando npx. O README agora destaca a ideia de encontrar trabalho repetível na gravação e entregá-lo a um agente, e o desenvolvedor também descreve um espaço Enterprise.',
           'Essas descrições são declarações do fabricante. A PromptQuorum não executou o app e não mediu a qualidade da busca, o uso de recursos nem a precisão.',
@@ -1884,7 +1884,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '概览',
         content: [
           '**Screenpipe 是一款桌面录制工具，把你的屏幕和音频变成可检索的本地历史。**',
-          '该应用由 Negentropy Labs, Inc.（以 Screenpipe 名义经营）开发。README 称公司位于加州旧金山，官网和 README 称获得 Y Combinator（S26）支持。GitHub 上的最新版本是 2026年12月18日发布的 2.7.221。仓库在 2026年12月19日仍有提交，开发在继续，因此不适用停更警告。',
+          '该应用由 Negentropy Labs, Inc.（以 Screenpipe 名义经营）开发。README 称公司位于加州旧金山，官网和 README 称获得 Y Combinator 支持。GitHub 上的最新版本是 2026年12月18日发布的 2.7.221。仓库在 2026年12月19日仍有提交，开发在继续，因此不适用停更警告。',
           '根据 README，采集优先使用无障碍树，OCR 作为后备。它还会记录音频转写、说话人信息、键盘输入和应用切换。结果存放在本地数据库中。你可以在时间线视图中回看过去的屏幕、文档或对话。',
           '它区别于普通录屏软件之处在于智能体访问。Screenpipe 提供本地 REST API 和 MCP 服务器，支持这些接口的 AI 智能体和助手可以查询你的历史。README 展示了用 npx 命令把它接入支持 MCP 的助手。README 现在首推从记录中找出可重复的工作并交给智能体处理，开发者还介绍了 Enterprise 工作区。',
           '这些描述都是开发者的说法。PromptQuorum 没有运行过这款应用，也没有对其检索质量、资源占用或准确度做过测试。',
@@ -2180,7 +2180,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'نظرة عامة',
         content: [
           '**Screenpipe مسجّل لسطح المكتب يحوّل شاشتك وصوتك إلى سجل محلي قابل للبحث.**',
-          'التطبيق من إنتاج Negentropy Labs, Inc. (باسمها التجاري Screenpipe). يذكر README أن الشركة في سان فرانسيسكو بكاليفورنيا، ويذكر الموقع وREADME دعم Y Combinator (S26). الإصدار 2.7.221 المنشور في 18 ديسمبر 2026 هو الأحدث على GitHub. وشهد المستودع إيداعًا في 19 ديسمبر 2026، أي أن التطوير مستمر ولا ينطبق تحذير المشروع المهمل.',
+          'التطبيق من إنتاج Negentropy Labs, Inc. (باسمها التجاري Screenpipe). يذكر README أن الشركة في سان فرانسيسكو بكاليفورنيا، ويذكر الموقع وREADME دعم Y Combinator. الإصدار 2.7.221 المنشور في 18 ديسمبر 2026 هو الأحدث على GitHub. وشهد المستودع إيداعًا في 19 ديسمبر 2026، أي أن التطوير مستمر ولا ينطبق تحذير المشروع المهمل.',
           'بحسب README، يعتمد الالتقاط أولًا على شجرة إمكانية الوصول (accessibility tree) مع OCR بديلًا. ويسجّل أيضًا تفريغ الصوت ومعلومات المتحدثين وإدخالات لوحة المفاتيح والتبديل بين التطبيقات. تُخزَّن النتيجة في قاعدة بيانات محلية. ويمكنك تصفحها في عرض خط زمني للرجوع إلى شاشة أو مستند أو محادثة سابقة.',
           'ما يميزه عن مسجل الشاشة العادي هو وصول الوكلاء. يوفر Screenpipe واجهة REST API محلية وخادم MCP، فيستطيع وكلاء الذكاء الاصطناعي والمساعدون المتوافقون الاستعلام من سجلك. ويوضح README إضافته إلى مساعد يدعم MCP بأمر npx. ويقدّم README الآن فكرة العثور على الأعمال المتكررة في التسجيل وإسنادها إلى وكيل، كما يصف المطوّر مساحة عمل Enterprise.',
           'هذه الأوصاف أقوال الجهة المطوّرة. لم تشغّل PromptQuorum التطبيق ولم تقِس جودة بحثه أو استهلاكه للموارد أو دقته.',
@@ -2476,7 +2476,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '개요',
         content: [
           '**Screenpipe는 화면과 오디오를 검색 가능한 로컬 기록으로 바꿔 주는 데스크톱 녹화 도구입니다.**',
-          '개발사는 Negentropy Labs, Inc.(상호 Screenpipe)입니다. README는 회사 소재지를 캘리포니아 샌프란시스코로 밝히며, 홈페이지와 README는 Y Combinator(S26) 투자를 명시합니다. GitHub 최신 릴리스는 2026년 12월 18일의 2.7.221입니다. 2026년 12월 19일에도 커밋이 있어 개발이 계속되고 있으므로 방치 프로젝트 경고는 해당하지 않습니다.',
+          '개발사는 Negentropy Labs, Inc.(상호 Screenpipe)입니다. README는 회사 소재지를 캘리포니아 샌프란시스코로 밝히며, 홈페이지와 README는 Y Combinator 투자를 명시합니다. GitHub 최신 릴리스는 2026년 12월 18일의 2.7.221입니다. 2026년 12월 19일에도 커밋이 있어 개발이 계속되고 있으므로 방치 프로젝트 경고는 해당하지 않습니다.',
           'README에 따르면 캡처는 먼저 접근성 트리를 사용하고, 대안으로 OCR을 사용합니다. 오디오 전사, 화자 정보, 키보드 입력, 앱 전환도 기록합니다. 결과는 로컬 데이터베이스에 저장됩니다. 타임라인 보기에서 과거의 화면, 문서, 대화로 거슬러 올라가 볼 수 있습니다.',
           '단순 화면 녹화기와 다른 점은 에이전트 접근입니다. 로컬 REST API와 MCP 서버를 제공하므로 이를 지원하는 AI 에이전트와 어시스턴트가 기록을 조회할 수 있습니다. README는 npx 명령으로 MCP 지원 어시스턴트에 추가하는 방법을 보여 줍니다. 현재 README는 기록에서 반복 업무를 찾아 에이전트에 맡기는 것을 앞세우며, 제작사는 Enterprise 워크스페이스도 소개합니다.',
           '이 설명은 제작사의 주장입니다. PromptQuorum은 앱을 실행하지 않았으며 검색 품질, 자원 사용량, 정확도를 측정하지 않았습니다.',
